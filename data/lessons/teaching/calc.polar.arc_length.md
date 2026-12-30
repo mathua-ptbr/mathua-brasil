@@ -1,18 +1,18 @@
-# Arc Length in Polar Coordinates
+# Comprimento de arco em coordenadas polares
 
-**Polar arc length:** For a polar curve $r = f(\theta)$ traced from $\theta = a$ to $\theta = b$, the arc length is
+**Comprimento de arco em coordenadas polares:** Para uma curva polar $r = f(\theta)$ traçada de $\theta = a$ até $\theta = b$, o comprimento de arco é
 $$ L = \int_a^b \sqrt{r^2 + \left(\frac{dr}{d\theta}\right)^2}\, d\theta. $$
-The $r^2$ term replaces the 1 of the Cartesian formula because the radial direction itself moves as the angle changes.
+O termo $r^2$ substitui o 1 da fórmula cartesiana porque a própria direção radial se move conforme o ângulo varia.
 
-## The polar arc element
+## O elemento de arco em coordenadas polares
 
-A small change $d\theta$ moves the point along a direction with radial component $dr$ and angular component $r\,d\theta$, which are perpendicular. Pythagoras gives $ds = \sqrt{dr^2 + r^2 d\theta^2}$, and pulling out $d\theta$ produces the integrand above.
+Uma pequena variação $d\theta$ desloca o ponto ao longo de uma direção com componente radial $dr$ e componente angular $r\,d\theta$, que são perpendiculares. Pitágoras fornece $ds = \sqrt{dr^2 + r^2 d\theta^2}$, e colocando $d\theta$ em evidência obtém-se o integrando acima.
 
-## Worked: a secant curve and a cardioid
+## Resolvido: uma curva secante e uma cardioide
 
-1. For $r = \sec\theta$, $r' = \sec\theta\tan\theta$, so $r^2 + (r')^2 = \sec^2\theta(1 + \tan^2\theta) = \sec^4\theta$. The integrand is $\sec^2\theta$, and the length from 0 to $\pi/4$ is $\tan(\pi/4) = 1$.
-2. For $r = 1 + \cos\theta$, the integrand simplifies to $2\cos(\theta/2)$ on the first half-turn, so the half-cardioid has length 4 and the full cardioid has length 8.
+1. Para $r = \sec\theta$, $r' = \sec\theta\tan\theta$, logo $r^2 + (r')^2 = \sec^2\theta(1 + \tan^2\theta) = \sec^4\theta$. O integrando é $\sec^2\theta$, e o comprimento de 0 a $\pi/4$ é $\tan(\pi/4) = 1$.
+2. Para $r = 1 + \cos\theta$, o integrando se simplifica para $2\cos(\theta/2)$ na primeira meia-volta, então a meia-cardioide tem comprimento 4 e a cardioide completa tem comprimento 8.
 
-## When the integral is elementary
+## Quando a integral é elementar
 
-The polar integrand is often a square root that simplifies only after a trigonometric identity, as in the two examples above. When it does not simplify, the length is left as an integral or evaluated numerically. Symmetry can halve or quarter the work: the full cardioid is twice its upper half, and a circle about the origin has the elementary length $r(\theta_2 - \theta_1)$.
+O integrando em coordenadas polares costuma ser uma raiz quadrada que só se simplifica após uma identidade trigonométrica, como nos dois exemplos acima. Quando ele não se simplifica, o comprimento é deixado como uma integral ou calculado numericamente. A simetria pode reduzir o trabalho pela metade ou a um quarto: a cardioide completa é o dobro de sua metade superior, e uma circunferência centrada na origem tem comprimento elementar $r(\theta_2 - \theta_1)$.

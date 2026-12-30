@@ -1,21 +1,21 @@
-# Reed-Solomon error correction
+# Correção de erros de Reed-Solomon
 
-Reed-Solomon codes evaluate polynomials at many points. Redundancy lets the receiver correct errors rather than merely detect them.
+Os códigos de Reed-Solomon avaliam polinômios em muitos pontos. A redundância permite que o receptor corrija erros em vez de apenas detectá-los.
 
-## The code
+## O código
 
-A message of k symbols becomes a polynomial of degree less than k. The codeword evaluates it at n distinct field elements, so n must not exceed the field size.
+Uma mensagem de k símbolos torna-se um polinômio de grau menor que k. A palavra-código o avalia em n elementos distintos do corpo, portanto n não pode exceder o tamanho do corpo.
 
-## The redundancy
+## A redundância
 
-The difference between n and k is the number of parity symbols. More redundancy means more errors can be corrected or more erasures recovered.
+A diferença entre n e k é o número de símbolos de paridade. Mais redundância significa que mais erros podem ser corrigidos ou mais apagamentos podem ser recuperados.
 
-## Error correction
+## Correção de erros
 
-A code with n minus k parity symbols corrects half that many errors. The bound comes from needing two errors to move a word to another codeword.
+Um código com n menos k símbolos de paridade corrige metade dessa quantidade de erros. O limite vem da necessidade de dois erros para mover uma palavra até outra palavra-código.
 
-To check your understanding, choose the field size, subtract dimension and halve the redundancy.
+Para verificar seu entendimento, escolha o tamanho do corpo, subtraia a dimensão e divida a redundância pela metade.
 
-Reed-Solomon coding is interpolation with slack, and the slack is exactly the distance between codewords.
+A codificação de Reed-Solomon é interpolação com folga, e a folga é exatamente a distância entre palavras-código.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

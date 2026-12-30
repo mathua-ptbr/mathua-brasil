@@ -1,29 +1,29 @@
 [
   {
-    "label": "One update",
-    "section": "One update",
+    "label": "Uma atualização",
+    "section": "Uma atualização",
     "subgoals": [
-      "State the relation behind stochastic gradient descent",
-      "Identify the data in one update",
-      "Carry out the one update step"
+      "Enunciar a relação por trás da descida do gradiente estocástico",
+      "Identificar os dados em uma atualização",
+      "Executar o passo de uma atualização"
     ]
   },
   {
-    "label": "Minibatch gradient",
-    "section": "Minibatch gradient",
+    "label": "Gradiente de minilote",
+    "section": "Gradiente do minilote",
     "subgoals": [
-      "State the relation behind stochastic gradient descent",
-      "Identify the data in minibatch gradient",
-      "Carry out the minibatch gradient step"
+      "Enunciar a relação por trás da descida do gradiente estocástico",
+      "Identificar os dados no gradiente de minilote",
+      "Executar o passo do gradiente de minilote"
     ]
   },
   {
-    "label": "The learning rate",
-    "section": "The learning rate",
+    "label": "A taxa de aprendizado",
+    "section": "A taxa de aprendizado",
     "subgoals": [
-      "State the relation behind stochastic gradient descent",
-      "Identify the data in the learning rate",
-      "Carry out the the learning rate step"
+      "Enunciar a relação por trás da descida do gradiente estocástico",
+      "Identificar os dados na taxa de aprendizado",
+      "Executar o passo da taxa de aprendizado"
     ]
   }
 ]

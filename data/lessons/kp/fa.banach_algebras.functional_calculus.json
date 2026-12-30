@@ -1,29 +1,29 @@
 [
   {
-    "label": "Holomorphic functional calculus via the resolvent",
-    "section": "Holomorphic functional calculus via the resolvent",
+    "label": "Cálculo funcional holomorfo via a resolvente",
+    "section": "Cálculo funcional holomorfo via a resolvente",
     "subgoals": [
-      "Define the Cauchy integral formula for f(a) using resolvents",
-      "Prove independence of the contour from the resolvent identity",
-      "Verify that the calculus is an algebra homomorphism"
+      "Definir a fórmula integral de Cauchy para f(a) usando resolventes",
+      "Provar a independência do contorno a partir da identidade da resolvente",
+      "Verificar que o cálculo é um homomorfismo de álgebras"
     ]
   },
   {
-    "label": "Jordan blocks and derivatives",
-    "section": "Jordan blocks and derivatives",
+    "label": "Blocos de Jordan e derivadas",
+    "section": "Blocos de Jordan e derivadas",
     "subgoals": [
-      "Compute f(J) for a 2 by 2 Jordan block",
-      "Derive the derivative formula from the nilpotent Taylor expansion",
-      "Evaluate z^k on a Jordan block and determine the off-diagonal entry"
+      "Calcular f(J) para um bloco de Jordan 2 por 2",
+      "Deduzir a fórmula da derivada a partir da expansão de Taylor nilpotente",
+      "Calcular z^k em um bloco de Jordan e determinar a entrada fora da diagonal"
     ]
   },
   {
-    "label": "Rational functions and resolvent evaluation",
-    "section": "Rational functions and resolvent evaluation",
+    "label": "Funções racionais e cálculo da resolvente",
+    "section": "Funções racionais e avaliação da resolvente",
     "subgoals": [
-      "Evaluate a rational function 1/(z-c) on a diagonal spectrum",
-      "Relate the resolvent to the rational function calculus",
-      "Decide when 1/z is admissible for a given spectrum"
+      "Calcular uma função racional 1/(z-c) em um espectro diagonal",
+      "Relacionar a resolvente ao cálculo de funções racionais",
+      "Decidir quando 1/z é admissível para um dado espectro"
     ]
   }
 ]

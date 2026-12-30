@@ -1,29 +1,29 @@
 [
   {
-    "label": "Isochoric and isobaric heat transfer",
-    "section": "Isochoric and isobaric heat transfer",
+    "label": "Transferência de calor isocórica e isobárica",
+    "section": "Transferência de calor isocórica e isobárica",
     "subgoals": [
-      "Compute constant-volume heat transfer Q_V = n C_V Delta T and equate it to Delta U",
-      "Compute constant-pressure heat transfer Q_P = n C_P Delta T for ideal gases",
-      "Compare energy split between internal energy change and expansion work at constant pressure"
+      "Calcular a transferência de calor a volume constante Q_V = n C_V Delta T e igualá-la a Delta U",
+      "Calcular a transferência de calor a pressão constante Q_P = n C_P Delta T para gases ideais",
+      "Comparar a divisão de energia entre a variação da energia interna e o trabalho de expansão a pressão constante"
     ]
   },
   {
-    "label": "Mayer relation and adiabatic index",
-    "section": "Mayer relation and adiabatic index",
+    "label": "Relação de Mayer e índice adiabático",
+    "section": "Relação de Mayer e índice adiabático",
     "subgoals": [
-      "Apply Mayer's relation C_P - C_V = R to convert between molar heat capacities",
-      "Evaluate the heat capacity ratio gamma = C_P / C_V for monatomic and diatomic ideal gases",
-      "Express C_V and C_P explicitly in terms of R and gamma"
+      "Aplicar a relação de Mayer C_P - C_V = R para converter entre capacidades térmicas molares",
+      "Calcular a razão de capacidades térmicas gamma = C_P / C_V para gases ideais monoatômicos e diatômicos",
+      "Expressar C_V e C_P explicitamente em termos de R e gamma"
     ]
   },
   {
-    "label": "Calorimetric thermal mixing",
-    "section": "Calorimetric thermal mixing",
+    "label": "Mistura térmica calorimétrica",
+    "section": "Mistura térmica calorimétrica",
     "subgoals": [
-      "Write adiabatic energy balance sum C_i (T_f - T_i) = 0 for isolated bodies",
-      "Solve for the final equilibrium temperature of two or more mixed thermal reservoirs",
-      "Check that the equilibrium temperature lies strictly between the initial temperatures"
+      "Escrever o balanço de energia adiabático soma C_i (T_f - T_i) = 0 para corpos isolados",
+      "Determinar a temperatura final de equilíbrio de dois ou mais reservatórios térmicos misturados",
+      "Verificar que a temperatura de equilíbrio está estritamente entre as temperaturas iniciais"
     ]
   }
 ]

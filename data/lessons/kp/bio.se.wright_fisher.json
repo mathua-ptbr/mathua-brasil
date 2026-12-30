@@ -1,29 +1,29 @@
 [
   {
-    "label": "Wright-Fisher sampling model",
-    "section": "Wright-Fisher sampling model",
+    "label": "Modelo de amostragem de Wright-Fisher",
+    "section": "Modelo de amostragem de Wright-Fisher",
     "subgoals": [
-      "Derive E[p']=p and Var(p')=p(1-p)/(2N) from binomial sampling",
-      "Explain why p=0 and p=1 are absorbing states",
-      "Describe how population size N controls the magnitude of drift"
+      "Deduzir E[p']=p e Var(p')=p(1-p)/(2N) a partir da amostragem binomial",
+      "Explicar por que p=0 e p=1 são estados absorventes",
+      "Descrever como o tamanho populacional N controla a magnitude da deriva"
     ]
   },
   {
-    "label": "Neutral fixation probability",
-    "section": "Neutral fixation probability",
+    "label": "Probabilidade de fixação neutra",
+    "section": "Probabilidade de fixação neutra",
     "subgoals": [
-      "Use the martingale property to prove u(p)=p",
-      "Compute fixation probability i/(2N) from copy count",
-      "Explain why a new neutral mutation has probability 1/(2N) of fixation"
+      "Usar a propriedade de martingal para provar u(p)=p",
+      "Calcular a probabilidade de fixação i/(2N) a partir da contagem de cópias",
+      "Explicar por que uma nova mutação neutra tem probabilidade 1/(2N) de fixação"
     ]
   },
   {
-    "label": "Heterozygosity decay and drift variance",
-    "section": "Heterozygosity decay and drift variance",
+    "label": "Decaimento da heterozigosidade e variância da deriva",
+    "section": "Decaimento da heterozigosidade e variância da deriva",
     "subgoals": [
-      "Derive H_t=H0(1-1/(2N))^t by conditioning on coalescence or distinct parent copies",
-      "Compute heterozygosity after a specified number of generations",
-      "State the one-generation allele frequency variance p(1-p)/(2N)"
+      "Deduzir H_t=H0(1-1/(2N))^t condicionando à coalescência ou a cópias parentais distintas",
+      "Calcular a heterozigosidade após um número especificado de gerações",
+      "Enunciar a variância da frequência alélica em uma geração p(1-p)/(2N)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Comparison test",
-    "section": "Convergence and comparison",
+    "label": "Teste da comparação",
+    "section": "Convergência e comparação",
     "subgoals": [
-      "Dominate f by a known g",
-      "Inherit convergence downward",
-      "Push divergence upward"
+      "Dominar f por um g conhecido",
+      "Herdar a convergência para baixo",
+      "Propagar a divergência para cima"
     ]
   },
   {
-    "label": "Improper integral setup",
-    "section": "Definition",
+    "label": "Configuração da integral imprópria",
+    "section": "Definição",
     "subgoals": [
-      "Rewrite as a limit of proper integrals",
-      "Identify unbounded vs singular type",
-      "Check 1/(x^2+1) against 1/x^2"
+      "Reescrever como limite de integrais próprias",
+      "Identificar o tipo ilimitado vs singular",
+      "Comparar 1/(x^2+1) com 1/x^2"
     ]
   },
   {
-    "label": "Worked comparison",
-    "section": "Example 4",
+    "label": "Comparação resolvida",
+    "section": "Exemplo 4",
     "subgoals": [
-      "Bound the worked integrand against 1/sqrt(x)",
-      "Confirm the domination direction",
-      "Conclude divergence from the minorant"
+      "Limitar o integrando resolvido por 1/sqrt(x)",
+      "Confirmar a direção da dominação",
+      "Concluir a divergência a partir do minorante"
     ]
   }
 ]

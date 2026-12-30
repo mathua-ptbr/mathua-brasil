@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the universal property",
-    "section": "Worked: the universal property",
+    "label": "Resolvido: a propriedade universal",
+    "section": "Resolvido: a propriedade universal",
     "subgoals": [
-      "Embed N densely in beta N",
-      "Factor the map through beta N",
-      "Force uniqueness by density"
+      "Mergulhar N densamente em beta N",
+      "Fatorar a aplicação através de beta N",
+      "Forçar a unicidade pela densidade"
     ]
   },
   {
-    "label": "Worked: growth of beta N",
-    "section": "Worked: growth of beta N",
+    "label": "Resolvido: crescimento de beta N",
+    "section": "Resolvido: o crescimento de beta N",
     "subgoals": [
-      "Sort ultrafilters into principal and free",
-      "Exhibit the nonempty remainder",
-      "Count doubly-exponentially many points"
+      "Classificar os ultrafiltros em principais e livres",
+      "Exibir o resto não vazio",
+      "Contar duplamente exponencialmente muitos pontos"
     ]
   },
   {
-    "label": "Worked: who gets compactified",
-    "section": "Worked: who gets compactified",
+    "label": "Resolvido: quem é compactificado",
+    "section": "Resolvido: quem é compactificado",
     "subgoals": [
-      "Inherit regularity from the ambient compactum",
-      "Embed Tychonoff spaces in beta X",
-      "Conclude compactifiable means Tychonoff"
+      "Herdar a regularidade do compacto ambiente",
+      "Mergulhar espaços de Tychonoff em beta X",
+      "Concluir que compactificável significa Tychonoff"
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# Laplace Equation
+# Equação de Laplace
 
-**Laplace equation:** $\Delta u = u_{xx} + u_{yy} = 0$. Solutions are **harmonic**: they satisfy the mean value property, take their maxima on the boundary, and solve the Dirichlet problem (prescribed boundary values, harmonic inside).
+**Equação de Laplace:** $\Delta u = u_{xx} + u_{yy} = 0$. As soluções são **harmônicas**: satisfazem a propriedade do valor médio, atingem seus máximos na fronteira e resolvem o problema de Dirichlet (valores prescritos na fronteira, harmônica no interior).
 
-## Worked: checking u = xy is harmonic
+## Resolvido: verificando que u = xy é harmônica
 
-Test $u(x, y) = xy$:
-1. Differentiate in $x$ twice: $u_x = y$, so $u_{xx} = 0$.
-2. Differentiate in $y$ twice: $u_y = x$, so $u_{yy} = 0$.
-3. Add: $\Delta u = 0 + 0 = 0$.
+Teste $u(x, y) = xy$:
+1. Derive em relação a $x$ duas vezes: $u_x = y$, logo $u_{xx} = 0$.
+2. Derive em relação a $y$ duas vezes: $u_y = x$, logo $u_{yy} = 0$.
+3. Some: $\Delta u = 0 + 0 = 0$.
 
-So $xy$ is harmonic, while $x^2 + y^2$ is not, since $\Delta(x^2+y^2) = 2 + 2 = 4$.
+Portanto $xy$ é harmônica, enquanto $x^2 + y^2$ não é, pois $\Delta(x^2+y^2) = 2 + 2 = 4$.
 
-## Worked: the center equals the average
+## Resolvido: o centro é igual à média
 
-Take the harmonic $u(x, y) = x^2 - y^2$ on the disk of radius 2:
-1. Average $u$ over the circle: opposite points $(\pm a, \pm b)$ cancel, so the average is 0.
-2. The mean value property says $u$ at the center equals that average: $u(0, 0) = 0$.
-3. Check directly: $0^2 - 0^2 = 0$.
+Tome a função harmônica $u(x, y) = x^2 - y^2$ no disco de raio 2:
+1. Calcule a média de $u$ sobre a circunferência: pontos opostos $(\pm a, \pm b)$ se cancelam, então a média é 0.
+2. A propriedade do valor médio diz que $u$ no centro é igual a essa média: $u(0, 0) = 0$.
+3. Verifique diretamente: $0^2 - 0^2 = 0$.
 
-So interior values are forced by surrounding values, harmonic functions cannot freelance.
+Assim, os valores no interior são determinados pelos valores ao redor; funções harmônicas não podem agir livremente.
 
-## Maxima live on the boundary
+## Os máximos ficam na fronteira
 
-A non-constant harmonic function never attains its maximum (or minimum) inside the domain, both sit on the boundary. That is the maximum principle, and it makes the Dirichlet problem well-posed: boundary data $f$ extends inward to exactly one harmonic $u$.
+Uma função harmônica não constante nunca atinge seu máximo (nem seu mínimo) no interior do domínio; ambos ficam na fronteira. Esse é o princípio do máximo, e ele garante que o problema de Dirichlet é bem posto: os dados de fronteira $f$ se estendem para o interior de forma única até uma harmônica $u$.

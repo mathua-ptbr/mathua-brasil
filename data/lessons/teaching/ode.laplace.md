@@ -1,12 +1,12 @@
-# Laplace Transforms
+# Transformadas de Laplace
 
-The **Laplace transform** converts a differential equation into an algebraic equation. It is especially useful for initial value problems and discontinuous forcing functions.
+A **transformada de Laplace** converte uma equação diferencial em uma equação algébrica. É especialmente útil para problemas de valor inicial e funções de forçamento descontínuas.
 
-## Definition
+## Definição
 
 $$\mathcal{L}\{f(t)\} = F(s) = \int_0^{\infty} e^{-st} f(t) dt$$
 
-## Key Transforms
+## Transformadas principais
 
 | $f(t)$ | $F(s)$ |
 |--------|--------|
@@ -19,29 +19,29 @@ $$\mathcal{L}\{f(t)\} = F(s) = \int_0^{\infty} e^{-st} f(t) dt$$
 | $e^{at}\sin(bt)$ | $\frac{b}{(s-a)^2 + b^2}$ |
 | $e^{at}\cos(bt)$ | $\frac{s-a}{(s-a)^2 + b^2}$ |
 
-## Transform of Derivatives
+## Transformada das derivadas
 
 $$\mathcal{L}\{y'\} = sY(s) - y(0)$$
 $$\mathcal{L}\{y''\} = s^2Y(s) - sy(0) - y'(0)$$
 
-## Solution Method
+## Método de solução
 
-1. Take Laplace transform of both sides of the ODE.
-2. Solve for $Y(s)$.
-3. Take the inverse Laplace transform to find $y(t)$.
+1. Aplique a transformada de Laplace a ambos os lados da EDO.
+2. Resolva para $Y(s)$.
+3. Aplique a transformada de Laplace inversa para encontrar $y(t)$.
 
-**Example 1:** Solve $y'' + y = 1$, $y(0) = 0$, $y'(0) = 0$.
+**Exemplo 1:** Resolva $y'' + y = 1$, $y(0) = 0$, $y'(0) = 0$.
 
-Transform: $s^2Y - 0 - 0 + Y = \frac{1}{s}$
+Transformada: $s^2Y - 0 - 0 + Y = \frac{1}{s}$
 $Y(s^2 + 1) = \frac{1}{s}$
-$Y = \frac{1}{s(s^2 + 1)} = \frac{1}{s} - \frac{s}{s^2 + 1}$ (partial fractions)
+$Y = \frac{1}{s(s^2 + 1)} = \frac{1}{s} - \frac{s}{s^2 + 1}$ (frações parciais)
 
-Inverse: $y(t) = 1 - \cos t$
+Inversa: $y(t) = 1 - \cos t$
 
-**Example 2:** Solve $y'' - 3y' + 2y = e^{3t}$, $y(0) = 1$, $y'(0) = 0$.
+**Exemplo 2:** Resolva $y'' - 3y' + 2y = e^{3t}$, $y(0) = 1$, $y'(0) = 0$.
 
-Transform: $s^2Y - s - 3(sY - 1) + 2Y = \frac{1}{s-3}$
+Transformada: $s^2Y - s - 3(sY - 1) + 2Y = \frac{1}{s-3}$
 $(s^2 - 3s + 2)Y - s + 3 = \frac{1}{s-3}$
 $Y = \frac{s - 3 + \frac{1}{s-3}}{(s-1)(s-2)}$
 
-Inverse: $y(t) = \frac{1}{2}e^{3t} + e^{t} - \frac{1}{2}e^{2t}$ (after partial fractions)
+Inversa: $y(t) = \frac{1}{2}e^{3t} + e^{t} - \frac{1}{2}e^{2t}$ (após frações parciais)

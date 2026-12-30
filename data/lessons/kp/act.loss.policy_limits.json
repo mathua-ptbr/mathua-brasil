@@ -1,29 +1,29 @@
 [
   {
-    "label": "Limited expected value for a policy limit",
-    "section": "Limited expected value for a policy limit",
+    "label": "Valor esperado limitado para um limite de cobertura",
+    "section": "Valor esperado limitado para um limite de apólice",
     "subgoals": [
-      "Derive and evaluate $\\mathrm{E}[X\\wedge u]=\\theta(1-e^{-u/\\theta})$",
-      "Interpret limited expected value at $u=0$ and as $u\\to\\infty$",
-      "Relate limited expected value to mean minus stop-loss"
+      "Deduzir e calcular $\\mathrm{E}[X\\wedge u]=\\theta(1-e^{-u/\\theta})$",
+      "Interpretar o valor esperado limitado em $u=0$ e quando $u\\to\\infty$",
+      "Relacionar o valor esperado limitado à média menos o stop-loss"
     ]
   },
   {
-    "label": "Expected payment with a deductible and a policy limit",
-    "section": "Expected payment with a deductible and a policy limit",
+    "label": "Pagamento esperado com franquia e limite de cobertura",
+    "section": "Pagamento esperado com franquia e limite de apólice",
     "subgoals": [
-      "Write the deductible-limit payment as $(X-d)_+-(X-u)_+$",
-      "Compute layer expectation $\\theta(e^{-d/\\theta}-e^{-u/\\theta})$",
-      "Check the layer value as a difference of limited expected values"
+      "Escrever o pagamento com franquia e limite como $(X-d)_+-(X-u)_+$",
+      "Calcular a esperança da camada $\\theta(e^{-d/\\theta}-e^{-u/\\theta})$",
+      "Verificar o valor da camada como diferença de valores esperados limitados"
     ]
   },
   {
-    "label": "Coinsurance share on a deductible claim",
-    "section": "Coinsurance share on a deductible claim",
+    "label": "Cota de cosseguro sobre um sinistro com franquia",
+    "section": "Participação do cosseguro em um sinistro com franquia",
     "subgoals": [
-      "Scale expected payment by coinsurance share $c$",
-      "Compute coinsurance expected payment with a deductible",
-      "Distinguish policy limit $u$ from maximum payment $u-d$"
+      "Escalar o pagamento esperado pela cota de cosseguro $c$",
+      "Calcular o pagamento esperado com cosseguro e franquia",
+      "Distinguir o limite de cobertura $u$ do pagamento máximo $u-d$"
     ]
   }
 ]

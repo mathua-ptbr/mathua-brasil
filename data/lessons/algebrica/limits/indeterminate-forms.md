@@ -1,182 +1,182 @@
-> Content sourced from [Algebrica](https://algebrica.org/indeterminate-forms/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/indeterminate-forms/), CC BY-NC 4.0
 
-## What are indeterminate forms?
+## O que são formas indeterminadas?
 
-When working with limits, we will often come across expressions like these:
+Ao trabalhar com limites, frequentemente nos deparamos com expressões como estas:
 
 \[\frac{0}{0} \qquad \frac{\infty}{\infty} \qquad 0 \cdot \infty \qquad \infty - \infty \]
 
 \[1^{\infty} \qquad 0^{0} \qquad \infty^{0} \]
 
-These are called **indeterminate forms** because the value of the limit cannot be determined just by looking at them. Different [functions](<../functions/>) can produce the same symbolic form yet lead to completely different results. In this section, we will see what these forms mean, why they are called indeterminate, and how to work with them.
+Estas são chamadas de **formas indeterminadas** porque o valor do limite não pode ser determinado apenas observando-as. [Funções](<../functions/>) diferentes podem produzir a mesma forma simbólica e ainda assim levar a resultados completamente distintos. Nesta seção, veremos o que essas formas significam, por que são chamadas de indeterminadas e como trabalhar com elas.
 
-In simple terms, an indeterminate form does not stand for a specific number. It indicates that direct substitution is not sufficient to find the limit. For example, suppose we have two functions, \(f(x)\) and \(g(x)\), both of which tend to zero as \(x\) approaches some value \(a\):
+Em termos simples, uma forma indeterminada não representa um número específico. Ela indica que a substituição direta não é suficiente para encontrar o limite. Por exemplo, suponha que temos duas funções, \(f(x)\) e \(g(x)\), ambas tendendo a zero quando \(x\) se aproxima de algum valor \(a\):
 
-\[\lim_{x \to a} f(x) = 0 \qquad \text{and} \qquad \lim_{x \to a} g(x) = 0 \]
+\[\lim_{x \to a} f(x) = 0 \qquad \text{e} \qquad \lim_{x \to a} g(x) = 0 \]
 
-If we try to find the limit of their ratio, direct substitution leads to:
+Se tentarmos encontrar o limite da razão entre elas, a substituição direta leva a:
 
 \[\lim_{x \to a} \frac{f(x)}{g(x)} \to \frac{0}{0} \]
 
-This is where the problem begins. That notation alone does not tell us how the ratio will behave. Depending on how \(f(x)\) and \(g(x)\) approach zero, the limit could be any finite number, zero, infinity, or it might not exist at all. The indeterminate form does not resolve the problem, it signals that further analysis is required.
+É aqui que o problema começa. Essa notação, por si só, não nos diz como a razão se comportará. Dependendo de como \(f(x)\) e \(g(x)\) se aproximam de zero, o limite pode ser qualquer número finito, zero, infinito, ou pode não existir. A forma indeterminada não resolve o problema, ela sinaliza que uma análise mais aprofundada é necessária.
 
 
-Prior to analyzing each form, three key considerations should be noted:
+Antes de analisar cada forma, três considerações fundamentais devem ser observadas:
 
-  * An indeterminate form does not represent a specific number.
-  * It does not signify an equality.
-  * It serves as a label describing the limiting behaviour of the involved expressions.
+  * Uma forma indeterminada não representa um número específico.
+  * Ela não significa uma igualdade.
+  * Ela serve como um rótulo que descreve o comportamento limite das expressões envolvidas.
 
 
-## The form \( \frac{0}{0} \)
+## A forma \( \frac{0}{0} \)
 
-This is the indeterminate form you will encounter most often. It usually shows up when both the numerator and denominator become zero at the same value. Often, you can simplify the expression using algebra before finding the limit. For example:
+Esta é a forma indeterminada que você encontrará com mais frequência. Ela geralmente aparece quando tanto o numerador quanto o denominador se anulam no mesmo valor. Muitas vezes, é possível simplificar a expressão usando álgebra antes de encontrar o limite. Por exemplo:
 
 \[\lim_{x \to 2} \frac{x^2 - 4}{x - 2} \]
 
-Direct substitution gives \(\dfrac{0}{0}\). Factoring the numerator, we obtain:
+A substituição direta fornece \(\dfrac{0}{0}\). Fatorando o numerador, obtemos:
 
 \[x^2 - 4 = (x - 2)(x + 2) \]
 
-so for \(x \neq 2\):
+logo, para \(x \neq 2\):
 
 \[\frac{x^2 - 4}{x - 2} = x + 2 \]
 
-Thus we obtain:
+Assim, obtemos:
 
 \[\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = 4 \]
 
-###### Once we simplify and see the underlying structure, the indeterminate form goes away. In more advanced problems, we can use [L’Hôpital’s Rule](<../hopital-rule/>) to resolve this type of limit, as long as the conditions for the rule are met.
+###### Uma vez que simplificamos e vemos a estrutura subjacente, a forma indeterminada desaparece. Em problemas mais avançados, podemos usar a [Regra de L’Hôpital](<../hopital-rule/>) para resolver esse tipo de limite, desde que as condições para a regra sejam satisfeitas.
 
-## The form \( \dfrac{\infty}{\infty} \)
+## A forma \( \dfrac{\infty}{\infty} \)
 
-This form arises when both numerator and denominator diverge. For example, consider the following limit:
+Esta forma surge quando tanto o numerador quanto o denominador divergem. Por exemplo, considere o seguinte limite:
 
 \[\lim_{x \to \infty} \frac{3x^2 + 1}{2x^2 - 5} \]
 
-Direct substitution gives \(\dfrac{\infty}{\infty}\). To resolve this, we factor out the highest power of \(x\):
+A substituição direta fornece \(\dfrac{\infty}{\infty}\). Para resolver isso, colocamos em evidência a maior potência de \(x\):
 
 \[\begin{align} \frac{3x^2 + 1}{2x^2 - 5} &= \frac{x^2(3 + 1/x^2)}{x^2(2 - 5/x^2)} \\\\[6pt] &= \frac{3 + 1/x^2}{2 - 5/x^2} \end{align} \]
 
-As \(x \to \infty\), the terms \(1/x^2\) and \(5/x^2\) vanish, so the limit becomes:
+Quando \(x \to \infty\), os termos \(1/x^2\) e \(5/x^2\) tendem a zero, então o limite se torna:
 
 \[\lim_{x \to \infty} \frac{3x^2 + 1}{2x^2 - 5} = \frac{3}{2} \]
 
-###### Once again, just looking at the symbols is not enough. The way the terms behave for large values of \(x\) determines the answer.
+###### Mais uma vez, apenas olhar para os símbolos não é suficiente. A maneira como os termos se comportam para valores grandes de \(x\) determina a resposta.
 
-## The form \( 0 \cdot \infty \)
+## A forma \( 0 \cdot \infty \)
 
-This form arises when one factor approaches zero while the other increases without bound. For example:
+Esta forma surge quando um fator se aproxima de zero enquanto o outro cresce sem limite. Por exemplo:
 
 \[\lim_{x \to 0^+} x \ln x \]
 
-As \(x\) approaches zero from the right, \(\ln x\) becomes increasingly negative, so the product takes the form \(0 \cdot (-\infty)\). To resolve this, we rewrite the expression as a ratio:
+Quando \(x\) se aproxima de zero pela direita, \(\ln x\) torna-se cada vez mais negativo, então o produto assume a forma \(0 \cdot (-\infty)\). Para resolver isso, reescrevemos a expressão como uma razão:
 
 \[x \ln x = \frac{\ln x}{1/x} \]
 
-Now, as \(x \to 0^+\) we have that:
+Agora, quando \(x \to 0^+\) temos que:
 
 \[\ln x \to -\infty \qquad \frac{1}{x} \to +\infty \]
 
-so we obtain the form \(\dfrac{-\infty}{+\infty}\), which can be resolved using asymptotic comparison or [L’Hôpital’s Rule.](<../hopital-rule/>)
+assim obtemos a forma \(\dfrac{-\infty}{+\infty}\), que pode ser resolvida usando comparação assintótica ou a [Regra de L’Hôpital.](<../hopital-rule/>)
 
-The result is:
+O resultado é:
 
 \[\lim_{x \to 0^+} x \ln x = 0 \]
 
-###### The key step is to transform the product into a quotient, which brings the problem back to a more familiar form.
+###### O passo fundamental é transformar o produto em um quociente, o que traz o problema de volta a uma forma mais familiar.
 
-## The form \( \infty - \infty \)
+## A forma \( \infty - \infty \)
 
-This form can hide how divergent quantities cancel each other out. For example, consider the following limit:
+Esta forma pode esconder como quantidades divergentes se cancelam mutuamente. Por exemplo, considere o seguinte limite:
 
 \[\lim_{x \to \infty} \left( \sqrt{x^2 + x} - x \right) \]
 
-Both terms grow without bound, which gives the form \(\infty - \infty\). To resolve this, we rationalise the expression by multiplying and dividing by the conjugate:
+Ambos os termos crescem sem limite, o que fornece a forma \(\infty - \infty\). Para resolver isso, racionalizamos a expressão multiplicando e dividindo pelo conjugado:
 
 \[\begin{align} \sqrt{x^2 + x} - x &= \frac{\left(\sqrt{x^2 + x} - x\right)\left(\sqrt{x^2 + x} + x\right)}{\sqrt{x^2 + x} + x} \\\\[6pt] &= \frac{x^2 + x - x^2}{\sqrt{x^2 + x} + x} \\\\[6pt] &= \frac{x}{\sqrt{x^2 + x} + x} \end{align} \]
 
-Next, we factor \(x\) from the denominator:
+Em seguida, colocamos \(x\) em evidência no denominador:
 
 \[\begin{align} \frac{x}{\sqrt{x^2 + x} + x} &= \frac{x}{x\left(\sqrt{1 + 1/x} + 1\right)} \\\ &= \frac{1}{\sqrt{1 + 1/x} + 1} \end{align} \]
 
-Taking the limit as \(x \to \infty\):
+Tomando o limite quando \(x \to \infty\):
 
 \[\lim_{x \to \infty} \frac{1}{\sqrt{1 + 1/x} + 1} = \frac{1}{\sqrt{1} + 1} = \frac{1}{2} \]
 
-###### After simplifying, the apparent divergence disappears and the limit turns out to be finite.
+###### Após a simplificação, a aparente divergência desaparece e o limite acaba sendo finito.
 
-## Rationale for using the conjugate
+## Justificativa para o uso do conjugado
 
-In the analysis of the form \(\infty - \infty\), the conjugate is employed, an expression identical to the original except that the sign between its terms is reversed. The rationale for this approach is examined below. Consider the limit:
+Na análise da forma \(\infty - \infty\), emprega-se o conjugado, uma expressão idêntica à original, exceto que o sinal entre seus termos é invertido. A justificativa para essa abordagem é examinada a seguir. Considere o limite:
 
 \[\lim_{x \to \infty} \left(\sqrt{x^2 + 2x + 3} - x\right) \]
 
-Both terms increase without bound; thus, direct substitution results in the indeterminate form \(\infty - \infty\). The primary issue is not divergence itself, but rather that the two quantities grow at the same leading order. Their subtraction conceals a potential cancellation of dominant terms. If the expression remains unaltered, it is not possible to determine what remains after the dominant components offset each other. Multiplying and dividing by the conjugate makes this cancellation explicit:
+Ambos os termos aumentam sem limite; assim, a substituição direta resulta na forma indeterminada \(\infty - \infty\). A questão principal não é a divergência em si, mas o fato de que as duas quantidades crescem na mesma ordem dominante. A subtração entre elas oculta um possível cancelamento dos termos dominantes. Se a expressão permanecer inalterada, não é possível determinar o que resta após os componentes dominantes se compensarem. Multiplicar e dividir pelo conjugado torna esse cancelamento explícito:
 
 \[\begin{align} \frac{\left(\sqrt{x^2 + 2x + 3} - x\right)\left(\sqrt{x^2 + 2x + 3} + x\right)}{\sqrt{x^2 + 2x + 3} + x} &= \frac{x^2 + 2x + 3 - x^2}{\sqrt{x^2 + 2x + 3} + x} \\\\[6pt] &= \frac{2x + 3}{\sqrt{x^2 + 2x + 3} + x} \end{align} \]
 
-The original difference is now expressed as a quotient. The leading term \(x^2\) is eliminated, and the remaining expression can be further analysed by factoring \(x\) from both numerator and denominator:
+A diferença original agora está expressa como um quociente. O termo dominante \(x^2\) é eliminado, e a expressão restante pode ser analisada mais a fundo colocando \(x\) em evidência tanto no numerador quanto no denominador:
 
 \[\begin{align} \frac{2x + 3}{\sqrt{x^2 + 2x + 3} + x} &= \frac{x\left(2 + 3/x\right)}{x\left(\sqrt{1 + 2/x + 3/x^2} + 1\right)} \\\\[6pt] &= \frac{2 + 3/x}{\sqrt{1 + 2/x + 3/x^2} + 1} \end{align} \]
 
-As \(x \to \infty\), the terms \(3/x\), \(2/x\) and \(3/x^2\) all approach zero, and the limit simplifies to:
+Quando \(x \to \infty\), os termos \(3/x\), \(2/x\) e \(3/x^2\) tendem a zero, e o limite se simplifica para:
 
 \[\lim_{x \to \infty} \left(\sqrt{x^2 + 2x + 3} - x\right) = \frac{2}{1 + 1} = 1 \]
 
-###### The use of the conjugate exposes the cancellation of dominant terms and reveals the true order of growth of the expression. The leading \(x^2\) terms cancel, and the behaviour is governed by lower-order terms. This perspective connects naturally with [Big O](<../big-o-notation/>) and [little-o](<../little-o-notation/>) notation, where limits are understood by comparing relative growth rates.
+###### O uso do conjugado expõe o cancelamento dos termos dominantes e revela a verdadeira ordem de crescimento da expressão. Os termos dominantes \(x^2\) se cancelam, e o comportamento é governado por termos de ordem inferior. Essa perspectiva se conecta naturalmente com a notação [Big O](<../big-o-notation/>) e [little-o](<../little-o-notation/>), em que os limites são compreendidos comparando taxas de crescimento relativas.
 
-## Exponential indeterminate forms
+## Formas indeterminadas exponenciais
 
-When working with limits that involve exponential expressions, three additional indeterminate forms can appear:
+Ao trabalhar com limites que envolvem expressões exponenciais, três formas indeterminadas adicionais podem aparecer:
 
 \[1^{\infty} \qquad 0^{0} \qquad \infty^{0} \]
 
-These arise in expressions of the form:
+Estas surgem em expressões da forma:
 
 \[\lim_{x \to a} F(x)^{G(x)} \]
 
-where base and exponent behave in conflicting ways. As with the other indeterminate forms, the symbolic appearance alone is not enough to determine the outcome. To handle these cases, we use the logarithmic transformation. Taking the [logarithm](<../logarithms/>) converts the exponential structure into a product, which can then be rewritten as a ratio and resolved using methods such as L’Hôpital’s Rule. The procedure is as follows. Suppose we want to compute:
+em que a base e o expoente se comportam de maneiras conflitantes. Como nas outras formas indeterminadas, a aparência simbólica por si só não é suficiente para determinar o resultado. Para lidar com esses casos, usamos a transformação logarítmica. Tomar o [logaritmo](<../logarithms/>) converte a estrutura exponencial em um produto, que pode então ser reescrito como uma razão e resolvido usando métodos como a Regra de L’Hôpital. O procedimento é o seguinte. Suponha que queremos calcular:
 
 \[L = \lim_{x \to a} F(x)^{G(x)} \]
 
-Taking the natural logarithm of both sides we obtain:
+Tomando o logaritmo natural de ambos os lados, obtemos:
 
 \[\ln L = \lim_{x \to a} G(x) \ln F(x) \]
 
-This reduces the problem to a limit of the form \(0 \cdot \infty\) or \(\dfrac{0}{0}\), both of which we already know how to handle. Once \(\ln L\) is found, we recover the original limit as \(L = e^{\ln L}\). As a concrete example, consider:
+Isso reduz o problema a um limite da forma \(0 \cdot \infty\) ou \(\dfrac{0}{0}\), ambos os quais já sabemos como tratar. Uma vez encontrado \(\ln L\), recuperamos o limite original como \(L = e^{\ln L}\). Como exemplo concreto, considere:
 
 \[\lim_{x \to 0} (1 + x)^{1/x} \]
 
-This has the form \(1^{\infty}\). Setting \(L\) equal to the limit and taking the logarithm:
+Este tem a forma \(1^{\infty}\). Igualando \(L\) ao limite e tomando o logaritmo:
 
 \[\ln L = \lim_{x \to 0} \frac{\ln(1 + x)}{x} \]
 
-This is now a \(\dfrac{0}{0}\) form. Applying L’Hôpital’s Rule, we differentiate numerator and denominator separately:
+Esta agora é uma forma \(\dfrac{0}{0}\). Aplicando a Regra de L’Hôpital, derivamos o numerador e o denominador separadamente:
 
 \[\lim_{x \to 0} \frac{\ln(1 + x)}{x} = \lim_{x \to 0} \frac{1/(1+x)}{1} = 1 \]
 
-Therefore we obtain:
+Portanto, obtemos:
 
 \[L = e^{1} = e \]
 
-###### The exponential form contains a hidden quotient structure. Applying a logarithmic transformation makes this structure easier to see.
+###### A forma exponencial contém uma estrutura de quociente oculta. Aplicar uma transformação logarítmica torna essa estrutura mais fácil de ver.
 
-All seven indeterminate forms share a fundamental limitation: the symbolic expression alone does not determine the value of the limit. The critical factor is always the relative rate at which the quantities involved grow or diminish. Recognising the indeterminate form is only the initial step, determining the limit requires a closer analysis of the functions involved.
+Todas as sete formas indeterminadas compartilham uma limitação fundamental: a expressão simbólica por si só não determina o valor do limite. O fator crítico é sempre a taxa relativa com que as quantidades envolvidas crescem ou diminuem. Reconhecer a forma indeterminada é apenas o passo inicial; determinar o limite exige uma análise mais detalhada das funções envolvidas.
 
-## Structural reduction of indeterminate forms
+## Redução estrutural de formas indeterminadas
 
 |   
 ---|---  
-\[\dfrac{0}{0}\]| Factor and simplify, or apply [L’Hôpital’s Rule](<../hopital-rule/>)  
-\[\dfrac{\infty}{\infty}\]| Factor out the dominant term, or apply L’Hôpital’s Rule  
-\[0 \cdot \infty\]| Rewrite as \(\dfrac{0}{1/\infty}\) or \(\dfrac{\infty}{1/0}\) to obtain \(\dfrac{0}{0}\) or \(\dfrac{\infty}{\infty}\)  
-\[\infty - \infty\]| Multiply by the conjugate, or find a common denominator  
-\[1^{\infty}\]| Take the logarithm and reduce to \(0 \cdot \infty\)  
-\[0^{0}\]| Take the logarithm and reduce to \(0 \cdot \infty\)  
-\[\infty^{0}\]| Take the logarithm and reduce to \(0 \cdot \infty\)  
+\[\dfrac{0}{0}\]| Fatorar e simplificar, ou aplicar a [Regra de L’Hôpital](<../hopital-rule/>)  
+\[\dfrac{\infty}{\infty}\]| Colocar o termo dominante em evidência, ou aplicar a Regra de L’Hôpital  
+\[0 \cdot \infty\]| Reescrever como \(\dfrac{0}{1/\infty}\) ou \(\dfrac{\infty}{1/0}\) para obter \(\dfrac{0}{0}\) ou \(\dfrac{\infty}{\infty}\)  
+\[\infty - \infty\]| Multiplicar pelo conjugado, ou encontrar um denominador comum  
+\[1^{\infty}\]| Tomar o logaritmo e reduzir a \(0 \cdot \infty\)  
+\[0^{0}\]| Tomar o logaritmo e reduzir a \(0 \cdot \infty\)  
+\[\infty^{0}\]| Tomar o logaritmo e reduzir a \(0 \cdot \infty\)  
   
-## Selected references
+## Referências selecionadas
 
   * **MIT, D.J. Kleitman**. [Indeterminate Forms and L’Hôpital’s Rule](https://math.mit.edu/~djk/18_01/chapter26/contents.html)
 

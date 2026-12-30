@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and optimization constraints",
-    "section": "Markowitz mean-variance optimization: definition and assumptions",
+    "label": "Definições e restrições de otimização",
+    "section": "Otimização média-variância de Markowitz: definição e hipóteses",
     "subgoals": [
-      "Define the mean-variance objective and state the weight-sum, return-target and risk-aversion constraints",
-      "State the positive-definite covariance and positive risk-aversion hypotheses",
-      "Write the closed-form two-asset minimum-variance weight and the single-risky-asset weight"
+      "Definir o objetivo média-variância e enunciar as restrições de soma dos pesos, meta de retorno e aversão ao risco",
+      "Enunciar as hipóteses de covariância positiva definida e de aversão ao risco positiva",
+      "Escrever a forma fechada do peso de variância mínima para dois ativos e o peso para um único ativo de risco"
     ]
   },
   {
-    "label": "First-order condition derivation",
-    "section": "Markowitz mean-variance optimization: derivation and core formulas",
+    "label": "Dedução da condição de primeira ordem",
+    "section": "Otimização média-variância de Markowitz: dedução e fórmulas centrais",
     "subgoals": [
-      "Differentiate the mean-variance objective with respect to weight and solve the first-order condition",
-      "Verify concavity of the objective using the negative variance term",
-      "Derive the two-asset minimum-variance weight by differentiating portfolio variance in w1"
+      "Derivar o objetivo média-variância em relação ao peso e resolver a condição de primeira ordem",
+      "Verificar a concavidade do objetivo usando o termo negativo da variância",
+      "Deduzir o peso de variância mínima para dois ativos derivando a variância da carteira em relação a w1"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Markowitz mean-variance optimization: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Otimização média-variância de Markowitz: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the minimum-variance weight and volatility for two uncorrelated assets",
-      "Compare minimum-variance volatility with equal-weight volatility",
-      "Check the equal-volatility and perfect-correlation boundary cases"
+      "Calcular o peso de variância mínima e a volatilidade para dois ativos não correlacionados",
+      "Comparar a volatilidade de variância mínima com a volatilidade de pesos iguais",
+      "Verificar os casos-limite de volatilidades iguais e de correlação perfeita"
     ]
   }
 ]

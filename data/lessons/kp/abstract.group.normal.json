@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: A_3 is normal in S_3",
-    "section": "Worked: A_3 is normal in S_3",
+    "label": "Resolvido: A_3 é normal em S_3",
+    "section": "Resolvido: A_3 é normal em S_3",
     "subgoals": [
-      "Conjugate a 3-cycle and track cycle type",
-      "Confirm the result stays in A_3",
-      "Invoke the index-2 shortcut"
+      "Conjugar um 3-ciclo e acompanhar o tipo de ciclo",
+      "Confirmar que o resultado permanece em A_3",
+      "Invocar o atalho do índice 2"
     ]
   },
   {
-    "label": "Worked: {e, (1 2)} is not normal in S_3",
-    "section": "Worked: {e, (1 2)} is not normal in S_3",
+    "label": "Resolvido: {e, (1 2)} não é normal em S_3",
+    "section": "Resolvido: {e, (1 2)} não é normal em S_3",
     "subgoals": [
-      "Conjugate (1 2) by (1 3)",
-      "Find (2 3) outside the set",
-      "Conclude normality fails"
+      "Conjugar (1 2) por (1 3)",
+      "Encontrar (2 3) fora do conjunto",
+      "Concluir que a normalidade falha"
     ]
   },
   {
-    "label": "Abelian shortcut",
-    "section": "Abelian shortcut",
+    "label": "Atalho para grupos abelianos",
+    "section": "Atalho para grupos abelianos",
     "subgoals": [
-      "Note ghg^-1 = h in abelian groups",
-      "Apply to every subgroup at once",
-      "Restrict attention to non-abelian groups"
+      "Observar que ghg^-1 = h em grupos abelianos",
+      "Aplicar a todos os subgrupos de uma só vez",
+      "Restringir a atenção a grupos não abelianos"
     ]
   }
 ]

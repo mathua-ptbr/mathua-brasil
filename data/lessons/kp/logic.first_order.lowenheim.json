@@ -1,29 +1,29 @@
 [
   {
-    "label": "Skolem functions and the Tarski-Vaught test",
-    "section": "Skolem functions and the Tarski-Vaught test",
+    "label": "Funções de Skolem e o teste de Tarski-Vaught",
+    "section": "Funções de Skolem e o teste de Tarski-Vaught",
     "subgoals": [
-      "Check the Tarski-Vaught witness condition on a subset of a finite or algebraic structure",
-      "Bound the size of iterated finite Skolem-closure stages from seed count and Skolem function arities",
-      "Construct explicit Skolem functions for existential formulas in ordered or algebraic structures"
+      "Verificar a condição de testemunha de Tarski-Vaught em um subconjunto de uma estrutura finita ou algébrica",
+      "Limitar o tamanho dos estágios iterados de fechamento de Skolem a partir da contagem de sementes e das aridades das funções de Skolem",
+      "Construir funções de Skolem explícitas para fórmulas existenciais em estruturas ordenadas ou algébricas"
     ]
   },
   {
-    "label": "Downward Lowenheim-Skolem theorem and cardinality bounds",
-    "section": "Downward Lowenheim-Skolem theorem and cardinality bounds",
+    "label": "Teorema de Löwenheim-Skolem descendente e cotas de cardinalidade",
+    "section": "Teorema de Löwenheim-Skolem descendente e cotas de cardinalidade",
     "subgoals": [
-      "Determine the minimum guaranteed elementary substructure cardinality from language size and seed set size",
-      "Trace the omega-stage union argument proving the Downward Lowenheim-Skolem theorem",
-      "Identify why the real algebraic numbers form a countable elementary substructure of the ordered real field"
+      "Determinar a cardinalidade mínima garantida de uma subestrutura elementar a partir do tamanho da linguagem e do tamanho do conjunto de sementes",
+      "Acompanhar o argumento da união nos estágios ômega que demonstra o teorema de Löwenheim-Skolem descendente",
+      "Identificar por que os números reais algébricos formam uma subestrutura elementar enumerável do corpo ordenado dos reais"
     ]
   },
   {
-    "label": "Upward Lowenheim-Skolem theorem and Skolem's paradox",
-    "section": "Upward Lowenheim-Skolem theorem and Skolem's paradox",
+    "label": "Teorema de Löwenheim-Skolem ascendente e o paradoxo de Skolem",
+    "section": "Teorema de Löwenheim-Skolem ascendente e o paradoxo de Skolem",
     "subgoals": [
-      "Count pairwise distinctness axioms needed to force an elementary extension of size at least k",
-      "Explain why finite structures fail the Upward Lowenheim-Skolem theorem",
-      "Resolve Skolem's paradox by distinguishing internal bijections inside a model from external bijections"
+      "Contar os axiomas de distinção dois a dois necessários para forçar uma extensão elementar de tamanho pelo menos k",
+      "Explicar por que estruturas finitas não satisfazem o teorema de Löwenheim-Skolem ascendente",
+      "Resolver o paradoxo de Skolem distinguindo bijeções internas dentro de um modelo de bijeções externas"
     ]
   }
 ]

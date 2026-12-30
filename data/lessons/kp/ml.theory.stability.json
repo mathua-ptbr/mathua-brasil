@@ -1,29 +1,29 @@
 [
   {
-    "label": "Replace-one stability",
-    "section": "Replace-one stability",
+    "label": "Estabilidade por substituição de um ponto",
+    "section": "Estabilidade de substituição de um ponto",
     "subgoals": [
-      "Replace a point",
-      "Compare outputs",
-      "Take the expectation"
+      "Substituir um ponto",
+      "Comparar as saídas",
+      "Calcular a esperança"
     ]
   },
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "A cota",
+    "section": "O limitante",
     "subgoals": [
-      "Double the parameter",
-      "Add confidence",
-      "Read the gap"
+      "Dobrar o parâmetro",
+      "Adicionar confiança",
+      "Ler a diferença"
     ]
   },
   {
-    "label": "The appeal",
-    "section": "The appeal",
+    "label": "O apelo",
+    "section": "O atrativo",
     "subgoals": [
-      "Skip the capacity",
-      "Cover any algorithm",
-      "Accept looseness"
+      "Ignorar a capacidade",
+      "Cobrir qualquer algoritmo",
+      "Aceitar a folga"
     ]
   }
 ]

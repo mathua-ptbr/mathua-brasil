@@ -1,29 +1,29 @@
 [
   {
-    "label": "Recovering the potential",
-    "section": "Recovering the potential",
+    "label": "Recuperando o potencial",
+    "section": "Recuperando o potencial",
     "subgoals": [
-      "Integrate one component",
-      "Determine the other unknown function",
-      "Write the potential with a constant"
+      "Integrar uma componente",
+      "Determinar a outra função desconhecida",
+      "Escrever o potencial com uma constante"
     ]
   },
   {
-    "label": "Using the initial condition",
-    "section": "Using the initial condition",
+    "label": "Usando a condição inicial",
+    "section": "Usando a condição inicial",
     "subgoals": [
-      "Fix the constant from one value",
-      "Evaluate the potential at a point",
-      "Connect it to a line integral"
+      "Fixar a constante a partir de um valor",
+      "Calcular o valor do potencial em um ponto",
+      "Conectá-lo a uma integral de linha"
     ]
   },
   {
-    "label": "Why the constant matters",
-    "section": "Why the constant matters",
+    "label": "Por que a constante importa",
+    "section": "Por que a constante importa",
     "subgoals": [
-      "Show it cancels in a difference",
-      "Explain why it is a convention",
-      "Keep the function single-valued"
+      "Mostrar que ela se cancela em uma diferença",
+      "Explicar por que é uma convenção",
+      "Manter a função unívoca"
     ]
   }
 ]

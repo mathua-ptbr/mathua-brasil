@@ -1,29 +1,29 @@
 [
   {
-    "label": "One coordinate at a time",
-    "section": "One coordinate at a time",
+    "label": "Uma coordenada por vez",
+    "section": "Uma coordenada por vez",
     "subgoals": [
-      "Fix the other multipliers",
-      "Maximise one variable",
-      "Update it"
+      "Fixar os outros multiplicadores",
+      "Maximizar uma variável",
+      "Atualizá-la"
     ]
   },
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Compute the unconstrained value",
-      "Clamp to the box",
-      "Check the bound"
+      "Calcular o valor irrestrito",
+      "Restringir à caixa",
+      "Verificar o limite"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Measure a sweep",
-      "Compare with a tolerance",
-      "Stop"
+      "Medir uma varredura",
+      "Comparar com uma tolerância",
+      "Parar"
     ]
   }
 ]

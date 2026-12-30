@@ -1,21 +1,21 @@
-# Stochastic gradient steps
+# Passos de gradiente estocástico
 
-Stochastic gradient descent replaces the full gradient with an unbiased estimate from one sample or a small batch. The step is noisy but cheap.
+O gradiente descendente estocástico substitui o gradiente completo por uma estimativa não viesada a partir de uma amostra ou de um pequeno lote. O passo é ruidoso, mas barato.
 
-## The update
+## A atualização
 
-The new point is the old point minus the step times the sampled gradient. The sampled gradient has the true gradient as its expectation, so the noise averages out along the trajectory.
+O novo ponto é o ponto antigo menos o passo vezes o gradiente amostrado. O gradiente amostrado tem o gradiente verdadeiro como sua esperança, de modo que o ruído se cancela ao longo da trajetória.
 
-## Step sizes
+## Tamanhos do passo
 
-A fixed step converges to a neighbourhood whose radius scales with the step and the noise. A diminishing step shrinks that radius toward zero.
+Um passo fixo converge para uma vizinhança cujo raio escala com o passo e com o ruído. Um passo decrescente encolhe esse raio em direção a zero.
 
-## What is guaranteed
+## O que é garantido
 
-With a diminishing step and bounded variance the average iterate approaches a stationary point. Convexity strengthens the rate but is not needed for stationarity.
+Com um passo decrescente e variância limitada, a média das iteradas se aproxima de um ponto estacionário. A convexidade reforça a taxa, mas não é necessária para a estacionariedade.
 
-To check your understanding, apply one sampled step, evaluate a schedule and state the stationarity target.
+Para verificar sua compreensão, aplique um passo amostrado, avalie um cronograma e declare o alvo de estacionariedade.
 
-Stochastic descent buys cheap steps with noise, and the step schedule decides how much noise remains.
+A descida estocástica troca passos baratos por ruído, e o cronograma do passo decide quanto ruído permanece.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Term-by-term differentiation",
-    "section": "Term-by-term differentiation",
+    "label": "Diferenciação termo a termo",
+    "section": "Diferenciação termo a termo",
     "subgoals": [
-      "Differentiate one term",
-      "Multiply by the exponent",
-      "Read the requested coefficient"
+      "Derivar um termo",
+      "Multiplicar pelo expoente",
+      "Ler o coeficiente pedido"
     ]
   },
   {
-    "label": "The geometric series",
-    "section": "The geometric series",
+    "label": "A série geométrica",
+    "section": "A série geométrica",
     "subgoals": [
-      "Differentiate the geometric series",
-      "Identify the squared denominator",
-      "Read the linear coefficient"
+      "Derivar a série geométrica",
+      "Identificar o denominador ao quadrado",
+      "Ler o coeficiente linear"
     ]
   },
   {
-    "label": "The even series",
-    "section": "The even series",
+    "label": "A série dos termos pares",
+    "section": "A série par",
     "subgoals": [
-      "Differentiate the even series",
-      "Keep only odd powers",
-      "Read the even coefficient"
+      "Derivar a série dos termos pares",
+      "Manter apenas as potências ímpares",
+      "Ler o coeficiente par"
     ]
   }
 ]

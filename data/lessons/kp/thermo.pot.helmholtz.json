@@ -1,29 +1,29 @@
 [
   {
-    "label": "Helmholtz free energy F = U - TS",
-    "section": "Helmholtz free energy F = U - TS",
+    "label": "Energia livre de Helmholtz F = U - TS",
+    "section": "Energia livre de Helmholtz F = U - TS",
     "subgoals": [
-      "Compute Helmholtz free energy F = U - TS and finite isothermal changes Delta F = Delta U - T Delta S",
-      "Identify F(T, V, N) as the Legendre transform of U(S, V, N) replacing S with T",
-      "Determine spontaneous direction at constant T and V from the sign of Delta F"
+      "Calcular a energia livre de Helmholtz F = U - TS e variações isotérmicas finitas Delta F = Delta U - T Delta S",
+      "Identificar F(T, V, N) como a transformada de Legendre de U(S, V, N) substituindo S por T",
+      "Determinar a direção espontânea a T e V constantes a partir do sinal de Delta F"
     ]
   },
   {
-    "label": "Maximum isothermal work from Delta F",
-    "section": "Maximum isothermal work from Delta F",
+    "label": "Trabalho isotérmico máximo a partir de Delta F",
+    "section": "Trabalho isotérmico máximo a partir de Delta F",
     "subgoals": [
-      "Apply W_max = -Delta F for a system held at constant temperature T",
-      "Evaluate Delta F = -n R T ln(V_2 / V_1) for an isothermal ideal gas expansion",
-      "Distinguish Helmholtz free energy drop from internal energy change when T Delta S != 0"
+      "Aplicar W_max = -Delta F para um sistema mantido a temperatura T constante",
+      "Calcular Delta F = -n R T ln(V_2 / V_1) para uma expansão isotérmica de gás ideal",
+      "Distinguir a queda da energia livre de Helmholtz da variação da energia interna quando T Delta S != 0"
     ]
   },
   {
-    "label": "Pressure and entropy from partial derivatives of F",
-    "section": "Pressure and entropy from partial derivatives of F",
+    "label": "Pressão e entropia a partir das derivadas parciais de F",
+    "section": "Pressão e entropia a partir das derivadas parciais de F",
     "subgoals": [
-      "Extract S = -(dF/dT)_{V,N} and P = -(dF/dV)_{T,N} from dF = -S dT - P dV + mu dN",
-      "Recover internal energy via the Gibbs-Helmholtz relation U = F - T(dF/dT)_V",
-      "Verify dimensional consistency of F, S and P derivatives"
+      "Extrair S = -(dF/dT)_{V,N} e P = -(dF/dV)_{T,N} de dF = -S dT - P dV + mu dN",
+      "Recuperar a energia interna pela relação de Gibbs-Helmholtz U = F - T(dF/dT)_V",
+      "Verificar a consistência dimensional das derivadas de F, S e P"
     ]
   }
 ]

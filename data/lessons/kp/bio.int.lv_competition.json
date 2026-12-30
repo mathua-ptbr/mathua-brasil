@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lotka-Volterra competition equations",
-    "section": "Lotka-Volterra competition equations",
+    "label": "Equações de competição de Lotka-Volterra",
+    "section": "Equações da competição de Lotka-Volterra",
     "subgoals": [
-      "Write the two competition equations and their per-capita rates",
-      "Draw the isoclines for species 1 and species 2",
-      "Determine the sign of each growth rate in each region of the phase plane"
+      "Escrever as duas equações de competição e suas taxas per capita",
+      "Traçar as isoclinas para a espécie 1 e a espécie 2",
+      "Determinar o sinal de cada taxa de crescimento em cada região do plano de fase"
     ]
   },
   {
-    "label": "Nullclines and coexistence criteria",
-    "section": "Nullclines and coexistence criteria",
+    "label": "Nuliclinas e critérios de coexistência",
+    "section": "Nulclinas e critérios de coexistência",
     "subgoals": [
-      "Solve the isocline pair for coexistence N1* and N2*",
-      "Translate the coexistence inequalities into biological competition language",
-      "Recognize the degenerate case alpha12 alpha21 = 1"
+      "Resolver o par de isoclinas para a coexistência N1* e N2*",
+      "Traduzir as desigualdades de coexistência para a linguagem biológica da competição",
+      "Reconhecer o caso degenerado alpha12 alpha21 = 1"
     ]
   },
   {
-    "label": "Competitive exclusion and invasion fitness",
-    "section": "Competitive exclusion and invasion fitness",
+    "label": "Exclusão competitiva e aptidão de invasão",
+    "section": "Exclusão competitiva e aptidão de invasão",
     "subgoals": [
-      "Compute invasion growth rate of a rare species at a resident carrying capacity",
-      "Decide exclusion direction from the two invasion inequalities",
-      "Explain why carrying capacity alone does not determine the winner"
+      "Calcular a taxa de crescimento de invasão de uma espécie rara na capacidade de suporte da espécie residente",
+      "Decidir a direção da exclusão a partir das duas desigualdades de invasão",
+      "Explicar por que a capacidade de suporte sozinha não determina o vencedor"
     ]
   }
 ]

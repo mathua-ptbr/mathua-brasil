@@ -1,21 +1,21 @@
-# Local fields
+# Corpos locais
 
-A local field is complete with respect to a discrete valuation and has a finite residue field. Its extensions are described by ramification and residue degree.
+Um corpo local é completo em relação a uma valoração discreta e tem corpo residual finito. Suas extensões são descritas por ramificação e grau residual.
 
-## Definition
+## Definição
 
-A local field carries a discrete valuation, is complete in that valuation and has a finite residue field.
+Um corpo local carrega uma valoração discreta, é completo nessa valoração e tem corpo residual finito.
 
-## Ramification
+## Ramificação
 
-The degree of an extension factors as the product of the ramification index and the residue degree.
+O grau de uma extensão se fatora como o produto do índice de ramificação pelo grau residual.
 
-## Residue field
+## Corpo residual
 
-The residue field is finite, with size a prime power.
+O corpo residual é finito, com tamanho igual a uma potência de primo.
 
-To check your understanding, find the valuation, compute e and take the quotient.
+Para verificar seu entendimento, encontre a valoração, calcule e e tome o quociente.
 
-Local fields package arithmetic into a valuation and a residue field.
+Corpos locais empacotam a aritmética em uma valoração e um corpo residual.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

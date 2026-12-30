@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Resolve the module",
-      "Apply the functor",
-      "Take homology"
+      "Resolver o módulo",
+      "Aplicar o funtor",
+      "Tomar a homologia"
     ]
   },
   {
-    "label": "Vanishing",
-    "section": "Vanishing",
+    "label": "Anulamento",
+    "section": "Anulamento",
     "subgoals": [
-      "Find the dimension",
-      "Check the range",
-      "Confirm zero"
+      "Encontrar a dimensão",
+      "Verificar o intervalo",
+      "Confirmar o zero"
     ]
   },
   {
-    "label": "Length",
-    "section": "Length",
+    "label": "Comprimento",
+    "section": "Comprimento",
     "subgoals": [
-      "Count the terms",
-      "Index from zero",
-      "Include the original functor"
+      "Contar os termos",
+      "Indexar a partir de zero",
+      "Incluir o funtor original"
     ]
   }
 ]

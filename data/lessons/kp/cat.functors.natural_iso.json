@@ -1,29 +1,29 @@
 [
   {
-    "label": "Natural isomorphisms have invertible components",
-    "section": "Natural isomorphisms have invertible components",
+    "label": "Isomorfismos naturais têm componentes invertíveis",
+    "section": "Isomorfismos naturais têm componentes invertíveis",
     "subgoals": [
-      "State the definition and hypotheses in natural isomorphisms have invertible components",
-      "Compute the finite count or construction in natural isomorphisms have invertible components",
-      "Test a boundary case or counterexample for natural isomorphisms have invertible components"
+      "Enunciar a definição e as hipóteses em isomorfismos naturais têm componentes invertíveis",
+      "Calcular a contagem finita ou a construção em isomorfismos naturais têm componentes invertíveis",
+      "Testar um caso limite ou contraexemplo para isomorfismos naturais têm componentes invertíveis"
     ]
   },
   {
-    "label": "Natural isomorphisms into thin categories",
-    "section": "Natural isomorphisms into thin categories",
+    "label": "Isomorfismos naturais em categorias finas",
+    "section": "Isomorfismos naturais em categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in natural isomorphisms into thin categories",
-      "Compute the finite count or construction in natural isomorphisms into thin categories",
-      "Test a boundary case or counterexample for natural isomorphisms into thin categories"
+      "Enunciar a definição e as hipóteses em isomorfismos naturais em categorias finas",
+      "Calcular a contagem finita ou a construção em isomorfismos naturais em categorias finas",
+      "Testar um caso limite ou contraexemplo para isomorfismos naturais em categorias finas"
     ]
   },
   {
-    "label": "Natural isomorphisms of representable functors",
-    "section": "Natural isomorphisms of representable functors",
+    "label": "Isomorfismos naturais de funtores representáveis",
+    "section": "Isomorfismos naturais de funtores representáveis",
     "subgoals": [
-      "State the definition and hypotheses in natural isomorphisms of representable functors",
-      "Compute the finite count or construction in natural isomorphisms of representable functors",
-      "Test a boundary case or counterexample for natural isomorphisms of representable functors"
+      "Enunciar a definição e as hipóteses em isomorfismos naturais de funtores representáveis",
+      "Calcular a contagem finita ou a construção em isomorfismos naturais de funtores representáveis",
+      "Testar um caso limite ou contraexemplo para isomorfismos naturais de funtores representáveis"
     ]
   }
 ]

@@ -1,43 +1,43 @@
-# Social choice rules and Condorcet paradox
+# Regras de escolha social e paradoxo de Condorcet
 
-Social choice theory studies how individual preferences are aggregated into a collective decision. A social welfare function ranks alternatives for every profile of individual rankings, while a social choice function selects a single alternative. Majority voting is intuitive but can cycle: the Condorcet paradox shows that pairwise majority preference may be intransitive even when every voter is perfectly rational.
+A teoria da escolha social estuda como as preferências individuais são agregadas em uma decisão coletiva. Uma função de bem-estar social ordena as alternativas para cada perfil de ordenações individuais, enquanto uma função de escolha social seleciona uma única alternativa. A votação por maioria é intuitiva, mas pode entrar em ciclos: o paradoxo de Condorcet mostra que a preferência majoritária par a par pode ser intransitiva mesmo quando cada eleitor é perfeitamente racional.
 
-## Pairwise majority contests
+## Disputas majoritárias par a par
 
-With $m$ alternatives there are $\binom{m}{2}=m(m-1)/2$ unordered pairs to compare by majority rule. For example with $m=4$ alternatives there are 6 pairwise contests: each of the four alternatives is compared with the other three but each comparison is counted once. A Condorcet winner is an alternative that beats every other alternative in pairwise majority voting. A Condorcet cycle occurs when the pairwise majority relation has a directed cycle such as $A\succ B\succ C\succ A$.
+Com $m$ alternativas, há $\binom{m}{2}=m(m-1)/2$ pares não ordenados a comparar pela regra da maioria. Por exemplo, com $m=4$ alternativas há 6 disputas par a par: cada uma das quatro alternativas é comparada com as outras três, mas cada comparação é contada uma única vez. Um vencedor de Condorcet é uma alternativa que vence todas as outras alternativas na votação majoritária par a par. Um ciclo de Condorcet ocorre quando a relação majoritária par a par tem um ciclo direcionado como $A\succ B\succ C\succ A$.
 
-## Borda count and positional scoring
+## Contagem de Borda e pontuação posicional
 
-In a Borda count election with $m$ candidates, each voter awards $m-1$ points for first place, $m-2$ for second and so on down to 0 for last. The candidate ranked at position $r$ from the top receives
+Em uma eleição por contagem de Borda com $m$ candidatos, cada eleitor atribui $m-1$ pontos ao primeiro lugar, $m-2$ ao segundo e assim por diante até 0 para o último. O candidato classificado na posição $r$ a partir do topo recebe
 $$m-r$$
-points from that voter. For example with $m=5$ candidates the ranks receive 4,3,2,1,0 points, so the candidate ranked $r=2$ receives $5-2=3$ points. Summing over voters gives each candidate a Borda score and the highest score wins. Borda can select a different winner from plurality or pairwise majority.
+pontos daquele eleitor. Por exemplo, com $m=5$ candidatos, as posições recebem 4,3,2,1,0 pontos, de modo que o candidato classificado em $r=2$ recebe $5-2=3$ pontos. Somando sobre os eleitores, obtém-se a pontuação de Borda de cada candidato, e o maior escore vence. A contagem de Borda pode selecionar um vencedor diferente da pluralidade ou da maioria par a par.
 
-## Condorcet margins from a preference profile
+## Margens de Condorcet a partir de um perfil de preferências
 
-Suppose a three-alternative profile has $a$ percent ranking $A\succ B\succ C$, $b$ percent ranking $B\succ C\succ A$ and $c$ percent ranking $C\succ A\succ B$, with $a+b+c=100$. In a pairwise contest between $A$ and $B$, voters of the first and third types prefer $A$ to $B$, while voters of the second type prefer $B$ to $A$. Thus $A$'s majority margin over $B$ is
+Suponha que um perfil com três alternativas tenha $a$ por cento classificando $A\succ B\succ C$, $b$ por cento classificando $B\succ C\succ A$ e $c$ por cento classificando $C\succ A\succ B$, com $a+b+c=100$. Em uma disputa par a par entre $A$ e $B$, os eleitores do primeiro e do terceiro tipos preferem $A$ a $B$, enquanto os eleitores do segundo tipo preferem $B$ a $A$. Assim, a margem majoritária de $A$ sobre $B$ é
 $$(a+c)-b.$$
-For example with $a=40$, $b=35$ and $c=25$, $A$ beats $B$ by $40+25-35=30$ percentage points. This profile is a Condorcet cycle: $A$ beats $B$, $B$ beats $C$ and $C$ beats $A$.
+Por exemplo, com $a=40$, $b=35$ e $c=25$, $A$ vence $B$ por $40+25-35=30$ pontos percentuais. Esse perfil é um ciclo de Condorcet: $A$ vence $B$, $B$ vence $C$ e $C$ vence $A$.
 
-## Definition
+## Definição
 
-Let $N$ be a finite set of voters and $X$ a finite set of at least two alternatives. Each voter $i$ has a strict preference relation $\succ_i$ on $X$. A profile is a tuple $(\succ_i)_{i\in N}$. A social welfare function maps each profile to a weak or strict ordering of $X$; a social choice function maps each profile to a winning alternative. Majority rule declares $x\succ_M y$ if more voters rank $x$ above $y$ than rank $y$ above $x$. A Condorcet winner is an alternative defeating every other alternative under majority rule.
+Seja $N$ um conjunto finito de eleitores e $X$ um conjunto finito de pelo menos duas alternativas. Cada eleitor $i$ tem uma relação de preferência estrita $\succ_i$ sobre $X$. Um perfil é uma tupla $(\succ_i)_{i\in N}$. Uma função de bem-estar social associa cada perfil a uma ordenação fraca ou estrita de $X$; uma função de escolha social associa cada perfil a uma alternativa vencedora. A regra da maioria declara $x\succ_M y$ se mais eleitores classificam $x$ acima de $y$ do que classificam $y$ acima de $x$. Um vencedor de Condorcet é uma alternativa que derrota todas as outras alternativas sob a regra da maioria.
 
-## Derivation
+## Dedução
 
-For any pair of alternatives the voters split into those preferring the first, those preferring the second and possibly indifferent voters if weak preferences are allowed. With strict preferences and no ties in the count, the majority winner is the one with more than half the votes. In the three-type cyclic profile, count $A$ versus $B$: types 1 and 3 put $A$ above $B$ and type 2 puts $B$ above $A$, so support for $A$ is $a+c$ and support for $B$ is $b$, giving margin $a+c-b$. Doing the same for $B$ versus $C$ gives $b+a-c$ and for $C$ versus $A$ gives $c+b-a$. When each of $a,b,c$ is less than 50 and sums to 100, these margins can all be positive, producing the cycle $A\succ_M B\succ_M C\succ_M A$.
+Para qualquer par de alternativas, os eleitores se dividem entre os que preferem a primeira, os que preferem a segunda e, possivelmente, eleitores indiferentes, se preferências fracas forem permitidas. Com preferências estritas e sem empates na contagem, o vencedor majoritário é aquele com mais da metade dos votos. No perfil cíclico de três tipos, conte $A$ contra $B$: os tipos 1 e 3 colocam $A$ acima de $B$ e o tipo 2 coloca $B$ acima de $A$, então o apoio a $A$ é $a+c$ e o apoio a $B$ é $b$, dando margem $a+c-b$. Fazendo o mesmo para $B$ contra $C$, obtém-se $b+a-c$, e para $C$ contra $A$, obtém-se $c+b-a$. Quando cada um de $a,b,c$ é menor que 50 e a soma é 100, essas margens podem ser todas positivas, produzindo o ciclo $A\succ_M B\succ_M C\succ_M A$.
 
-## Worked example
+## Exemplo resolvido
 
-Voters divide into three types with percentages 40, 35 and 25 as in the cyclic profile. For $A$ versus $B$, supporters of $A$ are types 1 and 3 with total 65 percent and supporters of $B$ are type 2 with 35 percent, so the margin is 30 points. For $B$ versus $C$, types 2 and 1 support $B$ with 75 percent against $C$ with 25 percent, margin 50 points. For $C$ versus $A$, types 3 and 2 support $C$ with 60 percent against $A$ with 40 percent, margin 20 points. Thus $A$ beats $B$ by 30, $B$ beats $C$ by 50 and $C$ beats $A$ by 20: a Condorcet cycle.
+Os eleitores se dividem em três tipos com percentuais 40, 35 e 25, como no perfil cíclico. Para $A$ contra $B$, os apoiadores de $A$ são os tipos 1 e 3, com total de 65 por cento, e os apoiadores de $B$ são o tipo 2, com 35 por cento, então a margem é de 30 pontos. Para $B$ contra $C$, os tipos 2 e 1 apoiam $B$ com 75 por cento contra $C$ com 25 por cento, margem de 50 pontos. Para $C$ contra $A$, os tipos 3 e 2 apoiam $C$ com 60 por cento contra $A$ com 40 por cento, margem de 20 pontos. Assim, $A$ vence $B$ por 30, $B$ vence $C$ por 50 e $C$ vence $A$ por 20: um ciclo de Condorcet.
 
-## Counterexample
+## Contraexemplo
 
-Majority rule need not be transitive, as the cyclic profile demonstrates. Pairwise majority can produce $A\succ_M B$, $B\succ_M C$ and $C\succ_M A$ with no Condorcet winner. A different voting rule, such as plurality or Borda count, can still select a unique alternative on the same profile, showing that the aggregation rule matters and cannot be reduced to pairwise majority without loss of information.
+A regra da maioria não precisa ser transitiva, como demonstra o perfil cíclico. A maioria par a par pode produzir $A\succ_M B$, $B\succ_M C$ e $C\succ_M A$ sem nenhum vencedor de Condorcet. Uma regra de votação diferente, como a pluralidade ou a contagem de Borda, ainda pode selecionar uma alternativa única no mesmo perfil, mostrando que a regra de agregação importa e não pode ser reduzida à maioria par a par sem perda de informação.
 
-### Common mistake
+### Erro comum
 
-Students sometimes count a pairwise comparison as two ordered contests or forget that cyclic voters can support a candidate in one pairwise race and its opponent in another. Count each unordered pair once and tally support for each side across all voter types carefully.
+Os estudantes às vezes contam uma comparação par a par como duas disputas ordenadas ou esquecem que eleitores cíclicos podem apoiar um candidato em uma disputa par a par e seu oponente em outra. Conte cada par não ordenado uma única vez e some o apoio de cada lado em todos os tipos de eleitores com cuidado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Normal-form games and payoff matrices. It provides the foundation for Arrow's impossibility theorem.
+Esta aula se baseia em Jogos na forma normal e matrizes de pagamento. Ela fornece a base para o teorema da impossibilidade de Arrow.

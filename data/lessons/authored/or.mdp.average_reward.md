@@ -1,54 +1,54 @@
-# Average-reward MDPs and relative value iteration
+# MDPs de recompensa média e iteração de valor relativo
 
-Average-reward Markov decision processes optimize long-run reward per period rather than discounted total reward. When rewards are repeatedly earned forever, discounting may vanish in the long run and the relevant objective is the limiting average reward. The average-reward optimality equation introduces a scalar gain $g$ and a relative value function $h$ defined only up to an additive constant, leading to relative value iteration.
+Processos de decisão de Markov de recompensa média otimizam a recompensa de longo prazo por período em vez da recompensa total descontada. Quando as recompensas são obtidas repetidamente para sempre, o desconto pode desaparecer no longo prazo e o objetivo relevante é a recompensa média limite. A equação de otimalidade de recompensa média introduz um ganho escalar $g$ e uma função de valor relativo $h$ definida apenas a menos de uma constante aditiva, levando à iteração de valor relativo.
 
-## Definition and notation
+## Definição e notação
 
-For an MDP with states $S$, actions $A(s)$, transitions $P(s' \mid s,a)$ and rewards $r(s,a)$, the average reward of a stationary policy $\pi$ starting at state $s$ is
+Para um MDP com estados $S$, ações $A(s)$, transições $P(s' \mid s,a)$ e recompensas $r(s,a)$, a recompensa média de uma política estacionária $\pi$ partindo do estado $s$ é
 $$g^\pi(s) = \lim_{T \to \infty} \frac{1}{T} \mathbb{E}_\pi\left[\sum_{t=0}^{T-1} r(S_t, A_t) \mid S_0 = s\right],$$
-when the limit exists. For an irreducible unichain under policy $\pi$, the gain $g^\pi$ is independent of starting state and equals $\sum_s \pi_s^\pi r(s)$ where $\pi^\pi$ is the stationary distribution of the chain. For a deterministic cycle of period $L$ with rewards $r_1, \dots, r_L$, the average reward is
+quando o limite existe. Para uma cadeia unichain irredutível sob a política $\pi$, o ganho $g^\pi$ é independente do estado inicial e é igual a $\sum_s \pi_s^\pi r(s)$ onde $\pi^\pi$ é a distribuição estacionária da cadeia. Para um ciclo determinístico de período $L$ com recompensas $r_1, \dots, r_L$, a recompensa média é
 $$g = \frac{1}{L}\sum_{j=1}^{L} r_j.$$
-For a stationary distribution with probabilities $p_s$ and state rewards $r_s$, the average reward is $g = \sum_s p_s r_s$.
+Para uma distribuição estacionária com probabilidades $p_s$ e recompensas de estado $r_s$, a recompensa média é $g = \sum_s p_s r_s$.
 
-The average-reward optimality equation is
+A equação de otimalidade de recompensa média é
 $$g + h(s) = \max_{a \in A(s)} \left[ r(s,a) + \sum_{s' \in S} P(s' \mid s,a) h(s') \right],$$
-where $g$ is the optimal average reward and $h$ is the relative value function. Adding a constant $C$ to all $h(s)$ leaves the equation unchanged because transition probabilities sum to one. Relative value iteration updates
+onde $g$ é a recompensa média ótima e $h$ é a função de valor relativo. Somar uma constante $C$ a todos os $h(s)$ deixa a equação inalterada porque as probabilidades de transição somam um. A iteração de valor relativo atualiza
 $$h_{k+1}(s) = \max_a \left[ r(s,a) + \sum_{s'} P(s' \mid s,a) h_k(s') \right] - \max_a \left[ r(s_0,a) + \sum_{s'} P(s' \mid s_0,a) h_k(s') \right]$$
-using a reference state $s_0$ to remove the additive drift and gain estimates converge to $g$. The span $\max_s h(s) - \min_s h(s)$ is a stopping measure for convergence.
+usando um estado de referência $s_0$ para remover a deriva aditiva, e as estimativas de ganho convergem para $g$. A amplitude $\max_s h(s) - \min_s h(s)$ é uma medida de parada para a convergência.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The average-reward formulation assumes finite states and actions, bounded rewards and an ergodic or unichain structure so long-run average rewards exist and are independent of initial state for each stationary policy. For multichain problems, policies may have different gains in different recurrent classes, requiring more elaborate gain vectors. Relative value iteration convergence assumptions often include aperiodicity or using enhanced span contraction; pure relative value iteration can fail to converge without conditions.
+A formulação de recompensa média assume estados e ações finitos, recompensas limitadas e uma estrutura ergódica ou unichain, de modo que as recompensas médias de longo prazo existam e sejam independentes do estado inicial para cada política estacionária. Para problemas multicadeia, as políticas podem ter ganhos diferentes em diferentes classes recorrentes, exigindo vetores de ganho mais elaborados. As hipóteses de convergência da iteração de valor relativo frequentemente incluem aperiodicidade ou o uso de contração de amplitude aprimorada; a iteração de valor relativo pura pode não convergir sem essas condições.
 
-The scalar gain $g$ can be derived from the asymptotic behavior of discounted values as $\beta \to 1$. For a policy with stationary distribution $\pi$, discounted value satisfies $(1-\beta)V_\beta(s) \to g$ as $\beta \to 1$ under unichain ergodicity and the O(1) deviation from $g/(1-\beta)$ is the relative value (bias) $h(s)$ measuring transient advantage of starting in state $s$. In the Bellman equation, moving $g$ to the right gives the relative value equation.
+O ganho escalar $g$ pode ser deduzido do comportamento assintótico dos valores descontados quando $\beta \to 1$. Para uma política com distribuição estacionária $\pi$, o valor descontado satisfaz $(1-\beta)V_\beta(s) \to g$ quando $\beta \to 1$ sob ergodicidade unichain, e o desvio O(1) em relação a $g/(1-\beta)$ é o valor relativo (viés) $h(s)$, que mede a vantagem transitória de começar no estado $s$. Na equação de Bellman, mover $g$ para a direita fornece a equação de valor relativo.
 
-For a cycle, the long-run fraction of time spent in each state is $1/L$, so averaging rewards over the cycle yields $g$. For a general stationary chain, the ergodic theorem says the empirical distribution of states converges to the stationary distribution $\pi$, so the time-average reward per period converges to $\sum_s \pi_s r_s$. For a two-state chain spending fraction $p$ in state 1, the weighted formula $p r_1 + (1-p) r_2$ is direct. Relative value iteration removes the gain each iteration so iterates stay bounded; without subtraction, values drift upward by about $g$ per period. The span of $h$ measures remaining differences between states and contracts under suitable aperiodicity.
+Para um ciclo, a fração de tempo de longo prazo gasta em cada estado é $1/L$, então a média das recompensas ao longo do ciclo fornece $g$. Para uma cadeia estacionária geral, o teorema ergódico diz que a distribuição empírica dos estados converge para a distribuição estacionária $\pi$, então a recompensa média por período no tempo converge para $\sum_s \pi_s r_s$. Para uma cadeia de dois estados que passa uma fração $p$ no estado 1, a fórmula ponderada $p r_1 + (1-p) r_2$ é direta. A iteração de valor relativo remove o ganho a cada iteração, de modo que as iteradas permanecem limitadas; sem a subtração, os valores derivam para cima em cerca de $g$ por período. A amplitude de $h$ mede as diferenças restantes entre os estados e contrai sob aperiodicidade adequada.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Set an initial relative value $h_0$, for example all zeros. Compute the Bellman backup $T h_k$. Estimate gain $g_k = (T h_k)(s_0) - h_k(s_0)$ at a reference state, set $h_{k+1}(s) = (T h_k)(s) - (T h_k)(s_0)$ to keep $h_{k+1}(s_0) = 0$ and monitor span $\max h_k - \min h_k$ until the span and gain estimates are stable. Then extract greedy actions from $h$ and $g$.
+Defina um valor relativo inicial $h_0$, por exemplo, todos zeros. Calcule a atualização de Bellman $T h_k$. Estime o ganho $g_k = (T h_k)(s_0) - h_k(s_0)$ em um estado de referência, defina $h_{k+1}(s) = (T h_k)(s) - (T h_k)(s_0)$ para manter $h_{k+1}(s_0) = 0$ e monitore a amplitude $\max h_k - \min h_k$ até que a amplitude e as estimativas de ganho estejam estáveis. Em seguida, extraia as ações gulosas a partir de $h$ e $g$.
 
-Worked example. A deterministic policy cycles through three states with rewards $r_1 = 30$, $r_2 = 60$ and $r_3 = 30$. Over one cycle total reward is $30 + 60 + 30 = 120$ across 3 periods, so the long-run average reward is
-$$g = \frac{120}{3} = 40.00 \text{ per period}.$$
+Exemplo resolvido. Uma política determinística percorre ciclicamente três estados com recompensas $r_1 = 30$, $r_2 = 60$ e $r_3 = 30$. Ao longo de um ciclo, a recompensa total é $30 + 60 + 30 = 120$ em 3 períodos, então a recompensa média de longo prazo é
+$$g = \frac{120}{3} = 40,00 \text{ por período}.$$
 
-Suppose a relative value vector is $(h_1, h_2, h_3) = (20, 55, 10)$. Its maximum is 55 and its minimum is 10, so the span used to assess convergence is
+Suponha que um vetor de valor relativo seja $(h_1, h_2, h_3) = (20, 55, 10)$. Seu máximo é 55 e seu mínimo é 10, então a amplitude usada para avaliar a convergência é
 $$\operatorname{span}(h) = 55 - 10 = 45.$$
 
-For a two-state stationary chain, suppose state 1 has stationary probability $p = 60$ percent and state rewards are $r_1 = 25$ and $r_2 = 10$. Then the average reward is
-$$g = 0.60 \times 25 + 0.40 \times 10 = 15 + 4 = 19.00 \text{ per period}.$$
+Para uma cadeia estacionária de dois estados, suponha que o estado 1 tenha probabilidade estacionária $p = 60$ por cento e que as recompensas dos estados sejam $r_1 = 25$ e $r_2 = 10$. Então a recompensa média é
+$$g = 0,60 \times 25 + 0,40 \times 10 = 15 + 4 = 19,00 \text{ por período}.$$
 
-## Counterexample
+## Contraexemplo
 
-In a multichain MDP, different closed recurrent classes can have different average rewards depending on initial state. A stationary deterministic policy that enters a low-reward recurrent class from one initial state and a high-reward class from another has a state-dependent gain vector, not a single scalar $g$. The scalar optimality equation $g+h(s)=\max[r+Ph]$ can fail to have a solution with a single $g$ and one bias function across all states. Biased optimality or general multichain algorithms are needed.
+Em um MDP multicadeia, diferentes classes recorrentes fechadas podem ter recompensas médias diferentes dependendo do estado inicial. Uma política determinística estacionária que entra em uma classe recorrente de baixa recompensa a partir de um estado inicial e em uma classe de alta recompensa a partir de outro tem um vetor de ganho dependente do estado, e não um único escalar $g$. A equação de otimalidade escalar $g+h(s)=\max[r+Ph]$ pode não ter solução com um único $g$ e uma única função de viés em todos os estados. São necessários algoritmos de otimalidade com viés ou algoritmos gerais para multicadeia.
 
-A second counterexample is assuming average-reward optimal policies maximize discounted reward for every $\beta$ close to one. In multichain or periodic problems, Blackwell optimal policies may not coincide with all average-reward optimal policies and taking $\beta \to 1$ can favor policies with better transient bias even when average gain ties. Conversely, an average-reward optimal policy can be suboptimal for a finite horizon or significant discounting because transients matter.
+Um segundo contraexemplo é supor que políticas ótimas de recompensa média maximizam a recompensa descontada para todo $\beta$ próximo de um. Em problemas multicadeia ou periódicos, as políticas ótimas de Blackwell podem não coincidir com todas as políticas ótimas de recompensa média, e tomar $\beta \to 1$ pode favorecer políticas com melhor viés transitório mesmo quando o ganho médio empata. Reciprocamente, uma política ótima de recompensa média pode ser subótima para um horizonte finito ou para um desconto significativo, porque os transientes importam.
 
-## Common mistakes
+## Erros comuns
 
-Students often compute the average reward by dividing total reward by the number of distinct states when the policy is not a simple unweighted cycle or when transitions make some states more frequent. Use stationary probabilities or cycle period weighting. Another mistake forgets to subtract the gain or reference state value in relative value iteration, so the value vector grows without bound and span becomes meaningless.
+Os estudantes frequentemente calculam a recompensa média dividindo a recompensa total pelo número de estados distintos quando a política não é um ciclo simples não ponderado ou quando as transições tornam alguns estados mais frequentes. Use probabilidades estacionárias ou ponderação pelo período do ciclo. Outro erro é esquecer de subtrair o ganho ou o valor do estado de referência na iteração de valor relativo, de modo que o vetor de valores cresce sem limite e a amplitude se torna sem sentido.
 
-A frequent conceptual error treats the relative value function $h$ as unique. It is defined only up to an additive constant and normalization such as $h(s_0)=0$ is a convention, not a property. Students also confuse average reward per decision epoch with reward per unit time when holding times differ by state; semi-Markov formulations require time-weighting.
+Um erro conceitual frequente trata a função de valor relativo $h$ como única. Ela é definida apenas a menos de uma constante aditiva, e uma normalização como $h(s_0)=0$ é uma convenção, não uma propriedade. Os estudantes também confundem recompensa média por época de decisão com recompensa por unidade de tempo quando os tempos de permanência diferem por estado; formulações semi-Markov exigem ponderação pelo tempo.
 
-## Related concepts
+## Conceitos relacionados
 
-Average-reward MDPs connect to discounted MDPs through the limit $\beta \to 1$ and to policy iteration through gain-bias improvement steps. They rely on Markov chain stationary distributions and relative value iteration and they model long-run throughput, cost rates and service-system performance.
+Os MDPs de recompensa média se conectam aos MDPs descontados por meio do limite $\beta \to 1$ e à iteração de política por meio de passos de melhoria de ganho-viés. Eles dependem das distribuições estacionárias de cadeias de Markov e da iteração de valor relativo, e modelam a vazão de longo prazo, as taxas de custo e o desempenho de sistemas de atendimento.

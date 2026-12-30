@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prox of a quadratic",
-    "section": "The proximal step",
+    "label": "Proximal de uma função quadrática",
+    "section": "O passo proximal",
     "subgoals": [
-      "Add the quadratic to the distance penalty",
-      "Set the derivative to zero",
-      "Report the new point"
+      "Somar a função quadrática à penalidade de distância",
+      "Igualar a derivada a zero",
+      "Reportar o novo ponto"
     ]
   },
   {
-    "label": "Fixed point test",
-    "section": "The fixed point",
+    "label": "Teste de ponto fixo",
+    "section": "O ponto fixo",
     "subgoals": [
-      "Apply the proximal map",
-      "Compare the result with the input",
-      "Decide whether the point is stationary"
+      "Aplicar a aplicação proximal",
+      "Comparar o resultado com a entrada",
+      "Decidir se o ponto é estacionário"
     ]
   },
   {
-    "label": "Step count",
-    "section": "Choosing the step",
+    "label": "Contagem de passos",
+    "section": "Escolha do passo",
     "subgoals": [
-      "Apply the map repeatedly",
-      "Stop when the change is below the tolerance",
-      "Report the number of steps"
+      "Aplicar a aplicação repetidamente",
+      "Parar quando a variação for menor que a tolerância",
+      "Reportar o número de passos"
     ]
   }
 ]

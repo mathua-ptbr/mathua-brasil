@@ -1,19 +1,19 @@
-# Genus of a Surface
+# Gênero de uma Superfície
 
-**Genus:** For a closed orientable surface, the genus is the number of handles: the sphere has genus 0, the torus genus 1, the double torus genus 2, and so on. The Euler characteristic and the genus determine each other by $\chi = 2 - 2g$.
+**Gênero:** Para uma superfície fechada orientável, o gênero é o número de alças: a esfera tem gênero 0, o toro gênero 1, o toro duplo gênero 2, e assim por diante. A característica de Euler e o gênero determinam-se mutuamente por $\chi = 2 - 2g$.
 
-## Handles and holes
+## Alças e furos
 
-Adding a handle to a surface lowers its Euler characteristic by 2. The sphere has $\chi = 2$; attach one handle and the torus has $\chi = 0$; attach another and the double torus has $\chi = -2$. The genus counts handles, not the number of holes in the informal sense.
+Adicionar uma alça a uma superfície diminui sua característica de Euler em 2. A esfera tem $\chi = 2$; anexe uma alça e o toro tem $\chi = 0$; anexe outra e o toro duplo tem $\chi = -2$. O gênero conta alças, não o número de furos no sentido informal.
 
-## Worked: reading genus from Euler characteristic
+## Resolvido: lendo o gênero a partir da característica de Euler
 
-1. A surface with $\chi = 0$ solves $2 - 2g = 0$, so $g = 1$.
-2. A surface with $\chi = -4$ solves $2 - 2g = -4$, so $g = 3$.
-3. A surface with genus 4 has $\chi = 2 - 2(4) = -6$.
+1. Uma superfície com $\chi = 0$ resolve $2 - 2g = 0$, logo $g = 1$.
+2. Uma superfície com $\chi = -4$ resolve $2 - 2g = -4$, logo $g = 3$.
+3. Uma superfície com gênero 4 tem $\chi = 2 - 2(4) = -6$.
 
-So one number, $\chi$, carries the same information as the genus for closed orientable surfaces.
+Assim, um único número, $\chi$, carrega a mesma informação que o gênero para superfícies fechadas orientáveis.
 
-## Orientable versus non-orientable
+## Orientável versus não orientável
 
-For a closed non-orientable surface the formula becomes $\chi = 2 - k$, where $k$ is the number of crosscaps. The projective plane has $\chi = 1$ and $k = 1$; the Klein bottle has $\chi = 0$ and $k = 2$. Orientability is therefore part of the classification, not a consequence of $\chi$: the torus and the Klein bottle share $\chi = 0$.
+Para uma superfície fechada não orientável, a fórmula torna-se $\chi = 2 - k$, em que $k$ é o número de crosscaps. O plano projetivo tem $\chi = 1$ e $k = 1$; a garrafa de Klein tem $\chi = 0$ e $k = 2$. A orientabilidade é, portanto, parte da classificação, não uma consequência de $\chi$: o toro e a garrafa de Klein compartilham $\chi = 0$.

@@ -1,41 +1,41 @@
-# Binary symmetric and binary erasure channels
+# Canais binário simétrico e binário com apagamento
 
-The binary symmetric channel corrupts bits by random flips while the binary erasure channel either delivers a bit perfectly or marks it as erased. Their capacities have exact closed forms that reveal how the location of uncertainty affects reliable communication.
+O canal binário simétrico corrompe bits por meio de inversões aleatórias, enquanto o canal binário com apagamento ou entrega um bit perfeitamente ou o marca como apagado. Suas capacidades têm formas fechadas exatas que revelam como a localização da incerteza afeta a comunicação confiável.
 
-## Binary symmetric channel capacity
+## Capacidade do canal binário simétrico
 
-A binary symmetric channel with crossover probability $\epsilon\in[0,1]$ outputs the transmitted bit with probability $1-\epsilon$ and its complement with probability $\epsilon$. Its capacity in bits per use is
+Um canal binário simétrico com probabilidade de cruzamento $\epsilon\in[0,1]$ emite o bit transmitido com probabilidade $1-\epsilon$ e seu complemento com probabilidade $\epsilon$. Sua capacidade em bits por uso é
 $$C_{\mathrm{BSC}}(\epsilon)=1-h_2(\epsilon),$$
-attained by the uniform input distribution. The proof evaluates $I(X;Y)=H(Y)-H(Y\mid X)$: for any input, $H(Y\mid X)=h_2(\epsilon)$ is fixed and $H(Y)\le 1$ with equality when the output is uniform, which uniform input achieves. The capacity is zero at $\epsilon=1/2$ and approaches one as $\epsilon\to 0$ or $\epsilon\to1$.
+atingida pela distribuição de entrada uniforme. A demonstração avalia $I(X;Y)=H(Y)-H(Y\mid X)$: para qualquer entrada, $H(Y\mid X)=h_2(\epsilon)$ é fixo e $H(Y)\le 1$ com igualdade quando a saída é uniforme, o que a entrada uniforme atinge. A capacidade é zero em $\epsilon=1/2$ e tende a um quando $\epsilon\to 0$ ou $\epsilon\to1$.
 
-## Binary erasure channel capacity
+## Capacidade do canal binário com apagamento
 
-A binary erasure channel has input $\{0,1\}$ and output $\{0,1,e\}$ and erases the input symbol with probability $\epsilon$. Its capacity is
-$$C_{\mathrm{BEC}}(\epsilon)=1-\epsilon\text{ bits per use}.$$
-The uniform input gives output distribution $(1-\epsilon)/2$ on each of 0 and 1 and $\epsilon$ on the erasure symbol, giving capacity $1-\epsilon$. For the upper bound reveal the erasure positions to the receiver as genie side information; conditioned on the erasure pattern each unerased position carries at most one bit and each erased position carries no information, so the conditional mutual information is at most the expected number of unerased positions $(1-\epsilon)n$.
+Um canal binário com apagamento tem entrada $\{0,1\}$ e saída $\{0,1,e\}$ e apaga o símbolo de entrada com probabilidade $\epsilon$. Sua capacidade é
+$$C_{\mathrm{BEC}}(\epsilon)=1-\epsilon\text{ bits por uso}.$$
+A entrada uniforme dá distribuição de saída $(1-\epsilon)/2$ em cada um de 0 e 1 e $\epsilon$ no símbolo de apagamento, resultando na capacidade $1-\epsilon$. Para a cota superior, revele as posições apagadas ao receptor como informação lateral de um gênio; condicionado ao padrão de apagamento, cada posição não apagada carrega no máximo um bit e cada posição apagada não carrega informação alguma, de modo que a informação mútua condicional é no máximo o número esperado de posições não apagadas $(1-\epsilon)n$.
 
-## Comparing erasure and error channels
+## Comparando canais de apagamento e de erro
 
-Erasures are easier than errors because the receiver knows where uncertainty occurred. For the same parameter $\epsilon\in[0,1/2]$ the capacity gap is
+Apagamentos são mais fáceis do que erros porque o receptor sabe onde a incerteza ocorreu. Para o mesmo parâmetro $\epsilon\in[0,1/2]$ a diferença de capacidade é
 $$C_{\mathrm{BEC}}(\epsilon)-C_{\mathrm{BSC}}(\epsilon)=(1-\epsilon)-(1-h_2(\epsilon))=h_2(\epsilon)-\epsilon\ge 0.$$
-At $\epsilon=1/4$ the BEC delivers 0.75 bits per use while the BSC delivers 0.188722 bits per use, a gap of 0.561278 bits. At $\epsilon=1/2$ the BSC capacity is zero while the BEC still sends 0.5 bit per use.
+Em $\epsilon=1/4$ o BEC entrega 0,75 bits por uso enquanto o BSC entrega 0,188722 bits por uso, uma diferença de 0,561278 bits. Em $\epsilon=1/2$ a capacidade do BSC é zero enquanto o BEC ainda envia 0,5 bit por uso.
 
-## Derivation
+## Dedução
 
-For a binary symmetric channel with crossover $\epsilon$, $H(Y\mid X)=h_2(\epsilon)$ is independent of the input law, so $I(X;Y)=H(Y)-h_2(\epsilon)\le 1-h_2(\epsilon)$ because $H(Y)\le 1$. Uniform input makes $Y$ uniform and attains equality, giving $C_{\mathrm{BSC}}(\epsilon)=1-h_2(\epsilon)$. For the binary erasure channel, revealing the erasure positions bounds the information by $(1-\epsilon)n$ bits, and uniform input attains $C_{\mathrm{BEC}}(\epsilon)=1-\epsilon$; subtracting gives the gap $h_2(\epsilon)-\epsilon\ge 0$.
+Para um canal binário simétrico com cruzamento $\epsilon$, $H(Y\mid X)=h_2(\epsilon)$ é independente da lei de entrada, então $I(X;Y)=H(Y)-h_2(\epsilon)\le 1-h_2(\epsilon)$ porque $H(Y)\le 1$. A entrada uniforme torna $Y$ uniforme e atinge a igualdade, dando $C_{\mathrm{BSC}}(\epsilon)=1-h_2(\epsilon)$. Para o canal binário com apagamento, revelar as posições apagadas limita a informação a $(1-\epsilon)n$ bits, e a entrada uniforme atinge $C_{\mathrm{BEC}}(\epsilon)=1-\epsilon$; subtraindo, obtém-se a diferença $h_2(\epsilon)-\epsilon\ge 0$.
 
-## Worked example
+## Exemplo resolvido
 
-Take $\epsilon=1/4$. For the BSC the binary entropy is $h_2(1/4)=0.811278$ bits, so capacity is $1-0.811278=0.188722$ bits per use. For the BEC capacity is $1-1/4=0.75$ bits per use. The gap is $0.75-0.188722=0.561278$ bits. As a check, the BEC capacity formula at $\epsilon=1/2$ gives 0.5 bit per use while the BSC capacity at $\epsilon=1/2$ is $1-h_2(1/2)=0$, consistent with an output that becomes independent of the input when every bit is equally likely to flip.
+Tome $\epsilon=1/4$. Para o BSC a entropia binária é $h_2(1/4)=0,811278$ bits, então a capacidade é $1-0,811278=0,188722$ bits por uso. Para o BEC a capacidade é $1-1/4=0,75$ bits por uso. A diferença é $0,75-0,188722=0,561278$ bits. Como verificação, a fórmula da capacidade do BEC em $\epsilon=1/2$ dá 0,5 bit por uso enquanto a capacidade do BSC em $\epsilon=1/2$ é $1-h_2(1/2)=0$, consistente com uma saída que se torna independente da entrada quando todo bit tem igual probabilidade de ser invertido.
 
-## Counterexample
+## Contraexemplo
 
-The BEC capacity is not $1-h_2(\epsilon)$. At $\epsilon=1/4$ that mistaken formula would give 0.188722 bits instead of the true 0.75 bits. The erasure channel has output entropy at most $h_2(\epsilon)+(1-\epsilon)$ and its erasure symbol is deterministic given the erasure event, so the uncertainty is concentrated in a known position rather than in undetectable flips.
+A capacidade do BEC não é $1-h_2(\epsilon)$. Em $\epsilon=1/4$ essa fórmula equivocada daria 0,188722 bits em vez dos verdadeiros 0,75 bits. O canal com apagamento tem entropia de saída no máximo $h_2(\epsilon)+(1-\epsilon)$ e seu símbolo de apagamento é determinístico dado o evento de apagamento, de modo que a incerteza está concentrada em uma posição conhecida em vez de em inversões indetectáveis.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to treat erasures as errors and substitute $\epsilon$ into the BSC formula, or to apply the BEC formula to a channel where corrupted bits are not flagged. Another error is to believe capacity is negative for $\epsilon>1/2$ in the BSC; flipping the output labels reduces $\epsilon$ to $1-\epsilon$ and restores the same capacity $1-h_2(\epsilon)$.
+Um erro comum é tratar apagamentos como erros e substituir $\epsilon$ na fórmula do BSC, ou aplicar a fórmula do BEC a um canal em que os bits corrompidos não são sinalizados. Outro erro é acreditar que a capacidade é negativa para $\epsilon>1/2$ no BSC; inverter os rótulos da saída reduz $\epsilon$ a $1-\epsilon$ e restaura a mesma capacidade $1-h_2(\epsilon)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on discrete memoryless channels and leads to general channel capacity, symmetric channels and feedback invariance.
+Esta aula se baseia em canais discretos sem memória e leva à capacidade de canal geral, canais simétricos e invariância sob realimentação.

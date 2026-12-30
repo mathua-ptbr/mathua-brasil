@@ -1,52 +1,52 @@
-# Economic order quantity and square-root law
+# Quantidade econômica de pedido e lei da raiz quadrada
 
-The economic order quantity balances two competing inventory costs: every order incurs a fixed setup or ordering cost, while carrying inventory incurs a holding cost proportional to the amount stored. Ordering infrequently saves setup cost but raises average inventory, while ordering frequently does the reverse. Minimizing the sum produces the square-root law, in which the optimal lot size grows with the square root of demand.
+A quantidade econômica de pedido equilibra dois custos de estoque concorrentes: cada pedido incorre em um custo fixo de preparação ou de pedido, enquanto manter estoque incorre em um custo de armazenagem proporcional à quantidade armazenada. Pedir com pouca frequência economiza custo de preparação, mas aumenta o estoque médio, enquanto pedir com frequência faz o contrário. Minimizar a soma produz a lei da raiz quadrada, na qual o lote ótimo cresce com a raiz quadrada da demanda.
 
-## Definition and notation
+## Definição e notação
 
-Consider a single product with deterministic annual demand $D > 0$ units per year, fixed ordering cost $K > 0$ per order and holding cost $h > 0$ per unit per year. Let $Q > 0$ be the order quantity in units. Under the economic order quantity model, orders arrive instantaneously when inventory reaches zero, so the inventory level cycles linearly between $Q$ and 0. Average inventory is $Q/2$ and the number of orders per year is $D/Q$.
+Considere um único produto com demanda anual determinística $D > 0$ unidades por ano, custo fixo de pedido $K > 0$ por pedido e custo de armazenagem $h > 0$ por unidade por ano. Seja $Q > 0$ a quantidade do pedido em unidades. No modelo da quantidade econômica de pedido, os pedidos chegam instantaneamente quando o estoque atinge zero, de modo que o nível de estoque varia linearmente entre $Q$ e 0. O estoque médio é $Q/2$ e o número de pedidos por ano é $D/Q$.
 
-Total annual variable cost, excluding purchase cost, is
+O custo variável anual total, excluindo o custo de compra, é
 $$TC(Q) = K \frac{D}{Q} + h \frac{Q}{2}.$$
-The economic order quantity is
+A quantidade econômica de pedido é
 $$Q^* = \sqrt{\frac{2DK}{h}},$$
-the minimum annual ordering plus holding cost is $\sqrt{2DKh}$ and the optimal number of orders per year is $D/Q^* = \sqrt{Dh/(2K)}$.
+o custo anual mínimo de pedido mais armazenagem é $\sqrt{2DKh}$ e o número ótimo de pedidos por ano é $D/Q^* = \sqrt{Dh/(2K)}$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The model assumes deterministic constant demand, instantaneous replenishment with zero lead time or known constant lead time, no quantity discounts, no shortages or backorders, constant unit purchase price and a holding cost linear in quantity. If demand is stochastic, if orders have capacity limits or if holding cost is a percentage of item value, the formula must be adapted or replaced by a stochastic policy.
+O modelo pressupõe demanda determinística constante, reposição instantânea com prazo de entrega nulo ou prazo de entrega constante conhecido, ausência de descontos por quantidade, ausência de faltas ou pedidos em atraso, preço unitário de compra constante e custo de armazenagem linear na quantidade. Se a demanda for estocástica, se os pedidos tiverem limites de capacidade ou se o custo de armazenagem for uma porcentagem do valor do item, a fórmula deve ser adaptada ou substituída por uma política estocástica.
 
-Differentiate $TC(Q)$ with respect to $Q$:
+Derive $TC(Q)$ em relação a $Q$:
 $$TC'(Q) = -\frac{KD}{Q^2} + \frac{h}{2}.$$
-Setting the derivative to zero gives $h Q^2 = 2KD$, hence $Q^* = \sqrt{2DK/h}$. The second derivative $TC''(Q) = 2KD/Q^3$ is positive for every $Q > 0$, so this stationary point is a strict global minimum on the positive domain.
+Igualando a derivada a zero, obtém-se $h Q^2 = 2KD$, logo $Q^* = \sqrt{2DK/h}$. A segunda derivada $TC''(Q) = 2KD/Q^3$ é positiva para todo $Q > 0$, portanto esse ponto estacionário é um mínimo global estrito no domínio positivo.
 
-Substituting $Q^*$ into the two cost terms shows that at the optimum ordering cost equals holding cost:
+Substituindo $Q^*$ nos dois termos de custo, verifica-se que, no ótimo, o custo de pedido é igual ao custo de armazenagem:
 $$K\frac{D}{Q^*} = \sqrt{\frac{DKh}{2}} = h\frac{Q^*}{2}.$$
-Their sum is therefore twice either term, giving $\sqrt{2DKh}$. The square-root law follows because $Q^*$ scales as $D^{1/2}$, so quadrupling demand doubles the optimal order size rather than quadrupling it.
+A soma deles é, portanto, o dobro de cada termo, o que dá $\sqrt{2DKh}$. A lei da raiz quadrada decorre do fato de que $Q^*$ escala como $D^{1/2}$, de modo que quadruplicar a demanda dobra o tamanho ótimo do pedido em vez de quadruplicá-lo.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-To apply the model, collect annual demand $D$, ordering cost $K$ and annual unit holding cost $h$, verify they use compatible time units, compute $Q^* = \sqrt{2DK/h}$, then evaluate $TC(Q^*)$ and order frequency if needed. Check that demand and cost parameters are positive and that holding cost is expressed per unit per year, not as a fraction of price unless converted.
+Para aplicar o modelo, colete a demanda anual $D$, o custo de pedido $K$ e o custo anual de armazenagem por unidade $h$, verifique se usam unidades de tempo compatíveis, calcule $Q^* = \sqrt{2DK/h}$ e, em seguida, avalie $TC(Q^*)$ e a frequência de pedidos, se necessário. Verifique se a demanda e os parâmetros de custo são positivos e se o custo de armazenagem está expresso por unidade por ano, e não como fração do preço, a menos que seja convertido.
 
-Worked example. A distributor has annual demand $D = 1000$ units, ordering cost $K = 20$ per order and holding cost $h = 2$ per unit per year. The economic order quantity is
-$$Q^* = \sqrt{\frac{2 \times 1000 \times 20}{2}} = \sqrt{20000} \approx 141.42 \text{ units}.$$
-The minimum annual ordering plus holding cost is
-$$\sqrt{2 \times 1000 \times 20 \times 2} = \sqrt{80000} \approx 282.84.$$
-At $Q^*$, ordering cost and holding cost each equal about 141.42. The optimal order frequency is
-$$\frac{D}{Q^*} = \frac{1000}{141.42} \approx 7.07 \text{ orders per year}.$$
+Exemplo resolvido. Um distribuidor tem demanda anual $D = 1000$ unidades, custo de pedido $K = 20$ por pedido e custo de armazenagem $h = 2$ por unidade por ano. A quantidade econômica de pedido é
+$$Q^* = \sqrt{\frac{2 \times 1000 \times 20}{2}} = \sqrt{20000} \approx 141,42 \text{ unidades}.$$
+O custo anual mínimo de pedido mais armazenagem é
+$$\sqrt{2 \times 1000 \times 20 \times 2} = \sqrt{80000} \approx 282,84.$$
+Em $Q^*$, o custo de pedido e o custo de armazenagem valem cada um cerca de 141,42. A frequência ótima de pedidos é
+$$\frac{D}{Q^*} = \frac{1000}{141,42} \approx 7,07 \text{ pedidos por ano}.$$
 
-## Counterexample
+## Contraexemplo
 
-The EOQ formula assumes the cost function is smooth and convex with constant per-order cost. Suppose a supplier offers a large quantity discount with a price break at $Q = 500$ and the discount reduces unit price enough to matter. The all-units purchase cost is no longer constant, so minimizing $KD/Q + hQ/2$ alone compares costs at the wrong price. The true optimum may lie at the breakpoint 500 even though $Q^*$ is far smaller.
+A fórmula do EOQ pressupõe que a função de custo é suave e convexa, com custo por pedido constante. Suponha que um fornecedor ofereça um grande desconto por quantidade com um ponto de corte em $Q = 500$ e que o desconto reduza o preço unitário o suficiente para ser relevante. O custo de compra para todas as unidades deixa de ser constante, então minimizar apenas $KD/Q + hQ/2$ compara custos com o preço errado. O ótimo verdadeiro pode estar no ponto de corte 500, mesmo que $Q^*$ seja bem menor.
 
-A second failure occurs with lumpy or finite-horizon demand. If a firm needs exactly one machine this year and none next year, ordering the square-root quantity creates leftover inventory with no future demand. EOQ assumes a stationary infinite-horizon demand stream, so finite-horizon lot sizing requires dynamic programming instead.
+Uma segunda falha ocorre com demanda irregular ou de horizonte finito. Se uma empresa precisa de exatamente uma máquina neste ano e de nenhuma no próximo, pedir a quantidade da raiz quadrada cria estoque remanescente sem demanda futura. O EOQ pressupõe um fluxo de demanda estacionário de horizonte infinito, portanto o dimensionamento de lotes com horizonte finito exige programação dinâmica em vez disso.
 
-## Common mistakes
+## Erros comuns
 
-Students frequently mix units, using daily demand with an annual holding cost or expressing $h$ as a percentage of price without multiplying by the unit price. Another mistake forgets the square root and minimizes only ordering cost or only holding cost, which pushes $Q$ to an extreme boundary.
+Os estudantes frequentemente misturam unidades, usando demanda diária com um custo de armazenagem anual ou expressando $h$ como porcentagem do preço sem multiplicar pelo preço unitário. Outro erro esquece a raiz quadrada e minimiza apenas o custo de pedido ou apenas o custo de armazenagem, o que empurra $Q$ para um extremo da fronteira.
 
-A common algebraic error reports $(2DK/h)$ instead of its square root as the order quantity. Finally, treating $Q^*$ as the reorder point confuses order size with timing; lead time determines when to order, while EOQ determines how much to order.
+Um erro algébrico comum reporta $(2DK/h)$ em vez de sua raiz quadrada como quantidade do pedido. Por fim, tratar $Q^*$ como o ponto de pedido confunde o tamanho do pedido com o momento de pedir; o prazo de entrega determina quando pedir, enquanto o EOQ determina quanto pedir.
 
-## Related concepts
+## Conceitos relacionados
 
-EOQ is a one-variable calculus optimization problem built on derivative and second-derivative tests. It extends to the economic production quantity with finite production rates and quantity discounts and it supplies the order-quantity logic inside continuous-review $(Q,R)$ policies and multi-echelon models.
+O EOQ é um problema de otimização de cálculo de uma variável baseado nos testes da derivada e da segunda derivada. Ele se estende à quantidade econômica de produção com taxas de produção finitas e descontos por quantidade e fornece a lógica de quantidade de pedido dentro de políticas de revisão contínua $(Q,R)$ e modelos multi-echelon.

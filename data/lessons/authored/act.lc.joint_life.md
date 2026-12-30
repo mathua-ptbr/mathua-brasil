@@ -1,46 +1,46 @@
-# Joint-life and last-survivor statuses
+# Status de vida conjunta e de último sobrevivente
 
-Policies covering two or more lives depend on the survival of a joint-life status or of the last survivor. A joint-life status is alive only while all lives are alive, whereas a last-survivor status remains alive until the last life dies. Under independence, joint survival probabilities multiply and joint-life insurance and annuity values follow from a single combined survival probability.
+Apólices que cobrem duas ou mais vidas dependem da sobrevivência de um status de vida conjunta ou do último sobrevivente. Um status de vida conjunta está vivo apenas enquanto todas as vidas estão vivas, ao passo que um status de último sobrevivente permanece vivo até que a última vida morra. Sob independência, as probabilidades de sobrevivência conjunta se multiplicam, e os valores de seguro e de renda vitalícia de vida conjunta decorrem de uma única probabilidade de sobrevivência combinada.
 
-## Joint-life survival probability over t years
+## Probabilidade de sobrevivência de vida conjunta ao longo de t anos
 
-For two independent lives aged $x$ and $y$, the joint-life status $(xy)$ is alive at time $t$ only when both lives survive to $t$, so ${}_t p_{xy}={}_t p_x\,{}_t p_y$. If each life has constant annual survival $p_1$ and $p_2$, then ${}_t p_{xy}=(p_1p_2)^t$. Survival over $t$ years is $(p_1p_2)^t$; the probability that both are alive after $t=5$ years with $p_1=0.9$ and $p_2=0.8$ is $(0.72)^5=0.193492$. Independence is the key hypothesis: without it, the product ${}_t p_x{}_t p_y$ overstates or understates joint survival depending on positive or negative association of lifetimes.
+Para duas vidas independentes de idades $x$ e $y$, o status de vida conjunta $(xy)$ está vivo no tempo $t$ apenas quando ambas as vidas sobrevivem até $t$, de modo que ${}_t p_{xy}={}_t p_x\,{}_t p_y$. Se cada vida tem sobrevivência anual constante $p_1$ e $p_2$, então ${}_t p_{xy}=(p_1p_2)^t$. A sobrevivência ao longo de $t$ anos é $(p_1p_2)^t$; a probabilidade de que ambas estejam vivas após $t=5$ anos com $p_1=0,9$ e $p_2=0,8$ é $(0,72)^5=0,193492$. A independência é a hipótese fundamental: sem ela, o produto ${}_t p_x{}_t p_y$ superestima ou subestima a sobrevivência conjunta, dependendo da associação positiva ou negativa entre os tempos de vida.
 
-## Joint-life annuity-due present value
+## Valor presente da renda vitalícia antecipada de vida conjunta
 
-A joint-life annuity-due pays one unit at the start of each year while both lives are alive, so its present value is $1+\sum_{k\ge1}v^k\mathbf{1}_{K_x\ge k,K_y\ge k}$. Taking expectations gives $\ddot a_{xy}=\sum_{k\ge0}v^k\,{}_k p_{xy}=\sum_{k\ge0}v^k(p_1p_2)^k=1/(1-p_1p_2v)$ under constant survival. With $p_1=0.9$, $p_2=0.8$, $i=0.05$ and $v=20/21$, $p_1p_2v=0.72(20/21)=0.685714$, so $\ddot a_{xy}=1/0.314286=3.181818$. Joint-life annuities are smaller than single-life annuities because both lives must remain alive for each payment.
+Uma renda vitalícia antecipada de vida conjunta paga uma unidade no início de cada ano enquanto ambas as vidas estão vivas, de modo que seu valor presente é $1+\sum_{k\ge1}v^k\mathbf{1}_{K_x\ge k,K_y\ge k}$. Tomando as esperanças, obtém-se $\ddot a_{xy}=\sum_{k\ge0}v^k\,{}_k p_{xy}=\sum_{k\ge0}v^k(p_1p_2)^k=1/(1-p_1p_2v)$ sob sobrevivência constante. Com $p_1=0,9$, $p_2=0,8$, $i=0,05$ e $v=20/21$, $p_1p_2v=0,72(20/21)=0,685714$, logo $\ddot a_{xy}=1/0,314286=3,181818$. As rendas vitalícias de vida conjunta são menores que as rendas vitalícias de vida única porque ambas as vidas devem permanecer vivas para cada pagamento.
 
-## Last-survivor insurance present value
+## Valor presente do seguro de último sobrevivente
 
-A last-survivor insurance pays one unit at the end of the year of the second death. Its present value can be derived from single-life insurance values by inclusion-exclusion: the second-death time is the maximum of the two death years, so $A_{\overline{xy}}=A_x+A_y-A_{xy}^{\text{first}}$, where $A_{xy}^{\text{first}}$ is the insurance paid at the first death with present value based on $\min(K_x,K_y)$. For independent constant-survival lives, the first-death survival probability to year $k$ is $(p_1p_2)^k$, so $A_{xy}^{\text{first}}=q_j v/(1-p_jv)$ with $p_j=p_1p_2$ and $q_j=1-p_j$. With $p_1=0.9$, $p_2=0.8$, $i=0.05$, $A_x=2/3$, $A_y=0.8$ and $A_{xy}^{\text{first}}=0.848485$, giving $A_{\overline{xy}}=0.666667+0.800000-0.848485=0.618182$.
+Um seguro de último sobrevivente paga uma unidade ao final do ano da segunda morte. Seu valor presente pode ser obtido a partir dos valores de seguro de vida única por inclusão-exclusão: o instante da segunda morte é o máximo dos dois anos de morte, de modo que $A_{\overline{xy}}=A_x+A_y-A_{xy}^{\text{first}}$, em que $A_{xy}^{\text{first}}$ é o seguro pago na primeira morte, com valor presente baseado em $\min(K_x,K_y)$. Para vidas independentes com sobrevivência constante, a probabilidade de sobrevivência até a primeira morte no ano $k$ é $(p_1p_2)^k$, logo $A_{xy}^{\text{first}}=q_j v/(1-p_jv)$ com $p_j=p_1p_2$ e $q_j=1-p_j$. Com $p_1=0,9$, $p_2=0,8$, $i=0,05$, $A_x=2/3$, $A_y=0,8$ e $A_{xy}^{\text{first}}=0,848485$, obtém-se $A_{\overline{xy}}=0,666667+0,800000-0,848485=0,618182$.
 
-## Definition and notation
+## Definição e notação
 
-For two lives aged $x$ and $y$ with joint survival probabilities ${}_t p_{xy}=\Pr(T_x>t,T_y>t)$, the joint-life annuity-due is $\ddot a_{xy}=\sum_{k=0}^\infty v^k{}_k p_{xy}$, the first-death insurance is $A_{xy}^{\text{first}}=\sum_{k=0}^\infty v^{k+1}({}_k p_{xy}-{}_{k+1}p_{xy})$, and the last-survivor insurance is $A_{\overline{xy}}=A_x+A_y-A_{xy}^{\text{first}}$. If the lives are independent, ${}_t p_{xy}={}_t p_x{}_t p_y$ and under constant annual survival $p_1,p_2$ the joint survival is $(p_1p_2)^t$. All definitions require finite moments and well-defined survival probabilities.
+Para duas vidas de idades $x$ e $y$ com probabilidades de sobrevivência conjunta ${}_t p_{xy}=\Pr(T_x>t,T_y>t)$, a renda vitalícia antecipada de vida conjunta é $\ddot a_{xy}=\sum_{k=0}^\infty v^k{}_k p_{xy}$, o seguro de primeira morte é $A_{xy}^{\text{first}}=\sum_{k=0}^\infty v^{k+1}({}_k p_{xy}-{}_{k+1}p_{xy})$, e o seguro de último sobrevivente é $A_{\overline{xy}}=A_x+A_y-A_{xy}^{\text{first}}$. Se as vidas são independentes, ${}_t p_{xy}={}_t p_x{}_t p_y$ e, sob sobrevivência anual constante $p_1,p_2$, a sobrevivência conjunta é $(p_1p_2)^t$. Todas as definições exigem momentos finitos e probabilidades de sobrevivência bem definidas.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The two lives are independent unless a shared frailty or common shock is explicitly modeled.
-- Joint-life status exists while both lives are alive; last-survivor status exists while at least one life is alive.
-- Benefits and annuities are paid at the stated discrete times and depend only on the status being alive at that time.
-- Constant-survival closed forms use annual survival probabilities $p_1,p_2$ constant across years and a constant interest rate.
+- As duas vidas são independentes, a menos que uma fragilidade compartilhada ou um choque comum seja explicitamente modelado.
+- O status de vida conjunta existe enquanto ambas as vidas estão vivas; o status de último sobrevivente existe enquanto ao menos uma vida está viva.
+- Os benefícios e as rendas vitalícias são pagos nos instantes discretos indicados e dependem apenas de o status estar vivo nesse instante.
+- As formas fechadas com sobrevivência constante usam probabilidades anuais de sobrevivência $p_1,p_2$ constantes ao longo dos anos e uma taxa de juros constante.
 
-## Derivation
+## Dedução
 
-Independence gives ${}_t p_{xy}=\Pr(T_x>t,T_y>t)=\Pr(T_x>t)\Pr(T_y>t)={}_t p_x{}_t p_y$, and under constant survival this is $(p_1p_2)^t$. Summing $v^k(p_1p_2)^k$ over $k\ge0$ gives $\ddot a_{xy}=1/(1-p_1p_2v)$. For insurance, the first death occurs at the end of year $k+1$ exactly when both survive $k$ years and not both survive $k+1$ years, with probability ${}_k p_{xy}-{}_{k+1}p_{xy}=(p_1p_2)^k(1-p_1p_2)$. Discounting and summing yields $A_{xy}^{\text{first}}=(1-p_j)v/(1-p_jv)$ with $p_j=p_1p_2$. For the last survivor, the death benefit at the maximum of the two death times can be written as the sum of the two single-life benefits minus the first-death benefit by pointwise identity of indicators, giving $A_{\overline{xy}}=A_x+A_y-A_{xy}^{\text{first}}$.
+A independência fornece ${}_t p_{xy}=\Pr(T_x>t,T_y>t)=\Pr(T_x>t)\Pr(T_y>t)={}_t p_x{}_t p_y$, e sob sobrevivência constante isso é $(p_1p_2)^t$. Somando $v^k(p_1p_2)^k$ para $k\ge0$, obtém-se $\ddot a_{xy}=1/(1-p_1p_2v)$. Para o seguro, a primeira morte ocorre ao final do ano $k+1$ exatamente quando ambas sobrevivem $k$ anos e não ambas sobrevivem $k+1$ anos, com probabilidade ${}_k p_{xy}-{}_{k+1}p_{xy}=(p_1p_2)^k(1-p_1p_2)$. Descontando e somando, obtém-se $A_{xy}^{\text{first}}=(1-p_j)v/(1-p_jv)$ com $p_j=p_1p_2$. Para o último sobrevivente, o benefício por morte no máximo dos dois instantes de morte pode ser escrito como a soma dos dois benefícios de vida única menos o benefício de primeira morte, por identidade pontual dos indicadores, resultando em $A_{\overline{xy}}=A_x+A_y-A_{xy}^{\text{first}}$.
 
-## Worked example
+## Exemplo resolvido
 
-Take $p_1=0.9$, $p_2=0.8$, $i=0.05$ so $v=20/21=0.952381$ and $p_j=0.72$. The five-year joint survival probability is $(0.72)^5=0.193492$. The joint-life annuity-due is $\ddot a_{xy}=1/(1-0.72(20/21))=1/(1-0.685714)=3.181818$. Single-life values are $A_x=0.666667$ and $A_y=0.800000$, while the first-death insurance is $A_{xy}^{\text{first}}=(0.28)(0.952381)/(1-0.685714)=0.266667/0.314286=0.848485$. Hence the last-survivor insurance is $0.666667+0.800000-0.848485=0.618182$. As a check, the last-survivor value is smaller than the larger single-life value $A_y=0.8$ because it pays at the later of the two deaths, which is discounted more heavily.
+Tome $p_1=0,9$, $p_2=0,8$, $i=0,05$, de modo que $v=20/21=0,952381$ e $p_j=0,72$. A probabilidade de sobrevivência conjunta em cinco anos é $(0,72)^5=0,193492$. A renda vitalícia antecipada de vida conjunta é $\ddot a_{xy}=1/(1-0,72(20/21))=1/(1-0,685714)=3,181818$. Os valores de vida única são $A_x=0,666667$ e $A_y=0,800000$, enquanto o seguro de primeira morte é $A_{xy}^{\text{first}}=(0,28)(0,952381)/(1-0,685714)=0,266667/0,314286=0,848485$. Portanto, o seguro de último sobrevivente é $0,666667+0,800000-0,848485=0,618182$. Como verificação, o valor de último sobrevivente é menor que o maior valor de vida única $A_y=0,8$ porque paga no mais tardio dos dois óbitos, que é descontado com mais peso.
 
-## Counterexample
+## Contraexemplo
 
-Independence is essential for multiplying survival probabilities. Suppose a common fatal accident kills both lives together with probability 0.1 and otherwise both survive with probability 0.9. Then each life has marginal survival probability 0.9, but joint survival is 0.9, not $0.9^2=0.81$. Using the product formula understates joint survival and overstates joint-life annuity values. Similarly, positive selection correlation, such as spouses sharing long-lived habits, makes joint survival exceed the product of marginals.
+A independência é essencial para multiplicar as probabilidades de sobrevivência. Suponha que um acidente fatal comum mate ambas as vidas juntas com probabilidade 0,1 e, caso contrário, ambas sobrevivam com probabilidade 0,9. Então cada vida tem probabilidade marginal de sobrevivência 0,9, mas a sobrevivência conjunta é 0,9, e não $0,9^2=0,81$. Usar a fórmula do produto subestima a sobrevivência conjunta e superestima os valores da renda vitalícia de vida conjunta. De modo análogo, uma correlação de seleção positiva, como cônjuges que compartilham hábitos de longevidade, faz a sobrevivência conjunta exceder o produto das marginais.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to confuse the joint-life status $(xy)$ with the last-survivor status $(\overline{xy})$. The joint-life insurance pays at the first death, whereas the last-survivor insurance pays at the second death; writing $A_{xy}$ for the last-survivor value leads to using the wrong survival probabilities and the wrong expected timing. Another error is to multiply survival probabilities of dependent lives without justification, or to assume that if $p_1=0.9$ and $p_2=0.8$ the joint survival per year is $0.9+0.8-1=0.7$ (the probability at least one survives) instead of $0.9(0.8)=0.72$ for both surviving.
+Um erro comum é confundir o status de vida conjunta $(xy)$ com o status de último sobrevivente $(\overline{xy})$. O seguro de vida conjunta paga na primeira morte, ao passo que o seguro de último sobrevivente paga na segunda morte; escrever $A_{xy}$ para o valor de último sobrevivente leva a usar as probabilidades de sobrevivência erradas e o instante esperado errado. Outro erro é multiplicar probabilidades de sobrevivência de vidas dependentes sem justificativa, ou supor que, se $p_1=0,9$ e $p_2=0,8$, a sobrevivência conjunta por ano é $0,9+0,8-1=0,7$ (a probabilidade de ao menos uma sobreviver) em vez de $0,9(0,8)=0,72$ para ambas sobreviverem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Whole-life insurance present value and The multiplication rule. It provides the foundation for Reversionary annuities and contingent insurances.
+Esta aula se baseia em Valor presente do seguro de vida inteira e na Regra da multiplicação. Ela fornece a base para Rendas vitalícias reversíveis e seguros contingentes.

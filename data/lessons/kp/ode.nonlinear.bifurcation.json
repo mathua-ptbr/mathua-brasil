@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: saddle-node creation",
-    "section": "Worked: saddle-node creation",
+    "label": "Resolvido: criação de nó-sela",
+    "section": "Resolvido: criação sela-nó",
     "subgoals": [
-      "Solve mu - x^2 = 0 for the equilibria",
-      "Read flow signs between and outside the roots",
-      "Drop mu below zero to see them vanish"
+      "Resolver mu - x^2 = 0 para os equilíbrios",
+      "Ler os sinais do fluxo entre e fora das raízes",
+      "Baixar mu abaixo de zero para vê-los desaparecer"
     ]
   },
   {
-    "label": "Worked: pitchfork branches",
-    "section": "Worked: pitchfork branches",
+    "label": "Resolvido: ramos de forquilha",
+    "section": "Resolvido: ramos de forquilha",
     "subgoals": [
-      "Factor mu x - x^3 to find three equilibria",
-      "Check the sign on each interval for stability",
-      "Drop mu below zero to see one stable point remain"
+      "Fatorar mu x - x^3 para encontrar três equilíbrios",
+      "Verificar o sinal em cada intervalo para a estabilidade",
+      "Baixar mu abaixo de zero para ver um ponto estável permanecer"
     ]
   },
   {
-    "label": "When the portrait changes",
-    "section": "When the portrait changes",
+    "label": "Quando o retrato muda",
+    "section": "Quando o retrato muda",
     "subgoals": [
-      "Name the four bifurcation types",
-      "Count equilibria on each side of the threshold",
-      "Match transcritical and Hopf to their signatures"
+      "Nomear os quatro tipos de bifurcação",
+      "Contar os equilíbrios em cada lado do limiar",
+      "Associar transcrítica e Hopf às suas assinaturas"
     ]
   }
 ]

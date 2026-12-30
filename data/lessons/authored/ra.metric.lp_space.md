@@ -1,19 +1,19 @@
-# Lp spaces
+# Espaços Lp
 
-An Lp space consists of measurable functions whose p-th power is integrable. The Lp norm measures their size.
+Um espaço Lp é formado por funções mensuráveis cuja p-ésima potência é integrável. A norma Lp mede o seu tamanho.
 
-## The Lp norm
+## A norma Lp
 
-On a finite sequence, the Lp norm is the p-th root of the sum of the p-th powers. The l1 norm is the sum of absolute values. The l-infinity norm is the maximum absolute value.
+Em uma sequência finita, a norma Lp é a raiz p-ésima da soma das p-ésimas potências. A norma l1 é a soma dos valores absolutos. A norma l-infinito é o valor absoluto máximo.
 
-## The p equals 2 case
+## O caso em que p é igual a 2
 
-The l2 norm is the Euclidean length. Its square is the sum of the squared components. This is the Hilbert-space case and the most geometric one.
+A norma l2 é o comprimento euclidiano. O seu quadrado é a soma dos quadrados das componentes. Este é o caso do espaço de Hilbert e o mais geométrico.
 
-## Finite sequence spaces
+## Espaços de sequências finitas
 
-On a finite set, every Lp space is a finite-dimensional normed space. The dimension is the number of points. Completeness and equivalence of norms follow from finite dimension.
+Em um conjunto finito, todo espaço Lp é um espaço normado de dimensão finita. A dimensão é o número de pontos. A completude e a equivalência de normas decorrem da dimensão finita.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

@@ -1,25 +1,25 @@
-# Group Actions
+# Ações de Grupo
 
-**Group action:** $G$ acts on $X$ when each $g$ permutes $X$ compatibly: $e$ fixes everything and $(gh)x = g(hx)$. The orbit of $x$ is everything reachable from $x$; the stabilizer is what fixes $x$.
+**Ação de grupo:** $G$ age sobre $X$ quando cada $g$ permuta $X$ de forma compatível: $e$ fixa tudo e $(gh)x = g(hx)$. A órbita de $x$ é tudo o que é alcançável a partir de $x$; o estabilizador é o que fixa $x$.
 
-## Worked: orbits partition {1, 2, 3} under S_3
+## Resolvido: as órbitas particionam {1, 2, 3} sob S_3
 
-Act by permuting positions:
-1. From 1, some permutation sends $1 \to 2$ and another sends $1 \to 3$: the orbit of 1 is all of $\{1, 2, 3\}$.
-2. One orbit covers everything, so the action is transitive, a single orbit.
-3. The stabilizer of 3 is the permutations fixing 3: $\{e, (1\,2)\}$, of order 2.
+Agindo por permutação das posições:
+1. A partir de 1, alguma permutação envia $1 \to 2$ e outra envia $1 \to 3$: a órbita de 1 é todo o conjunto $\{1, 2, 3\}$.
+2. Uma órbita cobre tudo, então a ação é transitiva, uma única órbita.
+3. O estabilizador de 3 é o conjunto das permutações que fixam 3: $\{e, (1\,2)\}$, de ordem 2.
 
-So orbit-stabilizer checks out: $3 \cdot 2 = 6 = |S_3|$.
+Assim, o teorema órbita-estabilizador se confirma: $3 \cdot 2 = 6 = |S_3|$.
 
-## Worked: |D_4| from orbit-stabilizer
+## Resolvido: |D_4| a partir do teorema órbita-estabilizador
 
-$D_4$ acts on the 4 square vertices in one orbit:
-1. One orbit of size 4: the action is transitive.
-2. The stabilizer of a vertex has order 2 (identity plus reflection across its diagonal).
-3. So $|D_4| = 4 \cdot 2 = 8$, the group order falls out of the action.
+$D_4$ age sobre os 4 vértices do quadrado em uma única órbita:
+1. Uma órbita de tamanho 4: a ação é transitiva.
+2. O estabilizador de um vértice tem ordem 2 (a identidade mais a reflexão em relação à sua diagonal).
+3. Logo $|D_4| = 4 \cdot 2 = 8$, a ordem do grupo surge da ação.
 
-So orbit-stabilizer turns geometry (one orbit, small stabilizer) into the group order.
+Assim, o teorema órbita-estabilizador transforma geometria (uma órbita, estabilizador pequeno) na ordem do grupo.
 
-## Orbit sizes vary
+## Os tamanhos das órbitas variam
 
-Fixed points are orbits of size 1; other orbits are larger. Orbit sizes always divide $|G|$, but different orbits of one action need not match, only the partition property is guaranteed.
+Pontos fixos são órbitas de tamanho 1; outras órbitas são maiores. Os tamanhos das órbitas sempre dividem $|G|$, mas órbitas diferentes de uma mesma ação não precisam coincidir; apenas a propriedade de partição é garantida.

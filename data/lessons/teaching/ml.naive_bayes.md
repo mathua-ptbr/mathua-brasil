@@ -1,19 +1,19 @@
-# Naive Bayes classifiers
+# Classificadores Naive Bayes
 
-## Conditional independence
+## Independência condicional
 
-A naive Bayes classifier applies Bayes' rule to the class label and assumes that the features are conditionally independent given the class. The joint likelihood of a feature vector factors into one term per feature.
+Um classificador Naive Bayes aplica a regra de Bayes ao rótulo de classe e assume que as características são condicionalmente independentes dada a classe. A verossimilhança conjunta de um vetor de características se fatora em um termo por característica.
 
-The assumption is rarely exactly true, but the classifier often works well because the decision only needs the largest posterior rather than a calibrated probability.
+A suposição raramente é exatamente verdadeira, mas o classificador costuma funcionar bem porque a decisão precisa apenas da maior posterior, e não de uma probabilidade calibrada.
 
-## Estimation and smoothing
+## Estimação e suavização
 
-Class priors come from the observed class frequencies. Feature probabilities come from counts within each class, and a small pseudocount is added so that an unseen value does not force the whole posterior to zero.
+As probabilidades a priori das classes vêm das frequências observadas das classes. As probabilidades das características vêm das contagens dentro de cada classe, e uma pequena pseudocontagem é adicionada para que um valor não observado não force toda a posterior a zero.
 
-With Laplace smoothing, a count of c successes out of n trials over k possible outcomes becomes c plus one divided by n plus k. The smoothed value stays strictly between zero and one.
+Com a suavização de Laplace, uma contagem de c sucessos em n tentativas sobre k resultados possíveis torna-se c mais um dividido por n mais k. O valor suavizado permanece estritamente entre zero e um.
 
-## Parameter counts
+## Contagem de parâmetros
 
-A multinomial model with k classes, d features and v possible values per feature stores k times d times v conditional probabilities, plus the class priors. A Bernoulli model stores two probabilities per feature per class, giving k times the quantity 2d plus one.
+Um modelo multinomial com k classes, d características e v valores possíveis por característica armazena k vezes d vezes v probabilidades condicionais, além das probabilidades a priori das classes. Um modelo de Bernoulli armazena duas probabilidades por característica por classe, resultando em k vezes a quantidade 2d mais um.
 
-Because the parameter count grows linearly in the number of features, naive Bayes remains cheap to train even when the feature dimension is large.
+Como a contagem de parâmetros cresce linearmente com o número de características, o Naive Bayes continua barato de treinar mesmo quando a dimensão das características é grande.

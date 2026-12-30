@@ -1,41 +1,41 @@
-# Essentially surjective functors
+# Funtores essencialmente sobrejetores
 
-Essential surjectivity relaxes surjectivity on objects to surjectivity up to isomorphism: every target object must be isomorphic to an object in the image. Together with fully faithfulness it characterizes equivalences of categories. This lesson defines essential surjectivity, counts essentially surjective functors between discrete categories and groupoids and proves the characterization of equivalences.
+A sobrejetividade essencial relaxa a sobrejetividade sobre os objetos para a sobrejetividade a menos de isomorfismo: todo objeto do contradomínio deve ser isomorfo a um objeto na imagem. Juntamente com a plenitude e fidelidade, ela caracteriza as equivalências de categorias. Esta aula define a sobrejetividade essencial, conta funtores essencialmente sobrejetores entre categorias discretas e grupoides e prova a caracterização das equivalências.
 
-## Definition and notation
+## Definição e notação
 
-A functor $F:\mathcal{C}\to\mathcal{D}$ is **essentially surjective** if for every object $d$ of $\mathcal{D}$ there exists an object $c$ of $\mathcal{C}$ and an isomorphism $F(c)\cong d$. Essential surjectivity concerns isomorphism classes of objects rather than the objects themselves.
+Um funtor $F:\mathcal{C}\to\mathcal{D}$ é **essencialmente sobrejetor** se, para todo objeto $d$ de $\mathcal{D}$, existe um objeto $c$ de $\mathcal{C}$ e um isomorfismo $F(c)\cong d$. A sobrejetividade essencial diz respeito às classes de isomorfismo dos objetos, e não aos próprios objetos.
 
-## Essential surjectivity up to isomorphism
+## Sobrejetividade essencial a menos de isomorfismo
 
-For two discrete categories, isomorphisms are only identities, so essential surjectivity is ordinary surjectivity on objects. A functor from the discrete category on $n$ objects to the discrete category on $m$ objects is essentially surjective exactly when its object map is surjective and the number of such functors is the number of surjections from an $n$-element set onto an $m$-element set. This is $\sum_{i=0}^{m}(-1)^i\binom{m}{i}(m-i)^n$.
+Para duas categorias discretas, os isomorfismos são apenas identidades, de modo que a sobrejetividade essencial é a sobrejetividade comum sobre os objetos. Um funtor da categoria discreta sobre $n$ objetos para a categoria discreta sobre $m$ objetos é essencialmente sobrejetor exatamente quando sua aplicação sobre os objetos é sobrejetora, e o número de tais funtores é o número de sobrejeções de um conjunto de $n$ elementos sobre um conjunto de $m$ elementos. Isso é $\sum_{i=0}^{m}(-1)^i\binom{m}{i}(m-i)^n$.
 
-## Equivalences of discrete categories
+## Equivalências de categorias discretas
 
-A functor is an equivalence of categories when it is fully faithful and essentially surjective. Between discrete categories, fully faithful means injective on objects and essentially surjective means surjective on isomorphism classes, which in a discrete category are single objects. Hence an equivalence between discrete categories is exactly a bijection on objects, so it exists only when $n=m$ and then there are $n!$ equivalences.
+Um funtor é uma equivalência de categorias quando é pleno e fiel e essencialmente sobrejetor. Entre categorias discretas, pleno e fiel significa injetor sobre os objetos, e essencialmente sobrejetor significa sobrejetor sobre as classes de isomorfismo, que em uma categoria discreta são objetos isolados. Portanto, uma equivalência entre categorias discretas é exatamente uma bijeção sobre os objetos, de modo que ela existe apenas quando $n=m$ e, nesse caso, há $n!$ equivalências.
 
-## Essentially surjective functors into groupoids
+## Funtores essencialmente sobrejetores em grupoides
 
-Let $D$ be a disjoint union of $m$ connected groupoids each with $k$ objects. A functor from the discrete category on $n$ objects to $D$ chooses an object of $D$ for each source object. It is essentially surjective exactly when its induced function to the $m$ connected components is surjective, because objects in the same component are isomorphic. The count is therefore the number of surjections from $n$ objects onto $m$ components times $k^n$ choices of an object within the chosen component for each source object.
+Seja $D$ uma união disjunta de $m$ grupoides conexos, cada um com $k$ objetos. Um funtor da categoria discreta sobre $n$ objetos para $D$ escolhe um objeto de $D$ para cada objeto da fonte. Ele é essencialmente sobrejetor exatamente quando sua função induzida sobre as $m$ componentes conexas é sobrejetora, pois objetos na mesma componente são isomorfos. A contagem é, portanto, o número de sobrejeções de $n$ objetos sobre $m$ componentes multiplicado por $k^n$ escolhas de um objeto dentro da componente escolhida para cada objeto da fonte.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** A functor $F:\mathcal{C}\to\mathcal{D}$ is an equivalence of categories if and only if it is fully faithful and essentially surjective.
+**Teorema.** Um funtor $F:\mathcal{C}\to\mathcal{D}$ é uma equivalência de categorias se, e somente se, é pleno e fiel e essencialmente sobrejetor.
 
-- Proof. Sketch. If $F$ is an equivalence with quasi-inverse $G$, natural isomorphisms $GF\cong 1_{\mathcal{C}}$ and $FG\cong 1_{\mathcal{D}}$ imply that $F$ is fully faithful, since conjugation by natural isomorphisms gives bijections on hom-sets. Essential surjectivity follows because every $d$ is isomorphic to $F(G(d))$. Conversely, if $F$ is fully faithful and essentially surjective, choose for each $d$ an object $c_d$ and an isomorphism $\varepsilon_d:F(c_d)\to d$. Fullness and faithfulness let one define $G$ on objects and morphisms so that the chosen isomorphisms form a natural isomorphism $FG\cong 1_{\mathcal{D}}$ and the other triangle gives $GF\cong 1_{\mathcal{C}}$.
+- Prova. Esboço. Se $F$ é uma equivalência com quase-inverso $G$, os isomorfismos naturais $GF\cong 1_{\mathcal{C}}$ e $FG\cong 1_{\mathcal{D}}$ implicam que $F$ é pleno e fiel, pois a conjugação por isomorfismos naturais fornece bijeções sobre os conjuntos de morfismos. A sobrejetividade essencial decorre do fato de que todo $d$ é isomorfo a $F(G(d))$. Reciprocamente, se $F$ é pleno e fiel e essencialmente sobrejetor, escolha para cada $d$ um objeto $c_d$ e um isomorfismo $\varepsilon_d:F(c_d)\to d$. A plenitude e a fidelidade permitem definir $G$ sobre os objetos e os morfismos de modo que os isomorfismos escolhidos formem um isomorfismo natural $FG\cong 1_{\mathcal{D}}$, e o outro triângulo fornece $GF\cong 1_{\mathcal{C}}$.
 
-## Worked example
+## Exemplo resolvido
 
-For discrete categories, the number of essentially surjective functors from a 4-element discrete category to a 2-element discrete category is $2^4-2=14$, since there are 16 functions and two constant functions fail surjectivity. There are $4!=24$ equivalences from a 4-object discrete category to itself. For a groupoid consisting of 2 connected components with 3 objects each, an essentially surjective functor from a 3-object discrete category has $2^3-2=6$ surjective component maps and $3^3=27$ object choices within components, giving 162 functors.
+Para categorias discretas, o número de funtores essencialmente sobrejetores de uma categoria discreta de 4 elementos para uma categoria discreta de 2 elementos é $2^4-2=14$, pois há 16 funções e duas funções constantes falham na sobrejetividade. Há $4!=24$ equivalências de uma categoria discreta de 4 objetos para si mesma. Para um grupoide formado por 2 componentes conexas com 3 objetos cada, um funtor essencialmente sobrejetor de uma categoria discreta de 3 objetos tem $2^3-2=6$ aplicações sobrejetoras de componentes e $3^3=27$ escolhas de objeto dentro das componentes, resultando em 162 funtores.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A functor from the category with one object and trivial automorphism group to a category with two nonisomorphic objects cannot be essentially surjective: its image meets only one isomorphism class and misses the other. Essential surjectivity requires every isomorphism class of the target to be represented in the image up to isomorphism, so missing a class violates the condition.
+Um funtor da categoria com um objeto e grupo de automorfismos trivial para uma categoria com dois objetos não isomorfos não pode ser essencialmente sobrejetor: sua imagem encontra apenas uma classe de isomorfismo e deixa a outra de fora. A sobrejetividade essencial exige que toda classe de isomorfismo do contradomínio esteja representada na imagem a menos de isomorfismo, de modo que deixar uma classe de fora viola a condição.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to define essential surjectivity as ordinary surjectivity on objects. In a groupoid with two isomorphic objects, a functor from a one-object category can be essentially surjective without being surjective on objects because its image object is isomorphic to the missed object. Table-of-objects surjectivity is too strong in the presence of nontrivial isomorphisms.
+Um erro comum é definir a sobrejetividade essencial como a sobrejetividade comum sobre os objetos. Em um grupoide com dois objetos isomorfos, um funtor de uma categoria com um objeto pode ser essencialmente sobrejetor sem ser sobrejetor sobre os objetos, pois o objeto de sua imagem é isomorfo ao objeto deixado de fora. A sobrejetividade sobre a tabela de objetos é forte demais na presença de isomorfismos não triviais.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on covariant functors and isomorphisms. It leads to equivalence of categories, skeletons and adjoint equivalences.
+Esta aula se apoia em funtores covariantes e isomorfismos. Ela conduz à equivalência de categorias, esqueletos e equivalências adjuntas.

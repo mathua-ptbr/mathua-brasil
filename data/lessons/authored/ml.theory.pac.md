@@ -1,21 +1,21 @@
-# PAC learning
+# Aprendizado PAC
 
-Probably approximately correct learning asks for a hypothesis that is close to the best in the class with high probability. The sample complexity states how much data that guarantee needs.
+O aprendizado provavelmente aproximadamente correto busca uma hipótese que esteja próxima da melhor da classe com alta probabilidade. A complexidade de amostra indica quantos dados essa garantia exige.
 
-## The guarantee
+## A garantia
 
-The learner returns a hypothesis with error at most \(\epsilon\) with probability at least \(1-\delta\). Both parameters are chosen by the user.
+O aprendiz retorna uma hipótese com erro no máximo \(\epsilon\) com probabilidade de pelo menos \(1-\delta\). Ambos os parâmetros são escolhidos pelo usuário.
 
-## The sample bound
+## O limite de amostra
 
-For a finite class the bound grows like \(\log|H|/\epsilon\) plus a confidence term. The dependence on \(\epsilon\) is inverse, not inverse square.
+Para uma classe finita, o limite cresce como \(\log|H|/\epsilon\) mais um termo de confiança. A dependência em relação a \(\epsilon\) é inversa, não inversa ao quadrado.
 
-## Realizability
+## Realizabilidade
 
-When the class contains a perfect hypothesis the bound improves. The agnostic case pays for the possibility that no hypothesis fits.
+Quando a classe contém uma hipótese perfeita, o limite melhora. O caso agnóstico paga pela possibilidade de que nenhuma hipótese se ajuste.
 
-To check your understanding, name epsilon, count the class and assume a perfect fit.
+Para verificar sua compreensão, nomeie épsilon, conte a classe e suponha um ajuste perfeito.
 
-PAC learning converts a desired error and confidence into a sample size.
+O aprendizado PAC converte um erro e uma confiança desejados em um tamanho de amostra.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

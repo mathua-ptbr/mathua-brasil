@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multivariable chain rule",
-    "section": "The chain rule in multivariable calculus",
+    "label": "Regra da cadeia para várias variáveis",
+    "section": "A regra da cadeia no cálculo de várias variáveis",
     "subgoals": [
-      "Assemble dz/dt from fx*dx/dt + fy*dy/dt",
-      "Trace every path from t to z",
-      "Check z = x^2 y with x = t, y = t^2"
+      "Montar dz/dt a partir de fx*dx/dt + fy*dy/dt",
+      "Traçar todos os caminhos de t até z",
+      "Verificar z = x^2 y com x = t, y = t^2"
     ]
   },
   {
-    "label": "Worked chain examples",
-    "section": "Example 1",
+    "label": "Exemplos resolvidos de regra da cadeia",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Compute dz/dt for z = x^2 y along x = t, y = t^2",
-      "Substitute before or after differentiating",
-      "Confirm z = x + y yields 2t + 3"
+      "Calcular dz/dt para z = x^2 y ao longo de x = t, y = t^2",
+      "Substituir antes ou depois de derivar",
+      "Confirmar que z = x + y resulta em 2t + 3"
     ]
   },
   {
-    "label": "Partial derivatives refresher",
-    "section": "Definition",
+    "label": "Revisão de derivadas parciais",
+    "section": "Definição",
     "subgoals": [
-      "Hold y constant to read fx",
-      "Compute first-order partials",
-      "Feed them into the chain formula"
+      "Manter y constante para obter fx",
+      "Calcular as derivadas parciais de primeira ordem",
+      "Usá-las na fórmula da regra da cadeia"
     ]
   }
 ]

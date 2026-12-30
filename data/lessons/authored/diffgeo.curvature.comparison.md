@@ -1,35 +1,35 @@
-# Comparison theorems and Bonnet-Myers
+# Teoremas de comparação e Bonnet-Myers
 
-Comparison theorems bound the behavior of geodesics, Jacobi fields and volumes in terms of curvature bounds. Bonnet-Myers turns a positive Ricci lower bound and completeness into a diameter bound and compactness.
+Os teoremas de comparação limitam o comportamento de geodésicas, campos de Jacobi e volumes em termos de cotas de curvatura. O teorema de Bonnet-Myers transforma uma cota inferior positiva para a curvatura de Ricci e a completude em uma cota para o diâmetro e em compacidade.
 
-## Definition
+## Definição
 
-Let $(M,g)$ be a complete connected Riemannian manifold. A Ricci lower bound has the form $\operatorname{Ric}(v,v)\ge(n-1)K$ for every unit tangent vector $v$, with $K>0$ a constant. A sectional curvature upper bound has the form $K(P)\le K_0$ for every tangent 2-plane. The model space of constant sectional curvature $K$ is the sphere of radius $1/\sqrt K$ when $K>0$, Euclidean space when $K=0$ and hyperbolic space when $K<0$. For $K>0$, the Bonnet-Myers diameter bound is $\pi/\sqrt K$.
+Seja $(M,g)$ uma variedade riemanniana completa e conexa. Uma cota inferior para a curvatura de Ricci tem a forma $\operatorname{Ric}(v,v)\ge(n-1)K$ para todo vetor tangente unitário $v$, com $K>0$ uma constante. Uma cota superior para a curvatura seccional tem a forma $K(P)\le K_0$ para todo 2-plano tangente. O espaço modelo de curvatura seccional constante $K$ é a esfera de raio $1/\sqrt K$ quando $K>0$, o espaço euclidiano quando $K=0$ e o espaço hiperbólico quando $K<0$. Para $K>0$, a cota de Bonnet-Myers para o diâmetro é $\pi/\sqrt K$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Bonnet-Myers theorem: if $(M,g)$ is complete and connected of dimension $n\ge2$ and $\operatorname{Ric}(v,v)\ge(n-1)K>0$ for every unit vector $v$, then $M$ is compact, its fundamental group is finite and
+**Teorema.** Teorema de Bonnet-Myers: se $(M,g)$ é completa e conexa de dimensão $n\ge2$ e $\operatorname{Ric}(v,v)\ge(n-1)K>0$ para todo vetor unitário $v$, então $M$ é compacta, seu grupo fundamental é finito e
 $$\operatorname{diam}(M)\le\frac{\pi}{\sqrt K}.$$
-Rauch comparison theorem: if sectional curvatures are at least $K$ along a geodesic, then a Jacobi field with $J(0)=0$ has norm at most the norm of the corresponding Jacobi field in the model space of constant curvature $K$; if sectional curvatures are at most $K$, the reverse bound holds. A sectional upper bound $K_0>0$ gives a lower bound $\pi/\sqrt{K_0}$ on the first conjugate distance along any geodesic.
+Teorema de comparação de Rauch: se as curvaturas seccionais são pelo menos $K$ ao longo de uma geodésica, então um campo de Jacobi com $J(0)=0$ tem norma no máximo a norma do campo de Jacobi correspondente no espaço modelo de curvatura constante $K$; se as curvaturas seccionais são no máximo $K$, vale a cota reversa. Uma cota superior seccional $K_0>0$ fornece uma cota inferior $\pi/\sqrt{K_0}$ para a primeira distância conjugada ao longo de qualquer geodésica.
 
-**Proof sketch.** For Bonnet-Myers, suppose a minimizing geodesic $\gamma:[0,L]$ has length $L>\pi/\sqrt K$. Choose parallel normal vector fields $E_i$ along $\gamma$ and variations with support in the interior using functions $V_i=\sin(\pi t/L)E_i$. Summing the second variation (index form) over $i=1,\dots,n-1$ gives
+**Esboço da demonstração.** Para Bonnet-Myers, suponha que uma geodésica minimizante $\gamma:[0,L]$ tenha comprimento $L>\pi/\sqrt K$. Escolha campos de vetores normais paralelos $E_i$ ao longo de $\gamma$ e variações com suporte no interior usando funções $V_i=\sin(\pi t/L)E_i$. Somando a segunda variação (forma índice) sobre $i=1,\dots,n-1$ obtém-se
 $$I(V,V)=\int_0^L\left(\sum_i|V_i'|^2-\sum_i\langle R(V_i,\gamma')\gamma',V_i\rangle\right)dt.$$
-Using the Ricci lower bound and the explicit sine functions makes this strictly negative when $L>\pi/\sqrt K$, contradicting minimality of $\gamma$. Hence every minimizing geodesic has length at most $\pi/\sqrt K$, which bounds diameter and makes $M$ compact by Hopf-Rinow. For Rauch comparison, write the Jacobi equation in a parallel frame as $J''+R_\gamma J=0$ and compare the matrix curvature operator along the geodesic with the constant-curvature model operator using Sturm comparison; the first zero of a model solution bounds the first conjugate point and norm growth on either side of the model curvature.
+Usando a cota inferior para a curvatura de Ricci e as funções seno explícitas, essa expressão torna-se estritamente negativa quando $L>\pi/\sqrt K$, contradizendo a minimalidade de $\gamma$. Logo, toda geodésica minimizante tem comprimento no máximo $\pi/\sqrt K$, o que limita o diâmetro e torna $M$ compacta pelo teorema de Hopf-Rinow. Para a comparação de Rauch, escreva a equação de Jacobi em um referencial paralelo como $J''+R_\gamma J=0$ e compare o operador matricial de curvatura ao longo da geodésica com o operador do modelo de curvatura constante usando a comparação de Sturm; o primeiro zero de uma solução modelo limita o primeiro ponto conjugado e o crescimento da norma em ambos os lados da curvatura modelo.
 
-## Worked example
+## Exemplo resolvido
 
-Let $M$ be a complete $n$-manifold with $\operatorname{Ric}(v,v)\ge(n-1)/9$ for every unit vector. Then $K=1/9$, so $\sqrt K=1/3$ and
+Seja $M$ uma $n$-variedade completa com $\operatorname{Ric}(v,v)\ge(n-1)/9$ para todo vetor unitário. Então $K=1/9$, logo $\sqrt K=1/3$ e
 $$\operatorname{diam}(M)\le\frac{\pi}{1/3}=3\pi.$$
-The round sphere of radius 3 attains equality with diameter $3\pi$. For a sectional upper bound $K\le1/4$, the first conjugate distance along any geodesic is at least $\pi/\sqrt{1/4}=2\pi$.
+A esfera redonda de raio 3 atinge a igualdade com diâmetro $3\pi$. Para uma cota superior seccional $K\le1/4$, a primeira distância conjugada ao longo de qualquer geodésica é pelo menos $\pi/\sqrt{1/4}=2\pi$.
 
-## Counterexample
+## Contraexemplo
 
-The flat torus is complete with $\operatorname{Ric}=0$ and has arbitrarily large diameter after scaling the lattice, so a positive Ricci lower bound cannot be dropped and a nonpositive lower bound gives no finite diameter bound. An incomplete manifold with positive curvature can also have bounded diameter but fails the completeness hypothesis needed for the Bonnet-Myers argument.
+O toro plano é completo com $\operatorname{Ric}=0$ e tem diâmetro arbitrariamente grande após escalar a rede, de modo que uma cota inferior positiva para a curvatura de Ricci não pode ser dispensada e uma cota inferior não positiva não fornece cota finita para o diâmetro. Uma variedade incompleta com curvatura positiva também pode ter diâmetro limitado, mas não satisfaz a hipótese de completude necessária ao argumento de Bonnet-Myers.
 
-## Common misconceptions
+## Erros comuns
 
-Bonnet-Myers assumes a lower bound on Ricci curvature, which is weaker than a sectional curvature lower bound; a sectional bound implies the Ricci bound by summing $n-1$ planar curvatures. The constant is $\pi/\sqrt K$, not $\pi/K$, and equality is attained only by the round sphere of radius $1/\sqrt K$.
+Bonnet-Myers assume uma cota inferior para a curvatura de Ricci, que é mais fraca que uma cota inferior para a curvatura seccional; uma cota seccional implica a cota de Ricci somando $n-1$ curvaturas planares. A constante é $\pi/\sqrt K$, não $\pi/K$, e a igualdade é atingida apenas pela esfera redonda de raio $1/\sqrt K$.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on Jacobi fields, Ricci curvature and compactness. It leads to Myers' theorem, sphere theorems and Cheeger-Gromoll splitting theory.
+Baseia-se em campos de Jacobi, curvatura de Ricci e compacidade. Conduz ao teorema de Myers, aos teoremas da esfera e à teoria da decomposição de Cheeger-Gromoll.

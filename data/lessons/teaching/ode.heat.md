@@ -1,25 +1,25 @@
-# Heat Equation and Separation of Variables
+# Equação do Calor e Separação de Variáveis
 
-**Heat equation:** $u_t = k u_{xx}$ on a rod $[0, L]$. **Separation:** assume $u = X(x)T(t)$; then $X''/X = T'/(kT) = -\lambda$, one ODE per factor.
+**Equação do calor:** $u_t = k u_{xx}$ em uma barra $[0, L]$. **Separação:** assume-se $u = X(x)T(t)$; então $X''/X = T'/(kT) = -\lambda$, uma EDO por fator.
 
-## Worked: splitting into two ODEs
+## Resolvido: separação em duas EDOs
 
-Insert $u = X(x)T(t)$ into $u_t = k u_{xx}$:
-1. Get $X T' = k X'' T$, then divide by $kXT$: $T'/(kT) = X''/X$.
-2. Left side depends only on $t$, right only on $x$, both equal one constant $-\lambda$.
-3. So $T' = -k\lambda T$ gives $T = C e^{-k\lambda t}$, and $X'' + \lambda X = 0$ carries the spatial shape.
+Substitua $u = X(x)T(t)$ em $u_t = k u_{xx}$:
+1. Obtém-se $X T' = k X'' T$, depois divide-se por $kXT$: $T'/(kT) = X''/X$.
+2. O lado esquerdo depende apenas de $t$, o direito apenas de $x$, ambos iguais a uma constante $-\lambda$.
+3. Assim $T' = -k\lambda T$ dá $T = C e^{-k\lambda t}$, e $X'' + \lambda X = 0$ carrega a forma espacial.
 
-So separation trades one PDE for a decay ODE in time and an oscillation ODE in space.
+Portanto a separação troca uma EDP por uma EDO de decaimento no tempo e uma EDO de oscilação no espaço.
 
-## Worked: modes on a unit rod
+## Resolvido: modos em uma barra unitária
 
-Take $L = \pi$ with ends pinned at zero:
-1. $X'' + \lambda X = 0$ with $X(0) = X(\pi) = 0$ forces $\lambda_n = n^2$ and $X_n = \sin(nx)$.
-2. Each mode decays as $e^{-k n^2 t}$: higher $n$ dies faster.
-3. Initial $u(x, 0) = \sin x$ is already mode one, so $u(x, t) = e^{-kt} \sin x$.
+Tome $L = \pi$ com extremidades fixadas em zero:
+1. $X'' + \lambda X = 0$ com $X(0) = X(\pi) = 0$ força $\lambda_n = n^2$ e $X_n = \sin(nx)$.
+2. Cada modo decai como $e^{-k n^2 t}$: quanto maior o $n$, mais rápido ele morre.
+3. O dado inicial $u(x, 0) = \sin x$ já é o modo um, então $u(x, t) = e^{-kt} \sin x$.
 
-So a pure sine just fades in place, and general data is a sum of such fading modes.
+Assim uma senoide pura apenas se desvanece no lugar, e dados gerais são uma soma de tais modos que se desvanecem.
 
-## Smoothing and the maximum principle
+## Suavização e o princípio do máximo
 
-Heat peaks cannot sit inside the rod: the maximum over space-time lives on the boundary (initial data or rod ends). Even jagged initial data is instantly smooth for $t > 0$, diffusion irons every corner.
+Picos de calor não podem ficar no interior da barra: o máximo no espaço-tempo vive na fronteira (dado inicial ou extremidades da barra). Mesmo dados iniciais irregulares tornam-se instantaneamente suaves para $t > 0$, a difusão alisa cada canto.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree",
-    "section": "Degree",
+    "label": "Grau",
+    "section": "Grau",
     "subgoals": [
-      "Double the dimension",
-      "Check the line",
-      "Check the plane"
+      "Dobrar a dimensão",
+      "Verificar a reta",
+      "Verificar o plano"
     ]
   },
   {
-    "label": "Free groups",
-    "section": "Free groups",
+    "label": "Grupos livres",
+    "section": "Grupos livres",
     "subgoals": [
-      "Double the rank",
-      "Check rank two",
-      "Explain why the graph is a tree"
+      "Dobrar o posto",
+      "Verificar o posto dois",
+      "Explicar por que o grafo é uma árvore"
     ]
   },
   {
-    "label": "Generators",
-    "section": "Generators",
+    "label": "Geradores",
+    "section": "Geradores",
     "subgoals": [
-      "Count the directions",
-      "Relate rank to degree",
-      "Check three dimensions"
+      "Contar as direções",
+      "Relacionar o posto ao grau",
+      "Verificar três dimensões"
     ]
   }
 ]

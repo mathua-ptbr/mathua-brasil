@@ -1,29 +1,29 @@
 [
   {
-    "label": "The epsilon-delta definition",
-    "section": "The epsilon-delta definition",
+    "label": "A definição épsilon-delta",
+    "section": "A definição épsilon-delta",
     "subgoals": [
-      "Fix epsilon",
-      "Choose delta depending on it",
-      "Exclude the point c itself"
+      "Fixar épsilon",
+      "Escolher delta em função dele",
+      "Excluir o próprio ponto c"
     ]
   },
   {
-    "label": "Worked: a linear function",
-    "section": "Worked: a linear function",
+    "label": "Resolvido: uma função afim",
+    "section": "Resolvido: uma função afim",
     "subgoals": [
-      "Compute the output difference",
-      "Factor out the slope",
-      "Solve for delta"
+      "Calcular a diferença das imagens",
+      "Colocar o coeficiente angular em evidência",
+      "Resolver para delta"
     ]
   },
   {
-    "label": "Uniqueness and locality",
-    "section": "Uniqueness and locality",
+    "label": "Unicidade e localidade",
+    "section": "Unicidade e localidade",
     "subgoals": [
-      "Separate two candidate limits",
-      "Change the function away from the point",
-      "Compare the one-sided limits"
+      "Separar dois candidatos a limite",
+      "Alterar a função longe do ponto",
+      "Comparar os limites laterais"
     ]
   }
 ]

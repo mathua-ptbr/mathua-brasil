@@ -1,21 +1,21 @@
-# The distance matrix
+# A matriz de distâncias
 
-The distance matrix records shortest-path distances, and its spectrum carries global information about the graph.
+A matriz de distâncias registra as distâncias de caminho mínimo, e seu espectro carrega informação global sobre o grafo.
 
-## The matrix
+## A matriz
 
-The distance matrix \(D\) has entry \(d(i,j)\), the length of a shortest path. It is symmetric with zero diagonal, and it has size \(n\times n\).
+A matriz de distâncias \(D\) tem entrada \(d(i,j)\), o comprimento de um caminho mínimo. Ela é simétrica com diagonal nula e tem tamanho \(n\times n\).
 
-## Path sums
+## Somas de caminhos
 
-For a path on \(n\) vertices, the sum of all distances is \(n(n^2-1)/6\). The average distance is that sum divided by \(\binom{n}{2}\), which grows linearly with \(n\).
+Para um caminho com \(n\) vértices, a soma de todas as distâncias é \(n(n^2-1)/6\). A distância média é essa soma dividida por \(\binom{n}{2}\), que cresce linearmente com \(n\).
 
-## Diameter and radius
+## Diâmetro e raio
 
-The largest entry is the diameter and the smallest positive row maximum is the radius. The distance matrix determines both, while the adjacency matrix does not determine the distance matrix in general.
+A maior entrada é o diâmetro e o menor máximo positivo de linha é o raio. A matriz de distâncias determina ambos, enquanto a matriz de adjacência não determina a matriz de distâncias em geral.
 
-To check your understanding, index the rows by vertices, sum the distances on a path and take the largest entry.
+Para verificar seu entendimento, indexe as linhas pelos vértices, some as distâncias em um caminho e tome a maior entrada.
 
-Distances summarise the whole graph, and their sums and extremes are the first invariants to read.
+As distâncias resumem o grafo inteiro, e suas somas e extremos são os primeiros invariantes a serem lidos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Habitat loss in the Levins model",
-    "section": "Habitat loss in the Levins model",
+    "label": "Perda de habitat no modelo de Levins",
+    "section": "Perda de habitat no modelo de Levins",
     "subgoals": [
-      "Modify the Levins equation for habitat destruction by replacing empty patch fraction with 1-h-p",
-      "Solve for the positive equilibrium p*=1-h-e/c",
-      "State the existence condition c(1-h)>e"
+      "Modificar a equação de Levins para a destruição de habitat substituindo a fração de manchas vazias por 1-h-p",
+      "Resolver para o equilíbrio positivo p*=1-h-e/c",
+      "Enunciar a condição de existência c(1-h)>e"
     ]
   },
   {
-    "label": "Extinction threshold and extinction debt",
-    "section": "Extinction threshold and extinction debt",
+    "label": "Limiar de extinção e dívida de extinção",
+    "section": "Limiar de extinção e dívida de extinção",
     "subgoals": [
-      "Derive the extinction threshold h_c=1-e/c",
-      "Distinguish realized extinction from extinction debt below threshold",
-      "Explain why delayed extinction occurs after habitat loss"
+      "Deduzir o limiar de extinção h_c=1-e/c",
+      "Distinguir extinção realizada de dívida de extinção abaixo do limiar",
+      "Explicar por que a extinção atrasada ocorre após a perda de habitat"
     ]
   },
   {
-    "label": "Relaxation time toward new equilibrium",
-    "section": "Relaxation time toward new equilibrium",
+    "label": "Tempo de relaxação em direção ao novo equilíbrio",
+    "section": "Tempo de relaxação em direção ao novo equilíbrio",
     "subgoals": [
-      "Linearize the habitat-loss Levins model at p*",
-      "Derive decay rate c p* and relaxation time tau=1/(c p*)",
-      "Explain why relaxation time diverges as h approaches h_c"
+      "Linearizar o modelo de Levins com perda de habitat em p*",
+      "Deduzir a taxa de decaimento c p* e o tempo de relaxação tau=1/(c p*)",
+      "Explicar por que o tempo de relaxação diverge quando h se aproxima de h_c"
     ]
   }
 ]

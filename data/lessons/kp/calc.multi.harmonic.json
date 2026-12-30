@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Laplacian test",
-    "section": "The Laplacian test",
+    "label": "O teste do laplaciano",
+    "section": "O teste do laplaciano",
     "subgoals": [
-      "Write the governing relation for harmonic functions",
-      "Substitute the given values in the the laplacian test step",
-      "Simplify and state the the laplacian test result"
+      "Escrever a relação que rege as funções harmônicas",
+      "Substituir os valores dados na etapa do teste do laplaciano",
+      "Simplificar e enunciar o resultado do teste do laplaciano"
     ]
   },
   {
-    "label": "Choosing a coefficient",
-    "section": "Choosing a coefficient",
+    "label": "Escolha de um coeficiente",
+    "section": "Escolhendo um coeficiente",
     "subgoals": [
-      "Write the governing relation for harmonic functions",
-      "Substitute the given values in the choosing a coefficient step",
-      "Simplify and state the choosing a coefficient result"
+      "Escrever a relação que rege as funções harmônicas",
+      "Substituir os valores dados na etapa de escolha de um coeficiente",
+      "Simplificar e enunciar o resultado da escolha de um coeficiente"
     ]
   },
   {
-    "label": "Sums of harmonic functions",
-    "section": "Sums of harmonic functions",
+    "label": "Somas de funções harmônicas",
+    "section": "Somas de funções harmônicas",
     "subgoals": [
-      "Write the governing relation for harmonic functions",
-      "Substitute the given values in the sums of harmonic functions step",
-      "Simplify and state the sums of harmonic functions result"
+      "Escrever a relação que rege as funções harmônicas",
+      "Substituir os valores dados na etapa das somas de funções harmônicas",
+      "Simplificar e enunciar o resultado das somas de funções harmônicas"
     ]
   }
 ]

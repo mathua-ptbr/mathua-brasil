@@ -1,21 +1,21 @@
-# The regular representation
+# A representação regular
 
-The regular representation lets a group act on its own group algebra. It contains every irreducible representation with multiplicity equal to its degree.
+A representação regular permite que um grupo atue sobre sua própria álgebra de grupo. Ela contém toda representação irredutível com multiplicidade igual ao seu grau.
 
-## Definition
+## Definição
 
-The group acts on the group algebra by left multiplication, giving a representation of dimension equal to the group order.
+O grupo atua sobre a álgebra de grupo por multiplicação à esquerda, dando uma representação de dimensão igual à ordem do grupo.
 
-## Decomposition
+## Decomposição
 
-Each irreducible representation occurs with multiplicity equal to its degree.
+Cada representação irredutível ocorre com multiplicidade igual ao seu grau.
 
-## Trivial copy
+## Cópia trivial
 
-The trivial representation occurs exactly once.
+A representação trivial ocorre exatamente uma vez.
 
-To check your understanding, take the group algebra, list irreducibles and find invariant vectors.
+Para verificar seu entendimento, tome a álgebra de grupo, liste as irredutíveis e encontre os vetores invariantes.
 
-The regular representation is the universal source of all irreducibles.
+A representação regular é a fonte universal de todas as irredutíveis.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

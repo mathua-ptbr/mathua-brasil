@@ -1,17 +1,17 @@
-# The BFGS update
+# A atualização BFGS
 
-BFGS builds an approximation to the inverse Hessian from observed steps and gradients, so a quasi-Newton method gets curvature information without assembling second derivatives. The update is a rank-two correction that keeps the approximation symmetric and positive definite when the curvature condition holds.
+O BFGS constrói uma aproximação da inversa da matriz hessiana a partir dos passos e gradientes observados, de modo que um método quase-Newton obtém informação de curvatura sem montar as derivadas segundas. A atualização é uma correção de posto dois que mantém a aproximação simétrica e positiva definida quando a condição de curvatura é satisfeita.
 
-## Updating the inverse Hessian
+## Atualizando a inversa da matriz hessiana
 
-Let the step be s and the gradient change be y. The update adds two outer products to the current inverse approximation, one along s and one along the product of the approximation with y. The denominators are the inner products of s with y and of y with the approximation applied to y. A positive denominator keeps the result positive definite.
+Seja o passo s e a variação do gradiente y. A atualização adiciona dois produtos externos à aproximação inversa atual, um ao longo de s e outro ao longo do produto da aproximação com y. Os denominadores são os produtos internos de s com y e de y com a aproximação aplicada a y. Um denominador positivo mantém o resultado positivo definido.
 
-## Testing the secant condition
+## Testando a condição da secante
 
-The updated approximation should map the gradient change to the step, which is the secant equation. Testing it means multiplying the new matrix by y and comparing with s. The condition is what the update is constructed to satisfy, so a failure indicates an arithmetic error rather than a limitation of the method.
+A aproximação atualizada deve levar a variação do gradiente ao passo, o que é a equação da secante. Testá-la significa multiplicar a nova matriz por y e comparar com s. A condição é exatamente o que a atualização foi construída para satisfazer, de modo que uma falha indica um erro aritmético e não uma limitação do método.
 
-## Applying a rank-two update
+## Aplicando uma atualização de posto dois
 
-A rank-two update changes the matrix along two directions rather than one. The BFGS correction is exactly of that form, which is why it can add curvature information without destroying the existing approximation. Applying it to a vector costs a few inner products and vector operations, never a matrix factorization.
+Uma atualização de posto dois altera a matriz ao longo de duas direções em vez de uma. A correção BFGS é exatamente dessa forma, e é por isso que ela pode adicionar informação de curvatura sem destruir a aproximação existente. Aplicá-la a um vetor custa alguns produtos internos e operações vetoriais, nunca uma fatoração de matriz.
 
-BFGS is the practical compromise between gradient descent and Newton. It keeps the cost per iteration low while recovering enough curvature to converge quickly on smooth problems.
+O BFGS é o compromisso prático entre a descida do gradiente e o método de Newton. Ele mantém o custo por iteração baixo enquanto recupera curvatura suficiente para convergir rapidamente em problemas suaves.

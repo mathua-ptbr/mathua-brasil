@@ -1,29 +1,29 @@
 [
   {
-    "label": "Schwarzschild line element, event horizon and Kretschmann scalar",
-    "section": "Schwarzschild line element, event horizon and Kretschmann scalar",
+    "label": "Elemento de linha de Schwarzschild, horizonte de eventos e escalar de Kretschmann",
+    "section": "Elemento de linha de Schwarzschild, horizonte de eventos e escalar de Kretschmann",
     "subgoals": [
-      "Compute the Schwarzschild radius r_s = 2GM/c^2 and Kretschmann invariant K = 48 M^2 / r^6",
-      "Distinguish the removable coordinate singularity at r = 2M from the true curvature singularity at r = 0",
-      "Check how g_{tt} and g_{rr} switch signs across the event horizon"
+      "Calcular o raio de Schwarzschild r_s = 2GM/c^2 e o invariante de Kretschmann K = 48 M^2 / r^6",
+      "Distinguir a singularidade removível de coordenadas em r = 2M da verdadeira singularidade de curvatura em r = 0",
+      "Verificar como g_{tt} e g_{rr} trocam de sinal ao atravessar o horizonte de eventos"
     ]
   },
   {
-    "label": "Effective potential, photon sphere and ISCO",
-    "section": "Effective potential, photon sphere and ISCO",
+    "label": "Potencial efetivo, esfera de fótons e ISCO",
+    "section": "Potencial efetivo, esfera de fótons e ISCO",
     "subgoals": [
-      "Compute the photon sphere radius r_ph = 3M and ISCO radius r_ISCO = 6M from the effective potential",
-      "Evaluate specific angular momentum L^2 = M r^2 / (r - 3M) for circular orbits around a black hole",
-      "Compute the critical impact parameter b_c = 3 sqrt(3) M for photon capture"
+      "Calcular o raio da esfera de fótons r_ph = 3M e o raio da ISCO r_ISCO = 6M a partir do potencial efetivo",
+      "Calcular o momento angular específico L^2 = M r^2 / (r - 3M) para órbitas circulares em torno de um buraco negro",
+      "Calcular o parâmetro de impacto crítico b_c = 3 sqrt(3) M para a captura de fótons"
     ]
   },
   {
-    "label": "Birkhoff's theorem and gravitational redshift",
-    "section": "Birkhoff's theorem and gravitational redshift",
+    "label": "Teorema de Birkhoff e desvio gravitacional para o vermelho",
+    "section": "Teorema de Birkhoff e desvio gravitacional para o vermelho",
     "subgoals": [
-      "Compute gravitational time dilation d tau / dt = sqrt(1 - r_s/r) and redshift 1 + z = (1 - r_s/r)^(-1/2)",
-      "Explain why Birkhoff's theorem forbids spherical monopole gravitational radiation",
-      "Identify why the interior region r < 2M is non-static despite admitting the Killing vector partial_t"
+      "Calcular a dilatação gravitacional do tempo d tau / dt = sqrt(1 - r_s/r) e o desvio para o vermelho 1 + z = (1 - r_s/r)^(-1/2)",
+      "Explicar por que o teorema de Birkhoff proíbe radiação gravitacional monopolar esférica",
+      "Identificar por que a região interior r < 2M não é estática, apesar de admitir o vetor de Killing partial_t"
     ]
   }
 ]

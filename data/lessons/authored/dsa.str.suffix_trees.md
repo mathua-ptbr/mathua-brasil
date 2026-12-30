@@ -1,45 +1,45 @@
-# Suffix trees and Ukkonen's online construction
+# Árvores de sufixos e construção online de Ukkonen
 
-Compacting all suffixes into an explicit tree with suffix links builds a linear-space index answering longest repeated and common substring queries in O(n). This lesson develops Suffix trees and Ukkonen's online construction by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Compactar todos os sufixos em uma árvore explícita com links de sufixo constrói um índice de espaço linear que responde a consultas de subcadeia repetida mais longa e subcadeia comum mais longa em O(n). Esta aula desenvolve Árvores de sufixos e construção online de Ukkonen fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Suffix trees and Ukkonen's online construction: definitions and notation
+## Árvores de sufixos e construção online de Ukkonen: definições e notação
 
-Compacting all suffixes into an explicit tree with suffix links builds a linear-space index answering longest repeated and common substring queries in O(n). The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Compactar todos os sufixos em uma árvore explícita com links de sufixo constrói um índice de espaço linear que responde a consultas de subcadeia repetida mais longa e subcadeia comum mais longa em O(n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Suffix trees and Ukkonen's online construction: core result
+## Árvores de sufixos e construção online de Ukkonen: resultado central
 
-The central claim for Suffix trees and Ukkonen's online construction is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Compacting all suffixes into an explicit tree with suffix links builds a linear-space index answering longest repeated and common substring queries in O(n). The derivation below records the structural reason this works.
+A afirmação central para Árvores de sufixos e construção online de Ukkonen é verificada desdobrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Compactar todos os sufixos em uma árvore explícita com links de sufixo constrói um índice de espaço linear que responde a consultas de subcadeia repetida mais longa e subcadeia comum mais longa em O(n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Suffix trees and Ukkonen's online construction: worked patterns
+## Árvores de sufixos e construção online de Ukkonen: padrões resolvidos
 
-Practice for Suffix trees and Ukkonen's online construction varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para Árvores de sufixos e construção online de Ukkonen varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Suffix trees and Ukkonen's online construction: Compacting all suffixes into an explicit tree with suffix links builds a linear-space index answering longest repeated and common substring queries in O(n).
+Árvores de sufixos e construção online de Ukkonen: Compactar todos os sufixos em uma árvore explícita com links de sufixo constrói um índice de espaço linear que responde a consultas de subcadeia repetida mais longa e subcadeia comum mais longa em O(n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Suffix trees and Ukkonen's online construction, every finite instance satisfies the characterization summarized here: Compacting all suffixes into an explicit tree with suffix links builds a linear-space index answering longest repeated and common substring queries in O(n).
+Sob as definições de Árvores de sufixos e construção online de Ukkonen, toda instância finita satisfaz a caracterização aqui resumida: Compactar todos os sufixos em uma árvore explícita com links de sufixo constrói um índice de espaço linear que responde a consultas de subcadeia repetida mais longa e subcadeia comum mais longa em O(n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desdobre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite index band for Suffix trees and Ukkonen's online construction runs from minus 13 through 13. How many indices does it contain?
+Uma faixa finita de índices para Árvores de sufixos e construção online de Ukkonen vai de menos 13 até 13. Quantos índices ela contém?
 
-The answer is **27**. There are 13 negative indices, one zero index and 13 positive indices, giving 2 times 13 plus 1 = 27 indices.
+A resposta é **27**. Há 13 índices negativos, um índice zero e 13 índices positivos, o que dá 2 vezes 13 mais 1 = 27 índices.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Suffix trees and Ukkonen's online construction drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Árvores de sufixos e construção online de Ukkonen remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Suffix trees and Ukkonen's online construction is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Árvores de sufixos e construção online de Ukkonen é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Prefix tries and compressed radix trees and LCP arrays and Kasai's linear-time algorithm. It provides the foundation for Suffix automaton and endpos equivalence classes.
+Esta aula se baseia em Tries de prefixo e árvores radix comprimidas e Vetores de LCP e algoritmo linear de Kasai. Ela fornece a base para Autômato de sufixos e classes de equivalência endpos.

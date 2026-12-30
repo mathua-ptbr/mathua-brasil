@@ -1,156 +1,156 @@
-> Content sourced from [Algebrica](https://algebrica.org/rolles-theorem/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/rolles-theorem/), CC BY-NC 4.0
 
-## Statement
+## Enunciado
 
-Given a function \(f(x)\) defined on a closed and bounded interval \([a, b]\), such that the following conditions are satisfied:
+Dada uma função \(f(x)\) definida em um intervalo fechado e limitado \([a, b]\), tal que as seguintes condições sejam satisfeitas:
 
-  * \(f(x)\) is [continuous](<../continuous-functions/>) on the closed interval \([a, b]\).
-  * \(f(x)\) is [differentiable](<../derivatives>) on the open interval \((a, b)\).
+  * \(f(x)\) é [contínua](<../continuous-functions/>) no intervalo fechado \([a, b]\).
+  * \(f(x)\) é [diferenciável](<../derivatives>) no intervalo aberto \((a, b)\).
   * \(f(a) = f(b)\).
 
 
-Then, there exists at least one point \(c \in (a, b)\) such that \(f' \left(c \right) = 0 \)
+Então, existe pelo menos um ponto \(c \in (a, b)\) tal que \(f' \left(c \right) = 0 \)
 
-###### Rolle’s Theorem is a special case of the [Mean Value Theorem](<../lagrange-theorem/>) (Lagrange). Under the same hypotheses of continuity on \([a,b]\) and differentiability on \((a,b)\), if \( f(a) = f(b) \), then the secant slope is zero and there exists \( c \in (a,b) \) such that \( f'(c) = 0 \).
+###### O Teorema de Rolle é um caso particular do [Teorema do Valor Médio](<../lagrange-theorem/>) (Lagrange). Sob as mesmas hipóteses de continuidade em \([a,b]\) e diferenciabilidade em \((a,b)\), se \( f(a) = f(b) \), então o coeficiente angular da secante é zero e existe \( c \in (a,b) \) tal que \( f'(c) = 0 \).
 
-## A geometric view of Rolle’s theorem
+## Uma visão geométrica do teorema de Rolle
 
-From a geometric point of view, Rolle’s theorem states that there always exists at least one point \(c\) where the tangent to the graph is parallel to the line \(AB\) passing through the points \(A\) and \(B\), and thus parallel to the \(x\)-axis.
+Do ponto de vista geométrico, o teorema de Rolle afirma que sempre existe pelo menos um ponto \(c\) onde a reta tangente ao gráfico é paralela à reta \(AB\) que passa pelos pontos \(A\) e \(B\) e, portanto, paralela ao eixo \(x\).
 
 ![](/diagrams/algebrica/rolle-theorem-1-1.png)
 
-##### Rolle’s Theorem helps illustrate the idea that a function reaching the same value at two points must have a flat tangent somewhere in between. This concept underlies many real-world applications, such as finding the peak of a parabolic trajectory.
+##### O Teorema de Rolle ajuda a ilustrar a ideia de que uma função que atinge o mesmo valor em dois pontos deve ter uma reta tangente horizontal em algum ponto intermediário. Esse conceito está na base de muitas aplicações do mundo real, como encontrar o vértice de uma trajetória parabólica.
 
-## Proof
+## Demonstração
 
-By the [Weierstrass’s Theorem](<../weierstrass-theorem/>), since \(f(x)\) is continuous on \([a, b]\), it attains a maximum and a minimum on \([a, b]\). Let:
+Pelo [Teorema de Weierstrass](<../weierstrass-theorem/>), como \(f(x)\) é contínua em \([a, b]\), ela atinge um máximo e um mínimo em \([a, b]\). Seja:
 
 \[M = f(x_M), \quad m = f(x_m)\]
 
-where \(x_M, x_m \in [a, b]\) are points where \(f(x)\) reaches its maximum \(M\) and minimum \(m\), respectively. If \(M = m\), the function \(f(x)\) is constant, and hence for all \(x \in (a, b)\) \(f'(x) = 0\). In this case, the theorem is trivially true.
+onde \(x_M, x_m \in [a, b]\) são pontos onde \(f(x)\) atinge seu máximo \(M\) e seu mínimo \(m\), respectivamente. Se \(M = m\), a função \(f(x)\) é constante e, portanto, para todo \(x \in (a, b)\), \(f'(x) = 0\). Nesse caso, o teorema é trivialmente verdadeiro.
 
 
-Now assume \(M > m\). Since \(f(a) = f(b)\), if both the maximum and the minimum were attained only at the endpoints, we would have \(f(a) = f(b) = M = m\), contradicting \(M > m\). Therefore, at least one of \(M\) or \(m\) is attained at some interior point \(c \in (a, b)\).
+Suponha agora que \(M > m\). Como \(f(a) = f(b)\), se tanto o máximo quanto o mínimo fossem atingidos apenas nos extremos, teríamos \(f(a) = f(b) = M = m\), contradizendo \(M > m\). Portanto, pelo menos um entre \(M\) ou \(m\) é atingido em algum ponto interior \(c \in (a, b)\).
 
-  * \(f(x)\) reaches a local maximum at \(c \in (a, b)\): since \(f\) is differentiable at \(c\) and \(c\) is an interior extremum, by [Fermat’s Theorem](<../fermat-theorem/>) the derivative satisfies \(f' \left(c \right) = 0.\)
-  * \(f(x)\) reaches a local minimum at \(c \in (a, b)\): similarly, by [Fermat’s Theorem](<../fermat-theorem/>), the derivative satisfies: \(f' \left(c \right) = 0.\)
-
-
-Thus, in both cases, there exists at least one \(c \in (a, b)\) such that \(f' \left(c \right) = 0.\)
-
-## Failure of the hypotheses in Rolle’s Theorem
-
-Rolle’s Theorem is a conditional statement, and its conclusion is valid only if all three hypotheses are satisfied simultaneously. To demonstrate the necessity of each condition, it is instructive to analyse cases where one hypothesis is omitted.
+  * \(f(x)\) atinge um máximo local em \(c \in (a, b)\): como \(f\) é diferenciável em \(c\) e \(c\) é um extremo interior, pelo [Teorema de Fermat](<../fermat-theorem/>) a derivada satisfaz \(f' \left(c \right) = 0.\)
+  * \(f(x)\) atinge um mínimo local em \(c \in (a, b)\): de modo análogo, pelo [Teorema de Fermat](<../fermat-theorem/>), a derivada satisfaz: \(f' \left(c \right) = 0.\)
 
 
-The first hypothesis requires continuity on the closed interval \([a, b]\), so consider the following function:
+Assim, em ambos os casos, existe pelo menos um \(c \in (a, b)\) tal que \(f' \left(c \right) = 0.\)
+
+## Falha das hipóteses no Teorema de Rolle
+
+O Teorema de Rolle é uma proposição condicional, e sua conclusão é válida apenas se as três hipóteses forem satisfeitas simultaneamente. Para demonstrar a necessidade de cada condição, é instrutivo analisar casos em que uma hipótese é omitida.
+
+
+A primeira hipótese exige continuidade no intervalo fechado \([a, b]\), então considere a seguinte função:
 
 \[f(x) = \begin{cases} x & \text{if } x \in [0, 1) \\\\[0.5em] 0 & \text{if } x = 1 \end{cases} \]
 
-This function satisfies \(f(0) = f(1) = 0\) and is differentiable on \((0, 1)\) with derivative \(f'(x) = 1\) throughout the open interval. However, there is no point \(c \in (0, 1)\) where \(f'(c) = 0\). The failure arises from a jump discontinuity at \(x = 1\), violating the continuity hypothesis. The derivative remains nonzero because the function increases strictly until the discontinuity.
+Essa função satisfaz \(f(0) = f(1) = 0\) e é diferenciável em \((0, 1)\) com derivada \(f'(x) = 1\) em todo o intervalo aberto. No entanto, não existe ponto \(c \in (0, 1)\) onde \(f'(c) = 0\). A falha decorre de uma descontinuidade de salto em \(x = 1\), violando a hipótese de continuidade. A derivada permanece não nula porque a função cresce estritamente até a descontinuidade.
 
 
-The second hypothesis requires differentiability on the open interval \((a, b)\). The absolute value function \(f(x) = |x|\) on \([-1, 1]\) is continuous on the closed interval and satisfies \(f(-1) = f(1) = 1\), so the first and third hypotheses are met. However, at \(x = 0\), the function has a corner and the derivative does not exist.
+A segunda hipótese exige diferenciabilidade no intervalo aberto \((a, b)\). A função valor absoluto \(f(x) = |x|\) em \([-1, 1]\) é contínua no intervalo fechado e satisfaz \(f(-1) = f(1) = 1\), de modo que a primeira e a terceira hipóteses são satisfeitas. No entanto, em \(x = 0\), a função apresenta um bico e a derivada não existe.
 
-The left and right derivatives at this point are \(-1\) and 1, respectively, indicating non-differentiability on all of \((-1, 1)\). Consequently, there is no horizontal tangent in the interior, demonstrating that differentiability is essential.
+As derivadas à esquerda e à direita nesse ponto são \(-1\) e 1, respectivamente, indicando não diferenciabilidade em todo o intervalo \((-1, 1)\). Consequentemente, não existe reta tangente horizontal no interior, demonstrando que a diferenciabilidade é essencial.
 
 
-The third hypothesis requires that the function values at the endpoints are equal. A strictly monotonic function can be continuous and differentiable everywhere, yet may lack an interior stationary point. For example, \(f(x) = x\) on \([0, 1]\) satisfies \(f(0) \neq f(1)\).
+A terceira hipótese exige que os valores da função nos extremos sejam iguais. Uma função estritamente monótona pode ser contínua e diferenciável em todos os pontos, mas ainda assim pode não ter um ponto estacionário interior. Por exemplo, \(f(x) = x\) em \([0, 1]\) satisfaz \(f(0) \neq f(1)\).
 
-Since \(f'(x) = 1\) for all \(x \in (0, 1)\), the derivative never vanishes. This demonstrates that equal endpoint values are necessary to guarantee an interior stationary point, regardless of other properties.
+Como \(f'(x) = 1\) para todo \(x \in (0, 1)\), a derivada nunca se anula. Isso demonstra que valores iguais nos extremos são necessários para garantir um ponto estacionário interior, independentemente de outras propriedades.
 
-## Example
+## Exemplo
 
-Let’s consider the function:
+Vamos considerar a função:
 
 \[f(x) = x^2 - 4x + 3 \]
 
-on the closed interval \( [1, 3] \). We want to verify whether Rolle’s Theorem applies, and if so, find the value of \( c \) such that \( f^\prime ( c ) = 0 \).
+no intervalo fechado \( [1, 3] \). Queremos verificar se o Teorema de Rolle se aplica e, em caso afirmativo, encontrar o valor de \( c \) tal que \( f^\prime ( c ) = 0 \).
 
 
-First, we check the three conditions required by Rolle’s Theorem:
+Primeiro, verificamos as três condições exigidas pelo Teorema de Rolle:
 
-  * Continuity: the function is a [polynomial](<../polynomials>), so it is continuous on the entire real [line](<../lines>), including the interval \( [1, 3] \).
+  * Continuidade: a função é um [polinômio](<../polynomials>), portanto é contínua em toda a [reta](<../lines>) real, incluindo o intervalo \( [1, 3] \).
 
-  * Differentiability: since \( f(x) \) is a polynomial, it is differentiable on \( (1, 3) \).
+  * Diferenciabilidade: como \( f(x) \) é um polinômio, ela é diferenciável em \( (1, 3) \).
 
-  * Let’s now verify that the value of the function at the endpoints is the same:
+  * Vamos agora verificar que o valor da função nos extremos é o mesmo:
 
 
 \[f(1) = 1^2 - 4(1) + 3 = 0 \\\\[0.5em] f(3) = 3^2 - 4(3) + 3 = 0 \]
 
-Since all three conditions are satisfied, Rolle’s Theorem guarantees that there is at least one value \( c \in (1, 3) \) such that \( f^\prime ( c ) = 0 \). Let’s find it.
+Como as três condições são satisfeitas, o Teorema de Rolle garante que existe pelo menos um valor \( c \in (1, 3) \) tal que \( f^\prime ( c ) = 0 \). Vamos encontrá-lo.
 
 
-We compute the derivative: \[f'(x) = 2x - 4 \]
+Calculamos a derivada: \[f'(x) = 2x - 4 \]
 
-Now solve: \[f^\prime ( c ) = 0 \rightarrow 2c - 4 = 0 \rightarrow c = 2 \]
+Agora resolvemos: \[f^\prime ( c ) = 0 \rightarrow 2c - 4 = 0 \rightarrow c = 2 \]
 
-So, the point \( c = 2 \) lies within the interval \( (1, 3) \), and at that point, the derivative is zero. This means the function has a horizontal tangent line at \( x = 2 \), as predicted by Rolle’s Theorem.
+Assim, o ponto \( c = 2 \) está dentro do intervalo \( (1, 3) \) e, nesse ponto, a derivada é zero. Isso significa que a função tem uma reta tangente horizontal em \( x = 2 \), como previsto pelo Teorema de Rolle.
 
-## Exercises: check whether Rolle’s Theorem is applicable to the following functions, and if so, find the point \( c \) where \( f^\prime ( c ) = 0. \)
+## Exercícios: verifique se o Teorema de Rolle é aplicável às seguintes funções e, em caso afirmativo, encontre o ponto \( c \) onde \( f^\prime ( c ) = 0. \)
 
-  * \[\text{1. } \quad f(x) = \sqrt{4 - x^2} \] [solution](<#e1>)
+  * \[\text{1. } \quad f(x) = \sqrt{4 - x^2} \] [solução](<#e1>)
 
-  * \[\text{2. } \quad f(x) = |x - 1| \] [solution](<#e2>)
+  * \[\text{2. } \quad f(x) = |x - 1| \] [solução](<#e2>)
 
 
-## Exercise 1
+## Exercício 1
 
-Let’s consider the following function on the closed interval \( [-2, 2] \):
+Vamos considerar a seguinte função no intervalo fechado \( [-2, 2] \):
 
 \[f(x) = \sqrt{4 - x^2} \]
 
-This is not a polynomial, but we can still check whether Rolle’s Theorem applies. The function is a square [root](<../radicals>) of a [quadratic expression](<../quadratic-equations>), and it is defined and continuous for all \( x \) such that \( 4 - x^2 \geq 0 \). This [inequality](<../linear-inequalities>) holds exactly on the interval \( [-2, 2] \), so the function is continuous on the entire interval.
+Esta não é um polinômio, mas ainda podemos verificar se o Teorema de Rolle se aplica. A função é uma [raiz](<../radicals>) quadrada de uma [expressão quadrática](<../quadratic-equations>), e está definida e é contínua para todo \( x \) tal que \( 4 - x^2 \geq 0 \). Essa [inequação](<../linear-inequalities>) vale exatamente no intervalo \( [-2, 2] \), então a função é contínua em todo o intervalo.
 
 
-The function is differentiable on the open interval \( (-2, 2) \) because there are no corners or cusps, and the square root is smooth where defined. The derivative of the function is given by:
+A função é diferenciável no intervalo aberto \( (-2, 2) \) porque não há bicos nem cúspides, e a raiz quadrada é suave onde está definida. A derivada da função é dada por:
 
 \[f'(x) = \frac{-x}{\sqrt{4 - x^2}}\]
 
-The derivative diverges as \(x \to \pm 2\), indicating that the function is not differentiable at the endpoints. However, this does not violate Rolle’s Theorem, which requires differentiability only on the open interval \((-2, 2)\).
+A derivada diverge quando \(x \to \pm 2\), indicando que a função não é diferenciável nos extremos. No entanto, isso não viola o Teorema de Rolle, que exige diferenciabilidade apenas no intervalo aberto \((-2, 2)\).
 
 
-Let’s check the values of the function at \( x = -2 \) and \( x = 2 \):
+Vamos verificar os valores da função em \( x = -2 \) e \( x = 2 \):
 
 \[\begin{aligned} &f(-2) = \sqrt{4 - (-2)^2} = \sqrt{0} = 0 \\\\[0.5em] &f(2) = \sqrt{4 - 2^2} = \sqrt{0} = 0 \end{aligned} \]
 
-Since the function values at the endpoints are equal, all the conditions of Rolle’s Theorem are satisfied.
+Como os valores da função nos extremos são iguais, todas as condições do Teorema de Rolle são satisfeitas.
 
 
-Now we apply the theorem. It tells us that there must be at least one value \( c \in (-2, 2) \) such that the \(f'( c ) = 0\). We first compute the derivative:
+Agora aplicamos o teorema. Ele nos diz que deve existir pelo menos um valor \( c \in (-2, 2) \) tal que \(f'( c ) = 0\). Primeiro calculamos a derivada:
 
 \[f^\prime(x) = \frac{-x}{\sqrt{4 - x^2}} \]
 
-Now we solve:
+Agora resolvemos:
 
 \[f^\prime ( c ) = 0 \Rightarrow \frac{-c}{\sqrt{4 - c^2}} = 0 \rightarrow c = 0 \]
 
-The function satisfies all the conditions of Rolle’s Theorem, and the point \( c = 0 \) is the value where the derivative is zero. So, the function has a horizontal tangent line at \( x = 0. \)
+A função satisfaz todas as condições do Teorema de Rolle, e o ponto \( c = 0 \) é o valor onde a derivada é zero. Assim, a função tem uma reta tangente horizontal em \( x = 0. \)
 
-## Exercise 2
+## Exercício 2
 
-Now let’s consider the following function on the closed interval \( [0, 2] \):
+Agora vamos considerar a seguinte função no intervalo fechado \( [0, 2] \):
 
 \[f(x) = |x - 1| \]
 
 
-The function \( f(x) = |x - 1| \) is an [absolute value function](<../absolute-value-function>). It is continuous on the entire real line, including the interval \( [0, 2] \).
+A função \( f(x) = |x - 1| \) é uma [função valor absoluto](<../absolute-value-function>). Ela é contínua em toda a reta real, incluindo o intervalo \( [0, 2] \).
 
 
-To analyze \( f(x) = |x - 1| \), observe the following: \[f(x) = \begin{cases} 1 - x & \text{if } x < 1 \\\\[0.5em] x - 1 & \text{if } x \geq 1 \end{cases} \]
+Para analisar \( f(x) = |x - 1| \), observe o seguinte: \[f(x) = \begin{cases} 1 - x & \text{if } x < 1 \\\\[0.5em] x - 1 & \text{if } x \geq 1 \end{cases} \]
 
-The left and right derivatives at \( x = 1 \) are computed as follows. The left derivative is:
+As derivadas à esquerda e à direita em \( x = 1 \) são calculadas como segue. A derivada à esquerda é:
 
 \[\lim_{h \to 0^-} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^-} \frac{|h|}{h} = -1 \]
 
-The right derivative is: \[\lim_{h \to 0^+} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^+} \frac{|h|}{h} = 1 \]
+A derivada à direita é: \[\lim_{h \to 0^+} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^+} \frac{|h|}{h} = 1 \]
 
-Because the left and right derivatives are not equal, the derivative does not exist at \( x = 1 \).
+Como as derivadas à esquerda e à direita não são iguais, a derivada não existe em \( x = 1 \).
 
-To apply Rolle’s Theorem, the function must be differentiable on the open interval \( (0, 2) \). But here’s the problem: At \( x = 1 \), the function has a [corner](<../points-of-non-differentiability/>), which means the derivative does not exist at that point. So the second condition of Rolle’s Theorem fails.
+Para aplicar o Teorema de Rolle, a função deve ser diferenciável no intervalo aberto \( (0, 2) \). Mas aqui está o problema: em \( x = 1 \), a função tem um [bico](<../points-of-non-differentiability/>), o que significa que a derivada não existe nesse ponto. Portanto, a segunda condição do Teorema de Rolle falha.
 
-## Selected references
+## Referências selecionadas
 
   * **Harvard University O. Knill**. [The Mean Value Theorem](https://people.math.harvard.edu/~knill/teaching/math1a_2014/handouts/26-rolle.pdf)
 

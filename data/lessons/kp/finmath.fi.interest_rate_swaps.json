@@ -1,29 +1,29 @@
 [
   {
-    "label": "Swap cash flows and valuation assumptions",
-    "section": "Interest rate swaps and par swap rates: definition and assumptions",
+    "label": "Fluxos de caixa do swap e premissas de avaliação",
+    "section": "Swaps de taxa de juros e taxas de swap par: definição e hipóteses",
     "subgoals": [
-      "Define the fixed leg and floating leg of a plain vanilla interest rate swap on notional N",
-      "Write the value to the fixed-rate payer as floating leg minus fixed leg using discount factors",
-      "State the single-curve, no-default and no-embedded-option assumptions"
+      "Definir a perna fixa e a perna flutuante de um swap de taxa de juros plain vanilla sobre um valor nocional N",
+      "Escrever o valor para o pagador da taxa fixa como perna flutuante menos perna fixa usando fatores de desconto",
+      "Enunciar as premissas de curva única, ausência de inadimplência e ausência de opções embutidas"
     ]
   },
   {
-    "label": "Par swap rate derivation",
-    "section": "Interest rate swaps and par swap rates: derivation and core formulas",
+    "label": "Dedução da taxa de swap par",
+    "section": "Swaps de taxa de juros e taxas de swap par: dedução e fórmulas centrais",
     "subgoals": [
-      "Explain why the floating-rate coupon stream has value N minus N times the final discount factor",
-      "Set the fixed-rate payer value to zero and solve for the par swap rate",
-      "Check that a one-period swap par rate reduces to the corresponding spot or forward rate"
+      "Explicar por que o fluxo de cupons da taxa flutuante tem valor N menos N vezes o fator de desconto final",
+      "Igualar a zero o valor para o pagador da taxa fixa e resolver para a taxa de swap par",
+      "Verificar que a taxa par de um swap de um período se reduz à taxa à vista ou a termo correspondente"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Interest rate swaps and par swap rates: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Swaps de taxa de juros e taxas de swap par: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute two-year discount factors from spot rates and obtain the par swap rate",
-      "Value an off-market swap at inception from its fixed rate and discount factors",
-      "Check the flat-curve boundary where the par swap rate equals the common spot rate"
+      "Calcular os fatores de desconto de dois anos a partir das taxas à vista e obter a taxa de swap par",
+      "Avaliar um swap fora do mercado na data de início a partir de sua taxa fixa e dos fatores de desconto",
+      "Verificar o caso-limite de curva plana em que a taxa de swap par é igual à taxa à vista comum"
     ]
   }
 ]

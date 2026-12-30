@@ -1,29 +1,29 @@
 [
   {
-    "label": "Irreducibility and prime vanishing ideals",
-    "section": "Definitions and hypotheses",
+    "label": "Irredutibilidade e ideais de anulamento primos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define irreducible closed set through proper closed unions",
-      "Prove equivalence of irreducible X, prime I(X) and domain k[X]",
-      "Test irreducibility from a quotient ring calculation"
+      "Definir conjunto fechado irredutível por meio de uniões fechadas próprias",
+      "Provar a equivalência entre X irredutível, I(X) primo e k[X] domínio",
+      "Testar a irredutibilidade a partir de um cálculo no anel quociente"
     ]
   },
   {
-    "label": "Noetherian decomposition into components",
-    "section": "Theorem and proof",
+    "label": "Decomposição noetheriana em componentes",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Use Noetherianity to terminate a descending chain of closed subsets",
-      "Identify irreducible components with minimal prime ideals",
-      "State uniqueness of components up to order"
+      "Usar a noetherianidade para terminar uma cadeia descendente de subconjuntos fechados",
+      "Identificar as componentes irredutíveis com ideais primos minimais",
+      "Enunciar a unicidade das componentes a menos da ordem"
     ]
   },
   {
-    "label": "Reducible line pair and connected counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Par de retas redutível e contraexemplo conexo",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Factor x^2 minus 1 over a field of characteristic not two",
-      "Decompose the coordinate ring into k times k",
-      "Verify V(xy) is connected while its two axis components are disjoint in ideal terms"
+      "Fatorar x^2 menos 1 sobre um corpo de característica diferente de dois",
+      "Decompor o anel de coordenadas em k vezes k",
+      "Verificar que V(xy) é conexo, embora suas duas componentes nos eixos sejam disjuntas em termos de ideais"
     ]
   }
 ]

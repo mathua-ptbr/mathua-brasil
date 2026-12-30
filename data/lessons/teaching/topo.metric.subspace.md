@@ -1,17 +1,17 @@
-# The Subspace Topology
+# A Topologia de Subespaço
 
-**Subspace topology:** For a subset $A$ of a space $X$, the open sets of $A$ are exactly the traces $A \cap U$ with $U$ open in $X$. This is the coarsest topology that makes the inclusion of $A$ into $X$ continuous.
+**Topologia de subespaço:** Para um subconjunto $A$ de um espaço $X$, os conjuntos abertos de $A$ são exatamente os traços $A \cap U$ com $U$ aberto em $X$. Esta é a topologia mais grosseira que torna a inclusão de $A$ em $X$ contínua.
 
-## Restricting the opens
+## Restringindo os abertos
 
-The subspace topology keeps the ambient opens but cuts them down to $A$. A set can be open in $A$ without being open in $X$, because the points outside $A$ are no longer available to witness the openness. The definition also makes the inclusion map continuous by construction.
+A topologia de subespaço mantém os abertos do espaço ambiente, mas os recorta em $A$. Um conjunto pode ser aberto em $A$ sem ser aberto em $X$, porque os pontos fora de $A$ não estão mais disponíveis para testemunhar a abertura. A definição também torna a aplicação de inclusão contínua por construção.
 
-## Worked: an open set inside [0,1]
+## Resolvido: um conjunto aberto dentro de [0,1]
 
-1. Take $A = [0,1]$ as a subspace of $\mathbb{R}$.
-2. The set $[0, 1/2)$ is the trace of $(-1, 1/2)$, which is open in $\mathbb{R}$.
-3. So $[0, 1/2)$ is open in the subspace, while it is not open in $\mathbb{R}$: no ball around 0 stays inside it.
+1. Tome $A = [0,1]$ como subespaço de $\mathbb{R}$.
+2. O conjunto $[0, 1/2)$ é o traço de $(-1, 1/2)$, que é aberto em $\mathbb{R}$.
+3. Logo $[0, 1/2)$ é aberto no subespaço, embora não seja aberto em $\mathbb{R}$: nenhuma bola em torno de 0 permanece dentro dele.
 
-## Which properties are inherited
+## Quais propriedades são herdadas
 
-Hausdorffness and metrizability pass to subspaces: separating ambient opens can be intersected with $A$. Compactness and connectedness do not always pass, because the subspace may omit the points that made the ambient space behave. Openness and closedness are relative: a subspace can have sets that are both, or neither, even when the ambient space is connected.
+A propriedade de Hausdorff e a metrizabilidade passam para subespaços: os abertos separadores do espaço ambiente podem ser intersectados com $A$. Compacidade e conexidade nem sempre passam, porque o subespaço pode omitir os pontos que faziam o espaço ambiente se comportar de certa maneira. A abertura e o fechamento são relativos: um subespaço pode ter conjuntos que são ambos, ou nenhum dos dois, mesmo quando o espaço ambiente é conexo.

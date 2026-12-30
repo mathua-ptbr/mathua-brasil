@@ -1,15 +1,15 @@
-# Limit of a sequence
+# Limite de uma sequência
 
-## The epsilon definition
+## A definição épsilon
 
-A sequence \(a_n\) tends to \(L\) when every positive \(\epsilon\) admits an index \(N\) such that \(|a_n-L|<\epsilon\) for all \(n>N\). Take \(a_n = 1/n\) and \(L = 0\). The inequality \(1/n < \epsilon\) holds once \(n > 1/\epsilon\), so \(\epsilon = 0.01\) needs \(N = 100\) while \(\epsilon = 0.001\) needs \(N = 1000\). The index depends on the tolerance.
+Uma sequência \(a_n\) tende a \(L\) quando todo \(\epsilon\) positivo admite um índice \(N\) tal que \(|a_n-L|<\epsilon\) para todo \(n>N\). Tome \(a_n = 1/n\) e \(L = 0\). A desigualdade \(1/n < \epsilon\) vale a partir do momento em que \(n > 1/\epsilon\), então \(\epsilon = 0,01\) exige \(N = 100\), enquanto \(\epsilon = 0,001\) exige \(N = 1000\). O índice depende da tolerância.
 
-## Limit laws
+## Leis dos limites
 
-Sums, products and quotients of convergent sequences converge to the matching combination, provided the denominator limit is not zero. If \(a_n \to 3\) and \(b_n \to 5\), then \(2a_n - b_n \to 6 - 5 = 1\), the product \(a_n b_n \to 15\) and the quotient \(a_n/b_n \to 3/5\). Each step quotes a limit already known, so no new epsilon argument is needed.
+Somas, produtos e quocientes de sequências convergentes convergem para a combinação correspondente, desde que o limite do denominador não seja zero. Se \(a_n \to 3\) e \(b_n \to 5\), então \(2a_n - b_n \to 6 - 5 = 1\), o produto \(a_n b_n \to 15\) e o quociente \(a_n/b_n \to 3/5\). Cada passo cita um limite já conhecido, de modo que nenhum novo argumento com épsilon é necessário.
 
-## A rational limit
+## Um limite racional
 
-Divide numerator and denominator by the highest power of \(n\) present. For \(a_n = (3n^2+2n)/(n^2-7)\) division by \(n^2\) gives \((3+2/n)/(1-7/n^2)\), which tends to 3. At \(n = 100\) the value is \(30200/9993 \approx 3.022\), just above 3 as the positive correction predicts. Degrees decide the outcome: a larger numerator diverges and a larger denominator gives zero.
+Divida numerador e denominador pela maior potência de \(n\) presente. Para \(a_n = (3n^2+2n)/(n^2-7)\), a divisão por \(n^2\) dá \((3+2/n)/(1-7/n^2)\), que tende a 3. Em \(n = 100\) o valor é \(30200/9993 \approx 3,022\), logo acima de 3, como prevê a correção positiva. Os graus decidem o resultado: um numerador de grau maior diverge e um denominador de grau maior dá zero.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

@@ -1,37 +1,37 @@
-# Community Jacobian matrix and local ecological stability
+# Matriz jacobiana da comunidade e estabilidade ecológica local
 
-Linearizing a multispecies ecological model around an equilibrium yields the community Jacobian matrix. Its eigenvalues determine whether small perturbations grow or decay. For two species the trace and determinant decide local stability without computing eigenvalues explicitly: negative trace and positive determinant place both eigenvalues in the left half-plane.
+Linearizar um modelo ecológico multiespécies em torno de um equilíbrio produz a matriz jacobiana da comunidade. Seus autovalores determinam se pequenas perturbações crescem ou decaem. Para duas espécies, o traço e o determinante decidem a estabilidade local sem calcular autovalores explicitamente: traço negativo e determinante positivo colocam ambos os autovalores no semiplano esquerdo.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $\mathbf{x}(t)\in\mathbb{R}^n$ be species abundances near an equilibrium $\mathbf{x}^*$ where the vector field $\mathbf{f}(\mathbf{x}^*)=\mathbf{0}$. Write $\mathbf{x}=\mathbf{x}^*+\mathbf{u}$ with $|\mathbf{u}|$ small. The linearization is $\dot{\mathbf{u}}=J\mathbf{u}$ where $J_{ij}=\partial f_i/\partial x_j$ evaluated at $\mathbf{x}^*$. For two species $J=\begin{pmatrix}j_{11}&j_{12}\\j_{21}&j_{22}\end{pmatrix}$ has constant entries if the equilibrium is fixed. Local asymptotic stability means every eigenvalue has strictly negative real part.
+Seja $\mathbf{x}(t)\in\mathbb{R}^n$ as abundâncias das espécies próximas de um equilíbrio $\mathbf{x}^*$ onde o campo vetorial $\mathbf{f}(\mathbf{x}^*)=\mathbf{0}$. Escreva $\mathbf{x}=\mathbf{x}^*+\mathbf{u}$ com $|\mathbf{u}|$ pequeno. A linearização é $\dot{\mathbf{u}}=J\mathbf{u}$ onde $J_{ij}=\partial f_i/\partial x_j$ avaliada em $\mathbf{x}^*$. Para duas espécies, $J=\begin{pmatrix}j_{11}&j_{12}\\j_{21}&j_{22}\end{pmatrix}$ tem entradas constantes se o equilíbrio é fixo. Estabilidade assintótica local significa que todo autovalor tem parte real estritamente negativa.
 
-## Community Jacobian and linearization
+## Matriz jacobiana da comunidade e linearização
 
-For two species with equations $\dot x_1=f_1(x_1,x_2)$ and $\dot x_2=f_2(x_1,x_2)$ the Jacobian at equilibrium is $J=\begin{pmatrix}\partial f_1/\partial x_1&\partial f_1/\partial x_2\\\partial f_2/\partial x_1&\partial f_2/\partial x_2\end{pmatrix}$. Its trace is $T=j_{11}+j_{22}$ and its determinant is $D=j_{11}j_{22}-j_{12}j_{21}$. The characteristic polynomial is $\lambda^2-T\lambda+D=0$. In a common ecological sign pattern the diagonal entries are negative ($j_{11}=-a$, $j_{22}=-d$ with $a,d>0$) representing self-regulation, while off-diagonal entries can be positive or negative depending on whether the interaction is mutualistic, competitive or predator-prey. The linearization predicts local behavior only sufficiently close to the equilibrium.
+Para duas espécies com equações $\dot x_1=f_1(x_1,x_2)$ e $\dot x_2=f_2(x_1,x_2)$, a jacobiana no equilíbrio é $J=\begin{pmatrix}\partial f_1/\partial x_1&\partial f_1/\partial x_2\\\partial f_2/\partial x_1&\partial f_2/\partial x_2\end{pmatrix}$. Seu traço é $T=j_{11}+j_{22}$ e seu determinante é $D=j_{11}j_{22}-j_{12}j_{21}$. O polinômio característico é $\lambda^2-T\lambda+D=0$. Em um padrão de sinais ecológico comum, as entradas da diagonal são negativas ($j_{11}=-a$, $j_{22}=-d$ com $a,d>0$), representando autorregulação, enquanto as entradas fora da diagonal podem ser positivas ou negativas dependendo de a interação ser mutualística, competitiva ou predador-presa. A linearização prevê o comportamento local apenas suficientemente próximo do equilíbrio.
 
-## Trace and determinant stability criteria
+## Critérios de estabilidade por traço e determinante
 
-The eigenvalues of a two-by-two matrix satisfy $\lambda_{1,2}=\frac{T\pm\sqrt{T^2-4D}}{2}$. If $T<0$ and $D>0$ both eigenvalues have negative real part, so the equilibrium is locally asymptotically stable. For our sign pattern $J=\begin{pmatrix}-a&b\\c&-d\end{pmatrix}$ with $a,b,c,d>0$ the trace is $T=-(a+d)<0$ automatically and the determinant is $D=ad-bc$. Therefore stability reduces to $ad>bc$: intraspecific self-limitation must dominate the product of interspecific interaction strengths. If $D<0$ the eigenvalues are real of opposite sign, giving a saddle. If $T>0$ and $D>0$ the equilibrium is unstable. When $T=0$ and $D>0$ eigenvalues are pure imaginary and linearization predicts neutral cycling.
+Os autovalores de uma matriz dois por dois satisfazem $\lambda_{1,2}=\frac{T\pm\sqrt{T^2-4D}}{2}$. Se $T<0$ e $D>0$, ambos os autovalores têm parte real negativa, logo o equilíbrio é localmente assintoticamente estável. Para o nosso padrão de sinais $J=\begin{pmatrix}-a&b\\c&-d\end{pmatrix}$ com $a,b,c,d>0$, o traço é $T=-(a+d)<0$ automaticamente e o determinante é $D=ad-bc$. Portanto, a estabilidade se reduz a $ad>bc$: a autolimitação intraespecífica deve dominar o produto das intensidades de interação interespecífica. Se $D<0$, os autovalores são reais de sinais opostos, dando uma sela. Se $T>0$ e $D>0$, o equilíbrio é instável. Quando $T=0$ e $D>0$, os autovalores são imaginários puros e a linearização prevê ciclos neutros.
 
-## Derivation
+## Dedução
 
-### Eigenvalues and dominant decay rate
+### Autovalores e taxa de decaimento dominante
 
-When stability holds the eigenvalue with real part closest to zero controls the slowest decay of perturbations. For $J=\begin{pmatrix}-a&b\\c&-d\end{pmatrix}$ the discriminant is $T^2-4D=(a+d)^2-4(ad-bc)=(a-d)^2+4bc>0$ when $b,c>0$, so eigenvalues are real and distinct. The larger eigenvalue is $\lambda_{1}=\frac{-(a+d)+\sqrt{(a-d)^2+4bc}}{2}$ and the smaller is $\lambda_2=\frac{-(a+d)-\sqrt{(a-d)^2+4bc}}{2}$. Because $\lambda_1$ is closer to zero, a generic perturbation decays like $e^{\lambda_1 t}$. If $b$ or $c$ is zero the formulas still apply and eigenvalues become $-a$ and $-d$. A community with weak self-regulation and strong mutualistic coupling can have $bc>ad$, flipping the determinant negative and destabilizing the equilibrium.
+Quando a estabilidade vale, o autovalor com parte real mais próxima de zero controla o decaimento mais lento das perturbações. Para $J=\begin{pmatrix}-a&b\\c&-d\end{pmatrix}$, o discriminante é $T^2-4D=(a+d)^2-4(ad-bc)=(a-d)^2+4bc>0$ quando $b,c>0$, logo os autovalores são reais e distintos. O maior autovalor é $\lambda_{1}=\frac{-(a+d)+\sqrt{(a-d)^2+4bc}}{2}$ e o menor é $\lambda_2=\frac{-(a+d)-\sqrt{(a-d)^2+4bc}}{2}$. Como $\lambda_1$ está mais próximo de zero, uma perturbação genérica decai como $e^{\lambda_1 t}$. Se $b$ ou $c$ for zero, as fórmulas ainda se aplicam e os autovalores se tornam $-a$ e $-d$. Uma comunidade com autorregulação fraca e acoplamento mutualístico forte pode ter $bc>ad$, tornando o determinante negativo e desestabilizando o equilíbrio.
 
-## Worked example
+## Exemplo resolvido
 
-Take $J=\begin{pmatrix}-6&2\\3&-8\end{pmatrix}$. The trace is $T=-6-8=-14$ and the determinant is $D=6\cdot 8-2\cdot 3=48-6=42$. Both $T<0$ and $D>0$, so the equilibrium is locally stable. The discriminant is $T^2-4D=196-168=28$, with $\sqrt{28}\approx 5.292$. The eigenvalues are $\lambda_1=(-14+5.292)/2\approx -4.354$ and $\lambda_2=(-14-5.292)/2\approx -9.646$. A perturbation decays asymptotically like $e^{-4.354 t}$ in the slow direction.
+Tome $J=\begin{pmatrix}-6&2\\3&-8\end{pmatrix}$. O traço é $T=-6-8=-14$ e o determinante é $D=6\cdot 8-2\cdot 3=48-6=42$. Como $T<0$ e $D>0$, o equilíbrio é localmente estável. O discriminante é $T^2-4D=196-168=28$, com $\sqrt{28}\approx 5,292$. Os autovalores são $\lambda_1=(-14+5,292)/2\approx -4,354$ e $\lambda_2=(-14-5,292)/2\approx -9,646$. Uma perturbação decai assintoticamente como $e^{-4,354 t}$ na direção lenta.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-Trace and determinant criteria are local and linear: they say nothing about stability far from equilibrium or about coexistence of multiple equilibria. If $T=0$ and $D>0$ the linearization is a center, and nonlinear terms determine whether the equilibrium is stable or unstable, as in Lotka-Volterra with no self-limitation. The formula assumes a smooth vector field and a hyperbolic equilibrium; if an eigenvalue has zero real part linearization is inconclusive. Also, entries must be evaluated at the actual equilibrium, not at arbitrary populations.
+Os critérios de traço e determinante são locais e lineares: nada dizem sobre a estabilidade longe do equilíbrio nem sobre a coexistência de múltiplos equilíbrios. Se $T=0$ e $D>0$, a linearização é um centro, e os termos não lineares determinam se o equilíbrio é estável ou instável, como em Lotka-Volterra sem autolimitação. A fórmula pressupõe um campo vetorial suave e um equilíbrio hiperbólico; se um autovalor tem parte real nula, a linearização é inconclusiva. Além disso, as entradas devem ser avaliadas no equilíbrio real, não em populações arbitrárias.
 
-### Common mistake
+### Erro comum
 
-Students often check only that diagonal entries are negative and conclude stability, ignoring off-diagonal coupling. A matrix with negative diagonal can still be unstable if $bc>ad$ so that $D<0$ and a saddle appears. Another mistake is to use the trace and determinant criterion for matrices larger than two by two; for three or more species all eigenvalues must be checked even though trace must be negative and determinant signs alternate with stability (Routh-Hurwitz conditions).
+Os estudantes frequentemente verificam apenas que as entradas da diagonal são negativas e concluem estabilidade, ignorando o acoplamento fora da diagonal. Uma matriz com diagonal negativa ainda pode ser instável se $bc>ad$, de modo que $D<0$ e surge uma sela. Outro erro é usar o critério de traço e determinante para matrizes maiores que dois por dois; para três ou mais espécies, todos os autovalores devem ser verificados, ainda que o traço deva ser negativo e os sinais dos determinantes se alternem com a estabilidade (condições de Routh-Hurwitz).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Lotka-Volterra competition and linear stability. It leads to May's random matrix bound and to spatial Turing instability.
+Esta aula se apoia na competição de Lotka-Volterra e na estabilidade linear. Ela leva ao limite de matrizes aleatórias de May e à instabilidade espacial de Turing.

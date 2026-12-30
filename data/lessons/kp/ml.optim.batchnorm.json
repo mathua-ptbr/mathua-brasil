@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: normalizing one batch",
-    "section": "Worked: normalizing one batch",
+    "label": "Resolvido: normalizando um lote",
+    "section": "Resolvido: normalizando um lote",
     "subgoals": [
-      "Compute the batch mean",
-      "Compute the batch variance",
-      "Standardize then scale and shift"
+      "Calcular a média do lote",
+      "Calcular a variância do lote",
+      "Padronizar e depois escalar e deslocar"
     ]
   },
   {
-    "label": "Worked: test time without batches",
-    "section": "Worked: test time without batches",
+    "label": "Resolvido: tempo de teste sem lotes",
+    "section": "Resolvido: tempo de teste sem lotes",
     "subgoals": [
-      "Track running averages in training",
-      "Freeze population stats for inference",
-      "Keep learned gamma and beta"
+      "Acompanhar as médias móveis no treinamento",
+      "Congelar as estatísticas populacionais para a inferência",
+      "Manter os gama e beta aprendidos"
     ]
   },
   {
-    "label": "When normalization stabilizes",
-    "section": "When normalization stabilizes",
+    "label": "Quando a normalização estabiliza",
+    "section": "Quando a normalização estabiliza",
     "subgoals": [
-      "Read stable inputs every batch",
-      "Raise the learning rate safely",
-      "Recover identity via gamma and beta"
+      "Ler entradas estáveis a cada lote",
+      "Aumentar a taxa de aprendizado com segurança",
+      "Recuperar a identidade por meio de gama e beta"
     ]
   }
 ]

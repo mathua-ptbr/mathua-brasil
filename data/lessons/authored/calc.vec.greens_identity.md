@@ -1,17 +1,17 @@
-# Green's identities
+# Identidades de Green
 
-Green's identities are integration-by-parts formulas for the Laplacian. They relate a boundary integral of u times the normal derivative of v to interior gradients and the Laplacian.
+As identidades de Green são fórmulas de integração por partes para o laplaciano. Elas relacionam uma integral de fronteira de u vezes a derivada normal de v com os gradientes no interior e o laplaciano.
 
-## The first identity
+## A primeira identidade
 
-The first Green identity integrates u times the normal derivative of v over the boundary. The interior integral contains the dot product of the gradients plus u times the Laplacian of v. It is the divergence theorem applied to u grad v.
+A primeira identidade de Green integra u vezes a derivada normal de v sobre a fronteira. A integral no interior contém o produto escalar dos gradientes mais u vezes o laplaciano de v. É o teorema da divergência aplicado a u grad v.
 
-## Boundary term
+## Termo de fronteira
 
-For linear functions on the unit square, the gradients are constant. The boundary term becomes the area times their dot product. This makes the identity easy to check numerically.
+Para funções lineares no quadrado unitário, os gradientes são constantes. O termo de fronteira torna-se a área vezes o produto escalar entre eles. Isso torna a identidade fácil de verificar numericamente.
 
-## Symmetry
+## Simetria
 
-Swapping u and v leaves the gradient dot product unchanged. The boundary terms are symmetric when the functions are harmonic. The identity is the starting point for Green's functions.
+Trocar u e v deixa o produto escalar dos gradientes inalterado. Os termos de fronteira são simétricos quando as funções são harmônicas. A identidade é o ponto de partida para as funções de Green.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

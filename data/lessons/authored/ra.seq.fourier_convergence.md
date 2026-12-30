@@ -1,19 +1,19 @@
-# Convergence of Fourier series
+# Convergência de séries de Fourier
 
-Fourier coefficients measure the frequency content of a periodic function. Their decay controls the convergence of the Fourier series.
+Os coeficientes de Fourier medem o conteúdo de frequência de uma função periódica. Seu decaimento controla a convergência da série de Fourier.
 
-## Coefficient decay
+## Decaimento dos coeficientes
 
-Smooth functions have rapidly decaying Fourier coefficients. A coefficient of the form a over n to the p decays at rate p. The exponent is the relevant convergence parameter.
+Funções suaves têm coeficientes de Fourier que decaem rapidamente. Um coeficiente da forma a sobre n elevado a p decai a uma taxa p. O expoente é o parâmetro de convergência relevante.
 
-## The Dirichlet kernel
+## O núcleo de Dirichlet
 
-The Dirichlet kernel is the finite sum of exponentials. At zero its value is the number of terms, 2n plus 1. Its oscillations explain the Gibbs phenomenon.
+O núcleo de Dirichlet é a soma finita de exponenciais. Em zero, seu valor é o número de termos, 2n mais 1. Suas oscilações explicam o fenômeno de Gibbs.
 
-## Pointwise values
+## Valores pontuais
 
-At a point, a finite Fourier polynomial is the sum of its coefficients times the corresponding exponentials. At zero the exponentials are all one. The value is the sum of the coefficients.
+Em um ponto, um polinômio de Fourier finito é a soma de seus coeficientes multiplicados pelas exponenciais correspondentes. Em zero, as exponenciais são todas iguais a um. O valor é a soma dos coeficientes.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

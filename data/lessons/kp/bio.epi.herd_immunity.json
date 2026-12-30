@@ -1,29 +1,29 @@
 [
   {
-    "label": "Herd immunity threshold",
-    "section": "Herd immunity threshold",
+    "label": "Limiar de imunidade coletiva",
+    "section": "Limiar de imunidade coletiva",
     "subgoals": [
-      "Derive the herd immunity threshold p_c=1-1/R0 from R0(1-p)<1",
-      "Interpret the threshold as one minus the critical susceptible fraction",
-      "Compute the threshold for a given R0"
+      "Deduzir o limiar de imunidade coletiva p_c=1-1/R0 a partir de R0(1-p)<1",
+      "Interpretar o limiar como um menos a fração crítica de suscetíveis",
+      "Calcular o limiar para um dado R0"
     ]
   },
   {
-    "label": "Vaccination coverage and efficacy",
-    "section": "Vaccination coverage and efficacy",
+    "label": "Cobertura vacinal e eficácia",
+    "section": "Cobertura vacinal e eficácia",
     "subgoals": [
-      "Compute required coverage p_c=(1-1/R0)/e for imperfect efficacy",
-      "Recognize when required coverage exceeds 100 percent",
-      "Explain why efficacy enters the denominator"
+      "Calcular a cobertura necessária p_c=(1-1/R0)/e para eficácia imperfeita",
+      "Reconhecer quando a cobertura necessária ultrapassa 100 por cento",
+      "Explicar por que a eficácia entra no denominador"
     ]
   },
   {
-    "label": "Effective reproduction number after vaccination",
-    "section": "Effective reproduction number after vaccination",
+    "label": "Número de reprodução efetivo após a vacinação",
+    "section": "Número de reprodução efetivo após a vacinação",
     "subgoals": [
-      "Evaluate R_e=R0(1-ep) for given R0, coverage and efficacy",
-      "Decide whether the population is above or below herd immunity from R_e",
-      "Identify the combinations of coverage and efficacy that achieve R_e<1"
+      "Calcular R_e=R0(1-ep) para R0, cobertura e eficácia dados",
+      "Decidir se a população está acima ou abaixo da imunidade coletiva a partir de R_e",
+      "Identificar as combinações de cobertura e eficácia que resultam em R_e<1"
     ]
   }
 ]

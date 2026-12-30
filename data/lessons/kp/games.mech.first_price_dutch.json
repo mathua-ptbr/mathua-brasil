@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bid shading with uniform values",
-    "section": "Bid shading with uniform values",
+    "label": "Lances com redução de valor com valores uniformes",
+    "section": "Lance abaixo do valor com valores uniformes",
     "subgoals": [
-      "Compute a symmetric first-price bid for uniform values",
-      "Explain why equilibrium bids shade below value",
-      "Analyze how bid shading changes with the number of bidders"
+      "Calcular um lance simétrico de primeiro preço para valores uniformes",
+      "Explicar por que os lances de equilíbrio ficam abaixo do valor",
+      "Analisar como a redução do lance muda com o número de licitantes"
     ]
   },
   {
-    "label": "Winner surplus in a first-price auction",
-    "section": "Winner surplus in a first-price auction",
+    "label": "Excedente do vencedor em um leilão de primeiro preço",
+    "section": "Excedente do vencedor em um leilão de primeiro preço",
     "subgoals": [
-      "Compute first-price winner surplus",
-      "Explain the trade-off between winning probability and surplus",
-      "Distinguish first-price payments from second-price payments"
+      "Calcular o excedente do vencedor em um leilão de primeiro preço",
+      "Explicar o trade-off entre probabilidade de vitória e excedente",
+      "Distinguir pagamentos de primeiro preço de pagamentos de segundo preço"
     ]
   },
   {
-    "label": "Dutch auction price path",
-    "section": "Dutch auction price path",
+    "label": "Trajetória de preço do leilão holandês",
+    "section": "Trajetória de preço do leilão holandês",
     "subgoals": [
-      "Compute the Dutch auction clock price at a given time",
-      "Interpret the stopping decision as a bid choice",
-      "Explain strategic equivalence of Dutch and first-price sealed-bid auctions"
+      "Calcular o preço do relógio do leilão holandês em um dado instante",
+      "Interpretar a decisão de parada como uma escolha de lance",
+      "Explicar a equivalência estratégica entre leilões holandês e de primeiro preço com lances selados"
     ]
   }
 ]

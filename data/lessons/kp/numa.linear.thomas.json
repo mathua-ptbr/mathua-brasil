@@ -1,29 +1,29 @@
 [
   {
-    "label": "Tridiagonal structure",
-    "section": "Tridiagonal structure",
+    "label": "Estrutura tridiagonal",
+    "section": "Estrutura tridiagonal",
     "subgoals": [
-      "Recognize a tridiagonal matrix",
-      "Identify the three diagonals",
-      "Explain the storage saving"
+      "Reconhecer uma matriz tridiagonal",
+      "Identificar as três diagonais",
+      "Explicar a economia de armazenamento"
     ]
   },
   {
-    "label": "Forward elimination",
-    "section": "Forward elimination",
+    "label": "Eliminação progressiva",
+    "section": "Eliminação progressiva",
     "subgoals": [
-      "Perform the forward sweep",
-      "Update the right-hand side",
-      "Recognize a zero pivot"
+      "Realizar a varredura progressiva",
+      "Atualizar o lado direito",
+      "Reconhecer um pivô nulo"
     ]
   },
   {
-    "label": "Back substitution",
-    "section": "Back substitution",
+    "label": "Substituição regressiva",
+    "section": "Substituição regressiva",
     "subgoals": [
-      "Solve from the bottom up",
-      "Recover all unknowns",
-      "Compare the cost with general elimination"
+      "Resolver de baixo para cima",
+      "Recuperar todas as incógnitas",
+      "Comparar o custo com a eliminação geral"
     ]
   }
 ]

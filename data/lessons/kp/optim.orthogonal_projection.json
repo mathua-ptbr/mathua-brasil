@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Project a point",
-      "Measure the residual",
-      "Check orthogonality"
+      "Projetar um ponto",
+      "Medir o resíduo",
+      "Verificar a ortogonalidade"
     ]
   },
   {
-    "label": "A convex set",
-    "section": "A convex set",
+    "label": "Um conjunto convexo",
+    "section": "Um conjunto convexo",
     "subgoals": [
-      "Project onto a convex set",
-      "Handle a nonconvex set",
-      "Compare answers"
+      "Projetar sobre um conjunto convexo",
+      "Lidar com um conjunto não convexo",
+      "Comparar as respostas"
     ]
   },
   {
-    "label": "Nonexpansiveness",
-    "section": "Nonexpansiveness",
+    "label": "Não expansividade",
+    "section": "Não expansividade",
     "subgoals": [
-      "Compare two projections",
-      "Bound the distance",
-      "Use stability"
+      "Comparar duas projeções",
+      "Limitar a distância",
+      "Usar a estabilidade"
     ]
   }
 ]

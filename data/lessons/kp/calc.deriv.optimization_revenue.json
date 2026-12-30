@@ -1,29 +1,29 @@
 [
   {
-    "label": "Demand and revenue",
-    "section": "Demand and revenue",
+    "label": "Demanda e receita",
+    "section": "Demanda e receita",
     "subgoals": [
-      "Write demand as a function of price",
-      "Multiply price by quantity",
-      "Recognize the quadratic"
+      "Escrever a demanda como função do preço",
+      "Multiplicar o preço pela quantidade",
+      "Reconhecer a função quadrática"
     ]
   },
   {
-    "label": "The revenue-maximizing price",
-    "section": "The revenue-maximizing price",
+    "label": "O preço que maximiza a receita",
+    "section": "O preço que maximiza a receita",
     "subgoals": [
-      "Differentiate revenue",
-      "Solve for the price",
-      "Distinguish revenue from profit"
+      "Derivar a receita",
+      "Resolver para o preço",
+      "Distinguir receita de lucro"
     ]
   },
   {
-    "label": "Quantity and maximum revenue",
-    "section": "Quantity and maximum revenue",
+    "label": "Quantidade e receita máxima",
+    "section": "Quantidade e receita máxima",
     "subgoals": [
-      "Find the optimal quantity",
-      "Compute maximum revenue",
-      "Interpret the trade-off"
+      "Encontrar a quantidade ótima",
+      "Calcular a receita máxima",
+      "Interpretar o trade-off"
     ]
   }
 ]

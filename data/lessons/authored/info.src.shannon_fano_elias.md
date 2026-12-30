@@ -1,39 +1,39 @@
-# Shannon-Fano-Elias and arithmetic coding
+# Codificação de Shannon-Fano-Elias e codificação aritmética
 
-Shannon-Fano-Elias coding converts cumulative probabilities into binary intervals and selects a point near each interval midpoint. Arithmetic coding extends the same interval idea from one symbol to entire blocks, achieving entropy per symbol in the limit.
+A codificação de Shannon-Fano-Elias converte probabilidades acumuladas em intervalos binários e seleciona um ponto próximo ao ponto médio de cada intervalo. A codificação aritmética estende a mesma ideia de intervalo de um único símbolo para blocos inteiros, atingindo a entropia por símbolo no limite.
 
-## Interval assignment and cumulative probabilities
+## Atribuição de intervalos e probabilidades acumuladas
 
-Order the source symbols so that each has probability $p(x)>0$ and define the cumulative distribution $F(x)=\sum_{y<x}p(y)$ and the midpoint $\bar F(x)=F(x)+p(x)/2$. The interval $[F(x),F(x)+p(x))$ partitions $[0,1)$. The midpoint lies strictly inside its interval and its binary expansion encodes the symbol. The intervals of different symbols are disjoint and cover the unit interval.
+Ordene os símbolos da fonte de modo que cada um tenha probabilidade $p(x)>0$ e defina a distribuição acumulada $F(x)=\sum_{y<x}p(y)$ e o ponto médio $\bar F(x)=F(x)+p(x)/2$. O intervalo $[F(x),F(x)+p(x))$ particiona $[0,1)$. O ponto médio está estritamente dentro de seu intervalo e sua expansão binária codifica o símbolo. Os intervalos de símbolos diferentes são disjuntos e cobrem o intervalo unitário.
 
-## Shannon-Fano-Elias codeword lengths
+## Comprimentos de palavra-código de Shannon-Fano-Elias
 
-The SFE codeword for symbol $x$ is the binary expansion of $\bar F(x)$ truncated to
+A palavra-código SFE para o símbolo $x$ é a expansão binária de $\bar F(x)$ truncada em
 $$l(x)=\left\lceil\log_2\frac1{p(x)}\right\rceil+1$$
-bits. Adding the extra bit makes the represented dyadic interval of length $2^{-l(x)}$ fit inside the symbol interval because $2^{-l(x)}\le p(x)/2$. The resulting code is prefix-free and has expected length $L<H(X)+2$, since $l(x)<\log_2(1/p(x))+2$ and taking expectation yields the bound. It is typically within two bits of entropy rather than one bit as in Huffman coding.
+bits. Adicionar o bit extra faz com que o intervalo diádico representado de comprimento $2^{-l(x)}$ caiba dentro do intervalo do símbolo, pois $2^{-l(x)}\le p(x)/2$. O código resultante é livre de prefixo e tem comprimento esperado $L<H(X)+2$, já que $l(x)<\log_2(1/p(x))+2$ e tomar a esperança fornece o limitante. Ele costuma ficar dentro de dois bits da entropia, em vez de um bit como na codificação de Huffman.
 
-## Arithmetic coding as the block length limit
+## Codificação aritmética como limite de comprimento de bloco
 
-Arithmetic coding applies interval subdivision to a whole sequence. Each new symbol maps the current interval to a subinterval proportional to its probability. After $n$ symbols the final interval has length $\prod_{i=1}^n p(x_i)$ and any point inside identifies the sequence with about $\sum_i\log_2(1/p(x_i))$ bits. For an ergodic source the average length per symbol tends to the entropy rate $H(\mathcal X)$, so the constant overhead of single-symbol SFE disappears per symbol in the block limit.
+A codificação aritmética aplica a subdivisão de intervalos a uma sequência inteira. Cada novo símbolo mapeia o intervalo atual para um subintervalo proporcional à sua probabilidade. Após $n$ símbolos, o intervalo final tem comprimento $\prod_{i=1}^n p(x_i)$ e qualquer ponto dentro dele identifica a sequência com cerca de $\sum_i\log_2(1/p(x_i))$ bits. Para uma fonte ergódica, o comprimento médio por símbolo tende à taxa de entropia $H(\mathcal X)$, de modo que a sobrecarga constante da SFE de símbolo único desaparece por símbolo no limite de bloco.
 
-## Derivation
+## Dedução
 
-Order the symbols and set $F(x)=\sum_{y<x}p(y)$ and $\bar F(x)=F(x)+p(x)/2$. The midpoint lies inside the interval $[F(x),F(x)+p(x))$. Truncating the binary expansion of $\bar F(x)$ to
+Ordene os símbolos e defina $F(x)=\sum_{y<x}p(y)$ e $\bar F(x)=F(x)+p(x)/2$. O ponto médio está dentro do intervalo $[F(x),F(x)+p(x))$. Truncar a expansão binária de $\bar F(x)$ em
 $$l(x)=\left\lceil\log_2\frac1{p(x)}\right\rceil+1$$
-bits represents a dyadic interval of length $2^{-l(x)}\le p(x)/2$ around the midpoint, which lies inside the symbol interval. Hence different codewords cannot be prefixes. Since $l(x)<\log_2(1/p(x))+2$, averaging gives $L<H(X)+2$.
+bits representa um intervalo diádico de comprimento $2^{-l(x)}\le p(x)/2$ em torno do ponto médio, que está dentro do intervalo do símbolo. Portanto, palavras-código diferentes não podem ser prefixos uma da outra. Como $l(x)<\log_2(1/p(x))+2$, a média fornece $L<H(X)+2$.
 
-## Worked example
+## Exemplo resolvido
 
-Take the ordered source with probabilities $(1/4,1/4,1/2)$ on symbols $a,b,c$. The cumulative probabilities are $F(a)=0$, $F(b)=1/4$ and $F(c)=1/2$. The midpoints are $\bar F(a)=1/8$, $\bar F(b)=1/4+1/8=3/8$ and $\bar F(c)=1/2+1/4=3/4$. Their SFE lengths are $\lceil\log_2 4\rceil+1=3$ for $a$, 3 for $b$ and $\lceil\log_2 2\rceil+1=2$ for $c$. Truncating the binary expansions gives codewords 001, 011 and 11, whose Kraft sum is $1/8+1/8+1/4=1/2$. The expected length is $\tfrac14\cdot3+\tfrac14\cdot3+\tfrac12\cdot2=2.5$ bits while $H=1.5$ bits, so the SFE penalty exceeds one bit and remains below the upper bound $H+2=3.5$ bits.
+Considere a fonte ordenada com probabilidades $(1/4,1/4,1/2)$ nos símbolos $a,b,c$. As probabilidades acumuladas são $F(a)=0$, $F(b)=1/4$ e $F(c)=1/2$. Os pontos médios são $\bar F(a)=1/8$, $\bar F(b)=1/4+1/8=3/8$ e $\bar F(c)=1/2+1/4=3/4$. Seus comprimentos SFE são $\lceil\log_2 4\rceil+1=3$ para $a$, 3 para $b$ e $\lceil\log_2 2\rceil+1=2$ para $c$. Truncar as expansões binárias fornece as palavras-código 001, 011 e 11, cuja soma de Kraft é $1/8+1/8+1/4=1/2$. O comprimento esperado é $\tfrac14\cdot3+\tfrac14\cdot3+\tfrac12\cdot2=2.5$ bits, enquanto $H=1.5$ bits, de modo que a penalidade da SFE ultrapassa um bit e permanece abaixo do limitante superior $H+2=3.5$ bits.
 
-## Counterexample
+## Contraexemplo
 
-The SFE bound $L<H+2$ cannot be improved to $L<H+1$ in general. For the uniform ternary source $p=(1/3,1/3,1/3)$ the entropy is $\log_2 3=1.584963$ bits, while every SFE length is $\lceil\log_2 3\rceil+1=3$ bits, so $L=3>H+1=2.584963$. Huffman coding improves this source to average length $5/3$ bits.
+O limitante SFE $L<H+2$ não pode ser melhorado para $L<H+1$ em geral. Para a fonte ternária uniforme $p=(1/3,1/3,1/3)$, a entropia é $\log_2 3=1.584963$ bits, enquanto todo comprimento SFE é $\lceil\log_2 3\rceil+1=3$ bits, logo $L=3>H+1=2.584963$. A codificação de Huffman melhora essa fonte para comprimento médio $5/3$ bits.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to truncate $\bar F(x)$ to $\lceil\log_2(1/p(x))\rceil$ bits and drop the extra guard bit, which can cause overlapping binary intervals at dyadic boundaries. Another error is to confuse SFE with arithmetic coding and claim that SFE attains entropy exactly for single symbols; arithmetic coding attains entropy only in the block limit.
+Um erro comum é truncar $\bar F(x)$ em $\lceil\log_2(1/p(x))\rceil$ bits e descartar o bit extra de guarda, o que pode causar sobreposição de intervalos binários em fronteiras diádicas. Outro erro é confundir SFE com codificação aritmética e afirmar que a SFE atinge a entropia exatamente para símbolos únicos; a codificação aritmética atinge a entropia apenas no limite de bloco.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Shannon source coding and prepares dictionary compression, arithmetic coding practice and universal coding.
+Esta aula se baseia na codificação de fonte de Shannon e prepara para compressão por dicionário, prática de codificação aritmética e codificação universal.

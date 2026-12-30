@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reduced words and rank",
-    "section": "Reduced words and rank",
+    "label": "Palavras reduzidas e posto",
+    "section": "Palavras reduzidas e posto",
     "subgoals": [
-      "State the relation behind free products",
-      "Identify the data in reduced words and rank",
-      "Carry out the reduced words and rank step"
+      "Enunciar a relação por trás dos produtos livres",
+      "Identificar os dados em palavras reduzidas e posto",
+      "Executar a etapa de palavras reduzidas e posto"
     ]
   },
   {
-    "label": "Abelianisation rank",
-    "section": "Abelianisation rank",
+    "label": "Posto da abelianização",
+    "section": "Posto da abelianização",
     "subgoals": [
-      "State the relation behind free products",
-      "Identify the data in abelianisation rank",
-      "Carry out the abelianisation rank step"
+      "Enunciar a relação por trás dos produtos livres",
+      "Identificar os dados no posto da abelianização",
+      "Executar a etapa do posto da abelianização"
     ]
   },
   {
-    "label": "Normal forms",
-    "section": "Normal forms",
+    "label": "Formas normais",
+    "section": "Formas normais",
     "subgoals": [
-      "State the relation behind free products",
-      "Identify the data in normal forms",
-      "Carry out the normal forms step"
+      "Enunciar a relação por trás dos produtos livres",
+      "Identificar os dados nas formas normais",
+      "Executar a etapa das formas normais"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The surface element",
-    "section": "The surface element",
+    "label": "O elemento de superfície",
+    "section": "O elemento de superfície",
     "subgoals": [
-      "Weight each value by surface area",
-      "Magnify by the two partial derivatives",
-      "Use the cross product for a parametrisation"
+      "Ponderar cada valor pela área da superfície",
+      "Ampliar pelas duas derivadas parciais",
+      "Usar o produto vetorial para uma parametrização"
     ]
   },
   {
-    "label": "Working in spherical coordinates",
-    "section": "Working in spherical coordinates",
+    "label": "Trabalhando em coordenadas esféricas",
+    "section": "Trabalhando em coordenadas esféricas",
     "subgoals": [
-      "Set the radius constant on the sphere",
-      "Factor out the full angular turn",
-      "Match the power of the radius"
+      "Fixar o raio constante na esfera",
+      "Fatorar a volta angular completa",
+      "Igualar a potência do raio"
     ]
   },
   {
-    "label": "Physical readings",
-    "section": "Physical readings",
+    "label": "Leituras físicas",
+    "section": "Leituras físicas",
     "subgoals": [
-      "Integrate a density for the total",
-      "Divide by the area for the average",
-      "Add a normal for the flux"
+      "Integrar uma densidade para obter o total",
+      "Dividir pela área para obter a média",
+      "Adicionar uma normal para o fluxo"
     ]
   }
 ]

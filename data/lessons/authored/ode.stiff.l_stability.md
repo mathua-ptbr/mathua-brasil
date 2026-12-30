@@ -1,19 +1,19 @@
-# L-stability
+# Estabilidade L
 
-L-stability adds a vanishing stability function at infinity to A-stability. A very stiff mode is then annihilated in one step instead of being answered with a slowly decaying numerical ringing.
+A estabilidade L acrescenta uma função de estabilidade que tende a zero no infinito à estabilidade A. Um modo muito rígido é então aniquilado em um único passo, em vez de ser respondido com uma oscilação numérica que decai lentamente.
 
-## The extra condition
+## A condição extra
 
-The stability function must tend to zero as the real part of the step parameter tends to minus infinity. A-stability only requires the modulus to stay below one, which allows a limit of minus one.
+A função de estabilidade deve tender a zero quando a parte real do parâmetro do passo tende a menos infinito. A estabilidade A exige apenas que o módulo permaneça abaixo de um, o que permite um limite igual a menos um.
 
-## Backward Euler
+## Euler implícito
 
-Backward Euler has a stability function that decays to zero at infinity, so it is L-stable. The trapezoidal rule has a limit of minus one, so it is A-stable but not L-stable.
+O método de Euler implícito tem uma função de estabilidade que decai a zero no infinito, portanto é L-estável. A regra do trapézio tem limite igual a menos um, logo é A-estável, mas não L-estável.
 
-## Practical effect
+## Efeito prático
 
-An L-stable method damps a fast transient without oscillation. A merely A-stable method can produce a decaying alternation that a learner sees as numerical noise on a solution that should be smooth.
+Um método L-estável amortece um transitório rápido sem oscilação. Um método apenas A-estável pode produzir uma alternância decrescente que o estudante interpreta como ruído numérico em uma solução que deveria ser suave.
 
-To check your understanding, state the limit at infinity, write its stability function and apply to a stiff mode.
+Para verificar sua compreensão, indique o limite no infinito, escreva sua função de estabilidade e aplique a um modo rígido.
 
-L-stability is the condition that separates a usable stiff solver from one that rings on the fastest mode.
+A estabilidade L é a condição que separa um solucionador para problemas rígidos utilizável daquele que oscila no modo mais rápido.

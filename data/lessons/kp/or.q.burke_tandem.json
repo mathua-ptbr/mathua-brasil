@@ -1,29 +1,29 @@
 [
   {
-    "label": "Tandem queue definitions and Burke conditions",
-    "section": "Definition and notation",
+    "label": "Definições de filas em tandem e condições de Burke",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define tandem arrival rate, stage service rates and stage utilizations",
-      "State the Burke output theorem and its independence property",
-      "Write stage empty probability, total system length and total sojourn time formulas"
+      "Definir a taxa de chegada em tandem, as taxas de atendimento dos estágios e as utilizações dos estágios",
+      "Enunciar o teorema da saída de Burke e sua propriedade de independência",
+      "Escrever as fórmulas da probabilidade de estágio vazio, do comprimento total do sistema e do tempo total de permanência"
     ]
   },
   {
-    "label": "Reversibility derivation of Burke's theorem",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da reversibilidade do teorema de Burke",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Explain the time-reversal argument turning forward departures into reversed arrivals",
-      "Show why stage two is an M/M/1 queue with the original arrival rate",
-      "State the infinite-buffer and exponential-service conditions for the theorem"
+      "Explicar o argumento de reversão temporal que transforma as saídas diretas em chegadas revertidas",
+      "Mostrar por que o segundo estágio é uma fila M/M/1 com a taxa de chegada original",
+      "Enunciar as condições de buffer infinito e de atendimento exponencial para o teorema"
     ]
   },
   {
-    "label": "Tandem exponential queue calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de filas exponenciais em tandem",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute second-stage empty probability from arrival and service rates",
-      "Calculate total expected number in both queues from stage utilizations",
-      "Calculate total mean sojourn time in minutes across both stages"
+      "Calcular a probabilidade de o segundo estágio estar vazio a partir das taxas de chegada e de atendimento",
+      "Calcular o número esperado total nas duas filas a partir das utilizações dos estágios",
+      "Calcular o tempo médio total de permanência em minutos nos dois estágios"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Minimax problems
+# Problemas de minimax
 
-A minimax problem asks for a choice that is good against the worst case. The objective is written as the minimum over one block of variables of the maximum over another, and the two blocks pull in opposite directions.
+Um problema de minimax pede uma escolha que seja boa contra o pior caso. O objetivo é escrito como o mínimo sobre um bloco de variáveis do máximo sobre outro, e os dois blocos puxam em direções opostas.
 
-## The outer and inner problem
+## O problema externo e o interno
 
-For each choice of the first block the inner problem maximises over the second. The outer objective is that maximum, and the solver minimises it. The inner maximum is usually not smooth, so a minimax problem inherits kinks even when the underlying functions are smooth.
+Para cada escolha do primeiro bloco, o problema interno maximiza sobre o segundo. O objetivo externo é esse máximo, e o solucionador o minimiza. O máximo interno geralmente não é suave, então um problema de minimax herda quinas mesmo quando as funções subjacentes são suaves.
 
-## When the orders commute
+## Quando as ordens comutam
 
-Swapping the two operations is not free in general. A minimax inequality always holds in one direction, and equality needs a convex-concave structure, a compact set and a continuity condition. Without equality a minimax point and a saddle point are different objects.
+Trocar as duas operações não é gratuito em geral. Uma desigualdade de minimax sempre vale em uma direção, e a igualdade exige uma estrutura convexo-côncava, um conjunto compacto e uma condição de continuidade. Sem a igualdade, um ponto de minimax e um ponto de sela são objetos diferentes.
 
-## Why the formulation appears
+## Por que a formulação aparece
 
-Worst-case design, robust regression and game theory all produce an inner adversary. Writing the adversary explicitly keeps the guarantee visible: the reported value is attained against a concrete worst case rather than an average.
+Projeto para o pior caso, regressão robusta e teoria dos jogos produzem todos um adversário interno. Escrever o adversário explicitamente mantém a garantia visível: o valor reportado é atingido contra um pior caso concreto, e não uma média.
 
-To check your understanding, fix the first block, state the one-sided inequality and model adversarial uncertainty.
+Para verificar sua compreensão, fixe o primeiro bloco, enuncie a desigualdade unilateral e modele a incerteza adversarial.
 
-A minimax problem is the right model whenever the uncertainty is adversarial, and the inner maximum is the price of the guarantee.
+Um problema de minimax é o modelo certo sempre que a incerteza é adversarial, e o máximo interno é o preço da garantia.

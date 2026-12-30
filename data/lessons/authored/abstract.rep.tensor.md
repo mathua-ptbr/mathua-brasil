@@ -1,21 +1,21 @@
-# Tensor products of representations
+# Produtos tensoriais de representações
 
-The tensor product of two representations is again a representation. Its character is the pointwise product of the characters.
+O produto tensorial de duas representações é novamente uma representação. Seu caráter é o produto ponto a ponto dos caracteres.
 
-## Definition
+## Definição
 
-The group acts diagonally on the tensor product, and dimensions multiply.
+O grupo age diagonalmente sobre o produto tensorial, e as dimensões se multiplicam.
 
-## Characters
+## Caracteres
 
-The character of a tensor product is the product of the two characters.
+O caráter de um produto tensorial é o produto dos dois caracteres.
 
-## Symmetric and exterior
+## Simétrico e exterior
 
-For a representation of dimension \(n\), the symmetric square has dimension \(n(n+1)/2\) and the exterior square has dimension \(n(n-1)/2\).
+Para uma representação de dimensão \(n\), o quadrado simétrico tem dimensão \(n(n+1)/2\) e o quadrado exterior tem dimensão \(n(n-1)/2\).
 
-To check your understanding, act diagonally, evaluate both and count symmetric pairs.
+Para verificar sua compreensão, aja diagonalmente, calcule ambos e conte os pares simétricos.
 
-Tensor products build new representations from old ones.
+Os produtos tensoriais constroem novas representações a partir das antigas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

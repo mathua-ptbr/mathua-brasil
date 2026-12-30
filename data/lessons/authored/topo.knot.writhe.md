@@ -1,21 +1,21 @@
-# Writhe of a diagram
+# Número de torções de um diagrama
 
-The writhe is the signed count of crossings in an oriented diagram. It is not a knot invariant, because a Reidemeister move can change it, but it corrects the bracket to a polynomial invariant.
+O número de torções é a contagem com sinal dos cruzamentos em um diagrama orientado. Ele não é um invariante de nó, pois um movimento de Reidemeister pode alterá-lo, mas corrige o bracket para obter um invariante polinomial.
 
-## Signed count
+## Contagem com sinal
 
-A positive crossing contributes plus one and a negative crossing minus one. The writhe is the sum over all crossings.
+Um cruzamento positivo contribui com mais um e um cruzamento negativo com menos um. O número de torções é a soma sobre todos os cruzamentos.
 
-## The trefoil
+## O trevo
 
-The standard positive trefoil diagram has three positive crossings. Its writhe is three.
+O diagrama padrão do trevo positivo tem três cruzamentos positivos. Seu número de torções é três.
 
-## The range
+## O intervalo
 
-A diagram with \(n\) crossings has writhe between \(-n\) and \(n\) in steps of two. The number of possible values is \(n + 1\).
+Um diagrama com \(n\) cruzamentos tem número de torções entre \(-n\) e \(n\) em passos de dois. A quantidade de valores possíveis é \(n + 1\).
 
-To check your understanding, add the signs, count the positive crossings and count the possible values.
+Para verificar sua compreensão, some os sinais, conte os cruzamentos positivos e conte os valores possíveis.
 
-Writhe records the signs of the crossings.
+O número de torções registra os sinais dos cruzamentos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, pois o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

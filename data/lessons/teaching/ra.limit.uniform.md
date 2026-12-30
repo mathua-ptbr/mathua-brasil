@@ -1,15 +1,15 @@
-# Uniform Continuity
+# Continuidade Uniforme
 
-**Uniform continuity:** a function is uniformly continuous on a set when one distance delta controls the output for every pair of points, so the same delta works everywhere on the set.
+**Continuidade uniforme:** uma função é uniformemente contínua em um conjunto quando uma única distância delta controla a saída para todo par de pontos, de modo que o mesmo delta funciona em todo o conjunto.
 
-## The definition
+## A definição
 
-Uniform continuity strengthens ordinary continuity by making the choice of delta independent of the point. For every positive epsilon there is a single positive delta such that any two points of the set within delta of each other have outputs within epsilon, wherever those points lie. Ordinary continuity allows delta to depend on the point as well as on epsilon, which is weaker. The distinction matters because uniform continuity is what lets a limiting argument pass from local control to a statement holding across the whole set.
+A continuidade uniforme fortalece a continuidade comum ao tornar a escolha de delta independente do ponto. Para todo épsilon positivo existe um único delta positivo tal que quaisquer dois pontos do conjunto que estejam a uma distância menor que delta entre si têm saídas a uma distância menor que épsilon, onde quer que esses pontos estejam. A continuidade comum permite que delta dependa do ponto, além de épsilon, o que é mais fraco. A distinção importa porque a continuidade uniforme é o que permite que um argumento de limite passe de um controle local para uma afirmação válida em todo o conjunto.
 
-## Continuous but not uniformly
+## Contínua, mas não uniformemente
 
-Ordinary continuity does not imply uniform continuity. The function which sends x to one over x is continuous on the interval from nought to one but not uniformly so, because near nought the graph becomes so steep that the required delta shrinks to nothing as the point approaches nought. The squaring function is continuous on the whole line but not uniformly continuous there, because points far out need a much smaller delta than points near the origin for the same output tolerance.
+A continuidade comum não implica continuidade uniforme. A função que associa x a um sobre x é contínua no intervalo de zero a um, mas não uniformemente, porque perto de zero o gráfico se torna tão íngreme que o delta necessário encolhe até nada à medida que o ponto se aproxima de zero. A função quadrática é contínua em toda a reta, mas não é uniformemente contínua ali, porque pontos distantes exigem um delta muito menor do que pontos próximos da origem para a mesma tolerância de saída.
 
-## Heine-Cantor and its uses
+## Heine-Cantor e suas aplicações
 
-Uniform continuity is recovered on compact sets. The Heine-Cantor theorem states that a function continuous on a closed bounded interval is uniformly continuous there, so the compactness of the domain repairs the failure of the examples. Uniform continuity is the hypothesis that lets sequences of functions of a variable interchange limits with continuity and integration. It is also what guarantees that a Cauchy sequence of inputs produces a Cauchy sequence of outputs.
+A continuidade uniforme é recuperada em conjuntos compactos. O teorema de Heine-Cantor afirma que uma função contínua em um intervalo fechado e limitado é uniformemente contínua ali, de modo que a compacidade do domínio corrige a falha dos exemplos. A continuidade uniforme é a hipótese que permite que sequências de funções de uma variável troquem limites com continuidade e integração. É também o que garante que uma sequência de Cauchy de entradas produza uma sequência de Cauchy de saídas.

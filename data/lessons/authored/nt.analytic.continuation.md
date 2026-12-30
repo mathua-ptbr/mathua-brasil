@@ -1,21 +1,21 @@
-# Continuing the zeta function
+# Continuação da função zeta
 
-The zeta function is defined by a series only to the right of one. Analytic continuation extends it to the whole plane except a simple pole at one.
+A função zeta é definida por uma série apenas à direita de um. A continuação analítica a estende a todo o plano, exceto por um polo simples em um.
 
-## Beyond the series
+## Além da série
 
-The series diverges for real parts at most one, but the function has a meromorphic continuation. Its only pole is simple, at s equal to one, with residue one.
+A série diverge para partes reais no máximo iguais a um, mas a função tem uma continuação meromorfa. Seu único polo é simples, em s igual a um, com resíduo um.
 
-## Values at negative integers
+## Valores em inteiros negativos
 
-The continued function takes rational values at negative integers. Bernoulli numbers supply those values, and their denominators grow with the index.
+A função continuada assume valores racionais em inteiros negativos. Os números de Bernoulli fornecem esses valores, e seus denominadores crescem com o índice.
 
-## Trivial zeros
+## Zeros triviais
 
-The continued function vanishes at every negative even integer. These trivial zeros are forced by the gamma factor, not by arithmetic.
+A função continuada se anula em todo inteiro par negativo. Esses zeros triviais são impostos pelo fator gama, não pela aritmética.
 
-To check your understanding, name the pole, use a Bernoulli number and locate a trivial zero.
+Para verificar sua compreensão, nomeie o polo, use um número de Bernoulli e localize um zero trivial.
 
-Continuation is what makes the zeta function a global object, and the negative integers are where its values become visibly rational.
+A continuação é o que torna a função zeta um objeto global, e os inteiros negativos são onde seus valores se tornam visivelmente racionais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

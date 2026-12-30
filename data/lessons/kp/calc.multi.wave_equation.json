@@ -1,29 +1,29 @@
 [
   {
-    "label": "The travelling wave form",
-    "section": "The travelling wave form",
+    "label": "A forma de onda viajante",
+    "section": "A forma de onda viajante",
     "subgoals": [
-      "Write the two profiles",
-      "Assign the direction of travel",
-      "Verify by differentiating"
+      "Escrever os dois perfis",
+      "Atribuir a direção de propagação",
+      "Verificar por derivação"
     ]
   },
   {
-    "label": "D'Alembert's formula",
-    "section": "D'Alembert's formula",
+    "label": "Fórmula de D'Alembert",
+    "section": "A fórmula de D'Alembert",
     "subgoals": [
-      "Split the initial position",
-      "Integrate the initial velocity",
-      "Check the time-zero limit"
+      "Separar a posição inicial",
+      "Integrar a velocidade inicial",
+      "Verificar o limite no instante zero"
     ]
   },
   {
-    "label": "A worked initial profile",
-    "section": "A worked initial profile",
+    "label": "Um perfil inicial resolvido",
+    "section": "Um perfil inicial resolvido",
     "subgoals": [
-      "Choose a sine profile",
-      "Substitute the time and the point",
-      "Compare with the travelling form"
+      "Escolher um perfil senoidal",
+      "Substituir o tempo e o ponto",
+      "Comparar com a forma viajante"
     ]
   }
 ]

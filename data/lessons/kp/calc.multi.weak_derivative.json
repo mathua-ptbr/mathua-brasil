@@ -1,29 +1,29 @@
 [
   {
-    "label": "The integration by parts definition",
-    "section": "The integration by parts definition",
+    "label": "A definição de derivada fraca por integração por partes",
+    "section": "A definição por integração por partes",
     "subgoals": [
-      "Move the derivative to the test function",
-      "Drop the boundary term",
-      "Match the classical case"
+      "Transferir a derivada para a função teste",
+      "Descartar o termo de fronteira",
+      "Comparar com o caso clássico"
     ]
   },
   {
-    "label": "An example with a corner",
-    "section": "An example with a corner",
+    "label": "Um exemplo com um bico",
+    "section": "Um exemplo com um canto",
     "subgoals": [
-      "Take the absolute value",
-      "Find the piecewise derivative",
-      "Compute the squared norm"
+      "Tomar o valor absoluto",
+      "Encontrar a derivada por partes",
+      "Calcular a norma ao quadrado"
     ]
   },
   {
-    "label": "Sobolev regularity",
-    "section": "Sobolev regularity",
+    "label": "Regularidade de Sobolev",
+    "section": "Regularidade de Sobolev",
     "subgoals": [
-      "Raise the order by one",
-      "Note where the order stops",
-      "Locate the obstruction"
+      "Aumentar a ordem em uma unidade",
+      "Observar onde a ordem para",
+      "Localizar a obstrução"
     ]
   }
 ]

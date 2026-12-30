@@ -1,33 +1,33 @@
-# Discrete and continuous compounding conventions
+# Convenções de capitalização discreta e contínua
 
-Interest-rate compounding converts a quoted nominal rate into a growth factor over a stated horizon. The compounding frequency changes the effective annual return even when the quoted nominal rate is unchanged, and continuous compounding is the limiting convention in which the frequency grows without bound.
+A capitalização da taxa de juros converte uma taxa nominal cotada em um fator de crescimento ao longo de um horizonte declarado. A frequência de capitalização altera o retorno anual efetivo mesmo quando a taxa nominal cotada permanece inalterada, e a capitalização contínua é a convenção limite na qual a frequência cresce sem limite.
 
-## Discrete and continuous compounding: definition and assumptions
+## Capitalização discreta e contínua: definição e hipóteses
 
-Let $P>0$ be the principal in dollars and let $r>-m$ be the nominal annual rate written as a decimal. For a compounding frequency $m\in\mathbb{Z}_{m\ge 1}$ and a horizon $t\ge 0$ in years, the periodic rate is $r/m$ and the number of periods is $mt$. The future value is
+Seja $P>0$ o capital inicial em reais e seja $r>-m$ a taxa nominal anual escrita como decimal. Para uma frequência de capitalização $m\in\mathbb{Z}_{m\ge 1}$ e um horizonte $t\ge 0$ em anos, a taxa periódica é $r/m$ e o número de períodos é $mt$. O valor futuro é
 $$FV = P\left(1+\frac{r}{m}\right)^{mt}.$$
-The effective annual rate $EAR$ is the annually compounded rate that produces the same one-year growth factor, so $1+EAR=(1+r/m)^m$ when $r\ne 0$. As $m\to\infty$ the convention becomes continuous compounding with $FV=Pe^{rt}$. At $t=0$ every convention gives $FV=P$, and a negative nominal rate must still satisfy $r>-m$ so that $1+r/m>0$.
+A taxa efetiva anual $EAR$ é a taxa capitalizada anualmente que produz o mesmo fator de crescimento de um ano, de modo que $1+EAR=(1+r/m)^m$ quando $r\ne 0$. Quando $m\to\infty$, a convenção torna-se capitalização contínua com $FV=Pe^{rt}$. Em $t=0$, toda convenção fornece $FV=P$, e uma taxa nominal negativa ainda deve satisfazer $r>-m$ para que $1+r/m>0$.
 
-## Discrete and continuous compounding: derivation and core formulas
+## Capitalização discreta e contínua: dedução e fórmulas centrais
 
-Starting from one period of accumulation, one dollar grows to $1+r/m$. Repeating this $mt$ times multiplies the principal by $(1+r/m)^{mt}$, which proves the discrete future-value formula. Setting $t=1$ gives the effective annual factor $(1+r/m)^m$. To pass to the limit, write
+Partindo de um período de acumulação, um real cresce para $1+r/m$. Repetir isso $mt$ vezes multiplica o capital inicial por $(1+r/m)^{mt}$, o que demonstra a fórmula do valor futuro discreto. Tomando $t=1$, obtém-se o fator efetivo anual $(1+r/m)^m$. Para passar ao limite, escreva
 $$\left(1+\frac{r}{m}\right)^{mt}=\left[\left(1+\frac{r}{m}\right)^{m}\right]^t.$$
-The inner bracket tends to $e^r$ as $m\to\infty$, because the Euler limit is $\lim_{m\to\infty}(1+r/m)^m=e^r$. Therefore $FV\to Pe^{rt}$ and the continuous effective annual rate is $e^r-1$. The same algebra converts any quoted nominal rate to an effective rate at another frequency.
+O colchete interno tende a $e^r$ quando $m\to\infty$, pois o limite de Euler é $\lim_{m\to\infty}(1+r/m)^m=e^r$. Portanto, $FV\to Pe^{rt}$ e a taxa efetiva anual contínua é $e^r-1$. A mesma álgebra converte qualquer taxa nominal cotada em uma taxa efetiva em outra frequência.
 
-## Discrete and continuous compounding: worked example and boundary cases
+## Capitalização discreta e contínua: exemplo resolvido e casos-limite
 
-Take $P=1000$ dollars, nominal rate 6 percent, semiannual compounding ($m=2$) and $t=3$ years. The periodic rate is 0.03 and there are 6 periods, so
-$$FV=1000(1.03)^6=1194.05\text{ dollars}.$$
-The effective annual rate is $EAR=(1.03)^2-1=0.0609$, or 6.09 percent. By comparison, continuous compounding at the same nominal rate gives $1000e^{0.18}=1197.22$ dollars. The boundary cases confirm the formula: at $t=0$ all three conventions return 1000, and increasing $m$ raises the future value monotonically toward the continuous limit.
+Tome $P=1000$ reais, taxa nominal de 6 por cento, capitalização semestral ($m=2$) e $t=3$ anos. A taxa periódica é 0,03 e há 6 períodos, logo
+$$FV=1000(1.03)^6=1194.05\text{ reais}.$$
+A taxa efetiva anual é $EAR=(1.03)^2-1=0.0609$, ou 6,09 por cento. Em comparação, a capitalização contínua à mesma taxa nominal fornece $1000e^{0.18}=1197.22$ reais. Os casos-limite confirmam a fórmula: em $t=0$, as três convenções retornam 1000, e aumentar $m$ eleva o valor futuro de forma monótona em direção ao limite contínuo.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The statement that two accounts quoting the same nominal rate must grow identically is false. Compare 12 percent compounded once per year with 12 percent compounded monthly on 1000 dollars for one year. Annual compounding yields $1000(1.12)=1120$ dollars, while monthly compounding yields $1000(1.01)^{12}\approx 1126.83$ dollars. Both quotes are 12 percent nominal, yet the effective annual rates are 12.00 percent and approximately 12.68 percent. The counterexample satisfies all hypotheses of the discrete formula and isolates why the compounding frequency belongs in the quote.
+A afirmação de que duas contas que cotam a mesma taxa nominal devem crescer de forma idêntica é falsa. Compare 12 por cento capitalizados uma vez por ano com 12 por cento capitalizados mensalmente sobre 1000 reais durante um ano. A capitalização anual produz $1000(1.12)=1120$ reais, enquanto a capitalização mensal produz $1000(1.01)^{12}\approx 1126.83$ reais. Ambas as cotações são de 12 por cento nominal, mas as taxas efetivas anuais são 12,00 por cento e aproximadamente 12,68 por cento. O contraexemplo satisfaz todas as hipóteses da fórmula discreta e isola por que a frequência de capitalização pertence à cotação.
 
-### Common mistake
+### Erro comum
 
-A frequent error is to use $r t$ as the exponent or to multiply $r$ by $t$ without dividing by $m$ inside the parentheses. Another error is to treat an effective annual rate as a nominal rate and compound it again. Always identify whether the quoted rate is nominal with frequency $m$ or effective annual, then write the growth factor $(1+r/m)^{mt}$ before substituting numbers.
+Um erro frequente é usar $r t$ como expoente ou multiplicar $r$ por $t$ sem dividir por $m$ dentro dos parênteses. Outro erro é tratar uma taxa efetiva anual como taxa nominal e capitalizá-la novamente. Identifique sempre se a taxa cotada é nominal com frequência $m$ ou efetiva anual, e então escreva o fator de crescimento $(1+r/m)^{mt}$ antes de substituir os números.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on derivatives of exponential and logarithmic functions and on Euler's number as a sequence limit. It supplies the discounting convention for present value, annuities and net present value, bond pricing, spot rates and the continuous-time cost-of-carry models in derivatives pricing.
+Esta aula baseia-se em derivadas de funções exponenciais e logarítmicas e no número de Euler como limite de uma sequência. Ela fornece a convenção de desconto para valor presente, anuidades e valor presente líquido, precificação de títulos, taxas à vista e os modelos de custo de carregamento em tempo contínuo na precificação de derivativos.

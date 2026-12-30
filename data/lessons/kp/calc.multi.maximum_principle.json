@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boundary maximum",
-    "section": "Boundary maximum",
+    "label": "Máximo na fronteira",
+    "section": "Máximo na fronteira",
     "subgoals": [
-      "Write the governing relation for the maximum principle",
-      "Substitute the given values in the boundary maximum step",
-      "Simplify and state the boundary maximum result"
+      "Escrever a relação que rege o princípio do máximo",
+      "Substituir os valores dados na etapa do máximo na fronteira",
+      "Simplificar e enunciar o resultado do máximo na fronteira"
     ]
   },
   {
-    "label": "Interior maximum test",
-    "section": "Interior maximum test",
+    "label": "Teste de máximo no interior",
+    "section": "Teste de máximo interior",
     "subgoals": [
-      "Write the governing relation for the maximum principle",
-      "Substitute the given values in the interior maximum test step",
-      "Simplify and state the interior maximum test result"
+      "Escrever a relação que rege o princípio do máximo",
+      "Substituir os valores dados na etapa do teste de máximo no interior",
+      "Simplificar e enunciar o resultado do teste de máximo no interior"
     ]
   },
   {
-    "label": "The constant case",
-    "section": "The constant case",
+    "label": "O caso constante",
+    "section": "O caso constante",
     "subgoals": [
-      "Write the governing relation for the maximum principle",
-      "Substitute the given values in the the constant case step",
-      "Simplify and state the the constant case result"
+      "Escrever a relação que rege o princípio do máximo",
+      "Substituir os valores dados na etapa do caso constante",
+      "Simplificar e enunciar o resultado do caso constante"
     ]
   }
 ]

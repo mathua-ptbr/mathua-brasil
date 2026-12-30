@@ -1,26 +1,26 @@
 [
   {
-    "label": "Radical Expressions",
-    "section": "Radical Expressions",
+    "label": "Expressões com radicais",
+    "section": "Expressões com radicais",
     "subgoals": [
-      "A polynomial is solvable by radicals when its roots can be built from the coefficients using field operations and root extraction.",
-      "Galois theory turns this into a property of the Galois group."
+      "Um polinômio é solúvel por radicais quando suas raízes podem ser construídas a partir dos coeficientes usando operações de corpo e extração de raízes.",
+      "A teoria de Galois transforma isso em uma propriedade do grupo de Galois."
     ]
   },
   {
-    "label": "The Quintic",
-    "section": "The Quintic",
+    "label": "A quíntica",
+    "section": "A quíntica",
     "subgoals": [
-      "The general polynomial of degree n has Galois group the symmetric group on n symbols.",
-      "The symmetric group is solvable up to degree four and not solvable from degree five."
+      "O polinômio geral de grau n tem grupo de Galois igual ao grupo simétrico em n símbolos.",
+      "O grupo simétrico é solúvel até o grau quatro e não é solúvel a partir do grau cinco."
     ]
   },
   {
-    "label": "Degree Is Not the Whole Story",
-    "section": "Degree Is Not the Whole Story",
+    "label": "O grau não é toda a história",
+    "section": "O grau não é toda a história",
     "subgoals": [
-      "Special polynomials of high degree can still be solvable.",
-      "The criterion depends on the particular Galois group."
+      "Polinômios especiais de grau elevado ainda podem ser solúveis.",
+      "O critério depende do grupo de Galois em particular."
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# The dominated convergence theorem
+# O teorema da convergência dominada
 
-The dominated convergence theorem lets a limit pass through an integral when a single integrable function dominates the sequence.
+O teorema da convergência dominada permite que um limite passe por uma integral quando uma única função integrável domina a sequência.
 
-## Limit of integrals
+## Limite de integrais
 
-If the functions converge pointwise and are dominated by an integrable function, the integrals converge to the integral of the limit. The dominating function prevents mass from escaping.
+Se as funções convergem pontualmente e são dominadas por uma função integrável, as integrais convergem para a integral do limite. A função dominante impede que a massa escape.
 
-## The dominating function
+## A função dominante
 
-A bound on the absolute values of the functions gives a bound on the absolute values of their integrals. The bound is the integral of the dominating function. This is the key estimate.
+Uma cota sobre os valores absolutos das funções fornece uma cota sobre os valores absolutos de suas integrais. A cota é a integral da função dominante. Esta é a estimativa fundamental.
 
-## Indicator sequence
+## Sequência de indicadoras
 
-Indicators of expanding intervals converge to the indicator of the union. The constant function 1 dominates them. The limit of the integrals is the measure of the union.
+As indicadoras de intervalos expansíveis convergem para a indicadora da união. A função constante 1 as domina. O limite das integrais é a medida da união.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

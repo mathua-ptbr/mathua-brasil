@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differentiate the slope, not the coordinates",
-    "section": "Differentiate the slope, not the coordinates",
+    "label": "Derive a inclinação, não as coordenadas",
+    "section": "Derive o coeficiente angular, não as coordenadas",
     "subgoals": [
-      "Start from dy/dx = y'/x'",
-      "Differentiate with respect to t",
-      "Divide by x' once more"
+      "Comece de dy/dx = y'/x'",
+      "Derive em relação a t",
+      "Divida por x' mais uma vez"
     ]
   },
   {
-    "label": "Worked: a parametric parabola",
-    "section": "Worked: a parametric parabola",
+    "label": "Exemplo resolvido: uma parábola paramétrica",
+    "section": "Resolvido: uma parábola paramétrica",
     "subgoals": [
-      "Take x = t and y = t^2",
-      "Compute x' = 1 and y' = 2t",
-      "Apply the formula for 2"
+      "Tome x = t e y = t^2",
+      "Calcule x' = 1 e y' = 2t",
+      "Aplique a fórmula para 2"
     ]
   },
   {
-    "label": "Concavity from the second derivative",
-    "section": "Concavity from the second derivative",
+    "label": "Concavidade a partir da segunda derivada",
+    "section": "Concavidade a partir da segunda derivada",
     "subgoals": [
-      "Read the sign for concavity",
-      "Check x' is nonzero",
-      "Exclude vertical tangents"
+      "Leia o sinal para a concavidade",
+      "Verifique que x' é diferente de zero",
+      "Exclua as tangentes verticais"
     ]
   }
 ]

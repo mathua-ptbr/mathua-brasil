@@ -1,29 +1,29 @@
 [
   {
-    "label": "Derived functor definition and long exact sequence",
-    "section": "Definitions and hypotheses",
+    "label": "Definição por funtores derivados e sequência exata longa",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define H^i(X,F) via injective resolutions",
-      "State the long exact sequence for a short exact sequence of sheaves",
-      "State Serre duality for a smooth projective curve"
+      "Definir H^i(X,F) por meio de resoluções injetivas",
+      "Enunciar a sequência exata longa para uma sequência exata curta de feixes",
+      "Enunciar a dualidade de Serre para uma curva projetiva lisa"
     ]
   },
   {
-    "label": "Affine vanishing, projective finiteness and line bundle formulas",
-    "section": "Theorem and proof",
+    "label": "Anulamento afim, finitude projetiva e fórmulas de fibrados de retas",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State vanishing of higher cohomology for quasi-coherent sheaves on affine schemes",
-      "Derive h0 and h1 of O(n) on P^1 from the Cech complex",
-      "Verify the Euler characteristic formula chi equals n plus one"
+      "Enunciar o anulamento da cohomologia de ordem superior para feixes quase-coerentes em esquemas afins",
+      "Deduzir h0 e h1 de O(n) em P^1 a partir do complexo de Cech",
+      "Verificar a fórmula da característica de Euler chi igual a n mais um"
     ]
   },
   {
-    "label": "O(3) and O(-2) computations plus negative twist acyclicity",
-    "section": "Worked example and failure modes",
+    "label": "Cálculos com O(3) e O(-2) e aciclicidade de torção negativa",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute h0 and h1 of O(3) on P^1",
-      "Compute h1 of O(-2) and check chi equals minus one",
-      "Explain why O(-1) is nonzero yet has no global sections"
+      "Calcular h0 e h1 de O(3) em P^1",
+      "Calcular h1 de O(-2) e verificar que chi é igual a menos um",
+      "Explicar por que O(-1) é não nulo, mas não tem seções globais"
     ]
   }
 ]

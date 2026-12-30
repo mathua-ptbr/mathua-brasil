@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Degeneracy Number",
-    "section": "The Degeneracy Number",
+    "label": "O Número de Degenerescência",
+    "section": "O Número de Degenerescência",
     "subgoals": [
-      "Explain the degeneracy number",
-      "Apply the degeneracy number to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar o número de degenerescência",
+      "Aplicar o número de degenerescência a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Small Families",
-    "section": "Small Families",
+    "label": "Famílias Pequenas",
+    "section": "Famílias Pequenas",
     "subgoals": [
-      "Explain small families",
-      "Apply small families to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar famílias pequenas",
+      "Aplicar famílias pequenas a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Colouring by Degeneracy",
-    "section": "Colouring by Degeneracy",
+    "label": "Coloração por Degenerescência",
+    "section": "Coloração por Degenerescência",
     "subgoals": [
-      "Explain colouring by degeneracy",
-      "Apply colouring by degeneracy to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a coloração por degenerescência",
+      "Aplicar a coloração por degenerescência a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   }
 ]

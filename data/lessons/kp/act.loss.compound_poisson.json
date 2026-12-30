@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected aggregate loss for a sum of compound Poisson models",
-    "section": "Expected aggregate loss for a sum of compound Poisson models",
+    "label": "Perda agregada esperada para uma soma de modelos de Poisson compostos",
+    "section": "Perda agregada esperada para uma soma de modelos de Poisson composto",
     "subgoals": [
-      "Add rates and expected losses across independent compound Poisson components",
-      "Construct the mixed severity distribution with rate weights",
-      "Compute combined expected aggregate loss for two exponential components"
+      "Somar taxas e perdas esperadas entre componentes independentes de Poisson compostos",
+      "Construir a distribuição de severidade mista com pesos de taxa",
+      "Calcular a perda agregada esperada combinada para dois componentes exponenciais"
     ]
   },
   {
-    "label": "Variance of a sum of compound Poisson models",
-    "section": "Variance of a sum of compound Poisson models",
+    "label": "Variância de uma soma de modelos de Poisson compostos",
+    "section": "Variância de uma soma de modelos de Poisson composto",
     "subgoals": [
-      "Compute combined variance as the sum of $\\lambda_j m_{2,j}$",
-      "Evaluate $2\\lambda\\theta^2$ for exponential severities",
-      "Explain why means and variances add for independent components"
+      "Calcular a variância combinada como a soma de $\\lambda_j m_{2,j}$",
+      "Calcular $2\\lambda\\theta^2$ para severidades exponenciais",
+      "Explicar por que médias e variâncias se somam para componentes independentes"
     ]
   },
   {
-    "label": "Thinned compound Poisson severity rate and aggregate mean",
-    "section": "Thinned compound Poisson severity rate and aggregate mean",
+    "label": "Taxa de severidade e média agregada de Poisson composto com afinamento",
+    "section": "Taxa de severidade e média agregada do modelo de Poisson composto afinado",
     "subgoals": [
-      "Apply Poisson thinning to obtain component rate $\\lambda p$",
-      "Compute expected aggregate loss of type A claims",
-      "Identify when severity-dependent classification breaks thinning"
+      "Aplicar o afinamento de Poisson para obter a taxa do componente $\\lambda p$",
+      "Calcular a perda agregada esperada de sinistros do tipo A",
+      "Identificar quando a classificação dependente da severidade invalida o afinamento"
     ]
   }
 ]

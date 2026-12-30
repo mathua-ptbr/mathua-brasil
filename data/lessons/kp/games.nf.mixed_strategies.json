@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected payoff of a mixed strategy",
-    "section": "Expected payoff of a mixed strategy",
+    "label": "Pagamento esperado de uma estratégia mista",
+    "section": "Pagamento esperado de uma estratégia mista",
     "subgoals": [
-      "Evaluate a mixed strategy against a pure column",
-      "Convert a percentage probability to a weight",
-      "Interpret expected payoff as a probability-weighted average"
+      "Calcular o valor de uma estratégia mista contra uma coluna pura",
+      "Converter uma probabilidade percentual em peso",
+      "Interpretar o pagamento esperado como uma média ponderada por probabilidades"
     ]
   },
   {
-    "label": "Mixing against a mixed opponent",
-    "section": "Mixing against a mixed opponent",
+    "label": "Misturar contra um oponente que também mistura",
+    "section": "Misturar contra um oponente que também mistura",
     "subgoals": [
-      "Compute expected payoffs for a pair of mixed strategies",
-      "Multiply independent mixing probabilities across cell profiles",
-      "Check that the probabilities of the four cells sum to one"
+      "Calcular os pagamentos esperados para um par de estratégias mistas",
+      "Multiplicar as probabilidades de mistura independentes em cada perfil de célula",
+      "Verificar que as probabilidades das quatro células somam um"
     ]
   },
   {
-    "label": "Uniform mixing and average payoffs",
-    "section": "Uniform mixing and average payoffs",
+    "label": "Mistura uniforme e pagamentos médios",
+    "section": "Mistura uniforme e pagamentos médios",
     "subgoals": [
-      "Compute average payoff under uniform mixing",
-      "Use the arithmetic progression formula for equally spaced payoffs",
-      "Verify that uniform mixing weights sum to one"
+      "Calcular o pagamento médio sob mistura uniforme",
+      "Usar a fórmula da progressão aritmética para pagamentos igualmente espaçados",
+      "Verificar que os pesos da mistura uniforme somam um"
     ]
   }
 ]

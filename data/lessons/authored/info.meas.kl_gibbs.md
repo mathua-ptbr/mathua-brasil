@@ -1,47 +1,47 @@
-# Kullback-Leibler divergence and Gibbs' inequality
+# Divergência de Kullback-Leibler e a desigualdade de Gibbs
 
-Relative entropy, also called Kullback-Leibler divergence, measures the extra expected code length incurred when a true distribution $p$ is encoded using a model $q$. Gibbs' inequality states that this extra cost is never negative and is zero only when the distributions coincide.
+A entropia relativa, também chamada de divergência de Kullback-Leibler, mede o comprimento esperado extra de código incorrido quando uma distribuição verdadeira $p$ é codificada usando um modelo $q$. A desigualdade de Gibbs afirma que esse custo extra nunca é negativo e é zero apenas quando as distribuições coincidem.
 
-## Definition of relative entropy
+## Definição de entropia relativa
 
-Let $p$ and $q$ be probability mass functions on the same finite alphabet $\mathcal X$ with $p(x)\ll q(x)$, meaning that $q(x)=0$ implies $p(x)=0$. The KL divergence in bits is
+Sejam $p$ e $q$ funções de probabilidade sobre o mesmo alfabeto finito $\mathcal X$ com $p(x)\ll q(x)$, ou seja, $q(x)=0$ implica $p(x)=0$. A divergência KL em bits é
 $$D(p\Vert q)=\sum_{x\in\mathcal X}p(x)\log_2\frac{p(x)}{q(x)},$$
-with the convention $0\log_2(0/q)=0$. If $p(x)>0$ and $q(x)=0$ for some $x$, then $D(p\Vert q)=+\infty$. Relative entropy is not a metric: it is not symmetric and it does not satisfy the triangle inequality in general, but it is nonnegative and convex in the pair $(p,q)$.
+com a convenção $0\log_2(0/q)=0$. Se $p(x)>0$ e $q(x)=0$ para algum $x$, então $D(p\Vert q)=+\infty$. A entropia relativa não é uma métrica: não é simétrica e não satisfaz a desigualdade triangular em geral, mas é não negativa e convexa no par $(p,q)$.
 
-## Gibbs' inequality and strict positivity
+## A desigualdade de Gibbs e a positividade estrita
 
-Gibbs' inequality states $D(p\Vert q)\ge 0$ with equality if and only if $p=q$ on the common support. To prove it use $\ln u\le u-1$ for $u>0$ with $u=q(x)/p(x)$ on the support of $p$:
+A desigualdade de Gibbs afirma que $D(p\Vert q)\ge 0$, com igualdade se e somente se $p=q$ no suporte comum. Para prová-la, use $\ln u\le u-1$ para $u>0$ com $u=q(x)/p(x)$ no suporte de $p$:
 $$-D(p\Vert q)=\sum_x p(x)\ln\frac{q(x)}{p(x)}\le \sum_x p(x)\left(\frac{q(x)}{p(x)}-1\right)=1-1=0.$$
-The natural logarithm gives nats, and dividing by $\ln 2$ converts to bits. Equality in $\ln u\le u-1$ forces $u=1$ on every point with $p(x)>0$, hence $p=q$ there.
+O logaritmo natural fornece nats, e dividir por $\ln 2$ converte para bits. A igualdade em $\ln u\le u-1$ força $u=1$ em todo ponto com $p(x)>0$, logo $p=q$ nesses pontos.
 
-## Chain rule and information projections
+## Regra da cadeia e projeções de informação
 
-Relative entropy obeys the chain rule
+A entropia relativa obedece à regra da cadeia
 $$D(p_{XY}\Vert q_{XY})=D(p_X\Vert q_X)+\mathbb E_{p_X}\left[D(p_{Y\mid X}\Vert q_{Y\mid X})\right],$$
-which follows by expanding the joint logarithm into marginal and conditional parts. Taking $q_{XY}=p_Xp_Y$ recovers $I(X;Y)$. Minimizing $D(p\Vert q)$ over a family of models $q$ is an information projection; for exponential family constraints the minimizer matches the prescribed moments and has the form of a Gibbs distribution.
+que decorre ao expandir o logaritmo conjunto em partes marginal e condicional. Tomando $q_{XY}=p_Xp_Y$ recupera-se $I(X;Y)$. Minimizar $D(p\Vert q)$ sobre uma família de modelos $q$ é uma projeção de informação; para restrições de família exponencial, o minimizador coincide com os momentos prescritos e tem a forma de uma distribuição de Gibbs.
 
-## Derivation
+## Dedução
 
-For $p(x)>0$ set $u=q(x)/p(x)$. The inequality $\ln u\le u-1$ with equality only at $u=1$ gives on the support of $p$
+Para $p(x)>0$, defina $u=q(x)/p(x)$. A desigualdade $\ln u\le u-1$, com igualdade apenas em $u=1$, fornece no suporte de $p$
 $$\sum_x p(x)\ln\frac{q(x)}{p(x)}\le\sum_x p(x)\left(\frac{q(x)}{p(x)}-1\right)=\sum_x q(x)-\sum_x p(x)\le0.$$
-Negating and dividing by $\ln2$ yields $D(p\Vert q)\ge0$ in bits, with equality if and only if $p=q$ on the support. Expanding the joint logarithm into marginal and conditional parts gives the chain rule $D(p_{XY}\Vert q_{XY})=D(p_X\Vert q_X)+\mathbb E_{p_X}[D(p_{Y\mid X}\Vert q_{Y\mid X})]$.
+Negando e dividindo por $\ln2$ obtém-se $D(p\Vert q)\ge0$ em bits, com igualdade se e somente se $p=q$ no suporte. Expandir o logaritmo conjunto em partes marginal e condicional fornece a regra da cadeia $D(p_{XY}\Vert q_{XY})=D(p_X\Vert q_X)+\mathbb E_{p_X}[D(p_{Y\mid X}\Vert q_{Y\mid X})]$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $p=(1/4,3/4)$ and $q=(1/2,1/2)$ on a binary alphabet. Then
+Sejam $p=(1/4,3/4)$ e $q=(1/2,1/2)$ sobre um alfabeto binário. Então
 $$D(p\Vert q)=\frac14\log_2\frac{1/4}{1/2}+\frac34\log_2\frac{3/4}{1/2} = \frac14(-1)+\frac34\log_2\frac32.$$
-Numerically $\log_2(3/2)=0.584963$, so $D(p\Vert q)=-0.25+0.438722=0.188722$ bits. The value is positive as Gibbs' inequality requires. If instead the model assigns $q=(1/2,1/2)$ and the data follow $p=(3/4,1/4)$, the divergence is the same because the binary relabeling is symmetric in this single comparison.
+Numericamente, $\log_2(3/2)=0,584963$, logo $D(p\Vert q)=-0,25+0,438722=0,188722$ bits. O valor é positivo, como exige a desigualdade de Gibbs. Se, em vez disso, o modelo atribuir $q=(1/2,1/2)$ e os dados seguirem $p=(3/4,1/4)$, a divergência é a mesma porque a reetiquetagem binária é simétrica nessa única comparação.
 
-## Counterexample
+## Contraexemplo
 
-Relative entropy is not symmetric. With $p=(1/4,3/4)$ and $q=(1/2,1/2)$ we found $D(p\Vert q)=0.188722$ bits. Reversing the arguments gives
-$$D(q\Vert p)=\tfrac12\log_2 2+\tfrac12\log_2\frac{2}{3}=0.5-0.292481=0.207519\text{ bits},$$
-which is different. Thus treating KL divergence as a distance between distributions can produce inconsistent answers.
+A entropia relativa não é simétrica. Com $p=(1/4,3/4)$ e $q=(1/2,1/2)$, encontramos $D(p\Vert q)=0,188722$ bits. Invertendo os argumentos, obtém-se
+$$D(q\Vert p)=\tfrac12\log_2 2+\tfrac12\log_2\frac{2}{3}=0,5-0,292481=0,207519\text{ bits},$$
+que é diferente. Assim, tratar a divergência KL como uma distância entre distribuições pode produzir respostas inconsistentes.
 
-### Common mistake
+### Erro comum
 
-Two common mistakes are expecting $D(p\Vert q)$ to be symmetric and writing $D(p\Vert q)$ without checking the absolute continuity condition $p\ll q$. If $p$ puts positive mass where $q$ puts zero, the divergence is infinite rather than a large finite number.
+Dois erros comuns são esperar que $D(p\Vert q)$ seja simétrica e escrever $D(p\Vert q)$ sem verificar a condição de continuidade absoluta $p\ll q$. Se $p$ atribui massa positiva onde $q$ atribui zero, a divergência é infinita, e não um número finito grande.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on entropy and mutual information and leads to Jensen's inequality, the data-processing inequality and Sanov's large-deviation theorem.
+Esta aula se apoia em entropia e informação mútua e conduz à desigualdade de Jensen, à desigualdade de processamento de dados e ao teorema de grandes desvios de Sanov.

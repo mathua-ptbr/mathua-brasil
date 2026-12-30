@@ -1,21 +1,21 @@
-# Multiple kernel learning
+# Aprendizado de múltiplos kernels
 
-Multiple kernel learning combines several kernels into one. The combination weights are learned with the classifier instead of being fixed in advance.
+O aprendizado de múltiplos kernels combina vários kernels em um só. Os pesos da combinação são aprendidos junto com o classificador, em vez de serem fixados de antemão.
 
-## The combination
+## A combinação
 
-The combined kernel is a non-negative weighted sum of base kernels. The weights are usually constrained to sum to one.
+O kernel combinado é uma soma ponderada não negativa de kernels base. Normalmente, impõe-se que os pesos somem um.
 
-## The cost
+## O custo
 
-Each base kernel supplies an \(n \times n\) Gram matrix. With \(k\) kernels the storage is \(k n^2\) entries before optimisation.
+Cada kernel base fornece uma matriz de Gram \(n \times n\). Com \(k\) kernels, o armazenamento é de \(k n^2\) entradas antes da otimização.
 
-## The purpose
+## O propósito
 
-Different kernels see different similarity notions. Learning the weights selects the useful notions for the task.
+Kernels diferentes captam noções de similaridade diferentes. Aprender os pesos seleciona as noções úteis para a tarefa.
 
-To check your understanding, weight the sum, count the Gram matrices and compare kernel views.
+Para verificar seu entendimento, pondere a soma, conte as matrizes de Gram e compare as visões dos kernels.
 
-Multiple kernel learning chooses the similarity rather than assuming it.
+O aprendizado de múltiplos kernels escolhe a similaridade em vez de assumi-la.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

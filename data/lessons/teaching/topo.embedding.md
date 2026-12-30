@@ -1,33 +1,33 @@
-# Embedding Theorems
+# Teoremas de Imersão
 
-**Embedding:** An injective immersion that is a homeomorphism onto its image. Whitney embeds every $n$-manifold in $\mathbb{R}^{2n}$; Nash embeds Riemannian manifolds isometrically in some $\mathbb{R}^N$.
+**Imersão (embedding):** Uma imersão injetora que é um homeomorfismo sobre sua imagem. Whitney imerge toda $n$-variedade em $\mathbb{R}^{2n}$; Nash imerge variedades riemannianas isometricamente em algum $\mathbb{R}^N$.
 
-## Worked: Whitney's target dimension
+## Resolvido: a dimensão alvo de Whitney
 
-Place a closed $n$-manifold by Whitney's theorem:
+Posicione uma $n$-variedade fechada pelo teorema de Whitney:
 
-1. Map the manifold generically into $\mathbb{R}^{2n}$; self-intersections are isolated double points.
-2. Push apart the finitely many double points using the extra room (dimension count $2n$ beats $n+n$).
-3. The result is injective with matching subspace topology: an embedding.
+1. Aplique a variedade genericamente em $\mathbb{R}^{2n}$; as autointerseções são pontos duplos isolados.
+2. Separe os finitos pontos duplos usando o espaço extra (a contagem de dimensões $2n$ supera $n+n$).
+3. O resultado é injetor com a topologia de subespaço correspondente: uma imersão.
 
-So $\mathbb{R}^{2n}$ always has room: Whitney's number $2n$ resolves all generic intersections.
+Assim, $\mathbb{R}^{2n}$ sempre tem espaço: o número de Whitney $2n$ resolve todas as interseções genéricas.
 
-## Worked: the circle in the plane
+## Resolvido: a circunferência no plano
 
-Embed $S^1$ in $\mathbb{R}^2$ as the unit circle:
+Imerga $S^1$ em $\mathbb{R}^2$ como a circunferência unitária:
 
-1. Send angle $t$ to $(\cos t, \sin t)$; distinct angles give distinct points.
-2. The map is an immersion with nonvanishing derivative everywhere.
-3. The circle topology matches the subspace topology from the plane.
+1. Envie o ângulo $t$ para $(\cos t, \sin t)$; ângulos distintos dão pontos distintos.
+2. A aplicação é uma imersão com derivada não nula em todos os pontos.
+3. A topologia da circunferência coincide com a topologia de subespaço do plano.
 
-So $S^1$ embeds in $\mathbb{R}^2$, and likewise $S^2$ embeds in $\mathbb{R}^3$ as the unit sphere.
+Assim, $S^1$ se imerge em $\mathbb{R}^2$, e igualmente $S^2$ se imerge em $\mathbb{R}^3$ como a esfera unitária.
 
-## Worked: wild versus tame
+## Resolvido: selvagem versus domesticada
 
-Contrast two embeddings of $S^2$ in $\mathbb{R}^3$:
+Contraste duas imersões de $S^2$ em $\mathbb{R}^3$:
 
-1. The standard sphere is tame: both complementary regions are balls (Schoenflies).
-2. The Alexander horned sphere interlocks its horns so one complementary region is not simply connected.
-3. Hence the horned sphere is wild: same abstract sphere, pathologically embedded.
+1. A esfera padrão é domesticada: ambas as regiões complementares são bolas (Schoenflies).
+2. A esfera com chifres de Alexander entrelaça seus chifres de modo que uma das regiões complementares não é simplesmente conexa.
+3. Portanto, a esfera com chifres é selvagem: mesma esfera abstrata, imersa de forma patológica.
 
-So embeddings remember placement, not just the source: tame versus wild is about the complement.
+Assim, as imersões lembram o posicionamento, não apenas a fonte: selvagem versus domesticada diz respeito ao complementar.

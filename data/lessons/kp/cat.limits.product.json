@@ -1,29 +1,29 @@
 [
   {
-    "label": "Universal property and finite products",
-    "section": "Universal property and finite products",
+    "label": "Propriedade universal e produtos finitos",
+    "section": "Propriedade universal e produtos finitos",
     "subgoals": [
-      "State the definition and hypotheses in universal property and finite products",
-      "Compute the finite count or construction in universal property and finite products",
-      "Test a boundary case or counterexample for universal property and finite products"
+      "Enunciar a definição e as hipóteses em propriedade universal e produtos finitos",
+      "Calcular a contagem finita ou a construção em propriedade universal e produtos finitos",
+      "Testar um caso limite ou contraexemplo para propriedade universal e produtos finitos"
     ]
   },
   {
-    "label": "Morphisms into a product",
-    "section": "Morphisms into a product",
+    "label": "Morfismos em um produto",
+    "section": "Morfismos em um produto",
     "subgoals": [
-      "State the definition and hypotheses in morphisms into a product",
-      "Compute the finite count or construction in morphisms into a product",
-      "Test a boundary case or counterexample for morphisms into a product"
+      "Enunciar a definição e as hipóteses em morfismos em um produto",
+      "Calcular a contagem finita ou a construção em morfismos em um produto",
+      "Testar um caso limite ou contraexemplo para morfismos em um produto"
     ]
   },
   {
-    "label": "Products in thin categories",
-    "section": "Products in thin categories",
+    "label": "Produtos em categorias finas",
+    "section": "Produtos em categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in products in thin categories",
-      "Compute the finite count or construction in products in thin categories",
-      "Test a boundary case or counterexample for products in thin categories"
+      "Enunciar a definição e as hipóteses em produtos em categorias finas",
+      "Calcular a contagem finita ou a construção em produtos em categorias finas",
+      "Testar um caso limite ou contraexemplo para produtos em categorias finas"
     ]
   }
 ]

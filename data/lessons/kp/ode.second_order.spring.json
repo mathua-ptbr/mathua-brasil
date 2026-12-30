@@ -1,29 +1,29 @@
 [
   {
-    "label": "Frequency from the equation",
-    "section": "Frequency from the equation",
+    "label": "Frequência a partir da equação",
+    "section": "Frequência a partir da equação",
     "subgoals": [
-      "Write y'' + omega^2 y = 0",
-      "Read omega from the coefficient",
-      "Relate omega to stiffness and mass"
+      "Escrever y'' + omega^2 y = 0",
+      "Ler omega a partir do coeficiente",
+      "Relacionar omega com a rigidez e a massa"
     ]
   },
   {
-    "label": "Worked: an undamped oscillation",
-    "section": "Worked: an undamped oscillation",
+    "label": "Resolvido: uma oscilação não amortecida",
+    "section": "Resolvido: uma oscilação sem amortecimento",
     "subgoals": [
-      "Use y = A cos + B sin",
-      "Set A = y(0)",
-      "Set B = y'(0)/omega"
+      "Usar y = A cos + B sin",
+      "Definir A = y(0)",
+      "Definir B = y'(0)/omega"
     ]
   },
   {
-    "label": "Damping and forcing",
-    "section": "Damping and forcing",
+    "label": "Amortecimento e forçamento",
+    "section": "Amortecimento e forçamento",
     "subgoals": [
-      "Add the damping term",
-      "Classify under, critical and over",
-      "Resonate at the natural frequency"
+      "Adicionar o termo de amortecimento",
+      "Classificar em subamortecido, criticamente amortecido e superamortecido",
+      "Ressonar na frequência natural"
     ]
   }
 ]

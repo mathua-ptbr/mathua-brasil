@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separating Closed Sets",
-    "section": "Separating Closed Sets",
+    "label": "Separação de Conjuntos Fechados",
+    "section": "Separação de conjuntos fechados",
     "subgoals": [
-      "Explain separating closed sets.",
-      "Use normal spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a separação de conjuntos fechados.",
+      "Usar espaços normais em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Normality and Other Separation Axioms",
-    "section": "Normality and Other Separation Axioms",
+    "label": "Normalidade e Outros Axiomas de Separação",
+    "section": "Normalidade e outros axiomas de separação",
     "subgoals": [
-      "Explain normality and other separation axioms.",
-      "Use normal spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a normalidade e outros axiomas de separação.",
+      "Usar espaços normais em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Examples and Counterexamples",
-    "section": "Examples and Counterexamples",
+    "label": "Exemplos e Contraexemplos",
+    "section": "Exemplos e contraexemplos",
     "subgoals": [
-      "Explain examples and counterexamples.",
-      "Use normal spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar exemplos e contraexemplos.",
+      "Usar espaços normais em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   }
 ]

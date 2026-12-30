@@ -1,29 +1,29 @@
 [
   {
-    "label": "Types, contexts and typing rules",
-    "section": "Types, contexts and typing rules",
+    "label": "Tipos, contextos e regras de tipagem",
+    "section": "Tipos, contextos e regras de tipagem",
     "subgoals": [
-      "Infer simple types from variable, application and abstraction rules in a given context",
-      "Reject an untypable self-application using the occurs check in unification",
-      "Count inhabitants of finite function, product and sum types from base cardinalities"
+      "Inferir tipos simples a partir das regras de variável, aplicação e abstração em um dado contexto",
+      "Rejeitar uma autoaplicação não tipável usando a verificação de ocorrência na unificação",
+      "Contar habitantes de tipos finitos de função, produto e soma a partir das cardinalidades básicas"
     ]
   },
   {
-    "label": "Normalization, subject reduction and denotational semantics",
-    "section": "Normalization, subject reduction and denotational semantics",
+    "label": "Normalização, redução de sujeito e semântica denotacional",
+    "section": "Normalização, redução de sujeito e semântica denotacional",
     "subgoals": [
-      "Prove subject reduction for beta substitution using the substitution lemma",
-      "Interpret function, product and sum types denotationally in a Cartesian closed category or finite sets",
-      "Explain the Tait reducibility candidate proof that every typable term is strongly normalizing"
+      "Provar a redução de sujeito para a substituição beta usando o lema da substituição",
+      "Interpretar denotacionalmente tipos de função, produto e soma em uma categoria cartesiana fechada ou em conjuntos finitos",
+      "Explicar a prova de candidatos de redutibilidade de Tait de que todo termo tipável é fortemente normalizável"
     ]
   },
   {
-    "label": "Strong normalization and the Church-Rosser property",
-    "section": "Strong normalization and the Church-Rosser property",
+    "label": "Normalização forte e a propriedade de Church-Rosser",
+    "section": "Normalização forte e a propriedade de Church-Rosser",
     "subgoals": [
-      "Verify strong normalization for a sample typable term by measuring the candidate type",
-      "Prove confluence and uniqueness of beta normal forms via the Church-Rosser theorem",
-      "Contrast the termination of simply typed terms with the nontermination of untyped Omega and Y"
+      "Verificar a normalização forte de um termo tipável de exemplo medindo o tipo candidato",
+      "Provar a confluência e a unicidade das formas normais beta por meio do teorema de Church-Rosser",
+      "Contrastar a terminação de termos simplesmente tipados com a não terminação de Omega e Y não tipados"
     ]
   }
 ]

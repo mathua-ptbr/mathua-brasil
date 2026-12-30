@@ -1,50 +1,50 @@
-# Kendall notation and Little's law
+# Notação de Kendall e lei de Little
 
-Queueing models describe random arrivals and services with a compact notation that records arrival process, service time distribution, number of servers and system capacity. Regardless of the detailed distribution, any stationary queue satisfies Little's law, which links the long-run average number in system to arrival rate and average time spent in system. Little's law converts between customer counts and time delays without solving balance equations.
+Os modelos de filas descrevem chegadas e atendimentos aleatórios com uma notação compacta que registra o processo de chegada, a distribuição do tempo de atendimento, o número de servidores e a capacidade do sistema. Independentemente da distribuição detalhada, qualquer fila estacionária satisfaz a lei de Little, que relaciona o número médio de clientes no sistema, em longo prazo, à taxa de chegada e ao tempo médio de permanência no sistema. A lei de Little converte entre contagens de clientes e tempos de espera sem resolver as equações de balanço.
 
-## Definition and notation
+## Definição e notação
 
-Kendall notation writes a queue as $A/S/c/K/N/D$ where $A$ describes the interarrival time distribution, $S$ describes the service time distribution, $c$ is the number of parallel servers, $K$ is system capacity, $N$ is the calling population and $D$ is the queue discipline. Common symbols are $M$ for Markovian exponential interarrival or service times, $G$ for a general distribution and $D$ for deterministic times. When the last three fields take default infinite-capacity, infinite-population, first-come-first-served values, the shorthand $M/M/1$ or $M/M/c$ is used.
+A notação de Kendall escreve uma fila como $A/S/c/K/N/D$, em que $A$ descreve a distribuição dos tempos entre chegadas, $S$ descreve a distribuição do tempo de atendimento, $c$ é o número de servidores em paralelo, $K$ é a capacidade do sistema, $N$ é a população de chamada e $D$ é a disciplina da fila. Os símbolos comuns são $M$ para tempos entre chegadas ou de atendimento exponenciais markovianos, $G$ para uma distribuição geral e $D$ para tempos determinísticos. Quando os três últimos campos assumem os valores padrão de capacidade infinita, população infinita e primeiro a chegar, primeiro a ser atendido, usa-se a forma abreviada $M/M/1$ ou $M/M/c$.
 
-Let $\lambda > 0$ be the long-run arrival rate in customers per unit time, $L$ the time-average number of customers in the system, $L_q$ the time-average number waiting in queue, $W$ the average sojourn time in system and $W_q$ the average waiting time in queue. Little's law states
+Seja $\lambda > 0$ a taxa de chegada em longo prazo, em clientes por unidade de tempo, $L$ o número médio de clientes no sistema ao longo do tempo, $L_q$ o número médio de clientes esperando na fila ao longo do tempo, $W$ o tempo médio de permanência no sistema e $W_q$ o tempo médio de espera na fila. A lei de Little afirma que
 $$L = \lambda W, \qquad L_q = \lambda W_q.$$
-When time is measured in hours and waiting time in minutes, convert with $1/60$ so units match.
+Quando o tempo é medido em horas e o tempo de espera em minutos, converta com $1/60$ para que as unidades coincidam.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Little's law requires a stable stationary system with finite long-run averages, conservation of customers (no creation or loss inside the region) and time-average and customer-average limits that agree. It does not assume Poisson arrivals, exponential service, independent customers or any specific queue discipline. It does require that arrivals and departures balance in the long run so the number in system does not drift to infinity.
+A lei de Little exige um sistema estacionário estável, com médias de longo prazo finitas, conservação de clientes (sem criação ou perda dentro da região) e limites de média temporal e de média por cliente que coincidam. Ela não pressupõe chegadas de Poisson, atendimento exponencial, clientes independentes nem qualquer disciplina de fila específica. Ela exige, sim, que chegadas e partidas se equilibrem no longo prazo, de modo que o número no sistema não cresça indefinidamente.
 
-Consider a long observation interval $[0,T]$ during which $A(T)$ customers arrive. For each customer $i$, let $T_i$ be time spent in system. The integral of the number in system over time counts area under the sample path, which also equals the sum of sojourn times of customers present because each customer contributes one unit of area per unit time present:
-$$\int_0^T L(t)\,dt = \sum_{i} T_i \quad \text{up to boundary terms}.$$
-Dividing by $T$ gives the time-average number in system on the left and the arrival rate times average sojourn time on the right as $T \to \infty$. Boundary customers present at the start or end contribute $O(1)$ and vanish in the long-run limit. The same argument restricted to customers waiting in the queue gives $L_q = \lambda W_q$.
+Considere um longo intervalo de observação $[0,T]$ durante o qual chegam $A(T)$ clientes. Para cada cliente $i$, seja $T_i$ o tempo de permanência no sistema. A integral do número de clientes no sistema ao longo do tempo conta a área sob a trajetória amostral, que também é igual à soma dos tempos de permanência dos clientes presentes, pois cada cliente contribui com uma unidade de área por unidade de tempo em que está presente:
+$$\int_0^T L(t)\,dt = \sum_{i} T_i \quad \text{a menos de termos de fronteira}.$$
+Dividindo por $T$, obtém-se o número médio de clientes no sistema ao longo do tempo no lado esquerdo e a taxa de chegada vezes o tempo médio de permanência no lado direito, quando $T \to \infty$. Os clientes de fronteira presentes no início ou no fim contribuem com $O(1)$ e desaparecem no limite de longo prazo. O mesmo argumento restrito aos clientes que esperam na fila fornece $L_q = \lambda W_q$.
 
-For tandem or network systems, Little's law applies to the whole system and to any measurable subsystem, which makes it a consistency check for any computed queueing model. If a calculation produces $L$ and $W$ that violate $L = \lambda W$, at least one computation or unit conversion is wrong.
+Para sistemas em tandem ou em rede, a lei de Little se aplica ao sistema inteiro e a qualquer subsistema mensurável, o que a torna uma verificação de consistência para qualquer modelo de filas calculado. Se um cálculo produz $L$ e $W$ que violam $L = \lambda W$, pelo menos um cálculo ou uma conversão de unidades está errado.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-To use Little's law, identify the region (system or queue), determine whether the given time is sojourn time $W$ or queue wait $W_q$, ensure arrival rate and time share compatible units and apply the appropriate identity. Rearranged forms are $W = L/\lambda$, $L_q = \lambda W_q$ and $W_q = L_q/\lambda$.
+Para usar a lei de Little, identifique a região (sistema ou fila), determine se o tempo dado é o tempo de permanência $W$ ou a espera na fila $W_q$, garanta que a taxa de chegada e o tempo estejam em unidades compatíveis e aplique a identidade adequada. As formas rearranjadas são $W = L/\lambda$, $L_q = \lambda W_q$ e $W_q = L_q/\lambda$.
 
-Worked example. A clinic waiting room modeled as a stationary queue has arrival rate $\lambda = 18$ customers per hour and each customer spends an average of $W = 25$ minutes in the system. Convert sojourn time to hours: $25/60$ hour. Little's law gives
-$$L = 18 \times \frac{25}{60} = 7.50 \text{ customers on average in the system}.$$
+Exemplo resolvido. Uma sala de espera de uma clínica, modelada como uma fila estacionária, tem taxa de chegada $\lambda = 18$ clientes por hora, e cada cliente passa, em média, $W = 25$ minutos no sistema. Converta o tempo de permanência para horas: $25/60$ hora. A lei de Little fornece
+$$L = 18 \times \frac{25}{60} = 7{,}50 \text{ clientes em média no sistema}.$$
 
-If instead the system has arrival rate 24 per hour and average number in system $L = 10$, the average time in system is
-$$W = \frac{10}{24} \text{ hours} = \frac{10}{24} \times 60 = 25.00 \text{ minutes}.$$
+Se, em vez disso, o sistema tem taxa de chegada de 24 por hora e número médio de clientes no sistema $L = 10$, o tempo médio no sistema é
+$$W = \frac{10}{24} \text{ horas} = \frac{10}{24} \times 60 = 25{,}00 \text{ minutos}.$$
 
-For the queue alone, suppose arrivals are 30 per hour and customers wait in queue an average of $W_q = 6$ minutes. Then
-$$L_q = 30 \times \frac{6}{60} = 3.00 \text{ customers waiting}.$$
+Para a fila isoladamente, suponha que as chegadas sejam de 30 por hora e que os clientes esperem na fila, em média, $W_q = 6$ minutos. Então
+$$L_q = 30 \times \frac{6}{60} = 3{,}00 \text{ clientes esperando}.$$
 
-## Counterexample
+## Contraexemplo
 
-Little's law fails if the system is unstable and the number in system grows without bound. In an $M/M/1$ queue with arrival rate $\lambda = 10$ and service rate $\mu = 8$, traffic intensity exceeds one, the queue grows linearly in time and neither $L$ nor $W$ has a finite stationary limit. Applying $L = \lambda W$ with a finite computed $W$ from a transient snapshot would be meaningless.
+A lei de Little falha se o sistema é instável e o número de clientes no sistema cresce indefinidamente. Em uma fila $M/M/1$ com taxa de chegada $\lambda = 10$ e taxa de atendimento $\mu = 8$, a intensidade de tráfego é maior que um, a fila cresce linearmente com o tempo e nem $L$ nem $W$ têm limite estacionário finito. Aplicar $L = \lambda W$ com um $W$ finito calculado a partir de um instantâneo transitório não teria sentido.
 
-A second failure is mixing regions. Applying the system formula $L = \lambda W$ using queue waiting time $W_q$ instead of sojourn time $W$ omits service time and understates $L$. The relation connects $L_q$ with $W_q$ and $L$ with $W$, not cross pairs.
+Uma segunda falha é misturar regiões. Aplicar a fórmula do sistema $L = \lambda W$ usando o tempo de espera na fila $W_q$ em vez do tempo de permanência $W$ omite o tempo de atendimento e subestima $L$. A relação conecta $L_q$ com $W_q$ e $L$ com $W$, e não pares cruzados.
 
-## Common mistakes
+## Erros comuns
 
-Students frequently forget to convert minutes to hours or hours to minutes when $\lambda$ is expressed per hour. Dimensional analysis catches this: $\lambda$ has customers per hour, so $W$ must be in hours to produce customers.
+Os estudantes frequentemente esquecem de converter minutos em horas ou horas em minutos quando $\lambda$ é expressa por hora. A análise dimensional detecta isso: $\lambda$ tem clientes por hora, então $W$ deve estar em horas para produzir clientes.
 
-Another mistake assumes Little's law requires exponential distributions. It is distribution-free and holds for any stationary queueing system with well-defined long-run averages. A third error applies $L = \lambda W$ to a finite-horizon batch with a known transient profile where boundary effects are not negligible; the long-run identity requires the limits to exist.
+Outro erro é supor que a lei de Little exige distribuições exponenciais. Ela é livre de distribuição e vale para qualquer sistema de filas estacionário com médias de longo prazo bem definidas. Um terceiro erro é aplicar $L = \lambda W$ a um lote de horizonte finito com perfil transitório conhecido, em que os efeitos de fronteira não são desprezíveis; a identidade de longo prazo exige que os limites existam.
 
-## Related concepts
+## Conceitos relacionados
 
-Kendall notation classifies queues whose performance Little's law relates. The law is used to derive waiting times from mean queue lengths in birth-death queues, multi-server models, priority queues and queueing networks and it reappears in discrete-event simulation validation.
+A notação de Kendall classifica as filas cujo desempenho a lei de Little relaciona. A lei é usada para deduzir tempos de espera a partir de comprimentos médios de fila em filas de nascimento e morte, modelos com múltiplos servidores, filas com prioridade e redes de filas, e reaparece na validação de simulações de eventos discretos.

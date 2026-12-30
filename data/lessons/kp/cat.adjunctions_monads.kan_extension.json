@@ -1,29 +1,29 @@
 [
   {
-    "label": "Left Kan extension as colimit",
-    "section": "Left Kan extension as colimit",
+    "label": "Extensão de Kan à esquerda como colimite",
+    "section": "Extensão de Kan à esquerda como colimite",
     "subgoals": [
-      "State the definition and hypotheses in left kan extension as colimit",
-      "Compute the finite count or construction in left kan extension as colimit",
-      "Test a boundary case or counterexample for left kan extension as colimit"
+      "Enunciar a definição e as hipóteses em extensão de Kan à esquerda como colimite",
+      "Calcular a contagem finita ou a construção em extensão de Kan à esquerda como colimite",
+      "Testar um caso limite ou contraexemplo para extensão de Kan à esquerda como colimite"
     ]
   },
   {
-    "label": "Right Kan extension as limit",
-    "section": "Right Kan extension as limit",
+    "label": "Extensão de Kan à direita como limite",
+    "section": "Extensão de Kan à direita como limite",
     "subgoals": [
-      "State the definition and hypotheses in right kan extension as limit",
-      "Compute the finite count or construction in right kan extension as limit",
-      "Test a boundary case or counterexample for right kan extension as limit"
+      "Enunciar a definição e as hipóteses em extensão de Kan à direita como limite",
+      "Calcular a contagem finita ou a construção em extensão de Kan à direita como limite",
+      "Testar um caso limite ou contraexemplo para extensão de Kan à direita como limite"
     ]
   },
   {
-    "label": "Kan extensions and natural transformations",
-    "section": "Kan extensions and natural transformations",
+    "label": "Extensões de Kan e transformações naturais",
+    "section": "Extensões de Kan e transformações naturais",
     "subgoals": [
-      "State the definition and hypotheses in kan extensions and natural transformations",
-      "Compute the finite count or construction in kan extensions and natural transformations",
-      "Test a boundary case or counterexample for kan extensions and natural transformations"
+      "Enunciar a definição e as hipóteses em extensões de Kan e transformações naturais",
+      "Calcular a contagem finita ou a construção em extensões de Kan e transformações naturais",
+      "Testar um caso limite ou contraexemplo para extensões de Kan e transformações naturais"
     ]
   }
 ]

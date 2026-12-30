@@ -1,27 +1,27 @@
-# Algebraic closure
+# Fecho algébrico
 
-## Roots of Every Polynomial
+## Raízes de Todo Polinômio
 
-An algebraic closure contains a root of every nonconstant polynomial over the base field.
+Um fecho algébrico contém uma raiz de todo polinômio não constante sobre o corpo base.
 
-It is algebraically closed and contains no proper algebraically closed subfield over the base.
+Ele é algebricamente fechado e não contém nenhum subcorpo próprio algebricamente fechado sobre a base.
 
-The complex numbers are the algebraic closure of the real numbers.
+Os números complexos são o fecho algébrico dos números reais.
 
-## Existence and Uniqueness
+## Existência e Unicidade
 
-Every field has an algebraic closure, and any two are isomorphic over the base field.
+Todo corpo tem um fecho algébrico, e quaisquer dois são isomorfos sobre o corpo base.
 
-The proof uses Zorn's lemma to assemble a maximal algebraic extension.
+A demonstração usa o lema de Zorn para montar uma extensão algébrica maximal.
 
-For finite fields the closure is the union of all finite extension fields.
+Para corpos finitos, o fecho é a união de todos os corpos de extensão finitos.
 
-## Finite Subfields
+## Subcorpos Finitos
 
-The algebraic closure of a finite field is infinite.
+O fecho algébrico de um corpo finito é infinito.
 
-Its finite subfields correspond to degrees that divide one another.
+Seus subcorpos finitos correspondem a graus que dividem uns aos outros.
 
-A question about the closure often asks for the size of one finite subfield instead.
+Uma questão sobre o fecho frequentemente pede, na verdade, o tamanho de um subcorpo finito.
 
-When the base field is finite, replace a question about the whole closure with a question about a finite subfield. The subfield of size q to the d sits inside the closure for every positive d. Its size follows directly from the extension degree.
+Quando o corpo base é finito, substitua uma questão sobre todo o fecho por uma questão sobre um subcorpo finito. O subcorpo de tamanho q elevado a d está contido no fecho para todo d positivo. Seu tamanho decorre diretamente do grau da extensão.

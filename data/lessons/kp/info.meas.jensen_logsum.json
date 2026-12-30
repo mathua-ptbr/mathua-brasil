@@ -1,29 +1,29 @@
 [
   {
-    "label": "Concavity of entropy and Jensen's inequality",
-    "section": "Concavity of entropy and Jensen's inequality",
+    "label": "Concavidade da entropia e desigualdade de Jensen",
+    "section": "Concavidade da entropia e a desigualdade de Jensen",
     "subgoals": [
-      "State the definition and hypotheses for Concavity of entropy and Jensen's inequality",
-      "Work through the derivation or bound in Concavity of entropy and Jensen's inequality",
-      "Apply Concavity of entropy and Jensen's inequality to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Concavidade da entropia e desigualdade de Jensen",
+      "Desenvolver a dedução ou o limitante em Concavidade da entropia e desigualdade de Jensen",
+      "Aplicar Concavidade da entropia e desigualdade de Jensen a um exemplo finito concreto"
     ]
   },
   {
-    "label": "The log-sum inequality",
-    "section": "The log-sum inequality",
+    "label": "A desigualdade log-soma",
+    "section": "A desigualdade de log-soma",
     "subgoals": [
-      "State the definition and hypotheses for The log-sum inequality",
-      "Work through the derivation or bound in The log-sum inequality",
-      "Apply The log-sum inequality to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para A desigualdade log-soma",
+      "Desenvolver a dedução ou o limitante em A desigualdade log-soma",
+      "Aplicar A desigualdade log-soma a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Data-processing and convexity consequences",
-    "section": "Data-processing and convexity consequences",
+    "label": "Processamento de dados e consequências da convexidade",
+    "section": "Consequências para o processamento de dados e a convexidade",
     "subgoals": [
-      "State the definition and hypotheses for Data-processing and convexity consequences",
-      "Work through the derivation or bound in Data-processing and convexity consequences",
-      "Apply Data-processing and convexity consequences to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Processamento de dados e consequências da convexidade",
+      "Desenvolver a dedução ou o limitante em Processamento de dados e consequências da convexidade",
+      "Aplicar Processamento de dados e consequências da convexidade a um exemplo finito concreto"
     ]
   }
 ]

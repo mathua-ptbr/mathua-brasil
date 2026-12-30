@@ -1,29 +1,29 @@
 [
   {
-    "label": "Singular values",
-    "section": "Singular values",
+    "label": "Valores singulares",
+    "section": "Valores singulares",
     "subgoals": [
-      "Relate values to eigenvalues",
-      "Count the values",
-      "Order them by size"
+      "Relacionar os valores aos autovalores",
+      "Contar os valores",
+      "Ordená-los por tamanho"
     ]
   },
   {
-    "label": "Low rank",
-    "section": "Low rank",
+    "label": "Posto baixo",
+    "section": "Posto baixo",
     "subgoals": [
-      "Identify the null directions",
-      "Truncate the expansion",
-      "State the approximation property"
+      "Identificar as direções nulas",
+      "Truncar a expansão",
+      "Enunciar a propriedade de aproximação"
     ]
   },
   {
-    "label": "Computation",
-    "section": "Computation",
+    "label": "Computação",
+    "section": "Cálculo",
     "subgoals": [
-      "Bidiagonalise the matrix",
-      "Apply implicit QR",
-      "State the dense cost"
+      "Bidiagonalizar a matriz",
+      "Aplicar o QR implícito",
+      "Enunciar o custo denso"
     ]
   }
 ]

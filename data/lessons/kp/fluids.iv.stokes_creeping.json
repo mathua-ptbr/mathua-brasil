@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stokes drag on a sphere",
-    "section": "Stokes drag on a sphere",
+    "label": "Arrasto de Stokes em uma esfera",
+    "section": "Arrasto de Stokes em uma esfera",
     "subgoals": [
-      "Compute Stokes drag force on a sphere from viscosity, radius and speed",
-      "Explain why Stokes drag is linear in speed unlike high-Re form drag",
-      "Check dimensional consistency of N in the drag formula"
+      "Calcular a força de arrasto de Stokes em uma esfera a partir da viscosidade, do raio e da velocidade",
+      "Explicar por que o arrasto de Stokes é linear na velocidade, ao contrário do arrasto de forma em alto Re",
+      "Verificar a consistência dimensional de N na fórmula do arrasto"
     ]
   },
   {
-    "label": "Terminal settling velocity",
-    "section": "Terminal settling velocity",
+    "label": "Velocidade terminal de sedimentação",
+    "section": "Velocidade terminal de sedimentação",
     "subgoals": [
-      "Derive terminal settling speed from balance of weight, buoyancy and Stokes drag",
-      "Compute settling speed from radius, density excess and viscosity",
-      "State the isolated-sphere and low-Reynolds validity conditions"
+      "Deduzir a velocidade terminal de sedimentação a partir do equilíbrio entre peso, empuxo e arrasto de Stokes",
+      "Calcular a velocidade de sedimentação a partir do raio, do excesso de densidade e da viscosidade",
+      "Enunciar as condições de validade de esfera isolada e baixo Reynolds"
     ]
   },
   {
-    "label": "Creeping flow around a sphere",
-    "section": "Creeping flow around a sphere",
+    "label": "Escoamento rastejante ao redor de uma esfera",
+    "section": "Escoamento rastejante ao redor de uma esfera",
     "subgoals": [
-      "Evaluate radial velocity in Stokes flow past a sphere",
-      "Check no-penetration at the sphere surface and uniform-flow far field",
-      "Explain why creeping flow streamlines are fore-aft symmetric about the sphere"
+      "Calcular a velocidade radial no escoamento de Stokes ao passar por uma esfera",
+      "Verificar a condição de não penetração na superfície da esfera e o escoamento uniforme no campo distante",
+      "Explicar por que as linhas de corrente do escoamento rastejante são simétricas em relação à esfera no sentido frente-trás"
     ]
   }
 ]

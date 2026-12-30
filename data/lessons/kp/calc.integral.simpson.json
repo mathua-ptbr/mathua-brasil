@@ -1,29 +1,29 @@
 [
   {
-    "label": "Simpson's rule",
-    "section": "Simpson's rule",
+    "label": "Regra de Simpson",
+    "section": "A regra de Simpson",
     "subgoals": [
-      "Alternate 4/2 coefficients",
-      "Require even n",
-      "Scale by Δx/3"
+      "Coeficientes alternados 4/2",
+      "Exigir n par",
+      "Multiplicar por Δx/3"
     ]
   },
   {
-    "label": "Parabolas over pairs",
-    "section": "The trapezoidal rule",
+    "label": "Parábolas sobre pares",
+    "section": "A regra do trapézio",
     "subgoals": [
-      "Fit parabolas per subinterval pair",
-      "See why n must be even",
-      "Contrast with single trapezoids"
+      "Ajustar parábolas por par de subintervalos",
+      "Ver por que n deve ser par",
+      "Contrastar com trapézios simples"
     ]
   },
   {
-    "label": "Exactness on linears",
-    "section": "Comparison and order of convergence",
+    "label": "Exatidão em funções lineares",
+    "section": "Comparação e ordem de convergência",
     "subgoals": [
-      "Check ∫_0^2 x dx = 2 exactly",
-      "Note higher convergence order",
-      "Prefer Simpson for smooth f"
+      "Verificar ∫_0^2 x dx = 2 exatamente",
+      "Observar ordem de convergência mais alta",
+      "Preferir Simpson para f suave"
     ]
   }
 ]

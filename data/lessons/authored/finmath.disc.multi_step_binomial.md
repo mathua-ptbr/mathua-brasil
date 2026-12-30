@@ -1,35 +1,35 @@
-# Multi-step binomial trees and backward induction
+# Árvores binomiais de múltiplos passos e indução retroativa
 
-A multi-step binomial tree extends one-step replication to many trading dates. At each node the option value is computed from the discounted risk-neutral expectation of its two children, starting from terminal payoffs at the leaves. Backward induction handles path dependence and early exercise, and the Cox-Ross-Rubinstein parameterization links the tree to continuous-time volatility.
+Uma árvore binomial de múltiplos passos estende a replicação de um passo para muitas datas de negociação. Em cada nó, o valor da opção é calculado a partir da expectativa neutra ao risco descontada de seus dois filhos, partindo dos pagamentos terminais nas folhas. A indução retroativa lida com dependência de trajetória e exercício antecipado, e a parametrização de Cox-Ross-Rubinstein liga a árvore à volatilidade em tempo contínuo.
 
-## Multi-step binomial trees and backward induction: definition and assumptions
+## Árvores binomiais de múltiplos passos e indução retroativa: definição e hipóteses
 
-Let a binomial tree have $n\ge 1$ steps over horizon $T$, each of length $\Delta t=T/n$. At each step the stock price moves up by factor $u>1$ or down by factor $d<1$ with $u d=1$ under the recombining Cox-Ross-Rubinstein convention. A common choice is
+Seja uma árvore binomial com $n\ge 1$ passos ao longo do horizonte $T$, cada um de comprimento $\Delta t=T/n$. A cada passo o preço da ação sobe por um fator $u>1$ ou desce por um fator $d<1$ com $u d=1$ sob a convenção recombinate de Cox-Ross-Rubinstein. Uma escolha comum é
 $$u=e^{\sigma\sqrt{\Delta t}},\qquad d=\frac{1}{u}=e^{-\sigma\sqrt{\Delta t}},$$
-with annual volatility $\sigma>0$. The one-step risk-neutral probability is
+com volatilidade anual $\sigma>0$. A probabilidade neutra ao risco de um passo é
 $$q=\frac{e^{r\Delta t}-d}{u-d}$$
-for continuously compounded rate $r$, or $q=((1+r\Delta t)-d)/(u-d)$ under simple periodic compounding. At terminal node $j$ after $n$ steps the price is $S_0 u^j d^{n-j}$. For a European claim with terminal payoff $g(S)$, the price is the discounted risk-neutral expectation over all terminal nodes,
+para taxa capitalizada continuamente $r$, ou $q=((1+r\Delta t)-d)/(u-d)$ sob capitalização periódica simples. No nó terminal $j$ após $n$ passos o preço é $S_0 u^j d^{n-j}$. Para um derivativo europeu com pagamento terminal $g(S)$, o preço é a expectativa neutra ao risco descontada sobre todos os nós terminais,
 $$V_0=\frac{1}{(1+r)^n}\sum_{j=0}^{n}\binom{n}{j}q^j(1-q)^{n-j}g(S_0u^jd^{n-j}),$$
-and equivalently the value at any node is $V=(qV_u+(1-q)V_d)/(1+r)$ by backward induction. The model assumes frictionless trading, complete markets, constant volatility and rate, no dividends and $0<q<1$. At $n=1$ it reduces to the one-step model; as $\Delta t\to 0$ with $\sigma$ fixed the price converges to the Black-Scholes price under suitable conditions.
+e, de forma equivalente, o valor em qualquer nó é $V=(qV_u+(1-q)V_d)/(1+r)$ por indução retroativa. O modelo assume negociação sem fricções, mercados completos, volatilidade e taxa constantes, ausência de dividendos e $0<q<1$. Em $n=1$ ele se reduz ao modelo de um passo; quando $\Delta t\to 0$ com $\sigma$ fixo, o preço converge para o preço de Black-Scholes sob condições adequadas.
 
-## Multi-step binomial trees and backward induction: derivation and core formulas
+## Árvores binomiais de múltiplos passos e indução retroativa: dedução e fórmulas centrais
 
-Backward induction starts at step $n$ where the option value equals its payoff $g(S)$. For a node at step $n-1$, the option value is the present value of the expected payoff under the risk-neutral probability $q$: $V=(qV_u+(1-q)V_d)/(1+r\Delta t)$. Repeating this recursion from the leaves back to the root computes the time-zero price without enumerating all $2^n$ paths separately because the tree recombines: an up-then-down path and a down-then-up path end at the same price $S_0ud$. The discount factor per step is $1/(1+r\Delta t)$, and applying it $n$ times produces $(1+r\Delta t)^{-n}$. The binomial sum arises because the number of up moves $j$ follows a binomial distribution with parameter $n$ and $q$, and each node with $j$ up moves has multiplicity $\binom{n}{j}$. The CRR factors are chosen so that the log return per step has mean and variance matching geometric Brownian motion to first order: $\ln u$ and $\ln d$ are symmetric around zero with magnitude $\sigma\sqrt{\Delta t}$.
+A indução retroativa começa no passo $n$, onde o valor da opção é igual ao seu pagamento $g(S)$. Para um nó no passo $n-1$, o valor da opção é o valor presente do pagamento esperado sob a probabilidade neutra ao risco $q$: $V=(qV_u+(1-q)V_d)/(1+r\Delta t)$. Repetir essa recursão das folhas de volta até a raiz calcula o preço no tempo zero sem enumerar separadamente todos os $2^n$ caminhos, porque a árvore recombina: um caminho de subida e depois descida e um caminho de descida e depois subida terminam no mesmo preço $S_0ud$. O fator de desconto por passo é $1/(1+r\Delta t)$, e aplicá-lo $n$ vezes produz $(1+r\Delta t)^{-n}$. O somatório binomial surge porque o número de movimentos de subida $j$ segue uma distribuição binomial com parâmetro $n$ e $q$, e cada nó com $j$ movimentos de subida tem multiplicidade $\binom{n}{j}$. Os fatores CRR são escolhidos de modo que o log-retorno por passo tenha média e variância que coincidem com o movimento browniano geométrico em primeira ordem: $\ln u$ e $\ln d$ são simétricos em torno de zero com magnitude $\sigma\sqrt{\Delta t}$.
 
-## Multi-step binomial trees and backward induction: worked example and boundary cases
+## Árvores binomiais de múltiplos passos e indução retroativa: exemplo resolvido e casos-limite
 
-Take $S_0=100$, $u=1.2$, $d=0.9$, $r=5$ percent, $K=100$ and two steps with per-step discount 1.05. The risk-neutral probability remains $q=(1.05-0.9)/(1.2-0.9)=0.5$. Terminal stock prices are $S_0u^2=144$, $S_0ud=108$ and $S_0d^2=81$, giving call payoffs 44.00, 8.00 and 0 dollars. Backward induction at the up node gives 24.76 dollars and at the down node gives 3.81 dollars, so the root value is
-$$C_0=\frac{0.524.76+0.53.81}{1.05}=13.61\text{ dollars}.$$
-The direct binomial formula gives the same result: $(0.25\times 44+0.5\times 8+0.25\times 0)/1.05^2=13.61$. At the boundary $n=1$ the sum collapses to the one-step formula, and when the option is far out of the money all terminal payoffs are zero and the tree returns zero.
+Tome $S_0=100$, $u=1,2$, $d=0,9$, $r=5$ por cento, $K=100$ e dois passos com desconto por passo de 1,05. A probabilidade neutra ao risco permanece $q=(1,05-0,9)/(1,2-0,9)=0,5$. Os preços terminais da ação são $S_0u^2=144$, $S_0ud=108$ e $S_0d^2=81$, dando pagamentos de compra de 44,00, 8,00 e 0 reais. A indução retroativa no nó de subida dá 24,76 reais e no nó de descida dá 3,81 reais, então o valor na raiz é
+$$C_0=\frac{0,524,76+0,53,81}{1,05}=13,61\text{ reais}.$$
+A fórmula binomial direta dá o mesmo resultado: $(0,25\times 44+0,5\times 8+0,25\times 0)/1,05^2=13,61$. No caso-limite $n=1$ o somatório se reduz à fórmula de um passo, e quando a opção está muito fora do dinheiro todos os pagamentos terminais são zero e a árvore retorna zero.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-Choosing parameters that violate the no-arbitrage bounds breaks the interpretation of $q$ as a probability. For $u=1.2$, $d=0.9$ and $r=25$ percent per step, $1+r=1.25>u$, so $q=(1.25-0.9)/(1.2-0.9)=1.1667>1$. The tree would assign a negative probability weight $1-q$ to the down state and produce nonsense prices. The parameters satisfy $0<d<u$ and positive rate but fail $d<1+r<u$; an investor can invest in the bond funded by shorting the stock for a guaranteed profit because the bond outgrows the stock even in its best state.
+Escolher parâmetros que violam os limites de não arbitragem quebra a interpretação de $q$ como probabilidade. Para $u=1,2$, $d=0,9$ e $r=25$ por cento por passo, $1+r=1,25>u$, então $q=(1,25-0,9)/(1,2-0,9)=1,1667>1$. A árvore atribuiria um peso de probabilidade negativo $1-q$ ao estado de descida e produziria preços sem sentido. Os parâmetros satisfazem $0<d<u$ e taxa positiva, mas falham $d<1+r<u$; um investidor pode investir no título de renda fixa financiado por uma venda a descoberto da ação para obter lucro garantido, porque o título supera a ação mesmo em seu melhor estado.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to discount every terminal payoff by $(1+r)^n$ without multiplying by the binomial probability weights, or to use the same probability for up and down moves when $q$ is not 0.5. Another error is to forget that the CRR tree recombines, which drastically reduces computation and produces the binomial sum, or to change volatility across steps without recalibrating $u$ and $d$ and $q$ consistently. For American options, backward induction must also compare continuation value with immediate exercise at every node, not only at the root.
+Um erro comum é descontar cada pagamento terminal por $(1+r)^n$ sem multiplicar pelos pesos de probabilidade binomial, ou usar a mesma probabilidade para movimentos de subida e descida quando $q$ não é 0,5. Outro erro é esquecer que a árvore CRR recombina, o que reduz drasticamente a computação e produz o somatório binomial, ou alterar a volatilidade entre passos sem recalibrar $u$ e $d$ e $q$ de forma consistente. Para opções americanas, a indução retroativa também deve comparar o valor de continuação com o exercício imediato em cada nó, não apenas na raiz.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the one-step binomial model and risk-neutral probability. It leads to American option optimal stopping, barrier and lookback tree methods, convergence to the Black-Scholes formula and numerical option pricing in practice.
+Esta aula se apoia no modelo binomial de um passo e na probabilidade neutra ao risco. Ela leva à parada ótima de opções americanas, a métodos de árvore para barreira e lookback, à convergência para a fórmula de Black-Scholes e à precificação numérica de opções na prática.

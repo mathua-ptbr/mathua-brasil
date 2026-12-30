@@ -1,49 +1,49 @@
 [
   {
-    "label": "Worked: MSE of two predictions",
-    "section": "Worked: MSE of two predictions",
+    "label": "Resolvido: EQM de duas previsões",
+    "section": "Resolvido: MSE de duas previsões",
     "subgoals": [
-      "Square each prediction error",
-      "Sum the squared errors",
-      "Divide by the sample count"
+      "Elevar ao quadrado cada erro de previsão",
+      "Somar os erros ao quadrado",
+      "Dividir pela quantidade de amostras"
     ],
     "visual": {
       "type": "ml.fit",
-      "title": "The loss after each step",
-      "caption": "Mean squared error averages the squared vertical gaps. The readout reports the actual loss at the current line, not a decorative score.",
+      "title": "A perda após cada passo",
+      "caption": "O erro quadrático médio calcula a média dos quadrados das distâncias verticais. A leitura mostra a perda real na linha atual, não uma pontuação decorativa.",
       "params": {
         "mode": "regression",
         "rate": 0.1,
         "steps": 8
       },
       "predict": {
-        "question": "What does mean squared error average?",
+        "question": "O que o erro quadrático médio calcula como média?",
         "options": [
-          "The absolute errors",
-          "The squared prediction errors",
-          "The number of data points"
+          "Os erros absolutos",
+          "Os erros de previsão ao quadrado",
+          "O número de pontos de dados"
         ],
         "answer": 1,
-        "explain": "MSE sums each squared prediction error and divides by the sample count."
+        "explain": "O EQM soma cada erro de previsão ao quadrado e divide pela quantidade de amostras."
       }
     }
   },
   {
-    "label": "Worked: one gradient step",
-    "section": "Worked: one gradient step",
+    "label": "Resolvido: um passo de gradiente",
+    "section": "Resolvido: um passo de gradiente",
     "subgoals": [
-      "Differentiate to get y minus t",
-      "Step against the gradient",
-      "Verify the loss decreased"
+      "Derivar para obter y menos t",
+      "Dar um passo contra o gradiente",
+      "Verificar que a perda diminuiu"
     ]
   },
   {
-    "label": "When MSE is the wrong loss",
-    "section": "When MSE is the wrong loss",
+    "label": "Quando o EQM é a perda errada",
+    "section": "Quando o MSE é a perda errada",
     "subgoals": [
-      "Score a confident wrong prediction",
-      "Compare against cross-entropy growth",
-      "Choose the loss by target type"
+      "Pontuar uma previsão confiante e errada",
+      "Comparar com o crescimento da entropia cruzada",
+      "Escolher a perda pelo tipo de alvo"
     ]
   }
 ]

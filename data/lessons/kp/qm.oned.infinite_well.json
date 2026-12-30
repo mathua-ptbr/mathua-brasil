@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quantized energies and transition spectra",
-    "section": "Quantized energies and transition spectra",
+    "label": "Energias quantizadas e espectros de transição",
+    "section": "Energias quantizadas e espectros de transição",
     "subgoals": [
-      "Compute infinite-well energy levels E_n = n^2 E_1 = n^2 pi^2 hbar^2 / (2 m L^2) for arbitrary n >= 1",
-      "Calculate photon transition energy delta E = (n_i^2 - n_f^2) E_1 and emitted wavelength",
-      "Predict how changing well width L or particle mass m scales the energy ladder"
+      "Calcular os níveis de energia do poço infinito E_n = n^2 E_1 = n^2 pi^2 hbar^2 / (2 m L^2) para n >= 1 arbitrário",
+      "Calcular a energia de transição do fóton delta E = (n_i^2 - n_f^2) E_1 e o comprimento de onda emitido",
+      "Prever como a mudança da largura do poço L ou da massa da partícula m escala a escada de energia"
     ]
   },
   {
-    "label": "Normalized eigenfunctions, nodes and parity",
-    "section": "Normalized eigenfunctions, nodes and parity",
+    "label": "Autofunções normalizadas, nós e paridade",
+    "section": "Autofunções normalizadas, nós e paridade",
     "subgoals": [
-      "Locate all n - 1 interior nodes and n antinodes of psi_n(x) = sqrt(2/L) sin(n pi x / L)",
-      "Classify eigenstates as even or odd parity about the well midpoint x = L/2",
-      "Verify orthonormality and expand a simple piecewise state in the well eigenbasis"
+      "Localizar todos os n - 1 nós internos e n antinós de psi_n(x) = sqrt(2/L) sin(n pi x / L)",
+      "Classificar os autoestados como de paridade par ou ímpar em relação ao ponto médio do poço x = L/2",
+      "Verificar a ortonormalidade e expandir um estado simples definido por partes na base de autoestados do poço"
     ]
   },
   {
-    "label": "Expectation values and interval probabilities",
-    "section": "Expectation values and interval probabilities",
+    "label": "Valores esperados e probabilidades em intervalos",
+    "section": "Valores esperados e probabilidades de intervalo",
     "subgoals": [
-      "Evaluate interval probability P(a <= x <= b) = (2/L) integral of sin^2(n pi x / L) dx",
-      "Compute <x>, <x^2>, <p^2> and the uncertainty product sigma_x * sigma_p for state n",
-      "Compare quantum probability density against the classical uniform limit 1/L as n grows large"
+      "Calcular a probabilidade no intervalo P(a <= x <= b) = (2/L) integral de sin^2(n pi x / L) dx",
+      "Calcular <x>, <x^2>, <p^2> e o produto de incertezas sigma_x * sigma_p para o estado n",
+      "Comparar a densidade de probabilidade quântica com o limite clássico uniforme 1/L à medida que n cresce"
     ]
   }
 ]

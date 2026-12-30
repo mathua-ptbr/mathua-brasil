@@ -1,29 +1,29 @@
 [
   {
-    "label": "Barycentric weights",
-    "section": "Barycentric weights",
+    "label": "Pesos baricêntricos",
+    "section": "Pesos baricêntricos",
     "subgoals": [
-      "Compute a weight denominator",
-      "Explain why weights depend on nodes",
-      "Use factorial form for equally spaced nodes"
+      "Calcular um denominador de pesos",
+      "Explicar por que os pesos dependem dos nós",
+      "Usar a forma fatorial para nós igualmente espaçados"
     ]
   },
   {
-    "label": "Evaluating at a node",
-    "section": "Evaluating at a node",
+    "label": "Avaliação em um nó",
+    "section": "Cálculo em um nó",
     "subgoals": [
-      "Evaluate at a node",
-      "Describe the weighted average",
-      "Handle a node exactly"
+      "Calcular o valor em um nó",
+      "Descrever a média ponderada",
+      "Tratar um nó exatamente"
     ]
   },
   {
-    "label": "Degree and node count",
-    "section": "Degree and node count",
+    "label": "Grau e número de nós",
+    "section": "Grau e número de nós",
     "subgoals": [
-      "Relate degree to node count",
-      "Explain uniqueness",
-      "Recognize the oscillation risk"
+      "Relacionar o grau ao número de nós",
+      "Explicar a unicidade",
+      "Reconhecer o risco de oscilação"
     ]
   }
 ]

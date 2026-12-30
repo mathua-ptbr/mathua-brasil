@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of arbitrage and state prices",
-    "section": "First Fundamental Theorem of Asset Pricing: definition and assumptions",
+    "label": "Definições de arbitragem e preços de estado",
+    "section": "Primeiro Teorema Fundamental da Precificação de Ativos: definição e hipóteses",
     "subgoals": [
-      "Define an arbitrage as a self-financing portfolio with zero cost and nonnegative payoffs with a strict gain",
-      "Define strictly positive state prices and their pricing relation to traded asset payoffs",
-      "Write the risk-free rate and risk-neutral probability implied by state prices"
+      "Definir uma arbitragem como uma carteira autofinanciada com custo zero e pagamentos não negativos com ganho estrito",
+      "Definir preços de estado estritamente positivos e sua relação de precificação com os pagamentos de ativos negociados",
+      "Escrever a taxa livre de risco e a probabilidade neutra ao risco implícitas pelos preços de estado"
     ]
   },
   {
-    "label": "Separating-hyperplane derivation",
-    "section": "First Fundamental Theorem of Asset Pricing: derivation and core formulas",
+    "label": "Dedução por hiperplano separador",
+    "section": "Primeiro Teorema Fundamental da Precificação de Ativos: dedução e fórmulas centrais",
     "subgoals": [
-      "Show that positive state prices rule out arbitrage by summing positive payoff terms",
-      "Explain how separation of attainable payoff-cost pairs produces a positive state-price vector under no arbitrage",
-      "Relate state-price pricing to discounted risk-neutral expectation pricing"
+      "Mostrar que preços de estado positivos excluem arbitragem somando termos de pagamento positivos",
+      "Explicar como a separação de pares alcançáveis de pagamento-custo produz um vetor de preços de estado positivo sob ausência de arbitragem",
+      "Relacionar a precificação por preços de estado com a precificação por expectativa neutra ao risco descontada"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "First Fundamental Theorem of Asset Pricing: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Primeiro Teorema Fundamental da Precificação de Ativos: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute implied risk-free rate and a security price from two positive state prices",
-      "Verify consistency between state-price pricing and risk-neutral expectation pricing",
-      "Show how a negative state price creates an arbitrage claim with nonnegative payoffs"
+      "Calcular a taxa livre de risco implícita e o preço de um título a partir de dois preços de estado positivos",
+      "Verificar a consistência entre a precificação por preços de estado e a precificação por expectativa neutra ao risco",
+      "Mostrar como um preço de estado negativo cria uma estratégia de arbitragem com pagamentos não negativos"
     ]
   }
 ]

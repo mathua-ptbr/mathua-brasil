@@ -1,29 +1,29 @@
 [
   {
-    "label": "Algebra norms and submultiplicativity",
-    "section": "Algebra norms and submultiplicativity",
+    "label": "Normas de álgebra e submultiplicatividade",
+    "section": "Normas de álgebra e submultiplicatividade",
     "subgoals": [
-      "State the submultiplicativity and completeness axioms",
-      "Check that multiplication is continuous for a submultiplicative norm",
-      "Give two standard examples of Banach algebras"
+      "Enunciar os axiomas de submultiplicatividade e completude",
+      "Verificar que a multiplicação é contínua para uma norma submultiplicativa",
+      "Dar dois exemplos padrão de álgebras de Banach"
     ]
   },
   {
-    "label": "The Neumann series and inverse bounds",
-    "section": "The Neumann series and inverse bounds",
+    "label": "A série de Neumann e cotas para o inverso",
+    "section": "A série de Neumann e cotas para o inverso",
     "subgoals": [
-      "Prove the Neumann series identity for 1-x",
-      "Estimate the inverse norm from ||x|| < 1",
-      "Identify where completeness enters the proof"
+      "Provar a identidade da série de Neumann para 1-x",
+      "Estimar a norma do inverso a partir de ||x|| < 1",
+      "Identificar onde a completude entra na prova"
     ]
   },
   {
-    "label": "Finite-dimensional examples: upper triangular matrix algebras",
-    "section": "Finite-dimensional examples: upper triangular matrix algebras",
+    "label": "Exemplos de dimensão finita: álgebras de matrizes triangulares superiores",
+    "section": "Exemplos de dimensão finita: álgebras de matrizes triangulares superiores",
     "subgoals": [
-      "Count entries of upper triangular matrices",
-      "Verify closure under multiplication by index inequalities",
-      "Compute dimensions of direct sums of triangular matrix algebras"
+      "Contar as entradas de matrizes triangulares superiores",
+      "Verificar o fechamento sob multiplicação por desigualdades de índices",
+      "Calcular as dimensões de somas diretas de álgebras de matrizes triangulares"
     ]
   }
 ]

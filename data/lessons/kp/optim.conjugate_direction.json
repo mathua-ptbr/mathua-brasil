@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test conjugacy",
-    "section": "Testing conjugacy",
+    "label": "Testar a conjugação",
+    "section": "Testando a conjugação",
     "subgoals": [
-      "apply the matrix to one direction",
-      "take the inner product with the other",
-      "check the result is zero"
+      "aplicar a matriz a uma direção",
+      "calcular o produto interno com a outra",
+      "verificar que o resultado é zero"
     ]
   },
   {
-    "label": "Build a conjugate direction",
-    "section": "Building a conjugate direction",
+    "label": "Construir uma direção conjugada",
+    "section": "Construindo uma direção conjugada",
     "subgoals": [
-      "combine the new gradient with the old direction",
-      "compute the scalar ratio",
-      "repeat for a full set"
+      "combinar o novo gradiente com a direção antiga",
+      "calcular a razão escalar",
+      "repetir para um conjunto completo"
     ]
   },
   {
-    "label": "Count exact steps",
-    "section": "Counting exact steps",
+    "label": "Contar os passos exatos",
+    "section": "Contando os passos exatos",
     "subgoals": [
-      "use the dimension of the quadratic",
-      "explain elimination in the conjugate basis",
-      "note rounding effects"
+      "usar a dimensão da forma quadrática",
+      "explicar a eliminação na base conjugada",
+      "observar os efeitos do arredondamento"
     ]
   }
 ]

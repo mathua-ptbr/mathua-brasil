@@ -1,29 +1,29 @@
 [
   {
-    "label": "Decimation and block-spin coarse graining",
-    "section": "Decimation and block-spin coarse graining",
+    "label": "Decimação e coarse graining por blocos de spin",
+    "section": "Decimação e coarse graining por bloco de spins",
     "subgoals": [
-      "Count the number of spins per block b^d and remaining block spins N / b^d after coarse graining",
-      "Verify partition-function preservation Z_N(K) = e^(N' g(K)) Z_{N'}(K') under normalized block kernels",
-      "Distinguish decimation from majority-rule block-spin transformations"
+      "Contar o número de spins por bloco b^d e os spins de bloco restantes N / b^d após o coarse graining",
+      "Verificar a preservação da função de partição Z_N(K) = e^(N' g(K)) Z_{N'}(K') sob kernels de bloco normalizados",
+      "Distinguir a decimação das transformações de bloco de spin por regra da maioria"
     ]
   },
   {
-    "label": "Exact 1D decimation recursion and free-energy scaling",
-    "section": "Exact 1D decimation recursion and free-energy scaling",
+    "label": "Recursão exata de decimação em 1D e escala da energia livre",
+    "section": "Recursão exata de decimação em 1D e escalonamento da energia livre",
     "subgoals": [
-      "Compute iterated 1D decimation couplings tanh(K') = (tanh K)^b and additive constant g_2(K)",
-      "Verify the RG free-energy scaling identity psi(K) = b^(-d) g(K) + b^(-d) psi(R_b(K))",
-      "Solve for fixed points K* = R_b(K*) of exact and approximate real-space RG maps"
+      "Calcular os acoplamentos iterados da decimação em 1D tanh(K') = (tanh K)^b e a constante aditiva g_2(K)",
+      "Verificar a identidade de escala da energia livre do GR psi(K) = b^(-d) g(K) + b^(-d) psi(R_b(K))",
+      "Resolver os pontos fixos K* = R_b(K*) dos mapas de GR no espaço real exatos e aproximados"
     ]
   },
   {
-    "label": "Scaling of correlation length and proliferation of couplings",
-    "section": "Scaling of correlation length and proliferation of couplings",
+    "label": "Escala do comprimento de correlação e proliferação de acoplamentos",
+    "section": "Escalonamento do comprimento de correlação e proliferação de acoplamentos",
     "subgoals": [
-      "Compute the rescaled correlation length xi(R_b(K)) = xi(K) / b after iterated RG steps",
-      "Classify RG fixed points into trivial (xi = 0) and critical (xi = infinity) regimes",
-      "Explain why analytic local RG maps still generate non-analytic critical free energies upon iteration"
+      "Calcular o comprimento de correlação reescalado xi(R_b(K)) = xi(K) / b após passos iterados de GR",
+      "Classificar os pontos fixos do GR em regimes trivial (xi = 0) e crítico (xi = infinito)",
+      "Explicar por que mapas de GR locais analíticos ainda geram energias livres críticas não analíticas após a iteração"
     ]
   }
 ]

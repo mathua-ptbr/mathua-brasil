@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Require closed and bounded",
-      "Bounded values are guaranteed",
-      "Show the bound is attained"
+      "Exigir que o conjunto seja fechado e limitado",
+      "Valores limitados são garantidos",
+      "Mostrar que o limite é atingido"
     ]
   },
   {
-    "label": "Why the hypotheses matter",
-    "section": "Why the hypotheses matter",
+    "label": "Por que as hipóteses importam",
+    "section": "Por que as hipóteses importam",
     "subgoals": [
-      "Remove closedness",
-      "Remove boundedness",
-      "Watch the maximum disappear"
+      "Remover a condição de fechado",
+      "Remover a condição de limitado",
+      "Observar o máximo desaparecer"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Describe the image of the interval",
-      "Plan an optimisation around it",
-      "Combine with the intermediate value theorem"
+      "Descrever a imagem do intervalo",
+      "Planejar uma otimização em torno disso",
+      "Combinar com o teorema do valor intermediário"
     ]
   }
 ]

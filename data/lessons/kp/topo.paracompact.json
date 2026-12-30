@@ -1,29 +1,29 @@
 [
   {
-    "label": "Refinements",
-    "section": "Refinements",
+    "label": "Refinamentos",
+    "section": "Refinamentos",
     "subgoals": [
-      "State the relation behind paracompact spaces",
-      "Identify the data in refinements",
-      "Carry out the refinements step"
+      "Enunciar a relação por trás dos espaços paracompactos",
+      "Identificar os dados nos refinamentos",
+      "Executar a etapa de refinamentos"
     ]
   },
   {
-    "label": "Local finiteness",
-    "section": "Local finiteness",
+    "label": "Finitude local",
+    "section": "Finitude local",
     "subgoals": [
-      "State the relation behind paracompact spaces",
-      "Identify the data in local finiteness",
-      "Carry out the local finiteness step"
+      "Enunciar a relação por trás dos espaços paracompactos",
+      "Identificar os dados na finitude local",
+      "Executar a etapa de finitude local"
     ]
   },
   {
-    "label": "Partitions of unity",
-    "section": "Partitions of unity",
+    "label": "Partições da unidade",
+    "section": "Partições da unidade",
     "subgoals": [
-      "State the relation behind paracompact spaces",
-      "Identify the data in partitions of unity",
-      "Carry out the partitions of unity step"
+      "Enunciar a relação por trás dos espaços paracompactos",
+      "Identificar os dados nas partições da unidade",
+      "Executar a etapa de partições da unidade"
     ]
   }
 ]

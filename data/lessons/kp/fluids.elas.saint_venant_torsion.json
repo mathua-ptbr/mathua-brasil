@@ -1,29 +1,29 @@
 [
   {
-    "label": "Torsional shear stress in a circular shaft",
-    "section": "Torsional shear stress in a circular shaft",
+    "label": "Tensão de cisalhamento torcional em um eixo circular",
+    "section": "Tensão de cisalhamento torcional em um eixo circular",
     "subgoals": [
-      "Compute maximum torsional shear stress in a solid circular shaft",
-      "Distinguish polar second moment J from bending moment of inertia I",
-      "Explain linear shear stress variation with radius in a circular shaft"
+      "Calcular a tensão de cisalhamento torcional máxima em um eixo circular maciço",
+      "Distinguir o segundo momento polar J do momento de inércia à flexão I",
+      "Explicar a variação linear da tensão de cisalhamento com o raio em um eixo circular"
     ]
   },
   {
-    "label": "Angle of twist of an elastic shaft",
-    "section": "Angle of twist of an elastic shaft",
+    "label": "Ângulo de torção de um eixo elástico",
+    "section": "Ângulo de torção de um eixo elástico",
     "subgoals": [
-      "Compute angle of twist from torque, length, shear modulus and radius",
-      "Convert twist angle from radians to degrees",
-      "Explain the R^4 dependence of torsional stiffness"
+      "Calcular o ângulo de torção a partir do torque, comprimento, módulo de cisalhamento e raio",
+      "Converter o ângulo de torção de radianos para graus",
+      "Explicar a dependência da rigidez torcional com R^4"
     ]
   },
   {
-    "label": "Torsional rigidity and the Prandtl stress function",
-    "section": "Torsional rigidity and the Prandtl stress function",
+    "label": "Rigidez torcional e a função de tensão de Prandtl",
+    "section": "Rigidez torcional e a função de tensão de Prandtl",
     "subgoals": [
-      "State the Prandtl stress function boundary-value problem for torsion",
-      "Compute torsional rigidity GJ for a circular shaft",
-      "Use the membrane analogy to compare cross-sectional efficiency"
+      "Enunciar o problema de valor de contorno da função de tensão de Prandtl para torção",
+      "Calcular a rigidez torcional GJ de um eixo circular",
+      "Usar a analogia da membrana para comparar a eficiência de seções transversais"
     ]
   }
 ]

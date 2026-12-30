@@ -1,15 +1,15 @@
-# The Jacobi Method
+# O Método de Jacobi
 
-**Jacobi method:** solve each equation of a linear system for its own unknown using values from the previous sweep, and repeat until the values settle down.
+**Método de Jacobi:** resolver cada equação de um sistema linear para a sua própria incógnita usando valores da varredura anterior, e repetir até que os valores se estabilizem.
 
-## Iterating instead of eliminating
+## Iterar em vez de eliminar
 
-Instead of eliminating unknowns directly, the Jacobi method solves the first equation for the first unknown, the second for the second, and so on, using only values from the previous sweep. Each sweep produces a new vector from the old one. When the values stop changing the system is solved.
+Em vez de eliminar incógnitas diretamente, o método de Jacobi resolve a primeira equação para a primeira incógnita, a segunda para a segunda, e assim por diante, usando apenas valores da varredura anterior. Cada varredura produz um novo vetor a partir do antigo. Quando os valores param de mudar, o sistema está resolvido.
 
-## Worked: one sweep step
+## Exemplo resolvido: um passo de varredura
 
-For the equation four x plus y equals nine, with the previous value of y equal to one, the new x is nine minus one, all over four, which is two. The other equations are treated the same way to complete the sweep. The new values are not used until the next sweep begins, which is what distinguishes Jacobi from Gauss-Seidel.
+Para a equação quatro x mais y igual a nove, com o valor anterior de y igual a um, o novo x é nove menos um, tudo sobre quatro, que é dois. As outras equações são tratadas da mesma forma para completar a varredura. Os novos valores não são usados até que a próxima varredura comece, o que distingue Jacobi de Gauss-Seidel.
 
-## Convergence and its condition
+## Convergência e sua condição
 
-The Jacobi iteration converges when the matrix is strictly diagonally dominant, meaning each diagonal entry is larger in absolute value than the sum of the others in its row. A diagonally dominant matrix also has a unique solution, so the method is safe in that case. For general matrices the iteration can diverge, which is why diagonal dominance is the usual test.
+A iteração de Jacobi converge quando a matriz é estritamente diagonal dominante, ou seja, cada entrada da diagonal é maior em valor absoluto do que a soma das outras em sua linha. Uma matriz diagonal dominante também tem solução única, então o método é seguro nesse caso. Para matrizes gerais a iteração pode divergir, e é por isso que a dominância diagonal é o teste usual.

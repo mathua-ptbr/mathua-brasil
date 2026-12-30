@@ -1,29 +1,29 @@
 [
   {
-    "label": "FitzHugh-Nagumo equations and nullclines",
-    "section": "FitzHugh-Nagumo equations and nullclines",
+    "label": "Equações de FitzHugh-Nagumo e nulclinas",
+    "section": "Equações de FitzHugh-Nagumo e nulclinas",
     "subgoals": [
-      "Write the FitzHugh-Nagumo equations and find both nullclines",
-      "Locate the extrema of the cubic v-nullcline at v=+1 and v=-1",
-      "Explain why the cubic N-shape creates a threshold branch"
+      "Escrever as equações de FitzHugh-Nagumo e encontrar ambas as nulclinas",
+      "Localizar os extremos da nulclina cúbica v em v=+1 e v=-1",
+      "Explicar por que a forma cúbica em N cria um ramo de limiar"
     ]
   },
   {
-    "label": "Excitability and phase-plane geometry",
-    "section": "Excitability and phase-plane geometry",
+    "label": "Excitabilidade e geometria do plano de fase",
+    "section": "Excitabilidade e geometria do plano de fase",
     "subgoals": [
-      "Distinguish subthreshold return from threshold crossing on the phase plane",
-      "Trace a fast jump and slow recovery around the cubic nullcline",
-      "Explain how the timescale separation epsilon produces relaxation oscillations"
+      "Distinguir o retorno sublimiar da travessia do limiar no plano de fase",
+      "Traçar um salto rápido e uma recuperação lenta em torno da nulclina cúbica",
+      "Explicar como a separação de escalas de tempo épsilon produz oscilações de relaxação"
     ]
   },
   {
-    "label": "Linear stability at equilibrium",
-    "section": "Linear stability at equilibrium",
+    "label": "Estabilidade linear no equilíbrio",
+    "section": "Estabilidade linear no equilíbrio",
     "subgoals": [
-      "Form the Jacobian of FitzHugh-Nagumo at an equilibrium",
-      "Compute trace T=1-v^2-epsilon b and determinant D=epsilon(1-b+bv^2)",
-      "Classify stability from the sign of trace and determinant on each branch"
+      "Formar o jacobiano de FitzHugh-Nagumo em um equilíbrio",
+      "Calcular o traço T=1-v^2-épsilon b e o determinante D=épsilon(1-b+bv^2)",
+      "Classificar a estabilidade a partir do sinal do traço e do determinante em cada ramo"
     ]
   }
 ]

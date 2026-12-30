@@ -1,29 +1,29 @@
 [
   {
-    "label": "The curve equation",
-    "section": "The curve equation",
+    "label": "A equação da curva",
+    "section": "A equação da curva",
     "subgoals": [
-      "Evaluate the right side",
-      "Reduce modulo the prime",
-      "Check a point"
+      "Calcular o lado direito",
+      "Reduzir módulo o primo",
+      "Verificar um ponto"
     ]
   },
   {
-    "label": "The group law",
-    "section": "The group law",
+    "label": "A lei de grupo",
+    "section": "A lei de grupo",
     "subgoals": [
-      "Compute the slope numerator",
-      "Invert the denominator",
-      "Reflect the third point"
+      "Calcular o numerador do coeficiente angular",
+      "Inverter o denominador",
+      "Refletir o terceiro ponto"
     ]
   },
   {
-    "label": "Key size",
-    "section": "Key size",
+    "label": "Tamanho da chave",
+    "section": "Tamanho da chave",
     "subgoals": [
-      "State Hasse's bound",
-      "Take the square root",
-      "Compare group sizes"
+      "Enunciar a cota de Hasse",
+      "Extrair a raiz quadrada",
+      "Comparar os tamanhos dos grupos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The count",
-    "section": "The count",
+    "label": "A contagem",
+    "section": "A contagem",
     "subgoals": [
-      "List small partitions",
-      "Count unordered sums",
-      "Compare with compositions"
+      "Listar partições pequenas",
+      "Contar somas não ordenadas",
+      "Comparar com composições"
     ]
   },
   {
-    "label": "Distinct parts",
-    "section": "Distinct parts",
+    "label": "Partes distintas",
+    "section": "Partes distintas",
     "subgoals": [
-      "Count distinct partitions",
-      "Count odd partitions",
-      "State Euler's identity"
+      "Contar partições com partes distintas",
+      "Contar partições com partes ímpares",
+      "Enunciar a identidade de Euler"
     ]
   },
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Name pentagonal numbers",
-      "Apply the recurrence",
-      "Compute the next value"
+      "Nomear os números pentagonais",
+      "Aplicar a recorrência",
+      "Calcular o próximo valor"
     ]
   }
 ]

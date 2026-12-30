@@ -1,19 +1,19 @@
-# The first variation
+# A primeira variação
 
-The first variation measures how a functional changes under a small perturbation of its argument. Setting it to zero gives the stationary condition.
+A primeira variação mede como um funcional muda sob uma pequena perturbação do seu argumento. Igualá-la a zero fornece a condição de estacionariedade.
 
-## Variation of a functional
+## Variação de um funcional
 
-Perturb the curve by a small function delta y. The linear term in the expansion is the first variation. It contains an interior term and a boundary term after integration by parts.
+Perturbe a curva por uma pequena função delta y. O termo linear na expansão é a primeira variação. Após integração por partes, ela contém um termo interior e um termo de fronteira.
 
-## Stationary path
+## Caminho estacionário
 
-A stationary path makes the interior coefficient vanish. For the length functional, the stationary paths are straight lines. The slope is fixed by the endpoints.
+Um caminho estacionário faz o coeficiente interior se anular. Para o funcional comprimento, os caminhos estacionários são retas. O coeficiente angular é determinado pelos extremos.
 
-## Boundary term
+## Termo de fronteira
 
-The boundary term involves y prime times delta y at the endpoints. If the variation vanishes at the endpoints, the boundary term disappears. This is the standard fixed-endpoint condition.
+O termo de fronteira envolve y linha vezes delta y nos extremos. Se a variação se anula nos extremos, o termo de fronteira desaparece. Esta é a condição padrão de extremos fixos.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

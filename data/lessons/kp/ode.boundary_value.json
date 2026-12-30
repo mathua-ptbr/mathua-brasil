@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: pinning down y'' = 0",
-    "section": "Worked: pinning down y'' = 0",
+    "label": "Resolvido: determinando y'' = 0",
+    "section": "Resolvido: fixando y'' = 0",
     "subgoals": [
-      "Integrate twice to get Cx + D",
-      "Apply y(0) = 0 to kill D",
-      "Apply y(1) = 3 to fix C"
+      "Integrar duas vezes para obter Cx + D",
+      "Aplicar y(0) = 0 para eliminar D",
+      "Aplicar y(1) = 3 para determinar C"
     ]
   },
   {
-    "label": "Worked: same ODE, different pins",
-    "section": "Worked: same ODE, different pins",
+    "label": "Resolvido: mesma EDO, condições diferentes",
+    "section": "Resolvido: mesma EDO, fixações diferentes",
     "subgoals": [
-      "Integrate twice to get Cx + D",
-      "Apply y(0) = 1 to fix D",
-      "Apply y(1) = 1 to force C = 0"
+      "Integrar duas vezes para obter Cx + D",
+      "Aplicar y(0) = 1 para determinar D",
+      "Aplicar y(1) = 1 para forçar C = 0"
     ]
   },
   {
-    "label": "IVP always answers, BVP sometimes",
-    "section": "IVP always answers, BVP sometimes",
+    "label": "PVI sempre tem resposta, problema de contorno às vezes",
+    "section": "O PVI sempre responde, o PVC às vezes",
     "subgoals": [
-      "Contrast Picard uniqueness with BVP counts",
-      "Describe the shooting iteration",
-      "State the Green/Fredholm solvability role"
+      "Contrastar a unicidade de Picard com as contagens do problema de contorno",
+      "Descrever a iteração do método do tiro",
+      "Enunciar o papel da solubilidade de Green/Fredholm"
     ]
   }
 ]

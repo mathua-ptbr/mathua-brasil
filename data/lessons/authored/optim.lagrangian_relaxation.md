@@ -1,19 +1,19 @@
-# Lagrangian relaxation for integer programs
+# Relaxação lagrangiana para programas inteiros
 
-Lagrangian relaxation moves hard constraints into the objective with multipliers. The relaxed integer problem is often easy, and its value bounds the original problem for any nonnegative multipliers.
+A relaxação lagrangiana move restrições difíceis para a função objetivo com multiplicadores. O problema inteiro relaxado costuma ser fácil, e seu valor limita o problema original para quaisquer multiplicadores não negativos.
 
-## The relaxation
+## A relaxação
 
-Each relaxed constraint contributes its residual times a multiplier to the objective. For a minimisation with a less-than constraint the multiplier is nonnegative, and the relaxed value is a lower bound.
+Cada restrição relaxada contribui com seu resíduo multiplicado por um multiplicador para a função objetivo. Para uma minimização com uma restrição de menor ou igual, o multiplicador é não negativo, e o valor relaxado é uma cota inferior.
 
-## Choosing what to relax
+## Escolher o que relaxar
 
-The constraints that couple the variables are the ones worth relaxing, because the remaining problem usually decomposes. Relaxing too much weakens the bound and relaxing too little leaves the problem hard.
+As restrições que acoplam as variáveis são as que vale a pena relaxar, porque o problema restante geralmente se decompõe. Relaxar demais enfraquece a cota e relaxar de menos deixa o problema difícil.
 
-## Recovering feasibility
+## Recuperar a viabilidade
 
-The relaxed solution usually violates some relaxed constraint. A repair heuristic turns it into a feasible integer point, and the gap between that point and the bound measures the relaxation quality.
+A solução relaxada geralmente viola alguma restrição relaxada. Uma heurística de reparo a transforma em um ponto inteiro viável, e a lacuna entre esse ponto e a cota mede a qualidade da relaxação.
 
-To check your understanding, price each relaxed constraint, target coupling constraints and repair the relaxed point.
+Para verificar sua compreensão, atribua um preço a cada restrição relaxada, mire as restrições de acoplamento e repare o ponto relaxado.
 
-Lagrangian relaxation buys an easy subproblem and a bound, and the multiplier search is what converts the bound into a usable one.
+A relaxação lagrangiana proporciona um subproblema fácil e uma cota, e a busca pelos multiplicadores é o que converte a cota em uma cota utilizável.

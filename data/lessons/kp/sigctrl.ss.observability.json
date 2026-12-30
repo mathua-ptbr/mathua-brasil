@@ -1,29 +1,29 @@
 [
   {
-    "label": "Observability matrix rank test",
-    "section": "Observability matrix rank test",
+    "label": "Teste de posto da matriz de observabilidade",
+    "section": "Teste de posto da matriz de observabilidade",
     "subgoals": [
-      "Compute determinant of [C; CA] for a diagonal pair",
-      "Evaluate the triangular observability determinant formula",
-      "Interpret full rank as unique reconstruction of initial state"
+      "Calcular o determinante de [C; CA] para um par diagonal",
+      "Avaliar a fórmula triangular do determinante de observabilidade",
+      "Interpretar posto completo como reconstrução única do estado inicial"
     ]
   },
   {
-    "label": "Observability Gramian and duality",
-    "section": "Observability Gramian and duality",
+    "label": "Gramiano de observabilidade e dualidade",
+    "section": "Gramiana de observabilidade e dualidade",
     "subgoals": [
-      "Integrate scalar observability Gramian c^2/(2a)",
-      "Map observability to controllability of (A^T, C^T)",
-      "State the Lyapunov equation for the observability Gramian"
+      "Integrar o gramiano de observabilidade escalar c^2/(2a)",
+      "Mapear observabilidade para controlabilidade de (A^T, C^T)",
+      "Enunciar a equação de Lyapunov para o gramiano de observabilidade"
     ]
   },
   {
-    "label": "Unobservable modes and hidden states",
-    "section": "Unobservable modes and hidden states",
+    "label": "Modos não observáveis e estados ocultos",
+    "section": "Modos não observáveis e estados ocultos",
     "subgoals": [
-      "Identify a hidden mode when C v equals zero",
-      "Compute unobservable dimension n minus observability rank",
-      "Explain why unobservable modes do not affect the transfer function"
+      "Identificar um modo oculto quando C v é igual a zero",
+      "Calcular a dimensão não observável n menos o posto de observabilidade",
+      "Explicar por que modos não observáveis não afetam a função de transferência"
     ]
   }
 ]

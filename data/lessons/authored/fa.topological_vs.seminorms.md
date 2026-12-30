@@ -1,39 +1,39 @@
-# Seminorms and gauges
+# Seminormas e gauges
 
-Seminorms are the building blocks of locally convex analysis: they are homogeneous and subadditive functions that may vanish on a nontrivial subspace. Gauges turn convex balanced absorbing sets into seminorms and turn seminorms back into unit balls.
+Seminormas são os blocos de construção da análise localmente convexa: são funções homogêneas e subaditivas que podem se anular em um subespaço não trivial. Os gauges transformam conjuntos convexos, balanceados e absorventes em seminormas e transformam seminormas de volta em bolas unitárias.
 
-## Seminorm axioms and kernels
+## Axiomas de seminorma e núcleos
 
-A function $p:X\to[0,\infty)$ on a real or complex vector space is a **seminorm** when $p(\lambda x)=|\lambda|p(x)$ for all scalars $\lambda$ and all $x\in X$, and $p(x+y)\le p(x)+p(y)$ for all $x,y\in X$. Setting $\lambda=0$ gives $p(0)=0$, and the reverse triangle inequality $|p(x)-p(y)|\le p(x-y)$ follows from subadditivity. The kernel $N=\{x:p(x)=0\}$ is a linear subspace: if $p(x)=p(y)=0$ then $p(x+y)=0$ and $p(\lambda x)=0$. Thus $p$ induces a norm on the quotient $X/N$ by $\|x+N\|=p(x)$ exactly when $N$ is closed if topological completeness is wanted. A seminorm is a norm precisely when $N=\{0\}$. The triangle inequality must hold for every pair, not only for basis vectors.
+Uma função $p:X\to[0,\infty)$ em um espaço vetorial real ou complexo é uma **seminorma** quando $p(\lambda x)=|\lambda|p(x)$ para todos os escalares $\lambda$ e todos os $x\in X$, e $p(x+y)\le p(x)+p(y)$ para todos os $x,y\in X$. Tomando $\lambda=0$ obtém-se $p(0)=0$, e a desigualdade triangular reversa $|p(x)-p(y)|\le p(x-y)$ decorre da subaditividade. O núcleo $N=\{x:p(x)=0\}$ é um subespaço linear: se $p(x)=p(y)=0$ então $p(x+y)=0$ e $p(\lambda x)=0$. Assim, $p$ induz uma norma no quociente $X/N$ por $\|x+N\|=p(x)$ exatamente quando $N$ é fechado, se a completude topológica for desejada. Uma seminorma é uma norma precisamente quando $N=\{0\}$. A desigualdade triangular deve valer para todos os pares, não apenas para vetores da base.
 
-## Minkowski gauges of balanced absorbing sets
+## Gauges de Minkowski de conjuntos balanceados e absorventes
 
-Conversely, let $A\subseteq X$ be absorbing, balanced and convex.
+Reciprocamente, seja $A\subseteq X$ absorvente, balanceado e convexo.
 
-## Theorem
+## Teorema
 
-Then $p_A$ is a seminorm and $A$ is recovered from its gauge up to the boundary: $\{p_A<1\}\subseteq A\subseteq\{p_A\le 1\}$.
+Então $p_A$ é uma seminorma e $A$ é recuperado a partir de seu gauge a menos da fronteira: $\{p_A<1\}\subseteq A\subseteq\{p_A\le 1\}$.
 
-### Proof sketch
+### Esboço da prova
 
-The proof uses three quantifier steps. Absorption gives, for each $x$, a scalar $t_x>0$ with $x\in t_xA$, so $p_A(x)<\infty$. Balancedness gives $p_A(\lambda x)=|\lambda|p_A(x)$ for every nonzero scalar. Convexity gives: if $x\in sA$ and $y\in tA$ with $s,t>0$, then $x+y\in (s+t)A$, hence $p_A(x+y)\le s+t$, and taking infima yields subadditivity. Without convexity the subadditivity step can fail; without balancedness homogeneity can fail.
+A prova usa três passos com quantificadores. A absorção fornece, para cada $x$, um escalar $t_x>0$ com $x\in t_xA$, logo $p_A(x)<\infty$. O balanceamento fornece $p_A(\lambda x)=|\lambda|p_A(x)$ para todo escalar não nulo. A convexidade fornece: se $x\in sA$ e $y\in tA$ com $s,t>0$, então $x+y\in (s+t)A$, portanto $p_A(x+y)\le s+t$, e tomando ínfimos obtém-se a subaditividade. Sem convexidade, o passo da subaditividade pode falhar; sem balanceamento, a homogeneidade pode falhar.
 
-## Weighted box and l1 gauges
+## Gauges de caixa ponderada e de l1
 
-Two explicit families make the axioms concrete.
+Duas famílias explícitas tornam os axiomas concretos.
 
-## Worked example
+## Exemplo resolvido
 
-On $\mathbb{R}^2$ take $p(x,y)=|a x-y|$ with $a=8$ at $(-7,11)$: the value is $|-56-11|=67$, and its kernel is the line $y=ax$. For the weighted box gauge $p(x,y)=\max(|x|/a,|y|/b)$ with $a=5$, $b=5$ at the scaled point $(a u,b v)$ with $(u,v)=(-2,-8)$ the value is $\max(2,8)=8$. For the weighted $\ell^1$ gauge $p(x,y)=a|x|+b|y|$ with $a=7$, $b=7$ at $(8,7)$ the value is $7\cdot 8+7\cdot 7=105$. In each case the homogeneity and triangle inequality can be checked term by term.
+Em $\mathbb{R}^2$ tome $p(x,y)=|a x-y|$ com $a=8$ em $(-7,11)$: o valor é $|-56-11|=67$, e seu núcleo é a reta $y=ax$. Para o gauge de caixa ponderada $p(x,y)=\max(|x|/a,|y|/b)$ com $a=5$, $b=5$ no ponto escalonado $(a u,b v)$ com $(u,v)=(-2,-8)$ o valor é $\max(2,8)=8$. Para o gauge $\ell^1$ ponderado $p(x,y)=a|x|+b|y|$ com $a=7$, $b=7$ em $(8,7)$ o valor é $7\cdot 8+7\cdot 7=105$. Em cada caso, a homogeneidade e a desigualdade triangular podem ser verificadas termo a termo.
 
-## Counterexample
+## Contraexemplo
 
-The function $p(x,y)=|xy|^{1/2}$ on $\mathbb{R}^2$ is nonnegative and homogeneous of degree one because $p(\lambda x,\lambda y)=|\lambda|p(x,y)$. It is not a seminorm: $p(1,0)=0$ and $p(0,1)=0$, while $p((1,0)+(0,1))=p(1,1)=1>0+0$, so subadditivity fails. This shows that homogeneity alone does not produce a seminorm.
+A função $p(x,y)=|xy|^{1/2}$ em $\mathbb{R}^2$ é não negativa e homogênea de grau um, pois $p(\lambda x,\lambda y)=|\lambda|p(x,y)$. Não é uma seminorma: $p(1,0)=0$ e $p(0,1)=0$, enquanto $p((1,0)+(0,1))=p(1,1)=1>0+0$, logo a subaditividade falha. Isso mostra que a homogeneidade sozinha não produz uma seminorma.
 
-### Common mistake
+### Erro comum
 
-Assuming that a seminorm must vanish only at the origin, or checking only $p(x+y)=p(x)+p(y)$ on coordinate axes. A seminorm may have a large kernel, and subadditivity must be tested on arbitrary pairs of vectors.
+Supor que uma seminorma deve se anular apenas na origem, ou verificar apenas $p(x+y)=p(x)+p(y)$ nos eixos coordenados. Uma seminorma pode ter um núcleo grande, e a subaditividade deve ser testada em pares arbitrários de vetores.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Locally convex spaces and normed vector spaces. It prepares Frechet spaces, dual pairs and the Minkowski functional constructions used in separation theorems.
+Esta aula se apoia em Espaços localmente convexos e espaços vetoriais normados. Ela prepara Espaços de Fréchet, pares duais e as construções do funcional de Minkowski usadas em teoremas de separação.

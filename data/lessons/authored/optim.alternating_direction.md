@@ -1,21 +1,21 @@
-# The alternating direction step
+# O passo de direção alternada
 
-The alternating direction method splits a variable into two copies and updates one at a time. Each update is a simpler problem than the joint one.
+O método de direção alternada divide uma variável em duas cópias e atualiza uma de cada vez. Cada atualização é um problema mais simples do que o problema conjunto.
 
-## The split variable
+## A variável dividida
 
-The original variable is replaced by two copies tied by an equality. The objective keeps one copy and the constraint keeps the other.
+A variável original é substituída por duas cópias ligadas por uma igualdade. O objetivo mantém uma cópia e a restrição mantém a outra.
 
-## The two updates
+## As duas atualizações
 
-The first copy minimises the objective plus the penalty, and the second enforces the constraint plus the penalty. Alternating them costs one solve each.
+A primeira cópia minimiza o objetivo mais a penalidade, e a segunda impõe a restrição mais a penalidade. Alterná-las custa uma resolução cada.
 
-## Stopping
+## Critério de parada
 
-The primal residual measures the disagreement between the copies and the dual residual measures the change in the multiplier. Both must be small.
+O resíduo primal mede a discordância entre as cópias e o resíduo dual mede a variação no multiplicador. Ambos devem ser pequenos.
 
-To check your understanding, fix the second copy, fix the first copy and subtract the copies.
+Para verificar seu entendimento, fixe a segunda cópia, fixe a primeira cópia e subtraia as cópias.
 
-Each subproblem is often closed form. That is why the method scales even when the joint problem does not.
+Cada subproblema costuma ter forma fechada. É por isso que o método escala mesmo quando o problema conjunto não escala.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a convergir, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

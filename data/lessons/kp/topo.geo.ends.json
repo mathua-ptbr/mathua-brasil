@@ -1,29 +1,29 @@
 [
   {
-    "label": "The line",
-    "section": "The line",
+    "label": "A reta",
+    "section": "A reta",
     "subgoals": [
-      "Count the rays",
-      "Check a finite interval",
-      "Compare with the circle"
+      "Contar as semirretas",
+      "Verificar um intervalo finito",
+      "Comparar com a circunferência"
     ]
   },
   {
-    "label": "Higher dimensions",
-    "section": "Higher dimensions",
+    "label": "Dimensões superiores",
+    "section": "Dimensões superiores",
     "subgoals": [
-      "Read the end count",
-      "Check the plane",
-      "Check three dimensions"
+      "Ler a contagem de extremidades",
+      "Verificar o plano",
+      "Verificar três dimensões"
     ]
   },
   {
-    "label": "Free groups",
-    "section": "Free groups",
+    "label": "Grupos livres",
+    "section": "Grupos livres",
     "subgoals": [
-      "Recognise the tree",
-      "Count the branches",
-      "Compare with abelian groups"
+      "Reconhecer a árvore",
+      "Contar os ramos",
+      "Comparar com grupos abelianos"
     ]
   }
 ]

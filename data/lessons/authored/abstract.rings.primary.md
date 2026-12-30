@@ -1,19 +1,19 @@
-# Primary decomposition
+# Decomposição primária
 
-Primary decomposition studies primary decomposition writes an ideal as an intersection of primary components. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+A decomposição primária estuda como escrever um ideal como interseção de componentes primárias. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## The radical
+## O radical
 
-The radical starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O radical parte dos objetos que o definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## The primary test
+## O teste de primalidade
 
-The primary test carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O teste de primalidade realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Minimal primes
+## Primos minimais
 
-Minimal primes interprets the result and checks it against the definition. Compare with a second example and state what the answer means in primary decomposition.
+Primos minimais interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e diga o que a resposta significa em decomposição primária.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

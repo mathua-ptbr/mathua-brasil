@@ -1,29 +1,29 @@
 [
   {
-    "label": "Force and torque balance on horizontal beams",
-    "section": "Force and torque balance on horizontal beams",
+    "label": "Equilíbrio de forças e torques em vigas horizontais",
+    "section": "Equilíbrio de forças e torques em vigas horizontais",
     "subgoals": [
-      "Choose a strategic pivot at one support to solve for the opposite support reaction in one step",
-      "Include uniform beam weight at the geometric midpoint alongside point loads",
-      "Verify force-balance solutions by checking net torque about a second independent pivot"
+      "Escolher um ponto de apoio estratégico em um dos suportes para determinar a reação do suporte oposto em uma única etapa",
+      "Incluir o peso uniforme da viga no ponto médio geométrico, junto com as cargas concentradas",
+      "Verificar as soluções de equilíbrio de forças conferindo o torque resultante em relação a um segundo ponto de apoio independente"
     ]
   },
   {
-    "label": "Pivot independence and overhang stability",
-    "section": "Pivot independence and overhang stability",
+    "label": "Independência do ponto de apoio e estabilidade de balanço",
+    "section": "Independência do pivô e estabilidade de balanços",
     "subgoals": [
-      "Compute the maximum overhang distance or load before a beam begins to tip over a fulcrum",
-      "Identify the tipping condition where the far support reaction force drops to zero",
-      "Calculate counterweights needed to keep a crane boom in static equilibrium"
+      "Calcular a distância máxima de balanço ou a carga máxima antes que uma viga comece a tombar sobre um fulcro",
+      "Identificar a condição de tombamento em que a força de reação do suporte mais distante cai a zero",
+      "Calcular contrapesos necessários para manter a lança de um guindaste em equilíbrio estático"
     ]
   },
   {
-    "label": "Leaning ladders and hinged struts",
-    "section": "Leaning ladders and hinged struts",
+    "label": "Escadas apoiadas e hastes articuladas",
+    "section": "Escadas apoiadas e hastes articuladas",
     "subgoals": [
-      "Resolve wall normal force, floor normal force and static friction for a leaning ladder",
-      "Compute cable tension and hinge reaction components for a hinged horizontal strut",
-      "Determine the minimum static friction coefficient required to prevent ladder slip"
+      "Decompor a força normal da parede, a força normal do piso e o atrito estático para uma escada apoiada",
+      "Calcular a tração no cabo e as componentes da reação na articulação para uma haste horizontal articulada",
+      "Determinar o coeficiente de atrito estático mínimo necessário para impedir o escorregamento da escada"
     ]
   }
 ]

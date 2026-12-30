@@ -1,39 +1,39 @@
-# Spectral theorem for normal operators
+# Teorema espectral para operadores normais
 
-The spectral theorem for normal operators replaces the real-line spectral measure of a self-adjoint operator by a projection-valued measure on the complex plane. Normality gives orthogonal spectral projections, a functional calculus for continuous functions on the spectrum and a Hilbert-Schmidt trace formula in finite dimensions.
+O teorema espectral para operadores normais substitui a medida espectral na reta real de um operador autoadjunto por uma medida com valores em projeções no plano complexo. A normalidade fornece projeções espectrais ortogonais, um cálculo funcional para funções contínuas sobre o espectro e uma fórmula do traço de Hilbert-Schmidt em dimensão finita.
 
-## Spectral theorem for normal operators
+## Teorema espectral para operadores normais
 
-Let $H$ be a complex Hilbert space and let $T\in B(H)$ be normal, so $TT^*=T^*T$.
+Seja $H$ um espaço de Hilbert complexo e seja $T\in B(H)$ normal, de modo que $TT^*=T^*T$.
 
-## Theorem
+## Teorema
 
-There is a unique projection-valued measure $E$ on the Borel subsets of $\mathbb{C}$ supported on the compact spectrum $\sigma(T)$ such that $T=\int_{\mathbb{C}}\lambda\,dE(\lambda)$. The spectral theorem is equivalent to the existence of a unitary equivalence between $T$ and multiplication by a bounded Borel function on a direct sum of measure spaces. For every continuous function $f:\sigma(T)\to\mathbb{C}$ the functional calculus satisfies $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$ and $\sigma(f(T))=f(\sigma(T))$. The operator norm is the largest spectral modulus: $\|T\|=\sup_{\lambda\in\sigma(T)}|\lambda|$. For a normal diagonal operator with eigenvalues $a=-8$, $b=14$ and $c=-5$ the norm is $\max(8,14,5)=14$.
+Existe uma única medida com valores em projeções $E$ sobre os subconjuntos de Borel de $\mathbb{C}$ com suporte no espectro compacto $\sigma(T)$ tal que $T=\int_{\mathbb{C}}\lambda\,dE(\lambda)$. O teorema espectral é equivalente à existência de uma equivalência unitária entre $T$ e a multiplicação por uma função de Borel limitada sobre uma soma direta de espaços de medida. Para toda função contínua $f:\sigma(T)\to\mathbb{C}$ o cálculo funcional satisfaz $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$ e $\sigma(f(T))=f(\sigma(T))$. A norma do operador é o maior módulo espectral: $\|T\|=\sup_{\lambda\in\sigma(T)}|\lambda|$. Para um operador normal diagonal com autovalores $a=-8$, $b=14$ e $c=-5$ a norma é $\max(8,14,5)=14$.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** write $T=A+iB$ with $A=(T+T^*)/2$ and $B=(T-T^*)/(2i)$ self-adjoint and commuting; commuting self-adjoint operators have a joint spectral measure in the plane, and polynomial approximation on $\sigma(T)$ extends to continuous functions.
+**Esboço da demonstração:** escreva $T=A+iB$ com $A=(T+T^*)/2$ e $B=(T-T^*)/(2i)$ autoadjuntos e que comutam; operadores autoadjuntos que comutam têm uma medida espectral conjunta no plano, e a aproximação polinomial sobre $\sigma(T)$ se estende a funções contínuas.
 
-## Polynomial and functional calculus norms
+## Normas do cálculo polinomial e funcional
 
-For a normal operator the identity $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$ turns every norm computation into a supremum over the spectrum. In particular $\|T^k\|=\|T\|^k$ and $\|p(T)\|=\sup_{\lambda\in\sigma(T)}|p(\lambda)|$ for every polynomial $p$.
+Para um operador normal a identidade $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$ transforma todo cálculo de norma em um supremo sobre o espectro. Em particular $\|T^k\|=\|T\|^k$ e $\|p(T)\|=\sup_{\lambda\in\sigma(T)}|p(\lambda)|$ para todo polinômio $p$.
 
-## Worked example
+## Exemplo resolvido
 
-For a real-eigenvalue example with eigenvalues $a=5$ and $b=3$ and $p(z)=d z^2+c$ with $d=5$ and $c=9$, the values are $p(5)=5\cdot25+9=134$ and $p(3)=5\cdot9+9=54$, so the norm is 134. Over $\mathbb{C}$ the same formula uses the modulus $|p(\lambda)|$ at complex spectral points. Normality is necessary for this isometric functional calculus: a non-normal Jordan block can have a large off-diagonal entry that is invisible to eigenvalues. For bounded Borel functions the functional calculus extends from continuous functions by strong-operator limits.
+Para um exemplo com autovalores reais $a=5$ e $b=3$ e $p(z)=d z^2+c$ com $d=5$ e $c=9$, os valores são $p(5)=5\cdot25+9=134$ e $p(3)=5\cdot9+9=54$, de modo que a norma é 134. Sobre $\mathbb{C}$ a mesma fórmula usa o módulo $|p(\lambda)|$ nos pontos espectrais complexos. A normalidade é necessária para esse cálculo funcional isométrico: um bloco de Jordan não normal pode ter uma entrada fora da diagonal grande que é invisível aos autovalores. Para funções de Borel limitadas o cálculo funcional se estende das funções contínuas por limites na topologia de operadores forte.
 
-## Frobenius norms and spectral diagonalization
+## Normas de Frobenius e diagonalização espectral
 
-In finite dimensions a normal operator is unitarily diagonalizable: there is an orthonormal basis of eigenvectors and $T=U\Lambda U^*$ with $U$ unitary and $\Lambda$ diagonal. Unitary conjugation preserves the Frobenius (Hilbert-Schmidt) norm, so $\|T\|_{HS}^2=\sum_i|\lambda_i|^2$, and it preserves the trace, so $\operatorname{tr}(T)=\sum_i\lambda_i$. For a normal operator with eigenvalues $a=7$, $b=-12$ and $c=-7$ the sum of squared moduli is $49+144+49=242$. Distinct eigenspaces are orthogonal, and the spectral projection onto an eigenvalue is the orthogonal projection onto its eigenspace. This finite-dimensional picture is the model for the general spectral theorem, where integrals replace finite sums and orthogonal spectral projections replace coordinate projections.
+Em dimensão finita um operador normal é unitariamente diagonalizável: existe uma base ortonormal de autovetores e $T=U\Lambda U^*$ com $U$ unitária e $\Lambda$ diagonal. A conjugação unitária preserva a norma de Frobenius (Hilbert-Schmidt), de modo que $\|T\|_{HS}^2=\sum_i|\lambda_i|^2$, e preserva o traço, de modo que $\operatorname{tr}(T)=\sum_i\lambda_i$. Para um operador normal com autovalores $a=7$, $b=-12$ e $c=-7$ a soma dos módulos ao quadrado é $49+144+49=242$. Autoespaços distintos são ortogonais, e a projeção espectral sobre um autovalor é a projeção ortogonal sobre seu autoespaço. Esse quadro em dimensão finita é o modelo para o teorema espectral geral, no qual integrais substituem somas finitas e projeções espectrais ortogonais substituem projeções coordenadas.
 
-## Counterexample
+## Contraexemplo
 
-Let $T=[[1,1],[0,1]]$ on $\mathbb{C}^2$. Its only eigenvalue is 1, so its spectrum is $\{1\}$ and the spectral radius is 1. However $T^*T=[[1,1],[1,2]]$ and $TT^*=[[2,1],[1,1]]$ differ, so $T$ is not normal, and $\|T\|=1$ but $T^2=[[1,2],[0,1]]$ has norm larger than 1. Thus the normal spectral norm formula $\|T^k\|=\|T\|^k$ fails for a non-normal matrix even though all eigenvalues are real.
+Seja $T=[[1,1],[0,1]]$ sobre $\mathbb{C}^2$. Seu único autovalor é 1, de modo que seu espectro é $\{1\}$ e o raio espectral é 1. No entanto $T^*T=[[1,1],[1,2]]$ e $TT^*=[[2,1],[1,1]]$ diferem, logo $T$ não é normal, e $\|T\|=1$ mas $T^2=[[1,2],[0,1]]$ tem norma maior que 1. Assim, a fórmula da norma espectral normal $\|T^k\|=\|T\|^k$ falha para uma matriz não normal mesmo que todos os autovalores sejam reais.
 
-### Common mistake
+### Erro comum
 
-Thinking that every matrix with real eigenvalues is normal, or that the spectral theorem for normal operators applies to all bounded operators. Also forgetting that a normal operator may have complex eigenvalues anywhere in a compact subset of the complex plane, not only on the real line or unit circle.
+Pensar que toda matriz com autovalores reais é normal, ou que o teorema espectral para operadores normais se aplica a todos os operadores limitados. Também esquecer que um operador normal pode ter autovalores complexos em qualquer lugar de um subconjunto compacto do plano complexo, e não apenas sobre a reta real ou a circunferência unitária.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Normal operators, Spectral theorem for bounded self-adjoint operators and functional calculus. It prepares Unitary operators, Stone's theorem and the spectral theory of both normal and non-normal operators.
+Esta aula se baseia em Operadores normais, Teorema espectral para operadores autoadjuntos limitados e cálculo funcional. Ela prepara Operadores unitários, Teorema de Stone e a teoria espectral tanto de operadores normais quanto não normais.

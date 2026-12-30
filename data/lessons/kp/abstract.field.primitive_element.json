@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Find a generator",
-      "Compute its degree",
-      "Compare with the extension"
+      "Encontrar um gerador",
+      "Calcular seu grau",
+      "Comparar com a extensão"
     ]
   },
   {
-    "label": "Conjugates",
-    "section": "Conjugates",
+    "label": "Conjugados",
+    "section": "Conjugados",
     "subgoals": [
-      "Count embeddings",
-      "List the conjugates",
-      "Match the degree"
+      "Contar os mergulhos",
+      "Listar os conjugados",
+      "Verificar a igualdade de graus"
     ]
   },
   {
-    "label": "Separability",
-    "section": "Separability",
+    "label": "Separatividade",
+    "section": "Separabilidade",
     "subgoals": [
-      "Check distinct roots",
-      "Find a counterexample",
-      "Assume perfection"
+      "Verificar raízes distintas",
+      "Encontrar um contraexemplo",
+      "Supor a perfeição"
     ]
   }
 ]

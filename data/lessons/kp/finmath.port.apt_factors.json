@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of factor models and APT",
-    "section": "Arbitrage pricing theory and factor models: definition and assumptions",
+    "label": "Definições de modelos de fatores e APT",
+    "section": "Teoria de precificação por arbitragem e modelos de fatores: definição e hipóteses",
     "subgoals": [
-      "Write the linear factor return model with loadings, factor realizations and idiosyncratic shocks",
-      "State the APT expected return equation and the no-arbitrage and well-diversified portfolio assumptions",
-      "Define a factor-neutral portfolio through its zero factor exposures"
+      "Escrever o modelo linear de retorno por fatores com cargas fatoriais, realizações dos fatores e choques idiossincráticos",
+      "Enunciar a equação de retorno esperado da APT e as hipóteses de não arbitragem e de carteira bem diversificada",
+      "Definir uma carteira neutra a fatores por meio de suas exposições fatoriais nulas"
     ]
   },
   {
-    "label": "No-arbitrage derivation and portfolio beta",
-    "section": "Arbitrage pricing theory and factor models: derivation and core formulas",
+    "label": "Derivação por não arbitragem e beta da carteira",
+    "section": "Teoria de precificação por arbitragem e modelos de fatores: dedução e fórmulas centrais",
     "subgoals": [
-      "Construct a zero-cost portfolio with identical factor exposures to argue expected return must be linear in betas",
-      "Derive portfolio factor beta as the weighted average of asset betas",
-      "Solve for the weight that makes a two-asset portfolio neutral to one factor"
+      "Construir uma carteira de custo zero com exposições fatoriais idênticas para argumentar que o retorno esperado deve ser linear nos betas",
+      "Deduzir o beta fatorial da carteira como a média ponderada dos betas dos ativos",
+      "Resolver o peso que torna uma carteira de dois ativos neutra a um fator"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Arbitrage pricing theory and factor models: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Teoria de precificação por arbitragem e modelos de fatores: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute a two-factor APT expected return from factor risk premiums and loadings",
-      "Construct a factor-neutral long-short pair of assets with distinct betas",
-      "Check the zero-beta boundary and the single-market-factor CAPM reduction"
+      "Calcular o retorno esperado da APT de dois fatores a partir dos prêmios de risco dos fatores e das cargas fatoriais",
+      "Construir um par de ativos comprado e vendido neutro a fatores com betas distintos",
+      "Verificar a fronteira de beta zero e a redução ao CAPM de fator de mercado único"
     ]
   }
 ]

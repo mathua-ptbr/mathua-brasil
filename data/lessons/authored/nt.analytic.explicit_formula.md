@@ -1,21 +1,21 @@
-# The explicit formula
+# A fórmula explícita
 
-The explicit formula writes the Chebyshev function as a main term minus a sum over the zeros. It is the exact bridge between primes and the zeta function.
+A fórmula explícita escreve a função de Chebyshev como um termo principal menos uma soma sobre os zeros. É a ponte exata entre os primos e a função zeta.
 
-## The main term
+## O termo principal
 
-The dominant contribution to the Chebyshev function is the argument itself. Every other term is a correction controlled by a zero.
+A contribuição dominante para a função de Chebyshev é o próprio argumento. Todo outro termo é uma correção controlada por um zero.
 
-## The zero sum
+## A soma sobre os zeros
 
-Each nontrivial zero contributes a power of the argument divided by the zero. Conjugate zeros pair up, so the sum is real.
+Cada zero não trivial contribui com uma potência do argumento dividida pelo zero. Zeros conjugados se emparelham, de modo que a soma é real.
 
-## The constant term
+## O termo constante
 
-The constant correction involves the logarithm of two pi. It is small compared with the main term but essential for exactness.
+A correção constante envolve o logaritmo de dois pi. É pequena em comparação com o termo principal, mas essencial para a exatidão.
 
-To check your understanding, identify the identity term, pair conjugate zeros and name the constant.
+Para verificar sua compreensão, identifique o termo identidade, emparelhe os zeros conjugados e nomeie a constante.
 
-The explicit formula is an equality, not an approximation: primes on one side, zeros on the other, with the main term doing most of the work.
+A fórmula explícita é uma igualdade, não uma aproximação: primos de um lado, zeros do outro, com o termo principal fazendo a maior parte do trabalho.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

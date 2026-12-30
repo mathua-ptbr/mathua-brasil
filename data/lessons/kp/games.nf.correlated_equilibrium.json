@@ -1,29 +1,29 @@
 [
   {
-    "label": "Correlated distributions over outcomes",
-    "section": "Correlated distributions over outcomes",
+    "label": "Distribuições correlacionadas sobre resultados",
+    "section": "Distribuições correlacionadas sobre resultados",
     "subgoals": [
-      "Complete a correlated distribution from its marginal probability condition",
-      "Interpret a mediator's joint distribution over strategy profiles",
-      "Check that probabilities are nonnegative and sum to one"
+      "Completar uma distribuição correlacionada a partir de sua condição de probabilidade marginal",
+      "Interpretar a distribuição conjunta de um mediador sobre perfis de estratégias",
+      "Verificar que as probabilidades são não negativas e somam um"
     ]
   },
   {
-    "label": "Obedience constraints",
-    "section": "Obedience constraints",
+    "label": "Restrições de obediência",
+    "section": "Restrições de obediência",
     "subgoals": [
-      "Write obedience inequalities for a small correlated equilibrium",
-      "Count the incentive constraints of a correlated equilibrium",
-      "Check that a recommended action is a best response given the recommendation"
+      "Escrever desigualdades de obediência para um pequeno equilíbrio correlacionado",
+      "Contar as restrições de incentivo de um equilíbrio correlacionado",
+      "Verificar que uma ação recomendada é uma melhor resposta dada a recomendação"
     ]
   },
   {
-    "label": "Equilibrium payoff under a mediator",
-    "section": "Equilibrium payoff under a mediator",
+    "label": "Pagamento de equilíbrio sob um mediador",
+    "section": "Pagamento de equilíbrio sob um mediador",
     "subgoals": [
-      "Compute expected payoff under a correlated distribution",
-      "Compare correlated equilibrium payoffs with Nash payoffs",
-      "Use probabilities in percent carefully when averaging payoffs"
+      "Calcular o pagamento esperado sob uma distribuição correlacionada",
+      "Comparar os pagamentos do equilíbrio correlacionado com os pagamentos de Nash",
+      "Usar probabilidades em porcentagem com cuidado ao calcular médias de pagamentos"
     ]
   }
 ]

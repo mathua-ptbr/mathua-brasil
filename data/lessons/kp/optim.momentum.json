@@ -1,29 +1,29 @@
 [
   {
-    "label": "The recursion",
-    "section": "The recursion",
+    "label": "A recursão",
+    "section": "A recursão",
     "subgoals": [
-      "Update the velocity",
-      "Move the point",
-      "Repeat one step"
+      "Atualizar a velocidade",
+      "Mover o ponto",
+      "Repetir um passo"
     ]
   },
   {
-    "label": "The effective step",
-    "section": "The effective step",
+    "label": "O passo efetivo",
+    "section": "O passo efetivo",
     "subgoals": [
-      "Compute the steady factor",
-      "Compare decay values",
-      "Predict the acceleration"
+      "Calcular o fator estacionário",
+      "Comparar valores de decaimento",
+      "Prever a aceleração"
     ]
   },
   {
-    "label": "Oscillation",
-    "section": "Oscillation",
+    "label": "Oscilação",
+    "section": "Oscilação",
     "subgoals": [
-      "Cancel alternating terms",
-      "Damp a zigzag",
-      "Choose a stable decay"
+      "Cancelar termos alternados",
+      "Amortecer um zigue-zague",
+      "Escolher um decaimento estável"
     ]
   }
 ]

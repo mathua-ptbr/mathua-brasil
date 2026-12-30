@@ -1,19 +1,19 @@
-# Mass from a variable density
+# Massa a partir de uma densidade variável
 
-## Density as a function of position
+## Densidade como função da posição
 
-When a rod's density changes along its length, the density is a function of the position rather than a number. A short piece of the rod has a mass approximately its density times its length, with the density read where the piece is.
+Quando a densidade de uma barra varia ao longo do seu comprimento, a densidade é uma função da posição, e não um número. Um pequeno pedaço da barra tem massa aproximadamente igual à sua densidade multiplicada pelo seu comprimento, com a densidade lida no ponto onde o pedaço se encontra.
 
-That local picture is what the integral sums, and it is the reason the answer is an integral rather than a multiplication.
+Essa visão local é o que a integral soma, e é a razão pela qual a resposta é uma integral, e não uma multiplicação.
 
-## Integrating along the rod
+## Integrando ao longo da barra
 
-The mass is the integral of the density over the length, evaluated between the rod's ends. For a density that grows linearly from one end, the integral is a quadratic in the length, so doubling the rod quadruples the mass at a fixed density slope.
+A massa é a integral da densidade ao longo do comprimento, calculada entre as extremidades da barra. Para uma densidade que cresce linearmente a partir de uma extremidade, a integral é uma função quadrática do comprimento, de modo que dobrar a barra quadruplica a massa para uma inclinação de densidade fixa.
 
-The arithmetic is the power rule, and the work is in setting up the integrand rather than in evaluating it.
+A aritmética é a regra da potência, e o trabalho está em montar o integrando, e não em calculá-lo.
 
-## Why not multiply
+## Por que não multiplicar
 
-Multiplying an average density by the length gives the same answer here, and the two agree whenever the average is taken correctly. But the average density is only easy when the density is a simple function, and the integral is the method that always works.
+Multiplicar uma densidade média pelo comprimento dá a mesma resposta aqui, e as duas abordagens concordam sempre que a média é tomada corretamente. Mas a densidade média só é fácil quando a densidade é uma função simples, e a integral é o método que sempre funciona.
 
-Keeping the integral as the definition and the average as a shortcut is what makes the reasoning reusable.
+Manter a integral como definição e a média como atalho é o que torna o raciocínio reutilizável.

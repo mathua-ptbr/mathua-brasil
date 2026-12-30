@@ -1,29 +1,29 @@
 [
   {
-    "label": "Material derivative of a scalar field",
-    "section": "Material derivative of a scalar field",
+    "label": "Derivada material de um campo escalar",
+    "section": "Derivada material de um campo escalar",
     "subgoals": [
-      "Apply the material derivative to a scalar field in one or more dimensions",
-      "Separate local time change from convective transport through a gradient",
-      "Check dimensions of each term in the material derivative"
+      "Aplicar a derivada material a um campo escalar em uma ou mais dimensões",
+      "Separar a variação local no tempo do transporte convectivo por meio de um gradiente",
+      "Verificar as dimensões de cada termo da derivada material"
     ]
   },
   {
-    "label": "Convective acceleration in a steady flow",
-    "section": "Convective acceleration in a steady flow",
+    "label": "Aceleração convectiva em um escoamento estacionário",
+    "section": "Aceleração convectiva em um escoamento permanente",
     "subgoals": [
-      "Compute the convective acceleration from a one-dimensional velocity field",
-      "Explain how a steady field can accelerate individual fluid particles",
-      "Evaluate the convective term at a specified spatial location"
+      "Calcular a aceleração convectiva a partir de um campo de velocidades unidimensional",
+      "Explicar como um campo estacionário pode acelerar partículas individuais do fluido",
+      "Calcular o valor do termo convectivo em uma posição espacial especificada"
     ]
   },
   {
-    "label": "Material acceleration in two and three dimensions",
-    "section": "Material acceleration in two and three dimensions",
+    "label": "Aceleração material em duas e três dimensões",
+    "section": "Aceleração material em duas e três dimensões",
     "subgoals": [
-      "Expand the material acceleration into local and convective parts in 2D",
-      "Evaluate componentwise accelerations in a stagnation-type flow",
-      "Compute the magnitude of a vector material derivative from its components"
+      "Expandir a aceleração material em partes local e convectiva em 2D",
+      "Calcular as acelerações componente a componente em um escoamento do tipo estagnação",
+      "Calcular o módulo de uma derivada material vetorial a partir de suas componentes"
     ]
   }
 ]

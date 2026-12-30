@@ -1,29 +1,29 @@
 [
   {
-    "label": "The threshold",
-    "section": "The threshold",
+    "label": "O limiar",
+    "section": "O limiar",
     "subgoals": [
-      "State the minimum degree",
-      "Round the threshold up",
-      "Apply the condition"
+      "Enunciar o grau mínimo",
+      "Arredondar o limiar para cima",
+      "Aplicar a condição"
     ]
   },
   {
-    "label": "The edge count",
-    "section": "The edge count",
+    "label": "A contagem de arestas",
+    "section": "A contagem de arestas",
     "subgoals": [
-      "Multiply degree by order",
-      "Halve the product",
-      "Compare with the Tur\u00e1n bound"
+      "Multiplicar o grau pela ordem",
+      "Dividir o produto pela metade",
+      "Comparar com a cota de Turán"
     ]
   },
   {
-    "label": "Tightness",
-    "section": "Tightness",
+    "label": "Ajuste",
+    "section": "Justeza",
     "subgoals": [
-      "Build the two-clique example",
-      "Compute its minimum degree",
-      "See why no cycle spans both parts"
+      "Construir o exemplo das duas cliques",
+      "Calcular seu grau mínimo",
+      "Ver por que nenhum ciclo percorre ambas as partes"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 # Nullclines
 
-A nullcline is where one component of the vector field vanishes. The intersections of nullclines are the fixed points, and the signs between them give the direction of the flow.
+Uma nullcline é onde uma componente do campo vetorial se anula. As interseções das nullclines são os pontos fixos, e os sinais entre elas dão a direção do fluxo.
 
-## Definition
+## Definição
 
-The horizontal nullcline is the set where the horizontal velocity is zero, so the flow is vertical there. The vertical nullcline is the set where the vertical velocity is zero, so the flow is horizontal there.
+A nullcline horizontal é o conjunto onde a velocidade horizontal é zero, então o fluxo é vertical ali. A nullcline vertical é o conjunto onde a velocidade vertical é zero, então o fluxo é horizontal ali.
 
-## Reading the signs
+## Leitura dos sinais
 
-Each nullcline divides the plane into regions of fixed sign for one component. Testing one point in each region determines the direction of every arrow without solving the system.
+Cada nullcline divide o plano em regiões de sinal fixo para uma componente. Testar um ponto em cada região determina a direção de cada seta sem resolver o sistema.
 
-## Fixed points and crossings
+## Pontos fixos e cruzamentos
 
-A fixed point lies where both components vanish, which is an intersection of the two nullclines. A tangential intersection is degenerate, and the linearisation there may have a zero eigenvalue.
+Um ponto fixo está onde ambas as componentes se anulam, o que é uma interseção das duas nullclines. Uma interseção tangencial é degenerada, e a linearização ali pode ter um autovalor nulo.
 
-To check your understanding, set one component to zero, pick a test point in a region and intersect the two nullclines.
+Para verificar seu entendimento, iguale uma componente a zero, escolha um ponto de teste em uma região e intersecte as duas nullclines.
 
-Nullclines are the cheapest phase-portrait tool because they need only the algebraic signs of the two components.
+As nullclines são a ferramenta mais barata para o retrato de fase porque precisam apenas dos sinais algébricos das duas componentes.

@@ -1,46 +1,46 @@
-# Constant force and Balducci fractional-age assumptions
+# Força constante e hipóteses de idade fracionária de Balducci
 
-Constant force of mortality and the Balducci assumption provide two alternative bridges between annual life-table values and fractional ages. Constant force makes survival exponential inside the year and preserves a constant hazard, while Balducci makes the conditional probability of death in the remainder of the year linear in the remaining fraction. Comparing the two with UDD clarifies how fractional-age assumptions change premiums and reserves.
+Força constante de mortalidade e a hipótese de Balducci fornecem duas pontes alternativas entre os valores anuais da tábua de vida e as idades fracionárias. A força constante torna a sobrevivência exponencial dentro do ano e preserva uma taxa de risco constante, enquanto Balducci torna a probabilidade condicional de morte no restante do ano linear na fração restante. Comparar as duas com a UDD (distribuição uniforme das mortes) esclarece como as hipóteses de idade fracionária alteram prêmios e reservas.
 
-## Constant force implied by annual mortality
+## Força constante implícita pela mortalidade anual
 
-Under constant force within a year, a life aged $x$ has hazard $\mu$ constant for $0\le s\le1$, so ${}_s p_x=e^{-\mu s}$. At $s=1$ this gives $p_x=e^{-\mu}$ and thus $\mu=-\ln p_x=-\ln(1-q_x)$. The approximation $\mu\approx q_x+q_x^2/2+\cdots$ shows why the constant force is slightly larger than the annual death probability $q_x$ for moderate mortality. For example with $q_x=0.10$, $\mu=-\ln 0.90=0.105361$ per year, whereas the UDD initial force would be only 0.10.
+Sob força constante dentro de um ano, uma vida com idade $x$ tem taxa de risco $\mu$ constante para $0\le s\le1$, de modo que ${}_s p_x=e^{-\mu s}$. Em $s=1$, isso dá $p_x=e^{-\mu}$ e, portanto, $\mu=-\ln p_x=-\ln(1-q_x)$. A aproximação $\mu\approx q_x+q_x^2/2+\cdots$ mostra por que a força constante é ligeiramente maior que a probabilidade anual de morte $q_x$ para mortalidade moderada. Por exemplo, com $q_x=0,10$, $\mu=-\ln 0,90=0,105361$ por ano, enquanto a força inicial pela UDD seria de apenas 0,10.
 
-## Survival over t years under constant force
+## Sobrevivência ao longo de t anos sob força constante
 
-Under constant force over multiple years, survival from age $x$ for $t$ years is ${}_t p_x=e^{-\mu t}=(1-q_x)^t$, where $q_x$ is the one-year death probability and $\mu=-\ln(1-q_x)$. Fractional survival is $(1-q_x)^s$ for any $s\ge0$, and the force at age $x+s$ equals the force at age $x$ throughout the interval. With $q_x=0.10$ and $t=5$, five-year survival is $0.90^5=0.590490$, while half-year survival is $0.90^{0.5}=0.948683$. The constant-force curve lies below the linear UDD curve $1-sq_x$ at fractional times because exponential decay is convex.
+Sob força constante ao longo de vários anos, a sobrevivência a partir da idade $x$ por $t$ anos é ${}_t p_x=e^{-\mu t}=(1-q_x)^t$, em que $q_x$ é a probabilidade de morte em um ano e $\mu=-\ln(1-q_x)$. A sobrevivência fracionária é $(1-q_x)^s$ para qualquer $s\ge0$, e a força na idade $x+s$ é igual à força na idade $x$ ao longo de todo o intervalo. Com $q_x=0,10$ e $t=5$, a sobrevivência de cinco anos é $0,90^5=0,590490$, enquanto a sobrevivência de meio ano é $0,90^{0,5}=0,948683$. A curva de força constante fica abaixo da curva linear da UDD $1-sq_x$ em tempos fracionários porque o decaimento exponencial é convexo.
 
-## Balducci fractional survival
+## Sobrevivência fracionária de Balducci
 
-The Balducci assumption specifies the other endpoint of the year by assuming $q_{x+s}=(1-s)q_x$: the probability of dying before age $x+1$ for a life alive at $x+s$ declines linearly as $s$ increases. Substituting $q_{x+s}=1-p_{x+s}$ gives $p_{x+s}=1-(1-s)q_x=s+(1-s)p_x$. Multiplying the two pieces of survival, ${}_s p_x\,p_{x+s}=p_x$, yields the explicit formula ${}_s p_x=\frac{p_x}{1-(1-s)q_x}=\frac{p_x}{s+(1-s)p_x}$ for $0\le s\le1$. At $s=0$ this equals $p_x/p_x=1$, and at $s=1$ it equals $p_x$. For $q_x=0.10$ and $s=0.5$, Balducci gives $0.90/(0.5+0.45)=0.90/0.95=0.947368$, compared with UDD 0.95 and constant force 0.948683.
+A hipótese de Balducci especifica o outro extremo do ano ao supor $q_{x+s}=(1-s)q_x$: a probabilidade de morrer antes da idade $x+1$ para uma vida viva em $x+s$ decresce linearmente à medida que $s$ aumenta. Substituindo $q_{x+s}=1-p_{x+s}$, obtém-se $p_{x+s}=1-(1-s)q_x=s+(1-s)p_x$. Multiplicando as duas partes da sobrevivência, ${}_s p_x\,p_{x+s}=p_x$, chega-se à fórmula explícita ${}_s p_x=\frac{p_x}{1-(1-s)q_x}=\frac{p_x}{s+(1-s)p_x}$ para $0\le s\le1$. Em $s=0$, isso é igual a $p_x/p_x=1$, e em $s=1$ é igual a $p_x$. Para $q_x=0,10$ e $s=0,5$, Balducci dá $0,90/(0,5+0,45)=0,90/0,95=0,947368$, em comparação com 0,95 pela UDD e 0,948683 pela força constante.
 
-## Definition and notation
+## Definição e notação
 
-Under constant force on a year, $\mu_{x+s}=\mu$ for $0\le s<1$, so ${}_s p_x=\exp(-\mu s)$ and $q_x=1-e^{-\mu}$. Equivalently ${}_s p_x=(1-q_x)^s$ for fractional $s$. Under the Balducci assumption, $q_{x+s}=(1-s)q_x$ for $0\le s\le1$, equivalently ${}_s p_x=\frac{1-q_x}{1-(1-s)q_x}$ with $0\le q_x<1$. Both definitions require $0\le q_x<1$ and are applied within one year of age.
+Sob força constante em um ano, $\mu_{x+s}=\mu$ para $0\le s<1$, de modo que ${}_s p_x=\exp(-\mu s)$ e $q_x=1-e^{-\mu}$. Equivalentemente, ${}_s p_x=(1-q_x)^s$ para $s$ fracionário. Sob a hipótese de Balducci, $q_{x+s}=(1-s)q_x$ para $0\le s\le1$, equivalentemente ${}_s p_x=\frac{1-q_x}{1-(1-s)q_x}$ com $0\le q_x<1$. Ambas as definições exigem $0\le q_x<1$ e são aplicadas dentro de um ano de idade.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Constant force assumes the hazard does not change within the year, so mortality is exponential in fractional time.
-- Balducci assumes the remaining-year death probability $q_{x+s}$ decreases linearly in $s$ from $q_x$ at $s=0$ to zero at $s=1$.
-- Both assumptions require $0\le q_x<1$; at $q_x=1$ the Balducci denominator $1-(1-s)q_x$ can vanish at $s=0$ and the constant-force force is infinite.
-- Each assumption is local to one year; applying it across multiple years requires repeating the annual conversion.
+- A força constante supõe que a taxa de risco não muda dentro do ano, de modo que a mortalidade é exponencial no tempo fracionário.
+- Balducci supõe que a probabilidade de morte no restante do ano $q_{x+s}$ decresce linearmente em $s$, de $q_x$ em $s=0$ até zero em $s=1$.
+- Ambas as hipóteses exigem $0\le q_x<1$; em $q_x=1$, o denominador de Balducci $1-(1-s)q_x$ pode se anular em $s=0$ e a força constante é infinita.
+- Cada hipótese é local a um ano; aplicá-la ao longo de vários anos exige repetir a conversão anual.
 
-## Derivation
+## Dedução
 
-For constant force, the hazard relation $S'(t)/S(t)=-\mu$ integrates to $S(t)=e^{-\mu t}$. With $S(1)=p_x$ we get $\mu=-\ln p_x$ and ${}_s p_x=S(s)=e^{s\ln p_x}=p_x^s=(1-q_x)^s$. For Balducci, start from $q_{x+s}=(1-s)q_x$, hence $p_{x+s}=1-(1-s)q_x$. Since $p_{x+s}=l_{x+1}/l_{x+s}$ and ${}_s p_x=l_{x+s}/l_x$, their product is $p_x$; therefore ${}_s p_x=p_x/p_{x+s}=p_x/(1-(1-s)q_x)$. Rewriting $1-(1-s)q_x=s+(1-s)p_x$ gives the equivalent form $p_x/(s+(1-s)p_x)$.
+Para força constante, a relação de taxa de risco $S'(t)/S(t)=-\mu$ integra-se para $S(t)=e^{-\mu t}$. Com $S(1)=p_x$, obtém-se $\mu=-\ln p_x$ e ${}_s p_x=S(s)=e^{s\ln p_x}=p_x^s=(1-q_x)^s$. Para Balducci, parte-se de $q_{x+s}=(1-s)q_x$, logo $p_{x+s}=1-(1-s)q_x$. Como $p_{x+s}=l_{x+1}/l_{x+s}$ e ${}_s p_x=l_{x+s}/l_x$, o produto é $p_x$; portanto ${}_s p_x=p_x/p_{x+s}=p_x/(1-(1-s)q_x)$. Reescrevendo $1-(1-s)q_x=s+(1-s)p_x$, obtém-se a forma equivalente $p_x/(s+(1-s)p_x)$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $q_x=0.10$ and consider fractional survival to $s=0.5$. Under constant force, $\mu=-\ln(0.90)=0.105361$ and ${}_{0.5}p_x=0.90^{0.5}=0.948683$. Under Balducci, ${}_{0.5}p_x=0.90/(1-0.5(0.10))=0.90/0.95=0.947368$. Under UDD, ${}_{0.5}p_x=1-0.5(0.10)=0.95$. For a one-year $q_x=0.10$, constant force also gives $\mu=0.105361$ per year, while UDD implies initial force $\mu_x=q_x=0.10$ and end-of-year force $q_x/(1-q_x)=0.111111$. The three assumptions therefore disagree by about 0.0013 to 0.0026 in half-year survival at this mortality level.
+Seja $q_x=0,10$ e considere a sobrevivência fracionária até $s=0,5$. Sob força constante, $\mu=-\ln(0,90)=0,105361$ e ${}_{0,5}p_x=0,90^{0,5}=0,948683$. Sob Balducci, ${}_{0,5}p_x=0,90/(1-0,5(0,10))=0,90/0,95=0,947368$. Sob UDD, ${}_{0,5}p_x=1-0,5(0,10)=0,95$. Para $q_x=0,10$ em um ano, a força constante também dá $\mu=0,105361$ por ano, enquanto a UDD implica força inicial $\mu_x=q_x=0,10$ e força no fim do ano $q_x/(1-q_x)=0,111111$. As três hipóteses, portanto, divergem em cerca de 0,0013 a 0,0026 na sobrevivência de meio ano nesse nível de mortalidade.
 
-## Counterexample
+## Contraexemplo
 
-If $q_x$ is close to one, Balducci can produce extreme fractional survival. Take $q_x=0.90$ and $s=0.5$: Balducci gives ${}_{0.5}p_x=0.10/(1-0.5(0.90))=0.10/0.55=0.181818$, whereas constant force gives $\sqrt{0.10}=0.316228$ and UDD gives 0.55. The Balducci formula is still algebraically defined for $q_x<1$, but it implies an extremely low survival to midyear followed by a very high conditional survival in the second half because $q_{x+0.5}=0.5(0.90)=0.45$ is applied to the small survivor group. At $q_x=1$, constant force has $\mu=\infty$ and Balducci has division by zero at $s=0$, so both formulas fail at the boundary.
+Se $q_x$ é próximo de um, Balducci pode produzir sobrevivência fracionária extrema. Tome $q_x=0,90$ e $s=0,5$: Balducci dá ${}_{0,5}p_x=0,10/(1-0,5(0,90))=0,10/0,55=0,181818$, enquanto a força constante dá $\sqrt{0,10}=0,316228$ e a UDD dá 0,55. A fórmula de Balducci ainda está algebricamente definida para $q_x<1$, mas implica uma sobrevivência extremamente baixa até o meio do ano, seguida de uma sobrevivência condicional muito alta no segundo semestre, porque $q_{x+0,5}=0,5(0,90)=0,45$ é aplicada ao pequeno grupo de sobreviventes. Em $q_x=1$, a força constante tem $\mu=\infty$ e Balducci tem divisão por zero em $s=0$, de modo que ambas as fórmulas falham no limite.
 
-## Common mistake
+## Erro comum
 
-A common error is to use $(1-q_x)^s$ while claiming to apply UDD or Balducci, or to use $1-sq_x$ while claiming constant force. These expressions coincide only to first order in $q_x$. Another mistake is to mix assumptions within one calculation, for instance computing fractional survival with constant force and then using the UDD force formula $q_x/(1-sq_x)$ for insurance integration; the two fractions belong to different survival curves and cannot be combined consistently.
+Um erro comum é usar $(1-q_x)^s$ alegando aplicar UDD ou Balducci, ou usar $1-sq_x$ alegando força constante. Essas expressões coincidem apenas até a primeira ordem em $q_x$. Outro erro é misturar hipóteses dentro de um mesmo cálculo, por exemplo, calcular a sobrevivência fracionária com força constante e depois usar a fórmula de força da UDD $q_x/(1-sq_x)$ para a integração do seguro; as duas frações pertencem a curvas de sobrevivência diferentes e não podem ser combinadas de forma consistente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Uniform distribution of deaths fractional-age assumption and Force of mortality and hazard integration. It supports later risk aggregation and capital applications in the domain.
+Esta aula baseia-se em Distribuição uniforme das mortes como hipótese de idade fracionária e em Força de mortalidade e integração da taxa de risco. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Arithmetic genus, delta invariant and geometric genus",
-    "section": "Definitions and hypotheses",
+    "label": "Gênero aritmético, invariante delta e gênero geométrico",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define arithmetic genus from the plane degree",
-      "Define delta invariant of a singular point via local rings",
-      "State g equals p_a minus total delta"
+      "Definir o gênero aritmético a partir do grau no plano",
+      "Definir o invariante delta de um ponto singular por meio de anéis locais",
+      "Enunciar que g é igual a p_a menos o delta total"
     ]
   },
   {
-    "label": "Normalization Euler characteristic and delta formula",
-    "section": "Theorem and proof",
+    "label": "Característica de Euler da normalização e fórmula do delta",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Derive the formula from Euler characteristics under normalization",
-      "Compute delta of an ordinary m-fold point as binomial m choose two",
-      "Explain the node delta one and cusp delta one examples"
+      "Deduzir a fórmula a partir das características de Euler sob normalização",
+      "Calcular o delta de um ponto múltiplo ordinário de ordem m como binomial m escolhe dois",
+      "Explicar os exemplos de delta um para o nó e delta um para a cúspide"
     ]
   },
   {
-    "label": "Nodal quartic genus and cuspidal cubic genus zero",
-    "section": "Worked example and failure modes",
+    "label": "Gênero da quártica nodal e gênero zero da cúbica cuspidal",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute geometric genus of a nodal quartic as two",
-      "Compute geometric genus of a cuspidal cubic as zero",
-      "Avoid subtracting the number of singular points instead of total delta"
+      "Calcular o gênero geométrico de uma quártica nodal como dois",
+      "Calcular o gênero geométrico de uma cúbica cuspidal como zero",
+      "Evitar subtrair o número de pontos singulares em vez do delta total"
     ]
   }
 ]

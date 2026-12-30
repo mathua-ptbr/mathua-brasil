@@ -1,33 +1,33 @@
-# Urysohn Metrization Theorem
+# Teorema da Metrização de Urysohn
 
-**Urysohn metrization:** Every second-countable regular Hausdorff space is metrizable. Three topological hypotheses buy a compatible metric; in particular compact Hausdorff plus second-countable implies metrizable.
+**Metrização de Urysohn:** Todo espaço de Hausdorff regular com base enumerável é metrizável. Três hipóteses topológicas garantem uma métrica compatível; em particular, Hausdorff compacto mais base enumerável implica metrizável.
 
-## Worked: the interval is metrizable
+## Exemplo resolvido: o intervalo é metrizável
 
-Check [0, 1] against the three hypotheses:
+Verifique se [0, 1] satisfaz as três hipóteses:
 
-1. Hausdorff: distinct points separate by disjoint subintervals.
-2. Regular: a point and a disjoint closed set separate by shrinking intervals around each.
-3. Second-countable: intervals with rational endpoints form a countable base.
+1. Hausdorff: pontos distintos se separam por subintervalos disjuntos.
+2. Regular: um ponto e um conjunto fechado disjunto se separam encolhendo intervalos em torno de cada um.
+3. Base enumerável: intervalos com extremos racionais formam uma base enumerável.
 
-So [0, 1] satisfies all three hypotheses, and the usual absolute-value metric is the compatible one.
+Logo [0, 1] satisfaz as três hipóteses, e a métrica usual do valor absoluto é a compatível.
 
-## Worked: embedding into Hilbert space
+## Exemplo resolvido: imersão no espaço de Hilbert
 
-See where the metric comes from for a general $X$:
+Veja de onde vem a métrica para um $X$ geral:
 
-1. Regularity plus countability yields countably many Urysohn functions $f_n:X\to[0, 1]$.
-2. Assemble them into $F(x)=(f_1(x), f_2(x)/2, \dots)$ landing in the Hilbert cube.
-3. $F$ is an embedding, and the cube is metric, so $X$ inherits a metric from it.
+1. A regularidade mais a enumerabilidade produzem uma quantidade enumerável de funções de Urysohn $f_n:X\to[0, 1]$.
+2. Reúna-as em $F(x)=(f_1(x), f_2(x)/2, \dots)$ com imagem no cubo de Hilbert.
+3. $F$ é uma imersão, e o cubo é métrico, então $X$ herda uma métrica dele.
 
-So second-countability plus regularity builds the embedding, and the metric is pulled back from the ambient cube.
+Assim, a base enumerável mais a regularidade constroem a imersão, e a métrica é puxada de volta do cubo ambiente.
 
-## When metrizability fails
+## Quando a metrizabilidade falha
 
-Test the Sorgenfrey line (lower-limit topology):
+Teste a reta de Sorgenfrey (topologia do limite inferior):
 
-1. It is regular and Hausdorff: half-open intervals separate points from closed sets.
-2. But it has no countable base: each $[x, x+e)$ forces uncountably many distinct basic opens.
-3. Hence the three-hypothesis package breaks, and indeed no metric gives this topology.
+1. Ela é regular e Hausdorff: intervalos semiabertos separam pontos de conjuntos fechados.
+2. Mas não tem base enumerável: cada $[x, x+e)$ força uma quantidade não enumerável de abertos básicos distintos.
+3. Portanto o pacote das três hipóteses se rompe, e de fato nenhuma métrica gera essa topologia.
 
-So countable base is essential: without it, regularity plus Hausdorff cannot produce a metric.
+Logo a base enumerável é essencial: sem ela, a regularidade mais Hausdorff não conseguem produzir uma métrica.

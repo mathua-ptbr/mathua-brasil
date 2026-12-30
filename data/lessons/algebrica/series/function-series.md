@@ -1,36 +1,37 @@
-> Content sourced from [Algebrica](https://algebrica.org/function-series/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/function-series/), CC BY-NC 4.0
 
-# Series of Functions
+# Séries de funções
 
-A **series of functions** \(\sum f_n(x)\) assigns to each \(x\) a numerical
-series. It can converge at some points and diverge at others; the convergence
-set may be an interval, a scattered set, or empty. The central question is
-always: does the convergence behave well enough to preserve continuity,
-differentiability, and integrability?
+Uma **série de funções** \(\sum f_n(x)\) associa a cada \(x\) uma série
+numérica. Ela pode convergir em alguns pontos e divergir em outros; o conjunto
+de convergência pode ser um intervalo, um conjunto disperso ou vazio. A questão
+central é sempre: a convergência se comporta bem o suficiente para preservar
+continuidade, diferenciabilidade e integrabilidade?
 
-## Pointwise vs Uniform Convergence
+## Convergência pontual vs. uniforme
 
-**Pointwise** convergence fixes \(x\) first, then takes the limit in \(n\).
-**Uniform** convergence controls all \(x\) at once: for every
-\(\varepsilon > 0\) there is an \(N\) working simultaneously everywhere. A
-uniform limit of continuous functions is continuous; a pointwise limit need
-not be. The standard casualty is \(\sum x^n\) on \([0,1]\): partial sums are
-continuous, the pointwise limit jumps at \(x = 1\).
+A convergência **pontual** fixa \(x\) primeiro e depois toma o limite em \(n\).
+A convergência **uniforme** controla todos os \(x\) de uma só vez: para todo
+\(\varepsilon > 0\) existe um \(N\) que funciona simultaneamente em todos os
+pontos. Um limite uniforme de funções contínuas é contínuo; um limite pontual
+pode não ser. A vítima padrão é \(\sum x^n\) em \([0,1]\): as somas parciais são
+contínuas, mas o limite pontual dá um salto em \(x = 1\).
 
-## The Weierstrass M-Test
+## O teste M de Weierstrass
 
-When \(|f_n(x)| \le M_n\) for all \(x\) and \(\sum M_n\) converges, the series
-\(\sum f_n\) converges **absolutely and uniformly**. This **M-test** is the
-workhorse: it certifies uniform convergence without ever computing the limit
-function. Example: \(\sum \sin(nx)/n^2\) is squeezed by \(\sum 1/n^2\), hence
-uniformly convergent on all of \(\mathbb{R}\), so its sum is continuous.
+Quando \(|f_n(x)| \le M_n\) para todo \(x\) e \(\sum M_n\) converge, a série
+\(\sum f_n\) converge **absoluta e uniformemente**. Esse **teste M** é a
+ferramenta principal: ele certifica a convergência uniforme sem nunca calcular a
+função limite. Exemplo: \(\sum \sin(nx)/n^2\) é limitada por \(\sum 1/n^2\),
+logo é uniformemente convergente em todo o \(\mathbb{R}\), de modo que sua soma
+é contínua.
 
-## Calculus of Uniform Limits
+## Cálculo de limites uniformes
 
-Uniform convergence on \([a,b]\) licenses term-by-term integration, and with
-uniformly convergent derivatives it licenses term-by-term differentiation.
-Power series converge uniformly on every closed subinterval of their interval
-of convergence, which is why the term-by-term rules for power series need no
-separate justification. Fourier series show the sharp edge: \(\sum \sin(nx)/n\)
-converges pointwise but not uniformly near the jump, and term-by-term
-differentiation fails there.
+A convergência uniforme em \([a,b]\) autoriza a integração termo a termo e, com
+derivadas uniformemente convergentes, autoriza a derivação termo a termo. As
+séries de potências convergem uniformemente em todo subintervalo fechado do seu
+intervalo de convergência, e é por isso que as regras termo a termo para séries
+de potências não precisam de justificativa separada. As séries de Fourier
+mostram o limite tênue: \(\sum \sin(nx)/n\) converge pontualmente, mas não
+uniformemente perto do salto, e a derivação termo a termo falha nesse ponto.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dividing by the width",
-    "section": "Dividing by the width",
+    "label": "Dividindo pela largura",
+    "section": "Dividindo pela largura",
     "subgoals": [
-      "State the average-value formula",
-      "Divide the integral by the width",
-      "Check it on a line"
+      "Enunciar a fórmula do valor médio",
+      "Dividir a integral pela largura",
+      "Verificar em uma reta"
     ]
   },
   {
-    "label": "What average means here",
-    "section": "What average means here",
+    "label": "O que média significa aqui",
+    "section": "O que média significa aqui",
     "subgoals": [
-      "Read the integral as an area",
-      "Turn area into a height",
-      "See why shape disappears"
+      "Ler a integral como uma área",
+      "Transformar área em altura",
+      "Ver por que a forma desaparece"
     ]
   },
   {
-    "label": "Using it",
-    "section": "Using it",
+    "label": "Usando isso",
+    "section": "Usando isso",
     "subgoals": [
-      "State the mean value theorem for integrals",
-      "Give it a physical reading",
-      "Say why the average is attained"
+      "Enunciar o teorema do valor médio para integrais",
+      "Dar uma leitura física",
+      "Dizer por que a média é atingida"
     ]
   }
 ]

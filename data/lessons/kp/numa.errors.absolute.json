@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two measures of error",
-    "section": "Two measures of error",
+    "label": "Duas medidas de erro",
+    "section": "Duas medidas de erro",
     "subgoals": [
-      "Subtract to form the absolute error",
-      "Divide by the size of the true value",
-      "Compare errors of different scales"
+      "Subtrair para formar o erro absoluto",
+      "Dividir pelo tamanho do valor verdadeiro",
+      "Comparar erros de escalas diferentes"
     ]
   },
   {
-    "label": "Worked: a rounded measurement",
-    "section": "Worked: a rounded measurement",
+    "label": "Resolvido: uma medida arredondada",
+    "section": "Resolvido: uma medida arredondada",
     "subgoals": [
-      "Form the absolute error",
-      "Divide by the true value",
-      "Compare two relative errors"
+      "Formar o erro absoluto",
+      "Dividir pelo valor verdadeiro",
+      "Comparar dois erros relativos"
     ]
   },
   {
-    "label": "Why relative error is the default",
-    "section": "Why relative error is the default",
+    "label": "Por que o erro relativo é o padrão",
+    "section": "Por que o erro relativo é o padrão",
     "subgoals": [
-      "Bound the relative error under rounding",
-      "Let the absolute error scale with the value",
-      "Judge accuracy relative to the data"
+      "Limitar o erro relativo sob arredondamento",
+      "Deixar o erro absoluto escalar com o valor",
+      "Julgar a precisão em relação aos dados"
     ]
   }
 ]

@@ -1,27 +1,27 @@
-# Accumulation functions
+# Funções de acumulação
 
-An accumulation function adds up a rate from a fixed starting point. The Fundamental Theorem connects it to an antiderivative.
+Uma função de acumulação soma uma taxa a partir de um ponto inicial fixo. O Teorema Fundamental a conecta a uma primitiva.
 
-## The definition
+## A definição
 
-\(F(x)=\int_a^x f(t)dt\) is the accumulated change from \(a\) to \(x\). The variable \(t\) is a dummy variable.
+\(F(x)=\int_a^x f(t)dt\) é a variação acumulada de \(a\) até \(x\). A variável \(t\) é uma variável muda.
 
-Changing the starting point changes \(F\) by a constant, so the derivative is unchanged.
+Mudar o ponto inicial altera \(F\) por uma constante, então a derivada não muda.
 
-The accumulation is signed: area below the axis counts as negative change.
+A acumulação é com sinal: área abaixo do eixo conta como variação negativa.
 
-## The derivative
+## A derivada
 
-By the Fundamental Theorem of Calculus, \(F'(x)=f(x)\). The rate of accumulation is the integrand.
+Pelo Teorema Fundamental do Cálculo, \(F'(x)=f(x)\). A taxa de acumulação é o integrando.
 
-For \(F(x)=\int_a^x 2t\,dt\), \(F'(x)=2x\).
+Para \(F(x)=\int_a^x 2t\,dt\), \(F'(x)=2x\).
 
-The derivative does not depend on the lower limit, which is why the starting point only shifts the function.
+A derivada não depende do limite inferior, e é por isso que o ponto inicial apenas desloca a função.
 
-## Solving for an endpoint
+## Resolvendo para um extremo
 
-To find \(x\) with \(F(x)=V\), first compute the antiderivative, then solve the resulting equation.
+Para encontrar \(x\) com \(F(x)=V\), primeiro calcule a primitiva e depois resolva a equação resultante.
 
-Check that the solution lies in the domain of the integrand and beyond the starting point.
+Verifique que a solução está no domínio do integrando e além do ponto inicial.
 
-A second solution may lie on the other side of the starting point, where the accumulated change is negative.
+Uma segunda solução pode estar do outro lado do ponto inicial, onde a variação acumulada é negativa.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Iterated integrals",
-    "section": "Iterated integrals",
+    "label": "Integrais iteradas",
+    "section": "Integrais iteradas",
     "subgoals": [
-      "Write the governing relation for the fubini-tonelli theorem",
-      "Substitute the given values in the iterated integrals step",
-      "Simplify and state the iterated integrals result"
+      "Escrever a relação que rege o teorema de Fubini-Tonelli",
+      "Substituir os valores dados na etapa de integrais iteradas",
+      "Simplificar e indicar o resultado das integrais iteradas"
     ]
   },
   {
-    "label": "Swapping the order",
-    "section": "Swapping the order",
+    "label": "Inversão da ordem",
+    "section": "Troca da ordem",
     "subgoals": [
-      "Write the governing relation for the fubini-tonelli theorem",
-      "Substitute the given values in the swapping the order step",
-      "Simplify and state the swapping the order result"
+      "Escrever a relação que rege o teorema de Fubini-Tonelli",
+      "Substituir os valores dados na etapa de inversão da ordem",
+      "Simplificar e indicar o resultado da inversão da ordem"
     ]
   },
   {
-    "label": "Finite grid check",
-    "section": "Finite grid check",
+    "label": "Verificação em grade finita",
+    "section": "Verificação em grade finita",
     "subgoals": [
-      "Write the governing relation for the fubini-tonelli theorem",
-      "Substitute the given values in the finite grid check step",
-      "Simplify and state the finite grid check result"
+      "Escrever a relação que rege o teorema de Fubini-Tonelli",
+      "Substituir os valores dados na etapa de verificação em grade finita",
+      "Simplificar e indicar o resultado da verificação em grade finita"
     ]
   }
 ]

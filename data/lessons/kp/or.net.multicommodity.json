@@ -1,29 +1,29 @@
 [
   {
-    "label": "Commodity variables and shared capacities",
-    "section": "Definition and notation",
+    "label": "Variáveis por commodity e capacidades compartilhadas",
+    "section": "Definição e notação",
     "subgoals": [
-      "Write per-commodity conservation equations and shared arc capacity constraints",
-      "Distinguish commodity-specific costs from common fixed arc capacities",
-      "State the demand and nonnegativity domains for each commodity flow variable"
+      "Escrever as equações de conservação por commodity e as restrições de capacidade compartilhada dos arcos",
+      "Distinguir custos específicos de cada commodity das capacidades fixas comuns dos arcos",
+      "Enunciar os domínios de demanda e de não negatividade para cada variável de fluxo de commodity"
     ]
   },
   {
-    "label": "Relaxation bounds and loss of integrality",
-    "section": "Assumptions and derivation",
+    "label": "Limites de relaxação e perda da integralidade",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the shared-arc capacity bound min of total demand and capacity",
-      "Explain how shared capacity rows destroy total unimodularity and permit fractional optima",
-      "Use Lagrangian capacity prices or path pricing to decouple commodities"
+      "Deduzir o limite de capacidade do arco compartilhado como o mínimo entre a demanda total e a capacidade",
+      "Explicar como as linhas de capacidade compartilhada destroem a unimodularidade total e permitem ótimos fracionários",
+      "Usar preços lagrangianos de capacidade ou precificação por caminho para desacoplar as commodities"
     ]
   },
   {
-    "label": "Two-commodity routing calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de roteamento com duas commodities",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute node outflow from inflow supply and demand for one commodity",
-      "Calculate total cost of a two-commodity routing from demands and unit costs",
-      "Verify feasibility of a proposed multi-commodity flow against shared arc capacity"
+      "Calcular o fluxo de saída de um nó a partir da oferta de entrada e da demanda para uma commodity",
+      "Calcular o custo total de um roteamento com duas commodities a partir das demandas e dos custos unitários",
+      "Verificar a viabilidade de um fluxo multicommodity proposto em relação à capacidade compartilhada dos arcos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ratio limit",
-    "section": "The ratio limit",
+    "label": "O limite da razão",
+    "section": "O limite da razão",
     "subgoals": [
-      "State the relation used in the ratio limit",
-      "Identify the quantities in the the ratio limit step",
-      "Carry out the the ratio limit computation"
+      "Enunciar a relação usada no limite da razão",
+      "Identificar as quantidades na etapa do limite da razão",
+      "Realizar o cálculo do limite da razão"
     ]
   },
   {
-    "label": "Leading coefficients",
-    "section": "Leading coefficients",
+    "label": "Coeficientes dominantes",
+    "section": "Coeficientes dominantes",
     "subgoals": [
-      "State the relation used in leading coefficients",
-      "Identify the quantities in the leading coefficients step",
-      "Carry out the leading coefficients computation"
+      "Enunciar a relação usada nos coeficientes dominantes",
+      "Identificar as quantidades na etapa dos coeficientes dominantes",
+      "Realizar o cálculo dos coeficientes dominantes"
     ]
   },
   {
-    "label": "Comparing growth rates",
-    "section": "Comparing growth rates",
+    "label": "Comparação de taxas de crescimento",
+    "section": "Comparando taxas de crescimento",
     "subgoals": [
-      "State the relation used in comparing growth rates",
-      "Identify the quantities in the comparing growth rates step",
-      "Carry out the comparing growth rates computation"
+      "Enunciar a relação usada na comparação de taxas de crescimento",
+      "Identificar as quantidades na etapa da comparação de taxas de crescimento",
+      "Realizar o cálculo da comparação de taxas de crescimento"
     ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": "calc.limit.concept",
-    "label": "Concept of a limit",
+    "label": "Conceito de limite",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -34,7 +34,7 @@
   },
   {
     "id": "calc.limit.numeric",
-    "label": "Estimate limits numerically",
+    "label": "Estimar limites numericamente",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -48,7 +48,7 @@
   },
   {
     "id": "calc.limit.properties",
-    "label": "Limit laws and properties",
+    "label": "Leis e propriedades dos limites",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -62,7 +62,7 @@
   },
   {
     "id": "calc.limit.infinity",
-    "label": "Limits at infinity",
+    "label": "Limites no infinito",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -77,7 +77,7 @@
   },
   {
     "id": "calc.limit.continuity",
-    "label": "Continuity and types of discontinuity",
+    "label": "Continuidade e tipos de descontinuidade",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -91,7 +91,7 @@
   },
   {
     "id": "calc.deriv.concept",
-    "label": "Derivative as slope of tangent line",
+    "label": "Derivada como coeficiente angular da reta tangente",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -106,7 +106,7 @@
   },
   {
     "id": "calc.deriv.power_rule",
-    "label": "Power rule for differentiation",
+    "label": "Regra da potência para derivação",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "polynomial",
@@ -120,7 +120,7 @@
   },
   {
     "id": "calc.deriv.sum_rule",
-    "label": "Sum and difference rules",
+    "label": "Regras da soma e da diferença",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "polynomial",
@@ -134,7 +134,7 @@
   },
   {
     "id": "calc.deriv.product_rule",
-    "label": "Product rule",
+    "label": "Regra do produto",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "expression",
@@ -148,7 +148,7 @@
   },
   {
     "id": "calc.deriv.quotient_rule",
-    "label": "Quotient rule",
+    "label": "Regra do quociente",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "expression",
@@ -162,7 +162,7 @@
   },
   {
     "id": "calc.deriv.chain_rule",
-    "label": "Chain rule",
+    "label": "Regra da cadeia",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "expression",
@@ -176,7 +176,7 @@
   },
   {
     "id": "calc.deriv.trig",
-    "label": "Derivatives of sine and cosine",
+    "label": "Derivadas do seno e do cosseno",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "expression",
@@ -195,7 +195,7 @@
   },
   {
     "id": "calc.deriv.exp_log",
-    "label": "Derivatives of e^x and ln(x)",
+    "label": "Derivadas de e^x e ln(x)",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "expression",
@@ -211,7 +211,7 @@
   },
   {
     "id": "calc.deriv.applications",
-    "label": "Applications: velocity and acceleration",
+    "label": "Aplicações: velocidade e aceleração",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -226,7 +226,7 @@
   },
   {
     "id": "calc.deriv.optimization",
-    "label": "Optimization problems",
+    "label": "Problemas de otimização",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -241,7 +241,7 @@
   },
   {
     "id": "calc.integral.indefinite",
-    "label": "Indefinite integrals and antiderivatives",
+    "label": "Integrais indefinidas e primitivas",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "expression",
@@ -255,7 +255,7 @@
   },
   {
     "id": "calc.integral.power_rule",
-    "label": "Power rule for integration",
+    "label": "Regra da potência para integração",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "expression",
@@ -269,7 +269,7 @@
   },
   {
     "id": "calc.integral.definite",
-    "label": "Definite integrals and area",
+    "label": "Integrais definidas e área",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -283,7 +283,7 @@
   },
   {
     "id": "calc.integral.ftc",
-    "label": "Fundamental Theorem of Calculus",
+    "label": "Teorema Fundamental do Cálculo",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "expression",
@@ -298,7 +298,7 @@
   },
   {
     "id": "calc.deriv.implicit",
-    "label": "Implicit differentiation",
+    "label": "Derivação implícita",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "expression",
@@ -313,7 +313,7 @@
   },
   {
     "id": "calc.deriv.related_rates",
-    "label": "Related rates",
+    "label": "Taxas relacionadas",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "expression",
@@ -328,7 +328,7 @@
   },
   {
     "id": "calc.limit.algebra",
-    "label": "Algebra of limits",
+    "label": "Álgebra dos limites",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -342,7 +342,7 @@
   },
   {
     "id": "calc.limit.squeeze",
-    "label": "Squeeze theorem",
+    "label": "Teorema do confronto",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -356,7 +356,7 @@
   },
   {
     "id": "calc.limit.asymptotes",
-    "label": "Asymptotes of functions",
+    "label": "Assíntotas de funções",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -370,7 +370,7 @@
   },
   {
     "id": "calc.limit.indeterminate",
-    "label": "Indeterminate forms of limits",
+    "label": "Formas indeterminadas de limites",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -384,7 +384,7 @@
   },
   {
     "id": "calc.limit.little_o",
-    "label": "Little-o notation",
+    "label": "Notação o pequeno",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -398,7 +398,7 @@
   },
   {
     "id": "calc.limit.big_o",
-    "label": "Big O notation",
+    "label": "Notação O grande",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -412,7 +412,7 @@
   },
   {
     "id": "calc.limit.lhopital",
-    "label": "L'Hopital's rule",
+    "label": "Regra de L'Hôpital",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -427,7 +427,7 @@
   },
   {
     "id": "calc.limit.weierstrass",
-    "label": "Weierstrass extreme value theorem",
+    "label": "Teorema de Weierstrass",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -441,7 +441,7 @@
   },
   {
     "id": "calc.limit.discontinuity",
-    "label": "Types of discontinuities",
+    "label": "Tipos de descontinuidades",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -455,7 +455,7 @@
   },
   {
     "id": "calc.deriv.difference_quotient",
-    "label": "Difference quotient",
+    "label": "Quociente de diferenças",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -469,7 +469,7 @@
   },
   {
     "id": "calc.deriv.differential",
-    "label": "Differential of a function",
+    "label": "Diferencial de uma função",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -483,7 +483,7 @@
   },
   {
     "id": "calc.deriv.non_differentiability",
-    "label": "Points of non-differentiability",
+    "label": "Pontos de não diferenciabilidade",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -497,7 +497,7 @@
   },
   {
     "id": "calc.deriv.rolle",
-    "label": "Rolle's theorem",
+    "label": "Teorema de Rolle",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -512,7 +512,7 @@
   },
   {
     "id": "calc.deriv.mvt",
-    "label": "Mean value theorem (Lagrange)",
+    "label": "Teorema do Valor Médio (Lagrange)",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -526,7 +526,7 @@
   },
   {
     "id": "calc.deriv.cauchy_mvt",
-    "label": "Cauchy's mean value theorem",
+    "label": "Teorema do Valor Médio de Cauchy",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -540,7 +540,7 @@
   },
   {
     "id": "calc.deriv.fermat",
-    "label": "Fermat's theorem on stationary points",
+    "label": "Teorema de Fermat sobre pontos estacionários",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -554,7 +554,7 @@
   },
   {
     "id": "calc.deriv.convexity",
-    "label": "Convexity and concavity of functions",
+    "label": "Convexidade e concavidade de funções",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -568,7 +568,7 @@
   },
   {
     "id": "calc.seq.concept",
-    "label": "Sequences: definition and notation",
+    "label": "Sequências: definição e notação",
     "domain": "calc1",
     "subdomain": "calculus.sequences",
     "grading_type": "tuple",
@@ -582,7 +582,7 @@
   },
   {
     "id": "calc.seq.convergence",
-    "label": "Convergent and divergent sequences",
+    "label": "Sequências convergentes e divergentes",
     "domain": "calc1",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -596,7 +596,7 @@
   },
   {
     "id": "calc.deriv.trig_other",
-    "label": "Derivatives of tangent, secant, cosecant, cotangent",
+    "label": "Derivadas da tangente, secante, cossecante e cotangente",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -610,7 +610,7 @@
   },
   {
     "id": "calc.deriv.inverse_trig",
-    "label": "Derivatives of inverse trigonometric functions",
+    "label": "Derivadas das funções trigonométricas inversas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -624,7 +624,7 @@
   },
   {
     "id": "calc.deriv.general_exp",
-    "label": "Derivatives of exponential functions with general base",
+    "label": "Derivadas de funções exponenciais de base geral",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -638,7 +638,7 @@
   },
   {
     "id": "calc.deriv.log_diff",
-    "label": "Logarithmic differentiation",
+    "label": "Derivação logarítmica",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -653,7 +653,7 @@
   },
   {
     "id": "calc.deriv.higher_order",
-    "label": "Higher-order derivatives",
+    "label": "Derivadas de ordem superior",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -667,7 +667,7 @@
   },
   {
     "id": "calc.deriv.inverse_func",
-    "label": "Derivatives of inverse functions",
+    "label": "Derivadas de funções inversas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -681,7 +681,7 @@
   },
   {
     "id": "calc.deriv.critical_points",
-    "label": "Critical points and the first derivative test",
+    "label": "Pontos críticos e teste da primeira derivada",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -695,7 +695,7 @@
   },
   {
     "id": "calc.deriv.second_test",
-    "label": "Second derivative test for local extrema",
+    "label": "Teste da segunda derivada para extremos locais",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -709,7 +709,7 @@
   },
   {
     "id": "calc.deriv.inflection",
-    "label": "Inflection points of functions",
+    "label": "Pontos de inflexão de funções",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -723,7 +723,7 @@
   },
   {
     "id": "calc.deriv.global_extrema",
-    "label": "Global maxima and minima on closed intervals",
+    "label": "Máximos e mínimos globais em intervalos fechados",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -738,7 +738,7 @@
   },
   {
     "id": "calc.deriv.curve_sketch",
-    "label": "Curve sketching with derivatives and asymptotes",
+    "label": "Esboço de gráficos com derivadas e assíntotas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -753,7 +753,7 @@
   },
   {
     "id": "calc.deriv.tangent_line",
-    "label": "Equation of the tangent line",
+    "label": "Equação da reta tangente",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -767,7 +767,7 @@
   },
   {
     "id": "calc.deriv.linear_approx",
-    "label": "Linear approximation of functions",
+    "label": "Aproximação linear de funções",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -781,7 +781,7 @@
   },
   {
     "id": "calc.deriv.newton",
-    "label": "Newton's method for approximating roots",
+    "label": "Método de Newton para aproximar raízes",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -795,7 +795,7 @@
   },
   {
     "id": "calc.deriv.error_prop",
-    "label": "Error propagation with differentials",
+    "label": "Propagação de erro com diferenciais",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -809,7 +809,7 @@
   },
   {
     "id": "calc.deriv.implicit_second",
-    "label": "Second derivatives of implicit functions",
+    "label": "Derivadas segundas de funções implícitas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -824,7 +824,7 @@
   },
   {
     "id": "calc.deriv.chain_power",
-    "label": "Derivatives of composite power functions f(x)^g(x)",
+    "label": "Derivadas de funções potência compostas f(x)^g(x)",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -839,7 +839,7 @@
   },
   {
     "id": "calc.deriv.diff_continuity",
-    "label": "Differentiability implies continuity",
+    "label": "Diferenciabilidade implica continuidade",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "symbolic",
@@ -853,7 +853,7 @@
   },
   {
     "id": "calc.limit.epsilon_delta",
-    "label": "Epsilon-delta definition of a limit",
+    "label": "Definição épsilon-delta de limite",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -867,7 +867,7 @@
   },
   {
     "id": "calc.limit.one_sided",
-    "label": "One-sided limits",
+    "label": "Limites laterais",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -881,7 +881,7 @@
   },
   {
     "id": "calc.limit.infinite",
-    "label": "Infinite limits and vertical asymptotes",
+    "label": "Limites infinitos e assíntotas verticais",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -895,7 +895,7 @@
   },
   {
     "id": "calc.limit.sine_limit",
-    "label": "Fundamental trigonometric limit sin(x)/x",
+    "label": "Limite fundamental trigonométrico sen(x)/x",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -909,7 +909,7 @@
   },
   {
     "id": "calc.limit.exp_limit",
-    "label": "Fundamental exponential limit",
+    "label": "Limite fundamental exponencial",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "symbolic",
@@ -923,7 +923,7 @@
   },
   {
     "id": "calc.vec.parametric_derivative",
-    "label": "The derivative of a parametrised curve",
+    "label": "A derivada de uma curva parametrizada",
     "domain": "calc1",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -937,7 +937,7 @@
   },
   {
     "id": "calc.deriv.hyperbolic",
-    "label": "Derivatives of hyperbolic functions",
+    "label": "Derivadas de funções hiperbólicas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "expression",
@@ -952,7 +952,7 @@
   },
   {
     "id": "calc.deriv.parametric_second",
-    "label": "The second derivative of a parametric curve",
+    "label": "A segunda derivada de uma curva paramétrica",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -967,7 +967,7 @@
   },
   {
     "id": "calc.deriv.finite_difference",
-    "label": "Finite differences",
+    "label": "Diferenças finitas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -982,7 +982,7 @@
   },
   {
     "id": "calc.limit.intermediate_value",
-    "label": "Intermediate value theorem applications",
+    "label": "Aplicações do teorema do valor intermediário",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -996,7 +996,7 @@
   },
   {
     "id": "calc.limit.limsup",
-    "label": "Limit superior and inferior",
+    "label": "Limite superior e inferior",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1010,7 +1010,7 @@
   },
   {
     "id": "calc.limit.oscillation",
-    "label": "Oscillation of a function",
+    "label": "Oscilação de uma função",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1024,7 +1024,7 @@
   },
   {
     "id": "calc.deriv.inverse_hyperbolic",
-    "label": "Derivatives of inverse hyperbolic functions",
+    "label": "Derivadas de funções hiperbólicas inversas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1038,7 +1038,7 @@
   },
   {
     "id": "calc.deriv.mvt_applications",
-    "label": "Mean value theorem applications",
+    "label": "Aplicações do teorema do valor médio",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1052,7 +1052,7 @@
   },
   {
     "id": "calc.deriv.newton_convergence",
-    "label": "Convergence of Newton's method",
+    "label": "Convergência do método de Newton",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1066,7 +1066,7 @@
   },
   {
     "id": "calc.deriv.convex_jensen",
-    "label": "Convexity and Jensen's inequality",
+    "label": "Convexidade e desigualdade de Jensen",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1080,7 +1080,7 @@
   },
   {
     "id": "calc.deriv.marginal_analysis",
-    "label": "Marginal analysis",
+    "label": "Análise marginal",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1094,7 +1094,7 @@
   },
   {
     "id": "calc.deriv.epsilon_delta_deriv",
-    "label": "Epsilon-delta definition of the derivative",
+    "label": "Definição épsilon-delta da derivada",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1108,7 +1108,7 @@
   },
   {
     "id": "calc.integral.riemann_sums",
-    "label": "Riemann sums",
+    "label": "Somas de Riemann",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1123,7 +1123,7 @@
   },
   {
     "id": "calc.integral.properties",
-    "label": "Properties of definite integrals",
+    "label": "Propriedades das integrais definidas",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "calc.deriv.definition",
-    "label": "The derivative as a limit",
+    "label": "A derivada como limite",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "calc.integral.initial_value",
-    "label": "Initial value problems for antiderivatives",
+    "label": "Problemas de valor inicial para primitivas",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1168,7 +1168,7 @@
   },
   {
     "id": "calc.deriv.rate",
-    "label": "Average and instantaneous rates of change",
+    "label": "Taxas de variação média e instantânea",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1183,7 +1183,7 @@
   },
   {
     "id": "calc.deriv.graph_reading",
-    "label": "Reading derivatives from a graph",
+    "label": "Leitura de derivadas a partir de um gráfico",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1198,7 +1198,7 @@
   },
   {
     "id": "calc.integral.symmetry",
-    "label": "Symmetry and definite integrals",
+    "label": "Simetria e integrais definidas",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1213,7 +1213,7 @@
   },
   {
     "id": "calc.limit.trig",
-    "label": "Trigonometric limits",
+    "label": "Limites trigonométricos",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1228,7 +1228,7 @@
   },
   {
     "id": "calc.limit.piecewise",
-    "label": "Limits of piecewise functions",
+    "label": "Limites de funções definidas por partes",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1242,7 +1242,7 @@
   },
   {
     "id": "calc.limit.continuity_interval",
-    "label": "Intervals of continuity",
+    "label": "Intervalos de continuidade",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1256,7 +1256,7 @@
   },
   {
     "id": "calc.limit.conjugate",
-    "label": "Limits by conjugates",
+    "label": "Limites por conjugados",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1270,7 +1270,7 @@
   },
   {
     "id": "calc.limit.complex_fraction",
-    "label": "Limits of complex fractions",
+    "label": "Limites de frações complexas",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1284,7 +1284,7 @@
   },
   {
     "id": "calc.limit.absolute_value",
-    "label": "Limits with absolute values",
+    "label": "Limites com valores absolutos",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1298,7 +1298,7 @@
   },
   {
     "id": "calc.deriv.normal_line",
-    "label": "Slopes of normal lines",
+    "label": "Coeficientes angulares de retas normais",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1312,7 +1312,7 @@
   },
   {
     "id": "calc.deriv.piecewise",
-    "label": "Derivatives of piecewise functions",
+    "label": "Derivadas de funções definidas por partes",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1326,7 +1326,7 @@
   },
   {
     "id": "calc.deriv.optimization_fence",
-    "label": "Optimization: fencing",
+    "label": "Otimização: cercas",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1340,7 +1340,7 @@
   },
   {
     "id": "calc.deriv.optimization_revenue",
-    "label": "Optimization: revenue",
+    "label": "Otimização: receita",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1354,7 +1354,7 @@
   },
   {
     "id": "calc.deriv.related_rates_ladder",
-    "label": "Related rates: sliding ladder",
+    "label": "Taxas relacionadas: escada deslizante",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1368,7 +1368,7 @@
   },
   {
     "id": "calc.deriv.related_rates_cone",
-    "label": "Related rates: conical tank",
+    "label": "Taxas relacionadas: tanque cônico",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1382,7 +1382,7 @@
   },
   {
     "id": "calc.integral.total_distance",
-    "label": "Total distance from velocity",
+    "label": "Distância total a partir da velocidade",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1396,7 +1396,7 @@
   },
   {
     "id": "calc.integral.piecewise",
-    "label": "Integrals of piecewise functions",
+    "label": "Integrais de funções definidas por partes",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1410,7 +1410,7 @@
   },
   {
     "id": "calc.integral.absolute_value",
-    "label": "Integrals of absolute values",
+    "label": "Integrais de valores absolutos",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1424,7 +1424,7 @@
   },
   {
     "id": "calc.integral.accumulation",
-    "label": "Accumulation functions",
+    "label": "Funções de acumulação",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1438,7 +1438,7 @@
   },
   {
     "id": "calc.integral.motion",
-    "label": "Motion problems with integrals",
+    "label": "Problemas de movimento com integrais",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1452,7 +1452,7 @@
   },
   {
     "id": "calc.limit.asymptotic_equivalence",
-    "label": "Asymptotic equivalence",
+    "label": "Equivalência assintótica",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1467,7 +1467,7 @@
   },
   {
     "id": "calc.deriv.elasticity",
-    "label": "Elasticity of demand",
+    "label": "Elasticidade da demanda",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1482,7 +1482,7 @@
   },
   {
     "id": "calc.integral.leibniz",
-    "label": "Differentiation under the integral sign",
+    "label": "Diferenciação sob o sinal da integral",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1497,7 +1497,7 @@
   },
   {
     "id": "calc.limit.continuity_composition",
-    "label": "Continuity of composite functions",
+    "label": "Continuidade de funções compostas",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1511,7 +1511,7 @@
   },
   {
     "id": "calc.limit.continuity_inverse",
-    "label": "Continuity of inverse functions",
+    "label": "Continuidade de funções inversas",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1525,7 +1525,7 @@
   },
   {
     "id": "calc.limit.continuity_extension",
-    "label": "Removable discontinuities and continuous extensions",
+    "label": "Descontinuidades removíveis e extensões contínuas",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1540,7 +1540,7 @@
   },
   {
     "id": "calc.deriv.absolute",
-    "label": "Derivatives of absolute value functions",
+    "label": "Derivadas de funções com valor absoluto",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1555,7 +1555,7 @@
   },
   {
     "id": "calc.deriv.floor",
-    "label": "Derivatives of floor and ceiling functions",
+    "label": "Derivadas das funções piso e teto",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1570,7 +1570,7 @@
   },
   {
     "id": "calc.deriv.sign",
-    "label": "Derivatives of sign functions",
+    "label": "Derivadas de funções sinal",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1584,7 +1584,7 @@
   },
   {
     "id": "calc.deriv.related_rates_shadow",
-    "label": "Related rates: shadow length",
+    "label": "Taxas relacionadas: comprimento da sombra",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1598,7 +1598,7 @@
   },
   {
     "id": "calc.deriv.related_rates_angle",
-    "label": "Related rates: angle of elevation",
+    "label": "Taxas relacionadas: ângulo de elevação",
     "domain": "calc1",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1613,7 +1613,7 @@
   },
   {
     "id": "calc.deriv.optimization_distance",
-    "label": "Optimization: closest point",
+    "label": "Otimização: ponto mais próximo",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1627,7 +1627,7 @@
   },
   {
     "id": "calc.deriv.optimization_cylinder",
-    "label": "Optimization: cylinder dimensions",
+    "label": "Otimização: dimensões de um cilindro",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1641,7 +1641,7 @@
   },
   {
     "id": "calc.integral.floor",
-    "label": "Integrals of floor functions",
+    "label": "Integrais de funções piso",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1656,7 +1656,7 @@
   },
   {
     "id": "calc.deriv.reciprocal",
-    "label": "The reciprocal rule",
+    "label": "A regra do inverso",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1675,7 +1675,7 @@
   },
   {
     "id": "calc.deriv.leibniz_rule",
-    "label": "The Leibniz rule for higher derivatives",
+    "label": "A regra de Leibniz para derivadas de ordem superior",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1694,7 +1694,7 @@
   },
   {
     "id": "calc.deriv.linear_error",
-    "label": "The error in linear approximation",
+    "label": "O erro na aproximação linear",
     "domain": "calc1",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -1713,7 +1713,7 @@
   },
   {
     "id": "calc.limit.stolz",
-    "label": "The Stolz-Cesaro theorem",
+    "label": "O teorema de Stolz-Cesàro",
     "domain": "calc1",
     "subdomain": "calculus.limits",
     "grading_type": "numeric",
@@ -1732,7 +1732,7 @@
   },
   {
     "id": "calc.seq.recursive",
-    "label": "Limits of recursive sequences",
+    "label": "Limites de sequências recorrentes",
     "domain": "calc1",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -1751,7 +1751,7 @@
   },
   {
     "id": "calc.integral.periodic",
-    "label": "Integrals of periodic functions",
+    "label": "Integrais de funções periódicas",
     "domain": "calc1",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",

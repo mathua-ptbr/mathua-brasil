@@ -1,43 +1,43 @@
-# Uniform quantization and differential entropy limit
+# Quantização uniforme e limite da entropia diferencial
 
-Quantizing a continuous variable to a discrete grid produces a discrete entropy that grows as the grid gets finer. The growth rate is exactly $-\log_2\Delta$, which links differential entropy to discrete coding rates and quantizer distortion.
+Quantizar uma variável contínua em uma grade discreta produz uma entropia discreta que cresce à medida que a grade se torna mais fina. A taxa de crescimento é exatamente $-\log_2\Delta$, o que liga a entropia diferencial às taxas de codificação discreta e à distorção do quantizador.
 
-## Uniform quantization and the differential entropy limit
+## Quantização uniforme e o limite da entropia diferencial
 
-A uniform scalar quantizer with step size $\Delta>0$ partitions the real line into intervals $[k\Delta,(k+1)\Delta)$ and represents each interval by one reconstruction value. The quantized variable $X^{\Delta}$ has probability masses $p_k=\int_{k\Delta}^{(k+1)\Delta}f(x)\,dx$. For a density $f$ that is Riemann integrable on its support the Riemann sum identity gives
+Um quantizador escalar uniforme com passo $\Delta>0$ particiona a reta real em intervalos $[k\Delta,(k+1)\Delta)$ e representa cada intervalo por um valor de reconstrução. A variável quantizada $X^{\Delta}$ tem massas de probabilidade $p_k=\int_{k\Delta}^{(k+1)\Delta}f(x)\,dx$. Para uma densidade $f$ que é integrável à Riemann em seu suporte, a identidade da soma de Riemann fornece
 $$H(X^{\Delta})+\log_2\Delta\longrightarrow h(X)$$
-as $\Delta\to 0$ provided the entropy integral converges. Equivalently $H(X^{\Delta})\approx h(X)-\log_2\Delta$ for small step size.
+quando $\Delta\to 0$, desde que a integral da entropia convirja. Equivalentemente, $H(X^{\Delta})\approx h(X)-\log_2\Delta$ para passo pequeno.
 
-## Quantizer error and step size
+## Erro do quantizador e tamanho do passo
 
-If the reconstruction value is the midpoint of each bin and the source density is smooth over a bin, the quantization error $e=X-X^{\Delta}$ is approximately uniform on $[-\Delta/2,\Delta/2]$. Its mean is zero and its mean squared error is
+Se o valor de reconstrução é o ponto médio de cada célula e a densidade da fonte é suave em uma célula, o erro de quantização $e=X-X^{\Delta}$ é aproximadamente uniforme em $[-\Delta/2,\Delta/2]$. Sua média é zero e seu erro quadrático médio é
 $$\mathbb E[e^2]\approx\frac1{\Delta}\int_{-\Delta/2}^{\Delta/2}t^2\,dt=\frac{\Delta^2}{12}.$$
-This high-resolution approximation improves as the number of levels increases. For a source with bounded range $R$ and $N$ equal bins the step is $\Delta=R/N$ and the distortion scales as $R^2/(12N^2)$.
+Essa aproximação de alta resolução melhora à medida que o número de níveis aumenta. Para uma fonte com faixa limitada $R$ e $N$ células iguais, o passo é $\Delta=R/N$ e a distorção escala como $R^2/(12N^2)$.
 
-## Rate and resolution of scalar quantizers
+## Taxa e resolução de quantizadores escalares
 
-A uniform quantizer with $N$ reconstruction levels carries at most $\log_2 N$ bits per sample if the level is encoded with a fixed-length prefix code. Increasing resolution by one bit doubles $N$ and halves $\Delta$, reducing distortion by a factor of four or about 6.02 dB. The high-resolution approximation $H(X^{\Delta})\approx h(X)+\log_2(1/\Delta)$ says that finer grids have larger discrete entropy because the same continuous uncertainty is spread over more cells.
+Um quantizador uniforme com $N$ níveis de reconstrução carrega no máximo $\log_2 N$ bits por amostra se o nível for codificado com um código de prefixo de comprimento fixo. Aumentar a resolução em um bit dobra $N$ e reduz $\Delta$ pela metade, reduzindo a distorção por um fator de quatro, ou cerca de 6,02 dB. A aproximação de alta resolução $H(X^{\Delta})\approx h(X)+\log_2(1/\Delta)$ diz que grades mais finas têm entropia discreta maior porque a mesma incerteza contínua é distribuída por mais células.
 
-## Derivation
+## Dedução
 
-A uniform quantizer with step $\Delta$ maps the density $f$ to masses $p_k=\int_{k\Delta}^{(k+1)\Delta}f(x)\,dx$. For small $\Delta$, $p_k\approx f(x_k)\Delta$, so
+Um quantizador uniforme com passo $\Delta$ mapeia a densidade $f$ para as massas $p_k=\int_{k\Delta}^{(k+1)\Delta}f(x)\,dx$. Para $\Delta$ pequeno, $p_k\approx f(x_k)\Delta$, logo
 $$H(X^{\Delta})=-\sum_k p_k\log_2 p_k\approx-\sum_k f(x_k)\Delta\log_2(f(x_k)\Delta)\longrightarrow h(X)+\log_2\frac1\Delta.$$
-With midpoint reconstruction the error is approximately uniform on $[-\Delta/2,\Delta/2]$, so $\mathbb E[e^2]\approx\Delta^2/12$; $N$ bins on a range $R$ give $\Delta=R/N$ and distortion $R^2/(12N^2)$.
+Com reconstrução pelo ponto médio, o erro é aproximadamente uniforme em $[-\Delta/2,\Delta/2]$, então $\mathbb E[e^2]\approx\Delta^2/12$; $N$ células em uma faixa $R$ dão $\Delta=R/N$ e distorção $R^2/(12N^2)$.
 
-## Worked example
+## Exemplo resolvido
 
-Let a continuous source have differential entropy $h(X)=6$ bits and be quantized with step $\Delta=2^{-3}=1/8$. The approximation gives
+Seja uma fonte contínua com entropia diferencial $h(X)=6$ bits, quantizada com passo $\Delta=2^{-3}=1/8$. A aproximação fornece
 $$H(X^{\Delta})\approx h(X)+\log_2\frac1{\Delta}=6+\log_2 8=6+3=9\text{ bits}.$$
-The quantization error for a mid-point uniform quantizer with this step has mean squared error $\Delta^2/12=(1/64)/12=1/768\approx 0.001302$. A quantizer with $N=256$ levels has binary rate $\log_2 256=8$ bits per sample. If the source range is $R=4$ and $N=256$, the step is $4/256=1/64=0.015625$ and the high-resolution distortion is $(1/64)^2/12\approx 0.0000203$.
+O erro de quantização para um quantizador uniforme com reconstrução pelo ponto médio e esse passo tem erro quadrático médio $\Delta^2/12=(1/64)/12=1/768\approx 0,001302$. Um quantizador com $N=256$ níveis tem taxa binária $\log_2 256=8$ bits por amostra. Se a faixa da fonte é $R=4$ e $N=256$, o passo é $4/256=1/64=0,015625$ e a distorção de alta resolução é $(1/64)^2/12\approx 0,0000203$.
 
-## Counterexample
+## Contraexemplo
 
-The approximation $H(X^{\Delta})\approx h(X)-\log_2\Delta$ fails for coarse grids. Let $X$ be uniform on $[0,1]$, so $h(X)=0$ bits, and choose $\Delta=2$. The grid has at most one occupied bin, so $H(X^{\Delta})=0$ bits, whereas the formula would predict $h-\log_2 2=-1$ bit, which is impossible for a discrete entropy. The asymptotic identity requires $\Delta$ small relative to the scale over which the density varies and the entropy integral finite.
+A aproximação $H(X^{\Delta})\approx h(X)-\log_2\Delta$ falha para grades grosseiras. Seja $X$ uniforme em $[0,1]$, de modo que $h(X)=0$ bits, e escolha $\Delta=2$. A grade tem no máximo uma célula ocupada, então $H(X^{\Delta})=0$ bits, enquanto a fórmula preveria $h-\log_2 2=-1$ bit, o que é impossível para uma entropia discreta. A identidade assintótica exige que $\Delta$ seja pequeno em relação à escala na qual a densidade varia e que a integral da entropia seja finita.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to reverse the sign and claim that finer quantization decreases discrete entropy because the differential entropy is fixed. In fact smaller $\Delta$ increases $H(X^{\Delta})$ roughly like $\log_2(1/\Delta)$ while the quantization error decreases quadratically in $\Delta$. Another error is to use the high-resolution MSE formula for coarse quantizers with large overload or granular error.
+Um erro comum é inverter o sinal e afirmar que uma quantização mais fina diminui a entropia discreta porque a entropia diferencial é fixa. Na verdade, um $\Delta$ menor aumenta $H(X^{\Delta})$ aproximadamente como $\log_2(1/\Delta)$, enquanto o erro de quantização diminui quadraticamente em $\Delta$. Outro erro é usar a fórmula do erro quadrático médio de alta resolução para quantizadores grosseiros com grande erro de sobrecarga ou granularidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on differential entropy and leads to rate-distortion theory, scalar quantizer design and the discrete approximation of continuous sources.
+Esta aula se baseia na entropia diferencial e leva à teoria da taxa-distorção, ao projeto de quantizadores escalares e à aproximação discreta de fontes contínuas.

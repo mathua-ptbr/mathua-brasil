@@ -1,41 +1,41 @@
-# Minimum-cost network flow and total unimodularity
+# Fluxo de custo mínimo em redes e unimodularidade total
 
-Routing supply to demand at minimum cost forces every intermediate node to balance what arrives with what leaves. A minimum-cost network flow model represents this as a linear program on a directed graph whose constraint matrix has one row per node and one column per arc. The special structure of that node-arc incidence matrix makes the constraint matrix totally unimodular, so every vertex of the feasible polytope is integral whenever supplies, demands and capacities are integers.
+Encaminhar oferta para atender à demanda com custo mínimo obriga cada nó intermediário a equilibrar o que chega com o que sai. Um modelo de fluxo de custo mínimo em redes representa isso como um programa linear sobre um grafo direcionado cuja matriz de restrições tem uma linha por nó e uma coluna por arco. A estrutura especial dessa matriz de incidência nó-arco torna a matriz de restrições totalmente unimodular, de modo que todo vértice do politopo viável é inteiro sempre que ofertas, demandas e capacidades forem inteiras.
 
-## Definition and notation
+## Definição e notação
 
-Let $G = (V, A)$ be a finite directed graph with arc capacities $u_{ij} \ge 0$ and unit costs $c_{ij} \in \mathbb{R}$ for each arc $(i,j) \in A$. Each node $v \in V$ has a supply $b_v \in \mathbb{Z}$; positive $b_v$ means the node produces flow and negative $b_v$ means it consumes flow, with $\sum_{v \in V} b_v = 0$. A feasible flow is a vector $x \in \mathbb{R}^{|A|}$ satisfying flow conservation
-$$\sum_{(i,j) \in A} x_{ij} - \sum_{(j,i) \in A} x_{ji} = b_i \quad \text{for every } i \in V,$$
-together with bounds $0 \le x_{ij} \le u_{ij}$ for every arc. The objective is to minimize total cost $\sum_{(i,j) \in A} c_{ij} x_{ij}$.
+Seja $G = (V, A)$ um grafo direcionado finito com capacidades de arco $u_{ij} \ge 0$ e custos unitários $c_{ij} \in \mathbb{R}$ para cada arco $(i,j) \in A$. Cada nó $v \in V$ tem uma oferta $b_v \in \mathbb{Z}$; $b_v$ positivo significa que o nó produz fluxo e $b_v$ negativo significa que ele consome fluxo, com $\sum_{v \in V} b_v = 0$. Um fluxo viável é um vetor $x \in \mathbb{R}^{|A|}$ que satisfaz a conservação de fluxo
+$$\sum_{(i,j) \in A} x_{ij} - \sum_{(j,i) \in A} x_{ji} = b_i \quad \text{para todo } i \in V,$$
+juntamente com as cotas $0 \le x_{ij} \le u_{ij}$ para cada arco. O objetivo é minimizar o custo total $\sum_{(i,j) \in A} c_{ij} x_{ij}$.
 
-The node-arc incidence matrix $N$ has rows indexed by nodes and columns indexed by arcs, with entry $+1$ at the tail and $-1$ at the head of each arc. A matrix is totally unimodular when every square submatrix has determinant 0, 1 or $-1$. Because each column of $N$ has exactly one $+1$ and one $-1$, $N$ is totally unimodular.
+A matriz de incidência nó-arco $N$ tem linhas indexadas pelos nós e colunas indexadas pelos arcos, com entrada $+1$ na cauda e $-1$ na cabeça de cada arco. Uma matriz é totalmente unimodular quando toda submatriz quadrada tem determinante 0, 1 ou $-1$. Como cada coluna de $N$ tem exatamente um $+1$ e um $-1$, $N$ é totalmente unimodular.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The integrality guarantee assumes finite capacities, a feasible flow, integer supplies and demands and a pure network constraint matrix. It does not require integer costs, because integrality of an optimal basic solution depends on the right-hand side $b$ and bound matrix, not on the objective coefficients.
+A garantia de integralidade pressupõe capacidades finitas, um fluxo viável, ofertas e demandas inteiras e uma matriz de restrições de rede pura. Ela não exige custos inteiros, pois a integralidade de uma solução básica ótima depende do lado direito $b$ e da matriz de cotas, e não dos coeficientes da função objetivo.
 
-The total unimodularity proof proceeds by induction on the size of a square submatrix of $N$. Any submatrix with a zero column has determinant zero. Otherwise choose a column with a single nonzero entry; its value is $+1$ or $-1$, so expanding along that column reduces the determinant to the determinant of a smaller network submatrix up to sign. A submatrix whose columns all have two nonzeros either contains a cycle, in which case the columns are linearly dependent and the determinant is zero or can be reduced after deleting a row because each column sums to zero in the full matrix. Repeating this argument leaves only 0, $+1$ or $-1$.
+A prova da unimodularidade total procede por indução sobre o tamanho de uma submatriz quadrada de $N$. Qualquer submatriz com uma coluna nula tem determinante zero. Caso contrário, escolha uma coluna com uma única entrada não nula; seu valor é $+1$ ou $-1$, de modo que expandir ao longo dessa coluna reduz o determinante ao determinante de uma submatriz de rede menor, a menos do sinal. Uma submatriz cujas colunas têm todas dois elementos não nulos ou contém um ciclo, caso em que as colunas são linearmente dependentes e o determinante é zero, ou pode ser reduzida após eliminar uma linha, pois cada coluna soma zero na matriz completa. Repetindo esse argumento, restam apenas 0, $+1$ ou $-1$.
 
-By Cramer's rule, every basic feasible solution solves $N_B x_B = b$. Since $N_B$ is unimodular, $x_B = N_B^{-1} b$ is an integer vector when $b$ is integer. Therefore solving the linear programming relaxation with the simplex or network simplex method returns an integer optimal flow and no branch-and-bound is needed.
+Pela regra de Cramer, toda solução básica viável resolve $N_B x_B = b$. Como $N_B$ é unimodular, $x_B = N_B^{-1} b$ é um vetor inteiro quando $b$ é inteiro. Portanto, resolver a relaxação de programação linear com o método simplex ou o método simplex de rede retorna um fluxo ótimo inteiro e nenhum branch-and-bound é necessário.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-The cycle-canceling and network simplex algorithms keep a feasible flow and improve it through residual cycles. Build the residual network with forward residual capacity $u_{ij} - x_{ij}$ at cost $c_{ij}$ and backward residual capacity $x_{ij}$ at cost $-c_{ij}$. A negative-cost residual cycle strictly reduces cost. In network simplex, maintain a spanning-tree basis, compute node potentials from tree reduced costs and pivot along an entering arc cycle when a nonbasic arc has negative reduced cost.
+Os algoritmos de cancelamento de ciclos e simplex de rede mantêm um fluxo viável e o melhoram por meio de ciclos residuais. Construa a rede residual com capacidade residual direta $u_{ij} - x_{ij}$ ao custo $c_{ij}$ e capacidade residual reversa $x_{ij}$ ao custo $-c_{ij}$. Um ciclo residual de custo negativo reduz estritamente o custo. No simplex de rede, mantenha uma base de árvore geradora, calcule os potenciais dos nós a partir dos custos reduzidos da árvore e faça o pivô ao longo do ciclo do arco que entra quando um arco não básico tem custo reduzido negativo.
 
-Worked example. Two parallel arcs connect source $s$ to sink $t$. Arc A has capacity 6 and unit cost 2, while arc B has capacity 8 and unit cost 5. The supply at $s$ is 10 units. Since A is cheaper, send 6 units on A and the remaining 4 units on B. Total cost is
+Exemplo resolvido. Dois arcos paralelos conectam a fonte $s$ ao sumidouro $t$. O arco A tem capacidade 6 e custo unitário 2, enquanto o arco B tem capacidade 8 e custo unitário 5. A oferta em $s$ é de 10 unidades. Como A é mais barato, envie 6 unidades por A e as 4 unidades restantes por B. O custo total é
 $$6 \times 2 + 4 \times 5 = 12 + 20 = 32.$$
-The flow on each arc lies within its bounds and conservation holds at $s$ and $t$. If unit costs were reversed, the same fill-cheapest-first logic would send 8 units on the cheaper arc before using the remaining 2 on the expensive one.
+O fluxo em cada arco está dentro de suas cotas e a conservação vale em $s$ e $t$. Se os custos unitários fossem invertidos, a mesma lógica de preencher primeiro o mais barato enviaria 8 unidades pelo arco mais barato antes de usar as 2 restantes no arco caro.
 
-## Counterexample
+## Contraexemplo
 
-Total unimodularity is a property of the constraint matrix, not of network language in prose. Suppose a planner adds an unrelated side constraint $x_1 + x_2 \le 1$ where both variables are network arcs sharing the same tail. The augmented matrix now has a row with two $+1$ entries and its square submatrix can have determinant 2. The resulting LP can have a fractional vertex even with integer data, so rounding an LP solution is no longer unnecessary or safe. Another failure occurs when capacities are missing and an unbounded negative-cost cycle sends cost to $-\infty$.
+A unimodularidade total é uma propriedade da matriz de restrições, não da linguagem de rede em prosa. Suponha que um planejador adicione uma restrição lateral não relacionada $x_1 + x_2 \le 1$, em que ambas as variáveis são arcos de rede que compartilham a mesma cauda. A matriz aumentada passa a ter uma linha com dois elementos $+1$ e sua submatriz quadrada pode ter determinante 2. O programa linear resultante pode ter um vértice fracionário mesmo com dados inteiros, de modo que arredondar uma solução do programa linear deixa de ser desnecessário ou seguro. Outra falha ocorre quando faltam capacidades e um ciclo de custo negativo ilimitado leva o custo a $-\infty$.
 
-## Common mistakes
+## Erros comuns
 
-A common mistake is solving a multi-commodity model with one flow variable per arc and assuming the single-commodity integrality theorem still applies. With several commodities, each shared capacity constraint couples columns from different commodities, the matrix loses total unimodularity and fractional optima can appear.
+Um erro comum é resolver um modelo multi-commodity com uma variável de fluxo por arco e supor que o teorema de integralidade de commodity única ainda se aplica. Com várias commodities, cada restrição de capacidade compartilhada acopla colunas de commodities diferentes, a matriz perde a unimodularidade total e podem surgir ótimos fracionários.
 
-A second mistake is forgetting backward residual arcs during cycle canceling. Moving flow along a residual path may require canceling earlier flow on a forward arc. Without the reverse arc at cost $-c_{ij}$, the algorithm misses cheaper reroutings and can stop at a suboptimal flow. A third mistake is confusing the sign convention for node balance or reduced cost $c_{uv} + \pi_u - \pi_v$.
+Um segundo erro é esquecer os arcos residuais reversos durante o cancelamento de ciclos. Mover fluxo ao longo de um caminho residual pode exigir cancelar fluxo anterior em um arco direto. Sem o arco reverso ao custo $-c_{ij}$, o algoritmo perde redirecionamentos mais baratos e pode parar em um fluxo subótimo. Um terceiro erro é confundir a convenção de sinal para o balanço dos nós ou para o custo reduzido $c_{uv} + \pi_u - \pi_v$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on max-flow min-cut and linear programming standard form. It supplies the integrality foundation used by spanning-tree bases and network simplex, transportation and assignment problems and multi-commodity flow relaxations. Fixed-charge network design adds binary opening variables that deliberately break total unimodularity.
+Esta aula se apoia em fluxo máximo-corte mínimo e na forma padrão de programação linear. Ela fornece a base de integralidade usada por bases de árvore geradora e pelo simplex de rede, por problemas de transporte e designação e por relaxações de fluxo multi-commodity. O projeto de redes com custo fixo adiciona variáveis binárias de abertura que deliberadamente quebram a unimodularidade total.

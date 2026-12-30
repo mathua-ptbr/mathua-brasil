@@ -1,36 +1,36 @@
-# Matrix Lie groups
+# Grupos de Lie matriciais
 
-Matrix Lie groups are closed subgroups of general linear groups. They combine smooth manifold structure with group multiplication and their dimensions are computed from matrix constraints.
+Grupos de Lie matriciais são subgrupos fechados de grupos lineares gerais. Eles combinam estrutura de variedade diferenciável com a multiplicação do grupo, e suas dimensões são calculadas a partir de restrições matriciais.
 
-## Definition
+## Definição
 
-A matrix Lie group is a closed subgroup $G\subseteq\mathrm{GL}(n,\mathbb R)$ or $\mathrm{GL}(n,\mathbb C)$ equipped with the subspace topology and smooth manifold structure. The standard examples are $\mathrm{GL}(n,\mathbb R)$, $\mathrm{SL}(n,\mathbb R)=\{A:\det A=1\}$, $\mathrm{O}(n)=\{A:A^TA=I\}$, $\mathrm{SO}(n)=\{A\in\mathrm{O}(n):\det A=1\}$, $\mathrm{U}(n)=\{A:A^*A=I\}$, $\mathrm{SU}(n)=\{A\in\mathrm{U}(n):\det A=1\}$ and the Heisenberg group of upper-triangular matrices with diagonal entries 1. Smoothness of multiplication and inversion holds because they are rational operations restricted to the closed subgroup.
+Um grupo de Lie matricial é um subgrupo fechado $G\subseteq\mathrm{GL}(n,\mathbb R)$ ou $\mathrm{GL}(n,\mathbb C)$ munido da topologia induzida e de estrutura de variedade diferenciável. Os exemplos padrão são $\mathrm{GL}(n,\mathbb R)$, $\mathrm{SL}(n,\mathbb R)=\{A:\det A=1\}$, $\mathrm{O}(n)=\{A:A^TA=I\}$, $\mathrm{SO}(n)=\{A\in\mathrm{O}(n):\det A=1\}$, $\mathrm{U}(n)=\{A:A^*A=I\}$, $\mathrm{SU}(n)=\{A\in\mathrm{U}(n):\det A=1\}$ e o grupo de Heisenberg das matrizes triangulares superiores com entradas diagonais iguais a 1. A diferenciabilidade da multiplicação e da inversão vale porque são operações racionais restritas ao subgrupo fechado.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Cartan's closed subgroup theorem: every closed subgroup $G\subseteq\mathrm{GL}(n,\mathbb R)$ is an embedded Lie subgroup. Its Lie algebra is
-$$\mathfrak g=\{X\in M_n(\mathbb R):\exp(tX)\in G\text{ for all }t\in\mathbb R\},$$
-a vector subspace closed under the matrix commutator. The dimensions are
+**Teorema.** Teorema do subgrupo fechado de Cartan: todo subgrupo fechado $G\subseteq\mathrm{GL}(n,\mathbb R)$ é um subgrupo de Lie mergulhado. Sua álgebra de Lie é
+$$\mathfrak g=\{X\in M_n(\mathbb R):\exp(tX)\in G\text{ para todo }t\in\mathbb R\},$$
+um subespaço vetorial fechado sob o comutador de matrizes. As dimensões são
 $$\dim\mathrm{GL}(n,\mathbb R)=n^2,\quad \dim\mathrm{SL}(n,\mathbb R)=n^2-1,$$
 $$\dim\mathrm{U}(n)=n^2,\quad \dim\mathrm{SU}(n)=n^2-1,\quad \dim\mathrm{SO}(n)=\dim\mathrm{O}(n)=\frac{n(n-1)}2.$$
-The group $\mathrm{O}(n)$ has two connected components distinguished by the sign of the determinant, while $\mathrm{SO}(n)$ is the identity component.
+O grupo $\mathrm{O}(n)$ tem duas componentes conexas distinguidas pelo sinal do determinante, enquanto $\mathrm{SO}(n)$ é a componente da identidade.
 
-**Proof sketch.** The proof applies the implicit function theorem to the defining matrix equations. For $\mathrm{SL}(n)$, the determinant is a submersion at the identity with derivative $\operatorname{tr}$ on matrix tangent spaces, so the level set $\det=1$ has dimension $n^2-1$. For $\mathrm{O}(n)$, the map $A\mapsto A^TA$ is a submersion near $I$ onto symmetric matrices, whose space has dimension $n(n+1)/2$; hence $\dim\mathrm{O}(n)=n^2-n(n+1)/2=n(n-1)/2$. The unitary group is the fixed set of conjugation and transpose in the complex setting and has real dimension $n^2$, with determinant level cutting one real dimension for $\mathrm{SU}(n)$. The Lie algebra is the tangent space at the identity; differentiating the defining equations shows it consists of traceless matrices for $\mathrm{SL}(n)$, skew-symmetric matrices for $\mathrm{SO}(n)$ and skew-Hermitian traceless matrices for $\mathrm{SU}(n)$, with the commutator preserving these conditions. The determinant is continuous and its nonzero values are $\mathbb R^\times$ in two components, and every orthogonal matrix with positive determinant is connected to the identity by a path of rotations.
+**Esboço da demonstração.** A demonstração aplica o teorema da função implícita às equações matriciais que definem os grupos. Para $\mathrm{SL}(n)$, o determinante é uma submersão na identidade com derivada $\operatorname{tr}$ nos espaços tangentes de matrizes, de modo que o conjunto de nível $\det=1$ tem dimensão $n^2-1$. Para $\mathrm{O}(n)$, a aplicação $A\mapsto A^TA$ é uma submersão perto de $I$ sobre as matrizes simétricas, cujo espaço tem dimensão $n(n+1)/2$; logo $\dim\mathrm{O}(n)=n^2-n(n+1)/2=n(n-1)/2$. O grupo unitário é o conjunto fixo da conjugação e da transposição no contexto complexo e tem dimensão real $n^2$, com o nível do determinante cortando uma dimensão real para $\mathrm{SU}(n)$. A álgebra de Lie é o espaço tangente na identidade; derivando as equações que definem os grupos, mostra-se que ela consiste em matrizes de traço nulo para $\mathrm{SL}(n)$, matrizes antissimétricas para $\mathrm{SO}(n)$ e matrizes anti-hermitianas de traço nulo para $\mathrm{SU}(n)$, com o comutador preservando essas condições. O determinante é contínuo e seus valores não nulos formam $\mathbb R^\times$ em duas componentes, e toda matriz ortogonal com determinante positivo é ligada à identidade por um caminho de rotações.
 
-## Worked example
+## Exemplo resolvido
 
-For $n=3$, the dimension of $\mathrm{SO}(3)$ is
+Para $n=3$, a dimensão de $\mathrm{SO}(3)$ é
 $$\frac{3\cdot2}{2}=3,$$
-and the dimension of $\mathrm{SU}(3)$ is $3^2-1=8$. The group $\mathrm{SU}(2)\cong S^3$ has dimension 3 and is simply connected, while $\mathrm{SO}(3)\cong\mathbb{RP}^3$ has dimension 3 with fundamental group $\mathbb Z_2$. The center of $\mathrm{SU}(2)$ is $\{\pm I\}$ of order 2; for general $\mathrm{SU}(n)$ the center consists of scalar matrices $\lambda I$ with $\lambda^n=1$, an order-$n$ cyclic group.
+e a dimensão de $\mathrm{SU}(3)$ é $3^2-1=8$. O grupo $\mathrm{SU}(2)\cong S^3$ tem dimensão 3 e é simplesmente conexo, enquanto $\mathrm{SO}(3)\cong\mathbb{RP}^3$ tem dimensão 3 com grupo fundamental $\mathbb Z_2$. O centro de $\mathrm{SU}(2)$ é $\{\pm I\}$, de ordem 2; para $\mathrm{SU}(n)$ em geral, o centro consiste nas matrizes escalares $\lambda I$ com $\lambda^n=1$, um grupo cíclico de ordem $n$.
 
-## Counterexample
+## Contraexemplo
 
-Take the dense subgroup $H=\{(\theta,\alpha\theta)\in T^2:\theta\in\mathbb R\}$ with $\alpha$ irrational. It is an abstract subgroup and is abstractly isomorphic to $\mathbb R$, but it is not closed in $T^2$: its closure is all of $T^2$. With the subspace topology it is not a Lie subgroup of $T^2$ in the closed-subgroup sense. The group $\mathrm{GL}(n,\mathbb Q)$ is another dense non-closed subgroup of $\mathrm{GL}(n,\mathbb R)$.
+Tome o subgrupo denso $H=\{(\theta,\alpha\theta)\in T^2:\theta\in\mathbb R\}$ com $\alpha$ irracional. Ele é um subgrupo abstrato e é abstratamente isomorfo a $\mathbb R$, mas não é fechado em $T^2$: seu fecho é todo o $T^2$. Com a topologia induzida, ele não é um subgrupo de Lie de $T^2$ no sentido de subgrupo fechado. O grupo $\mathrm{GL}(n,\mathbb Q)$ é outro subgrupo denso e não fechado de $\mathrm{GL}(n,\mathbb R)$.
 
-## Common misconceptions
+## Erros comuns
 
-Not every subgroup of a matrix group is a closed Lie subgroup with the subspace topology; closedness or properness is needed. Also, $\mathrm{O}(n)$ has dimension $n(n-1)/2$ per component, not $n^2$, and it has two connected components rather than one when $n\ge1$.
+Nem todo subgrupo de um grupo matricial é um subgrupo de Lie fechado com a topologia induzida; é preciso que seja fechado ou próprio. Além disso, $\mathrm{O}(n)$ tem dimensão $n(n-1)/2$ por componente, e não $n^2$, e tem duas componentes conexas em vez de uma quando $n\ge1$.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on group definitions, matrices and smooth atlases. It leads to abstract Lie groups, Lie algebras and the exponential map.
+Baseia-se nas definições de grupo, matrizes e atlas diferenciáveis. Leva a grupos de Lie abstratos, álgebras de Lie e à aplicação exponencial.

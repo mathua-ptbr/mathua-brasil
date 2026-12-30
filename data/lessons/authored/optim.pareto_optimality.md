@@ -1,21 +1,21 @@
-# Pareto optimality tests
+# Testes de otimalidade de Pareto
 
-A Pareto optimality test asks whether any feasible direction improves every objective at once. If none does, the point is locally optimal.
+Um teste de otimalidade de Pareto pergunta se alguma direção viável melhora todos os objetivos ao mesmo tempo. Se nenhuma melhora, o ponto é localmente ótimo.
 
-## Sufficient conditions
+## Condições suficientes
 
-For convex objectives over a convex set, a point supported by a weighted sum is globally Pareto optimal. Convexity is what upgrades a local condition to a global one.
+Para objetivos convexos sobre um conjunto convexo, um ponto sustentado por uma soma ponderada é globalmente ótimo de Pareto. A convexidade é o que eleva uma condição local a uma condição global.
 
-## Convex fronts
+## Fronteiras convexas
 
-A convex front contains every weighted-sum optimum. A nonconvex front leaves a gap that no weight reaches.
+Uma fronteira convexa contém todo ótimo de soma ponderada. Uma fronteira não convexa deixa uma lacuna que nenhum peso alcança.
 
-## Testing a candidate
+## Testando um candidato
 
-Compare the candidate with its neighbours. If a neighbour is better in every objective, the candidate is dominated and the search continues.
+Compare o candidato com seus vizinhos. Se um vizinho for melhor em todos os objetivos, o candidato é dominado e a busca continua.
 
-To check your understanding, check convexity, recognise a convex front and compare with neighbours.
+Para verificar sua compreensão, verifique a convexidade, reconheça uma fronteira convexa e compare com os vizinhos.
 
-Optimality in several objectives is a statement about directions, not about a single number.
+A otimalidade em vários objetivos é uma afirmação sobre direções, não sobre um único número.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

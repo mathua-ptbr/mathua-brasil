@@ -1,19 +1,19 @@
 # Repunits
 
-A repunit is a number written with repeated ones. Its value is a geometric sum, and its residues explain many divisibility patterns.
+Um repunit é um número escrito com algarismos 1 repetidos. Seu valor é uma soma geométrica, e seus restos explicam muitos padrões de divisibilidade.
 
-## Repunits as geometric sums
+## Repunits como somas geométricas
 
-The repunit R sub n is 1 plus 10 plus 10 squared up to 10 to the n minus 1. The geometric-series formula gives 10 to the n minus 1 divided by 9. The decimal form is n ones.
+O repunit R sub n é 1 mais 10 mais 10 ao quadrado até 10 elevado a n menos 1. A fórmula da série geométrica dá 10 elevado a n menos 1 dividido por 9. A forma decimal é n algarismos 1.
 
-## Residues
+## Restos
 
-Modulo m, a repunit is the geometric sum of the powers of 10. Repeated squaring or a short loop finds the residue. A repunit is divisible by 3 exactly when its digit sum n is divisible by 3.
+Módulo m, um repunit é a soma geométrica das potências de 10. A exponenciação por quadrados sucessivos ou um laço curto encontra o resto. Um repunit é divisível por 3 exatamente quando a soma de seus algarismos n é divisível por 3.
 
-## Digit sums
+## Somas dos algarismos
 
-The digit sum of a repunit with n digits is n. That simple fact makes repunits useful in divisibility and digital-root questions. It also shows why repunits are never divisible by 2 or 5.
+A soma dos algarismos de um repunit com n algarismos é n. Esse fato simples torna os repunits úteis em questões de divisibilidade e de raiz digital. Ele também mostra por que os repunits nunca são divisíveis por 2 ou por 5.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

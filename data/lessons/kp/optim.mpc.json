@@ -1,29 +1,29 @@
 [
   {
-    "label": "Receding horizon",
-    "section": "The receding horizon",
+    "label": "Horizonte móvel",
+    "section": "O horizonte móvel",
     "subgoals": [
-      "Solve over a window",
-      "Apply the first move",
-      "Recompute at the next sample"
+      "Resolver em uma janela",
+      "Aplicar o primeiro movimento",
+      "Recalcular na próxima amostra"
     ]
   },
   {
-    "label": "Constraints",
-    "section": "Constraints",
+    "label": "Restrições",
+    "section": "Restrições",
     "subgoals": [
-      "Bound the state",
-      "Bound the input",
-      "Solve a quadratic program"
+      "Limitar o estado",
+      "Limitar a entrada",
+      "Resolver um problema de programação quadrática"
     ]
   },
   {
-    "label": "Feasibility and stability",
-    "section": "Feasibility and stability",
+    "label": "Viabilidade e estabilidade",
+    "section": "Viabilidade e estabilidade",
     "subgoals": [
-      "Add a terminal constraint",
-      "Add a terminal cost",
-      "Prove repeated feasibility"
+      "Adicionar uma restrição terminal",
+      "Adicionar um custo terminal",
+      "Provar a viabilidade repetida"
     ]
   }
 ]

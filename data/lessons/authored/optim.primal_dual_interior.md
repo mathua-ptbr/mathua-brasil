@@ -1,21 +1,21 @@
-# Primal-dual interior-point methods
+# Métodos de pontos interiores primal-dual
 
-Primal-dual methods treat the primal point, the slacks and the multipliers as unknowns and drive the complementarity products to the parameter together.
+Os métodos primal-duais tratam o ponto primal, as folgas e os multiplicadores como incógnitas e conduzem os produtos de complementaridade ao parâmetro em conjunto.
 
-## The residuals
+## Os resíduos
 
-Three residuals measure stationarity, feasibility and complementarity. A step must reduce all three, and the complementarity residual is the one the parameter controls directly.
+Três resíduos medem estacionariedade, viabilidade e complementaridade. Um passo deve reduzir os três, e o resíduo de complementaridade é aquele que o parâmetro controla diretamente.
 
-## The Newton system
+## O sistema de Newton
 
-Linearising the residuals gives a system whose matrix is the KKT matrix with a diagonal complementarity block. The block changes each iteration, so the factorisation is rebuilt each time.
+Linearizar os resíduos fornece um sistema cuja matriz é a matriz KKT com um bloco diagonal de complementaridade. O bloco muda a cada iteração, de modo que a fatoração é reconstruída a cada vez.
 
-## The step length
+## O comprimento do passo
 
-A fraction-to-the-boundary rule keeps slacks and multipliers positive. The same length applies to both, which is why the iterate stays inside the cone.
+Uma regra de fração até a fronteira mantém as folgas e os multiplicadores positivos. O mesmo comprimento se aplica a ambos, e é por isso que o iterado permanece dentro do cone.
 
-To check your understanding, evaluate the complementarity residual, count the unknowns and respect positivity.
+Para verificar sua compreensão, calcule o resíduo de complementaridade, conte as incógnitas e respeite a positividade.
 
-A primal-dual method is Newton's method on a perturbed KKT system, with the perturbation driven to zero.
+Um método primal-dual é o método de Newton sobre um sistema KKT perturbado, com a perturbação conduzida a zero.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

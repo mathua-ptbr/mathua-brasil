@@ -1,29 +1,29 @@
 [
   {
-    "label": "Torus knots",
-    "section": "Torus knots",
+    "label": "Nós no toro",
+    "section": "Nós de toro",
     "subgoals": [
-      "Multiply the parameters",
-      "Subtract the larger",
-      "Check the trefoil"
+      "Multiplicar os parâmetros",
+      "Subtrair o maior",
+      "Verificar o trevo"
     ]
   },
   {
-    "label": "Small knots",
-    "section": "Small knots",
+    "label": "Nós pequenos",
+    "section": "Nós pequenos",
     "subgoals": [
-      "Recall the trefoil",
-      "Recall the figure-eight",
-      "Order the two knots"
+      "Lembrar o trevo",
+      "Lembrar o nó em oito",
+      "Ordenar os dois nós"
     ]
   },
   {
-    "label": "Connected sums",
-    "section": "Connected sums",
+    "label": "Somas conexas",
+    "section": "Somas conexas",
     "subgoals": [
-      "Add the crossing numbers",
-      "Check two trefoils",
-      "Compare with the unknot"
+      "Somar os números de cruzamento",
+      "Verificar dois trevos",
+      "Comparar com o nó trivial"
     ]
   }
 ]

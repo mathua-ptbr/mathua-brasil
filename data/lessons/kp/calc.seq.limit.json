@@ -1,29 +1,29 @@
 [
   {
-    "label": "The epsilon definition",
-    "section": "The epsilon definition",
+    "label": "A definição épsilon",
+    "section": "A definição épsilon",
     "subgoals": [
-      "State the epsilon condition for convergence",
-      "Choose an index for a stated tolerance",
-      "Check the index against a numeric term"
+      "Enunciar a condição épsilon para convergência",
+      "Escolher um índice para uma tolerância dada",
+      "Verificar o índice em um termo numérico"
     ]
   },
   {
-    "label": "Limit laws",
-    "section": "Limit laws",
+    "label": "Leis dos limites",
+    "section": "Leis dos limites",
     "subgoals": [
-      "Name the three limit laws",
-      "Combine two known limits",
-      "Check the denominator condition"
+      "Nomear as três leis dos limites",
+      "Combinar dois limites conhecidos",
+      "Verificar a condição do denominador"
     ]
   },
   {
-    "label": "A rational limit",
-    "section": "A rational limit",
+    "label": "Um limite racional",
+    "section": "Um limite racional",
     "subgoals": [
-      "Identify the highest power of n",
-      "Divide through and take the limit",
-      "Compare with a large finite index"
+      "Identificar a maior potência de n",
+      "Dividir tudo e calcular o limite",
+      "Comparar com um índice finito grande"
     ]
   }
 ]

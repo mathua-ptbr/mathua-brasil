@@ -1,29 +1,29 @@
 [
   {
-    "label": "Operator norm",
-    "section": "Operator norm",
+    "label": "Norma de operador",
+    "section": "Norma de operador",
     "subgoals": [
-      "Write the governing relation for bounded linear operators",
-      "Substitute the given values in the operator norm step",
-      "Simplify and state the operator norm result"
+      "Escrever a relação que rege os operadores lineares limitados",
+      "Substituir os valores dados na etapa da norma de operador",
+      "Simplificar e enunciar o resultado da norma de operador"
     ]
   },
   {
-    "label": "Boundedness test",
-    "section": "Boundedness test",
+    "label": "Teste de limitação",
+    "section": "Teste de limitação",
     "subgoals": [
-      "Write the governing relation for bounded linear operators",
-      "Substitute the given values in the boundedness test step",
-      "Simplify and state the boundedness test result"
+      "Escrever a relação que rege os operadores lineares limitados",
+      "Substituir os valores dados na etapa do teste de limitação",
+      "Simplificar e enunciar o resultado do teste de limitação"
     ]
   },
   {
-    "label": "Matrix example",
-    "section": "Matrix example",
+    "label": "Exemplo com matriz",
+    "section": "Exemplo com matriz",
     "subgoals": [
-      "Write the governing relation for bounded linear operators",
-      "Substitute the given values in the matrix example step",
-      "Simplify and state the matrix example result"
+      "Escrever a relação que rege os operadores lineares limitados",
+      "Substituir os valores dados na etapa do exemplo com matriz",
+      "Simplificar e enunciar o resultado do exemplo com matriz"
     ]
   }
 ]

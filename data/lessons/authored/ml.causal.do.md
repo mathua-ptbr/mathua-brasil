@@ -1,21 +1,21 @@
-# The do-calculus
+# O cálculo-do
 
-The do-calculus turns an intervention into an ordinary conditional probability when the graph allows it. It has three rules, each licensed by a graphical condition.
+O cálculo-do transforma uma intervenção em uma probabilidade condicional comum quando o grafo permite. Ele tem três regras, cada uma licenciada por uma condição gráfica.
 
-## The intervention
+## A intervenção
 
-Setting a variable to a value removes the edges into it. The resulting graph describes the post-intervention distribution.
+Fixar uma variável em um valor remove as arestas que entram nela. O grafo resultante descreve a distribuição pós-intervenção.
 
-## The rules
+## As regras
 
-Three rules insert or delete observations and interventions. Each rule requires a d-separation statement in a mutilated graph.
+Três regras inserem ou removem observações e intervenções. Cada regra exige um enunciado de d-separação em um grafo mutilado.
 
-## Identifiability
+## Identificabilidade
 
-A causal effect is identifiable when the rules reduce it to observed quantities. If no sequence applies, the effect is not identified by the graph.
+Um efeito causal é identificável quando as regras o reduzem a quantidades observadas. Se nenhuma sequência se aplica, o efeito não é identificado pelo grafo.
 
-To check your understanding, cut the incoming edges, apply rule one and reduce to observables.
+Para verificar sua compreensão, corte as arestas de entrada, aplique a regra um e reduza a observáveis.
 
-The do-calculus is algebra for interventions, with graph conditions as side premises.
+O cálculo-do é álgebra para intervenções, com condições gráficas como premissas auxiliares.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusa a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

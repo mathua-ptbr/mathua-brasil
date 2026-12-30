@@ -1,49 +1,49 @@
 [
   {
-    "label": "The equality",
-    "section": "The equality",
+    "label": "A igualdade",
+    "section": "A igualdade",
     "subgoals": [
-      "Bound a cover below by a matching",
-      "Build a cover from a matching",
-      "State the equality"
+      "Limitar uma cobertura por baixo por um emparelhamento",
+      "Construir uma cobertura a partir de um emparelhamento",
+      "Enunciar a igualdade"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "Two sides, no edge inside",
-      "caption": "The six-cycle splits into two sides with every edge crossing between them. A two-colouring exists because the cycle has even length, and the two sides are the colour classes.",
+      "title": "Dois lados, nenhuma aresta interna",
+      "caption": "O ciclo de seis vértices se divide em dois lados, com todas as arestas cruzando entre eles. Existe uma bicoloração porque o ciclo tem comprimento par, e os dois lados são as classes de cor.",
       "params": {
         "algorithm": "bipartite",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "A graph is bipartite exactly when:",
+        "question": "Um grafo é bipartido exatamente quando:",
         "options": [
-          "It has no odd cycle",
-          "It has no even cycle",
-          "Every vertex has even degree"
+          "Não possui ciclo ímpar",
+          "Não possui ciclo par",
+          "Todo vértice tem grau par"
         ],
         "answer": 0,
-        "explain": "A two-colouring exists exactly when no odd cycle can force a conflict. This six-cycle splits into A, C, E and B, D, F."
+        "explain": "Existe uma bicoloração exatamente quando nenhum ciclo ímpar pode forçar um conflito. Este ciclo de seis vértices se divide em A, C, E e B, D, F."
       }
     }
   },
   {
-    "label": "Duality",
-    "section": "Duality",
+    "label": "Dualidade",
+    "section": "Dualidade",
     "subgoals": [
-      "Write the matching LP",
-      "Write the cover LP",
-      "Apply integrality"
+      "Escrever o PL do emparelhamento",
+      "Escrever o PL da cobertura",
+      "Aplicar a integralidade"
     ]
   },
   {
-    "label": "Small examples",
-    "section": "Small examples",
+    "label": "Exemplos pequenos",
+    "section": "Pequenos exemplos",
     "subgoals": [
-      "Compute a path matching",
-      "Compute a cycle matching",
-      "Compute the complete bipartite case"
+      "Calcular o emparelhamento de um caminho",
+      "Calcular o emparelhamento de um ciclo",
+      "Calcular o caso bipartido completo"
     ]
   }
 ]

@@ -1,61 +1,61 @@
-# Hamiltonian vector fields and Liouville volume
+# Campos vetoriais hamiltonianos e volume de Liouville
 
-In Hamiltonian mechanics, every smooth observable $H$ on phase space generates a deterministic dynamical evolution through its Hamiltonian vector field $X_H$. Geometrically, $X_H$ is obtained by dualizing the differential $dH$ through the symplectic two-form rather than through a Riemannian metric. This skew-symmetric dualization produces two universal conservation laws for every autonomous Hamiltonian system: the Hamiltonian itself stays constant along trajectories and the flow preserves both the symplectic form and the Liouville phase-space volume.
+Na mecânica hamiltoniana, todo observável suave $H$ no espaço de fase gera uma evolução dinâmica determinística por meio de seu campo vetorial hamiltoniano $X_H$. Geometricamente, $X_H$ é obtido dualizando a diferencial $dH$ através da forma simplética de dois, e não através de uma métrica riemanniana. Essa dualização antissimétrica produz duas leis de conservação universais para todo sistema hamiltoniano autônomo: o próprio hamiltoniano permanece constante ao longo das trajetórias e o fluxo preserva tanto a forma simplética quanto o volume de Liouville do espaço de fase.
 
-## Musical duality and Hamilton's equations
+## Dualidade musical e as equações de Hamilton
 
-Because $\omega$ is nondegenerate, the contraction map $X \mapsto \iota_X \omega$ is an isomorphism from vector fields to one-forms. Defining $X_H$ by $\iota_{X_H}\omega = dH$ produces an intrinsic coordinate-free formulation of Hamilton's equations. In Darboux coordinates where $\omega = \sum_{i=1}^n dq^i \wedge dp_i$, writing $X_H = \sum_{i=1}^n (\dot{q}^i \partial_{q^i} + \dot{p}_i \partial_{p_i})$ gives $\iota_{X_H}\omega = \sum_{i=1}^n (\dot{q}^i dp_i - \dot{p}_i dq^i)$. Matching coefficients with $dH = \sum_{i=1}^n ((\partial H/\partial q^i)\,dq^i + (\partial H/\partial p_i)\,dp_i)$ yields $\dot{q}^i = \partial H/\partial p_i$ and $\dot{p}_i = -\partial H/\partial q^i$.
+Como $\omega$ é não degenerada, a aplicação de contração $X \mapsto \iota_X \omega$ é um isomorfismo de campos vetoriais para formas de um. Definir $X_H$ por $\iota_{X_H}\omega = dH$ produz uma formulação intrínseca, livre de coordenadas, das equações de Hamilton. Em coordenadas de Darboux, onde $\omega = \sum_{i=1}^n dq^i \wedge dp_i$, escrevendo $X_H = \sum_{i=1}^n (\dot{q}^i \partial_{q^i} + \dot{p}_i \partial_{p_i})$ obtém-se $\iota_{X_H}\omega = \sum_{i=1}^n (\dot{q}^i dp_i - \dot{p}_i dq^i)$. Igualando os coeficientes com $dH = \sum_{i=1}^n ((\partial H/\partial q^i)\,dq^i + (\partial H/\partial p_i)\,dp_i)$ obtém-se $\dot{q}^i = \partial H/\partial p_i$ e $\dot{p}_i = -\partial H/\partial q^i$.
 
-## Energy conservation and preservation of the symplectic form
+## Conservação de energia e preservação da forma simplética
 
-Along any integral curve $\gamma(t)$ of $X_H$, the rate of change of $H$ is $dH(X_H) = \omega(X_H, X_H) = 0$ directly by skew-symmetry of $\omega$. Even more strongly, Cartan's magic formula shows that the Lie derivative of $\omega$ along $X_H$ vanishes identically: $\mathcal{L}_{X_H}\omega = d(\iota_{X_H}\omega) + \iota_{X_H}d\omega = d(dH) + 0 = 0$. Therefore the time-$t$ Hamiltonian flow $\phi_t$ satisfies $\phi_t^{*}\omega = \omega$ wherever it is defined, making every Hamiltonian flow a one-parameter family of symplectomorphisms.
+Ao longo de qualquer curva integral $\gamma(t)$ de $X_H$, a taxa de variação de $H$ é $dH(X_H) = \omega(X_H, X_H) = 0$ diretamente pela antissimetria de $\omega$. De forma ainda mais forte, a fórmula mágica de Cartan mostra que a derivada de Lie de $\omega$ ao longo de $X_H$ se anula identicamente: $\mathcal{L}_{X_H}\omega = d(\iota_{X_H}\omega) + \iota_{X_H}d\omega = d(dH) + 0 = 0$. Portanto, o fluxo hamiltoniano no tempo $t$, $\phi_t$, satisfaz $\phi_t^{*}\omega = \omega$ onde quer que esteja definido, tornando todo fluxo hamiltoniano uma família a um parâmetro de simplectomorfismos.
 
-## Liouville's theorem on phase-space volume
+## O teorema de Liouville sobre o volume do espaço de fase
 
-Since $\phi_t^{*}\omega = \omega$ and pullback distributes over exterior products, the Liouville volume form $\Omega = \omega^n/n!$ is preserved by the flow: $\phi_t^{*}\Omega = \Omega$. Equivalently, the divergence of $X_H$ with respect to $\Omega$ is zero ($\operatorname{div}_\Omega(X_H) = 0$). In statistical mechanics, Liouville's theorem ensures that a cloud of initial microstates may filament and stretch dramatically in phase space yet maintains its exact $2n$-dimensional volume for all time.
+Como $\phi_t^{*}\omega = \omega$ e o pullback se distribui sobre produtos exteriores, a forma de volume de Liouville $\Omega = \omega^n/n!$ é preservada pelo fluxo: $\phi_t^{*}\Omega = \Omega$. Equivalentemente, o divergente de $X_H$ em relação a $\Omega$ é zero ($\operatorname{div}_\Omega(X_H) = 0$). Na mecânica estatística, o teorema de Liouville garante que uma nuvem de microestados iniciais pode se filamentar e se esticar drasticamente no espaço de fase, mas mantém seu volume $2n$-dimensional exato para todo tempo.
 
-## Definition
+## Definição
 
-Let $(M, \omega)$ be a $2n$-dimensional symplectic manifold and let $H \in C^{\infty}(M)$ be a smooth function (the **Hamiltonian**, with energy units in mechanics). The **Hamiltonian vector field** $X_H \in \mathfrak{X}(M)$ is the unique smooth vector field satisfying
+Seja $(M, \omega)$ uma variedade simplética $2n$-dimensional e seja $H \in C^{\infty}(M)$ uma função suave (o **hamiltoniano**, com unidades de energia em mecânica). O **campo vetorial hamiltoniano** $X_H \in \mathfrak{X}(M)$ é o único campo vetorial suave que satisfaz
 $$\iota_{X_H}\omega = dH$$
-(sign convention: $\omega(X_H, Y) = dH(Y)$ for all $Y \in \mathfrak{X}(M)$). The **Liouville volume form** is the nowhere-vanishing $2n$-form
+(convenção de sinal: $\omega(X_H, Y) = dH(Y)$ para todo $Y \in \mathfrak{X}(M)$). A **forma de volume de Liouville** é a $2n$-forma que não se anula em nenhum ponto
 $$\Omega = \frac{1}{n!}\omega^{n} = (-1)^{n(n-1)/2}\,dq^1 \wedge \dots \wedge dq^n \wedge dp_1 \wedge \dots \wedge dp_n.$$
 
-## Theorem
+## Teorema
 
-**Liouville's Theorem.** Let $(M, \omega)$ be a $2n$-dimensional symplectic manifold, $H \in C^{\infty}(M)$ and $\phi_t$ the local flow of $X_H$. Then for every $t$ where $\phi_t$ is defined:
-1. $H \circ \phi_t = H$ (conservation of energy),
-2. $\phi_t^{*}\omega = \omega$ (symplecticity of the flow),
-3. $\phi_t^{*}\Omega = \Omega$ and for any measurable phase-space region $D$ with $\phi_t(D)$ defined, $\operatorname{Vol}_\Omega(\phi_t(D)) = \operatorname{Vol}_\Omega(D)$.
+**Teorema de Liouville.** Seja $(M, \omega)$ uma variedade simplética $2n$-dimensional, $H \in C^{\infty}(M)$ e $\phi_t$ o fluxo local de $X_H$. Então, para todo $t$ em que $\phi_t$ está definido:
+1. $H \circ \phi_t = H$ (conservação de energia),
+2. $\phi_t^{*}\omega = \omega$ (simplecticidade do fluxo),
+3. $\phi_t^{*}\Omega = \Omega$ e, para qualquer região mensurável $D$ do espaço de fase com $\phi_t(D)$ definida, $\operatorname{Vol}_\Omega(\phi_t(D)) = \operatorname{Vol}_\Omega(D)$.
 
-## Proof
+## Demonstração
 
-For (1), differentiate $H(\phi_t(x))$ with respect to $t$:
+Para (1), derive $H(\phi_t(x))$ em relação a $t$:
 $$\frac{d}{dt} H(\phi_t(x)) = dH_{\phi_t(x)}(X_H(\phi_t(x))) = \omega_{\phi_t(x)}(X_H, X_H) = 0$$
-because $\omega$ is skew-symmetric.
+porque $\omega$ é antissimétrica.
 
-For (2), compute the time derivative of the pullback $\phi_t^{*}\omega$ using Cartan's magic formula:
+Para (2), calcule a derivada temporal do pullback $\phi_t^{*}\omega$ usando a fórmula mágica de Cartan:
 $$\frac{d}{dt}(\phi_t^{*}\omega) = \phi_t^{*}(\mathcal{L}_{X_H}\omega) = \phi_t^{*}\!\left(d(\iota_{X_H}\omega) + \iota_{X_H}d\omega\right).$$
-Substituting $\iota_{X_H}\omega = dH$ and $d\omega = 0$ gives $d(dH) + 0 = 0$ since $d^2 = 0$. Thus $\phi_t^{*}\omega$ is constant in $t$, and evaluating at $t = 0$ gives $\phi_t^{*}\omega = \phi_0^{*}\omega = \omega$.
+Substituindo $\iota_{X_H}\omega = dH$ e $d\omega = 0$ obtém-se $d(dH) + 0 = 0$, pois $d^2 = 0$. Assim, $\phi_t^{*}\omega$ é constante em $t$, e avaliando em $t = 0$ obtém-se $\phi_t^{*}\omega = \phi_0^{*}\omega = \omega$.
 
-For (3), pullback commutes with the wedge product, so
+Para (3), o pullback comuta com o produto exterior, logo
 $$\phi_t^{*}\Omega = \frac{1}{n!}(\phi_t^{*}\omega)^n = \frac{1}{n!}\omega^n = \Omega.$$
-By the change-of-variables formula for differential forms on oriented manifolds, $\int_{\phi_t(D)} \Omega = \int_D \phi_t^{*}\Omega = \int_D \Omega$.
+Pela fórmula de mudança de variáveis para formas diferenciais em variedades orientadas, $\int_{\phi_t(D)} \Omega = \int_D \phi_t^{*}\Omega = \int_D \Omega$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $M = \mathbb{R}^2$ with $\omega = dq \wedge dp$ and an anharmonic oscillator Hamiltonian $H(q, p) = \frac{p^2}{2m} + \frac{1}{2}kq^2 + \frac{1}{4}\lambda q^4$ with $m = 2$, $k = 6$ and $\lambda = 4$. The differential is $dH = (6q + 4q^3)\,dq + \frac{p}{2}\,dp$. Solving $\iota_{X_H}\omega = \dot{q}\,dp - \dot{p}\,dq = dH$ gives
+Seja $M = \mathbb{R}^2$ com $\omega = dq \wedge dp$ e um hamiltoniano de oscilador anarmônico $H(q, p) = \frac{p^2}{2m} + \frac{1}{2}kq^2 + \frac{1}{4}\lambda q^4$ com $m = 2$, $k = 6$ e $\lambda = 4$. A diferencial é $dH = (6q + 4q^3)\,dq + \frac{p}{2}\,dp$. Resolvendo $\iota_{X_H}\omega = \dot{q}\,dp - \dot{p}\,dq = dH$ obtém-se
 $$X_H(q, p) = \left(\frac{p}{2},\; -(6q + 4q^3)\right).$$
-At $(q, p) = (2, 8)$, the velocity vector is $X_H(2, 8) = (4, -(12 + 32)) = (4, -44)$. Checking energy conservation explicitly: $dH(X_H) = (44)(4) + (4)(-44) = 0$. Checking phase-space divergence: $\partial_q(p/2) + \partial_p(-6q - 4q^3) = 0 + 0 = 0$, confirming Liouville volume conservation.
+Em $(q, p) = (2, 8)$, o vetor velocidade é $X_H(2, 8) = (4, -(12 + 32)) = (4, -44)$. Verificando explicitamente a conservação de energia: $dH(X_H) = (44)(4) + (4)(-44) = 0$. Verificando o divergente no espaço de fase: $\partial_q(p/2) + \partial_p(-6q - 4q^3) = 0 + 0 = 0$, confirmando a conservação do volume de Liouville.
 
-## Counterexample
+## Contraexemplo
 
-Not every volume-preserving vector field is Hamiltonian, and not every locally symplectic vector field is globally Hamiltonian. First, on $\mathbb{R}^4$ with $\omega_0 = dq^1 \wedge dp_1 + dq^2 \wedge dp_2$, the linear vector field $V = (q^1, -q^2, p_1, -p_2)$ has divergence $1 - 1 + 1 - 1 = 0$, so its flow preserves the four-dimensional Liouville volume $\Omega$; yet $\mathcal{L}_V\omega_0 = 2\,dq^1 \wedge dp_1 - 2\,dq^2 \wedge dp_2 \neq 0$, so $V$ is not symplectic and cannot be Hamiltonian. Second, on the flat torus $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ with $\omega = d\theta^1 \wedge d\theta^2$, the constant vector field $X = \partial_{\theta^1}$ satisfies $\mathcal{L}_X\omega = 0$ because $\iota_X\omega = d\theta^2$ is closed, yet $d\theta^2$ is not exact on $T^2$ so $X$ has no global Hamiltonian $H \in C^{\infty}(T^2)$.
+Nem todo campo vetorial que preserva volume é hamiltoniano, e nem todo campo vetorial localmente simplético é globalmente hamiltoniano. Primeiro, em $\mathbb{R}^4$ com $\omega_0 = dq^1 \wedge dp_1 + dq^2 \wedge dp_2$, o campo vetorial linear $V = (q^1, -q^2, p_1, -p_2)$ tem divergente $1 - 1 + 1 - 1 = 0$, de modo que seu fluxo preserva o volume de Liouville quadridimensional $\Omega$; no entanto, $\mathcal{L}_V\omega_0 = 2\,dq^1 \wedge dp_1 - 2\,dq^2 \wedge dp_2 \neq 0$, logo $V$ não é simplético e não pode ser hamiltoniano. Segundo, no toro plano $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ com $\omega = d\theta^1 \wedge d\theta^2$, o campo vetorial constante $X = \partial_{\theta^1}$ satisfaz $\mathcal{L}_X\omega = 0$ porque $\iota_X\omega = d\theta^2$ é fechada, mas $d\theta^2$ não é exata em $T^2$, então $X$ não tem hamiltoniano global $H \in C^{\infty}(T^2)$.
 
-### Common mistake
+### Erro comum
 
-A common misconception is to equate Liouville volume preservation ($\operatorname{div} X = 0$) with being a Hamiltonian flow. In two dimensions ($n = 1$), $\Omega = \omega$ so volume preservation coincides with local symplecticity; for $n \ge 2$ ($2n \ge 4$), preserving the $2n$-form $\omega^n$ is strictly weaker than preserving the two-form $\omega$, which is why symplectic capacities such as Gromov's nonsqueezing theorem restrict Hamiltonian flows far more tightly than volume preservation alone.
+Uma concepção equivocada comum é igualar a preservação do volume de Liouville ($\operatorname{div} X = 0$) ao fato de ser um fluxo hamiltoniano. Em duas dimensões ($n = 1$), $\Omega = \omega$, então a preservação de volume coincide com a simplecticidade local; para $n \ge 2$ ($2n \ge 4$), preservar a $2n$-forma $\omega^n$ é estritamente mais fraco do que preservar a forma de dois $\omega$, e é por isso que capacidades simpléticas como o teorema de não esmagamento de Gromov restringem os fluxos hamiltonianos de forma muito mais rígida do que a mera preservação de volume.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Symplectic manifolds and nondegenerate two-forms. It provides the foundation for Poisson brackets and Poisson manifolds.
+Esta aula se baseia em Variedades simpléticas e formas de dois não degeneradas. Ela fornece a base para colchetes de Poisson e variedades de Poisson.

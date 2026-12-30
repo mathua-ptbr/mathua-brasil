@@ -1,19 +1,19 @@
-# The Arzela-Ascoli Theorem
+# O Teorema de Arzelà-Ascoli
 
-## Equicontinuity
+## Equicontinuidade
 
-A family of functions is equicontinuous when one modulus of continuity works for every member of the family. For every positive epsilon there is a positive delta such that inputs within delta produce outputs within epsilon, uniformly over the family. This is stronger than continuity of each individual function.
+Uma família de funções é equicontínua quando um único módulo de continuidade serve para todos os membros da família. Para todo épsilon positivo existe um delta positivo tal que entradas dentro de delta produzem saídas dentro de épsilon, uniformemente sobre a família. Isso é mais forte do que a continuidade de cada função individual.
 
-On a compact interval, differentiability with a common bound on the derivative implies equicontinuity by the mean value theorem. A common Lipschitz constant is another sufficient condition. Uniform equicontinuity is the key hypothesis that prevents the family from developing ever steeper oscillations.
+Em um intervalo compacto, a diferenciabilidade com uma cota comum para a derivada implica equicontinuidade pelo teorema do valor médio. Uma constante de Lipschitz comum é outra condição suficiente. A equicontinuidade uniforme é a hipótese central que impede a família de desenvolver oscilações cada vez mais íngremes.
 
-## Uniform boundedness
+## Limitação uniforme
 
-A family is uniformly bounded when there is one constant that bounds the absolute value of every member at every point. Boundedness at a single point together with equicontinuity already gives uniform boundedness on a compact interval, because equicontinuity spreads the bound from a finite net of points to the whole interval.
+Uma família é uniformemente limitada quando existe uma única constante que limita o valor absoluto de cada membro em cada ponto. A limitação em um único ponto, junto com a equicontinuidade, já garante a limitação uniforme em um intervalo compacto, porque a equicontinuidade propaga a cota de uma rede finita de pontos para todo o intervalo.
 
-Uniform boundedness alone is not enough for compactness in the space of continuous functions. The family of functions x to the n-th power on the unit interval is uniformly bounded but not equicontinuous, and its limit is discontinuous. Equicontinuity is what rules out that kind of degeneration.
+A limitação uniforme sozinha não é suficiente para a compacidade no espaço das funções contínuas. A família de funções x elevado à n-ésima potência no intervalo unitário é uniformemente limitada, mas não é equicontínua, e seu limite é descontínuo. A equicontinuidade é o que descarta esse tipo de degeneração.
 
-## The compactness conclusion
+## A conclusão de compacidade
 
-Arzela-Ascoli says that a uniformly bounded and equicontinuous sequence of continuous functions on a compact interval has a uniformly convergent subsequence. The limit is continuous. In the language of metric spaces, the family is relatively compact in the uniform metric.
+O teorema de Arzelà-Ascoli afirma que uma sequência uniformemente limitada e equicontínua de funções contínuas em um intervalo compacto possui uma subsequência uniformemente convergente. O limite é contínuo. Na linguagem dos espaços métricos, a família é relativamente compacta na métrica uniforme.
 
-The proof uses a countable dense set of points and a diagonal argument to extract convergence there, then equicontinuity upgrades pointwise convergence to uniform convergence. The theorem is the function-space analogue of Bolzano-Weierstrass and is a standard tool for proving existence of solutions to differential equations.
+A demonstração usa um conjunto enumerável e denso de pontos e um argumento diagonal para extrair a convergência nesses pontos, e então a equicontinuidade eleva a convergência pontual à convergência uniforme. O teorema é o análogo, no espaço de funções, do teorema de Bolzano-Weierstrass e é uma ferramenta padrão para provar a existência de soluções de equações diferenciais.

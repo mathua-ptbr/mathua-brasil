@@ -1,29 +1,29 @@
 [
   {
-    "label": "The axioms and the induction schema",
-    "section": "The axioms and the induction schema",
+    "label": "Os axiomas e o esquema de indução",
+    "section": "Os axiomas e o esquema de indução",
     "subgoals": [
-      "Write the successor, addition and multiplication axioms of first-order PA in the language with 0, S, + and times",
-      "Instantiate the induction schema for a chosen formula with and without parameters",
-      "Verify numeral equalities such as m+n and m*n by applying the recursion axioms step by step"
+      "Escrever os axiomas do sucessor, da adição e da multiplicação da AP de primeira ordem na linguagem com 0, S, + e vezes",
+      "Instanciar o esquema de indução para uma fórmula escolhida com e sem parâmetros",
+      "Verificar igualdades entre numerais, como m+n e m*n, aplicando os axiomas de recursão passo a passo"
     ]
   },
   {
-    "label": "Standard and nonstandard models",
-    "section": "Standard and nonstandard models",
+    "label": "Modelos padrão e não padrão",
+    "section": "Modelos padrão e não padrão",
     "subgoals": [
-      "Construct a nonstandard model of PA using compactness with a fresh element above every numeral",
-      "Distinguish first-order induction over definable sets from second-order induction over all subsets",
-      "Explain why the order type of a nonstandard model is N followed by copies of Z and why full induction blocks them"
+      "Construir um modelo não padrão da AP usando compacidade com um elemento novo acima de cada numeral",
+      "Distinguir a indução de primeira ordem sobre conjuntos definíveis da indução de segunda ordem sobre todos os subconjuntos",
+      "Explicar por que o tipo de ordem de um modelo não padrão é N seguido de cópias de Z e por que a indução plena os bloqueia"
     ]
   },
   {
-    "label": "Recursive arithmetic and finite verification",
-    "section": "Recursive arithmetic and finite verification",
+    "label": "Aritmética recursiva e verificação finita",
+    "section": "Aritmética recursiva e verificação finita",
     "subgoals": [
-      "Evaluate finite sums or products using the recursive definitions of addition and multiplication",
-      "Count the induction instances in a finite PA fragment from predicate and formula parameters",
-      "Connect primitive recursive definitions to representability inside first-order arithmetic"
+      "Calcular somas ou produtos finitos usando as definições recursivas da adição e da multiplicação",
+      "Contar as instâncias de indução em um fragmento finito da AP a partir de parâmetros de predicados e fórmulas",
+      "Conectar definições recursivas primitivas à representabilidade dentro da aritmética de primeira ordem"
     ]
   }
 ]

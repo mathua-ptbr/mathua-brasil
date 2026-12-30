@@ -1,29 +1,29 @@
 [
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Write the three-point stencil",
-      "Form the ratio r",
-      "Advance one step"
+      "Escrever o estêncil de três pontos",
+      "Formar a razão r",
+      "Avançar um passo"
     ]
   },
   {
-    "label": "Stability",
-    "section": "Stability",
+    "label": "Estabilidade",
+    "section": "Estabilidade",
     "subgoals": [
-      "Bound r by one half",
-      "Relate step to spacing",
-      "Predict the refinement cost"
+      "Limitar r por um meio",
+      "Relacionar o passo ao espaçamento",
+      "Prever o custo do refinamento"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the steps",
-      "Multiply by the per-step work",
-      "Compare with implicit"
+      "Contar os passos",
+      "Multiplicar pelo trabalho por passo",
+      "Comparar com o implícito"
     ]
   }
 ]

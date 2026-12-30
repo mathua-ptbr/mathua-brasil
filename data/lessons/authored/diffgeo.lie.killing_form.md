@@ -1,35 +1,35 @@
-# Killing form and semisimple Lie algebras
+# Forma de Killing e álgebras de Lie semissimples
 
-The Killing form is the trace of the product of adjoint maps. It is an invariant symmetric bilinear form whose nondegeneracy detects semisimplicity by Cartan's criterion.
+A forma de Killing é o traço do produto de aplicações adjuntas. É uma forma bilinear simétrica invariante cuja não degenerescência detecta a semissimplicidade pelo critério de Cartan.
 
-## Definition
+## Definição
 
-Let $\mathfrak g$ be a finite-dimensional Lie algebra over a field of characteristic zero. The Killing form is the symmetric bilinear form
+Seja $\mathfrak g$ uma álgebra de Lie de dimensão finita sobre um corpo de característica zero. A forma de Killing é a forma bilinear simétrica
 $$B(X,Y)=\operatorname{tr}(\operatorname{ad}_X\circ\operatorname{ad}_Y).$$
-It is invariant under the adjoint action: $B([X,Y],Z)=B(X,[Y,Z])$ for all $X,Y,Z\in\mathfrak g$. In a basis $\{e_i\}$ one forms the Gram matrix $B_{ij}=B(e_i,e_j)$. For a compact real form such as $\mathfrak{su}(n)$ the Killing form is negative definite; for $\mathfrak{sl}(n,\mathbb R)$ in the standard trace form it has signature with positive and negative directions. For $\mathfrak{sl}(2,\mathbb R)$ one has
+Ela é invariante sob a ação adjunta: $B([X,Y],Z)=B(X,[Y,Z])$ para todos $X,Y,Z\in\mathfrak g$. Em uma base $\{e_i\}$ forma-se a matriz de Gram $B_{ij}=B(e_i,e_j)$. Para uma forma real compacta como $\mathfrak{su}(n)$ a forma de Killing é definida negativa; para $\mathfrak{sl}(n,\mathbb R)$ na forma traço padrão ela tem assinatura com direções positivas e negativas. Para $\mathfrak{sl}(2,\mathbb R)$ tem-se
 $$B(X,Y)=4\operatorname{tr}(XY),$$
-while for $\mathfrak{su}(n)$ the fundamental trace relation is $B(X,Y)=2n\operatorname{tr}(XY)$ with the skew-Hermitian convention.
+enquanto para $\mathfrak{su}(n)$ a relação fundamental do traço é $B(X,Y)=2n\operatorname{tr}(XY)$ com a convenção anti-hermitiana.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Cartan's criterion for semisimplicity: a finite-dimensional Lie algebra $\mathfrak g$ over a field of characteristic zero is semisimple, meaning it has no nonzero solvable ideal, if and only if its Killing form $B$ is nondegenerate. For a finite-dimensional Lie algebra of dimension $n$ with Killing radical of dimension $r$, the rank of the Killing form is $n-r$. An abelian Lie algebra has $B=0$ and is not semisimple when its dimension is positive. For $\mathfrak{sl}(2,\mathbb R)$ with basis $H=\operatorname{diag}(1,-1)$, $E,F$, the Killing form has matrix entries $B(H,H)=8$, $B(E,F)=4=B(F,E)$ and other entries zero, with determinant $-128\ne0$, witnessing semisimplicity.
+**Teorema.** Critério de Cartan para semissimplicidade: uma álgebra de Lie de dimensão finita $\mathfrak g$ sobre um corpo de característica zero é semissimples, ou seja, não possui ideal solúvel não nulo, se e somente se sua forma de Killing $B$ é não degenerada. Para uma álgebra de Lie de dimensão finita de dimensão $n$ com radical de Killing de dimensão $r$, o posto da forma de Killing é $n-r$. Uma álgebra de Lie abeliana tem $B=0$ e não é semissimples quando sua dimensão é positiva. Para $\mathfrak{sl}(2,\mathbb R)$ com base $H=\operatorname{diag}(1,-1)$, $E,F$, a forma de Killing tem entradas matriciais $B(H,H)=8$, $B(E,F)=4=B(F,E)$ e demais entradas nulas, com determinante $-128\ne0$, atestando a semissimplicidade.
 
-**Proof sketch.** Invariance follows from the trace identity $\operatorname{tr}(ABC)=\operatorname{tr}(BCA)$ applied to the Jacobi identity for $\operatorname{ad}$: $\operatorname{ad}_{[X,Y]}=[\operatorname{ad}_X,\operatorname{ad}_Y]$, so shifting the commutator inside the trace moves it to the other argument. Symmetry follows by cyclicity of the trace. For the radical statement, the derived series of the radical is a solvable ideal; the trace form of a solvable ideal is nilpotent in an appropriate basis by Lie's theorem on triangularization over an algebraic closure, so its radical lies in the radical of $B$. Conversely if the radical of $B$ is nonzero, let $I$ be the largest ideal isotropic for the invariance property; then $I$ is solvable by Cartan's other criterion, so $\mathfrak g$ is not semisimple. In the basis $(H,E,F)$ of $\mathfrak{sl}(2,\mathbb R)$, direct matrix commutation gives $\operatorname{ad}_H$ diagonal with entries $0,2,-2$, while $\operatorname{ad}_E$ and $\operatorname{ad}_F$ are nilpotent elementary matrices; computing traces of products yields $B(H,H)=8$, $B(E,F)=4$ and determinant $-128$.
+**Esboço da demonstração.** A invariância decorre da identidade do traço $\operatorname{tr}(ABC)=\operatorname{tr}(BCA)$ aplicada à identidade de Jacobi para $\operatorname{ad}$: $\operatorname{ad}_{[X,Y]}=[\operatorname{ad}_X,\operatorname{ad}_Y]$, de modo que deslocar o comutador dentro do traço o move para o outro argumento. A simetria decorre da ciclicidade do traço. Para o enunciado sobre o radical, a série derivada do radical é um ideal solúvel; a forma traço de um ideal solúvel é nilpotente em uma base adequada pelo teorema de Lie sobre triangularização sobre um fecho algébrico, de modo que seu radical está contido no radical de $B$. Reciprocamente, se o radical de $B$ é não nulo, seja $I$ o maior ideal isotrópico para a propriedade de invariância; então $I$ é solúvel pelo outro critério de Cartan, logo $\mathfrak g$ não é semissimples. Na base $(H,E,F)$ de $\mathfrak{sl}(2,\mathbb R)$, a comutação direta de matrizes dá $\operatorname{ad}_H$ diagonal com entradas $0,2,-2$, enquanto $\operatorname{ad}_E$ e $\operatorname{ad}_F$ são matrizes elementares nilpotentes; calcular os traços dos produtos fornece $B(H,H)=8$, $B(E,F)=4$ e determinante $-128$.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathfrak{sl}(2,\mathbb R)$ let $H_a=\operatorname{diag}(a,-a)$. Then $H_a^2=\operatorname{diag}(a^2,a^2)$ has trace $2a^2$, so
+Em $\mathfrak{sl}(2,\mathbb R)$ seja $H_a=\operatorname{diag}(a,-a)$. Então $H_a^2=\operatorname{diag}(a^2,a^2)$ tem traço $2a^2$, logo
 $$B(H_a,H_a)=4\operatorname{tr}(H_a^2)=4\cdot2a^2=8a^2.$$
-For $a=3$ this is $8\cdot9=72$. For $\mathfrak{su}(3)$ the coefficient $2n$ gives $2\cdot3=6$ in $B(X,Y)=6\operatorname{tr}(XY)$. If a 5-dimensional Lie algebra has Killing radical of dimension 2, the rank of its Killing form is $5-2=3$.
+Para $a=3$ isso é $8\cdot9=72$. Para $\mathfrak{su}(3)$ o coeficiente $2n$ dá $2\cdot3=6$ em $B(X,Y)=6\operatorname{tr}(XY)$. Se uma álgebra de Lie de dimensão 5 tem radical de Killing de dimensão 2, o posto de sua forma de Killing é $5-2=3$.
 
-## Counterexample
+## Contraexemplo
 
-The Heisenberg Lie algebra of dimension $2k+1$ is nilpotent and has Killing form identically zero: every $\operatorname{ad}_X$ is nilpotent, and the trace of a product of nilpotent operators in a suitable basis vanishes. Hence its Killing form is completely degenerate even though the algebra is nonabelian, so nondegeneracy cannot be replaced by merely checking that the bracket is nonzero. The abelian Lie algebra $\mathbb R^n$ likewise has zero Killing form.
+A álgebra de Lie de Heisenberg de dimensão $2k+1$ é nilpotente e tem forma de Killing identicamente nula: todo $\operatorname{ad}_X$ é nilpotente, e o traço de um produto de operadores nilpotentes em uma base adequada se anula. Portanto sua forma de Killing é completamente degenerada ainda que a álgebra seja não abeliana, de modo que a não degenerescência não pode ser substituída por apenas verificar que o colchete é não nulo. A álgebra de Lie abeliana $\mathbb R^n$ também tem forma de Killing nula.
 
-## Common misconceptions
+## Erros comuns
 
-A nondegenerate Killing form is equivalent to semisimplicity over characteristic zero, not to simplicity; a direct sum of simple Lie algebras is semisimple with nondegenerate Killing form. Also, the Killing form need not be positive definite on a real Lie algebra; compact real forms have negative definite Killing form while noncompact real forms have indefinite signature.
+Uma forma de Killing não degenerada é equivalente à semissimplicidade em característica zero, não à simplicidade; uma soma direta de álgebras de Lie simples é semissimples com forma de Killing não degenerada. Além disso, a forma de Killing não precisa ser definida positiva em uma álgebra de Lie real; formas reais compactas têm forma de Killing definida negativa, enquanto formas reais não compactas têm assinatura indefinida.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the adjoint representation and Lie algebras. It leads to Cartan's criteria, root space decompositions and the classification of semisimple Lie algebras.
+Baseia-se na representação adjunta e em álgebras de Lie. Conduz aos critérios de Cartan, às decomposições em espaços de raízes e à classificação das álgebras de Lie semissimples.

@@ -1,194 +1,194 @@
-## Statement
+## Enunciado
 
-The mean value theorem for integrals is fairly simple and can be understood intuitively without even examining its formal statement and proof. Consider the graph of a function defined and continuous on a given interval. The function's average value lies between its minimum and maximum and, by continuity, the function attains it at least once. If we regard the horizontal line at this value as a threshold, the area between the graph and the line where the graph lies above it cancels the corresponding area where the graph lies below it. When the function is nonnegative, its integral over the interval is therefore the area of a rectangle whose base is the chosen interval and whose height is the average value. Keep in mind from the outset that the main application of this theorem is in the proof of the first fundamental theorem of calculus, where it converts the difference quotient of the accumulation function into a value of the integrand.
+O teorema do valor médio para integrais é bastante simples e pode ser compreendido intuitivamente sem sequer examinar seu enunciado formal e sua demonstração. Considere o gráfico de uma função definida e contínua em um dado intervalo. O valor médio da função está entre seu mínimo e seu máximo e, pela continuidade, a função o atinge pelo menos uma vez. Se considerarmos a reta horizontal nesse valor como um limiar, a área entre o gráfico e a reta onde o gráfico está acima dela cancela a área correspondente onde o gráfico está abaixo dela. Quando a função é não negativa, sua integral no intervalo é, portanto, a área de um retângulo cuja base é o intervalo escolhido e cuja altura é o valor médio. Tenha em mente desde o início que a principal aplicação deste teorema está na demonstração do primeiro teorema fundamental do cálculo, onde ele converte o quociente de diferenças da função de acumulação em um valor do integrando.
 
-We now give the formal statement. Let $f$ be a continuous function on a closed and bounded interval $[a, b]$ with $a < b.$ Then there exists a point $c \in [a, b]$ such that:
+Apresentamos agora o enunciado formal. Seja $f$ uma função contínua em um intervalo fechado e limitado $[a, b]$ com $a < b.$ Então existe um ponto $c \in [a, b]$ tal que:
 
 $$\int_a^b f(x) \ dx = f(c)(b - a) \tag{1}$$
 
-In practice, the definite integral of $f$ over the interval equals the integral of the constant function $f(c)$ over the same interval, whose length is represented in the formula by the difference $(b-a)$. When $f$ is nonnegative, identity $(1)$ shows that the region between the graph and the horizontal axis has the same area as a rectangle with base $b - a$ and height $f(c).$ The identity can also be written as:
+Na prática, a integral definida de $f$ no intervalo é igual à integral da função constante $f(c)$ no mesmo intervalo, cujo comprimento é representado na fórmula pela diferença $(b-a)$. Quando $f$ é não negativa, a identidade $(1)$ mostra que a região entre o gráfico e o eixo horizontal tem a mesma área que um retângulo de base $b - a$ e altura $f(c).$ A identidade também pode ser escrita como:
 
 $$\int_a^b (f(x) - f(c)) \ dx = 0 \tag{2}$$
 
-This second identity describes the relationship between the shaded areas in the following figure. On the interval $[a, b],$ the area between the graph of $f$ and the line $y = f(c)$ where the graph lies above the line equals the corresponding area where the graph lies below it. In the figure, $M = f(x_M)$ is the maximum value of $f$ on the interval, and $m = f(x_m)$ is its minimum value. As we shall see in the next section, these values are used in the proof of the theorem.
+Essa segunda identidade descreve a relação entre as áreas sombreadas na figura a seguir. No intervalo $[a, b],$ a área entre o gráfico de $f$ e a reta $y = f(c)$ onde o gráfico está acima da reta é igual à área correspondente onde o gráfico está abaixo dela. Na figura, $M = f(x_M)$ é o valor máximo de $f$ no intervalo, e $m = f(x_m)$ é seu valor mínimo. Como veremos na próxima seção, esses valores são usados na demonstração do teorema.
 
-![A continuous graph with equal total areas above and below the horizontal line at its average value](/diagrams/algebrica/mean-value-theorem-for-integrals-1.svg)
+![Um gráfico contínuo com áreas totais iguais acima e abaixo da reta horizontal em seu valor médio](/diagrams/algebrica/mean-value-theorem-for-integrals-1.svg)
 
-> Keep in mind that continuity is the theorem's only hypothesis concerning $f.$ Differentiability is not required, and the conclusion remains valid when $f$ is nowhere differentiable in $(a, b).$
+> Tenha em mente que a continuidade é a única hipótese do teorema a respeito de $f.$ A diferenciabilidade não é exigida, e a conclusão permanece válida quando $f$ não é diferenciável em nenhum ponto de $(a, b).$
 
-## Proof
+## Demonstração
 
-The proof of the theorem is also fairly simple. We know that a continuous function on a closed and bounded interval is Riemann integrable. By the Weierstrass theorem, $f$ also attains a minimum and a maximum on $[a, b],$ at the points $x_m$ and $x_M,$ respectively:
+A demonstração do teorema também é bastante simples. Sabemos que uma função contínua em um intervalo fechado e limitado é integrável à Riemann. Pelo teorema de Weierstrass, $f$ também atinge um mínimo e um máximo em $[a, b],$ nos pontos $x_m$ e $x_M,$ respectivamente:
 
 $$m = f(x_m) \qquad M = f(x_M)$$
 
-Every value of $f$ lies between these two numbers, so $m \leq f(x) \leq M$ for every $x \in [a, b].$ The comparison property for definite integrals, applied to the constant functions $m$ and $M,$ gives:
+Todo valor de $f$ está entre esses dois números, logo $m \leq f(x) \leq M$ para todo $x \in [a, b].$ A propriedade de comparação para integrais definidas, aplicada às funções constantes $m$ e $M,$ fornece:
 
 $$m(b - a) \leq \int_a^b f(x) \ dx \leq M(b - a)$$
 
-Dividing by $b - a$ gives:
+Dividindo por $b - a$ obtemos:
 
 $$m \leq \frac{1}{b - a} \int_a^b f(x) \ dx \leq M \tag{3} $$
 
-Let $\mu$ denote the middle term. Then:
+Denote por $\mu$ o termo do meio. Então:
 
 $$f(x_m) \le \mu \le f(x_M)$$
 
-By the intermediate value theorem, there exists a point $c$ in the closed interval with endpoints $x_m$ and $x_M$ such that $f(c) = \mu.$ Since $x_m$ and $x_M$ both belong to $[a, b],$ the same is true of $c.$ Multiplying $f(c) = \mu$ by $b - a$ then gives identity $(1)$.
+Pelo teorema do valor intermediário, existe um ponto $c$ no intervalo fechado com extremidades $x_m$ e $x_M$ tal que $f(c) = \mu.$ Como $x_m$ e $x_M$ pertencem ambos a $[a, b],$ o mesmo vale para $c.$ Multiplicando $f(c) = \mu$ por $b - a$ obtemos então a identidade $(1)$.
 
-> In addition to Riemann integrability, the proof uses two consequences of continuity. The extrema $m$ and $M$ are values of the function, and the function attains every value between them.
+> Além da integrabilidade à Riemann, a demonstração usa duas consequências da continuidade. Os extremos $m$ e $M$ são valores da função, e a função atinge todos os valores entre eles.
 
 - - -
 
-The point $c$ can also be chosen in the open interval $(a, b).$ Suppose that $m < \mu < M.$ Then $f(x_m) \neq \mu$ and $f(x_M) \neq \mu,$ so the point $c$ provided by the intermediate value theorem lies strictly between $x_m$ and $x_M.$ Both points belong to $[a, b],$ hence $c \in (a, b).$
+O ponto $c$ também pode ser escolhido no intervalo aberto $(a, b).$ Suponha que $m < \mu < M.$ Então $f(x_m) \neq \mu$ e $f(x_M) \neq \mu,$ de modo que o ponto $c$ fornecido pelo teorema do valor intermediário está estritamente entre $x_m$ e $x_M.$ Ambos os pontos pertencem a $[a, b],$ logo $c \in (a, b).$
 
-Suppose instead that $\mu = M.$ The function $M - f$ is continuous and nonnegative on $[a, b],$ and its integral is zero because:
+Suponha, em vez disso, que $\mu = M.$ A função $M - f$ é contínua e não negativa em $[a, b],$ e sua integral é zero porque:
 
 $$\int_a^b (M - f(x)) \ dx = M(b - a) - \mu(b - a) = 0 \tag{4}$$
 
-If $M - f$ were positive at some point $x_0,$ continuity would provide a subinterval $J \subseteq [a, b]$ of positive length $\ell$ on which:
+Se $M - f$ fosse positiva em algum ponto $x_0,$ a continuidade forneceria um subintervalo $J \subseteq [a, b]$ de comprimento positivo $\ell$ no qual:
 
 $$M - f(x) \geq \frac{1}{2}(M - f(x_0))$$
 
-It would follow that:
+Seguiria que:
 
 $$\int_a^b (M - f(x)) \ dx \geq \int_J (M - f(x)) \ dx \geq \frac{M - f(x_0)}{2} \ell > 0$$
 
-This contradicts the fact that the integral in $(4)$ is zero. Thus $f$ is constant and equal to $M,$ and every interior point satisfies $f(c) = \mu$ (the case $\mu = m$ is symmetric).
+Isso contradiz o fato de que a integral em $(4)$ é zero. Assim, $f$ é constante e igual a $M,$ e todo ponto interior satisfaz $f(c) = \mu$ (o caso $\mu = m$ é simétrico).
 
-## The average value of a function
+## O valor médio de uma função
 
-For a function $f$ that is Riemann integrable on $[a, b],$ the middle term in $(3)$ is the average value of $f$ on the interval, also called the integral mean:
+Para uma função $f$ integrável à Riemann em $[a, b],$ o termo do meio em $(3)$ é o valor médio de $f$ no intervalo, também chamado de média integral:
 
 $$\mu = \frac{1}{b - a} \int_a^b f(x) \ dx$$
 
-The definition extends the concept of the arithmetic mean in statistics to functions of a continuous variable through a limit of Riemann sums. Suppose that we divide the interval $[a, b]$ into $n$ subintervals of equal length $\Delta x = (b - a)/n,$ and sample $f$ at the right endpoint $x_k = a + k \Delta x$ of each subinterval. Since $\Delta x/(b - a) = 1/n,$ the arithmetic mean of the $n$ sampled values can be rewritten as:
+A definição estende o conceito de média aritmética da estatística para funções de uma variável contínua por meio de um limite de somas de Riemann. Suponha que dividamos o intervalo $[a, b]$ em $n$ subintervalos de comprimento igual $\Delta x = (b - a)/n,$ e amostremos $f$ no extremo direito $x_k = a + k \Delta x$ de cada subintervalo. Como $\Delta x/(b - a) = 1/n,$ a média aritmética dos $n$ valores amostrados pode ser reescrita como:
 
 $$\frac{1}{n} \sum_{k=1}^{n} f(x_k) = \frac{1}{b - a} \sum_{k=1}^{n} f(x_k) \Delta x$$
 
-The expression on the right is a Riemann sum of $f$ on $[a, b],$ divided by the length of the interval; as $n \to \infty,$ this expression converges to $\mu.$ The average value is therefore the limit of the arithmetic means of samples taken from increasingly fine partitions.
+A expressão à direita é uma soma de Riemann de $f$ em $[a, b],$ dividida pelo comprimento do intervalo; quando $n \to \infty,$ essa expressão converge para $\mu.$ O valor médio é, portanto, o limite das médias aritméticas de amostras tomadas de partições cada vez mais finas.
 
-For a concrete example, if $v(t)$ is the velocity of a point moving along a line and $t_1 < t_2$ are two distinct times, the integral of $v$ on $[t_1, t_2]$ is the displacement over that time interval. The average velocity over the interval is:
+Como exemplo concreto, se $v(t)$ é a velocidade de um ponto que se move ao longo de uma reta e $t_1 < t_2$ são dois instantes distintos, a integral de $v$ em $[t_1, t_2]$ é o deslocamento nesse intervalo de tempo. A velocidade média no intervalo é:
 
 $$\mu = \frac{1}{t_2 - t_1} \int_{t_1}^{t_2} v(t) \ dt$$
 
-This value is the constant velocity that would produce the same displacement in the same time. When the velocity is continuous, there exists a time $c \in [t_1, t_2]$ at which $v(c) = \mu.$
+Esse valor é a velocidade constante que produziria o mesmo deslocamento no mesmo tempo. Quando a velocidade é contínua, existe um instante $c \in [t_1, t_2]$ no qual $v(c) = \mu.$
 
-## A terminological clarification
+## Um esclarecimento terminológico
 
-To avoid confusion, recall that the mean value theorem for integrals is quite different from the other mean value theorem, also known as Lagrange's theorem. If $f$ is continuous on $[a, b]$ and differentiable on $(a, b),$ the latter gives a point $c \in (a, b)$ at which the derivative equals the difference quotient determined by the endpoints of the interval:
+Para evitar confusão, lembre-se de que o teorema do valor médio para integrais é bastante diferente do outro teorema do valor médio, também conhecido como teorema de Lagrange. Se $f$ é contínua em $[a, b]$ e diferenciável em $(a, b),$ este último fornece um ponto $c \in (a, b)$ no qual a derivada é igual ao quociente de diferenças determinado pelas extremidades do intervalo:
 
 $$f'(c) = \frac{f(b) - f(a)}{b - a} \tag{5}$$
 
-By contrast, as we saw just above, the mean value theorem for integrals states that an integrand equals its average value at some point of the interval under consideration:
+Em contrapartida, como vimos logo acima, o teorema do valor médio para integrais afirma que um integrando é igual ao seu valor médio em algum ponto do intervalo em consideração:
 
 $$f(c) = \frac{1}{b - a} \int_a^b f(x) \ dx$$
 
-Although the two theorems have different hypotheses and conclusions, the fundamental theorem of calculus establishes a connection between them. In particular, the second fundamental theorem of calculus states that if $f$ is continuous on $[a, b]$ and $F$ is any antiderivative of $f,$ then the definite integral over $[a, b]$ is:
+Embora os dois teoremas tenham hipóteses e conclusões diferentes, o teorema fundamental do cálculo estabelece uma conexão entre eles. Em particular, o segundo teorema fundamental do cálculo afirma que, se $f$ é contínua em $[a, b]$ e $F$ é qualquer primitiva de $f,$ então a integral definida em $[a, b]$ é:
 
 $$\int_a^b f(x) \ dx = F(b) - F(a)$$
 
-Identity $(5)$ then becomes:
+A identidade $(5)$ torna-se então:
 
 $$F(b) - F(a) = F'(c)(b - a)$$
 
-This is Lagrange's theorem applied to $F.$ Conversely, Lagrange's theorem applied to an antiderivative of a continuous function $f$ yields the mean value theorem for integrals. It is important to remember that, for a function $F$ with a continuous derivative, the two theorems are equivalent.
+Este é o teorema de Lagrange aplicado a $F.$ Reciprocamente, o teorema de Lagrange aplicado a uma primitiva de uma função contínua $f$ fornece o teorema do valor médio para integrais. É importante lembrar que, para uma função $F$ com derivada contínua, os dois teoremas são equivalentes.
 
-## What happens without continuity
+## O que acontece sem continuidade
 
-Many theorems about functions assume continuity, and their conclusions depend on that hypothesis. For a bounded Riemann-integrable function, the same inequalities hold, but with the infimum and supremum in place of the minimum and maximum. Relation $(3)$ can therefore be rewritten as:
+Muitos teoremas sobre funções assumem continuidade, e suas conclusões dependem dessa hipótese. Para uma função limitada e integrável à Riemann, as mesmas desigualdades valem, mas com o ínfimo e o supremo no lugar do mínimo e do máximo. A relação $(3)$ pode, portanto, ser reescrita como:
 
 $$\inf_{[a, b]} f \leq \frac{1}{b - a} \int_a^b f(x) \ dx \leq \sup_{[a, b]} f$$
 
-In this case too, the average value remains defined and lies between these bounds but, unlike what we have seen so far, the function need not attain it. Consider the following step function on the interval $[0, 2]:$
+Neste caso também, o valor médio permanece definido e está entre esses limites mas, ao contrário do que vimos até agora, a função não precisa atingi-lo. Considere a seguinte função degrau no intervalo $[0, 2]:$
 
 $$
-f(x) = \begin{cases} 0 & \text{if } 0 \leq x < 1 \\[6pt] 1 & \text{if } 1 \leq x \leq 2 \end{cases}
+f(x) = \begin{cases} 0 & \text{se } 0 \leq x < 1 \\[6pt] 1 & \text{se } 1 \leq x \leq 2 \end{cases}
 $$
 
-The function $f$ is bounded and has only one discontinuity, so it is Riemann integrable, and its integral on $[0, 2]$ is equal to 1 (a very simple calculation suffices to verify this). The average value is therefore $1/2,$ but, as you can see, the function never takes this value because its range is $\{\ 0, 1 \ \}.$ Thus boundedness and Riemann integrability do not suffice for the conclusion.
+A função $f$ é limitada e tem apenas uma descontinuidade, logo é integrável à Riemann, e sua integral em $[0, 2]$ é igual a 1 (um cálculo bastante simples basta para verificar isso). O valor médio é, portanto, $1/2,$ mas, como se pode ver, a função nunca assume esse valor porque sua imagem é $\{\ 0, 1 \ \}.$ Assim, limitação e integrabilidade à Riemann não bastam para a conclusão.
 
 
-> The proof of the theorem applies to every Riemann-integrable function that attains its extrema and has the intermediate value property. Darboux's theorem shows that the latter property can hold without continuity, since every derivative has the intermediate value property, even when the derivative is discontinuous.
+> A demonstração do teorema se aplica a toda função integrável à Riemann que atinge seus extremos e tem a propriedade do valor intermediário. O teorema de Darboux mostra que esta última propriedade pode valer sem continuidade, pois toda derivada tem a propriedade do valor intermediário, mesmo quando a derivada é descontínua.
 
-## The weighted form
+## A forma ponderada
 
-The mean value theorem for integrals also has a form in which the values of $f$ are averaged against a weight. Let $f$ be continuous on $[a, b]$ and let $g$ be Riemann integrable and nonnegative on the same interval. Under these conditions, there exists $c \in [a, b]$ such that:
+O teorema do valor médio para integrais também tem uma forma na qual os valores de $f$ são ponderados por um peso. Seja $f$ contínua em $[a, b]$ e seja $g$ integrável à Riemann e não negativa no mesmo intervalo. Sob essas condições, existe $c \in [a, b]$ tal que:
 
 $$\int_a^b f(x) g(x) \ dx = f(c) \int_a^b g(x) \ dx \tag{6}$$
 
-If $g(x) = 1,$ we obtain identity $(1),$ and the proof follows the same two steps. Multiplying the inequalities $m \leq f(x) \leq M$ by $g(x)$ gives:
+Se $g(x) = 1,$ obtemos a identidade $(1),$ e a demonstração segue os mesmos dois passos. Multiplicando as desigualdades $m \leq f(x) \leq M$ por $g(x)$ obtemos:
 
 $$m g(x) \leq f(x) g(x) \leq M g(x)$$
 
-The product $fg$ is Riemann integrable, and integrating the three terms gives:
+O produto $fg$ é integrável à Riemann, e integrando os três termos obtemos:
 
 $$m \int_a^b g(x) \ dx \leq \int_a^b f(x) g(x) \ dx \leq M \int_a^b g(x) \ dx \tag{7}$$
 
-Set $G = \int_a^b g(x) \ dx$ and consider the following cases:
+Defina $G = \int_a^b g(x) \ dx$ e considere os seguintes casos:
 
-+ if $G = 0,$ it follows from $(7)$ that the integral of the product $fg$ is zero, and hence identity $(6)$ holds for every choice of $c;$
-+ if $G > 0,$ dividing $(7)$ by $G$ shows that $\frac{1}{G} \int_a^b f(x) g(x) \ dx$ lies between $m$ and $M,$ and the intermediate value theorem provides a point $c$ such that:
++ se $G = 0,$ segue de $(7)$ que a integral do produto $fg$ é zero, e portanto a identidade $(6)$ vale para toda escolha de $c;$
++ se $G > 0,$ dividindo $(7)$ por $G$ mostra que $\frac{1}{G} \int_a^b f(x) g(x) \ dx$ está entre $m$ e $M,$ e o teorema do valor intermediário fornece um ponto $c$ tal que:
 
 $$f(c) = \frac{1}{G} \int_a^b f(x) g(x) \ dx$$
 
-The theorem has been proved for a nonnegative weight, but the same conclusion holds when $g$ is nonpositive throughout the interval. In this case the function $-g$ is nonnegative, so it satisfies the hypotheses of the case already proved.
+O teorema foi demonstrado para um peso não negativo, mas a mesma conclusão vale quando $g$ é não positiva em todo o intervalo. Neste caso, a função $-g$ é não negativa, logo satisfaz as hipóteses do caso já demonstrado.
 
 - - -
 
-Identity $(6)$ is the statement of the first mean value theorem for integrals. In a second form, $g$ is assumed to be monotone rather than of constant sign, and $f$ need only be Riemann integrable. Under these hypotheses, there exists $\xi \in [a, b]$ such that:
+A identidade $(6)$ é o enunciado do primeiro teorema do valor médio para integrais. Em uma segunda forma, $g$ é suposta monótona em vez de ter sinal constante, e $f$ precisa apenas ser integrável à Riemann. Sob essas hipóteses, existe $\xi \in [a, b]$ tal que:
 
 $$\int_a^b f(x) g(x) \ dx = g(a) \int_a^{\xi} f(x) \ dx + g(b) \int_{\xi}^b f(x) \ dx$$
 
-This form is used in proofs of the Dirichlet and Abel tests for the convergence of improper integrals with oscillatory integrands.
+Essa forma é usada em demonstrações dos testes de Dirichlet e de Abel para a convergência de integrais impróprias com integrandos oscilatórios.
 
-## Some examples
+## Alguns exemplos
 
-Consider a practical example in which we calculate the average value of the square root function and find a point where that value is attained. We have:
+Considere um exemplo prático no qual calculamos o valor médio da função raiz quadrada e encontramos um ponto onde esse valor é atingido. Temos:
 
 $$\int_0^9 \sqrt{x} \ dx = \left[ \frac{2}{3} x^{3/2} \right]_0^9 = \frac{2}{3} \cdot 27 = 18$$
 
-The interval has length 9, so the average value is:
+O intervalo tem comprimento 9, logo o valor médio é:
 
 $$\mu = \frac{1}{9} \int_0^9 \sqrt{x} \ dx = \frac{18}{9} = 2$$
 
-To locate the point, we solve $f(c) = \mu,$ that is, $\sqrt{c} = 2,$ obtaining $c = 4,$ which lies in the interior of the interval $(0, 9).$
+Para localizar o ponto, resolvemos $f(c) = \mu,$ isto é, $\sqrt{c} = 2,$ obtendo $c = 4,$ que está no interior do intervalo $(0, 9).$
 
-The point $c = 4$ lies to the left of 4.5, the midpoint of the interval. Since $\sqrt{x} > 2$ for $x \in (4, 9],$ the function lies above its average value on an interval of length 5, which is more than half the length of $[0, 9].$
+O ponto $c = 4$ está à esquerda de 4,5, o ponto médio do intervalo. Como $\sqrt{x} > 2$ para $x \in (4, 9],$ a função está acima de seu valor médio em um intervalo de comprimento 5, que é mais da metade do comprimento de $[0, 9].$
 
 - - -
 
-As we saw in the theoretical discussion, the theorem guarantees the existence of the point $c$ but not its uniqueness. Consider, for example, the following integral:
+Como vimos na discussão teórica, o teorema garante a existência do ponto $c$ mas não sua unicidade. Considere, por exemplo, a seguinte integral:
 
 $$\int_0^{\pi} \sin x \ dx = \left[ -\cos x \right]_0^{\pi} = -\cos \pi + \cos 0 = 1 + 1 = 2$$
 
-The interval has length $\pi,$ so the average value is:
+O intervalo tem comprimento $\pi,$ logo o valor médio é:
 
-$$\mu = \frac{2}{\pi} \approx 0.6366$$
+$$\mu = \frac{2}{\pi} \approx 0,6366$$
 
-The admissible points are the solutions of $\sin c = 2/\pi$ on $[0, \pi].$ On this interval, since the sine function is periodic, it takes every value in $(0, 1)$ exactly twice, at two points symmetric about $\pi/2,$ so the two solutions can be written in terms of the arcsine function:
+Os pontos admissíveis são as soluções de $\sin c = 2/\pi$ em $[0, \pi].$ Neste intervalo, como a função seno é periódica, ela assume cada valor em $(0, 1)$ exatamente duas vezes, em dois pontos simétricos em relação a $\pi/2,$ de modo que as duas soluções podem ser escritas em termos da função arco-seno:
 
-$$c_1 = \arcsin \frac{2}{\pi} \approx 0.690$$
+$$c_1 = \arcsin \frac{2}{\pi} \approx 0,690$$
 
-$$c_2 = \pi - \arcsin \frac{2}{\pi} \approx 2.451$$
+$$c_2 = \pi - \arcsin \frac{2}{\pi} \approx 2,451$$
 
 
-It is therefore important to remember that the set of admissible points $c$ may consist of a single point, a finite set, or an entire interval when $f$ is constant.
+É importante, portanto, lembrar que o conjunto de pontos admissíveis $c$ pode consistir em um único ponto, um conjunto finito, ou um intervalo inteiro quando $f$ é constante.
 
 - - -
 
-Finally, consider one last example in which the weighted form changes both the average and the point where it is attained. Take the power function $f(x) = x^2$ with the weight $g(x) = x$ on $[0, 2].$ The function $f$ is continuous and $g$ is nonnegative on the interval, so the hypotheses of the theorem are satisfied. The two integrals are:
+Por fim, considere um último exemplo no qual a forma ponderada altera tanto a média quanto o ponto onde ela é atingida. Tome a função potência $f(x) = x^2$ com o peso $g(x) = x$ em $[0, 2].$ A função $f$ é contínua e $g$ é não negativa no intervalo, logo as hipóteses do teorema são satisfeitas. As duas integrais são:
 
 $$\int_0^2 x^2 \cdot x \ dx = \left[ \frac{x^4}{4} \right]_0^2 = 4$$
 
 $$\int_0^2 x \ dx = \left[ \frac{x^2}{2} \right]_0^2 = 2$$
 
-The weighted average of $f$ is the quotient of the first integral by the second, namely $4/2 = 2.$ Setting $f(c) = 2$ gives $c^2 = 2,$ whose solutions are $\pm \sqrt{2}.$ Only the positive solution belongs to the interval, so:
+A média ponderada de $f$ é o quociente da primeira integral pela segunda, ou seja, $4/2 = 2.$ Fazendo $f(c) = 2$ obtemos $c^2 = 2,$ cujas soluções são $\pm \sqrt{2}.$ Apenas a solução positiva pertence ao intervalo, logo:
 
-$$c = \sqrt{2} \approx 1.414$$
+$$c = \sqrt{2} \approx 1,414$$
 
-For comparison, the unweighted average of the same function on the same interval is:
+Para comparação, a média não ponderada da mesma função no mesmo intervalo é:
 
 $$\frac{1}{2} \int_0^2 x^2 \ dx = \frac{1}{2} \cdot \frac{8}{3} = \frac{4}{3}$$
 
-This value is attained where $c^2 = 4/3,$ that is, at $c = 2/\sqrt{3} \approx 1.155.$ With the weight $x,$ the right-hand part of the interval is weighted more heavily than the left-hand part, and $f$ is larger there, so the weighted average exceeds the unweighted average and the point where it is attained shifts to the right.
+Esse valor é atingido onde $c^2 = 4/3,$ isto é, em $c = 2/\sqrt{3} \approx 1,155.$ Com o peso $x,$ a parte direita do intervalo é ponderada mais fortemente que a parte esquerda, e $f$ é maior ali, de modo que a média ponderada excede a média não ponderada e o ponto onde ela é atingida se desloca para a direita.

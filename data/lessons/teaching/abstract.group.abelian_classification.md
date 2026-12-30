@@ -1,29 +1,29 @@
-# Classification of finite abelian groups
+# Classificação dos grupos abelianos finitos
 
-## Prime Power Pieces
+## Peças de potências de primos
 
-Every finite abelian group decomposes into cyclic groups of prime power order.
+Todo grupo abeliano finito se decompõe em grupos cíclicos de ordem igual a uma potência de primo.
 
-The decomposition is unique up to reordering of the factors.
+A decomposição é única a menos de reordenação dos fatores.
 
-This is the structure theorem for finite abelian groups.
+Esse é o teorema da estrutura dos grupos abelianos finitos.
 
-## Counting the Types
+## Contagem dos tipos
 
-The number of abelian groups of order p to the n equals the number of partitions of n.
+O número de grupos abelianos de ordem \(p^n\) é igual ao número de partições de \(n\).
 
-For a general order, multiply the counts attached to the prime exponents.
+Para uma ordem geral, multiplique as contagens associadas aos expoentes dos primos.
 
-The classification problem becomes a small combinatorial calculation.
+O problema de classificação se torna um pequeno cálculo combinatório.
 
-## Invariant Factors
+## Fatores invariantes
 
-The invariant factor form orders the cyclic factors so that each order divides the next.
+A forma de fatores invariantes ordena os fatores cíclicos de modo que cada ordem divida a seguinte.
 
-The elementary divisor form keeps the prime powers separate.
+A forma de divisores elementares mantém as potências de primos separadas.
 
-Converting between the two forms is a reliable check on the decomposition.
+Converter entre as duas formas é uma verificação confiável da decomposição.
 
-To classify groups of a given order, factor the order and write the exponent of each prime. The number of partitions of each exponent gives the number of types. Multiply those counts to obtain the total for the order.
+Para classificar grupos de uma ordem dada, fatore a ordem e escreva o expoente de cada primo. O número de partições de cada expoente fornece o número de tipos. Multiplique essas contagens para obter o total para a ordem.
 
-Two groups of the same order can have different decompositions, so the count is a count of isomorphism types. The partition data records those types without listing every element.
+Dois grupos de mesma ordem podem ter decomposições diferentes, então a contagem é uma contagem de tipos de isomorfismo. Os dados das partições registram esses tipos sem listar cada elemento.

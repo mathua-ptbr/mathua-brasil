@@ -1,27 +1,27 @@
-# The Thomas algorithm
+# O algoritmo de Thomas
 
-The Thomas algorithm solves a tridiagonal system in linear time by eliminating the lower diagonal and then substituting backward.
+O algoritmo de Thomas resolve um sistema tridiagonal em tempo linear, eliminando a diagonal inferior e depois substituindo de trás para frente.
 
-## Tridiagonal structure
+## Estrutura tridiagonal
 
-Each equation involves only its own variable and its immediate neighbours. The matrix has one main diagonal and two off-diagonals.
+Cada equação envolve apenas sua própria variável e suas vizinhas imediatas. A matriz tem uma diagonal principal e duas diagonais secundárias.
 
-Storing only these three diagonals avoids the cost of a full matrix.
+Armazenar apenas essas três diagonais evita o custo de uma matriz completa.
 
-The first and last equations have only one neighbour, so their off-diagonal entries are zero.
+A primeira e a última equações têm apenas um vizinho, então suas entradas fora da diagonal são nulas.
 
-## Forward elimination
+## Eliminação progressiva
 
-Eliminate the lower diagonal from top to bottom. Each step updates the main diagonal and the right-hand side.
+Elimine a diagonal inferior de cima para baixo. Cada passo atualiza a diagonal principal e o lado direito.
 
-The updated coefficients are sometimes called the modified pivots. They must remain nonzero for the algorithm to continue.
+Os coeficientes atualizados são às vezes chamados de pivôs modificados. Eles devem permanecer não nulos para que o algoritmo continue.
 
-The work per row is constant, so the sweep is linear in the number of unknowns.
+O trabalho por linha é constante, então a varredura é linear no número de incógnitas.
 
-## Back substitution
+## Substituição regressiva
 
-After the forward sweep, the system is upper bidiagonal. Solve from the last equation upward.
+Após a varredura progressiva, o sistema é bidiagonal superior. Resolva da última equação para cima.
 
-The total work is linear in the number of unknowns, which is why the algorithm is preferred over general elimination for tridiagonal systems.
+O trabalho total é linear no número de incógnitas, e é por isso que o algoritmo é preferido em relação à eliminação geral para sistemas tridiagonais.
 
-A diagonal pivot can be small even when the matrix is nonsingular, so pivoting may still be needed for stability.
+Um pivô da diagonal pode ser pequeno mesmo quando a matriz é não singular, então o pivoteamento ainda pode ser necessário para a estabilidade.

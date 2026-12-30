@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spanning-tree bases and reduced costs",
-    "section": "Definition and notation",
+    "label": "Bases de árvore geradora e custos reduzidos",
+    "section": "Definição e notação",
     "subgoals": [
-      "State the size of a spanning-tree basis and count nonbasic arcs at lower and upper bounds",
-      "Define node potentials and the reduced cost convention for basic and nonbasic arcs",
-      "Identify the conditions for an entering arc at each bound"
+      "Enunciar o tamanho de uma base de árvore geradora e contar os arcos não básicos nos limites inferior e superior",
+      "Definir os potenciais dos nós e a convenção de custo reduzido para arcos básicos e não básicos",
+      "Identificar as condições para um arco entrante em cada limite"
     ]
   },
   {
-    "label": "Pivot derivation and ratio test",
-    "section": "Assumptions and derivation",
+    "label": "Derivação do pivô e teste da razão",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the objective change around a fundamental cycle as theta times the reduced cost",
-      "Apply the ratio test to find the leaving arc and preserve a spanning tree",
-      "Explain why reduced-cost signs certify optimality through LP duality"
+      "Deduzir a variação do objetivo ao longo de um ciclo fundamental como teta vezes o custo reduzido",
+      "Aplicar o teste da razão para encontrar o arco que sai e preservar uma árvore geradora",
+      "Explicar por que os sinais dos custos reduzidos certificam a otimalidade por meio da dualidade da programação linear"
     ]
   },
   {
-    "label": "Basis bookkeeping and pivot example",
-    "section": "Algorithm and worked example",
+    "label": "Contabilidade da base e exemplo de pivô",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute nonbasic lower-bound arc counts for a given node and arc total",
-      "Calculate the objective change of a specified cycle pivot",
-      "Verify that the updated basis remains connected and acyclic"
+      "Calcular as contagens de arcos não básicos no limite inferior para um dado nó e total de arcos",
+      "Calcular a variação do objetivo de um pivô de ciclo especificado",
+      "Verificar que a base atualizada permanece conexa e acíclica"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# Online algorithms and competitive analysis
+# Algoritmos online e análise competitiva
 
-Competitive analysis compares an online algorithm that acts without knowing future requests against an omniscient offline optimum, illustrated by ski rental and paging. This lesson develops Online algorithms and competitive analysis by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+A análise competitiva compara um algoritmo online que age sem conhecer as requisições futuras com um ótimo offline onisciente, ilustrada pelo aluguel de esquis e pela paginação. Esta lição desenvolve Algoritmos online e análise competitiva fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Online algorithms and competitive analysis: definitions and notation
+## Algoritmos online e análise competitiva: definições e notação
 
-Competitive analysis compares an online algorithm that acts without knowing future requests against an omniscient offline optimum, illustrated by ski rental and paging. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A análise competitiva compara um algoritmo online que age sem conhecer as requisições futuras com um ótimo offline onisciente, ilustrada pelo aluguel de esquis e pela paginação. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típica e $n$ denota uma contagem ou parâmetro finito.
 
-## Online algorithms and competitive analysis: core result
+## Algoritmos online e análise competitiva: resultado central
 
-The central claim for Online algorithms and competitive analysis is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Competitive analysis compares an online algorithm that acts without knowing future requests against an omniscient offline optimum, illustrated by ski rental and paging. The derivation below records the structural reason this works.
+A afirmação central para Algoritmos online e análise competitiva é verificada desdobrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. A análise competitiva compara um algoritmo online que age sem conhecer as requisições futuras com um ótimo offline onisciente, ilustrada pelo aluguel de esquis e pela paginação. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Online algorithms and competitive analysis: worked patterns
+## Algoritmos online e análise competitiva: padrões resolvidos
 
-Practice for Online algorithms and competitive analysis varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Algoritmos online e análise competitiva varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Online algorithms and competitive analysis: Competitive analysis compares an online algorithm that acts without knowing future requests against an omniscient offline optimum, illustrated by ski rental and paging.
+Algoritmos online e análise competitiva: a análise competitiva compara um algoritmo online que age sem conhecer as requisições futuras com um ótimo offline onisciente, ilustrada pelo aluguel de esquis e pela paginação.
 
-## Theorem
+## Teorema
 
-Under the definitions of Online algorithms and competitive analysis, every finite instance satisfies the characterization summarized here: Competitive analysis compares an online algorithm that acts without knowing future requests against an omniscient offline optimum, illustrated by ski rental and paging.
+Sob as definições de Algoritmos online e análise competitiva, toda instância finita satisfaz a caracterização aqui resumida: a análise competitiva compara um algoritmo online que age sem conhecer as requisições futuras com um ótimo offline onisciente, ilustrada pelo aluguel de esquis e pela paginação.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desdobre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A two-variable contribution to Online algorithms and competitive analysis equals 6 times first count plus 6 times second count. What is the total when the counts are 11 and 8?
+Uma contribuição de duas variáveis para Algoritmos online e análise competitiva é igual a 6 vezes a primeira contagem mais 6 vezes a segunda contagem. Qual é o total quando as contagens são 11 e 8?
 
-The answer is **114**. Substitute the counts: 6 times 11 plus 6 times 8 = 114.
+A resposta é **114**. Substitua as contagens: 6 vezes 11 mais 6 vezes 8 = 114.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Online algorithms and competitive analysis drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Algoritmos online e análise competitiva remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Online algorithms and competitive analysis is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Algoritmos online e análise competitiva é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cost models and asymptotic notation.
+Esta lição se apoia em Modelos de custo e notação assintótica.

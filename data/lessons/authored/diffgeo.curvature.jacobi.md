@@ -1,31 +1,31 @@
-# Jacobi fields
+# Campos de Jacobi
 
-Jacobi fields are infinitesimal variations of geodesics. They satisfy a linear second-order equation driven by curvature and determine conjugate points and the local focusing of geodesics.
+Os campos de Jacobi são variações infinitesimais de geodésicas. Eles satisfazem uma equação linear de segunda ordem governada pela curvatura e determinam os pontos conjugados e a focalização local das geodésicas.
 
-## Definition
+## Definição
 
-Let $\gamma$ be a geodesic in a Riemannian manifold and let $F(t,s)$ be a smooth variation of $\gamma$ by geodesics with $F(t,0)=\gamma(t)$. The variation field $J(t)=\partial_sF(t,0)\big|_{s=0}$ is a Jacobi field along $\gamma$ and satisfies the Jacobi equation
+Seja $\gamma$ uma geodésica em uma variedade riemanniana e seja $F(t,s)$ uma variação suave de $\gamma$ por geodésicas com $F(t,0)=\gamma(t)$. O campo de variação $J(t)=\partial_sF(t,0)\big|_{s=0}$ é um campo de Jacobi ao longo de $\gamma$ e satisfaz a equação de Jacobi
 $$J''+R(J,\gamma')\gamma'=0,$$
-where $J''$ is the covariant derivative along $\gamma$. A Jacobi field is determined by initial data $J(0)$ and $J'(0)$. Two points $\gamma(0)$ and $\gamma(t_0)$ are conjugate along $\gamma$ if there is a nonzero Jacobi field along $\gamma$ with $J(0)=0=J(t_0)$. The multiplicity is the dimension of the space of such Jacobi fields.
+onde $J''$ é a derivada covariante ao longo de $\gamma$. Um campo de Jacobi é determinado pelos dados iniciais $J(0)$ e $J'(0)$. Dois pontos $\gamma(0)$ e $\gamma(t_0)$ são conjugados ao longo de $\gamma$ se existe um campo de Jacobi não nulo ao longo de $\gamma$ com $J(0)=0=J(t_0)$. A multiplicidade é a dimensão do espaço de tais campos de Jacobi.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The space of Jacobi fields along a geodesic in an $n$-manifold has dimension $2n$. The subspace of Jacobi fields vanishing at $t=0$ has dimension $n$ and corresponds to variations through geodesics starting at $\gamma(0)$. In flat Euclidean space $R(J,\gamma')\gamma'=0$, so Jacobi fields are $J(t)=A+tB$. On a round sphere of radius $R$ the first conjugate point along a unit-speed geodesic occurs at distance $\pi R$ with multiplicity $n-1$.
+**Teorema.** O espaço de campos de Jacobi ao longo de uma geodésica em uma variedade de dimensão $n$ tem dimensão $2n$. O subespaço dos campos de Jacobi que se anulam em $t=0$ tem dimensão $n$ e corresponde a variações por geodésicas que partem de $\gamma(0)$. No espaço euclidiano plano $R(J,\gamma')\gamma'=0$, de modo que os campos de Jacobi são $J(t)=A+tB$. Em uma esfera de raio $R$, o primeiro ponto conjugado ao longo de uma geodésica de velocidade unitária ocorre à distância $\pi R$ com multiplicidade $n-1$.
 
-**Proof sketch.** The Jacobi equation is a linear second-order ODE system for the components of $J$ in a parallel frame along $\gamma$. The coefficients are smooth because the curvature tensor is smooth. Existence and uniqueness for each initial pair $(J(0),J'(0))$ gives a $2n$-dimensional solution space. If $J(0)=0$, the parameter $J'(0)$ alone determines $J$, giving dimension $n$. In flat space the curvature term vanishes and integrating $J''=0$ gives linear fields. On the sphere of radius $R$, curvature is $K=1/R^2$, so in a parallel normal frame the equation is $J''+(1/R^2)J=0$; the solutions vanishing at 0 are multiples of $\sin(t/R)$, which first vanishes at $t=\pi R$ in each of the $n-1$ normal directions, giving multiplicity $n-1$.
+**Esboço da demonstração.** A equação de Jacobi é um sistema linear de EDO de segunda ordem para as componentes de $J$ em um referencial paralelo ao longo de $\gamma$. Os coeficientes são suaves porque o tensor de curvatura é suave. A existência e a unicidade para cada par inicial $(J(0),J'(0))$ fornecem um espaço de soluções de dimensão $2n$. Se $J(0)=0$, o parâmetro $J'(0)$ sozinho determina $J$, o que dá dimensão $n$. No espaço plano o termo de curvatura se anula e a integração de $J''=0$ fornece campos lineares. Na esfera de raio $R$, a curvatura é $K=1/R^2$, de modo que, em um referencial normal paralelo, a equação é $J''+(1/R^2)J=0$; as soluções que se anulam em 0 são múltiplos de $\sin(t/R)$, que se anula pela primeira vez em $t=\pi R$ em cada uma das $n-1$ direções normais, dando multiplicidade $n-1$.
 
-## Worked example
+## Exemplo resolvido
 
-In flat Euclidean space let $J(t)=A+tB$. If in one coordinate $A=3$ and $B=4$, then at $t=2$ that coordinate is $J(2)=3+2\cdot4=11$. On $S^2$ a normal Jacobi field along a geodesic has the form $J(t)=A\cos t+B\sin t$. With $A=5$ and $B=-2$, at $t=\pi/2$ we get $J(\pi/2)=B=-2$.
+No espaço euclidiano plano, seja $J(t)=A+tB$. Se em uma coordenada $A=3$ e $B=4$, então em $t=2$ essa coordenada é $J(2)=3+2\cdot4=11$. Em $S^2$, um campo de Jacobi normal ao longo de uma geodésica tem a forma $J(t)=A\cos t+B\sin t$. Com $A=5$ e $B=-2$, em $t=\pi/2$ obtemos $J(\pi/2)=B=-2$.
 
-## Counterexample
+## Contraexemplo
 
-On a flat plane the nonzero Jacobi field $J(t)=t\,e_1$ vanishes only at $t=0$, so there are no conjugate points and every Jacobi field vanishing at the start stays nonzero for $t>0$. On the unit sphere the Jacobi field $J(t)=\sin t\,e_2$ vanishes at $t=\pi$, showing that nonzero Jacobi fields can vanish again and that geodesics stop being locally minimizing at conjugate points.
+Em um plano plano, o campo de Jacobi não nulo $J(t)=t\,e_1$ se anula apenas em $t=0$, de modo que não há pontos conjugados e todo campo de Jacobi que se anula no início permanece não nulo para $t>0$. Na esfera unitária, o campo de Jacobi $J(t)=\sin t\,e_2$ se anula em $t=\pi$, mostrando que campos de Jacobi não nulos podem se anular novamente e que as geodésicas deixam de ser localmente minimizantes nos pontos conjugados.
 
-## Common misconceptions
+## Erros comuns
 
-The scalar equation $J''+KJ=0$ is valid only in dimension two or for constant sectional curvature in a suitable parallel frame; in higher dimensions the curvature operator acts on the vector-valued Jacobi field. Also, a conjugate point is not always the cut point: the cut point can occur earlier than the first conjugate point in some directions.
+A equação escalar $J''+KJ=0$ é válida apenas em dimensão dois ou para curvatura seccional constante em um referencial paralelo adequado; em dimensões superiores o operador de curvatura atua sobre o campo de Jacobi vetorial. Além disso, um ponto conjugado nem sempre é o ponto de corte: o ponto de corte pode ocorrer antes do primeiro ponto conjugado em algumas direções.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on geodesics and the curvature tensor. It leads to comparison theorems, the Bonnet-Myers theorem and index form arguments.
+Baseia-se em geodésicas e no tensor de curvatura. Conduz aos teoremas de comparação, ao teorema de Bonnet-Myers e a argumentos com a forma do índice.

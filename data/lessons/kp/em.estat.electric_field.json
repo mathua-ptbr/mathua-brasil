@@ -1,29 +1,29 @@
 [
   {
-    "label": "Point-charge electric field strength",
-    "section": "Point-charge electric field strength",
+    "label": "Intensidade do campo elétrico de uma carga puntiforme",
+    "section": "Intensidade do campo elétrico de uma carga puntiforme",
     "subgoals": [
-      "Evaluate the electric field magnitude of a point charge from charge and distance",
-      "Determine field direction from the sign of the source charge",
-      "Superpose electric field components from multiple point charges"
+      "Calcular o módulo do campo elétrico de uma carga puntiforme a partir da carga e da distância",
+      "Determinar a direção do campo a partir do sinal da carga fonte",
+      "Somar vetorialmente as componentes do campo elétrico de várias cargas puntiformes"
     ]
   },
   {
-    "label": "Test-charge force and acceleration in a uniform field",
-    "section": "Test-charge force and acceleration in a uniform field",
+    "label": "Força e aceleração de uma carga de prova em um campo uniforme",
+    "section": "Força e aceleração de uma carga de prova em um campo uniforme",
     "subgoals": [
-      "Calculate the electric force on a test charge from F = qE",
-      "Compute particle acceleration in a uniform electric field using Newton's second law",
-      "Determine the direction of acceleration for positive and negative test charges"
+      "Calcular a força elétrica sobre uma carga de prova a partir de F = qE",
+      "Calcular a aceleração da partícula em um campo elétrico uniforme usando a segunda lei de Newton",
+      "Determinar a direção da aceleração para cargas de prova positivas e negativas"
     ]
   },
   {
-    "label": "Electric field of a finite charged ring on axis",
-    "section": "Electric field of a finite charged ring on axis",
+    "label": "Campo elétrico de um anel carregado finito sobre o eixo",
+    "section": "Campo elétrico de um anel carregado finito no eixo",
     "subgoals": [
-      "Project differential ring field elements onto the symmetry axis",
-      "Evaluate the axial field of a uniformly charged ring from Q, R and z",
-      "Check both the center limit z = 0 and far-field point-charge limit"
+      "Projetar os elementos diferenciais do campo do anel sobre o eixo de simetria",
+      "Calcular o campo axial de um anel uniformemente carregado a partir de Q, R e z",
+      "Verificar tanto o limite no centro z = 0 quanto o limite de carga puntiforme no campo distante"
     ]
   }
 ]

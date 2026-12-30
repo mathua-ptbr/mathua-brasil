@@ -1,21 +1,21 @@
-# Additive energy
+# Energia aditiva
 
-Additive energy counts the solutions of a plus b equals c plus d inside a set. It measures how many additive coincidences the set contains.
+A energia aditiva conta as soluções de a mais b igual a c mais d dentro de um conjunto. Ela mede quantas coincidências aditivas o conjunto contém.
 
-## The definition
+## A definição
 
-The energy is the number of ordered quadruples with equal sums. Every quadruple is counted, including the trivial ones where the pairs coincide.
+A energia é o número de quádruplas ordenadas com somas iguais. Toda quádrupla é contada, incluindo as triviais em que os pares coincidem.
 
-## Bounds
+## Cotas
 
-The energy is at least the cube of the set size and at most the cube of the set size times the set size. The lower bound comes from the trivial quadruples.
+A energia é no mínimo o cubo do tamanho do conjunto e no máximo o cubo do tamanho do conjunto vezes o tamanho do conjunto. A cota inferior vem das quádruplas triviais.
 
-## Structure
+## Estrutura
 
-Large energy forces additive structure, and small energy is a pseudorandomness condition. The energy is therefore a bridge between the two extremes.
+Energia grande força estrutura aditiva, e energia pequena é uma condição de pseudorrandomicidade. A energia é, portanto, uma ponte entre os dois extremos.
 
-To check your understanding, form all sums, lower bound and force a progression.
+Para verificar sua compreensão, forme todas as somas, obtenha a cota inferior e force uma progressão.
 
-Additive energy counts coincidences, and coincidences are exactly what structural theorems try to force or forbid.
+A energia aditiva conta coincidências, e coincidências são exatamente o que os teoremas estruturais tentam forçar ou proibir.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

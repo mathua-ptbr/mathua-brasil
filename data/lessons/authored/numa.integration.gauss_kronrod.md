@@ -1,27 +1,27 @@
-# Gauss-Kronrod quadrature
+# Quadratura de Gauss-Kronrod
 
-A Gauss-Kronrod pair adds nodes to a Gauss rule so the same evaluations also give an error estimate.
+Um par de Gauss-Kronrod adiciona nós a uma regra de Gauss para que as mesmas avaliações também forneçam uma estimativa de erro.
 
-## The embedded pair
+## O par embutido
 
-A 7-15 Gauss-Kronrod rule uses 15 nodes. Seven of them are the original Gauss nodes.
+Uma regra de Gauss-Kronrod 7-15 usa 15 nós. Sete deles são os nós de Gauss originais.
 
-The 15-node Kronrod rule gives a high-order estimate, while the 7-node subset gives a lower-order estimate.
+A regra de Kronrod de 15 nós fornece uma estimativa de ordem superior, enquanto o subconjunto de 7 nós fornece uma estimativa de ordem inferior.
 
-The two estimates bracket the true integral closely when the function is smooth.
+As duas estimativas delimitam a integral verdadeira de perto quando a função é suave.
 
-## The error estimate
+## A estimativa de erro
 
-The difference between the Kronrod and Gauss estimates estimates the quadrature error. A large difference signals that the interval needs refinement.
+A diferença entre as estimativas de Kronrod e de Gauss estima o erro de quadratura. Uma diferença grande sinaliza que o intervalo precisa de refinamento.
 
-The two rules share function values, so the error estimate costs only the eight new Kronrod evaluations.
+As duas regras compartilham valores da função, então a estimativa de erro custa apenas as oito novas avaliações de Kronrod.
 
-The estimate is not a rigorous bound, but it is a reliable practical indicator.
+A estimativa não é um limitante rigoroso, mas é um indicador prático confiável.
 
-## Composite cost
+## Custo composto
 
-With \(n\) panels, each panel uses 15 evaluations, so the total is \(15n\). Panels do not share nodes unless they meet at an endpoint.
+Com \(n\) painéis, cada painel usa 15 avaliações, então o total é \(15n\). Os painéis não compartilham nós, a menos que se encontrem em um extremo.
 
-Adaptive quadrature uses the error estimate to split only the panels that need it.
+A quadratura adaptativa usa a estimativa de erro para dividir apenas os painéis que precisam.
 
-The cost per panel is higher than for Simpson’s rule, but the error estimate comes for free.
+O custo por painel é maior do que para a regra de Simpson, mas a estimativa de erro vem de graça.

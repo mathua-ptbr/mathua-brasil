@@ -1,34 +1,34 @@
-# Hopf-Rinow theorem
+# Teorema de Hopf-Rinow
 
-The Hopf-Rinow theorem packages several global consequences of completeness on a connected Riemannian manifold. In particular every pair of points is joined by a minimizing geodesic.
+O teorema de Hopf-Rinow reúne várias consequências globais da completude em uma variedade riemanniana conexa. Em particular, todo par de pontos é unido por uma geodésica minimizante.
 
-## Definition
+## Definição
 
-A connected Riemannian manifold $(M,g)$ satisfies the Hopf-Rinow hypotheses when it is complete as a metric space or geodesically complete. For a point $p\in M$, the injectivity radius is the largest radius on which $\exp_p$ is a diffeomorphism onto its image, and the diameter is $\sup_{p,q}d_g(p,q)$ when finite. A cut point along a geodesic is the first point where the geodesic fails to minimize globally.
+Uma variedade riemanniana conexa $(M,g)$ satisfaz as hipóteses de Hopf-Rinow quando é completa como espaço métrico ou geodesicamente completa. Para um ponto $p\in M$, o raio de injetividade é o maior raio no qual $\exp_p$ é um difeomorfismo sobre sua imagem, e o diâmetro é $\sup_{p,q}d_g(p,q)$ quando finito. Um ponto de corte ao longo de uma geodésica é o primeiro ponto em que a geodésica deixa de minimizar globalmente.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Hopf-Rinow theorem: for a connected Riemannian manifold the following are equivalent:
-(1) $(M,d_g)$ is complete;
-(2) every geodesic extends for all real time;
-(3) every closed bounded subset of $M$ is compact;
-(4) for every pair $p,q\in M$ there exists a minimizing geodesic joining $p$ to $q$.
-Consequently a compact connected Riemannian manifold is complete, and a complete manifold has finite diameter only if it is bounded.
+**Teorema.** Teorema de Hopf-Rinow: para uma variedade riemanniana conexa, as afirmações a seguir são equivalentes:
+(1) $(M,d_g)$ é completa;
+(2) toda geodésica se estende para todo tempo real;
+(3) todo subconjunto fechado e limitado de $M$ é compacto;
+(4) para todo par $p,q\in M$ existe uma geodésica minimizante unindo $p$ a $q$.
+Consequentemente, uma variedade riemanniana conexa compacta é completa, e uma variedade completa tem diâmetro finito somente se for limitada.
 
-**Proof sketch.** The implication from metric completeness to geodesic extension uses local existence of geodesics and the fact that a maximal geodesic of finite lifetime would otherwise have parameter values forming a Cauchy sequence with an interior limit. Conversely geodesic completeness makes $\exp_p$ defined on all of $T_pM$. For any $q$, choose a minimizing sequence of curves from $p$ to $q$ and use the Arzelà-Ascoli theorem on a compact parameter interval after reparameterizing by arclength; a limit curve is a minimizing geodesic from $p$ to $q$. To prove closed balls are compact, show every sequence in a closed ball can be extended to a geodesic ray and use local compactness of the unit tangent sphere. Finally, compactness of closed balls gives boundedness and completeness of Cauchy sequences by compactness.
+**Esboço da demonstração.** A implicação da completude métrica para a extensão geodésica usa a existência local de geodésicas e o fato de que uma geodésica maximal de tempo de vida finito teria, caso contrário, valores de parâmetro formando uma sequência de Cauchy com limite interior. Reciprocamente, a completude geodésica faz com que $\exp_p$ esteja definida em todo o $T_pM$. Para qualquer $q$, escolha uma sequência minimizante de curvas de $p$ a $q$ e use o teorema de Arzelà-Ascoli em um intervalo compacto de parâmetros após reparametrizar pelo comprimento de arco; uma curva limite é uma geodésica minimizante de $p$ a $q$. Para provar que as bolas fechadas são compactas, mostre que toda sequência em uma bola fechada pode ser estendida a uma semirreta geodésica e use a compacidade local da esfera unitária tangente. Por fim, a compacidade das bolas fechadas fornece a limitação e a completude das sequências de Cauchy por compacidade.
 
-## Worked example
+## Exemplo resolvido
 
-The round sphere $S^n$ of radius $R$ is compact, hence complete. Its diameter is $\pi R$, and every pair of points is joined by a minimizing great-circle arc of length at most $\pi R$. For $R=2$ the diameter is $2\pi$ and the injectivity radius at every point is $\pi$. The flat square torus of side length 6 is complete with injectivity radius 3, because the shortest nonzero lattice vector has length 6 and half of it is the cut radius.
+A esfera redonda $S^n$ de raio $R$ é compacta, logo completa. Seu diâmetro é $\pi R$, e todo par de pontos é unido por um arco de círculo máximo minimizante de comprimento no máximo $\pi R$. Para $R=2$ o diâmetro é $2\pi$ e o raio de injetividade em todo ponto é $\pi$. O toro quadrado plano de lado 6 é completo com raio de injetividade 3, pois o vetor não nulo mais curto da rede tem comprimento 6 e a metade dele é o raio de corte.
 
-## Counterexample
+## Contraexemplo
 
-The open disk of radius 1 with the Euclidean metric is incomplete: a radial geodesic reaches the boundary in finite time and stops, and a closed bounded ball of radius $1/2$ inside the disk is compact, but there are closed bounded subsets near the boundary that are not compact in the disk. Also, an incomplete punctured plane has bounded closed balls that are not compact because they contain sequences converging to the removed origin. Thus completeness cannot be dropped from the equivalence.
+O disco aberto de raio 1 com a métrica euclidiana é incompleto: uma geodésica radial atinge a fronteira em tempo finito e para, e uma bola fechada e limitada de raio $1/2$ dentro do disco é compacta, mas há subconjuntos fechados e limitados próximos à fronteira que não são compactos no disco. Além disso, um plano perfurado incompleto tem bolas fechadas limitadas que não são compactas porque contêm sequências convergindo para a origem removida. Assim, a completude não pode ser dispensada da equivalência.
 
-## Common misconceptions
+## Erros comuns
 
-Completeness does not mean compactness: $\mathbb R^n$ is complete and noncompact. Compactness implies completeness, but the converse fails. Also, a geodesic that is minimizing up to the cut point may stop minimizing beyond it, for example a great-circle arc longer than half a great circle on a sphere.
+Completude não significa compacidade: $\mathbb R^n$ é completo e não compacto. A compacidade implica completude, mas a recíproca é falsa. Além disso, uma geodésica que é minimizante até o ponto de corte pode deixar de minimizar além dele, por exemplo um arco de círculo máximo maior que meio círculo máximo em uma esfera.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on completeness, normal coordinates and compactness. It is used in comparison geometry, geodesic convexity and global Riemannian geometry.
+Baseia-se em completude, coordenadas normais e compacidade. É usado em geometria de comparação, convexidade geodésica e geometria riemanniana global.

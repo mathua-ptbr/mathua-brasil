@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Intersect maximals",
-      "Use the p-group formula",
-      "Check normality"
+      "Interseção dos maximais",
+      "Usar a fórmula do p-grupo",
+      "Verificar a normalidade"
     ]
   },
   {
-    "label": "Non-generators",
-    "section": "Non-generators",
+    "label": "Não geradores",
+    "section": "Não geradores",
     "subgoals": [
-      "Remove one element",
-      "Compare generated subgroups",
-      "Apply the definition"
+      "Remover um elemento",
+      "Comparar subgrupos gerados",
+      "Aplicar a definição"
     ]
   },
   {
-    "label": "Quotient",
-    "section": "Quotient",
+    "label": "Quociente",
+    "section": "Quociente",
     "subgoals": [
-      "Compute the order",
-      "Identify the exponent",
-      "Count generators"
+      "Calcular a ordem",
+      "Identificar o expoente",
+      "Contar geradores"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fano's inequality and error probability",
-    "section": "Fano's inequality and error probability",
+    "label": "Desigualdade de Fano e probabilidade de erro",
+    "section": "Desigualdade de Fano e probabilidade de erro",
     "subgoals": [
-      "State the definition and hypotheses for Fano's inequality and error probability",
-      "Work through the derivation or bound in Fano's inequality and error probability",
-      "Apply Fano's inequality and error probability to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da desigualdade de Fano e da probabilidade de erro",
+      "Desenvolver a dedução ou o limitante na desigualdade de Fano e na probabilidade de erro",
+      "Aplicar a desigualdade de Fano e a probabilidade de erro a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Converse bound on decoding error",
-    "section": "Converse bound on decoding error",
+    "label": "Limitante converso sobre o erro de decodificação",
+    "section": "Cota de recíproca sobre o erro de decodificação",
     "subgoals": [
-      "State the definition and hypotheses for Converse bound on decoding error",
-      "Work through the derivation or bound in Converse bound on decoding error",
-      "Apply Converse bound on decoding error to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do limitante converso sobre o erro de decodificação",
+      "Desenvolver a dedução ou o limitante no limitante converso sobre o erro de decodificação",
+      "Aplicar o limitante converso sobre o erro de decodificação a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Binary case and tightness",
-    "section": "Binary case and tightness",
+    "label": "Caso binário e justeza",
+    "section": "Caso binário e exatidão",
     "subgoals": [
-      "State the definition and hypotheses for Binary case and tightness",
-      "Work through the derivation or bound in Binary case and tightness",
-      "Apply Binary case and tightness to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do caso binário e da justeza",
+      "Desenvolver a dedução ou o limitante no caso binário e na justeza",
+      "Aplicar o caso binário e a justeza a um exemplo finito concreto"
     ]
   }
 ]

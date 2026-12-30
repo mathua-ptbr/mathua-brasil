@@ -1,29 +1,29 @@
 [
   {
-    "label": "What Are Differential Equations?",
-    "section": "What Are Differential Equations?",
+    "label": "O que são equações diferenciais?",
+    "section": "O que são equações diferenciais?",
     "subgoals": [
-      "Bind F(x, f, f', ..., f^(n)) = 0 on interval I",
-      "Spot y' + x*y = 0 as a first-order sample",
-      "Distinguish general, particular, and initial-value solutions"
+      "Escrever F(x, f, f', ..., f^(n)) = 0 no intervalo I",
+      "Identificar y' + x*y = 0 como exemplo de primeira ordem",
+      "Distinguir soluções geral, particular e de valor inicial"
     ]
   },
   {
-    "label": "Order of a differential equation",
-    "section": "Order of a differential equation",
+    "label": "Ordem de uma equação diferencial",
+    "section": "Ordem de uma equação diferencial",
     "subgoals": [
-      "Scan for the highest derivative present",
-      "Grade the sample equation by its y'' term",
-      "Count one constant per order in the general solution"
+      "Procurar a derivada de maior ordem presente",
+      "Classificar a equação de exemplo pelo seu termo y''",
+      "Contar uma constante por ordem na solução geral"
     ]
   },
   {
-    "label": "Forms and Types of Differential Equations",
-    "section": "Forms and Types of Differential Equations",
+    "label": "Formas e tipos de equações diferenciais",
+    "section": "Formas e tipos de equações diferenciais",
     "subgoals": [
-      "Solve normal form y^(n) = F(x, y, ..., y^(n-1))",
-      "Detect autonomous form like y' = y^2 - 1",
-      "Frame the Cauchy problem with y(x0) = y0"
+      "Resolver a forma normal y^(n) = F(x, y, ..., y^(n-1))",
+      "Detectar a forma autônoma como y' = y^2 - 1",
+      "Formular o problema de Cauchy com y(x0) = y0"
     ]
   }
 ]

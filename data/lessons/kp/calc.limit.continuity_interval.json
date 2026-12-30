@@ -1,29 +1,29 @@
 [
   {
-    "label": "Denominators exclude points",
-    "section": "Denominators exclude points",
+    "label": "Denominadores excluem pontos",
+    "section": "Denominadores excluem pontos",
     "subgoals": [
-      "Set the denominator equal to zero",
-      "Remove each solution from the domain",
-      "Write the intervals between gaps"
+      "Iguale o denominador a zero",
+      "Remova cada solução do domínio",
+      "Escreva os intervalos entre as lacunas"
     ]
   },
   {
-    "label": "Domains with endpoints",
-    "section": "Domains with endpoints",
+    "label": "Domínios com extremidades",
+    "section": "Domínios com extremidades",
     "subgoals": [
-      "Solve a nonnegative-radicand inequality",
-      "Decide whether an endpoint is included",
-      "Write an open or closed interval"
+      "Resolva uma inequação com radicando não negativo",
+      "Decida se uma extremidade está incluída",
+      "Escreva um intervalo aberto ou fechado"
     ]
   },
   {
-    "label": "Several gaps at once",
-    "section": "Several gaps at once",
+    "label": "Várias lacunas ao mesmo tempo",
+    "section": "Várias lacunas ao mesmo tempo",
     "subgoals": [
-      "Remove every distinct zero of the denominator",
-      "Split the domain into separate intervals",
-      "Treat a repeated factor as one gap"
+      "Remova cada zero distinto do denominador",
+      "Divida o domínio em intervalos separados",
+      "Trate um fator repetido como uma única lacuna"
     ]
   }
 ]

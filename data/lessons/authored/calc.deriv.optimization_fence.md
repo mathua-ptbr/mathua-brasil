@@ -1,27 +1,27 @@
-# Optimization: fencing
+# Otimização: cercas
 
-A fencing problem fixes the amount of fence and asks for the largest enclosed area. The constraint reduces the problem to one variable.
+Um problema de cerca fixa a quantidade de cerca e pede a maior área cercada. A restrição reduz o problema a uma variável.
 
-## Writing the constraint
+## Escrevendo a restrição
 
-A pen against a river needs fence on three sides. If the two perpendicular sides have length \(x\), the parallel side has length \(P-2x\).
+Um cercado junto a um rio precisa de cerca em três lados. Se os dois lados perpendiculares têm comprimento \(x\), o lado paralelo tem comprimento \(P-2x\).
 
-The constraint is the total fence length. It eliminates one variable from the area formula.
+A restrição é o comprimento total da cerca. Ela elimina uma variável da fórmula da área.
 
-The river side is free, which is why only three sides appear.
+O lado do rio é livre, e é por isso que apenas três lados aparecem.
 
-## The area function
+## A função da área
 
-The area is \(A=x(P-2x)\). It is a downward parabola in \(x\).
+A área é \(A=x(P-2x)\). É uma parábola com concavidade para baixo em \(x\).
 
-The maximum occurs at the vertex, where the derivative is zero.
+O máximo ocorre no vértice, onde a derivada é zero.
 
-The endpoints of the feasible interval give zero area, so the vertex is the maximum.
+Os extremos do intervalo viável dão área zero, então o vértice é o máximo.
 
-## The optimal dimensions
+## As dimensões ótimas
 
-Differentiating gives \(P-4x=0\), so \(x=P/4\). The parallel side is \(P/2\).
+Derivando, obtém-se \(P-4x=0\), logo \(x=P/4\). O lado paralelo é \(P/2\).
 
-The optimal pen is twice as long as it is wide in the perpendicular direction. The maximum area is \(P^2/8\).
+O cercado ótimo tem o dobro do comprimento da largura na direção perpendicular. A área máxima é \(P^2/8\).
 
-Doubling the available fence quadruples the maximum area, which is a useful sanity check.
+Dobrar a cerca disponível quadruplica a área máxima, o que é uma verificação de coerência útil.

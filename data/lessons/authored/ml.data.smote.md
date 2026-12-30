@@ -1,18 +1,18 @@
-# Synthetic minority oversampling
+# Sobreamostragem sintética de minoria
 
-SMOTE creates synthetic minority examples by interpolating between a minority point and one of its nearest minority neighbours.
+O SMOTE cria exemplos sintéticos da classe minoritária interpolando entre um ponto minoritário e um de seus vizinhos minoritários mais próximos.
 
-## The synthetic point
+## O ponto sintético
 
-Choose a minority point and one of its k nearest minority neighbours. Pick a random interpolation weight between zero and one. The synthetic point is the weighted average of the two coordinates.
+Escolha um ponto minoritário e um de seus k vizinhos minoritários mais próximos. Sorteie um peso de interpolação aleatório entre zero e um. O ponto sintético é a média ponderada das duas coordenadas.
 
-## Neighbour count
+## Número de vizinhos
 
-The parameter k limits the neighbours considered for each minority point. A larger k gives more variety but may cross a class boundary. The count is part of the algorithm's configuration.
+O parâmetro k limita os vizinhos considerados para cada ponto minoritário. Um k maior proporciona mais variedade, mas pode cruzar uma fronteira de classe. O número faz parte da configuração do algoritmo.
 
-## Class balance
+## Balanceamento de classes
 
-Each synthetic example increases the minority count by one. The new total is the original count plus the number created. SMOTE changes the class ratio without collecting new data.
+Cada exemplo sintético aumenta a contagem da classe minoritária em uma unidade. O novo total é a contagem original mais a quantidade criada. O SMOTE altera a proporção entre as classes sem coletar novos dados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

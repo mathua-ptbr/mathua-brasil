@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reaction Gibbs energy and equilibrium constant K",
-    "section": "Reaction Gibbs energy and equilibrium constant K",
+    "label": "Energia de Gibbs de reação e constante de equilíbrio K",
+    "section": "Energia de Gibbs de reação e constante de equilíbrio K",
     "subgoals": [
-      "Relate standard reaction Gibbs energy Delta G^0 to K via Delta G^0 = -R T ln K",
-      "Compute reaction free energy Delta_r G = Delta_r G^0 + R T ln Q from reaction quotient Q",
-      "Predict forward or reverse reaction direction by comparing Q against K"
+      "Relacionar a energia de Gibbs padrão de reação Delta G^0 a K por meio de Delta G^0 = -R T ln K",
+      "Calcular a energia livre de reação Delta_r G = Delta_r G^0 + R T ln Q a partir do quociente de reação Q",
+      "Prever o sentido direto ou inverso da reação comparando Q com K"
     ]
   },
   {
-    "label": "Law of mass action for gas-phase partial pressures",
-    "section": "Law of mass action for gas-phase partial pressures",
+    "label": "Lei da ação das massas para pressões parciais em fase gasosa",
+    "section": "Lei da ação das massas para pressões parciais na fase gasosa",
     "subgoals": [
-      "Write K_p = prod (P_i / P^0)^(nu_i) using signed stoichiometric coefficients nu_i",
-      "Solve for equilibrium partial pressures or degree of dissociation from K_p",
-      "Convert between K_p and concentration constant K_c using K_p = K_c (R T / P^0)^(Delta nu)"
+      "Escrever K_p = prod (P_i / P^0)^(nu_i) usando coeficientes estequiométricos com sinal nu_i",
+      "Determinar pressões parciais de equilíbrio ou o grau de dissociação a partir de K_p",
+      "Converter entre K_p e a constante de concentração K_c usando K_p = K_c (R T / P^0)^(Delta nu)"
     ]
   },
   {
-    "label": "Van 't Hoff temperature dependence of K",
-    "section": "Van 't Hoff temperature dependence of K",
+    "label": "Dependência de K com a temperatura pela equação de van 't Hoff",
+    "section": "Dependência de K com a temperatura pela equação de van 't Hoff",
     "subgoals": [
-      "Apply the van 't Hoff equation ln(K_2/K_1) = -(Delta H^0 / R)(1/T_2 - 1/T_1)",
-      "Predict whether raising temperature increases or decreases K from the sign of Delta H^0",
-      "Determine standard reaction enthalpy Delta H^0 from equilibrium constants at two temperatures"
+      "Aplicar a equação de van 't Hoff ln(K_2/K_1) = -(Delta H^0 / R)(1/T_2 - 1/T_1)",
+      "Prever se o aumento da temperatura aumenta ou diminui K a partir do sinal de Delta H^0",
+      "Determinar a entalpia padrão de reação Delta H^0 a partir das constantes de equilíbrio em duas temperaturas"
     ]
   }
 ]

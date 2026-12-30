@@ -1,27 +1,27 @@
-# The derivative as a limit
+# A derivada como limite
 
-This lesson develops the derivative as a limit through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve a derivada como limite por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## The limit of a difference quotient
+## O limite de um quociente de diferenças
 
-The derivative at a point is the limit of the difference quotient as the step size shrinks. The quotient is the slope of a secant line, and the limit is the slope of the tangent line.
+A derivada em um ponto é o limite do quociente de diferenças quando o tamanho do passo diminui. O quociente é o coeficiente angular de uma reta secante, e o limite é o coeficiente angular da reta tangente.
 
-Write the definition with the point fixed and the step size as the variable. The numerator is a change in output and the denominator is a change in input. The limit must exist and be finite.
+Escreva a definição com o ponto fixo e o tamanho do passo como variável. O numerador é uma variação na saída e o denominador é uma variação na entrada. O limite deve existir e ser finito.
 
-The definition is not only a formula to memorise. It explains why differentiability is a local property and why a sharp corner has no derivative.
+A definição não é apenas uma fórmula para memorizar. Ela explica por que a diferenciabilidade é uma propriedade local e por que um bico acentuado não tem derivada.
 
-## Evaluating the limit algebraically
+## Calcular o limite algebricamente
 
-For a polynomial, expand the numerator and cancel the step size. The cancelled factor is the source of the zero in the denominator before the limit is taken.
+Para um polinômio, expanda o numerador e cancele o tamanho do passo. O fator cancelado é a origem do zero no denominador antes de tomar o limite.
 
-After cancellation, substitute zero for the step size. The remaining expression is the derivative. Checking the result against a derivative rule is a useful verification.
+Após o cancelamento, substitua zero no lugar do tamanho do passo. A expressão restante é a derivada. Conferir o resultado com uma regra de derivação é uma verificação útil.
 
-For a rational function, combine fractions before cancelling. For a radical, multiply by the conjugate. The algebra is different but the limiting step is the same.
+Para uma função racional, combine as frações antes de cancelar. Para um radical, multiplique pelo conjugado. A álgebra é diferente, mas o passo do limite é o mesmo.
 
-## Interpreting the derivative
+## Interpretar a derivada
 
-The derivative measures the instantaneous rate of change of the output with respect to the input. Its units are output units per input unit.
+A derivada mede a taxa de variação instantânea da saída em relação à entrada. Suas unidades são unidades de saída por unidade de entrada.
 
-At a point where the derivative is positive the function is increasing. Where it is negative the function is decreasing. Where it is zero the tangent is horizontal and the point is a candidate extremum.
+Em um ponto onde a derivada é positiva, a função é crescente. Onde é negativa, a função é decrescente. Onde é zero, a tangente é horizontal e o ponto é um candidato a extremo.
 
-The definition also gives a linear approximation. Near the point, the function is close to its tangent line, with an error that shrinks faster than the step size.
+A definição também fornece uma aproximação linear. Perto do ponto, a função está próxima de sua reta tangente, com um erro que diminui mais rápido que o tamanho do passo.

@@ -1,41 +1,41 @@
-# C-star algebras
+# Álgebras C-star
 
-A C-star algebra is a complex Banach algebra with an involution satisfying $\|a^*a\|=\|a\|^2$. This identity ties the algebraic involution to the norm, forces the involution to be isometric and gives the spectral and positivity theory used in operator algebras.
+Uma álgebra C-star é uma álgebra de Banach complexa com uma involução que satisfaz $\|a^*a\|=\|a\|^2$. Essa identidade liga a involução algébrica à norma, força a involução a ser isométrica e fornece a teoria espectral e de positividade usada em álgebras de operadores.
 
-## C-star algebras and the involution identity
+## Álgebras C-star e a identidade da involução
 
-A **C-star algebra** is a complex Banach algebra $\mathbb{A}$ with a map $*:\mathbb{A}\to\mathbb{A}$ such that $(a+b)^* = a^*+b^*$, $(\lambda a)^*=\overline{\lambda}a^*$, $(ab)^*=b^*a^*$, $a^{**}=a$ and the C-star identity $\|a^*a\|=\|a\|^2$ holds for every $a\in\mathbb{A}$. The involution is conjugate-linear and an anti-automorphism.
+Uma **álgebra C-star** é uma álgebra de Banach complexa $\mathbb{A}$ com um mapa $*:\mathbb{A}\to\mathbb{A}$ tal que $(a+b)^* = a^*+b^*$, $(\lambda a)^*=\overline{\lambda}a^*$, $(ab)^*=b^*a^*$, $a^{**}=a$ e a identidade C-star $\|a^*a\|=\|a\|^2$ vale para todo $a\in\mathbb{A}$. A involução é conjugado-linear e um anti-automorfismo.
 
-## Theorem
+## Teorema
 
-The involution is isometric: $\|a^*\|=\|a\|$ for every $a\in\mathbb{A}$.
+A involução é isométrica: $\|a^*\|=\|a\|$ para todo $a\in\mathbb{A}$.
 
-### Proof sketch
+### Esboço da demonstração
 
-From the C-star identity and submultiplicativity, $\|a\|^2=\|a^*a\|\le\|a^*\|\|a\|$, so $\|a\|\le\|a^*\|$ for $a\ne0$. Replacing $a$ by $a^*$ gives the reverse inequality, hence $\|a^*\|=\|a\|$ for every $a$.
+Da identidade C-star e da submultiplicatividade, $\|a\|^2=\|a^*a\|\le\|a^*\|\|a\|$, logo $\|a\|\le\|a^*\|$ para $a\ne0$. Substituindo $a$ por $a^*$ obtém-se a desigualdade inversa, portanto $\|a^*\|=\|a\|$ para todo $a$.
 
-A unital C-star algebra has identity 1 with $1^*=1$ and $\|1\|=1$ unless it is the zero algebra. The C-star identity is strictly stronger than submultiplicativity: it controls the involution.
+Uma álgebra C-star com unidade tem identidade 1 com $1^*=1$ e $\|1\|=1$, a menos que seja a álgebra nula. A identidade C-star é estritamente mais forte que a submultiplicatividade: ela controla a involução.
 
-## Worked example
+## Exemplo resolvido
 
-For any element of norm $\|a\|=r=17$, the identity gives $\|a^*a\|=17^2=289$ without any further hypothesis on $a$.
+Para qualquer elemento de norma $\|a\|=r=17$, a identidade fornece $\|a^*a\|=17^2=289$ sem qualquer hipótese adicional sobre $a$.
 
-## Sup norms on commutative examples and matrix algebras
+## Normas do supremo em exemplos comutativos e álgebras de matrizes
 
-For a compact Hausdorff space $X$ the algebra $C(X)$ of complex-valued continuous functions with the supremum norm and pointwise conjugation $f^*(x)=\overline{f(x)}$ is a commutative unital C-star algebra. Indeed $\|f^*f\|_\infty=\sup_x|\overline{f(x)}f(x)|=(\sup_x|f(x)|)^2=\|f\|_\infty^2$. For a finite set of $n$ points this algebra has complex dimension $n$. For each $n\ge1$ the algebra $M_n(\mathbb{C})$ with the operator norm and conjugate-transpose involution $A^*=\overline{A}^{\,T}$ is a unital C-star algebra of complex dimension $n^2$; for $n=38$ the dimension is $38^2=1444$. A less trivial scalar example is the norm of $f(t)=at-bt^2$ on $[0,1]$ in $C([0,1])$. If $a>0$, $b>0$ and $a<2b$, the vertex $t=a/(2b)$ lies in $(0,1)$, and the maximum value is $a^2/(4b)$. With $a=2$ and $b=9$ the supremum norm is $4/36=0.111\ldots$, which rounds to 0.11.
+Para um espaço de Hausdorff compacto $X$, a álgebra $C(X)$ das funções contínuas a valores complexos com a norma do supremo e a conjugação ponto a ponto $f^*(x)=\overline{f(x)}$ é uma álgebra C-star comutativa com unidade. De fato, $\|f^*f\|_\infty=\sup_x|\overline{f(x)}f(x)|=(\sup_x|f(x)|)^2=\|f\|_\infty^2$. Para um conjunto finito de $n$ pontos, essa álgebra tem dimensão complexa $n$. Para cada $n\ge1$, a álgebra $M_n(\mathbb{C})$ com a norma de operador e a involução de transposta conjugada $A^*=\overline{A}^{\,T}$ é uma álgebra C-star com unidade de dimensão complexa $n^2$; para $n=38$ a dimensão é $38^2=1444$. Um exemplo escalar menos trivial é a norma de $f(t)=at-bt^2$ em $[0,1]$ na álgebra $C([0,1])$. Se $a>0$, $b>0$ e $a<2b$, o vértice $t=a/(2b)$ está em $(0,1)$, e o valor máximo é $a^2/(4b)$. Com $a=2$ e $b=9$, a norma do supremo é $4/36=0,111\ldots$, que arredonda para 0,11.
 
-## Positive elements and spectrum
+## Elementos positivos e espectro
 
-In a unital C-star algebra an element $a$ is **self-adjoint** when $a^*=a$, and it is **positive** when $a=b^*b$ for some $b$ or equivalently when $a$ is self-adjoint and $\sigma(a)\subseteq[0,\infty)$. The spectral theorem or Gelfand-Naimark theory shows that self-adjoint elements have real spectrum, positive elements have nonnegative spectrum and unitary elements ($u^*u=uu^*=1$) have spectrum contained in the unit circle $\{|\lambda|=1\}$. Moreover a normal element satisfies $\|a\|=\rho(a)$, and for a self-adjoint element $\|a\|=\sup_{\lambda\in\sigma(a)}|\lambda|$. The C-star identity also implies that the involution is isometric and that the spectral radius of $a^*a$ equals $\|a\|^2$. For a self-adjoint element with eigenvalues $a$ and $b$ the norm is $\max(|a|,|b|)$, which can be checked directly on a diagonal matrix algebra. These properties are used to define states, representations and the GNS construction.
+Em uma álgebra C-star com unidade, um elemento $a$ é **autoadjunto** quando $a^*=a$, e é **positivo** quando $a=b^*b$ para algum $b$ ou, equivalentemente, quando $a$ é autoadjunto e $\sigma(a)\subseteq[0,\infty)$. O teorema espectral ou a teoria de Gelfand-Naimark mostra que elementos autoadjuntos têm espectro real, elementos positivos têm espectro não negativo e elementos unitários ($u^*u=uu^*=1$) têm espectro contido na circunferência unitária $\{|\lambda|=1\}$. Além disso, um elemento normal satisfaz $\|a\|=\rho(a)$, e para um elemento autoadjunto $\|a\|=\sup_{\lambda\in\sigma(a)}|\lambda|$. A identidade C-star também implica que a involução é isométrica e que o raio espectral de $a^*a$ é igual a $\|a\|^2$. Para um elemento autoadjunto com autovalores $a$ e $b$, a norma é $\max(|a|,|b|)$, o que pode ser verificado diretamente em uma álgebra de matrizes diagonal. Essas propriedades são usadas para definir estados, representações e a construção GNS.
 
-## Counterexample
+## Contraexemplo
 
-Let $\mathbb{A}=C^1([0,1])$ with the norm $\|f\|=\|f\|_\infty+\|f'\|_\infty$ and involution $f^*(t)=\overline{f(t)}$. This is a commutative unital Banach *-algebra, but it is not a C-star algebra. Let $f(t)=e^{2\pi i t}$. Then $f^*(t)f(t)=1$, so $\|f^*f\|=1$, while $\|f\|_\infty=1$ and $\|f'\|_\infty=2\pi$, giving $\|f\|=1+2\pi>1$. Hence $\|f^*f\|=1\ne(1+2\pi)^2=\|f\|^2$ and the C-star identity fails.
+Seja $\mathbb{A}=C^1([0,1])$ com a norma $\|f\|=\|f\|_\infty+\|f'\|_\infty$ e involução $f^*(t)=\overline{f(t)}$. Esta é uma *-álgebra de Banach comutativa com unidade, mas não é uma álgebra C-star. Seja $f(t)=e^{2\pi i t}$. Então $f^*(t)f(t)=1$, logo $\|f^*f\|=1$, enquanto $\|f\|_\infty=1$ e $\|f'\|_\infty=2\pi$, o que dá $\|f\|=1+2\pi>1$. Portanto $\|f^*f\|=1\ne(1+2\pi)^2=\|f\|^2$ e a identidade C-star falha.
 
-### Common mistake
+### Erro comum
 
-Assuming that every Banach algebra with an involution is a C-star algebra, or that $\|a^*\|=\|a\|$ and $\|a^*a\|=\|a\|^2$ are automatic from the involution axioms alone. The C-star identity is an extra norm axiom; without it positivity and the spectral characterization of self-adjoint elements can fail.
+Supor que toda álgebra de Banach com uma involução é uma álgebra C-star, ou que $\|a^*\|=\|a\|$ e $\|a^*a\|=\|a\|^2$ são automáticos apenas a partir dos axiomas da involução. A identidade C-star é um axioma extra de norma; sem ela, a positividade e a caracterização espectral dos elementos autoadjuntos podem falhar.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Banach algebras, Spectrum of an element and complex conjugation. It prepares Gelfand-Naimark theorem, spectral theory for normal operators and Stone's theorem.
+Esta aula se apoia em álgebras de Banach, espectro de um elemento e conjugação complexa. Ela prepara o teorema de Gelfand-Naimark, a teoria espectral para operadores normais e o teorema de Stone.

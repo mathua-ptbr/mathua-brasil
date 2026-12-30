@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two-mass symmetric coupled oscillator",
-    "section": "Two-mass symmetric coupled oscillator",
+    "label": "Oscilador acoplado simétrico de duas massas",
+    "section": "Oscilador acoplado simétrico de duas massas",
     "subgoals": [
-      "Compute symmetric omega_1 = sqrt(k/m) and antisymmetric omega_2 = sqrt((k + 2k_c)/m) frequencies",
-      "Construct the 2 by 2 stiffness matrix K and solve det(K - omega^2 M) = 0",
-      "Identify the eigenvector displacement ratios (1, 1) and (1, -1) for symmetric coupling"
+      "Calcular as frequências simétrica omega_1 = sqrt(k/m) e antissimétrica omega_2 = sqrt((k + 2k_c)/m)",
+      "Construir a matriz de rigidez K 2 por 2 e resolver det(K - omega^2 M) = 0",
+      "Identificar as razões de deslocamento dos autovetores (1, 1) e (1, -1) para o acoplamento simétrico"
     ]
   },
   {
-    "label": "Normal coordinates, superposition and beat frequency",
-    "section": "Normal coordinates, superposition and beat frequency",
+    "label": "Coordenadas normais, superposição e frequência de batimento",
+    "section": "Coordenadas normais, superposição e frequência de batimento",
     "subgoals": [
-      "Compute the beat frequency |omega_2 - omega_1| and full energy transfer time pi/|omega_2 - omega_1|",
-      "Decompose arbitrary initial displacements into normal-mode amplitudes q_1 and q_2",
-      "Verify orthogonality of normal-mode eigenvectors under the mass matrix M"
+      "Calcular a frequência de batimento |omega_2 - omega_1| e o tempo total de transferência de energia pi/|omega_2 - omega_1|",
+      "Decompor deslocamentos iniciais arbitrários nas amplitudes dos modos normais q_1 e q_2",
+      "Verificar a ortogonalidade dos autovetores dos modos normais em relação à matriz de massa M"
     ]
   },
   {
-    "label": "Free molecular modes and zero-frequency translation",
-    "section": "Free molecular modes and zero-frequency translation",
+    "label": "Modos moleculares livres e translação de frequência zero",
+    "section": "Modos moleculares livres e translação de frequência zero",
     "subgoals": [
-      "Compute vibrational frequency sqrt(k/mu) for a free two-mass oscillator with reduced mass mu",
-      "Identify the zero-frequency rigid-body translation mode when external wall springs are absent",
-      "Compute the stretch mode frequency of a symmetric linear triatomic molecule"
+      "Calcular a frequência vibracional sqrt(k/mu) para um oscilador livre de duas massas com massa reduzida mu",
+      "Identificar o modo de translação de corpo rígido de frequência zero quando não há molas externas de parede",
+      "Calcular a frequência do modo de estiramento de uma molécula triatômica linear simétrica"
     ]
   }
 ]

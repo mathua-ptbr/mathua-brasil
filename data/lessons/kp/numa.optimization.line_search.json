@@ -1,29 +1,29 @@
 [
   {
-    "label": "The exact step for a quadratic",
-    "section": "The exact step for a quadratic",
+    "label": "O passo exato para uma função quadrática",
+    "section": "O passo exato para uma função quadrática",
     "subgoals": [
-      "Derive the exact step",
-      "Reach the quadratic minimum",
-      "Interpret the direction sign"
+      "Deduzir o passo exato",
+      "Alcançar o mínimo da quadrática",
+      "Interpretar o sinal da direção"
     ]
   },
   {
-    "label": "Inexact line searches",
-    "section": "Inexact line searches",
+    "label": "Buscas lineares inexatas",
+    "section": "Buscas lineares inexatas",
     "subgoals": [
-      "State the Armijo condition",
-      "Explain the curvature condition",
-      "Recognize a step that is too short"
+      "Enunciar a condição de Armijo",
+      "Explicar a condição de curvatura",
+      "Reconhecer um passo curto demais"
     ]
   },
   {
-    "label": "Strong Wolfe and cost",
-    "section": "Strong Wolfe and cost",
+    "label": "Wolfe forte e custo",
+    "section": "Wolfe forte e custo",
     "subgoals": [
-      "Count the strong Wolfe conditions",
-      "Compare cost and step quality",
-      "Choose a practical stopping rule"
+      "Contar as condições de Wolfe forte",
+      "Comparar custo e qualidade do passo",
+      "Escolher um critério de parada prático"
     ]
   }
 ]

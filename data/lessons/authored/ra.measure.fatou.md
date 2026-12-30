@@ -1,17 +1,17 @@
-# Fatou's lemma
+# Lema de Fatou
 
-Fatou's lemma gives a lower bound for the limit inferior of integrals. It does not require monotonicity, only nonnegativity.
+O lema de Fatou fornece uma cota inferior para o limite inferior de integrais. Ele não exige monotonicidade, apenas não negatividade.
 
-## The lower bound
+## A cota inferior
 
-The limit inferior of the integrals is at least the integral of the pointwise limit inferior. The inequality can be strict. It is the first convergence theorem that does not assume monotonicity.
+O limite inferior das integrais é pelo menos a integral do limite inferior pontual. A desigualdade pode ser estrita. É o primeiro teorema de convergência que não assume monotonicidade.
 
-## A strict example
+## Um exemplo com desigualdade estrita
 
-Tall narrow rectangles can have constant integral while the pointwise limit is zero. The integral of the limit is zero, but the limit of the integrals is positive. This shows why the inequality is not equality.
+Retângulos altos e estreitos podem ter integral constante enquanto o limite pontual é zero. A integral do limite é zero, mas o limite das integrais é positivo. Isso mostra por que a desigualdade não é uma igualdade.
 
-## Nonnegative sequences
+## Sequências não negativas
 
-Fatou's lemma applies to nonnegative functions. A constant nonnegative function has integral equal to its value times the measure of the domain. The lower bound is exact in that case.
+O lema de Fatou se aplica a funções não negativas. Uma função constante não negativa tem integral igual ao seu valor vezes a medida do domínio. A cota inferior é exata nesse caso.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

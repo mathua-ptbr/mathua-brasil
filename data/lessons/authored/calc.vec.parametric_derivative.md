@@ -1,19 +1,19 @@
-# The derivative of a parametrised curve
+# A derivada de uma curva parametrizada
 
-A parametrised curve describes a path by giving each coordinate as a function of a third variable, \(t\), which is why it can carry loops and vertical stretches that a graph cannot.
+Uma curva parametrizada descreve um caminho dando cada coordenada como função de uma terceira variável, \(t\), e é por isso que ela pode apresentar laços e trechos verticais que um gráfico não consegue.
 
-## Dividing the derivatives
+## Dividindo as derivadas
 
-For \(x = x(t)\) and \(y = y(t)\), the slope of the path is
+Para \(x = x(t)\) e \(y = y(t)\), a inclinação do caminho é
 
 \[\frac{dy}{dx} = \frac{dy/dt}{dx/dt},\]
 
-which is the chain rule read backwards. The derivative in \(t\) is a velocity, and the slope is the ratio of the vertical speed to the horizontal speed.
+que é a regra da cadeia lida ao contrário. A derivada em \(t\) é uma velocidade, e a inclinação é a razão entre a velocidade vertical e a velocidade horizontal.
 
-## The slope at a point
+## A inclinação em um ponto
 
-For \(x = t^2\) and \(y = t^3\) we have \(dx/dt = 2t\) and \(dy/dt = 3t^2\), so \(dy/dx = 3t/2\). At \(t = 2\) the slope is 3, and at \(t = -2\) it is \(-3\): the two points have the same coordinates, and the path passes through them with opposite slopes.
+Para \(x = t^2\) e \(y = t^3\) temos \(dx/dt = 2t\) e \(dy/dt = 3t^2\), logo \(dy/dx = 3t/2\). Em \(t = 2\) a inclinação é 3, e em \(t = -2\) é \(-3\): os dois pontos têm as mesmas coordenadas, e o caminho passa por eles com inclinações opostas.
 
-## Curves a graph cannot carry
+## Curvas que um gráfico não consegue representar
 
-A circle parametrised as \(x = \cos t\), \(y = \sin t\) has \(dy/dx = -\cot t\), which is undefined where \(\sin t = 0\) even though the circle is smooth there: at those points the tangent is vertical, so a slope does not exist and the parametrisation is the honest description. That is the practical reason to parametrise: the path keeps its tangent where \(dy/dx\) does not.
+Uma circunferência parametrizada como \(x = \cos t\), \(y = \sin t\) tem \(dy/dx = -\cot t\), que não está definida onde \(\sin t = 0\), ainda que a circunferência seja lisa nesses pontos: neles a reta tangente é vertical, de modo que a inclinação não existe e a parametrização é a descrição honesta. Essa é a razão prática para parametrizar: o caminho conserva sua reta tangente onde \(dy/dx\) não existe.

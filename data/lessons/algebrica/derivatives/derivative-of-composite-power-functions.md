@@ -1,69 +1,69 @@
-> Content sourced from [Algebrica](https://algebrica.org/derivative-of-composite-power-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/derivative-of-composite-power-functions/), CC BY-NC 4.0
 
-## Composite Power Functions and Derivatives
+## Funções potência compostas e derivadas
 
-We have previously introduced how to calculate the [derivative](<../derivatives>) of a function at a point using the definition of the [difference quotient](<../difference-quotient>). We also studied how to differentiate simple functions and [composite functions](<the-derivative-of-a-composite-function/>). Now, let’s see how to differentiate power functions of the form:
+Já apresentamos anteriormente como calcular a [derivada](<../derivatives>) de uma função em um ponto usando a definição do [quociente diferencial](<../difference-quotient>). Também estudamos como derivar funções simples e [funções compostas](<the-derivative-of-a-composite-function/>). Agora, vejamos como derivar funções potência da forma:
 
 \[D[f(x)]^{g(x)} \]
 
-To calculate the derivative of such a function, a combination of the [logarithmic](<../logarithms>) rule and the derivative of [exponential functions](<../exponential-function>) is used. The general formula for the derivative of \(f(x)^g(x)\), with \(f\) and \(g\) differentiable, is as follows:
+Para calcular a derivada de uma função desse tipo, utiliza-se uma combinação da regra [logarítmica](<../logarithms>) com a derivada de [funções exponenciais](<../exponential-function>). A fórmula geral para a derivada de \(f(x)^g(x)\), com \(f\) e \(g\) deriváveis, é a seguinte:
 
 \[D[f(x)]^{g(x)} = f(x)^{g(x)} \left[ g'(x) \ln f(x) + g(x) \frac{f'(x)}{f(x)} \right ] \]
 
-Where:
+Onde:
 
-  * \( f(x)^{g(x)} \) is the original function.
-  * \( f'(x) \) is the derivative of \( f(x) \).
-  * \( \ln f(x) \) is the natural logarithm of \( f(x) \).
-  * \( g'(x) \) is the derivative of \( g(x) \).
-
-
-## Example
-
-Let’s consider the function \( y = x^{2x} \) as an example, and calculate its derivative.
+  * \( f(x)^{g(x)} \) é a função original.
+  * \( f'(x) \) é a derivada de \( f(x) \).
+  * \( \ln f(x) \) é o logaritmo natural de \( f(x) \).
+  * \( g'(x) \) é a derivada de \( g(x) \).
 
 
-First, let’s rewrite the function by applying the logarithm to both sides:
+## Exemplo
+
+Consideremos a função \( y = x^{2x} \) como exemplo e calculemos sua derivada.
+
+
+Primeiro, vamos reescrever a função aplicando o logaritmo a ambos os lados:
 
 \[\ln y = \ln(x^{2x})\]
 
-For the properties of logarithms \(\log_a(b^c) = c \cdot \log_a(b)\)
+Pelas propriedades dos logaritmos \(\log_a(b^c) = c \cdot \log_a(b)\)
 
-The equality can be rewritten as:
+A igualdade pode ser reescrita como:
 
 \[\ln y = 2x \cdot \ln(x)\]
 
 
-Since \(\ln y\) is a composite function, its derivative is
+Como \(\ln y\) é uma função composta, sua derivada é
 
 \[\frac{1}{y} \cdot y'\]
 
-Let’s compute the derivative for the element on the right-hand side of the equality \(2x \cdot \ln(x)\):
+Vamos calcular a derivada do elemento do lado direito da igualdade \(2x \cdot \ln(x)\):
 
 \[2 \cdot \ln(x) + 2x \cdot \frac{1}{x}\]
 
-We obtain:
+Obtemos:
 
 \[\frac{1}{y} \cdot y' = 2 \cdot \ln(x) + 2x \cdot \frac{1}{x}\]
 
 
-The equality can be rewritten as:
+A igualdade pode ser reescrita como:
 
 \[y' = y \cdot (2 \cdot \ln(x) + 2)\]
 
-Since \(y = x^{2x}\), we have:
+Como \(y = x^{2x}\), temos:
 
 \[y' = x^{2x} \cdot (2 \cdot \ln(x) + 2)\]
 
-Therefore, the derivative of \( y = x^2 \) is equal to:
+Portanto, a derivada de \( y = x^2 \) é igual a:
 
 \[x^{2x} \cdot (2 \cdot \ln(x) + 2)\]
 
-## Test yourself
+## Teste você mesmo
 
-  * \[\text{1. } \quad y = x^{2\cos(x)}\] [solution](<../derivative-a-1>)
+  * \[\text{1. } \quad y = x^{2\cos(x)}\] [solução](<../derivative-a-1>)
 
-  * \[\text{2. } \quad y = x^{\ln(x)}\] [solution](<../derivative-a-2>)
+  * \[\text{2. } \quad y = x^{\ln(x)}\] [solução](<../derivative-a-2>)
 
 
-##### The proposed functions are designed to help you consolidate your understanding of composite function derivatives. Try solving them independently before checking the solutions provided.
+##### As funções propostas foram elaboradas para ajudá-lo a consolidar sua compreensão das derivadas de funções compostas. Tente resolvê-las de forma independente antes de verificar as soluções fornecidas.

@@ -1,43 +1,43 @@
-# Arrow's impossibility theorem
+# Teorema da impossibilidade de Arrow
 
-Arrow's impossibility theorem states that no social welfare function can simultaneously satisfy unrestricted domain, non-dictatorship, Pareto efficiency and independence of irrelevant alternatives when there are at least three alternatives. The theorem reveals a fundamental tension between respecting individual preferences and producing a consistent collective ranking. Its axioms are the benchmark for evaluating social choice mechanisms.
+O teorema da impossibilidade de Arrow afirma que nenhuma função de bem-estar social pode satisfazer simultaneamente domínio irrestrito, não ditadura, eficiência de Pareto e independência de alternativas irrelevantes quando há pelo menos três alternativas. O teorema revela uma tensão fundamental entre respeitar as preferências individuais e produzir uma ordenação coletiva consistente. Seus axiomas são a referência para avaliar mecanismos de escolha social.
 
-## Independence of irrelevant alternatives
+## Independência de alternativas irrelevantes
 
-Independence of irrelevant alternatives (IIA) requires the social ranking of two alternatives $x$ and $y$ to depend only on how voters rank $x$ against $y$, not on their rankings of other alternatives. With $m$ alternatives, the number of ordered pairs of distinct alternatives is
+A independência de alternativas irrelevantes (IIA) exige que a ordenação social de duas alternativas $x$ e $y$ dependa apenas de como os eleitores ordenam $x$ em relação a $y$, e não de suas ordenações das demais alternativas. Com $m$ alternativas, o número de pares ordenados de alternativas distintas é
 $$m(m-1),$$
-and with $m=5$ there are 20 ordered comparisons. Each pair's relative social ranking must be determined separately. This axiom blocks score-based rules such as Borda count because a third alternative can change the margin between two others.
+e com $m=5$ há 20 comparações ordenadas. A ordenação social relativa de cada par deve ser determinada separadamente. Esse axioma bloqueia regras baseadas em pontuação, como a contagem de Borda, porque uma terceira alternativa pode alterar a margem entre outras duas.
 
-## Rankings and positional restrictions
+## Ordenações e restrições posicionais
 
-A strict ranking of $m$ alternatives is a permutation of the alternatives, so there are $m!$ strict rankings. If a designated alternative is fixed at rank $r$ counting from the top, the remaining $m-1$ alternatives can be arranged arbitrarily, giving
+Uma ordenação estrita de $m$ alternativas é uma permutação das alternativas, portanto há $m!$ ordenações estritas. Se uma alternativa designada for fixada na posição $r$ contada a partir do topo, as $m-1$ alternativas restantes podem ser arranjadas arbitrariamente, o que dá
 $$(m-1)!$$
-rankings for that rank position. For example with $m=4$ alternatives there are $4!=24$ rankings in total, and for any fixed rank $r$ there are $3!=6$ rankings placing a chosen alternative there. This counting is useful for evaluating the size of preference profiles and the number of inputs to a social welfare function.
+ordenações para aquela posição. Por exemplo, com $m=4$ alternativas há $4!=24$ ordenações no total, e para qualquer posição fixa $r$ há $3!=6$ ordenações que colocam uma alternativa escolhida ali. Essa contagem é útil para avaliar o tamanho dos perfis de preferência e o número de entradas de uma função de bem-estar social.
 
-## Dictatorships and unrestricted domain
+## Ditaduras e domínio irrestrito
 
-A dictatorial social welfare function always ranks alternatives according to one designated voter's ranking, regardless of the other voters. With $n$ voters and at least three alternatives, choosing one voter as dictator gives $n$ dictatorial social welfare functions, one for each possible dictator. Arrow's theorem says that if a social welfare function with at least three alternatives satisfies unrestricted domain, Pareto unanimity and IIA, then it must be one of these $n$ dictatorships. For example with $n=9$ voters there are 9 dictatorial social welfare functions.
+Uma função de bem-estar social ditatorial sempre ordena as alternativas de acordo com a ordenação de um eleitor designado, independentemente dos demais eleitores. Com $n$ eleitores e pelo menos três alternativas, escolher um eleitor como ditador dá $n$ funções de bem-estar social ditatoriais, uma para cada possível ditador. O teorema de Arrow diz que, se uma função de bem-estar social com pelo menos três alternativas satisfaz domínio irrestrito, unanimidade de Pareto e IIA, então ela deve ser uma dessas $n$ ditaduras. Por exemplo, com $n=9$ eleitores há 9 funções de bem-estar social ditatoriais.
 
-## Definition
+## Definição
 
-Let $X$ be a finite set of at least three alternatives and $N$ a finite set of voters. A social welfare function $F$ maps each profile of strict voter rankings to a social ranking of $X$. $F$ satisfies unrestricted domain if it is defined for every profile, Pareto efficiency if all voters ranking $x$ above $y$ implies society ranks $x$ above $y$, IIA if the social ranking of any pair $\{x,y\}$ depends only on voter rankings restricted to $\{x,y\}$ and dictatorship if there exists a voter $d$ such that $F$ always agrees with $d$'s ranking. Arrow's theorem states that no $F$ satisfies all four axioms when $|X|\ge3$ and $|N|\ge2$.
+Seja $X$ um conjunto finito de pelo menos três alternativas e $N$ um conjunto finito de eleitores. Uma função de bem-estar social $F$ associa cada perfil de ordenações estritas dos eleitores a uma ordenação social de $X$. $F$ satisfaz domínio irrestrito se estiver definida para todo perfil, eficiência de Pareto se todos os eleitores ordenando $x$ acima de $y$ implicar que a sociedade ordena $x$ acima de $y$, IIA se a ordenação social de qualquer par $\{x,y\}$ depender apenas das ordenações dos eleitores restritas a $\{x,y\}$ e ditadura se existir um eleitor $d$ tal que $F$ sempre concorde com a ordenação de $d$. O teorema de Arrow afirma que nenhum $F$ satisfaz os quatro axiomas quando $|X|\ge3$ e $|N|\ge2$.
 
-## Derivation
+## Dedução
 
-The standard proof proceeds in two lemmas. First, a pivotal voter exists for a pair of alternatives: varying voters one at a time from unanimously ranking $x$ above $y$ to unanimously ranking $y$ above $x$ must produce a social switch at some voter, and IIA lets this switch be identified with a decisive voter on that pair. Second, decisiveness on one pair extends to all pairs and all profiles using Pareto and IIA, showing that the pivotal voter is a dictator. Therefore the only social welfare functions satisfying unrestricted domain, Pareto and IIA are dictatorships, and there are exactly $n$ of them. Counting pairs and rankings is separate combinatorics: $m(m-1)$ ordered pairs and $m!$ strict rankings, with $(m-1)!$ rankings for each fixed position of a designated alternative.
+A prova padrão procede em dois lemas. Primeiro, existe um eleitor pivô para um par de alternativas: variar os eleitores um a um de ordenar unanimemente $x$ acima de $y$ para ordenar unanimemente $y$ acima de $x$ deve produzir uma mudança social em algum eleitor, e a IIA permite identificar essa mudança com um eleitor decisivo naquele par. Segundo, a decisividade em um par se estende a todos os pares e a todos os perfis usando Pareto e IIA, mostrando que o eleitor pivô é um ditador. Portanto, as únicas funções de bem-estar social que satisfazem domínio irrestrito, Pareto e IIA são ditaduras, e há exatamente $n$ delas. A contagem de pares e ordenações é combinatória à parte: $m(m-1)$ pares ordenados e $m!$ ordenações estritas, com $(m-1)!$ ordenações para cada posição fixa de uma alternativa designada.
 
-## Worked example
+## Exemplo resolvido
 
-An election has $m=4$ alternatives and $n=7$ voters. There are $4!=24$ possible strict rankings of the alternatives and $4(3)=12$ ordered pairs of distinct alternatives. Placing a fixed alternative at rank 2 leaves $3!=6$ rankings of the remaining alternatives. Arrow's theorem says that if the rule satisfies unrestricted domain, Pareto and IIA, society must follow one of the 7 voters as dictator. Thus among the 7 dictatorial rules there is no non-dictatorial rule maintaining all three axioms.
+Uma eleição tem $m=4$ alternativas e $n=7$ eleitores. Há $4!=24$ ordenações estritas possíveis das alternativas e $4(3)=12$ pares ordenados de alternativas distintas. Colocar uma alternativa fixa na posição 2 deixa $3!=6$ ordenações das alternativas restantes. O teorema de Arrow diz que, se a regra satisfaz domínio irrestrito, Pareto e IIA, a sociedade deve seguir um dos 7 eleitores como ditador. Assim, entre as 7 regras ditatoriais, não há regra não ditatorial que mantenha os três axiomas.
 
-## Counterexample
+## Contraexemplo
 
-Pairwise majority rule satisfies Pareto and unrestricted domain but violates transitivity, not IIA: the Condorcet cycle on three alternatives produces $A\succ B$, $B\succ C$ and $C\succ A$, so it is not a social welfare function producing a transitive ranking. Borda count produces a transitive ranking and satisfies Pareto but violates IIA because adding a third alternative can change the relative social ranking of the original two. These failures illustrate why Arrow's conditions cannot all coexist.
+A regra da maioria aos pares satisfaz Pareto e domínio irrestrito, mas viola a transitividade, não a IIA: o ciclo de Condorcet em três alternativas produz $A\succ B$, $B\succ C$ e $C\succ A$, portanto não é uma função de bem-estar social que produz uma ordenação transitiva. A contagem de Borda produz uma ordenação transitiva e satisfaz Pareto, mas viola a IIA porque acrescentar uma terceira alternativa pode alterar a ordenação social relativa das duas originais. Essas falhas ilustram por que as condições de Arrow não podem coexistir todas.
 
-### Common mistake
+### Erro comum
 
-Students sometimes claim Arrow's theorem says no social choice is possible at all, or forget that unrestricted domain and at least three alternatives are essential hypotheses. The theorem rules out non-dictatorial social welfare functions satisfying all axioms on unrestricted domains with three or more alternatives.
+Os estudantes às vezes afirmam que o teorema de Arrow diz que nenhuma escolha social é possível, ou esquecem que domínio irrestrito e pelo menos três alternativas são hipóteses essenciais. O teorema descarta funções de bem-estar social não ditatoriais que satisfaçam todos os axiomas em domínios irrestritos com três ou mais alternativas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Social choice rules and Condorcet paradox. It provides the foundation for Strategy-proofness and Gibbard-Satterthwaite.
+Esta aula se baseia em Regras de escolha social e Paradoxo de Condorcet. Ela fornece a base para Estratégia à prova de manipulação e Gibbard-Satterthwaite.

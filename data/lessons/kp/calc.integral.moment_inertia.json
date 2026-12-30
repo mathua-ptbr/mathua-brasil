@@ -1,29 +1,29 @@
 [
   {
-    "label": "Resistance to rotation",
-    "section": "Resistance to rotation",
+    "label": "Resistência à rotação",
+    "section": "Resistência à rotação",
     "subgoals": [
-      "Write I = integral r^2 dm",
-      "Use the sum for point masses",
-      "Square the distance"
+      "Escrever I = integral r^2 dm",
+      "Usar a soma para massas pontuais",
+      "Elevar a distância ao quadrado"
     ]
   },
   {
-    "label": "Worked: a rod, a disk and point masses",
-    "section": "Worked: a rod, a disk and point masses",
+    "label": "Resolvido: uma barra, um disco e massas pontuais",
+    "section": "Resolvido: uma barra, um disco e massas pontuais",
     "subgoals": [
-      "Use ML^2/12 about the centre",
-      "Use ML^2/3 about an end",
-      "Use (1/2)MR^2 for the disk"
+      "Usar ML^2/12 em relação ao centro",
+      "Usar ML^2/3 em relação a uma extremidade",
+      "Usar (1/2)MR^2 para o disco"
     ]
   },
   {
-    "label": "Choosing the axis",
-    "section": "Choosing the axis",
+    "label": "Escolha do eixo",
+    "section": "Escolha do eixo",
     "subgoals": [
-      "State the axis with the problem",
-      "Apply the parallel-axis theorem",
-      "Compare centre and end for a rod"
+      "Indicar o eixo junto com o problema",
+      "Aplicar o teorema dos eixos paralelos",
+      "Comparar centro e extremidade para uma barra"
     ]
   }
 ]

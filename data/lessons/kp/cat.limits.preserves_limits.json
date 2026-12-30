@@ -1,29 +1,29 @@
 [
   {
-    "label": "Preservation of products",
-    "section": "Preservation of products",
+    "label": "Preservação de produtos",
+    "section": "Preservação de produtos",
     "subgoals": [
-      "State the definition and hypotheses in preservation of products",
-      "Compute the finite count or construction in preservation of products",
-      "Test a boundary case or counterexample for preservation of products"
+      "Enunciar a definição e as hipóteses na preservação de produtos",
+      "Calcular a contagem finita ou a construção na preservação de produtos",
+      "Testar um caso limite ou contraexemplo para a preservação de produtos"
     ]
   },
   {
-    "label": "Preservation of powers",
-    "section": "Preservation of powers",
+    "label": "Preservação de potências",
+    "section": "Preservação de potências",
     "subgoals": [
-      "State the definition and hypotheses in preservation of powers",
-      "Compute the finite count or construction in preservation of powers",
-      "Test a boundary case or counterexample for preservation of powers"
+      "Enunciar a definição e as hipóteses na preservação de potências",
+      "Calcular a contagem finita ou a construção na preservação de potências",
+      "Testar um caso limite ou contraexemplo para a preservação de potências"
     ]
   },
   {
-    "label": "Preservation of pullbacks",
-    "section": "Preservation of pullbacks",
+    "label": "Preservação de pullbacks",
+    "section": "Preservação de pullbacks",
     "subgoals": [
-      "State the definition and hypotheses in preservation of pullbacks",
-      "Compute the finite count or construction in preservation of pullbacks",
-      "Test a boundary case or counterexample for preservation of pullbacks"
+      "Enunciar a definição e as hipóteses na preservação de pullbacks",
+      "Calcular a contagem finita ou a construção na preservação de pullbacks",
+      "Testar um caso limite ou contraexemplo para a preservação de pullbacks"
     ]
   }
 ]

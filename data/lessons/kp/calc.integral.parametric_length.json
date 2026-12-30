@@ -1,29 +1,29 @@
 [
   {
-    "label": "The speed of a parametrisation",
-    "section": "The speed of a parametrisation",
+    "label": "A velocidade de uma parametrização",
+    "section": "A velocidade de uma parametrização",
     "subgoals": [
-      "Differentiate both coordinate functions",
-      "Form the speed",
-      "Evaluate the speed at a point"
+      "Derivar ambas as funções coordenadas",
+      "Formar a velocidade",
+      "Calcular a velocidade em um ponto"
     ]
   },
   {
-    "label": "The length integral",
-    "section": "The length integral",
+    "label": "A integral do comprimento",
+    "section": "A integral do comprimento",
     "subgoals": [
-      "Write the length integral",
-      "Compute it for a circle",
-      "Compare with the circumference"
+      "Escrever a integral do comprimento",
+      "Calculá-la para um círculo",
+      "Comparar com o comprimento da circunferência"
     ]
   },
   {
-    "label": "A straight segment",
-    "section": "A straight segment",
+    "label": "Um segmento de reta",
+    "section": "Um segmento de reta",
     "subgoals": [
-      "Parametrise a straight segment",
-      "Integrate the constant speed",
-      "Compare with the endpoint distance"
+      "Parametrizar um segmento de reta",
+      "Integrar a velocidade constante",
+      "Comparar com a distância entre os extremos"
     ]
   }
 ]

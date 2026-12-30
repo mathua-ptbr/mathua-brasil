@@ -1,25 +1,25 @@
-# Adam Optimizer Details
+# Detalhes do Otimizador Adam
 
-**Adam:** Track a first moment $m$ (mean gradient, momentum) and second moment $v$ (mean squared gradient, RMSProp-style scale), bias-correct both, and update $w \leftarrow w - \eta\hat{m}/(\sqrt{\hat{v}}+\epsilon)$. Defaults $\beta_1 = 0.9$, $\beta_2 = 0.999$, $\epsilon = 10^{-8}$: adaptive step per weight.
+**Adam:** Acompanha um primeiro momento $m$ (gradiente médio, momento) e um segundo momento $v$ (gradiente quadrático médio, escala no estilo RMSProp), corrige ambos pelo viés e atualiza $w \leftarrow w - \eta\hat{m}/(\sqrt{\hat{v}}+\epsilon)$. Padrões $\beta_1 = 0,9$, $\beta_2 = 0,999$, $\epsilon = 10^{-8}$: passo adaptativo por peso.
 
-## Worked: the first update
+## Resolvido: a primeira atualização
 
-Take first step $t = 1$ with gradient $g = 2$, $m = 0$, $v = 0$, $\eta = 0.1$:
-1. Update moments: $m = 0.9\cdot 0 + 0.1\cdot 2 = 0.2$; $v = 0.999\cdot 0 + 0.001\cdot 4 = 0.004$.
-2. Bias-correct (early averages start at zero): $\hat{m} = 0.2/(1-0.9) = 2$; $\hat{v} = 0.004/(1-0.999) = 4$.
-3. Step: $0.1\cdot 2/(\sqrt{4}+\epsilon) = 0.1$, the correction recovered the true gradient scale exactly.
+Considere o primeiro passo $t = 1$ com gradiente $g = 2$, $m = 0$, $v = 0$, $\eta = 0,1$:
+1. Atualize os momentos: $m = 0,9\cdot 0 + 0,1\cdot 2 = 0,2$; $v = 0,999\cdot 0 + 0,001\cdot 4 = 0,004$.
+2. Corrija pelo viés (as médias iniciais começam em zero): $\hat{m} = 0,2/(1-0,9) = 2$; $\hat{v} = 0,004/(1-0,999) = 4$.
+3. Passo: $0,1\cdot 2/(\sqrt{4}+\epsilon) = 0,1$, a correção recuperou exatamente a escala verdadeira do gradiente.
 
-So bias correction matters early: without it the first step would use $m = 0.2$ raw and crawl at a tenth of the intended size.
+Portanto, a correção de viés importa desde o início: sem ela, o primeiro passo usaria $m = 0,2$ bruto e avançaria a um décimo do tamanho pretendido.
 
-## Worked: why moments adapt
+## Resolvido: por que os momentos se adaptam
 
-Take gradients alternating $+5, -5$ across valley walls with steady $+0.3$ downhill:
-1. The first moment averages the walls to near zero while the 0.3 accumulates, momentum damps oscillation, keeps descent.
-2. The second moment records wall variance $\approx 25$, so wall steps scale by $1/5$ while the downhill direction scales larger.
-3. Each weight thus gets its own effective rate $\eta/\sqrt{v}$: steep noisy directions throttled, quiet steady ones promoted.
+Considere gradientes alternando $+5, -5$ pelas paredes do vale com um $+0,3$ constante ladeira abaixo:
+1. O primeiro momento faz as paredes tenderem a zero em média, enquanto o 0,3 se acumula; o momento amortece a oscilação e mantém a descida.
+2. O segundo momento registra a variância das paredes $\approx 25$, então os passos nas paredes são escalados por $1/5$, enquanto a direção ladeira abaixo é escalada de forma maior.
+3. Cada peso recebe, assim, sua própria taxa efetiva $\eta/\sqrt{v}$: direções íngremes e ruidosas são freadas, direções estáveis e silenciosas são promovidas.
 
-So Adam is momentum plus per-weight normalization: direction from $m$, step size from $v$.
+Portanto, Adam é momento mais normalização por peso: direção vinda de $m$, tamanho do passo vindo de $v$.
 
-## When Adam is not the answer
+## Quando o Adam não é a resposta
 
-The adaptive scaling can generalize worse than plain SGD with momentum on some vision tasks, and the $\epsilon$ placement matters at low precision. Default to Adam for fast prototyping and sparse gradients; switch to tuned SGD where final generalization dominates.
+A escala adaptativa pode generalizar pior do que o SGD puro com momento em algumas tarefas de visão computacional, e a posição do $\epsilon$ importa em baixa precisão. Use Adam como padrão para prototipagem rápida e gradientes esparsos; mude para SGD ajustado onde a generalização final domina.

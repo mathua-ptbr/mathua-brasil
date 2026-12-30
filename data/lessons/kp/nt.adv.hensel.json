@@ -1,26 +1,26 @@
 [
   {
-    "label": "Lifting a Root",
-    "section": "Lifting a Root",
+    "label": "Elevação de uma raiz",
+    "section": "Elevando uma Raiz",
     "subgoals": [
-      "Lift a root modulo a prime power",
-      "Apply lifting a root to a concrete example"
+      "Elevar uma raiz módulo uma potência de primo",
+      "Aplicar a elevação de uma raiz a um exemplo concreto"
     ]
   },
   {
-    "label": "The Correction Step",
-    "section": "The Correction Step",
+    "label": "O passo de correção",
+    "section": "O Passo de Correção",
     "subgoals": [
-      "Apply the correction step",
-      "Apply the correction step to a concrete example"
+      "Aplicar o passo de correção",
+      "Aplicar o passo de correção a um exemplo concreto"
     ]
   },
   {
-    "label": "When Lifting Fails",
-    "section": "When Lifting Fails",
+    "label": "Quando a elevação falha",
+    "section": "Quando a Elevação Falha",
     "subgoals": [
-      "Identify when the derivative condition fails",
-      "Apply when lifting fails to a concrete example"
+      "Identificar quando a condição da derivada falha",
+      "Aplicar quando a elevação falha a um exemplo concreto"
     ]
   }
 ]

@@ -1,39 +1,39 @@
-# Tempered distributions
+# Distribuições temperadas
 
-Tempered distributions are continuous linear functionals on the Schwartz space of rapidly decreasing smooth functions. They include all polynomials, locally integrable functions of polynomial growth and derivatives of delta, and they are closed under Fourier transform and differentiation.
+Distribuições temperadas são funcionais lineares contínuos sobre o espaço de Schwartz de funções suaves de decaimento rápido. Elas incluem todos os polinômios, funções localmente integráveis de crescimento polinomial e derivadas da delta, e são fechadas sob transformada de Fourier e derivação.
 
-## Schwartz space and tempered distributions
+## Espaço de Schwartz e distribuições temperadas
 
-The Schwartz space $\mathcal{S}(\mathbb{R}^n)$ consists of smooth functions $\varphi$ such that $\sup_{x\in\mathbb{R}^n}|x^\alpha\partial^\beta\varphi(x)|<\infty$ for all multi-indices $\alpha,\beta$. It is a Frechet space with the countable family of seminorms $p_{\alpha,\beta}(\varphi)=\sup_x|x^\alpha\partial^\beta\varphi(x)|$. A **tempered distribution** is a continuous linear functional $T:\mathcal{S}(\mathbb{R}^n)\to\mathbb{C}$. Continuity means there exist finitely many multi-indices and a constant $C$ with $|T(\varphi)|\le C\sum p_{\alpha_i,\beta_i}(\varphi)$. Every Schwartz function is tempered, every polynomial defines a tempered distribution, and every locally integrable function $f$ satisfying a polynomial growth bound $|f(x)|\le C(1+|x|)^N$ is tempered. The delta distribution and all its derivatives are tempered. The scaling degree of the derivative $D^k\delta$ in $\mathbb{R}^n$ is $n+k$; with $n=4$ and $k=12$ this is 16. Under dilation $\delta$ scales as $\lambda^{-n}$ and each derivative adds one to the scaling degree.
+O espaço de Schwartz $\mathcal{S}(\mathbb{R}^n)$ consiste em funções suaves $\varphi$ tais que $\sup_{x\in\mathbb{R}^n}|x^\alpha\partial^\beta\varphi(x)|<\infty$ para todos os multi-índices $\alpha,\beta$. É um espaço de Fréchet com a família enumerável de seminormas $p_{\alpha,\beta}(\varphi)=\sup_x|x^\alpha\partial^\beta\varphi(x)|$. Uma **distribuição temperada** é um funcional linear contínuo $T:\mathcal{S}(\mathbb{R}^n)\to\mathbb{C}$. Continuidade significa que existem finitamente muitos multi-índices e uma constante $C$ com $|T(\varphi)|\le C\sum p_{\alpha_i,\beta_i}(\varphi)$. Toda função de Schwartz é temperada, todo polinômio define uma distribuição temperada, e toda função localmente integrável $f$ que satisfaz uma cota de crescimento polinomial $|f(x)|\le C(1+|x|)^N$ é temperada. A distribuição delta e todas as suas derivadas são temperadas. O grau de escala da derivada $D^k\delta$ em $\mathbb{R}^n$ é $n+k$; com $n=4$ e $k=12$ isso dá 16. Sob dilatação, $\delta$ escala como $\lambda^{-n}$ e cada derivada acrescenta um ao grau de escala.
 
-## Operations on tempered distributions
+## Operações sobre distribuições temperadas
 
-Tempered distributions are closed under differentiation, multiplication by polynomials, dilation and linear changes of variables. Differentiation is defined by $(\partial_jT)(\varphi)=-T(\partial_j\varphi)$ and preserves temperateness because $\partial_j\varphi$ is again Schwartz. Multiplication by a polynomial $p$ is defined by $(pT)(\varphi)=T(p\varphi)$ and preserves temperateness because multiplication by $p$ maps Schwartz functions to Schwartz functions; the resulting estimate uses the polynomial growth of $p$ against the Schwartz seminorms. More general smooth multipliers must satisfy derivative growth bounds to act on $\mathcal{S}'$, so not every smooth function maps tempered distributions into tempered distributions. The Fourier transform of a tempered distribution is defined by duality and is also tempered, which is the main advantage of the Schwartz space over $C_c^\infty$.
+Distribuições temperadas são fechadas sob derivação, multiplicação por polinômios, dilatação e mudanças lineares de variáveis. A derivação é definida por $(\partial_jT)(\varphi)=-T(\partial_j\varphi)$ e preserva a temperabilidade porque $\partial_j\varphi$ é novamente de Schwartz. A multiplicação por um polinômio $p$ é definida por $(pT)(\varphi)=T(p\varphi)$ e preserva a temperabilidade porque a multiplicação por $p$ leva funções de Schwartz em funções de Schwartz; a estimativa resultante usa o crescimento polinomial de $p$ contra as seminormas de Schwartz. Multiplicadores suaves mais gerais devem satisfazer cotas de crescimento das derivadas para agir sobre $\mathcal{S}'$, de modo que nem toda função suave leva distribuições temperadas em distribuições temperadas. A transformada de Fourier de uma distribuição temperada é definida por dualidade e também é temperada, o que é a principal vantagem do espaço de Schwartz sobre $C_c^\infty$.
 
-## Order of a tempered distribution
+## Ordem de uma distribuição temperada
 
-For a tempered distribution $T$ one defines its order from the least derivative order needed in a continuity estimate against weighted Schwartz seminorms; every tempered distribution has finite order. The derivative $\delta^{(k)}$ has order $k$, the delta itself has order 0, and a polynomial $p$ as a regular distribution has order 0 in the derivative sense because the weight seminorm absorbs the polynomial growth.
+Para uma distribuição temperada $T$ define-se sua ordem a partir da menor ordem de derivada necessária em uma estimativa de continuidade contra seminormas de Schwartz com pesos; toda distribuição temperada tem ordem finita. A derivada $\delta^{(k)}$ tem ordem $k$, a própria delta tem ordem 0, e um polinômio $p$ como distribuição regular tem ordem 0 no sentido de derivadas, porque a seminorma com peso absorve o crescimento polinomial.
 
-## Theorem
+## Teorema
 
-The order of a sum $T+S$ is at most the maximum of the orders of $T$ and $S$: if both are bounded by derivative seminorms up to orders $a$ and $b$ with weights of some orders, then on functions with sufficiently rapid decay the sum is bounded by the maximum of the two bounds.
+A ordem de uma soma $T+S$ é no máximo o máximo das ordens de $T$ e $S$: se ambas são limitadas por seminormas de derivadas até ordens $a$ e $b$ com pesos de certas ordens, então sobre funções com decaimento suficientemente rápido a soma é limitada pelo máximo das duas cotas.
 
-## Worked example
+## Exemplo resolvido
 
-With $a=4$ and $b=8$ the upper bound is 8.
+Com $a=4$ e $b=8$ a cota superior é 8.
 
-### Proof sketch
+### Esboço da prova
 
-**Proof sketch:** $|(T+S)(\varphi)|\le|T(\varphi)|+|S(\varphi)|\le(C_1+C_2)\max(p_a(\varphi),p_b(\varphi))$ after refining to a common weighted seminorm family.
+**Esboço da prova:** $|(T+S)(\varphi)|\le|T(\varphi)|+|S(\varphi)|\le(C_1+C_2)\max(p_a(\varphi),p_b(\varphi))$ após refinar para uma família comum de seminormas com pesos.
 
-## Counterexample
+## Contraexemplo
 
-The function $f(x)=e^{x^2}$ is locally integrable on $\mathbb{R}$, but it does not define a tempered distribution. The Schwartz function $\varphi(x)=e^{-x^2}$ satisfies $\int_{\mathbb{R}}e^{x^2}e^{-x^2}\,dx=\int_{\mathbb{R}}1\,dx=\infty$, so the integral pairing diverges. This contradicts the claim that every locally integrable function is tempered; polynomial growth is required, and $e^{x^2}$ exceeds every polynomial bound.
+A função $f(x)=e^{x^2}$ é localmente integrável em $\mathbb{R}$, mas não define uma distribuição temperada. A função de Schwartz $\varphi(x)=e^{-x^2}$ satisfaz $\int_{\mathbb{R}}e^{x^2}e^{-x^2}\,dx=\int_{\mathbb{R}}1\,dx=\infty$, de modo que o emparelhamento por integral diverge. Isso contradiz a afirmação de que toda função localmente integrável é temperada; o crescimento polinomial é necessário, e $e^{x^2}$ excede toda cota polinomial.
 
-### Common mistake
+### Erro comum
 
-Assuming every distribution is tempered, or treating the Schwartz space as identical to $C_c^\infty$. The delta distribution is both tempered and compactly supported, but the distribution $e^{x^2}$ is neither tempered; on the other hand every compactly supported distribution is tempered, while many tempered distributions have unbounded support.
+Supor que toda distribuição é temperada, ou tratar o espaço de Schwartz como idêntico a $C_c^\infty$. A distribuição delta é tanto temperada quanto de suporte compacto, mas a distribuição $e^{x^2}$ não é temperada; por outro lado, toda distribuição de suporte compacto é temperada, enquanto muitas distribuições temperadas têm suporte ilimitado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Test functions, Distributions and Fourier analysis on Schwartz space. It prepares Fourier transform of tempered distributions, Sobolev spaces and pseudodifferential operators.
+Esta aula se apoia em Funções teste, Distribuições e Análise de Fourier no espaço de Schwartz. Ela prepara para Transformada de Fourier de distribuições temperadas, Espaços de Sobolev e Operadores pseudodiferenciais.

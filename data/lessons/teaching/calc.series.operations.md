@@ -1,15 +1,15 @@
-# Operations on Series
+# Operações com séries
 
-**Operations on series:** term-by-term addition, scalar multiplication and grouping preserve convergence, so convergent series can be combined like finite sums under simple rules.
+**Operações com séries:** a adição termo a termo, a multiplicação por escalar e o agrupamento preservam a convergência, de modo que séries convergentes podem ser combinadas como somas finitas sob regras simples.
 
-## Adding and scaling
+## Adição e multiplicação por escalar
 
-Two convergent series can be added term by term, and the sum of the result is the sum of the two sums, because the partial sums add and the limit of a sum is the sum of the limits. Multiplying every term of a convergent series by a constant scales every partial sum, so the series stays convergent and its sum is scaled by the same constant. These two operations make the convergent series over a fixed index set into a kind of vector space, closed under finite linear combinations with the expected sums.
+Duas séries convergentes podem ser somadas termo a termo, e a soma do resultado é a soma das duas somas, porque as somas parciais se somam e o limite de uma soma é a soma dos limites. Multiplicar cada termo de uma série convergente por uma constante multiplica cada soma parcial, de modo que a série permanece convergente e sua soma fica multiplicada pela mesma constante. Essas duas operações fazem das séries convergentes sobre um conjunto de índices fixo uma espécie de espaço vetorial, fechado sob combinações lineares finitas com as somas esperadas.
 
-## Grouping
+## Agrupamento
 
-Inserting parentheses into a convergent series does not change its sum, because the grouped partial sums are a subsequence of the original partial sums and a subsequence of a convergent sequence has the same limit. Removing parentheses is not always allowed: the alternating harmonic series converges, but regrouped it can be made to converge to a different number or to diverge. The asymmetry is the reason grouping is permitted only from a convergent series to its grouped form, and not the other way.
+Inserir parênteses em uma série convergente não altera sua soma, porque as somas parciais agrupadas são uma subsequência das somas parciais originais e uma subsequência de uma sequência convergente tem o mesmo limite. Remover parênteses nem sempre é permitido: a série harmônica alternada converge, mas, reagrupada, pode ser feita convergir para um número diferente ou divergir. A assimetria é a razão pela qual o agrupamento é permitido apenas de uma série convergente para sua forma agrupada, e não o contrário.
 
-## Products and rearrangement
+## Produtos e rearranjo
 
-Rearranging the terms of an absolutely convergent series never changes its sum, but a conditionally convergent series can be rearranged to produce any sum, which is the substance of the Riemann rearrangement theorem. Multiplying two series needs the Cauchy product, whose convergence is guaranteed when at least one factor is absolutely convergent. These cautions matter because the ordinary algebra of finite sums does not transfer without the extra hypothesis of absolute convergence.
+Reorganizar os termos de uma série absolutamente convergente nunca altera sua soma, mas uma série condicionalmente convergente pode ser reorganizada para produzir qualquer soma, o que constitui a essência do teorema de rearranjo de Riemann. Multiplicar duas séries exige o produto de Cauchy, cuja convergência é garantida quando ao menos um dos fatores é absolutamente convergente. Essas cautelas importam porque a álgebra comum das somas finitas não se transfere sem a hipótese adicional de convergência absoluta.

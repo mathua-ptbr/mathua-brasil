@@ -1,19 +1,19 @@
-# Double integrals over a rectangle
+# Integrais duplas sobre um retângulo
 
-## Iterating the integral
+## Iterando a integral
 
-An integral over a rectangle is computed as two ordinary integrals, one inside the other:
+Uma integral sobre um retângulo é calculada como duas integrais ordinárias, uma dentro da outra:
 
 \[\int_0^a\!\int_0^b f(x,y)\,dy\,dx.\]
 
-The inner integral treats \(x\) as a constant and produces a function of \(x\); the outer one then integrates that over the remaining interval.
+A integral interna trata \(x\) como constante e produz uma função de \(x\); a externa então integra essa função no intervalo restante.
 
-## Choosing the order
+## Escolhendo a ordem
 
-For \(f(x, y) = x + y\) over \([0,a] \times [0,b]\), integrating in \(y\) first gives \(bx + b^2/2\), and integrating that in \(x\) gives \(ab(a+b)/2\). At \(a = 4\) and \(b = 3\) the value is \(4 \cdot 3 \cdot 7/2 = 42\).
+Para \(f(x, y) = x + y\) sobre \([0,a] \times [0,b]\), integrar primeiro em \(y\) dá \(bx + b^2/2\), e integrar isso em \(x\) dá \(ab(a+b)/2\). Com \(a = 4\) e \(b = 3\), o valor é \(4 \cdot 3 \cdot 7/2 = 42\).
 
-Fubini's theorem says the order does not matter when the function is continuous on the rectangle, so the order is chosen for convenience rather than correctness. One order is often far easier, and for a function that separates as \(g(x)h(y)\) the two integrals can be done independently.
+O teorema de Fubini diz que a ordem não importa quando a função é contínua no retângulo, então a ordem é escolhida por conveniência, e não por correção. Uma ordem costuma ser bem mais fácil, e para uma função que se separa como \(g(x)h(y)\) as duas integrais podem ser feitas de forma independente.
 
-## What the value means
+## O que o valor significa
 
-When the integrand is 1, the double integral is the area of the region. For a general integrand, it is the volume under the surface and above the rectangle, which is the same interpretation the single integral has as an area under a curve one dimension down.
+Quando o integrando é 1, a integral dupla é a área da região. Para um integrando geral, é o volume sob a superfície e acima do retângulo, que é a mesma interpretação que a integral simples tem como área sob uma curva uma dimensão abaixo.

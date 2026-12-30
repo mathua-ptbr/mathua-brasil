@@ -1,29 +1,29 @@
 [
   {
-    "label": "One-forms and their action",
-    "section": "One-forms and their action",
+    "label": "Formas de grau um e sua ação",
+    "section": "1-formas e sua ação",
     "subgoals": [
-      "Write the governing relation for differential forms",
-      "Substitute the given values in the one-forms and their action step",
-      "Simplify and state the one-forms and their action result"
+      "Escrever a relação que rege as formas diferenciais",
+      "Substituir os valores dados na etapa de formas de grau um e sua ação",
+      "Simplificar e apresentar o resultado de formas de grau um e sua ação"
     ]
   },
   {
-    "label": "Two-forms on pairs of vectors",
-    "section": "Two-forms on pairs of vectors",
+    "label": "Formas de grau dois sobre pares de vetores",
+    "section": "2-formas sobre pares de vetores",
     "subgoals": [
-      "Write the governing relation for differential forms",
-      "Substitute the given values in the two-forms on pairs of vectors step",
-      "Simplify and state the two-forms on pairs of vectors result"
+      "Escrever a relação que rege as formas diferenciais",
+      "Substituir os valores dados na etapa de formas de grau dois sobre pares de vetores",
+      "Simplificar e apresentar o resultado de formas de grau dois sobre pares de vetores"
     ]
   },
   {
-    "label": "The dimension of k-forms",
-    "section": "The dimension of k-forms",
+    "label": "A dimensão das k-formas",
+    "section": "A dimensão das k-formas",
     "subgoals": [
-      "Write the governing relation for differential forms",
-      "Substitute the given values in the the dimension of k-forms step",
-      "Simplify and state the the dimension of k-forms result"
+      "Escrever a relação que rege as formas diferenciais",
+      "Substituir os valores dados na etapa de a dimensão das k-formas",
+      "Simplificar e apresentar o resultado de a dimensão das k-formas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "B-trees and external-memory branching: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores B e ramificação em memória externa: definições e notação",
     "subgoals": [
-      "State the definitions and notation for B-trees and external-memory branching",
-      "Identify the variables, constraints and hypotheses in B-trees and external-memory branching",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores B e ramificação em memória externa",
+      "Identificar as variáveis, restrições e hipóteses em árvores B e ramificação em memória externa",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "B-trees and external-memory branching: core result",
+    "label": "Resultado central",
+    "section": "Árvores B e ramificação em memória externa: resultado central",
     "subgoals": [
-      "Explain the central statement for B-trees and external-memory branching in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores B e ramificação em memória externa em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "B-trees and external-memory branching: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores B e ramificação em memória externa: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for B-trees and external-memory branching",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para árvores B e ramificação em memória externa",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

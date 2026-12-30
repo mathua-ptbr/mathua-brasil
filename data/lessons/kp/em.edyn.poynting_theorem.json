@@ -1,29 +1,29 @@
 [
   {
-    "label": "Instantaneous Poynting energy flux magnitude",
-    "section": "Instantaneous Poynting energy flux magnitude",
+    "label": "Módulo do fluxo de energia instantâneo de Poynting",
+    "section": "Módulo do fluxo instantâneo de energia de Poynting",
     "subgoals": [
-      "Compute instantaneous Poynting flux S = (E x B)/mu_0 in W/m^2",
-      "Determine energy-flow direction using the right-hand rule from E to B",
-      "Verify SI units connecting V/m, T and H/m to W/m^2"
+      "Calcular o fluxo de Poynting instantâneo S = (E x B)/mu_0 em W/m^2",
+      "Determinar a direção do fluxo de energia usando a regra da mão direita de E para B",
+      "Verificar as unidades do SI conectando V/m, T e H/m a W/m^2"
     ]
   },
   {
-    "label": "Time-averaged wave intensity and RMS field amplitude",
-    "section": "Time-averaged wave intensity and RMS field amplitude",
+    "label": "Intensidade da onda média no tempo e amplitude de campo RMS",
+    "section": "Intensidade média no tempo e amplitude RMS do campo",
     "subgoals": [
-      "Evaluate average wave intensity I = E_0^2/(2 Z_0) = E_rms^2/Z_0",
-      "Compute total beam power P = I A across a perpendicular cross section",
-      "Relate RMS electric field to peak electric and magnetic field amplitudes"
+      "Calcular a intensidade média da onda I = E_0^2/(2 Z_0) = E_rms^2/Z_0",
+      "Calcular a potência total do feixe P = I A em uma seção transversal perpendicular",
+      "Relacionar o campo elétrico RMS às amplitudes de pico dos campos elétrico e magnético"
     ]
   },
   {
-    "label": "Poynting energy inflow into a Joule-heating cylindrical resistor",
-    "section": "Poynting energy inflow into a Joule-heating cylindrical resistor",
+    "label": "Afluxo de energia de Poynting em um resistor cilíndrico com aquecimento por efeito Joule",
+    "section": "Influxo de energia de Poynting em um resistor cilíndrico com aquecimento Joule",
     "subgoals": [
-      "Calculate the radially inward Poynting flux at the surface of a current-carrying wire",
-      "Integrate S over the lateral cylinder surface to recover Joule power I^2 R",
-      "Balance field energy rate, Joule dissipation and Poynting outflow via Poynting's theorem"
+      "Calcular o fluxo de Poynting radialmente para dentro na superfície de um fio percorrido por corrente",
+      "Integrar S sobre a superfície lateral do cilindro para recuperar a potência de Joule I^2 R",
+      "Equilibrar a taxa de energia do campo, a dissipação de Joule e o fluxo de saída de Poynting por meio do teorema de Poynting"
     ]
   }
 ]

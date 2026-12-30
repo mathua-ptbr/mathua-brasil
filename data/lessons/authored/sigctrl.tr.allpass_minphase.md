@@ -1,39 +1,39 @@
-# Minimum-phase and all-pass systems
+# Sistemas de fase mínima e passa-tudo
 
-All-pass systems have unit magnitude at every frequency and therefore change only phase and group delay. Minimum-phase systems have no zeros outside the stable region and achieve the smallest phase lag among systems with the same magnitude response. Reflecting nonminimum-phase zeros across the unit circle or imaginary axis with proper scaling yields a minimum-phase partner with identical magnitude.
+Os sistemas passa-tudo têm magnitude unitária em todas as frequências e, portanto, alteram apenas a fase e o atraso de grupo. Os sistemas de fase mínima não têm zeros fora da região estável e alcançam o menor atraso de fase entre sistemas com a mesma resposta de magnitude. Refletir zeros de fase não mínima em relação ao círculo unitário ou ao eixo imaginário com a escala adequada produz um parceiro de fase mínima com magnitude idêntica.
 
-## Definition
+## Definição
 
-A stable causal discrete-time all-pass transfer function has poles inside the unit circle and zeros outside or inside at reciprocal-conjugate mirror locations so that $|H(e^{j\Omega})|=1$ for all $\Omega$. The first-order real all-pass section is $H(z)=\frac{z^{-1}-a}{1-az^{-1}}$ with $|a|<1$. A discrete-time system is minimum phase when all its zeros and poles lie strictly inside the unit circle for a stable causal system; a continuous-time minimum-phase system has all zeros and poles in the open left half-plane. Reflecting an outside zero at $z_0$ to $1/z_0$ and multiplying by $|z_0|$ preserves the unit-circle magnitude.
+Uma função de transferência de tempo discreto, causal e estável, do tipo passa-tudo tem polos dentro do círculo unitário e zeros fora ou dentro, em posições espelhadas conjugadas recíprocas, de modo que $|H(e^{j\Omega})|=1$ para todo $\Omega$. A seção passa-tudo real de primeira ordem é $H(z)=\frac{z^{-1}-a}{1-az^{-1}}$ com $|a|<1$. Um sistema de tempo discreto é de fase mínima quando todos os seus zeros e polos estão estritamente dentro do círculo unitário para um sistema causal estável; um sistema de fase mínima de tempo contínuo tem todos os zeros e polos no semiplano esquerdo aberto. Refletir um zero externo em $z_0$ para $1/z_0$ e multiplicar por $|z_0|$ preserva a magnitude no círculo unitário.
 
-## All-pass impulse response from a first-order section
+## Resposta ao impulso passa-tudo a partir de uma seção de primeira ordem
 
-Rewriting $H(z)=\frac{z^{-1}-a}{1-az^{-1}}$ gives $H(z)=-a+\frac{(1-a^2)z^{-1}}{1-az^{-1}}$. Hence the impulse response has $h[0]=-a$ and $h[n]=(1-a^2)a^{n-1}$ for $n\ge1$. The tail decays geometrically when $|a|<1$, and the all-pass property holds at every frequency even though the impulse response is not symmetric.
+Reescrever $H(z)=\frac{z^{-1}-a}{1-az^{-1}}$ dá $H(z)=-a+\frac{(1-a^2)z^{-1}}{1-az^{-1}}$. Assim, a resposta ao impulso tem $h[0]=-a$ e $h[n]=(1-a^2)a^{n-1}$ para $n\ge1$. A cauda decai geometricamente quando $|a|<1$, e a propriedade passa-tudo vale em todas as frequências, ainda que a resposta ao impulso não seja simétrica.
 
-## Group delay of an all-pass section
+## Atraso de grupo de uma seção passa-tudo
 
-For the first-order all-pass with real coefficient $a$ and $|a|<1$, the group delay is $\tau(\Omega)=\frac{1-a^2}{1-2a\cos\Omega+a^2}$. At $\Omega=0$ this simplifies to $\frac{1+a}{1-a}$. The delay is positive for every frequency and grows without bound as $a\to1^-$, which explains why all-pass sections are used for phase equalization without changing the magnitude spectrum.
+Para o passa-tudo de primeira ordem com coeficiente real $a$ e $|a|<1$, o atraso de grupo é $\tau(\Omega)=\frac{1-a^2}{1-2a\cos\Omega+a^2}$. Em $\Omega=0$ isso se simplifica para $\frac{1+a}{1-a}$. O atraso é positivo em todas as frequências e cresce sem limite quando $a\to1^-$, o que explica por que as seções passa-tudo são usadas para equalização de fase sem alterar o espectro de magnitude.
 
-## Minimum-phase reflection and DC gain
+## Reflexão de fase mínima e ganho em corrente contínua
 
-Consider $H(z)=\frac{1-z_0z^{-1}}{1-pz^{-1}}$ with outside zero $z_0>1$ and inside pole $|p|<1$. Its minimum-phase partner is $H_{\min}(z)=\frac{z_0(1-z_0^{-1}z^{-1})}{1-pz^{-1}}$. The two have identical magnitude on the unit circle because $|1-z_0e^{-j\Omega}|=z_0|1-z_0^{-1}e^{-j\Omega}|$. At DC the minimum-phase gain is $(z_0-1)/(1-p)$.
+Considere $H(z)=\frac{1-z_0z^{-1}}{1-pz^{-1}}$ com zero externo $z_0>1$ e polo interno $|p|<1$. Seu parceiro de fase mínima é $H_{\min}(z)=\frac{z_0(1-z_0^{-1}z^{-1})}{1-pz^{-1}}$. Os dois têm magnitude idêntica no círculo unitário porque $|1-z_0e^{-j\Omega}|=z_0|1-z_0^{-1}e^{-j\Omega}|$. Em corrente contínua, o ganho de fase mínima é $(z_0-1)/(1-p)$.
 
-## Derivation
+## Dedução
 
-For the all-pass section, multiply numerator and denominator by $|1-az^{-1}|$ on $|z|=1$ and note that $z^{-1}-a=-az^{-1}(1-a^{-1}z)$ gives reciprocal magnitude when $|a|\ne1$; direct expansion and $|z|=1$ yield unit modulus. Algebraic long division produces the impulse expansion $h[0]=-a$ plus the geometric tail. The group delay is the negative derivative of phase with respect to $\Omega$; differentiating $\arg H(e^{j\Omega})=\arg(e^{-j\Omega}-a)-\arg(1-ae^{-j\Omega})$ yields the stated rational formula. Minimum-phase reflection follows from factoring $|1-z_0e^{-j\Omega}|=z_0|z_0^{-1}-e^{-j\Omega}|$ and using symmetry of the modulus.
+Para a seção passa-tudo, multiplique numerador e denominador por $|1-az^{-1}|$ em $|z|=1$ e observe que $z^{-1}-a=-az^{-1}(1-a^{-1}z)$ fornece magnitude recíproca quando $|a|\ne1$; a expansão direta e $|z|=1$ resultam em módulo unitário. A divisão longa algébrica produz a expansão da resposta ao impulso $h[0]=-a$ mais a cauda geométrica. O atraso de grupo é a derivada negativa da fase em relação a $\Omega$; derivar $\arg H(e^{j\Omega})=\arg(e^{-j\Omega}-a)-\arg(1-ae^{-j\Omega})$ fornece a fórmula racional apresentada. A reflexão de fase mínima decorre de fatorar $|1-z_0e^{-j\Omega}|=z_0|z_0^{-1}-e^{-j\Omega}|$ e usar a simetria do módulo.
 
-## Worked example
+## Exemplo resolvido
 
-For $a=0.5$ and $N=3$, the all-pass impulse response sample is $(1-0.25)(0.5)^{2}=0.75\times0.25=0.1875\approx0.19$. At $\Omega=0$ the same section has group delay $(1+0.5)/(1-0.5)=3.00$. For an outside zero $z_0=4$ and inside pole $p=0.5$, the minimum-phase partner has DC gain $(4-1)/(1-0.5)=6.00$.
+Para $a=0.5$ e $N=3$, a amostra da resposta ao impulso passa-tudo é $(1-0.25)(0.5)^{2}=0.75\times0.25=0.1875\approx0.19$. Em $\Omega=0$, a mesma seção tem atraso de grupo $(1+0.5)/(1-0.5)=3.00$. Para um zero externo $z_0=4$ e polo interno $p=0.5$, o parceiro de fase mínima tem ganho em corrente contínua $(4-1)/(1-0.5)=6.00$.
 
-## Counterexample
+## Contraexemplo
 
-If one replaces $1-4z^{-1}$ by the unscaled reflected factor $1-0.25z^{-1}$, the magnitude at $\Omega=0$ drops from $|1-4|=3$ to $|1-0.25|=0.75$, a factor of four too small. The scaling factor $z_0=4$ is required to preserve the magnitude response. Meanwhile choosing $|a|>1$ in the all-pass section gives a pole outside the unit circle, so although the unit-circle magnitude is still one, the causal system is unstable and not a valid realizable all-pass filter.
+Se alguém substituir $1-4z^{-1}$ pelo fator refletido sem escala $1-0.25z^{-1}$, a magnitude em $\Omega=0$ cai de $|1-4|=3$ para $|1-0.25|=0.75$, um fator quatro vezes menor. O fator de escala $z_0=4$ é necessário para preservar a resposta de magnitude. Enquanto isso, escolher $|a|>1$ na seção passa-tudo produz um polo fora do círculo unitário, de modo que, embora a magnitude no círculo unitário ainda seja um, o sistema causal é instável e não é um filtro passa-tudo realizável válido.
 
-### Common mistake
+### Erro comum
 
-A frequent misconception is that an all-pass filter changes amplitude or that a minimum-phase system has the smallest group delay at every frequency. Minimum phase guarantees no zeros in the forbidden region and is equivalent to minimum phase lag for a given magnitude, not necessarily to constant delay. Another error is reflecting a zero without the scaling factor, which changes the gain.
+Um equívoco frequente é acreditar que um filtro passa-tudo altera a amplitude ou que um sistema de fase mínima tem o menor atraso de grupo em todas as frequências. A fase mínima garante que não há zeros na região proibida e é equivalente ao menor atraso de fase para uma dada magnitude, não necessariamente a um atraso constante. Outro erro é refletir um zero sem o fator de escala, o que altera o ganho.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Poles, zeros and geometric frequency response. It prepares Time delays and right-half-plane zero limitations and Linear-phase FIR digital filters.
+Esta aula se baseia em Polos, zeros e resposta de frequência geométrica. Ela prepara Atrasos de tempo e limitações de zeros no semiplano direito e Filtros digitais FIR de fase linear.

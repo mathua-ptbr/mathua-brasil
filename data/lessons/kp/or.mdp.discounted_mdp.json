@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discounted MDP definitions and Bellman equation",
-    "section": "Definition and notation",
+    "label": "Definições de MDP com desconto e equação de Bellman",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define discounted value of a policy with discount factor beta in [0,1)",
-      "Write the Bellman optimality operator and fixed-point equation",
-      "State the existence of a stationary deterministic optimal policy"
+      "Definir o valor descontado de uma política com fator de desconto beta em [0,1)",
+      "Escrever o operador de otimalidade de Bellman e a equação de ponto fixo",
+      "Enunciar a existência de uma política ótima estacionária e determinística"
     ]
   },
   {
-    "label": "Contraction and linear-system derivation",
-    "section": "Assumptions and derivation",
+    "label": "Contração e derivação por sistema linear",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove the Bellman operator is a beta-contraction in sup norm",
-      "Solve policy evaluation as (I-beta P)V=r",
-      "Derive alternating-cycle value V1=(r1+beta r2)/(1-beta^2)"
+      "Provar que o operador de Bellman é uma beta-contração na norma do supremo",
+      "Resolver a avaliação de política como (I-beta P)V=r",
+      "Deduzir o valor do ciclo alternado V1=(r1+beta r2)/(1-beta^2)"
     ]
   },
   {
-    "label": "Discounted MDP numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos em MDP com desconto",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute alternating-reward value for a given discount factor",
-      "Calculate Bellman backup values for two actions and select the maximum",
-      "Compute present discounted value from a per-period discount rate"
+      "Calcular o valor de recompensa alternada para um dado fator de desconto",
+      "Calcular os valores de atualização de Bellman para duas ações e selecionar o máximo",
+      "Calcular o valor presente descontado a partir de uma taxa de desconto por período"
     ]
   }
 ]

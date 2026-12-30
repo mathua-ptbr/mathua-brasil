@@ -1,72 +1,72 @@
-> Content sourced from [Algebrica](https://algebrica.org/weierstrass-theorem/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/weierstrass-theorem/), CC BY-NC 4.0
 
-## Statement
+## Enunciado
 
-Let \( f : [a,b] \to \mathbb{R} \) be a continuous [function](<../functions/>) on a closed and bounded interval \( [a,b] \). Then there exist points \( x_{\min}, x_{\max} \in [a,b] \) such that:
+Seja \( f : [a,b] \to \mathbb{R} \) uma [função](<../functions/>) contínua em um intervalo fechado e limitado \( [a,b] \). Então existem pontos \( x_{\min}, x_{\max} \in [a,b] \) tais que:
 
 \[f(x_{\min}) \le f(x) \le f(x_{\max}) \quad \forall \; x \in [a,b] \]
 
-In other words, a [continuous function](<../continuous-functions/>) on a closed interval attains both its minimum and its maximum. This result is often referred to as the Extreme Value Theorem. The following graph illustrates the theorem: the function reaches a maximum and a minimum at two interior points of the interval \( [a, b] \).
+Em outras palavras, uma [função contínua](<../continuous-functions/>) em um intervalo fechado atinge tanto o seu mínimo quanto o seu máximo. Esse resultado é frequentemente chamado de Teorema do Valor Extremo. O gráfico a seguir ilustra o teorema: a função atinge um máximo e um mínimo em dois pontos interiores do intervalo \( [a, b] \).
 
 ![](/diagrams/algebrica/weierstrass-theorem-1.png)
 
-It is helpful to relate the notation to the figure. The quantity \( f(x_{\max}) \) denotes the value of the function at the point marked Max in the graph, that is, the highest point reached on the interval. Likewise, \( f(x_{\min}) \) represents the value of the function at the point marked min, where the graph attains its lowest value.
+É útil relacionar a notação com a figura. A quantidade \( f(x_{\max}) \) denota o valor da função no ponto marcado como Max no gráfico, isto é, o ponto mais alto atingido no intervalo. Da mesma forma, \( f(x_{\min}) \) representa o valor da função no ponto marcado como min, onde o gráfico atinge o seu valor mais baixo.
 
 
-Each assumption plays a precise role.
+Cada hipótese desempenha um papel preciso.
 
-  * The interval must be closed and bounded. Closed means that the endpoints are included. Bounded means that it has finite length. Together, these conditions express compactness on the real line.
+  * O intervalo deve ser fechado e limitado. Fechado significa que os extremos estão incluídos. Limitado significa que ele tem comprimento finito. Juntas, essas condições expressam a compacidade na reta real.
 
-  * Continuity is equally essential. The theorem does not require differentiability. It only requires that the function have no jumps or breaks on the interval.
+  * A continuidade é igualmente essencial. O teorema não exige diferenciabilidade. Ele exige apenas que a função não tenha saltos nem descontinuidades no intervalo.
 
-  * If either condition is removed, the conclusion may fail.
+  * Se qualquer uma das condições for removida, a conclusão pode falhar.
 
 
-A full proof lies beyond this page, but the main idea is straightforward. On a closed and bounded interval, a continuous function cannot diverge or skip values. Because the interval includes its endpoints and continuity prevents jumps, the function does not merely approach its largest and smallest values; it actually attains them.
+Uma demonstração completa está além do escopo desta página, mas a ideia principal é direta. Em um intervalo fechado e limitado, uma função contínua não pode divergir nem pular valores. Como o intervalo inclui os seus extremos e a continuidade impede saltos, a função não apenas se aproxima dos seus maiores e menores valores; ela de fato os atinge.
 
-## Why closed and bounded matters
+## Por que fechado e limitado importa
 
-Consider the function \( f(x) = x \) on the open interval \( (0,1) \).
+Considere a função \( f(x) = x \) no intervalo aberto \( (0,1) \).
 
 ![](/diagrams/algebrica/weierstrass-theorem-2.png)
 
-The function is continuous, yet it has no maximum and no minimum on that interval. The infimum is 0 and the supremum is 1, but neither value is attained because the endpoints are not included.
+A função é contínua, mas não tem máximo nem mínimo nesse intervalo. O ínfimo é 0 e o supremo é 1, mas nenhum desses valores é atingido, pois os extremos não estão incluídos.
 
 
-Now consider \( f(x) = \dfrac{1}{x} \) on \( (0,1] \). The interval is bounded but not closed. The function is continuous on its [domain](<../determining-the-domain-of-a-function/>), yet it does not attain a maximum. As \( x \to 0^+ \), the function grows without bound.
+Considere agora \( f(x) = \dfrac{1}{x} \) em \( (0,1] \). O intervalo é limitado, mas não é fechado. A função é contínua no seu [domínio](<../determining-the-domain-of-a-function/>), mas não atinge um máximo. Quando \( x \to 0^+ \), a função cresce sem limite.
 
-###### These examples show that compactness of the domain is not a technical detail but the structural reason the theorem holds.
+###### Esses exemplos mostram que a compacidade do domínio não é um detalhe técnico, mas a razão estrutural pela qual o teorema vale.
 
-## Example 1
+## Exemplo 1
 
-Let us now see a concrete application of the theorem. Consider the function:
+Vejamos agora uma aplicação concreta do teorema. Considere a função:
 
 \[f(x) = x^3 - 3x \]
 
-on the interval \( [-2,2] \). This is a [polynomial](<../polynomials/>), therefore continuous on the whole real line. In particular, it is continuous on the closed and bounded interval \( [-2,2] \). By Weierstrass’ theorem, we already know that the function must attain both a maximum and a minimum somewhere in this interval. To determine where these extreme values occur, we proceed using differential calculus. First compute the [derivative](<../derivatives/>):
+no intervalo \( [-2,2] \). Trata-se de um [polinômio](<../polynomials/>), portanto contínuo em toda a reta real. Em particular, é contínuo no intervalo fechado e limitado \( [-2,2] \). Pelo teorema de Weierstrass, já sabemos que a função deve atingir tanto um máximo quanto um mínimo em algum ponto desse intervalo. Para determinar onde esses valores extremos ocorrem, procedemos usando o cálculo diferencial. Primeiro calculamos a [derivada](<../derivatives/>):
 
 \[f'(x) = 3x^2 - 3 = 3(x^2 - 1) \]
 
-The critical points are obtained by solving \( f'(x)=0 \):
+Os pontos críticos são obtidos resolvendo \( f'(x)=0 \):
 
 \[3(x^2 - 1)=0 \quad \rightarrow \quad x^2=1 \]
 
-so we have:
+assim temos:
 
 \[x=-1 \quad x=1 \]
 
-These are the only interior points where the slope of the tangent line vanishes. However, the absolute extrema on a closed interval may also occur at the endpoints. For this reason, we evaluate the function at all candidates: the critical points and the endpoints.
+Esses são os únicos pontos interiores onde a inclinação da reta tangente se anula. No entanto, os extremos absolutos em um intervalo fechado também podem ocorrer nos extremos do intervalo. Por esse motivo, calculamos o valor da função em todos os candidatos: os pontos críticos e os extremos.
 
 \[\begin{array}{ll} f(-2) = -2 & f(-1) = 2 \\\\[6pt] f(1) = -2 & f(2) = 2 \end{array} \]
 
-Comparing these values, we observe that the maximum value is 2, attained at \( x=-1 \) and \( x=2 \), while the minimum value is \( -2 \), attained at \( x=-2 \) and \( x=1 \).
+Comparando esses valores, observamos que o valor máximo é 2, atingido em \( x=-1 \) e \( x=2 \), enquanto o valor mínimo é \( -2 \), atingido em \( x=-2 \) e \( x=1 \).
 
-###### To summarize, one important point of this example is that Weierstrass’ theorem does not tell us where the extreme values are located, nor how many there are. It simply guarantees that they exist. It is the derivative that allows us to find them explicitly.
+###### Em resumo, um ponto importante deste exemplo é que o teorema de Weierstrass não nos diz onde os valores extremos estão localizados, nem quantos são. Ele simplesmente garante que eles existem. É a derivada que nos permite encontrá-los explicitamente.
 
-## The range of a continuous function
+## A imagem de uma função contínua
 
-Let \( f \) be continuous on a closed and bounded interval \( [a,b] \). By the Weierstrass theorem, \( f \) attains a minimum value \( m \) and a maximum value \( M \) on \( [a,b] \). This means there exist points \( x_{\min}, x_{\max} \in [a,b] \) such that
+Seja \( f \) contínua em um intervalo fechado e limitado \( [a,b] \). Pelo teorema de Weierstrass, \( f \) atinge um valor mínimo \( m \) e um valor máximo \( M \) em \( [a,b] \). Isso significa que existem pontos \( x_{\min}, x_{\max} \in [a,b] \) tais que
 
 \[f(x_{\min}) = m \qquad f(x_{\max}) = M \]
 
-By the
+Pelo

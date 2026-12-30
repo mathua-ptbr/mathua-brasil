@@ -1,49 +1,49 @@
-# Bayesian Nash equilibrium
+# Equilíbrio de Nash bayesiano
 
-A Bayesian Nash equilibrium is a strategy profile in which each player's type-contingent action maximizes expected payoff given beliefs about opponents' types and strategies. It is the natural generalization of Nash equilibrium to incomplete information. Best-response thresholds and indifference beliefs are the main tools for finding equilibria in small Bayesian games.
+Um equilíbrio de Nash bayesiano é um perfil de estratégias no qual a ação condicionada ao tipo de cada jogador maximiza o pagamento esperado dadas as crenças sobre os tipos e as estratégias dos oponentes. É a generalização natural do equilíbrio de Nash para informação incompleta. Limiares de melhor resposta e crenças de indiferença são as principais ferramentas para encontrar equilíbrios em jogos bayesianos pequenos.
 
-## Best response to a belief about types
+## Melhor resposta a uma crença sobre os tipos
 
-Suppose action $A$ pays $A_X$ against a high-type opponent and $A_Y$ against a low-type opponent, while action $B$ pays $B_X$ and $B_Y$. With belief $p$ percent that the opponent is high, action $A$ is at least as good as $B$ when
+Suponha que a ação $A$ pague $A_X$ contra um oponente do tipo alto e $A_Y$ contra um oponente do tipo baixo, enquanto a ação $B$ pague $B_X$ e $B_Y$. Com crença $p$ por cento de que o oponente é do tipo alto, a ação $A$ é pelo menos tão boa quanto $B$ quando
 $$p(A_X-B_X)+(1-p)(A_Y-B_Y)\ge0.$$
-If $A$ is better against high and $B$ is better against low, the indifference threshold is
+Se $A$ é melhor contra o tipo alto e $B$ é melhor contra o tipo baixo, o limiar de indiferença é
 $$p^*=\frac{100(B_Y-A_Y)}{(A_X-B_X)+(B_Y-A_Y)}.$$
-For example with $A_X=150$, $A_Y=20$, $B_X=100$, $B_Y=80$, the threshold is $100(60)/(50+60)=54.55$ percent. Above this belief $A$ is optimal.
+Por exemplo, com $A_X=150$, $A_Y=20$, $B_X=100$, $B_Y=80$, o limiar é $100(60)/(50+60)=54,55$ por cento. Acima dessa crença, $A$ é ótima.
 
-## Equilibrium payoff at an indifference belief
+## Pagamento de equilíbrio em uma crença de indiferença
 
-At the indifference belief both actions yield the same expected payoff, and that common value is the equilibrium payoff once the belief is interior. Using the same payoffs and solving for $p^*$, the expected payoff is
+Na crença de indiferença, ambas as ações produzem o mesmo pagamento esperado, e esse valor comum é o pagamento de equilíbrio quando a crença é interior. Usando os mesmos pagamentos e resolvendo para $p^*$, o pagamento esperado é
 $$V= p^*A_X+(1-p^*)A_Y=p^*B_X+(1-p^*)B_Y.$$
-For the earlier numbers $p^*=60/110$, $V=(60/110)(150)+(50/110)(20)\approx 90.91$. In equilibrium, types of the opponent must actually generate the belief used by the player, so the belief and mixing behavior must be mutually consistent.
+Para os números anteriores, $p^*=60/110$, $V=(60/110)(150)+(50/110)(20)\approx 90,91$. No equilíbrio, os tipos do oponente devem de fato gerar a crença usada pelo jogador, de modo que a crença e o comportamento de mistura devem ser mutuamente consistentes.
 
-## Ex ante expected payoffs across types
+## Pagamentos esperados ex ante entre os tipos
 
-A Bayesian Nash equilibrium assigns an action to every type. If type high occurs with probability $p$ percent and equilibrium payoffs are $u_H$ and $u_L$, the ex ante expected payoff is
+Um equilíbrio de Nash bayesiano atribui uma ação a cada tipo. Se o tipo alto ocorre com probabilidade $p$ por cento e os pagamentos de equilíbrio são $u_H$ e $u_L$, o pagamento esperado ex ante é
 $$E[u]=\frac{p}{100}u_H+\left(1-\frac{p}{100}\right)u_L.$$
-For example with $p=30$ percent, $u_H=120$ and $u_L=40$, the ex ante payoff is $0.3(120)+0.7(40)=64$. Ex ante payoffs are useful for evaluating mechanisms and welfare before types are realized.
+Por exemplo, com $p=30$ por cento, $u_H=120$ e $u_L=40$, o pagamento ex ante é $0,3(120)+0,7(40)=64$. Os pagamentos ex ante são úteis para avaliar mecanismos e bem-estar antes que os tipos se realizem.
 
-## Definition
+## Definição
 
-A pure Bayesian Nash equilibrium is a profile of type-contingent strategies $s^*=(s_i^*(\theta_i))_{i\in N}$ such that for every player $i$, every type $\theta_i$ with positive probability and every alternative action $a_i\in A_i$,
+Um equilíbrio de Nash bayesiano puro é um perfil de estratégias condicionadas ao tipo $s^*=(s_i^*(\theta_i))_{i\in N}$ tal que, para todo jogador $i$, todo tipo $\theta_i$ com probabilidade positiva e toda ação alternativa $a_i\in A_i$,
 $$E_{\theta_{-i}\mid\theta_i}\bigl[u_i(s_i^*(\theta_i),s_{-i}^*(\theta_{-i}),\theta)\bigr]\ge E_{\theta_{-i}\mid\theta_i}\bigl[u_i(a_i,s_{-i}^*(\theta_{-i}),\theta)\bigr].$$
-A mixed Bayesian Nash equilibrium allows each type to randomize and requires the same inequality for every action in its support.
+Um equilíbrio de Nash bayesiano misto permite que cada tipo randomize e exige a mesma desigualdade para toda ação em seu suporte.
 
-## Derivation
+## Dedução
 
-For each player and each type, expected payoff of an action is linear in beliefs about the opponent's type, so the best-response correspondence can switch only where two actions yield equal expected payoff. Setting the two linear expressions equal and solving for the percentage belief $p$ gives the threshold formula. At an equilibrium where both actions are used by a player's type, the resulting belief must make that type indifferent; where the player chooses deterministically, the belief must lie on the corresponding side of the threshold. Combining these conditions for all types yields the equilibrium.
+Para cada jogador e cada tipo, o pagamento esperado de uma ação é linear nas crenças sobre o tipo do oponente, de modo que a correspondência de melhor resposta só pode mudar onde duas ações produzem pagamento esperado igual. Igualando as duas expressões lineares e resolvendo para a crença percentual $p$, obtém-se a fórmula do limiar. Em um equilíbrio no qual ambas as ações são usadas pelo tipo de um jogador, a crença resultante deve tornar esse tipo indiferente; onde o jogador escolhe deterministicamente, a crença deve estar no lado correspondente do limiar. Combinando essas condições para todos os tipos, obtém-se o equilíbrio.
 
-## Worked example
+## Exemplo resolvido
 
-A player with two actions faces an opponent who is high with probability 40 percent. Payoffs are $A_X=140$ and $A_Y=20$ for action $A$, versus $B_X=80$ and $B_Y=60$ for action $B$. At $p=40$, action $A$ yields $0.4(140)+0.6(20)=68$ and action $B$ yields $0.4(80)+0.6(60)=68$, so the player is exactly indifferent. The indifference threshold is 40 percent because both actions yield 68. If the belief rose to 50 percent, action $A$ would yield 80 while $B$ would yield 70, so $A$ would be the unique best response.
+Um jogador com duas ações enfrenta um oponente que é do tipo alto com probabilidade 40 por cento. Os pagamentos são $A_X=140$ e $A_Y=20$ para a ação $A$, contra $B_X=80$ e $B_Y=60$ para a ação $B$. Em $p=40$, a ação $A$ produz $0,4(140)+0,6(20)=68$ e a ação $B$ produz $0,4(80)+0,6(60)=68$, então o jogador é exatamente indiferente. O limiar de indiferença é 40 por cento porque ambas as ações produzem 68. Se a crença subisse para 50 por cento, a ação $A$ produziria 80 enquanto $B$ produziria 70, de modo que $A$ seria a única melhor resposta.
 
-## Counterexample
+## Contraexemplo
 
-A profile in which each type is best responding against the prior rather than against the opponent's equilibrium strategy is not a Bayesian Nash equilibrium. Suppose the opponent's high type chooses action 1 and low type chooses action 2, so observing nothing still changes the distribution of actions. Evaluating best response against the raw type prior instead of the induced action distribution can select the wrong action and fail the mutual-consistency condition.
+Um perfil no qual cada tipo responde melhor contra a distribuição a priori, em vez de contra a estratégia de equilíbrio do oponente, não é um equilíbrio de Nash bayesiano. Suponha que o tipo alto do oponente escolha a ação 1 e o tipo baixo escolha a ação 2, de modo que, mesmo sem observar nada, a distribuição das ações ainda muda. Calcular a melhor resposta contra a distribuição a priori bruta dos tipos, em vez da distribuição de ações induzida, pode selecionar a ação errada e violar a condição de consistência mútua.
 
-### Common mistake
+### Erro comum
 
-Students often condition on the wrong information, for example averaging over all opponent types without using the player's own type or ignoring how the opponent's strategy maps types into actions. Always write the interim expected payoff conditional on the player's type and use the opponent's equilibrium strategy to map types to actions.
+Os estudantes frequentemente condicionam sobre a informação errada, por exemplo, fazendo a média sobre todos os tipos do oponente sem usar o próprio tipo do jogador ou ignorando como a estratégia do oponente mapeia tipos em ações. Sempre escreva o pagamento esperado interino condicionado ao tipo do jogador e use a estratégia de equilíbrio do oponente para mapear tipos em ações.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Bayesian games and private types. It provides the foundation for Signaling games and Spence education, Screening menus and adverse selection, Global games and equilibrium selection and Direct mechanisms and the revelation principle.
+Esta aula se baseia em jogos bayesianos e tipos privados. Ela fornece a base para Jogos de sinalização e educação de Spence, Menus de triagem e seleção adversa, Jogos globais e seleção de equilíbrio e Mecanismos diretos e o princípio da revelação.

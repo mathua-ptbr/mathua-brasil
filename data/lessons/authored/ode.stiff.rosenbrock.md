@@ -1,19 +1,19 @@
-# Rosenbrock methods
+# Métodos de Rosenbrock
 
-A Rosenbrock method linearises the implicit equation around the current state, so each step needs one Jacobian and a sequence of linear solves. It keeps the stability of an implicit method without a nonlinear iteration.
+Um método de Rosenbrock lineariza a equação implícita em torno do estado atual, de modo que cada passo precisa de um jacobiano e de uma sequência de resoluções lineares. Ele mantém a estabilidade de um método implícito sem uma iteração não linear.
 
-## Linearisation
+## Linearização
 
-The right-hand side at the new time is replaced by its first-order Taylor expansion about the current state. The unknown new value then appears linearly and can be isolated by a matrix solve.
+O lado direito no novo instante é substituído por sua expansão de Taylor de primeira ordem em torno do estado atual. O novo valor desconhecido então aparece linearmente e pode ser isolado por meio de uma resolução matricial.
 
-## Stage equations
+## Equações de estágio
 
-Each stage solves a linear system with the same matrix, shifted by a stage coefficient. The right-hand sides differ, so one factorisation serves every stage of the step.
+Cada estágio resolve um sistema linear com a mesma matriz, deslocada por um coeficiente de estágio. Os lados direitos diferem, de modo que uma única fatoração serve para todos os estágios do passo.
 
-## Cost and use
+## Custo e uso
 
-The method needs one Jacobian evaluation and one factorisation per step rather than an iteration to convergence. That makes it attractive for stiff problems of moderate dimension, where a dense factorisation is affordable.
+O método precisa de uma avaliação do jacobiano e de uma fatoração por passo, em vez de uma iteração até a convergência. Isso o torna atraente para problemas rígidos de dimensão moderada, nos quais uma fatoração densa é viável.
 
-To check your understanding, expand the right-hand side, form the stage matrix and count the Jacobians.
+Para verificar seu entendimento, expanda o lado direito, monte a matriz de estágio e conte os jacobianos.
 
-Rosenbrock methods are the linear-implicit compromise between the robustness of a fully implicit method and the cost of an explicit one.
+Os métodos de Rosenbrock são o compromisso linear-implícito entre a robustez de um método totalmente implícito e o custo de um método explícito.

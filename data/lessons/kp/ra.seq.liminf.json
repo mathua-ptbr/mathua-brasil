@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subsequential limits",
-    "section": "Subsequential limits",
+    "label": "Limites subsequenciais",
+    "section": "Limites de subsequências",
     "subgoals": [
-      "Write the governing relation for the limit inferior of a sequence",
-      "Substitute the given values in the subsequential limits step",
-      "Simplify and state the subsequential limits result"
+      "Escreva a relação que rege o limite inferior de uma sequência",
+      "Substitua os valores dados na etapa de limites subsequenciais",
+      "Simplifique e apresente o resultado dos limites subsequenciais"
     ]
   },
   {
-    "label": "The smallest cluster point",
-    "section": "The smallest cluster point",
+    "label": "O menor ponto de acumulação",
+    "section": "O menor ponto de acumulação",
     "subgoals": [
-      "Write the governing relation for the limit inferior of a sequence",
-      "Substitute the given values in the the smallest cluster point step",
-      "Simplify and state the the smallest cluster point result"
+      "Escreva a relação que rege o limite inferior de uma sequência",
+      "Substitua os valores dados na etapa do menor ponto de acumulação",
+      "Simplifique e apresente o resultado do menor ponto de acumulação"
     ]
   },
   {
-    "label": "Convergent sequences and shifts",
-    "section": "Convergent sequences and shifts",
+    "label": "Sequências convergentes e deslocamentos",
+    "section": "Sequências convergentes e deslocamentos",
     "subgoals": [
-      "Write the governing relation for the limit inferior of a sequence",
-      "Substitute the given values in the convergent sequences and shifts step",
-      "Simplify and state the convergent sequences and shifts result"
+      "Escreva a relação que rege o limite inferior de uma sequência",
+      "Substitua os valores dados na etapa de sequências convergentes e deslocamentos",
+      "Simplifique e apresente o resultado de sequências convergentes e deslocamentos"
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# Localization
+# Localização
 
-**Localization:** Given $R$ and a multiplicative set $S$ (closed under multiplication, $0 \notin S$), $S^{-1}R$ adjoins inverses for everything in $S$: fractions $r/s$ with the usual cross-multiplication rules. Localizing focuses the ring at the primes avoiding $S$.
+**Localização:** Dados $R$ e um conjunto multiplicativo $S$ (fechado sob multiplicação, $0 \notin S$), $S^{-1}R$ adjunta inversos para tudo em $S$: frações $r/s$ com as regras usuais de multiplicação cruzada. Localizar concentra o anel nos primos que evitam $S$.
 
-## Worked: halving odd denominators
+## Resolvido: dividindo pela metade denominadores ímpares
 
-In $\mathbb Z[1/2]$, add $1/2 + 1/4$:
-1. Common denominator 4: $2/4 + 1/4$.
-2. Sum: $3/4$.
-3. So $1/2 + 1/4 = 3/4$ ordinary fraction arithmetic, now legal inside the ring.
+Em $\mathbb Z[1/2]$, some $1/2 + 1/4$:
+1. Denominador comum 4: $2/4 + 1/4$.
+2. Soma: $3/4$.
+3. Logo $1/2 + 1/4 = 3/4$ pela aritmética comum de frações, agora permitida dentro do anel.
 
-So localization just permits the divisions in $S$; everything else computes normally.
+Assim, a localização apenas permite as divisões em $S$; todo o resto é calculado normalmente.
 
-## Worked: Z_(p) has one maximal ideal
+## Resolvido: Z_(p) tem um único ideal maximal
 
-Localize $\mathbb Z$ at the complement of $(p)$:
-1. Allowed denominators are integers not divisible by $p$.
-2. Every element outside $p\mathbb Z_{(p)}$ is a unit (numerator and denominator both prime to $p$).
-3. Non-units form the single ideal $p\mathbb Z_{(p)}$, hence local, with one maximal ideal.
+Localize $\mathbb Z$ no complemento de $(p)$:
+1. Os denominadores permitidos são inteiros não divisíveis por $p$.
+2. Todo elemento fora de $p\mathbb Z_{(p)}$ é uma unidade (numerador e denominador ambos primos com $p$).
+3. Os não unidades formam o único ideal $p\mathbb Z_{(p)}$, portanto local, com um único ideal maximal.
 
-So throwing away the primes outside $(p)$ collapses the ideal structure to a single point.
+Assim, descartar os primos fora de $(p)$ colapsa a estrutura de ideais a um único ponto.
 
-## Fractions as localization
+## Frações como localização
 
-The field of fractions of a domain is localization at all nonzero elements: $S = R \setminus \{0\}$. Inverting everything possible leaves a field.
+O corpo de frações de um domínio é a localização em todos os elementos não nulos: $S = R \setminus \{0\}$. Inverter tudo o que é possível deixa um corpo.

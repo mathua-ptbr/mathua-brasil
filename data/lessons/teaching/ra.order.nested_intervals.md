@@ -1,15 +1,15 @@
-# Nested Intervals
+# Intervalos Encaixados
 
-**Nested interval property:** a decreasing sequence of nonempty closed bounded intervals has a nonempty intersection, and when their lengths tend to zero the intersection is a single point.
+**Propriedade dos intervalos encaixados:** uma sequência decrescente de intervalos fechados, limitados e não vazios tem interseção não vazia e, quando seus comprimentos tendem a zero, a interseção é um único ponto.
 
-## The property
+## A propriedade
 
-Take intervals that shrink inside one another: each is contained in the previous, all are closed and bounded, and none is empty. Their intersection is not empty. The proof looks at the left endpoints, which increase, and the right endpoints, which decrease. The increasing left endpoints are bounded above by every right endpoint, so by completeness they have a supremum, and that supremum lies in every interval. When the lengths tend to zero the supremum is forced to be the only common point.
+Tome intervalos que se encolhem uns dentro dos outros: cada um está contido no anterior, todos são fechados e limitados, e nenhum é vazio. Sua interseção não é vazia. A demonstração olha para os extremos esquerdos, que aumentam, e para os extremos direitos, que diminuem. Os extremos esquerdos crescentes são limitados superiormente por todo extremo direito, logo, pela completude, têm um supremo, e esse supremo pertence a todos os intervalos. Quando os comprimentos tendem a zero, o supremo é forçado a ser o único ponto comum.
 
-## Why closedness matters
+## Por que o fechamento importa
 
-The word closed in the statement is doing real work. The open intervals from nought to one over n are nested, nonempty, bounded and shrinking, yet their intersection is empty, because no positive number is below every one over n. Closedness keeps the limiting point inside each interval; dropping it lets the common point escape. Boundedness is doing work too: nested rays such as the intervals from n to infinity have empty intersection.
+A palavra fechado no enunciado tem função real. Os intervalos abertos de zero a um sobre n são encaixados, não vazios, limitados e encolhem, mas sua interseção é vazia, porque nenhum número positivo é menor que todo um sobre n. O fechamento mantém o ponto limite dentro de cada intervalo; ao abandoná-lo, o ponto comum escapa. A limitação também tem função: raios encaixados, como os intervalos de n ao infinito, têm interseção vazia.
 
-## The bisection method
+## O método da bisseção
 
-Nested intervals are the machine behind several existence theorems. To locate a point with a desired property, halve the current interval and keep the half that still has the property; the halves form a nested sequence whose unique common point is the answer. This is how the intermediate value theorem finds a root and how the Bolzano-Weierstrass theorem extracts a convergent subsequence. The method is also practical: it bounds the position of the answer to within the current length.
+Os intervalos encaixados são a máquina por trás de vários teoremas de existência. Para localizar um ponto com uma propriedade desejada, divida o intervalo atual ao meio e mantenha a metade que ainda tem a propriedade; as metades formam uma sequência encaixada cujo único ponto comum é a resposta. É assim que o teorema do valor intermediário encontra uma raiz e que o teorema de Bolzano-Weierstrass extrai uma subsequência convergente. O método também é prático: ele limita a posição da resposta ao comprimento atual.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The quadratic discriminant",
-    "section": "The quadratic discriminant",
+    "label": "O discriminante quadrático",
+    "section": "O discriminante da equação do 2º grau",
     "subgoals": [
-      "State the relation behind discriminants of polynomials",
-      "Identify the data in the quadratic discriminant",
-      "Carry out the the quadratic discriminant step"
+      "Enunciar a relação por trás dos discriminantes de polinômios",
+      "Identificar os dados no discriminante quadrático",
+      "Executar a etapa do discriminante quadrático"
     ]
   },
   {
-    "label": "Repeated roots",
-    "section": "Repeated roots",
+    "label": "Raízes repetidas",
+    "section": "Raízes repetidas",
     "subgoals": [
-      "State the relation behind discriminants of polynomials",
-      "Identify the data in repeated roots",
-      "Carry out the repeated roots step"
+      "Enunciar a relação por trás dos discriminantes de polinômios",
+      "Identificar os dados em raízes repetidas",
+      "Executar a etapa de raízes repetidas"
     ]
   },
   {
-    "label": "The sign",
-    "section": "The sign",
+    "label": "O sinal",
+    "section": "O sinal",
     "subgoals": [
-      "State the relation behind discriminants of polynomials",
-      "Identify the data in the sign",
-      "Carry out the the sign step"
+      "Enunciar a relação por trás dos discriminantes de polinômios",
+      "Identificar os dados no sinal",
+      "Executar a etapa do sinal"
     ]
   }
 ]

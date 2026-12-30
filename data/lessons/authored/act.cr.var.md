@@ -1,46 +1,46 @@
-# Value-at-Risk quantile capital measure
+# Medida de capital pelo quantil do Valor em Risco
 
-Value-at-Risk is a quantile-based capital measure: it is the loss threshold that will not be exceeded with a specified confidence probability. For known severity distributions it can be computed from the quantile function, and for aggregate losses it is often approximated by a normal distribution using the first two moments. VaR is intuitive and widely used in regulation, but it is not subadditive and ignores the severity of losses beyond the threshold.
+O Valor em Risco é uma medida de capital baseada em quantil: é o limiar de perda que não será excedido com uma probabilidade de confiança especificada. Para distribuições de severidade conhecidas, pode ser calculado a partir da função quantil e, para perdas agregadas, é frequentemente aproximado por uma distribuição normal usando os dois primeiros momentos. O VaR é intuitivo e amplamente utilizado na regulação, mas não é subaditivo e ignora a severidade das perdas além do limiar.
 
-## Value-at-Risk under a normal loss distribution
+## Valor em Risco sob uma distribuição normal de perdas
 
-For a loss random variable $L$ and confidence level $\alpha\in(0,1)$, Value-at-Risk is the generalized inverse $\operatorname{VaR}_\alpha(L)=\inf\{x:\Pr(L\le x)\ge\alpha\}$. For a normal loss with mean $\mu$ and standard deviation $\sigma$, $\operatorname{VaR}_\alpha=\mu+z_\alpha\sigma$, where $z_\alpha$ is the standard normal quantile at probability $\alpha$. With $\mu=100{,}000$, $\sigma=20{,}000$ and $\alpha=0.95$ using $z=1.645$, $\operatorname{VaR}_{0.95}=100{,}000+1.645(20{,}000)=132{,}900$. For a 99 percent level with $z=2.326$, VaR is $100{,}000+46{,}520=146{,}520$.
+Para uma variável aleatória de perda $L$ e nível de confiança $\alpha\in(0,1)$, o Valor em Risco é a inversa generalizada $\operatorname{VaR}_\alpha(L)=\inf\{x:\Pr(L\le x)\ge\alpha\}$. Para uma perda normal com média $\mu$ e desvio padrão $\sigma$, $\operatorname{VaR}_\alpha=\mu+z_\alpha\sigma$, em que $z_\alpha$ é o quantil da normal padrão na probabilidade $\alpha$. Com $\mu=100.000$, $\sigma=20.000$ e $\alpha=0,95$ usando $z=1,645$, $\operatorname{VaR}_{0,95}=100.000+1,645(20.000)=132.900$. Para um nível de 99 por cento com $z=2,326$, o VaR é $100.000+46.520=146.520$.
 
-## Value-at-Risk for exponential losses
+## Valor em Risco para perdas exponenciais
 
-For an exponential loss with mean $\theta$, survival is $\Pr(L>x)=e^{-x/\theta}$, so setting $e^{-x/\theta}=1-\alpha$ gives $\operatorname{VaR}_\alpha=-\theta\ln(1-\alpha)$. With $\theta=1{,}000$ and $\alpha=0.95$, $\operatorname{VaR}_{0.95}=-1{,}000\ln(0.05)=2{,}995.73$. At 99 percent confidence, $\operatorname{VaR}_{0.99}=-1{,}000\ln(0.01)=4{,}605.17$, showing how VaR increases with confidence level but remains a single point of the loss distribution rather than an expectation over the tail.
+Para uma perda exponencial com média $\theta$, a sobrevivência é $\Pr(L>x)=e^{-x/\theta}$, então igualando $e^{-x/\theta}=1-\alpha$ obtém-se $\operatorname{VaR}_\alpha=-\theta\ln(1-\alpha)$. Com $\theta=1.000$ e $\alpha=0,95$, $\operatorname{VaR}_{0,95}=-1.000\ln(0,05)=2.995,73$. Com 99 por cento de confiança, $\operatorname{VaR}_{0,99}=-1.000\ln(0,01)=4.605,17$, mostrando como o VaR aumenta com o nível de confiança, mas permanece um único ponto da distribuição de perdas, e não uma esperança sobre a cauda.
 
-## Normal approximation for compound Poisson VaR
+## Aproximação normal para o VaR de Poisson composta
 
-For aggregate loss $S$ in a compound Poisson model with rate $\lambda$ and exponential severity mean $\theta$, the mean is $\lambda\theta$ and variance is $2\lambda\theta^2$. A normal approximation to the aggregate distribution gives $\operatorname{VaR}_\alpha\approx\lambda\theta+z_\alpha\theta\sqrt{2\lambda}$. With $\lambda=4$, $\theta=1{,}000$ and $\alpha=0.95$ using $z=1.645$, mean is $4{,}000$, variance is $2(4)(10^6)=8{,}000{,}000$, standard deviation is $\sqrt{8{,}000{,}000}=2{,}828.43$, and approximate VaR is $4{,}000+1.645(2{,}828.43)=8{,}652.76$. The normal approximation can be poor when the compound Poisson distribution is skewed or has a high probability of zero claims.
+Para a perda agregada $S$ em um modelo de Poisson composta com taxa $\lambda$ e média de severidade exponencial $\theta$, a média é $\lambda\theta$ e a variância é $2\lambda\theta^2$. Uma aproximação normal para a distribuição agregada fornece $\operatorname{VaR}_\alpha\approx\lambda\theta+z_\alpha\theta\sqrt{2\lambda}$. Com $\lambda=4$, $\theta=1.000$ e $\alpha=0,95$ usando $z=1,645$, a média é $4.000$, a variância é $2(4)(10^6)=8.000.000$, o desvio padrão é $\sqrt{8.000.000}=2.828,43$ e o VaR aproximado é $4.000+1,645(2.828,43)=8.652,76$. A aproximação normal pode ser ruim quando a distribuição de Poisson composta é assimétrica ou tem alta probabilidade de zero sinistros.
 
-## Definition and notation
+## Definição e notação
 
-For a loss random variable $L$ and confidence level $\alpha\in(0,1)$, Value-at-Risk is $\operatorname{VaR}_\alpha(L)=\inf\{x\in\mathbb{R}:\Pr(L\le x)\ge\alpha\}$. For a normal distribution with mean $\mu$ and standard deviation $\sigma>0$, $\operatorname{VaR}_\alpha=\mu+z_\alpha\sigma$ where $\Phi(z_\alpha)=\alpha$. For an exponential distribution with mean $\theta>0$, $\operatorname{VaR}_\alpha=-\theta\ln(1-\alpha)$. For a compound Poisson aggregate with rate $\lambda>0$ and exponential severity mean $\theta>0$, the normal approximation is $\operatorname{VaR}_\alpha\approx\lambda\theta+z_\alpha\theta\sqrt{2\lambda}$. All formulas require the stated probability law and valid confidence level.
+Para uma variável aleatória de perda $L$ e nível de confiança $\alpha\in(0,1)$, o Valor em Risco é $\operatorname{VaR}_\alpha(L)=\inf\{x\in\mathbb{R}:\Pr(L\le x)\ge\alpha\}$. Para uma distribuição normal com média $\mu$ e desvio padrão $\sigma>0$, $\operatorname{VaR}_\alpha=\mu+z_\alpha\sigma$ em que $\Phi(z_\alpha)=\alpha$. Para uma distribuição exponencial com média $\theta>0$, $\operatorname{VaR}_\alpha=-\theta\ln(1-\alpha)$. Para um agregado de Poisson composta com taxa $\lambda>0$ e média de severidade exponencial $\theta>0$, a aproximação normal é $\operatorname{VaR}_\alpha\approx\lambda\theta+z_\alpha\theta\sqrt{2\lambda}$. Todas as fórmulas exigem a lei de probabilidade indicada e um nível de confiança válido.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The loss distribution is known and continuous at the relevant quantile, or a generalized inverse definition is used; the stated normal, exponential and compound Poisson forms require those specific laws.
-- Confidence level $\alpha$ lies strictly between zero and one, and the chosen standard normal quantile $z_\alpha$ matches that confidence level.
-- The normal approximation for compound Poisson aggregate relies on the central limit theorem and is unreliable for small $\lambda$ or very high quantiles.
-- VaR is a deterministic quantile of the loss distribution and does not incorporate the expected size of losses beyond VaR.
+- A distribuição de perdas é conhecida e contínua no quantil relevante, ou utiliza-se uma definição de inversa generalizada; as formas normal, exponencial e de Poisson composta indicadas exigem essas leis específicas.
+- O nível de confiança $\alpha$ está estritamente entre zero e um, e o quantil escolhido da normal padrão $z_\alpha$ corresponde a esse nível de confiança.
+- A aproximação normal para o agregado de Poisson composta baseia-se no teorema central do limite e não é confiável para $\lambda$ pequeno ou quantis muito altos.
+- O VaR é um quantil determinístico da distribuição de perdas e não incorpora o tamanho esperado das perdas além do VaR.
 
-## Derivation
+## Dedução
 
-The quantile definition requires the smallest $x$ with cumulative probability $\alpha$. For normal $L$, standardizing gives $\Pr((L-\mu)/\sigma\le x)=\Phi(x)$, so $\Phi((x-\mu)/\sigma)=\alpha$ and $x=\mu+\sigma\Phi^{-1}(\alpha)=\mu+z_\alpha\sigma$. For exponential $L$, $\Pr(L\le x)=1-e^{-x/\theta}$ and setting this equal to $\alpha$ gives $e^{-x/\theta}=1-\alpha$, so $x/\theta=-\ln(1-\alpha)$ and $x=-\theta\ln(1-\alpha)$. For compound Poisson, the moments follow from conditioning on Poisson $N$: $\mathrm{E}[S]=\lambda\theta$ and $\operatorname{Var}(S)=\lambda\mathrm{E}[X^2]=2\lambda\theta^2$. Applying the normal quantile formula with mean $\mu=\lambda\theta$ and $\sigma=\theta\sqrt{2\lambda}$ yields the stated approximation.
+A definição de quantil exige o menor $x$ com probabilidade acumulada $\alpha$. Para $L$ normal, a padronização fornece $\Pr((L-\mu)/\sigma\le x)=\Phi(x)$, então $\Phi((x-\mu)/\sigma)=\alpha$ e $x=\mu+\sigma\Phi^{-1}(\alpha)=\mu+z_\alpha\sigma$. Para $L$ exponencial, $\Pr(L\le x)=1-e^{-x/\theta}$ e igualando isso a $\alpha$ obtém-se $e^{-x/\theta}=1-\alpha$, então $x/\theta=-\ln(1-\alpha)$ e $x=-\theta\ln(1-\alpha)$. Para Poisson composta, os momentos decorrem do condicionamento em $N$ de Poisson: $\mathrm{E}[S]=\lambda\theta$ e $\operatorname{Var}(S)=\lambda\mathrm{E}[X^2]=2\lambda\theta^2$. Aplicando a fórmula do quantil normal com média $\mu=\lambda\theta$ e $\sigma=\theta\sqrt{2\lambda}$ obtém-se a aproximação indicada.
 
-## Worked example
+## Exemplo resolvido
 
-Normal example: $\mu=100{,}000$, $\sigma=20{,}000$, $\alpha=0.95$ and $z=1.645$ give $\operatorname{VaR}_{0.95}=100{,}000+1.645(20{,}000)=132{,}900$. Exponential example: $\theta=1{,}000$ and $\alpha=0.95$ give $\operatorname{VaR}_{0.95}=-1{,}000\ln(0.05)=2{,}995.73$. Compound Poisson example: $\lambda=4$, exponential severity mean $\theta=1{,}000$ and $\alpha=0.95$ give aggregate mean $4{,}000$ and standard deviation $\theta\sqrt{2\lambda}=1{,}000\sqrt 8=2{,}828.43$, so the normal-approximation VaR is $4{,}000+1.645(2{,}828.43)=4{,}000+4{,}652.76=8{,}652.76$. As a check, at $\alpha=0.50$ the normal VaR reduces to the mean $4{,}000$ because $z_{0.5}=0$.
+Exemplo normal: $\mu=100.000$, $\sigma=20.000$, $\alpha=0,95$ e $z=1,645$ fornecem $\operatorname{VaR}_{0,95}=100.000+1,645(20.000)=132.900$. Exemplo exponencial: $\theta=1.000$ e $\alpha=0,95$ fornecem $\operatorname{VaR}_{0,95}=-1.000\ln(0,05)=2.995,73$. Exemplo de Poisson composta: $\lambda=4$, média de severidade exponencial $\theta=1.000$ e $\alpha=0,95$ fornecem média agregada $4.000$ e desvio padrão $\theta\sqrt{2\lambda}=1.000\sqrt 8=2.828,43$, então o VaR pela aproximação normal é $4.000+1,645(2.828,43)=4.000+4.652,76=8.652,76$. Como verificação, em $\alpha=0,50$ o VaR normal reduz-se à média $4.000$ porque $z_{0,5}=0$.
 
-## Counterexample
+## Contraexemplo
 
-Value-at-Risk fails subadditivity. Take two independent default risks each losing 100 with probability 0.05 and zero otherwise. At $\alpha=0.95$, each individual loss has $\operatorname{VaR}_{0.95}=0$ because $\Pr(L=0)=0.95\ge0.95$, but the combined loss is positive whenever either defaults, with probability $1-0.95^2=0.0975>0.05$, so $\operatorname{VaR}_{0.95}(L_1+L_2)=200$. Thus $\operatorname{VaR}_{0.95}(L_1+L_2)=200>0+0=\operatorname{VaR}(L_1)+\operatorname{VaR}(L_2)$, violating subadditivity. Another limitation is tail blindness: VaR at 95 percent says nothing about the average loss conditional on exceeding the 95th percentile, which is why TVaR is used alongside or instead of VaR.
+O Valor em Risco falha na subaditividade. Considere dois riscos de inadimplência independentes, cada um perdendo 100 com probabilidade 0,05 e zero caso contrário. Em $\alpha=0,95$, cada perda individual tem $\operatorname{VaR}_{0,95}=0$ porque $\Pr(L=0)=0,95\ge0,95$, mas a perda combinada é positiva sempre que qualquer um dos dois entra em inadimplência, com probabilidade $1-0,95^2=0,0975>0,05$, então $\operatorname{VaR}_{0,95}(L_1+L_2)=200$. Assim, $\operatorname{VaR}_{0,95}(L_1+L_2)=200>0+0=\operatorname{VaR}(L_1)+\operatorname{VaR}(L_2)$, violando a subaditividade. Outra limitação é a cegueira de cauda: o VaR a 95 por cento nada diz sobre a perda média condicional a exceder o 95º percentil, razão pela qual o TVaR é usado junto com o VaR ou em seu lugar.
 
-## Common mistake
+## Erro comum
 
-A common error is to use $-\theta\ln(\alpha)$ instead of $-\theta\ln(1-\alpha)$ for exponential VaR; at $\alpha=0.95$ the wrong expression gives 51.29 instead of $2{,}995.73$. Another mistake is to substitute a one-sided quantile for VaR while using a two-sided confidence statement, mixing $z=1.96$ with a 95 percent one-sided VaR that should use $z=1.645$. In the normal approximation for compound Poisson aggregate, learners also forget the factor 2 in the variance $2\lambda\theta^2$, using $\lambda\theta^2$ and understating the standard deviation by $\sqrt2$.
+Um erro comum é usar $-\theta\ln(\alpha)$ em vez de $-\theta\ln(1-\alpha)$ para o VaR exponencial; em $\alpha=0,95$ a expressão errada fornece 51,29 em vez de $2.995,73$. Outro erro é substituir um quantil unilateral pelo VaR enquanto se usa uma afirmação de confiança bilateral, misturando $z=1,96$ com um VaR unilateral de 95 por cento que deveria usar $z=1,645$. Na aproximação normal para o agregado de Poisson composta, os estudantes também esquecem o fator 2 na variância $2\lambda\theta^2$, usando $\lambda\theta^2$ e subestimando o desvio padrão por $\sqrt2$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Collective risk model and compound distributions. It provides the foundation for Tail Value-at-Risk and expected shortfall.
+Esta aula baseia-se no modelo de risco coletivo e em distribuições compostas. Ela fornece a base para o Valor em Risco de Cauda e o déficit esperado.

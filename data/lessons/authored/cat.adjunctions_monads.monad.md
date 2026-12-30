@@ -1,41 +1,41 @@
-# Monads
+# Mônadas
 
-A monad is an endofunctor equipped with unit and multiplication satisfying associativity and unit laws. Monads arise from adjunctions, model algebraic structures such as vector spaces or side effects in programming and organize categories of algebras. This lesson defines monads, analyzes the reader and writer monads on finite sets and counts the elements of iterated monad values.
+Uma mônada é um endofuntor equipado com unidade e multiplicação que satisfazem as leis de associatividade e de unidade. As mônadas surgem de adjunções, modelam estruturas algébricas como espaços vetoriais ou efeitos colaterais em programação e organizam categorias de álgebras. Esta aula define mônadas, analisa as mônadas leitora e escritora em conjuntos finitos e conta os elementos de valores iterados de uma mônada.
 
-## Definition and notation
+## Definição e notação
 
-A **monad** on a category $\mathcal{C}$ is a triple $(T,\eta,\mu)$ consisting of an endofunctor $T:\mathcal{C}\to\mathcal{C}$, a natural transformation $\eta:1_{\mathcal{C}}\Rightarrow T$ called the unit and a natural transformation $\mu:T^2\Rightarrow T$ called the multiplication, satisfying $\mu\circ T\mu=\mu\circ\mu T$ and $\mu\circ\eta T=1_T=\mu\circ T\eta$.
+Uma **mônada** sobre uma categoria $\mathcal{C}$ é uma tripla $(T,\eta,\mu)$ formada por um endofuntor $T:\mathcal{C}\to\mathcal{C}$, uma transformação natural $\eta:1_{\mathcal{C}}\Rightarrow T$ chamada de unidade e uma transformação natural $\mu:T^2\Rightarrow T$ chamada de multiplicação, satisfazendo $\mu\circ T\mu=\mu\circ\mu T$ e $\mu\circ\eta T=1_T=\mu\circ T\eta$.
 
-## Monads and the reader monad
+## Mônadas e a mônada leitora
 
-For a fixed set $A$, the **reader monad** sends a set $X$ to $T(X)=X^A$, the set of functions from $A$ to $X$. The unit $\eta_X:X\to X^A$ sends $x$ to the constant function $a\mapsto x$ and the multiplication $\mu_X:(X^A)^A\to X^A$ sends $\Phi$ to the function $a\mapsto\Phi(a)(a)$. If $A$ has $a$ elements and $X$ has $n$ elements, then $T(X)$ has $n^a$ elements.
+Para um conjunto fixo $A$, a **mônada leitora** leva um conjunto $X$ em $T(X)=X^A$, o conjunto das funções de $A$ em $X$. A unidade $\eta_X:X\to X^A$ leva $x$ na função constante $a\mapsto x$ e a multiplicação $\mu_X:(X^A)^A\to X^A$ leva $\Phi$ na função $a\mapsto\Phi(a)(a)$. Se $A$ tem $a$ elementos e $X$ tem $n$ elementos, então $T(X)$ tem $n^a$ elementos.
 
-## Monad multiplication and iterated functor
+## Multiplicação da mônada e functor iterado
 
-The multiplication of the reader monad acts on $T(T(X))=(X^A)^A$. If $X$ has $n$ elements and $A$ has $a$ elements, then $T(X)$ has $n^a$ elements and $T(T(X))$ has $(n^a)^a=n^{a^2}$ elements. The monad laws say that evaluating nested reader functions at the diagonal is associative and that constant functions act as identities for this evaluation.
+A multiplicação da mônada leitora atua sobre $T(T(X))=(X^A)^A$. Se $X$ tem $n$ elementos e $A$ tem $a$ elementos, então $T(X)$ tem $n^a$ elementos e $T(T(X))$ tem $(n^a)^a=n^{a^2}$ elementos. As leis da mônada dizem que calcular funções leitoras aninhadas na diagonal é associativo e que as funções constantes atuam como identidades para esse cálculo.
 
-## Writer monads and finite monoids
+## Mônadas escritoras e monoides finitos
 
-For a finite monoid $M$ with $m$ elements, the **writer monad** sends a set $X$ to $T(X)=X\times M$, with the unit $x\mapsto(x,1_M)$ and multiplication $(x,a,b)\mapsto(x,ab)$ using the monoid multiplication. If $X$ has $n$ elements, then $T(X)$ has $nm$ elements and $T(T(X))=T(X\times M)$ has $n\cdot m^2$ elements.
+Para um monoide finito $M$ com $m$ elementos, a **mônada escritora** leva um conjunto $X$ em $T(X)=X\times M$, com a unidade $x\mapsto(x,1_M)$ e a multiplicação $(x,a,b)\mapsto(x,ab)$ usando a multiplicação do monoide. Se $X$ tem $n$ elementos, então $T(X)$ tem $nm$ elementos e $T(T(X))=T(X\times M)$ tem $n\cdot m^2$ elementos.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Every adjunction $F\dashv G$ produces a monad $T=G\circ F$ with unit $\eta:1\Rightarrow GF$ and multiplication $\mu=G\varepsilon F:GFGF\Rightarrow GF$. The reader and writer constructions satisfy the monad axioms directly.
+**Proposição.** Toda adjunção $F\dashv G$ produz uma mônada $T=G\circ F$ com unidade $\eta:1\Rightarrow GF$ e multiplicação $\mu=G\varepsilon F:GFGF\Rightarrow GF$. As construções leitora e escritora satisfazem os axiomas de mônada diretamente.
 
-- Proof. For an adjunction $F\dashv G$ with unit $\eta$ and counit $\varepsilon$, set $T=G\circ F$ and $\mu=G\varepsilon F$. The triangle identity $\varepsilon F\circ F\eta=1_F$ and its dual imply the monad unit laws $\mu\circ T\eta=1_T$ and $\mu\circ\eta T=1_T$ after applying $G$ and using naturality. The associativity law $\mu\circ T\mu=\mu\circ\mu T$ follows from naturality of $\varepsilon$ and the adjunction equations. For the reader monad, associativity of evaluation on the diagonal is immediate because the two nestings of a function of functions evaluate to the same value and constant functions satisfy both unit equations. For the writer monad, the monad laws are exactly the identity and associativity laws of the monoid $M$.
+- Prova. Para uma adjunção $F\dashv G$ com unidade $\eta$ e counidade $\varepsilon$, tome $T=G\circ F$ e $\mu=G\varepsilon F$. A identidade triangular $\varepsilon F\circ F\eta=1_F$ e sua dual implicam as leis de unidade da mônada $\mu\circ T\eta=1_T$ e $\mu\circ\eta T=1_T$ após aplicar $G$ e usar a naturalidade. A lei de associatividade $\mu\circ T\mu=\mu\circ\mu T$ segue da naturalidade de $\varepsilon$ e das equações da adjunção. Para a mônada leitora, a associatividade do cálculo na diagonal é imediata porque os dois aninhamentos de uma função de funções resultam no mesmo valor e as funções constantes satisfazem ambas as equações de unidade. Para a mônada escritora, as leis da mônada são exatamente as leis de identidade e de associatividade do monoide $M$.
 
-## Worked example
+## Exemplo resolvido
 
-Take $A$ with 2 elements and $X$ with 3 elements. Then $T(X)=X^A$ has $3^2=9$ elements and $T(T(X))$ has $9^2=81=3^4$ elements. For the writer monad with a monoid $M$ of 5 elements and a set $X$ of 3 elements, $T(X)$ has 15 elements and $T(T(X))$ has $3\cdot25=75$ elements.
+Tome $A$ com 2 elementos e $X$ com 3 elementos. Então $T(X)=X^A$ tem $3^2=9$ elementos e $T(T(X))$ tem $9^2=81=3^4$ elementos. Para a mônada escritora com um monoide $M$ de 5 elementos e um conjunto $X$ de 3 elementos, $T(X)$ tem 15 elementos e $T(T(X))$ tem $3\cdot25=75$ elementos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Not every endofunctor is a monad. For example the covariant power-set functor $\mathcal{P}$ on sets is a monad with unit singleton and multiplication union, but the functor $X\mapsto X\times2$ is not a monad on sets with the obvious product structure because there is no natural unit $X\to X\times2$. Having a functor alone does not provide the required natural transformations satisfying the laws.
+Nem todo endofuntor é uma mônada. Por exemplo, o functor covariante das partes $\mathcal{P}$ sobre conjuntos é uma mônada com unidade dada pelo singleton e multiplicação dada pela união, mas o functor $X\mapsto X\times2$ não é uma mônada sobre conjuntos com a estrutura de produto óbvia porque não existe uma unidade natural $X\to X\times2$. Ter apenas um functor não fornece as transformações naturais necessárias que satisfazem as leis.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to think that the multiplication $\mu:T^2\Rightarrow T$ of a monad is the same as a multiplication on sets or on a monoid object. Here $\mu$ is a natural transformation flattening two layers of the functor; for the reader monad it evaluates a function of functions at the diagonal and for the writer monad it multiplies the monoid labels. Confusing $\mu$ with the monoid multiplication itself loses the naturality and size distinction.
+Um erro comum é pensar que a multiplicação $\mu:T^2\Rightarrow T$ de uma mônada é o mesmo que uma multiplicação sobre conjuntos ou sobre um objeto monoide. Aqui $\mu$ é uma transformação natural que achata duas camadas do functor; para a mônada leitora, ela calcula uma função de funções na diagonal e, para a mônada escritora, ela multiplica os rótulos do monoide. Confundir $\mu$ com a própria multiplicação do monoide perde a distinção de naturalidade e de tamanho.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on adjoint functors and functor categories. It leads to Kleisli categories, Eilenberg-Moore categories, monad algebras and the theory of algebraic effects.
+Esta aula se apoia em funtores adjuntos e categorias de funtores. Ela conduz às categorias de Kleisli, às categorias de Eilenberg-Moore, às álgebras de mônadas e à teoria dos efeitos algébricos.

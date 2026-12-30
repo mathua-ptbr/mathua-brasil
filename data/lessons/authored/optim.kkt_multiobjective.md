@@ -1,21 +1,21 @@
-# Multiobjective KKT conditions
+# Condições KKT multiobjetivo
 
-At a smooth Pareto point a nonnegative combination of the objective gradients vanishes. The multipliers are the weights that make the point optimal for a weighted sum.
+Em um ponto de Pareto suave, uma combinação não negativa dos gradientes dos objetivos se anula. Os multiplicadores são os pesos que tornam o ponto ótimo para uma soma ponderada.
 
-## Stationarity
+## Estacionariedade
 
-The condition is a nonnegative combination of gradients equal to zero, with not all multipliers zero. It generalises the single-objective stationarity condition.
+A condição é uma combinação não negativa de gradientes igual a zero, com nem todos os multiplicadores nulos. Ela generaliza a condição de estacionariedade de objetivo único.
 
-## The multiplier cone
+## O cone dos multiplicadores
 
-The admissible multipliers form a cone. A point whose gradients admit such a combination is supported by some weighting.
+Os multiplicadores admissíveis formam um cone. Um ponto cujos gradientes admitem tal combinação é suportado por alguma ponderação.
 
-## Weighted stationarity
+## Estacionariedade ponderada
 
-Normalising the multipliers to sum to one gives the weights of a scalarised problem. The normalised weights are the local trade-off rates.
+Normalizar os multiplicadores para que somem um fornece os pesos de um problema escalarizado. Os pesos normalizados são as taxas de troca locais.
 
-To check your understanding, form a gradient combination, test cone membership and normalise the weights.
+Para verificar sua compreensão, forme uma combinação de gradientes, teste a pertinência ao cone e normalize os pesos.
 
-The multiobjective KKT conditions are the bridge from geometry to weights.
+As condições KKT multiobjetivo são a ponte da geometria para os pesos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

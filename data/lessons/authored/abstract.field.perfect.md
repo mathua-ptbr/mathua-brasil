@@ -1,21 +1,21 @@
-# Perfect fields
+# Corpos perfeitos
 
-A field is perfect when every algebraic extension is separable. Finite fields and fields of characteristic zero are perfect.
+Um corpo é perfeito quando toda extensão algébrica é separável. Corpos finitos e corpos de característica zero são perfeitos.
 
-## Definition
+## Definição
 
-Every irreducible polynomial over a perfect field has distinct roots in a splitting field.
+Todo polinômio irredutível sobre um corpo perfeito tem raízes distintas em um corpo de decomposição.
 
-## Examples
+## Exemplos
 
-Finite fields are perfect, and so is every field of characteristic zero. The field \(\mathbb{F}_p(t)\) is not perfect.
+Corpos finitos são perfeitos, e todo corpo de característica zero também é. O corpo \(\mathbb{F}_p(t)\) não é perfeito.
 
-## Inseparable degree
+## Grau inseparável
 
-A purely inseparable extension of degree \(p^e\) has \(e\) inseparable layers.
+Uma extensão puramente inseparável de grau \(p^e\) tem \(e\) camadas inseparáveis.
 
-To check your understanding, take an irreducible, check a finite field and take the p-th root.
+Para verificar sua compreensão, tome um irredutível, verifique um corpo finito e tome a raiz p-ésima.
 
-Perfect fields are exactly those with no inseparable extensions.
+Corpos perfeitos são exatamente aqueles sem extensões inseparáveis.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

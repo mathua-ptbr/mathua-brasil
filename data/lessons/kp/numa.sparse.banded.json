@@ -1,29 +1,29 @@
 [
   {
-    "label": "The band",
-    "section": "The band",
+    "label": "A faixa",
+    "section": "A faixa",
     "subgoals": [
-      "Read the bandwidths",
-      "Count the stored entries",
-      "Compare with dense storage"
+      "Ler as larguras de banda",
+      "Contar as entradas armazenadas",
+      "Comparar com o armazenamento denso"
     ]
   },
   {
-    "label": "Elimination",
-    "section": "Elimination",
+    "label": "Eliminação",
+    "section": "Eliminação",
     "subgoals": [
-      "Preserve the band",
-      "Keep pivots inside it",
-      "Recognise when it breaks"
+      "Preservar a faixa",
+      "Manter os pivôs dentro dela",
+      "Reconhecer quando ela se rompe"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the elimination work",
-      "Use the bandwidth",
-      "Compare with dense cost"
+      "Contar o trabalho de eliminação",
+      "Usar a largura de banda",
+      "Comparar com o custo denso"
     ]
   }
 ]

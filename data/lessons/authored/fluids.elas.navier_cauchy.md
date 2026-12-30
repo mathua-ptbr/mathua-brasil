@@ -1,49 +1,49 @@
-# Navier-Cauchy equations of elastodynamics
+# Equações de Navier-Cauchy da elastodinâmica
 
-Combining Cauchy momentum with the isotropic linear elastic constitutive law yields the Navier-Cauchy equations of elastodynamics: a vector wave equation for displacement with two elastic constants and density. In static equilibrium it relates displacement gradients to body forces, and for pure displacement fields it determines the required body force or stress state. The equations reduce to scalar wave equations for longitudinal and transverse elastic waves in unbounded media.
+Combinando o momento de Cauchy com a lei constitutiva elástica linear isotrópica, obtêm-se as equações de Navier-Cauchy da elastodinâmica: uma equação de onda vetorial para o deslocamento com duas constantes elásticas e a densidade. No equilíbrio estático, ela relaciona os gradientes de deslocamento às forças de corpo e, para campos de deslocamento puros, determina a força de corpo ou o estado de tensão necessários. As equações se reduzem a equações de onda escalares para ondas elásticas longitudinais e transversais em meios ilimitados.
 
-## Navier-Cauchy body force for a quadratic displacement field
+## Força de corpo de Navier-Cauchy para um campo de deslocamento quadrático
 
-The elastodynamic Navier-Cauchy equation is
+A equação elastodinâmica de Navier-Cauchy é
 $$\rho\frac{\partial^2\mathbf{u}}{\partial t^2} = (\lambda+\mu)\nabla(\nabla\cdot\mathbf{u}) + \mu\nabla^2\mathbf{u} + \mathbf{f}.$$
-In static equilibrium with displacement $u_x = ax^2$ and $u_y = by^2$, $\nabla\cdot\mathbf{u} = 2ax + 2by$, $\nabla(\nabla\cdot\mathbf{u}) = (2a,2b)$ and $\nabla^2\mathbf{u} = (2a,2b)$. The required body force per volume is $\mathbf{f} = -2(\lambda+\mu)(a,b) - 2\mu(a,b) = -2(\lambda+2\mu)(a,b)$. With $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$, $a = 0.1\text{ m}^{-1}$ and $b = 0.2\text{ m}^{-1}$, its magnitude is $116.28\text{ GN/m}^3$.
+No equilíbrio estático com deslocamento $u_x = ax^2$ e $u_y = by^2$, $\nabla\cdot\mathbf{u} = 2ax + 2by$, $\nabla(\nabla\cdot\mathbf{u}) = (2a,2b)$ e $\nabla^2\mathbf{u} = (2a,2b)$. A força de corpo necessária por volume é $\mathbf{f} = -2(\lambda+\mu)(a,b) - 2\mu(a,b) = -2(\lambda+2\mu)(a,b)$. Com $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$, $a = 0.1\text{ m}^{-1}$ e $b = 0.2\text{ m}^{-1}$, seu módulo é $116.28\text{ GN/m}^3$.
 
-## Static equilibrium for a mixed polynomial displacement
+## Equilíbrio estático para um deslocamento polinomial misto
 
-Applying the same operator to $u_x = axy$ and $u_y = bx^2$ gives $\nabla\cdot\mathbf{u} = ay$, $\nabla(\nabla\cdot\mathbf{u}) = (0,a)$ and $\nabla^2\mathbf{u} = (0,2b)$. The x component of the elastostatic resultant is zero and the y component of the required body force is
+Aplicando o mesmo operador a $u_x = axy$ e $u_y = bx^2$, obtém-se $\nabla\cdot\mathbf{u} = ay$, $\nabla(\nabla\cdot\mathbf{u}) = (0,a)$ e $\nabla^2\mathbf{u} = (0,2b)$. A componente x da resultante elastostática é zero e a componente y da força de corpo necessária é
 $$f_y = -[(\lambda+\mu)a + 2\mu b].$$
-With $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$, $a = 0.1\text{ m}^{-1}$ and $b = 0.2\text{ m}^{-1}$, $f_y = -(180\times0.1 + 160\times0.2) = -50.00\text{ GN/m}^3$. A negative value means the body force points opposite to the positive y direction for the prescribed displacement shape.
+Com $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$, $a = 0.1\text{ m}^{-1}$ e $b = 0.2\text{ m}^{-1}$, $f_y = -(180\times0.1 + 160\times0.2) = -50.00\text{ GN/m}^3$. Um valor negativo significa que a força de corpo aponta no sentido oposto ao da direção y positiva para a forma de deslocamento prescrita.
 
-## Uniaxial constrained stress from Navier-Cauchy
+## Tensão uniaxial restringida a partir de Navier-Cauchy
 
-When lateral strain is suppressed, the axial stress is $\sigma = (\lambda+2\mu)\varepsilon$. For $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$ and axial strain $\varepsilon = 0.001$, the Lame combination is $\lambda+2\mu = 260\text{ GPa}$ and
+Quando a deformação lateral é suprimida, a tensão axial é $\sigma = (\lambda+2\mu)\varepsilon$. Para $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$ e deformação axial $\varepsilon = 0.001$, a combinação de Lamé é $\lambda+2\mu = 260\text{ GPa}$ e
 $$\sigma = (260\times10^9)(0.001) = 260\text{ MPa}.$$
-This is larger than the unconstrained uniaxial stress $E\varepsilon$ because lateral expansion is prevented and the material is effectively stiffer in one-dimensional strain. The same modulus $\lambda+2\mu$ governs longitudinal P-wave speed and is called the P-wave modulus or longitudinal modulus.
+Isso é maior que a tensão uniaxial não restringida $E\varepsilon$, porque a expansão lateral é impedida e o material é efetivamente mais rígido em deformação unidimensional. O mesmo módulo $\lambda+2\mu$ governa a velocidade da onda P longitudinal e é chamado de módulo da onda P ou módulo longitudinal.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Let $\mathbf{u}(\mathbf{x},t)$ be the displacement field of a homogeneous isotropic linear elastic solid with density $\rho$, Lame parameters $\lambda$ and $\mu$, and body force per volume $\mathbf{f}$. Cauchy momentum gives $\rho\partial^2\mathbf{u}/\partial t^2 = \nabla\cdot\boldsymbol{\sigma} + \mathbf{f}$. Substituting the isotropic law $\sigma_{ij} = \lambda\varepsilon_{kk}\delta_{ij} + 2\mu\varepsilon_{ij}$ with $\varepsilon_{ij} = \frac{1}{2}(\partial_i u_j + \partial_j u_i)$ yields the Navier-Cauchy equation $\rho\mathbf{u}_{tt} = (\lambda+\mu)\nabla(\nabla\cdot\mathbf{u}) + \mu\nabla^2\mathbf{u} + \mathbf{f}$. In static equilibrium the left side is zero and $\mathbf{f}$ must balance the elastic operator. In components $f_i = -(\lambda+\mu)\partial_i\partial_k u_k - \mu\partial_k\partial_k u_i$. A displacement field is admissible if $\mathbf{f}$ is interpreted as the distributed body force required to maintain it. For zero body force, the equilibrium equation $(\lambda+\mu)\nabla(\nabla\cdot\mathbf{u}) + \mu\nabla^2\mathbf{u} = 0$ is the static Navier equation used for boundary-value problems in elasticity.
+Seja $\mathbf{u}(\mathbf{x},t)$ o campo de deslocamento de um sólido elástico linear isotrópico homogêneo com densidade $\rho$, parâmetros de Lamé $\lambda$ e $\mu$, e força de corpo por volume $\mathbf{f}$. O momento de Cauchy dá $\rho\partial^2\mathbf{u}/\partial t^2 = \nabla\cdot\boldsymbol{\sigma} + \mathbf{f}$. Substituindo a lei isotrópica $\sigma_{ij} = \lambda\varepsilon_{kk}\delta_{ij} + 2\mu\varepsilon_{ij}$ com $\varepsilon_{ij} = \frac{1}{2}(\partial_i u_j + \partial_j u_i)$, obtém-se a equação de Navier-Cauchy $\rho\mathbf{u}_{tt} = (\lambda+\mu)\nabla(\nabla\cdot\mathbf{u}) + \mu\nabla^2\mathbf{u} + \mathbf{f}$. No equilíbrio estático, o lado esquerdo é zero e $\mathbf{f}$ deve equilibrar o operador elástico. Em componentes, $f_i = -(\lambda+\mu)\partial_i\partial_k u_k - \mu\partial_k\partial_k u_i$. Um campo de deslocamento é admissível se $\mathbf{f}$ for interpretado como a força de corpo distribuída necessária para mantê-lo. Para força de corpo nula, a equação de equilíbrio $(\lambda+\mu)\nabla(\nabla\cdot\mathbf{u}) + \mu\nabla^2\mathbf{u} = 0$ é a equação estática de Navier usada para problemas de valor de contorno em elasticidade.
 
-## Derivation
+## Dedução
 
-Compute the divergence $\nabla\cdot\mathbf{u} = \partial_x u_x + \partial_y u_y + \partial_z u_z$ and then its gradient. The vector Laplacian is the componentwise sum of second partial derivatives, so for polynomial components each term is differentiated twice. For $u_x = ax^2$ and $u_y = by^2$, $\partial_x^2 u_x = 2a$, $\partial_y^2 u_x = 0$ and the y component similarly gives $2b$; the divergence gradient is $(2a,2b)$ and the Laplacian is $(2a,2b)$. Combining gives $\mathbf{f} = -[(\lambda+\mu) + \mu](2a,2b) = -2(\lambda+2\mu)(a,b)$. For $u_x = axy$, $u_y = bx^2$, the divergence is $ay$, its gradient is $(0,a)$, and the vector Laplacian is $(0,2b)$ because $u_x$ is linear in y and u_y has only an $x^2$ second derivative. The x elastic resultant is zero and the y component gives the stated $f_y$. In uniaxial strain only $\varepsilon_{11} \ne 0$, so $\sigma_{11} = \lambda\varepsilon_{11} + 2\mu\varepsilon_{11} = (\lambda+2\mu)\varepsilon_{11}$.
+Calcule o divergente $\nabla\cdot\mathbf{u} = \partial_x u_x + \partial_y u_y + \partial_z u_z$ e, em seguida, seu gradiente. O laplaciano vetorial é a soma componente a componente das segundas derivadas parciais, então, para componentes polinomiais, cada termo é diferenciado duas vezes. Para $u_x = ax^2$ e $u_y = by^2$, $\partial_x^2 u_x = 2a$, $\partial_y^2 u_x = 0$ e a componente y dá, de modo análogo, $2b$; o gradiente do divergente é $(2a,2b)$ e o laplaciano é $(2a,2b)$. Combinando, obtém-se $\mathbf{f} = -[(\lambda+\mu) + \mu](2a,2b) = -2(\lambda+2\mu)(a,b)$. Para $u_x = axy$, $u_y = bx^2$, o divergente é $ay$, seu gradiente é $(0,a)$ e o laplaciano vetorial é $(0,2b)$, porque $u_x$ é linear em y e $u_y$ tem apenas uma segunda derivada em $x^2$. A resultante elástica em x é zero e a componente y dá o $f_y$ indicado. Na deformação uniaxial, apenas $\varepsilon_{11} \ne 0$, então $\sigma_{11} = \lambda\varepsilon_{11} + 2\mu\varepsilon_{11} = (\lambda+2\mu)\varepsilon_{11}$.
 
-## Worked example
+## Exemplo resolvido
 
-A solid has $\lambda = 100\text{ GPa}$ and $\mu = 80\text{ GPa}$. Find the body force magnitude for $u_x = 0.1x^2$ and $u_y = 0.2y^2$, the y body force for $u_x = 0.1xy$ and $u_y = 0.2x^2$, and the axial stress at uniaxial strain 0.001.
-1. Quadratic field: $f = 2(100+160)\sqrt{0.1^2+0.2^2} = 520(0.2236) = 116.27\text{ GN/m}^3$.
-2. Mixed field: $f_y = -[(100+80)(0.1) + 2(80)(0.2)] = -(18 + 32) = -50.00\text{ GN/m}^3$.
-3. Uniaxial strain stress: $\sigma = (100+160)\times10^9 \times 0.001 = 260\text{ MPa}$.
-All moduli were converted from GPa to Pa before combining with strains or gradients in inverse metres.
+Um sólido tem $\lambda = 100\text{ GPa}$ e $\mu = 80\text{ GPa}$. Encontre o módulo da força de corpo para $u_x = 0.1x^2$ e $u_y = 0.2y^2$, a força de corpo em y para $u_x = 0.1xy$ e $u_y = 0.2x^2$, e a tensão axial na deformação uniaxial 0.001.
+1. Campo quadrático: $f = 2(100+160)\sqrt{0.1^2+0.2^2} = 520(0.2236) = 116.27\text{ GN/m}^3$.
+2. Campo misto: $f_y = -[(100+80)(0.1) + 2(80)(0.2)] = -(18 + 32) = -50.00\text{ GN/m}^3$.
+3. Tensão em deformação uniaxial: $\sigma = (100+160)\times10^9 \times 0.001 = 260\text{ MPa}$.
+Todos os módulos foram convertidos de GPa para Pa antes de serem combinados com deformações ou gradientes em metros inversos.
 
-## Counterexample
+## Contraexemplo
 
-A student assumes a displacement field with zero body force must satisfy $\nabla^2\mathbf{u} = 0$ in each component. For the field $u_x = ax^2$, $u_y = 0$, the vector Laplacian is $(2a,0)$ and the divergence gradient is also $(2a,0)$, so the Navier-Cauchy elastic term is $2a(\lambda+2\mu)$ rather than zero. The field is not an equilibrium state without a distributed body force. A harmonic displacement component is not sufficient because the divergence term couples components unless the material is incompressible or the displacement is divergence-free.
+Um estudante supõe que um campo de deslocamento com força de corpo nula deve satisfazer $\nabla^2\mathbf{u} = 0$ em cada componente. Para o campo $u_x = ax^2$, $u_y = 0$, o laplaciano vetorial é $(2a,0)$ e o gradiente do divergente também é $(2a,0)$, então o termo elástico de Navier-Cauchy é $2a(\lambda+2\mu)$ em vez de zero. O campo não é um estado de equilíbrio sem uma força de corpo distribuída. Uma componente de deslocamento harmônica não é suficiente, porque o termo do divergente acopla as componentes, a menos que o material seja incompressível ou o deslocamento tenha divergente nulo.
 
-## Common mistake
+## Erro comum
 
-Using $\rho$ in g/cm³ or moduli in GPa without consistent units produces body forces wrong by many orders of magnitude. Another common error is to drop the $(\lambda+\mu)\nabla(\nabla\cdot\mathbf{u})$ term and treat each displacement component as an independent scalar wave equation; that misses longitudinal coupling and gives incorrect wave speeds. Finally, writing the elastic operator with $\mu$ where $\lambda$ belongs swaps shear and compressional stiffness.
+Usar $\rho$ em g/cm³ ou módulos em GPa sem unidades consistentes produz forças de corpo erradas por muitas ordens de magnitude. Outro erro comum é descartar o termo $(\lambda+\mu)\nabla(\nabla\cdot\mathbf{u})$ e tratar cada componente do deslocamento como uma equação de onda escalar independente; isso ignora o acoplamento longitudinal e fornece velocidades de onda incorretas. Por fim, escrever o operador elástico com $\mu$ onde deveria estar $\lambda$ troca a rigidez de cisalhamento pela de compressão.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Lame parameters, Young's modulus and Poisson's ratio and Cauchy momentum equation. It provides the foundation for elastic wave propagation, Saint-Venant compatibility and numerical elastodynamics.
+Esta aula se baseia nos parâmetros de Lamé, no módulo de Young e no coeficiente de Poisson e na equação do momento de Cauchy. Ela fornece a base para a propagação de ondas elásticas, a compatibilidade de Saint-Venant e a elastodinâmica numérica.

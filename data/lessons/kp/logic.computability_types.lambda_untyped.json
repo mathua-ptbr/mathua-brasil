@@ -1,29 +1,29 @@
 [
   {
-    "label": "Syntax, free variables and substitution",
-    "section": "Syntax, free variables and substitution",
+    "label": "Sintaxe, variáveis livres e substituição",
+    "section": "Sintaxe, variáveis livres e substituição",
     "subgoals": [
-      "Parse a lambda term respecting left associativity of application and right extent of abstraction",
-      "Compute the set of free variables and identify bound occurrences under each lambda",
-      "Perform capture-avoiding substitution with alpha-renaming when a bound variable would capture a free variable"
+      "Analisar um termo lambda respeitando a associatividade à esquerda da aplicação e a extensão à direita da abstração",
+      "Calcular o conjunto de variáveis livres e identificar as ocorrências ligadas sob cada lambda",
+      "Realizar substituição que evita captura, com renomeação alfa quando uma variável ligada capturaria uma variável livre"
     ]
   },
   {
-    "label": "Church numerals, booleans and recursion",
-    "section": "Church numerals, booleans and recursion",
+    "label": "Numerais de Church, booleanos e recursão",
+    "section": "Numerais de Church, booleanos e recursão",
     "subgoals": [
-      "Reduce a Church numeral application to f repeated n times on an argument x",
-      "Compute addition, multiplication and exponentiation of Church numerals by beta reduction",
-      "Encode booleans and pairs and use the fixed-point combinator Y to define a recursive function"
+      "Reduzir uma aplicação de numeral de Church a f repetida n vezes sobre um argumento x",
+      "Calcular adição, multiplicação e exponenciação de numerais de Church por redução beta",
+      "Codificar booleanos e pares e usar o combinador de ponto fixo Y para definir uma função recursiva"
     ]
   },
   {
-    "label": "Fixed points, recursion and undecidable equivalence",
-    "section": "Fixed points, recursion and undecidable equivalence",
+    "label": "Pontos fixos, recursão e equivalência indecidível",
+    "section": "Pontos fixos, recursão e equivalência indecidível",
     "subgoals": [
-      "Verify the beta reduction Y F to beta F (Y F) for the fixed-point combinator",
-      "Count syntax tree nodes and substitution sizes for lambda terms",
-      "Explain why normalization of closed terms and equivalence of terms are undecidable via the halting reduction"
+      "Verificar a redução beta Y F para beta F (Y F) para o combinador de ponto fixo",
+      "Contar nós da árvore sintática e tamanhos de substituição para termos lambda",
+      "Explicar por que a normalização de termos fechados e a equivalência de termos são indecidíveis via a redução do problema da parada"
     ]
   }
 ]

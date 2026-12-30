@@ -1,21 +1,21 @@
-# Deflation
+# Deflação
 
-Deflation removes an eigenpair that has already been found so the iteration can target the next one. Each deflation lowers the effective dimension by one.
+A deflação remove um par autovalor-autovetor que já foi encontrado para que a iteração possa mirar o próximo. Cada deflação reduz a dimensão efetiva em uma unidade.
 
-## Symmetric deflation
+## Deflação simétrica
 
-For symmetric \(A\), replacing \(A\) by \(A-\lambda vv^{T}\) leaves every other eigenpair untouched when \(v\) is a unit eigenvector. The found eigenvalue becomes zero.
+Para \(A\) simétrica, substituir \(A\) por \(A-\lambda vv^{T}\) deixa todos os outros pares autovalor-autovetor intactos quando \(v\) é um autovetor unitário. O autovalor encontrado torna-se zero.
 
-## Nonsymmetric deflation
+## Deflação não simétrica
 
-A nonsymmetric matrix can be deflated by a rank-one modification that keeps the remaining spectrum. The construction needs both left and right eigenvectors.
+Uma matriz não simétrica pode ser deflacionada por uma modificação de posto um que preserva o espectro restante. A construção precisa tanto dos autovetores à esquerda quanto à direita.
 
-## Use in practice
+## Uso na prática
 
-Subspace iteration deflates a whole block at once. The cost of each deflation is one rank-one update, which is cheap compared with another full solve.
+A iteração por subespaços deflaciona um bloco inteiro de uma só vez. O custo de cada deflação é uma atualização de posto um, que é barata em comparação com outra resolução completa.
 
-To check your understanding, subtract the rank-one term, use left and right vectors and deflate a block.
+Para verificar seu entendimento, subtraia o termo de posto um, use vetores à esquerda e à direita e deflacione um bloco.
 
-Deflation lets one solve produce a sequence of eigenpairs instead of a single one.
+A deflação permite que uma única resolução produza uma sequência de pares autovalor-autovetor em vez de apenas um.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,17 +1,17 @@
-# Epigraphs and sublevel sets
+# Epígrafes e conjuntos de subnível
 
-The epigraph of a function is the set of points above its graph, and the sublevel set is the set of points where the function is at most a value. Both turn questions about a function into questions about a set. Convexity of the function is exactly convexity of the epigraph, which is the cleanest bridge between the two languages.
+A epígrafe de uma função é o conjunto de pontos acima do seu gráfico, e o conjunto de subnível é o conjunto de pontos em que a função é no máximo um valor. Ambos transformam perguntas sobre uma função em perguntas sobre um conjunto. A convexidade da função é exatamente a convexidade da epígrafe, que é a ponte mais clara entre as duas linguagens.
 
-## Testing an epigraph point
+## Testando um ponto da epígrafe
 
-A point belongs to the epigraph when its height is at least the function value at its horizontal coordinate. The test is one evaluation and one comparison. The epigraph of a convex function is a convex set, so a point below the graph is outside the epigraph and a segment between two points above the graph stays above it.
+Um ponto pertence à epígrafe quando sua altura é pelo menos o valor da função em sua coordenada horizontal. O teste é uma avaliação e uma comparação. A epígrafe de uma função convexa é um conjunto convexo, então um ponto abaixo do gráfico está fora da epígrafe e um segmento entre dois pontos acima do gráfico permanece acima dele.
 
-## Finding a sublevel set
+## Encontrando um conjunto de subnível
 
-The sublevel set at a value is found by solving the inequality that defines it. For a convex quadratic, the sublevel set is an ellipsoid whose axes come from the eigenvalues of the curvature matrix. For a linear function it is a half-space. For the absolute value it is an interval. Solving the inequality once gives the whole set, not just one point.
+O conjunto de subnível em um valor é encontrado resolvendo a inequação que o define. Para uma quadrática convexa, o conjunto de subnível é um elipsoide cujos eixos vêm dos autovalores da matriz de curvatura. Para uma função linear, é um semiespaço. Para o valor absoluto, é um intervalo. Resolver a inequação uma vez fornece o conjunto inteiro, não apenas um ponto.
 
-## Convexity through the epigraph
+## Convexidade através da epígrafe
 
-A function is convex exactly when its epigraph is a convex set. This equivalence is useful because set convexity has a direct midpoint test, and because it extends convexity to functions that take infinite values outside a domain. A vertical section of the epigraph is the sublevel set, so the two objects carry the same information in different directions.
+Uma função é convexa exatamente quando sua epígrafe é um conjunto convexo. Essa equivalência é útil porque a convexidade de conjuntos tem um teste direto do ponto médio, e porque estende a convexidade a funções que assumem valores infinitos fora de um domínio. Uma seção vertical da epígrafe é o conjunto de subnível, então os dois objetos carregam a mesma informação em direções diferentes.
 
-The epigraph is the geometric form of convexity. It explains why sublevel sets of convex functions are convex and gives a single picture that covers constraints, objectives and duality.
+A epígrafe é a forma geométrica da convexidade. Ela explica por que os conjuntos de subnível de funções convexas são convexos e fornece uma única imagem que abrange restrições, objetivos e dualidade.

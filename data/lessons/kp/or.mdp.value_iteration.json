@@ -1,29 +1,29 @@
 [
   {
-    "label": "Value iteration and contraction definitions",
-    "section": "Definition and notation",
+    "label": "Definições de iteração de valor e contração",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define value iteration V_{k+1}=TV_k and initial value function V0",
-      "State the sup-norm contraction inequality with modulus beta",
-      "Write direct error and residual error bounds and the iteration count formula"
+      "Definir a iteração de valor V_{k+1}=TV_k e a função de valor inicial V0",
+      "Enunciar a desigualdade de contração na norma do supremo com módulo beta",
+      "Escrever as cotas de erro direto e de erro residual e a fórmula do número de iterações"
     ]
   },
   {
-    "label": "Error-bound derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução das cotas de erro",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive induction of the beta^k contraction bound from the operator contraction inequality",
-      "Derive the residual bound by splitting V0-V* into residual and contraction terms",
-      "Solve beta^k delta/(1-beta)<=epsilon for the required iteration count using logarithms"
+      "Deduzir por indução a cota de contração beta^k a partir da desigualdade de contração do operador",
+      "Deduzir a cota residual decompondo V0-V* em termos residual e de contração",
+      "Resolver beta^k delta/(1-beta)<=epsilon para o número de iterações necessário usando logaritmos"
     ]
   },
   {
-    "label": "Error-bound numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos das cotas de erro",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Evaluate beta^k delta/(1-beta) for given discount, iterations and residual",
-      "Apply the contraction bound to a difference between two value functions",
-      "Compute the ceiling iteration count needed to reach a tolerance"
+      "Calcular beta^k delta/(1-beta) para um desconto, número de iterações e resíduo dados",
+      "Aplicar a cota de contração a uma diferença entre duas funções de valor",
+      "Calcular o número de iterações arredondado para cima necessário para atingir uma tolerância"
     ]
   }
 ]

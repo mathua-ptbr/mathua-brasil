@@ -1,29 +1,29 @@
 [
   {
-    "label": "Frame bin spacing",
-    "section": "Frame bin spacing",
+    "label": "Espaçamento entre bins por quadro",
+    "section": "Espaçamento entre bins do quadro",
     "subgoals": [
-      "Divide sample rate by window length to compute bin spacing",
-      "Recognize that hop size does not change frequency bin spacing",
-      "Relate frame length to spectral resolution"
+      "Dividir a taxa de amostragem pelo comprimento da janela para calcular o espaçamento entre bins",
+      "Reconhecer que o tamanho do salto não altera o espaçamento entre bins de frequência",
+      "Relacionar o comprimento do quadro à resolução espectral"
     ]
   },
   {
-    "label": "Window duration and time resolution",
-    "section": "Window duration and time resolution",
+    "label": "Duração da janela e resolução temporal",
+    "section": "Duração da janela e resolução temporal",
     "subgoals": [
-      "Convert sample window length to milliseconds using sampling rate in kHz",
-      "Compare time localization for short and long windows",
-      "State the inverse tradeoff between time and frequency localization"
+      "Converter o comprimento da janela em amostras para milissegundos usando a taxa de amostragem em kHz",
+      "Comparar a localização temporal para janelas curtas e longas",
+      "Enunciar o compromisso inverso entre localização temporal e em frequência"
     ]
   },
   {
-    "label": "Frame count and hop overlap",
-    "section": "Frame count and hop overlap",
+    "label": "Contagem de quadros e sobreposição do salto",
+    "section": "Contagem de quadros e sobreposição de saltos",
     "subgoals": [
-      "Apply floor((N-L)/H)+1 to count complete frames",
-      "Compute overlap fraction from window length and hop size",
-      "Identify the last starting sample that still holds a full window"
+      "Aplicar floor((N-L)/H)+1 para contar quadros completos",
+      "Calcular a fração de sobreposição a partir do comprimento da janela e do tamanho do salto",
+      "Identificar a última amostra inicial que ainda contém uma janela completa"
     ]
   }
 ]

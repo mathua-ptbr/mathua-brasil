@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fullness as surjectivity on hom-sets",
-    "section": "Fullness as surjectivity on hom-sets",
+    "label": "Plenitude como sobrejetividade nos conjuntos de morfismos",
+    "section": "Plenitude como sobrejetividade em hom-conjuntos",
     "subgoals": [
-      "State the definition and hypotheses in fullness as surjectivity on hom-sets",
-      "Compute the finite count or construction in fullness as surjectivity on hom-sets",
-      "Test a boundary case or counterexample for fullness as surjectivity on hom-sets"
+      "Enunciar a definição e as hipóteses em plenitude como sobrejetividade nos conjuntos de morfismos",
+      "Calcular a contagem finita ou a construção em plenitude como sobrejetividade nos conjuntos de morfismos",
+      "Testar um caso limite ou contraexemplo para plenitude como sobrejetividade nos conjuntos de morfismos"
     ]
   },
   {
-    "label": "Fully faithful functors between chains",
-    "section": "Fully faithful functors between chains",
+    "label": "Funtores plenos e fiéis entre cadeias",
+    "section": "Funtores plenamente fiéis entre cadeias",
     "subgoals": [
-      "State the definition and hypotheses in fully faithful functors between chains",
-      "Compute the finite count or construction in fully faithful functors between chains",
-      "Test a boundary case or counterexample for fully faithful functors between chains"
+      "Enunciar a definição e as hipóteses em funtores plenos e fiéis entre cadeias",
+      "Calcular a contagem finita ou a construção em funtores plenos e fiéis entre cadeias",
+      "Testar um caso limite ou contraexemplo para funtores plenos e fiéis entre cadeias"
     ]
   },
   {
-    "label": "Fullness on discrete categories",
-    "section": "Fullness on discrete categories",
+    "label": "Plenitude em categorias discretas",
+    "section": "Plenitude em categorias discretas",
     "subgoals": [
-      "State the definition and hypotheses in fullness on discrete categories",
-      "Compute the finite count or construction in fullness on discrete categories",
-      "Test a boundary case or counterexample for fullness on discrete categories"
+      "Enunciar a definição e as hipóteses em plenitude em categorias discretas",
+      "Calcular a contagem finita ou a construção em plenitude em categorias discretas",
+      "Testar um caso limite ou contraexemplo para plenitude em categorias discretas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tangent ratio",
-    "section": "The tangent ratio",
+    "label": "A razão tangente",
+    "section": "A razão tangente",
     "subgoals": [
-      "State the relation used in the tangent ratio",
-      "Identify the quantities in the the tangent ratio step",
-      "Carry out the the tangent ratio computation"
+      "Enunciar a relação usada na razão tangente",
+      "Identificar as grandezas na etapa da razão tangente",
+      "Realizar o cálculo da razão tangente"
     ]
   },
   {
-    "label": "Differentiating",
-    "section": "Differentiating",
+    "label": "Derivação",
+    "section": "Derivando",
     "subgoals": [
-      "State the relation used in differentiating",
-      "Identify the quantities in the differentiating step",
-      "Carry out the differentiating computation"
+      "Enunciar a relação usada na derivação",
+      "Identificar as grandezas na etapa de derivação",
+      "Realizar o cálculo da derivação"
     ]
   },
   {
-    "label": "The angle rate",
-    "section": "The angle rate",
+    "label": "A taxa do ângulo",
+    "section": "A taxa do ângulo",
     "subgoals": [
-      "State the relation used in the angle rate",
-      "Identify the quantities in the the angle rate step",
-      "Carry out the the angle rate computation"
+      "Enunciar a relação usada na taxa do ângulo",
+      "Identificar as grandezas na etapa da taxa do ângulo",
+      "Realizar o cálculo da taxa do ângulo"
     ]
   }
 ]

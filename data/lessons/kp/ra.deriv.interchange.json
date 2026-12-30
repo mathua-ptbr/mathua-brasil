@@ -1,29 +1,29 @@
 [
   {
-    "label": "Which interchanges need care",
-    "section": "Which interchanges need care",
+    "label": "Quais permutas exigem cuidado",
+    "section": "Quais trocas exigem cuidado",
     "subgoals": [
-      "Identify the two operations",
-      "Ask whether they commute",
-      "Demand more than pointwise convergence"
+      "Identificar as duas operações",
+      "Perguntar se elas comutam",
+      "Exigir mais do que convergência pontual"
     ]
   },
   {
-    "label": "Interchanging the integral",
-    "section": "Interchanging the integral",
+    "label": "Permutar a integral",
+    "section": "Troca da integral",
     "subgoals": [
-      "Bound the error uniformly",
-      "Integrate the constant bound",
-      "Send the bound to zero"
+      "Limitar o erro uniformemente",
+      "Integrar a cota constante",
+      "Fazer a cota tender a zero"
     ]
   },
   {
-    "label": "Differentiating a series",
-    "section": "Differentiating a series",
+    "label": "Derivar uma série",
+    "section": "Derivação de uma série",
     "subgoals": [
-      "Form the series of derivatives",
-      "Require its uniform convergence",
-      "Apply the mean value theorem to pass the derivative through"
+      "Formar a série das derivadas",
+      "Exigir sua convergência uniforme",
+      "Aplicar o teorema do valor médio para passar a derivada para dentro"
     ]
   }
 ]

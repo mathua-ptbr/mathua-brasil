@@ -1,19 +1,19 @@
-# The Four Color Theorem
+# O Teorema das Quatro Cores
 
-## Colouring a Map
+## Colorindo um Mapa
 
-A proper coloring assigns colors so that adjacent vertices receive different colors. Planar graphs model maps, with regions as vertices and shared borders as edges. The four color theorem says that every planar graph can be colored with at most four colors.
+Uma coloração própria atribui cores de modo que vértices adjacentes recebam cores diferentes. Grafos planares modelam mapas, com regiões como vértices e fronteiras compartilhadas como arestas. O teorema das quatro cores afirma que todo grafo planar pode ser colorido com no máximo quatro cores.
 
-The theorem is a bound, not an algorithm that always needs four colors. Many planar graphs need fewer, and some need exactly four. The statement is celebrated because it was the first major theorem proved with substantial computer assistance.
+O teorema é um limite, não um algoritmo que sempre precisa de quatro cores. Muitos grafos planares precisam de menos, e alguns precisam de exatamente quatro. O enunciado é célebre porque foi o primeiro grande teorema provado com auxílio substancial de computador.
 
-## The Four Color Bound
+## O Limite das Quatro Cores
 
-For a planar graph with n vertices, the guaranteed number of colors is the smaller of n and four. When n is at most three the complete graph K_n already needs n colors, so the bound cannot be improved. For n at least four, four colors always suffice.
+Para um grafo planar com n vértices, o número garantido de cores é o menor entre n e quatro. Quando n é no máximo três, o grafo completo K_n já precisa de n cores, então o limite não pode ser melhorado. Para n pelo menos quatro, quatro cores sempre bastam.
 
-The bound applies to simple planar graphs. Adding multiple edges or loops does not change the chromatic number in the usual vertex-coloring model, because those features do not create new adjacency between distinct vertices.
+O limite se aplica a grafos planares simples. Acrescentar arestas múltiplas ou laços não altera o número cromático no modelo usual de coloração de vértices, porque esses elementos não criam novas adjacências entre vértices distintos.
 
-## Sharpness and Examples
+## Ajuste Fino e Exemplos
 
-The complete graph K_4 is planar and needs four colors, so the bound is sharp. Odd cycles need three colors, while even cycles need two. Complete graphs K_n with n at least five are not planar, which is why they do not contradict the theorem.
+O grafo completo K_4 é planar e precisa de quatro cores, então o limite é justo. Ciclos ímpares precisam de três cores, enquanto ciclos pares precisam de duas. Grafos completos K_n com n pelo menos cinco não são planares, e é por isso que eles não contradizem o teorema.
 
-A quick way to practice the theorem is to compare the chromatic number of a family with the planar bound. The comparison shows both when the bound is tight and when a particular graph is far from needing all four colors.
+Uma maneira rápida de praticar o teorema é comparar o número cromático de uma família com o limite planar. A comparação mostra tanto quando o limite é justo quanto quando um grafo específico está longe de precisar de todas as quatro cores.

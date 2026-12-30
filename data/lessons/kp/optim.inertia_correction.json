@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inertia test",
-    "section": "The inertia test",
+    "label": "Teste de inércia",
+    "section": "O teste de inércia",
     "subgoals": [
-      "Factor the KKT matrix",
-      "Count eigenvalue signs",
-      "Compare with the expectation"
+      "Fatorar a matriz KKT",
+      "Contar os sinais dos autovalores",
+      "Comparar com a expectativa"
     ]
   },
   {
-    "label": "The shift",
-    "section": "The shift",
+    "label": "O deslocamento",
+    "section": "O deslocamento",
     "subgoals": [
-      "Add a multiple of identity",
-      "Refactorise",
-      "Fall back to a gradient step"
+      "Adicionar um múltiplo da identidade",
+      "Refatorar",
+      "Recorrer a um passo de gradiente"
     ]
   },
   {
-    "label": "The trade",
-    "section": "The trade",
+    "label": "A troca",
+    "section": "O compromisso",
     "subgoals": [
-      "Shorten the step",
-      "Adapt the shift",
-      "Recover Newton progress"
+      "Encurtar o passo",
+      "Adaptar o deslocamento",
+      "Recuperar o progresso de Newton"
     ]
   }
 ]

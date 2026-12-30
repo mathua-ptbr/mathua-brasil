@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rates multiply",
-    "section": "Rates multiply",
+    "label": "Taxas se multiplicam",
+    "section": "As taxas se multiplicam",
     "subgoals": [
-      "Write the composition as two links",
-      "Insert the intermediate change",
-      "Multiply the two rates"
+      "Escreva a composição como dois elos",
+      "Insira a variação intermediária",
+      "Multiplique as duas taxas"
     ]
   },
   {
-    "label": "Worked: a power of a linear function",
-    "section": "Worked: a power of a linear function",
+    "label": "Resolvido: uma potência de uma função afim",
+    "section": "Resolvido: uma potência de uma função afim",
     "subgoals": [
-      "Identify the inner linear expression",
-      "Differentiate the outer power",
-      "Multiply by the inner slope"
+      "Identifique a expressão afim interna",
+      "Derive a potência externa",
+      "Multiplique pelo coeficiente angular interno"
     ]
   },
   {
-    "label": "Chains of three and more",
-    "section": "Chains of three and more",
+    "label": "Cadeias de três ou mais",
+    "section": "Cadeias de três e mais funções",
     "subgoals": [
-      "Extend the product to three links",
-      "Evaluate each derivative where it applies",
-      "Cancel the intermediate differentials formally"
+      "Estenda o produto para três elos",
+      "Calcule cada derivada onde ela se aplica",
+      "Cancele formalmente os diferenciais intermediários"
     ]
   }
 ]

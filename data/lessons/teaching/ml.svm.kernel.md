@@ -1,19 +1,19 @@
-# The kernel trick
+# O truque do kernel
 
-## From inner products to kernels
+## De produtos internos a kernels
 
-The dual form of the support vector machine depends on the training data only through inner products between pairs of points. A kernel replaces that inner product with a similarity function computed without explicitly building the transformed feature vector.
+A forma dual da máquina de vetores de suporte depende dos dados de treino apenas por meio de produtos internos entre pares de pontos. Um kernel substitui esse produto interno por uma função de similaridade calculada sem construir explicitamente o vetor de características transformado.
 
-This allows a linear method to act in a high-dimensional feature space while the computational cost stays at the cost of evaluating the kernel on the original inputs.
+Isso permite que um método linear atue em um espaço de características de alta dimensão enquanto o custo computacional permanece no custo de calcular o kernel sobre as entradas originais.
 
-## Common kernels
+## Kernels comuns
 
-The polynomial kernel adds a constant and raises the inner product to a power. The radial basis function kernel depends on the squared distance between points and a bandwidth, giving large similarity to nearby points and small similarity to distant ones.
+O kernel polinomial adiciona uma constante e eleva o produto interno a uma potência. O kernel de função de base radial depende da distância ao quadrado entre os pontos e de uma largura de banda, atribuindo grande similaridade a pontos próximos e pequena similaridade a pontos distantes.
 
-A valid kernel corresponds to an inner product in some feature space. The kernel matrix must be symmetric and positive semidefinite, which is the condition checked by Mercer's theorem.
+Um kernel válido corresponde a um produto interno em algum espaço de características. A matriz de kernel deve ser simétrica e semidefinida positiva, que é a condição verificada pelo teorema de Mercer.
 
-## Kernel matrices
+## Matrizes de kernel
 
-For n training points the kernel matrix has one entry for every ordered pair, so it contains n squared entries. Symmetry means only the diagonal and one triangle need to be computed, giving n times n plus one divided by two distinct values.
+Para n pontos de treino, a matriz de kernel tem uma entrada para cada par ordenado, de modo que contém n ao quadrado entradas. A simetria significa que apenas a diagonal e um dos triângulos precisam ser calculados, resultando em n vezes n mais um dividido por dois valores distintos.
 
-Kernel methods scale poorly when n is very large because the matrix grows quadratically, which is why approximations such as random features and the Nystrom method are used in practice.
+Os métodos de kernel escalam mal quando n é muito grande porque a matriz cresce quadraticamente, razão pela qual aproximações como características aleatórias e o método de Nystrom são usados na prática.

@@ -1,17 +1,17 @@
-# Discrete Logarithms
+# Logaritmos discretos
 
-**Discrete logarithm:** In the multiplicative group modulo a prime $p$, fix a primitive root $g$. Every nonzero residue $h$ is $g^x$ for a unique $x$ in $1,\dots,p-1$, and that exponent is the discrete logarithm $\log_g h$.
+**Logaritmo discreto:** No grupo multiplicativo módulo um primo $p$, fixe uma raiz primitiva $g$. Todo resíduo não nulo $h$ é $g^x$ para um único $x$ em $1,\dots,p-1$, e esse expoente é o logaritmo discreto $\log_g h$.
 
-## The inverse of exponentiation
+## O inverso da exponenciação
 
-Exponentiation is easy: repeated squaring computes $g^x \bmod p$ in time polynomial in $\log x$. The inverse problem, recovering $x$ from $g$ and $h$, is believed to be hard in general, and that asymmetry is the basis of Diffie-Hellman key exchange and the security of discrete-log cryptosystems.
+A exponenciação é fácil: a exponenciação por quadrados sucessivos calcula $g^x \bmod p$ em tempo polinomial em $\log x$. O problema inverso, recuperar $x$ a partir de $g$ e $h$, acredita-se ser difícil em geral, e essa assimetria é a base da troca de chaves de Diffie-Hellman e da segurança dos criptossistemas de logaritmo discreto.
 
-## Worked: a logarithm modulo 11
+## Resolvido: um logaritmo módulo 11
 
-1. Take $p = 11$ and the primitive root $g = 2$.
-2. The powers are 2, 4, 8, 5, 10, 9, 7, 3, 6, 1 for exponents 1 through 10.
-3. Since $2^6 = 9$, the discrete logarithm of 9 base 2 is 6.
+1. Tome $p = 11$ e a raiz primitiva $g = 2$.
+2. As potências são 2, 4, 8, 5, 10, 9, 7, 3, 6, 1 para os expoentes de 1 a 10.
+3. Como $2^6 = 9$, o logaritmo discreto de 9 na base 2 é 6.
 
-## Hardness and cryptography
+## Dificuldade e criptografia
 
-The naive attack lists all $p-1$ powers, which is exponential in the number of digits. Faster algorithms such as baby-step giant-step and index calculus improve the bound but remain impractical for large primes. Choosing a prime with a large prime factor in $p-1$ blocks the Pohlig-Hellman reduction to small subgroups.
+O ataque ingênuo lista todas as $p-1$ potências, o que é exponencial no número de dígitos. Algoritmos mais rápidos, como o passo de bebê e passo de gigante e o cálculo de índices, melhoram o limite, mas continuam impraticáveis para primos grandes. Escolher um primo com um fator primo grande em $p-1$ bloqueia a redução de Pohlig-Hellman a subgrupos pequenos.

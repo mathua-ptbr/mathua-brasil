@@ -1,50 +1,50 @@
-# Bernoulli's equation along streamlines
+# Equação de Bernoulli ao longo de linhas de corrente
 
-For steady incompressible inviscid flow with conservative body forces, the Euler equation integrates along a streamline to Bernoulli's equation: pressure energy, kinetic energy and gravitational potential energy per unit volume sum to a constant. The restriction to a single streamline matters when the flow is rotational, because the constant can differ between streamlines. Bernoulli's equation explains Venturi pressure drops, Torricelli efflux and Pitot probes, and it sets the energy budget that viscous losses reduce.
+Para escoamento permanente, incompressível e sem viscosidade com forças de corpo conservativas, a equação de Euler integra-se ao longo de uma linha de corrente resultando na equação de Bernoulli: as energias de pressão, cinética e potencial gravitacional por unidade de volume somam-se a uma constante. A restrição a uma única linha de corrente é importante quando o escoamento é rotacional, pois a constante pode diferir entre linhas de corrente. A equação de Bernoulli explica as quedas de pressão em Venturis, a velocidade de efusão de Torricelli e as sondas de Pitot, e estabelece o balanço de energia que as perdas viscosas reduzem.
 
-## Bernoulli's equation between two stations
+## Equação de Bernoulli entre duas seções
 
-Along a streamline in steady incompressible inviscid flow,
+Ao longo de uma linha de corrente em escoamento permanente, incompressível e sem viscosidade,
 $$p_1 + \frac{1}{2}\rho v_1^2 + \rho g z_1 = p_2 + \frac{1}{2}\rho v_2^2 + \rho g z_2.$$
-Solving for downstream pressure gives $p_2 = p_1 + \frac{1}{2}\rho(v_1^2 - v_2^2) - \rho g(z_2 - z_1)$. With water density $1000\text{ kg/m}^3$, $p_1 = 300\text{ kPa}$, $v_1 = 2\text{ m/s}$, $v_2 = 6\text{ m/s}$ and $z_2 - z_1 = 5\text{ m}$, $p_2 = 300 + (500(4-36) - 1000(9.81)(5))/1000 = 300 - 16 - 49.05 = 234.95\text{ kPa}$. Faster flow and higher elevation both reduce pressure.
+Resolvendo para a pressão a jusante, obtém-se $p_2 = p_1 + \frac{1}{2}\rho(v_1^2 - v_2^2) - \rho g(z_2 - z_1)$. Com densidade da água $1000\text{ kg/m}^3$, $p_1 = 300\text{ kPa}$, $v_1 = 2\text{ m/s}$, $v_2 = 6\text{ m/s}$ e $z_2 - z_1 = 5\text{ m}$, $p_2 = 300 + (500(4-36) - 1000(9,81)(5))/1000 = 300 - 16 - 49,05 = 234,95\text{ kPa}$. Tanto o escoamento mais rápido quanto a elevação maior reduzem a pressão.
 
-## Torricelli efflux speed and discharge
+## Velocidade de efusão de Torricelli e vazão
 
-For a large tank with free surface at height $h$ above a small orifice, Bernoulli between the surface and the jet gives efflux speed $v = \sqrt{2gh}$. Including a discharge coefficient $C_d$ to account for vena contracta and viscous losses, the flow rate is $Q = C_d A\sqrt{2gh}$ with $A = \pi d^2/4$. With orifice diameter $d = 10\text{ cm} = 0.10\text{ m}$, depth $h = 2.0\text{ m}$ and $C_d = 0.60$, $A = 7.854\times10^{-3}\text{ m}^2$, $\sqrt{2gh} = 6.264\text{ m/s}$ and
-$$Q = 0.60(7.854\times10^{-3})(6.264) = 2.95\times10^{-2}\text{ m}^3/\text{s} = 29.52\text{ L/s}.$$
-The tank is assumed large so surface velocity is negligible and pressure at both free surfaces is atmospheric.
+Para um tanque grande com superfície livre a uma altura $h$ acima de um pequeno orifício, Bernoulli entre a superfície e o jato fornece a velocidade de efusão $v = \sqrt{2gh}$. Incluindo um coeficiente de descarga $C_d$ para levar em conta a veia contraída e as perdas viscosas, a vazão é $Q = C_d A\sqrt{2gh}$ com $A = \pi d^2/4$. Com diâmetro do orifício $d = 10\text{ cm} = 0,10\text{ m}$, profundidade $h = 2,0\text{ m}$ e $C_d = 0,60$, $A = 7,854\times10^{-3}\text{ m}^2$, $\sqrt{2gh} = 6,264\text{ m/s}$ e
+$$Q = 0,60(7,854\times10^{-3})(6,264) = 2,95\times10^{-2}\text{ m}^3/\text{s} = 29,52\text{ L/s}.$$
+Assume-se que o tanque é grande, de modo que a velocidade na superfície é desprezível e a pressão em ambas as superfícies livres é a atmosférica.
 
-## Venturi meter flow rate
+## Vazão em medidor Venturi
 
-A Venturi meter narrows a pipe from inlet diameter $d_1$ to throat diameter $d_2$. Bernoulli between inlet and throat plus continuity gives the ideal volumetric flow rate
+Um medidor Venturi estreita um tubo do diâmetro de entrada $d_1$ até o diâmetro da garganta $d_2$. Bernoulli entre a entrada e a garganta, juntamente com a continuidade, fornece a vazão volumétrica ideal
 $$Q = A_2\sqrt{\frac{2\Delta p}{\rho(1-(A_2/A_1)^2)}},\qquad A_i = \frac{\pi d_i^2}{4}.$$
-With $d_1 = 100\text{ mm}$, $d_2 = 50\text{ mm}$, $\Delta p = 20\text{ kPa}$ and water density $1000\text{ kg/m}^3$, the area ratio is $A_2/A_1 = (50/100)^2 = 0.25$ and $A_2 = 1.963\times10^{-3}\text{ m}^2$. The ideal flow rate is $12.83\text{ L/s}$. A real meter applies a discharge coefficient below one because of viscous losses and non-uniform profiles.
+Com $d_1 = 100\text{ mm}$, $d_2 = 50\text{ mm}$, $\Delta p = 20\text{ kPa}$ e densidade da água $1000\text{ kg/m}^3$, a razão de áreas é $A_2/A_1 = (50/100)^2 = 0,25$ e $A_2 = 1,963\times10^{-3}\text{ m}^2$. A vazão ideal é $12,83\text{ L/s}$. Um medidor real aplica um coeficiente de descarga menor que um devido às perdas viscosas e aos perfis não uniformes.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-For steady inviscid flow with conservative body force per mass $\mathbf{b} = -\nabla\Phi_g$, the Euler equation along a streamline is $\rho u\,du/ds = -dp/ds - \rho g\,dz/ds$. Dividing by $\rho$ and integrating along the streamline for constant density gives $\frac{1}{2}u^2 + p/\rho + gz = \text{constant}$ on that streamline. Multiplying by $\rho$ gives the familiar pressure form. The equation requires steady flow, incompressibility, inviscid behavior, conservative body forces and integration along a streamline. In irrotational flow the Bernoulli constant is uniform throughout the entire flow field, which makes it possible to relate conditions at different streamlines. For a large open tank with quiescent surface at height $h$ above an orifice, the surface has $v \approx 0$, $p = p_{\mathrm{atm}}$ and elevation $z = h$, while the jet exits at $z = 0$ where pressure equals atmosphere outside the jet; cancellation gives $\frac{1}{2}v^2 = gh$, hence $v = \sqrt{2gh}$. For a Venturi, applying Bernoulli between inlet and throat and substituting continuity $A_1v_1 = A_2v_2$ eliminates the inlet velocity and gives the square-root formula for $Q$.
+Para escoamento permanente sem viscosidade com força de corpo conservativa por unidade de massa $\mathbf{b} = -\nabla\Phi_g$, a equação de Euler ao longo de uma linha de corrente é $\rho u\,du/ds = -dp/ds - \rho g\,dz/ds$. Dividindo por $\rho$ e integrando ao longo da linha de corrente para densidade constante, obtém-se $\frac{1}{2}u^2 + p/\rho + gz = \text{constante}$ nessa linha de corrente. Multiplicando por $\rho$, obtém-se a forma de pressão familiar. A equação exige escoamento permanente, incompressibilidade, ausência de viscosidade, forças de corpo conservativas e integração ao longo de uma linha de corrente. Em escoamento irrotacional, a constante de Bernoulli é uniforme em todo o campo de escoamento, o que permite relacionar condições em linhas de corrente diferentes. Para um tanque grande e aberto com superfície em repouso a uma altura $h$ acima de um orifício, a superfície tem $v \approx 0$, $p = p_{\mathrm{atm}}$ e elevação $z = h$, enquanto o jato sai em $z = 0$, onde a pressão é igual à atmosférica fora do jato; o cancelamento fornece $\frac{1}{2}v^2 = gh$, logo $v = \sqrt{2gh}$. Para um Venturi, aplicando Bernoulli entre a entrada e a garganta e substituindo a continuidade $A_1v_1 = A_2v_2$, elimina-se a velocidade de entrada e obtém-se a fórmula com raiz quadrada para $Q$.
 
-## Derivation
+## Dedução
 
-Differentiate Bernoulli along the streamline: $\rho u\,du/ds + dp/ds + \rho g\,dz/ds = 0$. Comparing with the tangential Euler equation along a streamline, $\rho u\,du/ds = -dp/ds - \rho g\,dz/ds$, shows the left side is identically zero, so the sum is constant. For Torricelli flow, take station 1 at the free surface and station 2 at the orifice exit. With $v_1 \approx 0$, $p_1 = p_2 = p_{\mathrm{atm}}$ and $z_1 - z_2 = h$, the equation reduces to $\rho gh = \frac{1}{2}\rho v_2^2$, giving $v_2 = \sqrt{2gh}$. Multiply by area $A = \pi d^2/4$ and discharge coefficient $C_d$ to account for contracted jet area and losses. For a Venturi, write $p_1 - p_2 = \frac{1}{2}\rho(v_2^2 - v_1^2)$ and use $v_1 = (A_2/A_1)v_2$; factoring $v_2^2[1 - (A_2/A_1)^2]$ and solving gives the stated $Q = A_2v_2$.
+Derive Bernoulli ao longo da linha de corrente: $\rho u\,du/ds + dp/ds + \rho g\,dz/ds = 0$. Comparando com a equação de Euler tangencial ao longo de uma linha de corrente, $\rho u\,du/ds = -dp/ds - \rho g\,dz/ds$, verifica-se que o lado esquerdo é identicamente nulo, de modo que a soma é constante. Para o escoamento de Torricelli, tome a seção 1 na superfície livre e a seção 2 na saída do orifício. Com $v_1 \approx 0$, $p_1 = p_2 = p_{\mathrm{atm}}$ e $z_1 - z_2 = h$, a equação reduz-se a $\rho gh = \frac{1}{2}\rho v_2^2$, fornecendo $v_2 = \sqrt{2gh}$. Multiplique pela área $A = \pi d^2/4$ e pelo coeficiente de descarga $C_d$ para levar em conta a área contraída do jato e as perdas. Para um Venturi, escreva $p_1 - p_2 = \frac{1}{2}\rho(v_2^2 - v_1^2)$ e use $v_1 = (A_2/A_1)v_2$; fatorando $v_2^2[1 - (A_2/A_1)^2]$ e resolvendo, obtém-se o $Q = A_2v_2$ indicado.
 
-## Worked example
+## Exemplo resolvido
 
-Water of density $1000\text{ kg/m}^3$ flows along a streamline from $300\text{ kPa}$ at $2\text{ m/s}$ to $6\text{ m/s}$ and $5\text{ m}$ higher. Find downstream pressure, then find Torricelli flow from a $10\text{ cm}$ orifice at $2\text{ m}$ depth with $C_d = 0.60$, and Venturi flow for $d_1 = 100\text{ mm}$, $d_2 = 50\text{ mm}$ and $\Delta p = 20\text{ kPa}$.
-1. Downstream pressure: $p_2 = 300 + [500(4-36) - 1000(9.81)(5)]/1000 = 234.95\text{ kPa}$.
-2. Orifice area: $A = \pi(0.10)^2/4 = 7.854\times10^{-3}\text{ m}^2$; jet speed $\sqrt{2(9.81)(2)} = 6.264\text{ m/s}$.
-3. Orifice flow: $Q = 0.60 A (6.264) = 2.952\times10^{-2}\text{ m}^3/\text{s} = 29.52\text{ L/s}$.
-4. Venturi: area ratio 0.25, $A_2 = 1.963\times10^{-3}\text{ m}^2$; $Q = A_2\sqrt{2(20000)/(1000(1-0.25^2))} = 28.72\text{ L/s}$.
-All calculations assume uniform profiles and no viscous losses except the stated discharge coefficient.
+Água de densidade $1000\text{ kg/m}^3$ escoa ao longo de uma linha de corrente de $300\text{ kPa}$ a $2\text{ m/s}$ para $6\text{ m/s}$ e $5\text{ m}$ mais alto. Determine a pressão a jusante, depois determine a vazão de Torricelli por um orifício de $10\text{ cm}$ a $2\text{ m}$ de profundidade com $C_d = 0,60$, e a vazão em Venturi para $d_1 = 100\text{ mm}$, $d_2 = 50\text{ mm}$ e $\Delta p = 20\text{ kPa}$.
+1. Pressão a jusante: $p_2 = 300 + [500(4-36) - 1000(9,81)(5)]/1000 = 234,95\text{ kPa}$.
+2. Área do orifício: $A = \pi(0,10)^2/4 = 7,854\times10^{-3}\text{ m}^2$; velocidade do jato $\sqrt{2(9,81)(2)} = 6,264\text{ m/s}$.
+3. Vazão pelo orifício: $Q = 0,60 A (6,264) = 2,952\times10^{-2}\text{ m}^3/\text{s} = 29,52\text{ L/s}$.
+4. Venturi: razão de áreas 0,25, $A_2 = 1,963\times10^{-3}\text{ m}^2$; $Q = A_2\sqrt{2(20000)/(1000(1-0,25^2))} = 28,72\text{ L/s}$.
+Todos os cálculos assumem perfis uniformes e ausência de perdas viscosas, exceto pelo coeficiente de descarga indicado.
 
-## Counterexample
+## Contraexemplo
 
-A student applies a single Bernoulli constant across the entire cross-section of a pipe with fully developed rotational flow and a non-uniform velocity profile, predicting a pressure distribution that contradicts the measured wall pressure. In rotational flow the Bernoulli constant varies across streamlines, so comparing far-apart streamlines with one constant is invalid. Another counterexample is applying Bernoulli across a hydraulic jump or sudden expansion: mechanical energy is dissipated in turbulence and the ideal relation overpredicts downstream pressure. The equation describes reversible streamline mechanics, not lossy internal flows.
+Um estudante aplica uma única constante de Bernoulli em toda a seção transversal de um tubo com escoamento rotacional plenamente desenvolvido e perfil de velocidade não uniforme, prevendo uma distribuição de pressão que contradiz a pressão medida na parede. Em escoamento rotacional, a constante de Bernoulli varia entre linhas de corrente, de modo que comparar linhas de corrente muito distantes com uma única constante é inválido. Outro contraexemplo é aplicar Bernoulli através de um ressalto hidráulico ou de uma expansão súbita: a energia mecânica é dissipada em turbulência e a relação ideal superestima a pressão a jusante. A equação descreve a mecânica reversível ao longo de linhas de corrente, não escoamentos internos com perdas.
 
-## Common mistake
+## Erro comum
 
-Forgetting that Bernoulli's constant is constant along a streamline rather than between arbitrary points in rotational flow leads to wrong cross-stream comparisons. Mixing gauge and absolute pressures or omitting the density factor in the dynamic term causes unit inconsistency: $\frac{1}{2}\rho v^2$ has units of pressure, while $\frac{1}{2}v^2$ does not. In Venturi formulas, using diameter ratio instead of area ratio in $(A_2/A_1)^2$ gives the wrong denominator, and dropping the square root loses the quadratic velocity-pressure coupling.
+Esquecer que a constante de Bernoulli é constante ao longo de uma linha de corrente, e não entre pontos arbitrários em escoamento rotacional, leva a comparações incorretas entre linhas de corrente. Misturar pressões manométrica e absoluta ou omitir o fator de densidade no termo dinâmico causa inconsistência de unidades: $\frac{1}{2}\rho v^2$ tem unidades de pressão, enquanto $\frac{1}{2}v^2$ não tem. Nas fórmulas de Venturi, usar a razão de diâmetros em vez da razão de áreas em $(A_2/A_1)^2$ fornece o denominador errado, e omitir a raiz quadrada perde o acoplamento quadrático entre velocidade e pressão.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Euler equations and Continuity equation for mass conservation. It provides the foundation for potential flow, the Kutta-Joukowski lift theorem and flow-measurement devices.
+Esta aula baseia-se nas equações de Euler e na equação da continuidade para a conservação de massa. Ela fornece a base para o escoamento potencial, o teorema da sustentação de Kutta-Joukowski e os dispositivos de medição de vazão.

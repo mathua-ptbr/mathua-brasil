@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected quality under adverse selection",
-    "section": "Expected quality under adverse selection",
+    "label": "Qualidade esperada sob seleção adversa",
+    "section": "Qualidade esperada sob seleção adversa",
     "subgoals": [
-      "Compute expected value of a randomly drawn unit under adverse selection",
-      "Explain how type composition affects market price",
-      "Relate average quality to the willingness to pay of buyers"
+      "Calcular o valor esperado de uma unidade sorteada aleatoriamente sob seleção adversa",
+      "Explicar como a composição de tipos afeta o preço de mercado",
+      "Relacionar a qualidade média à disposição a pagar dos compradores"
     ]
   },
   {
-    "label": "Screening menus and self-selection",
-    "section": "Screening menus and self-selection",
+    "label": "Menus de triagem e autosseleção",
+    "section": "Menus de triagem e autosseleção",
     "subgoals": [
-      "Compute consumer surplus for a bundle in a screening menu",
-      "State incentive-compatibility conditions for self-selection",
-      "Explain how menu design separates types"
+      "Calcular o excedente do consumidor para um pacote em um menu de triagem",
+      "Enunciar as condições de compatibilidade de incentivos para a autosseleção",
+      "Explicar como o desenho do menu separa os tipos"
     ]
   },
   {
-    "label": "Minimum high-quality fraction for a target value",
-    "section": "Minimum high-quality fraction for a target value",
+    "label": "Fração mínima de alta qualidade para um valor-alvo",
+    "section": "Fração mínima de alta qualidade para um valor-alvo",
     "subgoals": [
-      "Solve for the minimum high type fraction meeting a value target",
-      "Apply the expected-value formula in the reverse direction",
-      "Interpret breakdown when pooled quality falls below threshold"
+      "Determinar a fração mínima de tipo alto que atende a um valor-alvo",
+      "Aplicar a fórmula do valor esperado no sentido inverso",
+      "Interpretar o colapso quando a qualidade agrupada fica abaixo do limiar"
     ]
   }
 ]

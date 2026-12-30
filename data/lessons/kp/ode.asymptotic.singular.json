@@ -1,29 +1,29 @@
 [
   {
-    "label": "Loss of order",
-    "section": "Loss of order",
+    "label": "Perda de ordem",
+    "section": "Perda de ordem",
     "subgoals": [
-      "Set the parameter to zero",
-      "Compare the orders",
-      "Count the lost boundary conditions"
+      "Igualar o parâmetro a zero",
+      "Comparar as ordens",
+      "Contar as condições de contorno perdidas"
     ]
   },
   {
-    "label": "The outer solution",
-    "section": "The outer solution",
+    "label": "A solução externa",
+    "section": "A solução externa",
     "subgoals": [
-      "Solve the reduced equation",
-      "Impose the reachable data",
-      "State where it is valid"
+      "Resolver a equação reduzida",
+      "Impor os dados alcançáveis",
+      "Indicar onde ela é válida"
     ]
   },
   {
-    "label": "The inner layer",
-    "section": "The inner layer",
+    "label": "A camada interna",
+    "section": "A camada interna",
     "subgoals": [
-      "Rescale the variable",
-      "Restore the highest derivative",
-      "Satisfy the missing condition"
+      "Reescalar a variável",
+      "Restaurar a derivada de ordem mais alta",
+      "Satisfazer a condição que faltava"
     ]
   }
 ]

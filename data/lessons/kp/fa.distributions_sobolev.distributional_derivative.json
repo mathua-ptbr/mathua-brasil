@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and the derivative of a step function",
-    "section": "Definition and the derivative of a step function",
+    "label": "Definição e a derivada de uma função degrau",
+    "section": "Definição e a derivada de uma função degrau",
     "subgoals": [
-      "Define the distributional derivative by transferring derivatives to test functions",
-      "Prove that the derivative of the Heaviside function is delta",
-      "Evaluate a derivative of a shifted Heaviside function on a polynomial"
+      "Definir a derivada distribucional transferindo as derivadas para as funções teste",
+      "Provar que a derivada da função de Heaviside é delta",
+      "Calcular a derivada de uma função de Heaviside deslocada aplicada a um polinômio"
     ]
   },
   {
-    "label": "Piecewise smooth functions and jumps",
-    "section": "Piecewise smooth functions and jumps",
+    "label": "Funções suaves por partes e saltos",
+    "section": "Funções suaves por partes e saltos",
     "subgoals": [
-      "Derive the jump formula for the distributional derivative of a piecewise C1 function",
-      "Show that the second derivative of absolute value is twice delta",
-      "Evaluate the second derivative on a polynomial test function"
+      "Deduzir a fórmula do salto para a derivada distribucional de uma função C1 por partes",
+      "Mostrar que a segunda derivada do valor absoluto é duas vezes delta",
+      "Calcular a segunda derivada aplicada a uma função teste polinomial"
     ]
   },
   {
-    "label": "Product rule and computations with delta",
-    "section": "Product rule and computations with delta",
+    "label": "Regra do produto e cálculos com delta",
+    "section": "Regra do produto e cálculos com delta",
     "subgoals": [
-      "Prove the product rule for smooth multipliers of distributions",
-      "Apply the product rule to f times delta",
-      "Distinguish the actions of delta and delta prime on a test function"
+      "Provar a regra do produto para multiplicadores suaves de distribuições",
+      "Aplicar a regra do produto a f vezes delta",
+      "Distinguir as ações de delta e delta linha sobre uma função teste"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition and the factorial form",
-    "section": "The definition and the factorial form",
+    "label": "A definição e a forma fatorial",
+    "section": "A definição e a forma fatorial",
     "subgoals": [
-      "Integrate the argument powers",
-      "Write the factorials",
-      "Note the symmetry in the two arguments"
+      "Integrar as potências do argumento",
+      "Escrever os fatoriais",
+      "Observar a simetria nos dois argumentos"
     ]
   },
   {
-    "label": "The gamma relation",
-    "section": "The gamma relation",
+    "label": "A relação com a função gama",
+    "section": "A relação com a gama",
     "subgoals": [
-      "Express it as a gamma ratio",
-      "Prove it by a change of variables",
-      "Extend it past the integers"
+      "Expressá-la como uma razão de funções gama",
+      "Prová-la por uma mudança de variáveis",
+      "Estendê-la além dos inteiros"
     ]
   },
   {
-    "label": "Where it is used",
-    "section": "Where it is used",
+    "label": "Onde ela é usada",
+    "section": "Onde ela é usada",
     "subgoals": [
-      "Evaluate power times complementary power",
-      "Use it to normalise distributions",
-      "Get the sine and cosine powered integrals"
+      "Calcular potência vezes potência complementar",
+      "Usá-la para normalizar distribuições",
+      "Obter as integrais de potências de seno e cosseno"
     ]
   }
 ]

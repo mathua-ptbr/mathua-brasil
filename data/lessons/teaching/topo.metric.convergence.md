@@ -1,17 +1,17 @@
-# Convergence in Metric Spaces
+# Convergência em Espaços Métricos
 
-**Convergence:** A sequence $x_n$ converges to $x$ when for every $\varepsilon > 0$ there is an $N$ such that $d(x_n, x) < \varepsilon$ for all $n > N$. Equivalently, every ball around $x$ contains all but finitely many terms.
+**Convergência:** Uma sequência $x_n$ converge para $x$ quando, para todo $\varepsilon > 0$, existe um $N$ tal que $d(x_n, x) < \varepsilon$ para todo $n > N$. De forma equivalente, toda bola em torno de $x$ contém todos os termos, exceto um número finito deles.
 
-## Eventually inside every ball
+## Eventualmente dentro de toda bola
 
-The definition is a promise about the tail: the first finitely many terms do not matter, and no matter how small the tolerance, the sequence eventually stays within it. In $\mathbb{R}$ this is the familiar epsilon-N definition, and in any metric space it uses the metric in the same way.
+A definição é uma promessa sobre a cauda: os primeiros finitos termos não importam, e não importa quão pequena seja a tolerância, a sequência eventualmente permanece dentro dela. Em $\mathbb{R}$ essa é a conhecida definição épsilon-N, e em qualquer espaço métrico ela usa a métrica da mesma forma.
 
-## Worked: three limits
+## Resolvido: três limites
 
-1. $x_n = 1/n$: given $\varepsilon$, choose $N > 1/\varepsilon$; then $1/n < \varepsilon$ for all $n > N$, so the limit is 0.
-2. $x_n = 3 + 1/n$: the tail is 3 plus a vanishing correction, so the limit is 3.
-3. $x_n = (7n)/(2n+1)$: divide by $n$ to get $7/(2 + 1/n)$, which tends to $7/2 = 3.5$.
+1. $x_n = 1/n$: dado $\varepsilon$, escolha $N > 1/\varepsilon$; então $1/n < \varepsilon$ para todo $n > N$, logo o limite é 0.
+2. $x_n = 3 + 1/n$: a cauda é 3 mais uma correção que tende a zero, logo o limite é 3.
+3. $x_n = (7n)/(2n+1)$: divida por $n$ para obter $7/(2 + 1/n)$, que tende a $7/2 = 3,5$.
 
-## Limits are unique
+## Os limites são únicos
 
-If $x_n$ converges to $x$ and to $y$ with $x$ different from $y$, let $r = d(x, y)/2$. The tails eventually lie in both balls of radius $r$, which are disjoint, a contradiction. So a metric-space limit is unique, and the notation $\lim x_n = x$ is unambiguous.
+Se $x_n$ converge para $x$ e para $y$ com $x$ diferente de $y$, seja $r = d(x, y)/2$. As caudas eventualmente ficam em ambas as bolas de raio $r$, que são disjuntas, uma contradição. Portanto, o limite em um espaço métrico é único, e a notação $\lim x_n = x$ é inequívoca.

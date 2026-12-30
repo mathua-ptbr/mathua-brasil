@@ -1,17 +1,17 @@
-# Coercivity and existence
+# Coercividade e existência
 
-A function is coercive when it tends to infinity as its argument leaves every bounded region. Coercivity plus continuity guarantees that a minimum exists, because a minimizing sequence cannot escape to infinity. Without it, an infimum can be approached but never attained, and a solver can run forever toward a value it will not reach.
+Uma função é coerciva quando tende ao infinito à medida que seu argumento deixa qualquer região limitada. Coercividade mais continuidade garantem que um mínimo existe, porque uma sequência minimizante não pode escapar para o infinito. Sem isso, um ínfimo pode ser aproximado mas nunca atingido, e um método pode rodar indefinidamente em direção a um valor que não alcançará.
 
-## Testing coercivity
+## Testando a coercividade
 
-For a quadratic with matrix, coercivity is positive definiteness, since the quadratic term dominates the linear term in every direction. For a polynomial in one variable, the leading degree must be even and its coefficient positive. A function that is constant along a direction, such as a linear function, is not coercive, because it does not grow in that direction.
+Para uma quadrática com matriz, a coercividade é a definição positiva, já que o termo quadrático domina o termo linear em todas as direções. Para um polinômio em uma variável, o grau dominante deve ser par e seu coeficiente positivo. Uma função que é constante ao longo de uma direção, como uma função linear, não é coerciva, porque não cresce nessa direção.
 
-## Deciding existence
+## Decidindo a existência
 
-Continuity and coercivity together imply that a global minimizer exists. Continuity alone gives an infimum. On a closed bounded feasible set, continuity alone is enough, because the set is compact. Existence is therefore a statement about the interaction between the function and the set, and each hypothesis covers a different way a minimizing sequence could fail to converge.
+Continuidade e coercividade juntas implicam que existe um minimizador global. A continuidade sozinha fornece um ínfimo. Em um conjunto viável fechado e limitado, a continuidade sozinha é suficiente, porque o conjunto é compacto. A existência é, portanto, uma afirmação sobre a interação entre a função e o conjunto, e cada hipótese cobre uma maneira diferente pela qual uma sequência minimizante poderia falhar em convergir.
 
-## Bounding a minimizing sequence
+## Limitando uma sequência minimizante
 
-Coercivity gives an explicit radius beyond which the function exceeds any chosen level. If a point with value below that level is known, the minimizer must lie inside the corresponding ball. That bound turns an infinite search into a bounded one, and it is the first step in many global methods. The bound is computable from the growth rate, not merely existential.
+A coercividade fornece um raio explícito além do qual a função excede qualquer nível escolhido. Se um ponto com valor abaixo desse nível é conhecido, o minimizador deve estar dentro da bola correspondente. Esse limite transforma uma busca infinita em uma busca limitada, e é o primeiro passo em muitos métodos globais. O limite é computável a partir da taxa de crescimento, não meramente existencial.
 
-Existence is the hypothesis behind writing the minimum rather than the infimum. Coercivity is the usual way to obtain it on an unbounded domain, and it also supplies the radius that makes a search finite.
+A existência é a hipótese por trás de escrever o mínimo em vez do ínfimo. A coercividade é a maneira usual de obtê-la em um domínio ilimitado, e também fornece o raio que torna uma busca finita.

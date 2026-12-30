@@ -1,29 +1,29 @@
 [
   {
-    "label": "Eventually inside every ball",
-    "section": "Eventually inside every ball",
+    "label": "Eventualmente dentro de toda bola",
+    "section": "Eventualmente dentro de toda bola",
     "subgoals": [
-      "Bound the distance to the limit",
-      "Choose N past the tolerance",
-      "Keep only the tail"
+      "Limitar a distância até o limite",
+      "Escolher N além da tolerância",
+      "Manter apenas a cauda"
     ]
   },
   {
-    "label": "Worked: three limits",
-    "section": "Worked: three limits",
+    "label": "Resolvido: três limites",
+    "section": "Resolvido: três limites",
     "subgoals": [
-      "Solve 1/n below epsilon",
-      "Drop the vanishing correction in 3 + 1/n",
-      "Divide 7n/(2n+1) by n"
+      "Resolver 1/n abaixo de épsilon",
+      "Descartar a correção que tende a zero em 3 + 1/n",
+      "Dividir 7n/(2n+1) por n"
     ]
   },
   {
-    "label": "Limits are unique",
-    "section": "Limits are unique",
+    "label": "Os limites são únicos",
+    "section": "Os limites são únicos",
     "subgoals": [
-      "Assume two distinct limits",
-      "Draw disjoint balls of half the distance",
-      "Force the tail into both"
+      "Supor dois limites distintos",
+      "Traçar bolas disjuntas de metade da distância",
+      "Forçar a cauda dentro de ambas"
     ]
   }
 ]

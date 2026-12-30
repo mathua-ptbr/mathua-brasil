@@ -1,29 +1,29 @@
 [
   {
-    "label": "Goals and deviations",
-    "section": "Goals and deviations",
+    "label": "Metas e desvios",
+    "section": "Metas e desvios",
     "subgoals": [
-      "Write a deviation",
-      "Minimise a total deviation",
-      "Interpret a shortfall"
+      "Escrever um desvio",
+      "Minimizar um desvio total",
+      "Interpretar uma insuficiência"
     ]
   },
   {
-    "label": "Weighted deviations",
-    "section": "Weighted deviations",
+    "label": "Desvios ponderados",
+    "section": "Desvios ponderados",
     "subgoals": [
-      "Apply weights",
-      "Compare two plans",
-      "Set a zero weight"
+      "Aplicar pesos",
+      "Comparar dois planos",
+      "Definir um peso nulo"
     ]
   },
   {
-    "label": "Lexicographic order",
-    "section": "Lexicographic order",
+    "label": "Ordem lexicográfica",
+    "section": "Ordem lexicográfica",
     "subgoals": [
-      "Rank deviations",
-      "Minimise the largest",
-      "Break a tie"
+      "Classificar desvios",
+      "Minimizar o maior",
+      "Desfazer um empate"
     ]
   }
 ]

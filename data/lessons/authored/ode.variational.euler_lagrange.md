@@ -1,19 +1,19 @@
-# The variational Euler-Lagrange equation
+# A equação de Euler-Lagrange variacional
 
-Stationarity of a functional under fixed endpoints gives the Euler-Lagrange equation. It is the differential equation every smooth extremal must satisfy, and its order equals the order of the Lagrangian's derivatives.
+A estacionariedade de um funcional sob extremos fixos fornece a equação de Euler-Lagrange. É a equação diferencial que todo extremal suave deve satisfazer, e sua ordem é igual à ordem das derivadas da lagrangiana.
 
-## Derivation
+## Dedução
 
-Differentiate the functional with respect to the variation parameter, then integrate the term containing the derivative of the perturbation by parts. The boundary term vanishes because the perturbation is zero at both endpoints.
+Derive o funcional em relação ao parâmetro de variação e, em seguida, integre por partes o termo que contém a derivada da perturbação. O termo de fronteira se anula porque a perturbação é zero em ambos os extremos.
 
-## The equation
+## A equação
 
-The remaining integral must vanish for every perturbation, so its coefficient is zero. That coefficient is the derivative of the Lagrangian with respect to the position minus the total derivative of its derivative with respect to the slope.
+A integral restante deve se anular para toda perturbação, portanto seu coeficiente é zero. Esse coeficiente é a derivada da lagrangiana em relação à posição menos a derivada total de sua derivada em relação à inclinação.
 
-## Special cases
+## Casos especiais
 
-If the Lagrangian does not depend on position, the slope derivative is constant. If it does not depend on the independent variable, the Beltrami identity gives a first integral and reduces the order by one.
+Se a lagrangiana não depende da posição, a derivada em relação à inclinação é constante. Se ela não depende da variável independente, a identidade de Beltrami fornece uma primeira integral e reduz a ordem em uma unidade.
 
-To check your understanding, differentiate the functional, write the coefficient and remove the position dependence.
+Para verificar sua compreensão, derive o funcional, escreva o coeficiente e elimine a dependência da posição.
 
-The Euler-Lagrange equation is the variational analogue of setting a derivative to zero, and its first integrals are the variational analogue of a stationary point.
+A equação de Euler-Lagrange é o análogo variacional de igualar uma derivada a zero, e suas primeiras integrais são o análogo variacional de um ponto estacionário.

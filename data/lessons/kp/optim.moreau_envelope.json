@@ -1,29 +1,29 @@
 [
   {
-    "label": "Envelope value",
-    "section": "The envelope",
+    "label": "Valor do envelope",
+    "section": "O envelope",
     "subgoals": [
-      "Compute the proximal image",
-      "Evaluate the original there",
-      "Add the scaled squared distance"
+      "Calcular a imagem proximal",
+      "Calcular o valor da função original nesse ponto",
+      "Somar a distância quadrática escalonada"
     ]
   },
   {
-    "label": "Envelope gradient",
-    "section": "The gradient",
+    "label": "Gradiente do envelope",
+    "section": "O gradiente",
     "subgoals": [
-      "Subtract the proximal image from the point",
-      "Divide by the smoothing parameter",
-      "Report the gradient"
+      "Subtrair a imagem proximal do ponto",
+      "Dividir pelo parâmetro de suavização",
+      "Indicar o gradiente"
     ]
   },
   {
-    "label": "Envelope gap",
-    "section": "The smoothing effect",
+    "label": "Lacuna do envelope",
+    "section": "O efeito de suavização",
     "subgoals": [
-      "Evaluate the original at the point",
-      "Subtract the envelope value",
-      "Report the gap"
+      "Calcular o valor da função original no ponto",
+      "Subtrair o valor do envelope",
+      "Indicar a lacuna"
     ]
   }
 ]

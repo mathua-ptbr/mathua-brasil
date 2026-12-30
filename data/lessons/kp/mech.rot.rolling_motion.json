@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fixed-axis rotational dynamics and angular acceleration",
-    "section": "Fixed-axis rotational dynamics and angular acceleration",
+    "label": "Dinâmica rotacional em eixo fixo e aceleração angular",
+    "section": "Dinâmica rotacional em torno de eixo fixo e aceleração angular",
     "subgoals": [
-      "Compute angular acceleration alpha = tau_net / I for a rigid flywheel or hinged rod",
-      "Solve coupled pulley-and-hanging-mass dynamics including pulley rotational inertia I/R^2",
-      "Compute angular velocity after a constant torque acts for a given angle or duration"
+      "Calcular a aceleração angular alfa = tau_liq / I para um volante rígido ou uma haste articulada",
+      "Resolver a dinâmica acoplada de polia e massa suspensa, incluindo a inércia rotacional da polia I/R^2",
+      "Calcular a velocidade angular após um torque constante atuar por um dado ângulo ou intervalo de tempo"
     ]
   },
   {
-    "label": "Energy partition in pure rolling motion",
-    "section": "Energy partition in pure rolling motion",
+    "label": "Partição de energia no rolamento puro",
+    "section": "Partição de energia no movimento de rolamento puro",
     "subgoals": [
-      "Compute total kinetic energy K = 1/2 M(1 + beta)v_cm^2 for rolling spheres, cylinders and hoops",
-      "Calculate final speed v_cm = sqrt(2gh/(1 + beta)) after rolling down vertical height h",
-      "Determine the fraction of total kinetic energy stored in rotation beta/(1 + beta)"
+      "Calcular a energia cinética total K = 1/2 M(1 + beta)v_cm^2 para esferas, cilindros e aros que rolam",
+      "Calcular a velocidade final v_cm = sqrt(2gh/(1 + beta)) após rolar por uma altura vertical h",
+      "Determinar a fração da energia cinética total armazenada na rotação beta/(1 + beta)"
     ]
   },
   {
-    "label": "Rolling down an incline and static friction threshold",
-    "section": "Rolling down an incline and static friction threshold",
+    "label": "Rolamento em plano inclinado e limiar de atrito estático",
+    "section": "Rolamento em plano inclinado e limiar de atrito estático",
     "subgoals": [
-      "Calculate rolling acceleration a_cm = g sin theta / (1 + beta) for standard geometric bodies",
-      "Compute the static friction force f_s = (beta/(1 + beta)) M g sin theta maintaining pure rolling",
-      "Find the minimum static friction coefficient mu_s required to prevent slipping on an incline"
+      "Calcular a aceleração de rolamento a_cm = g sin theta / (1 + beta) para corpos geométricos usuais",
+      "Calcular a força de atrito estático f_s = (beta/(1 + beta)) M g sin theta que mantém o rolamento puro",
+      "Encontrar o coeficiente de atrito estático mínimo mu_s necessário para evitar o deslizamento em um plano inclinado"
     ]
   }
 ]

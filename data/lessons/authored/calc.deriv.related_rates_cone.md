@@ -1,27 +1,27 @@
-# Related rates: conical tank
+# Taxas relacionadas: tanque cônico
 
-Water in a cone relates volume, depth and radius. A fixed shape ratio reduces the volume formula to one variable.
+A água em um cone relaciona volume, profundidade e raio. Uma razão de forma fixa reduz a fórmula do volume a uma única variável.
 
-## The shape ratio
+## A razão de forma
 
-If the surface radius is half the depth, then \(r=h/2\) at every water level. Similar triangles keep the ratio constant.
+Se o raio da superfície é metade da profundidade, então \(r=h/2\) em todos os níveis de água. Triângulos semelhantes mantêm a razão constante.
 
-Substitute the ratio into the cone volume before differentiating. This avoids a second unknown rate.
+Substitua a razão na fórmula do volume do cone antes de derivar. Isso evita uma segunda taxa desconhecida.
 
-The ratio is a property of the tank, so it does not change as the water rises.
+A razão é uma propriedade do tanque, portanto não muda à medida que a água sobe.
 
-## The volume relation
+## A relação de volume
 
-With \(r=h/2\), \(V=\pi h^3/12\). Differentiating gives \(dV/dt=(\pi h^2/4)\,dh/dt\).
+Com \(r=h/2\), \(V=\pi h^3/12\). Derivando, obtém-se \(dV/dt=(\pi h^2/4)\,dh/dt\).
 
-The rate of depth change grows as the cone narrows. The same inflow produces a faster rise at a smaller depth.
+A taxa de variação da profundidade cresce à medida que o cone se estreita. A mesma vazão de entrada produz uma subida mais rápida em uma profundidade menor.
 
-The factor \(h^2\) makes the relation nonlinear, so the depth rate is not constant.
+O fator \(h^2\) torna a relação não linear, de modo que a taxa de variação da profundidade não é constante.
 
-## Solving the rate
+## Resolvendo a taxa
 
-Substitute the current depth and the known inflow. Solve for \(dh/dt\).
+Substitua a profundidade atual e a vazão de entrada conhecida. Resolva para \(dh/dt\).
 
-Keep the factor of \(\pi\) consistent. If the inflow is given as a multiple of \(\pi\), the \(\pi\) cancels.
+Mantenha o fator \(\pi\) consistente. Se a vazão de entrada for dada como um múltiplo de \(\pi\), o \(\pi\) se cancela.
 
-Check the units: volume per time divided by area gives length per time.
+Verifique as unidades: volume por tempo dividido por área resulta em comprimento por tempo.

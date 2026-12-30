@@ -1,29 +1,29 @@
 [
   {
-    "label": "Annihilation eigenstates and Poisson Fock statistics",
-    "section": "Annihilation eigenstates and Poisson Fock statistics",
+    "label": "Autoestados de aniquilação e estatística de Fock de Poisson",
+    "section": "Autoestados de aniquilação e estatística de Fock de Poisson",
     "subgoals": [
-      "Compute mean excitation number n_bar = |alpha|^2 and standard deviation delta N = |alpha| for coherent state |alpha>",
-      "Evaluate Poisson Fock probabilities P(n) = exp(-|alpha|^2) |alpha|^(2n) / n! and probability ratios P(n+1)/P(n)",
-      "Calculate mean energy <H> = hbar omega (|alpha|^2 + 1/2) and energy uncertainty delta H = hbar omega |alpha|"
+      "Calcular o número médio de excitação n_bar = |alpha|^2 e o desvio padrão delta N = |alpha| para o estado coerente |alpha>",
+      "Calcular as probabilidades de Fock de Poisson P(n) = exp(-|alpha|^2) |alpha|^(2n) / n! e as razões de probabilidade P(n+1)/P(n)",
+      "Calcular a energia média <H> = hbar omega (|alpha|^2 + 1/2) e a incerteza de energia delta H = hbar omega |alpha|"
     ]
   },
   {
-    "label": "Minimum uncertainty and non-spreading time evolution",
-    "section": "Minimum uncertainty and non-spreading time evolution",
+    "label": "Incerteza mínima e evolução temporal sem espalhamento",
+    "section": "Incerteza mínima e evolução temporal sem espalhamento",
     "subgoals": [
-      "Compute oscillating expectation values <x>(t) and <p>(t) from complex phase rotation alpha(t) = alpha e^(-i omega t)",
-      "Verify that coherent states saturate sigma_x sigma_p = hbar/2 at every instant t",
-      "Evaluate relative fluctuation delta N / n_bar = 1/|alpha| in the classical high-amplitude limit"
+      "Calcular os valores esperados oscilantes <x>(t) e <p>(t) a partir da rotação de fase complexa alpha(t) = alpha e^(-i omega t)",
+      "Verificar que os estados coerentes saturam sigma_x sigma_p = hbar/2 em todo instante t",
+      "Calcular a flutuação relativa delta N / n_bar = 1/|alpha| no limite clássico de alta amplitude"
     ]
   },
   {
-    "label": "Overcompleteness and coherent-state overlap",
-    "section": "Overcompleteness and coherent-state overlap",
+    "label": "Supercompletude e sobreposição de estados coerentes",
+    "section": "Supercompletude e sobreposição de estados coerentes",
     "subgoals": [
-      "Calculate overlap probability |<beta|alpha>|^2 = exp(-|alpha - beta|^2) for complex coherent amplitudes",
-      "Compute phase-space distance |alpha - beta| needed to suppress overlap below a specified threshold",
-      "Distinguish coherent-state superpositions from orthogonal Fock eigenstates"
+      "Calcular a probabilidade de sobreposição |<beta|alpha>|^2 = exp(-|alpha - beta|^2) para amplitudes coerentes complexas",
+      "Calcular a distância no espaço de fase |alpha - beta| necessária para suprimir a sobreposição abaixo de um limiar especificado",
+      "Distinguir superposições de estados coerentes de autoestados de Fock ortogonais"
     ]
   }
 ]

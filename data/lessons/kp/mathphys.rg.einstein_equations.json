@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stress-energy tensor and local conservation nabla^mu T_{mu nu} = 0",
-    "section": "Stress-energy tensor and local conservation nabla^mu T_{mu nu} = 0",
+    "label": "Tensor de energia-momento e conservação local nabla^mu T_{mu nu} = 0",
+    "section": "Tensor de energia-momento e conservação local nabla^mu T_{mu nu} = 0",
     "subgoals": [
-      "Compute the stress-energy trace T = -rho + 3p for dust, radiation and dark-energy perfect fluids",
-      "Evaluate T_{mu nu} components in rest and boosted frames under (-,+,+,+) signature",
-      "Verify how conservation nabla^mu T_{mu nu} = 0 yields relativistic continuity and Euler equations"
+      "Calcular o traço do tensor de energia-momento T = -rho + 3p para fluidos perfeitos de poeira, radiação e energia escura",
+      "Calcular as componentes T_{mu nu} em referenciais em repouso e com impulso sob a assinatura (-,+,+,+)",
+      "Verificar como a conservação nabla^mu T_{mu nu} = 0 fornece as equações relativísticas de continuidade e de Euler"
     ]
   },
   {
-    "label": "Contracted Bianchi identity and the Einstein tensor",
-    "section": "Contracted Bianchi identity and the Einstein tensor",
+    "label": "Identidade de Bianchi contraída e o tensor de Einstein",
+    "section": "Identidade de Bianchi contraída e o tensor de Einstein",
     "subgoals": [
-      "Derive the trace-reversed Einstein equation and scalar curvature R = (2n Lambda - 2 kappa T)/(n - 2)",
-      "Compute active gravitational source R_{00} = 4pi G (rho + 3p) for a perfect fluid in 4D",
-      "Explain why G_{mu nu} = 0 identically in 2D and why vacuum 4D spacetimes still have nonzero Weyl curvature"
+      "Deduzir a equação de Einstein com traço invertido e a curvatura escalar R = (2n Lambda - 2 kappa T)/(n - 2)",
+      "Calcular a fonte gravitacional ativa R_{00} = 4pi G (rho + 3p) para um fluido perfeito em 4D",
+      "Explicar por que G_{mu nu} = 0 identicamente em 2D e por que espaços-tempo 4D no vácuo ainda têm curvatura de Weyl não nula"
     ]
   },
   {
-    "label": "Einstein-Hilbert action and Lovelock uniqueness",
-    "section": "Einstein-Hilbert action and Lovelock uniqueness",
+    "label": "Ação de Einstein-Hilbert e unicidade de Lovelock",
+    "section": "Ação de Einstein-Hilbert e unicidade de Lovelock",
     "subgoals": [
-      "Count independent components of Riemann, Ricci and Weyl tensors in n spacetime dimensions",
-      "Derive the vacuum Einstein equation with cosmological constant from the Einstein-Hilbert action",
-      "Compute the constant scalar curvature R = 4 Lambda of vacuum de Sitter and anti-de Sitter spacetimes"
+      "Contar as componentes independentes dos tensores de Riemann, Ricci e Weyl em n dimensões do espaço-tempo",
+      "Deduzir a equação de Einstein no vácuo com constante cosmológica a partir da ação de Einstein-Hilbert",
+      "Calcular a curvatura escalar constante R = 4 Lambda dos espaços-tempo de de Sitter e anti-de Sitter no vácuo"
     ]
   }
 ]

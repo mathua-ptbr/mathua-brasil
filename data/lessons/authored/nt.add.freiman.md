@@ -1,21 +1,21 @@
-# Freiman's theorem
+# Teorema de Freiman
 
-Freiman's theorem says that a set with small doubling is contained in a generalised arithmetic progression. Additive structure is geometric structure.
+O teorema de Freiman diz que um conjunto com duplicação pequena está contido em uma progressão aritmética generalizada. Estrutura aditiva é estrutura geométrica.
 
-## Small doubling
+## Duplicação pequena
 
-If the sumset is at most a constant multiple of the set, the set has strong additive structure. The constant controls the dimension of the progression.
+Se a soma de conjuntos é no máximo um múltiplo constante do conjunto, o conjunto tem forte estrutura aditiva. A constante controla a dimensão da progressão.
 
-## The 3k minus 4 bound
+## O limite 3k menos 4
 
-A set of k integers with sumset of size at most 3k minus 4 lies in an interval of length at most 2k minus 3. The bound is sharp.
+Um conjunto de k inteiros com soma de conjuntos de tamanho no máximo 3k menos 4 está contido em um intervalo de comprimento no máximo 2k menos 3. O limite é ótimo.
 
-## Consequences
+## Consequências
 
-Freiman's theorem is a inverse theorem: it starts from a small sumset and concludes a progression. It underpins the structure theory of additive combinatorics.
+O teorema de Freiman é um teorema inverso: parte de uma soma de conjuntos pequena e conclui uma progressão. Ele sustenta a teoria da estrutura da combinatória aditiva.
 
-To check your understanding, compare sizes, apply the bound and state the inverse.
+Para verificar sua compreensão, compare tamanhos, aplique o limite e enuncie o inverso.
 
-Freiman's theorem inverts the sumset inequality, turning a counting hypothesis into a description of the set.
+O teorema de Freiman inverte a desigualdade da soma de conjuntos, transformando uma hipótese de contagem em uma descrição do conjunto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

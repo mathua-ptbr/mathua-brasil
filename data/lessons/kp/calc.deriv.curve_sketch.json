@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sketching strategy",
-    "section": "Exercises to find maxima, minima, and inflection points of functions",
+    "label": "Estratégia de esboço",
+    "section": "Exercícios para encontrar máximos, mínimos e pontos de inflexão de funções",
     "subgoals": [
-      "Combine intercepts and asymptotes",
-      "Add critical points and concavity",
-      "Assemble the full sketch for x^3-3x"
+      "Combinar interseções e assíntotas",
+      "Adicionar pontos críticos e concavidade",
+      "Montar o esboço completo para x^3-3x"
     ]
   },
   {
-    "label": "Critical points in sketches",
-    "section": "How to calculate the points of local maximum and minimum",
+    "label": "Pontos críticos em esboços",
+    "section": "Como calcular os pontos de máximo e mínimo locais",
     "subgoals": [
-      "Mark critical points first",
-      "Note increasing vs decreasing intervals",
-      "Check x^2 increases on (0, infinity)"
+      "Marcar primeiro os pontos críticos",
+      "Observar intervalos de crescimento e decrescimento",
+      "Verificar que x^2 cresce em (0, infinito)"
     ]
   },
   {
-    "label": "Inflection in sketches",
-    "section": "Identifying inflection points",
+    "label": "Inflexão em esboços",
+    "section": "Identificando pontos de inflexão",
     "subgoals": [
-      "Mark inflection points on the sketch",
-      "Show concavity flips visually",
-      "Confirm 1/x asymptotes x = 0, y = 0"
+      "Marcar os pontos de inflexão no esboço",
+      "Mostrar visualmente a mudança de concavidade",
+      "Confirmar que 1/x tem assíntotas x = 0 e y = 0"
     ]
   }
 ]

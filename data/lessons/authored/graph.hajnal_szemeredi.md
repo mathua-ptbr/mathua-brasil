@@ -1,19 +1,19 @@
-# The Hajnal-Szemeredi theorem
+# O teorema de Hajnal-Szemerédi
 
-The Hajnal-Szemeredi theorem guarantees an equitable colouring with one more colour than the maximum degree.
+O teorema de Hajnal-Szemerédi garante uma coloração equitativa com uma cor a mais que o grau máximo.
 
-## Equitable colouring
+## Coloração equitativa
 
-An equitable \(k\)-colouring partitions the vertices into \(k\) independent classes whose sizes differ by at most one. The theorem says every graph with maximum degree \(\Delta\) has an equitable \((\Delta+1)\)-colouring.
+Uma \(k\)-coloração equitativa particiona os vértices em \(k\) classes independentes cujos tamanhos diferem em no máximo uma unidade. O teorema afirma que todo grafo com grau máximo \(\Delta\) tem uma \((\Delta+1)\)-coloração equitativa.
 
-## Class sizes
+## Tamanhos das classes
 
-With \(n\) vertices and \(\Delta+1\) classes, the largest class has \(\lceil n/(\Delta+1)\rceil\) vertices and the smallest has \(\lfloor n/(\Delta+1)\rfloor\). The complete graph \(K_n\) forces exactly this spread.
+Com \(n\) vértices e \(\Delta+1\) classes, a maior classe tem \(\lceil n/(\Delta+1)\rceil\) vértices e a menor tem \(\lfloor n/(\Delta+1)\rfloor\). O grafo completo \(K_n\) força exatamente essa distribuição.
 
-## Sharpness
+## Ajuste do limitante
 
-The complete graph \(K_{\Delta+1}\) needs \(\Delta+1\) colours, and a disjoint union of cliques of order \(\Delta+1\) shows that fewer colours cannot be equitable in general. The bound is tight.
+O grafo completo \(K_{\Delta+1}\) precisa de \(\Delta+1\) cores, e uma união disjunta de cliques de ordem \(\Delta+1\) mostra que menos cores não podem ser equitativas em geral. O limitante é justo.
 
-To check your understanding, state the class-size condition, divide the order by the colours and build a tight example.
+Para verificar sua compreensão, enuncie a condição sobre o tamanho das classes, divida a ordem pelo número de cores e construa um exemplo que atinge o limitante.
 
-One colour beyond the maximum degree is always enough, and the class sizes can always be balanced.
+Uma cor além do grau máximo é sempre suficiente, e os tamanhos das classes sempre podem ser equilibrados.

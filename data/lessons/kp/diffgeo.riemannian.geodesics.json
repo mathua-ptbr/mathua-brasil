@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Geodesics on Riemannian manifolds using the geodesic equation and local minimization of length",
-      "Identify the ambient space, dimension and edge conditions in the geodesic equation and local minimization of length",
-      "Distinguish the intrinsic notion in Geodesics on Riemannian manifolds from a coordinate description"
+      "Enunciar a definição de geodésicas em variedades riemannianas usando a equação da geodésica e a minimização local do comprimento",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno na equação da geodésica e na minimização local do comprimento",
+      "Distinguir a noção intrínseca em geodésicas em variedades riemannianas de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Geodesics on Riemannian manifolds with every hypothesis on the geodesic equation and local minimization of length",
-      "Reconstruct the proof step for the geodesic equation and local minimization of length in Geodesics on Riemannian manifolds",
-      "Locate where each hypothesis on the geodesic equation and local minimization of length is used in the proof"
+      "Enunciar o teorema para geodésicas em variedades riemannianas com todas as hipóteses sobre a equação da geodésica e a minimização local do comprimento",
+      "Reconstruir o passo da demonstração para a equação da geodésica e a minimização local do comprimento em geodésicas em variedades riemannianas",
+      "Localizar onde cada hipótese sobre a equação da geodésica e a minimização local do comprimento é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Geodesics on Riemannian manifolds step by step",
-      "Test a limiting case or counterexample for the geodesic equation and local minimization of length",
-      "Correct the misconception about the geodesic equation and local minimization of length with explicit conditions"
+      "Realizar o cálculo resolvido para geodésicas em variedades riemannianas passo a passo",
+      "Testar um caso limite ou contraexemplo para a equação da geodésica e a minimização local do comprimento",
+      "Corrigir o equívoco sobre a equação da geodésica e a minimização local do comprimento com condições explícitas"
     ]
   }
 ]

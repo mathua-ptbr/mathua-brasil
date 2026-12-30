@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the torus",
-    "section": "Worked: the torus",
+    "label": "Resolvido: o toro",
+    "section": "Resolvido: o toro",
     "subgoals": [
-      "Split a torus loop into factor loops",
-      "Read a winding number per factor",
-      "Add pairs componentwise"
+      "Decompor um laço do toro em laços fatoriais",
+      "Ler um número de enrolamento por fator",
+      "Somar os pares componente a componente"
     ]
   },
   {
-    "label": "Worked: the twice-punctured plane",
-    "section": "Worked: the twice-punctured plane",
+    "label": "Resolvido: o plano duas vezes perfurado",
+    "section": "Resolvido: o plano duas vezes perfurado",
     "subgoals": [
-      "Loop once around each puncture",
-      "Apply Van Kampen with no relation",
-      "Spell loops as words in two generators"
+      "Dar uma volta em torno de cada punctura",
+      "Aplicar Van Kampen sem relação",
+      "Escrever os laços como palavras em dois geradores"
     ]
   },
   {
-    "label": "Worked: detecting simple connectivity",
-    "section": "Worked: detecting simple connectivity",
+    "label": "Resolvido: detectar conexidade simples",
+    "section": "Resolvido: detectando conexidade simples",
     "subgoals": [
-      "Push the loop off a point",
-      "Contract it in the plane chart",
-      "Conclude the group is trivial"
+      "Empurrar o laço para fora de um ponto",
+      "Contraí-lo na carta do plano",
+      "Concluir que o grupo é trivial"
     ]
   }
 ]

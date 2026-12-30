@@ -1,29 +1,29 @@
 [
   {
-    "label": "First-order exact magnitude in decibels",
-    "section": "First-order exact magnitude in decibels",
+    "label": "Magnitude exata de primeira ordem em decibéis",
+    "section": "Magnitude exata de primeira ordem em decibéis",
     "subgoals": [
-      "Substitute omega equals r times corner into K/sqrt(1+r^2)",
-      "Convert exact linear magnitude to decibels with 20 log10",
-      "Recall the 3.01 dB drop at the corner frequency"
+      "Substituir ômega igual a r vezes a frequência de canto em K/sqrt(1+r^2)",
+      "Converter a magnitude linear exata em decibéis com 20 log10",
+      "Lembrar a queda de 3,01 dB na frequência de canto"
     ]
   },
   {
-    "label": "Straight-line high-frequency asymptote",
-    "section": "Straight-line high-frequency asymptote",
+    "label": "Assíntota de alta frequência em linha reta",
+    "section": "Assíntota retilínea de alta frequência",
     "subgoals": [
-      "Evaluate K/r in decibels above the corner",
-      "Compare asymptotic with exact magnitude at a specified ratio",
-      "State the slope in dB per decade of a real pole"
+      "Calcular K/r em decibéis acima do canto",
+      "Comparar a magnitude assintótica com a exata em uma razão especificada",
+      "Indicar a inclinação em dB por década de um polo real"
     ]
   },
   {
-    "label": "Phase transition at the corner",
-    "section": "Phase transition at the corner",
+    "label": "Transição de fase no canto",
+    "section": "Transição de fase no canto",
     "subgoals": [
-      "Compute phase as minus arctangent of f over fc",
-      "Evaluate the minus 45 degree point at the corner frequency",
-      "Relate decade offsets to approximately minus six and minus eighty-four degrees"
+      "Calcular a fase como menos o arco-tangente de f sobre fc",
+      "Calcular o ponto de menos 45 graus na frequência de canto",
+      "Relacionar deslocamentos de década a aproximadamente menos seis e menos oitenta e quatro graus"
     ]
   }
 ]

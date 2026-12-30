@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reduction to sequences",
-    "section": "Reduction to sequences",
+    "label": "Redução a sequências",
+    "section": "Redução a sequências",
     "subgoals": [
-      "Take a sequence approaching the point",
-      "Apply the function to its terms",
-      "Demand the outputs approach L"
+      "Tomar uma sequência que se aproxima do ponto",
+      "Aplicar a função aos seus termos",
+      "Exigir que as saídas se aproximem de L"
     ]
   },
   {
-    "label": "Proving a limit fails",
-    "section": "Proving a limit fails",
+    "label": "Provar que um limite não existe",
+    "section": "Provar que um limite não existe",
     "subgoals": [
-      "Choose an approach sequence",
-      "Contrast two approach directions",
-      "Conclude the two-sided limit fails"
+      "Escolher uma sequência de aproximação",
+      "Contrastar duas direções de aproximação",
+      "Concluir que o limite bilateral não existe"
     ]
   },
   {
-    "label": "Continuity at a point",
-    "section": "Continuity at a point",
+    "label": "Continuidade em um ponto",
+    "section": "Continuidade em um ponto",
     "subgoals": [
-      "Set the limit equal to the value",
-      "Rephrase with sequences",
-      "Let the function commute with the limit"
+      "Igualar o limite ao valor",
+      "Reformular com sequências",
+      "Fazer a função comutar com o limite"
     ]
   }
 ]

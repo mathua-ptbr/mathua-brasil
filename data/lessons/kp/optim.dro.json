@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ambiguity set",
-    "section": "The ambiguity set",
+    "label": "Conjunto de ambiguidade",
+    "section": "O conjunto de ambiguidade",
     "subgoals": [
-      "Choose a divergence ball",
-      "Set the radius",
-      "Let the adversary reweight"
+      "Escolher uma bola de divergência",
+      "Definir o raio",
+      "Deixar o adversário reponderar"
     ]
   },
   {
-    "label": "Dual form",
-    "section": "The dual form",
+    "label": "Forma dual",
+    "section": "A forma dual",
     "subgoals": [
-      "Derive the closed dual",
-      "Read a loss penalty",
-      "Compare with parameter penalties"
+      "Deduzir o dual fechado",
+      "Interpretar uma penalidade de perda",
+      "Comparar com penalidades de parâmetros"
     ]
   },
   {
-    "label": "Interpretation",
-    "section": "The interpretation",
+    "label": "Interpretação",
+    "section": "A interpretação",
     "subgoals": [
-      "Place it between ERM and robust",
-      "Price the conservatism",
-      "Justify the radius"
+      "Posicioná-la entre ERM e robusto",
+      "Precificar o conservadorismo",
+      "Justificar o raio"
     ]
   }
 ]

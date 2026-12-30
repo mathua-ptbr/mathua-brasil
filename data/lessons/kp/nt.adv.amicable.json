@@ -1,29 +1,29 @@
 [
   {
-    "label": "Aliquot sums",
-    "section": "Aliquot sums",
+    "label": "Somas dos divisores próprios",
+    "section": "Somas dos divisores próprios",
     "subgoals": [
-      "State the governing relation for amicable numbers",
-      "Identify the quantities in the aliquot sums step",
-      "Carry out the aliquot sums computation"
+      "Enunciar a relação que rege os números amigáveis",
+      "Identificar as grandezas na etapa de somas dos divisores próprios",
+      "Realizar o cálculo das somas dos divisores próprios"
     ]
   },
   {
-    "label": "Amicable pairs",
-    "section": "Amicable pairs",
+    "label": "Pares amigáveis",
+    "section": "Pares amigáveis",
     "subgoals": [
-      "State the governing relation for amicable numbers",
-      "Identify the quantities in the amicable pairs step",
-      "Carry out the amicable pairs computation"
+      "Enunciar a relação que rege os números amigáveis",
+      "Identificar as grandezas na etapa de pares amigáveis",
+      "Realizar o cálculo dos pares amigáveis"
     ]
   },
   {
-    "label": "Finding the partner",
-    "section": "Finding the partner",
+    "label": "Encontrar o parceiro",
+    "section": "Encontrando o parceiro",
     "subgoals": [
-      "State the governing relation for amicable numbers",
-      "Identify the quantities in the finding the partner step",
-      "Carry out the finding the partner computation"
+      "Enunciar a relação que rege os números amigáveis",
+      "Identificar as grandezas na etapa de encontrar o parceiro",
+      "Realizar o cálculo de encontrar o parceiro"
     ]
   }
 ]

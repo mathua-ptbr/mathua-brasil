@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reading the area",
-    "section": "Reading the area",
+    "label": "Lendo a área",
+    "section": "Leitura da área",
     "subgoals": [
-      "Find the quantity where demand equals price",
-      "Integrate the demand curve",
-      "Subtract the rectangle actually paid"
+      "Encontrar a quantidade em que a demanda é igual ao preço",
+      "Integrar a curva de demanda",
+      "Subtrair o retângulo efetivamente pago"
     ]
   },
   {
-    "label": "A linear demand example",
-    "section": "A linear demand example",
+    "label": "Um exemplo de demanda linear",
+    "section": "Um exemplo de demanda linear",
     "subgoals": [
-      "Set the quantity from the price",
-      "See the surplus as a triangle",
-      "Write it as half the square over the slope"
+      "Determinar a quantidade a partir do preço",
+      "Ver o excedente como um triângulo",
+      "Escrevê-lo como metade do quadrado sobre o coeficiente angular"
     ]
   },
   {
-    "label": "Producer surplus and welfare",
-    "section": "Producer surplus and welfare",
+    "label": "Excedente do produtor e bem-estar",
+    "section": "Excedente do produtor e bem-estar",
     "subgoals": [
-      "Mirror the area for producers",
-      "Add the two for welfare",
-      "Measure the lost area from a distortion"
+      "Espelhar a área para os produtores",
+      "Somar as duas para obter o bem-estar",
+      "Medir a área perdida por uma distorção"
     ]
   }
 ]

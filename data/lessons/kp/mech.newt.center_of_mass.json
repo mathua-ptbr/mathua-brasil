@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrete particle assemblies in one and two dimensions",
-    "section": "Discrete particle assemblies in one and two dimensions",
+    "label": "Conjuntos discretos de partículas em uma e duas dimensões",
+    "section": "Conjuntos discretos de partículas em uma e duas dimensões",
     "subgoals": [
-      "Compute X_cm and Y_cm for a finite collection of point masses in 1D or 2D",
-      "Find the missing position or mass required to place the center of mass at a target coordinate",
-      "Verify that the two-body center of mass lies closer to the heavier mass in inverse mass ratio"
+      "Calcular X_cm e Y_cm para uma coleção finita de massas pontuais em 1D ou 2D",
+      "Encontrar a posição ou a massa que falta para colocar o centro de massa em uma coordenada-alvo",
+      "Verificar que o centro de massa de dois corpos fica mais próximo da massa maior, na razão inversa das massas"
     ]
   },
   {
-    "label": "Continuous rods and composite bodies with cutouts",
-    "section": "Continuous rods and composite bodies with cutouts",
+    "label": "Hastes contínuas e corpos compostos com recortes",
+    "section": "Hastes contínuas e corpos compostos com recortes",
     "subgoals": [
-      "Integrate linear density lambda(x) to compute mass and center of mass of a nonuniform rod",
-      "Locate the center of mass of a composite plate by combining sub-shape centers of mass",
-      "Apply negative-mass superposition to find the center of mass of a uniform plate with a cutout"
+      "Integrar a densidade linear lambda(x) para calcular a massa e o centro de massa de uma haste não uniforme",
+      "Localizar o centro de massa de uma placa composta combinando os centros de massa das subformas",
+      "Aplicar a superposição com massa negativa para encontrar o centro de massa de uma placa uniforme com um recorte"
     ]
   },
   {
-    "label": "Center-of-mass velocity and internal-shift invariance",
-    "section": "Center-of-mass velocity and internal-shift invariance",
+    "label": "Velocidade do centro de massa e invariância sob deslocamentos internos",
+    "section": "Velocidade do centro de massa e invariância sob deslocamentos internos",
     "subgoals": [
-      "Calculate center-of-mass velocity V_cm from individual particle masses and velocities",
-      "Use Delta R_cm = 0 to find recoil displacement when a person walks across a frictionless boat",
-      "Distinguish center of mass from center of gravity in uniform versus nonuniform fields"
+      "Calcular a velocidade do centro de massa V_cm a partir das massas e velocidades das partículas individuais",
+      "Usar Delta R_cm = 0 para encontrar o deslocamento de recuo quando uma pessoa caminha sobre um barco sem atrito",
+      "Distinguir centro de massa de centro de gravidade em campos uniformes e não uniformes"
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# Cholesky Factorization
+# Fatoração de Cholesky
 
-## Symmetric Positive Definite Matrices
+## Matrizes Simétricas Definidas Positivas
 
-A symmetric matrix is positive definite when every nonzero vector v satisfies v^T A v > 0. This condition guarantees that all eigenvalues are positive and that the matrix has a square-root factor with real entries.
+Uma matriz simétrica é definida positiva quando todo vetor não nulo v satisfaz v^T A v > 0. Essa condição garante que todos os autovalores são positivos e que a matriz possui um fator de raiz quadrada com entradas reais.
 
-Positive definiteness is what makes the Cholesky factorization reliable. Gaussian elimination can still be applied, but the special structure lets us halve the work and avoid searching for pivots.
+A definitude positiva é o que torna a fatoração de Cholesky confiável. A eliminação de Gauss ainda pode ser aplicada, mas a estrutura especial nos permite reduzir o trabalho pela metade e evitar a busca por pivôs.
 
-In practice a matrix is often positive definite because it is a Gram matrix or a covariance matrix. Those constructions make the quadratic form a sum of squares, which is positive unless the vector is zero.
+Na prática, uma matriz frequentemente é definida positiva porque é uma matriz de Gram ou uma matriz de covariância. Essas construções fazem com que a forma quadrática seja uma soma de quadrados, que é positiva a menos que o vetor seja nulo.
 
-## The Cholesky Factor
+## O Fator de Cholesky
 
-The factorization writes A = L L^T with L lower triangular and positive diagonal entries. For a two by two matrix the first diagonal entry is the square root of a, and the off-diagonal entry is b divided by that root.
+A fatoração escreve A = L L^T com L triangular inferior e entradas diagonais positivas. Para uma matriz dois por dois, a primeira entrada diagonal é a raiz quadrada de a, e a entrada fora da diagonal é b dividido por essa raiz.
 
-The remaining diagonal entry is the square root of c minus the square of the off-diagonal factor. Every quantity under a square root is positive when A is positive definite, so the algorithm needs no special pivot strategy.
+A entrada diagonal restante é a raiz quadrada de c menos o quadrado do fator fora da diagonal. Toda quantidade sob uma raiz quadrada é positiva quando A é definida positiva, de modo que o algoritmo não precisa de nenhuma estratégia especial de pivô.
 
-Because only one triangle is stored, the method uses about half the memory and half the arithmetic of a general LU factorization. The factor is unique once the diagonal is required to be positive.
+Como apenas um triângulo é armazenado, o método usa cerca da metade da memória e da metade da aritmética de uma fatoração LU geral. O fator é único uma vez que se exige que a diagonal seja positiva.
 
-## Solving with the Factor
+## Resolvendo com o Fator
 
-A linear system is solved in two triangular passes. First solve L y = b by forward substitution, then solve L^T x = y by back substitution.
+Um sistema linear é resolvido em duas passagens triangulares. Primeiro resolve-se L y = b por substituição direta, depois resolve-se L^T x = y por substituição regressiva.
 
-Each pass costs O(n^2) operations, so the factorization dominates the total cost. Reusing the factor is therefore valuable when several right-hand sides share the same matrix.
+Cada passagem custa O(n^2) operações, de modo que a fatoração domina o custo total. Reutilizar o fator é, portanto, valioso quando vários lados direitos compartilham a mesma matriz.
 
-The same factor also gives a cheap determinant, the product of the squared diagonal entries, and a test for positive definiteness. If a diagonal entry fails to be positive, the matrix is not positive definite.
+O mesmo fator também fornece um determinante barato, o produto dos quadrados das entradas diagonais, e um teste para a definitude positiva. Se uma entrada diagonal não for positiva, a matriz não é definida positiva.

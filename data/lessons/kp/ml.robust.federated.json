@@ -1,29 +1,29 @@
 [
   {
-    "label": "The round",
-    "section": "The round",
+    "label": "A rodada",
+    "section": "A rodada",
     "subgoals": [
-      "Select clients",
-      "Send the model",
-      "Collect the updates"
+      "Selecionar os clientes",
+      "Enviar o modelo",
+      "Coletar as atualizações"
     ]
   },
   {
-    "label": "Averaging",
-    "section": "Averaging",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Weight by samples",
-      "Average the updates",
-      "Compare with pooling"
+      "Ponderar pelas amostras",
+      "Calcular a média das atualizações",
+      "Comparar com o agrupamento"
     ]
   },
   {
-    "label": "The heterogeneity",
-    "section": "The heterogeneity",
+    "label": "A heterogeneidade",
+    "section": "A heterogeneidade",
     "subgoals": [
-      "Measure the disagreement",
-      "Slow the convergence",
-      "Correct with control variates"
+      "Medir a discordância",
+      "Desacelerar a convergência",
+      "Corrigir com variáveis de controle"
     ]
   }
 ]

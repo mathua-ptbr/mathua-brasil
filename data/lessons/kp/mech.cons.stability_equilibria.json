@@ -1,29 +1,29 @@
 [
   {
-    "label": "Locating equilibria from force zeros",
-    "section": "Locating equilibria from force zeros",
+    "label": "Localizar equilíbrios a partir dos zeros da força",
+    "section": "Localização dos equilíbrios a partir dos zeros da força",
     "subgoals": [
-      "Solve U'(x) = 0 to identify all equilibrium coordinates of a 1D potential",
-      "Compute the potential barrier height Delta U between a stable minimum and adjacent maximum",
-      "Determine the minimum launch speed from a well bottom required to clear a potential barrier"
+      "Resolver U'(x) = 0 para identificar todas as coordenadas de equilíbrio de um potencial unidimensional",
+      "Calcular a altura da barreira de potencial Delta U entre um mínimo estável e o máximo adjacente",
+      "Determinar a velocidade mínima de lançamento a partir do fundo de um poço necessária para transpor uma barreira de potencial"
     ]
   },
   {
-    "label": "Second-derivative stability test and escape barriers",
-    "section": "Second-derivative stability test and escape barriers",
+    "label": "Teste de estabilidade pela segunda derivada e barreiras de escape",
+    "section": "Teste de estabilidade pela segunda derivada e barreiras de escape",
     "subgoals": [
-      "Evaluate U''(x_0) to classify an equilibrium as stable, unstable or degenerate",
-      "Compute the effective stiffness k_eff = U''(x_0) in N/m at a local potential minimum",
-      "Analyze higher-order stability when U''(x_0) = 0 such as cubic inflection versus quartic well"
+      "Calcular U''(x_0) para classificar um equilíbrio como estável, instável ou degenerado",
+      "Calcular a rigidez efetiva k_eff = U''(x_0) em N/m em um mínimo local do potencial",
+      "Analisar a estabilidade de ordem superior quando U''(x_0) = 0, como inflexão cúbica versus poço quártico"
     ]
   },
   {
-    "label": "Small-oscillation angular frequency near a minimum",
-    "section": "Small-oscillation angular frequency near a minimum",
+    "label": "Frequência angular de pequenas oscilações próximo a um mínimo",
+    "section": "Frequência angular de pequenas oscilações perto de um mínimo",
     "subgoals": [
-      "Calculate small-oscillation angular frequency omega = sqrt(U''(x_0)/m) around a stable equilibrium",
-      "Determine small-oscillation period T = 2 pi / omega from potential curvature and mass",
-      "State the small-amplitude validity condition for neglecting cubic and higher potential terms"
+      "Calcular a frequência angular de pequenas oscilações omega = sqrt(U''(x_0)/m) em torno de um equilíbrio estável",
+      "Determinar o período de pequenas oscilações T = 2 pi / omega a partir da curvatura do potencial e da massa",
+      "Enunciar a condição de validade de pequenas amplitudes para desprezar os termos cúbicos e de ordem superior do potencial"
     ]
   }
 ]

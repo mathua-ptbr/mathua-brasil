@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fully faithful Yoneda embedding on hom-sets",
-    "section": "Fully faithful Yoneda embedding on hom-sets",
+    "label": "Imersão de Yoneda plenamente fiel em hom-conjuntos",
+    "section": "Imersão de Yoneda plenamente fiel em hom-conjuntos",
     "subgoals": [
-      "State the definition and hypotheses in fully faithful yoneda embedding on hom-sets",
-      "Compute the finite count or construction in fully faithful yoneda embedding on hom-sets",
-      "Test a boundary case or counterexample for fully faithful yoneda embedding on hom-sets"
+      "Enunciar a definição e as hipóteses em imersão de Yoneda plenamente fiel em hom-conjuntos",
+      "Calcular a contagem finita ou a construção em imersão de Yoneda plenamente fiel em hom-conjuntos",
+      "Testar um caso limite ou contraexemplo para imersão de Yoneda plenamente fiel em hom-conjuntos"
     ]
   },
   {
-    "label": "Fully faithful functors between discrete categories",
-    "section": "Fully faithful functors between discrete categories",
+    "label": "Funtores plenamente fiéis entre categorias discretas",
+    "section": "Funtors plenamente fiéis entre categorias discretas",
     "subgoals": [
-      "State the definition and hypotheses in fully faithful functors between discrete categories",
-      "Compute the finite count or construction in fully faithful functors between discrete categories",
-      "Test a boundary case or counterexample for fully faithful functors between discrete categories"
+      "Enunciar a definição e as hipóteses em funtores plenamente fiéis entre categorias discretas",
+      "Calcular a contagem finita ou a construção em funtores plenamente fiéis entre categorias discretas",
+      "Testar um caso limite ou contraexemplo para funtores plenamente fiéis entre categorias discretas"
     ]
   },
   {
-    "label": "Fully faithful functors between groups",
-    "section": "Fully faithful functors between groups",
+    "label": "Funtores plenamente fiéis entre grupos",
+    "section": "Funtors plenamente fiéis entre grupos",
     "subgoals": [
-      "State the definition and hypotheses in fully faithful functors between groups",
-      "Compute the finite count or construction in fully faithful functors between groups",
-      "Test a boundary case or counterexample for fully faithful functors between groups"
+      "Enunciar a definição e as hipóteses em funtores plenamente fiéis entre grupos",
+      "Calcular a contagem finita ou a construção em funtores plenamente fiéis entre grupos",
+      "Testar um caso limite ou contraexemplo para funtores plenamente fiéis entre grupos"
     ]
   }
 ]

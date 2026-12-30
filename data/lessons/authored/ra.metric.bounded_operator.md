@@ -1,19 +1,19 @@
-# Bounded linear operators
+# Operadores lineares limitados
 
-A bounded linear operator maps bounded sets to bounded sets. Its operator norm is the smallest constant that bounds the ratio of output to input.
+Um operador linear limitado leva conjuntos limitados em conjuntos limitados. Sua norma de operador é a menor constante que limita a razão entre a saída e a entrada.
 
-## Operator norm
+## Norma de operador
 
-For a diagonal operator, the operator norm is the largest absolute diagonal entry. The operator stretches each coordinate independently. The maximum stretch is the norm.
+Para um operador diagonal, a norma de operador é a maior entrada diagonal em valor absoluto. O operador estica cada coordenada independentemente. O esticamento máximo é a norma.
 
-## Boundedness test
+## Teste de limitação
 
-Every finite matrix defines a bounded operator. The finite-dimensional unit ball is compact. A linear map on a finite-dimensional space is automatically bounded.
+Toda matriz finita define um operador limitado. A bola unitária de dimensão finita é compacta. Uma aplicação linear em um espaço de dimensão finita é automaticamente limitada.
 
-## Matrix example
+## Exemplo com matriz
 
-Apply the operator to a vector by multiplying each component by its diagonal entry. The output components are the stretched inputs. The first component is the product of the first diagonal entry and the first input.
+Aplique o operador a um vetor multiplicando cada componente pela sua entrada diagonal. As componentes da saída são as entradas esticadas. A primeira componente é o produto da primeira entrada diagonal pela primeira entrada.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lagrangian saddle",
-    "section": "The Lagrangian as a saddle function",
+    "label": "Ponto de sela lagrangiano",
+    "section": "A lagrangiana como função de sela",
     "subgoals": [
-      "Keep convexity in the primal block",
-      "Keep affinity in the multipliers",
-      "Name the convex-concave structure"
+      "Manter a convexidade no bloco primal",
+      "Manter a afinidade nos multiplicadores",
+      "Nomear a estrutura convexa-côncava"
     ]
   },
   {
-    "label": "Recovering the optimum",
-    "section": "Recovering the optimum",
+    "label": "Recuperando o ótimo",
+    "section": "Recuperando o ótimo",
     "subgoals": [
-      "Read the primal coordinate",
-      "Read the dual certificate",
-      "Read complementary slackness"
+      "Ler a coordenada primal",
+      "Ler o certificado dual",
+      "Ler a folga complementar"
     ]
   },
   {
-    "label": "Why it helps",
-    "section": "Why the reformulation helps",
+    "label": "Por que isso ajuda",
+    "section": "Por que a reformulação ajuda",
     "subgoals": [
-      "Move the constraint into an update",
-      "Avoid an inner solve",
-      "Accept a two-timescale dynamic"
+      "Mover a restrição para uma atualização",
+      "Evitar uma resolução interna",
+      "Aceitar uma dinâmica de duas escalas de tempo"
     ]
   }
 ]

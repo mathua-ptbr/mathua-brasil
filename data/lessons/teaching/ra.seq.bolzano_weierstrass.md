@@ -1,15 +1,15 @@
-# The Bolzano-Weierstrass Theorem
+# O Teorema de Bolzano-Weierstrass
 
-**Bolzano-Weierstrass theorem:** every bounded sequence of real numbers has a convergent subsequence.
+**Teorema de Bolzano-Weierstrass:** toda sequência limitada de números reais tem uma subsequência convergente.
 
-## Statement and sharpness
+## Enunciado e precisão
 
-Every bounded real sequence has a convergent subsequence. The conclusion is a subsequential limit, not a limit of the whole sequence, so the theorem applies to wildly oscillating bounded sequences as well. Boundedness is essential: an unbounded sequence can escape every bounded region, and no subsequence of such an escape need converge. The theorem is one of the equivalent faces of completeness and is often taken as the bridge between the order picture and the topological picture of the real line.
+Toda sequência real limitada tem uma subsequência convergente. A conclusão é um limite de subsequência, não o limite da sequência inteira, de modo que o teorema se aplica também a sequências limitadas que oscilam de forma selvagem. A limitação é essencial: uma sequência ilimitada pode escapar de toda região limitada, e nenhuma subsequência de tal escape precisa convergir. O teorema é uma das faces equivalentes da completude e costuma ser tomado como a ponte entre o quadro da ordem e o quadro topológico da reta real.
 
-## Proof by bisection
+## Demonstração por bissecção
 
-If some value occurs infinitely often, the constant subsequence at that value converges and there is nothing to prove. Otherwise bisect a bounded interval that contains infinitely many terms and keep a half that still contains infinitely many. Repeating gives nested closed bounded intervals whose lengths halve each time. By the nested interval property they have a common point, and choosing one term from each interval produces a subsequence converging to it. The proof is the bisection method of the nested interval lesson in action.
+Se algum valor ocorre infinitas vezes, a subsequência constante nesse valor converge e não há nada a demonstrar. Caso contrário, bissecione um intervalo limitado que contenha infinitos termos e conserve uma metade que ainda contenha infinitos. Repetindo, obtêm-se intervalos fechados e limitados encaixados cujos comprimentos se reduzem à metade a cada passo. Pela propriedade dos intervalos encaixados, eles têm um ponto em comum, e escolher um termo de cada intervalo produz uma subsequência que converge para esse ponto. A demonstração é o método da bissecção da aula sobre intervalos encaixados em ação.
 
-## The metric form
+## A forma métrica
 
-In a metric space the analogue is that every sequence in a compact space has a convergent subsequence, and a space with that property is called sequentially compact. For subsets of the real line the compact sets are exactly the closed bounded ones, so Bolzano-Weierstrass is the statement that a closed bounded set is sequentially compact. Recognising the theorem this way lets it be used in any metric space, not only on the line, and it is the form used to prove compactness criteria later in the subject.
+Em um espaço métrico, o análogo é que toda sequência em um espaço compacto tem uma subsequência convergente, e um espaço com essa propriedade é chamado de sequencialmente compacto. Para subconjuntos da reta real, os conjuntos compactos são exatamente os fechados e limitados, de modo que Bolzano-Weierstrass é o enunciado de que um conjunto fechado e limitado é sequencialmente compacto. Reconhecer o teorema dessa maneira permite usá-lo em qualquer espaço métrico, não apenas na reta, e é a forma usada para demonstrar critérios de compacidade mais adiante no assunto.

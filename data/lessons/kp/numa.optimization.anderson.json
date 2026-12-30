@@ -1,29 +1,29 @@
 [
   {
-    "label": "The history",
-    "section": "The history",
+    "label": "O histórico",
+    "section": "O histórico",
     "subgoals": [
-      "Count stored residuals",
-      "Size the least-squares problem",
-      "Place the depth in the cost"
+      "Contar os resíduos armazenados",
+      "Dimensionar o problema de mínimos quadrados",
+      "Posicionar a profundidade no custo"
     ]
   },
   {
-    "label": "The mixing step",
-    "section": "The mixing step",
+    "label": "O passo de mistura",
+    "section": "O passo de mistura",
     "subgoals": [
-      "Weigh the correction",
-      "Read the damping factor",
-      "Recover plain iteration"
+      "Ponderar a correção",
+      "Ler o fator de amortecimento",
+      "Recuperar a iteração simples"
     ]
   },
   {
-    "label": "The saving",
-    "section": "The saving",
+    "label": "A economia",
+    "section": "A economia",
     "subgoals": [
-      "Count the steps saved",
-      "Compare with plain iteration",
-      "Keep the convergence rate"
+      "Contar os passos economizados",
+      "Comparar com a iteração simples",
+      "Manter a taxa de convergência"
     ]
   }
 ]

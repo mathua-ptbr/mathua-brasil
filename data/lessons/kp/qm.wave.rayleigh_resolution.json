@@ -1,29 +1,29 @@
 [
   {
-    "label": "Airy disk and circular diffraction rings",
-    "section": "Airy disk and circular diffraction rings",
+    "label": "Disco de Airy e anéis de difração circulares",
+    "section": "Disco de Airy e anéis de difração circulares",
     "subgoals": [
-      "Compute Airy disk angular radius theta_1 = 1.22 lambda / D and central spot diameter 2.44 lambda f / D on a focal plane",
-      "Contrast the circular Bessel zero factor 1.22 with the rectangular single-slit factor 1.00",
-      "Determine how changing aperture diameter D or wavelength lambda scales Airy disk size"
+      "Calcular o raio angular do disco de Airy theta_1 = 1,22 lambda / D e o diâmetro da mancha central 2,44 lambda f / D em um plano focal",
+      "Contrastar o fator circular 1,22 do zero da função de Bessel com o fator retangular 1,00 da fenda única",
+      "Determinar como a variação do diâmetro da abertura D ou do comprimento de onda lambda escala o tamanho do disco de Airy"
     ]
   },
   {
-    "label": "Rayleigh angular resolution limit",
-    "section": "Rayleigh angular resolution limit",
+    "label": "Limite de resolução angular de Rayleigh",
+    "section": "Limite de resolução angular de Rayleigh",
     "subgoals": [
-      "Calculate minimum resolvable angular separation theta_min = 1.22 lambda / D in radians or microradians",
-      "Compute minimum resolvable linear separation s_min = 1.22 lambda L / D at target distance L",
-      "Determine minimum telescope or pupil diameter required to resolve two objects at a given range"
+      "Calcular a separação angular mínima resolvível theta_min = 1,22 lambda / D em radianos ou microrradianos",
+      "Calcular a separação linear mínima resolvível s_min = 1,22 lambda L / D à distância L do alvo",
+      "Determinar o diâmetro mínimo de telescópio ou pupila necessário para resolver dois objetos a uma dada distância"
     ]
   },
   {
-    "label": "Microscope numerical aperture and Abbe limit",
-    "section": "Microscope numerical aperture and Abbe limit",
+    "label": "Abertura numérica do microscópio e limite de Abbe",
+    "section": "Abertura numérica do microscópio e limite de Abbe",
     "subgoals": [
-      "Calculate numerical aperture NA = n sin(alpha) for air and oil-immersion microscope objectives",
-      "Compute minimum resolvable specimen spacing d_min = 0.61 lambda / NA",
-      "Determine the resolution gain achieved by increasing immersion index n or shortening illumination wavelength"
+      "Calcular a abertura numérica NA = n sin(alpha) para objetivas de microscópio a ar e com imersão em óleo",
+      "Calcular o espaçamento mínimo resolvível da amostra d_min = 0,61 lambda / NA",
+      "Determinar o ganho de resolução obtido ao aumentar o índice de imersão n ou encurtar o comprimento de onda da iluminação"
     ]
   }
 ]

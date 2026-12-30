@@ -1,29 +1,29 @@
 [
   {
-    "label": "Directed sets",
-    "section": "Directed sets",
+    "label": "Conjuntos dirigidos",
+    "section": "Conjuntos dirigidos",
     "subgoals": [
-      "State the relation for nets and convergence",
-      "Identify the quantities in the directed sets step",
-      "Carry out the directed sets computation"
+      "Enunciar a relação para redes e convergência",
+      "Identificar as quantidades na etapa de conjuntos dirigidos",
+      "Executar o cálculo de conjuntos dirigidos"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "State the relation for nets and convergence",
-      "Identify the quantities in the convergence step",
-      "Carry out the convergence computation"
+      "Enunciar a relação para redes e convergência",
+      "Identificar as quantidades na etapa de convergência",
+      "Executar o cálculo de convergência"
     ]
   },
   {
-    "label": "Cluster points",
-    "section": "Cluster points",
+    "label": "Pontos de aglomeração",
+    "section": "Pontos de acumulação",
     "subgoals": [
-      "State the relation for nets and convergence",
-      "Identify the quantities in the cluster points step",
-      "Carry out the cluster points computation"
+      "Enunciar a relação para redes e convergência",
+      "Identificar as quantidades na etapa de pontos de aglomeração",
+      "Executar o cálculo de pontos de aglomeração"
     ]
   }
 ]

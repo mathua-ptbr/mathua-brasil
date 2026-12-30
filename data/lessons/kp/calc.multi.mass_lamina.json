@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density times area",
-    "section": "Density times area",
+    "label": "Densidade vezes área",
+    "section": "Densidade vezes área",
     "subgoals": [
-      "Multiply density by area",
-      "Check the units",
-      "Recognise when no integral is needed"
+      "Multiplicar a densidade pela área",
+      "Verificar as unidades",
+      "Reconhecer quando nenhuma integral é necessária"
     ]
   },
   {
-    "label": "When the density varies",
-    "section": "When the density varies",
+    "label": "Quando a densidade varia",
+    "section": "Quando a densidade varia",
     "subgoals": [
-      "Write the double integral",
-      "Read it as a sum of pieces",
-      "Say what the integral generalises"
+      "Escrever a integral dupla",
+      "Lê-la como uma soma de pedaços",
+      "Dizer o que a integral generaliza"
     ]
   },
   {
-    "label": "Reading the units",
-    "section": "Reading the units",
+    "label": "Lendo as unidades",
+    "section": "Lendo as unidades",
     "subgoals": [
-      "Check an area integral",
-      "Check a length integral",
-      "Catch a wrong measure"
+      "Verificar uma integral de área",
+      "Verificar uma integral de comprimento",
+      "Detectar uma medida errada"
     ]
   }
 ]

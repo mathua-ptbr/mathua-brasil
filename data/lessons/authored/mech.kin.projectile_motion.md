@@ -1,48 +1,48 @@
-# Projectile motion in uniform gravity
+# Movimento de projéteis em gravidade uniforme
 
-Tossing a stone across a field traces a graceful symmetric arch because gravity pulls purely downward while no horizontal force acts once the stone leaves your hand. Projectile motion illustrates the superposition principle of kinematics: two-dimensional motion under a constant vertical gravitational field decouples completely into constant-velocity horizontal motion and constant-acceleration vertical motion sharing the same time parameter. This idealization accurately predicts trajectories of dense, slow-moving projectiles over short ranges where air resistance, Earth's curvature and planetary rotation are negligible.
+Arremessar uma pedra através de um campo traça um arco simétrico e gracioso porque a gravidade puxa puramente para baixo, enquanto nenhuma força horizontal atua depois que a pedra deixa sua mão. O movimento de projéteis ilustra o princípio da superposição da cinemática: o movimento bidimensional sob um campo gravitacional vertical constante se decompõe completamente em movimento horizontal de velocidade constante e movimento vertical de aceleração constante, compartilhando o mesmo parâmetro de tempo. Essa idealização prevê com precisão as trajetórias de projéteis densos e lentos em curtas distâncias, onde a resistência do ar, a curvatura da Terra e a rotação planetária são desprezíveis.
 
-## Definition
+## Definição
 
-Choose a Cartesian coordinate system with horizontal axis $x$ along the launch azimuth and vertical axis $y$ pointing upward, origin at the launch point $(x_0, y_0) = (0, 0)$ unless an initial elevation $h$ is stated. A projectile launches at $t = 0$ with initial speed $v_0$ ($\text{m/s}$, dimension $[L][T]^{-1}$) at elevation angle $\theta$ above the horizontal ($0 \le \theta \le \pi/2$). The constant gravitational acceleration is $\mathbf{g} = -g\hat{\mathbf{j}}$ with $g > 0$ ($\text{m/s}^2$, dimension $[L][T]^{-2}$). The initial velocity components are $v_{0x} = v_0\cos\theta$ and $v_{0y} = v_0\sin\theta$.
+Escolha um sistema de coordenadas cartesianas com eixo horizontal $x$ ao longo do azimute de lançamento e eixo vertical $y$ apontando para cima, com origem no ponto de lançamento $(x_0, y_0) = (0, 0)$, a menos que uma elevação inicial $h$ seja indicada. Um projétil é lançado em $t = 0$ com velocidade inicial $v_0$ ($\text{m/s}$, dimensão $[L][T]^{-1}$) a um ângulo de elevação $\theta$ acima da horizontal ($0 \le \theta \le \pi/2$). A aceleração gravitacional constante é $\mathbf{g} = -g\hat{\mathbf{j}}$ com $g > 0$ ($\text{m/s}^2$, dimensão $[L][T]^{-2}$). As componentes da velocidade inicial são $v_{0x} = v_0\cos\theta$ e $v_{0y} = v_0\sin\theta$.
 
-## Independent horizontal and vertical components
+## Componentes horizontal e vertical independentes
 
-Because $a_x = 0$ and $a_y = -g$, the two coordinate equations evolve independently:
+Como $a_x = 0$ e $a_y = -g$, as duas equações de coordenadas evoluem independentemente:
 $$x(t) = (v_0\cos\theta)t, \qquad y(t) = y_0 + (v_0\sin\theta)t - \frac{1}{2}gt^2.$$
-The velocity components are $v_x(t) = v_0\cos\theta$ (constant throughout flight) and $v_y(t) = v_0\sin\theta - gt$. At the highest point (apex), $v_y = 0$, while $v_x$ remains $v_0\cos\theta$.
+As componentes da velocidade são $v_x(t) = v_0\cos\theta$ (constante durante todo o voo) e $v_y(t) = v_0\sin\theta - gt$. No ponto mais alto (ápice), $v_y = 0$, enquanto $v_x$ permanece $v_0\cos\theta$.
 
-## Flight time, apex height and horizontal range
+## Tempo de voo, altura do ápice e alcance horizontal
 
-On level ground ($y_0 = 0$), the projectile reaches its apex at $t_{\text{apex}} = (v_0\sin\theta)/g$ with maximum height
+Em terreno plano ($y_0 = 0$), o projétil atinge seu ápice em $t_{\text{ápice}} = (v_0\sin\theta)/g$ com altura máxima
 $$H = \frac{v_0^2\sin^2\theta}{2g}.$$
-Returning to $y = 0$ takes total flight time $T = 2t_{\text{apex}} = (2v_0\sin\theta)/g$. Multiplying $T$ by the constant horizontal speed gives the level-ground horizontal range:
+Retornar a $y = 0$ leva um tempo total de voo $T = 2t_{\text{ápice}} = (2v_0\sin\theta)/g$. Multiplicando $T$ pela velocidade horizontal constante, obtém-se o alcance horizontal em terreno plano:
 $$R = v_{0x}T = \frac{v_0^2\sin(2\theta)}{g}.$$
 
-## Parabolic trajectory equation
+## Equação da trajetória parabólica
 
-Eliminating $t = x / (v_0\cos\theta)$ from $y(t)$ yields the spatial path for $y_0 = 0$:
+Eliminando $t = x / (v_0\cos\theta)$ de $y(t)$, obtém-se a trajetória espacial para $y_0 = 0$:
 $$y(x) = x\tan\theta - \frac{g}{2v_0^2\cos^2\theta}x^2.$$
-This quadratic in $x$ proves that every ideal projectile trajectory in uniform gravity is a downward-opening parabola, and it directly gives the projectile's height at any target horizontal distance $x$.
+Essa expressão quadrática em $x$ prova que toda trajetória ideal de projétil em gravidade uniforme é uma parábola com concavidade voltada para baixo, e fornece diretamente a altura do projétil em qualquer distância horizontal $x$ do alvo.
 
-## Derivation
+## Dedução
 
-Start from Newton's kinematic description $\ddot{x} = 0$ and $\ddot{y} = -g$ with initial data $x(0) = 0$, $y(0) = 0$, $\dot{x}(0) = v_0\cos\theta$ and $\dot{y}(0) = v_0\sin\theta$. Integrating once gives $\dot{x}(t) = v_0\cos\theta$ and $\dot{y}(t) = v_0\sin\theta - gt$. Integrating again yields $x(t) = v_0 t\cos\theta$ and $y(t) = v_0 t\sin\theta - \frac{1}{2}gt^2$. Setting $y(T) = 0$ for $T > 0$ gives $T(v_0\sin\theta - \frac{1}{2}gT) = 0$, hence $T = 2v_0\sin\theta / g$. Substituting $T$ into $x(T)$ and applying $2\sin\theta\cos\theta = \sin(2\theta)$ produces $R = v_0^2\sin(2\theta)/g$.
+Comece pela descrição cinemática de Newton $\ddot{x} = 0$ e $\ddot{y} = -g$ com dados iniciais $x(0) = 0$, $y(0) = 0$, $\dot{x}(0) = v_0\cos\theta$ e $\dot{y}(0) = v_0\sin\theta$. Integrando uma vez, obtém-se $\dot{x}(t) = v_0\cos\theta$ e $\dot{y}(t) = v_0\sin\theta - gt$. Integrando novamente, obtém-se $x(t) = v_0 t\cos\theta$ e $y(t) = v_0 t\sin\theta - \frac{1}{2}gt^2$. Fazendo $y(T) = 0$ para $T > 0$, obtém-se $T(v_0\sin\theta - \frac{1}{2}gT) = 0$, logo $T = 2v_0\sin\theta / g$. Substituindo $T$ em $x(T)$ e aplicando $2\sin\theta\cos\theta = \sin(2\theta)$, obtém-se $R = v_0^2\sin(2\theta)/g$.
 
-## Worked example
+## Exemplo resolvido
 
-A launch ramp fires a steel sphere from level ground with components $v_{0x} = 15\text{ m/s}$ and $v_{0y} = 20\text{ m/s}$ in uniform gravity $g = 10\text{ m/s}^2$. Find the maximum height, total flight time and horizontal range.
+Uma rampa de lançamento dispara uma esfera de aço do solo plano com componentes $v_{0x} = 15\text{ m/s}$ e $v_{0y} = 20\text{ m/s}$ em gravidade uniforme $g = 10\text{ m/s}^2$. Encontre a altura máxima, o tempo total de voo e o alcance horizontal.
 
-The apex occurs when $v_y = 0$: $t_{\text{apex}} = v_{0y}/g = 20 / 10 = 2\text{ s}$. Maximum height is $H = v_{0y}^2/(2g) = 400 / 20 = 20\text{ m}$. On level ground, the total flight time is $T = 2t_{\text{apex}} = 4\text{ s}$. The horizontal range is $R = v_{0x}T = (15\text{ m/s})(4\text{ s}) = 60\text{ m}$. Check via $R = 2v_{0x}v_{0y}/g = 2(15)(20)/10 = 60\text{ m}$. Dimensional check: $(\text{m/s})^2/(\text{m/s}^2) = \text{m}$.
+O ápice ocorre quando $v_y = 0$: $t_{\text{ápice}} = v_{0y}/g = 20 / 10 = 2\text{ s}$. A altura máxima é $H = v_{0y}^2/(2g) = 400 / 20 = 20\text{ m}$. Em terreno plano, o tempo total de voo é $T = 2t_{\text{ápice}} = 4\text{ s}$. O alcance horizontal é $R = v_{0x}T = (15\text{ m/s})(4\text{ s}) = 60\text{ m}$. Verifique por $R = 2v_{0x}v_{0y}/g = 2(15)(20)/10 = 60\text{ m}$. Verificação dimensional: $(\text{m/s})^2/(\text{m/s}^2) = \text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-At $\theta = 0$ (horizontal launch from $y_0 = 0$), $T = 0$ and $R = 0$; at $\theta = \pi/2$ (straight up), $R = 0$ and $H = v_0^2/(2g)$. Range peaks at $\theta = \pi/4$ where $\sin(2\theta) = 1$ and complementary angles $\theta$ and $\pi/2 - \theta$ produce identical level-ground ranges. For elevated launches ($y_0 > 0$), $R = v_0^2\sin(2\theta)/g$ no longer holds and the optimal angle drops below $45^\circ$. Aerodynamic drag breaks trajectory symmetry, shortening the descent leg and reducing both $H$ and $R$.
+Em $\theta = 0$ (lançamento horizontal de $y_0 = 0$), $T = 0$ e $R = 0$; em $\theta = \pi/2$ (verticalmente para cima), $R = 0$ e $H = v_0^2/(2g)$. O alcance é máximo em $\theta = \pi/4$, onde $\sin(2\theta) = 1$, e ângulos complementares $\theta$ e $\pi/2 - \theta$ produzem alcances idênticos em terreno plano. Para lançamentos elevados ($y_0 > 0$), $R = v_0^2\sin(2\theta)/g$ deixa de valer e o ângulo ótimo cai abaixo de $45^\circ$. A resistência aerodinâmica quebra a simetria da trajetória, encurtando o trecho de descida e reduzindo tanto $H$ quanto $R$.
 
-### Common mistake
+### Erro comum
 
-Learners frequently apply $R = v_0^2\sin(2\theta)/g$ when a projectile launches from a cliff of height $h > 0$ onto lower ground. That formula requires $y_{\text{final}} = y_{\text{initial}}$. For an elevated launch, always solve $y_0 + v_{0y}T - \frac{1}{2}gT^2 = 0$ for the positive root $T$ before computing $x(T) = v_{0x}T$.
+Os estudantes frequentemente aplicam $R = v_0^2\sin(2\theta)/g$ quando um projétil é lançado de um penhasco de altura $h > 0$ em direção a um terreno mais baixo. Essa fórmula exige $y_{\text{final}} = y_{\text{inicial}}$. Para um lançamento elevado, sempre resolva $y_0 + v_{0y}T - \frac{1}{2}gT^2 = 0$ para a raiz positiva $T$ antes de calcular $x(T) = v_{0x}T$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Acceleration and constant-acceleration kinematics and Vector addition and scalar multiplication. It provides physical preparation for Newton's second law and equation of motion and Linear and quadratic fluid drag.
+Esta aula se baseia em Aceleração e cinemática de aceleração constante e em Adição de vetores e multiplicação por escalar. Ela fornece preparação física para a Segunda lei de Newton e equação do movimento e para Arrasto de fluido linear e quadrático.

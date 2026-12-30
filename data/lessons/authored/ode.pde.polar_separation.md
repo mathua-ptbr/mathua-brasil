@@ -1,19 +1,19 @@
-# Separation in polar coordinates
+# Separação em coordenadas polares
 
-In a disk the Laplacian separates into a radial equation and an angular eigenvalue problem. The angular problem is periodic, so its eigenvalues are squares of integers.
+Em um disco, o laplaciano se separa em uma equação radial e um problema de autovalores angular. O problema angular é periódico, então seus autovalores são quadrados de números inteiros.
 
-## The Laplacian in polar form
+## O laplaciano na forma polar
 
-The radial part carries a first derivative divided by the radius and the angular part carries a second derivative divided by the radius squared. Multiplying by the radius squared clears the denominators.
+A parte radial carrega uma derivada primeira dividida pelo raio e a parte angular carrega uma derivada segunda dividida pelo raio ao quadrado. Multiplicando pelo raio ao quadrado, eliminam-se os denominadores.
 
-## The angular problem
+## O problema angular
 
-Separation produces a second-order equation for the angle with a negative separation constant. Periodicity over a full turn forces the constant to be a square of an integer.
+A separação produz uma equação de segunda ordem para o ângulo com uma constante de separação negativa. A periodicidade ao longo de uma volta completa força a constante a ser um quadrado de um número inteiro.
 
-## The radial solution
+## A solução radial
 
-The radial equation is equidimensional, so its solutions are powers of the radius. Regularity at the centre removes the negative power and leaves the positive one.
+A equação radial é equidimensional, então suas soluções são potências do raio. A regularidade no centro remove a potência negativa e deixa a positiva.
 
-To check your understanding, write the polar Laplacian, impose periodicity and write the radial equation.
+Para verificar seu entendimento, escreva o laplaciano em coordenadas polares, imponha a periodicidade e escreva a equação radial.
 
-Separation works because the disk has a symmetry, and the angular eigenvalues are quantised by that symmetry rather than by any boundary condition.
+A separação funciona porque o disco tem uma simetria, e os autovalores angulares são quantizados por essa simetria, e não por qualquer condição de contorno.

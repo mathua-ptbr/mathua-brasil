@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: doubling on y squared equals x cubed minus 2",
-    "section": "Worked: doubling on y squared equals x cubed minus 2",
+    "label": "Resolvido: duplicação em y ao quadrado igual a x ao cubo menos 2",
+    "section": "Resolvido: duplicação em y ao quadrado igual a x ao cubo menos 2",
     "subgoals": [
-      "Compute the tangent slope 27/10 at (3,5)",
-      "Solve for the new x-coordinate 129/100",
-      "Reflect to the new y-coordinate -383/1000"
+      "Calcular a inclinação da tangente 27/10 em (3,5)",
+      "Resolver para a nova coordenada x 129/100",
+      "Refletir para a nova coordenada y -383/1000"
     ]
   },
   {
-    "label": "Worked: Hasse count mod 5",
-    "section": "Worked: Hasse count mod 5",
+    "label": "Resolvido: contagem de Hasse módulo 5",
+    "section": "Resolvido: contagem de Hasse módulo 5",
     "subgoals": [
-      "Solve y-squared equals x-cubed plus 1 at each x",
-      "Tally 5 affine points plus infinity",
-      "Check the error against the Hasse bound"
+      "Resolver y ao quadrado igual a x ao cubo mais 1 em cada x",
+      "Contar 5 pontos afins mais o ponto no infinito",
+      "Verificar o erro em relação à cota de Hasse"
     ]
   },
   {
-    "label": "Worked: rank zero and BSD",
-    "section": "Worked: rank zero and BSD",
+    "label": "Resolvido: posto zero e BSD",
+    "section": "Resolvido: posto zero e a BSD",
     "subgoals": [
-      "List the four torsion points",
-      "Conclude the rank is 0",
-      "Match rank 0 to the nonzero L-value"
+      "Listar os quatro pontos de torção",
+      "Concluir que o posto é 0",
+      "Associar posto 0 ao valor L não nulo"
     ]
   }
 ]

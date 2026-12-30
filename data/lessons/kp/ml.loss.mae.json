@@ -1,29 +1,29 @@
 [
   {
-    "label": "The average absolute residual",
-    "section": "The average absolute residual",
+    "label": "O resíduo absoluto médio",
+    "section": "O resíduo absoluto médio",
     "subgoals": [
-      "Take absolute values of residuals",
-      "Sum and divide by the count",
-      "Read the result in target units"
+      "Tomar os valores absolutos dos resíduos",
+      "Somar e dividir pela contagem",
+      "Ler o resultado nas unidades do alvo"
     ]
   },
   {
-    "label": "Worked: MAE of four residuals",
-    "section": "Worked: MAE of four residuals",
+    "label": "Resolvido: MAE de quatro resíduos",
+    "section": "Resolvido: EAM de quatro resíduos",
     "subgoals": [
-      "List 1, -2, 3, 0",
-      "Sum the absolute values to 6",
-      "Divide by 4 for 1.5"
+      "Listar 1, -2, 3, 0",
+      "Somar os valores absolutos para obter 6",
+      "Dividir por 4 para obter 1,5"
     ]
   },
   {
-    "label": "When MAE beats MSE",
-    "section": "When MAE beats MSE",
+    "label": "Quando o MAE supera o MSE",
+    "section": "Quando o EAM supera o EQM",
     "subgoals": [
-      "Compare linear and squared growth",
-      "See one outlier dominate MSE",
-      "Accept the kink at zero"
+      "Comparar o crescimento linear e o quadrático",
+      "Ver um valor atípico dominar o MSE",
+      "Aceitar o ponto anguloso em zero"
     ]
   }
 ]

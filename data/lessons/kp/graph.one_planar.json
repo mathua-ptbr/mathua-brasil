@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Draw the graph",
-      "Count crossings per edge",
-      "Recover the planar case"
+      "Desenhar o grafo",
+      "Contar os cruzamentos por aresta",
+      "Recuperar o caso planar"
     ]
   },
   {
-    "label": "The edge bound",
-    "section": "The edge bound",
+    "label": "A cota para as arestas",
+    "section": "O limite de arestas",
     "subgoals": [
-      "Planarise the crossings",
-      "Bound the faces",
-      "Solve for the edges"
+      "Planarizar os cruzamentos",
+      "Limitar as faces",
+      "Resolver para as arestas"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Check \\(K_6\\)",
-      "Check \\(K_7\\)",
-      "Compare with the bound"
+      "Verificar \\(K_6\\)",
+      "Verificar \\(K_7\\)",
+      "Comparar com a cota"
     ]
   }
 ]

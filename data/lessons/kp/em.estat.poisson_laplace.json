@@ -1,29 +1,29 @@
 [
   {
-    "label": "Charge density from a polynomial potential via Poisson's equation",
-    "section": "Charge density from a polynomial potential via Poisson's equation",
+    "label": "Densidade de carga a partir de um potencial polinomial via equação de Poisson",
+    "section": "Densidade de carga a partir de um potencial polinomial via equação de Poisson",
     "subgoals": [
-      "Evaluate the Cartesian Laplacian of a multivariable polynomial potential",
-      "Apply Poisson's equation rho = -epsilon_0 laplacian(V) with the correct sign",
-      "Verify SI units connecting V/m^2 and C/m^3 through epsilon_0"
+      "Calcular o laplaciano cartesiano de um potencial polinomial de várias variáveis",
+      "Aplicar a equação de Poisson rho = -epsilon_0 laplaciano(V) com o sinal correto",
+      "Verificar as unidades do SI que conectam V/m^2 e C/m^3 por meio de epsilon_0"
     ]
   },
   {
-    "label": "One-dimensional Laplace solution between parallel plates",
-    "section": "One-dimensional Laplace solution between parallel plates",
+    "label": "Solução de Laplace unidimensional entre placas paralelas",
+    "section": "Solução unidimensional de Laplace entre placas paralelas",
     "subgoals": [
-      "Solve d^2V/dx^2 = 0 with two Dirichlet boundary voltages",
-      "Interpolate potential at an arbitrary interior plane between parallel electrodes",
-      "Relate the constant slope of V(x) to the uniform gap electric field"
+      "Resolver d^2V/dx^2 = 0 com duas tensões de contorno de Dirichlet",
+      "Interpolar o potencial em um plano interior arbitrário entre eletrodos paralelos",
+      "Relacionar a inclinação constante de V(x) ao campo elétrico uniforme no intervalo"
     ]
   },
   {
-    "label": "Harmonicity check and coefficient balancing in two dimensions",
-    "section": "Harmonicity check and coefficient balancing in two dimensions",
+    "label": "Verificação de harmonicidade e balanceamento de coeficientes em duas dimensões",
+    "section": "Verificação de harmonicidade e balanceamento de coeficientes em duas dimensões",
     "subgoals": [
-      "Impose laplacian(V) = 0 to constrain coefficients of a quadratic potential",
-      "Recognize why mixed xy terms do not contribute to the Cartesian Laplacian",
-      "Connect harmonicity to the absence of local potential extrema in charge-free space"
+      "Impor laplaciano(V) = 0 para restringir os coeficientes de um potencial quadrático",
+      "Reconhecer por que termos mistos xy não contribuem para o laplaciano cartesiano",
+      "Conectar a harmonicidade à ausência de extremos locais do potencial em região livre de carga"
     ]
   }
 ]

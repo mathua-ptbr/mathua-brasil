@@ -1,29 +1,29 @@
 [
   {
-    "label": "The L1 penalty",
-    "section": "The L1 penalty",
+    "label": "A penalidade L1",
+    "section": "A penalidade L1",
     "subgoals": [
-      "State the relation for lasso regression",
-      "Identify the quantities in the the l1 penalty step",
-      "Carry out the the l1 penalty computation"
+      "Enunciar a relação para a regressão lasso",
+      "Identificar as quantidades na etapa da penalidade L1",
+      "Realizar o cálculo da penalidade L1"
     ]
   },
   {
-    "label": "Soft thresholding",
-    "section": "Soft thresholding",
+    "label": "Limiarização suave",
+    "section": "Limiar suave",
     "subgoals": [
-      "State the relation for lasso regression",
-      "Identify the quantities in the soft thresholding step",
-      "Carry out the soft thresholding computation"
+      "Enunciar a relação para a regressão lasso",
+      "Identificar as quantidades na etapa da limiarização suave",
+      "Realizar o cálculo da limiarização suave"
     ]
   },
   {
-    "label": "The objective",
-    "section": "The objective",
+    "label": "A função objetivo",
+    "section": "O objetivo",
     "subgoals": [
-      "State the relation for lasso regression",
-      "Identify the quantities in the the objective step",
-      "Carry out the the objective computation"
+      "Enunciar a relação para a regressão lasso",
+      "Identificar as quantidades na etapa da função objetivo",
+      "Realizar o cálculo da função objetivo"
     ]
   }
 ]

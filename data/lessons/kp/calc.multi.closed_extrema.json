@@ -1,29 +1,29 @@
 [
   {
-    "label": "Interior and boundary",
-    "section": "Interior and boundary",
+    "label": "Interior e fronteira",
+    "section": "Interior e fronteira",
     "subgoals": [
-      "Name the two places to look",
-      "Check the boundary separately",
-      "Dismiss one with a reason"
+      "Nomear os dois lugares a verificar",
+      "Verificar a fronteira separadamente",
+      "Descartar um com uma justificativa"
     ]
   },
   {
-    "label": "The closed-region theorem",
-    "section": "The closed-region theorem",
+    "label": "O teorema da região fechada",
+    "section": "O teorema da região fechada",
     "subgoals": [
-      "State the extreme value theorem",
-      "Say what it guarantees",
-      "Contrast with an open region"
+      "Enunciar o teorema de Weierstrass",
+      "Dizer o que ele garante",
+      "Contrastar com uma região aberta"
     ]
   },
   {
-    "label": "Checking both",
-    "section": "Checking both",
+    "label": "Verificar ambos",
+    "section": "Verificando ambos",
     "subgoals": [
-      "Find interior critical points",
-      "Restrict to the boundary",
-      "Compare the values"
+      "Encontrar pontos críticos no interior",
+      "Restringir à fronteira",
+      "Comparar os valores"
     ]
   }
 ]

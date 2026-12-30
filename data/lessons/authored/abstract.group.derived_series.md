@@ -1,21 +1,21 @@
-# The derived series
+# A série derivada
 
-The derived series iterates the commutator subgroup. A group is solvable exactly when the series reaches the trivial subgroup in finitely many steps.
+A série derivada itera o subgrupo dos comutadores. Um grupo é solúvel exatamente quando a série atinge o subgrupo trivial em um número finito de passos.
 
-## Construction
+## Construção
 
-Set \(G^{(0)}=G\) and \(G^{(k+1)}=[G^{(k)},G^{(k)}]\). Each term is normal in the previous one.
+Defina \(G^{(0)}=G\) e \(G^{(k+1)}=[G^{(k)},G^{(k)}]\). Cada termo é normal no anterior.
 
-## Solvability
+## Solubilidade
 
-The series reaches the trivial subgroup exactly when the group is solvable, and the number of steps is the derived length.
+A série atinge o subgrupo trivial exatamente quando o grupo é solúvel, e o número de passos é o comprimento derivado.
 
-## Examples
+## Exemplos
 
-Abelian groups have derived length at most one, \(S_3\) has length two, and \(S_n\) for \(n\ge 5\) is not solvable.
+Grupos abelianos têm comprimento derivado no máximo um, \(S_3\) tem comprimento dois, e \(S_n\) para \(n\ge 5\) não é solúvel.
 
-To check your understanding, iterate commutators, count the steps and check the abelian case.
+Para verificar sua compreensão, itere os comutadores, conte os passos e verifique o caso abeliano.
 
-The derived series is the standard witness of solvability.
+A série derivada é o testemunho padrão de solubilidade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

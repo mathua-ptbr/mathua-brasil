@@ -1,29 +1,29 @@
 [
   {
-    "label": "Supermodularity and marginal contributions",
-    "section": "Supermodularity and marginal contributions",
+    "label": "Supermodularidade e contribuições marginais",
+    "section": "Supermodularidade e contribuições marginais",
     "subgoals": [
-      "Check the supermodularity inequality for a marginal contribution",
-      "Compute marginal contributions in a quadratic convex game",
-      "Explain increasing returns in convex games"
+      "Verificar a desigualdade de supermodularidade para uma contribuição marginal",
+      "Calcular contribuições marginais em um jogo convexo quadrático",
+      "Explicar retornos crescentes em jogos convexos"
     ]
   },
   {
-    "label": "Shapley value of a convex quadratic game",
-    "section": "Shapley value of a convex quadratic game",
+    "label": "Valor de Shapley de um jogo convexo quadrático",
+    "section": "Valor de Shapley de um jogo quadrático convexo",
     "subgoals": [
-      "Compute the Shapley value in a convex quadratic game",
-      "Verify efficiency by summing Shapley values",
-      "Explain why the Shapley value is core-stable in convex games"
+      "Calcular o valor de Shapley em um jogo convexo quadrático",
+      "Verificar a eficiência somando os valores de Shapley",
+      "Explicar por que o valor de Shapley é estável no núcleo em jogos convexos"
     ]
   },
   {
-    "label": "Coalition surplus in the core",
-    "section": "Coalition surplus in the core",
+    "label": "Excedente de coalizão no núcleo",
+    "section": "Excedente de coalizão no núcleo",
     "subgoals": [
-      "Compute coalition surplus under the Shapley allocation",
-      "Verify the core constraint for a subset coalition",
-      "Interpret the quadratic surplus formula bk(n-k)"
+      "Calcular o excedente de coalizão sob a alocação de Shapley",
+      "Verificar a restrição do núcleo para uma subcoalizão",
+      "Interpretar a fórmula quadrática do excedente bk(n-k)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The degree",
-    "section": "The degree",
+    "label": "O grau",
+    "section": "O grau",
     "subgoals": [
-      "Read the polynomial degree",
-      "Check the trefoil",
-      "Relate to the genus"
+      "Ler o grau do polinômio",
+      "Verificar o trevo",
+      "Relacionar com o gênero"
     ]
   },
   {
-    "label": "Evaluation at one",
-    "section": "Evaluation at one",
+    "label": "Avaliação em um",
+    "section": "Avaliação em um",
     "subgoals": [
-      "Evaluate at one",
-      "Take the absolute value",
-      "Check the unknot"
+      "Calcular o valor em um",
+      "Tomar o valor absoluto",
+      "Verificar o nó trivial"
     ]
   },
   {
-    "label": "Torus knots",
-    "section": "Torus knots",
+    "label": "Nós toroidais",
+    "section": "Nós toroidais",
     "subgoals": [
-      "Multiply the shifted parameters",
-      "Check the trefoil",
-      "Check T(2,5)"
+      "Multiplicar os parâmetros deslocados",
+      "Verificar o trevo",
+      "Verificar T(2,5)"
     ]
   }
 ]

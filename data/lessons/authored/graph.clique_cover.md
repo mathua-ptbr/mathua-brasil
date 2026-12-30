@@ -1,21 +1,21 @@
-# Clique covers
+# Coberturas por cliques
 
 ## Cliques
 
-A clique is a set of vertices in which every pair is adjacent. A clique cover partitions the vertices into cliques. The minimum number of cliques is the clique cover number.
+Uma clique é um conjunto de vértices no qual todo par é adjacente. Uma cobertura por cliques particiona os vértices em cliques. O número mínimo de cliques é o número de cobertura por cliques.
 
-A single clique covers all vertices when the graph is complete. An empty graph needs one clique per vertex.
+Uma única clique cobre todos os vértices quando o grafo é completo. Um grafo vazio precisa de uma clique por vértice.
 
-## Covers
+## Coberturas
 
-A clique cover is a partition, so every vertex belongs to exactly one clique. A cover with fewer cliques is better. The minimum is the clique cover number.
+Uma cobertura por cliques é uma partição, então cada vértice pertence a exatamente uma clique. Uma cobertura com menos cliques é melhor. O mínimo é o número de cobertura por cliques.
 
-Check a proposed cover by verifying that each part is a clique and that the parts are disjoint and cover every vertex.
+Verifique uma cobertura proposta conferindo se cada parte é uma clique e se as partes são disjuntas e cobrem todos os vértices.
 
-## Complement colouring
+## Coloração do complemento
 
-A clique in a graph is an independent set in the complement. A clique cover of the graph is therefore a colouring of the complement. The clique cover number equals the chromatic number of the complement.
+Uma clique em um grafo é um conjunto independente no complemento. Uma cobertura por cliques do grafo é, portanto, uma coloração do complemento. O número de cobertura por cliques é igual ao número cromático do complemento.
 
-This duality turns a clique problem into a colouring problem. Use the smaller or simpler graph to compute the answer.
+Essa dualidade transforma um problema de clique em um problema de coloração. Use o grafo menor ou mais simples para calcular a resposta.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

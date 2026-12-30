@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nash equilibrium as mutual best response",
-    "section": "Nash equilibrium as mutual best response",
+    "label": "Equilíbrio de Nash como melhor resposta mútua",
+    "section": "Equilíbrio de Nash como melhor resposta mútua",
     "subgoals": [
-      "Identify profitable unilateral deviations at a given profile",
-      "Test the mutual-best-response condition cell by cell",
-      "Distinguish zero deviations from weak ties at a profile"
+      "Identificar desvios unilaterais lucrativos em um dado perfil",
+      "Testar a condição de melhor resposta mútua célula por célula",
+      "Distinguir ausência de desvios de empates fracos em um perfil"
     ]
   },
   {
-    "label": "Counting pure Nash equilibria",
-    "section": "Counting pure Nash equilibria",
+    "label": "Contagem de equilíbrios de Nash puros",
+    "section": "Contando equilíbrios de Nash puros",
     "subgoals": [
-      "Test each matrix cell against both players' best-response conditions",
-      "Count all pure Nash equilibria in a two-by-two game",
-      "Explain how ties can create multiple pure equilibria"
+      "Testar cada célula da matriz em relação às condições de melhor resposta de ambos os jogadores",
+      "Contar todos os equilíbrios de Nash puros em um jogo dois por dois",
+      "Explicar como empates podem criar múltiplos equilíbrios puros"
     ]
   },
   {
-    "label": "Dominant-strategy equilibrium payoff",
-    "section": "Dominant-strategy equilibrium payoff",
+    "label": "Pagamento do equilíbrio em estratégias dominantes",
+    "section": "Pagamento de equilíbrio em estratégias dominantes",
     "subgoals": [
-      "Solve dominance-solvable games by iterated elimination",
-      "Read equilibrium payoffs after dominance elimination",
-      "Verify uniqueness of the pure equilibrium"
+      "Resolver jogos solucionáveis por dominância usando eliminação iterada",
+      "Ler os pagamentos de equilíbrio após a eliminação por dominância",
+      "Verificar a unicidade do equilíbrio puro"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Smoothing a dual problem
+# Suavização de um problema dual
 
-A dual problem is often nonsmooth because a maximum over discrete alternatives creates a kink. Adding a strongly convex term smooths it into a differentiable problem.
+Um problema dual costuma ser não suave porque um máximo sobre alternativas discretas cria um bico. Adicionar um termo fortemente convexo o suaviza, transformando-o em um problema diferenciável.
 
-## Why the dual is rough
+## Por que o dual é irregular
 
-The dual is a minimum over multipliers of a maximum over primal variables. Swapping the order leaves a maximum of linear functions, which has kinks.
+O dual é um mínimo sobre os multiplicadores de um máximo sobre as variáveis primais. Trocar a ordem deixa um máximo de funções lineares, que apresenta bicos.
 
-## The smoothing term
+## O termo de suavização
 
-A small strongly convex term makes the smoothed dual strictly convex and differentiable. The smoothing parameter controls how far it moves.
+Um pequeno termo fortemente convexo torna o dual suavizado estritamente convexo e diferenciável. O parâmetro de suavização controla o quanto ele se desloca.
 
-## The temperature
+## A temperatura
 
-The smoothing term acts like a temperature in statistical mechanics. A high temperature blurs the kinks and a low one keeps them sharp.
+O termo de suavização age como uma temperatura na mecânica estatística. Uma temperatura alta borra os bicos e uma baixa os mantém acentuados.
 
-To check your understanding, evaluate the rough dual, compute the probabilities and compare the smoothed and rough values.
+Para verificar seu entendimento, calcule o dual irregular, compute as probabilidades e compare os valores suavizado e irregular.
 
-The smoothed optimum is close to the true optimum with an error of order the smoothing parameter. The gradient is Lipschitz with a constant set by the same parameter.
+O ótimo suavizado é próximo do ótimo verdadeiro, com um erro da ordem do parâmetro de suavização. O gradiente é lipschitziano com uma constante definida pelo mesmo parâmetro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,58 +1,58 @@
-# Traveling salesman and vehicle routing formulations
+# Formulações do problema do caixeiro-viajante e do roteamento de veículos
 
-The traveling salesman problem seeks the shortest closed tour visiting every city exactly once, while the vehicle routing problem generalizes it to a fleet of capacitated vehicles serving customers from a depot. Both models are combinatorial and NP-hard, so their integer programming formulations rely on structural inequalities such as subtour elimination cuts and capacity bounds. Their relaxations guide branch-and-bound and cutting-plane algorithms.
+O problema do caixeiro-viajante busca o passeio fechado mais curto que visita cada cidade exatamente uma vez, enquanto o problema de roteamento de veículos o generaliza para uma frota de veículos com capacidade que atende clientes a partir de um depósito. Ambos os modelos são combinatórios e NP-difíceis, de modo que suas formulações de programação inteira dependem de desigualdades estruturais, como cortes de eliminação de subciclos e limites de capacidade. Suas relaxações orientam algoritmos de branch-and-bound e de planos de corte.
 
-## Definition and notation
+## Definição e notação
 
-For the symmetric traveling salesman problem on a set of $n$ cities with symmetric distances $c_{ij} = c_{ji} \ge 0$, binary variables $x_{ij} \in \{0,1\}$ indicate whether edge $\{i,j\}$ is used in the tour. The degree-constrained formulation requires each city to have degree two:
-$$\sum_{j \ne i} x_{ij} = 2 \quad \text{for every city } i,$$
-and must be completed with subtour elimination constraints. For every nonempty proper subset $S \subset V$ with $2 \le |S| \le n-2$, the cut constraint
+Para o problema do caixeiro-viajante simétrico em um conjunto de $n$ cidades com distâncias simétricas $c_{ij} = c_{ji} \ge 0$, variáveis binárias $x_{ij} \in \{0,1\}$ indicam se a aresta $\{i,j\}$ é usada no passeio. A formulação com restrições de grau exige que cada cidade tenha grau dois:
+$$\sum_{j \ne i} x_{ij} = 2 \quad \text{para cada cidade } i,$$
+e deve ser completada com restrições de eliminação de subciclos. Para todo subconjunto próprio não vazio $S \subset V$ com $2 \le |S| \le n-2$, a restrição de corte
 $$\sum_{i \in S, j \notin S} x_{ij} \ge 2$$
-forces the tour to leave and re-enter $S$. Complementary subsets $S$ and $V \setminus S$ define the same cut.
+força o passeio a sair e reentrar em $S$. Os subconjuntos complementares $S$ e $V \setminus S$ definem o mesmo corte.
 
-In vehicle routing, a depot 0 is given together with customers $1,\dots,n$, each with demand $q_i$ and vehicles of capacity $Q$. A route is a depot-tour-depot cycle serving a subset of customers whose total demand is at most $Q$. Every customer must be visited exactly once across all routes.
+No roteamento de veículos, é dado um depósito 0 juntamente com clientes $1,\dots,n$, cada um com demanda $q_i$, e veículos de capacidade $Q$. Uma rota é um ciclo depósito-passeio-depósito que atende um subconjunto de clientes cuja demanda total é no máximo $Q$. Cada cliente deve ser visitado exatamente uma vez ao longo de todas as rotas.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-TSP formulations assume a complete metric or at least triangle-inequality cost matrix when using standard approximations, though integer programming formulations accept any costs. Symmetric TSP identifies a tour with its reversal, so the number of distinct tours up to reversal and starting city is $(n-1)!/2$ for $n \ge 3$. Fixing a start city removes rotational symmetry and then identifying reversed traversals halves the count.
+As formulações do PCV assumem uma matriz de custos completa métrica ou, ao menos, que satisfaça a desigualdade triangular quando se usam aproximações padrão, embora as formulações de programação inteira aceitem quaisquer custos. O PCV simétrico identifica um passeio com seu reverso, de modo que o número de passeios distintos, a menos de reversão e cidade inicial, é $(n-1)!/2$ para $n \ge 3$. Fixar uma cidade inicial elimina a simetria rotacional e, em seguida, identificar as travessias revertidas reduz a contagem pela metade.
 
-For the count of subtour inequalities, there are $2^n$ subsets of $V$. The empty set and full set do not define proper cuts. Singletons and co-singletons ($n-1$ elements) would refer to an edge, not a nontrivial subtour and are excluded in the standard nontrivial count. That leaves subsets with sizes 2 through $n-2$, whose number is
+Quanto à contagem das desigualdades de subciclos, há $2^n$ subconjuntos de $V$. O conjunto vazio e o conjunto completo não definem cortes próprios. Os conjuntos unitários e os co-unitários ($n-1$ elementos) se refeririam a uma aresta, não a um subciclo não trivial, e são excluídos na contagem não trivial padrão. Isso deixa os subconjuntos de tamanhos de 2 a $n-2$, cujo número é
 $$2^n - 1 - n - n - 1 = 2^n - 2 - 2n.$$
-Identifying each subset with its complement pairs these cuts, so the number of distinct nontrivial subtour elimination inequalities is
+Identificar cada subconjunto com seu complemento emparelha esses cortes, de modo que o número de desigualdades distintas de eliminação de subciclos não triviais é
 $$\frac{2^n - 2 - 2n}{2} = 2^{n-1} - n - 1.$$
-For $n = 4$, only subsets of size 2 remain, giving 3 distinct cut inequalities.
+Para $n = 4$, restam apenas subconjuntos de tamanho 2, o que dá 3 desigualdades de corte distintas.
 
-For VRP capacity, total demand across all customers is $\sum_i q_i$. Since each vehicle carries at most $Q$, any routing requires at least
+Para a capacidade no PRV, a demanda total de todos os clientes é $\sum_i q_i$. Como cada veículo carrega no máximo $Q$, qualquer roteamento exige pelo menos
 $$k_{\min} = \left\lceil \frac{\sum_i q_i}{Q} \right\rceil$$
-vehicles. This bound is necessary but not always sufficient because geography and route duration constraints can require more vehicles.
+veículos. Esse limite é necessário, mas nem sempre suficiente, pois restrições geográficas e de duração das rotas podem exigir mais veículos.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Small TSP instances can be solved by dynamic programming over subsets in $O(n^2 2^n)$ time or by branch-and-bound with subtour elimination cutting planes. For VRP, column generation or branch-and-price generates feasible routes as columns and solves a set-partitioning master problem. Heuristics such as nearest neighbor, savings and local search provide upper bounds, while LP relaxations provide lower bounds.
+Instâncias pequenas do PCV podem ser resolvidas por programação dinâmica sobre subconjuntos em tempo $O(n^2 2^n)$ ou por branch-and-bound com planos de corte de eliminação de subciclos. Para o PRV, a geração de colunas ou o branch-and-price gera rotas viáveis como colunas e resolve um problema mestre de partição de conjuntos. Heurísticas como vizinho mais próximo, economia e busca local fornecem limites superiores, enquanto as relaxações de PL fornecem limites inferiores.
 
-Worked example. For a symmetric TSP on $n = 5$ cities, the number of distinct nontrivial subtour elimination inequalities is
+Exemplo resolvido. Para um PCV simétrico em $n = 5$ cidades, o número de desigualdades distintas de eliminação de subciclos não triviais é
 $$2^{5-1} - 5 - 1 = 16 - 6 = 10.$$
-These correspond to the $\binom{5}{2} = 10$ cuts with a two-city side.
+Estas correspondem aos $\binom{5}{2} = 10$ cortes com um lado de duas cidades.
 
-For a VRP instance with three customer demands 6, 7 and 5 and vehicle capacity $Q = 8$, total demand is $6 + 7 + 5 = 18$, so the capacity lower bound on vehicles is
+Para uma instância de PRV com três demandas de clientes 6, 7 e 5 e capacidade de veículo $Q = 8$, a demanda total é $6 + 7 + 5 = 18$, de modo que o limite inferior de veículos pela capacidade é
 $$\left\lceil \frac{18}{8} \right\rceil = 3.$$
-No two of these demands fit together because $6 + 5 = 11 > 8$, so each vehicle serves one customer and 3 vehicles are indeed required.
+Nenhum par dessas demandas cabe junto, pois $6 + 5 = 11 > 8$, então cada veículo atende um cliente e 3 veículos são de fato necessários.
 
-For a routing instance with $n = 12$ customers and a first vehicle that must receive an unordered subset of $k = 3$ customers, the number of candidate subsets is
+Para uma instância de roteamento com $n = 12$ clientes e um primeiro veículo que deve receber um subconjunto não ordenado de $k = 3$ clientes, o número de subconjuntos candidatos é
 $$\binom{12}{3} = 220.$$
 
-## Counterexample
+## Contraexemplo
 
-The degree constraints alone do not define a TSP tour. On six cities, a feasible solution to the degree equations can be two disjoint three-city cycles, each city having degree two, yet the solution is disconnected and not a single tour. Subtour elimination cuts are required to forbid such disconnected cycle covers.
+As restrições de grau, por si sós, não definem um passeio do PCV. Em seis cidades, uma solução viável para as equações de grau pode ser dois ciclos disjuntos de três cidades, cada cidade com grau dois, mas a solução é desconexa e não é um único passeio. Os cortes de eliminação de subciclos são necessários para proibir tais coberturas de ciclos desconexas.
 
-A second counterexample is assuming the capacity lower bound for VRP is always achievable. If three customers each demand 4 units with capacity 8 and locations lie on three far-separated branches, two customers could fit by capacity but may violate a driving-time limit not captured by the pure demand bound. Even with only demand capacity, indivisible customer demands can make the ceiling bound loose; for demands 5,5,5 and $Q = 6$, $\lceil 15/6 \rceil = 3$ is tight, but for demands 4,4,4,4 and $Q = 7$, ceiling is 3 while each route can carry at most one customer, so 4 vehicles are needed.
+Um segundo contraexemplo é supor que o limite inferior de capacidade para o PRV é sempre atingível. Se três clientes demandam 4 unidades cada, com capacidade 8, e as localizações estão em três ramos muito separados, dois clientes poderiam caber pela capacidade, mas podem violar um limite de tempo de deslocamento não capturado pelo limite puro de demanda. Mesmo considerando apenas a capacidade de demanda, demandas indivisíveis de clientes podem tornar o limite do teto frouxo; para demandas 5,5,5 e $Q = 6$, $\lceil 15/6 \rceil = 3$ é justo, mas para demandas 4,4,4,4 e $Q = 7$, o teto é 3, enquanto cada rota pode carregar no máximo um cliente, de modo que 4 veículos são necessários.
 
-## Common mistakes
+## Erros comuns
 
-Students often count all $n!$ orderings of $n$ cities as distinct tours, forgetting rotation and reversal symmetry. When symmetry is ignored, fixing a starting city gives $(n-1)!$ directed tours, while symmetric undirected tours number $(n-1)!/2$.
+Os estudantes frequentemente contam todos os $n!$ ordenamentos de $n$ cidades como passeios distintos, esquecendo a simetria de rotação e reversão. Quando a simetria é ignorada, fixar uma cidade inicial dá $(n-1)!$ passeios orientados, enquanto os passeios simétricos não orientados somam $(n-1)!/2$.
 
-A common formulation error is omitting subtour elimination constraints and accepting a disconnected cycle cover. In VRP, students sometimes use average demand instead of total demand to estimate fleet size or forget that one customer demand larger than vehicle capacity makes the instance infeasible.
+Um erro comum de formulação é omitir as restrições de eliminação de subciclos e aceitar uma cobertura de ciclos desconexa. No PRV, os estudantes às vezes usam a demanda média em vez da demanda total para estimar o tamanho da frota ou esquecem que uma demanda de cliente maior que a capacidade do veículo torna a instância inviável.
 
-## Related concepts
+## Conceitos relacionados
 
-The TSP is a special case of vehicle routing with one uncapacitated vehicle and connects to assignment relaxations and subtour cutting planes. VRP builds on TSP plus facility location and bin-packing capacity logic. Both rely on graph theory, integer programming and route-generation methods.
+O PCV é um caso especial do roteamento de veículos com um único veículo sem capacidade e se conecta a relaxações de designação e a planos de corte de subciclos. O PRV baseia-se no PCV mais a lógica de localização de instalações e de empacotamento em caixas (bin-packing) para capacidade. Ambos dependem de teoria dos grafos, programação inteira e métodos de geração de rotas.

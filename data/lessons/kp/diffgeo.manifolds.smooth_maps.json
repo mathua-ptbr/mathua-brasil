@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Smooth maps and diffeomorphisms using chartwise smoothness and invertibility of differentials",
-      "Identify the ambient space, dimension and edge conditions in chartwise smoothness and invertibility of differentials",
-      "Distinguish the intrinsic notion in Smooth maps and diffeomorphisms from a coordinate description"
+      "Enunciar a definição de aplicações diferenciáveis e difeomorfismos usando a diferenciabilidade em cartas e a invertibilidade dos diferenciais",
+      "Identificar o espaço ambiente, a dimensão e as condições de fronteira na diferenciabilidade em cartas e na invertibilidade dos diferenciais",
+      "Distinguir a noção intrínseca em aplicações diferenciáveis e difeomorfismos de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Smooth maps and diffeomorphisms with every hypothesis on chartwise smoothness and invertibility of differentials",
-      "Reconstruct the proof step for chartwise smoothness and invertibility of differentials in Smooth maps and diffeomorphisms",
-      "Locate where each hypothesis on chartwise smoothness and invertibility of differentials is used in the proof"
+      "Enunciar o teorema para aplicações diferenciáveis e difeomorfismos com todas as hipóteses sobre a diferenciabilidade em cartas e a invertibilidade dos diferenciais",
+      "Reconstruir o passo da demonstração para a diferenciabilidade em cartas e a invertibilidade dos diferenciais em aplicações diferenciáveis e difeomorfismos",
+      "Localizar onde cada hipótese sobre a diferenciabilidade em cartas e a invertibilidade dos diferenciais é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Smooth maps and diffeomorphisms step by step",
-      "Test a limiting case or counterexample for chartwise smoothness and invertibility of differentials",
-      "Correct the misconception about chartwise smoothness and invertibility of differentials with explicit conditions"
+      "Executar o cálculo do exemplo resolvido para aplicações diferenciáveis e difeomorfismos passo a passo",
+      "Testar um caso limite ou contraexemplo para a diferenciabilidade em cartas e a invertibilidade dos diferenciais",
+      "Corrigir o equívoco sobre a diferenciabilidade em cartas e a invertibilidade dos diferenciais com condições explícitas"
     ]
   }
 ]

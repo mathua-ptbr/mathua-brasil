@@ -1,47 +1,47 @@
-# Moral hazard and hidden-action contracts
+# Contratos com risco moral e ação oculta
 
-Moral hazard occurs when an agent's action is unobservable to the principal and the agent bears less than the full cost of effort. Contract design must make high effort incentive compatible by tying compensation to observable outcomes such as success or output. The optimal contract balances risk sharing with incentives and may leave the agent with a rent because of limited liability.
+O risco moral ocorre quando a ação de um agente é inobservável para o principal e o agente arca com menos do que o custo total do esforço. O desenho do contrato deve tornar o esforço alto compatível com os incentivos, vinculando a remuneração a resultados observáveis, como sucesso ou produção. O contrato ótimo equilibra o compartilhamento de risco com os incentivos e pode deixar o agente com uma renda devido à responsabilidade limitada.
 
-## Incentive compatibility and minimum bonus
+## Compatibilidade de incentivos e bônus mínimo
 
-Suppose high effort yields success probability $p_H$ percent and low effort yields $p_L$ percent, with effort costs $c_H$ and $c_L$. A bonus $B$ paid only on success gives expected payoff $\frac{p}{100}B-c$ under effort level with probability $p$. High effort is incentive compatible when
+Suponha que o esforço alto produza probabilidade de sucesso de $p_H$ por cento e o esforço baixo produza $p_L$ por cento, com custos de esforço $c_H$ e $c_L$. Um bônus $B$ pago apenas em caso de sucesso dá pagamento esperado $\frac{p}{100}B-c$ sob o nível de esforço com probabilidade $p$. O esforço alto é compatível com os incentivos quando
 $$\frac{p_H}{100}B-c_H\ge\frac{p_L}{100}B-c_L,$$
-which solves to
+o que se resolve para
 $$B\ge\frac{100(c_H-c_L)}{p_H-p_L}.$$
-For example with $p_H=70$, $p_L=30$, $c_H=12$ and $c_L=4$, the minimum bonus is $100(8)/40=20$. At $B=20$ the agent is indifferent and any larger bonus strictly favors high effort.
+Por exemplo, com $p_H=70$, $p_L=30$, $c_H=12$ e $c_L=4$, o bônus mínimo é $100(8)/40=20$. Em $B=20$ o agente é indiferente e qualquer bônus maior favorece estritamente o esforço alto.
 
-## Principal's expected profit
+## Lucro esperado do principal
 
-When the project succeeds with probability $p$ percent, yields value $V$ on success and the agent receives bonus $b$ only on success, the principal's expected profit is
+Quando o projeto tem sucesso com probabilidade $p$ por cento, gera valor $V$ em caso de sucesso e o agente recebe bônus $b$ apenas em caso de sucesso, o lucro esperado do principal é
 $$E[\pi]=\frac{p}{100}(V-b).$$
-For example with $p=60$, $V=500$ and $b=80$, expected profit is $0.6(420)=252$. If the project fails, no value is produced and no bonus is paid, so the principal keeps nothing in that state. The contract must also satisfy the agent's participation constraint if the agent can reject the contract.
+Por exemplo, com $p=60$, $V=500$ e $b=80$, o lucro esperado é $0,6(420)=252$. Se o projeto fracassa, nenhum valor é produzido e nenhum bônus é pago, de modo que o principal nada recebe nesse estado. O contrato também deve satisfazer a restrição de participação do agente, caso o agente possa rejeitar o contrato.
 
-## Agent rent and limited liability
+## Renda do agente e responsabilidade limitada
 
-If the bonus can only be nonnegative (limited liability), the agent's expected utility under high effort is
+Se o bônus só pode ser não negativo (responsabilidade limitada), a utilidade esperada do agente sob esforço alto é
 $$u_A=\frac{p}{100}B-c_H.$$
-When the incentive-compatible bonus leaves this value strictly positive, the agent earns an information rent. For example with $p=50$, $B=40$ and $c_H=10$, expected utility is $0.5(40)-10=10$. A contract that paid a fixed wage would not depend on success, so it could not punish low effort and would induce low effort unless monitoring were possible.
+Quando o bônus compatível com os incentivos deixa esse valor estritamente positivo, o agente obtém uma renda informacional. Por exemplo, com $p=50$, $B=40$ e $c_H=10$, a utilidade esperada é $0,5(40)-10=10$. Um contrato que pagasse um salário fixo não dependeria do sucesso, portanto não poderia punir o esforço baixo e induziria ao esforço baixo, a menos que o monitoramento fosse possível.
 
-## Definition
+## Definição
 
-A principal-agent moral-hazard problem has a risk-neutral principal who offers a contract and an agent who chooses an unobservable effort $e\in\{L,H\}$. Effort determines a probability distribution over observable outcomes; let $p_e$ be the probability of success. The agent has effort cost $c_e$ and utility $w-c_e$ with limited liability $w\ge0$ if imposed. A contract specifies payments contingent on observed outcomes. It is incentive compatible if the agent weakly prefers $H$ to $L$ and individually rational if the agent's expected utility is at least its outside option.
+Um problema de risco moral principal-agente tem um principal neutro ao risco que oferece um contrato e um agente que escolhe um esforço inobservável $e\in\{L,H\}$. O esforço determina uma distribuição de probabilidade sobre resultados observáveis; seja $p_e$ a probabilidade de sucesso. O agente tem custo de esforço $c_e$ e utilidade $w-c_e$ com responsabilidade limitada $w\ge0$, se imposta. Um contrato especifica pagamentos contingentes aos resultados observados. Ele é compatível com os incentivos se o agente prefere fracamente $H$ a $L$ e individualmente racional se a utilidade esperada do agente for ao menos sua opção externa.
 
-## Derivation
+## Dedução
 
-Expected utility of the agent under success probability $p_e$ and bonus $B$ is $(p_e/100)B-c_e$. Comparing high and low effort gives the incentive-compatibility inequality $(p_H/100)B-c_H\ge(p_L/100)B-c_L$. Subtracting $(p_L/100)B$ from both sides and moving costs yields $((p_H-p_L)/100)B\ge c_H-c_L$, and multiplying by $100/(p_H-p_L)>0$ gives the minimum bonus formula. The principal's expected profit is $(p_H/100)(V-B)$ when the agent supplies high effort because on success the principal keeps $V-B$ and on failure keeps zero.
+A utilidade esperada do agente sob probabilidade de sucesso $p_e$ e bônus $B$ é $(p_e/100)B-c_e$. Comparar esforço alto e baixo dá a desigualdade de compatibilidade de incentivos $(p_H/100)B-c_H\ge(p_L/100)B-c_L$. Subtraindo $(p_L/100)B$ de ambos os lados e movendo os custos, obtém-se $((p_H-p_L)/100)B\ge c_H-c_L$, e multiplicando por $100/(p_H-p_L)>0$ obtém-se a fórmula do bônus mínimo. O lucro esperado do principal é $(p_H/100)(V-B)$ quando o agente fornece esforço alto, porque em caso de sucesso o principal fica com $V-B$ e em caso de fracasso fica com zero.
 
-## Worked example
+## Exemplo resolvido
 
-A principal wants an agent to work hard. High effort succeeds with probability 60 percent at cost $c_H=8$, while low effort succeeds with probability 20 percent at cost $c_L=2$. Incentive compatibility requires $(0.6-0.2)B\ge6$, so $0.4B\ge6$ and $B\ge15$. If the project pays $V=100$ on success and the principal sets $B=15$, the agent's expected utility is $0.6(15)-8=1$, leaving a small rent, while the principal's expected profit is $0.6(100-15)=51$.
+Um principal quer que um agente trabalhe arduamente. O esforço alto tem sucesso com probabilidade de 60 por cento a um custo $c_H=8$, enquanto o esforço baixo tem sucesso com probabilidade de 20 por cento a um custo $c_L=2$. A compatibilidade de incentivos exige $(0,6-0,2)B\ge6$, logo $0,4B\ge6$ e $B\ge15$. Se o projeto paga $V=100$ em caso de sucesso e o principal define $B=15$, a utilidade esperada do agente é $0,6(15)-8=1$, deixando uma pequena renda, enquanto o lucro esperado do principal é $0,6(100-15)=51$.
 
-## Counterexample
+## Contraexemplo
 
-A fixed wage cannot solve moral hazard when effort is unobservable and the agent dislikes effort. If the agent receives the same payment regardless of success, its expected payoff is $w-c_e$, which is strictly higher under low effort because $c_L<c_H$, so the agent chooses low effort. Similarly a bonus too small to satisfy the incentive inequality lets the agent shirk even if success is valuable to the principal.
+Um salário fixo não pode resolver o risco moral quando o esforço é inobservável e o agente desgosta do esforço. Se o agente recebe o mesmo pagamento independentemente do sucesso, seu pagamento esperado é $w-c_e$, que é estritamente maior sob esforço baixo porque $c_L<c_H$, de modo que o agente escolhe esforço baixo. De modo semelhante, um bônus pequeno demais para satisfazer a desigualdade de incentivos permite que o agente se esquive, mesmo que o sucesso seja valioso para o principal.
 
-### Common mistake
+### Erro comum
 
-Students often multiply the full bonus by probability in the incentive comparison but forget to multiply both probabilities by the same factor, or omit effort costs. Write the two expected utilities explicitly before subtracting; the probability difference and cost difference then determine the minimum bonus cleanly.
+Os estudantes frequentemente multiplicam o bônus total pela probabilidade na comparação de incentivos, mas esquecem de multiplicar ambas as probabilidades pelo mesmo fator, ou omitem os custos de esforço. Escreva as duas utilidades esperadas explicitamente antes de subtrair; a diferença de probabilidades e a diferença de custos então determinam o bônus mínimo de forma clara.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Screening menus and adverse selection.
+Esta aula se baseia em Menus de triagem e seleção adversa.

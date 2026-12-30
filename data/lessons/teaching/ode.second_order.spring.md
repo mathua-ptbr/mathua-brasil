@@ -1,17 +1,17 @@
-# The Spring-Mass System
+# O sistema massa-mola
 
-**Spring-mass equation:** An undamped mass on a spring satisfies $m y'' + k y = 0$, or $y'' + \omega^2 y = 0$ with $\omega = \sqrt{k/m}$. The solution is $y = A\cos(\omega t) + B\sin(\omega t)$, with $A = y(0)$ and $B = y'(0)/\omega$.
+**Equação massa-mola:** Uma massa sem amortecimento em uma mola satisfaz $m y'' + k y = 0$, ou $y'' + \omega^2 y = 0$ com $\omega = \sqrt{k/m}$. A solução é $y = A\cos(\omega t) + B\sin(\omega t)$, com $A = y(0)$ e $B = y'(0)/\omega$.
 
-## Frequency from the equation
+## Frequência a partir da equação
 
-The coefficient $\omega^2$ is the square of the natural frequency: a stiffer spring or a lighter mass raises $\omega$ and speeds up the oscillation. The amplitude and phase are set by the initial displacement and velocity, not by the equation alone.
+O coeficiente $\omega^2$ é o quadrado da frequência natural: uma mola mais rígida ou uma massa mais leve aumenta $\omega$ e acelera a oscilação. A amplitude e a fase são determinadas pelo deslocamento e pela velocidade iniciais, e não apenas pela equação.
 
-## Worked: an undamped oscillation
+## Resolvido: uma oscilação sem amortecimento
 
-1. For $y'' + 4y = 0$ with $y(0)=0$ and $y'(0)=2$, $\omega = 2$ and $y = \sin(2t)$.
-2. Then $y(\pi/4) = \sin(\pi/2) = 1$.
-3. For $y'' + 9y = 0$ with $y(0)=1$ and $y'(0)=0$, $y = \cos(3t)$, so $y(\pi/6) = 0$.
+1. Para $y'' + 4y = 0$ com $y(0)=0$ e $y'(0)=2$, $\omega = 2$ e $y = \sin(2t)$.
+2. Então $y(\pi/4) = \sin(\pi/2) = 1$.
+3. Para $y'' + 9y = 0$ com $y(0)=1$ e $y'(0)=0$, $y = \cos(3t)$, logo $y(\pi/6) = 0$.
 
-## Damping and forcing
+## Amortecimento e forçamento
 
-Adding a damping term gives $y'' + 2\zeta\omega y' + \omega^2 y = 0$: underdamped for $\zeta < 1$, critically damped at $\zeta = 1$, overdamped above it. A forcing term adds a particular solution, and when the forcing frequency matches $\omega$ the amplitude grows linearly, which is resonance.
+Adicionar um termo de amortecimento dá $y'' + 2\zeta\omega y' + \omega^2 y = 0$: subamortecido para $\zeta < 1$, criticamente amortecido em $\zeta = 1$, superamortecido acima disso. Um termo de forçamento adiciona uma solução particular e, quando a frequência do forçamento coincide com $\omega$, a amplitude cresce linearmente, o que é a ressonância.

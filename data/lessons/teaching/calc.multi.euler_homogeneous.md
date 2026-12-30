@@ -1,15 +1,15 @@
-# Euler's Homogeneous Function Theorem
+# Teorema da Função Homogênea de Euler
 
-**Homogeneous function:** one whose value at a scaled input is the scale raised to a power times the value; Euler's theorem ties its partial derivatives to the function itself.
+**Função homogênea:** aquela cujo valor em uma entrada escalonada é a escala elevada a uma potência vezes o valor; o teorema de Euler relaciona suas derivadas parciais à própria função.
 
-## Homogeneity and its degree
+## Homogeneidade e seu grau
 
-A function of several variables is homogeneous of degree k when scaling every input by a factor scales the value by that factor raised to k. Polynomials whose every term has the same total degree are homogeneous of that degree, and the reciprocal of a distance-like expression is homogeneous of a negative degree. Homogeneity captures the idea that the function has no preferred length scale, so its values depend on direction and overall size but not on absolute position.
+Uma função de várias variáveis é homogênea de grau k quando escalonar cada entrada por um fator escala o valor por esse fator elevado a k. Polinômios cujos todos os termos têm o mesmo grau total são homogêneos desse grau, e o inverso de uma expressão do tipo distância é homogêneo de grau negativo. A homogeneidade captura a ideia de que a função não tem escala de comprimento preferida, de modo que seus valores dependem da direção e do tamanho global, mas não da posição absoluta.
 
-## Euler's identity
+## A identidade de Euler
 
-Euler's theorem says that for a differentiable homogeneous function, the sum of each input times the partial derivative in that input equals the degree times the function. It is obtained by differentiating the scaling identity with respect to the scale and then setting the scale to one. Differentiating repeatedly gives further identities for the higher partial derivatives, and the theorem is the multidimensional form of the one-variable statement that a power function satisfies input times its derivative equals the exponent times the function.
+O teorema de Euler diz que, para uma função homogênea diferenciável, a soma de cada entrada vezes a derivada parcial nessa entrada é igual ao grau vezes a função. Ele é obtido derivando a identidade de escalonamento em relação à escala e, em seguida, definindo a escala como um. Derivar repetidamente fornece outras identidades para as derivadas parciais de ordem superior, e o teorema é a forma multidimensional do enunciado de uma variável de que uma função potência satisfaz entrada vezes sua derivada igual ao expoente vezes a função.
 
-## Using the identity
+## Usando a identidade
 
-Euler's identity computes the weighted sum of the partial derivatives from the value of the function alone, without finding the derivatives first, which is its practical advantage. In economics a production function homogeneous of degree one has total output equal to the sum of the payments to each input at its marginal product, the statement that the distribution of output exhausts the product. The identity also gives quick consistency checks on computed gradients and gradients of power-law functions.
+A identidade de Euler calcula a soma ponderada das derivadas parciais a partir do valor da função sozinho, sem encontrar as derivadas primeiro, o que é sua vantagem prática. Em economia, uma função de produção homogênea de grau um tem produto total igual à soma dos pagamentos a cada entrada ao seu produto marginal, o enunciado de que a distribuição do produto esgota o produto. A identidade também fornece verificações rápidas de consistência sobre gradientes calculados e gradientes de funções de lei de potência.

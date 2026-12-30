@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reorder point and order-up-to definitions",
-    "section": "Definition and notation",
+    "label": "Definições de ponto de pedido e nível de reposição",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define inventory position, reorder point s, order-up-to level S and order quantity rule",
-      "Write the reorder point as lead-time demand plus safety stock",
-      "State the fixed-order-cost assumption that distinguishes s,S from base-stock"
+      "Definir posição de estoque, ponto de pedido s, nível de reposição S e regra de quantidade de pedido",
+      "Escrever o ponto de pedido como demanda durante o lead time mais estoque de segurança",
+      "Enunciar a hipótese de custo fixo de pedido que distingue a política s,S da política de estoque base"
     ]
   },
   {
-    "label": "Fixed-charge tradeoff derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução do trade-off com custo fixo",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Explain why fixed ordering cost widens the gap S-s",
-      "Write annual ordering cost as KD/Q and relate order frequency to lot size",
-      "Derive the lead-time demand component of the reorder point"
+      "Explicar por que o custo fixo de pedido amplia a diferença S-s",
+      "Escrever o custo anual de pedido como KD/Q e relacionar a frequência de pedidos ao tamanho do lote",
+      "Deduzir a componente de demanda durante o lead time do ponto de pedido"
     ]
   },
   {
-    "label": "s,S policy numerical decisions",
-    "section": "Algorithm and worked example",
+    "label": "Decisões numéricas da política s,S",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Calculate order quantity when inventory position is below s",
-      "Compute reorder point from demand rate, lead time and safety stock",
-      "Calculate annual ordering cost from fixed order cost, demand and order size"
+      "Calcular a quantidade do pedido quando a posição de estoque está abaixo de s",
+      "Calcular o ponto de pedido a partir da taxa de demanda, do lead time e do estoque de segurança",
+      "Calcular o custo anual de pedido a partir do custo fixo de pedido, da demanda e do tamanho do pedido"
     ]
   }
 ]

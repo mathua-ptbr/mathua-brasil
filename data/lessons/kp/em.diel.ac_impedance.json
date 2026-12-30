@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inductive and capacitive reactances",
-    "section": "Inductive and capacitive reactances",
+    "label": "Reatâncias indutiva e capacitiva",
+    "section": "Reatâncias indutiva e capacitiva",
     "subgoals": [
-      "Compute inductive reactance X_L = omega L and capacitive reactance X_C = 1/(omega C)",
-      "Identify voltage-current phase lead or lag across ideal inductors and capacitors",
-      "Check DC and high-frequency asymptotic limits of X_L and X_C"
+      "Calcular a reatância indutiva X_L = omega L e a reatância capacitiva X_C = 1/(omega C)",
+      "Identificar a defasagem (adiantamento ou atraso) entre tensão e corrente em indutores e capacitores ideais",
+      "Verificar os limites assintóticos de X_L e X_C em corrente contínua e em alta frequência"
     ]
   },
   {
-    "label": "Series RLC impedance magnitude and RMS current",
-    "section": "Series RLC impedance magnitude and RMS current",
+    "label": "Módulo da impedância em série RLC e corrente eficaz",
+    "section": "Módulo da impedância e corrente eficaz em RLC série",
     "subgoals": [
-      "Calculate series impedance magnitude |Z| = sqrt(R^2 + (X_L - X_C)^2)",
-      "Compute RMS current from RMS driving voltage and impedance magnitude",
-      "Identify series resonance where X_L = X_C minimizes impedance to R"
+      "Calcular o módulo da impedância em série |Z| = sqrt(R^2 + (X_L - X_C)^2)",
+      "Calcular a corrente eficaz a partir da tensão eficaz aplicada e do módulo da impedância",
+      "Identificar a ressonância em série, em que X_L = X_C minimiza a impedância para R"
     ]
   },
   {
-    "label": "Phase angle and average AC real power",
-    "section": "Phase angle and average AC real power",
+    "label": "Ângulo de fase e potência real média em corrente alternada",
+    "section": "Ângulo de fase e potência real média em CA",
     "subgoals": [
-      "Compute the power factor cos(phi) = R / |Z| and phase angle phi",
-      "Evaluate average real power P_avg = V_rms I_rms cos(phi) = I_rms^2 R",
-      "Distinguish resistive real power from zero-net-average reactive power"
+      "Calcular o fator de potência cos(phi) = R / |Z| e o ângulo de fase phi",
+      "Calcular a potência real média P_avg = V_rms I_rms cos(phi) = I_rms^2 R",
+      "Distinguir a potência real (resistiva) da potência reativa, cuja média é nula"
     ]
   }
 ]

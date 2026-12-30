@@ -1,21 +1,21 @@
-# Chebyshev's bias
+# Viés de Chebyshev
 
-Chebyshev noticed that primes seem to prefer some residue classes over others. The bias is real but delicate, and it reverses infinitely often.
+Chebyshev observou que os primos parecem preferir algumas classes residuais em detrimento de outras. O viés é real, mas delicado, e se inverte infinitas vezes.
 
-## The observation
+## A observação
 
-Among odd primes, those congruent to three modulo four usually outnumber those congruent to one. The lead is small and not monotone.
+Entre os primos ímpares, aqueles congruentes a três módulo quatro geralmente superam em número aqueles congruentes a um. A vantagem é pequena e não é monótona.
 
-## The logarithmic density
+## A densidade logarítmica
 
-The bias is not a statement about a limiting proportion. It is a statement about the logarithmic measure of the set of heights where one class leads.
+O viés não é uma afirmação sobre uma proporção limite. É uma afirmação sobre a medida logarítmica do conjunto de alturas em que uma classe lidera.
 
-## Counting a range
+## Contando um intervalo
 
-For a finite bound, the counts in the two classes can be compared directly. The comparison is a finite computation that need not follow the asymptotic bias.
+Para um limite finito, as contagens nas duas classes podem ser comparadas diretamente. A comparação é um cálculo finito que não precisa seguir o viés assintótico.
 
-To check your understanding, compare two classes, distinguish density from limit and sieve a finite range.
+Para verificar sua compreensão, compare duas classes, distinga densidade de limite e faça uma crivo em um intervalo finito.
 
-Chebyshev's bias is a warning that the first few million primes can mislead, and that density statements need their exact mode of convergence.
+O viés de Chebyshev é um alerta de que os primeiros milhões de primos podem enganar, e que afirmações sobre densidade precisam de seu modo exato de convergência.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

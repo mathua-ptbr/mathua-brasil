@@ -1,41 +1,41 @@
-# Distributed source coding and Slepian-Wolf theorem
+# Codificação distribuída de fontes e teorema de Slepian-Wolf
 
-Slepian-Wolf coding compresses correlated sources that are encoded separately and decoded jointly. Its central result is that separate encoders can achieve the same total rate as if they had joint access to both sources.
+A codificação de Slepian-Wolf comprime fontes correlacionadas que são codificadas separadamente e decodificadas conjuntamente. Seu resultado central é que codificadores separados podem atingir a mesma taxa total como se tivessem acesso conjunto a ambas as fontes.
 
-## Distributed source coding setup
+## Configuração da codificação distribuída de fontes
 
-Let $(X_i,Y_i)$ be i.i.d. pairs drawn from a joint distribution $p(x,y)$ on finite alphabets. Encoder 1 observes only the sequence $X^n$ and sends an index at rate $R_1$ bits per source symbol to a decoder. Encoder 2 observes only $Y^n$ and sends an index at rate $R_2$. The decoder sees both indices and must reconstruct $(X^n,Y^n)$ with vanishing error probability. Neither encoder knows the other source sequence, so the codewords for $X^n$ cannot depend on $Y^n$ although the encoder may know the joint statistics $p(x,y)$.
+Sejam $(X_i,Y_i)$ pares i.i.d. extraídos de uma distribuição conjunta $p(x,y)$ sobre alfabetos finitos. O codificador 1 observa apenas a sequência $X^n$ e envia um índice a uma taxa de $R_1$ bits por símbolo da fonte para um decodificador. O codificador 2 observa apenas $Y^n$ e envia um índice a uma taxa de $R_2$. O decodificador vê ambos os índices e deve reconstruir $(X^n,Y^n)$ com probabilidade de erro tendendo a zero. Nenhum codificador conhece a sequência da outra fonte, de modo que as palavras-código para $X^n$ não podem depender de $Y^n$, embora o codificador possa conhecer as estatísticas conjuntas $p(x,y)$.
 
-## Slepian-Wolf rate region
+## Região de taxas de Slepian-Wolf
 
-The Slepian-Wolf theorem states that the achievable rate region for vanishing block error is the set of pairs $(R_1,R_2)$ satisfying
+O teorema de Slepian-Wolf afirma que a região de taxas atingível para erro de bloco tendendo a zero é o conjunto de pares $(R_1,R_2)$ que satisfazem
 $$R_1\ge H(X\mid Y),\qquad R_2\ge H(Y\mid X),\qquad R_1+R_2\ge H(X,Y).$$
-Because $H(X,Y)=H(X)+H(Y\mid X)=H(Y)+H(X\mid Y)$, the region is an unbounded pentagon with two corner points $(H(X\mid Y),H(Y))$ and $(H(X),H(Y\mid X))$. The sum-rate constraint is the joint entropy, so distributed separate encoding does not pay an extra sum-rate penalty relative to joint encoding. The corners hit the individual conditional entropy bounds.
+Como $H(X,Y)=H(X)+H(Y\mid X)=H(Y)+H(X\mid Y)$, a região é um pentágono ilimitado com dois pontos extremos $(H(X\mid Y),H(Y))$ e $(H(X),H(Y\mid X))$. A restrição de taxa soma é a entropia conjunta, de modo que a codificação separada distribuída não paga uma penalidade extra de taxa soma em relação à codificação conjunta. Os extremos atingem os limites individuais de entropia condicional.
 
-## Achievability by random binning and corner points
+## Atingibilidade por binning aleatório e pontos extremos
 
-Achievability uses random binning. Assign every typical $x^n$ uniformly at random to one of $2^{nR_1}$ bins and every typical $y^n$ to one of $2^{nR_2}$ bins. The decoder searches for a pair in the received bins that is jointly typical at the chosen type. The method-of-types packing count shows that the probability of a false jointly typical pair vanishes when the three inequalities hold. At the corner $(H(X\mid Y),H(Y))$ encoder 2 sends its full compressed description and encoder 1 sends a bin index at conditional rate $H(X\mid Y)$ that resolves $X^n$ once $Y^n$ is known at the decoder.
+A atingibilidade usa binning aleatório. Atribua cada $x^n$ típico uniformemente ao acaso a um de $2^{nR_1}$ bins e cada $y^n$ típico a um de $2^{nR_2}$ bins. O decodificador procura um par nos bins recebidos que seja conjuntamente típico no tipo escolhido. A contagem de empacotamento pelo método dos tipos mostra que a probabilidade de um par falsamente conjuntamente típico tende a zero quando as três desigualdades são satisfeitas. No extremo $(H(X\mid Y),H(Y))$, o codificador 2 envia sua descrição comprimida completa e o codificador 1 envia um índice de bin a uma taxa condicional $H(X\mid Y)$ que resolve $X^n$ uma vez que $Y^n$ é conhecido no decodificador.
 
-## Theorem
+## Teorema
 
-For iid pairs $(X_i,Y_i)$ encoded separately and decoded jointly, the achievable rate region for vanishing block error is
+Para pares i.i.d. $(X_i,Y_i)$ codificados separadamente e decodificados conjuntamente, a região de taxas atingível para erro de bloco tendendo a zero é
 $$R_1\ge H(X\mid Y),\qquad R_2\ge H(Y\mid X),\qquad R_1+R_2\ge H(X,Y).$$
-Achievability follows from random binning: each typical $x^n$ and $y^n$ is assigned to a bin of size $2^{nR_1}$ or $2^{nR_2}$, and the probability that the received bins contain a false jointly typical pair vanishes when the three inequalities hold. The converse applies Fano's inequality and the chain rule to the two bin indices.
+A atingibilidade decorre do binning aleatório: cada $x^n$ e $y^n$ típico é atribuído a um bin de tamanho $2^{nR_1}$ ou $2^{nR_2}$, e a probabilidade de que os bins recebidos contenham um par falsamente conjuntamente típico tende a zero quando as três desigualdades são satisfeitas. A recíproca aplica a desigualdade de Fano e a regra da cadeia aos dois índices de bin.
 
-## Worked example
+## Exemplo resolvido
 
-Let two correlated sources have $H(X)=3$ bits, $H(Y)=3$ bits and $I(X;Y)=1$ bit per symbol. Then the joint entropy is
-$$H(X,Y)=H(X)+H(Y)-I(X;Y)=3+3-1=5\text{ bits per symbol pair}.$$
-The conditional entropies are $H(X\mid Y)=3-1=2$ bits and $H(Y\mid X)=3-1=2$ bits. The Slepian-Wolf constraints are therefore $R_1\ge 2$, $R_2\ge 2$ and $R_1+R_2\ge 5$. The symmetric operating point $(2.5,2.5)$ is achievable by time sharing between the corners $(2,3)$ and $(3,2)$, and the minimum total rate is 5 bits per symbol pair. Separate marginal compression would spend $3+3=6$ bits and waste the one bit of mutual information.
+Suponha que duas fontes correlacionadas tenham $H(X)=3$ bits, $H(Y)=3$ bits e $I(X;Y)=1$ bit por símbolo. Então a entropia conjunta é
+$$H(X,Y)=H(X)+H(Y)-I(X;Y)=3+3-1=5\text{ bits por par de símbolos}.$$
+As entropias condicionais são $H(X\mid Y)=3-1=2$ bits e $H(Y\mid X)=3-1=2$ bits. As restrições de Slepian-Wolf são, portanto, $R_1\ge 2$, $R_2\ge 2$ e $R_1+R_2\ge 5$. O ponto de operação simétrico $(2{,}5;2{,}5)$ é atingível por compartilhamento de tempo entre os extremos $(2,3)$ e $(3,2)$, e a taxa total mínima é 5 bits por par de símbolos. A compressão marginal separada gastaria $3+3=6$ bits e desperdiçaria o único bit de informação mútua.
 
-## Counterexample
+## Contraexemplo
 
-The corner conditions cannot be relaxed by making the other encoder more generous. If $R_2=3=H(Y)$ is enough to reconstruct $Y$ without side information, one might guess $R_1$ could fall below $H(X\mid Y)=2$ because the decoder has plenty of bits from encoder 2. But if $R_1=1$ and $R_2=3$, then the sum $R_1+R_2=4$ is below $H(X,Y)=5$ and $R_1$ is below $H(X\mid Y)=2$, so by the converse many $X^n$ sequences consistent with $Y^n$ fall into the same bin and decoding fails with high probability. Extra rate for one source cannot substitute for the conditional entropy requirement on the other below the region boundary.
+As condições dos extremos não podem ser relaxadas tornando o outro codificador mais generoso. Se $R_2=3=H(Y)$ é suficiente para reconstruir $Y$ sem informação lateral, poder-se-ia supor que $R_1$ poderia cair abaixo de $H(X\mid Y)=2$ porque o decodificador tem muitos bits vindos do codificador 2. Mas se $R_1=1$ e $R_2=3$, então a soma $R_1+R_2=4$ está abaixo de $H(X,Y)=5$ e $R_1$ está abaixo de $H(X\mid Y)=2$, de modo que, pela recíproca, muitas sequências $X^n$ consistentes com $Y^n$ caem no mesmo bin e a decodificação falha com alta probabilidade. Taxa extra para uma fonte não pode substituir a exigência de entropia condicional sobre a outra abaixo da fronteira da região.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to think distributed coding must pay an extra sum-rate cost compared with joint encoding, or that the encoders need to communicate with each other before sending their bin indices. Another error is to use only the sum-rate bound $R_1+R_2\ge H(X,Y)$ and ignore the conditional bounds $R_1\ge H(X\mid Y)$ and $R_2\ge H(Y\mid X)$, which cut off the lower corners of the achievable region.
+Um erro comum é pensar que a codificação distribuída deve pagar um custo extra de taxa soma em comparação com a codificação conjunta, ou que os codificadores precisam se comunicar entre si antes de enviar seus índices de bin. Outro erro é usar apenas o limite de taxa soma $R_1+R_2\ge H(X,Y)$ e ignorar os limites condicionais $R_1\ge H(X\mid Y)$ e $R_2\ge H(Y\mid X)$, que cortam os extremos inferiores da região atingível.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on mutual information and chain rules and connects to multiple-access channel capacity via binning duality.
+Esta aula se baseia em informação mútua e regras da cadeia e se conecta à capacidade do canal de acesso múltiplo por meio da dualidade do binning.

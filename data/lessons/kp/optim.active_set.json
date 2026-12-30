@@ -1,49 +1,49 @@
 [
   {
-    "label": "Choose the working set",
-    "section": "Choosing the working set",
+    "label": "Escolha o conjunto de trabalho",
+    "section": "Escolha do conjunto de trabalho",
     "subgoals": [
-      "start from a feasible point",
-      "select active constraints",
-      "solve the equality subproblem"
+      "partir de um ponto viável",
+      "selecionar as restrições ativas",
+      "resolver o subproblema de igualdade"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "The working set at the optimum",
-      "caption": "The working set is the list of constraints treated as equalities. Here both resource constraints are in it, and solving stationarity with those two normals gives positive multipliers.",
+      "title": "O conjunto de trabalho no ótimo",
+      "caption": "O conjunto de trabalho é a lista de restrições tratadas como igualdades. Aqui, ambas as restrições de recurso fazem parte dele, e resolver a estacionariedade com essas duas normais fornece multiplicadores positivos.",
       "params": {
         "mode": "feasible",
         "candidateX": 2,
         "candidateY": 1
       },
       "predict": {
-        "question": "How many constraints are in the working set at (2, 1)?",
+        "question": "Quantas restrições há no conjunto de trabalho em (2, 1)?",
         "options": [
-          "None",
-          "One",
-          "Two"
+          "Nenhuma",
+          "Uma",
+          "Duas"
         ],
         "answer": 2,
-        "explain": "Both resource constraints hold with equality at (2, 1), so the working set has two members. The two nonnegativity bounds hold strictly and stay out of the set."
+        "explain": "Ambas as restrições de recurso valem com igualdade em (2, 1), então o conjunto de trabalho tem dois membros. As duas restrições de não negatividade valem estritamente e ficam fora do conjunto."
       }
     }
   },
   {
-    "label": "Take an active-set step",
-    "section": "Taking an active-set step",
+    "label": "Dê um passo do método de conjunto ativo",
+    "section": "Dando um passo de conjunto ativo",
     "subgoals": [
-      "compute the direction",
-      "limit the step by feasibility",
-      "add or drop one constraint"
+      "calcular a direção",
+      "limitar o passo pela viabilidade",
+      "adicionar ou remover uma restrição"
     ]
   },
   {
-    "label": "Test optimality on a face",
-    "section": "Testing optimality on a face",
+    "label": "Teste a otimalidade em uma face",
+    "section": "Teste de otimalidade em uma face",
     "subgoals": [
-      "check the reduced gradient",
-      "require non-negative multipliers",
-      "use a negative multiplier to leave the face"
+      "verificar o gradiente reduzido",
+      "exigir multiplicadores não negativos",
+      "usar um multiplicador negativo para sair da face"
     ]
   }
 ]

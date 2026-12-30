@@ -1,29 +1,29 @@
 [
   {
-    "label": "The critical parameter",
-    "section": "The critical parameter",
+    "label": "O parâmetro crítico",
+    "section": "O parâmetro crítico",
     "subgoals": [
-      "Locate the imaginary crossing",
-      "Compare with the parameter",
-      "Decide stability"
+      "Localizar o cruzamento imaginário",
+      "Comparar com o parâmetro",
+      "Decidir a estabilidade"
     ]
   },
   {
-    "label": "The frequency",
-    "section": "The frequency",
+    "label": "A frequência",
+    "section": "A frequência",
     "subgoals": [
-      "Read the imaginary part",
-      "Square the frequency",
-      "Name the cycle period"
+      "Ler a parte imaginária",
+      "Elevar a frequência ao quadrado",
+      "Nomear o período do ciclo"
     ]
   },
   {
-    "label": "The amplitude",
-    "section": "The amplitude",
+    "label": "A amplitude",
+    "section": "A amplitude",
     "subgoals": [
-      "Measure the parameter gap",
-      "Square the amplitude",
-      "See the square-root law"
+      "Medir a diferença do parâmetro",
+      "Elevar a amplitude ao quadrado",
+      "Observar a lei da raiz quadrada"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The Polyak step size
+# O tamanho do passo de Polyak
 
-The Polyak step uses an estimate of the optimal value to set the step. It removes the tuning that a plain diminishing schedule needs.
+O passo de Polyak usa uma estimativa do valor ótimo para definir o passo. Ele elimina o ajuste fino que um cronograma decrescente simples exige.
 
-## The unknown optimum
+## O ótimo desconhecido
 
-The step formula divides the gap to the estimated optimum by the squared norm of the subgradient. The estimate can be the best value seen so far.
+A fórmula do passo divide a lacuna até o ótimo estimado pelo quadrado da norma do subgradiente. A estimativa pode ser o melhor valor observado até o momento.
 
-## The step formula
+## A fórmula do passo
 
-A larger gap gives a longer step and a larger subgradient gives a shorter one. The step is exactly the distance that would reach the target along the chosen direction.
+Uma lacuna maior resulta em um passo mais longo, e um subgradiente maior resulta em um passo mais curto. O passo é exatamente a distância que alcançaria o alvo ao longo da direção escolhida.
 
-## The stopping test
+## O teste de parada
 
-When the best value is within the tolerance of the estimate the method stops. The gap also supplies a certificate of near optimality.
+Quando o melhor valor está dentro da tolerância da estimativa, o método para. A lacuna também fornece um certificado de quase otimalidade.
 
-To check your understanding, compute the value gap, compare the new value with the best and subtract the best value from the estimate.
+Para verificar seu entendimento, calcule a lacuna de valor, compare o novo valor com o melhor e subtraia o melhor valor da estimativa.
 
-The estimate must not be below the true optimum. A lower estimate makes the step too long and can destabilise the method.
+A estimativa não deve ficar abaixo do ótimo verdadeiro. Uma estimativa menor torna o passo longo demais e pode desestabilizar o método.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a convergir, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

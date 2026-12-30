@@ -1,185 +1,185 @@
-> Content sourced from [Algebrica](https://algebrica.org/little-o-notation/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/little-o-notation/), CC BY-NC 4.0
 
-## What is little-o notation
+## O que é a notação o pequeno
 
-The symbol \( o(x) \), referred to as little-o of \(x\), belongs to the Landau symbol family, which is used to characterise asymptotic relationships between functions. This notation indicates that one function is negligible compared to another as the input approaches a given limit. Thus, \( o(x) \) formalises [asymptotic](<../asymptotes/>) control by signifying that the growth rate of one function is insignificant relative to the other in the [limit](<../limits/>).
+O símbolo \( o(x) \), chamado de o pequeno de \(x\), pertence à família dos símbolos de Landau, que são usados para caracterizar relações assintóticas entre funções. Essa notação indica que uma função é desprezível em comparação com outra quando a entrada se aproxima de um determinado limite. Assim, \( o(x) \) formaliza o controle [assintótico](<../asymptotes/>) ao significar que a taxa de crescimento de uma função é insignificante em relação à outra no [limite](<../limits/>).
 
-Let \( f, g : A \to \mathbb{R} \) (or \( \mathbb{C} \)) be two [functions](<../functions/>), and let \( x_0 \) be a limit point of \( A \). We say that \( f(x) \) is little-o of \( g(x) \) as \( x \to x_0 \) if \( g(x) \neq 0 \) in a neighborhood of \( x_0 \) (except possibly at \( x_0 \) itself) and:
+Sejam \( f, g : A \to \mathbb{R} \) (ou \( \mathbb{C} \)) duas [funções](<../functions/>), e seja \( x_0 \) um ponto de acumulação de \( A \). Dizemos que \( f(x) \) é o pequeno de \( g(x) \) quando \( x \to x_0 \) se \( g(x) \neq 0 \) em uma vizinhança de \( x_0 \) (exceto possivelmente no próprio \( x_0 \)) e:
 
 \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = 0 \]
 
-Equivalently, for every \( \varepsilon > 0 \) there exists \( \delta > 0 \) such that whenever \( 0 < |x - x_0| < \delta \), we have \( |f(x)| \le \varepsilon \cdot |g(x)| \). This definition means that \( f(x) \) grows asymptotically slower than \( g(x) \) near \( x_0 \).
+De forma equivalente, para todo \( \varepsilon > 0 \) existe \( \delta > 0 \) tal que, sempre que \( 0 < |x - x_0| < \delta \), temos \( |f(x)| \le \varepsilon \cdot |g(x)| \). Essa definição significa que \( f(x) \) cresce assintoticamente mais devagar que \( g(x) \) perto de \( x_0 \).
 
-> This notation applies to limits at infinity by replacing \( x \to x_0 \) with \( x \to \infty \). It also applies to [sequences](<../sequences/>), where the independent variable \( x \) is replaced by \( n \to \infty \).
+> Essa notação se aplica a limites no infinito substituindo \( x \to x_0 \) por \( x \to \infty \). Ela também se aplica a [sequências](<../sequences/>), em que a variável independente \( x \) é substituída por \( n \to \infty \).
 
-## Example 1
+## Exemplo 1
 
-To make the concept clearer, let us consider a simple example given by the following limit:
+Para tornar o conceito mais claro, consideremos um exemplo simples dado pelo seguinte limite:
 
 \[\lim_{x \to 0} \frac{x^2}{x} = \lim_{x \to 0} x = 0 \]
 
-This limit demonstrates that \( x^2 \) grows asymptotically slower than \( x \) as \( x \) approaches 0. Therefore, we can write:
+Esse limite demonstra que \( x^2 \) cresce assintoticamente mais devagar que \( x \) quando \( x \) se aproxima de 0. Portanto, podemos escrever:
 
-\[x^2 = o(x) \quad \text{as} \quad x \to 0 \]
+\[x^2 = o(x) \quad \text{quando} \quad x \to 0 \]
 
-Let’s explore why this is the case. If we compare \(x\) and \(x^2\) as \(x\) approaches zero, we observe that both functions tend to zero, but at different rates. The graph clearly shows that, near zero, \(x^2\) is much smaller than \(x\).
+Vamos explorar por que isso acontece. Se compararmos \(x\) e \(x^2\) quando \(x\) se aproxima de zero, observamos que ambas as funções tendem a zero, mas a taxas diferentes. O gráfico mostra claramente que, perto de zero, \(x^2\) é muito menor que \(x\).
 
 ![](/diagrams/algebrica/little-o-1.png)
 
-Here are a few examples:
+Aqui estão alguns exemplos:
 
-  * If \(x = 0.1\), then \(x = 0.1\) and \(x^2 = 0.01\).
-  * If \(x = 0.01\), then \(x = 0.01\) and \(x^2 = 0.0001\).
-  * If \(x = 0.001\), then \(x = 0.001\) and \(x^2 = 0.000001\).
+  * Se \(x = 0,1\), então \(x = 0,1\) e \(x^2 = 0,01\).
+  * Se \(x = 0,01\), então \(x = 0,01\) e \(x^2 = 0,0001\).
+  * Se \(x = 0,001\), então \(x = 0,001\) e \(x^2 = 0,000001\).
 
 
-As these examples show, \(x^2\) becomes much smaller than \(x\) as \(x\) approaches zero. This is the key idea behind the little-o notation: it captures the fact that one function can become asymptotically negligible compared to another as the input approaches a particular value.
+Como esses exemplos mostram, \(x^2\) se torna muito menor que \(x\) quando \(x\) se aproxima de zero. Essa é a ideia central por trás da notação o pequeno: ela captura o fato de que uma função pode se tornar assintoticamente desprezível em comparação com outra quando a entrada se aproxima de um determinado valor.
 
-## Example 2
+## Exemplo 2
 
-Little-o notation remains applicable when the input increases without bound. The following limit illustrates this as \( x \to \infty \):
+A notação o pequeno continua aplicável quando a entrada cresce sem limite. O limite a seguir ilustra isso quando \( x \to \infty \):
 
 \[\lim_{x \to \infty} \frac{x}{x^2} = \lim_{x \to \infty} \frac{1}{x} = 0 \]
 
-Because the ratio approaches zero, the following expression holds:
+Como a razão tende a zero, vale a seguinte expressão:
 
-\[x = o(x^2) \quad \text{as} \quad x \to \infty \]
+\[x = o(x^2) \quad \text{quando} \quad x \to \infty \]
 
-This result indicates that \( x \) grows asymptotically more slowly than \( x^2 \) as \( x \) increases without bound. More generally, for any two polynomials \( x^a \) and \( x^b \) with \( a < b \), the following relationship holds:
+Esse resultado indica que \( x \) cresce assintoticamente mais devagar que \( x^2 \) quando \( x \) cresce sem limite. De modo mais geral, para quaisquer dois polinômios \( x^a \) e \( x^b \) com \( a < b \), vale a seguinte relação:
 
-\[x^a = o(x^b) \quad \text{as} \quad x \to \infty \]
+\[x^a = o(x^b) \quad \text{quando} \quad x \to \infty \]
 
-Another example compares a logarithmic function with a power function. Since:
+Outro exemplo compara uma função logarítmica com uma função potência. Como:
 
 \[\lim_{x \to \infty} \frac{\log x}{x} = 0 \]
 
-it follows that \( \log x = o(x) \) as \( x \to \infty \). This result is particularly relevant in algorithm analysis, as it confirms that logarithmic growth is strictly dominated by linear growth.
+segue que \( \log x = o(x) \) quando \( x \to \infty \). Esse resultado é particularmente relevante na análise de algoritmos, pois confirma que o crescimento logarítmico é estritamente dominado pelo crescimento linear.
 
-> The little-o condition at infinity parallels the condition at a finite point: the ratio of the two functions must approach zero as the input increases without bound, rather than as it approaches a fixed value.
+> A condição de o pequeno no infinito é análoga à condição em um ponto finito: a razão das duas funções deve tender a zero quando a entrada cresce sem limite, em vez de quando ela se aproxima de um valor fixo.
 
-## The meaning of \( o(1) \)
+## O significado de \( o(1) \)
 
-The symbol \( o(1) \) represents the class of functions that tend to zero as \( x \) approaches a specific point \( x_0 \). In other words, a function \( f(x) \) is said to belong to \( o(1) \) when it becomes infinitesimally small compared to a constant, specifically 1, in the limit \( x \to x_0 \). Formally, we write \(f(x) = o(1)\) as \(x \to x_0\) if and only if:
+O símbolo \( o(1) \) representa a classe de funções que tendem a zero quando \( x \) se aproxima de um ponto específico \( x_0 \). Em outras palavras, dizemos que uma função \( f(x) \) pertence a \( o(1) \) quando ela se torna infinitesimalmente pequena em comparação com uma constante, especificamente 1, no limite \( x \to x_0 \). Formalmente, escrevemos \(f(x) = o(1)\) quando \(x \to x_0\) se, e somente se:
 
 \[\lim_{x \to x_0} \frac{f(x)}{1} = \lim_{x \to x_0} f(x) = 0 \]
 
-The set of all functions that belong to \( o(1) \) can be described as follows:
+O conjunto de todas as funções que pertencem a \( o(1) \) pode ser descrito da seguinte forma:
 
 \[o_{x_0}(1) = \lbrace f : B(x_0, \delta) \setminus \\{x_0\\} \to \mathbb{R} \,\Big|\, \lim_{x \to x_0} f(x) = 0 \rbrace \]
 
-In practice, this expression is used to describe the concept of \( o(1) \) by specifying that:
+Na prática, essa expressão é usada para descrever o conceito de \( o(1) \) especificando que:
 
-  * The functions considered must be defined on a neighborhood of \( x_0 \), excluding the point \( x_0 \) itself.
-  * The function must tend to zero as \( x \) approaches \( x_0 \).
-  * The notation \( o(1) \) represents the set of all functions that are infinitesimal compared to a constant, specifically to 1.
-  * The symbol \( B(x_0, \delta) \) denotes an open neighborhood of \( x_0 \) with radius \( \delta \), where the function is defined and the limit is taken.
+  * As funções consideradas devem estar definidas em uma vizinhança de \( x_0 \), excluindo o próprio ponto \( x_0 \).
+  * A função deve tender a zero quando \( x \) se aproxima de \( x_0 \).
+  * A notação \( o(1) \) representa o conjunto de todas as funções que são infinitesimais em comparação com uma constante, especificamente com 1.
+  * O símbolo \( B(x_0, \delta) \) denota uma vizinhança aberta de \( x_0 \) com raio \( \delta \), na qual a função está definida e o limite é tomado.
 
 
-## Example 3
+## Exemplo 3
 
-Let us consider the limit:
+Consideremos o limite:
 
 \[\lim_{x \to 0} \frac{\sin(x)}{x} \]
 
-Using the Taylor expansion of \( \sin(x) \) near zero, we have:
+Usando a expansão de Taylor de \( \sin(x) \) perto de zero, temos:
 
-\[\sin(x) = x - \frac{x^3}{6} + o(x^3) \quad \text{as} \quad x \to 0 \]
+\[\sin(x) = x - \frac{x^3}{6} + o(x^3) \quad \text{quando} \quad x \to 0 \]
 
 
-Dividing both sides by \( x \), we get:
+Dividindo ambos os lados por \( x \), obtemos:
 
-\[\frac{\sin(x)}{x} = 1 - \frac{x^2}{6} + o(x^2) \quad \text{as} \quad x \to 0 \]
+\[\frac{\sin(x)}{x} = 1 - \frac{x^2}{6} + o(x^2) \quad \text{quando} \quad x \to 0 \]
 
-Now observe that both the term \( \frac{x^2}{6} \) and the remainder \( o(x^2) \) tend to zero as \( x \to 0 \).
+Agora observe que tanto o termo \( \frac{x^2}{6} \) quanto o resto \( o(x^2) \) tendem a zero quando \( x \to 0 \).
 
-Therefore, as \(x \to 0\) we can write:
+Portanto, quando \(x \to 0\) podemos escrever:
 
 \[\frac{\sin(x)}{x} = 1 + o(1) \]
 
-> This expression shows that the difference between \( \frac{\sin(x)}{x} \) and the constant 1 tends to zero in the limit, and the correction terms are asymptotically smaller than 1.
+> Essa expressão mostra que a diferença entre \( \frac{\sin(x)}{x} \) e a constante 1 tende a zero no limite, e os termos de correção são assintoticamente menores que 1.
 
-## Properties
+## Propriedades
 
-One fundamental property of the little-o notation is that, by definition, if \( g(x) = o(f(x)) \) as \( x \to x_0 \), then the ratio of the two functions tends to zero. In formal terms:
+Uma propriedade fundamental da notação o pequeno é que, por definição, se \( g(x) = o(f(x)) \) quando \( x \to x_0 \), então a razão das duas funções tende a zero. Em termos formais:
 
 \[\lim_{x \to x_0} \frac{o(f(x))}{f(x)} = 0 \]
 
 
-Multiplying a function by a nonzero constant does not change its asymptotic behavior in little-o notation. For any constant \( c \in \mathbb{R} \) and function \( g(x) \), as \(x \to x_0\), we have:
+Multiplicar uma função por uma constante não nula não altera seu comportamento assintótico na notação o pequeno. Para qualquer constante \( c \in \mathbb{R} \) e função \( g(x) \), quando \(x \to x_0\), temos:
 
 \[o(c \cdot g(x)) = o(g(x)) \]
 
 \[c \cdot o(g(x)) = o(g(x)) \]
 
-> This shows that little-o notation is about relative growth: scaling by a constant factor does not affect the asymptotic behavior near \( x_0 \).
+> Isso mostra que a notação o pequeno trata do crescimento relativo: multiplicar por um fator constante não afeta o comportamento assintótico perto de \( x_0 \).
 
 
-Little-o terms also behave predictably under addition. The sum of two little-o terms of the same function remains a little-o term of that function. Formally as \(x \to x_0\):
+Os termos o pequeno também se comportam de forma previsível sob adição. A soma de dois termos o pequeno da mesma função continua sendo um termo o pequeno dessa função. Formalmente, quando \(x \to x_0\):
 
 \[o(f(x)) + o(f(x)) = o(f(x)) \]
 
-> This means that adding two functions that are each asymptotically smaller than \( f(x) \) does not affect the fact that the sum is still asymptotically smaller than \( f(x) \).
+> Isso significa que somar duas funções que são, cada uma, assintoticamente menores que \( f(x) \) não altera o fato de que a soma ainda é assintoticamente menor que \( f(x) \).
 
 
-When multiplying a little-o term by a function, the result is a new little-o term where the asymptotic behavior scales accordingly. Specifically, for functions \( f(x) \) and \( g(x) \), as \(x \to x_0\):
+Ao multiplicar um termo o pequeno por uma função, o resultado é um novo termo o pequeno em que o comportamento assintótico se ajusta de acordo. Especificamente, para funções \( f(x) \) e \( g(x) \), quando \(x \to x_0\):
 
 \[f(x) \, o(g(x)) = o(f(x)g(x)) \]
 
-For example, if \( g(x) = x \) and \( o(g(x)) = o(x) \), then multiplying by \( f(x) = x^2 \) gives:
+Por exemplo, se \( g(x) = x \) e \( o(g(x)) = o(x) \), então multiplicando por \( f(x) = x^2 \) obtemos:
 
 \[x^2 \cdot o(x) = o(x^3) \]
 
 
-Another important property of the little-o notation involves powers of functions. If a function \( f(x) \) is asymptotically smaller than \( g(x) \) as \( x \to x_0 \), then raising both functions to the same positive power preserves the little-o relationship. Formally, for \( a > 0 \) if \(f(x) = o(g(x)) \) as \(x \to x_0\) then \([f(x)]^a = o([g(x)]^a)\) as \(x \to x_0\).
+Outra propriedade importante da notação o pequeno envolve potências de funções. Se uma função \( f(x) \) é assintoticamente menor que \( g(x) \) quando \( x \to x_0 \), então elevar ambas as funções à mesma potência positiva preserva a relação o pequeno. Formalmente, para \( a > 0 \), se \(f(x) = o(g(x)) \) quando \(x \to x_0\), então \([f(x)]^a = o([g(x)]^a)\) quando \(x \to x_0\).
 
-This property demonstrates that the asymptotic behaviour remains consistent when scaled by positive powers. if \( f(x) \) becomes negligible compared to \( g(x) \), then \( [f(x)]^a \) is also negligible compared to \( [g(x)]^a \) as \( x \to x_0 \). For example, if \( f(x) = o(x) \) as \( x \to 0 \), then as \(x \to x_0\) we have:
+Essa propriedade demonstra que o comportamento assintótico permanece consistente quando escalado por potências positivas. Se \( f(x) \) se torna desprezível em comparação com \( g(x) \), então \( [f(x)]^a \) também é desprezível em comparação com \( [g(x)]^a \) quando \( x \to x_0 \). Por exemplo, se \( f(x) = o(x) \) quando \( x \to 0 \), então quando \(x \to x_0\) temos:
 
 \[[f(x)]^2 = o(x^2) \]
 
 
-Little-o notation exhibits transitivity. Specifically, if \( f(x) = o(g(x)) \) and \( g(x) = o(h(x)) \) as \( x \to x_0 \), then:
+A notação o pequeno apresenta transitividade. Especificamente, se \( f(x) = o(g(x)) \) e \( g(x) = o(h(x)) \) quando \( x \to x_0 \), então:
 
-\[f(x) = o(h(x)) \quad \text{as} \quad x \to x_0 \]
+\[f(x) = o(h(x)) \quad \text{quando} \quad x \to x_0 \]
 
-This result follows directly from the definition. Since both ratios approach zero, their product also approaches zero, and therefore \( f(x)/h(x) \to 0 \). For example, since \( x^3 = o(x^2) \) and \( x^2 = o(x) \) as \( x \to 0 \), it follows that \( x^3 = o(x) \) as \( x \to 0 \).
+Esse resultado decorre diretamente da definição. Como ambas as razões tendem a zero, seu produto também tende a zero e, portanto, \( f(x)/h(x) \to 0 \). Por exemplo, como \( x^3 = o(x^2) \) e \( x^2 = o(x) \) quando \( x \to 0 \), segue que \( x^3 = o(x) \) quando \( x \to 0 \).
 
-> This property enables the composition of chains of asymptotic comparisons: if \(f\) grows more slowly than \(g\), and \(g\) grows more slowly than \(h\), then \(f\) also grows more slowly than \(h\).
+> Essa propriedade permite compor cadeias de comparações assintóticas: se \(f\) cresce mais devagar que \(g\), e \(g\) cresce mais devagar que \(h\), então \(f\) também cresce mais devagar que \(h\).
 
 
-The composition of two little-o terms reduces to a single term. Specifically, if \( h(x) = o(g(x)) \) and \( g(x) = o(f(x)) \) as \( x \to x_0 \), then any function that is little-o of \( g \) is also little-o of \( f \). In compact notation:
+A composição de dois termos o pequeno se reduz a um único termo. Especificamente, se \( h(x) = o(g(x)) \) e \( g(x) = o(f(x)) \) quando \( x \to x_0 \), então qualquer função que seja o pequeno de \( g \) também é o pequeno de \( f \). Em notação compacta:
 
-\[o(o(f(x))) = o(f(x)) \quad \text{as} \quad x \to x_0 \]
+\[o(o(f(x))) = o(f(x)) \quad \text{quando} \quad x \to x_0 \]
 
-This result follows directly from the transitivity property: if \( h = o(g) \) and \( g = o(f) \), then \( h = o(f) \). For example, since \( x^2 = o(x) \) as \( x \to 0 \), any function that is \( o(x^2) \) is also \( o(x) \).
+Esse resultado decorre diretamente da propriedade de transitividade: se \( h = o(g) \) e \( g = o(f) \), então \( h = o(f) \). Por exemplo, como \( x^2 = o(x) \) quando \( x \to 0 \), qualquer função que seja \( o(x^2) \) também é \( o(x) \).
 
-> This property is especially useful for simplifying nested asymptotic expressions, as it ensures that iterated little-o terms can be represented by a single term.
+> Essa propriedade é especialmente útil para simplificar expressões assintóticas aninhadas, pois garante que termos o pequeno iterados podem ser representados por um único termo.
 
-## Distinction Between Little-o and Big-O Notation
+## Distinção entre a notação o pequeno e a notação O grande
 
-Little-o and [Big-O notation](<../big-o-notation/>) are both members of the Landau symbol family, but they describe distinct asymptotic behaviours. Big-O notation provides an upper bound for a function up to a constant multiple, whereas little-o notation imposes a stricter requirement: the ratio of the two functions must approach zero in the limit.
+A notação o pequeno e a [notação O grande](<../big-o-notation/>) são ambas membros da família dos símbolos de Landau, mas descrevem comportamentos assintóticos distintos. A notação O grande fornece um limite superior para uma função a menos de um múltiplo constante, enquanto a notação o pequeno impõe uma exigência mais estrita: a razão das duas funções deve tender a zero no limite.
 
-Formally, \( f(x) = O(g(x)) \) as \( x \to x_0 \) if there exist constants \( M > 0 \) and \( \delta > 0 \) such that: \(|f(x)| \leq M |g(x)| \) whenever \(0 < |x - x_0| < \delta\). This distinction is illustrated by the following example.
+Formalmente, \( f(x) = O(g(x)) \) quando \( x \to x_0 \) se existem constantes \( M > 0 \) e \( \delta > 0 \) tais que: \(|f(x)| \leq M |g(x)| \) sempre que \(0 < |x - x_0| < \delta\). Essa distinção é ilustrada pelo exemplo a seguir.
 
-As \( x \to 0 \), \( x^2 = o(x) \), which also implies \( x^2 = O(x) \). However, \( x = O(x) \) does not imply \( x = o(x) \), as demonstrated below:
+Quando \( x \to 0 \), \( x^2 = o(x) \), o que também implica \( x^2 = O(x) \). No entanto, \( x = O(x) \) não implica \( x = o(x) \), como demonstrado abaixo:
 
 \[\lim_{x \to 0} \frac{x}{x} = 1 \neq 0 \]
 
-The limit fails to vanish, so the little-o condition is not satisfied. This asymmetry is the heart of the distinction: little-o requires the ratio to go to zero, while Big-O only requires it to stay bounded.
+O limite não se anula, então a condição de o pequeno não é satisfeita. Essa assimetria é o cerne da distinção: o pequeno exige que a razão tenda a zero, enquanto O grande exige apenas que ela permaneça limitada.
 
-This relationship can be visualised in terms of set inclusion: the set of functions satisfying \( f = o(g) \) is strictly contained within the set of functions satisfying \( f = O(g) \). Every little-o relationship is also a Big-O relationship, but the converse does not hold.
+Essa relação pode ser visualizada em termos de inclusão de conjuntos: o conjunto de funções que satisfazem \( f = o(g) \) está estritamente contido no conjunto de funções que satisfazem \( f = O(g) \). Toda relação o pequeno é também uma relação O grande, mas a recíproca não vale.
 
-> Little-o notation excludes functions that merely keep pace with \( g \), admitting only those that fall strictly behind in the limit.
+> A notação o pequeno exclui funções que apenas acompanham \( g \), admitindo somente aquelas que ficam estritamente atrás no limite.
 
-## Little-o Notation in Taylor Expansions
+## A notação o pequeno em expansões de Taylor
 
-In [Taylor expansions](<../taylor-series/>), little-o notation provides a rigorous framework for quantifying the error introduced by truncating an infinite series at a finite order. Instead of enumerating each remaining term, the remainder is represented by a single symbol that specifies its precise asymptotic order. Given a function \( f(x) \) that is \( n \) times differentiable at \( x_0 \), its Taylor expansion to order \( n \) takes the form:
+Nas [expansões de Taylor](<../taylor-series/>), a notação o pequeno fornece um arcabouço rigoroso para quantificar o erro introduzido ao truncar uma série infinita em uma ordem finita. Em vez de enumerar cada termo restante, o resto é representado por um único símbolo que especifica sua ordem assintótica precisa. Dada uma função \( f(x) \) que é \( n \) vezes diferenciável em \( x_0 \), sua expansão de Taylor até a ordem \( n \) assume a forma:
 
 \[f(x) = f(x_0) + f'(x_0)(x - x_0) + \frac{f''(x_0)}{2!}(x - x_0)^2 + \cdots + \frac{f^{(n)}(x_0)}{n!}(x - x_0)^n + o\bigl((x - x_0)^n\bigr) \]
 
-The remainder \( o((x - x_0)^n) \) conveys precise asymptotic information. Specifically, the error decreases more rapidly than \( (x - x_0)^n \) as \( x \to x_0 \), rendering it negligible compared to the last explicit term in the expansion.
+O resto \( o((x - x_0)^n) \) transmite informação assintótica precisa. Especificamente, o erro decresce mais rapidamente que \( (x - x_0)^n \) quando \( x \to x_0 \), tornando-o desprezível em comparação com o último termo explícito da expansão.
 
 
-The following table presents the Taylor expansions of commonly encountered functions near \( x = 0 \), each expressed with an explicit little-o remainder:
+A tabela a seguir apresenta as expansões de Taylor de funções comumente encontradas perto de \( x = 0 \), cada uma expressa com um resto o pequeno explícito:
 
 |   
 ---|---  
@@ -189,26 +189,26 @@ The following table presents the Taylor expansions of commonly encountered funct
 \[\ln(1+x) \]| \[x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + o(x^3) \]  
 \[(1+x)^\alpha \]| \[1 + \alpha x + \dfrac{\alpha(\alpha-1)}{2}x^2 + o(x^2) \]  
   
-These expansions are particularly effective for evaluating limits involving indeterminate forms. Replacing the original function with its Taylor expansion transforms the problem into an algebraic manipulation, where the little-o remainder vanishes in the limit. The following example demonstrates this approach:
+Essas expansões são particularmente eficazes para calcular limites envolvendo formas indeterminadas. Substituir a função original por sua expansão de Taylor transforma o problema em uma manipulação algébrica, na qual o resto o pequeno se anula no limite. O exemplo a seguir demonstra essa abordagem:
 
 \[\lim_{x \to 0} \frac{e^x - 1 - x}{x^2} = \lim_{x \to 0} \frac{\dfrac{x^2}{2} + o(x^2)}{x^2} = \frac{1}{2} \]
 
-As \( x \to 0 \), the little-o term becomes negligible, allowing the limit to be determined by the leading coefficient.
+Quando \( x \to 0 \), o termo o pequeno se torna desprezível, permitindo que o limite seja determinado pelo coeficiente principal.
 
-> In a [Taylor expansion](<../taylor-series/>), the little-o remainder does not simply indicate omitted terms; it specifies the rate at which the approximation improves, thereby anchoring the truncation to a precise asymptotic scale.
+> Em uma [expansão de Taylor](<../taylor-series/>), o resto o pequeno não indica apenas termos omitidos; ele especifica a taxa com que a aproximação melhora, ancorando assim o truncamento a uma escala assintótica precisa.
 
-Definition
+Definição
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Advanced
+Avançado
 
 2
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Functions](https://algebrica.org/functions/), [Limits](https://algebrica.org/limits/), are required as prerequisites for this entry.
+Os seguintes conceitos, [Funções](https://algebrica.org/functions/), [Limites](https://algebrica.org/limits/), são exigidos como pré-requisitos para este verbete.

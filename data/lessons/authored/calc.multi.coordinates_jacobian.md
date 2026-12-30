@@ -1,23 +1,23 @@
-# Volume elements in cylindrical and spherical coordinates
+# Elementos de volume em coordenadas cilíndricas e esféricas
 
-## Cylindrical
+## Cilíndricas
 
-Cylindrical coordinates replace the plane's polar coordinates and keep the height:
+As coordenadas cilíndricas substituem as coordenadas polares do plano e mantêm a altura:
 
 \[dV = r\,dr\,d\theta\,dz.\]
 
-The factor \(r\) is the same one the polar area element carries, because moving through a small angle traces an arc whose length grows with the radius. At \(r = 4\) the factor is 4.
+O fator \(r\) é o mesmo que o elemento de área polar carrega, porque percorrer um pequeno ângulo traça um arco cujo comprimento cresce com o raio. Em \(r = 4\) o fator é 4.
 
-## Spherical
+## Esféricas
 
-Spherical coordinates use a radius and two angles, and the volume element is
+As coordenadas esféricas usam um raio e dois ângulos, e o elemento de volume é
 
 \[dV = \rho^2 \sin\varphi\,d\rho\,d\varphi\,d\theta.\]
 
-The factor contains a sine because a small change in the polar angle sweeps an arc of length proportional to \(\sin\varphi\): it is largest at the equator and vanishes at the poles. At \(\rho = 3\) and \(\varphi = \pi/2\) the factor is 9.
+O fator contém um seno porque uma pequena variação no ângulo polar varre um arco de comprimento proporcional a \(\sin\varphi\): é máximo no equador e se anula nos polos. Em \(\rho = 3\) e \(\varphi = \pi/2\) o fator é 9.
 
-## Choosing coordinates
+## Escolha das coordenadas
 
-The coordinates are chosen so the region's boundary is constant in them. A cylinder is easy in cylindrical coordinates, a ball or a cone in spherical, and a box in rectangular, and the volume element carries whatever distortion the choice introduces.
+As coordenadas são escolhidas de modo que a fronteira da região seja constante nelas. Um cilindro é fácil em coordenadas cilíndricas, uma bola ou um cone em esféricas, e uma caixa em retangulares, e o elemento de volume carrega qualquer distorção que a escolha introduza.
 
-Getting the element wrong is the usual mistake, since the limits can be right and the answer still wrong by the missing factor.
+Errar o elemento é o erro habitual, pois os limites podem estar corretos e a resposta ainda assim errada pelo fator que falta.

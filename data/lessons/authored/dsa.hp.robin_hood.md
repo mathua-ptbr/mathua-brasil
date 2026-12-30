@@ -1,45 +1,45 @@
-# Robin Hood hashing and probe-distance variance
+# Hashing de Robin Hood e variância da distância de sondagem
 
-Swapping incoming keys with shorter-probe residents equalizes probe lengths across slots and accelerates unsuccessful lookups at high load factors. This lesson develops Robin Hood hashing and probe-distance variance by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Trocar chaves que chegam por residentes com sondagem mais curta iguala os comprimentos de sondagem entre os slots e acelera buscas malsucedidas em fatores de carga altos. Esta lição desenvolve o hashing de Robin Hood e a variância da distância de sondagem fixando as definições, com foco nas equações que governam o processo e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Robin Hood hashing and probe-distance variance: definitions and notation
+## Hashing de Robin Hood e variância da distância de sondagem: definições e notação
 
-Swapping incoming keys with shorter-probe residents equalizes probe lengths across slots and accelerates unsuccessful lookups at high load factors. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Trocar chaves que chegam por residentes com sondagem mais curta iguala os comprimentos de sondagem entre os slots e acelera buscas malsucedidas em fatores de carga altos. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Robin Hood hashing and probe-distance variance: core result
+## Hashing de Robin Hood e variância da distância de sondagem: resultado central
 
-The central claim for Robin Hood hashing and probe-distance variance is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Swapping incoming keys with shorter-probe residents equalizes probe lengths across slots and accelerates unsuccessful lookups at high load factors. The derivation below records the structural reason this works.
+A afirmação central sobre o hashing de Robin Hood e a variância da distância de sondagem é verificada desdobrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Trocar chaves que chegam por residentes com sondagem mais curta iguala os comprimentos de sondagem entre os slots e acelera buscas malsucedidas em fatores de carga altos. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Robin Hood hashing and probe-distance variance: worked patterns
+## Hashing de Robin Hood e variância da distância de sondagem: padrões resolvidos
 
-Practice for Robin Hood hashing and probe-distance variance varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática em hashing de Robin Hood e variância da distância de sondagem varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Robin Hood hashing and probe-distance variance: Swapping incoming keys with shorter-probe residents equalizes probe lengths across slots and accelerates unsuccessful lookups at high load factors.
+Hashing de Robin Hood e variância da distância de sondagem: trocar chaves que chegam por residentes com sondagem mais curta iguala os comprimentos de sondagem entre os slots e acelera buscas malsucedidas em fatores de carga altos.
 
-## Theorem
+## Teorema
 
-Under the definitions of Robin Hood hashing and probe-distance variance, every finite instance satisfies the characterization summarized here: Swapping incoming keys with shorter-probe residents equalizes probe lengths across slots and accelerates unsuccessful lookups at high load factors.
+Sob as definições de hashing de Robin Hood e variância da distância de sondagem, toda instância finita satisfaz a caracterização aqui resumida: trocar chaves que chegam por residentes com sondagem mais curta iguala os comprimentos de sondagem entre os slots e acelera buscas malsucedidas em fatores de carga altos.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desdobre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A model for Robin Hood hashing and probe-distance variance has 20 degrees of freedom and 3 independent constraints are imposed. How many remain?
+Um modelo para hashing de Robin Hood e variância da distância de sondagem tem 20 graus de liberdade e 3 restrições independentes são impostas. Quantos permanecem?
 
-The answer is **17**. Each independent constraint removes one degree of freedom, so 20 minus 3 = 17 remains.
+A resposta é **17**. Cada restrição independente remove um grau de liberdade, então 20 menos 3 = 17 permanecem.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Robin Hood hashing and probe-distance variance drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do hashing de Robin Hood e da variância da distância de sondagem abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Robin Hood hashing and probe-distance variance is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em hashing de Robin Hood e variância da distância de sondagem é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Linear, quadratic and double-hashing probes.
+Esta lição se baseia em Sondagens linear, quadrática e de hash duplo.

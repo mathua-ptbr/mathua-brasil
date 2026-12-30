@@ -1,29 +1,29 @@
 [
   {
-    "label": "Infinite intervals",
-    "section": "Infinite intervals",
+    "label": "Intervalos infinitos",
+    "section": "Intervalos infinitos",
     "subgoals": [
-      "Map the infinite interval to a finite one",
-      "Apply an ordinary rule there",
-      "Or use weights that decay in the tail"
+      "Mapear o intervalo infinito para um intervalo finito",
+      "Aplicar uma regra comum nesse intervalo",
+      "Ou usar pesos que decaem na cauda"
     ]
   },
   {
-    "label": "Worked: the danger of truncation",
-    "section": "Worked: the danger of truncation",
+    "label": "Exemplo resolvido: o perigo do truncamento",
+    "section": "Resolvido: o perigo do truncamento",
     "subgoals": [
-      "Cut the tail at some point",
-      "Estimate the neglected mass",
-      "See why the error is hidden"
+      "Cortar a cauda em algum ponto",
+      "Estimar a massa negligenciada",
+      "Ver por que o erro fica oculto"
     ]
   },
   {
-    "label": "Unbounded integrands",
-    "section": "Unbounded integrands",
+    "label": "Integrandos ilimitados",
+    "section": "Integrandos ilimitados",
     "subgoals": [
-      "Find where the integrand blows up",
-      "Substitute to remove the singularity",
-      "Or cluster the nodes there"
+      "Encontrar onde o integrando explode",
+      "Substituir para remover a singularidade",
+      "Ou concentrar os nós nesse ponto"
     ]
   }
 ]

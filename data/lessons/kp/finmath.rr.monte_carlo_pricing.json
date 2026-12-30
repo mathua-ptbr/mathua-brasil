@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of the Monte Carlo estimator",
-    "section": "Monte Carlo option pricing and variance reduction: definition and assumptions",
+    "label": "Definições do estimador de Monte Carlo",
+    "section": "Precificação de opções por Monte Carlo e redução de variância: definição e hipóteses",
     "subgoals": [
-      "Define the discounted payoff estimator as the sample average of independent risk-neutral draws",
-      "Write the standard error formula using sample standard deviation divided by square root of n",
-      "State the unbiasedness, finite-variance and central-limit assumptions for confidence intervals"
+      "Definir o estimador do valor presente do pagamento como a média amostral de sorteios independentes sob a medida neutra ao risco",
+      "Escrever a fórmula do erro padrão usando o desvio padrão amostral dividido pela raiz quadrada de n",
+      "Enunciar as hipóteses de não tendenciosidade, variância finita e teorema central do limite para intervalos de confiança"
     ]
   },
   {
-    "label": "Variance reduction derivations",
-    "section": "Monte Carlo option pricing and variance reduction: derivation and core formulas",
+    "label": "Deduções de redução de variância",
+    "section": "Precificação de opções por Monte Carlo e redução de variância: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the variance of an antithetic pair average in terms of payoff correlation",
-      "Derive the variance-minimizing control variate coefficient from the quadratic variance formula",
-      "Explain why the Monte Carlo standard error scales as one over square root of n"
+      "Deduzir a variância da média de um par antitético em termos da correlação dos pagamentos",
+      "Deduzir o coeficiente da variável de controle que minimiza a variância a partir da fórmula quadrática da variância",
+      "Explicar por que o erro padrão de Monte Carlo escala como um sobre a raiz quadrada de n"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Monte Carlo option pricing and variance reduction: worked example and boundary cases",
+    "label": "Exemplo resolvido e limites",
+    "section": "Precificação de opções por Monte Carlo e redução de variância: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute standard error and approximate confidence interval half-width for a given sample size",
-      "Compute antithetic pair average variance and optimal control variate coefficient",
-      "Show that doubling paths reduces standard error by a factor of square root two rather than one half"
+      "Calcular o erro padrão e a semilargura aproximada do intervalo de confiança para um dado tamanho de amostra",
+      "Calcular a variância da média de um par antitético e o coeficiente ótimo da variável de controle",
+      "Mostrar que dobrar o número de trajetórias reduz o erro padrão por um fator de raiz de dois, e não pela metade"
     ]
   }
 ]

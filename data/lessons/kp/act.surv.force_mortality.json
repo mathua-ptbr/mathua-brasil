@@ -1,29 +1,29 @@
 [
   {
-    "label": "Force of mortality from the survival function",
-    "section": "Force of mortality from the survival function",
+    "label": "Força de mortalidade a partir da função de sobrevivência",
+    "section": "Força de mortalidade a partir da função de sobrevivência",
     "subgoals": [
-      "Differentiate $-\\ln S(y)$ to obtain the force for a power survival law",
-      "Evaluate $\\alpha/(\\omega-y)$ at a specified age",
-      "Explain the limiting-age blow-up of the force"
+      "Derivar $-\\ln S(y)$ para obter a força para uma lei de sobrevivência de potência",
+      "Calcular $\\alpha/(\\omega-y)$ em uma idade especificada",
+      "Explicar a explosão da força na idade limite"
     ]
   },
   {
-    "label": "Integrating the hazard to recover survival",
-    "section": "Integrating the hazard to recover survival",
+    "label": "Integrar a taxa de risco para recuperar a sobrevivência",
+    "section": "Integrando o risco para recuperar a sobrevivência",
     "subgoals": [
-      "Integrate a linear hazard $a+by$ over an age interval",
-      "Exponentiate minus cumulative hazard to recover interval survival",
-      "Check dimensional consistency of hazard times years"
+      "Integrar uma taxa de risco linear $a+by$ em um intervalo de idade",
+      "Exponenciar o negativo do risco acumulado para recuperar a sobrevivência no intervalo",
+      "Verificar a consistência dimensional de taxa de risco vezes anos"
     ]
   },
   {
-    "label": "Relating constant force to annual survival",
-    "section": "Relating constant force to annual survival",
+    "label": "Relacionar força constante com sobrevivência anual",
+    "section": "Relacionando força constante à sobrevivência anual",
     "subgoals": [
-      "Invert $p=e^{-\\mu t}$ to obtain $\\mu=-\\ln(p)/t$",
-      "Compare $\\mu$ with the annual probability $q$ at moderate mortality",
-      "Explain when a single constant force is and is not valid"
+      "Inverter $p=e^{-\\mu t}$ para obter $\\mu=-\\ln(p)/t$",
+      "Comparar $\\mu$ com a probabilidade anual $q$ em mortalidade moderada",
+      "Explicar quando uma única força constante é e não é válida"
     ]
   }
 ]

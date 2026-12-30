@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rationals between any two reals",
-    "section": "Rationals between any two reals",
+    "label": "Racionais entre dois reais quaisquer",
+    "section": "Racionais entre quaisquer dois reais",
     "subgoals": [
-      "Choose n larger than the reciprocal of the gap",
-      "Lay down the grid of step one over n",
-      "Select the grid point inside the gap"
+      "Escolher n maior que o inverso da diferença",
+      "Construir a grade de passo um sobre n",
+      "Selecionar o ponto da grade dentro do intervalo"
     ]
   },
   {
-    "label": "Irrationals between any two reals",
-    "section": "Irrationals between any two reals",
+    "label": "Irracionais entre dois reais quaisquer",
+    "section": "Irracionais entre quaisquer dois reais",
     "subgoals": [
-      "Find a rational inside the interval",
-      "Add a small irrational",
-      "Stay inside the interval"
+      "Encontrar um racional dentro do intervalo",
+      "Somar um irracional pequeno",
+      "Permanecer dentro do intervalo"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Apply density to a subinterval",
-      "Repeat to get infinitely many",
-      "Separate density from completeness"
+      "Aplicar a densidade a um subintervalo",
+      "Repetir para obter infinitos",
+      "Separar densidade de completude"
     ]
   }
 ]

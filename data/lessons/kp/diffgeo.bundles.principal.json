@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Principal G-bundles using free proper group actions, local triviality and frame bundles",
-      "Identify the ambient space, dimension and edge conditions in free proper group actions, local triviality and frame bundles",
-      "Distinguish the intrinsic notion in Principal G-bundles from a coordinate description"
+      "Enunciar a definição de fibrados principais G usando ações de grupo livres e próprias, trivialidade local e fibrados de referenciais",
+      "Identificar o espaço ambiente, a dimensão e as condições de fronteira em ações de grupo livres e próprias, trivialidade local e fibrados de referenciais",
+      "Distinguir a noção intrínseca em fibrados principais G de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Principal G-bundles with every hypothesis on free proper group actions, local triviality and frame bundles",
-      "Reconstruct the proof step for free proper group actions, local triviality and frame bundles in Principal G-bundles",
-      "Locate where each hypothesis on free proper group actions, local triviality and frame bundles is used in the proof"
+      "Enunciar o teorema para fibrados principais G com todas as hipóteses sobre ações de grupo livres e próprias, trivialidade local e fibrados de referenciais",
+      "Reconstruir o passo da demonstração para ações de grupo livres e próprias, trivialidade local e fibrados de referenciais em fibrados principais G",
+      "Localizar onde cada hipótese sobre ações de grupo livres e próprias, trivialidade local e fibrados de referenciais é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Principal G-bundles step by step",
-      "Test a limiting case or counterexample for free proper group actions, local triviality and frame bundles",
-      "Correct the misconception about free proper group actions, local triviality and frame bundles with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para fibrados principais G passo a passo",
+      "Testar um caso limite ou contraexemplo para ações de grupo livres e próprias, trivialidade local e fibrados de referenciais",
+      "Corrigir o equívoco sobre ações de grupo livres e próprias, trivialidade local e fibrados de referenciais com condições explícitas"
     ]
   }
 ]

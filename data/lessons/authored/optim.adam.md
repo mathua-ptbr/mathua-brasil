@@ -1,21 +1,21 @@
 # Adam
 
-Adam combines momentum with a per-coordinate second-moment estimate and bias correction.
+O Adam combina o momento com uma estimativa do segundo momento por coordenada e correção de viés.
 
-## The two averages
+## As duas médias
 
-The first moment averages gradients and the second averages their squares. Both use exponential weights, so recent values dominate.
+O primeiro momento calcula a média dos gradientes e o segundo calcula a média dos seus quadrados. Ambos usam pesos exponenciais, de modo que os valores recentes dominam.
 
-## Bias correction
+## Correção de viés
 
-Both averages start at zero, which biases them low. Dividing by one minus the decay raised to the step count removes the bias in the first steps.
+Ambas as médias começam em zero, o que as enviesa para baixo. Dividir por um menos o decaimento elevado ao número de passos remove o viés nos primeiros passos.
 
-## The update
+## A atualização
 
-The step is the base step times the corrected first moment divided by the square root of the corrected second moment. The ratio is free of the gradient scale.
+O passo é o passo base multiplicado pelo primeiro momento corrigido dividido pela raiz quadrada do segundo momento corrigido. A razão é livre da escala do gradiente.
 
-To check your understanding, update a moment, compute the correction and form the ratio.
+Para verificar seu entendimento, atualize um momento, calcule a correção e forme a razão.
 
-Adam is momentum with a normaliser, and the normaliser is what lets one step size work across coordinates.
+O Adam é o momento com um normalizador, e o normalizador é o que permite que um único tamanho de passo funcione em todas as coordenadas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "How hard a graph is to disconnect",
-    "section": "How hard a graph is to disconnect",
+    "label": "Quão difícil é desconectar um grafo",
+    "section": "Quão difícil é desconectar um grafo",
     "subgoals": [
-      "Minimise a vertex cut",
-      "Minimise an edge cut",
-      "Set 0 for a disconnected graph"
+      "Minimizar um corte de vértices",
+      "Minimizar um corte de arestas",
+      "Definir 0 para um grafo desconexo"
     ]
   },
   {
-    "label": "Worked: complete, cycle and bipartite",
-    "section": "Worked: complete, cycle and bipartite",
+    "label": "Resolvido: completo, ciclo e bipartido",
+    "section": "Resolvido: completo, ciclo e bipartido",
     "subgoals": [
-      "Read n-1 for K_n",
-      "Read 2 for a cycle",
-      "Read the smaller side for K_{a,b}"
+      "Ler n-1 para K_n",
+      "Ler 2 para um ciclo",
+      "Ler o lado menor para K_{a,b}"
     ]
   },
   {
-    "label": "The inequality chain",
-    "section": "The inequality chain",
+    "label": "A cadeia de desigualdades",
+    "section": "A cadeia de desigualdades",
     "subgoals": [
-      "Order kappa, lambda and delta",
-      "Build a vertex cut from edges at a vertex",
-      "Note that equality can fail"
+      "Ordenar kappa, lambda e delta",
+      "Construir um corte de vértices a partir das arestas em um vértice",
+      "Observar que a igualdade pode falhar"
     ]
   }
 ]

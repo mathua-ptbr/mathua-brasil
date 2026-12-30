@@ -1,29 +1,29 @@
 [
   {
-    "label": "The error expansion",
-    "section": "The error expansion",
+    "label": "A expansão do erro",
+    "section": "A expansão do erro",
     "subgoals": [
-      "Describe the error scaling",
-      "Explain the factor of four",
-      "Identify the shared limit"
+      "Descrever a escala do erro",
+      "Explicar o fator de quatro",
+      "Identificar o limite compartilhado"
     ]
   },
   {
-    "label": "The extrapolation formula",
-    "section": "The extrapolation formula",
+    "label": "A fórmula de extrapolação",
+    "section": "A fórmula de extrapolação",
     "subgoals": [
-      "Apply the Richardson formula",
-      "Explain the weights",
-      "State the improved order"
+      "Aplicar a fórmula de Richardson",
+      "Explicar os pesos",
+      "Enunciar a ordem melhorada"
     ]
   },
   {
-    "label": "Higher order and cautions",
-    "section": "Higher order and cautions",
+    "label": "Ordem superior e cuidados",
+    "section": "Ordem superior e cuidados",
     "subgoals": [
-      "Use the factor 2 to the p",
-      "Extrapolate more than once",
-      "Recognize when the assumption fails"
+      "Usar o fator 2 elevado a p",
+      "Extrapolar mais de uma vez",
+      "Reconhecer quando a hipótese falha"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adjoining two symbols",
-    "section": "Adjoining two symbols",
+    "label": "Adjuntar dois símbolos",
+    "section": "Adjuntando dois símbolos",
     "subgoals": [
-      "Adjoin the two symbols",
-      "Extend the order to place them",
-      "Leave the indeterminate combinations undefined"
+      "Adjuntar os dois símbolos",
+      "Estender a ordem para posicioná-los",
+      "Deixar as combinações indeterminadas indefinidas"
     ]
   },
   {
-    "label": "Order completeness",
-    "section": "Order completeness",
+    "label": "Completude da ordem",
+    "section": "Completude da ordem",
     "subgoals": [
-      "Take an unbounded set",
-      "Assign it the infinite bound",
-      "State the empty-set convention"
+      "Tomar um conjunto ilimitado",
+      "Atribuir-lhe o limite infinito",
+      "Enunciar a convenção do conjunto vazio"
     ]
   },
   {
-    "label": "Where it is used",
-    "section": "Where it is used",
+    "label": "Onde é usado",
+    "section": "Onde é utilizada",
     "subgoals": [
-      "Write an unbounded limit as plus infinity",
-      "Allow infinite measure",
-      "Note where the conventions fail"
+      "Escrever um limite ilimitado como mais infinito",
+      "Permitir medida infinita",
+      "Observar onde as convenções falham"
     ]
   }
 ]

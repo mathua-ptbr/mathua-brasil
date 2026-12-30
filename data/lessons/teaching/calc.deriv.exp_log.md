@@ -1,20 +1,18 @@
-> Content sourced from [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) by Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
+## 3.9 Derivadas de Funções Exponenciais e Logarítmicas
 
-## 3.9 Derivatives of Exponential and Logarithmic Functions
+### Objetivos de Aprendizagem
 
-### Learning Objectives
+- 3.9.1 Encontrar a derivada de funções exponenciais.
+- 3.9.2 Encontrar a derivada de funções logarítmicas.
+- 3.9.3 Usar a derivação logarítmica para determinar a derivada de uma função.
 
-- 3.9.1 Find the derivative of exponential functions.
-- 3.9.2 Find the derivative of logarithmic functions.
-- 3.9.3 Use logarithmic differentiation to determine the derivative of a function.
+Até agora, aprendemos a derivar uma variedade de funções, incluindo funções trigonométricas, inversas e implícitas. Nesta seção, exploramos as derivadas de funções exponenciais e logarítmicas. Como discutimos em Introdução a Funções e Gráficos, as funções exponenciais desempenham um papel importante na modelagem do crescimento populacional e do decaimento de materiais radioativos. As funções logarítmicas podem ajudar a reescalar grandes quantidades e são particularmente úteis para reescrever expressões complicadas.
 
-So far, we have learned how to differentiate a variety of functions, including trigonometric, inverse, and implicit functions. In this section, we explore derivatives of exponential and logarithmic functions. As we discussed in Introduction to Functions and Graphs, exponential functions play an important role in modeling population growth and the decay of radioactive materials. Logarithmic functions can help rescale large quantities and are particularly helpful for rewriting complicated expressions.
+### Derivada da Função Exponencial
 
-### Derivative of the Exponential Function
+Assim como quando encontramos as derivadas de outras funções, podemos encontrar as derivadas de funções exponenciais e logarítmicas usando fórmulas. À medida que desenvolvemos essas fórmulas, precisamos fazer certas suposições básicas. As provas de que essas suposições são válidas estão além do escopo deste curso.
 
-Just as when we found the derivatives of other functions, we can find the derivatives of exponential and logarithmic functions using formulas. As we develop these formulas, we need to make certain basic assumptions. The proofs that these assumptions hold are beyond the scope of this course.
-
-First of all, we begin with the assumption that the function $B(x) = b^{x},b > 0,$ is defined for every real number and is continuous. In previous courses, the values of exponential functions for all rational numbers were defined, beginning with the definition of $b^{n},$ where $n$ is a positive integer, as the product of $b$ multiplied by itself $n$ times. Later, we defined $b^{0} = 1,b^{\text{-}n} = \frac{1}{b^{n}},$ for a positive integer $n,$ and $b^{s\text{/}t} = (\sqrt[t]{b})^{s}$ for positive integers $s$ and $t.$ These definitions leave open the question of the value of $b^{r}$ where $r$ is an arbitrary real number. By assuming the *continuity* of $B(x) = b^{x},b > 0,$ we may interpret $b^{r}$ as $\underset{x\rightarrow r}{\text{lim}}b^{x}$ where the values of $x$ as we take the limit are rational. For example, we may view $4^{\pi}$ as the number satisfying
+Em primeiro lugar, começamos com a suposição de que a função $B(x) = b^{x},b > 0,$ está definida para todo número real e é contínua. Em cursos anteriores, os valores das funções exponenciais para todos os números racionais foram definidos, começando com a definição de $b^{n},$ onde $n$ é um inteiro positivo, como o produto de $b$ multiplicado por si mesmo $n$ vezes. Mais tarde, definimos $b^{0} = 1,b^{\text{-}n} = \frac{1}{b^{n}},$ para um inteiro positivo $n,$ e $b^{s\text{/}t} = (\sqrt[t]{b})^{s}$ para inteiros positivos $s$ e $t.$ Essas definições deixam em aberto a questão do valor de $b^{r}$ onde $r$ é um número real arbitrário. Ao assumir a *continuidade* de $B(x) = b^{x},b > 0,$ podemos interpretar $b^{r}$ como $\underset{x\rightarrow r}{\text{lim}}b^{x}$ onde os valores de $x$ à medida que tomamos o limite são racionais. Por exemplo, podemos ver $4^{\pi}$ como o número que satisfaz
 
 $$
 \begin{array}{l}
@@ -23,60 +21,60 @@ $$
 \end{array}
 $$
 
-As we see in the following table, $4^{\pi} \approx 77.88.$
+Como vemos na tabela a seguir, $4^{\pi} \approx 77,88.$
 
 | $x$       | $4^{x}$     | $x$        | $4^{x}$     |
 |-------------|---------------|--------------|---------------|
-| 3       | 64            | 3.141593 | 77.8802710486 |
-| 3.1     | 73.5166947198 | 3.1416   | 77.8810268071 |
-| 3.14    | 77.7084726013 | 3.142    | 77.9242251944 |
-| 3.141   | 77.8162741237 | 3.15     | 78.7932424541 |
-| 3.1415  | 77.8702309526 | 3.2      | 84.4485062895 |
-| 3.14159 | 77.8799471543 | 4        | 256           |
+| 3       | 64            | 3,141593 | 77,8802710486 |
+| 3,1     | 73,5166947198 | 3,1416   | 77,8810268071 |
+| 3,14    | 77,7084726013 | 3,142    | 77,9242251944 |
+| 3,141   | 77,8162741237 | 3,15     | 78,7932424541 |
+| 3,1415  | 77,8702309526 | 3,2      | 84,4485062895 |
+| 3,14159 | 77,8799471543 | 4        | 256           |
 
-Table 3.6 Approximating a Value of $4^{\pi}$
+Tabela 3.6 Aproximando um Valor de $4^{\pi}$
 
-We also assume that for $B(x) = b^{x},b > 0,$ the value $B'(0)$ of the derivative exists. In this section, we show that by making this one additional assumption, it is possible to prove that the function $B(x)$ is differentiable everywhere.
+Também assumimos que para $B(x) = b^{x},b > 0,$ o valor $B'(0)$ da derivada existe. Nesta seção, mostramos que, fazendo essa única suposição adicional, é possível provar que a função $B(x)$ é diferenciável em todos os pontos.
 
-We make one final assumption: that there is a unique value of $b > 0$ for which $B'(0) = 1.$ We define $e$ to be this unique value, as we did in Introduction to Functions and Graphs. Figure 3.33 provides graphs of the functions $y = 2^{x},y = 3^{x},y = 2.7^{x},$ and $y = 2.8^{x}.$ A visual estimate of the slopes of the tangent lines to these functions at 0 provides evidence that the value of *e* lies somewhere between 2.7 and 2.8. The function $E(x) = e^{x}$ is called the natural exponential function. Its inverse, $L(x) = \text{log}_{e}x = \text{ln} x$ is called the natural logarithmic function.
+Fazemos uma última suposição: que existe um único valor de $b > 0$ para o qual $B'(0) = 1.$ Definimos $e$ como esse único valor, como fizemos em Introdução a Funções e Gráficos. A Figura 3.33 fornece os gráficos das funções $y = 2^{x},y = 3^{x},y = 2.7^{x},$ e $y = 2.8^{x}.$ Uma estimativa visual das inclinações das retas tangentes a essas funções em 0 fornece evidências de que o valor de *e* está em algum lugar entre 2,7 e 2,8. A função $E(x) = e^{x}$ é chamada de função exponencial natural. Sua inversa, $L(x) = \text{log}_{e}x = \text{ln} x$ é chamada de função logarítmica natural.
 
-![The graph of E(x) = e^x is between y = 2^x and y = 3^x.](/diagrams/calculus/exponential-family.svg)
+![O gráfico de E(x) = e^x está entre y = 2^x e y = 3^x.](/diagrams/calculus/exponential-family.svg)
 
-*Figure 3.33 The graph of $E(x) = e^{x}$ is between $y = 2^{x}$ and $y = 3^{x}.$*
+*Figura 3.33 O gráfico de $E(x) = e^{x}$ está entre $y = 2^{x}$ e $y = 3^{x}.$*
 
-For a better estimate of $e,$ we may construct a table of estimates of $B'(0)$ for functions of the form $B(x) = b^{x}.$ Before doing this, recall that
+Para uma melhor estimativa de $e,$ podemos construir uma tabela de estimativas de $B'(0)$ para funções da forma $B(x) = b^{x}.$ Antes de fazer isso, lembre-se de que
 
 $$
 B'(0) = \underset{x\rightarrow 0}{\text{lim}}\frac{b^{x} - b^{0}}{x - 0} = \underset{x\rightarrow 0}{\text{lim}}\frac{b^{x} - 1}{x} \approx \frac{b^{x} - 1}{x}
 $$
 
-for values of $x$ very close to zero. For our estimates, we choose $x = 0.00001$ and $x = -0.00001$ to obtain the estimate
+para valores de $x$ muito próximos de zero. Para nossas estimativas, escolhemos $x = 0,00001$ e $x = -0,00001$ para obter a estimativa
 
 $$
 \frac{b^{-0.00001} - 1}{-0.00001} < B'(0) < \frac{b^{0.00001} - 1}{0.00001}.
 $$
 
-See the following table.
+Veja a tabela a seguir.
 
 | $b$ | $\frac{b^{-0.00001} - 1}{-0.00001} < B'(0) < \frac{b^{0.00001} - 1}{0.00001}$ | $b$ | $\frac{b^{-0.00001} - 1}{-0.00001} < B'(0) < \frac{b^{0.00001} - 1}{0.00001}$ |
 |----|----|----|----|
-| 2 | $0.693145 < B'(0) < 0.69315$ | 2.7183 | $1.000002 < B'(0) < 1.000012$ |
-| 2.7 | $0.993247 < B'(0) < 0.993257$ | 2.719 | $1.000259 < B'(0) < 1.000269$ |
-| 2.71 | $0.996944 < B'(0) < 0.996954$ | 2.72 | $1.000627 < B'(0) < 1.000637$ |
-| 2.718 | $0.999891 < B'(0) < 0.999901$ | 2.8 | $1.029614 < B'(0) < 1.029625$ |
-| 2.7182 | $0.999965 < B'(0) < 0.999975$ | 3 | $1.098606 < B'(0) < 1.098618$ |
+| 2 | $0,693145 < B'(0) < 0,69315$ | 2,7183 | $1,000002 < B'(0) < 1,000012$ |
+| 2,7 | $0,993247 < B'(0) < 0,993257$ | 2,719 | $1,000259 < B'(0) < 1,000269$ |
+| 2,71 | $0,996944 < B'(0) < 0,996954$ | 2,72 | $1,000627 < B'(0) < 1,000637$ |
+| 2,718 | $0,999891 < B'(0) < 0,999901$ | 2,8 | $1,029614 < B'(0) < 1,029625$ |
+| 2,7182 | $0,999965 < B'(0) < 0,999975$ | 3 | $1,098606 < B'(0) < 1,098618$ |
 
-Table 3.7 Estimating a Value of $e$
+Tabela 3.7 Estimando um Valor de $e$
 
-The evidence from the table suggests that $2.7182 < e < 2.7183.$
+As evidências da tabela sugerem que $2,7182 < e < 2,7183.$
 
-The graph of $E(x) = e^{x}$ together with the line $y = x + 1$ are shown in Figure 3.34. This line is tangent to the graph of $E(x) = e^{x}$ at $x = 0.$
+O gráfico de $E(x) = e^{x}$ juntamente com a reta $y = x + 1$ são mostrados na Figura 3.34. Essa reta é tangente ao gráfico de $E(x) = e^{x}$ em $x = 0.$
 
-![The tangent line to E(x) = e^x at x = 0 has slope 1.](/diagrams/calculus/3.34.png)
+![A reta tangente a E(x) = e^x em x = 0 tem inclinação 1.](/diagrams/calculus/3.34.png)
 
-*Figure 3.34 The tangent line to $E(x) = e^{x}$ at $x = 0$ has slope 1.*
+*Figura 3.34 A reta tangente a $E(x) = e^{x}$ em $x = 0$ tem inclinação 1.*
 
-Now that we have laid out our basic assumptions, we begin our investigation by exploring the derivative of $B(x) = b^{x},b > 0.$ Recall that we have assumed that $B'(0)$ exists. By applying the limit definition to the derivative we conclude that
+Agora que estabelecemos nossas suposições básicas, começamos nossa investigação explorando a derivada de $B(x) = b^{x},b > 0.$ Lembre-se de que assumimos que $B'(0)$ existe. Aplicando a definição de limite à derivada, concluímos que
 
 $$
 B'(0) = \underset{h\rightarrow 0}{\text{lim}}\frac{b^{0 + h} - b^{0}}{h} = \underset{h\rightarrow 0}{\text{lim}}\frac{b^{h} - 1}{h}.
@@ -84,19 +82,19 @@ $$
 
 (3.28)
 
-Turning to $B'(x),$ we obtain the following.
+Passando para $B'(x),$ obtemos o seguinte.
 
 $$
 \begin{array}{clccl}
-{B'(x)} & {= \underset{h\rightarrow 0}{\text{lim}}\frac{b^{x + h} - b^{x}}{h}} & & & \text{Apply the limit definition of the derivative.} \\
- & {= \underset{h\rightarrow 0}{\text{lim}}\frac{b^{x}b^{h} - b^{x}}{h}} & & & {\text{Note that}\ b^{x + h} = b^{x}b^{h}.} \\
- & {= \underset{h\rightarrow 0}{\text{lim}}\frac{b^{x}(b^{h} - 1)}{h}} & & & {\text{Factor out}\ b^{x}.} \\
- & {= b^{x}\underset{h\rightarrow 0}{\text{lim}}\frac{b^{h} - 1}{h}} & & & \text{Apply a property of limits.} \\
+{B'(x)} & {= \underset{h\rightarrow 0}{\text{lim}}\frac{b^{x + h} - b^{x}}{h}} & & & \text{Aplique a definição de limite da derivada.} \\
+ & {= \underset{h\rightarrow 0}{\text{lim}}\frac{b^{x}b^{h} - b^{x}}{h}} & & & {\text{Observe que}\ b^{x + h} = b^{x}b^{h}.} \\
+ & {= \underset{h\rightarrow 0}{\text{lim}}\frac{b^{x}(b^{h} - 1)}{h}} & & & {\text{Coloque}\ b^{x}\ \text{em evidência}.} \\
+ & {= b^{x}\underset{h\rightarrow 0}{\text{lim}}\frac{b^{h} - 1}{h}} & & & \text{Aplique uma propriedade dos limites.} \\
  & {= b^{x}B'(0)} & & & {\text{Use}\ B'(0) = \underset{h\rightarrow 0}{\text{lim}}\frac{b^{0 + h} - b^{0}}{h} = \underset{h\rightarrow 0}{\text{lim}}\frac{b^{h} - 1}{h}.}
 \end{array}
 $$
 
-We see that on the basis of the assumption that $B(x) = b^{x}$ is differentiable at $0,B(x)$ is not only differentiable everywhere, but its derivative is
+Vemos que, com base na suposição de que $B(x) = b^{x}$ é diferenciável em $0,B(x)$ não é apenas diferenciável em todos os pontos, mas sua derivada é
 
 $$
 B'(x) = b^{x}B'(0).
@@ -104,33 +102,33 @@ $$
 
 (3.29)
 
-For $E(x) = e^{x},E'(0) = 1.$ Thus, we have $E'(x) = e^{x}.$ (The value of $B'(0)$ for an arbitrary function of the form $B(x) = b^{x},b > 0,$ will be derived later.)
+Para $E(x) = e^{x},E'(0) = 1.$ Assim, temos $E'(x) = e^{x}.$ (O valor de $B'(0)$ para uma função arbitrária da forma $B(x) = b^{x},b > 0,$ será deduzido mais adiante.)
 
-### Theorem 3.14
+### Teorema 3.14
 
-#### Derivative of the Natural Exponential Function
+#### Derivada da Função Exponencial Natural
 
-Let $E(x) = e^{x}$ be the natural exponential function. Then
+Seja $E(x) = e^{x}$ a função exponencial natural. Então
 
 $$
 E'(x) = e^{x}.
 $$
 
-In general,
+Em geral,
 
 $$
 \frac{d}{dx}\left( e^{g(x)} \right) = e^{g(x)}g'(x).
 $$
 
-### Example 3.74
+### Exemplo 3.74
 
-#### Derivative of an Exponential Function
+#### Derivada de uma Função Exponencial
 
-Find the derivative of $f(x) = e^{\text{tan}(2x)}.$
+Encontre a derivada de $f(x) = e^{\text{tan}(2x)}.$
 
-#### Solution
+#### Solução
 
-Using the derivative formula and the chain rule,
+Usando a fórmula da derivada e a regra da cadeia,
 
 $$
 \begin{array}{cl}
@@ -139,56 +137,56 @@ $$
 \end{array}
 $$
 
-### Example 3.75
+### Exemplo 3.75
 
-#### Combining Differentiation Rules
+#### Combinando Regras de Derivação
 
-Find the derivative of $y = \frac{e^{x^{2}}}{x}.$
+Encontre a derivada de $y = \frac{e^{x^{2}}}{x}.$
 
-#### Solution
+#### Solução
 
-Use the derivative of the natural exponential function, the quotient rule, and the chain rule.
+Use a derivada da função exponencial natural, a regra do quociente e a regra da cadeia.
 
 $$
 \begin{array}{clccl}
-y' & {= \frac{\left( {e^{x^{2}} \cdot 2} \right)x \cdot x - 1 \cdot e^{x^{2}}}{x^{2}}} & & & \text{Apply the quotient rule.} \\
- & {= \frac{e^{x^{2}}\left( {2x^{2} - 1} \right)}{x^{2}}} & & & \text{Simplify.}
+y' & {= \frac{\left( {e^{x^{2}} \cdot 2} \right)x \cdot x - 1 \cdot e^{x^{2}}}{x^{2}}} & & & \text{Aplique a regra do quociente.} \\
+ & {= \frac{e^{x^{2}}\left( {2x^{2} - 1} \right)}{x^{2}}} & & & \text{Simplifique.}
 \end{array}
 $$
 
-### Checkpoint 3.50
+### Verificação 3.50
 
-Find the derivative of $h(x) = xe^{2x}.$
+Encontre a derivada de $h(x) = xe^{2x}.$
 
-### Example 3.76
+### Exemplo 3.76
 
-#### Applying the Natural Exponential Function
+#### Aplicando a Função Exponencial Natural
 
-A colony of mosquitoes has an initial population of 1000. After $t$ days, the population is given by $A(t) = 1000e^{0.3t}.$ Show that the ratio of the rate of change of the population, $A'(t),$ to the population, $A(t)$ is constant.
+Uma colônia de mosquitos tem uma população inicial de 1000. Após $t$ dias, a população é dada por $A(t) = 1000e^{0.3t}.$ Mostre que a razão entre a taxa de variação da população, $A'(t),$ e a população, $A(t)$ é constante.
 
-#### Solution
+#### Solução
 
-First find $A'(t).$ By using the chain rule, we have $A'(t) = 300e^{0.3t}.$ Thus, the ratio of the rate of change of the population to the population is given by
+Primeiro encontre $A'(t).$ Usando a regra da cadeia, temos $A'(t) = 300e^{0.3t}.$ Assim, a razão entre a taxa de variação da população e a população é dada por
 
 $$
-\frac{A^{'}(t)}{A(t)} = \frac{300e^{0.3t}}{1000e^{0.3t}} = 0.3.
+\frac{A^{'}(t)}{A(t)} = \frac{300e^{0.3t}}{1000e^{0.3t}} = 0,3.
 $$
 
-The ratio of the rate of change of the population to the population is the constant 0.3.
+A razão entre a taxa de variação da população e a população é a constante 0,3.
 
-### Checkpoint 3.51
+### Verificação 3.51
 
-If $A(t) = 1000e^{0.3t}$ describes the mosquito population after $t$ days, as in the preceding example, what is the rate of change of $A(t)$ after 4 days?
+Se $A(t) = 1000e^{0.3t}$ descreve a população de mosquitos após $t$ dias, como no exemplo anterior, qual é a taxa de variação de $A(t)$ após 4 dias?
 
-### Derivative of the Logarithmic Function
+### Derivada da Função Logarítmica
 
-Now that we have the derivative of the natural exponential function, we can use implicit differentiation to find the derivative of its inverse, the natural logarithmic function.
+Agora que temos a derivada da função exponencial natural, podemos usar a derivação implícita para encontrar a derivada de sua inversa, a função logarítmica natural.
 
-### Theorem 3.15
+### Teorema 3.15
 
-#### The Derivative of the Natural Logarithmic Function
+#### A Derivada da Função Logarítmica Natural
 
-If $x > 0$ and $y = \text{ln} x,$ then
+Se $x > 0$ e $y = \text{ln} x,$ então
 
 $$
 \frac{dy}{dx} = \frac{1}{x}.
@@ -196,7 +194,7 @@ $$
 
 (3.30)
 
-More generally, let $g(x)$ be a differentiable function. For all values of $x$ for which $g(x) > 0,$ the derivative of $h(x) = \text{ln}\left( {g(x)} \right)$ is given by
+De forma mais geral, seja $g(x)$ uma função diferenciável. Para todos os valores de $x$ para os quais $g(x) > 0,$ a derivada de $h(x) = \text{ln}\left( {g(x)} \right)$ é dada por
 
 $$
 h'(x) = \frac{1}{g(x)}g'(x).
@@ -204,33 +202,33 @@ $$
 
 (3.31)
 
-#### Proof
+#### Demonstração
 
-If $x > 0$ and $y = \text{ln} x,$ then $e^{y} = x.$ Differentiating both sides of this equation results in the equation
+Se $x > 0$ e $y = \text{ln} x,$ então $e^{y} = x.$ Derivando ambos os lados dessa equação, obtemos a equação
 
 $$
 e^{y}\frac{dy}{dx} = 1.
 $$
 
-Solving for $\frac{dy}{dx}$ yields
+Resolvendo para $\frac{dy}{dx},$ obtemos
 
 $$
 \frac{dy}{dx} = \frac{1}{e^{y}}.
 $$
 
-Finally, we substitute $x = e^{y}$ to obtain
+Por fim, substituímos $x = e^{y}$ para obter
 
 $$
 \frac{dy}{dx} = \frac{1}{x}.
 $$
 
-We may also derive this result by applying the inverse function theorem, as follows. Since $y = g(x) = \text{ln} x$ is the inverse of $f(x) = e^{x},$ by applying the inverse function theorem we have
+Também podemos deduzir esse resultado aplicando o teorema da função inversa, como segue. Como $y = g(x) = \text{ln} x$ é a inversa de $f(x) = e^{x},$ aplicando o teorema da função inversa temos
 
 $$
 \frac{dy}{dx} = \frac{1}{f'\left( {g(x)} \right)} = \frac{1}{e^{\text{ln} x}} = \frac{1}{x}.
 $$
 
-Using this result and applying the chain rule to $h(x) = \text{ln}\left( {g(x)} \right)$ yields
+Usando esse resultado e aplicando a regra da cadeia a $h(x) = \text{ln}\left( {g(x)} \right),$ obtemos
 
 $$
 h'(x) = \frac{1}{g(x)}g'(x).
@@ -238,131 +236,131 @@ $$
 
 □
 
-The graph of $y = \text{ln} x$ and its derivative $\frac{dy}{dx} = \frac{1}{x}$ are shown in Figure 3.35.
+O gráfico de $y = \text{ln} x$ e sua derivada $\frac{dy}{dx} = \frac{1}{x}$ são mostrados na Figura 3.35.
 
-![The function y = ln x is increasing on (0,+∞). Its derivative y' = 1/x is greater than zero on (0,+∞).](/diagrams/calculus/3.35.png)
+![A função y = ln x é crescente em (0,+∞). Sua derivada y' = 1/x é maior que zero em (0,+∞).](/diagrams/calculus/3.35.png)
 
-*Figure 3.35 $\text{The function}\ y = \text{ln} x$ is increasing on $(0,\text{+}\infty).$ Its derivative $y' = \frac{1}{x}$ is greater than zero on $(0,\text{+}\infty).$*
+*Figura 3.35 $\text{A função}\ y = \text{ln} x$ é crescente em $(0,\text{+}\infty).$ Sua derivada $y' = \frac{1}{x}$ é maior que zero em $(0,\text{+}\infty).$*
 
-### Example 3.77
+### Exemplo 3.77
 
-#### Taking a Derivative of a Natural Logarithm
+#### Calculando a Derivada de um Logaritmo Natural
 
-Find the derivative of $f(x) = \text{ln}\left( {x^{3} + 3x - 4} \right).$
+Encontre a derivada de $f(x) = \text{ln}\left( {x^{3} + 3x - 4} \right).$
 
-#### Solution
+#### Solução
 
-Use Equation 3.31 directly.
+Use a Equação 3.31 diretamente.
 
 $$
 \begin{array}{clccl}
-{f'(x)} & {= \frac{1}{x^{3} + 3x - 4} \cdot \left( {3x^{2} + 3} \right)} & & & {\text{Use}\ g(x) = x^{3} + 3x - 4\ \text{in}\ h'(x) = \frac{1}{g(x)}g'(x).} \\
- & {= \frac{3x^{2} + 3}{x^{3} + 3x - 4}} & & & \text{Rewrite.}
+{f'(x)} & {= \frac{1}{x^{3} + 3x - 4} \cdot \left( {3x^{2} + 3} \right)} & & & {\text{Use}\ g(x) = x^{3} + 3x - 4\ \text{em}\ h'(x) = \frac{1}{g(x)}g'(x).} \\
+ & {= \frac{3x^{2} + 3}{x^{3} + 3x - 4}} & & & \text{Reescreva.}
 \end{array}
 $$
 
-### Example 3.78
+### Exemplo 3.78
 
-#### Using Properties of Logarithms in a Derivative
+#### Usando Propriedades dos Logaritmos em uma Derivada
 
-Find the derivative of $f(x) = \text{ln}\left( \frac{x^{2}\text{sin} x}{2x + 1} \right).$
+Encontre a derivada de $f(x) = \text{ln}\left( \frac{x^{2}\text{sin} x}{2x + 1} \right).$
 
-#### Solution
+#### Solução
 
-At first glance, taking this derivative appears rather complicated. However, by using the properties of logarithms prior to finding the derivative, we can make the problem much simpler.
+À primeira vista, calcular essa derivada parece bastante complicado. No entanto, usando as propriedades dos logaritmos antes de encontrar a derivada, podemos tornar o problema muito mais simples.
 
 $$
 \begin{array}{rllccl}
-{f(x)} & = & {\text{ln}\left( \frac{x^{2}\text{sin} x}{2x + 1} \right) = 2\text{ln} x + \text{ln}\left( {\text{sin} x} \right) - \text{ln}\left( {2x + 1} \right)} & & & \text{Apply properties of logarithms.} \\
-{f'(x)} & = & {\frac{2}{x} + \text{cot} x - \frac{2}{2x + 1}} & & & {\text{Apply sum rule and}\ h'(x) = \frac{1}{g(x)}g'(x).}
+{f(x)} & = & {\text{ln}\left( \frac{x^{2}\text{sin} x}{2x + 1} \right) = 2\text{ln} x + \text{ln}\left( {\text{sin} x} \right) - \text{ln}\left( {2x + 1} \right)} & & & \text{Aplique as propriedades dos logaritmos.} \\
+{f'(x)} & = & {\frac{2}{x} + \text{cot} x - \frac{2}{2x + 1}} & & & {\text{Aplique a regra da soma e}\ h'(x) = \frac{1}{g(x)}g'(x).}
 \end{array}
 $$
 
-### Checkpoint 3.52
+### Verificação 3.52
 
-Differentiate: $f(x) = \text{ln}\left( {3x + 2} \right)^{5}.$
+Derive: $f(x) = \text{ln}\left( {3x + 2} \right)^{5}.$
 
-Now that we can differentiate the natural logarithmic function, we can use this result to find the derivatives of $y = log_{b}x$ and $y = b^{x}$ for $b > 0,b \neq 1.$
+Agora que podemos derivar a função logarítmica natural, podemos usar esse resultado para encontrar as derivadas de $y = log_{b}x$ e $y = b^{x}$ para $b > 0,b \neq 1.$
 
-### Theorem 3.16
+### Teorema 3.16
 
-#### Derivatives of General Exponential and Logarithmic Functions
+#### Derivadas de Funções Exponenciais e Logarítmicas Gerais
 
-Let $b > 0,b \neq 1,$ and let $g(x)$ be a differentiable function.
+Seja $b > 0,b \neq 1,$ e seja $g(x)$ uma função diferenciável.
 
-1.  If, $y = \text{log}_{b}x,$ then  
+1.  Se, $y = \text{log}_{b}x,$ então  
     ``` math
     \frac{dy}{dx} = \frac{1}{x\text{ln} b}.
     ```
     (3.32)  
-    More generally, if $h(x) = \text{log}_{b}\left( {g(x)} \right),$ then for all values of *x* for which $g(x) > 0,$  
+    De forma mais geral, se $h(x) = \text{log}_{b}\left( {g(x)} \right),$ então para todos os valores de *x* para os quais $g(x) > 0,$  
     ``` math
     h'(x) = \frac{g'(x)}{g(x)\text{ln} b}.
     ```
     (3.33)
-2.  If $y = b^{x},$ then  
+2.  Se $y = b^{x},$ então  
     ``` math
     \frac{dy}{dx} = b^{x}\text{ln} b.
     ```
     (3.34)  
-    More generally, if $h(x) = b^{g(x)},$ then  
+    De forma mais geral, se $h(x) = b^{g(x)},$ então  
     ``` math
     h'(x) = b^{g(x)}g\text{'}(x)\text{ln} b.
     ```
     (3.35)
 
-#### Proof
+#### Demonstração
 
-If $y = \text{log}_{b}x,$ then $b^{y} = x.$ It follows that $\text{ln}\left( b^{y} \right) = \text{ln}\ x.$ Thus $y\ \text{ln}\ b = \text{ln}\ x.$ Solving for $y,$ we have $y = \frac{\text{ln} x}{\text{ln} b}.$ Differentiating and keeping in mind that $\text{ln} b$ is a constant, we see that
+Se $y = \text{log}_{b}x,$ então $b^{y} = x.$ Segue que $\text{ln}\left( b^{y} \right) = \text{ln}\ x.$ Assim $y\ \text{ln}\ b = \text{ln}\ x.$ Resolvendo para $y,$ temos $y = \frac{\text{ln} x}{\text{ln} b}.$ Derivando e lembrando que $\text{ln} b$ é uma constante, vemos que
 
 $$
 \frac{dy}{dx} = \frac{1}{x\text{ln} b}.
 $$
 
-The derivative in Equation 3.32 now follows from the chain rule.
+A derivada na Equação 3.32 agora segue da regra da cadeia.
 
-If $y = b^{x},$ then $\text{ln}\ y = x\text{ln} b.$ Using implicit differentiation, again keeping in mind that $\text{ln} b$ is constant, it follows that $\frac{1}{y}\ \frac{dy}{dx} = \text{ln} b.$ Solving for $\frac{dy}{dx}$ and substituting $y = b^{x},$ we see that
+Se $y = b^{x},$ então $\text{ln}\ y = x\text{ln} b.$ Usando a derivação implícita, novamente lembrando que $\text{ln} b$ é constante, segue que $\frac{1}{y}\ \frac{dy}{dx} = \text{ln} b.$ Resolvendo para $\frac{dy}{dx}$ e substituindo $y = b^{x},$ vemos que
 
 $$
 \frac{dy}{dx} = y\text{ln} b = b^{x}\text{ln} b.
 $$
 
-The more general derivative (Equation 3.35) follows from the chain rule.
+A derivada mais geral (Equação 3.35) segue da regra da cadeia.
 
 □
 
-### Example 3.79
+### Exemplo 3.79
 
-#### Applying Derivative Formulas
+#### Aplicando Fórmulas de Derivação
 
-Find the derivative of $h(x) = \frac{3^{x}}{3^{x} + 2}.$
+Encontre a derivada de $h(x) = \frac{3^{x}}{3^{x} + 2}.$
 
-#### Solution
+#### Solução
 
-Use the quotient rule and Derivatives of General Exponential and Logarithmic Functions.
+Use a regra do quociente e as Derivadas de Funções Exponenciais e Logarítmicas Gerais.
 
 $$
 \begin{array}{clccl}
-{h'(x)} & {= \frac{3^{x}\text{ln} 3\left( {3^{x} + 2} \right) - 3^{x}\text{ln} 3\left( 3^{x} \right)}{\left( {3^{x} + 2} \right)^{2}}} & & & \text{Apply the quotient rule.} \\
- & {= \frac{2 \cdot 3^{x}\text{ln} 3}{\left( {3^{x} + 2} \right)^{2}}} & & & \text{Simplify.}
+{h'(x)} & {= \frac{3^{x}\text{ln} 3\left( {3^{x} + 2} \right) - 3^{x}\text{ln} 3\left( 3^{x} \right)}{\left( {3^{x} + 2} \right)^{2}}} & & & \text{Aplique a regra do quociente.} \\
+ & {= \frac{2 \cdot 3^{x}\text{ln} 3}{\left( {3^{x} + 2} \right)^{2}}} & & & \text{Simplifique.}
 \end{array}
 $$
 
-### Example 3.80
+### Exemplo 3.80
 
-#### Finding the Slope of a Tangent Line
+#### Encontrando a Inclinação de uma Reta Tangente
 
-Find the slope of the line tangent to the graph of $y = \text{log}_{2}\left( {3x + 1} \right)$ at $x = 1.$
+Encontre a inclinação da reta tangente ao gráfico de $y = \text{log}_{2}\left( {3x + 1} \right)$ em $x = 1.$
 
-#### Solution
+#### Solução
 
-To find the slope, we must evaluate $\frac{dy}{dx}$ at $x = 1.$ Using Equation 3.33, we see that
+Para encontrar a inclinação, devemos calcular $\frac{dy}{dx}$ em $x = 1.$ Usando a Equação 3.33, vemos que
 
 $$
 \frac{dy}{dx} = \frac{3}{\left( {3x + 1} \right)\text{ln} 2}.
 $$
 
-By evaluating the derivative at $x = 1,$ we see that the tangent line has slope
+Calculando a derivada em $x = 1,$ vemos que a reta tangente tem inclinação
 
 $$
 \frac{dy}{dx}{\left| \begin{array}{l}
@@ -371,92 +369,92 @@ $$
 \end{array} \right. = \frac{3}{4\text{ln} 2} = \frac{3}{\text{ln} 16}.}
 $$
 
-### Checkpoint 3.53
+### Verificação 3.53
 
-Find the slope for the line tangent to $y = 3^{x}$ at $x = 2.$
+Encontre a inclinação da reta tangente a $y = 3^{x}$ em $x = 2.$
 
-### Logarithmic Differentiation
+### Derivação Logarítmica
 
-At this point, we can take derivatives of functions of the form $y = \left( {g(x)} \right)^{n}$ for certain values of $n,$ as well as functions of the form $y = b^{g(x)},$ where $b > 0$ and $b \neq 1.$ Unfortunately, we still do not know the derivatives of functions such as $y = x^{x}$ or $y = x^{\pi}.$ These functions require a technique called logarithmic differentiation, which allows us to differentiate any function of the form $h(x) = g(x)^{f(x)}.$ It can also be used to convert a very complex differentiation problem into a simpler one, such as finding the derivative of $y = \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}.$ We outline this technique in the following problem-solving strategy.
+Neste ponto, podemos calcular derivadas de funções da forma $y = \left( {g(x)} \right)^{n}$ para certos valores de $n,$ bem como funções da forma $y = b^{g(x)},$ onde $b > 0$ e $b \neq 1.$ Infelizmente, ainda não conhecemos as derivadas de funções como $y = x^{x}$ ou $y = x^{\pi}.$ Essas funções exigem uma técnica chamada derivação logarítmica, que nos permite derivar qualquer função da forma $h(x) = g(x)^{f(x)}.$ Ela também pode ser usada para converter um problema de derivação muito complexo em um mais simples, como encontrar a derivada de $y = \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}.$ Descrevemos essa técnica na seguinte estratégia de resolução de problemas.
 
-### Problem-Solving Strategy
+### Estratégia de Resolução de Problemas
 
-#### Using Logarithmic Differentiation
+#### Usando a Derivação Logarítmica
 
-1.  To differentiate $y = h(x)$ using logarithmic differentiation, take the natural logarithm of both sides of the equation to obtain $\text{ln}\ y = \text{ln}\left( {h(x)} \right).$
-2.  Use properties of logarithms to expand $\text{ln}\left( {h(x)} \right)$ as much as possible.
-3.  Differentiate both sides of the equation. On the left we will have $\frac{1}{y}\ \frac{dy}{dx}.$
-4.  Multiply both sides of the equation by $y$ to solve for $\frac{dy}{dx}.$
-5.  Replace $y$ by $h(x).$
+1.  Para derivar $y = h(x)$ usando derivação logarítmica, tome o logaritmo natural de ambos os lados da equação para obter $\text{ln}\ y = \text{ln}\left( {h(x)} \right).$
+2.  Use as propriedades dos logaritmos para expandir $\text{ln}\left( {h(x)} \right)$ o máximo possível.
+3.  Derive ambos os lados da equação. À esquerda teremos $\frac{1}{y}\ \frac{dy}{dx}.$
+4.  Multiplique ambos os lados da equação por $y$ para resolver para $\frac{dy}{dx}.$
+5.  Substitua $y$ por $h(x).$
 
-### Example 3.81
+### Exemplo 3.81
 
-#### Using Logarithmic Differentiation
+#### Usando a Derivação Logarítmica
 
-Find the derivative of $y = \left( {2x^{4} + 1} \right)^{\text{tan} x}.$
+Encontre a derivada de $y = \left( {2x^{4} + 1} \right)^{\text{tan} x}.$
 
-#### Solution
+#### Solução
 
-Use logarithmic differentiation to find this derivative.
+Use a derivação logarítmica para encontrar essa derivada.
 
 $$
 \begin{array}{rllccl}
-{\text{ln} y} & = & {\text{ln}\left( {2x^{4} + 1} \right)^{\text{tan} x}} & & & \text{Step 1. Take the natural logarithm of both sides.} \\
-{\text{ln} y} & = & {\text{tan} x\text{ln}\left( {2x^{4} + 1} \right)} & & & \text{Step 2. Expand using properties of logarithms.} \\
+{\text{ln} y} & = & {\text{ln}\left( {2x^{4} + 1} \right)^{\text{tan} x}} & & & \text{Passo 1. Tome o logaritmo natural de ambos os lados.} \\
+{\text{ln} y} & = & {\text{tan} x\text{ln}\left( {2x^{4} + 1} \right)} & & & \text{Passo 2. Expanda usando as propriedades dos logaritmos.} \\
 {\frac{1}{y}\ \frac{dy}{dx}} & = & {\text{sec}^{2}x\text{ln}\left( {2x^{4} + 1} \right) + \frac{8x^{3}}{2x^{4} + 1} \cdot \text{tan} x} & & & \begin{array}{l}
-\text{Step 3. Differentiate both sides. Use the} \\
-\text{product rule on the right.}
+\text{Passo 3. Derive ambos os lados. Use a} \\
+\text{regra do produto à direita.}
 \end{array} \\
-\frac{dy}{dx} & = & {y \cdot \left( {\text{sec}^{2}x\text{ln}\left( {2x^{4} + 1} \right) + \frac{8x^{3}}{2x^{4} + 1} \cdot \text{tan} x} \right)} & & & {\text{Step 4. Multiply by}\ y\ \text{on both sides.}} \\
-\frac{dy}{dx} & = & {\left( {2x^{4} + 1} \right)^{\text{tan} x}\left( {\text{sec}^{2}x\text{ln}\left( {2x^{4} + 1} \right) + \frac{8x^{3}}{2x^{4} + 1} \cdot \text{tan} x} \right)} & & & {\text{Step 5. Substitute}\ y = \left( {2x^{4} + 1} \right)^{\text{tan} x}.}
+\frac{dy}{dx} & = & {y \cdot \left( {\text{sec}^{2}x\text{ln}\left( {2x^{4} + 1} \right) + \frac{8x^{3}}{2x^{4} + 1} \cdot \text{tan} x} \right)} & & & {\text{Passo 4. Multiplique por}\ y\ \text{em ambos os lados.}} \\
+\frac{dy}{dx} & = & {\left( {2x^{4} + 1} \right)^{\text{tan} x}\left( {\text{sec}^{2}x\text{ln}\left( {2x^{4} + 1} \right) + \frac{8x^{3}}{2x^{4} + 1} \cdot \text{tan} x} \right)} & & & {\text{Passo 5. Substitua}\ y = \left( {2x^{4} + 1} \right)^{\text{tan} x}.}
 \end{array}
 $$
 
-### Example 3.82
+### Exemplo 3.82
 
-#### Using Logarithmic Differentiation
+#### Usando a Derivação Logarítmica
 
-Find the derivative of $y = \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}.$
+Encontre a derivada de $y = \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}.$
 
-#### Solution
+#### Solução
 
-This problem really makes use of the properties of logarithms and the differentiation rules given in this chapter.
+Este problema realmente faz uso das propriedades dos logaritmos e das regras de derivação apresentadas neste capítulo.
 
 $$
 \begin{array}{rllccl}
-{\text{ln} y} & = & {\text{ln}\ \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}} & & & \text{Step 1. Take the natural logarithm of both sides.} \\
-{\text{ln} y} & = & {\text{ln} x + \frac{1}{2}\text{ln}\left( {2x + 1} \right) - x\text{ln} e - 3\text{ln}\text{sin} x} & & & \text{Step 2. Expand using properties of logarithms.} \\
-{\frac{1}{y}\ \frac{dy}{dx}} & = & {\frac{1}{x} + \frac{1}{2x + 1} - 1 - 3\frac{\text{cos} x}{\text{sin} x}} & & & \text{Step 3. Differentiate both sides.} \\
-\frac{dy}{dx} & = & {y\left( {\frac{1}{x} + \frac{1}{2x + 1} - 1 - 3\text{cot} x} \right)} & & & {\text{Step 4. Multiply by}\ y\ \text{on both sides.}} \\
-\frac{dy}{dx} & = & {\frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}\left( {\frac{1}{x} + \frac{1}{2x + 1} - 1 - 3\text{cot} x} \right)} & & & {\text{Step 5. Substitute}\ y = \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}.}
+{\text{ln} y} & = & {\text{ln}\ \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}} & & & \text{Passo 1. Tome o logaritmo natural de ambos os lados.} \\
+{\text{ln} y} & = & {\text{ln} x + \frac{1}{2}\text{ln}\left( {2x + 1} \right) - x\text{ln} e - 3\text{ln}\text{sin} x} & & & \text{Passo 2. Expanda usando as propriedades dos logaritmos.} \\
+{\frac{1}{y}\ \frac{dy}{dx}} & = & {\frac{1}{x} + \frac{1}{2x + 1} - 1 - 3\frac{\text{cos} x}{\text{sin} x}} & & & \text{Passo 3. Derive ambos os lados.} \\
+\frac{dy}{dx} & = & {y\left( {\frac{1}{x} + \frac{1}{2x + 1} - 1 - 3\text{cot} x} \right)} & & & {\text{Passo 4. Multiplique por}\ y\ \text{em ambos os lados.}} \\
+\frac{dy}{dx} & = & {\frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}\left( {\frac{1}{x} + \frac{1}{2x + 1} - 1 - 3\text{cot} x} \right)} & & & {\text{Passo 5. Substitua}\ y = \frac{x\sqrt{2x + 1}}{e^{x}\text{sin}^{3}x}.}
 \end{array}
 $$
 
-### Example 3.83
+### Exemplo 3.83
 
-#### Extending the Power Rule
+#### Estendendo a Regra da Potência
 
-Find the derivative of $y = x^{r}$ where $r$ is an arbitrary real number.
+Encontre a derivada de $y = x^{r}$ onde $r$ é um número real arbitrário.
 
-#### Solution
+#### Solução
 
-The process is the same as in Example 3.82, though with fewer complications.
+O processo é o mesmo do Exemplo 3.82, embora com menos complicações.
 
 $$
 \begin{array}{rllccl}
-{\text{ln} y} & = & {\text{ln}x^{r}} & & & \text{Step 1. Take the natural logarithm of both sides.} \\
-{\text{ln} y} & = & {r\text{ln} x} & & & \text{Step 2. Expand using properties of logarithms.} \\
-{\frac{1}{y}\ \frac{dy}{dx}} & = & {r\frac{1}{x}} & & & \text{Step 3. Differentiate both sides.} \\
-\frac{dy}{dx} & = & {y\frac{r}{x}} & & & {\text{Step 4. Multiply by}\ y\ \text{on both sides.}} \\
-\frac{dy}{dx} & = & {x^{r}\frac{r}{x}} & & & {\text{Step 5. Substitute}\ y = x^{r}.} \\
-\frac{dy}{dx} & = & {rx^{r - 1}} & & & \text{Simplify.}
+{\text{ln} y} & = & {\text{ln}x^{r}} & & & \text{Passo 1. Tome o logaritmo natural de ambos os lados.} \\
+{\text{ln} y} & = & {r\text{ln} x} & & & \text{Passo 2. Expanda usando as propriedades dos logaritmos.} \\
+{\frac{1}{y}\ \frac{dy}{dx}} & = & {r\frac{1}{x}} & & & \text{Passo 3. Derive ambos os lados.} \\
+\frac{dy}{dx} & = & {y\frac{r}{x}} & & & {\text{Passo 4. Multiplique por}\ y\ \text{em ambos os lados.}} \\
+\frac{dy}{dx} & = & {x^{r}\frac{r}{x}} & & & {\text{Passo 5. Substitua}\ y = x^{r}.} \\
+\frac{dy}{dx} & = & {rx^{r - 1}} & & & \text{Simplifique.}
 \end{array}
 $$
 
-### Checkpoint 3.54
+### Verificação 3.54
 
-Use logarithmic differentiation to find the derivative of $y = x^{x}.$
+Use a derivação logarítmica para encontrar a derivada de $y = x^{x}.$
 
-### Checkpoint 3.55
+### Verificação 3.55
 
-Find the derivative of $y = \left( {\text{tan} x} \right)^{\pi}.$
+Encontre a derivada de $y = \left( {\text{tan} x} \right)^{\pi}.$

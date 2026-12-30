@@ -1,29 +1,29 @@
 [
   {
-    "label": "Material line stretch under a deformation gradient",
-    "section": "Material line stretch under a deformation gradient",
+    "label": "Alongamento de uma linha material sob um gradiente de deformação",
+    "section": "Alongamento de uma linha material sob um gradiente de deformação",
     "subgoals": [
-      "Compute the current image of a material vector using F",
-      "Calculate the stretch of a line in a given material direction",
-      "Explain why rigid rotations have unit stretch in every direction"
+      "Calcular a imagem atual de um vetor material usando F",
+      "Calcular o alongamento de uma linha em uma dada direção material",
+      "Explicar por que rotações rígidas têm alongamento unitário em todas as direções"
     ]
   },
   {
-    "label": "Jacobian determinant and volume ratio",
-    "section": "Jacobian determinant and volume ratio",
+    "label": "Determinante jacobiano e razão de volumes",
+    "section": "Determinante jacobiano e razão de volume",
     "subgoals": [
-      "Compute the Jacobian determinant of a 2D or 3D deformation gradient",
-      "Relate J to local area or volume change relative to the reference state",
-      "Test whether a deformation is admissible from the sign of J"
+      "Calcular o determinante jacobiano de um gradiente de deformação 2D ou 3D",
+      "Relacionar J à variação local de área ou volume em relação ao estado de referência",
+      "Testar se uma deformação é admissível a partir do sinal de J"
     ]
   },
   {
-    "label": "Cauchy-Green tensor and finite strain",
-    "section": "Cauchy-Green tensor and finite strain",
+    "label": "Tensor de Cauchy-Green e deformação finita",
+    "section": "Tensor de Cauchy-Green e deformação finita",
     "subgoals": [
-      "Form the Cauchy-Green tensor from a deformation gradient",
-      "Compute an off-diagonal entry of C = F^T F",
-      "Explain why F and C differ under rigid rotation"
+      "Formar o tensor de Cauchy-Green a partir de um gradiente de deformação",
+      "Calcular uma entrada fora da diagonal de C = F^T F",
+      "Explicar por que F e C diferem sob rotação rígida"
     ]
   }
 ]

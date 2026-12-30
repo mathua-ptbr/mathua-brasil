@@ -1,19 +1,19 @@
-# The Logistic Equation
+# A Equação Logística
 
-The logistic equation models a population that grows quickly at first and then slows as it approaches a limit set by its environment.
+A equação logística modela uma população que cresce rapidamente no início e depois desacelera à medida que se aproxima de um limite estabelecido pelo seu ambiente.
 
-## The logistic model
+## O modelo logístico
 
-The equation is
+A equação é
 
 $$\frac{dP}{dt} = rP\left(1 - \frac{P}{K}\right),$$
 
-where $P$ is the population, $r > 0$ is the intrinsic growth rate and $K > 0$ is the carrying capacity. When $P$ is small, the factor $1 - P/K$ is close to 1 and the population grows almost exponentially. As $P$ approaches $K$, the factor approaches 0 and growth slows.
+onde $P$ é a população, $r > 0$ é a taxa de crescimento intrínseca e $K > 0$ é a capacidade de suporte. Quando $P$ é pequeno, o fator $1 - P/K$ é próximo de 1 e a população cresce quase exponencialmente. À medida que $P$ se aproxima de $K$, o fator se aproxima de 0 e o crescimento desacelera.
 
-## Carrying capacity and equilibria
+## Capacidade de suporte e equilíbrios
 
-Set the right-hand side equal to zero. The constant solutions are $P = 0$ and $P = K$. The zero solution is unstable: a small positive population moves away from it. The carrying capacity $K$ is stable, because populations below $K$ increase and populations above $K$ decrease.
+Iguale o lado direito a zero. As soluções constantes são $P = 0$ e $P = K$. A solução nula é instável: uma pequena população positiva se afasta dela. A capacidade de suporte $K$ é estável, pois populações abaixo de $K$ aumentam e populações acima de $K$ diminuem.
 
-## Maximum growth and long-run behavior
+## Crescimento máximo e comportamento a longo prazo
 
-The growth rate is a downward parabola in $P$. Its maximum occurs halfway to the carrying capacity, at $P = K/2$. Substituting gives a maximum growth rate of $rK/4$. Every positive solution with $0 < P(0) < K$ increases and approaches $K$ as $t \to \infty$; every solution above $K$ decreases toward $K$.
+A taxa de crescimento é uma parábola com concavidade para baixo em função de $P$. Seu máximo ocorre na metade do caminho até a capacidade de suporte, em $P = K/2$. Substituindo, obtém-se uma taxa de crescimento máxima de $rK/4$. Toda solução positiva com $0 < P(0) < K$ aumenta e se aproxima de $K$ quando $t \to \infty$; toda solução acima de $K$ diminui em direção a $K$.

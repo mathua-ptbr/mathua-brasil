@@ -1,37 +1,37 @@
-# Sheaves and gluing
+# Feixes e colagem
 
-A sheaf is a presheaf whose local sections determine global sections and whose compatible local sections always glue uniquely. The sheaf axiom formalizes the idea that local data can be assembled without ambiguity. Important sheaves in geometry include the sheaf of regular functions on a variety, constant sheaves and skyscraper sheaves supported at a point.
+Um feixe é um pré-feixe cujas seções locais determinam as seções globais e cujas seções locais compatíveis sempre colam de forma única. O axioma de feixe formaliza a ideia de que dados locais podem ser montados sem ambiguidade. Feixes importantes em geometria incluem o feixe de funções regulares sobre uma variedade, feixes constantes e feixes arranha-céu suportados em um ponto.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X$ be a topological space. A sheaf of sets (or abelian groups or rings) is a presheaf $\mathcal{F}$ such that for every open cover $U=\bigcup_{i\in I}U_i$:
-1. Locality: if $s,t\in\mathcal{F}(U)$ satisfy $s|_{U_i}=t|_{U_i}$ for all $i$, then $s=t$.
-2. Gluing: if $s_i\in\mathcal{F}(U_i)$ with $s_i|_{U_i\cap U_j}=s_j|_{U_i\cap U_j}$ for all $i,j$, then there exists a unique $s\in\mathcal{F}(U)$ with $s|_{U_i}=s_i$.
+Seja $X$ um espaço topológico. Um feixe de conjuntos (ou de grupos abelianos ou de anéis) é um pré-feixe $\mathcal{F}$ tal que, para toda cobertura aberta $U=\bigcup_{i\in I}U_i$:
+1. Localidade: se $s,t\in\mathcal{F}(U)$ satisfazem $s|_{U_i}=t|_{U_i}$ para todo $i$, então $s=t$.
+2. Colagem: se $s_i\in\mathcal{F}(U_i)$ com $s_i|_{U_i\cap U_j}=s_j|_{U_i\cap U_j}$ para todos $i,j$, então existe um único $s\in\mathcal{F}(U)$ com $s|_{U_i}=s_i$.
 
-**Definition.** A morphism of sheaves $\varphi:\mathcal{F}\to\mathcal{G}$ is a morphism of presheaves. Its kernel is the sheaf $U\mapsto\ker(\varphi_U)$ and its cokernel is the sheafification of $U\mapsto\operatorname{coker}(\varphi_U)$. A sequence of sheaves of abelian groups is exact when it is exact on every stalk; equivalently kernels and images agree as sheaves rather than merely sectionwise.
+**Definição.** Um morfismo de feixes $\varphi:\mathcal{F}\to\mathcal{G}$ é um morfismo de pré-feixes. Seu núcleo é o feixe $U\mapsto\ker(\varphi_U)$ e seu conúcleo é a feixificação de $U\mapsto\operatorname{coker}(\varphi_U)$. Uma sequência de feixes de grupos abelianos é exata quando é exata em cada talo; equivalentemente, núcleos e imagens coincidem como feixes, e não apenas seção a seção.
 
-The sheaf of regular functions $\mathcal{O}_X$ on a variety sends an open $U$ to regular functions $U\to k$ and has restriction maps by restriction of functions. On a discrete space the sheaf condition reduces to independent choices over points.
+O feixe de funções regulares $\mathcal{O}_X$ sobre uma variedade associa a um aberto $U$ as funções regulares $U\to k$ e tem aplicações de restrição dadas pela restrição de funções. Em um espaço discreto, a condição de feixe se reduz a escolhas independentes sobre os pontos.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $\mathcal{F}$ be a sheaf on a topological space $X$. Then:
-1. $\mathcal{F}(\emptyset)$ is a singleton (or the zero object in an additive category).
-2. Sections of $\mathcal{F}$ over a disjoint union of open sets decompose as a product: $\mathcal{F}(U\sqcup V)\cong\mathcal{F}(U)\times\mathcal{F}(V)$.
-3. If $U=\bigcup_i U_i$ and each section $s_i$ is specified compatibly, the glued section $s$ is unique.
-4. A morphism of sheaves of abelian groups is an isomorphism if and only if it induces an isomorphism on every stalk.
+**Teorema.** Seja $\mathcal{F}$ um feixe sobre um espaço topológico $X$. Então:
+1. $\mathcal{F}(\emptyset)$ é um conjunto unitário (ou o objeto nulo em uma categoria aditiva).
+2. As seções de $\mathcal{F}$ sobre uma união disjunta de abertos se decompõem como um produto: $\mathcal{F}(U\sqcup V)\cong\mathcal{F}(U)\times\mathcal{F}(V)$.
+3. Se $U=\bigcup_i U_i$ e cada seção $s_i$ é especificada de forma compatível, a seção colada $s$ é única.
+4. Um morfismo de feixes de grupos abelianos é um isomorfismo se e somente se induz um isomorfismo em cada talo.
 
-**Proof sketch.** Apply locality to the empty cover of the empty open set to see that any two sections of $\mathcal{F}(\emptyset)$ agree, giving uniqueness; gluing over the empty family supplies existence of the unique empty section. For disjoint $U,V$, incompatibility on $U\cap V=\emptyset$ is vacuous, so gluing gives a map $\mathcal{F}(U)\times\mathcal{F}(V)\to\mathcal{F}(U\sqcup V)$ whose inverse is restriction, yielding the product decomposition. Uniqueness of glued sections is locality. For stalkwise isomorphisms, injectivity and surjectivity of a sheaf morphism are local properties on opens, and a sectionwise local inverse glues by the sheaf axiom because the inverse is locally unique. This derivation shows that sheaves are local objects and that stalks detect equality of morphisms.
+**Esboço da demonstração.** Aplique a localidade à cobertura vazia do aberto vazio para ver que duas seções quaisquer de $\mathcal{F}(\emptyset)$ coincidem, o que dá a unicidade; a colagem sobre a família vazia fornece a existência da única seção vazia. Para $U,V$ disjuntos, a incompatibilidade em $U\cap V=\emptyset$ é vazia, então a colagem fornece uma aplicação $\mathcal{F}(U)\times\mathcal{F}(V)\to\mathcal{F}(U\sqcup V)$ cuja inversa é a restrição, o que produz a decomposição em produto. A unicidade das seções coladas é a localidade. Para isomorfismos talo a talo, a injetividade e a sobrejetividade de um morfismo de feixes são propriedades locais sobre abertos, e uma inversa local seção a seção cola pelo axioma de feixe porque a inversa é localmente única. Essa dedução mostra que feixes são objetos locais e que os talos detectam a igualdade de morfismos.
 
-On a finite discrete space with $n$ points and stalks of size $k$, the product formula iterated gives $k^n$ global sections, matching independent choices at the points.
+Em um espaço discreto finito com $n$ pontos e talos de tamanho $k$, a fórmula do produto iterada dá $k^n$ seções globais, o que corresponde a escolhas independentes nos pontos.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Let $X=\{p,q\}$ be a discrete space with two points and let $\mathcal{F}$ be a sheaf of sets with $\mathcal{F}(\{p\})=A$, $\mathcal{F}(\{q\})=B$ and stalks of sizes $k_1,k_2$. Then the sheaf condition forces $\mathcal{F}(X)\cong A\times B$. If $k_1=3$ and $k_2=4$, then $|\mathcal{F}(X)|=3\cdot4=12$. Every pair of local sections on $\{p\}$ and $\{q\}$ glues uniquely because the intersection is empty, and there are 12 such pairs.
+**Exemplo resolvido.** Seja $X=\{p,q\}$ um espaço discreto com dois pontos e seja $\mathcal{F}$ um feixe de conjuntos com $\mathcal{F}(\{p\})=A$, $\mathcal{F}(\{q\})=B$ e talos de tamanhos $k_1,k_2$. Então a condição de feixe força $\mathcal{F}(X)\cong A\times B$. Se $k_1=3$ e $k_2=4$, então $|\mathcal{F}(X)|=3\cdot4=12$. Todo par de seções locais em $\{p\}$ e $\{q\}$ cola de forma única porque a interseção é vazia, e há 12 desses pares.
 
-**Counterexample.** The presheaf of bounded continuous real-valued functions on $\mathbb{R}$ with ordinary restriction is not a sheaf. Cover $\mathbb{R}$ by the open intervals $U_n=(n-1,n+1)$ for $n\in\mathbb{Z}$ and let $f_n(x)=x$ on each $U_n$. Each $f_n$ is bounded on the bounded interval $U_n$ because $|x|\le |n|+1$ there. The restrictions agree on every overlap $U_m\cap U_n$ because both equal the function $x$. A glued global section would have to be a bounded continuous function on $\mathbb{R}$ restricting to $x$ on each $U_n$, hence equal to $x$ everywhere, which is unbounded. Thus compatible local bounded sections do not glue to a bounded global section.
+**Contraexemplo.** O pré-feixe das funções contínuas reais limitadas em $\mathbb{R}$ com a restrição usual não é um feixe. Cubra $\mathbb{R}$ pelos intervalos abertos $U_n=(n-1,n+1)$ para $n\in\mathbb{Z}$ e seja $f_n(x)=x$ em cada $U_n$. Cada $f_n$ é limitada no intervalo limitado $U_n$ porque $|x|\le |n|+1$ ali. As restrições coincidem em toda interseção $U_m\cap U_n$ porque ambas são iguais à função $x$. Uma seção global colada teria de ser uma função contínua limitada em $\mathbb{R}$ que se restringe a $x$ em cada $U_n$, logo igual a $x$ em toda parte, o que é ilimitada. Assim, seções locais limitadas compatíveis não colam em uma seção global limitada.
 
-**Common mistake.** A student may treat sheaf surjectivity as sectionwise surjectivity. A morphism of sheaves $\varphi:\mathcal{F}\to\mathcal{G}$ is surjective when every stalk is surjective, which means every local section of $\mathcal{G}$ lifts only after shrinking its domain, not necessarily on the original open set. The exact sequence is measured by cohomology, and $H^1$ can obstruct lifting a global section to a global section of $\mathcal{F}$.
+**Erro comum.** Um estudante pode tratar a sobrejetividade de feixes como sobrejetividade seção a seção. Um morfismo de feixes $\varphi:\mathcal{F}\to\mathcal{G}$ é sobrejetor quando cada talo é sobrejetor, o que significa que toda seção local de $\mathcal{G}$ se levanta apenas após encolher seu domínio, não necessariamente no aberto original. A sequência exata é medida pela cohomologia, e $H^1$ pode obstruir o levantamento de uma seção global a uma seção global de $\mathcal{F}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on presheaves. It leads to stalks, sheafification, ringed spaces, schemes and sheaf cohomology, where local-to-global obstructions are measured.
+Esta aula se apoia em pré-feixes. Ela leva a talos, feixificação, espaços anelados, esquemas e cohomologia de feixes, onde as obstruções do local para o global são medidas.

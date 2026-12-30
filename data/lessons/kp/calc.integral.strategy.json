@@ -1,29 +1,29 @@
 [
   {
-    "label": "The composite power rule",
-    "section": "The composite power rule",
+    "label": "A regra da potência composta",
+    "section": "A regra da potência composta",
     "subgoals": [
-      "Spot f(x)^n times f'(x) up to a constant factor",
-      "Compensate half of f' for x(x^2+1)^5",
-      "Evaluate integral of x^2/sqrt(x^3+8) as (2/3)sqrt(x^3+8)"
+      "Identificar f(x)^n vezes f'(x) a menos de um fator constante",
+      "Compensar metade de f' para x(x^2+1)^5",
+      "Calcular a integral de x^2/sqrt(x^3+8) como (2/3)sqrt(x^3+8)"
     ]
   },
   {
-    "label": "The logarithmic derivative",
-    "section": "The logarithmic derivative",
+    "label": "A derivada logarítmica",
+    "section": "A derivada logarítmica",
     "subgoals": [
-      "Match numerator to f' over f",
-      "Insert 1/a for linear denominators ax+b",
-      "Evaluate integral of tan x as -ln|cos x|"
+      "Igualar o numerador a f' sobre f",
+      "Inserir 1/a para denominadores lineares ax+b",
+      "Calcular a integral de tan x como -ln|cos x|"
     ]
   },
   {
-    "label": "Choosing an integration method",
-    "section": "Choosing an integration method",
+    "label": "Escolher um método de integração",
+    "section": "Escolhendo um método de integração",
     "subgoals": [
-      "Simplify first: expand, divide, split fractions",
-      "Route products to parts via LIATE, rationals to partial fractions",
-      "Differentiate the result to check the antiderivative"
+      "Simplificar primeiro: expandir, dividir, separar frações",
+      "Encaminhar produtos para partes via LIATE, racionais para frações parciais",
+      "Derivar o resultado para conferir a primitiva"
     ]
   }
 ]

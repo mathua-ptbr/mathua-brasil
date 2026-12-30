@@ -1,29 +1,29 @@
 [
   {
-    "label": "Infinitesimal strain and engineering shear",
-    "section": "Infinitesimal strain and engineering shear",
+    "label": "Deformação infinitesimal e cisalhamento de engenharia",
+    "section": "Deformação infinitesimal e cisalhamento de engenharia",
     "subgoals": [
-      "Form the infinitesimal strain tensor from linear displacement gradients",
-      "Distinguish tensor shear strain from engineering shear strain",
-      "Separate symmetric strain from antisymmetric rotation"
+      "Formar o tensor de deformação infinitesimal a partir de gradientes lineares de deslocamento",
+      "Distinguir a deformação de cisalhamento tensorial da deformação de cisalhamento de engenharia",
+      "Separar a deformação simétrica da rotação antissimétrica"
     ]
   },
   {
-    "label": "Finite Green-Lagrange strain",
-    "section": "Finite Green-Lagrange strain",
+    "label": "Deformação finita de Green-Lagrange",
+    "section": "Deformação finita de Green-Lagrange",
     "subgoals": [
-      "Compute the deformation gradient for a nonlinear one-dimensional map",
-      "Evaluate Green-Lagrange strain from F without assuming small gradients",
-      "Compare finite strain with its small-strain linearisation"
+      "Calcular o gradiente de deformação para uma aplicação unidimensional não linear",
+      "Calcular a deformação de Green-Lagrange a partir de F sem supor gradientes pequenos",
+      "Comparar a deformação finita com sua linearização para pequenas deformações"
     ]
   },
   {
-    "label": "Principal strains and invariants",
-    "section": "Principal strains and invariants",
+    "label": "Deformações principais e invariantes",
+    "section": "Deformações principais e invariantes",
     "subgoals": [
-      "Compute principal strains and maximum principal strain in 2D",
-      "Use the 2D eigenvalue formula with off-diagonal shear strain",
-      "Relate trace and determinant to volumetric strain and in-plane area change"
+      "Calcular as deformações principais e a deformação principal máxima em 2D",
+      "Usar a fórmula de autovalores em 2D com deformação de cisalhamento fora da diagonal",
+      "Relacionar traço e determinante à deformação volumétrica e à variação de área no plano"
     ]
   }
 ]

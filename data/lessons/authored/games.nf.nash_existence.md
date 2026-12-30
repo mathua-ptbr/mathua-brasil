@@ -1,45 +1,45 @@
-# Nash's existence theorem for finite games
+# Teorema da existência de Nash para jogos finitos
 
-Nash's theorem guarantees that every finite normal-form game has at least one Nash equilibrium in mixed strategies. The result is a fixed-point theorem for a continuous map on a compact convex set. It explains why mixed strategies are essential: without them finite games such as matching pennies would have no equilibrium at all.
+O teorema de Nash garante que todo jogo finito na forma normal tem pelo menos um equilíbrio de Nash em estratégias mistas. O resultado é um teorema de ponto fixo para uma aplicação contínua em um conjunto compacto e convexo. Ele explica por que as estratégias mistas são essenciais: sem elas, jogos finitos como o jogo dos centavos não teriam equilíbrio algum.
 
-## Mixed-strategy simplices and product dimension
+## Simplexos de estratégias mistas e dimensão do produto
 
-A player with $m$ pure strategies has mixed strategies forming the $(m-1)$-dimensional simplex
+Um jogador com $m$ estratégias puras tem estratégias mistas que formam o simplex de dimensão $(m-1)$
 $$\Delta_m=\left\{(p_1,\dots,p_m):p_j\ge0,\ \sum_{j=1}^m p_j=1\right\}.$$
-For $n$ players with $m$ strategies each, the product of the simplices has dimension $n(m-1)$. For example two players with five strategies each have $2(5-1)=8$ free probability parameters. This product set is compact and convex, which is the geometric setting for Kakutani's or Brouwer's fixed-point theorem.
+Para $n$ jogadores com $m$ estratégias cada, o produto dos simplexos tem dimensão $n(m-1)$. Por exemplo, dois jogadores com cinco estratégias cada têm $2(5-1)=8$ parâmetros de probabilidade livres. Esse conjunto produto é compacto e convexo, que é o cenário geométrico para o teorema do ponto fixo de Kakutani ou de Brouwer.
 
-## Best-response fixed points
+## Pontos fixos de melhor resposta
 
-For a finite game the best-response correspondence $BR\colon\prod_i\Delta(S_i)\rightrightarrows\prod_i\Delta(S_i)$ is nonempty, convex-valued and upper hemicontinuous because each player's expected payoff is linear in its own mixture. Kakutani's fixed-point theorem then supplies a fixed point $\sigma^*\in BR(\sigma^*)$, which is precisely a Nash equilibrium. The number of free probability parameters in a two-player game with $m$ and $n$ pure strategies is $(m-1)+(n-1)$, measuring the dimension of the domain on which the fixed point is sought.
+Para um jogo finito, a correspondência de melhor resposta $BR\colon\prod_i\Delta(S_i)\rightrightarrows\prod_i\Delta(S_i)$ é não vazia, tem valores convexos e é semicontínua superiormente, porque o pagamento esperado de cada jogador é linear em sua própria mistura. O teorema do ponto fixo de Kakutani fornece então um ponto fixo $\sigma^*\in BR(\sigma^*)$, que é precisamente um equilíbrio de Nash. O número de parâmetros de probabilidade livres em um jogo de dois jogadores com $m$ e $n$ estratégias puras é $(m-1)+(n-1)$, medindo a dimensão do domínio no qual o ponto fixo é procurado.
 
-## Finite games and pure profile counts
+## Jogos finitos e contagem de perfis puros
 
-Existence is stated for finite games, where each $S_i$ is finite. Before passing to mixed strategies, a game with three players having $a,b,c$ pure strategies has $abc$ pure profiles; for instance $2\cdot3\cdot4=24$. The mixed extension keeps the same players and replaces each pure strategy simplex by a probability simplex, so the finite pure profile count is the number of payoff entries that define the game before mixing.
+A existência é enunciada para jogos finitos, em que cada $S_i$ é finito. Antes de passar às estratégias mistas, um jogo com três jogadores tendo $a,b,c$ estratégias puras tem $abc$ perfis puros; por exemplo, $2\cdot3\cdot4=24$. A extensão mista mantém os mesmos jogadores e substitui cada simplexo de estratégias puras por um simplexo de probabilidades, de modo que a contagem finita de perfis puros é o número de entradas de pagamento que definem o jogo antes da mistura.
 
-## Definition
+## Definição
 
-A finite normal-form game has $N$ finite and each $S_i$ finite. Its mixed extension replaces each $S_i$ by $\Delta(S_i)$ and extends each payoff function multilinearly:
+Um jogo finito na forma normal tem $N$ finito e cada $S_i$ finito. Sua extensão mista substitui cada $S_i$ por $\Delta(S_i)$ e estende cada função de pagamento multilinearmente:
 $$U_i(\sigma)=\sum_{s\in S}\left(\prod_j\sigma_j(s_j)\right)u_i(s).$$
-Nash's existence theorem states that every finite normal-form game has at least one mixed-strategy Nash equilibrium $\sigma^*$ satisfying $U_i(\sigma_i^*,\sigma_{-i}^*)\ge U_i(\sigma_i,\sigma_{-i}^*)$ for every player $i$ and every $\sigma_i\in\Delta(S_i)$.
+O teorema da existência de Nash afirma que todo jogo finito na forma normal tem pelo menos um equilíbrio de Nash em estratégias mistas $\sigma^*$ satisfazendo $U_i(\sigma_i^*,\sigma_{-i}^*)\ge U_i(\sigma_i,\sigma_{-i}^*)$ para todo jogador $i$ e toda $\sigma_i\in\Delta(S_i)$.
 
-## Derivation
+## Dedução
 
-For each $\sigma$, define the best-response set $BR(\sigma)=\prod_i\arg\max_{\sigma_i\in\Delta(S_i)}U_i(\sigma_i,\sigma_{-i})$. Each factor is nonempty because a continuous function on a compact simplex attains a maximum. Because $U_i$ is linear in $\sigma_i$, each factor is convex. The maximum theorem for the continuous payoff functions gives upper hemicontinuity of the correspondence. Kakutani's fixed-point theorem for a nonempty compact convex set and a convex-valued upper hemicontinuous correspondence then yields $\sigma^*\in BR(\sigma^*)$. Thus no player can gain by unilateral deviation.
+Para cada $\sigma$, defina o conjunto de melhor resposta $BR(\sigma)=\prod_i\arg\max_{\sigma_i\in\Delta(S_i)}U_i(\sigma_i,\sigma_{-i})$. Cada fator é não vazio porque uma função contínua em um simplexo compacto atinge um máximo. Como $U_i$ é linear em $\sigma_i$, cada fator é convexo. O teorema do máximo para as funções de pagamento contínuas fornece a semicontinuidade superior da correspondência. O teorema do ponto fixo de Kakutani para um conjunto não vazio, compacto e convexo e uma correspondência de valores convexos e semicontínua superiormente fornece então $\sigma^*\in BR(\sigma^*)$. Assim, nenhum jogador pode ganhar com um desvio unilateral.
 
-## Worked example
+## Exemplo resolvido
 
-In matching pennies
+No jogo dos centavos
 $$\begin{pmatrix}(1,-1)&(-1,1)\\(-1,1)&(1,-1)\end{pmatrix}$$
-neither player has a pure best-response pair, yet mixing 50-50 yields expected payoff 0 from either pure strategy for both players, so the unique equilibrium is the fully mixed profile. The mixed strategy of each player lies in the one-dimensional simplex $\Delta_2$, and the product strategy space is a segment of dimension $(2-1)+(2-1)=2$. The best-response correspondence maps the segment to itself with a fixed point at its midpoint.
+nenhum jogador tem um par de melhor resposta puro, mas misturar 50-50 produz pagamento esperado 0 a partir de qualquer estratégia pura para ambos os jogadores, de modo que o único equilíbrio é o perfil totalmente misto. A estratégia mista de cada jogador está no simplexo unidimensional $\Delta_2$, e o espaço de estratégias produto é um segmento de dimensão $(2-1)+(2-1)=2$. A correspondência de melhor resposta leva o segmento nele mesmo com um ponto fixo em seu ponto médio.
 
-## Counterexample
+## Contraexemplo
 
-Existence can fail when strategy sets are infinite and payoff functions lack continuity or compactness. Consider a game where each player chooses a positive integer and the player choosing the larger integer wins 1 while the smaller loses 1. Every candidate profile can be improved by choosing one more, so no pure or mixed equilibrium exists. Finiteness of the strategy sets in Nash's theorem is therefore not a cosmetic hypothesis.
+A existência pode falhar quando os conjuntos de estratégias são infinitos e as funções de pagamento carecem de continuidade ou compacidade. Considere um jogo em que cada jogador escolhe um número inteiro positivo e o jogador que escolhe o maior inteiro ganha 1, enquanto o menor perde 1. Todo perfil candidato pode ser melhorado escolhendo um a mais, de modo que não existe equilíbrio puro nem misto. A finitude dos conjuntos de estratégias no teorema de Nash, portanto, não é uma hipótese cosmética.
 
-### Common mistake
+### Erro comum
 
-Students sometimes interpret Nash's theorem as claiming a pure equilibrium exists, or think the theorem requires payoffs to be zero-sum. It guarantees a mixed equilibrium for every finite game and uses only finiteness plus the linear structure of expected payoff.
+Os estudantes às vezes interpretam o teorema de Nash como afirmando que existe um equilíbrio puro, ou pensam que o teorema exige que os pagamentos sejam de soma zero. Ele garante um equilíbrio misto para todo jogo finito e usa apenas a finitude mais a estrutura linear do pagamento esperado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Indifference principle and support enumeration. It provides the foundation for Correlated equilibrium and linear constraints.
+Esta aula se baseia no princípio da indiferença e na enumeração de suportes. Ela fornece a base para o equilíbrio correlacionado e as restrições lineares.

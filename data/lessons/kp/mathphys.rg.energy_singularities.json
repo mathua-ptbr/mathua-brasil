@@ -1,29 +1,29 @@
 [
   {
-    "label": "Geodesic congruences and the Raychaudhuri equation",
-    "section": "Geodesic congruences and the Raychaudhuri equation",
+    "label": "Congruências de geodésicas e a equação de Raychaudhuri",
+    "section": "Congruências geodésicas e a equação de Raychaudhuri",
     "subgoals": [
-      "Decompose the velocity gradient B_{mu nu} into expansion theta, shear sigma_{mu nu} and vorticity omega_{mu nu}",
-      "Evaluate d theta / d tau from the 4D timelike (1/3) and null (1/2) Raychaudhuri equations",
-      "Contrast the focusing role of shear against the defocusing centrifugal effect of vorticity"
+      "Decompor o gradiente de velocidade B_{mu nu} em expansão theta, cisalhamento sigma_{mu nu} e vorticidade omega_{mu nu}",
+      "Calcular d theta / d tau a partir das equações de Raychaudhuri 4D do tipo tempo (1/3) e do tipo nulo (1/2)",
+      "Contrastar o papel de focalização do cisalhamento com o efeito centrífugo de desfocalização da vorticidade"
     ]
   },
   {
-    "label": "Energy conditions and gravitational focusing",
-    "section": "Energy conditions and gravitational focusing",
+    "label": "Condições de energia e focalização gravitacional",
+    "section": "Condições de energia e focalização gravitacional",
     "subgoals": [
-      "Test NEC, WEC, SEC and DEC inequalities on perfect fluids with given (rho, p) or equation of state w",
-      "Translate SEC and NEC into the timelike and null Ricci convergence conditions via Einstein's equations",
-      "Identify dark energy (w < -1/3) and cosmological constant as SEC-violating yet WEC-satisfying sources"
+      "Testar as desigualdades NEC, WEC, SEC e DEC em fluidos perfeitos com (rho, p) dados ou equação de estado w",
+      "Traduzir a SEC e a NEC nas condições de convergência de Ricci do tipo tempo e do tipo nulo por meio das equações de Einstein",
+      "Identificar a energia escura (w < -1/3) e a constante cosmológica como fontes que violam a SEC mas satisfazem a WEC"
     ]
   },
   {
-    "label": "Caustic blow-up time and the Penrose-Hawking theorems",
-    "section": "Caustic blow-up time and the Penrose-Hawking theorems",
+    "label": "Tempo de formação de cáustica e os teoremas de Penrose-Hawking",
+    "section": "Tempo de explosão da cáustica e os teoremas de Penrose-Hawking",
     "subgoals": [
-      "Compute the upper bound tau_* <= 3 / |theta_0| (timelike) or lambda_* <= 2 / |theta_0| (null) on caustic formation",
-      "Explain why trapped surfaces combined with NEC force null geodesic incompleteness in Penrose's theorem",
-      "Distinguish geodesic incompleteness from curvature blow-up in singularity theorems"
+      "Calcular a cota superior tau_* <= 3 / |theta_0| (tipo tempo) ou lambda_* <= 2 / |theta_0| (tipo nulo) para a formação de cáustica",
+      "Explicar por que superfícies aprisionadas combinadas com a NEC forçam a incompletude de geodésicas nulas no teorema de Penrose",
+      "Distinguir incompletude de geodésicas de explosão de curvatura nos teoremas de singularidade"
     ]
   }
 ]

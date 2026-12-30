@@ -1,45 +1,45 @@
-# Hierholzer's algorithm for Eulerian tours
+# Algoritmo de Hierholzer para percursos eulerianos
 
-Splicing edge-disjoint cycles with an explicit stack constructs an Eulerian circuit or trail in O(V + E) time whenever degree parity conditions hold. This lesson develops Hierholzer's algorithm for Eulerian tours by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Concatenar ciclos disjuntos em arestas com uma pilha explícita constrói um circuito ou trilha euleriana em tempo O(V + E) sempre que as condições de paridade dos graus forem satisfeitas. Esta aula desenvolve o algoritmo de Hierholzer para percursos eulerianos fixando as definições, concentrando-se nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Hierholzer's algorithm for Eulerian tours: definitions and notation
+## Algoritmo de Hierholzer para percursos eulerianos: definições e notação
 
-Splicing edge-disjoint cycles with an explicit stack constructs an Eulerian circuit or trail in O(V + E) time whenever degree parity conditions hold. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Concatenar ciclos disjuntos em arestas com uma pilha explícita constrói um circuito ou trilha euleriana em tempo O(V + E) sempre que as condições de paridade dos graus forem satisfeitas. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Hierholzer's algorithm for Eulerian tours: core result
+## Algoritmo de Hierholzer para percursos eulerianos: resultado central
 
-The central claim for Hierholzer's algorithm for Eulerian tours is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Splicing edge-disjoint cycles with an explicit stack constructs an Eulerian circuit or trail in O(V + E) time whenever degree parity conditions hold. The derivation below records the structural reason this works.
+A afirmação central sobre o algoritmo de Hierholzer para percursos eulerianos é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Concatenar ciclos disjuntos em arestas com uma pilha explícita constrói um circuito ou trilha euleriana em tempo O(V + E) sempre que as condições de paridade dos graus forem satisfeitas. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Hierholzer's algorithm for Eulerian tours: worked patterns
+## Algoritmo de Hierholzer para percursos eulerianos: padrões resolvidos
 
-Practice for Hierholzer's algorithm for Eulerian tours varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática do algoritmo de Hierholzer para percursos eulerianos varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e em seguida pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Hierholzer's algorithm for Eulerian tours: Splicing edge-disjoint cycles with an explicit stack constructs an Eulerian circuit or trail in O(V + E) time whenever degree parity conditions hold.
+Algoritmo de Hierholzer para percursos eulerianos: concatenar ciclos disjuntos em arestas com uma pilha explícita constrói um circuito ou trilha euleriana em tempo O(V + E) sempre que as condições de paridade dos graus forem satisfeitas.
 
-## Theorem
+## Teorema
 
-Under the definitions of Hierholzer's algorithm for Eulerian tours, every finite instance satisfies the characterization summarized here: Splicing edge-disjoint cycles with an explicit stack constructs an Eulerian circuit or trail in O(V + E) time whenever degree parity conditions hold.
+Sob as definições do algoritmo de Hierholzer para percursos eulerianos, toda instância finita satisfaz a caracterização aqui resumida: concatenar ciclos disjuntos em arestas com uma pilha explícita constrói um circuito ou trilha euleriana em tempo O(V + E) sempre que as condições de paridade dos graus forem satisfeitas.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-Two disjoint parts of a model for Hierholzer's algorithm for Eulerian tours have sizes 13 and 13. What is the size of their union?
+Duas partes disjuntas de um modelo para o algoritmo de Hierholzer para percursos eulerianos têm tamanhos 13 e 13. Qual é o tamanho da união delas?
 
-The answer is **26**. Disjointness makes the union size 13 plus 13 = 26.
+A resposta é **26**. A disjunção faz com que o tamanho da união seja 13 mais 13 = 26.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Hierholzer's algorithm for Eulerian tours drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do algoritmo de Hierholzer para percursos eulerianos remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Hierholzer's algorithm for Eulerian tours is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum no algoritmo de Hierholzer para percursos eulerianos é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Breadth-first and depth-first traversal and Eulerian trails, Hamiltonian and coloring.
+Esta aula se apoia em Busca em largura e em profundidade e Trilhas eulerianas, Hamiltonianos e coloração.

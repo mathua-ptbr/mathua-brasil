@@ -1,17 +1,17 @@
-# The trust-region ratio
+# A razão da região de confiança
 
-A trust-region method builds a quadratic model, restricts the step to a ball and then compares the predicted decrease with the actual decrease. That ratio decides whether the step is accepted and whether the radius grows, shrinks or stays. The ratio is the feedback signal that keeps the model honest.
+Um método de região de confiança constrói um modelo quadrático, restringe o passo a uma bola e então compara a redução prevista com a redução real. Essa razão decide se o passo é aceito e se o raio cresce, diminui ou permanece. A razão é o sinal de realimentação que mantém o modelo honesto.
 
-## Computing the ratio
+## Calculando a razão
 
-The numerator is the actual decrease in the objective from the current point to the trial point. The denominator is the decrease predicted by the quadratic model over the same step. The ratio is the first divided by the second. A ratio near one means the model is accurate, a ratio near zero or negative means it is not.
+O numerador é a redução real no objetivo do ponto atual até o ponto de teste. O denominador é a redução prevista pelo modelo quadrático ao longo do mesmo passo. A razão é o primeiro dividido pelo segundo. Uma razão próxima de um significa que o modelo é preciso; uma razão próxima de zero ou negativa significa que não é.
 
-## Accepting or rejecting a step
+## Aceitando ou rejeitando um passo
 
-A common rule accepts the step when the ratio exceeds a small threshold and rejects it otherwise. A rejected step leaves the point unchanged and reduces the radius. Acceptance does not require a ratio of one, only enough agreement that progress is real.
+Uma regra comum aceita o passo quando a razão ultrapassa um pequeno limiar e o rejeita caso contrário. Um passo rejeitado deixa o ponto inalterado e reduz o raio. A aceitação não exige uma razão igual a um, apenas concordância suficiente para que o progresso seja real.
 
-## Updating the radius
+## Atualizando o raio
 
-A high ratio expands the radius, a moderate ratio keeps it and a low ratio contracts it. The thresholds and factors are parameters, and the logic is the same in every implementation. The sequence of radii records how much the model has earned the right to be trusted.
+Uma razão alta expande o raio, uma razão moderada o mantém e uma razão baixa o contrai. Os limiares e fatores são parâmetros, e a lógica é a mesma em toda implementação. A sequência de raios registra o quanto o modelo conquistou o direito de ser confiável.
 
-The ratio turns a model into a controlled step. It is why trust-region methods are robust when curvature changes quickly and why their parameters have a clear meaning.
+A razão transforma um modelo em um passo controlado. É por isso que os métodos de região de confiança são robustos quando a curvatura muda rapidamente e por que seus parâmetros têm um significado claro.

@@ -1,47 +1,47 @@
-# Wave superposition and beat frequencies
+# Superposição de ondas e frequências de batimento
 
-Linear wave equations obey the superposition principle: any linear combination of solutions is again a solution. When two harmonic waves of equal frequency overlap with a fixed phase offset, their resultant amplitude depends strictly on that phase difference. When their frequencies differ slightly, the relative phase drifts steadily in time to produce periodic loudness swellings called beats. Musicians tune strings by driving the beat rate to zero while optical heterodyne receivers measure tiny laser frequency shifts from photodiode beat signals.
+As equações de onda lineares obedecem ao princípio da superposição: qualquer combinação linear de soluções é também uma solução. Quando duas ondas harmônicas de mesma frequência se sobrepõem com uma defasagem fixa, a amplitude resultante depende estritamente dessa diferença de fase. Quando suas frequências diferem ligeiramente, a fase relativa varia de forma constante no tempo, produzindo inchaços periódicos de intensidade sonora chamados batimentos. Músicos afinam cordas levando a taxa de batimento a zero, enquanto receptores ópticos heteródinos medem pequenas variações de frequência de laser a partir de sinais de batimento em fotodiodos.
 
-## Phasor addition of equal-frequency waves
+## Adição fasorial de ondas de mesma frequência
 
-Two waves of equal frequency with amplitudes $A_1, A_2$ and phase difference $\Delta\phi$ add like 2D vectors. By the law of cosines, $A_{\text{res}} = \sqrt{A_1^2 + A_2^2 + 2 A_1 A_2\cos\Delta\phi}$. In-phase alignment ($\Delta\phi = 0$) gives $A_1 + A_2$; antiphase ($\Delta\phi = \pi$) gives $|A_1 - A_2|$.
+Duas ondas de mesma frequência com amplitudes $A_1, A_2$ e diferença de fase $\Delta\phi$ somam-se como vetores bidimensionais. Pela lei dos cossenos, $A_{\text{res}} = \sqrt{A_1^2 + A_2^2 + 2 A_1 A_2\cos\Delta\phi}$. O alinhamento em fase ($\Delta\phi = 0$) dá $A_1 + A_2$; a oposição de fase ($\Delta\phi = \pi$) dá $|A_1 - A_2|$.
 
-## Beat frequency and carrier modulation
+## Frequência de batimento e modulação da portadora
 
-Superposing equal-amplitude waves of nearby frequencies $f_1, f_2$ produces a rapid carrier at $f_{\text{avg}} = (f_1 + f_2)/2$ modulated by a slow envelope $\cos[\pi(f_1 - f_2)t]$. Because intensity depends on the squared envelope, two maxima occur per envelope period, setting $f_{\text{beat}} = |f_1 - f_2|$.
+Superpor ondas de amplitudes iguais com frequências próximas $f_1, f_2$ produz uma portadora rápida em $f_{\text{avg}} = (f_1 + f_2)/2$ modulada por uma envoltória lenta $\cos[\pi(f_1 - f_2)t]$. Como a intensidade depende da envoltória ao quadrado, ocorrem dois máximos por período da envoltória, o que estabelece $f_{\text{beat}} = |f_1 - f_2|$.
 
-## Path-length phase differences
+## Diferenças de fase por comprimento de caminho
 
-Coherent in-phase sources emitting wavelength $\lambda$ across path lengths $r_1, r_2$ arrive with phase difference $\Delta\phi = (2\pi/\lambda)\Delta r$ ($\Delta r = r_2 - r_1$). Constructive interference occurs at $\Delta r = m\lambda$ ($m \in \mathbb{Z}$) while destructive interference occurs at $\Delta r = (m + \frac{1}{2})\lambda$.
+Fontes coerentes em fase que emitem comprimento de onda $\lambda$ ao longo de comprimentos de caminho $r_1, r_2$ chegam com diferença de fase $\Delta\phi = (2\pi/\lambda)\Delta r$ ($\Delta r = r_2 - r_1$). Ocorre interferência construtiva em $\Delta r = m\lambda$ ($m \in \mathbb{Z}$), enquanto a interferência destrutiva ocorre em $\Delta r = (m + \frac{1}{2})\lambda$.
 
-## Definition
+## Definição
 
-For harmonic signals $y_j(t) = A_j\cos(2\pi f_j t + \phi_j)$ (unit $\mathrm{m}$ or $\mathrm{Pa}$) with frequencies $f_j > 0$ ($\mathrm{Hz}$, dimension $T^{-1}$), linear superposition gives $y(t) = y_1(t) + y_2(t)$. For $f_1 = f_2$ with $\Delta\phi = \phi_2 - \phi_1$ ($\mathrm{rad}$):
+Para sinais harmônicos $y_j(t) = A_j\cos(2\pi f_j t + \phi_j)$ (unidade $\mathrm{m}$ ou $\mathrm{Pa}$) com frequências $f_j > 0$ ($\mathrm{Hz}$, dimensão $T^{-1}$), a superposição linear dá $y(t) = y_1(t) + y_2(t)$. Para $f_1 = f_2$ com $\Delta\phi = \phi_2 - \phi_1$ ($\mathrm{rad}$):
 $$A_{\text{res}} = \sqrt{A_1^2 + A_2^2 + 2 A_1 A_2 \cos\Delta\phi}.$$
-For $A_1 = A_2 = A$ and distinct frequencies:
+Para $A_1 = A_2 = A$ e frequências distintas:
 $$f_{\text{avg}} = \frac{f_1 + f_2}{2}, \qquad f_{\text{beat}} = |f_1 - f_2|, \qquad T_{\text{beat}} = \frac{1}{|f_1 - f_2|}.$$
 
-## Derivation
+## Dedução
 
-Apply $\cos\alpha + \cos\beta = 2\cos(\frac{\alpha - \beta}{2})\cos(\frac{\alpha + \beta}{2})$ to $A\cos(2\pi f_1 t) + A\cos(2\pi f_2 t)$:
+Aplique $\cos\alpha + \cos\beta = 2\cos(\frac{\alpha - \beta}{2})\cos(\frac{\alpha + \beta}{2})$ a $A\cos(2\pi f_1 t) + A\cos(2\pi f_2 t)$:
 $$y(t) = 2A\cos[\pi(f_1 - f_2)t]\cos[\pi(f_1 + f_2)t].$$
-The envelope reaches peak magnitude $2A$ whenever $\pi|f_1 - f_2|t = n\pi$, spaced by $T_{\text{beat}} = 1/|f_1 - f_2|$, proving $f_{\text{beat}} = |f_1 - f_2|$.
+A envoltória atinge magnitude de pico $2A$ sempre que $\pi|f_1 - f_2|t = n\pi$, espaçados por $T_{\text{beat}} = 1/|f_1 - f_2|$, o que prova $f_{\text{beat}} = |f_1 - f_2|$.
 
-## Worked example
+## Exemplo resolvido
 
-Two equal-amplitude tuning forks emit $f_1 = 440\,\mathrm{Hz}$ and $f_2 = 446\,\mathrm{Hz}$. Separately, two coherent $500\,\mathrm{Hz}$ waves of amplitudes $A_1 = 6\,\mathrm{mm}$ and $A_2 = 8\,\mathrm{mm}$ overlap at $\Delta\phi = \pi/2$. Find $f_{\text{beat}}$, $f_{\text{avg}}$ and $A_{\text{res}}$.
+Dois diapasões de amplitudes iguais emitem $f_1 = 440\,\mathrm{Hz}$ e $f_2 = 446\,\mathrm{Hz}$. Separadamente, duas ondas coerentes de $500\,\mathrm{Hz}$ com amplitudes $A_1 = 6\,\mathrm{mm}$ e $A_2 = 8\,\mathrm{mm}$ se sobrepõem em $\Delta\phi = \pi/2$. Encontre $f_{\text{beat}}$, $f_{\text{avg}}$ e $A_{\text{res}}$.
 
-1. Beats: $f_{\text{beat}} = |446 - 440| = 6\,\mathrm{Hz}$; carrier: $f_{\text{avg}} = (440 + 446)/2 = 443\,\mathrm{Hz}$. Unit check: both in $\mathrm{Hz}$.
-2. Quadrature phasor sum ($\cos(\pi/2) = 0$): $A_{\text{res}} = \sqrt{6^2 + 8^2 + 0} = \sqrt{100} = 10\,\mathrm{mm}$.
+1. Batimentos: $f_{\text{beat}} = |446 - 440| = 6\,\mathrm{Hz}$; portadora: $f_{\text{avg}} = (440 + 446)/2 = 443\,\mathrm{Hz}$. Verificação de unidades: ambas em $\mathrm{Hz}$.
+2. Soma fasorial em quadratura ($\cos(\pi/2) = 0$): $A_{\text{res}} = \sqrt{6^2 + 8^2 + 0} = \sqrt{100} = 10\,\mathrm{mm}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $f_2 \to f_1$, $f_{\text{beat}} \to 0$ and $T_{\text{beat}} \to \infty$, recovering steady constant-amplitude interference. When $|f_1 - f_2|$ approaches $f_{\text{avg}}$, the envelope oscillates as fast as the carrier and the ear hears two separate pitches rather than rhythmic beats. In nonlinear media, superposition fails and mixing directly creates sum and difference tones $f_1 \pm f_2$.
+Quando $f_2 \to f_1$, $f_{\text{beat}} \to 0$ e $T_{\text{beat}} \to \infty$, recuperando a interferência de amplitude constante e estável. Quando $|f_1 - f_2|$ se aproxima de $f_{\text{avg}}$, a envoltória oscila tão rápido quanto a portadora e o ouvido percebe dois tons separados em vez de batimentos rítmicos. Em meios não lineares, a superposição falha e a mistura cria diretamente tons de soma e diferença $f_1 \pm f_2$.
 
-### Common mistake
+### Erro comum
 
-A classic factor-of-two mistake is writing $f_{\text{beat}} = |f_1 - f_2|/2$ by reading $\pi(f_1 - f_2)t$ directly. Both positive and negative crests of the cosine envelope yield maximum wave intensity, doubling the audible beat rate to $|f_1 - f_2|$.
+Um erro clássico de fator dois é escrever $f_{\text{beat}} = |f_1 - f_2|/2$ ao ler $\pi(f_1 - f_2)t$ diretamente. Tanto as cristas positivas quanto as negativas da envoltória cosseno produzem intensidade máxima da onda, dobrando a taxa de batimento audível para $|f_1 - f_2|$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Traveling waves and the linear wave equation. It leads directly to Dispersion relations, phase velocity and group velocity and Coherence and Young's double-slit interference.
+Esta aula se baseia em Ondas viajantes e a equação de onda linear. Ela leva diretamente a Relações de dispersão, velocidade de fase e velocidade de grupo e Coerência e interferência de Young em fenda dupla.

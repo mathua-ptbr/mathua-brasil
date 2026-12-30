@@ -1,67 +1,67 @@
-> Content sourced from [Discrete Mathematics: An Open Introduction, 3e](https://discrete.openmathbooks.org/dmoi3/sec_addtops-numbth.html) by Oscar Levin, CC BY-SA 4.0
-##  Section 5.2 Introduction to Number Theory
+> Conteúdo extraído de [Discrete Mathematics: An Open Introduction, 3e](https://discrete.openmathbooks.org/dmoi3/sec_addtops-numbth.html) por Oscar Levin, CC BY-SA 4.0
+##  Seção 5.2 Introdução à Teoria dos Números
 
-We have used the natural numbers to solve problems. This was the right set of numbers to work with in discrete mathematics because we always dealt with a whole number of things. The natural numbers have been a tool. Let’s take a moment now to inspect that tool. What mathematical discoveries can we make _about_ the natural numbers themselves?
-
-
-This is the main question of number theory: a huge, ancient, complex, and above all, beautiful branch of mathematics. Historically, number theory was known as the Queen of Mathematics and was very much a branch of _pure_ mathematics, studied for its own sake instead of as a means to understanding real world applications. This has changed in recent years however, as applications of number theory have been unearthed. Probably the most well known example of this is RSA cryptography, one of the methods used in encrypt data on the internet. It is number theory that makes this possible.
+Temos usado os números naturais para resolver problemas. Esse era o conjunto de números certo para trabalhar em matemática discreta, porque sempre lidávamos com uma quantidade inteira de coisas. Os números naturais têm sido uma ferramenta. Vamos reservar um momento agora para inspecionar essa ferramenta. Que descobertas matemáticas podemos fazer _sobre_ os próprios números naturais?
 
 
-What sorts of questions belong to the realm of number theory? Here is a motivating example. Recall in our study of induction, we asked:
+Esta é a questão central da teoria dos números: um ramo enorme, antigo, complexo e, acima de tudo, belo da matemática. Historicamente, a teoria dos números era conhecida como a Rainha da Matemática e era muito mais um ramo da matemática _pura_, estudada por si mesma em vez de como meio para compreender aplicações do mundo real. Isso mudou nos últimos anos, no entanto, à medida que aplicações da teoria dos números foram descobertas. Provavelmente o exemplo mais conhecido disso é a criptografia RSA, um dos métodos usados para criptografar dados na internet. É a teoria dos números que torna isso possível.
 
 
-> Which amounts of postage can be made exactly using just 5-cent and 8-cent stamps?
+Que tipos de perguntas pertencem ao domínio da teoria dos números? Aqui está um exemplo motivador. Lembre-se de que, em nosso estudo de indução, perguntamos:
+
+
+> Quais valores de postagem podem ser feitos exatamente usando apenas selos de 5 centavos e 8 centavos?
 > 
 > 
 
-We were able to prove that _any_ amount greater than 27 cents could be made. You might wonder what would happen if we changed the denomination of the stamps. What if we instead had 4- and 9-cent stamps? Would there be some amount after which all amounts would be possible? Well, again, we could replace two 4-cent stamps with a 9-cent stamp, or three 9-cent stamps with seven 4-cent stamps. In each case we can create one more cent of postage. Using this as the inductive case would allow us to prove that any amount of postage greater than 23 cents can be made.
+Conseguimos provar que _qualquer_ valor maior que 27 centavos poderia ser feito. Você pode se perguntar o que aconteceria se mudássemos a denominação dos selos. E se, em vez disso, tivéssemos selos de 4 e 9 centavos? Haveria algum valor a partir do qual todos os valores seriam possíveis? Bem, novamente, poderíamos substituir dois selos de 4 centavos por um selo de 9 centavos, ou três selos de 9 centavos por sete selos de 4 centavos. Em cada caso, podemos criar um centavo a mais de postagem. Usar isso como o caso indutivo nos permitiria provar que qualquer valor de postagem maior que 23 centavos pode ser feito.
 
 
-What if we had 2-cent and 4-cent stamps. Here it looks less promising. If we take some number of 2-cent stamps and some number of 4-cent stamps, what can we say about the total? Could it ever be odd? Doesn’t look like it.
+E se tivéssemos selos de 2 centavos e 4 centavos. Aqui parece menos promissor. Se pegarmos algum número de selos de 2 centavos e algum número de selos de 4 centavos, o que podemos dizer sobre o total? Ele poderia ser ímpar? Não parece.
 
 
-_Why_ does 5 and 8 work, 4 and 9 work, but 2 and 4 not work? What is it about these numbers? If I gave you a pair of numbers, could you tell me right away if they would work or not? We will answer these questions, and more, after first investigating some simpler properties of numbers themselves.
+_Por que_ 5 e 8 funcionam, 4 e 9 funcionam, mas 2 e 4 não funcionam? O que há de especial nesses números? Se eu lhe desse um par de números, você poderia me dizer imediatamente se eles funcionariam ou não? Responderemos a essas perguntas, e mais, depois de primeiro investigar algumas propriedades mais simples dos próprios números.
 
 
-###  Subsection Divisibility
+###  Subseção Divisibilidade
 
-It is easy to add and multiply natural numbers. If we extend our focus to all integers, then subtraction is also easy (we need the negative numbers so we can subtract any number from any other number, even larger from smaller). Division is the first operation that presents a challenge. If we wanted to extend our set of numbers so any division would be possible (maybe excluding division by 0) we would need to look at the rational numbers (the set of all numbers which can be written as fractions). This would be going too far, so we will refuse this option.
-
-
-In fact, it is a good thing that not every number can be divided by other numbers. This helps us understand the structure of the natural numbers and opens the door to many interesting questions and applications.
+É fácil somar e multiplicar números naturais. Se estendermos nosso foco para todos os inteiros, então a subtração também é fácil (precisamos dos números negativos para podermos subtrair qualquer número de qualquer outro número, mesmo o maior do menor). A divisão é a primeira operação que apresenta um desafio. Se quiséssemos estender nosso conjunto de números para que qualquer divisão fosse possível (talvez excluindo a divisão por 0), precisaríamos olhar para os números racionais (o conjunto de todos os números que podem ser escritos como frações). Isso iria longe demais, então recusaremos essa opção.
 
 
-If given numbers \(a\) and \(b\text{,}\) it is possible that \(a \div b\) gives a whole number. In this case, we say that \(b\) _divides_ \(a\text{,}\) in symbols, we write \(b \mid a\text{.}\) If this holds, then \(b\) is a divisor or factor of \(a\text{,}\) and \(a\) is a multiple of \(b\text{.}\) In other words, if \(b \mid a\text{,}\) then \(a = bk\) for some integer \(k\) (this is saying \(a\) is some multiple of \(b\)).
+Na verdade, é uma coisa boa que nem todo número possa ser dividido por outros números. Isso nos ajuda a entender a estrutura dos números naturais e abre a porta para muitas perguntas e aplicações interessantes.
 
 
-#### The Divisibility Relation.
+Se dados números \(a\) e \(b\text{,}\) é possível que \(a \div b\) dê um número inteiro. Nesse caso, dizemos que \(b\) _divide_ \(a\text{,}\) em símbolos, escrevemos \(b \mid a\text{.}\) Se isso vale, então \(b\) é um divisor ou fator de \(a\text{,}\) e \(a\) é um múltiplo de \(b\text{.}\) Em outras palavras, se \(b \mid a\text{,}\) então \(a = bk\) para algum inteiro \(k\) (isto é, dizemos que \(a\) é algum múltiplo de \(b\)).
 
-Given integers \(m\) and \(n\text{,}\) we say “\(m\) divides \(n\)” and write
+
+#### A Relação de Divisibilidade.
+
+Dados inteiros \(m\) e \(n\text{,}\) dizemos “\(m\) divide \(n\)” e escrevemos
 
 \begin{equation*} m \mid n \end{equation*} 
 
-provided \(n \div m\) is an integer. Thus the following assertions mean the same thing:
+desde que \(n \div m\) seja um inteiro. Assim, as seguintes afirmações significam a mesma coisa:
 
   1. \(\displaystyle m \mid n\)
 
 
-  2. \(n = mk\) for some integer \(k\)
+  2. \(n = mk\) para algum inteiro \(k\)
 
 
-  3. \(m\) is a factor (or divisor) of \(n\)
+  3. \(m\) é um fator (ou divisor) de \(n\)
 
 
-  4. \(n\) is a multiple of \(m\text{.}\)
+  4. \(n\) é um múltiplo de \(m\text{.}\)
 
 
 
 
-Notice that \(m \mid n\) is a statement. It is either true or false. On the other hand, \(n \div m\) or \(n/m\) is some number. If we want to claim that \(n/m\) is not an integer, so \(m\) does not divide \(n\text{,}\) then we can write \(m \nmid n\text{.}\)
+Observe que \(m \mid n\) é uma afirmação. Ela é verdadeira ou falsa. Por outro lado, \(n \div m\) ou \(n/m\) é algum número. Se quisermos afirmar que \(n/m\) não é um inteiro, então \(m\) não divide \(n\text{,}\) podemos escrever \(m \nmid n\text{.}\)
 
 
-####  Example 5.2.1.
+####  Exemplo 5.2.1.
 
-Decide whether each of the statements below are true or false.
+Decida se cada uma das afirmações abaixo é verdadeira ou falsa.
 
   1. \(\displaystyle 4 \mid 20\)
 
@@ -92,174 +92,174 @@ Decide whether each of the statements below are true or false.
 
 
 
-This last example raises a question: how might one decide whether \(m \mid n\text{?}\) Of course, if you had a trusted calculator, you could ask it for the value of \(n \div m\text{.}\) If it spits out anything other than an integer, you know \(m \nmid n\text{.}\) This seems a little like cheating though: we don’t have division, so should we really use division to check divisibility?
+Este último exemplo levanta uma questão: como se poderia decidir se \(m \mid n\text{?}\) É claro que, se você tivesse uma calculadora confiável, poderia pedir a ela o valor de \(n \div m\text{.}\) Se ela retornar qualquer coisa que não seja um inteiro, você sabe que \(m \nmid n\text{.}\) Isso parece um pouco como trapaça, porém: não temos divisão, então deveríamos realmente usar a divisão para verificar a divisibilidade?
 
 
-While we don’t really know how to divide, we do know how to multiply. We might try multiplying \(m\) by larger and larger numbers until we get close to \(n\text{.}\) How close? Well, we want to be sure that if we multiply \(m\) by the next larger integer, we go over \(n\text{.}\)
+Embora não saibamos realmente como dividir, sabemos como multiplicar. Poderíamos tentar multiplicar \(m\) por números cada vez maiores até chegarmos perto de \(n\text{.}\) Quão perto? Bem, queremos ter certeza de que, se multiplicarmos \(m\) pelo próximo inteiro maior, ultrapassamos \(n\text{.}\)
 
 
-For example, let’s try this to decide whether \(1642 \mid 136299\text{.}\) Start finding multiples of 1642:
+Por exemplo, vamos tentar isso para decidir se \(1642 \mid 136299\text{.}\) Comece encontrando múltiplos de 1642:
 
 \begin{equation*} 1642 \cdot 2 = 3284 \qquad 1642 \cdot 3 = 4926 \qquad 1642\cdot 4 = 6568 \qquad \cdots\text{.} \end{equation*} 
 
 
-All of these are well less than 136299. I suppose we can jump ahead a bit:
+Todos esses são bem menores que 136299. Suponho que podemos avançar um pouco:
 
 \begin{equation*} 1642 \cdot 50 = 82100 \qquad 1642 \cdot 80 = 131360 \qquad 1642 \cdot 85 = 139570\text{.} \end{equation*} 
 
 
-Ah, so we need to look somewhere between 80 and 85. Try 83:
+Ah, então precisamos procurar em algum lugar entre 80 e 85. Tente 83:
 
 \begin{equation*} 1642 \cdot 83 = 136286\text{.} \end{equation*} 
 
 
-Is this the best we can do? How far are we from our desired 136299? If we subtract, we get \(136299 - 136286 = 13\text{.}\) So we know we cannot go up to 84, that will be too much. In other words, we have found that
+É o melhor que podemos fazer? Quão longe estamos do desejado 136299? Se subtrairmos, obtemos \(136299 - 136286 = 13\text{.}\) Então sabemos que não podemos ir até 84, isso será demais. Em outras palavras, descobrimos que
 
 \begin{equation*} 136299 = 83 \cdot 1642 + 13\text{.} \end{equation*} 
 
 
-Since \(13 \lt 1642\text{,}\) we can now safely say that \(1642 \nmid 136299\text{.}\)
+Como \(13 \lt 1642\text{,}\) podemos agora dizer com segurança que \(1642 \nmid 136299\text{.}\)
 
 
-It turns out that the process we went through above can be repeated for any pair of numbers. We can always write the number \(a\) as some multiple of the number \(b\) plus some remainder. We know this because we know about division with remainder from elementary school. This is just a way of saying it using multiplication. Due to the procedural nature that can be used to find the remainder, this fact is usually called the division algorithm:
+Acontece que o processo que percorremos acima pode ser repetido para qualquer par de números. Podemos sempre escrever o número \(a\) como algum múltiplo do número \(b\) mais algum resto. Sabemos disso porque conhecemos a divisão com resto desde o ensino fundamental. Esta é apenas uma maneira de dizê-lo usando multiplicação. Devido à natureza procedimental que pode ser usada para encontrar o resto, esse fato é geralmente chamado de algoritmo da divisão:
 
 
-#### The Division Algorithm.
+#### O Algoritmo da Divisão.
 
-Given any two integers \(a\) and \(b\text{,}\) we can always find an integer \(q\) such that
+Dados quaisquer dois inteiros \(a\) e \(b\text{,}\) podemos sempre encontrar um inteiro \(q\) tal que
 
 \begin{equation*} a = qb + r \end{equation*} 
 
-where \(r\) is an integer satisfying \(0 \le r \lt |b|\)
+onde \(r\) é um inteiro que satisfaz \(0 \le r \lt |b|\)
 
 
 
-The idea is that we can always take a large enough multiple of \(b\) so that the remainder \(r\) is as small as possible. We do allow the possibility of \(r = 0\text{,}\) in which case we have \(b \mid a\text{.}\)
+A ideia é que podemos sempre tomar um múltiplo suficientemente grande de \(b\) para que o resto \(r\) seja o menor possível. Permitimos a possibilidade de \(r = 0\text{,}\) caso em que temos \(b \mid a\text{.}\)
 
 
 
-###  Subsection Remainder Classes
+###  Subseção Classes de Resto
 
-The division algorithm tells us that there are only \(b\) possible remainders when dividing by \(b\text{.}\) If we fix this divisor, we can group integers by the remainder. Each group is called a remainder class modulo \(b\) (or sometimes residue class).
-
-
-####  Example 5.2.2.
-
-Describe the remainder classes modulo \(5\text{.}\)
+O algoritmo da divisão nos diz que há apenas \(b\) restos possíveis ao dividir por \(b\text{.}\) Se fixarmos esse divisor, podemos agrupar os inteiros pelo resto. Cada grupo é chamado de classe de resto módulo \(b\) (ou às vezes classe residual).
 
 
+####  Exemplo 5.2.2.
 
-Note that in the example above, _every_ integer is in exactly one remainder class. The technical way to say this is that the remainder classes modulo \(b\) form a partition of the integers. 1 
-
-It is possible to develop a mathematical theory of partitions, prove statements about all partitions in general and then apply those observations to our case here.
-
-The most important fact about partitions, is that it is possible to define an equivalence relation from a partition: this is a relationship between pairs of numbers which acts in all the important ways like the “equals” relationship. 2 
-
-Again, there is a mathematical theory of equivalence relations which applies in many more instances than the one we look at here.
+Descreva as classes de resto módulo \(5\text{.}\)
 
 
-All fun technical language aside, the idea is really simple. If two numbers belong to the same remainder class, then in some way, they are the same. That is, they are the same _up to division by \(b\)_. In the case where \(b = 5\) above, the numbers 8 and \(23\text{,}\) while not the same number, are the same when it comes to dividing by 5, because both have remainder \(3\text{.}\)
+
+Observe que no exemplo acima, _todo_ inteiro está em exatamente uma classe de resto. A maneira técnica de dizer isso é que as classes de resto módulo \(b\) formam uma partição dos inteiros. 1 
+
+É possível desenvolver uma teoria matemática de partições, provar afirmações sobre todas as partições em geral e então aplicar essas observações ao nosso caso aqui.
+
+O fato mais importante sobre partições é que é possível definir uma relação de equivalência a partir de uma partição: esta é uma relação entre pares de números que age, em todos os aspectos importantes, como a relação “igual”. 2 
+
+Novamente, existe uma teoria matemática de relações de equivalência que se aplica em muito mais situações do que a que examinamos aqui.
 
 
-It matters what the divisor is: 8 and 23 are the same up to division by \(5\text{,}\) but not up to division by \(7\text{,}\) since 8 has remainder of 1 when divided by 7 while 23 has a remainder of 2.
+Deixando de lado toda a linguagem técnica divertida, a ideia é realmente simples. Se dois números pertencem à mesma classe de resto, então, de certa forma, eles são iguais. Isto é, eles são iguais _a menos da divisão por \(b\)_. No caso em que \(b = 5\) acima, os números 8 e \(23\text{,}\) embora não sejam o mesmo número, são iguais quando se trata de dividir por 5, porque ambos têm resto \(3\text{.}\)
 
 
-With all this in mind, let’s introduce some notation. We want to say that 8 and 23 are basically the same, even though they are not equal. It would be wrong to say \(8 = 23\text{.}\) Instead, we write \(8 \equiv 23\text{.}\) But this is not always true. It works if we are thinking division by 5, so we need to denote that somehow. What we will actually write is this:
+Importa qual é o divisor: 8 e 23 são iguais a menos da divisão por \(5\text{,}\) mas não a menos da divisão por \(7\text{,}\) já que 8 tem resto 1 quando dividido por 7, enquanto 23 tem resto 2.
+
+
+Com tudo isso em mente, vamos introduzir alguma notação. Queremos dizer que 8 e 23 são basicamente iguais, embora não sejam iguais. Seria errado dizer \(8 = 23\text{.}\) Em vez disso, escrevemos \(8 \equiv 23\text{.}\) Mas isso nem sempre é verdade. Funciona se estivermos pensando na divisão por 5, então precisamos denotar isso de alguma forma. O que realmente escreveremos é isto:
 
 \begin{equation*} 8 \equiv 23 \pmod{5} \end{equation*} 
 
-which is read, “8 is congruent to 23 modulo 5” (or just “mod 5”). Of course then we could observe that
+que se lê “8 é congruente a 23 módulo 5” (ou apenas “mod 5”). É claro que então poderíamos observar que
 
 \begin{equation*} 8 \not\equiv 23 \pmod{7}\text{.} \end{equation*} 
 
 
-#### Congruence Modulo \(n\).
+#### Congruência Módulo \(n\).
 
-We say \(a\) is congruent to \(b\) modulo \(n\), and write,
+Dizemos que \(a\) é congruente a \(b\) módulo \(n\), e escrevemos,
 
 \begin{equation*} a \equiv b \pmod{n} \end{equation*} 
 
-provided \(a\) and \(b\) have the same remainder when divided by \(n\text{.}\) In other words, provided \(a\) and \(b\) belong to the same remainder class modulo \(n\text{.}\)
+desde que \(a\) e \(b\) tenham o mesmo resto quando divididos por \(n\text{.}\) Em outras palavras, desde que \(a\) e \(b\) pertençam à mesma classe de resto módulo \(n\text{.}\)
 
 
 
-Many books define congruence modulo \(n\) slightly differently. They say that \(a \equiv b \pmod{n}\) if and only if \(n \mid a-b\text{.}\) In other words, two numbers are congruent modulo \(n\text{,}\) if their difference is a multiple of \(n\text{.}\) So which definition is correct? Turns out, it doesn’t matter: they are equivalent.
+Muitos livros definem congruência módulo \(n\) de forma ligeiramente diferente. Eles dizem que \(a \equiv b \pmod{n}\) se e somente se \(n \mid a-b\text{.}\) Em outras palavras, dois números são congruentes módulo \(n\text{,}\) se sua diferença é um múltiplo de \(n\text{.}\) Então qual definição está correta? Acontece que não importa: elas são equivalentes.
 
 
-To see why, consider two numbers \(a\) and \(b\) which are congruent modulo \(n\text{.}\) Then \(a\) and \(b\) have the same remainder when divided by \(n\text{.}\) We have
+Para ver por quê, considere dois números \(a\) e \(b\) que são congruentes módulo \(n\text{.}\) Então \(a\) e \(b\) têm o mesmo resto quando divididos por \(n\text{.}\) Temos
 
 \begin{equation*} a = q_1 n + r \qquad\qquad b = q_2 n + r\text{.} \end{equation*} 
 
 
-Here the two \(r\)’s really are the same. Consider what we get when we take the difference of \(a\) and \(b\text{:}\)
+Aqui os dois \(r\)'s são realmente o mesmo. Considere o que obtemos quando tomamos a diferença de \(a\) e \(b\text{:}\)
 
 \begin{equation*} a-b = q_1n + r - (q_2n + r) = q_1n - q_2 n = (q_1-q_2)n\text{.} \end{equation*} 
 
 
-So \(a-b\) is a multiple of \(n\text{,}\) or equivalently, \(n \mid a-b\text{.}\)
+Então \(a-b\) é um múltiplo de \(n\text{,}\) ou equivalentemente, \(n \mid a-b\text{.}\)
 
 
-On the other hand, if we assume first that \(n \mid a-b\text{,}\) so \(a-b = kn\text{,}\) then consider what happens if we divide each term by \(n\text{.}\) Dividing \(a\) by \(n\) will leave some remainder, as will dividing \(b\) by \(n\text{.}\) However, dividing \(kn\) by \(n\) will leave 0 remainder. So the remainders on the left-hand side must cancel out. That is, the remainders must be the same.
+Por outro lado, se assumirmos primeiro que \(n \mid a-b\text{,}\) então \(a-b = kn\text{,}\) então considere o que acontece se dividirmos cada termo por \(n\text{.}\) Dividir \(a\) por \(n\) deixará algum resto, assim como dividir \(b\) por \(n\text{.}\) No entanto, dividir \(kn\) por \(n\) deixará resto 0. Então os restos do lado esquerdo devem se cancelar. Isto é, os restos devem ser os mesmos.
 
 
-Thus we have:
+Assim temos:
 
 
-#### Congruence and Divisibility.
+#### Congruência e Divisibilidade.
 
-For any integers \(a\text{,}\) \(b\text{,}\) and \(n\text{,}\) we have
+Para quaisquer inteiros \(a\text{,}\) \(b\text{,}\) e \(n\text{,}\) temos
 
-\begin{equation*} a \equiv b \pmod{n} \qquad \text{ if and only if } \qquad n \mid (a-b)\text{.} \end{equation*} 
-
-
-
-It will also be useful to switch back and forth between congruences and regular equations. The above fact helps with this. We know that \(a \equiv b \pmod{n}\) if and only if \(n \mid a-b\text{,}\) if and only if \(a-b = kn\) for some integer \(k\text{.}\) Rearranging that equation, we get \(a = b + kn\text{.}\) In other words, if \(a\) and \(b\) are congruent modulo \(n\text{,}\) then \(a\) is \(b\) more than some multiple of \(n\text{.}\) This conforms with our earlier observation that all the numbers in a particular remainder class are the same amount larger than the multiples of \(n\text{.}\)
-
-
-#### Congruence and Equality.
-
-For any integers \(a\text{,}\) \(b\text{,}\) and \(n\text{,}\) we have
-
-\begin{equation*} a \equiv b \pmod{n} \qquad \text{ if and only if } \qquad a = b + kn \mbox{ for some integer } k \text{.} \end{equation*} 
+\begin{equation*} a \equiv b \pmod{n} \qquad \text{ se e somente se } \qquad n \mid (a-b)\text{.} \end{equation*} 
 
 
 
-
-###  Subsection Properties of Congruence
-
-We said earlier that congruence modulo \(n\) behaves, in many important ways, the same way equality does. Specifically, we could prove that congruence modulo \(n\) is an equivalence relation, which would require checking the following three facts:
+Também será útil alternar entre congruências e equações comuns. O fato acima ajuda nisso. Sabemos que \(a \equiv b \pmod{n}\) se e somente se \(n \mid a-b\text{,}\) se e somente se \(a-b = kn\) para algum inteiro \(k\text{.}\) Reorganizando essa equação, obtemos \(a = b + kn\text{.}\) Em outras palavras, se \(a\) e \(b\) são congruentes módulo \(n\text{,}\) então \(a\) é \(b\) mais algum múltiplo de \(n\text{.}\) Isso está de acordo com nossa observação anterior de que todos os números em uma determinada classe de resto são a mesma quantidade maiores que os múltiplos de \(n\text{.}\)
 
 
-#### Congruence Modulo \(n\) is an Equivalence Relation.
+#### Congruência e Igualdade.
 
-Given any integers \(a\text{,}\) \(b\text{,}\) and \(c\text{,}\) and any positive integer \(n\text{,}\) the following hold:
+Para quaisquer inteiros \(a\text{,}\) \(b\text{,}\) e \(n\text{,}\) temos
+
+\begin{equation*} a \equiv b \pmod{n} \qquad \text{ se e somente se } \qquad a = b + kn \mbox{ para algum inteiro } k \text{.} \end{equation*} 
+
+
+
+
+###  Subseção Propriedades da Congruência
+
+Dissemos anteriormente que a congruência módulo \(n\) se comporta, em muitos aspectos importantes, da mesma maneira que a igualdade. Especificamente, poderíamos provar que a congruência módulo \(n\) é uma relação de equivalência, o que exigiria verificar os três fatos a seguir:
+
+
+#### Congruência Módulo \(n\) é uma Relação de Equivalência.
+
+Dados quaisquer inteiros \(a\text{,}\) \(b\text{,}\) e \(c\text{,}\) e qualquer inteiro positivo \(n\text{,}\) valem o seguinte:
 
 
   1. \(a \equiv a \pmod{n}\text{.}\)
 
 
-  2. If \(a \equiv b \pmod{n}\) then \(b \equiv a \pmod{n}\text{.}\)
+  2. Se \(a \equiv b \pmod{n}\) então \(b \equiv a \pmod{n}\text{.}\)
 
 
 
-  3. If \(a \equiv b \pmod{n}\) and \(b \equiv c \pmod{n}\text{,}\) then \(a \equiv c \pmod{n}\text{.}\)
+  3. Se \(a \equiv b \pmod{n}\) e \(b \equiv c \pmod{n}\text{,}\) então \(a \equiv c \pmod{n}\text{.}\)
 
 
 
 
-In other words, congruence modulo \(n\) is reflexive, symmetric, and transitive, so is an equivalence relation.
+Em outras palavras, a congruência módulo \(n\) é reflexiva, simétrica e transitiva, portanto é uma relação de equivalência.
 
 
 
-You should take a minute to convince yourself that each of the properties above actually hold of congruence. Try explaining each using both the remainder and divisibility definitions.
+Você deve reservar um minuto para se convencer de que cada uma das propriedades acima realmente vale para a congruência. Tente explicar cada uma usando tanto a definição por resto quanto a definição por divisibilidade.
 
 
-Next, consider how congruence behaves when doing basic arithmetic. We already know that if you subtract two congruent numbers, the result will be congruent to 0 (be a multiple of \(n\)). What if we add something congruent to 1 to something congruent to 2? Will we get something congruent to 3?
+A seguir, considere como a congruência se comporta ao fazer aritmética básica. Já sabemos que, se você subtrair dois números congruentes, o resultado será congruente a 0 (será um múltiplo de \(n\)). E se somarmos algo congruente a 1 com algo congruente a 2? Obteremos algo congruente a 3?
 
 
-#### Congruence and Arithmetic.
+#### Congruência e Aritmética.
 
-Suppose \(a \equiv b \pmod{n}\) and \(c \equiv d \pmod{n}\text{.}\) Then the following hold:
+Suponha \(a \equiv b \pmod{n}\) e \(c \equiv d \pmod{n}\text{.}\) Então valem o seguinte:
 
 
   1. \(a+c \equiv b+d \pmod{n}\text{.}\)
@@ -273,130 +273,130 @@ Suppose \(a \equiv b \pmod{n}\) and \(c \equiv d \pmod{n}\text{.}\) Then the fol
 
 
 
-The above facts might be written a little strangely, but the idea is simple. If we have a true congruence, and we add the same thing to both sides, the result is still a true congruence. This sounds like we are saying:
+Os fatos acima podem estar escritos de forma um pouco estranha, mas a ideia é simples. Se temos uma congruência verdadeira, e somamos a mesma coisa a ambos os lados, o resultado ainda é uma congruência verdadeira. Isso soa como se estivéssemos dizendo:
 
 
-> If \(a \equiv b \pmod{n}\) then \(a+c \equiv b+c \pmod{n}\text{.}\)
+> Se \(a \equiv b \pmod{n}\) então \(a+c \equiv b+c \pmod{n}\text{.}\)
 > 
 > 
 
-Of course this is true as well, it is the special case where \(c = d\text{.}\) But what we have works in more generality. Think of congruence as being “basically equal.” If we have two numbers which are basically equal, and we add basically the same thing to both sides, the result will be basically equal.
+É claro que isso também é verdade, é o caso especial em que \(c = d\text{.}\) Mas o que temos funciona em maior generalidade. Pense na congruência como sendo “basicamente igual”. Se temos dois números que são basicamente iguais, e somamos basicamente a mesma coisa a ambos os lados, o resultado será basicamente igual.
 
 
-This seems reasonable. Is it really true? Let’s prove the first fact:
+Isso parece razoável. É realmente verdade? Vamos provar o primeiro fato:
 
 
-#### Proof.
+#### Prova.
 
-Suppose \(a \equiv b \pmod{n}\) and \(c \equiv d \pmod{n}\text{.}\) That means \(a = b + kn\) and \(c = d + jn\) for integers \(k\) and \(j\text{.}\) Add these equations:
+Suponha \(a \equiv b \pmod{n}\) e \(c \equiv d \pmod{n}\text{.}\) Isso significa que \(a = b + kn\) e \(c = d + jn\) para inteiros \(k\) e \(j\text{.}\) Some essas equações:
 
 \begin{equation*} a+c = b+d + kn + jn\text{.} \end{equation*} 
 
 
-But \(kn + jn = (k+j)n\text{,}\) which is just a multiple of \(n\text{.}\) So \(a+c = b+d + (j+k)n\text{,}\) or in other words, \(a+c \equiv b+d \pmod{n}\)
+Mas \(kn + jn = (k+j)n\text{,}\) que é apenas um múltiplo de \(n\text{.}\) Então \(a+c = b+d + (j+k)n\text{,}\) ou em outras palavras, \(a+c \equiv b+d \pmod{n}\)
 
 
 
-The other two facts can be proved in a similar way. 
+Os outros dois fatos podem ser provados de maneira semelhante. 
 
 
-One of the important consequences of these facts about congruences, is that we can basically replace any number in a congruence with any other number it is congruent to. Here are some examples to see how (and why) that works:
+Uma das consequências importantes desses fatos sobre congruências é que podemos basicamente substituir qualquer número em uma congruência por qualquer outro número ao qual ele seja congruente. Aqui estão alguns exemplos para ver como (e por que) isso funciona:
 
 
-####  Example 5.2.3.
+####  Exemplo 5.2.3.
 
-Find the remainder of 3491 divided by \(9\text{.}\)
-
-
-
-The above example should convince you that the well known divisibility test for 9 is true: the sum of the digits of a number is divisible by 9 if and only if the original number is divisible by 9. In fact, we now know something more: any number is congruent to the sum of its digits, modulo 9. 3 
-
-This works for 3 as well, but definitely not for any modulus in general.
-
-
-Let’s try another:
-
-
-####  Example 5.2.4.
-
-Find the remainder when \(3^{123}\) is divided by 7.
+Encontre o resto de 3491 dividido por \(9\text{.}\)
 
 
 
-In the above example, we are using the fact that if \(a \equiv b \pmod n\text{,}\) then \(a^p \equiv b^p \pmod n\text{.}\) This is just applying property 3 a bunch of times.
+O exemplo acima deve convencê-lo de que o conhecido teste de divisibilidade por 9 é verdadeiro: a soma dos algarismos de um número é divisível por 9 se e somente se o número original é divisível por 9. Na verdade, agora sabemos algo mais: qualquer número é congruente à soma de seus algarismos, módulo 9. 3 
+
+Isso funciona para 3 também, mas definitivamente não para qualquer módulo em geral.
 
 
-So far we have seen how to add, subtract and multiply with congruences. What about division? There is a reason we have waited to discuss it. It turns out that we cannot simply divide. In other words, even if \(ad \equiv bd \pmod n\text{,}\) we do not know that \(a \equiv b \pmod n\text{.}\) Consider, for example:
+Vamos tentar outro:
+
+
+####  Exemplo 5.2.4.
+
+Encontre o resto quando \(3^{123}\) é dividido por 7.
+
+
+
+No exemplo acima, estamos usando o fato de que se \(a \equiv b \pmod n\text{,}\) então \(a^p \equiv b^p \pmod n\text{.}\) Isso é apenas aplicar a propriedade 3 várias vezes.
+
+
+Até agora vimos como somar, subtrair e multiplicar com congruências. E quanto à divisão? Há uma razão pela qual esperamos para discuti-la. Acontece que não podemos simplesmente dividir. Em outras palavras, mesmo se \(ad \equiv bd \pmod n\text{,}\) não sabemos que \(a \equiv b \pmod n\text{.}\) Considere, por exemplo:
 
 \begin{equation*} 18 \equiv 42 \pmod 8\text{.} \end{equation*} 
 
 
-This is true. Now 18 and 42 are both divisible by 6. However,
+Isso é verdade. Agora 18 e 42 são ambos divisíveis por 6. No entanto,
 
 \begin{equation*} 3 \not\equiv 7 \pmod 8\text{.} \end{equation*} 
 
 
-While this doesn’t work, note that \(3 \equiv 7 \pmod 4\text{.}\) We cannot divide 8 by 6, but we can divide 8 by the greatest common factor of 8 and \(6\text{.}\) Will this always happen?
+Embora isso não funcione, observe que \(3 \equiv 7 \pmod 4\text{.}\) Não podemos dividir 8 por 6, mas podemos dividir 8 pelo máximo divisor comum de 8 e \(6\text{.}\) Isso sempre acontecerá?
 
 
-Suppose \(ad \equiv bd \pmod n\text{.}\) In other words, we have \(ad = bd + kn\) for some integer \(k\text{.}\) Of course \(ad\) is divisible by \(d\text{,}\) as is \(bd\text{.}\) So \(kn\) must also be divisible by \(d\text{.}\) Now if \(n\) and \(d\) have no common factors (other than 1), then we must have \(d \mid k\text{.}\) But in general, if we try to divide \(kn\) by \(d\text{,}\) we don’t know that we will get an integer multiple of \(n\text{.}\) Some of the \(n\) might get divided as well. To be safe, let’s divide as much of \(n\) as we can. Take the largest factor of both \(d\) and \(n\text{,}\) and cancel that out from \(n\text{.}\) The rest of the factors of \(d\) will come from \(k\text{,}\) no problem.
+Suponha \(ad \equiv bd \pmod n\text{.}\) Em outras palavras, temos \(ad = bd + kn\) para algum inteiro \(k\text{.}\) É claro que \(ad\) é divisível por \(d\text{,}\) assim como \(bd\text{.}\) Então \(kn\) também deve ser divisível por \(d\text{.}\) Agora, se \(n\) e \(d\) não têm fatores comuns (além de 1), então devemos ter \(d \mid k\text{.}\) Mas, em geral, se tentarmos dividir \(kn\) por \(d\text{,}\) não sabemos que obteremos um múltiplo inteiro de \(n\text{.}\) Parte do \(n\) pode ser dividida também. Para sermos seguros, vamos dividir o máximo de \(n\) que pudermos. Tome o maior fator comum de \(d\) e \(n\text{,}\) e cancele-o de \(n\text{.}\) O restante dos fatores de \(d\) virá de \(k\text{,}\) sem problema.
 
 
-We will call the largest factor of both \(d\) and \(n\) the \(\gcd(d,n)\text{,}\) for _greatest common divisor_. In our example above, \(\gcd(6,8) = 2\) since the greatest divisor common to 6 and 8 is 2.
+Chamaremos o maior fator comum de \(d\) e \(n\) de \(\gcd(d,n)\text{,}\) por _máximo divisor comum_. Em nosso exemplo acima, \(\gcd(6,8) = 2\text{,}\) já que o maior divisor comum a 6 e 8 é 2.
 
 
-#### Congruence and Division.
+#### Congruência e Divisão.
 
-Suppose \(ad \equiv bd \pmod n\text{.}\) Then \(a \equiv b \pmod{\frac{n}{\gcd(d,n)}}\text{.}\)
-
-
-If \(d\) and \(n\) have no common factors then \(\gcd(d,n) = 1\text{,}\) so \(a \equiv b \pmod n\text{.}\)
+Suponha \(ad \equiv bd \pmod n\text{.}\) Então \(a \equiv b \pmod{\frac{n}{\gcd(d,n)}}\text{.}\)
 
 
-
-####  Example 5.2.5.
-
-Simplify the following congruences using division: (a) \(24 \equiv 39 \pmod 5\) and (b) \(24 \equiv 39 \pmod{15}\text{.}\)
+Se \(d\) e \(n\) não têm fatores comuns, então \(\gcd(d,n) = 1\text{,}\) então \(a \equiv b \pmod n\text{.}\)
 
 
 
+####  Exemplo 5.2.5.
 
-###  Subsection Solving Congruences
+Simplifique as seguintes congruências usando divisão: (a) \(24 \equiv 39 \pmod 5\) e (b) \(24 \equiv 39 \pmod{15}\text{.}\)
 
-Now that we have some algebraic rules to govern congruence relations, we can attempt to solve for an unknown in a congruence. For example, is there a value of \(x\) that satisfies,
+
+
+
+###  Subseção Resolvendo Congruências
+
+Agora que temos algumas regras algébricas para governar as relações de congruência, podemos tentar resolver uma incógnita em uma congruência. Por exemplo, existe um valor de \(x\) que satisfaz,
 
 \begin{equation*} 3x + 2 \equiv 4 \pmod{5}\text{,} \end{equation*} 
 
-and if so, what is it?
+e, se sim, qual é?
 
 
-In this example, since the modulus is small, we could simply try every possible value for \(x\text{.}\) There are really only 5 to consider, since any integer that satisfied the congruence could be replaced with any other integer it was congruent to modulo 5. Here, when \(x = 4\) we get \(3x + 2 = 14\) which is indeed congruent to 4 modulo 5. This means that \(x = 9\) and \(x = 14\) and \(x = 19\) and so on will each also be a solution because as we saw above, replacing any number in a congruence with a congruent number does not change the truth of the congruence.
+Neste exemplo, como o módulo é pequeno, poderíamos simplesmente testar todos os valores possíveis para \(x\text{.}\) Há realmente apenas 5 a considerar, já que qualquer inteiro que satisfizesse a congruência poderia ser substituído por qualquer outro inteiro ao qual fosse congruente módulo 5. Aqui, quando \(x = 4\) obtemos \(3x + 2 = 14\text{,}\) que é de fato congruente a 4 módulo 5. Isso significa que \(x = 9\) e \(x = 14\) e \(x = 19\) e assim por diante também serão soluções, porque, como vimos acima, substituir qualquer número em uma congruência por um número congruente não altera a veracidade da congruência.
 
 
-So in this example, simply compute \(3x + 2\) for values of \(x \in \\{0,1,2,3,4\\}\text{.}\) This gives 2, 5, 8, 11, and 14 respectively, for which only 14 is congruent to 4.
+Então, neste exemplo, basta calcular \(3x + 2\) para valores de \(x \in \\{0,1,2,3,4\\}\text{.}\) Isso dá 2, 5, 8, 11 e 14, respectivamente, dos quais apenas 14 é congruente a 4.
 
 
-Let’s also see how you could solve this using our rules for the algebra of congruences. Such an approach would be much simpler than the trial and error tactic if the modulus was larger. First, we know we can subtract 2 from both sides:
+Vamos também ver como você poderia resolver isso usando nossas regras para a álgebra das congruências. Tal abordagem seria muito mais simples do que a tática de tentativa e erro se o módulo fosse maior. Primeiro, sabemos que podemos subtrair 2 de ambos os lados:
 
 \begin{equation*} 3x \equiv 2 \pmod{5}\text{.} \end{equation*} 
 
 
-Then to divide both sides by 3, we first add 0 to both sides. Of course, on the right-hand side, we want that 0 to be a 10 (yes, 10 really is 0 since they are congruent modulo 5). This gives,
+Então, para dividir ambos os lados por 3, primeiro somamos 0 a ambos os lados. É claro que, no lado direito, queremos que esse 0 seja um 10 (sim, 10 é realmente 0, já que são congruentes módulo 5). Isso dá,
 
 \begin{equation*} 3x \equiv 12 \pmod{5}\text{.} \end{equation*} 
 
 
-Now divide both sides by 3. Since \(\gcd(3,5) = 1\text{,}\) we do not need to change the modulus:
+Agora divida ambos os lados por 3. Como \(\gcd(3,5) = 1\text{,}\) não precisamos alterar o módulo:
 
 \begin{equation*} x \equiv 4 \pmod{5}\text{.} \end{equation*} 
 
 
-Notice that this in fact gives the _general solution_ : not only can \(x = 4\text{,}\) but \(x\) can be any number which is congruent to 4. We can leave it like this, or write “\(x = 4 + 5k\) for any integer \(k\text{.}\)”
+Observe que isso, na verdade, dá a _solução geral_: não apenas \(x = 4\text{,}\) mas \(x\) pode ser qualquer número congruente a 4. Podemos deixar assim, ou escrever “\(x = 4 + 5k\) para qualquer inteiro \(k\text{.}\)”
 
 
-####  Example 5.2.6.
+####  Exemplo 5.2.6.
 
-Solve the following congruences for \(x\text{.}\)
+Resolva as seguintes congruências para \(x\text{.}\)
 
 
   1. \(7x \equiv 12 \pmod{13}\text{.}\)
@@ -410,142 +410,139 @@ Solve the following congruences for \(x\text{.}\)
 
 
 
-The last congruence above illustrates the way in which congruences might not have solutions. We could have seen this immediately in fact. Look at the original congruence:
+A última congruência acima ilustra a maneira pela qual as congruências podem não ter soluções. Poderíamos ter visto isso imediatamente, na verdade. Olhe para a congruência original:
 
 \begin{equation*} 20x \equiv 23 \pmod{14}\text{.} \end{equation*} 
 
 
-If we write this as an equation, we get
+Se a escrevermos como uma equação, obtemos
 
 \begin{equation*} 20x = 23 + 14k\text{,} \end{equation*} 
 
-or equivalently \(20x - 14k = 23\text{.}\) We can easily see there will be no solution to this equation in integers. The left-hand side will always be even, but the right-hand side is odd. A similar problem would occur if the right-hand side was divisible by _any_ number the left-hand side was not.
+ou equivalentemente \(20x - 14k = 23\text{.}\) Podemos ver facilmente que não haverá solução para essa equação em inteiros. O lado esquerdo será sempre par, mas o lado direito é ímpar. Um problema semelhante ocorreria se o lado direito fosse divisível por _qualquer_ número pelo qual o lado esquerdo não fosse.
 
 
-So in general, given the congruence
+Então, em geral, dada a congruência
 
 \begin{equation*} ax \equiv b \pmod{n}\text{,} \end{equation*} 
 
-if \(a\) and \(n\) are divisible by a number which \(b\) is not divisible by, then there will be no solutions. In fact, we really only need to check one divisor of \(a\) and \(n\text{:}\) the greatest common divisor. Thus, a more compact way to say this is:
+se \(a\) e \(n\) são divisíveis por um número pelo qual \(b\) não é divisível, então não haverá soluções. Na verdade, só precisamos verificar um divisor de \(a\) e \(n\text{:}\) o máximo divisor comum. Assim, uma maneira mais compacta de dizer isso é:
 
 
-#### Congruences with no solutions.
+#### Congruências sem soluções.
 
-If \(\gcd(a,n) \nmid b\text{,}\) then \(ax \equiv b \pmod{n}\) has no solutions.
-
-
-
-
-###  Subsection Solving Linear Diophantine Equations
-
-Discrete math deals with whole numbers of things. So when we want to solve equations, we usually are looking for _integer_ solutions. Equations which are intended to only have integer solutions were first studied by in the third century by the Greek mathematician Diophantus of Alexandria, and as such are called _Diophantine equations_. Probably the most famous example of a Diophantine equation is \(a^2 + b^2 = c^2\text{.}\) The integer solutions to this equation are called Pythagorean triples. In general, solving Diophantine equations is hard (in fact, there is provably no general algorithm for deciding whether a Diophantine equation has a solution, a result known as Matiyasevich’s Theorem). We will restrict our focus to _linear_ Diophantine equations, which are considerably easier to work with.
-
-
-#### Diophantine Equations.
-
-An equation in two or more variables is called a Diophantine equation if only integers solutions are of interest. A linear Diophantine equation takes the form \(a_1x_1 + a_2x_2 + \cdots + a_nx_n = b\) for constants \(a_1,\ldots, a_n, b\text{.}\)
-
-
-A solution to a Diophantine equation is a solution to the equation consisting only of integers.
+Se \(\gcd(a,n) \nmid b\text{,}\) então \(ax \equiv b \pmod{n}\) não tem soluções.
 
 
 
-We have the tools we need to solve linear Diophantine equations. We will consider, as a main example, the equation
+
+###  Subseção Resolvendo Equações Diofantinas Lineares
+
+A matemática discreta lida com quantidades inteiras de coisas. Então, quando queremos resolver equações, geralmente estamos procurando soluções _inteiras_. Equações que se destinam a ter apenas soluções inteiras foram estudadas pela primeira vez no século III pelo matemático grego Diofanto de Alexandria e, por isso, são chamadas de _equações diofantinas_. Provavelmente o exemplo mais famoso de uma equação diofantina é \(a^2 + b^2 = c^2\text{.}\) As soluções inteiras dessa equação são chamadas de ternos pitagóricos. Em geral, resolver equações diofantinas é difícil (na verdade, não há provavelmente nenhum algoritmo geral para decidir se uma equação diofantina tem solução, um resultado conhecido como Teorema de Matiyasevich). Restringiremos nosso foco às equações diofantinas _lineares_, que são consideravelmente mais fáceis de trabalhar.
+
+
+#### Equações Diofantinas.
+
+Uma equação em duas ou mais variáveis é chamada de equação diofantina se apenas soluções inteiras são de interesse. Uma equação diofantina linear tem a forma \(a_1x_1 + a_2x_2 + \cdots + a_nx_n = b\) para constantes \(a_1,\ldots, a_n, b\text{.}\)
+
+
+Uma solução de uma equação diofantina é uma solução da equação composta apenas por inteiros.
+
+
+
+Temos as ferramentas de que precisamos para resolver equações diofantinas lineares. Consideraremos, como exemplo principal, a equação
 
 \begin{equation*} 51x + 87y = 123\text{.} \end{equation*} 
 
 
-The general strategy will be to convert the equation to a congruence, then solve that congruence. 4 
+A estratégia geral será converter a equação em uma congruência e então resolver essa congruência. 4 
 
-This is certainly not the only way to proceed. A more common technique would be to apply the Euclidean algorithm. Our way can be a little faster, and is presented here primarily for variety.
+Certamente esta não é a única maneira de proceder. Uma técnica mais comum seria aplicar o algoritmo de Euclides. Nosso caminho pode ser um pouco mais rápido e é apresentado aqui principalmente por variedade.
 
-Let’s work this particular example to see how this might go.
+Vamos trabalhar este exemplo específico para ver como isso pode funcionar.
 
 
-First, check if perhaps there are no solutions because a divisor of 51 and 87 is not a divisor of \(123\text{.}\) Really, we just need to check whether \(\gcd(51, 87) \mid 123\text{.}\) This greatest common divisor is 3, and yes \(3 \mid 123\text{.}\) At this point, we might as well factor out this greatest common divisor. So instead, we will solve:
+Primeiro, verifique se talvez não haja soluções porque um divisor de 51 e 87 não é um divisor de \(123\text{.}\) Na verdade, só precisamos verificar se \(\gcd(51, 87) \mid 123\text{.}\) Esse máximo divisor comum é 3, e sim \(3 \mid 123\text{.}\) Neste ponto, podemos também fatorar esse máximo divisor comum. Então, em vez disso, resolveremos:
 
 \begin{equation*} 17x + 29y = 41\text{.} \end{equation*} 
 
 
-Now observe that if there are going to be solutions, then for those values of \(x\) and \(y\text{,}\) the two sides of the equation must have the same remainder as each other, no matter what we divide by. In particular, if we divide both sides by 17, we must get the same remainder. Thus we can safely write
+Agora observe que, se houver soluções, então, para aqueles valores de \(x\) e \(y\text{,}\) os dois lados da equação devem ter o mesmo resto entre si, não importa por qual número dividamos. Em particular, se dividirmos ambos os lados por 17, devemos obter o mesmo resto. Assim, podemos escrever com segurança
 
 \begin{equation*} 17x + 29y \equiv 41 \pmod{17}\text{.} \end{equation*} 
 
 
-We choose 17 because \(17x\) will have remainder 0. This will allow us to reduce the congruence to just one variable. We could have also moved to a congruence modulo 29, although there is usually a good reason to select the smaller choice, as this will allow us to reduce the other coefficient. In our case, we reduce the congruence as follows:
+Escolhemos 17 porque \(17x\) terá resto 0. Isso nos permitirá reduzir a congruência a apenas uma variável. Poderíamos também ter passado para uma congruência módulo 29, embora geralmente haja uma boa razão para selecionar a escolha menor, pois isso nos permitirá reduzir o outro coeficiente. No nosso caso, reduzimos a congruência da seguinte forma:
 
 \begin{equation*} \begin{aligned}17x + 29y \amp \equiv 41 \pmod{17} \\\ 0x + 12y \amp \equiv 7 \pmod{17} \\\ 12 y \amp \equiv 24 \pmod{17} \\\ y \amp \equiv 2 \pmod{17}. \end{aligned} \end{equation*} 
 
 
-Now at this point we know \(y = 2 + 17k\) will work for any integer \(k\text{.}\) If we haven’t made a mistake, we should be able to plug this back into our original Diophantine equation to find \(x\text{:}\)
+Agora, neste ponto, sabemos que \(y = 2 + 17k\) funcionará para qualquer inteiro \(k\text{.}\) Se não cometemos um erro, devemos poder substituir isso de volta em nossa equação diofantina original para encontrar \(x\text{:}\)
 
 \begin{equation*} \begin{aligned}17x + 29(2 + 17k) \amp = 41\\\ 17x \amp = -17 - 29\cdot 17k\\\ x \amp = -1-29k. \end{aligned} \end{equation*} 
 
 
-We have now found all solutions to the Diophantine equation. For each \(k\text{,}\) \(x = -1-29k\) and \(y = 2 + 17k\) will satisfy the equation. We could check this for a few cases. If \(k = 0\text{,}\) the solution is \((-1,2)\text{,}\) and yes, \(-17 + 2\cdot 29 = 41\text{.}\) If \(k = 3\text{,}\) the solution is \((-88, 53)\text{.}\) If \(k = -2\text{,}\) we get \((57, -32)\text{.}\)
+Agora encontramos todas as soluções da equação diofantina. Para cada \(k\text{,}\) \(x = -1-29k\) e \(y = 2 + 17k\) satisfarão a equação. Poderíamos verificar isso em alguns casos. Se \(k = 0\text{,}\) a solução é \((-1,2)\text{,}\) e sim, \(-17 + 2\cdot 29 = 41\text{.}\) Se \(k = 3\text{,}\) a solução é \((-88, 53)\text{.}\) Se \(k = -2\text{,}\) obtemos \((57, -32)\text{.}\)
 
 
-To summarize this process, to solve \(ax + by = c\text{,}\) we,
+Para resumir esse processo, para resolver \(ax + by = c\text{,}\) nós,
 
 
-  1. Divide both sides of the equation by \(\gcd(a,b)\) (if this does not leave the right-hand side as an integer, there are no solutions). Let’s assume that \(ax + by = c\) has already been reduced in this way.
+  1. Dividimos ambos os lados da equação por \(\gcd(a,b)\) (se isso não deixar o lado direito como um inteiro, não há soluções). Vamos supor que \(ax + by = c\) já foi reduzida dessa forma.
 
 
 
-  2. Pick the smaller of \(a\) and \(b\) (here, assume it is \(b\)), and convert to a congruence modulo \(b\text{:}\)
+  2. Escolhemos o menor entre \(a\) e \(b\) (aqui, suponha que seja \(b\)), e convertemos para uma congruência módulo \(b\text{:}\)
 
 \begin{equation*} ax + by \equiv c \pmod{b}\text{.} \end{equation*} 
 
-This will reduce to a congruence with one variable, \(x\text{:}\)
+Isso se reduzirá a uma congruência com uma variável, \(x\text{:}\)
 
 \begin{equation*} ax \equiv c \pmod{b}\text{.} \end{equation*} 
 
 
 
-  3. Solve the congruence as we did in the previous section. Write your solution as an equation, such as,
+  3. Resolvemos a congruência como fizemos na seção anterior. Escrevemos sua solução como uma equação, tal como,
 
 \begin{equation*} x = n + kb\text{.} \end{equation*} 
 
 
 
-  4. Plug this into the original Diophantine equation, and solve for \(y\text{.}\)
+  4. Substituímos isso na equação diofantina original e resolvemos para \(y\text{.}\)
 
 
 
-  5. If we want to know solutions in a particular range (for example, \(0 \le x, y \le 20\)), pick different values of \(k\) until you have all required solutions.
+  5. Se quisermos conhecer soluções em um intervalo específico (por exemplo, \(0 \le x, y \le 20\)), escolhemos diferentes valores de \(k\) até termos todas as soluções necessárias.
 
 
 
 
-Here is another example:
+Aqui está outro exemplo:
 
 
-####  Example 5.2.7.
+####  Exemplo 5.2.7.
 
-How can you make $6.37 using just 5-cent and 8-cent stamps? What is the smallest and largest number of stamps you could use?
+Como você pode fazer $6,37 usando apenas selos de 5 centavos e 8 centavos? Qual é o menor e o maior número de selos que você poderia usar?
 
 
 
-Using this method, as long as you can solve linear congruences in one variable, you can solve linear Diophantine equations of two variables. There are times though that solving the linear congruence is a lot of work. For example, suppose you need to solve,
+Usando este método, desde que você consiga resolver congruências lineares em uma variável, você pode resolver equações diofantinas lineares de duas variáveis. Há momentos, porém, em que resolver a congruência linear dá muito trabalho. Por exemplo, suponha que você precise resolver,
 
 \begin{equation*} 13x \equiv 6 \pmod{51}\text{.} \end{equation*} 
 
 
-You _could_ keep adding 51 to the right side until you get a multiple of 13: You would get 57, 108, 159, 210, 261, 312, and 312 is the first of these that is divisible by 13. This works, but is really too much work. Instead we could convert _back_ to a Diophantine equation:
+Você _poderia_ continuar somando 51 ao lado direito até obter um múltiplo de 13: Você obteria 57, 108, 159, 210, 261, 312, e 312 é o primeiro desses que é divisível por 13. Isso funciona, mas dá realmente muito trabalho. Em vez disso, poderíamos converter _de volta_ para uma equação diofantina:
 
 \begin{equation*} 13x = 6 + 51k\text{.} \end{equation*} 
 
 
-Now solve _this_ like we have in this section. Write it as a congruence modulo 13:
+Agora resolva _esta_ como fizemos nesta seção. Escreva-a como uma congruência módulo 13:
 
 \begin{equation*} \begin{aligned}0 \amp \equiv 6 + 51k \pmod{13}\\\ -12k \amp \equiv 6 \pmod{13}\\\ 2k \amp \equiv -1 \pmod{13}\\\ 2k \amp \equiv 12 \pmod{13}\\\ k \amp \equiv 6 \pmod{13}. \end{aligned} \end{equation*} 
 
-so \(k = 6 + 13j\text{.}\) Now go back and figure out \(x\text{:}\)
+então \(k = 6 + 13j\text{.}\) Agora volte e descubra \(x\text{:}\)
 
 \begin{equation*} \begin{aligned}13x \amp = 6 + 51(6+13j)\\\ x \amp = 24 + 51j. \end{aligned} \end{equation*} 
 
 
-Of course you could do this switching back and forth between congruences and Diophantine equations as many times as you like. If you _only_ used this technique, you would essentially replicate the Euclidean algorithm, a more standard way to solve Diophantine equations.
-
-
-
+É claro que você pode fazer essa alternância entre congruências e equações diofantinas quantas vezes quiser. Se você usasse _apenas_ essa técnica, estaria essencialmente replicando o algoritmo de Euclides, uma maneira mais padrão de resolver equações diofantinas.

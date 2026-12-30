@@ -1,29 +1,29 @@
 [
   {
-    "label": "The augmented matrix",
-    "section": "The augmented matrix",
+    "label": "A matriz aumentada",
+    "section": "A matriz aumentada",
     "subgoals": [
-      "Build an augmented matrix",
-      "Apply row operations",
-      "Recognize reduced row echelon form"
+      "Construir uma matriz aumentada",
+      "Aplicar operações elementares sobre linhas",
+      "Reconhecer a forma escalonada reduzida por linhas"
     ]
   },
   {
-    "label": "Elimination and back substitution",
-    "section": "Elimination and back substitution",
+    "label": "Eliminação e substituição regressiva",
+    "section": "Eliminação e substituição regressiva",
     "subgoals": [
-      "Eliminate above and below a pivot",
-      "Read the solution",
-      "Track the determinant"
+      "Eliminar acima e abaixo de um pivô",
+      "Ler a solução",
+      "Acompanhar o determinante"
     ]
   },
   {
-    "label": "Singular systems",
-    "section": "Singular systems",
+    "label": "Sistemas singulares",
+    "section": "Sistemas singulares",
     "subgoals": [
-      "Detect an inconsistent system",
-      "Detect infinitely many solutions",
-      "Relate singularity to the determinant"
+      "Detectar um sistema inconsistente",
+      "Detectar infinitas soluções",
+      "Relacionar a singularidade ao determinante"
     ]
   }
 ]

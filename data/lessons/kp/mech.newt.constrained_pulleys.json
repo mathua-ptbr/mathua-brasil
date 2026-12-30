@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ideal Atwood machine acceleration and tension",
-    "section": "Ideal Atwood machine acceleration and tension",
+    "label": "Aceleração e tração na máquina de Atwood ideal",
+    "section": "Aceleração e tração na máquina de Atwood ideal",
     "subgoals": [
-      "Compute Atwood machine acceleration a = g(m_2 - m_1)/(m_1 + m_2) with correct direction",
-      "Calculate uniform cord tension T = 2 m_1 m_2 g/(m_1 + m_2) and ceiling support force 2T",
-      "Verify that tension lies strictly between m_1 g and m_2 g whenever m_1 != m_2"
+      "Calcular a aceleração da máquina de Atwood a = g(m_2 - m_1)/(m_1 + m_2) com a direção correta",
+      "Calcular a tração uniforme do fio T = 2 m_1 m_2 g/(m_1 + m_2) e a força de sustentação no teto 2T",
+      "Verificar que a tração está estritamente entre m_1 g e m_2 g sempre que m_1 != m_2"
     ]
   },
   {
-    "label": "Modified Atwood machine on horizontal and inclined planes",
-    "section": "Modified Atwood machine on horizontal and inclined planes",
+    "label": "Máquina de Atwood modificada em planos horizontal e inclinado",
+    "section": "Máquina de Atwood modificada em planos horizontal e inclinado",
     "subgoals": [
-      "Calculate acceleration and tension for a table-and-hanging-mass system with or without friction",
-      "Solve a ramp-and-hanging-mass pulley system by combining incline weight decomposition with cord constraints",
-      "Verify that hanging-mass tension satisfies T = m_2(g - a) rather than m_2 g"
+      "Calcular a aceleração e a tração para um sistema de mesa e massa suspensa com ou sem atrito",
+      "Resolver um sistema de polias com rampa e massa suspensa combinando a decomposição do peso no plano inclinado com as restrições do fio",
+      "Verificar que a tração da massa suspensa satisfaz T = m_2(g - a) em vez de m_2 g"
     ]
   },
   {
-    "label": "Movable pulleys with unequal accelerations",
-    "section": "Movable pulleys with unequal accelerations",
+    "label": "Polias móveis com acelerações desiguais",
+    "section": "Polias móveis com acelerações desiguais",
     "subgoals": [
-      "Pair the 2:1 rope acceleration constraint with the 2T force balance on a movable pulley",
-      "Solve simultaneous Newton equations for block accelerations and cord tension",
-      "Check limiting mass ratios in movable-pulley configurations"
+      "Combinar a restrição de aceleração do fio 2:1 com o equilíbrio de forças 2T em uma polia móvel",
+      "Resolver equações de Newton simultâneas para as acelerações dos blocos e a tração do fio",
+      "Verificar razões de massa limites em configurações de polias móveis"
     ]
   }
 ]

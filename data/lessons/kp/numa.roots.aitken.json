@@ -1,29 +1,29 @@
 [
   {
-    "label": "The delta-squared correction",
-    "section": "The delta-squared correction",
+    "label": "A correção do delta ao quadrado",
+    "section": "A correção do delta ao quadrado",
     "subgoals": [
-      "Compute first differences",
-      "Compute the second difference",
-      "Apply the acceleration formula"
+      "Calcular as primeiras diferenças",
+      "Calcular a segunda diferença",
+      "Aplicar a fórmula de aceleração"
     ]
   },
   {
-    "label": "Why it works for geometric error",
-    "section": "Why it works for geometric error",
+    "label": "Por que funciona para erro geométrico",
+    "section": "Por que funciona para erro geométrico",
     "subgoals": [
-      "Recognize geometric error",
-      "Relate the ratio to convergence speed",
-      "Explain the exact limit case"
+      "Reconhecer o erro geométrico",
+      "Relacionar a razão à velocidade de convergência",
+      "Explicar o caso limite exato"
     ]
   },
   {
-    "label": "When it helps",
-    "section": "When it helps",
+    "label": "Quando ajuda",
+    "section": "Quando ela ajuda",
     "subgoals": [
-      "Choose a suitable sequence",
-      "Apply acceleration repeatedly",
-      "Recognize unstable differences"
+      "Escolher uma sequência adequada",
+      "Aplicar a aceleração repetidamente",
+      "Reconhecer diferenças instáveis"
     ]
   }
 ]

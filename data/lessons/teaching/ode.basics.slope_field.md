@@ -1,19 +1,19 @@
-# Slope Fields and Solution Curves
+# Campos de direções e curvas-solução
 
-A first-order differential equation can be read as a direction field. At every point where the right-hand side is defined, the equation gives the slope of the solution curve that passes through that point.
+Uma equação diferencial de primeira ordem pode ser lida como um campo de direções. Em todo ponto onde o lado direito está definido, a equação fornece o coeficiente angular da curva-solução que passa por esse ponto.
 
-## Reading a slope field
+## Leitura de um campo de direções
 
-For an equation written as $y' = f(x,y)$, evaluate $f$ at a point $(x_0,y_0)$. The number $f(x_0,y_0)$ is the slope of the short segment drawn at that point. A solution curve follows those segments, so a slope field lets us predict the shape of a solution before solving the equation. For example, $y' = x + y$ has slope 5 at $(2,3)$, because $2 + 3 = 5$.
+Para uma equação escrita como $y' = f(x,y)$, calcule $f$ em um ponto $(x_0,y_0)$. O número $f(x_0,y_0)$ é o coeficiente angular do pequeno segmento traçado nesse ponto. Uma curva-solução acompanha esses segmentos, de modo que um campo de direções nos permite prever a forma de uma solução antes de resolver a equação. Por exemplo, $y' = x + y$ tem coeficiente angular 5 em $(2,3)$, pois $2 + 3 = 5$.
 
-## Equilibrium solutions
+## Soluções de equilíbrio
 
-An equilibrium solution is constant. If $y = c$ is constant, then $y' = 0$, so every equilibrium value must satisfy $f(x,c) = 0$ for the relevant range of $x$. For the autonomous equation $y' = y(4-y)$, the equilibria are $y = 0$ and $y = 4$. Between them the slope is positive, and outside them it is negative, so the field shows solutions moving away from 0 and toward 4.
+Uma solução de equilíbrio é constante. Se $y = c$ é constante, então $y' = 0$, logo todo valor de equilíbrio deve satisfazer $f(x,c) = 0$ para o intervalo relevante de $x$. Para a equação autônoma $y' = y(4-y)$, os equilíbrios são $y = 0$ e $y = 4$. Entre eles o coeficiente angular é positivo, e fora deles é negativo, de modo que o campo mostra soluções se afastando de 0 e se aproximando de 4.
 
-## Concavity from the differential equation
+## Concavidade a partir da equação diferencial
 
-Differentiate $y' = f(x,y)$ with respect to $x$:
+Derive $y' = f(x,y)$ em relação a $x$:
 
 $$y'' = f_x(x,y) + f_y(x,y)y' = f_x(x,y) + f_y(x,y)f(x,y).$$
 
-The sign of $y''$ tells us whether a solution curve is concave up or concave down. At $(2,3)$ for $y' = x + y$, we get $f_x = 1$ and $f_y = 1$, so $y'' = 1 + 5 = 6$. The solution curve is concave up there.
+O sinal de $y''$ nos diz se uma curva-solução tem concavidade para cima ou para baixo. Em $(2,3)$ para $y' = x + y$, obtemos $f_x = 1$ e $f_y = 1$, logo $y'' = 1 + 5 = 6$. A curva-solução tem concavidade para cima nesse ponto.

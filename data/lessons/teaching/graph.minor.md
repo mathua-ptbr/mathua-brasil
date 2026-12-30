@@ -1,15 +1,15 @@
-# Graph Minors
+# Menores de grafos
 
-**Minor:** A graph $H$ is a minor of $G$ when $H$ can be obtained from $G$ by deleting vertices, deleting edges and contracting edges. Contraction identifies the two ends of an edge and removes the loop it creates.
+**Menor:** Um grafo $H$ é um menor de $G$ quando $H$ pode ser obtido a partir de $G$ por meio da exclusão de vértices, exclusão de arestas e contração de arestas. A contração identifica as duas extremidades de uma aresta e remove o laço que ela cria.
 
-## The three operations
+## As três operações
 
-A minor is built with only three moves: delete a vertex, delete an edge, or contract an edge. Each move can only shrink the graph, so a minor of a minor is a minor, and the relation is a partial order up to isomorphism. Subdivision is the opposite operation and is not allowed: a graph is generally not a minor of its own subdivision, because contraction can undo a subdivision but deletion cannot create the missing vertices.
+Um menor é construído com apenas três movimentos: excluir um vértice, excluir uma aresta ou contrair uma aresta. Cada movimento só pode encolher o grafo, de modo que um menor de um menor é um menor, e a relação é uma ordem parcial a menos de isomorfismo. A subdivisão é a operação oposta e não é permitida: um grafo geralmente não é um menor de sua própria subdivisão, porque a contração pode desfazer uma subdivisão, mas a exclusão não pode criar os vértices que faltam.
 
-## Worked: a K_5 minor from a larger clique
+## Resolvido: um menor $K_5$ a partir de um clique maior
 
-The complete graph $K_6$ contains $K_5$ as a subgraph: delete one vertex and every edge incident with it, and five mutually adjacent vertices remain. Deleting a vertex is a minor operation, so $K_5$ is a minor of $K_6$. In the other direction $K_5$ can appear without appearing as a subgraph: any graph that contains a subdivision of $K_5$ also has $K_5$ as a minor, because contracting the edges of each subdivided path identifies its endpoints. Minors detect nonplanarity that no subgraph may witness.
+O grafo completo $K_6$ contém $K_5$ como subgrafo: exclua um vértice e todas as arestas incidentes a ele, e restam cinco vértices mutuamente adjacentes. Excluir um vértice é uma operação de menor, logo $K_5$ é um menor de $K_6$. Na direção oposta, $K_5$ pode aparecer sem aparecer como subgrafo: qualquer grafo que contenha uma subdivisão de $K_5$ também tem $K_5$ como menor, porque contrair as arestas de cada caminho subdividido identifica suas extremidades. Os menores detectam a não planaridade que nenhum subgrafo pode testemunhar.
 
-## Minor-closed families
+## Famílias fechadas sob menores
 
-A class of graphs is minor-closed when every minor of a member is again a member. Planar graphs are minor-closed: deleting and contracting edges inside a planar drawing cannot create a crossing. The Robertson-Seymour theorem says that every minor-closed class is characterised by a finite set of forbidden minors, which is why planarity has the two forbidden minors $K_5$ and $K_{3,3}$. Hadwiger's conjecture ties the chromatic number to clique minors: a graph with chromatic number $k$ is conjectured to have a $K_k$ minor.
+Uma classe de grafos é fechada sob menores quando todo menor de um membro é também um membro. Os grafos planares são fechados sob menores: excluir e contrair arestas dentro de um desenho planar não pode criar um cruzamento. O teorema de Robertson-Seymour afirma que toda classe fechada sob menores é caracterizada por um conjunto finito de menores proibidos, e é por isso que a planaridade tem os dois menores proibidos $K_5$ e $K_{3,3}$. A conjectura de Hadwiger relaciona o número cromático a menores de cliques: conjectura-se que um grafo com número cromático $k$ tem um menor $K_k$.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Compute the conjugate variable",
-      "Form the product",
-      "Subtract the original function"
+      "Calcular a variável conjugada",
+      "Formar o produto",
+      "Subtrair a função original"
     ]
   },
   {
-    "label": "Involutivity",
-    "section": "Involutivity",
+    "label": "Involutividade",
+    "section": "Involutividade",
     "subgoals": [
-      "Apply the transform again",
-      "Use convexity",
-      "Recover the original"
+      "Aplicar a transformada novamente",
+      "Usar a convexidade",
+      "Recuperar a original"
     ]
   },
   {
-    "label": "Mechanics",
-    "section": "Mechanics",
+    "label": "Mecânica",
+    "section": "Mecânica",
     "subgoals": [
-      "Identify the momentum",
-      "Eliminate the velocity",
-      "Write the Hamiltonian"
+      "Identificar o momento",
+      "Eliminar a velocidade",
+      "Escrever a hamiltoniana"
     ]
   }
 ]

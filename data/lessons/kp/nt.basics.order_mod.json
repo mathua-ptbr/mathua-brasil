@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: order of 2 mod 7",
-    "section": "Worked: order of 2 mod 7",
+    "label": "Resolvido: ordem de 2 módulo 7",
+    "section": "Resolvido: ordem de 2 módulo 7",
     "subgoals": [
-      "Raise 2 until 1 appears mod 7",
-      "Record the first hitting exponent",
-      "Check it divides phi(7)"
+      "Elevar 2 até aparecer 1 módulo 7",
+      "Registrar o primeiro expoente em que isso ocorre",
+      "Verificar que ele divide phi(7)"
     ]
   },
   {
-    "label": "Worked: order of 3 mod 7",
-    "section": "Worked: order of 3 mod 7",
+    "label": "Resolvido: ordem de 3 módulo 7",
+    "section": "Resolvido: ordem de 3 módulo 7",
     "subgoals": [
-      "Walk the powers 3, 2, 6, 4, 5, 1",
-      "Confirm the full cycle of length 6",
-      "Contrast with the order-3 base 2"
+      "Percorrer as potências 3, 2, 6, 4, 5, 1",
+      "Confirmar o ciclo completo de comprimento 6",
+      "Comparar com a base 2, de ordem 3"
     ]
   },
   {
-    "label": "Worked: testing divisors of phi",
-    "section": "Worked: testing divisors of phi",
+    "label": "Resolvido: testar os divisores de phi",
+    "section": "Resolvido: testando divisores de phi",
     "subgoals": [
-      "List the divisors of phi(9)",
-      "Reject exponents 1, 2, 3 by computation",
-      "Accept 6 as the minimal survivor"
+      "Listar os divisores de phi(9)",
+      "Rejeitar os expoentes 1, 2, 3 por cálculo",
+      "Aceitar 6 como o menor que resta"
     ]
   }
 ]

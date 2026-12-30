@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and the Sobolev norm",
-    "section": "Definition and the Sobolev norm",
+    "label": "Definição e a norma de Sobolev",
+    "section": "Definição e a norma de Sobolev",
     "subgoals": [
-      "Define W^{k,p} using weak derivatives tested against C_c^infty",
-      "Prove that the first weak derivative is unique almost everywhere",
-      "Compute the scaled H1 norm of a linear function"
+      "Definir W^{k,p} usando derivadas fracas testadas contra C_c^infty",
+      "Provar que a primeira derivada fraca é única quase em toda parte",
+      "Calcular a norma H1 escalonada de uma função afim"
     ]
   },
   {
-    "label": "Weak derivatives and integration by parts",
-    "section": "Weak derivatives and integration by parts",
+    "label": "Derivadas fracas e integração por partes",
+    "section": "Derivadas fracas e integração por partes",
     "subgoals": [
-      "Verify the weak derivative of absolute value on an interval",
-      "Integrate a weak derivative against a coordinate test moment",
-      "Explain why functions in W^{1,p} on an interval are absolutely continuous"
+      "Verificar a derivada fraca do valor absoluto em um intervalo",
+      "Integrar uma derivada fraca contra um momento de teste coordenado",
+      "Explicar por que funções em W^{1,p} em um intervalo são absolutamente contínuas"
     ]
   },
   {
-    "label": "Multi-index counts and structure of the Sobolev norm",
-    "section": "Multi-index counts and structure of the Sobolev norm",
+    "label": "Contagens de multi-índices e estrutura da norma de Sobolev",
+    "section": "Contagens de multi-índices e estrutura da norma de Sobolev",
     "subgoals": [
-      "Count multi-indices with total order at most k",
-      "Write the Sobolev norm as a sum over multi-indices",
-      "Use the Fourier weight formula for H^k on R^n"
+      "Contar multi-índices com ordem total no máximo k",
+      "Escrever a norma de Sobolev como uma soma sobre multi-índices",
+      "Usar a fórmula do peso de Fourier para H^k em R^n"
     ]
   }
 ]

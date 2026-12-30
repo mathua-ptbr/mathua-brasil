@@ -1,151 +1,151 @@
-> Content sourced from [Algebrica](https://algebrica.org/discontinuities-of-real-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/discontinuities-of-real-functions/), CC BY-NC 4.0
 
-# Discontinuities of Real Functions
+# Descontinuidades de Funções Reais
 
-## Introduction
+## Introdução
 
-Continuity is a property of a [function](<../functions/>) in which small variations in the input result in correspondingly small variations in the output within the neighbourhood of a given point. If this local stability does not hold, the function is considered discontinuous. Discontinuities are typically classified into three distinct types:
+A continuidade é uma propriedade de uma [função](<../functions/>) na qual pequenas variações na entrada resultam em variações correspondentemente pequenas na saída, dentro da vizinhança de um dado ponto. Se essa estabilidade local não se verifica, a função é considerada descontínua. As descontinuidades são tipicamente classificadas em três tipos distintos:
 
-  * A removable discontinuity occurs when the limit exists and is finite, but the function is either undefined at the point or its value does not equal the limit.
-  * A jump discontinuity is present when both the left-hand and right-hand limits exist and are finite, but these limits are not equal.
-  * An infinite discontinuity occurs when at least one of the one-sided limits is infinite, causing the function to diverge near the point rather than approach a finite value.
+  * Uma descontinuidade removível ocorre quando o limite existe e é finito, mas a função ou não está definida no ponto ou seu valor não é igual ao limite.
+  * Uma descontinuidade de salto está presente quando tanto o limite à esquerda quanto o limite à direita existem e são finitos, mas esses limites não são iguais.
+  * Uma descontinuidade infinita ocorre quando pelo menos um dos limites laterais é infinito, fazendo com que a função divirja próximo ao ponto em vez de se aproximar de um valor finito.
 
 
-A discontinuity at \(x_0\) can occur in exactly one of the three mutually exclusive ways described above. A point cannot simultaneously exhibit more than one type of discontinuity.
+Uma descontinuidade em \(x_0\) pode ocorrer exatamente de uma das três maneiras mutuamente exclusivas descritas acima. Um ponto não pode exibir simultaneamente mais de um tipo de descontinuidade.
 
-###### Each of these types will be examined in detail in the following sections. In this discussion, \( f \) denotes a real-valued function, and \( x_0 \) represents a point in its [domain](<../determining-the-domain-of-a-function/>) or a point at which the function may fail to be defined.
+###### Cada um desses tipos será examinado em detalhes nas seções seguintes. Nesta discussão, \( f \) denota uma função real, e \( x_0 \) representa um ponto em seu [domínio](<../determining-the-domain-of-a-function/>) ou um ponto no qual a função pode não estar definida.
 
-## Recall of continuity
+## Recordação de continuidade
 
-A function \( f \) is [continuous](<../continuous-functions/>) at \( x_0 \) if the limit as \( x \) approaches \( x_0 \) exists, is finite, and coincides with the value of the function at that point. This condition is expressed by the following [limit](<../limits/>):
+Uma função \( f \) é [contínua](<../continuous-functions/>) em \( x_0 \) se o limite quando \( x \) tende a \( x_0 \) existe, é finito e coincide com o valor da função nesse ponto. Essa condição é expressa pelo seguinte [limite](<../limits/>):
 
 \[\lim_{x \to x_0} f(x) = f(x_0) \]
 
-[Polynomials](<../polynomials/>) constitute a fundamental class of elementary continuous functions. These functions represent smooth curves in the plane and exhibit no points of discontinuity. Below is the graph of the quadratic function \( x^2 + 2x + 1 \), which represents a [parabola](<../parabola/>):
+[Polinômios](<../polynomials/>) constituem uma classe fundamental de funções elementares contínuas. Essas funções representam curvas suaves no plano e não exibem pontos de descontinuidade. Abaixo está o gráfico da função quadrática \( x^2 + 2x + 1 \), que representa uma [parábola](<../parabola/>):
 
-![The graph of a second-degree polynomial is a continuous parabola, with no jumps or interruptions.](/diagrams/algebrica/discontinuity.png)
+![O gráfico de um polinômio de segundo grau é uma parábola contínua, sem saltos ou interrupções.](/diagrams/algebrica/discontinuity.png)
 
-A discontinuity at \( x_0 \) arises whenever this equality does not hold, and the specific way in which the condition fails determines the type of discontinuity.
+Uma descontinuidade em \( x_0 \) surge sempre que essa igualdade não se verifica, e a maneira específica pela qual a condição falha determina o tipo de descontinuidade.
 
-###### Intuitively, a function is continuous if its graph can be drawn in the plane without any interruptions, breaks, or sudden jumps.
+###### Intuitivamente, uma função é contínua se seu gráfico pode ser desenhado no plano sem qualquer interrupção, quebra ou salto súbito.
 
-## Removable discontinuity
+## Descontinuidade removível
 
-A removable discontinuity arises when a function possesses a well-defined finite limit at \( x_0 \), yet the function’s value at that point is either undefined or does not coincide with the limit. Formally, a function \( f \) has a removable discontinuity at \( x_0 \) if the following limit exists and is finite:
+Uma descontinuidade removível surge quando uma função possui um limite finito bem definido em \( x_0 \), mas o valor da função nesse ponto ou não está definido ou não coincide com o limite. Formalmente, uma função \( f \) tem uma descontinuidade removível em \( x_0 \) se o seguinte limite existe e é finito:
 
 \[\lim_{x \to x_0} f(x) = \ell \in \mathbb{R}\]
 
-Moreover, at least one of the following conditions is satisfied:
+Além disso, pelo menos uma das seguintes condições é satisfeita:
 
-  * \( f(x_0) \) is undefined.
+  * \( f(x_0) \) não está definida.
   * \( f(x_0) \neq \ell \).
 
 
-In such cases, the discontinuity may be removed by redefining the function at a single point as follows: \[g(x) = \begin{cases} \ell & \text{if } x = x_0 \\\\[6pt] f(x) & \text{if } x \ne x_0 \end{cases} \]
+Nesses casos, a descontinuidade pode ser removida redefinindo a função em um único ponto da seguinte forma: \[g(x) = \begin{cases} \ell & \text{if } x = x_0 \\\\[6pt] f(x) & \text{if } x \ne x_0 \end{cases} \]
 
-With this definition, the function \( g \) becomes continuous at \( x_0 \). The term “removable” refers to the fact that the discontinuity can be resolved in this manner.
+Com essa definição, a função \( g \) torna-se contínua em \( x_0 \). O termo "removível" refere-se ao fato de que a descontinuidade pode ser resolvida dessa maneira.
 
-###### Removable discontinuities typically occur in rational functions containing cancellable factors, resulting in a hole in the graph. They can also be present in piecewise-defined functions or in functions where the value at a single point has been modified, provided the limit at that point exists and is finite.
+###### Descontinuidades removíveis tipicamente ocorrem em funções racionais contendo fatores canceláveis, resultando em um buraco no gráfico. Elas também podem estar presentes em funções definidas por partes ou em funções nas quais o valor em um único ponto foi modificado, desde que o limite nesse ponto exista e seja finito.
 
-## Example 1
+## Exemplo 1
 
-Consider the function defined by the following [rational](<../rational-functions/>) expression, which is undefined at \( x = 1 \):
+Considere a função definida pela seguinte expressão [racional](<../rational-functions/>), que não está definida em \( x = 1 \):
 
 \[f(x) = \frac{x^2 - 1}{x - 1} \]
 
-[Factoring](<../factoring-ac-method/>) the numerator demonstrates that the expression simplifies for all values of \( x \) except 1 since \(x=1\) would cancel the denominator and make the function undefined.
+[Fatorar](<../factoring-ac-method/>) o numerador demonstra que a expressão se simplifica para todos os valores de \( x \) exceto 1, pois \(x=1\) anularia o denominador e tornaria a função indefinida.
 
 \[x^2 - 1 = (x - 1)(x + 1) \]
 
-For all \( x \neq 1 \), the function is equivalent to a linear function: \[f(x) = x + 1 \]
+Para todo \( x \neq 1 \), a função é equivalente a uma função linear: \[f(x) = x + 1 \]
 
-Although the function is undefined at \( x = 1 \), the limit as \( x \) approaches 1 exists and is finite:
+Embora a função não esteja definida em \( x = 1 \), o limite quando \( x \) tende a 1 existe e é finito:
 
 \[\lim_{x \to 1} \frac{x^2 - 1}{x - 1} = 2 \]
 
-This demonstrates that \( x = 1 \) is a removable discontinuity, as the graph corresponds to the straight line \( y = x + 1 \) with a single missing point at\( (1,2) .\)
+Isso demonstra que \( x = 1 \) é uma descontinuidade removível, pois o gráfico corresponde à reta \( y = x + 1 \) com um único ponto faltante em \( (1,2) .\)
 
-Redefining the function at that point by assigning it the value of the limit eliminates the discontinuity: \[g(x) = \begin{cases} 2 & \text{if } x = 1 \\\\[6pt] f(x) & \text{if } x \ne 1 \end{cases} \]
+Redefinir a função nesse ponto atribuindo-lhe o valor do limite elimina a descontinuidade: \[g(x) = \begin{cases} 2 & \text{if } x = 1 \\\\[6pt] f(x) & \text{if } x \ne 1 \end{cases} \]
 
-###### With this modification, the function is continuous at \( x = 1 \).
+###### Com essa modificação, a função é contínua em \( x = 1 \).
 
-## Jump discontinuity
+## Descontinuidade de salto
 
-A jump discontinuity arises when both the left-hand and right-hand limits at \( x_0 \) exist and are finite, yet these limits are not equal. Formally, \( f \) has a jump discontinuity at \( x_0 \) if:
+Uma descontinuidade de salto surge quando tanto o limite à esquerda quanto o limite à direita em \( x_0 \) existem e são finitos, mas esses limites não são iguais. Formalmente, \( f \) tem uma descontinuidade de salto em \( x_0 \) se:
 
 \[\begin{align} \lim_{x \to x_0^-} f(x) &= \ell_1 \in \mathbb{R} \\\\[6pt] \lim_{x \to x_0^+} f(x) &= \ell_2 \in \mathbb{R} \\\\[6pt] \ell_1 &\neq \ell_2 \end{align} \]
 
-In this case, the limit \( \lim_{x \to x_0} f(x) \) does not exist. The function approaches two distinct finite values depending on the direction of approach. Unlike a removable discontinuity, this type cannot be resolved by redefining the function at a single point, as the discrepancy is inherent to the local behavior.
+Nesse caso, o limite \( \lim_{x \to x_0} f(x) \) não existe. A função se aproxima de dois valores finitos distintos dependendo da direção de aproximação. Diferentemente de uma descontinuidade removível, esse tipo não pode ser resolvido redefinindo a função em um único ponto, pois a discrepância é inerente ao comportamento local.
 
-## Example 2
+## Exemplo 2
 
-To analyse the jump discontinuity, consider the following simple function, which exhibits a discontinuity at the point \(x = 1.\)
+Para analisar a descontinuidade de salto, considere a seguinte função simples, que exibe uma descontinuidade no ponto \(x = 1.\)
 
 \[f(x) = \begin{cases} 0 & \text{if } x < 1 \\\\[6pt] 2 & \text{if } x \ge 1 \end{cases} \]
 
 ![](/diagrams/algebrica/discontinuity-2.png)
 
-For values of \(x\) approaching 1 from the left, the function remains constant at 0. Therefore:
+Para valores de \(x\) se aproximando de 1 pela esquerda, a função permanece constante em 0. Portanto:
 
 \[\lim_{x \to 1^-} f(x) = 0 \]
 
-For values of \( x \) approaching 1 from the right, the function remains constantly equal to 2, and therefore the limit is: \[\lim_{x \to 1^+} f(x) = 2 \]
+Para valores de \( x \) se aproximando de 1 pela direita, a função permanece constantemente igual a 2, e portanto o limite é: \[\lim_{x \to 1^+} f(x) = 2 \]
 
-Both one-sided limits exist and are finite but they are not equal. Since \( 0 \neq 2 \), it follows that the two one-sided limits do not coincide, and consequently, the limit \(\lim_{x \to 1} f(x)\) does not exist. The graph of the function shows a vertical jump at \(x = 1\), transitioning from 0 to 2.
+Ambos os limites laterais existem e são finitos, mas não são iguais. Como \( 0 \neq 2 \), segue que os dois limites laterais não coincidem e, consequentemente, o limite \(\lim_{x \to 1} f(x)\) não existe. O gráfico da função mostra um salto vertical em \(x = 1\), passando de 0 para 2.
 
-This discontinuity cannot be removed by redefining the function at \(x = 1\), as the difference between the two limiting values indicates a break in the local behaviour of the function.
+Essa descontinuidade não pode ser removida redefinindo a função em \(x = 1\), pois a diferença entre os dois valores limites indica uma quebra no comportamento local da função.
 
-## Infinite discontinuity
+## Descontinuidade infinita
 
-An infinite discontinuity occurs when a function diverges as \( x \) approaches \( x_0 \), with at least one of the one-sided limits being infinite. Formally, a function \( f \) exhibits an infinite discontinuity at \( x_0 \) if at least one of the following conditions is satisfied:
+Uma descontinuidade infinita ocorre quando uma função diverge à medida que \( x \) se aproxima de \( x_0 \), com pelo menos um dos limites laterais sendo infinito. Formalmente, uma função \( f \) exibe uma descontinuidade infinita em \( x_0 \) se pelo menos uma das seguintes condições é satisfeita:
 
 \[\begin{align} \lim_{x \to x_0^-} f(x) &= \pm \infty \\\\[6pt] \lim_{x \to x_0^+} f(x) &= \pm \infty \end{align} \]
 
-In such cases, the function does not approach any finite value as \( x \) nears \( x_0 \). The graph typically displays a vertical [asymptote](<../asymptotes/>). This discontinuity reflects unbounded growth rather than a finite discontinuity.
+Nesses casos, a função não se aproxima de nenhum valor finito à medida que \( x \) se aproxima de \( x_0 \). O gráfico tipicamente exibe uma [assíntota](<../asymptotes/>) vertical. Essa descontinuidade reflete um crescimento ilimitado em vez de uma descontinuidade finita.
 
-## Example 3
+## Exemplo 3
 
-For example, consider the following function:
+Por exemplo, considere a seguinte função:
 
 \[f(x) = \frac{1}{x - 2} \]
 
 ![](/diagrams/algebrica/discontinuity-3.png)
 
-The behaviour of this function near \( x_0 = 2 \) is analysed as follows. As \( x \to 2^- \), the denominator \( x - 2 \) becomes negative and approaches zero, causing the function to decrease without bound. Therefore we have:
+O comportamento dessa função próximo a \( x_0 = 2 \) é analisado da seguinte forma. Quando \( x \to 2^- \), o denominador \( x - 2 \) torna-se negativo e se aproxima de zero, fazendo com que a função decresça sem limite. Portanto temos:
 
 \[\lim_{x \to 2^-} f(x) = -\infty \]
 
-As \( x \to 2^+ \), the denominator is positive and approaches zero, which causes the function to increase without bound. The limit is:
+Quando \( x \to 2^+ \), o denominador é positivo e se aproxima de zero, o que faz com que a função cresça sem limite. O limite é:
 
 \[\lim_{x \to 2^+} f(x) = +\infty \]
 
-At least one of the one-sided limits is infinite, and they diverge with opposite signs. Consequently, the function exhibits an infinite discontinuity at \( x = 2 \). The graph displays a [vertical asymptote](<../asymptotes/>) at the line \( x = 2 \), and this divergence indicates unbounded growth rather than a finite jump or a removable discontinuity.
+Pelo menos um dos limites laterais é infinito, e eles divergem com sinais opostos. Consequentemente, a função exibe uma descontinuidade infinita em \( x = 2 \). O gráfico exibe uma [assíntota vertical](<../asymptotes/>) na reta \( x = 2 \), e essa divergência indica crescimento ilimitado em vez de um salto finito ou uma descontinuidade removível.
 
-## Discontinuity, continuity and differentiability
+## Descontinuidade, continuidade e diferenciabilidade
 
-It is instructive to establish a precise link between the notions of discontinuity and [differentiability](<../derivatives/>). We know that if a function f is differentiable at a point \(x_0\), it must also be [continuous](<../continuous-functions/>) at that point. The existence of the derivative ensures that the function satisfies the condition of continuity:
+É instrutivo estabelecer uma ligação precisa entre as noções de descontinuidade e [diferenciabilidade](<../derivatives/>). Sabemos que se uma função f é diferenciável em um ponto \(x_0\), ela também deve ser [contínua](<../continuous-functions/>) nesse ponto. A existência da derivada garante que a função satisfaz a condição de continuidade:
 
 \[f'(x_0) = \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} \] \[\lim_{x \to x_0} f(x) = f(x_0) \]
 
-Therefore, if a function exhibits a discontinuity of the type just described at \( x_0 \), meaning the limit does not exist or does not equal the function’s value the derivative at that point does not exist.
+Portanto, se uma função exibe uma descontinuidade do tipo descrito acima em \( x_0 \), ou seja, o limite não existe ou não é igual ao valor da função, a derivada nesse ponto não existe.
 
-However, the converse is not true. A function can be continuous at \(x_0\) yet not differentiable there. This situation arises when the one-sided derivatives exist but differ, when at least one is infinite, or when one of the limits diverges.
+No entanto, a recíproca não é verdadeira. Uma função pode ser contínua em \(x_0\) mas não ser diferenciável nesse ponto. Essa situação surge quando as derivadas laterais existem mas diferem, quando pelo menos uma é infinita, ou quando um dos limites diverge.
 
 \[\lim_{x \to x_0^-} \frac{f(x) - f(x_0)}{x - x_0} \neq \lim_{x \to x_0^+} \frac{f(x) - f(x_0)}{x - x_0} \]
 
-A common example is the [absolute value function](<../absolute-value-function/>), which is continuous at \(x = 0\) but not differentiable there, resulting in a corner on its graph. In summary, every discontinuity implies non-differentiability, whereas not every point of non-differentiability is associated with a discontinuity.
+Um exemplo comum é a [função valor absoluto](<../absolute-value-function/>), que é contínua em \(x = 0\) mas não é diferenciável nesse ponto, resultando em um bico em seu gráfico. Em resumo, toda descontinuidade implica não diferenciabilidade, enquanto nem todo ponto de não diferenciabilidade está associado a uma descontinuidade.
 
-## A particular case: essential discontinuity
+## Um caso particular: descontinuidade essencial
 
-An additional category, known as essential discontinuity, is sometimes recognised but not universally adopted as a formal classification. This type arises when the limit does not exist and cannot be described as infinite. Unlike a jump discontinuity, where both one-sided limits exist but are unequal, or an infinite discontinuity, where the function diverges in a particular direction, an essential discontinuity reflects fundamentally irregular behaviour that cannot be reduced to simpler forms.
+Uma categoria adicional, conhecida como descontinuidade essencial, é às vezes reconhecida, mas não é universalmente adotada como uma classificação formal. Esse tipo surge quando o limite não existe e não pode ser descrito como infinito. Diferentemente de uma descontinuidade de salto, na qual ambos os limites laterais existem mas são desiguais, ou de uma descontinuidade infinita, na qual a função diverge em uma direção particular, uma descontinuidade essencial reflete um comportamento fundamentalmente irregular que não pode ser reduzido a formas mais simples.
 
-A classic example is the following function, which exhibits an essential discontinuity at \(x = 0\):
+Um exemplo clássico é a seguinte função, que exibe uma descontinuidade essencial em \(x = 0\):
 
 \[f(x) = \sin\left(\frac{1}{x}\right) \]
 
-As \(x\) approaches 0, the argument \(1/x\) grows without bound, causing the function to oscillate between \(-1\) and 1 with increasing frequency. Neither one-sided limit exists, and no value can be assigned to \(f(0)\) that would restore any form of continuity.
+À medida que \(x\) se aproxima de 0, o argumento \(1/x\) cresce sem limite, fazendo com que a função oscile entre \(-1\) e 1 com frequência crescente. Nenhum dos limites laterais existe, e nenhum valor pode ser atribuído a \(f(0)\) que restabeleceria qualquer forma de continuidade.
 
-## Selected references
+## Referências selecionadas
 
   * **Harvard University N. Masson**. [Discontinuities and Monotonic Functions](https://people.math.harvard.edu/~nate/teaching/UPenn/2009/spring/math_360/lectures/week_8/lecture_14/lecture_14.pdf)
 

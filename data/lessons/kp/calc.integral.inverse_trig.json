@@ -1,26 +1,26 @@
 [
   {
-    "label": "The arctangent form",
-    "section": "The arctangent form",
+    "label": "A forma com arco-tangente",
+    "section": "A forma do arco-tangente",
     "subgoals": [
-      "An integrand of the form one over a squared plus x squared produces an arctangent.",
-      "The coefficient is one over a."
+      "Um integrando da forma um sobre a ao quadrado mais x ao quadrado produz um arco-tangente.",
+      "O coeficiente é um sobre a."
     ]
   },
   {
-    "label": "Completing the square",
-    "section": "Completing the square",
+    "label": "Completar o quadrado",
+    "section": "Completar o quadrado",
     "subgoals": [
-      "Rewrite the quadratic as a shift squared plus a constant.",
-      "Substitute to reach the standard arctangent form."
+      "Reescreva o quadrático como um quadrado de uma translação mais uma constante.",
+      "Faça a substituição para chegar à forma padrão do arco-tangente."
     ]
   },
   {
-    "label": "Choosing the substitution",
-    "section": "Choosing the substitution",
+    "label": "Escolher a substituição",
+    "section": "Escolher a substituição",
     "subgoals": [
-      "Match the integrand to the arcsine or arctangent pattern.",
-      "A square root of a squared minus x squared points to arcsine."
+      "Compare o integrando com o padrão do arco-seno ou do arco-tangente.",
+      "Uma raiz quadrada de a ao quadrado menos x ao quadrado aponta para o arco-seno."
     ]
   }
 ]

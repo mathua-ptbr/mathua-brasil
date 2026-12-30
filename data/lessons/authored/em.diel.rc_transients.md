@@ -1,63 +1,63 @@
-# RC charging and discharging transients
+# Transientes de carga e descarga em RC
 
-When a resistor and capacitor are connected in series with a switch, voltages and currents cannot jump instantaneously to their final values because changing capacitor voltage requires moving finite charge through the resistor. Instead, Kirchhoff's loop rule produces a first-order linear differential equation whose solutions relax exponentially toward equilibrium on a characteristic timescale $\tau = R C$. This single time constant governs digital logic rise times, low-pass audio filters, camera flash recharge cycles and passive membrane dynamics in neurons. The lumped RC model remains valid whenever loop self-inductance is negligible ($L/R \ll RC$) and wiring is short compared to signal wavelengths.
+Quando um resistor e um capacitor são conectados em série com um interruptor, as tensões e correntes não podem saltar instantaneamente para seus valores finais, pois alterar a tensão do capacitor exige mover uma carga finita através do resistor. Em vez disso, a lei das malhas de Kirchhoff produz uma equação diferencial linear de primeira ordem cujas soluções relaxam exponencialmente em direção ao equilíbrio numa escala de tempo característica $\tau = R C$. Essa única constante de tempo governa os tempos de subida da lógica digital, os filtros de áudio passa-baixa, os ciclos de recarga do flash de uma câmera e a dinâmica passiva de membrana em neurônios. O modelo RC concentrado permanece válido sempre que a autoindutância da malha for desprezível ($L/R \ll RC$) e a fiação for curta em comparação com os comprimentos de onda do sinal.
 
-## RC time constant and initial charging current
+## Constante de tempo RC e corrente inicial de carga
 
-In a series $RC$ circuit driven by an ideal DC source $\mathcal{E}$, the product of resistance and capacitance defines the **time constant**
+Num circuito $RC$ em série alimentado por uma fonte CC ideal $\mathcal{E}$, o produto da resistência pela capacitância define a **constante de tempo**
 $$\tau = R C.$$
-Immediately after closing the switch on an uncharged capacitor ($t = 0^+$, $q(0) = 0$), the capacitor voltage is zero, so it acts like a temporary short circuit and the initial current peaks at $I_0 = \mathcal{E}/R$. As $t \to \infty$, the capacitor approaches $V_C = \mathcal{E}$ and current drops to zero.
+Imediatamente após fechar o interruptor sobre um capacitor descarregado ($t = 0^+$, $q(0) = 0$), a tensão do capacitor é zero, de modo que ele age como um curto-circuito temporário e a corrente inicial atinge o pico $I_0 = \mathcal{E}/R$. À medida que $t \to \infty$, o capacitor se aproxima de $V_C = \mathcal{E}$ e a corrente cai a zero.
 
-## Exponential capacitor voltage during charging and discharging
+## Tensão exponencial do capacitor durante a carga e a descarga
 
-- **Charging** an initially uncharged capacitor from a DC supply $\mathcal{E}$:
+- **Carga** de um capacitor inicialmente descarregado a partir de uma fonte CC $\mathcal{E}$:
 $$V_C(t) = \mathcal{E}\bigl(1 - e^{-t/\tau}\bigr), \qquad q(t) = C\mathcal{E}\bigl(1 - e^{-t/\tau}\bigr), \qquad I(t) = \frac{\mathcal{E}}{R} e^{-t/\tau}.$$
-- **Discharging** a capacitor initially at voltage $V_0$ through resistance $R$:
+- **Descarga** de um capacitor inicialmente com tensão $V_0$ através da resistência $R$:
 $$V_C(t) = V_0 e^{-t/\tau}, \qquad I(t) = -\frac{V_0}{R} e^{-t/\tau}.$$
-After one time constant ($t = \tau$), a discharging capacitor retains $e^{-1} \approx 36.8\%$ of its initial voltage while a charging capacitor reaches $1 - e^{-1} \approx 63.2\%$ of $\mathcal{E}$.
+Após uma constante de tempo ($t = \tau$), um capacitor em descarga retém $e^{-1} \approx 36,8\%$ de sua tensão inicial, enquanto um capacitor em carga atinge $1 - e^{-1} \approx 63,2\%$ de $\mathcal{E}$.
 
-## Half-time and energy balance in RC transients
+## Meia-vida e balanço de energia em transientes RC
 
-The time for a discharging capacitor's voltage to fall by half (or a charging capacitor to cover half the remaining gap) is
-$$t_{1/2} = \tau \ln 2 \approx 0.6931\,\tau.$$
-During a complete charging cycle from 0 to $\mathcal{E}$, the battery delivers total work $W_{\text{bat}} = Q_{\text{final}}\mathcal{E} = C\mathcal{E}^2$. Exactly half ($U_C = \frac{1}{2}C\mathcal{E}^2$) is stored in the capacitor; the other half ($E_{\text{diss}} = \frac{1}{2}C\mathcal{E}^2$) is dissipated as Joule heat in the resistor—completely independent of the value of $R$!
+O tempo para a tensão de um capacitor em descarga cair pela metade (ou para um capacitor em carga percorrer metade da diferença restante) é
+$$t_{1/2} = \tau \ln 2 \approx 0,6931\,\tau.$$
+Durante um ciclo completo de carga de 0 a $\mathcal{E}$, a bateria fornece trabalho total $W_{\text{bat}} = Q_{\text{final}}\mathcal{E} = C\mathcal{E}^2$. Exatamente metade ($U_C = \frac{1}{2}C\mathcal{E}^2$) é armazenada no capacitor; a outra metade ($E_{\text{diss}} = \frac{1}{2}C\mathcal{E}^2$) é dissipada como calor de Joule no resistor — de forma completamente independente do valor de $R$!
 
-## Definition
+## Definição
 
-The RC time constant is $\tau = R C$, with SI unit second ($\text{s}$, dimension $\text{T}$), since $\Omega \cdot \text{F} = (\text{V/A})(\text{C/V}) = \text{C}/(\text{C/s}) = \text{s}$. Instantaneous capacitor charge $q(t)$ has unit $\text{C}$, capacitor voltage $V_C(t) = q(t)/C$ has unit $\text{V}$ and charging current $I(t) = dq/dt$ has unit $\text{A}$ (positive when adding charge to the positive plate).
+A constante de tempo RC é $\tau = R C$, com unidade SI segundo ($\text{s}$, dimensão $\text{T}$), pois $\Omega \cdot \text{F} = (\text{V/A})(\text{C/V}) = \text{C}/(\text{C/s}) = \text{s}$. A carga instantânea do capacitor $q(t)$ tem unidade $\text{C}$, a tensão do capacitor $V_C(t) = q(t)/C$ tem unidade $\text{V}$ e a corrente de carga $I(t) = dq/dt$ tem unidade $\text{A}$ (positiva ao adicionar carga à placa positiva).
 
-## Derivation
+## Dedução
 
-Apply Kirchhoff's loop rule to a series circuit of battery $\mathcal{E}$, resistor $R$ and capacitor $C$ closed at $t = 0$:
+Aplique a lei das malhas de Kirchhoff a um circuito em série com bateria $\mathcal{E}$, resistor $R$ e capacitor $C$ fechado em $t = 0$:
 $$\mathcal{E} - I R - \frac{q}{C} = 0.$$
-Substitute $I = dq/dt$ and rearrange into standard first-order linear form:
+Substitua $I = dq/dt$ e reorganize na forma linear de primeira ordem padrão:
 $$\frac{dq}{dt} + \frac{1}{RC}q = \frac{\mathcal{E}}{R}.$$
-Separating variables (or multiplying by integrating factor $e^{t/(RC)}$) with initial condition $q(0) = 0$ gives
+Separando as variáveis (ou multiplicando pelo fator integrante $e^{t/(RC)}$) com a condição inicial $q(0) = 0$, obtém-se
 $$\int_0^q \frac{dq'}{C\mathcal{E} - q'} = \int_0^t \frac{dt'}{RC} \implies -\ln\left(1 - \frac{q}{C\mathcal{E}}\right) = \frac{t}{RC} \implies q(t) = C\mathcal{E}\bigl(1 - e^{-t/(RC)}\bigr).$$
-Differentiating gives $I(t) = (\mathcal{E}/R)e^{-t/(RC)}$, and integrating resistive power $\int_0^\infty I(t)^2 R\,dt = \frac{\mathcal{E}^2}{R}\int_0^\infty e^{-2t/(RC)}\,dt = \frac{1}{2}C\mathcal{E}^2$ proves the exact 50/50 energy split.
+Derivando, obtém-se $I(t) = (\mathcal{E}/R)e^{-t/(RC)}$, e integrando a potência dissipada no resistor $\int_0^\infty I(t)^2 R\,dt = \frac{\mathcal{E}^2}{R}\int_0^\infty e^{-2t/(RC)}\,dt = \frac{1}{2}C\mathcal{E}^2$ comprova a divisão exata de energia 50/50.
 
-## Worked example
+## Exemplo resolvido
 
-A $25\,\mu\text{F}$ capacitor initially charged to $V_0 = 40\text{ V}$ discharges through an $8.0\text{ k}\Omega$ resistor. Find the time constant $\tau$, the capacitor voltage at $t = 0.20\text{ s}$ and the half-time $t_{1/2}$.
+Um capacitor de $25\,\mu\text{F}$ inicialmente carregado a $V_0 = 40\text{ V}$ descarrega através de um resistor de $8,0\text{ k}\Omega$. Determine a constante de tempo $\tau$, a tensão do capacitor em $t = 0,20\text{ s}$ e a meia-vida $t_{1/2}$.
 
-1. Time constant:
-$$\tau = R C = (8.0 \times 10^3\,\Omega)(25 \times 10^{-6}\text{ F}) = 0.20\text{ s}.$$
-2. Voltage at $t = 0.20\text{ s} = 1.0\,\tau$:
-$$V_C(0.20\text{ s}) = 40 e^{-1} \approx 40(0.3679) = 14.72\text{ V}.$$
-3. Half-time:
-$$t_{1/2} = \tau \ln 2 = (0.20\text{ s})(0.69315) \approx 0.139\text{ s}.$$
-Unit check: $\Omega\cdot\text{F} = \text{s}$; the exponent $-t/\tau$ is dimensionless, so $V_C$ stays in volts.
+1. Constante de tempo:
+$$\tau = R C = (8,0 \times 10^3\,\Omega)(25 \times 10^{-6}\text{ F}) = 0,20\text{ s}.$$
+2. Tensão em $t = 0,20\text{ s} = 1,0\,\tau$:
+$$V_C(0,20\text{ s}) = 40 e^{-1} \approx 40(0,3679) = 14,72\text{ V}.$$
+3. Meia-vida:
+$$t_{1/2} = \tau \ln 2 = (0,20\text{ s})(0,69315) \approx 0,139\text{ s}.$$
+Verificação de unidades: $\Omega\cdot\text{F} = \text{s}$; o expoente $-t/\tau$ é adimensional, então $V_C$ permanece em volts.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Short-time limit ($t \ll \tau$):** Expanding $e^{-t/\tau} \approx 1 - t/\tau$ yields linear voltage growth $V_C(t) \approx (\mathcal{E}/\tau)t$ at nearly constant current $\mathcal{E}/R$.
-- **Long-time limit ($t \gg \tau$):** Exponential transients decay below $1\%$ after $t \approx 4.6\,\tau$, leaving DC steady state ($I \to 0$, capacitor acts as an open circuit).
-- **Zero-resistance idealization ($R \to 0$):** Sending $R \to 0$ would predict infinite initial current; in reality wire inductance and radiation prevent instantaneous charging, though total energy lost remains $\frac{1}{2}C\mathcal{E}^2$.
+- **Limite de tempo curto ($t \ll \tau$):** Expandindo $e^{-t/\tau} \approx 1 - t/\tau$, obtém-se crescimento linear da tensão $V_C(t) \approx (\mathcal{E}/\tau)t$ com corrente praticamente constante $\mathcal{E}/R$.
+- **Limite de tempo longo ($t \gg \tau$):** Os transientes exponenciais decaem abaixo de $1\%$ após $t \approx 4,6\,\tau$, restando o regime permanente CC ($I \to 0$, o capacitor age como circuito aberto).
+- **Idealização de resistência nula ($R \to 0$):** Fazer $R \to 0$ preveria corrente inicial infinita; na realidade, a indutância da fiação e a radiação impedem a carga instantânea, embora a energia total perdida permaneça $\frac{1}{2}C\mathcal{E}^2$.
 
-### Common mistake
+### Erro comum
 
-Using the discharging decay formula $V_0 e^{-t/\tau}$ for a charging capacitor instead of $\mathcal{E}(1 - e^{-t/\tau})$, or assuming that halving the resistance $R$ cuts the total heat dissipated during charging in half (it doubles peak power and halves duration, leaving total dissipated heat unchanged at $\frac{1}{2}C\mathcal{E}^2$).
+Usar a fórmula de decaimento da descarga $V_0 e^{-t/\tau}$ para um capacitor em carga em vez de $\mathcal{E}(1 - e^{-t/\tau})$, ou supor que reduzir a resistência $R$ pela metade corta pela metade o calor total dissipado durante a carga (isso dobra a potência de pico e reduz a duração pela metade, deixando o calor total dissipado inalterado em $\frac{1}{2}C\mathcal{E}^2$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Capacitance and capacitor networks, Kirchhoff's junction and loop rules and First-order linear ODEs. It provides the foundation for RLC transient response and damping and Membrane cable equations and Hodgkin-Huxley dynamics.
+Esta aula se apoia em Capacitância e associações de capacitores, leis dos nós e das malhas de Kirchhoff e EDOs lineares de primeira ordem. Ela fornece a base para a resposta transiente e amortecimento em RLC e para as equações de cabo de membrana e a dinâmica de Hodgkin-Huxley.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convex combination",
-    "section": "Extreme points as columns",
+    "label": "Combinação convexa",
+    "section": "Pontos extremos como colunas",
     "subgoals": [
-      "Multiply the extreme points by their weights",
-      "Sum the products",
-      "Check that the weights sum to one"
+      "Multiplique os pontos extremos pelos seus pesos",
+      "Some os produtos",
+      "Verifique se os pesos somam um"
     ]
   },
   {
-    "label": "Master bound",
-    "section": "The master and pricing",
+    "label": "Cota do problema mestre",
+    "section": "O mestre e a precificação",
     "subgoals": [
-      "Solve the restricted master",
-      "Compare with the best known value",
-      "Report the bound"
+      "Resolva o problema mestre restrito",
+      "Compare com o melhor valor conhecido",
+      "Informe a cota"
     ]
   },
   {
-    "label": "Duality gap",
-    "section": "Reading the bound",
+    "label": "Gap de dualidade",
+    "section": "Interpretando o limitante",
     "subgoals": [
-      "Subtract the known value from the bound",
-      "Take the absolute value",
-      "Report the gap"
+      "Subtraia o valor conhecido da cota",
+      "Tome o valor absoluto",
+      "Informe o gap"
     ]
   }
 ]

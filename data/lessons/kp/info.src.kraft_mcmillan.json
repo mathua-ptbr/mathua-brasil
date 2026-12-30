@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kraft inequality for prefix codes",
-    "section": "Kraft inequality for prefix codes",
+    "label": "Desigualdade de Kraft para códigos de prefixo",
+    "section": "Desigualdade de Kraft para códigos de prefixo",
     "subgoals": [
-      "State the definition and hypotheses for Kraft inequality for prefix codes",
-      "Work through the derivation or bound in Kraft inequality for prefix codes",
-      "Apply Kraft inequality for prefix codes to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da desigualdade de Kraft para códigos de prefixo",
+      "Desenvolver a dedução ou o limitante na desigualdade de Kraft para códigos de prefixo",
+      "Aplicar a desigualdade de Kraft para códigos de prefixo a um exemplo finito concreto"
     ]
   },
   {
-    "label": "McMillan extension to uniquely decodable codes",
-    "section": "McMillan extension to uniquely decodable codes",
+    "label": "Extensão de McMillan para códigos unicamente decodificáveis",
+    "section": "Extensão de McMillan para códigos unicamente decodificáveis",
     "subgoals": [
-      "State the definition and hypotheses for McMillan extension to uniquely decodable codes",
-      "Work through the derivation or bound in McMillan extension to uniquely decodable codes",
-      "Apply McMillan extension to uniquely decodable codes to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da extensão de McMillan para códigos unicamente decodificáveis",
+      "Desenvolver a dedução ou o limitante na extensão de McMillan para códigos unicamente decodificáveis",
+      "Aplicar a extensão de McMillan para códigos unicamente decodificáveis a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Expected length and the entropy lower bound",
-    "section": "Expected length and the entropy lower bound",
+    "label": "Comprimento esperado e o limitante inferior da entropia",
+    "section": "Comprimento esperado e o limite inferior da entropia",
     "subgoals": [
-      "State the definition and hypotheses for Expected length and the entropy lower bound",
-      "Work through the derivation or bound in Expected length and the entropy lower bound",
-      "Apply Expected length and the entropy lower bound to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do comprimento esperado e do limitante inferior da entropia",
+      "Desenvolver a dedução ou o limitante no comprimento esperado e no limitante inferior da entropia",
+      "Aplicar o comprimento esperado e o limitante inferior da entropia a um exemplo finito concreto"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Characteristic length scale and dimensionless TISE",
-    "section": "Characteristic length scale and dimensionless TISE",
+    "label": "Escala de comprimento característica e TISE adimensional",
+    "section": "Escala de comprimento característica e ESIT adimensional",
     "subgoals": [
-      "Compute oscillator length x_0 = sqrt(hbar / (m omega)) from particle mass and angular frequency",
-      "Verify dimensional units of x_0, dimensionless coordinate xi = x / x_0 and energy E / (hbar omega)",
-      "Compute ground-state probability density ratio |psi_0(x)|^2 / |psi_0(0)|^2 = exp(-(x/x_0)^2)"
+      "Calcular o comprimento do oscilador x_0 = sqrt(hbar / (m omega)) a partir da massa da partícula e da frequência angular",
+      "Verificar as unidades dimensionais de x_0, da coordenada adimensional xi = x / x_0 e da energia E / (hbar omega)",
+      "Calcular a razão de densidade de probabilidade do estado fundamental |psi_0(x)|^2 / |psi_0(0)|^2 = exp(-(x/x_0)^2)"
     ]
   },
   {
-    "label": "Hermite polynomials, nodes and parity",
-    "section": "Hermite polynomials, nodes and parity",
+    "label": "Polinômios de Hermite, nós e paridade",
+    "section": "Polinômios de Hermite, nós e paridade",
     "subgoals": [
-      "Locate the exact real nodes of H_1(xi), H_2(xi) and H_3(xi) and convert them to physical coordinates x",
-      "Assign parity (-1)^n and interior node count n to harmonic oscillator eigenstates",
-      "Evaluate normalized ground and low-lying wavefunctions at specified positions"
+      "Localizar os nós reais exatos de H_1(xi), H_2(xi) e H_3(xi) e convertê-los para coordenadas físicas x",
+      "Atribuir a paridade (-1)^n e o número de nós interiores n aos autoestados do oscilador harmônico",
+      "Calcular o valor das funções de onda normalizadas do estado fundamental e de baixa energia em posições especificadas"
     ]
   },
   {
-    "label": "Equally spaced spectrum and turning points",
-    "section": "Equally spaced spectrum and turning points",
+    "label": "Espectro igualmente espaçado e pontos de retorno",
+    "section": "Espectro igualmente espaçado e pontos de retorno",
     "subgoals": [
-      "Calculate energy eigenvalues E_n = (n + 1/2) hbar omega and transition energies (n_i - n_f) hbar omega",
-      "Compute classical turning points x_tp = x_0 sqrt(2n + 1) and position spread sigma_x = x_0 sqrt(n + 1/2)",
-      "Compute ground-state and excited-state potential and kinetic expectation values via the virial theorem"
+      "Calcular os autovalores de energia E_n = (n + 1/2) hbar omega e as energias de transição (n_i - n_f) hbar omega",
+      "Calcular os pontos de retorno clássicos x_tp = x_0 sqrt(2n + 1) e a dispersão de posição sigma_x = x_0 sqrt(n + 1/2)",
+      "Calcular os valores esperados de potencial e cinética do estado fundamental e de estados excitados via teorema do virial"
     ]
   }
 ]

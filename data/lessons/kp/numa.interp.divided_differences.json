@@ -1,29 +1,29 @@
 [
   {
-    "label": "Successive slopes",
-    "section": "Successive slopes",
+    "label": "Coeficientes angulares sucessivos",
+    "section": "Inclinações sucessivas",
     "subgoals": [
-      "Form the slope of each neighbouring pair",
-      "Divide differences by the outer spacing",
-      "Build the table of differences"
+      "Formar o coeficiente angular de cada par vizinho",
+      "Dividir as diferenças pelo espaçamento externo",
+      "Construir a tabela de diferenças"
     ]
   },
   {
-    "label": "Worked: a first difference",
-    "section": "Worked: a first difference",
+    "label": "Resolvido: uma primeira diferença",
+    "section": "Exemplo resolvido: uma primeira diferença",
     "subgoals": [
-      "Subtract the values",
-      "Divide by the spacing",
-      "Read the coefficient"
+      "Subtrair os valores",
+      "Dividir pelo espaçamento",
+      "Ler o coeficiente"
     ]
   },
   {
-    "label": "The Newton form",
-    "section": "The Newton form",
+    "label": "A forma de Newton",
+    "section": "A forma de Newton",
     "subgoals": [
-      "Write the value plus difference times distance",
-      "Append a term for each new node",
-      "Keep the existing terms unchanged"
+      "Escrever o valor mais a diferença vezes a distância",
+      "Acrescentar um termo para cada novo nó",
+      "Manter os termos existentes inalterados"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Edges that are not there",
-    "section": "Edges that are not there",
+    "label": "Arestas que não estão lá",
+    "section": "Arestas que não estão lá",
     "subgoals": [
-      "Count the possible edges",
-      "Subtract the present edges",
-      "Double the complement to return"
+      "Contar as arestas possíveis",
+      "Subtrair as arestas presentes",
+      "Dobrar o complemento para retornar"
     ]
   },
   {
-    "label": "Worked: the complement of P_4",
-    "section": "Worked: the complement of P_4",
+    "label": "Resolvido: o complemento de P_4",
+    "section": "Resolvido: o complemento de P_4",
     "subgoals": [
-      "Count 3 edges in P_4",
-      "Count 6 possible edges",
-      "Find 3 edges in the complement"
+      "Contar 3 arestas em P_4",
+      "Contar 6 arestas possíveis",
+      "Encontrar 3 arestas no complemento"
     ]
   },
   {
-    "label": "Self-complementary graphs",
-    "section": "Self-complementary graphs",
+    "label": "Grafos autocomplementares",
+    "section": "Grafos autocomplementares",
     "subgoals": [
-      "Require half the possible edges",
-      "Check n mod 4",
-      "Recognise P_4 as the smallest"
+      "Exigir metade das arestas possíveis",
+      "Verificar n mod 4",
+      "Reconhecer P_4 como o menor"
     ]
   }
 ]

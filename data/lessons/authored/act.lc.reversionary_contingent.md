@@ -1,46 +1,46 @@
-# Reversionary annuities and contingent insurances
+# Anuidades reversíveis e seguros contingentes
 
-Contingent insurances and reversionary annuities make benefits depend on the order of death between two lives. A reversionary annuity pays one life only after another life has died, while a contingent insurance pays a benefit on one life's death only if another life is still alive. These contracts have simple expressions in terms of single-life and joint-life values under independence, and their event probabilities clarify the role of discounting.
+Seguros contingentes e anuidades reversíveis fazem com que os benefícios dependam da ordem de morte entre duas vidas. Uma anuidade reversível paga a uma vida somente após outra vida ter morrido, enquanto um seguro contingente paga um benefício na morte de uma vida apenas se outra vida ainda estiver viva. Esses contratos têm expressões simples em termos de valores de vida única e de vidas conjuntas sob independência, e suas probabilidades de evento esclarecem o papel do desconto.
 
-## Reversionary annuity-due present value
+## Valor presente da anuidade reversível antecipada
 
-A reversionary annuity-due of one unit per year is payable to a life aged $y$ only after the death of another independent life aged $x$. Its present value can be expressed as the single-life annuity-due for $y$ minus the joint-life annuity-due for the two lives: $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$. Intuitively, paying an annuity to $y$ while both are alive plus paying it after $x$ dies would pay $y$ for life, so subtracting the joint-life annuity leaves only the period after $x$'s death. Under constant annual survival $p_x,p_y$ and interest $i$, this is $1/(1-p_yv)-1/(1-p_xp_yv)$. With $p_x=0.9$, $p_y=0.8$, $i=0.05$, $\ddot a_y=4.2$, $\ddot a_{xy}=3.181818$ and $\ddot a_{y|\bar x}=1.018182$.
+Uma anuidade reversível antecipada de uma unidade por ano é pagável a uma vida com idade $y$ somente após a morte de outra vida independente com idade $x$. Seu valor presente pode ser expresso como a anuidade antecipada de vida única para $y$ menos a anuidade antecipada de vidas conjuntas para as duas vidas: $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$. Intuitivamente, pagar uma anuidade a $y$ enquanto ambos estão vivos mais pagá-la após $x$ morrer pagaria $y$ por toda a vida, de modo que subtrair a anuidade de vidas conjuntas deixa apenas o período após a morte de $x$. Sob sobrevivência anual constante $p_x,p_y$ e juros $i$, isso é $1/(1-p_yv)-1/(1-p_xp_yv)$. Com $p_x=0.9$, $p_y=0.8$, $i=0.05$, $\ddot a_y=4.2$, $\ddot a_{xy}=3.181818$ e $\ddot a_{y|\bar x}=1.018182$.
 
-## Contingent insurance while y survives
+## Seguro contingente enquanto y sobrevive
 
-A contingent insurance pays one unit at the end of the year in which life $x$ dies provided life $y$ is alive at that time. For independent lives with death probabilities per year, condition on $x$ dying in year $k+1$ while $y$ survives through the end of that year: $\Pr(K_x=k,K_y\ge k+1)={}_k p_x q_{x+k}\,{}_{k+1}p_y$. If both annual survival probabilities are constant, $p_x$ and $p_y$, this is $p_x^k q_x p_y^{k+1}$. Discounting and summing gives $q_x p_y v/(1-p_xp_yv)$. With $p_x=0.9$, $p_y=0.8$, $i=0.05$, $q_x=0.1$, $v=20/21$, the numerator is $0.1(0.8)(20/21)=0.076190$ and the denominator is $1-0.72(20/21)=0.314286$, giving 0.242424.
+Um seguro contingente paga uma unidade ao final do ano em que a vida $x$ morre, desde que a vida $y$ esteja viva nesse momento. Para vidas independentes com probabilidades de morte por ano, condicione em $x$ morrer no ano $k+1$ enquanto $y$ sobrevive até o final desse ano: $\Pr(K_x=k,K_y\ge k+1)={}_k p_x q_{x+k}\,{}_{k+1}p_y$. Se ambas as probabilidades de sobrevivência anuais forem constantes, $p_x$ e $p_y$, isso é $p_x^k q_x p_y^{k+1}$. Descontando e somando, obtém-se $q_x p_y v/(1-p_xp_yv)$. Com $p_x=0.9$, $p_y=0.8$, $i=0.05$, $q_x=0.1$, $v=20/21$, o numerador é $0.1(0.8)(20/21)=0.076190$ e o denominador é $1-0.72(20/21)=0.314286$, resultando em 0.242424.
 
-## Contingent event probability before discounting
+## Probabilidade do evento contingente antes do desconto
 
-Removing the discount factor gives the probability of the underlying contingent event. The probability that $x$ dies during a policy year and $y$ survives to the end of that year is $\sum_{k\ge0}p_x^k q_x p_y^{k+1}=q_x p_y/(1-p_xp_y)$. With $p_x=0.9$, $p_y=0.8$, this is $0.08/(1-0.72)=0.285714$. This probability is larger than the discounted contingent insurance value 0.242424 because the death can occur in future years; the ratio is not simply $v$. The formula also highlights that the event requires $x$ to die first with $y$ still alive, so ties are resolved by the convention that $y$ must survive to the end of the year of $x$'s death.
+Remover o fator de desconto fornece a probabilidade do evento contingente subjacente. A probabilidade de que $x$ morra durante um ano de apólice e $y$ sobreviva até o final desse ano é $\sum_{k\ge0}p_x^k q_x p_y^{k+1}=q_x p_y/(1-p_xp_y)$. Com $p_x=0.9$, $p_y=0.8$, isso é $0.08/(1-0.72)=0.285714$. Essa probabilidade é maior que o valor descontado do seguro contingente 0.242424 porque a morte pode ocorrer em anos futuros; a razão não é simplesmente $v$. A fórmula também destaca que o evento exige que $x$ morra primeiro com $y$ ainda vivo, de modo que empates são resolvidos pela convenção de que $y$ deve sobreviver até o final do ano da morte de $x$.
 
-## Definition and notation
+## Definição e notação
 
-For two independent lives aged $x$ and $y$, the reversionary annuity-due payable to $y$ after the death of $x$ is $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$ where $\ddot a_y$ and $\ddot a_{xy}$ use the same interest and mortality assumptions. A contingent insurance on $x$'s death while $y$ survives pays one unit at the end of the year, with actuarial present value $A_{x|y}^{\text{cont}}=\sum_{k=0}^\infty v^{k+1}p_x^k q_x p_y^{k+1}$ under constant annual survival. The corresponding event probability drops the discount factor $v^{k+1}$. All expressions assume independence and $p_x,p_y<1$ for the geometric sums.
+Para duas vidas independentes com idades $x$ e $y$, a anuidade reversível antecipada pagável a $y$ após a morte de $x$ é $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$, onde $\ddot a_y$ e $\ddot a_{xy}$ usam as mesmas hipóteses de juros e mortalidade. Um seguro contingente sobre a morte de $x$ enquanto $y$ sobrevive paga uma unidade ao final do ano, com valor presente atuarial $A_{x|y}^{\text{cont}}=\sum_{k=0}^\infty v^{k+1}p_x^k q_x p_y^{k+1}$ sob sobrevivência anual constante. A probabilidade de evento correspondente descarta o fator de desconto $v^{k+1}$. Todas as expressões assumem independência e $p_x,p_y<1$ para as somas geométricas.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The two lives are independent, so the event of one dying does not change the other's survival probability.
-- Benefit payment timing is discrete: annuities-due at the start of each year and insurance at the end of the year of death.
-- The reversionary annuity starts only after the death of $x$; no payments occur earlier even if $y$ is alive.
-- Constant-survival closed forms require the annual survivals $p_x,p_y$ to be constant across years and interest to be constant.
+- As duas vidas são independentes, de modo que o evento de uma morrer não altera a probabilidade de sobrevivência da outra.
+- O momento do pagamento do benefício é discreto: anuidades antecipadas no início de cada ano e seguro ao final do ano da morte.
+- A anuidade reversível começa somente após a morte de $x$; nenhum pagamento ocorre antes, mesmo que $y$ esteja vivo.
+- As formas fechadas com sobrevivência constante exigem que as sobrevivências anuais $p_x,p_y$ sejam constantes ao longo dos anos e que os juros sejam constantes.
 
-## Derivation
+## Dedução
 
-Let $Y_y$ be the present value of a unit annuity-due to $y$ for life and $Y_{xy}$ be the present value of a unit joint-life annuity-due paying while both are alive. Then $Y_y=Y_{xy}+Y_{y|\bar x}$ because the payments to $y$ after $x$'s death are disjoint from the joint payments. Taking expectations gives $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$. For the contingent insurance, condition on the year $k+1$ of $x$'s death and require $y$ to survive to its end: the probability is $p_x^k q_x p_y^{k+1}$ under constant survivals, so summing $v^{k+1}$ times this geometric sequence in $p_xp_yv$ yields $q_xp_yv/(1-p_xp_yv)$. Dropping $v^{k+1}$ and summing leaves $q_xp_y/(1-p_xp_y)$.
+Seja $Y_y$ o valor presente de uma anuidade antecipada unitária para $y$ por toda a vida e $Y_{xy}$ o valor presente de uma anuidade antecipada unitária de vidas conjuntas que paga enquanto ambos estão vivos. Então $Y_y=Y_{xy}+Y_{y|\bar x}$ porque os pagamentos a $y$ após a morte de $x$ são disjuntos dos pagamentos conjuntos. Tomando as esperanças, obtém-se $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$. Para o seguro contingente, condicione no ano $k+1$ da morte de $x$ e exija que $y$ sobreviva até seu final: a probabilidade é $p_x^k q_x p_y^{k+1}$ sob sobrevivências constantes, de modo que somar $v^{k+1}$ vezes essa sequência geométrica em $p_xp_yv$ produz $q_xp_yv/(1-p_xp_yv)$. Descartando $v^{k+1}$ e somando, resta $q_xp_y/(1-p_xp_y)$.
 
-## Worked example
+## Exemplo resolvido
 
-Use $p_x=0.9$, $p_y=0.8$ and $i=0.05$ so $v=20/21=0.952381$. Then $\ddot a_y=1/(1-0.8v)=1/(1-16/21)=21/5=4.2$ and $\ddot a_{xy}=1/(1-0.72v)=1/(1-0.685714)=3.181818$. The reversionary annuity-due is $4.2-3.181818=1.018182$. For the contingent insurance on $x$'s death while $y$ is alive, $q_xp_yv=(0.1)(0.8)(0.952381)=0.076190$ and $1-p_xp_yv=0.314286$, giving 0.242424. The undiscounted contingent event probability is $q_xp_y/(1-p_xp_y)=0.08/0.28=0.285714$. The ratio $0.242424/0.285714=0.848485$ is the present value factor implicit in the timing distribution.
+Use $p_x=0.9$, $p_y=0.8$ e $i=0.05$, de modo que $v=20/21=0.952381$. Então $\ddot a_y=1/(1-0.8v)=1/(1-16/21)=21/5=4.2$ e $\ddot a_{xy}=1/(1-0.72v)=1/(1-0.685714)=3.181818$. A anuidade reversível antecipada é $4.2-3.181818=1.018182$. Para o seguro contingente sobre a morte de $x$ enquanto $y$ está vivo, $q_xp_yv=(0.1)(0.8)(0.952381)=0.076190$ e $1-p_xp_yv=0.314286$, resultando em 0.242424. A probabilidade do evento contingente sem desconto é $q_xp_y/(1-p_xp_y)=0.08/0.28=0.285714$. A razão $0.242424/0.285714=0.848485$ é o fator de valor presente implícito na distribuição de tempo.
 
-## Counterexample
+## Contraexemplo
 
-If the lives are not independent, the subtraction $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$ still holds because it is an identity about cash flows on the same joint distribution, but computing $\ddot a_{xy}$ from the product of marginal survival probabilities fails. For example, if the lives are positively correlated through a shared hazard, the true joint survival is higher than the product, so $\ddot a_{xy}$ is larger and the reversionary annuity is smaller than the independence formula suggests. Another failure is to interpret the contingent event probability as the probability that $x$ dies before $y$ in continuous time; in discrete time ties where both die in the same year are handled differently, and the formula $q_xp_y/(1-p_xp_y)$ counts only cases where $y$ survives to the end of the year of $x$'s death.
+Se as vidas não forem independentes, a subtração $\ddot a_{y|\bar x}=\ddot a_y-\ddot a_{xy}$ ainda vale porque é uma identidade sobre fluxos de caixa na mesma distribuição conjunta, mas calcular $\ddot a_{xy}$ a partir do produto das probabilidades de sobrevivência marginais falha. Por exemplo, se as vidas forem positivamente correlacionadas por meio de um risco compartilhado, a sobrevivência conjunta verdadeira é maior que o produto, de modo que $\ddot a_{xy}$ é maior e a anuidade reversível é menor do que a fórmula de independência sugere. Outra falha é interpretar a probabilidade do evento contingente como a probabilidade de que $x$ morra antes de $y$ em tempo contínuo; em tempo discreto, empates em que ambos morrem no mesmo ano são tratados de forma diferente, e a fórmula $q_xp_y/(1-p_xp_y)$ conta apenas os casos em que $y$ sobrevive até o final do ano da morte de $x$.
 
-## Common mistake
+## Erro comum
 
-A common error is to compute the reversionary annuity as $\ddot a_x-\ddot a_{xy}$ instead of $\ddot a_y-\ddot a_{xy}$. The first expression pays after $y$'s death to $x$, which is a different contract; the beneficiary's survival probability must match the annuity symbol $y$. Another mistake is to omit the extra survival factor $p_y$ in the contingent insurance numerator, writing $q_xv/(1-p_xp_yv)$; that pays on $x$'s death regardless of whether $y$ is alive, so it is not contingent. Finally, using the undiscounted probability as if it were an actuarial present value ignores the timing of the death benefit.
+Um erro comum é calcular a anuidade reversível como $\ddot a_x-\ddot a_{xy}$ em vez de $\ddot a_y-\ddot a_{xy}$. A primeira expressão paga após a morte de $y$ a $x$, o que é um contrato diferente; a probabilidade de sobrevivência do beneficiário deve corresponder ao símbolo da anuidade $y$. Outro erro é omitir o fator de sobrevivência extra $p_y$ no numerador do seguro contingente, escrevendo $q_xv/(1-p_xp_yv)$; isso paga na morte de $x$ independentemente de $y$ estar vivo, portanto não é contingente. Por fim, usar a probabilidade sem desconto como se fosse um valor presente atuarial ignora o momento do pagamento do benefício.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Joint-life and last-survivor statuses. It supports later risk aggregation and capital applications in the domain.
+Esta aula baseia-se em Status de vidas conjuntas e de último sobrevivente. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

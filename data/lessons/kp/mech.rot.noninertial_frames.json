@@ -1,29 +1,29 @@
 [
   {
-    "label": "Centrifugal force and effective gravity",
-    "section": "Centrifugal force and effective gravity",
+    "label": "Força centrífuga e gravidade efetiva",
+    "section": "Força centrífuga e gravidade efetiva",
     "subgoals": [
-      "Compute outward centrifugal force magnitude F_cf = m Omega^2 r_perp in a rotating frame",
-      "Calculate the reduction in apparent gravity at a given latitude on a rotating planet",
-      "Find the parabolic free-surface height z(r) = Omega^2 r^2 / (2g) of a spinning fluid"
+      "Calcular o módulo da força centrífuga para fora F_cf = m Omega^2 r_perp em um referencial em rotação",
+      "Calcular a redução da gravidade aparente em uma dada latitude de um planeta em rotação",
+      "Encontrar a altura parabólica da superfície livre z(r) = Omega^2 r^2 / (2g) de um fluido em rotação"
     ]
   },
   {
-    "label": "Coriolis and Euler fictitious forces",
-    "section": "Coriolis and Euler fictitious forces",
+    "label": "Forças fictícias de Coriolis e de Euler",
+    "section": "Forças fictícias de Coriolis e de Euler",
     "subgoals": [
-      "Evaluate the Coriolis force vector -2 m (Omega x v') in Cartesian rotating coordinates",
-      "Compute the Euler tangential force -m (Omega-dot x r) during angular acceleration of the frame",
-      "Verify that the Coriolis force is perpendicular to v' and performs zero work in the rotating frame"
+      "Calcular o vetor da força de Coriolis -2 m (Omega x v') em coordenadas cartesianas em rotação",
+      "Calcular a força tangencial de Euler -m (Omega-dot x r) durante a aceleração angular do referencial",
+      "Verificar que a força de Coriolis é perpendicular a v' e realiza trabalho nulo no referencial em rotação"
     ]
   },
   {
-    "label": "Effective potential and equilibrium on rotating tracks",
-    "section": "Effective potential and equilibrium on rotating tracks",
+    "label": "Potencial efetivo e equilíbrio em trilhos em rotação",
+    "section": "Potencial efetivo e equilíbrio em trilhos girantes",
     "subgoals": [
-      "Construct U_eff = U_real - 1/2 m Omega^2 r_perp^2 for a bead on a rotating wire or hoop",
-      "Find the equilibrium radius or angle of a bead in a rotating vertical hoop or cone",
-      "Compute the critical angular speed above which the bottom of a rotating hoop turns unstable"
+      "Construir U_eff = U_real - 1/2 m Omega^2 r_perp^2 para uma conta em um arame ou argola em rotação",
+      "Encontrar o raio ou ângulo de equilíbrio de uma conta em uma argola vertical ou cone em rotação",
+      "Calcular a velocidade angular crítica acima da qual o fundo de uma argola em rotação se torna instável"
     ]
   }
 ]

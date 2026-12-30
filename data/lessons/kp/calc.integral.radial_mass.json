@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density on a disk",
-    "section": "Density on a disk",
+    "label": "Densidade em um disco",
+    "section": "Densidade em um disco",
     "subgoals": [
-      "Describe a thin ring",
-      "Write the area of the ring",
-      "Express the ring mass"
+      "Descrever um anel fino",
+      "Escrever a área do anel",
+      "Expressar a massa do anel"
     ]
   },
   {
-    "label": "The radial integral",
-    "section": "The radial integral",
+    "label": "A integral radial",
+    "section": "A integral radial",
     "subgoals": [
-      "Write the radial mass integral",
-      "Integrate a linear density",
-      "Evaluate the total"
+      "Escrever a integral radial da massa",
+      "Integrar uma densidade linear",
+      "Calcular o total"
     ]
   },
   {
-    "label": "A constant density",
-    "section": "A constant density",
+    "label": "Uma densidade constante",
+    "section": "Uma densidade constante",
     "subgoals": [
-      "Set a constant density",
-      "Integrate to get the area formula",
-      "Compare with density times area"
+      "Definir uma densidade constante",
+      "Integrar para obter a fórmula da área",
+      "Comparar com densidade vezes área"
     ]
   }
 ]

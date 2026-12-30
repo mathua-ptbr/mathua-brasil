@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slicing a solid",
-    "section": "Slicing a solid",
+    "label": "Fatiando um sólido",
+    "section": "Fatiando um sólido",
     "subgoals": [
-      "Describe a slice perpendicular to an axis",
-      "Write the area of a slice",
-      "Total the slabs for a constant section"
+      "Descrever uma fatia perpendicular a um eixo",
+      "Escrever a área de uma fatia",
+      "Somar as placas para uma seção constante"
     ]
   },
   {
-    "label": "The volume integral",
-    "section": "The volume integral",
+    "label": "A integral de volume",
+    "section": "A integral de volume",
     "subgoals": [
-      "Write the volume integral",
-      "Integrate a power area function",
-      "Check the units of the answer"
+      "Escrever a integral de volume",
+      "Integrar uma função de área potência",
+      "Verificar as unidades da resposta"
     ]
   },
   {
-    "label": "Square cross sections",
-    "section": "Square cross sections",
+    "label": "Seções transversais quadradas",
+    "section": "Seções transversais quadradas",
     "subgoals": [
-      "Find the side length of a square section",
-      "Square it and integrate",
-      "Locate the widest slice as a check"
+      "Encontrar o comprimento do lado de uma seção quadrada",
+      "Elevar ao quadrado e integrar",
+      "Localizar a fatia mais larga como verificação"
     ]
   }
 ]

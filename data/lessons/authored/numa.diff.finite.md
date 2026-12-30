@@ -1,27 +1,27 @@
-# Finite differences for numerical derivatives
+# Diferenças finitas para derivadas numéricas
 
-Finite differences approximate derivatives from function values at nearby points. The choice of points controls the accuracy and the error order.
+As diferenças finitas aproximam derivadas a partir de valores da função em pontos próximos. A escolha dos pontos controla a precisão e a ordem do erro.
 
-## Forward difference
+## Diferença avançada
 
-The forward difference is \((f(x+h)-f(x))/h\). For \(f(x)=x^2\), it equals \(2x+h\), so it carries an error of order \(h\).
+A diferença avançada é \((f(x+h)-f(x))/h\). Para \(f(x)=x^2\), ela é igual a \(2x+h\), portanto carrega um erro de ordem \(h\).
 
-A smaller step reduces the truncation error but can increase roundoff error.
+Um passo menor reduz o erro de truncamento, mas pode aumentar o erro de arredondamento.
 
-The forward difference needs only one value ahead of the point.
+A diferença avançada precisa apenas de um valor à frente do ponto.
 
-## Central difference
+## Diferença central
 
-The central difference is \((f(x+h)-f(x-h))/(2h)\). For \(x^2\), it equals \(2x\) exactly, so the leading error cancels.
+A diferença central é \((f(x+h)-f(x-h))/(2h)\). Para \(x^2\), ela é exatamente igual a \(2x\), portanto o erro dominante se cancela.
 
-The central difference is second-order accurate for smooth functions. It needs values on both sides of the point.
+A diferença central é precisa de segunda ordem para funções suaves. Ela precisa de valores em ambos os lados do ponto.
 
-At a domain boundary the central difference may not be available.
+Em uma fronteira do domínio, a diferença central pode não estar disponível.
 
-## Second differences
+## Segundas diferenças
 
-The second difference \(f(x+h)-2f(x)+f(x-h)\) approximates \(h^2f''(x)\). For \(x^2\), it equals \(2h^2\).
+A segunda diferença \(f(x+h)-2f(x)+f(x-h)\) aproxima \(h^2f''(x)\). Para \(x^2\), ela é igual a \(2h^2\).
 
-Divide by \(h^2\) to approximate the second derivative. The same differencing pattern extends to higher derivatives.
+Divida por \(h^2\) para aproximar a segunda derivada. O mesmo padrão de diferenças se estende a derivadas de ordem superior.
 
-More points usually improve the order but also amplify roundoff.
+Mais pontos geralmente melhoram a ordem, mas também amplificam o erro de arredondamento.

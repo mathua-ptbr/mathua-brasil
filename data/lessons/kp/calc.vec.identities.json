@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two vanishing composites",
-    "section": "The two vanishing composites",
+    "label": "Os dois compostos que se anulam",
+    "section": "As duas composições que se anulam",
     "subgoals": [
-      "Diffuse the curl and the gradient",
-      "Cancel mixed partials",
-      "Separate irrotational from solenoidal"
+      "Aplicar o rotacional e o gradiente",
+      "Cancelar as derivadas parciais mistas",
+      "Separar o irrotacional do solenoidal"
     ]
   },
   {
-    "label": "Reading the language",
-    "section": "Reading the language",
+    "label": "Lendo a linguagem",
+    "section": "Lendo a linguagem",
     "subgoals": [
-      "Equate curl zero with a potential",
-      "Equate divergence zero with a stream function",
-      "Link them through Stokes and the divergence theorem"
+      "Igualar rotacional nulo a um potencial",
+      "Igualar divergente nulo a uma função corrente",
+      "Conectá-los por meio de Stokes e do teorema da divergência"
     ]
   },
   {
-    "label": "A capstone to the domain",
-    "section": "A capstone to the domain",
+    "label": "Um coroamento para o domínio",
+    "section": "Um coroamento do domínio",
     "subgoals": [
-      "Track the scalar and vector operators",
-      "Produce the Laplacian from the compositions",
-      "Integrate by parts between the theorems"
+      "Acompanhar os operadores escalares e vetoriais",
+      "Produzir o laplaciano a partir das composições",
+      "Integrar por partes entre os teoremas"
     ]
   }
 ]

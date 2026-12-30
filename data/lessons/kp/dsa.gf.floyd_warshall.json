@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Floyd-Warshall all-pairs shortest paths: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Caminhos mais curtos entre todos os pares de Floyd-Warshall: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Floyd-Warshall all-pairs shortest paths",
-      "Identify the variables, constraints and hypotheses in Floyd-Warshall all-pairs shortest paths",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para caminhos mínimos entre todos os pares de Floyd-Warshall",
+      "Identificar as variáveis, restrições e hipóteses em caminhos mínimos entre todos os pares de Floyd-Warshall",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Floyd-Warshall all-pairs shortest paths: core result",
+    "label": "Resultado central",
+    "section": "Caminhos mais curtos entre todos os pares de Floyd-Warshall: resultado central",
     "subgoals": [
-      "Explain the central statement for Floyd-Warshall all-pairs shortest paths in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para caminhos mínimos entre todos os pares de Floyd-Warshall em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Floyd-Warshall all-pairs shortest paths: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Caminhos mais curtos entre todos os pares de Floyd-Warshall: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Floyd-Warshall all-pairs shortest paths",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para caminhos mínimos entre todos os pares de Floyd-Warshall",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

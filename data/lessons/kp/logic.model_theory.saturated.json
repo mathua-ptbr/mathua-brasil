@@ -1,29 +1,29 @@
 [
   {
-    "label": "kappa-saturation and type realization over small parameter sets",
-    "section": "kappa-saturation and type realization over small parameter sets",
+    "label": "Saturação em kappa e realização de tipos sobre conjuntos de parâmetros pequenos",
+    "section": "kappa-saturação e realização de tipos sobre conjuntos pequenos de parâmetros",
     "subgoals": [
-      "Test whether a concrete ordered or algebraic structure realizes all 1-types over parameter sets of size less than kappa",
-      "Count finite parameter subsets of bounded cardinality k - 1 inside an n-element sample",
-      "Verify why Dedekind completeness of R does not imply aleph_1-saturation"
+      "Testar se uma estrutura ordenada ou algébrica concreta realiza todos os 1-tipos sobre conjuntos de parâmetros de tamanho menor que kappa",
+      "Contar subconjuntos finitos de parâmetros de cardinalidade limitada k - 1 dentro de uma amostra de n elementos",
+      "Verificar por que a completude de Dedekind de R não implica saturação em aleph_1"
     ]
   },
   {
-    "label": "Universality, homogeneity and uniqueness of saturated models",
-    "section": "Universality, homogeneity and uniqueness of saturated models",
+    "label": "Universalidade, homogeneidade e unicidade de modelos saturados",
+    "section": "Universalidade, homogeneidade e unicidade dos modelos saturados",
     "subgoals": [
-      "Trace the transfinite back-and-forth proof that elementarily equivalent saturated models of size kappa are isomorphic",
-      "Deduce kappa-homogeneity and kappa^+-universality from kappa-saturation",
-      "Count step-by-step partial elementary extensions in a finite back-and-forth approximation"
+      "Acompanhar a prova transfinita de ida e volta de que modelos saturados elementarmente equivalentes de tamanho kappa são isomorfos",
+      "Deduzir a kappa-homogeneidade e a kappa^+-universalidade a partir da kappa-saturação",
+      "Contar passo a passo as extensões elementares parciais em uma aproximação finita de ida e volta"
     ]
   },
   {
-    "label": "Existence bounds, continuum assumptions and countable saturation",
-    "section": "Existence bounds, continuum assumptions and countable saturation",
+    "label": "Limites de existência, hipóteses do contínuo e saturação enumerável",
+    "section": "Limites de existência, hipóteses do contínuo e saturação enumerável",
     "subgoals": [
-      "Check the smallness criterion |S_n(T)| <= aleph_0 for existence of a countable saturated model",
-      "Compute type-space upper bounds across finite parameter counts in DLO and stable theories",
-      "Distinguish countable saturation from uncountable saturation conditions involving cardinal arithmetic"
+      "Verificar o critério de pequenez |S_n(T)| <= aleph_0 para a existência de um modelo saturado enumerável",
+      "Calcular limites superiores do espaço de tipos em contagens finitas de parâmetros em DLO e teorias estáveis",
+      "Distinguir a saturação enumerável das condições de saturação não enumerável envolvendo aritmética cardinal"
     ]
   }
 ]

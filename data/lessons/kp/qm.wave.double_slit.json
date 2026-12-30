@@ -1,29 +1,29 @@
 [
   {
-    "label": "Double-slit fringe positions and spacing",
-    "section": "Double-slit fringe positions and spacing",
+    "label": "Posições e espaçamento das franjas de dupla fenda",
+    "section": "Posições e espaçamento das franjas na dupla fenda",
     "subgoals": [
-      "Calculate linear fringe spacing delta y = lambda * L / d and bright or dark fringe positions y_m",
-      "Solve d sin(theta) = m lambda for wavelength, slit separation or maximum observable order m_max",
-      "Distinguish small-angle paraxial positions y = L theta from exact trigonometric positions y = L tan(theta)"
+      "Calcular o espaçamento linear entre franjas delta y = lambda * L / d e as posições das franjas claras ou escuras y_m",
+      "Resolver d sin(theta) = m lambda para o comprimento de onda, a separação entre fendas ou a ordem máxima observável m_max",
+      "Distinguir as posições paraxiais de pequeno ângulo y = L theta das posições trigonométricas exatas y = L tan(theta)"
     ]
   },
   {
-    "label": "Double-slit intensity distribution",
-    "section": "Double-slit intensity distribution",
+    "label": "Distribuição de intensidade da dupla fenda",
+    "section": "Distribuição de intensidade na dupla fenda",
     "subgoals": [
-      "Compute intensity I(theta) = 4 I_0 cos^2(pi d sin(theta) / lambda) at arbitrary screen positions",
-      "Determine phase difference phi from a fractional fringe shift y / delta y",
-      "Verify energy conservation by relating peak intensity 4 I_0 to average intensity 2 I_0"
+      "Calcular a intensidade I(theta) = 4 I_0 cos^2(pi d sin(theta) / lambda) em posições arbitrárias do anteparo",
+      "Determinar a diferença de fase phi a partir de um deslocamento fracionário de franja y / delta y",
+      "Verificar a conservação de energia relacionando a intensidade de pico 4 I_0 com a intensidade média 2 I_0"
     ]
   },
   {
-    "label": "Temporal coherence length and fringe visibility",
-    "section": "Temporal coherence length and fringe visibility",
+    "label": "Comprimento de coerência temporal e visibilidade das franjas",
+    "section": "Comprimento de coerência temporal e visibilidade das franjas",
     "subgoals": [
-      "Calculate coherence length L_c = lambda^2 / delta lambda from center wavelength and spectral bandwidth",
-      "Compute fringe visibility V = (I_max - I_min)/(I_max + I_min) = 2 sqrt(I_1 I_2)/(I_1 + I_2)",
-      "Determine the maximum interference order observable before temporal decoherence washes out fringes"
+      "Calcular o comprimento de coerência L_c = lambda^2 / delta lambda a partir do comprimento de onda central e da largura de banda espectral",
+      "Calcular a visibilidade das franjas V = (I_max - I_min)/(I_max + I_min) = 2 sqrt(I_1 I_2)/(I_1 + I_2)",
+      "Determinar a ordem máxima de interferência observável antes que a decoerência temporal apague as franjas"
     ]
   }
 ]

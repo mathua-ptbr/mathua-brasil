@@ -1,105 +1,105 @@
-> Content sourced from [Algebrica](https://algebrica.org/series-with-positive-terms/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/series-with-positive-terms/), CC BY-NC 4.0
 
-## What is a series with positive terms?
+## O que é uma série de termos positivos?
 
-A series with positive terms is one in which every term \( a_k \) satisfies \( a_k > 0 \) for all \( k \in \mathbb{N} \). As a result, the sequence of partial sums:
+Uma série de termos positivos é aquela em que todo termo \( a_k \) satisfaz \( a_k > 0 \) para todo \( k \in \mathbb{N} \). Como consequência, a sequência das somas parciais:
 
 \[S_n = \sum_{k=1}^{n} a_k \]
 
-is strictly increasing, since each new term contributes a positive quantity. This guarantees that the [series](<../series>) cannot oscillate or decrease. Such a series has only two possible behaviors: it either converges to a finite value if the partial sums are bounded above, or it diverges to infinity if they are not. It is never indeterminate or conditionally convergent. More formally, for a series of the form:
+é estritamente crescente, pois cada novo termo contribui com uma quantidade positiva. Isso garante que a [série](<../series>) não pode oscilar nem diminuir. Uma série desse tipo tem apenas dois comportamentos possíveis: ou converge para um valor finito, se as somas parciais forem limitadas superiormente, ou diverge para o infinito, se não forem. Ela nunca é indeterminada nem condicionalmente convergente. De modo mais formal, para uma série da forma:
 
-\[\sum_{k=1}^{\infty} a_k \quad \text{with } a_k > 0 \]
+\[\sum_{k=1}^{\infty} a_k \quad \text{com } a_k > 0 \]
 
-the series converges if and only if the sequence of partial sums \( (S_n) \) is bounded. This property makes positive-term series especially suitable for convergence tests such as the comparison test, the integral test, and the ratio test, all of which require non-negative terms.
+a série converge se, e somente se, a sequência das somas parciais \( (S_n) \) for limitada. Essa propriedade torna as séries de termos positivos especialmente adequadas para testes de convergência como o teste da comparação, o teste da integral e o teste da razão, todos os quais exigem termos não negativos.
 
 
-The [harmonic series](<../harmonic-series/>) is an example of a positive-term series that diverges:
+A [série harmônica](<../harmonic-series/>) é um exemplo de série de termos positivos que diverge:
 
 \[\sum_{k=1}^{\infty} \frac{1}{k} \]
 
-In fact, despite the fact that the terms \( \frac{1}{k} \) tend to zero, the sequence of partial sums increases without limit.
+De fato, apesar de os termos \( \frac{1}{k} \) tenderem a zero, a sequência das somas parciais cresce sem limite.
 
-In general, we refer to a constant-sign series when the terms of the sequence \( {a_n} \) all have the same sign for every \( n \in \mathbb{N} \); that is, they are either all positive or all negative.
+Em geral, chamamos de série de sinal constante aquela em que os termos da sequência \( {a_n} \) têm todos o mesmo sinal para todo \( n \in \mathbb{N} \); ou seja, são todos positivos ou todos negativos.
 
-## Comparison test
+## Teste da comparação
 
-The **comparison test** is a method used to determine whether a series converges or diverges by comparing it to another series whose behavior is already known. It is particularly useful when dealing with series with positive terms, where direct evaluation of convergence is difficult.
+O **teste da comparação** é um método usado para determinar se uma série converge ou diverge, comparando-a com outra série cujo comportamento já é conhecido. Ele é particularmente útil ao lidar com séries de termos positivos, nas quais a avaliação direta da convergência é difícil.
 
-Let \( \sum a_k \) and \( \sum b_k \) be two series with positive terms. Suppose there exists an [integer](<../integers/>) \( N \in \mathbb{N} \) such that:
+Sejam \( \sum a_k \) e \( \sum b_k \) duas séries de termos positivos. Suponha que exista um [número inteiro](<../integers/>) \( N \in \mathbb{N} \) tal que:
 
-\[0 \leq a_k \leq b_k \quad \text{for all } k \geq N \]
+\[0 \leq a_k \leq b_k \quad \text{para todo } k \geq N \]
 
-In other words, each term \( a_k \) is non-negative and is less than or equal to the corresponding term \( b_k \) (this condition is essential for applying the comparison test correctly). Then:
+Em outras palavras, cada termo \( a_k \) é não negativo e é menor ou igual ao termo correspondente \( b_k \) (essa condição é essencial para aplicar corretamente o teste da comparação). Então:
 
-  * If \( \sum b_k \) converges, then \( \sum a_k \) also converges.
-  * If \( \sum a_k \) diverges, then \( \sum b_k \) also diverges.
+  * Se \( \sum b_k \) converge, então \( \sum a_k \) também converge.
+  * Se \( \sum a_k \) diverge, então \( \sum b_k \) também diverge.
 
 
-Let’s consider the partial sums of each series:
+Consideremos as somas parciais de cada série:
 
 \[S_n = \sum_{k=1}^{n} a_k, \quad T_n = \sum_{k=1}^{n} b_k \]
 
-Since both sequences \( a_k \) and \( b_k \) are made of non-negative terms, both \( S_n \) and \( T_n \) are non-decreasing. Now, because \( a_k \leq b_k \) for all \( k \geq N \), we have:
+Como ambas as sequências \( a_k \) e \( b_k \) são formadas por termos não negativos, tanto \( S_n \) quanto \( T_n \) são não decrescentes. Agora, como \( a_k \leq b_k \) para todo \( k \geq N \), temos:
 
-\[S_n \leq T_n \quad \text{for all } n \geq N \]
+\[S_n \leq T_n \quad \text{para todo } n \geq N \]
 
-If the series \( \sum b_k \) converges, that means \( T_n \) has a finite limit, it is bounded above. Since \( S_n \leq T_n \), the sequence of partial sums \( S_n \) is also bounded above. And since \( S_n \) is non-decreasing and bounded, it must converge. Therefore, \( \sum a_k \) also converges.
+Se a série \( \sum b_k \) converge, isso significa que \( T_n \) tem um limite finito, ou seja, é limitada superiormente. Como \( S_n \leq T_n \), a sequência das somas parciais \( S_n \) também é limitada superiormente. E, como \( S_n \) é não decrescente e limitada, ela deve convergir. Portanto, \( \sum a_k \) também converge.
 
-If \( \sum a_k \) diverges, then \( S_n \to \infty \). But since \( S_n \leq T_n \), the only way this inequality can hold is if \( T_n \) also grows without bound. Therefore, \( \sum b_k \) also diverges.
+Se \( \sum a_k \) diverge, então \( S_n \to \infty \). Mas, como \( S_n \leq T_n \), a única forma de essa desigualdade se manter é que \( T_n \) também cresça sem limite. Portanto, \( \sum b_k \) também diverge.
 
-## Example
+## Exemplo
 
-Using the comparison test, we determine the nature of the following series:
+Usando o teste da comparação, determinamos a natureza da seguinte série:
 
 \[\sum_{n=1}^{\infty} \frac{1}{n^2 + 2n + 1} \]
 
-The series is a positive-term series, since the denominator is a polynomial and all terms are positive. Therefore, its nature can be determined using the comparison test.
+A série é uma série de termos positivos, pois o denominador é um polinômio e todos os termos são positivos. Portanto, sua natureza pode ser determinada usando o teste da comparação.
 
-##### It is important to verify this point, since the comparison test is only valid for series in which all terms are positive.
+##### É importante verificar esse ponto, pois o teste da comparação só é válido para séries em que todos os termos são positivos.
 
 
-First, we check whether the necessary condition for convergence is satisfied:
+Primeiro, verificamos se a condição necessária para a convergência é satisfeita:
 
 \[\lim_{n \to +\infty} \frac{1}{n^2 + 2n + 1} = 0 \]
 
-It is evident that the [limit](<../limits>) has the form \( \frac{1}{\infty} \), which implies that it equals zero. The necessary condition for convergence is therefore satisfied. At this point, using the comparison test, we can state that:
+É evidente que o [limite](<../limits>) tem a forma \( \frac{1}{\infty} \), o que implica que ele é igual a zero. A condição necessária para a convergência é, portanto, satisfeita. Nesse ponto, usando o teste da comparação, podemos afirmar que:
 
 \[\frac{1}{n^2 + 2n + 1} < \frac{1}{n^2} \]
 
-since the denominator in the first expression is greater than the denominator in the second. Let
+pois o denominador na primeira expressão é maior que o denominador na segunda. Seja
 
-\[a_n = \frac{1}{n^2 + 2n + 1} \quad \text{and} \quad b_n = \frac{1}{n^2} \]
+\[a_n = \frac{1}{n^2 + 2n + 1} \quad \text{e} \quad b_n = \frac{1}{n^2} \]
 
-using the comparison test, we observe that
+usando o teste da comparação, observamos que
 
 \[a_n < b_n \]
 
-The series
+A série
 
 \[\sum_{n=1}^{\infty} b_n = \sum_{n=1}^{\infty} \frac{1}{n^2} \]
 
-is a [generalized harmonic series](<../harmonic-series>), which is known to converge when the exponent in the denominator satisfies the condition \( p > 1 \).
+é uma [série harmônica generalizada](<../harmonic-series>), que, como se sabe, converge quando o expoente no denominador satisfaz a condição \( p > 1 \).
 
-Hence, by the comparison test, since the series \( \sum b_n \) converges, the series \( \sum a_n \) also converges.
+Assim, pelo teste da comparação, como a série \( \sum b_n \) converge, a série \( \sum a_n \) também converge.
 
-##### Determining the nature of a positive-term series using the comparison test is relatively straightforward, but it requires plenty of practice to choose the right comparison and justify the inequality correctly.
+##### Determinar a natureza de uma série de termos positivos usando o teste da comparação é relativamente simples, mas exige bastante prática para escolher a comparação adequada e justificar corretamente a desigualdade.
 
-## Glossary
+## Glossário
 
-  * Series with positive terms: a series where every term \( a_k \) is greater than zero for all indices \( k \).
+  * Série de termos positivos: uma série em que todo termo \( a_k \) é maior que zero para todos os índices \( k \).
 
-  * Sequence of partial sums \( S_n \): the sequence formed by the sum of the first \( n \) terms of a series, \( S_n = \sum_{k=1}^{n} a_k \).
+  * Sequência das somas parciais \( S_n \): a sequência formada pela soma dos primeiros \( n \) termos de uma série, \( S_n = \sum_{k=1}^{n} a_k \).
 
-  * Strictly increasing sequence: a sequence where each term is greater than the previous term.
+  * Sequência estritamente crescente: uma sequência em que cada termo é maior que o termo anterior.
 
-  * Bounded above: a sequence is bounded above if there exists a number \( M \) such that every term in the sequence is less than or equal to \( M \).
+  * Limitada superiormente: uma sequência é limitada superiormente se existe um número \( M \) tal que todo termo da sequência é menor ou igual a \( M \).
 
-  * Constant-sign series: a series where all terms have the same sign (either all positive or all negative).
+  * Série de sinal constante: uma série em que todos os termos têm o mesmo sinal (todos positivos ou todos negativos).
 
-  * Comparison test: a method used to determine the convergence or divergence of a series by comparing it term-by-term to another series whose behavior is already known.
+  * Teste da comparação: um método usado para determinar a convergência ou divergência de uma série, comparando-a termo a termo com outra série cujo comportamento já é conhecido.
 
-  * Harmonic series: The series \( \sum_{k=1}^{\infty} \frac{1}{k} \), which is a known example of a positive-term series that diverges.
+  * Série harmônica: a série \( \sum_{k=1}^{\infty} \frac{1}{k} \), que é um exemplo conhecido de série de termos positivos que diverge.
 
-  * Generalized harmonic series: A series of the form \( \sum_{n=1}^{\infty} \frac{1}{n^p} \), which converges if \( p > 1 \) and diverges if \( p \leq 1 \).
+  * Série harmônica generalizada: uma série da forma \( \sum_{n=1}^{\infty} \frac{1}{n^p} \), que converge se \( p > 1 \) e diverge se \( p \leq 1 \).
 
-  * Necessary condition for convergence: For a series \( \sum a_k \) to converge, it is necessary that \( \lim_{k \to \infty} a_k = 0 \). However, this condition is not sufficient for convergence.
+  * Condição necessária para a convergência: para que uma série \( \sum a_k \) convirja, é necessário que \( \lim_{k \to \infty} a_k = 0 \). No entanto, essa condição não é suficiente para a convergência.

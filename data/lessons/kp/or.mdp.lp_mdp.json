@@ -1,29 +1,29 @@
 [
   {
-    "label": "Primal Bellman LP definitions",
-    "section": "Definition and notation",
+    "label": "Definições do PL primal de Bellman",
+    "section": "Definição e notação",
     "subgoals": [
-      "Write the value variables, per state-action Bellman inequalities and minimization objective",
-      "Count variables and constraints for a discounted MDP with n states and m actions",
-      "Define Bellman constraint slack at a candidate value function"
+      "Escrever as variáveis de valor, as inequações de Bellman por estado-ação e o objetivo de minimização",
+      "Contar variáveis e restrições para um MDP com desconto com n estados e m ações",
+      "Definir a folga da restrição de Bellman em uma função de valor candidata"
     ]
   },
   {
-    "label": "LP duality and optimality proof",
-    "section": "Assumptions and derivation",
+    "label": "Dualidade do PL e prova de otimalidade",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove feasible solutions dominate V* and that V* is feasible",
-      "Explain why maximizing the primal objective is unbounded while minimizing selects the smallest supersolution",
-      "Derive constant-reward discounted dual value r/(1-beta) from occupancy geometric series"
+      "Provar que soluções viáveis dominam V* e que V* é viável",
+      "Explicar por que maximizar o objetivo primal é ilimitado, enquanto minimizar seleciona a menor super-solução",
+      "Deduzir o valor dual com desconto de recompensa constante r/(1-beta) a partir da série geométrica de ocupação"
     ]
   },
   {
-    "label": "Bellman LP numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos do PL de Bellman",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Count Bellman constraints from state and action counts",
-      "Compute Bellman constraint slack for a candidate value and action",
-      "Calculate total discounted reward for a constant-reward policy"
+      "Contar as restrições de Bellman a partir das contagens de estados e ações",
+      "Calcular a folga da restrição de Bellman para um valor candidato e uma ação",
+      "Calcular a recompensa total com desconto para uma política de recompensa constante"
     ]
   }
 ]

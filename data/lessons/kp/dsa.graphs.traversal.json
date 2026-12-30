@@ -1,29 +1,29 @@
 [
   {
-    "label": "Breadth-first search",
-    "section": "Breadth-first search",
+    "label": "Busca em largura",
+    "section": "Busca em largura",
     "subgoals": [
-      "Use a queue and a visited set",
-      "Visit by non-decreasing distance",
-      "Read the order from the neighbour order"
+      "Use uma fila e um conjunto de visitados",
+      "Visite em ordem não decrescente de distância",
+      "Leia a ordem a partir da ordem dos vizinhos"
     ]
   },
   {
-    "label": "Depth-first search",
-    "section": "Depth-first search",
+    "label": "Busca em profundidade",
+    "section": "Busca em profundidade",
     "subgoals": [
-      "Follow one neighbour to the end",
-      "Record discovery and finish times",
-      "Separate tree edges from back and cross edges"
+      "Siga um vizinho até o fim",
+      "Registre os tempos de descoberta e de término",
+      "Separe as arestas de árvore das arestas de retorno e cruzadas"
     ]
   },
   {
-    "label": "Cost on adjacency lists",
-    "section": "Cost on adjacency lists",
+    "label": "Custo em listas de adjacência",
+    "section": "Custo em listas de adjacência",
     "subgoals": [
-      "Count the adjacency entries",
-      "Use 2E for an undirected graph",
-      "Contrast with the matrix cost V^2"
+      "Conte as entradas de adjacência",
+      "Use 2E para um grafo não direcionado",
+      "Compare com o custo V^2 da matriz"
     ]
   }
 ]

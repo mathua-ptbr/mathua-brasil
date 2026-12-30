@@ -1,25 +1,25 @@
-# Calibration and Reliability Diagrams
+# Calibração e Diagramas de Confiabilidade
 
-**Calibrated:** Predicted confidence matches empirical accuracy: among predictions made with confidence $p$, about fraction $p$ are correct. A reliability diagram bins predictions by confidence and plots accuracy against it, perfect calibration is the diagonal.
+**Calibrado:** A confiança prevista corresponde à acurácia empírica: entre as previsões feitas com confiança $p$, cerca de uma fração $p$ está correta. Um diagrama de confiabilidade agrupa as previsões por confiança e plota a acurácia contra ela; a calibração perfeita é a diagonal.
 
-## Worked: one ECE computation
+## Resolvido: um cálculo de ECE
 
-Take 200 predictions split into two bins of 100, with gaps $|acc - conf|$ of 0.2 and 0.0:
-1. Weight each bin by its share: $100/200 = 0.5$ each.
-2. Bin contributions: $0.5\cdot 0.2 = 0.10$ and $0.5\cdot 0.0 = 0$.
-3. Expected Calibration Error $\text{ECE} = 0.10 + 0 = 0.10$.
+Considere 200 previsões divididas em dois intervalos de 100, com lacunas $|acc - conf|$ de 0,2 e 0,0:
+1. Pondere cada intervalo pela sua proporção: $100/200 = 0,5$ cada.
+2. Contribuições dos intervalos: $0,5\cdot 0,2 = 0,10$ e $0,5\cdot 0,0 = 0$.
+3. Erro de Calibração Esperado $\text{ECE} = 0,10 + 0 = 0,10$.
 
-So ECE is a weighted average of diagonal gaps: big confident-wrong bins dominate it.
+Assim, o ECE é uma média ponderada das lacunas em relação à diagonal: intervalos grandes de confiantes-errados o dominam.
 
-## Worked: overconfident by twenty points
+## Resolvido: excesso de confiança de vinte pontos
 
-Take 100 predictions at 80 percent confidence with only 60 correct:
-1. Accuracy 0.6 against confidence 0.8: the gap is 0.2, overconfident by twenty points.
-2. If this bin holds all the data, $\text{ECE} = 0.2$.
-3. Temperature scaling divides logits $z/T$ and tunes $T$ on validation to close the gap, sharpening ($T < 1$) or softening ($T > 1$) without changing the predicted classes.
+Considere 100 previsões com 80 por cento de confiança e apenas 60 corretas:
+1. Acurácia 0,6 contra confiança 0,8: a lacuna é 0,2, excesso de confiança de vinte pontos.
+2. Se este intervalo contém todos os dados, $\text{ECE} = 0,2$.
+3. O escalonamento por temperatura divide os logits $z/T$ e ajusta $T$ na validação para fechar a lacuna, tornando mais nítido ($T < 1$) ou mais suave ($T > 1$) sem alterar as classes previstas.
 
-So miscalibration is fixable post-hoc: rescale confidence, keep decisions, remeasure ECE.
+Assim, a descalibração é corrigível a posteriori: reescale a confiança, mantenha as decisões, meça novamente o ECE.
 
-## When calibration misleads
+## Quando a calibração engana
 
-A model predicting the base rate everywhere is perfectly calibrated and perfectly useless, calibration ignores sharpness (resolution between classes). Report ECE beside accuracy and AUC: calibration says whether to trust the numbers, not whether the model discriminates.
+Um modelo que prevê a taxa base em todos os lugares é perfeitamente calibrado e perfeitamente inútil; a calibração ignora a nitidez (resolução entre as classes). Relate o ECE ao lado da acurácia e da AUC: a calibração diz se devemos confiar nos números, não se o modelo discrimina.

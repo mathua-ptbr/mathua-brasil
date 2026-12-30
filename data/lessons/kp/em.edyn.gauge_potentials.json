@@ -1,29 +1,29 @@
 [
   {
-    "label": "Electrodynamic electric field from scalar and vector potentials",
-    "section": "Electrodynamic electric field from scalar and vector potentials",
+    "label": "Campo elétrico eletrodinâmico a partir dos potenciais escalar e vetorial",
+    "section": "Campo elétrico eletrodinâmico a partir dos potenciais escalar e vetorial",
     "subgoals": [
-      "Compute electrodynamic electric field E = -grad V - dA/dt from time-varying potentials",
-      "Compute magnetic field B = curl A simultaneously with E",
-      "Verify that dA/dt carries SI units of V/m matching grad V"
+      "Calcular o campo elétrico eletrodinâmico E = -grad V - dA/dt a partir de potenciais variáveis no tempo",
+      "Calcular o campo magnético B = rot A simultaneamente com E",
+      "Verificar que dA/dt carrega unidades SI de V/m compatíveis com grad V"
     ]
   },
   {
-    "label": "Gauge transformation preserving physical E and B fields",
-    "section": "Gauge transformation preserving physical E and B fields",
+    "label": "Transformação de gauge que preserva os campos físicos E e B",
+    "section": "Transformação de gauge que preserva os campos físicos E e B",
     "subgoals": [
-      "Apply paired gauge transformations A' = A + grad Lambda and V' = V - dLambda/dt",
-      "Verify explicitly that physical E and B fields remain unchanged under gauge shifts",
-      "Identify why changing A alone without shifting V alters physical electric fields"
+      "Aplicar as transformações de gauge emparelhadas A' = A + grad Lambda e V' = V - dLambda/dt",
+      "Verificar explicitamente que os campos físicos E e B permanecem inalterados sob mudanças de gauge",
+      "Identificar por que alterar apenas A sem deslocar V modifica os campos elétricos físicos"
     ]
   },
   {
-    "label": "Lorenz gauge condition linking spatial and temporal derivatives",
-    "section": "Lorenz gauge condition linking spatial and temporal derivatives",
+    "label": "Condição de Lorenz ligando derivadas espaciais e temporais",
+    "section": "Condição de gauge de Lorenz ligando derivadas espaciais e temporais",
     "subgoals": [
-      "Check or enforce the Lorenz gauge condition div A + (1/c^2) dV/dt = 0",
-      "Relate the Lorenz gauge to decoupled inhomogeneous wave equations for V and A",
-      "Contrast the relativistic Lorenz gauge with the static Coulomb gauge div A = 0"
+      "Verificar ou impor a condição de Lorenz div A + (1/c^2) dV/dt = 0",
+      "Relacionar a condição de Lorenz às equações de onda inomogêneas desacopladas para V e A",
+      "Contrastar a condição de Lorenz relativística com a condição de Coulomb estática div A = 0"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of vega, theta and rho",
-    "section": "Option vega, theta and rho: definition and assumptions",
+    "label": "Definições de vega, theta e rho",
+    "section": "Vega, theta e rho de opções: definição e hipóteses",
     "subgoals": [
-      "Define vega, theta and rho as partial derivatives of option value with respect to volatility, time and rate",
-      "Write the call and put theta and rho formulas and the common vega formula",
-      "State the units and Black-Scholes European no-dividend assumptions for each Greek"
+      "Definir vega, theta e rho como derivadas parciais do valor da opção em relação à volatilidade, ao tempo e à taxa",
+      "Escrever as fórmulas de theta e rho para call e put e a fórmula comum de vega",
+      "Enunciar as unidades e as hipóteses de Black-Scholes para opções europeias sem dividendos para cada grega"
     ]
   },
   {
-    "label": "Differentiation derivation",
-    "section": "Option vega, theta and rho: derivation and core formulas",
+    "label": "Dedução por diferenciação",
+    "section": "Vega, theta e rho de opções: dedução e fórmulas centrais",
     "subgoals": [
-      "Differentiate the call formula with respect to volatility and cancel terms using the phi identity",
-      "Differentiate with respect to the rate to obtain call rho and with respect to maturity for theta",
-      "Derive put Greeks from put-call parity or direct differentiation"
+      "Diferenciar a fórmula da call em relação à volatilidade e cancelar termos usando a identidade phi",
+      "Diferenciar em relação à taxa para obter o rho da call e em relação ao vencimento para obter o theta",
+      "Deduzir as gregas da put a partir da paridade put-call ou por diferenciação direta"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Option vega, theta and rho: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Vega, theta e rho de opções: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute vega, annual theta, daily theta and call rho for an at-the-money option",
-      "Interpret vega per one percentage point volatility move",
-      "Check the zero-time and zero-volatility behavior and compare vega of a long put with a long call"
+      "Calcular vega, theta anual, theta diário e rho da call para uma opção no dinheiro (at-the-money)",
+      "Interpretar vega por variação de um ponto percentual na volatilidade",
+      "Verificar o comportamento com tempo zero e volatilidade zero e comparar o vega de uma put comprada com o de uma call comprada"
     ]
   }
 ]

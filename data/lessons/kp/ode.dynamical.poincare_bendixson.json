@@ -1,29 +1,29 @@
 [
   {
-    "label": "The trapping region",
-    "section": "The trapping region",
+    "label": "A região de captura",
+    "section": "A região de captura",
     "subgoals": [
-      "Construct the boundary",
-      "Check the inward direction",
-      "Confirm compactness"
+      "Construir a fronteira",
+      "Verificar a direção para dentro",
+      "Confirmar a compacidade"
     ]
   },
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Rule out fixed points",
-      "Apply the theorem",
-      "Identify the limiting orbit"
+      "Descartar pontos fixos",
+      "Aplicar o teorema",
+      "Identificar a órbita limite"
     ]
   },
   {
-    "label": "Consequences and limits",
-    "section": "Consequences and limits",
+    "label": "Consequências e limites",
+    "section": "Consequências e limites",
     "subgoals": [
-      "State what the theorem does not give",
-      "Compare with three dimensions",
-      "Recognise a chaotic alternative"
+      "Enunciar o que o teorema não fornece",
+      "Comparar com três dimensões",
+      "Reconhecer uma alternativa caótica"
     ]
   }
 ]

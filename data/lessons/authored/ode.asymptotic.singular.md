@@ -1,19 +1,19 @@
-# Singular perturbation
+# Perturbação singular
 
-A singular perturbation multiplies the highest derivative, so the limit equation has fewer boundary conditions and the expansion fails in a thin layer. The parameter changes the order of the problem, not just its coefficients.
+Uma perturbação singular multiplica a derivada de ordem mais alta, de modo que a equação limite tem menos condições de contorno e a expansão falha em uma camada fina. O parâmetro muda a ordem do problema, não apenas seus coeficientes.
 
-## Loss of order
+## Perda de ordem
 
-Setting the parameter to zero removes the highest derivative. A second-order equation becomes first order, and one boundary condition can no longer be satisfied by the reduced equation.
+Igualar o parâmetro a zero remove a derivada de ordem mais alta. Uma equação de segunda ordem torna-se de primeira ordem, e uma condição de contorno não pode mais ser satisfeita pela equação reduzida.
 
-## The outer solution
+## A solução externa
 
-The outer solution solves the reduced equation and satisfies the boundary conditions it can reach. It is accurate away from the layer where the removed derivative matters.
+A solução externa resolve a equação reduzida e satisfaz as condições de contorno que consegue alcançar. Ela é precisa longe da camada onde a derivada removida importa.
 
-## The inner layer
+## A camada interna
 
-Rescaling the independent variable by the parameter restores the second derivative. The scaled equation balances the two highest derivatives, and its solution supplies the boundary condition the outer solution lost.
+Reescalar a variável independente pelo parâmetro restaura a derivada segunda. A equação reescalada equilibra as duas derivadas de ordem mais alta, e sua solução fornece a condição de contorno que a solução externa perdeu.
 
-To check your understanding, set the parameter to zero, solve the reduced equation and rescale the variable.
+Para verificar seu entendimento, iguale o parâmetro a zero, resolva a equação reduzida e reescale a variável.
 
-A singular perturbation is recognised by the order drop, and the missing boundary condition is always paid back inside a layer.
+Uma perturbação singular é reconhecida pela queda de ordem, e a condição de contorno ausente é sempre compensada dentro de uma camada.

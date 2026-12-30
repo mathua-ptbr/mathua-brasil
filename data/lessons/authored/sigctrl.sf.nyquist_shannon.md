@@ -1,39 +1,39 @@
-# Nyquist-Shannon sampling theorem
+# Teorema da amostragem de Nyquist-Shannon
 
-The Nyquist-Shannon sampling theorem states when a continuous-time bandlimited signal can be reconstructed exactly from its samples. It sets a lower bound on the sampling rate in terms of the highest signal frequency. In practice engineers also need an anti-aliasing filter and often choose an oversampling factor above the theoretical limit.
+O teorema da amostragem de Nyquist-Shannon estabelece quando um sinal de tempo contínuo de banda limitada pode ser reconstruído exatamente a partir de suas amostras. Ele define um limite inferior para a taxa de amostragem em termos da maior frequência do sinal. Na prática, os engenheiros também precisam de um filtro anti-aliasing e frequentemente escolhem um fator de sobreamostragem acima do limite teórico.
 
-## Definition
+## Definição
 
-A real signal $x(t)$ is bandlimited to $f_{\max}$ when its Fourier transform vanishes for $|f|>f_{\max}$. Ideal point sampling at rate $f_s=1/T_s$ produces the sequence $x[n]=x(nT_s)$. The sampling theorem states that if $f_s>2f_{\max}$, then $x(t)$ is uniquely determined by its samples and can be reconstructed by sinc interpolation $x(t)=\sum_{n}x[n]\,\mathrm{sinc}((t-nT_s)/T_s)$. The Nyquist rate is $2f_{\max}$ and the Nyquist frequency is $f_s/2$.
+Um sinal real $x(t)$ tem banda limitada a $f_{\max}$ quando sua transformada de Fourier se anula para $|f|>f_{\max}$. A amostragem ideal por impulsos à taxa $f_s=1/T_s$ produz a sequência $x[n]=x(nT_s)$. O teorema da amostragem afirma que, se $f_s>2f_{\max}$, então $x(t)$ é unicamente determinado por suas amostras e pode ser reconstruído pela interpolação sinc $x(t)=\sum_{n}x[n]\,\mathrm{sinc}((t-nT_s)/T_s)$. A taxa de Nyquist é $2f_{\max}$ e a frequência de Nyquist é $f_s/2$.
 
-## Minimum sampling rate
+## Taxa mínima de amostragem
 
-The minimum rate that avoids spectral overlap is twice the highest frequency: $f_{s,\min}=2f_{\max}$. Sampling above this rate leaves a guard band between replicated spectral copies. For example, a signal bandlimited to 12 kHz requires at least 24 kHz sampling. Sampling below the bound causes the copies to overlap and high-frequency energy folds into lower frequencies.
+A taxa mínima que evita sobreposição espectral é o dobro da maior frequência: $f_{s,\min}=2f_{\max}$. Amostrar acima dessa taxa deixa uma banda de guarda entre as cópias espectrais replicadas. Por exemplo, um sinal com banda limitada a 12 kHz exige pelo menos 24 kHz de amostragem. Amostrar abaixo do limite faz as cópias se sobreporem e a energia de alta frequência se dobra para frequências mais baixas.
 
-## Sample count over an interval
+## Número de amostras em um intervalo
 
-At the minimum rate $2f_{\max}$ samples per second, a duration $T$ contains $N=2f_{\max}T$ samples. For $f_{\max}=20$ kHz and $T=25$ ms, the count is $2\times20\times25=1000$ samples because kilohertz times milliseconds is dimensionless. Doubling the observation time doubles the sample count at the same rate.
+Na taxa mínima de $2f_{\max}$ amostras por segundo, uma duração $T$ contém $N=2f_{\max}T$ amostras. Para $f_{\max}=20$ kHz e $T=25$ ms, a contagem é $2\times20\times25=1000$ amostras, pois quilohertz vezes milissegundos é adimensional. Dobrar o tempo de observação dobra a contagem de amostras na mesma taxa.
 
-## Oversampling ratio and guard band
+## Razão de sobreamostragem e banda de guarda
 
-The oversampling ratio is $f_s/(2f_{\max})$, which equals one at the Nyquist rate and exceeds one for oversampling. If an anti-aliasing filter requires a transition guard band $g$ below the Nyquist frequency, the maximum usable passband edge becomes $f_s/2-g$. Choosing a larger sampling rate widens the available transition band and relaxes the analog filter order.
+A razão de sobreamostragem é $f_s/(2f_{\max})$, que é igual a um na taxa de Nyquist e maior que um na sobreamostragem. Se um filtro anti-aliasing exige uma banda de guarda de transição $g$ abaixo da frequência de Nyquist, a borda máxima utilizável da banda passante torna-se $f_s/2-g$. Escolher uma taxa de amostragem maior amplia a banda de transição disponível e relaxa a ordem do filtro analógico.
 
-## Derivation
+## Dedução
 
-Sampling multiplies $x(t)$ by an impulse train of period $T_s$, whose Fourier transform is another impulse train at integer multiples of $f_s$. Multiplication in time becomes convolution in frequency, so the spectrum of the sampled signal is $X_s(f)=\frac{1}{T_s}\sum_{k}X(f-kf_s)$. The copies centered at $kf_s$ each have width $2f_{\max}$. They are disjoint exactly when $f_s- f_{\max}>f_{\max}$, that is $f_s>2f_{\max}$, and then an ideal low-pass filter at $f_s/2$ recovers $X(f)$.
+A amostragem multiplica $x(t)$ por um trem de impulsos de período $T_s$, cuja transformada de Fourier é outro trem de impulsos em múltiplos inteiros de $f_s$. A multiplicação no tempo torna-se convolução em frequência, então o espectro do sinal amostrado é $X_s(f)=\frac{1}{T_s}\sum_{k}X(f-kf_s)$. As cópias centradas em $kf_s$ têm cada uma largura $2f_{\max}$. Elas são disjuntas exatamente quando $f_s- f_{\max}>f_{\max}$, isto é, $f_s>2f_{\max}$, e então um filtro passa-baixa ideal em $f_s/2$ recupera $X(f)$.
 
-## Worked example
+## Exemplo resolvido
 
-A signal bandlimited to 12 kHz requires a minimum sampling rate of $2\times12=24$ kHz. A signal with $f_{\max}=20$ kHz sampled at its Nyquist rate for 25 ms yields $2\times20\times25=1000$ samples. If a signal with highest frequency 40 kHz is sampled at 100 kHz, the oversampling ratio is $100/(2\times40)=1.25$.
+Um sinal com banda limitada a 12 kHz exige uma taxa mínima de amostragem de $2\times12=24$ kHz. Um sinal com $f_{\max}=20$ kHz amostrado em sua taxa de Nyquist por 25 ms produz $2\times20\times25=1000$ amostras. Se um sinal com frequência mais alta de 40 kHz é amostrado a 100 kHz, a razão de sobreamostragem é $100/(2\times40)=1.25$.
 
-## Counterexample
+## Contraexemplo
 
-At the boundary $f_s=2f_{\max}$ reconstruction can fail even though the formula gives equality. Take $f_{\max}=500$ Hz and $f_s=1000$ Hz with $x(t)=\sin(2\pi\cdot500t)$. Every sample at $t=n/1000$ is $\sin(\pi n)=0$, so the sample sequence is identically zero and cannot distinguish the nonzero sinusoid from the zero signal. Strict inequality or careful treatment of the boundary is required for robust reconstruction.
+No limite $f_s=2f_{\max}$, a reconstrução pode falhar mesmo que a fórmula dê igualdade. Tome $f_{\max}=500$ Hz e $f_s=1000$ Hz com $x(t)=\sin(2\pi\cdot500t)$. Toda amostra em $t=n/1000$ é $\sin(\pi n)=0$, então a sequência de amostras é identicamente nula e não pode distinguir a senoide não nula do sinal nulo. A desigualdade estrita ou um tratamento cuidadoso do limite é necessário para uma reconstrução robusta.
 
-### Common mistake
+### Erro comum
 
-A common error is to use $f_s=f_{\max}$ instead of $2f_{\max}$, or to confuse the Nyquist rate $2f_{\max}$ with the Nyquist frequency $f_s/2$. Another mistake is to believe that post-sampling digital processing can remove aliasing; once high-frequency content folds into the baseband it is indistinguishable from genuine low-frequency signal. Anti-aliasing must occur before sampling.
+Um erro comum é usar $f_s=f_{\max}$ em vez de $2f_{\max}$, ou confundir a taxa de Nyquist $2f_{\max}$ com a frequência de Nyquist $f_s/2$. Outro erro é acreditar que o processamento digital pós-amostragem pode remover o aliasing; uma vez que o conteúdo de alta frequência se dobra para a banda base, ele é indistinguível de um sinal genuíno de baixa frequência. O anti-aliasing deve ocorrer antes da amostragem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Continuous-time Fourier transform and duality and Discrete-time Fourier transform and spectral periodicity. It prepares Spectral aliasing and anti-aliasing filters and Decimation, interpolation and polyphase resampling.
+Esta aula se baseia em Transformada de Fourier de tempo contínuo e dualidade e Transformada de Fourier de tempo discreto e periodicidade espectral. Ela prepara para Aliasing espectral e filtros anti-aliasing e Decimação, interpolação e reamostragem polifásica.

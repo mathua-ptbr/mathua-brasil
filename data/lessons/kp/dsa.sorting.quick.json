@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitioning",
-    "section": "Partitioning",
+    "label": "Particionamento",
+    "section": "Particionamento",
     "subgoals": [
-      "State the Lomuto boundary invariant",
-      "Move a key at most the pivot",
-      "Place the pivot in its final position"
+      "Enunciar o invariante da fronteira de Lomuto",
+      "Mover uma chave no máximo até o pivô",
+      "Colocar o pivô em sua posição final"
     ]
   },
   {
-    "label": "Worst and average cases",
-    "section": "Worst and average cases",
+    "label": "Pior caso e caso médio",
+    "section": "Pior caso e caso médio",
     "subgoals": [
-      "Derive the quadratic worst case",
-      "Write the expected recurrence",
-      "Distinguish expected from average"
+      "Deduzir o pior caso quadrático",
+      "Escrever a recorrência esperada",
+      "Distinguir esperado de médio"
     ]
   },
   {
-    "label": "Randomised pivots",
-    "section": "Randomised pivots",
+    "label": "Pivôs aleatorizados",
+    "section": "Pivôs aleatorizados",
     "subgoals": [
-      "Choose a pivot uniformly",
-      "Estimate a balanced-split probability",
-      "Explain why randomisation keeps the worst case"
+      "Escolher um pivô uniformemente",
+      "Estimar a probabilidade de uma divisão equilibrada",
+      "Explicar por que a aleatorização mantém o pior caso"
     ]
   }
 ]

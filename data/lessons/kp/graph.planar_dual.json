@@ -1,29 +1,29 @@
 [
   {
-    "label": "Faces and Euler's Formula",
-    "section": "Faces and Euler's Formula",
+    "label": "Faces e a fórmula de Euler",
+    "section": "Faces e a Fórmula de Euler",
     "subgoals": [
-      "Explain faces and euler's formula",
-      "Apply faces and euler's formula to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar faces e a fórmula de Euler",
+      "Aplicar faces e a fórmula de Euler a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Constructing the Dual",
-    "section": "Constructing the Dual",
+    "label": "Construção do dual",
+    "section": "Construindo o Dual",
     "subgoals": [
-      "Explain constructing the dual",
-      "Apply constructing the dual to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a construção do dual",
+      "Aplicar a construção do dual a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Dual Edge Counts",
-    "section": "Dual Edge Counts",
+    "label": "Contagem de arestas do dual",
+    "section": "Contagens de Arestas do Dual",
     "subgoals": [
-      "Explain dual edge counts",
-      "Apply dual edge counts to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a contagem de arestas do dual",
+      "Aplicar a contagem de arestas do dual a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   }
 ]

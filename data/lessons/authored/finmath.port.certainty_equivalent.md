@@ -1,35 +1,35 @@
-# Certainty equivalents and portfolio choice
+# Equivalentes de certeza e escolha de carteira
 
-A certainty equivalent converts a risky payoff into the risk-free amount that gives the same expected utility. The gap between expected value and certainty equivalent is the risk premium, so certainty equivalent provides a single dollar or percent scale for comparing risky prospects across utility functions.
+Um equivalente de certeza converte um pagamento arriscado no valor livre de risco que proporciona a mesma utilidade esperada. A diferença entre o valor esperado e o equivalente de certeza é o prêmio de risco, de modo que o equivalente de certeza fornece uma escala única em reais ou em porcentagem para comparar perspectivas arriscadas entre diferentes funções de utilidade.
 
-## Certainty equivalents and portfolio choice: definition and assumptions
+## Equivalentes de certeza e escolha de carteira: definição e hipóteses
 
-Let $W$ be a random payoff and $U$ a strictly increasing utility function on an interval of wealth values. The certainty equivalent $CE$ is the unique value satisfying
+Seja $W$ um pagamento aleatório e $U$ uma função de utilidade estritamente crescente em um intervalo de valores de riqueza. O equivalente de certeza $CE$ é o único valor que satisfaz
 $$U(CE)=E[U(W)].$$
-Because $U$ is strictly increasing, its inverse exists on the range of $U$ and $CE=U^{-1}(E[U(W)])$. The risk premium is $\pi=E[W]-CE$. For log utility and a two-outcome gamble paying $w_1$ with probability $p$ and $w_2$ with probability $1-p$, with $w_1,w_2>0$,
+Como $U$ é estritamente crescente, sua inversa existe na imagem de $U$ e $CE=U^{-1}(E[U(W)])$. O prêmio de risco é $\pi=E[W]-CE$. Para a utilidade logarítmica e uma aposta com dois resultados pagando $w_1$ com probabilidade $p$ e $w_2$ com probabilidade $1-p$, com $w_1,w_2>0$,
 $$CE=w_1^p w_2^{1-p}.$$
-For mean-variance preferences with expected return $\mu$, volatility $\sigma$ and risk aversion $A>0$, certainty equivalent in return units is $CE=\mu-\frac{1}{2}A\sigma^2$. The log formula requires positive outcomes, while the mean-variance formula can fall below the risk-free rate or become negative when the variance penalty is large, which signals that the quadratic approximation is being used outside a sensible wealth range. For a deterministic payoff $W=w$ every formula gives $CE=w$ and $\pi=0$.
+Para preferências média-variância com retorno esperado $\mu$, volatilidade $\sigma$ e aversão ao risco $A>0$, o equivalente de certeza em unidades de retorno é $CE=\mu-\frac{1}{2}A\sigma^2$. A fórmula logarítmica exige resultados positivos, enquanto a fórmula média-variância pode ficar abaixo da taxa livre de risco ou tornar-se negativa quando a penalidade da variância é grande, o que sinaliza que a aproximação quadrática está sendo usada fora de um intervalo razoável de riqueza. Para um pagamento determinístico $W=w$, toda fórmula fornece $CE=w$ e $\pi=0$.
 
-## Certainty equivalents and portfolio choice: derivation and core formulas
+## Equivalentes de certeza e escolha de carteira: dedução e fórmulas principais
 
-For two outcomes under log utility, $E[\ln W]=p\ln w_1+(1-p)\ln w_2$. Exponentiating both sides uses the fact that the inverse of $\ln$ is $\exp$, giving $CE=e^{p\ln w_1+(1-p)\ln w_2}=w_1^p w_2^{1-p}$. For mean-variance utility $U(\mu,\sigma)=\mu-\frac{1}{2}A\sigma^2$, the certainty equivalent is read directly as the utility in return units because utility is already expressed as a certainty-equivalent return. In general Jensen's inequality for concave $U$ gives $E[U(W)]\le U(E[W])$, so applying the increasing inverse yields $CE\le E[W]$ and $\pi\ge 0$ for every risk-averse investor and every non-degenerate gamble.
+Para dois resultados sob utilidade logarítmica, $E[\ln W]=p\ln w_1+(1-p)\ln w_2$. Exponenciar ambos os lados usa o fato de que a inversa de $\ln$ é $\exp$, o que fornece $CE=e^{p\ln w_1+(1-p)\ln w_2}=w_1^p w_2^{1-p}$. Para a utilidade média-variância $U(\mu,\sigma)=\mu-\frac{1}{2}A\sigma^2$, o equivalente de certeza é lido diretamente como a utilidade em unidades de retorno, pois a utilidade já está expressa como um retorno equivalente de certeza. Em geral, a desigualdade de Jensen para $U$ côncava fornece $E[U(W)]\le U(E[W])$, de modo que aplicar a inversa crescente resulta em $CE\le E[W]$ e $\pi\ge 0$ para todo investidor avesso ao risco e toda aposta não degenerada.
 
-## Certainty equivalents and portfolio choice: worked example and boundary cases
+## Equivalentes de certeza e escolha de carteira: exemplo resolvido e casos-limite
 
-Consider the fair gamble paying 150 dollars or 50 dollars with probability 0.5 each. Its expected value is 100 dollars and its log-utility certainty equivalent is
-$$CE=150^{0.5}50^{0.5}=\sqrt{7500}=86.60\text{ dollars}.$$
-The risk premium is $100-86.60=13.40$ dollars. For a mean-variance investor with expected return 10 percent, volatility 20 percent and risk aversion $A=3$,
-$$CE=10-\frac{1}{2}(3)(0.20)^2\times 100=10-6=4.00\text{ percent}.$$
-The risk penalty is 6 percentage points, which leaves a positive certainty equivalent. At the boundary of a deterministic outcome, with $w_1=w_2=100$, the log formula returns 100 and the risk premium is zero; as $A\to 0$ the mean-variance certainty equivalent approaches expected return.
+Considere a aposta justa que paga 150 reais ou 50 reais com probabilidade 0,5 cada. Seu valor esperado é 100 reais e seu equivalente de certeza sob utilidade logarítmica é
+$$CE=150^{0.5}50^{0.5}=\sqrt{7500}=86{,}60\text{ reais}.$$
+O prêmio de risco é $100-86{,}60=13{,}40$ reais. Para um investidor média-variância com retorno esperado de 10 por cento, volatilidade de 20 por cento e aversão ao risco $A=3$,
+$$CE=10-\frac{1}{2}(3)(0{,}20)^2\times 100=10-6=4{,}00\text{ por cento}.$$
+A penalidade de risco é de 6 pontos percentuais, o que deixa um equivalente de certeza positivo. No limite de um resultado determinístico, com $w_1=w_2=100$, a fórmula logarítmica retorna 100 e o prêmio de risco é zero; quando $A\to 0$, o equivalente de certeza média-variância tende ao retorno esperado.
 
-## Counterexample and common pitfalls
+## Contraexemplo e erros comuns
 
-The claim that a higher expected value always implies a higher certainty equivalent for every risk-averse investor is false. Compare a certain 100 dollars with a gamble paying 10 dollars or 210 dollars with equal probabilities. The gamble has expected value 110 dollars, which is higher, but its log-utility certainty equivalent is $\sqrt{10\times 210}=45.83$ dollars, far below the certain 100. Both options are positive and log utility is strictly concave, so the example satisfies the certainty-equivalent definition and shows that risk can dominate a higher mean.
+A afirmação de que um valor esperado maior sempre implica um equivalente de certeza maior para todo investidor avesso ao risco é falsa. Compare 100 reais certos com uma aposta que paga 10 reais ou 210 reais com probabilidades iguais. A aposta tem valor esperado de 110 reais, que é maior, mas seu equivalente de certeza sob utilidade logarítmica é $\sqrt{10\times 210}=45{,}83$ reais, muito abaixo dos 100 certos. Ambas as opções são positivas e a utilidade logarítmica é estritamente côncava, de modo que o exemplo satisfaz a definição de equivalente de certeza e mostra que o risco pode dominar uma média mais alta.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to report expected value as the certainty equivalent, which sets the risk premium to zero and ignores risk aversion. Another error is to average the outcomes with equal weights when the probabilities differ, or to apply the log certainty equivalent to a gamble with a zero or negative outcome where the logarithm is undefined. Mean-variance certainty equivalents must also use variance in the same units as the mean: a volatility quoted in percent must be divided by one hundred before squaring or the penalty is off by a factor of ten thousand.
+Um erro comum é reportar o valor esperado como o equivalente de certeza, o que zera o prêmio de risco e ignora a aversão ao risco. Outro erro é calcular a média dos resultados com pesos iguais quando as probabilidades são diferentes, ou aplicar o equivalente de certeza logarítmico a uma aposta com resultado zero ou negativo, onde o logaritmo não está definido. Equivalentes de certeza média-variância também devem usar a variância nas mesmas unidades da média: uma volatilidade cotada em porcentagem deve ser dividida por cem antes de ser elevada ao quadrado, caso contrário a penalidade fica errada por um fator de dez mil.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson applies expected utility and Arrow-Pratt risk aversion and builds on portfolio expected return and variance. It leads to mean-variance portfolio choice, the Kelly criterion and the risk-adjusted evaluation of uncertain projects and insurance decisions.
+Esta aula aplica a utilidade esperada e a aversão ao risco de Arrow-Pratt e baseia-se no retorno esperado e na variância de carteiras. Ela conduz à escolha de carteira média-variância, ao critério de Kelly e à avaliação ajustada ao risco de projetos incertos e decisões de seguro.

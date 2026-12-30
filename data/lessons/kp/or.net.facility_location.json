@@ -1,29 +1,29 @@
 [
   {
-    "label": "Facility opening and assignment variables",
-    "section": "Definition and notation",
+    "label": "Variáveis de abertura e alocação de instalações",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define binary opening variables, assignment fractions, fixed costs and transport costs",
-      "Write uncapacitated and capacitated location objectives with linking constraints",
-      "State the capacity feasibility condition and identical-facility lower bound"
+      "Definir variáveis binárias de abertura, frações de alocação, custos fixos e custos de transporte",
+      "Escrever objetivos de localização sem capacidade e com capacidade, com restrições de ligação",
+      "Enunciar a condição de viabilidade de capacidade e o limite inferior para instalações idênticas"
     ]
   },
   {
-    "label": "Location relaxations and lower bounds",
-    "section": "Assumptions and derivation",
+    "label": "Relaxações de localização e limites inferiores",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the minimum number of identical capacitated facilities by rounding demand over capacity upward",
-      "Explain why uncapacitated facility location is NP-hard and where the LP relaxation is weak",
-      "Prove that an optimal solution never opens an unused facility"
+      "Deduzir o número mínimo de instalações idênticas com capacidade arredondando a demanda sobre a capacidade para cima",
+      "Explicar por que a localização de instalações sem capacidade é NP-difícil e onde a relaxação linear é fraca",
+      "Provar que uma solução ótima nunca abre uma instalação não utilizada"
     ]
   },
   {
-    "label": "Facility cost comparisons",
-    "section": "Algorithm and worked example",
+    "label": "Comparações de custos de instalações",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute total cost of a fixed open set from fixed and per-unit transport costs",
-      "Calculate the minimum fixed cost of identical capacitated facilities",
-      "Compare two candidate sites by total fixed plus transport cost"
+      "Calcular o custo total de um conjunto fixo de instalações abertas a partir dos custos fixos e dos custos de transporte por unidade",
+      "Calcular o custo fixo mínimo de instalações idênticas com capacidade",
+      "Comparar dois locais candidatos pelo custo total fixo mais transporte"
     ]
   }
 ]

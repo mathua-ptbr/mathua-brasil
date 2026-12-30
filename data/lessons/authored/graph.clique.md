@@ -1,19 +1,19 @@
-# Clique number
+# Número de clique
 
-A clique is a set of vertices that are all pairwise adjacent. The clique number is the size of the largest clique.
+Um clique é um conjunto de vértices que são todos dois a dois adjacentes. O número de clique é o tamanho do maior clique.
 
 ## Cliques
 
-A clique of size 1 is a single vertex. A clique of size 2 is an edge. A clique of size k requires every pair among its k vertices to be joined by an edge.
+Um clique de tamanho 1 é um único vértice. Um clique de tamanho 2 é uma aresta. Um clique de tamanho k exige que todo par entre seus k vértices esteja ligado por uma aresta.
 
-## The clique number
+## O número de clique
 
-The clique number is the maximum size of a clique. It is found by checking all vertex subsets in a small graph. The empty set is not counted.
+O número de clique é o tamanho máximo de um clique. Ele é encontrado verificando todos os subconjuntos de vértices em um grafo pequeno. O conjunto vazio não é contado.
 
-## Maximum cliques
+## Cliques máximos
 
-A maximum clique is a clique whose size equals the clique number. There can be several maximum cliques. Counting them requires checking every subset of that size.
+Um clique máximo é um clique cujo tamanho é igual ao número de clique. Pode haver vários cliques máximos. Contá-los exige verificar todo subconjunto desse tamanho.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

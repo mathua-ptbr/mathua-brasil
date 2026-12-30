@@ -1,17 +1,17 @@
-# Weak convergence
+# Convergência fraca
 
-Weak convergence is convergence tested against every bounded functional. It is coarser than norm convergence and it is often compact where the norm ball is not.
+A convergência fraca é a convergência testada contra todo funcional limitado. É mais grosseira que a convergência em norma e costuma ser compacta onde a bola de norma não é.
 
-## The weak topology
+## A topologia fraca
 
-A net \(x_\alpha\) converges weakly to \(x\) when \(f(x_\alpha) \to f(x)\) for every bounded functional \(f\). The weak topology is the smallest one making every such functional continuous. In a Hilbert space this reads \(\langle x_\alpha, y\rangle \to \langle x, y\rangle\) for every \(y\).
+Uma rede \(x_\alpha\) converge fracamente para \(x\) quando \(f(x_\alpha) \to f(x)\) para todo funcional limitado \(f\). A topologia fraca é a menor que torna contínuo cada funcional desse tipo. Em um espaço de Hilbert, isso se lê como \(\langle x_\alpha, y\rangle \to \langle x, y\rangle\) para todo \(y\).
 
-## Weak versus norm
+## Fraca versus norma
 
-Norm convergence implies weak convergence, never the reverse. In \(\ell^2\) the standard basis vectors \(e_n\) satisfy \(\langle e_n, y\rangle = y_n \to 0\) for every \(y\), so \(e_n \to 0\) weakly. The norms stay at 1, so there is no norm convergence and no norm-convergent subsequence.
+A convergência em norma implica a convergência fraca, nunca o contrário. Em \(\ell^2\), os vetores da base canônica \(e_n\) satisfazem \(\langle e_n, y\rangle = y_n \to 0\) para todo \(y\), logo \(e_n \to 0\) fracamente. As normas permanecem iguais a 1, de modo que não há convergência em norma nem subsequência convergente em norma.
 
-## Compactness
+## Compacidade
 
-A bounded sequence in a reflexive space has a weakly convergent subsequence, by Banach-Alaoglu applied to the closed unit ball of the bidual. In a Hilbert space the unit ball is weakly compact. The sequence \(e_n\) converges weakly to 0 without any subsequence converging in norm, which shows the two topologies differ even on a bounded set.
+Uma sequência limitada em um espaço reflexivo tem uma subsequência fracamente convergente, pelo teorema de Banach-Alaoglu aplicado à bola unitária fechada do bidual. Em um espaço de Hilbert, a bola unitária é fracamente compacta. A sequência \(e_n\) converge fracamente para 0 sem que nenhuma subsequência convirja em norma, o que mostra que as duas topologias diferem mesmo em um conjunto limitado.
 
-Weak convergence keeps the limits that compactness promises, and it gives up the norm to keep them.
+A convergência fraca preserva os limites que a compacidade promete e abre mão da norma para mantê-los.

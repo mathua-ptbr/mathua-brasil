@@ -1,29 +1,29 @@
 [
   {
-    "label": "Single-slit diffraction minima and central width",
-    "section": "Single-slit diffraction minima and central width",
+    "label": "Mínimos de difração por fenda única e largura central",
+    "section": "Mínimos de difração por fenda simples e largura central",
     "subgoals": [
-      "Compute single-slit dark minimum angles and positions from a sin(theta) = m lambda",
-      "Calculate central maximum linear width W = 2 lambda L / a and compare it with secondary lobe widths",
-      "Count missing double-slit interference orders caused by a finite slit width ratio d/a"
+      "Calcular ângulos e posições dos mínimos escuros de fenda única a partir de a sin(theta) = m lambda",
+      "Calcular a largura linear do máximo central W = 2 lambda L / a e compará-la com as larguras dos lóbulos secundários",
+      "Contar as ordens de interferência de fenda dupla ausentes causadas por uma razão finita de largura de fenda d/a"
     ]
   },
   {
-    "label": "Single-slit Fraunhofer intensity profile",
-    "section": "Single-slit Fraunhofer intensity profile",
+    "label": "Perfil de intensidade de Fraunhofer por fenda única",
+    "section": "Perfil de intensidade de Fraunhofer por fenda simples",
     "subgoals": [
-      "Evaluate single-slit phase parameter beta = pi a sin(theta) / lambda and intensity ratio (sin beta / beta)^2",
-      "Relate aperture width changes to inverse broadening of the far-field diffraction envelope",
-      "Verify the Fraunhofer far-field validity condition L much greater than a^2 / lambda"
+      "Calcular o parâmetro de fase de fenda única beta = pi a sin(theta) / lambda e a razão de intensidade (sin beta / beta)^2",
+      "Relacionar mudanças na largura da abertura com o alargamento inverso da envoltória de difração no campo distante",
+      "Verificar a condição de validade de Fraunhofer no campo distante L muito maior que a^2 / lambda"
     ]
   },
   {
-    "label": "Diffraction gratings and chromatic resolving power",
-    "section": "Diffraction gratings and chromatic resolving power",
+    "label": "Redes de difração e poder de resolução cromático",
+    "section": "Redes de difração e poder de resolução cromática",
     "subgoals": [
-      "Compute grating principal maximum angles from d sin(theta) = m lambda and maximum order floor(d/lambda)",
-      "Calculate chromatic resolving power R = m * N and minimum resolvable wavelength separation delta lambda",
-      "Evaluate angular dispersion d theta / d lambda = m / (d cos theta) for a spectrometer grating"
+      "Calcular os ângulos dos máximos principais da rede a partir de d sin(theta) = m lambda e a ordem máxima floor(d/lambda)",
+      "Calcular o poder de resolução cromático R = m * N e a separação mínima de comprimentos de onda resolvível delta lambda",
+      "Calcular a dispersão angular d theta / d lambda = m / (d cos theta) para uma rede de espectrômetro"
     ]
   }
 ]

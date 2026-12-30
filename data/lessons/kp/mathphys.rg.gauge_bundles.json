@@ -1,29 +1,29 @@
 [
   {
-    "label": "Principal G-bundles, local sections and transition functions",
-    "section": "Principal G-bundles, local sections and transition functions",
+    "label": "Fibrados principais G, seções locais e funções de transição",
+    "section": "Fibrados principais G, seções locais e funções de transição",
     "subgoals": [
-      "Count the Lie algebra dimension dim G and gauge potential components d * dim G for U(1), SU(N) and SO(N)",
-      "Verify the cocycle gluing law g_{alpha beta} g_{beta gamma} = g_{alpha gamma} on triple overlaps",
-      "Distinguish trivial bundles admitting global sections from nontrivial bundles needing patched potentials"
+      "Contar a dimensão da álgebra de Lie dim G e as componentes do potencial de gauge d * dim G para U(1), SU(N) e SO(N)",
+      "Verificar a lei de colagem do cociclo g_{alpha beta} g_{beta gamma} = g_{alpha gamma} em sobreposições triplas",
+      "Distinguir fibrados triviais que admitem seções globais de fibrados não triviais que precisam de potenciais remendados"
     ]
   },
   {
-    "label": "Connection one-forms and inhomogeneous gauge transformations",
-    "section": "Connection one-forms and inhomogeneous gauge transformations",
+    "label": "Um-formas de conexão e transformações de gauge não homogêneas",
+    "section": "Formas de conexão e transformações de gauge não homogêneas",
     "subgoals": [
-      "Compute the transformed gauge potential A'_mu = g^(-1) A_mu g + g^(-1) partial_mu g under local gauge maps",
-      "Verify that pure-gauge potentials A_mu = g^(-1) partial_mu g have identically vanishing curvature",
-      "Contrast abelian U(1) shift transformations with non-abelian SU(N) inhomogeneous transformations"
+      "Calcular o potencial de gauge transformado A'_mu = g^(-1) A_mu g + g^(-1) partial_mu g sob aplicações de gauge locais",
+      "Verificar que potenciais de gauge puro A_mu = g^(-1) partial_mu g têm curvatura identicamente nula",
+      "Contrastar as transformações de deslocamento abelianas U(1) com as transformações não homogêneas não abelianas SU(N)"
     ]
   },
   {
-    "label": "Covariant derivatives and parallel transport (Wilson lines)",
-    "section": "Covariant derivatives and parallel transport (Wilson lines)",
+    "label": "Derivadas covariantes e transporte paralelo (linhas de Wilson)",
+    "section": "Derivadas covariantes e transporte paralelo (linhas de Wilson)",
     "subgoals": [
-      "Compute non-abelian field strength components F_{mu nu} = partial_mu A_nu - partial_nu A_mu + [A_mu, A_nu]",
-      "Verify gauge covariance D'_mu psi' = g^(-1) D_mu psi and adjoint transformation F'_{mu nu} = g^(-1) F_{mu nu} g",
-      "Evaluate abelian Wilson loop phases exp(-i q oint A) from enclosed magnetic flux"
+      "Calcular as componentes não abelianas da intensidade de campo F_{mu nu} = partial_mu A_nu - partial_nu A_mu + [A_mu, A_nu]",
+      "Verificar a covariância de gauge D'_mu psi' = g^(-1) D_mu psi e a transformação adjunta F'_{mu nu} = g^(-1) F_{mu nu} g",
+      "Calcular as fases abelianas do laço de Wilson exp(-i q oint A) a partir do fluxo magnético encerrado"
     ]
   }
 ]

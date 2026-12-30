@@ -1,45 +1,45 @@
-# Gaussian maximizes differential entropy
+# A gaussiana maximiza a entropia diferencial
 
-Among all continuous distributions with a fixed variance the Gaussian has the largest differential entropy. Under support or moment constraints the maximizing distribution changes to uniform, exponential or another exponential family member.
+Entre todas as distribuições contínuas com variância fixa, a gaussiana tem a maior entropia diferencial. Sob restrições de suporte ou de momentos, a distribuição maximizadora muda para a uniforme, a exponencial ou outro membro da família exponencial.
 
-## Maximum entropy under variance constraint
+## Entropia máxima sob restrição de variância
 
-Let $X$ have mean $\mu$ and variance $\sigma^2$ and let $g$ be the Gaussian density with the same mean and variance. Then
+Seja $X$ com média $\mu$ e variância $\sigma^2$ e seja $g$ a densidade gaussiana com a mesma média e variância. Então
 $$h(X)\le \tfrac12\log_2(2\pi e\sigma^2),$$
-with equality if and only if $X$ is Gaussian almost surely. The proof evaluates the KL divergence $D(f\Vert g)\ge 0$. Since $\log_2 g(x)$ is a quadratic function of $x$ and $f$ has the same first two moments as $g$,
+com igualdade se e somente se $X$ é gaussiana quase certamente. A demonstração calcula a divergência KL $D(f\Vert g)\ge 0$. Como $\log_2 g(x)$ é uma função quadrática de $x$ e $f$ tem os mesmos dois primeiros momentos que $g$,
 $$\int f\log_2 g=\int g\log_2 g=-h(g).$$
-Thus $0\le D(f\Vert g)=-h(f)-\int f\log_2 g=h(g)-h(f)$.
+Assim, $0\le D(f\Vert g)=-h(f)-\int f\log_2 g=h(g)-h(f)$.
 
-## Maximum entropy under support constraints
+## Entropia máxima sob restrições de suporte
 
-If $X$ is confined to an interval $[a,b]$ then $h(X)\le\log_2(b-a)$ with equality for the uniform distribution. This follows from the same relative entropy argument with $g$ uniform on the interval, because $\log_2 g$ is constant there and the constraint has total probability one. If $X\ge 0$ and $\mathbb E[X]=\mu$ then $h(X)\le\log_2(e\mu)$ with equality for the exponential density with mean $\mu$. For integer-valued random variables with nonnegative integer support and mean $\mu$ the maximizer is geometric with entropy $(1+\mu)\log_2(1+\mu)-\mu\log_2\mu$.
+Se $X$ está confinada a um intervalo $[a,b]$, então $h(X)\le\log_2(b-a)$ com igualdade para a distribuição uniforme. Isso decorre do mesmo argumento de entropia relativa com $g$ uniforme no intervalo, pois $\log_2 g$ é constante ali e a restrição tem probabilidade total igual a um. Se $X\ge 0$ e $\mathbb E[X]=\mu$, então $h(X)\le\log_2(e\mu)$ com igualdade para a densidade exponencial de média $\mu$. Para variáveis aleatórias de valores inteiros com suporte nos inteiros não negativos e média $\mu$, a maximizadora é a geométrica com entropia $(1+\mu)\log_2(1+\mu)-\mu\log_2\mu$.
 
-## KL divergence and relative entropy geometry
+## Divergência KL e geometria da entropia relativa
 
-The maximum-entropy principles are instances of information projection: minimizing $D(f\Vert g_0)$ over a set of densities subject to moment constraints yields a density of exponential-family form $g(x)\propto g_0(x)\exp(\sum_i\lambda_i T_i(x))$. The Gaussian with fixed mean and variance, the exponential with fixed mean on $\mathbb R_+$ and the uniform on a bounded interval are all of this form with appropriate reference measures and constraints. The dual problem is maximizing entropy directly over the constrained class.
+Os princípios de entropia máxima são instâncias da projeção de informação: minimizar $D(f\Vert g_0)$ sobre um conjunto de densidades sujeitas a restrições de momentos produz uma densidade da forma da família exponencial $g(x)\propto g_0(x)\exp(\sum_i\lambda_i T_i(x))$. A gaussiana com média e variância fixas, a exponencial com média fixa em $\mathbb R_+$ e a uniforme em um intervalo limitado são todas dessa forma com medidas de referência e restrições adequadas. O problema dual é maximizar a entropia diretamente sobre a classe restrita.
 
-## Derivation
+## Dedução
 
-Let $g$ be the Gaussian density with the same mean and variance as $f$. Since $\log_2 g(x)$ is quadratic in $x$ and $f$ has the same first two moments as $g$, $\int f\log_2 g=\int g\log_2 g=-h(g)$. Gibbs' inequality then gives
+Seja $g$ a densidade gaussiana com a mesma média e variância que $f$. Como $\log_2 g(x)$ é quadrática em $x$ e $f$ tem os mesmos dois primeiros momentos que $g$, $\int f\log_2 g=\int g\log_2 g=-h(g)$. A desigualdade de Gibbs então fornece
 $$0\le D(f\Vert g)=-h(f)-\int f\log_2 g=h(g)-h(f),$$
-so $h(f)\le h(g)=\tfrac12\log_2(2\pi e\sigma^2)$ with equality only when $f=g$. The same relative-entropy argument with the uniform density on $[a,b]$ or the exponential density on $[0,\infty)$ gives the support-constrained maxima.
+logo $h(f)\le h(g)=\tfrac12\log_2(2\pi e\sigma^2)$ com igualdade apenas quando $f=g$. O mesmo argumento de entropia relativa com a densidade uniforme em $[a,b]$ ou a densidade exponencial em $[0,\infty)$ fornece os máximos com restrição de suporte.
 
-## Worked example
+## Exemplo resolvido
 
-A Gaussian variable with variance 9 has differential entropy
+Uma variável gaussiana com variância 9 tem entropia diferencial
 $$h=\tfrac12\log_2(2\pi e\cdot9)=\tfrac12\log_2(18\pi e)=3.632058\text{ bits}.$$
-A Laplace variable with scale $b$ has variance $2b^2$, so matching variance 9 requires $b=3/\sqrt2$ and gives entropy
+Uma variável de Laplace com escala $b$ tem variância $2b^2$, então igualar a variância 9 exige $b=3/\sqrt2$ e fornece entropia
 $$h=\log_2(2eb)=\log_2(3\sqrt2\,e)=3.527658\text{ bits}.$$
-The Gaussian exceeds the Laplace value by $3.632058-3.527658=0.104400$ bits while having the same variance, confirming the maximum-entropy theorem. For the support constraint, a uniform variable on $[0,8]$ has $h=3$ bits, which is the maximum possible for any density supported on that interval of length 8.
+A gaussiana excede o valor da Laplace em $3.632058-3.527658=0.104400$ bits, tendo a mesma variância, o que confirma o teorema da entropia máxima. Para a restrição de suporte, uma variável uniforme em $[0,8]$ tem $h=3$ bits, que é o máximo possível para qualquer densidade com suporte nesse intervalo de comprimento 8.
 
-## Counterexample
+## Contraexemplo
 
-The Gaussian bound requires the variance constraint. Without any constraint on variance or support, differential entropy is unbounded: the uniform distribution on $[0,L]$ has entropy $\log_2 L$, which tends to infinity as $L\to\infty$. With a support constraint the Gaussian is not the maximizer either. On $[0,8]$ the uniform distribution achieves 3 bits while a truncated Gaussian on the same interval has strictly fewer than $\log_2 8$ bits because its density is nonconstant.
+O limitante gaussiano exige a restrição de variância. Sem qualquer restrição sobre variância ou suporte, a entropia diferencial é ilimitada: a distribuição uniforme em $[0,L]$ tem entropia $\log_2 L$, que tende ao infinito quando $L\to\infty$. Com uma restrição de suporte, a gaussiana também não é a maximizadora. Em $[0,8]$, a distribuição uniforme atinge 3 bits, enquanto uma gaussiana truncada no mesmo intervalo tem estritamente menos de $\log_2 8$ bits, pois sua densidade não é constante.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to claim that the Gaussian maximizes differential entropy over all continuous distributions without mentioning the fixed variance hypothesis. Another error is to compare entropies of distributions with different variances or supports and conclude that Gaussian maximization fails. The theorem compares distributions with the same first two moments and equals the variance-constrained entropy power bound.
+Um erro comum é afirmar que a gaussiana maximiza a entropia diferencial sobre todas as distribuições contínuas sem mencionar a hipótese de variância fixa. Outro erro é comparar entropias de distribuições com variâncias ou suportes diferentes e concluir que a maximização gaussiana falha. O teorema compara distribuições com os mesmos dois primeiros momentos e equivale ao limitante da potência de entropia sob restrição de variância.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on differential entropy and KL divergence and leads to quantization, AWGN capacity and the entropy power inequality.
+Esta aula se baseia em entropia diferencial e divergência KL e leva à quantização, à capacidade do canal AWGN e à desigualdade da potência de entropia.

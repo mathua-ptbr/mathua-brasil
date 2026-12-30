@@ -1,25 +1,25 @@
-> Content sourced from [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) by Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) por Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
 
-## 3.3 Differentiation Rules
+## 3.3 Regras de Diferenciação
 
-### Learning Objectives
+### Objetivos de Aprendizagem
 
-- 3.3.1 State the constant, constant multiple, and power rules.
-- 3.3.2 Apply the sum and difference rules to combine derivatives.
-- 3.3.3 Use the product rule for finding the derivative of a product of functions.
-- 3.3.4 Use the quotient rule for finding the derivative of a quotient of functions.
-- 3.3.5 Extend the power rule to functions with negative exponents.
-- 3.3.6 Combine the differentiation rules to find the derivative of a polynomial or rational function.
+- 3.3.1 Enunciar as regras da constante, do múltiplo constante e da potência.
+- 3.3.2 Aplicar as regras da soma e da diferença para combinar derivadas.
+- 3.3.3 Usar a regra do produto para encontrar a derivada de um produto de funções.
+- 3.3.4 Usar a regra do quociente para encontrar a derivada de um quociente de funções.
+- 3.3.5 Estender a regra da potência para funções com expoentes negativos.
+- 3.3.6 Combinar as regras de diferenciação para encontrar a derivada de um polinômio ou de uma função racional.
 
-Finding derivatives of functions by using the definition of the derivative can be a lengthy and, for certain functions, a rather challenging process. For example, previously we found that $\frac{d}{dx}\left( \sqrt{x} \right) = \frac{1}{2\sqrt{x}}$ by using a process that involved multiplying an expression by a conjugate prior to evaluating a limit. The process that we could use to evaluate $\frac{d}{dx}\left( \sqrt[3]{x} \right)$ using the definition, while similar, is more complicated. In this section, we develop rules for finding derivatives that allow us to bypass this process. We begin with the basics.
+Encontrar derivadas de funções usando a definição de derivada pode ser um processo longo e, para certas funções, bastante desafiador. Por exemplo, anteriormente encontramos que $\frac{d}{dx}\left( \sqrt{x} \right) = \frac{1}{2\sqrt{x}}$ usando um processo que envolvia multiplicar uma expressão por um conjugado antes de calcular um limite. O processo que poderíamos usar para calcular $\frac{d}{dx}\left( \sqrt[3]{x} \right)$ usando a definição, embora semelhante, é mais complicado. Nesta seção, desenvolvemos regras para encontrar derivadas que nos permitem contornar esse processo. Começamos pelo básico.
 
-### The Basic Rules
+### As Regras Básicas
 
-The functions $f(x) = c$ and $g(x) = x^{n}$ where $n$ is a positive integer are the building blocks from which all polynomials and rational functions are constructed. To find derivatives of polynomials and rational functions efficiently without resorting to the limit definition of the derivative, we must first develop formulas for differentiating these basic functions.
+As funções $f(x) = c$ e $g(x) = x^{n}$, em que $n$ é um inteiro positivo, são os blocos de construção a partir dos quais todos os polinômios e funções racionais são construídos. Para encontrar derivadas de polinômios e funções racionais de forma eficiente, sem recorrer à definição de derivada por limite, devemos primeiro desenvolver fórmulas para diferenciar essas funções básicas.
 
-#### The Constant Rule
+#### A Regra da Constante
 
-We first apply the limit definition of the derivative to find the derivative of the constant function, $f(x) = c.$ For this function, both $f(x) = c$ and $f\left( {x + h} \right) = c,$ so we obtain the following result:
+Aplicamos primeiro a definição de derivada por limite para encontrar a derivada da função constante, $f(x) = c.$ Para essa função, tanto $f(x) = c$ quanto $f\left( {x + h} \right) = c,$ de modo que obtemos o seguinte resultado:
 
 $$
 \begin{array}{cl}
@@ -30,112 +30,112 @@ $$
 \end{array}
 $$
 
-The rule for differentiating constant functions is called the constant rule. It states that the derivative of a constant function is zero; that is, since a constant function is a horizontal line, the slope, or the rate of change, of a constant function is 0. We restate this rule in the following theorem.
+A regra para diferenciar funções constantes é chamada de regra da constante. Ela afirma que a derivada de uma função constante é zero; isto é, como uma função constante é uma reta horizontal, o coeficiente angular, ou a taxa de variação, de uma função constante é 0. Reenunciamos essa regra no teorema a seguir.
 
-### Theorem 3.2
+### Teorema 3.2
 
-#### The Constant Rule
+#### A Regra da Constante
 
-Let $c$ be a constant.
+Seja $c$ uma constante.
 
-If $f(x) = c,$ then $f'(x) = 0.$
+Se $f(x) = c,$ então $f'(x) = 0.$
 
-Alternatively, we may express this rule as
+Alternativamente, podemos expressar essa regra como
 
 $$
 \frac{d}{dx}(c) = 0.
 $$
 
-### Example 3.17
+### Exemplo 3.17
 
-#### Applying the Constant Rule
+#### Aplicando a Regra da Constante
 
-Find the derivative of $f(x) = 8.$
+Encontre a derivada de $f(x) = 8.$
 
-#### Solution
+#### Solução
 
-This is just a one-step application of the rule:
+Esta é apenas uma aplicação em um único passo da regra:
 
 $$
 f'(x) = 0.
 $$
 
-### Checkpoint 3.11
+### Ponto de Verificação 3.11
 
-Find the derivative of $g(x) = -3.$
+Encontre a derivada de $g(x) = -3.$
 
-### The Power Rule
+### A Regra da Potência
 
-We have shown that
+Mostramos que
 
 $$
-\frac{d}{dx}\left( x^{2} \right) = 2x\ \text{and}\ \frac{d}{dx}\left( x^{1\text{/}2} \right) = \frac{1}{2}x^{\text{−}{1\text{/}2}}.
+\frac{d}{dx}\left( x^{2} \right) = 2x\ \text{e}\ \frac{d}{dx}\left( x^{1\text{/}2} \right) = \frac{1}{2}x^{\text{−}{1\text{/}2}}.
 $$
 
-At this point, you might see a pattern beginning to develop for derivatives of the form $\frac{d}{dx}\left( x^{n} \right).$ We continue our examination of derivative formulas by differentiating power functions of the form $f(x) = x^{n}$ where $n$ is a positive integer. We develop formulas for derivatives of this type of function in stages, beginning with positive integer powers. Before stating and proving the general rule for derivatives of functions of this form, we take a look at a specific case, $\frac{d}{dx}(x^{3}).$ As we go through this derivation, note that the technique used in this case is essentially the same as the technique used to prove the general case.
+Neste ponto, você pode começar a perceber um padrão se desenvolvendo para derivadas da forma $\frac{d}{dx}\left( x^{n} \right).$ Continuamos nosso exame das fórmulas de derivadas diferenciando funções potência da forma $f(x) = x^{n}$ em que $n$ é um inteiro positivo. Desenvolvemos fórmulas para derivadas desse tipo de função em etapas, começando com potências inteiras positivas. Antes de enunciar e provar a regra geral para derivadas de funções dessa forma, examinamos um caso específico, $\frac{d}{dx}(x^{3}).$ Ao acompanhar essa dedução, observe que a técnica usada nesse caso é essencialmente a mesma usada para provar o caso geral.
 
-### Example 3.18
+### Exemplo 3.18
 
-#### Differentiating $x^{3}$
+#### Diferenciando $x^{3}$
 
-Find $\frac{d}{dx}\left( x^{3} \right).$
+Encontre $\frac{d}{dx}\left( x^{3} \right).$
 
-#### Solution
+#### Solução
 
 $$
 \begin{array}{clccc}
 {\frac{d}{dx}\left( x^{3} \right)} & {= \underset{h\rightarrow 0}{\text{lim}}\frac{{(x + h)}^{3} - x^{3}}{h}} & & & \\
  & {= \underset{h\rightarrow 0}{\text{lim}}\frac{x^{3} + 3x^{2}h + 3xh^{2} + h^{3} - x^{3}}{h}} & & & \begin{array}{l}
-\text{Notice that the first term in the expansion of} \\
-{{(x + h)}^{3}\ \text{is}\ x^{3}\ \text{and the second term is}\ 3x^{2}h.\ \text{All}} \\
-{\text{other terms contain powers of}\ h\ \text{that are two or}} \\
-\text{greater.}
+\text{Observe que o primeiro termo da expansão de} \\
+{{(x + h)}^{3}\ \text{é}\ x^{3}\ \text{e o segundo termo é}\ 3x^{2}h.\ \text{Todos}} \\
+{\text{os outros termos contêm potências de}\ h\ \text{que são dois ou}} \\
+\text{maiores.}
 \end{array} \\
  & {= \underset{h\rightarrow 0}{\text{lim}}\frac{3x^{2}h + 3xh^{2} + h^{3}}{h}} & & & \begin{array}{l}
-{\text{In this step the}\ x^{3}\ \text{terms have been cancelled,}} \\
-{\text{leaving only terms containing}\ h.}
+{\text{Neste passo os termos}\ x^{3}\ \text{foram cancelados,}} \\
+{\text{restando apenas termos que contêm}\ h.}
 \end{array} \\
- & {= \underset{h\rightarrow 0}{\text{lim}}\frac{h(3x^{2} + 3xh + h^{2})}{h}} & & & {\text{Factor out the common factor of}\ h.} \\
+ & {= \underset{h\rightarrow 0}{\text{lim}}\frac{h(3x^{2} + 3xh + h^{2})}{h}} & & & {\text{Coloque o fator comum}\ h\ \text{em evidência.}} \\
  & {= \underset{h\rightarrow 0}{\text{lim}}(3x^{2} + 3xh + h^{2})} & & & \begin{array}{l}
-{\text{After cancelling the common factor of}\ h,\text{the}} \\
-{\text{only term not containing}\ h\ \text{is}\ 3x^{2}.}
+{\text{Após cancelar o fator comum}\ h,\text{o}} \\
+{\text{único termo que não contém}\ h\ \text{é}\ 3x^{2}.}
 \end{array} \\
- & {= 3x^{2}} & & & {\text{Let}\ h\ \text{go to 0.}}
+ & {= 3x^{2}} & & & {\text{Faça}\ h\ \text{tender a 0.}}
 \end{array}
 $$
 
-### Checkpoint 3.12
+### Ponto de Verificação 3.12
 
-Find $\frac{d}{dx}\left( x^{4} \right).$
+Encontre $\frac{d}{dx}\left( x^{4} \right).$
 
-As we shall see, the procedure for finding the derivative of the general form $f(x) = x^{n}$ is very similar. Although it is often unwise to draw general conclusions from specific examples, we note that when we differentiate $f(x) = x^{3},$ the power on $x$ becomes the coefficient of $x^{2}$ in the derivative and the power on $x$ in the derivative decreases by 1. The following theorem states that the power rule holds for all positive integer powers of $x.$ We will eventually extend this result to negative integer powers. Later, we will see that this rule may also be extended first to rational powers of $x$ and then to arbitrary powers of $x.$ Be aware, however, that this rule does not apply to functions in which a constant is raised to a variable power, such as $f(x) = 3^{x}.$
+Como veremos, o procedimento para encontrar a derivada da forma geral $f(x) = x^{n}$ é muito semelhante. Embora muitas vezes não seja aconselhável tirar conclusões gerais de exemplos específicos, observamos que, ao diferenciar $f(x) = x^{3},$ o expoente de $x$ torna-se o coeficiente de $x^{2}$ na derivada e o expoente de $x$ na derivada diminui em 1. O teorema a seguir afirma que a regra da potência vale para todas as potências inteiras positivas de $x.$ Eventualmente estenderemos esse resultado para potências inteiras negativas. Mais adiante, veremos que essa regra também pode ser estendida primeiro para potências racionais de $x$ e depois para potências arbitrárias de $x.$ Esteja ciente, no entanto, de que essa regra não se aplica a funções em que uma constante é elevada a um expoente variável, como $f(x) = 3^{x}.$
 
-### Theorem 3.3
+### Teorema 3.3
 
-#### The Power Rule
+#### A Regra da Potência
 
-Let $n$ be a positive integer. If $f(x) = x^{n},$ then
+Seja $n$ um inteiro positivo. Se $f(x) = x^{n},$ então
 
 $$
 f'(x) = nx^{n - 1}.
 $$
 
-Alternatively, we may express this rule as
+Alternativamente, podemos expressar essa regra como
 
 $$
 \frac{d}{dx}x^{n} = nx^{n - 1}.
 $$
 
-#### Proof
+#### Demonstração
 
-For $f(x) = x^{n}$ where $n$ is a positive integer, we have
+Para $f(x) = x^{n}$ em que $n$ é um inteiro positivo, temos
 
 $$
 f'(x) = \underset{h\rightarrow 0}{\text{lim}}\frac{{(x + h)}^{n} - x^{n}}{h}.
 $$
 
 $$
-\text{Since}\ {(x + h)}^{n} = x^{n} + nx^{n - 1}h + \begin{pmatrix}
+\text{Como}\ {(x + h)}^{n} = x^{n} + nx^{n - 1}h + \begin{pmatrix}
 n \\
 2
 \end{pmatrix}\ x^{n - 2}h^{2} + \begin{pmatrix}
@@ -144,7 +144,7 @@ n \\
 \end{pmatrix}\ x^{n - 3}h^{3} + \text{…} + nxh^{n - 1} + h^{n},
 $$
 
-we see that
+vemos que
 
 $$
 {(x + h)}^{n} - x^{n} = nx^{n - 1}h + \begin{pmatrix}
@@ -156,7 +156,7 @@ n \\
 \end{pmatrix}\ x^{n - 3}h^{3} + \text{…} + nxh^{n - 1} + h^{n}.
 $$
 
-Next, divide both sides by *h*:
+Em seguida, dividimos ambos os lados por *h*:
 
 $$
 \frac{\left( {x + h} \right)^{n} - x^{n}}{h} = \frac{nx^{n - 1}h + \begin{pmatrix}
@@ -168,7 +168,7 @@ n \\
 \end{pmatrix}\ x^{n - 3}h^{3} + \text{…} + nxh^{n - 1} + h^{n}}{h}.
 $$
 
-Thus,
+Assim,
 
 $$
 \frac{\left( {x + h} \right)^{n} - x^{n}}{h} = nx^{n - 1} + \begin{pmatrix}
@@ -180,7 +180,7 @@ n \\
 \end{pmatrix}\ x^{n - 3}h^{2} + \text{…} + nxh^{n - 2} + h^{n - 1}.
 $$
 
-Finally,
+Finalmente,
 
 $$
 \begin{array}{cl}
@@ -197,93 +197,93 @@ $$
 
 □
 
-### Example 3.19
+### Exemplo 3.19
 
-#### Applying the Power Rule
+#### Aplicando a Regra da Potência
 
-Find the derivative of the function $f(x) = x^{10}$ by applying the power rule.
+Encontre a derivada da função $f(x) = x^{10}$ aplicando a regra da potência.
 
-#### Solution
+#### Solução
 
-Using the power rule with $n = 10,$ we obtain
+Usando a regra da potência com $n = 10,$ obtemos
 
 $$
 f'(x) = 10x^{10 - 1} = 10x^{9}.
 $$
 
-### Checkpoint 3.13
+### Ponto de Verificação 3.13
 
-Find the derivative of $f(x) = x^{7}.$
+Encontre a derivada de $f(x) = x^{7}.$
 
-### The Sum, Difference, and Constant Multiple Rules
+### As Regras da Soma, da Diferença e do Múltiplo Constante
 
-We find our next differentiation rules by looking at derivatives of sums, differences, and constant multiples of functions. Just as when we work with functions, there are rules that make it easier to find derivatives of functions that we add, subtract, or multiply by a constant. These rules are summarized in the following theorem.
+Encontramos nossas próximas regras de diferenciação observando as derivadas de somas, diferenças e múltiplos constantes de funções. Assim como ao trabalhar com funções, existem regras que facilitam encontrar derivadas de funções que somamos, subtraímos ou multiplicamos por uma constante. Essas regras estão resumidas no teorema a seguir.
 
-### Theorem 3.4
+### Teorema 3.4
 
-#### Sum, Difference, and Constant Multiple Rules
+#### Regras da Soma, da Diferença e do Múltiplo Constante
 
-Let $f(x)$ and $g(x)$ be differentiable functions and $k$ be a constant. Then each of the following equations holds.
+Sejam $f(x)$ e $g(x)$ funções diferenciáveis e $k$ uma constante. Então cada uma das equações a seguir é válida.
 
-Sum Rule. The derivative of the sum of a function $f$ and a function $g$ is the same as the sum of the derivative of $f$ and the derivative of $g.$
+Regra da Soma. A derivada da soma de uma função $f$ e uma função $g$ é igual à soma da derivada de $f$ com a derivada de $g.$
 
 $$
 \frac{d}{dx}\left( {f(x) + g(x)} \right) = \frac{d}{dx}\left( {f(x)} \right) + \frac{d}{dx}\left( {g(x)} \right);
 $$
 
-that is,
+isto é,
 
 $$
-\text{for}\ j(x) = f(x) + g(x),j'(x) = f'(x) + g'(x).
+\text{para}\ j(x) = f(x) + g(x),j'(x) = f'(x) + g'(x).
 $$
 
-Difference Rule. The derivative of the difference of a function *f* and a function *g* is the same as the difference of the derivative of *f* and the derivative of $g\text{:}$
+Regra da Diferença. A derivada da diferença de uma função *f* e uma função *g* é igual à diferença da derivada de *f* com a derivada de $g\text{:}$
 
 $$
 \frac{d}{dx}\left( {f(x) - g(x)} \right) = \frac{d}{dx}\left( {f(x)} \right) - \frac{d}{dx}\left( {g(x)} \right);
 $$
 
-that is,
+isto é,
 
 $$
-\text{for}\ j(x) = f(x) - g(x),j'(x) = f'(x) - g'(x).
+\text{para}\ j(x) = f(x) - g(x),j'(x) = f'(x) - g'(x).
 $$
 
-Constant Multiple Rule. The derivative of a constant *k* multiplied by a function *f* is the same as the constant multiplied by the derivative:
+Regra do Múltiplo Constante. A derivada de uma constante *k* multiplicada por uma função *f* é igual à constante multiplicada pela derivada:
 
 $$
 \frac{d}{dx}\left( {kf(x)} \right) = k\frac{d}{dx}\left( {f(x)} \right);
 $$
 
-that is,
+isto é,
 
 $$
-\text{for}\ j(x) = kf(x),j'(x) = kf'(x).
+\text{para}\ j(x) = kf(x),j'(x) = kf'(x).
 $$
 
-#### Proof
+#### Demonstração
 
-We provide only the proof of the sum rule here. The rest follow in a similar manner.
+Apresentamos aqui apenas a demonstração da regra da soma. As demais seguem de maneira semelhante.
 
-For differentiable functions $f(x)$ and $g(x),$ we set $j(x) = f(x) + g(x).$ Using the limit definition of the derivative we have
+Para funções diferenciáveis $f(x)$ e $g(x),$ definimos $j(x) = f(x) + g(x).$ Usando a definição de derivada por limite, temos
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\frac{j\left( {x + h} \right) - j(x)}{h}.
 $$
 
-By substituting $j\left( {x + h} \right) = f\left( {x + h} \right) + g\left( {x + h} \right)$ and $j(x) = f(x) + g(x),$ we obtain
+Substituindo $j\left( {x + h} \right) = f\left( {x + h} \right) + g\left( {x + h} \right)$ e $j(x) = f(x) + g(x),$ obtemos
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\frac{\left( {f\left( {x + h} \right) + g\left( {x + h} \right)} \right) - \left( {f(x) + g(x)} \right)}{h}.
 $$
 
-Rearranging and regrouping the terms, we have
+Reorganizando e reagrupando os termos, temos
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\left( {\frac{f\left( {x + h} \right) - f(x)}{h} + \frac{g\left( {x + h} \right) - g(x)}{h}} \right).
 $$
 
-We now apply the sum law for limits and the definition of the derivative to obtain
+Aplicamos agora a lei da soma para limites e a definição de derivada para obter
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\left( \frac{f\left( {x + h} \right) - f(x)}{h} \right) + \underset{h\rightarrow 0}{\text{lim}}\left( \frac{g\left( {x + h} \right) - g(x)}{h} \right) = f'(x) + g'(x).
@@ -291,137 +291,137 @@ $$
 
 □
 
-### Example 3.20
+### Exemplo 3.20
 
-#### Applying the Constant Multiple Rule
+#### Aplicando a Regra do Múltiplo Constante
 
-Find the derivative of $g(x) = 3x^{2}$ and compare it to the derivative of $f(x) = x^{2}.$
+Encontre a derivada de $g(x) = 3x^{2}$ e compare-a com a derivada de $f(x) = x^{2}.$
 
-#### Solution
+#### Solução
 
-We use the power rule directly:
+Usamos a regra da potência diretamente:
 
 $$
 g'(x) = \frac{d}{dx}\left( {3x^{2}} \right) = 3\frac{d}{dx}\left( x^{2} \right) = 3\left( {2x} \right) = 6x.
 $$
 
-Since $f(x) = x^{2}$ has derivative $f'(x) = 2x,$ we see that the derivative of $g(x)$ is 3 times the derivative of $f(x).$ This relationship is illustrated in Figure 3.18.
+Como $f(x) = x^{2}$ tem derivada $f'(x) = 2x,$ vemos que a derivada de $g(x)$ é 3 vezes a derivada de $f(x).$ Essa relação é ilustrada na Figura 3.18.
 
-![The derivative of g(x) is 3 times the derivative of f(x).](/diagrams/calculus/3.18.png)
+![A derivada de g(x) é 3 vezes a derivada de f(x).](/diagrams/calculus/3.18.png)
 
-*Figure 3.18 The derivative of $g(x)$ is 3 times the derivative of $f(x).$*
+*Figura 3.18 A derivada de $g(x)$ é 3 vezes a derivada de $f(x).$*
 
-### Example 3.21
+### Exemplo 3.21
 
-#### Applying Basic Derivative Rules
+#### Aplicando as Regras Básicas de Diferenciação
 
-Find the derivative of $f(x) = 2x^{5} + 7.$
+Encontre a derivada de $f(x) = 2x^{5} + 7.$
 
-#### Solution
+#### Solução
 
-We begin by applying the rule for differentiating the sum of two functions, followed by the rules for differentiating constant multiples of functions and the rule for differentiating powers. To better understand the sequence in which the differentiation rules are applied, we use Leibniz notation throughout the solution:
+Começamos aplicando a regra para diferenciar a soma de duas funções, seguida pelas regras para diferenciar múltiplos constantes de funções e pela regra para diferenciar potências. Para entender melhor a sequência em que as regras de diferenciação são aplicadas, usamos a notação de Leibniz ao longo da solução:
 
 $$
 \begin{array}{clccc}
 {f'(x)} & {= \frac{d}{dx}\left( {2x^{5} + 7} \right)} & & & \\
- & {= \frac{d}{dx}\left( {2x^{5}} \right) + \frac{d}{dx}(7)} & & & \text{Apply the sum rule.} \\
- & {= 2\frac{d}{dx}\left( x^{5} \right) + \frac{d}{dx}(7)} & & & \text{Apply the constant multiple rule.} \\
- & {= 2\left( {5x^{4}} \right) + 0} & & & \text{Apply the power rule and the constant rule.} \\
- & {= 10x^{4}.} & & & \text{Simplify.}
+ & {= \frac{d}{dx}\left( {2x^{5}} \right) + \frac{d}{dx}(7)} & & & \text{Aplique a regra da soma.} \\
+ & {= 2\frac{d}{dx}\left( x^{5} \right) + \frac{d}{dx}(7)} & & & \text{Aplique a regra do múltiplo constante.} \\
+ & {= 2\left( {5x^{4}} \right) + 0} & & & \text{Aplique a regra da potência e a regra da constante.} \\
+ & {= 10x^{4}.} & & & \text{Simplifique.}
 \end{array}
 $$
 
-### Checkpoint 3.14
+### Ponto de Verificação 3.14
 
-Find the derivative of $f(x) = 2x^{3} - 6x^{2} + 3.$
+Encontre a derivada de $f(x) = 2x^{3} - 6x^{2} + 3.$
 
-### Example 3.22
+### Exemplo 3.22
 
-#### Finding the Equation of a Tangent Line
+#### Encontrando a Equação de uma Reta Tangente
 
-Find an equation of the line tangent to the graph of $f(x) = x^{2} - 4x + 6$ at $x = 1.$
+Encontre uma equação da reta tangente ao gráfico de $f(x) = x^{2} - 4x + 6$ em $x = 1.$
 
-#### Solution
+#### Solução
 
-To find an equation of the tangent line, we need a point and a slope. To find the point, compute
+Para encontrar uma equação da reta tangente, precisamos de um ponto e de um coeficiente angular. Para encontrar o ponto, calcule
 
 $$
 f(1) = 1^{2} - 4(1) + 6 = 3.
 $$
 
-This gives us the point $\left( {1,3} \right).$ Since the slope of the tangent line at 1 is $f'(1),$ we must first find $f'(x).$ Using the definition of a derivative, we have
+Isso nos dá o ponto $\left( {1,3} \right).$ Como o coeficiente angular da reta tangente em 1 é $f'(1),$ devemos primeiro encontrar $f'(x).$ Usando a definição de derivada, temos
 
 $$
 f'(x) = 2x - 4
 $$
 
-so the slope of the tangent line is $f'(1) = -2.$ Using the point-slope formula, we see that the equation of the tangent line is
+de modo que o coeficiente angular da reta tangente é $f'(1) = -2.$ Usando a fórmula ponto-inclinação, vemos que a equação da reta tangente é
 
 $$
 y - 3 = -2\left( {x - 1} \right).
 $$
 
-Putting the equation of the line in slope-intercept form, we obtain
+Colocando a equação da reta na forma reduzida, obtemos
 
 $$
 y = -2x + 5.
 $$
 
-### Checkpoint 3.15
+### Ponto de Verificação 3.15
 
-Find an equation of the line tangent to the graph of $f(x) = 3x^{2} - 11$ at $x = 2.$ Use the point-slope form.
+Encontre uma equação da reta tangente ao gráfico de $f(x) = 3x^{2} - 11$ em $x = 2.$ Use a forma ponto-inclinação.
 
-### The Product Rule
+### A Regra do Produto
 
-Now that we have examined the basic rules, we can begin looking at some of the more advanced rules. The first one examines the derivative of the product of two functions. Although it might be tempting to assume that the derivative of the product is the product of the derivatives, similar to the sum and difference rules, the product rule does not follow this pattern. To see why we cannot use this pattern, consider the function $f(x) = x^{2},$ whose derivative is $f'(x) = 2x$ and not $\frac{d}{dx}(x) \cdot \frac{d}{dx}(x) = 1 \cdot 1 = 1.$
+Agora que examinamos as regras básicas, podemos começar a analisar algumas das regras mais avançadas. A primeira examina a derivada do produto de duas funções. Embora possa ser tentador supor que a derivada do produto é o produto das derivadas, de modo semelhante às regras da soma e da diferença, a regra do produto não segue esse padrão. Para ver por que não podemos usar esse padrão, considere a função $f(x) = x^{2},$ cuja derivada é $f'(x) = 2x$ e não $\frac{d}{dx}(x) \cdot \frac{d}{dx}(x) = 1 \cdot 1 = 1.$
 
-### Theorem 3.5
+### Teorema 3.5
 
-#### Product Rule
+#### Regra do Produto
 
-Let $f(x)$ and $g(x)$ be differentiable functions. Then
+Sejam $f(x)$ e $g(x)$ funções diferenciáveis. Então
 
 $$
 \frac{d}{dx}\left( {f(x)g(x)} \right) = \frac{d}{dx}\left( {f(x)} \right) \cdot g(x) + \frac{d}{dx}\left( {g(x)} \right) \cdot f(x).
 $$
 
-That is,
+Isto é,
 
 $$
-\text{if}\ j(x) = f(x)g(x),\text{then}\ j'(x) = f'(x)g(x) + g'(x)f(x).
+\text{se}\ j(x) = f(x)g(x),\text{então}\ j'(x) = f'(x)g(x) + g'(x)f(x).
 $$
 
-This means that the derivative of a product of two functions is the derivative of the first function times the second function plus the derivative of the second function times the first function.
+Isso significa que a derivada de um produto de duas funções é a derivada da primeira função vezes a segunda função mais a derivada da segunda função vezes a primeira função.
 
-#### Proof
+#### Demonstração
 
-We begin by assuming that $f(x)$ and $g(x)$ are differentiable functions. At a key point in this proof we need to use the fact that, since $g(x)$ is differentiable, it is also continuous. In particular, we use the fact that since $g(x)$ is continuous, $\underset{h\rightarrow 0}{\text{lim}}g\left( {x + h} \right) = g(x).$
+Começamos supondo que $f(x)$ e $g(x)$ são funções diferenciáveis. Em um ponto-chave desta demonstração, precisamos usar o fato de que, como $g(x)$ é diferenciável, ela também é contínua. Em particular, usamos o fato de que, como $g(x)$ é contínua, $\underset{h\rightarrow 0}{\text{lim}}g\left( {x + h} \right) = g(x).$
 
-By applying the limit definition of the derivative to $j(x) = f(x)g(x),$ we obtain
+Aplicando a definição de derivada por limite a $j(x) = f(x)g(x),$ obtemos
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\frac{f\left( {x + h} \right)g\left( {x + h} \right) - f(x)g(x)}{h}.
 $$
 
-By adding and subtracting $f(x)g(x + h)$ in the numerator, we have
+Somando e subtraindo $f(x)g(x + h)$ no numerador, temos
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\frac{f\left( {x + h} \right)g\left( {x + h} \right) - f(x)g\left( {x + h} \right) + f(x)g\left( {x + h} \right) - f(x)g(x)}{h}.
 $$
 
-After breaking apart this quotient and applying the sum law for limits, the derivative becomes
+Depois de separar esse quociente e aplicar a lei da soma para limites, a derivada se torna
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\left( \frac{f\left( {x + h} \right)g\left( {x + h} \right) - f(x)g\left( {x + h} \right)}{h} \right) + \underset{h\rightarrow 0}{\text{lim}}\left( \frac{f(x)g\left( {x + h} \right) - f(x)g(x)}{h} \right).
 $$
 
-Rearranging, we obtain
+Reorganizando, obtemos
 
 $$
 j'(x) = \underset{h\rightarrow 0}{\text{lim}}\left( {\frac{f\left( {x + h} \right) - f(x)}{h} \cdot g(x + h)} \right) + \underset{h\rightarrow 0}{\text{lim}}\left( {\frac{g\left( {x + h} \right) - g(x)}{h} \cdot f(x)} \right).
 $$
 
-By using the continuity of $g(x),$ the definition of the derivatives of $f(x)$ and $g(x),$ and applying the limit laws, we arrive at the product rule,
+Usando a continuidade de $g(x),$ a definição das derivadas de $f(x)$ e $g(x),$ e aplicando as leis dos limites, chegamos à regra do produto,
 
 $$
 j'(x) = f'(x)g(x) + g'(x)f(x).
@@ -429,123 +429,123 @@ $$
 
 □
 
-### Example 3.23
+### Exemplo 3.23
 
-#### Applying the Product Rule to Functions at a Point
+#### Aplicando a Regra do Produto a Funções em um Ponto
 
-For $j(x) = f(x)g(x),$ use the product rule to find $j'(2)$ if $f(2) = 3,f'(2) = -4,g(2) = 1,$ and $g'(2) = 6.$
+Para $j(x) = f(x)g(x),$ use a regra do produto para encontrar $j'(2)$ se $f(2) = 3,f'(2) = -4,g(2) = 1,$ e $g'(2) = 6.$
 
-#### Solution
+#### Solução
 
-Since $j(x) = f(x)g(x),j'(x) = f'(x)g(x) + g'(x)f(x),$ and hence
+Como $j(x) = f(x)g(x),j'(x) = f'(x)g(x) + g'(x)f(x),$ e portanto
 
 $$
 j'(2) = f'(2)g(2) + g'(2)f(2) = (-4)(1) + (6)(3) = 14.
 $$
 
-### Example 3.24
+### Exemplo 3.24
 
-#### Applying the Product Rule to Binomials
+#### Aplicando a Regra do Produto a Binômios
 
-For $j(x) = (x^{2} + 2)(3x^{3} - 5x),$ find $j'(x)$ by applying the product rule. Check the result by first finding the product and then differentiating.
+Para $j(x) = (x^{2} + 2)(3x^{3} - 5x),$ encontre $j'(x)$ aplicando a regra do produto. Verifique o resultado encontrando primeiro o produto e depois diferenciando.
 
-#### Solution
+#### Solução
 
-If we set $f(x) = x^{2} + 2$ and $g(x) = 3x^{3} - 5x,$ then $f'(x) = 2x$ and $g'(x) = 9x^{2} - 5.$ Thus,
+Se definirmos $f(x) = x^{2} + 2$ e $g(x) = 3x^{3} - 5x,$ então $f'(x) = 2x$ e $g'(x) = 9x^{2} - 5.$ Assim,
 
 $$
 j'(x) = f'(x)g(x) + g'(x)f(x) = \left( {2x} \right)\left( {3x^{3} - 5x} \right) + (9x^{2} - 5)(x^{2} + 2).
 $$
 
-Simplifying, we have
+Simplificando, temos
 
 $$
 j'(x) = 15x^{4} + 3x^{2} - 10.
 $$
 
-To check, we see that $j(x) = 3x^{5} + x^{3} - 10x$ and, consequently, $j'(x) = 15x^{4} + 3x^{2} - 10.$
+Para verificar, vemos que $j(x) = 3x^{5} + x^{3} - 10x$ e, consequentemente, $j'(x) = 15x^{4} + 3x^{2} - 10.$
 
-### Checkpoint 3.16
+### Ponto de Verificação 3.16
 
-Use the product rule to obtain the derivative of $j(x) = 2x^{5}\left( {4x^{2} + x} \right).$
+Use a regra do produto para obter a derivada de $j(x) = 2x^{5}\left( {4x^{2} + x} \right).$
 
-### The Quotient Rule
+### A Regra do Quociente
 
-Having developed and practiced the product rule, we now consider differentiating quotients of functions. As we see in the following theorem, the derivative of the quotient is not the quotient of the derivatives; rather, it is the derivative of the function in the numerator times the function in the denominator minus the derivative of the function in the denominator times the function in the numerator, all divided by the square of the function in the denominator. In order to better grasp why we cannot simply take the quotient of the derivatives, keep in mind that
+Tendo desenvolvido e praticado a regra do produto, consideramos agora a diferenciação de quocientes de funções. Como vemos no teorema a seguir, a derivada do quociente não é o quociente das derivadas; em vez disso, é a derivada da função no numerador vezes a função no denominador menos a derivada da função no denominador vezes a função no numerador, tudo dividido pelo quadrado da função no denominador. Para compreender melhor por que não podemos simplesmente tomar o quociente das derivadas, lembre-se de que
 
 $$
-\frac{d}{dx}\left( x^{2} \right) = 2x,\text{not}\ \frac{\frac{d}{dx}\left( x^{3} \right)}{\frac{d}{dx}(x)} = \frac{3x^{2}}{1} = 3x^{2}.
+\frac{d}{dx}\left( x^{2} \right) = 2x,\text{não}\ \frac{\frac{d}{dx}\left( x^{3} \right)}{\frac{d}{dx}(x)} = \frac{3x^{2}}{1} = 3x^{2}.
 $$
 
-### Theorem 3.6
+### Teorema 3.6
 
-#### The Quotient Rule
+#### A Regra do Quociente
 
-Let $f(x)$ and $g(x)$ be differentiable functions. Then
+Sejam $f(x)$ e $g(x)$ funções diferenciáveis. Então
 
 $$
 \frac{d}{dx}\left( \frac{f(x)}{g(x)} \right) = \frac{\frac{d}{dx}(f(x)) \cdot g(x) - \frac{d}{dx}(g(x)) \cdot f(x)}{{(g(x))}^{2}}.
 $$
 
-That is,
+Isto é,
 
 $$
-\text{if}\ j(x) = \frac{f(x)}{g(x)},\text{then}\ j'(x) = \frac{f'(x)g(x) - g'(x)f(x)}{{(g(x))}^{2}}.
+\text{se}\ j(x) = \frac{f(x)}{g(x)},\text{então}\ j'(x) = \frac{f'(x)g(x) - g'(x)f(x)}{{(g(x))}^{2}}.
 $$
 
-The proof of the quotient rule is very similar to the proof of the product rule, so it is omitted here. Instead, we apply this new rule for finding derivatives in the next example.
+A demonstração da regra do quociente é muito semelhante à demonstração da regra do produto, por isso é omitida aqui. Em vez disso, aplicamos essa nova regra para encontrar derivadas no próximo exemplo.
 
-### Example 3.25
+### Exemplo 3.25
 
-#### Applying the Quotient Rule
+#### Aplicando a Regra do Quociente
 
-Use the quotient rule to find the derivative of $k(x) = \frac{5x^{2}}{4x + 3}.$
+Use a regra do quociente para encontrar a derivada de $k(x) = \frac{5x^{2}}{4x + 3}.$
 
-#### Solution
+#### Solução
 
-Let $f(x) = 5x^{2}$ and $g(x) = 4x + 3.$ Thus, $f'(x) = 10x$ and $g'(x) = 4.$ Substituting into the quotient rule, we have
+Sejam $f(x) = 5x^{2}$ e $g(x) = 4x + 3.$ Assim, $f'(x) = 10x$ e $g'(x) = 4.$ Substituindo na regra do quociente, temos
 
 $$
 k'(x) = \frac{f'(x)g(x) - g'(x)f(x)}{{(g(x))}^{2}} = \frac{10x\left( {4x + 3} \right) - 4(5x^{2})}{{(4x + 3)}^{2}}.
 $$
 
-Simplifying, we obtain
+Simplificando, obtemos
 
 $$
 k'(x) = \frac{20x^{2} + 30x}{{(4x + 3)}^{2}}.
 $$
 
-### Checkpoint 3.17
+### Ponto de Verificação 3.17
 
-Find the derivative of $h(x) = \frac{3x + 1}{4x - 3}.$
+Encontre a derivada de $h(x) = \frac{3x + 1}{4x - 3}.$
 
-It is now possible to use the quotient rule to extend the power rule to find derivatives of functions of the form $x^{k}$ where $k$ is a negative integer.
+Agora é possível usar a regra do quociente para estender a regra da potência e encontrar derivadas de funções da forma $x^{k}$ em que $k$ é um inteiro negativo.
 
-### Theorem 3.7
+### Teorema 3.7
 
-#### Extended Power Rule
+#### Regra da Potência Estendida
 
-If $k$ is a negative integer, then
+Se $k$ é um inteiro negativo, então
 
 $$
 \frac{d}{dx}\left( x^{k} \right) = kx^{k - 1}.
 $$
 
-#### Proof
+#### Demonstração
 
-If $k$ is a negative integer, we may set $n = \text{-}k,$ so that *n* is a positive integer with $k = \text{-}n.$ Since for each positive integer $n,x^{\text{-}n} = \frac{1}{x^{n}},$ we may now apply the quotient rule by setting $f(x) = 1$ and $g(x) = x^{n}.$ In this case, $f'(x) = 0$ and $g'(x) = nx^{n - 1}.$ Thus,
+Se $k$ é um inteiro negativo, podemos definir $n = \text{-}k,$ de modo que *n* é um inteiro positivo com $k = \text{-}n.$ Como, para cada inteiro positivo $n,x^{\text{-}n} = \frac{1}{x^{n}},$ podemos agora aplicar a regra do quociente definindo $f(x) = 1$ e $g(x) = x^{n}.$ Nesse caso, $f'(x) = 0$ e $g'(x) = nx^{n - 1}.$ Assim,
 
 $$
 \frac{d}{dx}\left( x^{\text{−}n} \right) = \frac{0\left( x^{n} \right) - 1\left( {nx^{n - 1}} \right)}{\left( x^{n} \right)^{2}}.
 $$
 
-Simplifying, we see that
+Simplificando, vemos que
 
 $$
 \frac{d}{dx}\left( x^{\text{−}n} \right) = \frac{\text{−}nx^{n - 1}}{x^{2n}} = \text{−}nx^{{({n - 1})} - 2n} = \text{−}nx^{\text{−}n - 1}.
 $$
 
-Finally, observe that since $k = \text{-}n,$ by substituting we have
+Finalmente, observe que, como $k = \text{-}n,$ substituindo temos
 
 $$
 \frac{d}{dx}\left( x^{k} \right) = kx^{k - 1}.
@@ -553,179 +553,179 @@ $$
 
 □
 
-### Example 3.26
+### Exemplo 3.26
 
-#### Using the Extended Power Rule
+#### Usando a Regra da Potência Estendida
 
-Find $\frac{d}{dx}\left( x^{-4} \right).$
+Encontre $\frac{d}{dx}\left( x^{-4} \right).$
 
-#### Solution
+#### Solução
 
-By applying the extended power rule with $k = -4,$ we obtain
+Aplicando a regra da potência estendida com $k = -4,$ obtemos
 
 $$
 \frac{d}{dx}\left( x^{-4} \right) = -4x^{-4 - 1} = -4x^{-5}.
 $$
 
-### Example 3.27
+### Exemplo 3.27
 
-#### Using the Extended Power Rule and the Constant Multiple Rule
+#### Usando a Regra da Potência Estendida e a Regra do Múltiplo Constante
 
-Use the extended power rule and the constant multiple rule to find the derivative of $f(x) = \frac{6}{x^{2}}.$
+Use a regra da potência estendida e a regra do múltiplo constante para encontrar a derivada de $f(x) = \frac{6}{x^{2}}.$
 
-#### Solution
+#### Solução
 
-It may seem tempting to use the quotient rule to find this derivative, and it would certainly not be incorrect to do so. However, it is far easier to differentiate this function by first rewriting it as $f(x) = 6x^{-2}.$
+Pode parecer tentador usar a regra do quociente para encontrar essa derivada, e certamente não seria incorreto fazê-lo. No entanto, é muito mais fácil diferenciar essa função reescrevendo-a primeiro como $f(x) = 6x^{-2}.$
 
 $$
 \begin{array}{clccl}
-{f'(x)} & {= \frac{d}{dx}\left( \frac{6}{x^{2}} \right) = \frac{d}{dx}\left( {6x^{-2}} \right)} & & & {\text{Rewrite}\ \frac{6}{x^{2}}\ \text{as}\ 6x^{-2}.} \\
- & {= 6\frac{d}{dx}(x^{-2})} & & & \text{Apply the constant multiple rule.} \\
- & {= 6(-2x^{-3})} & & & {\text{Use the extended power rule to differentiate}\ x^{-2}.} \\
- & {= -12x^{-3}} & & & \text{Simplify.}
+{f'(x)} & {= \frac{d}{dx}\left( \frac{6}{x^{2}} \right) = \frac{d}{dx}\left( {6x^{-2}} \right)} & & & {\text{Reescreva}\ \frac{6}{x^{2}}\ \text{como}\ 6x^{-2}.} \\
+ & {= 6\frac{d}{dx}(x^{-2})} & & & \text{Aplique a regra do múltiplo constante.} \\
+ & {= 6(-2x^{-3})} & & & {\text{Use a regra da potência estendida para diferenciar}\ x^{-2}.} \\
+ & {= -12x^{-3}} & & & \text{Simplifique.}
 \end{array}
 $$
 
-### Checkpoint 3.18
+### Ponto de Verificação 3.18
 
-Find the derivative of $g(x) = \frac{1}{x^{7}}$ using the extended power rule.
+Encontre a derivada de $g(x) = \frac{1}{x^{7}}$ usando a regra da potência estendida.
 
-### Combining Differentiation Rules
+### Combinando as Regras de Diferenciação
 
-As we have seen throughout the examples in this section, it seldom happens that we are called on to apply just one differentiation rule to find the derivative of a given function. At this point, by combining the differentiation rules, we may find the derivatives of any polynomial or rational function. Later on we will encounter more complex combinations of differentiation rules. A good rule of thumb to use when applying several rules is to apply the rules in reverse of the order in which we would evaluate the function.
+Como vimos ao longo dos exemplos desta seção, raramente somos chamados a aplicar apenas uma regra de diferenciação para encontrar a derivada de uma função dada. Neste ponto, combinando as regras de diferenciação, podemos encontrar as derivadas de qualquer polinômio ou função racional. Mais adiante encontraremos combinações mais complexas de regras de diferenciação. Uma boa regra prática a usar ao aplicar várias regras é aplicá-las na ordem inversa daquela em que avaliaríamos a função.
 
-### Example 3.28
+### Exemplo 3.28
 
-#### Combining Differentiation Rules
+#### Combinando Regras de Diferenciação
 
-For $k(x) = 3h(x) + x^{2}g(x),$ find $k'(x).$
+Para $k(x) = 3h(x) + x^{2}g(x),$ encontre $k'(x).$
 
-#### Solution
+#### Solução
 
-Finding this derivative requires the sum rule, the constant multiple rule, and the product rule.
+Encontrar essa derivada exige a regra da soma, a regra do múltiplo constante e a regra do produto.
 
 $$
 \begin{array}{clccc}
-{k'(x)} & {= \frac{d}{dx}\left( {3h(x) + x^{2}g(x)} \right) = \frac{d}{dx}\left( {3h(x)} \right) + \frac{d}{dx}\left( {x^{2}g(x)} \right)} & & & \text{Apply the sum rule.} \\
+{k'(x)} & {= \frac{d}{dx}\left( {3h(x) + x^{2}g(x)} \right) = \frac{d}{dx}\left( {3h(x)} \right) + \frac{d}{dx}\left( {x^{2}g(x)} \right)} & & & \text{Aplique a regra da soma.} \\
  & {= 3\frac{d}{dx}\left( {h(x)} \right) + \left( {\frac{d}{dx}\left( x^{2} \right)g(x) + \frac{d}{dx}\left( {g(x)} \right)x^{2}} \right)} & & & \begin{array}{l}
-\text{Apply the constant multiple rule to} \\
-{\text{differentiate}\ 3h(x)\ \text{and the product}} \\
-{\text{rule to differentiate}\ x^{2}g(x).}
+\text{Aplique a regra do múltiplo constante para} \\
+{\text{diferenciar}\ 3h(x)\ \text{e a regra do produto}} \\
+{\text{para diferenciar}\ x^{2}g(x).}
 \end{array} \\
  & {= 3h^{'}(x) + 2xg(x) + x^{2}g^{'}(x)} & & & 
 \end{array}
 $$
 
-### Example 3.29
+### Exemplo 3.29
 
-#### Extending the Product Rule
+#### Estendendo a Regra do Produto
 
-For $k(x) = f(x)g(x)h(x),$ express $k'(x)$ in terms of $f(x),g(x),h(x),$ and their derivatives.
+Para $k(x) = f(x)g(x)h(x),$ expresse $k'(x)$ em termos de $f(x),g(x),h(x),$ e de suas derivadas.
 
-#### Solution
+#### Solução
 
-We can think of the function $k(x)$ as the product of the function $f(x)g(x)$ and the function $h(x).$ That is, $k(x) = \left( {f(x)g(x)} \right) \cdot h(x).$ Thus,
+Podemos pensar na função $k(x)$ como o produto da função $f(x)g(x)$ e da função $h(x).$ Isto é, $k(x) = \left( {f(x)g(x)} \right) \cdot h(x).$ Assim,
 
 $$
 \begin{array}{clccl}
 {k'(x)} & {= \frac{d}{dx}\left( {f(x)g(x)} \right) \cdot h(x) + \frac{d}{dx}\left( {h(x)} \right) \cdot \left( {f(x)g(x)} \right)} & & & \begin{array}{l}
-\text{Apply the product rule to the product} \\
-{\text{of}\ f(x)g(x)\ \text{and}\ h(x).}
+\text{Aplique a regra do produto ao produto} \\
+{\text{de}\ f(x)g(x)\ \text{e}\ h(x).}
 \end{array} \\
- & {= \left( {f'(x)g(x) + g'(x)f{(x))}h} \right.(x) + h'(x)f(x)g(x)} & & & {\text{Apply the product rule to}\ f(x)g(x).} \\
- & {= f'(x)g(x)h(x) + f(x)g'(x)h(x) + f(x)g(x)h'\left( x\text{).} \right.} & & & \text{Simplify.}
+ & {= \left( {f'(x)g(x) + g'(x)f{(x))}h} \right.(x) + h'(x)f(x)g(x)} & & & {\text{Aplique a regra do produto a}\ f(x)g(x).} \\
+ & {= f'(x)g(x)h(x) + f(x)g'(x)h(x) + f(x)g(x)h'\left( x\text{).} \right.} & & & \text{Simplifique.}
 \end{array}
 $$
 
-### Example 3.30
+### Exemplo 3.30
 
-#### Combining the Quotient Rule and the Product Rule
+#### Combinando a Regra do Quociente e a Regra do Produto
 
-For $h(x) = \frac{2x^{3}k(x)}{3x + 2},$ find $h'(x).$
+Para $h(x) = \frac{2x^{3}k(x)}{3x + 2},$ encontre $h'(x).$
 
-#### Solution
+#### Solução
 
-This procedure is typical for finding the derivative of a rational function.
+Este procedimento é típico para encontrar a derivada de uma função racional.
 
 $$
 \begin{matrix}
-{h^{'}(x)} & {= \frac{\frac{d}{dx}\left( 2x^{3}k(x) \right) \cdot (3x + 2) - \frac{d}{dx}(3x + 2) \cdot \left( 2x^{3}k(x) \right)}{(3x + 2)^{2}}} & & & \text{Apply the quotient rule.} & \\
+{h^{'}(x)} & {= \frac{\frac{d}{dx}\left( 2x^{3}k(x) \right) \cdot (3x + 2) - \frac{d}{dx}(3x + 2) \cdot \left( 2x^{3}k(x) \right)}{(3x + 2)^{2}}} & & & \text{Aplique a regra do quociente.} & \\
  & {= \frac{\left( 6x^{2}k(x) + k^{'}(x) \cdot 2x^{3} \right)(3x + 2) - 3\left( 2x^{3}k(x) \right)}{(3x + 2)^{2}}} & & & \begin{array}{l}
-\text{Apply the product rule to find} \\
+\text{Aplique a regra do produto para encontrar} \\
 {\frac{d}{dx}\left( 2x^{3}k(x) \right).\ \text{Use}\ \frac{d}{dx}(3x + 2) = 3.}
 \end{array} & \\
- & {= \frac{-6x^{3}k(x) + 18x^{3}k(x) + 12x^{2}k(x) + 6x^{4}k^{'}(x) + 4x^{3}k^{'}(x)}{(3x + 2)^{2}}} & & & \text{Simplify.} & \\
+ & {= \frac{-6x^{3}k(x) + 18x^{3}k(x) + 12x^{2}k(x) + 6x^{4}k^{'}(x) + 4x^{3}k^{'}(x)}{(3x + 2)^{2}}} & & & \text{Simplifique.} & \\
  & {= \frac{12k(x)\left( {x^{3} + x^{2}} \right) + 2k'(x)\left( {3x^{4} + 2x^{3}} \right)}{\left( {3x + 2} \right)^{2}}} & & & & 
 \end{matrix}
 $$
 
-### Checkpoint 3.19
+### Ponto de Verificação 3.19
 
-Find $\frac{d}{dx}\left( {3f(x) - 2g(x)} \right).$
+Encontre $\frac{d}{dx}\left( {3f(x) - 2g(x)} \right).$
 
-### Example 3.31
+### Exemplo 3.31
 
-#### Determining Where a Function Has a Horizontal Tangent
+#### Determinando Onde uma Função Tem uma Reta Tangente Horizontal
 
-Determine the values of $x$ for which $f(x) = x^{3} - 7x^{2} + 8x + 1$ has a horizontal tangent line.
+Determine os valores de $x$ para os quais $f(x) = x^{3} - 7x^{2} + 8x + 1$ tem uma reta tangente horizontal.
 
-#### Solution
+#### Solução
 
-To find the values of $x$ for which $f(x)$ has a horizontal tangent line, we must solve $f'(x) = 0.$ Since
+Para encontrar os valores de $x$ para os quais $f(x)$ tem uma reta tangente horizontal, devemos resolver $f'(x) = 0.$ Como
 
 $$
 f'(x) = 3x^{2} - 14x + 8 = \left( {3x - 2} \right)\left( {x - 4} \right),
 $$
 
-we must solve $\left( {3x - 2} \right)\left( {x - 4} \right) = 0.$ Thus we see that the function has horizontal tangent lines at $x = \frac{2}{3}$ and $x = 4$ as shown in the following graph.
+devemos resolver $\left( {3x - 2} \right)\left( {x - 4} \right) = 0.$ Assim, vemos que a função tem retas tangentes horizontais em $x = \frac{2}{3}$ e $x = 4$ como mostra o gráfico a seguir.
 
-![This function has horizontal tangent lines at *x* = 2/3 and *x* = 4.](/diagrams/calculus/3.19.png)
+![Esta função tem retas tangentes horizontais em *x* = 2/3 e *x* = 4.](/diagrams/calculus/3.19.png)
 
-*Figure 3.19 This function has horizontal tangent lines at *x* = 2/3 and *x* = 4.*
+*Figura 3.19 Esta função tem retas tangentes horizontais em *x* = 2/3 e *x* = 4.*
 
-### Example 3.32
+### Exemplo 3.32
 
-#### Finding a Velocity
+#### Encontrando uma Velocidade
 
-The position of an object on a coordinate axis at time $t$ is given by $s(t) = \frac{t}{t^{2} + 1}.$ What is the initial velocity of the object?
+A posição de um objeto em um eixo coordenado no instante $t$ é dada por $s(t) = \frac{t}{t^{2} + 1}.$ Qual é a velocidade inicial do objeto?
 
-#### Solution
+#### Solução
 
-Since the initial velocity is $v(0) = s'(0),$ begin by finding $s'(t)$ by applying the quotient rule:
+Como a velocidade inicial é $v(0) = s'(0),$ comece encontrando $s'(t)$ aplicando a regra do quociente:
 
 $$
 s'(t) = \frac{1\left( {t^{2} + 1} \right) - 2t(t)}{\left( {t^{2} + 1} \right)^{2}} = \frac{1 - t^{2}}{\left( {t^{2} + 1} \right)^{2}}.
 $$
 
-After evaluating, we see that $v(0) = 1.$
+Após calcular, vemos que $v(0) = 1.$
 
-### Checkpoint 3.20
+### Ponto de Verificação 3.20
 
-Find the values of $x$ for which the graph of $f(x) = 4x^{2} - 3x + 2$ has a tangent line parallel to the line $y = 2x + 3.$
+Encontre os valores de $x$ para os quais o gráfico de $f(x) = 4x^{2} - 3x + 2$ tem uma reta tangente paralela à reta $y = 2x + 3.$
 
-### Student Project
+### Projeto do Estudante
 
-#### Formula One Grandstands
+#### Arquibancadas de Fórmula 1
 
-Formula One car races can be very exciting to watch and attract a lot of spectators. Formula One track designers have to ensure sufficient grandstand space is available around the track to accommodate these viewers. However, car racing can be dangerous, and safety considerations are paramount. The grandstands must be placed where spectators will not be in danger should a driver lose control of a car (Figure 3.20).
+As corridas de carros de Fórmula 1 podem ser muito emocionantes de assistir e atraem muitos espectadores. Os projetistas de pistas de Fórmula 1 precisam garantir que haja espaço suficiente para arquibancadas ao redor da pista para acomodar esses espectadores. No entanto, corridas de carros podem ser perigosas, e as considerações de segurança são fundamentais. As arquibancadas devem ser colocadas onde os espectadores não estarão em perigo caso um piloto perca o controle do carro (Figura 3.20).
 
-![The grandstand next to a straightaway of the Circuit de Barcelona-Catalunya race track, located where the spectators are not in danger.](/diagrams/calculus/3.20.png)
+![A arquibancada ao lado de uma reta do circuito de Barcelona-Catalunha, localizada onde os espectadores não estão em perigo.](/diagrams/calculus/3.20.png)
 
-*Figure 3.20 The grandstand next to a straightaway of the Circuit de Barcelona-Catalunya race track, located where the spectators are not in danger.*
+*Figura 3.20 A arquibancada ao lado de uma reta do circuito de Barcelona-Catalunha, localizada onde os espectadores não estão em perigo.*
 
 **********
 
-Safety is especially a concern on turns. If a driver does not slow down enough before entering the turn, the car may slide off the racetrack. Normally, this just results in a wider turn, which slows the driver down. But if the driver loses control completely, the car may fly off the track entirely, on a path tangent to the curve of the racetrack.
+A segurança é especialmente preocupante nas curvas. Se um piloto não reduzir a velocidade o suficiente antes de entrar na curva, o carro pode deslizar para fora da pista. Normalmente, isso resulta apenas em uma curva mais ampla, o que faz o piloto reduzir a velocidade. Mas se o piloto perder completamente o controle, o carro pode sair voando da pista, em uma trajetória tangente à curva da pista.
 
-Suppose you are designing a new Formula One track. One section of the track can be modeled by the function $f(x) = x^{3} + 3x^{2} + x$ (Figure 3.21). The current plan calls for grandstands to be built along the first straightaway and around a portion of the first curve. The plans call for the front corner of the grandstand to be located at the point $\left( {-1.9,2.8} \right).$ We want to determine whether this location puts the spectators in danger if a driver loses control of the car.
+Suponha que você esteja projetando uma nova pista de Fórmula 1. Uma seção da pista pode ser modelada pela função $f(x) = x^{3} + 3x^{2} + x$ (Figura 3.21). O plano atual prevê a construção de arquibancadas ao longo da primeira reta e em torno de uma parte da primeira curva. Os planos preveem que o canto frontal da arquibancada esteja localizado no ponto $\left( {-1.9,2.8} \right).$ Queremos determinar se essa localização coloca os espectadores em perigo caso um piloto perca o controle do carro.
 
-![(a) One section of the racetrack can be modeled by the function f(x) = x^3 + 3x^2 + x. (b) The front corner of the grandstand is located at (-1.9,2.8).](/diagrams/calculus/3.21.png)
+![(a) Uma seção da pista pode ser modelada pela função f(x) = x^3 + 3x^2 + x. (b) O canto frontal da arquibancada está localizado em (-1.9,2.8).](/diagrams/calculus/3.21.png)
 
-*Figure 3.21 (a) One section of the racetrack can be modeled by the function $f(x) = x^{3} + 3x^{2} + x.$ (b) The front corner of the grandstand is located at $\left( {-1.9,2.8} \right).$*
+*Figura 3.21 (a) Uma seção da pista pode ser modelada pela função $f(x) = x^{3} + 3x^{2} + x.$ (b) O canto frontal da arquibancada está localizado em $\left( {-1.9,2.8} \right).$*
 
-1.  Physicists have determined that drivers are most likely to lose control of their cars as they are coming into a turn, at the point where the slope of the tangent line is 1. Find the $\left( {x,y} \right)$ coordinates of this point near the turn.
-2.  Find an equation of the tangent line to the curve at this point.
-3.  To determine whether the spectators are in danger in this scenario, find the *x*-coordinate of the point where the tangent line crosses the line $y = 2.8.$ Is this point safely to the right of the grandstand? Or are the spectators in danger?
-4.  What if a driver loses control earlier than the physicists project? Suppose a driver loses control at the point $\left( {-2.5,0.625} \right).$ What is the slope of the tangent line at this point?
-5.  If a driver loses control as described in part 4, are the spectators safe?
-6.  Should you proceed with the current design for the grandstand, or should the grandstands be moved?
+1.  Físicos determinaram que os pilotos têm maior probabilidade de perder o controle de seus carros ao se aproximarem de uma curva, no ponto em que o coeficiente angular da reta tangente é 1. Encontre as coordenadas $\left( {x,y} \right)$ desse ponto próximo à curva.
+2.  Encontre uma equação da reta tangente à curva nesse ponto.
+3.  Para determinar se os espectadores estão em perigo nesse cenário, encontre a coordenada *x* do ponto em que a reta tangente cruza a reta $y = 2.8.$ Esse ponto está seguramente à direita da arquibancada? Ou os espectadores estão em perigo?
+4.  E se um piloto perder o controle antes do que os físicos projetam? Suponha que um piloto perca o controle no ponto $\left( {-2.5,0.625} \right).$ Qual é o coeficiente angular da reta tangente nesse ponto?
+5.  Se um piloto perder o controle como descrito no item 4, os espectadores estão seguros?
+6.  Você deve prosseguir com o projeto atual da arquibancada, ou as arquibancadas devem ser movidas?

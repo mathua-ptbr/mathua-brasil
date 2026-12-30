@@ -1,29 +1,29 @@
 [
   {
-    "label": "The dimension bound",
-    "section": "The dimension bound",
+    "label": "O limite de dimensão",
+    "section": "A limitação de dimensão",
     "subgoals": [
-      "Subtract one from the source dimension",
-      "Check a real-valued function on a surface",
-      "Check a map between surfaces"
+      "Subtraia um da dimensão do domínio",
+      "Verifique uma função a valores reais em uma superfície",
+      "Verifique uma aplicação entre superfícies"
     ]
   },
   {
-    "label": "Codimension",
-    "section": "Codimension",
+    "label": "Codimensão",
+    "section": "Codimensão",
     "subgoals": [
-      "Compute the codimension",
-      "Compare source and target",
-      "Check a curve in the plane"
+      "Calcule a codimensão",
+      "Compare o domínio e o contradomínio",
+      "Verifique uma curva no plano"
     ]
   },
   {
-    "label": "Measure zero",
-    "section": "Measure zero",
+    "label": "Medida nula",
+    "section": "Medida nula",
     "subgoals": [
-      "State the measure",
-      "Count regular values",
-      "Apply it to a height function"
+      "Enuncie a medida",
+      "Conte os valores regulares",
+      "Aplique-a a uma função altura"
     ]
   }
 ]

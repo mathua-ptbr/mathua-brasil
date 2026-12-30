@@ -1,29 +1,29 @@
 [
   {
-    "label": "Enclosed current and Amperian line integral",
-    "section": "Enclosed current and Amperian line integral",
+    "label": "Corrente encerrada e integral de linha amperiana",
+    "section": "Corrente enlaçada e integral de linha amperiana",
     "subgoals": [
-      "Sum signed currents piercing an Amperian loop using the right-hand traversal rule",
-      "Compute magnetic circulation mu_0 I_enc independent of external currents",
-      "Identify symmetries that allow pulling B out of the closed line integral"
+      "Somar as correntes com sinal que atravessam uma curva amperiana usando a regra de percurso da mão direita",
+      "Calcular a circulação magnética mu_0 I_enc independente das correntes externas",
+      "Identificar simetrias que permitem retirar B da integral de linha fechada"
     ]
   },
   {
-    "label": "Magnetic field inside a uniform current-carrying wire",
-    "section": "Magnetic field inside a uniform current-carrying wire",
+    "label": "Campo magnético no interior de um fio condutor uniforme percorrido por corrente",
+    "section": "Campo magnético no interior de um fio uniforme percorrido por corrente",
     "subgoals": [
-      "Calculate enclosed current I(r^2/R^2) inside a cylindrical conductor",
-      "Evaluate linear interior field growth B(r) = mu_0 I r / (2 pi R^2)",
-      "Verify continuous matching between interior and exterior magnetic fields at r = R"
+      "Calcular a corrente encerrada I(r^2/R^2) no interior de um condutor cilíndrico",
+      "Calcular o crescimento linear do campo no interior B(r) = mu_0 I r / (2 pi R^2)",
+      "Verificar a continuidade entre os campos magnéticos interior e exterior em r = R"
     ]
   },
   {
-    "label": "Magnetic field inside an ideal solenoid and toroid",
-    "section": "Magnetic field inside an ideal solenoid and toroid",
+    "label": "Campo magnético no interior de um solenoide ideal e de um toroide",
+    "section": "Campo magnético no interior de um solenoide ideal e de um toroide",
     "subgoals": [
-      "Compute uniform solenoid field B = mu_0 n I from turn density n = N/L",
-      "Evaluate radially varying toroidal field B(r) = mu_0 N I / (2 pi r)",
-      "Check field reduction to half strength at the open ends of a long solenoid"
+      "Calcular o campo uniforme do solenoide B = mu_0 n I a partir da densidade de espiras n = N/L",
+      "Calcular o campo toroidal com variação radial B(r) = mu_0 N I / (2 pi r)",
+      "Verificar a redução do campo à metade nas extremidades abertas de um solenoide longo"
     ]
   }
 ]

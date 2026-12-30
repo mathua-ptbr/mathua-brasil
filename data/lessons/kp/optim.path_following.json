@@ -1,29 +1,29 @@
 [
   {
-    "label": "The neighbourhood",
-    "section": "The neighbourhood",
+    "label": "A vizinhança",
+    "section": "A vizinhança",
     "subgoals": [
-      "Compute a lower product bound",
-      "Compute an upper product bound",
-      "Measure the width of the band"
+      "Calcular um limite inferior do produto",
+      "Calcular um limite superior do produto",
+      "Medir a largura da faixa"
     ]
   },
   {
-    "label": "The damped step",
-    "section": "The damped step",
+    "label": "O passo amortecido",
+    "section": "O passo amortecido",
     "subgoals": [
-      "Compare a product with the bound",
-      "Choose the damping factor",
-      "Keep slacks positive"
+      "Comparar um produto com o limite",
+      "Escolher o fator de amortecimento",
+      "Manter as folgas positivas"
     ]
   },
   {
-    "label": "The reduction",
-    "section": "The reduction",
+    "label": "A redução",
+    "section": "A redução",
     "subgoals": [
-      "Apply the reduction factor",
-      "Predict the remaining gap",
-      "Count the iterations"
+      "Aplicar o fator de redução",
+      "Prever a lacuna restante",
+      "Contar as iterações"
     ]
   }
 ]

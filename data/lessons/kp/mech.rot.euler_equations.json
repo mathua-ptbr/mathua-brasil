@@ -1,29 +1,29 @@
 [
   {
-    "label": "Torque-free precession of a symmetric top",
-    "section": "Torque-free precession of a symmetric top",
+    "label": "Precessão livre de torque de um pião simétrico",
+    "section": "Precessão livre de torque de um pião simétrico",
     "subgoals": [
-      "Compute body-frame precession frequency Omega_p = ((I_3 - I_1)/I_1) omega_3 for a symmetric top",
-      "Verify that omega_3 stays constant during torque-free motion when I_1 = I_2",
-      "Compute precession period T_p = 2 pi / |Omega_p| from principal inertia ratio and spin rate"
+      "Calcular a frequência de precessão no referencial do corpo Omega_p = ((I_3 - I_1)/I_1) omega_3 para um pião simétrico",
+      "Verificar que omega_3 permanece constante durante o movimento livre de torque quando I_1 = I_2",
+      "Calcular o período de precessão T_p = 2 pi / |Omega_p| a partir da razão dos momentos principais de inércia e da taxa de rotação"
     ]
   },
   {
-    "label": "Intermediate-axis instability (tennis-racket theorem)",
-    "section": "Intermediate-axis instability (tennis-racket theorem)",
+    "label": "Instabilidade do eixo intermediário (teorema da raquete de tênis)",
+    "section": "Instabilidade do eixo intermediário (teorema da raquete de tênis)",
     "subgoals": [
-      "Evaluate torque-free angular acceleration components from Euler's equations at a given omega",
-      "Compute the small-perturbation frequency or exponential growth rate around a principal axis",
-      "Identify the stable smallest and largest axes versus the unstable intermediate principal axis"
+      "Calcular as componentes da aceleração angular livre de torque a partir das equações de Euler para um dado omega",
+      "Calcular a frequência de pequenas perturbações ou a taxa de crescimento exponencial em torno de um eixo principal",
+      "Identificar os eixos estáveis menor e maior em contraste com o eixo principal intermediário instável"
     ]
   },
   {
-    "label": "Dynamic bearing torque for forced off-axis spin",
-    "section": "Dynamic bearing torque for forced off-axis spin",
+    "label": "Torque dinâmico no mancal para rotação forçada fora do eixo",
+    "section": "Torque dinâmico em mancais para giro forçado fora dos eixos",
     "subgoals": [
-      "Compute steady external torque components tau_k = -(I_j - I_i) omega_i omega_j at constant omega",
-      "Verify conservation of both K = 1/2 sum I_k omega_k^2 and L^2 = sum I_k^2 omega_k^2 when tau = 0",
-      "Identify why dynamic balancing eliminates off-axis bearing torques"
+      "Calcular as componentes do torque externo estacionário tau_k = -(I_j - I_i) omega_i omega_j com omega constante",
+      "Verificar a conservação tanto de K = 1/2 sum I_k omega_k^2 quanto de L^2 = sum I_k^2 omega_k^2 quando tau = 0",
+      "Identificar por que o balanceamento dinâmico elimina os torques no mancal fora do eixo"
     ]
   }
 ]

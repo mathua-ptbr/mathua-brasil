@@ -1,21 +1,21 @@
-# Flat modules
+# Módulos planos
 
-A module is flat when tensoring with it preserves injective maps. Flatness is the module-level form of having no torsion obstructions.
+Um módulo é plano quando o produto tensorial com ele preserva aplicações injetoras. A planicidade é a forma, no nível dos módulos, de não haver obstruções de torção.
 
-## Definition
+## Definição
 
-An exact sequence stays exact after tensoring with a flat module, for every choice of the other module.
+Uma sequência exata permanece exata após o produto tensorial com um módulo plano, para toda escolha do outro módulo.
 
-## Examples
+## Exemplos
 
-Projective modules are flat, \(\mathbb{Q}\) is flat over \(\mathbb{Z}\), and \(\mathbb{Z}/n\) is flat only when \(n=1\).
+Módulos projetivos são planos, \(\mathbb{Q}\) é plano sobre \(\mathbb{Z}\), e \(\mathbb{Z}/n\) é plano somente quando \(n=1\).
 
-## Local test
+## Teste local
 
-A module is flat exactly when its localisations at maximal ideals are flat.
+Um módulo é plano exatamente quando suas localizações em ideais maximais são planas.
 
-To check your understanding, tensor a sequence, test the rationals and localise at maximals.
+Para verificar seu entendimento, faça o produto tensorial de uma sequência, teste os racionais e localize nos maximais.
 
-Flatness is tested by tensoring short exact sequences.
+A planicidade é testada fazendo o produto tensorial de sequências exatas curtas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

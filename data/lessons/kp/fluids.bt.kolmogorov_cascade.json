@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kolmogorov dissipation scales",
-    "section": "Kolmogorov dissipation scales",
+    "label": "Escalas de dissipação de Kolmogorov",
+    "section": "Escalas de dissipação de Kolmogorov",
     "subgoals": [
-      "Derive Kolmogorov length, time and velocity scales from dimensional analysis",
-      "Compute dissipation length from kinematic viscosity and dissipation rate",
-      "Explain why the dissipation-scale Reynolds number is order one"
+      "Deduzir as escalas de comprimento, tempo e velocidade de Kolmogorov a partir da análise dimensional",
+      "Calcular o comprimento de dissipação a partir da viscosidade cinemática e da taxa de dissipação",
+      "Explicar por que o número de Reynolds na escala de dissipação é da ordem de um"
     ]
   },
   {
-    "label": "Kolmogorov energy spectrum in the inertial range",
-    "section": "Kolmogorov energy spectrum in the inertial range",
+    "label": "Espectro de energia de Kolmogorov na faixa inercial",
+    "section": "Espectro de energia de Kolmogorov na faixa inercial",
     "subgoals": [
-      "Derive the five-thirds energy spectrum from inertial-range scaling",
-      "Compute E(k) from dissipation rate and wavenumber",
-      "Identify the inertial and dissipation ranges on a log-log spectrum"
+      "Deduzir o espectro de energia dos cinco terços a partir do escalonamento da faixa inercial",
+      "Calcular E(k) a partir da taxa de dissipação e do número de onda",
+      "Identificar as faixas inercial e de dissipação em um espectro log-log"
     ]
   },
   {
-    "label": "Kolmogorov velocity and time scales",
-    "section": "Kolmogorov velocity and time scales",
+    "label": "Escalas de velocidade e de tempo de Kolmogorov",
+    "section": "Escalas de velocidade e tempo de Kolmogorov",
     "subgoals": [
-      "Compute Kolmogorov velocity and time scales from viscosity and dissipation",
-      "Relate separation of large and small scales to Reynolds number",
-      "Explain why direct numerical simulation of high-Reynolds turbulence is costly"
+      "Calcular as escalas de velocidade e de tempo de Kolmogorov a partir da viscosidade e da dissipação",
+      "Relacionar a separação entre escalas grandes e pequenas ao número de Reynolds",
+      "Explicar por que a simulação numérica direta de turbulência com alto número de Reynolds é custosa"
     ]
   }
 ]

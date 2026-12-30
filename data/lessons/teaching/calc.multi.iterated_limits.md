@@ -1,15 +1,15 @@
-# Iterated Limits
+# Limites Iterados
 
-**Iterated limits:** the limits taken by holding one variable fixed and then letting the other move; they can disagree with each other and with the double limit.
+**Limites iterados:** os limites tomados fixando-se uma variável e depois deixando a outra variar; eles podem discordar entre si e discordar do limite duplo.
 
-## Two ways to take a limit
+## Duas maneiras de tomar um limite
 
-A function of two variables has three limits of interest at a point: the double limit, where both variables approach together, and the two iterated limits, where one variable is fixed and the other moves first and then the first moves. Each is a genuine limit, and they need not agree. The double limit is the strongest: it controls the function along every path to the point, so if it exists it forces both iterated limits to exist and to equal it.
+Uma função de duas variáveis tem três limites de interesse em um ponto: o limite duplo, em que ambas as variáveis se aproximam juntas, e os dois limites iterados, em que uma variável é fixada e a outra varia primeiro e depois a primeira varia. Cada um é um limite legítimo, e eles não precisam coincidir. O limite duplo é o mais forte: ele controla a função ao longo de todos os caminhos até o ponto, de modo que, se existir, força ambos os limites iterados a existir e a serem iguais a ele.
 
-## The classic counterexample
+## O contraexemplo clássico
 
-The function that is the product of the two variables divided by the sum of their squares shows the gap. Along either axis the quotient is zero, so both iterated limits are zero and they agree with each other. Along the diagonal the quotient is one half, so different paths to the origin give different limits and the double limit does not exist. Agreement of the iterated limits is therefore not enough to conclude that the double limit exists, which is the trap this example exposes.
+A função que é o produto das duas variáveis dividido pela soma de seus quadrados mostra a diferença. Ao longo de qualquer eixo o quociente é zero, então ambos os limites iterados são zero e coincidem entre si. Ao longo da diagonal o quociente é um meio, então caminhos diferentes até a origem dão limites diferentes e o limite duplo não existe. A coincidência dos limites iterados, portanto, não é suficiente para concluir que o limite duplo existe, que é a armadilha que este exemplo expõe.
 
-## The order of integration
+## A ordem de integração
 
-The same issue explains why changing the order of integration in an improper double integral can change the answer. Fubini's theorem says that for a nonnegative integrand, or for an absolutely integrable one, the order does not matter, so when the two iterated integrals disagree the integrand must not be absolutely integrable. The iterated limits and the iterated integrals raise the same question, and the answer in both cases is that the strong condition buys the right to rearrange.
+O mesmo problema explica por que mudar a ordem de integração em uma integral dupla imprópria pode mudar a resposta. O teorema de Fubini diz que, para um integrando não negativo, ou para um absolutamente integrável, a ordem não importa, então, quando as duas integrais iteradas discordam, o integrando não deve ser absolutamente integrável. Os limites iterados e as integrais iteradas levantam a mesma questão, e a resposta em ambos os casos é que a condição forte compra o direito de rearranjar.

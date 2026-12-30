@@ -1,45 +1,45 @@
-# Quadtrees and octrees for spatial subdivision
+# Quadtrees e octrees para subdivisão espacial
 
-Recursively subdividing 2D squares into four quadrants or 3D cubes into eight octants adapts spatial resolution to clustered geometry. This lesson develops Quadtrees and octrees for spatial subdivision by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Subdividir recursivamente quadrados 2D em quatro quadrantes ou cubos 3D em oito octantes adapta a resolução espacial à geometria agrupada. Esta aula desenvolve quadtrees e octrees para subdivisão espacial fixando as definições, com foco nas equações que regem o processo e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Quadtrees and octrees for spatial subdivision: definitions and notation
+## Quadtrees e octrees para subdivisão espacial: definições e notação
 
-Recursively subdividing 2D squares into four quadrants or 3D cubes into eight octants adapts spatial resolution to clustered geometry. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Subdividir recursivamente quadrados 2D em quatro quadrantes ou cubos 3D em oito octantes adapta a resolução espacial à geometria agrupada. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Quadtrees and octrees for spatial subdivision: core result
+## Quadtrees e octrees para subdivisão espacial: resultado central
 
-The central claim for Quadtrees and octrees for spatial subdivision is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Recursively subdividing 2D squares into four quadrants or 3D cubes into eight octants adapts spatial resolution to clustered geometry. The derivation below records the structural reason this works.
+A afirmação central sobre quadtrees e octrees para subdivisão espacial é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Subdividir recursivamente quadrados 2D em quatro quadrantes ou cubos 3D em oito octantes adapta a resolução espacial à geometria agrupada. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Quadtrees and octrees for spatial subdivision: worked patterns
+## Quadtrees e octrees para subdivisão espacial: padrões resolvidos
 
-Practice for Quadtrees and octrees for spatial subdivision varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de quadtrees e octrees para subdivisão espacial varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Quadtrees and octrees for spatial subdivision: Recursively subdividing 2D squares into four quadrants or 3D cubes into eight octants adapts spatial resolution to clustered geometry.
+Quadtrees e octrees para subdivisão espacial: subdividir recursivamente quadrados 2D em quatro quadrantes ou cubos 3D em oito octantes adapta a resolução espacial à geometria agrupada.
 
-## Theorem
+## Teorema
 
-Under the definitions of Quadtrees and octrees for spatial subdivision, every finite instance satisfies the characterization summarized here: Recursively subdividing 2D squares into four quadrants or 3D cubes into eight octants adapts spatial resolution to clustered geometry.
+Sob as definições de quadtrees e octrees para subdivisão espacial, toda instância finita satisfaz a caracterização aqui resumida: subdividir recursivamente quadrados 2D em quatro quadrantes ou cubos 3D em oito octantes adapta a resolução espacial à geometria agrupada.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite encoding for Quadtrees and octrees for spatial subdivision uses words of length 5 over an alphabet of 5 symbols. How many words are possible?
+Uma codificação finita para quadtrees e octrees para subdivisão espacial usa palavras de comprimento 5 sobre um alfabeto de 5 símbolos. Quantas palavras são possíveis?
 
-The answer is **3125**. Each of the 5 positions has 5 choices, giving 5 to the 5 = 3125 words.
+A resposta é **3125**. Cada uma das 5 posições tem 5 escolhas, o que dá 5 elevado a 5 = 3125 palavras.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Quadtrees and octrees for spatial subdivision drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de quadtrees e octrees para subdivisão espacial remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Quadtrees and octrees for spatial subdivision is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em quadtrees e octrees para subdivisão espacial é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on k-d trees for multidimensional point search.
+Esta aula se baseia em árvores k-d para busca multidimensional de pontos.

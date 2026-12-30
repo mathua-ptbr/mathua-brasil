@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ratio test",
-    "section": "The ratio test",
+    "label": "O teste da razão",
+    "section": "O teste da razão",
     "subgoals": [
-      "Compute the ratio",
-      "Accept or reject",
-      "Compare with a threshold"
+      "Calcular a razão",
+      "Aceitar ou rejeitar",
+      "Comparar com um limiar"
     ]
   },
   {
-    "label": "The radius",
-    "section": "The radius",
+    "label": "O raio",
+    "section": "O raio",
     "subgoals": [
-      "Shrink the radius",
-      "Grow the radius",
-      "Track model quality"
+      "Reduzir o raio",
+      "Aumentar o raio",
+      "Acompanhar a qualidade do modelo"
     ]
   },
   {
-    "label": "Global convergence",
-    "section": "Global convergence",
+    "label": "Convergência global",
+    "section": "Convergência global",
     "subgoals": [
-      "Argue by contradiction",
-      "Use a small radius",
-      "Force the gradient to zero"
+      "Argumentar por contradição",
+      "Usar um raio pequeno",
+      "Forçar o gradiente a se anular"
     ]
   }
 ]

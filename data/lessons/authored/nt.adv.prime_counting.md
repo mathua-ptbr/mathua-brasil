@@ -1,19 +1,19 @@
-# The prime-counting function
+# A função de contagem de primos
 
-The prime-counting function pi of x counts the primes at most x. It turns questions about individual primes into questions about a sequence of counts.
+A função de contagem de primos pi de x conta os primos até x. Ela transforma perguntas sobre primos individuais em perguntas sobre uma sequência de contagens.
 
-## The counting function
+## A função de contagem
 
-pi of x is the number of primes p with p at most x. For small x it is found by listing the primes. Its growth is the subject of the prime number theorem.
+pi de x é o número de primos p com p até x. Para x pequeno, ela é encontrada listando os primos. Seu crescimento é o objeto do teorema dos números primos.
 
-## The nth prime
+## O n-ésimo primo
 
-The inverse view asks for the nth prime. Listing primes in order and taking the nth entry answers it for small n. The nth prime grows roughly like n log n.
+A visão inversa pergunta pelo n-ésimo primo. Listar os primos em ordem e tomar a n-ésima entrada responde a isso para n pequeno. O n-ésimo primo cresce aproximadamente como n log n.
 
-## Intervals
+## Intervalos
 
-The number of primes between a and b is pi of b minus pi of a minus 1, or a direct count in the inclusive interval. Interval questions test the definition rather than a formula.
+O número de primos entre a e b é pi de b menos pi de a menos 1, ou uma contagem direta no intervalo fechado. Perguntas sobre intervalos testam a definição, e não uma fórmula.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

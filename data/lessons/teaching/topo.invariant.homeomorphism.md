@@ -1,17 +1,17 @@
-# Homeomorphisms
+# Homeomorfismos
 
-**Homeomorphism:** A homeomorphism is a bijection $f: X \to Y$ that is continuous and whose inverse is continuous. When one exists, $X$ and $Y$ are topologically the same: they have the same open sets up to renaming the points.
+**Homeomorfismo:** Um homeomorfismo é uma bijeção $f: X \to Y$ que é contínua e cuja inversa é contínua. Quando existe um, $X$ e $Y$ são topologicamente iguais: eles têm os mesmos conjuntos abertos a menos da renomeação dos pontos.
 
-## Same shape, different metric
+## Mesma forma, métrica diferente
 
-Distance is not part of the topology. Stretching or bending a space without tearing or gluing gives a homeomorphism, even though distances change. A square and a circle are homeomorphic, and so are the open interval $(0,1)$ and the whole real line.
+A distância não faz parte da topologia. Esticar ou dobrar um espaço sem rasgar ou colar dá um homeomorfismo, ainda que as distâncias mudem. Um quadrado e um círculo são homeomorfos, e o mesmo vale para o intervalo aberto $(0,1)$ e toda a reta real.
 
-## Worked: the open interval is the line
+## Resolvido: o intervalo aberto é a reta
 
-1. Define $f(x) = \tan(\pi(x - 1/2))$ on $(0, 1)$.
-2. As $x$ runs from 0 to 1, the angle runs from $-\pi/2$ to $\pi/2$, and the tangent runs over all of $\mathbb{R}$.
-3. The inverse is $\arctan$, which is continuous, so $f$ is a homeomorphism.
+1. Defina $f(x) = \tan(\pi(x - 1/2))$ em $(0, 1)$.
+2. Quando $x$ percorre de 0 a 1, o ângulo percorre de $-\pi/2$ a $\pi/2$, e a tangente percorre todo o $\mathbb{R}$.
+3. A inversa é $\arctan$, que é contínua, logo $f$ é um homeomorfismo.
 
-## Topological invariants
+## Invariantes topológicos
 
-A property preserved by every homeomorphism is a topological invariant. Connectedness, compactness, Hausdorffness and the number of connected components are invariants; boundedness, diameter and the particular metric are not. Invariants are how one proves two spaces are not homeomorphic: find a property one has and the other lacks.
+Uma propriedade preservada por todo homeomorfismo é um invariante topológico. Conexidade, compacidade, a propriedade de Hausdorff e o número de componentes conexas são invariantes; limitação, diâmetro e a métrica particular não são. Os invariantes são como se prova que dois espaços não são homeomorfos: encontre uma propriedade que um tem e o outro não tem.

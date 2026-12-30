@@ -1,29 +1,29 @@
 [
   {
-    "label": "Strictly dominant strategies",
-    "section": "Strictly dominant strategies",
+    "label": "Estratégias estritamente dominantes",
+    "section": "Estratégias estritamente dominantes",
     "subgoals": [
-      "Check strict dominance column by column",
-      "Find the threshold payoff for one strategy to dominate another",
-      "Explain why a strictly dominant strategy is a best response to every belief"
+      "Verificar a dominância estrita coluna por coluna",
+      "Encontrar o pagamento limiar para que uma estratégia domine outra",
+      "Explicar por que uma estratégia estritamente dominante é a melhor resposta a qualquer crença"
     ]
   },
   {
-    "label": "Elimination of strictly dominated strategies",
-    "section": "Elimination of strictly dominated strategies",
+    "label": "Eliminação de estratégias estritamente dominadas",
+    "section": "Eliminação de estratégias estritamente dominadas",
     "subgoals": [
-      "Delete strictly dominated rows and columns from a matrix",
-      "Count surviving profiles after elimination rounds",
-      "Use order independence of strict dominance deletion"
+      "Excluir linhas e colunas estritamente dominadas de uma matriz",
+      "Contar os perfis sobreviventes após as rodadas de eliminação",
+      "Usar a independência de ordem na eliminação por dominância estrita"
     ]
   },
   {
-    "label": "Dominant-strategy equilibria and payoff gaps",
-    "section": "Dominant-strategy equilibria and payoff gaps",
+    "label": "Equilíbrios em estratégias dominantes e diferenças de pagamento",
+    "section": "Equilíbrios em estratégias dominantes e diferenças de pagamento",
     "subgoals": [
-      "Compute payoffs of a dominating strategy from payoff gaps",
-      "Distinguish a dominant-strategy equilibrium from a Nash equilibrium",
-      "Verify that a dominant-strategy equilibrium is unique"
+      "Calcular os pagamentos de uma estratégia dominante a partir das diferenças de pagamento",
+      "Distinguir um equilíbrio em estratégias dominantes de um equilíbrio de Nash",
+      "Verificar que um equilíbrio em estratégias dominantes é único"
     ]
   }
 ]

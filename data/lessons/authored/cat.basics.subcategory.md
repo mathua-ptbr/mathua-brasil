@@ -1,41 +1,41 @@
-# Subcategories and full subcategories
+# Subcategorias e subcategorias plenas
 
-A subcategory selects some objects and some of their morphisms while keeping identities and composition closed. A full subcategory keeps every morphism between the chosen objects, so it is determined entirely by a choice of objects. This lesson gives the closure conditions, counts full subcategories of finite categories and records how morphisms are counted inside them.
+Uma subcategoria seleciona alguns objetos e alguns de seus morfismos, mantendo identidades e composição fechadas. Uma subcategoria plena mantém todos os morfismos entre os objetos escolhidos, de modo que é determinada inteiramente por uma escolha de objetos. Esta lição apresenta as condições de fechamento, conta subcategorias plenas de categorias finitas e registra como os morfismos são contados dentro delas.
 
-## Definition and notation
+## Definição e notação
 
-A **subcategory** $\mathcal{D}$ of a category $\mathcal{C}$ consists of a collection of objects of $\mathcal{C}$ and, for each pair of chosen objects, a subset $\operatorname{Hom}_{\mathcal{D}}(x,y)\subseteq\operatorname{Hom}_{\mathcal{C}}(x,y)$ such that every identity $1_x$ of a chosen object belongs to $\operatorname{Hom}_{\mathcal{D}}(x,x)$ and the composite in $\mathcal{C}$ of two morphisms in $\mathcal{D}$ again belongs to $\mathcal{D}$. The subcategory is **full** when $\operatorname{Hom}_{\mathcal{D}}(x,y)=\operatorname{Hom}_{\mathcal{C}}(x,y)$ for all chosen objects $x,y$.
+Uma **subcategoria** $\mathcal{D}$ de uma categoria $\mathcal{C}$ consiste em uma coleção de objetos de $\mathcal{C}$ e, para cada par de objetos escolhidos, um subconjunto $\operatorname{Hom}_{\mathcal{D}}(x,y)\subseteq\operatorname{Hom}_{\mathcal{C}}(x,y)$ tal que toda identidade $1_x$ de um objeto escolhido pertence a $\operatorname{Hom}_{\mathcal{D}}(x,x)$ e o composto em $\mathcal{C}$ de dois morfismos em $\mathcal{D}$ também pertence a $\mathcal{D}$. A subcategoria é **plena** quando $\operatorname{Hom}_{\mathcal{D}}(x,y)=\operatorname{Hom}_{\mathcal{C}}(x,y)$ para todos os objetos escolhidos $x,y$.
 
-## Subcategories and closure under composition
+## Subcategorias e fechamento sob composição
 
-A subcategory must contain the identity of each of its objects and must be closed under composition whenever the composites exist in the ambient category. Merely taking a subset of the objects and a subset of the arrows is not enough. For a discrete category, whose only morphisms are identities, every subcategory determined by a subset of objects is automatically full and closed, so there are $2^n$ full subcategories on $n$ objects.
+Uma subcategoria deve conter a identidade de cada um de seus objetos e deve ser fechada sob composição sempre que os compostos existirem na categoria ambiente. Tomar meramente um subconjunto dos objetos e um subconjunto das flechas não é suficiente. Para uma categoria discreta, cujos únicos morfismos são identidades, toda subcategoria determinada por um subconjunto de objetos é automaticamente plena e fechada, de modo que há $2^n$ subcategorias plenas sobre $n$ objetos.
 
-## Full subcategories on subsets of objects
+## Subcategorias plenas sobre subconjuntos de objetos
 
-A full subcategory is determined by its object set: once the objects are chosen, all ambient morphisms between them must be retained. In a discrete category with $n$ objects, full subcategories with exactly $r$ objects are in bijection with $r$-element subsets of the $n$ objects and number $\binom{n}{r}$. The total number over all $r$ is $2^n$ by the binomial theorem.
+Uma subcategoria plena é determinada por seu conjunto de objetos: uma vez escolhidos os objetos, todos os morfismos ambientes entre eles devem ser mantidos. Em uma categoria discreta com $n$ objetos, as subcategorias plenas com exatamente $r$ objetos estão em bijeção com os subconjuntos de $r$ elementos dos $n$ objetos e totalizam $\binom{n}{r}$. O número total sobre todos os $r$ é $2^n$ pelo teorema binomial.
 
-## Counting morphisms in full subcategories
+## Contagem de morfismos em subcategorias plenas
 
-If a finite category has $n$ objects, $k$ endomorphisms at each object and $m$ morphisms between each ordered pair of distinct objects, then a full subcategory on $r$ chosen objects keeps all morphisms among them. The $r$ objects contribute $r$ endomorphism sets of size $k$, giving $rk$ morphisms and the $r(r-1)$ ordered pairs of distinct chosen objects contribute $r(r-1)m$ morphisms. The full subcategory therefore has $rk+r(r-1)m$ morphisms.
+Se uma categoria finita tem $n$ objetos, $k$ endomorfismos em cada objeto e $m$ morfismos entre cada par ordenado de objetos distintos, então uma subcategoria plena sobre $r$ objetos escolhidos mantém todos os morfismos entre eles. Os $r$ objetos contribuem com $r$ conjuntos de endomorfismos de tamanho $k$, dando $rk$ morfismos, e os $r(r-1)$ pares ordenados de objetos distintos escolhidos contribuem com $r(r-1)m$ morfismos. A subcategoria plena tem, portanto, $rk+r(r-1)m$ morfismos.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** A full subcategory of a category is determined uniquely by its set of objects and a full subcategory of a discrete category is simply the discrete category on the chosen subset.
+**Proposição.** Uma subcategoria plena de uma categoria é determinada unicamente por seu conjunto de objetos e uma subcategoria plena de uma categoria discreta é simplesmente a categoria discreta sobre o subconjunto escolhido.
 
-- Proof. Let $\mathcal{D}$ be a full subcategory of $\mathcal{C}$ and let $\operatorname{Ob}(\mathcal{D})=S$. For any $x,y\in S$ fullness forces $\operatorname{Hom}_{\mathcal{D}}(x,y)=\operatorname{Hom}_{\mathcal{C}}(x,y)$, so all morphism sets are fixed by $S$. Identities and composites already lie in these sets because $\mathcal{C}$ is a category. When $\mathcal{C}$ is discrete, every hom-set between distinct objects is empty and every endomorphism set is a singleton, so the only morphisms on $S$ are the identities and the full subcategory is the discrete category on $S$.
+- Prova. Seja $\mathcal{D}$ uma subcategoria plena de $\mathcal{C}$ e seja $\operatorname{Ob}(\mathcal{D})=S$. Para quaisquer $x,y\in S$, a plenitude força $\operatorname{Hom}_{\mathcal{D}}(x,y)=\operatorname{Hom}_{\mathcal{C}}(x,y)$, de modo que todos os conjuntos de morfismos são fixados por $S$. Identidades e compostos já estão nesses conjuntos porque $\mathcal{C}$ é uma categoria. Quando $\mathcal{C}$ é discreta, todo conjunto hom entre objetos distintos é vazio e todo conjunto de endomorfismos é um singleton, de modo que os únicos morfismos sobre $S$ são as identidades e a subcategoria plena é a categoria discreta sobre $S$.
 
-## Worked example
+## Exemplo resolvido
 
-A discrete category has 5 objects. The number of full subcategories with exactly 2 objects is $\binom{5}{2}=10$ and the total number of full subcategories is $2^5=32$. Now let a finite category have 4 objects, 3 endomorphisms at each object and 2 morphisms between each ordered pair of distinct objects. A full subcategory on 2 objects has $2\cdot 3+2\cdot 1\cdot 2=10$ morphisms.
+Uma categoria discreta tem 5 objetos. O número de subcategorias plenas com exatamente 2 objetos é $\binom{5}{2}=10$ e o número total de subcategorias plenas é $2^5=32$. Agora, seja uma categoria finita com 4 objetos, 3 endomorfismos em cada objeto e 2 morfismos entre cada par ordenado de objetos distintos. Uma subcategoria plena sobre 2 objetos tem $2\cdot 3+2\cdot 1\cdot 2=10$ morfismos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Consider the category $\mathbf{Set}$ and keep only the objects with at most one element, but keep only the identity maps and omit the unique map from the empty set to the singleton. This is not a subcategory, because the composite of the unique map from the empty set to the empty set with anything or the inclusion of the empty set into the singleton, requires the omitted map. Closure under composition and identities is part of the definition.
+Considere a categoria $\mathbf{Set}$ e mantenha apenas os objetos com no máximo um elemento, mas conserve somente as aplicações identidade e omita a única aplicação do conjunto vazio para o singleton. Isto não é uma subcategoria, porque o composto da única aplicação do conjunto vazio para o conjunto vazio com qualquer coisa, ou a inclusão do conjunto vazio no singleton, exige a aplicação omitida. O fechamento sob composição e identidades faz parte da definição.
 
-### Common mistake
+### Erro comum
 
-A common misconception is that any choice of objects and any choice of morphisms among them forms a subcategory. For instance, in a category with two objects and a single nonidentity arrow $f$ that is not an identity, selecting only $f$ and omitting its domain identity violates the identity axiom. A subcategory must contain identities and all composites of its selected morphisms.
+Um equívoco comum é que qualquer escolha de objetos e qualquer escolha de morfismos entre eles forma uma subcategoria. Por exemplo, em uma categoria com dois objetos e uma única flecha não identidade $f$ que não é uma identidade, selecionar apenas $f$ e omitir a identidade de seu domínio viola o axioma da identidade. Uma subcategoria deve conter identidades e todos os compostos de seus morfismos selecionados.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on categories and composition. It leads to concrete categories, full embeddings, skeletons of categories and the Yoneda embedding into a presheaf category.
+Esta lição baseia-se em categorias e composição. Ela conduz a categorias concretas, imersões plenas, esqueletos de categorias e à imersão de Yoneda em uma categoria de pré-feixes.

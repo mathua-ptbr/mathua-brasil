@@ -1,49 +1,49 @@
 [
   {
-    "label": "Distance first, then the ball",
-    "section": "Distance first, then the ball",
+    "label": "Primeiro a distância, depois a bola",
+    "section": "Primeiro a distância, depois a bola",
     "subgoals": [
-      "Compute the Euclidean distance",
-      "Solve center minus radius",
-      "Solve center plus radius"
+      "Calcular a distância euclidiana",
+      "Resolver centro menos raio",
+      "Resolver centro mais raio"
     ],
     "visual": {
       "type": "analysis.lab",
-      "title": "The metric decides the ball",
-      "caption": "The Manhattan metric adds coordinate distances, so its ball is a diamond. Changing the metric changes which lattice points lie inside the same radius.",
+      "title": "A métrica decide a bola",
+      "caption": "A métrica de Manhattan soma as distâncias das coordenadas, então sua bola é um losango. Mudar a métrica muda quais pontos da rede estão dentro do mesmo raio.",
       "params": {
         "mode": "metric",
         "metric": "manhattan",
         "radius": 2
       },
       "predict": {
-        "question": "Which points lie in the Manhattan ball of radius 2 around the origin?",
+        "question": "Quais pontos estão na bola de Manhattan de raio 2 em torno da origem?",
         "options": [
-          "Only points with x squared plus y squared at most 4",
-          "Points with absolute x plus absolute y at most 2",
-          "Every point in the square from -2 to 2"
+          "Apenas pontos com x ao quadrado mais y ao quadrado no máximo 4",
+          "Pontos com valor absoluto de x mais valor absoluto de y no máximo 2",
+          "Todos os pontos do quadrado de -2 a 2"
         ],
         "answer": 1,
-        "explain": "The Manhattan distance is the sum of the absolute coordinates, giving a diamond rather than a Euclidean disk."
+        "explain": "A distância de Manhattan é a soma dos valores absolutos das coordenadas, o que dá um losango em vez de um disco euclidiano."
       }
     }
   },
   {
-    "label": "Worked: balls in the line and the plane",
-    "section": "Worked: balls in the line and the plane",
+    "label": "Resolvido: bolas na reta e no plano",
+    "section": "Resolvido: bolas na reta e no plano",
     "subgoals": [
-      "Evaluate the square root of squared differences",
-      "Place (3,4) on the radius-5 circle",
-      "Read the open interval endpoints"
+      "Calcular a raiz quadrada das diferenças ao quadrado",
+      "Colocar (3,4) na circunferência de raio 5",
+      "Ler os extremos do intervalo aberto"
     ]
   },
   {
-    "label": "Why balls generate the topology",
-    "section": "Why balls generate the topology",
+    "label": "Por que as bolas geram a topologia",
+    "section": "Por que as bolas geram a topologia",
     "subgoals": [
-      "Take a ball at each point",
-      "Keep the ball inside the open set",
-      "Write the open set as a union"
+      "Tomar uma bola em cada ponto",
+      "Manter a bola dentro do conjunto aberto",
+      "Escrever o conjunto aberto como uma união"
     ]
   }
 ]

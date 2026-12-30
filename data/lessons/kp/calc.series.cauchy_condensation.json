@@ -1,29 +1,29 @@
 [
   {
-    "label": "Condensing the series",
-    "section": "Condensing the series",
+    "label": "Condensando a série",
+    "section": "Condensando a série",
     "subgoals": [
-      "State the condensation criterion",
-      "Substitute 2^n into the term",
-      "Compare the blocked sums"
+      "Enunciar o critério de condensação",
+      "Substituir 2^n no termo",
+      "Comparar as somas em blocos"
     ]
   },
   {
-    "label": "The condensed geometric series",
-    "section": "The condensed geometric series",
+    "label": "A série geométrica condensada",
+    "section": "A série geométrica condensada",
     "subgoals": [
-      "Write the condensed term",
-      "Read the geometric ratio",
-      "Decide convergence from the ratio"
+      "Escrever o termo condensado",
+      "Identificar a razão geométrica",
+      "Decidir a convergência a partir da razão"
     ]
   },
   {
-    "label": "Summing the condensed series",
-    "section": "Summing the condensed series",
+    "label": "Somando a série condensada",
+    "section": "Somando a série condensada",
     "subgoals": [
-      "Identify the first term",
-      "Apply the geometric sum formula",
-      "Express the sum as a reduced fraction"
+      "Identificar o primeiro termo",
+      "Aplicar a fórmula da soma geométrica",
+      "Expressar a soma como fração irredutível"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is Big O notation",
-    "section": "What is Big O notation",
+    "label": "O que é a notação Big-O",
+    "section": "O que é a notação Big O",
     "subgoals": [
-      "Bound |f| <= C|g| past some N",
-      "Name C and N explicitly",
-      "Classify 3n^2+2n as O(n^2)"
+      "Limitar |f| <= C|g| a partir de algum N",
+      "Nomear C e N explicitamente",
+      "Classificar 3n^2+2n como O(n^2)"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Exhibit C = 4, N = 1 for 3n^2+2n <= 4n^2",
-      "Drop lower-order terms",
-      "Confirm the bound holds past N"
+      "Exibir C = 4, N = 1 para 3n^2+2n <= 4n^2",
+      "Descartar os termos de ordem inferior",
+      "Confirmar que a cota vale a partir de N"
     ]
   },
   {
-    "label": "The meaning of \\\\( O(1) \\\\)",
-    "section": "The meaning of \\\\( O(1) \\\\)",
+    "label": "O significado de \\\\( O(1) \\\\)",
+    "section": "O significado de \\( O(1) \\)",
     "subgoals": [
-      "Read O(1) as bounded sequence",
-      "Contrast O(1) vs O(n) growth",
-      "Check cos n and (-1)^n are O(1)"
+      "Ler O(1) como sequência limitada",
+      "Contrastar o crescimento de O(1) com O(n)",
+      "Verificar que cos n e (-1)^n são O(1)"
     ]
   }
 ]

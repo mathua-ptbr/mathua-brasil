@@ -1,17 +1,17 @@
-# The Lebesgue differentiation theorem
+# O teorema da diferenciação de Lebesgue
 
-The Lebesgue differentiation theorem says the average of an integrable function over small intervals converges to the function at almost every point.
+O teorema da diferenciação de Lebesgue diz que a média de uma função integrável em intervalos pequenos converge para a função em quase todo ponto.
 
-## Averages over intervals
+## Médias em intervalos
 
-The average of a linear function over an interval is its value at the midpoint. The midpoint is the average of the endpoints. The integral divided by the length gives the average.
+A média de uma função afim em um intervalo é o seu valor no ponto médio. O ponto médio é a média dos extremos. A integral dividida pelo comprimento dá a média.
 
-## Derivative of an integral
+## Derivada de uma integral
 
-The derivative of the integral of a continuous function recovers the function. This is the fundamental theorem of calculus. The Lebesgue version extends it to integrable functions almost everywhere.
+A derivada da integral de uma função contínua recupera a função. Este é o Teorema Fundamental do Cálculo. A versão de Lebesgue o estende para funções integráveis em quase todo ponto.
 
-## Lebesgue points
+## Pontos de Lebesgue
 
-A point is a Lebesgue point when the averages shrink to the function value. Almost every point has this property. The polynomial examples are Lebesgue points everywhere.
+Um ponto é um ponto de Lebesgue quando as médias se aproximam do valor da função. Quase todo ponto tem essa propriedade. Os exemplos polinomiais são pontos de Lebesgue em todos os pontos.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

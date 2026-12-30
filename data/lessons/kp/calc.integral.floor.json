@@ -1,29 +1,29 @@
 [
   {
-    "label": "Staircase integrals",
-    "section": "Staircase integrals",
+    "label": "Integrais em escada",
+    "section": "Integrais em escada",
     "subgoals": [
-      "State the relation used in staircase integrals",
-      "Identify the quantities in the staircase integrals step",
-      "Carry out the staircase integrals computation"
+      "Enunciar a relação usada em integrais em escada",
+      "Identificar as grandezas na etapa de integrais em escada",
+      "Realizar o cálculo de integrais em escada"
     ]
   },
   {
-    "label": "Counting jumps",
-    "section": "Counting jumps",
+    "label": "Contagem de saltos",
+    "section": "Contando saltos",
     "subgoals": [
-      "State the relation used in counting jumps",
-      "Identify the quantities in the counting jumps step",
-      "Carry out the counting jumps computation"
+      "Enunciar a relação usada na contagem de saltos",
+      "Identificar as grandezas na etapa de contagem de saltos",
+      "Realizar o cálculo da contagem de saltos"
     ]
   },
   {
-    "label": "The exact sum",
-    "section": "The exact sum",
+    "label": "A soma exata",
+    "section": "A soma exata",
     "subgoals": [
-      "State the relation used in the exact sum",
-      "Identify the quantities in the the exact sum step",
-      "Carry out the the exact sum computation"
+      "Enunciar a relação usada na soma exata",
+      "Identificar as grandezas na etapa da soma exata",
+      "Realizar o cálculo da soma exata"
     ]
   }
 ]

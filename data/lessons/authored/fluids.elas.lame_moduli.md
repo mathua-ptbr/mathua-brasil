@@ -1,50 +1,50 @@
-# Lame parameters, Young's modulus and Poisson's ratio
+# Parâmetros de Lamé, módulo de Young e coeficiente de Poisson
 
-The isotropic linear elastic solid has two independent elastic constants. The Lame parameters $\lambda$ and $\mu$ are convenient because they appear directly in the stress-strain law and in the elastic wave equations. Young's modulus $E$, Poisson's ratio $\nu$, shear modulus $G$ and bulk modulus $K$ are algebraically equivalent combinations of the same two constants. Converting among them correctly is essential for comparing material data, wave speeds and structural stiffness.
+O sólido elástico linear isotrópico tem duas constantes elásticas independentes. Os parâmetros de Lamé $\lambda$ e $\mu$ são convenientes porque aparecem diretamente na lei tensão-deformação e nas equações de onda elástica. O módulo de Young $E$, o coeficiente de Poisson $\nu$, o módulo de cisalhamento $G$ e o módulo de compressibilidade $K$ são combinações algebricamente equivalentes das mesmas duas constantes. Converter corretamente entre eles é essencial para comparar dados de materiais, velocidades de onda e rigidez estrutural.
 
-## Lame first parameter and shear modulus
+## Primeiro parâmetro de Lamé e módulo de cisalhamento
 
-For an isotropic elastic solid with Young's modulus $E$ and Poisson's ratio $\nu$, the first Lame parameter is
+Para um sólido elástico isotrópico com módulo de Young $E$ e coeficiente de Poisson $\nu$, o primeiro parâmetro de Lamé é
 $$\lambda = \frac{E\nu}{(1+\nu)(1-2\nu)}.$$
-With $E = 200\text{ GPa}$ and $\nu = 0.30$, $\lambda = 200(0.30)/[(1.30)(0.40)] = 115.38\text{ GPa}$. The second Lame parameter is the shear modulus $\mu = G = E/[2(1+\nu)] = 76.92\text{ GPa}$ for the same values. A positive $\lambda$ requires $0 < \nu < 0.5$; negative Poisson ratio auxetics can have negative $\lambda$ yet remain stable if $\mu > 0$ and $K > 0$.
+Com $E = 200\text{ GPa}$ e $\nu = 0{,}30$, $\lambda = 200(0{,}30)/[(1{,}30)(0{,}40)] = 115{,}38\text{ GPa}$. O segundo parâmetro de Lamé é o módulo de cisalhamento $\mu = G = E/[2(1+\nu)] = 76{,}92\text{ GPa}$ para os mesmos valores. Um $\lambda$ positivo exige $0 < \nu < 0{,}5$; materiais auxéticos com coeficiente de Poisson negativo podem ter $\lambda$ negativo e ainda assim permanecer estáveis se $\mu > 0$ e $K > 0$.
 
-## Young's modulus from Lame constants
+## Módulo de Young a partir das constantes de Lamé
 
-Inverting the Lame relations gives
+Invertendo as relações de Lamé, obtém-se
 $$E = \frac{\mu(3\lambda + 2\mu)}{\lambda + \mu}.$$
-For $\lambda = 100\text{ GPa}$ and $\mu = 80\text{ GPa}$, $3\lambda + 2\mu = 300 + 160 = 460\text{ GPa}$ and $\lambda + \mu = 180\text{ GPa}$, so $E = 80(460)/180 = 204.44\text{ GPa}$. The corresponding Poisson's ratio is $\nu = \lambda/[2(\lambda+\mu)] = 100/360 = 0.278$. These conversions let structural beam formulas stated in $E$ be evaluated from seismic or ultrasonic measurements expressed as $\lambda$ and $\mu$.
+Para $\lambda = 100\text{ GPa}$ e $\mu = 80\text{ GPa}$, $3\lambda + 2\mu = 300 + 160 = 460\text{ GPa}$ e $\lambda + \mu = 180\text{ GPa}$, logo $E = 80(460)/180 = 204{,}44\text{ GPa}$. O coeficiente de Poisson correspondente é $\nu = \lambda/[2(\lambda+\mu)] = 100/360 = 0{,}278$. Essas conversões permitem que fórmulas estruturais de vigas expressas em $E$ sejam calculadas a partir de medições sísmicas ou ultrassônicas expressas como $\lambda$ e $\mu$.
 
-## Bulk modulus and incompressibility limit
+## Módulo de compressibilidade e limite de incompressibilidade
 
-The bulk modulus is the resistance to hydrostatic compression,
+O módulo de compressibilidade é a resistência à compressão hidrostática,
 $$K = \lambda + \frac{2}{3}\mu = \frac{E}{3(1-2\nu)}.$$
-For $E = 200\text{ GPa}$ and $\nu = 0.30$, $K = 200/[3(0.40)] = 166.67\text{ GPa}$. As $\nu$ approaches 0.50, the denominator tends to zero and $K$ diverges while shear modulus $G$ remains finite for fixed $E$. Rubber has $\nu$ close to 0.5 and a large bulk modulus relative to its shear modulus, which is why rubber is easy to shear but very difficult to compress.
+Para $E = 200\text{ GPa}$ e $\nu = 0{,}30$, $K = 200/[3(0{,}40)] = 166{,}67\text{ GPa}$. À medida que $\nu$ se aproxima de $0{,}50$, o denominador tende a zero e $K$ diverge, enquanto o módulo de cisalhamento $G$ permanece finito para $E$ fixo. A borracha tem $\nu$ próximo de $0{,}5$ e um módulo de compressibilidade grande em relação ao seu módulo de cisalhamento, razão pela qual a borracha é fácil de cisalhar, mas muito difícil de comprimir.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-The isotropic linear elastic stress-strain relation is $\sigma_{ij} = \lambda\varepsilon_{kk}\delta_{ij} + 2\mu\varepsilon_{ij}$, where $\lambda$ and $\mu$ are Lame parameters and $\delta_{ij}$ is the Kronecker delta. The shear modulus equals $\mu$. Taking the trace gives $\sigma_{kk} = (3\lambda + 2\mu)\varepsilon_{kk}$, and for hydrostatic compression $\sigma_{kk} = -3p$, so $K = \lambda + 2\mu/3$. Uniaxial tension gives axial strain $\varepsilon_{11} = \sigma_{11}\lambda/(\mu(3\lambda+2\mu)) + \sigma_{11}/(2\mu) = \sigma_{11}/E$ with $E = \mu(3\lambda+2\mu)/(\lambda+\mu)$. Lateral contraction $\varepsilon_{22} = -\nu\varepsilon_{11}$ defines Poisson's ratio $\nu = \lambda/[2(\lambda+\mu)]$. Solving those two definitions simultaneously yields $\lambda = E\nu/[(1+\nu)(1-2\nu)]$ and $\mu = E/[2(1+\nu)]$. Positive definiteness of the elastic energy requires $\mu > 0$ and $3\lambda + 2\mu > 0$, which in $(E,\nu)$ variables is $E > 0$ and $-1 < \nu < 0.5$.
+A relação tensão-deformação do sólido elástico linear isotrópico é $\sigma_{ij} = \lambda\varepsilon_{kk}\delta_{ij} + 2\mu\varepsilon_{ij}$, em que $\lambda$ e $\mu$ são os parâmetros de Lamé e $\delta_{ij}$ é o delta de Kronecker. O módulo de cisalhamento é igual a $\mu$. Tomando o traço, obtém-se $\sigma_{kk} = (3\lambda + 2\mu)\varepsilon_{kk}$ e, para compressão hidrostática, $\sigma_{kk} = -3p$, logo $K = \lambda + 2\mu/3$. A tração uniaxial fornece deformação axial $\varepsilon_{11} = \sigma_{11}\lambda/(\mu(3\lambda+2\mu)) + \sigma_{11}/(2\mu) = \sigma_{11}/E$ com $E = \mu(3\lambda+2\mu)/(\lambda+\mu)$. A contração lateral $\varepsilon_{22} = -\nu\varepsilon_{11}$ define o coeficiente de Poisson $\nu = \lambda/[2(\lambda+\mu)]$. Resolvendo essas duas definições simultaneamente, obtém-se $\lambda = E\nu/[(1+\nu)(1-2\nu)]$ e $\mu = E/[2(1+\nu)]$. A positividade definida da energia elástica exige $\mu > 0$ e $3\lambda + 2\mu > 0$, o que, nas variáveis $(E,\nu)$, corresponde a $E > 0$ e $-1 < \nu < 0{,}5$.
 
-## Derivation
+## Dedução
 
-Take the trace of Hooke's law to get $\sigma_{kk} = (3\lambda + 2\mu)\varepsilon_{kk}$. For isotropic pressure $\sigma_{kk} = -3p$, so $K = -p/\varepsilon_{kk} = \lambda + 2\mu/3$. To derive $E$ and $\nu$, solve the uniaxial boundary condition $\sigma_{22} = \sigma_{33} = 0$ for lateral strains in terms of $\varepsilon_{11}$. Inverting the constitutive matrix gives $\varepsilon_{11} = \sigma_{11}/E$ with the stated formula for $E$, and $\varepsilon_{22} = -\nu\sigma_{11}/E = -\nu\varepsilon_{11}$. Substituting $\mu$ and $\lambda$ into $E = \mu(3\lambda+2\mu)/(\lambda+\mu)$ and simplifying yields $E = 2\mu(1+\nu)$. Combining with $\lambda = E\nu/[(1+\nu)(1-2\nu)]$ lets any pair convert to any other. The bulk modulus formula follows from $E/[3(1-2\nu)]$, showing the divergence at $\nu = 0.5$ when $E$ is held fixed.
+Tome o traço da lei de Hooke para obter $\sigma_{kk} = (3\lambda + 2\mu)\varepsilon_{kk}$. Para pressão isotrópica $\sigma_{kk} = -3p$, logo $K = -p/\varepsilon_{kk} = \lambda + 2\mu/3$. Para deduzir $E$ e $\nu$, resolva a condição de contorno uniaxial $\sigma_{22} = \sigma_{33} = 0$ para as deformações laterais em termos de $\varepsilon_{11}$. Invertendo a matriz constitutiva, obtém-se $\varepsilon_{11} = \sigma_{11}/E$ com a fórmula indicada para $E$, e $\varepsilon_{22} = -\nu\sigma_{11}/E = -\nu\varepsilon_{11}$. Substituindo $\mu$ e $\lambda$ em $E = \mu(3\lambda+2\mu)/(\lambda+\mu)$ e simplificando, obtém-se $E = 2\mu(1+\nu)$. Combinando com $\lambda = E\nu/[(1+\nu)(1-2\nu)]$, qualquer par pode ser convertido em qualquer outro. A fórmula do módulo de compressibilidade decorre de $E/[3(1-2\nu)]$, mostrando a divergência em $\nu = 0{,}5$ quando $E$ é mantido fixo.
 
-## Worked example
+## Exemplo resolvido
 
-A solid has $E = 200\text{ GPa}$ and $\nu = 0.30$. Find $\lambda$, $\mu$ and $K$. Then convert $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$ back to $E$.
-1. First Lame parameter: $\lambda = 200(0.30)/((1.30)(0.40)) = 115.38\text{ GPa}$.
-2. Shear modulus: $\mu = E/[2(1+\nu)] = 200/2.60 = 76.92\text{ GPa}$.
-3. Bulk modulus: $K = 200/[3(0.40)] = 166.67\text{ GPa}$.
-4. Young's modulus from Lame: $E = 80(3\cdot100 + 2\cdot80)/(100+80) = 204.44\text{ GPa}$.
-5. Check consistency: $\nu = 100/(2\cdot 180) = 0.278$ and $E = 2\mu(1+\nu) = 160(1.278) = 204.44\text{ GPa}$.
+Um sólido tem $E = 200\text{ GPa}$ e $\nu = 0{,}30$. Determine $\lambda$, $\mu$ e $K$. Em seguida, converta $\lambda = 100\text{ GPa}$, $\mu = 80\text{ GPa}$ de volta para $E$.
+1. Primeiro parâmetro de Lamé: $\lambda = 200(0{,}30)/((1{,}30)(0{,}40)) = 115{,}38\text{ GPa}$.
+2. Módulo de cisalhamento: $\mu = E/[2(1+\nu)] = 200/2{,}60 = 76{,}92\text{ GPa}$.
+3. Módulo de compressibilidade: $K = 200/[3(0{,}40)] = 166{,}67\text{ GPa}$.
+4. Módulo de Young a partir de Lamé: $E = 80(3\cdot100 + 2\cdot80)/(100+80) = 204{,}44\text{ GPa}$.
+5. Verificação de consistência: $\nu = 100/(2\cdot 180) = 0{,}278$ e $E = 2\mu(1+\nu) = 160(1{,}278) = 204{,}44\text{ GPa}$.
 
-## Counterexample
+## Contraexemplo
 
-A student sets $\lambda = 0$ for an incompressible material because it resists volume change. That is backwards: $K = \lambda + 2\mu/3$ diverges as $\nu\to0.5$ while $\lambda$ and $K$ both become large for fixed $\mu$. Setting $\lambda = 0$ gives a very compressible material with $\nu = 0$ and $K = 2\mu/3$, which is not incompressible. Another trap is using $\nu = 0.5$ exactly in formulas with $1-2\nu$ in the denominator, producing division by zero instead of treating the incompressible limit separately.
+Um estudante define $\lambda = 0$ para um material incompressível porque ele resiste à variação de volume. Isso é o inverso: $K = \lambda + 2\mu/3$ diverge quando $\nu\to0{,}5$, enquanto $\lambda$ e $K$ tornam-se ambos grandes para $\mu$ fixo. Definir $\lambda = 0$ produz um material muito compressível com $\nu = 0$ e $K = 2\mu/3$, que não é incompressível. Outra armadilha é usar $\nu = 0{,}5$ exatamente em fórmulas com $1-2\nu$ no denominador, gerando divisão por zero em vez de tratar o limite incompressível separadamente.
 
-## Common mistake
+## Erro comum
 
-The most common mistake is to treat Poisson's ratio as a percentage or to use $G = E(1+\nu)/2$ instead of $E/[2(1+\nu)]$. Also, defining $\mu$ as a different modulus when $\mu$ is the standard symbol for shear modulus and for magnetic permeability in other contexts; in elasticity $\mu = G$. Finally, reporting $\lambda$ and $\mu$ in mixed units, such as GPa for one and MPa for the other, invalidates every conversion formula unless reconciled first.
+O erro mais comum é tratar o coeficiente de Poisson como porcentagem ou usar $G = E(1+\nu)/2$ em vez de $E/[2(1+\nu)]$. Além disso, definir $\mu$ como um módulo diferente, quando $\mu$ é o símbolo padrão para o módulo de cisalhamento e para a permeabilidade magnética em outros contextos; em elasticidade, $\mu = G$. Por fim, apresentar $\lambda$ e $\mu$ em unidades mistas, como GPa para um e MPa para o outro, invalida todas as fórmulas de conversão, a menos que sejam reconciliadas primeiro.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Isotropic linear elasticity and Hooke's law. It provides the foundation for the Navier-Cauchy equations of elastodynamics, elastic wave speeds and plane strain effective moduli.
+Esta aula baseia-se em Elasticidade linear isotrópica e lei de Hooke. Ela fornece a base para as equações de Navier-Cauchy da elastodinâmica, velocidades de onda elástica e módulos efetivos de deformação plana.

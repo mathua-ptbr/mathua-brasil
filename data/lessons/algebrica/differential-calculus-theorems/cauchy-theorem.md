@@ -1,89 +1,89 @@
-> Content sourced from [Algebrica](https://algebrica.org/cauchy-theorem/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/cauchy-theorem/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-**Cauchy’s Theorem** establishes a relationship between the changes of two functions over a given interval. Specifically, if \( f(x) \) and \( g(x) \) are [continuous](<../continuous-functions/>) on a closed interval \([a, b]\) and differentiable in its interior, with \( g'(x) \neq 0 \), then there exists at least one point \( c \) in \( (a, b) \) where the ratio of their [derivatives](<../derivatives>) matches the ratio of their overall change across the interval:
+O **Teorema de Cauchy** estabelece uma relação entre as variações de duas funções em um dado intervalo. Especificamente, se \( f(x) \) e \( g(x) \) são [contínuas](<../continuous-functions/>) em um intervalo fechado \([a, b]\) e diferenciáveis em seu interior, com \( g'(x) \neq 0 \), então existe pelo menos um ponto \( c \) em \( (a, b) \) onde a razão de suas [derivadas](<../derivatives>) é igual à razão de suas variações totais ao longo do intervalo:
 
-![At C, the tangent is parallel to the secant through A and B.](/diagrams/algebrica/cauchy-theorem-1.svg)
+![Em C, a tangente é paralela à secante que passa por A e B.](/diagrams/algebrica/cauchy-theorem-1.svg)
 
-## Statement
+## Enunciado
 
-The Cauchy’s theorem states the following. Let \( f(x) \) and \( g(x) \) be two functions such that:
+O teorema de Cauchy enuncia o seguinte. Sejam \( f(x) \) e \( g(x) \) duas funções tais que:
 
-  * \( f(x) \) and \( g(x) \) are continuous on the interval \([a, b]\).
-  * \( f(x) \) and \( g(x) \) are differentiable at every point in the interior of the interval.
-  * \( g'(x) \neq 0 \) for every \( x \) in the interior of \([a, b]\).
+  * \( f(x) \) e \( g(x) \) são contínuas no intervalo \([a, b]\).
+  * \( f(x) \) e \( g(x) \) são diferenciáveis em todo ponto do interior do intervalo.
+  * \( g'(x) \neq 0 \) para todo \( x \) no interior de \([a, b]\).
 
 
-Then, there exists at least one point \( c \) in the interior of the interval \([a, b]\) such that:
+Então, existe pelo menos um ponto \( c \) no interior do intervalo \([a, b]\) tal que:
 
 \[\frac{f' \left(c \right)}{g' \left(c \right)} = \frac{f(b)-f(a)}{g(b)-g(a)} \]
 
-that is, the ratio of the increments of the functions \( f(x) \) and \( g(x) \) over the interval \([a, b]\) is equal to the ratio of their respective derivatives evaluated at a point \( c \) in the interior of the interval.
+isto é, a razão dos incrementos das funções \( f(x) \) e \( g(x) \) ao longo do intervalo \([a, b]\) é igual à razão de suas respectivas derivadas calculadas em um ponto \( c \) no interior do intervalo.
 
-Setting \(g(x) = x\) reduces Cauchy’s theorem directly to [Lagrange’s theorem](<../lagrange-theorem/>). With \(g'(x) = 1\) and \(g(b) - g(a) = b - a\), the conclusion takes the form: \[\frac{f'(c)}{1} = \frac{f(b) - f(a)}{b - a} \] Lagrange’s theorem is therefore a special case of Cauchy’s theorem, obtained when one of the two functions is the identity.
+Fazendo \(g(x) = x\), o teorema de Cauchy se reduz diretamente ao [teorema de Lagrange](<../lagrange-theorem/>). Com \(g'(x) = 1\) e \(g(b) - g(a) = b - a\), a conclusão assume a forma: \[\frac{f'(c)}{1} = \frac{f(b) - f(a)}{b - a} \] O teorema de Lagrange é, portanto, um caso particular do teorema de Cauchy, obtido quando uma das duas funções é a identidade.
 
-##### Cauchy’s theorem provides the theoretical basis for the proof of [L’Hôpital’s Rule](<../hopital-rule/>).
+##### O teorema de Cauchy fornece a base teórica para a demonstração da [Regra de L'Hôpital](<../hopital-rule/>).
 
-## Proof of Cauchy’s theorem
+## Demonstração do teorema de Cauchy
 
-To prove the theorem, define a new function \( \varphi(x) \) where \( \lambda \) is a constant to be determined.:
+Para demonstrar o teorema, defina uma nova função \( \varphi(x) \) onde \( \lambda \) é uma constante a ser determinada:
 
 \[\varphi(x) = f(x)-\lambda g(x) \]
 
-We want to choose \( \lambda \) such that \( \varphi(a) = \varphi(b) \). From this condition, we obtain:
+Queremos escolher \( \lambda \) de modo que \( \varphi(a) = \varphi(b) \). A partir dessa condição, obtemos:
 
 \[\lambda = \frac{f(b)-f(a)}{g(b)-g(a)} \]
 
 
-Now the function \( \varphi(x) \) is continuous on \([a, b]\) and differentiable on \((a, b)\), with \( \varphi(a) = \varphi(b) \). We can apply the [Rolle’s Theorem](<../rolles-theorem>), which guarantees that there exists at least one point \( c \in (a, b) \) such that \( \varphi' \left(c \right) = 0 \). By calculating the derivative of \( \varphi(x) \) and setting \( \varphi' \left(c \right) = 0 \), we obtain:
+Agora a função \( \varphi(x) \) é contínua em \([a, b]\) e diferenciável em \((a, b)\), com \( \varphi(a) = \varphi(b) \). Podemos aplicar o [Teorema de Rolle](<../rolles-theorem>), que garante que existe pelo menos um ponto \( c \in (a, b) \) tal que \( \varphi' \left(c \right) = 0 \). Calculando a derivada de \( \varphi(x) \) e fazendo \( \varphi' \left(c \right) = 0 \), obtemos:
 
 \[\varphi'(x) = f'(x) - \lambda g'(x) \] \[f' \left(c \right) = \lambda g' \left(c \right) \]
 
 
-Substituting the value of \( \lambda \), we get:
+Substituindo o valor de \( \lambda \), obtemos:
 
 \[f' \left(c \right) = \frac{f(b) - f(a)}{g(b) - g(a)} g' \left(c \right) \]
 
-By dividing both sides by \( g' \left(c \right ) \), we obtain:
+Dividindo ambos os lados por \( g' \left(c \right ) \), obtemos:
 
 \[\frac{f' \left(c \right)}{g' \left(c \right)} = \frac{f(b) - f(a)}{g(b) - g(a)} \]
 
-Thus, we have proven the conclusion of the theorem.
+Assim, demonstramos a conclusão do teorema.
 
-## Example 1
+## Exemplo 1
 
-Let’s verify, for example, that the theorem is applicable to the functions \(f(x)\) and \(g(x) \) in the interval [1,3]:
+Vamos verificar, por exemplo, que o teorema é aplicável às funções \(f(x)\) e \(g(x) \) no intervalo [1,3]:
 
 \[f(x) = 2x^2-4x+2\] \[g(x) = x^2\]
 
-The two functions are [polynomials](<../polynomials>), therefore they are continuous and differentiable for every \( x \in \mathbb{R} \). Moreover, \( g'(x) = 2x \neq 0 \). This satisfies the hypotheses of the theorem.
+As duas funções são [polinômios](<../polynomials>), portanto são contínuas e diferenciáveis para todo \( x \in \mathbb{R} \). Além disso, \( g'(x) = 2x \neq 0 \). Isso satisfaz as hipóteses do teorema.
 
 
-Let’s now verify the existence of a point \( c \in (1,3) \) such that:
+Vamos agora verificar a existência de um ponto \( c \in (1,3) \) tal que:
 
 \[\frac{f' \left(c \right)}{g' \left(c \right)} = \frac{f(3)-f(1)}{g(3)-g(1)} \]
 
-We obtain:
+Obtemos:
 
 \[\frac{f(3)-f(1)}{g(3)-g(1)} = \frac{18-12+2-2+4-2}{9-1} = \frac{8}{8} = 1\]
 
 
-Now let’s calculate:
+Agora vamos calcular:
 
 \[\frac{f' \left(c \right)}{g' \left(c \right)} = \frac{4c-4}{2c} \]
 
-From 1, the equality becomes:
+A partir de 1, a igualdade se torna:
 
 \[\begin{align} \frac{4c - 4}{2c} &= 1 \\\\[0.5em] \frac{4c - 4}{2c} &= \frac{2c}{2c} \\\\[0.5em] 4c - 4 &= 2c \\\\[0.5em] 2c &= 4 \\\\[0.5em] c &= 2\\\ \end{align} \]
 
-Since \( c = 2 \in [1,3] \), the theorem is verified.
+Como \( c = 2 \in [1,3] \), o teorema está verificado.
 
-## A note on the hypothesis \(g'(x) \neq 0\)
+## Uma observação sobre a hipótese \(g'(x) \neq 0\)
 
-Consider the particular case in which \(g(b) = g(a)\). In this situation, the denominator of the following ratio is zero, and the expression is undefined: \[\frac{f(b)-f(a)}{g(b)-g(a)} \] For this reason, the constant cannot be introduced: \[\lambda = \frac{f(b)-f(a)}{g(b)-g(a)} \] As a result, the proof utilising the following auxiliary function is no longer valid: \[\varphi(x) = f(x) - \lambda g(x) \] Under the hypotheses of Cauchy’s theorem, this situation does not arise. The condition \(g'(x) \neq 0\) within the interior of the interval ensures that g is strictly monotonic, which in turn guarantees that \(g(b) \neq g(a)\). Therefore, the case \(g(b) = g(a)\) is precluded by the theorem’s assumptions.
+Considere o caso particular em que \(g(b) = g(a)\). Nessa situação, o denominador da seguinte razão é zero, e a expressão é indefinida: \[\frac{f(b)-f(a)}{g(b)-g(a)} \] Por esse motivo, a constante não pode ser introduzida: \[\lambda = \frac{f(b)-f(a)}{g(b)-g(a)} \] Como resultado, a demonstração que utiliza a seguinte função auxiliar deixa de ser válida: \[\varphi(x) = f(x) - \lambda g(x) \] Sob as hipóteses do teorema de Cauchy, essa situação não ocorre. A condição \(g'(x) \neq 0\) no interior do intervalo garante que g é estritamente monótona, o que por sua vez garante que \(g(b) \neq g(a)\). Portanto, o caso \(g(b) = g(a)\) é excluído pelas hipóteses do teorema.
 
-## Selected references
+## Referências selecionadas
 
   * **University of Florida J. Keesling**. [The Cauchy Mean Value Theorem](https://people.clas.ufl.edu/kees/files/CauchyMeanValue.pdf)
 

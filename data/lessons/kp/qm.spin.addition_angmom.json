@@ -1,29 +1,29 @@
 [
   {
-    "label": "Triangle rule and multiplet state counting",
-    "section": "Triangle rule and multiplet state counting",
+    "label": "Regra do triângulo e contagem de estados de multiplicos",
+    "section": "Regra do triângulo e contagem de estados dos múltiplos",
     "subgoals": [
-      "List all allowed total j values from |j_1 - j_2| to j_1 + j_2 in integer steps",
-      "Verify dimension conservation sum(2j + 1) = (2j_1 + 1)(2j_2 + 1) across coupled multiplets",
-      "Count the number of distinct total j multiplets min(2j_1, 2j_2) + 1"
+      "Liste todos os valores permitidos de j total de |j_1 - j_2| até j_1 + j_2 em passos inteiros",
+      "Verifique a conservação da dimensão soma(2j + 1) = (2j_1 + 1)(2j_2 + 1) entre multiplicos acoplados",
+      "Conte o número de multiplicos distintos de j total min(2j_1, 2j_2) + 1"
     ]
   },
   {
-    "label": "Coupled versus uncoupled bases and J_1 . J_2",
-    "section": "Coupled versus uncoupled bases and $\\mathbf{J}_1\\cdot\\mathbf{J}_2$",
+    "label": "Bases acoplada e desacoplada e J_1 . J_2",
+    "section": "Bases acoplada e desacoplada e $\\mathbf{J}_1\\cdot\\mathbf{J}_2$",
     "subgoals": [
-      "Compute eigenvalues (hbar^2/2)[j(j+1) - j_1(j_1+1) - j_2(j_2+1)] of J_1 . J_2 in the coupled basis",
-      "Calculate spin-orbit and hyperfine energy splittings and verify the center-of-gravity sum rule",
-      "Apply the Lande interval rule E(j) - E(j - 1) = A * j for adjacent coupled multiplets"
+      "Calcule os autovalores (hbar^2/2)[j(j+1) - j_1(j_1+1) - j_2(j_2+1)] de J_1 . J_2 na base acoplada",
+      "Calcule os desdobramentos de energia spin-órbita e hiperfino e verifique a regra de soma do centro de gravidade",
+      "Aplique a regra de intervalos de Landé E(j) - E(j - 1) = A * j para multiplicos acoplados adjacentes"
     ]
   },
   {
-    "label": "Clebsch-Gordan coefficients and two-spin singlet/triplet",
-    "section": "Clebsch-Gordan coefficients and two-spin singlet/triplet",
+    "label": "Coeficientes de Clebsch-Gordan e singleto/tripleto de dois spins",
+    "section": "Coeficientes de Clebsch-Gordan e singleto/tripleto de dois spins",
     "subgoals": [
-      "Construct two-spin-1/2 triplet (s = 1) and singlet (s = 0) eigenstates using J_- = J_{1-} + J_{2-}",
-      "Compute measurement probabilities |C|^2 for finding total j from an uncoupled product state |m_1, m_2>",
-      "Apply selection rules m = m_1 + m_2 and triangle inequalities to identify zero Clebsch-Gordan coefficients"
+      "Construa os autoestados tripleto (s = 1) e singleto (s = 0) de dois spins 1/2 usando J_- = J_{1-} + J_{2-}",
+      "Calcule as probabilidades de medição |C|^2 de encontrar o j total a partir de um estado produto desacoplado |m_1, m_2>",
+      "Aplique as regras de seleção m = m_1 + m_2 e as desigualdades triangulares para identificar coeficientes de Clebsch-Gordan nulos"
     ]
   }
 ]

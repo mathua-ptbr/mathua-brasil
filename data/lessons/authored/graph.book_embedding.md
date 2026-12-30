@@ -1,19 +1,19 @@
-# Book embeddings
+# Mergulhos em livro
 
-A book embedding places the vertices on a line and draws each edge in one page without crossings, so the pages are half-planes sharing the spine.
+Um mergulho em livro coloca os vértices sobre uma reta e desenha cada aresta em uma página sem cruzamentos, de modo que as páginas são semiplanos que compartilham a lombada.
 
-## The definition
+## A definição
 
-All vertices lie on a common line called the spine, and every edge lies in one of several half-planes called pages. Edges on the same page must not cross, and the book thickness is the least number of pages.
+Todos os vértices ficam sobre uma mesma reta chamada lombada, e cada aresta fica em um de vários semiplanos chamados páginas. Arestas na mesma página não podem se cruzar, e a espessura de livro é o menor número de páginas.
 
-## Outerplanar graphs
+## Grafos outerplanares
 
-A graph has book thickness one exactly when it is outerplanar, because one page is a half-plane with every vertex on the boundary. Trees are therefore one-page graphs.
+Um grafo tem espessura de livro igual a um exatamente quando é outerplanar, pois uma página é um semiplano com todos os vértices na fronteira. As árvores são, portanto, grafos de uma página.
 
-## Complete graphs
+## Grafos completos
 
-The complete graph \(K_n\) has book thickness \(\lceil n/2\rceil\). The lower bound comes from the fact that at most one edge of a triangle can sit on each page between a fixed pair of spine positions.
+O grafo completo \(K_n\) tem espessura de livro \(\lceil n/2\rceil\). A cota inferior vem do fato de que no máximo uma aresta de um triângulo pode ficar em cada página entre um par fixo de posições da lombada.
 
-To check your understanding, place vertices on the spine, draw one page and state the page count.
+Para verificar sua compreensão, coloque os vértices sobre a lombada, desenhe uma página e indique a contagem de páginas.
 
-A book embedding is a planar drawing split across pages, and the page count measures how far the graph is from outerplanar.
+Um mergulho em livro é um desenho planar dividido entre páginas, e a contagem de páginas mede o quão distante o grafo está de ser outerplanar.

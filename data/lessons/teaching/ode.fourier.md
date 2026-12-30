@@ -1,25 +1,25 @@
-# Fourier Transforms and ODEs
+# Transformadas de Fourier e EDOs
 
-**Fourier transform:** $\hat{y}(\omega) = \int_{-\infty}^{\infty} y(t) e^{-i\omega t} dt$, with $F(y') = i\omega \hat{y}$ and $F(y'') = -\omega^2 \hat{y}$. Differentiation becomes multiplication, so constant-coefficient ODEs become algebra in frequency.
+**Transformada de Fourier:** $\hat{y}(\omega) = \int_{-\infty}^{\infty} y(t) e^{-i\omega t} dt$, com $F(y') = i\omega \hat{y}$ e $F(y'') = -\omega^2 \hat{y}$. A derivação torna-se multiplicação, de modo que EDOs de coeficientes constantes se tornam álgebra em frequência.
 
-## Worked: derivatives become factors
+## Resolvido: derivadas viram fatores
 
-Check $F(y') = i\omega \hat{y}$:
-1. Write $F(y') = \int_{-\infty}^{\infty} y'(t) e^{-i\omega t} dt$.
-2. Integrate by parts: boundary terms vanish for decaying $y$, leaving $i\omega \int y e^{-i\omega t} dt$.
-3. That integral is $\hat{y}$, so $F(y') = i\omega \hat{y}$; applying twice gives $F(y'') = -\omega^2 \hat{y}$.
+Verifique que $F(y') = i\omega \hat{y}$:
+1. Escreva $F(y') = \int_{-\infty}^{\infty} y'(t) e^{-i\omega t} dt$.
+2. Integre por partes: os termos de fronteira se anulam para $y$ decrescente, restando $i\omega \int y e^{-i\omega t} dt$.
+3. Essa integral é $\hat{y}$, logo $F(y') = i\omega \hat{y}$; aplicando duas vezes obtém-se $F(y'') = -\omega^2 \hat{y}$.
 
-So each derivative just multiplies the transform by $i\omega$.
+Assim, cada derivada apenas multiplica a transformada por $i\omega$.
 
-## Worked: an ODE turned into division
+## Resolvido: uma EDO transformada em divisão
 
-Solve $y'' + 4y = f(t)$ in frequency:
-1. Transform both sides: $(-\omega^2 + 4)\hat{y} = \hat{f}$.
-2. Divide: $\hat{y} = \hat{f} / (4 - \omega^2)$.
-3. Invert the result by the Fourier inversion integral to recover $y(t)$.
+Resolva $y'' + 4y = f(t)$ em frequência:
+1. Transforme ambos os lados: $(-\omega^2 + 4)\hat{y} = \hat{f}$.
+2. Divida: $\hat{y} = \hat{f} / (4 - \omega^2)$.
+3. Inverta o resultado pela integral de inversão de Fourier para recuperar $y(t)$.
 
-So the differential operator $d^2/dt^2 + 4$ acts as the number $4 - \omega^2$ on each frequency.
+Assim, o operador diferencial $d^2/dt^2 + 4$ atua como o número $4 - \omega^2$ sobre cada frequência.
 
-## Convolution and inversion
+## Convolução e inversão
 
-Fourier also turns convolution into a product, $F(f*g) = F(f)F(g)$, which is how Green's functions enter: the impulse response $\hat{y} = 1/(1 - \omega^2)$ for $y'' + y = \delta$ inverts to ringing $\sin t$ switched on at zero. Transform, divide, invert, that is the whole method.
+Fourier também transforma a convolução em um produto, $F(f*g) = F(f)F(g)$, e é assim que as funções de Green entram: a resposta ao impulso $\hat{y} = 1/(1 - \omega^2)$ para $y'' + y = \delta$ inverte-se para a oscilação $\sin t$ acionada em zero. Transforme, divida, inverta, esse é todo o método.

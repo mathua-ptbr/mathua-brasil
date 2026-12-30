@@ -1,21 +1,21 @@
-# Gomory-Hu trees
+# Árvores de Gomory-Hu
 
-A Gomory-Hu tree compresses all pairwise minimum cuts of an undirected graph into a single weighted tree.
+Uma árvore de Gomory-Hu comprime todos os cortes mínimos entre pares de vértices de um grafo não direcionado em uma única árvore ponderada.
 
-## The tree
+## A árvore
 
-A Gomory-Hu tree has the same vertices as the graph and \(n-1\) weighted edges. The minimum cut between any two vertices equals the minimum edge weight on the tree path joining them.
+Uma árvore de Gomory-Hu tem os mesmos vértices do grafo e \(n-1\) arestas ponderadas. O corte mínimo entre quaisquer dois vértices é igual ao menor peso de aresta no caminho da árvore que os une.
 
-## Construction cost
+## Custo de construção
 
-Building the tree needs \(n-1\) maximum-flow computations, one per added tree edge. Each computation splits a current component, so the total is polynomial and independent of the number of vertex pairs.
+Construir a árvore exige \(n-1\) cálculos de fluxo máximo, um para cada aresta adicionada à árvore. Cada cálculo divide uma componente atual, de modo que o total é polinomial e independente do número de pares de vértices.
 
-## Cuts on the tree
+## Cortes na árvore
 
-Removing a tree edge splits the vertices into the two sides of the corresponding minimum cut. The \(n-1\) tree edges therefore encode \(n-1\) distinct cuts that answer all \(\binom{n}{2}\) pairwise queries.
+Remover uma aresta da árvore divide os vértices nos dois lados do corte mínimo correspondente. As \(n-1\) arestas da árvore codificam, portanto, \(n-1\) cortes distintos que respondem a todas as \(\binom{n}{2}\) consultas entre pares.
 
-To check your understanding, count the tree edges, count the flow computations and remove one tree edge.
+Para verificar seu entendimento, conte as arestas da árvore, conte os cálculos de fluxo e remova uma aresta da árvore.
 
-One weighted tree answers every pairwise minimum-cut question in the original graph.
+Uma única árvore ponderada responde a toda pergunta de corte mínimo entre pares no grafo original.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

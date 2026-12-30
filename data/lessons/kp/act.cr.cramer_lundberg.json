@@ -1,29 +1,29 @@
 [
   {
-    "label": "Premium rate with safety loading",
-    "section": "Premium rate with safety loading",
+    "label": "Prêmio com carregamento de segurança",
+    "section": "Taxa de prêmio com carregamento de segurança",
     "subgoals": [
-      "Write $c=(1+\\theta)\\lambda\\mu$ and compute the premium rate",
-      "Check the net profit condition $c>\\lambda\\mu$",
-      "Distinguish expected claim outgo $\\lambda\\mu$ from premium rate"
+      "Escrever $c=(1+\\theta)\\lambda\\mu$ e calcular a taxa de prêmio",
+      "Verificar a condição de lucro líquido $c>\\lambda\\mu$",
+      "Distinguir a saída esperada de sinistros $\\lambda\\mu$ da taxa de prêmio"
     ]
   },
   {
-    "label": "Expected surplus at time t",
-    "section": "Expected surplus at time t",
+    "label": "Superávit esperado no tempo t",
+    "section": "Excedente esperado no tempo t",
     "subgoals": [
-      "Derive $\\mathrm{E}[U(t)]=u+(c-\\lambda\\mu)t$ from compound Poisson moments",
-      "Evaluate expected surplus at a stated time $t$",
-      "Explain how positive drift depends on the safety loading"
+      "Deduzir $\\mathrm{E}[U(t)]=u+(c-\\lambda\\mu)t$ a partir dos momentos do processo de Poisson composto",
+      "Calcular o superávit esperado em um tempo $t$ dado",
+      "Explicar como a deriva positiva depende do carregamento de segurança"
     ]
   },
   {
-    "label": "Surplus before the first claim",
-    "section": "Surplus before the first claim",
+    "label": "Superávit antes do primeiro sinistro",
+    "section": "Excedente antes do primeiro sinistro",
     "subgoals": [
-      "Compute $\\mathrm{E}[U(T^-)]=u+c/\\lambda$ for the first arrival time",
-      "Show cancellation of $\\lambda$ in $u+(1+\\theta)\\mu$",
-      "Identify the error of multiplying instead of dividing by $\\lambda$"
+      "Calcular $\\mathrm{E}[U(T^-)]=u+c/\\lambda$ para o instante da primeira chegada",
+      "Mostrar o cancelamento de $\\lambda$ em $u+(1+\\theta)\\mu$",
+      "Identificar o erro de multiplicar em vez de dividir por $\\lambda$"
     ]
   }
 ]

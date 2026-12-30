@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stable and unstable sets",
-    "section": "Stable and unstable sets",
+    "label": "Conjuntos estável e instável",
+    "section": "Conjuntos estável e instável",
     "subgoals": [
-      "Define the stable set",
-      "Define the unstable set",
-      "Compare the two time directions"
+      "Definir o conjunto estável",
+      "Definir o conjunto instável",
+      "Comparar os dois sentidos do tempo"
     ]
   },
   {
-    "label": "The manifold theorem",
-    "section": "The manifold theorem",
+    "label": "O teorema da variedade",
+    "section": "O teorema das variedades",
     "subgoals": [
-      "Count the stable eigenvalues",
-      "Read the manifold dimension",
-      "Identify the tangent space"
+      "Contar os autovalores estáveis",
+      "Ler a dimensão da variedade",
+      "Identificar o espaço tangente"
     ]
   },
   {
-    "label": "Global consequences",
-    "section": "Global consequences",
+    "label": "Consequências globais",
+    "section": "Consequências globais",
     "subgoals": [
-      "Extend the manifolds globally",
-      "Look for an intersection",
-      "Recognise a homoclinic tangle"
+      "Estender as variedades globalmente",
+      "Procurar uma interseção",
+      "Reconhecer um emaranhado homoclínico"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Binomial trees and binomial heaps: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores binomiais e heaps binomiais: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Binomial trees and binomial heaps",
-      "Identify the variables, constraints and hypotheses in Binomial trees and binomial heaps",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores binomiais e heaps binomiais",
+      "Identificar as variáveis, restrições e hipóteses em árvores binomiais e heaps binomiais",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Binomial trees and binomial heaps: core result",
+    "label": "Resultado central",
+    "section": "Árvores binomiais e heaps binomiais: resultado central",
     "subgoals": [
-      "Explain the central statement for Binomial trees and binomial heaps in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores binomiais e heaps binomiais em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Binomial trees and binomial heaps: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores binomiais e heaps binomiais: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Binomial trees and binomial heaps",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores binomiais e heaps binomiais",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

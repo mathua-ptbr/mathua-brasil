@@ -1,29 +1,29 @@
 [
   {
-    "label": "Derivatives cannot jump",
-    "section": "Derivatives cannot jump",
+    "label": "Derivadas não podem saltar",
+    "section": "Derivadas não podem saltar",
     "subgoals": [
-      "State the intermediate value property",
-      "Apply it to the derivative",
-      "Forbid a jump in the derivative"
+      "Enunciar a propriedade do valor intermediário",
+      "Aplicá-la à derivada",
+      "Proibir um salto na derivada"
     ]
   },
   {
-    "label": "Proof idea",
-    "section": "Proof idea",
+    "label": "Ideia da demonstração",
+    "section": "Ideia da demonstração",
     "subgoals": [
-      "Subtract the linear function of the target slope",
-      "Show the difference is not monotone",
-      "Find its critical point"
+      "Subtrair a função linear da inclinação alvo",
+      "Mostrar que a diferença não é monótona",
+      "Encontrar seu ponto crítico"
     ]
   },
   {
-    "label": "The oscillation example",
-    "section": "The oscillation example",
+    "label": "O exemplo oscilante",
+    "section": "O exemplo da oscilação",
     "subgoals": [
-      "Differentiate the oscillating product",
-      "Watch the derivative have no limit",
-      "Check it still takes intermediate values"
+      "Derivar o produto oscilante",
+      "Observar que a derivada não tem limite",
+      "Verificar que ela ainda assume valores intermediários"
     ]
   }
 ]

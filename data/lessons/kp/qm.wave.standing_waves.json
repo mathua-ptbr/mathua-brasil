@@ -1,29 +1,29 @@
 [
   {
-    "label": "Interference of counter-propagating waves",
-    "section": "Interference of counter-propagating waves",
+    "label": "Interferência de ondas contrapropagantes",
+    "section": "Interferência de ondas contrapropagantes",
     "subgoals": [
-      "Factor a counter-propagating wave sum into spatial envelope 2A sin(kx) and temporal oscillation cos(wt)",
-      "Locate node and antinode coordinates from wavenumber k and node spacing lambda/2",
-      "Compute maximum transverse speed at an antinode from standing-wave amplitude and angular frequency"
+      "Fatorar uma soma de ondas contrapropagantes em envoltória espacial 2A sin(kx) e oscilação temporal cos(wt)",
+      "Localizar as coordenadas de nós e ventres a partir do número de onda k e do espaçamento entre nós lambda/2",
+      "Calcular a velocidade transversal máxima em um ventre a partir da amplitude da onda estacionária e da frequência angular"
     ]
   },
   {
-    "label": "Fixed-end string harmonics",
-    "section": "Fixed-end string harmonics",
+    "label": "Harmônicos de corda com extremidades fixas",
+    "section": "Harmônicos de corda com extremidades fixas",
     "subgoals": [
-      "Compute harmonic frequencies f_n = n v / (2L) and wavelengths lambda_n = 2L/n for clamped strings",
-      "Determine harmonic index n from adjacent resonant frequencies or interior node counts",
-      "Relate string tension and mass density to the fundamental and overtone frequencies"
+      "Calcular as frequências harmônicas f_n = n v / (2L) e os comprimentos de onda lambda_n = 2L/n para cordas fixas",
+      "Determinar o índice harmônico n a partir de frequências ressonantes adjacentes ou da contagem de nós internos",
+      "Relacionar a tração e a densidade linear de massa da corda às frequências fundamental e dos harmônicos superiores"
     ]
   },
   {
-    "label": "Open-closed pipe resonances",
-    "section": "Open-closed pipe resonances",
+    "label": "Ressonâncias em tubo aberto-fechado",
+    "section": "Ressonâncias de tubo aberto-fechado",
     "subgoals": [
-      "Apply odd-harmonic resonance condition f_m = (2m - 1) v / (4L) for closed-open acoustic pipes",
-      "Distinguish open-open and closed-open boundary spectra from measured adjacent resonance spacing",
-      "Compute pipe length required to resonate at a target acoustic frequency"
+      "Aplicar a condição de ressonância em harmônicos ímpares f_m = (2m - 1) v / (4L) para tubos acústicos fechados-abertos",
+      "Distinguir os espectros de extremidades aberto-aberto e fechado-aberto a partir do espaçamento medido entre ressonâncias adjacentes",
+      "Calcular o comprimento do tubo necessário para ressoar em uma frequência acústica alvo"
     ]
   }
 ]

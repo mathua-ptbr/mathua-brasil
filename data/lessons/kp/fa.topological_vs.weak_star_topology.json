@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluation functionals and the weak-star topology",
-    "section": "Evaluation functionals and the weak-star topology",
+    "label": "Funcionais de avaliação e a topologia fraca-estrela",
+    "section": "Funcionais de avaliação e a topologia fraca-estrela",
     "subgoals": [
-      "Describe weak-star neighborhoods using finitely many evaluations",
-      "Prove that weak-star convergence is pointwise convergence on X",
-      "Compare weak-star and weak topologies using the canonical embedding"
+      "Descrever vizinhanças fraca-estrela usando um número finito de avaliações",
+      "Provar que a convergência fraca-estrela é a convergência pontual em X",
+      "Comparar as topologias fraca-estrela e fraca usando o mergulho canônico"
     ]
   },
   {
-    "label": "Weak-star seminorms and bounded sets",
-    "section": "Weak-star seminorms and bounded sets",
+    "label": "Seminormas fraca-estrela e conjuntos limitados",
+    "section": "Seminormas fraca-estrela e conjuntos limitados",
     "subgoals": [
-      "Use uniform boundedness to turn weak-star boundedness into norm boundedness",
-      "Give a weak-star convergent sequence that fails norm convergence",
-      "Evaluate weak-star seminorms from a finite list of vectors"
+      "Usar a limitação uniforme para transformar a limitação fraca-estrela em limitação na norma",
+      "Dar uma sequência fraca-estrela convergente que não converge em norma",
+      "Calcular seminormas fraca-estrela a partir de uma lista finita de vetores"
     ]
   },
   {
-    "label": "Extreme points of dual unit balls",
-    "section": "Extreme points of dual unit balls",
+    "label": "Pontos extremos das bolas unitárias do dual",
+    "section": "Pontos extremos das bolas unitárias duais",
     "subgoals": [
-      "Count extreme points of a finite-dimensional L-infinity unit ball",
-      "Check the sign-vector extreme point condition coordinate by coordinate",
-      "Explain why scalar rescaling preserves the extreme point count"
+      "Contar os pontos extremos de uma bola unitária de L-infinito de dimensão finita",
+      "Verificar a condição de ponto extremo do vetor de sinais coordenada por coordenada",
+      "Explicar por que a reescalagem escalar preserva a contagem de pontos extremos"
     ]
   }
 ]

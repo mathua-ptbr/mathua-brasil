@@ -1,29 +1,29 @@
 [
   {
-    "label": "The labelings",
-    "section": "The labelings",
+    "label": "As rotulações",
+    "section": "As rotulagens",
     "subgoals": [
-      "Count the labellings",
-      "Realise one",
-      "Realise all"
+      "Contar as rotulações",
+      "Realizar uma",
+      "Realizar todas"
     ]
   },
   {
-    "label": "Realisation",
-    "section": "Realisation",
+    "label": "Realização",
+    "section": "Realização",
     "subgoals": [
-      "Pick a hypothesis",
-      "Match the labels",
-      "Ignore the rest"
+      "Escolher uma hipótese",
+      "Ajustar os rótulos",
+      "Ignorar o restante"
     ]
   },
   {
-    "label": "Monotonicity",
-    "section": "Monotonicity",
+    "label": "Monotonicidade",
+    "section": "Monotonicidade",
     "subgoals": [
-      "Take a subset",
-      "Keep shattering",
-      "Add a point"
+      "Tomar um subconjunto",
+      "Manter o shattering",
+      "Adicionar um ponto"
     ]
   }
 ]

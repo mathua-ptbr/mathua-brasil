@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convert to standard form",
-    "section": "Converting a model",
+    "label": "Converter para a forma padrão",
+    "section": "Convertendo um modelo",
     "subgoals": [
-      "negate a maximizing objective",
-      "add slack variables for inequalities",
-      "split free variables"
+      "negar um objetivo de maximização",
+      "adicionar variáveis de folga para as desigualdades",
+      "separar variáveis livres"
     ]
   },
   {
-    "label": "Read the matrix",
-    "section": "Reading the matrix",
+    "label": "Ler a matriz",
+    "section": "Lendo a matriz",
     "subgoals": [
-      "identify columns and rows",
-      "check the right-hand side signs",
-      "recover the objective row"
+      "identificar colunas e linhas",
+      "verificar os sinais do lado direito",
+      "recuperar a linha do objetivo"
     ]
   },
   {
-    "label": "Count basic variables",
-    "section": "Counting basic variables",
+    "label": "Contar as variáveis básicas",
+    "section": "Contando variáveis básicas",
     "subgoals": [
-      "count equality constraints",
-      "count columns",
-      "compute non-basic variables"
+      "contar as restrições de igualdade",
+      "contar as colunas",
+      "calcular as variáveis não básicas"
     ]
   }
 ]

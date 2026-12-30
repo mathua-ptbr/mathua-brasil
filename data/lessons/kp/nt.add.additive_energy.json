@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Form all sums",
-      "Count equal pairs",
-      "Include trivial quadruples"
+      "Formar todas as somas",
+      "Contar pares iguais",
+      "Incluir quádruplas triviais"
     ]
   },
   {
-    "label": "Bounds",
-    "section": "Bounds",
+    "label": "Cotas",
+    "section": "Cotas",
     "subgoals": [
-      "Lower bound",
-      "Upper bound",
-      "Compare the powers"
+      "Cota inferior",
+      "Cota superior",
+      "Comparar as potências"
     ]
   },
   {
-    "label": "Structure",
-    "section": "Structure",
+    "label": "Estrutura",
+    "section": "Estrutura",
     "subgoals": [
-      "Force a progression",
-      "State pseudorandomness",
-      "Connect the extremes"
+      "Forçar uma progressão",
+      "Enunciar a pseudorrandomicidade",
+      "Conectar os extremos"
     ]
   }
 ]

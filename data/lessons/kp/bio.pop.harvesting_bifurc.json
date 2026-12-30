@@ -1,29 +1,29 @@
 [
   {
-    "label": "Constant-yield harvest and equilibrium equation",
-    "section": "Constant-yield harvest and equilibrium equation",
+    "label": "Colheita de rendimento constante e equação de equilíbrio",
+    "section": "Colheita de rendimento constante e equação de equilíbrio",
     "subgoals": [
-      "Set dN/dt=0 and reduce the constant-harvest equilibrium to a quadratic",
-      "Find the harvest threshold where the discriminant vanishes",
-      "Identify which equilibrium is stable and which is unstable"
+      "Igualar dN/dt=0 e reduzir o equilíbrio de colheita constante a uma equação do 2º grau",
+      "Encontrar o limiar de colheita em que o discriminante se anula",
+      "Identificar qual equilíbrio é estável e qual é instável"
     ]
   },
   {
-    "label": "Maximum sustainable yield",
-    "section": "Maximum sustainable yield",
+    "label": "Rendimento máximo sustentável",
+    "section": "Rendimento máximo sustentável",
     "subgoals": [
-      "Maximize rN(1-N/K) over N to obtain MSY",
-      "Show that MSY occurs at half carrying capacity",
-      "Explain why harvesting at MSY has zero margin against perturbations"
+      "Maximizar rN(1-N/K) em relação a N para obter o RMS",
+      "Mostrar que o RMS ocorre na metade da capacidade de suporte",
+      "Explicar por que a colheita no RMS tem margem nula contra perturbações"
     ]
   },
   {
-    "label": "Saddle-node tipping and effort",
-    "section": "Saddle-node tipping and effort",
+    "label": "Ponto de virada sela-nó e esforço",
+    "section": "Tipping de nó-sela e esforço",
     "subgoals": [
-      "Derive the saddle-node condition from tangency of growth and harvest",
-      "Compute the effort maximizing yield in the Schaefer model",
-      "Show that no positive equilibrium exists above the critical harvest"
+      "Deduzir a condição de sela-nó a partir da tangência entre crescimento e colheita",
+      "Calcular o esforço que maximiza o rendimento no modelo de Schaefer",
+      "Mostrar que não existe equilíbrio positivo acima da colheita crítica"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Central death rate from deaths and exposure",
-    "section": "Central death rate from deaths and exposure",
+    "label": "Taxa central de mortalidade a partir de óbitos e exposição",
+    "section": "Taxa central de mortalidade a partir de óbitos e exposição",
     "subgoals": [
-      "Compute $m_x=d/E_x$ from deaths and central exposure",
-      "Derive the UDD exposure $E_x=l_x-d_x/2$ from linear survivorship",
-      "Explain why $m_x$ can exceed one while $q_x$ cannot"
+      "Calcular $m_x=d/E_x$ a partir dos óbitos e da exposição central",
+      "Deduzir a exposição sob UDD $E_x=l_x-d_x/2$ a partir da sobrevivência linear",
+      "Explicar por que $m_x$ pode ultrapassar um, enquanto $q_x$ não pode"
     ]
   },
   {
-    "label": "Central death rate from q_x under UDD",
-    "section": "Central death rate from q_x under UDD",
+    "label": "Taxa central de mortalidade a partir de q_x sob UDD",
+    "section": "Taxa central de mortalidade a partir de q_x sob DUD",
     "subgoals": [
-      "Convert $m_x$ to $q_x=2m_x/(2+m_x)$ under UDD",
-      "Evaluate the conversion for a specified $m_x$",
-      "Check the small-mortality limit $q_x\\approx m_x$"
+      "Converter $m_x$ em $q_x=2m_x/(2+m_x)$ sob UDD",
+      "Calcular a conversão para um $m_x$ especificado",
+      "Verificar o limite de mortalidade pequena $q_x\\approx m_x$"
     ]
   },
   {
-    "label": "Standard error of the central death rate",
-    "section": "Standard error of the central death rate",
+    "label": "Erro padrão da taxa central de mortalidade",
+    "section": "Erro padrão da taxa central de mortalidade",
     "subgoals": [
-      "Derive the Poisson standard error $\\sqrt{d}/E$ of the rate estimator",
-      "Compute a standard error from observed deaths and exposure",
-      "Identify when clustering invalidates the Poisson variance"
+      "Deduzir o erro padrão de Poisson $\\sqrt{d}/E$ do estimador da taxa",
+      "Calcular um erro padrão a partir dos óbitos observados e da exposição",
+      "Identificar quando o agrupamento invalida a variância de Poisson"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Hamiltonian Cycles
+# Ciclos Hamiltonianos
 
-## Visiting Every Vertex Once
+## Visitando Cada Vértice Uma Vez
 
-A Hamiltonian cycle is a closed walk that visits every vertex of a graph exactly once and returns to its starting point. The definition is about vertices rather than edges, which is what separates it from an Eulerian circuit. A graph that has such a cycle is called Hamiltonian.
+Um ciclo hamiltoniano é um passeio fechado que visita cada vértice de um grafo exatamente uma vez e retorna ao seu ponto de partida. A definição diz respeito aos vértices, e não às arestas, o que o distingue de um circuito euleriano. Um grafo que possui tal ciclo é chamado de hamiltoniano.
 
-Deciding whether a graph is Hamiltonian is hard in general, so courses rely on sufficient conditions and on small families whose structure is known. Complete graphs are the simplest example, because every possible edge is present. Cycles themselves are Hamiltonian by definition.
+Decidir se um grafo é hamiltoniano é difícil em geral, por isso os cursos se apoiam em condições suficientes e em pequenas famílias cuja estrutura é conhecida. Os grafos completos são o exemplo mais simples, porque todas as arestas possíveis estão presentes. Os próprios ciclos são hamiltonianos por definição.
 
-## Dirac's Sufficient Condition
+## A Condição Suficiente de Dirac
 
-Dirac's theorem says that a simple graph on n at least three vertices is Hamiltonian when every vertex has degree at least n/2. The hypothesis is sufficient but not necessary, so a graph can be Hamiltonian with smaller degrees. The theorem is most useful when the graph is dense.
+O teorema de Dirac afirma que um grafo simples com n pelo menos três vértices é hamiltoniano quando todo vértice tem grau pelo menos n/2. A hipótese é suficiente, mas não necessária, de modo que um grafo pode ser hamiltoniano com graus menores. O teorema é mais útil quando o grafo é denso.
 
-To apply the condition, compute the minimum degree and compare it with half the vertex count. If the bound holds, the graph is Hamiltonian without any further search. If the bound fails, the theorem says nothing and another argument is needed.
+Para aplicar a condição, calcule o grau mínimo e compare-o com a metade do número de vértices. Se a cota for satisfeita, o grafo é hamiltoniano sem qualquer busca adicional. Se a cota falhar, o teorema nada diz e outro argumento é necessário.
 
-## Counting Cycles
+## Contando Ciclos
 
-The complete graph K_n has (n-1)!/2 distinct Hamiltonian cycles. Fixing one starting vertex removes the rotational choices, and reversing the order removes the two directions. The formula grows quickly, which is why listing cycles by hand is practical only for very small n.
+O grafo completo K_n tem (n-1)!/2 ciclos hamiltonianos distintos. Fixar um vértice inicial elimina as escolhas rotacionais, e inverter a ordem elimina as duas direções. A fórmula cresce rapidamente, e é por isso que listar ciclos manualmente só é prático para n muito pequeno.
 
-For a cycle graph C_n there is exactly one Hamiltonian cycle, namely the cycle itself. Counting Hamiltonian cycles therefore depends strongly on the graph family, not only on the number of vertices.
+Para um grafo ciclo C_n há exatamente um ciclo hamiltoniano, a saber, o próprio ciclo. Portanto, contar ciclos hamiltonianos depende fortemente da família de grafos, e não apenas do número de vértices.

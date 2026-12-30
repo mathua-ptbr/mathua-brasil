@@ -1,29 +1,29 @@
 [
   {
-    "label": "The determinant",
-    "section": "The determinant",
+    "label": "O determinante",
+    "section": "O determinante",
     "subgoals": [
-      "Build the matrix of a linear map",
-      "Take its determinant",
-      "Compute it for a given transformation"
+      "Construir a matriz de uma transformação linear",
+      "Calcular o seu determinante",
+      "Calculá-lo para uma transformação dada"
     ]
   },
   {
-    "label": "Area scaling",
-    "section": "Area scaling",
+    "label": "Escala de área",
+    "section": "Escala de área",
     "subgoals": [
-      "Relate the determinant to an area",
-      "Write the changing-area element",
-      "Recognise a singular transformation"
+      "Relacionar o determinante com uma área",
+      "Escrever o elemento de área variável",
+      "Reconhecer uma transformação singular"
     ]
   },
   {
-    "label": "Composition",
-    "section": "Composition",
+    "label": "Composição",
+    "section": "Composição",
     "subgoals": [
-      "Multiply Jacobians of a composition",
-      "Split a change into two",
-      "Use a translation then polar coordinates"
+      "Multiplicar os jacobianos de uma composição",
+      "Dividir uma mudança em duas",
+      "Usar uma translação e depois coordenadas polares"
     ]
   }
 ]

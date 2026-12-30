@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Euler formula",
-    "section": "The Euler formula",
+    "label": "A fórmula de Euler",
+    "section": "A fórmula de Euler",
     "subgoals": [
-      "Count the cells",
-      "Subtract from two",
-      "Read the crosscap number"
+      "Contar as faces",
+      "Subtrair de dois",
+      "Ler o número de crosscaps"
     ]
   },
   {
-    "label": "Projective plane",
-    "section": "Projective plane",
+    "label": "Plano projetivo",
+    "section": "Plano projetivo",
     "subgoals": [
-      "Test planarity of \\(K_5\\)",
-      "Embed it with one crosscap",
-      "Do the same for \\(K_{3,3}\\)"
+      "Testar a planaridade de \\(K_5\\)",
+      "Mergulhá-lo com um crosscap",
+      "Fazer o mesmo para \\(K_{3,3}\\)"
     ]
   },
   {
-    "label": "Comparison with orientable genus",
-    "section": "Comparison with orientable genus",
+    "label": "Comparação com o gênero orientável",
+    "section": "Comparação com o gênero orientável",
     "subgoals": [
-      "Compare the two formulas",
-      "Bound one genus by the other",
-      "Find a smaller example"
+      "Comparar as duas fórmulas",
+      "Limitar um gênero pelo outro",
+      "Encontrar um exemplo menor"
     ]
   }
 ]

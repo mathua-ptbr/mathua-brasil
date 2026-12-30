@@ -1,37 +1,37 @@
-# Law of mass action in biochemical reaction networks
+# Lei da ação das massas em redes de reações bioquímicas
 
-In a well-mixed chemical system the rate of an elementary reaction is proportional to the product of reactant concentrations raised to their stoichiometric coefficients. This empirical law converts a reaction mechanism into a system of polynomial ordinary differential equations. Mass-action kinetics is the standard starting point for enzyme kinetics, signaling networks and microbial models.
+Em um sistema químico bem misturado, a taxa de uma reação elementar é proporcional ao produto das concentrações dos reagentes elevadas aos seus coeficientes estequiométricos. Essa lei empírica converte um mecanismo de reação em um sistema de equações diferenciais ordinárias polinomiais. A cinética de ação das massas é o ponto de partida padrão para a cinética enzimática, redes de sinalização e modelos microbianos.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Consider a fixed-volume well-mixed reactor at constant temperature containing species with concentrations $[A],[B],\dots$ in mol/L or arbitrary concentration units. For an elementary irreversible reaction with stoichiometric coefficients, the reaction rate is $k \prod_i [X_i]^{\nu_i}$ where $k>0$ is the rate constant. Volume is constant so concentration derivatives equal molar production rates. Reactions are elementary and no spatial gradients or stochastic noise are included. For reversible reactions forward and reverse elementary steps are treated separately.
+Considere um reator de volume fixo e bem misturado, a temperatura constante, contendo espécies com concentrações $[A],[B],\dots$ em mol/L ou em unidades de concentração arbitrárias. Para uma reação elementar irreversível com coeficientes estequiométricos, a taxa de reação é $k \prod_i [X_i]^{\nu_i}$, em que $k>0$ é a constante de velocidade. O volume é constante, de modo que as derivadas das concentrações são iguais às taxas de produção molar. As reações são elementares e não se incluem gradientes espaciais nem ruído estocástico. Para reações reversíveis, as etapas elementares direta e inversa são tratadas separadamente.
 
-## Law of mass action for elementary reactions
+## Lei da ação das massas para reações elementares
 
-For an elementary bimolecular reaction $A+B\to C$ with rate constant $k>0$ the reaction rate is $v=k[A][B]$. For a first-order reaction $A\to$ products the rate is $v=k[A]$. The concentration of a product changes at rate $+v$ per stoichiometric coefficient while a reactant changes at rate $-\nu v$. For $A+B\to C$ the mass-action ODEs are $d[A]/dt=d[B]/dt=-k[A][B]$ and $d[C]/dt=k[A][B]$. The units of $k$ depend on reaction order: for first order $k$ has units $1/\text{time}$, for second order $1/(\text{concentration}\cdot\text{time})$. Stoichiometric conservation laws follow because some linear combinations of concentrations have zero time derivative.
+Para uma reação elementar bimolecular $A+B\to C$ com constante de velocidade $k>0$, a taxa de reação é $v=k[A][B]$. Para uma reação de primeira ordem $A\to$ produtos, a taxa é $v=k[A]$. A concentração de um produto varia à taxa $+v$ por coeficiente estequiométrico, enquanto a de um reagente varia à taxa $-\nu v$. Para $A+B\to C$, as EDOs da ação das massas são $d[A]/dt=d[B]/dt=-k[A][B]$ e $d[C]/dt=k[A][B]$. As unidades de $k$ dependem da ordem da reação: para primeira ordem, $k$ tem unidades $1/\text{tempo}$; para segunda ordem, $1/(\text{concentração}\cdot\text{tempo})$. Leis de conservação estequiométrica decorrem do fato de que algumas combinações lineares das concentrações têm derivada temporal nula.
 
-## Reversible first-order equilibrium
+## Equilíbrio reversível de primeira ordem
 
-Consider the reversible first-order interconversion $A\rightleftharpoons B$ with forward rate constant $k_1$ and reverse rate constant $k_2$. Mass action gives $d[A]/dt=-k_1[A]+k_2[B]$ and $d[B]/dt=k_1[A]-k_2[B]$. The total concentration $[A]+[B]=A_0$ is conserved. At equilibrium $d[A]/dt=0$ so $k_1[A]=k_2[B]$ and therefore $[B]/[A]=k_1/k_2$. Combining with $[A]+[B]=A_0$ gives $[B]=\frac{k_1A_0}{k_1+k_2}$ and $[A]=\frac{k_2A_0}{k_1+k_2}$. The relaxation rate toward equilibrium is $k_1+k_2$, so mass-action first-order systems approach equilibrium exponentially.
+Considere a interconversão reversível de primeira ordem $A\rightleftharpoons B$ com constante de velocidade direta $k_1$ e constante de velocidade inversa $k_2$. A ação das massas fornece $d[A]/dt=-k_1[A]+k_2[B]$ e $d[B]/dt=k_1[A]-k_2[B]$. A concentração total $[A]+[B]=A_0$ é conservada. No equilíbrio, $d[A]/dt=0$, logo $k_1[A]=k_2[B]$ e, portanto, $[B]/[A]=k_1/k_2$. Combinando com $[A]+[B]=A_0$, obtém-se $[B]=\frac{k_1A_0}{k_1+k_2}$ e $[A]=\frac{k_2A_0}{k_1+k_2}$. A taxa de relaxação em direção ao equilíbrio é $k_1+k_2$, de modo que sistemas de primeira ordem com ação das massas se aproximam do equilíbrio exponencialmente.
 
-## Derivation
+## Dedução
 
-### Second-order decay kinetics
+### Cinética de decaimento de segunda ordem
 
-For a second-order decay obeying $d[A]/dt=-k[A]^2$ with $A(0)=A_0>0$, separation of variables gives $\int_{A_0}^{A} -\frac{dA}{A^2}=\int_0^t k\,dt$. Integrating gives $\frac{1}{A}-\frac{1}{A_0}=kt$, so $A(t)=\frac{A_0}{1+kA_0t}$. Unlike first-order decay, the half-life depends on initial concentration and is $t_{1/2}=1/(kA_0)$. The concentration declines slowly at long times because the rate $kA^2$ vanishes as $A$ becomes small. For equal-concentration bimolecular reaction with stoichiometric factor two the effective coefficient in front of $A^2$ is $2k$; one must track stoichiometry when applying the formula.
+Para um decaimento de segunda ordem que obedece a $d[A]/dt=-k[A]^2$ com $A(0)=A_0>0$, a separação de variáveis fornece $\int_{A_0}^{A} -\frac{dA}{A^2}=\int_0^t k\,dt$. Integrando, obtém-se $\frac{1}{A}-\frac{1}{A_0}=kt$, logo $A(t)=\frac{A_0}{1+kA_0t}$. Diferentemente do decaimento de primeira ordem, a meia-vida depende da concentração inicial e é $t_{1/2}=1/(kA_0)$. A concentração diminui lentamente em tempos longos porque a taxa $kA^2$ tende a zero à medida que $A$ se torna pequeno. Para uma reação bimolecular com concentrações iguais e fator estequiométrico dois, o coeficiente efetivo que multiplica $A^2$ é $2k$; é preciso acompanhar a estequiometria ao aplicar a fórmula.
 
-## Worked example
+## Exemplo resolvido
 
-For a second-order decay with $k=0.05$ per concentration per hour and $A_0=4$, after $t=5$ hours $A(5)=\frac{4}{1+0.05\cdot 4\cdot 5}=\frac{4}{1+1}=2$. The half-life is $1/(kA_0)=1/(0.05\cdot 4)=5$ hours, consistent with the calculation. For the reversible reaction $A\rightleftharpoons B$ with $k_1=2$ per hour, $k_2=1$ per hour and $A_0=30$, equilibrium has $[B]=2\cdot 30/(2+1)=20$ and $[A]=10$. The ratio $[B]/[A]=2$ equals $k_1/k_2$. The relaxation rate is $k_1+k_2=3$ per hour, so a small perturbation decays as $e^{-3t}$.
+Para um decaimento de segunda ordem com $k=0,05$ por concentração por hora e $A_0=4$, após $t=5$ horas tem-se $A(5)=\frac{4}{1+0,05\cdot 4\cdot 5}=\frac{4}{1+1}=2$. A meia-vida é $1/(kA_0)=1/(0,05\cdot 4)=5$ horas, o que é consistente com o cálculo. Para a reação reversível $A\rightleftharpoons B$ com $k_1=2$ por hora, $k_2=1$ por hora e $A_0=30$, o equilíbrio tem $[B]=2\cdot 30/(2+1)=20$ e $[A]=10$. A razão $[B]/[A]=2$ é igual a $k_1/k_2$. A taxa de relaxação é $k_1+k_2=3$ por hora, de modo que uma pequena perturbação decai como $e^{-3t}$.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-Mass action for an elementary step is not valid as a complete rate law for a multi-step enzyme mechanism when intermediates are not at steady state; blindly applying $k[A][B]$ can ignore saturation. For a reaction with stoichiometry $2A\to P$, writing $d[A]/dt=-k[A]^2$ omits the stoichiometric factor and gives the wrong half-life by a factor of two. Reversible mass-action systems can also have detailed balance constraints when cycles exist; arbitrary forward and reverse constants around a cycle violate thermodynamics and can produce unphysical net flux. Finally, mass action ignores spatial inhomogeneity and molecular noise at small copy numbers.
+A ação das massas para uma etapa elementar não é válida como lei de velocidade completa para um mecanismo enzimático de várias etapas quando os intermediários não estão em estado estacionário; aplicar cegamente $k[A][B]$ pode ignorar a saturação. Para uma reação com estequiometria $2A\to P$, escrever $d[A]/dt=-k[A]^2$ omite o fator estequiométrico e fornece a meia-vida errada por um fator de dois. Sistemas reversíveis de ação das massas também podem ter restrições de balanço detalhado quando existem ciclos; constantes diretas e inversas arbitrárias em torno de um ciclo violam a termodinâmica e podem produzir fluxo líquido não físico. Por fim, a ação das massas ignora a inhomogeneidade espacial e o ruído molecular em números de cópias pequenos.
 
-### Common mistake
+### Erro comum
 
-Students often write the bimolecular rate as $k([A]+[B])$ or $k[A]/[B]$ instead of $k[A][B]$. They also forget that product concentration increases by the same rate that reactants decrease only when stoichiometric coefficients match. For first-order decay they mistakenly use the second-order half-life $1/(kA_0)$ instead of $\ln 2/k$. Finally, when integrating $d[A]/dt=-k[A]^2$ they may drop the initial concentration from the denominator and write $A=A_0/(1+kt)$.
+Os estudantes frequentemente escrevem a taxa bimolecular como $k([A]+[B])$ ou $k[A]/[B]$ em vez de $k[A][B]$. Também esquecem que a concentração do produto aumenta à mesma taxa com que os reagentes diminuem apenas quando os coeficientes estequiométricos coincidem. Para o decaimento de primeira ordem, usam por engano a meia-vida de segunda ordem $1/(kA_0)$ em vez de $\ln 2/k$. Por fim, ao integrar $d[A]/dt=-k[A]^2$, podem omitir a concentração inicial do denominador e escrever $A=A_0/(1+kt)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on separable differential equations and matrix multiplication. It leads to Michaelis-Menten kinetics, Hill regulation and gene regulatory networks.
+Esta aula se apoia em equações diferenciais separáveis e multiplicação de matrizes. Ela conduz à cinética de Michaelis-Menten, à regulação de Hill e às redes de regulação gênica.

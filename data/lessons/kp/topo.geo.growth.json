@@ -1,29 +1,29 @@
 [
   {
-    "label": "Abelian groups",
-    "section": "Abelian groups",
+    "label": "Grupos abelianos",
+    "section": "Grupos abelianos",
     "subgoals": [
-      "Read the dimension",
-      "Check the line",
-      "Check the plane"
+      "Ler a dimensão",
+      "Verificar a reta",
+      "Verificar o plano"
     ]
   },
   {
-    "label": "Products",
-    "section": "Products",
+    "label": "Produtos",
+    "section": "Produtos",
     "subgoals": [
-      "Add the degrees",
-      "Check two lines",
-      "Check a line and a plane"
+      "Somar os graus",
+      "Verificar duas retas",
+      "Verificar uma reta e um plano"
     ]
   },
   {
-    "label": "Free groups",
-    "section": "Free groups",
+    "label": "Grupos livres",
+    "section": "Grupos livres",
     "subgoals": [
-      "Recognise exponential growth",
-      "Check rank two",
-      "Compare with abelian groups"
+      "Reconhecer o crescimento exponencial",
+      "Verificar o posto dois",
+      "Comparar com grupos abelianos"
     ]
   }
 ]

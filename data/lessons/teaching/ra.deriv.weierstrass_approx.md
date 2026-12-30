@@ -1,19 +1,19 @@
-# The Weierstrass Approximation Theorem
+# O Teorema da Aproximação de Weierstrass
 
-## Polynomial approximation
+## Aproximação polinomial
 
-Every continuous function on a closed bounded interval can be approximated uniformly by polynomials. For every positive epsilon there is a polynomial whose distance from the function, measured in the supremum norm, is smaller than epsilon. The polynomial can be chosen with real coefficients and its degree depends on the function and on epsilon.
+Toda função contínua em um intervalo fechado e limitado pode ser aproximada uniformemente por polinômios. Para todo épsilon positivo existe um polinômio cuja distância até a função, medida na norma do supremo, é menor que épsilon. O polinômio pode ser escolhido com coeficientes reais e seu grau depende da função e de épsilon.
 
-The theorem does not claim that the approximating polynomials are partial sums of a Taylor series. A continuous function need not be differentiable, so its Taylor series may not exist. The approximation is a global construction, not a local expansion around a point.
+O teorema não afirma que os polinômios aproximantes são somas parciais de uma série de Taylor. Uma função contínua não precisa ser diferenciável, de modo que sua série de Taylor pode não existir. A aproximação é uma construção global, não uma expansão local em torno de um ponto.
 
-## Bernstein polynomials
+## Polinômios de Bernstein
 
-One constructive proof uses Bernstein polynomials. The n-th Bernstein polynomial evaluates the function at the binomial probabilities associated with n independent trials. The polynomial is a weighted average of values of the function, with weights that concentrate near the evaluation point as n grows.
+Uma prova construtiva utiliza os polinômios de Bernstein. O n-ésimo polinômio de Bernstein calcula a função nas probabilidades binomiais associadas a n tentativas independentes. O polinômio é uma média ponderada dos valores da função, com pesos que se concentram perto do ponto de avaliação à medida que n cresce.
 
-Bernstein polynomials converge uniformly for every continuous function on the unit interval. The proof uses the weak law of large numbers or a direct estimate of the binomial variance. The rate of convergence can be slow, but uniformity is enough for the theorem.
+Os polinômios de Bernstein convergem uniformemente para toda função contínua no intervalo unitário. A prova usa a lei fraca dos grandes números ou uma estimativa direta da variância binomial. A taxa de convergência pode ser lenta, mas a uniformidade é suficiente para o teorema.
 
-## Density of polynomials
+## Densidade dos polinômios
 
-The theorem says that polynomials are dense in the space of continuous functions with the supremum norm. Consequently every continuous function is a uniform limit of polynomials, and every uniformly convergent sequence of polynomials has a continuous limit. The space of polynomials is not closed, but its closure is the whole space.
+O teorema diz que os polinômios são densos no espaço das funções contínuas com a norma do supremo. Consequentemente, toda função contínua é limite uniforme de polinômios, e toda sequência de polinômios uniformemente convergente tem limite contínuo. O espaço dos polinômios não é fechado, mas seu fecho é o espaço todo.
 
-Approximation extends from a closed interval to compact subsets of higher-dimensional space by a similar construction. It also extends to periodic functions through trigonometric polynomials, which is the content of the Stone-Weierstrass theorem. The Weierstrass theorem is the concrete starting point for that general density result.
+A aproximação se estende de um intervalo fechado para subconjuntos compactos de espaços de dimensão superior por meio de uma construção semelhante. Estende-se também a funções periódicas por meio de polinômios trigonométricos, o que constitui o conteúdo do teorema de Stone-Weierstrass. O teorema de Weierstrass é o ponto de partida concreto para esse resultado geral de densidade.

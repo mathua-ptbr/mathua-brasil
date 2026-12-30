@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three ingredients",
-    "section": "The three ingredients",
+    "label": "Três ingredientes",
+    "section": "Os três ingredientes",
     "subgoals": [
-      "Define the dynamics",
-      "Define the running cost",
-      "Define the terminal cost"
+      "Definir a dinâmica",
+      "Definir o custo corrente",
+      "Definir o custo terminal"
     ]
   },
   {
-    "label": "Decision variable",
-    "section": "The decision variable",
+    "label": "Variável de decisão",
+    "section": "A variável de decisão",
     "subgoals": [
-      "Choose a control function",
-      "Discretise the horizon",
-      "Accept the discretisation choice"
+      "Escolher uma função de controle",
+      "Discretizar o horizonte",
+      "Aceitar a escolha de discretização"
     ]
   },
   {
-    "label": "Constraints",
-    "section": "Constraints",
+    "label": "Restrições",
+    "section": "As restrições",
     "subgoals": [
-      "Bound the control",
-      "Bound the state path",
-      "Couple every instant"
+      "Limitar o controle",
+      "Limitar a trajetória de estado",
+      "Acoplar cada instante"
     ]
   }
 ]

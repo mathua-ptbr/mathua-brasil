@@ -1,17 +1,17 @@
-# Feasible and infeasible sets
+# Conjuntos viáveis e inviáveis
 
-The feasible set is every point that satisfies all constraints at once. It can be a single point, a segment, a polygon, a curve or the empty set, and the last case is not a failure of the solver but a property of the model. Testing a point is the cheapest operation in optimization and the one that catches the most mistakes.
+O conjunto viável é todo ponto que satisfaz todas as restrições ao mesmo tempo. Ele pode ser um único ponto, um segmento, um polígono, uma curva ou o conjunto vazio, e este último caso não é uma falha do solucionador, mas uma propriedade do modelo. Testar um ponto é a operação mais barata em otimização e a que detecta o maior número de erros.
 
-## Testing a point
+## Testando um ponto
 
-Substitute the coordinates into every constraint and record whether each one holds. A point is feasible only when all of them hold, including the variable bounds, which are easy to forget because they are often written once at the top of a model. Report the first violated constraint with its left and right values, since that pair is what makes a rejection actionable.
+Substitua as coordenadas em cada restrição e registre se cada uma delas é satisfeita. Um ponto é viável somente quando todas são satisfeitas, incluindo as restrições de não negatividade das variáveis, que são fáceis de esquecer porque muitas vezes são escritas uma única vez no topo de um modelo. Informe a primeira restrição violada com seus valores à esquerda e à direita, pois é esse par que torna uma rejeição acionável.
 
-## Finding the feasible interval
+## Encontrando o intervalo viável
 
-In one variable, each linear constraint becomes a bound, and the feasible interval is the intersection of those bounds. Solve each inequality for the variable, keep the tightest lower and upper bound, and the interval is feasible exactly when the lower bound does not exceed the upper bound. Two constraints that point away from each other produce an empty interval, which is the one-dimensional picture of infeasibility.
+Em uma variável, cada restrição linear se torna um limite, e o intervalo viável é a interseção desses limites. Resolva cada inequação para a variável, mantenha o limite inferior e o superior mais restritivos, e o intervalo é viável exatamente quando o limite inferior não excede o limite superior. Duas restrições que apontam em sentidos opostos produzem um intervalo vazio, que é a imagem unidimensional da inviabilidade.
 
-## Deciding emptiness
+## Decidindo a vacuidade
 
-A set defined by linear inequalities is empty when the inequalities contradict each other. In one variable this is a bound comparison. In two variables it is a question of whether the half-planes share a point, which can be decided by checking the vertices or by a certificate of infeasibility. Equality constraints reduce the dimension, so a pair of parallel equalities with different constants is immediately empty.
+Um conjunto definido por inequações lineares é vazio quando as inequações se contradizem. Em uma variável, isso é uma comparação de limites. Em duas variáveis, é uma questão de saber se os semiplanos compartilham um ponto, o que pode ser decidido verificando os vértices ou por meio de um certificado de inviabilidade. Restrições de igualdade reduzem a dimensão, de modo que um par de igualdades paralelas com constantes diferentes é imediatamente vazio.
 
-Feasibility is a separate question from optimality. A solver that reports no solution may have found an empty feasible set, and distinguishing that from a numerical failure changes what the modeller should fix.
+A viabilidade é uma questão separada da otimalidade. Um solucionador que informa que não há solução pode ter encontrado um conjunto viável vazio, e distinguir isso de uma falha numérica muda o que o modelador deve corrigir.

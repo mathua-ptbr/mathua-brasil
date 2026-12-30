@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Bound tail sums |sum_{k=n}^m a_k| < eps",
-      "Preview harmonic tails failing",
-      "Flag non-Cauchy as divergent"
+      "Limitar somas de cauda |sum_{k=n}^m a_k| < eps",
+      "Prévia das caudas harmônicas que falham",
+      "Sinalizar como divergente o que não é de Cauchy"
     ]
   },
   {
-    "label": "Cauchy’s convergence criterion",
-    "section": "Cauchy’s convergence criterion",
+    "label": "Critério de convergência de Cauchy",
+    "section": "Critério de convergência de Cauchy",
     "subgoals": [
-      "Require partial sums form Cauchy sequence",
-      "Test tails of sum 1/n^2 with integral bound",
-      "Certify convergence via completeness"
+      "Exigir que as somas parciais formem uma sequência de Cauchy",
+      "Testar as caudas de sum 1/n^2 com cota por integral",
+      "Certificar a convergência via completude"
     ]
   },
   {
-    "label": "Glossary",
-    "section": "Glossary",
+    "label": "Glossário",
+    "section": "Glossário",
     "subgoals": [
-      "Collect partial-sum vs tail-sum terms",
-      "Translate eps-N into tail language",
-      "Point each entry at its series example"
+      "Reunir os termos soma parcial vs soma de cauda",
+      "Traduzir eps-N para a linguagem de caudas",
+      "Apontar cada entrada para seu exemplo de série"
     ]
   }
 ]

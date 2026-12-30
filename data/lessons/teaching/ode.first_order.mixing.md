@@ -1,17 +1,17 @@
-# Mixing Problems
+# Problemas de mistura
 
-**Mixing problem:** A tank of volume $V$ receives brine at rate $r$ with concentration $c$, and the well-mixed solution leaves at the same rate. The amount of salt $Q(t)$ satisfies $Q' = rc - rQ/V$.
+**Problema de mistura:** Um tanque de volume $V$ recebe salmoura a uma taxa $r$ com concentração $c$, e a solução bem misturada escoa à mesma taxa. A quantidade de sal $Q(t)$ satisfaz $Q' = rc - rQ/V$.
 
-## Rate in minus rate out
+## Taxa de entrada menos taxa de saída
 
-The inflow delivers salt at $rc$ kilograms per minute. The outflow carries the current concentration $Q/V$, so it removes salt at $rQ/V$. The difference is the rate of change of $Q$, a first-order linear equation with constant coefficients.
+A entrada fornece sal a $rc$ quilogramas por minuto. A saída carrega a concentração atual $Q/V$, então remove sal a $rQ/V$. A diferença é a taxa de variação de $Q$, uma equação linear de primeira ordem com coeficientes constantes.
 
-## Worked: a brine tank
+## Resolvido: um tanque de salmoura
 
-1. A 100-litre tank receives 0.2 kg/L at 5 L/min and drains at 5 L/min.
-2. The equation is $Q' = 1 - Q/20$.
-3. The limiting amount solves $0 = 1 - Q/20$, so $Q = 20$ kg.
+1. Um tanque de 100 litros recebe 0,2 kg/L a 5 L/min e drena a 5 L/min.
+2. A equação é $Q' = 1 - Q/20$.
+3. A quantidade limite resolve $0 = 1 - Q/20$, então $Q = 20$ kg.
 
-## The limiting amount
+## A quantidade limite
 
-At equilibrium the concentration in the tank equals the inflow concentration, so $Q = Vc$ regardless of the flow rate. The solution approaches that value exponentially with time constant $V/r$: faster flow reaches the limit sooner but does not change the limit. If the inflow and outflow rates differ, the volume changes and the equation gains a time-dependent coefficient.
+No equilíbrio, a concentração no tanque é igual à concentração de entrada, então $Q = Vc$ independentemente da vazão. A solução se aproxima desse valor exponencialmente com constante de tempo $V/r$: uma vazão maior atinge o limite mais cedo, mas não altera o limite. Se as taxas de entrada e saída forem diferentes, o volume muda e a equação ganha um coeficiente que depende do tempo.

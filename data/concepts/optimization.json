@@ -1,7 +1,7 @@
 [
   {
     "id": "optim.problem.anatomy",
-    "label": "Anatomy of an optimization problem",
+    "label": "Anatomia de um problema de otimização",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -18,7 +18,7 @@
   },
   {
     "id": "optim.feasible.set",
-    "label": "Feasible and infeasible sets",
+    "label": "Conjuntos viável e inviável",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -35,7 +35,7 @@
   },
   {
     "id": "optim.local_global",
-    "label": "Local and global minima",
+    "label": "Mínimos locais e globais",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -52,7 +52,7 @@
   },
   {
     "id": "optim.convex_set",
-    "label": "Convex sets",
+    "label": "Conjuntos convexos",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -69,7 +69,7 @@
   },
   {
     "id": "optim.strict_convexity",
-    "label": "Strict convexity and uniqueness",
+    "label": "Convexidade estrita e unicidade",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -87,7 +87,7 @@
   },
   {
     "id": "optim.subgradient",
-    "label": "Subgradients",
+    "label": "Subgradientes",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -105,7 +105,7 @@
   },
   {
     "id": "optim.epigraph",
-    "label": "Epigraphs and sublevel sets",
+    "label": "Epígrafos e conjuntos de subnível",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -123,7 +123,7 @@
   },
   {
     "id": "optim.coercivity",
-    "label": "Coercivity and existence",
+    "label": "Coercividade e existência",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -141,7 +141,7 @@
   },
   {
     "id": "optim.first_order",
-    "label": "First-order optimality",
+    "label": "Otimização de primeira ordem",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -159,7 +159,7 @@
   },
   {
     "id": "optim.second_order",
-    "label": "Second-order optimality and saddle points",
+    "label": "Otimização de segunda ordem e pontos de sela",
     "domain": "optimization",
     "subdomain": "optimization.foundations",
     "grading_type": "numeric",
@@ -177,7 +177,7 @@
   },
   {
     "id": "optim.hessian",
-    "label": "The Hessian matrix",
+    "label": "A matriz hessiana",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -195,7 +195,7 @@
   },
   {
     "id": "optim.gradient_step",
-    "label": "A gradient descent step",
+    "label": "Um passo da descida do gradiente",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -212,7 +212,7 @@
   },
   {
     "id": "optim.step_size",
-    "label": "Step size and convergence",
+    "label": "Tamanho do passo e convergência",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -229,7 +229,7 @@
   },
   {
     "id": "optim.newton_optim",
-    "label": "Newton's method for minimization",
+    "label": "Método de Newton para minimização",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -247,7 +247,7 @@
   },
   {
     "id": "optim.bfgs",
-    "label": "The BFGS update",
+    "label": "A atualização BFGS",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -269,7 +269,7 @@
   },
   {
     "id": "optim.coordinate_descent",
-    "label": "Coordinate descent",
+    "label": "Descida por coordenadas",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -286,7 +286,7 @@
   },
   {
     "id": "optim.conjugate_direction",
-    "label": "Conjugate directions",
+    "label": "Direções conjugadas",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "optim.armijo",
-    "label": "The Armijo condition",
+    "label": "A condição de Armijo",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -321,7 +321,7 @@
   },
   {
     "id": "optim.wolfe",
-    "label": "The Wolfe conditions",
+    "label": "As condições de Wolfe",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -338,7 +338,7 @@
   },
   {
     "id": "optim.trust_region_ratio",
-    "label": "The trust-region ratio",
+    "label": "A razão da região de confiança",
     "domain": "optimization",
     "subdomain": "optimization.unconstrained",
     "grading_type": "numeric",
@@ -356,7 +356,7 @@
   },
   {
     "id": "optim.lp_standard_form",
-    "label": "Linear programming standard form",
+    "label": "Forma padrão da programação linear",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "optim.basic_solution",
-    "label": "Basic feasible solutions",
+    "label": "Soluções básicas viáveis",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -392,7 +392,7 @@
   },
   {
     "id": "optim.simplex_pivot",
-    "label": "The simplex pivot",
+    "label": "O pivô do simplex",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -409,7 +409,7 @@
   },
   {
     "id": "optim.lp_dual",
-    "label": "The dual linear program",
+    "label": "O problema dual de programação linear",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -426,7 +426,7 @@
   },
   {
     "id": "optim.dual_function",
-    "label": "The Lagrange dual function",
+    "label": "A função dual de Lagrange",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -444,7 +444,7 @@
   },
   {
     "id": "optim.weak_duality",
-    "label": "Weak duality",
+    "label": "Dualidade fraca",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -461,7 +461,7 @@
   },
   {
     "id": "optim.strong_duality",
-    "label": "Strong duality",
+    "label": "Dualidade forte",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -479,7 +479,7 @@
   },
   {
     "id": "optim.complementary_slackness",
-    "label": "Complementary slackness",
+    "label": "Folga complementar",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -496,7 +496,7 @@
   },
   {
     "id": "optim.shadow_price",
-    "label": "Shadow prices",
+    "label": "Preços-sombra",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -513,7 +513,7 @@
   },
   {
     "id": "optim.lp_sensitivity",
-    "label": "Sensitivity ranges",
+    "label": "Intervalos de sensibilidade",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -530,7 +530,7 @@
   },
   {
     "id": "optim.kkt",
-    "label": "Karush-Kuhn-Tucker conditions",
+    "label": "Condições de Karush-Kuhn-Tucker",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -548,7 +548,7 @@
   },
   {
     "id": "optim.slater",
-    "label": "Slater's condition",
+    "label": "Condição de Slater",
     "domain": "optimization",
     "subdomain": "optimization.convex",
     "grading_type": "numeric",
@@ -569,7 +569,7 @@
   },
   {
     "id": "optim.equality_lagrange",
-    "label": "Equality-constrained optimization",
+    "label": "Otimização com restrições de igualdade",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -587,7 +587,7 @@
   },
   {
     "id": "optim.active_constraint",
-    "label": "Active and inactive constraints",
+    "label": "Restrições ativas e inativas",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -604,7 +604,7 @@
   },
   {
     "id": "optim.penalty",
-    "label": "Quadratic penalty method",
+    "label": "Método de penalidade quadrática",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -621,7 +621,7 @@
   },
   {
     "id": "optim.barrier",
-    "label": "Logarithmic barrier method",
+    "label": "Método de barreira logarítmica",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -638,7 +638,7 @@
   },
   {
     "id": "optim.augmented_lagrangian",
-    "label": "Augmented Lagrangian",
+    "label": "Lagrangiana aumentada",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -656,7 +656,7 @@
   },
   {
     "id": "optim.projected_gradient",
-    "label": "Projected gradient descent",
+    "label": "Descida do gradiente projetado",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -674,7 +674,7 @@
   },
   {
     "id": "optim.active_set",
-    "label": "Active-set methods",
+    "label": "Métodos de conjunto ativo",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -697,7 +697,7 @@
   },
   {
     "id": "optim.trust_region_subproblem",
-    "label": "The trust-region subproblem",
+    "label": "O subproblema da região de confiança",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -716,7 +716,7 @@
   },
   {
     "id": "optim.kkt_matrix",
-    "label": "The KKT matrix",
+    "label": "A matriz KKT",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -734,7 +734,7 @@
   },
   {
     "id": "optim.duality_gap",
-    "label": "The duality gap",
+    "label": "A lacuna de dualidade",
     "domain": "optimization",
     "subdomain": "optimization.constrained",
     "grading_type": "numeric",
@@ -752,7 +752,7 @@
   },
   {
     "id": "optim.integer_program",
-    "label": "Integer programming",
+    "label": "Programação inteira",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -769,7 +769,7 @@
   },
   {
     "id": "optim.lp_relaxation",
-    "label": "LP relaxation",
+    "label": "Relaxação linear",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -804,7 +804,7 @@
   },
   {
     "id": "optim.cutting_plane",
-    "label": "Cutting planes",
+    "label": "Planos de corte",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -821,7 +821,7 @@
   },
   {
     "id": "optim.knapsack",
-    "label": "The knapsack problem",
+    "label": "O problema da mochila",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -839,7 +839,7 @@
   },
   {
     "id": "optim.transportation",
-    "label": "The transportation problem",
+    "label": "O problema de transporte",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -857,7 +857,7 @@
   },
   {
     "id": "optim.set_cover",
-    "label": "Set cover",
+    "label": "Cobertura de conjuntos",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -875,7 +875,7 @@
   },
   {
     "id": "optim.integrality_gap",
-    "label": "The integrality gap",
+    "label": "A lacuna de integralidade",
     "domain": "optimization",
     "subdomain": "optimization.discrete",
     "grading_type": "numeric",
@@ -897,7 +897,7 @@
   },
   {
     "id": "optim.central_path",
-    "label": "The central path",
+    "label": "O caminho central",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -914,7 +914,7 @@
   },
   {
     "id": "optim.path_following",
-    "label": "Path-following methods",
+    "label": "Métodos de seguimento de caminho",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -931,7 +931,7 @@
   },
   {
     "id": "optim.primal_dual_interior",
-    "label": "Primal-dual interior-point methods",
+    "label": "Métodos de pontos interiores primal-dual",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -949,7 +949,7 @@
   },
   {
     "id": "optim.newton_system",
-    "label": "The interior-point Newton system",
+    "label": "O sistema de Newton de pontos interiores",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -967,7 +967,7 @@
   },
   {
     "id": "optim.conic_program",
-    "label": "Conic programs",
+    "label": "Programas cônicos",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -985,7 +985,7 @@
   },
   {
     "id": "optim.second_order_cone",
-    "label": "Second-order cone programs",
+    "label": "Programas de cone de segunda ordem",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -1002,7 +1002,7 @@
   },
   {
     "id": "optim.semidefinite",
-    "label": "Semidefinite programs",
+    "label": "Programas semidefinidos",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -1019,7 +1019,7 @@
   },
   {
     "id": "optim.dual_certificate",
-    "label": "Dual certificates",
+    "label": "Certificados duais",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -1036,7 +1036,7 @@
   },
   {
     "id": "optim.infeasibility_certificate",
-    "label": "Infeasibility certificates",
+    "label": "Certificados de inviabilidade",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -1053,7 +1053,7 @@
   },
   {
     "id": "optim.interior_convergence",
-    "label": "Convergence of interior-point methods",
+    "label": "Convergência dos métodos de pontos interiores",
     "domain": "optimization",
     "subdomain": "optimization.advanced",
     "grading_type": "numeric",
@@ -1070,7 +1070,7 @@
   },
   {
     "id": "optim.sgd",
-    "label": "Stochastic gradient steps",
+    "label": "Passos de gradiente estocástico",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1087,7 +1087,7 @@
   },
   {
     "id": "optim.mini_batch",
-    "label": "Mini-batch gradients",
+    "label": "Gradientes de mini-lote",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1104,7 +1104,7 @@
   },
   {
     "id": "optim.variance_reduction",
-    "label": "Variance reduction",
+    "label": "Redução de variância",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1122,7 +1122,7 @@
   },
   {
     "id": "optim.momentum",
-    "label": "Momentum",
+    "label": "Momento",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1139,7 +1139,7 @@
   },
   {
     "id": "optim.adagrad",
-    "label": "Adaptive step sizes",
+    "label": "Tamanhos de passo adaptativos",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1174,7 +1174,7 @@
   },
   {
     "id": "optim.learning_rate_schedule",
-    "label": "Step-size schedules",
+    "label": "Cronogramas de tamanho de passo",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1191,7 +1191,7 @@
   },
   {
     "id": "optim.stochastic_noise",
-    "label": "Gradient noise",
+    "label": "Ruído do gradiente",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1208,7 +1208,7 @@
   },
   {
     "id": "optim.sample_complexity",
-    "label": "Sample complexity",
+    "label": "Complexidade amostral",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "optim.online_gradient",
-    "label": "Online gradient descent",
+    "label": "Descida do gradiente online",
     "domain": "optimization",
     "subdomain": "optimization.stochastic",
     "grading_type": "numeric",
@@ -1242,7 +1242,7 @@
   },
   {
     "id": "optim.pareto_dominance",
-    "label": "Pareto dominance",
+    "label": "Dominância de Pareto",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1259,7 +1259,7 @@
   },
   {
     "id": "optim.pareto_front",
-    "label": "The Pareto front",
+    "label": "A fronteira de Pareto",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1276,7 +1276,7 @@
   },
   {
     "id": "optim.weighted_sum",
-    "label": "Weighted-sum scalarisation",
+    "label": "Escalarização por soma ponderada",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1293,7 +1293,7 @@
   },
   {
     "id": "optim.epsilon_constraint",
-    "label": "The epsilon-constraint method",
+    "label": "O método da restrição épsilon",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1310,7 +1310,7 @@
   },
   {
     "id": "optim.goal_programming",
-    "label": "Goal programming",
+    "label": "Programação por metas",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1327,7 +1327,7 @@
   },
   {
     "id": "optim.tradeoff_rate",
-    "label": "Trade-off rates",
+    "label": "Taxas de compromisso",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1344,7 +1344,7 @@
   },
   {
     "id": "optim.kkt_multiobjective",
-    "label": "Multiobjective KKT conditions",
+    "label": "Condições KKT multiobjetivo",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1362,7 +1362,7 @@
   },
   {
     "id": "optim.pareto_optimality",
-    "label": "Pareto optimality tests",
+    "label": "Testes de otimalidade de Pareto",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1379,7 +1379,7 @@
   },
   {
     "id": "optim.nondominated_sort",
-    "label": "Non-dominated sorting",
+    "label": "Ordenação não dominada",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1396,7 +1396,7 @@
   },
   {
     "id": "optim.crowding_distance",
-    "label": "Crowding distance",
+    "label": "Distância de aglomeração",
     "domain": "optimization",
     "subdomain": "optimization.multiobjective",
     "grading_type": "numeric",
@@ -1413,7 +1413,7 @@
   },
   {
     "id": "optim.sparsity",
-    "label": "Sparsity in optimization",
+    "label": "Esparsidade em otimização",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1430,7 +1430,7 @@
   },
   {
     "id": "optim.first_order_method",
-    "label": "First-order methods at scale",
+    "label": "Métodos de primeira ordem em larga escala",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1447,7 +1447,7 @@
   },
   {
     "id": "optim.dual_coordinate",
-    "label": "Dual coordinate ascent",
+    "label": "Ascensão coordenada dual",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1464,7 +1464,7 @@
   },
   {
     "id": "optim.decomposition",
-    "label": "Decomposition",
+    "label": "Decomposição",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1498,7 +1498,7 @@
   },
   {
     "id": "optim.consensus",
-    "label": "Consensus optimization",
+    "label": "Otimização por consenso",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1515,7 +1515,7 @@
   },
   {
     "id": "optim.stochastic_averaging",
-    "label": "Stochastic averaging",
+    "label": "Média estocástica",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1532,7 +1532,7 @@
   },
   {
     "id": "optim.subsampling",
-    "label": "Subsampling",
+    "label": "Subamostragem",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1549,7 +1549,7 @@
   },
   {
     "id": "optim.matrix_free",
-    "label": "Matrix-free methods",
+    "label": "Métodos sem matriz",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1566,7 +1566,7 @@
   },
   {
     "id": "optim.preconditioning",
-    "label": "Preconditioning",
+    "label": "Pré-condicionamento",
     "domain": "optimization",
     "subdomain": "optimization.large_scale",
     "grading_type": "numeric",
@@ -1583,7 +1583,7 @@
   },
   {
     "id": "optim.least_squares",
-    "label": "Least-squares objectives",
+    "label": "Objetivos de mínimos quadrados",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1600,7 +1600,7 @@
   },
   {
     "id": "optim.regularized_least_squares",
-    "label": "Regularised least squares",
+    "label": "Mínimos quadrados regularizados",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1617,7 +1617,7 @@
   },
   {
     "id": "optim.lasso",
-    "label": "The lasso",
+    "label": "O lasso",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1634,7 +1634,7 @@
   },
   {
     "id": "optim.proximal_operator",
-    "label": "Proximal operators",
+    "label": "Operadores proximais",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1651,7 +1651,7 @@
   },
   {
     "id": "optim.proximal_gradient",
-    "label": "Proximal gradient",
+    "label": "Gradiente proximal",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1669,7 +1669,7 @@
   },
   {
     "id": "optim.soft_threshold",
-    "label": "Soft thresholding",
+    "label": "Limiarização suave",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1686,7 +1686,7 @@
   },
   {
     "id": "optim.orthogonal_projection",
-    "label": "Orthogonal projection",
+    "label": "Projeção ortogonal",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1703,7 +1703,7 @@
   },
   {
     "id": "optim.quadratic_program",
-    "label": "Quadratic programs",
+    "label": "Programas quadráticos",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1720,7 +1720,7 @@
   },
   {
     "id": "optim.trust_region_global",
-    "label": "Global convergence of trust region",
+    "label": "Convergência global da região de confiança",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1737,7 +1737,7 @@
   },
   {
     "id": "optim.nonsmooth_optimality",
-    "label": "Nonsmooth optimality",
+    "label": "Otimalidade não suave",
     "domain": "optimization",
     "subdomain": "optimization.structured",
     "grading_type": "numeric",
@@ -1754,7 +1754,7 @@
   },
   {
     "id": "optim.svrg",
-    "label": "Stochastic variance-reduced gradients",
+    "label": "Gradientes estocásticos com variância reduzida",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1772,7 +1772,7 @@
   },
   {
     "id": "optim.saga",
-    "label": "The SAGA estimator",
+    "label": "O estimador SAGA",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1789,7 +1789,7 @@
   },
   {
     "id": "optim.sag",
-    "label": "The SAG estimator",
+    "label": "O estimador SAG",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1806,7 +1806,7 @@
   },
   {
     "id": "optim.control_variate",
-    "label": "Control variates",
+    "label": "Variáveis de controle",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1823,7 +1823,7 @@
   },
   {
     "id": "optim.importance_sampling",
-    "label": "Importance sampling",
+    "label": "Amostragem por importância",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1840,7 +1840,7 @@
   },
   {
     "id": "optim.stratified_sampling",
-    "label": "Stratified sampling",
+    "label": "Amostragem estratificada",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1857,7 +1857,7 @@
   },
   {
     "id": "optim.rank_one_sampling",
-    "label": "Rank-one sampling",
+    "label": "Amostragem de posto um",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1874,7 +1874,7 @@
   },
   {
     "id": "optim.svrg_epoch",
-    "label": "Snapshots and epochs",
+    "label": "Snapshots e épocas",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1891,7 +1891,7 @@
   },
   {
     "id": "optim.gradient_aggregation",
-    "label": "Gradient aggregation",
+    "label": "Agregação de gradientes",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1908,7 +1908,7 @@
   },
   {
     "id": "optim.variance_bound",
-    "label": "Bounds on gradient variance",
+    "label": "Cotas para a variância do gradiente",
     "domain": "optimization",
     "subdomain": "optimization.variance_reduced",
     "grading_type": "numeric",
@@ -1925,7 +1925,7 @@
   },
   {
     "id": "optim.adadelta",
-    "label": "The Adadelta method",
+    "label": "O método Adadelta",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -1959,7 +1959,7 @@
   },
   {
     "id": "optim.adamw",
-    "label": "AdamW and decoupled weight decay",
+    "label": "AdamW e decaimento de peso desacoplado",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -1977,7 +1977,7 @@
   },
   {
     "id": "optim.amsgrad",
-    "label": "AMSGrad and long-term memory",
+    "label": "AMSGrad e memória de longo prazo",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -1994,7 +1994,7 @@
   },
   {
     "id": "optim.bias_correction",
-    "label": "Bias correction in adaptive methods",
+    "label": "Correção de viés em métodos adaptativos",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -2011,7 +2011,7 @@
   },
   {
     "id": "optim.learning_rate_decay",
-    "label": "Learning-rate decay",
+    "label": "Decaimento da taxa de aprendizado",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -2028,7 +2028,7 @@
   },
   {
     "id": "optim.warmup",
-    "label": "Learning-rate warmup",
+    "label": "Aquecimento da taxa de aprendizado",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -2045,7 +2045,7 @@
   },
   {
     "id": "optim.adaptive_regret",
-    "label": "Regret bounds for adaptive methods",
+    "label": "Cotas de arrependimento para métodos adaptativos",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -2062,7 +2062,7 @@
   },
   {
     "id": "optim.per_coordinate_rate",
-    "label": "Per-coordinate step sizes",
+    "label": "Tamanhos de passo por coordenada",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -2079,7 +2079,7 @@
   },
   {
     "id": "optim.weight_decay",
-    "label": "Weight decay as a constraint",
+    "label": "Decaimento de peso como restrição",
     "domain": "optimization",
     "subdomain": "optimization.adaptive",
     "grading_type": "numeric",
@@ -2096,7 +2096,7 @@
   },
   {
     "id": "optim.lp_as_socp",
-    "label": "Linear programs as cone programs",
+    "label": "Programas lineares como programas de cone",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2114,7 +2114,7 @@
   },
   {
     "id": "optim.qp_as_socp",
-    "label": "Convex quadratics as cone programs",
+    "label": "Quadráticas convexas como programas de cone",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2132,7 +2132,7 @@
   },
   {
     "id": "optim.robust_lp",
-    "label": "Robust linear programs",
+    "label": "Programas lineares robustos",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2149,7 +2149,7 @@
   },
   {
     "id": "optim.portfolio_socp",
-    "label": "Portfolio selection as a cone program",
+    "label": "Seleção de carteira como programa de cone",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2166,7 +2166,7 @@
   },
   {
     "id": "optim.sdp_relaxation",
-    "label": "Semidefinite relaxations",
+    "label": "Relaxações semidefinidas",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2184,7 +2184,7 @@
   },
   {
     "id": "optim.max_cut_sdp",
-    "label": "The max-cut relaxation",
+    "label": "A relaxação do corte máximo",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2201,7 +2201,7 @@
   },
   {
     "id": "optim.matrix_completion",
-    "label": "Matrix completion",
+    "label": "Completamento de matrizes",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2218,7 +2218,7 @@
   },
   {
     "id": "optim.certificate_check",
-    "label": "Checking a dual certificate",
+    "label": "Verificação de um certificado dual",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2235,7 +2235,7 @@
   },
   {
     "id": "optim.conic_duality",
-    "label": "Duality over cones",
+    "label": "Dualidade sobre cones",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2253,7 +2253,7 @@
   },
   {
     "id": "optim.cone_membership",
-    "label": "Testing cone membership",
+    "label": "Teste de pertinência a um cone",
     "domain": "optimization",
     "subdomain": "optimization.conic_apps",
     "grading_type": "numeric",
@@ -2270,7 +2270,7 @@
   },
   {
     "id": "optim.dual_decomposition",
-    "label": "Dual decomposition",
+    "label": "Decomposição dual",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2288,7 +2288,7 @@
   },
   {
     "id": "optim.primal_decomposition",
-    "label": "Primal decomposition",
+    "label": "Decomposição primal",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "optim.consensus_admm",
-    "label": "Consensus ADMM",
+    "label": "ADMM de consenso",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2323,7 +2323,7 @@
   },
   {
     "id": "optim.alternating_direction",
-    "label": "The alternating direction step",
+    "label": "O passo de direção alternada",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2340,7 +2340,7 @@
   },
   {
     "id": "optim.block_coordinate",
-    "label": "Block coordinate descent",
+    "label": "Descida por coordenadas em blocos",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2358,7 +2358,7 @@
   },
   {
     "id": "optim.jacobi_iteration",
-    "label": "Jacobi iteration",
+    "label": "Iteração de Jacobi",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2375,7 +2375,7 @@
   },
   {
     "id": "optim.gauss_seidel",
-    "label": "Gauss-Seidel iteration",
+    "label": "Iteração de Gauss-Seidel",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2392,7 +2392,7 @@
   },
   {
     "id": "optim.column_generation",
-    "label": "Column generation",
+    "label": "Geração de colunas",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2410,7 +2410,7 @@
   },
   {
     "id": "optim.dantzig_wolfe",
-    "label": "Dantzig-Wolfe decomposition",
+    "label": "Decomposição de Dantzig-Wolfe",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2427,7 +2427,7 @@
   },
   {
     "id": "optim.benders",
-    "label": "Benders decomposition",
+    "label": "Decomposição de Benders",
     "domain": "optimization",
     "subdomain": "optimization.decomposition",
     "grading_type": "numeric",
@@ -2445,7 +2445,7 @@
   },
   {
     "id": "optim.proximal_point",
-    "label": "The proximal point step",
+    "label": "O passo de ponto proximal",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2462,7 +2462,7 @@
   },
   {
     "id": "optim.moreau_envelope",
-    "label": "The Moreau envelope",
+    "label": "A envoltória de Moreau",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2479,7 +2479,7 @@
   },
   {
     "id": "optim.dual_smoothing",
-    "label": "Smoothing a dual problem",
+    "label": "Suavização de um problema dual",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2496,7 +2496,7 @@
   },
   {
     "id": "optim.smoothing_parameter",
-    "label": "Choosing a smoothing parameter",
+    "label": "Escolha de um parâmetro de suavização",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2513,7 +2513,7 @@
   },
   {
     "id": "optim.huber_loss",
-    "label": "The Huber loss",
+    "label": "A perda de Huber",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2530,7 +2530,7 @@
   },
   {
     "id": "optim.hinge_loss",
-    "label": "The hinge loss",
+    "label": "A perda hinge",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2547,7 +2547,7 @@
   },
   {
     "id": "optim.subgradient_method",
-    "label": "The subgradient method",
+    "label": "O método do subgradiente",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2564,7 +2564,7 @@
   },
   {
     "id": "optim.polyak_step",
-    "label": "The Polyak step size",
+    "label": "O tamanho de passo de Polyak",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2581,7 +2581,7 @@
   },
   {
     "id": "optim.bundle_method",
-    "label": "Bundle methods",
+    "label": "Métodos de feixes",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2598,7 +2598,7 @@
   },
   {
     "id": "optim.nonsmooth_kkt",
-    "label": "KKT conditions without smoothness",
+    "label": "Condições KKT sem suavidade",
     "domain": "optimization",
     "subdomain": "optimization.nonsmooth",
     "grading_type": "numeric",
@@ -2616,7 +2616,7 @@
   },
   {
     "id": "optim.minimax",
-    "label": "Minimax problems",
+    "label": "Problemas minimax",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2634,7 +2634,7 @@
   },
   {
     "id": "optim.saddle_point",
-    "label": "Saddle points",
+    "label": "Pontos de sela",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2652,7 +2652,7 @@
   },
   {
     "id": "optim.zero_sum_game",
-    "label": "Zero-sum games",
+    "label": "Jogos de soma zero",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2670,7 +2670,7 @@
   },
   {
     "id": "optim.robust_minimax",
-    "label": "Robust minimax design",
+    "label": "Projeto minimax robusto",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2688,7 +2688,7 @@
   },
   {
     "id": "optim.primal_dual_saddle",
-    "label": "The primal-dual saddle formulation",
+    "label": "A formulação de sela primal-dual",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2707,7 +2707,7 @@
   },
   {
     "id": "optim.extragradient",
-    "label": "The extragradient method",
+    "label": "O método do extragradiente",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2725,7 +2725,7 @@
   },
   {
     "id": "optim.optimistic_gradient",
-    "label": "Optimistic gradient",
+    "label": "Gradiente otimista",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2743,7 +2743,7 @@
   },
   {
     "id": "optim.mirror_descent",
-    "label": "Mirror descent",
+    "label": "Descida espelhada",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2760,7 +2760,7 @@
   },
   {
     "id": "optim.dual_averaging",
-    "label": "Dual averaging",
+    "label": "Média dual",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2778,7 +2778,7 @@
   },
   {
     "id": "optim.saddle_gap",
-    "label": "The saddle-point gap",
+    "label": "A lacuna de ponto de sela",
     "domain": "optimization",
     "subdomain": "optimization.saddle",
     "grading_type": "numeric",
@@ -2796,7 +2796,7 @@
   },
   {
     "id": "optim.optimal_control",
-    "label": "Optimal control problems",
+    "label": "Problemas de controle ótimo",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2814,7 +2814,7 @@
   },
   {
     "id": "optim.control_hamiltonian",
-    "label": "The control Hamiltonian",
+    "label": "A hamiltoniana de controle",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2832,7 +2832,7 @@
   },
   {
     "id": "optim.hjb",
-    "label": "The Hamilton-Jacobi-Bellman equation",
+    "label": "A equação de Hamilton-Jacobi-Bellman",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2850,7 +2850,7 @@
   },
   {
     "id": "optim.lqr",
-    "label": "The linear quadratic regulator",
+    "label": "O regulador linear quadrático",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2868,7 +2868,7 @@
   },
   {
     "id": "optim.riccati",
-    "label": "The Riccati equation",
+    "label": "A equação de Riccati",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2886,7 +2886,7 @@
   },
   {
     "id": "optim.mpc",
-    "label": "Model predictive control",
+    "label": "Controle preditivo baseado em modelo",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2904,7 +2904,7 @@
   },
   {
     "id": "optim.shooting",
-    "label": "Single shooting",
+    "label": "Tiro simples",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2922,7 +2922,7 @@
   },
   {
     "id": "optim.collocation",
-    "label": "Direct collocation",
+    "label": "Colocação direta",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2940,7 +2940,7 @@
   },
   {
     "id": "optim.costate",
-    "label": "Costate equations",
+    "label": "Equações de costado",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2958,7 +2958,7 @@
   },
   {
     "id": "optim.bang_bang",
-    "label": "Bang-bang control",
+    "label": "Controle bang-bang",
     "domain": "optimization",
     "subdomain": "optimization.control",
     "grading_type": "numeric",
@@ -2976,7 +2976,7 @@
   },
   {
     "id": "optim.implicit_diff",
-    "label": "Implicit differentiation of layers",
+    "label": "Diferenciação implícita de camadas",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -2994,7 +2994,7 @@
   },
   {
     "id": "optim.bilevel",
-    "label": "Bilevel programs",
+    "label": "Programas de dois níveis",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3012,7 +3012,7 @@
   },
   {
     "id": "optim.meta_gradient",
-    "label": "Meta-gradients",
+    "label": "Metagradientes",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3030,7 +3030,7 @@
   },
   {
     "id": "optim.hypergradient",
-    "label": "Hyperparameter gradients",
+    "label": "Gradientes de hiperparâmetros",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3048,7 +3048,7 @@
   },
   {
     "id": "optim.diff_layers",
-    "label": "Differentiable layers",
+    "label": "Camadas diferenciáveis",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3066,7 +3066,7 @@
   },
   {
     "id": "optim.influence",
-    "label": "Influence functions",
+    "label": "Funções de influência",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3084,7 +3084,7 @@
   },
   {
     "id": "optim.sam",
-    "label": "Sharpness-aware minimization",
+    "label": "Minimização ciente da nitidez",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3102,7 +3102,7 @@
   },
   {
     "id": "optim.adversarial_training",
-    "label": "Adversarial training",
+    "label": "Treinamento adversarial",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3120,7 +3120,7 @@
   },
   {
     "id": "optim.dro",
-    "label": "Distributionally robust optimisation",
+    "label": "Otimização robusta em distribuição",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3138,7 +3138,7 @@
   },
   {
     "id": "optim.gradient_penalty",
-    "label": "Gradient penalties",
+    "label": "Penalidades de gradiente",
     "domain": "optimization",
     "subdomain": "optimization.learning",
     "grading_type": "numeric",
@@ -3174,7 +3174,7 @@
   },
   {
     "id": "optim.lagrangian_relaxation",
-    "label": "Lagrangian relaxation for integer programs",
+    "label": "Relaxação lagrangiana para programas inteiros",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3192,7 +3192,7 @@
   },
   {
     "id": "optim.subgradient_lagrangian",
-    "label": "Subgradient optimisation of the Lagrangian",
+    "label": "Otimização por subgradiente da lagrangiana",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3210,7 +3210,7 @@
   },
   {
     "id": "optim.gomory_cut",
-    "label": "Gomory cuts",
+    "label": "Cortes de Gomory",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3228,7 +3228,7 @@
   },
   {
     "id": "optim.cutting_stock",
-    "label": "The cutting stock problem",
+    "label": "O problema de corte de estoque",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3246,7 +3246,7 @@
   },
   {
     "id": "optim.facility_location",
-    "label": "Facility location",
+    "label": "Localização de instalações",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3264,7 +3264,7 @@
   },
   {
     "id": "optim.tsp_relaxation",
-    "label": "Travelling salesman relaxations",
+    "label": "Relaxações do problema do caixeiro viajante",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3282,7 +3282,7 @@
   },
   {
     "id": "optim.quadratic_assignment",
-    "label": "The quadratic assignment problem",
+    "label": "O problema de atribuição quadrática",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3300,7 +3300,7 @@
   },
   {
     "id": "optim.big_m",
-    "label": "Big-M formulations",
+    "label": "Formulações Big-M",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3318,7 +3318,7 @@
   },
   {
     "id": "optim.sos1",
-    "label": "SOS1 constraints",
+    "label": "Restrições SOS1",
     "domain": "optimization",
     "subdomain": "optimization.mip",
     "grading_type": "numeric",
@@ -3336,7 +3336,7 @@
   },
   {
     "id": "optim.kkt_solver",
-    "label": "KKT linear solvers",
+    "label": "Solucionadores lineares KKT",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3354,7 +3354,7 @@
   },
   {
     "id": "optim.inertia_correction",
-    "label": "Inertia correction",
+    "label": "Correção de inércia",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3372,7 +3372,7 @@
   },
   {
     "id": "optim.regularized_newton",
-    "label": "Regularised Newton systems",
+    "label": "Sistemas de Newton regularizados",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3390,7 +3390,7 @@
   },
   {
     "id": "optim.iterative_refinement",
-    "label": "Iterative refinement",
+    "label": "Refinamento iterativo",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3408,7 +3408,7 @@
   },
   {
     "id": "optim.finite_difference",
-    "label": "Finite-difference gradients",
+    "label": "Gradientes por diferenças finitas",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3426,7 +3426,7 @@
   },
   {
     "id": "optim.complex_step",
-    "label": "Complex-step differentiation",
+    "label": "Diferenciação por passo complexo",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3443,7 +3443,7 @@
   },
   {
     "id": "optim.autodiff",
-    "label": "Automatic differentiation",
+    "label": "Diferenciação automática",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3461,7 +3461,7 @@
   },
   {
     "id": "optim.jfnk",
-    "label": "Jacobian-free Newton-Krylov",
+    "label": "Newton-Krylov sem jacobiano",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3479,7 +3479,7 @@
   },
   {
     "id": "optim.lbfgs",
-    "label": "Limited-memory quasi-Newton",
+    "label": "Quase-Newton de memória limitada",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",
@@ -3497,7 +3497,7 @@
   },
   {
     "id": "optim.line_search_interp",
-    "label": "Interpolation line search",
+    "label": "Busca linear por interpolação",
     "domain": "optimization",
     "subdomain": "optimization.numerical",
     "grading_type": "numeric",

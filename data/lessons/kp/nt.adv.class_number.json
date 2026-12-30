@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 6 factors two ways",
-    "section": "Worked: 6 factors two ways",
+    "label": "Resolvido: 6 se fatora de duas maneiras",
+    "section": "Resolvido: 6 fatora de duas maneiras",
     "subgoals": [
-      "Factor 6 as 2 times 3 and check irreducibility",
-      "Factor 6 via the conjugate brackets",
-      "Prove the factorizations are distinct"
+      "Fatorar 6 como 2 vezes 3 e verificar a irredutibilidade",
+      "Fatorar 6 por meio dos colchetes conjugados",
+      "Provar que as fatorações são distintas"
     ]
   },
   {
-    "label": "Worked: Gaussian integers have class number 1",
-    "section": "Worked: Gaussian integers have class number 1",
+    "label": "Resolvido: os inteiros gaussianos têm número de classe 1",
+    "section": "Resolvido: os inteiros gaussianos têm número de classe 1",
     "subgoals": [
-      "Round the quotient to the nearest lattice point",
-      "Run the Euclidean algorithm on remainders",
-      "Conclude PID hence UFD hence class number 1"
+      "Arredondar o quociente para o ponto mais próximo da rede",
+      "Executar o algoritmo de Euclides sobre os restos",
+      "Concluir que é DIP, logo DFU, logo número de classe 1"
     ]
   },
   {
-    "label": "Worked: the formula at minus 163",
-    "section": "Worked: the formula at minus 163",
+    "label": "Resolvido: a fórmula em menos 163",
+    "section": "Resolvido: a fórmula em menos 163",
     "subgoals": [
-      "Plug D=-163 into the class number formula",
-      "Combine the root and L-value to 1",
-      "Read the L-value as a factorization certificate"
+      "Substituir D=-163 na fórmula do número de classe",
+      "Combinar a raiz e o valor L para obter 1",
+      "Interpretar o valor L como um certificado de fatoração"
     ]
   }
 ]

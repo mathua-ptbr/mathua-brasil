@@ -1,29 +1,29 @@
 [
   {
-    "label": "Relativistic momentum, total energy and kinetic energy",
-    "section": "Relativistic momentum, total energy and kinetic energy",
+    "label": "Momento relativístico, energia total e energia cinética",
+    "section": "Momento relativístico, energia total e energia cinética",
     "subgoals": [
-      "Compute total energy gamma m c^2, kinetic energy (gamma - 1)m c^2 and momentum pc = beta E",
-      "Apply the dispersion relation E^2 = (pc)^2 + (m c^2)^2 to find energy, momentum or rest mass",
-      "Calculate speed beta = pc / E from relativistic momentum and energy"
+      "Calcular a energia total gama m c^2, a energia cinética (gama - 1)m c^2 e o momento pc = beta E",
+      "Aplicar a relação de dispersão E^2 = (pc)^2 + (m c^2)^2 para encontrar energia, momento ou massa de repouso",
+      "Calcular a velocidade beta = pc / E a partir do momento relativístico e da energia"
     ]
   },
   {
-    "label": "Invariant mass of multi-particle systems",
-    "section": "Invariant mass of multi-particle systems",
+    "label": "Massa invariante de sistemas de múltiplas partículas",
+    "section": "Massa invariante de sistemas de múltiplas partículas",
     "subgoals": [
-      "Compute invariant mass sqrt(E_tot^2 - (P_tot c)^2)/c^2 for two-particle or photon pairs",
-      "Contrast non-additive invariant mass against the naive sum of constituent rest masses",
-      "Verify that total four-momentum norm squared stays equal before and after an isolated reaction"
+      "Calcular a massa invariante sqrt(E_tot^2 - (P_tot c)^2)/c^2 para pares de duas partículas ou de fótons",
+      "Contrastar a massa invariante não aditiva com a soma ingênua das massas de repouso dos constituintes",
+      "Verificar que a norma ao quadrado do quadrimomento total permanece igual antes e depois de uma reação isolada"
     ]
   },
   {
-    "label": "Relativistic decay kinematics and reaction thresholds",
-    "section": "Relativistic decay kinematics and reaction thresholds",
+    "label": "Cinemática relativística de decaimento e limiares de reação",
+    "section": "Cinemática de decaimento relativístico e limiares de reação",
     "subgoals": [
-      "Calculate daughter energies E_1 = (M^2 + m_1^2 - m_2^2)c^2/(2M) in a two-body rest-frame decay",
-      "Compute threshold laboratory energy for producing heavy particles in a fixed-target collision",
-      "Check low-speed Newtonian limits and massless photon limits E = pc"
+      "Calcular as energias das partículas filhas E_1 = (M^2 + m_1^2 - m_2^2)c^2/(2M) em um decaimento de dois corpos no referencial de repouso",
+      "Calcular a energia de limiar no laboratório para produzir partículas pesadas em uma colisão com alvo fixo",
+      "Verificar os limites newtonianos de baixa velocidade e os limites de fótons sem massa E = pc"
     ]
   }
 ]

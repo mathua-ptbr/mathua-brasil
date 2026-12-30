@@ -1,413 +1,413 @@
-> Content sourced from [Algebrica](https://algebrica.org/trigonometric-substitution-for-integrals/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/trigonometric-substitution-for-integrals/), CC BY-NC 4.0
 
-## How trigonometric substitution works
+## Como funciona a substituição trigonométrica
 
-Trigonometric substitution is a method for evaluating [integrals](<../indefinite-integrals/>) that contain [square roots](<../radicals/>) of quadratic expressions. Certain algebraic forms become considerably easier to handle once they are rewritten using the [Pythagorean identities](<../pythagorean-identity/>) of trigonometry. The method consists of a change of variables \(x=\phi(\theta)\) chosen so that the quadratic expression under the radical is transformed into the square of a trigonometric function in the new variable.
+A substituição trigonométrica é um método para calcular [integrais](<../indefinite-integrals/>) que contêm [raízes quadradas](<../radicals/>) de expressões quadráticas. Certas formas algébricas tornam-se consideravelmente mais fáceis de manipular quando são reescritas usando as [identidades pitagóricas](<../pythagorean-identity/>) da trigonometria. O método consiste em uma mudança de variável \(x=\phi(\theta)\) escolhida de modo que a expressão quadrática sob o radical seja transformada no quadrado de uma função trigonométrica na nova variável.
 
-After an appropriate algebraic manipulation, many integrals in elementary calculus can be reduced to one of the following canonical forms, with \(a > 0\):
+Após uma manipulação algébrica adequada, muitas integrais do cálculo elementar podem ser reduzidas a uma das seguintes formas canônicas, com \(a > 0\):
 
 \[\sqrt{a^2-x^2} \] \[\sqrt{x^2+a^2} \] \[\sqrt{x^2-a^2} \]
 
-For the radical to be real-valued, the variable \( x \) must lie in the corresponding domain:
+Para que o radical seja real, a variável \( x \) deve pertencer ao domínio correspondente:
 
-  * \(\sqrt{a^2 - x^2}\; \) requires \(x \in [-a, a]\)
-  * \(\sqrt{x^2 + a^2}\, \) is defined \(\forall \, x \in \mathbb{R}\)
-  * \(\sqrt{x^2 - a^2}\, \) requires \(x \in (-\infty, -a] \cup [a, \infty)\)
+  * \(\sqrt{a^2 - x^2}\; \) exige \(x \in [-a, a]\)
+  * \(\sqrt{x^2 + a^2}\, \) está definida \(\forall \, x \in \mathbb{R}\)
+  * \(\sqrt{x^2 - a^2}\, \) exige \(x \in (-\infty, -a] \cup [a, \infty)\)
 
 
-These restrictions are essential, since they determine not only where the integrand is defined, but also the admissible range of the auxiliary angle \( \theta \) introduced in the substitution. In particular, the choice of the [interval](<../intervals/>) for \( \theta \) ensures that inverse trigonometric functions are well defined and that absolute values arising from square roots can be handled consistently. Each of these expressions is naturally linked to a [Pythagorean identity](<../pythagorean-identity/>):
+Essas restrições são essenciais, pois determinam não apenas onde o integrando está definido, mas também o intervalo admissível do ângulo auxiliar \( \theta \) introduzido na substituição. Em particular, a escolha do [intervalo](<../intervals/>) para \( \theta \) garante que as funções trigonométricas inversas estejam bem definidas e que os valores absolutos decorrentes das raízes quadradas possam ser tratados de forma consistente. Cada uma dessas expressões está naturalmente ligada a uma [identidade pitagórica](<../pythagorean-identity/>):
 
 \[1-\sin^2\theta=\cos^2\theta \] \[1+\tan^2\theta=\sec^2\theta \] \[\sec^2\theta-1=\tan^2\theta\]
 
-> The substitution in each case is chosen so that the term inside the square root matches the left-hand side of one of these identities, which turns the radical into an expression without radicals. Integrals involving rational functions of \( \sin x \) and \( \cos x \) are instead usually treated through the [Weierstrass substitution](<../the-weierstrass-substitution/>), which transforms trigonometric expressions into rational functions of a new variable.
+> A substituição em cada caso é escolhida de modo que o termo dentro da raiz quadrada coincida com o lado esquerdo de uma dessas identidades, o que transforma o radical em uma expressão sem radicais. Integrais envolvendo funções racionais de \( \sin x \) e \( \cos x \) são, em vez disso, geralmente tratadas pela [substituição de Weierstrass](<../the-weierstrass-substitution/>), que transforma expressões trigonométricas em funções racionais de uma nova variável.
 
 
-In practice, the expression under the square root is rarely presented in one of the three canonical forms straight away. A common preliminary step is to rewrite a general quadratic \(ax^2+bx+c\) in a form that matches one of the standard patterns, by [completing the square](<../completing-the-square/>). For instance, \(x^2+4x+5\) becomes \((x+2)^2+1\) after completing the square, which is of the form \(u^2+a^2\) with \(u=x+2\) and \(a=1\). Once the quadratic has been rewritten in this way, a simple substitution \(u=x+k\) reduces the integral to one of the three cases described below, and the appropriate trigonometric substitution can then be applied.
+Na prática, a expressão sob a raiz quadrada raramente é apresentada imediatamente em uma das três formas canônicas. Um passo preliminar comum é reescrever uma quadrática geral \(ax^2+bx+c\) em uma forma que corresponda a um dos padrões padrão, [completando o quadrado](<../completing-the-square/>). Por exemplo, \(x^2+4x+5\) torna-se \((x+2)^2+1\) após completar o quadrado, que é da forma \(u^2+a^2\) com \(u=x+2\) e \(a=1\). Uma vez que a quadrática tenha sido reescrita dessa forma, uma substituição simples \(u=x+k\) reduz a integral a um dos três casos descritos abaixo, e a substituição trigonométrica apropriada pode então ser aplicada.
 
-> Recognizing this preliminary step often determines which substitution is needed. When the integrand does not immediately match a familiar pattern, the rewriting by completing the square is what makes the correct case visible.
+> Reconhecer esse passo preliminar frequentemente determina qual substituição é necessária. Quando o integrando não corresponde imediatamente a um padrão familiar, a reescrita por completamento de quadrados é o que torna o caso correto visível.
 
-  * definition 1.  A method for evaluating integrals containing square roots of quadratic expressions. It consists of a change of variables \( x = \phi(\theta) \) chosen so that the quadratic expression under the radical is transformed into the square of a trigonometric function in the new variable, allowing the radical to be removed through a Pythagorean identity.
-
-
-## From substitutions to geometry
-
-From a geometric point of view, these substitutions can be interpreted as parametrizations of conic sections. The bullet list below introduces the correspondence between each Pythagorean identity and the curve it describes:
-
-  * The identity \(\sin^2\theta + \cos^2\theta = 1\) corresponds to the [unit circle](<../unit-circle/>) and underlies the case \(\sqrt{a^2 - x^2}\).
-  * The identities \(1 + \tan^2\theta = \sec^2\theta\) and \(\sec^2\theta - 1 = \tan^2\theta\) are related to the geometry of the [hyperbola](<../hyperbola/>) \(x^2 - y^2 = a^2\), and underlie the forms \(\sqrt{x^2 + a^2}\) and \(\sqrt{x^2 - a^2}\).
+  * definição 1.  Um método para calcular integrais que contêm raízes quadradas de expressões quadráticas. Consiste em uma mudança de variável \( x = \phi(\theta) \) escolhida de modo que a expressão quadrática sob o radical seja transformada no quadrado de uma função trigonométrica na nova variável, permitindo que o radical seja removido por meio de uma identidade pitagórica.
 
 
-Trigonometric substitution can therefore be understood as a geometric reparametrization of quadratic curves, and not only as an algebraic device.
+## Das substituições à geometria
 
-## The form \(\sqrt{a^2-x^2}\)
+Do ponto de vista geométrico, essas substituições podem ser interpretadas como parametrizações de cônicas. A lista abaixo introduz a correspondência entre cada identidade pitagórica e a curva que ela descreve:
 
-When the integrand contains an expression of the form \( \sqrt{a^2 - x^2} \), it is appropriate to introduce a trigonometric substitution that reflects the [Pythagorean identity](<../pythagorean-identity/>) \( 1 - \sin^2\theta = \cos^2\theta \), which itself follows from the fundamental relation between [sine and cosine](<../sine-and-cosine/>). For this reason, we set:
+  * A identidade \(\sin^2\theta + \cos^2\theta = 1\) corresponde à [circunferência unitária](<../unit-circle/>) e fundamenta o caso \(\sqrt{a^2 - x^2}\).
+  * As identidades \(1 + \tan^2\theta = \sec^2\theta\) e \(\sec^2\theta - 1 = \tan^2\theta\) estão relacionadas à geometria da [hipérbole](<../hyperbola/>) \(x^2 - y^2 = a^2\), e fundamentam as formas \(\sqrt{x^2 + a^2}\) e \(\sqrt{x^2 - a^2}\).
+
+
+A substituição trigonométrica pode, portanto, ser entendida como uma reparametrização geométrica de curvas quadráticas, e não apenas como um artifício algébrico.
+
+## A forma \(\sqrt{a^2-x^2}\)
+
+Quando o integrando contém uma expressão da forma \( \sqrt{a^2 - x^2} \), é apropriado introduzir uma substituição trigonométrica que reflita a [identidade pitagórica](<../pythagorean-identity/>) \( 1 - \sin^2\theta = \cos^2\theta \), que por sua vez decorre da relação fundamental entre [seno e cosseno](<../sine-and-cosine/>). Por esse motivo, fazemos:
 
 \[x = a \sin\theta \]
 
-so that the algebraic quantity under the square root can be rewritten in terms of a trigonometric [function](<../functions/>). Differentiating both sides of the substitution with respect to \( \theta \), we obtain:
+de modo que a quantidade algébrica sob a raiz quadrada possa ser reescrita em termos de uma [função](<../functions/>) trigonométrica. Derivando ambos os lados da substituição em relação a \( \theta \), obtemos:
 
 \[dx = a \cos\theta \, d\theta \]
 
-Substituting \( x = a \sin\theta \) into the radical expression, we can rewrite the square root as follows:
+Substituindo \( x = a \sin\theta \) na expressão do radical, podemos reescrever a raiz quadrada da seguinte forma:
 
 \[\sqrt{a^2 - x^2} = \sqrt{a^2 - a^2 \sin^2\theta} \]
 
-Factoring out \( a^2 \) from the expression inside the radical yields:
+Colocando \( a^2 \) em evidência na expressão dentro do radical, obtemos:
 
 \[\sqrt{a^2(1 - \sin^2\theta)} \]
 
-Using the identity \( 1 - \sin^2\theta = \cos^2\theta \), this becomes:
+Usando a identidade \( 1 - \sin^2\theta = \cos^2\theta \), isso se torna:
 
 \[\sqrt{a^2 \cos^2\theta} = a \sqrt{\cos^2\theta} = a |\cos\theta| \]
 
-To avoid ambiguity related to the absolute value, it is customary to restrict the angle \( \theta \) to the interval:
+Para evitar a ambiguidade relacionada ao valor absoluto, costuma-se restringir o ângulo \( \theta \) ao intervalo:
 
 \[\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \]
 
-since on this interval we have \( \cos\theta \ge 0 \). Under this restriction, the absolute value is no longer necessary, and the radical simplifies to:
+pois nesse intervalo temos \( \cos\theta \ge 0 \). Sob essa restrição, o valor absoluto deixa de ser necessário, e o radical simplifica-se para:
 
 \[\sqrt{a^2 - x^2} = a \cos\theta \]
 
-Finally, returning to the original variable \( x \), the relationships implied by the substitution can be written explicitly as:
+Finalmente, retornando à variável original \( x \), as relações implícitas na substituição podem ser escritas explicitamente como:
 
 \[\sin\theta = \frac{x}{a} \]
 
 \[\cos\theta = \frac{\sqrt{a^2 - x^2}}{a} \]
 
-and therefore the angle can be expressed through the [arcsine](<../arcsine-and-arccosine/>):
+e, portanto, o ângulo pode ser expresso por meio do [arco-seno](<../arcsine-and-arccosine/>):
 
 \[\theta = \arcsin\left(\frac{x}{a}\right) \]
 
-These relations allow us to express the final result of the integration entirely in terms of the original variable.
+Essas relações permitem expressar o resultado final da integração inteiramente em termos da variável original.
 
-> A geometric interpretation is often helpful. If \(\sin\theta=x/a\), one may use a [right triangle](<../right-triangle-trigonometry/>) with hypotenuse \(a\), opposite side \(x\), and adjacent side \(\sqrt{a^2-x^2}\).
-
-
-The standard correspondences for \(\sqrt{a^2-x^2}\) can be summarized as follows:
-
-  * Radical form: \(\sqrt{a^2-x^2}\)
-  * Substitution: \(x=a\sin\theta\)
-  * Identity used: \(1-\sin^2\theta=\cos^2\theta\)
+> Uma interpretação geométrica costuma ser útil. Se \(\sin\theta=x/a\), pode-se usar um [triângulo retângulo](<../right-triangle-trigonometry/>) com hipotenusa \(a\), cateto oposto \(x\) e cateto adjacente \(\sqrt{a^2-x^2}\).
 
 
-  * definition 2.  The canonical radical form treated by the substitution \( x = a\sin\theta \), with \( \theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \). It relies on the Pythagorean identity \( 1 - \sin^2\theta = \cos^2\theta \), which reduces the radical to \( a\cos\theta \) on the chosen interval. The back-substitution uses \( \sin\theta = \frac{x}{a} \) and \( \cos\theta = \frac{\sqrt{a^2 - x^2}}{a} \), with \( \theta = \arcsin\left(\frac{x}{a}\right) \).
+As correspondências padrão para \(\sqrt{a^2-x^2}\) podem ser resumidas da seguinte forma:
+
+  * Forma do radical: \(\sqrt{a^2-x^2}\)
+  * Substituição: \(x=a\sin\theta\)
+  * Identidade usada: \(1-\sin^2\theta=\cos^2\theta\)
 
 
-## Geometric interpretation
+  * definição 2.  A forma canônica do radical tratada pela substituição \( x = a\sin\theta \), com \( \theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \). Baseia-se na identidade pitagórica \( 1 - \sin^2\theta = \cos^2\theta \), que reduz o radical a \( a\cos\theta \) no intervalo escolhido. A substituição inversa usa \( \sin\theta = \frac{x}{a} \) e \( \cos\theta = \frac{\sqrt{a^2 - x^2}}{a} \), com \( \theta = \arcsin\left(\frac{x}{a}\right) \).
 
-When working with trigonometric substitutions, it is often useful to visualize the relationship between \(\theta\) and \(x\) through a right triangle. Reading the values of the trigonometric functions directly from the sides of the triangle removes the need to solve for \(\theta\) explicitly.
+
+## Interpretação geométrica
+
+Ao trabalhar com substituições trigonométricas, costuma ser útil visualizar a relação entre \(\theta\) e \(x\) por meio de um triângulo retângulo. Ler os valores das funções trigonométricas diretamente dos lados do triângulo elimina a necessidade de resolver explicitamente para \(\theta\).
 
 ![trigonometric-substitution-for-integrals](/diagrams/algebrica/trigonometric-substitution-for-integrals-1.svg)
 
-From \(x = a\sin\theta\), we construct a right triangle where:
+A partir de \(x = a\sin\theta\), construímos um triângulo retângulo em que:
 
-  * the hypotenuse is \(a\)
-  * the opposite side is \(x\)
-  * the adjacent side is \(\sqrt{a^2 - x^2}\)
+  * a hipotenusa é \(a\)
+  * o cateto oposto é \(x\)
+  * o cateto adjacente é \(\sqrt{a^2 - x^2}\)
 
 
-Since \(\sin\theta = \frac{x}{a}\), it follows that \(\cos\theta = \frac{\sqrt{a^2 - x^2}}{a}\). This geometric representation allows all trigonometric functions of \(\theta\) to be rewritten directly in terms of \(x\).
+Como \(\sin\theta = \frac{x}{a}\), segue que \(\cos\theta = \frac{\sqrt{a^2 - x^2}}{a}\). Essa representação geométrica permite que todas as funções trigonométricas de \(\theta\) sejam reescritas diretamente em termos de \(x\).
 
-> The same construction applies to the other two standard forms. For \(\sqrt{x^2+a^2}\) one draws a triangle with opposite side \(x\), adjacent side \(a\), and hypotenuse \(\sqrt{x^2+a^2}\); for \(\sqrt{x^2-a^2}\) the hypotenuse becomes \(x\), the adjacent side \(a\), and the opposite side \(\sqrt{x^2-a^2}\). In each case the triangle is built directly from the substitution and serves as a guide for the back-substitution step.
+> A mesma construção se aplica às outras duas formas padrão. Para \(\sqrt{x^2+a^2}\) desenha-se um triângulo com cateto oposto \(x\), cateto adjacente \(a\) e hipotenusa \(\sqrt{x^2+a^2}\); para \(\sqrt{x^2-a^2}\) a hipotenusa torna-se \(x\), o cateto adjacente \(a\) e o cateto oposto \(\sqrt{x^2-a^2}\). Em cada caso o triângulo é construído diretamente a partir da substituição e serve como guia para o passo de substituição inversa.
 
-## Example 1
+## Exemplo 1
 
-Let us evaluate the following integral:
+Vamos calcular a seguinte integral:
 
 \[\int \sqrt{a^2 - x^2}\,dx \quad (a>0) \]
 
-Since the integrand contains the expression \( \sqrt{a^2 - x^2} \), we introduce the trigonometric substitution:
+Como o integrando contém a expressão \( \sqrt{a^2 - x^2} \), introduzimos a substituição trigonométrica:
 
 \[x = a\sin\theta \quad \theta \in \left[-\frac{\pi}{2},\frac{\pi}{2}\right]\]
 
-so that we can use the identity \( 1 - \sin^2\theta = \cos^2\theta \) with \( \cos\theta \ge 0 \) on this interval. Differentiating the substitution gives:
+de modo que possamos usar a identidade \( 1 - \sin^2\theta = \cos^2\theta \) com \( \cos\theta \ge 0 \) nesse intervalo. Derivando a substituição, obtemos:
 
 \[dx = a\cos\theta\,d\theta \]
 
-We now rewrite the radical:
+Reescrevemos agora o radical:
 
 \[\sqrt{a^2 - x^2} = \sqrt{a^2 - a^2\sin^2\theta} = a\sqrt{1 - \sin^2\theta} = a\cos\theta \]
 
-Substituting everything into the integral we obtain:
+Substituindo tudo na integral, obtemos:
 
 \[\begin{align} \int \sqrt{a^2 - x^2}\,dx &= \int (a\cos\theta)(a\cos\theta\,d\theta) \\\\[6pt] &= a^2\int \cos^2\theta\,d\theta \end{align} \]
 
-To integrate \( \cos^2\theta \), we use the [double-angle identity](<../reduction-formulas-and-reference-angles/>):
+Para integrar \( \cos^2\theta \), usamos a [identidade do arco duplo](<../reduction-formulas-and-reference-angles/>):
 
 \[\cos^2\theta = \frac{1+\cos 2\theta}{2} \]
 
-Therefore:
+Portanto:
 
 \[a^2\int \cos^2\theta\,d\theta = \frac{a^2}{2}\int (1+\cos 2\theta)\,d\theta \]
 
-Integrating term by term we have:
+Integrando termo a termo, temos:
 
 \[\frac{a^2}{2}\theta + \frac{a^2}{4}\sin 2\theta + c \]
 
-Returning to the variable \(x\), from the substitution \( x = a\sin\theta \), we have:
+Retornando à variável \(x\), da substituição \( x = a\sin\theta \), temos:
 
 \[\theta = \arcsin\left(\frac{x}{a}\right) \]
 
-To rewrite \( \sin 2\theta \), we use:
+Para reescrever \( \sin 2\theta \), usamos:
 
 \[\sin 2\theta = 2\sin\theta\cos\theta \]
 
-Since the substitution gives:
+Como a substituição fornece:
 
 \[\sin\theta=\frac{x}{a} \qquad \cos\theta=\frac{\sqrt{a^2-x^2}}{a} \]
 
-we obtain:
+obtemos:
 
 \[\sin 2\theta = 2\cdot \frac{x}{a}\cdot \frac{\sqrt{a^2-x^2}}{a} = \frac{2x\sqrt{a^2-x^2}}{a^2} \]
 
-Substituting back:
+Substituindo de volta:
 
 \[\frac{a^2}{2}\theta + \frac{a^2}{4}\sin 2\theta = \frac{a^2}{2}\arcsin\left(\frac{x}{a}\right) + \frac{x}{2}\sqrt{a^2-x^2} \]
 
-The result is:
+O resultado é:
 
 \[\int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2-x^2} + \frac{a^2}{2}\arcsin\left(\frac{x}{a}\right) + c \]
 
-> This completes the computation. The integral has been reduced to a trigonometric form, evaluated using standard identities, and finally rewritten entirely in terms of the original variable \(x\).
+> Isso conclui o cálculo. A integral foi reduzida a uma forma trigonométrica, calculada usando identidades padrão e, por fim, reescrita inteiramente em termos da variável original \(x\).
 
-## The form \(\sqrt{x^2+a^2}\)
+## A forma \(\sqrt{x^2+a^2}\)
 
-When the integrand contains an expression of the form \( \sqrt{x^2 + a^2} \), it is convenient to introduce a substitution based on the [Pythagorean identity](<../pythagorean-identity/>):
+Quando o integrando contém uma expressão da forma \( \sqrt{x^2 + a^2} \), é conveniente introduzir uma substituição baseada na [identidade pitagórica](<../pythagorean-identity/>):
 
 \[1 + \tan^2\theta = \sec^2\theta \]
 
-which relates the [tangent](<../tangent-and-cotangent/>) and the [secant](<../secant-and-cosecant/>). For this reason, we set \(x = a \tan\theta\) so that the quadratic expression inside the square root can be rewritten in terms of a trigonometric function. Differentiating both sides with respect to \( \theta \), we obtain:
+que relaciona a [tangente](<../tangent-and-cotangent/>) e a [secante](<../secant-and-cosecant/>). Por esse motivo, fazemos \(x = a \tan\theta\) de modo que a expressão quadrática dentro da raiz quadrada possa ser reescrita em termos de uma função trigonométrica. Derivando ambos os lados em relação a \( \theta \), obtemos:
 
 \[dx = a \sec^2\theta \, d\theta \]
 
-Substituting \( x = a \tan\theta \) into the radical expression gives:
+Substituindo \( x = a \tan\theta \) na expressão do radical, obtemos:
 
 \[\sqrt{x^2 + a^2} = \sqrt{a^2 \tan^2\theta + a^2} \]
 
-Factoring out \( a^2 \) from the expression inside the square root, we obtain:
+Colocando \( a^2 \) em evidência na expressão dentro da raiz quadrada, obtemos:
 
 \[\sqrt{a^2(\tan^2\theta + 1)} \]
 
-Using the identity \( 1 + \tan^2\theta = \sec^2\theta \), this becomes:
+Usando a identidade \( 1 + \tan^2\theta = \sec^2\theta \), isso se torna:
 
 \[\sqrt{a^2 \sec^2\theta} = a \sqrt{\sec^2\theta} = a |\sec\theta| \]
 
-To eliminate the ambiguity introduced by the absolute value, it is standard to restrict the angle \( \theta \) to the following interval:
+Para eliminar a ambiguidade introduzida pelo valor absoluto, é padrão restringir o ângulo \( \theta \) ao seguinte intervalo:
 
 \[\theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \]
 
-since on this interval \( \cos\theta > 0 \) and therefore \( \sec\theta > 0 \). Under this restriction, the radical simplifies to:
+pois nesse intervalo \( \cos\theta > 0 \) e, portanto, \( \sec\theta > 0 \). Sob essa restrição, o radical simplifica-se para:
 
 \[\sqrt{x^2 + a^2} = a \sec\theta \]
 
-Returning to the original variable \( x \), the relationships implied by the substitution can be written explicitly as:
+Retornando à variável original \( x \), as relações implícitas na substituição podem ser escritas explicitamente como:
 
 \[\tan\theta = \frac{x}{a}\] \[\sec\theta = \frac{\sqrt{x^2 + a^2}}{a}\] \[\theta = \arctan\left(\frac{x}{a}\right)\]
 
-> The corresponding geometric interpretation is immediate. From the relation \( \tan\theta = \frac{x}{a} \), one may construct a right triangle in which the adjacent side has length \( a \), the opposite side has length \( x \), and the hypotenuse, by the [Pythagorean theorem](<../pythagorean-theorem/>), has length \( \sqrt{x^2 + a^2} \). This triangle provides a geometric picture of the substitution and helps visualize why the radical expression becomes a trigonometric function.
+> A interpretação geométrica correspondente é imediata. A partir da relação \( \tan\theta = \frac{x}{a} \), pode-se construir um triângulo retângulo em que o cateto adjacente tem comprimento \( a \), o cateto oposto tem comprimento \( x \) e a hipotenusa, pelo [teorema de Pitágoras](<../pythagorean-theorem/>), tem comprimento \( \sqrt{x^2 + a^2} \). Esse triângulo fornece uma imagem geométrica da substituição e ajuda a visualizar por que a expressão do radical se torna uma função trigonométrica.
 
 
-The standard correspondences for \(\sqrt{x^2+a^2}\) can be summarized as follows:
+As correspondências padrão para \(\sqrt{x^2+a^2}\) podem ser resumidas da seguinte forma:
 
-  * Radical form: \(\sqrt{x^2+a^2}\)
-  * Substitution: \(x=a\tan\theta\)
-  * Identity used: \(1+\tan^2\theta=\sec^2\theta\)
-
-
-  * definition 3.  The canonical radical form treated by the substitution \( x = a\tan\theta \), with \( \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \). It relies on the Pythagorean identity \( 1 + \tan^2\theta = \sec^2\theta \), which reduces the radical to \( a\sec\theta \) on the chosen interval. The back-substitution uses \( \tan\theta = \frac{x}{a} \) and \( \sec\theta = \frac{\sqrt{x^2 + a^2}}{a} \), with \( \theta = \arctan\left(\frac{x}{a}\right) \).
+  * Forma do radical: \(\sqrt{x^2+a^2}\)
+  * Substituição: \(x=a\tan\theta\)
+  * Identidade usada: \(1+\tan^2\theta=\sec^2\theta\)
 
 
-## Example 2
+  * definição 3.  A forma canônica do radical tratada pela substituição \( x = a\tan\theta \), com \( \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \). Baseia-se na identidade pitagórica \( 1 + \tan^2\theta = \sec^2\theta \), que reduz o radical a \( a\sec\theta \) no intervalo escolhido. A substituição inversa usa \( \tan\theta = \frac{x}{a} \) e \( \sec\theta = \frac{\sqrt{x^2 + a^2}}{a} \), com \( \theta = \arctan\left(\frac{x}{a}\right) \).
 
-Let us evaluate the following integral:
+
+## Exemplo 2
+
+Vamos calcular a seguinte integral:
 
 \[\int \frac{dx}{\sqrt{x^2+a^2}} \quad (a>0) \]
 
-Since the integrand contains the expression \(\sqrt{x^2+a^2}\), we introduce the trigonometric substitution:
+Como o integrando contém a expressão \(\sqrt{x^2+a^2}\), introduzimos a substituição trigonométrica:
 
 \[x = a\tan\theta \quad \theta \in \left(-\frac{\pi}{2},\frac{\pi}{2}\right)\]
 
-so that we can use the identity \(1+\tan^2\theta=\sec^2\theta\) with \(\sec\theta > 0\) on this interval. Differentiating the substitution gives:
+de modo que possamos usar a identidade \(1+\tan^2\theta=\sec^2\theta\) com \(\sec\theta > 0\) nesse intervalo. Derivando a substituição, obtemos:
 
 \[dx = a\sec^2\theta\,d\theta \]
 
-We now rewrite the radical:
+Reescrevemos agora o radical:
 
 \[\begin{align} \sqrt{x^2+a^2} &= \sqrt{a^2\tan^2\theta+a^2} \\\\[6pt] &= a\sqrt{\tan^2\theta+1} \\\\[11pt] &= a\sec\theta \end{align} \]
 
-Substituting everything into the integral we obtain:
+Substituindo tudo na integral, obtemos:
 
 \[\int \frac{dx}{\sqrt{x^2+a^2}} = \int \frac{a\sec^2\theta}{a\sec\theta}\,d\theta = \int \sec\theta\,d\theta \]
 
-To evaluate \(\int\sec\theta\,d\theta\), we multiply numerator and denominator by \(\sec\theta+\tan\theta\):
+Para calcular \(\int\sec\theta\,d\theta\), multiplicamos o numerador e o denominador por \(\sec\theta+\tan\theta\):
 
 \[\begin{align} \int \sec\theta\,d\theta &= \int \frac{\sec\theta(\sec\theta+\tan\theta)}{\sec\theta+\tan\theta}\,d\theta \\\\[6pt] &= \int \frac{\sec^2\theta+\sec\theta\tan\theta}{\sec\theta+\tan\theta}\,d\theta \end{align} \]
 
-Setting \( u = \sec\theta+\tan\theta \), we have \( du = (\sec^2\theta+\sec\theta\tan\theta)\,d\theta \), so the numerator is exactly \( du \) and the integral reduces to:
+Fazendo \( u = \sec\theta+\tan\theta \), temos \( du = (\sec^2\theta+\sec\theta\tan\theta)\,d\theta \), de modo que o numerador é exatamente \( du \) e a integral se reduz a:
 
 \[\int \frac{du}{u} = \ln|u|+c = \ln|\sec\theta+\tan\theta|+c \]
 
-Returning to the variable \(x\), since:
+Retornando à variável \(x\), como:
 
 \[\tan\theta = \frac{x}{a} \qquad \sec\theta = \frac{\sqrt{x^2+a^2}}{a} \]
 
-we obtain:
+obtemos:
 
 \[\ln|\sec\theta+\tan\theta|+c = \ln\left|\frac{\sqrt{x^2+a^2}+x}{a}\right|+c \]
 
-Since \(\sqrt{x^2+a^2} > |x|\) for all \(x \in \mathbb{R}\), the quantity \(\sqrt{x^2+a^2}+x\) is strictly positive, and the absolute value can be dropped. Moreover:
+Como \(\sqrt{x^2+a^2} > |x|\) para todo \(x \in \mathbb{R}\), a quantidade \(\sqrt{x^2+a^2}+x\) é estritamente positiva, e o valor absoluto pode ser removido. Além disso:
 
 \[\ln\left|\frac{\sqrt{x^2+a^2}+x}{a}\right| = \ln \\! \left(\sqrt{x^2+a^2}+x\right)-\ln a \]
 
-and \(\ln a\) is a constant that can be absorbed into \(c\).
+e \(\ln a\) é uma constante que pode ser absorvida em \(c\).
 
-The result is:
+O resultado é:
 
 \[\int \frac{dx}{\sqrt{x^2+a^2}} = \ln \\! \left(\sqrt{x^2+a^2}+x\right)+c \]
 
-> This completes the computation. The integral has been reduced to a trigonometric form, evaluated by a standard manipulation of the secant, and finally rewritten entirely in terms of the original variable \(x\).
+> Isso conclui o cálculo. A integral foi reduzida a uma forma trigonométrica, calculada por uma manipulação padrão da secante e, por fim, reescrita inteiramente em termos da variável original \(x\).
 
-## The form \( \sqrt{x^2 - a^2} \)
+## A forma \( \sqrt{x^2 - a^2} \)
 
-When the integrand contains an expression of the form \( \sqrt{x^2 - a^2} \), it is natural to introduce a substitution based on the [Pythagorean identity](<../pythagorean-identity/>):
+Quando o integrando contém uma expressão da forma \( \sqrt{x^2 - a^2} \), é natural introduzir uma substituição baseada na [identidade pitagórica](<../pythagorean-identity/>):
 
 \[\sec^2\theta - 1 = \tan^2\theta \]
 
-which is equivalent to the fundamental relation \( 1 + \tan^2\theta = \sec^2\theta \). For this reason, we set:
+que é equivalente à relação fundamental \( 1 + \tan^2\theta = \sec^2\theta \). Por esse motivo, fazemos:
 
 \[x = a \sec\theta \]
 
-so that the quadratic expression inside the square root can be rewritten in terms of trigonometric functions. Differentiating both sides with respect to \( \theta \), we obtain:
+de modo que a expressão quadrática dentro da raiz quadrada possa ser reescrita em termos de funções trigonométricas. Derivando ambos os lados em relação a \( \theta \), obtemos:
 
 \[dx = a \sec\theta \tan\theta \, d\theta \]
 
-Substituting \( x = a \sec\theta \) into the radical expression gives:
+Substituindo \( x = a \sec\theta \) na expressão do radical, obtemos:
 
 \[\sqrt{x^2 - a^2} = \sqrt{a^2 \sec^2\theta - a^2} \]
 
-Factoring out \( a^2 \) inside the square root, we obtain:
+Colocando \( a^2 \) em evidência dentro da raiz quadrada, obtemos:
 
 \[\sqrt{a^2(\sec^2\theta - 1)} \]
 
-Using the identity \( \sec^2\theta - 1 = \tan^2\theta \), this becomes:
+Usando a identidade \( \sec^2\theta - 1 = \tan^2\theta \), isso se torna:
 
 \[\sqrt{a^2 \tan^2\theta} = a \sqrt{\tan^2\theta} = a |\tan\theta| \]
 
-The presence of the absolute value reflects the fact that the sign of \( \tan\theta \) depends on the chosen domain for \( \theta \). For example, if we are working under the assumption \( x \ge a \), a convenient restriction is:
+A presença do valor absoluto reflete o fato de que o sinal de \( \tan\theta \) depende do domínio escolhido para \( \theta \). Por exemplo, se estivermos trabalhando sob a hipótese \( x \ge a \), uma restrição conveniente é:
 
 \[\theta \in \left[0, \frac{\pi}{2}\right) \]
 
-since on this interval we have \( \sec\theta \ge 1 \) and \( \tan\theta \ge 0 \). Under this restriction, the radical simplifies to:
+pois nesse intervalo temos \( \sec\theta \ge 1 \) e \( \tan\theta \ge 0 \). Sob essa restrição, o radical simplifica-se para:
 
 \[\sqrt{x^2 - a^2} = a \tan\theta \]
 
-> When \(x \leq -a\), one instead restricts \(\theta \in \left(\frac{\pi}{2}, \pi\right]\), so that \(\sec\theta \leq -1\) and \(\tan\theta \leq 0\); in that case \(|\tan\theta| = -\tan\theta\). For most textbook problems it suffices to assume \(x \geq a\) and work with the interval \(\left[0,\frac{\pi}{2}\right)\).
+> Quando \(x \leq -a\), restringe-se em vez disso \(\theta \in \left(\frac{\pi}{2}, \pi\right]\), de modo que \(\sec\theta \leq -1\) e \(\tan\theta \leq 0\); nesse caso \(|\tan\theta| = -\tan\theta\). Para a maioria dos problemas de livros-texto, basta supor \(x \geq a\) e trabalhar com o intervalo \(\left[0,\frac{\pi}{2}\right)\).
 
 
-Returning to the original variable \( x \), the relationships implied by the substitution can be written explicitly as:
+Retornando à variável original \( x \), as relações implícitas na substituição podem ser escritas explicitamente como:
 
 \[\sec\theta = \frac{x}{a}\] \[\tan\theta = \frac{\sqrt{x^2 - a^2}}{a}\]
 
-Equivalently, one may express the angle itself through an inverse trigonometric function, writing:
+Equivalentemente, pode-se expressar o próprio ângulo por meio de uma função trigonométrica inversa, escrevendo:
 
 \[\theta = \operatorname{arcsec}\left(\frac{x}{a}\right) \]
 
-on a suitable domain. In many practical situations, however, it is sufficient to rewrite \( \tan\theta \) and \( \sec\theta \) directly in terms of \( x \) and \( \sqrt{x^2 - a^2} \), without explicitly solving for \( \theta \).
+em um domínio adequado. Em muitas situações práticas, no entanto, basta reescrever \( \tan\theta \) e \( \sec\theta \) diretamente em termos de \( x \) e \( \sqrt{x^2 - a^2} \), sem resolver explicitamente para \( \theta \).
 
-> The corresponding geometric interpretation follows directly from the relation \(\sec\theta = x/a\). One may construct a [right triangle](<../right-triangle-trigonometry/>) in which the hypotenuse has length \(x\), the adjacent side has length \(a\), and the opposite side, by the [Pythagorean theorem](<../pythagorean-theorem/>), has length \(\sqrt{x^2-a^2}\). This triangle makes the substitution geometrically transparent and provides a way to read off the values of \(\sec\theta\) and \(\tan\theta\) directly from the sides, without solving for \(\theta\) explicitly.
+> A interpretação geométrica correspondente decorre diretamente da relação \(\sec\theta = x/a\). Pode-se construir um [triângulo retângulo](<../right-triangle-trigonometry/>) em que a hipotenusa tem comprimento \(x\), o cateto adjacente tem comprimento \(a\) e o cateto oposto, pelo [teorema de Pitágoras](<../pythagorean-theorem/>), tem comprimento \(\sqrt{x^2-a^2}\). Esse triângulo torna a substituição geometricamente transparente e fornece uma maneira de ler os valores de \(\sec\theta\) e \(\tan\theta\) diretamente dos lados, sem resolver explicitamente para \(\theta\).
 
-  * definition 4.  The canonical radical form treated by the substitution \( x = a\sec\theta \), with \( \theta \in \left[0, \frac{\pi}{2}\right) \) under the assumption \( x \ge a \). It relies on the Pythagorean identity \( \sec^2\theta - 1 = \tan^2\theta \), which reduces the radical to \( a\tan\theta \) on the chosen interval. The back-substitution uses \( \sec\theta = \frac{x}{a} \) and \( \tan\theta = \frac{\sqrt{x^2 - a^2}}{a} \).
+  * definição 4.  A forma canônica do radical tratada pela substituição \( x = a\sec\theta \), com \( \theta \in \left[0, \frac{\pi}{2}\right) \) sob a hipótese \( x \ge a \). Baseia-se na identidade pitagórica \( \sec^2\theta - 1 = \tan^2\theta \), que reduz o radical a \( a\tan\theta \) no intervalo escolhido. A substituição inversa usa \( \sec\theta = \frac{x}{a} \) e \( \tan\theta = \frac{\sqrt{x^2 - a^2}}{a} \).
 
 
-## Example 3
+## Exemplo 3
 
-Let us evaluate the following integral:
+Vamos calcular a seguinte integral:
 
 \[\int \frac{dx}{\sqrt{x^2-a^2}} \quad (a>0, \; x>a) \]
 
-Since the integrand contains the expression \(\sqrt{x^2-a^2}\), we introduce the trigonometric substitution:
+Como o integrando contém a expressão \(\sqrt{x^2-a^2}\), introduzimos a substituição trigonométrica:
 
 \[x = a\sec\theta \quad \theta \in \left[0,\frac{\pi}{2}\right)\]
 
-so that we can use the identity \(\sec^2\theta-1=\tan^2\theta\) with \(\tan\theta \ge 0\) on this interval. Differentiating the substitution gives:
+de modo que possamos usar a identidade \(\sec^2\theta-1=\tan^2\theta\) com \(\tan\theta \ge 0\) nesse intervalo. Derivando a substituição, obtemos:
 
 \[dx = a\sec\theta\tan\theta\,d\theta \]
 
-We now rewrite the radical:
+Reescrevemos agora o radical:
 
 \[\begin{align} \sqrt{x^2-a^2} &= \sqrt{a^2\sec^2\theta-a^2} \\\\[6pt] &= a\sqrt{\sec^2\theta-1} \\\\[6pt] &= a\tan\theta \end{align} \]
 
-Substituting everything into the integral we obtain:
+Substituindo tudo na integral, obtemos:
 
 \[\int \frac{dx}{\sqrt{x^2-a^2}} = \int \frac{a\sec\theta\tan\theta}{a\tan\theta}\,d\theta = \int \sec\theta\,d\theta \]
 
-To evaluate \(\int\sec\theta\,d\theta\), we multiply numerator and denominator by \(\sec\theta+\tan\theta\):
+Para calcular \(\int\sec\theta\,d\theta\), multiplicamos o numerador e o denominador por \(\sec\theta+\tan\theta\):
 
 \[\begin{align} \int \sec\theta\,d\theta &= \int \frac{\sec\theta(\sec\theta+\tan\theta)}{\sec\theta+\tan\theta}\,d\theta \\\\[6pt] &= \int \frac{\sec^2\theta+\sec\theta\tan\theta}{\sec\theta+\tan\theta}\,d\theta \end{align} \]
 
-Setting \( u = \sec\theta+\tan\theta \), we have \( du = (\sec^2\theta+\sec\theta\tan\theta)\,d\theta \), so the numerator is exactly \( du \) and the integral reduces to:
+Fazendo \( u = \sec\theta+\tan\theta \), temos \( du = (\sec^2\theta+\sec\theta\tan\theta)\,d\theta \), de modo que o numerador é exatamente \( du \) e a integral se reduz a:
 
 \[\int \frac{du}{u} = \ln|u|+c = \ln|\sec\theta+\tan\theta|+c \]
 
-Returning to the variable \(x\), since:
+Retornando à variável \(x\), como:
 
 \[\sec\theta = \frac{x}{a} \quad \tan\theta = \frac{\sqrt{x^2-a^2}}{a} \]
 
-we obtain:
+obtemos:
 
 \[\ln|\sec\theta+\tan\theta|+c = \ln \\! \left|\frac{x+\sqrt{x^2-a^2}}{a}\right|+c \]
 
-Since \(x > a > 0\) and \(\sqrt{x^2-a^2} \ge 0\), the quantity \(x+\sqrt{x^2-a^2}\) is strictly positive, and the absolute value can be dropped. Moreover:
+Como \(x > a > 0\) e \(\sqrt{x^2-a^2} \ge 0\), a quantidade \(x+\sqrt{x^2-a^2}\) é estritamente positiva, e o valor absoluto pode ser removido. Além disso:
 
 \[\ln \\! \left(\frac{x+\sqrt{x^2-a^2}}{a}\right) = \ln \\! \left(x+\sqrt{x^2-a^2}\right)-\ln a \]
 
-and \(\ln a\) is a constant that can be absorbed into \(c\).
+e \(\ln a\) é uma constante que pode ser absorvida em \(c\).
 
-The result is:
+O resultado é:
 
 \[\int \frac{dx}{\sqrt{x^2-a^2}} = \ln \\! \left(x+\sqrt{x^2-a^2}\right)+c \]
 
-> This completes the computation. The structure of the derivation closely mirrors that of Example 2. In both cases the substitution reduces the integral to \(\int\sec\theta\,d\theta\), and the difference lies entirely in the back-substitution step, where the expressions for \(\sec\theta\) and \(\tan\theta\) in terms of \(x\) reflect the geometry of the two distinct radical forms.
+> Isso conclui o cálculo. A estrutura da dedução espelha de perto a do Exemplo 2. Em ambos os casos a substituição reduz a integral a \(\int\sec\theta\,d\theta\), e a diferença está inteiramente no passo de substituição inversa, em que as expressões de \(\sec\theta\) e \(\tan\theta\) em termos de \(x\) refletem a geometria das duas formas distintas de radical.
 
-## Example 4
+## Exemplo 4
 
-The previous examples all began with a radical already written in one of the three canonical forms. In practice the quadratic under the square root is often a general trinomial, and the substitution becomes visible only after completing the square. Consider the following integral:
+Os exemplos anteriores começaram todos com um radical já escrito em uma das três formas canônicas. Na prática, a quadrática sob a raiz quadrada é frequentemente um trinômio geral, e a substituição torna-se visível apenas após completar o quadrado. Considere a seguinte integral:
 
 \[\int \frac{dx}{\sqrt{x^2+4x+5}} \]
 
-The expression under the radical is not yet in a canonical form, so we first complete the square in the quadratic:
+A expressão sob o radical ainda não está em forma canônica, então primeiro completamos o quadrado na quadrática:
 
 \[x^2+4x+5 = (x+2)^2+1 \]
 
-This rewriting shows that the radical has the form \(\sqrt{u^2+a^2}\) with \(u=x+2\) and \(a=1\). We therefore introduce the auxiliary substitution:
+Essa reescrita mostra que o radical tem a forma \(\sqrt{u^2+a^2}\) com \(u=x+2\) e \(a=1\). Introduzimos, portanto, a substituição auxiliar:
 
 \[u = x+2 \qquad du = dx \]
 
-which transforms the integral into:
+que transforma a integral em:
 
 \[\int \frac{dx}{\sqrt{x^2+4x+5}} = \int \frac{du}{\sqrt{u^2+1}} \]
 
-The integral on the right is exactly the canonical form treated in Example 2, with \(a=1\). Applying the trigonometric substitution \(u=\tan\theta\) with \(\theta \in \left(-\frac{\pi}{2},\frac{\pi}{2}\right)\), the same derivation gives:
+A integral à direita é exatamente a forma canônica tratada no Exemplo 2, com \(a=1\). Aplicando a substituição trigonométrica \(u=\tan\theta\) com \(\theta \in \left(-\frac{\pi}{2},\frac{\pi}{2}\right)\), a mesma dedução fornece:
 
 \[\int \frac{du}{\sqrt{u^2+1}} = \ln \\! \left(\sqrt{u^2+1}+u\right)+c \]
 
-It remains to return to the original variable. Substituting \(u=x+2\) back into the result, we obtain:
+Resta retornar à variável original. Substituindo \(u=x+2\) de volta no resultado, obtemos:
 
 \[\int \frac{dx}{\sqrt{x^2+4x+5}} = \ln \\! \left(\sqrt{x^2+4x+5}+x+2\right)+c \]
 
-> This completes the computation. The decisive step is the initial completing of the square, which exposes the canonical form hidden inside the general quadratic. Once the radical has been rewritten as \(\sqrt{u^2+a^2}\), the problem reduces to a case already solved, and the trigonometric substitution proceeds exactly as before.
+> Isso conclui o cálculo. O passo decisivo é o completamento de quadrados inicial, que revela a forma canônica escondida dentro da quadrática geral. Uma vez que o radical tenha sido reescrito como \(\sqrt{u^2+a^2}\), o problema se reduz a um caso já resolvido, e a substituição trigonométrica prossegue exatamente como antes.
 
-## Flowchart
+## Fluxograma
 
-  * `Radical of a quadratic to integrate`
-    * **IF** the quadratic is not in a canonical form
-      *  _complete the square_ rewrite \( ax^2+bx+c \) as \( u^2 \pm a^2 \) and substitute \( u = x+k \)
-    * _identify the canonical form and choose the substitution_ \[\begin{align} \sqrt{a^2 - x^2} &\rightarrow x = a\sin\theta \\\\[3pt] \sqrt{x^2 + a^2} &\rightarrow x = a\tan\theta \\\\[3pt] \sqrt{x^2 - a^2} &\rightarrow x = a\sec\theta \end{align}\]
-    * _differentiate the substitution_ obtain \( dx \) in terms of \( \theta \), for instance \( x = a\sin\theta \rightarrow dx = a\cos\theta\,d\theta \)
-    * _apply the Pythagorean identity_ the radical collapses to a single trigonometric function on the chosen interval for \( \theta \)
-    * _integrate in \( \theta \)_ the problem is now a standard trigonometric integral
-    *  _back-substitute_ use the right triangle, or the inverse function, to return to the variable \( x \)
+  * `Radical de uma quadrática a integrar`
+    * **SE** a quadrática não estiver em forma canônica
+      *  _complete o quadrado_ reescreva \( ax^2+bx+c \) como \( u^2 \pm a^2 \) e substitua \( u = x+k \)
+    * _identifique a forma canônica e escolha a substituição_ \[\begin{align} \sqrt{a^2 - x^2} &\rightarrow x = a\sin\theta \\\\[3pt] \sqrt{x^2 + a^2} &\rightarrow x = a\tan\theta \\\\[3pt] \sqrt{x^2 - a^2} &\rightarrow x = a\sec\theta \end{align}\]
+    * _derive a substituição_ obtenha \( dx \) em termos de \( \theta \), por exemplo \( x = a\sin\theta \rightarrow dx = a\cos\theta\,d\theta \)
+    * _aplique a identidade pitagórica_ o radical colapsa em uma única função trigonométrica no intervalo escolhido para \( \theta \)
+    * _integre em \( \theta \)_ o problema agora é uma integral trigonométrica padrão
+    *  _faça a substituição inversa_ use o triângulo retângulo, ou a função inversa, para retornar à variável \( x \)
 
 
 # JSON Mappa Concettuale

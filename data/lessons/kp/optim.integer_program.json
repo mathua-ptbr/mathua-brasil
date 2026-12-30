@@ -1,29 +1,29 @@
 [
   {
-    "label": "Classify the model",
-    "section": "Classifying a model",
+    "label": "Classificar o modelo",
+    "section": "Classificando um modelo",
     "subgoals": [
-      "detect integer variables",
-      "distinguish pure, mixed and binary",
-      "name the method family"
+      "detectar variáveis inteiras",
+      "distinguir puro, misto e binário",
+      "nomear a família de métodos"
     ]
   },
   {
-    "label": "Test integrality",
-    "section": "Testing integrality",
+    "label": "Testar a integralidade",
+    "section": "Testando a integralidade",
     "subgoals": [
-      "check fractional parts with a tolerance",
-      "recheck constraints after rounding",
-      "separate tolerance from a real fraction"
+      "verificar as partes fracionárias com uma tolerância",
+      "reverificar as restrições após o arredondamento",
+      "separar a tolerância de uma fração real"
     ]
   },
   {
-    "label": "Write an integer objective",
-    "section": "Writing an integer objective",
+    "label": "Escrever um objetivo inteiro",
+    "section": "Escrevendo um objetivo inteiro",
     "subgoals": [
-      "use count or selection variables",
-      "add linking constraints",
-      "avoid products of variables"
+      "usar variáveis de contagem ou de seleção",
+      "adicionar restrições de ligação",
+      "evitar produtos de variáveis"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Topological sorting and DAG dynamic programming: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Ordenação topológica e programação dinâmica em DAGs: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Topological sorting and DAG dynamic programming",
-      "Identify the variables, constraints and hypotheses in Topological sorting and DAG dynamic programming",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para ordenação topológica e programação dinâmica em DAG",
+      "Identificar as variáveis, restrições e hipóteses em ordenação topológica e programação dinâmica em DAG",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Topological sorting and DAG dynamic programming: core result",
+    "label": "Resultado central",
+    "section": "Ordenação topológica e programação dinâmica em DAGs: resultado central",
     "subgoals": [
-      "Explain the central statement for Topological sorting and DAG dynamic programming in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para ordenação topológica e programação dinâmica em DAG em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Topological sorting and DAG dynamic programming: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Ordenação topológica e programação dinâmica em DAGs: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Topological sorting and DAG dynamic programming",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para ordenação topológica e programação dinâmica em DAG",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# The Secant Method
+# O Método da Secante
 
-**Secant method:** replace the derivative in Newton's step by the slope of the secant line through the two most recent guesses, so no derivative is needed.
+**Método da secante:** substitui a derivada no passo de Newton pelo coeficiente angular da reta secante que passa pelas duas estimativas mais recentes, de modo que nenhuma derivada é necessária.
 
-## A derivative-free Newton
+## Um Newton sem derivada
 
-Newton needs the derivative, which may be expensive or unavailable. The secant method estimates it by the slope of the line through the previous two points. The update is the same as Newton's with that estimated slope, so it keeps most of the speed while using only function values. It needs two starting guesses instead of one.
+Newton precisa da derivada, que pode ser cara ou indisponível. O método da secante a estima pelo coeficiente angular da reta que passa pelos dois pontos anteriores. A atualização é a mesma de Newton com esse coeficiente angular estimado, de modo que mantém a maior parte da velocidade usando apenas valores da função. Ele precisa de duas estimativas iniciais em vez de uma.
 
-## Worked: one secant step
+## Resolvido: um passo da secante
 
-For the function whose square is c, two guesses give two function values, and the secant slope replaces the true derivative. With c equal to two and guesses of one and two, the next point is about one and one third, already much closer to the root than either guess. The method trades the exact slope for an approximation that improves as the points converge.
+Para a função cujo quadrado é c, duas estimativas fornecem dois valores da função, e o coeficiente angular da secante substitui a derivada verdadeira. Com c igual a dois e estimativas de um e dois, o próximo ponto é aproximadamente um e um terço, já muito mais próximo da raiz do que qualquer uma das estimativas. O método troca o coeficiente angular exato por uma aproximação que melhora à medida que os pontos convergem.
 
-## Order and robustness
+## Ordem e robustez
 
-The secant method converges with order about one and six tenths, faster than bisection and slower than Newton, without ever needing a derivative. It does not keep a bracket, so it can stray or diverge when the guesses are poor. Once it is near a simple root it is reliable and cheap, which is why it is a common fallback.
+O método da secante converge com ordem de aproximadamente um e seis décimos, mais rápido que a bissecção e mais lento que Newton, sem nunca precisar de uma derivada. Ele não mantém um intervalo que contenha a raiz, de modo que pode se desviar ou divergir quando as estimativas são ruins. Uma vez que esteja próximo de uma raiz simples, é confiável e barato, razão pela qual é um recurso alternativo comum.

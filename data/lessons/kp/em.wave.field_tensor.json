@@ -1,29 +1,29 @@
 [
   {
-    "label": "Antisymmetric Faraday tensor components from E and B",
-    "section": "Antisymmetric Faraday tensor components from E and B",
+    "label": "Componentes antissimétricas do tensor de Faraday a partir de E e B",
+    "section": "Componentes do tensor antissimétrico de Faraday a partir de E e B",
     "subgoals": [
-      "Map electric and magnetic field components into the antisymmetric 4x4 Faraday tensor",
-      "Verify that every component of F^(mu nu) shares SI units of teslas via E/c",
-      "Relate F^(mu nu) = partial^mu A^nu - partial^nu A^mu to electrodynamic potentials"
+      "Mapear as componentes do campo elétrico e do campo magnético no tensor de Faraday antissimétrico 4x4",
+      "Verificar que cada componente de F^(mu nu) tem unidades SI de teslas via E/c",
+      "Relacionar F^(mu nu) = partial^mu A^nu - partial^nu A^mu aos potenciais eletrodinâmicos"
     ]
   },
   {
-    "label": "Lorentz transformation of transverse electric and magnetic fields",
-    "section": "Lorentz transformation of transverse electric and magnetic fields",
+    "label": "Transformação de Lorentz dos campos elétrico e magnético transversais",
+    "section": "Transformação de Lorentz dos campos elétrico e magnético transversais",
     "subgoals": [
-      "Compute transformed transverse electric field E'_perp = gamma(E_perp + v x B)",
-      "Compute transformed transverse magnetic field B'_perp = gamma(B_perp - (v/c^2) x E)",
-      "Check the low-speed limit recovering motional electric field v x B"
+      "Calcular o campo elétrico transversal transformado E'_perp = gamma(E_perp + v x B)",
+      "Calcular o campo magnético transversal transformado B'_perp = gamma(B_perp - (v/c^2) x E)",
+      "Verificar o limite de baixa velocidade recuperando o campo elétrico de movimento v x B"
     ]
   },
   {
-    "label": "Invariant longitudinal fields along the boost axis",
-    "section": "Invariant longitudinal fields along the boost axis",
+    "label": "Campos longitudinais invariantes ao longo do eixo do boost",
+    "section": "Campos longitudinais invariantes ao longo do eixo do boost",
     "subgoals": [
-      "Identify that E_parallel and B_parallel remain invariant under boosts along the field axis",
-      "Compute the Lorentz factor gamma = 1/sqrt(1 - beta^2) for a given boost speed",
-      "Combine transformed longitudinal and transverse components into total boosted field magnitudes"
+      "Identificar que E_parallel e B_parallel permanecem invariantes sob boosts ao longo do eixo do campo",
+      "Calcular o fator de Lorentz gamma = 1/sqrt(1 - beta^2) para uma dada velocidade de boost",
+      "Combinar as componentes longitudinais e transversais transformadas nas magnitudes totais do campo após o boost"
     ]
   }
 ]

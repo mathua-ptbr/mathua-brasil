@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: cosets of {0, 3} in Z_6",
-    "section": "Worked: cosets of {0, 3} in Z_6",
+    "label": "Resolvido: classes laterais de {0, 3} em Z_6",
+    "section": "Resolvido: classes laterais de {0, 3} em Z_6",
     "subgoals": [
-      "List the three cosets",
-      "Check equal size and no overlap",
-      "Read the index as 3"
+      "Listar as três classes laterais",
+      "Verificar que têm o mesmo tamanho e não se sobrepõem",
+      "Ler o índice como 3"
     ]
   },
   {
-    "label": "Worked: no subgroup of order 4 in a group of order 6",
-    "section": "Worked: no subgroup of order 4 in a group of order 6",
+    "label": "Resolvido: não existe subgrupo de ordem 4 em um grupo de ordem 6",
+    "section": "Resolvido: nenhum subgrupo de ordem 4 em um grupo de ordem 6",
     "subgoals": [
-      "Test 4 against divisibility by 6",
-      "See the tiling fail",
-      "Conclude no such subgroup exists"
+      "Testar 4 quanto à divisibilidade por 6",
+      "Ver que o ladrilhamento falha",
+      "Concluir que tal subgrupo não existe"
     ]
   },
   {
-    "label": "Converse fails",
-    "section": "Converse fails",
+    "label": "A recíproca é falsa",
+    "section": "A recíproca falha",
     "subgoals": [
-      "Note 6 divides 12",
-      "Recall A_4 has no order-6 subgroup",
-      "Separate necessity from sufficiency"
+      "Observar que 6 divide 12",
+      "Lembrar que A_4 não tem subgrupo de ordem 6",
+      "Separar a necessidade da suficiência"
     ]
   }
 ]

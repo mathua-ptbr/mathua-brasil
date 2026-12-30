@@ -1,37 +1,37 @@
-# Musical isomorphisms
+# Isomorfismos musicais
 
-A Riemannian metric identifies tangent and cotangent spaces by lowering and raising indices. These maps are inverse bundle isomorphisms and make gradients coordinate-independent.
+Uma métrica riemanniana identifica os espaços tangente e cotangente ao baixar e levantar índices. Esses mapas são isomorfismos de fibrados inversos entre si e tornam o gradiente independente de coordenadas.
 
-## Definition
+## Definição
 
-At each point of a Riemannian manifold $(M,g)$, the flat map
+Em cada ponto de uma variedade riemanniana $(M,g)$, o mapa bemol
 $$\flat:T_pM\to T_p^*M,\qquad v\mapsto g_p(v,\cdot),$$
-sends $v$ to the covector $w\mapsto g_p(v,w)$. Its inverse is the sharp map $\sharp:T_p^*M\to T_pM$. In coordinates, if $v=v^j\partial_j$ then $(v^\flat)_i=g_{ij}v^j$, and if $\alpha=\alpha_i\,dx^i$ then $(\alpha^\sharp)^j=g^{ij}\alpha_i$. The gradient of a smooth function is $\operatorname{grad}f=(df)^\sharp$.
+leva $v$ ao co-vetor $w\mapsto g_p(v,w)$. Seu inverso é o mapa sustenido $\sharp:T_p^*M\to T_pM$. Em coordenadas, se $v=v^j\partial_j$ então $(v^\flat)_i=g_{ij}v^j$, e se $\alpha=\alpha_i\,dx^i$ então $(\alpha^\sharp)^j=g^{ij}\alpha_i$. O gradiente de uma função suave é $\operatorname{grad}f=(df)^\sharp$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Because $g_p$ is positive definite, $\flat_p$ is an isomorphism and its inverse sharp is smooth, so
+**Teorema.** Como $g_p$ é definida positiva, $\flat_p$ é um isomorfismo e seu inverso sustenido é suave, de modo que
 $$\sharp\circ\flat=\mathrm{id}_{TM},\qquad \flat\circ\sharp=\mathrm{id}_{T^*M}.$$
-Both maps are natural under isometries: if $F:(M,g)\to(N,h)$ is an isometry then $F_*(v^\flat)=(F_*v)^\flat$. In particular the squared norm is preserved when indices are raised or lowered.
+Ambos os mapas são naturais sob isometrias: se $F:(M,g)\to(N,h)$ é uma isometria então $F_*(v^\flat)=(F_*v)^\flat$. Em particular, a norma ao quadrado é preservada quando os índices são levantados ou baixados.
 
-**Proof sketch.** If $v^\flat=0$, then $g_p(v,v)=0$, so positive definiteness forces $v=0$. Thus $\flat_p$ is injective between spaces of the same dimension $n$ and is an isomorphism. Its coordinate matrix is $(g_{ij})$, which is invertible with inverse $(g^{ij})$ because $\det(g_{ij})>0$. Smoothness follows because the entries of the inverse are smooth rational functions of $g_{ij}$ with nonzero determinant. Naturality follows from $g(v,w)=\alpha(w)$ under an isometry.
+**Esboço da demonstração.** Se $v^\flat=0$, então $g_p(v,v)=0$, logo a definição positiva força $v=0$. Assim, $\flat_p$ é injetor entre espaços de mesma dimensão $n$ e é um isomorfismo. Sua matriz em coordenadas é $(g_{ij})$, que é invertível com inversa $(g^{ij})$ porque $\det(g_{ij})>0$. A suavidade decorre do fato de que as entradas da inversa são funções racionais suaves de $g_{ij}$ com determinante não nulo. A naturalidade decorre de $g(v,w)=\alpha(w)$ sob uma isometria.
 
-## Worked example
+## Exemplo resolvido
 
-On $\mathbb R^2$ let $g=\operatorname{diag}(2,3)$ and $v=(4,5)=4\partial_x+5\partial_y$. Lowering indices gives
+Em $\mathbb R^2$, seja $g=\operatorname{diag}(2,3)$ e $v=(4,5)=4\partial_x+5\partial_y$. Baixar os índices dá
 $$v^\flat=(2\cdot4,3\cdot5)=(8,15).$$
-Raising indices again with $g^{-1}=\operatorname{diag}(1/2,1/3)$ gives
+Levantar os índices novamente com $g^{-1}=\operatorname{diag}(1/2,1/3)$ dá
 $$(v^\flat)^\sharp=\left(\frac82,\frac{15}{3}\right)=(4,5)=v.$$
-For $f(x,y)=x^2+y^2$, $df=(2x,2y)$, so the gradient in this metric is $(x/2,y/3)$.
+Para $f(x,y)=x^2+y^2$, $df=(2x,2y)$, então o gradiente nessa métrica é $(x/2,y/3)$.
 
-## Counterexample
+## Contraexemplo
 
-If $g=\operatorname{diag}(1,0)$ then the nonzero vector $v=(0,1)$ has $v^\flat=0$. Thus $\flat$ is not injective and has no inverse, so sharp cannot be defined. A Lorentzian metric $\operatorname{diag}(1,-1)$ is nondegenerate and gives an isomorphism, but it can assign negative or zero squared length to nonzero vectors.
+Se $g=\operatorname{diag}(1,0)$ então o vetor não nulo $v=(0,1)$ tem $v^\flat=0$. Assim, $\flat$ não é injetor e não tem inverso, de modo que o sustenido não pode ser definido. Uma métrica lorentziana $\operatorname{diag}(1,-1)$ é não degenerada e fornece um isomorfismo, mas pode atribuir comprimento ao quadrado negativo ou nulo a vetores não nulos.
 
-## Common misconceptions
+## Erros comuns
 
-One must not divide componentwise by $g_{ii}$ when the metric matrix is not diagonal; the full inverse matrix $g^{ij}$ is needed. Also, the gradient raises indices using $g^{-1}$ while $df$ lowers them; they are not the same coordinate tuple.
+Não se deve dividir componente a componente por $g_{ii}$ quando a matriz da métrica não é diagonal; é necessária a matriz inversa completa $g^{ij}$. Além disso, o gradiente levanta índices usando $g^{-1}$ enquanto $df$ os baixa; eles não são a mesma tupla de coordenadas.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on Riemannian metrics. It is used in geodesic equations, normal coordinates and curvature tensors with raised and lowered indices.
+Baseia-se em métricas riemannianas. É usado em equações de geodésicas, coordenadas normais e tensores de curvatura com índices levantados e baixados.

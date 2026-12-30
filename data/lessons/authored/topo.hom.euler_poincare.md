@@ -1,21 +1,21 @@
-# The Euler-Poincare formula
+# A fórmula de Euler-Poincaré
 
-The Euler-Poincaré formula equates the alternating sum of Betti numbers with the Euler characteristic. It holds for every finite CW complex.
+A fórmula de Euler-Poincaré iguala a soma alternada dos números de Betti à característica de Euler. Ela vale para todo complexo CW finito.
 
-## The formula
+## A fórmula
 
-For a finite complex, \(\chi = \sum_k (-1)^k b_k\). The sum is finite because the Betti numbers vanish above the dimension.
+Para um complexo finito, \(\chi = \sum_k (-1)^k b_k\). A soma é finita porque os números de Betti se anulam acima da dimensão.
 
-## The torus
+## O toro
 
-The two-torus has Betti numbers one, two and one. The alternating sum is \(1 - 2 + 1 = 0\), which equals the Euler characteristic.
+O toro bidimensional tem números de Betti um, dois e um. A soma alternada é \(1 - 2 + 1 = 0\), que é igual à característica de Euler.
 
-## The total Betti number
+## O número de Betti total
 
-The sum of the Betti numbers of the two-torus is four. For the \(n\)-sphere the total is two.
+A soma dos números de Betti do toro bidimensional é quatro. Para a esfera \(n\)-dimensional o total é dois.
 
-To check your understanding, alternate the Betti numbers, compute the alternating sum and sum the Betti numbers.
+Para verificar seu entendimento, alterne os números de Betti, calcule a soma alternada e some os números de Betti.
 
-Homology and cell counts agree after alternating signs.
+A homologia e as contagens de células coincidem após alternar os sinais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

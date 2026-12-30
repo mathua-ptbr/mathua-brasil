@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scheme definition by affine open covers",
-    "section": "Definitions and hypotheses",
+    "label": "Definição de esquema por coberturas abertas afins",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define an affine scheme and a general scheme",
-      "Describe morphisms as morphisms of locally ringed spaces",
-      "State the covering condition by affine open subschemes"
+      "Definir um esquema afim e um esquema geral",
+      "Descrever morfismos como morfismos de espaços anelados localmente",
+      "Enunciar a condição de cobertura por subesquemas abertos afins"
     ]
   },
   {
-    "label": "Affine equivalence and gluing projective line",
-    "section": "Theorem and proof",
+    "label": "Equivalência afim e colagem da reta projetiva",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Use global sections to invert Spec on affine schemes",
-      "Glue affine charts into the projective line via reciprocal coordinates",
-      "Identify closed points of affine space over an algebraically closed field"
+      "Usar seções globais para inverter Spec em esquemas afins",
+      "Colar cartas afins na reta projetiva por meio de coordenadas recíprocas",
+      "Identificar os pontos fechados do espaço afim sobre um corpo algebricamente fechado"
     ]
   },
   {
-    "label": "Rational point count and non-affineness of P1",
-    "section": "Worked example and failure modes",
+    "label": "Contagem de pontos racionais e não afinidade de P1",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Count F_q points of A^2 and P^1",
-      "Use inclusion-exclusion over the two charts",
-      "Show P^1 is not affine from its global sections"
+      "Contar os pontos F_q de A^2 e P^1",
+      "Usar inclusão-exclusão sobre as duas cartas",
+      "Mostrar que P^1 não é afim a partir de suas seções globais"
     ]
   }
 ]

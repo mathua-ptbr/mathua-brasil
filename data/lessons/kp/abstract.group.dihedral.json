@@ -1,48 +1,48 @@
 [
   {
-    "label": "Two generators and three relations",
-    "section": "Generators and defining relations",
+    "label": "Dois geradores e três relações",
+    "section": "Geradores e relações definidoras",
     "subgoals": [
-      "Verify r^n, s^2, and srs = r^-1",
-      "Reduce every product to r^a s^i normal form",
-      "Count 2n distinct elements"
+      "Verificar r^n, s^2 e srs = r^-1",
+      "Reduzir todo produto à forma normal r^a s^i",
+      "Contar 2n elementos distintos"
     ],
     "visual": {
       "type": "abstract.group",
-      "title": "Six symmetries of a triangle",
-      "caption": "S3 is the symmetry group of a triangle. Its table is the composition of the six permutations, and it is not abelian.",
+      "title": "As seis simetrias de um triângulo",
+      "caption": "S3 é o grupo de simetria de um triângulo. Sua tabela é a composição das seis permutações, e ele não é abeliano.",
       "params": {
         "group": "s3",
         "element": 1
       },
       "predict": {
-        "question": "How many elements does the symmetry group of a triangle have?",
+        "question": "Quantos elementos tem o grupo de simetria de um triângulo?",
         "options": [
           "3",
           "6",
           "9"
         ],
         "answer": 1,
-        "explain": "Three rotations and three reflections give six symmetries, matching the six permutations in S3."
+        "explain": "Três rotações e três reflexões dão seis simetrias, correspondendo às seis permutações em S3."
       }
     }
   },
   {
-    "label": "Center and element orders",
-    "section": "Element orders and the centre",
+    "label": "Centro e ordens dos elementos",
+    "section": "Ordens dos elementos e o centro",
     "subgoals": [
-      "Count n reflections plus the half-turn when n is even",
-      "Solve r^k = r^-k for central rotations",
-      "Conclude D_n is never abelian for n at least 3"
+      "Contar n reflexões mais a meia-volta quando n é par",
+      "Resolver r^k = r^-k para as rotações centrais",
+      "Concluir que D_n nunca é abeliano para n pelo menos 3"
     ]
   },
   {
-    "label": "Dihedral inside symmetric",
-    "section": "Dihedral groups inside the symmetric group",
+    "label": "Diedral dentro do simétrico",
+    "section": "Grupos diedrais dentro do grupo simétrico",
     "subgoals": [
-      "Label vertices 1 to n in order",
-      "Send r to the n-cycle and s to the reversal",
-      "Spot D_3 = S_3 and D_4 as Sylow 2-subgroup"
+      "Rotular os vértices de 1 a n em ordem",
+      "Enviar r ao n-ciclo e s à reversão",
+      "Identificar D_3 = S_3 e D_4 como 2-subgrupo de Sylow"
     ]
   }
 ]

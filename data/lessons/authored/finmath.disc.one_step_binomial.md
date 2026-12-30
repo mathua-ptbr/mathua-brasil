@@ -1,43 +1,43 @@
-# One-step binomial replication and no-arbitrage
+# Replicação binomial de um passo e ausência de arbitragem
 
-A one-step binomial model reduces option pricing to linear algebra. With two future stock states and a risk-free bond, a derivative payoff can be replicated exactly by a portfolio of stock and borrowing. No-arbitrage equates the option price to the cost of that replicating portfolio, which also yields a risk-neutral expectation formula.
+Um modelo binomial de um passo reduz a precificação de opções à álgebra linear. Com dois estados futuros da ação e um título livre de risco, o pagamento de um derivativo pode ser replicado exatamente por uma carteira de ações e empréstimo. A ausência de arbitragem iguala o preço da opção ao custo dessa carteira replicante, o que também fornece uma fórmula de esperança neutra ao risco.
 
-## One-step binomial replication and no-arbitrage: definition and assumptions
+## Replicação binomial de um passo e ausência de arbitragem: definição e hipóteses
 
-Let $S_0>0$ be the current stock price and let the stock move in one period to $S_u=S_0u$ or $S_d=S_0d$ with $u>d>0$. The annual risk-free rate is $r>-1$, so one dollar invested in the bond grows to $1+r$. No-arbitrage requires
+Seja $S_0>0$ o preço atual da ação e suponha que a ação se mova em um período para $S_u=S_0u$ ou $S_d=S_0d$ com $u>d>0$. A taxa livre de risco anual é $r>-1$, de modo que um real investido no título cresce para $1+r$. A ausência de arbitragem exige
 $$d<1+r<u.$$
-The risk-neutral probability of the up state is
+A probabilidade neutra ao risco do estado de alta é
 $$q=\frac{1+r-d}{u-d}\in(0,1).$$
-For a derivative with up payoff $C_u$ and down payoff $C_d$, the replicating portfolio holds $\Delta$ shares of stock and a bond position $B$ such that
+Para um derivativo com pagamento na alta $C_u$ e pagamento na baixa $C_d$, a carteira replicante mantém $\Delta$ ações e uma posição em título $B$ tal que
 $$\Delta S_0u+B(1+r)=C_u,\qquad \Delta S_0d+B(1+r)=C_d.$$
-Solving gives
+Resolvendo, obtém-se
 $$\Delta=\frac{C_u-C_d}{S_0(u-d)},\qquad B=\frac{C_u-\Delta S_0u}{1+r},$$
-and the no-arbitrage option price is $C_0=\Delta S_0+B=[qC_u+(1-q)C_d]/(1+r)$. The model assumes a complete two-state market, frictionless trading, no dividends, constant rate and no default. If $1+r\le d$ or $1+r\ge u$, an arbitrage exists and the formula's probability leaves the interval $(0,1)$.
+e o preço da opção por ausência de arbitragem é $C_0=\Delta S_0+B=[qC_u+(1-q)C_d]/(1+r)$. O modelo pressupõe um mercado completo de dois estados, negociação sem fricções, ausência de dividendos, taxa constante e ausência de inadimplência. Se $1+r\le d$ ou $1+r\ge u$, existe arbitragem e a probabilidade da fórmula sai do intervalo $(0,1)$.
 
-## One-step binomial replication and no-arbitrage: derivation and core formulas
+## Replicação binomial de um passo e ausência de arbitragem: dedução e fórmulas centrais
 
-Replication solves a two-by-two linear system. Subtract the down-state equation from the up-state equation to eliminate $B$: $\Delta S_0(u-d)=C_u-C_d$, which gives the delta formula. Substituting $\Delta$ into either equation gives $B$. Because the portfolio produces exactly the option payoff in both states, its cost today must equal the option price by no-arbitrage: if the option were cheaper, buy the option and short the replicating portfolio; if it were more expensive, do the reverse. The risk-neutral formula follows algebraically by rewriting
+A replicação resolve um sistema linear dois por dois. Subtraia a equação do estado de baixa da equação do estado de alta para eliminar $B$: $\Delta S_0(u-d)=C_u-C_d$, o que fornece a fórmula do delta. Substituindo $\Delta$ em qualquer uma das equações, obtém-se $B$. Como a carteira produz exatamente o pagamento da opção em ambos os estados, seu custo hoje deve ser igual ao preço da opção por ausência de arbitragem: se a opção fosse mais barata, compre a opção e venda a descoberto a carteira replicante; se fosse mais cara, faça o contrário. A fórmula neutra ao risco segue algebricamente reescrevendo
 $$C_0=\frac{qC_u+(1-q)C_d}{1+r}$$
-with $q$ defined as above, because the weights on $C_u$ and $C_d$ are positive and sum to one after discounting. Thus risk-neutral pricing and replication produce the same number, and the up-state probability is a pricing device rather than a physical forecast.
+com $q$ definido como acima, pois os pesos sobre $C_u$ e $C_d$ são positivos e somam um após o desconto. Assim, a precificação neutra ao risco e a replicação produzem o mesmo número, e a probabilidade do estado de alta é um artifício de precificação, e não uma previsão física.
 
-## One-step binomial replication and no-arbitrage: worked example and boundary cases
+## Replicação binomial de um passo e ausência de arbitragem: exemplo resolvido e casos-limite
 
-Take $S_0=100$, $u=1.2$, $d=0.9$, $r=5$ percent and a call with strike $K=100$. The risk-neutral probability is
-$$q=\frac{1.05-0.9}{1.2-0.9}=0.5.$$
-The payoffs are $C_u=\max(120-100,0)=20.00$ dollars and $C_d=\max(90-100,0)=0$ dollars, so
-$$C_0=\frac{0.5(20)+0.5(0)}{1.05}=9.52\text{ dollars}.$$
-The replicating portfolio has $\Delta=20/(100\times 0.3)=0.67$ shares and bond position
-$$B=\frac{20-0.6667\times 120}{1.05}=-57.14\text{ dollars}.$$
-Its cost is $\Delta S_0+B=66.67-57.14=9.52$ dollars, matching the risk-neutral price. At the boundary where $1+r=d$, the up probability $q=0$ and the stock replicates the bond in the down state; when $1+r=u$, $q=1$ and the up state carries all pricing weight.
+Tome $S_0=100$, $u=1,2$, $d=0,9$, $r=5$ por cento e uma opção de compra com preço de exercício $K=100$. A probabilidade neutra ao risco é
+$$q=\frac{1,05-0,9}{1,2-0,9}=0,5.$$
+Os pagamentos são $C_u=\max(120-100,0)=20,00$ reais e $C_d=\max(90-100,0)=0$ reais, logo
+$$C_0=\frac{0,5(20)+0,5(0)}{1,05}=9,52\text{ reais}.$$
+A carteira replicante tem $\Delta=20/(100\times 0,3)=0,67$ ações e posição em título
+$$B=\frac{20-0,6667\times 120}{1,05}=-57,14\text{ reais}.$$
+Seu custo é $\Delta S_0+B=66,67-57,14=9,52$ reais, coincidindo com o preço neutro ao risco. No caso-limite em que $1+r=d$, a probabilidade de alta é $q=0$ e a ação replica o título no estado de baixa; quando $1+r=u$, $q=1$ e o estado de alta carrega todo o peso da precificação.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-If the no-arbitrage bounds are violated, the risk-neutral formula produces an invalid probability. Take $S_0=100$, $u=1.2$, $d=0.9$ and $r=25$ percent, so $1+r=1.25>u=1.2$. Then $q=(1.25-0.9)/(1.2-0.9)=1.1667$, which exceeds one. The violation corresponds to an arbitrage: short one share of stock for 100 dollars and invest the proceeds in the bond at 25 percent, which grows to 125 dollars. Buying the stock back at maturity costs 120 dollars in the up state or 90 dollars in the down state, so the strategy locks in a profit of at least 5 dollars in every state. Thus any claim that arbitrary parameters can be plugged into the binomial formula while ignoring $d<1+r<u$ is false.
+Se os limites de ausência de arbitragem forem violados, a fórmula neutra ao risco produz uma probabilidade inválida. Tome $S_0=100$, $u=1,2$, $d=0,9$ e $r=25$ por cento, de modo que $1+r=1,25>u=1,2$. Então $q=(1,25-0,9)/(1,2-0,9)=1,1667$, que excede um. A violação corresponde a uma arbitragem: venda a descoberto uma ação por 100 reais e invista o produto no título a 25 por cento, que cresce para 125 reais. Recomprar a ação no vencimento custa 120 reais no estado de alta ou 90 reais no estado de baixa, de modo que a estratégia garante um lucro de pelo menos 5 reais em todos os estados. Assim, é falsa qualquer afirmação de que parâmetros arbitrários podem ser inseridos na fórmula binomial ignorando $d<1+r<u$.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to use the physical up probability instead of the risk-neutral probability, or to discount the expected payoff at the stock's expected return rather than the risk-free rate. Another error is to forget to subtract $\Delta S_0u$ from $C_u$ in the bond position, or to check only the up state when constructing $\Delta$. Finally, the inequalities $d<1+r<u$ must be verified before using the formula; when they fail the market admits an arbitrage and the risk-neutral probability is not a probability.
+Um erro comum é usar a probabilidade física de alta em vez da probabilidade neutra ao risco, ou descontar o pagamento esperado pela taxa de retorno esperada da ação em vez da taxa livre de risco. Outro erro é esquecer de subtrair $\Delta S_0u$ de $C_u$ na posição em título, ou verificar apenas o estado de alta ao construir $\Delta$. Por fim, as desigualdades $d<1+r<u$ devem ser verificadas antes de usar a fórmula; quando falham, o mercado admite arbitragem e a probabilidade neutra ao risco não é uma probabilidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on option payoffs and discounting and introduces the replication argument behind binomial pricing. It leads to risk-neutral martingale pricing, multi-step binomial trees, American optimal stopping and the continuous-time limit that produces the Black-Scholes formula.
+Esta aula se apoia em pagamentos de opções e desconto e introduz o argumento de replicação por trás da precificação binomial. Ela conduz à precificação por martingal neutra ao risco, a árvores binomiais de múltiplos passos, à parada ótima americana e ao limite em tempo contínuo que produz a fórmula de Black-Scholes.

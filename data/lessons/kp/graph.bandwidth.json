@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Order the vertices",
-      "Measure each edge stretch",
-      "Minimise the maximum"
+      "Ordenar os vértices",
+      "Medir o alongamento de cada aresta",
+      "Minimizar o máximo"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Lay out a path",
-      "Lay out a cycle",
-      "Lay out a complete graph"
+      "Dispor um caminho",
+      "Dispor um ciclo",
+      "Dispor um grafo completo"
     ]
   },
   {
-    "label": "Relation to pathwidth",
-    "section": "Relation to pathwidth",
+    "label": "Relação com a largura de caminho",
+    "section": "Relação com a largura de caminho",
     "subgoals": [
-      "Compare the two parameters",
-      "State the inequalities",
-      "Explain the extra rigidity"
+      "Comparar os dois parâmetros",
+      "Enunciar as desigualdades",
+      "Explicar a rigidez adicional"
     ]
   }
 ]

@@ -1,49 +1,49 @@
 [
   {
-    "label": "Circulation and flux of curl",
-    "section": "Circulation and flux of curl",
+    "label": "Circulação e fluxo do rotacional",
+    "section": "Circulação e fluxo do rotacional",
     "subgoals": [
-      "State Stokes' theorem",
-      "Identify each side",
-      "See Green's theorem as the flat case"
+      "Enunciar o teorema de Stokes",
+      "Identificar cada lado",
+      "Ver o teorema de Green como o caso plano"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "A flat surface is Green's theorem",
-      "caption": "A vortex has circulation at every radius. Seen as a surface integral, the same number is the flux of the curl through the disk, which is the flat case of Stokes.",
+      "title": "Uma superfície plana é o teorema de Green",
+      "caption": "Um vórtice tem circulação em cada raio. Visto como uma integral de superfície, o mesmo número é o fluxo do rotacional através do disco, que é o caso plano de Stokes.",
       "params": {
         "preset": "vortex",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "Stokes' theorem becomes Green's theorem when:",
+        "question": "O teorema de Stokes se torna o teorema de Green quando:",
         "options": [
-          "The surface is flat and lies in a plane",
-          "The field is constant",
-          "The boundary shrinks to a point"
+          "A superfície é plana e está contida em um plano",
+          "O campo é constante",
+          "A fronteira se contrai a um ponto"
         ],
         "answer": 0,
-        "explain": "On a planar surface the flux of the curl through it is the double integral of the scalar curl, which is exactly Green's theorem."
+        "explain": "Em uma superfície plana, o fluxo do rotacional através dela é a integral dupla do rotacional escalar, que é exatamente o teorema de Green."
       }
     }
   },
   {
-    "label": "A flat surface",
-    "section": "A flat surface",
+    "label": "Uma superfície plana",
+    "section": "Uma superfície plana",
     "subgoals": [
-      "Compute a curl",
-      "Take its flux through a rectangle",
-      "Recognise the circulation"
+      "Calcular um rotacional",
+      "Tomar seu fluxo através de um retângulo",
+      "Reconhecer a circulação"
     ]
   },
   {
-    "label": "Why the surface does not matter",
-    "section": "Why the surface does not matter",
+    "label": "Por que a superfície não importa",
+    "section": "Por que a superfície não importa",
     "subgoals": [
-      "Explain the two-surface argument",
-      "Use the divergence theorem",
-      "Name the identity it depends on"
+      "Explicar o argumento das duas superfícies",
+      "Usar o teorema da divergência",
+      "Nomear a identidade da qual ele depende"
     ]
   }
 ]

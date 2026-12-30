@@ -1,29 +1,29 @@
 [
   {
-    "label": "Photon momentum and Compton wavelength",
-    "section": "Photon momentum and Compton wavelength",
+    "label": "Momento do fóton e comprimento de onda de Compton",
+    "section": "Momento do fóton e comprimento de onda de Compton",
     "subgoals": [
-      "Compute photon momentum p = E/c = h/lambda and radiation pressure force from absorbed or reflected beams",
-      "Evaluate the Compton wavelength h/(mc) for electrons, protons or other target particles",
-      "Convert between photon wavelength in picometers and X-ray energy in keV"
+      "Calcular o momento do fóton p = E/c = h/lambda e a força de pressão de radiação a partir de feixes absorvidos ou refletidos",
+      "Calcular o comprimento de onda de Compton h/(mc) para elétrons, prótons ou outras partículas alvo",
+      "Converter entre comprimento de onda do fóton em picômetros e energia de raios X em keV"
     ]
   },
   {
-    "label": "Compton wavelength shift formula",
-    "section": "Compton wavelength shift formula",
+    "label": "Fórmula do deslocamento de Compton",
+    "section": "Fórmula do deslocamento de Compton",
     "subgoals": [
-      "Compute Compton wavelength shift delta lambda = lambda_C (1 - cos theta) and scattered wavelength lambda'",
-      "Determine scattering angle theta from measured initial and final X-ray wavelengths",
-      "Calculate the maximum backscattering shift 2 lambda_C at theta = 180 degrees"
+      "Calcular o deslocamento de Compton delta lambda = lambda_C (1 - cos theta) e o comprimento de onda espalhado lambda'",
+      "Determinar o ângulo de espalhamento theta a partir dos comprimentos de onda inicial e final medidos dos raios X",
+      "Calcular o deslocamento máximo de retroespalhamento 2 lambda_C em theta = 180 graus"
     ]
   },
   {
-    "label": "Scattered photon energy and electron recoil",
-    "section": "Scattered photon energy and electron recoil",
+    "label": "Energia do fóton espalhado e recuo do elétron",
+    "section": "Energia do fóton espalhado e recuo do elétron",
     "subgoals": [
-      "Compute scattered photon energy E' = E / [1 + (E/(m_e c^2))(1 - cos theta)]",
-      "Calculate electron recoil kinetic energy K_e = E - E' and the Compton edge energy at theta = 180 degrees",
-      "Determine fractional energy loss (E - E')/E across X-ray and gamma-ray regimes"
+      "Calcular a energia do fóton espalhado E' = E / [1 + (E/(m_e c^2))(1 - cos theta)]",
+      "Calcular a energia cinética de recuo do elétron K_e = E - E' e a energia da borda de Compton em theta = 180 graus",
+      "Determinar a perda fracionária de energia (E - E')/E nos regimes de raios X e raios gama"
     ]
   }
 ]

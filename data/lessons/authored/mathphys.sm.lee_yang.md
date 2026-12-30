@@ -1,64 +1,64 @@
-# Lee-Yang circle theorem and analyticity of free energy
+# Teorema do círculo de Lee-Yang e analiticidade da energia livre
 
-A phase transition in statistical mechanics is a point of non-analyticity of the limiting pressure $\psi(\beta, h) = \lim_{|\Lambda| \to \infty} \frac{1}{|\Lambda|}\ln Z_\Lambda(\beta, h)$. Because every finite-volume partition function $Z_\Lambda(\beta, h)$ is a strictly positive polynomial in the fugacity $z = e^{-2\beta h}$ for real $h$, it can never vanish on the positive real axis! In 1952 Lee and Yang explained how sharp singularities still emerge in the thermodynamic limit: the complex zeros of $Z_\Lambda(z)$ accumulate onto the real axis as $|\Lambda| \to \infty$. Astonishingly, for any ferromagnetic Ising model on any finite graph, the **Lee-Yang circle theorem** proves that EVERY complex zero of $Z_\Lambda(z)$ lies strictly on the unit circle $|z| = 1$ — instantly proving that the free energy is real-analytic for all nonzero magnetic fields $h \neq 0$!
+Uma transição de fase em mecânica estatística é um ponto de não analiticidade da pressão limite $\psi(\beta, h) = \lim_{|\Lambda| \to \infty} \frac{1}{|\Lambda|}\ln Z_\Lambda(\beta, h)$. Como toda função de partição de volume finito $Z_\Lambda(\beta, h)$ é um polinômio estritamente positivo na fugacidade $z = e^{-2\beta h}$ para $h$ real, ela nunca pode se anular no eixo real positivo! Em 1952, Lee e Yang explicaram como singularidades agudas ainda emergem no limite termodinâmico: os zeros complexos de $Z_\Lambda(z)$ acumulam-se sobre o eixo real quando $|\Lambda| \to \infty$. Surpreendentemente, para qualquer modelo de Ising ferromagnético em qualquer grafo finito, o **teorema do círculo de Lee-Yang** prova que TODO zero complexo de $Z_\Lambda(z)$ está estritamente sobre a circunferência unitária $|z| = 1$ — provando instantaneamente que a energia livre é real-analítica para todos os campos magnéticos não nulos $h \neq 0$!
 
-## Fugacity polynomials and complex partition-function zeros
+## Polinômios de fugacidade e zeros complexos da função de partição
 
-Consider a ferromagnetic Ising model on a finite graph $(\Lambda, E)$ with $N = |\Lambda|$ sites, pair couplings $J_{xy} \ge 0$ and uniform magnetic field $h \in \mathbb{C}$ (setting $z = e^{-2\beta h}$). Factoring out the all-plus ground-state weight $e^{\beta h N + \beta \sum J_{xy}}$ converts the partition function into a degree-$N$ **Lee-Yang polynomial** in $z$:
+Considere um modelo de Ising ferromagnético em um grafo finito $(\Lambda, E)$ com $N = |\Lambda|$ sítios, acoplamentos de par $J_{xy} \ge 0$ e campo magnético uniforme $h \in \mathbb{C}$ (definindo $z = e^{-2\beta h}$). Fatorando o peso do estado fundamental todos-mais $e^{\beta h N + \beta \sum J_{xy}}$, converte-se a função de partição em um **polinômio de Lee-Yang** de grau $N$ em $z$:
 $$P_\Lambda(z) = e^{-\beta h N} Z_\Lambda(\beta, h) = \sum_{S \subset \Lambda} z^{|S|} \exp\!\left(\beta\sum_{\{x,y\} \in E} J_{xy}\sigma_x^{(S)}\sigma_y^{(S)}\right),$$
-where $S = \{x \in \Lambda : \sigma_x = -1\}$ is the set of down-spins. By spin-flip symmetry, $P_\Lambda$ is palindromic: $z^N P_\Lambda(1/z) = P_\Lambda(z)$. If a root $z_k$ lies on the unit circle $|z_k| = 1$, then $z_k = e^{i\theta_k}$ corresponds to purely imaginary magnetic field $h_k = -\frac{i\theta_k}{2\beta}$.
+onde $S = \{x \in \Lambda : \sigma_x = -1\}$ é o conjunto de spins para baixo. Pela simetria de inversão de spin, $P_\Lambda$ é palindrômico: $z^N P_\Lambda(1/z) = P_\Lambda(z)$. Se uma raiz $z_k$ está sobre a circunferência unitária $|z_k| = 1$, então $z_k = e^{i\theta_k}$ corresponde a um campo magnético puramente imaginário $h_k = -\frac{i\theta_k}{2\beta}$.
 
-## The Lee-Yang circle theorem
+## O teorema do círculo de Lee-Yang
 
-The Lee-Yang circle theorem proves that whenever all pair couplings are ferromagnetic ($J_{xy} \ge 0$), every root $z_1, \dots, z_N \in \mathbb{C}$ of the multi-variable polynomial $P_\Lambda(z_1, \dots, z_N)$ (and hence of the univariate polynomial $P_\Lambda(z)$) satisfies $|z_k| = 1$. In particular, $P_\Lambda(z)$ has **zero roots** inside the open unit disk $|z| < 1$ ($\operatorname{Re} h > 0$) and **zero roots** outside the closed unit disk $|z| > 1$ ($\operatorname{Re} h < 0$), uniformly for ALL finite graphs $\Lambda$ and ALL $\beta > 0$!
+O teorema do círculo de Lee-Yang prova que, sempre que todos os acoplamentos de par são ferromagnéticos ($J_{xy} \ge 0$), toda raiz $z_1, \dots, z_N \in \mathbb{C}$ do polinômio multivariado $P_\Lambda(z_1, \dots, z_N)$ (e, portanto, do polinômio univariado $P_\Lambda(z)$) satisfaz $|z_k| = 1$. Em particular, $P_\Lambda(z)$ tem **zero raízes** dentro do disco unitário aberto $|z| < 1$ ($\operatorname{Re} h > 0$) e **zero raízes** fora do disco unitário fechado $|z| > 1$ ($\operatorname{Re} h < 0$), uniformemente para TODOS os grafos finitos $\Lambda$ e TODOS os $\beta > 0$!
 
-## Vitali's theorem and analyticity for h != 0
+## Teorema de Vitali e analiticidade para h != 0
 
-Because $\psi_\Lambda(\beta, h) = \frac{1}{|\Lambda|}\ln Z_\Lambda(\beta, h)$ is a sequence of holomorphic functions on the zero-free right half-plane $\{\operatorname{Re} h > 0\}$ (and left half-plane $\{\operatorname{Re} h < 0\}$) that is locally uniformly bounded and converges on the real axis, **Vitali's convergence theorem** proves that the thermodynamic limit $\psi(\beta, h)$ is **holomorphic** on $\{\operatorname{Re} h \neq 0\}$! Consequently, no ferromagnetic Ising model in ANY dimension can have a phase transition at any nonzero magnetic field $h \neq 0$!
+Como $\psi_\Lambda(\beta, h) = \frac{1}{|\Lambda|}\ln Z_\Lambda(\beta, h)$ é uma sequência de funções holomorfas no semiplano direito livre de zeros $\{\operatorname{Re} h > 0\}$ (e no semiplano esquerdo $\{\operatorname{Re} h < 0\}$) que é localmente uniformemente limitada e converge sobre o eixo real, o **teorema da convergência de Vitali** prova que o limite termodinâmico $\psi(\beta, h)$ é **holomorfo** em $\{\operatorname{Re} h \neq 0\}$! Consequentemente, nenhum modelo de Ising ferromagnético em QUALQUER dimensão pode ter uma transição de fase em qualquer campo magnético não nulo $h \neq 0$!
 
-## Definition
+## Definição
 
-For a finite ferromagnetic Ising model on $\Lambda$ ($|\Lambda| = N$) with $J_{xy} \ge 0$ and $\beta > 0$, set $A_{xy} = e^{-2\beta J_{xy}} \in (0, 1]$ and $z_x = e^{-2\beta h_x} \in \mathbb{C}$. The **Lee-Yang polynomial** is
+Para um modelo de Ising ferromagnético finito em $\Lambda$ ($|\Lambda| = N$) com $J_{xy} \ge 0$ e $\beta > 0$, defina $A_{xy} = e^{-2\beta J_{xy}} \in (0, 1]$ e $z_x = e^{-2\beta h_x} \in \mathbb{C}$. O **polinômio de Lee-Yang** é
 $$P_\Lambda(z_1, \dots, z_N) = \sum_{S \subset \Lambda} \left(\prod_{x \in S} z_x\right) \left(\prod_{x \in S,\, y \notin S} A_{xy}\right),$$
-and its univariate specialization at uniform field $z_x \equiv z$ is $P_\Lambda(z) = \sum_{k=0}^N c_k z^k$.
+e sua especialização univariada no campo uniforme $z_x \equiv z$ é $P_\Lambda(z) = \sum_{k=0}^N c_k z^k$.
 
-## Theorem
+## Teorema
 
-**Lee-Yang Circle Theorem.** Let $A_{xy} = A_{yx} \in [-1, 1]$ for all $1 \le x < y \le N$ (in particular $A_{xy} = e^{-2\beta J_{xy}} \in (0, 1]$ for ferromagnetic couplings $J_{xy} \ge 0$). Then:
-1. If $|z_x| < 1$ for all $x \in \Lambda$ (or $|z_x| > 1$ for all $x$), then $P_\Lambda(z_1, \dots, z_N) \neq 0$.
-2. Every root of the univariate polynomial $P_\Lambda(z)$ lies strictly on the unit circle $|z| = 1$.
-3. Consequently, for any ferromagnetic Ising model on $\mathbb{Z}^d$, the limiting pressure $\psi(\beta, h)$ is real-analytic in $h$ on $(-\infty, 0) \cup (0, \infty)$ for every $\beta > 0$.
+**Teorema do Círculo de Lee-Yang.** Seja $A_{xy} = A_{yx} \in [-1, 1]$ para todos $1 \le x < y \le N$ (em particular $A_{xy} = e^{-2\beta J_{xy}} \in (0, 1]$ para acoplamentos ferromagnéticos $J_{xy} \ge 0$). Então:
+1. Se $|z_x| < 1$ para todo $x \in \Lambda$ (ou $|z_x| > 1$ para todo $x$), então $P_\Lambda(z_1, \dots, z_N) \neq 0$.
+2. Toda raiz do polinômio univariado $P_\Lambda(z)$ está estritamente sobre a circunferência unitária $|z| = 1$.
+3. Consequentemente, para qualquer modelo de Ising ferromagnético em $\mathbb{Z}^d$, a pressão limite $\psi(\beta, h)$ é real-analítica em $h$ em $(-\infty, 0) \cup (0, \infty)$ para todo $\beta > 0$.
 
-## Proof
+## Demonstração
 
-We prove (1) for the univariate and multivariate case via Asano's contraction lemma (first proving the key 2-spin base case and contraction step).
+Provamos (1) para o caso univariado e multivariado via o lema de contração de Asano (provando primeiro o caso base chave de 2 spins e o passo de contração).
 
-*Base case ($N = 2$)*: With a single edge weight $a = A_{12} \in (0, 1]$, $P(z_1, z_2) = 1 + a z_1 + a z_2 + z_1 z_2$. Suppose $P(z_1, z_2) = 0$ with $|z_1| < 1$ and $|z_2| < 1$. Solving for $z_2$ gives
+*Caso base ($N = 2$)*: Com um único peso de aresta $a = A_{12} \in (0, 1]$, $P(z_1, z_2) = 1 + a z_1 + a z_2 + z_1 z_2$. Suponha $P(z_1, z_2) = 0$ com $|z_1| < 1$ e $|z_2| < 1$. Resolvendo para $z_2$, obtém-se
 $$z_2 = -\frac{1 + a z_1}{a + z_1}.$$
-Because $a \in (0, 1]$, the Mobius transformation $f(w) = -\frac{1 + a w}{a + w}$ maps the unit circle $|w| = 1$ onto the unit circle ($|f(e^{i\theta})| = |e^{-i\theta}\frac{1 + a e^{i\theta}}{1 + a e^{-i\theta}}| = 1$) and maps $w = 0$ to $f(0) = -1/a$ with $|f(0)| = 1/a \ge 1$! By the maximum modulus principle applied to $1/f(w)$, $|w| < 1 \implies |f(w)| \ge 1$ (strictly $> 1$ if $a < 1$ and $= 1$ if $a = 1$). Thus $|z_1| < 1$ forces $|z_2| = |f(z_1)| \ge 1$, contradicting $|z_2| < 1$!
+Como $a \in (0, 1]$, a transformação de Möbius $f(w) = -\frac{1 + a w}{a + w}$ leva a circunferência unitária $|w| = 1$ na circunferência unitária ($|f(e^{i\theta})| = |e^{-i\theta}\frac{1 + a e^{i\theta}}{1 + a e^{-i\theta}}| = 1$) e leva $w = 0$ em $f(0) = -1/a$ com $|f(0)| = 1/a \ge 1$! Pelo princípio do módulo máximo aplicado a $1/f(w)$, $|w| < 1 \implies |f(w)| \ge 1$ (estritamente $> 1$ se $a < 1$ e $= 1$ se $a = 1$). Assim, $|z_1| < 1$ força $|z_2| = |f(z_1)| \ge 1$, contradizendo $|z_2| < 1$!
 
-*Induction via Asano contraction*: Start from the disconnected product of edge factors $\prod_{\{x, y\} \in E} (1 + A_{xy} u_{xy} + A_{xy} v_{xy} + u_{xy} v_{xy})$, which by the $N = 2$ case never vanishes when all variables lie in the open unit disk $\mathbb{D}$. Repeatedly contract two variables $u, v$ belonging to the same lattice site $x$ using **Asano's lemma**: if a multi-affine polynomial $Q(u, v) = \alpha + \beta u + \gamma v + \delta uv$ has no zeros in $\mathbb{D} \times \mathbb{D}$, then the contracted polynomial $\tilde{Q}(w) = \alpha + \delta w$ has no zero in $\mathbb{D}$! Proof of Asano's lemma: suppose $\alpha + \delta w = 0$ with $|w| < 1$ ($\delta \neq 0$, so $|\alpha/\delta| = |w| < 1$). Consider the quadratic $Q(\zeta, \zeta) = \delta\zeta^2 + (\beta + \gamma)\zeta + \alpha$. The product of its two roots $\zeta_1, \zeta_2$ satisfies $|\zeta_1 \zeta_2| = |\alpha/\delta| = |w| < 1$, so at least one root satisfies $|\zeta_j| < 1$, giving $Q(\zeta_j, \zeta_j) = 0$ inside $\mathbb{D} \times \mathbb{D}$, contradiction!
+*Indução via contração de Asano*: Comece pelo produto desconexo dos fatores de aresta $\prod_{\{x, y\} \in E} (1 + A_{xy} u_{xy} + A_{xy} v_{xy} + u_{xy} v_{xy})$, que, pelo caso $N = 2$, nunca se anula quando todas as variáveis estão no disco unitário aberto $\mathbb{D}$. Contraia repetidamente duas variáveis $u, v$ pertencentes ao mesmo sítio da rede $x$ usando o **lema de Asano**: se um polinômio multiafim $Q(u, v) = \alpha + \beta u + \gamma v + \delta uv$ não tem zeros em $\mathbb{D} \times \mathbb{D}$, então o polinômio contraído $\tilde{Q}(w) = \alpha + \delta w$ não tem zero em $\mathbb{D}$! Demonstração do lema de Asano: suponha $\alpha + \delta w = 0$ com $|w| < 1$ ($\delta \neq 0$, logo $|\alpha/\delta| = |w| < 1$). Considere o quadrático $Q(\zeta, \zeta) = \delta\zeta^2 + (\beta + \gamma)\zeta + \alpha$. O produto de suas duas raízes $\zeta_1, \zeta_2$ satisfaz $|\zeta_1 \zeta_2| = |\alpha/\delta| = |w| < 1$, então ao menos uma raiz satisfaz $|\zeta_j| < 1$, dando $Q(\zeta_j, \zeta_j) = 0$ dentro de $\mathbb{D} \times \mathbb{D}$, contradição!
 
-Contracting all edge-endpoint variables at each vertex $x$ into a single variable $z_x$ yields $P_\Lambda(z_1, \dots, z_N)$ with no zeros in $\mathbb{D}^N$. By palindromic symmetry $P_\Lambda(z) = z^N P_\Lambda(1/z)$, $P_\Lambda(z)$ also has no zeros in $\{|z| > 1\}$, forcing every root of $P_\Lambda(z)$ onto $|z| = 1$. Finally, Vitali's theorem transfers zero-freeness of $Z_\Lambda$ on $\{\operatorname{Re} h > 0\}$ to holomorphicity of $\psi(\beta, h) = \lim \frac{1}{|\Lambda|}\ln Z_\Lambda$.
+Contraindo todas as variáveis das extremidades das arestas em cada vértice $x$ em uma única variável $z_x$, obtém-se $P_\Lambda(z_1, \dots, z_N)$ sem zeros em $\mathbb{D}^N$. Pela simetria palindrômica $P_\Lambda(z) = z^N P_\Lambda(1/z)$, $P_\Lambda(z)$ também não tem zeros em $\{|z| > 1\}$, forçando toda raiz de $P_\Lambda(z)$ a estar sobre $|z| = 1$. Por fim, o teorema de Vitali transfere a ausência de zeros de $Z_\Lambda$ em $\{\operatorname{Re} h > 0\}$ para a holomorfia de $\psi(\beta, h) = \lim \frac{1}{|\Lambda|}\ln Z_\Lambda$.
 
-## Worked example
+## Exemplo resolvido
 
-Compute the exact Lee-Yang zeros of a two-spin ferromagnetic Ising pair with $\beta J = \frac{1}{2}\ln 2$ (so $a = e^{-2\beta J} = 1/2$). The Lee-Yang polynomial is
+Calcule os zeros exatos de Lee-Yang de um par de Ising ferromagnético de dois spins com $\beta J = \frac{1}{2}\ln 2$ (de modo que $a = e^{-2\beta J} = 1/2$). O polinômio de Lee-Yang é
 $$P(z) = 1 + 2a z + z^2 = z^2 + z + 1 = 0.$$
-Its roots are the primitive cube roots of unity
+Suas raízes são as raízes cúbicas primitivas da unidade
 $$z_{\pm} = \frac{-1 \pm i\sqrt{3}}{2} = e^{\pm 2\pi i/3},$$
-which satisfy $|z_{\pm}| = \sqrt{(-1/2)^2 + (\sqrt{3}/2)^2} = 1$ strictly on the unit circle! Notice the exact phase angle $\theta = \arccos(-a) = \arccos(-1/2) = 2\pi/3$: as $\beta J \to \infty$ ($a \to 0^+$), the roots move toward $\pm i$; as $\beta J \to 0^+$ ($a \to 1^-$), they collide at $z = -1$, staying strictly away from the real positive axis $z > 0$!
+que satisfazem $|z_{\pm}| = \sqrt{(-1/2)^2 + (\sqrt{3}/2)^2} = 1$ estritamente sobre a circunferência unitária! Observe o ângulo de fase exato $\theta = \arccos(-a) = \arccos(-1/2) = 2\pi/3$: quando $\beta J \to \infty$ ($a \to 0^+$), as raízes se movem em direção a $\pm i$; quando $\beta J \to 0^+$ ($a \to 1^-$), elas colidem em $z = -1$, permanecendo estritamente afastadas do eixo real positivo $z > 0$!
 
-## Counterexample
+## Contraexemplo
 
-If the interaction is **antiferromagnetic** ($J < 0$), so $a = e^{-2\beta J} > 1$, the Lee-Yang circle theorem **fails** and zeros leave the unit circle onto the **negative real axis**! Take the two-spin antiferromagnet with $a = e^{2\beta |J|} = 5/4$:
+Se a interação é **antiferromagnética** ($J < 0$), de modo que $a = e^{-2\beta J} > 1$, o teorema do círculo de Lee-Yang **falha** e os zeros deixam a circunferência unitária em direção ao **eixo real negativo**! Tome o antiferromagneto de dois spins com $a = e^{2\beta |J|} = 5/4$:
 $$P(z) = z^2 + 2a z + 1 = z^2 + \frac{5}{2}z + 1 = (z + 2)\!\left(z + \frac{1}{2}\right) = 0.$$
-Its roots are $z_1 = -2$ ($|z_1| = 2 \neq 1$) and $z_2 = -1/2$ ($|z_2| = 0.5 \neq 1$), lying off the unit circle! Physically, an antiferromagnet on $\mathbb{Z}^2$ CAN undergo a phase transition at **nonzero** real magnetic field $h \neq 0$ (the Neel-to-paramagnetic critical curve $h_c(T) > 0$), which would be impossible if Lee-Yang held!
+Suas raízes são $z_1 = -2$ ($|z_1| = 2 \neq 1$) e $z_2 = -1/2$ ($|z_2| = 0,5 \neq 1$), situadas fora da circunferência unitária! Fisicamente, um antiferromagneto em $\mathbb{Z}^2$ PODE sofrer uma transição de fase em campo magnético real **não nulo** $h \neq 0$ (a curva crítica de Néel a paramagnético $h_c(T) > 0$), o que seria impossível se Lee-Yang valesse!
 
-### Common mistake
+### Erro comum
 
-Students sometimes conclude from the Lee-Yang theorem that a ferromagnetic Ising model has NO phase transitions anywhere in the $(\beta, h)$ plane. In fact, as $N \to \infty$ for $\beta > \beta_c$, the complex zeros on the unit circle $|z| = 1$ pinch the positive real axis right at $z = 1$ ($h = 0$), producing the exact first-order magnetization jump across $h = 0$! The theorem rules out phase transitions ONLY for $h \neq 0$.
+Os estudantes às vezes concluem, a partir do teorema de Lee-Yang, que um modelo de Ising ferromagnético não tem NENHUMA transição de fase em qualquer ponto do plano $(\beta, h)$. De fato, quando $N \to \infty$ para $\beta > \beta_c$, os zeros complexos sobre a circunferência unitária $|z| = 1$ pinçam o eixo real positivo exatamente em $z = 1$ ($h = 0$), produzindo o salto exato de magnetização de primeira ordem através de $h = 0$! O teorema descarta transições de fase APENAS para $h \neq 0$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Existence of the thermodynamic limit for free energy and Analytic functions. It connects statistical mechanics directly to complex analysis, polynomial root geometry and Yang-Lee edge singularities.
+Esta aula baseia-se em Existência do limite termodinâmico para a energia livre e Funções analíticas. Ela conecta a mecânica estatística diretamente à análise complexa, à geometria das raízes de polinômios e às singularidades de borda de Yang-Lee.

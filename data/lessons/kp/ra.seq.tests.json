@@ -1,29 +1,29 @@
 [
   {
-    "label": "The comparison test",
-    "section": "The comparison test",
+    "label": "O teste da comparação",
+    "section": "O teste da comparação",
     "subgoals": [
-      "Bound the terms from above",
-      "Compare the partial sums",
-      "Transfer convergence or divergence"
+      "Limitar os termos por cima",
+      "Comparar as somas parciais",
+      "Transferir convergência ou divergência"
     ]
   },
   {
-    "label": "The ratio test",
-    "section": "The ratio test",
+    "label": "O teste da razão",
+    "section": "O teste da razão",
     "subgoals": [
-      "Form the ratio of successive terms",
-      "Take its limit",
-      "Read convergence, divergence or the boundary"
+      "Formar a razão entre termos sucessivos",
+      "Calcular seu limite",
+      "Ler convergência, divergência ou o caso limítrofe"
     ]
   },
   {
-    "label": "The root test and the boundary",
-    "section": "The root test and the boundary",
+    "label": "O teste da raiz e o caso limítrofe",
+    "section": "O teste da raiz e a fronteira",
     "subgoals": [
-      "Take the n-th root of the term",
-      "Apply the same thresholds",
-      "Settle the boundary with a p-series"
+      "Extrair a raiz n-ésima do termo",
+      "Aplicar os mesmos limiares",
+      "Resolver o caso limítrofe com uma p-série"
     ]
   }
 ]

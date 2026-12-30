@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: Z/6Z has six elements",
-    "section": "Worked: Z/6Z has six elements",
+    "label": "Resolvido: Z/6Z tem seis elementos",
+    "section": "Resolvido: Z/6Z tem seis elementos",
     "subgoals": [
-      "List cosets 0 through 5",
-      "Watch the seventh wrap back",
-      "Read clock arithmetic"
+      "Listar as classes laterais de 0 a 5",
+      "Observar a sétima voltar ao início",
+      "Interpretar a aritmética do relógio"
     ]
   },
   {
-    "label": "Worked: 2Z/4Z has two elements",
-    "section": "Worked: 2Z/4Z has two elements",
+    "label": "Resolvido: 2Z/4Z tem dois elementos",
+    "section": "Resolvido: 2Z/4Z tem dois elementos",
     "subgoals": [
-      "Split evens mod 4",
-      "Double the odd coset back",
-      "Conclude Z_2"
+      "Separar os pares módulo 4",
+      "Dobrar a classe lateral ímpar de volta",
+      "Concluir Z_2"
     ]
   },
   {
-    "label": "Ideals control quotients",
-    "section": "Ideals control quotients",
+    "label": "Os ideais controlam os quocientes",
+    "section": "Os ideais controlam os quocientes",
     "subgoals": [
-      "Compare Z/2Z with Z/6Z",
-      "See the ideal set the size",
-      "Generalize the dial"
+      "Comparar Z/2Z com Z/6Z",
+      "Ver que o ideal determina o tamanho",
+      "Generalizar o mostrador"
     ]
   }
 ]

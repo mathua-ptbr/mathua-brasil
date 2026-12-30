@@ -1,21 +1,21 @@
-# The secant condition
+# A condição da secante
 
-The secant condition requires the updated model to reproduce the observed change along the last step. It is one equation for a whole matrix, so many updates satisfy it.
+A condição da secante exige que o modelo atualizado reproduza a variação observada ao longo do último passo. É uma equação para uma matriz inteira, então muitas atualizações a satisfazem.
 
-## Statement
+## Enunciado
 
-\(B_{k+1}s_k=y_k\), with \(s_k=x_{k+1}-x_k\) and \(y_k=F(x_{k+1})-F(x_k)\). In one dimension it determines the slope exactly.
+\(B_{k+1}s_k=y_k\), com \(s_k=x_{k+1}-x_k\) e \(y_k=F(x_{k+1})-F(x_k)\). Em uma dimensão, ela determina o coeficiente angular exatamente.
 
-## Underdetermined in higher dimensions
+## Subdeterminada em dimensões maiores
 
-The condition fixes one direction of an \(n\times n\) matrix. A minimum-change principle selects the rank-one update among all solutions.
+A condição fixa uma direção de uma matriz \(n\times n\). Um princípio de variação mínima seleciona a atualização de posto um entre todas as soluções.
 
-## Role in convergence
+## Papel na convergência
 
-Satisfying the condition at every step is what produces superlinear convergence. Without it the iteration can stall.
+Satisfazer a condição a cada passo é o que produz convergência superlinear. Sem ela, a iteração pode estagnar.
 
-To check your understanding, write the step and change, count equations and unknowns and enforce the condition.
+Para verificar seu entendimento, escreva o passo e a variação, conte equações e incógnitas e imponha a condição.
 
-One scalar equation leaves most of the approximate Jacobian free.
+Uma única equação escalar deixa a maior parte do jacobiano aproximado livre.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Payoff matrices and strategy profiles",
-    "section": "Payoff matrices and strategy profiles",
+    "label": "Matrizes de pagamento e perfis de estratégia",
+    "section": "Matrizes de pagamento e perfis de estratégias",
     "subgoals": [
-      "Count pure strategy profiles from the sizes of strategy sets",
-      "Read both players' payoffs from a cell of a bimatrix game",
-      "Translate a verbal strategic situation into a payoff matrix"
+      "Contar perfis de estratégias puras a partir dos tamanhos dos conjuntos de estratégias",
+      "Ler os pagamentos de ambos os jogadores em uma célula de um jogo bimatrix",
+      "Traduzir uma situação estratégica verbal em uma matriz de pagamento"
     ]
   },
   {
-    "label": "Zero-sum payoff matrices and security levels",
-    "section": "Zero-sum payoff matrices and security levels",
+    "label": "Matrizes de pagamento de soma zero e níveis de segurança",
+    "section": "Matrizes de pagamento de soma zero e níveis de segurança",
     "subgoals": [
-      "Compute maximin and minimax values of a two-by-two payoff matrix",
-      "Interpret row minima and column maxima as security levels",
-      "Recognize when a zero-sum game has a pure saddle point"
+      "Calcular os valores maximin e minimax de uma matriz de pagamento dois por dois",
+      "Interpretar mínimos de linha e máximos de coluna como níveis de segurança",
+      "Reconhecer quando um jogo de soma zero tem um ponto de sela puro"
     ]
   },
   {
-    "label": "Payoff transformations and strategic equivalence",
-    "section": "Payoff transformations and strategic equivalence",
+    "label": "Transformações de pagamento e equivalência estratégica",
+    "section": "Transformações de pagamento e equivalência estratégica",
     "subgoals": [
-      "Apply a positive affine payoff transformation to a given payoff",
-      "Explain why positive affine transformations preserve pure best responses",
-      "Distinguish affine transformations from arbitrary monotone transformations"
+      "Aplicar uma transformação afim positiva de pagamento a um pagamento dado",
+      "Explicar por que transformações afins positivas preservam as melhores respostas puras",
+      "Distinguir transformações afins de transformações monótonas arbitrárias"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree relaxation",
-    "section": "The degree relaxation",
+    "label": "Relaxação de grau",
+    "section": "A relaxação de grau",
     "subgoals": [
-      "Assign two edges per city",
-      "Accept disjoint subtours",
-      "Read a weak bound"
+      "Atribuir duas arestas por cidade",
+      "Aceitar subciclos disjuntos",
+      "Ler um limite fraco"
     ]
   },
   {
-    "label": "Subtour elimination",
-    "section": "Subtour elimination",
+    "label": "Eliminação de subciclos",
+    "section": "Eliminação de subtours",
     "subgoals": [
-      "Separate a city subset",
-      "Cut the closed cycle",
-      "Use a min-cut routine"
+      "Separar um subconjunto de cidades",
+      "Cortar o ciclo fechado",
+      "Usar uma rotina de corte mínimo"
     ]
   },
   {
-    "label": "Strength ladder",
-    "section": "The strength ladder",
+    "label": "Escada de força",
+    "section": "A escada de força",
     "subgoals": [
-      "Add subtour cuts",
-      "Add comb inequalities",
-      "Price each level"
+      "Adicionar cortes de subciclos",
+      "Adicionar desigualdades de pente",
+      "Precificar cada nível"
     ]
   }
 ]

@@ -1,54 +1,54 @@
-# Acceleration in polar and cylindrical coordinates
+# Aceleração em coordenadas polares e cilíndricas
 
-Differentiating the polar velocity vector a second time reveals two subtle kinematic terms that never appear in Cartesian coordinates: the inward centripetal term $-r\dot{\theta}^2\hat{\mathbf{r}}$ and the transverse coupling term $2\dot{r}\dot{\theta}\hat{\boldsymbol{\theta}}$, known in rotating-frame language as the Coriolis acceleration. Both arise purely because the basis vectors $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ rotate with the particle. Mastering polar acceleration is essential for analyzing planetary orbits, beads on spinning rods and constrained motion in cylindrical geometry.
+Derivar o vetor velocidade polar uma segunda vez revela dois termos cinemáticos sutis que nunca aparecem em coordenadas cartesianas: o termo centrípeto dirigido para dentro $-r\dot{\theta}^2\hat{\mathbf{r}}$ e o termo de acoplamento transversal $2\dot{r}\dot{\theta}\hat{\boldsymbol{\theta}}$, conhecido na linguagem de referenciais girantes como aceleração de Coriolis. Ambos surgem puramente porque os vetores de base $\hat{\mathbf{r}}$ e $\hat{\boldsymbol{\theta}}$ giram com a partícula. Dominar a aceleração polar é essencial para analisar órbitas planetárias, contas em hastes girantes e movimento vinculado em geometria cilíndrica.
 
-## Definition
+## Definição
 
-In cylindrical coordinates $(r, \theta, z)$ with local orthonormal basis $(\hat{\mathbf{r}}, \hat{\boldsymbol{\theta}}, \hat{\mathbf{z}})$, the acceleration vector $\mathbf{a} = d\mathbf{v}/dt = a_r\hat{\mathbf{r}} + a_\theta\hat{\boldsymbol{\theta}} + a_z\hat{\mathbf{z}}$ has dimension $[L][T]^{-2}$ and SI unit $\text{m/s}^2$. Here $r \ge 0$ is radial distance ($\text{m}$), $\dot{r}$ is radial speed ($\text{m/s}$), $\ddot{r}$ is the second time derivative of $r$ ($\text{m/s}^2$), $\dot{\theta}$ is angular velocity ($\text{rad/s}$), $\ddot{\theta}$ is angular acceleration ($\text{rad/s}^2$) and $\ddot{z}$ is axial acceleration ($\text{m/s}^2$). Outward radial and counterclockwise azimuthal directions are positive.
+Em coordenadas cilíndricas $(r, \theta, z)$ com base ortonormal local $(\hat{\mathbf{r}}, \hat{\boldsymbol{\theta}}, \hat{\mathbf{z}})$, o vetor aceleração $\mathbf{a} = d\mathbf{v}/dt = a_r\hat{\mathbf{r}} + a_\theta\hat{\boldsymbol{\theta}} + a_z\hat{\mathbf{z}}$ tem dimensão $[L][T]^{-2}$ e unidade SI $\text{m/s}^2$. Aqui $r \ge 0$ é a distância radial ($\text{m}$), $\dot{r}$ é a velocidade radial ($\text{m/s}$), $\ddot{r}$ é a segunda derivada de $r$ em relação ao tempo ($\text{m/s}^2$), $\dot{\theta}$ é a velocidade angular ($\text{rad/s}$), $\ddot{\theta}$ é a aceleração angular ($\text{rad/s}^2$) e $\ddot{z}$ é a aceleração axial ($\text{m/s}^2$). As direções radial para fora e azimutal no sentido anti-horário são positivas.
 
-## Radial acceleration and centripetal coupling
+## Aceleração radial e acoplamento centrípeto
 
-The radial component of acceleration is
+A componente radial da aceleração é
 $$a_r = \ddot{r} - r\dot{\theta}^2.$$
-Even when $r$ is constant ($\ddot{r} = 0$), a nonzero angular velocity produces an inward radial acceleration $-r\dot{\theta}^2$. Conversely, a particle moving along a straight line that misses the origin has $\mathbf{a} = \mathbf{0}$, so $\ddot{r} = r\dot{\theta}^2 > 0$: the radial coordinate accelerates outward to cancel the centripetal term.
+Mesmo quando $r$ é constante ($\ddot{r} = 0$), uma velocidade angular não nula produz uma aceleração radial dirigida para dentro $-r\dot{\theta}^2$. Por outro lado, uma partícula que se move ao longo de uma reta que não passa pela origem tem $\mathbf{a} = \mathbf{0}$, logo $\ddot{r} = r\dot{\theta}^2 > 0$: a coordenada radial acelera para fora para cancelar o termo centrípeto.
 
-## Transverse acceleration and the Coriolis term
+## Aceleração transversal e o termo de Coriolis
 
-The azimuthal (transverse) component of acceleration is
+A componente azimutal (transversal) da aceleração é
 $$a_\theta = r\ddot{\theta} + 2\dot{r}\dot{\theta}.$$
-The first term $r\ddot{\theta}$ reflects angular acceleration at fixed radius. The second term $2\dot{r}\dot{\theta}$ has two equal contributions: one from the changing radius multiplying $\dot{\theta}$ as the particle moves to a faster or slower transverse circle, and one from the rotating radial velocity vector $\dot{r}\hat{\mathbf{r}}$ turning into the $\hat{\boldsymbol{\theta}}$ direction. Notice the identity $r a_\theta = \frac{d}{dt}(r^2\dot{\theta})$, which connects zero transverse force directly to conservation of angular momentum.
+O primeiro termo $r\ddot{\theta}$ reflete a aceleração angular a raio fixo. O segundo termo $2\dot{r}\dot{\theta}$ tem duas contribuições iguais: uma proveniente do raio variável multiplicando $\dot{\theta}$ à medida que a partícula se move para um círculo transversal mais rápido ou mais lento, e outra proveniente do vetor velocidade radial girante $\dot{r}\hat{\mathbf{r}}$ que se transforma na direção $\hat{\boldsymbol{\theta}}$. Observe a identidade $r a_\theta = \frac{d}{dt}(r^2\dot{\theta})$, que conecta diretamente força transversal nula à conservação do momento angular.
 
-## Cylindrical acceleration magnitude and special motions
+## Módulo da aceleração cilíndrica e movimentos especiais
 
-Combining all three orthogonal components gives the full cylindrical acceleration:
+Combinando as três componentes ortogonais obtém-se a aceleração cilíndrica completa:
 $$\mathbf{a} = (\ddot{r} - r\dot{\theta}^2)\hat{\mathbf{r}} + (r\ddot{\theta} + 2\dot{r}\dot{\theta})\hat{\boldsymbol{\theta}} + \ddot{z}\hat{\mathbf{z}},$$
-with total magnitude $a = \sqrt{a_r^2 + a_\theta^2 + a_z^2}$.
+com módulo total $a = \sqrt{a_r^2 + a_\theta^2 + a_z^2}$.
 
-## Derivation
+## Dedução
 
-Start from $\mathbf{v} = \dot{r}\hat{\mathbf{r}} + r\dot{\theta}\hat{\boldsymbol{\theta}} + \dot{z}\hat{\mathbf{z}}$ and differentiate with respect to time using $\dot{\hat{\mathbf{r}}} = \dot{\theta}\hat{\boldsymbol{\theta}}$, $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\hat{\mathbf{r}}$ and $\dot{\hat{\mathbf{z}}} = \mathbf{0}$:
+Parta de $\mathbf{v} = \dot{r}\hat{\mathbf{r}} + r\dot{\theta}\hat{\boldsymbol{\theta}} + \dot{z}\hat{\mathbf{z}}$ e derive em relação ao tempo usando $\dot{\hat{\mathbf{r}}} = \dot{\theta}\hat{\boldsymbol{\theta}}$, $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\hat{\mathbf{r}}$ e $\dot{\hat{\mathbf{z}}} = \mathbf{0}$:
 $$\mathbf{a} = \ddot{r}\hat{\mathbf{r}} + \dot{r}(\dot{\theta}\hat{\boldsymbol{\theta}}) + \dot{r}\dot{\theta}\hat{\boldsymbol{\theta}} + r\ddot{\theta}\hat{\boldsymbol{\theta}} + r\dot{\theta}(-\dot{\theta}\hat{\mathbf{r}}) + \ddot{z}\hat{\mathbf{z}}.$$
-Collecting coefficients of $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ and $\hat{\mathbf{z}}$ produces
+Agrupando os coeficientes de $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ e $\hat{\mathbf{z}}$ obtém-se
 $$\mathbf{a} = (\ddot{r} - r\dot{\theta}^2)\hat{\mathbf{r}} + (r\ddot{\theta} + 2\dot{r}\dot{\theta})\hat{\boldsymbol{\theta}} + \ddot{z}\hat{\mathbf{z}}.$$
 
-## Worked example
+## Exemplo resolvido
 
-A robotic arm extends radially while rotating in a horizontal plane ($\ddot{z} = 0$). At a given instant, $r = 2\text{ m}$, $\dot{r} = 3\text{ m/s}$, $\ddot{r} = 4\text{ m/s}^2$, $\dot{\theta} = 2\text{ rad/s}$ and $\ddot{\theta} = 1\text{ rad/s}^2$. Find $a_r$, $a_\theta$ and the acceleration magnitude.
+Um braço robótico se estende radialmente enquanto gira em um plano horizontal ($\ddot{z} = 0$). Em um dado instante, $r = 2\text{ m}$, $\dot{r} = 3\text{ m/s}$, $\ddot{r} = 4\text{ m/s}^2$, $\dot{\theta} = 2\text{ rad/s}$ e $\ddot{\theta} = 1\text{ rad/s}^2$. Determine $a_r$, $a_\theta$ e o módulo da aceleração.
 
-Evaluate the radial component:
+Calcule a componente radial:
 $$a_r = \ddot{r} - r\dot{\theta}^2 = 4 - (2)(2)^2 = 4 - 8 = -4\text{ m/s}^2.$$
-Evaluate the transverse component:
+Calcule a componente transversal:
 $$a_\theta = r\ddot{\theta} + 2\dot{r}\dot{\theta} = (2)(1) + 2(3)(2) = 2 + 12 = 14\text{ m/s}^2.$$
-Check dimensions: $\ddot{r}$, $r\dot{\theta}^2$, $r\ddot{\theta}$ and $2\dot{r}\dot{\theta}$ all carry dimension $[L][T]^{-2} = \text{m/s}^2$. The magnitude is $a = \sqrt{(-4)^2 + 14^2} = \sqrt{16 + 196} = \sqrt{212} \approx 14.56\text{ m/s}^2$.
+Verifique as dimensões: $\ddot{r}$, $r\dot{\theta}^2$, $r\ddot{\theta}$ e $2\dot{r}\dot{\theta}$ têm todos dimensão $[L][T]^{-2} = \text{m/s}^2$. O módulo é $a = \sqrt{(-4)^2 + 14^2} = \sqrt{16 + 196} = \sqrt{212} \approx 14,56\text{ m/s}^2$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $r = R$ is constant ($\dot{r} = \ddot{r} = 0$) and $\ddot{z} = 0$, $a_r = -R\dot{\theta}^2$ and $a_\theta = R\ddot{\theta}$, recovering nonuniform circular motion. When $\dot{\theta} = \ddot{\theta} = 0$, the formula simplifies to $\mathbf{a} = \ddot{r}\hat{\mathbf{r}} + \ddot{z}\hat{\mathbf{z}}$, straight radial-axial motion. As with polar velocity, the cylindrical basis is singular along the line $r = 0$, where Cartesian coordinates must be used instead.
+Quando $r = R$ é constante ($\dot{r} = \ddot{r} = 0$) e $\ddot{z} = 0$, $a_r = -R\dot{\theta}^2$ e $a_\theta = R\ddot{\theta}$, recuperando o movimento circular não uniforme. Quando $\dot{\theta} = \ddot{\theta} = 0$, a fórmula se simplifica para $\mathbf{a} = \ddot{r}\hat{\mathbf{r}} + \ddot{z}\hat{\mathbf{z}}$, movimento retilíneo radial-axial. Assim como na velocidade polar, a base cilíndrica é singular ao longo da reta $r = 0$, onde coordenadas cartesianas devem ser usadas em seu lugar.
 
-### Common mistake
+### Erro comum
 
-Students routinely forget the factor of 2 in the transverse term $2\dot{r}\dot{\theta}$, writing $r\ddot{\theta} + \dot{r}\dot{\theta}$ instead. One contribution $\dot{r}\dot{\theta}$ comes from differentiating $r$ inside $r\dot{\theta}\hat{\boldsymbol{\theta}}$ and the second identical contribution comes from differentiating $\hat{\mathbf{r}}$ inside $\dot{r}\hat{\mathbf{r}}$. Both are mandatory.
+Os estudantes rotineiramente esquecem o fator 2 no termo transversal $2\dot{r}\dot{\theta}$, escrevendo $r\ddot{\theta} + \dot{r}\dot{\theta}$ em vez disso. Uma contribuição $\dot{r}\dot{\theta}$ vem de derivar $r$ dentro de $r\dot{\theta}\hat{\boldsymbol{\theta}}$ e a segunda contribuição idêntica vem de derivar $\hat{\mathbf{r}}$ dentro de $\dot{r}\hat{\mathbf{r}}$. Ambas são obrigatórias.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Velocity in polar and cylindrical coordinates and Product rule. It supports Kinematic constraints and degrees of freedom and Rotating reference frames and fictitious forces.
+Esta aula se apoia em Velocidade em coordenadas polares e cilíndricas e Regra do produto. Ela dá suporte a Vínculos cinemáticos e graus de liberdade e Referenciais girantes e forças fictícias.

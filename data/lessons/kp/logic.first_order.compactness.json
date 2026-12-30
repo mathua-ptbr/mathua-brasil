@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite satisfiability and the compactness principle",
-    "section": "Finite satisfiability and the compactness principle",
+    "label": "Satisfatibilidade finita e o princípio da compacidade",
+    "section": "Satisfatibilidade finita e o princípio da compacidade",
     "subgoals": [
-      "Count finite subsets of a given size or bounded cardinality tested during a finite-satisfiability verification",
-      "Deduce compactness from finiteness of formal proofs together with soundness and completeness",
-      "Reformulate semantic entailment from infinite premises as entailment from a finite subset"
+      "Contar subconjuntos finitos de um dado tamanho ou de cardinalidade limitada testados durante uma verificação de satisfatibilidade finita",
+      "Deduzir a compacidade a partir da finitude das provas formais juntamente com a correção e a completude",
+      "Reformular a consequência semântica a partir de premissas infinitas como consequência a partir de um subconjunto finito"
     ]
   },
   {
-    "label": "Constructing non-standard models and infinite models",
-    "section": "Constructing non-standard models and infinite models",
+    "label": "Construção de modelos não padrão e modelos infinitos",
+    "section": "Construção de modelos não padrão e modelos infinitos",
     "subgoals": [
-      "Determine the minimum finite model size needed to satisfy a finite collection of lower-bound sentences sigma_{>= n}",
-      "Count pairwise inequality conjuncts in the first-order cardinality sentence asserting at least n elements",
-      "Construct a finitely satisfiable constant expansion proving the existence of non-standard arithmetic or graph models"
+      "Determinar o tamanho mínimo de modelo finito necessário para satisfazer uma coleção finita de sentenças de limite inferior sigma_{>= n}",
+      "Contar conjunções de desigualdades duas a duas na sentença de cardinalidade de primeira ordem que afirma a existência de pelo menos n elementos",
+      "Construir uma expansão por constantes finitamente satisfatível que prova a existência de modelos não padrão de aritmética ou de grafos"
     ]
   },
   {
-    "label": "Expressive limitations of first-order logic",
-    "section": "Expressive limitations of first-order logic",
+    "label": "Limitações expressivas da lógica de primeira ordem",
+    "section": "Limitações expressivas da lógica de primeira ordem",
     "subgoals": [
-      "Prove that finiteness, graph connectivity and Archimedean order are not first-order axiomatizable",
-      "Distinguish existence of an infinite model from truth in all infinite models",
-      "Explain why infinitary disjunctions or standard second-order quantifiers break compactness"
+      "Provar que a finitude, a conexidade de grafos e a ordem arquimediana não são axiomatizáveis em primeira ordem",
+      "Distinguir a existência de um modelo infinito da verdade em todos os modelos infinitos",
+      "Explicar por que disjunções infinitárias ou quantificadores de segunda ordem padrão quebram a compacidade"
     ]
   }
 ]

@@ -1,49 +1,49 @@
-# Blahut-Arimoto alternating optimization
+# Otimização alternada de Blahut-Arimoto
 
-The Blahut-Arimoto algorithm computes the capacity of a discrete memoryless channel by alternating updates of the input distribution and an auxiliary posterior over the input given the output. It is a concrete instance of alternating convex optimization with monotone convergence.
+O algoritmo de Blahut-Arimoto calcula a capacidade de um canal discreto sem memória alternando atualizações da distribuição de entrada e de uma posterior auxiliar sobre a entrada dado a saída. É um exemplo concreto de otimização convexa alternada com convergência monótona.
 
-## Blahut-Arimoto iteration for channel capacity
+## Iteração de Blahut-Arimoto para capacidade de canal
 
-Let $W(y\mid x)$ be a channel with finite input and output alphabets. Start from any strictly positive input distribution $q^{(0)}(x)$. At iteration $k$ compute the output distribution
+Seja $W(y\mid x)$ um canal com alfabetos de entrada e saída finitos. Comece de qualquer distribuição de entrada estritamente positiva $q^{(0)}(x)$. Na iteração $k$, calcule a distribuição de saída
 $$r^{(k)}(y)=\sum_x q^{(k)}(x)W(y\mid x)$$
-and the auxiliary posterior
+e a posterior auxiliar
 $$Q^{(k)}(x\mid y)=\frac{q^{(k)}(x)W(y\mid x)}{r^{(k)}(y)}$$
-whenever $r^{(k)}(y)>0$. The next input distribution is
+sempre que $r^{(k)}(y)>0$. A próxima distribuição de entrada é
 $$q^{(k+1)}(x)=\frac{q^{(k)}(x)\,2^{D(W(\cdot\mid x)\Vert r^{(k)})}}{\sum_{x'}q^{(k)}(x')\,2^{D(W(\cdot\mid x')\Vert r^{(k)})}}.$$
-Equivalently the update multiplies the current input probability by the exponential of the divergence of that input row from the current output distribution and renormalizes.
+Equivalentemente, a atualização multiplica a probabilidade de entrada atual pela exponencial da divergência daquela linha de entrada em relação à distribuição de saída atual e renormaliza.
 
-## Alternating optimization and convergence
+## Otimização alternada e convergência
 
-The identity
+A identidade
 $$I(q,W)=\max_{Q(x\mid y)}\sum_{x,y}q(x)W(y\mid x)\log_2\frac{Q(x\mid y)}{q(x)}$$
-is a variational representation of mutual information where the maximum over $Q$ is attained at the true posterior. Alternating maximization over $Q$ and $q$ gives the Blahut-Arimoto steps. The objective $I(q^{(k)},W)$ increases monotonically and converges to the channel capacity $C=\max_q I(q,W)$. The sequence converges geometrically near a unique optimum when the maximizer is unique and at a rate governed by the second derivative of mutual information. Arimoto extended the same iteration to rate-distortion and other convex information problems.
+é uma representação variacional da informação mútua em que o máximo sobre $Q$ é atingido na posterior verdadeira. A maximização alternada sobre $Q$ e $q$ fornece os passos de Blahut-Arimoto. O objetivo $I(q^{(k)},W)$ aumenta monotonicamente e converge para a capacidade do canal $C=\max_q I(q,W)$. A sequência converge geometricamente perto de um ótimo único quando o maximizador é único e a uma taxa governada pela segunda derivada da informação mútua. Arimoto estendeu a mesma iteração para taxa-distorção e outros problemas convexos de informação.
 
-## Output update and auxiliary posterior
+## Atualização da saída e posterior auxiliar
 
-The output update $r(y)=\sum_x q(x)W(y\mid x)$ is just the marginal law of $Y$ under the current input law. The posterior $Q(x\mid y)=q(x)W(y\mid x)/r(y)$ is Bayes' rule normalized over inputs. For a binary channel with $W(1\mid 0)=a$, $W(1\mid 1)=b$ and $q(0)=q_0$ one has $r(1)=q_0a+(1-q_0)b$ and $Q(0\mid 1)=q_0a/r(1)$. At a capacity-achieving fixed point the updated input law equals the old one, so every active input symbol has the same divergence $D(W(\cdot\mid x)\Vert r)=C$ and inactive symbols have smaller divergence.
+A atualização da saída $r(y)=\sum_x q(x)W(y\mid x)$ é apenas a lei marginal de $Y$ sob a lei de entrada atual. A posterior $Q(x\mid y)=q(x)W(y\mid x)/r(y)$ é a regra de Bayes normalizada sobre as entradas. Para um canal binário com $W(1\mid 0)=a$, $W(1\mid 1)=b$ e $q(0)=q_0$, tem-se $r(1)=q_0a+(1-q_0)b$ e $Q(0\mid 1)=q_0a/r(1)$. Em um ponto fixo que atinge a capacidade, a lei de entrada atualizada é igual à anterior, de modo que todo símbolo de entrada ativo tem a mesma divergência $D(W(\cdot\mid x)\Vert r)=C$ e os símbolos inativos têm divergência menor.
 
-## Derivation
+## Dedução
 
-Start from $I(q,W)=\sum_{x,y}q(x)W(y\mid x)\log_2(W(y\mid x)/r(y))$ with $r(y)=\sum_x q(x)W(y\mid x)$. Maximizing over the posterior $Q(x\mid y)$ at fixed $q$ gives Bayes' rule $Q(x\mid y)=q(x)W(y\mid x)/r(y)$. Maximizing over $q$ with $r$ held fixed in the denominator gives
+Comece de $I(q,W)=\sum_{x,y}q(x)W(y\mid x)\log_2(W(y\mid x)/r(y))$ com $r(y)=\sum_x q(x)W(y\mid x)$. Maximizar sobre a posterior $Q(x\mid y)$ com $q$ fixo fornece a regra de Bayes $Q(x\mid y)=q(x)W(y\mid x)/r(y)$. Maximizar sobre $q$ com $r$ mantido fixo no denominador fornece
 $$q^{(k+1)}(x)\propto q^{(k)}(x)\,2^{D(W(\cdot\mid x)\Vert r^{(k)})},$$
-the renormalized exponential-divergence update. Alternating the two maximizations cannot decrease the objective, and at a fixed point every active input symbol has the same divergence $D(W(\cdot\mid x)\Vert r)=C$.
+a atualização exponencial-divergência renormalizada. Alternar as duas maximizações não pode diminuir o objetivo e, em um ponto fixo, todo símbolo de entrada ativo tem a mesma divergência $D(W(\cdot\mid x)\Vert r)=C$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a binary channel with $W(1\mid 0)=1/4$, $W(1\mid 1)=3/4$ and initial input $q(0)=3/4$, $q(1)=1/4$. The output probability is
+Considere um canal binário com $W(1\mid 0)=1/4$, $W(1\mid 1)=3/4$ e entrada inicial $q(0)=3/4$, $q(1)=1/4$. A probabilidade de saída é
 $$r(1)=\tfrac34\cdot\tfrac14+\tfrac14\cdot\tfrac34=\tfrac{3}{16}+\tfrac{3}{16}=\tfrac38.$$
-The auxiliary posterior for input 0 given output 1 is
+A posterior auxiliar para a entrada 0 dada a saída 1 é
 $$Q(0\mid 1)=\frac{(3/4)(1/4)}{3/8}=\frac{3/16}{3/8}=\frac12.$$
-The mutual information at this input is $I(q,W)=H(3/8)-\tfrac34 h_2(1/4)-\tfrac14 h_2(3/4)=0.954434-0.811278=0.143156$ bits. Because the rows are symmetric and the optimum is uniform, the update moves $q$ toward $(1/2,1/2)$ where the mutual information reaches capacity $1-h_2(1/4)=0.188722$ bits.
+A informação mútua nessa entrada é $I(q,W)=H(3/8)-\tfrac34 h_2(1/4)-\tfrac14 h_2(3/4)=0,954434-0,811278=0,143156$ bits. Como as linhas são simétricas e o ótimo é uniforme, a atualização move $q$ em direção a $(1/2,1/2)$, onde a informação mútua atinge a capacidade $1-h_2(1/4)=0,188722$ bits.
 
-## Counterexample
+## Contraexemplo
 
-One Blahut-Arimoto update does not reach capacity for an asymmetric channel. Consider the binary channel with $W(1\mid 0)=0$ and $W(1\mid 1)=1/2$, where uniform input gives mutual information 0.311278 bits while capacity is higher. Computing the divergence of each row from the uniform output $r(1)=1/4$ gives different values for the two inputs, so the multiplicative update changes the input probabilities and increases mutual information. A single step remains below the optimum, and convergence requires repeated alternating updates.
+Uma única atualização de Blahut-Arimoto não atinge a capacidade para um canal assimétrico. Considere o canal binário com $W(1\mid 0)=0$ e $W(1\mid 1)=1/2$, em que a entrada uniforme fornece informação mútua de 0,311278 bits, enquanto a capacidade é maior. Calcular a divergência de cada linha em relação à saída uniforme $r(1)=1/4$ fornece valores diferentes para as duas entradas, de modo que a atualização multiplicativa altera as probabilidades de entrada e aumenta a informação mútua. Um único passo permanece abaixo do ótimo, e a convergência exige atualizações alternadas repetidas.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compute $Q(x\mid y)$ using the updated input distribution instead of the current $q^{(k)}$, or to normalize $Q$ over outputs rather than over inputs. Another error is to set $r(y)$ by dividing by the number of outputs instead of marginalizing $q(x)W(y\mid x)$. The algorithm requires both updates in the correct order and uses the current iterate at each step.
+Um erro comum é calcular $Q(x\mid y)$ usando a distribuição de entrada atualizada em vez da $q^{(k)}$ atual, ou normalizar $Q$ sobre as saídas em vez de sobre as entradas. Outro erro é definir $r(y)$ dividindo pelo número de saídas em vez de marginalizar $q(x)W(y\mid x)$. O algoritmo exige ambas as atualizações na ordem correta e usa a iterada atual em cada passo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on channel capacity and alternating optimization and connects to KL divergence, convex duality and rate-distortion computation.
+Esta aula se baseia em capacidade de canal e otimização alternada e se conecta à divergência KL, à dualidade convexa e ao cálculo de taxa-distorção.

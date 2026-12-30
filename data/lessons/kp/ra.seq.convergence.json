@@ -1,49 +1,49 @@
 [
   {
-    "label": "The epsilon definition",
-    "section": "The epsilon definition",
+    "label": "A definição por épsilon",
+    "section": "A definição por épsilon",
     "subgoals": [
-      "Fix an arbitrary positive epsilon",
-      "Find a threshold depending on it",
-      "Keep every later term within epsilon"
+      "Fixar um épsilon positivo arbitrário",
+      "Encontrar um limiar que dependa dele",
+      "Manter todo termo posterior dentro de épsilon"
     ],
     "visual": {
       "type": "analysis.lab",
-      "title": "The tail stays inside epsilon",
-      "caption": "The shaded band is the epsilon-neighbourhood of the limit. The threshold marks the first index after which every later term stays inside the band.",
+      "title": "A cauda permanece dentro de épsilon",
+      "caption": "A faixa sombreada é a vizinhança de épsilon do limite. O limiar marca o primeiro índice a partir do qual todo termo posterior permanece dentro da faixa.",
       "params": {
         "mode": "sequence",
         "sequence": "reciprocal",
         "epsilon": 0.2
       },
       "predict": {
-        "question": "For 1/n with epsilon 0.2, from which n does every later term stay inside?",
+        "question": "Para 1/n com épsilon 0,2, a partir de qual n todo termo posterior permanece dentro?",
         "options": [
           "n = 5",
           "n = 2",
           "n = 20"
         ],
         "answer": 0,
-        "explain": "1/n is below 0.2 exactly when n is greater than 5, so the tail from n = 5 stays inside."
+        "explain": "1/n é menor que 0,2 exatamente quando n é maior que 5, então a cauda a partir de n = 5 permanece dentro."
       }
     }
   },
   {
-    "label": "Worked: a ratio of polynomials",
-    "section": "Worked: a ratio of polynomials",
+    "label": "Resolvido: uma razão de polinômios",
+    "section": "Resolvido: uma razão de polinômios",
     "subgoals": [
-      "Divide numerator and denominator by n",
-      "Send the constant terms to zero",
-      "Read the leading-coefficient ratio"
+      "Dividir numerador e denominador por n",
+      "Fazer os termos constantes tenderem a zero",
+      "Ler a razão dos coeficientes líderes"
     ]
   },
   {
-    "label": "Uniqueness and boundedness",
-    "section": "Uniqueness and boundedness",
+    "label": "Unicidade e limitação",
+    "section": "Unicidade e limitação",
     "subgoals": [
-      "Separate two candidate limits",
-      "Bound the tail and the finite head",
-      "Exhibit a bounded divergent sequence"
+      "Separar dois candidatos a limite",
+      "Limitar a cauda e a parte inicial finita",
+      "Exibir uma sequência divergente limitada"
     ]
   }
 ]

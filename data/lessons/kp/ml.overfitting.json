@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: three polynomial fits",
-    "section": "Worked: three polynomial fits",
+    "label": "Resolvido: três ajustes polinomiais",
+    "section": "Resolvido: três ajustes polinomiais",
     "subgoals": [
-      "Fit too stiff and read both errors",
-      "Fit too flexible and read the gap",
-      "Pick the degree where both stay low"
+      "Ajuste rígido demais e leitura dos dois erros",
+      "Ajuste flexível demais e leitura da lacuna",
+      "Escolher o grau em que ambos permanecem baixos"
     ]
   },
   {
-    "label": "Worked: reading the capacity curve",
-    "section": "Worked: reading the capacity curve",
+    "label": "Resolvido: leitura da curva de capacidade",
+    "section": "Resolvido: lendo a curva de capacidade",
     "subgoals": [
-      "Identify underfit on the falling arm",
-      "Mark the test-error minimum",
-      "Name overfit on the rising arm"
+      "Identificar o subajuste no ramo descendente",
+      "Marcar o mínimo do erro de teste",
+      "Nomear o sobreajuste no ramo ascendente"
     ]
   },
   {
-    "label": "When more data fixes it",
-    "section": "When more data fixes it",
+    "label": "Quando mais dados resolvem",
+    "section": "Quando mais dados resolvem",
     "subgoals": [
-      "Match the gap to data scarcity",
-      "Grow the dataset to close the gap",
-      "Shrink the model when data cannot grow"
+      "Relacionar a lacuna à escassez de dados",
+      "Aumentar o conjunto de dados para fechar a lacuna",
+      "Reduzir o modelo quando os dados não podem crescer"
     ]
   }
 ]

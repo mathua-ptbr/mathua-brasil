@@ -1,29 +1,29 @@
 [
   {
-    "label": "Leapfrog steps",
-    "section": "Leapfrog steps",
+    "label": "Passos do leapfrog",
+    "section": "Passos do leapfrog",
     "subgoals": [
-      "Count the gradient calls",
-      "Choose the step order",
-      "Keep volume preservation"
+      "Contar as chamadas do gradiente",
+      "Escolher a ordem dos passos",
+      "Manter a preservação de volume"
     ]
   },
   {
-    "label": "The acceptance ratio",
-    "section": "The acceptance ratio",
+    "label": "A taxa de aceitação",
+    "section": "A razão de aceitação",
     "subgoals": [
-      "Compare energies",
-      "Apply the Metropolis test",
-      "Relate stability to acceptance"
+      "Comparar energias",
+      "Aplicar o teste de Metropolis",
+      "Relacionar estabilidade e aceitação"
     ]
   },
   {
-    "label": "Step size and trajectory length",
-    "section": "Step size and trajectory length",
+    "label": "Tamanho do passo e comprimento da trajetória",
+    "section": "Tamanho do passo e comprimento da trajetória",
     "subgoals": [
-      "Balance step size",
-      "Detect a U-turn",
-      "Tune adaptively"
+      "Equilibrar o tamanho do passo",
+      "Detectar um retorno em U",
+      "Ajustar de forma adaptativa"
     ]
   }
 ]

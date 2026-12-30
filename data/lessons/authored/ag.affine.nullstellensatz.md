@@ -1,34 +1,34 @@
-# Hilbert Nullstellensatz
+# Teorema dos Zeros de Hilbert
 
-The Nullstellensatz connects geometry with commutative algebra over an algebraically closed field. Its weak form says that an ideal with empty common zero locus is the unit ideal, and its strong form identifies the vanishing ideal of a zero set with the radical of the original ideal. Both statements fail once the field is not algebraically closed, which is why the algebraically closed hypothesis is stated explicitly in every version.
+O Nullstellensatz conecta a geometria com a álgebra comutativa sobre um corpo algebricamente fechado. Sua forma fraca afirma que um ideal com lugar geométrico de zeros comum vazio é o ideal unitário, e sua forma forte identifica o ideal de anulamento de um conjunto de zeros com o radical do ideal original. Ambas as afirmações falham quando o corpo não é algebricamente fechado, razão pela qual a hipótese de fechamento algébrico é declarada explicitamente em todas as versões.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be an algebraically closed field and let $R=k[x_1,\dots,x_n]$. For an ideal $I\subset R$ recall $V(I)=\{P\in k^n:f(P)=0\text{ for all } f\in I\}$ and
-$$I(V(I))=\{g\in R: g(P)=0 \text{ for all } P\in V(I)\}.$$
-The radical of $I$ is $\sqrt{I}=\{g\in R: g^m\in I\text{ for some }m\ge1\}$.
+Seja $k$ um corpo algebricamente fechado e seja $R=k[x_1,\dots,x_n]$. Para um ideal $I\subset R$, lembre-se de que $V(I)=\{P\in k^n:f(P)=0\text{ para todo } f\in I\}$ e
+$$I(V(I))=\{g\in R: g(P)=0 \text{ para todo } P\in V(I)\}.$$
+O radical de $I$ é $\sqrt{I}=\{g\in R: g^m\in I\text{ para algum }m\ge1\}$.
 
-**Definition.** An ideal $\mathfrak{m}\subset R$ is maximal when the quotient $R/\mathfrak{m}$ is a field. For a point $P=(a_1,\dots,a_n)$ the ideal $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)$ is maximal with residue field $k$. The Nullstellensatz asserts that these are all maximal ideals when $k$ is algebraically closed.
+**Definição.** Um ideal $\mathfrak{m}\subset R$ é maximal quando o quociente $R/\mathfrak{m}$ é um corpo. Para um ponto $P=(a_1,\dots,a_n)$, o ideal $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)$ é maximal com corpo residual $k$. O Nullstellensatz afirma que esses são todos os ideais maximais quando $k$ é algebricamente fechado.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem (Weak Nullstellensatz).** Over an algebraically closed field $k$, an ideal $I\subset k[x_1,\dots,x_n]$ satisfies $V(I)=\emptyset$ if and only if $1\in I$. Equivalently every maximal ideal of $k[x_1,\dots,x_n]$ has the form $(x_1-a_1,\dots,x_n-a_n)$ for some $a_i\in k$.
+**Teorema (Nullstellensatz fraco).** Sobre um corpo algebricamente fechado $k$, um ideal $I\subset k[x_1,\dots,x_n]$ satisfaz $V(I)=\emptyset$ se e somente se $1\in I$. Equivalentemente, todo ideal maximal de $k[x_1,\dots,x_n]$ tem a forma $(x_1-a_1,\dots,x_n-a_n)$ para algum $a_i\in k$.
 
-**Theorem (Strong Nullstellensatz).** Over an algebraically closed field $k$, every ideal $I\subset k[x_1,\dots,x_n]$ satisfies
+**Teorema (Nullstellensatz forte).** Sobre um corpo algebricamente fechado $k$, todo ideal $I\subset k[x_1,\dots,x_n]$ satisfaz
 $$I(V(I))=\sqrt{I}.$$
 
-**Proof sketch.** The inclusion $\sqrt{I}\subset I(V(I))$ is immediate: if $g^m\in I$, then $g^m(P)=0$ at every $P\in V(I)$, and since $k$ is a field this forces $g(P)=0$. For the reverse inclusion let $g\in I(V(I))$. Apply the Rabinowitsch trick in the ring $k[x_1,\dots,x_n,t]$ with the ideal $J=I+(tg-1)$. If a point $(P,s)$ satisfied $J$, then $P\in V(I)$ and $s g(P)=1$, contradicting $g(P)=0$. Hence $V(J)=\emptyset$, so the weak Nullstellensatz gives $1\in J$. Writing
+**Esboço da demonstração.** A inclusão $\sqrt{I}\subset I(V(I))$ é imediata: se $g^m\in I$, então $g^m(P)=0$ em todo $P\in V(I)$, e como $k$ é um corpo isso força $g(P)=0$. Para a inclusão reversa, seja $g\in I(V(I))$. Aplique o truque de Rabinowitsch no anel $k[x_1,\dots,x_n,t]$ com o ideal $J=I+(tg-1)$. Se um ponto $(P,s)$ satisfizesse $J$, então $P\in V(I)$ e $s g(P)=1$, contradizendo $g(P)=0$. Logo $V(J)=\emptyset$, de modo que o Nullstellensatz fraco fornece $1\in J$. Escrevendo
 $$1=\sum_i h_i f_i + h(tg-1)$$
-with $f_i\in I$ and clearing denominators yields $g^m\in I$ for some $m\ge1$. This derivation couples the weak form to the strong form through the extra variable $t$.
+com $f_i\in I$ e eliminando os denominadores, obtém-se $g^m\in I$ para algum $m\ge1$. Essa derivação acopla a forma fraca à forma forte por meio da variável extra $t$.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** In $k[x,y]$ with $k$ algebraically closed take $I=(x^2-y,y)$. Then $V(I)$ consists of points with $y=0$ and $x^2=0$, hence only $(0,0)$. The vanishing ideal of that point is $(x,y)$. The ideal $I$ is not radical because $x\notin I$ while $x^2=y\in I$. The strong Nullstellensatz predicts $\sqrt{I}=(x,y)$, which matches $I(V(I))$ exactly. A numerical check over $\mathbb{F}_5$ is not valid here because $\mathbb{F}_5$ is not algebraically closed, but over $\mathbb{C}$ the conclusion is exact.
+**Exemplo resolvido.** Em $k[x,y]$ com $k$ algebricamente fechado, tome $I=(x^2-y,y)$. Então $V(I)$ consiste nos pontos com $y=0$ e $x^2=0$, portanto apenas $(0,0)$. O ideal de anulamento desse ponto é $(x,y)$. O ideal $I$ não é radical porque $x\notin I$ enquanto $x^2=y\in I$. O Nullstellensatz forte prevê $\sqrt{I}=(x,y)$, o que coincide exatamente com $I(V(I))$. Uma verificação numérica sobre $\mathbb{F}_5$ não é válida aqui porque $\mathbb{F}_5$ não é algebricamente fechado, mas sobre $\mathbb{C}$ a conclusão é exata.
 
-**Counterexample.** Over $\mathbb{R}$ the ideal $I=(x^2+1)\subset\mathbb{R}[x]$ has $V(I)=\emptyset$ because no real number squares to $-1$, yet $1\notin I$. Thus the weak Nullstellensatz fails without algebraic closure. Similarly the ideal $(x^2+1)$ is maximal in $\mathbb{R}[x]$ but is not of the form $(x-a)$ with $a\in\mathbb{R}$.
+**Contraexemplo.** Sobre $\mathbb{R}$, o ideal $I=(x^2+1)\subset\mathbb{R}[x]$ tem $V(I)=\emptyset$ porque nenhum número real ao quadrado resulta em $-1$, mas $1\notin I$. Assim, o Nullstellensatz fraco falha sem o fechamento algébrico. De modo semelhante, o ideal $(x^2+1)$ é maximal em $\mathbb{R}[x]$, mas não tem a forma $(x-a)$ com $a\in\mathbb{R}$.
 
-**Common mistake.** It is tempting to write $I(V(I))=I$ for every ideal. The equality is false for nonradical ideals such as $(x^2)$ in $k[x]$, whose zero set is $\{0\}$ and whose vanishing ideal is $(x)$. Always replace $I$ by its radical before expecting equality, and never omit the algebraically closed hypothesis.
+**Erro comum.** É tentador escrever $I(V(I))=I$ para todo ideal. A igualdade é falsa para ideais não radicais, como $(x^2)$ em $k[x]$, cujo conjunto de zeros é $\{0\}$ e cujo ideal de anulamento é $(x)$. Sempre substitua $I$ por seu radical antes de esperar a igualdade, e nunca omita a hipótese de fechamento algébrico.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on coordinate rings of affine varieties. It underpins the ideal-variety correspondence, irreducible varieties and the proof of the affine Hilbert function through Groebner methods.
+Esta aula se apoia nos anéis de coordenadas de variedades afins. Ela fundamenta a correspondência ideal-variedade, as variedades irredutíveis e a demonstração da função de Hilbert afim por meio de métodos de Groebner.

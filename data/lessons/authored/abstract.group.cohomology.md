@@ -1,21 +1,21 @@
-# Group cohomology
+# Cohomologia de grupos
 
-Group cohomology computes derivations modulo inner derivations. It classifies extensions and fixed points across a resolution.
+A cohomologia de grupos calcula derivações módulo derivações internas. Ela classifica extensões e pontos fixos por meio de uma resolução.
 
-## Definition
+## Definição
 
-\(H^1(G,A)\) is the quotient of crossed homomorphisms by principal ones, and \(H^0(G,A)\) is the fixed subgroup.
+\(H^1(G,A)\) é o quociente dos homomorfismos cruzados pelos principais, e \(H^0(G,A)\) é o subgrupo dos pontos fixos.
 
-## Vanishing
+## Anulamento
 
-For a cyclic group acting trivially on a module, the positive cohomology groups have order one in the simplest cases.
+Para um grupo cíclico agindo trivialmente sobre um módulo, os grupos de cohomologia positivos têm ordem um nos casos mais simples.
 
-## Free groups
+## Grupos livres
 
-For a free group of rank \(r\), \(H^1\) with trivial integer coefficients has rank \(r\).
+Para um grupo livre de posto \(r\), \(H^1\) com coeficientes inteiros triviais tem posto \(r\).
 
-To check your understanding, take crossed maps, use the resolution and count generators.
+Para verificar seu entendimento, tome aplicações cruzadas, use a resolução e conte os geradores.
 
-Cohomology packages extension data into a sequence of abelian groups.
+A cohomologia empacota os dados de extensão em uma sequência de grupos abelianos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

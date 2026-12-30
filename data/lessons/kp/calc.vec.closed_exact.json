@@ -1,29 +1,29 @@
 [
   {
-    "label": "The closed test",
-    "section": "The closed test",
+    "label": "O teste de fechamento",
+    "section": "O teste de fechamento",
     "subgoals": [
-      "Write the governing relation for closed and exact forms",
-      "Substitute the given values in the the closed test step",
-      "Simplify and state the the closed test result"
+      "Escreva a relação que rege formas fechadas e exatas",
+      "Substitua os valores dados na etapa do teste de fechamento",
+      "Simplifique e apresente o resultado do teste de fechamento"
     ]
   },
   {
-    "label": "Finding a potential",
-    "section": "Finding a potential",
+    "label": "Encontrando um potencial",
+    "section": "Encontrando um potencial",
     "subgoals": [
-      "Write the governing relation for closed and exact forms",
-      "Substitute the given values in the finding a potential step",
-      "Simplify and state the finding a potential result"
+      "Escreva a relação que rege formas fechadas e exatas",
+      "Substitua os valores dados na etapa de encontrar um potencial",
+      "Simplifique e apresente o resultado de encontrar um potencial"
     ]
   },
   {
-    "label": "The punctured plane",
-    "section": "The punctured plane",
+    "label": "O plano perfurado",
+    "section": "O plano perfurado",
     "subgoals": [
-      "Write the governing relation for closed and exact forms",
-      "Substitute the given values in the the punctured plane step",
-      "Simplify and state the the punctured plane result"
+      "Escreva a relação que rege formas fechadas e exatas",
+      "Substitua os valores dados na etapa do plano perfurado",
+      "Simplifique e apresente o resultado do plano perfurado"
     ]
   }
 ]

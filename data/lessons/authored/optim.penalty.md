@@ -1,17 +1,17 @@
-# Quadratic penalty method
+# Método de penalidade quadrática
 
-A penalty method adds the squared constraint violation to the objective with a large weight and solves the resulting unconstrained problem. As the weight grows, the minimizers approach feasibility. The method is simple and robust, and it trades exact feasibility for a sequence of easier problems.
+Um método de penalidade adiciona o quadrado da violação da restrição ao objetivo com um peso grande e resolve o problema irrestrito resultante. À medida que o peso cresce, os minimizadores se aproximam da viabilidade. O método é simples e robusto, e troca a viabilidade exata por uma sequência de problemas mais fáceis.
 
-## Evaluating a penalized objective
+## Calculando um objetivo penalizado
 
-Compute the original objective and add the weight times the square of each constraint violation. A feasible point has no addition. The penalized value is always at least the original value, and the gap measures how much the point is being charged for infeasibility.
+Calcule o objetivo original e adicione o peso multiplicado pelo quadrado de cada violação de restrição. Um ponto viável não tem acréscimo. O valor penalizado é sempre pelo menos o valor original, e a diferença mede o quanto o ponto está sendo penalizado pela inviabilidade.
 
-## Taking a penalty step
+## Dando um passo de penalidade
 
-For a fixed weight, minimize the penalized objective by any unconstrained method. The minimizer is the next iterate. Increasing the weight and repeating drives the violation down, at the cost of worse conditioning because the curvature grows with the weight.
+Para um peso fixo, minimize o objetivo penalizado por qualquer método irrestrito. O minimizador é a próxima iteração. Aumentar o peso e repetir reduz a violação, ao custo de um condicionamento pior, pois a curvatura cresce com o peso.
 
-## Choosing a penalty parameter
+## Escolhendo um parâmetro de penalidade
 
-A small initial weight keeps the problem well conditioned, and a schedule that multiplies it by a constant balances the two effects. The stopping rule compares the violation with a tolerance. A single huge weight is numerically poor even though it seems to enforce the constraint.
+Um peso inicial pequeno mantém o problema bem condicionado, e um cronograma que o multiplica por uma constante equilibra os dois efeitos. A regra de parada compara a violação com uma tolerância. Um único peso enorme é numericamente ruim, ainda que pareça impor a restrição.
 
-The quadratic penalty is the simplest bridge from constrained to unconstrained optimization. Its weakness, finite accuracy at finite weight and growing conditioning, motivates the augmented Lagrangian.
+A penalidade quadrática é a ponte mais simples da otimização com restrições para a sem restrições. Sua fraqueza, precisão finita com peso finito e condicionamento crescente, motiva o lagrangiano aumentado.

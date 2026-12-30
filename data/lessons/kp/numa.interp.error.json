@@ -1,29 +1,29 @@
 [
   {
-    "label": "The error formula",
-    "section": "The error formula",
+    "label": "A fórmula do erro",
+    "section": "A fórmula do erro",
     "subgoals": [
-      "Form the product of the distances to the nodes",
-      "Insert the next derivative at an unknown point",
-      "Divide by the factorial"
+      "Formar o produto das distâncias até os nós",
+      "Inserir a próxima derivada em um ponto desconhecido",
+      "Dividir pelo fatorial"
     ]
   },
   {
-    "label": "Worked: the node product",
-    "section": "Worked: the node product",
+    "label": "Resolvido: o produto dos nós",
+    "section": "Resolvido: o produto dos nós",
     "subgoals": [
-      "Evaluate the product at a node",
-      "Evaluate it between nodes",
-      "See where the error peaks"
+      "Calcular o produto em um nó",
+      "Calculá-lo entre os nós",
+      "Ver onde o erro atinge seu máximo"
     ]
   },
   {
-    "label": "Runge's phenomenon",
-    "section": "Runge's phenomenon",
+    "label": "Fenômeno de Runge",
+    "section": "O fenômeno de Runge",
     "subgoals": [
-      "Add equally spaced nodes",
-      "Watch the ends oscillate",
-      "Choose a better node set or a spline"
+      "Adicionar nós igualmente espaçados",
+      "Observar as extremidades oscilarem",
+      "Escolher um conjunto de nós melhor ou uma spline"
     ]
   }
 ]

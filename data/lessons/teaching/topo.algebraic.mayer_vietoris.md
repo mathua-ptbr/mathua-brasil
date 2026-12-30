@@ -1,26 +1,25 @@
-# The Mayer-Vietoris sequence
+# A sequência de Mayer-Vietoris
 
-## The Exact Sequence
+## A sequência exata
 
-Mayer-Vietoris relates the homology of a union to the homology of its pieces and their intersection. For open sets A and B covering X, there is a long exact sequence involving the homology of A, B and their intersection.
+Mayer-Vietoris relaciona a homologia de uma união com a homologia de suas partes e de sua interseção. Para conjuntos abertos A e B que cobrem X, existe uma sequência exata longa envolvendo a homologia de A, B e sua interseção.
 
-The sequence is natural and works for any homology theory satisfying the Eilenberg-Steenrod axioms. It is the main computational tool for splitting a space into simpler pieces, and it is often faster than a direct cellular calculation.
+A sequência é natural e funciona para qualquer teoria de homologia que satisfaça os axiomas de Eilenberg-Steenrod. É a principal ferramenta computacional para dividir um espaço em partes mais simples, e costuma ser mais rápida do que um cálculo celular direto.
 
-The hypothesis that the interiors cover X is essential. For closed sets the sequence can fail unless the pair is excisive. In practice one chooses open covers or good pairs to satisfy the hypothesis.
+A hipótese de que os interiores cobrem X é essencial. Para conjuntos fechados a sequência pode falhar, a menos que o par seja excisivo. Na prática, escolhem-se coberturas abertas ou bons pares para satisfazer a hipótese.
 
-## Connecting Homomorphisms
+## Homomorfismos de conexão
 
-The connecting homomorphism lowers degree by one. It measures the failure of a cycle in the intersection to be a boundary in either piece. Its image and kernel are exactly the terms that correct the naive direct sum.
+O homomorfismo de conexão abaixa o grau em uma unidade. Ele mede a falha de um ciclo na interseção em ser uma fronteira em qualquer uma das partes. Sua imagem e seu núcleo são exatamente os termos que corrigem a soma direta ingênua.
 
-The map is defined by a diagram chase. A cycle in the intersection is a cycle in both A and B; if it is a boundary in X, the chain witnessing the boundary splits into two parts, and the difference is a cycle in the intersection of one degree lower.
+A aplicação é definida por uma perseguição de diagrama. Um ciclo na interseção é um ciclo tanto em A quanto em B; se ele é uma fronteira em X, a cadeia que testemunha a fronteira se divide em duas partes, e a diferença é um ciclo na interseção de um grau inferior.
 
-Naturality of the connecting map is what makes Mayer-Vietoris compatible with maps of pairs. It also makes the sequence computable: one can chase explicit cycles through the diagram for small examples.
+A naturalidade da aplicação de conexão é o que torna Mayer-Vietoris compatível com aplicações de pares. Ela também torna a sequência computável: pode-se perseguir ciclos explícitos pelo diagrama em exemplos pequenos.
 
-## Computing Homology
+## Cálculo da homologia
 
-The torus can be decomposed into two overlapping cylinders whose intersection is two disjoint annuli. Mayer-Vietoris then reproduces the homology of the torus without triangulating it, and the same method handles surfaces of higher genus.
+O toro pode ser decomposto em dois cilindros sobrepostos cuja interseção é dois anéis disjuntos. Mayer-Vietoris então reproduz a homologia do toro sem triangulá-lo, e o mesmo método trata superfícies de gênero mais alto.
 
-The sequence also computes the homology of suspensions and of wedges. For a wedge of two spaces with a common point, the reduced homology is the direct sum of the reduced homology of the pieces, and Mayer-Vietoris recovers that statement.
+A sequência também calcula a homologia de suspensões e de uniões em cunha. Para uma cunha de dois espaços com um ponto em comum, a homologia reduzida é a soma direta da homologia reduzida das partes, e Mayer-Vietoris recupera essa afirmação.
 
-In cohomology the sequence runs in the opposite direction, and the connecting map raises degree. The two versions are equivalent under universal coefficients when the coefficient ring is a field, but they differ integrally in the presence of torsion.
-
+Em cohomologia a sequência corre na direção oposta, e a aplicação de conexão eleva o grau. As duas versões são equivalentes sob coeficientes universais quando o anel de coeficientes é um corpo, mas diferem integralmente na presença de torção.

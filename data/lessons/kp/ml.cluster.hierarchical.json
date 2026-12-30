@@ -1,29 +1,29 @@
 [
   {
-    "label": "Merge distances",
-    "section": "Merge distances",
+    "label": "Distâncias de fusão",
+    "section": "Distâncias de fusão",
     "subgoals": [
-      "State the relation behind hierarchical clustering",
-      "Identify the data in merge distances",
-      "Carry out the merge distances step"
+      "Enunciar a relação por trás do agrupamento hierárquico",
+      "Identificar os dados nas distâncias de fusão",
+      "Executar a etapa de distâncias de fusão"
     ]
   },
   {
-    "label": "Dendrogram height",
-    "section": "Dendrogram height",
+    "label": "Altura do dendrograma",
+    "section": "Altura do dendrograma",
     "subgoals": [
-      "State the relation behind hierarchical clustering",
-      "Identify the data in dendrogram height",
-      "Carry out the dendrogram height step"
+      "Enunciar a relação por trás do agrupamento hierárquico",
+      "Identificar os dados na altura do dendrograma",
+      "Executar a etapa de altura do dendrograma"
     ]
   },
   {
-    "label": "Cutting the tree",
-    "section": "Cutting the tree",
+    "label": "Corte da árvore",
+    "section": "Corte da árvore",
     "subgoals": [
-      "State the relation behind hierarchical clustering",
-      "Identify the data in cutting the tree",
-      "Carry out the cutting the tree step"
+      "Enunciar a relação por trás do agrupamento hierárquico",
+      "Identificar os dados no corte da árvore",
+      "Executar a etapa de corte da árvore"
     ]
   }
 ]

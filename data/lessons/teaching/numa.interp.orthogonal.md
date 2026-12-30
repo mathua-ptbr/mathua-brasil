@@ -1,15 +1,15 @@
-# Orthogonal Polynomials
+# Polinômios Ortogonais
 
-**Orthogonal polynomials:** a sequence of polynomials whose inner products with one another vanish, which makes the least-squares system diagonal and the coefficients independent.
+**Polinômios ortogonais:** uma sequência de polinômios cujos produtos internos entre si se anulam, o que torna o sistema de mínimos quadrados diagonal e os coeficientes independentes.
 
-## Why orthogonality helps
+## Por que a ortogonalidade ajuda
 
-If the basis functions are orthogonal, every off-diagonal inner product in the normal equations is zero, so the matrix is diagonal and each coefficient can be computed on its own. Building the fit then becomes a list of independent quotients rather than a coupled system. The inner product is an integral with a weight for continuous data and a sum for discrete data.
+Se as funções de base são ortogonais, todo produto interno fora da diagonal nas equações normais é zero, de modo que a matriz é diagonal e cada coeficiente pode ser calculado isoladamente. Construir o ajuste passa então a ser uma lista de quocientes independentes, em vez de um sistema acoplado. O produto interno é uma integral com um peso para dados contínuos e um somatório para dados discretos.
 
-## Worked: a coefficient
+## Resolvido: um coeficiente
 
-With an orthogonal basis, the coefficient of each basis function is the inner product of the data with that function divided by the squared norm of the function. There is no coupling to the other coefficients, so each can be found immediately. This is the same formula as the projection of a vector onto an orthogonal basis.
+Com uma base ortogonal, o coeficiente de cada função de base é o produto interno dos dados com essa função dividido pela norma ao quadrado da função. Não há acoplamento com os outros coeficientes, então cada um pode ser encontrado imediatamente. É a mesma fórmula da projeção de um vetor sobre uma base ortogonal.
 
-## The classical families
+## As famílias clássicas
 
-Legendre polynomials are orthogonal with respect to the constant weight on the interval from minus one to one, and Chebyshev polynomials with respect to the reciprocal square-root weight. Using the plain powers of x instead is a poor choice, because they are highly correlated and the normal equations become ill conditioned. Orthogonal families are the stable bases for polynomial fitting.
+Os polinômios de Legendre são ortogonais em relação ao peso constante no intervalo de menos um a um, e os polinômios de Chebyshev em relação ao peso do inverso da raiz quadrada. Usar as potências simples de x em vez disso é uma escolha ruim, porque elas são altamente correlacionadas e as equações normais tornam-se mal condicionadas. As famílias ortogonais são as bases estáveis para o ajuste polinomial.

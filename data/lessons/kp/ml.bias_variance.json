@@ -1,29 +1,29 @@
 [
   {
-    "label": "Decomposing the error",
-    "section": "Decomposing the error",
+    "label": "Decompondo o erro",
+    "section": "Decompondo o erro",
     "subgoals": [
-      "Explain the main idea of decomposing the error",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da decomposição do erro",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Model complexity",
-    "section": "Model complexity",
+    "label": "Complexidade do modelo",
+    "section": "Complexidade do modelo",
     "subgoals": [
-      "Explain the main idea of model complexity",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da complexidade do modelo",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Averaging reduces variance",
-    "section": "Averaging reduces variance",
+    "label": "A média reduz a variância",
+    "section": "A média reduz a variância",
     "subgoals": [
-      "Explain the main idea of averaging reduces variance",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal de que a média reduz a variância",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

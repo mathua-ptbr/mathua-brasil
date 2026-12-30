@@ -1,26 +1,25 @@
-# Tychonoff's theorem
+# Teorema de Tychonoff
 
-## Arbitrary Products
+## Produtos Arbitrários
 
-Tychonoff's theorem states that an arbitrary product of compact spaces is compact in the product topology. The product may be infinite, even uncountable. This is one of the most used theorems in general topology.
+O teorema de Tychonoff afirma que um produto arbitrário de espaços compactos é compacto na topologia produto. O produto pode ser infinito, até mesmo não enumerável. Este é um dos teoremas mais utilizados em topologia geral.
 
-The finite case follows from the tube lemma and is elementary. The infinite case needs a choice principle, and in fact the theorem is equivalent to the axiom of choice over the usual axioms of set theory.
+O caso finito decorre do lema do tubo e é elementar. O caso infinito necessita de um princípio de escolha e, de fato, o teorema é equivalente ao axioma da escolha sobre os axiomas usuais da teoria dos conjuntos.
 
-The product topology is essential. The box topology is finer and the theorem fails for it. An infinite product of compact spaces can fail to be compact in the box topology, so the choice of topology is part of the statement.
+A topologia produto é essencial. A topologia de caixas é mais fina e o teorema falha para ela. Um produto infinito de espaços compactos pode deixar de ser compacto na topologia de caixas, de modo que a escolha da topologia faz parte do enunciado.
 
-## The Finite Intersection Property
+## A Propriedade da Interseção Finita
 
-A space is compact exactly when every family of closed sets with the finite intersection property has nonempty intersection. Tychonoff's theorem is usually proved by applying this criterion to a family of closed sets in the product.
+Um espaço é compacto exatamente quando toda família de conjuntos fechados com a propriedade da interseção finita tem interseção não vazia. O teorema de Tychonoff costuma ser demonstrado aplicando esse critério a uma família de conjuntos fechados no produto.
 
-The proof extends the family to an ultrafilter or a maximal family with the finite intersection property. Each coordinate projection then has a cluster point by compactness of the factor, and the tuple of cluster points lies in every set of the family.
+A demonstração estende a família a um ultrafiltro ou a uma família maximal com a propriedade da interseção finita. Cada projeção coordenada tem então um ponto de acumulação pela compacidade do fator, e a tupla de pontos de acumulação pertence a todo conjunto da família.
 
-The finite intersection property formulation is often the most convenient one in applications. It turns compactness into a statement about consistency of finite subsystems, which is why compactness appears in model theory and in the theory of profinite groups.
+A formulação pela propriedade da interseção finita costuma ser a mais conveniente nas aplicações. Ela transforma a compacidade em uma afirmação sobre a consistência de subsistemas finitos, razão pela qual a compacidade aparece na teoria dos modelos e na teoria dos grupos profinitos.
 
-## Consequences
+## Consequências
 
-Tychonoff's theorem implies that the Hilbert cube is compact and that arbitrary products of closed intervals are compact. It gives compactness of profinite groups and of Stone spaces, which are central in algebra and logic.
+O teorema de Tychonoff implica que o cubo de Hilbert é compacto e que produtos arbitrários de intervalos fechados são compactos. Ele fornece a compacidade dos grupos profinitos e dos espaços de Stone, que são centrais em álgebra e lógica.
 
-It also implies the Banach-Alaoglu theorem in functional analysis, after translating weak-star compactness into compactness of a product of disks. That application shows how a point-set theorem can carry real analytic weight.
+Ele também implica o teorema de Banach-Alaoglu em análise funcional, após traduzir a compacidade fraca-* em compacidade de um produto de discos. Essa aplicação mostra como um teorema de topologia dos conjuntos de pontos pode carregar peso analítico real.
 
-The theorem is not constructive. It gives existence of cluster points without producing them. In concrete problems one usually combines it with a description of the compact set as a product of simpler compact sets.
-
+O teorema não é construtivo. Ele fornece a existência de pontos de acumulação sem produzi-los. Em problemas concretos, costuma-se combiná-lo com uma descrição do conjunto compacto como produto de conjuntos compactos mais simples.

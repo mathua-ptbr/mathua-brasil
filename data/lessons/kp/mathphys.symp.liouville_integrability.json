@@ -1,29 +1,29 @@
 [
   {
-    "label": "Integrals in involution and functional independence",
-    "section": "Integrals in involution and functional independence",
+    "label": "Integrais em involução e independência funcional",
+    "section": "Integrais em involução e independência funcional",
     "subgoals": [
-      "Count the number of independent commuting integrals needed for Liouville integrability in 2n dimensions",
-      "Verify pairwise involution {F_i, F_j} = 0 and check functional independence via the Jacobian rank",
-      "Confirm that regular level sets of n integrals in involution are Lagrangian submanifolds"
+      "Contar o número de integrais comutantes independentes necessárias para a integrabilidade de Liouville em 2n dimensões",
+      "Verificar a involução dois a dois {F_i, F_j} = 0 e checar a independência funcional pelo posto do jacobiano",
+      "Confirmar que os conjuntos de nível regulares de n integrais em involução são subvariedades lagrangianas"
     ]
   },
   {
-    "label": "Commuting Hamiltonian flows and the R^n action",
-    "section": "Commuting Hamiltonian flows and the R^n action",
+    "label": "Fluxos hamiltonianos comutantes e a ação de R^n",
+    "section": "Fluxos hamiltonianos que comutam e a ação em R^n",
     "subgoals": [
-      "Show that pairwise involution implies vanishing Lie brackets of the corresponding Hamiltonian vector fields",
-      "Determine when a regular level set is compact versus noncompact cylinder R^k x T^(n-k)",
-      "Reject sets of conserved quantities that fail pairwise involution such as (L_x, L_y, L_z)"
+      "Mostrar que a involução dois a dois implica o anulamento dos colchetes de Lie dos campos vetoriais hamiltonianos correspondentes",
+      "Determinar quando um conjunto de nível regular é compacto versus não compacto, cilindro R^k x T^(n-k)",
+      "Rejeitar conjuntos de quantidades conservadas que falham na involução dois a dois, como (L_x, L_y, L_z)"
     ]
   },
   {
-    "label": "Period lattice and diffeomorphism to T^n",
-    "section": "Period lattice and diffeomorphism to T^n",
+    "label": "Reticulado de períodos e difeomorfismo para T^n",
+    "section": "Retículo de períodos e difeomorfismo para T^n",
     "subgoals": [
-      "Compute winding periods and resonance ratios on an invariant n-torus",
-      "Determine whether an orbit on T^2 is periodic or dense from its frequency ratio",
-      "Compute the dimension of the invariant torus and the rank of its period lattice"
+      "Calcular os períodos de enrolamento e as razões de ressonância em um n-toro invariante",
+      "Determinar se uma órbita em T^2 é periódica ou densa a partir de sua razão de frequências",
+      "Calcular a dimensão do toro invariante e o posto de seu reticulado de períodos"
     ]
   }
 ]

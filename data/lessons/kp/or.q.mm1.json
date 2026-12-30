@@ -1,29 +1,29 @@
 [
   {
-    "label": "M/M/1 parameters and steady-state formulas",
-    "section": "Definition and notation",
+    "label": "Parâmetros e fórmulas do estado estacionário do M/M/1",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define arrival rate, service rate, traffic intensity and the stability condition",
-      "Write the geometric steady-state distribution and mean system and queue lengths",
-      "Write sojourn and waiting times and state the memoryless assumptions"
+      "Definir taxa de chegada, taxa de atendimento, intensidade de tráfego e a condição de estabilidade",
+      "Escrever a distribuição geométrica do estado estacionário e os comprimentos médios do sistema e da fila",
+      "Escrever os tempos de permanência e de espera e enunciar as hipóteses de ausência de memória"
     ]
   },
   {
-    "label": "Birth-death balance derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução do balanço de nascimento e morte",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Set up birth and death transition rates for M/M/1",
-      "Solve detailed balance to obtain P_n=(1-rho)rho^n and normalize when rho<1",
-      "Derive L by summing the geometric series and obtain Lq by removing the server term"
+      "Montar as taxas de transição de nascimento e morte para o M/M/1",
+      "Resolver o balanço detalhado para obter P_n=(1-rho)rho^n e normalizar quando rho<1",
+      "Deduzir L somando a série geométrica e obter Lq removendo o termo do servidor"
     ]
   },
   {
-    "label": "M/M/1 performance calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de desempenho do M/M/1",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute utilization, mean system length and mean queue length for a stable instance",
-      "Derive waiting times from Little's law with consistent time units",
-      "Verify that L minus Lq equals the probability the server is busy"
+      "Calcular a utilização, o comprimento médio do sistema e o comprimento médio da fila para uma instância estável",
+      "Deduzir os tempos de espera a partir da lei de Little com unidades de tempo consistentes",
+      "Verificar que L menos Lq é igual à probabilidade de o servidor estar ocupado"
     ]
   }
 ]

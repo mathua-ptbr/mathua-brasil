@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linearized RG flow, eigenvalues and scaling dimensions",
-    "section": "Linearized RG flow, eigenvalues and scaling dimensions",
+    "label": "Fluxo de RG linearizado, autovalores e dimensões de escala",
+    "section": "Fluxo linearizado do RG, autovalores e dimensões de escala",
     "subgoals": [
-      "Compute RG scaling exponents y_i = ln(|lambda_i|) / ln(b) from linearized Jacobian eigenvalues",
-      "Classify perturbations as relevant (y_i > 0), marginal (y_i = 0) or irrelevant (y_i < 0)",
-      "Compute conjugate operator scaling dimensions Delta_i = d - y_i in spatial dimension d"
+      "Calcular os expoentes de escala de RG y_i = ln(|lambda_i|) / ln(b) a partir dos autovalores do jacobiano linearizado",
+      "Classificar as perturbações como relevantes (y_i > 0), marginais (y_i = 0) ou irrelevantes (y_i < 0)",
+      "Calcular as dimensões de escala do operador conjugado Delta_i = d - y_i na dimensão espacial d"
     ]
   },
   {
-    "label": "Deriving critical exponents from y_t and y_h",
-    "section": "Deriving critical exponents from y_t and y_h",
+    "label": "Deduzir os expoentes críticos a partir de y_t e y_h",
+    "section": "Deduzindo os expoentes críticos a partir de y_t e y_h",
     "subgoals": [
-      "Compute nu, alpha, beta, gamma, delta and eta from given (d, y_t, y_h)",
-      "Verify the exact 2D Ising critical exponents from y_t = 1 and y_h = 15/8",
-      "Extract RG exponents (y_t, y_h) inversely from measured critical exponents"
+      "Calcular nu, alpha, beta, gamma, delta e eta a partir de (d, y_t, y_h) dados",
+      "Verificar os expoentes críticos exatos do modelo de Ising 2D a partir de y_t = 1 e y_h = 15/8",
+      "Extrair os expoentes de RG (y_t, y_h) inversamente a partir dos expoentes críticos medidos"
     ]
   },
   {
-    "label": "Hyperscaling relations and universality classes",
-    "section": "Hyperscaling relations and universality classes",
+    "label": "Relações de hiperescala e classes de universalidade",
+    "section": "Relações de hiperscaling e classes de universalidade",
     "subgoals": [
-      "Verify Rushbrooke, Widom, Fisher and Josephson scaling identities on exponent tuples",
-      "Compute missing critical exponents from partial exponent data via scaling laws",
-      "Explain how dangerously irrelevant variables break Josephson hyperscaling above d_u = 4"
+      "Verificar as identidades de escala de Rushbrooke, Widom, Fisher e Josephson em tuplas de expoentes",
+      "Calcular expoentes críticos faltantes a partir de dados parciais de expoentes por meio das leis de escala",
+      "Explicar como variáveis perigosamente irrelevantes quebram a hiperescala de Josephson acima de d_u = 4"
     ]
   }
 ]

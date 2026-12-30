@@ -1,29 +1,29 @@
 [
   {
-    "label": "The principle of transfinite induction",
-    "section": "The principle of transfinite induction",
+    "label": "O princípio da indução transfinita",
+    "section": "O princípio da indução transfinita",
     "subgoals": [
-      "Prove a statement on ordinals using the base, successor and limit clauses and check each hypothesis",
-      "Derive the least-counterexample contradiction from closure under predecessors",
-      "Count the induction obligations in a proof with finitely many successor and limit steps"
+      "Provar uma afirmação sobre ordinais usando as cláusulas de base, sucessor e limite e verificar cada hipótese",
+      "Deduzir a contradição do menor contraexemplo a partir do fechamento sob antecessores",
+      "Contar as obrigações de indução em uma prova com finitos passos de sucessor e de limite"
     ]
   },
   {
-    "label": "Transfinite recursion",
-    "section": "Transfinite recursion",
+    "label": "Recursão transfinita",
+    "section": "Recursão transfinita",
     "subgoals": [
-      "Define a function on ordinals by specifying values at zero, at successors and as a supremum at limits",
-      "Evaluate a recursively defined function such as f(alpha)=f(alpha-1)+d at finite and limit arguments",
-      "Verify uniqueness of a recursively defined function by induction on ordinal domains"
+      "Definir uma função sobre ordinais especificando valores em zero, em sucessores e como supremo nos limites",
+      "Calcular o valor de uma função definida recursivamente, como f(alpha)=f(alpha-1)+d, em argumentos finitos e em limites",
+      "Verificar a unicidade de uma função definida recursivamente por indução sobre domínios ordinais"
     ]
   },
   {
-    "label": "Well-founded relations and the least-counterexample method",
-    "section": "Well-founded relations and the least-counterexample method",
+    "label": "Relações bem fundamentadas e o método do menor contraexemplo",
+    "section": "Relações bem fundamentadas e o método do menor contraexemplo",
     "subgoals": [
-      "Test whether a relation is well-founded by searching for an infinite descending chain or a nonempty subset without a minimal element",
-      "Apply well-founded induction to a non-ordinal relation such as subterm relation or length order",
-      "Explain why ordinary induction on the integers fails on the usual order and identify the missing well-foundedness"
+      "Testar se uma relação é bem fundamentada procurando uma cadeia descendente infinita ou um subconjunto não vazio sem elemento minimal",
+      "Aplicar a indução bem fundamentada a uma relação que não é de ordem, como a relação de subtermo ou a ordem por comprimento",
+      "Explicar por que a indução comum sobre os inteiros falha na ordem usual e identificar a propriedade de boa fundamentação que falta"
     ]
   }
 ]

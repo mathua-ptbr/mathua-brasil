@@ -1,29 +1,29 @@
 [
   {
-    "label": "Momentum equation for Newtonian flow",
-    "section": "Momentum equation for Newtonian flow",
+    "label": "Equação do momento para escoamento newtoniano",
+    "section": "Equação de momento para escoamento newtoniano",
     "subgoals": [
-      "Write the incompressible Navier-Stokes momentum equation",
-      "Compute acceleration from pressure gradient and viscous curvature",
-      "Identify dynamic viscosity and density roles in inertial versus viscous terms"
+      "Escrever a equação do momento de Navier-Stokes para escoamento incompressível",
+      "Calcular a aceleração a partir do gradiente de pressão e da curvatura viscosa",
+      "Identificar os papéis da viscosidade dinâmica e da densidade nos termos inercial e viscoso"
     ]
   },
   {
-    "label": "Dynamic and kinematic viscosity",
-    "section": "Dynamic and kinematic viscosity",
+    "label": "Viscosidade dinâmica e cinemática",
+    "section": "Viscosidade dinâmica e cinemática",
     "subgoals": [
-      "Compute kinematic viscosity from dynamic viscosity and density",
-      "Convert between m\u00b2/s and mm\u00b2/s",
-      "Explain why air has larger kinematic viscosity than water while dynamic viscosity is smaller"
+      "Calcular a viscosidade cinemática a partir da viscosidade dinâmica e da densidade",
+      "Converter entre m²/s e mm²/s",
+      "Explicar por que o ar tem viscosidade cinemática maior que a água, embora sua viscosidade dinâmica seja menor"
     ]
   },
   {
-    "label": "Viscosity from shear stress and shear rate",
-    "section": "Viscosity from shear stress and shear rate",
+    "label": "Viscosidade a partir da tensão de cisalhamento e da taxa de cisalhamento",
+    "section": "Viscosidade a partir da tensão de cisalhamento e da taxa de cisalhamento",
     "subgoals": [
-      "Compute dynamic viscosity from shear stress and shear rate",
-      "Convert dynamic viscosity to kinematic viscosity using density",
-      "State the Newtonian linearity assumption and its limits"
+      "Calcular a viscosidade dinâmica a partir da tensão de cisalhamento e da taxa de cisalhamento",
+      "Converter a viscosidade dinâmica em viscosidade cinemática usando a densidade",
+      "Enunciar a hipótese de linearidade newtoniana e seus limites"
     ]
   }
 ]

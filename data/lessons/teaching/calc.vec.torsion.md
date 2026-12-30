@@ -1,19 +1,19 @@
-# Torsion of a Space Curve
+# Torção de uma Curva Espacial
 
-**Torsion:** For a regular space curve, the torsion is
+**Torção:** Para uma curva espacial regular, a torção é
 $$ \tau = \frac{(r' \times r'') \cdot r'''}{\lVert r' \times r''\rVert^2}. $$
-It measures how quickly the curve twists out of its osculating plane, and it is defined only where $r' \times r''$ is nonzero.
+Ela mede a rapidez com que a curva se torce para fora de seu plano osculador, e é definida apenas onde $r' \times r''$ é não nulo.
 
-## How a curve leaves its osculating plane
+## Como uma curva deixa seu plano osculador
 
-At each point the first two derivatives span the osculating plane, and the binormal $B = (r' \times r'')/\lVert r' \times r''\rVert$ is normal to it. Torsion records how $B$ turns as the point moves. A planar curve has constant binormal, so its torsion is zero; a helix has constant nonzero torsion.
+Em cada ponto, as duas primeiras derivadas geram o plano osculador, e a binormal $B = (r' \times r'')/\lVert r' \times r''\rVert$ é normal a ele. A torção registra como $B$ gira à medida que o ponto se move. Uma curva plana tem binormal constante, logo sua torção é zero; uma hélice tem torção constante não nula.
 
-## Worked: the twisted cubic and the helix
+## Resolvido: a cúbica torcida e a hélice
 
-1. For $r(t) = (t, t^2, t^3)$ at $t = 0$: $r' = (1,0,0)$, $r'' = (0,2,0)$, $r''' = (0,0,6)$.
-2. Then $r' \times r'' = (0,0,2)$, its squared length is 4, and the dot product with $r'''$ is 12, so $\tau = 3$.
-3. For the helix $r(t) = (\cos t, \sin t, t)$ at $t = 0$, the same computation gives $\tau = 1/2$.
+1. Para $r(t) = (t, t^2, t^3)$ em $t = 0$: $r' = (1,0,0)$, $r'' = (0,2,0)$, $r''' = (0,0,6)$.
+2. Então $r' \times r'' = (0,0,2)$, seu comprimento ao quadrado é 4, e o produto escalar com $r'''$ é 12, logo $\tau = 3$.
+3. Para a hélice $r(t) = (\cos t, \sin t, t)$ em $t = 0$, o mesmo cálculo fornece $\tau = 1/2$.
 
-## Torsion versus curvature
+## Torção versus curvatura
 
-Curvature measures how fast the tangent turns and is always nonnegative; torsion measures how fast the curve leaves its plane and is signed. A circle has constant positive curvature and zero torsion, a helix has both constant, and a straight line has both zero. The pair $(\kappa, \tau)$ determines a space curve up to rigid motion, which is the fundamental theorem of space curves.
+A curvatura mede a rapidez com que a tangente gira e é sempre não negativa; a torção mede a rapidez com que a curva deixa seu plano e tem sinal. Uma circunferência tem curvatura positiva constante e torção zero, uma hélice tem ambas constantes, e uma reta tem ambas nulas. O par $(\kappa, \tau)$ determina uma curva espacial a menos de um movimento rígido, o que constitui o teorema fundamental das curvas espaciais.

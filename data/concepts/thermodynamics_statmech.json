@@ -1,7 +1,7 @@
 [
   {
     "id": "thermo.laws.zeroth_temperature",
-    "label": "Thermal equilibrium and the zeroth law",
+    "label": "Equilíbrio térmico e a lei zero",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -18,7 +18,7 @@
   },
   {
     "id": "thermo.laws.ideal_gas",
-    "label": "Ideal gas equation of state",
+    "label": "Equação de estado dos gases ideais",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "thermo.laws.van_der_waals",
-    "label": "Real gases and the van der Waals equation",
+    "label": "Gases reais e a equação de van der Waals",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "thermo.laws.quasistatic_work",
-    "label": "Quasistatic work and indicator diagrams",
+    "label": "Trabalho quase-estático e diagramas indicadores",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "thermo.laws.heat_first_law",
-    "label": "Heat, internal energy and the first law",
+    "label": "Calor, energia interna e a primeira lei",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -92,7 +92,7 @@
   },
   {
     "id": "thermo.laws.heat_capacities",
-    "label": "Heat capacities at constant volume and pressure",
+    "label": "Capacidades térmicas a volume e pressão constantes",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -111,7 +111,7 @@
   },
   {
     "id": "thermo.laws.isothermal_process",
-    "label": "Isothermal processes and reversible work",
+    "label": "Processos isotérmicos e trabalho reversível",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "thermo.laws.adiabatic_process",
-    "label": "Adiabatic processes and polytropic relations",
+    "label": "Processos adiabáticos e relações politrópicas",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -149,7 +149,7 @@
   },
   {
     "id": "thermo.laws.enthalpy_throttling",
-    "label": "Enthalpy and Joule-Thomson throttling",
+    "label": "Entalpia e estrangulamento de Joule-Thomson",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -166,7 +166,7 @@
   },
   {
     "id": "thermo.laws.heat_transfer_modes",
-    "label": "Conduction, convection and thermal diffusion",
+    "label": "Condução, convecção e difusão térmica",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.laws",
     "grading_type": "numeric",
@@ -185,7 +185,7 @@
   },
   {
     "id": "thermo.ent.second_law",
-    "label": "Second law of thermodynamics: Kelvin and Clausius",
+    "label": "Segunda lei da termodinâmica: Kelvin e Clausius",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -202,7 +202,7 @@
   },
   {
     "id": "thermo.ent.carnot_cycle",
-    "label": "Carnot cycle and reversible efficiency",
+    "label": "Ciclo de Carnot e rendimento reversível",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -222,7 +222,7 @@
   },
   {
     "id": "thermo.ent.refrigerators_pumps",
-    "label": "Refrigerators, heat pumps and coefficients of performance",
+    "label": "Refrigeradores, bombas de calor e coeficientes de desempenho",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -239,7 +239,7 @@
   },
   {
     "id": "thermo.ent.clausius_theorem",
-    "label": "Clausius inequality and thermodynamic entropy",
+    "label": "Desigualdade de Clausius e entropia termodinâmica",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -258,7 +258,7 @@
   },
   {
     "id": "thermo.ent.entropy_changes",
-    "label": "Entropy calculation for ideal gases and mixing",
+    "label": "Cálculo de entropia para gases ideais e misturas",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -277,7 +277,7 @@
   },
   {
     "id": "thermo.ent.irreversibility_exergy",
-    "label": "Irreversible entropy production and lost work",
+    "label": "Produção de entropia irreversível e trabalho perdido",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -294,7 +294,7 @@
   },
   {
     "id": "thermo.ent.fundamental_relation",
-    "label": "Fundamental thermodynamic identity",
+    "label": "Identidade termodinâmica fundamental",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -313,7 +313,7 @@
   },
   {
     "id": "thermo.ent.third_law",
-    "label": "Nernst heat theorem and the third law",
+    "label": "Teorema do calor de Nernst e a terceira lei",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -330,7 +330,7 @@
   },
   {
     "id": "thermo.ent.engine_cycles",
-    "label": "Otto, Diesel and Brayton thermodynamic cycles",
+    "label": "Ciclos termodinâmicos de Otto, Diesel e Brayton",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -349,7 +349,7 @@
   },
   {
     "id": "thermo.ent.entropy_maximum",
-    "label": "Maximum entropy and minimum energy principles",
+    "label": "Princípios de entropia máxima e energia mínima",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.entropy_engines",
     "grading_type": "numeric",
@@ -368,7 +368,7 @@
   },
   {
     "id": "thermo.pot.helmholtz",
-    "label": "Helmholtz free energy and constant-T equilibrium",
+    "label": "Energia livre de Helmholtz e equilíbrio a T constante",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -387,7 +387,7 @@
   },
   {
     "id": "thermo.pot.gibbs",
-    "label": "Gibbs free energy and constant-T-P equilibrium",
+    "label": "Energia livre de Gibbs e equilíbrio a T e P constantes",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -406,7 +406,7 @@
   },
   {
     "id": "thermo.pot.maxwell_relations",
-    "label": "Maxwell thermodynamic relations",
+    "label": "Relações termodinâmicas de Maxwell",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -425,7 +425,7 @@
   },
   {
     "id": "thermo.pot.thermodynamic_identities",
-    "label": "Response functions and thermodynamic identities",
+    "label": "Funções resposta e identidades termodinâmicas",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -444,7 +444,7 @@
   },
   {
     "id": "thermo.pot.chemical_potential",
-    "label": "Chemical potential and diffusive equilibrium",
+    "label": "Potencial químico e equilíbrio difusivo",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -461,7 +461,7 @@
   },
   {
     "id": "thermo.pot.gibbs_duhem",
-    "label": "Extensivity and the Gibbs-Duhem relation",
+    "label": "Extensividade e a relação de Gibbs-Duhem",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -478,7 +478,7 @@
   },
   {
     "id": "thermo.pot.phase_coexistence",
-    "label": "Phase coexistence and Gibbs phase rule",
+    "label": "Coexistência de fases e regra das fases de Gibbs",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -495,7 +495,7 @@
   },
   {
     "id": "thermo.pot.clausius_clapeyron",
-    "label": "Clausius-Clapeyron coexistence slope",
+    "label": "Inclinação de coexistência de Clausius-Clapeyron",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -514,7 +514,7 @@
   },
   {
     "id": "thermo.pot.critical_points",
-    "label": "Phase diagrams, critical points and Maxwell construction",
+    "label": "Diagramas de fase, pontos críticos e construção de Maxwell",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -533,7 +533,7 @@
   },
   {
     "id": "thermo.pot.chemical_equilibrium",
-    "label": "Law of mass action in chemical thermodynamics",
+    "label": "Lei da ação das massas na termodinâmica química",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.potentials",
     "grading_type": "numeric",
@@ -550,7 +550,7 @@
   },
   {
     "id": "thermo.kin.kinetic_pressure",
-    "label": "Kinetic theory of ideal gas pressure and temperature",
+    "label": "Teoria cinética da pressão e temperatura do gás ideal",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -569,7 +569,7 @@
   },
   {
     "id": "thermo.kin.maxwell_boltzmann",
-    "label": "Maxwell-Boltzmann speed distribution",
+    "label": "Distribuição de velocidades de Maxwell-Boltzmann",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -588,7 +588,7 @@
   },
   {
     "id": "thermo.kin.mean_free_path",
-    "label": "Collision cross section, mean free path and transport",
+    "label": "Seção de choque de colisão, caminho livre médio e transporte",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -605,7 +605,7 @@
   },
   {
     "id": "thermo.kin.microstates_boltzmann",
-    "label": "Microstates, multiplicity and Boltzmann entropy",
+    "label": "Microestados, multiplicidade e entropia de Boltzmann",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -624,7 +624,7 @@
   },
   {
     "id": "thermo.kin.microcanonical",
-    "label": "Microcanonical ensemble and phase-space volume",
+    "label": "Ensemble microcanônico e volume do espaço de fases",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -643,7 +643,7 @@
   },
   {
     "id": "thermo.kin.canonical_boltzmann",
-    "label": "Canonical ensemble and Boltzmann weights",
+    "label": "Ensemble canônico e pesos de Boltzmann",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -662,7 +662,7 @@
   },
   {
     "id": "thermo.kin.partition_function",
-    "label": "Canonical partition function and free energy",
+    "label": "Função de partição canônica e energia livre",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -679,7 +679,7 @@
   },
   {
     "id": "thermo.kin.energy_fluctuations",
-    "label": "Energy fluctuations and heat capacity in canonical ensembles",
+    "label": "Flutuações de energia e capacidade térmica em ensembles canônicos",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -698,7 +698,7 @@
   },
   {
     "id": "thermo.kin.grand_canonical",
-    "label": "Grand canonical ensemble and grand potential",
+    "label": "Ensemble grande canônico e grande potencial",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -717,7 +717,7 @@
   },
   {
     "id": "thermo.kin.sackur_tetrode",
-    "label": "Classical ideal gas partition function and Gibbs paradox",
+    "label": "Função de partição do gás ideal clássico e paradoxo de Gibbs",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.kinetic_ensembles",
     "grading_type": "numeric",
@@ -736,7 +736,7 @@
   },
   {
     "id": "thermo.qstat.equipartition",
-    "label": "Equipartition theorem and its quantum failure",
+    "label": "Teorema da equipartição e sua falha quântica",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -755,7 +755,7 @@
   },
   {
     "id": "thermo.qstat.density_of_states",
-    "label": "Quantum density of states in momentum space",
+    "label": "Densidade de estados quântica no espaço de momentos",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -774,7 +774,7 @@
   },
   {
     "id": "thermo.qstat.quantum_occupations",
-    "label": "Indistinguishable bosons and fermions in grand canonical ensembles",
+    "label": "Bósons e férmions indistinguíveis em ensembles grande canônicos",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -793,7 +793,7 @@
   },
   {
     "id": "thermo.qstat.fermi_dirac",
-    "label": "Fermi-Dirac statistics and Fermi energy",
+    "label": "Estatística de Fermi-Dirac e energia de Fermi",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -810,7 +810,7 @@
   },
   {
     "id": "thermo.qstat.degenerate_fermi_gas",
-    "label": "Degenerate Fermi gas and Sommerfeld expansion",
+    "label": "Gás de Fermi degenerado e expansão de Sommerfeld",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -827,7 +827,7 @@
   },
   {
     "id": "thermo.qstat.bose_einstein",
-    "label": "Bose-Einstein statistics and chemical potential bounds",
+    "label": "Estatística de Bose-Einstein e limites do potencial químico",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -844,7 +844,7 @@
   },
   {
     "id": "thermo.qstat.bec",
-    "label": "Bose-Einstein condensation",
+    "label": "Condensação de Bose-Einstein",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -861,7 +861,7 @@
   },
   {
     "id": "thermo.qstat.planck_blackbody",
-    "label": "Photon gas and Planck blackbody radiation",
+    "label": "Gás de fótons e radiação de corpo negro de Planck",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -880,7 +880,7 @@
   },
   {
     "id": "thermo.qstat.debye_solids",
-    "label": "Phonons and the Debye model of solids",
+    "label": "Fônons e o modelo de Debye para sólidos",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",
@@ -899,7 +899,7 @@
   },
   {
     "id": "thermo.qstat.ising_mean_field",
-    "label": "Ising model and mean-field phase transitions",
+    "label": "Modelo de Ising e transições de fase de campo médio",
     "domain": "thermodynamics_statmech",
     "subdomain": "thermo.quantum_stat",
     "grading_type": "numeric",

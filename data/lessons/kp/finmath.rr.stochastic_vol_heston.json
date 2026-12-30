@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of the Heston dynamics",
-    "section": "Stochastic volatility and the Heston model: definition and assumptions",
+    "label": "Definições da dinâmica de Heston",
+    "section": "Volatilidade estocástica e o modelo de Heston: definição e hipóteses",
     "subgoals": [
-      "Write the Heston stock and variance SDEs and define kappa, theta, xi and correlation rho",
-      "State the Feller condition and the domain positivity requirements for initial variance",
-      "Write the conditional expected variance and the instantaneous stock-variance covariance"
+      "Escrever as EDEs do preço da ação e da variância de Heston e definir kappa, theta, xi e a correlação rho",
+      "Enunciar a condição de Feller e os requisitos de positividade do domínio para a variância inicial",
+      "Escrever a variância esperada condicional e a covariância instantânea entre o preço da ação e a variância"
     ]
   },
   {
-    "label": "CIR variance derivation and option PDE",
-    "section": "Stochastic volatility and the Heston model: derivation and core formulas",
+    "label": "Derivação da variância CIR e EDP de precificação",
+    "section": "Volatilidade estocástica e o modelo de Heston: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the conditional expected variance by solving the linear mean ODE of the CIR process",
-      "Explain the Feller boundary condition from the variance diffusion near zero",
-      "Write the two-dimensional Heston pricing PDE and describe Fourier inversion from the characteristic function"
+      "Deduzir a variância esperada condicional resolvendo a EDO linear da média do processo CIR",
+      "Explicar a condição de fronteira de Feller a partir da difusão da variância próxima de zero",
+      "Escrever a EDP de precificação bidimensional de Heston e descrever a inversão de Fourier a partir da função característica"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Stochastic volatility and the Heston model: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Volatilidade estocástica e o modelo de Heston: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the expected variance and Feller ratio for a given Heston parameter set",
-      "Compute the instantaneous covariance between stock returns and variance changes",
-      "Check the deterministic-variance and zero-correlation boundary cases and explain the smile sign"
+      "Calcular a variância esperada e a razão de Feller para um conjunto de parâmetros de Heston dado",
+      "Calcular a covariância instantânea entre os retornos da ação e as variações da variância",
+      "Verificar os casos-limite de variância determinística e correlação nula e explicar o sinal do sorriso"
     ]
   }
 ]

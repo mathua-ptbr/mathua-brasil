@@ -1,29 +1,29 @@
 [
   {
-    "label": "Variation of a functional",
-    "section": "Variation of a functional",
+    "label": "Variação de um funcional",
+    "section": "Variação de um funcional",
     "subgoals": [
-      "Write the governing relation for the first variation",
-      "Substitute the given values in the variation of a functional step",
-      "Simplify and state the variation of a functional result"
+      "Escrever a relação que governa a primeira variação",
+      "Substituir os valores dados na etapa de variação de um funcional",
+      "Simplificar e apresentar o resultado da variação de um funcional"
     ]
   },
   {
-    "label": "Stationary path",
-    "section": "Stationary path",
+    "label": "Caminho estacionário",
+    "section": "Caminho estacionário",
     "subgoals": [
-      "Write the governing relation for the first variation",
-      "Substitute the given values in the stationary path step",
-      "Simplify and state the stationary path result"
+      "Escrever a relação que governa a primeira variação",
+      "Substituir os valores dados na etapa do caminho estacionário",
+      "Simplificar e apresentar o resultado do caminho estacionário"
     ]
   },
   {
-    "label": "Boundary term",
-    "section": "Boundary term",
+    "label": "Termo de fronteira",
+    "section": "Termo de fronteira",
     "subgoals": [
-      "Write the governing relation for the first variation",
-      "Substitute the given values in the boundary term step",
-      "Simplify and state the boundary term result"
+      "Escrever a relação que governa a primeira variação",
+      "Substituir os valores dados na etapa do termo de fronteira",
+      "Simplificar e apresentar o resultado do termo de fronteira"
     ]
   }
 ]

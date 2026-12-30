@@ -1,21 +1,21 @@
-# The achromatic number
+# O número acromático
 
-The achromatic number is the largest number of colours in a proper colouring where every pair of colours appears on an edge.
+O número acromático é a maior quantidade de cores em uma coloração própria em que cada par de cores aparece em uma aresta.
 
-## Complete colourings
+## Colorações completas
 
-A complete colouring uses every pair of colour classes on at least one edge. The achromatic number \(\psi(G)\) is the maximum number of colours in a complete colouring.
+Uma coloração completa usa cada par de classes de cores em pelo menos uma aresta. O número acromático \(\psi(G)\) é o número máximo de cores em uma coloração completa.
 
-## The edge requirement
+## O requisito de arestas
 
-With \(k\) colour classes there are \(\binom{k}{2}\) pairs, and each pair needs a distinct edge. A complete colouring with \(k\) colours therefore needs at least \(\binom{k}{2}\) edges.
+Com \(k\) classes de cores há \(\binom{k}{2}\) pares, e cada par precisa de uma aresta distinta. Uma coloração completa com \(k\) cores, portanto, precisa de pelo menos \(\binom{k}{2}\) arestas.
 
-## Values
+## Valores
 
-The complete graph \(K_n\) has \(\psi=n\). A path on \(n\) vertices has \(\psi=\lfloor (n+1)/2\rfloor\), and a star has \(\psi=2\). A cycle on \(n\) vertices has \(\psi=\lfloor n/2\rfloor\) for \(n\ge 4\).
+O grafo completo \(K_n\) tem \(\psi=n\). Um caminho com \(n\) vértices tem \(\psi=\lfloor (n+1)/2\rfloor\), e uma estrela tem \(\psi=2\). Um ciclo com \(n\) vértices tem \(\psi=\lfloor n/2\rfloor\) para \(n\ge 4\).
 
-To check your understanding, colour properly, count the colour pairs and colour a complete graph.
+Para verificar sua compreensão, faça uma coloração própria, conte os pares de cores e colore um grafo completo.
 
-Complete colourings balance two demands, many classes and an edge for every pair of them.
+As colorações completas equilibram duas exigências: muitas classes e uma aresta para cada par delas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

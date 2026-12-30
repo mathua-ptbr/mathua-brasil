@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pole-zero cancellation and minimal order",
-    "section": "Pole-zero cancellation and minimal order",
+    "label": "Cancelamento de polos e zeros e ordem mínima",
+    "section": "Cancelamento de polos e zeros e ordem mínima",
     "subgoals": [
-      "Cancel common repeated factors and count remaining denominator degree",
-      "State that minimal order equals McMillan degree of transfer function",
-      "Distinguish cancelled factors from uncancelled poles"
+      "Cancelar fatores repetidos comuns e contar o grau restante do denominador",
+      "Afirmar que a ordem mínima é igual ao grau de McMillan da função de transferência",
+      "Distinguir fatores cancelados de polos não cancelados"
     ]
   },
   {
-    "label": "Kalman decomposition blocks",
-    "section": "Kalman decomposition blocks",
+    "label": "Blocos da decomposição de Kalman",
+    "section": "Blocos da decomposição de Kalman",
     "subgoals": [
-      "Name the four controllability-observability subspaces",
-      "Compute unobservable subspace dimension n minus rank of O",
-      "Explain why only controllable and observable blocks appear in the transfer function"
+      "Nomear os quatro subespaços de controlabilidade-observabilidade",
+      "Calcular a dimensão do subespaço não observável n menos o posto de O",
+      "Explicar por que apenas os blocos controlável e observável aparecem na função de transferência"
     ]
   },
   {
-    "label": "Diagonal modes and hidden states",
-    "section": "Diagonal modes and hidden states",
+    "label": "Modos diagonais e estados ocultos",
+    "section": "Modos diagonais e estados ocultos",
     "subgoals": [
-      "Count modes with both b_i and c_i nonzero in diagonal realization",
-      "Identify a hidden mode when either coupling entry is zero",
-      "Relate nonzero residue b_i c_i to visible transfer-function pole"
+      "Contar os modos com b_i e c_i ambos não nulos na realização diagonal",
+      "Identificar um modo oculto quando uma das entradas de acoplamento é zero",
+      "Relacionar o resíduo não nulo b_i c_i ao polo visível da função de transferência"
     ]
   }
 ]

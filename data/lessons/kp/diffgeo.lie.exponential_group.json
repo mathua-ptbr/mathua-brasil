@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Exponential map of a Lie group using one-parameter subgroups, matrix exponential and non-surjectivity",
-      "Identify the ambient space, dimension and edge conditions in one-parameter subgroups, matrix exponential and non-surjectivity",
-      "Distinguish the intrinsic notion in Exponential map of a Lie group from a coordinate description"
+      "Enunciar a definição de aplicação exponencial de um grupo de Lie usando subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade",
+      "Distinguir a noção intrínseca em aplicação exponencial de um grupo de Lie de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Exponential map of a Lie group with every hypothesis on one-parameter subgroups, matrix exponential and non-surjectivity",
-      "Reconstruct the proof step for one-parameter subgroups, matrix exponential and non-surjectivity in Exponential map of a Lie group",
-      "Locate where each hypothesis on one-parameter subgroups, matrix exponential and non-surjectivity is used in the proof"
+      "Enunciar o teorema para aplicação exponencial de um grupo de Lie com todas as hipóteses sobre subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade",
+      "Reconstruir o passo da demonstração para subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade em aplicação exponencial de um grupo de Lie",
+      "Localizar onde cada hipótese sobre subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Exponential map of a Lie group step by step",
-      "Test a limiting case or counterexample for one-parameter subgroups, matrix exponential and non-surjectivity",
-      "Correct the misconception about one-parameter subgroups, matrix exponential and non-surjectivity with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para aplicação exponencial de um grupo de Lie passo a passo",
+      "Testar um caso limite ou contraexemplo para subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade",
+      "Corrigir o equívoco sobre subgrupos a um parâmetro, exponencial de matrizes e não sobrejetividade com condições explícitas"
     ]
   }
 ]

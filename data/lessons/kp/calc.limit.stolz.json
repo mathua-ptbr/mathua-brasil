@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ratio",
-    "section": "The ratio",
+    "label": "A razão",
+    "section": "A razão",
     "subgoals": [
-      "Form consecutive differences",
-      "Divide the differences",
-      "Take the limit"
+      "Formar as diferenças consecutivas",
+      "Dividir as diferenças",
+      "Calcular o limite"
     ]
   },
   {
-    "label": "The exponent",
-    "section": "The exponent",
+    "label": "O expoente",
+    "section": "O expoente",
     "subgoals": [
-      "Compare the powers",
-      "Read the leading exponent",
-      "Add one for the numerator"
+      "Comparar as potências",
+      "Identificar o expoente dominante",
+      "Somar um para o numerador"
     ]
   },
   {
-    "label": "The geometric case",
-    "section": "The geometric case",
+    "label": "O caso geométrico",
+    "section": "O caso geométrico",
     "subgoals": [
-      "Divide the bases",
-      "Check the ordering",
-      "Read the limit"
+      "Dividir as bases",
+      "Verificar a ordenação",
+      "Identificar o limite"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# The wedge product
+# O produto wedge
 
-The wedge product multiplies differential forms. It is bilinear and alternating, so a repeated direction vanishes and reversing the order changes the sign.
+O produto wedge multiplica formas diferenciais. Ele é bilinear e alternado, de modo que uma direção repetida se anula e inverter a ordem muda o sinal.
 
-## The wedge of two one-forms
+## O wedge de duas 1-formas
 
-For one-forms a dx plus b dy and c dx plus d dy, the wedge product expands by distributivity. The dx wedge dx and dy wedge dy terms vanish because the product is alternating. The surviving coefficient of dx wedge dy is a d minus b c, the determinant of the coefficient matrix.
+Para as 1-formas a dx mais b dy e c dx mais d dy, o produto wedge se expande pela distributividade. Os termos dx wedge dx e dy wedge dy se anulam porque o produto é alternado. O coeficiente sobrevivente de dx wedge dy é a d menos b c, o determinante da matriz de coeficientes.
 
-## Order reversal
+## Inversão de ordem
 
-The alternating rule says dy wedge dx equals negative dx wedge dy. Reversing the order of two one-forms therefore changes the sign of every coefficient. The magnitude stays the same, but the oriented result does not.
+A regra de alternância diz que dy wedge dx é igual a menos dx wedge dy. Inverter a ordem de duas 1-formas, portanto, muda o sinal de cada coeficiente. O módulo permanece o mesmo, mas o resultado orientado não.
 
-## Wedge products in three dimensions
+## Produtos wedge em três dimensões
 
-In R3, a one-form has dx, dy and dz coefficients. The wedge of two one-forms has three independent coefficients, one for each coordinate plane. The dy wedge dz coefficient is b r minus c q. It is the same determinant pattern as a cross product.
+Em R3, uma 1-forma tem coeficientes dx, dy e dz. O wedge de duas 1-formas tem três coeficientes independentes, um para cada plano coordenado. O coeficiente de dy wedge dz é b r menos c q. É o mesmo padrão de determinante de um produto vetorial.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

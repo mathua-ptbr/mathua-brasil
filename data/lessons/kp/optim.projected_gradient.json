@@ -1,29 +1,29 @@
 [
   {
-    "label": "Project onto the set",
-    "section": "Projecting a point",
+    "label": "Projetar sobre o conjunto",
+    "section": "Projetando um ponto",
     "subgoals": [
-      "clamp each coordinate for a box",
-      "scale back for a ball",
-      "subtract the violation for a half-space"
+      "limitar cada coordenada para uma caixa",
+      "reescalar para uma bola",
+      "subtrair a violação para um semiespaço"
     ]
   },
   {
-    "label": "Take a projected step",
-    "section": "Taking a projected step",
+    "label": "Dar um passo projetado",
+    "section": "Dando um passo projetado",
     "subgoals": [
-      "compute the gradient step",
-      "project the result",
-      "keep the step size small enough"
+      "calcular o passo do gradiente",
+      "projetar o resultado",
+      "manter o tamanho do passo suficientemente pequeno"
     ]
   },
   {
-    "label": "Test bound optimality",
-    "section": "Testing a bound constraint",
+    "label": "Testar a otimalidade nos limites",
+    "section": "Testando uma restrição de limite",
     "subgoals": [
-      "check the derivative sign at each bound",
-      "require zero in the interior",
-      "read the box KKT conditions"
+      "verificar o sinal da derivada em cada limite",
+      "exigir zero no interior",
+      "ler as condições KKT da caixa"
     ]
   }
 ]

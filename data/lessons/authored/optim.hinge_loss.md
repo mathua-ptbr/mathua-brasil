@@ -1,21 +1,21 @@
-# The hinge loss
+# A perda hinge
 
-The hinge loss penalises a margin that is too small and is zero once the margin is wide enough. It is the loss behind the support vector machine.
+A perda hinge penaliza uma margem pequena demais e é zero quando a margem é suficientemente ampla. É a perda por trás da máquina de vetores de suporte.
 
-## The margin
+## A margem
 
-The margin is the signed distance of a point from the decision boundary. A correct classification with a comfortable margin has a large positive margin.
+A margem é a distância com sinal de um ponto até a fronteira de decisão. Uma classificação correta com uma margem confortável tem uma margem positiva grande.
 
-## The loss value
+## O valor da perda
 
-The loss is the positive part of one minus the margin. A margin of at least one costs nothing and a margin below one costs the shortfall.
+A perda é a parte positiva de um menos a margem. Uma margem de pelo menos um não custa nada e uma margem abaixo de um custa o déficit.
 
-## The subgradient
+## O subgradiente
 
-The slope is negative one while the margin is below one and zero above it. At the kink the subdifferential is the interval between them.
+A inclinação é menos um enquanto a margem está abaixo de um e zero acima disso. No ponto anguloso, o subdiferencial é o intervalo entre eles.
 
-To check your understanding, take the signed distance, subtract the margin from one and compare the margin with one.
+Para verificar seu entendimento, tome a distância com sinal, subtraia a margem de um e compare a margem com um.
 
-The zero region is what makes the solution sparse in the support vectors. Points already classified well stop pulling on the boundary.
+A região nula é o que torna a solução esparsa nos vetores de suporte. Pontos já bem classificados deixam de puxar a fronteira.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

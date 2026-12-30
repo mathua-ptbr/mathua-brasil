@@ -1,29 +1,29 @@
 [
   {
-    "label": "Integrating Factor Method",
-    "section": "Integrating Factor Method",
+    "label": "Método do fator integrante",
+    "section": "Método do Fator Integrante",
     "subgoals": [
-      "Put the ODE in dy/dx + P(x)y = Q(x) form",
-      "Build mu = e^{int P dx}",
-      "Collapse to d(mu y)/dx and integrate"
+      "Colocar a EDO na forma dy/dx + P(x)y = Q(x)",
+      "Construir mu = e^{int P dx}",
+      "Reduzir a d(mu y)/dx e integrar"
     ]
   },
   {
-    "label": "Worked linear solve",
-    "section": "Integrating Factor Method",
+    "label": "Resolução linear passo a passo",
+    "section": "Método do Fator Integrante",
     "subgoals": [
-      "Read P = 2 for mu = e^{2x}",
-      "Multiply through to d(e^{2x} y)/dx = 6e^{3x}",
-      "Integrate to y = 2e^x + Ce^{-2x}"
+      "Identificar P = 2 para mu = e^{2x}",
+      "Multiplicar tudo para obter d(e^{2x} y)/dx = 6e^{3x}",
+      "Integrar para obter y = 2e^x + Ce^{-2x}"
     ]
   },
   {
-    "label": "Initial value version",
-    "section": "Integrating Factor Method",
+    "label": "Versão com valor inicial",
+    "section": "Método do Fator Integrante",
     "subgoals": [
-      "Solve generally with mu = e^{3x}",
-      "Apply y(0) = 1 to fix C",
-      "Check the solution satisfies the ODE"
+      "Resolver na forma geral com mu = e^{3x}",
+      "Aplicar y(0) = 1 para determinar C",
+      "Verificar que a solução satisfaz a EDO"
     ]
   }
 ]

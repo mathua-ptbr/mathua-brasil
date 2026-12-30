@@ -1,29 +1,29 @@
 [
   {
-    "label": "Approximating a derivative with two evaluations",
-    "section": "Approximating a derivative with two evaluations",
+    "label": "Aproximando uma derivada com duas avaliações",
+    "section": "Aproximar uma derivada com duas avaliações",
     "subgoals": [
-      "Choose forward, backward or central",
-      "State the step h",
-      "Form the secant slope"
+      "Escolher entre avançada, atrasada ou central",
+      "Indicar o passo h",
+      "Formar a inclinação da secante"
     ]
   },
   {
-    "label": "Worked: forward, backward and central",
-    "section": "Worked: forward, backward and central",
+    "label": "Resolvido: avançada, atrasada e central",
+    "section": "Resolvido: avançada, atrasada e central",
     "subgoals": [
-      "Compute 6.1 forward",
-      "Compute 5.9 backward",
-      "Average for 6 central"
+      "Calcular 6,1 pela avançada",
+      "Calcular 5,9 pela atrasada",
+      "Fazer a média para 6 pela central"
     ]
   },
   {
-    "label": "Error and step size",
-    "section": "Error and step size",
+    "label": "Erro e tamanho do passo",
+    "section": "Erro e tamanho do passo",
     "subgoals": [
-      "Compare order h with order h^2",
-      "Halve the error by halving h",
-      "Avoid catastrophic cancellation"
+      "Comparar ordem h com ordem h^2",
+      "Reduzir o erro à metade dividindo h por dois",
+      "Evitar cancelamento catastrófico"
     ]
   }
 ]

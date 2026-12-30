@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Contrast Riemann sums vs Darboux bounds",
-      "Preview U-L to 0 as the test",
-      "Flag Dirichlet as non-integrable"
+      "Contrastar somas de Riemann com cotas de Darboux",
+      "Antecipar U-L tendendo a 0 como o teste",
+      "Sinalizar Dirichlet como não integrável"
     ]
   },
   {
-    "label": "Partitions, upper sums, lower sums",
-    "section": "Partitions, upper sums, lower sums",
+    "label": "Partições, somas superiores, somas inferiores",
+    "section": "Partições, somas superiores, somas inferiores",
     "subgoals": [
-      "Partition [a,b] and compute sup/inf per cell",
-      "Form upper U and lower L sums",
-      "Refine until U-L < eps"
+      "Particionar [a,b] e calcular supremo/ínfimo por célula",
+      "Formar as somas superior U e inferior L",
+      "Refinar até U-L < eps"
     ]
   },
   {
-    "label": "The Darboux criterion",
-    "section": "The Darboux criterion",
+    "label": "O critério de Darboux",
+    "section": "O critério de Darboux",
     "subgoals": [
-      "Test U(P)-L(P) to 0 under refinement",
-      "Certify continuous functions integrable",
-      "Reject unbounded functions outright"
+      "Testar U(P)-L(P) tendendo a 0 sob refinamento",
+      "Certificar funções contínuas como integráveis",
+      "Rejeitar funções ilimitadas de imediato"
     ]
   }
 ]

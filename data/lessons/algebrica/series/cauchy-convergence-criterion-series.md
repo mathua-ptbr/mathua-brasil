@@ -1,124 +1,124 @@
-> Content sourced from [Algebrica](https://algebrica.org/cauchy-convergence-criterion-series/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/cauchy-convergence-criterion-series/), CC BY-NC 4.0
 
-# Cauchy's Convergence Criterion
+# Critério de convergência de Cauchy
 
-## Introduction
+## Introdução
 
-**Cauchy’s criterion** is a useful tool for proving that a [series](<../series>) converges without needing to know its sum. Rather than computing the exact value of the series, the criterion checks whether the partial sums eventually become arbitrarily close to one another. If this condition holds, we can conclude that the series converges even if the actual [limit](<../limits>) remains unknown.
+O **critério de Cauchy** é uma ferramenta útil para provar que uma [série](<../series>) converge sem precisar conhecer sua soma. Em vez de calcular o valor exato da série, o critério verifica se as somas parciais acabam se tornando arbitrariamente próximas umas das outras. Se essa condição for satisfeita, podemos concluir que a série converge mesmo que o [limite](<../limits>) propriamente dito permaneça desconhecido.
 
-This criterion relies on the [Cauchy convergence criterion](<../cauchy-sequence/>) for [sequences](<../sequences>), which states that a sequence \( a_n \) is convergent if and only if:
+Esse critério se baseia no [critério de convergência de Cauchy](<../cauchy-sequence/>) para [sequências](<../sequences>), que afirma que uma sequência \( a_n \) é convergente se e somente se:
 
 \[\forall \, \varepsilon > 0 \ \exists \, \nu \in \mathbb{N} \, : \, |a_n - a_m| < \varepsilon \quad \forall\, n, m > \nu \]
 
-##### A nice aspect of Cauchy’s approach is that it lets us understand a series by looking only at how its partial sums behave, without chasing the actual value they might approach. This perspective is especially helpful in proofs, where what matters is the structure of the argument rather than the final numerical outcome.
+##### Um aspecto interessante da abordagem de Cauchy é que ela nos permite compreender uma série observando apenas como suas somas parciais se comportam, sem perseguir o valor real para o qual elas poderiam tender. Essa perspectiva é especialmente útil em demonstrações, nas quais o que importa é a estrutura do argumento e não o resultado numérico final.
 
-## Cauchy’s convergence criterion
+## Critério de convergência de Cauchy
 
-Let \( \sum_{k=1}^{\infty} a_k \) be a series. According to Cauchy’s criterion, the series is convergent if and only if the following condition holds:
+Seja \( \sum_{k=1}^{\infty} a_k \) uma série. Segundo o critério de Cauchy, a série é convergente se e somente se a seguinte condição for satisfeita:
 
 \[\forall \, \varepsilon > 0 \ \exists \, \nu \in \mathbb{N}\, : \ \left| \sum_{k=\nu+1}^{\nu+p} a_k \right| < \varepsilon \quad \forall \, p \in \mathbb{N} \]
 
-In simple words, the sum of any tail of the series, starting from some sufficiently large index, must be arbitrarily small. This ensures that the partial sums become closer and closer, which implies convergence.
+Em palavras simples, a soma de qualquer cauda da série, a partir de algum índice suficientemente grande, deve ser arbitrariamente pequena. Isso garante que as somas parciais se tornem cada vez mais próximas, o que implica a convergência.
 
 
-To prove this, we apply the Cauchy convergence criterion for sequences to the given series.
+Para provar isso, aplicamos o critério de convergência de Cauchy para sequências à série dada.
 
-  * Recall that a series \( \sum a_k \) converges if and only if the sequence of its partial sums \( s_n = \sum_{k=1}^{n} a_k \) converges.
-  * Therefore, the series converges if and only if the sequence \( (s_n) \) is a Cauchy sequence.
+  * Lembre-se de que uma série \( \sum a_k \) converge se e somente se a sequência de suas somas parciais \( s_n = \sum_{k=1}^{n} a_k \) converge.
+  * Portanto, a série converge se e somente se a sequência \( (s_n) \) é uma sequência de Cauchy.
 
 
-In the case of a series, the difference between two partial sums can be written as:
+No caso de uma série, a diferença entre duas somas parciais pode ser escrita como:
 
 \[s_{n+p} - s_n = \sum_{k=n+1}^{n+p} a_k \]
 
-Taking the absolute value, we get:
+Tomando o valor absoluto, obtemos:
 
 \[|s_{n+p} - s_n| = \left| \sum_{k=n+1}^{n+p} a_k \right| \]
 
-In simpler terms, the Cauchy criterion for sequences requires that:
+Em termos mais simples, o critério de Cauchy para sequências exige que:
 
 \[|s_{n+p} - s_n| < \varepsilon \]
 
-for all \( p \in \mathbb{N} \), provided that \( n \) is large enough. In our case, the expression:
+para todo \( p \in \mathbb{N} \), desde que \( n \) seja suficientemente grande. No nosso caso, a expressão:
 
 \[\left| \sum_{k=n+1}^{n+p} a_k \right| \]
 
-represents a tail of the series. If this tail becomes small when \( n \) is large enough, then it behaves just like the \( \varepsilon \) in the Cauchy condition for sequences. In other words, the tail plays the role of the difference we want to make arbitrarily small. For this reason, the criterion is proven.
+representa uma cauda da série. Se essa cauda se torna pequena quando \( n \) é suficientemente grande, então ela se comporta exatamente como o \( \varepsilon \) na condição de Cauchy para sequências. Em outras palavras, a cauda desempenha o papel da diferença que queremos tornar arbitrariamente pequena. Por essa razão, o critério está provado.
 
-## Example 1
+## Exemplo 1
 
-Let’s use Cauchy’s criterion to prove that the [geometric series](<../geometric-series/>):
+Vamos usar o critério de Cauchy para provar que a [série geométrica](<../geometric-series/>):
 
 \[\sum_{k=0}^{\infty} x^k \]
 
-converges when \( |x| < 1 \). We consider the tail of the series starting from index \( n+1 \):
+converge quando \( |x| < 1 \). Consideramos a cauda da série a partir do índice \( n+1 \):
 
 \[\left| \sum_{k=n+1}^{n+p} x^k \right| = \left| x^{n+1} + x^{n+2} + \dots + x^{n+p} \right| \]
 
-This is a finite geometric sum, which we can compute explicitly:
+Esta é uma soma geométrica finita, que podemos calcular explicitamente:
 
 \[\left| \sum_{k=n+1}^{n+p} x^k \right| = \left| x^{n+1} \cdot \frac{1 - x^p}{1 - x} \right| = \frac{|x|^{n+1} \cdot |1 - x^p|}{|1 - x|} \]
 
-Since \( |x| < 1 \), we have \( |x|^{n+1} \to 0 \) as \( n \to \infty \), and the other factors remain bounded. Therefore, for any \( \varepsilon > 0 \), we can find \( n \) large enough so that the entire expression is less than \( \varepsilon .\)
+Como \( |x| < 1 \), temos \( |x|^{n+1} \to 0 \) quando \( n \to \infty \), e os outros fatores permanecem limitados. Portanto, para qualquer \( \varepsilon > 0 \), podemos encontrar \( n \) suficientemente grande para que toda a expressão seja menor que \( \varepsilon .\)
 
-##### This works precisely because \( x^k \) is the general term of a [geometric sequence](<../geometric-sequence/>).
+##### Isso funciona precisamente porque \( x^k \) é o termo geral de uma [progressão geométrica](<../geometric-sequence/>).
 
-This shows that the tail becomes arbitrarily small, which satisfies Cauchy’s criterion.
+Isso mostra que a cauda se torna arbitrariamente pequena, o que satisfaz o critério de Cauchy.
 
-## Example 2
+## Exemplo 2
 
-Let’s now prove that the geometric series:
+Vamos agora provar que a série geométrica:
 
 \[\sum_{k=0}^{\infty} x^k \]
 
-converges for a specific value, for example \( x = 0.5 \). Since \( |x| < 1 \), we expect the series to converge. To apply Cauchy’s convergence criterion, we examine the size of the tail:
+converge para um valor específico, por exemplo \( x = 0,5 \). Como \( |x| < 1 \), esperamos que a série convirja. Para aplicar o critério de convergência de Cauchy, examinamos o tamanho da cauda:
 
 \[\left| \sum_{k=n+1}^{n+p} x^k \right| \]
 
 
-We can evaluate the sum using the formula:
+Podemos calcular a soma usando a fórmula:
 
 \[\sum_{k=n+1}^{n+p} x^k = x^{n+1} \cdot \frac{1 - x^p}{1 - x} \]
 
-Taking the absolute value gives:
+Tomando o valor absoluto, obtemos:
 
-\[\left| \sum_{k=n+1}^{n+p} x^k \right| = \frac{(0.5)^{n+1} \cdot |1 - (0.5)^p|}{|1 - 0.5|} = 2 \cdot (0.5)^{n+1} \cdot |1 - (0.5)^p| \]
-
-
-Now note:
-
-  * \( (0.5)^{n+1} \to 0 \) as \( n \to \infty \)
-  * \( |1 - (0.5)^p| \leq 1 \) for all \( p \in \mathbb{N} \)
+\[\left| \sum_{k=n+1}^{n+p} x^k \right| = \frac{(0,5)^{n+1} \cdot |1 - (0,5)^p|}{|1 - 0,5|} = 2 \cdot (0,5)^{n+1} \cdot |1 - (0,5)^p| \]
 
 
-Therefore:
+Agora observe:
 
-\[\left| \sum_{k=n+1}^{n+p} x^k \right| \leq 2 \cdot (0.5)^{n+1} \]
-
-
-Since the right-hand side tends to zero as \( n \to \infty \), for any \( \varepsilon > 0 \), we can find \( n \) large enough so that:
-
-\[\left| \sum_{k=n+1}^{n+p} x^k \right| < \varepsilon \quad \text{for all } p \in \mathbb{N} \]
+  * \( (0,5)^{n+1} \to 0 \) quando \( n \to \infty \)
+  * \( |1 - (0,5)^p| \leq 1 \) para todo \( p \in \mathbb{N} \)
 
 
-This behavior is illustrated in the following plot, which shows how the partial sums \( s_n \) rapidly approach the exact value of the series, which is 2 when \( x = 0.5 \).
+Portanto:
+
+\[\left| \sum_{k=n+1}^{n+p} x^k \right| \leq 2 \cdot (0,5)^{n+1} \]
+
+
+Como o lado direito tende a zero quando \( n \to \infty \), para qualquer \( \varepsilon > 0 \), podemos encontrar \( n \) suficientemente grande para que:
+
+\[\left| \sum_{k=n+1}^{n+p} x^k \right| < \varepsilon \quad \text{para todo } p \in \mathbb{N} \]
+
+
+Esse comportamento é ilustrado no gráfico a seguir, que mostra como as somas parciais \( s_n \) se aproximam rapidamente do valor exato da série, que é 2 quando \( x = 0,5 \).
 
 ![](/diagrams/algebrica/series-cauchy-1.png)
 
-This satisfies Cauchy’s convergence criterion. So the series converges for \( x = 0.5 \).
+Isso satisfaz o critério de convergência de Cauchy. Logo, a série converge para \( x = 0,5 \).
 
-## Glossary
+## Glossário
 
-  * Cauchy’s criterion: a mathematical test used to determine the convergence of sequences and series without necessarily finding the limit or sum.
+  * Critério de Cauchy: um teste matemático usado para determinar a convergência de sequências e séries sem necessariamente encontrar o limite ou a soma.
 
-  * Convergent Series: A series whose sequence of partial sums approaches a finite limit.
+  * Série convergente: uma série cuja sequência de somas parciais se aproxima de um limite finito.
 
-  * Partial sums \( s_n \): the sum of the first \( n \) terms of a series, \( s_n = \sum_{k=1}^{n} a_k \).
+  * Somas parciais \( s_n \): a soma dos primeiros \( n \) termos de uma série, \( s_n = \sum_{k=1}^{n} a_k \).
 
-  * Cauchy sequence: a sequence in which the terms become arbitrarily close to each other as the sequence progresses.
+  * Sequência de Cauchy: uma sequência na qual os termos se tornam arbitrariamente próximos uns dos outros à medida que a sequência avança.
 
-  * Epsilon \( \varepsilon \): a small positive number, typically used in definitions of limits and continuity to represent an arbitrarily small distance.
+  * Épsilon \( \varepsilon \): um número positivo pequeno, tipicamente usado em definições de limites e continuidade para representar uma distância arbitrariamente pequena.
 
-  * Nu \( \nu \): an index (usually an [integer](<../integers/>)) that is sufficiently large to satisfy a given condition in a convergence definition.
+  * Nu \( \nu \): um índice (geralmente um [número inteiro](<../integers/>)) suficientemente grande para satisfazer uma dada condição em uma definição de convergência.
 
-  * Tail of a series: the sum of the terms of a series starting from a specific index, often represented as \( \sum_{k=\nu+1}^{\infty} a_k \) or, in the context of the criterion, a finite portion of the tail \( \sum_{k=\nu+1}^{\nu+p} a_k \).
+  * Cauda de uma série: a soma dos termos de uma série a partir de um índice específico, frequentemente representada como \( \sum_{k=\nu+1}^{\infty} a_k \) ou, no contexto do critério, uma porção finita da cauda \( \sum_{k=\nu+1}^{\nu+p} a_k \).

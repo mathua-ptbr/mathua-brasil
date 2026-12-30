@@ -1,29 +1,29 @@
 [
   {
-    "label": "Combining the fractions",
-    "section": "Combining the fractions",
+    "label": "Combinando as frações",
+    "section": "Combinando as frações",
     "subgoals": [
-      "Find a common denominator",
-      "Combine into one quotient",
-      "Multiply by the reciprocal"
+      "Encontrar um denominador comum",
+      "Combinar em um único quociente",
+      "Multiplicar pelo inverso"
     ]
   },
   {
-    "label": "Cancelling the zero",
-    "section": "Cancelling the zero",
+    "label": "Cancelando o zero",
+    "section": "Cancelando o zero",
     "subgoals": [
-      "Identify the cancelling factor",
-      "Simplify before substituting",
-      "Explain the original indeterminacy"
+      "Identificar o fator que cancela",
+      "Simplificar antes de substituir",
+      "Explicar a indeterminação original"
     ]
   },
   {
-    "label": "The limiting value",
-    "section": "The limiting value",
+    "label": "O valor limite",
+    "section": "O valor do limite",
     "subgoals": [
-      "Compute the limit",
-      "Check the sign",
-      "Interpret the magnitude"
+      "Calcular o limite",
+      "Verificar o sinal",
+      "Interpretar a magnitude"
     ]
   }
 ]

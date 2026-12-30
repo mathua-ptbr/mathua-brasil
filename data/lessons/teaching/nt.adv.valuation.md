@@ -1,13 +1,13 @@
-# p-adic Valuations
+# Valorações p-ádicas
 
-## The p-adic Valuation
+## A Valoração p-ádica
 
-The p-adic valuation of an integer is the exponent of the prime p in its factorisation. It measures how divisible the integer is by p, and it turns multiplicative questions into additive ones. The valuation of a product is the sum of the valuations, and the valuation of a power is the exponent times the valuation.
+A valoração p-ádica de um número inteiro é o expoente do primo p em sua fatoração. Ela mede o quão divisível o número inteiro é por p, e transforma questões multiplicativas em aditivas. A valoração de um produto é a soma das valorações, e a valoração de uma potência é o expoente vezes a valoração.
 
-## Valuations of Factorials
+## Valorações de Fatoriais
 
-Valuations of factorials are computed by Legendre's formula. Count the multiples of p, then the multiples of p squared, then the multiples of p cubed, and add the quotients. The sum is finite because the powers eventually exceed the factorial argument, and it gives the exponent of p in n factorial.
+As valorações de fatoriais são calculadas pela fórmula de Legendre. Conte os múltiplos de p, depois os múltiplos de p ao quadrado, depois os múltiplos de p ao cubo, e some os quocientes. A soma é finita porque as potências eventualmente ultrapassam o argumento do fatorial, e ela fornece o expoente de p em n fatorial.
 
-## Valuations in Products
+## Valorações em Produtos
 
-Valuations also control binomial coefficients and divisibility of products. The valuation of a quotient is the difference of the valuations, provided the denominator divides the numerator. This additive bookkeeping is the reason p-adic methods can replace ordinary size estimates in many divisibility arguments.
+As valorações também controlam coeficientes binomiais e a divisibilidade de produtos. A valoração de um quociente é a diferença das valorações, desde que o denominador divida o numerador. Essa contabilidade aditiva é a razão pela qual os métodos p-ádicos podem substituir estimativas comuns de tamanho em muitos argumentos de divisibilidade.

@@ -1,21 +1,21 @@
-# The Frobenius coin problem
+# O problema das moedas de Frobenius
 
-The Frobenius coin problem asks for the largest amount that cannot be formed from given coin denominations. For two coprime coins there is a closed formula.
+O problema das moedas de Frobenius pergunta qual é o maior valor que não pode ser formado a partir de determinadas denominações de moedas. Para duas moedas coprimas, existe uma fórmula fechada.
 
-## Two coins
+## Duas moedas
 
-With coprime denominations a and b, the largest unrepresentable amount is a b minus a minus b. Every larger amount is representable.
+Com denominações coprimas a e b, o maior valor não representável é a b menos a menos b. Todo valor maior é representável.
 
-## The count
+## A contagem
 
-The number of unrepresentable amounts is a minus one times b minus one divided by two. The formula counts the holes in the numerical semigroup.
+O número de valores não representáveis é a menos um vezes b menos um dividido por dois. A fórmula conta as lacunas no semigrupo numérico.
 
-## More coins
+## Mais moedas
 
-With three or more denominations no closed formula is known in general. The problem becomes a computation in a numerical semigroup.
+Com três ou mais denominações, nenhuma fórmula fechada é conhecida em geral. O problema se torna uma computação em um semigrupo numérico.
 
-To check your understanding, multiply the coins, subtract one from each and compare with two coins.
+Para verificar seu entendimento, multiplique as moedas, subtraia um de cada e compare com duas moedas.
 
-Two coprime coins produce a finite gap set with an exact size, and the largest gap is the most useful single number in it.
+Duas moedas coprimas produzem um conjunto finito de lacunas com tamanho exato, e a maior lacuna é o número único mais útil dele.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

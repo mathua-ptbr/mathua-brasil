@@ -1,15 +1,15 @@
-# Fourier Coefficients
+# Coeficientes de Fourier
 
-**Fourier coefficients:** the numbers that weight the sine and cosine terms in a periodic function's series, computed as integrals of the function against each basis function.
+**Coeficientes de Fourier:** os números que ponderam os termos em seno e cosseno na série de uma função periódica, calculados como integrais da função contra cada função da base.
 
-## The coefficients as projections
+## Os coeficientes como projeções
 
-A periodic function is written as a sum of sines and cosines, and the coefficient of each basis function is the integral of the function against that basis function over a full period, divided by the integral of the basis function squared. The division makes the coefficients the coordinates of the function in an orthogonal basis, exactly as a vector's coordinates are its dot products with the basis vectors. The sines and cosines are orthogonal over the period, so each coefficient is computed independently of the others.
+Uma função periódica é escrita como uma soma de senos e cossenos, e o coeficiente de cada função da base é a integral da função contra essa função da base ao longo de um período completo, dividida pela integral da função da base ao quadrado. A divisão faz com que os coeficientes sejam as coordenadas da função em uma base ortogonal, exatamente como as coordenadas de um vetor são seus produtos escalares com os vetores da base. Os senos e cossenos são ortogonais ao longo do período, de modo que cada coeficiente é calculado independentemente dos demais.
 
-## Even and odd functions
+## Funções pares e ímpares
 
-If the function is odd, the cosine coefficients vanish because the product of an odd and an even function is odd and integrates to zero over a symmetric period, and only the sine terms remain. If the function is even, the sine coefficients vanish instead. The function equal to its own input on a symmetric interval is odd, so its series has only sine terms, and its n-th sine coefficient is a simple alternating multiple of the reciprocal of the index. This parity shortcut removes half the integrals before any work is done.
+Se a função é ímpar, os coeficientes dos cossenos se anulam, porque o produto de uma função ímpar por uma função par é ímpar e integra a zero ao longo de um período simétrico, restando apenas os termos em seno. Se a função é par, os coeficientes dos senos se anulam. A função igual ao seu próprio argumento em um intervalo simétrico é ímpar, então sua série tem apenas termos em seno, e seu n-ésimo coeficiente do seno é um múltiplo alternado simples do inverso do índice. Esse atalho de paridade elimina metade das integrais antes de qualquer trabalho ser feito.
 
-## Convergence and the series
+## Convergência e a série
 
-Under mild conditions the Fourier series converges to the function at points of continuity and to the average of the one-sided limits at a jump. The coefficients tend to zero, because a bounded function times a bounded oscillating basis integrates to something small. Squaring the coefficients and summing recovers the mean square of the function, by Parseval's identity, which is the energy statement of the series. The series is the standard way to solve heat and wave problems with periodic data.
+Sob condições brandas, a série de Fourier converge para a função nos pontos de continuidade e para a média dos limites laterais em um salto. Os coeficientes tendem a zero, porque uma função limitada multiplicada por uma função da base oscilante e limitada integra a algo pequeno. Elevar os coeficientes ao quadrado e somar recupera o valor médio quadrático da função, pela identidade de Parseval, que é o enunciado de energia da série. A série é a maneira padrão de resolver problemas de calor e de onda com dados periódicos.

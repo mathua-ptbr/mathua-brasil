@@ -1,29 +1,29 @@
 [
   {
-    "label": "The level graph",
-    "section": "The level graph",
+    "label": "O grafo de níveis",
+    "section": "O grafo de níveis",
     "subgoals": [
-      "Run breadth-first search",
-      "Keep advancing edges",
-      "Push a blocking flow"
+      "Executar a busca em largura",
+      "Manter as arestas de avanço",
+      "Empurrar um fluxo bloqueante"
     ]
   },
   {
-    "label": "The phase count",
-    "section": "The phase count",
+    "label": "A contagem de fases",
+    "section": "A contagem de fases",
     "subgoals": [
-      "See the distance grow",
-      "Bound the phases",
-      "Apply the unit-capacity improvement"
+      "Observar a distância crescer",
+      "Limitar o número de fases",
+      "Aplicar a melhoria para capacidade unitária"
     ]
   },
   {
-    "label": "The running time",
-    "section": "The running time",
+    "label": "O tempo de execução",
+    "section": "O tempo de execução",
     "subgoals": [
-      "Multiply phase cost by phases",
-      "State the general bound",
-      "State the unit-capacity bound"
+      "Multiplicar o custo da fase pelo número de fases",
+      "Enunciar o limite geral",
+      "Enunciar o limite para capacidade unitária"
     ]
   }
 ]

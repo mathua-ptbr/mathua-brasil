@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mean free path from kinetic theory",
-    "section": "Mean free path from kinetic theory",
+    "label": "Livre caminho médio a partir da teoria cinética",
+    "section": "Livre caminho médio a partir da teoria cinética",
     "subgoals": [
-      "Compute the mean free path from molecular diameter, temperature and pressure",
-      "Explain why mean free path is inversely proportional to pressure",
-      "Check dilute-gas validity against the mean molecular spacing"
+      "Calcular o livre caminho médio a partir do diâmetro molecular, da temperatura e da pressão",
+      "Explicar por que o livre caminho médio é inversamente proporcional à pressão",
+      "Verificar a validade de gás rarefeito em relação ao espaçamento molecular médio"
     ]
   },
   {
-    "label": "Knudsen number regimes",
-    "section": "Knudsen number regimes",
+    "label": "Regimes do número de Knudsen",
+    "section": "Regimes do número de Knudsen",
     "subgoals": [
-      "Convert mean free path and body length to the same unit before forming Kn",
-      "Classify a flow as continuum, slip, transition or free molecular from Kn",
-      "Explain why micro-devices require lower pressure or larger Kn than full-scale bodies"
+      "Converter o livre caminho médio e o comprimento do corpo para a mesma unidade antes de formar Kn",
+      "Classificar um escoamento como contínuo, de deslizamento, de transição ou molecular livre a partir de Kn",
+      "Explicar por que microdispositivos exigem pressão mais baixa ou Kn maior do que corpos em escala real"
     ]
   },
   {
-    "label": "Continuum breakdown pressure",
-    "section": "Continuum breakdown pressure",
+    "label": "Pressão de ruptura do contínuo",
+    "section": "Pressão de ruptura do contínuo",
     "subgoals": [
-      "Solve the mean-free-path relation for pressure at a given Knudsen number",
-      "Compute the pressure where a gas reaches a specified continuum limit",
-      "State the assumptions of dilute-gas kinetic theory used in the inversion"
+      "Resolver a relação do livre caminho médio para a pressão em um dado número de Knudsen",
+      "Calcular a pressão na qual um gás atinge um limite de contínuo especificado",
+      "Enunciar as hipóteses da teoria cinética de gás rarefeito usadas na inversão"
     ]
   }
 ]

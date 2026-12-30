@@ -1,21 +1,21 @@
-# Hessenberg reduction
+# Redução de Hessenberg
 
-A Hessenberg reduction clears every entry below the first subdiagonal with similarity transformations. The spectrum does not change, and the QR algorithm becomes far cheaper.
+A redução de Hessenberg zera todas as entradas abaixo da primeira subdiagonal por meio de transformações de similaridade. O espectro não muda, e o algoritmo QR torna-se muito mais barato.
 
-## Similarity transformations
+## Transformações de similaridade
 
-Applying \(Q^{-1}AQ\) with an orthogonal \(Q\) preserves eigenvalues and symmetry. A single Householder reflector zeroes a whole column segment at once.
+Aplicar \(Q^{-1}AQ\) com um \(Q\) ortogonal preserva os autovalores e a simetria. Um único refletor de Householder zera todo um segmento de coluna de uma só vez.
 
-## The cost
+## O custo
 
-Direct reduction costs about \(\tfrac{10}{3}n^{3}\) operations, the same order as a dense LU factorisation. That cost is paid once, before any iteration begins.
+A redução direta custa cerca de \(\tfrac{10}{3}n^{3}\) operações, a mesma ordem de uma fatoração LU densa. Esse custo é pago uma única vez, antes de qualquer iteração começar.
 
-## Why Hessenberg
+## Por que Hessenberg
 
-Each QR step on a Hessenberg matrix costs \(O(n^{2})\), because only the first subdiagonal is nonzero. An unreduced matrix would cost \(O(n^{3})\) per step.
+Cada passo do QR em uma matriz de Hessenberg custa \(O(n^{2})\), porque apenas a primeira subdiagonal é não nula. Uma matriz não reduzida custaria \(O(n^{3})\) por passo.
 
-To check your understanding, apply a similarity transform, count the reduction flops and count the QR step cost.
+Para verificar seu entendimento, aplique uma transformação de similaridade, conte os flops da redução e conte o custo do passo do QR.
 
-The reduction changes the representation and never the eigenvalues.
+A redução altera a representação e nunca os autovalores.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não convergir, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

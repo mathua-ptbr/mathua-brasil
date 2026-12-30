@@ -1,15 +1,15 @@
-# Applications of the Mean Value Theorem
+# Aplicações do Teorema do Valor Médio
 
-**Mean value theorem:** a differentiable function on an interval reaches its average rate of change at some instant, so a global statement about change is witnessed by a local one.
+**Teorema do valor médio:** uma função diferenciável em um intervalo atinge sua taxa de variação média em algum instante, de modo que uma afirmação global sobre a variação é testemunhada por uma afirmação local.
 
-## Average and instantaneous rates
+## Taxas média e instantânea
 
-The mean value theorem compares the average rate over an interval with the instantaneous rate at some point inside it. The average rate of a trip is the total distance divided by the total time, and the theorem says the speedometer read exactly that value at some moment, assuming the position is a differentiable function of time. This is the physical content of the theorem: you cannot average faster than you ever went, and you cannot average slower, so the average itself is attained. The same comparison applies to any quantity whose rate is defined.
+O teorema do valor médio compara a taxa média em um intervalo com a taxa instantânea em algum ponto dentro dele. A taxa média de uma viagem é a distância total dividida pelo tempo total, e o teorema diz que o velocímetro marcou exatamente esse valor em algum momento, supondo que a posição seja uma função diferenciável do tempo. Esse é o conteúdo físico do teorema: você não pode ter uma média maior do que a velocidade que atingiu em algum momento, nem uma média menor, de modo que a própria média é atingida. A mesma comparação se aplica a qualquer grandeza cuja taxa esteja definida.
 
-## Why the equality must occur
+## Por que a igualdade deve ocorrer
 
-If the instantaneous rate were always above the average, the total change would exceed the average times the length, which contradicts the definition of the average. The same argument rules out its being always below. So the rate crosses the average value, and by the intermediate value property of derivatives it equals it at some point. Rolle's theorem is the case where the average is zero and the endpoint values are equal, and the general theorem follows by subtracting the secant line, which is why the two are proved together.
+Se a taxa instantânea estivesse sempre acima da média, a variação total excederia a média multiplicada pelo comprimento do intervalo, o que contradiz a definição de média. O mesmo argumento descarta que ela esteja sempre abaixo. Assim, a taxa cruza o valor médio e, pela propriedade do valor intermediário das derivadas, iguala-o em algum ponto. O teorema de Rolle é o caso em que a média é zero e os valores nos extremos são iguais, e o teorema geral decorre ao subtrair a reta secante, razão pela qual os dois são demonstrados em conjunto.
 
-## Consequences for estimates
+## Consequências para estimativas
 
-The theorem bounds how much a function can change over an interval by the largest size of its derivative times the length of the interval. That bound is the basis of every error estimate that uses a derivative: the linear approximation, the trapezoid error, and the convergence of numerical methods. It also shows that a function whose derivative is zero on an interval is constant there, because any two values would have zero average rate and hence a zero derivative somewhere between them, which is the reasoning behind all integration constants.
+O teorema limita o quanto uma função pode variar em um intervalo pelo maior valor de sua derivada multiplicado pelo comprimento do intervalo. Essa cota é a base de toda estimativa de erro que usa uma derivada: a aproximação linear, o erro do trapézio e a convergência de métodos numéricos. Ele também mostra que uma função cuja derivada é zero em um intervalo é constante nesse intervalo, pois quaisquer dois valores teriam taxa média zero e, portanto, derivada zero em algum ponto entre eles, o que é o raciocínio por trás de todas as constantes de integração.

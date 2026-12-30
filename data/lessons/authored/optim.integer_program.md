@@ -1,17 +1,17 @@
-# Integer programming
+# Programação inteira
 
-An integer program is a linear program whose variables may only take integer values. The restriction destroys the geometry that makes linear programming easy, because the feasible set becomes a set of lattice points and the linear relaxation is no longer exact. Modelling an integer program is mostly the art of choosing variables whose integer values mean something.
+Um programa inteiro é um programa linear cujas variáveis só podem assumir valores inteiros. A restrição destrói a geometria que torna a programação linear fácil, porque o conjunto viável se torna um conjunto de pontos da rede e a relaxação linear deixa de ser exata. Modelar um programa inteiro é, em grande parte, a arte de escolher variáveis cujos valores inteiros significam algo.
 
-## Classifying a model
+## Classificando um modelo
 
-A model is an integer program when at least one variable is restricted to integers. If all variables are integer it is pure, and if only some are, it is mixed. Binary variables are the special case restricted to zero and one, and they encode yes-or-no decisions. The classification tells a solver which family of methods to use.
+Um modelo é um programa inteiro quando pelo menos uma variável está restrita a valores inteiros. Se todas as variáveis são inteiras, ele é puro; se apenas algumas são, ele é misto. As variáveis binárias são o caso especial restrito a zero e um, e codificam decisões de sim ou não. A classificação indica ao solucionador qual família de métodos usar.
 
-## Testing integrality
+## Testando a integralidade
 
-Take a candidate solution and check each variable that should be integral for a zero fractional part. A rounding error must be distinguished from a genuine fraction, so the test uses a tolerance. A solution that is integral is feasible for the integer problem only if it also satisfies every constraint, which rounding can break.
+Tome uma solução candidata e verifique cada variável que deveria ser inteira quanto a ter parte fracionária nula. Um erro de arredondamento deve ser distinguido de uma fração genuína, então o teste usa uma tolerância. Uma solução que é inteira só é viável para o problema inteiro se também satisfizer todas as restrições, o que o arredondamento pode violar.
 
-## Writing an integer objective
+## Escrevendo um objetivo inteiro
 
-Choose variables that count or select, write the objective as a linear combination of them and add constraints that express the logical conditions. A yes-or-no choice becomes a binary variable with a linking constraint. The objective must not contain products of variables, since a product would leave the linear class.
+Escolha variáveis que contam ou selecionam, escreva o objetivo como uma combinação linear delas e acrescente restrições que expressem as condições lógicas. Uma escolha de sim ou não se torna uma variável binária com uma restrição de ligação. O objetivo não pode conter produtos de variáveis, pois um produto sairia da classe linear.
 
-Integer programming is where linear models meet combinatorial decisions. The modelling discipline, not the solver, is usually what decides whether an instance is tractable.
+A programação inteira é onde os modelos lineares encontram as decisões combinatórias. A disciplina de modelagem, e não o solucionador, costuma ser o que decide se uma instância é tratável.

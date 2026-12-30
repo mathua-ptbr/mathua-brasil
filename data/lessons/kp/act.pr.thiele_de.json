@@ -1,29 +1,29 @@
 [
   {
-    "label": "Thiele derivative at a policy duration",
-    "section": "Thiele derivative at a policy duration",
+    "label": "Derivada de Thiele em uma duração de apólice",
+    "section": "Derivada de Thiele em uma duração de apólice",
     "subgoals": [
-      "Write Thiele's equation $V'=\\delta V+P-\\mu(B-V)$ and explain each term",
-      "Evaluate the reserve derivative for given $V,\\delta,P,\\mu,B$",
-      "Identify the net amount at risk $B-V$ in the mortality term"
+      "Escrever a equação de Thiele $V'=\\delta V+P-\\mu(B-V)$ e explicar cada termo",
+      "Calcular a derivada da reserva para $V,\\delta,P,\\mu,B$ dados",
+      "Identificar o valor líquido em risco $B-V$ no termo de mortalidade"
     ]
   },
   {
-    "label": "Equilibrium reserve of Thiele equation",
-    "section": "Equilibrium reserve of Thiele equation",
+    "label": "Reserva de equilíbrio da equação de Thiele",
+    "section": "Reserva de equilíbrio da equação de Thiele",
     "subgoals": [
-      "Set $V'=0$ and solve for the equilibrium reserve $V^*$",
-      "Compute $V^*$ and interpret positive or negative values",
-      "Explain how premium above or below $\\mu B$ shifts the equilibrium"
+      "Fazer $V'=0$ e resolver para a reserva de equilíbrio $V^*$",
+      "Calcular $V^*$ e interpretar valores positivos ou negativos",
+      "Explicar como um prêmio acima ou abaixo de $\\mu B$ desloca o equilíbrio"
     ]
   },
   {
-    "label": "Thiele solution over time under constant forces",
-    "section": "Thiele solution over time under constant forces",
+    "label": "Solução de Thiele ao longo do tempo sob forças constantes",
+    "section": "Solução de Thiele ao longo do tempo sob forças constantes",
     "subgoals": [
-      "Solve the constant-force linear ODE with initial reserve $V_0$",
-      "Evaluate $V(t)=V^*+(V_0-V^*)e^{(\\mu+\\delta)t}$ at a stated time",
-      "Check the solution by differentiating and substituting into Thiele's equation"
+      "Resolver a EDO linear de forças constantes com reserva inicial $V_0$",
+      "Calcular $V(t)=V^*+(V_0-V^*)e^{(\\mu+\\delta)t}$ em um instante dado",
+      "Verificar a solução derivando e substituindo na equação de Thiele"
     ]
   }
 ]

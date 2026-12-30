@@ -1,21 +1,21 @@
-# Boundary connected sums
+# Somas conexas de fronteira
 
-A boundary connected sum glues two surfaces along a disc in their boundary. The operation adds genera and boundary circles, but it subtracts only one from the Euler characteristic.
+Uma soma conexa de fronteira cola duas superfícies ao longo de um disco em sua fronteira. A operação adiciona gêneros e círculos de fronteira, mas subtrai apenas um da característica de Euler.
 
-## Genus
+## Gênero
 
-The boundary connected sum of surfaces of genera \(g_1\) and \(g_2\) has genus \(g_1 + g_2\). The gluing disc lies on the boundary, so no interior handle is lost.
+A soma conexa de fronteira de superfícies de gêneros \(g_1\) e \(g_2\) tem gênero \(g_1 + g_2\). O disco de colagem está na fronteira, então nenhuma alça interior é perdida.
 
-## Euler characteristic
+## Característica de Euler
 
-One disc is removed from each surface and the two are glued along a single interval, so \(\chi = \chi_1 + \chi_2 - 1\). Compare the closed connected sum, which subtracts two.
+Um disco é removido de cada superfície e as duas são coladas ao longo de um único intervalo, então \(\chi = \chi_1 + \chi_2 - 1\). Compare com a soma conexa fechada, que subtrai dois.
 
-## Boundary circles
+## Círculos de fronteira
 
-The boundary connected sum of surfaces with \(b_1\) and \(b_2\) boundary circles has \(b_1 + b_2 - 1\) boundary circles. The two glued arcs become one.
+A soma conexa de fronteira de superfícies com \(b_1\) e \(b_2\) círculos de fronteira tem \(b_1 + b_2 - 1\) círculos de fronteira. Os dois arcos colados tornam-se um só.
 
-To check your understanding, add the genera, subtract one and add and subtract one.
+Para verificar seu entendimento, some os gêneros, subtraia um e some e subtraia um.
 
-Boundary connected sum is the natural addition for surfaces with boundary.
+A soma conexa de fronteira é a adição natural para superfícies com fronteira.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

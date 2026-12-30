@@ -1,15 +1,15 @@
-# Extrapolation and Its Dangers
+# Extrapolação e Seus Perigos
 
-**Extrapolation:** estimating a function outside the range of the data, where nothing constrains the fit and the error can grow quickly.
+**Extrapolação:** estimar uma função fora do intervalo dos dados, onde nada restringe o ajuste e o erro pode crescer rapidamente.
 
-## Beyond the data
+## Além dos dados
 
-Interpolation is safe because the data surround the query point and hold the curve in place. Extrapolation has no data beyond the last node, so the interpolant is free to swing away. The error formula makes this precise: the product of the distances to the nodes grows without bound outside the interval, and the derivative term is unbounded too.
+A interpolação é segura porque os dados cercam o ponto de consulta e mantêm a curva no lugar. A extrapolação não tem dados além do último nó, então o interpolante fica livre para se desviar. A fórmula do erro torna isso preciso: o produto das distâncias aos nós cresce sem limite fora do intervalo, e o termo da derivada também é ilimitado.
 
-## Worked: the growing error bound
+## Resolvido: a cota de erro crescente
 
-A polynomial that fits the data well inside its interval can bend sharply just beyond the last point. Predicting twice as far out can multiply the error bound many times over, because the bound is proportional to the distances to every node. A prediction one step past the data is risky; a prediction ten steps out is usually worthless.
+Um polinômio que se ajusta bem aos dados dentro de seu intervalo pode se curvar acentuadamente logo além do último ponto. Prever o dobro da distância pode multiplicar a cota de erro muitas vezes, porque a cota é proporcional às distâncias a cada nó. Uma previsão um passo além dos dados é arriscada; uma previsão dez passos adiante geralmente é inútil.
 
-## The careful exceptions
+## As exceções cuidadosas
 
-Richardson extrapolation is not the same thing: it extrapolates the limit of a numerical sequence using the known form of the error, not a fitted curve beyond its data. Where a physical model constrains the behaviour outside the data, a principled extrapolation can work. Absent such a model, a prediction far outside the data should be reported with a much wider uncertainty.
+A extrapolação de Richardson não é a mesma coisa: ela extrapola o limite de uma sequência numérica usando a forma conhecida do erro, não uma curva ajustada além de seus dados. Quando um modelo físico restringe o comportamento fora dos dados, uma extrapolação fundamentada pode funcionar. Na ausência de tal modelo, uma previsão muito além dos dados deve ser reportada com uma incerteza muito maior.

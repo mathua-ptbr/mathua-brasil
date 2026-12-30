@@ -1,39 +1,39 @@
-# Lyapunov matrix equations for linear control stability
+# Equações matriciais de Lyapunov para estabilidade de controle linear
 
-Lyapunov equations provide algebraic stability certificates for linear systems without computing eigenvalues directly. For a stable matrix $A$ and positive definite symmetric $Q$, the continuous equation $A^TP+PA=-Q$ has a unique positive definite solution $P$ that defines a quadratic Lyapunov function. The discrete counterpart uses $APA^T-P=-Q$ and stability of a scalar $a$ requires $|a|<1$.
+As equações de Lyapunov fornecem certificados algébricos de estabilidade para sistemas lineares sem calcular autovalores diretamente. Para uma matriz estável $A$ e uma matriz simétrica definida positiva $Q$, a equação contínua $A^TP+PA=-Q$ tem uma única solução definida positiva $P$ que define uma função de Lyapunov quadrática. A contraparte discreta usa $APA^T-P=-Q$ e a estabilidade de um escalar $a$ exige $|a|<1$.
 
-## Definition
+## Definição
 
-The continuous-time Lyapunov equation for a real square matrix $A$ is $A^TP+PA=-Q$, where $Q=Q^T$ is typically positive definite or positive semidefinite. If all eigenvalues of $A$ lie in the open left half-plane and $Q>0$, there is a unique symmetric solution $P>0$. Conversely, existence of a symmetric $P>0$ solving the equation with $Q>0$ certifies that $A$ is Hurwitz. The discrete-time Lyapunov equation is $APA^T-P=-Q$; a matrix $A$ is Schur stable, meaning all eigenvalues lie inside the unit disk, if and only if there exists $P>0$ with $Q>0$. The scalar continuous solution is $P=q/(2a)$ for $A=-a$; the scalar discrete solution is $P=q/(1-a^2)$ for $|a|<1$.
+A equação de Lyapunov em tempo contínuo para uma matriz quadrada real $A$ é $A^TP+PA=-Q$, em que $Q=Q^T$ é tipicamente definida positiva ou semidefinida positiva. Se todos os autovalores de $A$ estiverem no semiplano esquerdo aberto e $Q>0$, existe uma única solução simétrica $P>0$. Reciprocamente, a existência de uma matriz simétrica $P>0$ que resolve a equação com $Q>0$ certifica que $A$ é Hurwitz. A equação de Lyapunov em tempo discreto é $APA^T-P=-Q$; uma matriz $A$ é Schur estável, ou seja, todos os autovalores estão dentro do disco unitário, se e somente se existe $P>0$ com $Q>0$. A solução escalar contínua é $P=q/(2a)$ para $A=-a$; a solução escalar discreta é $P=q/(1-a^2)$ para $|a|<1$.
 
-## Continuous scalar and diagonal Lyapunov solutions
+## Soluções de Lyapunov escalares e diagonais em tempo contínuo
 
-For scalar $A=-a$ with $a>0$ and $Q=q>0$, the equation becomes $-2aP=-q$, so $P=q/(2a)>0$. For diagonal $A=\operatorname{diag}(-a,-b)$ and diagonal $Q=\operatorname{diag}(q_1,q_2)$, the equation decouples into $P_{11}=q_1/(2a)$ and $P_{22}=q_2/(2b)$, and the trace of $P$ is their sum. If $a$ or $b$ is negative, the corresponding diagonal solution becomes negative, revealing instability even if the other mode is stable.
+Para o escalar $A=-a$ com $a>0$ e $Q=q>0$, a equação torna-se $-2aP=-q$, logo $P=q/(2a)>0$. Para $A=\operatorname{diag}(-a,-b)$ diagonal e $Q=\operatorname{diag}(q_1,q_2)$ diagonal, a equação se desacopla em $P_{11}=q_1/(2a)$ e $P_{22}=q_2/(2b)$, e o traço de $P$ é a soma delas. Se $a$ ou $b$ for negativo, a solução diagonal correspondente torna-se negativa, revelando instabilidade mesmo que o outro modo seja estável.
 
-## Discrete Lyapunov equation
+## Equação de Lyapunov em tempo discreto
 
-For scalar $A=a$ and $Q=q>0$, the discrete equation $a^2P-P=-q$ gives $P=q/(1-a^2)$. This is positive exactly when $|a|<1$, matching Schur stability. If $|a|>1$ the algebraic solution is negative; if $|a|=1$ the denominator vanishes and no finite solution exists for $q>0$. The trace or quadratic form $x^TPx$ serves as a Lyapunov function whose value decreases at each step by $x^TQx$.
+Para o escalar $A=a$ e $Q=q>0$, a equação discreta $a^2P-P=-q$ fornece $P=q/(1-a^2)$. Esta é positiva exatamente quando $|a|<1$, o que corresponde à estabilidade de Schur. Se $|a|>1$, a solução algébrica é negativa; se $|a|=1$, o denominador se anula e não existe solução finita para $q>0$. O traço ou a forma quadrática $x^TPx$ serve como função de Lyapunov cujo valor decresce a cada passo de $x^TQx$.
 
-## Stability certificates from positive definite solutions
+## Certificados de estabilidade a partir de soluções definidas positivas
 
-Define $V(x)=x^TPx$ with $P=P^T>0$. Along trajectories $\dot{x}=Ax$, $\dot{V}=x^T(A^TP+PA)x=-x^TQx<0$ for nonzero $x$ whenever $Q>0$. This Rayleigh quotient condition proves asymptotic stability of the origin. In discrete time $V(x[k+1])-V(x[k])=-x[k]^TQx[k]<0$ using the discrete equation. The equations also connect to controllability and observability Gramians with $Q=BB^T$ or $Q=C^TC$.
+Defina $V(x)=x^TPx$ com $P=P^T>0$. Ao longo das trajetórias $\dot{x}=Ax$, $\dot{V}=x^T(A^TP+PA)x=-x^TQx<0$ para $x$ não nulo sempre que $Q>0$. Essa condição de quociente de Rayleigh prova a estabilidade assintótica da origem. Em tempo discreto, $V(x[k+1])-V(x[k])=-x[k]^TQx[k]<0$ usando a equação discreta. As equações também se conectam aos gramianos de controlabilidade e observabilidade com $Q=BB^T$ ou $Q=C^TC$.
 
-## Derivation
+## Dedução
 
-For $\dot{x}=Ax$, differentiate $V=x^TPx$ along trajectories to obtain $\dot{V}=x^T(A^TP+PA)x$. If $A^TP+PA=-Q$ with $P>0$ and $Q>0$, then $V$ is positive definite and strictly decreasing, so every trajectory converges to the origin. Conversely, if $A$ is Hurwitz, $P=\int_0^{\infty}e^{A^Tt}Qe^{At}\,dt$ converges and satisfies the Lyapunov equation by integration by parts. The discrete proof replaces derivatives by differences and uses the telescoping sum $P=\sum_{k=0}^{\infty}(A^T)^kQ A^k$ when $A$ is Schur stable.
+Para $\dot{x}=Ax$, derive $V=x^TPx$ ao longo das trajetórias para obter $\dot{V}=x^T(A^TP+PA)x$. Se $A^TP+PA=-Q$ com $P>0$ e $Q>0$, então $V$ é definida positiva e estritamente decrescente, de modo que toda trajetória converge para a origem. Reciprocamente, se $A$ é Hurwitz, $P=\int_0^{\infty}e^{A^Tt}Qe^{At}\,dt$ converge e satisfaz a equação de Lyapunov por integração por partes. A prova discreta substitui derivadas por diferenças e usa a soma telescópica $P=\sum_{k=0}^{\infty}(A^T)^kQ A^k$ quando $A$ é Schur estável.
 
-## Worked example
+## Exemplo resolvido
 
-For $A=-5$ and $Q=20$, the continuous solution is $P=20/(2\times5)=2.00$. For diagonal $A=\operatorname{diag}(-2,-4)$ with $Q=\operatorname{diag}(8,12)$, the diagonal entries are $P_{11}=8/4=2$ and $P_{22}=12/8=1.5$, so the trace is 3.50. For discrete scalar $A=0.6$ and $Q=16$, $P=16/(1-0.36)=16/0.64=25.00$.
+Para $A=-5$ e $Q=20$, a solução contínua é $P=20/(2\times5)=2{,}00$. Para $A=\operatorname{diag}(-2,-4)$ diagonal com $Q=\operatorname{diag}(8,12)$, as entradas diagonais são $P_{11}=8/4=2$ e $P_{22}=12/8=1{,}5$, logo o traço é 3,50. Para o escalar discreto $A=0{,}6$ e $Q=16$, $P=16/(1-0{,}36)=16/0{,}64=25{,}00$.
 
-## Counterexample
+## Contraexemplo
 
-Solving the continuous Lyapunov equation does not by itself imply stability if the resulting $P$ is not positive definite. For $A=1$ and $Q=1$, the equation $2P=-1$ gives $P=-0.5$, which is negative, and the system $\dot{x}=x$ is unstable. Similarly for discrete $A=1.2$ and $Q=1$, $P=1/(1-1.44)\approx-2.27$ is negative and the sequence grows. The positive definiteness of $P$ with positive definite $Q$ is the essential certificate.
+Resolver a equação de Lyapunov em tempo contínuo não implica por si só estabilidade se a matriz $P$ resultante não for definida positiva. Para $A=1$ e $Q=1$, a equação $2P=-1$ fornece $P=-0{,}5$, que é negativa, e o sistema $\dot{x}=x$ é instável. De modo análogo, para o caso discreto $A=1{,}2$ e $Q=1$, $P=1/(1-1{,}44)\approx-2{,}27$ é negativa e a sequência cresce. A definição positiva de $P$ com $Q$ definida positiva é o certificado essencial.
 
-### Common mistake
+### Erro comum
 
-A common error is to accept any symmetric solution of the Lyapunov equation without checking $P>0$ and $Q>0$. Another is to use the continuous equation for a discrete model or to forget the transpose on $A$ in one term, which changes the matrix equation entirely. Finally, note that a scalar solution with $a=0$ in the continuous equation gives zero $P$ only if $q=0$; for $q>0$ it signals a nondecaying mode rather than a stable one.
+Um erro comum é aceitar qualquer solução simétrica da equação de Lyapunov sem verificar $P>0$ e $Q>0$. Outro é usar a equação contínua para um modelo discreto ou esquecer a transposta em $A$ em um dos termos, o que altera completamente a equação matricial. Por fim, observe que uma solução escalar com $a=0$ na equação contínua fornece $P$ nulo apenas se $q=0$; para $q>0$, isso sinaliza um modo que não decai, e não um modo estável.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on State-space models and matrix exponential response, Lyapunov stability theory and Kalman controllability rank test and Gramian. It prepares Kalman-Bucy filtering, LQG and H-infinity robustness and State feedback and Ackermann pole placement.
+Esta aula se apoia em Modelos em espaço de estados e resposta pela exponencial matricial, Teoria de estabilidade de Lyapunov e Teste de posto de controlabilidade de Kalman e gramiano. Ela prepara Filtragem de Kalman-Bucy, LQG e robustez H-infinito e Realimentação de estados e alocação de polos de Ackermann.

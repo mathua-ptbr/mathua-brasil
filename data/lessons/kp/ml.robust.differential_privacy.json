@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Compare neighbours",
-      "Bound the ratio",
-      "Read epsilon"
+      "Comparar vizinhos",
+      "Limitar a razão",
+      "Ler o épsilon"
     ]
   },
   {
-    "label": "The Laplace mechanism",
-    "section": "The Laplace mechanism",
+    "label": "O mecanismo de Laplace",
+    "section": "O mecanismo de Laplace",
     "subgoals": [
-      "Compute sensitivity",
-      "Scale the noise",
-      "Apply the mechanism"
+      "Calcular a sensibilidade",
+      "Escalar o ruído",
+      "Aplicar o mecanismo"
     ]
   },
   {
-    "label": "Composition",
-    "section": "Composition",
+    "label": "Composição",
+    "section": "Composição",
     "subgoals": [
-      "Add the budgets",
-      "Track the spend",
-      "Stop at the limit"
+      "Somar os orçamentos",
+      "Acompanhar o gasto",
+      "Parar no limite"
     ]
   }
 ]

@@ -1,48 +1,48 @@
 [
   {
-    "label": "Geometric series definition",
+    "label": "Definição de série geométrica",
     "section": "O que é uma série geométrica",
     "subgoals": [
-      "Identify first term a and ratio r",
-      "Require |r| < 1",
-      "Sum to a/(1-r)"
+      "Identificar o primeiro termo a e a razão r",
+      "Exigir |r| < 1",
+      "Somar para a/(1-r)"
     ],
     "visual": {
       "type": "calc.seriessum",
-      "title": "A ratio below one converges",
-      "caption": "Each term is half the one before. The partial sums climb toward 1 but never pass it, which is what a ratio below one guarantees.",
+      "title": "Uma razão menor que um converge",
+      "caption": "Cada termo é metade do anterior. As somas parciais se aproximam de 1, mas nunca o ultrapassam, o que é garantido por uma razão menor que um.",
       "params": {
         "kind": "geometric",
         "terms": 10
       },
       "predict": {
-        "question": "Σ (1/2)^k from k = 1 converges to:",
+        "question": "Σ (1/2)^k de k = 1 converge para:",
         "options": [
           "1/2",
           "2",
           "1"
         ],
         "answer": 2,
-        "explain": "The first term is 1/2 and the ratio is 1/2, so the sum is a/(1 − r) = (1/2)/(1/2) = 1."
+        "explain": "O primeiro termo é 1/2 e a razão é 1/2, então a soma é a/(1 − r) = (1/2)/(1/2) = 1."
       }
     }
   },
   {
-    "label": "Worked geometric sums",
+    "label": "Somas geométricas resolvidas",
     "section": "Exemplo",
     "subgoals": [
-      "Sum (1/2)^n to 2",
-      "Sum (1/3)^n to 3/2",
-      "Reject 2^n immediately"
+      "Somar (1/2)^n para 2",
+      "Somar (1/3)^n para 3/2",
+      "Rejeitar 2^n imediatamente"
     ]
   },
   {
-    "label": "Nature of geometric series",
+    "label": "Natureza das séries geométricas",
     "section": "Determine a natureza das seguintes séries e calcule sua soma.",
     "subgoals": [
-      "Test |r| before summing",
-      "Compute partial sums when |r| ≥ 1",
-      "Confirm divergence direction"
+      "Testar |r| antes de somar",
+      "Calcular somas parciais quando |r| ≥ 1",
+      "Confirmar a direção da divergência"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Shadow prices
+# Preços-sombra
 
-A shadow price is the rate at which the optimal objective changes when a constraint's right-hand side increases by one unit. It equals the corresponding dual variable at optimality, and it is valid only while the optimal basis stays the same. Shadow prices are the economic reading of a dual solution.
+Um preço-sombra é a taxa à qual o objetivo ótimo varia quando o lado direito de uma restrição aumenta em uma unidade. Ele é igual à variável dual correspondente na otimalidade e só é válido enquanto a base ótima permanecer a mesma. Os preços-sombra são a leitura econômica de uma solução dual.
 
-## Reading a shadow price
+## Interpretando um preço-sombra
 
-Take the multiplier of the constraint in the optimal dual solution. Its sign follows the convention of the primal form, and its magnitude is the change per unit of right-hand side. A zero price means the constraint is not binding at the current optimum.
+Tome o multiplicador da restrição na solução dual ótima. Seu sinal segue a convenção da forma primal, e seu módulo é a variação por unidade do lado direito. Um preço nulo significa que a restrição não é ativa no ótimo atual.
 
-## Estimating a constraint change
+## Estimando uma variação de restrição
 
-For a small change within the allowable range, the new objective is approximately the old objective plus the price times the change. The estimate is exact for linear programs inside the range and approximate for nonlinear problems. Outside the range the basis changes and the price no longer applies.
+Para uma pequena variação dentro do intervalo admissível, o novo objetivo é aproximadamente o objetivo antigo mais o preço vezes a variação. A estimativa é exata para programas lineares dentro do intervalo e aproximada para problemas não lineares. Fora do intervalo, a base muda e o preço deixa de se aplicar.
 
-## Comparing two prices
+## Comparando dois preços
 
-Two constraints can be ranked by their prices, and the larger price identifies the relaxation that buys more objective per unit. A price comparison is only meaningful within the same range and the same units. Converting units before comparing avoids a common modelling misstatement.
+Duas restrições podem ser ordenadas por seus preços, e o preço maior identifica a relaxação que rende mais objetivo por unidade. Uma comparação de preços só faz sentido dentro do mesmo intervalo e das mesmas unidades. Converter as unidades antes de comparar evita um erro de modelagem comum.
 
-Shadow prices turn a solved model into advice. They say which constraint to relax first and how much a relaxation is worth, provided the range is respected.
+Os preços-sombra transformam um modelo resolvido em orientação. Eles indicam qual restrição relaxar primeiro e quanto vale uma relaxação, desde que o intervalo seja respeitado.

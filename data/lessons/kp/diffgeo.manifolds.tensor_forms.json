@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Tensor bundles and differential forms using exterior powers, wedge products and the exterior derivative",
-      "Identify the ambient space, dimension and edge conditions in exterior powers, wedge products and the exterior derivative",
-      "Distinguish the intrinsic notion in Tensor bundles and differential forms from a coordinate description"
+      "Enunciar a definição de fibrados tensoriais e formas diferenciais usando potências exteriores, produtos wedge e a derivada exterior",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em potências exteriores, produtos wedge e na derivada exterior",
+      "Distinguir a noção intrínseca em fibrados tensoriais e formas diferenciais de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Tensor bundles and differential forms with every hypothesis on exterior powers, wedge products and the exterior derivative",
-      "Reconstruct the proof step for exterior powers, wedge products and the exterior derivative in Tensor bundles and differential forms",
-      "Locate where each hypothesis on exterior powers, wedge products and the exterior derivative is used in the proof"
+      "Enunciar o teorema para fibrados tensoriais e formas diferenciais com todas as hipóteses sobre potências exteriores, produtos wedge e a derivada exterior",
+      "Reconstruir o passo da demonstração para potências exteriores, produtos wedge e a derivada exterior em fibrados tensoriais e formas diferenciais",
+      "Localizar onde cada hipótese sobre potências exteriores, produtos wedge e a derivada exterior é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Tensor bundles and differential forms step by step",
-      "Test a limiting case or counterexample for exterior powers, wedge products and the exterior derivative",
-      "Correct the misconception about exterior powers, wedge products and the exterior derivative with explicit conditions"
+      "Realizar o cálculo resolvido para fibrados tensoriais e formas diferenciais passo a passo",
+      "Testar um caso limite ou contraexemplo para potências exteriores, produtos wedge e a derivada exterior",
+      "Corrigir o equívoco sobre potências exteriores, produtos wedge e a derivada exterior com condições explícitas"
     ]
   }
 ]

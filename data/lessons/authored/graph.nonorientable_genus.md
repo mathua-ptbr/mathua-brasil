@@ -1,21 +1,21 @@
-# The nonorientable genus
+# O gênero não orientável
 
-The nonorientable genus counts the crosscaps needed to embed a graph, and one crosscap sometimes replaces two handles.
+O gênero não orientável conta os crosscaps necessários para mergulhar um grafo, e um crosscap às vezes substitui duas alças.
 
-## The Euler formula
+## A fórmula de Euler
 
-On a nonorientable surface with \(k\) crosscaps, a connected embedding satisfies \(n-m+f=2-k\). The nonorientable genus is the smallest such \(k\).
+Em uma superfície não orientável com \(k\) crosscaps, um mergulho conexo satisfaz \(n-m+f=2-k\). O gênero não orientável é o menor \(k\) desse tipo.
 
-## Projective plane
+## Plano projetivo
 
-The complete graph \(K_5\) does not embed in the plane but does embed in the projective plane, so its nonorientable genus is one. The complete bipartite graph \(K_{3,3}\) also embeds there.
+O grafo completo \(K_5\) não se mergulha no plano, mas se mergulha no plano projetivo, então seu gênero não orientável é um. O grafo bipartido completo \(K_{3,3}\) também se mergulha nele.
 
-## Comparison with orientable genus
+## Comparação com o gênero orientável
 
-Every orientable embedding is also an embedding on a nonorientable surface after adding crosscaps. The nonorientable genus is therefore at most twice the orientable genus plus one, and for many graphs it is smaller.
+Todo mergulho orientável também é um mergulho em uma superfície não orientável após adicionar crosscaps. O gênero não orientável é, portanto, no máximo o dobro do gênero orientável mais um, e para muitos grafos é menor.
 
-To check your understanding, count the cells, test planarity of \(K_5\) and compare the two formulas.
+Para verificar sua compreensão, conte as células, teste a planaridade de \(K_5\) e compare as duas fórmulas.
 
-Crosscaps are cheaper than handles in the Euler formula, so nonorientable embeddings can exist where planar ones cannot.
+Crosscaps são mais baratos que alças na fórmula de Euler, então mergulhos não orientáveis podem existir onde os planares não podem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

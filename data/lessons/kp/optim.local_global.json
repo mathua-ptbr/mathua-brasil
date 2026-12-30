@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order candidate values",
-    "section": "Comparing values",
+    "label": "Ordenar os valores candidatos",
+    "section": "Comparando valores",
     "subgoals": [
-      "evaluate each candidate",
-      "rank by objective value",
-      "state that ranking alone is not global"
+      "calcular o valor de cada candidato",
+      "ordenar pelo valor da função objetivo",
+      "afirmar que a ordenação por si só não garante o mínimo global"
     ]
   },
   {
-    "label": "Certify a global minimum",
-    "section": "Identifying a global minimum",
+    "label": "Certificar um mínimo global",
+    "section": "Identificando um mínimo global",
     "subgoals": [
-      "use convexity when it applies",
-      "use an exhaustive bound otherwise",
-      "describe uncertified points as candidates"
+      "usar convexidade quando ela se aplica",
+      "usar uma cota exaustiva caso contrário",
+      "descrever pontos não certificados como candidatos"
     ]
   },
   {
-    "label": "Separate local from global",
+    "label": "Separar o local do global",
     "section": "Local versus global",
     "subgoals": [
-      "construct a two-valley example",
-      "explain what local information cannot see",
-      "name a restart or bound as the escape"
+      "construir um exemplo com dois vales",
+      "explicar o que a informação local não consegue enxergar",
+      "indicar um reinício ou uma cota como a forma de escapar"
     ]
   }
 ]

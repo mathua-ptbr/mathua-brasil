@@ -1,33 +1,33 @@
-# Tietze Extension Theorem
+# Teorema da Extensão de Tietze
 
-**Tietze extension:** If $X$ is normal and $A$ is closed in $X$, every continuous $f:A\to[0, 1]$ (or $\mathbb{R}$) extends to a continuous $F:X\to[0, 1]$ with $F=f$ on $A$. This extension property characterizes normality.
+**Extensão de Tietze:** Se $X$ é normal e $A$ é fechado em $X$, toda função contínua $f:A\to[0, 1]$ (ou $\mathbb{R}$) se estende a uma função contínua $F:X\to[0, 1]$ com $F=f$ em $A$. Essa propriedade de extensão caracteriza a normalidade.
 
-## Worked: extending from two points
+## Resolvido: estendendo a partir de dois pontos
 
-Extend $f(0)=0$, $f(1)=1$ from $A=\{0, 1\}$ to all of $\mathbb{R}$:
+Estenda $f(0)=0$, $f(1)=1$ de $A=\{0, 1\}$ para todo o $\mathbb{R}$:
 
-1. $A$ is finite, hence closed, and $\mathbb{R}$ is normal, so Tietze applies.
-2. On [0, 1] set $F(x)=x$, matching both prescribed values.
-3. Extend constantly outside: $F=0$ left of 0 and $F=1$ right of 1, continuous at the joints.
+1. $A$ é finito, logo fechado, e $\mathbb{R}$ é normal, então o Teorema de Tietze se aplica.
+2. Em [0, 1], defina $F(x)=x$, coincidindo com os dois valores prescritos.
+3. Estenda constantemente fora: $F=0$ à esquerda de 0 e $F=1$ à direita de 1, contínua nas junções.
 
-So the two prescribed values grow into a global continuous function agreeing on $A$.
+Assim, os dois valores prescritos se ampliam para uma função contínua global que coincide em $A$.
 
-## Worked: Urysohn as a corollary
+## Resolvido: Urysohn como corolário
 
-Derive Urysohn's lemma from Tietze:
+Deduza o lema de Urysohn a partir do Teorema de Tietze:
 
-1. Take disjoint closed $A_0, A_1$; their union $A=A_0$ union $A_1$ is closed.
-2. Define $f=0$ on $A_0$ and $f=1$ on $A_1$, continuous on $A$ since the pieces are separated.
-3. Tietze extends $f$ to $F$ on all of $X$: exactly the Urysohn separator.
+1. Tome $A_0, A_1$ fechados disjuntos; sua união $A=A_0$ união $A_1$ é fechada.
+2. Defina $f=0$ em $A_0$ e $f=1$ em $A_1$, contínua em $A$ já que as partes estão separadas.
+3. O Teorema de Tietze estende $f$ para $F$ em todo o $X$: exatamente o separador de Urysohn.
 
-So Urysohn's lemma is the two-set special case of Tietze extension.
+Assim, o lema de Urysohn é o caso especial de dois conjuntos da extensão de Tietze.
 
-## When the subset is not closed
+## Quando o subconjunto não é fechado
 
-Try extending from $A=\mathbb{Q}$ inside $\mathbb{R}$:
+Tente estender a partir de $A=\mathbb{Q}$ dentro de $\mathbb{R}$:
 
-1. $A$ is not closed: irrationals are limit points outside it.
-2. A bounded continuous $f$ on $\mathbb{Q}$ can oscillate toward different limits at an irrational boundary point.
-3. No continuous global $F$ can match all such $f$ at once, so extension fails in general.
+1. $A$ não é fechado: os irracionais são pontos de acumulação fora dele.
+2. Uma função contínua e limitada $f$ em $\mathbb{Q}$ pode oscilar em direção a limites diferentes em um ponto de fronteira irracional.
+3. Nenhuma função contínua global $F$ pode coincidir com todas essas $f$ ao mesmo tempo, então a extensão falha em geral.
 
-So closedness is essential: Tietze needs the subset to contain its limit points.
+Assim, a condição de fechado é essencial: o Teorema de Tietze exige que o subconjunto contenha seus pontos de acumulação.

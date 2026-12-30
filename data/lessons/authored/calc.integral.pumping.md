@@ -1,15 +1,15 @@
-# Work by pumping a liquid
+# Trabalho ao bombear um líquido
 
-## Lifting a slice
+## Elevando uma fatia
 
-Pumping a liquid means lifting each thin slice to the rim, so every slice has its own distance. A cubic metre of water weighs \(1000 \times 9.8 = 9800\) newtons. Lifting it 3 metres takes \(9800 \times 3 = 29400\) joules. Slices at different depths therefore do different amounts of work.
+Bombear um líquido significa elevar cada fatia fina até a borda, de modo que cada fatia tem sua própria distância. Um metro cúbico de água pesa \(1000 \times 9,8 = 9800\) newtons. Elevá-lo 3 metros exige \(9800 \times 3 = 29400\) joules. Fatias em profundidades diferentes, portanto, realizam quantidades diferentes de trabalho.
 
-## The work integral
+## A integral do trabalho
 
-The work integral adds the slices: \(W = \int \rho g A(y)(h - y)\,dy\), where \(h - y\) is the lift. For a tank of constant area 2 square metres and water 4 metres deep with the rim at \(y = 0\), the integral gives \(9800 \cdot 2 \cdot 8 = 156800\) joules.
+A integral do trabalho soma as fatias: \(W = \int \rho g A(y)(h - y)\,dy\), em que \(h - y\) é a altura de elevação. Para um tanque de área constante igual a 2 metros quadrados e água com 4 metros de profundidade, com a borda em \(y = 0\), a integral resulta em \(9800 \cdot 2 \cdot 8 = 156800\) joules.
 
-## A cylindrical tank
+## Um tanque cilíndrico
 
-A cylindrical tank of radius 2 and height 5, full to the rim, needs \(W = 9800\pi(4)\int_0^5 y\,dy = 9800\pi \cdot 50 \approx 1,539,000\) joules. The empty tank gives zero work and a half-full tank gives one quarter, since both the depth and the lift halve.
+Um tanque cilíndrico de raio 2 e altura 5, cheio até a borda, exige \(W = 9800\pi(4)\int_0^5 y\,dy = 9800\pi \cdot 50 \approx 1.539.000\) joules. O tanque vazio resulta em trabalho nulo e o tanque pela metade resulta em um quarto, pois tanto a profundidade quanto a altura de elevação se reduzem à metade.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

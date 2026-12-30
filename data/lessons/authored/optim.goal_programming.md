@@ -1,21 +1,21 @@
-# Goal programming
+# Programação por metas
 
-Goal programming measures how far a solution falls from targets and minimises those deviations. It is a multiobjective method built from preferences.
+A programação por metas mede o quanto uma solução se afasta das metas e minimiza esses desvios. É um método multiobjetivo construído a partir de preferências.
 
-## Goals and deviations
+## Metas e desvios
 
-Each objective has a target and two deviation variables, one for falling short and one for overshooting. The objective is a weighted sum of the deviations.
+Cada objetivo tem uma meta e duas variáveis de desvio, uma para ficar abaixo e outra para ultrapassar. O objetivo é uma soma ponderada dos desvios.
 
-## Weighted deviations
+## Desvios ponderados
 
-The weights encode the relative cost of missing each target. A weight of zero turns the target into a constraint that may be missed for free.
+Os pesos codificam o custo relativo de não atingir cada meta. Um peso zero transforma a meta em uma restrição que pode ser violada sem custo.
 
-## Lexicographic order
+## Ordem lexicográfica
 
-A lexicographic version minimises the largest deviation first, then the next, which prevents a large miss from being hidden by many small wins.
+Uma versão lexicográfica minimiza primeiro o maior desvio, depois o seguinte, o que impede que um erro grande seja ocultado por muitos acertos pequenos.
 
-To check your understanding, write a deviation, apply weights and rank deviations.
+Para verificar sua compreensão, escreva um desvio, aplique pesos e ordene os desvios.
 
-Goal programming is the language of targets, and the weights are the policy.
+A programação por metas é a linguagem das metas, e os pesos são a política.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

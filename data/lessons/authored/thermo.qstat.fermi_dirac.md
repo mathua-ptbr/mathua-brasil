@@ -1,54 +1,54 @@
-# Fermi-Dirac statistics and Fermi energy
+# Estatística de Fermi-Dirac e energia de Fermi
 
-Even at absolute zero, conduction electrons in a metal or neutrons in a neutron star cannot all collapse into the lowest kinetic state: the Pauli exclusion principle forces them to stack up one per spin orbital until they fill a dense momentum sphere up to a huge cutoff — the **Fermi energy** $\varepsilon_F$. Because typical metallic Fermi temperatures exceed $10^4\text{ K}$, room-temperature electrons form a deeply degenerate quantum fluid whose thermal activity is confined to a thin shell of width $\sim k_B T$ around $\varepsilon_F$.
+Mesmo no zero absoluto, os elétrons de condução em um metal ou os nêutrons em uma estrela de nêutrons não podem todos colapsar para o estado cinético mais baixo: o princípio de exclusão de Pauli os força a se empilhar um por orbital de spin até preencherem uma densa esfera de momento até um enorme corte — a **energia de Fermi** $\varepsilon_F$. Como as temperaturas de Fermi típicas dos metais excedem $10^4\text{ K}$, os elétrons à temperatura ambiente formam um fluido quântico profundamente degenerado cuja atividade térmica está confinada a uma fina casca de largura $\sim k_B T$ em torno de $\varepsilon_F$.
 
-## Fermi-Dirac occupation probability around mu
+## Probabilidade de ocupação de Fermi-Dirac em torno de mu
 
-The probability that a single-particle orbital of energy $\varepsilon$ is occupied at temperature $T$ and chemical potential $\mu$ is
+A probabilidade de que um orbital de partícula única de energia $\varepsilon$ esteja ocupado à temperatura $T$ e potencial químico $\mu$ é
 $$f(\varepsilon) = \frac{1}{e^{(\varepsilon - \mu)/(k_B T)} + 1}.$$
-At $\varepsilon = \mu$, $f(\mu) = 1/2$ for every $T > 0$. As $T \to 0$, $f(\varepsilon)$ sharpens into a step function: 1 for $\varepsilon < \varepsilon_F$ and 0 for $\varepsilon > \varepsilon_F$, where $\varepsilon_F = \mu(0)$.
+Em $\varepsilon = \mu$, $f(\mu) = 1/2$ para todo $T > 0$. Quando $T \to 0$, $f(\varepsilon)$ se afina em uma função degrau: 1 para $\varepsilon < \varepsilon_F$ e 0 para $\varepsilon > \varepsilon_F$, onde $\varepsilon_F = \mu(0)$.
 
-## Zero-temperature Fermi wavevector and Fermi energy
+## Vetor de onda de Fermi e energia de Fermi no zero absoluto
 
-Filling all spin-$1/2$ ($g_s = 2$) orbitals inside the Fermi sphere of radius $k_F$ up to particle density $n = N/V$ gives
+Preenchendo todos os orbitais de spin-$1/2$ ($g_s = 2$) dentro da esfera de Fermi de raio $k_F$ até a densidade de partículas $n = N/V$, obtém-se
 $$k_F = (3\pi^2 n)^{1/3}, \qquad \varepsilon_F = \frac{\hbar^2 k_F^2}{2m} = \frac{\hbar^2}{2m}(3\pi^2 n)^{2/3}.$$
-Doubling the electron density raises $\varepsilon_F$ by $2^{2/3} \approx 1.587$; heavier fermions have smaller $\varepsilon_F$ at fixed $n$.
+Dobrar a densidade de elétrons eleva $\varepsilon_F$ por $2^{2/3} \approx 1{,}587$; férmions mais pesados têm $\varepsilon_F$ menor com $n$ fixo.
 
-## Fermi temperature and particle-hole symmetry
+## Temperatura de Fermi e simetria partícula-buraco
 
-The **Fermi temperature** $T_F = \varepsilon_F / k_B$ sets the crossover between quantum degeneracy ($T \ll T_F$) and classical behavior ($T \gg T_F$). Furthermore, the Fermi-Dirac function obeys exact **particle-hole symmetry** around $\mu$:
+A **temperatura de Fermi** $T_F = \varepsilon_F / k_B$ estabelece a transição entre a degenerescência quântica ($T \ll T_F$) e o comportamento clássico ($T \gg T_F$). Além disso, a função de Fermi-Dirac obedece a uma **simetria partícula-buraco** exata em torno de $\mu$:
 $$f(\mu + \Delta) + f(\mu - \Delta) = 1,$$
-so the probability of an empty hole $\Delta$ below $\mu$ equals the probability of an excited electron $\Delta$ above $\mu$.
+de modo que a probabilidade de um buraco vazio $\Delta$ abaixo de $\mu$ é igual à probabilidade de um elétron excitado $\Delta$ acima de $\mu$.
 
-## Definition
+## Definição
 
-**Fermi energy** $\varepsilon_F = \mu(T = 0)$ has SI unit $\text{J}$ (commonly expressed in $\text{eV}$), **Fermi wavevector** $k_F$ has unit $\text{m}^{-1}$, **Fermi temperature** $T_F = \varepsilon_F / k_B$ has unit $\text{K}$ and occupation $f(\varepsilon) \in [0, 1]$ is dimensionless.
+A **energia de Fermi** $\varepsilon_F = \mu(T = 0)$ tem unidade SI $\text{J}$ (comumente expressa em $\text{eV}$), o **vetor de onda de Fermi** $k_F$ tem unidade $\text{m}^{-1}$, a **temperatura de Fermi** $T_F = \varepsilon_F / k_B$ tem unidade $\text{K}$ e a ocupação $f(\varepsilon) \in [0, 1]$ é adimensional.
 
-## Derivation
+## Dedução
 
-At $T = 0$, every spin-$1/2$ orbital ($g_s = 2$) with $|\mathbf{k}| \le k_F$ is occupied ($f = 1$) and all others are empty ($f = 0$). Using the 3D momentum-space state count $N(k_F) = g_s \frac{V k_F^3}{6\pi^2}$ with $g_s = 2$ gives
+Em $T = 0$, todo orbital de spin-$1/2$ ($g_s = 2$) com $|\mathbf{k}| \le k_F$ está ocupado ($f = 1$) e todos os outros estão vazios ($f = 0$). Usando a contagem de estados no espaço de momentos 3D $N(k_F) = g_s \frac{V k_F^3}{6\pi^2}$ com $g_s = 2$, obtém-se
 $$N = \frac{V k_F^3}{3\pi^2} \implies k_F = (3\pi^2 n)^{1/3}.$$
-Substituting $k_F$ into $\varepsilon_F = \hbar^2 k_F^2/(2m)$ yields $\varepsilon_F = \frac{\hbar^2}{2m}(3\pi^2 n)^{2/3}$. For particle-hole symmetry,
+Substituindo $k_F$ em $\varepsilon_F = \hbar^2 k_F^2/(2m)$, obtém-se $\varepsilon_F = \frac{\hbar^2}{2m}(3\pi^2 n)^{2/3}$. Para a simetria partícula-buraco,
 $$f(\mu + \Delta) + f(\mu - \Delta) = \frac{1}{e^{\beta\Delta} + 1} + \frac{1}{e^{-\beta\Delta} + 1} = \frac{1}{e^{\beta\Delta} + 1} + \frac{e^{\beta\Delta}}{1 + e^{\beta\Delta}} = 1.$$
 
-## Worked example
+## Exemplo resolvido
 
-An electron gas has chemical potential $\mu = 5.00\text{ eV}$ at temperature $T$ where $k_B T = 0.025\text{ eV}$. Find $f(\varepsilon)$ at $\varepsilon = 5.00\text{ eV} + (0.025\text{ eV})\ln 9$, and find the Fermi energy if density $n$ increases by a factor of 8 from an initial $\varepsilon_{F,1} = 3.0\text{ eV}$.
+Um gás de elétrons tem potencial químico $\mu = 5{,}00\text{ eV}$ à temperatura $T$ em que $k_B T = 0{,}025\text{ eV}$. Encontre $f(\varepsilon)$ em $\varepsilon = 5{,}00\text{ eV} + (0{,}025\text{ eV})\ln 9$ e encontre a energia de Fermi se a densidade $n$ aumentar por um fator de 8 a partir de um $\varepsilon_{F,1} = 3{,}0\text{ eV}$ inicial.
 
-At $\varepsilon - \mu = k_B T \ln 9$, $e^{\beta(\varepsilon - \mu)} = 9$, so
-$$f(\varepsilon) = \frac{1}{9 + 1} = 0.10, \qquad f(\mu - \Delta) = 1 - 0.10 = 0.90.$$
-Since $\varepsilon_F \propto n^{2/3}$, increasing density by a factor of 8 gives
-$$\varepsilon_{F,2} = \varepsilon_{F,1} \cdot 8^{2/3} = 3.0\text{ eV} \times 4 = 12.0\text{ eV}.$$
-Dimensional check: $n_2/n_1$ and $f(\varepsilon)$ are dimensionless, preserving $\text{eV}$.
+Em $\varepsilon - \mu = k_B T \ln 9$, $e^{\beta(\varepsilon - \mu)} = 9$, então
+$$f(\varepsilon) = \frac{1}{9 + 1} = 0{,}10, \qquad f(\mu - \Delta) = 1 - 0{,}10 = 0{,}90.$$
+Como $\varepsilon_F \propto n^{2/3}$, aumentar a densidade por um fator de 8 dá
+$$\varepsilon_{F,2} = \varepsilon_{F,1} \cdot 8^{2/3} = 3{,}0\text{ eV} \times 4 = 12{,}0\text{ eV}.$$
+Verificação dimensional: $n_2/n_1$ e $f(\varepsilon)$ são adimensionais, preservando $\text{eV}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For $T \ll T_F$, $\mu(T) \approx \varepsilon_F[1 - \frac{\pi^2}{12}(T/T_F)^2]$ stays nearly pinned at $\varepsilon_F$. For $T \gg T_F$, $\mu(T)$ turns strongly negative and $f(\varepsilon) \to e^{-\beta(\varepsilon - \mu)}$ recovers the classical Maxwell-Boltzmann gas. For ultra-relativistic electrons in massive white dwarfs ($\varepsilon = \hbar c k$), $\varepsilon_F = \hbar c (3\pi^2 n)^{1/3} \propto n^{1/3}$ instead of $n^{2/3}$.
+Para $T \ll T_F$, $\mu(T) \approx \varepsilon_F[1 - \frac{\pi^2}{12}(T/T_F)^2]$ permanece quase fixo em $\varepsilon_F$. Para $T \gg T_F$, $\mu(T)$ torna-se fortemente negativo e $f(\varepsilon) \to e^{-\beta(\varepsilon - \mu)}$ recupera o gás clássico de Maxwell-Boltzmann. Para elétrons ultra-relativísticos em anãs brancas massivas ($\varepsilon = \hbar c k$), $\varepsilon_F = \hbar c (3\pi^2 n)^{1/3} \propto n^{1/3}$ em vez de $n^{2/3}$.
 
-### Common mistake
+### Erro comum
 
-Equating the *chemical potential* $\mu(T)$ with the *Fermi energy* $\varepsilon_F$ at high temperatures ($T \gtrsim T_F$) is wrong: $\varepsilon_F$ is a fixed density-dependent constant defined at $T = 0$, whereas $\mu(T)$ decreases with temperature and becomes negative in the classical limit.
+Igualar o *potencial químico* $\mu(T)$ à *energia de Fermi* $\varepsilon_F$ em altas temperaturas ($T \gtrsim T_F$) é incorreto: $\varepsilon_F$ é uma constante fixa dependente da densidade definida em $T = 0$, enquanto $\mu(T)$ diminui com a temperatura e torna-se negativo no limite clássico.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Indistinguishable bosons and fermions in grand canonical ensembles. It leads directly to Degenerate Fermi gas and Sommerfeld expansion.
+Esta aula se baseia em Bósons e férmions indistinguíveis em ensembles grande canônicos. Ela leva diretamente a Gás de Fermi degenerado e expansão de Sommerfeld.

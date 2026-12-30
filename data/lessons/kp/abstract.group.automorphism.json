@@ -1,29 +1,29 @@
 [
   {
-    "label": "Structure-preserving bijections",
-    "section": "Structure-preserving bijections",
+    "label": "Bijeções que preservam a estrutura",
+    "section": "Bijções que preservam a estrutura",
     "subgoals": [
-      "Check bijectivity and the product rule",
-      "Send each element to one of the same order",
-      "Fix the identity"
+      "Verificar a bijetividade e a regra do produto",
+      "Enviar cada elemento a um de mesma ordem",
+      "Fixar o elemento neutro"
     ]
   },
   {
-    "label": "Worked: Aut(Z_5) has four elements",
-    "section": "Worked: Aut(Z_5) has four elements",
+    "label": "Resolvido: Aut(Z_5) tem quatro elementos",
+    "section": "Resolvido: Aut(Z_5) tem quatro elementos",
     "subgoals": [
-      "Fix the image of the generator 1",
-      "Keep images that generate Z_5",
-      "Count the four units mod 5"
+      "Fixar a imagem do gerador 1",
+      "Manter as imagens que geram Z_5",
+      "Contar as quatro unidades módulo 5"
     ]
   },
   {
-    "label": "Inner automorphisms",
-    "section": "Inner automorphisms",
+    "label": "Automorfismos internos",
+    "section": "Automorfismos internos",
     "subgoals": [
-      "Conjugate x by g",
-      "Identify the kernel as Z(G)",
-      "Quotient G by Z(G)"
+      "Conjugar x por g",
+      "Identificar o núcleo como Z(G)",
+      "Quocientar G por Z(G)"
     ]
   }
 ]

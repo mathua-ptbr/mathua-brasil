@@ -1,29 +1,29 @@
 [
   {
-    "label": "The weak topology",
-    "section": "The weak topology",
+    "label": "A topologia fraca",
+    "section": "A topologia fraca",
     "subgoals": [
-      "Test against every bounded functional",
-      "Define weak convergence",
-      "Compare with the weak star topology"
+      "Testar contra todo funcional limitado",
+      "Definir convergência fraca",
+      "Comparar com a topologia fraca-*"
     ]
   },
   {
-    "label": "Weak versus norm",
-    "section": "Weak versus norm",
+    "label": "Fraca versus norma",
+    "section": "Fraca versus norma",
     "subgoals": [
-      "Show norm convergence implies weak convergence",
-      "Give a weakly convergent orthonormal sequence",
-      "Check the norm limit"
+      "Mostrar que a convergência em norma implica convergência fraca",
+      "Dar uma sequência ortonormal fracamente convergente",
+      "Verificar o limite em norma"
     ]
   },
   {
-    "label": "Compactness",
-    "section": "Compactness",
+    "label": "Compacidade",
+    "section": "Compacidade",
     "subgoals": [
-      "State weak compactness in reflexive spaces",
-      "Apply to a bounded sequence",
-      "Extract a weakly convergent subsequence"
+      "Enunciar a compacidade fraca em espaços reflexivos",
+      "Aplicar a uma sequência limitada",
+      "Extrair uma subsequência fracamente convergente"
     ]
   }
 ]

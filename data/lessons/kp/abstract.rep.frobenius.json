@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Induce the representation",
-      "Restrict the other",
-      "Compare multiplicities"
+      "Induzir a representação",
+      "Restringir a outra",
+      "Comparar as multiplicidades"
     ]
   },
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Multiply the dimension",
-      "Multiply by the index",
-      "Confirm the index formula"
+      "Multiplicar a dimensão",
+      "Multiplicar pelo índice",
+      "Confirmar a fórmula do índice"
     ]
   },
   {
-    "label": "Multiplicity",
-    "section": "Multiplicity",
+    "label": "Multiplicidade",
+    "section": "Multiplicidade",
     "subgoals": [
-      "Take the inner product",
-      "Use the subgroup",
-      "Read the integer"
+      "Calcular o produto interno",
+      "Usar o subgrupo",
+      "Ler o número inteiro"
     ]
   }
 ]

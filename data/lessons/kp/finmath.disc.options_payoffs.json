@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of call and put payoffs",
-    "section": "Call and put option payoffs: definition and assumptions",
+    "label": "Definições dos payoffs de compra e de venda",
+    "section": "Payoffs de opções de compra e de venda: definição e hipóteses",
     "subgoals": [
-      "Define European call and put payoffs at expiry using positive-part notation and state the strike domain",
-      "Distinguish option payoff from option profit after subtracting or adding premium",
-      "Identify the expiry boundary S_T = K where both call and put payoffs vanish"
+      "Definir os payoffs de uma opção de compra e de uma opção de venda europeias no vencimento usando a notação de parte positiva e indicar o domínio do preço de exercício",
+      "Distinguir o payoff da opção do lucro da opção após subtrair ou adicionar o prêmio",
+      "Identificar a fronteira de vencimento S_T = K em que tanto o payoff da compra quanto o da venda se anulam"
     ]
   },
   {
-    "label": "Piecewise-linear combination derivation",
-    "section": "Call and put option payoffs: derivation and core formulas",
+    "label": "Dedução da combinação linear por partes",
+    "section": "Payoffs de opções de compra e de venda: dedução e fórmulas principais",
     "subgoals": [
-      "Show that a call payoff is zero below the strike and linear above it with a kink at the strike",
-      "Add a long call and long put at the same strike to derive the straddle payoff as absolute distance",
-      "Explain how short positions reverse payoff signs and create unbounded call loss"
+      "Mostrar que o payoff de uma opção de compra é zero abaixo do preço de exercício e linear acima dele, com um vértice no preço de exercício",
+      "Somar uma compra e uma venda na mesma posição comprada e no mesmo preço de exercício para deduzir o payoff do straddle como distância absoluta",
+      "Explicar como posições vendidas invertem os sinais dos payoffs e criam perda ilimitada na opção de compra"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Call and put option payoffs: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Payoffs de opções de compra e de venda: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute call, put and straddle payoffs at an expiry price above the strike",
-      "Subtract the call premium to obtain profit and distinguish it from payoff",
-      "Check expiry prices at the strike and below the strike for payoff nonnegativity"
+      "Calcular os payoffs da compra, da venda e do straddle em um preço de vencimento acima do preço de exercício",
+      "Subtrair o prêmio da opção de compra para obter o lucro e distingui-lo do payoff",
+      "Verificar os preços de vencimento no preço de exercício e abaixo dele quanto à não negatividade do payoff"
     ]
   }
 ]

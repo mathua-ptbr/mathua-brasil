@@ -1,29 +1,29 @@
 [
   {
-    "label": "Step functions",
-    "section": "Step functions",
+    "label": "Funções escada",
+    "section": "Funções escada",
     "subgoals": [
-      "Write the governing relation for the lebesgue integral",
-      "Substitute the given values in the step functions step",
-      "Simplify and state the step functions result"
+      "Escrever a relação que rege a integral de Lebesgue",
+      "Substituir os valores dados na etapa de funções escada",
+      "Simplificar e indicar o resultado de funções escada"
     ]
   },
   {
-    "label": "Comparison with Riemann",
-    "section": "Comparison with Riemann",
+    "label": "Comparação com Riemann",
+    "section": "Comparação com Riemann",
     "subgoals": [
-      "Write the governing relation for the lebesgue integral",
-      "Substitute the given values in the comparison with riemann step",
-      "Simplify and state the comparison with riemann result"
+      "Escrever a relação que rege a integral de Lebesgue",
+      "Substituir os valores dados na etapa de comparação com Riemann",
+      "Simplificar e indicar o resultado de comparação com Riemann"
     ]
   },
   {
-    "label": "Counting measure",
-    "section": "Counting measure",
+    "label": "Medida de contagem",
+    "section": "Medida de contagem",
     "subgoals": [
-      "Write the governing relation for the lebesgue integral",
-      "Substitute the given values in the counting measure step",
-      "Simplify and state the counting measure result"
+      "Escrever a relação que rege a integral de Lebesgue",
+      "Substituir os valores dados na etapa de medida de contagem",
+      "Simplificar e indicar o resultado de medida de contagem"
     ]
   }
 ]

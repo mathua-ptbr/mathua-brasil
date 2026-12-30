@@ -1,19 +1,19 @@
-# Double integrals over a general region
+# Integrais duplas sobre uma região geral
 
-## Describing the region
+## Descrevendo a região
 
-A double integral over a region that is not a rectangle is computed by letting one variable's limits depend on the other. A region of type I is one where \(a \le x \le b\) and, for each \(x\), \(g_1(x) \le y \le g_2(x)\).
+Uma integral dupla sobre uma região que não é um retângulo é calculada deixando os limites de uma variável dependerem da outra. Uma região do tipo I é aquela em que \(a \le x \le b\) e, para cada \(x\), \(g_1(x) \le y \le g_2(x)\).
 
-The inner integral's limits are then functions rather than numbers, and they are evaluated in the variable the outer integral has already fixed.
+Os limites da integral interna são então funções em vez de números, e são calculados na variável que a integral externa já fixou.
 
-## Setting the limits
+## Estabelecendo os limites
 
-For the triangle \(0 \le y \le x \le 4\), integrating in \(y\) first runs from 0 to \(x\), and then \(x\) runs from 0 to 4. With the integrand 1 the value is the area, \(16/2 = 8\).
+Para o triângulo \(0 \le y \le x \le 4\), integrar primeiro em \(y\) vai de 0 a \(x\), e depois \(x\) vai de 0 a 4. Com o integrando 1, o valor é a área, \(16/2 = 8\).
 
-Writing the region down as inequalities before integrating is the step that prevents a wrong answer, because a limit of integration that is a constant where it should be a function is the usual mistake.
+Escrever a região como inequações antes de integrar é o passo que evita uma resposta errada, porque um limite de integração que é uma constante onde deveria ser uma função é o erro mais comum.
 
-## Choosing an order that fits
+## Escolhendo uma ordem que se adapta
 
-A region can usually be described either way, and one description often gives simpler limits. A triangle bounded by the axes and a line is easy in both, but a region bounded by a parabola and a line is usually easier in the variable whose limits are constant.
+Uma região geralmente pode ser descrita de qualquer uma das duas formas, e uma descrição costuma dar limites mais simples. Um triângulo limitado pelos eixos e por uma reta é fácil nas duas, mas uma região limitada por uma parábola e uma reta costuma ser mais fácil na variável cujos limites são constantes.
 
-The order does not change the value, by Fubini's theorem, but it changes how much work the inner integral is.
+A ordem não altera o valor, pelo teorema de Fubini, mas altera quanto trabalho dá a integral interna.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of Hull-White and calibration",
-    "section": "Hull-White no-arbitrage calibration: definition and assumptions",
+    "label": "Definições de Hull-White e calibração",
+    "section": "Calibração sem arbitragem de Hull-White: definição e hipóteses",
     "subgoals": [
-      "Write the Hull-White short-rate SDE with time-dependent drift theta(t) and constant mean reversion",
-      "State the calibration condition linking theta(t) to the initial forward curve and its slope",
-      "Identify the constant-parameter Vasicek reduction and the Gaussian negative-rate property"
+      "Escrever a EDE da taxa curta de Hull-White com deriva dependente do tempo theta(t) e reversão à média constante",
+      "Enunciar a condição de calibração que liga theta(t) à curva a termo inicial e à sua inclinação",
+      "Identificar a redução ao modelo de Vasicek de parâmetros constantes e a propriedade gaussiana de taxas negativas"
     ]
   },
   {
-    "label": "Affine pricing and drift calibration derivation",
-    "section": "Hull-White no-arbitrage calibration: derivation and core formulas",
+    "label": "Precificação afim e derivação da calibração da deriva",
+    "section": "Calibração sem arbitragem de Hull-White: dedução e fórmulas centrais",
     "subgoals": [
-      "Solve the linear SDE for the Hull-White short rate via an integrating factor",
-      "Derive the affine bond price ansatz with B(tau) equal to (1 - exp(-a tau))/a",
-      "Match the model bond price to the initial discount curve to derive theta(t) and theta(0)"
+      "Resolver a EDE linear para a taxa curta de Hull-White por meio de um fator integrante",
+      "Deduzir o ansatz afim do preço do título com B(tau) igual a (1 - exp(-a tau))/a",
+      "Igualar o preço do título do modelo à curva de desconto inicial para deduzir theta(t) e theta(0)"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Hull-White no-arbitrage calibration: worked example and boundary cases",
+    "label": "Exemplo resolvido e limites",
+    "section": "Calibração sem arbitragem de Hull-White: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute theta at time zero from the initial forward rate, slope and mean reversion",
-      "Compute the expected short rate at a future time for given long-run target and reversion speed",
-      "Explain why a constant-parameter Vasicek model cannot fit an arbitrary initial yield curve"
+      "Calcular theta no instante zero a partir da taxa a termo inicial, da inclinação e da reversão à média",
+      "Calcular a taxa curta esperada em um instante futuro para um dado alvo de longo prazo e velocidade de reversão",
+      "Explicar por que um modelo de Vasicek de parâmetros constantes não consegue ajustar uma curva de juros inicial arbitrária"
     ]
   }
 ]

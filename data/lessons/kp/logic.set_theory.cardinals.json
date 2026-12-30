@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equipotence, cardinal addition and cardinal product",
-    "section": "Equipotence, cardinal addition and cardinal product",
+    "label": "Equipotência, adição e produto de cardinais",
+    "section": "Equipotência, adição cardinal e produto cardinal",
     "subgoals": [
-      "Test whether two finite sets are equipotent by constructing a bijection or matching cardinalities",
-      "Compute the cardinality of a disjoint union and a Cartesian product for finite cardinals",
-      "Show that infinite cardinal addition and multiplication collapse to the larger cardinal when both factors are infinite"
+      "Testar se dois conjuntos finitos são equipotentes construindo uma bijeção ou comparando cardinalidades",
+      "Calcular a cardinalidade de uma união disjunta e de um produto cartesiano para cardinais finitos",
+      "Mostrar que a adição e a multiplicação de cardinais infinitos colapsam para o cardinal maior quando ambos os fatores são infinitos"
     ]
   },
   {
-    "label": "Cantor's theorem and the continuum",
-    "section": "Cantor's theorem and the continuum",
+    "label": "Teorema de Cantor e o contínuo",
+    "section": "O teorema de Cantor e o contínuo",
     "subgoals": [
-      "Prove Cantor's theorem by constructing the diagonal subset D={a in A: a notin f(a)}",
-      "Identify the continuum as the cardinal 2 raised to aleph-zero and count subsets of finite sets",
-      "Explain why 2^k greater than k holds for every cardinal including infinite ones"
+      "Provar o teorema de Cantor construindo o subconjunto diagonal D={a em A: a não pertence a f(a)}",
+      "Identificar o contínuo como o cardinal 2 elevado a aleph-zero e contar subconjuntos de conjuntos finitos",
+      "Explicar por que 2^k maior que k vale para todo cardinal, incluindo os infinitos"
     ]
   },
   {
-    "label": "Finite cardinal arithmetic and counting laws",
-    "section": "Finite cardinal arithmetic and counting laws",
+    "label": "Aritmética cardinal finita e leis de contagem",
+    "section": "Aritmética cardinal finita e leis de contagem",
     "subgoals": [
-      "Count subsets, ordered tuples, injective functions and functions of finite sets from binomial and power formulas",
-      "Apply inclusion-exclusion to a union of two or three finite sets",
-      "Distinguish ordered k-tuples from k-element subsets by comparing falling factorials with binomial coefficients"
+      "Contar subconjuntos, tuplas ordenadas, funções injetoras e funções de conjuntos finitos a partir de fórmulas binomiais e de potências",
+      "Aplicar o princípio da inclusão-exclusão a uma união de dois ou três conjuntos finitos",
+      "Distinguir k-tuplas ordenadas de subconjuntos com k elementos comparando fatoriais decrescentes com coeficientes binomiais"
     ]
   }
 ]

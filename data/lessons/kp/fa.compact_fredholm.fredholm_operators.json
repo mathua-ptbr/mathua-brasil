@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fredholm operators and Atkinson's theorem",
-    "section": "Fredholm operators and Atkinson's theorem",
+    "label": "Operadores de Fredholm e o teorema de Atkinson",
+    "section": "Operadores de Fredholm e o teorema de Atkinson",
     "subgoals": [
-      "State the Fredholm conditions including closed range",
-      "Explain Atkinson's compact-perturbation characterization",
-      "Identify a non-Fredholm injective operator with dense range"
+      "Enunciar as condições de Fredholm, incluindo imagem fechada",
+      "Explicar a caracterização de Atkinson por perturbação compacta",
+      "Identificar um operador injetor que não é de Fredholm com imagem densa"
     ]
   },
   {
-    "label": "Index of shifts and direct sums",
-    "section": "Index of shifts and direct sums",
+    "label": "Índice de deslocamentos e somas diretas",
+    "section": "Índice de deslocamentos e somas diretas",
     "subgoals": [
-      "Compute kernel and cokernel of the unilateral shift",
-      "Derive the index of S^k and its adjoint",
-      "Compute the index of a direct sum of shifts"
+      "Calcular o núcleo e o co-núcleo do deslocamento unilateral",
+      "Deduzir o índice de S^k e de sua adjunta",
+      "Calcular o índice de uma soma direta de deslocamentos"
     ]
   },
   {
-    "label": "Compact perturbation invariance and products",
-    "section": "Compact perturbation invariance and products",
+    "label": "Invariância por perturbação compacta e produtos",
+    "section": "Invariância sob perturbação compacta e produtos",
     "subgoals": [
-      "Prove additivity of index under composition",
-      "Show index invariance under compact perturbations",
-      "Evaluate a product index from two given indices"
+      "Provar a aditividade do índice sob composição",
+      "Mostrar a invariância do índice sob perturbações compactas",
+      "Calcular o índice de um produto a partir de dois índices dados"
     ]
   }
 ]

@@ -1,61 +1,61 @@
-# Wiener measure and the Feynman-Kac formula
+# Medida de Wiener e a fórmula de Feynman-Kac
 
-While the real-time Feynman path integral $\int e^{iS[x]/\hbar}\mathcal{D}x$ lacks a countably additive complex measure on path space, rotating time to the imaginary (Euclidean) axis $t \mapsto -i\beta$ converts the oscillatory unitary group $e^{-itH}$ into the heat-type contraction semigroup $e^{-\beta H}$. On the Euclidean side, the kinetic factor $\exp(-\frac{1}{2}\int_0^\beta |\dot{\omega}(s)|^2\,ds)\,\mathcal{D}\omega$ is rigorously realized as **Wiener measure** — the probability law of Brownian motion. The Feynman-Kac formula expresses the entire quantum Euclidean propagator $(e^{-\beta(-\frac{1}{2}\Delta + V)}\psi)(x)$ as an exact expectation over Brownian paths weighted by the potential functional $\exp(-\int_0^\beta V(\omega(s))\,ds)$.
+Embora a integral de caminho de Feynman em tempo real $\int e^{iS[x]/\hbar}\mathcal{D}x$ não possua uma medida complexa enumeravelmente aditiva no espaço de caminhos, a rotação do tempo para o eixo imaginário (euclidiano) $t \mapsto -i\beta$ converte o grupo unitário oscilatório $e^{-itH}$ no semigrupo de contração do tipo calor $e^{-\beta H}$. Do lado euclidiano, o fator cinético $\exp(-\frac{1}{2}\int_0^\beta |\dot{\omega}(s)|^2\,ds)\,\mathcal{D}\omega$ é rigorosamente realizado como a **medida de Wiener** — a lei de probabilidade do movimento browniano. A fórmula de Feynman-Kac expressa todo o propagador euclidiano quântico $(e^{-\beta(-\frac{1}{2}\Delta + V)}\psi)(x)$ como uma esperança exata sobre caminhos brownianos ponderados pelo funcional de potencial $\exp(-\int_0^\beta V(\omega(s))\,ds)$.
 
-## Wiener measure and the free heat kernel
+## Medida de Wiener e o núcleo de calor livre
 
-For $H_0 = -\frac{1}{2}\Delta$ on $L^2(\mathbb{R}^d)$, the semigroup $e^{-\beta H_0}$ ($\beta > 0$) has integral kernel equal to the Gaussian transition density of $d$-dimensional standard Brownian motion:
+Para $H_0 = -\frac{1}{2}\Delta$ em $L^2(\mathbb{R}^d)$, o semigrupo $e^{-\beta H_0}$ ($\beta > 0$) tem núcleo integral igual à densidade de transição gaussiana do movimento browniano padrão $d$-dimensional:
 $$p_\beta(x, y) = (2\pi\beta)^{-d/2}\exp\!\left(-\frac{|x - y|^2}{2\beta}\right).$$
-Wiener's theorem constructs a unique Borel probability measure $\mathbb{P}_x$ on the path space $C([0, \infty), \mathbb{R}^d)$ of continuous trajectories $\omega$ starting at $\omega(0) = x$ whose finite-dimensional distributions at $0 < t_1 < \dots < t_n$ are the products $\prod_{j=1}^n p_{t_j - t_{j-1}}(x_{j-1}, x_j)$. Almost every Brownian path is continuous yet nowhere differentiable, with quadratic variation $\mathbb{E}_x[|\omega(t) - x|^2] = d\cdot t$.
+O teorema de Wiener constrói uma única medida de probabilidade de Borel $\mathbb{P}_x$ no espaço de caminhos $C([0, \infty), \mathbb{R}^d)$ de trajetórias contínuas $\omega$ começando em $\omega(0) = x$ cujas distribuições finito-dimensionais em $0 < t_1 < \dots < t_n$ são os produtos $\prod_{j=1}^n p_{t_j - t_{j-1}}(x_{j-1}, x_j)$. Quase todo caminho browniano é contínuo, porém não diferenciável em nenhum ponto, com variação quadrática $\mathbb{E}_x[|\omega(t) - x|^2] = d\cdot t$.
 
-## Feynman-Kac path integral representation
+## Representação por integral de caminho de Feynman-Kac
 
-Adding a real potential $V$ bounded below (for instance, continuous and bounded below or in Kato class) modifies the free heat semigroup $e^{-\beta H_0}$ by weighting each Brownian trajectory $\omega$ starting at $x$ by $\exp(-\int_0^\beta V(\omega(s))\,ds)$:
+Adicionar um potencial real $V$ limitado inferiormente (por exemplo, contínuo e limitado inferiormente ou na classe de Kato) modifica o semigrupo de calor livre $e^{-\beta H_0}$ ponderando cada trajetória browniana $\omega$ começando em $x$ por $\exp(-\int_0^\beta V(\omega(s))\,ds)$:
 $$\bigl(e^{-\beta(-\frac{1}{2}\Delta + V)}\psi\bigr)(x) = \mathbb{E}_x\!\left[\exp\!\left(-\int_0^\beta V(\omega(s))\,ds\right)\psi(\omega(\beta))\right].$$
-Intuitively, paths visiting regions of high potential $V$ are exponentially suppressed, while paths lingering near potential minima dominate the expectation as $\beta \to \infty$.
+Intuitivamente, caminhos que visitam regiões de potencial alto $V$ são exponencialmente suprimidos, enquanto caminhos que permanecem próximos de mínimos do potencial dominam a esperança quando $\beta \to \infty$.
 
-## Positivity improving, ground-state energy and diamagnetic bounds
+## Melhoria de positividade, energia do estado fundamental e cotas diamagnéticas
 
-Because the integrand $\exp(-\int_0^\beta V(\omega(s))\,ds)$ is strictly positive, the kernel of $e^{-\beta H}$ is strictly positive everywhere on $\mathbb{R}^d \times \mathbb{R}^d$. By the Perron-Frobenius theorem, this immediately implies that if $H$ has a ground-state eigenvalue $E_0 = \inf\sigma(H)$, then $E_0$ is **nondegenerate** and its ground-state eigenfunction $\psi_0$ can be chosen strictly positive ($\psi_0(x) > 0$ everywhere). Moreover, extracting the large-$\beta$ decay rate recovers $E_0 = -\lim_{\beta \to \infty} \frac{1}{\beta}\ln \langle \psi, e^{-\beta H}\psi \rangle$ for any nonnegative test function $\psi \not\equiv 0$.
+Como o integrando $\exp(-\int_0^\beta V(\omega(s))\,ds)$ é estritamente positivo, o núcleo de $e^{-\beta H}$ é estritamente positivo em todo $\mathbb{R}^d \times \mathbb{R}^d$. Pelo teorema de Perron-Frobenius, isso implica imediatamente que, se $H$ tem um autovalor de estado fundamental $E_0 = \inf\sigma(H)$, então $E_0$ é **não degenerado** e sua autofunção de estado fundamental $\psi_0$ pode ser escolhida estritamente positiva ($\psi_0(x) > 0$ em todo lugar). Além disso, extrair a taxa de decaimento para $\beta$ grande recupera $E_0 = -\lim_{\beta \to \infty} \frac{1}{\beta}\ln \langle \psi, e^{-\beta H}\psi \rangle$ para qualquer função de teste não negativa $\psi \not\equiv 0$.
 
-## Definition
+## Definição
 
-Let $\Omega_x = \{\omega \in C([0, \infty), \mathbb{R}^d) : \omega(0) = x\}$. **Wiener measure** $\mathbb{P}_x$ is the unique probability measure on $\Omega_x$ under which the coordinate process $B_t(\omega) = \omega(t)$ has independent Gaussian increments $B_t - B_s \sim \mathcal{N}(0, (t-s)I_d)$ for $0 \le s < t$. The **Feynman-Kac semigroup** for $H = -\frac{1}{2}\Delta + V$ at Euclidean time $\beta > 0$ is
+Seja $\Omega_x = \{\omega \in C([0, \infty), \mathbb{R}^d) : \omega(0) = x\}$. A **medida de Wiener** $\mathbb{P}_x$ é a única medida de probabilidade em $\Omega_x$ sob a qual o processo coordenado $B_t(\omega) = \omega(t)$ tem incrementos gaussianos independentes $B_t - B_s \sim \mathcal{N}(0, (t-s)I_d)$ para $0 \le s < t$. O **semigrupo de Feynman-Kac** para $H = -\frac{1}{2}\Delta + V$ no tempo euclidiano $\beta > 0$ é
 $$(T_\beta \psi)(x) = \mathbb{E}_x\!\left[\exp\!\left(-\int_0^\beta V(B_s)\,ds\right)\psi(B_\beta)\right].$$
 
-## Theorem
+## Teorema
 
-**Feynman-Kac Formula.** Let $V \in C(\mathbb{R}^d, \mathbb{R})$ be continuous and bounded from below ($V(x) \ge -M$); let $H = -\frac{1}{2}\Delta + V$ be the self-adjoint Schrodinger operator on $L^2(\mathbb{R}^d)$. Then for every $\beta > 0$ and every $\psi \in L^2(\mathbb{R}^d)$,
-$$\bigl(e^{-\beta H}\psi\bigr)(x) = \mathbb{E}_x\!\left[\exp\!\left(-\int_0^\beta V(B_s)\,ds\right)\psi(B_\beta)\right] \qquad \text{for almost every }x \in \mathbb{R}^d.$$
+**Fórmula de Feynman-Kac.** Seja $V \in C(\mathbb{R}^d, \mathbb{R})$ contínuo e limitado inferiormente ($V(x) \ge -M$); seja $H = -\frac{1}{2}\Delta + V$ o operador de Schrödinger autoadjunto em $L^2(\mathbb{R}^d)$. Então, para todo $\beta > 0$ e toda $\psi \in L^2(\mathbb{R}^d)$,
+$$\bigl(e^{-\beta H}\psi\bigr)(x) = \mathbb{E}_x\!\left[\exp\!\left(-\int_0^\beta V(B_s)\,ds\right)\psi(B_\beta)\right] \qquad \text{para quase todo }x \in \mathbb{R}^d.$$
 
-## Proof
+## Demonstração
 
-First verify the formula for bounded continuous $V \in C_b(\mathbb{R}^d)$ using the Trotter product formula. Since $H_0 = -\frac{1}{2}\Delta \ge 0$ and $V$ is bounded, $H = H_0 + V$ is self-adjoint on $\mathcal{D}(H_0)$ and Trotter's theorem yields strong convergence:
-$$e^{-\beta(H_0 + V)}\psi = \lim_{n \to \infty} \bigl(e^{-(\beta/n)H_0} e^{-(\beta/n)V}\bigr)^n \psi \qquad \text{in }L^2(\mathbb{R}^d).$$
-Write out the $n$-fold composition using the free Gaussian kernel $p_{\beta/n}(x, y)$:
+Primeiro, verifique a fórmula para $V \in C_b(\mathbb{R}^d)$ contínuo e limitado usando a fórmula do produto de Trotter. Como $H_0 = -\frac{1}{2}\Delta \ge 0$ e $V$ é limitado, $H = H_0 + V$ é autoadjunto em $\mathcal{D}(H_0)$ e o teorema de Trotter fornece convergência forte:
+$$e^{-\beta(H_0 + V)}\psi = \lim_{n \to \infty} \bigl(e^{-(\beta/n)H_0} e^{-(\beta/n)V}\bigr)^n \psi \qquad \text{em }L^2(\mathbb{R}^d).$$
+Escreva a composição $n$-vezes usando o núcleo gaussiano livre $p_{\beta/n}(x, y)$:
 $$\Bigl(\bigl(e^{-(\beta/n)H_0} e^{-(\beta/n)V}\bigr)^n \psi\Bigr)(x) = \int_{\mathbb{R}^{dn}} \prod_{j=1}^n p_{\beta/n}(x_{j-1}, x_j)\,\exp\!\left(-\frac{\beta}{n}\sum_{j=1}^n V(x_j)\right)\psi(x_n)\,dx_1\cdots dx_n$$
-with $x_0 = x$. By the finite-dimensional distribution property of Wiener measure $\mathbb{P}_x$, this $n$-fold integral equals the path-space expectation
+com $x_0 = x$. Pela propriedade das distribuições finito-dimensionais da medida de Wiener $\mathbb{P}_x$, essa integral $n$-vezes é igual à esperança no espaço de caminhos
 $$\mathbb{E}_x\!\left[\exp\!\left(-\frac{\beta}{n}\sum_{j=1}^n V(B_{j\beta/n})\right)\psi(B_\beta)\right].$$
-For every continuous Brownian path $s \mapsto B_s$, the Riemann sum $\frac{\beta}{n}\sum_{j=1}^n V(B_{j\beta/n})$ converges pointwise to $\int_0^\beta V(B_s)\,ds$ as $n \to \infty$, while remaining uniformly bounded by $\beta\|V\|_\infty$. By the dominated convergence theorem, the expectation converges to $\mathbb{E}_x[\exp(-\int_0^\beta V(B_s)\,ds)\psi(B_\beta)]$. Since strong $L^2$-convergence implies a.e. convergence along a subsequence, the two sides coincide a.e. Finally, for $V$ bounded below ($V \ge -M$), approximate by truncated potentials $V_R = \min(V, R)$ and pass to the monotone limit $R \to \infty$ using monotone convergence on the expectation and monotone form convergence for $H_R \to H$.
+Para todo caminho browniano contínuo $s \mapsto B_s$, a soma de Riemann $\frac{\beta}{n}\sum_{j=1}^n V(B_{j\beta/n})$ converge pontualmente para $\int_0^\beta V(B_s)\,ds$ quando $n \to \infty$, permanecendo uniformemente limitada por $\beta\|V\|_\infty$. Pelo teorema da convergência dominada, a esperança converge para $\mathbb{E}_x[\exp(-\int_0^\beta V(B_s)\,ds)\psi(B_\beta)]$. Como a convergência forte em $L^2$ implica convergência quase certa ao longo de uma subsequência, os dois lados coincidem quase certamente. Por fim, para $V$ limitado inferiormente ($V \ge -M$), aproxime por potenciais truncados $V_R = \min(V, R)$ e passe ao limite monótono $R \to \infty$ usando convergência monótona na esperança e convergência monótona de formas para $H_R \to H$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the constant shifted potential $V(x) = V_0$ on $\mathbb{R}$ and a linear potential $V(x) = g x$ on $\mathbb{R}$ (for $g > 0$, on a test function $\psi(x) \equiv 1$ over finite Euclidean time $\beta$). For $V(x) = gx$, the path integral $\int_0^\beta g B_s\,ds$ with $B_0 = x$ is a Gaussian random variable:
+Considere o potencial constante deslocado $V(x) = V_0$ em $\mathbb{R}$ e um potencial linear $V(x) = g x$ em $\mathbb{R}$ (para $g > 0$, sobre uma função de teste $\psi(x) \equiv 1$ em tempo euclidiano finito $\beta$). Para $V(x) = gx$, a integral de caminho $\int_0^\beta g B_s\,ds$ com $B_0 = x$ é uma variável aleatória gaussiana:
 $$Y = \int_0^\beta g B_s\,ds = g\beta x + g\int_0^\beta (B_s - x)\,ds.$$
-Its mean is $\mu = g\beta x$ and its variance is computed using $\operatorname{Cov}(B_s - x, B_u - x) = \min(s, u)$:
+Sua média é $\mu = g\beta x$ e sua variância é calculada usando $\operatorname{Cov}(B_s - x, B_u - x) = \min(s, u)$:
 $$\operatorname{Var}(Y) = g^2 \int_0^\beta \int_0^\beta \min(s, u)\,ds\,du = g^2 \cdot 2\int_0^\beta \left(\int_0^u s\,ds\right)du = g^2 \int_0^\beta u^2\,du = \frac{g^2 \beta^3}{3}.$$
-Evaluating the moment-generating function $\mathbb{E}[e^{-Y}] = e^{-\mu + \frac{1}{2}\operatorname{Var}(Y)}$ gives the exact Feynman-Kac evolution
+Calcular a função geradora de momentos $\mathbb{E}[e^{-Y}] = e^{-\mu + \frac{1}{2}\operatorname{Var}(Y)}$ fornece a evolução exata de Feynman-Kac
 $$\bigl(e^{-\beta H} \mathbf{1}\bigr)(x) = \exp\!\left(-g\beta x + \frac{g^2 \beta^3}{6}\right).$$
-For $g = 3$, $\beta = 2$ and $x = 1$, the exponent is $-3(2)(1) + \frac{9(8)}{6} = -6 + 12 = 6$, yielding $e^6$.
+Para $g = 3$, $\beta = 2$ e $x = 1$, o expoente é $-3(2)(1) + \frac{9(8)}{6} = -6 + 12 = 6$, resultando em $e^6$.
 
-## Counterexample
+## Contraexemplo
 
-If $V(x)$ is unbounded below too violently — for instance $V(x) = -x^4$ on $\mathbb{R}$ — the Feynman-Kac expectation $\mathbb{E}_x[\exp(\int_0^\beta B_s^4\,ds)]$ diverges to $+\infty$ for every $\beta > 0$ because Brownian tails $\mathbb{P}_x(\sup_{s\le\beta}|B_s| > R) \sim e^{-R^2/(2\beta)}$ cannot suppress $e^{+\beta R^4}$. Correspondingly, $H = -\frac{1}{2}\frac{d^2}{dx^2} - x^4$ fails to be essentially self-adjoint on $C_c^{\infty}(\mathbb{R})$ (it has deficiency indices $(2, 2)$ because classical particles reach infinity in finite time!).
+Se $V(x)$ é ilimitado inferiormente de forma demasiado violenta — por exemplo, $V(x) = -x^4$ em $\mathbb{R}$ — a esperança de Feynman-Kac $\mathbb{E}_x[\exp(\int_0^\beta B_s^4\,ds)]$ diverge para $+\infty$ para todo $\beta > 0$, pois as caudas brownianas $\mathbb{P}_x(\sup_{s\le\beta}|B_s| > R) \sim e^{-R^2/(2\beta)}$ não conseguem suprimir $e^{+\beta R^4}$. Correspondentemente, $H = -\frac{1}{2}\frac{d^2}{dx^2} - x^4$ deixa de ser essencialmente autoadjunto em $C_c^{\infty}(\mathbb{R})$ (ele tem índices de deficiência $(2, 2)$ porque partículas clássicas atingem o infinito em tempo finito!).
 
-### Common mistake
+### Erro comum
 
-Learners often think that Wiener measure concentrates on smooth (differentiable) paths where the formal action $\int_0^\beta \frac{1}{2}\dot{\omega}(s)^2\,ds$ is finite. In reality, the set of paths differentiable at even a single point has Wiener measure **zero**; the kinetic term $\exp(-\frac{1}{2}\int \dot{\omega}^2\,ds)$ is absorbed entirely into the Gaussian cylinder measure $\mathbb{P}_x$ and cannot be separated from $\mathcal{D}\omega$.
+Os estudantes frequentemente pensam que a medida de Wiener se concentra em caminhos suaves (diferenciáveis) onde a ação formal $\int_0^\beta \frac{1}{2}\dot{\omega}(s)^2\,ds$ é finita. Na realidade, o conjunto de caminhos diferenciáveis em pelo menos um único ponto tem medida de Wiener **nula**; o termo cinético $\exp(-\frac{1}{2}\int \dot{\omega}^2\,ds)$ é inteiramente absorvido na medida gaussiana de cilindros $\mathbb{P}_x$ e não pode ser separado de $\mathcal{D}\omega$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Stone's theorem and strongly continuous unitary groups and Brownian motion. It provides the foundation for Trotter product formula and Feynman path integrals.
+Esta aula se baseia no teorema de Stone e em grupos unitários fortemente contínuos e no movimento browniano. Ela fornece a base para a fórmula do produto de Trotter e as integrais de caminho de Feynman.

@@ -1,17 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
-    "subgoals": ["State the Hausdorff separation axiom", "Find disjoint neighborhoods", "Apply to distinct points"]
+    "label": "Definição",
+    "section": "Definição",
+    "subgoals": [
+      "Enunciar o axioma de separação de Hausdorff",
+      "Encontrar vizinhanças disjuntas",
+      "Aplicar a pontos distintos"
+    ]
   },
   {
-    "label": "Examples and non-examples",
-    "section": "Examples and non-examples",
-    "subgoals": ["See metric spaces are Hausdorff", "Spot indiscrete failure", "Contrast discrete vs indiscrete"]
+    "label": "Exemplos e não exemplos",
+    "section": "Exemplos e não exemplos",
+    "subgoals": [
+      "Ver que espaços métricos são de Hausdorff",
+      "Identificar a falha na topologia indiscreta",
+      "Contrastar discreta e indiscreta"
+    ]
   },
   {
-    "label": "Metric spaces are Hausdorff",
-    "section": "Metric spaces are Hausdorff",
-    "subgoals": ["Use epsilon = d(x,y)/2", "Build the separating balls", "Conclude the proof"]
+    "label": "Espaços métricos são de Hausdorff",
+    "section": "Espaços métricos são de Hausdorff",
+    "subgoals": [
+      "Usar épsilon = d(x,y)/2",
+      "Construir as bolas separadoras",
+      "Concluir a demonstração"
+    ]
   }
 ]

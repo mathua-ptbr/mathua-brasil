@@ -1,21 +1,21 @@
-# Acyclic coloring
+# Coloração acíclica
 
-An acyclic colouring is proper and every two colour classes induce a forest.
+Uma coloração acíclica é própria e cada duas classes de cores induzem uma floresta.
 
-## The definition
+## A definição
 
-A proper colouring is acyclic when the union of any two colour classes is a forest. Equivalently, no cycle uses only two colours.
+Uma coloração própria é acíclica quando a união de quaisquer duas classes de cores é uma floresta. De forma equivalente, nenhum ciclo usa apenas duas cores.
 
-## The bound
+## A cota
 
-Every graph of maximum degree \(\Delta\) has an acyclic colouring with \(O(\Delta^{4/3})\) colours, and the current best bounds are close to that order. Trees and complete graphs sit at the two extremes.
+Todo grafo de grau máximo \(\Delta\) tem uma coloração acíclica com \(O(\Delta^{4/3})\) cores, e as melhores cotas atuais estão próximas dessa ordem. Árvores e grafos completos ficam nos dois extremos.
 
-## Basic values
+## Valores básicos
 
-A tree has acyclic chromatic number two, because two colours already give a forest. The complete graph \(K_n\) needs \(n\) colours, since any two classes meet in at most one edge. A cycle \(C_n\) needs three colours.
+Uma árvore tem número cromático acíclico dois, porque duas cores já dão uma floresta. O grafo completo \(K_n\) precisa de \(n\) cores, já que quaisquer duas classes se encontram em no máximo uma aresta. Um ciclo \(C_n\) precisa de três cores.
 
-To check your understanding, colour properly, state the degree bound and colour a tree.
+Para verificar seu entendimento, faça uma coloração própria, enuncie a cota de grau e colore uma árvore.
 
-Forbidding bichromatic cycles is much stronger than forbidding monochromatic edges.
+Proibir ciclos bicromáticos é muito mais forte do que proibir arestas monocromáticas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

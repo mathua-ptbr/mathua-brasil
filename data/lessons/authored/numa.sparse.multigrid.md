@@ -1,21 +1,21 @@
 # Multigrid
 
-Multigrid attacks smooth error on a coarse grid and oscillatory error on the fine grid. One cycle reduces error at every frequency, so the iteration count barely grows with the grid size.
+O multigrid ataca o erro suave em uma malha grossa e o erro oscilatório na malha fina. Um ciclo reduz o erro em todas as frequências, de modo que o número de iterações quase não cresce com o tamanho da malha.
 
-## Smoothing
+## Suavização
 
-A few Jacobi or Gauss-Seidel sweeps remove high-frequency error quickly. The remaining error is smooth and can be represented on a coarser grid.
+Algumas varreduras de Jacobi ou Gauss-Seidel removem rapidamente o erro de alta frequência. O erro restante é suave e pode ser representado em uma malha mais grossa.
 
-## The cycle
+## O ciclo
 
-Restriction transfers the residual down, a coarse solve corrects it and prolongation interpolates the correction back. The V-cycle visits each level once.
+A restrição transfere o resíduo para baixo, uma solução grossa o corrige e a prolongação interpola a correção de volta. O ciclo V visita cada nível uma vez.
 
-## Complexity
+## Complexidade
 
-With geometric coarsening the number of levels is \(\log_2 n\) and the work per cycle is proportional to the number of unknowns. That is optimal for a linear solver.
+Com o engrossamento geométrico, o número de níveis é \(\log_2 n\) e o trabalho por ciclo é proporcional ao número de incógnitas. Isso é ótimo para um solucionador linear.
 
-To check your understanding, damp the high frequencies, restrict the residual and count the levels.
+Para verificar seu entendimento, amorteça as altas frequências, restrinja o resíduo e conte os níveis.
 
-Multigrid is the rare method whose cost per unknown does not grow with the grid.
+O multigrid é o método raro cujo custo por incógnita não cresce com a malha.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

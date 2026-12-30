@@ -1,29 +1,29 @@
 [
   {
-    "label": "Generating a topology from smaller pieces",
-    "section": "Generating a topology from smaller pieces",
+    "label": "Gerando uma topologia a partir de peças menores",
+    "section": "Gerando uma topologia a partir de peças menores",
     "subgoals": [
-      "Check every open is a union of basis elements",
-      "Check the intersection condition",
-      "Use balls as the metric basis"
+      "Verificar que todo aberto é uma união de elementos da base",
+      "Verificar a condição de interseção",
+      "Usar bolas como base da métrica"
     ]
   },
   {
-    "label": "Worked: open intervals generate the line",
-    "section": "Worked: open intervals generate the line",
+    "label": "Resolvido: intervalos abertos geram a reta",
+    "section": "Resolvido: intervalos abertos geram a reta",
     "subgoals": [
-      "Cover an open set by intervals",
-      "Intersect two intervals",
-      "Keep an interval inside the intersection"
+      "Cobrir um conjunto aberto por intervalos",
+      "Interseção de dois intervalos",
+      "Manter um intervalo dentro da interseção"
     ]
   },
   {
-    "label": "Basis versus subbasis",
-    "section": "Basis versus subbasis",
+    "label": "Base versus sub-base",
+    "section": "Base versus sub-base",
     "subgoals": [
-      "Intersect subbasis elements finitely",
-      "Union basis elements",
-      "Compare the two generating steps"
+      "Interseccionar elementos da sub-base finitamente",
+      "Unir elementos da base",
+      "Comparar as duas etapas de geração"
     ]
   }
 ]

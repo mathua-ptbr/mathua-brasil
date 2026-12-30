@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Compute the norm",
-      "Write the ratio",
-      "Check the generator"
+      "Calcular a norma",
+      "Escrever a razão",
+      "Verificar o gerador"
     ]
   },
   {
-    "label": "Vanishing",
-    "section": "Vanishing",
+    "label": "Anulamento",
+    "section": "Anulamento",
     "subgoals": [
-      "Take the cocycle",
-      "Apply the ratio",
-      "Show triviality"
+      "Tomar o cociclo",
+      "Aplicar a razão",
+      "Mostrar a trivialidade"
     ]
   },
   {
-    "label": "Norm kernel",
-    "section": "Norm kernel",
+    "label": "Núcleo da norma",
+    "section": "Núcleo da norma",
     "subgoals": [
-      "Count the kernel",
-      "Compare with the degree",
-      "Confirm the size"
+      "Contar o núcleo",
+      "Comparar com o grau",
+      "Confirmar o tamanho"
     ]
   }
 ]

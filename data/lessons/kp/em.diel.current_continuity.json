@@ -1,29 +1,29 @@
 [
   {
-    "label": "Current density, drift velocity and total current",
-    "section": "Current density, drift velocity and total current",
+    "label": "Densidade de corrente, velocidade de deriva e corrente total",
+    "section": "Densidade de corrente, velocidade de deriva e corrente total",
     "subgoals": [
-      "Calculate current density J = n q v_d from carrier density, charge and drift speed",
-      "Compute macroscopic current I from current density flux through an area",
-      "Relate conventional current direction to the drift velocity of negative electrons"
+      "Calcular a densidade de corrente J = n q v_d a partir da densidade de portadores, da carga e da velocidade de deriva",
+      "Calcular a corrente macroscópica I a partir do fluxo da densidade de corrente através de uma área",
+      "Relacionar o sentido convencional da corrente à velocidade de deriva dos elétrons negativos"
     ]
   },
   {
-    "label": "Local charge conservation via the continuity equation",
-    "section": "Local charge conservation via the continuity equation",
+    "label": "Conservação local da carga pela equação da continuidade",
+    "section": "Conservação local da carga pela equação da continuidade",
     "subgoals": [
-      "Compute div J for a spatially varying current density field",
-      "Apply partial rho / partial t = -div J to find local charge accumulation rate",
-      "Identify steady-current regimes where div J = 0"
+      "Calcular div J para um campo de densidade de corrente que varia espacialmente",
+      "Aplicar a relação parcial rho / parcial t = -div J para encontrar a taxa de acúmulo local de carga",
+      "Identificar regimes de corrente estacionária em que div J = 0"
     ]
   },
   {
-    "label": "Net outward current and enclosed charge decay rate",
-    "section": "Net outward current and enclosed charge decay rate",
+    "label": "Corrente líquida para fora e taxa de decaimento da carga envolvida",
+    "section": "Corrente líquida para fora e taxa de decaimento da carga encerrada",
     "subgoals": [
-      "Relate net outward current through a closed surface to -dQ_enc/dt",
-      "Compute exponential charge relaxation time tau = epsilon / sigma in a conductor",
-      "Verify SI units connecting A/m^3 and C/(m^3 s)"
+      "Relacionar a corrente líquida para fora através de uma superfície fechada a -dQ_enc/dt",
+      "Calcular o tempo de relaxação exponencial da carga tau = epsilon / sigma em um condutor",
+      "Verificar as unidades do SI que conectam A/m^3 e C/(m^3 s)"
     ]
   }
 ]

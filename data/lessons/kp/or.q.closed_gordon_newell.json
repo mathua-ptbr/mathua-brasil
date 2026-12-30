@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed network states and MVA definitions",
-    "section": "Definition and notation",
+    "label": "Estados de rede fechada e definições de MVA",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define fixed population N, service demands, visit ratios and throughput",
-      "Write the Gordon-Newell product form over population-conserving states",
-      "Write the MVA response, throughput and queue-length recursion"
+      "Definir população fixa N, demandas de serviço, razões de visita e vazão",
+      "Escrever a forma produto de Gordon-Newell sobre estados que conservam a população",
+      "Escrever a recursão de MVA para tempo de resposta, vazão e comprimento de fila"
     ]
   },
   {
-    "label": "Arrival theorem and bottleneck derivation",
-    "section": "Assumptions and derivation",
+    "label": "Teorema da chegada e derivação do gargalo",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive R_i(n)=s_i(1+Q_i(n-1)) from the arrival theorem and Little's law",
-      "Derive system throughput X(n)=n/sum R_i(n)",
-      "Explain why asymptotic throughput is bounded by reciprocal of the largest service time"
+      "Deduzir R_i(n)=s_i(1+Q_i(n-1)) a partir do teorema da chegada e da lei de Little",
+      "Deduzir a vazão do sistema X(n)=n/soma R_i(n)",
+      "Explicar por que a vazão assintótica é limitada pelo inverso do maior tempo de serviço"
     ]
   },
   {
-    "label": "Mean-value analysis calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de análise de valor médio",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Iterate two-node MVA for a small customer population",
-      "Compute final throughput and node queue length from the recursion",
-      "Calculate bottleneck throughput bound from three service times"
+      "Iterar a MVA de dois nós para uma pequena população de clientes",
+      "Calcular a vazão final e o comprimento de fila do nó a partir da recursão",
+      "Calcular o limite de vazão do gargalo a partir de três tempos de serviço"
     ]
   }
 ]

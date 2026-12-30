@@ -1,19 +1,19 @@
-# Complex-step differentiation
+# Diferenciação por passo complexo
 
-The complex step evaluates a real function at a complex argument and reads the derivative from the imaginary part. It has no subtractive cancellation, so the step can be extremely small.
+O passo complexo calcula uma função real em um argumento complexo e lê a derivada a partir da parte imaginária. Não há cancelamento subtrativo, então o passo pode ser extremamente pequeno.
 
-## The formula
+## A fórmula
 
-For an analytic function, the imaginary part of the value at a point shifted by an imaginary step divided by the step equals the derivative to second order. No difference of two nearly equal real numbers appears.
+Para uma função analítica, a parte imaginária do valor em um ponto deslocado por um passo imaginário dividida pelo passo é igual à derivada até segunda ordem. Não aparece nenhuma diferença de dois números reais quase iguais.
 
-## The step size
+## O tamanho do passo
 
-The step can be as small as a fraction of machine precision, because cancellation is absent. The accuracy is then limited by the second-order truncation term rather than by rounding.
+O passo pode ser tão pequeno quanto uma fração da precisão de máquina, porque o cancelamento está ausente. A precisão fica então limitada pelo termo de truncamento de segunda ordem, e não pelo arredondamento.
 
-## The requirement
+## O requisito
 
-The function must be analytic and the code must accept complex arguments. Branch cuts, absolute values and comparisons break analyticity, so the technique applies to a restricted but useful class.
+A função deve ser analítica e o código deve aceitar argumentos complexos. Cortes de ramificação, valores absolutos e comparações quebram a analiticidade, então a técnica se aplica a uma classe restrita, mas útil.
 
-To check your understanding, shift by an imaginary step, avoid cancellation and require analyticity.
+Para verificar seu entendimento, desloque por um passo imaginário, evite o cancelamento e exija analiticidade.
 
-Complex-step differentiation buys near machine-precision derivatives at the price of a complex-aware implementation.
+A diferenciação por passo complexo proporciona derivadas com precisão próxima à de máquina ao custo de uma implementação que lida com números complexos.

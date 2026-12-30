@@ -1,29 +1,29 @@
 [
   {
-    "label": "The approximation",
-    "section": "The approximation",
+    "label": "A aproximação",
+    "section": "A aproximação",
     "subgoals": [
-      "Write the Stirling formula",
-      "Evaluate it at a small n",
-      "Compare with the exact factorial"
+      "Escrever a fórmula de Stirling",
+      "Calculá-la para um n pequeno",
+      "Comparar com o fatorial exato"
     ]
   },
   {
-    "label": "Where the constants come from",
-    "section": "Where the constants come from",
+    "label": "De onde vêm as constantes",
+    "section": "De onde vêm as constantes",
     "subgoals": [
-      "Name the source of the square root factor",
-      "Explain the base e from the ratio",
-      "Estimate the first correction"
+      "Nomear a origem do fator de raiz quadrada",
+      "Explicar a base e a partir da razão",
+      "Estimar a primeira correção"
     ]
   },
   {
-    "label": "Counting digits",
-    "section": "Counting digits",
+    "label": "Contando algarismos",
+    "section": "Contando algarismos",
     "subgoals": [
-      "Convert a digit count to a logarithm",
-      "Evaluate at n equal to one hundred",
-      "Check the count against the exact value"
+      "Converter uma contagem de algarismos em um logaritmo",
+      "Calcular para n igual a cem",
+      "Conferir a contagem com o valor exato"
     ]
   }
 ]

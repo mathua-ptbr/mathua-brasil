@@ -1,29 +1,29 @@
 [
   {
-    "label": "2.2 The Limit of a Function",
-    "section": "2.2 The Limit of a Function",
+    "label": "2.2 O Limite de uma Função",
+    "section": "2.2 O Limite de uma Função",
     "subgoals": [
-      "Tabulate f near a from both sides",
-      "Read the trend toward L",
-      "Estimate (x^2-1)/(x-1) to 2 at x = 1"
+      "Tabelar f próximo de a por ambos os lados",
+      "Ler a tendência em direção a L",
+      "Estimar (x^2-1)/(x-1) tendendo a 2 em x = 1"
     ]
   },
   {
-    "label": "Intuitive Definition of a Limit",
-    "section": "Intuitive Definition of a Limit",
+    "label": "Definição Intuitiva de Limite",
+    "section": "Definição Intuitiva de um Limite",
     "subgoals": [
-      "Fix eps and trap f within eps of L",
-      "Find d-window around a",
-      "Test the table against y = x+1"
+      "Fixar épsilon e prender f dentro de épsilon de L",
+      "Encontrar a janela d em torno de a",
+      "Testar a tabela em relação a y = x+1"
     ]
   },
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write |f(x)-L| < eps past d",
-      "Solve d = eps/2 for linear f",
-      "Confirm one-sided agreement"
+      "Escrever |f(x)-L| < épsilon além de d",
+      "Resolver d = épsilon/2 para f linear",
+      "Confirmar a concordância lateral"
     ]
   }
 ]

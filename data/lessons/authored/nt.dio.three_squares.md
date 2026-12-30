@@ -1,21 +1,21 @@
-# Sums of three squares
+# Somas de três quadrados
 
-Legendre's three-square theorem decides exactly which integers are sums of three squares. The obstruction is a single residue pattern modulo eight.
+O teorema dos três quadrados de Legendre decide exatamente quais números inteiros são somas de três quadrados. O obstáculo é um único padrão de resíduo módulo oito.
 
-## The theorem
+## O teorema
 
-An integer is a sum of three squares unless it has the form four to the a times a number congruent to seven modulo eight. The power of four can be divided out.
+Um número inteiro é uma soma de três quadrados, a menos que tenha a forma quatro elevado a a vezes um número congruente a sete módulo oito. A potência de quatro pode ser dividida fora.
 
-## The obstruction
+## O obstáculo
 
-Numbers congruent to seven modulo eight cannot be written as three squares. Reducing modulo eight shows that three squares never sum to seven.
+Números congruentes a sete módulo oito não podem ser escritos como três quadrados. Reduzir módulo oito mostra que três quadrados nunca somam sete.
 
-## Descent
+## Descida
 
-If a number is a sum of three squares and divisible by four, all three squares are even. Dividing by four preserves representability, which is why the power of four is irrelevant.
+Se um número é uma soma de três quadrados e é divisível por quatro, todos os três quadrados são pares. Dividir por quatro preserva a representabilidade, e é por isso que a potência de quatro é irrelevante.
 
-To check your understanding, state the excluded form, reduce modulo eight and assume divisibility by four.
+Para verificar seu entendimento, declare a forma excluída, reduza módulo oito e suponha a divisibilidade por quatro.
 
-Three squares fail on one residue class modulo eight, and the failure survives multiplication by powers of four.
+Três quadrados falham em uma classe de resíduo módulo oito, e a falha sobrevive à multiplicação por potências de quatro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

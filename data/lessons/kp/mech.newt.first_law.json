@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inertial frames and force-free motion",
-    "section": "Inertial frames and force-free motion",
+    "label": "Referenciais inerciais e movimento livre de forças",
+    "section": "Referenciais inerciais e movimento livre de forças",
     "subgoals": [
-      "Determine whether a reference frame is inertial from the trajectory of a force-free particle",
-      "Predict the future position of a force-free particle from its initial position and constant velocity",
-      "Verify Galilean invariance of constant-velocity motion between two inertial frames"
+      "Determinar se um referencial é inercial a partir da trajetória de uma partícula livre de forças",
+      "Prever a posição futura de uma partícula livre de forças a partir de sua posição inicial e velocidade constante",
+      "Verificar a invariância galileana do movimento com velocidade constante entre dois referenciais inerciais"
     ]
   },
   {
-    "label": "Translational equilibrium and balancing forces",
-    "section": "Translational equilibrium and balancing forces",
+    "label": "Equilíbrio de translação e forças em equilíbrio",
+    "section": "Equilíbrio de translação e forças que se equilibram",
     "subgoals": [
-      "Resolve concurrent forces into Cartesian components and solve sum F_x = 0 and sum F_y = 0",
-      "Find the magnitude and components of a single equilibrant force that balances two or three given forces",
-      "Compute steady-cruise thrust or cable tension when external resistive forces are specified"
+      "Decompor forças concorrentes em componentes cartesianas e resolver soma F_x = 0 e soma F_y = 0",
+      "Encontrar o módulo e as componentes de uma única força equilibrante que equilibra duas ou três forças dadas",
+      "Calcular o empuxo de cruzeiro constante ou a tração do cabo quando forças de resistência externas são especificadas"
     ]
   },
   {
-    "label": "Distinguishing zero net force from zero motion",
-    "section": "Distinguishing zero net force from zero motion",
+    "label": "Distinguir força resultante nula de movimento nulo",
+    "section": "Distinguir força resultante nula de movimento nulo",
     "subgoals": [
-      "Identify zero net force for objects moving at constant nonzero velocity",
-      "Calculate the force needed to maintain constant velocity against steady resistance",
-      "Contrast static equilibrium at rest with dynamic equilibrium in uniform rectilinear motion"
+      "Identificar força resultante nula para objetos que se movem com velocidade constante não nula",
+      "Calcular a força necessária para manter velocidade constante contra resistência constante",
+      "Contrastar o equilíbrio estático em repouso com o equilíbrio dinâmico em movimento retilíneo uniforme"
     ]
   }
 ]

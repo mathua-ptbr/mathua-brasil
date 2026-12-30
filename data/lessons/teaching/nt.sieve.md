@@ -1,30 +1,30 @@
-# Sieve of Eratosthenes and Brun's Sieve
+# Crivo de Eratóstenes e o crivo de Brun
 
-**Sieve of Eratosthenes:** List 2 through \(n\), then for each prime \(p\) cross out multiples starting at \(p^2\); survivors are prime. It runs in \(n \log \log n\) time. Brun's sieve truncates the same idea to prove upper bounds, e.g. that reciprocal twin primes converge.
+**Crivo de Eratóstenes:** Liste de 2 até \(n\) e, para cada primo \(p\), risque os múltiplos começando em \(p^2\); os sobreviventes são primos. Ele roda em tempo \(n \log \log n\). O crivo de Brun trunca a mesma ideia para provar cotas superiores, por exemplo, que os recíprocos dos primos gêmeos convergem.
 
-## Worked: sieving to 30
+## Resolvido: crivando até 30
 
-Sift with \(p = 2, 3, 5\) (the primes up to the square root of 30):
-1. Cross out multiples of 2 from 4 upward: 4, 6, 8, and so on.
-2. Cross out multiples of 3 from 9 upward: 9, 15, 21, and so on (6 and 12 already gone).
-3. Cross out multiples of 5 from 25 upward: only 25 is new; survivors are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+Crive com \(p = 2, 3, 5\) (os primos até a raiz quadrada de 30):
+1. Risque os múltiplos de 2 a partir de 4: 4, 6, 8, e assim por diante.
+2. Risque os múltiplos de 3 a partir de 9: 9, 15, 21, e assim por diante (6 e 12 já foram riscados).
+3. Risque os múltiplos de 5 a partir de 25: apenas 25 é novo; os sobreviventes são 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
 
-So 10 primes up to 30 fall out of 3 passes: each composite's smallest factor was already handled.
+Assim, 10 primos até 30 resultam de 3 passagens: o menor fator de cada composto já havia sido tratado.
 
-## Worked: why start at p squared
+## Resolvido: por que começar em p ao quadrado
 
-Every composite below \(p^2\) was already crossed out by a smaller prime:
-1. Take \(p = 5\): candidates below 25 like 15 or 21 carry a factor 3 or below.
-2. In general a composite \(m\) below \(p^2\) has a prime factor at most the square root of \(m\), hence below \(p\).
-3. So starting at \(p^2\) skips redundant work with no misses.
+Todo composto abaixo de \(p^2\) já foi riscado por um primo menor:
+1. Tome \(p = 5\): candidatos abaixo de 25, como 15 ou 21, carregam um fator 3 ou menor.
+2. Em geral, um composto \(m\) abaixo de \(p^2\) tem um fator primo no máximo igual à raiz quadrada de \(m\), portanto menor que \(p\).
+3. Logo, começar em \(p^2\) evita trabalho redundante sem deixar lacunas.
 
-So the \(p^2\) start is bookkeeping, not a trick: smaller primes already covered the range below.
+Assim, o início em \(p^2\) é contabilidade, não um truque: os primos menores já cobriram o intervalo abaixo.
 
-## Worked: Brun's bound on twins
+## Resolvido: a cota de Brun sobre os gêmeos
 
-Brun's sieve caps twin-prime counts where Eratosthenes would overcount:
-1. Naive inclusion-exclusion over all primes up to 100 has over 33 million terms (25 primes) and is infeasible.
-2. Brun truncates the alternating sum after a few terms, keeping an upper bound: twins up to \(x\) number at most about \(x/(\log x)^2\) up to a constant.
-3. Summing that bound shows reciprocal twin primes converge (Brun's constant), without deciding whether twins are infinite.
+O crivo de Brun limita a contagem de primos gêmeos onde Eratóstenes supercontaria:
+1. A inclusão-exclusão ingênua sobre todos os primos até 100 tem mais de 33 milhões de termos (25 primos) e é inviável.
+2. Brun trunca a soma alternada após alguns termos, mantendo uma cota superior: os gêmeos até \(x\) somam no máximo cerca de \(x/(\log x)^2\) a menos de uma constante.
+3. Somar essa cota mostra que os recíprocos dos primos gêmeos convergem (constante de Brun), sem decidir se os gêmeos são infinitos.
 
-So truncation trades exactness for control: an upper bound strong enough to settle convergence.
+Assim, o truncamento troca exatidão por controle: uma cota superior forte o bastante para estabelecer a convergência.

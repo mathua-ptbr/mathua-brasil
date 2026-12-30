@@ -1,7 +1,7 @@
 [
   {
     "id": "dsa.foundations.cost",
-    "label": "Cost models and asymptotic notation",
+    "label": "Modelos de custo e notação assintótica",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.foundations",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "dsa.foundations.recurrences",
-    "label": "Recurrences and divide-and-conquer analysis",
+    "label": "Recorrências e análise de divisão e conquista",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.foundations",
     "grading_type": "numeric",
@@ -32,7 +32,7 @@
   },
   {
     "id": "dsa.arrays.invariant",
-    "label": "Arrays, loops and loop invariants",
+    "label": "Vetores, laços e invariantes de laço",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.foundations",
     "grading_type": "numeric",
@@ -47,7 +47,7 @@
   },
   {
     "id": "dsa.sorting.lower_bound",
-    "label": "The comparison-sorting lower bound",
+    "label": "O limite inferior da ordenação por comparação",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.sorting",
     "grading_type": "numeric",
@@ -62,7 +62,7 @@
   },
   {
     "id": "dsa.sorting.merge",
-    "label": "Merge sort: merging, stability and recurrence",
+    "label": "Mergesort: intercalação, estabilidade e recorrência",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.sorting",
     "grading_type": "numeric",
@@ -78,7 +78,7 @@
   },
   {
     "id": "dsa.sorting.quick",
-    "label": "Quicksort: partitioning and expected time",
+    "label": "Quicksort: particionamento e tempo esperado",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.sorting",
     "grading_type": "numeric",
@@ -94,7 +94,7 @@
   },
   {
     "id": "dsa.sorting.heap",
-    "label": "Heaps, heapsort and priority queues",
+    "label": "Heaps, heapsort e filas de prioridades",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.sorting",
     "grading_type": "numeric",
@@ -110,7 +110,7 @@
   },
   {
     "id": "dsa.search.binary",
-    "label": "Binary search and ordered-search invariants",
+    "label": "Busca binária e invariantes de busca ordenada",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.search",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "dsa.hashing",
-    "label": "Hash tables, load factor and amortized resizing",
+    "label": "Tabelas hash, fator de carga e redimensionamento amortizado",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.search",
     "grading_type": "numeric",
@@ -142,7 +142,7 @@
   },
   {
     "id": "dsa.trees.bst",
-    "label": "Binary search trees",
+    "label": "Árvores binárias de busca",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.trees",
     "grading_type": "numeric",
@@ -157,7 +157,7 @@
   },
   {
     "id": "dsa.trees.balanced",
-    "label": "Balanced search trees",
+    "label": "Árvores de busca balanceadas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.trees",
     "grading_type": "numeric",
@@ -172,7 +172,7 @@
   },
   {
     "id": "dsa.sets.unionfind",
-    "label": "Union-find with ranking and path compression",
+    "label": "União e busca com ranking e compressão de caminhos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.trees",
     "grading_type": "tuple",
@@ -187,7 +187,7 @@
   },
   {
     "id": "dsa.graphs.traversal",
-    "label": "Breadth-first and depth-first traversal",
+    "label": "Busca em largura e em profundidade",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graphs",
     "grading_type": "ordering",
@@ -204,7 +204,7 @@
   },
   {
     "id": "dsa.graphs.shortest",
-    "label": "Dijkstra's algorithm and shortest paths",
+    "label": "Algoritmo de Dijkstra e caminhos mínimos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graphs",
     "grading_type": "tuple",
@@ -220,7 +220,7 @@
   },
   {
     "id": "dsa.graphs.mst",
-    "label": "Kruskal's and Prim's minimum spanning trees",
+    "label": "Árvores geradoras mínimas de Kruskal e Prim",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graphs",
     "grading_type": "numeric",
@@ -237,7 +237,7 @@
   },
   {
     "id": "dsa.ds.amortized_aggregate",
-    "label": "Amortized analysis: aggregate and accounting methods",
+    "label": "Análise amortizada: métodos agregado e contábil",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -256,7 +256,7 @@
   },
   {
     "id": "dsa.ds.potential_method",
-    "label": "Potential method for amortized bounds",
+    "label": "Método do potencial para cotas amortizadas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -273,7 +273,7 @@
   },
   {
     "id": "dsa.ds.dynamic_arrays",
-    "label": "Dynamic arrays and geometric table doubling",
+    "label": "Vetores dinâmicos e duplicação geométrica da tabela",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -290,7 +290,7 @@
   },
   {
     "id": "dsa.ds.deque_circular",
-    "label": "Circular buffers, deques and monotonic queues",
+    "label": "Buffers circulares, deques e filas monotônicas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -307,7 +307,7 @@
   },
   {
     "id": "dsa.ds.skip_lists",
-    "label": "Skip lists and randomized level towers",
+    "label": "Listas com saltos e torres de níveis aleatórios",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -326,7 +326,7 @@
   },
   {
     "id": "dsa.ds.treaps",
-    "label": "Randomized treaps and split-merge operations",
+    "label": "Treaps aleatórios e operações de divisão e junção",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -345,7 +345,7 @@
   },
   {
     "id": "dsa.ds.avl_rotations",
-    "label": "AVL tree height balance and rotations",
+    "label": "Balanceamento de altura e rotações em árvores AVL",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -362,7 +362,7 @@
   },
   {
     "id": "dsa.ds.red_black_trees",
-    "label": "Red-black trees and black-height invariants",
+    "label": "Árvores rubro-negras e invariantes de altura negra",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -379,7 +379,7 @@
   },
   {
     "id": "dsa.ds.order_statistic_trees",
-    "label": "Order-statistic augmented search trees",
+    "label": "Árvores de busca aumentadas com estatísticas de ordem",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -396,7 +396,7 @@
   },
   {
     "id": "dsa.ds.interval_trees",
-    "label": "Interval trees and overlap queries",
+    "label": "Árvores de intervalos e consultas de sobreposição",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -413,7 +413,7 @@
   },
   {
     "id": "dsa.ds.b_trees",
-    "label": "B-trees and external-memory branching",
+    "label": "Árvores B e ramificação em memória externa",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -430,7 +430,7 @@
   },
   {
     "id": "dsa.ds.b_plus_trees",
-    "label": "B+ trees and sequential leaf range scans",
+    "label": "Árvores B+ e varreduras sequenciais de folhas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -447,7 +447,7 @@
   },
   {
     "id": "dsa.ds.splay_trees",
-    "label": "Splay trees and self-adjusting access",
+    "label": "Árvores splay e acesso autoajustável",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -466,7 +466,7 @@
   },
   {
     "id": "dsa.ds.d_ary_heaps",
-    "label": "d-ary heaps and meldable leftist heaps",
+    "label": "Heaps d-ários e heaps leftistas meldáveis",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -483,7 +483,7 @@
   },
   {
     "id": "dsa.ds.binomial_heaps",
-    "label": "Binomial trees and binomial heaps",
+    "label": "Árvores binomiais e heaps binomiais",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -500,7 +500,7 @@
   },
   {
     "id": "dsa.ds.fibonacci_heaps",
-    "label": "Fibonacci heaps and O(1) amortized decrease-key",
+    "label": "Heaps de Fibonacci e decrease-key amortizado O(1)",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -519,7 +519,7 @@
   },
   {
     "id": "dsa.ds.pairing_heaps",
-    "label": "Pairing heaps and multi-pass merging",
+    "label": "Heaps de emparelhamento e intercalação multipasso",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -536,7 +536,7 @@
   },
   {
     "id": "dsa.ds.dsu_ackermann",
-    "label": "Inverse Ackermann analysis of disjoint-set union",
+    "label": "Análise do inverso de Ackermann para união e busca",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -555,7 +555,7 @@
   },
   {
     "id": "dsa.ds.dsu_rollback",
-    "label": "Rollback union-find and dynamic connectivity offline",
+    "label": "União e busca com rollback e conectividade dinâmica offline",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -572,7 +572,7 @@
   },
   {
     "id": "dsa.ds.link_cut_trees",
-    "label": "Heavy-light decomposition and link-cut trees",
+    "label": "Decomposição pesada-leve e link-cut trees",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.data_structures",
     "grading_type": "numeric",
@@ -589,7 +589,7 @@
   },
   {
     "id": "dsa.hp.universal_hashing",
-    "label": "Universal hash families and collision bounds",
+    "label": "Famílias de hash universais e cotas de colisão",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -608,7 +608,7 @@
   },
   {
     "id": "dsa.hp.k_independent",
-    "label": "k-wise independent hash functions",
+    "label": "Funções de hash k-independentes",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -625,7 +625,7 @@
   },
   {
     "id": "dsa.hp.perfect_hashing",
-    "label": "Two-level FKS static perfect hashing",
+    "label": "Hashing perfeito estático FKS de dois níveis",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -642,7 +642,7 @@
   },
   {
     "id": "dsa.hp.open_addressing",
-    "label": "Linear, quadratic and double-hashing probes",
+    "label": "Sondagens linear, quadrática e duplo hash",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -659,7 +659,7 @@
   },
   {
     "id": "dsa.hp.robin_hood",
-    "label": "Robin Hood hashing and probe-distance variance",
+    "label": "Robin Hood hashing e variância da distância de sondagem",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -676,7 +676,7 @@
   },
   {
     "id": "dsa.hp.cuckoo_hashing",
-    "label": "Cuckoo hashing and O(1) worst-case lookup",
+    "label": "Cuckoo hashing e busca O(1) no pior caso",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -693,7 +693,7 @@
   },
   {
     "id": "dsa.hp.consistent_hashing",
-    "label": "Consistent hashing on a hash ring",
+    "label": "Hashing consistente em um anel de hash",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -710,7 +710,7 @@
   },
   {
     "id": "dsa.hp.bloom_filters",
-    "label": "Bloom filters and false-positive tradeoffs",
+    "label": "Filtros de Bloom e compromissos de falsos positivos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -727,7 +727,7 @@
   },
   {
     "id": "dsa.hp.counting_cuckoo_filter",
-    "label": "Counting Bloom and cuckoo membership filters",
+    "label": "Filtros de pertinência Counting Bloom e cuckoo",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -746,7 +746,7 @@
   },
   {
     "id": "dsa.hp.count_min_sketch",
-    "label": "Count-Min sketch for heavy hitters",
+    "label": "Count-Min sketch para itens frequentes",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -763,7 +763,7 @@
   },
   {
     "id": "dsa.hp.count_sketch",
-    "label": "Count Sketch and median-of-signed estimates",
+    "label": "Count Sketch e estimativas pela mediana dos sinais",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -780,7 +780,7 @@
   },
   {
     "id": "dsa.hp.flajolet_martin",
-    "label": "Distinct counting and trailing-zero estimators",
+    "label": "Contagem de distintos e estimadores de zeros à direita",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -797,7 +797,7 @@
   },
   {
     "id": "dsa.hp.hyperloglog",
-    "label": "HyperLogLog stochastic averaging",
+    "label": "Média estocástica do HyperLogLog",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -814,7 +814,7 @@
   },
   {
     "id": "dsa.hp.minhash",
-    "label": "MinHash sketches and Jaccard similarity",
+    "label": "Sketches MinHash e similaridade de Jaccard",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -831,7 +831,7 @@
   },
   {
     "id": "dsa.hp.lsh",
-    "label": "Locality-sensitive hashing for nearest neighbors",
+    "label": "Hashing sensível à localidade para vizinhos mais próximos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.hashing_probabilistic",
     "grading_type": "numeric",
@@ -848,7 +848,7 @@
   },
   {
     "id": "dsa.rs.prefix_sums",
-    "label": "One- and two-dimensional prefix sums and difference arrays",
+    "label": "Somas de prefixo unidimensionais e bidimensionais e vetores de diferenças",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -865,7 +865,7 @@
   },
   {
     "id": "dsa.rs.fenwick_bit",
-    "label": "Fenwick trees (binary indexed trees)",
+    "label": "Árvores de Fenwick (árvores binárias indexadas)",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -882,7 +882,7 @@
   },
   {
     "id": "dsa.rs.fenwick_2d",
-    "label": "Range-update Fenwick trees and 2D BITs",
+    "label": "Árvores de Fenwick com atualização de intervalo e BITs 2D",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -899,7 +899,7 @@
   },
   {
     "id": "dsa.rs.segment_tree",
-    "label": "Segment trees for associative range queries",
+    "label": "Árvores de segmentos para consultas de intervalo associativas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -918,7 +918,7 @@
   },
   {
     "id": "dsa.rs.lazy_propagation",
-    "label": "Segment trees with lazy range propagation",
+    "label": "Árvores de segmentos com propagação preguiçosa de intervalo",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -935,7 +935,7 @@
   },
   {
     "id": "dsa.rs.segment_beats",
-    "label": "Dynamic and implicit sparse segment trees",
+    "label": "Árvores de segmentos dinâmicas e implícitas esparsas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -952,7 +952,7 @@
   },
   {
     "id": "dsa.rs.sparse_table",
-    "label": "Sparse tables and O(1) idempotent RMQ",
+    "label": "Tabelas esparsas e RMQ idempotente O(1)",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -969,7 +969,7 @@
   },
   {
     "id": "dsa.rs.cartesian_rmq",
-    "label": "Cartesian trees and linear-space LCA-RMQ reduction",
+    "label": "Árvores cartesianas e redução LCA-RMQ em espaço linear",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -988,7 +988,7 @@
   },
   {
     "id": "dsa.rs.sqrt_decomp",
-    "label": "Square-root decomposition and Mo's offline algorithm",
+    "label": "Decomposição por raiz quadrada e algoritmo offline de Mo",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1005,7 +1005,7 @@
   },
   {
     "id": "dsa.rs.persistent_segtree",
-    "label": "Path copying and persistent segment trees",
+    "label": "Cópia de caminho e árvores de segmentos persistentes",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1022,7 +1022,7 @@
   },
   {
     "id": "dsa.rs.wavelet_trees",
-    "label": "Wavelet trees for rank, quantile and range counting",
+    "label": "Wavelet trees para rank, quantil e contagem em intervalos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1039,7 +1039,7 @@
   },
   {
     "id": "dsa.rs.kd_trees",
-    "label": "k-d trees for multidimensional point search",
+    "label": "Árvores k-d para busca de pontos multidimensionais",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1056,7 +1056,7 @@
   },
   {
     "id": "dsa.rs.quadtrees_octrees",
-    "label": "Quadtrees and octrees for spatial subdivision",
+    "label": "Quadtrees e octrees para subdivisão espacial",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1073,7 +1073,7 @@
   },
   {
     "id": "dsa.rs.range_trees",
-    "label": "Orthogonal range trees and fractional cascading",
+    "label": "Árvores de intervalos ortogonais e cascata fracionária",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1090,7 +1090,7 @@
   },
   {
     "id": "dsa.rs.r_trees",
-    "label": "R-trees and bounding-box spatial indexes",
+    "label": "Árvores R e índices espaciais por caixas delimitadoras",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1109,7 +1109,7 @@
   },
   {
     "id": "dsa.rs.euler_tour_trees",
-    "label": "Euler tour flattening and subtree range queries",
+    "label": "Achatamento por passeio de Euler e consultas de subárvore em intervalos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1128,7 +1128,7 @@
   },
   {
     "id": "dsa.rs.binary_lifting",
-    "label": "Binary lifting and O(log n) lowest common ancestor",
+    "label": "Levantamento binário e ancestral comum mais baixo em O(log n)",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.range_spatial",
     "grading_type": "numeric",
@@ -1147,7 +1147,7 @@
   },
   {
     "id": "dsa.str.tries",
-    "label": "Prefix tries and compressed radix trees",
+    "label": "Tries de prefixo e árvores radix comprimidas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1164,7 +1164,7 @@
   },
   {
     "id": "dsa.str.kmp_prefix",
-    "label": "Prefix function and Knuth-Morris-Pratt matching",
+    "label": "Função prefixo e casamento de Knuth-Morris-Pratt",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1181,7 +1181,7 @@
   },
   {
     "id": "dsa.str.z_algorithm",
-    "label": "Z-array and linear-time pattern search",
+    "label": "Vetor Z e busca de padrões em tempo linear",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1198,7 +1198,7 @@
   },
   {
     "id": "dsa.str.rabin_karp",
-    "label": "Polynomial rolling hashes and Rabin-Karp matching",
+    "label": "Hashes polinomiais rolantes e casamento de Rabin-Karp",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1215,7 +1215,7 @@
   },
   {
     "id": "dsa.str.boyer_moore",
-    "label": "Boyer-Moore bad-character and good-suffix shifts",
+    "label": "Deslocamentos de caractere ruim e sufixo bom de Boyer-Moore",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1232,7 +1232,7 @@
   },
   {
     "id": "dsa.str.aho_corasick",
-    "label": "Aho-Corasick multi-pattern automaton",
+    "label": "Autômato de Aho-Corasick para múltiplos padrões",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1251,7 +1251,7 @@
   },
   {
     "id": "dsa.str.manacher",
-    "label": "Manacher's linear-time palindromic substrings",
+    "label": "Subcadeias palindrômicas em tempo linear de Manacher",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1268,7 +1268,7 @@
   },
   {
     "id": "dsa.str.suffix_array",
-    "label": "Suffix arrays and prefix-doubling construction",
+    "label": "Vetores de sufixos e construção por duplicação de prefixos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1285,7 +1285,7 @@
   },
   {
     "id": "dsa.str.sa_is",
-    "label": "Induced sorting and linear-time suffix arrays",
+    "label": "Ordenação induzida e vetores de sufixos em tempo linear",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1302,7 +1302,7 @@
   },
   {
     "id": "dsa.str.lcp_kasai",
-    "label": "LCP arrays and Kasai's linear-time algorithm",
+    "label": "Vetores LCP e algoritmo de Kasai em tempo linear",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1319,7 +1319,7 @@
   },
   {
     "id": "dsa.str.suffix_trees",
-    "label": "Suffix trees and Ukkonen's online construction",
+    "label": "Árvores de sufixos e construção online de Ukkonen",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1338,7 +1338,7 @@
   },
   {
     "id": "dsa.str.suffix_automaton",
-    "label": "Suffix automaton and endpos equivalence classes",
+    "label": "Autômato de sufixos e classes de equivalência endpos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1357,7 +1357,7 @@
   },
   {
     "id": "dsa.str.bwt",
-    "label": "Burrows-Wheeler transform and LF-mapping",
+    "label": "Transformada de Burrows-Wheeler e mapeamento LF",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1374,7 +1374,7 @@
   },
   {
     "id": "dsa.str.fm_index",
-    "label": "FM-index and backward compressed string search",
+    "label": "Índice FM e busca comprimida de cadeias para trás",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "dsa.str.edit_distance_dp",
-    "label": "Levenshtein edit distance and Hirschberg linear space",
+    "label": "Distância de edição de Levenshtein e espaço linear de Hirschberg",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1410,7 +1410,7 @@
   },
   {
     "id": "dsa.str.lyndon_duval",
-    "label": "Lyndon words and Duval's factorization",
+    "label": "Palavras de Lyndon e fatoração de Duval",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1427,7 +1427,7 @@
   },
   {
     "id": "dsa.str.bitap_approx",
-    "label": "Bit-parallel string matching and k-mismatch search",
+    "label": "Casamento de cadeias bit-paralelo e busca com k diferenças",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.strings",
     "grading_type": "numeric",
@@ -1444,7 +1444,7 @@
   },
   {
     "id": "dsa.gf.bellman_ford",
-    "label": "Bellman-Ford and negative-cycle detection",
+    "label": "Bellman-Ford e detecção de ciclos negativos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1463,7 +1463,7 @@
   },
   {
     "id": "dsa.gf.floyd_warshall",
-    "label": "Floyd-Warshall all-pairs shortest paths",
+    "label": "Caminhos mínimos entre todos os pares de Floyd-Warshall",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1480,7 +1480,7 @@
   },
   {
     "id": "dsa.gf.johnson_apsp",
-    "label": "Johnson's reweighting for sparse all-pairs shortest paths",
+    "label": "Reponderação de Johnson para caminhos mínimos entre todos os pares em grafos esparsos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1499,7 +1499,7 @@
   },
   {
     "id": "dsa.gf.topo_dag_dp",
-    "label": "Topological sorting and DAG dynamic programming",
+    "label": "Ordenação topológica e programação dinâmica em DAG",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1518,7 +1518,7 @@
   },
   {
     "id": "dsa.gf.tarjan_scc",
-    "label": "Tarjan and Kosaraju strongly connected components",
+    "label": "Componentes fortemente conexas de Tarjan e Kosaraju",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "dsa.gf.bridges_articulation",
-    "label": "Bridges, articulation points and biconnected components",
+    "label": "Pontes, vértices de corte e componentes biconexas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1556,7 +1556,7 @@
   },
   {
     "id": "dsa.gf.two_sat",
-    "label": "Implication graphs and linear-time 2-SAT",
+    "label": "Grafos de implicação e 2-SAT em tempo linear",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1575,7 +1575,7 @@
   },
   {
     "id": "dsa.gf.mst_boruvka",
-    "label": "Cut property, Boruvka MST and cycle elimination",
+    "label": "Propriedade do corte, AGM de Boruvka e eliminação de ciclos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1592,7 +1592,7 @@
   },
   {
     "id": "dsa.gf.ford_fulkerson",
-    "label": "Residual networks and Ford-Fulkerson max flow",
+    "label": "Redes residuais e fluxo máximo de Ford-Fulkerson",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1611,7 +1611,7 @@
   },
   {
     "id": "dsa.gf.edmonds_karp",
-    "label": "Edmonds-Karp shortest augmenting paths",
+    "label": "Caminhos aumentantes mais curtos de Edmonds-Karp",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1628,7 +1628,7 @@
   },
   {
     "id": "dsa.gf.dinic_flow",
-    "label": "Level graphs and Dinic's blocking-flow algorithm",
+    "label": "Grafos de níveis e algoritmo de fluxo em blocos de Dinic",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1645,7 +1645,7 @@
   },
   {
     "id": "dsa.gf.push_relabel",
-    "label": "Push-relabel preflow max-flow algorithms",
+    "label": "Algoritmos de pré-fluxo push-relabel para fluxo máximo",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1662,7 +1662,7 @@
   },
   {
     "id": "dsa.gf.min_cost_max_flow",
-    "label": "Successive shortest paths for min-cost max-flow",
+    "label": "Caminhos mínimos sucessivos para fluxo máximo de custo mínimo",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "dsa.gf.hopcroft_karp",
-    "label": "Hopcroft-Karp bipartite matching in O(E sqrt(V))",
+    "label": "Emparelhamento bipartido de Hopcroft-Karp em O(E sqrt(V))",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1700,7 +1700,7 @@
   },
   {
     "id": "dsa.gf.hungarian_matching",
-    "label": "Hungarian algorithm for weighted bipartite assignment",
+    "label": "Algoritmo húngaro para designação bipartida ponderada",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1719,7 +1719,7 @@
   },
   {
     "id": "dsa.gf.blossom_edmonds",
-    "label": "Edmonds' blossom algorithm for general matching",
+    "label": "Algoritmo da flor de Edmonds para emparelhamento geral",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1736,7 +1736,7 @@
   },
   {
     "id": "dsa.gf.eulerian_hierholzer",
-    "label": "Hierholzer's algorithm for Eulerian tours",
+    "label": "Algoritmo de Hierholzer para passeios eulerianos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1755,7 +1755,7 @@
   },
   {
     "id": "dsa.gf.spfa_dial",
-    "label": "0-1 BFS, Dial's buckets and A* heuristic search",
+    "label": "BFS 0-1, baldes de Dial e busca heurística A*",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.graph_flow",
     "grading_type": "numeric",
@@ -1774,7 +1774,7 @@
   },
   {
     "id": "dsa.ga.orientation_predicates",
-    "label": "Cross-product orientation and segment intersection",
+    "label": "Orientação por produto vetorial e interseção de segmentos",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1793,7 +1793,7 @@
   },
   {
     "id": "dsa.ga.convex_hull",
-    "label": "Convex hull: Graham scan and Andrew's monotone chain",
+    "label": "Fecho convexo: varredura de Graham e cadeia monótona de Andrew",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1812,7 +1812,7 @@
   },
   {
     "id": "dsa.ga.rotating_calipers",
-    "label": "Rotating calipers: diameter and minimum bounding box",
+    "label": "Paquímetros rotativos: diâmetro e caixa delimitadora mínima",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1829,7 +1829,7 @@
   },
   {
     "id": "dsa.ga.sweep_line",
-    "label": "Bentley-Ottmann sweep-line segment intersections",
+    "label": "Interseções de segmentos por linha de varredura de Bentley-Ottmann",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1848,7 +1848,7 @@
   },
   {
     "id": "dsa.ga.closest_pair",
-    "label": "Divide-and-conquer closest pair of points",
+    "label": "Par de pontos mais próximo por divisão e conquista",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1867,7 +1867,7 @@
   },
   {
     "id": "dsa.ga.point_in_polygon",
-    "label": "Polygon area, point-in-polygon and ear clipping",
+    "label": "Área de polígono, ponto em polígono e recorte de orelhas",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1884,7 +1884,7 @@
   },
   {
     "id": "dsa.ga.half_plane_inter",
-    "label": "Half-plane intersection and linear programming in 2D",
+    "label": "Interseção de semiplanos e programação linear em 2D",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1901,7 +1901,7 @@
   },
   {
     "id": "dsa.ga.voronoi_delaunay",
-    "label": "Voronoi diagrams, Delaunay triangulations and duality",
+    "label": "Diagramas de Voronoi, triangulações de Delaunay e dualidade",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1920,7 +1920,7 @@
   },
   {
     "id": "dsa.ga.fft_poly_mult",
-    "label": "FFT polynomial multiplication and NTT",
+    "label": "Multiplicação de polinômios por FFT e NTT",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1939,7 +1939,7 @@
   },
   {
     "id": "dsa.ga.randomized_algs",
-    "label": "Las Vegas and Monte Carlo randomized algorithms",
+    "label": "Algoritmos aleatorizados de Las Vegas e Monte Carlo",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1958,7 +1958,7 @@
   },
   {
     "id": "dsa.ga.karger_min_cut",
-    "label": "Karger's randomized contraction for global min-cut",
+    "label": "Contração aleatorizada de Karger para corte mínimo global",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1977,7 +1977,7 @@
   },
   {
     "id": "dsa.ga.approx_vertex_cover",
-    "label": "Approximation ratios: vertex cover and metric TSP",
+    "label": "Razões de aproximação: cobertura por vértices e TSP métrico",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -1996,7 +1996,7 @@
   },
   {
     "id": "dsa.ga.greedy_set_cover",
-    "label": "Set cover harmonic approximation and PTAS knapsack",
+    "label": "Aproximação harmônica para cobertura de conjuntos e PTAS para mochila",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -2015,7 +2015,7 @@
   },
   {
     "id": "dsa.ga.online_competitive",
-    "label": "Online algorithms and competitive analysis",
+    "label": "Algoritmos online e análise competitiva",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -2032,7 +2032,7 @@
   },
   {
     "id": "dsa.ga.streaming_reservoir",
-    "label": "Streaming algorithms: reservoir and Misra-Gries",
+    "label": "Algoritmos de streaming: reservatório e Misra-Gries",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -2049,7 +2049,7 @@
   },
   {
     "id": "dsa.ga.cache_oblivious",
-    "label": "External-memory I/O model and cache-oblivious layout",
+    "label": "Modelo de E/S em memória externa e layout cache-oblivious",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -2066,7 +2066,7 @@
   },
   {
     "id": "dsa.ga.parallel_work_span",
-    "label": "Parallel work-span model and Brent's theorem",
+    "label": "Modelo paralelo de trabalho e profundidade e teorema de Brent",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",
@@ -2083,7 +2083,7 @@
   },
   {
     "id": "dsa.ga.bitmask_meet_middle",
-    "label": "Meet-in-the-middle and bitmask dynamic programming",
+    "label": "Encontro no meio e programação dinâmica com máscara de bits",
     "domain": "data_structures_algorithms",
     "subdomain": "data_structures_algorithms.geometry_advanced",
     "grading_type": "numeric",

@@ -1,43 +1,43 @@
-# Binary and Gaussian rate-distortion curves
+# Curvas de taxa-distorção binária e gaussiana
 
-Two rate-distortion curves recur throughout lossy compression: the fair binary source under Hamming distortion and the Gaussian source under squared-error distortion. They have different distortion geometries and different domains but share the same convex decreasing shape and an exponential relation between rate and distortion in the Gaussian case.
+Duas curvas de taxa-distorção reaparecem ao longo da compressão com perdas: a fonte binária equilibrada sob distorção de Hamming e a fonte gaussiana sob distorção de erro quadrático. Elas têm geometrias de distorção diferentes e domínios diferentes, mas compartilham a mesma forma convexa decrescente e uma relação exponencial entre taxa e distorção no caso gaussiano.
 
-## Binary rate-distortion curve
+## Curva de taxa-distorção binária
 
-For a fair binary source under Hamming distortion $D\in[0,1/2]$ the curve is
+Para uma fonte binária equilibrada sob distorção de Hamming $D\in[0,1/2]$, a curva é
 $$R_{\mathrm{bin}}(D)=1-h_2(D),\qquad D(R)=\frac12\bigl(1-\sqrt{1-2^{1-2R}}\bigr)$$
-for $0\le R\le1$. At $D=0$ the rate is 1 bit per symbol, at $D=1/4$ the rate is $1-h_2(1/4)=0.188722$ bits and at $D=1/2$ the rate is zero. For a biased source with $p\ne1/2$ the formula shifts to $R(D)=h_2(p)-h_2(D)$ on $0\le D\le\min(p,1-p)$, so the maximum rate at zero distortion is $h_2(p)$ rather than one bit.
+para $0\le R\le1$. Em $D=0$ a taxa é 1 bit por símbolo, em $D=1/4$ a taxa é $1-h_2(1/4)=0,188722$ bits e em $D=1/2$ a taxa é zero. Para uma fonte enviesada com $p\ne1/2$, a fórmula passa a $R(D)=h_2(p)-h_2(D)$ em $0\le D\le\min(p,1-p)$, de modo que a taxa máxima com distorção zero é $h_2(p)$ em vez de um bit.
 
-## Gaussian rate-distortion curve
+## Curva de taxa-distorção gaussiana
 
-For a Gaussian source with variance $\sigma^2$ and squared-error distortion the curve is
+Para uma fonte gaussiana com variância $\sigma^2$ e distorção de erro quadrático, a curva é
 $$R_{\mathrm{G}}(D)=\frac12\log_2\frac{\sigma^2}{D},\qquad D\in(0,\sigma^2],$$
-with inverse $D(R)=\sigma^2 2^{-2R}$. Each extra bit of rate reduces the allowed squared error by a factor of four, or about 6.02 dB of distortion-to-signal ratio. At variance 16 the rate at distortion $D=1$ is 2 bits per symbol, while at rate $R=1$ the distortion is $16\cdot 2^{-2}=4$.
+com inversa $D(R)=\sigma^2 2^{-2R}$. Cada bit extra de taxa reduz o erro quadrático permitido por um fator de quatro, ou cerca de 6,02 dB de razão distorção-sinal. Com variância 16, a taxa com distorção $D=1$ é 2 bits por símbolo, enquanto com taxa $R=1$ a distorção é $16\cdot 2^{-2}=4$.
 
-## Comparing curves and designing quantizers
+## Comparando curvas e projetando quantizadores
 
-Both curves satisfy the same operational meaning, but their distortion measures differ. Binary Hamming distortion counts a symbol error and its zero-rate threshold is $1/2$ for the fair source; squared-error distortion is continuous and its zero-rate threshold is the variance $\sigma^2$. Neither formula estimates the other. A quantizer designed for a bounded binary alphabet should be evaluated with Hamming distortion while a continuous Gaussian source under mean squared error uses the logarithmic Gaussian curve. High-rate quantization theory approximates any smooth source by $R\approx h(X)-\tfrac12\log_2(12D)$ under squared error, which differs from the Gaussian rate by the entropy gap constant.
+Ambas as curvas satisfazem o mesmo significado operacional, mas suas medidas de distorção diferem. A distorção de Hamming binária conta um erro de símbolo e seu limiar de taxa zero é $1/2$ para a fonte equilibrada; a distorção de erro quadrático é contínua e seu limiar de taxa zero é a variância $\sigma^2$. Nenhuma das fórmulas estima a outra. Um quantizador projetado para um alfabeto binário limitado deve ser avaliado com distorção de Hamming, enquanto uma fonte gaussiana contínua sob erro quadrático médio usa a curva gaussiana logarítmica. A teoria de quantização de alta taxa aproxima qualquer fonte suave por $R\approx h(X)-\tfrac12\log_2(12D)$ sob erro quadrático, o que difere da taxa gaussiana pela constante de lacuna de entropia.
 
-## Derivation
+## Dedução
 
-For a fair binary source $H(X)=1$ and Fano's inequality bounds $H(X\mid\hat X)\le h_2(D)$ when the Hamming distortion is $D$, so $R(D)\ge 1-h_2(D)$; the binary symmetric test channel with crossover $D$ attains equality. Inverting $R=1-h_2(D)$ gives $D(R)=\tfrac12(1-\sqrt{1-2^{1-2R}})$. For a Gaussian source the test channel $X=\hat X+Z$ with error variance $D$ gives $R(D)=h(X)-\tfrac12\log_2(2\pi e D)=\tfrac12\log_2(\sigma^2/D)$, whose inverse is $D(R)=\sigma^2 2^{-2R}$.
+Para uma fonte binária equilibrada $H(X)=1$ e a desigualdade de Fano limita $H(X\mid\hat X)\le h_2(D)$ quando a distorção de Hamming é $D$, logo $R(D)\ge 1-h_2(D)$; o canal de teste binário simétrico com probabilidade de cruzamento $D$ atinge a igualdade. Invertendo $R=1-h_2(D)$ obtém-se $D(R)=\tfrac12(1-\sqrt{1-2^{1-2R}})$. Para uma fonte gaussiana, o canal de teste $X=\hat X+Z$ com variância de erro $D$ dá $R(D)=h(X)-\tfrac12\log_2(2\pi e D)=\tfrac12\log_2(\sigma^2/D)$, cuja inversa é $D(R)=\sigma^2 2^{-2R}$.
 
-## Worked example
+## Exemplo resolvido
 
-Take the fair binary source at Hamming distortion $D=1/8$. The binary entropy is $h_2(1/8)=0.543564$ bits, so
-$$R_{\mathrm{bin}}(1/8)=1-0.543564=0.456436\text{ bits per symbol}.$$
-For a Gaussian source of variance 8 at squared-error distortion $D=1$ the rate is
-$$R_{\mathrm{G}}(1)=\tfrac12\log_2 8=\tfrac12\cdot 3=1.5\text{ bits per symbol}.$$
-Conversely at rate $R=1.5$ bits per symbol the Gaussian distortion is $D=8\cdot 2^{-3}=1$, matching the forward computation. At $D=1/4$ the fair binary source requires $1-h_2(1/4)=0.188722$ bits, showing that binary distortion near its threshold is cheap in rate.
+Tome a fonte binária equilibrada com distorção de Hamming $D=1/8$. A entropia binária é $h_2(1/8)=0,543564$ bits, logo
+$$R_{\mathrm{bin}}(1/8)=1-0,543564=0,456436\text{ bits por símbolo}.$$
+Para uma fonte gaussiana de variância 8 com distorção de erro quadrático $D=1$, a taxa é
+$$R_{\mathrm{G}}(1)=\tfrac12\log_2 8=\tfrac12\cdot 3=1,5\text{ bits por símbolo}.$$
+Inversamente, com taxa $R=1,5$ bits por símbolo, a distorção gaussiana é $D=8\cdot 2^{-3}=1$, coincidindo com o cálculo direto. Em $D=1/4$, a fonte binária equilibrada exige $1-h_2(1/4)=0,188722$ bits, mostrando que a distorção binária próxima de seu limiar é barata em taxa.
 
-## Counterexample
+## Contraexemplo
 
-Applying the Gaussian entropy formula to a binary source gives inconsistent numbers. A fair binary variable with error probability $D=1/8$ under Hamming distortion has true rate 0.456436 bits, but if one substitutes variance $1/4$ and distortion $1/8$ into the Gaussian formula, one obtains $\tfrac12\log_2((1/4)/(1/8))=\tfrac12\log_2 2=0.5$ bits. The distortion measures and source geometries are different, so the mismatch is not a rounding error.
+Aplicar a fórmula da entropia gaussiana a uma fonte binária produz números inconsistentes. Uma variável binária equilibrada com probabilidade de erro $D=1/8$ sob distorção de Hamming tem taxa verdadeira 0,456436 bits, mas se substituirmos variância $1/4$ e distorção $1/8$ na fórmula gaussiana, obtemos $\tfrac12\log_2((1/4)/(1/8))=\tfrac12\log_2 2=0,5$ bits. As medidas de distorção e as geometrias das fontes são diferentes, então a discrepância não é um erro de arredondamento.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to treat the two curves as interchangeable formulas for the same problem, or to plug a Hamming distortion into the Gaussian logarithm and vice versa. Another error is to forget that the fair binary curve stops at distortion $1/2$ while the Gaussian curve extends up to the source variance, and that biased binary sources have a lower maximum rate $h_2(p)$.
+Um erro comum é tratar as duas curvas como fórmulas intercambiáveis para o mesmo problema, ou substituir uma distorção de Hamming no logaritmo gaussiano e vice-versa. Outro erro é esquecer que a curva binária equilibrada termina na distorção $1/2$, enquanto a curva gaussiana se estende até a variância da fonte, e que fontes binárias enviesadas têm taxa máxima menor $h_2(p)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the rate-distortion function and quantization and leads to practical lossy codecs, source-channel separation with distortion and rate allocation.
+Esta aula se baseia na função de taxa-distorção e na quantização e leva a codecs práticos com perdas, separação fonte-canal com distorção e alocação de taxa.

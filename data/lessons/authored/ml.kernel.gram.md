@@ -1,21 +1,21 @@
-# Gram matrices
+# Matrizes de Gram
 
-A Gram matrix collects all pairwise kernel values on a data set. It is square and symmetric, and it is positive semidefinite for every valid kernel.
+Uma matriz de Gram reúne todos os valores de kernel dois a dois em um conjunto de dados. Ela é quadrada e simétrica, e é positiva semidefinida para todo kernel válido.
 
-## Size and symmetry
+## Tamanho e simetria
 
-For \(n\) points the matrix has \(n^2\) entries. Symmetry leaves \(n(n+1)/2\) entries to store.
+Para \(n\) pontos, a matriz tem \(n^2\) entradas. A simetria deixa \(n(n+1)/2\) entradas para armazenar.
 
-## Positive semidefiniteness
+## Positiva semidefinida
 
-Every eigenvalue of a Gram matrix is non-negative. That property is exactly what the kernel trick requires.
+Todo autovalor de uma matriz de Gram é não negativo. Essa propriedade é exatamente o que o truque do kernel exige.
 
-## Rank
+## Posto
 
-The rank is at most the number of distinct feature vectors. A linear kernel on \(n\) points in \(d\) dimensions has rank at most \(d\).
+O posto é no máximo o número de vetores de características distintos. Um kernel linear sobre \(n\) pontos em \(d\) dimensões tem posto no máximo \(d\).
 
-To check your understanding, count entries, check eigenvalues and bound the rank.
+Para verificar seu entendimento, conte as entradas, verifique os autovalores e limite o posto.
 
-The Gram matrix is the kernel viewed as a finite quadratic form.
+A matriz de Gram é o kernel visto como uma forma quadrática finita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

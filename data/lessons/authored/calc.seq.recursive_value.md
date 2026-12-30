@@ -1,19 +1,19 @@
-# Recursive sequences
+# Sequências recursivas
 
-## Defined by what each term does
+## Definidas pelo que cada termo faz
 
-A recursive sequence states a first term and a rule that turns each term into the next. That is a complete definition: given the start and the rule, every later term is forced, though reaching one means walking through the terms before it.
+Uma sequência recursiva enuncia um primeiro termo e uma regra que transforma cada termo no seguinte. Isso é uma definição completa: dados o início e a regra, todo termo posterior fica determinado, embora chegar a um deles signifique percorrer os termos anteriores.
 
-The rule is usually written with the next index on the left, since it describes a step rather than a value.
+A regra costuma ser escrita com o próximo índice à esquerda, já que descreve um passo e não um valor.
 
-## Iterating
+## Iterando
 
-To find a term far along, apply the rule that many times. The arithmetic is repetitive and exact, and a table of the intermediate terms is the natural record of it.
+Para encontrar um termo muito adiante, aplique a regra essa quantidade de vezes. A aritmética é repetitiva e exata, e uma tabela dos termos intermediários é o registro natural desse processo.
 
-For an affine rule, where each term is a multiple of the previous one plus a constant, the growth is geometric after a shift, which is why the terms can become large quickly.
+Para uma regra afim, em que cada termo é um múltiplo do anterior mais uma constante, o crescimento é geométrico após um deslocamento, e é por isso que os termos podem se tornar grandes rapidamente.
 
-## Closed forms and recursion
+## Formas fechadas e recursão
 
-Some recursive sequences have a closed form that gives a term directly, and finding it is a separate problem. The recursion is the definition; the closed form is a convenience, and not every recursion has one.
+Algumas sequências recursivas têm uma forma fechada que fornece um termo diretamente, e encontrá-la é um problema à parte. A recursão é a definição; a forma fechada é uma conveniência, e nem toda recursão tem uma.
 
-When the closed form is unknown, iterating is still a complete answer, which is why recursive definitions are useful in computing even when the mathematics prefers a formula.
+Quando a forma fechada é desconhecida, iterar ainda é uma resposta completa, e é por isso que as definições recursivas são úteis na computação mesmo quando a matemática prefere uma fórmula.

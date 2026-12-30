@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ground-state mean energy and degeneracy pressure",
-    "section": "Ground-state mean energy and degeneracy pressure",
+    "label": "Energia média do estado fundamental e pressão de degenerescência",
+    "section": "Energia média do estado fundamental e pressão de degenerescência",
     "subgoals": [
-      "Compute zero-temperature total energy U_0 = (3/5) N E_F for a 3D non-relativistic Fermi gas",
-      "Calculate degeneracy pressure P_0 = (2/5) n E_F from P = (2/3)(U/V)",
-      "Scale degeneracy pressure P_0 proportional to n^(5/3) / m"
+      "Calcular a energia total a temperatura zero U_0 = (3/5) N E_F para um gás de Fermi 3D não relativístico",
+      "Calcular a pressão de degenerescência P_0 = (2/5) n E_F a partir de P = (2/3)(U/V)",
+      "Escalar a pressão de degenerescência P_0 proporcional a n^(5/3) / m"
     ]
   },
   {
-    "label": "Fermi gas bulk modulus and compressibility",
-    "section": "Fermi gas bulk modulus and compressibility",
+    "label": "Módulo de compressibilidade e compressibilidade do gás de Fermi",
+    "section": "Módulo de compressibilidade e compressibilidade do gás de Fermi",
     "subgoals": [
-      "Derive bulk modulus B_0 = -V (dP_0/dV) = (5/3) P_0 = (2/3) n E_F",
-      "Explain why Pauli degeneracy pressure supports white dwarfs and metals against collapse",
-      "Contrast non-relativistic scaling P proportional to n^(5/3) with relativistic P proportional to n^(4/3)"
+      "Deduzir o módulo de compressibilidade B_0 = -V (dP_0/dV) = (5/3) P_0 = (2/3) n E_F",
+      "Explicar por que a pressão de degenerescência de Pauli sustenta anãs brancas e metais contra o colapso",
+      "Contrastar a escala não relativística P proporcional a n^(5/3) com a relativística P proporcional a n^(4/3)"
     ]
   },
   {
-    "label": "Sommerfeld low-temperature electronic heat capacity",
-    "section": "Sommerfeld low-temperature electronic heat capacity",
+    "label": "Capacidade térmica eletrônica de baixa temperatura de Sommerfeld",
+    "section": "Capacidade térmica eletrônica de baixa temperatura de Sommerfeld",
     "subgoals": [
-      "Apply the Sommerfeld expansion C_V = (pi^2 / 2) N k_B (T / T_F) for T << T_F",
-      "Explain why electronic heat capacity is linear in T and far smaller than classical (3/2) N k_B",
-      "Evaluate the low-temperature chemical potential shift mu(T) = E_F [1 - (pi^2/12)(T/T_F)^2]"
+      "Aplicar a expansão de Sommerfeld C_V = (pi^2 / 2) N k_B (T / T_F) para T << T_F",
+      "Explicar por que a capacidade térmica eletrônica é linear em T e muito menor que a clássica (3/2) N k_B",
+      "Calcular o deslocamento do potencial químico a baixa temperatura mu(T) = E_F [1 - (pi^2/12)(T/T_F)^2]"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Defining inequalities",
-    "section": "The defining inequalities",
+    "label": "Definindo as inequações",
+    "section": "As desigualdades que o definem",
     "subgoals": [
-      "Compare along the first block",
-      "Compare along the second block",
-      "Keep both directions"
+      "Comparar ao longo do primeiro bloco",
+      "Comparar ao longo do segundo bloco",
+      "Manter ambas as direções"
     ]
   },
   {
-    "label": "First-order form",
-    "section": "First-order form",
+    "label": "Forma de primeira ordem",
+    "section": "Forma de primeira ordem",
     "subgoals": [
-      "Set both block gradients to zero",
-      "Read the indefinite Hessian",
-      "Separate stationarity from extremality"
+      "Igualar a zero os gradientes de ambos os blocos",
+      "Ler a matriz hessiana indefinida",
+      "Separar estacionariedade de extremalidade"
     ]
   },
   {
-    "label": "Existence",
-    "section": "Existence",
+    "label": "Existência",
+    "section": "Existência",
     "subgoals": [
-      "Require convex-concave structure",
-      "Require compact convex sets",
-      "Equate minimax and maximin"
+      "Exigir estrutura convexa-côncava",
+      "Exigir conjuntos convexos compactos",
+      "Igualar minimax e maximin"
     ]
   }
 ]

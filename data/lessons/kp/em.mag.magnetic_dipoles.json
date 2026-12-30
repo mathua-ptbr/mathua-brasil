@@ -1,29 +1,29 @@
 [
   {
-    "label": "Magnetic dipole moment of planar coils and rotating charges",
-    "section": "Magnetic dipole moment of planar coils and rotating charges",
+    "label": "Momento de dipolo magnético de bobinas planas e cargas em rotação",
+    "section": "Momento de dipolo magnético de espiras planas e cargas em rotação",
     "subgoals": [
-      "Compute magnetic dipole moment m = N I A for a multi-turn planar coil",
-      "Relate the magnetic moment of an orbiting charge to its angular momentum",
-      "Verify why the magnetic monopole term vanishes identically for any closed loop"
+      "Calcular o momento de dipolo magnético m = N I A para uma bobina plana de múltiplas espiras",
+      "Relacionar o momento magnético de uma carga em órbita ao seu momento angular",
+      "Verificar por que o termo de monopolo magnético se anula identicamente para qualquer espira fechada"
     ]
   },
   {
-    "label": "On-axis and equatorial far magnetic fields of a dipole",
-    "section": "On-axis and equatorial far magnetic fields of a dipole",
+    "label": "Campos magnéticos distantes de um dipolo no eixo e no equador",
+    "section": "Campos magnéticos distantes axial e equatorial de um dipolo",
     "subgoals": [
-      "Evaluate axial dipole field (mu_0 / 4 pi)(2 m / r^3) and equatorial field (mu_0 / 4 pi)(m / r^3)",
-      "Determine field direction parallel to m on axis and antiparallel on the equator",
-      "Identify the far-field regime r >> R where dipole terms dominate"
+      "Calcular o campo axial do dipolo (mu_0 / 4 pi)(2 m / r^3) e o campo equatorial (mu_0 / 4 pi)(m / r^3)",
+      "Determinar a direção do campo paralela a m no eixo e antiparalela no equador",
+      "Identificar o regime de campo distante r >> R em que os termos de dipolo dominam"
     ]
   },
   {
-    "label": "Magnetic dipole potential energy and spin-flip work",
-    "section": "Magnetic dipole potential energy and spin-flip work",
+    "label": "Energia potencial de dipolo magnético e trabalho de inversão de spin",
+    "section": "Energia potencial do dipolo magnético e trabalho de inversão de spin",
     "subgoals": [
-      "Compute orientational energy U = -m B cos(theta) in a uniform magnetic field",
-      "Calculate external work required to rotate or flip a magnetic dipole between angles",
-      "Verify SI unit equivalence between A m^2 and J/T"
+      "Calcular a energia de orientação U = -m B cos(theta) em um campo magnético uniforme",
+      "Calcular o trabalho externo necessário para girar ou inverter um dipolo magnético entre ângulos",
+      "Verificar a equivalência de unidades do SI entre A m^2 e J/T"
     ]
   }
 ]

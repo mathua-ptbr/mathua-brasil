@@ -1,29 +1,29 @@
 [
   {
-    "label": "Genetic toggle switch equations",
-    "section": "Genetic toggle switch equations",
+    "label": "Equações do interruptor genético toggle",
+    "section": "Equações do interruptor genético do tipo toggle",
     "subgoals": [
-      "Write the two-gene toggle ODEs and nullclines",
-      "Show the symmetric fixed point obeys x(1+x^n)=A with A=alpha/(delta K)",
-      "Explain why the production function decreases with the opposite repressor"
+      "Escrever as EDOs do toggle de dois genes e as nulclinas",
+      "Mostrar que o ponto fixo simétrico obedece x(1+x^n)=A com A=alpha/(delta K)",
+      "Explicar por que a função de produção diminui com o repressor oposto"
     ]
   },
   {
-    "label": "Symmetric steady states and stability",
-    "section": "Symmetric steady states and stability",
+    "label": "Estados estacionários simétricos e estabilidade",
+    "section": "Estados estacionários simétricos e estabilidade",
     "subgoals": [
-      "Form the toggle Jacobian and find eigenvalues -delta \u00b1 f'(m*)",
-      "Derive |f'(m*)|/delta=n x^n/(1+x^n)",
-      "State the condition for instability of the symmetric steady state"
+      "Formar o jacobiano do toggle e encontrar os autovalores -delta ± f'(m*)",
+      "Deduzir |f'(m*)|/delta=n x^n/(1+x^n)",
+      "Enunciar a condição para a instabilidade do estado estacionário simétrico"
     ]
   },
   {
-    "label": "Bistability threshold",
-    "section": "Bistability threshold",
+    "label": "Limiar de bistabilidade",
+    "section": "Limiar de bistabilidade",
     "subgoals": [
-      "Derive x*=(1/(n-1))^(1/n) at the stability threshold",
-      "Compute A_c and alpha_c=A_c delta K",
-      "Explain the appearance of two asymmetric stable states above threshold"
+      "Deduzir x*=(1/(n-1))^(1/n) no limiar de estabilidade",
+      "Calcular A_c e alpha_c=A_c delta K",
+      "Explicar o surgimento de dois estados estáveis assimétricos acima do limiar"
     ]
   }
 ]

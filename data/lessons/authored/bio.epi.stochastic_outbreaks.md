@@ -1,37 +1,37 @@
-# Branching-process outbreaks and extinction probability
+# Surtos por processo de ramificação e probabilidade de extinção
 
-Early in an outbreak when almost everyone is susceptible, cases can be approximated by a Galton-Watson branching process. Each infected individual produces a random number of secondary cases according to an offspring distribution. Even when the mean offspring number exceeds one, an outbreak can die out by chance; the probability of extinction is the smallest fixed point of the offspring probability generating function.
+No início de um surto, quando quase todos são suscetíveis, os casos podem ser aproximados por um processo de ramificação de Galton-Watson. Cada indivíduo infectado produz um número aleatório de casos secundários de acordo com uma distribuição de descendência. Mesmo quando o número médio de descendentes excede um, um surto pode se extinguir por acaso; a probabilidade de extinção é o menor ponto fixo da função geradora de probabilidades da descendência.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $X$ be the number of secondary infections produced by one infectious individual, with probability mass function $p_k=P(X=k)$ and mean $R_0=E[X]$. Assume generations are discrete, each case's offspring are independent and population size is large enough that susceptible depletion is negligible during early branching. The probability generating function is $G(s)=\sum_{k\ge 0}p_k s^k$ for $s\in[0,1]$. Extinction probability $q$ is the smallest solution of $q=G(q)$ in $[0,1]$; if $R_0\le 1$ then $q=1$ and if $R_0>1$ then $q<1$. The geometric offspring distribution with mean $R_0$ has $p_k=\frac{1}{1+R_0}\left(\frac{R_0}{1+R_0}\right)^k$ for $k=0,1,2,\dots$ and $G(s)=\frac{1}{1+R_0-R_0s}$.
+Seja $X$ o número de infecções secundárias produzidas por um indivíduo infeccioso, com função de probabilidade $p_k=P(X=k)$ e média $R_0=E[X]$. Suponha que as gerações sejam discretas, que os descendentes de cada caso sejam independentes e que o tamanho da população seja grande o suficiente para que o esgotamento de suscetíveis seja desprezível durante a ramificação inicial. A função geradora de probabilidades é $G(s)=\sum_{k\ge 0}p_k s^k$ para $s\in[0,1]$. A probabilidade de extinção $q$ é a menor solução de $q=G(q)$ em $[0,1]$; se $R_0\le 1$ então $q=1$ e se $R_0>1$ então $q<1$. A distribuição geométrica de descendência com média $R_0$ tem $p_k=\frac{1}{1+R_0}\left(\frac{R_0}{1+R_0}\right)^k$ para $k=0,1,2,\dots$ e $G(s)=\frac{1}{1+R_0-R_0s}$.
 
-## Galton-Watson branching process
+## Processo de ramificação de Galton-Watson
 
-In a Galton-Watson process let $Z_n$ be the number of cases in generation $n$ with $Z_0=1$. Given $Z_n$, each of the $Z_n$ cases independently produces offspring with distribution $p_k$ so $Z_{n+1}=\sum_{i=1}^{Z_n}X_i$. The mean satisfies $E[Z_n]=R_0^n$ with $R_0=E[X]$. If $R_0<1$ then $E[Z_n]\to 0$ and extinction occurs with probability one. If $R_0>1$ then $E[Z_n]\to\infty$ yet extinction can still occur with positive probability because early generations can die out. The generating function of $Z_n$ is the n-fold composition $G_n(s)=G(G_{n-1}(s))$ and the extinction probability is the limit of $G_n(0)$ as $n\to\infty$.
+Em um processo de Galton-Watson, seja $Z_n$ o número de casos na geração $n$ com $Z_0=1$. Dado $Z_n$, cada um dos $Z_n$ casos produz independentemente descendentes com distribuição $p_k$, de modo que $Z_{n+1}=\sum_{i=1}^{Z_n}X_i$. A média satisfaz $E[Z_n]=R_0^n$ com $R_0=E[X]$. Se $R_0<1$ então $E[Z_n]\to 0$ e a extinção ocorre com probabilidade um. Se $R_0>1$ então $E[Z_n]\to\infty$, mas a extinção ainda pode ocorrer com probabilidade positiva, pois as gerações iniciais podem se extinguir. A função geradora de $Z_n$ é a composição n-vezes $G_n(s)=G(G_{n-1}(s))$ e a probabilidade de extinção é o limite de $G_n(0)$ quando $n\to\infty$.
 
-## Derivation
+## Dedução
 
-### Extinction probability and offspring distribution
+### Probabilidade de extinção e distribuição de descendência
 
-Let $q$ be the probability that a branching process descended from one case eventually goes extinct. Conditional on the first case producing $k$ offspring, all $k$ descendant lineages must die out, which occurs with probability $q^k$. Averaging over $k$ gives $q=\sum p_k q^k=G(q)$. The trivial solution $q=1$ always satisfies the equation. For $R_0>1$ there is a unique second root $q_*\in(0,1)$ and it is the biological extinction probability; derivative of $G$ at one is $R_0$, so the fixed point at one is repelling when $R_0>1$. For the geometric distribution $G(q)=\frac{1}{1+R_0-R_0q}$, solving $q(1+R_0-R_0q)=1$ gives $R_0q^2-(1+R_0)q+1=0=(q-1)(R_0q-1)$. The roots are $q=1$ and $q=1/R_0$, so for $R_0>1$ the extinction probability is $q=1/R_0$ and the outbreak probability is $1-1/R_0$.
+Seja $q$ a probabilidade de que um processo de ramificação descendente de um caso eventualmente se extinga. Condicionado ao primeiro caso produzir $k$ descendentes, todas as $k$ linhagens descendentes devem se extinguir, o que ocorre com probabilidade $q^k$. Fazendo a média sobre $k$, obtém-se $q=\sum p_k q^k=G(q)$. A solução trivial $q=1$ sempre satisfaz a equação. Para $R_0>1$ existe uma única segunda raiz $q_*\in(0,1)$ e ela é a probabilidade biológica de extinção; a derivada de $G$ em um é $R_0$, então o ponto fixo em um é repulsivo quando $R_0>1$. Para a distribuição geométrica $G(q)=\frac{1}{1+R_0-R_0q}$, resolver $q(1+R_0-R_0q)=1$ dá $R_0q^2-(1+R_0)q+1=0=(q-1)(R_0q-1)$. As raízes são $q=1$ e $q=1/R_0$, então para $R_0>1$ a probabilidade de extinção é $q=1/R_0$ e a probabilidade de surto é $1-1/R_0$.
 
-## Geometric offspring calculations
+## Cálculos com descendência geométrica
 
-For geometric offspring with mean $R_0$ the probabilities are $p_0=\frac{1}{1+R_0}$ and $p_k=p_0\left(\frac{R_0}{1+R_0}\right)^k$. The probability of producing exactly $k$ secondary cases is $p_k=\frac{1}{1+R_0}\left(\frac{R_0}{1+R_0}\right)^k$. The probability of no secondary cases is $p_0=\frac{1}{1+R_0}$, which is larger than $e^{-R_0}$ for Poisson offspring when $R_0$ is large. The probabilities sum to one because it is a geometric series with ratio $R_0/(1+R_0)<1$. In percent terms $P(X=0)=100/(1+R_0)$ when $R_0$ is expressed as a decimal or $P(X=0)=10000/(100+R_{0,pct})$ if $R_{0,pct}=100R_0$.
+Para descendência geométrica com média $R_0$, as probabilidades são $p_0=\frac{1}{1+R_0}$ e $p_k=p_0\left(\frac{R_0}{1+R_0}\right)^k$. A probabilidade de produzir exatamente $k$ casos secundários é $p_k=\frac{1}{1+R_0}\left(\frac{R_0}{1+R_0}\right)^k$. A probabilidade de nenhum caso secundário é $p_0=\frac{1}{1+R_0}$, que é maior que $e^{-R_0}$ para descendência de Poisson quando $R_0$ é grande. As probabilidades somam um porque é uma série geométrica de razão $R_0/(1+R_0)<1$. Em termos percentuais, $P(X=0)=100/(1+R_0)$ quando $R_0$ é expresso como decimal, ou $P(X=0)=10000/(100+R_{0,pct})$ se $R_{0,pct}=100R_0$.
 
-## Worked example
+## Exemplo resolvido
 
-Take a geometric offspring distribution with mean $R_0=2.5$. The extinction probability is $q=1/R_0=1/2.5=0.4$, so there is a 40 percent chance the outbreak dies out and a 60 percent chance it establishes. The probability of zero secondary cases is $p_0=1/(1+2.5)=1/3.5\approx 0.2857$, or 28.57 percent. The probability of exactly two secondary cases is $p_2=\frac{1}{3.5}\left(\frac{2.5}{3.5}\right)^2=\frac{1}{3.5}\cdot\frac{6.25}{12.25}\approx 0.1458$, or 14.58 percent. The mean is $R_0=2.5$ and the generating function satisfies $G(0.4)=1/(1+2.5-2.5\cdot 0.4)=1/2.5=0.4$, confirming the fixed point.
+Considere uma distribuição geométrica de descendência com média $R_0=2.5$. A probabilidade de extinção é $q=1/R_0=1/2.5=0.4$, então há 40 por cento de chance de o surto se extinguir e 60 por cento de chance de ele se estabelecer. A probabilidade de zero casos secundários é $p_0=1/(1+2.5)=1/3.5\approx 0.2857$, ou 28,57 por cento. A probabilidade de exatamente dois casos secundários é $p_2=\frac{1}{3.5}\left(\frac{2.5}{3.5}\right)^2=\frac{1}{3.5}\cdot\frac{6.25}{12.25}\approx 0.1458$, ou 14,58 por cento. A média é $R_0=2.5$ e a função geradora satisfaz $G(0.4)=1/(1+2.5-2.5\cdot 0.4)=1/2.5=0.4$, confirmando o ponto fixo.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The branching approximation neglects susceptible depletion, so it describes early outbreak risk rather than total final size. For a finite population, extinction probability can be higher than the branching formula when the outbreak grows enough to deplete susceptibles, but the early extinction event is captured well. Offspring distributions are not uniquely determined by mean $R_0$: a Poisson distribution with mean 2.5 has different $p_0$ and extinction probability than a geometric one. Using the geometric formula $1/R_0$ for a disease with a different offspring distribution is a modeling error. Finally, if $R_0\le 1$ the formula $1/R_0$ would be at least one and is not the extinction probability; the correct value is one.
+A aproximação por ramificação despreza o esgotamento de suscetíveis, então ela descreve o risco de surto inicial e não o tamanho final total. Para uma população finita, a probabilidade de extinção pode ser maior que a fórmula de ramificação quando o surto cresce o suficiente para esgotar os suscetíveis, mas o evento de extinção inicial é bem capturado. As distribuições de descendência não são determinadas unicamente pela média $R_0$: uma distribuição de Poisson com média 2,5 tem $p_0$ e probabilidade de extinção diferentes de uma geométrica. Usar a fórmula geométrica $1/R_0$ para uma doença com uma distribuição de descendência diferente é um erro de modelagem. Por fim, se $R_0\le 1$ a fórmula $1/R_0$ seria pelo menos um e não é a probabilidade de extinção; o valor correto é um.
 
-### Common mistake
+### Erro comum
 
-Students often say that when $R_0>1$ an outbreak is certain. The branching process shows a positive extinction probability even for supercritical transmission because early cases can by chance produce zero offspring. Another mistake is to take the larger root of the fixed-point equation; for geometric offspring the roots are $1/R_0$ and 1, and 1 is trivial. Finally, they may forget to convert between $R_0$ as a percentage and a decimal when evaluating $1/(1+R_0)$.
+Os estudantes frequentemente dizem que, quando $R_0>1$, um surto é certo. O processo de ramificação mostra uma probabilidade positiva de extinção mesmo para transmissão supercrítica, porque os casos iniciais podem, por acaso, produzir zero descendentes. Outro erro é tomar a maior raiz da equação de ponto fixo; para descendência geométrica as raízes são $1/R_0$ e 1, e 1 é trivial. Por fim, eles podem esquecer de converter entre $R_0$ como porcentagem e como decimal ao calcular $1/(1+R_0)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on R0 threshold and probability generating functions. It connects to outbreak risk assessment, superspreading and stochastic epidemic modeling.
+Esta aula se baseia no limiar de R0 e em funções geradoras de probabilidades. Ela se conecta à avaliação de risco de surtos, à superpropagação e à modelagem epidêmica estocástica.

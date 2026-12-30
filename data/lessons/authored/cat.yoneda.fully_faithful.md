@@ -1,41 +1,41 @@
-# Fully faithful Yoneda embedding
+# Imersão de Yoneda plenamente fiel
 
-The Yoneda embedding is the prototype of a fully faithful functor: it gives a bijection between morphisms in the original category and natural transformations between representable presheaves. Full faithfulness is the nontrivial half of the Yoneda lemma and is the categorical form of the Cayley representation. This lesson proves full faithfulness, computes it on finite categories and groups and relates it to fully faithful functors between discrete categories.
+A imersão de Yoneda é o protótipo de um funtor plenamente fiel: ela fornece uma bijeção entre morfismos na categoria original e transformações naturais entre pré-feixes representáveis. A plenitude e fidelidade é a metade não trivial do lema de Yoneda e é a forma categórica da representação de Cayley. Esta aula demonstra a plenitude e fidelidade, calcula-a em categorias finitas e grupos e relaciona-a a funtores plenamente fiéis entre categorias discretas.
 
-## Definition and notation
+## Definição e notação
 
-A functor $F:\mathcal{C}\to\mathcal{D}$ is **fully faithful** when for every pair of objects $x,y$ the map $F_{x,y}:\operatorname{Hom}_{\mathcal{C}}(x,y)\to\operatorname{Hom}_{\mathcal{D}}(F(x),F(y))$ is bijective. The Yoneda embedding $y:\mathcal{C}\to[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ sends $A$ to $\operatorname{Hom}(-,A)$ and is fully faithful.
+Um funtor $F:\mathcal{C}\to\mathcal{D}$ é **plenamente fiel** quando, para todo par de objetos $x,y$, a aplicação $F_{x,y}:\operatorname{Hom}_{\mathcal{C}}(x,y)\to\operatorname{Hom}_{\mathcal{D}}(F(x),F(y))$ é bijetora. A imersão de Yoneda $y:\mathcal{C}\to[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ envia $A$ a $\operatorname{Hom}(-,A)$ e é plenamente fiel.
 
-## Fully faithful Yoneda embedding on hom-sets
+## Imersão de Yoneda plenamente fiel em hom-conjuntos
 
-Because the Yoneda embedding is fully faithful, natural transformations $y(A)\Rightarrow y(B)$ are in bijection with morphisms $A\to B$. In a finite category with $n$ objects, $k$ endomorphisms at each object and $m$ morphisms between any two distinct objects, choosing distinct objects $A$ and $B$ gives exactly $m$ natural transformations from $y(A)$ to $y(B)$. This is a direct finite check of full faithfulness.
+Como a imersão de Yoneda é plenamente fiel, as transformações naturais $y(A)\Rightarrow y(B)$ estão em bijeção com os morfismos $A\to B$. Em uma categoria finita com $n$ objetos, $k$ endomorfismos em cada objeto e $m$ morfismos entre quaisquer dois objetos distintos, escolher objetos distintos $A$ e $B$ fornece exatamente $m$ transformações naturais de $y(A)$ para $y(B)$. Esta é uma verificação finita direta da plenitude e fidelidade.
 
-## Fully faithful functors between discrete categories
+## Funtors plenamente fiéis entre categorias discretas
 
-A functor between discrete categories is fully faithful if and only if it is injective on objects. Faithfulness is automatic on discrete categories because hom-sets have at most one element and fullness forbids mapping two distinct source objects to the same target object since then the empty hom-set between them would have to map onto a singleton identity hom-set in the target. Thus fully faithful functors from an $n$-object discrete category to an $m$-object discrete category number the injections of an $n$-element set into an $m$-element set.
+Um funtor entre categorias discretas é plenamente fiel se e somente se é injetor sobre os objetos. A fidelidade é automática em categorias discretas porque os hom-conjuntos têm no máximo um elemento, e a plenitude proíbe mapear dois objetos-fonte distintos para o mesmo objeto-alvo, pois então o hom-conjunto vazio entre eles teria de ser mapeado sobre um hom-conjunto identidade unitário no alvo. Assim, os funtores plenamente fiéis de uma categoria discreta com $n$ objetos para uma categoria discreta com $m$ objetos contam as injeções de um conjunto de $n$ elementos em um conjunto de $m$ elementos.
 
-## Fully faithful functors between groups
+## Funtors plenamente fiéis entre grupos
 
-View a cyclic group as a one-object category. A functor between one-object group categories is a group homomorphism and it is fully faithful exactly when the homomorphism is injective because the only hom-set is the whole group and bijectivity on that hom-set is injectivity. An injective homomorphism from the cyclic group of order $m$ to the cyclic group of order $n$ exists exactly when $m$ divides $n$ and then its generator may map to any element of order $m$ in the target group, giving the Euler totient $\varphi(m)$ functors.
+Considere um grupo cíclico como uma categoria com um único objeto. Um funtor entre categorias de grupo com um único objeto é um homomorfismo de grupos e é plenamente fiel exatamente quando o homomorfismo é injetor, pois o único hom-conjunto é o grupo inteiro e a bijetividade sobre esse hom-conjunto é a injetividade. Um homomorfismo injetor do grupo cíclico de ordem $m$ para o grupo cíclico de ordem $n$ existe exatamente quando $m$ divide $n$, e então seu gerador pode ser mapeado para qualquer elemento de ordem $m$ no grupo-alvo, dando a função totiente de Euler $\varphi(m)$ funtores.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** The Yoneda embedding is fully faithful: the map $\operatorname{Hom}(A,B)\to\operatorname{Nat}(y(A),y(B))$ given by postcomposition is a bijection.
+**Teorema.** A imersão de Yoneda é plenamente fiel: a aplicação $\operatorname{Hom}(A,B)\to\operatorname{Nat}(y(A),y(B))$ dada pela pós-composição é uma bijeção.
 
-- Proof. Given $f:A\to B$, define the natural transformation $y(f)$ with component at $X$ sending $g:X\to A$ to $f\circ g:X\to B$. Associativity of composition gives naturality. For injectivity, if $y(f)=y(f')$ then evaluating at $X=A$ on $1_A$ gives $f=f'$. For surjectivity, let $\alpha:y(A)\Rightarrow y(B)$ be a natural transformation and set $f=\alpha_A(1_A)\in\operatorname{Hom}(A,B)$. For any $g:X\to A$, the naturality square for $g$ gives $\alpha_X\circ y(A)(g)=y(B)(g)\circ\alpha_A$. Since $y(A)(g)(1_A)=1_A\circ g=g$ and $y(B)(g)(f)=f\circ g$, evaluating at $1_A$ yields $\alpha_X(g)=f\circ g$. Thus $\alpha=y(f)$.
+- Prova. Dado $f:A\to B$, defina a transformação natural $y(f)$ com componente em $X$ enviando $g:X\to A$ a $f\circ g:X\to B$. A associatividade da composição fornece a naturalidade. Para a injetividade, se $y(f)=y(f')$, então avaliando em $X=A$ sobre $1_A$ obtém-se $f=f'$. Para a sobrejetividade, seja $\alpha:y(A)\Rightarrow y(B)$ uma transformação natural e defina $f=\alpha_A(1_A)\in\operatorname{Hom}(A,B)$. Para qualquer $g:X\to A$, o quadrado de naturalidade para $g$ fornece $\alpha_X\circ y(A)(g)=y(B)(g)\circ\alpha_A$. Como $y(A)(g)(1_A)=1_A\circ g=g$ e $y(B)(g)(f)=f\circ g$, avaliando em $1_A$ obtém-se $\alpha_X(g)=f\circ g$. Assim, $\alpha=y(f)$.
 
-## Worked example
+## Exemplo resolvido
 
-On a finite category with 5 objects, 2 endomorphisms at each object and 3 morphisms between distinct objects, natural transformations y(A) to y(B) for distinct A,B number 3. Fully faithful functors from a 3-object discrete category to a 5-object discrete category number $5\cdot4\cdot3=60$. Fully faithful functors from the cyclic group $C_3$ to $C_6$ number $\varphi(3)=2$, corresponding to sending the generator to either element of order 3 in $C_6$.
+Em uma categoria finita com 5 objetos, 2 endomorfismos em cada objeto e 3 morfismos entre objetos distintos, as transformações naturais de y(A) para y(B), com A e B distintos, são em número de 3. Os funtores plenamente fiéis de uma categoria discreta com 3 objetos para uma categoria discreta com 5 objetos são em número de $5\cdot4\cdot3=60$. Os funtores plenamente fiéis do grupo cíclico $C_3$ para $C_6$ são em número de $\varphi(3)=2$, correspondendo a enviar o gerador para qualquer um dos elementos de ordem 3 em $C_6$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A fully faithful functor need not be injective on objects when distinct objects are isomorphic. For example, let $\mathcal{C}$ be the connected groupoid with two objects $x,y$ and exactly one morphism in each hom-set, so the morphisms $x\to y$ and $y\to x$ are inverse isomorphisms. Let $\mathcal{S}$ be the one-object category with only its identity morphism. The functor sending both $x$ and $y$ to the unique object and both isomorphisms to the identity is fully faithful because it induces bijections on every hom-set, yet it identifies two distinct objects. Fully faithful functors reflect isomorphisms up to isomorphism but are injective on objects only up to isomorphism.
+Um funtor plenamente fiel não precisa ser injetor sobre os objetos quando objetos distintos são isomorfos. Por exemplo, seja $\mathcal{C}$ o grupóide conexo com dois objetos $x,y$ e exatamente um morfismo em cada hom-conjunto, de modo que os morfismos $x\to y$ e $y\to x$ são isomorfismos inversos. Seja $\mathcal{S}$ a categoria com um único objeto contendo apenas seu morfismo identidade. O funtor que envia tanto $x$ quanto $y$ ao único objeto e ambos os isomorfismos à identidade é plenamente fiel porque induz bijeções em cada hom-conjunto, mas identifica dois objetos distintos. Funtors plenamente fiéis refletem isomorfismos a menos de isomorfismo, mas são injetores sobre os objetos apenas a menos de isomorfismo.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to believe that a fully faithful functor must be injective on objects. The example of two isomorphic objects mapping to one representative shows that fully faithful functors need only reflect isomorphisms; the Yoneda embedding $y$ itself is injective on objects because the hom-sets $y(A)(A)$ and $y(A)(B)$ have different codomain constraints, so equality $y(A)=y(B)$ forces $A=B$.
+Um erro comum é acreditar que um funtor plenamente fiel deve ser injetor sobre os objetos. O exemplo de dois objetos isomorfos mapeados para um representante mostra que funtores plenamente fiéis precisam apenas refletir isomorfismos; a própria imersão de Yoneda $y$ é injetora sobre os objetos porque os hom-conjuntos $y(A)(A)$ e $y(A)(B)$ têm restrições de contradomínio diferentes, de modo que a igualdade $y(A)=y(B)$ força $A=B$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the Yoneda embedding and full and faithful functors. It leads to equivalences of categories, the Cayley embedding and the embedding of any category into presheaves.
+Esta aula baseia-se na imersão de Yoneda e em funtores plenos e fiéis. Ela conduz a equivalências de categorias, à imersão de Cayley e à imersão de qualquer categoria em pré-feixes.

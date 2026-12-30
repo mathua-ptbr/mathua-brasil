@@ -1,19 +1,19 @@
-# Support vector machines and margins
+# Máquinas de vetores de suporte e margens
 
-## The maximum-margin idea
+## A ideia da margem máxima
 
-A support vector machine separates two classes with a hyperplane and chooses the hyperplane whose margin is as wide as possible. The margin is the gap between the two parallel supporting hyperplanes, one touching the closest point of each class.
+Uma máquina de vetores de suporte separa duas classes com um hiperplano e escolhe o hiperplano cuja margem seja a mais larga possível. A margem é a distância entre os dois hiperplanos de suporte paralelos, cada um tocando o ponto mais próximo de cada classe.
 
-For a weight vector w and bias b, the decision boundary is the set of points with w dot x + b = 0. Scaling w and b does not change that boundary, so the scale is fixed by requiring the closest training points to satisfy |w dot x + b| = 1.
+Para um vetor de pesos w e um viés b, a fronteira de decisão é o conjunto de pontos com w escalar x + b = 0. Escalar w e b não altera essa fronteira, então a escala é fixada exigindo que os pontos de treino mais próximos satisfaçam |w escalar x + b| = 1.
 
-## Computing the margin
+## Cálculo da margem
 
-The distance from a point to the boundary is |w dot x + b| divided by the norm of w. With the closest points at distance one in the scaled expression, the full margin width becomes 2 divided by the norm of w.
+A distância de um ponto à fronteira é |w escalar x + b| dividida pela norma de w. Com os pontos mais próximos à distância um na expressão escalada, a largura total da margem torna-se 2 dividido pela norma de w.
 
-Maximising the margin is therefore the same as minimising the squared norm of w subject to the constraint that every training point lies on the correct side and outside the margin.
+Maximizar a margem é, portanto, o mesmo que minimizar a norma de w ao quadrado sujeita à restrição de que todo ponto de treino esteja do lado correto e fora da margem.
 
-## Support vectors and slack
+## Vetores de suporte e folga
 
-Only the points that lie exactly on the margin, or violate it in the soft-margin version, influence the solution. These are the support vectors, and removing any other training point leaves the fitted boundary unchanged.
+Apenas os pontos que estão exatamente sobre a margem, ou que a violam na versão de margem suave, influenciam a solução. Esses são os vetores de suporte, e remover qualquer outro ponto de treino deixa a fronteira ajustada inalterada.
 
-The soft-margin parameter C controls the tradeoff between a wide margin and the penalty paid for points that fall inside the margin or on the wrong side. A small C tolerates more violations, while a very large C approaches the hard-margin solution.
+O parâmetro de margem suave C controla o compromisso entre uma margem larga e a penalidade paga por pontos que caem dentro da margem ou do lado errado. Um C pequeno tolera mais violações, enquanto um C muito grande se aproxima da solução de margem rígida.

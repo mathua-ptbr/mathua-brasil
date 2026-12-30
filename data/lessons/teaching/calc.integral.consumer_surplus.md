@@ -1,15 +1,15 @@
-# Consumer Surplus
+# Excedente do consumidor
 
-**Consumer surplus:** the area between the demand curve and the market price, the total benefit to buyers beyond what they pay.
+**Excedente do consumidor:** a área entre a curva de demanda e o preço de mercado, o benefício total para os compradores além do que eles pagam.
 
-## Reading the area
+## Leitura da área
 
-Demand says how much buyers would take at each price. At the market price the quantity sold is the point where the demand curve reaches that price. Buyers would have paid more for every unit to the left of that quantity, so the area between the demand curve and the price line up to the quantity sold measures their gain, called the consumer surplus. It is the integral of the demand curve from zero to the quantity sold, minus the rectangle of the price times that quantity.
+A demanda diz quanto os compradores estariam dispostos a adquirir a cada preço. Ao preço de mercado, a quantidade vendida é o ponto em que a curva de demanda atinge esse preço. Os compradores teriam pagado mais por cada unidade à esquerda dessa quantidade, então a área entre a curva de demanda e a reta do preço até a quantidade vendida mede o ganho deles, chamado de excedente do consumidor. É a integral da curva de demanda de zero até a quantidade vendida, menos o retângulo do preço vezes essa quantidade.
 
-## A linear demand example
+## Um exemplo de demanda linear
 
-For a demand curve that falls linearly, the surplus has a closed form. The quantity sold is the price difference divided by the slope, and the surplus is the area of a triangle, one half the base times the height. In terms of the price the surplus is one half the square of the difference between the choke price, where demand would fall to zero, divided by the slope of the demand. For a slope of one the surplus is one half the square of that price difference, a tidy arithmetic answer.
+Para uma curva de demanda que decresce linearmente, o excedente tem uma forma fechada. A quantidade vendida é a diferença de preço dividida pela inclinação, e o excedente é a área de um triângulo, um meio da base vezes a altura. Em termos do preço, o excedente é um meio do quadrado da diferença entre o preço de reserva, no qual a demanda cairia a zero, dividido pela inclinação da demanda. Para uma inclinação igual a um, o excedente é um meio do quadrado dessa diferença de preço, uma resposta aritmética bem arrumada.
 
-## Producer surplus and welfare
+## Excedente do produtor e bem-estar
 
-The producer surplus is the mirror area between the price line and the supply curve, the gain to sellers. Total welfare is the sum of the two surpluses. A tax or a price control changes the quantity and so changes both triangles; the lost area between the old and new quantities is the deadweight loss. All of these are integrals or triangle areas, which is why the consumer and producer surpluses are taught as applications of the definite integral.
+O excedente do produtor é a área espelhada entre a reta do preço e a curva de oferta, o ganho dos vendedores. O bem-estar total é a soma dos dois excedentes. Um imposto ou um controle de preços altera a quantidade e, portanto, altera ambos os triângulos; a área perdida entre as quantidades antiga e nova é a perda de peso morto. Todos esses são integrais ou áreas de triângulos, e é por isso que os excedentes do consumidor e do produtor são ensinados como aplicações da integral definida.

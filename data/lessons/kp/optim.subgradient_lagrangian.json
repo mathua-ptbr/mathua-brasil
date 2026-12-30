@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dual function",
-    "section": "The dual function",
+    "label": "Função dual",
+    "section": "A função dual",
     "subgoals": [
-      "Minimise over integers",
-      "Read concavity",
-      "Read the residual subgradient"
+      "Minimizar sobre os inteiros",
+      "Ler a concavidade",
+      "Ler o subgradiente residual"
     ]
   },
   {
-    "label": "Step rule",
-    "section": "The step rule",
+    "label": "Regra de passo",
+    "section": "A regra do passo",
     "subgoals": [
-      "Move along the residual",
-      "Shrink or normalise the step",
-      "Avoid oscillation"
+      "Mover ao longo do resíduo",
+      "Reduzir ou normalizar o passo",
+      "Evitar oscilação"
     ]
   },
   {
-    "label": "Stopping rule",
-    "section": "The stopping rule",
+    "label": "Regra de parada",
+    "section": "A regra de parada",
     "subgoals": [
-      "Track the best dual value",
-      "Stop on a small gain",
-      "Keep the best multipliers"
+      "Acompanhar o melhor valor dual",
+      "Parar com um ganho pequeno",
+      "Manter os melhores multiplicadores"
     ]
   }
 ]

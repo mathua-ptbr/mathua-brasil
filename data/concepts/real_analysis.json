@@ -1,7 +1,7 @@
 [
   {
     "id": "ra.order.supremum",
-    "label": "Supremum and infimum",
+    "label": "Supremo e ínfimo",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -15,7 +15,7 @@
   },
   {
     "id": "ra.order.completeness",
-    "label": "The completeness axiom",
+    "label": "O axioma da completude",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -29,7 +29,7 @@
   },
   {
     "id": "ra.order.archimedean",
-    "label": "The Archimedean property",
+    "label": "A propriedade arquimediana",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -43,7 +43,7 @@
   },
   {
     "id": "ra.order.nested_intervals",
-    "label": "Nested intervals",
+    "label": "Intervalos encaixantes",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -57,7 +57,7 @@
   },
   {
     "id": "ra.order.density",
-    "label": "Density of the rationals",
+    "label": "Densidade dos racionais",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -71,7 +71,7 @@
   },
   {
     "id": "ra.order.countable",
-    "label": "Countable sets",
+    "label": "Conjuntos enumeráveis",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -85,7 +85,7 @@
   },
   {
     "id": "ra.order.uncountable",
-    "label": "The uncountability of the reals",
+    "label": "A não enumerabilidade dos reais",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -99,7 +99,7 @@
   },
   {
     "id": "ra.order.extended",
-    "label": "The extended real line",
+    "label": "A reta real estendida",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -113,7 +113,7 @@
   },
   {
     "id": "ra.seq.convergence",
-    "label": "Convergence of sequences",
+    "label": "Convergência de sequências",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -127,7 +127,7 @@
   },
   {
     "id": "ra.seq.monotone",
-    "label": "Monotone convergence",
+    "label": "Convergência monótona",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -142,7 +142,7 @@
   },
   {
     "id": "ra.seq.subsequence",
-    "label": "Subsequences",
+    "label": "Subsequências",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -156,7 +156,7 @@
   },
   {
     "id": "ra.seq.bolzano_weierstrass",
-    "label": "The Bolzano-Weierstrass theorem",
+    "label": "O teorema de Bolzano-Weierstrass",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -171,7 +171,7 @@
   },
   {
     "id": "ra.seq.cauchy",
-    "label": "Cauchy sequences",
+    "label": "Sequências de Cauchy",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -186,7 +186,7 @@
   },
   {
     "id": "ra.seq.series",
-    "label": "Series and partial sums",
+    "label": "Séries e somas parciais",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -200,7 +200,7 @@
   },
   {
     "id": "ra.seq.tests",
-    "label": "Comparison and ratio tests",
+    "label": "Testes da comparação e da razão",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -215,7 +215,7 @@
   },
   {
     "id": "ra.seq.absolute",
-    "label": "Absolute and conditional convergence",
+    "label": "Convergência absoluta e condicional",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -229,7 +229,7 @@
   },
   {
     "id": "ra.seq.rearrangement",
-    "label": "Rearrangement of series",
+    "label": "Reordenação de séries",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -243,7 +243,7 @@
   },
   {
     "id": "ra.seq.cauchy_criterion",
-    "label": "The Cauchy criterion for series",
+    "label": "O critério de Cauchy para séries",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -257,7 +257,7 @@
   },
   {
     "id": "ra.limit.function",
-    "label": "The limit of a function",
+    "label": "O limite de uma função",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -271,7 +271,7 @@
   },
   {
     "id": "ra.limit.sequential",
-    "label": "The sequential criterion",
+    "label": "O critério sequencial",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -286,7 +286,7 @@
   },
   {
     "id": "ra.limit.continuity",
-    "label": "Continuity and its algebra",
+    "label": "Continuidade e sua álgebra",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -300,7 +300,7 @@
   },
   {
     "id": "ra.limit.ivt",
-    "label": "The intermediate value theorem",
+    "label": "O teorema do valor intermediário",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -314,7 +314,7 @@
   },
   {
     "id": "ra.limit.evt",
-    "label": "The extreme value theorem",
+    "label": "O teorema de Weierstrass",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -328,7 +328,7 @@
   },
   {
     "id": "ra.limit.uniform",
-    "label": "Uniform continuity",
+    "label": "Continuidade uniforme",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -343,7 +343,7 @@
   },
   {
     "id": "ra.limit.compact",
-    "label": "Compactness and Heine-Borel",
+    "label": "Compacidade e Heine-Borel",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -357,7 +357,7 @@
   },
   {
     "id": "ra.limit.connected",
-    "label": "Connected sets",
+    "label": "Conjuntos conexos",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -371,7 +371,7 @@
   },
   {
     "id": "ra.limit.discontinuity",
-    "label": "Classification of discontinuities",
+    "label": "Classificação das descontinuidades",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -385,7 +385,7 @@
   },
   {
     "id": "ra.limit.monotone_fn",
-    "label": "Monotone functions",
+    "label": "Funções monótonas",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -399,7 +399,7 @@
   },
   {
     "id": "ra.deriv.mvt",
-    "label": "The mean value theorem",
+    "label": "O teorema do valor médio",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -413,7 +413,7 @@
   },
   {
     "id": "ra.deriv.chain",
-    "label": "The chain rule",
+    "label": "A regra da cadeia",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -427,7 +427,7 @@
   },
   {
     "id": "ra.deriv.taylor",
-    "label": "Taylor's theorem",
+    "label": "O teorema de Taylor",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -441,7 +441,7 @@
   },
   {
     "id": "ra.deriv.lhopital",
-    "label": "L'Hopital's rule",
+    "label": "A regra de L'Hôpital",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -455,7 +455,7 @@
   },
   {
     "id": "ra.deriv.riemann",
-    "label": "The Riemann integral",
+    "label": "A integral de Riemann",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -469,7 +469,7 @@
   },
   {
     "id": "ra.deriv.darboux",
-    "label": "Darboux's theorem",
+    "label": "O teorema de Darboux",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -483,7 +483,7 @@
   },
   {
     "id": "ra.deriv.ftc",
-    "label": "The fundamental theorem of calculus",
+    "label": "O Teorema Fundamental do Cálculo",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -497,7 +497,7 @@
   },
   {
     "id": "ra.deriv.parts",
-    "label": "Integration by parts",
+    "label": "Integração por partes",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -511,7 +511,7 @@
   },
   {
     "id": "ra.deriv.improper",
-    "label": "Improper integrals",
+    "label": "Integrais impróprias",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -525,7 +525,7 @@
   },
   {
     "id": "ra.deriv.uniform_conv",
-    "label": "Uniform convergence",
+    "label": "Convergência uniforme",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -539,7 +539,7 @@
   },
   {
     "id": "ra.deriv.power_series",
-    "label": "Power series",
+    "label": "Séries de potências",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -553,7 +553,7 @@
   },
   {
     "id": "ra.deriv.interchange",
-    "label": "Interchange of limits",
+    "label": "Troca de limites",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -567,7 +567,7 @@
   },
   {
     "id": "ra.metric.spaces",
-    "label": "Metric spaces",
+    "label": "Espaços métricos",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -581,7 +581,7 @@
   },
   {
     "id": "ra.metric.open_closed",
-    "label": "Open and closed sets",
+    "label": "Conjuntos abertos e fechados",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -595,7 +595,7 @@
   },
   {
     "id": "ra.metric.closure",
-    "label": "Closure and interior",
+    "label": "Fecho e interior",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -609,7 +609,7 @@
   },
   {
     "id": "ra.metric.convergence",
-    "label": "Convergence in metric spaces",
+    "label": "Convergência em espaços métricos",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -623,7 +623,7 @@
   },
   {
     "id": "ra.metric.complete",
-    "label": "Completeness",
+    "label": "Completude",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -637,7 +637,7 @@
   },
   {
     "id": "ra.metric.compact",
-    "label": "Compactness",
+    "label": "Compacidade",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -651,7 +651,7 @@
   },
   {
     "id": "ra.metric.continuity",
-    "label": "Continuity in metric spaces",
+    "label": "Continuidade em espaços métricos",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -665,7 +665,7 @@
   },
   {
     "id": "ra.metric.contraction",
-    "label": "The contraction mapping principle",
+    "label": "O princípio da contração",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -679,7 +679,7 @@
   },
   {
     "id": "ra.metric.baire",
-    "label": "Baire's category theorem",
+    "label": "O teorema da categoria de Baire",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -693,7 +693,7 @@
   },
   {
     "id": "ra.metric.equivalent",
-    "label": "Equivalent metrics",
+    "label": "Métricas equivalentes",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -707,7 +707,7 @@
   },
   {
     "id": "calc.limit.supremum",
-    "label": "Supremum and infimum",
+    "label": "Supremo e ínfimo",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "symbolic",
@@ -721,7 +721,7 @@
   },
   {
     "id": "calc.limit.uniform_continuity",
-    "label": "Uniform continuity",
+    "label": "Continuidade uniforme",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "symbolic",
@@ -735,7 +735,7 @@
   },
   {
     "id": "calc.integral.riemann_criteria",
-    "label": "Riemann integrability criteria",
+    "label": "Critérios de integrabilidade de Riemann",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "symbolic",
@@ -749,7 +749,7 @@
   },
   {
     "id": "calc.seq.cauchy",
-    "label": "Cauchy sequences",
+    "label": "Sequências de Cauchy",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "symbolic",
@@ -763,7 +763,7 @@
   },
   {
     "id": "calc.series.cauchy_criterion",
-    "label": "Cauchy's convergence criterion for series",
+    "label": "Critério de convergência de Cauchy para séries",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "symbolic",
@@ -777,7 +777,7 @@
   },
   {
     "id": "ra.order.zorn",
-    "label": "Zorn's lemma",
+    "label": "Lema de Zorn",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -792,7 +792,7 @@
   },
   {
     "id": "ra.order.schroder_bernstein",
-    "label": "The Schroder-Bernstein theorem",
+    "label": "O teorema de Schröder-Bernstein",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -807,7 +807,7 @@
   },
   {
     "id": "ra.measure.null",
-    "label": "Sets of measure zero",
+    "label": "Conjuntos de medida nula",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -822,7 +822,7 @@
   },
   {
     "id": "ra.measure.cantor_set",
-    "label": "The Cantor set",
+    "label": "O conjunto de Cantor",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -837,7 +837,7 @@
   },
   {
     "id": "ra.metric.total_bounded",
-    "label": "Total boundedness",
+    "label": "Limitação total",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -852,7 +852,7 @@
   },
   {
     "id": "ra.seq.weierstrass_m",
-    "label": "The Weierstrass M-test",
+    "label": "O teste M de Weierstrass",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -867,7 +867,7 @@
   },
   {
     "id": "ra.deriv.bounded_variation",
-    "label": "Functions of bounded variation",
+    "label": "Funções de variação limitada",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -882,7 +882,7 @@
   },
   {
     "id": "ra.deriv.riemann_stieltjes",
-    "label": "The Riemann-Stieltjes integral",
+    "label": "A integral de Riemann-Stieltjes",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -897,7 +897,7 @@
   },
   {
     "id": "ra.deriv.arzela_ascoli",
-    "label": "The Arzela-Ascoli theorem",
+    "label": "O teorema de Arzelà-Ascoli",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -913,7 +913,7 @@
   },
   {
     "id": "ra.deriv.weierstrass_approx",
-    "label": "The Weierstrass approximation theorem",
+    "label": "O teorema de aproximação de Weierstrass",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -928,7 +928,7 @@
   },
   {
     "id": "ra.seq.limsup",
-    "label": "The limit superior of a sequence",
+    "label": "O limite superior de uma sequência",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -942,7 +942,7 @@
   },
   {
     "id": "ra.seq.liminf",
-    "label": "The limit inferior of a sequence",
+    "label": "O limite inferior de uma sequência",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -956,7 +956,7 @@
   },
   {
     "id": "ra.seq.cluster",
-    "label": "Cluster points and subsequential limits",
+    "label": "Pontos de acumulação e limites de subsequências",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -970,7 +970,7 @@
   },
   {
     "id": "ra.measure.lebesgue",
-    "label": "Lebesgue measure",
+    "label": "Medida de Lebesgue",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -984,7 +984,7 @@
   },
   {
     "id": "ra.measure.simple_integral",
-    "label": "The integral of a simple function",
+    "label": "A integral de uma função simples",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -998,7 +998,7 @@
   },
   {
     "id": "ra.seq.double_series",
-    "label": "Double series",
+    "label": "Séries duplas",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -1012,7 +1012,7 @@
   },
   {
     "id": "ra.seq.fourier_convergence",
-    "label": "Convergence of Fourier series",
+    "label": "Convergência de séries de Fourier",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -1027,7 +1027,7 @@
   },
   {
     "id": "ra.measure.measurable_sets",
-    "label": "Measurable sets",
+    "label": "Conjuntos mensuráveis",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1041,7 +1041,7 @@
   },
   {
     "id": "ra.measure.measurable_functions",
-    "label": "Measurable functions",
+    "label": "Funções mensuráveis",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1055,7 +1055,7 @@
   },
   {
     "id": "ra.measure.lebesgue_integral",
-    "label": "The Lebesgue integral",
+    "label": "A integral de Lebesgue",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1069,7 +1069,7 @@
   },
   {
     "id": "ra.measure.monotone_convergence",
-    "label": "The monotone convergence theorem",
+    "label": "O teorema da convergência monótona",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1083,7 +1083,7 @@
   },
   {
     "id": "ra.measure.fatou",
-    "label": "Fatou's lemma",
+    "label": "Lema de Fatou",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1097,7 +1097,7 @@
   },
   {
     "id": "ra.measure.dominated_convergence",
-    "label": "The dominated convergence theorem",
+    "label": "O teorema da convergência dominada",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1111,7 +1111,7 @@
   },
   {
     "id": "ra.measure.product",
-    "label": "Product measures",
+    "label": "Medidas produto",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1125,7 +1125,7 @@
   },
   {
     "id": "ra.measure.fubini_tonelli",
-    "label": "The Fubini-Tonelli theorem",
+    "label": "O teorema de Fubini-Tonelli",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1139,7 +1139,7 @@
   },
   {
     "id": "ra.metric.lp_space",
-    "label": "Lp spaces",
+    "label": "Espaços Lp",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1154,7 +1154,7 @@
   },
   {
     "id": "ra.metric.holder",
-    "label": "Holder's inequality",
+    "label": "Desigualdade de Hölder",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1168,7 +1168,7 @@
   },
   {
     "id": "ra.metric.minkowski",
-    "label": "Minkowski's inequality",
+    "label": "Desigualdade de Minkowski",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1182,7 +1182,7 @@
   },
   {
     "id": "ra.metric.banach",
-    "label": "Banach spaces",
+    "label": "Espaços de Banach",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1196,7 +1196,7 @@
   },
   {
     "id": "ra.metric.hilbert",
-    "label": "Hilbert spaces",
+    "label": "Espaços de Hilbert",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1210,7 +1210,7 @@
   },
   {
     "id": "ra.metric.bounded_operator",
-    "label": "Bounded linear operators",
+    "label": "Operadores lineares limitados",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1224,7 +1224,7 @@
   },
   {
     "id": "ra.metric.riesz_representation",
-    "label": "The Riesz representation theorem",
+    "label": "O teorema da representação de Riesz",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1238,7 +1238,7 @@
   },
   {
     "id": "ra.deriv.absolute_continuity",
-    "label": "Absolutely continuous functions",
+    "label": "Funções absolutamente contínuas",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1252,7 +1252,7 @@
   },
   {
     "id": "ra.deriv.lebesgue_differentiation",
-    "label": "The Lebesgue differentiation theorem",
+    "label": "O teorema da diferenciação de Lebesgue",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1266,7 +1266,7 @@
   },
   {
     "id": "ra.order.dedekind",
-    "label": "Dedekind cuts",
+    "label": "Cortes de Dedekind",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "ra.order.well_ordering",
-    "label": "The well-ordering theorem",
+    "label": "O teorema da boa ordenação",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -1294,7 +1294,7 @@
   },
   {
     "id": "ra.order.cardinal",
-    "label": "Cardinal arithmetic",
+    "label": "Aritmética cardinal",
     "domain": "real_analysis",
     "subdomain": "real_analysis.order",
     "grading_type": "numeric",
@@ -1308,7 +1308,7 @@
   },
   {
     "id": "ra.seq.root_test",
-    "label": "The root test",
+    "label": "O teste da raiz",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -1322,7 +1322,7 @@
   },
   {
     "id": "ra.seq.integral_test",
-    "label": "The integral test",
+    "label": "O teste da integral",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -1336,7 +1336,7 @@
   },
   {
     "id": "ra.seq.cesaro",
-    "label": "Cesaro summation",
+    "label": "Soma de Cesàro",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -1350,7 +1350,7 @@
   },
   {
     "id": "ra.seq.dirichlet",
-    "label": "Dirichlet's test for series",
+    "label": "O teste de Dirichlet para séries",
     "domain": "real_analysis",
     "subdomain": "real_analysis.seq",
     "grading_type": "numeric",
@@ -1364,7 +1364,7 @@
   },
   {
     "id": "ra.limit.oscillation",
-    "label": "Oscillation",
+    "label": "Oscilação",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -1378,7 +1378,7 @@
   },
   {
     "id": "ra.limit.semicontinuity",
-    "label": "Semicontinuity",
+    "label": "Semicontinuidade",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -1392,7 +1392,7 @@
   },
   {
     "id": "ra.limit.dini",
-    "label": "Dini's theorem",
+    "label": "O teorema de Dini",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -1406,7 +1406,7 @@
   },
   {
     "id": "ra.limit.uniform_limit",
-    "label": "Uniform limits of continuous functions",
+    "label": "Limites uniformes de funções contínuas",
     "domain": "real_analysis",
     "subdomain": "real_analysis.limit",
     "grading_type": "numeric",
@@ -1420,7 +1420,7 @@
   },
   {
     "id": "ra.deriv.rolle",
-    "label": "Rolle's theorem in one variable",
+    "label": "O teorema de Rolle em uma variável",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1434,7 +1434,7 @@
   },
   {
     "id": "ra.deriv.convex",
-    "label": "Convex functions",
+    "label": "Funções convexas",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1448,7 +1448,7 @@
   },
   {
     "id": "ra.deriv.jensen",
-    "label": "Jensen's inequality",
+    "label": "Desigualdade de Jensen",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1462,7 +1462,7 @@
   },
   {
     "id": "ra.deriv.lipschitz",
-    "label": "Lipschitz continuity",
+    "label": "Continuidade lipschitziana",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1476,7 +1476,7 @@
   },
   {
     "id": "ra.deriv.inverse_function",
-    "label": "The inverse function theorem in one variable",
+    "label": "O teorema da função inversa em uma variável",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1490,7 +1490,7 @@
   },
   {
     "id": "ra.deriv.cantor_function",
-    "label": "The Cantor function",
+    "label": "A função de Cantor",
     "domain": "real_analysis",
     "subdomain": "real_analysis.deriv",
     "grading_type": "numeric",
@@ -1504,7 +1504,7 @@
   },
   {
     "id": "ra.measure.outer",
-    "label": "Outer measure",
+    "label": "Medida exterior",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1518,7 +1518,7 @@
   },
   {
     "id": "ra.measure.caratheodory",
-    "label": "Caratheodory's criterion",
+    "label": "O critério de Carathéodory",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1532,7 +1532,7 @@
   },
   {
     "id": "ra.measure.radon_nikodym",
-    "label": "The Radon-Nikodym theorem",
+    "label": "O teorema de Radon-Nikodym",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1546,7 +1546,7 @@
   },
   {
     "id": "ra.measure.signed",
-    "label": "Signed measures",
+    "label": "Medidas com sinal",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1560,7 +1560,7 @@
   },
   {
     "id": "ra.measure.convergence_in_measure",
-    "label": "Convergence in measure",
+    "label": "Convergência em medida",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1574,7 +1574,7 @@
   },
   {
     "id": "ra.measure.egorov",
-    "label": "Egorov's theorem",
+    "label": "O teorema de Egorov",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1588,7 +1588,7 @@
   },
   {
     "id": "ra.measure.lusin",
-    "label": "Lusin's theorem",
+    "label": "O teorema de Lusin",
     "domain": "real_analysis",
     "subdomain": "real_analysis.measure",
     "grading_type": "numeric",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": "ra.metric.cauchy_schwarz",
-    "label": "The Cauchy-Schwarz inequality",
+    "label": "A desigualdade de Cauchy-Schwarz",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "ra.metric.orthogonal_projection",
-    "label": "Orthogonal projection in Hilbert space",
+    "label": "Projeção ortogonal em espaço de Hilbert",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1630,7 +1630,7 @@
   },
   {
     "id": "ra.metric.uniform_boundedness",
-    "label": "The uniform boundedness principle",
+    "label": "O princípio da limitação uniforme",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1644,7 +1644,7 @@
   },
   {
     "id": "ra.metric.open_mapping",
-    "label": "The open mapping theorem for Banach spaces",
+    "label": "O teorema da aplicação aberta para espaços de Banach",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1658,7 +1658,7 @@
   },
   {
     "id": "ra.metric.closed_graph",
-    "label": "The closed graph theorem",
+    "label": "O teorema do gráfico fechado",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1672,7 +1672,7 @@
   },
   {
     "id": "ra.metric.hahn_banach",
-    "label": "The Hahn-Banach theorem",
+    "label": "O teorema de Hahn-Banach",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",
@@ -1686,7 +1686,7 @@
   },
   {
     "id": "ra.metric.weak_convergence",
-    "label": "Weak convergence",
+    "label": "Convergência fraca",
     "domain": "real_analysis",
     "subdomain": "real_analysis.metric",
     "grading_type": "numeric",

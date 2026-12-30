@@ -1,29 +1,29 @@
 [
   {
-    "label": "The degree-sum condition",
-    "section": "The degree-sum condition",
+    "label": "A condição da soma dos graus",
+    "section": "A condição da soma dos graus",
     "subgoals": [
-      "Identify a nonadjacent pair",
-      "Add the two degrees",
-      "Compare the sum with the order"
+      "Identificar um par de vértices não adjacentes",
+      "Somar os dois graus",
+      "Comparar a soma com a ordem"
     ]
   },
   {
-    "label": "Ore closure",
-    "section": "Ore closure",
+    "label": "Fecho de Ore",
+    "section": "O fecho de Ore",
     "subgoals": [
-      "Join a qualifying pair",
-      "Repeat until no pair qualifies",
-      "Read the closure"
+      "Unir um par que satisfaz a condição",
+      "Repetir até que nenhum par satisfaça a condição",
+      "Ler o fecho"
     ]
   },
   {
-    "label": "Comparing the hypotheses",
-    "section": "Comparing the hypotheses",
+    "label": "Comparando as hipóteses",
+    "section": "Comparando as hipóteses",
     "subgoals": [
-      "Derive Ore from Dirac",
-      "Find a graph Ore covers",
-      "Explain the strict inclusion"
+      "Deduzir Ore a partir de Dirac",
+      "Encontrar um grafo coberto por Ore",
+      "Explicar a inclusão estrita"
     ]
   }
 ]

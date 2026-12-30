@@ -1,33 +1,33 @@
-# Zariski topology on affine space
+# Topologia de Zariski no espaço afim
 
-The Zariski topology declares polynomial vanishing sets to be closed. It is much coarser than the Euclidean topology over typical fields because every nonempty open set is huge and two distinct points cannot be separated by disjoint opens on a positive-dimensional space. The finite-field case is a sharp exception: the available points are finite, so the induced topology becomes discrete and counting closed sets is a genuine combinatorial exercise.
+A topologia de Zariski declara que os conjuntos de anulamento de polinômios são fechados. Ela é muito mais grosseira do que a topologia euclidiana sobre corpos típicos, porque todo conjunto aberto não vazio é enorme e dois pontos distintos não podem ser separados por abertos disjuntos em um espaço de dimensão positiva. O caso de corpo finito é uma exceção marcante: os pontos disponíveis são finitos, de modo que a topologia induzida se torna discreta e contar conjuntos fechados é um genuíno exercício combinatório.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-On $\mathbb{A}^n_k$ the Zariski topology has closed sets $V(I)$ for ideals $I\subset k[x_1,\dots,x_n]$. A principal open set is
+Em $\mathbb{A}^n_k$ a topologia de Zariski tem conjuntos fechados $V(I)$ para ideais $I\subset k[x_1,\dots,x_n]$. Um aberto principal é
 $$D(f) = \{P\in k^n : f(P)\neq 0\} = \mathbb{A}^n_k\setminus V(f).$$
-The sets $D(f)$ form a basis of the Zariski topology because $D(f)\cap D(g)=D(fg)$ and $\mathbb{A}^n_k\setminus V(I)=\bigcup_{f\in I}D(f)$.
+Os conjuntos $D(f)$ formam uma base da topologia de Zariski porque $D(f)\cap D(g)=D(fg)$ e $\mathbb{A}^n_k\setminus V(I)=\bigcup_{f\in I}D(f)$.
 
-**Definition.** For a subset $A\subset \mathbb{A}^n_k$ the closure $\overline{A}$ is the smallest Zariski closed set containing $A$, hence
-$$\overline{A}=V(I(A)),\qquad I(A)=\{f\in k[x_1,\dots,x_n]: f(P)=0 \text{ for all } P\in A\}.$$
-A nonempty closed set is irreducible when it is not the union of two proper closed subsets. A point is closed when it equals $V(\mathfrak{m}_P)$ with $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)$.
+**Definição.** Para um subconjunto $A\subset \mathbb{A}^n_k$ o fecho $\overline{A}$ é o menor conjunto fechado de Zariski que contém $A$, logo
+$$\overline{A}=V(I(A)),\qquad I(A)=\{f\in k[x_1,\dots,x_n]: f(P)=0 \text{ para todo } P\in A\}.$$
+Um conjunto fechado não vazio é irredutível quando não é a união de dois subconjuntos fechados próprios. Um ponto é fechado quando é igual a $V(\mathfrak{m}_P)$ com $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $k$ be an algebraically closed field. The proper closed subsets of the affine line $\mathbb{A}^1_k$ are exactly the finite subsets. Hence a nonempty open subset of $\mathbb{A}^1_k$ is cofinite and the Zariski topology is not Hausdorff.
+**Teorema.** Seja $k$ um corpo algebricamente fechado. Os subconjuntos fechados próprios da reta afim $\mathbb{A}^1_k$ são exatamente os subconjuntos finitos. Portanto, um subconjunto aberto não vazio de $\mathbb{A}^1_k$ é cofinito e a topologia de Zariski não é de Hausdorff.
 
-**Proof sketch.** If $f\in k[x]$ is a nonzero polynomial, it has only finitely many roots because $k$ is a field and therefore a domain. Thus $V(f)$ is finite. Conversely if $F=\{a_1,\dots,a_r\}\subset k$ is finite, then $F=V\bigl(\prod_{i=1}^r(x-a_i)\bigr)$ is closed. Two distinct nonempty open sets are cofinite and therefore intersect in a nonempty set, which rules out a Hausdorff separation. This derivation relies on the algebraic closed property only to keep all roots in $k$ and it establishes the cofinite classification.
+**Esboço da demonstração.** Se $f\in k[x]$ é um polinômio não nulo, ele tem apenas um número finito de raízes, porque $k$ é um corpo e, portanto, um domínio de integridade. Assim, $V(f)$ é finito. Reciprocamente, se $F=\{a_1,\dots,a_r\}\subset k$ é finito, então $F=V\bigl(\prod_{i=1}^r(x-a_i)\bigr)$ é fechado. Dois conjuntos abertos não vazios distintos são cofinitos e, portanto, se intersectam em um conjunto não vazio, o que descarta uma separação de Hausdorff. Essa dedução se apoia na propriedade de corpo algebricamente fechado apenas para manter todas as raízes em $k$, e estabelece a classificação cofinita.
 
-When $k=\mathbb{F}_q$ is finite, the polynomial $x^q-x$ vanishes at every element of $\mathbb{F}_q$, yet it is not the zero polynomial for $q>1$. Evaluation on points therefore loses information about the ideal, and every subset of the $q$ points is closed because it is finite.
+Quando $k=\mathbb{F}_q$ é finito, o polinômio $x^q-x$ se anula em todo elemento de $\mathbb{F}_q$, mas não é o polinômio nulo para $q>1$. A avaliação nos pontos, portanto, perde informação sobre o ideal, e todo subconjunto dos $q$ pontos é fechado porque é finito.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Over $\mathbb{F}_5$ the affine line has five points. Every subset of those five points is finite and hence occurs as the zero set of a product of linear factors, so every subset is closed. The number of closed subsets is $2^5=32$. For the polynomial $f(x)=x^2-1$ the roots in $\mathbb{F}_5$ are 1 and $4=-1$, so $V(f)=\{1,4\}$ and the principal open $D(f)$ contains the remaining 3 points 0,2,3.
+**Exemplo resolvido.** Sobre $\mathbb{F}_5$ a reta afim tem cinco pontos. Todo subconjunto desses cinco pontos é finito e, portanto, ocorre como conjunto de zeros de um produto de fatores lineares, de modo que todo subconjunto é fechado. O número de subconjuntos fechados é $2^5=32$. Para o polinômio $f(x)=x^2-1$ as raízes em $\mathbb{F}_5$ são 1 e $4=-1$, logo $V(f)=\{1,4\}$ e o aberto principal $D(f)$ contém os 3 pontos restantes 0, 2, 3.
 
-**Counterexample.** The claim that every irreducible topological space is Hausdorff fails dramatically for the Zariski topology on $\mathbb{A}^1_{\mathbb{C}}$. The space is irreducible because the intersection of two nonempty open sets is nonempty, yet distinct points cannot be separated by disjoint open neighborhoods.
+**Contraexemplo.** A afirmação de que todo espaço topológico irredutível é de Hausdorff falha de modo dramático para a topologia de Zariski em $\mathbb{A}^1_{\mathbb{C}}$. O espaço é irredutível porque a interseção de dois conjuntos abertos não vazios é não vazia, mas pontos distintos não podem ser separados por vizinhanças abertas disjuntas.
 
-**Common mistake.** Over a finite field one sometimes assumes $x^q-x=0$ as a polynomial because it vanishes at every field element. That confuses a function with a polynomial: $V(x^q-x)$ is all of $\mathbb{F}_q$, but the ideal $(x^q-x)$ is not the unit ideal. Closed sets are determined by pointwise vanishing, while ideal equality retains polynomial identity.
+**Erro comum.** Sobre um corpo finito, às vezes se supõe que $x^q-x=0$ como polinômio, porque ele se anula em todo elemento do corpo. Isso confunde uma função com um polinômio: $V(x^q-x)$ é todo o $\mathbb{F}_q$, mas o ideal $(x^q-x)$ não é o ideal unitário. Os conjuntos fechados são determinados pelo anulamento ponto a ponto, enquanto a igualdade de ideais preserva a identidade polinomial.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on affine algebraic sets. It supports coordinate rings, Hilbert Nullstellensatz and projective varieties, where closed points and Zariski density play the same roles.
+Esta aula se apoia nos conjuntos algébricos afins. Ela dá suporte a anéis de coordenadas, ao Nullstellensatz de Hilbert e às variedades projetivas, onde pontos fechados e densidade de Zariski desempenham os mesmos papéis.

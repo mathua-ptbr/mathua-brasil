@@ -1,29 +1,29 @@
 [
   {
-    "label": "Replicator equation for two strategies",
-    "section": "Replicator equation for two strategies",
+    "label": "Equação do replicador para duas estratégias",
+    "section": "Equação do replicador para duas estratégias",
     "subgoals": [
-      "Derive the two-strategy replicator equation dx/dt=x(1-x)(f1-f2)",
-      "Expand f1-f2 to obtain (a-b-c+d)x+(b-d)",
-      "Identify boundary equilibria x=0 and x=1"
+      "Deduzir a equação do replicador para duas estratégias dx/dt=x(1-x)(f1-f2)",
+      "Expandir f1-f2 para obter (a-b-c+d)x+(b-d)",
+      "Identificar os equilíbrios de fronteira x=0 e x=1"
     ]
   },
   {
-    "label": "Interior mixed equilibrium",
-    "section": "Interior mixed equilibrium",
+    "label": "Equilíbrio misto interior",
+    "section": "Equilíbrio misto interior",
     "subgoals": [
-      "Solve f1-f2=0 for x*=(d-b)/(a-b-c+d)",
-      "Check 0<x*<1 and identify when the equilibrium is valid",
-      "Classify stability of x* from the sign of a-b-c+d"
+      "Resolver f1-f2=0 para x*=(d-b)/(a-b-c+d)",
+      "Verificar 0<x*<1 e identificar quando o equilíbrio é válido",
+      "Classificar a estabilidade de x* a partir do sinal de a-b-c+d"
     ]
   },
   {
-    "label": "Payoff difference and growth rate",
-    "section": "Payoff difference and growth rate",
+    "label": "Diferença de pagamento e taxa de crescimento",
+    "section": "Diferença de pagamentos e taxa de crescimento",
     "subgoals": [
-      "Evaluate payoff difference at a given frequency x",
-      "Compute dx/dt=x(1-x)Delta f",
-      "Determine boundary invasion conditions from Delta f at x=0 and x=1"
+      "Calcular a diferença de pagamento em uma frequência x dada",
+      "Calcular dx/dt=x(1-x)Delta f",
+      "Determinar as condições de invasão de fronteira a partir de Delta f em x=0 e x=1"
     ]
   }
 ]

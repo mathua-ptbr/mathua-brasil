@@ -1,41 +1,41 @@
-# Cones and categorical limits
+# Cones e limites categóricos
 
-A cone over a diagram is a family of compatible morphisms from an apex to every object of the diagram. A limit is a universal cone, the best apex through which every other cone factors uniquely. Products, equalizers and pullbacks are special limits and cones package the compatibility conditions for arbitrary shapes. This lesson defines cones, counts them for discrete diagrams and cospans and proves uniqueness of limits.
+Um cone sobre um diagrama é uma família de morfismos compatíveis de um vértice para cada objeto do diagrama. Um limite é um cone universal, o melhor vértice pelo qual todo outro cone se fatora de modo único. Produtos, igualadores e pullbacks são limites especiais, e os cones empacotam as condições de compatibilidade para formas arbitrárias. Esta aula define cones, conta-os para diagramas discretos e cospans e prova a unicidade dos limites.
 
-## Definition and notation
+## Definição e notação
 
-Let $D:I\to\mathcal{C}$ be a diagram, that is, a functor from a small index category $I$ to $\mathcal{C}$. A **cone** over $D$ with apex $A$ is a family of morphisms $\lambda_i:A\to D(i)$ for objects $i$ of $I$ such that $D(u)\circ\lambda_i=\lambda_j$ for every morphism $u:i\to j$ in $I$. A **limit** is a cone $(L,\lambda_i)$ such that every cone $(A,\mu_i)$ factors uniquely through it: there is a unique $h:A\to L$ with $\lambda_i\circ h=\mu_i$ for all $i$.
+Seja $D:I\to\mathcal{C}$ um diagrama, isto é, um funtor de uma categoria de índices pequena $I$ para $\mathcal{C}$. Um **cone** sobre $D$ com vértice $A$ é uma família de morfismos $\lambda_i:A\to D(i)$ para objetos $i$ de $I$ tal que $D(u)\circ\lambda_i=\lambda_j$ para todo morfismo $u:i\to j$ em $I$. Um **limite** é um cone $(L,\lambda_i)$ tal que todo cone $(A,\mu_i)$ se fatora de modo único através dele: existe um único $h:A\to L$ com $\lambda_i\circ h=\mu_i$ para todo $i$.
 
-## Cones over a diagram
+## Cones sobre um diagrama
 
-For a discrete index category with $n$ objects and no nonidentity morphisms, a cone with apex $A$ into a diagram of $n$ sets each of size $k$ is simply an independent choice of a function $A\to D(i)$ for each $i$. If $|A|=a$, each function has $k^a$ choices, so the number of cones is $(k^a)^n=k^{an}$. Compatibility with morphisms of the index category would impose equations reducing this count.
+Para uma categoria de índices discreta com $n$ objetos e nenhum morfismo além das identidades, um cone com vértice $A$ em um diagrama de $n$ conjuntos, cada um de tamanho $k$, é simplesmente uma escolha independente de uma função $A\to D(i)$ para cada $i$. Se $|A|=a$, cada função tem $k^a$ escolhas, então o número de cones é $(k^a)^n=k^{an}$. A compatibilidade com os morfismos da categoria de índices imporia equações que reduziriam essa contagem.
 
-## Cones over cospans
+## Cones sobre cospans
 
-For a cospan $X\to Z\leftarrow Y$ of sets where the fibers of both maps over each of $c$ base points have sizes $p$ and $q$, a cone from a singleton apex is a pair of elements $(x,y)$ with the same image in $Z$. Over each base point there are $p\cdot q$ such pairs, so the number of cones is $cpq$. The universal such cone is the pullback.
+Para um cospan $X\to Z\leftarrow Y$ de conjuntos em que as fibras de ambos os mapas sobre cada um dos $c$ pontos da base têm tamanhos $p$ e $q$, um cone a partir de um vértice unitário é um par de elementos $(x,y)$ com a mesma imagem em $Z$. Sobre cada ponto da base há $p\cdot q$ tais pares, então o número de cones é $cpq$. O cone universal desse tipo é o pullback.
 
-## Limits of discrete diagrams
+## Limites de diagramas discretos
 
-The limit of a discrete diagram of $n$ sets each of cardinality $k$ is their product, with cardinality $k^n$. Its elements are exactly the tuples choosing one element from each set and the projection maps give the limiting cone. More generally, limits over a diagram of sets are computed as compatible families of elements, one in each $D(i)$, agreeing along every morphism of the index category.
+O limite de um diagrama discreto de $n$ conjuntos, cada um de cardinalidade $k$, é o seu produto, com cardinalidade $k^n$. Seus elementos são exatamente as tuplas que escolhem um elemento de cada conjunto, e os mapas de projeção fornecem o cone limite. De modo mais geral, limites sobre um diagrama de conjuntos são calculados como famílias compatíveis de elementos, um em cada $D(i)$, que coincidem ao longo de todo morfismo da categoria de índices.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** Limits are unique up to unique isomorphism and a cone $(L,\lambda_i)$ is a limit exactly when every cone factors uniquely through it.
+**Teorema.** Os limites são únicos a menos de isomorfismo único, e um cone $(L,\lambda_i)$ é um limite exatamente quando todo cone se fatora de modo único através dele.
 
-- Proof. Uniqueness is proved by the usual two-cone argument: if $(L,\lambda_i)$ and $(L',\lambda'_i)$ are limits, the universal property of $L$ applied to $L'$ gives $u:L'\to L$ with $\lambda_i\circ u=\lambda'_i$ and the property of $L'$ gives $v:L\to L'$ with $\lambda'_i\circ v=\lambda_i$. Then $\lambda_i\circ u\circ v=\lambda_i$ and $\lambda'_i\circ v\circ u=\lambda'_i$ and uniqueness of factorizations gives $u\circ v=1_L$ and $v\circ u=1_{L'}$. The characterization statement is simply the definition of a limit cone.
+- Prova. A unicidade é provada pelo argumento usual dos dois cones: se $(L,\lambda_i)$ e $(L',\lambda'_i)$ são limites, a propriedade universal de $L$ aplicada a $L'$ dá $u:L'\to L$ com $\lambda_i\circ u=\lambda'_i$, e a propriedade de $L'$ dá $v:L\to L'$ com $\lambda'_i\circ v=\lambda_i$. Então $\lambda_i\circ u\circ v=\lambda_i$ e $\lambda'_i\circ v\circ u=\lambda'_i$, e a unicidade das fatorações dá $u\circ v=1_L$ e $v\circ u=1_{L'}$. A afirmação de caracterização é simplesmente a definição de cone limite.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$ a cone from a 2-element apex into a discrete diagram of 3 sets each of size 4 has $(4^2)^3=4^6=4096$ choices. A cone from a singleton into a cospan with 3 base points and fibers of sizes 2 and 5 has $3\cdot2\cdot5=30$ choices. The limit of a discrete diagram of 4 sets each of size 3 has $3^4=81$ elements.
+Em $\mathbf{Set}$, um cone de um vértice com 2 elementos em um diagrama discreto de 3 conjuntos, cada um de tamanho 4, tem $(4^2)^3=4^6=4096$ escolhas. Um cone de um vértice unitário em um cospan com 3 pontos da base e fibras de tamanhos 2 e 5 tem $3\cdot2\cdot5=30$ escolhas. O limite de um diagrama discreto de 4 conjuntos, cada um de tamanho 3, tem $3^4=81$ elementos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Not every cone is a limiting cone. For a discrete diagram of 2 sets each with 3 elements, a cone from a singleton is a pair of elements, of which there are 9. These singleton cones are the elements of the product, but only the projection cone from the 9-element product is the limit; choosing a particular pair as the apex gives a cone that is not universal because most other pairs do not factor through it.
+Nem todo cone é um cone limite. Para um diagrama discreto de 2 conjuntos, cada um com 3 elementos, um cone de um vértice unitário é um par de elementos, dos quais há 9. Esses cones unitários são os elementos do produto, mas apenas o cone de projeção a partir do produto de 9 elementos é o limite; escolher um par particular como vértice dá um cone que não é universal, porque a maioria dos outros pares não se fatora através dele.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to define a limit only for discrete diagrams and forget the compatibility equations for non-discrete shapes. For a cospan, a candidate cone requires $f\circ \lambda_X=g\circ \lambda_Z$, not just arbitrary maps into the three objects. Omitting the equations gives a cone over the wrong diagram, namely the discrete one.
+Um erro comum é definir um limite apenas para diagramas discretos e esquecer as equações de compatibilidade para formas não discretas. Para um cospan, um cone candidato exige $f\circ \lambda_X=g\circ \lambda_Z$, e não apenas mapas arbitrários nos três objetos. Omitir as equações dá um cone sobre o diagrama errado, a saber, o discreto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on universal properties and products. It leads to colimits, completeness and cocompleteness of categories and preservation of limits by functors.
+Esta aula se apoia em propriedades universais e produtos. Ela leva a colimites, completude e cocompletude de categorias e preservação de limites por funtores.

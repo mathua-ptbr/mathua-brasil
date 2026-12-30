@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bose-Einstein occupation and chemical potential bound",
-    "section": "Bose-Einstein occupation and chemical potential bound",
+    "label": "Ocupação de Bose-Einstein e limite do potencial químico",
+    "section": "Ocupação de Bose-Einstein e limite do potencial químico",
     "subgoals": [
-      "Evaluate n_BE(E) = 1 / (exp((E - mu)/(k_B T)) - 1) with strict bound mu < E_0",
-      "Compute fugacity z = exp(beta mu) in (0, 1] for non-negative ground energy E_0 = 0",
-      "Solve for chemical potential mu from a given ground-state occupancy N_0 = z / (1 - z)"
+      "Calcular n_BE(E) = 1 / (exp((E - mu)/(k_B T)) - 1) com a restrição estrita mu < E_0",
+      "Calcular a fugacidade z = exp(beta mu) em (0, 1] para energia de estado fundamental não negativa E_0 = 0",
+      "Determinar o potencial químico mu a partir de uma ocupação do estado fundamental dada N_0 = z / (1 - z)"
     ]
   },
   {
-    "label": "Low-energy enhancement and thermal phonon-like modes",
-    "section": "Low-energy enhancement and thermal phonon-like modes",
+    "label": "Reforço de baixa energia e modos térmicos tipo fônon",
+    "section": "Amplificação de baixa energia e modos térmicos tipo fônon",
     "subgoals": [
-      "Apply the high-temperature or low-energy limit n_BE approx k_B T / (E - mu)",
-      "Compute occupation numbers for massless zero-chemical-potential modes (mu = 0)",
-      "Compare bosonic bunching against classical Maxwell-Boltzmann occupancy"
+      "Aplicar o limite de alta temperatura ou de baixa energia n_BE aprox k_B T / (E - mu)",
+      "Calcular números de ocupação para modos sem massa e com potencial químico nulo (mu = 0)",
+      "Comparar o agrupamento bosônico com a ocupação clássica de Maxwell-Boltzmann"
     ]
   },
   {
-    "label": "Quantum degeneracy threshold n lambda_T^3",
-    "section": "Quantum degeneracy threshold n lambda_T^3",
+    "label": "Limiar de degenerescência quântica n lambda_T^3",
+    "section": "Limiar de degenerescência quântica n lambda_T^3",
     "subgoals": [
-      "Evaluate the dimensionless phase-space density n lambda_T^3 for an ideal Bose gas",
-      "Relate n lambda_T^3 = g_{3/2}(z) to the Bose-Einstein integral and Riemann zeta(3/2) approx 2.612",
-      "Determine whether a Bose gas is classical (n lambda_T^3 << 1) or degenerate (n lambda_T^3 >= 2.612)"
+      "Calcular a densidade adimensional no espaço de fases n lambda_T^3 para um gás de Bose ideal",
+      "Relacionar n lambda_T^3 = g_{3/2}(z) à integral de Bose-Einstein e à função zeta de Riemann zeta(3/2) aprox 2,612",
+      "Determinar se um gás de Bose é clássico (n lambda_T^3 << 1) ou degenerado (n lambda_T^3 >= 2,612)"
     ]
   }
 ]

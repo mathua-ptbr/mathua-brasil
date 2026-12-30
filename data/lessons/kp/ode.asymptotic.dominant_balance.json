@@ -1,29 +1,29 @@
 [
   {
-    "label": "The scaling ansatz",
-    "section": "The scaling ansatz",
+    "label": "A hipótese de escala",
+    "section": "A hipótese de escala",
     "subgoals": [
-      "Scale both variables",
-      "Substitute into the equation",
-      "Read each term exponent"
+      "Escalar ambas as variáveis",
+      "Substituir na equação",
+      "Ler o expoente de cada termo"
     ]
   },
   {
-    "label": "Balancing exponents",
-    "section": "Balancing exponents",
+    "label": "Balanceamento de expoentes",
+    "section": "Balanço dos expoentes",
     "subgoals": [
-      "Equate two exponents",
-      "Solve the linear system",
-      "Choose the consistent root"
+      "Igualar dois expoentes",
+      "Resolver o sistema linear",
+      "Escolher a raiz consistente"
     ]
   },
   {
-    "label": "Consistency",
-    "section": "Consistency",
+    "label": "Consistência",
+    "section": "Consistência",
     "subgoals": [
-      "Compare the remaining terms",
-      "Reject a dominant leftover",
-      "Confirm the balance"
+      "Comparar os termos restantes",
+      "Rejeitar um termo dominante remanescente",
+      "Confirmar o balanceamento"
     ]
   }
 ]

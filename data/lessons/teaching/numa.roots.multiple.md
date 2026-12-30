@@ -1,15 +1,15 @@
-# Multiple Roots and Modified Newton
+# Raízes múltiplas e Newton modificado
 
-**Multiple root:** a root at which the function and some of its derivatives vanish, at which ordinary Newton iteration slows to linear convergence.
+**Raiz múltipla:** uma raiz na qual a função e algumas de suas derivadas se anulam, na qual a iteração de Newton comum desacelera para convergência linear.
 
-## Counting the multiplicity
+## Contando a multiplicidade
 
-A root has multiplicity m when the function and its first m minus one derivatives all vanish there while the m-th derivative does not. A simple root has multiplicity one, a double root two. Near a multiple root the graph is tangent to the axis, and the flatness changes how every method behaves.
+Uma raiz tem multiplicidade m quando a função e suas primeiras m menos uma derivadas se anulam nesse ponto, enquanto a m-ésima derivada não se anula. Uma raiz simples tem multiplicidade um, uma raiz dupla tem multiplicidade dois. Próximo de uma raiz múltipla o gráfico é tangente ao eixo, e essa planicidade altera o comportamento de todos os métodos.
 
-## Why Newton slows down
+## Por que Newton desacelera
 
-At a simple root the derivative is nonzero and Newton converges quadratically. At a root of multiplicity m greater than one the derivative is also zero, so the quadratic term that drives the fast convergence vanishes and the method drops to linear convergence. Each step still reduces the error, but only by the fixed factor one minus one over m.
+Em uma raiz simples a derivada é não nula e Newton converge quadraticamente. Em uma raiz de multiplicidade m maior que um a derivada também é zero, de modo que o termo quadrático que impulsiona a convergência rápida se anula e o método cai para convergência linear. Cada passo ainda reduz o erro, mas apenas pelo fator fixo um menos um sobre m.
 
-## The modified iteration
+## A iteração modificada
 
-Multiplying the Newton step by the multiplicity m restores quadratic convergence when m is known. When m is unknown it can be estimated from the ratio of successive function values. The alternative is to apply Newton to the function divided by its derivative, which has a simple root wherever the original had a multiple one.
+Multiplicar o passo de Newton pela multiplicidade m restaura a convergência quadrática quando m é conhecido. Quando m é desconhecido, ele pode ser estimado a partir da razão entre valores sucessivos da função. A alternativa é aplicar Newton à função dividida por sua derivada, que tem uma raiz simples onde quer que a original tivesse uma raiz múltipla.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Material form of Cauchy momentum",
-    "section": "Material form of Cauchy momentum",
+    "label": "Forma material do momento de Cauchy",
+    "section": "Forma material do momento de Cauchy",
     "subgoals": [
-      "Write the Cauchy momentum equation in material differential form",
-      "Solve the one-dimensional balance for acceleration from body force and pressure gradient",
-      "Explain how the stress divergence generalises pressure gradient to viscous and elastic stress"
+      "Escrever a equação do momento de Cauchy na forma diferencial material",
+      "Resolver o balanço unidimensional para a aceleração a partir da força de corpo e do gradiente de pressão",
+      "Explicar como a divergência do tensor de tensões generaliza o gradiente de pressão para tensões viscosas e elásticas"
     ]
   },
   {
-    "label": "Control-volume momentum balance",
-    "section": "Control-volume momentum balance",
+    "label": "Balanço de momento em volume de controle",
+    "section": "Balanço de momento em volume de controle",
     "subgoals": [
-      "Derive the integral momentum balance from the Reynolds transport theorem",
-      "Compute the force on a nozzle or bend from mass flow and velocity change",
-      "Apply Newton's third law to the force exerted on the boundary"
+      "Deduzir o balanço integral de momento a partir do teorema de transporte de Reynolds",
+      "Calcular a força sobre um bocal ou curva a partir da vazão mássica e da variação de velocidade",
+      "Aplicar a terceira lei de Newton à força exercida sobre a fronteira"
     ]
   },
   {
-    "label": "Pressure-gradient acceleration in a conduit",
-    "section": "Pressure-gradient acceleration in a conduit",
+    "label": "Aceleração por gradiente de pressão em um conduto",
+    "section": "Aceleração por gradiente de pressão em um conduto",
     "subgoals": [
-      "Compute acceleration from a pressure drop, density and conduit length",
-      "Identify the direction of pressure-gradient acceleration",
-      "Explain how wall shear modifies the balance in a real pipe"
+      "Calcular a aceleração a partir de uma queda de pressão, da densidade e do comprimento do conduto",
+      "Identificar a direção da aceleração por gradiente de pressão",
+      "Explicar como a tensão de cisalhamento na parede modifica o balanço em um tubo real"
     ]
   }
 ]

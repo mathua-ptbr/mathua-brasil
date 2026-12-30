@@ -1,29 +1,29 @@
 [
   {
-    "label": "Magnetic force on a straight current-carrying wire",
-    "section": "Magnetic force on a straight current-carrying wire",
+    "label": "Força magnética sobre um fio reto percorrido por corrente",
+    "section": "Força magnética sobre um fio retilíneo percorrido por corrente",
     "subgoals": [
-      "Compute magnetic force magnitude F = I L B sin(theta) on a straight conductor",
-      "Determine force direction on a current segment using the right-hand rule for L x B",
-      "Verify that a closed loop in a uniform magnetic field experiences zero net force"
+      "Calcular o módulo da força magnética F = I L B sin(theta) sobre um condutor reto",
+      "Determinar a direção da força sobre um segmento de corrente usando a regra da mão direita para L x B",
+      "Verificar que uma espira fechada em um campo magnético uniforme sofre força resultante nula"
     ]
   },
   {
-    "label": "Magnetic dipole moment and torque on a current loop",
-    "section": "Magnetic dipole moment and torque on a current loop",
+    "label": "Momento de dipolo magnético e torque sobre uma espira de corrente",
+    "section": "Momento de dipolo magnético e torque sobre uma espira de corrente",
     "subgoals": [
-      "Calculate magnetic dipole moment mu = N I A with right-hand normal orientation",
-      "Compute magnetic torque tau = N I A B sin(theta) on a planar coil",
-      "Distinguish the angle from the loop normal versus the angle from the loop plane"
+      "Calcular o momento de dipolo magnético mu = N I A com orientação da normal pela regra da mão direita",
+      "Calcular o torque magnético tau = N I A B sin(theta) sobre uma bobina plana",
+      "Distinguir o ângulo em relação à normal da espira do ângulo em relação ao plano da espira"
     ]
   },
   {
-    "label": "Force per unit length between parallel current-carrying wires",
-    "section": "Force per unit length between parallel current-carrying wires",
+    "label": "Força por unidade de comprimento entre fios paralelos percorridos por corrente",
+    "section": "Força por unidade de comprimento entre fios paralelos percorridos por corrente",
     "subgoals": [
-      "Evaluate magnetic force per unit length F/L = mu_0 I_1 I_2 / (2 pi d)",
-      "Identify attraction for parallel currents and repulsion for antiparallel currents",
-      "Verify SI units of N/m from mu_0, currents and wire separation"
+      "Calcular a força magnética por unidade de comprimento F/L = mu_0 I_1 I_2 / (2 pi d)",
+      "Identificar atração para correntes paralelas e repulsão para correntes antiparalelas",
+      "Verificar as unidades SI de N/m a partir de mu_0, das correntes e da separação entre os fios"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The completed function",
-    "section": "The completed function",
+    "label": "A função completada",
+    "section": "A função completada",
     "subgoals": [
-      "Build the gamma factor",
-      "Add the pi power",
-      "State the invariance"
+      "Construir o fator gama",
+      "Adicionar a potência de pi",
+      "Enunciar a invariância"
     ]
   },
   {
-    "label": "The exponent",
-    "section": "The exponent",
+    "label": "O expoente",
+    "section": "O expoente",
     "subgoals": [
-      "Read the exponent",
-      "Double a half",
-      "Check an integer case"
+      "Ler o expoente",
+      "Dobrar uma metade",
+      "Verificar um caso inteiro"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Force a trivial zero",
-      "Constrain the strip",
-      "Transfer growth"
+      "Forçar um zero trivial",
+      "Restringir a faixa",
+      "Transferir o crescimento"
     ]
   }
 ]

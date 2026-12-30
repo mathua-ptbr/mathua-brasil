@@ -1,17 +1,17 @@
-# Digital roots and casting out nines
+# Raízes digitais e a prova dos nove
 
-A digital root is the single digit left after repeatedly summing digits. It is the least positive residue modulo 9, which makes it a fast arithmetic check.
+A raiz digital é o algarismo único que resta após somar os dígitos repetidamente. É o menor resíduo positivo módulo 9, o que a torna uma verificação aritmética rápida.
 
-## Digit sums
+## Somas de dígitos
 
-Add the digits of a positive integer and repeat until one digit remains. The result is between 1 and 9. For a multiple of 9 the process ends at 9 rather than at 0.
+Some os dígitos de um número inteiro positivo e repita até que reste um único algarismo. O resultado fica entre 1 e 9. Para um múltiplo de 9, o processo termina em 9, e não em 0.
 
-## Casting out nines
+## Prova dos nove
 
-Because 10 is congruent to 1 modulo 9, every decimal digit contributes its face value modulo 9. The digital root is therefore the least positive residue of the whole number modulo 9. This gives a quick check on a long sum.
+Como 10 é congruente a 1 módulo 9, cada algarismo decimal contribui com seu valor nominal módulo 9. A raiz digital é, portanto, o menor resíduo positivo do número inteiro módulo 9. Isso fornece uma verificação rápida de uma soma longa.
 
-## Sums and products
+## Somas e produtos
 
-The digital root of a sum is the digital root of the sum of the digital roots. The same holds for a product. These rules let a learner check an arithmetic result without recomputing it.
+A raiz digital de uma soma é a raiz digital da soma das raízes digitais. O mesmo vale para um produto. Essas regras permitem que o estudante verifique um resultado aritmético sem recalculá-lo.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

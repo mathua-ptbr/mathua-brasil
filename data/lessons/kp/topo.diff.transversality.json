@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension of the intersection",
-    "section": "Dimension of the intersection",
+    "label": "Dimensão da interseção",
+    "section": "Dimensão da interseção",
     "subgoals": [
-      "Add the dimensions",
-      "Subtract the ambient dimension",
-      "Check two curves in a surface"
+      "Somar as dimensões",
+      "Subtrair a dimensão do ambiente",
+      "Verificar duas curvas em uma superfície"
     ]
   },
   {
-    "label": "Codimension adds",
-    "section": "Codimension adds",
+    "label": "A codimensão se soma",
+    "section": "A codimensão se soma",
     "subgoals": [
-      "Add the codimensions",
-      "Check a curve and a surface",
-      "Check two surfaces in three-space"
+      "Somar as codimensões",
+      "Verificar uma curva e uma superfície",
+      "Verificar duas superfícies no espaço tridimensional"
     ]
   },
   {
-    "label": "Generic position",
-    "section": "Generic position",
+    "label": "Posição genérica",
+    "section": "Posição genérica",
     "subgoals": [
-      "Perturb into transverse position",
-      "Recognise a negative expected dimension",
-      "Decide when the intersection is empty"
+      "Perturbar para a posição transversal",
+      "Reconhecer uma dimensão esperada negativa",
+      "Decidir quando a interseção é vazia"
     ]
   }
 ]

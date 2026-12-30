@@ -1,29 +1,29 @@
 [
   {
-    "label": "The property",
-    "section": "The property",
+    "label": "A propriedade",
+    "section": "A propriedade",
     "subgoals": [
-      "Order the intervals by inclusion",
-      "Take the supremum of the left endpoints",
-      "Show it lies in every interval"
+      "Ordenar os intervalos por inclusão",
+      "Tomar o supremo dos extremos esquerdos",
+      "Mostrar que ele pertence a todos os intervalos"
     ]
   },
   {
-    "label": "Why closedness matters",
-    "section": "Why closedness matters",
+    "label": "Por que a condição de fechado importa",
+    "section": "Por que o fechamento importa",
     "subgoals": [
-      "Compare the open nested intervals",
-      "Watch the limiting point escape",
-      "Check where boundedness is used"
+      "Comparar os intervalos encaixados abertos",
+      "Observar o ponto limite escapando",
+      "Verificar onde a limitação é usada"
     ]
   },
   {
-    "label": "The bisection method",
-    "section": "The bisection method",
+    "label": "O método da bissecção",
+    "section": "O método da bisseção",
     "subgoals": [
-      "Halve the interval",
-      "Keep the half that retains the property",
-      "Take the common point as the answer"
+      "Dividir o intervalo pela metade",
+      "Manter a metade que preserva a propriedade",
+      "Tomar o ponto comum como resposta"
     ]
   }
 ]

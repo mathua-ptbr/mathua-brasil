@@ -1,46 +1,46 @@
-# Future lifetime random variable and survival probabilities
+# Variável aleatória de tempo de vida futuro e probabilidades de sobrevivência
 
-Actuarial survival analysis models the remaining life of a policyholder as a nonnegative random variable rather than as a deterministic schedule. Conditional on a life being aged $x$, the future lifetime $T_x$ records the number of additional years lived, and its distribution determines every survival probability, expected lifetime and life-contingent benefit used later in the domain. Writing survival probabilities in terms of a single survival function keeps definitions consistent across ages and makes the algebra of conditional probability transparent.
+A análise atuarial de sobrevivência modela o tempo de vida restante de um segurado como uma variável aleatória não negativa, em vez de um cronograma determinístico. Condicionado a um indivíduo com idade $x$, o tempo de vida futuro $T_x$ registra o número de anos adicionais vividos, e sua distribuição determina toda probabilidade de sobrevivência, expectativa de vida e benefício contingente à vida usados posteriormente no domínio. Escrever as probabilidades de sobrevivência em termos de uma única função de sobrevivência mantém as definições consistentes entre idades e torna a álgebra da probabilidade condicional transparente.
 
-## Survival function and t-year survival probability
+## Função de sobrevivência e probabilidade de sobrevivência por t anos
 
-Let $S(y)=\Pr(T_0>y)$ be the survival function for a newborn life, with $S(0)=1$ and $S(y)$ nonincreasing and right-continuous. A life observed alive at age $x$ has future lifetime distribution $\Pr(T_x>t)=\Pr(T_0>x+t \mid T_0>x)=S(x+t)/S(x)$, provided $S(x)>0$. The actuarial symbol ${}_t p_x$ denotes this conditional survival probability and ${}_t q_x=1-{}_t p_x$ denotes the conditional probability of dying within $t$ years. Under the De Moivre law $S(y)=(\omega-y)/\omega$ on $0\le y<\omega$, the conditional probability simplifies to $(\omega-x-t)/(\omega-x)$ whenever $0\le t<\omega-x$. The general survival function also satisfies the multiplication rule ${}_{t+u}p_x={}_t p_x\,{}_u p_{x+t}$.
+Seja $S(y)=\Pr(T_0>y)$ a função de sobrevivência para um recém-nascido, com $S(0)=1$ e $S(y)$ não crescente e contínua à direita. Um indivíduo observado vivo com idade $x$ tem distribuição do tempo de vida futuro $\Pr(T_x>t)=\Pr(T_0>x+t \mid T_0>x)=S(x+t)/S(x)$, desde que $S(x)>0$. O símbolo atuarial ${}_t p_x$ denota essa probabilidade de sobrevivência condicional e ${}_t q_x=1-{}_t p_x$ denota a probabilidade condicional de morrer dentro de $t$ anos. Sob a lei de De Moivre $S(y)=(\omega-y)/\omega$ em $0\le y<\omega$, a probabilidade condicional simplifica-se para $(\omega-x-t)/(\omega-x)$ sempre que $0\le t<\omega-x$. A função de sobrevivência geral também satisfaz a regra de multiplicação ${}_{t+u}p_x={}_t p_x\,{}_u p_{x+t}$.
 
-## Deferred survival and failure probability
+## Sobrevivência diferida e probabilidade de falha
 
-The event that a life survives $t$ years and dies within the following $u$ years has probability ${}_{t|u}q_x=\Pr(t<T_x\le t+u)={}_t p_x-{}_{t+u}p_x={}_t p_x\,{}_u q_{x+t}$. This deferred probability is the difference of two survival probabilities at the same issue age, so it is always between zero and one and vanishes as $u\to0$. With a power survival function $S(y)=((\omega-y)/\omega)^\alpha$ on $0\le y<\omega$, the conditional survival to $t$ years is $((\omega-x-t)/(\omega-x))^\alpha$, and the deferred probability is the difference of this expression at $t$ and at $t+u$. The power $\alpha$ controls the shape of the hazard: larger $\alpha$ pushes more deaths toward the limiting age without changing the support boundary $\omega$.
+O evento de um indivíduo sobreviver $t$ anos e morrer nos $u$ anos seguintes tem probabilidade ${}_{t|u}q_x=\Pr(t<T_x\le t+u)={}_t p_x-{}_{t+u}p_x={}_t p_x\,{}_u q_{x+t}$. Essa probabilidade diferida é a diferença de duas probabilidades de sobrevivência na mesma idade inicial, portanto está sempre entre zero e um e tende a zero quando $u\to0$. Com uma função de sobrevivência de potência $S(y)=((\omega-y)/\omega)^\alpha$ em $0\le y<\omega$, a sobrevivência condicional até $t$ anos é $((\omega-x-t)/(\omega-x))^\alpha$, e a probabilidade diferida é a diferença dessa expressão em $t$ e em $t+u$. O expoente $\alpha$ controla a forma da taxa de risco: valores maiores de $\alpha$ deslocam mais mortes em direção à idade limite sem alterar a fronteira do suporte $\omega$.
 
-## Complete life expectancy and survival moments
+## Expectativa de vida completa e momentos de sobrevivência
 
-The complete expectation of future lifetime at age $x$ is the area under the conditional survival curve, $e_x=\mathrm{E}[T_x]=\int_0^{\omega-x}{}_t p_x\,dt$. For the power survival model with integer $\alpha\ge1$, substituting $u=(\omega-x-t)/(\omega-x)$ gives $\int_0^{\omega-x}(1-t/(\omega-x))^\alpha\,dt=(\omega-x)/(\alpha+1)$. The result reduces to the familiar De Moivre mean $(\omega-x)/2$ when $\alpha=1$ and shrinks as $\alpha$ increases because mortality is concentrated near older ages. Higher moments of $T_x$ follow from $\mathrm{E}[T_x^m]=m\int_0^{\omega-x}t^{m-1}{}_t p_x\,dt$ for integer $m\ge1$, so the same survival curve supplies variances and tail moments without separate formulas.
+A expectativa completa do tempo de vida futuro na idade $x$ é a área sob a curva de sobrevivência condicional, $e_x=\mathrm{E}[T_x]=\int_0^{\omega-x}{}_t p_x\,dt$. Para o modelo de sobrevivência de potência com $\alpha\ge1$ inteiro, substituindo $u=(\omega-x-t)/(\omega-x)$ obtém-se $\int_0^{\omega-x}(1-t/(\omega-x))^\alpha\,dt=(\omega-x)/(\alpha+1)$. O resultado reduz-se à conhecida média de De Moivre $(\omega-x)/2$ quando $\alpha=1$ e diminui à medida que $\alpha$ aumenta, porque a mortalidade concentra-se em idades mais avançadas. Momentos de ordem superior de $T_x$ decorrem de $\mathrm{E}[T_x^m]=m\int_0^{\omega-x}t^{m-1}{}_t p_x\,dt$ para $m\ge1$ inteiro, de modo que a mesma curva de sobrevivência fornece variâncias e momentos de cauda sem fórmulas separadas.
 
-## Definition and notation
+## Definição e notação
 
-For a life aged $x$ with survival function $S$ satisfying $S(x)>0$, define $T_x$ by $\Pr(T_x>t)=S(x+t)/S(x)$ for $t\ge0$. Then ${}_t p_x=\Pr(T_x>t)$, ${}_t q_x=1-{}_t p_x$, ${}_{t|u}q_x=\Pr(t<T_x\le t+u)$, and the complete expectation is $e_x=\int_0^\infty {}_t p_x\,dt$. The survival function is nonincreasing, right-continuous, tends to zero as $y\to\infty$ (or at a finite limiting age $\omega$), and has $S(0)=1$ when mortality starts at birth; restricting to a life aged $x$ requires $S(x)>0$.
+Para um indivíduo com idade $x$ e função de sobrevivência $S$ satisfazendo $S(x)>0$, defina $T_x$ por $\Pr(T_x>t)=S(x+t)/S(x)$ para $t\ge0$. Então ${}_t p_x=\Pr(T_x>t)$, ${}_t q_x=1-{}_t p_x$, ${}_{t|u}q_x=\Pr(t<T_x\le t+u)$, e a expectativa completa é $e_x=\int_0^\infty {}_t p_x\,dt$. A função de sobrevivência é não crescente, contínua à direita, tende a zero quando $y\to\infty$ (ou em uma idade limite finita $\omega$), e tem $S(0)=1$ quando a mortalidade começa no nascimento; restringir a um indivíduo com idade $x$ exige $S(x)>0$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The survival function is nonincreasing, right-continuous and satisfies $0\le S(y)\le1$ with $S(0)=1$ and $\lim_{y\to\infty}S(y)=0$.
-- Conditional probabilities divide by $S(x)$ only when $S(x)>0$, so the age $x$ must lie below the support endpoint where survival is positive.
-- The De Moivre and power-survival examples assume a finite limiting age $\omega$ and exact survival to ages below $\omega$.
-- Independence between distinct lives is not assumed here; these formulas describe one life, and joint-life extensions require a separate joint survival specification.
+- A função de sobrevivência é não crescente, contínua à direita e satisfaz $0\le S(y)\le1$ com $S(0)=1$ e $\lim_{y\to\infty}S(y)=0$.
+- As probabilidades condicionais dividem por $S(x)$ apenas quando $S(x)>0$, portanto a idade $x$ deve estar abaixo do ponto extremo do suporte onde a sobrevivência é positiva.
+- Os exemplos de De Moivre e de sobrevivência de potência assumem uma idade limite finita $\omega$ e sobrevivência exata até idades abaixo de $\omega$.
+- A independência entre indivíduos distintos não é assumida aqui; essas fórmulas descrevem um único indivíduo, e extensões para vidas conjuntas exigem uma especificação separada de sobrevivência conjunta.
 
-## Derivation
+## Dedução
 
-By the definition of conditional probability, $\Pr(T_x>t)=\Pr(T_0>x+t\mid T_0>x)=S(x+t)/S(x)$ whenever $S(x)>0$. Subtracting this from one yields ${}_t q_x=(S(x)-S(x+t))/S(x)$, and taking the difference at $t+u$ and $t$ yields ${}_{t|u}q_x=(S(x+t)-S(x+t+u))/S(x)$. Integrating the survival probability by parts and using $T_x\ge0$ gives $\mathrm{E}[T_x]=\int_0^\infty\Pr(T_x>t)\,dt=\int_0^\infty {}_t p_x\,dt$. For the power model substitute $u=(\omega-x-t)/(\omega-x)$ so $dt=-(\omega-x)du$ and the integral becomes $(\omega-x)\int_0^1 u^\alpha\,du=(\omega-x)/(\alpha+1)$.
+Pela definição de probabilidade condicional, $\Pr(T_x>t)=\Pr(T_0>x+t\mid T_0>x)=S(x+t)/S(x)$ sempre que $S(x)>0$. Subtraindo isso de um obtém-se ${}_t q_x=(S(x)-S(x+t))/S(x)$, e tomando a diferença em $t+u$ e $t$ obtém-se ${}_{t|u}q_x=(S(x+t)-S(x+t+u))/S(x)$. Integrando a probabilidade de sobrevivência por partes e usando $T_x\ge0$ obtém-se $\mathrm{E}[T_x]=\int_0^\infty\Pr(T_x>t)\,dt=\int_0^\infty {}_t p_x\,dt$. Para o modelo de potência, substitua $u=(\omega-x-t)/(\omega-x)$ de modo que $dt=-(\omega-x)du$ e a integral torna-se $(\omega-x)\int_0^1 u^\alpha\,du=(\omega-x)/(\alpha+1)$.
 
-## Worked example
+## Exemplo resolvido
 
-Take the De Moivre law with limiting age $\omega=100$ and a life aged $x=40$, so $S(y)=1-y/100$. The conditional survival probability for 25 years is ${}_{25}p_{40}=S(65)/S(40)=0.35/0.60=0.583333$. The probability of surviving 10 years and dying in the following 15 years is ${}_{10|15}q_{40}={}_{10}p_{40}-{}_{25}p_{40}=S(50)/S(40)-S(65)/S(40)=(0.50-0.35)/0.60=0.25$. The complete expectation is $e_{40}=(100-40)/2=30$ years. As a check, the deferred probability plus $\Pr(T_{40}\le10)$ plus survival beyond 25 years is $0.25+0.166667+0.583333=1$.
+Considere a lei de De Moivre com idade limite $\omega=100$ e um indivíduo com idade $x=40$, de modo que $S(y)=1-y/100$. A probabilidade de sobrevivência condicional por 25 anos é ${}_{25}p_{40}=S(65)/S(40)=0.35/0.60=0.583333$. A probabilidade de sobreviver 10 anos e morrer nos 15 anos seguintes é ${}_{10|15}q_{40}={}_{10}p_{40}-{}_{25}p_{40}=S(50)/S(40)-S(65)/S(40)=(0.50-0.35)/0.60=0.25$. A expectativa completa é $e_{40}=(100-40)/2=30$ anos. Como verificação, a probabilidade diferida mais $\Pr(T_{40}\le10)$ mais a sobrevivência além de 25 anos é $0.25+0.166667+0.583333=1$.
 
-## Counterexample
+## Contraexemplo
 
-Consider a survival function that jumps downward or is not right-continuous, such as $S(y)=0.5$ for $0\le y<70$ and $S(y)=0$ for $y\ge70$. At age $x=70$ the denominator $S(x)$ is zero, so ${}_t p_{70}=S(70+t)/S(70)$ is undefined even though the formula looks harmless. This shows why the condition $S(x)>0$ cannot be dropped. A second invalid manipulation is to assume ${}_t p_x$ is decreasing in $t$ while holding the age fixed if the survival function is not monotone; a piecewise function that rises between ages violates the defining property of a survival function and breaks the subtraction identity for deferred probabilities.
+Considere uma função de sobrevivência que apresenta um salto para baixo ou não é contínua à direita, como $S(y)=0.5$ para $0\le y<70$ e $S(y)=0$ para $y\ge70$. Na idade $x=70$ o denominador $S(x)$ é zero, então ${}_t p_{70}=S(70+t)/S(70)$ é indefinido, embora a fórmula pareça inofensiva. Isso mostra por que a condição $S(x)>0$ não pode ser descartada. Uma segunda manipulação inválida é supor que ${}_t p_x$ é decrescente em $t$ mantendo a idade fixa se a função de sobrevivência não for monótona; uma função definida por partes que cresce entre idades viola a propriedade que define uma função de sobrevivência e quebra a identidade de subtração para probabilidades diferidas.
 
-## Common mistake
+## Erro comum
 
-A common error is to write ${}_t q_x=1-S(x+t)$ instead of $1-S(x+t)/S(x)$, forgetting to condition on survival to age $x$. With $S(40)=0.60$ and $S(65)=0.35$, the incorrect expression gives 0.65 whereas the correct conditional probability is 0.583333. Another frequent mistake is to treat $T_x$ as memoryless in $x$ without checking whether the survival law actually has constant force; a decreasing force such as Gompertz mortality makes surviving from age 40 to 50 quite different from surviving from age 80 to 90.
+Um erro comum é escrever ${}_t q_x=1-S(x+t)$ em vez de $1-S(x+t)/S(x)$, esquecendo de condicionar à sobrevivência até a idade $x$. Com $S(40)=0.60$ e $S(65)=0.35$, a expressão incorreta fornece 0.65, enquanto a probabilidade condicional correta é 0.583333. Outro erro frequente é tratar $T_x$ como sem memória em $x$ sem verificar se a lei de sobrevivência realmente tem força constante; uma força decrescente, como a mortalidade de Gompertz, torna sobreviver da idade 40 aos 50 bastante diferente de sobreviver da idade 80 aos 90.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Survival functions and Conditional probability of an event. It provides the foundation for Force of mortality and hazard integration and Curtate future lifetime and life expectancy.
+Esta aula baseia-se em Funções de sobrevivência e Probabilidade condicional de um evento. Ela fornece a base para Força de mortalidade e integração do risco e Tempo de vida futuro discreto e expectativa de vida.

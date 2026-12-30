@@ -1,46 +1,46 @@
-# Individual risk model for fixed portfolios
+# Modelo de risco individual para carteiras fixas
 
-The individual risk model treats a fixed portfolio of independent policies, each of which may generate at most one claim during the period. Policy $i$ has claim probability $q_i$ and claim amount distribution. Although the number of policies is known and finite, aggregate loss is a compound distribution because each policy's claim indicator is Bernoulli rather than Poisson. The model is widely used for small portfolios and group coverage.
+O modelo de risco individual trata de uma carteira fixa de apólices independentes, cada uma das quais pode gerar no máximo um sinistro durante o período. A apólice $i$ tem probabilidade de sinistro $q_i$ e distribuição do valor do sinistro. Embora o número de apólices seja conhecido e finito, a perda agregada é uma distribuição composta porque o indicador de sinistro de cada apólice é Bernoulli, e não Poisson. O modelo é amplamente utilizado para carteiras pequenas e coberturas de grupo.
 
-## Mean aggregate loss for homogeneous individual risks
+## Perda agregada média para riscos individuais homogêneos
 
-In the homogeneous individual risk model, $n$ independent policies each produce a claim of fixed amount $c$ with probability $q$ and zero with probability $1-q$. Writing $S=\sum_{i=1}^n c I_i$ with independent Bernoulli indicators $I_i$, the expected aggregate loss is $\mathrm{E}[S]=ncq$. With $n=50$, $q=0.02$ and $c=10{,}000$, the expected loss is $50(0.02)(10{,}000)=10{,}000$. The count of claims is binomial with mean $nq$ and variance $nq(1-q)$, which differs from a Poisson count whose variance equals its mean.
+No modelo de risco individual homogêneo, $n$ apólices independentes produzem cada uma um sinistro de valor fixo $c$ com probabilidade $q$ e zero com probabilidade $1-q$. Escrevendo $S=\sum_{i=1}^n c I_i$ com indicadores de Bernoulli independentes $I_i$, a perda agregada esperada é $\mathrm{E}[S]=ncq$. Com $n=50$, $q=0,02$ e $c=10.000$, a perda esperada é $50(0,02)(10.000)=10.000$. A contagem de sinistros é binomial com média $nq$ e variância $nq(1-q)$, o que difere de uma contagem de Poisson cuja variância é igual à sua média.
 
-## Variance of homogeneous individual risk aggregate
+## Variância da perda agregada de riscos individuais homogêneos
 
-The variance of homogeneous aggregate loss follows from independence as $\operatorname{Var}(S)=n c^2\operatorname{Var}(I_i)=nq(1-q)c^2$. With the same values $n=50$, $q=0.02$ and $c=10{,}000$, the variance is $50(0.02)(0.98)(10{,}000)^2=98{,}000{,}000$ and the standard deviation is about $9{,}899.49$. The binomial factor $(1-q)$ reduces variance relative to a Poisson approximation $nqc^2$; the reduction is important when $q$ is not small.
+A variância da perda agregada homogênea decorre da independência como $\operatorname{Var}(S)=n c^2\operatorname{Var}(I_i)=nq(1-q)c^2$. Com os mesmos valores $n=50$, $q=0,02$ e $c=10.000$, a variância é $50(0,02)(0,98)(10.000)^2=98.000.000$ e o desvio padrão é aproximadamente $9.899,49$. O fator binomial $(1-q)$ reduz a variância em relação a uma aproximação de Poisson $nqc^2$; a redução é importante quando $q$ não é pequeno.
 
-## Expected loss for two heterogeneous risk classes
+## Perda esperada para duas classes de risco heterogêneas
 
-For heterogeneous portfolios with two classes, expected losses simply add across classes because expectation is linear even when claim amounts or probabilities differ. If class 1 has $n_1=100$ policies with claim probability $q_1=0.01$ and fixed claim $c_1=5{,}000$, its expected loss is $100(0.01)(5{,}000)=5{,}000$. If class 2 has $n_2=50$ policies with $q_2=0.04$ and $c_2=2{,}000$, its expected loss is $50(0.04)(2{,}000)=4{,}000$. The total expected aggregate loss is $9{,}000$, and the class contributions can be added without independence across classes for the mean; independence is needed for variance additivity.
+Para carteiras heterogêneas com duas classes, as perdas esperadas simplesmente se somam entre as classes porque a esperança é linear mesmo quando os valores dos sinistros ou as probabilidades diferem. Se a classe 1 tem $n_1=100$ apólices com probabilidade de sinistro $q_1=0,01$ e sinistro fixo $c_1=5.000$, sua perda esperada é $100(0,01)(5.000)=5.000$. Se a classe 2 tem $n_2=50$ apólices com $q_2=0,04$ e $c_2=2.000$, sua perda esperada é $50(0,04)(2.000)=4.000$. A perda agregada esperada total é $9.000$, e as contribuições das classes podem ser somadas sem independência entre as classes para a média; a independência é necessária para a aditividade da variância.
 
-## Definition and notation
+## Definição e notação
 
-In the individual risk model, a fixed portfolio of $n$ policies has aggregate loss $S=\sum_{i=1}^n c_i I_i$, where $I_i\in\{0,1\}$ is the claim indicator for policy $i$ with $\Pr(I_i=1)=q_i$ and $c_i$ is the claim amount. If policies are independent and homogeneous with claim probability $q$ and fixed claim $c$, then $\mathrm{E}[S]=ncq$ and $\operatorname{Var}(S)=nq(1-q)c^2$. For heterogeneous policy groups, $\mathrm{E}[S]=\sum_i n_iq_ic_i$ by linearity, and variance requires the covariance structure between policies; independence makes variances add.
+No modelo de risco individual, uma carteira fixa de $n$ apólices tem perda agregada $S=\sum_{i=1}^n c_i I_i$, onde $I_i\in\{0,1\}$ é o indicador de sinistro da apólice $i$ com $\Pr(I_i=1)=q_i$ e $c_i$ é o valor do sinistro. Se as apólices são independentes e homogêneas com probabilidade de sinistro $q$ e sinistro fixo $c$, então $\mathrm{E}[S]=ncq$ e $\operatorname{Var}(S)=nq(1-q)c^2$. Para grupos de apólices heterogêneas, $\mathrm{E}[S]=\sum_i n_iq_ic_i$ por linearidade, e a variância requer a estrutura de covariância entre as apólices; a independência faz as variâncias se somarem.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The set of policies is fixed at the start of the period, so there is no random number of policies as in the collective risk model.
-- Each policy produces at most one claim in the period, with claim indicator $I_i$ Bernoulli with probability $q_i$.
-- Claim amounts $c_i$ are fixed and deterministic unless a separate severity distribution is specified.
-- Independence across policies is required for variance additivity; expectation linearity alone does not require independence.
+- O conjunto de apólices é fixo no início do período, de modo que não há número aleatório de apólices como no modelo de risco coletivo.
+- Cada apólice produz no máximo um sinistro no período, com indicador de sinistro $I_i$ Bernoulli com probabilidade $q_i$.
+- Os valores dos sinistros $c_i$ são fixos e determinísticos, a menos que uma distribuição de severidade separada seja especificada.
+- A independência entre as apólices é necessária para a aditividade da variância; a linearidade da esperança por si só não requer independência.
 
-## Derivation
+## Dedução
 
-For a homogeneous portfolio write $S=c\sum_{i=1}^n I_i$. Since $I_i$ is Bernoulli with mean $q$ and variance $q(1-q)$, linearity of expectation gives $\mathrm{E}[S]=c(nq)=ncq$. Independence makes the indicators uncorrelated, so $\operatorname{Var}(S)=c^2\sum_{i=1}^n\operatorname{Var}(I_i)=nc^2q(1-q)$. For two classes with counts $n_1,n_2$, probabilities $q_1,q_2$ and fixed claims $c_1,c_2$, expected aggregate loss is $\mathrm{E}[S]=n_1q_1c_1+n_2q_2c_2$; if the two classes are also independent, variances add as $n_1q_1(1-q_1)c_1^2+n_2q_2(1-q_2)c_2^2$.
+Para uma carteira homogênea, escreva $S=c\sum_{i=1}^n I_i$. Como $I_i$ é Bernoulli com média $q$ e variância $q(1-q)$, a linearidade da esperança dá $\mathrm{E}[S]=c(nq)=ncq$. A independência torna os indicadores não correlacionados, de modo que $\operatorname{Var}(S)=c^2\sum_{i=1}^n\operatorname{Var}(I_i)=nc^2q(1-q)$. Para duas classes com contagens $n_1,n_2$, probabilidades $q_1,q_2$ e sinistros fixos $c_1,c_2$, a perda agregada esperada é $\mathrm{E}[S]=n_1q_1c_1+n_2q_2c_2$; se as duas classes também são independentes, as variâncias se somam como $n_1q_1(1-q_1)c_1^2+n_2q_2(1-q_2)c_2^2$.
 
-## Worked example
+## Exemplo resolvido
 
-Take a homogeneous portfolio with $n=50$, $q=0.02$ and $c=10{,}000$. Expected aggregate loss is $50(0.02)(10{,}000)=10{,}000$. Variance is $50(0.02)(0.98)(10{,}000)^2=98{,}000{,}000$, giving standard deviation $\sqrt{98{,}000{,}000}=9{,}899.49$. Now split the portfolio into class 1 with $n_1=100$, $q_1=0.01$, $c_1=5{,}000$ and class 2 with $n_2=50$, $q_2=0.04$, $c_2=2{,}000$. Class expected losses are $5{,}000$ and $4{,}000$, so total expected loss is $9{,}000$. As a check, if all 150 policies had the same expected loss per policy, the heterogeneous total still follows linearity of expectation.
+Considere uma carteira homogênea com $n=50$, $q=0,02$ e $c=10.000$. A perda agregada esperada é $50(0,02)(10.000)=10.000$. A variância é $50(0,02)(0,98)(10.000)^2=98.000.000$, o que dá desvio padrão $\sqrt{98.000.000}=9.899,49$. Agora divida a carteira em classe 1 com $n_1=100$, $q_1=0,01$, $c_1=5.000$ e classe 2 com $n_2=50$, $q_2=0,04$, $c_2=2.000$. As perdas esperadas das classes são $5.000$ e $4.000$, então a perda esperada total é $9.000$. Como verificação, se todas as 150 apólices tivessem a mesma perda esperada por apólice, o total heterogêneo ainda seguiria a linearidade da esperança.
 
-## Counterexample
+## Contraexemplo
 
-The individual risk model breaks if policies are positively correlated, as when all policies in a region are exposed to the same earthquake. Suppose 100 policies each have claim probability 0.01 and claim $10{,}000$, but claims occur all together with probability 0.01 and none otherwise. Then expected loss is still $100(0.01)(10{,}000)=10{,}000$, matching the independent formula, but the variance is $(0.01)(0.99)(100\cdot10{,}000)^2=980{,}100{,}000{,}000$, vastly larger than the independent variance $100(0.01)(0.99)(10^8)=9{,}900{,}000$. Independence is essential for the variance formula, and ignoring correlation can dramatically understate capital.
+O modelo de risco individual falha se as apólices são positivamente correlacionadas, como quando todas as apólices de uma região estão expostas ao mesmo terremoto. Suponha que 100 apólices tenham cada uma probabilidade de sinistro 0,01 e sinistro $10.000$, mas os sinistros ocorrem todos juntos com probabilidade 0,01 e nenhum caso contrário. Então a perda esperada ainda é $100(0,01)(10.000)=10.000$, coincidindo com a fórmula independente, mas a variância é $(0,01)(0,99)(100\cdot10.000)^2=980.100.000.000$, muito maior que a variância independente $100(0,01)(0,99)(10^8)=9.900.000$. A independência é essencial para a fórmula da variância, e ignorar a correlação pode subestimar drasticamente o capital.
 
-## Common mistake
+## Erro comum
 
-A common error is to use Poisson variance $nc^2q$ instead of the binomial $nc^2q(1-q)$ for a fixed portfolio. The two differ by the factor $(1-q)$, which matters for large $q$; for $q=0.2$ the Poisson variance overstates by 25 percent. Another mistake is to assume claim counts are independent across years or policies without checking common exposures. Finally, when claim severities are random rather than fixed, the variance also includes severity variance: $\operatorname{Var}(S)=nq\operatorname{Var}(X)+nq(1-q)(\mathrm{E}[X])^2$, not just binomial count variance.
+Um erro comum é usar a variância de Poisson $nc^2q$ em vez da binomial $nc^2q(1-q)$ para uma carteira fixa. As duas diferem pelo fator $(1-q)$, que importa para $q$ grande; para $q=0,2$ a variância de Poisson superestima em 25 por cento. Outro erro é supor que as contagens de sinistros são independentes entre anos ou apólices sem verificar exposições comuns. Por fim, quando as severidades dos sinistros são aleatórias em vez de fixas, a variância também inclui a variância da severidade: $\operatorname{Var}(S)=nq\operatorname{Var}(X)+nq(1-q)(\mathrm{E}[X])^2$, e não apenas a variância binomial da contagem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Claim frequency and severity distributions and Variance. It supports later risk aggregation and capital applications in the domain.
+Esta lição se baseia em Distribuições de frequência e severidade de sinistros e Variância. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

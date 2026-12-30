@@ -1,29 +1,29 @@
 [
   {
-    "label": "Regret",
-    "section": "Regret",
+    "label": "Arrependimento",
+    "section": "Arrependimento",
     "subgoals": [
-      "Compute a regret",
-      "Compare with the best point",
-      "Average over rounds"
+      "Calcular um arrependimento",
+      "Comparar com o melhor ponto",
+      "Fazer a média ao longo das rodadas"
     ]
   },
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "A cota",
+    "section": "A cota",
     "subgoals": [
-      "Evaluate a root step",
-      "Grow the regret",
-      "Check sublinearity"
+      "Calcular um passo de raiz",
+      "Aumentar o arrependimento",
+      "Verificar a sublinearidade"
     ]
   },
   {
-    "label": "Static versus dynamic",
-    "section": "Static versus dynamic",
+    "label": "Estático versus dinâmico",
+    "section": "Estático versus dinâmico",
     "subgoals": [
-      "Pick a comparator",
-      "Bound a moving target",
-      "Interpret the extra term"
+      "Escolher um comparador",
+      "Limitar um alvo móvel",
+      "Interpretar o termo extra"
     ]
   }
 ]

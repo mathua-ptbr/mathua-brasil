@@ -1,17 +1,17 @@
-# The knapsack problem
+# O problema da mochila
 
-The knapsack problem chooses items with weights and values to maximize total value under a weight capacity. It is the standard integer program with a single constraint, and its fractional relaxation is solved by taking items in value-per-weight order. The difference between the fractional and integer answers is the integrality gap of the instance.
+O problema da mochila escolhe itens com pesos e valores para maximizar o valor total sob uma capacidade de peso. É o programa inteiro padrão com uma única restrição, e sua relaxação fracionária é resolvida tomando os itens na ordem do valor por peso. A diferença entre as respostas fracionária e inteira é a lacuna de integralidade da instância.
 
-## Solving a small instance
+## Resolvendo uma instância pequena
 
-For a few items, enumerate the subsets that fit the capacity and take the largest value. The enumeration is finite and exact, and it exposes the trade-off between value and weight. For larger instances, dynamic programming over capacities replaces the enumeration.
+Para poucos itens, enumere os subconjuntos que cabem na capacidade e tome o maior valor. A enumeração é finita e exata, e expõe o compromisso entre valor e peso. Para instâncias maiores, a programação dinâmica sobre as capacidades substitui a enumeração.
 
-## Reading a DP table
+## Lendo uma tabela de programação dinâmica
 
-The table has one row per item and one column per capacity. Each entry is the best value using the items so far within that capacity. The recurrence either skips the item or takes it and adds the value from the row above at the reduced capacity. The final entry is the optimum.
+A tabela tem uma linha por item e uma coluna por capacidade. Cada entrada é o melhor valor usando os itens até ali dentro daquela capacidade. A recorrência ou pula o item ou o toma e soma o valor da linha acima na capacidade reduzida. A entrada final é o ótimo.
 
-## Testing a fractional bound
+## Testando um limitante fracionário
 
-Sort items by value per unit weight, take whole items until the capacity is nearly full and then take a fraction of the next. The result is the LP relaxation optimum and an upper bound on the integer optimum. The gap to the best integer solution measures how much the indivisibility costs.
+Ordene os itens pelo valor por unidade de peso, tome itens inteiros até a capacidade ficar quase cheia e então tome uma fração do próximo. O resultado é o ótimo da relaxação linear e um limitante superior para o ótimo inteiro. A lacuna em relação à melhor solução inteira mede quanto custa a indivisibilidade.
 
-The knapsack is small enough to solve by hand and rich enough to show relaxation, dynamic programming and the integrality gap in one model.
+A mochila é pequena o suficiente para ser resolvida à mão e rica o suficiente para mostrar relaxação, programação dinâmica e a lacuna de integralidade em um único modelo.

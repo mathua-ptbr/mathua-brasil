@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divisor counts",
-    "section": "Divisor counts",
+    "label": "Contagem de divisores",
+    "section": "Contagem de divisores",
     "subgoals": [
-      "State the governing relation for highly composite numbers",
-      "Identify the quantities in the divisor counts step",
-      "Carry out the divisor counts computation"
+      "Enunciar a relação que rege os números altamente compostos",
+      "Identificar as grandezas na etapa de contagem de divisores",
+      "Realizar o cálculo da contagem de divisores"
     ]
   },
   {
-    "label": "The highly composite test",
-    "section": "The highly composite test",
+    "label": "O teste de número altamente composto",
+    "section": "O teste de altamente composto",
     "subgoals": [
-      "State the governing relation for highly composite numbers",
-      "Identify the quantities in the the highly composite test step",
-      "Carry out the the highly composite test computation"
+      "Enunciar a relação que rege os números altamente compostos",
+      "Identificar as grandezas na etapa do teste de número altamente composto",
+      "Realizar o cálculo do teste de número altamente composto"
     ]
   },
   {
-    "label": "Finding the next record",
-    "section": "Finding the next record",
+    "label": "Encontrar o próximo recorde",
+    "section": "Encontrando o próximo recorde",
     "subgoals": [
-      "State the governing relation for highly composite numbers",
-      "Identify the quantities in the finding the next record step",
-      "Carry out the finding the next record computation"
+      "Enunciar a relação que rege os números altamente compostos",
+      "Identificar as grandezas na etapa de encontrar o próximo recorde",
+      "Realizar o cálculo de encontrar o próximo recorde"
     ]
   }
 ]

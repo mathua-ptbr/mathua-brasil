@@ -1,49 +1,49 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Preview sin x/x to 1 and (1+1/n)^n to e",
-      "Separate trig vs exponential families",
-      "Flag 0/0 shape before evaluating"
+      "Pré-visualizar sin x/x tendendo a 1 e (1+1/n)^n tendendo a e",
+      "Separar as famílias trigonométrica e exponencial",
+      "Sinalizar a forma 0/0 antes de calcular"
     ],
     "visual": {
       "type": "calc.limit",
-      "title": "A limit asks what the two sides approach",
-      "caption": "Narrow the band around a. The hole at a does not matter, because the limit describes the approach rather than the value there.",
+      "title": "Um limite pergunta a que os dois lados se aproximam",
+      "caption": "Estreite a faixa em torno de a. O buraco em a não importa, porque o limite descreve a aproximação e não o valor ali.",
       "params": {
         "kind": "removable",
         "a": 2,
         "delta": 0.6
       },
       "predict": {
-        "question": "At a hole in a graph, the limit does what?",
+        "question": "Em um buraco no gráfico, o limite faz o quê?",
         "options": [
-          "Can exist even though the value there does not",
-          "Never exists",
-          "Always equals the value there"
+          "Pode existir mesmo que o valor ali não exista",
+          "Nunca existe",
+          "É sempre igual ao valor ali"
         ],
         "answer": 0,
-        "explain": "The limit describes what the two sides approach, and a single missing point does not disturb that approach."
+        "explain": "O limite descreve a que os dois lados se aproximam, e um único ponto ausente não perturba essa aproximação."
       }
     }
   },
   {
-    "label": "The trigonometric fundamental limit",
-    "section": "The trigonometric fundamental limit",
+    "label": "O limite fundamental trigonométrico",
+    "section": "O limite fundamental trigonométrico",
     "subgoals": [
-      "Squeeze sin x between cos-based bounds",
-      "Take x to 0 to get sin x/x to 1",
-      "Apply to lim sin(3x)/x = 3"
+      "Encaixar sin x entre cotas baseadas em cos",
+      "Tomar x tendendo a 0 para obter sin x/x tendendo a 1",
+      "Aplicar a lim sin(3x)/x = 3"
     ]
   },
   {
-    "label": "The tangent limit",
-    "section": "The tangent limit",
+    "label": "O limite da tangente",
+    "section": "O limite da tangente",
     "subgoals": [
-      "Divide tan x by x via sin x/x * 1/cos x",
-      "Take x to 0 to get tan x/x to 1",
-      "Apply to lim tan(2x)/x = 2"
+      "Dividir tan x por x via sin x/x * 1/cos x",
+      "Tomar x tendendo a 0 para obter tan x/x tendendo a 1",
+      "Aplicar a lim tan(2x)/x = 2"
     ]
   }
 ]

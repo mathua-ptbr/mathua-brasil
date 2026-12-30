@@ -1,7 +1,7 @@
 [
   {
     "id": "cat.basics.category",
-    "label": "Categories and composition",
+    "label": "Categorias e composição",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "cat.basics.morphisms",
-    "label": "Monomorphisms and epimorphisms",
+    "label": "Monomorfismos e epimorfismos",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "cat.basics.isomorphisms",
-    "label": "Isomorphisms and split morphisms",
+    "label": "Isomorfismos e morfismos divididos",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "cat.basics.opposite",
-    "label": "Opposite categories",
+    "label": "Categorias opostas",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -71,7 +71,7 @@
   },
   {
     "id": "cat.basics.subcategory",
-    "label": "Subcategories and full subcategories",
+    "label": "Subcategorias e subcategorias plenas",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -88,7 +88,7 @@
   },
   {
     "id": "cat.basics.concrete",
-    "label": "Concrete categories",
+    "label": "Categorias concretas",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -107,7 +107,7 @@
   },
   {
     "id": "cat.basics.slice",
-    "label": "Slice and coslice categories",
+    "label": "Categorias de fatia e cofatia",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -124,7 +124,7 @@
   },
   {
     "id": "cat.basics.universal",
-    "label": "Universal properties",
+    "label": "Propriedades universais",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -141,7 +141,7 @@
   },
   {
     "id": "cat.basics.thin",
-    "label": "Thin categories and monoids",
+    "label": "Categorias finas e monoides",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "cat.basics.groupoid",
-    "label": "Groupoids",
+    "label": "Grupoides",
     "domain": "category_theory",
     "subdomain": "cat.basics",
     "grading_type": "numeric",
@@ -179,7 +179,7 @@
   },
   {
     "id": "cat.functors.functor",
-    "label": "Covariant functors",
+    "label": "Funtores covariantes",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -198,7 +198,7 @@
   },
   {
     "id": "cat.functors.contravariant",
-    "label": "Contravariant functors",
+    "label": "Funtores contravariantes",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "cat.functors.faithful",
-    "label": "Faithful functors",
+    "label": "Funtores fiéis",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -234,7 +234,7 @@
   },
   {
     "id": "cat.functors.full",
-    "label": "Full functors",
+    "label": "Funtores plenos",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -251,7 +251,7 @@
   },
   {
     "id": "cat.functors.essentially_surjective",
-    "label": "Essentially surjective functors",
+    "label": "Funtores essencialmente sobrejetores",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -268,7 +268,7 @@
   },
   {
     "id": "cat.functors.natural_transformation",
-    "label": "Natural transformations",
+    "label": "Transformações naturais",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -285,7 +285,7 @@
   },
   {
     "id": "cat.functors.natural_iso",
-    "label": "Natural isomorphisms",
+    "label": "Isomorfismos naturais",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -302,7 +302,7 @@
   },
   {
     "id": "cat.functors.functor_category",
-    "label": "Functor categories",
+    "label": "Categorias de funtores",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -321,7 +321,7 @@
   },
   {
     "id": "cat.functors.equivalence",
-    "label": "Equivalence of categories",
+    "label": "Equivalência de categorias",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -341,7 +341,7 @@
   },
   {
     "id": "cat.functors.skeleton",
-    "label": "Skeletons of categories",
+    "label": "Esqueletos de categorias",
     "domain": "category_theory",
     "subdomain": "cat.functors",
     "grading_type": "numeric",
@@ -358,7 +358,7 @@
   },
   {
     "id": "cat.yoneda.hom_functor",
-    "label": "Hom functors",
+    "label": "Funtores Hom",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -377,7 +377,7 @@
   },
   {
     "id": "cat.yoneda.representable",
-    "label": "Representable functors",
+    "label": "Funtores representáveis",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -396,7 +396,7 @@
   },
   {
     "id": "cat.yoneda.universal_element",
-    "label": "Universal elements",
+    "label": "Elementos universais",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -415,7 +415,7 @@
   },
   {
     "id": "cat.yoneda.yoneda_lemma",
-    "label": "Yoneda lemma",
+    "label": "Lema de Yoneda",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -434,7 +434,7 @@
   },
   {
     "id": "cat.yoneda.yoneda_embedding",
-    "label": "Yoneda embedding",
+    "label": "Imersão de Yoneda",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -453,7 +453,7 @@
   },
   {
     "id": "cat.yoneda.presheaf",
-    "label": "Presheaves",
+    "label": "Pré-feixes",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -472,7 +472,7 @@
   },
   {
     "id": "cat.yoneda.presheaf_category",
-    "label": "Presheaf categories",
+    "label": "Categorias de pré-feixes",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -491,7 +491,7 @@
   },
   {
     "id": "cat.yoneda.fully_faithful",
-    "label": "Fully faithful Yoneda embedding",
+    "label": "Imersão de Yoneda plena e fiel",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -511,7 +511,7 @@
   },
   {
     "id": "cat.yoneda.cayley",
-    "label": "Cayley embedding via Yoneda",
+    "label": "Imersão de Cayley via Yoneda",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -530,7 +530,7 @@
   },
   {
     "id": "cat.yoneda.dedekind",
-    "label": "Dedekind-MacNeille completion via Yoneda",
+    "label": "Completamento de Dedekind-MacNeille via Yoneda",
     "domain": "category_theory",
     "subdomain": "cat.yoneda",
     "grading_type": "numeric",
@@ -549,7 +549,7 @@
   },
   {
     "id": "cat.limits.initial_terminal",
-    "label": "Initial and terminal objects",
+    "label": "Objetos inicial e terminal",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -568,7 +568,7 @@
   },
   {
     "id": "cat.limits.product",
-    "label": "Categorical products",
+    "label": "Produtos categóricos",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -587,7 +587,7 @@
   },
   {
     "id": "cat.limits.coproduct",
-    "label": "Categorical coproducts",
+    "label": "Coprodutos categóricos",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -606,7 +606,7 @@
   },
   {
     "id": "cat.limits.equalizer",
-    "label": "Equalizers",
+    "label": "Igualadores",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -625,7 +625,7 @@
   },
   {
     "id": "cat.limits.coequalizer",
-    "label": "Coequalizers",
+    "label": "Coigualadores",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -682,7 +682,7 @@
   },
   {
     "id": "cat.limits.cone",
-    "label": "Cones and categorical limits",
+    "label": "Cones e limites categóricos",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -702,7 +702,7 @@
   },
   {
     "id": "cat.limits.colimit",
-    "label": "Cocones and colimits",
+    "label": "Cocones e colimites",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -722,7 +722,7 @@
   },
   {
     "id": "cat.limits.preserves_limits",
-    "label": "Preservation of limits",
+    "label": "Preservação de limites",
     "domain": "category_theory",
     "subdomain": "cat.limits",
     "grading_type": "numeric",
@@ -741,7 +741,7 @@
   },
   {
     "id": "cat.adjunctions_monads.adjunction",
-    "label": "Adjoint functors",
+    "label": "Funtores adjuntos",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -760,7 +760,7 @@
   },
   {
     "id": "cat.adjunctions_monads.unit_counit",
-    "label": "Unit and counit of an adjunction",
+    "label": "Unidade e counidade de uma adjunção",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -779,7 +779,7 @@
   },
   {
     "id": "cat.adjunctions_monads.hom_set",
-    "label": "Hom-set definition of adjunction",
+    "label": "Definição de adjunção por conjuntos Hom",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -798,7 +798,7 @@
   },
   {
     "id": "cat.adjunctions_monads.free_forgetful",
-    "label": "Free-forgetful adjunctions",
+    "label": "Adjunções livre-esquecimento",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -817,7 +817,7 @@
   },
   {
     "id": "cat.adjunctions_monads.rapl_lacc",
-    "label": "Right adjoints preserve limits",
+    "label": "Adjuntos à direita preservam limites",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -836,7 +836,7 @@
   },
   {
     "id": "cat.adjunctions_monads.kan_extension",
-    "label": "Kan extensions",
+    "label": "Extensões de Kan",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -855,7 +855,7 @@
   },
   {
     "id": "cat.adjunctions_monads.monad",
-    "label": "Monads",
+    "label": "Mônadas",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -874,7 +874,7 @@
   },
   {
     "id": "cat.adjunctions_monads.kleisli",
-    "label": "Kleisli category of a monad",
+    "label": "Categoria de Kleisli de uma mônada",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -891,7 +891,7 @@
   },
   {
     "id": "cat.adjunctions_monads.eilenberg_moore",
-    "label": "Eilenberg-Moore category",
+    "label": "Categoria de Eilenberg-Moore",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",
@@ -910,7 +910,7 @@
   },
   {
     "id": "cat.adjunctions_monads.abelian",
-    "label": "Additive functors and abelian categories",
+    "label": "Funtores aditivos e categorias abelianas",
     "domain": "category_theory",
     "subdomain": "cat.adjunctions_monads",
     "grading_type": "numeric",

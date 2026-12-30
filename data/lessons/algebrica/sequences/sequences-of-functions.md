@@ -1,118 +1,118 @@
-> Content sourced from [Algebrica](https://algebrica.org/sequences-of-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/sequences-of-functions/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-Imagine you have a list of different [functions](<../functions>), where each function in the list is linked to a number \(n = 1, 2, 3… \in \mathbb{N} \). So, for each \(n\), you get a different function, and that ordered list of functions is essentially what a [sequence](<../sequences>) of functions is. In formal terms, let \( A \subseteq \mathbb{R} \) be a non-empty subset and suppose that for each \( n \in \mathbb{N} \) we have a function \( f_n: A \rightarrow \mathbb{R} \). We then say that \( (f_n) = (f_1, f_2, f_3, \dots) \) is a **sequence of functions** on \( A. \)
+Imagine que você tem uma lista de diferentes [funções](<../functions>), em que cada função da lista está associada a um número \(n = 1, 2, 3… \in \mathbb{N} \). Assim, para cada \(n\), você obtém uma função diferente, e essa lista ordenada de funções é essencialmente o que chamamos de [sequência](<../sequences>) de funções. Em termos formais, seja \( A \subseteq \mathbb{R} \) um subconjunto não vazio e suponha que, para cada \( n \in \mathbb{N} \), tenhamos uma função \( f_n: A \rightarrow \mathbb{R} \). Dizemos então que \( (f_n) = (f_1, f_2, f_3, \dots) \) é uma **sequência de funções** em \( A. \)
 
 
-Let’s consider a simple practical example. Let \( (f_n) \) be a sequence of functions, with \(n \in \mathbb{N}_0\) and \( x \in \mathbb{R} \), defined by:
+Vamos considerar um exemplo prático simples. Seja \( (f_n) \) uma sequência de funções, com \(n \in \mathbb{N}_0\) e \( x \in \mathbb{R} \), definida por:
 
 \[f_n(x) = \frac{x}{n+1} \]
 
-This is a family of functions where each function is linear, and the slope decreases as \(n\) increases. For \(n = 0, 1, 2, 3, …\), we have:
+Trata-se de uma família de funções em que cada função é linear, e o coeficiente angular diminui à medida que \(n\) aumenta. Para \(n = 0, 1, 2, 3, …\), temos:
 
 \[\begin{aligned} f_0(x) &= \frac{x}{0+1} = x \\\\[0.5em] f_1(x) &= \frac{x}{1+1} = \frac{x}{2} \\\\[0.5em] f_2(x) &= \frac{x}{2+1} = \frac{x}{3} \\\\[0.5em] f_3(x) &= \frac{x}{3+1} = \frac{x}{4} \\\\[0.5em] \vdots \end{aligned} \]
 
-Thus, the sequence of functions is:
+Assim, a sequência de funções é:
 
 \[(f_n) = \left( x, \frac{x}{2}, \frac{x}{3}, \frac{x}{4}, \dots \right) \]
 
-Graphically, this situation can be observed as follows:
+Graficamente, essa situação pode ser observada da seguinte forma:
 
 ![](/diagrams/algebrica/sequence-functions-1.png)
 
-The graph shows how, as the index \(n\) increases, the slope of the line \(f_n(x)\) progressively decreases. This reflects the fact that the function flattens toward the zero function \(f(x) = 0\) for every \(x\). In other words, the sequence of functions \(f_n(x)\) converges pointwise to the zero function as \(n\) approaches infinity.
+O gráfico mostra como, à medida que o índice \(n\) aumenta, o coeficiente angular da reta \(f_n(x)\) diminui progressivamente. Isso reflete o fato de que a função se achata em direção à função nula \(f(x) = 0\) para todo \(x\). Em outras palavras, a sequência de funções \(f_n(x)\) converge pontualmente para a função nula quando \(n\) tende ao infinito.
 
-## Pointwise convergence
+## Convergência pontual
 
-Let \( \lbrace f_n(x) \rbrace \) be a sequence of functions defined on a common [domain](<../determining-the-domain-of-a-function/>) \( A \subseteq \mathbb{R} \), with \( n \in \mathbb{N} \). We say that the sequence \( \lbrace f_n(x) \rbrace \) converges pointwise on a set \( C \subseteq A \) if, for every \( x \in C \), the numerical sequence \( \lbrace f_n(x) \rbrace \) converges. In this case, the [limit](<../limits>) function \( f(x) \) is defined as:
+Seja \( \lbrace f_n(x) \rbrace \) uma sequência de funções definida em um [domínio](<../determining-the-domain-of-a-function/>) comum \( A \subseteq \mathbb{R} \), com \( n \in \mathbb{N} \). Dizemos que a sequência \( \lbrace f_n(x) \rbrace \) converge pontualmente em um conjunto \( C \subseteq A \) se, para todo \( x \in C \), a sequência numérica \( \lbrace f_n(x) \rbrace \) converge. Nesse caso, a função [limite](<../limits>) \( f(x) \) é definida por:
 
 \[f(x) = \lim_{n \to +\infty} f_n(x) \quad \forall \, x \in C \]
 
-The set \( C \) is called the **pointwise convergence** set of the sequence \( {f_n(x)} \).
+O conjunto \( C \) é chamado de conjunto de **convergência pontual** da sequência \( {f_n(x)} \).
 
 
-Pointwise convergence can also be expressed as follows. Let \((f_n)\) be a sequence of functions defined on a set \(A\). Then \((f_n)\) converges pointwise to \(f : A \to \mathbb{R}\) if and only if \(\forall \, x \in A\) and \(\forall \varepsilon > 0\) exists \(K \in \mathbb{N} \) such that:
+A convergência pontual também pode ser expressa da seguinte forma. Seja \((f_n)\) uma sequência de funções definida em um conjunto \(A\). Então \((f_n)\) converge pontualmente para \(f : A \to \mathbb{R}\) se e somente se \(\forall \, x \in A\) e \(\forall \varepsilon > 0\) existe \(K \in \mathbb{N} \) tal que:
 
 \[|f_n(x) - f(x)| < \varepsilon \quad \forall \; n \geq K\]
 
-##### In other words, for each fixed point \( x \), we can make \( f_n(x) \) as close as we like to \( f(x) \) by choosing \( n \) large enough. The index \( K \) required to achieve the desired accuracy may vary depending on \( x \) and \( \varepsilon \).
+##### Em outras palavras, para cada ponto fixado \( x \), podemos tornar \( f_n(x) \) tão próximo quanto quisermos de \( f(x) \) escolhendo \( n \) suficientemente grande. O índice \( K \) necessário para atingir a precisão desejada pode variar dependendo de \( x \) e \( \varepsilon \).
 
 
-Let us consider the sequence of functions as previously discussed:
+Consideremos a sequência de funções discutida anteriormente:
 
 \[f_n(x) = \frac{x}{n+1}, \quad x \in \mathbb{R}, \quad n \in \mathbb{N}_0 \]
 
-Let us examine what happens for each \(x\) as \(n \to \infty\). If we fix a generic \(x\), for example \(x = 2\), the associated sequence is:
+Vamos examinar o que acontece para cada \(x\) quando \(n \to \infty\). Se fixarmos um \(x\) genérico, por exemplo \(x = 2\), a sequência associada é:
 
 \[\begin{aligned} f_0(2) &= 2 \\\\[0.5em] f_1(2) &= 1 \\\\[0.5em] f_2(2) &= \frac{2}{3} \\\\[0.5em] f_3(2) &= \frac{2}{4} \\\\[0.5em] &\vdots \end{aligned} \]
 
-This sequence of numbers tends to zero as \(n \to \infty\). In general, for every \(x \in \mathbb{R}\):
+Essa sequência de números tende a zero quando \(n \to \infty\). Em geral, para todo \(x \in \mathbb{R}\):
 
 \[\lim_{n \to \infty} f_n(x) = \lim_{n \to \infty} \frac{x}{n+1} = 0 \]
 
-Therefore, the limit function is:
+Portanto, a função limite é:
 
 \[f(x) = 0 \quad \forall \, x \in \mathbb{R} \]
 
-By the uniqueness of limits of sequences of real numbers, the pointwise limit of a sequence of functions \( (f_n) \) is unique.
+Pela unicidade dos limites de sequências de números reais, o limite pontual de uma sequência de funções \( (f_n) \) é único.
 
-## Example
+## Exemplo
 
-Let’s study the behavior of the following sequence of functions in the interval \(-1 < x < 1\):
+Vamos estudar o comportamento da seguinte sequência de funções no intervalo \(-1 < x < 1\):
 
 \[f_n(x) = x^n \]
 
-For a fixed value of \(x\) in this interval, we know that the [absolute value](<../absolute-value>) of \(x\) is less than 1, that is, \(|x| < 1\). This means we are considering [powers](<../powers>) of a number smaller than 1 in absolute value. By properties of [exponents](<../exponential-function>), when the base has an absolute value less than 1, the sequence \(x^n\) tends to zero as \(n\) tends to infinity:
+Para um valor fixado de \(x\) nesse intervalo, sabemos que o [valor absoluto](<../absolute-value>) de \(x\) é menor que 1, ou seja, \(|x| < 1\). Isso significa que estamos considerando [potências](<../powers>) de um número menor que 1 em valor absoluto. Pelas propriedades dos [expoentes](<../exponential-function>), quando a base tem valor absoluto menor que 1, a sequência \(x^n\) tende a zero quando \(n\) tende ao infinito:
 
 \[\lim_{n \to \infty} x^n = 0 \]
 
-The sequence of powers of a real number \(x\) with \(|x| < 1\) converges to zero.
+A sequência de potências de um número real \(x\) com \(|x| < 1\) converge para zero.
 
-Therefore, for every \(x\) in the interval \(-1 < x < 1\), the sequence of functions \(f_n(x) = x^n\) converges pointwise to the zero function.
+Portanto, para todo \(x\) no intervalo \(-1 < x < 1\), a sequência de funções \(f_n(x) = x^n\) converge pontualmente para a função nula.
 
 \[f(x) = 0 \quad \forall \, x \in (-1,1) \]
 
-## Consequences of pointwise convergence
+## Consequências da convergência pontual
 
-Let \( {f_n} \) be a sequence of functions \( f_n : A \to \mathbb{R} \) that converges pointwise to a function \( f : A \to \mathbb{R} \). The following properties hold:
+Seja \( {f_n} \) uma sequência de funções \( f_n : A \to \mathbb{R} \) que converge pontualmente para uma função \( f : A \to \mathbb{R} \). Valem as seguintes propriedades:
 
-  * If each \( f_n(x) \geq 0 \) for all \( x \in A \), then \( f(x) \geq 0 \) for all \( x \in A \). In practice, if each function \(f_n(x)\) is non-negative on \(A\), then the limit function \(f(x)\) will also be non-negative on \(A\). This reflects the fact that the limit of a sequence of non-negative real numbers cannot be negative.
+  * Se cada \( f_n(x) \geq 0 \) para todo \( x \in A \), então \( f(x) \geq 0 \) para todo \( x \in A \). Na prática, se cada função \(f_n(x)\) é não negativa em \(A\), então a função limite \(f(x)\) também será não negativa em \(A\). Isso reflete o fato de que o limite de uma sequência de números reais não negativos não pode ser negativo.
 
-  * If each \( f_n \) is non-decreasing on \( A \), then \( f \) is non-decreasing on \( A \). Consequently, if each function \(f_n\) is non-decreasing on \(A\), then the limit function \(f\) will also be non-decreasing on \(A\). In other words, the property of monotonicity is preserved under pointwise convergence.
+  * Se cada \( f_n \) é não decrescente em \( A \), então \( f \) é não decrescente em \( A \). Consequentemente, se cada função \(f_n\) é não decrescente em \(A\), então a função limite \(f\) também será não decrescente em \(A\). Em outras palavras, a propriedade de monotonicidade é preservada sob convergência pontual.
 
 
-## Uniform convergence
+## Convergência uniforme
 
-Let \( (f_n) \) be a sequence of functions defined on a set \( A \subseteq \mathbb{R} \). We say that \( (f_n) \) **converges uniformly** on \( A \) to the function \( f : A \to \mathbb{R} \) if, for any \( \varepsilon > 0 \), there exists a [natural number](<../natural-numbers/>) \( K \) such that, for all \( n \geq K \) and all \( x \in A \), the following inequality holds:
+Seja \( (f_n) \) uma sequência de funções definida em um conjunto \( A \subseteq \mathbb{R} \). Dizemos que \( (f_n) \) **converge uniformemente** em \( A \) para a função \( f : A \to \mathbb{R} \) se, para qualquer \( \varepsilon > 0 \), existe um [número natural](<../natural-numbers/>) \( K \) tal que, para todo \( n \geq K \) e todo \( x \in A \), vale a seguinte desigualdade:
 
 \[|f_n(x) - f(x)| < \varepsilon \]
 
-If \( (f_n) \) converges uniformly to \( f \), then \( (f_n) \) also converges pointwise to \( f. \)
+Se \( (f_n) \) converge uniformemente para \( f \), então \( (f_n) \) também converge pontualmente para \( f. \)
 
 
-Let us consider the sequence of functions:
+Consideremos a sequência de funções:
 
 \[f_n(x) = \frac{x}{n}, \quad x \in [0,1], \quad n \in \mathbb{N}. \]
 
-For each fixed \(x\) in the interval \([0,1]\), we have:
+Para cada \(x\) fixado no intervalo \([0,1]\), temos:
 
 \[\lim_{n \to \infty} f_n(x) = 0 \]
 
-This means that the sequence \(f_n(x)\) converges pointwise to the function (f(x) = 0). Let us now check whether the convergence is uniform on \([0,1]\). We compute the difference between \(f_n(x)\) and the limit function \(f(x)\):
+Isso significa que a sequência \(f_n(x)\) converge pontualmente para a função (f(x) = 0). Vamos agora verificar se a convergência é uniforme em \([0,1]\). Calculamos a diferença entre \(f_n(x)\) e a função limite \(f(x)\):
 
 \[|f_n(x) - f(x)| = \left| \frac{x}{n} - 0 \right| = \frac{x}{n} \]
 
-The maximum value of this difference on the interval \([0,1]\) is:
+O valor máximo dessa diferença no intervalo \([0,1]\) é:
 
 \[\sup_{x \in [0,1]} |f_n(x) - f(x)| = \frac{1}{n} \]
 
-Given any \(\varepsilon > 0\), we can choose \(N\) such that:
+Dado qualquer \(\varepsilon > 0\), podemos escolher \(N\) tal que:
 
 \[\frac{1}{N} < \varepsilon \]
 
-Therefore, for all \(n \geq N\) and for all \(x \in [0,1]\), we have:
+Portanto, para todo \(n \geq N\) e para todo \(x \in [0,1]\), temos:
 
 \[|f_n(x) - f(x)| < \varepsilon \]
 
-This confirms that the sequence of functions \(f_n(x) = \frac{x}{n}\) converges uniformly to the limit function \(f(x) = 0\) on the interval \([0,1]\).
+Isso confirma que a sequência de funções \(f_n(x) = \frac{x}{n}\) converge uniformemente para a função limite \(f(x) = 0\) no intervalo \([0,1]\).

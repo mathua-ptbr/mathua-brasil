@@ -1,43 +1,43 @@
-# Arrays, loops and loop invariants
+# Arrays, laços e invariantes de laço
 
-Objective: state and check an invariant that explains why a loop computes what it claims, then use a variant to prove termination. An invariant is the bridge between an algorithm's code and its correctness proof, and it is the first place where this sequence asks for reasoning rather than arithmetic.
+Objetivo: enunciar e verificar um invariante que explique por que um laço calcula o que afirma, e então usar uma variante para provar a terminação. Um invariante é a ponte entre o código de um algoritmo e sua prova de correção, e é o primeiro ponto em que esta sequência exige raciocínio em vez de aritmética.
 
-An array is a fixed-size block of indexed cells. An algorithm that scans an array makes a claim about the part it has processed and the part it has not. That claim, true before the loop starts and preserved by every iteration, is the loop invariant.
+Um array é um bloco de tamanho fixo de células indexadas. Um algoritmo que percorre um array faz uma afirmação sobre a parte que já processou e a parte que ainda não processou. Essa afirmação, verdadeira antes de o laço começar e preservada por cada iteração, é o invariante de laço.
 
-## The loop invariant
+## O invariante de laço
 
-For insertion sort, after the first \(k\) iterations the prefix \(A[1..k+1]\) is sorted and contains exactly the original first \(k+1\) keys. Initialisation holds for \(k=0\), because a one-element prefix is sorted. Maintenance holds because the next key is inserted into its correct position in the sorted prefix. Termination gives a fully sorted array when \(k=n-1\). Each of the three obligations is separate, and a proof that checks only maintenance is incomplete.
+Para a ordenação por inserção, após as primeiras \(k\) iterações o prefixo \(A[1..k+1]\) está ordenado e contém exatamente as primeiras \(k+1\) chaves originais. A inicialização vale para \(k=0\), pois um prefixo de um elemento está ordenado. A manutenção vale porque a próxima chave é inserida em sua posição correta no prefixo ordenado. A terminação fornece um array totalmente ordenado quando \(k=n-1\). Cada uma das três obrigações é separada, e uma prova que verifica apenas a manutenção está incompleta.
 
-A statement that merely describes the code, such as "the loop has run \(k\) times", is not an invariant. A useful invariant constrains the data in a way that implies the postcondition at exit.
+Uma afirmação que apenas descreve o código, como "o laço foi executado \(k\) vezes", não é um invariante. Um invariante útil restringe os dados de modo que implique a pós-condição na saída.
 
-## Tracing a pass
+## Traçando uma passagem
 
-Trace an insertion or selection pass by writing the array after each outer iteration. The trace exposes whether the implementation shifts or swaps, whether it works from the left or the right and whether equal keys keep their original order. A trace is also a counterexample detector: one array on which the stated invariant fails is enough to disprove it, and that is a legitimate and often faster proof of incorrectness.
+Trace uma passagem de inserção ou de seleção escrevendo o array após cada iteração externa. O traço revela se a implementação desloca ou troca, se trabalha da esquerda para a direita ou da direita para a esquerda e se chaves iguais mantêm sua ordem original. Um traço também é um detector de contraexemplos: um único array no qual o invariante enunciado falha já basta para refutá-lo, e essa é uma prova legítima e muitas vezes mais rápida de incorreção.
 
-## Termination and variants
+## Terminação e variantes
 
-A variant is a quantity that is a non-negative integer, decreases on every iteration and reaches zero at exit. For a loop with bounds \(i < j\) that moves \(i\) up and \(j\) down, the gap \(j-i\) decreases by two, so the iteration count is \(\lceil (j-i)/2 \rceil\). Correctness needs the invariant; termination needs the variant. A loop can be correct in the sense that its invariant holds whenever it exits and still fail to terminate, which is why both objects are named.
+Uma variante é uma quantidade que é um inteiro não negativo, decresce a cada iteração e chega a zero na saída. Para um laço com limites \(i < j\) que move \(i\) para cima e \(j\) para baixo, a diferença \(j-i\) decresce de dois em dois, então o número de iterações é \(\lceil (j-i)/2 \rceil\). A correção precisa do invariante; a terminação precisa da variante. Um laço pode ser correto no sentido de que seu invariante vale sempre que ele termina e ainda assim não terminar, e é por isso que ambos os objetos são nomeados.
 
-The learner should be able to propose an invariant, test it on the initial state and one iteration and give a variant that bounds the number of iterations.
+O estudante deve ser capaz de propor um invariante, testá-lo no estado inicial e em uma iteração e fornecer uma variante que limite o número de iterações.
 
-## Definition
+## Definição
 
-A loop invariant is a statement \(I\) that holds before the loop starts, is preserved by every iteration and therefore holds when the loop ends. For a scan that computes a maximum, the invariant is: after processing the first \(i\) entries, the variable `best` equals the largest of those entries.
+Um invariante de laço é uma afirmação \(I\) que vale antes de o laço começar, é preservada por cada iteração e, portanto, vale quando o laço termina. Para uma varredura que calcula um máximo, o invariante é: após processar as primeiras \(i\) entradas, a variável `best` é igual à maior dessas entradas.
 
-## Worked example
+## Exemplo resolvido
 
-Scan \([3, 7, 2, 9, 5]\) for its maximum. Before the loop, with no entries processed, the invariant is vacuous. After entry 1, `best` is 3. After entry 2, 7 is larger, so `best` becomes 7. Entries 3 and 4 leave `best` at 7 and then set it to 9. Entry 5 leaves it at 9. The loop ends with \(i = 5\), so the invariant says `best` is the maximum of all five entries, which is 9. The scan performs exactly five comparisons, one per entry after the first. It needs no pass over the array afterwards.
+Percorra \([3, 7, 2, 9, 5]\) em busca de seu máximo. Antes do laço, sem nenhuma entrada processada, o invariante é vazio. Após a entrada 1, `best` é 3. Após a entrada 2, 7 é maior, então `best` passa a ser 7. As entradas 3 e 4 deixam `best` em 7 e depois o definem como 9. A entrada 5 o deixa em 9. O laço termina com \(i = 5\), então o invariante diz que `best` é o máximo de todas as cinco entradas, que é 9. A varredura realiza exatamente cinco comparações, uma por entrada após a primeira. Não é necessária nenhuma passagem pelo array depois.
 
-## Derivation
+## Dedução
 
-The argument has three parts. **Initialisation:** before the first iteration nothing has been processed, so the invariant holds vacuously. **Preservation:** suppose `best` is the maximum of the first \(i\) entries. The next entry \(a_{i+1}\) is either larger than `best` or not. If it is, the update makes `best` equal to \(a_{i+1}\), which is the maximum of the first \(i+1\) entries. If it is not, the old `best` already exceeds \(a_{i+1}\), so it remains the maximum. Either way the invariant holds for \(i+1\). **Termination:** the loop stops when \(i = n\), and the invariant then states the result directly.
+O argumento tem três partes. **Inicialização:** antes da primeira iteração nada foi processado, então o invariante vale de forma vazia. **Preservação:** suponha que `best` seja o máximo das primeiras \(i\) entradas. A próxima entrada \(a_{i+1}\) é maior que `best` ou não. Se for, a atualização faz `best` igual a \(a_{i+1}\), que é o máximo das primeiras \(i+1\) entradas. Se não for, o `best` antigo já supera \(a_{i+1}\), então ele permanece o máximo. De qualquer modo, o invariante vale para \(i+1\). **Terminação:** o laço para quando \(i = n\), e o invariante então enuncia o resultado diretamente.
 
-The invariant also explains why the initial value matters. Starting from the first entry rather than from zero is correct for all-number arrays but wrong when every entry is negative; starting from \(-\infty\) or from the first entry with the loop beginning at the second keeps the base case true.
+O invariante também explica por que o valor inicial importa. Começar pela primeira entrada em vez de por zero é correto para arrays de números quaisquer, mas errado quando todas as entradas são negativas; começar de \(-\infty\) ou da primeira entrada com o laço iniciando na segunda mantém o caso base verdadeiro.
 
-### Common mistake
+### Erro comum
 
-A trace that checks the invariant only at the end proves nothing. The preservation step is the whole argument, and an update that forgets to compare the new entry with the current maximum passes an end-of-loop check on some inputs and fails on others.
+Um traço que verifica o invariante apenas no final não prova nada. O passo de preservação é todo o argumento, e uma atualização que esquece de comparar a nova entrada com o máximo atual passa em uma verificação de fim de laço em algumas entradas e falha em outras.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cost models and asymptotic notation and Loop invariants and provides the foundation for Merge sort: merging, stability and recurrence, Heaps, heapsort and priority queues, Binary search and ordered-search invariants and Hash tables, load factor and amortized resizing.
+Esta aula se baseia em Modelos de custo e notação assintótica e Invariantes de laço e fornece a base para Merge sort: intercalação, estabilidade e recorrência, Heaps, heapsort e filas de prioridades, Busca binária e invariantes de busca ordenada e Tabelas hash, fator de carga e redimensionamento amortizado.

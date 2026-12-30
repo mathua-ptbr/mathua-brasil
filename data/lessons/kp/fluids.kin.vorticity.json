@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vorticity of a planar velocity field",
-    "section": "Vorticity of a planar velocity field",
+    "label": "Vorticidade de um campo de velocidade plano",
+    "section": "Vorticidade de um campo de velocidades plano",
     "subgoals": [
-      "Compute the z-component of vorticity from planar velocity derivatives",
-      "Determine rotation sense from the sign of vorticity",
-      "Distinguish vorticity from the rate-of-strain tensor"
+      "Calcular a componente z da vorticidade a partir das derivadas da velocidade plana",
+      "Determinar o sentido de rotação a partir do sinal da vorticidade",
+      "Distinguir a vorticidade do tensor taxa de deformação"
     ]
   },
   {
-    "label": "Vorticity in polar coordinates",
-    "section": "Vorticity in polar coordinates",
+    "label": "Vorticidade em coordenadas polares",
+    "section": "Vorticidade em coordenadas polares",
     "subgoals": [
-      "Compute vorticity for an axisymmetric swirl velocity",
-      "Differentiate r v_theta to find the axial vorticity",
-      "Recognise the irrotational free vortex away from its singular core"
+      "Calcular a vorticidade para uma velocidade de escoamento com simetria axial",
+      "Derivar r v_theta para encontrar a vorticidade axial",
+      "Reconhecer o vórtice livre irrotacional longe de seu núcleo singular"
     ]
   },
   {
-    "label": "Vorticity of a three-dimensional field",
-    "section": "Vorticity of a three-dimensional field",
+    "label": "Vorticidade de um campo tridimensional",
+    "section": "Vorticidade de um campo tridimensional",
     "subgoals": [
-      "Evaluate all three components of the curl of a 3D velocity field",
-      "Compute vorticity magnitude from its components",
-      "Test irrotationality by checking every component of the curl"
+      "Calcular as três componentes do rotacional de um campo de velocidade 3D",
+      "Calcular o módulo da vorticidade a partir de suas componentes",
+      "Testar a irrotacionalidade verificando cada componente do rotacional"
     ]
   }
 ]

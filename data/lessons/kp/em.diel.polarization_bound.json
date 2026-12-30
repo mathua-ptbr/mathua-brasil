@@ -1,29 +1,29 @@
 [
   {
-    "label": "Surface bound charge density from polarization",
-    "section": "Surface bound charge density from polarization",
+    "label": "Densidade de carga ligada superficial a partir da polarização",
+    "section": "Densidade de carga ligada superficial a partir da polarização",
     "subgoals": [
-      "Evaluate bound surface charge density using sigma_b = P dot n-hat",
-      "Determine the sign of bound surface charge from outward normal orientation",
-      "Compute bound charge on faces of a uniformly polarized slab or cylinder"
+      "Calcular a densidade de carga ligada superficial usando sigma_b = P escalar n-chapéu",
+      "Determinar o sinal da carga ligada superficial a partir da orientação do vetor normal externo",
+      "Calcular a carga ligada nas faces de uma placa ou cilindro uniformemente polarizado"
     ]
   },
   {
-    "label": "Volume bound charge density from polarization divergence",
-    "section": "Volume bound charge density from polarization divergence",
+    "label": "Densidade de carga ligada volumétrica a partir do divergente da polarização",
+    "section": "Densidade de carga ligada volumétrica a partir do divergente da polarização",
     "subgoals": [
-      "Compute bound volume charge density via rho_b = -div P in Cartesian or spherical coordinates",
-      "Recognize that uniform polarization produces zero bulk bound charge density",
-      "Verify SI units of C/m^3 from the spatial derivative of P in C/m^2"
+      "Calcular a densidade de carga ligada volumétrica por meio de rho_b = -div P em coordenadas cartesianas ou esféricas",
+      "Reconhecer que a polarização uniforme produz densidade de carga ligada volumétrica nula",
+      "Verificar as unidades SI de C/m^3 a partir da derivada espacial de P em C/m^2"
     ]
   },
   {
-    "label": "Total dipole moment and bound-charge neutrality",
-    "section": "Total dipole moment and bound-charge neutrality",
+    "label": "Momento de dipolo total e neutralidade da carga ligada",
+    "section": "Momento de dipolo total e neutralidade das cargas ligadas",
     "subgoals": [
-      "Compute total dipole moment of a polarized dielectric body from P times volume",
-      "Verify that total surface bound charge and total volume bound charge sum to zero",
-      "Connect bound-charge neutrality to the divergence theorem"
+      "Calcular o momento de dipolo total de um corpo dielétrico polarizado a partir de P vezes o volume",
+      "Verificar que a carga ligada superficial total e a carga ligada volumétrica total somam zero",
+      "Relacionar a neutralidade da carga ligada ao teorema da divergência"
     ]
   }
 ]

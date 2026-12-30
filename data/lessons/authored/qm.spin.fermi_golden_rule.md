@@ -1,43 +1,43 @@
-# Time-dependent perturbations and Fermi's golden rule
+# Perturbações dependentes do tempo e a regra de ouro de Fermi
 
-Stationary Hamiltonians never induce transitions between energy eigenstates. Real quantum transitions—laser absorption, stimulated emission, beta decay and photoionization—are driven by time-dependent perturbations $\hat{H}'(t)$. First-order time-dependent perturbation theory shows how an oscillating drive resonates at $\hbar\omega = E_f - E_i$; integrating over a continuous final-state band yields Enrico Fermi's golden rule, a constant transition rate $W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f)$ governing lifetimes and cross sections across atomic, nuclear and solid-state physics.
+Hamiltonianas estacionárias nunca induzem transições entre autoestados de energia. Transições quânticas reais — absorção de laser, emissão estimulada, decaimento beta e fotoionização — são governadas por perturbações dependentes do tempo $\hat{H}'(t)$. A teoria de perturbação dependente do tempo em primeira ordem mostra como um estímulo oscilante entra em ressonância em $\hbar\omega = E_f - E_i$; integrando sobre uma banda contínua de estados finais obtém-se a regra de ouro de Enrico Fermi, uma taxa de transição constante $W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f)$ que governa tempos de vida e seções de choque em toda a física atômica, nuclear e do estado sólido.
 
-## First-order transition probability and resonance sinc peak
+## Probabilidade de transição em primeira ordem e pico de ressonância em sinc
 
-For a weak harmonic drive $\hat{H}'(t) = 2\hat{V}\cos(\omega t)$ switched on at $t = 0$, first-order absorption probability into discrete state $|f\rangle$ is $P_{i\to f}(t) = \frac{4|V_{fi}|^2}{\hbar^2}\frac{\sin^2[(\omega_{fi} - \omega)t/2]}{(\omega_{fi} - \omega)^2}$ ($\omega_{fi} = (E_f - E_i)/\hbar$). On exact resonance ($\omega = \omega_{fi}$), $P_{i\to f}(t) = |V_{fi}|^2 t^2/\hbar^2$ ($P \ll 1$).
+Para um estímulo harmônico fraco $\hat{H}'(t) = 2\hat{V}\cos(\omega t)$ ligado em $t = 0$, a probabilidade de absorção em primeira ordem para o estado discreto $|f\rangle$ é $P_{i\to f}(t) = \frac{4|V_{fi}|^2}{\hbar^2}\frac{\sin^2[(\omega_{fi} - \omega)t/2]}{(\omega_{fi} - \omega)^2}$ ($\omega_{fi} = (E_f - E_i)/\hbar$). Em ressonância exata ($\omega = \omega_{fi}$), $P_{i\to f}(t) = |V_{fi}|^2 t^2/\hbar^2$ ($P \ll 1$).
 
-## Fermi's golden rule for continuum final states
+## A regra de ouro de Fermi para estados finais contínuos
 
-When final states form a continuum with density of states $\rho(E_f)$ (states per unit energy), integrating the narrowing sinc-squared peak yields linear probability growth $P(t) = W_{i\to f}\,t$ with constant rate $W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f)$ conserving $E_f = E_i \pm \hbar\omega$.
+Quando os estados finais formam um contínuo com densidade de estados $\rho(E_f)$ (estados por unidade de energia), a integração do pico estreitante de sinc ao quadrado fornece um crescimento linear da probabilidade $P(t) = W_{i\to f}\,t$ com taxa constante $W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f)$ conservando $E_f = E_i \pm \hbar\omega$.
 
-## Decay lifetimes, branching ratios and selection rules
+## Tempos de vida de decaimento, razões de ramificação e regras de seleção
 
-Across independent continuum decay channels $k$, total decay rate is $\Gamma_{\text{tot}} = \sum_k W_{i\to k}$, giving lifetime $\tau = 1/\Gamma_{\text{tot}}$, natural linewidth $\Delta E = \hbar\Gamma_{\text{tot}}$ and branching ratio $B_k = W_{i\to k}/\Gamma_{\text{tot}}$. Symmetry-enforced zeros $V_{fi} = 0$ yield first-order selection rules.
+Em canais de decaimento contínuos independentes $k$, a taxa de decaimento total é $\Gamma_{\text{tot}} = \sum_k W_{i\to k}$, dando o tempo de vida $\tau = 1/\Gamma_{\text{tot}}$, a largura de linha natural $\Delta E = \hbar\Gamma_{\text{tot}}$ e a razão de ramificação $B_k = W_{i\to k}/\Gamma_{\text{tot}}$. Zeros impostos por simetria $V_{fi} = 0$ fornecem regras de seleção em primeira ordem.
 
-## Definition
+## Definição
 
-With unperturbed energies $E_n$, $\omega_{fi} = (E_f - E_i)/\hbar$ ($\mathrm{rad/s}$), matrix element $V_{fi} = \langle f|\hat{V}|i\rangle$ ($\mathrm{J}$ or $\mathrm{eV}$) and final density of states $\rho(E_f)$ ($\mathrm{J^{-1}}$ or $\mathrm{eV^{-1}}$):
+Com energias não perturbadas $E_n$, $\omega_{fi} = (E_f - E_i)/\hbar$ ($\mathrm{rad/s}$), elemento de matriz $V_{fi} = \langle f|\hat{V}|i\rangle$ ($\mathrm{J}$ ou $\mathrm{eV}$) e densidade de estados final $\rho(E_f)$ ($\mathrm{J^{-1}}$ ou $\mathrm{eV^{-1}}$):
 $$P_{\text{res}}(t) = \frac{|V_{fi}|^2 t^2}{\hbar^2}, \qquad W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f) \quad (\mathrm{s^{-1}}), \qquad \tau = \frac{1}{\Gamma_{\text{tot}}}, \qquad \Delta E = \hbar\Gamma_{\text{tot}}.$$
 
-## Derivation
+## Dedução
 
-In the interaction picture ($c_n(0) = \delta_{ni}$), first-order iteration for a constant step $\hat{H}' = \hat{V}$ ($t \ge 0$) gives $c_f^{(1)}(t) = \frac{V_{fi}}{i\hbar}\int_0^t e^{i\omega_{fi}t'}\,\mathrm{d}t'$ and $P_{i\to f}(t) = \frac{4|V_{fi}|^2}{\hbar^2}\frac{\sin^2(\omega_{fi} t/2)}{\omega_{fi}^2}$. Integrating over continuum $\int\rho(E_f)\,\mathrm{d}E_f$ with $u = (E_f - E_i)t/(2\hbar)$ and $\int_{-\infty}^\infty (\sin^2 u/u^2)\,\mathrm{d}u = \pi$ yields $P_{\text{tot}}(t) = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_i)t \implies W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f)$.
+Na representação de interação ($c_n(0) = \delta_{ni}$), a iteração em primeira ordem para um degrau constante $\hat{H}' = \hat{V}$ ($t \ge 0$) dá $c_f^{(1)}(t) = \frac{V_{fi}}{i\hbar}\int_0^t e^{i\omega_{fi}t'}\,\mathrm{d}t'$ e $P_{i\to f}(t) = \frac{4|V_{fi}|^2}{\hbar^2}\frac{\sin^2(\omega_{fi} t/2)}{\omega_{fi}^2}$. Integrando sobre o contínuo $\int\rho(E_f)\,\mathrm{d}E_f$ com $u = (E_f - E_i)t/(2\hbar)$ e $\int_{-\infty}^\infty (\sin^2 u/u^2)\,\mathrm{d}u = \pi$ obtém-se $P_{\text{tot}}(t) = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_i)t \implies W_{i\to f} = \frac{2\pi}{\hbar}|V_{fi}|^2\rho(E_f)$.
 
-## Worked example
+## Exemplo resolvido
 
-A defect couples to a continuum with $|V_{fi}| = 2.0 \times 10^{-3}\,\mathrm{eV}$ and $\rho(E_f) = 500\,\mathrm{eV^{-1}}$ ($2\pi/\hbar \approx 9.55 \times 10^{15}\,\mathrm{eV^{-1} s^{-1}}$). Find $W_{i\to f}$, $\tau$ and linewidth $\Gamma = \hbar W_{i\to f}$.
+Um defeito acopla-se a um contínuo com $|V_{fi}| = 2.0 \times 10^{-3}\,\mathrm{eV}$ e $\rho(E_f) = 500\,\mathrm{eV^{-1}}$ ($2\pi/\hbar \approx 9.55 \times 10^{15}\,\mathrm{eV^{-1} s^{-1}}$). Encontre $W_{i\to f}$, $\tau$ e a largura de linha $\Gamma = \hbar W_{i\to f}$.
 
-1. Rate: $W_{i\to f} = (9.55 \times 10^{15})(4.0 \times 10^{-6})(500) = 1.91 \times 10^{13}\,\mathrm{s^{-1}}$; lifetime $\tau = 1/W_{i\to f} \approx 52.4\,\mathrm{fs}$.
-2. Linewidth: $\Gamma = 2\pi(4.0 \times 10^{-6})(500) \approx 12.57\,\mathrm{meV}$.
+1. Taxa: $W_{i\to f} = (9.55 \times 10^{15})(4.0 \times 10^{-6})(500) = 1.91 \times 10^{13}\,\mathrm{s^{-1}}$; tempo de vida $\tau = 1/W_{i\to f} \approx 52.4\,\mathrm{fs}$.
+2. Largura de linha: $\Gamma = 2\pi(4.0 \times 10^{-6})(500) \approx 12.57\,\mathrm{meV}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-Fermi's golden rule holds in the window $\hbar/\Delta E_{\text{band}} \ll t \ll 1/W_{i\to f}$: long enough for energy conservation to sharpen yet short enough that initial-state depletion remains negligible. Coupling two isolated discrete levels on resonance produces reversible Rabi oscillations $P(t) = \sin^2(|V_{fi}|t/\hbar)$ rather than exponential decay.
+A regra de ouro de Fermi vale na janela $\hbar/\Delta E_{\text{band}} \ll t \ll 1/W_{i\to f}$: tempo longo o suficiente para que a conservação de energia se torne nítida, mas curto o suficiente para que o esgotamento do estado inicial permaneça desprezível. Acoplar dois níveis discretos isolados em ressonância produz oscilações de Rabi reversíveis $P(t) = \sin^2(|V_{fi}|t/\hbar)$ em vez de decaimento exponencial.
 
-### Common mistake
+### Erro comum
 
-Students frequently omit squaring $|V_{fi}|$ (writing $W \propto |V_{fi}|$) or mix up quadratic discrete growth $P \propto t^2$ with linear continuum rate $P = Wt$. Doubling perturbation amplitude quadruples the transition rate.
+Os estudantes frequentemente omitem o quadrado de $|V_{fi}|$ (escrevendo $W \propto |V_{fi}|$) ou confundem o crescimento quadrático discreto $P \propto t^2$ com a taxa linear do contínuo $P = Wt$. Dobrar a amplitude da perturbação quadruplica a taxa de transição.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Unitary time evolution and Heisenberg picture and Quantum density of states in momentum space.
+Esta aula baseia-se em Evolução temporal unitária e representação de Heisenberg e Densidade de estados quântica no espaço de momento.

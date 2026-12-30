@@ -1,29 +1,29 @@
 [
   {
-    "label": "Acoustic Doppler shift with medium rest frame",
-    "section": "Acoustic Doppler shift with medium rest frame",
+    "label": "Deslocamento Doppler acústico com referencial do meio em repouso",
+    "section": "Efeito Doppler acústico com referencial de repouso do meio",
     "subgoals": [
-      "Evaluate observed acoustic frequency f_o = f_s (v +/- v_o)/(v -/+ v_s) for approaching or receding motion",
-      "Solve for source or observer speed from measured frequency shift and sound speed",
-      "Compute the compressed or stretched acoustic wavelength emitted by a moving source"
+      "Calcular a frequência acústica observada f_o = f_s (v +/- v_o)/(v -/+ v_s) para movimento de aproximação ou afastamento",
+      "Determinar a velocidade da fonte ou do observador a partir do deslocamento de frequência medido e da velocidade do som",
+      "Calcular o comprimento de onda acústico comprimido ou esticado emitido por uma fonte em movimento"
     ]
   },
   {
-    "label": "Relativistic longitudinal Doppler shift",
-    "section": "Relativistic longitudinal Doppler shift",
+    "label": "Deslocamento Doppler longitudinal relativístico",
+    "section": "Efeito Doppler longitudinal relativístico",
     "subgoals": [
-      "Calculate relativistically shifted frequency f_o = f_s sqrt((1 - beta)/(1 + beta)) for recession or approach",
-      "Invert the relativistic Doppler formula to find beta = v/c from observed and emitted frequencies",
-      "Verify that relativistic redshift and blueshift depend only on relative speed"
+      "Calcular a frequência deslocada relativisticamente f_o = f_s sqrt((1 - beta)/(1 + beta)) para afastamento ou aproximação",
+      "Inverter a fórmula do Doppler relativístico para encontrar beta = v/c a partir das frequências observada e emitida",
+      "Verificar que o redshift e o blueshift relativísticos dependem apenas da velocidade relativa"
     ]
   },
   {
-    "label": "Transverse Doppler shift and cosmological redshift",
-    "section": "Transverse Doppler shift and cosmological redshift",
+    "label": "Deslocamento Doppler transversal e redshift cosmológico",
+    "section": "Efeito Doppler transversal e redshift cosmológico",
     "subgoals": [
-      "Compute transverse Doppler frequency f_o = f_s sqrt(1 - beta^2) from relativistic time dilation",
-      "Calculate cosmological redshift z = (lambda_o - lambda_s)/lambda_s and relate z to recession beta",
-      "Compare first-order nonrelativistic approximations against exact relativistic shifts at moderate beta"
+      "Calcular a frequência Doppler transversal f_o = f_s sqrt(1 - beta^2) a partir da dilatação do tempo relativística",
+      "Calcular o redshift cosmológico z = (lambda_o - lambda_s)/lambda_s e relacionar z com o beta de afastamento",
+      "Comparar aproximações não relativísticas de primeira ordem com os deslocamentos relativísticos exatos para beta moderado"
     ]
   }
 ]

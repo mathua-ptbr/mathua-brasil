@@ -1,21 +1,21 @@
-# Out-of-distribution detection
+# Detecção de dados fora da distribuição
 
-Out-of-distribution detection flags inputs that do not belong to the training distribution. A score summarises unfamiliarity, and a threshold turns the score into a decision.
+A detecção de dados fora da distribuição sinaliza entradas que não pertencem à distribuição de treinamento. Uma pontuação resume o grau de estranheza, e um limiar transforma a pontuação em uma decisão.
 
-## The score
+## A pontuação
 
-A confidence score, an energy or a distance in feature space can serve. The choice fixes which unfamiliar inputs are detectable.
+Uma pontuação de confiança, uma energia ou uma distância no espaço de características podem servir. A escolha determina quais entradas desconhecidas são detectáveis.
 
-## The threshold
+## O limiar
 
-A threshold trades false alarms against missed detections. Moving it changes both rates in opposite directions.
+Um limiar equilibra alarmes falsos e detecções perdidas. Movê-lo altera ambas as taxas em direções opostas.
 
-## The evaluation
+## A avaliação
 
-AUROC summarises the ranking across all thresholds. It is invariant to the base rate of unfamiliar inputs.
+A AUROC resume a ordenação em todos os limiares. Ela é invariante à taxa base de entradas desconhecidas.
 
-To check your understanding, pick a score, move the threshold and compute AUROC.
+Para verificar sua compreensão, escolha uma pontuação, mova o limiar e calcule a AUROC.
 
-OOD detection is a ranking problem with a threshold on top.
+A detecção de dados fora da distribuição é um problema de ordenação com um limiar por cima.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

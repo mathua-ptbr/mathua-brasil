@@ -1,17 +1,17 @@
-# Highly composite numbers
+# Números altamente compostos
 
-A highly composite number has more divisors than every smaller positive integer. These record-setters concentrate prime factors into small exponents.
+Um número altamente composto tem mais divisores do que todo inteiro positivo menor. Esses recordistas concentram os fatores primos em expoentes pequenos.
 
-## Divisor counts
+## Contagem de divisores
 
-The divisor count of n is the product of one more than each exponent in its prime factorisation. Factoring first is faster than testing every divisor. The count is also written tau of n.
+A contagem de divisores de n é o produto de um mais cada expoente na sua fatoração em primos. Fatorar primeiro é mais rápido do que testar cada divisor. A contagem também é escrita como tau de n.
 
-## The highly composite test
+## O teste de altamente composto
 
-A number is highly composite when its divisor count is strictly larger than the count of every smaller number. Equality with an earlier record is not enough. One must check every smaller positive integer.
+Um número é altamente composto quando sua contagem de divisores é estritamente maior do que a contagem de todo número menor. Igualar um recorde anterior não basta. É preciso verificar todo inteiro positivo menor.
 
-## Finding the next record
+## Encontrando o próximo recorde
 
-Search upward from a bound and keep the first number whose divisor count beats all previous counts. The sequence begins 1, 2, 4, 6 and 12. The records become sparse as the numbers grow.
+Busque para cima a partir de um limite e mantenha o primeiro número cuja contagem de divisores supera todas as contagens anteriores. A sequência começa em 1, 2, 4, 6 e 12. Os recordes tornam-se esparsos à medida que os números crescem.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

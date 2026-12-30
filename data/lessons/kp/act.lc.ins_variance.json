@@ -1,29 +1,29 @@
 [
   {
-    "label": "Second moment of whole-life insurance present value",
-    "section": "Second moment of whole-life insurance present value",
+    "label": "Segundo momento do valor presente do seguro de vida inteira",
+    "section": "Segundo momento do valor presente de seguro de vida inteira",
     "subgoals": [
-      "Apply the rule of moments to get $qv^2/(1-pv^2)$ for whole life",
-      "Evaluate the second moment for given $p$ and $i$",
-      "Explain why only the discount factor is squared"
+      "Aplicar a regra dos momentos para obter $qv^2/(1-pv^2)$ para vida inteira",
+      "Calcular o segundo momento para $p$ e $i$ dados",
+      "Explicar por que apenas o fator de desconto é elevado ao quadrado"
     ]
   },
   {
-    "label": "Variance of whole-life insurance present value",
-    "section": "Variance of whole-life insurance present value",
+    "label": "Variância do valor presente do seguro de vida inteira",
+    "section": "Variância do valor presente de seguro de vida inteira",
     "subgoals": [
-      "Compute the variance as second moment minus mean squared",
-      "Check that the variance is nonnegative",
-      "Express the second moment as insurance at interest $i^{(2)}=(1+i)^2-1$"
+      "Calcular a variância como o segundo momento menos o quadrado da média",
+      "Verificar que a variância é não negativa",
+      "Expressar o segundo momento como seguro à taxa de juros $i^{(2)}=(1+i)^2-1$"
     ]
   },
   {
-    "label": "Variance of term insurance with benefit scaling",
-    "section": "Variance of term insurance with benefit scaling",
+    "label": "Variância do seguro temporário com escala do benefício",
+    "section": "Variância de seguro temporário com escala do benefício",
     "subgoals": [
-      "Derive first and second moments for term insurance",
-      "Scale a unit variance by $B^2$ for a face amount $B$",
-      "Identify the error of squaring mortality probabilities in the second moment"
+      "Deduzir o primeiro e o segundo momentos para o seguro temporário",
+      "Escalar uma variância unitária por $B^2$ para um capital segurado $B$",
+      "Identificar o erro de elevar ao quadrado as probabilidades de mortalidade no segundo momento"
     ]
   }
 ]

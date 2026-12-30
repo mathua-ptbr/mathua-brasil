@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local invertibility",
-    "section": "Local invertibility",
+    "label": "Invertibilidade local",
+    "section": "Invertibilidade local",
     "subgoals": [
-      "Check the derivative is nonzero",
-      "Use continuity of the derivative",
-      "Find a neighbourhood of invertibility"
+      "Verificar que a derivada é não nula",
+      "Usar a continuidade da derivada",
+      "Encontrar uma vizinhança de invertibilidade"
     ]
   },
   {
-    "label": "The derivative of the inverse",
-    "section": "The derivative of the inverse",
+    "label": "A derivada da inversa",
+    "section": "A derivada da inversa",
     "subgoals": [
-      "Differentiate the identity f(f inverse(y)) = y",
-      "Solve for the inverse derivative",
-      "Evaluate at a point"
+      "Derivar a identidade f(f inversa(y)) = y",
+      "Resolver para a derivada da inversa",
+      "Calcular em um ponto"
     ]
   },
   {
-    "label": "Global consequences",
-    "section": "Global consequences",
+    "label": "Consequências globais",
+    "section": "Consequências globais",
     "subgoals": [
-      "Extend to a monotone function",
-      "Check the image is an interval",
-      "Compare with the global inverse theorem"
+      "Estender para uma função monótona",
+      "Verificar que a imagem é um intervalo",
+      "Comparar com o teorema da inversa global"
     ]
   }
 ]

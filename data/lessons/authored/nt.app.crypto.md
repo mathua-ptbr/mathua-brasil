@@ -1,15 +1,15 @@
-# Public-key cryptography and RSA
+# Criptografia de chave pública e RSA
 
-How can two people who have never met exchange secrets in the open? The answer reshaped commerce: make the *encryption* method public and keep only the *undoing* of it private.
+Como duas pessoas que nunca se encontraram podem trocar segredos abertamente? A resposta remodelou o comércio: torne o método de *criptografia* público e mantenha privado apenas o seu *desfazer*.
 
-RSA is the classic scheme. Alice picks two large primes \(p\) and \(q\), publishes their product \(N = pq\) together with an exponent \(e\) chosen coprime to \((p-1)(q-1)\), and computes her private key \(d\) with \(ed \equiv 1 \pmod{(p-1)(q-1)}\). To send a message encoded as a number \(m < N\), Bob transmits
+O RSA é o esquema clássico. Alice escolhe dois primos grandes \(p\) e \(q\), publica o produto deles \(N = pq\) junto com um expoente \(e\) escolhido coprimo a \((p-1)(q-1)\), e calcula sua chave privada \(d\) com \(ed \equiv 1 \pmod{(p-1)(q-1)}\). Para enviar uma mensagem codificada como um número \(m < N\), Bob transmite
 
 \[
 c \equiv m^{e} \pmod{N},
 \]
 
-which anyone can do, \(N\) and \(e\) are public. Alice recovers \(m\) by computing \(c^{d} \bmod N\).
+o que qualquer um pode fazer, pois \(N\) e \(e\) são públicos. Alice recupera \(m\) calculando \(c^{d} \bmod N\).
 
-Why does decryption work? Euler's theorem (the generalization of Fermat's little theorem to composite moduli) guarantees \(m^{ed} \equiv m \pmod N\) whenever \(\gcd(m,N)=1\), because \(ed = 1 + k(p-1)(q-1) = 1 + k\varphi(N)\).
+Por que a descriptografia funciona? O teorema de Euler (a generalização do pequeno teorema de Fermat para módulos compostos) garante \(m^{ed} \equiv m \pmod N\) sempre que \(\gcd(m,N)=1\), porque \(ed = 1 + k(p-1)(q-1) = 1 + k\varphi(N)\).
 
-The security rests on an asymmetry of effort: multiplying \(p\\cdot q\) is instant, but factoring \(N\) back into its primes is believed intractable for thousand-bit \(N\). An eavesdropper knows everything except the factorization, and without it, computing \(d\) from \((N,e)\) is out of reach with known methods. Every HTTPS handshake you use borrows this idea.
+A segurança repousa em uma assimetria de esforço: multiplicar \(p\\cdot q\) é instantâneo, mas fatorar \(N\) de volta em seus primos é considerado intratável para \(N\) de mil bits. Um espião sabe tudo, exceto a fatoração, e sem ela, calcular \(d\) a partir de \((N,e)\) está fora de alcance com os métodos conhecidos. Cada handshake HTTPS que você usa toma emprestada essa ideia.

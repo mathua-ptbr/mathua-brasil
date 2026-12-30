@@ -1,37 +1,37 @@
-# Rosenzweig-MacArthur limit cycles and enrichment paradox
+# Ciclos-limite de Rosenzweig-MacArthur e o paradoxo do enriquecimento
 
-Replacing linear predation in Lotka-Volterra by a saturating Holling Type II response gives the Rosenzweig-MacArthur model. The interior equilibrium can lose stability through a Hopf bifurcation when carrying capacity becomes large, producing a stable limit cycle. This counterintuitive destabilization by enrichment is called the paradox of enrichment.
+Substituir a predação linear em Lotka-Volterra por uma resposta saturante de Holling do Tipo II dá origem ao modelo de Rosenzweig-MacArthur. O equilíbrio interior pode perder estabilidade por meio de uma bifurcação de Hopf quando a capacidade de suporte se torna grande, produzindo um ciclo-limite estável. Essa desestabilização contraintuitiva pelo enriquecimento é chamada de paradoxo do enriquecimento.
 
-## Model assumptions
+## Hipóteses do modelo
 
-The model has prey density $N\ge 0$ with logistic growth $rN(1-N/K)$ and predator density $P\ge 0$ with functional response $f(N)=aN/(1+ahN)$. The equations are $\dot N=rN(1-N/K)-f(N)P$ and $\dot P=e f(N)P-mP$, where $e>0$ is conversion efficiency and $m>0$ is predator mortality. Parameters $a,h,r,K>0$ are constant and the system is well mixed.
+O modelo tem densidade de presas $N\ge 0$ com crescimento logístico $rN(1-N/K)$ e densidade de predadores $P\ge 0$ com resposta funcional $f(N)=aN/(1+ahN)$. As equações são $\dot N=rN(1-N/K)-f(N)P$ e $\dot P=e f(N)P-mP$, em que $e>0$ é a eficiência de conversão e $m>0$ é a mortalidade dos predadores. Os parâmetros $a,h,r,K>0$ são constantes e o sistema é bem misturado.
 
-## Rosenzweig-MacArthur equations and interior equilibrium
+## Equações de Rosenzweig-MacArthur e equilíbrio interior
 
-At a positive predator equilibrium $\dot P=0$ gives $e f(N^*)=m$, so $\frac{eaN^*}{1+ahN^*}=m$. Solving gives $N^*=\frac{m}{a(e-mh)}$, which is positive only when $e>mh$. At $\dot N=0$ the predator equilibrium is $P^*=\frac{rN^*(1-N^*/K)}{f(N^*)}$. Since $f(N^*)=m/e$ at the zero-growth prey point, this becomes $P^*=\frac{er}{m}N^*(1-N^*/K)$. A positive interior equilibrium requires $0<N^*<K$, which places an upper bound $K>N^*$ for coexistence.
+Em um equilíbrio positivo de predadores, $\dot P=0$ dá $e f(N^*)=m$, logo $\frac{eaN^*}{1+ahN^*}=m$. Resolvendo, obtém-se $N^*=\frac{m}{a(e-mh)}$, que é positivo apenas quando $e>mh$. Em $\dot N=0$, o equilíbrio de predadores é $P^*=\frac{rN^*(1-N^*/K)}{f(N^*)}$. Como $f(N^*)=m/e$ no ponto de crescimento nulo das presas, isso se torna $P^*=\frac{er}{m}N^*(1-N^*/K)$. Um equilíbrio interior positivo exige $0<N^*<K$, o que impõe um limite superior $K>N^*$ para a coexistência.
 
-## Derivation
+## Dedução
 
-### Stability and the Hopf bifurcation
+### Estabilidade e a bifurcação de Hopf
 
-The Jacobian at $(N^*,P^*)$ has entries $J_{11}=r(1-2N^*/K)-P^*f'(N^*)$, $J_{12}=-f(N^*)=-m/e$, $J_{21}=eP^*f'(N^*)$ and $J_{22}=e f(N^*)-m=0$. Its determinant is $D=-J_{12}J_{21}=mP^*f'(N^*)>0$, so stability hinges on the trace $T=J_{11}$. Write $x=ahN^*$. Since $f'(N^*)=f(N^*)/[N^*(1+x)]$ and $P^*=rN^*(1-N^*/K)/f(N^*)$, the trace becomes $T=r(1-2N^*/K)-r(1-N^*/K)/(1+x)$. Setting $T=0$ and multiplying by $1+x$ gives $x=(1+2x)N^*/K$, hence $K_H=N^*(2+1/x)=2N^*+\frac{1}{ah}$. For $K<K_H$ the equilibrium is locally stable, at $K=K_H$ a pair of purely imaginary eigenvalues signals a Hopf bifurcation and for $K>K_H$ a stable limit cycle surrounds the unstable equilibrium.
+O jacobiano em $(N^*,P^*)$ tem entradas $J_{11}=r(1-2N^*/K)-P^*f'(N^*)$, $J_{12}=-f(N^*)=-m/e$, $J_{21}=eP^*f'(N^*)$ e $J_{22}=e f(N^*)-m=0$. Seu determinante é $D=-J_{12}J_{21}=mP^*f'(N^*)>0$, de modo que a estabilidade depende do traço $T=J_{11}$. Escreva $x=ahN^*$. Como $f'(N^*)=f(N^*)/[N^*(1+x)]$ e $P^*=rN^*(1-N^*/K)/f(N^*)$, o traço se torna $T=r(1-2N^*/K)-r(1-N^*/K)/(1+x)$. Igualando $T=0$ e multiplicando por $1+x$, obtém-se $x=(1+2x)N^*/K$, logo $K_H=N^*(2+1/x)=2N^*+\frac{1}{ah}$. Para $K<K_H$ o equilíbrio é localmente estável, em $K=K_H$ um par de autovalores puramente imaginários sinaliza uma bifurcação de Hopf e, para $K>K_H$, um ciclo-limite estável envolve o equilíbrio instável.
 
-## Paradox of enrichment
+## Paradoxo do enriquecimento
 
-The paradox of enrichment states that increasing carrying capacity $K$ can destabilize a predator-prey equilibrium even though more food is available. In the model the critical value $K_H=2N^*+\frac{1}{ah}$ marks where enrichment triggers the Hopf bifurcation. Enlarging $K$ beyond $K_H$ does not remove coexistence but replaces the steady state with large-amplitude limit cycles whose troughs can approach zero prey, increasing extinction risk in stochastic environments. The mechanism is that saturating predation cannot keep pace with rapid prey growth at high carrying capacity, allowing prey outbreaks that overshoot and then crash under predator pressure. The paradox is a mathematical warning that richer resource supply need not imply a more stable community.
+O paradoxo do enriquecimento afirma que aumentar a capacidade de suporte $K$ pode desestabilizar um equilíbrio predador-presa mesmo que haja mais alimento disponível. No modelo, o valor crítico $K_H=2N^*+\frac{1}{ah}$ marca onde o enriquecimento dispara a bifurcação de Hopf. Ampliar $K$ além de $K_H$ não elimina a coexistência, mas substitui o estado estacionário por ciclos-limite de grande amplitude cujos vales podem se aproximar de zero presas, aumentando o risco de extinção em ambientes estocásticos. O mecanismo é que a predação saturante não consegue acompanhar o rápido crescimento das presas em alta capacidade de suporte, permitindo explosões populacionais de presas que ultrapassam o limite e depois colapsam sob a pressão dos predadores. O paradoxo é um alerta matemático de que um suprimento de recursos mais rico não implica necessariamente uma comunidade mais estável.
 
-## Worked example
+## Exemplo resolvido
 
-Take $a=2$, $h=0.2$, $e=0.8$, $m=0.1$ and $r=0.5$. Then $e-mh=0.8-0.02=0.78$ and $N^*=0.1/(2\cdot 0.78)\approx 0.0641$. The Hopf threshold is $K_H=2N^*+1/(ah)\approx 0.1282+2.5=2.6282$. If $K=1$, then $K<K_H$ and the interior equilibrium is locally stable. If $K=4$, then $K>K_H$ and the equilibrium is unstable because the Hopf bifurcation has occurred. At $N=0.2$, $P=0.3$ and $K=4$, feeding is $f(0.2)=\frac{2\cdot 0.2}{1+2\cdot 0.2\cdot 0.2}\approx 0.370$ while logistic prey growth is $0.5\cdot 0.2(1-0.2/4)=0.095$, so predation slightly exceeds recruitment at that point.
+Tome $a=2$, $h=0,2$, $e=0,8$, $m=0,1$ e $r=0,5$. Então $e-mh=0,8-0,02=0,78$ e $N^*=0,1/(2\cdot 0,78)\approx 0,0641$. O limiar de Hopf é $K_H=2N^*+1/(ah)\approx 0,1282+2,5=2,6282$. Se $K=1$, então $K<K_H$ e o equilíbrio interior é localmente estável. Se $K=4$, então $K>K_H$ e o equilíbrio é instável porque a bifurcação de Hopf ocorreu. Em $N=0,2$, $P=0,3$ e $K=4$, a alimentação é $f(0,2)=\frac{2\cdot 0,2}{1+2\cdot 0,2\cdot 0,2}\approx 0,370$, enquanto o crescimento logístico das presas é $0,5\cdot 0,2(1-0,2/4)=0,095$, de modo que a predação excede ligeiramente o recrutamento nesse ponto.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The paradox depends on the shape of the functional response. With a linear Lotka-Volterra response there is no carrying capacity $K$ in the model and no Hopf destabilization by enrichment. With strong prey refuge or Type III response at low density the Hopf threshold shifts and stabilization is possible. The model also assumes instantaneous predator numerical response; delayed predator reproduction can destabilize even at lower $K$. Finally, a stable limit cycle is not automatically extinction, but if the cycle touches zero the deterministic model breaks down and stochastic extinction becomes possible.
+O paradoxo depende da forma da resposta funcional. Com uma resposta linear de Lotka-Volterra não há capacidade de suporte $K$ no modelo nem desestabilização de Hopf pelo enriquecimento. Com refúgio forte para as presas ou resposta do Tipo III em baixa densidade, o limiar de Hopf se desloca e a estabilização é possível. O modelo também supõe resposta numérica instantânea dos predadores; a reprodução atrasada dos predadores pode desestabilizar mesmo com $K$ menor. Por fim, um ciclo-limite estável não é automaticamente extinção, mas se o ciclo tocar o zero o modelo determinístico deixa de valer e a extinção estocástica se torna possível.
 
-### Common mistake
+### Erro comum
 
-Students often think enrichment always increases equilibrium abundance of both species. Below $K_H$ the predator equilibrium rises with $K$ through $N^*$ being independent of $K$ and $P^*$ increasing with $K$ but above $K_H$ the attractor is a cycle rather than a fixed point. Another common error is to omit the handling-time correction and place the Hopf threshold at $K=2N^*$ when the correct value is $K=2N^*+1/(ah)$. Finally, they may substitute $f(N^*)=m$ instead of $m/e$ when applying the predator zero-growth condition.
+Os estudantes frequentemente pensam que o enriquecimento sempre aumenta a abundância de equilíbrio de ambas as espécies. Abaixo de $K_H$ o equilíbrio dos predadores cresce com $K$, pois $N^*$ é independente de $K$ e $P^*$ aumenta com $K$, mas acima de $K_H$ o atrator é um ciclo em vez de um ponto fixo. Outro erro comum é omitir a correção do tempo de manipulação e colocar o limiar de Hopf em $K=2N^*$, quando o valor correto é $K=2N^*+1/(ah)$. Por fim, podem substituir $f(N^*)=m$ em vez de $m/e$ ao aplicar a condição de crescimento nulo dos predadores.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Holling Type II responses and Hopf bifurcations. It connects to limit cycles, food-web stability and harvesting induced regime shifts.
+Esta aula se apoia em respostas de Holling do Tipo II e bifurcações de Hopf. Ela se conecta a ciclos-limite, estabilidade de teias alimentares e mudanças de regime induzidas por colheita.

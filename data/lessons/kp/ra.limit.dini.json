@@ -1,29 +1,29 @@
 [
   {
-    "label": "Monotone convergence of functions",
-    "section": "Monotone convergence of functions",
+    "label": "Convergência monótona de funções",
+    "section": "Convergência monótona de funções",
     "subgoals": [
-      "Assume pointwise monotone convergence",
-      "Assume the limit is continuous",
-      "State the uniform conclusion"
+      "Supor convergência monótona ponto a ponto",
+      "Supor que o limite é contínuo",
+      "Enunciar a conclusão uniforme"
     ]
   },
   {
-    "label": "Compactness",
-    "section": "Compactness",
+    "label": "Compacidade",
+    "section": "Compacidade",
     "subgoals": [
-      "Cover the domain by level sets",
-      "Extract a finite subcover",
-      "Bound the difference uniformly"
+      "Cobrir o domínio por conjuntos de nível",
+      "Extrair uma subcobertura finita",
+      "Limitar a diferença uniformemente"
     ]
   },
   {
-    "label": "Why monotonicity is needed",
-    "section": "Why monotonicity is needed",
+    "label": "Por que a monotonicidade é necessária",
+    "section": "Por que a monotonicidade é necessária",
     "subgoals": [
-      "Give a non-monotone counterexample",
-      "Show pointwise convergence can fail to be uniform",
-      "Check the compactness hypothesis"
+      "Dar um contraexemplo não monótono",
+      "Mostrar que a convergência ponto a ponto pode não ser uniforme",
+      "Verificar a hipótese de compacidade"
     ]
   }
 ]

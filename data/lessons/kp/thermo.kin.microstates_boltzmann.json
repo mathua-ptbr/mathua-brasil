@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplicity of two-state and lattice systems",
-    "section": "Multiplicity of two-state and lattice systems",
+    "label": "Multiplicidade de sistemas de dois estados e de rede",
+    "section": "Multiplicidade de sistemas de dois estados e de rede",
     "subgoals": [
-      "Count microstates Omega(N, k) = C(N, k) for N distinguishable two-state spins or sites",
-      "Identify the most probable macrostate k = N/2 and total microstates 2^N",
-      "Multiply multiplicities Omega_tot = Omega_A Omega_B for composite independent systems"
+      "Contar microestados Omega(N, k) = C(N, k) para N spins ou sítios distinguíveis de dois estados",
+      "Identificar o macroestado mais provável k = N/2 e o total de microestados 2^N",
+      "Multiplicar multiplicidades Omega_tot = Omega_A Omega_B para sistemas compostos independentes"
     ]
   },
   {
-    "label": "Boltzmann entropy S = k_B ln Omega",
-    "section": "Boltzmann entropy S = k_B ln Omega",
+    "label": "Entropia de Boltzmann S = k_B ln Omega",
+    "section": "Entropia de Boltzmann S = k_B ln Omega",
     "subgoals": [
-      "Compute statistical entropy S = k_B ln Omega from microstate multiplicity",
-      "Show that multiplying multiplicities makes S additive for independent subsystems",
-      "Recover molar residual entropy S = n R ln g for g-state units"
+      "Calcular a entropia estatística S = k_B ln Omega a partir da multiplicidade de microestados",
+      "Mostrar que a multiplicação de multiplicidades torna S aditiva para subsistemas independentes",
+      "Recuperar a entropia residual molar S = n R ln g para unidades com g estados"
     ]
   },
   {
-    "label": "Einstein solid multiplicity and Stirling scaling",
-    "section": "Einstein solid multiplicity and Stirling scaling",
+    "label": "Multiplicidade do sólido de Einstein e escala de Stirling",
+    "section": "Multiplicidade do sólido de Einstein e escala de Stirling",
     "subgoals": [
-      "Evaluate Einstein solid multiplicity Omega(N, q) = C(q + N - 1, q) for q energy quanta",
-      "Apply Stirling's approximation ln(N!) approx N ln N - N for large particle counts",
-      "Compute fractional width of the equilibrium peak scaling as 1/sqrt(N)"
+      "Calcular a multiplicidade do sólido de Einstein Omega(N, q) = C(q + N - 1, q) para q quanta de energia",
+      "Aplicar a aproximação de Stirling ln(N!) aprox N ln N - N para grandes números de partículas",
+      "Calcular a largura fracionária do pico de equilíbrio que escala como 1/sqrt(N)"
     ]
   }
 ]

@@ -1,33 +1,33 @@
-# Algebraic curves
+# Curvas algébricas
 
-An algebraic curve is a one-dimensional algebraic variety. Its study is the bridge between algebraic geometry and Riemann surface theory, with complete smooth curves governed by their genus and function field. Plane curves provide concrete examples where the degree determines the arithmetic genus, while normalization connects singular plane models to smooth projective curves of the same function field.
+Uma curva algébrica é uma variedade algébrica unidimensional. Seu estudo é a ponte entre a geometria algébrica e a teoria das superfícies de Riemann, com curvas suaves completas governadas por seu gênero e corpo de funções. Curvas planas fornecem exemplos concretos em que o grau determina o gênero aritmético, enquanto a normalização conecta modelos planos singulares a curvas projetivas suaves com o mesmo corpo de funções.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be an algebraically closed field. A projective algebraic curve over $k$ is a one-dimensional closed subvariety $C\subset\mathbb{P}^n_k$. It is irreducible when its homogeneous coordinate ring is a domain, and complete because projective space is complete. A plane projective curve is $C=V_h(F)$ for a squarefree homogeneous polynomial $F\in k[x_0,x_1,x_2]$ of degree $d\ge1$.
+Seja $k$ um corpo algebricamente fechado. Uma curva algébrica projetiva sobre $k$ é uma subvariedade fechada unidimensional $C\subset\mathbb{P}^n_k$. Ela é irredutível quando seu anel de coordenadas homogêneas é um domínio, e completa porque o espaço projetivo é completo. Uma curva projetiva plana é $C=V_h(F)$ para um polinômio homogêneo sem fatores quadrados $F\in k[x_0,x_1,x_2]$ de grau $d\ge1$.
 
-**Definition.** The genus of a smooth projective curve $C$ is $g=\dim_k H^0(C,\Omega^1_C)$, the dimension of the space of holomorphic differentials. For a smooth plane curve $C=V_h(F)$ of degree $d$ the genus is
+**Definição.** O gênero de uma curva projetiva suave $C$ é $g=\dim_k H^0(C,\Omega^1_C)$, a dimensão do espaço das diferenciais holomorfas. Para uma curva plana suave $C=V_h(F)$ de grau $d$, o gênero é
 $$g=\frac{(d-1)(d-2)}{2}.$$
-An affine curve is the intersection of a projective curve with an affine chart; it has the same function field but lacks points at infinity.
+Uma curva afim é a interseção de uma curva projetiva com uma carta afim; ela tem o mesmo corpo de funções, mas não possui pontos no infinito.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $C$ be a smooth irreducible projective plane curve of degree $d\ge1$ over an algebraically closed field. Then $C$ has genus $g=(d-1)(d-2)/2$, its canonical divisor has degree $2g-2=d(d-3)$ and for any line $L\subset\mathbb{P}^2_k$ not contained in $C$ the intersection $C\cap L$ consists of $d$ points counted with multiplicity. Two smooth projective plane curves of degrees $m$ and $n$ meeting with no common component intersect in $mn$ points counted with multiplicity.
+**Teorema.** Seja $C$ uma curva plana projetiva irredutível suave de grau $d\ge1$ sobre um corpo algebricamente fechado. Então $C$ tem gênero $g=(d-1)(d-2)/2$, seu divisor canônico tem grau $2g-2=d(d-3)$ e, para qualquer reta $L\subset\mathbb{P}^2_k$ não contida em $C$, a interseção $C\cap L$ consiste em $d$ pontos contados com multiplicidade. Duas curvas planas projetivas suaves de graus $m$ e $n$ que se intersectam sem componente comum se intersectam em $mn$ pontos contados com multiplicidade.
 
-**Proof sketch.** The adjunction formula for a smooth hypersurface $C$ of degree $d$ in $\mathbb{P}^2$ gives $K_C=(K_{\mathbb{P}^2}+C)|_C=(-3+d)H|_C$, where $H$ is the hyperplane class of degree one on a line. Thus $\deg K_C=d(d-3)=2g-2$, which solves to $g=(d-1)(d-2)/2$. Since the canonical divisor degree equals $2g-2$ and $C$ is smooth, the definition gives the genus formula. Intersections with a line follow because restricting the defining polynomial of $C$ to the line gives a binary form of degree $d$, whose roots over an algebraically closed field are counted with multiplicity. Bezout's theorem follows from the resultant degree calculation. This derivation ties degree, canonical class and genus into a single divisor computation.
+**Esboço da demonstração.** A fórmula de adjunção para uma hipersuperfície suave $C$ de grau $d$ em $\mathbb{P}^2$ fornece $K_C=(K_{\mathbb{P}^2}+C)|_C=(-3+d)H|_C$, onde $H$ é a classe do hiperplano de grau um sobre uma reta. Assim, $\deg K_C=d(d-3)=2g-2$, o que resulta em $g=(d-1)(d-2)/2$. Como o grau do divisor canônico é igual a $2g-2$ e $C$ é suave, a definição fornece a fórmula do gênero. As interseções com uma reta decorrem do fato de que restringir o polinômio definidor de $C$ à reta fornece uma forma binária de grau $d$, cujas raízes sobre um corpo algebricamente fechado são contadas com multiplicidade. O teorema de Bézout decorre do cálculo do grau do resultante. Essa derivação relaciona grau, classe canônica e gênero em um único cálculo de divisores.
 
-Smoothness is essential: adjunction requires $C$ to be a smooth Cartier divisor, and singular plane curves can have genus strictly smaller than the arithmetic genus formula.
+A suavidade é essencial: a adjunção exige que $C$ seja um divisor de Cartier suave, e curvas planas singulares podem ter gênero estritamente menor que o valor dado pela fórmula do gênero aritmético.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** A smooth plane cubic $C=V_h(F)$ of degree 3 over $\mathbb{C}$ has genus
+**Exemplo resolvido.** Uma cúbica plana suave $C=V_h(F)$ de grau 3 sobre $\mathbb{C}$ tem gênero
 $$g=\frac{(3-1)(3-2)}{2}=\frac{2\cdot1}{2}=1.$$
-Its canonical divisor degree is $2g-2=0$, and the degree of the restriction of the cubic is 3 times the line intersection count. The Fermat cubic $F=x_0^3+x_1^3+x_2^3$ is smooth because its partial derivatives $3x_i^2$ vanish simultaneously only at the origin, which is not a projective point, provided the characteristic is not 3. It has genus one and is an elliptic curve once a rational point is chosen as origin.
+O grau de seu divisor canônico é $2g-2=0$, e o grau da restrição da cúbica é 3 vezes a contagem de interseção com a reta. A cúbica de Fermat $F=x_0^3+x_1^3+x_2^3$ é suave porque suas derivadas parciais $3x_i^2$ se anulam simultaneamente apenas na origem, que não é um ponto projetivo, desde que a característica não seja 3. Ela tem gênero um e é uma curva elíptica uma vez escolhido um ponto racional como origem.
 
-**Counterexample.** The singular plane cubic $C=V_h(y^2z-x^3)$ has the arithmetic genus formula value $(3-1)(3-2)/2=1$, yet its normalization is $\mathbb{P}^1$ of genus 0. The formula applies only to smooth plane curves, or to the arithmetic genus of the singular model. Here the cusp at $[0:0:1]$ drops the geometric genus by one, so using the plane degree formula without checking smoothness reports the wrong genus.
+**Contraexemplo.** A cúbica plana singular $C=V_h(y^2z-x^3)$ tem o valor da fórmula do gênero aritmético $(3-1)(3-2)/2=1$, mas sua normalização é $\mathbb{P}^1$, de gênero 0. A fórmula se aplica apenas a curvas planas suaves, ou ao gênero aritmético do modelo singular. Aqui a cúspide em $[0:0:1]$ reduz o gênero geométrico em uma unidade, de modo que usar a fórmula do grau plano sem verificar a suavidade reporta o gênero errado.
 
-**Common mistake.** Students often treat the affine part of a plane curve as the whole curve and forget points at infinity. The affine curve $y^2=x^3-x$ misses its point at infinity. Homogenizing with coordinates $[z:x:y]$ gives $y^2z=x^3-xz^2$; setting $z=0$ forces $x=0$, so $[0:0:1]$ is the unique point at infinity. Projective closure is required before applying Bezout and genus formulas.
+**Erro comum.** Os estudantes frequentemente tratam a parte afim de uma curva plana como a curva inteira e esquecem os pontos no infinito. A curva afim $y^2=x^3-x$ perde seu ponto no infinito. Homogeneizando com coordenadas $[z:x:y]$, obtém-se $y^2z=x^3-xz^2$; fazendo $z=0$, obtém-se $x=0$, logo $[0:0:1]$ é o único ponto no infinito. O fecho projetivo é necessário antes de aplicar Bézout e as fórmulas de gênero.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on projective varieties, dimension and singularities. It leads to valuations, divisors, genus, Riemann-Roch and elliptic curves, all central to the theory of curves.
+Esta aula se baseia em variedades projetivas, dimensão e singularidades. Ela conduz a valorações, divisores, gênero, Riemann-Roch e curvas elípticas, todos centrais para a teoria das curvas.

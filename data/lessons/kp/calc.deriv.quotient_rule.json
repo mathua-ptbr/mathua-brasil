@@ -1,29 +1,29 @@
 [
   {
-    "label": "3.3 Differentiation Rules",
-    "section": "3.3 Differentiation Rules",
+    "label": "3.3 Regras de Derivação",
+    "section": "3.3 Regras de Diferenciação",
     "subgoals": [
-      "Expand (f/g)' as (f'g - f*g')/g^2",
-      "Differentiate (x^2+1)/(x-1) via quotient",
-      "Simplify the numerator before evaluating"
+      "Expandir (f/g)' como (f'g - f*g')/g^2",
+      "Derivar (x^2+1)/(x-1) pelo quociente",
+      "Simplificar o numerador antes de calcular"
     ]
   },
   {
-    "label": "The Basic Rules",
-    "section": "The Basic Rules",
+    "label": "As Regras Básicas",
+    "section": "As Regras Básicas",
     "subgoals": [
-      "Differentiate c*f to c*f' with constants factored out",
-      "Add derivatives term-by-term for sums",
-      "Combine on 3x^2+2x to 6x+2"
+      "Derivar c*f como c*f' com as constantes em evidência",
+      "Somar as derivadas termo a termo para as somas",
+      "Combinar em 3x^2+2x para 6x+2"
     ]
   },
   {
-    "label": "The Constant Rule",
-    "section": "The Constant Rule",
+    "label": "A Regra da Constante",
+    "section": "A Regra da Constante",
     "subgoals": [
-      "Pull constants out before differentiating",
-      "Differentiate 4x^3 to 12x^2",
-      "Confirm constant functions give 0"
+      "Colocar as constantes em evidência antes de derivar",
+      "Derivar 4x^3 para 12x^2",
+      "Confirmar que funções constantes dão 0"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The partition definition",
-    "section": "The partition definition",
+    "label": "A definição de partição",
+    "section": "A definição de partição",
     "subgoals": [
-      "State the governing relation for goldbach partitions",
-      "Identify the quantities in the goldbach partitions step",
-      "Carry out the goldbach partitions computation"
+      "Enunciar a relação que rege as partições de Goldbach",
+      "Identificar as quantidades na etapa de partições de Goldbach",
+      "Realizar o cálculo das partições de Goldbach"
     ]
   },
   {
-    "label": "Smallest and largest",
-    "section": "Smallest and largest",
+    "label": "Menor e maior",
+    "section": "Menor e maior",
     "subgoals": [
-      "State the governing relation for goldbach partitions",
-      "Identify the quantities in the smallest and largest step",
-      "Carry out the smallest and largest computation"
+      "Enunciar a relação que rege as partições de Goldbach",
+      "Identificar as quantidades na etapa de menor e maior",
+      "Realizar o cálculo de menor e maior"
     ]
   },
   {
-    "label": "Counting unordered pairs",
-    "section": "Counting unordered pairs",
+    "label": "Contagem de pares não ordenados",
+    "section": "Contando pares não ordenados",
     "subgoals": [
-      "State the governing relation for goldbach partitions",
-      "Identify the quantities in the counting unordered pairs step",
-      "Carry out the counting unordered pairs computation"
+      "Enunciar a relação que rege as partições de Goldbach",
+      "Identificar as quantidades na etapa de contagem de pares não ordenados",
+      "Realizar o cálculo da contagem de pares não ordenados"
     ]
   }
 ]

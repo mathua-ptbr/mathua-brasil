@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one convolved with one",
-    "section": "Worked: one convolved with one",
+    "label": "Resolvido: um convolvido com um",
+    "section": "Resolvido: um convolvido com um",
     "subgoals": [
-      "Set up the integral of 1 over [0, t]",
-      "Evaluate it to t",
-      "Confirm via the 1/s^2 product"
+      "Montar a integral de 1 sobre [0, t]",
+      "Calcular o resultado como t",
+      "Confirmar pelo produto 1/s^2"
     ]
   },
   {
-    "label": "Worked: Laplace of a convolution",
-    "section": "Worked: Laplace of a convolution",
+    "label": "Resolvido: transformada de Laplace de uma convolução",
+    "section": "Resolvido: Laplace de uma convolução",
     "subgoals": [
-      "Multiply the transforms to 1/s^2",
-      "Invert 1/s^2 to t",
-      "Skip the time-domain integral"
+      "Multiplicar as transformadas para obter 1/s^2",
+      "Inverter 1/s^2 para t",
+      "Dispensar a integral no domínio do tempo"
     ]
   },
   {
-    "label": "Worked: one convolved with an exponential",
-    "section": "Worked: one convolved with an exponential",
+    "label": "Resolvido: um convolvido com uma exponencial",
+    "section": "Resolvido: um convolvido com uma exponencial",
     "subgoals": [
-      "Form the product 1/(s(s-1))",
-      "Split into partial fractions",
-      "Invert to e^t - 1 and check directly"
+      "Formar o produto 1/(s(s-1))",
+      "Decompor em frações parciais",
+      "Inverter para e^t - 1 e verificar diretamente"
     ]
   }
 ]

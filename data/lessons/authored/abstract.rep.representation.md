@@ -1,17 +1,17 @@
-# Group representations
+# Representações de grupos
 
-A representation turns each group element into a linear map on a vector space. It lets group questions be answered with matrices and characters.
+Uma representação transforma cada elemento do grupo em uma aplicação linear sobre um espaço vetorial. Ela permite responder a perguntas sobre grupos com matrizes e caracteres.
 
-## Representations
+## Representações
 
-A representation is a homomorphism from a group into the general linear group of a vector space. Its degree is the dimension of that space. The regular representation acts on a space with one basis element per group element.
+Uma representação é um homomorfismo de um grupo no grupo linear geral de um espaço vetorial. Seu grau é a dimensão desse espaço. A representação regular atua sobre um espaço com um elemento de base por elemento do grupo.
 
-## Characters
+## Caracteres
 
-The character of a representation is the trace of each representing matrix. At the identity the trace is the degree. Characters of direct sums add, so the degree of a direct sum is the sum of the degrees.
+O caractere de uma representação é o traço de cada matriz representante. Na identidade, o traço é o grau. Os caracteres de somas diretas se somam, então o grau de uma soma direta é a soma dos graus.
 
-## Permutation representations
+## Representações de permutação
 
-A group acting on a finite set gives a permutation representation on the vector space with basis the set. The character at an element counts its fixed points. A transposition in the natural action of the symmetric group fixes all but two points.
+Um grupo atuando sobre um conjunto finito dá uma representação de permutação sobre o espaço vetorial cuja base é o conjunto. O caractere em um elemento conta seus pontos fixos. Uma transposição na ação natural do grupo simétrico fixa todos os pontos, exceto dois.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto.

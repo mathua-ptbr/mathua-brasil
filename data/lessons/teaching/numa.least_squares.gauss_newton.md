@@ -1,25 +1,25 @@
-# The Gauss-Newton Method
+# O Método de Gauss-Newton
 
-## Nonlinear Least Squares
+## Mínimos Quadrados Não Lineares
 
-Nonlinear least squares minimizes a sum of squared residuals that depend nonlinearly on the parameters. The Gauss-Newton method linearizes the residuals at the current estimate.
+Os mínimos quadrados não lineares minimizam uma soma de resíduos ao quadrado que dependem de forma não linear dos parâmetros. O método de Gauss-Newton lineariza os resíduos na estimativa atual.
 
-The linearization turns each iteration into a linear least-squares problem for the parameter step. The step is then added to the current estimate and the process repeats.
+A linearização transforma cada iteração em um problema de mínimos quadrados linear para o passo dos parâmetros. O passo é então somado à estimativa atual e o processo se repete.
 
-The method works best when the residuals are small at the solution. In that case the neglected second-order terms are unimportant and convergence is fast.
+O método funciona melhor quando os resíduos são pequenos na solução. Nesse caso, os termos de segunda ordem desprezados são irrelevantes e a convergência é rápida.
 
-## The Normal Equations
+## As Equações Normais
 
-The step solves the normal equations involving the Jacobian of the residuals. The matrix of the system is the transpose of the Jacobian times the Jacobian.
+O passo resolve as equações normais envolvendo o jacobiano dos resíduos. A matriz do sistema é a transposta do jacobiano multiplicada pelo jacobiano.
 
-That matrix is square with one row and one column per parameter. It is symmetric and positive semidefinite, and it is positive definite when the Jacobian has full column rank.
+Essa matriz é quadrada, com uma linha e uma coluna por parâmetro. Ela é simétrica e semidefinida positiva, e é definida positiva quando o jacobiano tem posto coluna completo.
 
-The right-hand side is the Jacobian transpose applied to the current residual. Solving the system gives the parameter change that best reduces the linearized residual.
+O lado direito é a transposta do jacobiano aplicada ao resíduo atual. Resolver o sistema fornece a variação dos parâmetros que melhor reduz o resíduo linearizado.
 
-## Convergence
+## Convergência
 
-For a linear model the Jacobian is constant, so the first step solves the problem exactly. For a nonlinear model several iterations are normally required.
+Para um modelo linear, o jacobiano é constante, de modo que o primeiro passo resolve o problema exatamente. Para um modelo não linear, normalmente são necessárias várias iterações.
 
-A line search or trust region is often added because a full step can increase the residual. The damped version is known as Levenberg-Marquardt.
+Uma busca linear ou uma região de confiança costuma ser adicionada, pois um passo completo pode aumentar o resíduo. A versão amortecida é conhecida como Levenberg-Marquardt.
 
-The method can stall when the Jacobian loses rank or when the model is badly scaled. Column scaling and a rank-revealing solver make it more robust in practice.
+O método pode estagnar quando o jacobiano perde posto ou quando o modelo está mal escalonado. O escalonamento das colunas e um solucionador que revela o posto o tornam mais robusto na prática.

@@ -1,141 +1,141 @@
-# Groups
+# Grupos
 
 
-## Definition
+## Definição
 
-A group is one of the most fundamental structures in abstract algebra. The concept arises when one isolates the essential properties shared by many mathematical objects: the integers under addition, the nonzero real numbers under multiplication, the symmetries of a geometric figure, and the invertible matrices of a given size all exhibit the same abstract pattern. In formal terms, a group is a set \(G\) together with a binary operation \(\cdot : G \times G \to G\) satisfying the following four axioms:
+Um grupo é uma das estruturas mais fundamentais da álgebra abstrata. O conceito surge quando se isolam as propriedades essenciais compartilhadas por muitos objetos matemáticos: os números inteiros sob adição, os números reais não nulos sob multiplicação, as simetrias de uma figura geométrica e as matrizes invertíveis de uma dada ordem exibem todos o mesmo padrão abstrato. Em termos formais, um grupo é um conjunto \(G\) junto com uma operação binária \(\cdot : G \times G \to G\) que satisfaz os quatro axiomas a seguir:
 
-+ Closure: for all \(a, b \in G\), the element \(a \cdot b\) belongs to \(G\).
-+ Associativity: For all \(a, b, c \in G\), one has \((a \cdot b) \cdot c = a \cdot (b \cdot c)\).
-+ Identity element: there exists an element \(e \in G\) such that \(a \cdot e = e \cdot a = a\) for all \(a \in G\).
-+ Inverses: for every \(a \in G\) there exists an element \(a^{-1} \in G\) such that \(a \cdot a^{-1} = a^{-1} \cdot a = e\).
++ Fechamento: para todos \(a, b \in G\), o elemento \(a \cdot b\) pertence a \(G\).
++ Associatividade: para todos \(a, b, c \in G\), tem-se \((a \cdot b) \cdot c = a \cdot (b \cdot c)\).
++ Elemento neutro: existe um elemento \(e \in G\) tal que \(a \cdot e = e \cdot a = a\) para todo \(a \in G\).
++ Inversos: para cada \(a \in G\) existe um elemento \(a^{-1} \in G\) tal que \(a \cdot a^{-1} = a^{-1} \cdot a = e\).
 
-A group \((G, \cdot)\) is called abelian, or commutative, if in addition \(a \cdot b = b \cdot a\) for all \(a, b \in G\).
+Um grupo \((G, \cdot)\) é chamado abeliano, ou comutativo, se além disso \(a \cdot b = b \cdot a\) para todos \(a, b \in G\).
 
-> The identity element and the inverse of each element are unique. Both facts follow directly from the axioms and are standard early results in any treatment of group theory.
+> O elemento neutro e o inverso de cada elemento são únicos. Ambos os fatos decorrem diretamente dos axiomas e são resultados iniciais padrão em qualquer tratamento da teoria de grupos.
 
-## Properties
+## Propriedades
 
-Several consequences follow from the previous axioms. If \(a \cdot b = a \cdot c\) for some \(a, b, c \in G\), then multiplying both sides on the left by \(a^{-1}\) gives \(b = c\). This is the left cancellation law. The right cancellation law holds by an analogous argument. Together they imply that the equation \(a \cdot x = b\) has a unique solution \(x = a^{-1} \cdot b\) in \(G\) for any given \(a, b \in G\). The inverse of a product satisfies the following identity:
+Várias consequências decorrem dos axiomas anteriores. Se \(a \cdot b = a \cdot c\) para certos \(a, b, c \in G\), então multiplicando ambos os lados à esquerda por \(a^{-1}\) obtém-se \(b = c\). Esta é a lei do cancelamento à esquerda. A lei do cancelamento à direita vale por um argumento análogo. Juntas, elas implicam que a equação \(a \cdot x = b\) tem uma única solução \(x = a^{-1} \cdot b\) em \(G\) para quaisquer \(a, b \in G\) dados. O inverso de um produto satisfaz a seguinte identidade:
 
 \[
 (a \cdot b)^{-1} = b^{-1} \cdot a^{-1}
 \]
 
-This reversal of order is a consequence of the associativity axiom and is sometimes called the "sock-shoe" property. To undo the operation of first putting on a sock and then a shoe, one must first remove the shoe and then the sock. The order of a group \(G\), denoted \(|G|\), is the cardinality of the underlying set. A group with finitely many elements is called a finite group, otherwise it is infinite.
+Essa inversão de ordem é uma consequência do axioma da associatividade e às vezes é chamada de propriedade "meia-calça-sapato". Para desfazer a operação de primeiro vestir uma meia e depois um sapato, deve-se primeiro tirar o sapato e depois a meia. A ordem de um grupo \(G\), denotada \(|G|\), é a cardinalidade do conjunto subjacente. Um grupo com finitos elementos é chamado de grupo finito; caso contrário, é infinito.
 
-## Algebraic hierarchy
+## Hierarquia algébrica
 
-Groups are the most elementary objects in the hierarchy of algebraic structures. A group consists of a set equipped with a single binary operation satisfying closure, associativity, the existence of an identity element, and the existence of inverses. When a second operation is introduced and required to distribute over the first, the resulting structure is a ring.
+Os grupos são os objetos mais elementares na hierarquia das estruturas algébricas. Um grupo consiste em um conjunto equipado com uma única operação binária que satisfaz fechamento, associatividade, a existência de um elemento neutro e a existência de inversos. Quando uma segunda operação é introduzida e se exige que ela distribua sobre a primeira, a estrutura resultante é um anel.
 
-Imposing the further condition that every nonzero element be invertible under multiplication then yields a field. The three structures form a chain of increasing rigidity:
+Impor a condição adicional de que todo elemento não nulo seja invertível sob multiplicação produz então um corpo. As três estruturas formam uma cadeia de rigidez crescente:
 
-- A group carries one operation with inverses.
-- A ring carries two operations, with inverses guaranteed only for addition.
-- A field carries two operations, with inverses guaranteed for both addition and all nonzero elements under multiplication.
+- Um grupo carrega uma operação com inversos.
+- Um anel carrega duas operações, com inversos garantidos apenas para a adição.
+- Um corpo carrega duas operações, com inversos garantidos tanto para a adição quanto para todos os elementos não nulos sob multiplicação.
 
-> For example, the integers \(\\mathbb{Z}\) form a ring but not a field. The rational numbers \(\\mathbb{Q}\) form a field. Both extend the group structure by adding a second operation.
+> Por exemplo, os números inteiros \(\\mathbb{Z}\) formam um anel, mas não um corpo. Os números racionais \(\\mathbb{Q}\) formam um corpo. Ambos estendem a estrutura de grupo ao adicionar uma segunda operação.
 
-## Order of an element
+## Ordem de um elemento
 
-The order of an element \(a\) in a group \(G\) is the smallest positive integer \(n\) such that \(a^n = e\), where \(e\) is the identity element and the notation \(a^n\) denotes the product of \(a\) with itself \(n\) times. If no such integer exists, the element is said to have infinite order. The order of \(a\) is denoted \(\mathrm{ord}(a)\).
+A ordem de um elemento \(a\) em um grupo \(G\) é o menor inteiro positivo \(n\) tal que \(a^n = e\), onde \(e\) é o elemento neutro e a notação \(a^n\) denota o produto de \(a\) por si mesmo \(n\) vezes. Se tal inteiro não existe, diz-se que o elemento tem ordem infinita. A ordem de \(a\) é denotada por \(\mathrm{ord}(a)\).
 
-As an example, consider the group \((\mathbb{Z}/6\mathbb{Z}, +)\). The element 2 has order 3, since \(2+2+2 = 6 \equiv 0 \pmod{6}\) and neither 2 nor \(2+2 = 4\) is congruent to 0. The element 1 has order 6, since one must add 1 to itself six times to obtain 0. In the group \((\mathbb{Z}, +)\) every nonzero element has infinite order, because no finite sum of a fixed nonzero integer can equal 0.
+Como exemplo, considere o grupo \((\mathbb{Z}/6\mathbb{Z}, +)\). O elemento 2 tem ordem 3, pois \(2+2+2 = 6 \equiv 0 \pmod{6}\) e nem 2 nem \(2+2 = 4\) é congruente a 0. O elemento 1 tem ordem 6, pois é preciso somar 1 a si mesmo seis vezes para obter 0. No grupo \((\mathbb{Z}, +)\) todo elemento não nulo tem ordem infinita, porque nenhuma soma finita de um inteiro não nulo fixo pode ser igual a 0.
 
-> The modulo operator \(a \bmod n\) returns the remainder of the division of \(a\) by \(n\). For example, \(7 \bmod 5 = 2\) since \(7 = 1 \cdot 5 + 2\).
+> O operador módulo \(a \bmod n\) retorna o resto da divisão de \(a\) por \(n\). Por exemplo, \(7 \bmod 5 = 2\), pois \(7 = 1 \cdot 5 + 2\).
 
-## Examples
+## Exemplos
 
-The set \(\mathbb{Z}\) equipped with ordinary addition forms an abelian group. The identity element is 0, and the inverse of an integer \(n\) is \(-n\). This is an infinite group and arguably the most natural example of a group in elementary mathematics.
+O conjunto \(\mathbb{Z}\) equipado com a adição usual forma um grupo abeliano. O elemento neutro é 0, e o inverso de um inteiro \(n\) é \(-n\). Este é um grupo infinito e indiscutivelmente o exemplo mais natural de grupo na matemática elementar.
 
-Let \(n\) be a positive integer. The set \(\mathbb{Z}/n\mathbb{Z} = \{0, 1, \ldots, n-1\}\) equipped with addition modulo \(n\) forms a finite abelian group of order \(n\). For example, in \(\mathbb{Z}/5\mathbb{Z}\) one has \(3+4=2\), since \(7 \equiv 2 \pmod{5}\). The identity element is 0 and the inverse of \(k\) is \(n-k\).
+Seja \(n\) um inteiro positivo. O conjunto \(\mathbb{Z}/n\mathbb{Z} = \{0, 1, \ldots, n-1\}\) equipado com a adição módulo \(n\) forma um grupo abeliano finito de ordem \(n\). Por exemplo, em \(\mathbb{Z}/5\mathbb{Z}\) tem-se \(3+4=2\), pois \(7 \equiv 2 \pmod{5}\). O elemento neutro é 0 e o inverso de \(k\) é \(n-k\).
 
 
-Let \(F\) be a field and let \(n\) be a positive integer. The set of all invertible \(n \times n\) matrices with entries in \(F\), denoted \(\mathrm{GL}(n, F)\), forms a group under matrix multiplication. The identity element is the identity matrix \(I_n\), and the inverse of a matrix \(A\) is its matrix inverse \(A^{-1}\). This group is not abelian for \(n \geq 2\), since matrix multiplication does not commute in general.
+Seja \(F\) um corpo e seja \(n\) um inteiro positivo. O conjunto de todas as matrizes invertíveis \(n \times n\) com entradas em \(F\), denotado \(\mathrm{GL}(n, F)\), forma um grupo sob multiplicação de matrizes. O elemento neutro é a matriz identidade \(I_n\), e o inverso de uma matriz \(A\) é sua matriz inversa \(A^{-1}\). Este grupo não é abeliano para \(n \geq 2\), pois a multiplicação de matrizes não comuta em geral.
 
-Given a set \(\{1, 2, \ldots, n\}\), a permutation is a bijection from this set to itself. The collection of all such permutations forms a group under composition of functions, denoted \(S_n\) and called the symmetric group on \(n\) elements. The identity element is the identity permutation, and the inverse of a permutation \(\sigma\) is the inverse function \(\sigma^{-1}\). The group \(S_n\) has order \(n!\) and is non-abelian for \(n \geq 3\).
+Dado um conjunto \(\{1, 2, \ldots, n\}\), uma permutação é uma bijeção desse conjunto nele mesmo. A coleção de todas essas permutações forma um grupo sob composição de funções, denotado \(S_n\) e chamado de grupo simétrico sobre \(n\) elementos. O elemento neutro é a permutação identidade, e o inverso de uma permutação \(\sigma\) é a função inversa \(\sigma^{-1}\). O grupo \(S_n\) tem ordem \(n!\) e é não abeliano para \(n \geq 3\).
 
-As a concrete illustration, consider \(S_3\), which has order 6. Let \(\sigma\) be the permutation sending \(1 \mapsto 2\), \(2 \mapsto 3\), \(3 \mapsto 1\), and let \(\tau\) be the permutation sending \(1 \mapsto 2\), \(2 \mapsto 1\), \(3 \mapsto 3\).
+Como ilustração concreta, considere \(S_3\), que tem ordem 6. Seja \(\sigma\) a permutação que envia \(1 \mapsto 2\), \(2 \mapsto 3\), \(3 \mapsto 1\), e seja \(\tau\) a permutação que envia \(1 \mapsto 2\), \(2 \mapsto 1\), \(3 \mapsto 3\).
 
 \[
 \sigma = \begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 1 \end{pmatrix} \qquad
 \tau = \begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 3 \end{pmatrix}
 \]
 
-To compute \(\sigma \circ \tau\), one applies \(\tau\) first and then \(\sigma\).
-The element 1 is sent by \(\tau\) to 2, and then \(\sigma\) sends 2
-to 3, so \(1 \mapsto 3\). The element 2 is sent by \(\tau\) to 1,
-and then \(\sigma\) sends 1 to 2, so \(2 \mapsto 2\). Finally, 3
-is fixed by \(\tau\), and \(\sigma\) sends 3 to 1, so \(3 \mapsto 1\).
-Thus
+Para calcular \(\sigma \circ \tau\), aplica-se \(\tau\) primeiro e depois \(\sigma\).
+O elemento 1 é enviado por \(\tau\) a 2, e então \(\sigma\) envia 2
+a 3, logo \(1 \mapsto 3\). O elemento 2 é enviado por \(\tau\) a 1,
+e então \(\sigma\) envia 1 a 2, logo \(2 \mapsto 2\). Por fim, 3
+é fixado por \(\tau\), e \(\sigma\) envia 3 a 1, logo \(3 \mapsto 1\).
+Assim
 
 \[
 \sigma \circ \tau = \begin{pmatrix} 1 & 2 & 3 \\\\ 3 & 2 & 1 \end{pmatrix}
 \]
 
-An analogous computation yields
+Um cálculo análogo fornece
 
 \[
 \tau \circ \sigma = \begin{pmatrix} 1 & 2 & 3 \\\\ 1 & 3 & 2 \end{pmatrix}
 \]
 
-Since \(\sigma \circ \tau \neq \tau \circ \sigma\), the group \(S_3\) is indeed non-abelian.
+Como \(\sigma \circ \tau \neq \tau \circ \sigma\), o grupo \(S_3\) é de fato não abeliano.
 
-## When the axioms fail
+## Quando os axiomas falham
 
-A good way to appreciate the group axioms is to look at pairs consisting of a set and an operation that almost form a group, but fail on one specific point. Each failure isolates a different axiom and shows why the definition is cut exactly as it is.
+Uma boa maneira de apreciar os axiomas de grupo é olhar para pares formados por um conjunto e uma operação que quase formam um grupo, mas falham em um ponto específico. Cada falha isola um axioma diferente e mostra por que a definição é recortada exatamente como é.
 
-Consider the natural numbers including zero, \(\mathbb{N}_0 = \{0, 1, 2, \ldots\}\), equipped with ordinary addition. The operation is closed and associative, and 0 acts as an identity element. The axiom that fails is the existence of inverses. In fact given any positive integer \(n\), there is no element in \(\mathbb{N}_0\) that added to \(n\) returns 0, because the candidate \(-n\) lies outside the set. The structure \((\mathbb{N}_0, +)\) is therefore not a group, but only a monoid.
+Considere os números naturais incluindo o zero, \(\mathbb{N}_0 = \{0, 1, 2, \ldots\}\), equipados com a adição usual. A operação é fechada e associativa, e 0 atua como elemento neutro. O axioma que falha é a existência de inversos. De fato, dado qualquer inteiro positivo \(n\), não existe elemento em \(\mathbb{N}_0\) que somado a \(n\) retorne 0, porque o candidato \(-n\) está fora do conjunto. A estrutura \((\mathbb{N}_0, +)\) portanto não é um grupo, mas apenas um monóide.
 
 
-The integers with multiplication, \((\mathbb{Z}, \cdot)\), are another example. Closure, associativity, and the identity 1 are all in place, yet the vast majority of integers lack a multiplicative inverse inside \(\mathbb{Z}\). The only elements that admit an inverse are 1 and \(-1\), since for any other integer \(n\) the reciprocal \(1/n\) is not an integer. Dropping all non-invertible elements would leave only the two-element set \(\{1, -1\}\), which is a group under multiplication but a much smaller object than the integers.
+Os inteiros com multiplicação, \((\mathbb{Z}, \cdot)\), são outro exemplo. Fechamento, associatividade e o elemento neutro 1 estão todos presentes, mas a grande maioria dos inteiros não possui inverso multiplicativo dentro de \(\mathbb{Z}\). Os únicos elementos que admitem inverso são 1 e \(-1\), pois para qualquer outro inteiro \(n\) o recíproco \(1/n\) não é um inteiro. Descartar todos os elementos não invertíveis deixaria apenas o conjunto de dois elementos \(\{1, -1\}\), que é um grupo sob multiplicação, mas um objeto muito menor do que os inteiros.
 
-The real numbers with multiplication, \((\mathbb{R}, \cdot)\), come even closer to being a group. Every real number different from zero has a multiplicative inverse, namely its reciprocal. The obstacle is a single element: zero has no multiplicative inverse, and its presence in the set is enough to disqualify the whole structure. The fix is to remove it. The set of nonzero reals \(\mathbb{R}\setminus\{0\}\) equipped with ordinary multiplication does form an abelian group, with identity 1 and inverse \(a^{-1} = 1/a\) for every \(a \neq 0\).
+Os números reais com multiplicação, \((\mathbb{R}, \cdot)\), chegam ainda mais perto de ser um grupo. Todo número real diferente de zero tem um inverso multiplicativo, a saber, seu recíproco. O obstáculo é um único elemento: o zero não tem inverso multiplicativo, e sua presença no conjunto é suficiente para desqualificar toda a estrutura. A correção é removê-lo. O conjunto dos reais não nulos \(\mathbb{R}\setminus\{0\}\) equipado com a multiplicação usual de fato forma um grupo abeliano, com elemento neutro 1 e inverso \(a^{-1} = 1/a\) para todo \(a \neq 0\).
 
-> These three cases each fail a different axiom. Iinverses for \((\mathbb{N}\_0, +)\), inverses for all but two elements in \((\mathbb{Z}, \cdot)\), and the existence of an inverse for the single element 0 in \((\mathbb{R}, \cdot)\). The last case illustrates a recurring pattern in algebra, where removing a problematic element produces a legitimate group.
+> Esses três casos falham cada um em um axioma diferente. Inversos para \((\mathbb{N}\_0, +)\), inversos para todos, exceto dois elementos, em \((\mathbb{Z}, \cdot)\), e a existência de inverso para o único elemento 0 em \((\mathbb{R}, \cdot)\). O último caso ilustra um padrão recorrente em álgebra, em que remover um elemento problemático produz um grupo legítimo.
 
-## Cyclic groups
+## Grupos cíclicos
 
-A group \(G\) is called cyclic if there exists an element \(g \in G\) such that every element of \(G\) can be written as a power of \(g\), that is:
+Um grupo \(G\) é chamado cíclico se existe um elemento \(g \in G\) tal que todo elemento de \(G\) pode ser escrito como uma potência de \(g\), isto é:
 
 \[G = \{g^n : n \in \mathbb{Z}\}\]
 
-Such an element \(g\) is called a generator of \(G\). Every cyclic group is isomorphic either to \(\mathbb{Z}\) if it is infinite, or to \(\mathbb{Z}/n\mathbb{Z}\) for some positive integer \(n\) if it is finite.
+Tal elemento \(g\) é chamado de gerador de \(G\). Todo grupo cíclico é isomorfo ou a \(\mathbb{Z}\), se for infinito, ou a \(\mathbb{Z}/n\mathbb{Z}\) para algum inteiro positivo \(n\), se for finito.
 
-The group \((\mathbb{Z}/6\mathbb{Z}, +)\) is cyclic with generator 1, since every element \(0, 1, 2, 3, 4, 5\) can be obtained as a multiple of 1. The element 5 is also a generator, as repeated addition of 5 modulo 6 produces all six residues. The element 2, however, is not a generator, since the multiples of 2 modulo 6 are only \(\{0, 2, 4\}\), which form a proper subgroup of \(\mathbb{Z}/6\mathbb{Z}\).
+O grupo \((\mathbb{Z}/6\mathbb{Z}, +)\) é cíclico com gerador 1, pois todo elemento \(0, 1, 2, 3, 4, 5\) pode ser obtido como um múltiplo de 1. O elemento 5 também é um gerador, pois a adição repetida de 5 módulo 6 produz todos os seis resíduos. O elemento 2, no entanto, não é um gerador, pois os múltiplos de 2 módulo 6 são apenas \(\{0, 2, 4\}\), que formam um subgrupo próprio de \(\mathbb{Z}/6\mathbb{Z}\).
 
-## Subgroups
+## Subgrupos
 
-A subset \(H\) of a group \(G\) is called a subgroup if \(H\) is itself a group under the operation inherited from \(G\). Rather than verifying all four group axioms separately, one may use the following criterion: a nonempty subset \(H \subseteq G\) is a subgroup of \(G\) if and only if for all \(a, b \in H\) the element \(a \cdot b^{-1}\) belongs to \(H\). This condition encodes closure under the operation and under taking inverses, and the presence of the identity follows from setting \(a = b\). One writes \(H \leq G\) to indicate that \(H\) is a subgroup of \(G\).
+Um subconjunto \(H\) de um grupo \(G\) é chamado de subgrupo se \(H\) é ele mesmo um grupo sob a operação herdada de \(G\). Em vez de verificar todos os quatro axiomas de grupo separadamente, pode-se usar o seguinte critério: um subconjunto não vazio \(H \subseteq G\) é um subgrupo de \(G\) se e somente se para todos \(a, b \in H\) o elemento \(a \cdot b^{-1}\) pertence a \(H\). Essa condição codifica o fechamento sob a operação e sob a tomada de inversos, e a presença do elemento neutro decorre de tomar \(a = b\). Escreve-se \(H \leq G\) para indicar que \(H\) é um subgrupo de \(G\).
 
-Every group \(G\) has at least two subgroups: the trivial subgroup \(\{e\}\) and \(G\) itself. Any subgroup other than \(G\) is called a proper subgroup.
+Todo grupo \(G\) tem pelo menos dois subgrupos: o subgrupo trivial \(\{e\}\) e o próprio \(G\). Qualquer subgrupo diferente de \(G\) é chamado de subgrupo próprio.
 
-As an example, consider the set of even integers \(2\mathbb{Z} = \{\ldots, -4, -2, 0, 2, 4, \ldots\}\) as a subset of \((\mathbb{Z}, +)\). Taking any two even integers \(a = 2m\) and \(b = 2k\), the inverse of \(b\) in \(\mathbb{Z}\) is \(-b = -2k\), so \(a+(-b) = 2(m-k)\), which is again even. The subgroup criterion is therefore satisfied, and \(2\mathbb{Z}\) is a subgroup of \(\mathbb{Z}\).
+Como exemplo, considere o conjunto dos inteiros pares \(2\mathbb{Z} = \{\ldots, -4, -2, 0, 2, 4, \ldots\}\) como subconjunto de \((\mathbb{Z}, +)\). Tomando quaisquer dois inteiros pares \(a = 2m\) e \(b = 2k\), o inverso de \(b\) em \(\mathbb{Z}\) é \(-b = -2k\), logo \(a+(-b) = 2(m-k)\), que é novamente par. O critério de subgrupo é, portanto, satisfeito, e \(2\mathbb{Z}\) é um subgrupo de \(\mathbb{Z}\).
 
-## Group homomorphisms and isomorphisms
+## Homomorfismos e isomorfismos de grupos
 
-A group homomorphism is a function between two groups that preserves the group structure. Given two groups \((G, \cdot)\) and \((H, \star)\), a function \(\varphi : G \to H\) is a homomorphism if for all \(a, b \in G\) holds:
+Um homomorfismo de grupos é uma função entre dois grupos que preserva a estrutura de grupo. Dados dois grupos \((G, \cdot)\) e \((H, \star)\), uma função \(\varphi : G \to H\) é um homomorfismo se para todos \(a, b \in G\) vale:
 
 \[
 \varphi(a \cdot b) = \varphi(a) \star \varphi(b)
 \]
 
-This condition requires that applying \(\varphi\) after performing the operation in \(G\) yields the same result as first applying \(\varphi\) to each element and then performing the operation in \(H\). Several basic properties follow from this definition. A homomorphism \(\varphi : G \to H\) necessarily maps the identity of \(G\) to the identity of \(H\), and satisfies \(\varphi(a^{-1}) = \varphi(a)^{-1}\) for all \(a \in G.\) Two particularly important subsets associated with a homomorphism \(\varphi : G \to H\) are the kernel and the image. The kernel is defined as:
+Essa condição exige que aplicar \(\varphi\) após realizar a operação em \(G\) produza o mesmo resultado que aplicar \(\varphi\) primeiro a cada elemento e depois realizar a operação em \(H\). Várias propriedades básicas decorrem dessa definição. Um homomorfismo \(\varphi : G \to H\) necessariamente leva o elemento neutro de \(G\) ao elemento neutro de \(H\), e satisfaz \(\varphi(a^{-1}) = \varphi(a)^{-1}\) para todo \(a \in G.\) Dois subconjuntos particularmente importantes associados a um homomorfismo \(\varphi : G \to H\) são o núcleo e a imagem. O núcleo é definido como:
 
 \[
 \ker(\varphi) = \{a \in G : \varphi(a) = e_H\}
 \]
 
-In this case \(e_H\) denotes the identity of \(H\), and the image is defined as:
+Neste caso \(e_H\) denota o elemento neutro de \(H\), e a imagem é definida como:
 
 \[
 \mathrm{im}(\varphi) = \{\varphi(a) : a \in G\}
 \]
 
-The kernel is always a subgroup of \(G\), and the image is always a subgroup of \(H\). Moreover, a homomorphism is injective if and only if its kernel contains only the identity element of \(G.\)
+O núcleo é sempre um subgrupo de \(G\), e a imagem é sempre um subgrupo de \(H\). Além disso, um homomorfismo é injetor se e somente se seu núcleo contém apenas o elemento neutro de \(G.\)
 
 
-A homomorphism \(\varphi : G \to H\) that is injective and surjective is called an isomorphism. When an isomorphism exists between \(G\) and \(H\), the two groups are said to be isomorphic, written \(G \cong H\). Isomorphic groups are structurally identical. They differ only in the names of their elements and their operation, not in any property that is intrinsic to their group structure. As an example, consider the group \((\mathbb{Z}/2\mathbb{Z}, +)\) and the group \((\{1,-1\}, \times)\) under ordinary multiplication. Define \(\varphi : \mathbb{Z}/2\mathbb{Z} \to \{1,-1\}\) by setting \(\varphi(0) = 1\) and \(\varphi(1) = -1\). Since:
+Um homomorfismo \(\varphi : G \to H\) que é injetor e sobrejetor é chamado de isomorfismo. Quando existe um isomorfismo entre \(G\) e \(H\), diz-se que os dois grupos são isomorfos, escrito \(G \cong H\). Grupos isomorfos são estruturalmente idênticos. Eles diferem apenas nos nomes de seus elementos e de sua operação, não em qualquer propriedade intrínseca à sua estrutura de grupo. Como exemplo, considere o grupo \((\mathbb{Z}/2\mathbb{Z}, +)\) e o grupo \((\{1,-1\}, \times)\) sob multiplicação usual. Defina \(\varphi : \mathbb{Z}/2\mathbb{Z} \to \{1,-1\}\) pondo \(\varphi(0) = 1\) e \(\varphi(1) = -1\). Como:
 
 \[
 \begin{align}
@@ -146,4 +146,4 @@ A homomorphism \(\varphi : G \to H\) that is injective and surjective is called 
 \end{align}
 \]
 
-the function \(\varphi\) preserves the group operation. As it is also bijective, it is an isomorphism, and therefore \(\mathbb{Z}/2\mathbb{Z} \cong \\{1,-1\\}\).
+a função \(\varphi\) preserva a operação de grupo. Como também é bijetora, é um isomorfismo, e portanto \(\mathbb{Z}/2\mathbb{Z} \cong \\{1,-1\\}\).

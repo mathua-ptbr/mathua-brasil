@@ -1,29 +1,29 @@
 [
   {
-    "label": "The identity",
-    "section": "The identity",
+    "label": "A identidade",
+    "section": "A identidade",
     "subgoals": [
-      "Raise the adjacency matrix",
-      "Take the trace",
-      "Sum the eigenvalue powers"
+      "Elevar a matriz de adjacência",
+      "Calcular o traço",
+      "Somar as potências dos autovalores"
     ]
   },
   {
-    "label": "Small lengths",
-    "section": "Small lengths",
+    "label": "Comprimentos pequenos",
+    "section": "Comprimentos pequenos",
     "subgoals": [
-      "Count length-two closed walks",
-      "Count length-three closed walks",
-      "Relate to triangles"
+      "Contar passeios fechados de comprimento dois",
+      "Contar passeios fechados de comprimento três",
+      "Relacionar com triângulos"
     ]
   },
   {
-    "label": "Open walks",
-    "section": "Open walks",
+    "label": "Passeios abertos",
+    "section": "Caminhadas abertas",
     "subgoals": [
-      "Read a matrix entry",
-      "Count one-step walks",
-      "Count two-step walks"
+      "Ler uma entrada da matriz",
+      "Contar passeios de um passo",
+      "Contar passeios de dois passos"
     ]
   }
 ]

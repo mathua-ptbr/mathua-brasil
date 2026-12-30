@@ -1,17 +1,17 @@
-# Euler Characteristic
+# Característica de Euler
 
-**Euler characteristic:** For a finite cell complex, $\chi = V - E + F$, and more generally the alternating sum of the number of cells in each dimension. For a closed orientable surface, $\chi = 2 - 2g$, where $g$ is the genus.
+**Característica de Euler:** Para um complexo celular finito, $\chi = V - E + F$, e, mais geralmente, a soma alternada do número de células em cada dimensão. Para uma superfície fechada orientável, $\chi = 2 - 2g$, em que $g$ é o gênero.
 
-## Vertices minus edges plus faces
+## Vértices menos arestas mais faces
 
-The alternating sum is unchanged by subdividing a cell complex: adding a vertex to an edge adds one vertex and one edge, and adding an edge across a face adds one edge and one face. That invariance is why $\chi$ can be computed from any convenient triangulation.
+A soma alternada não se altera ao subdividir um complexo celular: acrescentar um vértice a uma aresta acrescenta um vértice e uma aresta, e acrescentar uma aresta sobre uma face acrescenta uma aresta e uma face. Essa invariância é o motivo pelo qual $\chi$ pode ser calculado a partir de qualquer triangulação conveniente.
 
-## Worked: the tetrahedron and the torus
+## Resolvido: o tetraedro e o toro
 
-1. A tetrahedron has $V = 4$, $E = 6$ and $F = 4$, so $\chi = 4 - 6 + 4 = 2$.
-2. A triangulated torus has $V = 9$, $E = 27$ and $F = 18$, so $\chi = 9 - 27 + 18 = 0$.
-3. A triangulated projective plane has $V = 6$, $E = 15$ and $F = 10$, so $\chi = 1$.
+1. Um tetraedro tem $V = 4$, $E = 6$ e $F = 4$, logo $\chi = 4 - 6 + 4 = 2$.
+2. Um toro triangulado tem $V = 9$, $E = 27$ e $F = 18$, logo $\chi = 9 - 27 + 18 = 0$.
+3. Um plano projetivo triangulado tem $V = 6$, $E = 15$ e $F = 10$, logo $\chi = 1$.
 
-## Why it is a topological invariant
+## Por que é um invariante topológico
 
-The Euler characteristic is the alternating sum of the Betti numbers, $\chi = b_0 - b_1 + b_2 - \cdots$, and Betti numbers are unchanged by homeomorphism. It therefore detects some differences: a sphere has $\chi = 2$, a torus has $\chi = 0$, and no amount of bending turns one into the other. It is not a complete invariant: the torus and the Klein bottle both have $\chi = 0$ but are not homeomorphic.
+A característica de Euler é a soma alternada dos números de Betti, $\chi = b_0 - b_1 + b_2 - \cdots$, e os números de Betti não se alteram por homeomorfismo. Ela, portanto, detecta algumas diferenças: uma esfera tem $\chi = 2$, um toro tem $\chi = 0$, e nenhuma quantidade de dobramento transforma um no outro. Não é um invariante completo: o toro e a garrafa de Klein têm ambos $\chi = 0$, mas não são homeomorfos.

@@ -1,21 +1,21 @@
-# Causal graphs
+# Grafos causais
 
-A causal graph encodes which variables directly influence which others. Its edges are directed, and its paths carry the assumptions that make adjustment possible.
+Um grafo causal codifica quais variáveis influenciam diretamente quais outras. Suas arestas são direcionadas, e seus caminhos carregam as suposições que tornam possível o ajuste.
 
-## The structure
+## A estrutura
 
-A graph on \(n\) nodes has at most \(n(n-1)\) directed edges. A causal graph must be acyclic.
+Um grafo com \(n\) nós tem no máximo \(n(n-1)\) arestas direcionadas. Um grafo causal deve ser acíclico.
 
-## Paths
+## Caminhos
 
-A directed path follows the arrows, and a backdoor path does not. Separating the two kinds is the first step of every adjustment argument.
+Um caminho direcionado segue as setas, e um caminho de porta dos fundos não. Separar os dois tipos é o primeiro passo de todo argumento de ajuste.
 
-## d-separation
+## d-separação
 
-Two sets are d-separated when every path between them is blocked. Conditioning on a collider blocks a path rather than opening one.
+Dois conjuntos são d-separados quando todo caminho entre eles está bloqueado. Condicionar a um colisor bloqueia um caminho em vez de abri-lo.
 
-To check your understanding, count the nodes, follow the arrows and block a path.
+Para verificar seu entendimento, conte os nós, siga as setas e bloqueie um caminho.
 
-The graph is the assumption, and every later claim is relative to it.
+O grafo é a suposição, e toda afirmação posterior é relativa a ele.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

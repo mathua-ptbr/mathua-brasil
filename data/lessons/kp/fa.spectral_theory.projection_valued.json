@@ -1,29 +1,29 @@
 [
   {
-    "label": "Projection-valued measures and additivity",
-    "section": "Projection-valued measures and additivity",
+    "label": "Medidas com valores em projeções e aditividade",
+    "section": "Medidas a valores de projeção e aditividade",
     "subgoals": [
-      "Define a projection-valued measure with orthogonal projections and strong additivity",
-      "Prove disjoint projections are orthogonal",
-      "Compute the rank of a union of disjoint spectral projections"
+      "Definir uma medida com valores em projeções usando projeções ortogonais e aditividade forte",
+      "Provar que projeções disjuntas são ortogonais",
+      "Calcular o posto de uma união de projeções espectrais disjuntas"
     ]
   },
   {
-    "label": "Complement and orthogonal decomposition",
-    "section": "Complement and orthogonal decomposition",
+    "label": "Complemento e decomposição ortogonal",
+    "section": "Complemento e decomposição ortogonal",
     "subgoals": [
-      "Use E(X minus B)=I-E(B) to compute complement ranks",
-      "Explain why spectral projections of distinct eigenvalues are orthogonal",
-      "Connect the complement projection with the identity decomposition"
+      "Usar E(X menos B)=I-E(B) para calcular postos de complementos",
+      "Explicar por que as projeções espectrais de autovalores distintos são ortogonais",
+      "Conectar a projeção complementar com a decomposição da identidade"
     ]
   },
   {
-    "label": "Inclusion-exclusion for ranks and intersections",
-    "section": "Inclusion-exclusion for ranks and intersections",
+    "label": "Inclusão-exclusão para postos e interseções",
+    "section": "Inclusão-exclusão para postos e interseções",
     "subgoals": [
-      "Prove the inclusion-exclusion rank formula for overlapping Borel sets",
-      "Check the constraints c<=min(a,b) and a+b-c<=n",
-      "Construct a counterexample to an arbitrary projection assignment"
+      "Provar a fórmula de inclusão-exclusão para postos de conjuntos de Borel que se sobrepõem",
+      "Verificar as restrições c<=min(a,b) e a+b-c<=n",
+      "Construir um contraexemplo para uma atribuição arbitrária de projeções"
     ]
   }
 ]

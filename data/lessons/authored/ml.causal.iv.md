@@ -1,21 +1,21 @@
-# Instrumental variables
+# Variáveis instrumentais
 
-An instrument affects the treatment but reaches the outcome only through it. Under that exclusion restriction the instrument identifies a causal effect despite unmeasured confounding.
+Um instrumento afeta o tratamento, mas alcança o desfecho apenas por meio dele. Sob essa restrição de exclusão, o instrumento identifica um efeito causal apesar da confusão não medida.
 
-## The three conditions
+## As três condições
 
-Relevance, exclusion and independence must all hold. Relevance is testable, and the other two are assumptions.
+Relevância, exclusão e independência devem todas valer. A relevância é testável, e as outras duas são suposições.
 
-## Two-stage least squares
+## Mínimos quadrados em dois estágios
 
-The first stage predicts the treatment from the instrument. The second stage regresses the outcome on the predicted treatment.
+O primeiro estágio prevê o tratamento a partir do instrumento. O segundo estágio regride o desfecho sobre o tratamento previsto.
 
-## Weak instruments
+## Instrumentos fracos
 
-A weak first stage inflates the variance of the estimate. The first-stage F statistic is the usual diagnostic.
+Um primeiro estágio fraco infla a variância da estimativa. A estatística F do primeiro estágio é o diagnóstico usual.
 
-To check your understanding, test relevance, predict the treatment and read the F statistic.
+Para verificar sua compreensão, teste a relevância, preveja o tratamento e leia a estatística F.
 
-An instrument is a source of variation that is as good as random.
+Um instrumento é uma fonte de variação que é tão boa quanto aleatória.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

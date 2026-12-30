@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test a proposed size",
-    "section": "Testing a step size",
+    "label": "Testar um tamanho de passo proposto",
+    "section": "Testando um tamanho de passo",
     "subgoals": [
-      "compare with the stability bound",
-      "relate the bound to the curvature",
-      "predict oscillation above it"
+      "comparar com o limite de estabilidade",
+      "relacionar o limite com a curvatura",
+      "prever oscilação acima dele"
     ]
   },
   {
-    "label": "Count iterations",
-    "section": "Counting iterations",
+    "label": "Contar iterações",
+    "section": "Contando iterações",
     "subgoals": [
-      "compute the contraction factor",
-      "take logarithms of the tolerance",
-      "relate slow progress to conditioning"
+      "calcular o fator de contração",
+      "tomar logaritmos da tolerância",
+      "relacionar o progresso lento ao condicionamento"
     ]
   },
   {
-    "label": "Choose a stable step",
-    "section": "Choosing a stable step",
+    "label": "Escolher um passo estável",
+    "section": "Escolhendo um passo estável",
     "subgoals": [
-      "use a curvature bound when known",
-      "backtrack until decrease",
-      "explain what each strategy assumes"
+      "usar um limite de curvatura quando conhecido",
+      "retroceder até haver decréscimo",
+      "explicar o que cada estratégia pressupõe"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# The Weierstrass M-test
+# O teste M de Weierstrass
 
-## Majorants for function series
+## Majorantes para séries de funções
 
-A series of functions converges uniformly when its partial sums converge uniformly. The M-test replaces the functions by nonnegative numbers that bound them: if the absolute value of the n-th function is at most M_n everywhere, and the numerical series with terms M_n converges, then the function series converges uniformly and absolutely.
+Uma série de funções converge uniformemente quando suas somas parciais convergem uniformemente. O teste M substitui as funções por números não negativos que as limitam: se o valor absoluto da n-ésima função é no máximo M_n em todos os pontos, e a série numérica de termos M_n converge, então a série de funções converge uniforme e absolutamente.
 
-The bound must be uniform in the variable. A pointwise bound that changes with x is not enough. The test is a comparison test transplanted to function space, and the convergence of the numerical majorant is what makes the comparison useful.
+A cota deve ser uniforme na variável. Uma cota pontual que muda com x não é suficiente. O teste é um teste de comparação transplantado para o espaço de funções, e a convergência da série numérica majorante é o que torna a comparação útil.
 
-## The M-test
+## O teste M
 
-Apply the Cauchy criterion to the tail of the series. The tail is bounded by the tail of the numerical series, and the numerical tail can be made small independently of the variable. That independence is exactly uniform convergence. No continuity of the individual terms is required for the convergence conclusion.
+Aplique o critério de Cauchy à cauda da série. A cauda é limitada pela cauda da série numérica, e a cauda numérica pode ser tornada pequena independentemente da variável. Essa independência é exatamente a convergência uniforme. Não é exigida a continuidade dos termos individuais para a conclusão de convergência.
 
-If the terms are continuous and the series converges uniformly, the sum is continuous. Integrating a uniformly convergent series term by term is also valid on a bounded interval. Differentiating term by term needs a stronger hypothesis, usually uniform convergence of the differentiated series, so the M-test alone does not justify differentiation.
+Se os termos são contínuos e a série converge uniformemente, a soma é contínua. Integrar uma série uniformemente convergente termo a termo também é válido em um intervalo limitado. Derivar termo a termo exige uma hipótese mais forte, geralmente a convergência uniforme da série das derivadas, de modo que o teste M por si só não justifica a derivação.
 
-## Uniform convergence consequences
+## Consequências da convergência uniforme
 
-Uniform convergence lets limits pass through integrals and through continuous functions. It does not generally let limits pass through derivatives. A standard counterexample is a sequence of smooth functions converging uniformly to a function with a corner, which shows that the derivative of the limit need not be the limit of the derivatives.
+A convergência uniforme permite passar limites por integrais e por funções contínuas. Em geral, ela não permite passar limites por derivadas. Um contraexemplo padrão é uma sequência de funções suaves que converge uniformemente para uma função com um bico, o que mostra que a derivada do limite não precisa ser o limite das derivadas.
 
-The M-test is often used to build continuous functions with unusual properties. A series of sawtooth or trigonometric terms with rapidly decreasing amplitudes converges uniformly, and the resulting function can be continuous while failing to be differentiable anywhere. Such constructions rely on the uniformity that the M-test supplies.
+O teste M é frequentemente usado para construir funções contínuas com propriedades incomuns. Uma série de termos em dente de serra ou trigonométricos com amplitudes que decrescem rapidamente converge uniformemente, e a função resultante pode ser contínua sem ser diferenciável em nenhum ponto. Tais construções dependem da uniformidade que o teste M fornece.

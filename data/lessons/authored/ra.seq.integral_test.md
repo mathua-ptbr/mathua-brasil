@@ -1,17 +1,17 @@
-# The integral test
+# O teste da integral
 
-The integral test compares a series with an improper integral. It applies to positive terms that decrease steadily, and it gives an error bound along with the verdict.
+O teste da integral compara uma série com uma integral imprópria. Ele se aplica a termos positivos que decrescem de forma constante e fornece uma estimativa do erro junto com o veredito.
 
-## Decreasing terms
+## Termos decrescentes
 
-Take \(f\) positive, continuous and decreasing on \([1,\infty)\), with \(a_n = f(n)\). The sum \(\sum a_n\) and the integral \(\int_1^\infty f\) converge or diverge together. For \(f(x) = 1/x^2\) the integral is 1, so \(\sum 1/n^2\) converges.
+Tome \(f\) positiva, contínua e decrescente em \([1,\infty)\), com \(a_n = f(n)\). A soma \(\sum a_n\) e a integral \(\int_1^\infty f\) convergem ou divergem juntas. Para \(f(x) = 1/x^2\) a integral é 1, logo \(\sum 1/n^2\) converge.
 
-## The integral comparison
+## A comparação por integrais
 
-The rectangle over \([n, n+1]\) of height \(f(n)\) covers the graph, and the rectangle of height \(f(n+1)\) sits under it. Summing the inequalities gives \(\int_1^{N+1} f \le \sum_{n=1}^N f(n) \le f(1) + \int_1^N f\). For \(f(x) = 1/x\) the integral is \(\log N\), which grows without bound, so the harmonic series diverges.
+O retângulo sobre \([n, n+1]\) de altura \(f(n)\) cobre o gráfico, e o retângulo de altura \(f(n+1)\) fica sob ele. Somando as desigualdades obtém-se \(\int_1^{N+1} f \le \sum_{n=1}^N f(n) \le f(1) + \int_1^N f\). Para \(f(x) = 1/x\) a integral é \(\log N\), que cresce sem limite, logo a série harmônica diverge.
 
-## Remainder estimates
+## Estimativas do resto
 
-The tail satisfies \(\int_{N+1}^\infty f \le \sum_{n=N+1}^\infty f(n) \le \int_N^\infty f\). For \(\sum 1/n^2\) with \(N = 10\) the tail lies between \(1/11\) and \(1/10\), roughly. The estimate is tight enough for numerical work and it needs no extra hypothesis.
+A cauda satisfaz \(\int_{N+1}^\infty f \le \sum_{n=N+1}^\infty f(n) \le \int_N^\infty f\). Para \(\sum 1/n^2\) com \(N = 10\) a cauda fica entre \(1/11\) e \(1/10\), aproximadamente. A estimativa é precisa o suficiente para trabalhos numéricos e não exige nenhuma hipótese adicional.
 
-The test converts a discrete sum into an area, and the same area measures the error of stopping early.
+O teste converte uma soma discreta em uma área, e essa mesma área mede o erro de parar cedo.

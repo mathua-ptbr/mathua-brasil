@@ -1,29 +1,29 @@
 [
   {
-    "label": "First trial",
-    "section": "The first trial",
+    "label": "Primeira tentativa",
+    "section": "O primeiro teste",
     "subgoals": [
-      "Reuse the previous step",
-      "Fit a quadratic",
-      "Take its minimiser"
+      "Reutilizar o passo anterior",
+      "Ajustar uma quadrática",
+      "Tomar seu minimizador"
     ]
   },
   {
-    "label": "Safeguards",
-    "section": "The safeguards",
+    "label": "Salvaguardas",
+    "section": "As salvaguardas",
     "subgoals": [
-      "Bracket the step",
-      "Switch to a cubic fit",
-      "Reject wild trials"
+      "Delimitar o passo",
+      "Mudar para um ajuste cúbico",
+      "Rejeitar tentativas absurdas"
     ]
   },
   {
-    "label": "Acceptance test",
-    "section": "The acceptance test",
+    "label": "Teste de aceitação",
+    "section": "O teste de aceitação",
     "subgoals": [
-      "Check sufficient decrease",
-      "Check curvature",
-      "Collapse the interval"
+      "Verificar decréscimo suficiente",
+      "Verificar curvatura",
+      "Colapsar o intervalo"
     ]
   }
 ]

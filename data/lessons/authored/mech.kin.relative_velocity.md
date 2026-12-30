@@ -1,51 +1,51 @@
-# Galilean relative velocity and frames
+# Velocidade relativa galileana e referenciais
 
-Motion has no absolute backdrop in Newtonian mechanics: a passenger walking down a train aisle moves slowly relative to the seats, rapidly relative to the station platform and at an oblique angle relative to a passing car. Galilean relativity provides the exact classical transformation connecting position, velocity and acceleration measurements made by observers moving at constant velocity relative to one another. These linear vector rules hold with high precision whenever all speeds are much smaller than the speed of light $c \approx 3 \times 10^8\text{ m/s}$.
+O movimento não tem um pano de fundo absoluto na mecânica newtoniana: um passageiro caminhando pelo corredor de um trem se move lentamente em relação aos assentos, rapidamente em relação à plataforma da estação e em um ângulo oblíquo em relação a um carro que passa. A relatividade galileana fornece a transformação clássica exata que conecta medidas de posição, velocidade e aceleração feitas por observadores que se movem com velocidade constante uns em relação aos outros. Essas regras vetoriais lineares valem com alta precisão sempre que todas as velocidades forem muito menores que a velocidade da luz $c \approx 3 \times 10^8\text{ m/s}$.
 
-## Definition
+## Definição
 
-Let $S$ and $S'$ be two inertial reference frames whose coordinate axes remain parallel and whose origins coincide at $t = 0$. Suppose frame $S'$ moves at constant velocity $\mathbf{V}$ ($\text{m/s}$, dimension $[L][T]^{-1}$) relative to frame $S$. A particle located at $\mathbf{r}(t)$ in $S$ has position $\mathbf{r}'(t)$ in $S'$ at the same universal time $t' = t$ ($\text{s}$). We write $\mathbf{v}_{A/B}$ for the velocity of object $A$ measured in the rest frame of object $B$, satisfying the antisymmetry rule $\mathbf{v}_{B/A} = -\mathbf{v}_{A/B}$.
+Sejam $S$ e $S'$ dois referenciais inerciais cujos eixos coordenados permanecem paralelos e cujas origens coincidem em $t = 0$. Suponha que o referencial $S'$ se move com velocidade constante $\mathbf{V}$ ($\text{m/s}$, dimensão $[L][T]^{-1}$) em relação ao referencial $S$. Uma partícula localizada em $\mathbf{r}(t)$ em $S$ tem posição $\mathbf{r}'(t)$ em $S'$ no mesmo tempo universal $t' = t$ ($\text{s}$). Escrevemos $\mathbf{v}_{A/B}$ para a velocidade do objeto $A$ medida no referencial de repouso do objeto $B$, satisfazendo a regra de antissimetria $\mathbf{v}_{B/A} = -\mathbf{v}_{A/B}$.
 
-## Galilean coordinate and velocity transformations
+## Transformações galileanas de coordenadas e velocidade
 
-Under the Galilean transformation,
+Sob a transformação galileana,
 $$\mathbf{r}'(t) = \mathbf{r}(t) - \mathbf{V}t, \qquad t' = t.$$
-Differentiating with respect to time gives the velocity addition rule:
+Derivando em relação ao tempo, obtém-se a regra de adição de velocidades:
 $$\mathbf{v}' = \mathbf{v} - \mathbf{V} \iff \mathbf{v} = \mathbf{v}' + \mathbf{V}.$$
-Equivalently, in subscript notation for three objects $A$, $B$ and $C$, the chain rule for relative velocity reads $\mathbf{v}_{A/C} = \mathbf{v}_{A/B} + \mathbf{v}_{B/C}$.
+Equivalentemente, na notação com índices para três objetos $A$, $B$ e $C$, a regra da cadeia para a velocidade relativa é $\mathbf{v}_{A/C} = \mathbf{v}_{A/B} + \mathbf{v}_{B/C}$.
 
-## Two-dimensional crossings and vector navigation
+## Travessias bidimensionais e navegação vetorial
 
-When a boat crosses a river or an aircraft flies through a crosswind, the ground velocity is the vector sum of the craft's velocity relative to the medium and the medium's velocity relative to the ground:
-$$\mathbf{v}_{\text{craft/ground}} = \mathbf{v}_{\text{craft/medium}} + \mathbf{v}_{\text{medium/ground}}.$$
-To travel straight across a river of width $W$ with current speed $u$ using a boat of water-speed $v_b > u$, the boat must aim upstream at angle $\sin\phi = u / v_b$, giving crossing speed $\sqrt{v_b^2 - u^2}$.
+Quando um barco atravessa um rio ou uma aeronave voa através de um vento cruzado, a velocidade em relação ao solo é a soma vetorial da velocidade da embarcação em relação ao meio e da velocidade do meio em relação ao solo:
+$$\mathbf{v}_{\text{embarcação/solo}} = \mathbf{v}_{\text{embarcação/meio}} + \mathbf{v}_{\text{meio/solo}}.$$
+Para atravessar em linha reta um rio de largura $W$ com correnteza de velocidade $u$ usando um barco com velocidade na água $v_b > u$, o barco deve apontar rio acima em um ângulo $\sin\phi = u / v_b$, resultando em velocidade de travessia $\sqrt{v_b^2 - u^2}$.
 
-## Invariance of acceleration across inertial frames
+## Invariância da aceleração entre referenciais inerciais
 
-Differentiating $\mathbf{v}' = \mathbf{v} - \mathbf{V}$ once more while $\mathbf{V}$ is constant yields
+Derivando $\mathbf{v}' = \mathbf{v} - \mathbf{V}$ mais uma vez, enquanto $\mathbf{V}$ é constante, obtém-se
 $$\mathbf{a}' = \frac{d\mathbf{v}'}{dt} = \frac{d\mathbf{v}}{dt} - \mathbf{0} = \mathbf{a}.$$
-Because every inertial observer measures the exact same acceleration $\mathbf{a}$ and mass $m$, Newton's second law $\mathbf{F} = m\mathbf{a}$ takes the identical form in all inertial frames.
+Como todo observador inercial mede exatamente a mesma aceleração $\mathbf{a}$ e a mesma massa $m$, a segunda lei de Newton $\mathbf{F} = m\mathbf{a}$ assume a forma idêntica em todos os referenciais inerciais.
 
-## Derivation
+## Dedução
 
-At time $t$, the origin $O'$ of frame $S'$ sits at $\mathbf{R}_{O'/O}(t) = \mathbf{V}t$ relative to origin $O$ of frame $S$. By vector addition of position arrows, $\mathbf{r}(t) = \mathbf{R}_{O'/O}(t) + \mathbf{r}'(t) = \mathbf{V}t + \mathbf{r}'(t)$. Taking the time derivative under the Newtonian assumption $t' = t$ gives $\dot{\mathbf{r}} = \mathbf{V} + \dot{\mathbf{r}}'$. A second time derivative with $\dot{\mathbf{V}} = \mathbf{0}$ produces $\ddot{\mathbf{r}} = \ddot{\mathbf{r}}'$, proving Galilean acceleration invariance.
+No instante $t$, a origem $O'$ do referencial $S'$ está em $\mathbf{R}_{O'/O}(t) = \mathbf{V}t$ em relação à origem $O$ do referencial $S$. Pela adição vetorial das setas de posição, $\mathbf{r}(t) = \mathbf{R}_{O'/O}(t) + \mathbf{r}'(t) = \mathbf{V}t + \mathbf{r}'(t)$. Tomando a derivada em relação ao tempo sob a hipótese newtoniana $t' = t$, obtém-se $\dot{\mathbf{r}} = \mathbf{V} + \dot{\mathbf{r}}'$. Uma segunda derivada em relação ao tempo com $\dot{\mathbf{V}} = \mathbf{0}$ produz $\ddot{\mathbf{r}} = \ddot{\mathbf{r}}'$, provando a invariância galileana da aceleração.
 
-## Worked example
+## Exemplo resolvido
 
-A ferry capable of $v_b = 10\text{ m/s}$ in still water must cross a river of width $W = 240\text{ m}$ flowing east at $u = 6\text{ m/s}$ so that its net path goes straight north to the opposite dock. Find the required northward ground speed and the crossing time.
+Uma balsa capaz de $v_b = 10\text{ m/s}$ em água parada deve atravessar um rio de largura $W = 240\text{ m}$ que flui para o leste a $u = 6\text{ m/s}$, de modo que sua trajetória resultante vá em linha reta para o norte até o cais oposto. Encontre a velocidade resultante em relação ao solo na direção norte e o tempo de travessia.
 
-Let $+x$ point east and $+y$ point north. To cancel the eastward current, set the ferry's water-velocity $x$-component to $v_{bx} = -6\text{ m/s}$. Since $v_{bx}^2 + v_{by}^2 = v_b^2$, the northward component is
+Seja $+x$ apontando para o leste e $+y$ apontando para o norte. Para cancelar a correnteza para o leste, define-se a componente $x$ da velocidade da balsa em relação à água como $v_{bx} = -6\text{ m/s}$. Como $v_{bx}^2 + v_{by}^2 = v_b^2$, a componente para o norte é
 $$v_{by} = \sqrt{v_b^2 - u^2} = \sqrt{10^2 - 6^2} = \sqrt{100 - 36} = \sqrt{64} = 8\text{ m/s}.$$
-The ground velocity is $\mathbf{v}_{\text{ferry/ground}} = (-6 + 6)\hat{\mathbf{i}} + 8\hat{\mathbf{j}} = 8\hat{\mathbf{j}}\text{ m/s}$. Crossing $W = 240\text{ m}$ takes $t = W / v_{by} = 240\text{ m} / (8\text{ m/s}) = 30\text{ s}$. Dimensional check: $\text{m}/(\text{m/s}) = \text{s}$.
+A velocidade em relação ao solo é $\mathbf{v}_{\text{balsa/solo}} = (-6 + 6)\hat{\mathbf{i}} + 8\hat{\mathbf{j}} = 8\hat{\mathbf{j}}\text{ m/s}$. Atravessar $W = 240\text{ m}$ leva $t = W / v_{by} = 240\text{ m} / (8\text{ m/s}) = 30\text{ s}$. Verificação dimensional: $\text{m}/(\text{m/s}) = \text{s}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $\mathbf{V} = \mathbf{0}$, frames $S$ and $S'$ coincide ($\mathbf{v}' = \mathbf{v}$). In the river problem, if $u \to v_b^-$, the northward speed $\sqrt{v_b^2 - u^2} \to 0$ and the crossing time diverges; for $u \ge v_b$ no straight-north crossing is possible. Galilean addition fails at relativistic speeds where $v/c$ is not tiny, because Einstein's velocity addition formula caps all speeds at $c$ and replaces universal time $t' = t$ with the Lorentz transformation.
+Quando $\mathbf{V} = \mathbf{0}$, os referenciais $S$ e $S'$ coincidem ($\mathbf{v}' = \mathbf{v}$). No problema do rio, se $u \to v_b^-$, a velocidade para o norte $\sqrt{v_b^2 - u^2} \to 0$ e o tempo de travessia diverge; para $u \ge v_b$ nenhuma travessia em linha reta para o norte é possível. A adição galileana falha em velocidades relativísticas, onde $v/c$ não é desprezível, porque a fórmula de adição de velocidades de Einstein limita todas as velocidades a $c$ e substitui o tempo universal $t' = t$ pela transformação de Lorentz.
 
-### Common mistake
+### Erro comum
 
-Students often reverse the sign in $\mathbf{v}_{A/B} = \mathbf{v}_A - \mathbf{v}_B$, computing $\mathbf{v}_B - \mathbf{v}_A$ instead. Remember that if you sit in car $B$ moving at $+20\text{ m/s}$ and pass car $A$ moving at $+15\text{ m/s}$, car $A$ appears to move backward relative to you: $v_{A/B} = 15 - 20 = -5\text{ m/s}$.
+Os estudantes frequentemente invertem o sinal em $\mathbf{v}_{A/B} = \mathbf{v}_A - \mathbf{v}_B$, calculando $\mathbf{v}_B - \mathbf{v}_A$ em vez disso. Lembre-se de que, se você está no carro $B$ movendo-se a $+20\text{ m/s}$ e ultrapassa o carro $A$ movendo-se a $+15\text{ m/s}$, o carro $A$ parece se mover para trás em relação a você: $v_{A/B} = 15 - 20 = -5\text{ m/s}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Position, displacement and velocity in mechanics and Vector addition and scalar multiplication. It lays the foundation for Inertia and Newton's first law and Special relativity and Lorentz transformations.
+Esta aula se baseia em Posição, deslocamento e velocidade na mecânica e em Adição vetorial e multiplicação por escalar. Ela estabelece a base para Inércia e a primeira lei de Newton e para Relatividade especial e transformações de Lorentz.

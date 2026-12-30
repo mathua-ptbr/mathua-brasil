@@ -1,21 +1,21 @@
-# Non-dominated sorting
+# Ordenação por não dominância
 
-Non-dominated sorting assigns each point a front number. The first front is the Pareto front, and later fronts are the best of what remains.
+A ordenação por não dominância atribui a cada ponto um número de frente. A primeira frente é a frente de Pareto, e as frentes seguintes são o melhor do que resta.
 
-## Fronts
+## Frentes
 
-Remove the first front and sort the rest again. Repeating the removal partitions every point by how many layers separate it from the front.
+Remova a primeira frente e ordene o restante novamente. Repetir a remoção particiona cada ponto conforme quantas camadas o separam da frente.
 
-## The first front
+## A primeira frente
 
-A point is in the first front when no other point dominates it. Ties are allowed, so the front can hold points that do not dominate each other.
+Um ponto está na primeira frente quando nenhum outro ponto o domina. Empates são permitidos, então a frente pode conter pontos que não dominam uns aos outros.
 
-## Later fronts
+## Frentes posteriores
 
-A point in the second front is dominated only by points in the first. The front number is therefore a measure of how far a point is from optimality.
+Um ponto na segunda frente é dominado apenas por pontos da primeira. O número da frente é, portanto, uma medida de quão longe um ponto está da otimalidade.
 
-To check your understanding, remove a front, identify front one and assign a front number.
+Para verificar seu entendimento, remova uma frente, identifique a frente um e atribua um número de frente.
 
-Sorting into fronts turns a partial order into a ranking that a selection operator can use.
+Ordenar em frentes transforma uma ordem parcial em um ranking que um operador de seleção pode usar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

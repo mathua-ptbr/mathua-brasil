@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: doubling CIFAR-10",
-    "section": "Worked: doubling CIFAR-10",
+    "label": "Resolvido: dobrando o CIFAR-10",
+    "section": "Resolvido: dobrando o CIFAR-10",
     "subgoals": [
-      "Vary crops so pixels never repeat",
-      "Count flipped views per epoch",
-      "Convert variety into generalization"
+      "Variar os recortes para que os pixels nunca se repitam",
+      "Contar as visões espelhadas por época",
+      "Converter a variedade em generalização"
     ]
   },
   {
-    "label": "Worked: one mixup pair",
-    "section": "Worked: one mixup pair",
+    "label": "Resolvido: um par de mixup",
+    "section": "Resolvido: um par de mixup",
     "subgoals": [
-      "Blend the two inputs by lambda",
-      "Blend the labels identically",
-      "Train on the soft in-between target"
+      "Misturar as duas entradas por lambda",
+      "Misturar os rótulos de forma idêntica",
+      "Treinar sobre o alvo intermediário suave"
     ]
   },
   {
-    "label": "When augmentation breaks labels",
-    "section": "When augmentation breaks labels",
+    "label": "Quando o aumento de dados quebra os rótulos",
+    "section": "Quando o aumento quebra os rótulos",
     "subgoals": [
-      "Check the transform preserves meaning",
-      "Reject label-breaking rotations",
-      "Augment only within task invariance"
+      "Verificar se a transformação preserva o significado",
+      "Rejeitar rotações que quebram os rótulos",
+      "Aumentar apenas dentro da invariância da tarefa"
     ]
   }
 ]

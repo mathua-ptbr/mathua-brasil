@@ -1,29 +1,29 @@
 [
   {
-    "label": "Backward induction at terminal decision nodes",
-    "section": "Backward induction at terminal decision nodes",
+    "label": "Indução retroativa em nós de decisão terminais",
+    "section": "Indução retroativa em nós de decisão terminais",
     "subgoals": [
-      "Select the maximizing continuation at a last-stage node",
-      "Replace a terminal decision node by its value",
-      "Explain why a last mover never chooses a lower payoff voluntarily"
+      "Selecionar a continuação maximizadora em um nó de última etapa",
+      "Substituir um nó de decisão terminal pelo seu valor",
+      "Explicar por que o último a jogar nunca escolhe voluntariamente um pagamento menor"
     ]
   },
   {
-    "label": "Rollback across stages",
-    "section": "Rollback across stages",
+    "label": "Retropropagação entre etapas",
+    "section": "Retrocesso ao longo dos estágios",
     "subgoals": [
-      "Solve a two-stage game by backward induction",
-      "Distinguish maximizing and minimizing nodes in zero-sum play",
-      "Compute the resulting equilibrium path and payoff"
+      "Resolver um jogo de duas etapas por indução retroativa",
+      "Distinguir nós maximizadores e minimizadores em jogo de soma zero",
+      "Calcular o caminho de equilíbrio resultante e o pagamento"
     ]
   },
   {
-    "label": "Take-away games and winning positions",
-    "section": "Take-away games and winning positions",
+    "label": "Jogos de retirada e posições vencedoras",
+    "section": "Jogos de retirada e posições vencedoras",
     "subgoals": [
-      "Characterize losing positions in a subtraction game",
-      "Apply backward induction to compute a winning first move",
-      "Verify a winning move by checking the opponent's replies"
+      "Caracterizar posições perdedoras em um jogo de subtração",
+      "Aplicar indução retroativa para calcular um primeiro movimento vencedor",
+      "Verificar um movimento vencedor checando as respostas do oponente"
     ]
   }
 ]

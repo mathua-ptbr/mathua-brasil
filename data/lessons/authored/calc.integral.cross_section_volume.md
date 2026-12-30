@@ -1,23 +1,23 @@
-# Volumes from known cross-sections
+# Volumes a partir de seções transversais conhecidas
 
-## Slicing the solid
+## Fatiando o sólido
 
-When every cross-section perpendicular to an axis is known, the volume is the integral of that area along the axis:
+Quando toda seção transversal perpendicular a um eixo é conhecida, o volume é a integral dessa área ao longo do eixo:
 
 \[
 V = \int_a^b A(x)\,dx.
 \]
 
-A solid whose sections are squares of side \(x\) has sections of area \(x^2\), so its volume over an interval starting at zero is a third of the cube of the endpoint.
+Um sólido cujas seções são quadrados de lado \(x\) tem seções de área \(x^2\), então seu volume em um intervalo começando em zero é um terço do cubo do ponto final.
 
-## The integral of the area
+## A integral da área
 
-The formula is the same reasoning as for a solid of revolution, with the area supplied directly instead of being computed from a radius. Solids of revolution are the special case where every section is a disc, and the cross-section method is the general one.
+A fórmula segue o mesmo raciocínio do sólido de revolução, com a área fornecida diretamente em vez de ser calculada a partir de um raio. Sólidos de revolução são o caso particular em que toda seção é um disco, e o método das seções transversais é o geral.
 
-The step worth slowing down for is expressing the cross-section's area in terms of the axis variable: the side or radius usually comes from a curve the problem gives, and it is a function of \(x\) rather than a constant.
+O passo que merece mais atenção é expressar a área da seção transversal em termos da variável do eixo: o lado ou o raio geralmente vem de uma curva dada pelo problema, e é uma função de \(x\) em vez de uma constante.
 
-## Choosing the axis
+## Escolhendo o eixo
 
-The sections decide which variable integrates. Slicing perpendicular to the \(x\)-axis integrates in \(x\), and a solid better described by horizontal slices integrates in \(y\). Both give the same volume, but one is usually far easier.
+As seções decidem qual variável integra. Fatiar perpendicularmente ao eixo \(x\) integra em \(x\), e um sólido melhor descrito por fatias horizontais integra em \(y\). Ambos dão o mesmo volume, mas um costuma ser bem mais fácil.
 
-For a solid with known sections the choice is not free, though: the sections are given at a particular orientation, and the integral must run along the direction they are stacked in.
+Para um sólido com seções conhecidas, porém, a escolha não é livre: as seções são dadas em uma orientação específica, e a integral deve correr ao longo da direção em que elas estão empilhadas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sensitivity of the answer",
-    "section": "Sensitivity of the answer",
+    "label": "Sensibilidade da resposta",
+    "section": "Sensibilidade da resposta",
     "subgoals": [
-      "Perturb the data relatively",
-      "Measure the relative change in the answer",
-      "Form their ratio as the condition number"
+      "Perturbar os dados relativamente",
+      "Medir a variação relativa na resposta",
+      "Formar a razão entre elas como o número de condição"
     ]
   },
   {
-    "label": "Worked: raising to a power",
-    "section": "Worked: raising to a power",
+    "label": "Resolvido: elevar a uma potência",
+    "section": "Resolvido: elevar a uma potência",
     "subgoals": [
-      "Differentiate the power",
-      "Form x times the derivative over the function",
-      "Read the exponent as the condition number"
+      "Derivar a potência",
+      "Formar x vezes a derivada sobre a função",
+      "Ler o expoente como o número de condição"
     ]
   },
   {
-    "label": "Conditioning is not stability",
-    "section": "Conditioning is not stability",
+    "label": "Condicionamento não é estabilidade",
+    "section": "Condicionamento não é estabilidade",
     "subgoals": [
-      "Distinguish the problem's sensitivity from the method's error",
-      "Multiply them for the total error",
-      "Decide what to change"
+      "Distinguir a sensibilidade do problema do erro do método",
+      "Multiplicá-los para obter o erro total",
+      "Decidir o que mudar"
     ]
   }
 ]

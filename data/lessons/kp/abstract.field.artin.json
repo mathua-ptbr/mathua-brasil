@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Take the fixed field",
-      "Check the group",
-      "Apply the theorem"
+      "Tomar o corpo fixo",
+      "Verificar o grupo",
+      "Aplicar o teorema"
     ]
   },
   {
-    "label": "Degree",
-    "section": "Degree",
+    "label": "Grau",
+    "section": "Grau",
     "subgoals": [
-      "Count automorphisms",
-      "Compare with the degree",
-      "Confirm equality"
+      "Contar os automorfismos",
+      "Comparar com o grau",
+      "Confirmar a igualdade"
     ]
   },
   {
-    "label": "Converse",
-    "section": "Converse",
+    "label": "Recíproca",
+    "section": "Recíproca",
     "subgoals": [
-      "Start from a Galois extension",
-      "Take its group",
-      "Recover the fixed field"
+      "Partir de uma extensão de Galois",
+      "Tomar o seu grupo",
+      "Recuperar o corpo fixo"
     ]
   }
 ]

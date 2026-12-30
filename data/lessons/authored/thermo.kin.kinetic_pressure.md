@@ -1,52 +1,52 @@
-# Kinetic theory of ideal gas pressure and temperature
+# Teoria cinética da pressão e da temperatura do gás ideal
 
-Macroscopic gas pressure feels smooth and continuous, yet microscopically it arises from billions of molecules slamming elastically against the container walls every second. Kinetic theory connects Newtonian mechanics of point particles directly to thermodynamics, showing that temperature is proportional to average molecular translational kinetic energy and deriving the ideal gas law from first principles. This picture applies to dilute classical gases where collision durations are negligible compared to free flight times.
+A pressão macroscópica de um gás parece suave e contínua, mas microscopicamente ela surge de bilhões de moléculas colidindo elasticamente contra as paredes do recipiente a cada segundo. A teoria cinética conecta a mecânica newtoniana de partículas pontuais diretamente à termodinâmica, mostrando que a temperatura é proporcional à energia cinética translacional média das moléculas e deduzindo a lei dos gases ideais a partir de primeiros princípios. Esse quadro se aplica a gases clássicos diluídos, nos quais a duração das colisões é desprezível em comparação com os tempos de voo livre.
 
-## Momentum transfer and kinetic pressure
+## Transferência de momento e pressão cinética
 
-For $N$ identical point molecules of mass $m$ moving isotropically inside volume $V$ with mass density $\rho = Nm/V$ and mean-square speed $\langle v^2 \rangle = v_{\text{rms}}^2$, pressure equals
+Para $N$ moléculas pontuais idênticas de massa $m$ movendo-se isotropicamente dentro de um volume $V$ com densidade de massa $\rho = Nm/V$ e velocidade quadrática média $\langle v^2 \rangle = v_{\text{rms}}^2$, a pressão é igual a
 $$P = \frac{1}{3}\frac{N}{V}m\langle v^2 \rangle = \frac{1}{3}\rho v_{\text{rms}}^2 = \frac{2}{3}\frac{U_{\text{tr}}}{V}.$$
 
-## Average translational kinetic energy and temperature
+## Energia cinética translacional média e temperatura
 
-Matching $P = \frac{2}{3}(N/V)\langle K \rangle$ against the ideal gas law $PV = Nk_B T$ identifies absolute temperature with average translational kinetic energy:
+Igualando $P = \frac{2}{3}(N/V)\langle K \rangle$ à lei dos gases ideais $PV = Nk_B T$, identifica-se a temperatura absoluta com a energia cinética translacional média:
 $$\langle K \rangle = \frac{1}{2}m v_{\text{rms}}^2 = \frac{3}{2}k_B T, \qquad U_{\text{tr}} = \frac{3}{2}nRT.$$
-At equal temperature, light helium atoms and heavy xenon atoms have the exact same mean translational kinetic energy.
+À mesma temperatura, átomos leves de hélio e átomos pesados de xenônio têm exatamente a mesma energia cinética translacional média.
 
-## Root-mean-square speed and effusion scaling
+## Velocidade quadrática média e escala de efusão
 
-Solving $\frac{1}{2}m v_{\text{rms}}^2 = \frac{3}{2}k_B T$ gives the **root-mean-square speed** in molecular or molar form ($M = N_A m$ in $\text{kg/mol}$):
+Resolvendo $\frac{1}{2}m v_{\text{rms}}^2 = \frac{3}{2}k_B T$, obtém-se a **velocidade quadrática média** na forma molecular ou molar ($M = N_A m$ em $\text{kg/mol}$):
 $$v_{\text{rms}} = \sqrt{\frac{3 k_B T}{m}} = \sqrt{\frac{3 R T}{M}}.$$
-Consequently, effusion rates and rms speeds of two gases at identical $T$ scale inversely as $\sqrt{M_2/M_1}$ (Graham's law).
+Consequentemente, as taxas de efusão e as velocidades quadráticas médias de dois gases à mesma $T$ escalam inversamente como $\sqrt{M_2/M_1}$ (lei de Graham).
 
-## Definition
+## Definição
 
-**Kinetic pressure** $P$ ($\text{Pa} = \text{N/m}^2$) is average normal momentum flux to a wall; **root-mean-square speed** $v_{\text{rms}} = \sqrt{\langle v^2 \rangle}$ has SI unit $\text{m/s}$; **Boltzmann's constant** is $k_B = 1.381 \times 10^{-23}\text{ J/K}$ and $R = 8.314\text{ J/(mol}\cdot\text{K)}$. Standard work sign convention $\Delta U = Q - W$ with $W = \int P\,dV$ applies.
+A **pressão cinética** $P$ ($\text{Pa} = \text{N/m}^2$) é o fluxo médio de momento normal sobre uma parede; a **velocidade quadrática média** $v_{\text{rms}} = \sqrt{\langle v^2 \rangle}$ tem unidade SI $\text{m/s}$; a **constante de Boltzmann** é $k_B = 1,381 \times 10^{-23}\text{ J/K}$ e $R = 8,314\text{ J/(mol}\cdot\text{K)}$. Aplica-se a convenção padrão de sinal para o trabalho $\Delta U = Q - W$ com $W = \int P\,dV$.
 
-## Derivation
+## Dedução
 
-Consider a cubic box of side $L$ and volume $V = L^3$. A molecule with velocity component $v_x$ hits the right wall ($x = L$) elastically, imparting impulse $\Delta p_x = 2m v_x$ to the wall. The round-trip time between collisions with that wall is $\Delta t = 2L/v_x$, so its average force is $F_i = \Delta p_x / \Delta t = m v_{x,i}^2 / L$. Summing over all $N$ molecules and dividing by wall area $L^2$ gives
+Considere uma caixa cúbica de lado $L$ e volume $V = L^3$. Uma molécula com componente de velocidade $v_x$ atinge elasticamente a parede direita ($x = L$), transmitindo à parede um impulso $\Delta p_x = 2m v_x$. O tempo de ida e volta entre colisões com essa parede é $\Delta t = 2L/v_x$, de modo que sua força média é $F_i = \Delta p_x / \Delta t = m v_{x,i}^2 / L$. Somando sobre todas as $N$ moléculas e dividindo pela área da parede $L^2$, obtém-se
 $$P = \frac{1}{L^2}\sum_{i=1}^N \frac{m v_{x,i}^2}{L} = \frac{N m}{V}\langle v_x^2 \rangle.$$
-By isotropy, $\langle v_x^2 \rangle = \langle v_y^2 \rangle = \langle v_z^2 \rangle = \frac{1}{3}\langle v^2 \rangle$, yielding $P = \frac{1}{3}(N/V)m\langle v^2 \rangle$. Setting $PV = Nk_B T$ directly yields $\frac{1}{2}m\langle v^2 \rangle = \frac{3}{2}k_B T$.
+Por isotropia, $\langle v_x^2 \rangle = \langle v_y^2 \rangle = \langle v_z^2 \rangle = \frac{1}{3}\langle v^2 \rangle$, o que resulta em $P = \frac{1}{3}(N/V)m\langle v^2 \rangle$. Igualando $PV = Nk_B T$, obtém-se diretamente $\frac{1}{2}m\langle v^2 \rangle = \frac{3}{2}k_B T$.
 
-## Worked example
+## Exemplo resolvido
 
-Find $v_{\text{rms}}$ for oxygen gas ($\text{O}_2$, $M = 0.0320\text{ kg/mol}$) at $T = 300\text{ K}$ and find the pressure of a gas with density $\rho = 1.20\text{ kg/m}^3$ at $v_{\text{rms}} = 500\text{ m/s}$.
+Encontre $v_{\text{rms}}$ para o gás oxigênio ($\text{O}_2$, $M = 0,0320\text{ kg/mol}$) a $T = 300\text{ K}$ e determine a pressão de um gás com densidade $\rho = 1,20\text{ kg/m}^3$ a $v_{\text{rms}} = 500\text{ m/s}$.
 
-Using $R = 8.314\text{ J/(mol}\cdot\text{K)}$:
-$$v_{\text{rms}} = \sqrt{\frac{3(8.314)(300)}{0.0320}} = \sqrt{2.338 \times 10^5} = 483.6\text{ m/s}.$$
-For the pressure:
-$$P = \frac{1}{3}\rho v_{\text{rms}}^2 = \frac{1}{3}(1.20\text{ kg/m}^3)(500\text{ m/s})^2 = 1.00 \times 10^5\text{ Pa} = 100\text{ kPa}.$$
-Dimensional check: $\sqrt{(\text{kg}\cdot\text{m}^2/\text{s}^2)/\text{kg}} = \text{m/s}$, and $(\text{kg/m}^3)(\text{m}^2/\text{s}^2) = \text{N/m}^2 = \text{Pa}$.
+Usando $R = 8,314\text{ J/(mol}\cdot\text{K)}$:
+$$v_{\text{rms}} = \sqrt{\frac{3(8,314)(300)}{0,0320}} = \sqrt{2,338 \times 10^5} = 483,6\text{ m/s}.$$
+Para a pressão:
+$$P = \frac{1}{3}\rho v_{\text{rms}}^2 = \frac{1}{3}(1,20\text{ kg/m}^3)(500\text{ m/s})^2 = 1,00 \times 10^5\text{ Pa} = 100\text{ kPa}.$$
+Verificação dimensional: $\sqrt{(\text{kg}\cdot\text{m}^2/\text{s}^2)/\text{kg}} = \text{m/s}$, e $(\text{kg/m}^3)(\text{m}^2/\text{s}^2) = \text{N/m}^2 = \text{Pa}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $T \to 0\text{ K}$, classical $v_{\text{rms}} \to 0$, though quantum zero-point motion keeps fermion speeds finite in degenerate gases. At ultra-relativistic temperatures ($k_B T \gg mc^2$), $E = pc$ changes the pressure-energy relation from $P = \frac{2}{3}u$ to $P = \frac{1}{3}u$. At high density, intermolecular potentials contribute virial pressure beyond kinetic momentum transfer.
+Quando $T \to 0\text{ K}$, a $v_{\text{rms}}$ clássica tende a $0$, embora o movimento quântico de ponto zero mantenha as velocidades dos férmions finitas em gases degenerados. Em temperaturas ultra-relativísticas ($k_B T \gg mc^2$), $E = pc$ altera a relação pressão-energia de $P = \frac{2}{3}u$ para $P = \frac{1}{3}u$. Em alta densidade, os potenciais intermoleculares contribuem com pressão virial além da transferência cinética de momento.
 
-### Common mistake
+### Erro comum
 
-Substituting molar mass in grams per mole (such as 32 instead of $0.032\text{ kg/mol}$) into $\sqrt{3RT/M}$ underestimates $v_{\text{rms}}$ by a factor of $\sqrt{1000} \approx 31.6$. Always convert $M$ to $\text{kg/mol}$.
+Substituir a massa molar em gramas por mol (como 32 em vez de $0,032\text{ kg/mol}$) em $\sqrt{3RT/M}$ subestima $v_{\text{rms}}$ por um fator de $\sqrt{1000} \approx 31,6$. Converta sempre $M$ para $\text{kg/mol}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Ideal gas equation of state and Elastic collisions in one and two dimensions. It prepares directly for Maxwell-Boltzmann speed distribution.
+Esta aula se baseia na Equação de estado do gás ideal e em Colisões elásticas em uma e duas dimensões. Ela prepara diretamente para a Distribuição de velocidades de Maxwell-Boltzmann.

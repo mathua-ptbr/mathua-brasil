@@ -1,20 +1,20 @@
-# The Chromatic Polynomial
+# O Polinômio Cromático
 
-**Chromatic polynomial:** For a graph $G$, the function $P(G,k)$ counts the proper colorings of $G$ with $k$ colors. It is a polynomial in $k$, and its value at a positive integer is the number of colorings with that many colors.
+**Polinômio cromático:** Para um grafo $G$, a função $P(G,k)$ conta as colorações próprias de $G$ com $k$ cores. É um polinômio em $k$, e seu valor em um inteiro positivo é o número de colorações com essa quantidade de cores.
 
-## Counting colorings as a polynomial
+## Contando colorações como um polinômio
 
-Color the vertices one at a time. The number of choices at each step depends on how many already-colored neighbours the vertex has, so the count is a product of terms like $k - j$. The result is a polynomial, and the chromatic number is the smallest positive $k$ for which it is nonzero.
+Colora os vértices um de cada vez. O número de escolhas em cada passo depende de quantos vizinhos já coloridos o vértice possui, então a contagem é um produto de termos como $k - j$. O resultado é um polinômio, e o número cromático é o menor $k$ positivo para o qual ele é diferente de zero.
 
-## Worked: paths, cycles and complete graphs
+## Resolvido: caminhos, ciclos e grafos completos
 
-1. A path on $n$ vertices has $P(P_n,k) = k(k-1)^{n-1}$: pick the first color freely and each later vertex avoids its predecessor's color.
-2. A cycle has $P(C_n,k) = (k-1)^n + (-1)^n(k-1)$.
-3. The complete graph has $P(K_n,k) = k(k-1)\cdots(k-n+1)$, the falling factorial.
-4. A tree on $n$ vertices has the same polynomial as $P_n$.
+1. Um caminho com $n$ vértices tem $P(P_n,k) = k(k-1)^{n-1}$: escolha a primeira cor livremente e cada vértice seguinte evita a cor do seu antecessor.
+2. Um ciclo tem $P(C_n,k) = (k-1)^n + (-1)^n(k-1)$.
+3. O grafo completo tem $P(K_n,k) = k(k-1)\cdots(k-n+1)$, o fatorial decrescente.
+4. Uma árvore com $n$ vértices tem o mesmo polinômio que $P_n$.
 
-For example, $P(P_4,3) = 3 \cdot 2^3 = 24$, and $P(C_4,3) = 2^4 + 2 = 18$.
+Por exemplo, $P(P_4,3) = 3 \cdot 2^3 = 24$, e $P(C_4,3) = 2^4 + 2 = 18$.
 
-## Evaluating and factoring
+## Calculando e fatorando
 
-The chromatic polynomial satisfies deletion-contraction: $P(G,k) = P(G-e,k) - P(G/e,k)$ for a non-loop edge $e$, where $G/e$ contracts $e$. It also factors over the blocks of the graph, because colorings of separate blocks combine independently. Its degree is the number of vertices and its leading coefficient is 1.
+O polinômio cromático satisfaz a deleção-contração: $P(G,k) = P(G-e,k) - P(G/e,k)$ para uma aresta $e$ que não seja laço, onde $G/e$ contrai $e$. Ele também se fatora sobre os blocos do grafo, porque as colorações de blocos separados se combinam de forma independente. Seu grau é o número de vértices e seu coeficiente líder é 1.

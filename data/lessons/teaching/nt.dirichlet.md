@@ -1,30 +1,30 @@
-# Dirichlet's Theorem on Arithmetic Progressions
+# Teorema de Dirichlet sobre Progressões Aritméticas
 
-**Dirichlet's theorem:** The progression \(a, a+m, a+2m\), onward holds infinitely many primes exactly when \(a\) and \(m\) are coprime. The proof studies character sums \(L(s,\chi)\) mod \(m\) and their non-vanishing at \(s = 1\).
+**Teorema de Dirichlet:** A progressão \(a, a+m, a+2m\), e assim por diante, contém infinitos primos exatamente quando \(a\) e \(m\) são coprimos. A demonstração estuda as somas de caracteres \(L(s,\chi)\) módulo \(m\) e o fato de não se anularem em \(s = 1\).
 
-## Worked: primes 1 mod 4
+## Resolvido: primos 1 módulo 4
 
-Take \(a = 1\), \(m = 4\) with \(\gcd(1,4) = 1\):
-1. The progression reads 1, 5, 9, 13, 17, 21, 29, and so on.
-2. Primes appear throughout: 5, 13, 17, 29 are all 1 mod 4.
-3. Dirichlet guarantees this never stops: infinitely many primes sit in this lane.
+Tome \(a = 1\), \(m = 4\) com \(\gcd(1,4) = 1\):
+1. A progressão é 1, 5, 9, 13, 17, 21, 29, e assim por diante.
+2. Primos aparecem ao longo dela: 5, 13, 17, 29 são todos 1 módulo 4.
+3. Dirichlet garante que isso nunca para: infinitos primos ficam nessa faixa.
 
-So coprimality opens the lane, and the theorem says traffic never ends.
+Assim, a coprimalidade abre a faixa, e o teorema diz que o tráfego nunca termina.
 
-## Worked: the even lane fails
+## Resolvido: a faixa par falha
 
-Take \(a = 2\), \(m = 2\) with \(\gcd(2,2) = 2\):
-1. The progression reads 2, 4, 6, 8, and so on: every term even.
-2. The only even prime is 2 itself, appearing once at the start.
-3. No theorem can help: the common divisor 2 blocks every later term.
+Tome \(a = 2\), \(m = 2\) com \(\gcd(2,2) = 2\):
+1. A progressão é 2, 4, 6, 8, e assim por diante: todo termo é par.
+2. O único primo par é o próprio 2, aparecendo uma vez no início.
+3. Nenhum teorema pode ajudar: o divisor comum 2 bloqueia todo termo posterior.
 
-So the coprime hypothesis is sharp: sharing a factor strangles the progression to finitely many primes.
+Assim, a hipótese de coprimalidade é essencial: compartilhar um fator estrangula a progressão a uma quantidade finita de primos.
 
-## Worked: primes 3 mod 4
+## Resolvido: primos 3 módulo 4
 
-Take \(a = 3\), \(m = 4\) with \(\gcd(3,4) = 1\):
-1. The progression reads 3, 7, 11, 15, 19, 23, and so on.
-2. Primes 3, 7, 11, 19, 23 appear; 15 factors as \(3 \cdot 5\).
-3. Again infinite: Euclid-style arguments show this case directly, and Dirichlet covers every coprime lane uniformly.
+Tome \(a = 3\), \(m = 4\) com \(\gcd(3,4) = 1\):
+1. A progressão é 3, 7, 11, 15, 19, 23, e assim por diante.
+2. Os primos 3, 7, 11, 19, 23 aparecem; 15 se fatora como \(3 \cdot 5\).
+3. Novamente infinitos: argumentos no estilo de Euclides mostram este caso diretamente, e Dirichlet cobre toda faixa coprima de forma uniforme.
 
-So 3 mod 4 behaves like 1 mod 4: coprime lanes always deliver infinitely many primes.
+Assim, 3 módulo 4 se comporta como 1 módulo 4: faixas coprimas sempre fornecem infinitos primos.

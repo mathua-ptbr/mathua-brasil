@@ -1,29 +1,29 @@
 [
   {
-    "label": "First Lorentz invariant from E and B fields",
-    "section": "First Lorentz invariant from E and B fields",
+    "label": "Primeiro invariante de Lorentz a partir dos campos E e B",
+    "section": "Primeiro invariante de Lorentz a partir dos campos E e B",
     "subgoals": [
-      "Compute the Lorentz invariant B^2 - E^2 / c^2 in SI units of T^2",
-      "Use the sign of B^2 - E^2 / c^2 to determine whether E or B dominates in every frame",
-      "Predict field magnitude in a boosted frame directly from invariance without full matrix algebra"
+      "Calcular o invariante de Lorentz B^2 - E^2 / c^2 em unidades SI de T^2",
+      "Usar o sinal de B^2 - E^2 / c^2 para determinar se E ou B predomina em qualquer referencial",
+      "Prever o módulo do campo em um referencial impulsionado diretamente a partir da invariância, sem álgebra matricial completa"
     ]
   },
   {
-    "label": "Second pseudoscalar Lorentz invariant E dot B",
-    "section": "Second pseudoscalar Lorentz invariant E dot B",
+    "label": "Segundo invariante de Lorentz pseudoscalar E escalar B",
+    "section": "Segundo invariante de Lorentz pseudoscalar E escalar B",
     "subgoals": [
-      "Evaluate the invariant dot product E dot B to test frame-independent orthogonality",
-      "Determine whether a purely electric or purely magnetic rest frame exists from both invariants",
-      "Verify that both field invariants vanish identically for a vacuum plane wave"
+      "Calcular o produto escalar invariante E escalar B para testar ortogonalidade independente do referencial",
+      "Determinar se existe um referencial de repouso puramente elétrico ou puramente magnético a partir dos dois invariantes",
+      "Verificar que ambos os invariantes de campo se anulam identicamente para uma onda plana no vácuo"
     ]
   },
   {
-    "label": "Four-current continuity and boost transformation of charge density",
-    "section": "Four-current continuity and boost transformation of charge density",
+    "label": "Continuidade da quadricorrente e transformação da densidade de carga por impulso de Lorentz",
+    "section": "Continuidade da quadricorrente e transformação da densidade de carga por boost",
     "subgoals": [
-      "Transform charge density rho and current density J_x under a Lorentz boost",
-      "Show how a neutral current-carrying wire acquires net charge density in a moving frame",
-      "Derive covariant charge conservation partial_mu J^mu = 0 from antisymmetry of F^(mu nu)"
+      "Transformar a densidade de carga rho e a densidade de corrente J_x sob um impulso de Lorentz",
+      "Mostrar como um fio neutro percorrido por corrente adquire densidade de carga líquida em um referencial em movimento",
+      "Deduzir a conservação covariante de carga partial_mu J^mu = 0 a partir da antissimetria de F^(mu nu)"
     ]
   }
 ]

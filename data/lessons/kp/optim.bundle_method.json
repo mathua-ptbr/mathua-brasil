@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model value",
-    "section": "The cutting model",
+    "label": "Valor do modelo",
+    "section": "O modelo de corte",
     "subgoals": [
-      "Evaluate each linear piece",
-      "Take the largest",
-      "Report the model value"
+      "Calcular cada parte linear",
+      "Tomar a maior",
+      "Informar o valor do modelo"
     ]
   },
   {
-    "label": "Bundle size",
-    "section": "The trust region",
+    "label": "Tamanho do feixe",
+    "section": "A região de confiança",
     "subgoals": [
-      "Count the stored subgradients",
-      "Drop the least useful piece",
-      "Report the bundle size"
+      "Contar os subgradientes armazenados",
+      "Descartar a parte menos útil",
+      "Informar o tamanho do feixe"
     ]
   },
   {
-    "label": "Trust step",
-    "section": "The master",
+    "label": "Passo de confiança",
+    "section": "O mestre",
     "subgoals": [
-      "Minimise the model with the radius",
-      "Check the radius",
-      "Report the proposed point"
+      "Minimizar o modelo com o raio",
+      "Verificar o raio",
+      "Informar o ponto proposto"
     ]
   }
 ]

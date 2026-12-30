@@ -1,37 +1,37 @@
-# Zero-coupon yield curve and bootstrapping
+# Curva de juros zero-cupom e bootstrapping
 
-Zero-coupon spot rates price single payments at each maturity and define the discount curve used across fixed income. Because most traded bonds pay coupons, spot rates at longer maturities are recovered sequentially by bootstrapping from par or coupon bond prices using already known shorter rates.
+As taxas spot zero-cupom precificam pagamentos únicos em cada vencimento e definem a curva de desconto usada em toda a renda fixa. Como a maioria dos títulos negociados paga cupons, as taxas spot em vencimentos mais longos são recuperadas sequencialmente por bootstrapping a partir de preços de títulos ao par ou com cupom, usando as taxas mais curtas já conhecidas.
 
-## Zero-coupon yield curve and bootstrapping: definition and assumptions
+## Curva de juros zero-cupom e bootstrapping: definição e hipóteses
 
-Let $s_t>-1$ be the annual effective spot rate for a zero-coupon payment at maturity $t\ge 0$. The spot discount factor is
+Seja $s_t>-1$ a taxa spot efetiva anual para um pagamento zero-cupom no vencimento $t\ge 0$. O fator de desconto spot é
 $$d_t=\frac{1}{(1+s_t)^t}$$
-and a zero-coupon bond paying face $F$ at $t$ has price $P_t=F d_t$. The curve $\{s_t\}$ must produce discount factors consistent with every traded default-free bond: for a bond with annual coupon $cF$ and price $P$,
+e um título zero-cupom que paga valor de face $F$ em $t$ tem preço $P_t=F d_t$. A curva $\{s_t\}$ deve produzir fatores de desconto consistentes com todo título sem risco de inadimplência negociado: para um título com cupom anual $cF$ e preço $P$,
 $$P=\sum_{t=1}^{n}\frac{cF}{(1+s_t)^t}+\frac{F}{(1+s_n)^n}.$$
-Bootstrapping solves this equation for $s_n$ after the shorter rates $s_1,\dots,s_{n-1}$ are known. The procedure assumes no arbitrage, default-free cash flows, annual compounding and a single discount curve. At $t=0$ the discount factor is 1; if all spot rates equal a constant $s$, the curve is flat and every coupon bond yields $s$.
+O bootstrapping resolve essa equação para $s_n$ depois que as taxas mais curtas $s_1,\dots,s_{n-1}$ são conhecidas. O procedimento pressupõe ausência de arbitragem, fluxos de caixa sem risco de inadimplência, capitalização anual e uma única curva de desconto. Em $t=0$ o fator de desconto é 1; se todas as taxas spot forem iguais a uma constante $s$, a curva é plana e todo título com cupom rende $s$.
 
-## Zero-coupon yield curve and bootstrapping: derivation and core formulas
+## Curva de juros zero-cupom e bootstrapping: dedução e fórmulas centrais
 
-For a two-year par bond with face value 100 dollars and annual coupon rate $c$, the price equals 100 dollars and the cash flows are $100c$ at year one and $100(1+c)$ at year two. The one-year spot rate $s_1$ is already known, so
+Para um título ao par de dois anos com valor de face de 100 dólares e taxa de cupom anual $c$, o preço é igual a 100 dólares e os fluxos de caixa são $100c$ no primeiro ano e $100(1+c)$ no segundo ano. A taxa spot de um ano $s_1$ já é conhecida, então
 $$100=\frac{100c}{1+s_1}+\frac{100(1+c)}{(1+s_2)^2}.$$
-Isolating the unknown zero-coupon price gives
+Isolando o preço zero-cupom desconhecido, obtém-se
 $$(1+s_2)^2=\frac{100(1+c)}{100-\frac{100c}{1+s_1}},$$
-and taking the positive square root yields $s_2$. For a longer maturity the same logic subtracts the present values of earlier coupons and solves for the final discount factor $d_n$. The general recursion is $d_n=(P-\sum_{t<n}cF d_t)/(F(1+c))$, followed by $s_n=d_n^{-1/n}-1$.
+e extraindo a raiz quadrada positiva obtém-se $s_2$. Para um vencimento mais longo, a mesma lógica subtrai os valores presentes dos cupons anteriores e resolve para o fator de desconto final $d_n$. A recursão geral é $d_n=(P-\sum_{t<n}cF d_t)/(F(1+c))$, seguida de $s_n=d_n^{-1/n}-1$.
 
-## Zero-coupon yield curve and bootstrapping: worked example and boundary cases
+## Curva de juros zero-cupom e bootstrapping: exemplo resolvido e casos-limite
 
-Suppose the one-year spot rate is 4 percent and a two-year par bond with face value 100 dollars pays a 5 percent annual coupon. Then
+Suponha que a taxa spot de um ano seja 4 por cento e que um título ao par de dois anos com valor de face de 100 dólares pague cupom anual de 5 por cento. Então
 $$(1+s_2)^2=\frac{105}{100-\frac{5}{1.04}}=\frac{105}{95.1923}\approx 1.10303,$$
-so $s_2\approx 5.03$ percent. Notice that the two-year spot rate is slightly above the 5 percent par coupon and above the first-year rate, which reflects the upward-sloping curve. As a boundary check, if the one-year rate were 5 percent as well, the par bond equation would give $s_2=5$ percent exactly, and a flat curve at any level $s$ prices every par bond at 100 with $s_t=s$.
+logo $s_2\approx 5,03$ por cento. Observe que a taxa spot de dois anos é ligeiramente superior ao cupom ao par de 5 por cento e superior à taxa do primeiro ano, o que reflete a curva com inclinação ascendente. Como verificação de fronteira, se a taxa de um ano também fosse 5 por cento, a equação do título ao par daria $s_2=5$ por cento exatamente, e uma curva plana em qualquer nível $s$ precifica todo título ao par em 100 com $s_t=s$.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that the yield to maturity of a coupon bond equals the spot rate at its maturity is false when the curve is not flat. A two-year 8 percent coupon bond priced from spot rates $s_1=3$ percent and $s_2=7$ percent has a single yield that is a weighted average of the two spot rates rather than 7 percent, and discounting both coupons at that single yield reproduces the price but misprices each dated cash flow. Using the par coupon as a proxy for the zero rate would also misprice a zero-coupon bond maturing at the same date.
+A afirmação de que o rendimento até o vencimento de um título com cupom é igual à taxa spot em seu vencimento é falsa quando a curva não é plana. Um título de dois anos com cupom de 8 por cento precificado a partir das taxas spot $s_1=3$ por cento e $s_2=7$ por cento tem um único rendimento que é uma média ponderada das duas taxas spot, e não 7 por cento, e descontar ambos os cupons por esse único rendimento reproduz o preço, mas precifica incorretamente cada fluxo de caixa datado. Usar o cupom ao par como proxy da taxa zero também precificaria incorretamente um título zero-cupom com vencimento na mesma data.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to treat the yield of a coupon bond as the zero-coupon rate for its maturity. Another mistake in bootstrapping is to discount all coupons with the final unknown rate, which creates a circular equation. Always discount earlier coupons using the already bootstrapped spot rates before solving for the next discount factor, and keep the compounding convention consistent with the quoted rates.
+Um erro comum é tratar o rendimento de um título com cupom como a taxa zero-cupom para o seu vencimento. Outro erro no bootstrapping é descontar todos os cupons com a taxa final desconhecida, o que cria uma equação circular. Desconte sempre os cupons anteriores usando as taxas spot já obtidas por bootstrapping antes de resolver para o próximo fator de desconto, e mantenha a convenção de capitalização consistente com as taxas cotadas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on bond pricing and discount factors from compounding. It supplies the zero curve for forward rates, interest rate swaps, floating-rate notes and the short-rate models that describe how the entire curve evolves.
+Esta aula se baseia na precificação de títulos e nos fatores de desconto a partir da capitalização. Ela fornece a curva zero para taxas a termo, swaps de taxas de juros, notas de taxa flutuante e os modelos de taxa curta que descrevem como toda a curva evolui.

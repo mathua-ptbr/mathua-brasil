@@ -1,105 +1,105 @@
-> Content sourced from [Algebrica](https://algebrica.org/convexity-and-concavity-of-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/convexity-and-concavity-of-functions/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-The study of a [function’s behaviour](<../analyzing-the-graphs-of-functions/>) involves not only determining where it [increases or decreases](<../increasing-and-decreasing-functions/>), but also understanding how its graph bends within an interval. A [function](<../functions/>) may be entirely increasing or decreasing on a region while still exhibiting distinct geometric shapes: the curve may arch upward or downward, affecting the overall appearance of the graph and the nature of its variation.
+O estudo do [comportamento de uma função](<../analyzing-the-graphs-of-functions/>) envolve não apenas determinar onde ela [cresce ou decresce](<../increasing-and-decreasing-functions/>), mas também compreender como seu gráfico se curva dentro de um intervalo. Uma [função](<../functions/>) pode ser inteiramente crescente ou decrescente em uma região e ainda assim exibir formas geométricas distintas: a curva pode arquear-se para cima ou para baixo, afetando a aparência geral do gráfico e a natureza de sua variação.
 
-These qualitative features are described by the notions of **convexity** and **concavity**. From a geometric perspective, they characterise whether the graph lies above or below its tangents; analytically, they are determined through the sign of the second [derivative ](<../derivatives/>), which quantifies the curvature of the function. Establishing this connection provides a precise criterion for identifying how a function bends across its domain.
+Essas características qualitativas são descritas pelas noções de **convexidade** e **concavidade**. Do ponto de vista geométrico, elas caracterizam se o gráfico está acima ou abaixo de suas retas tangentes; analiticamente, são determinadas pelo sinal da segunda [derivada](<../derivatives/>), que quantifica a curvatura da função. Estabelecer essa conexão fornece um critério preciso para identificar como uma função se curva ao longo de seu domínio.
 
-## Convexity
+## Convexidade
 
-A function \(f\) is said to be convex on an interval when, for any two points \(a\) and \(b\) within that interval, the straight line that connects \((a, f(a))\) and \((b, f(b))\) remains above the graph of \(f\) at every point between \(a\) and \(b\). In other words, the chord linking these two points does not dip below the curve.
+Dizemos que uma função \(f\) é convexa em um intervalo quando, para quaisquer dois pontos \(a\) e \(b\) dentro desse intervalo, a reta que conecta \((a, f(a))\) e \((b, f(b))\) permanece acima do gráfico de \(f\) em todos os pontos entre \(a\) e \(b\). Em outras palavras, a corda que liga esses dois pontos não fica abaixo da curva.
 
 ![](/diagrams/algebrica/convexity-1-1.png)
 
-The equation of the secant line passing through the points \((a, f(a))\) and \((b, f(b))\) is
+A equação da reta secante que passa pelos pontos \((a, f(a))\) e \((b, f(b))\) é
 
 \[h(x) = \frac{f(b)-f(a)}{b-a}(x-a) + f(a) \]
 
-For the function \(f\) to be convex, this line must lie above the graph of \(f\) for every \(x\) in the interval between \(a\) and \(b\). This requirement can be expressed by the inequality \(h(x) > f(x)\) which explicitly becomes:
+Para que a função \(f\) seja convexa, essa reta deve estar acima do gráfico de \(f\) para todo \(x\) no intervalo entre \(a\) e \(b\). Essa exigência pode ser expressa pela desigualdade \(h(x) > f(x)\), que explicitamente se torna:
 
 \[\frac{f(b)-f(a)}{b-a}(x-a) + f(a) > f(x) \]
 
-Rearranging the terms yields:
+Reorganizando os termos, obtemos:
 
 \[\frac{f(b)-f(a)}{b-a}(x-a) > f(x) - f(a) \]
 
-and consequently:
+e, consequentemente:
 
 \[\frac{f(b)-f(a)}{b-a} > \frac{f(x)-f(a)}{x-a} \]
 
-##### The expression highlights how convexity forces the secant slope over the whole interval \([a,b]\) to dominate the slopes over any shorter subinterval starting at \(a\) (for example the line that connects \((f, f(a)))\) and \((k, f(k))\).
+##### A expressão destaca como a convexidade força o coeficiente angular da secante em todo o intervalo \([a,b]\) a dominar os coeficientes angulares em qualquer subintervalo mais curto que comece em \(a\) (por exemplo, a reta que conecta \((f, f(a)))\) e \((k, f(k))\).
 
-## Concavity
+## Concavidade
 
-A function \(f\) is concave on an interval when, for any two points \(a\) and \(b\) in that interval, the line segment joining \((a, f(a))\) and \((b, f(b))\) lies below the graph of \(f\) for every point between \(a\) and \(b\). Equivalently, the chord connecting the two points never rises above the curve.
+Dizemos que uma função \(f\) é côncava em um intervalo quando, para quaisquer dois pontos \(a\) e \(b\) nesse intervalo, o segmento de reta que une \((a, f(a))\) e \((b, f(b))\) fica abaixo do gráfico de \(f\) em todos os pontos entre \(a\) e \(b\). De forma equivalente, a corda que conecta os dois pontos nunca fica acima da curva.
 
-![The graph illustrates how the concavity of the function ensures that every secant line lies below the curve.](/diagrams/algebrica/convexity-1-2.png)
+![O gráfico ilustra como a concavidade da função garante que toda reta secante fique abaixo da curva.](/diagrams/algebrica/convexity-1-2.png)
 
-In an analogous way to the convex case, the equation of the secant line passing through the points ((a, f(a))) and ((b, f(b))) is
+De modo análogo ao caso convexo, a equação da reta secante que passa pelos pontos ((a, f(a))) e ((b, f(b))) é
 
 \[h(x) = \frac{f(b)-f(a)}{b-a}(x-a) + f(a) \]
 
-For the function \(f\) to be concave, this line must lie _below_ the graph of \(f\) for every \(x\) in the interval between \(a\) and \(b\). This condition can be expressed by the inequality (h(x) < f(x)), which explicitly becomes:
+Para que a função \(f\) seja côncava, essa reta deve ficar _abaixo_ do gráfico de \(f\) para todo \(x\) no intervalo entre \(a\) e \(b\). Essa condição pode ser expressa pela desigualdade (h(x) < f(x)), que explicitamente se torna:
 
 \[\frac{f(b)-f(a)}{b-a}(x-a) + f(a) < f(x) \]
 
-Rearranging the terms yields:
+Reorganizando os termos, obtemos:
 
 \[\frac{f(b)-f(a)}{b-a}(x-a) < f(x) - f(a) \]
 
-and consequently:
+e, consequentemente:
 
 \[\frac{f(b)-f(a)}{b-a} < \frac{f(x)-f(a)}{x-a} \]
 
-##### The expression illustrates how concavity forces the secant slope over the entire interval \([a,b]\) to be smaller than the slopes over any shorter subinterval starting at \(a\) (such as the line connecting \((a, f(a))\) and \((k, f(k))\).
+##### A expressão ilustra como a concavidade força o coeficiente angular da secante em todo o intervalo \([a,b]\) a ser menor que os coeficientes angulares em qualquer subintervalo mais curto que comece em \(a\) (como a reta que conecta \((a, f(a))\) e \((k, f(k))\).
 
-## Second derivative criteria for convexity and concavity
+## Critérios da segunda derivada para convexidade e concavidade
 
-A direct way to determine the curvature of a function, in terms of concavity and convexity, is to examine its second derivative. If a function \(f(x)\) is differentiable, the behaviour of its second derivative \(f''(x)\) identifies the intervals where the function is concave or convex. In other words, we have:
+Uma maneira direta de determinar a curvatura de uma função, em termos de concavidade e convexidade, é examinar sua segunda derivada. Se uma função \(f(x)\) é diferenciável, o comportamento de sua segunda derivada \(f''(x)\) identifica os intervalos em que a função é côncava ou convexa. Em outras palavras, temos:
 
-  * \(f''(x) > 0\), the function \(f(x)\) is convex.
-  * \(f''(x) < 0\), the function \(f(x)\) is concave.
-  * Points where \(f''(x) = 0\) are candidates for changes in curvature, marking where the function may switch between concavity and convexity.
+  * \(f''(x) > 0\), a função \(f(x)\) é convexa.
+  * \(f''(x) < 0\), a função \(f(x)\) é côncava.
+  * Os pontos em que \(f''(x) = 0\) são candidatos a mudanças de curvatura, marcando onde a função pode alternar entre concavidade e convexidade.
 
 
-Let us consider, for example, a simple [polynomial function](<../polynomial-function/>):
+Consideremos, por exemplo, uma [função polinomial](<../polynomial-function/>) simples:
 
 \[f(x) = x^{3} - 3x^{2} + 2x\]
 
-We examine the concavity and convexity of the function by analysing the behaviour of its second derivative. As a first step, we compute the first derivative of \(f(x)\), which, being a polynomial, can be obtained immediately:
+Examinamos a concavidade e a convexidade da função analisando o comportamento de sua segunda derivada. Como primeiro passo, calculamos a primeira derivada de \(f(x)\), que, sendo um polinômio, pode ser obtida imediatamente:
 
 \[f'(x)=3x^2−6x+2\]
 
-By solving the associated [quadratic inequality](<../quadratic-inequalities/>), we identify the values for which the first derivative is positive or negative, and therefore the intervals on which \(f(x)\) is increasing or decreasing. For:
+Resolvendo a [inequação quadrática](<../quadratic-inequalities/>) associada, identificamos os valores para os quais a primeira derivada é positiva ou negativa e, portanto, os intervalos em que \(f(x)\) é crescente ou decrescente. Para:
 
 \[f'(x)=3x^2−6x+2 \gt 0\]
 
-we obtain:
+obtemos:
 
 \[x < \frac{3 - \sqrt{3}}{3} \quad \lor \quad x > \frac{3 + \sqrt{3}}{3}\]
 
-By plotting the solutions on the real line, we can visualize the intervals where the function \(f(x)\) is increasing or decreasing:
+Representando as soluções na reta real, podemos visualizar os intervalos em que a função \(f(x)\) é crescente ou decrescente:
 
 | | \[\frac{3 - \sqrt{3}}{3} \]| \[\frac{3 + \sqrt{3}}{3} \]  
 ---|---|---|---  
 \(f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
 \(f(x) \)| \( \nearrow \)| \( \searrow \)| \( \nearrow \)  
   
-We now analyse the behaviour of \(f(x)\) with respect to its convexity and concavity. To do so, we compute the second derivative of \(f(x)\), which is given by:
+Agora analisamos o comportamento de \(f(x)\) em relação à sua convexidade e concavidade. Para isso, calculamos a segunda derivada de \(f(x)\), que é dada por:
 
 \[f''(x) = 6x - 6 = 0 \]
 
-The equation is satisfied at \(x = 1\). For \(x < 1\), the second derivative is negative, which means that the function is concave on this interval. For \(x > 1\), the second derivative becomes positive, so the function is convex.
+A equação é satisfeita em \(x = 1\). Para \(x < 1\), a segunda derivada é negativa, o que significa que a função é côncava nesse intervalo. Para \(x > 1\), a segunda derivada torna-se positiva, de modo que a função é convexa.
 
 | | \[1 \]  
 ---|---|---  
 \(f''(x) \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
 \(f(x) \)| \( \bigcap \)| \( \bigcup \)  
-Concavity| Downward| Upward  
+Concavidade| Para baixo| Para cima  
   
-At \(x = 1\), the second derivative becomes zero, which shows that the function has an [inflection point](<../maximum-minimum-and-inflection-points/>) at \((1, 0)\). In fact, we have:
+Em \(x = 1\), a segunda derivada se anula, o que mostra que a função tem um [ponto de inflexão](<../maximum-minimum-and-inflection-points/>) em \((1, 0)\). De fato, temos:
 
 \[f(1)=13−3⋅12+2⋅1=0\]
 
-##### This confirms the effectiveness of the second derivative in describing changes in curvature and detecting inflection points.
+##### Isso confirma a eficácia da segunda derivada em descrever mudanças de curvatura e detectar pontos de inflexão.

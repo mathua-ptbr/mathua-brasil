@@ -1,29 +1,29 @@
 [
   {
-    "label": "Read the initial value",
-    "section": "Read the initial value",
+    "label": "Ler o valor inicial",
+    "section": "Ler o valor inicial",
     "subgoals": [
-      "State the governing relation for initial and final value theorems",
-      "Identify the quantities in the read the initial value step",
-      "Carry out the read the initial value computation"
+      "Enunciar a relação que rege os teoremas do valor inicial e do valor final",
+      "Identificar as quantidades na etapa de leitura do valor inicial",
+      "Executar o cálculo da leitura do valor inicial"
     ]
   },
   {
-    "label": "Read the final value",
-    "section": "Read the final value",
+    "label": "Ler o valor final",
+    "section": "Ler o valor final",
     "subgoals": [
-      "State the governing relation for initial and final value theorems",
-      "Identify the quantities in the read the final value step",
-      "Carry out the read the final value computation"
+      "Enunciar a relação que rege os teoremas do valor inicial e do valor final",
+      "Identificar as quantidades na etapa de leitura do valor final",
+      "Executar o cálculo da leitura do valor final"
     ]
   },
   {
-    "label": "Check the limit conditions",
-    "section": "Check the limit conditions",
+    "label": "Verificar as condições de limite",
+    "section": "Verificar as condições de limite",
     "subgoals": [
-      "State the governing relation for initial and final value theorems",
-      "Identify the quantities in the check the limit conditions step",
-      "Carry out the check the limit conditions computation"
+      "Enunciar a relação que rege os teoremas do valor inicial e do valor final",
+      "Identificar as quantidades na etapa de verificação das condições de limite",
+      "Executar o cálculo da verificação das condições de limite"
     ]
   }
 ]

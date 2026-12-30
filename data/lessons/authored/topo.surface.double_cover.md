@@ -1,21 +1,21 @@
-# Orientation double covers
+# Recobrimentos duplos de orientação
 
-Every surface has an orientable double cover. The cover is connected exactly when the surface is nonorientable, and its Euler characteristic is twice the original.
+Toda superfície tem um recobrimento duplo orientável. O recobrimento é conexo exatamente quando a superfície é não orientável, e sua característica de Euler é o dobro da original.
 
-## Euler characteristic
+## Característica de Euler
 
-An \(n\)-sheeted covering multiplies the Euler characteristic by \(n\). The orientation double cover is two-sheeted, so \(\chi = 2\chi(M)\) in every case.
+Um recobrimento de \(n\) folhas multiplica a característica de Euler por \(n\). O recobrimento duplo de orientação tem duas folhas, então \(\chi = 2\chi(M)\) em todos os casos.
 
-## Genus of the cover
+## Gênero do recobrimento
 
-The orientation double cover of the nonorientable surface with crosscap number \(k\) is orientable of genus \(k - 1\). The projective plane is covered by the sphere, and the Klein bottle by the torus.
+O recobrimento duplo de orientação da superfície não orientável com número de crosscaps \(k\) é orientável de gênero \(k - 1\). O plano projetivo é recoberto pela esfera, e a garrafa de Klein pelo toro.
 
-## Disconnected case
+## Caso desconexo
 
-When the surface is already orientable, the double cover splits into two copies. The cover is connected precisely for nonorientable surfaces.
+Quando a superfície já é orientável, o recobrimento duplo se divide em duas cópias. O recobrimento é conexo precisamente para superfícies não orientáveis.
 
-To check your understanding, double the characteristic, subtract one from the crosscap number and count the components.
+Para verificar seu entendimento, dobre a característica, subtraia um do número de crosscaps e conte as componentes.
 
-The double cover turns a crosscap into a handle.
+O recobrimento duplo transforma um crosscap em uma alça.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

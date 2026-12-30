@@ -1,29 +1,29 @@
 [
   {
-    "label": "Optimal frequency-domain gain",
-    "section": "Optimal frequency-domain gain",
+    "label": "Ganho ótimo no domínio da frequência",
+    "section": "Ganho ótimo no domínio da frequência",
     "subgoals": [
-      "Evaluate Sxx/(Sxx+Snn) for given signal and noise PSD values",
-      "Interpret gain near one at high SNR and near zero at low SNR",
-      "Explain why the Wiener gain is bounded between zero and one"
+      "Calcular Sxx/(Sxx+Snn) para valores dados de densidade espectral de potência do sinal e do ruído",
+      "Interpretar o ganho próximo de um em SNR alto e próximo de zero em SNR baixo",
+      "Explicar por que o ganho de Wiener é limitado entre zero e um"
     ]
   },
   {
-    "label": "Residual error spectrum",
-    "section": "Residual error spectrum",
+    "label": "Espectro do erro residual",
+    "section": "Espectro do erro residual",
     "subgoals": [
-      "Compute the harmonic-like error density Sxx Snn/(Sxx+Snn)",
-      "Check that residual error vanishes when noise density vanishes",
-      "Compare residual error to both individual spectral densities"
+      "Calcular a densidade de erro do tipo harmônico Sxx Snn/(Sxx+Snn)",
+      "Verificar que o erro residual se anula quando a densidade do ruído se anula",
+      "Comparar o erro residual com ambas as densidades espectrais individuais"
     ]
   },
   {
-    "label": "Normalized mean-square error",
-    "section": "Normalized mean-square error",
+    "label": "Erro quadrático médio normalizado",
+    "section": "Erro quadrático médio normalizado",
     "subgoals": [
-      "Compute Snn/(Sxx+Snn) as a dimensionless fraction",
-      "Evaluate normalized error at equal signal and noise power",
-      "Relate normalized error to signal-to-noise ratio"
+      "Calcular Snn/(Sxx+Snn) como uma fração adimensional",
+      "Calcular o erro normalizado quando a potência do sinal e a do ruído são iguais",
+      "Relacionar o erro normalizado com a razão sinal-ruído"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# Complex potentials and conformal airfoil mapping
+# Potenciais complexos e mapeamento conforme de perfis aerodinâmicos
 
-In two-dimensional incompressible irrotational flow, the velocity potential $\phi$ and stream function $\psi$ are harmonic conjugates and combine into an analytic complex potential $W(z) = \phi + i\psi$ of the complex coordinate $z = x + iy$. The complex velocity $dW/dz = u - iv$ encodes both velocity components in one analytic function. Complex potentials make superposition algebraic, and conformal maps such as the Joukowski map transform simple circle flows into flows around airfoil-like shapes.
+Em escoamento bidimensional incompressível e irrotacional, o potencial de velocidade $\phi$ e a função corrente $\psi$ são conjugados harmônicos e se combinam em um potencial complexo analítico $W(z) = \phi + i\psi$ da coordenada complexa $z = x + iy$. A velocidade complexa $dW/dz = u - iv$ codifica ambas as componentes da velocidade em uma única função analítica. Os potenciais complexos tornam a superposição algébrica, e mapeamentos conformes como o mapeamento de Joukowski transformam escoamentos simples em torno de círculos em escoamentos em torno de formas semelhantes a perfis aerodinâmicos.
 
-## Complex potential of uniform flow and a source
+## Potencial complexo de escoamento uniforme e de uma fonte
 
-The complex potential $W(z) = Uz + (m/(2\pi))\ln z$ combines a uniform stream along x and a point source of strength $m$ at the origin. The complex velocity is $dW/dz = U + m/(2\pi z)$. At $z = x + iy$, this gives $u = U + (m/(2\pi))x/r^2$ and $v = (m/(2\pi))y/r^2$ with $r^2 = x^2 + y^2$. With $U = 10\text{ m/s}$, $m = 20\text{ m}^2/\text{s}$, $x = 2\text{ m}$ and $y = 1\text{ m}$, $u = 10 + 0.637 = 10.64\text{ m/s}$ and $v = 0.318\text{ m/s}$, giving speed $\sqrt{u^2+v^2} = 10.64\text{ m/s}$. Analyticity of $W$ guarantees that the resulting velocity field is both incompressible and irrotational.
+O potencial complexo $W(z) = Uz + (m/(2\pi))\ln z$ combina um escoamento uniforme ao longo de x e uma fonte pontual de intensidade $m$ na origem. A velocidade complexa é $dW/dz = U + m/(2\pi z)$. Em $z = x + iy$, isso fornece $u = U + (m/(2\pi))x/r^2$ e $v = (m/(2\pi))y/r^2$ com $r^2 = x^2 + y^2$. Com $U = 10\text{ m/s}$, $m = 20\text{ m}^2/\text{s}$, $x = 2\text{ m}$ e $y = 1\text{ m}$, $u = 10 + 0{,}637 = 10{,}64\text{ m/s}$ e $v = 0{,}318\text{ m/s}$, resultando em velocidade $\sqrt{u^2+v^2} = 10{,}64\text{ m/s}$. A analiticidade de $W$ garante que o campo de velocidade resultante é tanto incompressível quanto irrotacional.
 
-## Complex velocity from an analytic polynomial potential
+## Velocidade complexa a partir de um potencial polinomial analítico
 
-For $W(z) = Az^2 + Bz$ with $z = x + iy$, differentiating gives $dW/dz = 2Az + B$. Writing $u - iv = 2A(x+iy) + B = (2Ax+B) + i(2Ay)$ gives $u = 2Ax + B$ and $v = -2Ay$. With $A = 0.5\text{ s}^{-1}$, $B = 1\text{ m/s}$, $x = 2\text{ m}$ and $y = 1\text{ m}$, $u = 2(0.5)(2) + 1 = 3\text{ m/s}$ and $v = -2(0.5)(1) = -1\text{ m/s}$, so speed is $\sqrt{3^2+(-1)^2} = 3.16\text{ m/s}$. The imaginary part of the complex velocity carries the minus sign on v because $dW/dz = u - iv$ under the convention $W = \phi + i\psi$ with $u = \partial_x\phi$ and $\phi_x = \psi_y$.
+Para $W(z) = Az^2 + Bz$ com $z = x + iy$, a diferenciação fornece $dW/dz = 2Az + B$. Escrevendo $u - iv = 2A(x+iy) + B = (2Ax+B) + i(2Ay)$, obtém-se $u = 2Ax + B$ e $v = -2Ay$. Com $A = 0{,}5\text{ s}^{-1}$, $B = 1\text{ m/s}$, $x = 2\text{ m}$ e $y = 1\text{ m}$, $u = 2(0{,}5)(2) + 1 = 3\text{ m/s}$ e $v = -2(0{,}5)(1) = -1\text{ m/s}$, de modo que a velocidade é $\sqrt{3^2+(-1)^2} = 3{,}16\text{ m/s}$. A parte imaginária da velocidade complexa carrega o sinal negativo em v porque $dW/dz = u - iv$ sob a convenção $W = \phi + i\psi$ com $u = \partial_x\phi$ e $\phi_x = \psi_y$.
 
-## Joukowski map of a circular cylinder
+## Mapeamento de Joukowski de um cilindro circular
 
-The Joukowski map $z = \zeta + a^2/\zeta$ transforms a circle $|\zeta| = R$ in the auxiliary plane into an ellipse in the physical z plane. Writing $\zeta = Re^{i\theta}$, the image is
+O mapeamento de Joukowski $z = \zeta + a^2/\zeta$ transforma um círculo $|\zeta| = R$ no plano auxiliar em uma elipse no plano físico z. Escrevendo $\zeta = Re^{i\theta}$, a imagem é
 $$x = \left(R + \frac{a^2}{R}\right)\cos\theta,\qquad y = \left(R - \frac{a^2}{R}\right)\sin\theta.$$
-For $R = 1.0\text{ m}$, $a = 0.5\text{ m}$ and $\theta = 90^\circ$, the y coordinate is $y = (1.0 - 0.25/1.0)(1) = 0.75\text{ m}$. When $a = R$ the map sends the circle to the flat segment $y = 0$, $x = 2R\cos\theta$, the degenerate limit used to generate a flat plate; shifting the circle centre produces a cambered Joukowski airfoil shape with a sharp trailing edge. Conformal mapping preserves angles and harmonic potential flow, so a known circle flow maps directly to flow around the airfoil with circulation set by the Kutta condition.
+Para $R = 1{,}0\text{ m}$, $a = 0{,}5\text{ m}$ e $\theta = 90^\circ$, a coordenada y é $y = (1{,}0 - 0{,}25/1{,}0)(1) = 0{,}75\text{ m}$. Quando $a = R$, o mapeamento envia o círculo ao segmento plano $y = 0$, $x = 2R\cos\theta$, o limite degenerado usado para gerar uma placa plana; deslocar o centro do círculo produz uma forma de perfil aerodinâmico de Joukowski com curvatura e um bordo de fuga afiado. O mapeamento conforme preserva ângulos e o escoamento potencial harmônico, de modo que um escoamento conhecido em torno de um círculo se mapeia diretamente para o escoamento em torno do perfil aerodinâmico com circulação determinada pela condição de Kutta.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-A two-dimensional incompressible irrotational flow has a harmonic velocity potential $\phi$ and a stream function $\psi$ satisfying $\phi_x = u = \psi_y$ and $\phi_y = v = -\psi_x$. These are the Cauchy-Riemann equations for the analytic function $W(z) = \phi + i\psi$ of $z = x + iy$. Differentiating gives the complex velocity $dW/dz = \phi_x + i\psi_x = u - iv$. Because $W$ is analytic, its real and imaginary parts are harmonic, so any analytic $W$ generates a valid potential flow wherever it is analytic and single-valued. Elementary potentials include uniform flow $W = Uz$, source $W = (m/(2\pi))\ln z$, vortex $W = -i(\Gamma/(2\pi))\ln z$ and doublet $W = \kappa/z$. Complex velocity of the source is $m/(2\pi z)$, whose real part gives radial outflow. The Joukowski map $z = \zeta + a^2/\zeta$ is analytic except at $\zeta = 0$ and maps circles not containing the branch cut to ellipses; the derivative $dz/d\zeta = 1 - a^2/\zeta^2$ vanishes at $\zeta = \pm a$, creating the sharp trailing edge when the circle passes through $\zeta = a$.
+Um escoamento bidimensional incompressível e irrotacional tem um potencial de velocidade harmônico $\phi$ e uma função corrente $\psi$ satisfazendo $\phi_x = u = \psi_y$ e $\phi_y = v = -\psi_x$. Essas são as equações de Cauchy-Riemann para a função analítica $W(z) = \phi + i\psi$ de $z = x + iy$. A diferenciação fornece a velocidade complexa $dW/dz = \phi_x + i\psi_x = u - iv$. Como $W$ é analítica, suas partes real e imaginária são harmônicas, de modo que qualquer $W$ analítica gera um escoamento potencial válido onde quer que seja analítica e unívoca. Potenciais elementares incluem escoamento uniforme $W = Uz$, fonte $W = (m/(2\pi))\ln z$, vórtice $W = -i(\Gamma/(2\pi))\ln z$ e dipolo $W = \kappa/z$. A velocidade complexa da fonte é $m/(2\pi z)$, cuja parte real fornece o escoamento radial de saída. O mapeamento de Joukowski $z = \zeta + a^2/\zeta$ é analítico exceto em $\zeta = 0$ e mapeia círculos que não contêm o corte de ramificação em elipses; a derivada $dz/d\zeta = 1 - a^2/\zeta^2$ se anula em $\zeta = \pm a$, criando o bordo de fuga afiado quando o círculo passa por $\zeta = a$.
 
-## Derivation
+## Dedução
 
-Differentiate a complex potential term by term using $d(z^n)/dz = nz^{n-1}$ and $d(\ln z)/dz = 1/z$. For $W = Uz + (m/(2\pi))\ln z$, invert the logarithmic derivative using $1/z = (x-iy)/(x^2+y^2)$ to separate real and imaginary parts: $dW/dz = U + (m/(2\pi))(x-iy)/r^2$, so $u = U + mx/(2\pi r^2)$ and $-v = -my/(2\pi r^2)$ giving $v = my/(2\pi r^2)$. For $W = Az^2 + Bz$, $dW/dz = 2Az + B$; substituting $z = x+iy$ gives real part $2Ax+B$ and imaginary part $2Ay$, and comparison with $u - iv$ sets $u = 2Ax+B$, $v = -2Ay$. For the Joukowski map, set $\zeta = Re^{i\theta}$ and compute $1/\zeta = R^{-1}e^{-i\theta}$; then $z = (R + a^2/R)\cos\theta + i(R - a^2/R)\sin\theta$, which gives the ellipse formula directly.
+Diferencie um termo de potencial complexo termo a termo usando $d(z^n)/dz = nz^{n-1}$ e $d(\ln z)/dz = 1/z$. Para $W = Uz + (m/(2\pi))\ln z$, inverta a derivada logarítmica usando $1/z = (x-iy)/(x^2+y^2)$ para separar as partes real e imaginária: $dW/dz = U + (m/(2\pi))(x-iy)/r^2$, de modo que $u = U + mx/(2\pi r^2)$ e $-v = -my/(2\pi r^2)$, resultando em $v = my/(2\pi r^2)$. Para $W = Az^2 + Bz$, $dW/dz = 2Az + B$; substituindo $z = x+iy$, obtém-se a parte real $2Ax+B$ e a parte imaginária $2Ay$, e a comparação com $u - iv$ estabelece $u = 2Ax+B$, $v = -2Ay$. Para o mapeamento de Joukowski, faça $\zeta = Re^{i\theta}$ e calcule $1/\zeta = R^{-1}e^{-i\theta}$; então $z = (R + a^2/R)\cos\theta + i(R - a^2/R)\sin\theta$, o que fornece diretamente a fórmula da elipse.
 
-## Worked example
+## Exemplo resolvido
 
-A complex potential $W = 10z + (20/(2\pi))\ln z$ has units of m²/s. Find the speed at $z = 2 + i$ m. Then find speed for $W = 0.5z^2 + z$ at the same point, and the image of $R = 1\text{ m}$, $a = 0.5\text{ m}$, $\theta = 90^\circ$ under the Joukowski map.
-1. Source field: $r^2 = 5$, $u = 10 + 20(2)/(2\pi(5)) = 11.27\text{ m/s}$, $v = 20(1)/(2\pi(5)) = 0.637\text{ m/s}$, speed $= 11.29\text{ m/s}$.
-2. Polynomial field: $u = 2(0.5)(2) + 1 = 3\text{ m/s}$, $v = -2(0.5)(1) = -1\text{ m/s}$, speed $= 3.16\text{ m/s}$.
-3. Joukowski image: $y = (R - a^2/R)\sin\theta = (1 - 0.25)(1) = 0.75\text{ m}$.
-The imaginary part of $dW/dz$ is not v; it equals $-v$ under the $W = \phi+i\psi$ convention.
+Um potencial complexo $W = 10z + (20/(2\pi))\ln z$ tem unidades de m²/s. Encontre a velocidade em $z = 2 + i$ m. Em seguida, encontre a velocidade para $W = 0{,}5z^2 + z$ no mesmo ponto, e a imagem de $R = 1\text{ m}$, $a = 0{,}5\text{ m}$, $\theta = 90^\circ$ sob o mapeamento de Joukowski.
+1. Campo da fonte: $r^2 = 5$, $u = 10 + 20(2)/(2\pi(5)) = 11{,}27\text{ m/s}$, $v = 20(1)/(2\pi(5)) = 0{,}637\text{ m/s}$, velocidade $= 11{,}29\text{ m/s}$.
+2. Campo polinomial: $u = 2(0{,}5)(2) + 1 = 3\text{ m/s}$, $v = -2(0{,}5)(1) = -1\text{ m/s}$, velocidade $= 3{,}16\text{ m/s}$.
+3. Imagem de Joukowski: $y = (R - a^2/R)\sin\theta = (1 - 0{,}25)(1) = 0{,}75\text{ m}$.
+A parte imaginária de $dW/dz$ não é v; ela é igual a $-v$ sob a convenção $W = \phi+i\psi$.
 
-## Counterexample
+## Contraexemplo
 
-A student takes the complex velocity $dW/dz$ of $W = Uz$ as $U$ and writes $v = U$ instead of $v = 0$, because they read the complex number as a vector in the velocity plane. The complex velocity is $U + 0i = u - iv$, so $u = U$ and $v = 0$; misreading the imaginary part confuses the sign and component. Another counterexample is applying the Joukowski map to a circle that encloses the branch point $\zeta = 0$; the map is not single-valued around that circle and the image is not a closed simple airfoil, so the conformal construction fails when the circle does not pass appropriately relative to the branch cut.
+Um estudante toma a velocidade complexa $dW/dz$ de $W = Uz$ como $U$ e escreve $v = U$ em vez de $v = 0$, porque lê o número complexo como um vetor no plano de velocidades. A velocidade complexa é $U + 0i = u - iv$, de modo que $u = U$ e $v = 0$; interpretar mal a parte imaginária confunde o sinal e a componente. Outro contraexemplo é aplicar o mapeamento de Joukowski a um círculo que envolve o ponto de ramificação $\zeta = 0$; o mapeamento não é unívoco em torno desse círculo e a imagem não é um perfil aerodinâmico simples e fechado, de modo que a construção conforme falha quando o círculo não passa adequadamente em relação ao corte de ramificação.
 
-## Common mistake
+## Erro comum
 
-Confusing $dW/dz = u - iv$ with $u + iv$ reverses the sign of the vertical velocity and changes the direction of circulation and lift. Treating the logarithm in a complex potential as single-valued around the origin misses the multivalued angle term that represents a source or vortex circulation. In the Joukowski map, using $R + a^2/R$ for the y semi-axis instead of $R - a^2/R$ swaps the ellipse axes, and forgetting that the map sends a circle to a flat plate at $a = R$ misidentifies the degenerate limit.
+Confundir $dW/dz = u - iv$ com $u + iv$ inverte o sinal da velocidade vertical e altera a direção da circulação e da sustentação. Tratar o logaritmo em um potencial complexo como unívoco em torno da origem ignora o termo angular multivalente que representa uma fonte ou a circulação de um vórtice. No mapeamento de Joukowski, usar $R + a^2/R$ para o semieixo y em vez de $R - a^2/R$ troca os eixos da elipse, e esquecer que o mapeamento envia um círculo a uma placa plana quando $a = R$ identifica incorretamente o limite degenerado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Potential flow and Velocity potentials and Laplace flow and Analytic functions of a complex variable. It provides the foundation for Kutta-Joukowski lift, conformal airfoil design and two-dimensional panel methods.
+Esta lição se baseia em Escoamento potencial e potenciais de velocidade e escoamento de Laplace e Funções analíticas de uma variável complexa. Ela fornece a base para a sustentação de Kutta-Joukowski, o projeto conforme de perfis aerodinâmicos e os métodos de painéis bidimensionais.

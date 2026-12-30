@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ratio",
-    "section": "The ratio",
+    "label": "A razão",
+    "section": "A razão",
     "subgoals": [
-      "Compute actual reduction",
-      "Compute predicted reduction",
-      "Form the ratio"
+      "Calcular a redução real",
+      "Calcular a redução prevista",
+      "Formar a razão"
     ]
   },
   {
-    "label": "The subproblem",
-    "section": "The subproblem",
+    "label": "O subproblema",
+    "section": "O subproblema",
     "subgoals": [
-      "Solve in the ball",
-      "Use a dogleg path",
-      "Reach the boundary"
+      "Resolver na bola",
+      "Usar um caminho dogleg",
+      "Alcançar a fronteira"
     ]
   },
   {
-    "label": "Robustness",
-    "section": "Robustness",
+    "label": "Robustez",
+    "section": "Robustez",
     "subgoals": [
-      "Bound every step",
-      "Prove global convergence",
-      "Compare with line search"
+      "Limitar cada passo",
+      "Provar a convergência global",
+      "Comparar com a busca linear"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Geometric distance to real poles and zeros",
-    "section": "Geometric distance to real poles and zeros",
+    "label": "Distância geométrica a polos e zeros reais",
+    "section": "Distância geométrica a polos e zeros reais",
     "subgoals": [
-      "Compute a first-order low-pass magnitude from pole distance",
-      "Compare DC and corner-frequency gain of a real pole",
-      "State the pole location corresponding to a given corner frequency"
+      "Calcular o módulo de um filtro passa-baixa de primeira ordem a partir da distância ao polo",
+      "Comparar o ganho em CC e na frequência de canto de um polo real",
+      "Determinar a posição do polo correspondente a uma dada frequência de canto"
     ]
   },
   {
-    "label": "Lead network magnitude from zero and pole distances",
-    "section": "Lead network magnitude from zero and pole distances",
+    "label": "Módulo de uma rede de avanço a partir das distâncias ao zero e ao polo",
+    "section": "Módulo de uma rede de avanço a partir das distâncias ao zero e ao polo",
     "subgoals": [
-      "Calculate numerator and denominator distances at a test frequency",
-      "Combine zero and pole distances with the gain K",
-      "Describe high-frequency gain limit of a lead network"
+      "Calcular as distâncias do numerador e do denominador em uma frequência de teste",
+      "Combinar as distâncias ao zero e ao polo com o ganho K",
+      "Descrever o limite de ganho em alta frequência de uma rede de avanço"
     ]
   },
   {
-    "label": "Discrete-time magnitude on the unit circle",
-    "section": "Discrete-time magnitude on the unit circle",
+    "label": "Módulo em tempo discreto sobre a circunferência unitária",
+    "section": "Módulo em tempo discreto no círculo unitário",
     "subgoals": [
-      "Evaluate 1/(1-r e^{-j Omega}) at Omega equal to pi",
-      "Compute the distance from the unit circle point -1 to a real pole r",
-      "Compare magnitudes at DC and Nyquist for a stable real pole"
+      "Calcular 1/(1-r e^{-j Omega}) em Omega igual a pi",
+      "Calcular a distância do ponto -1 da circunferência unitária a um polo real r",
+      "Comparar os módulos em CC e em Nyquist para um polo real estável"
     ]
   }
 ]

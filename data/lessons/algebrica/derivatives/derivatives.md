@@ -1,77 +1,77 @@
-> Content sourced from [Algebrica](https://algebrica.org/derivatives/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/derivatives/), CC BY-NC 4.0
 
-## Introduction to derivatives
+## Introdução às derivadas
 
-Consider a function \( y = f(x) \) defined on an interval \( [a,b] \). The derivative of \( f \) at a point \( c \in (a,b) \), denoted by \( f'(c) \), is defined, if the limit exists and is finite, as the limit of the [difference quotient](<../difference-quotient/>) as \( h \to 0 \):
+Considere uma função \( y = f(x) \) definida em um intervalo \( [a,b] \). A derivada de \( f \) em um ponto \( c \in (a,b) \), denotada por \( f'(c) \), é definida, se o limite existir e for finito, como o limite do [quociente de diferenças](<../difference-quotient/>) quando \( h \to 0 \):
 
 \[f'(c) = \lim_{h \to 0} \frac{f(c+h) - f(c)}{h} \]
 
-If this limit exists for every \( x \) in an interval, then the derivative defines a new function \( f'(x) \), called the derivative of \( f \). The value \( f'(x) \) represents the slope of the tangent line to the graph of \( f \) at the point \( x \).
+Se esse limite existir para todo \( x \) em um intervalo, então a derivada define uma nova função \( f'(x) \), chamada de derivada de \( f \). O valor \( f'(x) \) representa o coeficiente angular da reta tangente ao gráfico de \( f \) no ponto \( x \).
 
 
-When \( h \to 0 \), the point \( B \) approaches the point \( A \), and the [line](<../lines/>) \( AB \) becomes the tangent line to the curve at point \( A \). The slope of the tangent line at \( A \) is called the derivative of the function at point \( c \).
+Quando \( h \to 0 \), o ponto \( B \) se aproxima do ponto \( A \), e a [reta](<../lines/>) \( AB \) se torna a reta tangente à curva no ponto \( A \). O coeficiente angular da reta tangente em \( A \) é chamado de derivada da função no ponto \( c \).
 
 ![](/diagrams/algebrica/derivatives-1.png)
 
-With reference to the tangent at point \(A\) of the function \( y = mx + q \), the derivative \( f'(x) \) represents the value of the slope coefficient \( m \).
+Com referência à tangente no ponto \(A\) da função \( y = mx + q \), a derivada \( f'(x) \) representa o valor do coeficiente angular \( m \).
 
 
-A function is differentiable at a point \(c\) if the derivative \(f' \left(c \right)\) exists. If a function is differentiable:
+Uma função é diferenciável em um ponto \(c\) se a derivada \(f' \left(c \right)\) existe. Se uma função é diferenciável:
 
-  * The function is defined in a neighborhood of the point \(c\).
-  * The limit of the [difference quotient](<../difference-quotient>), with respect to \(c\), exists and is finite as \( h \to 0 \).
-  * The right-hand and left-hand limits of the difference quotient exist and are equal.
+  * A função está definida em uma vizinhança do ponto \(c\).
+  * O limite do [quociente de diferenças](<../difference-quotient>), em relação a \(c\), existe e é finito quando \( h \to 0 \).
+  * Os limites laterais à direita e à esquerda do quociente de diferenças existem e são iguais.
 
 
-The inverse operation of differentiation is [integration](<../indefinite-integrals/>). This deep connection between derivatives and integrals is formalized by the [Fundamental Theorem of Calculus](<../fundamental-theorem-of-calculus/>), which establishes that differentiation and integration are inverse processes.
+A operação inversa da diferenciação é a [integração](<../indefinite-integrals/>). Essa conexão profunda entre derivadas e integrais é formalizada pelo [Teorema Fundamental do Cálculo](<../fundamental-theorem-of-calculus/>), que estabelece que a diferenciação e a integração são processos inversos.
 
-##### Derivatives play a fundamental role in physics as well. A classic example is [velocity](<../velocity>), which is defined as the derivative of position with respect to time. This simple concept forms the basis for understanding motion and change in the physical world.
+##### As derivadas desempenham um papel fundamental também na física. Um exemplo clássico é a [velocidade](<../velocity>), que é definida como a derivada da posição em relação ao tempo. Esse conceito simples forma a base para a compreensão do movimento e da mudança no mundo físico.
 
-If a function \( f(x) \) is differentiable at a point \( c \), then the function is also [continuous](<../continuous-functions/>) at that point. However, not all functions that are continuous at a point \( c \) are differentiable. In other words, differentiable functions form a subset of continuous functions.
+Se uma função \( f(x) \) é diferenciável em um ponto \( c \), então a função também é [contínua](<../continuous-functions/>) nesse ponto. No entanto, nem todas as funções que são contínuas em um ponto \( c \) são diferenciáveis. Em outras palavras, as funções diferenciáveis formam um subconjunto das funções contínuas.
 
-## Example 1
+## Exemplo 1
 
-Let’s calculate the derivative of the function \( f(x) = 2x^2-3x \) at \( c = 2 \) using the definition of the derivative.
+Vamos calcular a derivada da função \( f(x) = 2x^2-3x \) em \( c = 2 \) usando a definição de derivada.
 
 \[f'(2) = \lim_{h \to 0} \frac{f(2+h) - f(2)}{h} \]
 
 
-Let’s calculate the value of \( f(2+h) \):
+Vamos calcular o valor de \( f(2+h) \):
 
 \[\begin{aligned} f(2+h) &= 2(2+h)^2 - 3(2+h) \\\\[0.5em] &= 2(4 + 4h + h^2)-3(2 + h) \\\\[0.5em] &= 8 + 8h + 2h^2-6-3h \\\\[0.5em] &= 2 + 5h + 2h^2 \end{aligned} \]
 
 
-Now, calculate the value of \( f(2) \):
+Agora, calcule o valor de \( f(2) \):
 
 \[f(2) = 2(2^2)-3(2) = 8-6 = 2 \]
 
 
-Next, calculate the difference \( f(2+h)-f(2) \):
+Em seguida, calcule a diferença \( f(2+h)-f(2) \):
 
 \[f(2+h)-f(2) = (2 + 5h + 2h^2)-2 = 5h + 2h^2 \]
 
-Now, calculate the difference quotient:
+Agora, calcule o quociente de diferenças:
 
 \[\frac{f(2+h)-f(2)}{h} = \frac{5h + 2h^2}{h} = 5 + 2h \]
 
 
-Finally, calculate the limit:
+Por fim, calcule o limite:
 
 \[\lim_{h \to 0} (5 + 2h) = 5\]
 
-Thus, the derivative of \( f(x) = 2x^2 - 3x \) at \( c = 2 \) is: \[f'(2) = 5 \]
+Assim, a derivada de \( f(x) = 2x^2 - 3x \) em \( c = 2 \) é: \[f'(2) = 5 \]
 
-## Right-hand and left-hand derivatives
+## Derivadas à direita e à esquerda
 
-Since the derivative is the limit of the difference quotient, as in the case of limits, it is possible to define the **right-hand** and **left-hand derivatives** of a function \(y=f(x)\).
+Como a derivada é o limite do quociente de diferenças, assim como no caso dos limites, é possível definir as **derivadas à direita** e **à esquerda** de uma função \(y=f(x)\).
 
-The right-hand derivative is: \[f_{+}^{\prime} \left(c \right) = \lim_{h \to 0^+} \frac{f(c+h)-f \left(c \right)}{h} \]
+A derivada à direita é: \[f_{+}^{\prime} \left(c \right) = \lim_{h \to 0^+} \frac{f(c+h)-f \left(c \right)}{h} \]
 
-The left-hand derivative is: \[f_{-}^{\prime} \left(c \right) = \lim_{h \to 0^-} \frac{f(c+h)-f \left(c \right)}{h} \]
+A derivada à esquerda é: \[f_{-}^{\prime} \left(c \right) = \lim_{h \to 0^-} \frac{f(c+h)-f \left(c \right)}{h} \]
 
-A function is differentiable at a point \(c\) if the right-hand derivative and the left-hand derivative at the point exist and are equal to each other. More generally, a function \( y = f(x) \) is differentiable on an interval \([A, B]\) if it is differentiable at all interior points of the interval and if the right-hand derivative at point \(A\) and the left-hand derivative at point \(B\) exist and are finite.
+Uma função é diferenciável em um ponto \(c\) se a derivada à direita e a derivada à esquerda no ponto existem e são iguais entre si. De modo mais geral, uma função \( y = f(x) \) é diferenciável em um intervalo \([A, B]\) se for diferenciável em todos os pontos interiores do intervalo e se a derivada à direita no ponto \(A\) e a derivada à esquerda no ponto \(B\) existem e são finitas.
 
-## Fundamental derivatives
+## Derivadas fundamentais
 
   * \[f(x) = c \quad f'(x) = 0 \]
 
@@ -106,136 +106,136 @@ A function is differentiable at a point \(c\) if the right-hand derivative and t
   * \[f(x) = \text{arccot}(x) \quad f'(x) = \frac{-1}{1 + x^2} \]
 
 
-##### \( f(x) = c \); Derivative: \( f'(x) = 0 \), since a line \( y = c \) is parallel to the x-axis, its slope \( m \) is equal to 0.
+##### \( f(x) = c \); Derivada: \( f'(x) = 0 \), como a reta \( y = c \) é paralela ao eixo x, seu coeficiente angular \( m \) é igual a 0.
 
-##### \( f(x) = x \); Derivative: \( f'(x) = 1 \). The function \( y = x \) is the bisector of the first and third quadrants, and its slope \( m \) is equal to 1.
+##### \( f(x) = x \); Derivada: \( f'(x) = 1 \). A função \( y = x \) é a bissetriz do primeiro e do terceiro quadrantes, e seu coeficiente angular \( m \) é igual a 1.
 
-##### \( f(x) = x^a \), \( a \in \mathbb{R}, x > 0 \); Derivative: \( f'(x) = ax^{a-1} \)
+##### \( f(x) = x^a \), \( a \in \mathbb{R}, x > 0 \); Derivada: \( f'(x) = ax^{a-1} \)
 
-## Operations with derivatives
+## Operações com derivadas
 
-The derivative of the product of a constant \( c \) and a differentiable function \( f(x) \) is equal to the product of the constant and the derivative of the function. This is expressed as:
+A derivada do produto de uma constante \( c \) por uma função diferenciável \( f(x) \) é igual ao produto da constante pela derivada da função. Isso é expresso como:
 
 \[D[c \cdot f(x)] = c \cdot f'(x) \]
 
-For example, if \( c = 3 \) and \( f(x) = x^2 \), then:
+Por exemplo, se \( c = 3 \) e \( f(x) = x^2 \), então:
 
 \[D[3 \cdot x^2] = 3 \cdot f'[x^2] = 3 \cdot 2x = 6x \]
 
 
-The derivative of the sum of two functions \( f(x) \) and \( g(x) \) is equal to the sum of their derivatives. This is expressed as:
+A derivada da soma de duas funções \( f(x) \) e \( g(x) \) é igual à soma de suas derivadas. Isso é expresso como:
 
 \[D[f(x) + g(x)] = f'(x) + g'(x) \]
 
-For example, if \( f(x) = x^2 \) and \( g(x) = 3x \), then:
+Por exemplo, se \( f(x) = x^2 \) e \( g(x) = 3x \), então:
 
 \[D[x^2 + 3x] = f'(x^2) + g'(3x) = 2x + 3 \]
 
 
-The derivative of the product of two functions \( f(x) \) and \( g(x) \) is given by the product rule. This is expressed as:
+A derivada do produto de duas funções \( f(x) \) e \( g(x) \) é dada pela regra do produto. Isso é expresso como:
 
 \[D[f(x) \cdot g(x)] = f'(x) \cdot g(x) + f(x) \cdot g'(x) \]
 
-For example, if \( f(x) = x^2 \) and \( g(x) = 3x \), then:
+Por exemplo, se \( f(x) = x^2 \) e \( g(x) = 3x \), então:
 
 \[\begin{aligned} D[x^2 \cdot 3x] &= f'(x^2) \cdot g(3x) + f(x^2) \cdot g'(3x)\\\\[0.5em] & = 2x \cdot 3x + x^2 \cdot 3 \\\\[0.5em] & = 6x^2 + 3x^2 = 9x^2\\\ \end{aligned} \]
 
 
-The derivative of the quotient of two functions \( f(x) \) and \( g(x) \), where \( g(x) \neq 0 \), is given by the quotient rule. This is expressed as:
+A derivada do quociente de duas funções \( f(x) \) e \( g(x) \), em que \( g(x) \neq 0 \), é dada pela regra do quociente. Isso é expresso como:
 
 \[D\left[\frac{f(x)}{g(x)}\right] = \frac{f'(x) \cdot g(x)-f(x) \cdot g'(x)}{g^2(x)} \]
 
-For example, if \( f(x) = x^2 \) and \( g(x) = 3x + 1 \), then:
+Por exemplo, se \( f(x) = x^2 \) e \( g(x) = 3x + 1 \), então:
 
 \[\begin{aligned} D\left[\frac{x^2}{3x + 1}\right] &= \frac{2x \cdot (3x + 1)-x^2 \cdot 3}{(3x + 1)^2}\\\\[0.5em] &= \frac{6x^2 + 2x-3x^2}{(3x + 1)^2} \\\\[0.5em] &= \frac{3x^2 + 2x}{(3x + 1)^2}\\\\[0.5em] \end{aligned} \]
 
 
-The derivative of the reciprocal of a function \( f(x) \), where \( f(x) \neq 0 \), is given by:
+A derivada do inverso de uma função \( f(x) \), em que \( f(x) \neq 0 \), é dada por:
 
 \[D\left[\frac{1}{f(x)}\right] = -\frac{f'(x)}{f^2(x)} \]
 
-For example, if \( f(x) = 3x + 1 \), then:
+Por exemplo, se \( f(x) = 3x + 1 \), então:
 
 \[D\left[\frac{1}{3x + 1}\right] = -\frac{3}{(3x + 1)^2} \]
 
 
-When differentiating a composition of two functions, these rules are not sufficient. In that case, it is necessary to apply the [derivative of a composite function](<../the-derivative-of-a-composite-function/>), also known as the chain rule.
+Ao diferenciar uma composição de duas funções, essas regras não são suficientes. Nesse caso, é necessário aplicar a [derivada de uma função composta](<../the-derivative-of-a-composite-function/>), também conhecida como regra da cadeia.
 
-## Higher-order derivatives
+## Derivadas de ordem superior
 
-In general, the derivatives we have discussed so far are the first derivatives of a function \( y = f(x) \). The differentiation process can be iterated to compute the higher-order derivatives of a first derivative, such as the second derivative and the third derivative.
+Em geral, as derivadas que discutimos até agora são as derivadas primeiras de uma função \( y = f(x) \). O processo de diferenciação pode ser iterado para calcular as derivadas de ordem superior de uma derivada primeira, como a derivada segunda e a derivada terceira.
 
-For example, let the function \( y = f(x) = 3x^3 - 2x^2 + 1 \).
+Por exemplo, seja a função \( y = f(x) = 3x^3 - 2x^2 + 1 \).
 
-  * The first derivative of the function is: \[f'(x) = 9x^2 - 4x \]
+  * A derivada primeira da função é: \[f'(x) = 9x^2 - 4x \]
 
-  * The second derivative is: \[f''(x) = 18x - 4 \]
+  * A derivada segunda é: \[f''(x) = 18x - 4 \]
 
-  * The third derivative \[f^{\prime \prime \prime}(x) = 18 \]
-
-
-First and second derivatives play a fundamental role in analyzing the local behavior of functions, particularly in identifying [minimum and maximum points](<../maximum-minimum-and-inflection-points/>), as well as inflection points.
-
-## Key theorems in differential calculus
-
-Derivatives are also at the foundation of some of the most important theorems in differential calculus.
-
-  * [Weierstrass’s Theorem](<../weierstrass-theorem/>) guarantees that a continuous function on a closed and bounded interval attains both its maximum and minimum values.
-  * [Fermat’s Theorem](<../fermats-theorem/>) establishes a necessary condition for local extrema.
-  * [Rolle’s Theorem](<../rolles-theorem/>) and [Lagrange’s Theorem](<../lagranges-theorem/>), also known as the Mean Value Theorem, describe fundamental properties of differentiable functions on a closed interval.
-  * Further generalizations are provided by [Cauchy’s Theorem](<../cauchy-theorem//>) and [L’Hôpital’s Rule](<../hopital-rule//>), which extends the use of derivatives to the evaluation of [indeterminate forms](<../indeterminate-forms/>) of limits.
+  * A derivada terceira \[f^{\prime \prime \prime}(x) = 18 \]
 
 
-## Equation of the tangent line
+As derivadas primeira e segunda desempenham um papel fundamental na análise do comportamento local das funções, particularmente na identificação de [pontos de mínimo e máximo](<../maximum-minimum-and-inflection-points/>), bem como de pontos de inflexão.
 
-The slope of the tangent line to the graph of a function \( f(x) \) at a point \( x_0 \) is given by the derivative \( f'(x_0) \). This value represents the instantaneous rate of change of the function at that point and coincides with the limit of the slopes of the secant lines approaching \( x_0 \).
+## Teoremas fundamentais do cálculo diferencial
 
-More precisely, if we consider a second point \( x_0 + h \), the slope of the secant line through the points \( (x_0, f(x_0)) \) and \( (x_0 + h, f(x_0 + h)) \) is:
+As derivadas também estão na base de alguns dos teoremas mais importantes do cálculo diferencial.
+
+  * O [Teorema de Weierstrass](<../weierstrass-theorem/>) garante que uma função contínua em um intervalo fechado e limitado atinge tanto seu valor máximo quanto seu valor mínimo.
+  * O [Teorema de Fermat](<../fermats-theorem/>) estabelece uma condição necessária para extremos locais.
+  * O [Teorema de Rolle](<../rolles-theorem/>) e o [Teorema de Lagrange](<../lagranges-theorem/>), também conhecido como Teorema do Valor Médio, descrevem propriedades fundamentais de funções diferenciáveis em um intervalo fechado.
+  * Generalizações adicionais são fornecidas pelo [Teorema de Cauchy](<../cauchy-theorem//>) e pela [Regra de L'Hôpital](<../hopital-rule//>), que estende o uso das derivadas à avaliação de [formas indeterminadas](<../indeterminate-forms/>) de limites.
+
+
+## Equação da reta tangente
+
+O coeficiente angular da reta tangente ao gráfico de uma função \( f(x) \) em um ponto \( x_0 \) é dado pela derivada \( f'(x_0) \). Esse valor representa a taxa de variação instantânea da função nesse ponto e coincide com o limite dos coeficientes angulares das retas secantes que se aproximam de \( x_0 \).
+
+Mais precisamente, se considerarmos um segundo ponto \( x_0 + h \), o coeficiente angular da reta secante que passa pelos pontos \( (x_0, f(x_0)) \) e \( (x_0 + h, f(x_0 + h)) \) é:
 
 \[\frac{f(x_0 + h) - f(x_0)}{h} \]
 
-If the limit of this expression exists as \( h \to 0 \), the function is differentiable at \( x_0 \), and this limit equals \( f'(x_0) \). The tangent line is therefore understood as the limiting position of the secant lines.
+Se o limite dessa expressão existir quando \( h \to 0 \), a função é diferenciável em \( x_0 \), e esse limite é igual a \( f'(x_0) \). A reta tangente é, portanto, entendida como a posição limite das retas secantes.
 
-If the derivative exists and is finite, the tangent line is not vertical. In that case, its equation can be written in point–slope form. Since the line passes through the point \( (x_0, f(x_0)) \) and has slope \( f'(x_0) \), its equation is:
+Se a derivada existe e é finita, a reta tangente não é vertical. Nesse caso, sua equação pode ser escrita na forma ponto-inclinação. Como a reta passa pelo ponto \( (x_0, f(x_0)) \) e tem coeficiente angular \( f'(x_0) \), sua equação é:
 
 \[y - f(x_0) = f'(x_0)(x - x_0) \]
 
-This linear function provides the best linear approximation of \( f \) near \( x_0 \). In fact, for values of \( x \) close to \( x_0 \), the increment of the function satisfies:
+Essa função linear fornece a melhor aproximação linear de \( f \) nas proximidades de \( x_0 \). De fato, para valores de \( x \) próximos de \( x_0 \), o incremento da função satisfaz:
 
 \[f(x) \approx f(x_0) + f'(x_0)(x - x_0) \]
 
-which expresses the idea that, at sufficiently small scales, a differentiable function behaves approximately like its tangent line.
+o que expressa a ideia de que, em escalas suficientemente pequenas, uma função diferenciável se comporta aproximadamente como sua reta tangente.
 
-## Example 2
+## Exemplo 2
 
-Let us consider the [parabola](<../parabola>) defined by the equation \( y = 2x^2 + 3x \), and determine the tangent line at the point \( P(1, 5) \).
+Consideremos a [parábola](<../parabola>) definida pela equação \( y = 2x^2 + 3x \), e determinemos a reta tangente no ponto \( P(1, 5) \).
 
 
-First, we compute the derivative \( f'(x) \), and we obtain:
+Primeiro, calculamos a derivada \( f'(x) \), e obtemos:
 
 \[2x+3\]
 
-We compute the slope of the tangent line at \( x = 1 \):
+Calculamos o coeficiente angular da reta tangente em \( x = 1 \):
 
 \[f'(1) = 2(1) + 3 = 5 \]
 
-Therefore, the slope of the tangent line is \( m = 5 \). We have:
+Portanto, o coeficiente angular da reta tangente é \( m = 5 \). Temos:
 
 \[y - f(1) = f{\prime}(1)(x - 1) \rightarrow y - 5 = 5(x - 1)\]
 
-Completing the calculations, we obtain the equation of the tangent line:
+Completando os cálculos, obtemos a equação da reta tangente:
 
 \[y = 5x \]
 
-## Partial derivatives
+## Derivadas parciais
 
-Derivatives are fundamental in multivariable calculus. When a function depends on multiple variables, the rate of change with respect to a single variable, while keeping all other variables constant, is described by the partial derivative:
+As derivadas são fundamentais no cálculo de várias variáveis. Quando uma função depende de múltiplas variáveis, a taxa de variação em relação a uma única variável, mantendo todas as outras variáveis constantes, é descrita pela derivada parcial:
 
 \[\frac{\partial f}{\partial x_i}(x_0) \;=\; \lim_{h \to 0} \frac{f(x_1^0, \ldots, x_i^0 + h, \ldots, x_n^0) - f(x_0)}{h} \]
 
-The [vector](<../vectors/>) of all partial derivatives forms the gradient \( \nabla f \), which indicates the direction of the steepest increase of \( f \). For a comprehensive discussion, including higher-order derivatives, Schwarz’s theorem, the Jacobian matrix, and the chain rule for functions of several variables, refer to the entry on [partial derivatives](<../partial-derivatives>).
+O [vetor](<../vectors/>) de todas as derivadas parciais forma o gradiente \( \nabla f \), que indica a direção de maior crescimento de \( f \). Para uma discussão abrangente, incluindo derivadas de ordem superior, o teorema de Schwarz, a matriz jacobiana e a regra da cadeia para funções de várias variáveis, consulte o verbete sobre [derivadas parciais](<../partial-derivatives>).
 
-## Selected references
+## Referências selecionadas
 
   * **MIT OpenCourseWare**. [Single Variable Calculus – Lecture Notes (Derivatives)](https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/pages/lecture-notes/)
 

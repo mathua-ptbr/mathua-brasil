@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and cash-flow weights",
-    "section": "Macaulay and modified duration: definition and assumptions",
+    "label": "Definições e pesos dos fluxos de caixa",
+    "section": "Duração de Macaulay e duração modificada: definição e hipóteses",
     "subgoals": [
-      "Define Macaulay duration as the present-value-weighted average time of bond cash flows",
-      "Define modified duration as Macaulay duration divided by one plus the annual yield",
-      "State the parallel-shift and fixed-cash-flow assumptions behind duration sensitivity"
+      "Definir a duration de Macaulay como o tempo médio ponderado pelo valor presente dos fluxos de caixa do título",
+      "Definir a duration modificada como a duration de Macaulay dividida por um mais o rendimento anual",
+      "Enunciar as hipóteses de deslocamento paralelo e de fluxos de caixa fixos por trás da sensibilidade pela duration"
     ]
   },
   {
-    "label": "Derivative derivation of price sensitivity",
-    "section": "Macaulay and modified duration: derivation and core formulas",
+    "label": "Dedução da sensibilidade do preço pela derivada",
+    "section": "Duração de Macaulay e duração modificada: dedução e fórmulas centrais",
     "subgoals": [
-      "Differentiate the bond price with respect to yield to obtain dP/dy = -D_mod P",
-      "Convert the derivative into the first-order percentage price-change approximation",
-      "Show that present-value weights are positive and sum to one so Macaulay duration is a weighted mean"
+      "Derivar o preço do título em relação ao rendimento para obter dP/dy = -D_mod P",
+      "Converter a derivada na aproximação de primeira ordem da variação percentual do preço",
+      "Mostrar que os pesos do valor presente são positivos e somam um, de modo que a duration de Macaulay é uma média ponderada"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Macaulay and modified duration: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Duração de Macaulay e duração modificada: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute Macaulay and modified duration for a three-year coupon bond from discounted cash flows",
-      "Check the zero-coupon duration and zero-yield boundary where the two durations coincide",
-      "Quantify the error of the duration approximation for a large yield increase"
+      "Calcular a duration de Macaulay e a modificada de um título com cupom de três anos a partir dos fluxos de caixa descontados",
+      "Verificar os casos-limite de duration de cupom zero e de rendimento zero, em que as duas durations coincidem",
+      "Quantificar o erro da aproximação pela duration para um aumento grande do rendimento"
     ]
   }
 ]

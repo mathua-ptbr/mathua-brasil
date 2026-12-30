@@ -1,54 +1,54 @@
-# Warm-up bias, batch means and output confidence intervals
+# Viés de aquecimento, médias de lotes e intervalos de confiança de saída
 
-Steady-state simulation estimates long-run system performance from a finite run, but simulations typically start from an artificial initial condition such as an empty queue. Early observations reflect a transient that biases estimates until the system approaches stationarity. Warm-up deletion removes initial observations and batch means partitions the remaining run into approximately independent blocks to construct confidence intervals without replicating the entire simulation.
+A simulação em estado estacionário estima o desempenho de longo prazo do sistema a partir de uma execução finita, mas as simulações normalmente começam de uma condição inicial artificial, como uma fila vazia. As observações iniciais refletem um transitório que enviesa as estimativas até que o sistema se aproxime da estacionariedade. A exclusão do aquecimento remove as observações iniciais, e as médias de lotes particionam a execução restante em blocos aproximadamente independentes para construir intervalos de confiança sem replicar toda a simulação.
 
-## Definition and notation
+## Definição e notação
 
-Suppose a simulation outputs a stationary time series $Y_1, Y_2, \dots$ after an initial transient. Deleting the first $w$ observations as warm-up yields post-warm-up outputs. If the initial bias is $B$ and decays geometrically by factor $\rho \in (0,1)$ per period, remaining bias after $w$ periods is
+Suponha que uma simulação produza uma série temporal estacionária $Y_1, Y_2, \dots$ após um transitório inicial. Excluir as primeiras $w$ observações como aquecimento produz as saídas pós-aquecimento. Se o viés inicial é $B$ e decai geometricamente por fator $\rho \in (0,1)$ por período, o viés restante após $w$ períodos é
 $$B_w = B \rho^w,$$
-or in percent terms $B(\rho_{\%}/100)^w$ when decay factor is given as a percentage $\rho_{\%}$.
+ou, em termos percentuais, $B(\rho_{\%}/100)^w$ quando o fator de decaimento é dado como porcentagem $\rho_{\%}$.
 
-In the method of batch means, a long post-warm-up run of length $m$ is divided into $b$ consecutive batches of length $k$ with $m = bk$ and batch means $\bar Y_1,\dots,\bar Y_b$ are computed. If batch means are approximately independent normal with sample standard deviation $s_b$, the overall mean estimator has standard error
+No método das médias de lotes, uma longa execução pós-aquecimento de comprimento $m$ é dividida em $b$ lotes consecutivos de comprimento $k$ com $m = bk$, e as médias de lotes $\bar Y_1,\dots,\bar Y_b$ são calculadas. Se as médias de lotes são aproximadamente independentes e normais com desvio padrão amostral $s_b$, o estimador da média global tem erro padrão
 $$\mathrm{SE} = \frac{s_b}{\sqrt{b}}.$$
-An approximate 95 percent confidence interval for the steady-state mean is
+Um intervalo de confiança aproximado de 95 por cento para a média em estado estacionário é
 $$\bar Y \pm z_{0.975}\frac{s_b}{\sqrt{b}}, \qquad z_{0.975} \approx 1.96,$$
-when $b$ is large enough for the normal approximation; for small $b$ use Student-$t$ critical value $t_{b-1,0.975}$. The half-width is $1.96\, s_b/\sqrt{b}$.
+quando $b$ é grande o suficiente para a aproximação normal; para $b$ pequeno, use o valor crítico de Student-$t$ $t_{b-1,0.975}$. A semi-largura é $1.96\, s_b/\sqrt{b}$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Batch-means inference assumes the post-warm-up process is stationary or approximately stationary, the simulation is long enough that batch size $k$ is much larger than the system correlation time so successive batch means are nearly independent and batch means are approximately normally distributed or $b$ is large enough for the central limit theorem. Warm-up deletion assumes the initial output bias decays and that deleting a sufficiently long prefix makes remaining bias negligible relative to desired accuracy. It assumes the simulation run is long enough after warm-up to estimate variance accurately.
+A inferência por médias de lotes pressupõe que o processo pós-aquecimento é estacionário ou aproximadamente estacionário, que a simulação é longa o suficiente para que o tamanho do lote $k$ seja muito maior que o tempo de correlação do sistema, de modo que médias de lotes sucessivas sejam quase independentes, e que as médias de lotes sejam aproximadamente normalmente distribuídas ou que $b$ seja grande o suficiente para o teorema central do limite. A exclusão do aquecimento pressupõe que o viés inicial da saída decai e que excluir um prefixo suficientemente longo torna o viés restante desprezível em relação à precisão desejada. Pressupõe que a execução da simulação é longa o suficiente após o aquecimento para estimar a variância com precisão.
 
-Let $\bar Y = (1/b)\sum_{j=1}^{b}\bar Y_j$ be the average of batch means, which equals the overall post-warm-up sample mean. If the $\bar Y_j$ are independent with common variance $\sigma_b^2$, then
+Seja $\bar Y = (1/b)\sum_{j=1}^{b}\bar Y_j$ a média das médias de lotes, que é igual à média amostral global pós-aquecimento. Se os $\bar Y_j$ são independentes com variância comum $\sigma_b^2$, então
 $$\operatorname{Var}(\bar Y) = \frac{1}{b^2}\sum_{j=1}^{b}\operatorname{Var}(\bar Y_j) = \frac{\sigma_b^2}{b},$$
-so standard error is $\sigma_b/\sqrt{b}$, estimated by $s_b/\sqrt{b}$. The central limit theorem or approximate normality gives $\Pr(|\bar Y - \mu| \le 1.96\, \mathrm{SE}) \approx 0.95$, yielding the confidence interval. Positive correlation between batch means would mean true variance exceeds the independent formula, so batch size must be chosen large enough to make correlation negligible.
+de modo que o erro padrão é $\sigma_b/\sqrt{b}$, estimado por $s_b/\sqrt{b}$. O teorema central do limite ou a normalidade aproximada dá $\Pr(|\bar Y - \mu| \le 1.96\, \mathrm{SE}) \approx 0.95$, produzindo o intervalo de confiança. Correlação positiva entre médias de lotes significaria que a variância verdadeira excede a fórmula de independência, então o tamanho do lote deve ser escolhido grande o suficiente para tornar a correlação desprezível.
 
-Warm-up bias of an empty-start queue is largest at time zero and decays as the queue empties and fills toward stationarity. If $\mathbb{E}[Y_t] = \mu + B\rho^t$ for $t \ge 0$, then after deleting the first $w$ observations, the expectation of remaining observations is $\mu + B\rho^{w+1}/(1-\rho)$ in the worst geometric sum sense and the per-period bias at period $w$ is $B\rho^w$. To make remaining bias small, choose $w$ so $B\rho^w$ is below a target fraction of standard error; since $\rho^w$ decays exponentially, warm-up length grows logarithmically with $B/\epsilon$ for fixed $\rho$. Too short a warm-up leaves positive or negative bias that the confidence interval, which accounts only sampling variability, does not cover.
+O viés de aquecimento de uma fila iniciada vazia é maior no instante zero e decai à medida que a fila se esvazia e se enche em direção à estacionariedade. Se $\mathbb{E}[Y_t] = \mu + B\rho^t$ para $t \ge 0$, então, após excluir as primeiras $w$ observações, a esperança das observações restantes é $\mu + B\rho^{w+1}/(1-\rho)$ no sentido da soma geométrica no pior caso, e o viés por período no período $w$ é $B\rho^w$. Para tornar o viés restante pequeno, escolha $w$ de modo que $B\rho^w$ fique abaixo de uma fração alvo do erro padrão; como $\rho^w$ decai exponencialmente, o comprimento do aquecimento cresce logaritmicamente com $B/\epsilon$ para $\rho$ fixo. Um aquecimento curto demais deixa viés positivo ou negativo que o intervalo de confiança, que considera apenas a variabilidade amostral, não cobre.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Run the simulation with a generous warm-up, inspect time-series plots or cumulative averages to choose a deletion point, discard observations before that point. Partition the remaining run into $b$ batches large enough to reduce autocorrelation, compute batch means and their sample standard deviation $s_b$, then report overall mean and confidence half-width $z s_b/\sqrt{b}$ or $t_{b-1} s_b/\sqrt{b}$. Check that batch number $b$ is at least roughly 20 to 30 for normal/t approximations and that halving batch size changes variance estimate little. For warm-up bias planning, compute $B\rho^w$ for candidate $w$ and choose deletion length that makes it negligible.
+Execute a simulação com um aquecimento generoso, inspecione gráficos de séries temporais ou médias cumulativas para escolher um ponto de exclusão e descarte as observações anteriores a esse ponto. Particione a execução restante em $b$ lotes grandes o suficiente para reduzir a autocorrelação, calcule as médias de lotes e seu desvio padrão amostral $s_b$, e então reporte a média global e a semi-largura de confiança $z s_b/\sqrt{b}$ ou $t_{b-1} s_b/\sqrt{b}$. Verifique que o número de lotes $b$ é pelo menos cerca de 20 a 30 para as aproximações normal/t e que reduzir o tamanho do lote pela metade altera pouco a estimativa de variância. Para o planejamento do viés de aquecimento, calcule $B\rho^w$ para candidatos a $w$ e escolha o comprimento de exclusão que o torne desprezível.
 
-Worked example. A steady-state queue simulation forms $b = 16$ batch means with sample standard deviation $s_b = 5$. The batch-means standard error is
+Exemplo resolvido. Uma simulação de fila em estado estacionário forma $b = 16$ médias de lotes com desvio padrão amostral $s_b = 5$. O erro padrão das médias de lotes é
 $$\mathrm{SE} = \frac{5}{\sqrt{16}} = \frac{5}{4} = 1.2500.$$
-The approximate 95 percent confidence half-width is
+A semi-largura do intervalo de confiança aproximado de 95 por cento é
 $$1.96 \times \frac{5}{\sqrt{16}} = 1.96 \times 1.25 = 2.450.$$
 
-If a simulation starts with initial transient bias $B = 80$ and the bias decays by factor $\rho = 0.80$ per warm-up period, after $w = 3$ warm-up periods the remaining bias is
+Se uma simulação começa com viés transitório inicial $B = 80$ e o viés decai por fator $\rho = 0.80$ por período de aquecimento, após $w = 3$ períodos de aquecimento o viés restante é
 $$B_w = 80 \times 0.80^3 = 80 \times 0.512 = 40.9600.$$
-After $w = 10$ periods it would be $80 \times 0.8^{10} \approx 8.59$, showing exponential decay but also why several periods may be needed for high accuracy.
+Após $w = 10$ períodos, seria $80 \times 0.8^{10} \approx 8.59$, mostrando o decaimento exponencial, mas também por que vários períodos podem ser necessários para alta precisão.
 
-## Counterexample
+## Contraexemplo
 
-Ignoring warm-up bias can produce a confidence interval that misses the true steady-state mean. Consider a heavily loaded queue initialized empty. During the first many periods, average queue length is far below steady state, so early batch means are systematically low. If those batches are included in the sample, the mean estimate is biased downward and the reported confidence interval reflects only batch variance around a biased mean; it may not cover the true steady-state value at all. The more biased the initialization, the more deletion or alternative warm-up is required.
+Ignorar o viés de aquecimento pode produzir um intervalo de confiança que não contém a verdadeira média em estado estacionário. Considere uma fila fortemente carregada inicializada vazia. Durante muitos períodos iniciais, o comprimento médio da fila fica bem abaixo do estado estacionário, então as médias de lotes iniciais são sistematicamente baixas. Se esses lotes forem incluídos na amostra, a estimativa da média fica enviesada para baixo e o intervalo de confiança reportado reflete apenas a variância dos lotes em torno de uma média enviesada; pode não cobrir o verdadeiro valor em estado estacionário de modo algum. Quanto mais enviesada a inicialização, mais exclusão ou aquecimento alternativo é necessário.
 
-A second counterexample is choosing batch size too small when outputs are strongly autocorrelated. In a queue with long busy periods, batch means over short intervals are positively correlated because a busy spell spans multiple batches. Treating them as independent underestimates the variance of the overall mean, producing confidence intervals that are too narrow and nominal 95 percent coverage far below 95 percent. Increasing batch size reduces correlation between means at the cost of fewer batches and wider t-critical values; output analysis must balance these effects.
+Um segundo contraexemplo é escolher um tamanho de lote pequeno demais quando as saídas são fortemente autocorrelacionadas. Em uma fila com longos períodos de ocupação, as médias de lotes em intervalos curtos são positivamente correlacionadas porque um período de ocupação abrange vários lotes. Tratá-las como independentes subestima a variância da média global, produzindo intervalos de confiança estreitos demais e cobertura nominal de 95 por cento bem abaixo de 95 por cento. Aumentar o tamanho do lote reduz a correlação entre médias ao custo de menos lotes e valores críticos t mais largos; a análise de saída deve equilibrar esses efeitos.
 
-## Common mistakes
+## Erros comuns
 
-Students often compute standard error as $s/\sqrt{n}$ using the total number of individual observations $n$ rather than the number of batch means $b$. Because batch means are the independent units for inference, denominator is $\sqrt{b}$, not $\sqrt{n}$; within-batch variability is absorbed into $s_b$.
+Os estudantes frequentemente calculam o erro padrão como $s/\sqrt{n}$ usando o número total de observações individuais $n$ em vez do número de médias de lotes $b$. Como as médias de lotes são as unidades independentes para a inferência, o denominador é $\sqrt{b}$, não $\sqrt{n}$; a variabilidade dentro do lote é absorvida em $s_b$.
 
-Another mistake confuses standard deviation $s_b$ with standard error and omits $\sqrt{b}$ in the confidence half-width or uses $z = 1$ instead of 1.96 for 95 percent coverage. In batch means, students sometimes use zero warm-up deletion because "the simulation runs long enough" and include initialization transient, causing bias. Finally, applying a confidence interval for a mean to a ratio or quantile estimate without appropriate variance estimator understates uncertainty; batch means can be applied to batch estimates of those functionals when batches are independent, with different scaling.
+Outro erro confunde o desvio padrão $s_b$ com o erro padrão e omite $\sqrt{b}$ na semi-largura de confiança, ou usa $z = 1$ em vez de 1.96 para cobertura de 95 por cento. Em médias de lotes, os estudantes às vezes usam exclusão de aquecimento nula porque "a simulação roda o suficiente" e incluem o transitório de inicialização, causando viés. Por fim, aplicar um intervalo de confiança para uma média a uma estimativa de razão ou quantil sem um estimador de variância apropriado subestima a incerteza; as médias de lotes podem ser aplicadas a estimativas por lotes desses funcionais quando os lotes são independentes, com escala diferente.
 
-## Related concepts
+## Conceitos relacionados
 
-Steady-state output analysis builds on discrete-event simulation architecture and on variance estimation. Batch means and warm-up deletion connect to the central limit theorem and confidence intervals, while variance-reduction techniques and independent replications provide alternative estimators. Renewal-reward theory gives long-run averages whose finite-run simulation estimates require exactly these bias and variance controls.
+A análise de saída em estado estacionário baseia-se na arquitetura de simulação de eventos discretos e na estimação de variância. Médias de lotes e exclusão de aquecimento conectam-se ao teorema central do limite e aos intervalos de confiança, enquanto técnicas de redução de variância e replicações independentes fornecem estimadores alternativos. A teoria de renovação-recompensa fornece médias de longo prazo cujas estimativas por simulação de execução finita exigem exatamente esses controles de viés e variância.

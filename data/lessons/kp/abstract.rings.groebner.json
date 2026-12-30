@@ -1,29 +1,29 @@
 [
   {
-    "label": "Leading terms",
-    "section": "Leading terms",
+    "label": "Termos líderes",
+    "section": "Termos líderes",
     "subgoals": [
-      "Choose an order",
-      "Take leading terms",
-      "Generate the initial ideal"
+      "Escolher uma ordem",
+      "Tomar os termos líderes",
+      "Gerar o ideal inicial"
     ]
   },
   {
-    "label": "Standard monomials",
-    "section": "Standard monomials",
+    "label": "Monômios padrão",
+    "section": "Monômios padrão",
     "subgoals": [
-      "List the monomials",
-      "Remove the initial ideal",
-      "Count the basis"
+      "Listar os monômios",
+      "Remover o ideal inicial",
+      "Contar a base"
     ]
   },
   {
-    "label": "Monomial ideals",
-    "section": "Monomial ideals",
+    "label": "Ideais monomiais",
+    "section": "Ideais monomiais",
     "subgoals": [
-      "Multiply the exponents",
-      "Check a small case",
-      "Count the quotient"
+      "Multiplicar os expoentes",
+      "Verificar um caso pequeno",
+      "Contar o quociente"
     ]
   }
 ]

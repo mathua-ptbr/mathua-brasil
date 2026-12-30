@@ -1,29 +1,29 @@
 [
   {
-    "label": "Jointly typical pairs",
-    "section": "Jointly typical pairs",
+    "label": "Pares conjuntamente típicos",
+    "section": "Pares conjuntamente típicos",
     "subgoals": [
-      "State the definition and hypotheses for Jointly typical pairs",
-      "Work through the derivation or bound in Jointly typical pairs",
-      "Apply Jointly typical pairs to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Pares conjuntamente típicos",
+      "Desenvolver a dedução ou o limitante em Pares conjuntamente típicos",
+      "Aplicar Pares conjuntamente típicos a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Size of the jointly typical set",
-    "section": "Size of the jointly typical set",
+    "label": "Tamanho do conjunto conjuntamente típico",
+    "section": "Tamanho do conjunto conjuntamente típico",
     "subgoals": [
-      "State the definition and hypotheses for Size of the jointly typical set",
-      "Work through the derivation or bound in Size of the jointly typical set",
-      "Apply Size of the jointly typical set to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Tamanho do conjunto conjuntamente típico",
+      "Desenvolver a dedução ou o limitante em Tamanho do conjunto conjuntamente típico",
+      "Aplicar Tamanho do conjunto conjuntamente típico a um exemplo finito concreto"
     ]
   },
   {
-    "label": "The packing lemma and its consequences",
-    "section": "The packing lemma and its consequences",
+    "label": "O lema de empacotamento e suas consequências",
+    "section": "O lema de empacotamento e suas consequências",
     "subgoals": [
-      "State the definition and hypotheses for The packing lemma and its consequences",
-      "Work through the derivation or bound in The packing lemma and its consequences",
-      "Apply The packing lemma and its consequences to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para O lema de empacotamento e suas consequências",
+      "Desenvolver a dedução ou o limitante em O lema de empacotamento e suas consequências",
+      "Aplicar O lema de empacotamento e suas consequências a um exemplo finito concreto"
     ]
   }
 ]

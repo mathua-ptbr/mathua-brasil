@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separation of variables and stationary states",
-    "section": "Separation of variables and stationary states",
+    "label": "Separação de variáveis e estados estacionários",
+    "section": "Separação de variáveis e estados estacionários",
     "subgoals": [
-      "Reconstruct stationary wavefunction Psi(x,t) = psi(x) e^(-i E t / hbar) from spatial eigenfunction and energy E",
-      "Verify that energy expectation value and variance satisfy <H> = E and sigma_E = 0 in a stationary state",
-      "Extract potential V(x) or eigenvalue E by applying -hbar^2/(2m) d^2/dx^2 to a given spatial eigenfunction"
+      "Reconstruir a função de onda estacionária Psi(x,t) = psi(x) e^(-i E t / hbar) a partir da autofunção espacial e da energia E",
+      "Verificar que o valor esperado e a variância da energia satisfazem <H> = E e sigma_E = 0 em um estado estacionário",
+      "Extrair o potencial V(x) ou o autovalor E aplicando -hbar^2/(2m) d^2/dx^2 a uma autofunção espacial dada"
     ]
   },
   {
-    "label": "Curvature, turning points and nodes",
-    "section": "Curvature, turning points and nodes",
+    "label": "Curvatura, pontos de retorno e nós",
+    "section": "Curvatura, pontos de retorno e nós",
     "subgoals": [
-      "Compute local wavenumber k = sqrt(2m(E - V))/hbar in allowed regions and decay constant kappa = sqrt(2m(V - E))/hbar in forbidden regions",
-      "Locate classical turning points where E = V(x) and inflection points where psi''(x) = 0",
-      "Order 1D bound eigenstates by counting interior zeros (nodes)"
+      "Calcular o número de onda local k = sqrt(2m(E - V))/hbar nas regiões permitidas e a constante de decaimento kappa = sqrt(2m(V - E))/hbar nas regiões proibidas",
+      "Localizar os pontos de retorno clássicos onde E = V(x) e os pontos de inflexão onde psi''(x) = 0",
+      "Ordenar os autoestados ligados unidimensionais contando os zeros interiores (nós)"
     ]
   },
   {
-    "label": "Boundary matching and discrete energy spectra",
-    "section": "Boundary matching and discrete energy spectra",
+    "label": "Casamento de condições de contorno e espectros de energia discretos",
+    "section": "Casamento de contorno e espectros de energia discretos",
     "subgoals": [
-      "Apply continuity of psi and psi' across finite potential steps to match piecewise solutions",
-      "Use the lower bound E > V_min to reject unphysical trial eigenvalues immediately",
-      "Distinguish discrete bound-state energies (E < V(infinity)) from continuous scattering states (E > V(infinity))"
+      "Aplicar a continuidade de psi e psi' através de degraus de potencial finitos para casar soluções por partes",
+      "Usar o limite inferior E > V_min para rejeitar imediatamente autovalores tentativos não físicos",
+      "Distinguir energias discretas de estados ligados (E < V(infinito)) de estados de espalhamento contínuos (E > V(infinito))"
     ]
   }
 ]

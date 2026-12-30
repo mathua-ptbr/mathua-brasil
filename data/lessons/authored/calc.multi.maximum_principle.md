@@ -1,19 +1,19 @@
-# The maximum principle
+# O princípio do máximo
 
-A nonconstant harmonic function attains its maximum and minimum on the boundary of its domain. An interior maximum forces the function to be constant.
+Uma função harmônica não constante atinge seu máximo e seu mínimo na fronteira do seu domínio. Um máximo interior força a função a ser constante.
 
-## Boundary maximum
+## Máximo na fronteira
 
-The maximum of a harmonic function on a closed disk is attained on the boundary circle. The same statement holds for the minimum. This is the maximum principle.
+O máximo de uma função harmônica em um disco fechado é atingido na circunferência da fronteira. A mesma afirmação vale para o mínimo. Este é o princípio do máximo.
 
-## Interior maximum test
+## Teste de máximo interior
 
-If a harmonic function attains its maximum at an interior point, it must be constant on the connected domain. A nonconstant harmonic function cannot have an interior peak.
+Se uma função harmônica atinge seu máximo em um ponto interior, ela deve ser constante no domínio conexo. Uma função harmônica não constante não pode ter um pico interior.
 
-## The constant case
+## O caso constante
 
-A constant function attains its maximum everywhere. It is the only harmonic function that can have an interior maximum. The boundary value and the interior value agree.
+Uma função constante atinge seu máximo em todos os pontos. É a única função harmônica que pode ter um máximo interior. O valor na fronteira e o valor no interior coincidem.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

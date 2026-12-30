@@ -1,29 +1,29 @@
 [
   {
-    "label": "Streamlines of a steady planar flow",
-    "section": "Streamlines of a steady planar flow",
+    "label": "Linhas de corrente de um escoamento plano estacionário",
+    "section": "Linhas de corrente de um escoamento plano permanente",
     "subgoals": [
-      "Solve dy/dx = v/u for a streamline in a planar velocity field",
-      "Evaluate a streamline height at a given downstream position",
-      "Explain why streamlines can change shape in unsteady flow"
+      "Resolver dy/dx = v/u para uma linha de corrente em um campo de velocidade plano",
+      "Calcular a altura de uma linha de corrente em uma posição a jusante dada",
+      "Explicar por que as linhas de corrente podem mudar de forma em escoamento não estacionário"
     ]
   },
   {
-    "label": "Pathlines in unsteady flow",
-    "section": "Pathlines in unsteady flow",
+    "label": "Trajetórias em escoamento não estacionário",
+    "section": "Trajetórias em escoamento não permanente",
     "subgoals": [
-      "Integrate velocity components along a pathline in unsteady flow",
-      "Distinguish a pathline from an instantaneous streamline",
-      "Compute the position or distance of a particle at a specified time"
+      "Integrar as componentes da velocidade ao longo de uma trajetória em escoamento não estacionário",
+      "Distinguir uma trajetória de uma linha de corrente instantânea",
+      "Calcular a posição ou a distância de uma partícula em um instante especificado"
     ]
   },
   {
-    "label": "Streaklines and release time",
-    "section": "Streaklines and release time",
+    "label": "Linhas de emissão e instante de liberação",
+    "section": "Linhas de emissão e instante de liberação",
     "subgoals": [
-      "Locate a tracer parcel released at a given time in steady flow",
-      "Compute streakline extent from release time and observation time",
-      "Explain why a streakline is the locus of continuously released particles"
+      "Localizar uma partícula traçadora liberada em um dado instante em escoamento estacionário",
+      "Calcular a extensão da linha de emissão a partir do instante de liberação e do instante de observação",
+      "Explicar por que uma linha de emissão é o lugar geométrico das partículas liberadas continuamente"
     ]
   }
 ]

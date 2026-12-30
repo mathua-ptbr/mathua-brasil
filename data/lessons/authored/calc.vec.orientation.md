@@ -1,17 +1,17 @@
-# Orientation of surfaces
+# Orientação de superfícies
 
-A parametrised surface has two possible orientations. The cross product of its parameter derivatives chooses one, and reversing the parameters chooses the other.
+Uma superfície parametrizada tem duas orientações possíveis. O produto vetorial de suas derivadas parciais em relação aos parâmetros escolhe uma delas, e inverter os parâmetros escolhe a outra.
 
-## Parametrised surfaces and their normals
+## Superfícies parametrizadas e suas normais
 
-For a parametrisation r(u,v), the partial derivatives r_u and r_v span the tangent plane. Their cross product r_u cross r_v is a normal vector. Its direction depends on the order of the parameters, not only on the surface as a set of points.
+Para uma parametrização r(u,v), as derivadas parciais r_u e r_v geram o plano tangente. O produto vetorial r_u × r_v é um vetor normal. Sua direção depende da ordem dos parâmetros, e não apenas da superfície como conjunto de pontos.
 
-## Choosing the upward normal
+## Escolhendo a normal para cima
 
-For a graph z equal to f(x,y), the natural parametrisation has normal (-f_x, -f_y, 1). The positive z-component makes this the upward orientation. The downward orientation is its negative. A normal with a positive z-component therefore answers the upward question.
+Para um gráfico z igual a f(x,y), a parametrização natural tem normal (-f_x, -f_y, 1). A componente z positiva faz desta a orientação para cima. A orientação para baixo é o seu negativo. Uma normal com componente z positiva, portanto, responde à pergunta sobre a orientação para cima.
 
-## Orientation as a sign
+## Orientação como um sinal
 
-Swapping u and v reverses the cross product. The same geometric surface therefore has two orientations, and an oriented integral changes sign when the orientation is reversed. The surface itself has not changed, only the direction in which it is traversed.
+Trocar u e v inverte o produto vetorial. A mesma superfície geométrica tem, portanto, duas orientações, e uma integral orientada muda de sinal quando a orientação é invertida. A superfície em si não mudou, apenas a direção em que é percorrida.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

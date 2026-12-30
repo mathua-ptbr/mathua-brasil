@@ -1,19 +1,19 @@
-# Gradient flows
+# Fluxos de gradiente
 
-A gradient flow moves against the gradient of a potential, so the potential decreases along every trajectory. The dynamics cannot oscillate and every bounded orbit converges to a critical point.
+Um fluxo de gradiente se move contra o gradiente de um potencial, de modo que o potencial decresce ao longo de cada trajetória. A dinâmica não pode oscilar e toda órbita limitada converge para um ponto crítico.
 
-## The equation
+## A equação
 
-The velocity is minus the gradient of the potential. Stationary points of the flow are exactly the critical points of the potential, so the fixed points are read from an algebraic equation.
+A velocidade é menos o gradiente do potencial. Os pontos estacionários do fluxo são exatamente os pontos críticos do potencial, de modo que os pontos fixos são obtidos a partir de uma equação algébrica.
 
-## Monotone decrease
+## Decréscimo monótono
 
-The time derivative of the potential along the flow is minus the squared gradient. It is negative wherever the gradient is non-zero, so the potential is a Lyapunov function with no oscillation possible.
+A derivada temporal do potencial ao longo do fluxo é menos o quadrado do gradiente. Ela é negativa onde quer que o gradiente seja não nulo, de modo que o potencial é uma função de Lyapunov e nenhuma oscilação é possível.
 
-## Convergence
+## Convergência
 
-LaSalle's invariance principle says a bounded orbit converges to the largest invariant set inside the zero set of the derivative. For a gradient flow that set is the critical points, and the local curvature sets the rate.
+O princípio da invariância de LaSalle diz que uma órbita limitada converge para o maior conjunto invariante contido no conjunto onde a derivada se anula. Para um fluxo de gradiente, esse conjunto é o dos pontos críticos, e a curvatura local determina a taxa.
 
-To check your understanding, write the gradient flow, differentiate the potential and apply LaSalle's principle.
+Para verificar seu entendimento, escreva o fluxo de gradiente, derive o potencial e aplique o princípio de LaSalle.
 
-A gradient flow is the simplest dynamical system with a Lyapunov function, and it is the continuous limit of gradient descent.
+Um fluxo de gradiente é o sistema dinâmico mais simples com uma função de Lyapunov, e é o limite contínuo do método do gradiente descendente.

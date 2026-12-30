@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inverse functions",
-    "section": "Inverse functions",
+    "label": "Funções inversas",
+    "section": "Funções inversas",
     "subgoals": [
-      "State the relation used in inverse functions",
-      "Identify the quantities in the inverse functions step",
-      "Carry out the inverse functions computation"
+      "Enunciar a relação usada em funções inversas",
+      "Identificar as grandezas na etapa de funções inversas",
+      "Realizar o cálculo de funções inversas"
     ]
   },
   {
-    "label": "Continuity",
-    "section": "Continuity",
+    "label": "Continuidade",
+    "section": "Continuidade",
     "subgoals": [
-      "State the relation used in continuity",
-      "Identify the quantities in the continuity step",
-      "Carry out the continuity computation"
+      "Enunciar a relação usada em continuidade",
+      "Identificar as grandezas na etapa de continuidade",
+      "Realizar o cálculo de continuidade"
     ]
   },
   {
-    "label": "Monotonicity",
-    "section": "Monotonicity",
+    "label": "Monotonicidade",
+    "section": "Monotonicidade",
     "subgoals": [
-      "State the relation used in monotonicity",
-      "Identify the quantities in the monotonicity step",
-      "Carry out the monotonicity computation"
+      "Enunciar a relação usada em monotonicidade",
+      "Identificar as grandezas na etapa de monotonicidade",
+      "Realizar o cálculo de monotonicidade"
     ]
   }
 ]

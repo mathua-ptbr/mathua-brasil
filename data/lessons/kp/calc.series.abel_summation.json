@@ -1,29 +1,29 @@
 [
   {
-    "label": "The summation identity",
-    "section": "The summation identity",
+    "label": "A identidade de somação",
+    "section": "A identidade de soma",
     "subgoals": [
-      "State the summation identity",
-      "Compute partial sums of a",
-      "Check both sides on a small case"
+      "Enunciar a identidade de somação",
+      "Calcular as somas parciais de a",
+      "Verificar ambos os lados em um caso pequeno"
     ]
   },
   {
-    "label": "Applying it to a product",
-    "section": "Applying it to a product",
+    "label": "Aplicando-a a um produto",
+    "section": "Aplicando-a a um produto",
     "subgoals": [
-      "Rewrite a product sum by parts",
-      "Bound the tail with the variation of b",
-      "Compare the bound with a partial tail"
+      "Reescrever uma soma de produtos por partes",
+      "Limitar a cauda com a variação de b",
+      "Comparar a cota com uma cauda parcial"
     ]
   },
   {
-    "label": "Dirichlet's test",
-    "section": "Dirichlet's test",
+    "label": "Teste de Dirichlet",
+    "section": "O teste de Dirichlet",
     "subgoals": [
-      "State Dirichlet's test",
-      "Verify the two hypotheses",
-      "Apply it to a trigonometric series"
+      "Enunciar o teste de Dirichlet",
+      "Verificar as duas hipóteses",
+      "Aplicá-lo a uma série trigonométrica"
     ]
   }
 ]

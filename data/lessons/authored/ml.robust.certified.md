@@ -1,21 +1,21 @@
-# Certified robustness
+# Robustez certificada
 
-Certified robustness proves that no perturbation inside a region changes a prediction. The certificate is a radius, and it holds for every input in that radius.
+A robustez certificada prova que nenhuma perturbação dentro de uma região altera uma predição. O certificado é um raio, e ele vale para toda entrada dentro desse raio.
 
-## The margin bound
+## A cota da margem
 
-A classifier with margin \(m\) and Lipschitz constant \(L\) is certified within \(m/L\). A larger margin or a smaller constant widens the certificate.
+Um classificador com margem \(m\) e constante de Lipschitz \(L\) é certificado dentro de \(m/L\). Uma margem maior ou uma constante menor ampliam o certificado.
 
-## Randomised smoothing
+## Suavização aleatorizada
 
-Gaussian smoothing certifies a radius from the probability of the top class. More samples tighten the estimate of that probability.
+A suavização gaussiana certifica um raio a partir da probabilidade da classe principal. Mais amostras tornam mais precisa a estimativa dessa probabilidade.
 
-## The cost
+## O custo
 
-Certification is usually done per input. A test set of \(n\) inputs needs \(n\) certificates, each with its own optimisation or sampling.
+A certificação geralmente é feita por entrada. Um conjunto de teste com \(n\) entradas precisa de \(n\) certificados, cada um com sua própria otimização ou amostragem.
 
-To check your understanding, read the margin, sample the noise and certify one input.
+Para verificar sua compreensão, leia a margem, amostre o ruído e certifique uma entrada.
 
-A certificate replaces an empirical attack with a proof over a region.
+Um certificado substitui um ataque empírico por uma prova sobre uma região.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

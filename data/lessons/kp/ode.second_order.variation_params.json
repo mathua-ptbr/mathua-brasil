@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the Wronskian of cos and sin",
-    "section": "Worked: the Wronskian of cos and sin",
+    "label": "Resolvido: o wronskiano de cos e sen",
+    "section": "Resolvido: o wronskiano de cosseno e seno",
     "subgoals": [
-      "Differentiate cos and sin",
-      "Form W = cos^2 + sin^2",
-      "Conclude W = 1 everywhere"
+      "Derivar cos e sen",
+      "Formar W = cos^2 + sen^2",
+      "Concluir que W = 1 em todo ponto"
     ]
   },
   {
-    "label": "Worked: a constant forcing term",
-    "section": "Worked: a constant forcing term",
+    "label": "Resolvido: um termo forçante constante",
+    "section": "Resolvido: um termo forçante constante",
     "subgoals": [
-      "Compute u1' = -sin x and u2' = cos x",
-      "Integrate dropping constants",
-      "Assemble y_p = 1 and verify"
+      "Calcular u1' = -sen x e u2' = cos x",
+      "Integrar descartando as constantes",
+      "Montar y_p = 1 e verificar"
     ]
   },
   {
-    "label": "It needs the homogeneous basis first",
-    "section": "It needs the homogeneous basis first",
+    "label": "É preciso ter primeiro a base homogênea",
+    "section": "Precisa primeiro da base homogênea",
     "subgoals": [
-      "Require y1, y2 before W",
-      "Match undetermined coefficients where both apply",
-      "Reserve sec x-type forcing for this method"
+      "Exigir y1, y2 antes de W",
+      "Comparar com coeficientes a determinar quando ambos se aplicam",
+      "Reservar o termo forçante do tipo sec x para este método"
     ]
   }
 ]

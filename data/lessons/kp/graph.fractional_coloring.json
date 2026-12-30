@@ -1,29 +1,29 @@
 [
   {
-    "label": "The relaxation",
-    "section": "The relaxation",
+    "label": "A relaxação",
+    "section": "A relaxação",
     "subgoals": [
-      "Weight the independent sets",
-      "Cover every vertex",
-      "Minimise the weight"
+      "Ponderar os conjuntos independentes",
+      "Cobrir todos os vértices",
+      "Minimizar o peso"
     ]
   },
   {
-    "label": "Bounds",
-    "section": "Bounds",
+    "label": "Cotas",
+    "section": "Limites",
     "subgoals": [
-      "Compare with the clique number",
-      "Compare with the chromatic number",
-      "Use vertex transitivity"
+      "Comparar com o número de clique",
+      "Comparar com o número cromático",
+      "Usar a transitividade de vértices"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Compute a complete graph",
-      "Compute a bipartite graph",
-      "Compute the five-cycle"
+      "Calcular um grafo completo",
+      "Calcular um grafo bipartido",
+      "Calcular o ciclo de cinco vértices"
     ]
   }
 ]

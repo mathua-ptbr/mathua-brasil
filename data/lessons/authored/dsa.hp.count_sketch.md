@@ -1,45 +1,45 @@
-# Count Sketch and median-of-signed estimates
+# Count Sketch e estimativas da mediana de sinais
 
-Multiplying counter updates by random +/-1 sign hashes produces unbiased frequency estimates whose row median achieves L2 error bounds. This lesson develops Count Sketch and median-of-signed estimates by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Multiplicar as atualizações dos contadores por hashes de sinal aleatório +/-1 produz estimativas de frequência não viesadas cuja mediana das linhas atinge cotas de erro L2. Esta aula desenvolve o Count Sketch e as estimativas da mediana de sinais fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Count Sketch and median-of-signed estimates: definitions and notation
+## Count Sketch e estimativas da mediana de sinais: definições e notação
 
-Multiplying counter updates by random +/-1 sign hashes produces unbiased frequency estimates whose row median achieves L2 error bounds. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Multiplicar as atualizações dos contadores por hashes de sinal aleatório +/-1 produz estimativas de frequência não viesadas cuja mediana das linhas atinge cotas de erro L2. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Count Sketch and median-of-signed estimates: core result
+## Count Sketch e estimativas da mediana de sinais: resultado central
 
-The central claim for Count Sketch and median-of-signed estimates is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Multiplying counter updates by random +/-1 sign hashes produces unbiased frequency estimates whose row median achieves L2 error bounds. The derivation below records the structural reason this works.
+A afirmação central sobre o Count Sketch e as estimativas da mediana de sinais é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Multiplicar as atualizações dos contadores por hashes de sinal aleatório +/-1 produz estimativas de frequência não viesadas cuja mediana das linhas atinge cotas de erro L2. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Count Sketch and median-of-signed estimates: worked patterns
+## Count Sketch e estimativas da mediana de sinais: padrões resolvidos
 
-Practice for Count Sketch and median-of-signed estimates varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática do Count Sketch e das estimativas da mediana de sinais varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Count Sketch and median-of-signed estimates: Multiplying counter updates by random +/-1 sign hashes produces unbiased frequency estimates whose row median achieves L2 error bounds.
+Count Sketch e estimativas da mediana de sinais: multiplicar as atualizações dos contadores por hashes de sinal aleatório +/-1 produz estimativas de frequência não viesadas cuja mediana das linhas atinge cotas de erro L2.
 
-## Theorem
+## Teorema
 
-Under the definitions of Count Sketch and median-of-signed estimates, every finite instance satisfies the characterization summarized here: Multiplying counter updates by random +/-1 sign hashes produces unbiased frequency estimates whose row median achieves L2 error bounds.
+Sob as definições do Count Sketch e das estimativas da mediana de sinais, toda instância finita satisfaz a caracterização aqui resumida: multiplicar as atualizações dos contadores por hashes de sinal aleatório +/-1 produz estimativas de frequência não viesadas cuja mediana das linhas atinge cotas de erro L2.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite array in a model for Count Sketch and median-of-signed estimates has 8 rows and 8 columns. How many entries does it contain?
+Um arranjo finito em um modelo para o Count Sketch e as estimativas da mediana de sinais tem 8 linhas e 8 colunas. Quantas entradas ele contém?
 
-The answer is **64**. The array fills 8 rows of 8 entries, giving 8 times 8 = 64 entries.
+A resposta é **64**. O arranjo preenche 8 linhas de 8 entradas, o que dá 8 vezes 8 = 64 entradas.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Count Sketch and median-of-signed estimates drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do Count Sketch e das estimativas da mediana de sinais remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Count Sketch and median-of-signed estimates is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum no Count Sketch e nas estimativas da mediana de sinais é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Count-Min sketch for heavy hitters.
+Esta aula se baseia no Count-Min sketch para elementos frequentes.

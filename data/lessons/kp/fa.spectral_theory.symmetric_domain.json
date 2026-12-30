@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetric operators and boundary terms",
-    "section": "Symmetric operators and boundary terms",
+    "label": "Operadores simétricos e termos de fronteira",
+    "section": "Operadores simétricos e termos de fronteira",
     "subgoals": [
-      "Define symmetry by the inner product identity on the domain",
-      "Compute the integration-by-parts boundary term for a derivative operator",
-      "Identify a domain on which the derivative is symmetric"
+      "Definir simetria pela identidade do produto interno no domínio",
+      "Calcular o termo de fronteira da integração por partes para um operador diferencial",
+      "Identificar um domínio no qual o operador diferencial é simétrico"
     ]
   },
   {
-    "label": "Deficiency indices and the domain quotient",
-    "section": "Deficiency indices and the domain quotient",
+    "label": "Índices de deficiência e o quociente de domínios",
+    "section": "Índices de deficiência e o quociente de domínios",
     "subgoals": [
-      "Define the deficiency indices of a closed symmetric operator",
-      "Relate the domain quotient dimension to m+n",
-      "Decide when a symmetric operator has a self-adjoint extension"
+      "Definir os índices de deficiência de um operador simétrico fechado",
+      "Relacionar a dimensão do quociente de domínios a m+n",
+      "Decidir quando um operador simétrico possui uma extensão autoadjunta"
     ]
   },
   {
-    "label": "Self-adjoint extensions and unitary parameters",
-    "section": "Self-adjoint extensions and unitary parameters",
+    "label": "Extensões autoadjuntas e parâmetros unitários",
+    "section": "Extensões autoadjuntas e parâmetros unitários",
     "subgoals": [
-      "Parametrize self-adjoint extensions by unitary maps",
-      "Compute the dimension of the extension parameter space",
-      "Explain how boundary conditions realize the unitary parameter"
+      "Parametrizar extensões autoadjuntas por aplicações unitárias",
+      "Calcular a dimensão do espaço de parâmetros das extensões",
+      "Explicar como as condições de fronteira realizam o parâmetro unitário"
     ]
   }
 ]

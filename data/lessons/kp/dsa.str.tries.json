@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Prefix tries and compressed radix trees: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Tries de prefixo e árvores radix comprimidas: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Prefix tries and compressed radix trees",
-      "Identify the variables, constraints and hypotheses in Prefix tries and compressed radix trees",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para tries de prefixo e árvores radix comprimidas",
+      "Identificar as variáveis, restrições e hipóteses em tries de prefixo e árvores radix comprimidas",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Prefix tries and compressed radix trees: core result",
+    "label": "Resultado central",
+    "section": "Tries de prefixo e árvores radix comprimidas: resultado central",
     "subgoals": [
-      "Explain the central statement for Prefix tries and compressed radix trees in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para tries de prefixo e árvores radix comprimidas em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Prefix tries and compressed radix trees: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Tries de prefixo e árvores radix comprimidas: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Prefix tries and compressed radix trees",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para tries de prefixo e árvores radix comprimidas",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

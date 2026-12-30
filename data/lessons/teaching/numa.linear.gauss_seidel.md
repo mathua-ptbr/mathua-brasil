@@ -1,15 +1,15 @@
-# The Gauss-Seidel Method
+# O Método de Gauss-Seidel
 
-**Gauss-Seidel method:** like Jacobi, but each updated value is used immediately in the equations that follow, which usually converges faster.
+**Método de Gauss-Seidel:** como o de Jacobi, mas cada valor atualizado é usado imediatamente nas equações seguintes, o que costuma convergir mais rápido.
 
-## Using fresh values at once
+## Usando valores novos de imediato
 
-Gauss-Seidel visits the unknowns in order and, as soon as a new value is computed, uses it in the equations that come after in the same sweep. The information therefore travels across the mesh within one sweep rather than waiting for the next. This small change of bookkeeping often roughly halves the number of iterations.
+Gauss-Seidel percorre as incógnitas em ordem e, assim que um novo valor é calculado, usa-o nas equações que vêm depois na mesma varredura. A informação, portanto, percorre a malha dentro de uma única varredura, em vez de esperar pela próxima. Essa pequena mudança de contabilidade costuma reduzir aproximadamente à metade o número de iterações.
 
-## Worked: the second unknown
+## Resolvido: a segunda incógnita
 
-When computing the second unknown, Gauss-Seidel uses the first unknown's new value from the same sweep rather than its old value. That makes the second equation's estimate a little closer to the solution, and the effect compounds down the sweep. The result is the same converged solution as Jacobi, reached sooner.
+Ao calcular a segunda incógnita, Gauss-Seidel usa o novo valor da primeira incógnita obtido na mesma varredura, em vez do valor antigo. Isso torna a estimativa da segunda equação um pouco mais próxima da solução, e o efeito se acumula ao longo da varredura. O resultado é a mesma solução convergida do método de Jacobi, alcançada mais cedo.
 
-## Its guarantee and its matrix form
+## Sua garantia e sua forma matricial
 
-Like Jacobi, Gauss-Seidel is guaranteed to converge when the matrix is strictly diagonally dominant. It can be written as a splitting in which the iteration matrix involves the lower triangle of the matrix, because the already-updated entries are the lower-triangular part. Successive over-relaxation generalises the method by extrapolating with an over-relaxation parameter.
+Assim como o de Jacobi, Gauss-Seidel tem convergência garantida quando a matriz é estritamente diagonal dominante. Ele pode ser escrito como uma decomposição em que a matriz de iteração envolve o triângulo inferior da matriz, pois as entradas já atualizadas são a parte triangular inferior. A sobre-relaxação sucessiva generaliza o método ao extrapolar com um parâmetro de sobre-relaxação.

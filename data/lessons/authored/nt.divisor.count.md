@@ -1,19 +1,19 @@
-# Counting divisors
+# Contagem de divisores
 
-## From a factorisation
+## A partir de uma fatoração
 
-The number of positive divisors follows from the prime factorisation alone: each divisor is built by choosing, for every prime, how many of its copies to include. A divisor is therefore one choice per prime.
+O número de divisores positivos decorre apenas da fatoração em primos: cada divisor é construído escolhendo, para cada primo, quantas de suas cópias incluir. Um divisor é, portanto, uma escolha por primo.
 
-So counting divisors is counting the combinations of those choices, and no divisor has to be listed.
+Assim, contar divisores é contar as combinações dessas escolhas, e nenhum divisor precisa ser listado.
 
-## Choosing an exponent for each prime
+## Escolhendo um expoente para cada primo
 
-For a prime raised to a power, the available choices run from including none of its copies to including all of them, which is one more option than the exponent. The counts multiply across the primes because the choices for different primes are independent.
+Para um primo elevado a uma potência, as escolhas disponíveis vão desde não incluir nenhuma de suas cópias até incluir todas elas, o que dá uma opção a mais que o expoente. As contagens se multiplicam entre os primos porque as escolhas para primos diferentes são independentes.
 
-For a number whose factorisation is a square, that gives an odd divisor count, which is why a perfect square is the only kind of number with a square's worth of pairs.
+Para um número cuja fatoração é um quadrado, isso resulta em uma contagem ímpar de divisores, e é por isso que um quadrado perfeito é o único tipo de número com uma quantidade de pares igual a um quadrado.
 
-## Why the exponents multiply
+## Por que os expoentes se multiplicam
 
-Choosing an exponent for one prime does not restrict the choices for another, so the number of combined choices is the product of the individual counts. That is the multiplication principle, and it is the same reasoning behind counting outcomes of independent events.
+Escolher um expoente para um primo não restringe as escolhas para outro, então o número de escolhas combinadas é o produto das contagens individuais. Esse é o princípio multiplicativo, e é o mesmo raciocínio por trás da contagem de resultados de eventos independentes.
 
-The formula is worth reading that way rather than memorising: the divisor count is a product of options, and each option is an exponent between zero and the prime's power.
+Vale a pena ler a fórmula dessa forma em vez de memorizá-la: a contagem de divisores é um produto de opções, e cada opção é um expoente entre zero e a potência do primo.

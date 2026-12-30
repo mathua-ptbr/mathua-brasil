@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute a gap",
-    "section": "Computing a gap",
+    "label": "Calcular uma folga de integralidade",
+    "section": "Calculando uma lacuna",
     "subgoals": [
-      "solve the relaxation",
-      "obtain or bound the integer value",
-      "report difference or ratio"
+      "resolver a relaxação",
+      "obter ou limitar o valor inteiro",
+      "reportar a diferença ou a razão"
     ]
   },
   {
-    "label": "Compare formulations",
-    "section": "Comparing two formulations",
+    "label": "Comparar formulações",
+    "section": "Comparando duas formulações",
     "subgoals": [
-      "match objective sense",
-      "compare relaxation values",
-      "prefer the tighter one"
+      "igualar o sentido do objetivo",
+      "comparar os valores da relaxação",
+      "preferir a mais justa (mais restrita)"
     ]
   },
   {
-    "label": "Test a rounding bound",
-    "section": "Testing a rounding bound",
+    "label": "Testar um limitante por arredondamento",
+    "section": "Testando um limite de arredondamento",
     "subgoals": [
-      "round a relaxed solution",
-      "bound the objective increase",
-      "state the guarantee per instance"
+      "arredondar uma solução relaxada",
+      "limitar o aumento do objetivo",
+      "enunciar a garantia por instância"
     ]
   }
 ]

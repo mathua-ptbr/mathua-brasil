@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fronts",
-    "section": "Fronts",
+    "label": "Frentes",
+    "section": "Frentes",
     "subgoals": [
-      "Remove a front",
-      "Resort",
-      "Count the layers"
+      "Remover uma frente",
+      "Reordenar",
+      "Contar as camadas"
     ]
   },
   {
-    "label": "The first front",
-    "section": "The first front",
+    "label": "A primeira frente",
+    "section": "A primeira frente",
     "subgoals": [
-      "Identify front one",
-      "Allow ties",
-      "Reject dominated points"
+      "Identificar a frente um",
+      "Permitir empates",
+      "Rejeitar pontos dominados"
     ]
   },
   {
-    "label": "Later fronts",
-    "section": "Later fronts",
+    "label": "Frentes posteriores",
+    "section": "Frentes posteriores",
     "subgoals": [
-      "Assign a front number",
-      "Compare two points",
-      "Rank a population"
+      "Atribuir um número de frente",
+      "Comparar dois pontos",
+      "Classificar uma população"
     ]
   }
 ]

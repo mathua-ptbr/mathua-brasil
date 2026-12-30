@@ -1,21 +1,21 @@
-# Jacobian assembly
+# Montagem do jacobiano
 
-Assembling a Jacobian can dominate the cost of a Newton step. Finite differences need one perturbation per unknown, while automatic differentiation pays a constant factor.
+Montar um jacobiano pode dominar o custo de um passo de Newton. Diferenças finitas precisam de uma perturbação por incógnita, enquanto a diferenciação automática paga um fator constante.
 
-## Finite differences
+## Diferenças finitas
 
-A forward difference needs \(n+1\) evaluations for n unknowns, or \(2n\) for a central difference. The accuracy is \(O(h)\) or \(O(h^{2})\).
+Uma diferença progressiva precisa de \(n+1\) avaliações para n incógnitas, ou \(2n\) para uma diferença central. A precisão é \(O(h)\) ou \(O(h^{2})\).
 
-## Automatic differentiation
+## Diferenciação automática
 
-Forward mode propagates one direction per pass, so a full Jacobian costs n passes. Reverse mode gives one row per pass, which suits many residuals and few unknowns.
+O modo direto propaga uma direção por passagem, então um jacobiano completo custa n passagens. O modo reverso fornece uma linha por passagem, o que é adequado para muitos resíduos e poucas incógnitas.
 
-## Structure
+## Estrutura
 
-A sparse Jacobian needs far fewer perturbations when columns share a sparsity pattern. Graph colouring groups compatible columns.
+Um jacobiano esparso precisa de muito menos perturbações quando as colunas compartilham um padrão de esparsidade. A coloração de grafos agrupa colunas compatíveis.
 
-To check your understanding, count forward evaluations, use forward mode and colour the columns.
+Para verificar seu entendimento, conte as avaliações progressivas, use o modo direto e colore as colunas.
 
-The cheapest Jacobian is the one that exploits the structure of the residual.
+O jacobiano mais barato é aquele que explora a estrutura do resíduo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

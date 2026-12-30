@@ -1,29 +1,29 @@
 [
   {
-    "label": "Speed of sound in an ideal gas",
-    "section": "Speed of sound in an ideal gas",
+    "label": "Velocidade do som em um gás ideal",
+    "section": "Velocidade do som em um gás ideal",
     "subgoals": [
-      "Derive sound speed from the isentropic bulk modulus of an ideal gas",
-      "Compute sound speed from gamma, gas constant and temperature",
-      "Explain why ideal-gas sound speed is independent of pressure at fixed temperature"
+      "Deduzir a velocidade do som a partir do módulo de compressibilidade isentrópico de um gás ideal",
+      "Calcular a velocidade do som a partir de gama, da constante do gás e da temperatura",
+      "Explicar por que a velocidade do som em um gás ideal é independente da pressão a temperatura fixa"
     ]
   },
   {
-    "label": "Isentropic stagnation temperature",
-    "section": "Isentropic stagnation temperature",
+    "label": "Temperatura de estagnação isentrópica",
+    "section": "Temperatura de estagnação isentrópica",
     "subgoals": [
-      "Compute stagnation temperature from static temperature, Mach number and gamma",
-      "Interpret stagnation temperature as total enthalpy per unit specific heat",
-      "Explain why aerodynamic heating grows quadratically with Mach number at low Mach"
+      "Calcular a temperatura de estagnação a partir da temperatura estática, do número de Mach e de gama",
+      "Interpretar a temperatura de estagnação como entalpia total por unidade de calor específico",
+      "Explicar por que o aquecimento aerodinâmico cresce quadraticamente com o número de Mach em Mach baixo"
     ]
   },
   {
-    "label": "Isentropic stagnation pressure",
-    "section": "Isentropic stagnation pressure",
+    "label": "Pressão de estagnação isentrópica",
+    "section": "Pressão de estagnação isentrópica",
     "subgoals": [
-      "Compute isentropic stagnation pressure from static pressure, Mach number and gamma",
-      "Use the exponent gamma/(gamma-1) correctly",
-      "Distinguish conserved stagnation temperature from lossy stagnation pressure"
+      "Calcular a pressão de estagnação isentrópica a partir da pressão estática, do número de Mach e de gama",
+      "Usar corretamente o expoente gama/(gama-1)",
+      "Distinguir a temperatura de estagnação conservada da pressão de estagnação com perdas"
     ]
   }
 ]

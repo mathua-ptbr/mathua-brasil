@@ -1,15 +1,15 @@
-# Kuratowski's Theorem
+# Teorema de Kuratowski
 
-**Kuratowski's theorem:** A finite graph is planar if and only if it contains no subdivision of $K_5$ or $K_{3,3}$. Those two graphs are the complete graph on five vertices and the complete bipartite graph with three vertices on each side.
+**Teorema de Kuratowski:** Um grafo finito é planar se e somente se não contém uma subdivisão de $K_5$ ou de $K_{3,3}$. Esses dois grafos são o grafo completo com cinco vértices e o grafo bipartido completo com três vértices de cada lado.
 
-## Subdivisions
+## Subdivisões
 
-A subdivision of a graph replaces an edge by a path whose internal vertices are new and have degree two. Subdivision neither creates nor destroys a planar embedding: stretching an edge cannot make a drawing cross, and shortening a path back to an edge cannot remove a crossing. Kuratowski's theorem therefore says that the two graphs are the only obstructions up to subdivision, and that every nonplanar graph hides one of them.
+Uma subdivisão de um grafo substitui uma aresta por um caminho cujos vértices internos são novos e têm grau dois. A subdivisão não cria nem destrói uma imersão planar: esticar uma aresta não pode fazer um desenho se cruzar, e encurtar um caminho de volta a uma aresta não pode remover um cruzamento. O teorema de Kuratowski diz, portanto, que os dois grafos são as únicas obstruções a menos de subdivisão, e que todo grafo não planar esconde um deles.
 
-## Worked: why K_{3,3} is not planar
+## Resolvido: por que $K_{3,3}$ não é planar
 
-Suppose $K_{3,3}$ were planar. It has $n = 6$ vertices and $m = 9$ edges. A planar embedding with $n$ vertices and $m$ edges satisfies $m \le 3n - 6$ when $n \ge 3$, which gives $9 \le 12$, so the crude bound does not settle it. The sharper bipartite bound does: a triangle-free planar graph has every face of length at least four, so $2m \ge 4f$. With Euler's formula $n - m + f = 2$ this gives $m \le 2n - 4 = 8$, and $9 > 8$ is the contradiction. So $K_{3,3}$ is nonplanar.
+Suponha que $K_{3,3}$ fosse planar. Ele tem $n = 6$ vértices e $m = 9$ arestas. Uma imersão planar com $n$ vértices e $m$ arestas satisfaz $m \le 3n - 6$ quando $n \ge 3$, o que dá $9 \le 12$, então a cota bruta não resolve a questão. A cota mais precisa para grafos bipartidos resolve: um grafo planar sem triângulos tem toda face com comprimento pelo menos quatro, logo $2m \ge 4f$. Com a fórmula de Euler $n - m + f = 2$, isso dá $m \le 2n - 4 = 8$, e $9 > 8$ é a contradição. Portanto, $K_{3,3}$ não é planar.
 
-## Forbidden subdivisions and minors
+## Subdivisões e menores proibidos
 
-The theorem is often stated in terms of minors instead of subdivisions. Wagner's theorem says that a graph is planar exactly when it has neither $K_5$ nor $K_{3,3}$ as a minor. The two statements are equivalent because a graph contains a subdivision of $H$ exactly when it has an $H$ minor whose branch vertices have degree at least three, and for $K_5$ and $K_{3,3}$ the two conditions coincide.
+O teorema é frequentemente enunciado em termos de menores em vez de subdivisões. O teorema de Wagner diz que um grafo é planar exatamente quando não tem nem $K_5$ nem $K_{3,3}$ como menor. Os dois enunciados são equivalentes porque um grafo contém uma subdivisão de $H$ exatamente quando tem um menor $H$ cujos vértices de ramificação têm grau pelo menos três, e para $K_5$ e $K_{3,3}$ as duas condições coincidem.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Additive functors and biproducts",
-    "section": "Additive functors and biproducts",
+    "label": "Funtores aditivos e biprodutos",
+    "section": "Funtores aditivos e biprodutos",
     "subgoals": [
-      "State the definition and hypotheses in additive functors and biproducts",
-      "Compute the finite count or construction in additive functors and biproducts",
-      "Test a boundary case or counterexample for additive functors and biproducts"
+      "Enunciar a definição e as hipóteses em funtores aditivos e biprodutos",
+      "Calcular a contagem finita ou a construção em funtores aditivos e biprodutos",
+      "Testar um caso limite ou contraexemplo para funtores aditivos e biprodutos"
     ]
   },
   {
-    "label": "Kernels and rank-nullity",
-    "section": "Kernels and rank-nullity",
+    "label": "Núcleos e teorema do posto e da nulidade",
+    "section": "Núcleos e o teorema do posto e da nulidade",
     "subgoals": [
-      "State the definition and hypotheses in kernels and rank-nullity",
-      "Compute the finite count or construction in kernels and rank-nullity",
-      "Test a boundary case or counterexample for kernels and rank-nullity"
+      "Enunciar a definição e as hipóteses em núcleos e teorema do posto e da nulidade",
+      "Calcular a contagem finita ou a construção em núcleos e teorema do posto e da nulidade",
+      "Testar um caso limite ou contraexemplo para núcleos e teorema do posto e da nulidade"
     ]
   },
   {
-    "label": "Pullbacks in vector spaces",
-    "section": "Pullbacks in vector spaces",
+    "label": "Pullbacks em espaços vetoriais",
+    "section": "Pullbacks em espaços vetoriais",
     "subgoals": [
-      "State the definition and hypotheses in pullbacks in vector spaces",
-      "Compute the finite count or construction in pullbacks in vector spaces",
-      "Test a boundary case or counterexample for pullbacks in vector spaces"
+      "Enunciar a definição e as hipóteses em pullbacks em espaços vetoriais",
+      "Calcular a contagem finita ou a construção em pullbacks em espaços vetoriais",
+      "Testar um caso limite ou contraexemplo para pullbacks em espaços vetoriais"
     ]
   }
 ]

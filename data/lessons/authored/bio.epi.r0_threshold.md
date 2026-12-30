@@ -1,37 +1,37 @@
-# Basic reproduction number and epidemic threshold
+# Número básico de reprodução e limiar epidêmico
 
-The basic reproduction number $R_0$ is the expected number of secondary infections produced by one typical infectious individual in a completely susceptible population. For the SIR model it equals transmission rate divided by recovery rate. $R_0$ determines whether an epidemic grows or dies out and sets the critical susceptible fraction below which transmission cannot sustain itself.
+O número básico de reprodução $R_0$ é o número esperado de infecções secundárias produzidas por um indivíduo infeccioso típico em uma população completamente suscetível. Para o modelo SIR, ele é igual à taxa de transmissão dividida pela taxa de recuperação. $R_0$ determina se uma epidemia cresce ou se extingue e estabelece a fração crítica de suscetíveis abaixo da qual a transmissão não consegue se sustentar.
 
-## Model assumptions
+## Hipóteses do modelo
 
-For the SIR model with transmission coefficient $\beta>0$ and recovery rate $\gamma>0$ in a population of constant size $N$, define $R_0=\beta/\gamma$. In the early phase almost everyone is susceptible so $S/N\approx 1$ and the infected equation linearizes to $dI/dt\approx (\beta-\gamma)I$. The threshold fraction is $s_c=1/R_0=\gamma/\beta$ for the proportion of susceptibles. The same threshold applies to any disease with one infectious class and exponentially distributed infectious period.
+Para o modelo SIR com coeficiente de transmissão $\beta>0$ e taxa de recuperação $\gamma>0$ em uma população de tamanho constante $N$, defina $R_0=\beta/\gamma$. Na fase inicial, quase todos são suscetíveis, de modo que $S/N\approx 1$ e a equação dos infectados se lineariza como $dI/dt\approx (\beta-\gamma)I$. A fração limiar é $s_c=1/R_0=\gamma/\beta$ para a proporção de suscetíveis. O mesmo limiar se aplica a qualquer doença com uma única classe infecciosa e período infeccioso com distribuição exponencial.
 
-## Derivation
+## Dedução
 
-### Basic reproduction number R0
+### Número básico de reprodução R0
 
-In an SIR model an infectious individual makes $\beta$ effective contacts per unit time when the population is fully susceptible. The infectious period has mean $1/\gamma$ because recovery occurs at per-capita rate $\gamma$. Multiplying gives $R_0=\beta\cdot(1/\gamma)=\beta/\gamma$. If $R_0>1$ one case generates more than one new case and an outbreak grows; if $R_0<1$ transmission dies out; if $R_0=1$ the disease is at threshold. The definition assumes a fully susceptible population, so the effective reproduction number at time $t$ is $R_t=R_0 S(t)/N$, not the constant $R_0$.
+Em um modelo SIR, um indivíduo infeccioso faz $\beta$ contatos efetivos por unidade de tempo quando a população está totalmente suscetível. O período infeccioso tem média $1/\gamma$, pois a recuperação ocorre à taxa per capita $\gamma$. Multiplicando, obtém-se $R_0=\beta\cdot(1/\gamma)=\beta/\gamma$. Se $R_0>1$, um caso gera mais de um novo caso e um surto cresce; se $R_0<1$, a transmissão se extingue; se $R_0=1$, a doença está no limiar. A definição pressupõe uma população totalmente suscetível, de modo que o número efetivo de reprodução no instante $t$ é $R_t=R_0 S(t)/N$, e não a constante $R_0$.
 
-## Early exponential growth rate
+## Taxa de crescimento exponencial inicial
 
-Near the disease-free state $S/N\approx 1$ and $dI/dt=(\beta-\gamma)I$, whose solution is $I(t)=I(0)e^{rt}$ with $r=\beta-\gamma$. Because $R_0=\beta/\gamma$, the growth rate is $r=\gamma(R_0-1)$. If $R_0>1$ then $r>0$ and cases increase exponentially; if $R_0<1$ then $r<0$ and cases decline. Doubling time during early growth is $t_d=\ln 2/r$ when $r>0$. Measuring $r$ and knowing $\gamma$ lets one estimate $R_0=1+r/\gamma$ even if absolute contact rates are hard to measure.
+Próximo do estado livre de doença, $S/N\approx 1$ e $dI/dt=(\beta-\gamma)I$, cuja solução é $I(t)=I(0)e^{rt}$ com $r=\beta-\gamma$. Como $R_0=\beta/\gamma$, a taxa de crescimento é $r=\gamma(R_0-1)$. Se $R_0>1$, então $r>0$ e os casos aumentam exponencialmente; se $R_0<1$, então $r<0$ e os casos diminuem. O tempo de duplicação durante o crescimento inicial é $t_d=\ln 2/r$ quando $r>0$. Medir $r$ e conhecer $\gamma$ permite estimar $R_0=1+r/\gamma$ mesmo quando as taxas absolutas de contato são difíceis de medir.
 
-## Critical susceptible fraction
+## Fração crítica de suscetíveis
 
-At a given susceptible fraction $s=S/N$, the per-capita growth rate of infected individuals is $\beta s-\gamma=\gamma(R_0s-1)$. It is positive when $s>1/R_0$ and negative when $s<1/R_0$. Thus $s_c=1/R_0=\gamma/\beta$ is the critical susceptible fraction: an epidemic grows while the susceptible proportion exceeds $s_c$ and begins to decline once depletion pushes it below $s_c$. Equivalently the critical immune fraction is $1-s_c=1-1/R_0$, which is the herd immunity threshold. For a disease with $R_0=3$ the critical susceptible fraction is $1/3$ and the herd immunity threshold is $2/3$.
+Em uma dada fração de suscetíveis $s=S/N$, a taxa de crescimento per capita dos indivíduos infectados é $\beta s-\gamma=\gamma(R_0s-1)$. Ela é positiva quando $s>1/R_0$ e negativa quando $s<1/R_0$. Assim, $s_c=1/R_0=\gamma/\beta$ é a fração crítica de suscetíveis: uma epidemia cresce enquanto a proporção de suscetíveis excede $s_c$ e começa a diminuir quando o esgotamento a empurra abaixo de $s_c$. Equivalentemente, a fração crítica de imunes é $1-s_c=1-1/R_0$, que é o limiar de imunidade coletiva. Para uma doença com $R_0=3$, a fração crítica de suscetíveis é $1/3$ e o limiar de imunidade coletiva é $2/3$.
 
-## Worked example
+## Exemplo resolvido
 
-Suppose $\beta=0.5$ per day and $\gamma=0.1$ per day. Then $R_0=0.5/0.1=5$, which exceeds one, so an outbreak grows. The early growth rate is $r=0.5-0.1=0.4$ per day and the doubling time is $\ln 2/0.4\approx 1.73$ days. The critical susceptible fraction is $s_c=1/5=0.2$, so once fewer than 20 percent of the population is susceptible the infected curve declines. The corresponding herd immunity threshold is $1-0.2=0.8$, or 80 percent immune.
+Suponha $\beta=0,5$ por dia e $\gamma=0,1$ por dia. Então $R_0=0,5/0,1=5$, que é maior que um, de modo que um surto cresce. A taxa de crescimento inicial é $r=0,5-0,1=0,4$ por dia e o tempo de duplicação é $\ln 2/0,4\approx 1,73$ dias. A fração crítica de suscetíveis é $s_c=1/5=0,2$, de modo que, quando menos de 20 por cento da população é suscetível, a curva de infectados diminui. O limiar de imunidade coletiva correspondente é $1-0,2=0,8$, ou 80 por cento de imunes.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-$R_0$ is not a fixed biological constant of a pathogen; it depends on contact patterns, population density and behavior. For a disease with multiple stages or vectors the simple ratio $\beta/\gamma$ fails and one must compute a next-generation matrix, as in SEIR or vector-borne models. Also, $R_0$ describes transmission in a fully susceptible population; using it directly after vaccination overstates the effective reproduction number. Finally, $R_0=1$ is a sharp threshold only in the deterministic model; near one, stochastic extinction can occur even when $R_0>1$ for a small outbreak.
+$R_0$ não é uma constante biológica fixa de um patógeno; ele depende dos padrões de contato, da densidade populacional e do comportamento. Para uma doença com múltiplos estágios ou vetores, a razão simples $\beta/\gamma$ falha e é preciso calcular uma matriz de próxima geração, como em modelos SEIR ou transmitidos por vetores. Além disso, $R_0$ descreve a transmissão em uma população totalmente suscetível; usá-lo diretamente após a vacinação superestima o número efetivo de reprodução. Por fim, $R_0=1$ é um limiar nítido apenas no modelo determinístico; próximo de um, a extinção estocástica pode ocorrer mesmo quando $R_0>1$ para um surto pequeno.
 
-### Common mistake
+### Erro comum
 
-Students often treat $R_0$ as a percentage, writing $R_0=300$ percent and then using 300 in formulas that expect 3. Percentages must be converted to decimals or dimensionless ratios. Another mistake is to define $R_0=\beta-\gamma$; that difference is the growth rate, not the reproduction number. Finally, they may confuse the critical susceptible fraction $1/R_0$ with the fraction immune $1-1/R_0$.
+Os estudantes frequentemente tratam $R_0$ como uma porcentagem, escrevendo $R_0=300$ por cento e depois usando 300 em fórmulas que esperam 3. As porcentagens devem ser convertidas em decimais ou razões adimensionais. Outro erro é definir $R_0=\beta-\gamma$; essa diferença é a taxa de crescimento, não o número de reprodução. Por fim, podem confundir a fração crítica de suscetíveis $1/R_0$ com a fração de imunes $1-1/R_0$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the SIR model. It leads to the final-size relation, herd immunity, SEIR latency and the next-generation matrix.
+Esta aula se baseia no modelo SIR. Ela leva à relação de tamanho final, à imunidade coletiva, à latência do SEIR e à matriz de próxima geração.

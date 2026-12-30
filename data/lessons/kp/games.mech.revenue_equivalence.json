@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected revenue with uniform values",
-    "section": "Expected revenue with uniform values",
+    "label": "Receita esperada com valores uniformes",
+    "section": "Receita esperada com valores uniformes",
     "subgoals": [
-      "Compute expected revenue under uniform independent values",
-      "Compare first-price and second-price expected revenue",
-      "Analyze how bidder count affects seller revenue"
+      "Calcular a receita esperada sob valores uniformes independentes",
+      "Comparar a receita esperada do primeiro preço e do segundo preço",
+      "Analisar como o número de licitantes afeta a receita do vendedor"
     ]
   },
   {
-    "label": "Bidder expected utility and payments",
-    "section": "Bidder expected utility and payments",
+    "label": "Utilidade esperada e pagamentos do licitante",
+    "section": "Utilidade esperada do licitante e pagamentos",
     "subgoals": [
-      "Compute expected bidder utility from win probability and payment",
-      "Use the envelope condition linking utility and allocation",
-      "Explain why payment rules differ while expected revenue agrees"
+      "Calcular a utilidade esperada do licitante a partir da probabilidade de vitória e do pagamento",
+      "Usar a condição do envelope que relaciona utilidade e alocação",
+      "Explicar por que as regras de pagamento diferem enquanto a receita esperada coincide"
     ]
   },
   {
-    "label": "Reserve prices and seller revenue",
-    "section": "Reserve prices and seller revenue",
+    "label": "Preços de reserva e receita do vendedor",
+    "section": "Preços de reserva e receita do vendedor",
     "subgoals": [
-      "Compute the price paid under a reserve in a second-price auction",
-      "Determine whether a sale occurs given reserve and bids",
-      "Evaluate how reserve prices change seller revenue"
+      "Calcular o preço pago sob um preço de reserva em um leilão de segundo preço",
+      "Determinar se ocorre venda dados o preço de reserva e os lances",
+      "Avaliar como os preços de reserva alteram a receita do vendedor"
     ]
   }
 ]

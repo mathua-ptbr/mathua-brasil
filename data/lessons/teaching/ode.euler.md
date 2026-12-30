@@ -1,25 +1,25 @@
-# Euler's Method
+# Método de Euler
 
-**Euler's method:** for $y' = f(x, y)$ with $y(x_0) = y_0$ and step $h$, advance by $y_{n+1} = y_n + h f(x_n, y_n)$ with $x_{n+1} = x_n + h$. It walks the tangent line at each step to trace the solution curve.
+**Método de Euler:** para $y' = f(x, y)$ com $y(x_0) = y_0$ e passo $h$, avance por $y_{n+1} = y_n + h f(x_n, y_n)$ com $x_{n+1} = x_n + h$. Ele caminha sobre a reta tangente a cada passo para traçar a curva solução.
 
-## Worked: one step for y' = y
+## Resolvido: um passo para y' = y
 
-Estimate $y(0.1)$ for $y' = y$, $y(0) = 1$, with $h = 0.1$:
-1. Slope at the start: $f(0, 1) = 1$.
-2. Step: $y_1 = 1 + 0.1 \cdot 1 = 1.1$.
-3. Compare: exact $y(0.1) = e^{0.1} \approx 1.1052$, so the error is about 0.0052.
+Estime $y(0,1)$ para $y' = y$, $y(0) = 1$, com $h = 0,1$:
+1. Coeficiente angular no início: $f(0, 1) = 1$.
+2. Passo: $y_1 = 1 + 0,1 \cdot 1 = 1,1$.
+3. Compare: exato $y(0,1) = e^{0,1} \approx 1,1052$, então o erro é cerca de 0,0052.
 
-So one Euler step replaces the true curve by its tangent over a short run.
+Assim, um passo de Euler substitui a curva verdadeira pela sua reta tangente ao longo de um trecho curto.
 
-## Worked: a second step and its error
+## Resolvido: um segundo passo e seu erro
 
-Continue the same problem to $x = 0.2$:
-1. Slope at $(0.1, 1.1)$: $f = 1.1$.
-2. Step: $y_2 = 1.1 + 0.1 \cdot 1.1 = 1.21$.
-3. Compare: exact $e^{0.2} \approx 1.2214$, so the error has grown to about 0.0114.
+Continue o mesmo problema até $x = 0,2$:
+1. Coeficiente angular em $(0,1; 1,1)$: $f = 1,1$.
+2. Passo: $y_2 = 1,1 + 0,1 \cdot 1,1 = 1,21$.
+3. Compare: exato $e^{0,2} \approx 1,2214$, então o erro cresceu para cerca de 0,0114.
 
-So errors accumulate: each step inherits the last step's error and adds fresh tangent error.
+Assim, os erros se acumulam: cada passo herda o erro do passo anterior e acrescenta um novo erro de tangente.
 
-## Error shrinks linearly with h
+## O erro diminui linearmente com h
 
-Each step's local error is $O(h^2)$, but a run of length 1 needs $1/h$ steps, leaving global error $O(h)$. Halving $h$ halves the error at double the cost, the price of a first-order method.
+O erro local de cada passo é $O(h^2)$, mas um trecho de comprimento 1 exige $1/h$ passos, deixando um erro global $O(h)$. Reduzir $h$ pela metade reduz o erro pela metade ao dobro do custo, o preço de um método de primeira ordem.

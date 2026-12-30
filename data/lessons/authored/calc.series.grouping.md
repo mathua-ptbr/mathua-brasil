@@ -1,15 +1,15 @@
-# Grouping the terms of a series
+# Agrupamento dos termos de uma série
 
-## Parentheses in a series
+## Parênteses em uma série
 
-Parentheses merge neighbouring terms, so a grouped series is the sequence of partial sums at selected indices. The series \(1 - 1 + 1 - 1 + \cdots\) has partial sums 1, 0, 1, 0. Grouped as \((1-1) + (1-1) + \cdots\) every partial sum is 0. The grouped series converges to 0.
+Os parênteses agrupam termos vizinhos, de modo que uma série agrupada é a sequência das somas parciais em índices selecionados. A série \(1 - 1 + 1 - 1 + \cdots\) tem somas parciais 1, 0, 1, 0. Agrupada como \((1-1) + (1-1) + \cdots\), toda soma parcial é 0. A série agrupada converge para 0.
 
-## Grouping a convergent series
+## Agrupando uma série convergente
 
-Grouping a convergent series never changes its sum, because the grouped partial sums are a subsequence of the original ones. The alternating harmonic series equals \(\ln 2\). Grouped in pairs it reads \(1/2 + 1/12 + 1/30 + \cdots\). The first three groups total 0.6167 against 0.6931.
+Agrupar uma série convergente nunca altera sua soma, porque as somas parciais agrupadas são uma subsequência das originais. A série harmônica alternada é igual a \(\ln 2\). Agrupada em pares, ela se escreve \(1/2 + 1/12 + 1/30 + \cdots\). Os três primeiros grupos somam 0,6167 contra 0,6931.
 
-## Grouping a divergent series
+## Agrupando uma série divergente
 
-Grouping a divergent series can manufacture a limit. The terms of \(1 - 1 + 1 - 1 + \cdots\) never tend to zero, so the series diverges, yet one grouping makes it look like 0 and another like 1. The lesson is one-directional: parentheses are safe after convergence is known, not before.
+Agrupar uma série divergente pode fabricar um limite. Os termos de \(1 - 1 + 1 - 1 + \cdots\) nunca tendem a zero, então a série diverge, mas um agrupamento a faz parecer 0 e outro, 1. A lição é unidirecional: os parênteses são seguros depois que a convergência é conhecida, não antes.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

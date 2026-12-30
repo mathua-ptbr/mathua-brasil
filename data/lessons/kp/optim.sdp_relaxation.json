@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lifted size",
-    "section": "The lift",
+    "label": "Tamanho elevado",
+    "section": "A elevação",
     "subgoals": [
-      "Count the entries of a symmetric matrix",
-      "Include the diagonal once",
-      "Report the number of variables"
+      "Contar as entradas de uma matriz simétrica",
+      "Incluir a diagonal uma vez",
+      "Informar o número de variáveis"
     ]
   },
   {
-    "label": "Trace relation",
-    "section": "Why the relaxation is looser",
+    "label": "Relação do traço",
+    "section": "Por que a relaxação é mais frouxa",
     "subgoals": [
-      "Take the trace of the lifted matrix",
-      "Compare it with the squared norm",
-      "State the identity"
+      "Calcular o traço da matriz elevada",
+      "Comparar com a norma ao quadrado",
+      "Enunciar a identidade"
     ]
   },
   {
-    "label": "PSD test",
-    "section": "Recovering a vector",
+    "label": "Teste de PSD",
+    "section": "Recuperando um vetor",
     "subgoals": [
-      "Check the leading minors",
-      "Reject a negative minor",
-      "Decide whether the matrix is semidefinite"
+      "Verificar os menores principais",
+      "Rejeitar um menor negativo",
+      "Decidir se a matriz é semidefinida"
     ]
   }
 ]

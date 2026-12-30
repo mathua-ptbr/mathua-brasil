@@ -1,15 +1,15 @@
-# Continuous maps between spaces
+# Aplicações contínuas entre espaços
 
-Continuity is the bridge that lets one metric space talk to another.
+A continuidade é a ponte que permite que um espaço métrico dialogue com outro.
 
-## Epsilon-Delta Definition
+## Definição épsilon-delta
 
-A function \(f: X \to Y\) between metric spaces is **continuous at a point** \(x_0 \in X\) when small moves in \(X\) produce small moves in \(Y\): for every tolerance \(\varepsilon > 0\) there is a \(\delta > 0\) such that whenever \(d_X(x, x_0) < \delta\), we get \(d_Y(f(x), f(x_0)) < \varepsilon\). The function is **continuous** when this holds at every point.
+Uma função \(f: X \to Y\) entre espaços métricos é **contínua em um ponto** \(x_0 \in X\) quando pequenos deslocamentos em \(X\) produzem pequenos deslocamentos em \(Y\): para toda tolerância \(\varepsilon > 0\) existe um \(\delta > 0\) tal que, sempre que \(d_X(x, x_0) < \delta\), obtemos \(d_Y(f(x), f(x_0)) < \varepsilon\). A função é **contínua** quando isso vale em todos os pontos.
 
-## Open Set Definition
+## Definição por conjuntos abertos
 
-This is the same \(\varepsilon\)-\(\delta\) idea from real analysis, the output can be pinned down to any accuracy by choosing the input accurately enough. What makes topology powerful is a purely set-theoretic reformulation: \(f\) is continuous exactly when the *preimage* of every open set in \(Y\) is open in \(X\). No distances are needed to check it, only which regions count as open.
+Essa é a mesma ideia \(\varepsilon\)-\(\delta\) da análise real: a saída pode ser fixada com qualquer precisão escolhendo-se a entrada com precisão suficiente. O que torna a topologia poderosa é uma reformulação puramente conjuntista: \(f\) é contínua exatamente quando a *imagem inversa* de todo conjunto aberto de \(Y\) é aberta em \(X\). Nenhuma distância é necessária para verificar isso, apenas quais regiões contam como abertas.
 
-## Equivalent Conditions
+## Condições equivalentes
 
-From that single characterization the classic theorems fall out cheaply. Compositions of continuous maps are continuous. Continuous images of connected sets stay connected, and of compact sets stay compact. And on compact domains, continuous real-valued functions are bounded and attain their extrema, the engine behind every existence theorem you will meet in optimization.
+A partir dessa única caracterização, os teoremas clássicos decorrem sem esforço. Composições de aplicações contínuas são contínuas. Imagens contínuas de conjuntos conexos permanecem conexas, e as de conjuntos compactos permanecem compactas. E, em domínios compactos, funções contínuas a valores reais são limitadas e atingem seus extremos, o motor por trás de todo teorema de existência que você encontrará em otimização.

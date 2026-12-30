@@ -1,45 +1,45 @@
-# Normal-form games and payoff matrices
+# Jogos na forma normal e matrizes de pagamento
 
-A normal-form game describes strategic interaction in one shot: a finite set of players, each player's set of available strategies and a payoff function that assigns a real number to every strategy profile. Because the payoff of each player can depend on the entire profile, a normal-form game is a compact encoding of incentives rather than a sequence of moves. Payoff matrices are the standard display for two-player games and make dominance, best responses and equilibrium easy to read.
+Um jogo na forma normal descreve a interação estratégica em uma única jogada: um conjunto finito de jogadores, o conjunto de estratégias disponíveis de cada jogador e uma função de pagamento que associa um número real a cada perfil de estratégias. Como o pagamento de cada jogador pode depender de todo o perfil, um jogo na forma normal é uma codificação compacta dos incentivos, e não uma sequência de movimentos. As matrizes de pagamento são a representação padrão para jogos de dois jogadores e tornam a dominância, as melhores respostas e o equilíbrio fáceis de ler.
 
-## Payoff matrices and strategy profiles
+## Matrizes de pagamento e perfis de estratégias
 
-For a two-player game with row strategies $s_i$ and column strategies $t_j$, the entry $(u_1(s_i,t_j),u_2(s_i,t_j))$ records both players' payoffs at the profile $(s_i,t_j)$. With $m$ rows and $n$ columns the matrix has $mn$ cells and $2mn$ payoff numbers. For example, the matrix
+Para um jogo de dois jogadores com estratégias de linha $s_i$ e estratégias de coluna $t_j$, a entrada $(u_1(s_i,t_j),u_2(s_i,t_j))$ registra os pagamentos de ambos os jogadores no perfil $(s_i,t_j)$. Com $m$ linhas e $n$ colunas, a matriz tem $mn$ células e $2mn$ números de pagamento. Por exemplo, a matriz
 $$\begin{pmatrix}(3,1)&(0,0)\\(1,3)&(2,2)\end{pmatrix}$$
-has four pure profiles: $(R_1,C_1)$, $(R_1,C_2)$, $(R_2,C_1)$ and $(R_2,C_2)$, with payoffs read directly from the corresponding cell.
+tem quatro perfis puros: $(R_1,C_1)$, $(R_1,C_2)$, $(R_2,C_1)$ e $(R_2,C_2)$, com os pagamentos lidos diretamente da célula correspondente.
 
-## Zero-sum payoff matrices and security levels
+## Matrizes de pagamento de soma zero e níveis de segurança
 
-A zero-sum game satisfies $u_2(s,t)=-u_1(s,t)$ for every profile, so only the row player's payoff matrix $A=(a_{ij})$ is needed. The row player's security level is the maximin value $v_-=\max_i\min_j a_{ij}$: playing row $i$ guarantees at least $\min_j a_{ij}$ regardless of the column player. Dually the column player can hold the row player to the minimax value $v_+=\min_j\max_i a_{ij}$. Always $v_-\le v_+$, and equality holds exactly when a pure saddle point exists.
+Um jogo de soma zero satisfaz $u_2(s,t)=-u_1(s,t)$ para todo perfil, de modo que apenas a matriz de pagamento do jogador das linhas $A=(a_{ij})$ é necessária. O nível de segurança do jogador das linhas é o valor maximin $v_-=\max_i\min_j a_{ij}$: jogar a linha $i$ garante pelo menos $\min_j a_{ij}$, independentemente do jogador das colunas. Dualmente, o jogador das colunas pode limitar o jogador das linhas ao valor minimax $v_+=\min_j\max_i a_{ij}$. Tem-se sempre $v_-\le v_+$, e a igualdade vale exatamente quando existe um ponto de sela puro.
 
-## Payoff transformations and strategic equivalence
+## Transformações de pagamento e equivalência estratégica
 
-A positive affine transformation $u_i'(s)=a\,u_i(s)+b$ with $a>0$ leaves every player's ordering of outcomes unchanged, so it does not change best responses, dominated strategies or Nash equilibria. If a payoff is $u$ then its transformed value is $au+b$, for instance multiplying 12 by 4 and adding 7 gives 55. Monotone transformations that are not affine can change mixed-strategy equilibria even when they preserve pure best responses, because expected payoffs combine payoffs linearly.
+Uma transformação afim positiva $u_i'(s)=a\,u_i(s)+b$ com $a>0$ deixa inalterada a ordenação dos resultados de cada jogador, portanto não altera as melhores respostas, as estratégias dominadas nem os equilíbrios de Nash. Se um pagamento é $u$, então seu valor transformado é $au+b$; por exemplo, multiplicar 12 por 4 e somar 7 dá 55. Transformações monótonas que não são afins podem alterar equilíbrios em estratégias mistas mesmo quando preservam as melhores respostas puras, porque os pagamentos esperados combinam os pagamentos linearmente.
 
-## Definition
+## Definição
 
-A finite $n$-player normal-form game is a triple $G=(N,(S_i)_{i\in N},(u_i)_{i\in N})$ where $N=\{1,\dots,n\}$ is a finite player set, each $S_i$ is a finite nonempty strategy set and $u_i\colon\prod_{j\in N}S_j\to\mathbb{R}$ is player $i$'s payoff function. A profile is an element $s=(s_1,\dots,s_n)$ of the product set $S=\prod_i S_i$. The number of pure profiles is $\prod_i |S_i|$.
+Um jogo finito na forma normal com $n$ jogadores é uma tripla $G=(N,(S_i)_{i\in N},(u_i)_{i\in N})$ em que $N=\{1,\dots,n\}$ é um conjunto finito de jogadores, cada $S_i$ é um conjunto de estratégias finito e não vazio e $u_i\colon\prod_{j\in N}S_j\to\mathbb{R}$ é a função de pagamento do jogador $i$. Um perfil é um elemento $s=(s_1,\dots,s_n)$ do conjunto produto $S=\prod_i S_i$. O número de perfis puros é $\prod_i |S_i|$.
 
-## Derivation
+## Dedução
 
-For a two-player game, list the row strategies along the rows and the column strategies along the columns. Each cell $(i,j)$ receives the pair $(u_1(s_i,t_j),u_2(s_i,t_j))$. For a zero-sum game set $u_2=-u_1$, so the row player's maximin guarantee is obtained by first taking the minimum entry in each row and then the maximum over rows, while the column player's minimax bound takes the maximum of each column and then the minimum over columns. Since every row minimum is at most every column maximum compared through the same entry, $\max_i\min_j a_{ij}\le \min_j\max_i a_{ij}$.
+Para um jogo de dois jogadores, liste as estratégias de linha ao longo das linhas e as estratégias de coluna ao longo das colunas. Cada célula $(i,j)$ recebe o par $(u_1(s_i,t_j),u_2(s_i,t_j))$. Para um jogo de soma zero, faça $u_2=-u_1$, de modo que a garantia maximin do jogador das linhas é obtida tomando primeiro o mínimo das entradas de cada linha e depois o máximo sobre as linhas, enquanto o limite minimax do jogador das colunas toma o máximo de cada coluna e depois o mínimo sobre as colunas. Como todo mínimo de linha é no máximo todo máximo de coluna comparados pela mesma entrada, $\max_i\min_j a_{ij}\le \min_j\max_i a_{ij}$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the zero-sum matrix
+Considere a matriz de soma zero
 $$A=\begin{pmatrix}4&-1\\2&3\end{pmatrix}.$$
-Row minima are $\min(4,-1)=-1$ and $\min(2,3)=2$, so the maximin value is $\max(-1,2)=2$. Column maxima are $\max(4,2)=4$ and $\max(-1,3)=3$, so the minimax value is $\min(4,3)=3$. Since $2<3$ there is no pure saddle point and mixed play is needed. Applying the transformation $u'=4u+7$ to the entry 2 gives $4(2)+7=15$.
+Os mínimos das linhas são $\min(4,-1)=-1$ e $\min(2,3)=2$, logo o valor maximin é $\max(-1,2)=2$. Os máximos das colunas são $\max(4,2)=4$ e $\max(-1,3)=3$, logo o valor minimax é $\min(4,3)=3$. Como $2<3$, não existe ponto de sela puro e é necessário jogar com estratégias mistas. Aplicando a transformação $u'=4u+7$ à entrada 2, obtém-se $4(2)+7=15$.
 
-## Counterexample
+## Contraexemplo
 
-The game
+O jogo
 $$\begin{pmatrix}(1,1)&(0,0)\\(0,0)&(1,1)\end{pmatrix}$$
-shows that the number of pure profiles is not the same as the number of equilibria: it has four profile cells but two pure Nash equilibria. Likewise the transformation $u\mapsto u^3$ is strictly increasing yet not affine, and in a $2\times2$ matching-pennies game replacing payoffs $(1,-1)$ by $(1,-1)$ while transforming other entries nonlinearly can change the mixing probability even though the ordinal ranking of each player's payoffs is unchanged.
+mostra que o número de perfis puros não é o mesmo que o número de equilíbrios: ele tem quatro células de perfil, mas dois equilíbrios de Nash puros. Do mesmo modo, a transformação $u\mapsto u^3$ é estritamente crescente, porém não afim, e em um jogo de moedas iguais $2\times2$, substituir os pagamentos $(1,-1)$ por $(1,-1)$ enquanto se transformam outras entradas de forma não linear pode alterar a probabilidade de mistura, ainda que a ordenação ordinal dos pagamentos de cada jogador permaneça inalterada.
 
-### Common mistake
+### Erro comum
 
-A frequent error is to read the row player's payoff from the second coordinate of each cell, or to compute the maximin value by taking a column minimum. Fix the convention before any calculation: in this course the first coordinate belongs to the row player, the row guarantee uses row minima and the column guarantee uses column maxima.
+Um erro frequente é ler o pagamento do jogador das linhas a partir da segunda coordenada de cada célula, ou calcular o valor maximin tomando o mínimo de uma coluna. Fixe a convenção antes de qualquer cálculo: neste curso, a primeira coordenada pertence ao jogador das linhas, a garantia das linhas usa os mínimos das linhas e a garantia das colunas usa os máximos das colunas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Zero-sum games and The law of total expectation. It provides the foundation for Strict dominance and dominant-strategy equilibria, Best-response correspondences, Extensive-form games and information sets, Transferable-utility coalitional games and Social choice rules and Condorcet paradox.
+Esta aula se apoia em Jogos de soma zero e na Lei da esperança total. Ela fornece a base para Dominância estrita e equilíbrios em estratégias dominantes, Correspondências de melhor resposta, Jogos na forma extensiva e conjuntos de informação, Jogos coalicionais com utilidade transferível e Regras de escolha social e paradoxo de Condorcet.

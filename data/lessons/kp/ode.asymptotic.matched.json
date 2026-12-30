@@ -1,29 +1,29 @@
 [
   {
-    "label": "Outer and inner",
-    "section": "Outer and inner",
+    "label": "Externa e interna",
+    "section": "Solução externa e interna",
     "subgoals": [
-      "Write the outer expansion",
-      "Write the inner expansion",
-      "Identify the free constants"
+      "Escrever a expansão externa",
+      "Escrever a expansão interna",
+      "Identificar as constantes livres"
     ]
   },
   {
-    "label": "The matching condition",
-    "section": "The matching condition",
+    "label": "A condição de casamento",
+    "section": "A condição de combinação",
     "subgoals": [
-      "Expand the outer solution near the layer",
-      "Expand the inner solution far from it",
-      "Equate order by order"
+      "Expandir a solução externa próximo da camada",
+      "Expandir a solução interna longe dela",
+      "Igualar ordem a ordem"
     ]
   },
   {
-    "label": "Composite expansion",
-    "section": "Composite expansion",
+    "label": "Expansão composta",
+    "section": "Expansão composta",
     "subgoals": [
-      "Add the two expansions",
-      "Subtract the overlap",
-      "Check both limits"
+      "Somar as duas expansões",
+      "Subtrair a sobreposição",
+      "Verificar ambos os limites"
     ]
   }
 ]

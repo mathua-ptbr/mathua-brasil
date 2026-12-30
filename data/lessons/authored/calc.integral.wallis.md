@@ -1,37 +1,37 @@
-# Wallis integrals
+# Integrais de Wallis
 
-The Wallis integrals are the moments of powers of sine on the quarter period. They satisfy a two-term recurrence and have separate closed forms for odd and even powers.
+As integrais de Wallis são os momentos das potências do seno no quarto de período. Elas satisfazem uma recorrência de dois termos e têm formas fechadas separadas para potências ímpares e pares.
 
-## Odd powers
+## Potências ímpares
 
-Define
+Defina
 \[
 W_n=\int_0^{\pi/2}\sin^n x\,dx.
 \]
-For odd \(n=2m+1\),
+Para \(n=2m+1\) ímpar,
 \[
 W_{2m+1}=\frac{2\cdot4\cdots 2m}{1\cdot3\cdots(2m+1)}.
 \]
-The product contains the even numbers up to \(2m\) and the odd numbers up to \(2m+1\). Every factor is a rational number, so the answer is rational.
+O produto contém os números pares até \(2m\) e os números ímpares até \(2m+1\). Cada fator é um número racional, então a resposta é racional.
 
-The first values are \(W_1=1\), \(W_3=2/3\), \(W_5=8/15\) and \(W_7=16/35\). The sequence decreases toward zero.
+Os primeiros valores são \(W_1=1\), \(W_3=2/3\), \(W_5=8/15\) e \(W_7=16/35\). A sequência decresce em direção a zero.
 
-## Even powers
+## Potências pares
 
-For even \(n=2m\),
+Para \(n=2m\) par,
 \[
 W_{2m}=\frac{\pi}{2}\cdot\frac{1\cdot3\cdots(2m-1)}{2\cdot4\cdots 2m}.
 \]
-The answer is a rational multiple of \(\pi\). The coefficient is the product of the odd numbers divided by the product of the even numbers, with an extra factor \(1/2\).
+A resposta é um múltiplo racional de \(\pi\). O coeficiente é o produto dos números ímpares dividido pelo produto dos números pares, com um fator extra \(1/2\).
 
-The first coefficients are \(1/2\), \(3/8\), \(5/16\) and \(35/128\). They decrease toward zero, and the products are related to the central binomial coefficients.
+Os primeiros coeficientes são \(1/2\), \(3/8\), \(5/16\) e \(35/128\). Eles decrescem em direção a zero, e os produtos estão relacionados aos coeficientes binomiais centrais.
 
-## The recurrence
+## A recorrência
 
-Integration by parts gives
+A integração por partes fornece
 \[
 W_n=\frac{n-1}{n}W_{n-2}
 \]
-for \(n\ge2\). The recurrence connects powers of the same parity, so the odd and even families are computed separately.
+para \(n\ge2\). A recorrência conecta potências da mesma paridade, então as famílias ímpar e par são calculadas separadamente.
 
-The recurrence also proves that \(W_n\) decreases with \(n\) and that the ratio \(W_{2m}/W_{2m+1}\) tends to 1. That limit is the Wallis product for \(\pi\).
+A recorrência também prova que \(W_n\) decresce com \(n\) e que a razão \(W_{2m}/W_{2m+1}\) tende a 1. Esse limite é o produto de Wallis para \(\pi\).

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Propositions as types and proofs as terms",
-    "section": "Propositions as types and proofs as terms",
+    "label": "Proposições como tipos e provas como termos",
+    "section": "Proposições como tipos e provas como termos",
     "subgoals": [
-      "Translate conjunction, disjunction and implication into product, sum and function types",
-      "Verify the typing judgement of a natural deduction proof term for A and B implies A",
-      "Count inhabitants and functions of finite types as a bound on normal proof terms"
+      "Traduzir conjunção, disjunção e implicação em tipos produto, soma e função",
+      "Verificar o julgamento de tipagem de um termo de prova por dedução natural para A e B implica A",
+      "Contar habitantes e funções de tipos finitos como limite para termos de prova normais"
     ]
   },
   {
-    "label": "Proof reduction and program evaluation",
-    "section": "Proof reduction and program evaluation",
+    "label": "Redução de provas e avaliação de programas",
+    "section": "Redução de provas e avaliação de programas",
     "subgoals": [
-      "Identify a detour where an introduction rule is immediately followed by the matching elimination",
-      "Show that contracting the detour is exactly a beta reduction of the associated lambda term",
-      "Relate normalization of proofs to strong normalization and the subformula property"
+      "Identificar um desvio em que uma regra de introdução é imediatamente seguida pela eliminação correspondente",
+      "Mostrar que contrair o desvio é exatamente uma beta-redução do termo lambda associado",
+      "Relacionar a normalização de provas com a normalização forte e a propriedade da subfórmula"
     ]
   },
   {
-    "label": "Quantifiers, dependent types and proof assistants",
-    "section": "Quantifiers, dependent types and proof assistants",
+    "label": "Quantificadores, tipos dependentes e assistentes de provas",
+    "section": "Quantificadores, tipos dependentes e assistentes de prova",
     "subgoals": [
-      "Translate universal and existential quantification into dependent product and dependent sum types",
-      "Explain why classical principles such as excluded middle are not inhabited without control operators",
-      "Describe the de Bruijn criterion and how a proof assistant kernel checks proof terms"
+      "Traduzir a quantificação universal e existencial em tipos produto dependente e soma dependente",
+      "Explicar por que princípios clássicos como o terceiro excluído não são habitados sem operadores de controle",
+      "Descrever o critério de de Bruijn e como o núcleo de um assistente de provas verifica termos de prova"
     ]
   }
 ]

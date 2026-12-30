@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Prefix function and Knuth-Morris-Pratt matching: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Função prefixo e casamento de cadeias de Knuth-Morris-Pratt: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Prefix function and Knuth-Morris-Pratt matching",
-      "Identify the variables, constraints and hypotheses in Prefix function and Knuth-Morris-Pratt matching",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para a função prefixo e o casamento de Knuth-Morris-Pratt",
+      "Identificar as variáveis, restrições e hipóteses na função prefixo e no casamento de Knuth-Morris-Pratt",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Prefix function and Knuth-Morris-Pratt matching: core result",
+    "label": "Resultado central",
+    "section": "Função prefixo e casamento de cadeias de Knuth-Morris-Pratt: resultado central",
     "subgoals": [
-      "Explain the central statement for Prefix function and Knuth-Morris-Pratt matching in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para a função prefixo e o casamento de Knuth-Morris-Pratt em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Prefix function and Knuth-Morris-Pratt matching: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Função prefixo e casamento de cadeias de Knuth-Morris-Pratt: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Prefix function and Knuth-Morris-Pratt matching",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para a função prefixo e o casamento de Knuth-Morris-Pratt",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

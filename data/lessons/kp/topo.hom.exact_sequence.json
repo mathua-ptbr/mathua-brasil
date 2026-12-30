@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rank additivity",
-    "section": "Rank additivity",
+    "label": "Aditividade do posto",
+    "section": "Aditividade do posto",
     "subgoals": [
-      "Add the outer ranks",
-      "Check a split sequence",
-      "Recognise the middle group"
+      "Somar os postos externos",
+      "Verificar uma sequência cindida",
+      "Reconhecer o grupo do meio"
     ]
   },
   {
-    "label": "Recovering a rank",
-    "section": "Recovering a rank",
+    "label": "Recuperando um posto",
+    "section": "Recuperando um posto",
     "subgoals": [
-      "Subtract the known rank",
-      "Check a sequence of vector spaces",
-      "Handle a zero group"
+      "Subtrair o posto conhecido",
+      "Verificar uma sequência de espaços vetoriais",
+      "Lidar com um grupo nulo"
     ]
   },
   {
-    "label": "Length",
-    "section": "Length",
+    "label": "Comprimento",
+    "section": "Comprimento",
     "subgoals": [
-      "Count the groups",
-      "Count the maps",
-      "Check a four-term sequence"
+      "Contar os grupos",
+      "Contar as aplicações",
+      "Verificar uma sequência de quatro termos"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# The method of images
+# O método das imagens
 
-The method of images enforces a boundary condition by adding a mirror source outside the domain.
+O método das imagens impõe uma condição de contorno adicionando uma fonte espelhada fora do domínio.
 
-## Place the image source
+## Posicione a fonte imagem
 
-Reflect the real source across the boundary. The image has the sign that makes the boundary value cancel or match. Its position is the mirror point of the real source.
+Reflita a fonte real em relação à fronteira. A imagem tem o sinal que faz o valor na fronteira se anular ou se igualar. Sua posição é o ponto espelhado da fonte real.
 
-## Enforce the boundary condition
+## Imponha a condição de contorno
 
-The potential is the sum of the real and image contributions. On the boundary the two contributions combine to the prescribed value. This is why the image is placed outside the physical domain.
+O potencial é a soma das contribuições da fonte real e da imagem. Na fronteira, as duas contribuições se combinam para dar o valor prescrito. É por isso que a imagem é colocada fora do domínio físico.
 
-## Evaluate the potential
+## Calcule o potencial
 
-At a point inside the domain, add the distances to the real and image sources. The resulting expression satisfies Laplace's equation and the boundary condition. The method works best for simple geometries such as a line or a plane.
+Em um ponto dentro do domínio, some as distâncias até a fonte real e até a fonte imagem. A expressão resultante satisfaz a equação de Laplace e a condição de contorno. O método funciona melhor para geometrias simples, como uma reta ou um plano.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

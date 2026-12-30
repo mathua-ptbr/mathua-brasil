@@ -1,29 +1,29 @@
 [
   {
-    "label": "Accelerating Through Terrain",
-    "section": "Accelerating Through Terrain",
+    "label": "Acelerando pelo Terreno",
+    "section": "Acelerando pelo Terreno",
     "subgoals": [
-      "Accumulate velocity through flat spots",
-      "Damp oscillations across valley walls",
-      "Read the horizon from beta"
+      "Acumular velocidade nos trechos planos",
+      "Amortecer oscilações nas paredes do vale",
+      "Ler o horizonte a partir de beta"
     ]
   },
   {
-    "label": "Momentum's Memory",
-    "section": "Momentum's Memory",
+    "label": "A Memória do Momento",
+    "section": "A Memória do Momento",
     "subgoals": [
-      "Weight past gradients by beta",
-      "Carry direction through noise",
-      "Tune memory against overshoot"
+      "Ponderar gradientes passados por beta",
+      "Manter a direção através do ruído",
+      "Ajustar a memória contra o excesso de passo"
     ]
   },
   {
-    "label": "Adam's Adaptation",
-    "section": "Adam's Adaptation",
+    "label": "A Adaptação do Adam",
+    "section": "A Adaptação do Adam",
     "subgoals": [
-      "Scale each weight by its variance",
-      "Correct the early-step bias",
-      "Converge without manual scheduling"
+      "Escalar cada peso pela sua variância",
+      "Corrigir o viés dos primeiros passos",
+      "Convergir sem agendamento manual"
     ]
   }
 ]

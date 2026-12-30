@@ -1,29 +1,29 @@
 [
   {
-    "label": "Minimal coupling and Landau gauge mapping to QHO",
-    "section": "Minimal coupling and Landau gauge mapping to QHO",
+    "label": "Acoplamento mínimo e calibre de Landau mapeando para o oscilador harmônico quântico",
+    "section": "Acoplamento mínimo e gauge de Landau mapeado no oscilador harmônico quântico",
     "subgoals": [
-      "Compute guiding-center coordinate x_0 = hbar k_y / (q B) and cyclotron frequency omega_c = |q| B / m",
-      "Verify that kinetic momentum commutator [pi_x, pi_y] = i hbar q B is nonzero and gauge-invariant",
-      "Determine how magnetic field strength B or effective mass m^* scales the cyclotron energy hbar omega_c"
+      "Calcular a coordenada do centro-guia x_0 = hbar k_y / (q B) e a frequência ciclotrônica omega_c = |q| B / m",
+      "Verificar que o comutador do momento cinético [pi_x, pi_y] = i hbar q B é não nulo e invariante de calibre",
+      "Determinar como a intensidade do campo magnético B ou a massa efetiva m^* escala a energia ciclotrônica hbar omega_c"
     ]
   },
   {
-    "label": "Landau level energies and magnetic length",
-    "section": "Landau level energies and magnetic length",
+    "label": "Energias dos níveis de Landau e comprimento magnético",
+    "section": "Energias dos níveis de Landau e comprimento magnético",
     "subgoals": [
-      "Calculate 2D Landau energies E_n = (n + 1/2) hbar omega_c and 3D energies with longitudinal kinetic energy",
-      "Compute magnetic length l_B = sqrt(hbar / (|q| B)) and cyclotron orbit radius r_n = l_B sqrt(2n + 1)",
-      "Compute cyclotron resonance absorption frequency f_c = |q| B / (2 pi m) for transitions delta n = 1"
+      "Calcular as energias de Landau 2D E_n = (n + 1/2) hbar omega_c e as energias 3D com energia cinética longitudinal",
+      "Calcular o comprimento magnético l_B = sqrt(hbar / (|q| B)) e o raio da órbita ciclotrônica r_n = l_B sqrt(2n + 1)",
+      "Calcular a frequência de absorção por ressonância ciclotrônica f_c = |q| B / (2 pi m) para transições delta n = 1"
     ]
   },
   {
-    "label": "Flux quantum and macroscopic Landau degeneracy",
-    "section": "Flux quantum and macroscopic Landau degeneracy",
+    "label": "Quantum de fluxo e degenerescência macroscópica de Landau",
+    "section": "Quantum de fluxo e degenerescência macroscópica de Landau",
     "subgoals": [
-      "Calculate single-level degeneracy g = B A / Phi_0 and areal density n_2D = |q| B / h = 1 / (2 pi l_B^2)",
-      "Compute Landau filling factor nu = N_e / g = n_e h / (e B) for a 2D electron gas",
-      "Verify that total states per unit energy g / (A hbar omega_c) reproduces the zero-field 2D density of states m / (2 pi hbar^2)"
+      "Calcular a degenerescência de um único nível g = B A / Phi_0 e a densidade areal n_2D = |q| B / h = 1 / (2 pi l_B^2)",
+      "Calcular o fator de preenchimento de Landau nu = N_e / g = n_e h / (e B) para um gás de elétrons 2D",
+      "Verificar que o total de estados por unidade de energia g / (A hbar omega_c) reproduz a densidade de estados 2D em campo zero m / (2 pi hbar^2)"
     ]
   }
 ]

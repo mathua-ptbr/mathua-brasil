@@ -1,29 +1,29 @@
 [
   {
-    "label": "Majorants for function series",
-    "section": "Majorants for function series",
+    "label": "Majorantes para séries de funções",
+    "section": "Majorantes para séries de funções",
     "subgoals": [
-      "Explain the main idea of majorants for function series.",
-      "Apply the result in majorants for function series to a concrete example.",
-      "Recognise a common mistake involving majorants for function series."
+      "Explicar a ideia principal de majorantes para séries de funções.",
+      "Aplicar o resultado de majorantes para séries de funções a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo majorantes para séries de funções."
     ]
   },
   {
-    "label": "The M-test",
-    "section": "The M-test",
+    "label": "O teste M",
+    "section": "O teste M",
     "subgoals": [
-      "Explain the main idea of the m-test.",
-      "Apply the result in the m-test to a concrete example.",
-      "Recognise a common mistake involving the m-test."
+      "Explicar a ideia principal do teste M.",
+      "Aplicar o resultado do teste M a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo o teste M."
     ]
   },
   {
-    "label": "Uniform convergence consequences",
-    "section": "Uniform convergence consequences",
+    "label": "Consequências da convergência uniforme",
+    "section": "Consequências da convergência uniforme",
     "subgoals": [
-      "Explain the main idea of uniform convergence consequences.",
-      "Apply the result in uniform convergence consequences to a concrete example.",
-      "Recognise a common mistake involving uniform convergence consequences."
+      "Explicar a ideia principal das consequências da convergência uniforme.",
+      "Aplicar o resultado das consequências da convergência uniforme a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo as consequências da convergência uniforme."
     ]
   }
 ]

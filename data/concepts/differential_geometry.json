@@ -1,7 +1,7 @@
 [
   {
     "id": "diffgeo.manifolds.smooth_atlas",
-    "label": "Smooth atlases and transition maps",
+    "label": "Atlas diferenciáveis e aplicações de transição",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "diffgeo.manifolds.smooth_maps",
-    "label": "Smooth maps and diffeomorphisms",
+    "label": "Aplicações diferenciáveis e difeomorfismos",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -39,7 +39,7 @@
   },
   {
     "id": "diffgeo.manifolds.tangent_map",
-    "label": "Tangent maps and differentials",
+    "label": "Aplicações tangentes e diferenciais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "diffgeo.manifolds.immersions_submersions",
-    "label": "Immersions and submersions",
+    "label": "Imersões e submersões",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -78,7 +78,7 @@
   },
   {
     "id": "diffgeo.manifolds.submanifolds",
-    "label": "Embedded submanifolds and level sets",
+    "label": "Subvariedades mergulhadas e conjuntos de nível",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -97,7 +97,7 @@
   },
   {
     "id": "diffgeo.manifolds.partitions_unity",
-    "label": "Smooth partitions of unity",
+    "label": "Partições da unidade diferenciáveis",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -117,7 +117,7 @@
   },
   {
     "id": "diffgeo.manifolds.cotangent_bundle",
-    "label": "Cotangent bundle",
+    "label": "Fibrado cotangente",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -136,7 +136,7 @@
   },
   {
     "id": "diffgeo.manifolds.tensor_forms",
-    "label": "Tensor bundles and differential forms",
+    "label": "Fibrados tensoriais e formas diferenciais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -156,7 +156,7 @@
   },
   {
     "id": "diffgeo.manifolds.lie_derivative",
-    "label": "Lie derivative and flows",
+    "label": "Derivada de Lie e fluxos",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -175,7 +175,7 @@
   },
   {
     "id": "diffgeo.manifolds.frobenius",
-    "label": "Frobenius theorem and distributions",
+    "label": "Teorema de Frobenius e distribuições",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.manifolds",
     "grading_type": "numeric",
@@ -195,7 +195,7 @@
   },
   {
     "id": "diffgeo.riemannian.metric",
-    "label": "Riemannian metrics",
+    "label": "Métricas riemannianas",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -214,7 +214,7 @@
   },
   {
     "id": "diffgeo.riemannian.musical_iso",
-    "label": "Musical isomorphisms",
+    "label": "Isomorfismos musicais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -231,7 +231,7 @@
   },
   {
     "id": "diffgeo.riemannian.length_distance",
-    "label": "Length and distance",
+    "label": "Comprimento e distância",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -250,7 +250,7 @@
   },
   {
     "id": "diffgeo.riemannian.levi_civita",
-    "label": "Levi-Civita connection",
+    "label": "Conexão de Levi-Civita",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -270,7 +270,7 @@
   },
   {
     "id": "diffgeo.riemannian.parallel_transport",
-    "label": "Parallel transport",
+    "label": "Transporte paralelo",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -289,7 +289,7 @@
   },
   {
     "id": "diffgeo.riemannian.geodesics",
-    "label": "Geodesics on Riemannian manifolds",
+    "label": "Geodésicas em variedades riemannianas",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -308,7 +308,7 @@
   },
   {
     "id": "diffgeo.riemannian.exponential_map",
-    "label": "Exponential map of a Riemannian manifold",
+    "label": "Aplicação exponencial de uma variedade riemanniana",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -327,7 +327,7 @@
   },
   {
     "id": "diffgeo.riemannian.normal_coordinates",
-    "label": "Normal coordinates and Gauss lemma",
+    "label": "Coordenadas normais e lema de Gauss",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -346,7 +346,7 @@
   },
   {
     "id": "diffgeo.riemannian.completeness",
-    "label": "Metric completeness of Riemannian manifolds",
+    "label": "Completude métrica de variedades riemannianas",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -365,7 +365,7 @@
   },
   {
     "id": "diffgeo.riemannian.hopf_rinow",
-    "label": "Hopf-Rinow theorem",
+    "label": "Teorema de Hopf-Rinow",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.riemannian",
     "grading_type": "numeric",
@@ -385,7 +385,7 @@
   },
   {
     "id": "diffgeo.curvature.tensor",
-    "label": "Curvature tensor on a manifold",
+    "label": "Tensor de curvatura em uma variedade",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -404,7 +404,7 @@
   },
   {
     "id": "diffgeo.curvature.sectional",
-    "label": "Sectional curvature",
+    "label": "Curvatura seccional",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -423,7 +423,7 @@
   },
   {
     "id": "diffgeo.curvature.ricci",
-    "label": "Ricci curvature",
+    "label": "Curvatura de Ricci",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -440,7 +440,7 @@
   },
   {
     "id": "diffgeo.curvature.scalar",
-    "label": "Scalar curvature",
+    "label": "Curvatura escalar",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -457,7 +457,7 @@
   },
   {
     "id": "diffgeo.curvature.bianchi",
-    "label": "Bianchi identities",
+    "label": "Identidades de Bianchi",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -476,7 +476,7 @@
   },
   {
     "id": "diffgeo.curvature.jacobi",
-    "label": "Jacobi fields",
+    "label": "Campos de Jacobi",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -495,7 +495,7 @@
   },
   {
     "id": "diffgeo.curvature.second_fundamental",
-    "label": "Second fundamental form",
+    "label": "Segunda forma fundamental",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -514,7 +514,7 @@
   },
   {
     "id": "diffgeo.curvature.minimal",
-    "label": "Minimal submanifolds and mean curvature",
+    "label": "Subvariedades mínimas e curvatura média",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -533,7 +533,7 @@
   },
   {
     "id": "diffgeo.curvature.gauss_bonnet",
-    "label": "Gauss-Bonnet theorem",
+    "label": "Teorema de Gauss-Bonnet",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -553,7 +553,7 @@
   },
   {
     "id": "diffgeo.curvature.comparison",
-    "label": "Comparison theorems and Bonnet-Myers",
+    "label": "Teoremas de comparação e Bonnet-Myers",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.curvature",
     "grading_type": "numeric",
@@ -573,7 +573,7 @@
   },
   {
     "id": "diffgeo.bundles.vector_bundles",
-    "label": "Vector bundles",
+    "label": "Fibrados vetoriais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -592,7 +592,7 @@
   },
   {
     "id": "diffgeo.bundles.sections_frames",
-    "label": "Sections and local frames",
+    "label": "Seções e referenciais locais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -609,7 +609,7 @@
   },
   {
     "id": "diffgeo.bundles.principal",
-    "label": "Principal G-bundles",
+    "label": "Fibrados principais G",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -628,7 +628,7 @@
   },
   {
     "id": "diffgeo.bundles.associated",
-    "label": "Associated bundles and representations",
+    "label": "Fibrados associados e representações",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -647,7 +647,7 @@
   },
   {
     "id": "diffgeo.bundles.connection",
-    "label": "Ehresmann connections on principal bundles",
+    "label": "Conexões de Ehresmann em fibrados principais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -666,7 +666,7 @@
   },
   {
     "id": "diffgeo.bundles.curvature_form",
-    "label": "Curvature forms on bundles",
+    "label": "Formas de curvatura em fibrados",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -685,7 +685,7 @@
   },
   {
     "id": "diffgeo.bundles.holonomy",
-    "label": "Holonomy of connections",
+    "label": "Holonomia de conexões",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -704,7 +704,7 @@
   },
   {
     "id": "diffgeo.bundles.characteristic_classes",
-    "label": "Characteristic classes introduction",
+    "label": "Introdução às classes características",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -723,7 +723,7 @@
   },
   {
     "id": "diffgeo.bundles.chern_classes",
-    "label": "Chern classes and Chern-Weil theory",
+    "label": "Classes de Chern e teoria de Chern-Weil",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -743,7 +743,7 @@
   },
   {
     "id": "diffgeo.bundles.euler_class",
-    "label": "Euler class and Gauss-Bonnet",
+    "label": "Classe de Euler e Gauss-Bonnet",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.bundles",
     "grading_type": "numeric",
@@ -762,7 +762,7 @@
   },
   {
     "id": "diffgeo.lie.matrix_groups",
-    "label": "Matrix Lie groups",
+    "label": "Grupos de Lie matriciais",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie",
     "grading_type": "numeric",
@@ -782,7 +782,7 @@
   },
   {
     "id": "diffgeo.lie.groups",
-    "label": "Abstract Lie groups",
+    "label": "Grupos de Lie abstratos",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie",
     "grading_type": "numeric",
@@ -801,7 +801,7 @@
   },
   {
     "id": "diffgeo.lie.exponential_group",
-    "label": "Exponential map of a Lie group",
+    "label": "Aplicação exponencial de um grupo de Lie",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie",
     "grading_type": "numeric",
@@ -820,7 +820,7 @@
   },
   {
     "id": "diffgeo.lie.homomorphisms",
-    "label": "Lie group homomorphisms and Lie functor",
+    "label": "Homomorfismos de grupos de Lie e funtor de Lie",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie",
     "grading_type": "numeric",
@@ -840,7 +840,7 @@
   },
   {
     "id": "diffgeo.lie.lies_theorems",
-    "label": "Lie's three theorems",
+    "label": "Os três teoremas de Lie",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie",
     "grading_type": "numeric",
@@ -859,7 +859,7 @@
   },
   {
     "id": "diffgeo.lie.algebras",
-    "label": "Lie algebras and Lie bracket",
+    "label": "Álgebras de Lie e colchete de Lie",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie_algebras",
     "grading_type": "numeric",
@@ -878,7 +878,7 @@
   },
   {
     "id": "diffgeo.lie.bch",
-    "label": "Baker-Campbell-Hausdorff formula",
+    "label": "Fórmula de Baker-Campbell-Hausdorff",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie_algebras",
     "grading_type": "numeric",
@@ -897,7 +897,7 @@
   },
   {
     "id": "diffgeo.lie.adjoint",
-    "label": "Adjoint and coadjoint representations",
+    "label": "Representações adjunta e coadjunta",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie_algebras",
     "grading_type": "numeric",
@@ -916,7 +916,7 @@
   },
   {
     "id": "diffgeo.lie.killing_form",
-    "label": "Killing form and semisimple Lie algebras",
+    "label": "Forma de Killing e álgebras de Lie semissimples",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie_algebras",
     "grading_type": "numeric",
@@ -935,7 +935,7 @@
   },
   {
     "id": "diffgeo.lie.root_systems",
-    "label": "Root systems and Cartan matrices",
+    "label": "Sistemas de raízes e matrizes de Cartan",
     "domain": "differential_geometry",
     "subdomain": "diffgeo.lie_algebras",
     "grading_type": "numeric",

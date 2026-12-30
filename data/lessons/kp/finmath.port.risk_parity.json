@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of risk contribution and diversification",
-    "section": "Risk parity and risk contributions: definition and assumptions",
+    "label": "Definições de contribuição de risco e diversificação",
+    "section": "Paridade de risco e contribuições de risco: definição e hipóteses",
     "subgoals": [
-      "Define marginal risk contribution and total risk contribution of an asset to portfolio volatility",
-      "Write the percentage contribution to variance and state that contributions sum to one hundred percent",
-      "Define the diversification ratio as weighted average volatility divided by portfolio volatility"
+      "Definir a contribuição marginal de risco e a contribuição total de risco de um ativo para a volatilidade da carteira",
+      "Escrever a contribuição percentual para a variância e afirmar que as contribuições somam cem por cento",
+      "Definir o índice de diversificação como a volatilidade média ponderada dividida pela volatilidade da carteira"
     ]
   },
   {
-    "label": "Euler decomposition and two-asset derivation",
-    "section": "Risk parity and risk contributions: derivation and core formulas",
+    "label": "Decomposição de Euler e dedução com dois ativos",
+    "section": "Paridade de risco e contribuições de risco: dedução e fórmulas centrais",
     "subgoals": [
-      "Apply Euler's homogeneous-function theorem to portfolio volatility to decompose total risk",
-      "Solve equal risk contributions for two uncorrelated assets to obtain weights proportional to inverse volatility",
-      "Derive the diversification ratio and identify the perfect-correlation boundary where it equals one"
+      "Aplicar o teorema da função homogênea de Euler à volatilidade da carteira para decompor o risco total",
+      "Resolver contribuições de risco iguais para dois ativos não correlacionados a fim de obter pesos proporcionais ao inverso da volatilidade",
+      "Deduzir o índice de diversificação e identificar a fronteira de correlação perfeita em que ele é igual a um"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Risk parity and risk contributions: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Paridade de risco e contribuições de risco: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute risk-parity weights and portfolio volatility for two uncorrelated assets with unequal volatilities",
-      "Verify that the two assets contribute equal variance shares and compute the diversification ratio",
-      "Compare risk-parity Sharpe ratio with tangency Sharpe ratio in an example where they differ"
+      "Calcular os pesos de paridade de risco e a volatilidade da carteira para dois ativos não correlacionados com volatilidades desiguais",
+      "Verificar que os dois ativos contribuem com parcelas iguais de variância e calcular o índice de diversificação",
+      "Comparar o índice de Sharpe da paridade de risco com o índice de Sharpe da carteira tangente em um exemplo em que eles diferem"
     ]
   }
 ]

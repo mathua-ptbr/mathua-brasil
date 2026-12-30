@@ -1,29 +1,29 @@
 [
   {
-    "label": "First update",
-    "section": "The split variable",
+    "label": "Primeira atualização",
+    "section": "A variável dividida",
     "subgoals": [
-      "Fix the second copy",
-      "Minimise the penalised objective",
-      "Report the new first copy"
+      "Fixar a segunda cópia",
+      "Minimizar o objetivo penalizado",
+      "Reportar a nova primeira cópia"
     ]
   },
   {
-    "label": "Second update",
-    "section": "The two updates",
+    "label": "Segunda atualização",
+    "section": "As duas atualizações",
     "subgoals": [
-      "Fix the first copy",
-      "Enforce the constraint with the penalty",
-      "Report the new second copy"
+      "Fixar a primeira cópia",
+      "Impor a restrição com a penalidade",
+      "Reportar a nova segunda cópia"
     ]
   },
   {
-    "label": "Residual",
-    "section": "Stopping",
+    "label": "Resíduo",
+    "section": "Critério de parada",
     "subgoals": [
-      "Subtract the copies",
-      "Take the absolute value",
-      "Report the primal residual"
+      "Subtrair as cópias",
+      "Tomar o valor absoluto",
+      "Reportar o resíduo primal"
     ]
   }
 ]

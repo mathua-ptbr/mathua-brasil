@@ -1,21 +1,21 @@
-# The Markov equation
+# A equação de Markov
 
-The Markov equation x squared plus y squared plus z squared equals three x y z has infinitely many positive integer solutions. Its solutions form a tree.
+A equação de Markov x ao quadrado mais y ao quadrado mais z ao quadrado é igual a três x y z tem infinitas soluções em números inteiros positivos. Suas soluções formam uma árvore.
 
-## The equation
+## A equação
 
-Every solution has positive entries, and the smallest is one, one, one. From any solution, fixing two entries and solving for the third gives a quadratic with two roots.
+Toda solução tem entradas positivas, e a menor é um, um, um. A partir de qualquer solução, fixando duas entradas e resolvendo para a terceira, obtém-se uma equação do 2º grau com duas raízes.
 
-## Vieta jumping
+## Salto de Vieta
 
-The two roots sum to three times the product of the fixed entries. One root is the known entry, so the other is an integer, which produces a neighbouring solution.
+As duas raízes somam três vezes o produto das entradas fixadas. Uma raiz é a entrada conhecida, então a outra é um número inteiro, o que produz uma solução vizinha.
 
-## The tree
+## A árvore
 
-Starting from one, one, one and replacing one coordinate at a time generates every solution exactly once. The Markov numbers are the entries that appear.
+Partindo de um, um, um e substituindo uma coordenada de cada vez, gera-se cada solução exatamente uma vez. Os números de Markov são as entradas que aparecem.
 
-To check your understanding, check the base triple, sum the roots and start at one one one.
+Para verificar seu entendimento, confira o terno base, some as raízes e comece em um um um.
 
-Markov solutions are connected by Vieta jumping, and the jump is an involution that turns one solution into its neighbour.
+As soluções de Markov são conectadas pelo salto de Vieta, e o salto é uma involução que transforma uma solução em sua vizinha.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

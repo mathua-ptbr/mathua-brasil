@@ -1,49 +1,49 @@
 [
   {
-    "label": "Two ways to describe a region",
-    "section": "Two ways to describe a region",
+    "label": "Duas maneiras de descrever uma região",
+    "section": "Duas maneiras de descrever uma região",
     "subgoals": [
-      "Describe a triangle both ways",
-      "Describe the same region in type II limits",
-      "See which order is easier"
+      "Descrever um triângulo das duas maneiras",
+      "Descrever a mesma região com limites do tipo II",
+      "Ver qual ordem é mais fácil"
     ],
     "visual": {
       "type": "calc.region",
-      "title": "The same cells, read the other way",
-      "caption": "The same shaded region can be described with x first or y first. The reversed bounds are printed beside the original, and the two describe exactly the same cells.",
+      "title": "As mesmas células, lidas na outra ordem",
+      "caption": "A mesma região sombreada pode ser descrita com x primeiro ou y primeiro. Os limites invertidos são impressos ao lado dos originais, e os dois descrevem exatamente as mesmas células.",
       "params": {
         "region": "between",
         "density": "one",
         "n": 16
       },
       "predict": {
-        "question": "With y fixed first, what are the x-limits of this region?",
+        "question": "Com y fixado primeiro, quais são os limites de x desta região?",
         "options": [
           "0 ≤ x ≤ 1",
           "y ≤ x ≤ √y",
           "x² ≤ x ≤ y"
         ],
         "answer": 1,
-        "explain": "From y = x² and y = x, for a fixed y in [0, 1] the x values run from y up to √y."
+        "explain": "A partir de y = x² e y = x, para um y fixo em [0, 1] os valores de x vão de y até √y."
       }
     }
   },
   {
-    "label": "Writing the other limits",
-    "section": "Writing the other limits",
+    "label": "Escrevendo os outros limites",
+    "section": "Escrevendo os outros limites",
     "subgoals": [
-      "Read the new limits off the picture",
-      "Keep the region the same",
-      "Test a point inside both descriptions"
+      "Ler os novos limites na figura",
+      "Manter a região a mesma",
+      "Testar um ponto dentro das duas descrições"
     ]
   },
   {
-    "label": "Why the value does not change",
-    "section": "Why the value does not change",
+    "label": "Por que o valor não muda",
+    "section": "Por que o valor não muda",
     "subgoals": [
-      "State Fubini's theorem",
-      "Name when it needs care",
-      "Say what the swap is for"
+      "Enunciar o teorema de Fubini",
+      "Indicar quando ele exige cuidado",
+      "Dizer para que serve a troca"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Variance reduction
+# Redução de variância
 
-Variance-reduced methods keep a snapshot gradient and correct it with a cheap per-sample gradient. The correction removes most of the noise.
+Métodos com variância reduzida mantêm um gradiente de referência (snapshot) e o corrigem com um gradiente barato por amostra. A correção remove a maior parte do ruído.
 
-## The estimator
+## O estimador
 
-The corrected gradient is the snapshot plus the difference between the current and snapshot per-sample gradients. Its expectation is the full gradient at the current point.
+O gradiente corrigido é a referência mais a diferença entre os gradientes por amostra atual e da referência. Sua esperança é o gradiente completo no ponto atual.
 
-## The cost
+## O custo
 
-One expensive snapshot pass is amortised over many cheap steps. The variance falls as the snapshot ages.
+Uma passagem cara de referência é amortizada ao longo de muitos passos baratos. A variância cai à medida que a referência envelhece.
 
-## A simple form
+## Uma forma simples
 
-One common method recomputes the snapshot every epoch. The step can then be constant, which removes the shrinking-step requirement.
+Um método comum recalcula a referência a cada época. O passo pode então ser constante, o que elimina a exigência de passo decrescente.
 
-To check your understanding, form the corrected gradient, amortise a snapshot and use a constant step.
+Para verificar seu entendimento, forme o gradiente corrigido, amortize uma referência e use um passo constante.
 
-Variance reduction makes constant-step stochastic methods behave like full-gradient descent near the solution.
+A redução de variância faz métodos estocásticos de passo constante se comportarem como a descida pelo gradiente completo perto da solução.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

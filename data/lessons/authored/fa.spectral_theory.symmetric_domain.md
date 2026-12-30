@@ -1,39 +1,39 @@
-# Symmetric operators and domain conditions
+# Operadores simétricos e condições de domínio
 
-An unbounded operator is symmetric when its inner product expression has no boundary term on its domain. Unlike bounded symmetric operators, an unbounded symmetric operator need not be self-adjoint; self-adjointness is controlled by its domain and by deficiency indices.
+Um operador ilimitado é simétrico quando sua expressão de produto interno não tem termo de fronteira em seu domínio. Diferentemente dos operadores simétricos limitados, um operador simétrico ilimitado não precisa ser autoadjunto; a autoadjunção é controlada por seu domínio e pelos índices de deficiência.
 
-## Symmetric operators and boundary terms
+## Operadores simétricos e termos de fronteira
 
-Let $H$ be a Hilbert space and let $T$ be a linear operator defined on a dense linear subspace $\operatorname{dom}T\subseteq H$. Then $T$ is **symmetric** when $\langle Tx,y\rangle=\langle x,Ty\rangle$ for all $x,y\in\operatorname{dom}T$. Equivalently $T\subseteq T^*$, meaning $\operatorname{dom}T\subseteq\operatorname{dom}T^*$ and $T^*x=Tx$ on $\operatorname{dom}T$. For the derivative operator $T=d/dx$ on $L^2(0,1)$ with a smooth domain, integration by parts gives $\langle Tf,g\rangle-\langle f,Tg\rangle=f(1)\overline{g(1)}-f(0)\overline{g(0)}$. With real boundary values $f(1)=a$, $g(1)=b$, $f(0)=c$ and $g(0)=d$ the boundary term is $ab-cd$; for $a=2$, $b=3$, $c=-1$ and $d=4$ this is $6-(-4)=10$. The operator is symmetric on the subspace of functions vanishing at both endpoints, because then the boundary term vanishes for all $f,g$. A bounded symmetric operator on a Hilbert space is automatically self-adjoint by the Hellinger-Toeplitz theorem; the distinction matters for unbounded operators.
+Seja $H$ um espaço de Hilbert e seja $T$ um operador linear definido em um subespaço linear denso $\operatorname{dom}T\subseteq H$. Então $T$ é **simétrico** quando $\langle Tx,y\rangle=\langle x,Ty\rangle$ para todos $x,y\in\operatorname{dom}T$. Equivalentemente, $T\subseteq T^*$, ou seja, $\operatorname{dom}T\subseteq\operatorname{dom}T^*$ e $T^*x=Tx$ em $\operatorname{dom}T$. Para o operador derivada $T=d/dx$ em $L^2(0,1)$ com um domínio suave, a integração por partes fornece $\langle Tf,g\rangle-\langle f,Tg\rangle=f(1)\overline{g(1)}-f(0)\overline{g(0)}$. Com valores de fronteira reais $f(1)=a$, $g(1)=b$, $f(0)=c$ e $g(0)=d$, o termo de fronteira é $ab-cd$; para $a=2$, $b=3$, $c=-1$ e $d=4$, isso é $6-(-4)=10$. O operador é simétrico no subespaço das funções que se anulam em ambos os extremos, pois então o termo de fronteira se anula para todos $f,g$. Um operador simétrico limitado em um espaço de Hilbert é automaticamente autoadjunto pelo teorema de Hellinger-Toeplitz; a distinção importa para operadores ilimitados.
 
-## Deficiency indices and the domain quotient
+## Índices de deficiência e o quociente de domínios
 
-Let $T$ be a closed symmetric operator with dense domain. Its **deficiency indices** are $m=\dim\ker(T^*-iI)$ and $n=\dim\ker(T^*+iI)$.
+Seja $T$ um operador simétrico fechado com domínio denso. Seus **índices de deficiência** são $m=\dim\ker(T^*-iI)$ e $n=\dim\ker(T^*+iI)$.
 
-## Theorem
+## Teorema
 
-The von Neumann decomposition of $\operatorname{dom}T^*$ gives $\dim(\operatorname{dom}T^*/\operatorname{dom}T)=m+n$, and $T$ has a self-adjoint extension if and only if $m=n$. In particular $T$ is self-adjoint exactly when $m=n=0$. With $m=5$ and $n=7$ the quotient $\operatorname{dom}T^*/\operatorname{dom}T$ has dimension 12, and no self-adjoint extension exists because the indices differ. The numbers $m$ and $n$ are stable under taking closures: replacing $T$ by its closure does not change the deficiency indices of a symmetric operator.
+A decomposição de von Neumann de $\operatorname{dom}T^*$ fornece $\dim(\operatorname{dom}T^*/\operatorname{dom}T)=m+n$, e $T$ tem uma extensão autoadjunta se e somente se $m=n$. Em particular, $T$ é autoadjunto exatamente quando $m=n=0$. Com $m=5$ e $n=7$, o quociente $\operatorname{dom}T^*/\operatorname{dom}T$ tem dimensão 12, e não existe extensão autoadjunta porque os índices diferem. Os números $m$ e $n$ são estáveis sob a tomada de fechos: substituir $T$ por seu fecho não altera os índices de deficiência de um operador simétrico.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** solve $(T^*\mp iI)x=0$; the dimensions of these solution spaces measure how many boundary conditions are still free relative to the maximal operator $T^*$, and a self-adjoint domain selects an $m$-dimensional Lagrangian subspace when $m=n$.
+**Esboço da demonstração:** resolva $(T^*\mp iI)x=0$; as dimensões desses espaços de soluções medem quantas condições de fronteira ainda estão livres em relação ao operador maximal $T^*$, e um domínio autoadjunto seleciona um subespaço lagrangiano de dimensão $m$ quando $m=n$.
 
-## Self-adjoint extensions and unitary parameters
+## Extensões autoadjuntas e parâmetros unitários
 
-When a closed symmetric operator has equal deficiency indices $m=n=p$, its self-adjoint extensions are parametrized by unitary isomorphisms between the deficiency spaces $\ker(T^*-iI)$ and $\ker(T^*+iI)$, so the parameter space is $U(p)$ of real dimension $p^2$.
+Quando um operador simétrico fechado tem índices de deficiência iguais $m=n=p$, suas extensões autoadjuntas são parametrizadas por isomorfismos unitários entre os espaços de deficiência $\ker(T^*-iI)$ e $\ker(T^*+iI)$, de modo que o espaço de parâmetros é $U(p)$, de dimensão real $p^2$.
 
-## Worked example
+## Exemplo resolvido
 
-If the total deficiency index is written as a sum of two boundary pieces $p=m+n$, the extension parameter space has real dimension $(m+n)^2$; with $m=6$ and $n=2$ we get $p=8$ and dimension 64. For the minimal first-order derivative on an interval the deficiency indices are $(1,1)$ and the self-adjoint extensions are the momentum operators with periodic or quasi-periodic boundary conditions, corresponding to $U(1)$ phases on the unit circle. Choosing the domain is therefore as important as choosing the differential expression: the same expression $d/dx$ is symmetric on different domains but self-adjoint on only a specific family.
+Se o índice de deficiência total é escrito como uma soma de duas parcelas de fronteira $p=m+n$, o espaço de parâmetros das extensões tem dimensão real $(m+n)^2$; com $m=6$ e $n=2$, obtemos $p=8$ e dimensão 64. Para a derivada de primeira ordem minimal em um intervalo, os índices de deficiência são $(1,1)$ e as extensões autoadjuntas são os operadores momento com condições de fronteira periódicas ou quase periódicas, correspondendo a fases $U(1)$ no círculo unitário. Escolher o domínio é, portanto, tão importante quanto escolher a expressão diferencial: a mesma expressão $d/dx$ é simétrica em domínios diferentes, mas autoadjunta apenas em uma família específica.
 
-## Counterexample
+## Contraexemplo
 
-The operator $T=-i\,d/dx$ on $L^2(0,1)$ with domain $\operatorname{dom}T=H^1_0(0,1)$ is symmetric because functions in the domain vanish at both endpoints, so the integration-by-parts boundary term is zero. Its adjoint is $-i\,d/dx$ on $H^1(0,1)$ with no boundary conditions, and the deficiency indices are $(1,1)$: functions solving $T^*x=\pm i x$ are exponentials that do not vanish at both endpoints. Thus $T$ is symmetric but not self-adjoint, showing that symmetry and self-adjointness differ once operators are unbounded.
+O operador $T=-i\,d/dx$ em $L^2(0,1)$ com domínio $\operatorname{dom}T=H^1_0(0,1)$ é simétrico porque as funções do domínio se anulam em ambos os extremos, de modo que o termo de fronteira da integração por partes é zero. Seu adjunto é $-i\,d/dx$ em $H^1(0,1)$ sem condições de fronteira, e os índices de deficiência são $(1,1)$: as funções que resolvem $T^*x=\pm i x$ são exponenciais que não se anulam em ambos os extremos. Assim, $T$ é simétrico, mas não autoadjunto, mostrando que simetria e autoadjunção diferem quando os operadores são ilimitados.
 
-### Common mistake
+### Erro comum
 
-Treating symmetric and self-adjoint as synonymous for unbounded operators, or ignoring the domain when checking the integration-by-parts boundary term. On a bounded Hilbert space a bounded symmetric operator is self-adjoint, but an unbounded one needs a domain condition such as periodic or Dirichlet boundary conditions that makes the boundary term vanish for all pairs in the domain.
+Tratar simétrico e autoadjunto como sinônimos para operadores ilimitados, ou ignorar o domínio ao verificar o termo de fronteira da integração por partes. Em um espaço de Hilbert de dimensão finita, um operador simétrico limitado é autoadjunto, mas um operador ilimitado precisa de uma condição de domínio, como condições de fronteira periódicas ou de Dirichlet, que faça o termo de fronteira se anular para todos os pares no domínio.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Adjoint operators, unbounded operators and integration by parts. It prepares Spectral theorem for bounded self-adjoint operators, Stone's theorem and the theory of self-adjoint extensions.
+Esta aula se baseia em Operadores adjuntos, operadores ilimitados e integração por partes. Ela prepara o Teorema espectral para operadores autoadjuntos limitados, o teorema de Stone e a teoria das extensões autoadjuntas.

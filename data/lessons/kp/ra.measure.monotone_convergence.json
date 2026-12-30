@@ -1,29 +1,29 @@
 [
   {
-    "label": "Increasing integrals",
-    "section": "Increasing integrals",
+    "label": "Integrais crescentes",
+    "section": "Integrais crescentes",
     "subgoals": [
-      "Write the governing relation for the monotone convergence theorem",
-      "Substitute the given values in the increasing integrals step",
-      "Simplify and state the increasing integrals result"
+      "Escrever a relação que rege o teorema da convergência monótona",
+      "Substituir os valores dados na etapa de integrais crescentes",
+      "Simplificar e enunciar o resultado das integrais crescentes"
     ]
   },
   {
-    "label": "Indicator sequence",
-    "section": "Indicator sequence",
+    "label": "Sequência de indicadoras",
+    "section": "Sequência de indicadoras",
     "subgoals": [
-      "Write the governing relation for the monotone convergence theorem",
-      "Substitute the given values in the indicator sequence step",
-      "Simplify and state the indicator sequence result"
+      "Escrever a relação que rege o teorema da convergência monótona",
+      "Substituir os valores dados na etapa da sequência de indicadoras",
+      "Simplificar e enunciar o resultado da sequência de indicadoras"
     ]
   },
   {
-    "label": "Finite measure",
-    "section": "Finite measure",
+    "label": "Medida finita",
+    "section": "Medida finita",
     "subgoals": [
-      "Write the governing relation for the monotone convergence theorem",
-      "Substitute the given values in the finite measure step",
-      "Simplify and state the finite measure result"
+      "Escrever a relação que rege o teorema da convergência monótona",
+      "Substituir os valores dados na etapa de medida finita",
+      "Simplificar e enunciar o resultado da medida finita"
     ]
   }
 ]

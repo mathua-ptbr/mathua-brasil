@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplier 2-cocycles and projective equivalence",
-    "section": "Multiplier 2-cocycles and projective equivalence",
+    "label": "2-cociclos multiplicadores e equivalência projetiva",
+    "section": "2-cociclos multiplicadores e equivalência projetiva",
     "subgoals": [
-      "Evaluate the projective multiplier omega(g_1, g_2) from matrix or Weyl operator composition",
-      "Test nontriviality of a 2-cocycle on an abelian group via the commutator ratio omega(g,h)/omega(h,g)",
-      "Verify the 2-cocycle associativity identity and coboundary phase rescalings"
+      "Calcular o multiplicador projetivo omega(g_1, g_2) a partir da composição de matrizes ou de operadores de Weyl",
+      "Testar a não trivialidade de um 2-cociclo em um grupo abeliano por meio da razão de comutadores omega(g,h)/omega(h,g)",
+      "Verificar a identidade de associatividade do 2-cociclo e os reescalonamentos de fase por cobordo"
     ]
   },
   {
-    "label": "Central extensions and lifting to ordinary representations",
-    "section": "Central extensions and lifting to ordinary representations",
+    "label": "Extensões centrais e levantamento para representações ordinárias",
+    "section": "Extensões centrais e levantamento a representações ordinárias",
     "subgoals": [
-      "Compute group products and orders in a central extension G_omega = A x_omega G",
-      "Verify that U_hat(z, g) = z U(g) converts a projective representation into an ordinary unitary representation",
-      "Identify central elements and commutator subgroups in finite Pauli and Heisenberg extensions"
+      "Calcular produtos e ordens de grupo em uma extensão central G_omega = A x_omega G",
+      "Verificar que U_hat(z, g) = z U(g) converte uma representação projetiva em uma representação unitária ordinária",
+      "Identificar elementos centrais e subgrupos comutadores em extensões finitas de Pauli e de Heisenberg"
     ]
   },
   {
-    "label": "Bargmann's theorem and Lie algebra central charges",
-    "section": "Bargmann's theorem and Lie algebra central charges",
+    "label": "Teorema de Bargmann e cargas centrais da álgebra de Lie",
+    "section": "Teorema de Bargmann e cargas centrais da álgebra de Lie",
     "subgoals": [
-      "Separate topological obstructions pi_1(G) from algebraic obstructions H^2(g, R) in Bargmann's theorem",
-      "Compute Weyl-Heisenberg and Galilei boost-translation projective phases",
-      "Determine why semisimple universal covers like SU(2) and SL(2,C) have no nontrivial projective multipliers"
+      "Separar obstruções topológicas pi_1(G) de obstruções algébricas H^2(g, R) no teorema de Bargmann",
+      "Calcular as fases projetivas de Weyl-Heisenberg e das translações-boosts de Galilei",
+      "Determinar por que recobrimentos universais semissimples como SU(2) e SL(2,C) não têm multiplicadores projetivos não triviais"
     ]
   }
 ]

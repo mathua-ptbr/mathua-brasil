@@ -1,29 +1,29 @@
 [
   {
-    "label": "Random Samples",
-    "section": "Random Samples",
+    "label": "Amostras aleatórias",
+    "section": "Amostras Aleatórias",
     "subgoals": [
-      "Explain the idea behind random samples.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das amostras aleatórias.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Variance and Error",
-    "section": "Variance and Error",
+    "label": "Variância e erro",
+    "section": "Variância e Erro",
     "subgoals": [
-      "Explain the idea behind variance and error.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da variância e do erro.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Variance Reduction",
-    "section": "Variance Reduction",
+    "label": "Redução de variância",
+    "section": "Redução de Variância",
     "subgoals": [
-      "Explain the idea behind variance reduction.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da redução de variância.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# The stiffness ratio
+# A razão de rigidez
 
-A stiff system contains rates that differ by orders of magnitude. The stiffness ratio measures that spread, and it decides how much a step is limited by stability rather than by accuracy.
+Um sistema rígido contém taxas que diferem em ordens de magnitude. A razão de rigidez mede essa dispersão e determina o quanto um passo é limitado pela estabilidade em vez da precisão.
 
-## The definition
+## A definição
 
-The ratio is the largest magnitude eigenvalue divided by the smallest. Equivalently it is the longest time scale divided by the shortest, so a large ratio means the solution has both slow and fast behaviour.
+A razão é o maior autovalor em módulo dividido pelo menor. De forma equivalente, é a escala de tempo mais longa dividida pela mais curta, de modo que uma razão grande significa que a solução apresenta comportamento tanto lento quanto rápido.
 
-## Why explicit methods suffer
+## Por que os métodos explícitos sofrem
 
-An explicit method is stable only when the step times the largest eigenvalue lies in a bounded region. The step is then tied to the fast mode even after that mode has decayed and only the slow mode remains.
+Um método explícito só é estável quando o passo multiplicado pelo maior autovalor está dentro de uma região limitada. O passo fica então atrelado ao modo rápido, mesmo depois que esse modo já decaiu e resta apenas o modo lento.
 
-## The symptom
+## O sintoma
 
-An explicit solver takes far more steps than the accuracy of the answer requires. The step is chosen by stability, and reducing the tolerance changes nothing until the stability limit is reached.
+Um solucionador explícito dá muito mais passos do que a precisão da resposta exige. O passo é escolhido pela estabilidade, e reduzir a tolerância não muda nada até que o limite de estabilidade seja atingido.
 
-To check your understanding, identify the extreme eigenvalues, write the stability bound and observe the step count.
+Para verificar sua compreensão, identifique os autovalores extremos, escreva o limite de estabilidade e observe a contagem de passos.
 
-Stiffness is a property of the spectrum rather than of the solution, and the ratio is the number that predicts the wasted work.
+A rigidez é uma propriedade do espectro, e não da solução, e a razão é o número que prevê o trabalho desperdiçado.

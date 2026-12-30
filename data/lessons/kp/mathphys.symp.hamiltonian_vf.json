@@ -1,29 +1,29 @@
 [
   {
-    "label": "Musical duality and Hamilton's equations",
-    "section": "Musical duality and Hamilton's equations",
+    "label": "Dualidade musical e as equações de Hamilton",
+    "section": "Dualidade musical e as equações de Hamilton",
     "subgoals": [
-      "Compute the Hamiltonian vector field components from a given Hamiltonian in Darboux coordinates",
-      "Verify Hamilton's equations from the intrinsic contraction identity iota_{X_H} omega = dH",
-      "Track sign conventions between iota_{X_H} omega = dH and iota_{X_H} omega = -dH"
+      "Calcular as componentes do campo vetorial hamiltoniano a partir de uma hamiltoniana dada em coordenadas de Darboux",
+      "Verificar as equações de Hamilton a partir da identidade de contração intrínseca iota_{X_H} omega = dH",
+      "Acompanhar as convenções de sinal entre iota_{X_H} omega = dH e iota_{X_H} omega = -dH"
     ]
   },
   {
-    "label": "Energy conservation and preservation of the symplectic form",
-    "section": "Energy conservation and preservation of the symplectic form",
+    "label": "Conservação de energia e preservação da forma simplética",
+    "section": "Conservação de energia e preservação da forma simplética",
     "subgoals": [
-      "Verify directional constancy dH(X_H) = 0 from skew-symmetry of omega",
-      "Apply Cartan's magic formula to prove that a Hamiltonian flow preserves omega",
-      "Distinguish locally Hamiltonian vector fields from globally Hamiltonian ones using first cohomology"
+      "Verificar a constância direcional dH(X_H) = 0 a partir da antissimetria de omega",
+      "Aplicar a fórmula mágica de Cartan para provar que um fluxo hamiltoniano preserva omega",
+      "Distinguir campos vetoriais localmente hamiltonianos de globalmente hamiltonianos usando a primeira cohomologia"
     ]
   },
   {
-    "label": "Liouville's theorem on phase-space volume",
-    "section": "Liouville's theorem on phase-space volume",
+    "label": "O teorema de Liouville sobre o volume no espaço de fase",
+    "section": "O teorema de Liouville sobre o volume do espaço de fase",
     "subgoals": [
-      "Compute the divergence of a phase-space vector field to test volume preservation",
-      "Track the phase-space volume of an evolving region under Hamiltonian and dissipative perturbations",
-      "Contrast volume preservation with symplecticity in phase spaces of dimension four or higher"
+      "Calcular o divergente de um campo vetorial no espaço de fase para testar a preservação de volume",
+      "Acompanhar o volume no espaço de fase de uma região em evolução sob perturbações hamiltonianas e dissipativas",
+      "Contrastar a preservação de volume com a simplecticidade em espaços de fase de dimensão quatro ou superior"
     ]
   }
 ]

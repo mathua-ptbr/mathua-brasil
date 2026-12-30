@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Divide by the root count",
-      "Use the population variance",
-      "State unbiasedness"
+      "Dividir pela raiz do número de elementos",
+      "Usar a variância populacional",
+      "Enunciar a não tendenciosidade"
     ]
   },
   {
-    "label": "Rate",
-    "section": "Rate",
+    "label": "Taxa",
+    "section": "Taxa",
     "subgoals": [
-      "Quadruple the samples",
-      "Halve the error",
-      "Gain a decimal digit"
+      "Quadruplicar as amostras",
+      "Reduzir o erro pela metade",
+      "Ganhar um dígito decimal"
     ]
   },
   {
-    "label": "Estimation",
-    "section": "Estimation",
+    "label": "Estimação",
+    "section": "Estimação",
     "subgoals": [
-      "Plug in the sample variance",
-      "Build an interval",
-      "Use a t quantile"
+      "Substituir pela variância amostral",
+      "Construir um intervalo",
+      "Usar um quantil t"
     ]
   }
 ]

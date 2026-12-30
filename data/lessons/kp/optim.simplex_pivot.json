@@ -1,29 +1,29 @@
 [
   {
-    "label": "Select an entering column",
-    "section": "Choosing an entering variable",
+    "label": "Selecionar uma coluna de entrada",
+    "section": "Escolhendo uma variável que entra",
     "subgoals": [
-      "inspect the objective row",
-      "pick a negative reduced cost",
-      "stop when none is negative"
+      "inspecionar a linha do objetivo",
+      "escolher um custo reduzido negativo",
+      "parar quando nenhum for negativo"
     ]
   },
   {
-    "label": "Pivot the tableau",
-    "section": "Performing a pivot",
+    "label": "Pivotar o tableau",
+    "section": "Realizando um pivô",
     "subgoals": [
-      "apply the minimum ratio test",
-      "normalize the pivot row",
-      "eliminate the entering column elsewhere"
+      "aplicar o teste da razão mínima",
+      "normalizar a linha do pivô",
+      "eliminar a coluna de entrada nas demais linhas"
     ]
   },
   {
-    "label": "Test optimality",
-    "section": "Testing optimality",
+    "label": "Testar a otimalidade",
+    "section": "Testando a otimalidade",
     "subgoals": [
-      "check reduced costs",
-      "state the stopping rule",
-      "connect it to duality"
+      "verificar os custos reduzidos",
+      "enunciar a regra de parada",
+      "conectá-la à dualidade"
     ]
   }
 ]

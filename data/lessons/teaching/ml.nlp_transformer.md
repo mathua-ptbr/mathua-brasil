@@ -1,25 +1,25 @@
-# Transformers for NLP
+# Transformers para PLN
 
-**Transformer for text:** Self-attention over token embeddings plus positional encodings, stacked in layers with multiple heads. Order comes only from the encodings, the attention itself is permutation equivariant.
+**Transformer para texto:** autoatenção sobre embeddings de tokens mais codificações posicionais, empilhados em camadas com múltiplas cabeças. A ordem vem apenas das codificações; a atenção em si é equivariante à permutação.
 
-## Worked: why order needs encoding
+## Resolvido: por que a ordem precisa de codificação
 
-Take the sentences "dog bites man" and "man bites dog" with identical token embeddings:
-1. Without positional encoding, self-attention sees the same multiset of tokens in both, outputs reorder with inputs, so the two sentences get the same representation up to order.
-2. Add sinusoidal encodings: position 1, 2, 3 markers differ, so "dog" as subject versus object enters different queries.
-3. The model now separates agent from patient, word order becomes visible to attention.
+Considere as frases "cachorro morde homem" e "homem morde cachorro" com embeddings de tokens idênticos:
+1. Sem codificação posicional, a autoatenção vê o mesmo multiconjunto de tokens em ambas, as saídas se reordenam com as entradas, então as duas frases recebem a mesma representação a menos da ordem.
+2. Adicione codificações senoidais: os marcadores de posição 1, 2, 3 diferem, então "cachorro" como sujeito versus objeto entra em consultas diferentes.
+3. O modelo agora separa agente de paciente, a ordem das palavras torna-se visível para a atenção.
 
-So encodings carry all sequential information: remove them and the transformer is a bag-of-words model.
+Portanto, as codificações carregam toda a informação sequencial: remova-as e o transformer é um modelo de saco de palavras.
 
-## Worked: BERT base dimensions
+## Resolvido: dimensões do BERT base
 
-Take BERT base: 12 layers, hidden width 768, 12 heads:
-1. Per-head dimension: $768/12 = 64$, each head attends in a 64-dimensional subspace.
-2. One layer's attention matrix on 512 tokens is $512\times 512$: about 262000 weights per head per layer.
-3. Twelve heads times 12 layers re-derive relations (syntax, coreference, agreement) in parallel subspaces.
+Considere o BERT base: 12 camadas, largura oculta 768, 12 cabeças:
+1. Dimensão por cabeça: $768/12 = 64$, cada cabeça atende em um subespaço de 64 dimensões.
+2. A matriz de atenção de uma camada sobre 512 tokens é $512\times 512$: cerca de 262000 pesos por cabeça por camada.
+3. Doze cabeças vezes 12 camadas rederivam relações (sintaxe, correferência, concordância) em subespaços paralelos.
 
-So width splits across heads, depth stacks relations: dimensions budget expressiveness, heads divide the labor.
+Assim, a largura se divide entre as cabeças, a profundidade empilha relações: as dimensões orçam a expressividade, as cabeças dividem o trabalho.
 
-## When the decoder masks
+## Quando o decodificador mascara
 
-Generation must not see the future: the decoder applies a causal mask zeroing attention to later positions, making prediction autoregressive. Encoders (BERT-style) skip the mask and read both directions, bidirectional understanding, but no generation.
+A geração não deve ver o futuro: o decodificador aplica uma máscara causal que zera a atenção para posições posteriores, tornando a predição autorregressiva. Os codificadores (estilo BERT) dispensam a máscara e leem em ambas as direções, compreensão bidirecional, mas sem geração.

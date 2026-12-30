@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weak form",
-    "section": "Weak form",
+    "label": "Forma fraca",
+    "section": "Forma fraca",
     "subgoals": [
-      "Multiply by a test function",
-      "Integrate by parts",
-      "Identify the boundary terms"
+      "Multiplicar por uma função teste",
+      "Integrar por partes",
+      "Identificar os termos de contorno"
     ]
   },
   {
-    "label": "Basis functions",
-    "section": "Basis functions",
+    "label": "Funções de base",
+    "section": "Funções de base",
     "subgoals": [
-      "Draw a hat function",
-      "Count nodes and elements",
-      "Evaluate at a node"
+      "Desenhar uma função chapéu",
+      "Contar nós e elementos",
+      "Calcular o valor em um nó"
     ]
   },
   {
-    "label": "Assembly",
-    "section": "Assembly",
+    "label": "Montagem",
+    "section": "Montagem",
     "subgoals": [
-      "Assemble element matrices",
-      "Share nodes between elements",
-      "Explain the sparsity"
+      "Montar as matrizes dos elementos",
+      "Compartilhar nós entre elementos",
+      "Explicar a esparsidade"
     ]
   }
 ]

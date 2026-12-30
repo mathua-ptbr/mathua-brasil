@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Find the dimension",
-      "Count generators",
-      "Compare the two"
+      "Encontrar a dimensão",
+      "Contar os geradores",
+      "Comparar os dois"
     ]
   },
   {
-    "label": "Embedding dimension",
-    "section": "Embedding dimension",
+    "label": "Dimensão de imersão",
+    "section": "Dimensão de imersão",
     "subgoals": [
-      "Minimise the generating set",
-      "Compute the quotient",
-      "Check equality"
+      "Minimizar o conjunto de geradores",
+      "Calcular o quociente",
+      "Verificar a igualdade"
     ]
   },
   {
-    "label": "Smooth models",
-    "section": "Smooth models",
+    "label": "Modelos lisos",
+    "section": "Modelos suaves",
     "subgoals": [
-      "Locate a smooth point",
-      "Compute its local ring",
-      "Confirm regularity"
+      "Localizar um ponto liso",
+      "Calcular seu anel local",
+      "Confirmar a regularidade"
     ]
   }
 ]

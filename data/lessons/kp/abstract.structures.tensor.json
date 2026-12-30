@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: Z/6 ⊗ Z/4 has order 2",
-    "section": "Worked: Z/6 ⊗ Z/4 has order 2",
+    "label": "Resolvido: Z/6 ⊗ Z/4 tem ordem 2",
+    "section": "Exemplo resolvido: Z/6 ⊗ Z/4 tem ordem 2",
     "subgoals": [
-      "Compute gcd(6, 4)",
-      "Read the tensor as Z/2",
-      "Note coprime inputs die"
+      "Calcular mdc(6, 4)",
+      "Ler o tensor como Z/2",
+      "Observar que entradas coprimas se anulam"
     ]
   },
   {
-    "label": "Worked: Q ⊗ Z/5 = 0",
-    "section": "Worked: Q ⊗ Z/5 = 0",
+    "label": "Resolvido: Q ⊗ Z/5 = 0",
+    "section": "Exemplo resolvido: Q ⊗ Z/5 = 0",
     "subgoals": [
-      "Slide 5 across the tensor",
-      "Use divisibility of Q",
-      "Kill every generator"
+      "Deslizar o 5 pelo tensor",
+      "Usar a divisibilidade de Q",
+      "Anular todos os geradores"
     ]
   },
   {
-    "label": "Base change",
-    "section": "Base change",
+    "label": "Mudança de base",
+    "section": "Mudança de base",
     "subgoals": [
-      "Tensor with R, change nothing",
-      "Keep rank 2 for Z^2",
-      "Read localization as base change"
+      "Tensorizar com R, não mudar nada",
+      "Manter posto 2 para Z^2",
+      "Ler a localização como mudança de base"
     ]
   }
 ]

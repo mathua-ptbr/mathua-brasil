@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spectral radius definition and Gelfand formula",
-    "section": "Spectral radius definition and Gelfand formula",
+    "label": "Definição de raio espectral e fórmula de Gelfand",
+    "section": "Definição de raio espectral e fórmula de Gelfand",
     "subgoals": [
-      "Define the spectral radius as the supremum of spectral moduli",
-      "State Gelfand's formula with its limit and infimum",
-      "Outline the submultiplicativity and resolvent-series proof"
+      "Definir o raio espectral como o supremo dos módulos espectrais",
+      "Enunciar a fórmula de Gelfand com seu limite e ínfimo",
+      "Esboçar a demonstração por submultiplicatividade e série do resolvente"
     ]
   },
   {
-    "label": "Spectral radius of powers and norm limits",
-    "section": "Spectral radius of powers and norm limits",
+    "label": "Raio espectral de potências e limites de normas",
+    "section": "Raio espectral de potências e limites de normas",
     "subgoals": [
-      "Compute rho(A^k) from rho(A)",
-      "Evaluate an nth root of ||A^n|| as a candidate spectral radius",
-      "Distinguish asymptotic convergence from the first norm term"
+      "Calcular rho(A^k) a partir de rho(A)",
+      "Calcular uma raiz n-ésima de ||A^n|| como candidata a raio espectral",
+      "Distinguir a convergência assintótica do primeiro termo da norma"
     ]
   },
   {
-    "label": "Triangular matrices and off-diagonal independence",
-    "section": "Triangular matrices and off-diagonal independence",
+    "label": "Matrizes triangulares e independência dos elementos fora da diagonal",
+    "section": "Matrizes triangulares e independência dos termos fora da diagonal",
     "subgoals": [
-      "Compute the spectral radius of a triangular matrix",
-      "Show off-diagonal entries do not affect eigenvalues",
-      "Construct a nilpotent matrix whose norm exceeds its spectral radius"
+      "Calcular o raio espectral de uma matriz triangular",
+      "Mostrar que as entradas fora da diagonal não afetam os autovalores",
+      "Construir uma matriz nilpotente cuja norma excede seu raio espectral"
     ]
   }
 ]

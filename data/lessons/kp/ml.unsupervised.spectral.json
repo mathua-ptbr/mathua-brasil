@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Fiedler vector",
-    "section": "The Fiedler vector",
+    "label": "O vetor de Fiedler",
+    "section": "O vetor de Fiedler",
     "subgoals": [
-      "Identify the given information for the fiedler vector.",
-      "Apply the relationship in the fiedler vector.",
-      "Check the result against the original spectral clustering problem."
+      "Identificar as informações dadas para o vetor de Fiedler.",
+      "Aplicar a relação no vetor de Fiedler.",
+      "Conferir o resultado com o problema original de agrupamento espectral."
     ]
   },
   {
-    "label": "Signs and clusters",
-    "section": "Signs and clusters",
+    "label": "Sinais e agrupamentos",
+    "section": "Sinais e agrupamentos",
     "subgoals": [
-      "Identify the given information for signs and clusters.",
-      "Apply the relationship in signs and clusters.",
-      "Check the result against the original spectral clustering problem."
+      "Identificar as informações dadas para sinais e agrupamentos.",
+      "Aplicar a relação em sinais e agrupamentos.",
+      "Conferir o resultado com o problema original de agrupamento espectral."
     ]
   },
   {
-    "label": "Normalized cuts",
-    "section": "Normalized cuts",
+    "label": "Cortes normalizados",
+    "section": "Cortes normalizados",
     "subgoals": [
-      "Identify the given information for normalized cuts.",
-      "Apply the relationship in normalized cuts.",
-      "Check the result against the original spectral clustering problem."
+      "Identificar as informações dadas para cortes normalizados.",
+      "Aplicar a relação em cortes normalizados.",
+      "Conferir o resultado com o problema original de agrupamento espectral."
     ]
   }
 ]

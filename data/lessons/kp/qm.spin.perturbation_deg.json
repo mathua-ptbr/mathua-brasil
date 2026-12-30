@@ -1,29 +1,29 @@
 [
   {
-    "label": "Secular matrix diagonalization in a degenerate subspace",
-    "section": "Secular matrix diagonalization in a degenerate subspace",
+    "label": "Diagonalização da matriz secular em um subespaço degenerado",
+    "section": "Diagonalização da matriz secular em um subespaço degenerado",
     "subgoals": [
-      "Compute first-order energy shifts and level splittings by diagonalizing a 2x2 or 3x3 Hermitian secular matrix W",
-      "Use commuting symmetry operators [A, H_0] = [A, H'] = 0 to identify zero off-diagonal entries of W",
-      "Construct the normalized good zeroth-order eigenstates from eigenvectors of W"
+      "Calcular os deslocamentos de energia em primeira ordem e as separações de níveis diagonalizando uma matriz secular hermitiana W 2x2 ou 3x3",
+      "Usar operadores de simetria que comutam [A, H_0] = [A, H'] = 0 para identificar entradas nulas fora da diagonal de W",
+      "Construir os autoestados de ordem zero bons normalizados a partir dos autovetores de W"
     ]
   },
   {
-    "label": "Hydrogen fine structure (relativistic and spin-orbit)",
-    "section": "Hydrogen fine structure (relativistic and spin-orbit)",
+    "label": "Estrutura fina do hidrogênio (relativística e spin-órbita)",
+    "section": "Estrutura fina do hidrogênio (relativística e spin-órbita)",
     "subgoals": [
-      "Evaluate hydrogen fine-structure energy shifts E_fs(n, j) = (E_n^2 / (2 m_e c^2))(3 - 4n / (j + 1/2))",
-      "Compute the fine-structure splitting between j = l + 1/2 and j = l - 1/2 doublets in hydrogen-like ions",
-      "Verify that fine-structure shifts scale as Z^4 alpha^2 relative to ground-state Bohr energies"
+      "Calcular os deslocamentos de energia da estrutura fina do hidrogênio E_fs(n, j) = (E_n^2 / (2 m_e c^2))(3 - 4n / (j + 1/2))",
+      "Calcular a separação de estrutura fina entre os dubletos j = l + 1/2 e j = l - 1/2 em íons hidrogenoides",
+      "Verificar que os deslocamentos de estrutura fina escalam como Z^4 alpha^2 em relação às energias de Bohr do estado fundamental"
     ]
   },
   {
-    "label": "Linear Stark effect and weak-field Zeeman splitting",
-    "section": "Linear Stark effect and weak-field Zeeman splitting",
+    "label": "Efeito Stark linear e desdobramento Zeeman de campo fraco",
+    "section": "Efeito Stark linear e desdobramento Zeeman de campo fraco",
     "subgoals": [
-      "Compute the linear Stark splitting +/- 3 e a_0 E_field of the hydrogen n = 2 manifold",
-      "Evaluate the Lande g-factor g_J = 1 + [j(j+1) + s(s+1) - l(l+1)] / (2 j(j+1)) for arbitrary (l, s, j)",
-      "Calculate weak-field Zeeman energy shifts delta E_Z = g_J mu_B B m_j and number of split sublevels 2j + 1"
+      "Calcular a separação Stark linear +/- 3 e a_0 E_field do múltiplo n = 2 do hidrogênio",
+      "Calcular o fator de Landé g_J = 1 + [j(j+1) + s(s+1) - l(l+1)] / (2 j(j+1)) para (l, s, j) arbitrários",
+      "Calcular os deslocamentos de energia Zeeman de campo fraco delta E_Z = g_J mu_B B m_j e o número de subníveis desdobrados 2j + 1"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cauchy definition",
-    "section": "What is a Cauchy sequence",
+    "label": "Definição de Cauchy",
+    "section": "O que é uma sequência de Cauchy",
     "subgoals": [
-      "State |a_n - a_m| < ε for n,m past N",
-      "Test 1/n by squeezing tail differences",
-      "Conclude stability without naming the limit"
+      "Enunciar |a_n - a_m| < ε para n,m após N",
+      "Testar 1/n por meio do confronto das diferenças da cauda",
+      "Concluir a estabilidade sem nomear o limite"
     ]
   },
   {
-    "label": "Convergent implies Cauchy",
-    "section": "Theorem",
+    "label": "Convergente implica Cauchy",
+    "section": "Teorema",
     "subgoals": [
-      "Split ε into halves around the limit L",
-      "Apply the triangle inequality",
-      "Conclude every convergent sequence is Cauchy"
+      "Dividir ε em metades em torno do limite L",
+      "Aplicar a desigualdade triangular",
+      "Concluir que toda sequência convergente é de Cauchy"
     ]
   },
   {
-    "label": "Cauchy implies bounded",
-    "section": "Theorem",
+    "label": "Cauchy implica limitada",
+    "section": "Teorema",
     "subgoals": [
-      "Freeze ε = 1 past the threshold N",
-      "Bound the tail by |x_N| + 1",
-      "Cap the head with a finite maximum"
+      "Fixar ε = 1 após o limiar N",
+      "Limitar a cauda por |x_N| + 1",
+      "Limitar a parte inicial com um máximo finito"
     ]
   }
 ]

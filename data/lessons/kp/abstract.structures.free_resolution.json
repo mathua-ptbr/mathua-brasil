@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Cover the module",
-      "Resolve the kernel",
-      "Stop when free"
+      "Cobrir o módulo",
+      "Resolver o núcleo",
+      "Parar quando for livre"
     ]
   },
   {
-    "label": "Betti numbers",
-    "section": "Betti numbers",
+    "label": "Números de Betti",
+    "section": "Números de Betti",
     "subgoals": [
-      "Count the generators",
-      "Record the ranks",
-      "Sum the Betti numbers"
+      "Contar os geradores",
+      "Registrar os postos",
+      "Somar os números de Betti"
     ]
   },
   {
-    "label": "Length",
-    "section": "Length",
+    "label": "Comprimento",
+    "section": "Comprimento",
     "subgoals": [
-      "Count the maps",
-      "Find the dimension",
-      "Check the last term"
+      "Contar as aplicações",
+      "Encontrar a dimensão",
+      "Verificar o último termo"
     ]
   }
 ]

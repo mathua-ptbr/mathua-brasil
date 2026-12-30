@@ -1,19 +1,19 @@
-# The brachistochrone
+# A braquistócrona
 
-The brachistochrone asks for the curve of fastest descent under gravity. The Euler-Lagrange equation of the travel-time functional yields a cycloid, and the problem is the historical origin of the calculus of variations.
+A braquistócrona pede a curva de descida mais rápida sob a gravidade. A equação de Euler-Lagrange do funcional do tempo de percurso produz uma cicloide, e o problema é a origem histórica do cálculo variacional.
 
-## The functional
+## O funcional
 
-The travel time is the integral of arc length divided by speed. The speed follows from conservation of energy, so it is proportional to the square root of the vertical drop.
+O tempo de percurso é a integral do comprimento de arco dividido pela velocidade. A velocidade decorre da conservação de energia, portanto é proporcional à raiz quadrada da queda vertical.
 
-## The first integral
+## A primeira integral
 
-The integrand does not depend on the horizontal coordinate. The Beltrami identity therefore gives a first integral, which is a separable first-order equation for the slope.
+O integrando não depende da coordenada horizontal. A identidade de Beltrami, portanto, fornece uma primeira integral, que é uma equação separável de primeira ordem para a inclinação.
 
-## The solution
+## A solução
 
-The separable equation is solved by a cycloid parametrised by a rolling angle. The curve starts vertical, bends, and reaches the lowest point after a finite horizontal distance.
+A equação separável é resolvida por uma cicloide parametrizada por um ângulo de rolamento. A curva começa vertical, encurva-se e atinge o ponto mais baixo após uma distância horizontal finita.
 
-To check your understanding, write the arc length, note the missing coordinate and parametrise the cycloid.
+Para verificar sua compreensão, escreva o comprimento de arco, observe a coordenada ausente e parametrize a cicloide.
 
-The brachistochrone shows that the fastest path is not the shortest, and the cycloid answer is the standard demonstration of the method.
+A braquistócrona mostra que o caminho mais rápido não é o mais curto, e a resposta em cicloide é a demonstração padrão do método.

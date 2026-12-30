@@ -1,49 +1,49 @@
-# PERT stochastic project scheduling
+# Agendamento estocástico de projetos com PERT
 
-Program Evaluation and Review Technique models uncertain activity durations with three point estimates rather than one deterministic duration. Each activity receives an optimistic time, a most likely time and a pessimistic time. These are converted into a mean and variance and the critical path mean and variance feed a normal approximation for project completion probabilities.
+O modelo Program Evaluation and Review Technique (PERT) modela durações incertas de atividades com três estimativas pontuais em vez de uma única duração determinística. Cada atividade recebe um tempo otimista, um tempo mais provável e um tempo pessimista. Estes são convertidos em uma média e uma variância, e a média e a variância do caminho crítico alimentam uma aproximação normal para as probabilidades de conclusão do projeto.
 
-## Definition and notation
+## Definição e notação
 
-For an activity with optimistic time $a$, most likely time $m$ and pessimistic time $b$, where $0 \le a \le m \le b$, PERT defines the expected duration
+Para uma atividade com tempo otimista $a$, tempo mais provável $m$ e tempo pessimista $b$, em que $0 \le a \le m \le b$, o PERT define a duração esperada
 $$t_e = \frac{a + 4m + b}{6}$$
-and the activity variance
+e a variância da atividade
 $$\sigma^2 = \left(\frac{b-a}{6}\right)^2.$$
-The interval $[a,b]$ is treated as roughly a six-standard-deviation spread centered near $t_e$, with standard deviation $\sigma = (b-a)/6$. For a path of independent activities with durations $D_i$, path mean is $\mu_P = \sum_i t_{e,i}$ and path variance is $\sigma_P^2 = \sum_i \sigma_i^2$.
+O intervalo $[a,b]$ é tratado como aproximadamente uma dispersão de seis desvios padrão centrada próxima de $t_e$, com desvio padrão $\sigma = (b-a)/6$. Para um caminho de atividades independentes com durações $D_i$, a média do caminho é $\mu_P = \sum_i t_{e,i}$ e a variância do caminho é $\sigma_P^2 = \sum_i \sigma_i^2$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-PERT assumes activity durations are independent random variables, the three estimates are reliable summaries of each activity distribution and the beta-like family is adequately summarized by its mean and variance. For probability calculations it assumes the path duration is approximately normal, which is most reasonable when many independent activities contribute and no single activity dominates the variance.
+O PERT supõe que as durações das atividades são variáveis aleatórias independentes, que as três estimativas são resumos confiáveis de cada distribuição de atividade e que a família do tipo beta é adequadamente resumida por sua média e variância. Para os cálculos de probabilidade, supõe que a duração do caminho é aproximadamente normal, o que é mais razoável quando muitas atividades independentes contribuem e nenhuma atividade isolada domina a variância.
 
-The expected-duration weights come from a beta distribution on $[a,b]$ whose mode is $m$. With unimodal beta parameters chosen so the mean equals the weighted average and the variance matches the six-sigma range, the standard approximation yields weights $1/6$, $4/6$ and $1/6$ on $a$, $m$ and $b$. The variance formula follows from treating the range $b-a$ as six standard deviations.
+Os pesos da duração esperada vêm de uma distribuição beta em $[a,b]$ cuja moda é $m$. Com parâmetros beta unimodais escolhidos de modo que a média seja igual à média ponderada e a variância corresponda ao intervalo de seis sigmas, a aproximação padrão fornece pesos $1/6$, $4/6$ e $1/6$ sobre $a$, $m$ e $b$. A fórmula da variância decorre de tratar a amplitude $b-a$ como seis desvios padrão.
 
-Variances add for independent activities because $\operatorname{Var}(\sum D_i) = \sum \operatorname{Var}(D_i)$ under independence. Standard deviations do not add; only after summing variances do you take a square root to obtain the path standard deviation. For a target completion time $T$, the standardized score is
+As variâncias se somam para atividades independentes porque $\operatorname{Var}(\sum D_i) = \sum \operatorname{Var}(D_i)$ sob independência. Os desvios padrão não se somam; somente após somar as variâncias é que se extrai a raiz quadrada para obter o desvio padrão do caminho. Para um tempo-alvo de conclusão $T$, o escore padronizado é
 $$z = \frac{T - \mu_P}{\sigma_P},$$
-and a normal CDF evaluates the probability of finishing by $T$.
+e uma função de distribuição acumulada normal avalia a probabilidade de terminar até $T$.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-First compute $t_e$ and $\sigma^2$ for every activity. Second propagate expected durations through the network to identify the expected critical path and its mean $\mu_P$. Third sum variances of activities on that path, assuming they are independent, to obtain $\sigma_P$. Fourth compute $z$ for a target date or use a normal table to find the completion probability. Because the true project mean can differ from the deterministic longest path when paths have similar lengths, analysts also inspect near-critical paths.
+Primeiro, calcule $t_e$ e $\sigma^2$ para cada atividade. Segundo, propague as durações esperadas pela rede para identificar o caminho crítico esperado e sua média $\mu_P$. Terceiro, some as variâncias das atividades nesse caminho, supondo que sejam independentes, para obter $\sigma_P$. Quarto, calcule $z$ para uma data-alvo ou use uma tabela normal para encontrar a probabilidade de conclusão. Como a média verdadeira do projeto pode diferir do caminho mais longo determinístico quando os caminhos têm comprimentos semelhantes, os analistas também inspecionam os caminhos quase críticos.
 
-Worked example. An activity has optimistic time 2, most likely time 5 and pessimistic time 14. Its expected duration is
+Exemplo resolvido. Uma atividade tem tempo otimista 2, tempo mais provável 5 e tempo pessimista 14. Sua duração esperada é
 $$t_e = \frac{2 + 4(5) + 14}{6} = \frac{36}{6} = 6,$$
-and its variance is $\left((14-2)/6\right)^2 = 2^2 = 4$.
+e sua variância é $\left((14-2)/6\right)^2 = 2^2 = 4$.
 
-A path contains two independent activities with ranges $(2,14)$ and $(4,10)$. Their variances are 4 and $\left((10-4)/6\right)^2 = 1$, so path variance is $4 + 1 = 5$. For the first activity with mean 6 and standard deviation 2, a target time $T = 10$ gives
+Um caminho contém duas atividades independentes com amplitudes $(2,14)$ e $(4,10)$. Suas variâncias são 4 e $\left((10-4)/6\right)^2 = 1$, então a variância do caminho é $4 + 1 = 5$. Para a primeira atividade, com média 6 e desvio padrão 2, um tempo-alvo $T = 10$ fornece
 $$z = \frac{10 - 6}{2} = 2.$$
-Under a normal approximation the probability of finishing within 10 is the standard normal area to the left of $z = 2$, about 0.977.
+Sob uma aproximação normal, a probabilidade de terminar dentro de 10 é a área da normal padrão à esquerda de $z = 2$, aproximadamente 0,977.
 
-## Counterexample
+## Contraexemplo
 
-Summing variances along a path that shares a common activity with another path double-counts that activity's uncertainty. If two paths both use activity C and the planner adds both path variances into the variance of the maximum of the paths, the common term is counted twice. Independence across all terms in the sum is required for simple variance addition.
+Somar variâncias ao longo de um caminho que compartilha uma atividade comum com outro caminho conta essa incerteza da atividade duas vezes. Se dois caminhos usam ambos a atividade C e o planejador adiciona as variâncias de ambos os caminhos à variância do máximo dos caminhos, o termo comum é contado duas vezes. A independência entre todos os termos da soma é necessária para a simples adição de variâncias.
 
-A second failure is applying the normal approximation to a path dominated by one activity with very skewed estimates. The true distribution is bounded below by $a$, while a normal distribution assigns positive probability to completion times below the sum of optimistic times, which is physically impossible.
+Uma segunda falha é aplicar a aproximação normal a um caminho dominado por uma atividade com estimativas muito assimétricas. A distribuição verdadeira é limitada inferiormente por $a$, enquanto uma distribuição normal atribui probabilidade positiva a tempos de conclusão abaixo da soma dos tempos otimistas, o que é fisicamente impossível.
 
-## Common mistakes
+## Erros comuns
 
-Students often report $(b-a)/6$ as the variance instead of the standard deviation and forget to square it. Another mistake treats the most likely time $m$ as the mean; the mean is pulled toward the pessimistic side when $b-a$ is asymmetric because $t_e$ weights $m$ by four but also includes $a$ and $b$.
+Os estudantes frequentemente relatam $(b-a)/6$ como a variância em vez do desvio padrão e esquecem de elevá-lo ao quadrado. Outro erro trata o tempo mais provável $m$ como a média; a média é puxada para o lado pessimista quando $b-a$ é assimétrico, porque $t_e$ pondera $m$ por quatro, mas também inclui $a$ e $b$.
 
-A third mistake sums standard deviations instead of variances when combining activities on a path. Combining independent standard deviations uses the square root of the sum of squares. Finally, probabilities depend on the variance of the critical path, not on deterministic path length alone.
+Um terceiro erro é somar desvios padrão em vez de variâncias ao combinar atividades em um caminho. Combinar desvios padrão independentes usa a raiz quadrada da soma dos quadrados. Por fim, as probabilidades dependem da variância do caminho crítico, não apenas do comprimento determinístico do caminho.
 
-## Related concepts
+## Conceitos relacionados
 
-PERT extends critical path method by replacing deterministic durations with means and variances. It builds on expectation and variance of independent random variables and connects to project crashing when cost and uncertainty trade off and to Monte Carlo simulation when normal approximations are unreliable.
+O PERT estende o método do caminho crítico ao substituir durações determinísticas por médias e variâncias. Ele se baseia na esperança e na variância de variáveis aleatórias independentes e se conecta à compressão de cronograma (project crashing) quando custo e incerteza se contrabalançam e à simulação de Monte Carlo quando as aproximações normais não são confiáveis.

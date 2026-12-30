@@ -1,19 +1,19 @@
-# Automatic differentiation
+# Diferenciação automática
 
-Automatic differentiation computes exact derivatives of a program by applying the chain rule to each operation. It is neither symbolic nor numerical: it propagates derivative values through the same code that computes the function.
+A diferenciação automática calcula derivadas exatas de um programa aplicando a regra da cadeia a cada operação. Não é simbólica nem numérica: ela propaga valores de derivadas pelo mesmo código que calcula a função.
 
-## Forward and reverse
+## Modo direto e modo reverso
 
-Forward mode carries a derivative with each value and costs a constant multiple per input direction. Reverse mode records the computation and propagates adjoints backward, costing one pass for a scalar output regardless of input count.
+O modo direto carrega uma derivada junto com cada valor e custa um múltiplo constante por direção de entrada. O modo reverso registra a computação e propaga os adjuntos de volta, custando uma passagem para uma saída escalar, independentemente do número de entradas.
 
-## The graph
+## O grafo
 
-The recorded graph is a sequence of elementary operations with known local derivatives. The chain rule composes them, and the result is exact up to floating-point rounding.
+O grafo registrado é uma sequência de operações elementares com derivadas locais conhecidas. A regra da cadeia as compõe, e o resultado é exato a menos de arredondamento em ponto flutuante.
 
-## Memory against time
+## Memória contra tempo
 
-Reverse mode needs the intermediate values, so memory grows with the depth of the computation. Checkpointing trades recomputation for memory and is the standard remedy for deep graphs.
+O modo reverso precisa dos valores intermediários, então a memória cresce com a profundidade da computação. O uso de pontos de verificação (checkpointing) troca recálculo por memória e é o remédio padrão para grafos profundos.
 
-To check your understanding, carry derivatives forward, compose local derivatives and store intermediates.
+Para verificar seu entendimento, carregue as derivadas para a frente, componha as derivadas locais e armazene os intermediários.
 
-Automatic differentiation gives exact derivatives at a cost that depends on the direction count and on the memory allowed for the recorded graph.
+A diferenciação automática fornece derivadas exatas a um custo que depende do número de direções e da memória permitida para o grafo registrado.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Krull dimension, local dimension and codimension",
-    "section": "Definitions and hypotheses",
+    "label": "Dimensão de Krull, dimensão local e codimensão",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define Krull dimension as the supremum of prime chains",
-      "Relate dimension of X to transcendence degree of its function field",
-      "Define codimension and local dimension at a point"
+      "Definir a dimensão de Krull como o supremo das cadeias de primos",
+      "Relacionar a dimensão de X ao grau de transcendência de seu corpo de funções",
+      "Definir codimensão e dimensão local em um ponto"
     ]
   },
   {
-    "label": "Maximum over components and complete intersections",
-    "section": "Theorem and proof",
+    "label": "Máximo sobre as componentes e interseções completas",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove dimension of a union is the maximum over components",
-      "Show a regular sequence of r equations cuts dimension by r",
-      "Use Noether normalization to compare with affine space"
+      "Provar que a dimensão de uma união é o máximo sobre as componentes",
+      "Mostrar que uma sequência regular de r equações reduz a dimensão em r",
+      "Usar a normalização de Noether para comparar com o espaço afim"
     ]
   },
   {
-    "label": "Plane plus line example and nonregular sequence",
-    "section": "Worked example and failure modes",
+    "label": "Exemplo do plano mais a reta e sequência não regular",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Decompose V(xy,xz) into a plane and a line",
-      "Compute its dimension as the maximum of component dimensions",
-      "Explain why the two equations do not act as a regular sequence"
+      "Decompor V(xy,xz) em um plano e uma reta",
+      "Calcular sua dimensão como o máximo das dimensões das componentes",
+      "Explicar por que as duas equações não atuam como uma sequência regular"
     ]
   }
 ]

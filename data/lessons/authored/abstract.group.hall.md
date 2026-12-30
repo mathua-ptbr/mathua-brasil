@@ -1,21 +1,21 @@
-# Hall subgroups
+# Subgrupos de Hall
 
-A Hall subgroup has order coprime to its index. Hall's theorem says finite solvable groups contain a Hall subgroup for every set of prime divisors.
+Um subgrupo de Hall tem ordem coprima em relação ao seu índice. O teorema de Hall afirma que grupos finitos solúveis contêm um subgrupo de Hall para cada conjunto de divisores primos.
 
-## Definition
+## Definição
 
-For a set of primes, a Hall subgroup has order built from those primes and index built from the remaining primes.
+Para um conjunto de primos, um subgrupo de Hall tem ordem formada por esses primos e índice formado pelos primos restantes.
 
-## Existence
+## Existência
 
-Solvable groups contain Hall subgroups for every prime set, and any two such subgroups are conjugate.
+Grupos solúveis contêm subgrupos de Hall para todo conjunto de primos, e quaisquer dois desses subgrupos são conjugados.
 
-## Counting
+## Contagem
 
-The number of Hall subgroups divides the index and is congruent to one modulo each prime in the set.
+O número de subgrupos de Hall divide o índice e é congruente a um módulo cada primo do conjunto.
 
-To check your understanding, split the primes, assume solvability and use the divisibility.
+Para verificar seu entendimento, separe os primos, assuma a solubilidade e use a divisibilidade.
 
-Hall subgroups are the solvable analogue of Sylow subgroups.
+Os subgrupos de Hall são o análogo solúvel dos subgrupos de Sylow.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block entropy chain rule",
-    "section": "Block entropy chain rule",
+    "label": "Regra da cadeia para entropia de blocos",
+    "section": "Regra da cadeia para entropia de bloco",
     "subgoals": [
-      "State the definition and hypotheses for Block entropy chain rule",
-      "Work through the derivation or bound in Block entropy chain rule",
-      "Apply Block entropy chain rule to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da regra da cadeia para entropia de blocos",
+      "Desenvolver a demonstração ou a cota na regra da cadeia para entropia de blocos",
+      "Aplicar a regra da cadeia para entropia de blocos a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Conditional chain rules for joint and conditional entropy",
-    "section": "Conditional chain rules for joint and conditional entropy",
+    "label": "Regras da cadeia condicionais para entropia conjunta e condicional",
+    "section": "Regras da cadeia condicionais para entropia conjunta e condicional",
     "subgoals": [
-      "State the definition and hypotheses for Conditional chain rules for joint and conditional entropy",
-      "Work through the derivation or bound in Conditional chain rules for joint and conditional entropy",
-      "Apply Conditional chain rules for joint and conditional entropy to a concrete finite instance"
+      "Enunciar a definição e as hipóteses das regras da cadeia condicionais para entropia conjunta e condicional",
+      "Desenvolver a demonstração ou a cota nas regras da cadeia condicionais para entropia conjunta e condicional",
+      "Aplicar as regras da cadeia condicionais para entropia conjunta e condicional a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Mutual information chain rule and block consequences",
-    "section": "Mutual information chain rule and block consequences",
+    "label": "Regra da cadeia para informação mútua e consequências em blocos",
+    "section": "Regra da cadeia para informação mútua e consequências de bloco",
     "subgoals": [
-      "State the definition and hypotheses for Mutual information chain rule and block consequences",
-      "Work through the derivation or bound in Mutual information chain rule and block consequences",
-      "Apply Mutual information chain rule and block consequences to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da regra da cadeia para informação mútua e consequências em blocos",
+      "Desenvolver a demonstração ou a cota na regra da cadeia para informação mútua e consequências em blocos",
+      "Aplicar a regra da cadeia para informação mútua e consequências em blocos a um exemplo finito concreto"
     ]
   }
 ]

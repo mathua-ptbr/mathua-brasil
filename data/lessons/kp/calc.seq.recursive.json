@@ -1,29 +1,29 @@
 [
   {
-    "label": "Halving",
-    "section": "Halving",
+    "label": "Divisão pela metade",
+    "section": "Divisão pela metade",
     "subgoals": [
-      "Halve repeatedly",
-      "Count the halvings",
-      "Reach the threshold"
+      "Dividir pela metade repetidamente",
+      "Contar as divisões pela metade",
+      "Alcançar o limiar"
     ]
   },
   {
-    "label": "Averaging",
-    "section": "Averaging",
+    "label": "Média",
+    "section": "Média",
     "subgoals": [
-      "Solve the fixed-point equation",
-      "Read the constant",
-      "Check convergence"
+      "Resolver a equação do ponto fixo",
+      "Ler a constante",
+      "Verificar a convergência"
     ]
   },
   {
-    "label": "A linear map",
-    "section": "A linear map",
+    "label": "Uma aplicação linear",
+    "section": "Uma aplicação linear",
     "subgoals": [
-      "Solve for the limit",
-      "Divide by one minus r",
-      "Double the constant"
+      "Resolver para o limite",
+      "Dividir por um menos r",
+      "Dobrar a constante"
     ]
   }
 ]

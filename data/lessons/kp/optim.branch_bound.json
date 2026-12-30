@@ -1,29 +1,29 @@
 [
   {
-    "label": "Take a branch",
-    "section": "Taking a branch",
+    "label": "Escolher um ramo",
+    "section": "Tomando um ramo",
     "subgoals": [
-      "choose a fractional variable",
-      "create floor and ceiling children",
-      "re-solve each relaxation"
+      "escolher uma variável fracionária",
+      "criar os filhos por arredondamento para baixo e para cima",
+      "resolver novamente cada relaxação"
     ]
   },
   {
-    "label": "Compute a bound",
-    "section": "Computing a bound",
+    "label": "Calcular um limitante",
+    "section": "Calculando um limitante",
     "subgoals": [
-      "read the node relaxation value",
-      "track the best integer incumbent",
-      "compare bound with incumbent"
+      "ler o valor da relaxação do nó",
+      "acompanhar a melhor solução inteira incumbente",
+      "comparar o limitante com o incumbente"
     ]
   },
   {
-    "label": "Prune a node",
-    "section": "Pruning a node",
+    "label": "Podar um nó",
+    "section": "Podando um nó",
     "subgoals": [
-      "prune on infeasibility",
-      "prune on bound",
-      "prune on an improving integral relaxation"
+      "podar por inviabilidade",
+      "podar por limitante",
+      "podar por uma relaxação inteira que melhora a solução"
     ]
   }
 ]

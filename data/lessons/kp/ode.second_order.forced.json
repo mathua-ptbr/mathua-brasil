@@ -1,29 +1,29 @@
 [
   {
-    "label": "Driven Oscillators",
-    "section": "Driven Oscillators",
+    "label": "Osciladores Forçados",
+    "section": "Osciladores forçados",
     "subgoals": [
-      "Explain driven oscillators",
-      "Apply driven oscillators in a worked example",
-      "Check the result against the definition"
+      "Explicar osciladores forçados",
+      "Aplicar osciladores forçados em um exemplo resolvido",
+      "Verificar o resultado em relação à definição"
     ]
   },
   {
-    "label": "Resonance",
-    "section": "Resonance",
+    "label": "Ressonância",
+    "section": "Ressonância",
     "subgoals": [
-      "Explain resonance",
-      "Apply resonance in a worked example",
-      "Check the result against the definition"
+      "Explicar ressonância",
+      "Aplicar ressonância em um exemplo resolvido",
+      "Verificar o resultado em relação à definição"
     ]
   },
   {
-    "label": "The Particular Solution",
-    "section": "The Particular Solution",
+    "label": "A Solução Particular",
+    "section": "A solução particular",
     "subgoals": [
-      "Explain the particular solution",
-      "Apply the particular solution in a worked example",
-      "Check the result against the definition"
+      "Explicar a solução particular",
+      "Aplicar a solução particular em um exemplo resolvido",
+      "Verificar o resultado em relação à definição"
     ]
   }
 ]

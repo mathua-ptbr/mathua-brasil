@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Draw the signs",
-      "Maximise the correlation",
-      "Average over draws"
+      "Desenhar os sinais",
+      "Maximizar a correlação",
+      "Calcular a média sobre os sorteios"
     ]
   },
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "A cota",
+    "section": "O limite",
     "subgoals": [
-      "Add the complexity",
-      "Add the confidence term",
-      "Shrink with sample size"
+      "Adicionar a complexidade",
+      "Adicionar o termo de confiança",
+      "Diminuir com o tamanho da amostra"
     ]
   },
   {
-    "label": "The sign vectors",
-    "section": "The sign vectors",
+    "label": "Os vetores de sinais",
+    "section": "Os vetores de sinais",
     "subgoals": [
-      "Count the vectors",
-      "Sample the estimate",
-      "Compare with VC bounds"
+      "Contar os vetores",
+      "Amostrar a estimativa",
+      "Comparar com as cotas de VC"
     ]
   }
 ]

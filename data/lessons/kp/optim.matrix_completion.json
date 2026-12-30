@@ -1,29 +1,29 @@
 [
   {
-    "label": "Observation count",
-    "section": "Observed entries",
+    "label": "Número de observações",
+    "section": "Entradas observadas",
     "subgoals": [
-      "Count the known positions",
-      "Compare with the matrix size",
-      "Report the fraction observed"
+      "Contar as posições conhecidas",
+      "Comparar com o tamanho da matriz",
+      "Informar a fração observada"
     ]
   },
   {
-    "label": "Nuclear norm of a diagonal",
-    "section": "The nuclear-norm proxy",
+    "label": "Norma nuclear de uma diagonal",
+    "section": "O substituto da norma nuclear",
     "subgoals": [
-      "Take absolute values of the diagonal",
-      "Sum them",
-      "Report the norm"
+      "Tomar os valores absolutos da diagonal",
+      "Somá-los",
+      "Informar a norma"
     ]
   },
   {
-    "label": "Rank test",
-    "section": "Recovery conditions",
+    "label": "Teste de posto",
+    "section": "Condições de recuperação",
     "subgoals": [
-      "Count the nonzero singular values",
-      "Compare with the target rank",
-      "Decide whether the matrix is low rank"
+      "Contar os valores singulares não nulos",
+      "Comparar com o posto desejado",
+      "Decidir se a matriz tem posto baixo"
     ]
   }
 ]

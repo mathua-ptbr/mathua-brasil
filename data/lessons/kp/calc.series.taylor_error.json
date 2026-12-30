@@ -1,26 +1,26 @@
 [
   {
-    "label": "The remainder term",
-    "section": "The remainder term",
+    "label": "O termo do resto",
+    "section": "O termo do resto",
     "subgoals": [
-      "Define the Taylor remainder",
-      "Distinguish the remainder from the next term"
+      "Definir o resto de Taylor",
+      "Distinguir o resto do próximo termo"
     ]
   },
   {
-    "label": "Bounding the remainder",
-    "section": "Bounding the remainder",
+    "label": "Limitando o resto",
+    "section": "Limitando o resto",
     "subgoals": [
-      "State the Lagrange remainder",
-      "Compute an error bound from a derivative bound"
+      "Enunciar o resto de Lagrange",
+      "Calcular uma cota de erro a partir de uma cota da derivada"
     ]
   },
   {
-    "label": "Choosing enough terms",
-    "section": "Choosing enough terms",
+    "label": "Escolhendo termos suficientes",
+    "section": "Escolhendo termos suficientes",
     "subgoals": [
-      "Solve a tolerance inequality",
-      "Compare Taylor and alternating-series bounds"
+      "Resolver uma inequação de tolerância",
+      "Comparar as cotas de Taylor e das séries alternadas"
     ]
   }
 ]

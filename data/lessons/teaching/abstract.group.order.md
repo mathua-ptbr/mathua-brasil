@@ -1,41 +1,41 @@
-# Order of an Element
+# Ordem de um Elemento
 
-**Order:** The order of $g$ is the smallest $n > 0$ with $g^n = e$ (or infinite if none exists). In additive notation, the smallest $n > 0$ with $ng = 0$.
+**Ordem:** A ordem de $g$ é o menor $n > 0$ tal que $g^n = e$ (ou infinita, se não existir). Na notação aditiva, o menor $n > 0$ tal que $ng = 0$.
 
-The definition is the same statement in both notations, and the additive form is the one to keep in mind for $\mathbb{Z}$ and for vector spaces, where the operation is written as addition and the identity as 0. The order measures how long the cyclic subgroup $\langle g\rangle$ is before it closes: the list $e, g, g^2, \dots$ repeats as soon as it returns to $e$, so the order is the size of the subgroup that one element generates.
+A definição é o mesmo enunciado nas duas notações, e a forma aditiva é a que se deve ter em mente para $\mathbb{Z}$ e para espaços vetoriais, onde a operação é escrita como adição e o elemento neutro como 0. A ordem mede o comprimento do subgrupo cíclico $\langle g\rangle$ antes de ele se fechar: a lista $e, g, g^2, \dots$ se repete assim que retorna a $e$, de modo que a ordem é o tamanho do subgrupo gerado por um único elemento.
 
-## Worked: order of 2 in Z_6
+## Resolvido: ordem de 2 em Z_6
 
-Add 2 to itself mod 6 until hitting 0:
-1. $2 + 2 = 4$, still nonzero.
+Some 2 a si mesmo módulo 6 até atingir 0:
+1. $2 + 2 = 4$, ainda diferente de zero.
 2. $2 + 2 + 2 = 6 = 0$ mod 6.
-3. Three copies suffice and fewer do not, so the order of 2 is 3.
+3. Três cópias bastam e menos do que isso não bastam, logo a ordem de 2 é 3.
 
-So order is found by repeated operation, stopping at the first return to identity.
+Assim, a ordem é encontrada por operação repetida, parando no primeiro retorno ao elemento neutro.
 
-The same walk works for every element and produces a formula. In $\mathbb{Z}_n$ the element $k$ has order $n/\gcd(n,k)$, because $mk\equiv0\pmod n$ exactly when $n\mid mk$, and the smallest such $m$ is $n/\gcd(n,k)$. For $n=6$: the elements 1 and 5 have order 6 since they are coprime to 6, the elements 2 and 4 have order 3, the element 3 has order 2, and 0 has order 1. The orders that occur, $1, 2, 3, 6$, are the divisors of 6, which is not a coincidence: the order of an element always divides the size of the group.
+O mesmo percurso funciona para todo elemento e produz uma fórmula. Em $\mathbb{Z}_n$ o elemento $k$ tem ordem $n/\gcd(n,k)$, porque $mk\equiv0\pmod n$ exatamente quando $n\mid mk$, e o menor $m$ nessas condições é $n/\gcd(n,k)$. Para $n=6$: os elementos 1 e 5 têm ordem 6, pois são coprimos com 6, os elementos 2 e 4 têm ordem 3, o elemento 3 tem ordem 2, e 0 tem ordem 1. As ordens que ocorrem, $1, 2, 3, 6$, são os divisores de 6, o que não é coincidência: a ordem de um elemento sempre divide o tamanho do grupo.
 
-That divisibility is Lagrange's theorem read from the other side. The cyclic subgroup $\langle g\rangle$ has exactly $\operatorname{ord}(g)$ elements and sits inside $G$, so its size divides $|G|$ by Lagrange, and the element's order divides the group's order as a consequence. It also gives the practical version of the test: raising $g$ to a power that is a multiple of its order returns $e$, so only the divisors of $|G|$ are worth trying.
+Essa divisibilidade é o teorema de Lagrange lido do outro lado. O subgrupo cíclico $\langle g\rangle$ tem exatamente $\operatorname{ord}(g)$ elementos e está contido em $G$, logo seu tamanho divide $|G|$ por Lagrange, e a ordem do elemento divide a ordem do grupo como consequência. Isso também fornece a versão prática do teste: elevar $g$ a uma potência que seja múltiplo de sua ordem retorna $e$, de modo que só vale a pena testar os divisores de $|G|$.
 
-## Worked: a transposition has order 2
+## Resolvido: uma transposição tem ordem 2
 
-Apply $(1\,2)$ twice:
-1. First application swaps 1 and 2.
-2. Second application swaps them back: identity.
-3. So $(1\,2)$ has order 2, while the 3-cycle $(1\,2\,3)$ needs three applications: order 3.
+Aplique $(1\,2)$ duas vezes:
+1. A primeira aplicação troca 1 e 2.
+2. A segunda aplicação os troca de volta: identidade.
+3. Logo $(1\,2)$ tem ordem 2, enquanto o 3-ciclo $(1\,2\,3)$ precisa de três aplicações: ordem 3.
 
-So in $S_n$, cycle type reads off the order: disjoint cycle lengths, take the lcm.
+Assim, em $S_n$, o tipo de ciclo determina a ordem: tomam-se os comprimentos dos ciclos disjuntos e calcula-se o mmc.
 
-The lcm rule is worth seeing on a case where the answer is not a cycle length. Take the permutation $(1\,2)(3\,4\,5)$ in $S_5$: the first cycle needs two applications to close and the second needs three, so the whole permutation closes when both have, which is at 6. The order is $\operatorname{lcm}(2,3)=6$, and no power smaller than 6 returns every point: after 2 the transposition is the identity but the 3-cycle has moved, after 3 the reverse.
+A regra do mmc vale a pena ser vista em um caso em que a resposta não é o comprimento de um ciclo. Considere a permutação $(1\,2)(3\,4\,5)$ em $S_5$: o primeiro ciclo precisa de duas aplicações para se fechar e o segundo precisa de três, então a permutação inteira se fecha quando ambos se fecham, o que ocorre em 6. A ordem é $\operatorname{lcm}(2,3)=6$, e nenhuma potência menor que 6 retorna todos os pontos: após 2, a transposição é a identidade, mas o 3-ciclo se moveu; após 3, o inverso.
 
-Because the cycle lengths of an element of $S_n$ form a partition of $n$, the possible orders are the lcms of partitions of $n$. For $n=5$ those partitions give $1, 2, 3, 4, 5, 6$, and 6 is the largest order, reached by the cycle type $2+3$ above. The largest order in $S_n$ is therefore not $n$ once $n\ge5$, and grows like $e^{\sqrt{n\log n}}$, not like $n$.
+Como os comprimentos dos ciclos de um elemento de $S_n$ formam uma partição de $n$, as ordens possíveis são os mmc das partições de $n$. Para $n=5$, essas partições dão $1, 2, 3, 4, 5, 6$, e 6 é a maior ordem, atingida pelo tipo de ciclo $2+3$ acima. A maior ordem em $S_n$ portanto não é $n$ quando $n\ge5$, e cresce como $e^{\sqrt{n\log n}}$, não como $n$.
 
-The lcm is also the reason a group's exponent can exceed every element's order. In an abelian group the order of $gh$ divides $\operatorname{lcm}(\operatorname{ord}g,\operatorname{ord}h)$; in a non-abelian group it need not, and the product of two involutions can have any order at all.
+O mmc também é a razão pela qual o expoente de um grupo pode exceder a ordem de todo elemento. Em um grupo abeliano, a ordem de $gh$ divide $\operatorname{lcm}(\operatorname{ord}g,\operatorname{ord}h)$; em um grupo não abeliano, isso não precisa valer, e o produto de duas involuções pode ter qualquer ordem.
 
-## Infinite order
+## Ordem infinita
 
-In $\mathbb Z$ under addition, $-1$ never returns to 0: $n \cdot (-1) = 0$ only for $n = 0$. Elements of infinite order generate infinite cyclic subgroups.
+Em $\mathbb Z$ sob adição, $-1$ nunca retorna a 0: $n \cdot (-1) = 0$ somente para $n = 0$. Elementos de ordem infinita geram subgrupos cíclicos infinitos.
 
-What infinite order means precisely is that the powers $g^{0}, g^{\pm1}, g^{\pm2}, \dots$ are all distinct, so the map $k\mapsto g^{k}$ is an injection from $\mathbb{Z}$ into $G$, and $\langle g\rangle$ is isomorphic to $\mathbb{Z}$. An element of finite order makes the same map periodic instead, with period its order. A group in which every element has finite order is called torsion; one with no element of infinite order is torsion-free; and a group can have both kinds of element without contradiction, as $\mathbb{Z}\times\mathbb{Z}_2$ does.
+O que ordem infinita significa precisamente é que as potências $g^{0}, g^{\pm1}, g^{\pm2}, \dots$ são todas distintas, de modo que a aplicação $k\mapsto g^{k}$ é uma injeção de $\mathbb{Z}$ em $G$, e $\langle g\rangle$ é isomorfo a $\mathbb{Z}$. Um elemento de ordem finita torna a mesma aplicação periódica, com período igual à sua ordem. Um grupo em que todo elemento tem ordem finita é chamado de torção; um grupo sem elemento de ordem infinita é livre de torção; e um grupo pode ter os dois tipos de elemento sem contradição, como $\mathbb{Z}\times\mathbb{Z}_2$.
 
-The distinction matters for the study of order because the two cases behave differently under every operation. A finite-order element can be inverted by a single power: if $\operatorname{ord}(g)=n$ then $g^{-1}=g^{n-1}$. An infinite-order element has no such expression, which is why the inverse is written as a symbol rather than computed in $\mathbb{Z}$ and in free groups. And a homomorphism can collapse an infinite-order element to a finite-order one but never the reverse: the order of $\varphi(g)$ divides the order of $g$ whenever the latter is finite.
+A distinção importa para o estudo da ordem porque os dois casos se comportam de modo diferente sob toda operação. Um elemento de ordem finita pode ser invertido por uma única potência: se $\operatorname{ord}(g)=n$, então $g^{-1}=g^{n-1}$. Um elemento de ordem infinita não tem tal expressão, e é por isso que o inverso é escrito como símbolo em vez de calculado em $\mathbb{Z}$ e em grupos livres. E um homomorfismo pode colapsar um elemento de ordem infinita em um de ordem finita, mas nunca o contrário: a ordem de $\varphi(g)$ divide a ordem de $g$ sempre que esta última é finita.

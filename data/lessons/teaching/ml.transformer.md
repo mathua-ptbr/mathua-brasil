@@ -1,25 +1,25 @@
-# Transformers and Attention
+# Transformers e Atenção
 
-**Attention:** For queries $Q$, keys $K$, values $V$, output $\text{softmax}(QK^T/\sqrt{d_k})V$: score every query against every key, normalize to weights, return weighted values. Multi-head attention runs $h$ such heads in parallel and concatenates them.
+**Atenção:** Para consultas $Q$, chaves $K$, valores $V$, saída $\text{softmax}(QK^T/\sqrt{d_k})V$: pontue cada consulta em relação a cada chave, normalize em pesos, retorne os valores ponderados. A atenção multi-cabeça executa $h$ dessas cabeças em paralelo e as concatena.
 
-## Worked: one attention computation
+## Resolvido: um cálculo de atenção
 
-Take one query with scores $[3, 1, 0]$ against three keys, values $[10, 20, 30]$:
-1. Exponentiate: $e^3 \approx 20.1$, $e^1 \approx 2.7$, $e^0 = 1$; total $\approx 23.8$.
-2. Normalize: weights $\approx [0.84, 0.11, 0.04]$, they sum to 1, spending most weight on the best match.
-3. Mix values: $0.84\cdot 10 + 0.11\cdot 20 + 0.04\cdot 30 \approx 11.8$, pulled toward the top-matching value 10.
+Considere uma consulta com pontuações $[3, 1, 0]$ em relação a três chaves, valores $[10, 20, 30]$:
+1. Exponencie: $e^3 \approx 20,1$, $e^1 \approx 2,7$, $e^0 = 1$; total $\approx 23,8$.
+2. Normalize: pesos $\approx [0,84; 0,11; 0,04]$, eles somam 1, gastando a maior parte do peso na melhor correspondência.
+3. Misture os valores: $0,84\cdot 10 + 0,11\cdot 20 + 0,04\cdot 30 \approx 11,8$, puxado em direção ao valor de melhor correspondência 10.
 
-So attention is soft lookup: similarity scores become mixture weights, and the output is a weighted average of values.
+Assim, a atenção é uma busca suave: as pontuações de similaridade se tornam pesos de mistura, e a saída é uma média ponderada dos valores.
 
-## Worked: dimensions and cost
+## Resolvido: dimensões e custo
 
-Take sequence length $n = 4$, model width 512, $h = 8$ heads:
-1. The score matrix $QK^T$ is $4\times 4$: every query meets every key, so cost grows as $O(n^2)$.
-2. Each head works in $512/8 = 64$ dimensions, the split keeps total compute flat while adding subspaces.
-3. Without positional encoding the operation is permutation equivariant (reorder inputs, outputs reorder identically), so sinusoidal encodings add order back.
+Considere comprimento de sequência $n = 4$, largura do modelo 512, $h = 8$ cabeças:
+1. A matriz de pontuações $QK^T$ é $4\times 4$: cada consulta encontra cada chave, então o custo cresce como $O(n^2)$.
+2. Cada cabeça trabalha em $512/8 = 64$ dimensões, a divisão mantém o custo computacional total constante enquanto adiciona subespaços.
+3. Sem codificação posicional a operação é equivariante à permutação (reordene as entradas, as saídas se reordenam de forma idêntica), então codificações senoidais devolvem a ordem.
 
-So the transformer's power and price share one source: all-pairs comparison, quadratic in length, order-free without encodings.
+Assim, o poder e o preço do transformer compartilham uma mesma fonte: a comparação entre todos os pares, quadrática no comprimento, sem ordem sem as codificações.
 
-## When attention is too expensive
+## Quando a atenção é cara demais
 
-At $n = 100000$ the $n\times n$ matrix is infeasible, long documents and genomes need sparse, linear, or recurrent alternatives. The decoder's causal mask adds a further constraint: generation attends only to past tokens, staying autoregressive.
+Em $n = 100000$ a matriz $n\times n$ é inviável, documentos longos e genomas precisam de alternativas esparsas, lineares ou recorrentes. A máscara causal do decodificador adiciona uma restrição adicional: a geração atende apenas aos tokens passados, permanecendo autorregressiva.

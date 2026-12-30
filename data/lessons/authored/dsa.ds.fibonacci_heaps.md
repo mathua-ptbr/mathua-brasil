@@ -1,45 +1,45 @@
-# Fibonacci heaps and O(1) amortized decrease-key
+# Heaps de Fibonacci e decrease-key amortizado O(1)
 
-Lazy tree consolidation and cascading cuts give Fibonacci heaps O(1) amortized insert, meld and decrease-key, speeding Dijkstra and Prim. This lesson develops Fibonacci heaps and O(1) amortized decrease-key by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+A consolidação preguiçosa de árvores e os cortes em cascata dão aos heaps de Fibonacci insert, meld e decrease-key amortizados O(1), acelerando Dijkstra e Prim. Esta aula desenvolve os heaps de Fibonacci e o decrease-key amortizado O(1) fixando as definições, com foco nas equações que governam o resultado e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Fibonacci heaps and O(1) amortized decrease-key: definitions and notation
+## Heaps de Fibonacci e decrease-key amortizado O(1): definições e notação
 
-Lazy tree consolidation and cascading cuts give Fibonacci heaps O(1) amortized insert, meld and decrease-key, speeding Dijkstra and Prim. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A consolidação preguiçosa de árvores e os cortes em cascata dão aos heaps de Fibonacci insert, meld e decrease-key amortizados O(1), acelerando Dijkstra e Prim. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Fibonacci heaps and O(1) amortized decrease-key: core result
+## Heaps de Fibonacci e decrease-key amortizado O(1): resultado central
 
-The central claim for Fibonacci heaps and O(1) amortized decrease-key is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Lazy tree consolidation and cascading cuts give Fibonacci heaps O(1) amortized insert, meld and decrease-key, speeding Dijkstra and Prim. The derivation below records the structural reason this works.
+A afirmação central sobre os heaps de Fibonacci e o decrease-key amortizado O(1) é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. A consolidação preguiçosa de árvores e os cortes em cascata dão aos heaps de Fibonacci insert, meld e decrease-key amortizados O(1), acelerando Dijkstra e Prim. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Fibonacci heaps and O(1) amortized decrease-key: worked patterns
+## Heaps de Fibonacci e decrease-key amortizado O(1): padrões resolvidos
 
-Practice for Fibonacci heaps and O(1) amortized decrease-key varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de heaps de Fibonacci e decrease-key amortizado O(1) varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Fibonacci heaps and O(1) amortized decrease-key: Lazy tree consolidation and cascading cuts give Fibonacci heaps O(1) amortized insert, meld and decrease-key, speeding Dijkstra and Prim.
+Heaps de Fibonacci e decrease-key amortizado O(1): a consolidação preguiçosa de árvores e os cortes em cascata dão aos heaps de Fibonacci insert, meld e decrease-key amortizados O(1), acelerando Dijkstra e Prim.
 
-## Theorem
+## Teorema
 
-Under the definitions of Fibonacci heaps and O(1) amortized decrease-key, every finite instance satisfies the characterization summarized here: Lazy tree consolidation and cascading cuts give Fibonacci heaps O(1) amortized insert, meld and decrease-key, speeding Dijkstra and Prim.
+Sob as definições de heaps de Fibonacci e decrease-key amortizado O(1), toda instância finita satisfaz a caracterização aqui resumida: a consolidação preguiçosa de árvores e os cortes em cascata dão aos heaps de Fibonacci insert, meld e decrease-key amortizados O(1), acelerando Dijkstra e Prim.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A geometric sum for Fibonacci heaps and O(1) amortized decrease-key adds the powers of 4 from exponent 0 through exponent 5 minus 1. What is the total?
+Uma soma geométrica para heaps de Fibonacci e decrease-key amortizado O(1) adiciona as potências de 4 do expoente 0 até o expoente 5 menos 1. Qual é o total?
 
-The answer is **341**. The geometric sum is one plus 4 and so on through 4 to the 5 minus 1, which equals 341.
+A resposta é **341**. A soma geométrica é um mais 4 e assim por diante até 4 elevado a 5 menos 1, o que é igual a 341.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Fibonacci heaps and O(1) amortized decrease-key drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de heaps de Fibonacci e decrease-key amortizado O(1) remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Fibonacci heaps and O(1) amortized decrease-key is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em heaps de Fibonacci e decrease-key amortizado O(1) é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Binomial trees and binomial heaps and Potential method for amortized bounds.
+Esta aula se baseia em Árvores binomiais e heaps binomiais e Método do potencial para cotas amortizadas.

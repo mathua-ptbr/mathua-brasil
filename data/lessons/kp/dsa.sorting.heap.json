@@ -1,29 +1,29 @@
 [
   {
-    "label": "The heap property",
-    "section": "The heap property",
+    "label": "A propriedade do heap",
+    "section": "A propriedade de heap",
     "subgoals": [
-      "Read parent and child indices",
-      "Check the max-heap order",
-      "Compute the height of a complete heap"
+      "Ler os índices de pai e filho",
+      "Verificar a ordem do heap máximo",
+      "Calcular a altura de um heap completo"
     ]
   },
   {
-    "label": "Sift-down and heapsort",
-    "section": "Sift-down and heapsort",
+    "label": "Sift-down e heapsort",
+    "section": "Sift-down e heapsort",
     "subgoals": [
-      "Swap with the larger child",
-      "Restore the heap along one path",
-      "Count the removals in heapsort"
+      "Trocar com o filho maior",
+      "Restaurar o heap ao longo de um caminho",
+      "Contar as remoções no heapsort"
     ]
   },
   {
-    "label": "Build-heap and priority queues",
-    "section": "Build-heap and priority queues",
+    "label": "Construção do heap e filas de prioridades",
+    "section": "Construção do heap e filas de prioridade",
     "subgoals": [
-      "Sum the work by node height",
-      "Separate build-heap from repeated insertion",
-      "State the cost of extract-maximum"
+      "Somar o trabalho por altura do nó",
+      "Separar a construção do heap da inserção repetida",
+      "Enunciar o custo de extrair o máximo"
     ]
   }
 ]

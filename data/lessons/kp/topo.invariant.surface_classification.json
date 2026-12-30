@@ -1,29 +1,29 @@
 [
   {
-    "label": "Orientable Surfaces",
-    "section": "Orientable Surfaces",
+    "label": "Superfícies Orientáveis",
+    "section": "Superfícies orientáveis",
     "subgoals": [
-      "Explain orientable surfaces.",
-      "Use classification of surfaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar superfícies orientáveis.",
+      "Usar a classificação de superfícies em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Nonorientable Surfaces",
-    "section": "Nonorientable Surfaces",
+    "label": "Superfícies Não Orientáveis",
+    "section": "Superfícies não orientáveis",
     "subgoals": [
-      "Explain nonorientable surfaces.",
-      "Use classification of surfaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar superfícies não orientáveis.",
+      "Usar a classificação de superfícies em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "The Classification Theorem",
-    "section": "The Classification Theorem",
+    "label": "O Teorema de Classificação",
+    "section": "O teorema de classificação",
     "subgoals": [
-      "Explain the classification theorem.",
-      "Use classification of surfaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar o teorema de classificação.",
+      "Usar a classificação de superfícies em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   }
 ]

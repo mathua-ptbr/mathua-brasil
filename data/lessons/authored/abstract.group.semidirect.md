@@ -1,17 +1,17 @@
-# Semidirect products
+# Produtos semidiretos
 
-A semidirect product combines two groups when one acts on the other by automorphisms. It is the smallest construction that records both a normal subgroup and a compatible action.
+Um produto semidireto combina dois grupos quando um age sobre o outro por automorfismos. É a menor construção que registra tanto um subgrupo normal quanto uma ação compatível.
 
-## The product set
+## O conjunto produto
 
-The underlying set is the Cartesian product of the normal subgroup N and the acting group H. The order is therefore the product of the two group orders. The first component is written additively and the second multiplicatively in the examples here.
+O conjunto subjacente é o produto cartesiano do subgrupo normal N e do grupo atuante H. A ordem é, portanto, o produto das ordens dos dois grupos. A primeira componente é escrita aditivamente e a segunda multiplicativamente nos exemplos aqui.
 
-## The action
+## A ação
 
-An action is a homomorphism from H into the automorphism group of N. The action decides how the first component changes when the second component moves past it. In the inversion action on a cyclic group, h sends n to minus n.
+Uma ação é um homomorfismo de H no grupo de automorfismos de N. A ação decide como a primeira componente muda quando a segunda componente passa por ela. Na ação de inversão sobre um grupo cíclico, h envia n em menos n.
 
-## Multiplication
+## Multiplicação
 
-The product of (n1,h1) and (n2,h2) is (n1 plus h1 applied to n2, h1 h2). The rule is not the direct-product rule unless the action is trivial. Computing the first component is the main exercise.
+O produto de (n1,h1) e (n2,h2) é (n1 mais h1 aplicado a n2, h1 h2). A regra não é a regra do produto direto, a menos que a ação seja trivial. Calcular a primeira componente é o principal exercício.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto.

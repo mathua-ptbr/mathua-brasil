@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cone",
-    "section": "The cone",
+    "label": "O cone",
+    "section": "O cone",
     "subgoals": [
-      "Test a diagonal matrix",
-      "Find the smallest eigenvalue",
-      "Recognise the interior"
+      "Testar uma matriz diagonal",
+      "Encontrar o menor autovalor",
+      "Reconhecer o interior"
     ]
   },
   {
-    "label": "The constraint",
-    "section": "The constraint",
+    "label": "A restrição",
+    "section": "A restrição",
     "subgoals": [
-      "Evaluate an affine matrix",
-      "Check the diagonal",
-      "Count the free entries"
+      "Calcular o valor de uma matriz afim",
+      "Verificar a diagonal",
+      "Contar as entradas livres"
     ]
   },
   {
-    "label": "The dual",
-    "section": "The dual",
+    "label": "O dual",
+    "section": "A dual",
     "subgoals": [
-      "Form the dual matrix",
-      "Compute the trace product",
-      "Interpret the gap"
+      "Formar a matriz dual",
+      "Calcular o produto traço",
+      "Interpretar a folga"
     ]
   }
 ]

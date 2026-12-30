@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction to derivatives",
-    "section": "Introduction to derivatives",
+    "label": "Introdução às derivadas",
+    "section": "Introdução às derivadas",
     "subgoals": [
-      "Read f'(a) as the tangent slope at a",
-      "Form the limit of [f(a+h)-f(a)]/h",
-      "Evaluate the quotient for x^2 at x = 1 to get 2"
+      "Ler f'(a) como o coeficiente angular da reta tangente em a",
+      "Formar o limite de [f(a+h)-f(a)]/h",
+      "Calcular o quociente para x^2 em x = 1 e obter 2"
     ]
   },
   {
-    "label": "Right-hand and left-hand derivatives",
-    "section": "Right-hand and left-hand derivatives",
+    "label": "Derivadas à direita e à esquerda",
+    "section": "Derivadas à direita e à esquerda",
     "subgoals": [
-      "Compute left and right difference quotients separately",
-      "Compare both one-sided limits at the kink",
-      "Declare non-differentiable when the sides disagree"
+      "Calcular separadamente os quocientes de diferenças à esquerda e à direita",
+      "Comparar os dois limites laterais no ponto anguloso",
+      "Declarar não derivável quando os lados não coincidem"
     ]
   },
   {
-    "label": "Fundamental derivatives",
-    "section": "Fundamental derivatives",
+    "label": "Derivadas fundamentais",
+    "section": "Derivadas fundamentais",
     "subgoals": [
-      "Differentiate x^n to n*x^(n-1)",
-      "Differentiate sin to cos and cos to -sin",
-      "Differentiate e^x to e^x and ln x to 1/x"
+      "Derivar x^n como n*x^(n-1)",
+      "Derivar seno como cosseno e cosseno como menos seno",
+      "Derivar e^x como e^x e ln x como 1/x"
     ]
   }
 ]

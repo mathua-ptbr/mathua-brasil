@@ -1,29 +1,29 @@
 [
   {
-    "label": "Characteristic surfaces",
-    "section": "Characteristic surfaces",
+    "label": "Superfícies características",
+    "section": "Superfícies características",
     "subgoals": [
-      "Write the coefficient vector",
-      "Test tangency to the surface",
-      "Decide whether the data are admissible"
+      "Escrever o vetor de coeficientes",
+      "Testar a tangência à superfície",
+      "Decidir se os dados são admissíveis"
     ]
   },
   {
-    "label": "Transport in several variables",
-    "section": "Transport in several variables",
+    "label": "Transporte em várias variáveis",
+    "section": "Transporte em várias variáveis",
     "subgoals": [
-      "Write the characteristic lines",
-      "Carry the initial value along a line",
-      "Read the solution at a point"
+      "Escrever as linhas características",
+      "Transportar o valor inicial ao longo de uma linha",
+      "Ler a solução em um ponto"
     ]
   },
   {
-    "label": "Breakdown",
-    "section": "Breakdown",
+    "label": "Colapso",
+    "section": "Colapso",
     "subgoals": [
-      "Find where two characteristics meet",
-      "Compare the carried data",
-      "Locate the breakdown"
+      "Encontrar onde duas características se encontram",
+      "Comparar os dados transportados",
+      "Localizar o colapso"
     ]
   }
 ]

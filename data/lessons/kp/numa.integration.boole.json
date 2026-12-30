@@ -1,29 +1,29 @@
 [
   {
-    "label": "The five-point weights",
-    "section": "The five-point weights",
+    "label": "Os pesos do método de cinco pontos",
+    "section": "Os pesos de cinco pontos",
     "subgoals": [
-      "Apply the Boole weights",
-      "Compute a weighted sum",
-      "Use the symmetry of the weights"
+      "Aplicar os pesos de Boole",
+      "Calcular uma soma ponderada",
+      "Usar a simetria dos pesos"
     ]
   },
   {
-    "label": "The integral estimate",
-    "section": "The integral estimate",
+    "label": "A estimativa da integral",
+    "section": "A estimativa da integral",
     "subgoals": [
-      "Apply the 2h over 45 factor",
-      "Evaluate with a convenient h",
-      "State the exactness degree"
+      "Aplicar o fator 2h sobre 45",
+      "Calcular com um h conveniente",
+      "Indicar o grau de exatidão"
     ]
   },
   {
-    "label": "Composite Boole",
-    "section": "Composite Boole",
+    "label": "Boole composto",
+    "section": "Boole composta",
     "subgoals": [
-      "Count evaluations for m panels",
-      "Apply the rule to each panel",
-      "Avoid double-counting shared nodes"
+      "Contar as avaliações para m painéis",
+      "Aplicar a regra a cada painel",
+      "Evitar contar duas vezes os nós compartilhados"
     ]
   }
 ]

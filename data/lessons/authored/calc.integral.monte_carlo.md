@@ -1,33 +1,33 @@
-# Monte Carlo quadrature
+# Quadratura de Monte Carlo
 
-Monte Carlo integration estimates an integral from random samples. It is useful when the integrand is complicated, high dimensional or known only through a simulation.
+A integração de Monte Carlo estima uma integral a partir de amostras aleatórias. Ela é útil quando o integrando é complicado, de dimensão alta ou conhecido apenas por meio de uma simulação.
 
-## The sample-mean estimator
+## O estimador da média amostral
 
-For \(N\) uniform samples \(x_1,\dots,x_N\) on \([a,b]\), the estimate is
+Para \(N\) amostras uniformes \(x_1,\dots,x_N\) em \([a,b]\), a estimativa é
 \[
 \int_a^b f(x)\,dx\approx\frac{b-a}{N}\sum_{i=1}^{N}f(x_i).
 \]
-The factor \(b-a\) converts an average height into an area. The estimate is unbiased, so its expected value is the true integral.
+O fator \(b-a\) converte uma altura média em uma área. A estimativa é não viesada, de modo que seu valor esperado é a integral verdadeira.
 
-The error decreases like \(1/\sqrt{N}\). Four times as many samples halve the error, which is slower than a good deterministic rule in one dimension and much better than a grid in high dimensions.
+O erro diminui como \(1/\sqrt{N}\). Quatro vezes mais amostras reduzem o erro pela metade, o que é mais lento do que uma boa regra determinística em uma dimensão e muito melhor do que uma grade em dimensões altas.
 
-## Estimating pi
+## Estimando pi
 
-A classic application estimates \(\pi\). Sample points uniformly in the unit square and count how many fall inside the quarter circle \(x^2+y^2\le1\). If \(m\) of \(N\) points fall inside, the area of the quarter circle is approximately \(m/N\), and
+Uma aplicação clássica estima \(\pi\). Sorteie pontos uniformemente no quadrado unitário e conte quantos caem dentro do quarto de círculo \(x^2+y^2\le1\). Se \(m\) de \(N\) pontos caem dentro, a área do quarto de círculo é aproximadamente \(m/N\), e
 \[
 \pi\approx\frac{4m}{N}.
 \]
-The estimate is a sampled number, not an exact value. Reporting it to three decimal places is honest only when the sample size is stated.
+A estimativa é um número amostrado, não um valor exato. Relatá-la com três casas decimais só é honesto quando o tamanho da amostra é informado.
 
-Larger samples reduce the spread, but the result still depends on the particular random draw. Two runs with the same \(N\) can differ in the last digits.
+Amostras maiores reduzem a dispersão, mas o resultado ainda depende do sorteio aleatório particular. Duas execuções com o mesmo \(N\) podem diferir nos últimos dígitos.
 
-## Standard error
+## Erro padrão
 
-The sample mean of the values \(f(x_i)\) has standard error
+A média amostral dos valores \(f(x_i)\) tem erro padrão
 \[
 \frac{s}{\sqrt{N}},
 \]
-where \(s\) is the sample standard deviation. This quantity measures the typical distance between the estimate and the true integral.
+em que \(s\) é o desvio padrão amostral. Essa quantidade mede a distância típica entre a estimativa e a integral verdadeira.
 
-The formula explains the slow convergence. To gain one more decimal digit of accuracy, the sample size must grow by a factor of about one hundred.
+A fórmula explica a convergência lenta. Para ganhar mais uma casa decimal de precisão, o tamanho da amostra deve crescer por um fator de cerca de cem.

@@ -1,15 +1,15 @@
-# The Normal Equations
+# As equações normais
 
-**Normal equations:** the linear system obtained by setting the derivatives of the least-squares sum to zero, which has one equation for each unknown coefficient.
+**Equações normais:** o sistema linear obtido ao igualar a zero as derivadas da soma dos mínimos quadrados, que tem uma equação para cada coeficiente desconhecido.
 
-## Setting the derivatives to zero
+## Igualando as derivadas a zero
 
-Minimising a smooth function of several unknowns means setting every partial derivative to zero. For a linear fit those equations are linear in the coefficients, so they form a square system called the normal equations. Their solution is the least-squares fit, and the matrix of the system is built from the inner products of the basis functions.
+Minimizar uma função suave de várias incógnitas significa igualar a zero todas as derivadas parciais. Para um ajuste linear, essas equações são lineares nos coeficientes, de modo que formam um sistema quadrado chamado de equações normais. Sua solução é o ajuste por mínimos quadrados, e a matriz do sistema é construída a partir dos produtos internos das funções de base.
 
-## Worked: the intercept
+## Resolvido: o coeficiente linear
 
-Once the slope is known, the intercept is whatever makes the line pass through the centre of mass of the data. With the points one, four and four over x values nought, one and two, the slope is one and a half, the mean of y is three and the mean of x is one, so the intercept is three minus one and a half, which is 1.5. The line always passes through the centroid.
+Uma vez conhecido o coeficiente angular, o coeficiente linear é aquele que faz a reta passar pelo centro de massa dos dados. Com os pontos um, quatro e quatro sobre os valores de x zero, um e dois, o coeficiente angular é um e meio, a média de y é três e a média de x é um, então o coeficiente linear é três menos um e meio, que é 1,5. A reta sempre passa pelo centróide.
 
-## The conditioning warning
+## O alerta sobre o condicionamento
 
-The normal equations square the condition number of the design matrix, so with nearly dependent columns the system becomes hard to solve accurately. This is why a QR factorization is often preferred even though the normal equations are simpler. The equations are still the right way to describe the fit; they are just a poor way to compute it.
+As equações normais elevam ao quadrado o número de condição da matriz de planejamento, de modo que, com colunas quase dependentes, o sistema se torna difícil de resolver com precisão. É por isso que uma decomposição QR costuma ser preferida, ainda que as equações normais sejam mais simples. As equações continuam sendo a maneira correta de descrever o ajuste; são apenas uma forma ruim de calculá-lo.

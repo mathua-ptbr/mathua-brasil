@@ -1,19 +1,19 @@
-# Hierarchical clustering
+# Agrupamento hierárquico
 
-Hierarchical clustering studies hierarchical clustering builds a nested sequence of merges. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O agrupamento hierárquico estuda como o agrupamento hierárquico constrói uma sequência aninhada de fusões. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Merge distances
+## Distâncias de fusão
 
-Merge distances starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+As distâncias de fusão partem dos objetos que as definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir os números.
 
-## Dendrogram height
+## Altura do dendrograma
 
-Dendrogram height carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A altura do dendrograma realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Cutting the tree
+## Corte da árvore
 
-Cutting the tree interprets the result and checks it against the definition. Compare with a second example and state what the answer means in hierarchical clustering.
+O corte da árvore interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e declare o que a resposta significa no agrupamento hierárquico.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

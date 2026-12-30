@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maximum entropy under variance constraint",
-    "section": "Maximum entropy under variance constraint",
+    "label": "Entropia máxima sob restrição de variância",
+    "section": "Entropia máxima sob restrição de variância",
     "subgoals": [
-      "State the definition and hypotheses for Maximum entropy under variance constraint",
-      "Work through the derivation or bound in Maximum entropy under variance constraint",
-      "Apply Maximum entropy under variance constraint to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para entropia máxima sob restrição de variância",
+      "Desenvolver a dedução ou o limite em entropia máxima sob restrição de variância",
+      "Aplicar entropia máxima sob restrição de variância a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Maximum entropy under support constraints",
-    "section": "Maximum entropy under support constraints",
+    "label": "Entropia máxima sob restrições de suporte",
+    "section": "Entropia máxima sob restrições de suporte",
     "subgoals": [
-      "State the definition and hypotheses for Maximum entropy under support constraints",
-      "Work through the derivation or bound in Maximum entropy under support constraints",
-      "Apply Maximum entropy under support constraints to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para entropia máxima sob restrições de suporte",
+      "Desenvolver a dedução ou o limite em entropia máxima sob restrições de suporte",
+      "Aplicar entropia máxima sob restrições de suporte a um exemplo finito concreto"
     ]
   },
   {
-    "label": "KL divergence and relative entropy geometry",
-    "section": "KL divergence and relative entropy geometry",
+    "label": "Divergência KL e geometria da entropia relativa",
+    "section": "Divergência KL e geometria da entropia relativa",
     "subgoals": [
-      "State the definition and hypotheses for KL divergence and relative entropy geometry",
-      "Work through the derivation or bound in KL divergence and relative entropy geometry",
-      "Apply KL divergence and relative entropy geometry to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para divergência KL e geometria da entropia relativa",
+      "Desenvolver a dedução ou o limite em divergência KL e geometria da entropia relativa",
+      "Aplicar divergência KL e geometria da entropia relativa a um exemplo finito concreto"
     ]
   }
 ]

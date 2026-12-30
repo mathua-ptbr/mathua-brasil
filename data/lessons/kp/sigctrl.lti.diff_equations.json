@@ -1,29 +1,29 @@
 [
   {
-    "label": "First-order step response",
-    "section": "First-order step response",
+    "label": "Resposta ao degrau de primeira ordem",
+    "section": "Resposta ao degrau de primeira ordem",
     "subgoals": [
-      "Iterate a first-order recurrence with rest to find an early sample",
-      "Apply the geometric step formula b(1-a^{N+1})/(1-a)",
-      "Identify the steady-state limit for stable feedback coefficient"
+      "Iterar uma recorrência de primeira ordem com repouso para encontrar uma amostra inicial",
+      "Aplicar a fórmula do degrau geométrico b(1-a^{N+1})/(1-a)",
+      "Identificar o limite de regime permanente para coeficiente de realimentação estável"
     ]
   },
   {
-    "label": "Homogeneous decay",
-    "section": "Homogeneous decay",
+    "label": "Decaimento homogêneo",
+    "section": "Decaimento homogêneo",
     "subgoals": [
-      "Compute a homogeneous response from initial value and power of a",
-      "Determine growth, decay or alternation from the sign and size of a",
-      "Test invariance of a constant solution when a equals one"
+      "Calcular uma resposta homogênea a partir do valor inicial e da potência de a",
+      "Determinar crescimento, decaimento ou alternância a partir do sinal e do valor de a",
+      "Testar a invariância de uma solução constante quando a é igual a um"
     ]
   },
   {
-    "label": "Second-order impulse response",
-    "section": "Second-order impulse response",
+    "label": "Resposta ao impulso de segunda ordem",
+    "section": "Resposta ao impulso de segunda ordem",
     "subgoals": [
-      "Unroll a second-order recurrence for its first four impulse samples",
-      "Use the formula a^3+2ab for the third post-impulse sample",
-      "Interpret stability through the characteristic roots"
+      "Desenrolar uma recorrência de segunda ordem para suas quatro primeiras amostras de impulso",
+      "Usar a fórmula a^3+2ab para a terceira amostra pós-impulso",
+      "Interpretar a estabilidade por meio das raízes características"
     ]
   }
 ]

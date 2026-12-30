@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Form all sums",
-      "Remove duplicates",
-      "Count the result"
+      "Formar todas as somas",
+      "Remover duplicatas",
+      "Contar o resultado"
     ]
   },
   {
-    "label": "Intervals",
-    "section": "Intervals",
+    "label": "Intervalos",
+    "section": "Intervalos",
     "subgoals": [
-      "Add the lengths",
-      "Subtract one",
-      "Check the endpoints"
+      "Somar os comprimentos",
+      "Subtrair um",
+      "Verificar os extremos"
     ]
   },
   {
-    "label": "Doubling",
-    "section": "Doubling",
+    "label": "Dobragem",
+    "section": "Duplicação",
     "subgoals": [
-      "Double the set",
-      "Divide by the size",
-      "Interpret a small ratio"
+      "Dobrar o conjunto",
+      "Dividir pelo tamanho",
+      "Interpretar uma razão pequena"
     ]
   }
 ]

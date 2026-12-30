@@ -1,29 +1,29 @@
 [
   {
-    "label": "Action integrals as symplectic loop invariants",
-    "section": "Action integrals as symplectic loop invariants",
+    "label": "Integrais de ação como invariantes de laço simpléticos",
+    "section": "Integrais de ação como invariantes simpléticos de laço",
     "subgoals": [
-      "Compute the action variable I = (1/2pi) oint p dq from the phase-space area enclosed by a periodic orbit",
-      "Derive the oscillation period T(E) from 2pi dI/dE for a one-dimensional integrable Hamiltonian",
-      "Verify homology invariance of the action integral on a Lagrangian torus"
+      "Calcular a variável de ação I = (1/2pi) oint p dq a partir da área do espaço de fase delimitada por uma órbita periódica",
+      "Deduzir o período de oscilação T(E) a partir de 2pi dI/dE para um hamiltoniano unidimensional integrável",
+      "Verificar a invariância homológica da integral de ação em um toro lagrangiano"
     ]
   },
   {
-    "label": "Canonical conjugacy and Arnold-Mineur angle construction",
-    "section": "Canonical conjugacy and Arnold-Mineur angle construction",
+    "label": "Conjugação canônica e construção dos ângulos de Arnold-Mineur",
+    "section": "Conjugação canônica e construção de ângulos de Arnold-Mineur",
     "subgoals": [
-      "Express a Hamiltonian H(I) in action variables and compute angular frequencies omega_k = dH/dI_k",
-      "Advance angle coordinates linearly over time modulo 2pi from given frequencies",
-      "Verify canonical conjugacy of action-angle coordinates via omega = sum d theta^k wedge dI_k"
+      "Expressar um hamiltoniano H(I) em variáveis de ação e calcular as frequências angulares omega_k = dH/dI_k",
+      "Avançar as coordenadas angulares linearmente no tempo módulo 2pi a partir das frequências dadas",
+      "Verificar a conjugação canônica das coordenadas de ação-ângulo via omega = sum d theta^k wedge dI_k"
     ]
   },
   {
-    "label": "Adiabatic invariance under slow parameter drift",
-    "section": "Adiabatic invariance under slow parameter drift",
+    "label": "Invariância adiabática sob variação lenta de parâmetros",
+    "section": "Invariância adiabática sob deriva lenta de parâmetros",
     "subgoals": [
-      "Predict the final energy or amplitude of an oscillator after slow parameter variation using I = const",
-      "Compute the action change factor for a particle in a slowly expanding box using I = pL/pi",
-      "Identify separatrix crossings and parametric resonances where adiabatic invariance fails"
+      "Prever a energia ou amplitude final de um oscilador após variação lenta de parâmetros usando I = const",
+      "Calcular o fator de variação da ação para uma partícula em uma caixa que se expande lentamente usando I = pL/pi",
+      "Identificar cruzamentos de separatriz e ressonâncias paramétricas em que a invariância adiabática falha"
     ]
   }
 ]

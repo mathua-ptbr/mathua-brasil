@@ -1,55 +1,55 @@
-# Uniqueness theorems for electrostatic potentials
+# Teoremas de unicidade para potenciais eletrostáticos
 
-Solving Poisson's or Laplace's equation analytically is often difficult, yet guessing or constructing a solution through symmetry, separation of variables or image charges works reliably only if we know the answer is unique. The electrostatic uniqueness theorems guarantee that once the volume charge density $\rho$ inside a region $\Omega$ and the appropriate boundary data on $\partial\Omega$ are specified, at most one potential or electric field satisfies the governing equations. Consequently, any solution found by any method that obeys the PDE and boundary conditions is guaranteed to be the exact physical solution.
+Resolver analiticamente a equação de Poisson ou a equação de Laplace costuma ser difícil, mas adivinhar ou construir uma solução por simetria, separação de variáveis ou cargas-imagem só funciona de forma confiável se soubermos que a resposta é única. Os teoremas de unicidade da eletrostática garantem que, uma vez especificadas a densidade volumétrica de carga $\rho$ dentro de uma região $\Omega$ e os dados de contorno apropriados em $\partial\Omega$, no máximo um potencial ou campo elétrico satisfaz as equações governantes. Consequentemente, qualquer solução encontrada por qualquer método que obedeça à EDP e às condições de contorno é garantidamente a solução física exata.
 
-## Mean-value property of harmonic potentials
+## Propriedade do valor médio de potenciais harmônicos
 
-When $\rho = 0$ inside a region $\Omega$, every solution to Laplace's equation obeys the spherical mean-value theorem: the potential at the center of any sphere completely contained in $\Omega$ equals the average of $V$ over the spherical surface. In two dimensions, the same property holds over circles; on a uniform grid it implies each interior harmonic value equals the mean of its symmetric neighbors. No strict maximum or minimum can appear in the interior.
+Quando $\rho = 0$ dentro de uma região $\Omega$, toda solução da equação de Laplace obedece ao teorema do valor médio esférico: o potencial no centro de qualquer esfera inteiramente contida em $\Omega$ é igual à média de $V$ sobre a superfície esférica. Em duas dimensões, a mesma propriedade vale sobre circunferências; em uma malha uniforme, isso implica que cada valor harmônico interior é igual à média de seus vizinhos simétricos. Nenhum máximo ou mínimo estrito pode aparecer no interior.
 
-## Dirichlet potential inside a conducting cavity with fixed boundary
+## Potencial de Dirichlet no interior de uma cavidade condutora com contorno fixo
 
-The first uniqueness theorem states that specifying $V$ everywhere on the boundary $\partial\Omega$ (Dirichlet data) fixes $V(\mathbf{r})$ uniquely throughout $\Omega$. Between concentric conducting spheres at $r = a$ ($V = V_a$) and $r = b$ ($V = V_b$) with no interior charge, the unique radial harmonic solution $V(r) = A + B/r$ is completely fixed by the two boundary values:
+O primeiro teorema de unicidade afirma que especificar $V$ em toda a fronteira $\partial\Omega$ (dados de Dirichlet) fixa $V(\mathbf{r})$ de forma única em todo o $\Omega$. Entre esferas condutoras concêntricas em $r = a$ ($V = V_a$) e $r = b$ ($V = V_b$), sem carga no interior, a única solução harmônica radial $V(r) = A + B/r$ é completamente fixada pelos dois valores de contorno:
 $$V(r) = \frac{b V_b - a V_a}{b - a} + \frac{ab(V_a - V_b)}{(b - a)\,r}.$$
-If an empty cavity is enclosed by a single conductor at uniform potential $V_0$, then $V(\mathbf{r}) \equiv V_0$ is the unique interior solution.
+Se uma cavidade vazia estiver envolvida por um único condutor a potencial uniforme $V_0$, então $V(\mathbf{r}) \equiv V_0$ é a única solução interior.
 
-## Neumann flux consistency and scaling with total conductor charge
+## Consistência do fluxo de Neumann e escala com a carga total do condutor
 
-The second uniqueness theorem states that in a volume $\Omega$ surrounded by conductors and containing specified charge density $\rho$, specifying the total charge $Q_k$ on each conductor (or equivalently the normal derivative $\partial V/\partial n = -\mathbf{E}\cdot\hat{\mathbf{n}}$ on $\partial\Omega$, Neumann data) uniquely determines the electric field $\mathbf{E}$ everywhere in $\Omega$ and fixes $V$ up to an additive constant. Global flux consistency requires $\oint_{\partial\Omega} (\partial V/\partial n)\,dA = -Q_{\text{enc}}/\varepsilon_0$.
+O segundo teorema de unicidade afirma que, em um volume $\Omega$ cercado por condutores e contendo densidade de carga especificada $\rho$, especificar a carga total $Q_k$ em cada condutor (ou, equivalentemente, a derivada normal $\partial V/\partial n = -\mathbf{E}\cdot\hat{\mathbf{n}}$ em $\partial\Omega$, dados de Neumann) determina de forma única o campo elétrico $\mathbf{E}$ em todo o $\Omega$ e fixa $V$ a menos de uma constante aditiva. A consistência global do fluxo exige $\oint_{\partial\Omega} (\partial V/\partial n)\,dA = -Q_{\text{enc}}/\varepsilon_0$.
 
-## Definition
+## Definição
 
-Let $\Omega \subset \mathbb{R}^3$ be a connected bounded domain with boundary $\partial\Omega$ and outward unit normal $\hat{\mathbf{n}}$. A **Dirichlet boundary condition** prescribes $V|_{\partial\Omega} = f$, while a **Neumann boundary condition** prescribes $\partial V/\partial n|_{\partial\Omega} = \nabla V \cdot \hat{\mathbf{n}} = g$. Potential $V$ has SI unit $\text{V}$, normal derivative $\partial V/\partial n$ has unit $\text{V/m}$ and total boundary flux $\oint_{\partial\Omega} \mathbf{E}\cdot d\mathbf{A}$ has unit $\text{V}\cdot\text{m}$.
+Seja $\Omega \subset \mathbb{R}^3$ um domínio conexo e limitado com fronteira $\partial\Omega$ e vetor unitário normal externo $\hat{\mathbf{n}}$. Uma **condição de contorno de Dirichlet** prescreve $V|_{\partial\Omega} = f$, enquanto uma **condição de contorno de Neumann** prescreve $\partial V/\partial n|_{\partial\Omega} = \nabla V \cdot \hat{\mathbf{n}} = g$. O potencial $V$ tem unidade SI $\text{V}$, a derivada normal $\partial V/\partial n$ tem unidade $\text{V/m}$ e o fluxo total de contorno $\oint_{\partial\Omega} \mathbf{E}\cdot d\mathbf{A}$ tem unidade $\text{V}\cdot\text{m}$.
 
-## Derivation
+## Dedução
 
-Suppose two potentials $V_1$ and $V_2$ both satisfy Poisson's equation $\nabla^2 V_1 = \nabla^2 V_2 = -\rho/\varepsilon_0$ in $\Omega$. Define their difference $W = V_1 - V_2$ and difference field $\mathbf{E}_W = -\nabla W$; then $\nabla^2 W = 0$ in $\Omega$. Apply the divergence theorem to the vector field $W\nabla W$:
+Suponha que dois potenciais $V_1$ e $V_2$ satisfaçam ambos à equação de Poisson $\nabla^2 V_1 = \nabla^2 V_2 = -\rho/\varepsilon_0$ em $\Omega$. Defina a diferença $W = V_1 - V_2$ e o campo diferença $\mathbf{E}_W = -\nabla W$; então $\nabla^2 W = 0$ em $\Omega$. Aplique o teorema da divergência ao campo vetorial $W\nabla W$:
 $$\int_\Omega \nabla\cdot(W\nabla W)\,d\tau = \oint_{\partial\Omega} W (\nabla W \cdot \hat{\mathbf{n}})\,dA.$$
-Expanding $\nabla\cdot(W\nabla W) = |\nabla W|^2 + W\nabla^2 W$ and using $\nabla^2 W = 0$ leaves Green's first identity:
+Expandindo $\nabla\cdot(W\nabla W) = |\nabla W|^2 + W\nabla^2 W$ e usando $\nabla^2 W = 0$, obtém-se a primeira identidade de Green:
 $$\int_\Omega |\nabla W|^2\,d\tau = \oint_{\partial\Omega} W \frac{\partial W}{\partial n}\,dA.$$
-- Under Dirichlet data ($V_1 = V_2$ on $\partial\Omega$), $W = 0$ on $\partial\Omega$, so $\int_\Omega |\nabla W|^2\,d\tau = 0 \implies \nabla W = \mathbf{0}$ everywhere, hence $W \equiv 0$ and $V_1 \equiv V_2$.
-- Under conductor-charge data (each conductor $k$ is an equipotential so $W = c_k$ on $S_k$, and $\oint_{S_k} \frac{\partial W}{\partial n}\,dA = -\Delta Q_k/\varepsilon_0 = 0$), the surface integral vanishes again, forcing $\nabla W = \mathbf{0}$ and $\mathbf{E}_1 \equiv \mathbf{E}_2$.
+- Sob dados de Dirichlet ($V_1 = V_2$ em $\partial\Omega$), $W = 0$ em $\partial\Omega$, logo $\int_\Omega |\nabla W|^2\,d\tau = 0 \implies \nabla W = \mathbf{0}$ em toda parte, portanto $W \equiv 0$ e $V_1 \equiv V_2$.
+- Sob dados de carga do condutor (cada condutor $k$ é equipotencial, logo $W = c_k$ em $S_k$, e $\oint_{S_k} \frac{\partial W}{\partial n}\,dA = -\Delta Q_k/\varepsilon_0 = 0$), a integral de superfície se anula novamente, forçando $\nabla W = \mathbf{0}$ e $\mathbf{E}_1 \equiv \mathbf{E}_2$.
 
-## Worked example
+## Exemplo resolvido
 
-Two concentric spherical conducting shells of radii $a = 0.10\text{ m}$ and $b = 0.30\text{ m}$ enclose a charge-free vacuum gap and are held at $V_a = 120\text{ V}$ and $V_b = 40\text{ V}$. Find the unique potential at $r = 0.15\text{ m}$.
+Duas cascas esféricas condutoras concêntricas de raios $a = 0{,}10\text{ m}$ e $b = 0{,}30\text{ m}$ envolvem uma região de vácuo sem carga e são mantidas a $V_a = 120\text{ V}$ e $V_b = 40\text{ V}$. Encontre o potencial único em $r = 0{,}15\text{ m}$.
 
-1. Try the spherically symmetric harmonic form $V(r) = A + B/r$, which satisfies $\nabla^2 V = 0$ for $a < r < b$.
-2. Fit the Dirichlet boundary conditions:
-$$A + \frac{B}{0.10} = 120, \qquad A + \frac{B}{0.30} = 40.$$
-Subtracting gives $B(10 - 10/3) = 80 \implies \frac{20}{3}B = 80 \implies B = 12\text{ V}\cdot\text{m}$ and $A = 40 - 12/0.30 = 0\text{ V}$.
-3. By the first uniqueness theorem, $V(r) = 12/r$ is the sole physical solution. At $r = 0.15\text{ m}$:
-$$V(0.15) = \frac{12\text{ V}\cdot\text{m}}{0.15\text{ m}} = 80\text{ V}.$$
-Unit check: $(\text{V}\cdot\text{m})/\text{m} = \text{V}$.
+1. Tente a forma harmônica com simetria esférica $V(r) = A + B/r$, que satisfaz $\nabla^2 V = 0$ para $a < r < b$.
+2. Ajuste as condições de contorno de Dirichlet:
+$$A + \frac{B}{0{,}10} = 120, \qquad A + \frac{B}{0{,}30} = 40.$$
+Subtraindo, obtém-se $B(10 - 10/3) = 80 \implies \frac{20}{3}B = 80 \implies B = 12\text{ V}\cdot\text{m}$ e $A = 40 - 12/0{,}30 = 0\text{ V}$.
+3. Pelo primeiro teorema de unicidade, $V(r) = 12/r$ é a única solução física. Em $r = 0{,}15\text{ m}$:
+$$V(0{,}15) = \frac{12\text{ V}\cdot\text{m}}{0{,}15\text{ m}} = 80\text{ V}.$$
+Verificação de unidades: $(\text{V}\cdot\text{m})/\text{m} = \text{V}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Unbounded domains ($r \to \infty$):** Uniqueness on $\mathbb{R}^3$ requires a decay condition at infinity ($V(\mathbf{r}) \to 0$ as $r \to \infty$); otherwise adding a uniform field $-E_0 z$ still solves $\nabla^2 V = 0$.
-- **Overdetermined Cauchy data:** Specifying both $V$ and $\partial V/\partial n$ arbitrarily on the same closed boundary generally has no solution because Dirichlet data alone already fixes $\partial V/\partial n$.
+- **Domínios ilimitados ($r \to \infty$):** A unicidade em $\mathbb{R}^3$ exige uma condição de decaimento no infinito ($V(\mathbf{r}) \to 0$ quando $r \to \infty$); caso contrário, somar um campo uniforme $-E_0 z$ ainda resolve $\nabla^2 V = 0$.
+- **Dados de Cauchy sobredeterminados:** Especificar tanto $V$ quanto $\partial V/\partial n$ arbitrariamente na mesma fronteira fechada geralmente não tem solução, pois os dados de Dirichlet sozinhos já fixam $\partial V/\partial n$.
 
-### Common mistake
+### Erro comum
 
-Assuming uniqueness allows one to prescribe both the potential and the normal electric field independently on a closed conductor boundary, or forgetting that Neumann data leaves an arbitrary global voltage offset $V \to V + C$ undetermined.
+Supor que a unicidade permite prescrever independentemente tanto o potencial quanto o campo elétrico normal em uma fronteira condutora fechada, ou esquecer que os dados de Neumann deixam um deslocamento global arbitrário de tensão $V \to V + C$ indeterminado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Poisson and Laplace equations in electrostatics and Electrostatic equilibrium in conductors and shielding. It provides the foundation for Method of images in electrostatics.
+Esta aula se baseia nas equações de Poisson e de Laplace em eletrostática e em Equilíbrio eletrostático em condutores e blindagem. Ela fornece a base para o Método das imagens em eletrostática.

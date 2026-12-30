@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choosing the nodes too",
-    "section": "Choosing the nodes too",
+    "label": "Escolhendo também os nós",
+    "section": "Escolhendo também os nós",
     "subgoals": [
-      "Count the free nodes and weights",
-      "Match that many polynomial conditions",
-      "Read the degree of exactness"
+      "Contar os nós e pesos livres",
+      "Igualar essa quantidade de condições polinomiais",
+      "Ler o grau de exatidão"
     ]
   },
   {
-    "label": "Worked: two points on the standard interval",
-    "section": "Worked: two points on the standard interval",
+    "label": "Resolvido: dois pontos no intervalo padrão",
+    "section": "Resolvido: dois pontos no intervalo padrão",
     "subgoals": [
-      "Write the two symmetric nodes",
-      "Evaluate the function at each",
-      "Add the equal weighted values"
+      "Escrever os dois nós simétricos",
+      "Calcular o valor da função em cada um",
+      "Somar os valores com pesos iguais"
     ]
   },
   {
-    "label": "Why it is the most efficient",
-    "section": "Why it is the most efficient",
+    "label": "Por que é o mais eficiente",
+    "section": "Por que é a mais eficiente",
     "subgoals": [
-      "Compare evaluations to degree",
-      "Note the need for tables",
-      "Use weighted variants for infinite intervals"
+      "Comparar avaliações com o grau",
+      "Observar a necessidade de tabelas",
+      "Usar variantes ponderadas para intervalos infinitos"
     ]
   }
 ]

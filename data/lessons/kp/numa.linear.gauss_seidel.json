@@ -1,29 +1,29 @@
 [
   {
-    "label": "Using fresh values at once",
-    "section": "Using fresh values at once",
+    "label": "Usando valores atualizados imediatamente",
+    "section": "Usando valores novos de imediato",
     "subgoals": [
-      "Visit the unknowns in order",
-      "Substitute the freshest values",
-      "Complete the sweep with updated entries"
+      "Percorrer as incógnitas em ordem",
+      "Substituir os valores mais recentes",
+      "Completar a varredura com as entradas atualizadas"
     ]
   },
   {
-    "label": "Worked: the second unknown",
-    "section": "Worked: the second unknown",
+    "label": "Resolvido: a segunda incógnita",
+    "section": "Resolvido: a segunda incógnita",
     "subgoals": [
-      "Compute the first unknown",
-      "Use it immediately in the second equation",
-      "Continue down the sweep"
+      "Calcular a primeira incógnita",
+      "Usá-la imediatamente na segunda equação",
+      "Continuar a varredura"
     ]
   },
   {
-    "label": "Its guarantee and its matrix form",
-    "section": "Its guarantee and its matrix form",
+    "label": "Sua garantia e sua forma matricial",
+    "section": "Sua garantia e sua forma matricial",
     "subgoals": [
-      "Require diagonal dominance",
-      "Write the splitting with the lower triangle",
-      "Generalise to over-relaxation"
+      "Exigir dominância diagonal",
+      "Escrever a decomposição com o triângulo inferior",
+      "Generalizar para a sobre-relaxação"
     ]
   }
 ]

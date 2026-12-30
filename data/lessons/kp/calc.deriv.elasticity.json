@@ -1,29 +1,29 @@
 [
   {
-    "label": "The elasticity formula",
-    "section": "The elasticity formula",
+    "label": "A fórmula da elasticidade",
+    "section": "A fórmula da elasticidade",
     "subgoals": [
-      "State the relation used in the elasticity formula",
-      "Identify the quantities in the the elasticity formula step",
-      "Carry out the the elasticity formula computation"
+      "Enunciar a relação usada na fórmula da elasticidade",
+      "Identificar as grandezas na etapa da fórmula da elasticidade",
+      "Realizar o cálculo da fórmula da elasticidade"
     ]
   },
   {
-    "label": "Elastic, inelastic and unit",
-    "section": "Elastic, inelastic and unit",
+    "label": "Elástica, inelástica e unitária",
+    "section": "Elástica, inelástica e unitária",
     "subgoals": [
-      "State the relation used in elastic, inelastic and unit",
-      "Identify the quantities in the elastic, inelastic and unit step",
-      "Carry out the elastic, inelastic and unit computation"
+      "Enunciar a relação usada em elástica, inelástica e unitária",
+      "Identificar as grandezas na etapa de elástica, inelástica e unitária",
+      "Realizar o cálculo de elástica, inelástica e unitária"
     ]
   },
   {
-    "label": "Elasticity and revenue",
-    "section": "Elasticity and revenue",
+    "label": "Elasticidade e receita",
+    "section": "Elasticidade e receita",
     "subgoals": [
-      "State the relation used in elasticity and revenue",
-      "Identify the quantities in the elasticity and revenue step",
-      "Carry out the elasticity and revenue computation"
+      "Enunciar a relação usada em elasticidade e receita",
+      "Identificar as grandezas na etapa de elasticidade e receita",
+      "Realizar o cálculo de elasticidade e receita"
     ]
   }
 ]

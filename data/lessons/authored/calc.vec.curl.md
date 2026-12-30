@@ -1,17 +1,17 @@
-# The curl of a planar field
+# O rotacional de um campo plano
 
-## The cross-partial difference
+## A diferença das derivadas parciais cruzadas
 
-For a planar field with components \(P\) and \(Q\), the scalar curl is
+Para um campo plano com componentes \(P\) e \(Q\), o rotacional escalar é
 
 \[\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}.\]
 
-It is a single number at each point in the plane, unlike the vector curl of a field in space, because a plane has only one axis about which a rotation can turn.
+É um único número em cada ponto do plano, diferentemente do rotacional vetorial de um campo no espaço, porque um plano tem apenas um eixo em torno do qual uma rotação pode girar.
 
-## What non-zero curl means
+## O que significa rotacional não nulo
 
-A field with zero curl everywhere on a simply connected region is the gradient of some function. A field with non-zero curl cannot be one, and the value measures how strongly the field turns: for \(\mathbf{F} = (y, x)\) the curl is \(1 - 1 = 0\), a shear that does not turn, while for \(\mathbf{F} = (-y, x)\) the curl is \(1 - (-1) = 2\), the field that circles the origin.
+Um campo com rotacional nulo em todos os pontos de uma região simplesmente conexa é o gradiente de alguma função. Um campo com rotacional não nulo não pode ser um, e o valor mede quão fortemente o campo gira: para \(\mathbf{F} = (y, x)\) o rotacional é \(1 - 1 = 0\), um cisalhamento que não gira, enquanto para \(\mathbf{F} = (-y, x)\) o rotacional é \(1 - (-1) = 2\), o campo que circula a origem.
 
-## Curl and circulation
+## Rotacional e circulação
 
-The curl is a density of circulation. Integrating it over a region gives the circulation of the field around that region's boundary, which is Green's theorem, and it is why a small paddle wheel placed in a field with non-zero curl spins.
+O rotacional é uma densidade de circulação. Integrá-lo sobre uma região fornece a circulação do campo ao redor da fronteira dessa região, o que é o teorema de Green, e é por isso que uma pequena roda de pás colocada em um campo com rotacional não nulo gira.

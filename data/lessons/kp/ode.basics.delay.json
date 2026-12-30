@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the history function",
-    "section": "Evaluate the history function",
+    "label": "Calcular a função histórica",
+    "section": "Calcular o valor da função histórico",
     "subgoals": [
-      "State the governing relation for delay differential equations",
-      "Identify the quantities in the evaluate the history function step",
-      "Carry out the evaluate the history function computation"
+      "Enunciar a relação que rege as equações diferenciais com retardo",
+      "Identificar as grandezas na etapa de calcular a função histórica",
+      "Executar o cálculo da função histórica"
     ]
   },
   {
-    "label": "Advance one delay step",
-    "section": "Advance one delay step",
+    "label": "Avançar um passo de retardo",
+    "section": "Avançar um passo de retardo",
     "subgoals": [
-      "State the governing relation for delay differential equations",
-      "Identify the quantities in the advance one delay step step",
-      "Carry out the advance one delay step computation"
+      "Enunciar a relação que rege as equações diferenciais com retardo",
+      "Identificar as grandezas na etapa de avançar um passo de retardo",
+      "Executar o cálculo de avançar um passo de retardo"
     ]
   },
   {
-    "label": "Find the characteristic roots",
-    "section": "Find the characteristic roots",
+    "label": "Encontrar as raízes características",
+    "section": "Encontrar as raízes características",
     "subgoals": [
-      "State the governing relation for delay differential equations",
-      "Identify the quantities in the find the characteristic roots step",
-      "Carry out the find the characteristic roots computation"
+      "Enunciar a relação que rege as equações diferenciais com retardo",
+      "Identificar as grandezas na etapa de encontrar as raízes características",
+      "Executar o cálculo de encontrar as raízes características"
     ]
   }
 ]

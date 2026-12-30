@@ -1,21 +1,21 @@
-# Orthogonality relations
+# Relações de ortogonalidade
 
-Characters of irreducible representations are orthonormal. The regular character decomposes with multiplicities equal to degrees.
+Os caracteres das representações irredutíveis são ortonormais. O caractere regular se decompõe com multiplicidades iguais aos graus.
 
-## Inner product
+## Produto interno
 
-The inner product of two irreducible characters is one when they agree and zero otherwise.
+O produto interno de dois caracteres irredutíveis é um quando eles coincidem e zero caso contrário.
 
-## Sum of squares
+## Soma dos quadrados
 
-The sum of the squares of the irreducible degrees equals the order of the group.
+A soma dos quadrados dos graus irredutíveis é igual à ordem do grupo.
 
-## Class count
+## Contagem de classes
 
-The number of irreducible characters equals the number of conjugacy classes.
+O número de caracteres irredutíveis é igual ao número de classes de conjugação.
 
-To check your understanding, average over the group, square the degrees and count classes.
+Para verificar sua compreensão, faça a média sobre o grupo, eleve os graus ao quadrado e conte as classes.
 
-Orthogonality turns character theory into linear algebra.
+A ortogonalidade transforma a teoria dos caracteres em álgebra linear.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

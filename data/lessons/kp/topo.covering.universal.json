@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lifting Paths",
-    "section": "Lifting Paths",
+    "label": "Levantamento de Caminhos",
+    "section": "Levantamento de caminhos",
     "subgoals": [
-      "Explain lifting paths.",
-      "Use universal covering spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar o levantamento de caminhos.",
+      "Usar espaços de recobrimento universais em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "The Universal Cover",
-    "section": "The Universal Cover",
+    "label": "O Recobrimento Universal",
+    "section": "O recobrimento universal",
     "subgoals": [
-      "Explain the universal cover.",
-      "Use universal covering spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar o recobrimento universal.",
+      "Usar espaços de recobrimento universais em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Deck Transformations",
-    "section": "Deck Transformations",
+    "label": "Transformações de Recobrimento",
+    "section": "Transformações de recobrimento",
     "subgoals": [
-      "Explain deck transformations.",
-      "Use universal covering spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar as transformações de recobrimento.",
+      "Usar espaços de recobrimento universais em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "Worked: one step for y' = y",
-    "section": "Worked: one step for y' = y",
+    "label": "Resolvido: um passo para y' = y",
+    "section": "Resolvido: um passo para y' = y",
     "subgoals": [
-      "Read the slope f(0, 1) = 1",
-      "Step to y_1 = 1.1",
-      "Compare against e^0.1"
+      "Ler a inclinação f(0, 1) = 1",
+      "Avançar para y_1 = 1,1",
+      "Comparar com e^0,1"
     ],
     "visual": {
       "type": "ode.slopefield",
-      "title": "Euler follows the tangent",
-      "caption": "Euler takes one straight step along the slope at the current point. RK4 samples the field several times per step. Both curves solve the same equation, and the gap between them is numerical error, not a different differential equation.",
+      "title": "Euler segue a reta tangente",
+      "caption": "Euler dá um passo reto ao longo da inclinação no ponto atual. O RK4 amostra o campo várias vezes por passo. Ambas as curvas resolvem a mesma equação, e a diferença entre elas é erro numérico, não uma equação diferencial diferente.",
       "params": {
         "field": "exponential",
         "x0": 0,
@@ -19,33 +19,33 @@
         "method": "euler"
       },
       "predict": {
-        "question": "For y′ = y from (0, 1), one Euler step with h = 0.25 reaches which value?",
+        "question": "Para y′ = y a partir de (0, 1), um passo de Euler com h = 0,25 atinge qual valor?",
         "options": [
-          "1.25",
-          "1.284",
+          "1,25",
+          "1,284",
           "1"
         ],
         "answer": 0,
-        "explain": "Euler uses the slope at the start: y₁ = y₀ + h f(x₀, y₀) = 1 + 0.25 · 1 = 1.25. The exact value e^0.25 is about 1.284, so Euler lands below it."
+        "explain": "Euler usa a inclinação no início: y₁ = y₀ + h f(x₀, y₀) = 1 + 0,25 · 1 = 1,25. O valor exato e^0,25 é aproximadamente 1,284, então Euler fica abaixo dele."
       }
     }
   },
   {
-    "label": "Worked: a second step and its error",
-    "section": "Worked: a second step and its error",
+    "label": "Resolvido: um segundo passo e seu erro",
+    "section": "Resolvido: um segundo passo e seu erro",
     "subgoals": [
-      "Read the slope at (0.1, 1.1)",
-      "Step to y_2 = 1.21",
-      "Compare against e^0.2 to see error growth"
+      "Ler a inclinação em (0,1; 1,1)",
+      "Avançar para y_2 = 1,21",
+      "Comparar com e^0,2 para ver o crescimento do erro"
     ]
   },
   {
-    "label": "Error shrinks linearly with h",
-    "section": "Error shrinks linearly with h",
+    "label": "O erro diminui linearmente com h",
+    "section": "O erro diminui linearmente com h",
     "subgoals": [
-      "Quote local O(h^2) error per step",
-      "Count 1/h steps for global O(h)",
-      "Weigh halving h against doubling cost"
+      "Citar o erro local O(h^2) por passo",
+      "Contar 1/h passos para o erro global O(h)",
+      "Pesar reduzir h pela metade contra dobrar o custo"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrete logistic map and period doubling",
-    "section": "Discrete logistic map and period doubling",
+    "label": "Mapa logístico discreto e duplicação de período",
+    "section": "Mapa logístico discreto e duplicação de período",
     "subgoals": [
-      "Find the fixed points of the logistic map and the multiplier 2-r",
-      "Identify the parameter value where the nonzero fixed point loses stability",
-      "Describe the period-doubling cascade and its accumulation point"
+      "Encontrar os pontos fixos do mapa logístico e o multiplicador 2-r",
+      "Identificar o valor do parâmetro em que o ponto fixo não nulo perde estabilidade",
+      "Descrever a cascata de duplicação de período e seu ponto de acumulação"
     ]
   },
   {
-    "label": "Fixed points and two-cycles",
-    "section": "Fixed points and two-cycles",
+    "label": "Pontos fixos e ciclos de período dois",
+    "section": "Pontos fixos e dois-ciclos",
     "subgoals": [
-      "Solve f(x)=x to obtain the two fixed points",
-      "Derive the period-two condition by factoring f(f(x))-x",
-      "Show that a real two-cycle appears exactly at r=3"
+      "Resolver f(x)=x para obter os dois pontos fixos",
+      "Deduzir a condição de período dois fatorando f(f(x))-x",
+      "Mostrar que um ciclo de período dois real aparece exatamente em r=3"
     ]
   },
   {
-    "label": "Chaos and sensitive dependence",
-    "section": "Chaos and sensitive dependence",
+    "label": "Caos e dependência sensível",
+    "section": "Caos e dependência sensível",
     "subgoals": [
-      "Define the Lyapunov exponent and explain why a positive value means sensitive dependence",
-      "Evaluate one or two iterates and show sensitivity to rounding",
-      "State the conjugacy of r=4 to the tent map"
+      "Definir o expoente de Lyapunov e explicar por que um valor positivo significa dependência sensível",
+      "Calcular uma ou duas iterações e mostrar a sensibilidade ao arredondamento",
+      "Enunciar a conjugação de r=4 com o mapa tenda"
     ]
   }
 ]

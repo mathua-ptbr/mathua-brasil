@@ -1,29 +1,29 @@
 [
   {
-    "label": "The edge form",
-    "section": "The edge form",
+    "label": "A forma de aresta",
+    "section": "A forma de arestas",
     "subgoals": [
-      "Pack edge-disjoint paths",
-      "Find a separating edge set",
-      "Apply Menger"
+      "Empacotar caminhos aresta-disjuntos",
+      "Encontrar um conjunto separador de arestas",
+      "Aplicar Menger"
     ]
   },
   {
-    "label": "Global connectivity",
-    "section": "Global connectivity",
+    "label": "Conectividade global",
+    "section": "Conectividade global",
     "subgoals": [
-      "Bound by the minimum degree",
-      "Compute the complete graph value",
-      "Relate local and global"
+      "Limitar pelo grau mínimo",
+      "Calcular o valor do grafo completo",
+      "Relacionar o local e o global"
     ]
   },
   {
-    "label": "Small values",
-    "section": "Small values",
+    "label": "Valores pequenos",
+    "section": "Valores pequenos",
     "subgoals": [
-      "Check a path",
-      "Check a cycle",
-      "Check a tree"
+      "Verificar um caminho",
+      "Verificar um ciclo",
+      "Verificar uma árvore"
     ]
   }
 ]

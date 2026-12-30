@@ -1,29 +1,29 @@
 [
   {
-    "label": "Next-generation matrix",
-    "section": "Next-generation matrix",
+    "label": "Matriz de próxima geração",
+    "section": "Matriz de próxima geração",
     "subgoals": [
-      "Construct K=F V^{-1} from new-infection and transition rates",
-      "Interpret K_{ij} as infections of type i from one type-j individual",
-      "Compute the dominant eigenvalue when the lower-right entry is zero"
+      "Construir K=F V^{-1} a partir das taxas de nova infecção e de transição",
+      "Interpretar K_{ij} como infecções do tipo i provenientes de um indivíduo do tipo j",
+      "Calcular o autovalor dominante quando a entrada inferior direita é zero"
     ]
   },
   {
-    "label": "Spectral radius as reproduction number",
-    "section": "Spectral radius as reproduction number",
+    "label": "Raio espectral como número de reprodução",
+    "section": "Raio espectral como número de reprodução",
     "subgoals": [
-      "Define R0 as the spectral radius of K",
-      "Show that K^n->0 when spectral radius is below one",
-      "Compute the spectral radius for a two-type alternating transmission matrix"
+      "Definir R0 como o raio espectral de K",
+      "Mostrar que K^n->0 quando o raio espectral é menor que um",
+      "Calcular o raio espectral para uma matriz de transmissão alternada de dois tipos"
     ]
   },
   {
-    "label": "Two-type transmission cycles",
-    "section": "Two-type transmission cycles",
+    "label": "Ciclos de transmissão de dois tipos",
+    "section": "Ciclos de transmissão de dois tipos",
     "subgoals": [
-      "Compute sqrt(k12 k21) for alternating two-type transmission",
-      "Apply K to an infected vector to predict next-generation stage counts",
-      "Explain why the two-step product determines the per-generation multiplier"
+      "Calcular sqrt(k12 k21) para transmissão alternada de dois tipos",
+      "Aplicar K a um vetor de infectados para prever as contagens da próxima geração",
+      "Explicar por que o produto de dois passos determina o multiplicador por geração"
     ]
   }
 ]

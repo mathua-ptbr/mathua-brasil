@@ -1,19 +1,19 @@
-# Asymptotic equivalence
+# Equivalência assintótica
 
-Two functions are asymptotically equivalent when their ratio tends to 1. The leading term controls the growth and the lower-order terms disappear from the ratio.
+Duas funções são assintoticamente equivalentes quando sua razão tende a 1. O termo dominante controla o crescimento e os termos de ordem inferior desaparecem da razão.
 
-## The ratio limit
+## O limite da razão
 
-Write f and g and form the quotient f over g. If the quotient tends to 1, the functions are asymptotically equivalent. The lower-order terms cancel in the ratio even when they are present in both functions.
+Escreva f e g e forme o quociente f sobre g. Se o quociente tende a 1, as funções são assintoticamente equivalentes. Os termos de ordem inferior se cancelam na razão mesmo quando estão presentes em ambas as funções.
 
-## Leading coefficients
+## Coeficientes dominantes
 
-When f and g have the same leading power, the ratio limit is the ratio of the leading coefficients. A coefficient ratio of 1 gives asymptotic equivalence. Any other ratio gives a constant different from 1.
+Quando f e g têm a mesma potência dominante, o limite da razão é a razão dos coeficientes dominantes. Uma razão de coeficientes igual a 1 dá equivalência assintótica. Qualquer outra razão dá uma constante diferente de 1.
 
-## Comparing growth rates
+## Comparando taxas de crescimento
 
-A higher power in the numerator makes the ratio diverge. A higher power in the denominator makes it tend to zero. In neither case are the functions asymptotically equivalent.
+Uma potência maior no numerador faz a razão divergir. Uma potência maior no denominador faz a razão tender a zero. Em nenhum dos casos as funções são assintoticamente equivalentes.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.
 
-A complete answer states the governing relation, substitutes the given values and reports the result with the correct sign and units.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e informa o resultado com o sinal e as unidades corretos.

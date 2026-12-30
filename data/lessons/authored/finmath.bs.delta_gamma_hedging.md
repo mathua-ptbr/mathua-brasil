@@ -1,37 +1,37 @@
-# Dynamic delta and delta-gamma hedging
+# Hedge dinâmico de delta e delta-gama
 
-Dynamic hedging keeps a portfolio neutral to movements in the underlying by periodically rebalancing. A delta hedge removes first-order price risk, but because delta changes with the stock price, a large move leaves gamma exposure. Delta-gamma hedging adds a second option position to neutralize both first and second derivatives locally, leaving higher-order and volatility risks to be managed separately.
+O hedge dinâmico mantém uma carteira neutra a movimentos do ativo-objeto por meio de rebalanceamentos periódicos. Um hedge de delta elimina o risco de preço de primeira ordem, mas, como o delta varia com o preço da ação, um movimento grande deixa exposição ao gama. O hedge de delta-gama acrescenta uma segunda posição em opções para neutralizar localmente tanto a primeira quanto a segunda derivadas, deixando os riscos de ordem superior e de volatilidade para serem geridos separadamente.
 
-## Dynamic delta and delta-gamma hedging: definition and assumptions
+## Hedge dinâmico de delta e delta-gama: definição e hipóteses
 
-Let a portfolio have value $V$ with delta $\Delta_p=\partial V/\partial S$ and gamma $\Gamma_p=\partial^2 V/\partial S^2$. For a small stock price change $\Delta S$, the second-order Taylor expansion of the portfolio value change is
+Considere uma carteira com valor $V$, delta $\Delta_p=\partial V/\partial S$ e gama $\Gamma_p=\partial^2 V/\partial S^2$. Para uma pequena variação do preço da ação $\Delta S$, a expansão de Taylor de segunda ordem da variação do valor da carteira é
 $$\Delta V\approx \Delta_p\,\Delta S+\frac{1}{2}\Gamma_p(\Delta S)^2.$$
-A delta hedge sets the net delta to zero; after a delta-neutral hedge the residual local profit and loss from a stock move is $\frac{1}{2}\Gamma_p(\Delta S)^2$, which is the gamma exposure. To neutralize both delta and gamma using shares of the underlying plus one hedge option contract with delta $\Delta_h$ and gamma $\Gamma_h$, choose $n$ option contracts and $y$ shares to solve
+Um hedge de delta zera o delta líquido; após um hedge neutro em delta, o lucro ou prejuízo local residual de um movimento da ação é $\frac{1}{2}\Gamma_p(\Delta S)^2$, que é a exposição ao gama. Para neutralizar tanto o delta quanto o gama usando ações do ativo-objeto mais um contrato de opção de hedge com delta $\Delta_h$ e gama $\Gamma_h$, escolha $n$ contratos de opção e $y$ ações para resolver
 $$\Gamma_p+n\Gamma_h=0,\qquad \Delta_p+n\Delta_h+y=0.$$
-The solution is $n=-\Gamma_p/\Gamma_h$ and $y=-(\Delta_p+n\Delta_h)$. If the hedge option is quoted per contract covering one hundred shares, its delta and gamma in these equations are already in per-contract or per-share units consistently; use a contract multiplier if the Greeks are quoted per share. Delta-gamma hedging is local and assumes continuous frictionless trading, constant volatility and no jumps. It fails if $\Gamma_h=0$ because the gamma equation cannot be solved, or if the second instrument has insufficient gamma; higher-order gamma derivatives, vega, theta and rho remain exposed.
+A solução é $n=-\Gamma_p/\Gamma_h$ e $y=-(\Delta_p+n\Delta_h)$. Se a opção de hedge for cotada por contrato cobrindo cem ações, seu delta e seu gama nessas equações já estão em unidades por contrato ou por ação de forma consistente; use um multiplicador de contrato se as gregas forem cotadas por ação. O hedge de delta-gama é local e pressupõe negociação contínua e sem atrito, volatilidade constante e ausência de saltos. Ele falha se $\Gamma_h=0$, pois a equação do gama não pode ser resolvida, ou se o segundo instrumento tiver gama insuficiente; as derivadas de ordem superior do gama, o vega, o theta e o rho permanecem expostos.
 
-## Dynamic delta and delta-gamma hedging: derivation and core formulas
+## Hedge dinâmico de delta e delta-gama: dedução e fórmulas centrais
 
-Differentiate the delta-neutral condition over time using Ito's formula to see why gamma risk is unavoidable with only the underlying. A self-financing delta-hedged portfolio with value $\Pi$ has change
+Derive a condição de neutralidade em delta ao longo do tempo usando a fórmula de Itô para ver por que o risco de gama é inevitável apenas com o ativo-objeto. Uma carteira autofinanciada com hedge de delta e valor $\Pi$ tem variação
 $$d\Pi=\left(V_t+\frac{1}{2}\sigma^2 S^2 V_{SS}\right)dt,$$
-because the delta term cancels the Brownian shock. The remaining term is proportional to gamma and theta, so a delta-neutral position still has local exposure to squared stock moves and time decay. Adding a second option gives a second instrument whose gamma can cancel the portfolio's gamma. Solving the two linear equations for $n$ and $y$ makes the coefficients of $\Delta S$ and $(\Delta S)^2$ vanish in the Taylor expansion, so the leading unhedged term is cubic in $\Delta S$, which is small for small moves but grows quickly for large moves. In the Black-Scholes PDE this hedge is exact only in continuous time with continuous rebalancing and frictionless trading; discrete rebalancing leaves residual delta and gamma between trades, and jumps produce non-local price changes that no local Greek hedge removes.
+porque o termo do delta cancela o choque browniano. O termo restante é proporcional ao gama e ao theta, de modo que uma posição neutra em delta ainda tem exposição local a movimentos da ação ao quadrado e à passagem do tempo. Acrescentar uma segunda opção fornece um segundo instrumento cujo gama pode cancelar o gama da carteira. Resolver as duas equações lineares para $n$ e $y$ faz os coeficientes de $\Delta S$ e $(\Delta S)^2$ se anularem na expansão de Taylor, de modo que o termo principal não coberto é cúbico em $\Delta S$, o que é pequeno para movimentos pequenos, mas cresce rapidamente para movimentos grandes. Na EDP de Black-Scholes esse hedge é exato apenas em tempo contínuo, com rebalanceamento contínuo e negociação sem atrito; o rebalanceamento discreto deixa delta e gama residuais entre negociações, e os saltos produzem variações de preço não locais que nenhum hedge local de gregas elimina.
 
-## Dynamic delta and delta-gamma hedging: worked example and boundary cases
+## Hedge dinâmico de delta e delta-gama: exemplo resolvido e casos-limite
 
-Suppose a portfolio has delta 100.00 shares and gamma 400.00. A hedge option has delta 30.00 shares per contract and gamma 50.00 per contract. To make gamma zero, choose
-$$n=-\frac{\Gamma_p}{\Gamma_h}=-\frac{400.00}{50.00}=-8.00\text{ contracts},$$
-so the investor shorts 8 option contracts. The option position contributes $n\Delta_h=-8.00\times 30.00=-240.00$ shares to delta, leaving a residual delta of
-$$\Delta_p+n\Delta_h=100.00-240=-140.00\text{ shares}.$$
-To complete the hedge the investor buys $y=-(\Delta_p+n\Delta_h)=140.00$ shares of the underlying. If the hedge option had $\Gamma_h=0$, the gamma equation $-400/0$ would be undefined: a linear instrument such as the underlying or a forward has gamma zero and cannot change a portfolio's gamma, so a second option with nonzero gamma is required. Once both equations are solved, a small stock move changes value only at third order; a large move still leaves gamma and vega risk because the hedge Greeks change.
+Suponha que uma carteira tenha delta 100,00 ações e gama 400,00. Uma opção de hedge tem delta 30,00 ações por contrato e gama 50,00 por contrato. Para zerar o gama, escolha
+$$n=-\frac{\Gamma_p}{\Gamma_h}=-\frac{400.00}{50.00}=-8.00\text{ contratos},$$
+de modo que o investidor vende a descoberto 8 contratos de opção. A posição em opções contribui com $n\Delta_h=-8.00\times 30.00=-240.00$ ações para o delta, deixando um delta residual de
+$$\Delta_p+n\Delta_h=100.00-240=-140.00\text{ ações}.$$
+Para completar o hedge, o investidor compra $y=-(\Delta_p+n\Delta_h)=140.00$ ações do ativo-objeto. Se a opção de hedge tivesse $\Gamma_h=0$, a equação do gama $-400/0$ seria indefinida: um instrumento linear, como o ativo-objeto ou um contrato a termo, tem gama zero e não pode alterar o gama de uma carteira, de modo que é necessária uma segunda opção com gama não nulo. Uma vez resolvidas as duas equações, um pequeno movimento da ação altera o valor apenas em terceira ordem; um movimento grande ainda deixa risco de gama e de vega, porque as gregas do hedge mudam.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that a delta-gamma neutral portfolio is completely riskless for all stock moves and volatility changes is false. Setting the first two terms of the Taylor expansion to zero removes only the linear and quadratic terms locally; the third derivative, time decay and vega remain. Suppose portfolio and hedge option have the same delta and gamma but different maturities, so their vegas differ; a one percentage point rise in implied volatility changes the two legs by different dollar amounts even though delta and gamma are matched, producing a loss or gain despite the delta-gamma hedge. The example respects the linear algebra of the hedge and isolates the ignored volatility risk rather than an arithmetic error.
+A afirmação de que uma carteira neutra em delta-gama é completamente livre de risco para todos os movimentos da ação e mudanças de volatilidade é falsa. Zerar os dois primeiros termos da expansão de Taylor elimina apenas os termos linear e quadrático localmente; a terceira derivada, a passagem do tempo e o vega permanecem. Suponha que a carteira e a opção de hedge tenham o mesmo delta e o mesmo gama, mas vencimentos diferentes, de modo que seus vegas difiram; uma alta de um ponto percentual na volatilidade implícita altera as duas pernas em valores monetários diferentes, ainda que delta e gama estejam casados, produzindo perda ou ganho apesar do hedge de delta-gama. O exemplo respeita a álgebra linear do hedge e isola o risco de volatilidade ignorado, e não um erro aritmético.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to forget to recompute delta after adding the gamma-hedging option, or to treat option Greek quotes per share as per contract when the contract covers one hundred shares. Another error is to attempt gamma hedging with the underlying alone, which has gamma zero, or to assume continuous rebalancing is free; transaction costs and bid-ask spreads make frequent rebalancing expensive. Finally, a delta-gamma hedge does not neutralize vega or theta, so a volatility shock can still cause large mark-to-market changes.
+Um erro comum é esquecer de recalcular o delta após acrescentar a opção de hedge de gama, ou tratar cotações de gregas de opções por ação como por contrato quando o contrato cobre cem ações. Outro erro é tentar fazer hedge de gama apenas com o ativo-objeto, que tem gama zero, ou supor que o rebalanceamento contínuo é gratuito; custos de transação e spreads entre compra e venda tornam o rebalanceamento frequente caro. Por fim, um hedge de delta-gama não neutraliza o vega nem o theta, de modo que um choque de volatilidade ainda pode causar grandes variações a mercado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on delta and gamma, the remaining Greeks vega, theta and rho, and the Black-Scholes PDE. It leads to options market-making risk management, gamma scalping, static option portfolio replication and the practical limitations of discrete hedging under transaction costs and jumps.
+Esta aula se baseia em delta e gama, nas demais gregas vega, theta e rho, e na EDP de Black-Scholes. Ela conduz à gestão de risco na formação de mercado de opções, ao gamma scalping, à replicação estática de carteiras de opções e às limitações práticas do hedge discreto sob custos de transação e saltos.

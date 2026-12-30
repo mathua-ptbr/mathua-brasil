@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sign and direction",
-    "section": "Sign and direction",
+    "label": "Sinal e direção",
+    "section": "Sinal e direção",
     "subgoals": [
-      "Distinguish velocity from speed",
-      "Find a turning point",
-      "Interpret the sign"
+      "Distinguir velocidade de rapidez",
+      "Encontrar um ponto de inversão",
+      "Interpretar o sinal"
     ]
   },
   {
-    "label": "Splitting the integral",
-    "section": "Splitting the integral",
+    "label": "Dividindo a integral",
+    "section": "Dividindo a integral",
     "subgoals": [
-      "Split at the zero",
-      "Integrate each piece",
-      "Compare distance with displacement"
+      "Dividir no zero",
+      "Integrar cada parte",
+      "Comparar distância com deslocamento"
     ]
   },
   {
-    "label": "Computing the total",
-    "section": "Computing the total",
+    "label": "Calculando o total",
+    "section": "Calculando o total",
     "subgoals": [
-      "Compute each area",
-      "Add the pieces",
-      "Check the sign of the result"
+      "Calcular cada área",
+      "Somar as partes",
+      "Verificar o sinal do resultado"
     ]
   }
 ]

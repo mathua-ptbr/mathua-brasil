@@ -1,27 +1,27 @@
-# Properties of definite integrals
+# Propriedades das integrais definidas
 
-This lesson develops properties of definite integrals through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve propriedades das integrais definidas por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## Linearity of the integral
+## Linearidade da integral
 
-The definite integral is linear in the integrand and in constant multipliers. If the integral of f is known, then the integral of c f is c times that value. If two integrals over the same interval are known, their sum is the integral of the sum.
+A integral definida é linear no integrando e em multiplicadores constantes. Se a integral de f é conhecida, então a integral de c f é c vezes esse valor. Se duas integrais sobre o mesmo intervalo são conhecidas, sua soma é a integral da soma.
 
-Write the rule as an equation and name each symbol. The limits of integration must stay the same when the rule is applied. Changing an interval changes the value and is a separate rule.
+Escreva a regra como uma equação e nomeie cada símbolo. Os limites de integração devem permanecer os mesmos quando a regra é aplicada. Alterar um intervalo muda o valor e é uma regra separada.
 
-A common error is to apply linearity to a product. The integral of a product is not the product of the integrals. Linearity covers sums and constant multiples only.
+Um erro comum é aplicar a linearidade a um produto. A integral de um produto não é o produto das integrais. A linearidade cobre apenas somas e múltiplos constantes.
 
-## Splitting an interval
+## Dividindo um intervalo
 
-The interval additivity rule splits a definite integral at an interior point. The integral from a to c equals the integral from a to b plus the integral from b to c, provided all three integrals exist.
+A regra da aditividade do intervalo divide uma integral definida em um ponto interior. A integral de a até c é igual à integral de a até b mais a integral de b até c, desde que as três integrais existam.
 
-The rule works in either direction because reversing the limits changes the sign. A missing piece can therefore be recovered by subtraction when the whole and one part are known.
+A regra funciona em qualquer direção porque inverter os limites muda o sinal. Uma parte faltante pode, portanto, ser recuperada por subtração quando o todo e uma parte são conhecidos.
 
-Draw the interval and mark the split point before substituting numbers. Keeping the pieces in order prevents a sign error, which is the most common mistake in this topic.
+Desenhe o intervalo e marque o ponto de divisão antes de substituir números. Manter as partes em ordem evita um erro de sinal, que é o erro mais comum neste tópico.
 
-## Symmetry shortcuts
+## Atalhos de simetria
 
-An even function satisfies f of negative x equals f of x. Its graph is a mirror image across the vertical axis. Integrating an even function over a symmetric interval doubles the integral over the right half.
+Uma função par satisfaz f de menos x igual a f de x. Seu gráfico é uma imagem espelhada em relação ao eixo vertical. Integrar uma função par sobre um intervalo simétrico dobra a integral sobre a metade direita.
 
-An odd function satisfies f of negative x equals negative f of x. Its graph has half-turn symmetry about the origin. Integrating an odd function over a symmetric interval gives zero whenever the integral exists.
+Uma função ímpar satisfaz f de menos x igual a menos f de x. Seu gráfico tem simetria de meia-volta em relação à origem. Integrar uma função ímpar sobre um intervalo simétrico resulta em zero sempre que a integral existe.
 
-Identify the symmetry before computing an antiderivative. A shortcut saves work and also confirms that a long calculation has the correct sign.
+Identifique a simetria antes de calcular uma primitiva. Um atalho economiza trabalho e também confirma que um cálculo longo tem o sinal correto.

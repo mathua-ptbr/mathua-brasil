@@ -1,29 +1,29 @@
 [
   {
-    "label": "Smoothing",
-    "section": "Smoothing",
+    "label": "Suavização",
+    "section": "Suavização",
     "subgoals": [
-      "Damp the high frequencies",
-      "Leave a smooth residual",
-      "Choose a smoother"
+      "Amortecer as altas frequências",
+      "Deixar um resíduo suave",
+      "Escolher um suavizador"
     ]
   },
   {
-    "label": "The cycle",
-    "section": "The cycle",
+    "label": "O ciclo",
+    "section": "O ciclo",
     "subgoals": [
-      "Restrict the residual",
-      "Solve coarsely",
-      "Prolongate the correction"
+      "Restringir o resíduo",
+      "Resolver grosseiramente",
+      "Prolongar a correção"
     ]
   },
   {
-    "label": "Complexity",
-    "section": "Complexity",
+    "label": "Complexidade",
+    "section": "Complexidade",
     "subgoals": [
-      "Count the levels",
-      "Count the work per cycle",
-      "Compare with a direct solve"
+      "Contar os níveis",
+      "Contar o trabalho por ciclo",
+      "Comparar com uma resolução direta"
     ]
   }
 ]

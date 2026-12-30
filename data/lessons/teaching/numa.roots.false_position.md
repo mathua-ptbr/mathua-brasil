@@ -1,15 +1,15 @@
-# The Method of False Position
+# O Método da Falsa Posição
 
-**False position:** like the secant method, but the new point is chosen to keep the root bracketed, so convergence is guaranteed and often faster than bisection.
+**Falsa posição:** como o método da secante, mas o novo ponto é escolhido de modo a manter a raiz entre extremos, de modo que a convergência é garantida e frequentemente mais rápida que a bissecção.
 
-## Interpolating inside a bracket
+## Interpolação dentro de um intervalo
 
-False position starts with two points whose function values have opposite signs. It takes the intercept of the line joining them as a trial point, then keeps the half of the bracket that still contains the sign change. The interpolation uses the sizes of the function values, unlike bisection, which ignores them.
+A falsa posição começa com dois pontos cujos valores da função têm sinais opostos. Toma-se a interseção da reta que os une como ponto de teste e, em seguida, mantém-se a metade do intervalo que ainda contém a mudança de sinal. A interpolação usa os tamanhos dos valores da função, ao contrário da bissecção, que os ignora.
 
-## Worked: why it can be slow
+## Resolvido: por que pode ser lento
 
-If the function is very curved, the interpolated point can land very close to one endpoint, so that endpoint barely moves for many iterations while the other creeps toward the root. The bracket stays valid, but one side may take a long time to close. The method is therefore dependable but can stall when the curve is far from a line.
+Se a função for muito curva, o ponto interpolado pode ficar muito próximo de um dos extremos, de modo que esse extremo quase não se move por muitas iterações enquanto o outro se aproxima lentamente da raiz. O intervalo permanece válido, mas um dos lados pode demorar muito para fechar. O método, portanto, é confiável, mas pode estagnar quando a curva está longe de uma reta.
 
-## Compared with its cousins
+## Comparado com seus primos
 
-Bisection converges linearly but ignores the function values; false position uses them and usually beats it. The secant method uses them too but drops the bracket, gaining speed and losing the guarantee. Newton is faster still but needs the derivative. Each method trades a guarantee for speed, and false position sits in the middle.
+A bissecção converge linearmente, mas ignora os valores da função; a falsa posição os utiliza e geralmente a supera. O método da secante também os utiliza, mas abandona o intervalo, ganhando velocidade e perdendo a garantia. Newton é ainda mais rápido, mas precisa da derivada. Cada método troca uma garantia por velocidade, e a falsa posição fica no meio.

@@ -1,21 +1,21 @@
-# Elliptic curve cryptography
+# Criptografia de curva elíptica
 
-Elliptic curve cryptography replaces modular multiplication with addition on a curve. The group law is geometric, and the discrete logarithm problem becomes harder for the same key size.
+A criptografia de curva elíptica substitui a multiplicação modular pela adição em uma curva. A lei de grupo é geométrica, e o problema do logaritmo discreto torna-se mais difícil para o mesmo tamanho de chave.
 
-## The curve equation
+## A equação da curva
 
-A short Weierstrass curve has the form y squared equals x cubed plus a x plus b. Points satisfy the equation modulo a prime, together with a point at infinity.
+Uma curva de Weierstrass curta tem a forma y ao quadrado igual a x ao cubo mais a x mais b. Os pontos satisfazem a equação módulo um primo, juntamente com um ponto no infinito.
 
-## The group law
+## A lei de grupo
 
-Two points add by drawing a line, finding the third intersection and reflecting. The slope is a rational function of the coordinates, computed modulo the prime.
+Dois pontos somam-se traçando uma reta, encontrando a terceira interseção e refletindo. O coeficiente angular é uma função racional das coordenadas, calculada módulo o primo.
 
-## Key size
+## Tamanho da chave
 
-The number of points is close to the prime by Hasse's bound. That bound is why a much smaller elliptic curve matches the security of a large multiplicative group.
+O número de pontos é próximo do primo pela cota de Hasse. Essa cota é a razão pela qual uma curva elíptica muito menor iguala a segurança de um grupo multiplicativo grande.
 
-To check your understanding, evaluate the right side, compute the slope numerator and state Hasse's bound.
+Para verificar sua compreensão, calcule o lado direito, determine o numerador do coeficiente angular e enuncie a cota de Hasse.
 
-Elliptic curve cryptography is the same discrete logarithm idea on a richer group, and the group law is where the arithmetic lives.
+A criptografia de curva elíptica é a mesma ideia do logaritmo discreto em um grupo mais rico, e a lei de grupo é onde a aritmética reside.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

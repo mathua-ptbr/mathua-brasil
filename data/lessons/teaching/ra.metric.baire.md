@@ -1,15 +1,15 @@
-# Baire's Category Theorem
+# Teorema da Categoria de Baire
 
-**Baire category theorem:** a complete metric space cannot be written as a countable union of nowhere dense sets, so it is of the second category in itself.
+**Teorema da categoria de Baire:** um espaço métrico completo não pode ser escrito como uma união enumerável de conjuntos densos em lugar nenhum, logo é de segunda categoria em si mesmo.
 
-## Nowhere dense and meagre
+## Conjuntos densos em lugar nenhum e magros
 
-A set is nowhere dense when the closure of its interior is empty, so it is small in the sense that it cannot fill up any ball. A set is meagre, or of the first category, when it is a countable union of nowhere dense sets. The Baire category theorem says that a complete metric space is not meagre in itself: it cannot be covered by countably many nowhere dense sets. The theorem is an existence statement in disguise, because if a space cannot be meagre, then any countable union of closed sets with empty interior must fail to be the whole space.
+Um conjunto é denso em lugar nenhum quando o fecho do seu interior é vazio, de modo que ele é pequeno no sentido de que não pode preencher nenhuma bola. Um conjunto é magro, ou de primeira categoria, quando é uma união enumerável de conjuntos densos em lugar nenhum. O teorema da categoria de Baire diz que um espaço métrico completo não é magro em si mesmo: ele não pode ser coberto por uma quantidade enumerável de conjuntos densos em lugar nenhum. O teorema é uma afirmação de existência disfarçada, pois se um espaço não pode ser magro, então qualquer união enumerável de conjuntos fechados com interior vazio não pode ser o espaço todo.
 
-## The nested-ball proof
+## A demonstração por bolas encaixadas
 
-The proof assumes a countable cover by nowhere dense sets and builds nested closed balls, each chosen to avoid the previous set entirely and with radius halved. The balls are nested with radii shrinking to zero, so in a complete space their intersection is a single point by the nested ball property. That point lies in no set of the cover, contradicting the assumption that the cover is everything. The trick is to use completeness exactly where shrinking closed balls guarantee a common point.
+A demonstração supõe uma cobertura enumerável por conjuntos densos em lugar nenhum e constrói bolas fechadas encaixadas, cada uma escolhida para evitar inteiramente o conjunto anterior e com raio reduzido à metade. As bolas são encaixadas com raios tendendo a zero, de modo que, em um espaço completo, sua interseção é um único ponto pela propriedade das bolas encaixadas. Esse ponto não pertence a nenhum conjunto da cobertura, contradizendo a hipótese de que a cobertura é tudo. O truque é usar a completude exatamente onde bolas fechadas encolhendo garantem um ponto comum.
 
-## Consequences
+## Consequências
 
-The theorem shows that the reals cannot be a countable union of nowhere dense sets, and it proves the existence of functions that are continuous nowhere, since the functions continuous at some point form a meagre set while the whole space of functions is complete. It is also the standard tool for proving that the pointwise limit of continuous functions has a point of continuity, and for showing that various sets defined by generic behaviour are dense. Each use converts the impossibility of a meagre cover into a positive existence result.
+O teorema mostra que os reais não podem ser uma união enumerável de conjuntos densos em lugar nenhum, e prova a existência de funções que não são contínuas em nenhum ponto, já que as funções contínuas em algum ponto formam um conjunto magro, enquanto o espaço todo das funções é completo. Ele também é a ferramenta padrão para provar que o limite pontual de funções contínuas tem um ponto de continuidade, e para mostrar que diversos conjuntos definidos por comportamento genérico são densos. Cada uso converte a impossibilidade de uma cobertura magra em um resultado positivo de existência.

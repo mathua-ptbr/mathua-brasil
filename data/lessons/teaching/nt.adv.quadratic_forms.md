@@ -1,13 +1,13 @@
-# Binary Quadratic Forms
+# Formas Quadráticas Binárias
 
-## The Discriminant
+## O Discriminante
 
-A binary quadratic form is an expression a x squared plus b x y plus c y squared with integer coefficients. Its discriminant is b squared minus four a c. The discriminant is unchanged by a change of variables with determinant one, so it classifies forms into equivalence classes.
+Uma forma quadrática binária é uma expressão a x ao quadrado mais b x y mais c y ao quadrado com coeficientes inteiros. Seu discriminante é b ao quadrado menos quatro a c. O discriminante não se altera por uma mudança de variáveis com determinante um, de modo que classifica as formas em classes de equivalência.
 
-## Definite and Indefinite Forms
+## Formas Definidas e Indefinidas
 
-The sign of the discriminant and the sign of the leading coefficient determine the shape of the form. A negative discriminant with positive leading coefficient gives a positive definite form, whose values are always nonnegative and vanish only at the origin. A positive discriminant gives an indefinite form, whose values take both signs.
+O sinal do discriminante e o sinal do coeficiente principal determinam a forma da expressão. Um discriminante negativo com coeficiente principal positivo dá uma forma definida positiva, cujos valores são sempre não negativos e se anulam apenas na origem. Um discriminante positivo dá uma forma indefinida, cujos valores assumem ambos os sinais.
 
-## Evaluating a Form
+## Calcular o Valor de uma Forma
 
-Evaluating a form at an integer pair is the concrete operation behind representation problems. Asking whether an integer is represented by a form is asking whether a certain quadratic equation has integer solutions. The discriminant controls which primes can appear, which is the bridge from forms to quadratic reciprocity.
+Calcular o valor de uma forma em um par de inteiros é a operação concreta por trás dos problemas de representação. Perguntar se um inteiro é representado por uma forma é perguntar se uma certa equação do 2º grau tem soluções inteiras. O discriminante controla quais primos podem aparecer, o que é a ponte das formas para a reciprocidade quadrática.

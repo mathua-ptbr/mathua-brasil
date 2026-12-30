@@ -1,21 +1,21 @@
-# Burnside's orbit formula
+# Fórmula da órbita de Burnside
 
-Burnside's lemma counts orbits as the average number of fixed points over the group.
+O lema de Burnside conta órbitas como a média do número de pontos fixos sobre o grupo.
 
-## Formula
+## Fórmula
 
-The number of orbits is \(\frac{1}{|G|}\sum_{g\in G}|X^g|\).
+O número de órbitas é \(\frac{1}{|G|}\sum_{g\in G}|X^g|\).
 
-## Identity
+## Identidade
 
-The identity fixes every point, so its fixed-point count is the size of the set.
+A identidade fixa todos os pontos, então sua contagem de pontos fixos é o tamanho do conjunto.
 
-## Rotations
+## Rotações
 
-A cyclic rotation group acts transitively on a regular polygon's vertices, so the orbit count is one.
+Um grupo cíclico de rotações age transitivamente sobre os vértices de um polígono regular, então a contagem de órbitas é um.
 
-To check your understanding, sum fixed points, count the set and check transitivity.
+Para verificar seu entendimento, some os pontos fixos, conte o conjunto e verifique a transitividade.
 
-Averaging fixed points replaces an orbit count with a group sum.
+Fazer a média dos pontos fixos substitui uma contagem de órbitas por uma soma sobre o grupo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

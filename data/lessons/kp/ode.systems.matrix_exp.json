@@ -1,29 +1,29 @@
 [
   {
-    "label": "The series definition",
-    "section": "The series definition",
+    "label": "A definição por série",
+    "section": "A definição por série",
     "subgoals": [
-      "Sum (At)^n/n!",
-      "Exponentiate diagonal entries",
-      "Terminate early for nilpotent matrices"
+      "Somar (At)^n/n!",
+      "Exponenciar as entradas da diagonal",
+      "Encerrar cedo para matrizes nilpotentes"
     ]
   },
   {
-    "label": "Worked: diagonal and nilpotent matrices",
-    "section": "Worked: diagonal and nilpotent matrices",
+    "label": "Resolvido: matrizes diagonal e nilpotente",
+    "section": "Resolvido: matrizes diagonal e nilpotente",
     "subgoals": [
-      "Compute diag(e^2, e^3)",
-      "Compute I + A when A^2 = 0",
-      "Check the initial condition"
+      "Calcular diag(e^2, e^3)",
+      "Calcular I + A quando A^2 = 0",
+      "Verificar a condição inicial"
     ]
   },
   {
-    "label": "Solving x' = Ax",
-    "section": "Solving x' = Ax",
+    "label": "Resolvendo x' = Ax",
+    "section": "Resolvendo x' = Ax",
     "subgoals": [
-      "Differentiate the series",
-      "Use x(0) = I",
-      "Diagonalize when possible"
+      "Derivar a série",
+      "Usar x(0) = I",
+      "Diagonalizar quando possível"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Groebner bases
+# Bases de Groebner
 
-A Groebner basis turns ideal membership into a division algorithm. Its leading terms generate the initial ideal, whose standard monomials give a basis of the quotient.
+Uma base de Groebner transforma o problema de pertinência a um ideal em um algoritmo de divisão. Seus termos líderes geram o ideal inicial, cujos monômios padrão fornecem uma base do quociente.
 
-## Leading terms
+## Termos líderes
 
-A monomial order chooses a leading term for every polynomial, and the initial ideal collects those leading terms.
+Uma ordem monomial escolhe um termo líder para cada polinômio, e o ideal inicial reúne esses termos líderes.
 
-## Standard monomials
+## Monômios padrão
 
-The monomials outside the initial ideal form a basis of the quotient ring.
+Os monômios fora do ideal inicial formam uma base do anel quociente.
 
-## Monomial ideals
+## Ideais monomiais
 
-For the ideal \((x^a,y^b)\), the quotient has exactly \(ab\) standard monomials.
+Para o ideal \((x^a,y^b)\), o quociente tem exatamente \(ab\) monômios padrão.
 
-To check your understanding, choose an order, list the monomials and multiply the exponents.
+Para verificar seu entendimento, escolha uma ordem, liste os monômios e multiplique os expoentes.
 
-The initial ideal carries the size and structure of the quotient.
+O ideal inicial carrega o tamanho e a estrutura do quociente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,21 +1,21 @@
-# Learning-rate decay
+# Decaimento da taxa de aprendizado
 
-A constant step settles at a noise floor. Decaying the step over time lowers that floor at the cost of slower progress later in training.
+Um passo constante se estabiliza em um piso de ruído. Decair o passo ao longo do tempo abaixa esse piso ao custo de um progresso mais lento no final do treinamento.
 
-## Step decay
+## Decaimento por etapas
 
-The rate is multiplied by a factor at fixed milestones. It is simple to schedule and easy to reason about, but the drops are abrupt and the milestones are chosen in advance.
+A taxa é multiplicada por um fator em marcos fixos. É simples de agendar e fácil de raciocinar, mas as quedas são abruptas e os marcos são escolhidos com antecedência.
 
-## Polynomial decay
+## Decaimento polinomial
 
-The rate follows a power law in the step count, often with an exponent between one half and one. It gives a smooth curve and matches the rates used in convergence proofs.
+A taxa segue uma lei de potência no número de passos, muitas vezes com expoente entre um meio e um. Fornece uma curva suave e corresponde às taxas usadas em provas de convergência.
 
-## Exponential decay
+## Decaimento exponencial
 
-The rate falls by a constant factor each epoch. It reaches a target accuracy quickly and then stalls, which is why it is often paired with a floor or a warm restart.
+A taxa cai por um fator constante a cada época. Atinge rapidamente uma precisão desejada e então estagna, razão pela qual costuma ser combinada com um piso ou um reinício com aquecimento.
 
-To check your understanding, pick milestones, choose an exponent and decay each epoch.
+Para verificar seu entendimento, escolha marcos, escolha um expoente e decaia a cada época.
 
-The schedule encodes a belief about how the noise and the curvature change as the iterate approaches the solution, and the proof and the practice should agree on that belief.
+O agendamento codifica uma crença sobre como o ruído e a curvatura mudam à medida que a iterada se aproxima da solução, e a prova e a prática devem concordar sobre essa crença.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de práticas, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

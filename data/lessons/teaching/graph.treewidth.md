@@ -1,15 +1,15 @@
-# Treewidth
+# Largura de árvore
 
-**Treewidth:** The treewidth of a graph $G$ is the smallest width of a tree decomposition of $G$, where the width is one less than the largest bag. It measures how close $G$ is to a tree.
+**Largura de árvore:** A largura de árvore de um grafo $G$ é a menor largura de uma decomposição em árvore de $G$, em que a largura é uma unidade a menos que o maior saco. Ela mede o quão próximo $G$ está de ser uma árvore.
 
-## Tree decompositions
+## Decomposições em árvore
 
-A tree decomposition is a tree whose nodes are bags, each a set of vertices of $G$. Every vertex of $G$ lies in a connected subtree of bags, and every edge of $G$ lies in some bag. The width is the size of the largest bag minus one, and the treewidth is the smallest width over all decompositions. A tree has a decomposition whose bags are its edges, of width one, and every graph with at least one edge has treewidth at least one.
+Uma decomposição em árvore é uma árvore cujos nós são sacos, cada um um conjunto de vértices de $G$. Todo vértice de $G$ está contido em uma subárvore conexa de sacos, e toda aresta de $G$ está contida em algum saco. A largura é o tamanho do maior saco menos um, e a largura de árvore é a menor largura entre todas as decomposições. Uma árvore tem uma decomposição cujos sacos são suas arestas, de largura um, e todo grafo com pelo menos uma aresta tem largura de árvore pelo menos um.
 
-## Worked: the cycle C_6
+## Resolvido: o ciclo C_6
 
-Take the six edges of $C_6$ as the six bags and join consecutive bags in a path. Each bag holds two adjacent vertices, so the largest bag has size two and the width is one. This is a valid decomposition, but the width is not yet optimal: no decomposition of a cycle has width one, because a graph of treewidth one is a forest and $C_6$ is not a forest. So the treewidth of $C_6$ is two. In general $C_n$ has treewidth two for $n \ge 3$.
+Tome as seis arestas de $C_6$ como os seis sacos e una sacos consecutivos em um caminho. Cada saco contém dois vértices adjacentes, então o maior saco tem tamanho dois e a largura é um. Esta é uma decomposição válida, mas a largura ainda não é ótima: nenhuma decomposição de um ciclo tem largura um, porque um grafo de largura de árvore um é uma floresta e $C_6$ não é uma floresta. Portanto, a largura de árvore de $C_6$ é dois. Em geral, $C_n$ tem largura de árvore dois para $n \ge 3$.
 
-## Bounded treewidth and algorithms
+## Largura de árvore limitada e algoritmos
 
-Many problems that are hard on an arbitrary graph become easy on a graph of bounded treewidth by dynamic programming over the decomposition: graph coloring, independent set and Hamiltonian path are all decidable in time linear in $n$ for fixed width. Complete graphs are the other extreme, since $K_n$ needs one bag holding all $n$ vertices and has treewidth $n - 1$. An $r$-by-$c$ grid has treewidth $\min(r,c)$, so large grids have large treewidth even though every vertex has degree at most four.
+Muitos problemas que são difíceis em um grafo arbitrário tornam-se fáceis em um grafo de largura de árvore limitada por meio de programação dinâmica sobre a decomposição: coloração de grafos, conjunto independente e caminho hamiltoniano são todos decidíveis em tempo linear em $n$ para largura fixa. Os grafos completos são o outro extremo, pois $K_n$ precisa de um saco contendo todos os $n$ vértices e tem largura de árvore $n - 1$. Uma grade $r$ por $c$ tem largura de árvore $\min(r,c)$, então grades grandes têm largura de árvore grande mesmo que todo vértice tenha grau no máximo quatro.

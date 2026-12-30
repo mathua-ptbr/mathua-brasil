@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding and scaling",
-    "section": "Adding and scaling",
+    "label": "Adição e multiplicação por escalar",
+    "section": "Adição e multiplicação por escalar",
     "subgoals": [
-      "Add term by term",
-      "Scale every term",
-      "Sum the two limits"
+      "Somar termo a termo",
+      "Multiplicar cada termo por um escalar",
+      "Somar os dois limites"
     ]
   },
   {
-    "label": "Grouping",
-    "section": "Grouping",
+    "label": "Agrupamento",
+    "section": "Agrupamento",
     "subgoals": [
-      "Group terms to form a subsequence",
-      "Keep the same limit",
-      "Do not ungroup without absolute convergence"
+      "Agrupar termos para formar uma subsequência",
+      "Manter o mesmo limite",
+      "Não desagrupar sem convergência absoluta"
     ]
   },
   {
-    "label": "Products and rearrangement",
-    "section": "Products and rearrangement",
+    "label": "Produtos e rearranjo",
+    "section": "Produtos e rearranjo",
     "subgoals": [
-      "Rearrange freely only when absolute",
-      "Multiply with the Cauchy product",
-      "Guard against conditional rearrangement"
+      "Rearranjar livremente apenas quando for absolutamente convergente",
+      "Multiplicar com o produto de Cauchy",
+      "Cuidar do rearranjo em séries condicionalmente convergentes"
     ]
   }
 ]

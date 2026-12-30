@@ -1,25 +1,25 @@
-# The Conjugate Gradient Method
+# O Método do Gradiente Conjugado
 
-## Quadratic Forms
+## Formas Quadráticas
 
-A symmetric positive definite system is equivalent to minimizing a quadratic function. The gradient of that function is the residual of the linear system.
+Um sistema simétrico positivo definido é equivalente a minimizar uma função quadrática. O gradiente dessa função é o resíduo do sistema linear.
 
-The level sets of the quadratic are ellipses whose axes are the eigenvectors of the matrix. The condition number measures how stretched those ellipses are.
+As curvas de nível da quadrática são elipses cujos eixos são os autovetores da matriz. O número de condição mede o quanto essas elipses estão alongadas.
 
-Conjugate gradient chooses search directions that are orthogonal with respect to the matrix. That condition prevents the method from undoing work done in earlier directions.
+O gradiente conjugado escolhe direções de busca que são ortogonais em relação à matriz. Essa condição impede que o método desfaça o trabalho realizado nas direções anteriores.
 
-## Conjugate Directions
+## Direções Conjugadas
 
-Two directions are conjugate when their inner product through the matrix is zero. A set of conjugate directions can be followed one at a time without revisiting earlier components of the solution.
+Duas direções são conjugadas quando seu produto interno através da matriz é zero. Um conjunto de direções conjugadas pode ser percorrido uma a uma sem revisitar componentes anteriores da solução.
 
-The method builds these directions from residuals. Each new direction is a combination of the current residual and the previous direction, which keeps storage to a few vectors.
+O método constrói essas direções a partir dos resíduos. Cada nova direção é uma combinação do resíduo atual com a direção anterior, o que mantém o armazenamento em poucos vetores.
 
-In exact arithmetic the method reaches the solution in at most n steps for an n by n matrix. Rounding errors usually require a few extra iterations.
+Em aritmética exata, o método atinge a solução em no máximo n passos para uma matriz n por n. Erros de arredondamento geralmente exigem algumas iterações extras.
 
-## The Algorithm
+## O Algoritmo
 
-Each iteration computes a step length, updates the solution and residual, and then computes a new direction. The cost is one matrix-vector product plus a few vector operations.
+Cada iteração calcula um comprimento de passo, atualiza a solução e o resíduo e, em seguida, calcula uma nova direção. O custo é um produto matriz-vetor mais algumas operações vetoriais.
 
-The residual norm decreases monotonically, which gives a practical stopping test. A preconditioner can be applied to improve the distribution of eigenvalues and reduce the iteration count.
+A norma do resíduo decresce monotonicamente, o que fornece um teste de parada prático. Um pré-condicionador pode ser aplicado para melhorar a distribuição dos autovalores e reduzir o número de iterações.
 
-Conjugate gradient is the method of choice for large sparse symmetric positive definite systems. It never forms a factorization, so memory use stays linear in the number of nonzeros.
+O gradiente conjugado é o método de escolha para sistemas simétricos positivos definidos grandes e esparsos. Ele nunca forma uma fatoração, de modo que o uso de memória permanece linear no número de entradas não nulas.

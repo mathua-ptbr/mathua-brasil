@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Colour properly",
-      "Check each pair of classes",
-      "Call the colouring complete"
+      "Colorir de forma própria",
+      "Verificar cada par de classes",
+      "Chamar a coloração de completa"
     ]
   },
   {
-    "label": "Edge requirement",
-    "section": "Edge requirement",
+    "label": "Requisito de arestas",
+    "section": "Exigência de arestas",
     "subgoals": [
-      "Count the class pairs",
-      "Demand one edge per pair",
-      "Bound the colours by the edges"
+      "Contar os pares de classes",
+      "Exigir uma aresta por par",
+      "Limitar as cores pelas arestas"
     ]
   },
   {
-    "label": "Refinement",
-    "section": "Refinement",
+    "label": "Refinamento",
+    "section": "Refinamento",
     "subgoals": [
-      "Split a disconnected pair",
-      "Keep the colouring proper",
-      "Reach completeness"
+      "Separar um par desconexo",
+      "Manter a coloração própria",
+      "Alcançar a completude"
     ]
   }
 ]

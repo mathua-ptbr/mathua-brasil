@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inner product",
-    "section": "Inner product",
+    "label": "Produto interno",
+    "section": "Produto interno",
     "subgoals": [
-      "Write the governing relation for hilbert spaces",
-      "Substitute the given values in the inner product step",
-      "Simplify and state the inner product result"
+      "Escrever a relação que rege os espaços de Hilbert",
+      "Substituir os valores dados na etapa do produto interno",
+      "Simplificar e indicar o resultado do produto interno"
     ]
   },
   {
-    "label": "Orthogonality",
-    "section": "Orthogonality",
+    "label": "Ortogonalidade",
+    "section": "Ortogonalidade",
     "subgoals": [
-      "Write the governing relation for hilbert spaces",
-      "Substitute the given values in the orthogonality step",
-      "Simplify and state the orthogonality result"
+      "Escrever a relação que rege os espaços de Hilbert",
+      "Substituir os valores dados na etapa da ortogonalidade",
+      "Simplificar e indicar o resultado da ortogonalidade"
     ]
   },
   {
-    "label": "Finite Parseval",
-    "section": "Finite Parseval",
+    "label": "Parseval finita",
+    "section": "Parseval finita",
     "subgoals": [
-      "Write the governing relation for hilbert spaces",
-      "Substitute the given values in the finite parseval step",
-      "Simplify and state the finite parseval result"
+      "Escrever a relação que rege os espaços de Hilbert",
+      "Substituir os valores dados na etapa da Parseval finita",
+      "Simplificar e indicar o resultado da Parseval finita"
     ]
   }
 ]

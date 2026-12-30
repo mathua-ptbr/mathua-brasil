@@ -1,29 +1,29 @@
 [
   {
-    "label": "First-order shift",
-    "section": "First-order shift",
+    "label": "Deslocamento de primeira ordem",
+    "section": "Deslocamento de primeira ordem",
     "subgoals": [
-      "Perturb the matrix",
-      "Use both eigenvectors",
-      "Compute the first-order shift"
+      "Perturbar a matriz",
+      "Usar ambos os autovetores",
+      "Calcular o deslocamento de primeira ordem"
     ]
   },
   {
-    "label": "The amplification factor",
-    "section": "The amplification factor",
+    "label": "O fator de amplificação",
+    "section": "O fator de amplificação",
     "subgoals": [
-      "Form the reciprocal overlap",
-      "Check the normal case",
-      "Recognise a defective limit"
+      "Formar o recíproco da sobreposição",
+      "Verificar o caso normal",
+      "Reconhecer um limite defectivo"
     ]
   },
   {
-    "label": "Practical reading",
-    "section": "Practical reading",
+    "label": "Leitura prática",
+    "section": "Leitura prática",
     "subgoals": [
-      "Resolve a cluster",
-      "Prefer invariant subspaces",
-      "Interpret the perturbation"
+      "Resolver um agrupamento",
+      "Preferir subespaços invariantes",
+      "Interpretar a perturbação"
     ]
   }
 ]

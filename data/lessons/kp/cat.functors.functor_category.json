@@ -1,29 +1,29 @@
 [
   {
-    "label": "Objects of a functor category",
-    "section": "Objects of a functor category",
+    "label": "Objetos de uma categoria de funtores",
+    "section": "Objetos de uma categoria de funtores",
     "subgoals": [
-      "State the definition and hypotheses in objects of a functor category",
-      "Compute the finite count or construction in objects of a functor category",
-      "Test a boundary case or counterexample for objects of a functor category"
+      "Enunciar a definição e as hipóteses em objetos de uma categoria de funtores",
+      "Calcular a contagem finita ou a construção em objetos de uma categoria de funtores",
+      "Testar um caso limite ou contraexemplo para objetos de uma categoria de funtores"
     ]
   },
   {
-    "label": "Natural transformations as morphisms",
-    "section": "Natural transformations as morphisms",
+    "label": "Transformações naturais como morfismos",
+    "section": "Transformações naturais como morfismos",
     "subgoals": [
-      "State the definition and hypotheses in natural transformations as morphisms",
-      "Compute the finite count or construction in natural transformations as morphisms",
-      "Test a boundary case or counterexample for natural transformations as morphisms"
+      "Enunciar a definição e as hipóteses em transformações naturais como morfismos",
+      "Calcular a contagem finita ou a construção em transformações naturais como morfismos",
+      "Testar um caso limite ou contraexemplo para transformações naturais como morfismos"
     ]
   },
   {
-    "label": "Isomorphisms in a functor category",
-    "section": "Isomorphisms in a functor category",
+    "label": "Isomorfismos em uma categoria de funtores",
+    "section": "Isomorfismos em uma categoria de funtores",
     "subgoals": [
-      "State the definition and hypotheses in isomorphisms in a functor category",
-      "Compute the finite count or construction in isomorphisms in a functor category",
-      "Test a boundary case or counterexample for isomorphisms in a functor category"
+      "Enunciar a definição e as hipóteses em isomorfismos em uma categoria de funtores",
+      "Calcular a contagem finita ou a construção em isomorfismos em uma categoria de funtores",
+      "Testar um caso limite ou contraexemplo para isomorfismos em uma categoria de funtores"
     ]
   }
 ]

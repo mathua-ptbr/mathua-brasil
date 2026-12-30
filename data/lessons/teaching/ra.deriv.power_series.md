@@ -1,15 +1,15 @@
-# Power Series
+# Séries de potências
 
-**Power series:** a series of coefficients times powers of a variable; it converges inside a radius and diverges outside, and inside it may be differentiated and integrated term by term.
+**Série de potências:** uma série de coeficientes multiplicados por potências de uma variável; ela converge dentro de um raio e diverge fora dele, e dentro dele pode ser diferenciada e integrada termo a termo.
 
-## Radius of convergence
+## Raio de convergência
 
-A power series is a series of the form the sum of coefficients times powers of the variable. For every such series there is a radius of convergence, a number or the symbol infinity, such that the series converges absolutely strictly inside the interval of that radius about the centre and diverges strictly outside it. The radius is found from the coefficients by the root test or the ratio test, and it is the limit of the reciprocal of the n-th root of the coefficients. At the two endpoints the test is silent and the behaviour must be settled separately.
+Uma série de potências é uma série da forma soma dos coeficientes multiplicados por potências da variável. Para toda série desse tipo existe um raio de convergência, um número ou o símbolo infinito, tal que a série converge absolutamente estritamente dentro do intervalo desse raio em torno do centro e diverge estritamente fora dele. O raio é obtido a partir dos coeficientes pelo teste da raiz ou pelo teste da razão, e é o limite do inverso da raiz n-ésima dos coeficientes. Nos dois extremos o teste é omisso e o comportamento deve ser determinado separadamente.
 
-## Term-by-term operations
+## Operações termo a termo
 
-Inside its radius a power series can be added, multiplied, differentiated and integrated term by term, and the result is another power series with the same radius except possibly at the endpoints. Term-by-term differentiation and integration are justified by the uniform convergence of the series on compact subintervals strictly inside the radius. This is what makes power series the workhorse of analysis: a function given by a series can be manipulated as if it were a polynomial, and each operation produces a new series that represents the new function.
+Dentro de seu raio, uma série de potências pode ser somada, multiplicada, diferenciada e integrada termo a termo, e o resultado é outra série de potências com o mesmo raio, exceto possivelmente nos extremos. A diferenciação e a integração termo a termo são justificadas pela convergência uniforme da série em subintervalos compactos estritamente dentro do raio. É isso que faz das séries de potências a ferramenta central da análise: uma função dada por uma série pode ser manipulada como se fosse um polinômio, e cada operação produz uma nova série que representa a nova função.
 
-## Worked: a geometric radius
+## Resolvido: um raio geométrico
 
-For the series whose general term is a constant to the n times the power, the ratio of successive terms is the constant times the variable, so the ratio test asks for the absolute value of that product to be below one. The series therefore converges when the variable is within the reciprocal of the constant and diverges beyond it, giving a radius equal to one over the constant. For a constant of ten the series converges inside a tenth of the centre, which is the geometric series rescaled.
+Para a série cujo termo geral é uma constante elevada a n vezes a potência, a razão entre termos sucessivos é a constante vezes a variável, de modo que o teste da razão exige que o valor absoluto desse produto seja menor que um. A série, portanto, converge quando a variável está dentro do inverso da constante e diverge além disso, dando um raio igual a um sobre a constante. Para uma constante igual a dez, a série converge dentro de um décimo do centro, o que é a série geométrica reescalada.

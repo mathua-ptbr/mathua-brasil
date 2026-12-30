@@ -1,21 +1,21 @@
-# Residual norms
+# Normas de resíduo
 
-The residual measures how far the current iterate is from satisfying the equation. Its norm gives a computable stopping test, though it bounds the error only through the conditioning.
+O resíduo mede o quão distante a iterada atual está de satisfazer a equação. Sua norma fornece um teste de parada computável, embora limite o erro apenas por meio do condicionamento.
 
-## Definition
+## Definição
 
-For \(F(x)=0\) the residual is \(F(x)\); for \(Ax=b\) it is \(b-Ax\). The Euclidean norm is the square root of the sum of squares.
+Para \(F(x)=0\) o resíduo é \(F(x)\); para \(Ax=b\) é \(b-Ax\). A norma euclidiana é a raiz quadrada da soma dos quadrados.
 
-## Relative test
+## Teste relativo
 
-Dividing by the norm of the right-hand side gives a scale-free measure. A tolerance of \(10^{-8}\) asks for eight significant digits in the residual.
+Dividir pela norma do lado direito fornece uma medida livre de escala. Uma tolerância de \(10^{-8}\) exige oito algarismos significativos no resíduo.
 
-## Relation to error
+## Relação com o erro
 
-The error is bounded by the inverse Jacobian times the residual. An ill-conditioned problem can have a small residual and a large error.
+O erro é limitado pelo inverso do jacobiano vezes o resíduo. Um problema mal condicionado pode ter resíduo pequeno e erro grande.
 
-To check your understanding, form the residual, divide by the right-hand side and relate residual to error.
+Para verificar seu entendimento, forme o resíduo, divida pelo lado direito e relacione o resíduo com o erro.
 
-A small residual is evidence of convergence, not proof of accuracy.
+Um resíduo pequeno é evidência de convergência, não prova de exatidão.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

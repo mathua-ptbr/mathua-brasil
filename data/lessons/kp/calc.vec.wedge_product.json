@@ -1,29 +1,29 @@
 [
   {
-    "label": "The wedge of two one-forms",
-    "section": "The wedge of two one-forms",
+    "label": "O produto wedge de duas 1-formas",
+    "section": "O wedge de duas 1-formas",
     "subgoals": [
-      "Write the governing relation for the wedge product",
-      "Substitute the given values in the the wedge of two one-forms step",
-      "Simplify and state the the wedge of two one-forms result"
+      "Escrever a relação que rege o produto wedge",
+      "Substituir os valores dados na etapa do produto wedge de duas 1-formas",
+      "Simplificar e enunciar o resultado do produto wedge de duas 1-formas"
     ]
   },
   {
-    "label": "Order reversal",
-    "section": "Order reversal",
+    "label": "Inversão de ordem",
+    "section": "Inversão de ordem",
     "subgoals": [
-      "Write the governing relation for the wedge product",
-      "Substitute the given values in the order reversal step",
-      "Simplify and state the order reversal result"
+      "Escrever a relação que rege o produto wedge",
+      "Substituir os valores dados na etapa da inversão de ordem",
+      "Simplificar e enunciar o resultado da inversão de ordem"
     ]
   },
   {
-    "label": "Wedge products in three dimensions",
-    "section": "Wedge products in three dimensions",
+    "label": "Produtos wedge em três dimensões",
+    "section": "Produtos wedge em três dimensões",
     "subgoals": [
-      "Write the governing relation for the wedge product",
-      "Substitute the given values in the wedge products in three dimensions step",
-      "Simplify and state the wedge products in three dimensions result"
+      "Escrever a relação que rege o produto wedge",
+      "Substituir os valores dados na etapa dos produtos wedge em três dimensões",
+      "Simplificar e enunciar o resultado dos produtos wedge em três dimensões"
     ]
   }
 ]

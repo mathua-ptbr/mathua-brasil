@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimensional homogeneity and exponent matching",
-    "section": "Dimensional homogeneity and exponent matching",
+    "label": "Homogeneidade dimensional e igualdade de expoentes",
+    "section": "Homogeneidade dimensional e igualdade de expoentes",
     "subgoals": [
-      "Express derived mechanical quantities in terms of base dimensions M, L and T",
-      "Solve the 3 by 3 exponent system to determine power-law exponents in a physical formula",
-      "Determine the dimensions of unknown constants inside algebraic or transcendental expressions"
+      "Expressar grandezas mecânicas derivadas em termos das dimensões de base M, L e T",
+      "Resolver o sistema 3 por 3 de expoentes para determinar os expoentes de lei de potência em uma fórmula física",
+      "Determinar as dimensões de constantes desconhecidas dentro de expressões algébricas ou transcendentes"
     ]
   },
   {
-    "label": "Power-law scaling ratios",
-    "section": "Power-law scaling ratios",
+    "label": "Razões de escala em lei de potência",
+    "section": "Razões de escalonamento em lei de potência",
     "subgoals": [
-      "Compute the ratio of a physical observable when input parameters are scaled by integer factors",
-      "Predict period, speed or force scaling without needing the dimensionless proportionality constant",
-      "Verify dimensional consistency of scaling predictions across regimes"
+      "Calcular a razão de um observável físico quando os parâmetros de entrada são escalados por fatores inteiros",
+      "Prever a escala do período, da velocidade ou da força sem precisar da constante de proporcionalidade adimensional",
+      "Verificar a consistência dimensional das previsões de escala entre regimes"
     ]
   },
   {
-    "label": "Buckingham Pi groups in mechanics",
-    "section": "Buckingham Pi groups in mechanics",
+    "label": "Grupos de Buckingham Pi em mecânica",
+    "section": "Grupos de Buckingham Pi na mecânica",
     "subgoals": [
-      "Count independent dimensionless Pi groups from the number of variables and matrix rank",
-      "Construct a dimensionless ratio from given mechanical quantities",
-      "Identify when a parameter drops out because its base dimension appears nowhere else"
+      "Contar grupos Pi adimensionais independentes a partir do número de variáveis e do posto da matriz",
+      "Construir uma razão adimensional a partir de grandezas mecânicas dadas",
+      "Identificar quando um parâmetro é eliminado porque sua dimensão de base não aparece em nenhum outro lugar"
     ]
   }
 ]

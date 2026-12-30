@@ -1,29 +1,29 @@
 [
   {
-    "label": "Forward and reverse",
-    "section": "Forward and reverse",
+    "label": "Direta e reversa",
+    "section": "Modo direto e modo reverso",
     "subgoals": [
-      "Carry derivatives forward",
-      "Record for reverse",
-      "Count directions"
+      "Propagar derivadas para a frente",
+      "Registrar para a passagem reversa",
+      "Contar as direções"
     ]
   },
   {
-    "label": "The graph",
-    "section": "The graph",
+    "label": "O grafo",
+    "section": "O grafo",
     "subgoals": [
-      "Compose local derivatives",
-      "Apply the chain rule",
-      "Stay exact to rounding"
+      "Compor derivadas locais",
+      "Aplicar a regra da cadeia",
+      "Manter a exatidão até o arredondamento"
     ]
   },
   {
-    "label": "Memory against time",
-    "section": "Memory against time",
+    "label": "Memória contra tempo",
+    "section": "Memória contra tempo",
     "subgoals": [
-      "Store intermediates",
-      "Checkpoint to save memory",
-      "Recompute on the backward pass"
+      "Armazenar valores intermediários",
+      "Usar pontos de verificação para economizar memória",
+      "Recalcular na passagem reversa"
     ]
   }
 ]

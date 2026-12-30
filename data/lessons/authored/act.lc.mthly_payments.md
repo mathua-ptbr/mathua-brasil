@@ -1,46 +1,46 @@
-# Monthly and m-thly payable annuities and Woolhouse
+# Anuidades pagáveis mensalmente e m-ésimos e Woolhouse
 
-Real annuity and insurance contracts frequently pay monthly, quarterly or semiannually rather than annually. Fractional payment frequency changes both the timing of cash flows and the applicable discount factors, introducing nominal m-thly interest and discount rates. Exact relations use these nominal rates, while Woolhouse approximations express m-thly annuities in terms of annual values and the force of mortality.
+Contratos reais de anuidades e seguros frequentemente pagam mensalmente, trimestralmente ou semestralmente, em vez de anualmente. A frequência fracionária de pagamentos altera tanto a cronologia dos fluxos de caixa quanto os fatores de desconto aplicáveis, introduzindo taxas nominais de juros e de desconto m-ésimas. As relações exatas usam essas taxas nominais, enquanto as aproximações de Woolhouse expressam anuidades m-ésimas em termos de valores anuais e da força de mortalidade.
 
-## m-thly discount factor d^(m)
+## Fator de desconto m-ésimo d^(m)
 
-For m payments per year, the nominal m-thly interest rate $i^{(m)}$ and discount rate $d^{(m)}$ satisfy $1+i=(1+i^{(m)}/m)^m$ and $1-d=(1-d^{(m)}/m)^m$, equivalently $i^{(m)}=m((1+i)^{1/m}-1)$ and $d^{(m)}=m(1-(1+i)^{-1/m})$. The effective one-period discount factor for a one-mth period is $(1+i)^{-1/m}$. For $i=0.06$ and $m=12$, $i^{(12)}=12(1.06^{1/12}-1)=0.058411$ and $d^{(12)}=12(1-1.06^{-1/12})=0.058128$. Note that $d^{(m)}<d<i$ and $i^{(m)}<i$ as compounding frequency increases.
+Para m pagamentos por ano, a taxa nominal de juros m-ésima $i^{(m)}$ e a taxa de desconto $d^{(m)}$ satisfazem $1+i=(1+i^{(m)}/m)^m$ e $1-d=(1-d^{(m)}/m)^m$, equivalentemente $i^{(m)}=m((1+i)^{1/m}-1)$ e $d^{(m)}=m(1-(1+i)^{-1/m})$. O fator de desconto efetivo de um período para um período de um m-ésimo é $(1+i)^{-1/m}$. Para $i=0,06$ e $m=12$, $i^{(12)}=12(1,06^{1/12}-1)=0,058411$ e $d^{(12)}=12(1-1,06^{-1/12})=0,058128$. Observe que $d^{(m)}<d<i$ e $i^{(m)}<i$ à medida que a frequência de capitalização aumenta.
 
-## m-thly whole-life annuity under UDD
+## Anuidade de vida inteira m-ésima sob UDD
 
-Under the uniform distribution of deaths assumption, an m-thly whole-life insurance paying one unit at the end of the mthly period of death is $A_x^{(m)}=(i/i^{(m)})A_x$. The corresponding m-thly whole-life annuity-due satisfies the fractional identity $1-d^{(m)}\ddot a_x^{(m)}=A_x^{(m)}$, so $\ddot a_x^{(m)}=(1-A_x^{(m)})/d^{(m)}$. For $A_x=0.40$, $i=0.06$ and $m=12$, $A_x^{(12)}=(0.06/0.058411)(0.40)=0.410884$ and $\ddot a_x^{(12)}=(1-0.410884)/0.058128=10.134859$. Payments more frequent than annual are less heavily discounted, so the m-thly annuity value is larger than an annual annuity with equivalent rates, while the m-thly insurance is also slightly larger under UDD.
+Sob a hipótese de distribuição uniforme de mortes, um seguro de vida inteira m-ésimo que paga uma unidade ao final do período m-ésimo de morte é $A_x^{(m)}=(i/i^{(m)})A_x$. A anuidade de vida inteira m-ésima antecipada correspondente satisfaz a identidade fracionária $1-d^{(m)}\ddot a_x^{(m)}=A_x^{(m)}$, de modo que $\ddot a_x^{(m)}=(1-A_x^{(m)})/d^{(m)}$. Para $A_x=0,40$, $i=0,06$ e $m=12$, $A_x^{(12)}=(0,06/0,058411)(0,40)=0,410884$ e $\ddot a_x^{(12)}=(1-0,410884)/0,058128=10,134859$. Pagamentos mais frequentes que anuais são menos descontados, de modo que o valor da anuidade m-ésima é maior que o de uma anuidade anual com taxas equivalentes, enquanto o seguro m-ésimo também é ligeiramente maior sob UDD.
 
-## Woolhouse approximation for m-thly annuity
+## Aproximação de Woolhouse para anuidade m-ésima
 
-The Woolhouse approximation expresses an m-thly annuity-due directly in terms of the annual annuity-due, the force of mortality and the force of interest: $\ddot a_x^{(m)}\approx\ddot a_x-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_x+\delta)$. The first correction accounts for shifting payments from annual to m-thly timing, and the second corrects for curvature of the survival-discount function through $\mu_x+\delta$. With $\ddot a_x=12$, $\mu_x=0.02$, $i=0.06$ (so $\delta=0.058269$) and $m=12$, the correction is $11/24=0.458333$ plus $(143/1728)(0.078269)=0.006477$, giving $\ddot a_x^{(12)}\approx11.535190$. The approximation works best when mortality and interest are moderate and m is not too large.
+A aproximação de Woolhouse expressa uma anuidade antecipada m-ésima diretamente em termos da anuidade antecipada anual, da força de mortalidade e da força de juros: $\ddot a_x^{(m)}\approx\ddot a_x-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_x+\delta)$. A primeira correção leva em conta a mudança dos pagamentos da periodicidade anual para a m-ésima, e a segunda corrige a curvatura da função de sobrevivência-desconto por meio de $\mu_x+\delta$. Com $\ddot a_x=12$, $\mu_x=0,02$, $i=0,06$ (de modo que $\delta=0,058269$) e $m=12$, a correção é $11/24=0,458333$ mais $(143/1728)(0,078269)=0,006477$, resultando em $\ddot a_x^{(12)}\approx11,535190$. A aproximação funciona melhor quando a mortalidade e os juros são moderados e m não é muito grande.
 
-## Definition and notation
+## Definição e notação
 
-For integer $m\ge1$ and annual effective interest rate $i>-1$, define $i^{(m)}=m((1+i)^{1/m}-1)$ and $d^{(m)}=m(1-(1+i)^{-1/m})$. The m-thly whole-life annuity-due under UDD is $\ddot a_x^{(m)}$ paying $1/m$ at each m-thly period or equivalently one unit per year in total at m-thly starts; its identity is $1-d^{(m)}\ddot a_x^{(m)}=A_x^{(m)}$ with $A_x^{(m)}=(i/i^{(m)})A_x$. The Woolhouse approximation for a unit-per-year annuity-due is $\ddot a_x^{(m)}\approx\ddot a_x-(m-1)/(2m)-((m^2-1)/(12m^2))(\mu_x+\delta)$ with $\delta=\ln(1+i)$.
+Para inteiro $m\ge1$ e taxa de juros efetiva anual $i>-1$, defina $i^{(m)}=m((1+i)^{1/m}-1)$ e $d^{(m)}=m(1-(1+i)^{-1/m})$. A anuidade de vida inteira antecipada m-ésima sob UDD é $\ddot a_x^{(m)}$, pagando $1/m$ em cada período m-ésimo ou, equivalentemente, uma unidade por ano no total, nos inícios m-ésimos; sua identidade é $1-d^{(m)}\ddot a_x^{(m)}=A_x^{(m)}$ com $A_x^{(m)}=(i/i^{(m)})A_x$. A aproximação de Woolhouse para uma anuidade antecipada de uma unidade por ano é $\ddot a_x^{(m)}\approx\ddot a_x-(m-1)/(2m)-((m^2-1)/(12m^2))(\mu_x+\delta)$ com $\delta=\ln(1+i)$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Payments are level within each year and occur at the start of each m-thly period for annuity-due values.
-- The UDD relation $A_x^{(m)}=(i/i^{(m)})A_x$ requires deaths to be uniformly distributed within each year of age.
-- Interest is constant and converts at the stated nominal m-thly rate; $m$ is a positive integer.
-- The Woolhouse expansion is an approximation that drops higher-order derivatives of the survival-discount function and is most accurate for moderate mortality and interest.
+- Os pagamentos são constantes dentro de cada ano e ocorrem no início de cada período m-ésimo para valores de anuidade antecipada.
+- A relação UDD $A_x^{(m)}=(i/i^{(m)})A_x$ exige que as mortes sejam uniformemente distribuídas dentro de cada ano de idade.
+- Os juros são constantes e convertem-se à taxa nominal m-ésima declarada; $m$ é um inteiro positivo.
+- A expansão de Woolhouse é uma aproximação que descarta derivadas de ordem superior da função de sobrevivência-desconto e é mais precisa para mortalidade e juros moderados.
 
-## Derivation
+## Dedução
 
-Starting from one year of accumulation, $(1+i^{(m)}/m)^m=1+i$, taking m-th roots gives $1+i^{(m)}/m=(1+i)^{1/m}$ and $i^{(m)}=m((1+i)^{1/m}-1)$. Similarly $1-d^{(m)}/m=(1+i)^{-1/m}$ gives $d^{(m)}=m(1-(1+i)^{-1/m})$. Under UDD, integrating the death benefit at the end of the mthly period of death produces the standard factor $A_x^{(m)}=(i/i^{(m)})A_x$. The fractional annuity-insurance identity follows by splitting one dollar into the death benefit at the mthly period end and the m-thly discount rate times the annuity-due: $1=A_x^{(m)}+d^{(m)}\ddot a_x^{(m)}$. The Woolhouse formula comes from an Euler-Maclaurin expansion of the m-thly sum of discounted survival probabilities around the annual integral.
+Partindo de um ano de acumulação, $(1+i^{(m)}/m)^m=1+i$, extraindo raízes m-ésimas obtém-se $1+i^{(m)}/m=(1+i)^{1/m}$ e $i^{(m)}=m((1+i)^{1/m}-1)$. De modo análogo, $1-d^{(m)}/m=(1+i)^{-1/m}$ fornece $d^{(m)}=m(1-(1+i)^{-1/m})$. Sob UDD, integrar o benefício por morte ao final do período m-ésimo de morte produz o fator padrão $A_x^{(m)}=(i/i^{(m)})A_x$. A identidade fracionária anuidade-seguro decorre de dividir um real entre o benefício por morte ao final do período m-ésimo e a taxa de desconto m-ésima vezes a anuidade antecipada: $1=A_x^{(m)}+d^{(m)}\ddot a_x^{(m)}$. A fórmula de Woolhouse vem de uma expansão de Euler-Maclaurin da soma m-ésima das probabilidades de sobrevivência descontadas em torno da integral anual.
 
-## Worked example
+## Exemplo resolvido
 
-Take $i=0.06$, $m=12$ and UDD mortality with $A_x=0.40$. First $i^{(12)}=12(1.06^{1/12}-1)=0.058411$, so $A_x^{(12)}=(0.06/0.058411)(0.40)=0.410884$. Next $d^{(12)}=12(1-1.06^{-1/12})=0.058128$, so $\ddot a_x^{(12)}=(1-0.410884)/0.058128=10.134859$. As a check, $1-0.058128(10.134859)=1-0.589116=0.410884$, returning the m-thly insurance value. For the Woolhouse approximation with $\ddot a_x=12$ and $\mu_x=0.02$, $\delta=\ln(1.06)=0.058269$, the corrections are 0.458333 and 0.006477, giving 11.535190.
+Tome $i=0,06$, $m=12$ e mortalidade UDD com $A_x=0,40$. Primeiro, $i^{(12)}=12(1,06^{1/12}-1)=0,058411$, de modo que $A_x^{(12)}=(0,06/0,058411)(0,40)=0,410884$. Em seguida, $d^{(12)}=12(1-1,06^{-1/12})=0,058128$, de modo que $\ddot a_x^{(12)}=(1-0,410884)/0,058128=10,134859$. Como verificação, $1-0,058128(10,134859)=1-0,589116=0,410884$, retornando o valor do seguro m-ésimo. Para a aproximação de Woolhouse com $\ddot a_x=12$ e $\mu_x=0,02$, $\delta=\ln(1,06)=0,058269$, as correções são 0,458333 e 0,006477, resultando em 11,535190.
 
-## Counterexample
+## Contraexemplo
 
-The UDD relation $A_x^{(m)}=(i/i^{(m)})A_x$ fails if deaths are concentrated at particular times within the year, such as at the start of the month following diagnosis. Then the mthly payment timing is not uniformly spread and the factor $i/i^{(m)}$ misstates the discounting. The Woolhouse formula also degrades if the force of mortality changes sharply within the year or if $\mu_x+\delta$ is large. For example, using the first-order Woolhouse formula with only $(m-1)/(2m)$ at high interest and old age omits the curvature term; with $\mu_x=0.20$, $\delta=0.10$ and $m=12$, the omitted term is $(143/1728)(0.30)=0.0248$ years of annuity value, a noticeable error.
+A relação UDD $A_x^{(m)}=(i/i^{(m)})A_x$ falha se as mortes se concentram em momentos específicos dentro do ano, como no início do mês seguinte ao diagnóstico. Nesse caso, a cronologia dos pagamentos m-ésimos não é uniformemente distribuída e o fator $i/i^{(m)}$ distorce o desconto. A fórmula de Woolhouse também se degrada se a força de mortalidade variar bruscamente dentro do ano ou se $\mu_x+\delta$ for grande. Por exemplo, usar a fórmula de Woolhouse de primeira ordem com apenas $(m-1)/(2m)$ em juros altos e idade avançada omite o termo de curvatura; com $\mu_x=0,20$, $\delta=0,10$ e $m=12$, o termo omitido é $(143/1728)(0,30)=0,0248$ anos de valor de anuidade, um erro perceptível.
 
-## Common mistake
+## Erro comum
 
-A common error is to convert an annual interest rate to an m-thly rate by dividing by $m$, writing $i^{(12)}=0.06/12=0.005$ per month, without compounding. The nominal annual rate is $12[(1.06)^{1/12}-1]=0.058411$, and treating $0.06/12$ as the periodic rate overstates the effective annual yield. Another mistake is to apply the annual identity $A_x=1-d\ddot a_x$ to m-thly payments; the correct fractional identity uses $d^{(m)}$ and $A_x^{(m)}$, not $d$ and $A_x$. Finally, Woolhouse is an approximation, so its output should be labeled approximate rather than treated as an exact relation.
+Um erro comum é converter uma taxa de juros anual em uma taxa m-ésima dividindo por $m$, escrevendo $i^{(12)}=0,06/12=0,005$ por mês, sem capitalização. A taxa nominal anual é $12[(1,06)^{1/12}-1]=0,058411$, e tratar $0,06/12$ como a taxa periódica superestima o rendimento efetivo anual. Outro erro é aplicar a identidade anual $A_x=1-d\ddot a_x$ a pagamentos m-ésimos; a identidade fracionária correta usa $d^{(m)}$ e $A_x^{(m)}$, não $d$ e $A_x$. Por fim, Woolhouse é uma aproximação, então seu resultado deve ser rotulado como aproximado, e não tratado como uma relação exata.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Annuity-insurance identity and continuous annuities and Uniform distribution of deaths fractional-age assumption. It supports later risk aggregation and capital applications in the domain.
+Esta aula baseia-se em Identidade anuidade-seguro, anuidades contínuas e hipótese de distribuição uniforme de mortes em idades fracionárias. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

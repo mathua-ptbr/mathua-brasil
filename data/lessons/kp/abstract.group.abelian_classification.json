@@ -1,26 +1,26 @@
 [
   {
-    "label": "Prime Power Pieces",
-    "section": "Prime Power Pieces",
+    "label": "Peças de potências de primos",
+    "section": "Peças de potências de primos",
     "subgoals": [
-      "Every finite abelian group decomposes into cyclic groups of prime power order.",
-      "The decomposition is unique up to reordering of the factors."
+      "Todo grupo abeliano finito se decompõe em grupos cíclicos de ordem potência de primo.",
+      "A decomposição é única a menos de reordenação dos fatores."
     ]
   },
   {
-    "label": "Counting the Types",
-    "section": "Counting the Types",
+    "label": "Contagem dos tipos",
+    "section": "Contagem dos tipos",
     "subgoals": [
-      "The number of abelian groups of order p to the n equals the number of partitions of n.",
-      "For a general order, multiply the counts attached to the prime exponents."
+      "O número de grupos abelianos de ordem p elevado a n é igual ao número de partições de n.",
+      "Para uma ordem geral, multiplique as contagens associadas aos expoentes dos primos."
     ]
   },
   {
-    "label": "Invariant Factors",
-    "section": "Invariant Factors",
+    "label": "Fatores invariantes",
+    "section": "Fatores invariantes",
     "subgoals": [
-      "The invariant factor form orders the cyclic factors so that each order divides the next.",
-      "The elementary divisor form keeps the prime powers separate."
+      "A forma de fatores invariantes ordena os fatores cíclicos de modo que cada ordem divida a seguinte.",
+      "A forma de divisores elementares mantém as potências de primos separadas."
     ]
   }
 ]

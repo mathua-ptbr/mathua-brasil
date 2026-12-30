@@ -1,17 +1,17 @@
-# Evaluating a potential
+# Calculando um potencial
 
-## Recovering the potential
+## Recuperando o potencial
 
-When a field passes the cross-partial test it is the gradient of a function, and that function is found by integrating one component and matching the other. For \((2x, 2y)\), integrating \(2x\) in \(x\) gives \(x^2\) plus a function of \(y\), and comparing the \(y\)-derivative of that with \(2y\) shows the function is \(y^2\).
+Quando um campo passa no teste das derivadas parciais cruzadas, ele é o gradiente de uma função, e essa função é encontrada integrando uma componente e igualando a outra. Para \((2x, 2y)\), integrar \(2x\) em \(x\) dá \(x^2\) mais uma função de \(y\), e comparar a derivada em \(y\) disso com \(2y\) mostra que a função é \(y^2\).
 
-The result is \(x^2 + y^2\), with an arbitrary constant still to be fixed.
+O resultado é \(x^2 + y^2\), com uma constante arbitrária ainda a ser determinada.
 
-## Using the initial condition
+## Usando a condição inicial
 
-A single known value removes the constant. If the potential is required to be zero at the origin, then the constant is zero and the potential at \((3, 4)\) is \(9 + 16 = 25\).
+Um único valor conhecido elimina a constante. Se o potencial deve ser zero na origem, então a constante é zero e o potencial em \((3, 4)\) é \(9 + 16 = 25\).
 
-That value is also what a line integral of the field from the origin to that point returns, which is the practical use of a potential: it replaces an integral along a path with two evaluations.
+Esse valor também é o que uma integral de linha do campo da origem até esse ponto retorna, o que é o uso prático de um potencial: ele substitui uma integral ao longo de um caminho por duas avaliações.
 
-## Why the constant matters
+## Por que a constante importa
 
-The constant changes the potential but not any difference of potentials, so it never changes a line integral between two points. Fixing it is a convention that makes the function single-valued rather than a piece of physics.
+A constante altera o potencial, mas não qualquer diferença de potenciais, então ela nunca altera uma integral de linha entre dois pontos. Fixá-la é uma convenção que torna a função unívoca, em vez de um fragmento de física.

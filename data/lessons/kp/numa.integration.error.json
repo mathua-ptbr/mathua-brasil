@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where the error comes from",
-    "section": "Where the error comes from",
+    "label": "De onde vem o erro",
+    "section": "De onde vem o erro",
     "subgoals": [
-      "Identify the degree of exactness",
-      "Find the first uncaptured term",
-      "Multiply the derivative bound by the width power"
+      "Identificar o grau de exatidão",
+      "Encontrar o primeiro termo não capturado",
+      "Multiplicar a cota da derivada pela potência da largura"
     ]
   },
   {
-    "label": "Worked: halving the width",
-    "section": "Worked: halving the width",
+    "label": "Resolvido: reduzir a largura pela metade",
+    "section": "Exemplo resolvido: reduzir a largura à metade",
     "subgoals": [
-      "Halve the width",
-      "Raise the ratio to the error order",
-      "Read the reduction"
+      "Reduzir a largura pela metade",
+      "Elevar a razão à ordem do erro",
+      "Ler a redução"
     ]
   },
   {
-    "label": "Using the bounds in practice",
-    "section": "Using the bounds in practice",
+    "label": "Usando as cotas na prática",
+    "section": "Usando os limites na prática",
     "subgoals": [
-      "Bound the derivative if possible",
-      "Otherwise compare two widths",
-      "Use the difference as an estimate"
+      "Limitar a derivada, se possível",
+      "Caso contrário, comparar duas larguras",
+      "Usar a diferença como estimativa"
     ]
   }
 ]

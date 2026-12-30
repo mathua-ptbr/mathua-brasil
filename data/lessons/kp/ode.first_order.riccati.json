@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify a particular solution",
-    "section": "Identify a particular solution",
+    "label": "Identificar uma solução particular",
+    "section": "Identificar uma solução particular",
     "subgoals": [
-      "State the governing relation for riccati equations",
-      "Identify the quantities in the identify a particular solution step",
-      "Carry out the identify a particular solution computation"
+      "Enunciar a relação fundamental para equações de Riccati",
+      "Identificar as grandezas na etapa de identificar uma solução particular",
+      "Executar o cálculo de identificar uma solução particular"
     ]
   },
   {
-    "label": "Apply the Riccati substitution",
-    "section": "Apply the Riccati substitution",
+    "label": "Aplicar a substituição de Riccati",
+    "section": "Aplicar a substituição de Riccati",
     "subgoals": [
-      "State the governing relation for riccati equations",
-      "Identify the quantities in the apply the riccati substitution step",
-      "Carry out the apply the riccati substitution computation"
+      "Enunciar a relação fundamental para equações de Riccati",
+      "Identificar as grandezas na etapa de aplicar a substituição de Riccati",
+      "Executar o cálculo de aplicar a substituição de Riccati"
     ]
   },
   {
-    "label": "Solve the resulting linear equation",
-    "section": "Solve the resulting linear equation",
+    "label": "Resolver a equação linear resultante",
+    "section": "Resolver a equação linear resultante",
     "subgoals": [
-      "State the governing relation for riccati equations",
-      "Identify the quantities in the solve the resulting linear equation step",
-      "Carry out the solve the resulting linear equation computation"
+      "Enunciar a relação fundamental para equações de Riccati",
+      "Identificar as grandezas na etapa de resolver a equação linear resultante",
+      "Executar o cálculo de resolver a equação linear resultante"
     ]
   }
 ]

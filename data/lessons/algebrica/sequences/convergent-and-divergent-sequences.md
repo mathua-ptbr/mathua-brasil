@@ -1,113 +1,113 @@
-> Content sourced from [Algebrica](https://algebrica.org/convergent-and-divergent-sequences/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/convergent-and-divergent-sequences/), CC BY-NC 4.0
 
-## Behavior of a sequence
+## Comportamento de uma sequência
 
-We introduced [sequences](<../sequences>) as an ordered collection of elements, each assigned to a specific position indexed by a [natural number](<../types-of-numbers>). To every sequence \( (a_n)_{n \in \mathbb{N}} \), there is an associated behavior of its terms \( a_n \) that describes how they evolve as the index \( n \) increases. Analyzing this behavior helps determine whether the sequence converges to a finite [limit](<../limits>), diverges to infinity, or exhibits an oscillating pattern.
+Introduzimos as [sequências](<../sequences>) como uma coleção ordenada de elementos, cada um associado a uma posição específica indexada por um [número natural](<../types-of-numbers>). A cada sequência \( (a_n)_{n \in \mathbb{N}} \), associa-se um comportamento de seus termos \( a_n \) que descreve como eles evoluem à medida que o índice \( n \) aumenta. Analisar esse comportamento ajuda a determinar se a sequência converge para um [limite](<../limits>) finito, diverge para o infinito ou exibe um padrão oscilante.
 
-## Convergent sequence
+## Sequência convergente
 
-A sequence \( (a_n)_{n \in \mathbb{N}} \) is said to be **convergent to the limit** \( \ell \in \mathbb{R} \) if for every \( \varepsilon > 0 \), there exists \( n_0 \in \mathbb{N} \) such that:
+Diz-se que uma sequência \( (a_n)_{n \in \mathbb{N}} \) é **convergente para o limite** \( \ell \in \mathbb{R} \) se, para todo \( \varepsilon > 0 \), existe \( n_0 \in \mathbb{N} \) tal que:
 
-\[|a_n - \ell| < \varepsilon \quad \text{for all } n \geq n_0. \]
+\[|a_n - \ell| < \varepsilon \quad \text{para todo } n \geq n_0. \]
 
-In this case, we write:
+Nesse caso, escrevemos:
 
-\[\lim_{n \to +\infty} a_n = \ell \quad \text{or} \quad a_n \to \ell \quad \text{as } n \to +\infty. \]
+\[\lim_{n \to +\infty} a_n = \ell \quad \text{ou} \quad a_n \to \ell \quad \text{quando } n \to +\infty. \]
 
-In other words, this means that the terms of the sequence get increasingly close to the number \( \ell \) as \( n \) grows larger. No matter how tight a margin \( \varepsilon \), from a certain index onward all terms will stay within that distance from \( \ell \). For example, consider the following sequence: \[a_n = \left( \frac{1}{n}\right)_{n\geq} = \left(1, \frac{1}{2}, \frac{1}{3}, \ldots \right) \]
+Em outras palavras, isso significa que os termos da sequência se aproximam cada vez mais do número \( \ell \) à medida que \( n \) cresce. Por mais estreita que seja a margem \( \varepsilon \), a partir de um certo índice todos os termos permanecerão dentro dessa distância de \( \ell \). Por exemplo, considere a seguinte sequência: \[a_n = \left( \frac{1}{n}\right)_{n\geq} = \left(1, \frac{1}{2}, \frac{1}{3}, \ldots \right) \]
 
-![Convergent sequence.](/diagrams/algebrica/sequences-conv-1.png)
+![Sequência convergente.](/diagrams/algebrica/sequences-conv-1.png)
 
-As \( n \) increases, the terms become smaller and smaller, approaching zero. This is a classic example of a sequence that converges to 0. A sequence is said to be **infinitesimal** when its terms get arbitrarily close to zero as the index grows and:
+À medida que \( n \) aumenta, os termos tornam-se cada vez menores, aproximando-se de zero. Este é um exemplo clássico de uma sequência que converge para 0. Diz-se que uma sequência é **infinitesimal** quando seus termos se aproximam arbitrariamente de zero à medida que o índice cresce e:
 
 \[\lim_{n \to +\infty} a_n = 0. \]
 
-The limit of a sequence \( (a_n)_{n \in \mathbb{N}} \), if it exists, is unique.
+O limite de uma sequência \( (a_n)_{n \in \mathbb{N}} \), se existir, é único.
 
-## Example
+## Exemplo
 
-Let’s consider the sequence defined by:
+Vamos considerar a sequência definida por:
 
 \[a_n = \frac{n}{n + 2} \]
 
-We aim to demonstrate that this sequence converges to 1 as \( n \to +\infty \), using the formal definition of convergence.
+Nosso objetivo é demonstrar que essa sequência converge para 1 quando \( n \to +\infty \), usando a definição formal de convergência.
 
 
-To prove this, we must show that for every \( \varepsilon > 0 \), there exists a natural number \( n_0 \) such that for all \( n \geq n_0 \):
+Para provar isso, devemos mostrar que, para todo \( \varepsilon > 0 \), existe um número natural \( n_0 \) tal que, para todo \( n \geq n_0 \):
 
 \[\left| \frac{n}{n + 2} - 1 \right| < \varepsilon \]
 
-Let’s simplify the absolute value expression:
+Vamos simplificar a expressão do valor absoluto:
 
 \[\left| \frac{n}{n + 2} - 1 \right| = \left| \frac{-2}{n + 2} \right| = \frac{2}{n + 2}. \]
 
-Now, we want:
+Agora, queremos:
 
 \[\frac{2}{n + 2} < \varepsilon \]
 
-Solving the inequality:
+Resolvendo a inequação:
 
 \[n + 2 > \frac{2}{\varepsilon} \quad \Rightarrow \quad n > \frac{2}{\varepsilon} - 2 \]
 
-So we can define:
+Assim, podemos definir:
 
 \[n_0 = \left\lceil \frac{2}{\varepsilon} - 2 \right\rceil \]
 
-From this point onward, every term of the sequence stays within a distance \( \varepsilon \) of the limit 1. Hence, by definition:
+A partir desse ponto, todo termo da sequência permanece a uma distância \( \varepsilon \) do limite 1. Portanto, por definição:
 
 \[\lim_{n \to +\infty} \frac{n}{n + 2} = 1. \]
 
-## Divergent sequence
+## Sequência divergente
 
-A sequence \( (a_n)_{n \in \mathbb{N}} \) is said to be **divergent** if it does not converge to a finite limit. This can happen in the following ways.
+Diz-se que uma sequência \( (a_n)_{n \in \mathbb{N}} \) é **divergente** se não converge para um limite finito. Isso pode ocorrer das seguintes maneiras.
 
-A sequence diverges to \( +\infty \) if, for every \( M > 0 \), there exists an index \( n_0 \in \mathbb{N} \) such that  
-\[a_n > M \quad \text{for all } n \geq n_0 \] In this case, we write: \[\lim_{n \to +\infty} a_n = +\infty \quad \text{or} \quad a_n \to +\infty \text{ as } n \to +\infty \]
+Uma sequência diverge para \( +\infty \) se, para todo \( M > 0 \), existe um índice \( n_0 \in \mathbb{N} \) tal que  
+\[a_n > M \quad \text{para todo } n \geq n_0 \] Nesse caso, escrevemos: \[\lim_{n \to +\infty} a_n = +\infty \quad \text{ou} \quad a_n \to +\infty \text{ quando } n \to +\infty \]
 
 
-A sequence diverges to \( -\infty \) if, for every \( M < 0 \), there exists an index \( n_0 \in \mathbb{N} \) such that  
-\[a_n < M \quad \text{for all } n \geq n_0 \] In this case, we write: \[\lim_{n \to +\infty} a_n = -\infty \quad \text{or} \quad a_n \to -\infty \text{ as } n \to +\infty \]
+Uma sequência diverge para \( -\infty \) se, para todo \( M < 0 \), existe um índice \( n_0 \in \mathbb{N} \) tal que  
+\[a_n < M \quad \text{para todo } n \geq n_0 \] Nesse caso, escrevemos: \[\lim_{n \to +\infty} a_n = -\infty \quad \text{ou} \quad a_n \to -\infty \text{ quando } n \to +\infty \]
 
-## Bounded sequence
+## Sequência limitada
 
-A bounded sequence is a sequence of numbers whose terms always stay within a fixed, finite interval, no matter how large the index becomes. In formal terms, let \( {a_n} \) be a sequence. We say that the sequence is bounded if there exists a constant \( M > 0 \) such that:
+Uma sequência limitada é uma sequência de números cujos termos permanecem sempre dentro de um intervalo fixo e finito, por maior que o índice se torne. Em termos formais, seja \( {a_n} \) uma sequência. Dizemos que a sequência é limitada se existe uma constante \( M > 0 \) tal que:
 
 \[|a_n| \leq M \quad \forall n \in \mathbb{N} \]
 
-We say that a sequence \( {a_n} \) is bounded above if there exists a constant \( M \in \mathbb{R} \) such that:
+Dizemos que uma sequência \( {a_n} \) é limitada superiormente se existe uma constante \( M \in \mathbb{R} \) tal que:
 
 \[a_n \leq M \quad \forall n \in \mathbb{N} \]
 
-We say that the sequence is bounded below if there exists a constant \( M \in \mathbb{R} \) such that:
+Dizemos que a sequência é limitada inferiormente se existe uma constante \( M \in \mathbb{R} \) tal que:
 
 \[a_n \geq M \quad \forall n \in \mathbb{N} \]
 
-## Oscillating sequence
+## Sequência oscilante
 
-Oscillating sequences are a special type of bounded sequence. Let us consider the sequence:
+As sequências oscilantes são um tipo especial de sequência limitada. Consideremos a sequência:
 
 \[(a_n)_{n \in \mathbb{N}} = ((-1)^n)_{n \in \mathbb{N}} = (+1, -1, +1, -1, +1, -1, \dots) \]
 
-As the index \(n\) increases, the terms of the sequence alternate consistently between \(+1\) and \(-1\). This type of sequence does not approach any finite value and is called an **oscillating sequence**. It does not converge to a finite limit, nor does it diverge to \( +\infty \) or \( -\infty \), and its terms continue to fluctuate between different values
+À medida que o índice \(n\) aumenta, os termos da sequência alternam consistentemente entre \(+1\) e \(-1\). Esse tipo de sequência não se aproxima de nenhum valor finito e é chamada de **sequência oscilante**. Ela não converge para um limite finito, nem diverge para \( +\infty \) ou \( -\infty \), e seus termos continuam a flutuar entre valores diferentes
 
-![Oscillating sequence.](/diagrams/algebrica/sequences-conv-2.png)
+![Sequência oscilante.](/diagrams/algebrica/sequences-conv-2.png)
 
-## Geometric sequence
+## Sequência geométrica
 
-Let us consider an example of a sequence, called a [geometric sequence](<../geometric-sequence/>), which can display different behaviors depending on the fixed real number \( q \). In general, a numerical sequence is called a geometric progression when the ratio between each term and its previous one is constant. More precisely, a geometric sequence is defined as follows:
+Consideremos um exemplo de sequência, chamada [sequência geométrica](<../geometric-sequence/>), que pode exibir comportamentos diferentes dependendo do número real fixo \( q \). Em geral, uma sequência numérica é chamada de progressão geométrica quando a razão entre cada termo e o anterior é constante. Mais precisamente, uma sequência geométrica é definida da seguinte forma:
 
 \[a_n := q^n \]
 
-It exhibits the following behavior:
+Ela exibe o seguinte comportamento:
 
-  * It diverges to \( +\infty \) if \( q > 1 \).
-  * It is constant (that is, \( a_n = a_0 \) for every \( n \in \mathbb{N} \)) if \( q = 1 \), and thus \(\lim_{n \to +\infty} a_n = a_0 = 1.\)
-  * It is infinitesimal if \( |q| < 1 \), meaning the terms approach zero.
-  * It is oscillatory (irregular) if \( q \leq -1 \), due to alternating signs and unbounded growth.
+  * Diverge para \( +\infty \) se \( q > 1 \).
+  * É constante (isto é, \( a_n = a_0 \) para todo \( n \in \mathbb{N} \)) se \( q = 1 \), e portanto \(\lim_{n \to +\infty} a_n = a_0 = 1.\)
+  * É infinitesimal se \( |q| < 1 \), ou seja, os termos se aproximam de zero.
+  * É oscilante (irregular) se \( q \leq -1 \), devido à alternância de sinais e ao crescimento ilimitado.
 
 
 ![](/diagrams/algebrica/sequences-conv-3.png)
 
-As shown in the graph, when \( q = 2 \), the values of the geometric sequence \( a_n = q^n \) grow [exponentially](<../exponential-function>). As \( n \) increases, each term doubles the previous one, leading to a rapid escalation in magnitude.
+Como mostra o gráfico, quando \( q = 2 \), os valores da sequência geométrica \( a_n = q^n \) crescem [exponencialmente](<../exponential-function>). À medida que \( n \) aumenta, cada termo dobra o anterior, levando a um rápido aumento de magnitude.
 
-##### Take a closer look at the difference between an [arithmetic progression](<../arithmetic-sequence>) and a geometric progression to better understand how their structures and growth patterns differ.
+##### Observe mais de perto a diferença entre uma [progressão aritmética](<../arithmetic-sequence>) e uma progressão geométrica para entender melhor como suas estruturas e padrões de crescimento diferem.

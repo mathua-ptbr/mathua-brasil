@@ -1,29 +1,29 @@
 [
   {
-    "label": "Universal codes and minimax redundancy",
-    "section": "Universal codes and minimax redundancy",
+    "label": "Códigos universais e redundância minimax",
+    "section": "Códigos universais e redundância minimax",
     "subgoals": [
-      "State the definition and hypotheses for Universal codes and minimax redundancy",
-      "Work through the derivation or bound in Universal codes and minimax redundancy",
-      "Apply Universal codes and minimax redundancy to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Códigos universais e redundância minimax",
+      "Desenvolver a dedução ou o limitante em Códigos universais e redundância minimax",
+      "Aplicar Códigos universais e redundância minimax a uma instância finita concreta"
     ]
   },
   {
-    "label": "Krichevsky-Trofimov mixture for binary sources",
-    "section": "Krichevsky-Trofimov mixture for binary sources",
+    "label": "Mistura de Krichevsky-Trofimov para fontes binárias",
+    "section": "Mistura de Krichevsky-Trofimov para fontes binárias",
     "subgoals": [
-      "State the definition and hypotheses for Krichevsky-Trofimov mixture for binary sources",
-      "Work through the derivation or bound in Krichevsky-Trofimov mixture for binary sources",
-      "Apply Krichevsky-Trofimov mixture for binary sources to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da Mistura de Krichevsky-Trofimov para fontes binárias",
+      "Desenvolver a dedução ou o limitante na Mistura de Krichevsky-Trofimov para fontes binárias",
+      "Aplicar a Mistura de Krichevsky-Trofimov para fontes binárias a uma instância finita concreta"
     ]
   },
   {
-    "label": "Enumerative coding and type classes",
-    "section": "Enumerative coding and type classes",
+    "label": "Codificação enumerativa e classes de tipo",
+    "section": "Codificação enumerativa e classes de tipo",
     "subgoals": [
-      "State the definition and hypotheses for Enumerative coding and type classes",
-      "Work through the derivation or bound in Enumerative coding and type classes",
-      "Apply Enumerative coding and type classes to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Codificação enumerativa e classes de tipo",
+      "Desenvolver a dedução ou o limitante em Codificação enumerativa e classes de tipo",
+      "Aplicar Codificação enumerativa e classes de tipo a uma instância finita concreta"
     ]
   }
 ]

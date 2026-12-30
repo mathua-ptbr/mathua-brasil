@@ -1,29 +1,29 @@
 [
   {
-    "label": "Derivation",
-    "section": "The derivation",
+    "label": "Dedução",
+    "section": "A derivação",
     "subgoals": [
-      "Read a tableau row",
-      "Split integer and fractional parts",
-      "Derive a valid inequality"
+      "Ler uma linha do quadro",
+      "Separar partes inteira e fracionária",
+      "Deduzir uma desigualdade válida"
     ]
   },
   {
-    "label": "Separation",
-    "section": "The separation",
+    "label": "Separação",
+    "section": "A separação",
     "subgoals": [
-      "Take each fractional basic",
-      "Generate candidate cuts",
-      "Prefer the deepest"
+      "Tomar cada variável básica fracionária",
+      "Gerar cortes candidatos",
+      "Preferir o mais profundo"
     ]
   },
   {
-    "label": "Numerical care",
-    "section": "Numerical care",
+    "label": "Cuidado numérico",
+    "section": "Cuidado numérico",
     "subgoals": [
-      "Limit cut rounds",
-      "Drop stale cuts",
-      "Watch conditioning"
+      "Limitar as rodadas de cortes",
+      "Descartar cortes obsoletos",
+      "Observar o condicionamento"
     ]
   }
 ]

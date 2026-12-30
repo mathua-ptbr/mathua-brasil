@@ -1,21 +1,21 @@
-# Trial division
+# Divisão por tentativa
 
-Trial division tests divisibility by every prime up to the square root. It is the baseline against which every faster factorisation method is measured.
+A divisão por tentativa testa a divisibilidade por cada primo até a raiz quadrada. É a referência contra a qual todo método de fatoração mais rápido é medido.
 
-## The bound
+## O limite
 
-A composite number has a factor at most its square root. Testing beyond that bound cannot find a new factor, so the search stops there.
+Um número composto tem um fator no máximo igual à sua raiz quadrada. Testar além desse limite não pode encontrar um novo fator, então a busca para ali.
 
-## The count
+## A contagem
 
-The number of trial divisions is the number of primes up to the bound, not the bound itself. Sieving the primes first is what makes the count small.
+O número de divisões por tentativa é o número de primos até o limite, não o próprio limite. Peneirar os primos primeiro é o que torna a contagem pequena.
 
-## When it wins
+## Quando ela vence
 
-Trial division is fast for numbers with a small factor and hopeless for semiprimes with two large factors. That split is why hybrid algorithms start with it.
+A divisão por tentativa é rápida para números com um fator pequeno e inútil para semiprimos com dois fatores grandes. Essa divisão é o motivo pelo qual algoritmos híbridos começam por ela.
 
-To check your understanding, take the square root, sieve the primes and test a small factor.
+Para verificar seu entendimento, calcule a raiz quadrada, peneire os primos e teste um fator pequeno.
 
-Trial division is complete but slow, and its square-root bound is the first fact every other factorisation method improves on.
+A divisão por tentativa é completa, mas lenta, e seu limite da raiz quadrada é o primeiro fato que todo outro método de fatoração melhora.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

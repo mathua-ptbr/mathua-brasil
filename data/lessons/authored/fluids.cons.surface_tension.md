@@ -1,49 +1,49 @@
-# Surface tension and Young-Laplace jump
+# Tensão superficial e salto de Young-Laplace
 
-At a liquid-gas or liquid-liquid interface, molecules experience unequal attractive forces from the two sides, creating a surface tension that resists increasing interfacial area. A curved interface supports a pressure jump between the two sides, with magnitude set by surface tension and principal curvatures through the Young-Laplace equation. Surface tension also drives capillary rise in narrow tubes and sets the excess pressure of droplets and bubbles.
+Em uma interface líquido-gás ou líquido-líquido, as moléculas experimentam forças atrativas desiguais dos dois lados, criando uma tensão superficial que resiste ao aumento da área interfacial. Uma interface curva suporta um salto de pressão entre os dois lados, com magnitude determinada pela tensão superficial e pelas curvaturas principais por meio da equação de Young-Laplace. A tensão superficial também impulsiona a ascensão capilar em tubos estreitos e determina a pressão em excesso de gotas e bolhas.
 
-## Young-Laplace pressure jump across a spherical interface
+## Salto de pressão de Young-Laplace em uma interface esférica
 
-For a spherical interface of radius $R$ with surface tension $\gamma$, the Young-Laplace equation gives the pressure jump
-$$\Delta p = p_{\mathrm{inside}} - p_{\mathrm{outside}} = \frac{2\gamma}{R}.$$
-The pressure is higher on the concave side, which for a droplet is the inside. With $\gamma = 70\text{ mN/m}$ and $R = 1.0\text{ mm}$, $\Delta p = 2(0.070)/(0.001) = 140\text{ Pa}$. Smaller droplets sustain larger pressure jumps; doubling the radius halves the jump. Surface tension has units of N/m, equivalent to energy per area J/m².
+Para uma interface esférica de raio $R$ com tensão superficial $\gamma$, a equação de Young-Laplace fornece o salto de pressão
+$$\Delta p = p_{\mathrm{interna}} - p_{\mathrm{externa}} = \frac{2\gamma}{R}.$$
+A pressão é maior no lado côncavo, que para uma gota é o interior. Com $\gamma = 70\text{ mN/m}$ e $R = 1,0\text{ mm}$, $\Delta p = 2(0,070)/(0,001) = 140\text{ Pa}$. Gotas menores suportam saltos de pressão maiores; dobrar o raio reduz o salto pela metade. A tensão superficial tem unidades de N/m, equivalentes a energia por área J/m².
 
-## Capillary rise in a circular tube
+## Ascensão capilar em um tubo circular
 
-When a wetting liquid rises in a tube of radius $r$, the vertical force from surface tension around the contact line is $2\pi r\gamma\cos\theta$, where $\theta$ is the contact angle. It balances the weight of the liquid column $\pi r^2 h\rho g$, giving
+Quando um líquido que molha a superfície sobe em um tubo de raio $r$, a força vertical da tensão superficial ao longo da linha de contato é $2\pi r\gamma\cos\theta$, onde $\theta$ é o ângulo de contato. Ela equilibra o peso da coluna de líquido $\pi r^2 h\rho g$, resultando em
 $$h = \frac{2\gamma\cos\theta}{\rho g r}.$$
-For water with $\gamma = 70\text{ mN/m}$, $\theta = 0^\circ$, $\rho = 1000\text{ kg/m}^3$ and $r = 0.5\text{ mm}$, $h = 2(0.070)(1)/(1000(9.81)(0.0005)) = 0.0285\text{ m} = 28.5\text{ mm}$. Narrower tubes raise the liquid higher; a nonwetting contact angle above $90^\circ$ gives capillary depression.
+Para água com $\gamma = 70\text{ mN/m}$, $\theta = 0^\circ$, $\rho = 1000\text{ kg/m}^3$ e $r = 0,5\text{ mm}$, $h = 2(0,070)(1)/(1000(9,81)(0,0005)) = 0,0285\text{ m} = 28,5\text{ mm}$. Tubos mais estreitos elevam o líquido mais alto; um ângulo de contato não molhante acima de $90^\circ$ produz depressão capilar.
 
-## Excess pressure of a soap bubble
+## Pressão em excesso de uma bolha de sabão
 
-A soap bubble has two interfaces, an inner and an outer surface, so the total pressure jump across the film is twice that of a single droplet:
+Uma bolha de sabão tem duas interfaces, uma superfície interna e uma externa, de modo que o salto de pressão total através do filme é o dobro do de uma única gota:
 $$\Delta p = \frac{4\gamma}{R}.$$
-For a soap bubble of radius $R = 2.0\text{ mm}$ with surface tension $30\text{ mN/m}$, $\Delta p = 4(0.030)/(0.002) = 60\text{ Pa}$. The formula treats the film as having the same surface tension on both faces and neglects the small thickness of the film. If the bubble is connected to the atmosphere through a valve, air flows out until internal pressure matches ambient plus the required jump.
+Para uma bolha de sabão de raio $R = 2,0\text{ mm}$ com tensão superficial $30\text{ mN/m}$, $\Delta p = 4(0,030)/(0,002) = 60\text{ Pa}$. A fórmula trata o filme como tendo a mesma tensão superficial em ambas as faces e despreza a pequena espessura do filme. Se a bolha estiver conectada à atmosfera por uma válvula, o ar escoa para fora até que a pressão interna iguale a ambiente mais o salto necessário.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Let $\Sigma$ be a smooth interface separating two fluids with surface tension $\gamma$ (energy per unit area or force per unit length). The mechanical traction balance across the interface gives the Young-Laplace equation $\Delta p = \gamma(1/R_1 + 1/R_2)$, where $R_1$ and $R_2$ are the principal radii of curvature with signs chosen so a convex interface enclosing the higher-pressure side has positive curvature. For a sphere both radii equal $R$, giving $\Delta p = 2\gamma/R$; for a cylindrical interface one radius is infinite and $\Delta p = \gamma/R$. For a soap film with two surfaces the jump doubles to $4\gamma/R$. In a vertical capillary tube of radius $r$, the contact line has length $2\pi r$ and the vertical component of surface tension force is $2\pi r\gamma\cos\theta$. Static vertical force balance equates this with the weight of the raised column $\rho g\pi r^2 h$, neglecting the meniscus volume and the small air density.
+Seja $\Sigma$ uma interface suave separando dois fluidos com tensão superficial $\gamma$ (energia por unidade de área ou força por unidade de comprimento). O balanço mecânico de tração através da interface fornece a equação de Young-Laplace $\Delta p = \gamma(1/R_1 + 1/R_2)$, onde $R_1$ e $R_2$ são os raios principais de curvatura com sinais escolhidos de modo que uma interface convexa envolvendo o lado de maior pressão tenha curvatura positiva. Para uma esfera, ambos os raios são iguais a $R$, resultando em $\Delta p = 2\gamma/R$; para uma interface cilíndrica, um raio é infinito e $\Delta p = \gamma/R$. Para um filme de sabão com duas superfícies, o salto dobra para $4\gamma/R$. Em um tubo capilar vertical de raio $r$, a linha de contato tem comprimento $2\pi r$ e a componente vertical da força de tensão superficial é $2\pi r\gamma\cos\theta$. O equilíbrio estático de forças verticais iguala isso ao peso da coluna elevada $\rho g\pi r^2 h$, desprezando o volume do menisco e a pequena densidade do ar.
 
-## Derivation
+## Dedução
 
-Consider a spherical droplet cut in half by a plane through its center. The net pressure force pushing the two hemispheres apart is $\Delta p$ times the projected circular area $\pi R^2$, because pressure over the spherical cap integrates to the same force as over its equatorial projection. The surface tension around the equator pulls the two halves together with force $\gamma$ per unit length times circumference $2\pi R$, giving $\Delta p\,\pi R^2 = 2\pi R\gamma$ and hence $\Delta p = 2\gamma/R$. For a general curved surface the same force balance on a small patch gives $\Delta p = \gamma(1/R_1 + 1/R_2)$ from the two principal curvatures. For a soap bubble, cut it through the film: the cut exposes two surfaces each of length $2\pi R$, so the surface tension force is $4\pi R\gamma$ and $\Delta p\,\pi R^2 = 4\pi R\gamma$ yields $4\gamma/R$. For capillary rise, balance vertical surface tension force $2\pi r\gamma\cos\theta$ against column weight $\pi r^2 h\rho g$; solving gives the rise formula.
+Considere uma gota esférica cortada ao meio por um plano que passa pelo seu centro. A força resultante de pressão que empurra os dois hemisférios um contra o outro é $\Delta p$ vezes a área circular projetada $\pi R^2$, porque a pressão sobre a calota esférica integra-se à mesma força que sobre sua projeção equatorial. A tensão superficial ao longo do equador puxa as duas metades uma contra a outra com força $\gamma$ por unidade de comprimento vezes a circunferência $2\pi R$, resultando em $\Delta p\,\pi R^2 = 2\pi R\gamma$ e, portanto, $\Delta p = 2\gamma/R$. Para uma superfície curva geral, o mesmo balanço de forças sobre um pequeno elemento fornece $\Delta p = \gamma(1/R_1 + 1/R_2)$ a partir das duas curvaturas principais. Para uma bolha de sabão, corte-a através do filme: o corte expõe duas superfícies, cada uma de comprimento $2\pi R$, de modo que a força de tensão superficial é $4\pi R\gamma$ e $\Delta p\,\pi R^2 = 4\pi R\gamma$ resulta em $4\gamma/R$. Para a ascensão capilar, equilibre a força vertical de tensão superficial $2\pi r\gamma\cos\theta$ contra o peso da coluna $\pi r^2 h\rho g$; resolvendo, obtém-se a fórmula da ascensão.
 
-## Worked example
+## Exemplo resolvido
 
-A water droplet has $\gamma = 70\text{ mN/m}$ and radius $1.0\text{ mm}$. Find its internal-over-external pressure difference. A soap bubble has $\gamma = 30\text{ mN/m}$ and radius $2.0\text{ mm}$; find its excess pressure. Also find capillary rise for water in a tube of radius $0.5\text{ mm}$ with contact angle $0^\circ$.
-1. Droplet: $\Delta p = 2\gamma/R = 2(0.070)/(0.001) = 140\text{ Pa}$.
-2. Soap bubble: $\Delta p = 4\gamma/R = 4(0.030)/(0.002) = 60\text{ Pa}$.
-3. Capillary rise: $h = 2\gamma\cos\theta/(\rho g r) = 2(0.070)(1)/((1000)(9.81)(0.0005)) = 0.0285\text{ m} = 28.5\text{ mm}$.
-The bubble value uses the two-surface factor of four; using two gamma/R for a soap bubble would understate its pressure by a factor of two.
+Uma gota de água tem $\gamma = 70\text{ mN/m}$ e raio $1,0\text{ mm}$. Encontre sua diferença de pressão interna menos externa. Uma bolha de sabão tem $\gamma = 30\text{ mN/m}$ e raio $2,0\text{ mm}$; encontre sua pressão em excesso. Encontre também a ascensão capilar para água em um tubo de raio $0,5\text{ mm}$ com ângulo de contato $0^\circ$.
+1. Gota: $\Delta p = 2\gamma/R = 2(0,070)/(0,001) = 140\text{ Pa}$.
+2. Bolha de sabão: $\Delta p = 4\gamma/R = 4(0,030)/(0,002) = 60\text{ Pa}$.
+3. Ascensão capilar: $h = 2\gamma\cos\theta/(\rho g r) = 2(0,070)(1)/((1000)(9,81)(0,0005)) = 0,0285\text{ m} = 28,5\text{ mm}$.
+O valor da bolha usa o fator quatro de duas superfícies; usar dois gama/R para uma bolha de sabão subestimaria sua pressão por um fator de dois.
 
-## Counterexample
+## Contraexemplo
 
-A student applies the droplet formula $2\gamma/R$ to a soap bubble and obtains half the correct pressure jump. A soap film has two interfaces, so a virtual cut through the bubble exposes two tension lines and the jump is $4\gamma/R$. Another counterexample is a liquid with contact angle $120^\circ$ in a capillary tube: the cosine is negative and the liquid is depressed rather than raised, so the rise formula gives a negative height and a sign interpretation is required.
+Um estudante aplica a fórmula da gota $2\gamma/R$ a uma bolha de sabão e obtém metade do salto de pressão correto. Um filme de sabão tem duas interfaces, então um corte virtual através da bolha expõe duas linhas de tensão e o salto é $4\gamma/R$. Outro contraexemplo é um líquido com ângulo de contato $120^\circ$ em um tubo capilar: o cosseno é negativo e o líquido é deprimido em vez de elevado, de modo que a fórmula da ascensão fornece uma altura negativa e é necessária uma interpretação de sinal.
 
-## Common mistake
+## Erro comum
 
-Mixing the single-interface factor of two with the soap-bubble factor of four is the most frequent error. Another mistake is to use the tube diameter in place of radius in the capillary formula, which halves the predicted rise. Forgetting to convert surface tension from mN/m to N/m causes a factor of one thousand error in pressure and height. Finally, assuming a contact angle of zero is only justified for a perfectly wetting liquid on a clean surface.
+Misturar o fator dois de interface única com o fator quatro da bolha de sabão é o erro mais frequente. Outro erro é usar o diâmetro do tubo em vez do raio na fórmula capilar, o que reduz pela metade a ascensão prevista. Esquecer de converter a tensão superficial de mN/m para N/m causa um erro de fator mil na pressão e na altura. Por fim, assumir um ângulo de contato de zero só é justificado para um líquido que molha perfeitamente uma superfície limpa.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Hydrostatic equilibrium and buoyancy and Curvature of curves and surfaces. It provides the foundation for droplet breakup, wetting, capillary-driven flow and multiphase fluid mechanics.
+Esta aula baseia-se em Equilíbrio hidrostático e empuxo e Curvatura de curvas e superfícies. Ela fornece a base para a ruptura de gotas, molhamento, escoamento impulsionado por capilaridade e mecânica dos fluidos multifásicos.

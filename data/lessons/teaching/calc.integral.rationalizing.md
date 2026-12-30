@@ -1,37 +1,37 @@
-# Rationalizing substitutions
+# Substituições racionalizantes
 
-## Roots in the integrand
-
-
-
-A single square root can be removed by substitution.
-
-Set the root equal to a new variable and solve for x.
-
-The differential changes accordingly.
-
-A single root is removed by naming it as a new variable. Solving for x makes the differential a polynomial in that variable, so the integrand becomes rational.
-
-## The rationalizing substitution
+## Raízes no integrando
 
 
 
-Higher roots require the corresponding power substitution.
+Uma única raiz quadrada pode ser removida por substituição.
 
-The integrand becomes rational in the new variable.
+Iguale a raiz a uma nova variável e resolva para x.
 
-Partial fractions may finish the rational integral.
+O diferencial muda de acordo.
 
-The substitution is chosen to match the index of the root. After the change the integral contains no radicals and can be finished by standard techniques.
+Uma única raiz é removida ao nomeá-la como uma nova variável. Resolver para x torna o diferencial um polinômio nessa variável, de modo que o integrando se torna racional.
 
-## Back-substituting
+## A substituição racionalizante
 
 
 
-Express the antiderivative in the new variable first.
+Raízes de ordem superior exigem a substituição de potência correspondente.
 
-Replace the new variable with the original root.
+O integrando se torna racional na nova variável.
 
-Check the domain where the root is defined.
+Frações parciais podem concluir a integral racional.
 
-The final answer must be written in the original variable. Also check where the root is real, because the substitution is only valid on that domain.
+A substituição é escolhida para corresponder ao índice da raiz. Após a mudança, a integral não contém radicais e pode ser concluída por técnicas padrão.
+
+## Substituição inversa
+
+
+
+Expresse primeiro a primitiva na nova variável.
+
+Substitua a nova variável pela raiz original.
+
+Verifique o domínio onde a raiz está definida.
+
+A resposta final deve ser escrita na variável original. Verifique também onde a raiz é real, pois a substituição só é válida nesse domínio.

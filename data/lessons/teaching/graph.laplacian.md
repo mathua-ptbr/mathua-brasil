@@ -1,15 +1,15 @@
-# The Laplacian Matrix
+# A Matriz Laplaciana
 
-**Laplacian:** For a graph with degree matrix $D$ and adjacency matrix $A$, the Laplacian is $L = D - A$. Its diagonal entry $L_{ii}$ is the degree of vertex $i$.
+**Laplaciana:** Para um grafo com matriz de graus $D$ e matriz de adjacência $A$, a laplaciana é $L = D - A$. Sua entrada diagonal $L_{ii}$ é o grau do vértice $i$.
 
-## Degrees on the diagonal
+## Graus na diagonal
 
-The Laplacian has the vertex degrees on the diagonal, $-1$ in entry $(i,j)$ when $i$ and $j$ are adjacent, and 0 otherwise. Every row and column sums to zero, so the all-ones vector is an eigenvector with eigenvalue zero. The matrix is symmetric and positive semidefinite, because the quadratic form $x^{\top} L x$ equals the sum of $(x_i - x_j)^2$ over all edges. The name comes from the discrete analogue of the continuous Laplacian.
+A laplaciana tem os graus dos vértices na diagonal, $-1$ na entrada $(i,j)$ quando $i$ e $j$ são adjacentes, e 0 caso contrário. Cada linha e cada coluna somam zero, então o vetor de todos os uns é um autovetor com autovalor zero. A matriz é simétrica e semidefinida positiva, porque a forma quadrática $x^{\top} L x$ é igual à soma de $(x_i - x_j)^2$ sobre todas as arestas. O nome vem do análogo discreto da laplaciana contínua.
 
-## Worked: zero eigenvalues
+## Resolvido: autovalores nulos
 
-The multiplicity of the eigenvalue zero equals the number of connected components of the graph. If the graph is connected, only the all-ones vector lies in the kernel, so zero has multiplicity one. Two disjoint edges have two components, and the kernel is spanned by one indicator vector per component, so zero has multiplicity two and the Laplacian eigenvalues are 0, 0, 1, 1. Counting zero eigenvalues is therefore a matrix test for connectivity.
+A multiplicidade do autovalor zero é igual ao número de componentes conexas do grafo. Se o grafo é conexo, apenas o vetor de todos os uns está no núcleo, então zero tem multiplicidade um. Duas arestas disjuntas têm duas componentes, e o núcleo é gerado por um vetor indicador por componente, então zero tem multiplicidade dois e os autovalores da laplaciana são 0, 0, 1, 1. Contar autovalores nulos é, portanto, um teste matricial para a conexidade.
 
-## Using the Laplacian
+## Usando a laplaciana
 
-Writing the quadratic form as a sum over edges makes the Laplacian a bridge between linear algebra and graph structure. The matrix-tree theorem reads the number of spanning trees from a cofactor of $L$. Its second-smallest eigenvalue measures how well connected the graph is and controls the speed of random walks and the quality of spectral partitions, which is why the Laplacian appears in clustering and in the analysis of electrical networks.
+Escrever a forma quadrática como uma soma sobre as arestas faz da laplaciana uma ponte entre a álgebra linear e a estrutura do grafo. O teorema da matriz-árvore lê o número de árvores geradoras a partir de um cofator de $L$. Seu segundo menor autovalor mede quão bem conectado o grafo está e controla a velocidade das caminhadas aleatórias e a qualidade das partições espectrais, razão pela qual a laplaciana aparece em agrupamento e na análise de redes elétricas.

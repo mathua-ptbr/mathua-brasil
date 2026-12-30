@@ -1,15 +1,15 @@
-# Comparison and Ratio Tests
+# Testes da comparação e da razão
 
-**Comparison and ratio tests:** criteria that decide convergence of a series by bounding its terms by those of a known series, or by the limiting ratio of successive terms.
+**Testes da comparação e da razão:** critérios que decidem a convergência de uma série limitando seus termos pelos de uma série conhecida, ou pela razão limite entre termos sucessivos.
 
-## The comparison test
+## O teste da comparação
 
-If the terms of a series are nonnegative and no larger than the terms of a series already known to converge, then the partial sums of the first are bounded by those of the second, so the first converges as well. Reversing the inequality the other way, if the terms dominate those of a known divergent series, the larger series diverges too. The test works because a series of nonnegative terms is controlled entirely by the boundedness of its partial sums, so a termwise bound transfers that boundedness in the right direction.
+Se os termos de uma série são não negativos e não maiores que os termos de uma série já conhecida como convergente, então as somas parciais da primeira são limitadas pelas da segunda, de modo que a primeira também converge. Invertendo a desigualdade no outro sentido, se os termos dominam os de uma série divergente conhecida, a série maior também diverge. O teste funciona porque uma série de termos não negativos é controlada inteiramente pela limitação de suas somas parciais, de modo que uma limitação termo a termo transfere essa limitação na direção correta.
 
-## The ratio test
+## O teste da razão
 
-The ratio test looks at the limit of the absolute ratio of successive terms. If that limit is less than one, the terms eventually shrink at least geometrically, so the series converges absolutely. If the limit is greater than one, the terms eventually grow and cannot tend to zero, so the series diverges. The value one is the inconclusive boundary: the harmonic series and the convergent series of reciprocal squares both have ratio limit one while behaving oppositely, so the test can say nothing there.
+O teste da razão examina o limite da razão absoluta entre termos sucessivos. Se esse limite é menor que um, os termos eventualmente decrescem ao menos geometricamente, de modo que a série converge absolutamente. Se o limite é maior que um, os termos eventualmente crescem e não podem tender a zero, de modo que a série diverge. O valor um é a fronteira inconclusiva: a série harmônica e a série convergente dos inversos dos quadrados têm ambas limite da razão igual a um, embora se comportem de modo oposto, de modo que o teste nada pode afirmar nesse caso.
 
-## The root test and the boundary
+## O teste da raiz e a fronteira
 
-The root test takes the limit of the n-th root of the absolute term and applies the same thresholds: below one converges, above one diverges, exactly one is inconclusive. It is most useful when the terms contain n-th powers, where the root removes the exponent. Both tests share the boundary at one, and the p-series supplies the answer there: the reciprocal n-th powers converge exactly when the exponent exceeds one, so the boundary case must be settled separately by comparison.
+O teste da raiz toma o limite da raiz n-ésima do termo absoluto e aplica os mesmos limiares: abaixo de um converge, acima de um diverge, exatamente um é inconclusivo. É mais útil quando os termos contêm potências n-ésimas, em que a raiz elimina o expoente. Ambos os testes compartilham a fronteira em um, e a p-série fornece a resposta nesse ponto: as potências n-ésimas inversas convergem exatamente quando o expoente excede um, de modo que o caso da fronteira deve ser resolvido separadamente por comparação.

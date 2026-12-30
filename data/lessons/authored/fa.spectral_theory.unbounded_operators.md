@@ -1,41 +1,41 @@
-# Unbounded operators
+# Operadores não limitados
 
-Unbounded operators arise as differential operators, multiplication by growing functions and generators of semigroups. They are defined only on a dense domain, and the central issues are closedness, graph norms, adjoints and self-adjoint extensions.
+Operadores não limitados surgem como operadores diferenciais, multiplicação por funções que crescem e geradores de semigrupos. Eles são definidos apenas em um domínio denso, e as questões centrais são a fechabilidade, as normas de gráfico, os adjuntos e as extensões autoadjuntas.
 
-## Closed operators and graph norms
+## Operadores fechados e normas de gráfico
 
-Let $H,K$ be Hilbert spaces and let $T:\operatorname{dom}T\subseteq H\to K$ be a linear operator with dense domain. The graph of $T$ is $\Gamma(T)=\{(x,Tx):x\in\operatorname{dom}T\}\subseteq H\oplus K$ with norm $\|(x,y)\|=(\|x\|^2+\|y\|^2)^{1/2}$. Then $T$ is **closed** when $\Gamma(T)$ is a closed subspace of $H\oplus K$; equivalently whenever $x_n\in\operatorname{dom}T$ satisfies $x_n\to x$ and $Tx_n\to y$, one has $x\in\operatorname{dom}T$ and $Tx=y$. The graph norm on $\operatorname{dom}T$ is $\|x\|_G=(\|x\|^2+\|Tx\|^2)^{1/2}$; it makes $\operatorname{dom}T$ a Hilbert space exactly when $T$ is closed. If $\|x\|=sp$ and $\|Tx\|=sq$ where $s=5$ and $(p,q)=(12,35)$ is a Pythagorean pair with hypotenuse 37, the graph norm is $5\cdot37=185$. The graph norm is strictly stronger than the original norm whenever $T$ is unbounded, and a bounded operator on all of $H$ is automatically closed because its graph is the continuous image of $H$.
+Sejam $H,K$ espaços de Hilbert e seja $T:\operatorname{dom}T\subseteq H\to K$ um operador linear com domínio denso. O gráfico de $T$ é $\Gamma(T)=\{(x,Tx):x\in\operatorname{dom}T\}\subseteq H\oplus K$ com norma $\|(x,y)\|=(\|x\|^2+\|y\|^2)^{1/2}$. Então $T$ é **fechado** quando $\Gamma(T)$ é um subespaço fechado de $H\oplus K$; equivalentemente, sempre que $x_n\in\operatorname{dom}T$ satisfaz $x_n\to x$ e $Tx_n\to y$, tem-se $x\in\operatorname{dom}T$ e $Tx=y$. A norma de gráfico em $\operatorname{dom}T$ é $\|x\|_G=(\|x\|^2+\|Tx\|^2)^{1/2}$; ela faz de $\operatorname{dom}T$ um espaço de Hilbert exatamente quando $T$ é fechado. Se $\|x\|=sp$ e $\|Tx\|=sq$ onde $s=5$ e $(p,q)=(12,35)$ é um par pitagórico com hipotenusa 37, a norma de gráfico é $5\cdot37=185$. A norma de gráfico é estritamente mais forte que a norma original sempre que $T$ é não limitado, e um operador limitado em todo o $H$ é automaticamente fechado porque seu gráfico é a imagem contínua de $H$.
 
-## Multiplication operators and unboundedness
+## Operadores de multiplicação e não limitação
 
-Let $(\Omega,\mu)$ be a measure space and let $f:\Omega\to\mathbb{C}$ be measurable.
+Seja $(\Omega,\mu)$ um espaço de medida e seja $f:\Omega\to\mathbb{C}$ mensurável.
 
-## Theorem
+## Teorema
 
-The multiplication operator $M_f$ on $L^2(\Omega,\mu)$ has domain $\operatorname{dom}M_f=\{g\in L^2:fg\in L^2\}$, which is always dense.
+O operador de multiplicação $M_f$ em $L^2(\Omega,\mu)$ tem domínio $\operatorname{dom}M_f=\{g\in L^2:fg\in L^2\}$, que é sempre denso.
 
-### Proof sketch
+### Esboço da prova
 
-The sets where $|f|\le N$ increase to $\Omega$, so the truncated functions $g\mathbf{1}_{|f|\le N}$ are in the domain and converge to $g$ in $L^2$.
+Os conjuntos onde $|f|\le N$ crescem para $\Omega$, então as funções truncadas $g\mathbf{1}_{|f|\le N}$ estão no domínio e convergem para $g$ em $L^2$.
 
-The operator $M_f$ is closed, is bounded iff $f\in L^\infty$, and then $\|M_f\|=\|f\|_\infty$. It is self-adjoint iff $f$ is real-valued almost everywhere.
+O operador $M_f$ é fechado, é limitado se e somente se $f\in L^\infty$, e então $\|M_f\|=\|f\|_\infty$. Ele é autoadjunto se e somente se $f$ é real quase em toda parte.
 
-## Worked example
+## Exemplo resolvido
 
-For the multiplication operator by $f(t)=a t$ on $L^2(0,b)$ with $a=4$ and $b=9$ the essential supremum of $|f|$ is $a b=36$, so the norm of the bounded multiplication operator is 36; on $L^2(\mathbb{R})$ multiplication by $t$ is unbounded because its essential supremum is infinite. Its spectrum is the essential range of $f$, and $M_f$ has an eigenvalue $\lambda$ only when the level set $\{f=\lambda\}$ has positive measure.
+Para o operador de multiplicação por $f(t)=a t$ em $L^2(0,b)$ com $a=4$ e $b=9$, o supremo essencial de $|f|$ é $a b=36$, então a norma do operador de multiplicação limitado é 36; em $L^2(\mathbb{R})$ a multiplicação por $t$ é não limitada porque seu supremo essencial é infinito. Seu espectro é a imagem essencial de $f$, e $M_f$ tem um autovalor $\lambda$ apenas quando o conjunto de nível $\{f=\lambda\}$ tem medida positiva.
 
-## Adjoints, deficiency indices and extensions
+## Adjuntos, índices de deficiência e extensões
 
-For a densely defined operator $T$ its adjoint has domain $\operatorname{dom}T^*=\{y\in K:\exists z\in H\text{ with }\langle Tx,y\rangle=\langle x,z\rangle\ \forall x\in\operatorname{dom}T\}$ and $T^*y=z$. Then $T\subseteq T^*$ iff $T$ is symmetric. A closed symmetric operator has deficiency indices $m=\dim\ker(T^*-iI)$ and $n=\dim\ker(T^*+iI)$ and admits a self-adjoint extension iff $m=n$; it is self-adjoint iff $m=n=0$. The minimal operator $d^n/dx^n$ on an interval with domain $C_c^\infty$ has deficiency indices $(n,n)$, so its deficiency sum is $2n$. A direct sum of $k=10$ copies with $n=4$ has deficiency sum $2\cdot10\cdot4=80$. Choosing a self-adjoint domain amounts to choosing boundary conditions; the differential expression alone does not determine a self-adjoint operator.
+Para um operador densamente definido $T$, seu adjunto tem domínio $\operatorname{dom}T^*=\{y\in K:\exists z\in H\text{ com }\langle Tx,y\rangle=\langle x,z\rangle\ \forall x\in\operatorname{dom}T\}$ e $T^*y=z$. Então $T\subseteq T^*$ se e somente se $T$ é simétrico. Um operador simétrico fechado tem índices de deficiência $m=\dim\ker(T^*-iI)$ e $n=\dim\ker(T^*+iI)$ e admite uma extensão autoadjunta se e somente se $m=n$; ele é autoadjunto se e somente se $m=n=0$. O operador minimal $d^n/dx^n$ em um intervalo com domínio $C_c^\infty$ tem índices de deficiência $(n,n)$, então sua soma de deficiência é $2n$. Uma soma direta de $k=10$ cópias com $n=4$ tem soma de deficiência $2\cdot10\cdot4=80$. Escolher um domínio autoadjunto equivale a escolher condições de contorno; a expressão diferencial sozinha não determina um operador autoadjunto.
 
-## Counterexample
+## Contraexemplo
 
-Let $H=\ell^2$ with domain $D$ equal to the finite linear combinations of the standard basis vectors, which is dense in $\ell^2$. Define $T(\sum_{k=1}^N a_k e_k)=(\sum_{k=1}^N a_k)e_1$. Then $T$ is unbounded: the unit vector $x_N=N^{-1/2}\sum_{k=1}^N e_k$ has $\|Tx_N\|=\sqrt N\to\infty$. Moreover $T$ is not closable: the vectors $y_N=N^{-1}\sum_{k=1}^N e_k$ satisfy $\|y_N\|^2=1/N\to0$ and $\|Ty_N-e_1\|=0$, so the closure of the graph would contain both $(0,0)$ and $(0,e_1)$. Hence not every densely defined operator has a closure or a dense adjoint domain.
+Seja $H=\ell^2$ com domínio $D$ igual às combinações lineares finitas dos vetores da base padrão, que é denso em $\ell^2$. Defina $T(\sum_{k=1}^N a_k e_k)=(\sum_{k=1}^N a_k)e_1$. Então $T$ é não limitado: o vetor unitário $x_N=N^{-1/2}\sum_{k=1}^N e_k$ tem $\|Tx_N\|=\sqrt N\to\infty$. Além disso, $T$ não é fechável: os vetores $y_N=N^{-1}\sum_{k=1}^N e_k$ satisfazem $\|y_N\|^2=1/N\to0$ e $\|Ty_N-e_1\|=0$, então o fecho do gráfico conteria tanto $(0,0)$ quanto $(0,e_1)$. Portanto, nem todo operador densamente definido tem um fecho ou um domínio adjunto denso.
 
-### Common mistake
+### Erro comum
 
-Treating an unbounded operator as if it were defined and bounded on the whole Hilbert space, or forgetting the domain when writing adjoints and products. An unbounded operator is a pair $(T,\operatorname{dom}T)$; changing the domain can change symmetry, closedness and self-adjointness.
+Tratar um operador não limitado como se estivesse definido e limitado em todo o espaço de Hilbert, ou esquecer o domínio ao escrever adjuntos e produtos. Um operador não limitado é um par $(T,\operatorname{dom}T)$; mudar o domínio pode alterar a simetria, a fechabilidade e a autoadjunção.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Adjoint operators, Symmetric operators and domain conditions and Hilbert-space geometry. It prepares Stone's theorem, spectral theorem for unbounded self-adjoint operators and strongly continuous semigroups.
+Esta aula se baseia em Operadores adjuntos, Operadores simétricos e condições de domínio e geometria de espaços de Hilbert. Ela prepara o teorema de Stone, o teorema espectral para operadores autoadjuntos não limitados e semigrupos fortemente contínuos.

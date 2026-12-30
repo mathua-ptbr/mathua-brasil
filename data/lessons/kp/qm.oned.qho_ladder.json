@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ladder operator definitions and commutation algebra",
-    "section": "Ladder operator definitions and commutation algebra",
+    "label": "Definições dos operadores escada e álgebra de comutação",
+    "section": "Definições dos operadores escada e álgebra de comutação",
     "subgoals": [
-      "Evaluate commutators [a, a^dagger] = 1, [N, a] = -a and [N, a^dagger] = a^dagger in algebraic expressions",
-      "Express x, p and H = hbar omega (a^dagger a + 1/2) cleanly in terms of a and a^dagger",
-      "Compute expectation values of operator products such as a a^dagger and a^dagger a on Fock states"
+      "Calcular os comutadores [a, a^dagger] = 1, [N, a] = -a e [N, a^dagger] = a^dagger em expressões algébricas",
+      "Expressar x, p e H = hbar omega (a^dagger a + 1/2) de forma limpa em termos de a e a^dagger",
+      "Calcular valores esperados de produtos de operadores como a a^dagger e a^dagger a em estados de Fock"
     ]
   },
   {
-    "label": "Action on Fock number states",
-    "section": "Action on Fock number states",
+    "label": "Ação sobre os estados de número de Fock",
+    "section": "Ação sobre os estados de número de Fock",
     "subgoals": [
-      "Apply a|n> = sqrt(n)|n-1> and a^dagger|n> = sqrt(n+1)|n+1> repeatedly to compute normalization factors",
-      "Compute norm squared of linear combinations like (c_1 a + c_2 a^dagger)|n>",
-      "Determine eigenvalues of H and N for superpositions of Fock states"
+      "Aplicar a|n> = sqrt(n)|n-1> e a^dagger|n> = sqrt(n+1)|n+1> repetidamente para calcular fatores de normalização",
+      "Calcular a norma ao quadrado de combinações lineares como (c_1 a + c_2 a^dagger)|n>",
+      "Determinar os autovalores de H e N para superposições de estados de Fock"
     ]
   },
   {
-    "label": "Matrix elements, uncertainty products and selection rules",
-    "section": "Matrix elements, uncertainty products and selection rules",
+    "label": "Elementos de matriz, produtos de incerteza e regras de seleção",
+    "section": "Elementos de matriz, produtos de incerteza e regras de seleção",
     "subgoals": [
-      "Calculate nonzero matrix elements <m|x|n>, <m|p|n> and <m|x^2|n> using ladder selection rules",
-      "Evaluate exact variance <x^2> = (n + 1/2) x_0^2 and uncertainty product sigma_x sigma_p = (n + 1/2) hbar",
-      "Compute <n|x^4|n> via normal ordering of (a + a^dagger)^4 for anharmonic perturbation shifts"
+      "Calcular os elementos de matriz não nulos <m|x|n>, <m|p|n> e <m|x^2|n> usando as regras de seleção dos operadores escada",
+      "Calcular a variância exata <x^2> = (n + 1/2) x_0^2 e o produto de incerteza sigma_x sigma_p = (n + 1/2) hbar",
+      "Calcular <n|x^4|n> por meio da ordenação normal de (a + a^dagger)^4 para deslocamentos perturbativos anarmônicos"
     ]
   }
 ]

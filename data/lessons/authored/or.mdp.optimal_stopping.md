@@ -1,51 +1,51 @@
-# Optimal stopping and the secretary problem
+# Parada ótima e o problema da secretária
 
-Optimal stopping problems decide when to stop a stochastic process and collect a reward, balancing the value of stopping now against the expected value of continuing. The dynamic programming principle compares immediate stopping payoff with continuation value. The secretary problem is the classic no-information stopping problem where candidates arrive in random order, a decision to accept is irrevocable and the goal is to select the best applicant.
+Problemas de parada ótima decidem quando interromper um processo estocástico e coletar uma recompensa, equilibrando o valor de parar agora contra o valor esperado de continuar. O princípio da programação dinâmica compara o pagamento imediato de parada com o valor de continuação. O problema da secretária é o clássico problema de parada sem informação, em que candidatos chegam em ordem aleatória, a decisão de aceitar é irrevogável e o objetivo é selecionar o melhor candidato.
 
-## Definition and notation
+## Definição e notação
 
-Let $(X_t)_{t \ge 0}$ be a Markov process observed sequentially, $g(x)$ the reward for stopping in state $x$ and $\mathcal{F}_t$ the history up to time $t$. A stopping time $\tau$ is a random time whose event $\{\tau \le t\}$ depends only on information available up to $t$. The optimal stopping value over a finite horizon $T$ satisfies the dynamic programming recursion
-$$V_T(x) = g(x) \quad \text{at the final decision}, \qquad V_t(x) = \max\left\{ g(x),\; \mathbb{E}\left[V_{t+1}(X_{t+1}) \mid X_t = x\right] \right\}.$$
-For an infinite horizon with discount factor $\beta < 1$, the recursion is $V(x) = \max\{g(x), \beta \mathbb{E}[V(X_1) \mid X_0 = x]\}$. For two-stage backward induction, if continuing yields equally likely values $a,b,c$, continuation value is $(a+b+c)/3$ and optimal value is $\max\{v, (a+b+c)/3\}$.
+Seja $(X_t)_{t \ge 0}$ um processo de Markov observado sequencialmente, $g(x)$ a recompensa por parar no estado $x$ e $\mathcal{F}_t$ o histórico até o tempo $t$. Um tempo de parada $\tau$ é um tempo aleatório cujo evento $\{\tau \le t\}$ depende apenas da informação disponível até $t$. O valor de parada ótima em um horizonte finito $T$ satisfaz a recursão de programação dinâmica
+$$V_T(x) = g(x) \quad \text{na decisão final}, \qquad V_t(x) = \max\left\{ g(x),\; \mathbb{E}\left[V_{t+1}(X_{t+1}) \mid X_t = x\right] \right\}.$$
+Para um horizonte infinito com fator de desconto $\beta < 1$, a recursão é $V(x) = \max\{g(x), \beta \mathbb{E}[V(X_1) \mid X_0 = x]\}$. Para indução retroativa em dois estágios, se continuar produz valores igualmente prováveis $a,b,c$, o valor de continuação é $(a+b+c)/3$ e o valor ótimo é $\max\{v, (a+b+c)/3\}$.
 
-In the secretary problem with $n$ applicants in uniformly random order, a threshold policy rejects the first $r$ applicants and then accepts the next applicant who is the best seen so far. The probability of selecting the overall best is
+No problema da secretária com $n$ candidatos em ordem uniformemente aleatória, uma política de limiar rejeita os primeiros $r$ candidatos e então aceita o próximo candidato que seja o melhor visto até o momento. A probabilidade de selecionar o melhor global é
 $$P_n(r) = \frac{r}{n} \sum_{j=r}^{n-1} \frac{1}{j}.$$
-The optimal cutoff $r^*$ maximizes this probability over $1 \le r \le n-1$ and for large $n$ is approximately $n/e$.
+O corte ótimo $r^*$ maximiza essa probabilidade para $1 \le r \le n-1$ e, para $n$ grande, é aproximadamente $n/e$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Optimal stopping assumptions include: a known stochastic process or distribution, observed state, ability to stop only at decision epochs, reward $g$ realized upon stopping, no recall of rejected opportunities and optimization of expected reward. The secretary problem adds a uniformly random arrival order of $n$ applicants, only relative rank information (no cardinal scores), irrevocable decisions and the objective of choosing the single best applicant. It assumes the decision maker learns whether each applicant is the best so far but not whether they are best overall.
+As hipóteses de parada ótima incluem: um processo estocástico ou distribuição conhecida, estado observado, capacidade de parar apenas em épocas de decisão, recompensa $g$ realizada ao parar, ausência de recordação de oportunidades rejeitadas e otimização da recompensa esperada. O problema da secretária acrescenta uma ordem de chegada uniformemente aleatória de $n$ candidatos, apenas informação de ordem relativa (sem pontuações cardinais), decisões irrevogáveis e o objetivo de escolher o único melhor candidato. Ele supõe que o tomador de decisão descobre se cada candidato é o melhor até o momento, mas não se é o melhor global.
 
-The Bellman recursion follows from the principle of optimality at the first decision time. At state $x$, either stop and receive $g(x)$ or continue; after continuing, nature transitions to a next state and the decision maker acts optimally thereafter, yielding conditional expectation of $V_{t+1}$. Taking the larger of the two alternatives gives the value. Existence of optimal stopping times under integrability conditions follows from martingale theory and backward induction in finite horizon.
+A recursão de Bellman decorre do princípio de otimalidade no primeiro instante de decisão. No estado $x$, ou se para e recebe $g(x)$, ou se continua; após continuar, a natureza transita para um próximo estado e o tomador de decisão age otimamente a partir daí, produzindo a esperança condicional de $V_{t+1}$. Tomar o maior dos dois valores fornece o valor. A existência de tempos de parada ótimos sob condições de integrabilidade decorre da teoria de martingais e da indução retroativa em horizonte finito.
 
-For the secretary problem, condition on the overall best applicant being in position $j$. Under the threshold policy, if $j \le r$ the best was rejected and success probability is zero. If $j > r$, the policy selects the applicant at position $j$ exactly when the best among positions $1,\dots,j-1$ occurs within the rejected first $r$ positions. Among the first $j-1$ positions, the best is equally likely to occupy any one of those positions, so the probability it lies in the first $r$ is $r/(j-1)$. Summing over $j = r+1,\dots,n$ with probability $1/n$ of the best being at position $j$ gives
+Para o problema da secretária, condicione ao melhor candidato global estar na posição $j$. Sob a política de limiar, se $j \le r$, o melhor foi rejeitado e a probabilidade de sucesso é zero. Se $j > r$, a política seleciona o candidato na posição $j$ exatamente quando o melhor entre as posições $1,\dots,j-1$ ocorre dentro das primeiras $r$ posições rejeitadas. Entre as primeiras $j-1$ posições, o melhor tem igual probabilidade de ocupar qualquer uma delas, de modo que a probabilidade de estar nas primeiras $r$ é $r/(j-1)$. Somando sobre $j = r+1,\dots,n$ com probabilidade $1/n$ de o melhor estar na posição $j$, obtém-se
 $$P_n(r) = \sum_{j=r+1}^{n} \frac{1}{n}\frac{r}{j-1} = \frac{r}{n}\sum_{k=r}^{n-1}\frac{1}{k}.$$
-Maximizing over $r$ yields the discrete optimal cutoff; the continuous approximation replacing the sum by an integral gives $r/n \approx 1/e$.
+Maximizar em relação a $r$ fornece o corte ótimo discreto; a aproximação contínua que substitui a soma por uma integral dá $r/n \approx 1/e$.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-For a finite-horizon stopping problem, start at the last decision epoch with value equal to stop payoff, then work backward computing continuation expectation and taking the maximum. Record the stopping region where stop payoff is at least continuation value. For the secretary problem, evaluate $P_n(r)$ for every integer $r = 1,\dots,n-1$ and choose the maximizing $r$, keeping the first in case of ties. For two-stage problems, compute the average of possible continuation outcomes and compare with the current offer.
+Para um problema de parada em horizonte finito, comece na última época de decisão com valor igual ao pagamento de parada, depois trabalhe de trás para frente calculando a esperança de continuação e tomando o máximo. Registre a região de parada onde o pagamento de parada é pelo menos o valor de continuação. Para o problema da secretária, avalie $P_n(r)$ para todo inteiro $r = 1,\dots,n-1$ e escolha o $r$ maximizador, mantendo o primeiro em caso de empate. Para problemas de dois estágios, calcule a média dos possíveis resultados de continuação e compare com a oferta atual.
 
-Worked example. In a secretary problem with $n = 5$ applicants, suppose the policy rejects the first $r = 2$ applicants and then accepts the first subsequent record. The success probability is
-$$P_5(2) = \frac{2}{5}\left(\frac{1}{2} + \frac{1}{3} + \frac{1}{4}\right) = \frac{2}{5} \times \frac{13}{12} = \frac{26}{60} \approx 0.4333.$$
-Checking other cutoffs: $r=1$ gives $(1/5)(1+1/2+1/3+1/4) \approx 0.4167$, $r=3$ gives $(3/5)(1/3+1/4)=0.3500$ and $r=4$ gives $(4/5)(1/4)=0.2000$. Thus $r^* = 2$ is optimal for $n = 5$.
+Exemplo resolvido. Em um problema da secretária com $n = 5$ candidatos, suponha que a política rejeite os primeiros $r = 2$ candidatos e então aceite o primeiro recorde subsequente. A probabilidade de sucesso é
+$$P_5(2) = \frac{2}{5}\left(\frac{1}{2} + \frac{1}{3} + \frac{1}{4}\right) = \frac{2}{5} \times \frac{13}{12} = \frac{26}{60} \approx 0{,}4333.$$
+Verificando outros cortes: $r=1$ dá $(1/5)(1+1/2+1/3+1/4) \approx 0{,}4167$, $r=3$ dá $(3/5)(1/3+1/4)=0{,}3500$ e $r=4$ dá $(4/5)(1/4)=0{,}2000$. Assim, $r^* = 2$ é ótimo para $n = 5$.
 
-For a two-stage optimal-stopping problem, suppose a current offer is $v = 40$. If the planner continues, the final offer is equally likely to be 20, 50 or 80. The continuation value is
-$$\frac{20 + 50 + 80}{3} = 50.00,$$
-so the optimal expected payoff is $\max(40, 50) = 50.00$ and the planner should continue.
+Para um problema de parada ótima em dois estágios, suponha que a oferta atual seja $v = 40$. Se o planejador continuar, a oferta final é igualmente provável de ser 20, 50 ou 80. O valor de continuação é
+$$\frac{20 + 50 + 80}{3} = 50{,}00,$$
+de modo que o pagamento esperado ótimo é $\max(40, 50) = 50{,}00$ e o planejador deve continuar.
 
-## Counterexample
+## Contraexemplo
 
-A stopping rule that ignores time remaining or future information can be suboptimal. In the two-stage example, accepting the current offer 63 merely because it exceeds the average of all possible offers can be worse than continuing if the true continuation distribution is favorable; conversely, always continuing at the last stage forfeits guaranteed positive rewards. The dynamic program must compare stop and continue values at the actual information set.
+Uma regra de parada que ignora o tempo restante ou a informação futura pode ser subótima. No exemplo de dois estágios, aceitar a oferta atual 63 apenas porque ela excede a média de todas as ofertas possíveis pode ser pior do que continuar se a verdadeira distribuição de continuação for favorável; inversamente, continuar sempre no último estágio abre mão de recompensas positivas garantidas. O programa dinâmico deve comparar os valores de parar e continuar no conjunto de informação real.
 
-Another counterexample is applying the secretary cutoff to problems where cardinal values are observed and recall is allowed. With full cardinal values and recall, one can wait and choose the maximum among all observed values, achieving a different and generally higher success probability. The no-information, no-recall assumptions are essential to the secretary formula. Similarly, adversarial arrival order rather than uniformly random order can make the threshold strategy fail badly.
+Outro contraexemplo é aplicar o corte do problema da secretária a problemas em que valores cardinais são observados e a recordação é permitida. Com valores cardinais completos e recordação, pode-se esperar e escolher o máximo entre todos os valores observados, alcançando uma probabilidade de sucesso diferente e geralmente maior. As hipóteses de ausência de informação e de recordação são essenciais para a fórmula da secretária. De modo semelhante, uma ordem de chegada adversarial em vez de uniformemente aleatória pode fazer a estratégia de limiar falhar gravemente.
 
-## Common mistakes
+## Erros comuns
 
-Students often interpret $r$ in the secretary formula as the number of acceptances or confuse $r$ with the probability threshold. Here $r$ is the number of initial applicants rejected before any can be accepted. Another mistake omits the first rejected period from the sum, using $j=r+1$ in the denominator rather than $k = j-1$ starting at $r$.
+Os estudantes frequentemente interpretam $r$ na fórmula da secretária como o número de aceitações ou confundem $r$ com o limiar de probabilidade. Aqui $r$ é o número de candidatos iniciais rejeitados antes que qualquer um possa ser aceito. Outro erro omite o primeiro período rejeitado da soma, usando $j=r+1$ no denominador em vez de $k = j-1$ começando em $r$.
 
-In dynamic stopping recursions, a common error uses the expected maximum of future offers as if foresight were available. Optimal stopping compares stop value with expected continuation value under optimal future decisions, not the expected value of a clairvoyant maximum. Finally, students forget to discount continuation value when the infinite-horizon formulation uses $\beta < 1$.
+Nas recursões de parada dinâmica, um erro comum usa o máximo esperado das ofertas futuras como se a previsão estivesse disponível. A parada ótima compara o valor de parar com o valor esperado de continuação sob decisões futuras ótimas, não o valor esperado de um máximo clarividente. Por fim, os estudantes esquecem de descontar o valor de continuação quando a formulação de horizonte infinito usa $\beta < 1$.
 
-## Related concepts
+## Conceitos relacionados
 
-Optimal stopping builds on dynamic programming and martingale theory of stopping times. The secretary problem connects to record statistics and asymptotic cutoff $1/e$, while finite-horizon stopping recursion underlies American option pricing, search theory and sequential decision problems.
+A parada ótima baseia-se em programação dinâmica e na teoria de martingais de tempos de parada. O problema da secretária conecta-se à estatística de recordes e ao corte assintótico $1/e$, enquanto a recursão de parada em horizonte finito fundamenta a precificação de opções americanas, a teoria da busca e os problemas de decisão sequencial.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Normal rank",
-    "section": "Normal rank",
+    "label": "Posto normal",
+    "section": "Posto normal",
     "subgoals": [
-      "Subtract the dimensions",
-      "Check a curve in a surface",
-      "Check a surface in three-space"
+      "Subtrair as dimensões",
+      "Verificar uma curva em uma superfície",
+      "Verificar uma superfície no espaço tridimensional"
     ]
   },
   {
-    "label": "The boundary sphere bundle",
-    "section": "The boundary sphere bundle",
+    "label": "O fibrado esférico de fronteira",
+    "section": "O fibrado de esferas de fronteira",
     "subgoals": [
-      "Subtract one more",
-      "Check a curve in the plane",
-      "Check a surface in three-space"
+      "Subtrair mais um",
+      "Verificar uma curva no plano",
+      "Verificar uma superfície no espaço tridimensional"
     ]
   },
   {
-    "label": "Collars",
-    "section": "Collars",
+    "label": "Colares",
+    "section": "Colares",
     "subgoals": [
-      "Identify the product",
-      "Check the interval",
-      "Relate the boundary to the interior"
+      "Identificar o produto",
+      "Verificar o intervalo",
+      "Relacionar a fronteira ao interior"
     ]
   }
 ]

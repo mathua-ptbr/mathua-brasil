@@ -1,29 +1,29 @@
 [
   {
-    "label": "A bracket is a promise",
-    "section": "A bracket is a promise",
+    "label": "Um intervalo é uma promessa",
+    "section": "Um intervalo que contém a raiz é uma promessa",
     "subgoals": [
-      "State the intermediate value theorem condition",
-      "Halve a bracket by bisection",
-      "Keep the sign change at every step"
+      "Enunciar a condição do teorema do valor intermediário",
+      "Dividir um intervalo pela metade por bissecção",
+      "Manter a mudança de sinal em cada passo"
     ]
   },
   {
-    "label": "Interpolation when it is safe",
-    "section": "Interpolation when it is safe",
+    "label": "Interpolação quando é segura",
+    "section": "Interpolação quando é seguro",
     "subgoals": [
-      "Fit a line through two points",
-      "Fit a quadratic through three points",
-      "Reject an unsafe extrapolation"
+      "Ajustar uma reta por dois pontos",
+      "Ajustar uma parábola por três pontos",
+      "Rejeitar uma extrapolação insegura"
     ]
   },
   {
-    "label": "The bisection fallback",
-    "section": "The bisection fallback",
+    "label": "O recurso da bissecção",
+    "section": "O recurso de reserva da bissecção",
     "subgoals": [
-      "Fall back when interpolation breaks the bracket",
-      "State the linear worst case",
-      "Explain why the root is never lost"
+      "Recorrer à bissecção quando a interpolação quebra o intervalo",
+      "Enunciar o pior caso linear",
+      "Explicar por que a raiz nunca é perdida"
     ]
   }
 ]

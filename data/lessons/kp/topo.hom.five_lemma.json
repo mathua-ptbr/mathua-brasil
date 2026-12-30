@@ -1,29 +1,29 @@
 [
   {
-    "label": "The shape",
-    "section": "The shape",
+    "label": "A forma",
+    "section": "A forma",
     "subgoals": [
-      "Count the columns",
-      "Count the rows",
-      "Identify the middle map"
+      "Contar as colunas",
+      "Contar as linhas",
+      "Identificar a aplicação do meio"
     ]
   },
   {
-    "label": "The hypothesis",
-    "section": "The hypothesis",
+    "label": "A hipótese",
+    "section": "A hipótese",
     "subgoals": [
-      "Count the assumed isomorphisms",
-      "Locate them in the diagram",
-      "Check the outer maps"
+      "Contar os isomorfismos supostos",
+      "Localizá-los no diagrama",
+      "Verificar as aplicações externas"
     ]
   },
   {
-    "label": "The conclusion",
-    "section": "The conclusion",
+    "label": "A conclusão",
+    "section": "A conclusão",
     "subgoals": [
-      "Conclude the middle map",
-      "Apply it to a pair",
-      "Compare with the snake lemma"
+      "Concluir sobre a aplicação do meio",
+      "Aplicá-la a um par",
+      "Comparar com o lema da cobra"
     ]
   }
 ]

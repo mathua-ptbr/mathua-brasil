@@ -1,18 +1,18 @@
-# Matchings
+# Emparelhamentos
 
-**Matching:** A set of edges no two of which share a vertex. A maximum matching has the largest possible size, and a maximal matching is one that cannot be enlarged by adding another edge. Every maximum matching is maximal, but the converse fails.
+**Emparelhamento:** Um conjunto de arestas no qual duas quaisquer não compartilham um vértice. Um emparelhamento máximo tem o maior tamanho possível, e um emparelhamento maximal é aquele que não pode ser ampliado pela adição de outra aresta. Todo emparelhamento máximo é maximal, mas a recíproca é falsa.
 
-## Disjoint edges
+## Arestas disjuntas
 
-A matching pairs vertices without reusing any of them. In a path or a cycle the best is to take alternate edges; in a star every edge shares the centre, so only one edge can be chosen. The matching number $\nu(G)$ is the size of a maximum matching.
+Um emparelhamento pareia vértices sem reutilizar nenhum deles. Em um caminho ou em um ciclo, o melhor é tomar arestas alternadas; em uma estrela, todas as arestas compartilham o centro, então apenas uma aresta pode ser escolhida. O número de emparelhamento $\nu(G)$ é o tamanho de um emparelhamento máximo.
 
-## Worked: paths, cycles and stars
+## Resolvido: caminhos, ciclos e estrelas
 
-1. $P_4$ has a matching of size 2, namely the first and third edges.
-2. $P_5$ also has maximum matching size 2; one vertex must be left unmatched.
-3. $C_6$ has size 3, alternating around the cycle.
-4. $K_{1,5}$ has size 1, because all five edges meet at the centre.
+1. $P_4$ tem um emparelhamento de tamanho 2, a saber, a primeira e a terceira arestas.
+2. $P_5$ também tem tamanho de emparelhamento máximo 2; um vértice deve ficar sem par.
+3. $C_6$ tem tamanho 3, alternando ao longo do ciclo.
+4. $K_{1,5}$ tem tamanho 1, porque todas as cinco arestas se encontram no centro.
 
-## Maximum and perfect matchings
+## Emparelhamentos máximos e perfeitos
 
-A perfect matching is a matching that covers every vertex, so it exists only when the vertex count is even. Augmenting paths characterize maximum matchings: a matching is maximum exactly when there is no augmenting path between two unmatched vertices. In bipartite graphs, maximum matching is computed by augmenting paths or by reducing to flow.
+Um emparelhamento perfeito é um emparelhamento que cobre todos os vértices, portanto existe apenas quando o número de vértices é par. Caminhos aumentantes caracterizam os emparelhamentos máximos: um emparelhamento é máximo exatamente quando não existe caminho aumentante entre dois vértices sem par. Em grafos bipartidos, o emparelhamento máximo é calculado por caminhos aumentantes ou por redução a fluxo.

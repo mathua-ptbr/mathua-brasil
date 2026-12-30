@@ -1,25 +1,25 @@
-# Integrating differential forms
+# Integrando formas diferenciais
 
-A differential form is integrated by pulling it back to a parameter domain.
+Uma forma diferencial é integrada puxando-a de volta para um domínio de parâmetros.
 
-## Pulling back to a parameter domain
+## Puxando de volta para um domínio de parâmetros
 
-A parameterization maps a plane domain into a surface. The pullback substitutes it into the form.
+Uma parametrização mapeia um domínio do plano em uma superfície. O pullback a substitui na forma.
 
-The result is a multiple of the area element, so the integral becomes an ordinary double integral. Orientation is part of the data, so reversing the parameterization changes the sign.
+O resultado é um múltiplo do elemento de área, então a integral se torna uma integral dupla comum. A orientação faz parte dos dados, então inverter a parametrização muda o sinal.
 
-For the unit disk the area form pulls back to \(r\,dr\wedge d\phi\), whose integral is \(\pi\), about 3.1416.
+Para o disco unitário, a forma de área puxa de volta para \(r\,dr\wedge d\phi\), cuja integral é \(\pi\), aproximadamente 3,1416.
 
-## The integral of a two-form
+## A integral de uma dois-forma
 
-On a surface in three dimensions a two-form combines \(dy\wedge dz\), \(dz\wedge dx\) and \(dx\wedge dy\).
+Em uma superfície no espaço tridimensional, uma dois-forma combina \(dy\wedge dz\), \(dz\wedge dx\) e \(dx\wedge dy\).
 
-Integrating it gives the flux of the matching vector field through the surface. On the unit sphere the area form pulls back to \(\sin\theta\,d\theta\wedge d\phi\), whose integral is \(4\pi\).
+Integrá-la fornece o fluxo do campo vetorial correspondente através da superfície. Na esfera unitária, a forma de área puxa de volta para \(\sin\theta\,d\theta\wedge d\phi\), cuja integral é \(4\pi\).
 
-## A worked flux
+## Um fluxo resolvido
 
-Take \(\omega=x\,dy\wedge dz+y\,dz\wedge dx+z\,dx\wedge dy\) over the unit sphere, which pulls back to \(\sin\theta\,d\theta\wedge d\phi\).
+Tome \(\omega=x\,dy\wedge dz+y\,dz\wedge dx+z\,dx\wedge dy\) sobre a esfera unitária, que puxa de volta para \(\sin\theta\,d\theta\wedge d\phi\).
 
-The \(\theta\) integral from 0 to \(\pi\) gives 2 and the \(\phi\) integral gives \(2\pi\), so the flux is \(4\pi\). That is three times the volume of the unit ball.
+A integral em \(\theta\) de 0 a \(\pi\) dá 2 e a integral em \(\phi\) dá \(2\pi\), então o fluxo é \(4\pi\). Isso é três vezes o volume da bola unitária.
 
-The factor 3 is the divergence of the position field, which the divergence theorem confirms.
+O fator 3 é o divergente do campo de posição, o que o teorema da divergência confirma.

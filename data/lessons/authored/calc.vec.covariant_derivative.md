@@ -1,27 +1,27 @@
-# Covariant derivatives
+# Derivadas covariantes
 
-A covariant derivative differentiates a vector field along a direction while respecting the geometry.
+Uma derivada covariante diferencia um campo vetorial ao longo de uma direção respeitando a geometria.
 
-## Differentiating along a curve
+## Diferenciando ao longo de uma curva
 
-Along a curve the covariant derivative adds a correction to each component, built from the Christoffel symbol, the velocity and the field.
+Ao longo de uma curva, a derivada covariante acrescenta uma correção a cada componente, construída a partir do símbolo de Christoffel, da velocidade e do campo.
 
-The extra term compensates for the turning of the basis. A field that looks constant in components may still be changing.
+O termo extra compensa o giro da base. Um campo que parece constante em componentes ainda pode estar variando.
 
-In polar coordinates the field \(\partial_\phi\) differentiated along itself gives \(-r\,\partial_r\), so at \(r=3\) the correction is -3.
+Em coordenadas polares, o campo \(\partial_\phi\) diferenciado ao longo de si mesmo dá \(-r\,\partial_r\), então em \(r=3\) a correção é -3.
 
-## The covariant derivative in coordinates
+## A derivada covariante em coordenadas
 
-For each direction the derivative of a component gains a term with the symbols and the components.
+Para cada direção, a derivada de uma componente ganha um termo com os símbolos e as componentes.
 
-On a vector field the symbols act on one index. On a one-form they enter with the opposite sign. The result is a tensor.
+Sobre um campo vetorial, os símbolos atuam em um índice. Sobre uma 1-forma, eles entram com o sinal oposto. O resultado é um tensor.
 
-On the unit sphere the correction to \(\partial_\phi\) in the \(\phi\) direction has radial part \(-\sin\theta\cos\theta\), which at \(\theta=\pi/4\) is -0.5.
+Na esfera unitária, a correção a \(\partial_\phi\) na direção \(\phi\) tem parte radial \(-\sin\theta\cos\theta\), que em \(\theta=\pi/4\) é -0,5.
 
-## Parallel transport
+## Transporte paralelo
 
-A field is parallel transported when its covariant derivative along the curve vanishes.
+Um campo é transportado paralelamente quando sua derivada covariante ao longo da curva se anula.
 
-On a plane this reproduces the constant fields. On the unit sphere transport around a latitude circle at colatitude \(\theta\) rotates the field by \(2\pi(1-\cos\theta)\).
+No plano, isso reproduz os campos constantes. Na esfera unitária, o transporte ao longo de um paralelo de colatitude \(\theta\) gira o campo em \(2\pi(1-\cos\theta)\).
 
-At \(\theta=\pi/3\) the rotation is \(\pi\), a half turn. That rotation is the holonomy, which vanishes on a flat space.
+Em \(\theta=\pi/3\), a rotação é \(\pi\), meia volta. Essa rotação é a holonomia, que se anula em um espaço plano.

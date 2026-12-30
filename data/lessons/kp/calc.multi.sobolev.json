@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Sobolev norm",
-    "section": "The Sobolev norm",
+    "label": "A norma de Sobolev",
+    "section": "A norma de Sobolev",
     "subgoals": [
-      "Sum the derivative norms",
-      "Take the square root",
-      "Recognize the order-zero case"
+      "Somar as normas das derivadas",
+      "Extrair a raiz quadrada",
+      "Reconhecer o caso de ordem zero"
     ]
   },
   {
-    "label": "Embedding into continuous functions",
-    "section": "Embedding into continuous functions",
+    "label": "Imersão em funções contínuas",
+    "section": "Imersão em funções contínuas",
     "subgoals": [
-      "Compare the order with half the dimension",
-      "Check the one-dimensional case",
-      "Check the three-dimensional case"
+      "Comparar a ordem com a metade da dimensão",
+      "Verificar o caso unidimensional",
+      "Verificar o caso tridimensional"
     ]
   },
   {
-    "label": "A worked norm",
-    "section": "A worked norm",
+    "label": "Uma norma resolvida",
+    "section": "Uma norma calculada",
     "subgoals": [
-      "Integrate the square",
-      "Integrate the squared derivative",
-      "Add the two contributions"
+      "Integrar o quadrado",
+      "Integrar o quadrado da derivada",
+      "Somar as duas contribuições"
     ]
   }
 ]

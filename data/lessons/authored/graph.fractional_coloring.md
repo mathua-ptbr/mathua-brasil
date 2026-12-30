@@ -1,21 +1,21 @@
-# Fractional coloring
+# Coloração fracionária
 
-Fractional colouring allows colours to be shared, and the resulting optimum lies between the clique number and the chromatic number.
+A coloração fracionária permite que as cores sejam compartilhadas, e o ótimo resultante fica entre o número de clique e o número cromático.
 
-## The relaxation
+## A relaxação
 
-Assign a nonnegative weight to each independent set so that every vertex receives total weight at least one. The fractional chromatic number is the minimum total weight, written \(\chi_f(G)\).
+Atribua um peso não negativo a cada conjunto independente, de modo que todo vértice receba peso total pelo menos um. O número cromático fracionário é o peso total mínimo, escrito \(\chi_f(G)\).
 
-## Bounds
+## Limites
 
-Every graph satisfies \(\omega(G)\le\chi_f(G)\le\chi(G)\). For a vertex-transitive graph, \(\chi_f(G)=n/\alpha(G)\), the order divided by the independence number.
+Todo grafo satisfaz \(\omega(G)\le\chi_f(G)\le\chi(G)\). Para um grafo vértice-transitivo, \(\chi_f(G)=n/\alpha(G)\), a ordem dividida pelo número de independência.
 
-## Values
+## Valores
 
-The complete graph \(K_n\) has \(\chi_f=n\). A bipartite graph with at least one edge has \(\chi_f=2\), and the cycle \(C_5\) has \(\chi_f=5/2\). The last value is fractional even though every chromatic number is an integer.
+O grafo completo \(K_n\) tem \(\chi_f=n\). Um grafo bipartido com pelo menos uma aresta tem \(\chi_f=2\), e o ciclo \(C_5\) tem \(\chi_f=5/2\). O último valor é fracionário, embora todo número cromático seja um número inteiro.
 
-To check your understanding, weight the independent sets, compare with the clique number and compute a complete graph.
+Para verificar sua compreensão, atribua pesos aos conjuntos independentes, compare com o número de clique e calcule um grafo completo.
 
-Sharing colours across independent sets gives a linear programme whose optimum can be fractional.
+Compartilhar cores entre conjuntos independentes dá origem a um programa linear cujo ótimo pode ser fracionário.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Basic reproduction number R0",
-    "section": "Basic reproduction number R0",
+    "label": "Número básico de reprodução R0",
+    "section": "Número básico de reprodução R0",
     "subgoals": [
-      "Define R0 as expected secondary cases from one case in a fully susceptible population",
-      "Compute R0=beta/gamma from rates with units cancelled",
-      "Distinguish R0 from the effective reproduction number R_t"
+      "Definir R0 como o número esperado de casos secundários gerados por um caso em uma população totalmente suscetível",
+      "Calcular R0=beta/gamma a partir das taxas, com as unidades canceladas",
+      "Distinguir R0 do número de reprodução efetivo R_t"
     ]
   },
   {
-    "label": "Early exponential growth rate",
-    "section": "Early exponential growth rate",
+    "label": "Taxa de crescimento exponencial inicial",
+    "section": "Taxa de crescimento exponencial inicial",
     "subgoals": [
-      "Derive r=beta-gamma from the linearized infected equation",
-      "Relate r=gamma(R0-1) to the threshold R0=1",
-      "Estimate R0 from observed exponential growth rate and recovery rate"
+      "Deduzir r=beta-gamma a partir da equação linearizada dos infectados",
+      "Relacionar r=gamma(R0-1) ao limiar R0=1",
+      "Estimar R0 a partir da taxa de crescimento exponencial observada e da taxa de recuperação"
     ]
   },
   {
-    "label": "Critical susceptible fraction",
-    "section": "Critical susceptible fraction",
+    "label": "Fração crítica de suscetíveis",
+    "section": "Fração crítica de suscetíveis",
     "subgoals": [
-      "Compute the critical susceptible fraction s_c=1/R0=gamma/beta",
-      "Use R0 s_c=1 to predict whether cases grow or decline",
-      "Connect s_c to the herd immunity threshold 1-1/R0"
+      "Calcular a fração crítica de suscetíveis s_c=1/R0=gamma/beta",
+      "Usar R0 s_c=1 para prever se os casos crescem ou diminuem",
+      "Conectar s_c ao limiar de imunidade coletiva 1-1/R0"
     ]
   }
 ]

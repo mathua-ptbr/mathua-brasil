@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weakly symmetric channel definition",
-    "section": "Weakly symmetric channel definition",
+    "label": "Definição de canal fracamente simétrico",
+    "section": "Definição de canal fracamente simétrico",
     "subgoals": [
-      "State the definition and hypotheses for Weakly symmetric channel definition",
-      "Work through the derivation or bound in Weakly symmetric channel definition",
-      "Apply Weakly symmetric channel definition to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a definição de canal fracamente simétrico",
+      "Desenvolver a dedução ou o limitante na definição de canal fracamente simétrico",
+      "Aplicar a definição de canal fracamente simétrico a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Uniform input capacity formula",
-    "section": "Uniform input capacity formula",
+    "label": "Fórmula da capacidade com entrada uniforme",
+    "section": "Fórmula da capacidade com entrada uniforme",
     "subgoals": [
-      "State the definition and hypotheses for Uniform input capacity formula",
-      "Work through the derivation or bound in Uniform input capacity formula",
-      "Apply Uniform input capacity formula to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a fórmula da capacidade com entrada uniforme",
+      "Desenvolver a dedução ou o limitante na fórmula da capacidade com entrada uniforme",
+      "Aplicar a fórmula da capacidade com entrada uniforme a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Row entropy and capacity examples",
-    "section": "Row entropy and capacity examples",
+    "label": "Exemplos de entropia de linha e capacidade",
+    "section": "Entropia de linha e exemplos de capacidade",
     "subgoals": [
-      "State the definition and hypotheses for Row entropy and capacity examples",
-      "Work through the derivation or bound in Row entropy and capacity examples",
-      "Apply Row entropy and capacity examples to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para os exemplos de entropia de linha e capacidade",
+      "Desenvolver a dedução ou o limitante nos exemplos de entropia de linha e capacidade",
+      "Aplicar os exemplos de entropia de linha e capacidade a um exemplo finito concreto"
     ]
   }
 ]

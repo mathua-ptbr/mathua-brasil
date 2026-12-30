@@ -1,29 +1,29 @@
 [
   {
-    "label": "The determinant of partials",
-    "section": "The determinant of partials",
+    "label": "O determinante das derivadas parciais",
+    "section": "O determinante das derivadas parciais",
     "subgoals": [
-      "Build the matrix of partials",
-      "Take its determinant",
-      "Relate it to an area element"
+      "Montar a matriz das derivadas parciais",
+      "Calcular seu determinante",
+      "Relacioná-lo a um elemento de área"
     ]
   },
   {
-    "label": "Polar coordinates",
-    "section": "Polar coordinates",
+    "label": "Coordenadas polares",
+    "section": "Coordenadas polares",
     "subgoals": [
-      "Compute the polar partials",
-      "Show the determinant equals r",
-      "Evaluate it at a radius"
+      "Calcular as derivadas parciais em polares",
+      "Mostrar que o determinante é igual a r",
+      "Calculá-lo em um raio"
     ]
   },
   {
-    "label": "Why the factor appears",
-    "section": "Why the factor appears",
+    "label": "Por que o fator aparece",
+    "section": "Por que o fator aparece",
     "subgoals": [
-      "Draw a small polar rectangle",
-      "Explain why the arc grows with r",
-      "State the general rule"
+      "Desenhar um pequeno retângulo polar",
+      "Explicar por que o arco cresce com r",
+      "Enunciar a regra geral"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separating the sphere",
-    "section": "Separating the sphere",
+    "label": "Separando a esfera",
+    "section": "Separando a esfera",
     "subgoals": [
-      "Write the product ansatz",
-      "Identify the angular eigenvalue",
-      "Relate it to the radial equation"
+      "Escrever a hipótese de separação em produto",
+      "Identificar o autovalor angular",
+      "Relacioná-lo à equação radial"
     ]
   },
   {
-    "label": "The spherical harmonics",
-    "section": "The spherical harmonics",
+    "label": "Os harmônicos esféricos",
+    "section": "Os harmônicos esféricos",
     "subgoals": [
-      "Count the functions for each degree",
-      "State orthonormality",
-      "Expand a function in the basis"
+      "Contar as funções para cada grau",
+      "Enunciar a ortonormalidade",
+      "Expandir uma função na base"
     ]
   },
   {
-    "label": "The first few harmonics",
-    "section": "The first few harmonics",
+    "label": "Os primeiros harmônicos",
+    "section": "Os primeiros harmônicos",
     "subgoals": [
-      "Write the constant harmonic",
-      "Normalize it over the sphere",
-      "Evaluate the degree-one harmonic"
+      "Escrever o harmônico constante",
+      "Normalizá-lo sobre a esfera",
+      "Calcular o harmônico de grau um"
     ]
   }
 ]

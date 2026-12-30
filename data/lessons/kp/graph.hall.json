@@ -1,29 +1,29 @@
 [
   {
-    "label": "The condition",
-    "section": "The condition",
+    "label": "A condição",
+    "section": "A condição",
     "subgoals": [
-      "Pick a subset of one side",
-      "Count its neighbours",
-      "Compare with the subset size"
+      "Escolher um subconjunto de um dos lados",
+      "Contar seus vizinhos",
+      "Comparar com o tamanho do subconjunto"
     ]
   },
   {
-    "label": "Deficiency",
-    "section": "Deficiency",
+    "label": "Deficiência",
+    "section": "Deficiência",
     "subgoals": [
-      "Find the worst subset",
-      "Compute the shortfall",
-      "Subtract from the side size"
+      "Encontrar o pior subconjunto",
+      "Calcular a insuficiência",
+      "Subtrair do tamanho do lado"
     ]
   },
   {
-    "label": "Regular bipartite graphs",
-    "section": "Regular bipartite graphs",
+    "label": "Grafos bipartidos regulares",
+    "section": "Grafos bipartidos regulares",
     "subgoals": [
-      "Verify Hall on a regular graph",
-      "Remove a perfect matching",
-      "Repeat for the decomposition"
+      "Verificar Hall em um grafo regular",
+      "Remover um emparelhamento perfeito",
+      "Repetir para a decomposição"
     ]
   }
 ]

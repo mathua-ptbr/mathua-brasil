@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take quotients",
-      "Form the inverse limit",
-      "Identify the completion"
+      "Tomar quocientes",
+      "Formar o limite inverso",
+      "Identificar a completude"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Localise at p",
-      "Complete",
-      "Recognise the p-adics"
+      "Localizar em p",
+      "Completar",
+      "Reconhecer os números p-ádicos"
     ]
   },
   {
-    "label": "Stages",
-    "section": "Stages",
+    "label": "Etapas",
+    "section": "Etapas",
     "subgoals": [
-      "Index the stages",
-      "Compute the first",
-      "Count the terms"
+      "Indexar as etapas",
+      "Calcular a primeira",
+      "Contar os termos"
     ]
   }
 ]

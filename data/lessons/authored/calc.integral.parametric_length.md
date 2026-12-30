@@ -1,15 +1,15 @@
-# Arc length of parametric curves
+# Comprimento de arco de curvas paramétricas
 
-## The speed of a parametrisation
+## A velocidade de uma parametrização
 
-A parametrisation \(x(t), y(t)\) moves along a curve with speed \(\sqrt{x'(t)^2 + y'(t)^2}\). For \(x = t^2\) and \(y = t^3\) the derivatives at \(t = 1\) are 2 and 3, so the speed there is \(\sqrt{13} \approx 3.606\). Speed is a rate per unit of the parameter.
+Uma parametrização \(x(t), y(t)\) percorre uma curva com velocidade \(\sqrt{x'(t)^2 + y'(t)^2}\). Para \(x = t^2\) e \(y = t^3\), as derivadas em \(t = 1\) são 2 e 3, então a velocidade nesse ponto é \(\sqrt{13} \approx 3,606\). A velocidade é uma taxa por unidade do parâmetro.
 
-## The length integral
+## A integral do comprimento
 
-The length is the integral of speed: \(L = \int_a^b \sqrt{x'^2 + y'^2}\,dt\). A circle of radius 3 has \(x = 3\cos t\) and \(y = 3\sin t\), with speed 3 and length \(6\pi \approx 18.85\) over one turn. The result matches the circumference formula.
+O comprimento é a integral da velocidade: \(L = \int_a^b \sqrt{x'^2 + y'^2}\,dt\). Uma circunferência de raio 3 tem \(x = 3\cos t\) e \(y = 3\sin t\), com velocidade 3 e comprimento \(6\pi \approx 18,85\) em uma volta completa. O resultado coincide com a fórmula do comprimento da circunferência.
 
-## A straight segment
+## Um segmento de reta
 
-A straight segment is the check case. With \(x = 2t\) and \(y = 3t + 1\) on the interval from 0 to 1 the speed is constant at \(\sqrt{13}\), so the length is 3.606. The endpoints are \((0,1)\) and \((2,4)\). Their distance is \(\sqrt{4+9} = \sqrt{13}\), so both methods agree.
+Um segmento de reta é o caso de verificação. Com \(x = 2t\) e \(y = 3t + 1\) no intervalo de 0 a 1, a velocidade é constante e igual a \(\sqrt{13}\), então o comprimento é 3,606. Os extremos são \((0,1)\) e \((2,4)\). A distância entre eles é \(\sqrt{4+9} = \sqrt{13}\), então os dois métodos concordam.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de prosseguir.

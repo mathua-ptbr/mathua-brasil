@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two-body reduced mass and planar confinement",
-    "section": "Two-body reduced mass and planar confinement",
+    "label": "Massa reduzida de dois corpos e confinamento planar",
+    "section": "Massa reduzida de dois corpos e confinamento planar",
     "subgoals": [
-      "Compute reduced mass mu = m_1 m_2 / (m_1 + m_2) and verify mu < min(m_1, m_2)",
-      "Evaluate conserved angular momentum L = mu r^2 theta-dot in the orbital plane",
-      "Relate total two-body kinetic energy in the CM frame to reduced mass and relative velocity"
+      "Calcular a massa reduzida mu = m_1 m_2 / (m_1 + m_2) e verificar que mu < min(m_1, m_2)",
+      "Calcular o momento angular conservado L = mu r^2 theta-ponto no plano orbital",
+      "Relacionar a energia cinética total de dois corpos no referencial do centro de massa com a massa reduzida e a velocidade relativa"
     ]
   },
   {
-    "label": "Effective potential and circular orbit radii",
-    "section": "Effective potential and circular orbit radii",
+    "label": "Potencial efetivo e raios de órbitas circulares",
+    "section": "Potencial efetivo e raios de órbitas circulares",
     "subgoals": [
-      "Construct U_eff(r) = U(r) + L^2/(2 mu r^2) and evaluate it at a given radius",
-      "Solve U_eff'(r_0) = 0 to find circular orbit radius r_0 and circular energy U_eff(r_0)",
-      "Locate radial turning points r_min and r_max from U_eff(r) = E"
+      "Construir U_eff(r) = U(r) + L^2/(2 mu r^2) e calculá-lo em um raio dado",
+      "Resolver U_eff'(r_0) = 0 para encontrar o raio da órbita circular r_0 e a energia circular U_eff(r_0)",
+      "Localizar os pontos de retorno radial r_min e r_max a partir de U_eff(r) = E"
     ]
   },
   {
-    "label": "Radial stability of circular orbits and Bertrand's test",
-    "section": "Radial stability of circular orbits and Bertrand's test",
+    "label": "Estabilidade radial de órbitas circulares e teste de Bertrand",
+    "section": "Estabilidade radial de órbitas circulares e o teste de Bertrand",
     "subgoals": [
-      "Evaluate U_eff''(r_0) to test radial stability of a circular orbit",
-      "Apply the stability criterion n > -3 to power-law central forces F = -C r^n",
-      "Compute small radial oscillation frequency omega_r = sqrt(U_eff''(r_0)/mu) around a stable orbit"
+      "Calcular U_eff''(r_0) para testar a estabilidade radial de uma órbita circular",
+      "Aplicar o critério de estabilidade n > -3 a forças centrais de lei de potência F = -C r^n",
+      "Calcular a frequência de pequenas oscilações radiais omega_r = sqrt(U_eff''(r_0)/mu) em torno de uma órbita estável"
     ]
   }
 ]

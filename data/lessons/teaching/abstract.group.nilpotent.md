@@ -1,25 +1,25 @@
-# Nilpotent Groups
+# Grupos Nilpotentes
 
-**Nilpotent group:** $G$ is nilpotent if its upper central series reaches $G$ in finitely many steps, equivalently, it is the direct product of its Sylow subgroups. Nilpotent sits strictly between abelian and solvable.
+**Grupo nilpotente:** $G$ é nilpotente se sua série central ascendente atinge $G$ em um número finito de passos; equivalentemente, é o produto direto de seus subgrupos de Sylow. O conceito de nilpotente situa-se estritamente entre abeliano e solúvel.
 
-## Worked: a group of order 8
+## Resolvido: um grupo de ordem 8
 
-Take $|G| = 8 = 2^3$:
-1. $G$ is a 2-group: its only prime is 2.
-2. Finite $p$-groups are nilpotent (nontrivial center, induct upward).
-3. So every group of order 8 is nilpotent, no further analysis needed.
+Tome $|G| = 8 = 2^3$:
+1. $G$ é um 2-grupo: seu único primo é 2.
+2. $p$-grupos finitos são nilpotentes (centro não trivial, induz-se para cima).
+3. Logo, todo grupo de ordem 8 é nilpotente, sem necessidade de análise adicional.
 
-So prime-power order alone forces nilpotence; the Sylow structure is trivial.
+Assim, apenas a ordem ser potência de primo já força a nilpotência; a estrutura de Sylow é trivial.
 
-## Worked: counting Sylows in order 12
+## Resolvido: contando Sylows na ordem 12
 
-A nilpotent group of order $12 = 2^2 \cdot 3$:
-1. Nilpotent means every Sylow is normal, hence unique: one Sylow 2-subgroup, one Sylow 3-subgroup.
-2. Two Sylow subgroups total, versus up to $3 + 4 = 7$ in a non-nilpotent group of order 12.
-3. So nilpotence collapses the Sylow combinatorics to the minimum.
+Um grupo nilpotente de ordem $12 = 2^2 \cdot 3$:
+1. Nilpotente significa que todo Sylow é normal, portanto único: um 2-subgrupo de Sylow, um 3-subgrupo de Sylow.
+2. Dois subgrupos de Sylow no total, contra até $3 + 4 = 7$ em um grupo não nilpotente de ordem 12.
+3. Logo, a nilpotência reduz a combinatória de Sylow ao mínimo.
 
-So uniqueness of Sylows is the usable face of nilpotence: count them, and there are exactly two.
+Assim, a unicidade dos Sylows é a face utilizável da nilpotência: conte-os, e há exatamente dois.
 
-## Strictly between
+## Estritamente entre
 
-Abelian implies nilpotent (class 1: $A_3$ has class 1), nilpotent implies solvable. $S_3$ is solvable but not nilpotent, the inclusions are strict both ways.
+Abeliano implica nilpotente (classe 1: $A_3$ tem classe 1), nilpotente implica solúvel. $S_3$ é solúvel mas não nilpotente; as inclusões são estritas em ambos os sentidos.

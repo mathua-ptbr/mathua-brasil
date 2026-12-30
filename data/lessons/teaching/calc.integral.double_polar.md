@@ -1,15 +1,15 @@
-# Double Integrals in Polar Coordinates
+# Integrais Duplas em Coordenadas Polares
 
-**Double integral in polar coordinates:** an integral over a region described by radius and angle, with area element the product of radius and the differentials of radius and angle.
+**Integral dupla em coordenadas polares:** uma integral sobre uma região descrita por raio e ângulo, com elemento de área dado pelo produto do raio pelos diferenciais de raio e de ângulo.
 
-## The area element
+## O elemento de área
 
-Describing a region by radius and angle changes the area element from the product of the coordinate differentials to the product of the radius, the differential of the radius and the differential of the angle. The extra factor of the radius is the length of the arc element: a small rectangle in Cartesian coordinates becomes a small sector in polar coordinates, and its area is proportional to the radius. Forgetting this factor is the single most common error in a polar integral, and it is why the area of a disk is not simply the product of its radius and its circumference without thought.
+Descrever uma região por raio e ângulo muda o elemento de área do produto dos diferenciais das coordenadas para o produto do raio, do diferencial do raio e do diferencial do ângulo. O fator extra do raio é o comprimento do elemento de arco: um pequeno retângulo em coordenadas cartesianas torna-se um pequeno setor em coordenadas polares, e sua área é proporcional ao raio. Esquecer esse fator é o erro mais comum em uma integral polar, e é por isso que a área de um disco não é simplesmente o produto de seu raio por seu comprimento de circunferência sem mais considerações.
 
-## The disk and other regions
+## O disco e outras regiões
 
-For a disk centred at the origin the radius runs from zero to its maximum and the angle runs over a full turn, so the integral separates into two one-dimensional integrals and the standard area results follow immediately. For a region between two curves the radial limits are the two curves expressed in polar form and the angular limits are where they meet. For a region outside one circle and inside another the order of integration can be chosen to keep the limits simple, which is the reason polar coordinates exist.
+Para um disco centrado na origem, o raio varia de zero até seu máximo e o ângulo percorre uma volta completa, de modo que a integral se separa em duas integrais unidimensionais e os resultados padrão de área decorrem imediatamente. Para uma região entre duas curvas, os limites radiais são as duas curvas expressas na forma polar e os limites angulares são os pontos onde elas se encontram. Para uma região fora de um círculo e dentro de outro, a ordem de integração pode ser escolhida de modo a manter os limites simples, que é a razão pela qual as coordenadas polares existem.
 
-## When to choose polar
+## Quando escolher as coordenadas polares
 
-Polar coordinates are chosen when the region or the integrand has rotational symmetry: circles, annuli, sectors, and integrands that depend only on the distance from the origin. A multiple of the square root of the sum of the squared coordinates is the standard signal, because it becomes the radius alone. The same factor of the radius appears in the triple-integral analogues for cylindrical and spherical coordinates, with different angular factors, and the largest single simplification in those systems is the same one of matching the coordinates to the symmetry.
+As coordenadas polares são escolhidas quando a região ou o integrando tem simetria de rotação: círculos, anéis, setores e integrandos que dependem apenas da distância à origem. Um múltiplo da raiz quadrada da soma dos quadrados das coordenadas é o sinal padrão, porque ele se torna o próprio raio. O mesmo fator do raio aparece nos análogos de integrais triplas para coordenadas cilíndricas e esféricas, com fatores angulares diferentes, e a maior simplificação isolada nesses sistemas é a mesma de fazer as coordenadas corresponderem à simetria.

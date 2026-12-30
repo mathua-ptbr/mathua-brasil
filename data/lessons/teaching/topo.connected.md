@@ -1,33 +1,33 @@
-# Connectedness
+# Conexidade
 
-**Connected space:** A space $X$ is connected if it cannot be written as the disjoint union of two nonempty open sets. Equivalently, the only subsets that are both open and closed are the empty set and $X$ itself.
+**Espaço conexo:** Um espaço $X$ é conexo se não pode ser escrito como a união disjunta de dois conjuntos abertos não vazios. De forma equivalente, os únicos subconjuntos que são simultaneamente abertos e fechados são o conjunto vazio e o próprio $X$.
 
-## Definition
+## Definição
 
-Decide whether $(0, 1)$ union $(2, 3)$ is connected:
+Decida se $(0, 1)$ união $(2, 3)$ é conexo:
 
-1. Take $U = (0, 1)$ and $V = (2, 3)$; both are open in the subspace.
-2. They are disjoint, nonempty, and their union is the whole space.
-3. So the space splits as two disjoint nonempty opens: it is disconnected.
+1. Tome $U = (0, 1)$ e $V = (2, 3)$; ambos são abertos no subespaço.
+2. Eles são disjuntos, não vazios, e sua união é todo o espaço.
+3. Logo, o espaço se separa em dois abertos disjuntos não vazios: ele é desconexo.
 
-So the definition is a splitting test: one successful split into disjoint nonempty opens proves disconnectedness.
+Assim, a definição é um teste de separação: uma única separação bem-sucedida em abertos disjuntos não vazios prova a desconexidade.
 
-## Examples and characterizations
+## Exemplos e caracterizações
 
-Show the rationals $\mathbb{Q}$ are totally disconnected:
+Mostre que os racionais $\mathbb{Q}$ são totalmente desconexos:
 
-1. Pick rationals $p$ below $q$ and an irrational $r$ strictly between them.
-2. Then $(-\infty, r)$ and $(r, \infty)$ are disjoint opens in $\mathbb{Q}$ separating $p$ from $q$.
-3. Since every pair splits this way, no two rationals share a connected piece.
+1. Escolha racionais $p$ abaixo de $q$ e um irracional $r$ estritamente entre eles.
+2. Então $(-\infty, r)$ e $(r, \infty)$ são abertos disjuntos em $\mathbb{Q}$ que separam $p$ de $q$.
+3. Como todo par se separa desse modo, dois racionais quaisquer não compartilham uma parte conexa.
 
-So intervals in $\mathbb{R}$ are connected, while $\mathbb{Q}$ shatters completely: irrationals cut between any two rationals.
+Portanto, os intervalos em $\mathbb{R}$ são conexos, enquanto $\mathbb{Q}$ se fragmenta completamente: os irracionais cortam entre dois racionais quaisquer.
 
-## Separation by open sets
+## Separação por conjuntos abertos
 
-Prove [0, 1] is connected by contradiction:
+Prove que [0, 1] é conexo por contradição:
 
-1. Suppose disjoint nonempty opens $U, V$ in [0, 1] cover it, with 0 in $U$.
-2. Let $s$ be the least point of $V$; then $s$ is a limit of points of $U$ below it.
-3. Every neighbourhood of $s$ meets both $U$ and $V$, so $s$ lies in neither open set, contradicting the cover.
+1. Suponha que abertos disjuntos não vazios $U, V$ em [0, 1] o cobrem, com 0 em $U$.
+2. Seja $s$ o menor ponto de $V$; então $s$ é um limite de pontos de $U$ abaixo dele.
+3. Toda vizinhança de $s$ encontra tanto $U$ quanto $V$, logo $s$ não pertence a nenhum dos dois abertos, contradizendo a cobertura.
 
-So closed intervals are connected: to disconnect a space you must exhibit the separating opens, and here none exist.
+Assim, os intervalos fechados são conexos: para desconectar um espaço você deve exibir os abertos separadores, e aqui nenhum existe.

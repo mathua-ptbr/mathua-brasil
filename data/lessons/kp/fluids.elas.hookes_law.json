@@ -1,29 +1,29 @@
 [
   {
-    "label": "Uniaxial stress and axial strain",
-    "section": "Uniaxial stress and axial strain",
+    "label": "Tensão uniaxial e deformação axial",
+    "section": "Tensão uniaxial e deformação axial",
     "subgoals": [
-      "Compute axial stress from Young's modulus, original length and extension",
-      "Convert extension units consistently before forming strain",
-      "State the small-strain and uniaxial-stress conditions of Hooke's law"
+      "Calcular a tensão axial a partir do módulo de Young, do comprimento original e do alongamento",
+      "Converter as unidades de alongamento de forma consistente antes de formar a deformação",
+      "Enunciar as condições de pequena deformação e de tensão uniaxial da lei de Hooke"
     ]
   },
   {
-    "label": "Hooke's law in shear",
-    "section": "Hooke's law in shear",
+    "label": "Lei de Hooke no cisalhamento",
+    "section": "Lei de Hooke no cisalhamento",
     "subgoals": [
-      "Relate shear modulus to Young's modulus and Poisson's ratio",
-      "Compute shear stress from shear strain and shear modulus",
-      "Interpret shear strain as an angular distortion in radians"
+      "Relacionar o módulo de cisalhamento ao módulo de Young e ao coeficiente de Poisson",
+      "Calcular a tensão de cisalhamento a partir da deformação de cisalhamento e do módulo de cisalhamento",
+      "Interpretar a deformação de cisalhamento como uma distorção angular em radianos"
     ]
   },
   {
-    "label": "Volumetric strain and bulk modulus",
-    "section": "Volumetric strain and bulk modulus",
+    "label": "Deformação volumétrica e módulo de compressibilidade",
+    "section": "Deformação volumétrica e módulo volumétrico",
     "subgoals": [
-      "Compute volume change under hydrostatic pressure from bulk modulus",
-      "Convert liters to milliliters for small volumetric changes",
-      "Relate bulk modulus to Young's modulus and Poisson's ratio"
+      "Calcular a variação de volume sob pressão hidrostática a partir do módulo de compressibilidade",
+      "Converter litros em mililitros para pequenas variações volumétricas",
+      "Relacionar o módulo de compressibilidade ao módulo de Young e ao coeficiente de Poisson"
     ]
   }
 ]

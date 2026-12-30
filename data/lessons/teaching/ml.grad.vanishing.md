@@ -1,17 +1,17 @@
-# Vanishing and Exploding Gradients
+# Gradientes que desaparecem e que explodem
 
-**The problem:** Backpropagation multiplies one local derivative per layer. If those factors are consistently below 1 the product vanishes; if they are consistently above 1 it explodes, and either way the early layers learn badly.
+**O problema:** A retropropagação multiplica uma derivada local por camada. Se esses fatores forem consistentemente menores que 1, o produto desaparece; se forem consistentemente maiores que 1, ele explode, e de qualquer forma as camadas iniciais aprendem mal.
 
-## A product of many derivatives
+## Um produto de muitas derivadas
 
-For a stack of layers the gradient of the loss with respect to an early weight carries a factor from every layer after it. With factors of 0.25, ten layers give $0.25^{10}$, about one millionth; with factors of 2, ten layers give 1024. Depth turns small per-layer effects into exponential ones.
+Para uma pilha de camadas, o gradiente da perda em relação a um peso inicial carrega um fator de cada camada posterior a ele. Com fatores de 0,25, dez camadas dão $0,25^{10}$, cerca de um milionésimo; com fatores de 2, dez camadas dão 1024. A profundidade transforma pequenos efeitos por camada em efeitos exponenciais.
 
-## Worked: a stack of sigmoids
+## Resolvido: uma pilha de sigmoides
 
-1. Each sigmoid has derivative at most 0.25.
-2. A chain of five such layers contributes at most $0.25^5 \approx 0.001$ to the gradient.
-3. The earliest layers therefore receive almost no update while the last layers keep learning.
+1. Cada sigmoide tem derivada no máximo 0,25.
+2. Uma cadeia de cinco dessas camadas contribui com no máximo $0,25^5 \approx 0,001$ para o gradiente.
+3. As camadas iniciais, portanto, recebem quase nenhuma atualização, enquanto as últimas camadas continuam aprendendo.
 
-## Remedies: activations, initialization, clipping
+## Remédios: ativações, inicialização, recorte
 
-ReLU keeps a derivative of 1 on its positive side and 0 elsewhere, so it does not shrink the product the way the sigmoid does. Residual connections give the gradient a short path back to early layers, careful initialization keeps the per-layer scale near 1, normalization stabilises it, and gradient clipping caps the norm when the product explodes.
+A ReLU mantém derivada igual a 1 no seu lado positivo e 0 no restante, de modo que não encolhe o produto como a sigmoide faz. As conexões residuais dão ao gradiente um caminho curto de volta às camadas iniciais, uma inicialização cuidadosa mantém a escala por camada próxima de 1, a normalização a estabiliza, e o recorte de gradiente (gradient clipping) limita a norma quando o produto explode.

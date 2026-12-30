@@ -1,29 +1,29 @@
 [
   {
-    "label": "The family",
-    "section": "The family",
+    "label": "A família",
+    "section": "A família",
     "subgoals": [
-      "Choose a prime",
-      "Choose a and b",
-      "Reduce twice"
+      "Escolher um primo",
+      "Escolher a e b",
+      "Reduzir duas vezes"
     ]
   },
   {
-    "label": "Collision probability",
-    "section": "Collision probability",
+    "label": "Probabilidade de colisão",
+    "section": "Probabilidade de colisão",
     "subgoals": [
-      "Fix two keys",
-      "Count colliding parameters",
-      "Divide by the family size"
+      "Fixar duas chaves",
+      "Contar os parâmetros que colidem",
+      "Dividir pelo tamanho da família"
     ]
   },
   {
-    "label": "Choosing parameters",
-    "section": "Choosing parameters",
+    "label": "Escolha dos parâmetros",
+    "section": "Escolha dos parâmetros",
     "subgoals": [
-      "Bound the keys",
-      "Count the pairs",
-      "Sample uniformly"
+      "Limitar as chaves",
+      "Contar os pares",
+      "Amostrar uniformemente"
     ]
   }
 ]

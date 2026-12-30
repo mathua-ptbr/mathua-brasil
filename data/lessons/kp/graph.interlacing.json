@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cauchy interlacing",
-    "section": "Cauchy interlacing",
+    "label": "Entrelaçamento de Cauchy",
+    "section": "Entrelaçamento de Cauchy",
     "subgoals": [
-      "Delete one vertex",
-      "Order both spectra",
-      "Write the chain"
+      "Excluir um vértice",
+      "Ordenar ambos os espectros",
+      "Escrever a cadeia"
     ]
   },
   {
-    "label": "Repeated deletion",
-    "section": "Repeated deletion",
+    "label": "Exclusão repetida",
+    "section": "Exclusão repetida",
     "subgoals": [
-      "Delete \\(k\\) vertices",
-      "Shift the indices",
-      "Bound one eigenvalue"
+      "Excluir \\(k\\) vértices",
+      "Deslocar os índices",
+      "Limitar um autovalor"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Bound a subgraph radius",
-      "Compare with the parent",
-      "Check the connected case"
+      "Limitar o raio de um subgrafo",
+      "Comparar com o grafo original",
+      "Verificar o caso conexo"
     ]
   }
 ]

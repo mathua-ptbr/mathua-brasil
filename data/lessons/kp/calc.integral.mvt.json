@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement of the integral mean value theorem",
-    "section": "Statement",
+    "label": "Enunciado do teorema do valor médio para integrais",
+    "section": "Enunciado",
     "subgoals": [
-      "Read integral of f over [a,b] as f(c)(b-a)",
-      "Rewrite as integral of (f(x)-f(c)) = 0",
-      "Flag continuity as the only hypothesis on f"
+      "Ler a integral de f em [a,b] como f(c)(b-a)",
+      "Reescrever como integral de (f(x)-f(c)) = 0",
+      "Destacar a continuidade como a única hipótese sobre f"
     ]
   },
   {
-    "label": "The average value of a function",
-    "section": "The average value of a function",
+    "label": "O valor médio de uma função",
+    "section": "O valor médio de uma função",
     "subgoals": [
-      "Divide the integral by (b-a) for the mean mu",
-      "Evaluate integral of sqrt(x) over [0,9] to 18, mean 2",
-      "Solve sqrt(c)=2 to locate c=4"
+      "Dividir a integral por (b-a) para obter a média mu",
+      "Calcular a integral de sqrt(x) em [0,9] como 18, média 2",
+      "Resolver sqrt(c)=2 para localizar c=4"
     ]
   },
   {
-    "label": "Worked averages and weights",
-    "section": "Some examples",
+    "label": "Médias ponderadas e pesos",
+    "section": "Alguns exemplos",
     "subgoals": [
-      "Solve sin c=2/pi for two symmetric points c1, c2",
-      "Weight x^2 by x on [0,2] to shift c to sqrt(2)",
-      "Contrast with unweighted mean 4/3 at c=2/sqrt(3)"
+      "Resolver sin c=2/pi para dois pontos simétricos c1, c2",
+      "Ponderar x^2 por x em [0,2] para deslocar c para sqrt(2)",
+      "Contrastar com a média não ponderada 4/3 em c=2/sqrt(3)"
     ]
   }
 ]

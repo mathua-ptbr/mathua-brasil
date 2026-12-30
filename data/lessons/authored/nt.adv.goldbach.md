@@ -1,19 +1,19 @@
-# Goldbach partitions
+# Partições de Goldbach
 
-A Goldbach partition writes an even number as a sum of two primes. Counting these partitions is a concrete way to explore the additive structure of primes.
+Uma partição de Goldbach escreve um número par como soma de dois primos. Contar essas partições é uma forma concreta de explorar a estrutura aditiva dos primos.
 
-## The partition definition
+## A definição de partição
 
-For an even n, a Goldbach partition is an unordered pair of primes p and q with p plus q equal to n. The order of the two primes does not create a second partition. The count is therefore the number of pairs with p at most q.
+Para um número par n, uma partição de Goldbach é um par não ordenado de primos p e q com p mais q igual a n. A ordem dos dois primos não cria uma segunda partição. A contagem é, portanto, o número de pares com p menor ou igual a q.
 
-## Smallest and largest
+## Menor e maior
 
-The smallest prime in a partition is the first p that works as p increases. The largest is the last q in the ordered list. Either end can be read from the list of valid pairs.
+O menor primo em uma partição é o primeiro p que funciona à medida que p aumenta. O maior é o último q na lista ordenada. Qualquer uma das extremidades pode ser lida na lista de pares válidos.
 
-## Counting unordered pairs
+## Contando pares não ordenados
 
-Enumerate p from 2 to n divided by 2. Keep p when both p and n minus p are prime. Each surviving p gives exactly one unordered partition.
+Enumere p de 2 até n dividido por 2. Mantenha p quando tanto p quanto n menos p forem primos. Cada p que sobrevive dá exatamente uma partição não ordenada.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

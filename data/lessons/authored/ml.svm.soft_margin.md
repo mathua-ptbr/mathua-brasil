@@ -1,19 +1,19 @@
-# Soft-margin support vector machines
+# Máquinas de vetores de suporte com margem suave
 
-Soft-margin support vector machines studies a soft-margin SVM allows some margin violations in exchange for a wider margin. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+As máquinas de vetores de suporte com margem suave estudam uma SVM de margem suave que permite algumas violações de margem em troca de uma margem mais ampla. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada etapa.
 
-## Slack
+## Variáveis de folga
 
-Slack starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+As variáveis de folga partem dos objetos que as definem. Identifique o que é dado, estabeleça a relação que governa o problema e verifique as hipóteses antes de substituir os números.
 
-## The margin
+## A margem
 
-The margin carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A margem realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The effect of C
+## O efeito de C
 
-The effect of C interprets the result and checks it against the definition. Compare with a second example and state what the answer means in soft-margin support vector machines.
+O efeito de C interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e declare o que a resposta significa em máquinas de vetores de suporte com margem suave.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

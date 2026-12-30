@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boundary reflection phase shifts",
-    "section": "Boundary reflection phase shifts",
+    "label": "Deslocamentos de fase por reflexão nas interfaces",
+    "section": "Deslocamentos de fase na reflexão nas fronteiras",
     "subgoals": [
-      "Count pi phase shifts at front and back film interfaces by comparing n_1, n_2 and n_3",
-      "Determine whether net reflection phase shift is 0 or pi for soap films, oil slicks and coated glass",
-      "Explain why an ultrathin soap film (t much smaller than lambda) reflects darkly"
+      "Contar deslocamentos de fase de pi nas interfaces frontal e traseira do filme comparando n_1, n_2 e n_3",
+      "Determinar se o deslocamento de fase líquido por reflexão é 0 ou pi para filmes de sabão, manchas de óleo e vidros com revestimento",
+      "Explicar por que um filme de sabão ultrafino (t muito menor que lambda) reflete de forma escura"
     ]
   },
   {
-    "label": "Normal-incidence constructive and destructive conditions",
-    "section": "Normal-incidence constructive and destructive conditions",
+    "label": "Condições construtivas e destrutivas em incidência normal",
+    "section": "Condições de interferência construtiva e destrutiva em incidência normal",
     "subgoals": [
-      "Compute minimum quarter-wave antireflection thickness t = lambda / (4 n_2) for graded index stacks",
-      "Calculate reflected wavelengths enhanced or suppressed by a dielectric film of given thickness t and index n_2",
-      "Determine film thickness from two adjacent constructive or destructive wavelengths in a reflection spectrum"
+      "Calcular a espessura mínima de um quarto de onda para antirreflexão t = lambda / (4 n_2) em pilhas de índice gradual",
+      "Calcular os comprimentos de onda refletidos reforçados ou suprimidos por um filme dielétrico de espessura t e índice n_2 dados",
+      "Determinar a espessura do filme a partir de dois comprimentos de onda adjacentes construtivos ou destrutivos em um espectro de reflexão"
     ]
   },
   {
-    "label": "Oblique incidence and wedge fringes",
-    "section": "Oblique incidence and wedge fringes",
+    "label": "Incidência oblíqua e franjas de cunha",
+    "section": "Incidência oblíqua e franjas de cunha",
     "subgoals": [
-      "Evaluate oblique optical path difference 2 n_2 t cos(theta_t) using Snell's law",
-      "Compute air-wedge fringe spacing delta x = lambda / (2 alpha) and wedge thickness from fringe counts",
-      "Determine Newton's rings dark-ring radii r_m = sqrt(m lambda R) for a lens resting on a flat glass plate"
+      "Calcular a diferença de caminho óptico oblíqua 2 n_2 t cos(theta_t) usando a lei de Snell",
+      "Calcular o espaçamento entre franjas de cunha de ar delta x = lambda / (2 alpha) e a espessura da cunha a partir da contagem de franjas",
+      "Determinar os raios dos anéis escuros de Newton r_m = sqrt(m lambda R) para uma lente apoiada sobre uma placa de vidro plana"
     ]
   }
 ]

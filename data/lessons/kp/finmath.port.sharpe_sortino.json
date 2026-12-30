@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and ratio domains",
-    "section": "Sharpe, Sortino and information ratios: definition and assumptions",
+    "label": "Definições e domínios das razões",
+    "section": "Razões de Sharpe, Sortino e informação: definição e hipóteses",
     "subgoals": [
-      "Define the Sharpe, Sortino and information ratios with their return, benchmark and risk denominators",
-      "State the positive-denominator requirements and the zero-tracking-error edge case",
-      "Identify the difference between total volatility, downside deviation and tracking error"
+      "Definir os índices de Sharpe, Sortino e de informação com seus retornos, benchmark e denominadores de risco",
+      "Enunciar as exigências de denominador positivo e o caso extremo de erro de rastreamento nulo",
+      "Identificar a diferença entre volatilidade total, desvio negativo e erro de rastreamento"
     ]
   },
   {
-    "label": "Slope and scaling derivation",
-    "section": "Sharpe, Sortino and information ratios: derivation and core formulas",
+    "label": "Derivação da inclinação e do escalonamento",
+    "section": "Razões de Sharpe, Sortino e informação: dedução e fórmulas centrais",
     "subgoals": [
-      "Interpret the Sharpe ratio as the slope of the capital allocation line from the risk-free point",
-      "Explain how downside deviation replaces total volatility while counting only below-target outcomes",
-      "Show why leverage scales numerator and denominator together and leaves the ratios unchanged"
+      "Interpretar o índice de Sharpe como a inclinação da reta de alocação de capital a partir do ponto livre de risco",
+      "Explicar como o desvio negativo substitui a volatilidade total ao contar apenas os resultados abaixo da meta",
+      "Mostrar por que a alavancagem escala numerador e denominador juntos e deixa as razões inalteradas"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Sharpe, Sortino and information ratios: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Razões de Sharpe, Sortino e informação: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute Sharpe, Sortino and information ratios from a common set of portfolio statistics",
-      "Check zero excess return and zero tracking error boundary behavior",
-      "Compare Sharpe and Sortino rankings for two strategies with different downside profiles"
+      "Calcular os índices de Sharpe, Sortino e de informação a partir de um conjunto comum de estatísticas de carteira",
+      "Verificar o comportamento nas fronteiras de excesso de retorno nulo e erro de rastreamento nulo",
+      "Comparar as classificações de Sharpe e Sortino para duas estratégias com perfis de desvio negativo diferentes"
     ]
   }
 ]

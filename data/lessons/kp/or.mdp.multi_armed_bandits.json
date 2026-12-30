@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bandit regret and KL definitions",
-    "section": "Definition and notation",
+    "label": "Arrependimento em bandits e definições de KL",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define arm means, cumulative regret, suboptimality gaps and pull counts",
-      "Write the regret decomposition in terms of gaps and expected pulls",
-      "Write Bernoulli KL divergence and its role in the Lai-Robbins lower bound"
+      "Definir as médias dos braços, o arrependimento acumulado, as lacunas de subotimalidade e as contagens de puxadas",
+      "Escrever a decomposição do arrependimento em termos das lacunas e das puxadas esperadas",
+      "Escrever a divergência KL de Bernoulli e seu papel no limite inferior de Lai-Robbins"
     ]
   },
   {
-    "label": "KL lower-bound and UCB reasoning",
-    "section": "Assumptions and derivation",
+    "label": "Limite inferior via KL e raciocínio do UCB",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the regret identity by linearity of expectation over pulls",
-      "Explain the hypothesis-testing change-of-measure intuition for logarithmic pulls",
-      "Describe how UCB bonus balances empirical mean and exploration"
+      "Deduzir a identidade do arrependimento por linearidade da esperança sobre as puxadas",
+      "Explicar a intuição de mudança de medida por teste de hipóteses para puxadas logarítmicas",
+      "Descrever como o bônus do UCB equilibra a média empírica e a exploração"
     ]
   },
   {
-    "label": "Bandit numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos em bandits",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute Bernoulli KL divergence in nats from two success probabilities",
-      "Compute cumulative regret from horizon, pull counts and per-pull gaps",
-      "Evaluate a UCB exploration bonus from horizon and pull count"
+      "Calcular a divergência KL de Bernoulli em nats a partir de duas probabilidades de sucesso",
+      "Calcular o arrependimento acumulado a partir do horizonte, das contagens de puxadas e das lacunas por puxada",
+      "Avaliar um bônus de exploração do UCB a partir do horizonte e da contagem de puxadas"
     ]
   }
 ]

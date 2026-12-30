@@ -1,29 +1,29 @@
 [
   {
-    "label": "Power series at the boundary",
-    "section": "Power series at the boundary",
+    "label": "Série de potências na fronteira",
+    "section": "Séries de potências na fronteira",
     "subgoals": [
-      "State the relation used in power series at the boundary",
-      "Identify the quantities in the power series at the boundary step",
-      "Carry out the power series at the boundary computation"
+      "Enunciar a relação usada em série de potências na fronteira",
+      "Identificar as quantidades na etapa de série de potências na fronteira",
+      "Executar o cálculo de série de potências na fronteira"
     ]
   },
   {
-    "label": "Abel's theorem",
-    "section": "Abel's theorem",
+    "label": "Teorema de Abel",
+    "section": "Teorema de Abel",
     "subgoals": [
-      "State the relation used in abel's theorem",
-      "Identify the quantities in the abel's theorem step",
-      "Carry out the abel's theorem computation"
+      "Enunciar a relação usada no teorema de Abel",
+      "Identificar as quantidades na etapa do teorema de Abel",
+      "Executar o cálculo do teorema de Abel"
     ]
   },
   {
-    "label": "An interior check",
-    "section": "An interior check",
+    "label": "Uma verificação no interior",
+    "section": "Uma verificação no interior",
     "subgoals": [
-      "State the relation used in an interior check",
-      "Identify the quantities in the an interior check step",
-      "Carry out the an interior check computation"
+      "Enunciar a relação usada em uma verificação no interior",
+      "Identificar as quantidades na etapa de uma verificação no interior",
+      "Executar o cálculo de uma verificação no interior"
     ]
   }
 ]

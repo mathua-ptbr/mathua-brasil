@@ -1,29 +1,29 @@
 [
   {
-    "label": "Computing inertia tensor components and products of inertia",
-    "section": "Computing inertia tensor components and products of inertia",
+    "label": "Cálculo das componentes do tensor de inércia e dos produtos de inércia",
+    "section": "Cálculo das componentes do tensor de inércia e dos produtos de inércia",
     "subgoals": [
-      "Compute diagonal moments I_xx, I_yy, I_zz and signed off-diagonal products I_xy for point-mass assemblies",
-      "Verify the symmetry I_ij = I_ji and triangle inequality I_xx + I_yy >= I_zz",
-      "Recognize vanishing products of inertia from coordinate reflection symmetries"
+      "Calcular os momentos diagonais I_xx, I_yy, I_zz e os produtos fora da diagonal com sinal I_xy para conjuntos de massas pontuais",
+      "Verificar a simetria I_ij = I_ji e a desigualdade triangular I_xx + I_yy >= I_zz",
+      "Reconhecer produtos de inércia nulos a partir de simetrias de reflexão de coordenadas"
     ]
   },
   {
-    "label": "Principal axes and eigenvalues of the inertia tensor",
-    "section": "Principal axes and eigenvalues of the inertia tensor",
+    "label": "Eixos principais e autovalores do tensor de inércia",
+    "section": "Eixos principais e autovalores do tensor de inércia",
     "subgoals": [
-      "Diagonalize a 2 by 2 or 3 by 3 block inertia tensor to extract principal moments",
-      "Compute the trace invariant I_xx + I_yy + I_zz = I_1 + I_2 + I_3 to check eigenvalues",
-      "Classify rigid bodies into spherical, symmetric and asymmetric tops from principal moments"
+      "Diagonalizar um tensor de inércia em bloco 2 por 2 ou 3 por 3 para extrair os momentos principais",
+      "Calcular o invariante do traço I_xx + I_yy + I_zz = I_1 + I_2 + I_3 para conferir os autovalores",
+      "Classificar corpos rígidos em piões esféricos, simétricos e assimétricos a partir dos momentos principais"
     ]
   },
   {
-    "label": "Directional inertia and kinetic energy in principal coordinates",
-    "section": "Directional inertia and kinetic energy in principal coordinates",
+    "label": "Inércia direcional e energia cinética em coordenadas principais",
+    "section": "Inércia direcional e energia cinética em coordenadas principais",
     "subgoals": [
-      "Compute angular momentum L = I omega and test whether L is parallel to omega",
-      "Calculate rotational kinetic energy K = 1/2 (I_1 omega_1^2 + I_2 omega_2^2 + I_3 omega_3^2)",
-      "Evaluate directional moment of inertia n^T I n along an arbitrary unit axis"
+      "Calcular o momento angular L = I omega e testar se L é paralelo a omega",
+      "Calcular a energia cinética de rotação K = 1/2 (I_1 omega_1^2 + I_2 omega_2^2 + I_3 omega_3^2)",
+      "Calcular o momento de inércia direcional n^T I n ao longo de um eixo unitário arbitrário"
     ]
   }
 ]

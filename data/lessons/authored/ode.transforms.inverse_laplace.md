@@ -1,17 +1,17 @@
-# Inverse Laplace transforms
+# Transformadas inversas de Laplace
 
-The inverse Laplace transform recovers a time function from its transform. Linearity and a short table cover most elementary cases.
+A transformada inversa de Laplace recupera uma função do tempo a partir de sua transformada. A linearidade e uma pequena tabela cobrem a maioria dos casos elementares.
 
-## Match a transform pair
+## Reconhecer um par de transformadas
 
-Recognise a transform that appears in the standard table. The inverse is the corresponding time function. Constants and powers of s are the most common entries.
+Reconheça uma transformada que aparece na tabela padrão. A inversa é a função do tempo correspondente. Constantes e potências de s são as entradas mais comuns.
 
-## Invert a linear combination
+## Inverter uma combinação linear
 
-Split the transform into a sum of table entries. Apply the inverse to each term separately. The result is the same linear combination in the time domain.
+Separe a transformada em uma soma de entradas da tabela. Aplique a inversa a cada termo separadamente. O resultado é a mesma combinação linear no domínio do tempo.
 
-## Invert a shifted transform
+## Inverter uma transformada deslocada
 
-A shift in s corresponds to multiplication by an exponential in time. Rewrite the transform with the shift separated from the table entry. The inverse is the table function times the exponential.
+Um deslocamento em s corresponde à multiplicação por uma exponencial no tempo. Reescreva a transformada com o deslocamento separado da entrada da tabela. A inversa é a função da tabela multiplicada pela exponencial.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

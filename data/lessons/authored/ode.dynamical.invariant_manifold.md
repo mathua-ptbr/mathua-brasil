@@ -1,19 +1,19 @@
-# Invariant manifolds
+# Variedades invariantes
 
-At a hyperbolic fixed point the stable and unstable eigenspaces of the linearisation persist as curved invariant manifolds. They organise which initial conditions approach the point and which leave.
+Em um ponto fixo hiperbólico, os autoespaços estável e instável da linearização persistem como variedades invariantes curvas. Eles organizam quais condições iniciais se aproximam do ponto e quais se afastam.
 
-## Stable and unstable sets
+## Conjuntos estável e instável
 
-The stable set consists of points whose orbit tends to the fixed point as time goes forward. The unstable set consists of points whose orbit tends to it as time goes backward.
+O conjunto estável é formado por pontos cuja órbita tende ao ponto fixo conforme o tempo avança. O conjunto instável é formado por pontos cuja órbita tende a ele conforme o tempo retrocede.
 
-## The manifold theorem
+## O teorema das variedades
 
-Near a hyperbolic fixed point the stable and unstable sets are smooth manifolds. Their dimensions equal the number of eigenvalues with negative and positive real parts, and their tangent spaces are the corresponding eigenspaces.
+Próximo a um ponto fixo hiperbólico, os conjuntos estável e instável são variedades diferenciáveis. Suas dimensões são iguais ao número de autovalores com parte real negativa e positiva, e seus espaços tangentes são os autoespaços correspondentes.
 
-## Global consequences
+## Consequências globais
 
-The manifolds extend beyond the neighbourhood and can meet again. A transverse intersection of a stable and an unstable manifold produces a homoclinic tangle, which is the geometric source of chaotic transport.
+As variedades se estendem além da vizinhança e podem se encontrar novamente. Uma interseção transversal de uma variedade estável e uma instável produz um emaranhado homoclínico, que é a fonte geométrica do transporte caótico.
 
-To check your understanding, define the stable set, count the stable eigenvalues and extend the manifolds globally.
+Para verificar sua compreensão, defina o conjunto estável, conte os autovalores estáveis e estenda as variedades globalmente.
 
-The manifolds are the skeleton of the phase portrait, and the linear eigenspaces give their tangent directions without any nonlinear computation.
+As variedades são o esqueleto do retrato de fase, e os autoespaços lineares fornecem suas direções tangentes sem qualquer cálculo não linear.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Of the positives predicted",
-    "section": "Of the positives predicted",
+    "label": "Dos positivos previstos",
+    "section": "Das previsões positivas",
     "subgoals": [
-      "Write the formula",
-      "Compute a precision",
-      "Say what it answers"
+      "Escrever a fórmula",
+      "Calcular uma precisão",
+      "Dizer o que ela responde"
     ]
   },
   {
-    "label": "The cost it measures",
-    "section": "The cost it measures",
+    "label": "O custo que ela mede",
+    "section": "O custo que ela mede",
     "subgoals": [
-      "Name the expensive error",
-      "Give a case where it matters",
-      "See how raising it lowers recall"
+      "Nomear o erro caro",
+      "Dar um caso em que isso importa",
+      "Ver como aumentá-la reduz a revocação"
     ]
   },
   {
-    "label": "Trading against recall",
-    "section": "Trading against recall",
+    "label": "Trocando com a revocação",
+    "section": "Trocando com a revocação",
     "subgoals": [
-      "Describe the threshold trade",
-      "Introduce the F1 score",
-      "Say why one alone misleads"
+      "Descrever a troca de limiar",
+      "Apresentar o escore F1",
+      "Dizer por que uma sozinha engana"
     ]
   }
 ]

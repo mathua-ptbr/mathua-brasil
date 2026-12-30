@@ -1,15 +1,15 @@
-# Cubic Splines
+# Splines Cúbicas
 
-**Cubic spline:** a piecewise cubic polynomial that matches the data at the knots and matches its first and second derivatives across every knot, giving a smooth interpolant without high-degree oscillation.
+**Spline cúbica:** um polinômio cúbico definido por partes que coincide com os dados nos nós e iguala suas primeira e segunda derivadas em cada nó, produzindo um interpolante suave sem oscilação de alto grau.
 
-## Pieces joined smoothly
+## Partes unidas suavemente
 
-Instead of one polynomial through all the points, a spline uses a cubic on each interval between knots. At each knot the two neighbouring cubics are made to agree in value and in their first and second derivatives, so the whole curve is twice differentiable. This smoothness is what makes splines look and behave well.
+Em vez de um único polinômio passando por todos os pontos, uma spline usa uma cúbica em cada intervalo entre os nós. Em cada nó, as duas cúbicas vizinhas são ajustadas para coincidir em valor e em suas primeira e segunda derivadas, de modo que a curva inteira seja duas vezes diferenciável. Essa suavidade é o que faz as splines terem boa aparência e bom comportamento.
 
-## Worked: the boundary conditions
+## Resolvido: as condições de contorno
 
-The derivative matching gives enough equations for all the unknown coefficients except two, which the boundary conditions supply. The natural spline sets the second derivative to zero at the two endpoints, as if the curve were straight there. Other choices prescribe an endpoint slope, and all give a unique spline.
+A igualdade das derivadas fornece equações suficientes para todos os coeficientes desconhecidos, exceto dois, que as condições de contorno suprem. A spline natural define a segunda derivada como zero nos dois extremos, como se a curva fosse reta ali. Outras escolhas prescrevem uma inclinação nos extremos, e todas fornecem uma spline única.
 
-## Why splines beat one polynomial
+## Por que as splines superam um único polinômio
 
-A single high-degree interpolating polynomial can oscillate between the data, as Runge's phenomenon shows. Low-degree pieces cannot oscillate that way, and a cubic spline's error on each interval is proportional to the fourth power of the knot spacing times the fourth derivative. Splines are therefore the default tool for smooth interpolation and computer graphics.
+Um único polinômio interpolador de alto grau pode oscilar entre os dados, como mostra o fenômeno de Runge. Partes de grau baixo não podem oscilar dessa forma, e o erro de uma spline cúbica em cada intervalo é proporcional à quarta potência do espaçamento entre os nós vezes a quarta derivada. As splines são, portanto, a ferramenta padrão para interpolação suave e computação gráfica.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Singular values",
-    "section": "Singular values",
+    "label": "Valores singulares",
+    "section": "Valores singulares",
     "subgoals": [
-      "Define the condition number",
-      "Explain the lower bound",
-      "Recognize a singular matrix"
+      "Definir o número de condição",
+      "Explicar a cota inferior",
+      "Reconhecer uma matriz singular"
     ]
   },
   {
-    "label": "The diagonal case",
-    "section": "The diagonal case",
+    "label": "O caso diagonal",
+    "section": "O caso diagonal",
     "subgoals": [
-      "Compute the condition number of a diagonal matrix",
-      "Use magnitudes, not signs",
-      "Compare entries"
+      "Calcular o número de condição de uma matriz diagonal",
+      "Usar os módulos, não os sinais",
+      "Comparar as entradas"
     ]
   },
   {
-    "label": "Digits of accuracy",
-    "section": "Digits of accuracy",
+    "label": "Dígitos de precisão",
+    "section": "Dígitos de precisão",
     "subgoals": [
-      "Relate the condition number to lost digits",
-      "Distinguish problem from algorithm",
-      "State the rule as approximate"
+      "Relacionar o número de condição aos dígitos perdidos",
+      "Distinguir o problema do algoritmo",
+      "Enunciar a regra como aproximada"
     ]
   }
 ]

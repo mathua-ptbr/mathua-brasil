@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test curvature",
-    "section": "Testing the curvature condition",
+    "label": "Testar a curvatura",
+    "section": "Testando a condição de curvatura",
     "subgoals": [
-      "evaluate the trial gradient",
-      "compare the new slope with the old",
-      "apply the constant factor"
+      "calcular o gradiente de teste",
+      "comparar a nova inclinação com a antiga",
+      "aplicar o fator constante"
     ]
   },
   {
-    "label": "Test both conditions",
-    "section": "Testing both conditions",
+    "label": "Testar ambas as condições",
+    "section": "Testando ambas as condições",
     "subgoals": [
-      "combine decrease and curvature",
-      "choose constants with a gap",
-      "reject a step that fails either"
+      "combinar decréscimo e curvatura",
+      "escolher constantes com uma folga",
+      "rejeitar um passo que falhe em qualquer uma delas"
     ]
   },
   {
-    "label": "Choose a valid step",
-    "section": "Choosing a valid step",
+    "label": "Escolher um passo válido",
+    "section": "Escolhendo um passo válido",
     "subgoals": [
-      "bracket acceptable sizes",
-      "shrink while preserving the bracket",
-      "check the quadratic case"
+      "delimitar tamanhos aceitáveis",
+      "reduzir preservando o intervalo",
+      "verificar o caso quadrático"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Discriminants of polynomials
+# Discriminantes de polinômios
 
-Discriminants of polynomials studies the discriminant records when a polynomial has a repeated root and how its roots are distributed. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O estudo dos discriminantes de polinômios examina o registro do discriminante quando um polinômio tem uma raiz repetida e como suas raízes se distribuem. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada etapa.
 
-## The quadratic discriminant
+## O discriminante da equação do 2º grau
 
-The quadratic discriminant starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O discriminante da equação do 2º grau parte dos objetos que o definem. Identifique o que é dado, estabeleça a relação que o rege e verifique as hipóteses antes de substituir números.
 
-## Repeated roots
+## Raízes repetidas
 
-Repeated roots carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Raízes repetidas realiza o cálculo. Trabalhe com dados explícitos e pequenos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The sign
+## O sinal
 
-The sign interprets the result and checks it against the definition. Compare with a second example and state what the answer means in discriminants of polynomials.
+O sinal interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e declare o que a resposta significa em discriminantes de polinômios.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

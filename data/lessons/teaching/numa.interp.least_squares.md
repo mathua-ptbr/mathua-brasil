@@ -1,15 +1,15 @@
-# Least Squares
+# Mínimos quadrados
 
-**Least squares:** the line or curve that minimises the sum of the squared vertical distances from the data, used when the points cannot all be fitted exactly.
+**Mínimos quadrados:** a reta ou curva que minimiza a soma dos quadrados das distâncias verticais aos dados, usada quando os pontos não podem ser ajustados exatamente por todos.
 
-## Fitting without matching
+## Ajuste sem correspondência exata
 
-When there are more data points than degrees of freedom, no curve passes through all of them, so the goal changes from exact matching to the best compromise. Least squares measures badness by the sum of the squared vertical gaps and chooses the curve that makes it smallest. Squaring treats positive and negative gaps alike and makes the algebra tractable.
+Quando há mais pontos de dados do que graus de liberdade, nenhuma curva passa por todos eles, então o objetivo muda de uma correspondência exata para o melhor compromisso. O método dos mínimos quadrados mede o erro pela soma dos quadrados dos desvios verticais e escolhe a curva que a torna mínima. Elevar ao quadrado trata desvios positivos e negativos da mesma forma e torna a álgebra tratável.
 
-## Worked: the slope of a line
+## Exemplo resolvido: o coeficiente angular de uma reta
 
-For the line y equals a plus b x the sum of squared gaps is a quadratic in the two unknowns, so it can be minimised directly. Subtracting the means of the data removes the intercept from the slope equation, leaving the centred sum of x times y divided by the centred sum of x squared. With points at values one, three and four over x values nought, one and two, the slope is three halves, which is 1.5.
+Para a reta y igual a a mais b x, a soma dos quadrados dos desvios é uma expressão quadrática nas duas incógnitas, de modo que pode ser minimizada diretamente. Subtrair as médias dos dados elimina o coeficiente linear da equação do coeficiente angular, deixando a soma centrada de x vezes y dividida pela soma centrada de x ao quadrado. Com pontos nos valores um, três e quatro sobre valores de x iguais a zero, um e dois, o coeficiente angular é três meios, que é 1,5.
 
-## Why least squares is popular
+## Por que os mínimos quadrados são populares
 
-The least-squares estimate is unique, easy to compute and has a clean statistical interpretation when the gaps are independent errors of equal variance. It is the maximum-likelihood fit under a Gaussian error model, which is why it is the default in science. Its weakness is sensitivity to outliers, because a single large gap is squared and can dominate the sum.
+A estimativa por mínimos quadrados é única, fácil de calcular e tem uma interpretação estatística clara quando os desvios são erros independentes de variância igual. É o ajuste de máxima verossimilhança sob um modelo de erro gaussiano, razão pela qual é o padrão na ciência. Sua fraqueza é a sensibilidade a valores atípicos, pois um único desvio grande é elevado ao quadrado e pode dominar a soma.

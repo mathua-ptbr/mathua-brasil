@@ -1,29 +1,29 @@
 [
   {
-    "label": "The surrogate",
-    "section": "The surrogate",
+    "label": "O modelo substituto",
+    "section": "O modelo substituto",
     "subgoals": [
-      "Fit the surrogate",
-      "Read mean and variance",
-      "Count the observations"
+      "Ajustar o modelo substituto",
+      "Ler a média e a variância",
+      "Contar as observações"
     ]
   },
   {
-    "label": "Acquisition",
-    "section": "Acquisition",
+    "label": "Aquisição",
+    "section": "A aquisição",
     "subgoals": [
-      "Maximise expected improvement",
-      "Set the exploration weight",
-      "Compare acquisition rules"
+      "Maximizar a melhoria esperada",
+      "Definir o peso de exploração",
+      "Comparar regras de aquisição"
     ]
   },
   {
-    "label": "The cost of a round",
-    "section": "The cost of a round",
+    "label": "O custo de uma rodada",
+    "section": "O custo de uma rodada",
     "subgoals": [
-      "Count evaluations",
-      "Update the posterior",
-      "Stop on a budget"
+      "Contar as avaliações",
+      "Atualizar a distribuição a posteriori",
+      "Parar ao atingir um orçamento"
     ]
   }
 ]

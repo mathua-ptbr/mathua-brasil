@@ -1,15 +1,15 @@
-# Subsequences and the Bolzano-Weierstrass theorem
+# Subsequências e o teorema de Bolzano-Weierstrass
 
-## What a subsequence is
+## O que é uma subsequência
 
-A subsequence keeps the terms of a sequence in order while deleting some of them, so its indices satisfy \(n_1 < n_2 < \cdots\). For \(a_n = (-1)^n\) the even indices give \(1, 1, 1, \ldots\) and the odd indices give \(-1, -1, -1, \ldots\). Both subsequences are constant, yet the original sequence has no limit.
+Uma subsequência mantém os termos de uma sequência em ordem, excluindo alguns deles, de modo que seus índices satisfazem \(n_1 < n_2 < \cdots\). Para \(a_n = (-1)^n\), os índices pares fornecem \(1, 1, 1, \ldots\) e os índices ímpares fornecem \(-1, -1, -1, \ldots\). Ambas as subsequências são constantes, mas a sequência original não tem limite.
 
 ## Bolzano-Weierstrass
 
-Bolzano-Weierstrass says every bounded sequence of real numbers has a convergent subsequence. The sequence \(a_n = (-1)^n (1 + 1/n)\) stays inside the interval from -2 to 2. Its even terms are \(1 + 1/n\), which equal 1.5, 1.25 and 1.125 at \(n = 2, 4, 8\) and tend to 1. Boundedness alone supplies the convergent thread.
+O teorema de Bolzano-Weierstrass afirma que toda sequência limitada de números reais tem uma subsequência convergente. A sequência \(a_n = (-1)^n (1 + 1/n)\) permanece dentro do intervalo de -2 a 2. Seus termos de índice par são \(1 + 1/n\), que valem 1,5, 1,25 e 1,125 para \(n = 2, 4, 8\) e tendem a 1. A limitação por si só fornece o fio convergente.
 
-## Subsequential limits
+## Limites subseqüenciais
 
-A subsequential limit is the limit of some convergent subsequence. For \(a_n = (-1)^n + 1/n\) the even terms tend to 1 and the odd terms tend to -1, so the set of subsequential limits is the pair \(\{1, -1\}\). The largest is the limit superior and the smallest is the limit inferior. Both are attained here.
+Um limite subseqüencial é o limite de alguma subsequência convergente. Para \(a_n = (-1)^n + 1/n\), os termos de índice par tendem a 1 e os de índice ímpar tendem a -1, então o conjunto dos limites subseqüenciais é o par \(\{1, -1\}\). O maior é o limite superior e o menor é o limite inferior. Ambos são atingidos aqui.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

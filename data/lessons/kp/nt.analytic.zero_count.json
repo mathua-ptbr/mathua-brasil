@@ -1,29 +1,29 @@
 [
   {
-    "label": "The counting function",
-    "section": "The counting function",
+    "label": "A função de contagem",
+    "section": "A função de contagem",
     "subgoals": [
-      "State the leading term",
-      "Separate the logarithm",
-      "Interpret the density"
+      "Enunciar o termo dominante",
+      "Separar o logaritmo",
+      "Interpretar a densidade"
     ]
   },
   {
-    "label": "A tractable height",
-    "section": "A tractable height",
+    "label": "Uma altura tratável",
+    "section": "Uma altura tratável",
     "subgoals": [
-      "Choose a multiple of two pi",
-      "Simplify the factor",
-      "Evaluate the leading count"
+      "Escolher um múltiplo de dois pi",
+      "Simplificar o fator",
+      "Calcular a contagem dominante"
     ]
   },
   {
-    "label": "Trivial zeros",
-    "section": "Trivial zeros",
+    "label": "Zeros triviais",
+    "section": "Zeros triviais",
     "subgoals": [
-      "Locate the sequence",
-      "Count up to a bound",
-      "Compare with the nontrivial density"
+      "Localizar a sequência",
+      "Contar até um limite",
+      "Comparar com a densidade não trivial"
     ]
   }
 ]

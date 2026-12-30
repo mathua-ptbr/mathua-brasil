@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: [Q(√2):Q] = 2",
-    "section": "Worked: [Q(√2):Q] = 2",
+    "label": "Resolvido: [Q(√2):Q] = 2",
+    "section": "Resolvido: [Q(√2):Q] = 2",
     "subgoals": [
-      "Write elements as a+b√2",
-      "Check independence of {1, √2}",
-      "Read degree 2"
+      "Escrever os elementos como a+b√2",
+      "Verificar a independência de {1, √2}",
+      "Ler o grau 2"
     ]
   },
   {
-    "label": "Worked: splitting x^2 - 2 costs nothing extra",
-    "section": "Worked: splitting x^2 - 2 costs nothing extra",
+    "label": "Resolvido: decompor x^2 - 2 não custa nada extra",
+    "section": "Resolvido: decompor x^2 - 2 não custa nada extra",
     "subgoals": [
-      "Adjoin √2",
-      "Get -√2 free",
-      "Stop at degree 2"
+      "Adjuntar √2",
+      "Obter -√2 de graça",
+      "Parar no grau 2"
     ]
   },
   {
-    "label": "Towers multiply",
-    "section": "Towers multiply",
+    "label": "Torres se multiplicam",
+    "section": "Torres se multiplicam",
     "subgoals": [
-      "Stack two quadratics",
-      "Multiply 2 by 2",
-      "Read degree 4"
+      "Empilhar duas quadráticas",
+      "Multiplicar 2 por 2",
+      "Ler o grau 4"
     ]
   }
 ]

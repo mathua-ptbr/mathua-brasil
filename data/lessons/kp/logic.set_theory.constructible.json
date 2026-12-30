@@ -1,29 +1,29 @@
 [
   {
-    "label": "Def and the levels of the constructible hierarchy",
-    "section": "Def and the levels of the constructible hierarchy",
+    "label": "Def e os níveis da hierarquia construtível",
+    "section": "Def e os níveis da hierarquia construtível",
     "subgoals": [
-      "Define Def(A) as the subsets of A first-order definable over (A, in) with parameters from A",
-      "Compute the first finite levels L_0 through L_3 and count definable subsets at a finite stage",
-      "Explain why every ordinal belongs to L and why each L_alpha is transitive"
+      "Definir Def(A) como os subconjuntos de A definíveis em primeira ordem sobre (A, em) com parâmetros de A",
+      "Calcular os primeiros níveis finitos L_0 até L_3 e contar os subconjuntos definíveis em um estágio finito",
+      "Explicar por que todo ordinal pertence a L e por que cada L_alpha é transitivo"
     ]
   },
   {
-    "label": "Definable well-ordering and the condensation lemma",
-    "section": "Definable well-ordering and the condensation lemma",
+    "label": "Boa ordenação definível e o lema da condensação",
+    "section": "Boa ordenação definível e o lema de condensação",
     "subgoals": [
-      "Order formulas by code and parameter tuples to define the canonical well-ordering of L",
-      "State the condensation lemma and identify the ordinal height of the collapse of an elementary substructure",
-      "Use condensation to bound the size of L_kappa-plus and derive GCH inside L"
+      "Ordenar fórmulas por código e tuplas de parâmetros para definir a boa ordenação canônica de L",
+      "Enunciar o lema da condensação e identificar a altura ordinal do colapso de uma subestrutura elementar",
+      "Usar a condensação para limitar o tamanho de L_kappa-mais e deduzir a GCH dentro de L"
     ]
   },
   {
-    "label": "Absoluteness and relative consistency arguments",
-    "section": "Absoluteness and relative consistency arguments",
+    "label": "Absolutidade e argumentos de consistência relativa",
+    "section": "Absolutismo e argumentos de consistência relativa",
     "subgoals": [
-      "Show that the definition of L_alpha is absolute between transitive models with the same ordinals",
-      "Explain why L is the smallest inner model of ZF and why every model of ZF contains a model of ZFC plus V=L",
-      "Contrast obtaining V=L by an inner model with obtaining nonconstructible reals by forcing"
+      "Mostrar que a definição de L_alpha é absoluta entre modelos transitivos com os mesmos ordinais",
+      "Explicar por que L é o menor modelo interno de ZF e por que todo modelo de ZF contém um modelo de ZFC mais V=L",
+      "Contrastar a obtenção de V=L por um modelo interno com a obtenção de reais não construtíveis por forcing"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dynamic programming on a DAG",
-    "section": "Dynamic programming on a DAG",
+    "label": "Programação dinâmica em um DAG",
+    "section": "Programação dinâmica em um DAG",
     "subgoals": [
-      "Initialise the source count to one",
-      "Add each predecessor's count",
-      "Finish a vertex before its successors"
+      "Inicialize a contagem da fonte com um",
+      "Some a contagem de cada antecessor",
+      "Finalize um vértice antes de seus sucessores"
     ]
   },
   {
-    "label": "Worked: a diamond",
-    "section": "Worked: a diamond",
+    "label": "Resolvido: um losango",
+    "section": "Exemplo resolvido: um losango",
     "subgoals": [
-      "Set counts 1, 0, 0, 0",
-      "Propagate from vertex 0",
-      "Add both predecessors at vertex 3"
+      "Defina as contagens 1, 0, 0, 0",
+      "Propague a partir do vértice 0",
+      "Some ambos os antecessores no vértice 3"
     ]
   },
   {
-    "label": "Why acyclicity matters",
-    "section": "Why acyclicity matters",
+    "label": "Por que a aciclicidade importa",
+    "section": "Por que a aciclicidade importa",
     "subgoals": [
-      "Stop on a directed cycle",
-      "Rely on a topological order",
-      "Contrast with undirected counting"
+      "Pare em um ciclo direcionado",
+      "Baseie-se em uma ordenação topológica",
+      "Compare com a contagem não direcionada"
     ]
   }
 ]

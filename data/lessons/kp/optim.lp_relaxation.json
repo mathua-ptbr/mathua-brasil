@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve the relaxation",
-    "section": "Solving a relaxation",
+    "label": "Resolver a relaxação",
+    "section": "Resolvendo uma relaxação",
     "subgoals": [
-      "drop the integer domains",
-      "solve the linear program",
-      "check whether the answer is integral"
+      "remover as restrições de integralidade",
+      "resolver o problema de programação linear",
+      "verificar se a resposta é inteira"
     ]
   },
   {
-    "label": "Compare bounds",
-    "section": "Comparing bounds",
+    "label": "Comparar os limitantes",
+    "section": "Comparando cotas",
     "subgoals": [
-      "order relaxation and integer values",
-      "form the gap",
-      "compare formulations"
+      "ordenar os valores da relaxação e os inteiros",
+      "formar a folga (gap)",
+      "comparar as formulações"
     ]
   },
   {
-    "label": "Test the gap",
-    "section": "Testing an integrality gap",
+    "label": "Testar a folga",
+    "section": "Testando uma lacuna de integralidade",
     "subgoals": [
-      "subtract the values",
-      "treat zero as a certificate",
-      "avoid concluding optimality from a positive gap"
+      "subtrair os valores",
+      "tratar o zero como certificado",
+      "evitar concluir a otimalidade a partir de uma folga positiva"
     ]
   }
 ]

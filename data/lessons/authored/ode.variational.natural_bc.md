@@ -1,19 +1,19 @@
-# Natural boundary conditions
+# Condições de contorno naturais
 
-When an endpoint is free the variation does not vanish there, and stationarity adds a boundary condition. The condition is natural because the problem supplies it rather than the statement.
+Quando uma extremidade é livre, a variação não se anula ali, e a estacionariedade acrescenta uma condição de contorno. A condição é natural porque o próprio problema a fornece, e não o enunciado.
 
-## Free endpoint
+## Extremidade livre
 
-The perturbation is no longer required to vanish at a free endpoint. The boundary term from integration by parts survives and must vanish on its own.
+A perturbação não precisa mais se anular em uma extremidade livre. O termo de fronteira proveniente da integração por partes sobrevive e deve se anular por conta própria.
 
-## Natural condition
+## Condição natural
 
-The surviving term is the derivative of the Lagrangian with respect to the slope evaluated at the endpoint. Setting it to zero is the natural boundary condition, and it is a condition on the slope rather than on the value.
+O termo sobrevivente é a derivada da lagrangiana em relação à inclinação, calculada na extremidade. Igualá-la a zero é a condição de contorno natural, e é uma condição sobre a inclinação, e não sobre o valor.
 
-## Mixed problems
+## Problemas mistos
 
-A problem with one fixed and one free endpoint has one essential condition and one natural condition. The essential condition constrains the value, the natural condition constrains the slope, and the two together determine the integration constants.
+Um problema com uma extremidade fixa e outra livre tem uma condição essencial e uma condição natural. A condição essencial restringe o valor, a condição natural restringe a inclinação, e as duas juntas determinam as constantes de integração.
 
-To check your understanding, relax the endpoint constraint, evaluate the slope derivative and count the constants.
+Para verificar seu entendimento, relaxe a restrição da extremidade, calcule a derivada da inclinação e conte as constantes.
 
-The distinction between essential and natural conditions is the variational origin of the different boundary condition types in a boundary-value problem.
+A distinção entre condições essenciais e naturais é a origem variacional dos diferentes tipos de condições de contorno em um problema de valor de contorno.

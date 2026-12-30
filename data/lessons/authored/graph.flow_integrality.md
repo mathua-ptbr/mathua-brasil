@@ -1,19 +1,19 @@
-# The integral flow theorem
+# O teorema do fluxo integral
 
-When every capacity is an integer, a maximum flow can be chosen integral. The theorem is what makes flow algorithms combinatorial rather than continuous.
+Quando toda capacidade é um número inteiro, um fluxo máximo pode ser escolhido inteiro. O teorema é o que torna os algoritmos de fluxo combinatórios em vez de contínuos.
 
-## Integral optima
+## Ótimos inteiros
 
-If all capacities are integers, the maximum flow value is an integer and some maximum flow assigns an integer to every edge. The result follows from augmenting along paths with integral residual capacity.
+Se todas as capacidades são números inteiros, o valor do fluxo máximo é um número inteiro e algum fluxo máximo atribui um número inteiro a cada aresta. O resultado decorre do aumento ao longo de caminhos com capacidade residual inteira.
 
-## The cut value
+## O valor do corte
 
-The max-flow min-cut theorem identifies the maximum flow value with the minimum cut capacity. An integral cut capacity therefore forces an integral optimum, and a cut is a finite sum of integers.
+O teorema do fluxo máximo-corte mínimo identifica o valor do fluxo máximo com a capacidade mínima do corte. Uma capacidade de corte inteira, portanto, força um ótimo inteiro, e um corte é uma soma finita de números inteiros.
 
-## Total unimodularity
+## Total unimodularidade
 
-The incidence matrix of a directed graph is totally unimodular. Integer right-hand sides therefore give integral vertices of the flow polytope, which is the linear-programming explanation of the theorem.
+A matriz de incidência de um grafo direcionado é totalmente unimodular. Lados direitos inteiros, portanto, fornecem vértices inteiros do politopo de fluxo, o que é a explicação em programação linear do teorema.
 
-To check your understanding, augment along a path, sum the cut capacities and write the incidence matrix.
+Para verificar sua compreensão, aumente ao longo de um caminho, some as capacidades do corte e escreva a matriz de incidência.
 
-Integer capacities guarantee an integer optimum, so no rounding step is ever needed.
+Capacidades inteiras garantem um ótimo inteiro, então nenhuma etapa de arredondamento é necessária.

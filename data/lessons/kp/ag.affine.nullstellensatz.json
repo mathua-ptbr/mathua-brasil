@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radicals, maximal ideals and hypotheses",
-    "section": "Definitions and hypotheses",
+    "label": "Radicais, ideais maximais e hipóteses",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define radical and maximal evaluation ideals with the algebraically closed hypothesis",
-      "Show sqrt(I) lies inside I(V(I)) by pointwise evaluation",
-      "List all maximal ideals of a polynomial ring over an algebraically closed field"
+      "Definir radical e ideais de avaliação maximais com a hipótese de corpo algebricamente fechado",
+      "Mostrar que sqrt(I) está contido em I(V(I)) por avaliação ponto a ponto",
+      "Listar todos os ideais maximais de um anel de polinômios sobre um corpo algebricamente fechado"
     ]
   },
   {
-    "label": "Weak and strong Nullstellensatz via Rabinowitsch",
-    "section": "Theorem and proof",
+    "label": "Nullstellensatz fraco e forte via Rabinowitsch",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State both forms of the Nullstellensatz with exact hypotheses",
-      "Reproduce the Rabinowitsch trick introducing the variable t",
-      "Clear denominators to extract a power of g in I"
+      "Enunciar as duas formas do Nullstellensatz com hipóteses exatas",
+      "Reproduzir o truque de Rabinowitsch introduzindo a variável t",
+      "Eliminar denominadores para extrair uma potência de g em I"
     ]
   },
   {
-    "label": "Nonradical ideal and real-field failure",
-    "section": "Worked example and failure modes",
+    "label": "Ideal não radical e falha sobre os reais",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute sqrt(x^2 minus y, y) and identify it with (x,y)",
-      "Verify V(x^2+1) is empty over R yet the ideal is proper",
-      "Correct a false claim that I(V(I)) always equals I"
+      "Calcular sqrt(x^2 menos y, y) e identificá-lo com (x,y)",
+      "Verificar que V(x^2+1) é vazio sobre R, embora o ideal seja próprio",
+      "Corrigir a afirmação falsa de que I(V(I)) é sempre igual a I"
     ]
   }
 ]

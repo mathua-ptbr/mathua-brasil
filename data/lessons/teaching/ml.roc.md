@@ -1,25 +1,25 @@
-# ROC Curves and Evaluation Metrics
+# Curvas ROC e Métricas de Avaliação
 
-**ROC curve:** For a classifier, plot true positive rate $\text{TPR} = TP/(TP+FN)$ against false positive rate $\text{FPR} = FP/(FP+TN)$ while sweeping the decision threshold from strict to lax. Area under the curve (AUC) summarizes ranking quality in one number.
+**Curva ROC:** Para um classificador, plote a taxa de verdadeiros positivos $\text{TPR} = TP/(TP+FN)$ contra a taxa de falsos positivos $\text{FPR} = FP/(FP+TN)$ enquanto varre o limiar de decisão do mais rigoroso ao mais brando. A área sob a curva (AUC) resume a qualidade de ordenação em um único número.
 
-## Worked: one threshold point
+## Resolvido: um ponto de limiar
 
-Take a classifier scoring 10 positives and 90 negatives, threshold set so 8 positives and 10 negatives pass:
-1. True positives 8, false negatives 2: $\text{TPR} = 8/(8+2) = 0.8$.
-2. False positives 10, true negatives 80: $\text{FPR} = 10/(10+80) \approx 0.11$.
-3. That threshold contributes the point (0.11, 0.8) to the ROC curve; sweeping all thresholds traces the full curve from (0, 0) to (1, 1).
+Considere um classificador que pontua 10 positivos e 90 negativos, com limiar definido de modo que 8 positivos e 10 negativos passem:
+1. Verdadeiros positivos 8, falsos negativos 2: $\text{TPR} = 8/(8+2) = 0,8$.
+2. Falsos positivos 10, verdadeiros negativos 80: $\text{FPR} = 10/(10+80) \approx 0,11$.
+3. Esse limiar contribui com o ponto (0,11; 0,8) para a curva ROC; varrer todos os limiares traça a curva completa de (0, 0) a (1, 1).
 
-So each threshold is one trade-off point: stricter cuts both rates, laxer raises both.
+Assim, cada limiar é um ponto de compromisso: cortes mais rigorosos reduzem ambas as taxas, cortes mais brandos elevam ambas.
 
-## Worked: reading AUC
+## Resolvido: lendo a AUC
 
-Take the finished curve with AUC 0.85:
-1. AUC equals $P(\text{score(pos)} > \text{score(neg)})$: a random positive outranks a random negative with probability 0.85.
-2. AUC 1 means perfect separation, some threshold splits the classes cleanly.
-3. AUC 0.5 is the diagonal: no better than random guessing; below 0.5 is worse than random (flip the prediction).
+Considere a curva finalizada com AUC 0,85:
+1. A AUC é igual a $P(\text{score(pos)} > \text{score(neg)})$: um positivo aleatório supera um negativo aleatório com probabilidade 0,85.
+2. AUC 1 significa separação perfeita, algum limiar separa as classes de forma limpa.
+3. AUC 0,5 é a diagonal: não melhor que o palpite aleatório; abaixo de 0,5 é pior que o aleatório (inverta a predição).
 
-So AUC reads as ranking probability, not accuracy: it ignores threshold choice and rewards ordering positives above negatives.
+Assim, a AUC se lê como probabilidade de ordenação, não como acurácia: ela ignora a escolha do limiar e recompensa ordenar positivos acima de negativos.
 
-## When ROC flatters
+## Quando a ROC engana
 
-With 990 negatives and 10 positives, 99 false positives still give $\text{FPR} = 0.1$, the curve looks fine while precision is 10/109, under 10 percent. On imbalanced data read precision-recall curves instead: they expose the false-positive flood that ROC dilutes.
+Com 990 negativos e 10 positivos, 99 falsos positivos ainda dão $\text{FPR} = 0,1$, a curva parece boa enquanto a precisão é 10/109, menos de 10 por cento. Em dados desbalanceados, leia curvas de precisão-revocação em vez disso: elas expõem a enxurrada de falsos positivos que a ROC dilui.

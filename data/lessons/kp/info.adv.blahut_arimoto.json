@@ -1,29 +1,29 @@
 [
   {
-    "label": "Blahut-Arimoto iteration for channel capacity",
-    "section": "Blahut-Arimoto iteration for channel capacity",
+    "label": "Iteração de Blahut-Arimoto para capacidade de canal",
+    "section": "Iteração de Blahut-Arimoto para capacidade de canal",
     "subgoals": [
-      "State the definition and hypotheses for Blahut-Arimoto iteration for channel capacity",
-      "Work through the derivation or bound in Blahut-Arimoto iteration for channel capacity",
-      "Apply Blahut-Arimoto iteration for channel capacity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da iteração de Blahut-Arimoto para capacidade de canal",
+      "Desenvolver a dedução ou o limitante na iteração de Blahut-Arimoto para capacidade de canal",
+      "Aplicar a iteração de Blahut-Arimoto para capacidade de canal a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Alternating optimization and convergence",
-    "section": "Alternating optimization and convergence",
+    "label": "Otimização alternada e convergência",
+    "section": "Otimização alternada e convergência",
     "subgoals": [
-      "State the definition and hypotheses for Alternating optimization and convergence",
-      "Work through the derivation or bound in Alternating optimization and convergence",
-      "Apply Alternating optimization and convergence to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da otimização alternada e convergência",
+      "Desenvolver a dedução ou o limitante na otimização alternada e convergência",
+      "Aplicar a otimização alternada e convergência a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Output update and auxiliary posterior",
-    "section": "Output update and auxiliary posterior",
+    "label": "Atualização da saída e posterior auxiliar",
+    "section": "Atualização da saída e posterior auxiliar",
     "subgoals": [
-      "State the definition and hypotheses for Output update and auxiliary posterior",
-      "Work through the derivation or bound in Output update and auxiliary posterior",
-      "Apply Output update and auxiliary posterior to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da atualização da saída e posterior auxiliar",
+      "Desenvolver a dedução ou o limitante na atualização da saída e posterior auxiliar",
+      "Aplicar a atualização da saída e posterior auxiliar a um exemplo finito concreto"
     ]
   }
 ]

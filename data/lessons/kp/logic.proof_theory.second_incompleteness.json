@@ -1,29 +1,29 @@
 [
   {
-    "label": "The consistency statement and derivability conditions",
-    "section": "The consistency statement and derivability conditions",
+    "label": "O enunciado de consistência e as condições de derivabilidade",
+    "section": "O enunciado de consistência e as condições de derivabilidade",
     "subgoals": [
-      "Form Con(T) as the negation of Prov_T of the code of 0=1",
-      "Verify the three Hilbert-Bernays derivability conditions for a standard proof predicate",
-      "Show by a counterexample that replacing the standard predicate by an arbitrary formula changes which consistency statement is provable"
+      "Formar Con(T) como a negação de Prov_T do código de 0=1",
+      "Verificar as três condições de derivabilidade de Hilbert-Bernays para um predicado de prova padrão",
+      "Mostrar por um contraexemplo que substituir o predicado padrão por uma fórmula arbitrária altera qual enunciado de consistência é demonstrável"
     ]
   },
   {
-    "label": "The formalized first incompleteness argument",
-    "section": "The formalized first incompleteness argument",
+    "label": "O argumento formalizado da primeira incompletude",
+    "section": "O argumento da primeira incompletude formalizado",
     "subgoals": [
-      "Derive the formal implication T proves Con(T) implies G from the fixed point equivalence",
-      "Push the sentence G implies Prov_T(0=1) through the provability conditions",
-      "Conclude T does not prove Con(T) by modus ponens with the first incompleteness theorem"
+      "Deduzir a implicação formal de que T prova que Con(T) implica G a partir da equivalência de ponto fixo",
+      "Propagar a sentença G implica Prov_T(0=1) pelas condições de demonstratividade",
+      "Concluir que T não prova Con(T) por modus ponens com o primeiro teorema da incompletude"
     ]
   },
   {
-    "label": "Iterated consistency and the limits of self-verification",
-    "section": "Iterated consistency and the limits of self-verification",
+    "label": "Consistência iterada e os limites da autoverificação",
+    "section": "Consistência iterada e os limites da autoverificação",
     "subgoals": [
-      "Show T plus Con(T) is consistent when T is consistent and cannot prove its own consistency",
-      "Describe finite and transfinite iterations of the consistency operator on a recursively axiomatized theory",
-      "Compare internal consistency proofs with Gentzen's ordinal analysis up to epsilon-zero"
+      "Mostrar que T mais Con(T) é consistente quando T é consistente e não pode provar sua própria consistência",
+      "Descrever iterações finitas e transfinitas do operador de consistência sobre uma teoria axiomatizada recursivamente",
+      "Comparar provas internas de consistência com a análise ordinal de Gentzen até épsilon-zero"
     ]
   }
 ]

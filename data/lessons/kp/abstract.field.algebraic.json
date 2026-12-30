@@ -1,29 +1,29 @@
 [
   {
-    "label": "Elements that satisfy a polynomial",
-    "section": "Elements that satisfy a polynomial",
+    "label": "Elementos que satisfazem um polinômio",
+    "section": "Elementos que satisfazem um polinômio",
     "subgoals": [
-      "Exhibit one vanishing polynomial",
-      "Handle rational and radical examples",
-      "Recognize transcendence as the negation"
+      "Exibir um polinômio que se anula",
+      "Tratar exemplos racionais e com radicais",
+      "Reconhecer a transcendência como a negação"
     ]
   },
   {
-    "label": "Worked: sqrt(2) is algebraic, pi is not",
-    "section": "Worked: sqrt(2) is algebraic, pi is not",
+    "label": "Resolvido: sqrt(2) é algébrico, pi não é",
+    "section": "Resolvido: sqrt(2) é algébrico, pi não é",
     "subgoals": [
-      "Solve x^2 - 2 = 0",
-      "Solve x^2 - 3 = 0",
-      "Cite pi as having no rational polynomial"
+      "Resolver x^2 - 2 = 0",
+      "Resolver x^2 - 3 = 0",
+      "Citar pi como não tendo polinômio racional"
     ]
   },
   {
-    "label": "The minimal polynomial sets the degree",
-    "section": "The minimal polynomial sets the degree",
+    "label": "O polinômio minimal determina o grau",
+    "section": "O polinômio minimal determina o grau",
     "subgoals": [
-      "Choose the monic least-degree polynomial",
-      "Check irreducibility",
-      "Read the extension degree off its degree"
+      "Escolher o polinômio mônico de menor grau",
+      "Verificar a irredutibilidade",
+      "Ler o grau da extensão a partir de seu grau"
     ]
   }
 ]

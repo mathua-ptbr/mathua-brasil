@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subsequences",
-    "section": "Subsequences",
+    "label": "Subsequências",
+    "section": "Subsequências",
     "subgoals": [
-      "State the relation for sequential compactness",
-      "Identify the quantities in the subsequences step",
-      "Carry out the subsequences computation"
+      "Enunciar a relação para compacidade sequencial",
+      "Identificar as quantidades na etapa de subsequências",
+      "Realizar o cálculo de subsequências"
     ]
   },
   {
-    "label": "Metric spaces",
-    "section": "Metric spaces",
+    "label": "Espaços métricos",
+    "section": "Espaços métricos",
     "subgoals": [
-      "State the relation for sequential compactness",
-      "Identify the quantities in the metric spaces step",
-      "Carry out the metric spaces computation"
+      "Enunciar a relação para compacidade sequencial",
+      "Identificar as quantidades na etapa de espaços métricos",
+      "Realizar o cálculo de espaços métricos"
     ]
   },
   {
-    "label": "Counterexamples",
-    "section": "Counterexamples",
+    "label": "Contraexemplos",
+    "section": "Contraexemplos",
     "subgoals": [
-      "State the relation for sequential compactness",
-      "Identify the quantities in the counterexamples step",
-      "Carry out the counterexamples computation"
+      "Enunciar a relação para compacidade sequencial",
+      "Identificar as quantidades na etapa de contraexemplos",
+      "Realizar o cálculo de contraexemplos"
     ]
   }
 ]

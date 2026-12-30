@@ -1,32 +1,32 @@
-# Normal coordinates and Gauss lemma
+# Coordenadas normais e lema de Gauss
 
-Normal coordinates identify a neighborhood of a point with a ball in the tangent space via the exponential map. They make the metric Euclidean at the origin and kill first derivatives of the metric there.
+As coordenadas normais identificam uma vizinhança de um ponto com uma bola no espaço tangente por meio da aplicação exponencial. Elas tornam a métrica euclidiana na origem e anulam as derivadas primeiras da métrica nesse ponto.
 
-## Definition
+## Definição
 
-Choose an orthonormal basis $e_1,\dots,e_n$ of $T_pM$ and define normal coordinates by
+Escolha uma base ortonormal $e_1,\dots,e_n$ de $T_pM$ e defina as coordenadas normais por
 $$\varphi(x^1,\dots,x^n)=\exp_p\left(\sum_{i=1}^n x^i e_i\right).$$
-In these coordinates $x(p)=0$, $g_{ij}(0)=\delta_{ij}$ and the coordinate lines through 0 are geodesics. Equivalently $\partial_kg_{ij}(0)=0$ for all $i,j,k$, so all Christoffel symbols vanish at the origin. The coordinates are valid on a ball of radius smaller than the injectivity radius at $p$.
+Nessas coordenadas $x(p)=0$, $g_{ij}(0)=\delta_{ij}$ e as linhas coordenadas que passam por 0 são geodésicas. Equivalentemente, $\partial_kg_{ij}(0)=0$ para todos $i,j,k$, de modo que todos os símbolos de Christoffel se anulam na origem. As coordenadas são válidas em uma bola de raio menor que o raio de injetividade em $p$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** In normal coordinates at $p$, $g_{ij}(0)=\delta_{ij}$ and $\partial_kg_{ij}(0)=0$. Gauss's lemma says that for $v\in T_pM$ and $w\in T_pM$, the radial vector field $\partial_r$ along the geodesic $t\mapsto\exp_p(tv)$ is orthogonal to the geodesic spheres, so $g(\partial_r,w)=g(v,w)$ after parallel identification. The second-order expansion is
+**Teorema.** Em coordenadas normais em $p$, $g_{ij}(0)=\delta_{ij}$ e $\partial_kg_{ij}(0)=0$. O lema de Gauss diz que, para $v\in T_pM$ e $w\in T_pM$, o campo vetorial radial $\partial_r$ ao longo da geodésica $t\mapsto\exp_p(tv)$ é ortogonal às esferas geodésicas, de modo que $g(\partial_r,w)=g(v,w)$ após identificação por transporte paralelo. A expansão de segunda ordem é
 $$g_{ij}(x)=\delta_{ij}-\frac13\sum_{k,l}R_{ikjl}(0)x^kx^l+O(|x|^3).$$
 
-**Proof sketch.** The identity $g_{ij}(0)=\delta_{ij}$ follows from the derivative of $\exp_p$ at 0 being the identity on the chosen orthonormal basis. The vanishing of first derivatives follows because the Christoffel symbols vanish in normal coordinates at the origin, and $\Gamma^k_{ij}=\frac12g^{kl}(\partial_ig_{jl}+\partial_jg_{il}-\partial_lg_{ij})$ plus symmetry imply these derivatives vanish. Gauss's lemma is proved by considering the variation of a radial geodesic and differentiating the squared distance; the variation field is a Jacobi field, and its radial inner product is constant, with value $g(v,w)$ at 0. Expanding the metric in normal coordinates and using the symmetries of the curvature tensor yields the second-order term.
+**Esboço da demonstração.** A identidade $g_{ij}(0)=\delta_{ij}$ decorre do fato de a derivada de $\exp_p$ em 0 ser a identidade na base ortonormal escolhida. O anulamento das derivadas primeiras decorre de os símbolos de Christoffel se anularem em coordenadas normais na origem, e de $\Gamma^k_{ij}=\frac12g^{kl}(\partial_ig_{jl}+\partial_jg_{il}-\partial_lg_{ij})$ mais a simetria implicarem que essas derivadas se anulam. O lema de Gauss é demonstrado considerando a variação de uma geodésica radial e derivando o quadrado da distância; o campo de variação é um campo de Jacobi, e seu produto interno radial é constante, com valor $g(v,w)$ em 0. Expandindo a métrica em coordenadas normais e usando as simetrias do tensor de curvatura, obtém-se o termo de segunda ordem.
 
-## Worked example
+## Exemplo resolvido
 
-In normal coordinates at the origin, the squared geodesic distance of a point with coordinates $(3,4)$ is $3^2+4^2=25$, so its distance from the origin is 5. On a round sphere of radius 1, geodesic circles satisfy $C(r)=2\pi\sin r=2\pi r-\frac{\pi}{3}r^3+\cdots$, showing the cubic curvature correction in normal coordinates.
+Em coordenadas normais na origem, o quadrado da distância geodésica de um ponto de coordenadas $(3,4)$ é $3^2+4^2=25$, logo sua distância à origem é 5. Em uma esfera redonda de raio 1, os círculos geodésicos satisfazem $C(r)=2\pi\sin r=2\pi r-\frac{\pi}{3}r^3+\cdots$, mostrando a correção cúbica de curvatura nas coordenadas normais.
 
-## Counterexample
+## Contraexemplo
 
-Consider polar coordinates on $\mathbb R^2$ at the point $(r,\theta)=(1,0)$. The metric at that point is $\operatorname{diag}(1,1)$ when evaluated there, but $\partial_rg_{\theta\theta}=2r=2\ne0$. Thus the metric equals the identity at the point without these coordinates being normal coordinates; first derivatives must vanish too.
+Considere coordenadas polares em $\mathbb R^2$ no ponto $(r,\theta)=(1,0)$. A métrica nesse ponto é $\operatorname{diag}(1,1)$ quando avaliada ali, mas $\partial_rg_{\theta\theta}=2r=2\ne0$. Assim, a métrica é igual à identidade no ponto sem que essas coordenadas sejam coordenadas normais; as derivadas primeiras também precisam se anular.
 
-## Common misconceptions
+## Erros comuns
 
-Normal coordinates do not make the metric Euclidean in a whole neighborhood; they only make $g=\delta$ at the origin and kill its first derivatives there. Curvature appears in the second-order term. Also, normal coordinates are usually only local and cannot be used past the cut locus.
+As coordenadas normais não tornam a métrica euclidiana em toda uma vizinhança; elas apenas fazem $g=\delta$ na origem e anulam suas derivadas primeiras ali. A curvatura aparece no termo de segunda ordem. Além disso, as coordenadas normais geralmente são apenas locais e não podem ser usadas além do lugar de corte.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the exponential map and Riemannian metrics. It is used in Jacobi fields, curvature expansions and the Hopf-Rinow theorem.
+Baseia-se na aplicação exponencial e nas métricas riemannianas. É usada em campos de Jacobi, expansões de curvatura e no teorema de Hopf-Rinow.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Edge expansion",
-    "section": "Edge expansion",
+    "label": "Expansão de arestas",
+    "section": "Expansão de arestas",
     "subgoals": [
-      "Choose a small set",
-      "Count its boundary",
-      "Divide by its size"
+      "Escolher um conjunto pequeno",
+      "Contar sua fronteira",
+      "Dividir pelo seu tamanho"
     ]
   },
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "Lower bound the gap",
-      "Upper bound the gap",
-      "Apply the square root"
+      "Cota inferior para o gap",
+      "Cota superior para o gap",
+      "Aplicar a raiz quadrada"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Compute the complete graph case",
-      "Compute a path case",
-      "Compare the two bounds"
+      "Calcular o caso do grafo completo",
+      "Calcular o caso de um caminho",
+      "Comparar as duas cotas"
     ]
   }
 ]

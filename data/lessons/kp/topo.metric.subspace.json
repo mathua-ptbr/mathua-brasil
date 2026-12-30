@@ -1,29 +1,29 @@
 [
   {
-    "label": "Restricting the opens",
-    "section": "Restricting the opens",
+    "label": "Restringindo os abertos",
+    "section": "Restringindo os abertos",
     "subgoals": [
-      "Trace ambient opens with A",
-      "Keep the coarsest topology for the inclusion",
-      "Compare subspace and ambient openness"
+      "Traçar os abertos do ambiente com A",
+      "Manter a topologia mais grosseira para a inclusão",
+      "Comparar a abertura no subespaço e no ambiente"
     ]
   },
   {
-    "label": "Worked: an open set inside [0,1]",
-    "section": "Worked: an open set inside [0,1]",
+    "label": "Resolvido: um conjunto aberto dentro de [0,1]",
+    "section": "Resolvido: um conjunto aberto dentro de [0,1]",
     "subgoals": [
-      "Write [0,1/2) as A intersect (-1,1/2)",
-      "Check openness in the subspace",
-      "Show no ball around 0 stays inside in R"
+      "Escrever [0,1/2) como A intersect (-1,1/2)",
+      "Verificar a abertura no subespaço",
+      "Mostrar que nenhuma bola em torno de 0 permanece dentro em R"
     ]
   },
   {
-    "label": "Which properties are inherited",
-    "section": "Which properties are inherited",
+    "label": "Quais propriedades são herdadas",
+    "section": "Quais propriedades são herdadas",
     "subgoals": [
-      "Intersect separating opens with A",
-      "Inherit Hausdorffness",
-      "Test compactness and connectedness separately"
+      "Interseccionar os abertos separadores com A",
+      "Herdar a propriedade de Hausdorff",
+      "Testar compacidade e conexidade separadamente"
     ]
   }
 ]

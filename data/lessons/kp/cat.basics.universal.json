@@ -1,29 +1,29 @@
 [
   {
-    "label": "Universal property of products",
-    "section": "Universal property of products",
+    "label": "Propriedade universal dos produtos",
+    "section": "Propriedade universal dos produtos",
     "subgoals": [
-      "Define the objects and morphisms involved in universal property of products",
-      "Apply the stated property in universal property of products to a finite configuration",
-      "Check a boundary case or counterexample for universal property of products"
+      "Definir os objetos e morfismos envolvidos na propriedade universal dos produtos",
+      "Aplicar a propriedade enunciada na propriedade universal dos produtos a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para a propriedade universal dos produtos"
     ]
   },
   {
-    "label": "Universal property of coproducts",
-    "section": "Universal property of coproducts",
+    "label": "Propriedade universal dos coprodutos",
+    "section": "Propriedade universal dos coprodutos",
     "subgoals": [
-      "Define the objects and morphisms involved in universal property of coproducts",
-      "Apply the stated property in universal property of coproducts to a finite configuration",
-      "Check a boundary case or counterexample for universal property of coproducts"
+      "Definir os objetos e morfismos envolvidos na propriedade universal dos coprodutos",
+      "Aplicar a propriedade enunciada na propriedade universal dos coprodutos a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para a propriedade universal dos coprodutos"
     ]
   },
   {
-    "label": "Cones and maps into products",
-    "section": "Cones and maps into products",
+    "label": "Cones e aplicações em produtos",
+    "section": "Cones e aplicações em produtos",
     "subgoals": [
-      "Define the objects and morphisms involved in cones and maps into products",
-      "Apply the stated property in cones and maps into products to a finite configuration",
-      "Check a boundary case or counterexample for cones and maps into products"
+      "Definir os objetos e morfismos envolvidos em cones e aplicações em produtos",
+      "Aplicar a propriedade enunciada em cones e aplicações em produtos a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para cones e aplicações em produtos"
     ]
   }
 ]

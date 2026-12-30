@@ -1,43 +1,43 @@
-# Signaling games and Spence education
+# Jogos de sinalização e a educação de Spence
 
-Signaling games explain how privately informed players communicate through costly actions. In Spence's job-market model, workers choose education and firms pay wages based on observed education. When education is more costly for low-productivity types than for high-productivity types, a costly signal can separate types even though education does not directly raise productivity.
+Os jogos de sinalização explicam como jogadores com informação privada se comunicam por meio de ações custosas. No modelo de mercado de trabalho de Spence, os trabalhadores escolhem a educação e as empresas pagam salários com base na educação observada. Quando a educação é mais custosa para os tipos de baixa produtividade do que para os de alta produtividade, um sinal custoso pode separar os tipos, ainda que a educação não aumente diretamente a produtividade.
 
-## Mimicry cost and separation condition
+## Custo de mimetização e condição de separação
 
-Suppose the high type earns a wage premium $w$ from separating and the low type would need $e$ units of education at cost $c$ per unit to mimic. The low type's net gain from mimicking is
+Suponha que o tipo alto obtenha um prêmio salarial $w$ ao se separar e que o tipo baixo precisaria de $e$ unidades de educação a um custo $c$ por unidade para mimetizar. O ganho líquido do tipo baixo ao mimetizar é
 $$w-ce.$$
-For example with a wage premium 50, education 4 units and low-type cost 12 per unit, the gain is $50-12(4)=2>0$, so the low type would mimic and separation fails. Separation requires the gain to be nonpositive, that is $ce\ge w$. The single-crossing condition is that low types have higher marginal cost of education than high types.
+Por exemplo, com prêmio salarial 50, educação de 4 unidades e custo do tipo baixo 12 por unidade, o ganho é $50-12(4)=2>0$, de modo que o tipo baixo mimetizaria e a separação falha. A separação exige que o ganho seja não positivo, isto é, $ce\ge w$. A condição de cruzamento único é que os tipos baixos tenham custo marginal de educação maior do que os tipos altos.
 
-## Separating payoffs net of education cost
+## Payoffs de separação líquidos do custo de educação
 
-The high type's separating payoff is the separating wage minus its education cost,
+O payoff de separação do tipo alto é o salário de separação menos seu custo de educação,
 $$u_H=w_H-c_H e.$$
-For example with $w_H=300$, $c_H=10$ and $e=6$, the payoff is $300-60=240$. A separating equilibrium requires both incentive constraints: the high type must prefer separating to pooling, and the low type must prefer pooling to mimicking. Because the high type has lower signaling cost, separation can satisfy both constraints at an education level that is too expensive for the low type.
+Por exemplo, com $w_H=300$, $c_H=10$ e $e=6$, o payoff é $300-60=240$. Um equilíbrio separador exige ambas as restrições de incentivo: o tipo alto deve preferir separar-se a agrupar-se, e o tipo baixo deve preferir agrupar-se a mimetizar. Como o tipo alto tem custo de sinalização menor, a separação pode satisfazer ambas as restrições em um nível de educação caro demais para o tipo baixo.
 
-## Minimum education for credible separation
+## Educação mínima para separação crível
 
-When the wage premium is $w$ and the low type's marginal cost is $c$, the smallest integer education level that deters mimicry solves $ce\ge w$, namely $e_{\min}=\lceil w/c\rceil$. For example with $w=84$ and $c=7$, the minimum is $e=12$. If the high type's cost is lower, the same $e$ is affordable for the high type and separation can be supported. The exact threshold is a condition on total cost, not on the wage alone.
+Quando o prêmio salarial é $w$ e o custo marginal do tipo baixo é $c$, o menor nível inteiro de educação que desencoraja a mimetização resolve $ce\ge w$, ou seja, $e_{\min}=\lceil w/c\rceil$. Por exemplo, com $w=84$ e $c=7$, o mínimo é $e=12$. Se o custo do tipo alto for menor, o mesmo $e$ é acessível para o tipo alto e a separação pode ser sustentada. O limiar exato é uma condição sobre o custo total, não sobre o salário isoladamente.
 
-## Definition
+## Definição
 
-A signaling game has a sender with private type $\theta\in\{H,L\}$ drawn from a prior, a set of messages $m\in M$ with signaling cost $c(\theta,m)$ and a receiver who observes $m$, updates beliefs by Bayes' rule and chooses an action. A separating equilibrium assigns different messages to $H$ and $L$, a pooling equilibrium assigns the same message to both types and a hybrid equilibrium mixes. In the Spence two-type model with education $e$, payoffs are $w(\theta,e)-c(\theta,e)$ for workers and production value minus wage for firms.
+Um jogo de sinalização tem um emissor com tipo privado $\theta\in\{H,L\}$ sorteado de uma distribuição a priori, um conjunto de mensagens $m\in M$ com custo de sinalização $c(\theta,m)$ e um receptor que observa $m$, atualiza as crenças pela regra de Bayes e escolhe uma ação. Um equilíbrio separador atribui mensagens diferentes a $H$ e $L$, um equilíbrio agrupador atribui a mesma mensagem aos dois tipos e um equilíbrio híbrido mistura. No modelo de dois tipos de Spence com educação $e$, os payoffs são $w(\theta,e)-c(\theta,e)$ para os trabalhadores e o valor da produção menos o salário para as empresas.
 
-## Derivation
+## Dedução
 
-In a separating equilibrium with high type choosing $e_H$ and low type choosing $e_L$, each type must prefer its assigned action. The low type does not mimic the high type when its gain $w_H-w_L-c_L(e_H)$ is at most zero, and the high type does not mimic the low type when $w_H-w_L\ge c_H(e_L)-c_H(e_H)$. With linear costs $c_\theta(e)=c_\theta e$ and $e_L=0$, these inequalities reduce to $c_L e_H\ge w_H-w_L$ and $c_H e_H\le w_H-w_L$. A separating $e_H$ exists exactly when $c_H\le c_L$, which is the single-crossing condition.
+Em um equilíbrio separador em que o tipo alto escolhe $e_H$ e o tipo baixo escolhe $e_L$, cada tipo deve preferir a ação que lhe foi atribuída. O tipo baixo não mimetiza o tipo alto quando seu ganho $w_H-w_L-c_L(e_H)$ é no máximo zero, e o tipo alto não mimetiza o tipo baixo quando $w_H-w_L\ge c_H(e_L)-c_H(e_H)$. Com custos lineares $c_\theta(e)=c_\theta e$ e $e_L=0$, essas desigualdades se reduzem a $c_L e_H\ge w_H-w_L$ e $c_H e_H\le w_H-w_L$. Um $e_H$ separador existe exatamente quando $c_H\le c_L$, que é a condição de cruzamento único.
 
-## Worked example
+## Exemplo resolvido
 
-High and low types produce output 300 and 120 respectively. Low-type education costs 15 per unit and high-type costs 6 per unit. If the high type chooses $e=14$ units while the low type chooses 0, the low type's mimicry cost is $15(14)=210$, which exceeds the wage premium $300-120=180$, so the low type does not mimic. The high type's separating payoff is $300-6(14)=216$, compared with pooling wage 120 if pooling were believed to be low. Separation is therefore consistent with both incentives.
+Os tipos alto e baixo produzem, respectivamente, 300 e 120. A educação do tipo baixo custa 15 por unidade e a do tipo alto custa 6 por unidade. Se o tipo alto escolhe $e=14$ unidades enquanto o tipo baixo escolhe 0, o custo de mimetização do tipo baixo é $15(14)=210$, que excede o prêmio salarial $300-120=180$, de modo que o tipo baixo não mimetiza. O payoff de separação do tipo alto é $300-6(14)=216$, comparado com o salário de agrupamento 120 se o agrupamento fosse acreditado como sendo do tipo baixo. A separação é, portanto, consistente com ambos os incentivos.
 
-## Counterexample
+## Contraexemplo
 
-Signaling fails when the cost ordering is reversed. If low types found education cheaper than high types, then any education level the high type could use to separate would be even cheaper for the low type to mimic, so separation could not be sustained. In that case only pooling or hybrid equilibria may remain. Costly signaling requires a cost or benefit difference correlated with the private type.
+A sinalização falha quando a ordenação dos custos se inverte. Se os tipos baixos tivessem educação mais barata do que os tipos altos, então qualquer nível de educação que o tipo alto pudesse usar para se separar seria ainda mais barato para o tipo baixo mimetizar, de modo que a separação não poderia ser sustentada. Nesse caso, apenas equilíbrios agrupadores ou híbridos podem restar. A sinalização custosa exige uma diferença de custo ou de benefício correlacionada com o tipo privado.
 
-### Common mistake
+### Erro comum
 
-Students sometimes treat the wage premium as the full benefit of education without subtracting education cost, or apply the separating condition to the high type's cost instead of the low type's cost. Deterring mimicry is about the low type's cost, while affordability for the high type uses the high type's cost.
+Os estudantes às vezes tratam o prêmio salarial como o benefício total da educação sem subtrair o custo da educação, ou aplicam a condição de separação ao custo do tipo alto em vez do custo do tipo baixo. Desencorajar a mimetização diz respeito ao custo do tipo baixo, enquanto a acessibilidade para o tipo alto usa o custo do tipo alto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Bayesian Nash equilibrium and Extensive-form games and information sets. It provides the foundation for Perfect Bayesian equilibrium and belief updating.
+Esta aula se baseia no equilíbrio de Nash bayesiano e em Jogos na forma extensiva e conjuntos de informação. Ela fornece a base para o equilíbrio bayesiano perfeito e a atualização de crenças.

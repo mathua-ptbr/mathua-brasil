@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed forms and exact forms",
-    "section": "Closed Forms and Exact Forms",
+    "label": "Formas fechadas e formas exatas",
+    "section": "Formas Fechadas e Formas Exatas",
     "subgoals": [
-      "Distinguish closed from exact via the exterior derivative",
-      "Apply the Poincare lemma on contractible sets",
-      "Explain why exact implies closed but not conversely"
+      "Distinguir formas fechadas de exatas por meio da derivada exterior",
+      "Aplicar o lema de Poincaré em conjuntos contráteis",
+      "Explicar por que toda forma exata é fechada, mas não o contrário"
     ]
   },
   {
-    "label": "A hole you can integrate",
-    "section": "A Hole You Can Integrate",
+    "label": "Um buraco que se pode integrar",
+    "section": "Um Buraco que Você Pode Integrar",
     "subgoals": [
-      "Verify the angular form is closed on the punctured plane",
-      "Integrate it over the unit circle to get 2-pi",
-      "Conclude it cannot be exact by Stokes theorem"
+      "Verificar que a forma angular é fechada no plano perfurado",
+      "Integrá-la sobre a circunferência unitária para obter 2-pi",
+      "Concluir que ela não pode ser exata pelo teorema de Stokes"
     ]
   },
   {
-    "label": "Cohomology groups",
-    "section": "Cohomology Groups",
+    "label": "Grupos de cohomologia",
+    "section": "Grupos de Cohomologia",
     "subgoals": [
-      "Define H-k as closed forms modulo exact forms",
-      "Compute H-0 from connected components",
-      "Identify the generator of H-1 of the circle"
+      "Definir H-k como as formas fechadas módulo as formas exatas",
+      "Calcular H-0 a partir das componentes conexas",
+      "Identificar o gerador de H-1 da circunferência"
     ]
   }
 ]

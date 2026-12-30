@@ -1,29 +1,29 @@
 [
   {
-    "label": "Defined by what each term does",
-    "section": "Defined by what each term does",
+    "label": "Definida pelo que cada termo faz",
+    "section": "Definidas pelo que cada termo faz",
     "subgoals": [
-      "State a first term and a rule",
-      "Recognise it as complete",
-      "Read the next-index notation"
+      "Enunciar um primeiro termo e uma regra",
+      "Reconhecer que está completa",
+      "Ler a notação de índice seguinte"
     ]
   },
   {
-    "label": "Iterating",
-    "section": "Iterating",
+    "label": "Iteração",
+    "section": "Iterando",
     "subgoals": [
-      "Apply the rule repeatedly",
-      "Record the terms in a table",
-      "Note the fast growth"
+      "Aplicar a regra repetidamente",
+      "Registrar os termos em uma tabela",
+      "Observar o crescimento rápido"
     ]
   },
   {
-    "label": "Closed forms and recursion",
-    "section": "Closed forms and recursion",
+    "label": "Formas fechadas e recursão",
+    "section": "Formas fechadas e recursão",
     "subgoals": [
-      "Contrast a closed form",
-      "Say not every recursion has one",
-      "Note where recursion is still useful"
+      "Contrastar com uma forma fechada",
+      "Dizer que nem toda recursão tem uma",
+      "Observar onde a recursão ainda é útil"
     ]
   }
 ]

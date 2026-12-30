@@ -1,15 +1,15 @@
-# Series and Partial Sums
+# Séries e Somas Parciais
 
-**Series:** the formal sum of the terms of a sequence; it converges when its sequence of partial sums converges, and its sum is the limit of those partial sums.
+**Série:** a soma formal dos termos de uma sequência; ela converge quando sua sequência de somas parciais converge, e sua soma é o limite dessas somas parciais.
 
-## Partial sums
+## Somas parciais
 
-A series is not added all at once; it is studied through its partial sums. The N-th partial sum adds the first N terms, and the series is said to converge when the sequence of partial sums converges. The sum of the series is that limit, and it can differ from any finite partial sum. A series with nonnegative terms always has an increasing sequence of partial sums, so it converges exactly when those partial sums are bounded above, by the monotone convergence theorem.
+Uma série não é somada de uma só vez; ela é estudada por meio de suas somas parciais. A N-ésima soma parcial soma os N primeiros termos, e diz-se que a série converge quando a sequência de somas parciais converge. A soma da série é esse limite, e pode diferir de qualquer soma parcial finita. Uma série de termos não negativos sempre tem uma sequência de somas parciais crescente, de modo que ela converge exatamente quando essas somas parciais são limitadas superiormente, pelo teorema da convergência monótona.
 
-## Worked: the geometric series
+## Resolvido: a série geométrica
 
-For the geometric series with first term one and ratio r, the partial sum differs from one over one minus r by a remainder that is r to the N over one minus r. When the size of r is less than one, that remainder tends to zero, so the series converges to one over one minus r. When the size of r is at least one the remainder does not tend to zero and the series diverges. The single condition on the size of the ratio decides the whole family.
+Para a série geométrica com primeiro termo igual a um e razão r, a soma parcial difere de um sobre um menos r por um resto que é r elevado a N sobre um menos r. Quando o módulo de r é menor que um, esse resto tende a zero, então a série converge para um sobre um menos r. Quando o módulo de r é maior ou igual a um, o resto não tende a zero e a série diverge. A única condição sobre o módulo da razão decide toda a família.
 
-## The divergence test
+## O teste da divergência
 
-If a series converges, its terms must tend to zero, because the term is the difference of two consecutive partial sums and both partial sums approach the same limit. The contrapositive is the divergence test: if the terms do not tend to zero, the series diverges. The test is one-way, and the harmonic series shows why: its terms tend to zero yet the series diverges, since its partial sums can be grouped to exceed any fixed bound. A passed divergence test therefore proves nothing.
+Se uma série converge, seus termos devem tender a zero, porque o termo é a diferença de duas somas parciais consecutivas e ambas as somas parciais se aproximam do mesmo limite. A contrapositiva é o teste da divergência: se os termos não tendem a zero, a série diverge. O teste é de mão única, e a série harmônica mostra por quê: seus termos tendem a zero, mas a série diverge, pois suas somas parciais podem ser agrupadas para ultrapassar qualquer cota fixa. Um teste da divergência que passa, portanto, não prova nada.

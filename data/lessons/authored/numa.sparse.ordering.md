@@ -1,21 +1,21 @@
-# Fill-reducing orderings
+# Ordenações que reduzem o preenchimento
 
-A fill-reducing ordering permutes rows and columns before factorisation so elimination creates fewer new nonzeros. The permutation changes the cost and never the solution.
+Uma ordenação que reduz o preenchimento permuta linhas e colunas antes da fatoração, de modo que a eliminação crie menos novos elementos não nulos. A permutação altera o custo e nunca a solução.
 
-## Local heuristics
+## Heurísticas locais
 
-Minimum degree eliminates the vertex of smallest degree first. Reverse Cuthill-McKee instead reduces bandwidth, which helps banded solvers.
+O grau mínimo elimina primeiro o vértice de menor grau. Já o Reverse Cuthill-McKee reduz a largura de banda, o que ajuda solucionadores de banda.
 
-## Nested dissection
+## Dissecação aninhada
 
-Recursive separator ordering suits meshes from finite elements. It gives asymptotically optimal fill for two- and three-dimensional grids.
+A ordenação por separadores recursivos é adequada a malhas de elementos finitos. Ela fornece preenchimento assintoticamente ótimo para grades bidimensionais e tridimensionais.
 
-## Trade-offs
+## Compromissos
 
-Finding the optimal order is NP-hard, so every practical method is a heuristic. The symbolic factorisation measures the result before the numeric phase begins.
+Encontrar a ordem ótima é NP-difícil, então todo método prático é uma heurística. A fatoração simbólica mede o resultado antes de começar a fase numérica.
 
-To check your understanding, pick the minimum degree, find a separator and recognise the hard problem.
+Para verificar sua compreensão, escolha o grau mínimo, encontre um separador e reconheça o problema difícil.
 
-Every sparse direct solver starts by choosing an order.
+Todo solucionador direto esparso começa escolhendo uma ordem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

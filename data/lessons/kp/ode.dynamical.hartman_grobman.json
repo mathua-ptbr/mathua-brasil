@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hyperbolicity",
-    "section": "Hyperbolicity",
+    "label": "Hiperbolicidade",
+    "section": "Hiperbolicidade",
     "subgoals": [
-      "Compute the eigenvalues",
-      "Check the real parts",
-      "Decide whether the point is hyperbolic"
+      "Calcular os autovalores",
+      "Verificar as partes reais",
+      "Decidir se o ponto é hiperbólico"
     ]
   },
   {
-    "label": "Topological conjugacy",
-    "section": "Topological conjugacy",
+    "label": "Conjugação topológica",
+    "section": "Conjugação topológica",
     "subgoals": [
-      "State the conjugacy",
-      "Compare two trajectories",
-      "Preserve the time direction"
+      "Enunciar a conjugação",
+      "Comparar duas trajetórias",
+      "Preservar a direção do tempo"
     ]
   },
   {
-    "label": "What is not preserved",
-    "section": "What is not preserved",
+    "label": "O que não é preservado",
+    "section": "O que não é preservado",
     "subgoals": [
-      "Compare a centre with a spiral",
-      "Identify an invariant of the conjugacy",
-      "Explain why hyperbolicity is needed"
+      "Comparar um centro com uma espiral",
+      "Identificar um invariante da conjugação",
+      "Explicar por que a hiperbolicidade é necessária"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Fairness metrics
+# Métricas de justiça
 
-Fairness metrics compare model behaviour across groups. Different definitions cannot all hold at once when base rates differ.
+As métricas de justiça comparam o comportamento do modelo entre grupos. Definições diferentes não podem valer todas ao mesmo tempo quando as taxas-base diferem.
 
-## Demographic parity
+## Paridade demográfica
 
-The positive rate must be equal across groups. The difference is the largest gap between those rates.
+A taxa de positivos deve ser igual entre os grupos. A diferença é a maior distância entre essas taxas.
 
-## Equalised odds
+## Igualdade de oportunidades
 
-True positive and false positive rates must match across groups. This is stricter than parity because it conditions on the true label.
+As taxas de verdadeiros positivos e de falsos positivos devem coincidir entre os grupos. Isso é mais rigoroso que a paridade porque condiciona ao rótulo verdadeiro.
 
-## The trade-off
+## O compromisso
 
-An imperfect predictor cannot satisfy every fairness definition simultaneously. Choosing one is a policy decision, not a mathematical one.
+Um preditor imperfeito não pode satisfazer todas as definições de justiça simultaneamente. Escolher uma delas é uma decisão de política, não uma decisão matemática.
 
-To check your understanding, compare positive rates, match true positive rates and name the conflict.
+Para verificar sua compreensão, compare as taxas de positivos, iguale as taxas de verdadeiros positivos e nomeie o conflito.
 
-Fairness is a family of constraints, and the choice among them is explicit.
+Justiça é uma família de restrições, e a escolha entre elas é explícita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de práticas, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

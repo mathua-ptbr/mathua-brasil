@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounded sequences",
-    "section": "Bounded sequence",
+    "label": "Sequências limitadas",
+    "section": "Sequência limitada",
     "subgoals": [
-      "Bound (-1)^n by 1",
-      "Reject n² as unbounded",
-      "Separate bounded from convergent"
+      "Limitar (-1)^n por 1",
+      "Rejeitar n² como ilimitada",
+      "Separar limitada de convergente"
     ]
   },
   {
-    "label": "Convergence forces boundedness",
-    "section": "Convergent sequence",
+    "label": "A convergência força a limitação",
+    "section": "Sequência convergente",
     "subgoals": [
-      "Trap tails near the limit",
-      "Cover finitely many early terms",
-      "Conclude all convergent are bounded"
+      "Prender as caudas perto do limite",
+      "Cobrir finitos termos iniciais",
+      "Concluir que toda convergente é limitada"
     ]
   },
   {
-    "label": "Bounded but divergent",
-    "section": "Oscillating sequence",
+    "label": "Limitada, mas divergente",
+    "section": "Sequência oscilante",
     "subgoals": [
-      "Show (-1)^n oscillates",
-      "Confirm boundedness holds",
-      "File necessity vs sufficiency"
+      "Mostrar que (-1)^n oscila",
+      "Confirmar que a limitação se mantém",
+      "Arquivar necessidade versus suficiência"
     ]
   }
 ]

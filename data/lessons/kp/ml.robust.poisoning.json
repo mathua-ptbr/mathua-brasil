@@ -1,29 +1,29 @@
 [
   {
-    "label": "The poisoning fraction",
-    "section": "The poisoning fraction",
+    "label": "A fração de envenenamento",
+    "section": "A fração de envenenamento",
     "subgoals": [
-      "Count the controlled points",
-      "Divide by the set size",
-      "Bound the fraction"
+      "Contar os pontos controlados",
+      "Dividir pelo tamanho do conjunto",
+      "Limitar a fração"
     ]
   },
   {
-    "label": "The influence",
-    "section": "The influence",
+    "label": "A influência",
+    "section": "A influência",
     "subgoals": [
-      "Estimate the influence",
-      "Rank the points",
-      "Audit the top ones"
+      "Estimar a influência",
+      "Ordenar os pontos",
+      "Auditar os principais"
     ]
   },
   {
-    "label": "The target",
-    "section": "The target",
+    "label": "O alvo",
+    "section": "O alvo",
     "subgoals": [
-      "Degrade accuracy",
-      "Change one prediction",
-      "Choose the goal"
+      "Degradar a acurácia",
+      "Alterar uma previsão",
+      "Escolher o objetivo"
     ]
   }
 ]

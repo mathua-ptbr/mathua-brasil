@@ -1,21 +1,21 @@
-# Taxicab numbers
+# Números taxicab
 
-A taxicab number is the smallest integer expressible as a sum of two positive cubes in a given number of ways. The first few are famous for their size.
+Um número taxicab é o menor inteiro que pode ser expresso como soma de dois cubos positivos de um determinado número de maneiras. Os primeiros são famosos por seu tamanho.
 
-## Two cubes
+## Dois cubos
 
-The smallest number that is a sum of two positive cubes in two ways is one thousand seven hundred and twenty-nine. Its representations are one cubed plus twelve cubed and nine cubed plus ten cubed.
+O menor número que é soma de dois cubos positivos de duas maneiras é mil setecentos e vinte e nove. Suas representações são um ao cubo mais doze ao cubo e nove ao cubo mais dez ao cubo.
 
-## Three ways
+## Três maneiras
 
-The smallest number with three representations is eighty-seven million five hundred thirty-nine thousand three hundred nineteen. The count grows explosively with the number of representations.
+O menor número com três representações é oitenta e sete milhões quinhentos e trinta e nove mil trezentos e dezenove. A contagem cresce de forma explosiva com o número de representações.
 
-## Checking a representation
+## Verificando uma representação
 
-A single representation is verified by computing two cubes and adding them. Verifying minimality requires checking every smaller integer, which is why the numbers are large.
+Uma única representação é verificada calculando dois cubos e somando-os. Verificar a minimalidade exige checar cada inteiro menor, e é por isso que os números são grandes.
 
-To check your understanding, cube the pair, count representations and compute both cubes.
+Para testar sua compreensão, eleve o par ao cubo, conte as representações e calcule ambos os cubos.
 
-Taxicab numbers measure how often sums of two cubes collide, and collisions become rare as the bound grows.
+Os números taxicab medem com que frequência somas de dois cubos coincidem, e as coincidências tornam-se raras à medida que o limite cresce.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

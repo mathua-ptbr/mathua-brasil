@@ -1,26 +1,26 @@
 [
   {
-    "label": "Even functions",
-    "section": "Even functions",
+    "label": "Funções pares",
+    "section": "Funções pares",
     "subgoals": [
-      "Explain even functions",
-      "Apply even functions to an example"
+      "Explicar funções pares",
+      "Aplicar funções pares a um exemplo"
     ]
   },
   {
-    "label": "Odd functions",
-    "section": "Odd functions",
+    "label": "Funções ímpares",
+    "section": "Funções ímpares",
     "subgoals": [
-      "Explain odd functions",
-      "Apply odd functions to an example"
+      "Explicar funções ímpares",
+      "Aplicar funções ímpares a um exemplo"
     ]
   },
   {
-    "label": "Combining even and odd parts",
-    "section": "Combining even and odd parts",
+    "label": "Combinar partes pares e ímpares",
+    "section": "Combinando as partes par e ímpar",
     "subgoals": [
-      "Explain combining even and odd parts",
-      "Apply combining even and odd parts to an example"
+      "Explicar a combinação de partes pares e ímpares",
+      "Aplicar a combinação de partes pares e ímpares a um exemplo"
     ]
   }
 ]

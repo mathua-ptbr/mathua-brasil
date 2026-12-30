@@ -1,37 +1,37 @@
-# Epidemic peak and final-size relation
+# Relação entre o pico epidêmico e o tamanho final
 
-As an SIR epidemic runs its course, the final number infected satisfies an implicit balance between susceptible depletion and transmission. The relation links the final attack rate to $R_0$ without solving the time-dependent equations. An integral of the infected equation also gives the peak prevalence as a closed function of the initial susceptible fraction and $R_0$.
+À medida que uma epidemia SIR segue seu curso, o número final de infectados satisfaz um balanço implícito entre o esgotamento dos suscetíveis e a transmissão. A relação liga a taxa de ataque final a $R_0$ sem resolver as equações dependentes do tempo. Uma integral da equação dos infectados também fornece a prevalência de pico como uma função fechada da fração inicial de suscetíveis e de $R_0$.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Use the SIR model $\dot S=-\beta SI/N$, $\dot I=\beta SI/N-\gamma I$ with $N$ constant and $R_0=\beta/\gamma$. Let $s=S/N$, $i=I/N$ and $z$ be the final infected fraction, assumed to start from $s(0)=s_0$ with negligible initial infected fraction and $i(0)\approx 0$. The epidemic ends with $I\to 0$ and $S\to S_\infty$. The equations are treated in the deterministic homogeneous-mixing limit and there is no vital dynamics.
+Use o modelo SIR $\dot S=-\beta SI/N$, $\dot I=\beta SI/N-\gamma I$ com $N$ constante e $R_0=\beta/\gamma$. Sejam $s=S/N$, $i=I/N$ e $z$ a fração final de infectados, supondo que se parte de $s(0)=s_0$ com fração inicial de infectados desprezível e $i(0)\approx 0$. A epidemia termina com $I\to 0$ e $S\to S_\infty$. As equações são tratadas no limite determinístico de mistura homogênea e não há dinâmica vital.
 
-## Derivation
+## Dedução
 
-### Final-size equation for SIR
+### Equação do tamanho final para o SIR
 
-Divide $dS/dt$ by $dI/dt$ or use $dI/dS$. From $dS/dt=-\beta S I/N$ and $dI/dt=\beta SI/N-\gamma I$ we obtain $\frac{dI}{dS}=\frac{\beta SI/N-\gamma I}{-\beta SI/N}=-1+\frac{\gamma N}{\beta S}=-1+\frac{1}{R_0 s}$. Integrating from $s_0$ to $s_\infty$ with $i(0)\approx 0$ and $i(\infty)=0$ gives $0=s_0-s_\infty+\frac{1}{R_0}\ln\frac{s_\infty}{s_0}$. Alternatively, $dS/dR=-\beta S/(\gamma N)=-R_0 S/N$ integrates to $S_\infty=S_0 e^{-R_0 R_\infty/N}$. With $R_\infty/N=s_0-s_\infty$, this is $s_\infty=s_0e^{-R_0(s_0-s_\infty)}$. The final infected fraction is $z=s_0-s_\infty$ and satisfies $z=s_0(1-e^{-R_0 z})$.
+Divida $dS/dt$ por $dI/dt$ ou use $dI/dS$. De $dS/dt=-\beta S I/N$ e $dI/dt=\beta SI/N-\gamma I$ obtemos $\frac{dI}{dS}=\frac{\beta SI/N-\gamma I}{-\beta SI/N}=-1+\frac{\gamma N}{\beta S}=-1+\frac{1}{R_0 s}$. Integrando de $s_0$ a $s_\infty$ com $i(0)\approx 0$ e $i(\infty)=0$ resulta $0=s_0-s_\infty+\frac{1}{R_0}\ln\frac{s_\infty}{s_0}$. Alternativamente, $dS/dR=-\beta S/(\gamma N)=-R_0 S/N$ integra-se para $S_\infty=S_0 e^{-R_0 R_\infty/N}$. Com $R_\infty/N=s_0-s_\infty$, isso é $s_\infty=s_0e^{-R_0(s_0-s_\infty)}$. A fração final de infectados é $z=s_0-s_\infty$ e satisfaz $z=s_0(1-e^{-R_0 z})$.
 
-## Peak prevalence integral
+## Integral da prevalência de pico
 
-Integrating $dI/ds=-1+1/(R_0 s)$ from $s_0$ to an arbitrary $s$ gives $i(s)=s_0-s+\frac{1}{R_0}\ln\frac{s}{s_0}$. The peak of $i$ occurs where $di/ds=0$, that is $s=1/R_0$, provided the epidemic grows initially so $s_0>1/R_0$. Substituting gives $i_{peak}=s_0-\frac{1}{R_0}-\frac{1}{R_0}\ln(R_0 s_0)$. If $s_0=1$ this simplifies to $i_{peak}=1-\frac{1+\ln R_0}{R_0}$. The peak is positive whenever $R_0 s_0>1$ and the final size exceeds the peak because infected individuals continue after the peak.
+Integrando $dI/ds=-1+1/(R_0 s)$ de $s_0$ até um $s$ arbitrário obtém-se $i(s)=s_0-s+\frac{1}{R_0}\ln\frac{s}{s_0}$. O pico de $i$ ocorre onde $di/ds=0$, isto é, $s=1/R_0$, desde que a epidemia cresça inicialmente, de modo que $s_0>1/R_0$. Substituindo, obtém-se $i_{peak}=s_0-\frac{1}{R_0}-\frac{1}{R_0}\ln(R_0 s_0)$. Se $s_0=1$, isso se simplifica para $i_{peak}=1-\frac{1+\ln R_0}{R_0}$. O pico é positivo sempre que $R_0 s_0>1$, e o tamanho final supera o pico porque os indivíduos infectados continuam após o pico.
 
-## Initial susceptible fraction and attack rate
+## Fração inicial de suscetíveis e taxa de ataque
 
-For $s_0=1$ the final-size equation reduces to the classical $z=1-e^{-R_0 z}$, which has the trivial root $z=0$ and a unique positive root when $R_0>1$. When $s_0<1$, the threshold for a positive epidemic is $R_0 s_0>1$, so a partially immune population can prevent an outbreak even if $R_0>1$. The attack rate $z$ is the fraction of the whole population infected, while $z/s_0$ is the fraction of the initially susceptible group infected. For large $R_0$ the final size approaches $s_0$, meaning almost all initially susceptible people are infected; for $R_0$ just above $1/s_0$ the final size is small.
+Para $s_0=1$, a equação do tamanho final se reduz à clássica $z=1-e^{-R_0 z}$, que tem a raiz trivial $z=0$ e uma única raiz positiva quando $R_0>1$. Quando $s_0<1$, o limiar para uma epidemia positiva é $R_0 s_0>1$, de modo que uma população parcialmente imune pode impedir um surto mesmo se $R_0>1$. A taxa de ataque $z$ é a fração de toda a população infectada, enquanto $z/s_0$ é a fração do grupo inicialmente suscetível que foi infectada. Para $R_0$ grande, o tamanho final se aproxima de $s_0$, significando que quase todas as pessoas inicialmente suscetíveis são infectadas; para $R_0$ logo acima de $1/s_0$, o tamanho final é pequeno.
 
-## Worked example
+## Exemplo resolvido
 
-Consider an SIR epidemic with $R_0=2$ and $s_0=1$. The final-size equation is $z=1-e^{-2z}$, whose positive root is approximately $z\approx 0.797$, so about 79.7 percent of the population is infected. The peak prevalence is $i_{peak}=1-1/2-(1/2)\ln 2\approx 0.5-0.3466=0.1534$, or 15.34 percent of the population. If $s_0=0.6$, then $R_0 s_0=1.2>1$ and solving $z=0.6(1-e^{-2z})$ gives $z\approx 0.1882$, which is 31.37 percent of the initially susceptible group.
+Considere uma epidemia SIR com $R_0=2$ e $s_0=1$. A equação do tamanho final é $z=1-e^{-2z}$, cuja raiz positiva é aproximadamente $z\approx 0,797$, de modo que cerca de 79,7 por cento da população é infectada. A prevalência de pico é $i_{peak}=1-1/2-(1/2)\ln 2\approx 0,5-0,3466=0,1534$, ou 15,34 por cento da população. Se $s_0=0,6$, então $R_0 s_0=1,2>1$ e resolver $z=0,6(1-e^{-2z})$ dá $z\approx 0,1882$, que é 31,37 por cento do grupo inicialmente suscetível.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The closed-form peak expression assumes $i(0)\approx 0$ and no vital dynamics; with small initial prevalence the formula is slightly low. The final-size equation always has the trivial root $z=0$; solving numerically requires selecting the positive root when $R_0s_0>1$ and reporting zero when $R_0s_0\le 1$. In a stochastic outbreak near threshold the deterministic final size can overstate the average outbreak size because some chains die out early. Heterogeneous mixing changes the final-size relation and typically reduces it relative to the homogeneous formula.
+A expressão fechada do pico supõe $i(0)\approx 0$ e ausência de dinâmica vital; com prevalência inicial pequena, a fórmula fica ligeiramente subestimada. A equação do tamanho final sempre tem a raiz trivial $z=0$; resolver numericamente exige selecionar a raiz positiva quando $R_0s_0>1$ e reportar zero quando $R_0s_0\le 1$. Em um surto estocástico próximo do limiar, o tamanho final determinístico pode superestimar o tamanho médio do surto porque algumas cadeias se extinguem precocemente. A mistura heterogênea altera a relação do tamanho final e tipicamente a reduz em relação à fórmula homogênea.
 
-### Common mistake
+### Erro comum
 
-Students often plug $z=0$ into the final-size equation, see that it solves the equation and report no epidemic even when $R_0>1$. The correct solution is the largest positive root. Another mistake is to use $R_0$ instead of $R_0 s_0$ as the threshold when the population is partially susceptible. Finally, they confuse peak prevalence with final size; the final infected fraction is larger because infections continue after the peak.
+Os estudantes frequentemente substituem $z=0$ na equação do tamanho final, veem que ela satisfaz a equação e relatam ausência de epidemia mesmo quando $R_0>1$. A solução correta é a maior raiz positiva. Outro erro é usar $R_0$ em vez de $R_0 s_0$ como limiar quando a população é parcialmente suscetível. Por fim, confundem a prevalência de pico com o tamanho final; a fração final de infectados é maior porque as infecções continuam após o pico.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the SIR model and R0 threshold. It connects to herd immunity, epidemic forecasting and vaccination impact.
+Esta aula se baseia no modelo SIR e no limiar de R0. Ela se conecta à imunidade coletiva, à previsão de epidemias e ao impacto da vacinação.

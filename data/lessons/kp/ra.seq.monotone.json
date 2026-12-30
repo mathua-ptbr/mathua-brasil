@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounded monotone sequences converge",
-    "section": "Bounded monotone sequences converge",
+    "label": "Sequências monótonas limitadas convergem",
+    "section": "Sequências monótonas limitadas convergem",
     "subgoals": [
-      "Use completeness to get a supremum",
-      "Pick a term within epsilon of it",
-      "Use monotonicity for the whole tail"
+      "Use a completude para obter um supremo",
+      "Escolha um termo a menos de épsilon dele",
+      "Use a monotonicidade para toda a cauda"
     ]
   },
   {
-    "label": "Worked: a square-root recurrence",
-    "section": "Worked: a square-root recurrence",
+    "label": "Resolvido: uma recorrência com raiz quadrada",
+    "section": "Resolvido: uma recorrência com raiz quadrada",
     "subgoals": [
-      "Show the terms increase",
-      "Find an upper bound",
-      "Solve the fixed-point equation"
+      "Mostre que os termos aumentam",
+      "Encontre uma cota superior",
+      "Resolva a equação do ponto fixo"
     ]
   },
   {
-    "label": "Why it is useful",
-    "section": "Why it is useful",
+    "label": "Por que isso é útil",
+    "section": "Por que é útil",
     "subgoals": [
-      "Define a constant as a limit",
-      "Use it for nonnegative series",
-      "Establish existence before the value"
+      "Defina uma constante como um limite",
+      "Use isso para séries de termos não negativos",
+      "Estabeleça a existência antes do valor"
     ]
   }
 ]

@@ -1,43 +1,43 @@
-# Strategy-proofness and Gibbard-Satterthwaite
+# Impossibilidade de estratégia e Gibbard-Satterthwaite
 
-Gibbard-Satterthwaite is the incentive-compatibility counterpart of Arrow's theorem. It states that any onto strategy-proof social choice function with at least three outcomes is dictatorial. Strategy-proofness requires truthful reporting to be a weakly dominant strategy for every voter. The theorem explains why no non-dictatorial voting scheme can eliminate strategic manipulation in general unrestricted preference domains.
+Gibbard-Satterthwaite é a contraparte de compatibilidade de incentivos do teorema de Arrow. Ele afirma que qualquer função de escolha social sobrejetora e à prova de estratégia com pelo menos três resultados é ditatorial. A propriedade de ser à prova de estratégia exige que a declaração sincera seja uma estratégia fracamente dominante para cada eleitor. O teorema explica por que nenhum esquema de votação não ditatorial pode eliminar a manipulação estratégica em domínios de preferências irrestritos em geral.
 
-## Strategy-proofness and dictatorial rules
+## À prova de estratégia e regras ditatoriais
 
-A social choice function is strategy-proof if no voter can obtain a more preferred outcome by misreporting preferences, regardless of others' reports. Gibbard-Satterthwaite says an onto strategy-proof rule with at least three outcomes must be dictatorial. With $n$ voters, choosing one voter whose top choice is always selected yields $n$ dictatorial social choice functions. For example with $n=12$ voters there are 12 dictatorial rules, one for each possible dictator. The result relies on unrestricted domain and at least three alternatives.
+Uma função de escolha social é à prova de estratégia se nenhum eleitor pode obter um resultado mais preferido ao declarar preferências falsas, independentemente das declarações dos outros. Gibbard-Satterthwaite diz que uma regra sobrejetora e à prova de estratégia com pelo menos três resultados deve ser ditatorial. Com $n$ eleitores, escolher um eleitor cuja primeira escolha é sempre selecionada produz $n$ funções de escolha social ditatoriais. Por exemplo, com $n=12$ eleitores há 12 regras ditatoriais, uma para cada possível ditador. O resultado depende de domínio irrestrito e de pelo menos três alternativas.
 
-## Manipulating coalitions and reports
+## Manipulação de coalizões e declarações
 
-When a rule is not strategy-proof, one or more voters may profit by misreporting. A coalition of size $k$ among $n$ voters can be chosen in
+Quando uma regra não é à prova de estratégia, um ou mais eleitores podem lucrar ao declarar preferências falsas. Uma coalizão de tamanho $k$ entre $n$ eleitores pode ser escolhida de
 $$\binom{n}{k}$$
-ways. For example with $n=20$ voters and a manipulating coalition of size 3, there are $\binom{20}{3}=1140$ possible coordinating groups. Coalitions matter because manipulation may require several voters to coordinate a joint misreport in order to change the outcome. The revelation principle and mechanism-design literature studies when such manipulation can be eliminated by restricting preferences or outcomes.
+maneiras. Por exemplo, com $n=20$ eleitores e uma coalizão manipuladora de tamanho 3, há $\binom{20}{3}=1140$ possíveis grupos coordenados. As coalizões importam porque a manipulação pode exigir que vários eleitores coordenem uma declaração falsa conjunta para alterar o resultado. O princípio da revelação e a literatura de desenho de mecanismos estuda quando tal manipulação pode ser eliminada restringindo preferências ou resultados.
 
-## Manipulation gains and incentive measures
+## Ganhos de manipulação e medidas de incentivo
 
-If a voter's truthful report yields outcome utility $u$ and a manipulative report yields utility $v$, the utility gain from manipulation is
+Se a declaração sincera de um eleitor produz utilidade de resultado $u$ e uma declaração manipuladora produz utilidade $v$, o ganho de utilidade da manipulação é
 $$v-u.$$
-For example with truthful payoff 14 and manipulated payoff 25, the gain is 11, so the voter has a strict incentive to misreport. A rule is strategy-proof exactly when this gain is nonpositive for every voter, every profile and every available misreport. A voter changes a report only when the induced outcome improves, which keeps the manipulation check local to a single voter's deviation.
+Por exemplo, com pagamento sincero 14 e pagamento manipulado 25, o ganho é 11, então o eleitor tem um incentivo estrito para declarar falsamente. Uma regra é à prova de estratégia exatamente quando esse ganho é não positivo para cada eleitor, cada perfil e cada declaração falsa disponível. Um eleitor só altera uma declaração quando o resultado induzido melhora, o que mantém a verificação de manipulação local à desviação de um único eleitor.
 
-## Definition
+## Definição
 
-Let $N$ be a finite set of voters with preferences over a finite outcome set $X$ with $|X|\ge3$. A social choice function $f$ maps each preference profile to an outcome in $X$. $f$ is onto if every outcome in $X$ is chosen for some profile. $f$ is strategy-proof if for every voter $i$, every profile of others' preferences and every pair of reports $\succ_i,\succ_i'$, $f(\succ_i,\succ_{-i})\succeq_i f(\succ_i',\succ_{-i})$. $f$ is dictatorial with dictator $d$ if $f$ always selects the most preferred outcome of voter $d$. The Gibbard-Satterthwaite theorem states that every onto strategy-proof social choice function with at least three outcomes on an unrestricted domain is dictatorial.
+Seja $N$ um conjunto finito de eleitores com preferências sobre um conjunto finito de resultados $X$ com $|X|\ge3$. Uma função de escolha social $f$ associa cada perfil de preferências a um resultado em $X$. $f$ é sobrejetora se todo resultado em $X$ é escolhido para algum perfil. $f$ é à prova de estratégia se, para cada eleitor $i$, cada perfil de preferências dos outros e cada par de declarações $\succ_i,\succ_i'$, $f(\succ_i,\succ_{-i})\succeq_i f(\succ_i',\succ_{-i})$. $f$ é ditatorial com ditador $d$ se $f$ sempre seleciona o resultado mais preferido do eleitor $d$. O teorema de Gibbard-Satterthwaite afirma que toda função de escolha social sobrejetora e à prova de estratégia com pelo menos três resultados em um domínio irrestrito é ditatorial.
 
-## Derivation
+## Dedução
 
-For a dictatorial rule with dictator $d$, voter $d$ always gets its top outcome under any report, so no misreport can improve its outcome; other voters cannot affect the outcome, so truthful reporting is optimal for them as well. Hence the $n$ dictatorial rules are strategy-proof and onto. The Gibbard-Satterthwaite theorem proves the converse by reducing an onto strategy-proof social choice function to a social welfare function satisfying Arrow's axioms and then applying Arrow's impossibility theorem: strategy-proofness implies a monotonicity and independence property akin to IIA, and non-dictatorship would contradict Arrow's result. Thus only the $n$ dictatorial rules survive among onto strategy-proof rules with at least three outcomes.
+Para uma regra ditatorial com ditador $d$, o eleitor $d$ sempre obtém seu resultado preferido sob qualquer declaração, então nenhuma declaração falsa pode melhorar seu resultado; os outros eleitores não podem afetar o resultado, então a declaração sincera também é ótima para eles. Logo, as $n$ regras ditatoriais são à prova de estratégia e sobrejetoras. O teorema de Gibbard-Satterthwaite prova a recíproca reduzindo uma função de escolha social sobrejetora e à prova de estratégia a uma função de bem-estar social que satisfaz os axiomas de Arrow e então aplicando o teorema da impossibilidade de Arrow: a propriedade de ser à prova de estratégia implica uma propriedade de monotonicidade e independência análoga à IIA, e a não ditatorialidade contradiria o resultado de Arrow. Assim, apenas as $n$ regras ditatoriais sobrevivem entre as regras sobrejetoras e à prova de estratégia com pelo menos três resultados.
 
-## Worked example
+## Exemplo resolvido
 
-An election with $n=12$ voters and at least three outcomes must use a dictatorial rule if it is onto, strategy-proof and defined on all strict preferences. There are 12 possible choices of dictator, hence 12 such rules. A coalition of $k=3$ voters can be formed in $\binom{12}{3}=220$ ways. If a voter's truthful report gives utility 14 and a manipulated report gives utility 25, the gain is $11>0$, violating strategy-proofness for that rule.
+Uma eleição com $n=12$ eleitores e pelo menos três resultados deve usar uma regra ditatorial se for sobrejetora, à prova de estratégia e definida sobre todas as preferências estritas. Há 12 escolhas possíveis de ditador, portanto 12 tais regras. Uma coalizão de $k=3$ eleitores pode ser formada de $\binom{12}{3}=220$ maneiras. Se a declaração sincera de um eleitor dá utilidade 14 e uma declaração manipulada dá utilidade 25, o ganho é $11>0$, violando a propriedade de ser à prova de estratégia para essa regra.
 
-## Counterexample
+## Contraexemplo
 
-Majority voting over two alternatives is strategy-proof because misreporting can only fail to help if the voter's report is decisive, and the rule satisfies the Gibbard-Satterthwaite exceptions when there are only two outcomes. With three or more outcomes, however, plurality voting can be manipulated: a voter whose favorite candidate is unlikely to win may rank a compromise second candidate first to alter the winner. This demonstrates that non-dictatorial rules generally fail strategy-proofness.
+A votação por maioria sobre duas alternativas é à prova de estratégia porque declarar falsamente só pode não ajudar se a declaração do eleitor for decisiva, e a regra satisfaz as exceções de Gibbard-Satterthwaite quando há apenas dois resultados. Com três ou mais resultados, porém, a votação por pluralidade pode ser manipulada: um eleitor cujo candidato favorito dificilmente vencerá pode classificar um segundo candidato de compromisso em primeiro lugar para alterar o vencedor. Isso demonstra que regras não ditatoriais geralmente falham em ser à prova de estratégia.
 
-### Common mistake
+### Erro comum
 
-Students sometimes think strategy-proofness means voters always report honestly because reporting honestly is prescribed by law or habit. It is a strategic property: for every profile, truthful reporting must yield an outcome at least as good as any misreport. Also the theorem requires at least three outcomes and an onto rule, not arbitrary restrictions.
+Os estudantes às vezes pensam que ser à prova de estratégia significa que os eleitores sempre declaram honestamente porque declarar honestamente é prescrito por lei ou hábito. É uma propriedade estratégica: para cada perfil, a declaração sincera deve produzir um resultado pelo menos tão bom quanto qualquer declaração falsa. Além disso, o teorema exige pelo menos três resultados e uma regra sobrejetora, não restrições arbitrárias.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Arrow's impossibility theorem. It provides the foundation for Direct mechanisms and the revelation principle.
+Esta lição se baseia no teorema da impossibilidade de Arrow. Ela fornece a base para Mecanismos diretos e o princípio da revelação.

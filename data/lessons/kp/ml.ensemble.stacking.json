@@ -1,29 +1,29 @@
 [
   {
-    "label": "Base models",
-    "section": "Base models",
+    "label": "Modelos base",
+    "section": "Modelos base",
     "subgoals": [
-      "Identify the given information for base models.",
-      "Apply the relationship in base models.",
-      "Check the result against the original stacking ensemble problem."
+      "Identificar as informações dadas para os modelos base.",
+      "Aplicar a relação nos modelos base.",
+      "Verificar o resultado em relação ao problema original de ensemble por empilhamento."
     ]
   },
   {
-    "label": "Meta-features",
-    "section": "Meta-features",
+    "label": "Meta-características",
+    "section": "Metacaracterísticas",
     "subgoals": [
-      "Identify the given information for meta-features.",
-      "Apply the relationship in meta-features.",
-      "Check the result against the original stacking ensemble problem."
+      "Identificar as informações dadas para as meta-características.",
+      "Aplicar a relação nas meta-características.",
+      "Verificar o resultado em relação ao problema original de ensemble por empilhamento."
     ]
   },
   {
-    "label": "Comparing models",
-    "section": "Comparing models",
+    "label": "Comparação de modelos",
+    "section": "Comparando modelos",
     "subgoals": [
-      "Identify the given information for comparing models.",
-      "Apply the relationship in comparing models.",
-      "Check the result against the original stacking ensemble problem."
+      "Identificar as informações dadas para a comparação de modelos.",
+      "Aplicar a relação na comparação de modelos.",
+      "Verificar o resultado em relação ao problema original de ensemble por empilhamento."
     ]
   }
 ]

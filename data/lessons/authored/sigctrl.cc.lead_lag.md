@@ -1,39 +1,39 @@
-# Lead and lag frequency-domain compensators
+# Compensadores de avanço e atraso no domínio da frequência
 
-Lead and lag compensators are first-order filters used to reshape loop frequency response without adding plant states. A lead network places its zero closer to the origin than its pole, adding phase lead over a band and improving phase margin. A lag network places its pole closer to the origin than its zero, adding low-frequency gain to reduce steady-state error while preserving high-frequency phase.
+Compensadores de avanço e atraso são filtros de primeira ordem usados para remodelar a resposta em frequência do laço sem adicionar estados da planta. Uma rede de avanço posiciona seu zero mais próximo da origem do que seu polo, adicionando avanço de fase em uma faixa e melhorando a margem de fase. Uma rede de atraso posiciona seu polo mais próximo da origem do que seu zero, adicionando ganho em baixa frequência para reduzir o erro em regime permanente, preservando a fase em alta frequência.
 
-## Definition
+## Definição
 
-A real lead compensator has $C(s)=K\frac{s+z}{s+p}$ with $0<z<p$. Its pole lies farther left than its zero. The maximum phase lead occurs at $\omega_m=\sqrt{zp}$ and equals $\phi_{\max}=\arcsin((p-z)/(p+z))$, which is strictly between $0^\circ$ and $90^\circ$. A real lag compensator has $C(s)=K\frac{s+z}{s+p}$ with $0<p<z$, so its pole is closer to the origin. Its low-frequency gain is $C(0)=Kz/p$ and its high-frequency gain is $K$. A lag network introduces negative phase in the frequency band between pole and zero and is normally placed well below crossover so its high-frequency phase penalty is small.
+Um compensador de avanço real tem $C(s)=K\frac{s+z}{s+p}$ com $0<z<p$. Seu polo está mais à esquerda do que seu zero. O avanço de fase máximo ocorre em $\omega_m=\sqrt{zp}$ e é igual a $\phi_{\max}=\arcsin((p-z)/(p+z))$, que está estritamente entre $0^\circ$ e $90^\circ$. Um compensador de atraso real tem $C(s)=K\frac{s+z}{s+p}$ com $0<p<z$, de modo que seu polo está mais próximo da origem. Seu ganho em baixa frequência é $C(0)=Kz/p$ e seu ganho em alta frequência é $K$. Uma rede de atraso introduz fase negativa na faixa de frequência entre o polo e o zero e normalmente é posicionada bem abaixo da frequência de cruzamento, de modo que sua penalidade de fase em alta frequência seja pequena.
 
-## Maximum phase lead and center frequency
+## Avanço de fase máximo e frequência central
 
-The phase of $s+z$ is positive and the phase of $s+p$ is negative for $s=j\omega$, with the zero leading and pole lagging. Their difference has a positive peak at the geometric mean $\omega_m=\sqrt{zp}$. The peak value is $\phi_{\max}=\arcsin((p-z)/(p+z))$. Widely separated zero and pole increase both the peak phase and the slope of the magnitude transition into the high-frequency region where the compensator gain returns toward $K$.
+A fase de $s+z$ é positiva e a fase de $s+p$ é negativa para $s=j\omega$, com o zero adiantando e o polo atrasando. A diferença entre elas tem um pico positivo na média geométrica $\omega_m=\sqrt{zp}$. O valor de pico é $\phi_{\max}=\arcsin((p-z)/(p+z))$. Zero e polo amplamente separados aumentam tanto a fase de pico quanto a inclinação da transição de magnitude para a região de alta frequência, onde o ganho do compensador retorna em direção a $K$.
 
-## Lead compensation in the loop
+## Compensação de avanço no laço
 
-A designer adds lead phase near the desired gain crossover to raise phase margin without lowering low-frequency gain too much. Because a lead compensator has high-frequency gain $K$ and low-frequency gain $Kz/p<K$, it attenuates low frequencies slightly while rising in gain across the lead band. The net effect is to allow a higher crossover frequency and faster response, at the cost of amplifying high-frequency sensor noise and requiring additional actuator authority.
+O projetista adiciona fase de avanço próximo à frequência de cruzamento de ganho desejada para elevar a margem de fase sem reduzir demais o ganho em baixa frequência. Como um compensador de avanço tem ganho em alta frequência $K$ e ganho em baixa frequência $Kz/p<K$, ele atenua ligeiramente as baixas frequências enquanto seu ganho cresce ao longo da faixa de avanço. O efeito líquido é permitir uma frequência de cruzamento mais alta e uma resposta mais rápida, ao custo de amplificar o ruído de sensores em alta frequência e exigir maior autoridade do atuador.
 
-## Lag compensator low-frequency gain
+## Ganho em baixa frequência do compensador de atraso
 
-For $0<p<z$, the lag compensator transfer function at DC is $C(0)=Kz/p$, which exceeds $K$ by the ratio $z/p$. Its decibel low-frequency gain is $20\log_{10}(z/p)$. At high frequency the gain approaches $K$, so relative to DC the lag network attenuates high frequencies. Designers place the lag pole and zero well below crossover so the phase lag occurs at low frequency where loop gain is already high, while the increased low-frequency gain reduces steady-state error.
+Para $0<p<z$, a função de transferência do compensador de atraso em corrente contínua é $C(0)=Kz/p$, que excede $K$ pela razão $z/p$. Seu ganho em baixa frequência em decibéis é $20\log_{10}(z/p)$. Em alta frequência o ganho se aproxima de $K$, de modo que, em relação à corrente contínua, a rede de atraso atenua as altas frequências. Os projetistas posicionam o polo e o zero do atraso bem abaixo da frequência de cruzamento, de modo que o atraso de fase ocorra em baixa frequência, onde o ganho do laço já é alto, enquanto o ganho aumentado em baixa frequência reduz o erro em regime permanente.
 
-## Derivation
+## Dedução
 
-Write $C(j\omega)=\frac{z+j\omega}{p+j\omega}$ and note that its phase is $\arctan(\omega/z)-\arctan(\omega/p)$. Differentiate with respect to $\omega$ and set the derivative to zero: the resulting condition is $\omega^2=zp$, giving the geometric mean center frequency. At that frequency the tangent of the phase difference simplifies to $(p-z)/(2\sqrt{pz})$ and the sine of the phase equals $(p-z)/(p+z)$, producing the arcsine formula. For the lag network the ratio of DC gain to high-frequency gain is $z/p$, obtained by setting $s=0$ and taking the $s\to\infty$ limit.
+Escreva $C(j\omega)=\frac{z+j\omega}{p+j\omega}$ e observe que sua fase é $\arctan(\omega/z)-\arctan(\omega/p)$. Derive em relação a $\omega$ e iguale a derivada a zero: a condição resultante é $\omega^2=zp$, o que fornece a frequência central na média geométrica. Nessa frequência, a tangente da diferença de fase se simplifica para $(p-z)/(2\sqrt{pz})$ e o seno da fase é igual a $(p-z)/(p+z)$, produzindo a fórmula do arco-seno. Para a rede de atraso, a razão entre o ganho em corrente contínua e o ganho em alta frequência é $z/p$, obtida fazendo $s=0$ e tomando o limite quando $s\to\infty$.
 
-## Worked example
+## Exemplo resolvido
 
-For a lead compensator $C(s)=(s+1)/(s+5)$, the maximum phase lead is $\arcsin((5-1)/(5+1))=\arcsin(2/3)\approx41.81^\circ$, attained at $\omega_m=\sqrt{1\times5}\approx2.24$ rad/s. For a lag compensator $C(s)=(s+8)/(s+2)$ with zero farther from the origin than pole, the DC gain is $8/2=4$ and in decibels is $20\log_{10}4\approx12.04$ dB.
+Para um compensador de avanço $C(s)=(s+1)/(s+5)$, o avanço de fase máximo é $\arcsin((5-1)/(5+1))=\arcsin(2/3)\approx41,81^\circ$, atingido em $\omega_m=\sqrt{1\times5}\approx2,24$ rad/s. Para um compensador de atraso $C(s)=(s+8)/(s+2)$ com o zero mais distante da origem do que o polo, o ganho em corrente contínua é $8/2=4$ e, em decibéis, é $20\log_{10}4\approx12,04$ dB.
 
-## Counterexample
+## Contraexemplo
 
-Lead phase does not increase without bound by making the pole arbitrarily far from the zero. As $p/z\to\infty$, the ratio $(p-z)/(p+z)=(p/z-1)/(p/z+1)$ tends to one and the maximum lead angle tends to $90^\circ$ from below. A single real lead network can never provide $90^\circ$ or more of phase lead, so large phase deficits require a higher-order lead design.
+A fase de avanço não cresce indefinidamente ao afastar arbitrariamente o polo do zero. Quando $p/z\to\infty$, a razão $(p-z)/(p+z)=(p/z-1)/(p/z+1)$ tende a um e o ângulo de avanço máximo tende a $90^\circ$ por baixo. Uma única rede de avanço real nunca pode fornecer $90^\circ$ ou mais de avanço de fase, de modo que déficits de fase grandes exigem um projeto de avanço de ordem superior.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to swap the zero and pole positions of lead and lag networks, turning the desired phase lead into lag or vice versa. Another is to place a lag compensator near crossover, where its negative phase reduces the phase margin even though low-frequency error improves. Also remember that the DC gain formula of a lag network is $z/p$ for $0<p<z$, not $p/z$.
+Um erro comum é trocar as posições do zero e do polo das redes de avanço e atraso, transformando o avanço de fase desejado em atraso, ou vice-versa. Outro é posicionar um compensador de atraso próximo à frequência de cruzamento, onde sua fase negativa reduz a margem de fase, ainda que o erro em baixa frequência melhore. Lembre-se também de que a fórmula do ganho em corrente contínua de uma rede de atraso é $z/p$ para $0<p<z$, e não $p/z$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Gain margin, phase margin and robustness and Bode magnitude and phase asymptotes. It prepares PID control architecture and tuning tradeoffs and Time delays and right-half-plane zero limitations.
+Esta aula se baseia em Margem de ganho, margem de fase e robustez e em Assíntotas de magnitude e fase de Bode. Ela prepara o caminho para Arquitetura e compromissos de sintonia do controle PID e para Atrasos de tempo e limitações de zeros no semiplano direito.

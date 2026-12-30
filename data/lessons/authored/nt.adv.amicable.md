@@ -1,17 +1,17 @@
-# Amicable numbers
+# Números amigáveis
 
-Amicable numbers form pairs in which each number is the aliquot sum of the other. The smallest pair is 220 and 284.
+Números amigáveis formam pares nos quais cada número é a soma dos divisores próprios do outro. O menor par é 220 e 284.
 
-## Aliquot sums
+## Somas dos divisores próprios
 
-The aliquot sum s of n adds the proper divisors of n. It is the first half of the amicable test. The sum can be smaller, equal or larger than n.
+A soma dos divisores próprios s de n adiciona os divisores próprios de n. É a primeira metade do teste de amizade. A soma pode ser menor, igual ou maior que n.
 
-## Amicable pairs
+## Pares amigáveis
 
-A pair n and m is amicable when s of n equals m and s of m equals n, with n different from m. Applying the aliquot map twice returns the starting number. Perfect numbers are the fixed points that are excluded from the pair definition.
+Um par n e m é amigável quando s de n é igual a m e s de m é igual a n, com n diferente de m. Aplicar a função soma dos divisores próprios duas vezes retorna o número inicial. Números perfeitos são os pontos fixos que ficam excluídos da definição de par.
 
-## Finding the partner
+## Encontrando o parceiro
 
-For a number known to be in an amicable pair, the partner is its aliquot sum. Applying the aliquot sum to the partner returns the original number. If the second application does not return the original, the number has no partner in this sense.
+Para um número que se sabe pertencer a um par amigável, o parceiro é a sua soma dos divisores próprios. Aplicar a soma dos divisores próprios ao parceiro retorna o número original. Se a segunda aplicação não retornar o original, o número não tem parceiro nesse sentido.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

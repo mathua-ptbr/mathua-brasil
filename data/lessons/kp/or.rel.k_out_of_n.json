@@ -1,29 +1,29 @@
 [
   {
-    "label": "k-out-of-n definitions and binomial reliability",
-    "section": "Definition and notation",
+    "label": "Definições de k-em-n e confiabilidade binomial",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define k-out-of-n systems, series limit k=n and parallel limit k=1",
-      "Write the binomial tail reliability formula for identical independent components",
-      "Define majority threshold and failure tolerance n-k"
+      "Definir sistemas k-em-n, o limite em série k=n e o limite em paralelo k=1",
+      "Escrever a fórmula de confiabilidade da cauda binomial para componentes idênticos e independentes",
+      "Definir o limiar de maioria e a tolerância a falhas n-k"
     ]
   },
   {
-    "label": "Combinatorial derivation and expectation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução combinatória e esperança",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive binomial reliability by summing disjoint exactly-i working events",
-      "Verify series and parallel boundary cases of the binomial tail",
-      "Derive expected working count by linearity of expectation and explain when identical p is needed"
+      "Deduzir a confiabilidade binomial somando os eventos disjuntos de exatamente i componentes funcionando",
+      "Verificar os casos-limite em série e em paralelo da cauda binomial",
+      "Deduzir o número esperado de componentes funcionando pela linearidade da esperança e explicar quando a igualdade de p é necessária"
     ]
   },
   {
-    "label": "k-out-of-n reliability calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de confiabilidade k-em-n",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute reliability of a 2-out-of-3 system with component probability p",
-      "Calculate expected working components from n and p",
-      "Determine failure tolerance for a majority system"
+      "Calcular a confiabilidade de um sistema 2-em-3 com probabilidade de componente p",
+      "Calcular o número esperado de componentes funcionando a partir de n e p",
+      "Determinar a tolerância a falhas de um sistema de maioria"
     ]
   }
 ]

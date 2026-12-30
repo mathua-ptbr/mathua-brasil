@@ -1,33 +1,33 @@
-# Shannon's noiseless source coding theorem
+# Teorema da codificação de fonte sem ruído de Shannon
 
-Shannon's noiseless source coding theorem identifies entropy as the exact asymptotic cost of lossless compression. Single-symbol codes pay at most one extra bit while block codes reduce that overhead per symbol to zero.
+O teorema da codificação de fonte sem ruído de Shannon identifica a entropia como o custo assintótico exato da compressão sem perdas. Códigos de um único símbolo pagam no máximo um bit extra, enquanto códigos de bloco reduzem essa sobrecarga por símbolo a zero.
 
-## Shannon's noiseless source coding theorem
+## Teorema da codificação de fonte sem ruído de Shannon
 
-Let $X$ be a discrete source with finite entropy $H(X)$ bits per symbol. For any uniquely decodable binary code the expected length satisfies $L\ge H(X)$ by McMillan's inequality and Gibbs' inequality. Conversely there exists a binary prefix code with expected length $L<H(X)+1$. Blocking $n$ iid symbols gives an expected length per symbol satisfying
+Seja $X$ uma fonte discreta com entropia finita $H(X)$ bits por símbolo. Para qualquer código binário unicamente decodificável, o comprimento esperado satisfaz $L\ge H(X)$ pela desigualdade de McMillan e pela desigualdade de Gibbs. Reciprocamente, existe um código de prefixo binário com comprimento esperado $L<H(X)+1$. Agrupar $n$ símbolos iid dá um comprimento esperado por símbolo que satisfaz
 $$H(X)\le \frac{L_n}{n}<H(X)+\frac1n,$$
-so the infimum of achievable rates is $H(X)$ bits per symbol.
+de modo que o ínfimo das taxas alcançáveis é $H(X)$ bits por símbolo.
 
-## Block coding and rate bounds
+## Codificação em blocos e limites de taxa
 
-To prove achievability assign the $i$-th symbol of the length-$n$ block the Shannon length $l_i=\lceil\log_2(1/p_i)\rceil$. Then $l_i<\log_2(1/p_i)+1$, so taking expectation gives $L_n<H(X^n)+1=nH(X)+1$ for iid blocks. The Kraft sum satisfies $\sum_i 2^{-l_i}\le \sum_i p_i=1$, so the lengths are realizable by a prefix code. Dividing by $n$ yields the per-symbol bound. The converse follows because every block code is a uniquely decodable code on the block alphabet and McMillan applies.
+Para provar a alcançabilidade, atribua ao $i$-ésimo símbolo do bloco de comprimento $n$ o comprimento de Shannon $l_i=\lceil\log_2(1/p_i)\rceil$. Então $l_i<\log_2(1/p_i)+1$, de modo que tomar a esperança dá $L_n<H(X^n)+1=nH(X)+1$ para blocos iid. A soma de Kraft satisfaz $\sum_i 2^{-l_i}\le \sum_i p_i=1$, então os comprimentos são realizáveis por um código de prefixo. Dividir por $n$ fornece o limite por símbolo. A recíproca segue porque todo código de bloco é um código unicamente decodificável sobre o alfabeto de blocos e McMillan se aplica.
 
-## Ideal codeword lengths and achievability
+## Comprimentos ideais de palavra-código e alcançabilidade
 
-Ideal lengths are $l_i^*=\log_2(1/p_i)$ and they satisfy Kraft equality exactly when all probabilities are powers of $1/2$. For general probabilities rounding up introduces at most one bit per symbol, which becomes negligible in long blocks. Non-dyadic probabilities such as $p=(1/3,1/3,1/3)$ require average code length greater than $\log_2 3$ in a single symbol but the gap vanishes per symbol as block length grows because arithmetic coding approaches the ideal length on blocks.
+Os comprimentos ideais são $l_i^*=\log_2(1/p_i)$ e satisfazem a igualdade de Kraft exatamente quando todas as probabilidades são potências de $1/2$. Para probabilidades gerais, arredondar para cima introduz no máximo um bit por símbolo, o que se torna desprezível em blocos longos. Probabilidades não diádicas, como $p=(1/3,1/3,1/3)$, exigem comprimento médio de código maior que $\log_2 3$ em um único símbolo, mas a diferença desaparece por símbolo à medida que o comprimento do bloco cresce, porque a codificação aritmética se aproxima do comprimento ideal em blocos.
 
-## Worked example
+## Exemplo resolvido
 
-Let a source have probabilities $(1/3,1/3,1/3)$. Its entropy is $H=\log_2 3=1.584963$ bits. The Shannon lengths are $l_i=\lceil\log_2 3\rceil=2$ for every symbol, so the single-symbol code has expected length $L=2$ bits. The gap $L-H=0.415037$ bit is below one bit as the theorem guarantees and is strictly positive because the probabilities are not powers of $1/2$. For a block of $n=4$ iid symbols the per-symbol upper bound is $H+1/4=1.834963$ bits, and for a dyadic source with $H=1.5$ bits the lengths $(1,2,2)$ achieve $L=H=1.5$ bits already at block length one.
+Seja uma fonte com probabilidades $(1/3,1/3,1/3)$. Sua entropia é $H=\log_2 3=1,584963$ bits. Os comprimentos de Shannon são $l_i=\lceil\log_2 3\rceil=2$ para cada símbolo, então o código de um único símbolo tem comprimento esperado $L=2$ bits. A diferença $L-H=0,415037$ bit está abaixo de um bit, como o teorema garante, e é estritamente positiva porque as probabilidades não são potências de $1/2$. Para um bloco de $n=4$ símbolos iid, o limite superior por símbolo é $H+1/4=1,834963$ bits, e para uma fonte diádica com $H=1,5$ bits os comprimentos $(1,2,2)$ atingem $L=H=1,5$ bits já no comprimento de bloco um.
 
-## Counterexample
+## Contraexemplo
 
-The theorem does not promise that a single-symbol prefix code achieves $L=H$ for every source. For the three equiprobable symbols above every binary prefix code has expected length at least $5/3=1.666667$ bits and the Shannon code gives 2 bits, both strictly above $\log_2 3=1.584963$ bits. The gap closes only as block length tends to infinity or when probabilities are dyadic.
+O teorema não promete que um código de prefixo de um único símbolo atinja $L=H$ para toda fonte. Para os três símbolos equiprováveis acima, todo código de prefixo binário tem comprimento esperado de pelo menos $5/3=1,666667$ bits e o código de Shannon dá 2 bits, ambos estritamente acima de $\log_2 3=1,584963$ bits. A diferença só se fecha quando o comprimento do bloco tende ao infinito ou quando as probabilidades são diádicas.
 
-### Common mistake
+### Erro comum
 
-Students often confuse the entropy lower bound with an achievable single-symbol length and claim that flat 2-bit coding is optimal for three symbols, or claim that Shannon coding always produces a Huffman code. Shannon lengths are a constructive achievability tool with $L<H+1$, whereas Huffman coding gives the exact optimum for a fixed source and block length one.
+Os estudantes frequentemente confundem o limite inferior da entropia com um comprimento alcançável de um único símbolo e afirmam que a codificação uniforme de 2 bits é ótima para três símbolos, ou afirmam que a codificação de Shannon sempre produz um código de Huffman. Os comprimentos de Shannon são uma ferramenta construtiva de alcançabilidade com $L<H+1$, enquanto a codificação de Huffman dá o ótimo exato para uma fonte fixa e comprimento de bloco um.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Kraft and McMillan and connects to Huffman coding, Shannon-Fano-Elias coding and AEP block arguments.
+Esta aula se baseia em Kraft e McMillan e se conecta à codificação de Huffman, à codificação de Shannon-Fano-Elias e aos argumentos de bloco da AEP.

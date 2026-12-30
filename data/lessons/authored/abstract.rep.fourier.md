@@ -1,21 +1,21 @@
-# Fourier analysis on finite groups
+# Análise de Fourier em grupos finitos
 
-Fourier analysis on a finite group expands functions in matrix coefficients of irreducible representations. For abelian groups it reduces to characters.
+A análise de Fourier em um grupo finito expande funções em coeficientes matriciais de representações irredutíveis. Para grupos abelianos, ela se reduz a caracteres.
 
-## Expansion
+## Expansão
 
-A function on a finite group is a linear combination of matrix coefficients of its irreducibles.
+Uma função em um grupo finito é uma combinação linear de coeficientes matriciais de suas representações irredutíveis.
 
-## Abelian case
+## Caso abeliano
 
-An abelian group of order n has n characters, and the Fourier transform is an isomorphism of the function space.
+Um grupo abeliano de ordem n tem n caracteres, e a transformada de Fourier é um isomorfismo do espaço de funções.
 
-## Inversion
+## Inversão
 
-The inverse transform averages the coefficients over the group.
+A transformada inversa calcula a média dos coeficientes sobre o grupo.
 
-To check your understanding, choose coefficients, count characters and average the coefficients.
+Para verificar sua compreensão, escolha coeficientes, conte caracteres e calcule a média dos coeficientes.
 
-Representation theory is Fourier analysis without commutativity.
+A teoria das representações é a análise de Fourier sem comutatividade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

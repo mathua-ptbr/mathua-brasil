@@ -1,29 +1,29 @@
 [
   {
-    "label": "Legendre transform from Lagrangian to Hamiltonian",
-    "section": "Legendre transform from Lagrangian to Hamiltonian",
+    "label": "Transformada de Legendre da lagrangiana para a hamiltoniana",
+    "section": "Transformação de Legendre da lagrangiana para a hamiltoniana",
     "subgoals": [
-      "Invert p_j = partial L / partial q_j-dot to eliminate all velocities from H = sum p_j q_j-dot - L",
-      "Evaluate H(q, p) numerically in Cartesian, polar or coupled coordinates",
-      "Distinguish Hamiltonian H(q, p) from total energy E when constraints are time-dependent"
+      "Inverter p_j = parcial L / parcial q_j-ponto para eliminar todas as velocidades de H = soma p_j q_j-ponto - L",
+      "Calcular H(q, p) numericamente em coordenadas cartesianas, polares ou acopladas",
+      "Distinguir a hamiltoniana H(q, p) da energia total E quando os vínculos dependem do tempo"
     ]
   },
   {
-    "label": "Hamilton's equations and phase-space portraits",
-    "section": "Hamilton's equations and phase-space portraits",
+    "label": "Equações de Hamilton e retratos de espaço de fase",
+    "section": "Equações de Hamilton e retratos de espaço de fase",
     "subgoals": [
-      "Compute phase-space flow rates q-dot = partial H/partial p and p-dot = -partial H/partial q",
-      "Calculate the enclosed phase-space ellipse area A = 2 pi E / omega for a harmonic oscillator",
-      "Locate fixed points of Hamiltonian flow where both partial H/partial p and partial H/partial q vanish"
+      "Calcular as taxas de variação no espaço de fase q-ponto = parcial H/parcial p e p-ponto = -parcial H/parcial q",
+      "Calcular a área da elipse delimitada no espaço de fase A = 2 pi E / omega para um oscilador harmônico",
+      "Localizar pontos fixos do fluxo hamiltoniano onde tanto parcial H/parcial p quanto parcial H/parcial q se anulam"
     ]
   },
   {
-    "label": "Poisson brackets and Liouville's volume theorem",
-    "section": "Poisson brackets and Liouville's volume theorem",
+    "label": "Colchetes de Poisson e o teorema do volume de Liouville",
+    "section": "Colchetes de Poisson e o teorema do volume de Liouville",
     "subgoals": [
-      "Evaluate the canonical Poisson bracket {f, g} for polynomial or angular-momentum observables",
-      "Test whether an observable is conserved by checking {f, H} = 0",
-      "Verify zero phase-space divergence for conservative Hamiltonian flow versus contraction under damping"
+      "Calcular o colchete de Poisson canônico {f, g} para observáveis polinomiais ou de momento angular",
+      "Testar se um observável é conservado verificando {f, H} = 0",
+      "Verificar divergência nula no espaço de fase para fluxo hamiltoniano conservativo em contraste com a contração sob amortecimento"
     ]
   }
 ]

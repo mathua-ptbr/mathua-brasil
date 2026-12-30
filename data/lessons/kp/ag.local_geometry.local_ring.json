@@ -1,29 +1,29 @@
 [
   {
-    "label": "Localization at a point and maximal ideal",
-    "section": "Definitions and hypotheses",
+    "label": "Localização em um ponto e ideal maximal",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the local ring as a localization at the maximal ideal of P",
-      "Identify the maximal ideal and residue field",
-      "Decide whether a rational function belongs to the local ring"
+      "Definir o anel local como uma localização no ideal maximal de P",
+      "Identificar o ideal maximal e o corpo de resíduos",
+      "Decidir se uma função racional pertence ao anel local"
     ]
   },
   {
-    "label": "Krull dimension, regularity and uniformizers",
-    "section": "Theorem and proof",
+    "label": "Dimensão de Krull, regularidade e uniformizantes",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove local dimension equals variety dimension",
-      "Relate embedding dimension to the tangent space",
-      "Characterize smooth curves by discrete valuation rings"
+      "Provar que a dimensão local é igual à dimensão da variedade",
+      "Relacionar a dimensão de imersão ao espaço tangente",
+      "Caracterizar curvas lisas por anéis de valoração discreta"
     ]
   },
   {
-    "label": "Line local ring units and singular cusp independence",
-    "section": "Worked example and failure modes",
+    "label": "Unidades do anel local da reta e independência da cúspide singular",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Simplify fractions in k[x] localized at x",
-      "Compute the vanishing order of x^2(x-1) at zero",
-      "Show the cusp local ring has embedding dimension two"
+      "Simplificar frações em k[x] localizado em x",
+      "Calcular a ordem de anulamento de x^2(x-1) em zero",
+      "Mostrar que o anel local da cúspide tem dimensão de imersão dois"
     ]
   }
 ]

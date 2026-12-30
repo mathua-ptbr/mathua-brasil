@@ -1,35 +1,35 @@
-# Minimal submanifolds and mean curvature
+# Subvariedades mínimas e curvatura média
 
-Minimal submanifolds are critical points of area. For a surface in Euclidean space their mean curvature vanishes, so principal curvatures occur in opposite pairs and Gaussian curvature is nonpositive.
+Subvariedades mínimas são pontos críticos da área. Para uma superfície no espaço euclidiano, sua curvatura média se anula, de modo que as curvaturas principais ocorrem em pares opostos e a curvatura gaussiana é não positiva.
 
-## Definition
+## Definição
 
-A smooth submanifold $\Sigma^k\subseteq M^n$ is minimal if its mean curvature vector
+Uma subvariedade suave $\Sigma^k\subseteq M^n$ é mínima se seu vetor curvatura média
 $$H=\frac1k\operatorname{tr}_g\mathrm{II}=\frac1k\sum_{a=1}^k\mathrm{II}(e_a,e_a)$$
-vanishes at every point, where $e_1,\dots,e_k$ is an orthonormal tangent frame. For a hypersurface this is equivalent to $\operatorname{tr}S=\sum k_i=0$. Equivalently, for every compactly supported smooth normal variation $V$, the first variation of area satisfies $\delta A(V)=0$. Minimality is a local condition on the second fundamental form; global minimality of area is a different property.
+se anula em todo ponto, onde $e_1,\dots,e_k$ é um referencial ortonormal tangente. Para uma hipersuperfície, isso é equivalente a $\operatorname{tr}S=\sum k_i=0$. Equivalentemente, para toda variação normal suave $V$ de suporte compacto, a primeira variação da área satisfaz $\delta A(V)=0$. A minimalidade é uma condição local sobre a segunda forma fundamental; a minimalidade global da área é uma propriedade diferente.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** A submanifold is minimal if and only if the first variation of area vanishes for all compactly supported normal variations. For a minimal surface in Euclidean space with principal curvatures $k_1,k_2$ one has $k_2=-k_1$, hence $K=k_1k_2=-k_1^2\le0$. The catenoid and the helicoid are minimal surfaces in $\mathbb R^3$. A minimal hypersurface in $\mathbb R^n$ has the sum of its $n-1$ principal curvatures equal to zero.
+**Teorema.** Uma subvariedade é mínima se e somente se a primeira variação da área se anula para todas as variações normais de suporte compacto. Para uma superfície mínima no espaço euclidiano com curvaturas principais $k_1,k_2$, tem-se $k_2=-k_1$, logo $K=k_1k_2=-k_1^2\le0$. O catenoide e o helicoide são superfícies mínimas em $\mathbb R^3$. Uma hipersuperfície mínima em $\mathbb R^n$ tem a soma de suas $n-1$ curvaturas principais igual a zero.
 
-**Proof sketch.** Let $F(t,s)$ be a normal variation with variation field $V$ compactly supported. Differentiating the area integrand with respect to $t$ at $t=0$ gives
+**Esboço da demonstração.** Seja $F(t,s)$ uma variação normal com campo de variação $V$ de suporte compacto. Derivando o integrando da área em relação a $t$ em $t=0$, obtém-se
 $$\frac d{dt}\Big|_{t=0}A(F_t)=-\int_\Sigma\langle H,V\rangle\,dA.$$
-The integrand comes from the variation of the volume element and the mean curvature term; the divergence term integrates to zero because $V$ has compact support. Thus the first variation vanishes for all $V$ exactly when $H=0$. For a surface, $H=(k_1+k_2)/2=0$ forces $k_2=-k_1$, so $K=\det S=-k_1^2$. For a hypersurface of dimension $k$, the trace condition is the sum of the $k=n-1$ principal curvatures.
+O integrando vem da variação do elemento de volume e do termo de curvatura média; o termo de divergente se integra a zero porque $V$ tem suporte compacto. Assim, a primeira variação se anula para todo $V$ exatamente quando $H=0$. Para uma superfície, $H=(k_1+k_2)/2=0$ força $k_2=-k_1$, logo $K=\det S=-k_1^2$. Para uma hipersuperfície de dimensão $k$, a condição de traço é a soma das $k=n-1$ curvaturas principais.
 
-## Worked example
+## Exemplo resolvido
 
-The catenoid with waist parameter $a$ has parametrization
+O catenoide com parâmetro de cintura $a$ tem parametrização
 $$X(u,v)=(a\cosh(v/a)\cos u,\ a\cosh(v/a)\sin u,\ v).$$
-Its principal curvatures are $\pm1/(a\cosh^2(v/a))$. At the waist $v=0$ with $a=2$ they are $1/2$ and $-1/2$, so the mean curvature is 0, the Gaussian curvature is $K=(1/2)(-1/2)=-1/4$, and the squared norm of the second fundamental form is $(1/2)^2+(-1/2)^2=1/2$.
+Suas curvaturas principais são $\pm1/(a\cosh^2(v/a))$. Na cintura $v=0$ com $a=2$, elas são $1/2$ e $-1/2$, logo a curvatura média é 0, a curvatura gaussiana é $K=(1/2)(-1/2)=-1/4$, e a norma ao quadrado da segunda forma fundamental é $(1/2)^2+(-1/2)^2=1/2$.
 
-## Counterexample
+## Contraexemplo
 
-The round sphere of radius $R$ has principal curvatures $1/R$ and $1/R$, so its mean curvature is $1/R\ne0$ and it is not minimal. The cylinder of radius $R$ has principal curvatures $1/R$ and 0, so its mean curvature is $1/(2R)\ne0$; its Gaussian curvature is zero but it is not a minimal surface. Thus zero Gaussian curvature and minimality are different conditions.
+A esfera de raio $R$ tem curvaturas principais $1/R$ e $1/R$, logo sua curvatura média é $1/R\ne0$ e ela não é mínima. O cilindro de raio $R$ tem curvaturas principais $1/R$ e 0, logo sua curvatura média é $1/(2R)\ne0$; sua curvatura gaussiana é zero, mas ele não é uma superfície mínima. Assim, curvatura gaussiana nula e minimalidade são condições diferentes.
 
-## Common misconceptions
+## Equívocos comuns
 
-Minimal does not mean flat: the catenoid has nonzero negative Gaussian curvature and is minimal. Conversely a cylinder is flat but not minimal. For a minimal hypersurface of dimension at least three, principal curvatures need not occur in opposite pairs; only their sum vanishes.
+Mínima não significa plana: o catenoide tem curvatura gaussiana negativa não nula e é mínima. Por outro lado, um cilindro é plano, mas não é mínimo. Para uma hipersuperfície mínima de dimensão pelo menos três, as curvaturas principais não precisam ocorrer em pares opostos; apenas sua soma se anula.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the second fundamental form and the minimal surface equation. It leads to stability of minimal surfaces, the Plateau problem and calibrated geometry.
+Baseia-se na segunda forma fundamental e na equação das superfícies mínimas. Conduz à estabilidade de superfícies mínimas, ao problema de Plateau e à geometria calibrada.

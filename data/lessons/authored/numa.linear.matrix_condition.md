@@ -1,27 +1,27 @@
-# The condition number of a matrix
+# O número de condição de uma matriz
 
-The condition number measures how strongly a linear system can amplify relative error. A large condition number means an ill-conditioned problem.
+O número de condição mede o quanto um sistema linear pode amplificar o erro relativo. Um número de condição grande significa um problema mal condicionado.
 
-## Singular values
+## Valores singulares
 
-For the 2-norm, the condition number is the largest singular value divided by the smallest. It is at least 1.
+Para a norma 2, o número de condição é o maior valor singular dividido pelo menor. Ele é no mínimo 1.
 
-A singular matrix has a zero singular value, so its condition number is infinite.
+Uma matriz singular tem um valor singular nulo, portanto seu número de condição é infinito.
 
-The condition number is a property of the matrix, not of the algorithm used to solve the system.
+O número de condição é uma propriedade da matriz, não do algoritmo usado para resolver o sistema.
 
-## The diagonal case
+## O caso diagonal
 
-For a diagonal matrix, the singular values are the absolute values of the diagonal entries. The condition number is the largest magnitude divided by the smallest.
+Para uma matriz diagonal, os valores singulares são os valores absolutos das entradas da diagonal. O número de condição é o maior módulo dividido pelo menor.
 
-Scaling a row changes the matrix but not the underlying difficulty in a simple way. The condition number captures that difficulty.
+Escalar uma linha altera a matriz, mas não a dificuldade subjacente de forma simples. O número de condição captura essa dificuldade.
 
-A diagonal matrix with entries of very different sizes is ill-conditioned.
+Uma matriz diagonal com entradas de tamanhos muito diferentes é mal condicionada.
 
-## Digits of accuracy
+## Dígitos de precisão
 
-A condition number of \(10^k\) can cost about \(k\) decimal digits of accuracy. This is a rule of thumb, not a guarantee.
+Um número de condição de \(10^k\) pode custar cerca de \(k\) dígitos decimais de precisão. Esta é uma regra prática, não uma garantia.
 
-Ill-conditioning is a property of the problem. A stable algorithm cannot remove it, though it can avoid adding to it.
+O mau condicionamento é uma propriedade do problema. Um algoritmo estável não pode removê-lo, embora possa evitar aumentá-lo.
 
-A backward-stable algorithm solves a nearby problem exactly, which is the best guarantee available in floating point.
+Um algoritmo com estabilidade reversa resolve exatamente um problema próximo, o que é a melhor garantia disponível em ponto flutuante.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Directional derivative formula",
-    "section": "Directional derivatives",
+    "label": "Fórmula da derivada direcional",
+    "section": "Derivadas direcionais",
     "subgoals": [
-      "Dot grad f with unit vector u",
-      "Normalize u to length 1 first",
-      "Read D_u f as slope along u"
+      "Faça o produto escalar de grad f com o vetor unitário u",
+      "Normalize u para comprimento 1 primeiro",
+      "Leia D_u f como a inclinação ao longo de u"
     ]
   },
   {
-    "label": "Unit directions",
-    "section": "Gradient",
+    "label": "Direções unitárias",
+    "section": "Gradiente",
     "subgoals": [
-      "Normalize direction vectors first",
-      "Reuse the gradient computation",
-      "Confirm (1,0) needs no scaling"
+      "Normalize os vetores de direção primeiro",
+      "Reutilize o cálculo do gradiente",
+      "Confirme que (1,0) não precisa de escalonamento"
     ]
   },
   {
-    "label": "Worked directional examples",
-    "section": "Example 1",
+    "label": "Exemplos direcionais resolvidos",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Compute D_u f for the worked f along (1,1)/sqrt(2)",
-      "Dot gradient with direction",
-      "Confirm the two numeric checks"
+      "Calcule D_u f para o f resolvido ao longo de (1,1)/sqrt(2)",
+      "Faça o produto escalar do gradiente com a direção",
+      "Confirme as duas verificações numéricas"
     ]
   }
 ]

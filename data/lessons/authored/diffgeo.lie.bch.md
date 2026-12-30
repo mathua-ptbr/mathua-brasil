@@ -1,36 +1,36 @@
-# Baker-Campbell-Hausdorff formula
+# Fórmula de Baker-Campbell-Hausdorff
 
-The Baker-Campbell-Hausdorff formula expresses the product of two exponentials as the exponential of a Lie series in the algebra. Its vanishing commutators cause the series to truncate in nilpotent algebras and produce the local group law.
+A fórmula de Baker-Campbell-Hausdorff expressa o produto de duas exponenciais como a exponencial de uma série de Lie na álgebra. Seus comutadores nulos fazem a série truncar em álgebras nilpotentes e produzem a lei de grupo local.
 
-## Definition
+## Definição
 
-For elements $X,Y$ of a finite-dimensional real Lie algebra, the Baker-Campbell-Hausdorff formula gives $Z=\log(\exp X\exp Y)$ as a formal Lie series
+Para elementos $X,Y$ de uma álgebra de Lie real de dimensão finita, a fórmula de Baker-Campbell-Hausdorff fornece $Z=\log(\exp X\exp Y)$ como uma série de Lie formal
 $$Z=X+Y+\frac12[X,Y]+\frac1{12}[X,[X,Y]]-\frac1{12}[Y,[X,Y]]-\frac1{24}[Y,[X,[X,Y]]]+\cdots.$$
-The series converges when $X$ and $Y$ are sufficiently small in norm and defines the local multiplication law of the simply connected Lie group. It is natural under Lie algebra homomorphisms. If the Lie algebra is nilpotent of nilpotency class $k$, then all brackets of length greater than $k$ vanish and the BCH series is a finite polynomial containing homogeneous Lie terms only in degrees $1,\dots,k$. If $[X,Y]$ is central, all brackets of length at least three involving $[X,Y]$ vanish and
+A série converge quando $X$ e $Y$ são suficientemente pequenos em norma e define a lei de multiplicação local do grupo de Lie simplesmente conexo. Ela é natural sob homomorfismos de álgebras de Lie. Se a álgebra de Lie é nilpotente de classe de nilpotência $k$, então todos os colchetes de comprimento maior que $k$ se anulam e a série BCH é um polinômio finito contendo termos de Lie homogêneos apenas nos graus $1,\dots,k$. Se $[X,Y]$ é central, todos os colchetes de comprimento pelo menos três envolvendo $[X,Y]$ se anulam e
 $$\log(\exp X\exp Y)=X+Y+\frac12[X,Y].$$
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** For a nilpotent Lie algebra of class $k$, the BCH series terminates at degree $k$ and defines a polynomial group law on the underlying vector space. If $[X,Y]=Z$ is central, then
+**Teorema.** Para uma álgebra de Lie nilpotente de classe $k$, a série BCH termina no grau $k$ e define uma lei de grupo polinomial sobre o espaço vetorial subjacente. Se $[X,Y]=Z$ é central, então
 $$\exp(X)\exp(Y)=\exp\left(X+Y+\frac12Z\right)$$
-and consequently $\exp(X)\exp(Y)=\exp(Y)\exp(X)$ exactly when $Z=0$. In general the expansion is not a finite polynomial; the coefficients are universal rational numbers determined by the Jacobi identity and the desired associativity of the local group law.
+e, consequentemente, $\exp(X)\exp(Y)=\exp(Y)\exp(X)$ exatamente quando $Z=0$. Em geral, a expansão não é um polinômio finito; os coeficientes são números racionais universais determinados pela identidade de Jacobi e pela associatividade desejada da lei de grupo local.
 
-**Proof sketch.** The identity $e^Xe^Y=e^Z$ can be differentiated with respect to a parameter to obtain an ODE for $Z(t)=\log(e^{tX}e^Y)$; expanding the solution in powers of $t$ and using the identity $\operatorname{ad}_X\operatorname{ad}_Y-\operatorname{ad}_Y\operatorname{ad}_X=\operatorname{ad}_{[X,Y]}$ yields the degree-two and degree-three terms with their universal rational coefficients $1/2,1/12,-1/12$. Nilpotency of class $k$ kills all iterated brackets of length greater than $k$, so only finitely many degrees remain. For central $[X,Y]=Z$, every bracket involving $Z$ and any element is zero because $Z$ is central; thus the degree-three and higher terms vanish and the series truncates to $X+Y+\frac12Z$. Associativity of the local law is equivalent to the Jacobi identity, which also ensures the truncated formula defines a Lie group when applied to all $X,Y$ in a nilpotent algebra.
+**Esboço da demonstração.** A identidade $e^Xe^Y=e^Z$ pode ser diferenciada em relação a um parâmetro para obter uma EDO para $Z(t)=\log(e^{tX}e^Y)$; expandindo a solução em potências de $t$ e usando a identidade $\operatorname{ad}_X\operatorname{ad}_Y-\operatorname{ad}_Y\operatorname{ad}_X=\operatorname{ad}_{[X,Y]}$, obtêm-se os termos de grau dois e grau três com seus coeficientes racionais universais $1/2,1/12,-1/12$. A nilpotência de classe $k$ elimina todos os colchetes iterados de comprimento maior que $k$, de modo que restam apenas finitos graus. Para $[X,Y]=Z$ central, todo colchete envolvendo $Z$ e qualquer elemento é zero porque $Z$ é central; assim, os termos de grau três e superiores se anulam e a série trunca em $X+Y+\frac12Z$. A associatividade da lei local é equivalente à identidade de Jacobi, que também garante que a fórmula truncada define um grupo de Lie quando aplicada a todos os $X,Y$ em uma álgebra nilpotente.
 
-## Worked example
+## Exemplo resolvido
 
-In a Lie algebra with $[X,Y]=Z$ central, the BCH formula gives
+Em uma álgebra de Lie com $[X,Y]=Z$ central, a fórmula BCH fornece
 $$\log(\exp(sX)\exp(tY))=sX+tY+\frac{st}{2}Z.$$
-If $[X,Y]=3Z$ with $Z$ central, and $s=2$, $t=5$, then $[sX,tY]=10[X,Y]=30Z$, so the half-term contributes $15Z$ and the coefficient $c$ in $(c/2)Z$ is $c=30$. For the degree-three BCH terms, if $[X,Z]=7$ and $[Y,Z]=4$ as coefficients of a central vector $W$, then twelve times the degree-three coefficient is $7-4=3$, since the terms are $\frac1{12}[X,Z]-\frac1{12}[Y,Z]$.
+Se $[X,Y]=3Z$ com $Z$ central, e $s=2$, $t=5$, então $[sX,tY]=10[X,Y]=30Z$, de modo que o termo da metade contribui com $15Z$ e o coeficiente $c$ em $(c/2)Z$ é $c=30$. Para os termos de grau três da BCH, se $[X,Z]=7$ e $[Y,Z]=4$ como coeficientes de um vetor central $W$, então doze vezes o coeficiente de grau três é $7-4=3$, já que os termos são $\frac1{12}[X,Z]-\frac1{12}[Y,Z]$.
 
-## Counterexample
+## Contraexemplo
 
-For noncommuting matrices $e^Xe^Y\ne e^{X+Y}$ in general; even the second-order correction does not always suffice because higher brackets such as $[Y,[X,[X,Y]]]$ may be nonzero. In $\mathfrak{sl}(2,\mathbb R)$ with $X=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ and $Y=\begin{pmatrix}0&0\\1&0\end{pmatrix}$, the commutator $[X,Y]=\operatorname{diag}(1,-1)$ is not central, and the third and higher BCH terms contribute. Also, the BCH series can diverge for large $X,Y$ in a nonnilpotent Lie algebra, so the formula is local there.
+Para matrizes que não comutam, $e^Xe^Y\ne e^{X+Y}$ em geral; nem mesmo a correção de segunda ordem é sempre suficiente, pois colchetes de ordem superior como $[Y,[X,[X,Y]]]$ podem ser não nulos. Em $\mathfrak{sl}(2,\mathbb R)$ com $X=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ e $Y=\begin{pmatrix}0&0\\1&0\end{pmatrix}$, o comutador $[X,Y]=\operatorname{diag}(1,-1)$ não é central, e os termos de grau três e superiores da BCH contribuem. Além disso, a série BCH pode divergir para $X,Y$ grandes em uma álgebra de Lie não nilpotente, de modo que a fórmula é local nesse caso.
 
-## Common misconceptions
+## Erros comuns
 
-BCH is not always a finite polynomial; it terminates for nilpotent Lie algebras or when brackets vanish, while generally it is an infinite convergent series near zero. The order of the bracket in $\log(e^Xe^Y)$ matters: replacing $X,Y$ by $Y,X$ changes the sign of the $\frac12[X,Y]$ term, and the convention for the logarithm determines all signs.
+A BCH nem sempre é um polinômio finito; ela termina para álgebras de Lie nilpotentes ou quando os colchetes se anulam, mas em geral é uma série infinita convergente próxima de zero. A ordem do colchete em $\log(e^Xe^Y)$ importa: substituir $X,Y$ por $Y,X$ muda o sinal do termo $\frac12[X,Y]$, e a convenção para o logaritmo determina todos os sinais.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the Lie group exponential and Lie algebras. It is used in Lie's theorem constructions, nilpotent group geometry and quantum mechanical commutator expansions.
+Baseia-se na exponencial de grupo de Lie e em álgebras de Lie. É usada em construções do teorema de Lie, na geometria de grupos nilpotentes e em expansões de comutadores da mecânica quântica.

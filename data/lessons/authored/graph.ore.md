@@ -1,21 +1,21 @@
-# Ore's theorem
+# Teorema de Ore
 
-Ore's theorem relaxes Dirac's condition from every vertex to every nonadjacent pair. A degree sum of n is enough.
+O teorema de Ore relaxa a condição de Dirac de todo vértice para todo par não adjacente. Uma soma de graus igual a n já é suficiente.
 
-## The degree-sum condition
+## A condição da soma dos graus
 
-If every pair of nonadjacent vertices \(u,v\) satisfies \(d(u)+d(v)\ge n\), the graph is Hamiltonian. Adjacent pairs are exempt because the edge already joins them.
+Se todo par de vértices não adjacentes \(u,v\) satisfaz \(d(u)+d(v)\ge n\), o grafo é hamiltoniano. Os pares adjacentes ficam isentos porque a aresta já os une.
 
-## Ore closure
+## O fecho de Ore
 
-Repeatedly joining nonadjacent pairs whose degree sum reaches \(n\) gives the closure of the graph. Ore's theorem says the closure is Hamiltonian exactly when the original graph is.
+Unir repetidamente pares não adjacentes cuja soma dos graus atinge \(n\) produz o fecho do grafo. O teorema de Ore diz que o fecho é hamiltoniano exatamente quando o grafo original é.
 
-## Comparing the hypotheses
+## Comparando as hipóteses
 
-Dirac's condition implies Ore's, because two degrees of at least \(n/2\) sum to at least \(n\). The converse fails, so Ore's theorem covers strictly more graphs.
+A condição de Dirac implica a de Ore, porque dois graus de pelo menos \(n/2\) somam pelo menos \(n\). A recíproca é falsa, então o teorema de Ore abrange estritamente mais grafos.
 
-To check your understanding, identify a nonadjacent pair, join a qualifying pair and derive Ore from Dirac.
+Para verificar sua compreensão, identifique um par não adjacente, una um par que se qualifica e deduza Ore a partir de Dirac.
 
-Pairing the degrees of nonadjacent vertices is weaker than bounding every degree, and still forces a spanning cycle.
+Emparelhar os graus de vértices não adjacentes é mais fraco do que limitar todos os graus, e ainda assim força um ciclo gerador.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

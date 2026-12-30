@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cutting a series short",
-    "section": "Cutting a series short",
+    "label": "Truncando uma série",
+    "section": "Interrompendo uma série",
     "subgoals": [
-      "Expand the exact quantity",
-      "Drop the higher-order terms",
-      "Read the size of the first dropped term"
+      "Expandir a quantidade exata",
+      "Descartar os termos de ordem superior",
+      "Ler o tamanho do primeiro termo descartado"
     ]
   },
   {
-    "label": "Worked: halving the step",
-    "section": "Worked: halving the step",
+    "label": "Resolvido: reduzindo o passo pela metade",
+    "section": "Resolvido: reduzindo o passo à metade",
     "subgoals": [
-      "Write the error as a constant times a power of the step",
-      "Halve the step",
-      "Compute the new error ratio"
+      "Escrever o erro como uma constante vezes uma potência do passo",
+      "Reduzir o passo pela metade",
+      "Calcular a nova razão de erro"
     ]
   },
   {
-    "label": "Truncation versus roundoff",
-    "section": "Truncation versus roundoff",
+    "label": "Truncamento versus arredondamento",
+    "section": "Truncamento versus arredondamento",
     "subgoals": [
-      "Shrink the step to cut truncation error",
-      "Count the extra operations and roundoff",
-      "Find the step that balances them"
+      "Diminuir o passo para reduzir o erro de truncamento",
+      "Contar as operações extras e o arredondamento",
+      "Encontrar o passo que equilibra os dois"
     ]
   }
 ]

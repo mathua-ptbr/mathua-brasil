@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 22 over 7 from 3 semicolon 7",
-    "section": "Worked: 22 over 7 from 3 semicolon 7",
+    "label": "Resolvido: 22 sobre 7 a partir de 3 ponto e vírgula 7",
+    "section": "Resolvido: 22 sobre 7 a partir de 3 ponto e vírgula 7",
     "subgoals": [
-      "Start at the tail entry 7",
-      "Invert and add to reach 22/7",
-      "Measure the error against pi"
+      "Comece pela entrada final 7",
+      "Inverta e some para chegar a 22/7",
+      "Meça o erro em relação a pi"
     ]
   },
   {
-    "label": "Worked: root 2 repeats 2 forever",
-    "section": "Worked: root 2 repeats 2 forever",
+    "label": "Resolvido: raiz de 2 repete 2 para sempre",
+    "section": "Resolvido: raiz de 2 repete 2 para sempre",
     "subgoals": [
-      "Split off the integer part 1",
-      "Invert the remainder to regenerate it",
-      "Conclude the digit 2 repeats"
+      "Separe a parte inteira 1",
+      "Inverta o resto para regenerá-lo",
+      "Conclua que o algarismo 2 se repete"
     ]
   },
   {
-    "label": "Worked: best approximation quality",
-    "section": "Worked: best approximation quality",
+    "label": "Resolvido: qualidade da melhor aproximação",
+    "section": "Resolvido: qualidade da melhor aproximação",
     "subgoals": [
-      "Measure the error of 22/7",
-      "Evaluate the 1/(q q-next) bound",
-      "Confirm the error sits under the bound"
+      "Meça o erro de 22/7",
+      "Calcule o limite 1/(q q-próximo)",
+      "Confirme que o erro fica abaixo do limite"
     ]
   }
 ]

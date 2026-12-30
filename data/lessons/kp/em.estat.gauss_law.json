@@ -1,29 +1,29 @@
 [
   {
-    "label": "Uniform field flux through a tilted surface",
-    "section": "Uniform field flux through a tilted surface",
+    "label": "Fluxo de campo uniforme através de uma superfície inclinada",
+    "section": "Fluxo de campo uniforme através de uma superfície inclinada",
     "subgoals": [
-      "Identify the angle between an electric field vector and the surface normal",
-      "Compute electric flux through a flat area using E A cos(theta)",
-      "Distinguish zero-flux grazing orientation from maximal normal orientation"
+      "Identificar o ângulo entre um vetor de campo elétrico e a normal à superfície",
+      "Calcular o fluxo elétrico através de uma área plana usando E A cos(theta)",
+      "Distinguir a orientação rasante de fluxo nulo da orientação normal de fluxo máximo"
     ]
   },
   {
-    "label": "Enclosed charge and total Gaussian flux",
-    "section": "Enclosed charge and total Gaussian flux",
+    "label": "Carga envolvida e fluxo gaussiano total",
+    "section": "Carga encerrada e fluxo gaussiano total",
     "subgoals": [
-      "Sum signed charges strictly inside a closed Gaussian surface",
-      "Compute total outward electric flux from Q_enc / epsilon_0",
-      "Exclude external charges from the net closed-surface flux"
+      "Somar as cargas com sinal estritamente no interior de uma superfície gaussiana fechada",
+      "Calcular o fluxo elétrico total para fora a partir de Q_enc / epsilon_0",
+      "Excluir cargas externas do fluxo líquido através da superfície fechada"
     ]
   },
   {
-    "label": "Symmetric fields from spherical and planar shells",
-    "section": "Symmetric fields from spherical and planar shells",
+    "label": "Campos simétricos de cascas esféricas e planares",
+    "section": "Campos simétricos de cascas esféricas e planares",
     "subgoals": [
-      "Select a Gaussian sphere, cylinder or pillbox matching source symmetry",
-      "Evaluate the interior and exterior electric fields of a uniform charge distribution",
-      "Verify SI units and boundary continuity across the charge surface"
+      "Escolher uma esfera, cilindro ou caixa gaussiana que corresponda à simetria da fonte",
+      "Calcular os campos elétricos interior e exterior de uma distribuição uniforme de carga",
+      "Verificar as unidades do SI e a continuidade na fronteira através da superfície de carga"
     ]
   }
 ]

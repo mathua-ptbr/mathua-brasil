@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Bertrand limit",
-    "section": "The Bertrand limit",
+    "label": "O limite de Bertrand",
+    "section": "O limite de Bertrand",
     "subgoals": [
-      "Write the logarithmic correction",
-      "Subtract the Raabe limit of 1",
-      "Apply the convergence threshold"
+      "Escrever a correção logarítmica",
+      "Subtrair o limite de Raabe de 1",
+      "Aplicar o critério de convergência"
     ]
   },
   {
-    "label": "Logarithmic corrections",
-    "section": "Logarithmic corrections",
+    "label": "Correções logarítmicas",
+    "section": "Correções logarítmicas",
     "subgoals": [
-      "Expand the ratio for a log term",
-      "Multiply by the logarithmic factor",
-      "Read the exponent as the limit"
+      "Expandir a razão para um termo logarítmico",
+      "Multiplicar pelo fator logarítmico",
+      "Ler o expoente como o limite"
     ]
   },
   {
-    "label": "A constant factor",
-    "section": "A constant factor",
+    "label": "Um fator constante",
+    "section": "Um fator constante",
     "subgoals": [
-      "Cancel the constant in the ratio",
-      "Compare the numerator case",
-      "Interpret a negative limit"
+      "Cancelar a constante na razão",
+      "Comparar o caso do numerador",
+      "Interpretar um limite negativo"
     ]
   }
 ]

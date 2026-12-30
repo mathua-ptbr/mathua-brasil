@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition and uniqueness",
-    "section": "The definition and uniqueness",
+    "label": "A definição e a unicidade",
+    "section": "A definição e a unicidade",
     "subgoals": [
-      "Compare distances to the candidate limit",
-      "Find an index for every epsilon",
-      "Separate two distinct limits by disjoint balls"
+      "Comparar as distâncias ao candidato a limite",
+      "Encontrar um índice para cada épsilon",
+      "Separar dois limites distintos por bolas disjuntas"
     ]
   },
   {
-    "label": "Cauchy sequences",
-    "section": "Cauchy sequences",
+    "label": "Sequências de Cauchy",
+    "section": "Sequências de Cauchy",
     "subgoals": [
-      "Define closeness of the terms to each other",
-      "Derive Cauchy from convergence",
-      "Find a Cauchy sequence with no limit"
+      "Definir a proximidade dos termos entre si",
+      "Deduzir Cauchy a partir da convergência",
+      "Encontrar uma sequência de Cauchy sem limite"
     ]
   },
   {
-    "label": "Subsequences and boundedness",
-    "section": "Subsequences and boundedness",
+    "label": "Subsequências e limitação",
+    "section": "Subsequências e limitação",
     "subgoals": [
-      "Bound the tail and the finite head",
-      "Pass the index threshold to a subsequence",
-      "Get the same limit in both"
+      "Limitar a cauda e a parte inicial finita",
+      "Passar o limiar de índice para uma subsequência",
+      "Obter o mesmo limite em ambas"
     ]
   }
 ]

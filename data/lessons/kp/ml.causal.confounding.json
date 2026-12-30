@@ -1,29 +1,29 @@
 [
   {
-    "label": "The backdoor path",
-    "section": "The backdoor path",
+    "label": "O caminho de porta dos fundos",
+    "section": "O caminho da porta dos fundos",
     "subgoals": [
-      "Draw the path",
-      "Check the arrows",
-      "Identify the confounder"
+      "Desenhe o caminho",
+      "Verifique as setas",
+      "Identifique o fator de confusão"
     ]
   },
   {
-    "label": "Adjustment",
-    "section": "Adjustment",
+    "label": "Ajuste",
+    "section": "Ajuste",
     "subgoals": [
-      "Choose a set",
-      "Block every path",
-      "Avoid descendants"
+      "Escolha um conjunto",
+      "Bloqueie todos os caminhos",
+      "Evite descendentes"
     ]
   },
   {
-    "label": "The bias",
-    "section": "The bias",
+    "label": "O viés",
+    "section": "O viés",
     "subgoals": [
-      "Compare the difference",
-      "Add the bias",
-      "Balance the groups"
+      "Compare a diferença",
+      "Adicione o viés",
+      "Equilibre os grupos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exchange symmetry and the spin-statistics theorem",
-    "section": "Exchange symmetry and the spin-statistics theorem",
+    "label": "Simetria de troca e o teorema spin-estatística",
+    "section": "Simetria de troca e o teorema spin-estatística",
     "subgoals": [
-      "Classify elementary and composite particles (atoms, nuclei) as bosons or fermions from total spin and constituent count",
-      "Pair spatial symmetry (symmetric or antisymmetric) with two-electron singlet or triplet spin states",
-      "Verify symmetry eigenvalues +/- 1 under label-exchange operator P_12"
+      "Classificar partículas elementares e compostas (átomos, núcleos) como bósons ou férmions a partir do spin total e do número de constituintes",
+      "Associar a simetria espacial (simétrica ou antissimétrica) aos estados de spin singleto ou tripleto de dois elétrons",
+      "Verificar os autovalores de simetria +/- 1 sob o operador de troca de rótulos P_12"
     ]
   },
   {
-    "label": "Slater determinants and Pauli exclusion principle",
-    "section": "Slater determinants and Pauli exclusion principle",
+    "label": "Determinantes de Slater e princípio de exclusão de Pauli",
+    "section": "Determinantes de Slater e princípio de exclusão de Pauli",
     "subgoals": [
-      "Compute ground-state and first-excited energies of N non-interacting bosons, unpolarized fermions or spin-polarized fermions in a 1D well or QHO",
-      "Construct normalized two-particle symmetric and antisymmetric wavefunctions and Slater determinants",
-      "Verify that duplicate rows in a Slater determinant force the N-fermion state to vanish identically"
+      "Calcular as energias do estado fundamental e do primeiro estado excitado de N bósons não interagentes, férmions não polarizados ou férmions com spin polarizado em um poço 1D ou oscilador harmônico quântico (QHO)",
+      "Construir funções de onda simétricas e antissimétricas normalizadas de duas partículas e determinantes de Slater",
+      "Verificar que linhas duplicadas em um determinante de Slater forçam o estado de N férmions a se anular identicamente"
     ]
   },
   {
-    "label": "Many-body state counting and exchange interaction",
-    "section": "Many-body state counting and exchange interaction",
+    "label": "Contagem de estados de muitos corpos e interação de troca",
+    "section": "Contagem de estados de muitos corpos e interação de troca",
     "subgoals": [
-      "Count many-body microstates g^N, C(N + g - 1, N) and C(g, N) for distinguishable particles, bosons and fermions",
-      "Compute mean squared separation shift +/- 2|<a|x|b>|^2 between identical bosons, fermions and distinguishable particles",
-      "Compare singlet versus triplet two-electron Coulomb energies using spatial exchange correlation"
+      "Contar microestados de muitos corpos g^N, C(N + g - 1, N) e C(g, N) para partículas distinguíveis, bósons e férmions",
+      "Calcular o deslocamento médio quadrático de separação +/- 2|<a|x|b>|^2 entre bósons idênticos, férmions e partículas distinguíveis",
+      "Comparar as energias coulombianas de dois elétrons no singleto versus no tripleto usando a correlação de troca espacial"
     ]
   }
 ]

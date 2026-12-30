@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cut value",
-    "section": "The cut as a quadratic",
+    "label": "Valor do corte",
+    "section": "O corte como forma quadrática",
     "subgoals": [
-      "Sum the weights of crossing edges",
-      "Compare the two sides",
-      "Report the cut weight"
+      "Somar os pesos das arestas que cruzam o corte",
+      "Comparar os dois lados",
+      "Reportar o peso do corte"
     ]
   },
   {
-    "label": "Relaxed bound",
-    "section": "The relaxation",
+    "label": "Cota relaxada",
+    "section": "A relaxação",
     "subgoals": [
-      "Compute the quadratic objective",
-      "Check the unit diagonal",
-      "Report the bound"
+      "Calcular o objetivo quadrático",
+      "Verificar a diagonal unitária",
+      "Reportar a cota"
     ]
   },
   {
-    "label": "Gap comparison",
-    "section": "The rounding bound",
+    "label": "Comparação do gap",
+    "section": "O limite do arredondamento",
     "subgoals": [
-      "Subtract the cut value from the bound",
-      "Divide by the bound",
-      "Report the relative gap"
+      "Subtrair o valor do corte da cota",
+      "Dividir pela cota",
+      "Reportar o gap relativo"
     ]
   }
 ]

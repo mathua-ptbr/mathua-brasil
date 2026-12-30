@@ -1,29 +1,29 @@
 [
   {
-    "label": "The rule",
-    "section": "The rule",
+    "label": "A regra",
+    "section": "A regra",
     "subgoals": [
-      "Subtract the penalty from the magnitude",
-      "Keep the sign",
-      "Reach zero"
+      "Subtraia a penalidade do módulo",
+      "Mantenha o sinal",
+      "Chegue a zero"
     ]
   },
   {
-    "label": "The threshold",
-    "section": "The threshold",
+    "label": "O limiar",
+    "section": "O limiar",
     "subgoals": [
-      "Compute a threshold",
-      "Compare two penalties",
-      "Count survivors"
+      "Calcule um limiar",
+      "Compare duas penalidades",
+      "Conte os sobreviventes"
     ]
   },
   {
-    "label": "Two-sided",
-    "section": "Two-sided",
+    "label": "Bilateral",
+    "section": "Dois lados",
     "subgoals": [
-      "Handle a negative input",
-      "Check symmetry",
-      "Plot the shift"
+      "Trate uma entrada negativa",
+      "Verifique a simetria",
+      "Esboce o deslocamento"
     ]
   }
 ]

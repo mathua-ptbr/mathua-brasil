@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement and setup",
-    "section": "Statement and Setup",
+    "label": "Enunciado e configuração",
+    "section": "Enunciado e preparação",
     "subgoals": [
-      "Name the hypotheses on U, V, and their intersection",
-      "Explain why the two inclusions jointly surject",
-      "Write the overlap relation killing i_U(g) i_V(g)-inverse"
+      "Nomear as hipóteses sobre U, V e sua interseção",
+      "Explicar por que as duas inclusões juntas são sobrejetoras",
+      "Escrever a relação de sobreposição que mata i_U(g) i_V(g) inverso"
     ]
   },
   {
-    "label": "Wedge of circles",
-    "section": "Wedge of Circles",
+    "label": "Buquê de circunferências",
+    "section": "União de circunferências",
     "subgoals": [
-      "Decompose the figure eight into retracting opens",
-      "Read off trivial intersection contribution",
-      "Present the free group on a and b"
+      "Decompor o oito em abertos que retraem",
+      "Ler a contribuição trivial da interseção",
+      "Apresentar o grupo livre em a e b"
     ]
   },
   {
-    "label": "Computing fundamental groups",
-    "section": "Computing Fundamental Groups",
+    "label": "Cálculo de grupos fundamentais",
+    "section": "Cálculo de grupos fundamentais",
     "subgoals": [
-      "Remove a point from the torus to get a wedge",
-      "Identify the commutator loop killed by refilling",
-      "Present pi_1 of the torus as Z cross Z"
+      "Remover um ponto do toro para obter um buquê",
+      "Identificar o laço comutador morto ao preencher novamente",
+      "Apresentar pi_1 do toro como Z vezes Z"
     ]
   }
 ]

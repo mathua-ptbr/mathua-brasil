@@ -1,58 +1,58 @@
-# Multipole expansion and electric dipoles
+# Expansão multipolar e dipolos elétricos
 
-Observed from distances much larger than its physical extent, the fine spatial structure of a localized charge distribution blurs into a hierarchy of multipole terms ordered by powers of $1/r$. The monopole term ($1/r$) reflects total net charge; when the system is electrically neutral, as in atoms and polar molecules, the leading long-range potential is the dipole term ($1/r^2$), followed by quadrupole ($1/r^3$) and higher moments. Understanding the electric dipole moment, its far field and its mechanical response to external electric fields lays the direct foundation for dielectric polarization in matter and radiation from oscillating antennas.
+Observada a distâncias muito maiores do que sua extensão física, a estrutura espacial fina de uma distribuição de carga localizada se desfoca em uma hierarquia de termos multipolares ordenados por potências de $1/r$. O termo monopolar ($1/r$) reflete a carga líquida total; quando o sistema é eletricamente neutro, como em átomos e moléculas polares, o potencial de longo alcance dominante é o termo dipolar ($1/r^2$), seguido pelo quadrupolar ($1/r^3$) e por momentos superiores. Compreender o momento de dipolo elétrico, seu campo distante e sua resposta mecânica a campos elétricos externos estabelece a base direta para a polarização dielétrica na matéria e para a radiação de antenas oscilantes.
 
-## Electric dipole moment and axial far-field potential
+## Momento de dipolo elétrico e potencial axial no campo distante
 
-A physical dipole consists of charges $+q$ and $-q$ separated by displacement vector $\mathbf{d}$ pointing from $-q$ to $+q$, defining the electric dipole moment $\mathbf{p} = q\mathbf{d}$. For a general localized charge distribution, $\mathbf{p} = \sum_i q_i \mathbf{r}_i$ (independent of origin whenever total charge $Q = 0$). At distance $r \gg d$ and polar angle $\theta$ measured from $\mathbf{p}$, the dipole potential is
+Um dipolo físico consiste em cargas $+q$ e $-q$ separadas pelo vetor deslocamento $\mathbf{d}$ que aponta de $-q$ para $+q$, definindo o momento de dipolo elétrico $\mathbf{p} = q\mathbf{d}$. Para uma distribuição de carga localizada geral, $\mathbf{p} = \sum_i q_i \mathbf{r}_i$ (independente da origem sempre que a carga total $Q = 0$). À distância $r \gg d$ e ângulo polar $\theta$ medido a partir de $\mathbf{p}$, o potencial dipolar é
 $$V_{\text{dip}}(r, \theta) = \frac{1}{4\pi\varepsilon_0}\frac{\mathbf{p}\cdot\hat{\mathbf{r}}}{r^2} = \frac{k_e p \cos\theta}{r^2}.$$
 
-## Axial and equatorial dipole electric field magnitudes
+## Módulos do campo elétrico dipolar axial e equatorial
 
-Taking $\mathbf{E} = -\nabla V_{\text{dip}}$ in spherical coordinates yields the dipole electric field:
+Tomando $\mathbf{E} = -\nabla V_{\text{dip}}$ em coordenadas esféricas, obtém-se o campo elétrico dipolar:
 $$\mathbf{E}_{\text{dip}}(r, \theta) = \frac{k_e p}{r^3}\bigl(2\cos\theta\,\hat{\mathbf{r}} + \sin\theta\,\hat{\boldsymbol{\theta}}\bigr).$$
-Along the dipole axis ($\theta = 0$), the field points parallel to $\mathbf{p}$ with magnitude $E_{\text{axial}} = 2k_e p / r^3$. Along the equatorial bisector ($\theta = 90^\circ$), the field points antiparallel to $\mathbf{p}$ with half the strength: $E_{\text{eq}} = k_e p / r^3$.
+Ao longo do eixo do dipolo ($\theta = 0$), o campo aponta paralelamente a $\mathbf{p}$ com módulo $E_{\text{axial}} = 2k_e p / r^3$. Ao longo da bissetriz equatorial ($\theta = 90^\circ$), o campo aponta antiparalelamente a $\mathbf{p}$ com metade da intensidade: $E_{\text{eq}} = k_e p / r^3$.
 
-## Torque and potential energy of a dipole in a uniform field
+## Torque e energia potencial de um dipolo em campo uniforme
 
-Placed in a uniform external electric field $\mathbf{E}$, a dipole experiences zero net force because $+q\mathbf{E}$ and $-q\mathbf{E}$ cancel, yet it feels a restoring torque tending to align $\mathbf{p}$ with $\mathbf{E}$:
+Colocado em um campo elétrico externo uniforme $\mathbf{E}$, um dipolo experimenta força resultante nula porque $+q\mathbf{E}$ e $-q\mathbf{E}$ se cancelam, mas sente um torque restaurador que tende a alinhar $\mathbf{p}$ com $\mathbf{E}$:
 $$\boldsymbol{\tau} = \mathbf{p} \times \mathbf{E}, \qquad \tau = p E \sin\theta,$$
-and stores orientational potential energy
+e armazena energia potencial de orientação
 $$U = -\mathbf{p}\cdot\mathbf{E} = -p E \cos\theta.$$
-Alignment ($\theta = 0^\circ$) minimizes energy at $U = -pE$, whereas antialignment ($\theta = 180^\circ$) is an unstable equilibrium at $U = +pE$.
+O alinhamento ($\theta = 0^\circ$) minimiza a energia em $U = -pE$, enquanto o antialinhamento ($\theta = 180^\circ$) é um equilíbrio instável em $U = +pE$.
 
-## Definition
+## Definição
 
-The electric dipole moment of a discrete distribution is $\mathbf{p} = \sum_i q_i \mathbf{r}_i$, with SI unit coulomb-meter ($\text{C}\cdot\text{m}$, dimension $\text{I}\cdot\text{T}\cdot\text{L}$). Sign convention: for a two-charge dipole, $\mathbf{p}$ points strictly from the negative charge toward the positive charge. Torque $\boldsymbol{\tau}$ has unit $\text{N}\cdot\text{m}$ ($\text{M}\cdot\text{L}^2\cdot\text{T}^{-2}$) with direction set by the right-hand rule for $\mathbf{p} \times \mathbf{E}$; $U$ has unit $\text{J}$.
+O momento de dipolo elétrico de uma distribuição discreta é $\mathbf{p} = \sum_i q_i \mathbf{r}_i$, com unidade SI coulomb-metro ($\text{C}\cdot\text{m}$, dimensão $\text{I}\cdot\text{T}\cdot\text{L}$). Convenção de sinal: para um dipolo de duas cargas, $\mathbf{p}$ aponta estritamente da carga negativa para a carga positiva. O torque $\boldsymbol{\tau}$ tem unidade $\text{N}\cdot\text{m}$ ($\text{M}\cdot\text{L}^2\cdot\text{T}^{-2}$) com direção dada pela regra da mão direita para $\mathbf{p} \times \mathbf{E}$; $U$ tem unidade $\text{J}$.
 
-## Derivation
+## Dedução
 
-Place $+q$ at $(0, 0, +d/2)$ and $-q$ at $(0, 0, -d/2)$ along the $z$-axis. Evaluate the exact potential at spherical coordinates $(r, \theta)$ where $r_\pm = \sqrt{r^2 \mp r d\cos\theta + d^2/4}$. Factoring out $r$ and expanding $(1 + \epsilon)^{-1/2} = 1 - \frac{1}{2}\epsilon + O(\epsilon^2)$ for $d/r \ll 1$:
+Coloque $+q$ em $(0, 0, +d/2)$ e $-q$ em $(0, 0, -d/2)$ ao longo do eixo $z$. Calcule o potencial exato em coordenadas esféricas $(r, \theta)$ onde $r_\pm = \sqrt{r^2 \mp r d\cos\theta + d^2/4}$. Fatorando $r$ e expandindo $(1 + \epsilon)^{-1/2} = 1 - \frac{1}{2}\epsilon + O(\epsilon^2)$ para $d/r \ll 1$:
 $$\frac{1}{r_\pm} = \frac{1}{r}\left(1 \pm \frac{d}{2r}\cos\theta + O\left(\frac{d^2}{r^2}\right)\right).$$
-Subtracting $1/r_-$ from $1/r_+$ cancels the $1/r$ monopole term and leaves
+Subtraindo $1/r_-$ de $1/r_+$ cancela o termo monopolar $1/r$ e deixa
 $$V(r, \theta) = k_e q\left(\frac{1}{r_+} - \frac{1}{r_-}\right) = \frac{k_e (q d)\cos\theta}{r^2} + O\left(\frac{d^3}{r^4}\right).$$
-Applying $-\nabla V = -(\partial_r V)\hat{\mathbf{r}} - (r^{-1}\partial_\theta V)\hat{\boldsymbol{\theta}}$ immediately yields $\mathbf{E}_{\text{dip}} = (k_e p / r^3)(2\cos\theta\,\hat{\mathbf{r}} + \sin\theta\,\hat{\boldsymbol{\theta}})$.
+Aplicando $-\nabla V = -(\partial_r V)\hat{\mathbf{r}} - (r^{-1}\partial_\theta V)\hat{\boldsymbol{\theta}}$ obtém-se imediatamente $\mathbf{E}_{\text{dip}} = (k_e p / r^3)(2\cos\theta\,\hat{\mathbf{r}} + \sin\theta\,\hat{\boldsymbol{\theta}})$.
 
-## Worked example
+## Exemplo resolvido
 
-An electric dipole of moment $p = 4.0 \times 10^{-9}\text{ C}\cdot\text{m}$ sits in a uniform electric field $E = 2.5 \times 10^4\text{ N/C}$ at angle $\theta = 30^\circ$. Find the torque magnitude $\tau$ and the work required to rotate the dipole from $\theta = 30^\circ$ to $\theta = 90^\circ$.
+Um dipolo elétrico de momento $p = 4.0 \times 10^{-9}\text{ C}\cdot\text{m}$ está em um campo elétrico uniforme $E = 2.5 \times 10^4\text{ N/C}$ com ângulo $\theta = 30^\circ$. Encontre o módulo do torque $\tau$ e o trabalho necessário para girar o dipolo de $\theta = 30^\circ$ até $\theta = 90^\circ$.
 
-1. Torque magnitude:
+1. Módulo do torque:
 $$\tau = p E \sin 30^\circ = (4.0 \times 10^{-9})(2.5 \times 10^4)(0.5) = 5.0 \times 10^{-5}\text{ N}\cdot\text{m} = 50\,\mu\text{N}\cdot\text{m}.$$
-2. Potential energies: $U(30^\circ) = -pE\cos 30^\circ \approx -(1.0 \times 10^{-4})(0.8660) = -86.6\,\mu\text{J}$; $U(90^\circ) = 0$.
-3. External work: $W = U(90^\circ) - U(30^\circ) = +86.6\,\mu\text{J}$.
-Unit check: $(\text{C}\cdot\text{m})(\text{N/C}) = \text{N}\cdot\text{m} = \text{J}$.
+2. Energias potenciais: $U(30^\circ) = -pE\cos 30^\circ \approx -(1.0 \times 10^{-4})(0.8660) = -86.6\,\mu\text{J}$; $U(90^\circ) = 0$.
+3. Trabalho externo: $W = U(90^\circ) - U(30^\circ) = +86.6\,\mu\text{J}$.
+Verificação de unidades: $(\text{C}\cdot\text{m})(\text{N/C}) = \text{N}\cdot\text{m} = \text{J}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Ideal (point) dipole limit ($d \to 0, q \to \infty$ with $p = qd$ fixed):** Higher multipole corrections vanish identically, making the $1/r^2$ potential and $1/r^3$ field exact everywhere for $r > 0$.
-- **Near-field breakdown ($r \sim d$):** When observation distance is comparable to charge separation, quadrupole and higher terms are non-negligible and the two-charge exact superposition must be used.
-- **Nonuniform external field:** If $\mathbf{E}$ varies in space, the dipole also experiences a net translational force $\mathbf{F} = (\mathbf{p}\cdot\nabla)\mathbf{E}$, pulling aligned dipoles toward regions of stronger field.
+- **Limite de dipolo ideal (pontual) ($d \to 0, q \to \infty$ com $p = qd$ fixo):** As correções multipolares de ordem superior se anulam identicamente, tornando o potencial $1/r^2$ e o campo $1/r^3$ exatos em todo $r > 0$.
+- **Colapso no campo próximo ($r \sim d$):** Quando a distância de observação é comparável à separação de cargas, os termos quadrupolar e superiores não são desprezíveis e deve-se usar a superposição exata das duas cargas.
+- **Campo externo não uniforme:** Se $\mathbf{E}$ varia no espaço, o dipolo também experimenta uma força translacional resultante $\mathbf{F} = (\mathbf{p}\cdot\nabla)\mathbf{E}$, puxando dipolos alinhados para regiões de campo mais intenso.
 
-### Common mistake
+### Erro comum
 
-Pointing the electric dipole moment vector $\mathbf{p}$ from the positive charge to the negative charge (reversing the physics convention) or forgetting the minus sign in $U = -\mathbf{p}\cdot\mathbf{E}$, which wrongly makes the aligned state the highest-energy orientation.
+Apontar o vetor momento de dipolo elétrico $\mathbf{p}$ da carga positiva para a carga negativa (invertendo a convenção física) ou esquecer o sinal negativo em $U = -\mathbf{p}\cdot\mathbf{E}$, o que faz erroneamente o estado alinhado ser a orientação de maior energia.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Electric potential and conservative electrostatic fields and Taylor series. It provides the foundation for Dielectric polarization and bound charges and Magnetic dipole moments and far fields.
+Esta aula se baseia em Potencial elétrico e campos eletrostáticos conservativos e em Séries de Taylor. Ela fornece a base para Polarização dielétrica e cargas ligadas e para Momentos de dipolo magnético e campos distantes.

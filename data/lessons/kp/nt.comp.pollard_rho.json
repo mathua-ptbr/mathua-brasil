@@ -1,29 +1,29 @@
 [
   {
-    "label": "The iteration",
-    "section": "The iteration",
+    "label": "A iteração",
+    "section": "A iteração",
     "subgoals": [
-      "Square and add",
-      "Reduce modulo n",
-      "Advance the sequence"
+      "Elevar ao quadrado e somar",
+      "Reduzir módulo n",
+      "Avançar a sequência"
     ]
   },
   {
-    "label": "The gcd step",
-    "section": "The gcd step",
+    "label": "O passo do MDC",
+    "section": "O passo do MDC",
     "subgoals": [
-      "Take a difference",
-      "Compute the gcd",
-      "Test for a factor"
+      "Tomar uma diferença",
+      "Calcular o MDC",
+      "Testar um fator"
     ]
   },
   {
-    "label": "The expected cost",
-    "section": "The expected cost",
+    "label": "O custo esperado",
+    "section": "O custo esperado",
     "subgoals": [
-      "Take a square root",
-      "Compare with n",
-      "Explain the dependence"
+      "Tomar uma raiz quadrada",
+      "Comparar com n",
+      "Explicar a dependência"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Sample complexity of learning
+# Complexidade amostral do aprendizado
 
-Sample complexity is the number of examples needed to meet an error and confidence target. It converts a learning guarantee into a data requirement.
+A complexidade amostral é o número de exemplos necessários para atingir uma meta de erro e confiança. Ela converte uma garantia de aprendizado em um requisito de dados.
 
-## The growth
+## O crescimento
 
-The bound grows with the capacity and with \(1/\epsilon\). The confidence enters through a logarithm of \(1/\delta\).
+O limitante cresce com a capacidade e com \(1/\epsilon\). A confiança entra por meio de um logaritmo de \(1/\delta\).
 
-## Finite classes
+## Classes finitas
 
-For a class of size \(N\) the bound is proportional to \(\log N\). Enumerating the class is not required, only counting it.
+Para uma classe de tamanho \(N\), o limitante é proporcional a \(\log N\). Não é necessário enumerar a classe, apenas contá-la.
 
-## Infinite classes
+## Classes infinitas
 
-Infinite classes use VC dimension or Rademacher complexity in place of the logarithm. The shape of the bound stays the same.
+Classes infinitas usam a dimensão VC ou a complexidade de Rademacher no lugar do logaritmo. A forma do limitante permanece a mesma.
 
-To check your understanding, invert epsilon, count the class and replace the count.
+Para verificar sua compreensão, inverta épsilon, conte a classe e substitua a contagem.
 
-Sample complexity is capacity divided by accuracy, with confidence on top.
+A complexidade amostral é a capacidade dividida pela precisão, com a confiança por cima.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

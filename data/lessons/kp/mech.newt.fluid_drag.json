@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linear drag, relaxation time and exponential approach",
-    "section": "Linear drag, relaxation time and exponential approach",
+    "label": "Arrasto linear, tempo de relaxação e aproximação exponencial",
+    "section": "Arrasto linear, tempo de relaxação e aproximação exponencial",
     "subgoals": [
-      "Compute linear terminal velocity v_t = mg/b and relaxation time tau = m/b",
-      "Evaluate velocity v(t) = v_t(1 minus exp(-t/tau)) or exponential horizontal decay",
-      "Calculate the finite stopping distance x_max = m v_0 / b under linear fluid drag"
+      "Calcular a velocidade terminal linear v_t = mg/b e o tempo de relaxação tau = m/b",
+      "Calcular a velocidade v(t) = v_t(1 menos exp(-t/tau)) ou o decaimento exponencial horizontal",
+      "Calcular a distância de parada finita x_max = m v_0 / b sob arrasto linear de fluido"
     ]
   },
   {
-    "label": "Quadratic drag and terminal velocity",
-    "section": "Quadratic drag and terminal velocity",
+    "label": "Arrasto quadrático e velocidade terminal",
+    "section": "Arrasto quadrático e velocidade terminal",
     "subgoals": [
-      "Calculate quadratic terminal velocity v_t = sqrt(mg/c) from mass, g and drag parameter c",
-      "Determine how terminal velocity scales with mass or cross-sectional area",
-      "Compute the drag coefficient c from a measured terminal speed and weight"
+      "Calcular a velocidade terminal quadrática v_t = sqrt(mg/c) a partir da massa, de g e do parâmetro de arrasto c",
+      "Determinar como a velocidade terminal varia com a massa ou a área de seção transversal",
+      "Calcular o coeficiente de arrasto c a partir de uma velocidade terminal medida e do peso"
     ]
   },
   {
-    "label": "Instantaneous acceleration and Reynolds-number regime choice",
-    "section": "Instantaneous acceleration and Reynolds-number regime choice",
+    "label": "Aceleração instantânea e escolha do regime pelo número de Reynolds",
+    "section": "Aceleração instantânea e escolha do regime pelo número de Reynolds",
     "subgoals": [
-      "Evaluate instantaneous downward acceleration a = g(1 - v/v_t) or g(1 - (v/v_t)^2)",
-      "Compute upward deceleration under combined gravity and fluid drag with correct signs",
-      "Check dimensional consistency of linear coefficient b (kg/s) and quadratic coefficient c (kg/m)"
+      "Calcular a aceleração instantânea para baixo a = g(1 - v/v_t) ou g(1 - (v/v_t)^2)",
+      "Calcular a desaceleração para cima sob a ação combinada da gravidade e do arrasto do fluido com os sinais corretos",
+      "Verificar a consistência dimensional do coeficiente linear b (kg/s) e do coeficiente quadrático c (kg/m)"
     ]
   }
 ]

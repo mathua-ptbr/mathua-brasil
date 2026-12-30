@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stalk as colimit over neighborhoods and germs",
-    "section": "Definitions and hypotheses",
+    "label": "Talo como colimite sobre vizinhanças e germes",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the stalk as a filtered colimit of sections over neighborhoods",
-      "Identify germs as equivalence classes modulo shrinking",
-      "Describe the structure sheaf stalk at a closed point as a local ring"
+      "Definir o talo como um colimite filtrado de seções sobre vizinhanças",
+      "Identificar germes como classes de equivalência módulo encolhimento",
+      "Descrever o talo do feixe estrutural em um ponto fechado como um anel local"
     ]
   },
   {
-    "label": "Stalkwise detection of sheaf equality and exactness",
-    "section": "Theorem and proof",
+    "label": "Detecção talo a talo da igualdade e exatidão de feixes",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove a sheaf vanishes iff all stalks vanish",
-      "Verify exactness of filtered colimits on abelian group stalks",
-      "Use vanishing germs to show a section is locally zero and hence zero"
+      "Provar que um feixe se anula se, e somente se, todos os seus talos se anulam",
+      "Verificar a exatidão de colimites filtrados em talos de grupos abelianos",
+      "Usar germes nulos para mostrar que uma seção é localmente nula e, portanto, nula"
     ]
   },
   {
-    "label": "Local ring germ computation and nonfield counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Cálculo de germes em anel local e contraexemplo não corpo",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the stalk k[x] localized at x",
-      "Decide whether given rational functions define units at zero",
-      "Show x has no inverse in the local ring"
+      "Calcular o talo k[x] localizado em x",
+      "Decidir se funções racionais dadas definem unidades em zero",
+      "Mostrar que x não tem inverso no anel local"
     ]
   }
 ]

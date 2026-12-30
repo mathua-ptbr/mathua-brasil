@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rate-of-strain tensor from the velocity gradient",
-    "section": "Rate-of-strain tensor from the velocity gradient",
+    "label": "Tensor taxa de deformação a partir do gradiente de velocidade",
+    "section": "Tensor taxa de deformação a partir do gradiente de velocidade",
     "subgoals": [
-      "Extract the rate-of-strain tensor from a velocity gradient matrix",
-      "Compute shear rate components from symmetric velocity gradients",
-      "Relate the trace of D to volumetric expansion rate"
+      "Extrair o tensor taxa de deformação de uma matriz gradiente de velocidade",
+      "Calcular componentes da taxa de cisalhamento a partir de gradientes de velocidade simétricos",
+      "Relacionar o traço de D à taxa de expansão volumétrica"
     ]
   },
   {
-    "label": "Spin tensor and local rotation rate",
-    "section": "Spin tensor and local rotation rate",
+    "label": "Tensor de rotação e taxa de rotação local",
+    "section": "Tensor de rotação e taxa de rotação local",
     "subgoals": [
-      "Compute the antisymmetric spin tensor from a velocity gradient",
-      "Connect the spin tensor to half the vorticity vector",
-      "Separate rigid-body rotation from deformational motion"
+      "Calcular o tensor de rotação antissimétrico a partir de um gradiente de velocidade",
+      "Conectar o tensor de rotação à metade do vetor vorticidade",
+      "Separar a rotação de corpo rígido do movimento de deformação"
     ]
   },
   {
-    "label": "Rate-of-strain magnitude and principal rates",
-    "section": "Rate-of-strain magnitude and principal rates",
+    "label": "Módulo do tensor taxa de deformação e taxas principais",
+    "section": "Módulo da taxa de deformação e taxas principais",
     "subgoals": [
-      "Compute the Frobenius norm of a rate-of-strain tensor",
-      "Use the incompressibility condition tr D = 0 to constrain principal rates",
-      "Identify physically meaningful invariants of the velocity gradient"
+      "Calcular a norma de Frobenius de um tensor taxa de deformação",
+      "Usar a condição de incompressibilidade tr D = 0 para restringir as taxas principais",
+      "Identificar invariantes fisicamente significativos do gradiente de velocidade"
     ]
   }
 ]

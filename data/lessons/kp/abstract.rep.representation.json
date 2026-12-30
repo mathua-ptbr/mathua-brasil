@@ -1,29 +1,29 @@
 [
   {
-    "label": "Representations",
-    "section": "Representations",
+    "label": "Representações",
+    "section": "Representações",
     "subgoals": [
-      "State the relation for group representations",
-      "Identify the quantities in the representations step",
-      "Carry out the representations computation"
+      "Enunciar a relação para representações de grupos",
+      "Identificar as grandezas na etapa de representações",
+      "Realizar o cálculo de representações"
     ]
   },
   {
-    "label": "Characters",
-    "section": "Characters",
+    "label": "Caracteres",
+    "section": "Caracteres",
     "subgoals": [
-      "State the relation for group representations",
-      "Identify the quantities in the characters step",
-      "Carry out the characters computation"
+      "Enunciar a relação para representações de grupos",
+      "Identificar as grandezas na etapa de caracteres",
+      "Realizar o cálculo de caracteres"
     ]
   },
   {
-    "label": "Permutation representations",
-    "section": "Permutation representations",
+    "label": "Representações por permutação",
+    "section": "Representações de permutação",
     "subgoals": [
-      "State the relation for group representations",
-      "Identify the quantities in the permutation representations step",
-      "Carry out the permutation representations computation"
+      "Enunciar a relação para representações de grupos",
+      "Identificar as grandezas na etapa de representações por permutação",
+      "Realizar o cálculo de representações por permutação"
     ]
   }
 ]

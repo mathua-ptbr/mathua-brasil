@@ -1,29 +1,29 @@
 [
   {
-    "label": "Homogeneous coordinate ring and projective dimension",
-    "section": "Definitions and hypotheses",
+    "label": "Anel de coordenadas homogêneo e dimensão projetiva",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define projective variety via a homogeneous saturated ideal",
-      "Define homogeneous coordinate ring and its grading",
-      "State the relation between projective dimension and cone dimension"
+      "Definir variedade projetiva por meio de um ideal homogêneo saturado",
+      "Definir o anel de coordenadas homogêneo e sua gradação",
+      "Enunciar a relação entre a dimensão projetiva e a dimensão do cone"
     ]
   },
   {
-    "label": "Height theorem and dimension drop by one",
-    "section": "Theorem and proof",
+    "label": "Teorema da altura e queda de dimensão em uma unidade",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Use height theorem to compute projective dimension from codimension",
-      "Explain why projectivizing lowers affine cone dimension by one",
-      "Apply the regular sequence hypothesis for complete intersections"
+      "Usar o teorema da altura para calcular a dimensão projetiva a partir da codimensão",
+      "Explicar por que projetivizar diminui em uma unidade a dimensão do cone afim",
+      "Aplicar a hipótese de sequência regular para interseções completas"
     ]
   },
   {
-    "label": "Point cut out by two linear forms and affine line failure",
-    "section": "Worked example and failure modes",
+    "label": "Ponto definido por duas formas lineares e falha da reta afim",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Write P^2 homogeneous equations for a single rational point",
-      "Verify the solution set is one scaling class",
-      "Explain why A^1 cannot be a closed subset of P^1"
+      "Escrever as equações homogêneas em P^2 para um único ponto racional",
+      "Verificar que o conjunto solução é uma única classe de escala",
+      "Explicar por que A^1 não pode ser um subconjunto fechado de P^1"
     ]
   }
 ]

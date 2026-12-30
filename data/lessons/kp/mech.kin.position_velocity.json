@@ -1,29 +1,29 @@
 [
   {
-    "label": "Position vectors and path displacement",
-    "section": "Position vectors and path displacement",
+    "label": "Vetores posição e deslocamento ao longo da trajetória",
+    "section": "Vetores posição e deslocamento ao longo da trajetória",
     "subgoals": [
-      "Compute net displacement from initial and final position coordinates in one or two dimensions",
-      "Distinguish scalar path distance from signed vector displacement when motion reverses direction",
-      "Verify that shifting a Cartesian origin leaves displacement vectors unchanged"
+      "Calcular o deslocamento resultante a partir das coordenadas de posição inicial e final em uma ou duas dimensões",
+      "Distinguir a distância escalar percorrida do deslocamento vetorial com sinal quando o movimento inverte de sentido",
+      "Verificar que deslocar a origem do sistema cartesiano não altera os vetores deslocamento"
     ]
   },
   {
-    "label": "Average and instantaneous velocity",
-    "section": "Average and instantaneous velocity",
+    "label": "Velocidade média e velocidade instantânea",
+    "section": "Velocidade média e instantânea",
     "subgoals": [
-      "Calculate average velocity from endpoint positions and elapsed time with correct sign and SI units",
-      "Differentiate a polynomial position function x(t) to find instantaneous velocity at a specified time",
-      "Compute speed as the Euclidean magnitude of a multi-component velocity vector"
+      "Calcular a velocidade média a partir das posições inicial e final e do intervalo de tempo, com sinal correto e unidades do SI",
+      "Derivar uma função posição polinomial x(t) para encontrar a velocidade instantânea em um instante especificado",
+      "Calcular a rapidez como o módulo euclidiano de um vetor velocidade com múltiplas componentes"
     ]
   },
   {
-    "label": "Integrating velocity to recover displacement",
-    "section": "Integrating velocity to recover displacement",
+    "label": "Integrar a velocidade para recuperar o deslocamento",
+    "section": "Integrando a velocidade para recuperar o deslocamento",
     "subgoals": [
-      "Integrate a given velocity function v(t) over a time interval to obtain net displacement",
-      "Interpret positive and negative signed areas under a velocity-time curve",
-      "Combine initial position with integrated displacement to predict final position"
+      "Integrar uma função velocidade v(t) dada em um intervalo de tempo para obter o deslocamento resultante",
+      "Interpretar áreas com sinal positivo e negativo sob uma curva velocidade-tempo",
+      "Combinar a posição inicial com o deslocamento integrado para prever a posição final"
     ]
   }
 ]

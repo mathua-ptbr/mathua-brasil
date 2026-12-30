@@ -1,17 +1,17 @@
-# Open Balls
+# Bolas Abertas
 
-**Open ball:** In a metric space $(X, d)$, the open ball of radius $r > 0$ around $x$ is $B(x, r) = \{y \in X : d(x, y) < r\}$. The strict inequality is what makes the ball open rather than closed.
+**Bola aberta:** Em um espaço métrico $(X, d)$, a bola aberta de raio $r > 0$ em torno de $x$ é $B(x, r) = \{y \in X : d(x, y) < r\}$. A desigualdade estrita é o que torna a bola aberta em vez de fechada.
 
-## Distance first, then the ball
+## Primeiro a distância, depois a bola
 
-The ball is defined by the metric, so two metrics on the same set produce different balls and different open sets. In $\mathbb{R}$ the ball $B(3, 2)$ is the interval $(1, 5)$, while in $\mathbb{R}^2$ the ball of radius 5 around the origin is the disk $x^2 + y^2 < 25$.
+A bola é definida pela métrica, então duas métricas no mesmo conjunto produzem bolas diferentes e conjuntos abertos diferentes. Em $\mathbb{R}$ a bola $B(3, 2)$ é o intervalo $(1, 5)$, enquanto em $\mathbb{R}^2$ a bola de raio 5 em torno da origem é o disco $x^2 + y^2 < 25$.
 
-## Worked: balls in the line and the plane
+## Resolvido: bolas na reta e no plano
 
-1. In $\mathbb{R}$, $d(0, 3) = 3$, so 3 lies on the boundary of $B(0, 3)$ and is not in the open ball.
-2. In $\mathbb{R}^2$, $d((0,0), (3,4)) = \sqrt{9 + 16} = 5$, so $(3,4)$ is on the boundary of $B((0,0), 5)$.
-3. In $\mathbb{R}$ with the usual metric, the ball of radius 2 centred at 3 is $(1, 5)$: the lower endpoint is 1 and the upper endpoint is 5.
+1. Em $\mathbb{R}$, $d(0, 3) = 3$, então 3 está na fronteira de $B(0, 3)$ e não pertence à bola aberta.
+2. Em $\mathbb{R}^2$, $d((0,0), (3,4)) = \sqrt{9 + 16} = 5$, então $(3,4)$ está na fronteira de $B((0,0), 5)$.
+3. Em $\mathbb{R}$ com a métrica usual, a bola de raio 2 centrada em 3 é $(1, 5)$: o extremo inferior é 1 e o extremo superior é 5.
 
-## Why balls generate the topology
+## Por que as bolas geram a topologia
 
-A set $U$ is open exactly when every point of $U$ has a ball around it that stays inside $U$. That is the same as saying $U$ is a union of balls: take one ball at each point, small enough to fit. This is why the collection of all balls is a basis for the metric topology.
+Um conjunto $U$ é aberto exatamente quando todo ponto de $U$ tem uma bola em torno de si que permanece dentro de $U$. Isso é o mesmo que dizer que $U$ é uma união de bolas: tome uma bola em cada ponto, pequena o suficiente para caber. É por isso que a coleção de todas as bolas é uma base para a topologia métrica.

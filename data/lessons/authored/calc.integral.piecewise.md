@@ -1,29 +1,29 @@
-# Integrals of piecewise functions
+# Integrais de funções definidas por partes
 
-A definite integral over a piecewise function is the sum of the integrals over the pieces.
+Uma integral definida sobre uma função definida por partes é a soma das integrais sobre as partes.
 
-## Splitting at the break
+## Dividindo no ponto de quebra
 
-Locate the point where the formula changes. Split the integral at that point.
+Localize o ponto em que a fórmula muda. Divida a integral nesse ponto.
 
-Use the branch that is active on each subinterval. Do not apply one formula across the break.
+Use o ramo que está ativo em cada subintervalo. Não aplique uma única fórmula ao longo do ponto de quebra.
 
-The break belongs to exactly one branch, so the split is clean.
+O ponto de quebra pertence a exatamente um ramo, então a divisão é limpa.
 
-## Constant pieces
+## Partes constantes
 
-On a constant piece, the integral is the value times the length of the interval.
+Em uma parte constante, a integral é o valor vezes o comprimento do intervalo.
 
-For \(f(x)=a\) on \([0,c]\), the contribution is \(ac\). For \(f(x)=b\) on \([c,d]\), it is \(b(d-c)\).
+Para \(f(x)=a\) em \([0,c]\), a contribuição é \(ac\). Para \(f(x)=b\) em \([c,d]\), é \(b(d-c)\).
 
-Constant pieces are rectangles, so no antiderivative is needed.
+Partes constantes são retângulos, então nenhuma primitiva é necessária.
 
-## Adding the contributions
+## Somando as contribuições
 
-Add the pieces. The total is independent of the order in which the pieces are integrated.
+Some as partes. O total é independente da ordem em que as partes são integradas.
 
-Check that the intervals meet at the break and do not overlap. A gap or overlap changes the total.
+Verifique que os intervalos se encontram no ponto de quebra e não se sobrepõem. Uma lacuna ou sobreposição altera o total.
 
-A quick sketch of the two rectangles checks the arithmetic.
+Um esboço rápido dos dois retângulos confere a aritmética.
 
-For example, \(f(x)=2\) on \([0,3]\) and \(f(x)=5\) on \([3,7]\) integrates to \(2·3+5·4=26\).
+Por exemplo, \(f(x)=2\) em \([0,3]\) e \(f(x)=5\) em \([3,7]\) integra para \(2·3+5·4=26\).

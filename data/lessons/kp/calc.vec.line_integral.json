@@ -1,49 +1,49 @@
 [
   {
-    "label": "Integrating along a path",
-    "section": "Integrating along a path",
+    "label": "Integrando ao longo de um caminho",
+    "section": "Integrando ao longo de um caminho",
     "subgoals": [
-      "Write a line integral as a t-integral",
-      "Substitute the parametrisation",
-      "Notice that direction changes the sign"
+      "Escrever uma integral de linha como uma integral em t",
+      "Substituir a parametrização",
+      "Observar que o sentido muda o sinal"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "Direction changes the sign",
-      "caption": "The line integral walks around the loop and adds the component of the field along the step. Reversing the walk reverses every step, so the whole sum changes sign.",
+      "title": "O sentido muda o sinal",
+      "caption": "A integral de linha percorre o laço e soma a componente do campo ao longo do passo. Inverter o percurso inverte cada passo, então toda a soma muda de sinal.",
       "params": {
         "preset": "vortex",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "Reversing the direction of a path changes a line integral how?",
+        "question": "Inverter o sentido de um caminho altera uma integral de linha de que forma?",
         "options": [
-          "It leaves it unchanged",
-          "It changes its sign",
-          "It doubles it"
+          "Deixa-a inalterada",
+          "Muda o seu sinal",
+          "Duplica-a"
         ],
         "answer": 1,
-        "explain": "Every step dr changes sign, so ∫F·dr changes sign. On this loop the circulation is 2πr² and the reverse walk gives −2πr²."
+        "explain": "Cada passo dr muda de sinal, então ∫F·dr muda de sinal. Neste laço a circulação é 2πr² e o percurso inverso dá −2πr²."
       }
     }
   },
   {
-    "label": "Gradient fields",
-    "section": "Gradient fields",
+    "label": "Campos gradiente",
+    "section": "Campos gradiente",
     "subgoals": [
-      "Recognise a gradient field",
-      "Integrate by evaluating the potential",
-      "Value a path from the origin"
+      "Reconhecer um campo gradiente",
+      "Integrar calculando o potencial",
+      "Calcular o valor de um caminho a partir da origem"
     ]
   },
   {
-    "label": "Path independence",
-    "section": "Path independence",
+    "label": "Independência do caminho",
+    "section": "Independência do caminho",
     "subgoals": [
-      "Apply the cross-partial test",
-      "State what happens on a closed loop",
-      "Connect the failure to curl"
+      "Aplicar o teste das derivadas parciais cruzadas",
+      "Enunciar o que acontece em um laço fechado",
+      "Relacionar a falha ao rotacional"
     ]
   }
 ]

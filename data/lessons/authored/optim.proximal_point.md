@@ -1,21 +1,21 @@
-# The proximal point step
+# O passo do ponto proximal
 
-A proximal step trades a little objective for a shorter move. It turns an unstable gradient step into a firmly contractive one.
+Um passo proximal troca um pouco de objetivo por um deslocamento mais curto. Ele transforma um passo de gradiente instável em um firmemente contrativo.
 
-## The proximal step
+## O passo proximal
 
-The update minimises the objective plus half the squared distance from the current point, scaled by the step. The penalty keeps the new point near the old one.
+A atualização minimiza o objetivo mais metade da distância ao quadrado a partir do ponto atual, escalada pelo passo. A penalidade mantém o novo ponto próximo do antigo.
 
-## The fixed point
+## O ponto fixo
 
-A point is optimal exactly when it equals its own proximal image. This is why proximal iterations converge to minimisers rather than to stationary points of a penalty.
+Um ponto é ótimo exatamente quando é igual à sua própria imagem proximal. É por isso que as iterações proximais convergem para minimizadores, e não para pontos estacionários de uma penalidade.
 
-## Choosing the step
+## Escolha do passo
 
-A larger step makes the method more like a projection and a smaller step makes it more like gradient descent. The contraction factor depends on that choice.
+Um passo maior torna o método mais parecido com uma projeção, e um passo menor o torna mais parecido com a descida do gradiente. O fator de contração depende dessa escolha.
 
-To check your understanding, add the quadratic to the distance penalty, apply the proximal map and apply the map repeatedly.
+Para verificar seu entendimento, adicione a quadrática à penalidade de distância, aplique a aplicação proximal e aplique a aplicação repetidamente.
 
-The proximal step is implicit, so it is often solved in closed form. A quadratic objective gives a simple scaling of the gradient.
+O passo proximal é implícito, então costuma ser resolvido em forma fechada. Um objetivo quadrático fornece um simples escalonamento do gradiente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a estabilizar, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

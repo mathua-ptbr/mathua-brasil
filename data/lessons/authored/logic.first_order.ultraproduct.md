@@ -1,53 +1,53 @@
-# Ultraproducts and Los theorem
+# Ultraprodutos e o teorema de Łoś
 
-Given an indexed family of $\mathcal{L}$-structures $\{\mathcal{M}_i : i \in I\}$, the ordinary Cartesian product $\prod_{i \in I} \mathcal{M}_i$ rarely preserves disjunctions or negations: a field product $\mathbb{F}_p \times \mathbb{F}_q$ has zero divisors and is no longer a field. An **ultraproduct** fixes this by taking a quotient of the product modulo an **ultrafilter** $\mathcal{U}$ on $I$, which acts as a decisive voting system declaring every subset of indices either "large" ($\in \mathcal{U}$) or "small" ($\notin \mathcal{U}$). Los's Theorem shows that a first-order sentence holds in the ultraproduct if and only if the set of coordinates where it holds is large, yielding a purely algebraic proof of Compactness and concrete constructions of hyperreal numbers.
+Dada uma família indexada de $\mathcal{L}$-estruturas $\{\mathcal{M}_i : i \in I\}$, o produto cartesiano comum $\prod_{i \in I} \mathcal{M}_i$ raramente preserva disjunções ou negações: um produto de corpos $\mathbb{F}_p \times \mathbb{F}_q$ tem divisores de zero e deixa de ser um corpo. Um **ultraproduto** corrige isso tomando um quociente do produto módulo um **ultrafiltro** $\mathcal{U}$ sobre $I$, que age como um sistema de votação decisivo declarando cada subconjunto de índices como "grande" ($\in \mathcal{U}$) ou "pequeno" ($\notin \mathcal{U}$). O teorema de Łoś mostra que uma sentença de primeira ordem vale no ultraproduto se e somente se o conjunto de coordenadas em que ela vale é grande, produzindo uma prova puramente algébrica da Compacidade e construções concretas dos números hiper-reais.
 
-## Filters, ultrafilters and finite-index voting
+## Filtros, ultrafiltros e votação em índices finitos
 
-A **filter** $\mathcal{F}$ on a nonempty index set $I$ is a family of subsets of $I$ such that $I \in \mathcal{F}$, $\emptyset \notin \mathcal{F}$, $\mathcal{F}$ is closed under finite intersections ($A, B \in \mathcal{F} \implies A \cap B \in \mathcal{F}$) and $\mathcal{F}$ is upward closed ($A \in \mathcal{F}$ and $A \subseteq B \implies B \in \mathcal{F}$). A filter $\mathcal{U}$ is an **ultrafilter** if for every $A \subseteq I$, exactly one of $A$ or $I \setminus A$ belongs to $\mathcal{U}$. On a finite set $I$ of size $m$, every ultrafilter is **principal** ($\mathcal{U}_i = \{A \subseteq I : i \in A\}$ for a unique $i \in I$), containing exactly $2^{m-1}$ subsets; on an infinite set $I$, Zorn's lemma extends the cofinite (Frechet) filter to a **non-principal** ultrafilter containing no finite sets.
+Um **filtro** $\mathcal{F}$ sobre um conjunto não vazio de índices $I$ é uma família de subconjuntos de $I$ tal que $I \in \mathcal{F}$, $\emptyset \notin \mathcal{F}$, $\mathcal{F}$ é fechado sob interseções finitas ($A, B \in \mathcal{F} \implies A \cap B \in \mathcal{F}$) e $\mathcal{F}$ é fechado para cima ($A \in \mathcal{F}$ e $A \subseteq B \implies B \in \mathcal{F}$). Um filtro $\mathcal{U}$ é um **ultrafiltro** se, para todo $A \subseteq I$, exatamente um entre $A$ e $I \setminus A$ pertence a $\mathcal{U}$. Sobre um conjunto finito $I$ de tamanho $m$, todo ultrafiltro é **principal** ($\mathcal{U}_i = \{A \subseteq I : i \in A\}$ para um único $i \in I$), contendo exatamente $2^{m-1}$ subconjuntos; sobre um conjunto infinito $I$, o lema de Zorn estende o filtro cofinito (de Fréchet) a um ultrafiltro **não principal** que não contém nenhum conjunto finito.
 
-## Reduced products and ultraproduct quotient structures
+## Produtos reduzidos e estruturas quociente de ultraproduto
 
-Given structures $\{\mathcal{M}_i : i \in I\}$ and an ultrafilter $\mathcal{U}$ on $I$, define an equivalence relation $\sim_{\mathcal{U}}$ on $\prod_{i \in I} M_i$ by
+Dadas estruturas $\{\mathcal{M}_i : i \in I\}$ e um ultrafiltro $\mathcal{U}$ sobre $I$, defina uma relação de equivalência $\sim_{\mathcal{U}}$ sobre $\prod_{i \in I} M_i$ por
 $$f \sim_{\mathcal{U}} g \iff \{i \in I : f(i) = g(i)\} \in \mathcal{U}.$$
-The **ultraproduct** $\mathcal{M} = \prod_{i \in I} \mathcal{M}_i / \mathcal{U}$ has domain $(\prod_{i \in I} M_i)/{\sim_{\mathcal{U}}}$, constants $c^{\mathcal{M}} = [(c^{\mathcal{M}_i})_{i \in I}]$, functions $f^{\mathcal{M}}([g_1], \dots, [g_n]) = [(f^{\mathcal{M}_i}(g_1(i), \dots, g_n(i)))_{i \in I}]$ and relations $([g_1], \dots, [g_n]) \in R^{\mathcal{M}} \iff \{i \in I : (g_1(i), \dots, g_n(i)) \in R^{\mathcal{M}_i}\} \in \mathcal{U}$. When all $\mathcal{M}_i = \mathcal{N}$ are identical, the result is the **ultrapower** $\mathcal{N}^I / \mathcal{U}$.
+O **ultraproduto** $\mathcal{M} = \prod_{i \in I} \mathcal{M}_i / \mathcal{U}$ tem domínio $(\prod_{i \in I} M_i)/{\sim_{\mathcal{U}}}$, constantes $c^{\mathcal{M}} = [(c^{\mathcal{M}_i})_{i \in I}]$, funções $f^{\mathcal{M}}([g_1], \dots, [g_n]) = [(f^{\mathcal{M}_i}(g_1(i), \dots, g_n(i)))_{i \in I}]$ e relações $([g_1], \dots, [g_n]) \in R^{\mathcal{M}} \iff \{i \in I : (g_1(i), \dots, g_n(i)) \in R^{\mathcal{M}_i}\} \in \mathcal{U}$. Quando todos os $\mathcal{M}_i = \mathcal{N}$ são idênticos, o resultado é o **ultrapotência** $\mathcal{N}^I / \mathcal{U}$.
 
-## Los's Fundamental Theorem and compactness without syntax
+## O Teorema Fundamental de Łoś e a compacidade sem sintaxe
 
-Los's Theorem establishes that truth in the ultraproduct is decided coordinatewise by $\mathcal{U}$: for every formula $\varphi(x_1, \dots, x_k)$ and elements $[g_1], \dots, [g_k]$,
+O teorema de Łoś estabelece que a verdade no ultraproduto é decidida coordenada a coordenada por $\mathcal{U}$: para toda fórmula $\varphi(x_1, \dots, x_k)$ e elementos $[g_1], \dots, [g_k]$,
 $$\prod_{i \in I} \mathcal{M}_i / \mathcal{U} \models \varphi([g_1], \dots, [g_k]) \iff \{i \in I : \mathcal{M}_i \models \varphi(g_1(i), \dots, g_k(i))\} \in \mathcal{U}.$$
-In particular, the diagonal embedding $a \mapsto [(a)_{i \in I}]$ embeds any structure $\mathcal{N}$ elementarily into its ultrapower $\mathcal{N}^I / \mathcal{U}$. Furthermore, taking $I$ to be the set of finite subsets of a finitely satisfiable theory $\Gamma$ gives a purely semantic proof of the Compactness Theorem without mentioning formal proofs.
+Em particular, o mergulho diagonal $a \mapsto [(a)_{i \in I}]$ mergulha elementarmente qualquer estrutura $\mathcal{N}$ em sua ultrapotência $\mathcal{N}^I / \mathcal{U}$. Além disso, tomando $I$ como o conjunto dos subconjuntos finitos de uma teoria finitamente satisfatível $\Gamma$, obtém-se uma prova puramente semântica do Teorema da Compacidade sem mencionar provas formais.
 
-## Definition
+## Definição
 
-Let $I$ be a nonempty set. An **ultrafilter** $\mathcal{U} \subseteq \mathcal{P}(I)$ is a collection of subsets of $I$ satisfying:
-1. $\emptyset \notin \mathcal{U}$ and $I \in \mathcal{U}$;
+Seja $I$ um conjunto não vazio. Um **ultrafiltro** $\mathcal{U} \subseteq \mathcal{P}(I)$ é uma coleção de subconjuntos de $I$ que satisfaz:
+1. $\emptyset \notin \mathcal{U}$ e $I \in \mathcal{U}$;
 2. $A, B \in \mathcal{U} \implies A \cap B \in \mathcal{U}$;
-3. $A \in \mathcal{U}$ and $A \subseteq B \subseteq I \implies B \in \mathcal{U}$;
-4. For every $A \subseteq I$, either $A \in \mathcal{U}$ or $I \setminus A \in \mathcal{U}$.
-The **ultraproduct** $\prod_{i \in I} \mathcal{M}_i / \mathcal{U}$ is the quotient structure defined by $\sim_{\mathcal{U}}$ above.
+3. $A \in \mathcal{U}$ e $A \subseteq B \subseteq I \implies B \in \mathcal{U}$;
+4. Para todo $A \subseteq I$, ou $A \in \mathcal{U}$ ou $I \setminus A \in \mathcal{U}$.
+O **ultraproduto** $\prod_{i \in I} \mathcal{M}_i / \mathcal{U}$ é a estrutura quociente definida por $\sim_{\mathcal{U}}$ acima.
 
-## Theorem
+## Teorema
 
-**Los's Theorem (Fundamental Theorem of Ultraproducts).** Let $\{\mathcal{M}_i : i \in I\}$ be $\mathcal{L}$-structures and $\mathcal{U}$ an ultrafilter on $I$. For every $\mathcal{L}$-formula $\varphi(x_1, \dots, x_k)$ and tuples $g_1, \dots, g_k \in \prod_{i \in I} M_i$,
+**Teorema de Łoś (Teorema Fundamental dos Ultraprodutos).** Sejam $\{\mathcal{M}_i : i \in I\}$ $\mathcal{L}$-estruturas e $\mathcal{U}$ um ultrafiltro sobre $I$. Para toda $\mathcal{L}$-fórmula $\varphi(x_1, \dots, x_k)$ e tuplas $g_1, \dots, g_k \in \prod_{i \in I} M_i$,
 $$\prod_{i \in I} \mathcal{M}_i / \mathcal{U} \models \varphi([g_1], \dots, [g_k]) \iff \bigl\{i \in I : \mathcal{M}_i \models \varphi(g_1(i), \dots, g_k(i))\bigr\} \in \mathcal{U}.$$
 
-## Proof
+## Demonstração
 
-Proceed by structural induction on $\varphi$. First, term induction shows $t^{\mathcal{M}}([g_1], \dots, [g_k]) = [(t^{\mathcal{M}_i}(g_1(i), \dots, g_k(i)))_{i \in I}]$, so atomic equality and relation formulas hold by definition of $\sim_{\mathcal{U}}$ and $R^{\mathcal{M}}$. For negation $\neg\psi$, let $S = \{i : \mathcal{M}_i \models \psi(\bar{g}(i))\}$; then $\{i : \mathcal{M}_i \models \neg\psi(\bar{g}(i))\} = I \setminus S$, which lies in $\mathcal{U}$ iff $S \notin \mathcal{U}$ by the ultrafilter dichotomy, matching $\mathcal{M} \not\models \psi([\bar{g}])$ by IH. For conjunction $\psi_1 \land \psi_2$, $\{i : \mathcal{M}_i \models (\psi_1 \land \psi_2)(\bar{g}(i))\} = S_1 \cap S_2$, which lies in $\mathcal{U}$ iff $S_1 \in \mathcal{U}$ and $S_2 \in \mathcal{U}$ by filter intersection and upward closure. For $\exists y\,\psi(\bar{x}, y)$, if $\mathcal{M} \models \exists y\,\psi([\bar{g}], y)$, pick $[h] \in M$ witnessing $\psi([\bar{g}], [h])$; by IH, $A = \{i : \mathcal{M}_i \models \psi(\bar{g}(i), h(i))\} \in \mathcal{U}$, and $A \subseteq B = \{i : \mathcal{M}_i \models \exists y\,\psi(\bar{g}(i), y)\}$ implies $B \in \mathcal{U}$. Conversely, if $B \in \mathcal{U}$, use the Axiom of Choice to pick $h(i) \in M_i$ satisfying $\psi(\bar{g}(i), h(i))$ for each $i \in B$ and arbitrary $h(i) \in M_i$ for $i \notin B$; then $B \subseteq \{i : \mathcal{M}_i \models \psi(\bar{g}(i), h(i))\} \in \mathcal{U}$, so $\mathcal{M} \models \psi([\bar{g}], [h])$ by IH.
+Proceda por indução estrutural sobre $\varphi$. Primeiro, a indução sobre termos mostra $t^{\mathcal{M}}([g_1], \dots, [g_k]) = [(t^{\mathcal{M}_i}(g_1(i), \dots, g_k(i)))_{i \in I}]$, de modo que as fórmulas atômicas de igualdade e de relação valem por definição de $\sim_{\mathcal{U}}$ e $R^{\mathcal{M}}$. Para a negação $\neg\psi$, seja $S = \{i : \mathcal{M}_i \models \psi(\bar{g}(i))\}$; então $\{i : \mathcal{M}_i \models \neg\psi(\bar{g}(i))\} = I \setminus S$, que pertence a $\mathcal{U}$ se e somente se $S \notin \mathcal{U}$ pela dicotomia do ultrafiltro, coincidindo com $\mathcal{M} \not\models \psi([\bar{g}])$ pela hipótese de indução. Para a conjunção $\psi_1 \land \psi_2$, $\{i : \mathcal{M}_i \models (\psi_1 \land \psi_2)(\bar{g}(i))\} = S_1 \cap S_2$, que pertence a $\mathcal{U}$ se e somente se $S_1 \in \mathcal{U}$ e $S_2 \in \mathcal{U}$ pelo fechamento sob interseção e para cima do filtro. Para $\exists y\,\psi(\bar{x}, y)$, se $\mathcal{M} \models \exists y\,\psi([\bar{g}], y)$, escolha $[h] \in M$ testemunhando $\psi([\bar{g}], [h])$; pela hipótese de indução, $A = \{i : \mathcal{M}_i \models \psi(\bar{g}(i), h(i))\} \in \mathcal{U}$, e $A \subseteq B = \{i : \mathcal{M}_i \models \exists y\,\psi(\bar{g}(i), y)\}$ implica $B \in \mathcal{U}$. Reciprocamente, se $B \in \mathcal{U}$, use o Axioma da Escolha para escolher $h(i) \in M_i$ satisfazendo $\psi(\bar{g}(i), h(i))$ para cada $i \in B$ e $h(i) \in M_i$ arbitrário para $i \notin B$; então $B \subseteq \{i : \mathcal{M}_i \models \psi(\bar{g}(i), h(i))\} \in \mathcal{U}$, logo $\mathcal{M} \models \psi([\bar{g}], [h])$ pela hipótese de indução.
 
-## Worked example
+## Exemplo resolvido
 
-Let $I = \{1, 2, 3, 4\}$ with structures of sizes $|M_1| = 2, |M_2| = 3, |M_3| = 5, |M_4| = 4$. The raw Cartesian product has $2 \cdot 3 \cdot 5 \cdot 4 = 120$ tuples. Any ultrafilter on the finite set $I$ is principal, say $\mathcal{U}_3 = \{A \subseteq I : 3 \in A\}$, which contains $2^{4-1} = 8$ subsets of $I$. Under $\sim_{\mathcal{U}_3}$, two tuples $f, g$ are equivalent iff $f(3) = g(3)$, so the ultraproduct collapses isomorphically to $\mathcal{M}_3$ of size 5! By contrast, over the infinite index set $I = \mathbb{N}$ with a non-principal ultrafilter $\mathcal{U}$, the ultraproduct $\prod_{p \text{ prime}} \mathbb{F}_p / \mathcal{U}$ is a field of characteristic 0 because for every prime $q$, the set $\{p : \mathbb{F}_p \models q \cdot 1 \neq 0\}$ is cofinite and hence lies in $\mathcal{U}$.
+Seja $I = \{1, 2, 3, 4\}$ com estruturas de tamanhos $|M_1| = 2, |M_2| = 3, |M_3| = 5, |M_4| = 4$. O produto cartesiano bruto tem $2 \cdot 3 \cdot 5 \cdot 4 = 120$ tuplas. Qualquer ultrafiltro sobre o conjunto finito $I$ é principal, digamos $\mathcal{U}_3 = \{A \subseteq I : 3 \in A\}$, que contém $2^{4-1} = 8$ subconjuntos de $I$. Sob $\sim_{\mathcal{U}_3}$, duas tuplas $f, g$ são equivalentes se e somente se $f(3) = g(3)$, de modo que o ultraproduto colapsa isomorficamente a $\mathcal{M}_3$, de tamanho 5! Em contraste, sobre o conjunto infinito de índices $I = \mathbb{N}$ com um ultrafiltro não principal $\mathcal{U}$, o ultraproduto $\prod_{p \text{ primo}} \mathbb{F}_p / \mathcal{U}$ é um corpo de característica 0, pois para todo primo $q$, o conjunto $\{p : \mathbb{F}_p \models q \cdot 1 \neq 0\}$ é cofinito e, portanto, pertence a $\mathcal{U}$.
 
-## Counterexample
+## Contraexemplo
 
-Los's Theorem fails if $\mathcal{U}$ is merely a proper filter rather than an ultrafilter. Take $I = \{1, 2\}$, $\mathcal{M}_1 = \mathcal{M}_2 = (\mathbb{F}_2, +, \cdot, 0, 1)$ and the trivial filter $\mathcal{F} = \{I\}$. Then $\prod_i \mathcal{M}_i / \mathcal{F} \cong \mathbb{F}_2 \times \mathbb{F}_2$. Both coordinates satisfy the integral-domain sentence $\forall x\,\forall y\,(xy = 0 \to (x = 0 \lor y = 0))$, so its truth set is $I \in \mathcal{F}$, yet in $\mathbb{F}_2 \times \mathbb{F}_2$ the elements $(1, 0)$ and $(0, 1)$ are nonzero with product $(0, 0)$—disjunction fails to transfer without the ultrafilter property.
+O teorema de Łoś falha se $\mathcal{U}$ for apenas um filtro próprio em vez de um ultrafiltro. Tome $I = \{1, 2\}$, $\mathcal{M}_1 = \mathcal{M}_2 = (\mathbb{F}_2, +, \cdot, 0, 1)$ e o filtro trivial $\mathcal{F} = \{I\}$. Então $\prod_i \mathcal{M}_i / \mathcal{F} \cong \mathbb{F}_2 \times \mathbb{F}_2$. Ambas as coordenadas satisfazem a sentença de domínio de integridade $\forall x\,\forall y\,(xy = 0 \to (x = 0 \lor y = 0))$, de modo que seu conjunto de verdade é $I \in \mathcal{F}$, mas em $\mathbb{F}_2 \times \mathbb{F}_2$ os elementos $(1, 0)$ e $(0, 1)$ são não nulos com produto $(0, 0)$ — a disjunção não se transfere sem a propriedade de ultrafiltro.
 
-### Common mistake
+### Erro comum
 
-Students often think an ultraproduct over a finite index set $I$ can produce a genuinely new "averaged" structure. Because every ultrafilter on a finite set is principal (if every singleton were outside $\mathcal{U}$, their finite union $I$ would also lie outside $\mathcal{U}$), a finite ultraproduct is always isomorphic to one single factor $\mathcal{M}_{i_0}$.
+Os estudantes frequentemente pensam que um ultraproduto sobre um conjunto finito de índices $I$ pode produzir uma estrutura genuinamente nova "média". Como todo ultrafiltro sobre um conjunto finito é principal (se todo singleton estivesse fora de $\mathcal{U}$, sua união finita $I$ também estaria fora de $\mathcal{U}$), um ultraproduto finito é sempre isomorfo a um único fator $\mathcal{M}_{i_0}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Compactness theorem and Zorn's lemma.
+Esta aula se baseia no teorema da Compacidade e no lema de Zorn.

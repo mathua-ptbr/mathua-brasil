@@ -1,29 +1,29 @@
 [
   {
-    "label": "Odd powers",
-    "section": "Odd powers",
+    "label": "Potências ímpares",
+    "section": "Potências ímpares",
     "subgoals": [
-      "Write the odd product",
-      "Multiply the even factors",
-      "Divide by the odd factors"
+      "Escrever o produto dos ímpares",
+      "Multiplicar os fatores pares",
+      "Dividir pelos fatores ímpares"
     ]
   },
   {
-    "label": "Even powers",
-    "section": "Even powers",
+    "label": "Potências pares",
+    "section": "Potências pares",
     "subgoals": [
-      "Write the even product",
-      "Form the rational coefficient",
-      "Include the factor pi"
+      "Escrever o produto dos pares",
+      "Formar o coeficiente racional",
+      "Incluir o fator pi"
     ]
   },
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Integrate by parts",
-      "Write the two-term recurrence",
-      "Read the multiplying factor"
+      "Integrar por partes",
+      "Escrever a recorrência de dois termos",
+      "Ler o fator multiplicativo"
     ]
   }
 ]

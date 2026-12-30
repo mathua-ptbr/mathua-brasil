@@ -1,29 +1,29 @@
 [
   {
-    "label": "Phase margin from crossover frequency",
-    "section": "Phase margin from crossover frequency",
+    "label": "Margem de fase a partir da frequência de cruzamento",
+    "section": "Margem de fase a partir da frequência de cruzamento",
     "subgoals": [
-      "Evaluate 90 minus arctangent(omega_c/a) for an integrator-plus-pole loop",
-      "Identify the 45 degree phase margin when crossover equals the pole",
-      "Explain how crossover frequency relative to plant poles changes phase margin"
+      "Calcular 90 menos arco-tangente(omega_c/a) para uma malha com integrador e polo",
+      "Identificar a margem de fase de 45 graus quando o cruzamento coincide com o polo",
+      "Explicar como a frequência de cruzamento em relação aos polos da planta altera a margem de fase"
     ]
   },
   {
-    "label": "Gain margin from phase crossover magnitude",
-    "section": "Gain margin from phase crossover magnitude",
+    "label": "Margem de ganho a partir do módulo no cruzamento de fase",
+    "section": "Margem de ganho a partir do módulo no cruzamento de fase",
     "subgoals": [
-      "Compute minus 20 log10 of a linear magnitude at phase crossover",
-      "Convert a 25 percent magnitude to positive decibels of gain margin",
-      "Recognize zero dB gain margin at magnitude one"
+      "Calcular menos 20 log10 de um módulo linear no cruzamento de fase",
+      "Converter um módulo de 25 por cento em decibéis positivos de margem de ganho",
+      "Reconhecer margem de ganho de zero dB quando o módulo é um"
     ]
   },
   {
-    "label": "Delay margin and phase robustness",
-    "section": "Delay margin and phase robustness",
+    "label": "Margem de atraso e robustez de fase",
+    "section": "Margem de atraso e robustez de fase",
     "subgoals": [
-      "Convert phase margin from degrees to radians",
-      "Divide phase margin in radians by gain crossover frequency",
-      "Explain why higher crossover shortens allowable delay"
+      "Converter a margem de fase de graus para radianos",
+      "Dividir a margem de fase em radianos pela frequência de cruzamento de ganho",
+      "Explicar por que um cruzamento mais alto encurta o atraso admissível"
     ]
   }
 ]

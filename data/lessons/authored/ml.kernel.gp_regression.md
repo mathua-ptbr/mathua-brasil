@@ -1,21 +1,21 @@
-# Gaussian process regression
+# Regressão por processo gaussiano
 
-Gaussian process regression is Bayesian linear regression in a feature space fixed by a kernel. The posterior mean is a kernel-weighted combination of the observed targets.
+A regressão por processo gaussiano é a regressão linear bayesiana em um espaço de características fixado por um kernel. A média a posteriori é uma combinação ponderada pelo kernel dos alvos observados.
 
-## The posterior mean
+## A média a posteriori
 
-The mean at a test point is \(k_*^T(K+\sigma^2 I)^{-1}y\). The vector \(k_*\) holds the kernel values between the test point and the training inputs.
+A média em um ponto de teste é \(k_*^T(K+\sigma^2 I)^{-1}y\). O vetor \(k_*\) contém os valores do kernel entre o ponto de teste e as entradas de treinamento.
 
-## The posterior variance
+## A variância a posteriori
 
-The variance is the prior variance minus a quadratic form in the same kernel vector. It falls to the noise level at an observed input.
+A variância é a variância a priori menos uma forma quadrática no mesmo vetor de kernel. Ela cai até o nível de ruído em uma entrada observada.
 
-## The marginal likelihood
+## A verossimilhança marginal
 
-The log marginal likelihood has a fit term, a complexity term and a constant. Maximising it tunes the kernel hyperparameters.
+O logaritmo da verossimilhança marginal tem um termo de ajuste, um termo de complexidade e uma constante. Maximizá-lo ajusta os hiperparâmetros do kernel.
 
-To check your understanding, build the kernel vector, subtract the quadratic form and name the three terms.
+Para verificar sua compreensão, construa o vetor de kernel, subtraia a forma quadrática e nomeie os três termos.
 
-Gaussian process regression is kernel ridge regression with a calibrated variance.
+A regressão por processo gaussiano é a regressão ridge com kernel e uma variância calibrada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

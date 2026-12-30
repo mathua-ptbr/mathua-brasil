@@ -1,29 +1,29 @@
 [
   {
-    "label": "Eigenvalues as variances",
-    "section": "Eigenvalues as variances",
+    "label": "Autovalores como variâncias",
+    "section": "Autovalores como variâncias",
     "subgoals": [
-      "Read an eigenvalue as a variance",
-      "Rank the components",
-      "Compute a share"
+      "Ler um autovalor como uma variância",
+      "Ordenar as componentes",
+      "Calcular uma fração"
     ]
   },
   {
-    "label": "The share of the total",
-    "section": "The share of the total",
+    "label": "A fração do total",
+    "section": "A parcela do total",
     "subgoals": [
-      "Divide by the sum",
-      "See the shares partition one",
-      "Connect it to compression"
+      "Dividir pela soma",
+      "Ver que as frações particionam a unidade",
+      "Conectar isso à compressão"
     ]
   },
   {
-    "label": "Choosing how many components",
-    "section": "Choosing how many components",
+    "label": "Escolher quantas componentes",
+    "section": "Escolher quantas componentes",
     "subgoals": [
-      "State the 90 percent convention",
-      "Call it a convention",
-      "Name where it was thrown away"
+      "Enunciar a convenção dos 90 por cento",
+      "Chamá-la de convenção",
+      "Nomear onde ela foi descartada"
     ]
   }
 ]

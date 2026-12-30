@@ -1,43 +1,43 @@
-# Colored Gaussian noise and spectral water-filling
+# Ruído gaussiano colorido e preenchimento espectral de água
 
-When Gaussian noise is not white its power spectral density varies across frequency. Splitting the band into narrow subchannels turns colored noise into a parallel Gaussian channel whose optimal power allocation is spectral water-filling.
+Quando o ruído gaussiano não é branco, sua densidade espectral de potência varia com a frequência. Dividir a banda em subcanais estreitos transforma o ruído colorido em um canal gaussiano paralelo cuja alocação ótima de potência é o preenchimento espectral de água.
 
-## Colored noise as parallel subchannels
+## Ruído colorido como subcanais paralelos
 
-A discrete-time Gaussian channel with colored noise has a noise covariance matrix whose eigenvalues represent variances in orthogonal frequency or Karhunen-Loeve modes. Equivalently a continuous-time channel with noise power spectral density $S_N(f)$ can be approximated by dividing the band into small bins of width $\Delta f$, each behaving as an independent Gaussian subchannel with noise variance $N_i\approx S_N(f_i)\Delta f$. The transmitted power density $S_X(f)$ integrates to total power $P$ over the band and the capacity in bits per second is
+Um canal gaussiano de tempo discreto com ruído colorido tem uma matriz de covariância de ruído cujos autovalores representam variâncias em modos ortogonais de frequência ou de Karhunen-Loève. De forma equivalente, um canal de tempo contínuo com densidade espectral de potência de ruído $S_N(f)$ pode ser aproximado dividindo a banda em pequenos intervalos de largura $\Delta f$, cada um se comportando como um subcanal gaussiano independente com variância de ruído $N_i\approx S_N(f_i)\Delta f$. A densidade de potência transmitida $S_X(f)$ integra-se à potência total $P$ ao longo da banda e a capacidade em bits por segundo é
 $$C=\int_{W}\log_2\left(1+\frac{S_X(f)}{S_N(f)}\right)df$$
-for a real baseband channel with appropriate factor accounting for one- and two-sided spectra.
+para um canal de banda base real com fator apropriado que leva em conta espectros unilateral e bilateral.
 
-## Spectral water-filling
+## Preenchimento espectral de água
 
-Maximizing the integral subject to $\int S_X(f)df\le P$ and $S_X(f)\ge0$ gives the water-filling power spectral density
+Maximizar a integral sujeita a $\int S_X(f)df\le P$ e $S_X(f)\ge0$ fornece a densidade espectral de potência do preenchimento de água
 $$S_X(f)=(\nu-S_N(f))^+$$
-with $\nu$ chosen so that the positive part integrates to $P$. Frequencies where $S_N(f)\ge\nu$ receive no power. In the sampled approximation with noise variances $N_1,\dots,N_m$ the allocation is $P_i=(\nu-N_i)^+$ exactly as in parallel Gaussian water-filling. When $S_N(f)$ is constant (white noise) the active frequencies all receive equal power density and the water-filling allocation is flat.
+com $\nu$ escolhido de modo que a parte positiva se integre a $P$. As frequências em que $S_N(f)\ge\nu$ não recebem potência. Na aproximação amostrada com variâncias de ruído $N_1,\dots,N_m$, a alocação é $P_i=(\nu-N_i)^+$ exatamente como no preenchimento de água gaussiano paralelo. Quando $S_N(f)$ é constante (ruído branco), todas as frequências ativas recebem a mesma densidade de potência e a alocação do preenchimento de água é plana.
 
-## White versus colored noise examples
+## Exemplos com ruído branco versus colorido
 
-For three subchannels with noise variances $N=(1,2,3)$ and total power $P=6$ all three are active because the water level $\nu=(P+\sum N_i)/3=4$ exceeds the largest noise variance 3. The allocations are $P=(3,2,1)$ and capacity is 1.707519 bits per use. If $P$ is small some subchannels are inactive, for example with $N=(1,3)$ and $P=1$ the noise variance 3 is above the water level and all power goes to the quieter channel. Treating the noise as white with average variance underestimates the benefit of favoring quiet bands.
+Para três subcanais com variâncias de ruído $N=(1,2,3)$ e potência total $P=6$, todos os três estão ativos porque o nível de água $\nu=(P+\sum N_i)/3=4$ excede a maior variância de ruído, 3. As alocações são $P=(3,2,1)$ e a capacidade é 1,707519 bits por uso. Se $P$ for pequeno, alguns subcanais ficam inativos; por exemplo, com $N=(1,3)$ e $P=1$, a variância de ruído 3 está acima do nível de água e toda a potência vai para o canal mais silencioso. Tratar o ruído como branco com variância média subestima o benefício de favorecer as bandas silenciosas.
 
-## Derivation
+## Dedução
 
-Divide the band into narrow bins of width $df$ in which the noise is approximately flat with variance $N_i\approx S_N(f_i)\,df$. Applying the parallel Gaussian capacity formula and letting $df\to0$ gives $C=\int_W\log_2(1+S_X(f)/S_N(f))\,df$. Maximizing subject to $S_X(f)\ge0$ and $\int_W S_X(f)\,df\le P$ has the Lagrangian condition $1/(S_N(f)+S_X(f))=1/\nu$ on active frequencies, so $S_X(f)=(\nu-S_N(f))^+$ with $\nu$ chosen so the positive part integrates to $P$. Frequencies with $S_N(f)\ge\nu$ are assigned zero power.
+Divida a banda em intervalos estreitos de largura $df$ nos quais o ruído é aproximadamente plano com variância $N_i\approx S_N(f_i)\,df$. Aplicando a fórmula da capacidade gaussiana paralela e fazendo $df\to0$, obtém-se $C=\int_W\log_2(1+S_X(f)/S_N(f))\,df$. Maximizar sujeito a $S_X(f)\ge0$ e $\int_W S_X(f)\,df\le P$ tem a condição lagrangiana $1/(S_N(f)+S_X(f))=1/\nu$ nas frequências ativas, de modo que $S_X(f)=(\nu-S_N(f))^+$ com $\nu$ escolhido para que a parte positiva se integre a $P$. As frequências com $S_N(f)\ge\nu$ recebem potência zero.
 
-## Worked example
+## Exemplo resolvido
 
-Take three parallel colored-noise subchannels with variances $N_1=1$, $N_2=2$, $N_3=3$ and total power $P=6$. The water level is
+Considere três subcanais paralelos de ruído colorido com variâncias $N_1=1$, $N_2=2$, $N_3=3$ e potência total $P=6$. O nível de água é
 $$\nu=\frac{P+N_1+N_2+N_3}{3}=\frac{6+1+2+3}{3}=\frac{12}{3}=4.$$
-Since $4>3$ all three channels are active with powers $P_1=3$, $P_2=2$, $P_3=1$. The capacity is
+Como $4>3$, todos os três canais estão ativos com potências $P_1=3$, $P_2=2$, $P_3=1$. A capacidade é
 $$C=\tfrac12\log_2\left(1+\frac31\right)+\tfrac12\log_2\left(1+\frac22\right)+\tfrac12\log_2\left(1+\frac13\right)=\tfrac12\log_2 4+\tfrac12\log_2 2+\tfrac12\log_2\frac43.$$
-Numerically this is $1+0.5+0.207519=1.707519$ bits per use. For comparison, equal powers $P_i=2$ give $\tfrac12(\log_2 3+\log_2 2+\log_2 5/3)=1.660964$ bits, lower by 0.046555 bits per use.
+Numericamente, isso é $1+0,5+0,207519=1,707519$ bits por uso. Para comparação, potências iguais $P_i=2$ dão $\tfrac12(\log_2 3+\log_2 2+\log_2 5/3)=1,660964$ bits, inferior em 0,046555 bits por uso.
 
-## Counterexample
+## Contraexemplo
 
-Using the average noise variance as if the noise were white is not optimal. For $N=(1,2,3)$ and $P=6$ the average noise variance is 2, and allocating $P_i=2$ per subchannel based on that average gives capacity 1.660964 bits per use. The true water-filling capacity is 1.707519 bits per use. Conversely, pretending that all bands are as quiet as the best band would overestimate capacity and assign impossible simultaneous power to every frequency.
+Usar a variância média do ruído como se o ruído fosse branco não é ótimo. Para $N=(1,2,3)$ e $P=6$, a variância média do ruído é 2, e alocar $P_i=2$ por subcanal com base nessa média dá capacidade de 1,660964 bits por uso. A capacidade verdadeira do preenchimento de água é 1,707519 bits por uso. Por outro lado, fingir que todas as bandas são tão silenciosas quanto a melhor banda superestimaria a capacidade e atribuiria potência simultânea impossível a todas as frequências.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to allocate power uniformly across frequency regardless of the noise spectral density, or to treat colored noise capacity as equal to the white-noise Shannon-Hartley formula with average noise power. Another error is to ignore the inactive-band condition $(\nu-N_i)^+$, which can produce negative power allocations when some subchannels are very noisy.
+Um erro comum é alocar potência uniformemente ao longo da frequência independentemente da densidade espectral de ruído, ou tratar a capacidade com ruído colorido como igual à fórmula de Shannon-Hartley para ruído branco com potência média de ruído. Outro erro é ignorar a condição de banda inativa $(\nu-N_i)^+$, o que pode produzir alocações de potência negativas quando alguns subcanais são muito ruidosos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on parallel Gaussian channels and leads to MIMO capacity via eigenmode decomposition and practical multicarrier power loading.
+Esta aula baseia-se em canais gaussianos paralelos e leva à capacidade MIMO por meio da decomposição em automodos e ao carregamento prático de potência em multicarreadoras.

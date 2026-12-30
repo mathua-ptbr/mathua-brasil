@@ -1,29 +1,29 @@
 [
   {
-    "label": "Essential spectrum via Weyl sequences",
-    "section": "Essential spectrum via Weyl sequences",
+    "label": "Espectro essencial via sequências de Weyl",
+    "section": "Espectro essencial via sequências de Weyl",
     "subgoals": [
-      "Define a Weyl sequence with its weak convergence condition",
-      "State invariance of essential spectrum under compact perturbations",
-      "Compare the essential spectrum with the Fredholm complement"
+      "Definir uma sequência de Weyl com sua condição de convergência fraca",
+      "Enunciar a invariância do espectro essencial sob perturbações compactas",
+      "Comparar o espectro essencial com o complemento de Fredholm"
     ]
   },
   {
-    "label": "Constructing Weyl sequences for nearly constant diagonal operators",
-    "section": "Constructing Weyl sequences for nearly constant diagonal operators",
+    "label": "Construção de sequências de Weyl para operadores diagonais quase constantes",
+    "section": "Construindo sequências de Weyl para operadores diagonais quase constantes",
     "subgoals": [
-      "Construct a Weyl sequence for diag(a+c/n)",
-      "Solve c/n <= 1/m for the minimal index",
-      "Explain why a compact perturbation leaves essential spectrum unchanged"
+      "Construir uma sequência de Weyl para diag(a+c/n)",
+      "Resolver c/n <= 1/m para o índice mínimo",
+      "Explicar por que uma perturbação compacta deixa o espectro essencial inalterado"
     ]
   },
   {
-    "label": "Essential spectra of shifts and infinite-multiplicity eigenvalues",
-    "section": "Essential spectra of shifts and infinite-multiplicity eigenvalues",
+    "label": "Espectros essenciais de deslocamentos e autovalores de multiplicidade infinita",
+    "section": "Espectros essenciais de deslocamentos e autovalores de multiplicidade infinita",
     "subgoals": [
-      "Compute the essential spectrum of r times the unilateral shift",
-      "Find the distance from a real point to a circle",
-      "Count infinite-multiplicity essential spectral points above a threshold"
+      "Calcular o espectro essencial de r vezes o deslocamento unilateral",
+      "Encontrar a distância de um ponto real a uma circunferência",
+      "Contar pontos do espectro essencial de multiplicidade infinita acima de um limiar"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The estimator",
-    "section": "The estimator",
+    "label": "O estimador",
+    "section": "O estimador",
     "subgoals": [
-      "Subtract the variate",
-      "Add its known mean",
-      "Keep unbiasedness"
+      "Subtrair a variável de controle",
+      "Somar sua média conhecida",
+      "Manter a não tendenciosidade"
     ]
   },
   {
-    "label": "Choosing the coefficient",
-    "section": "Choosing the coefficient",
+    "label": "Escolha do coeficiente",
+    "section": "Escolha do coeficiente",
     "subgoals": [
-      "Use the covariance ratio",
-      "Estimate from a pilot",
-      "Fix the coefficient"
+      "Usar a razão de covariância",
+      "Estimar a partir de um estudo-piloto",
+      "Fixar o coeficiente"
     ]
   },
   {
-    "label": "The variance reduction",
-    "section": "The variance reduction",
+    "label": "A redução de variância",
+    "section": "A redução de variância",
     "subgoals": [
-      "Square the correlation",
-      "Remove most noise",
-      "Track the part that moves"
+      "Elevar a correlação ao quadrado",
+      "Remover a maior parte do ruído",
+      "Acompanhar a parte que varia"
     ]
   }
 ]

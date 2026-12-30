@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of the Feynman-Kac representation",
-    "section": "Feynman-Kac link between PDEs and expectations: definition and assumptions",
+    "label": "Definições da representação de Feynman-Kac",
+    "section": "Ligação de Feynman-Kac entre EDPs e esperanças: definição e hipóteses",
     "subgoals": [
-      "Write the backward parabolic PDE with drift, diffusion and discount-rate terms and its terminal condition",
-      "State the Feynman-Kac expectation formula with the pathwise discount integral",
-      "Identify the regularity, integrability and boundary conditions required for the representation"
+      "Escrever a EDP parabólica retrógrada com termos de deriva, difusão e taxa de desconto e sua condição terminal",
+      "Enunciar a fórmula de expectativa de Feynman-Kac com a integral de desconto ao longo da trajetória",
+      "Identificar as condições de regularidade, integrabilidade e de fronteira necessárias para a representação"
     ]
   },
   {
-    "label": "Martingale derivation and applications",
-    "section": "Feynman-Kac link between PDEs and expectations: derivation and core formulas",
+    "label": "Derivação por martingais e aplicações",
+    "section": "Ligação de Feynman-Kac entre EDPs e esperanças: dedução e fórmulas centrais",
     "subgoals": [
-      "Apply Ito's formula to the discounted solution process to show its drift vanishes under the PDE",
-      "Match the Black-Scholes PDE to risk-neutral geometric Brownian motion and identify the terminal payoff",
-      "Evaluate the representation for a zero-coupon bond, a digital call and expected log price"
+      "Aplicar a fórmula de Itô ao processo solução descontado para mostrar que sua deriva se anula sob a EDP",
+      "Associar a EDP de Black-Scholes ao movimento browniano geométrico neutro ao risco e identificar o pagamento terminal",
+      "Calcular a representação para um título de cupom zero, uma opção digital de compra e o logaritmo esperado do preço"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Feynman-Kac link between PDEs and expectations: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Ligação de Feynman-Kac entre EDPs e esperanças: exemplo resolvido e casos de fronteira",
     "subgoals": [
-      "Compute the digital call price and zero-coupon bond price from the risk-neutral expectation",
-      "Compute the risk-neutral expected log stock price from the lognormal distribution",
-      "Show the error from omitting the discount factor in the digital call price"
+      "Calcular o preço da opção digital de compra e o preço do título de cupom zero a partir da expectativa neutra ao risco",
+      "Calcular o logaritmo esperado do preço da ação neutro ao risco a partir da distribuição lognormal",
+      "Mostrar o erro decorrente de omitir o fator de desconto no preço da opção digital de compra"
     ]
   }
 ]

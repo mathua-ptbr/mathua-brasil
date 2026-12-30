@@ -1,29 +1,29 @@
 [
   {
-    "label": "Richardson extrapolation",
-    "section": "Richardson extrapolation",
+    "label": "Extrapolação de Richardson",
+    "section": "Extrapolação de Richardson",
     "subgoals": [
-      "Form the first extrapolation",
-      "Use the denominator 3",
-      "Interpret the cancellation"
+      "Formar a primeira extrapolação",
+      "Usar o denominador 3",
+      "Interpretar o cancelamento"
     ]
   },
   {
-    "label": "The second column",
-    "section": "The second column",
+    "label": "A segunda coluna",
+    "section": "A segunda coluna",
     "subgoals": [
-      "Combine two first-column entries",
-      "Use the denominator 15",
-      "Keep the grid levels matched"
+      "Combinar duas entradas da primeira coluna",
+      "Usar o denominador 15",
+      "Manter os níveis da grade correspondentes"
     ]
   },
   {
-    "label": "The full table",
-    "section": "The full table",
+    "label": "A tabela completa",
+    "section": "A tabela completa",
     "subgoals": [
-      "Build the rows in order",
-      "Fill columns from left to right",
-      "Read the diagonal entry"
+      "Construir as linhas em ordem",
+      "Preencher as colunas da esquerda para a direita",
+      "Ler a entrada da diagonal"
     ]
   }
 ]

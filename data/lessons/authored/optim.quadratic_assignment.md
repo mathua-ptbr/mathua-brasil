@@ -1,19 +1,19 @@
-# The quadratic assignment problem
+# O problema de atribuição quadrática
 
-The quadratic assignment problem places facilities at locations so that the flow between facilities times the distance between locations is minimised. The objective couples every pair of assignments.
+O problema de atribuição quadrática posiciona instalações em locais de modo que o fluxo entre instalações multiplicado pela distância entre locais seja minimizado. A função objetivo acopla cada par de atribuições.
 
-## The model
+## O modelo
 
-A permutation matrix assigns facilities to locations. The objective is a double sum over facility pairs and location pairs, and it is quadratic in the permutation entries.
+Uma matriz de permutação atribui instalações a locais. A função objetivo é uma soma dupla sobre pares de instalações e pares de locais, e é quadrática nas entradas da permutação.
 
-## Linearisation
+## Linearização
 
-Introducing a variable for each facility pair and location pair turns the objective linear. The linearisation is exact but the model grows with the fourth power of the instance size.
+Introduzir uma variável para cada par de instalações e par de locais torna a função objetivo linear. A linearização é exata, mas o modelo cresce com a quarta potência do tamanho da instância.
 
-## Why it is hard
+## Por que é difícil
 
-The problem contains the travelling salesman and graph partitioning as special cases. Even small instances resist exact solution, so heuristics and semidefinite relaxations carry the practical load.
+O problema contém o caixeiro-viajante e a partição de grafos como casos particulares. Mesmo instâncias pequenas resistem à solução exata, de modo que heurísticas e relaxações semidefinidas carregam a carga prática.
 
-To check your understanding, assign by a permutation, create pair variables and contain the salesman.
+Para verificar sua compreensão, atribua por uma permutação, crie variáveis de pares e contenha o caixeiro.
 
-Quadratic assignment is the archetype of a compact model with a hard structure, and every exact approach pays for the linearisation.
+A atribuição quadrática é o arquétipo de um modelo compacto com estrutura difícil, e toda abordagem exata paga pela linearização.

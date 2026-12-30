@@ -1,29 +1,29 @@
 [
   {
-    "label": "Curse of dimensionality and approximation definitions",
-    "section": "Definition and notation",
+    "label": "Maldição da dimensionalidade e definições de aproximação",
+    "section": "Definição e notação",
     "subgoals": [
-      "Count states as m^k for k variables with m levels each",
-      "Write linear value approximation and count monomial basis functions C(n+d,d)",
-      "Define Monte Carlo standard error from sample standard deviation and sample count"
+      "Contar estados como m^k para k variáveis com m níveis cada",
+      "Escrever a aproximação linear de valor e contar funções de base monomiais C(n+d,d)",
+      "Definir o erro padrão de Monte Carlo a partir do desvio padrão amostral e do número de amostras"
     ]
   },
   {
-    "label": "Approximation error and sampling derivation",
-    "section": "Assumptions and derivation",
+    "label": "Erro de aproximação e dedução da amostragem",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive exponential state growth from independent coordinate choices",
-      "Derive monomial count C(n+d,d) by stars and bars with a slack variable",
-      "Explain discount amplification of approximation error and square-root sample error reduction"
+      "Deduzir o crescimento exponencial de estados a partir de escolhas independentes de coordenadas",
+      "Deduzir a contagem de monomiais C(n+d,d) por estrelas e barras com uma variável de folga",
+      "Explicar a amplificação do erro de aproximação pelo fator de desconto e a redução do erro amostral pela raiz quadrada"
     ]
   },
   {
-    "label": "Approximation and sampling calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de aproximação e amostragem",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute full state-space size from variables and levels",
-      "Count polynomial basis functions for given variable and degree parameters",
-      "Calculate Monte Carlo standard error from sample standard deviation and sample count"
+      "Calcular o tamanho total do espaço de estados a partir das variáveis e dos níveis",
+      "Contar funções de base polinomiais para determinados parâmetros de variável e grau",
+      "Calcular o erro padrão de Monte Carlo a partir do desvio padrão amostral e do número de amostras"
     ]
   }
 ]

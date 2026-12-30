@@ -1,13 +1,13 @@
-# Fundamental Theorem of Arithmetic
+# Teorema Fundamental da Aritmética
 
-## Prime Factorisation
+## Fatoração em Primos
 
-The fundamental theorem of arithmetic says that every integer greater than one factors into primes, and the factorisation is unique apart from the order of the factors. This turns the primes into the multiplicative building blocks of the integers. A proof uses the Euclidean algorithm and the fact that a prime dividing a product must divide one of its factors.
+O teorema fundamental da aritmética diz que todo número inteiro maior que um se fatora em primos, e a fatoração é única a menos da ordem dos fatores. Isso transforma os primos nos blocos de construção multiplicativos dos números inteiros. Uma demonstração usa o algoritmo de Euclides e o fato de que um primo que divide um produto deve dividir um de seus fatores.
 
-## Uniqueness
+## Unicidade
 
-The uniqueness half is the part that needs work. If a number had two prime factorisations, cancel common primes and use Euclid's lemma to derive a contradiction. The same argument shows that the exponent of each prime in a factorisation is determined by the number, so expressions such as two cubed times three squared describe exactly one integer.
+A metade da unicidade é a parte que exige trabalho. Se um número tivesse duas fatorações em primos, cancele os primos comuns e use o lema de Euclides para obter uma contradição. O mesmo argumento mostra que o expoente de cada primo em uma fatoração é determinado pelo número, de modo que expressões como dois ao cubo vezes três ao quadrado descrevem exatamente um número inteiro.
 
-## Counting Factors
+## Contagem de Divisores
 
-Once the prime factorisation is known, every multiplicative question about the number can be read from its exponents. A divisor chooses an exponent between zero and the exponent in the factorisation for each prime. That is why the number of divisors is a product of one plus each exponent, and why the sum of divisors is a product of geometric series.
+Uma vez conhecida a fatoração em primos, toda questão multiplicativa sobre o número pode ser lida a partir de seus expoentes. Um divisor escolhe um expoente entre zero e o expoente na fatoração para cada primo. É por isso que o número de divisores é um produto de um mais cada expoente, e por que a soma dos divisores é um produto de séries geométricas.

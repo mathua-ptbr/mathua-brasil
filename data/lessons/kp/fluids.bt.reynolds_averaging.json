@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reynolds decomposition and turbulence intensity",
-    "section": "Reynolds decomposition and turbulence intensity",
+    "label": "Decomposição de Reynolds e intensidade de turbulência",
+    "section": "Decomposição de Reynolds e intensidade de turbulência",
     "subgoals": [
-      "Decompose instantaneous velocity into mean and fluctuating parts",
-      "Compute rms fluctuation from mean speed and turbulence intensity percentage",
-      "Relate peak sinusoidal amplitude to rms fluctuation by 1/sqrt(2)"
+      "Decompor a velocidade instantânea em partes média e flutuante",
+      "Calcular a flutuação rms a partir da velocidade média e da intensidade de turbulência percentual",
+      "Relacionar a amplitude senoidal de pico à flutuação rms por 1/sqrt(2)"
     ]
   },
   {
-    "label": "Reynolds shear stress from velocity covariance",
-    "section": "Reynolds shear stress from velocity covariance",
+    "label": "Tensão de cisalhamento de Reynolds a partir da covariância das velocidades",
+    "section": "Tensão de cisalhamento de Reynolds a partir da covariância das velocidades",
     "subgoals": [
-      "Compute Reynolds shear stress magnitude from density, fluctuation rms values and correlation",
-      "Explain why Reynolds stress arises from averaging the nonlinear convective term",
-      "Interpret the correlation coefficient sign and magnitude"
+      "Calcular a magnitude da tensão de cisalhamento de Reynolds a partir da densidade, dos valores rms das flutuações e da correlação",
+      "Explicar por que a tensão de Reynolds surge da média do termo convectivo não linear",
+      "Interpretar o sinal e a magnitude do coeficiente de correlação"
     ]
   },
   {
-    "label": "Turbulent kinetic energy per unit mass",
-    "section": "Turbulent kinetic energy per unit mass",
+    "label": "Energia cinética turbulenta por unidade de massa",
+    "section": "Energia cinética turbulenta por unidade de massa",
     "subgoals": [
-      "Compute turbulent kinetic energy per unit mass from three rms components",
-      "Distinguish turbulent kinetic energy from single-component turbulence intensity",
-      "Explain production by mean shear and dissipation by viscosity"
+      "Calcular a energia cinética turbulenta por unidade de massa a partir de três componentes rms",
+      "Distinguir a energia cinética turbulenta da intensidade de turbulência de componente única",
+      "Explicar a produção pelo cisalhamento médio e a dissipação pela viscosidade"
     ]
   }
 ]

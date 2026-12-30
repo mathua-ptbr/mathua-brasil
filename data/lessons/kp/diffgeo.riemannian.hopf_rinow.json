@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Hopf-Rinow theorem using equivalent completeness conditions and minimizing geodesics",
-      "Identify the ambient space, dimension and edge conditions in equivalent completeness conditions and minimizing geodesics",
-      "Distinguish the intrinsic notion in Hopf-Rinow theorem from a coordinate description"
+      "Enunciar a definição do teorema de Hopf-Rinow usando condições equivalentes de completude e geodésicas minimizantes",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em condições equivalentes de completude e geodésicas minimizantes",
+      "Distinguir a noção intrínseca no teorema de Hopf-Rinow de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Hopf-Rinow theorem with every hypothesis on equivalent completeness conditions and minimizing geodesics",
-      "Reconstruct the proof step for equivalent completeness conditions and minimizing geodesics in Hopf-Rinow theorem",
-      "Locate where each hypothesis on equivalent completeness conditions and minimizing geodesics is used in the proof"
+      "Enunciar o teorema de Hopf-Rinow com todas as hipóteses sobre condições equivalentes de completude e geodésicas minimizantes",
+      "Reconstruir o passo da demonstração para condições equivalentes de completude e geodésicas minimizantes no teorema de Hopf-Rinow",
+      "Localizar onde cada hipótese sobre condições equivalentes de completude e geodésicas minimizantes é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Hopf-Rinow theorem step by step",
-      "Test a limiting case or counterexample for equivalent completeness conditions and minimizing geodesics",
-      "Correct the misconception about equivalent completeness conditions and minimizing geodesics with explicit conditions"
+      "Realizar o cálculo do exemplo para o teorema de Hopf-Rinow passo a passo",
+      "Testar um caso limite ou contraexemplo para condições equivalentes de completude e geodésicas minimizantes",
+      "Corrigir o equívoco sobre condições equivalentes de completude e geodésicas minimizantes com condições explícitas"
     ]
   }
 ]

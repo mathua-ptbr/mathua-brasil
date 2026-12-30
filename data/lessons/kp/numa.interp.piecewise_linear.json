@@ -1,29 +1,29 @@
 [
   {
-    "label": "Between two nodes",
-    "section": "Between two nodes",
+    "label": "Entre dois nós",
+    "section": "Entre dois nós",
     "subgoals": [
-      "Interpolate at a point",
-      "Use the midpoint average",
-      "Write the segment equation"
+      "Interpolar em um ponto",
+      "Usar a média do ponto médio",
+      "Escrever a equação do segmento"
     ]
   },
   {
-    "label": "Slope on a segment",
-    "section": "Slope on a segment",
+    "label": "Coeficiente angular em um segmento",
+    "section": "Coeficiente angular em um segmento",
     "subgoals": [
-      "Compute a segment slope",
-      "Interpret a slope change",
-      "Explain the corner at a node"
+      "Calcular o coeficiente angular de um segmento",
+      "Interpretar uma mudança de coeficiente angular",
+      "Explicar o bico (quina) em um nó"
     ]
   },
   {
-    "label": "Finding the interval",
-    "section": "Finding the interval",
+    "label": "Encontrar o intervalo",
+    "section": "Encontrando o intervalo",
     "subgoals": [
-      "Locate the containing interval",
-      "Evaluate the correct segment",
-      "Explain locality"
+      "Localizar o intervalo que contém o ponto",
+      "Calcular o valor no segmento correto",
+      "Explicar a localidade"
     ]
   }
 ]

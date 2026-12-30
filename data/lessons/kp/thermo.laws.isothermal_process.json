@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boyle relation along an isotherm",
-    "section": "Boyle relation along an isotherm",
+    "label": "Relação de Boyle ao longo de uma isoterma",
+    "section": "Relação de Boyle ao longo de uma isoterma",
     "subgoals": [
-      "Apply P_1 V_1 = P_2 V_2 to relate initial and final pressures and volumes at fixed T",
-      "Recognize hyperbolas in the P-V plane as ideal-gas isotherms",
-      "Identify that Delta U = 0 for an ideal gas undergoing any isothermal transition"
+      "Aplicar P_1 V_1 = P_2 V_2 para relacionar as pressões e volumes inicial e final a T constante",
+      "Reconhecer hipérboles no plano P-V como isotermas de gás ideal",
+      "Identificar que Delta U = 0 para um gás ideal sofrendo qualquer transição isotérmica"
     ]
   },
   {
-    "label": "Reversible isothermal work and heat",
-    "section": "Reversible isothermal work and heat",
+    "label": "Trabalho e calor isotérmicos reversíveis",
+    "section": "Trabalho e calor isotérmicos reversíveis",
     "subgoals": [
-      "Evaluate W = n R T ln(V_2 / V_1) and equivalent pressure-ratio form n R T ln(P_1 / P_2)",
-      "Equate heat absorbed Q to reversible work W for an isothermal ideal gas",
-      "Determine the sign of W and Q for expansion versus compression"
+      "Calcular W = n R T ln(V_2 / V_1) e a forma equivalente em razão de pressões n R T ln(P_1 / P_2)",
+      "Igualar o calor absorvido Q ao trabalho reversível W para um gás ideal em processo isotérmico",
+      "Determinar o sinal de W e Q para expansão versus compressão"
     ]
   },
   {
-    "label": "Isothermal bulk modulus and compressibility",
-    "section": "Isothermal bulk modulus and compressibility",
+    "label": "Módulo de compressibilidade isotérmico e compressibilidade",
+    "section": "Módulo de compressibilidade isotrópica e compressibilidade",
     "subgoals": [
-      "Compute the isothermal bulk modulus B_T = -V (dP/dV)_T = P for an ideal gas",
-      "Compute isothermal compressibility kappa_T = 1/B_T = 1/P",
-      "Predict small pressure changes from fractional volume shifts along an isotherm"
+      "Calcular o módulo de compressibilidade isotérmico B_T = -V (dP/dV)_T = P para um gás ideal",
+      "Calcular a compressibilidade isotérmica kappa_T = 1/B_T = 1/P",
+      "Prever pequenas variações de pressão a partir de variações fracionárias de volume ao longo de uma isoterma"
     ]
   }
 ]

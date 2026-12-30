@@ -1,29 +1,29 @@
 [
   {
-    "label": "Extension of functionals",
-    "section": "Extension of functionals",
+    "label": "Extensão de funcionais",
+    "section": "Extensão de funcionais",
     "subgoals": [
-      "Start with a subspace functional",
-      "Extend by one dimension",
-      "Iterate with Zorn's lemma"
+      "Começar com um funcional em um subespaço",
+      "Estender em uma dimensão",
+      "Iterar com o lema de Zorn"
     ]
   },
   {
-    "label": "The dominated form",
-    "section": "The dominated form",
+    "label": "A forma dominada",
+    "section": "A forma dominada",
     "subgoals": [
-      "Assume a sublinear bound",
-      "Preserve the bound in the extension",
-      "Check the norm is preserved"
+      "Supor uma cota sublinear",
+      "Preservar a cota na extensão",
+      "Verificar que a norma é preservada"
     ]
   },
   {
-    "label": "Separation",
-    "section": "Separation",
+    "label": "Separação",
+    "section": "Separação",
     "subgoals": [
-      "Separate a point from a closed subspace",
-      "Build the separating functional",
-      "Compute the separation distance"
+      "Separar um ponto de um subespaço fechado",
+      "Construir o funcional separador",
+      "Calcular a distância de separação"
     ]
   }
 ]

@@ -1,52 +1,52 @@
-# Fundamental thermodynamic identity
+# Identidade termodinâmica fundamental
 
-Combining the first law and the second law into one differential equation eliminates path-dependent quantities $\delta Q$ and $\delta W$ completely, leaving a pure relation among state functions alone. The resulting fundamental thermodynamic identity $dU = T\,dS - P\,dV + \mu\,dN$ encodes the entire equilibrium thermodynamics of a simple substance in a single surface $U(S, V, N)$ whose slopes give temperature, pressure and chemical potential.
+Combinar a primeira lei e a segunda lei em uma única equação diferencial elimina completamente as quantidades dependentes do caminho $\delta Q$ e $\delta W$, deixando apenas uma relação pura entre funções de estado. A identidade termodinâmica fundamental resultante $dU = T\,dS - P\,dV + \mu\,dN$ codifica toda a termodinâmica de equilíbrio de uma substância simples em uma única superfície $U(S, V, N)$ cujas inclinações fornecem temperatura, pressão e potencial químico.
 
-## Differential energy change from T dS - P dV
+## Variação diferencial de energia a partir de T dS - P dV
 
-For a closed simple compressible system with fixed particle number, the fundamental identity reads
+Para um sistema fechado simples compressível com número de partículas fixo, a identidade fundamental se escreve
 $$dU = T\,dS - P\,dV.$$
-Although derived using reversible substitutions $\delta Q_{\text{rev}} = T\,dS$ and $\delta W_{\text{rev}} = P\,dV$, every variable in $dU = T\,dS - P\,dV$ is a state function, so the differential relation holds between *any* two neighboring equilibrium states regardless of whether the actual path between them is reversible or irreversible.
+Embora seja deduzida usando as substituições reversíveis $\delta Q_{\text{rev}} = T\,dS$ e $\delta W_{\text{rev}} = P\,dV$, toda variável em $dU = T\,dS - P\,dV$ é uma função de estado, de modo que a relação diferencial vale entre *quaisquer* dois estados de equilíbrio vizinhos, independentemente de o caminho real entre eles ser reversível ou irreversível.
 
-## Partial derivatives for temperature and pressure
+## Derivadas parciais para temperatura e pressão
 
-Viewing internal energy as a function of its natural variables $U = U(S, V)$ identifies the intensive conjugates directly as partial derivatives:
+Encarrar a energia interna como função de suas variáveis naturais $U = U(S, V)$ identifica os conjugados intensivos diretamente como derivadas parciais:
 $$T = \left(\frac{\partial U}{\partial S}\right)_V, \qquad P = -\left(\frac{\partial U}{\partial V}\right)_S.$$
-Rearranging for $dS = \frac{1}{T}dU + \frac{P}{T}dV$ gives the equivalent entropy representation:
+Reorganizando para $dS = \frac{1}{T}dU + \frac{P}{T}dV$ obtém-se a representação equivalente em entropia:
 $$\frac{1}{T} = \left(\frac{\partial S}{\partial U}\right)_V, \qquad \frac{P}{T} = \left(\frac{\partial S}{\partial V}\right)_U.$$
 
-## Combining first and second laws for open systems
+## Combinando a primeira e a segunda leis para sistemas abertos
 
-When particle number $N$ (or mole number $n$) can vary, adding chemical work yields the full fundamental relation
+Quando o número de partículas $N$ (ou o número de mols $n$) pode variar, acrescentar o trabalho químico fornece a relação fundamental completa
 $$dU = T\,dS - P\,dV + \mu\,dN, \qquad \mu = \left(\frac{\partial U}{\partial N}\right)_{S,V} = -T\left(\frac{\partial S}{\partial N}\right)_{U,V}.$$
 
-## Definition
+## Definição
 
-The **fundamental thermodynamic identity** is $dU = T\,dS - P\,dV + \mu\,dN$, where $U$ ($\text{J}$), $S$ ($\text{J/K}$), $V$ ($\text{m}^3$) and $N$ (dimensionless count or moles) are extensive state variables, while $T$ ($\text{K}$), $P$ ($\text{Pa}$) and $\mu$ ($\text{J}$ per particle or $\text{J/mol}$) are intensive conjugates. Sign convention: $dU = \delta Q - \delta W$ with $\delta W = P\,dV$.
+A **identidade termodinâmica fundamental** é $dU = T\,dS - P\,dV + \mu\,dN$, em que $U$ ($\text{J}$), $S$ ($\text{J/K}$), $V$ ($\text{m}^3$) e $N$ (contagem adimensional ou mols) são variáveis de estado extensivas, enquanto $T$ ($\text{K}$), $P$ ($\text{Pa}$) e $\mu$ ($\text{J}$ por partícula ou $\text{J/mol}$) são conjugados intensivos. Convenção de sinais: $dU = \delta Q - \delta W$ com $\delta W = P\,dV$.
 
-## Derivation
+## Dedução
 
-For an infinitesimal reversible process of a closed hydrostatic system, the first law states $dU = \delta Q_{\text{rev}} - \delta W_{\text{rev}}$. By Clausius's theorem, $\delta Q_{\text{rev}} = T\,dS$ and for quasistatic mechanical boundary work, $\delta W_{\text{rev}} = P\,dV$. Substituting both yields $dU = T\,dS - P\,dV$. Because $U$, $S$ and $V$ are state functions, the exact differential of $U(S, V)$ is $dU = (\partial U/\partial S)_V\,dS + (\partial U/\partial V)_S\,dV$. Comparing coefficients term by term establishes $T = (\partial U/\partial S)_V$ and $-P = (\partial U/\partial V)_S$. Including particle exchange adds $(\partial U/\partial N)_{S,V}\,dN \equiv \mu\,dN$.
+Para um processo reversível infinitesimal de um sistema hidrostático fechado, a primeira lei afirma $dU = \delta Q_{\text{rev}} - \delta W_{\text{rev}}$. Pelo teorema de Clausius, $\delta Q_{\text{rev}} = T\,dS$ e, para trabalho quase estático de fronteira mecânica, $\delta W_{\text{rev}} = P\,dV$. Substituindo ambos, obtém-se $dU = T\,dS - P\,dV$. Como $U$, $S$ e $V$ são funções de estado, a diferencial exata de $U(S, V)$ é $dU = (\partial U/\partial S)_V\,dS + (\partial U/\partial V)_S\,dV$. Comparando os coeficientes termo a termo, estabelece-se $T = (\partial U/\partial S)_V$ e $-P = (\partial U/\partial V)_S$. Incluir a troca de partículas acrescenta $(\partial U/\partial N)_{S,V}\,dN \equiv \mu\,dN$.
 
-## Worked example
+## Exemplo resolvido
 
-A monatomic ideal gas satisfies the entropy fundamental relation $S(U, V) = n C_V \ln(U/U_0) + n R \ln(V/V_0) + S_0$ with $C_V = \frac{3}{2}R$. Use the partial derivatives of $S(U, V)$ to recover $U(T)$ and $PV = nRT$ and evaluate $\Delta U$ for a small shift $\Delta S = 4.0\text{ J/K}$ and $\Delta V = 0.005\text{ m}^3$ around $T = 350\text{ K}$ and $P = 120\text{ kPa}$.
+Um gás ideal monoatômico satisfaz a relação fundamental da entropia $S(U, V) = n C_V \ln(U/U_0) + n R \ln(V/V_0) + S_0$ com $C_V = \frac{3}{2}R$. Use as derivadas parciais de $S(U, V)$ para recuperar $U(T)$ e $PV = nRT$ e calcule $\Delta U$ para uma pequena variação $\Delta S = 4.0\text{ J/K}$ e $\Delta V = 0.005\text{ m}^3$ em torno de $T = 350\text{ K}$ e $P = 120\text{ kPa}$.
 
-Differentiating $S(U, V)$ gives
+Derivando $S(U, V)$, obtém-se
 $$\frac{1}{T} = \left(\frac{\partial S}{\partial U}\right)_V = \frac{n C_V}{U} \implies U = n C_V T = \frac{3}{2}nRT,$$
 $$\frac{P}{T} = \left(\frac{\partial S}{\partial V}\right)_U = \frac{nR}{V} \implies PV = nRT.$$
-For the small state shift:
+Para a pequena variação de estado:
 $$\Delta U \approx T\Delta S - P\Delta V = (350\text{ K})(4.0\text{ J/K}) - (1.20 \times 10^5\text{ Pa})(0.005\text{ m}^3) = 1400\text{ J} - 600\text{ J} = 800\text{ J}.$$
-Dimensional check: $\text{K}\cdot(\text{J/K}) = \text{J}$ and $\text{Pa}\cdot\text{m}^3 = \text{J}$.
+Verificação dimensional: $\text{K}\cdot(\text{J/K}) = \text{J}$ e $\text{Pa}\cdot\text{m}^3 = \text{J}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-At constant entropy ($dS = 0$, reversible adiabatic), $dU = -P\,dV$, recovering mechanical work from internal energy. At constant volume ($dV = 0$, closed system), $dU = T\,dS$, matching isochoric heating. If additional work modes exist — such as magnetic magnetization ($B\,dM$), surface tension ($\gamma\,dA$) or electrical polarization ($\mathbf{E}\cdot d\mathbf{p}$) — corresponding conjugate pairs must be appended to $dU$.
+Com entropia constante ($dS = 0$, adiabático reversível), $dU = -P\,dV$, recuperando o trabalho mecânico a partir da energia interna. Com volume constante ($dV = 0$, sistema fechado), $dU = T\,dS$, correspondendo ao aquecimento isocórico. Se existirem modos adicionais de trabalho — como magnetização magnética ($B\,dM$), tensão superficial ($\gamma\,dA$) ou polarização elétrica ($\mathbf{E}\cdot d\mathbf{p}$) — os pares conjugados correspondentes devem ser acrescentados a $dU$.
 
-### Common mistake
+### Erro comum
 
-Assuming that $dU = T\,dS - P\,dV$ fails for irreversible processes confuses $\delta Q$ with $T\,dS$ and $\delta W$ with $P\,dV$. In an irreversible step $\delta Q < T\,dS$ and $\delta W < P\,dV$, yet the excess terms cancel identically so that $dU = \delta Q - \delta W = T\,dS - P\,dV$ remains exact between equilibrium states.
+Supor que $dU = T\,dS - P\,dV$ falha para processos irreversíveis confunde $\delta Q$ com $T\,dS$ e $\delta W$ com $P\,dV$. Em um passo irreversível $\delta Q < T\,dS$ e $\delta W < P\,dV$, mas os termos excedentes se cancelam identicamente, de modo que $dU = \delta Q - \delta W = T\,dS - P\,dV$ permanece exata entre estados de equilíbrio.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Clausius inequality and thermodynamic entropy and Heat, internal energy and the first law. It is the central bridge to Maximum entropy and minimum energy principles and Helmholtz free energy and constant-T equilibrium.
+Esta aula se apoia em Desigualdade de Clausius e entropia termodinâmica e Calor, energia interna e a primeira lei. Ela é a ponte central para os princípios de Máxima entropia e mínima energia e Energia livre de Helmholtz e equilíbrio a T constante.

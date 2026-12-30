@@ -1,21 +1,21 @@
-# Markov chain Monte Carlo
+# Monte Carlo via cadeias de Markov
 
-Markov chain Monte Carlo draws correlated samples whose long-run distribution is the target posterior. A transition kernel leaves the target invariant, and the chain mixes towards it.
+O Monte Carlo via cadeias de Markov (MCMC) gera amostras correlacionadas cuja distribuição de longo prazo é a posteriori desejada. Um núcleo de transição deixa a distribuição-alvo invariante, e a cadeia mistura-se em direção a ela.
 
-## The transition matrix
+## A matriz de transição
 
-A chain on \(n\) states has an \(n \times n\) transition matrix. Each row sums to one because every state chooses a next state.
+Uma cadeia com \(n\) estados tem uma matriz de transição \(n \times n\). Cada linha soma um, pois todo estado escolhe um próximo estado.
 
-## Stationarity
+## Estacionariedade
 
-A distribution is stationary when one transition leaves it unchanged. The target is stationary by construction, not by luck.
+Uma distribuição é estacionária quando uma transição a deixa inalterada. A distribuição-alvo é estacionária por construção, não por sorte.
 
-## Burn-in and autocorrelation
+## Burn-in e autocorrelação
 
-Early samples depend on the starting point, so they are discarded as burn-in. The autocorrelation time sets how many samples are needed for a given effective sample size.
+As primeiras amostras dependem do ponto de partida, por isso são descartadas como burn-in. O tempo de autocorrelação determina quantas amostras são necessárias para um dado tamanho efetivo de amostra.
 
-To check your understanding, count the matrix entries, test invariance and choose a burn-in.
+Para verificar sua compreensão, conte as entradas da matriz, teste a invariância e escolha um burn-in.
 
-A Markov chain explores the posterior, and diagnostics decide whether it has mixed.
+Uma cadeia de Markov explora a posteriori, e os diagnósticos decidem se ela já misturou.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

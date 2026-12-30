@@ -1,47 +1,47 @@
-# Conservation of mechanical energy and turning points
+# Conservação da energia mecânica e pontos de retorno
 
-When only conservative forces do work on a system, kinetic energy and potential energy trade back and forth without a single joule vanishing—their sum, total mechanical energy $E = K + U$, remains strictly constant along the entire trajectory. Even without integrating Newton's second law, plotting $U(x)$ against the horizontal line $E$ immediately reveals where the particle moves fastest, where it stops and reverses direction (turning points) and which regions of space are classically forbidden.
+Quando apenas forças conservativas realizam trabalho sobre um sistema, a energia cinética e a energia potencial se alternam sem que um único joule desapareça — sua soma, a energia mecânica total $E = K + U$, permanece estritamente constante ao longo de toda a trajetória. Mesmo sem integrar a segunda lei de Newton, traçar o gráfico de $U(x)$ juntamente com a reta horizontal $E$ revela imediatamente onde a partícula se move mais rápido, onde ela para e inverte o sentido (pontos de retorno) e quais regiões do espaço são classicamente proibidas.
 
-## Definition
+## Definição
 
-Total mechanical energy of a particle of mass $m > 0$ ($\text{kg}$) is $E = K + U = \frac{1}{2}m v^2 + U(\mathbf{r})$ ($\text{J}$, dimension $[M][L]^2[T]^{-2}$). When nonconservative work $W_{\text{nc}} = 0$, $E_1 = E_2$, i.e., $K_1 + U_1 = K_2 + U_2$. When friction or an applied thrust acts, $E_2 - E_1 = W_{\text{nc}}$. Because $K = E - U(x) = \frac{1}{2}m v^2 \ge 0$, motion is restricted to classically allowed intervals where $U(x) \le E$ and points where $U(x_t) = E$ ($v = 0$) are classical turning points.
+A energia mecânica total de uma partícula de massa $m > 0$ ($\text{kg}$) é $E = K + U = \frac{1}{2}m v^2 + U(\mathbf{r})$ ($\text{J}$, dimensão $[M][L]^2[T]^{-2}$). Quando o trabalho não conservativo $W_{\text{nc}} = 0$, $E_1 = E_2$, isto é, $K_1 + U_1 = K_2 + U_2$. Quando atuam atrito ou um empuxo aplicado, $E_2 - E_1 = W_{\text{nc}}$. Como $K = E - U(x) = \frac{1}{2}m v^2 \ge 0$, o movimento fica restrito a intervalos classicamente permitidos onde $U(x) \le E$, e os pontos em que $U(x_t) = E$ ($v = 0$) são pontos de retorno clássicos.
 
-## Conservation of mechanical energy in gravity and springs
+## Conservação da energia mecânica na gravidade e em molas
 
-A mass $m$ sliding on a smooth curved track from height $y_1$ at speed $v_1$ to height $y_2$ obeys $\frac{1}{2}m v_1^2 + m g y_1 = \frac{1}{2}m v_2^2 + m g y_2$, so $v_2 = \sqrt{v_1^2 + 2g(y_1 - y_2)}$ independent of track shape and mass. Coupling a block to a spring adds $\frac{1}{2}k x^2$ to $U$, letting us find maximum spring compression directly from initial kinetic and gravitational energy.
+Uma massa $m$ deslizando sobre um trilho curvo liso da altura $y_1$ com velocidade $v_1$ até a altura $y_2$ obedece a $\frac{1}{2}m v_1^2 + m g y_1 = \frac{1}{2}m v_2^2 + m g y_2$, de modo que $v_2 = \sqrt{v_1^2 + 2g(y_1 - y_2)}$, independentemente da forma do trilho e da massa. Acoplar um bloco a uma mola acrescenta $\frac{1}{2}k x^2$ a $U$, permitindo encontrar a compressão máxima da mola diretamente a partir da energia cinética e gravitacional inicial.
 
-## Potential energy diagrams and classical turning points
+## Diagramas de energia potencial e pontos de retorno clássicos
 
-On a 1D potential curve $U(x)$ with fixed total energy $E$, the particle's speed at any allowed position is
+Em uma curva de potencial unidimensional $U(x)$ com energia total fixa $E$, a velocidade da partícula em qualquer posição permitida é
 $$v(x) = \sqrt{\frac{2}{m}(E - U(x))}.$$
-Whenever the particle hits a boundary $x_t$ where $U(x_t) = E$ and $U'(x_t) \neq 0$, its velocity drops to zero while the restoring force $F = -U'(x_t)$ pushes it back into the allowed region. Regions with $U(x) > E$ are classically forbidden.
+Sempre que a partícula atinge uma fronteira $x_t$ onde $U(x_t) = E$ e $U'(x_t) \neq 0$, sua velocidade se anula enquanto a força restauradora $F = -U'(x_t)$ a empurra de volta para a região permitida. Regiões com $U(x) > E$ são classicamente proibidas.
 
-## Energy balance with nonconservative work
+## Balanço de energia com trabalho não conservativo
 
-When kinetic friction or an external engine performs work $W_{\text{nc}}$ alongside conservative forces, the extended energy balance reads
+Quando o atrito cinético ou um motor externo realiza trabalho $W_{\text{nc}}$ juntamente com forças conservativas, o balanço de energia ampliado é
 $$K_2 + U_2 = K_1 + U_1 + W_{\text{nc}}.$$
-Friction always gives $W_{\text{nc}} = -f_k d < 0$, lowering mechanical energy $E$ by converting it into thermal energy.
+O atrito sempre fornece $W_{\text{nc}} = -f_k d < 0$, reduzindo a energia mecânica $E$ ao convertê-la em energia térmica.
 
-## Derivation
+## Dedução
 
-Split net work in the work-energy theorem into conservative and nonconservative parts: $W_{\text{net}} = W_{\text{c}} + W_{\text{nc}} = \Delta K$. Substituting $W_{\text{c}} = -\Delta U$ gives
+Separe o trabalho resultante no teorema trabalho-energia em partes conservativa e não conservativa: $W_{\text{net}} = W_{\text{c}} + W_{\text{nc}} = \Delta K$. Substituindo $W_{\text{c}} = -\Delta U$, obtém-se
 $$-\Delta U + W_{\text{nc}} = \Delta K \implies \Delta(K + U) = W_{\text{nc}}.$$
-When $W_{\text{nc}} = 0$, $\Delta E = 0$, so $K + U = E$ is an exact constant of motion. Equivalently, differentiating $E = \frac{1}{2}m\dot{x}^2 + U(x)$ gives $dE/dt = \dot{x}(m\ddot{x} + U'(x)) = 0$ by Newton's second law $m\ddot{x} = -U'(x)$.
+Quando $W_{\text{nc}} = 0$, $\Delta E = 0$, logo $K + U = E$ é uma constante de movimento exata. De forma equivalente, derivar $E = \frac{1}{2}m\dot{x}^2 + U(x)$ fornece $dE/dt = \dot{x}(m\ddot{x} + U'(x)) = 0$ pela segunda lei de Newton $m\ddot{x} = -U'(x)$.
 
-## Worked example
+## Exemplo resolvido
 
-A block of mass $m = 4\text{ kg}$ slides at $v_1 = 6\text{ m/s}$ along a smooth horizontal track and hits an ideal spring of stiffness $k = 100\text{ N/m}$ fixed to a wall. Find the maximum compression $x_{\max}$ of the spring, and then find how far it compresses if a rough patch of kinetic friction $f_k = 20\text{ N}$ acts only during the compression.
+Um bloco de massa $m = 4\text{ kg}$ desliza a $v_1 = 6\text{ m/s}$ ao longo de um trilho horizontal liso e atinge uma mola ideal de constante elástica $k = 100\text{ N/m}$ fixada a uma parede. Encontre a compressão máxima $x_{\max}$ da mola e, em seguida, determine quanto ela se comprime se um trecho rugoso com atrito cinético $f_k = 20\text{ N}$ atuar apenas durante a compressão.
 
-Without friction, $W_{\text{nc}} = 0$ and total energy $E = \frac{1}{2}(4)(6)^2 = 72\text{ J}$. At the turning point ($v_2 = 0$), $\frac{1}{2}k x_{\max}^2 = 72 \implies 50 x_{\max}^2 = 72 \implies x_{\max} = \sqrt{1.44} = 1.2\text{ m}$. With friction $f_k = 20\text{ N}$ over compression $d > 0$, $\frac{1}{2}(100)d^2 = 72 - 20d \implies 50d^2 + 20d - 72 = 0 \implies 25d^2 + 10d - 36 = 0$. The positive root is $d = (-10 + \sqrt{100 + 3600})/50 = (-10 + \sqrt{3700})/50 \approx 1.02\text{ m}$. Dimensional check: $\sqrt{\text{J}/(\text{N/m})} = \text{m}$.
+Sem atrito, $W_{\text{nc}} = 0$ e a energia total é $E = \frac{1}{2}(4)(6)^2 = 72\text{ J}$. No ponto de retorno ($v_2 = 0$), $\frac{1}{2}k x_{\max}^2 = 72 \implies 50 x_{\max}^2 = 72 \implies x_{\max} = \sqrt{1.44} = 1.2\text{ m}$. Com atrito $f_k = 20\text{ N}$ ao longo da compressão $d > 0$, $\frac{1}{2}(100)d^2 = 72 - 20d \implies 50d^2 + 20d - 72 = 0 \implies 25d^2 + 10d - 36 = 0$. A raiz positiva é $d = (-10 + \sqrt{100 + 3600})/50 = (-10 + \sqrt{3700})/50 \approx 1.02\text{ m}$. Verificação dimensional: $\sqrt{\text{J}/(\text{N/m})} = \text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $k \to \infty$ (rigid wall), $x_{\max} = \sqrt{2E/k} \to 0$. When $f_k \to 0$, the quadratic reduces to $50d^2 = 72$, recovering $d = 1.2\text{ m}$. Mechanical energy conservation fails whenever time-dependent external constraints pump energy into the system (such as a moving wall) or inelastic collisions convert bulk kinetic energy into heat.
+Quando $k \to \infty$ (parede rígida), $x_{\max} = \sqrt{2E/k} \to 0$. Quando $f_k \to 0$, a equação quadrática se reduz a $50d^2 = 72$, recuperando $d = 1.2\text{ m}$. A conservação da energia mecânica falha sempre que vínculos externos dependentes do tempo injetam energia no sistema (como uma parede móvel) ou quando colisões inelásticas convertem energia cinética de translação em calor.
 
-### Common mistake
+### Erro comum
 
-Students sometimes equate gravitational potential energy change to $\frac{1}{2}k x^2$ when dropping a block onto a vertical spring, forgetting that the block continues falling an extra distance $x$ while compressing the spring! Total drop height is $h + x$, so $mg(h + x) = \frac{1}{2}k x^2$.
+Os estudantes às vezes igualam a variação da energia potencial gravitacional a $\frac{1}{2}k x^2$ ao soltar um bloco sobre uma mola vertical, esquecendo que o bloco continua caindo uma distância extra $x$ enquanto comprime a mola! A altura total de queda é $h + x$, logo $mg(h + x) = \frac{1}{2}k x^2$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Conservative forces and potential energy. It underpins Equilibria and potential-energy stability, Elastic collisions in one and two dimensions, Rigid-body rotation and rolling without slipping and Bernoulli's equation along streamlines.
+Esta aula se apoia em Forças conservativas e energia potencial. Ela fundamenta Equilíbrios e estabilidade da energia potencial, Colisões elásticas em uma e duas dimensões, Rotação de corpo rígido e rolamento sem deslizamento e Equação de Bernoulli ao longo de linhas de corrente.

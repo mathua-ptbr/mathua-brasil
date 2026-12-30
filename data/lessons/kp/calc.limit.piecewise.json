@@ -1,29 +1,29 @@
 [
   {
-    "label": "Approach from each side",
-    "section": "Approach from each side",
+    "label": "Aproximação por cada lado",
+    "section": "Aproximação por cada lado",
     "subgoals": [
-      "Evaluate the left branch below the boundary",
-      "Evaluate the right branch above the boundary",
-      "Compare the two one-sided limits"
+      "Calcular o valor da expressão à esquerda do ponto de fronteira",
+      "Calcular o valor da expressão à direita do ponto de fronteira",
+      "Comparar os dois limites laterais"
     ]
   },
   {
-    "label": "The boundary itself",
-    "section": "The boundary itself",
+    "label": "A própria fronteira",
+    "section": "A própria fronteira",
     "subgoals": [
-      "Separate the limit from the value",
-      "State the three continuity conditions",
-      "Distinguish a removable gap from a jump"
+      "Separar o limite do valor da função",
+      "Enunciar as três condições de continuidade",
+      "Distinguir uma descontinuidade removível de um salto"
     ]
   },
   {
-    "label": "Choosing a constant",
-    "section": "Choosing a constant",
+    "label": "Escolha de uma constante",
+    "section": "Escolha de uma constante",
     "subgoals": [
-      "Set the one-sided limits equal",
-      "Solve for the unknown constant",
-      "Substitute back to check the join"
+      "Igualar os limites laterais",
+      "Resolver a equação para a constante desconhecida",
+      "Substituir de volta para verificar a emenda"
     ]
   }
 ]

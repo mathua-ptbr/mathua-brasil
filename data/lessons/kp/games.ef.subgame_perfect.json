@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subgames and proper subgames",
-    "section": "Subgames and proper subgames",
+    "label": "Subjogos e subjogos próprios",
+    "section": "Subjogos e subjogos próprios",
     "subgoals": [
-      "Identify proper subgames in a game tree",
-      "Count proper subgames in a regular tree",
-      "Explain why a non-singleton information set cannot root a subgame"
+      "Identificar subjogos próprios em uma árvore de jogo",
+      "Contar subjogos próprios em uma árvore regular",
+      "Explicar por que um conjunto de informação com mais de um nó não pode ser raiz de um subjogo"
     ]
   },
   {
-    "label": "Subgame-perfect equilibrium via backward induction",
-    "section": "Subgame-perfect equilibrium via backward induction",
+    "label": "Equilíbrio perfeito em subjogos por indução retroativa",
+    "section": "Equilíbrio perfeito em subjogos via indução retroativa",
     "subgoals": [
-      "Compute subgame-perfect payoffs by evaluating every subgame",
-      "Distinguish equilibrium on the path from equilibrium in every subgame",
-      "Solve a two-branch tree with maximizing and minimizing nodes"
+      "Calcular pagamentos perfeitos em subjogos avaliando cada subjogo",
+      "Distinguir equilíbrio no caminho de equilíbrio em cada subjogo",
+      "Resolver uma árvore de dois ramos com nós de maximização e minimização"
     ]
   },
   {
-    "label": "Entry games and off-path rationality",
-    "section": "Entry games and off-path rationality",
+    "label": "Jogos de entrada e racionalidade fora do caminho",
+    "section": "Jogos de entrada e racionalidade fora do caminho",
     "subgoals": [
-      "Check credibility of an incumbent's fight threat",
-      "Compute the entrant's subgame-perfect payoff",
-      "Explain why off-path actions constrain equilibrium selection"
+      "Verificar a credibilidade da ameaça de luta do incumbente",
+      "Calcular o pagamento perfeito em subjogos do entrante",
+      "Explicar por que ações fora do caminho restringem a seleção de equilíbrio"
     ]
   }
 ]

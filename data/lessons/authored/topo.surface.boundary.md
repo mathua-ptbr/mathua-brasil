@@ -1,21 +1,21 @@
-# Surfaces with boundary
+# Superfícies com bordo
 
-A surface with boundary has a boundary consisting of circles. The Euler characteristic, the genus and the number of boundary circles satisfy one linear relation.
+Uma superfície com bordo tem um bordo formado por circunferências. A característica de Euler, o gênero e o número de circunferências de bordo satisfazem uma relação linear.
 
-## The relation
+## A relação
 
-For a connected orientable surface of genus \(g\) with \(b\) boundary circles, \(\chi = 2 - 2g - b\). The closed surface is the case \(b = 0\).
+Para uma superfície conexa orientável de gênero \(g\) com \(b\) circunferências de bordo, \(\chi = 2 - 2g - b\). A superfície fechada é o caso \(b = 0\).
 
-## Recovering the boundary
+## Recuperando o bordo
 
-Given the genus and the Euler characteristic, \(b = 2 - 2g - \chi\). A genus-one surface with \(\chi = -1\) has three boundary circles.
+Dados o gênero e a característica de Euler, \(b = 2 - 2g - \chi\). Uma superfície de gênero um com \(\chi = -1\) tem três circunferências de bordo.
 
-## Small examples
+## Exemplos pequenos
 
-The disc has genus zero, one boundary circle and \(\chi = 1\). The annulus has genus zero, two boundary circles and \(\chi = 0\). The pair of pants has three boundary circles and \(\chi = -1\).
+O disco tem gênero zero, uma circunferência de bordo e \(\chi = 1\). A coroa circular tem gênero zero, duas circunferências de bordo e \(\chi = 0\). O par de calças tem três circunferências de bordo e \(\chi = -1\).
 
-To check your understanding, subtract twice the genus, solve for the boundary count and compute the disc.
+Para verificar seu entendimento, subtraia o dobro do gênero, resolva para a contagem de bordos e calcule o disco.
 
-Boundary circles are the third coordinate of the surface classification.
+As circunferências de bordo são a terceira coordenada da classificação das superfícies.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

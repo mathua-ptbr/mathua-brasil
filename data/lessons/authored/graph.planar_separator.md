@@ -1,21 +1,21 @@
-# Planar separators
+# Separadores planares
 
-Every planar graph has a small set of vertices whose removal splits it into two parts of comparable size.
+Todo grafo planar tem um pequeno conjunto de vértices cuja remoção o divide em duas partes de tamanho comparável.
 
-## The separator theorem
+## O teorema do separador
 
-A planar graph on \(n\) vertices has a separator of at most \(2\sqrt{2n}\) vertices whose removal leaves components of at most \(2n/3\) vertices each. The bound is the Lipton-Tarjan theorem.
+Um grafo planar com \(n\) vértices tem um separador de no máximo \(2\sqrt{2n}\) vértices cuja remoção deixa componentes de no máximo \(2n/3\) vértices cada. O limite é o teorema de Lipton-Tarjan.
 
-## Consequences
+## Consequências
 
-The separator theorem gives divide-and-conquer algorithms for planar graphs with \(O(\sqrt n)\) overhead per level. It also implies that planar graphs have treewidth \(O(\sqrt n)\).
+O teorema do separador fornece algoritmos de divisão e conquista para grafos planares com custo \(O(\sqrt n)\) por nível. Também implica que grafos planares têm largura de árvore \(O(\sqrt n)\).
 
-## Grids
+## Grades
 
-The square grid has a separator of size about \(\sqrt n\), so the square-root order is tight. A long path has a separator of size one, which shows the bound is not always attained.
+A grade quadrada tem um separador de tamanho aproximadamente \(\sqrt n\), então a ordem da raiz quadrada é justa. Um caminho longo tem um separador de tamanho um, o que mostra que o limite nem sempre é atingido.
 
-To check your understanding, state the separator size, divide and recurse and separate a grid.
+Para verificar seu entendimento, indique o tamanho do separador, divida e recorra e separe uma grade.
 
-Planarity limits how much a graph can resist being cut in half.
+A planaridade limita o quanto um grafo pode resistir a ser cortado ao meio.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

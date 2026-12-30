@@ -1,21 +1,21 @@
-# Regularised least squares
+# Mínimos quadrados regularizados
 
-A regulariser adds a penalty on the coefficients to a least-squares objective. The penalty trades fit against size.
+Um regularizador adiciona uma penalidade sobre os coeficientes a um objetivo de mínimos quadrados. A penalidade troca ajuste por tamanho.
 
-## The penalty
+## A penalidade
 
-A quadratic penalty adds a positive multiple of the squared norm of the coefficients. The objective stays smooth and the solution is a linear system with a shifted diagonal.
+Uma penalidade quadrática adiciona um múltiplo positivo da norma ao quadrado dos coeficientes. O objetivo permanece suave e a solução é um sistema linear com uma diagonal deslocada.
 
-## The effect
+## O efeito
 
-The penalty shrinks the coefficients toward zero. A larger penalty gives a smaller norm and a larger residual on the training data.
+A penalidade encolhe os coeficientes em direção a zero. Uma penalidade maior dá uma norma menor e um resíduo maior nos dados de treino.
 
-## Choosing the penalty
+## Escolhendo a penalidade
 
-The penalty is chosen by cross-validation or by a validation split. Too small overfits and too large underfits.
+A penalidade é escolhida por validação cruzada ou por uma divisão de validação. Muito pequena causa sobreajuste e muito grande causa subajuste.
 
-To check your understanding, write the penalised objective, compare two penalties and try a grid.
+Para verificar seu entendimento, escreva o objetivo penalizado, compare duas penalidades e tente uma grade.
 
-A regulariser is a prior written as a penalty, and the penalty strength is the decision.
+Um regularizador é uma priori escrita como penalidade, e a força da penalidade é a decisão.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de práticas, então resolva uma instância numérica de cada uma antes de seguir adiante. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

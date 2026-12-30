@@ -1,29 +1,29 @@
 [
   {
-    "label": "Galton-Watson branching process",
-    "section": "Galton-Watson branching process",
+    "label": "Processo de ramificação de Galton-Watson",
+    "section": "Processo de ramificação de Galton-Watson",
     "subgoals": [
-      "Define offspring distribution, generation count and mean R0 in a Galton-Watson process",
-      "Show E[Z_n]=R0^n",
-      "Explain why R0>1 still allows extinction by chance"
+      "Definir a distribuição do número de descendentes, a contagem de gerações e a média R0 em um processo de Galton-Watson",
+      "Mostrar que E[Z_n]=R0^n",
+      "Explicar por que R0>1 ainda permite extinção por acaso"
     ]
   },
   {
-    "label": "Extinction probability and offspring distribution",
-    "section": "Extinction probability and offspring distribution",
+    "label": "Probabilidade de extinção e distribuição do número de descendentes",
+    "section": "Probabilidade de extinção e distribuição de descendência",
     "subgoals": [
-      "Derive the extinction fixed-point equation q=G(q)",
-      "Solve q=1/R0 for geometric offspring with mean R0>1",
-      "Distinguish the trivial root q=1 from the biological extinction probability"
+      "Deduzir a equação do ponto fixo da extinção q=G(q)",
+      "Resolver q=1/R0 para descendentes geométricos com média R0>1",
+      "Distinguir a raiz trivial q=1 da probabilidade biológica de extinção"
     ]
   },
   {
-    "label": "Geometric offspring calculations",
-    "section": "Geometric offspring calculations",
+    "label": "Cálculos com descendentes geométricos",
+    "section": "Cálculos com descendência geométrica",
     "subgoals": [
-      "Evaluate p_k for a geometric offspring distribution from R0 and k",
-      "Compute p0=1/(1+R0) and sum the geometric series",
-      "Convert between decimal R0 and a percentage representation"
+      "Calcular p_k para uma distribuição geométrica do número de descendentes a partir de R0 e k",
+      "Calcular p0=1/(1+R0) e somar a série geométrica",
+      "Converter entre R0 decimal e uma representação em porcentagem"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Matching the Taylor series",
-    "section": "Matching the Taylor series",
+    "label": "Igualando a série de Taylor",
+    "section": "Ajustando a série de Taylor",
     "subgoals": [
-      "State the matching degree",
-      "Count free coefficients",
-      "Identify numerator and denominator degrees"
+      "Enunciar o grau de correspondência",
+      "Contar os coeficientes livres",
+      "Identificar os graus do numerador e do denominador"
     ]
   },
   {
-    "label": "The 1/1 approximant of the exponential",
-    "section": "The 1/1 approximant of the exponential",
+    "label": "O aproximante 1/1 da exponencial",
+    "section": "O aproximante 1/1 da exponencial",
     "subgoals": [
-      "Write the 1/1 exponential approximant",
-      "State its matching order",
-      "Compare with a Taylor polynomial"
+      "Escrever o aproximante 1/1 da exponencial",
+      "Enunciar sua ordem de correspondência",
+      "Comparar com um polinômio de Taylor"
     ]
   },
   {
-    "label": "Evaluating the approximant",
-    "section": "Evaluating the approximant",
+    "label": "Calculando o valor do aproximante",
+    "section": "Calculando o valor do aproximante",
     "subgoals": [
-      "Evaluate a Padé approximant",
-      "Watch for a zero denominator",
-      "Interpret the useful range"
+      "Calcular o valor de um aproximante de Padé",
+      "Ficar atento a um denominador nulo",
+      "Interpretar o intervalo de validade"
     ]
   }
 ]

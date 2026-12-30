@@ -1,19 +1,19 @@
-# The assignment problem
+# O problema de designação
 
-The assignment problem chooses one column for each row of a cost matrix so that the total cost is minimised. For three rows there are only six permutations to check.
+O problema de designação escolhe uma coluna para cada linha de uma matriz de custos, de modo que o custo total seja minimizado. Para três linhas, há apenas seis permutações a verificar.
 
-## Permutations
+## Permutações
 
-An assignment is a permutation of the columns, one column per row. The cost is the sum of the chosen entries. Every permutation is a valid perfect matching.
+Uma designação é uma permutação das colunas, uma coluna por linha. O custo é a soma das entradas escolhidas. Toda permutação é um emparelhamento perfeito válido.
 
-## The optimum
+## O ótimo
 
-Compare the six permutation costs and keep the smallest. The minimum is the optimal total cost. If the optimum is unique, the column chosen for each row is also unique.
+Compare os seis custos das permutações e mantenha o menor. O mínimo é o custo total ótimo. Se o ótimo for único, a coluna escolhida para cada linha também é única.
 
-## Checking a candidate
+## Verificando um candidato
 
-A proposed assignment is optimal exactly when its cost equals the minimum. Compute its cost and compare. This is a direct check that does not require re-solving the problem.
+Uma designação proposta é ótima exatamente quando seu custo é igual ao mínimo. Calcule seu custo e compare. Esta é uma verificação direta que não exige resolver o problema novamente.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

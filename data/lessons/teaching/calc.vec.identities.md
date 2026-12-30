@@ -1,15 +1,15 @@
-# Vector Identities
+# Identidades vetoriais
 
-**Vector identities:** the algebraic relationships among gradient, divergence and curl, above all that the divergence of a curl and the curl of a gradient both vanish.
+**Identidades vetoriais:** as relações algébricas entre gradiente, divergente e rotacional, sobretudo o fato de que o divergente de um rotacional e o rotacional de um gradiente ambos se anulam.
 
-## The two vanishing composites
+## As duas composições que se anulam
 
-The divergence of the curl of any smooth field is zero, and the curl of the gradient of any smooth scalar field is zero. Both statements follow from the equality of mixed partial derivatives: the operators combine second derivatives in a way that cancels pairwise, because swapping the order of differentiation does not change the result. The two identities are the reason the gradient fields and the curl fields form separate families, the irrotational and the solenoidal fields, and every further identity is built from them.
+O divergente do rotacional de qualquer campo suave é zero, e o rotacional do gradiente de qualquer campo escalar suave é zero. Ambas as afirmações decorrem da igualdade das derivadas parciais mistas: os operadores combinam derivadas segundas de modo que se cancelam aos pares, porque trocar a ordem de derivação não altera o resultado. As duas identidades são a razão pela qual os campos gradiente e os campos rotacional formam famílias separadas, os campos irrotacionais e os campos solenoidais, e toda identidade posterior é construída a partir delas.
 
-## Reading the language
+## Lendo a linguagem
 
-Curl zero means the field has no local rotation and, on a simply connected domain, is a gradient field, so its line integrals are path-independent. Divergence zero means the field has no sources or sinks and is a curl field locally. The two operators are adjoint to the gradient under the integral formulas, which is why Green's identities, the divergence theorem and Stokes's theorem all express one in terms of the others. The vocabulary of potentials depends entirely on these two vanishing composites.
+Rotacional nulo significa que o campo não tem rotação local e, em um domínio simplesmente conexo, é um campo gradiente, de modo que suas integrais de linha independem do caminho. Divergente nulo significa que o campo não tem fontes nem sumidouros e é localmente um campo rotacional. Os dois operadores são adjuntos ao gradiente sob as fórmulas integrais, e é por isso que as identidades de Green, o teorema da divergência e o teorema de Stokes expressam um em termos dos outros. O vocabulário dos potenciais depende inteiramente dessas duas composições que se anulam.
 
-## A capstone to the domain
+## Um coroamento do domínio
 
-These identities collect the vector calculus of the domain into a small algebra: the gradient turns a scalar into a vector, the divergence and curl turn a vector into a scalar and a vector, and the compositions that make sense either vanish or produce the Laplacian. The three integral theorems are then the statements that the operators integrate by parts, moving a derivative from the field to the weight. Recognising an identity is what lets a surface integral be recognised as a volume integral and so be evaluated.
+Essas identidades reúnem o cálculo vetorial do domínio em uma pequena álgebra: o gradiente transforma um escalar em um vetor, o divergente e o rotacional transformam um vetor em um escalar e em um vetor, e as composições que fazem sentido ou se anulam ou produzem o laplaciano. Os três teoremas integrais são, então, as afirmações de que os operadores integram por partes, movendo uma derivada do campo para o peso. Reconhecer uma identidade é o que permite que uma integral de superfície seja reconhecida como uma integral de volume e, assim, seja calculada.

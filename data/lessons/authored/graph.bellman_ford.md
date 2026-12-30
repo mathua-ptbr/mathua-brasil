@@ -1,17 +1,17 @@
-# Bellman-Ford shortest paths
+# Caminhos mais curtos de Bellman-Ford
 
-Bellman-Ford relaxes every edge repeatedly and tolerates negative edge weights. A further improvement after n minus 1 passes reveals a negative cycle.
+O Bellman-Ford relaxa cada aresta repetidamente e tolera pesos de aresta negativos. Uma verificação adicional após n menos 1 passagens revela um ciclo negativo.
 
-## Relaxation
+## Relaxamento
 
-Start the source at distance 0 and every other vertex at infinity. For each edge, replace the distance to its head when the path through its tail is shorter. Repeat the full pass n minus 1 times.
+Inicie a fonte com distância 0 e todos os outros vértices com infinito. Para cada aresta, substitua a distância até sua extremidade final quando o caminho que passa por sua extremidade inicial for mais curto. Repita a passagem completa n menos 1 vezes.
 
-## Negative cycles
+## Ciclos negativos
 
-If a distance still improves on pass n, the graph has a negative cycle reachable from the source. The cycle can be traversed repeatedly to make the path arbitrarily short. Bellman-Ford reports this instead of a finite distance.
+Se uma distância ainda melhora na passagem n, o grafo tem um ciclo negativo alcançável a partir da fonte. O ciclo pode ser percorrido repetidamente para tornar o caminho arbitrariamente curto. O Bellman-Ford reporta isso em vez de uma distância finita.
 
-## Path length
+## Comprimento do caminho
 
-The predecessor pointer records the last edge used to improve a distance. Following the pointers from the target back to the source gives a shortest path. The number of pointers is the number of edges in that path.
+O ponteiro de predecessor registra a última aresta usada para melhorar uma distância. Seguir os ponteiros do destino de volta até a fonte fornece um caminho mais curto. O número de ponteiros é o número de arestas nesse caminho.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

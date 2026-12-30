@@ -1,17 +1,17 @@
-# The mean value property
+# A propriedade do valor médio
 
-A harmonic function equals its average over every circle or sphere centered at the point. This property characterizes harmonic functions among continuous functions.
+Uma função harmônica é igual à sua média sobre cada circunferência ou esfera centrada no ponto. Essa propriedade caracteriza as funções harmônicas entre as funções contínuas.
 
-## Average on a circle
+## Média em uma circunferência
 
-For a harmonic function, the average of its values on a circle is the value at the center. For a linear function, the deviations from the center cancel in pairs. The radius does not change the average.
+Para uma função harmônica, a média de seus valores em uma circunferência é o valor no centro. Para uma função linear, os desvios em relação ao centro se cancelam aos pares. O raio não altera a média.
 
-## Value at the centre
+## Valor no centro
 
-The center value is the common average. This gives a way to recover an interior value from boundary data. It also explains why harmonic functions cannot have interior peaks.
+O valor no centro é a média comum. Isso fornece uma maneira de recuperar um valor interior a partir de dados na fronteira. Também explica por que funções harmônicas não podem ter picos interiores.
 
-## Four cardinal points
+## Quatro pontos cardeais
 
-Averaging the values at four equally spaced points on a circle gives the same center value for a linear harmonic function. This is a discrete shadow of the mean value property.
+Fazer a média dos valores em quatro pontos igualmente espaçados em uma circunferência fornece o mesmo valor central para uma função harmônica linear. Esta é uma sombra discreta da propriedade do valor médio.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

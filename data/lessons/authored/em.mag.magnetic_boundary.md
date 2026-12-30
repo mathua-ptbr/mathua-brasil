@@ -1,56 +1,56 @@
-# Magnetostatic boundary conditions across media
+# Condições de contorno magnetostáticas entre meios
 
-When a magnetic field crosses the interface between two materials of different magnetic permeability—such as an iron transformer core meeting an air gap or a superconducting shield bordering vacuum—bound surface currents cause the magnetic field lines to bend sharply. Just as Gaussian pillboxes and Amperian loops fixed electrostatic jumps across dielectrics, applying $\nabla\cdot\mathbf{B} = 0$ and $\nabla\times\mathbf{H} = \mathbf{J}_f$ across an interface establishes exact jump conditions for the normal component of $\mathbf{B}$ and the tangential component of $\mathbf{H}$. These rules govern magnetic shielding, air-gap flux guiding and optical boundary matching.
+Quando um campo magnético atravessa a interface entre dois materiais de permeabilidades magnéticas diferentes — como um núcleo de transformador de ferro encontrando um entreferro de ar ou uma blindagem supercondutora fazendo fronteira com o vácuo — correntes superficiais ligadas fazem as linhas de campo magnético se curvar acentuadamente. Assim como caixas gaussianas e laços amperianos fixaram os saltos eletrostáticos através de dielétricos, aplicar $\nabla\cdot\mathbf{B} = 0$ e $\nabla\times\mathbf{H} = \mathbf{J}_f$ através de uma interface estabelece condições exatas de salto para a componente normal de $\mathbf{B}$ e a componente tangencial de $\mathbf{H}$. Essas regras governam a blindagem magnética, o direcionamento do fluxo em entreferros e o casamento de contorno óptico.
 
-## Continuity of normal magnetic field across an interface
+## Continuidade do campo magnético normal através de uma interface
 
-Because magnetic monopoles do not exist ($\oint \mathbf{B}\cdot d\mathbf{A} = 0$), the component of $\mathbf{B}$ normal to any boundary between medium 1 and medium 2 is always strictly continuous, even if a free surface current flows on the interface:
+Como monopolos magnéticos não existem ($\oint \mathbf{B}\cdot d\mathbf{A} = 0$), a componente de $\mathbf{B}$ normal a qualquer fronteira entre o meio 1 e o meio 2 é sempre estritamente contínua, mesmo que uma corrente superficial livre flua na interface:
 $$B_{2\perp} = B_{1\perp}.$$
-In linear media ($\mathbf{B} = \mu\mathbf{H}$), this forces the normal component of $\mathbf{H}$ to jump inversely with permeability:
+Em meios lineares ($\mathbf{B} = \mu\mathbf{H}$), isso força a componente normal de $\mathbf{H}$ a saltar inversamente com a permeabilidade:
 $$\mu_2 H_{2\perp} = \mu_1 H_{1\perp} \implies H_{2\perp} = \frac{\mu_{r1}}{\mu_{r2}} H_{1\perp}.$$
 
-## Tangential H jump across a surface free current
+## Salto de H tangencial através de uma corrente superficial livre
 
-Applying Ampere's law for $\mathbf{H}$ to a tiny loop straddling the interface (with unit normal $\hat{\mathbf{n}}$ pointing from medium 1 into medium 2) shows that the tangential component of $\mathbf{H}$ jumps by any free surface current density $\mathbf{K}_f$ on the boundary:
+Aplicar a lei de Ampère para $\mathbf{H}$ a um pequeno laço que atravessa a interface (com vetor unitário normal $\hat{\mathbf{n}}$ apontando do meio 1 para o meio 2) mostra que a componente tangencial de $\mathbf{H}$ salta por qualquer densidade de corrente superficial livre $\mathbf{K}_f$ na fronteira:
 $$\hat{\mathbf{n}} \times (\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f \implies H_{2\parallel} - H_{1\parallel} = K_{f,\perp}.$$
-At a current-free interface ($\mathbf{K}_f = \mathbf{0}$), $\mathbf{H}_\parallel$ is continuous ($\mathbf{H}_{2\parallel} = \mathbf{H}_{1\parallel}$), so tangential $\mathbf{B}$ jumps proportionally to relative permeability:
+Em uma interface livre de corrente ($\mathbf{K}_f = \mathbf{0}$), $\mathbf{H}_\parallel$ é contínuo ($\mathbf{H}_{2\parallel} = \mathbf{H}_{1\parallel}$), então $\mathbf{B}$ tangencial salta proporcionalmente à permeabilidade relativa:
 $$B_{2\parallel} = \frac{\mu_{r2}}{\mu_{r1}} B_{1\parallel}.$$
 
-## Refraction of magnetic field lines across permeable media
+## Refração das linhas de campo magnético através de meios permeáveis
 
-At a current-free interface ($\mathbf{K}_f = \mathbf{0}$) between linear media of permeabilities $\mu_{r1}$ and $\mu_{r2}$, let $\theta_1$ and $\theta_2$ be the angles that $\mathbf{B}_1$ and $\mathbf{B}_2$ make with the interface normal $\hat{\mathbf{n}}$. Dividing $B_{2\parallel}/B_{2\perp}$ by $B_{1\parallel}/B_{1\perp}$ yields the magnetostatic refraction law:
+Em uma interface livre de corrente ($\mathbf{K}_f = \mathbf{0}$) entre meios lineares de permeabilidades $\mu_{r1}$ e $\mu_{r2}$, sejam $\theta_1$ e $\theta_2$ os ângulos que $\mathbf{B}_1$ e $\mathbf{B}_2$ formam com a normal à interface $\hat{\mathbf{n}}$. Dividir $B_{2\parallel}/B_{2\perp}$ por $B_{1\parallel}/B_{1\perp}$ fornece a lei de refração magnetostática:
 $$\frac{\tan\theta_2}{\tan\theta_1} = \frac{\mu_{r2}}{\mu_{r1}}.$$
-Entering a high-permeability iron core ($\mu_{r2} \gg \mu_{r1}$), magnetic field lines bend sharply *away* from the normal so they run nearly parallel to the iron surface, funneling flux through the metal wall.
+Ao entrar em um núcleo de ferro de alta permeabilidade ($\mu_{r2} \gg \mu_{r1}$), as linhas de campo magnético se curvam acentuadamente *para longe* da normal, de modo que correm quase paralelas à superfície do ferro, canalizando o fluxo através da parede metálica.
 
-## Definition
+## Definição
 
-Across a smooth interface $S$ separating medium 1 ($\mu_1 = \mu_0\mu_{r1}$) and medium 2 ($\mu_2 = \mu_0\mu_{r2}$) with unit normal $\hat{\mathbf{n}}$ directed from medium 1 to medium 2, the magnetostatic boundary conditions are $B_{2\perp} - B_{1\perp} = 0$ (SI unit $\text{T}$) and $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$ (SI unit $\text{A/m}$). Here $\mathbf{K}_f$ is free surface current density (amperes per meter of perpendicular width) flowing strictly along the boundary plane.
+Através de uma interface suave $S$ que separa o meio 1 ($\mu_1 = \mu_0\mu_{r1}$) e o meio 2 ($\mu_2 = \mu_0\mu_{r2}$) com vetor unitário normal $\hat{\mathbf{n}}$ dirigido do meio 1 para o meio 2, as condições de contorno magnetostáticas são $B_{2\perp} - B_{1\perp} = 0$ (unidade SI $\text{T}$) e $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$ (unidade SI $\text{A/m}$). Aqui $\mathbf{K}_f$ é a densidade de corrente superficial livre (ampères por metro de largura perpendicular) fluindo estritamente ao longo do plano da fronteira.
 
-## Derivation
+## Dedução
 
-1. **Normal $\mathbf{B}$:** Enclose a patch $\Delta A$ of $S$ inside a wafer-thin Gaussian pillbox of height $h \to 0$. As $h \to 0$, side-wall flux vanishes and $\oint \mathbf{B}\cdot d\mathbf{A} = 0$ reduces to $(B_{2\perp} - B_{1\perp})\Delta A = 0$, proving $B_{2\perp} = B_{1\perp}$.
-2. **Tangential $\mathbf{H}$:** Place a narrow rectangular Amperian loop of width $L$ parallel to $S$ and height $h \to 0$ straddling $S$, with unit loop normal $\hat{\mathbf{t}}\times\hat{\mathbf{n}}$ where $\hat{\mathbf{t}}$ is the tangential direction along the top leg in medium 2. As $h \to 0$, vertical legs contribute nothing and the loop encloses free current $I_{f,\text{enc}} = \mathbf{K}_f \cdot (\hat{\mathbf{t}}\times\hat{\mathbf{n}}) L = (\hat{\mathbf{n}}\times\mathbf{K}_f)\cdot\hat{\mathbf{t}}\,L$. Ampere's law gives $(H_{2,t} - H_{1,t})L = (\mathbf{K}_f\times\hat{\mathbf{n}})\cdot\hat{\mathbf{t}}\,L$, which in vector form is $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$.
+1. **$\mathbf{B}$ normal:** Envolva uma porção $\Delta A$ de $S$ dentro de uma caixa gaussiana finíssima de altura $h \to 0$. Quando $h \to 0$, o fluxo pelas paredes laterais se anula e $\oint \mathbf{B}\cdot d\mathbf{A} = 0$ se reduz a $(B_{2\perp} - B_{1\perp})\Delta A = 0$, provando $B_{2\perp} = B_{1\perp}$.
+2. **$\mathbf{H}$ tangencial:** Coloque um laço amperiano retangular estreito de largura $L$ paralelo a $S$ e altura $h \to 0$ atravessando $S$, com vetor unitário normal ao laço $\hat{\mathbf{t}}\times\hat{\mathbf{n}}$, onde $\hat{\mathbf{t}}$ é a direção tangencial ao longo do trecho superior no meio 2. Quando $h \to 0$, os trechos verticais não contribuem e o laço encerra a corrente livre $I_{f,\text{enc}} = \mathbf{K}_f \cdot (\hat{\mathbf{t}}\times\hat{\mathbf{n}}) L = (\hat{\mathbf{n}}\times\mathbf{K}_f)\cdot\hat{\mathbf{t}}\,L$. A lei de Ampère fornece $(H_{2,t} - H_{1,t})L = (\mathbf{K}_f\times\hat{\mathbf{n}})\cdot\hat{\mathbf{t}}\,L$, que na forma vetorial é $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$.
 
-## Worked example
+## Exemplo resolvido
 
-A magnetic field in air ($\mu_{r1} = 1$) approaches a current-free flat interface with a soft ferrite block ($\mu_{r2} = 5$) with components $B_{1\perp} = 0.30\text{ T}$ and $B_{1\parallel} = 0.080\text{ T}$. Find $B_{2\perp}$, $B_{2\parallel}$ and the total magnitude $B_2$ inside the ferrite.
+Um campo magnético no ar ($\mu_{r1} = 1$) aproxima-se de uma interface plana livre de corrente com um bloco de ferrite mole ($\mu_{r2} = 5$) com componentes $B_{1\perp} = 0,30\text{ T}$ e $B_{1\parallel} = 0,080\text{ T}$. Encontre $B_{2\perp}$, $B_{2\parallel}$ e o módulo total $B_2$ dentro do ferrite.
 
-1. Normal component (always continuous): $B_{2\perp} = B_{1\perp} = 0.30\text{ T}$.
-2. Tangential component ($\mathbf{K}_f = \mathbf{0} \implies H_{2\parallel} = H_{1\parallel}$):
-$$B_{2\parallel} = \frac{\mu_{r2}}{\mu_{r1}} B_{1\parallel} = \frac{5}{1}(0.080\text{ T}) = 0.40\text{ T}.$$
-3. Resultant magnitude inside the ferrite:
-$$B_2 = \sqrt{B_{2\perp}^2 + B_{2\parallel}^2} = \sqrt{0.30^2 + 0.40^2} = \sqrt{0.09 + 0.16} = 0.50\text{ T}.$$
-Unit check: $\mu_{r2}/\mu_{r1}$ is dimensionless, so $B_2$ retains units of $\text{T}$. Note $\tan\theta_1 = 0.08/0.30 = 4/15$ while $\tan\theta_2 = 0.40/0.30 = 4/3 = 5\tan\theta_1$.
+1. Componente normal (sempre contínua): $B_{2\perp} = B_{1\perp} = 0,30\text{ T}$.
+2. Componente tangencial ($\mathbf{K}_f = \mathbf{0} \implies H_{2\parallel} = H_{1\parallel}$):
+$$B_{2\parallel} = \frac{\mu_{r2}}{\mu_{r1}} B_{1\parallel} = \frac{5}{1}(0,080\text{ T}) = 0,40\text{ T}.$$
+3. Módulo resultante dentro do ferrite:
+$$B_2 = \sqrt{B_{2\perp}^2 + B_{2\parallel}^2} = \sqrt{0,30^2 + 0,40^2} = \sqrt{0,09 + 0,16} = 0,50\text{ T}.$$
+Verificação de unidades: $\mu_{r2}/\mu_{r1}$ é adimensional, então $B_2$ mantém unidades de $\text{T}$. Observe que $\tan\theta_1 = 0,08/0,30 = 4/15$ enquanto $\tan\theta_2 = 0,40/0,30 = 4/3 = 5\tan\theta_1$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **High-permeability shield limit ($\mu_{r2}/\mu_{r1} \to \infty$):** Exiting iron into air forces $\tan\theta_{\text{air}} = (\mu_{r1}/\mu_{r2})\tan\theta_{\text{iron}} \to 0$, so magnetic field lines emerge virtually perpendicular to a high-$\mu$ iron face, while inside a hollow mu-metal shell field lines stay guided within the wall rather than entering the cavity.
-- **Full electrodynamics:** Both $B_{2\perp} = B_{1\perp}$ and $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$ remain exact even for time-varying waves because the vanishing area of the Amperian loop encloses zero displacement-current flux.
+- **Limite de blindagem de alta permeabilidade ($\mu_{r2}/\mu_{r1} \to \infty$):** Sair do ferro para o ar força $\tan\theta_{\text{ar}} = (\mu_{r1}/\mu_{r2})\tan\theta_{\text{ferro}} \to 0$, então as linhas de campo magnético emergem virtualmente perpendiculares a uma face de ferro de alto $\mu$, enquanto dentro de uma casca oca de metal-mu as linhas de campo permanecem guiadas dentro da parede em vez de entrar na cavidade.
+- **Eletrodinâmica completa:** Tanto $B_{2\perp} = B_{1\perp}$ quanto $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$ permanecem exatos mesmo para ondas variáveis no tempo, porque a área que se anula do laço amperiano encerra fluxo de corrente de deslocamento nulo.
 
-### Common mistake
+### Erro comum
 
-Swapping the roles of $\mathbf{B}$ and $\mathbf{H}$ at the boundary—setting $H_\perp$ continuous instead of $B_\perp$, or setting $B_\parallel$ continuous instead of $H_\parallel$—and forgetting that a sheet of free current $\mathbf{K}_f$ produces a jump perpendicular to $\mathbf{K}_f$ in the boundary plane, not parallel to it.
+Trocar os papéis de $\mathbf{B}$ e $\mathbf{H}$ na fronteira — estabelecendo $H_\perp$ contínuo em vez de $B_\perp$, ou estabelecendo $B_\parallel$ contínuo em vez de $H_\parallel$ — e esquecer que uma lâmina de corrente livre $\mathbf{K}_f$ produz um salto perpendicular a $\mathbf{K}_f$ no plano da fronteira, e não paralelo a ela.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Auxiliary magnetic field H and linear media. It provides the foundation for Reflection, refraction and Fresnel equations.
+Esta aula se baseia em Campo magnético auxiliar H e meios lineares. Ela fornece a base para Reflexão, refração e equações de Fresnel.

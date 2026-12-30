@@ -1,29 +1,29 @@
 [
   {
-    "label": "The lower bound",
-    "section": "The lower bound",
+    "label": "A cota inferior",
+    "section": "A cota inferior",
     "subgoals": [
-      "Write the governing relation for fatou's lemma",
-      "Substitute the given values in the the lower bound step",
-      "Simplify and state the the lower bound result"
+      "Escrever a relação que rege o lema de Fatou",
+      "Substituir os valores dados na etapa da cota inferior",
+      "Simplificar e enunciar o resultado da cota inferior"
     ]
   },
   {
-    "label": "A strict example",
-    "section": "A strict example",
+    "label": "Um exemplo com desigualdade estrita",
+    "section": "Um exemplo com desigualdade estrita",
     "subgoals": [
-      "Write the governing relation for fatou's lemma",
-      "Substitute the given values in the a strict example step",
-      "Simplify and state the a strict example result"
+      "Escrever a relação que rege o lema de Fatou",
+      "Substituir os valores dados na etapa do exemplo com desigualdade estrita",
+      "Simplificar e enunciar o resultado do exemplo com desigualdade estrita"
     ]
   },
   {
-    "label": "Nonnegative sequences",
-    "section": "Nonnegative sequences",
+    "label": "Sequências não negativas",
+    "section": "Sequências não negativas",
     "subgoals": [
-      "Write the governing relation for fatou's lemma",
-      "Substitute the given values in the nonnegative sequences step",
-      "Simplify and state the nonnegative sequences result"
+      "Escrever a relação que rege o lema de Fatou",
+      "Substituir os valores dados na etapa das sequências não negativas",
+      "Simplificar e enunciar o resultado das sequências não negativas"
     ]
   }
 ]

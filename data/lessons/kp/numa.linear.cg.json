@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic Forms",
-    "section": "Quadratic Forms",
+    "label": "Formas quadráticas",
+    "section": "Formas Quadráticas",
     "subgoals": [
-      "Explain the idea behind quadratic forms.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das formas quadráticas.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Conjugate Directions",
-    "section": "Conjugate Directions",
+    "label": "Direções conjugadas",
+    "section": "Direções Conjugadas",
     "subgoals": [
-      "Explain the idea behind conjugate directions.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das direções conjugadas.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "The Algorithm",
-    "section": "The Algorithm",
+    "label": "O algoritmo",
+    "section": "O Algoritmo",
     "subgoals": [
-      "Explain the idea behind the algorithm.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás do algoritmo.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

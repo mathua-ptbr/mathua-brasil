@@ -1,29 +1,29 @@
 [
   {
-    "label": "The connection one-form",
-    "section": "The connection one-form",
+    "label": "A um-forma de conexão",
+    "section": "A um-forma de conexão",
     "subgoals": [
-      "Choose an orthonormal frame",
-      "Use metric compatibility",
-      "Record the turning of the frame"
+      "Escolher um referencial ortonormal",
+      "Usar a compatibilidade com a métrica",
+      "Registrar a rotação do referencial"
     ]
   },
   {
-    "label": "The curvature two-form",
-    "section": "The curvature two-form",
+    "label": "A dois-forma de curvatura",
+    "section": "A dois-forma de curvatura",
     "subgoals": [
-      "Differentiate the connection",
-      "Add the wedge term",
-      "Check the flat plane"
+      "Derivar a conexão",
+      "Adicionar o termo do produto wedge",
+      "Verificar o plano plano"
     ]
   },
   {
-    "label": "Cartan's structure equations",
-    "section": "Cartan's structure equations",
+    "label": "As equações de estrutura de Cartan",
+    "section": "As equações de estrutura de Cartan",
     "subgoals": [
-      "Write the torsion equation",
-      "Write the curvature equation",
-      "Evaluate the sphere"
+      "Escrever a equação da torção",
+      "Escrever a equação da curvatura",
+      "Calcular o valor na esfera"
     ]
   }
 ]

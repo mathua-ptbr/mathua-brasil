@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Interpolate the past values",
-      "Differentiate at the new time",
-      "Write the implicit equation"
+      "Interpolar os valores passados",
+      "Derivar no novo instante",
+      "Escrever a equação implícita"
     ]
   },
   {
-    "label": "First and second order",
-    "section": "First and second order",
+    "label": "Primeira e segunda ordem",
+    "section": "Primeira e segunda ordem",
     "subgoals": [
-      "Identify BDF1",
-      "Write the BDF2 coefficients",
-      "Check A-stability"
+      "Identificar o BDF1",
+      "Escrever os coeficientes do BDF2",
+      "Verificar a estabilidade A"
     ]
   },
   {
-    "label": "Stability limits",
-    "section": "Stability limits",
+    "label": "Limites de estabilidade",
+    "section": "Limites de estabilidade",
     "subgoals": [
-      "State the order bound",
-      "Explain zero-stability",
-      "Choose a practical order"
+      "Enunciar o limite de ordem",
+      "Explicar a estabilidade zero",
+      "Escolher uma ordem prática"
     ]
   }
 ]

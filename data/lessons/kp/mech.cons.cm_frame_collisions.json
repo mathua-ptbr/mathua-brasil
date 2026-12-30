@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transforming velocities between lab and CM frames",
-    "section": "Transforming velocities between lab and CM frames",
+    "label": "Transformação de velocidades entre os referenciais do laboratório e do centro de massa",
+    "section": "Transformação de velocidades entre os referenciais do laboratório e do CM",
     "subgoals": [
-      "Calculate center-of-mass velocity V_cm and transform lab velocities into CM velocities",
-      "Verify zero total momentum m_1 v_1' + m_2 v_2' = 0 inside the CM frame",
-      "Transform post-collision CM velocities back to the laboratory frame by adding V_cm"
+      "Calcular a velocidade do centro de massa V_cm e transformar as velocidades do laboratório em velocidades no referencial do centro de massa",
+      "Verificar o momento total nulo m_1 v_1' + m_2 v_2' = 0 dentro do referencial do centro de massa",
+      "Transformar as velocidades pós-colisão do referencial do centro de massa de volta para o referencial do laboratório somando V_cm"
     ]
   },
   {
-    "label": "Velocity reflection and scaling in the CM frame",
-    "section": "Velocity reflection and scaling in the CM frame",
+    "label": "Reflexão e escala de velocidades no referencial do centro de massa",
+    "section": "Reflexão e escala de velocidades no referencial do CM",
     "subgoals": [
-      "Apply v_{1f}' = -v_{1i}' and v_{2f}' = -v_{2i}' to solve 1D elastic collisions via 2 V_cm - v_i",
-      "Apply v_{1f}' = -e v_{1i}' to solve partially inelastic impacts in the CM frame",
-      "Verify that perfectly inelastic sticking corresponds to zero final velocity in the CM frame"
+      "Aplicar v_{1f}' = -v_{1i}' e v_{2f}' = -v_{2i}' para resolver colisões elásticas unidimensionais por meio de 2 V_cm - v_i",
+      "Aplicar v_{1f}' = -e v_{1i}' para resolver impactos parcialmente inelásticos no referencial do centro de massa",
+      "Verificar que a aderência perfeitamente inelástica corresponde a velocidade final nula no referencial do centro de massa"
     ]
   },
   {
-    "label": "Available kinetic energy and 2D CM scattering angles",
-    "section": "Available kinetic energy and 2D CM scattering angles",
+    "label": "Energia cinética disponível e ângulos de espalhamento bidimensionais no referencial do centro de massa",
+    "section": "Energia cinética disponível e ângulos de espalhamento 2D no CM",
     "subgoals": [
-      "Compute available CM kinetic energy K' = 1/2 mu v_rel^2 versus locked bulk energy K_cm",
-      "Determine maximum dissipable kinetic energy in an isolated two-body collision",
-      "Calculate lab outgoing speed from a given CM scattering angle theta* in 2D elastic scattering"
+      "Calcular a energia cinética disponível no referencial do centro de massa K' = 1/2 mu v_rel^2 em comparação com a energia do movimento de conjunto K_cm",
+      "Determinar a energia cinética máxima dissipável em uma colisão isolada entre dois corpos",
+      "Calcular a velocidade de saída no referencial do laboratório a partir de um dado ângulo de espalhamento theta* no referencial do centro de massa em espalhamento elástico bidimensional"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Removable discontinuity",
-    "section": "Removable discontinuity",
+    "label": "Descontinuidade removível",
+    "section": "Descontinuidade removível",
     "subgoals": [
-      "State the relation used in removable discontinuity",
-      "Identify the quantities in the removable discontinuity step",
-      "Carry out the removable discontinuity computation"
+      "Enunciar a relação usada na descontinuidade removível",
+      "Identificar as quantidades na etapa de descontinuidade removível",
+      "Executar o cálculo da descontinuidade removível"
     ]
   },
   {
-    "label": "The extension",
-    "section": "The extension",
+    "label": "A extensão",
+    "section": "A extensão",
     "subgoals": [
-      "State the relation used in the extension",
-      "Identify the quantities in the the extension step",
-      "Carry out the the extension computation"
+      "Enunciar a relação usada na extensão",
+      "Identificar as quantidades na etapa da extensão",
+      "Executar o cálculo da extensão"
     ]
   },
   {
-    "label": "Classification",
-    "section": "Classification",
+    "label": "Classificação",
+    "section": "Classificação",
     "subgoals": [
-      "State the relation used in classification",
-      "Identify the quantities in the classification step",
-      "Carry out the classification computation"
+      "Enunciar a relação usada na classificação",
+      "Identificar as quantidades na etapa de classificação",
+      "Executar o cálculo da classificação"
     ]
   }
 ]

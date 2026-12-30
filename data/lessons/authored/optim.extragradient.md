@@ -1,19 +1,19 @@
-# The extragradient method
+# O método do extragradiente
 
-A plain gradient step on a saddle problem can diverge because the two blocks push the iterate around the equilibrium. The extragradient method takes a trial step first, evaluates the gradient there, and steps from the original point with the trial gradient.
+Um passo de gradiente simples em um problema de sela pode divergir porque os dois blocos empurram o iterado ao redor do equilíbrio. O método do extragradiente dá primeiro um passo de teste, calcula o gradiente nesse ponto e dá o passo a partir do ponto original com o gradiente do teste.
 
-## The two evaluations
+## As duas avaliações
 
-The method computes a gradient at the current iterate and moves to a trial point. It then recomputes the gradient at the trial point and applies that direction to the original iterate. The trial point is never kept.
+O método calcula um gradiente no iterado atual e se move para um ponto de teste. Em seguida, recalcula o gradiente no ponto de teste e aplica essa direção ao iterado original. O ponto de teste nunca é mantido.
 
-## The stability argument
+## O argumento de estabilidade
 
-For a monotone operator the extra evaluation removes the rotational overshoot that makes a single step diverge. Convergence holds for any step below the reciprocal of the Lipschitz constant, without a smaller step for the saddle case.
+Para um operador monótono, a avaliação extra remove o excesso rotacional que faz um único passo divergir. A convergência vale para qualquer passo abaixo do inverso da constante de Lipschitz, sem a necessidade de um passo menor para o caso de sela.
 
-## The cost
+## O custo
 
-Every iteration pays two gradient evaluations and one extra point in memory. In a distributed or expensive setting that doubling matters, and optimistic variants recover much of the stability with one evaluation.
+Cada iteração paga duas avaliações de gradiente e um ponto extra na memória. Em um contexto distribuído ou caro, essa duplicação importa, e variantes otimistas recuperam boa parte da estabilidade com uma única avaliação.
 
-To check your understanding, compute the current gradient, assume a monotone operator and pay two evaluations.
+Para verificar seu entendimento, calcule o gradiente atual, suponha um operador monótono e pague duas avaliações.
 
-Extragradient buys stability for one extra gradient per step, and it is the reference method against which cheaper saddle solvers are measured.
+O extragradiente compra estabilidade ao custo de um gradiente extra por passo, e é o método de referência com o qual solucionadores de sela mais baratos são comparados.

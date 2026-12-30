@@ -1,29 +1,29 @@
 [
   {
-    "label": "Second derivatives",
-    "section": "Higher-order derivatives",
+    "label": "Derivadas segundas",
+    "section": "Derivadas de ordem superior",
     "subgoals": [
-      "Differentiate f'(x) once more",
-      "Compute f'' for polynomials",
-      "Check x^4 gives 12x^2"
+      "Derivar f'(x) mais uma vez",
+      "Calcular f'' para polinômios",
+      "Verificar que x^4 dá 12x^2"
     ]
   },
   {
-    "label": "Third and higher orders",
-    "section": "Higher-order derivatives",
+    "label": "Terceira ordem e ordens superiores",
+    "section": "Derivadas de ordem superior",
     "subgoals": [
-      "Iterate differentiation stepwise",
-      "Track each intermediate derivative",
-      "Check x^5 third derivative is 60x^2"
+      "Iterar a derivação passo a passo",
+      "Acompanhar cada derivada intermediária",
+      "Verificar que a terceira derivada de x^5 é 60x^2"
     ]
   },
   {
-    "label": "Higher-order worked examples",
-    "section": "Example 2",
+    "label": "Exemplos resolvidos de ordens superiores",
+    "section": "Exemplo 2",
     "subgoals": [
-      "Differentiate the worked sin/ln pair twice",
-      "Track sign flips at each step",
-      "Confirm second derivatives match"
+      "Derivar duas vezes o par resolvido sin/ln",
+      "Acompanhar as trocas de sinal em cada passo",
+      "Confirmar que as derivadas segundas coincidem"
     ]
   }
 ]

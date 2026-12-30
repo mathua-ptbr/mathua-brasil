@@ -1,29 +1,29 @@
 [
   {
-    "label": "Revolving a region about an external axis",
-    "section": "Revolving a region about an external axis",
+    "label": "Girar uma região em torno de um eixo externo",
+    "section": "Girar uma região em torno de um eixo externo",
     "subgoals": [
-      "Find the centroid distance d",
-      "Multiply 2 pi d A",
-      "Use the curve form for surface area"
+      "Encontrar a distância d do centroide",
+      "Multiplicar 2 pi d A",
+      "Usar a forma da curva para a área de superfície"
     ]
   },
   {
-    "label": "Worked: a rectangle and a triangle",
-    "section": "Worked: a rectangle and a triangle",
+    "label": "Resolvido: um retângulo e um triângulo",
+    "section": "Resolvido: um retângulo e um triângulo",
     "subgoals": [
-      "Multiply 2 pi 5 6 for 60 pi",
-      "Multiply 2 pi 3 4 for 24 pi",
-      "Multiply 2 pi 1 10 for 20 pi"
+      "Multiplicar 2 pi 5 6 para obter 60 pi",
+      "Multiplicar 2 pi 3 4 para obter 24 pi",
+      "Multiplicar 2 pi 1 10 para obter 20 pi"
     ]
   },
   {
-    "label": "The conditions that make it valid",
-    "section": "The conditions that make it valid",
+    "label": "As condições que o tornam válido",
+    "section": "As condições que o tornam válido",
     "subgoals": [
-      "Keep the axis external",
-      "Keep the axis in the plane",
-      "Avoid self-intersection"
+      "Manter o eixo externo",
+      "Manter o eixo no plano",
+      "Evitar autointerseção"
     ]
   }
 ]

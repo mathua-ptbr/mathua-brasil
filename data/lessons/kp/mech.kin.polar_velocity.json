@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rotating polar basis vectors",
-    "section": "Rotating polar basis vectors",
+    "label": "Vetores da base polar em rotação",
+    "section": "Vetores de base polar em rotação",
     "subgoals": [
-      "Compute the time derivatives of polar unit vectors in terms of angular velocity",
-      "Evaluate radial and transverse unit vectors at a given azimuth angle",
-      "Project a planar velocity vector onto the local radial and transverse basis"
+      "Calcular as derivadas temporais dos vetores unitários polares em termos da velocidade angular",
+      "Calcular os vetores unitários radial e transversal em um dado ângulo azimutal",
+      "Projetar um vetor velocidade plano sobre a base local radial e transversal"
     ]
   },
   {
-    "label": "Radial, transverse and axial velocity components",
-    "section": "Radial, transverse and axial velocity components",
+    "label": "Componentes da velocidade radial, transversal e axial",
+    "section": "Componentes radial, transversal e axial da velocidade",
     "subgoals": [
-      "Compute transverse velocity r theta-dot from radial distance and angular speed",
-      "Evaluate cylindrical velocity components from time-dependent functions r(t), theta(t) and z(t)",
-      "Identify pure radial, pure circular and helical velocity regimes from component values"
+      "Calcular a velocidade transversal r theta-ponto a partir da distância radial e da velocidade angular",
+      "Calcular as componentes cilíndricas da velocidade a partir das funções dependentes do tempo r(t), theta(t) e z(t)",
+      "Identificar regimes de velocidade puramente radial, puramente circular e helicoidal a partir dos valores das componentes"
     ]
   },
   {
-    "label": "Speed and Cartesian component conversion",
-    "section": "Speed and Cartesian component conversion",
+    "label": "Módulo da velocidade e conversão de componentes cartesianas",
+    "section": "Módulo da velocidade e conversão para componentes cartesianas",
     "subgoals": [
-      "Calculate total speed using the orthogonal sum of squared polar or cylindrical velocity components",
-      "Convert polar velocity components into Cartesian components v_x and v_y",
-      "Verify dimensional consistency of all terms in the cylindrical velocity vector"
+      "Calcular o módulo da velocidade total usando a soma ortogonal dos quadrados das componentes polares ou cilíndricas da velocidade",
+      "Converter as componentes polares da velocidade nas componentes cartesianas v_x e v_y",
+      "Verificar a consistência dimensional de todos os termos do vetor velocidade cilíndrico"
     ]
   }
 ]

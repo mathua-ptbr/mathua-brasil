@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compact operators and precompact images",
-    "section": "Compact operators and precompact images",
+    "label": "Operadores compactos e imagens pré-compactas",
+    "section": "Operadores compactos e imagens pré-compactas",
     "subgoals": [
-      "State compactness using relatively compact images of bounded sets",
-      "Test compactness of a diagonal operator on l2",
-      "Show sums and bounded compositions of compact operators stay compact"
+      "Enunciar a compacidade usando imagens relativamente compactas de conjuntos limitados",
+      "Testar a compacidade de um operador diagonal em l2",
+      "Mostrar que somas e composições limitadas de operadores compactos permanecem compactas"
     ]
   },
   {
-    "label": "Singular values and best rank-k approximations",
-    "section": "Singular values and best rank-k approximations",
+    "label": "Valores singulares e melhores aproximações de posto k",
+    "section": "Valores singulares e melhores aproximações de posto k",
     "subgoals": [
-      "Compute the best rank-k approximation error from singular values",
-      "Prove the lower bound from a kernel vector in a k+1 dimensional span",
-      "Evaluate a singular value a/n^2 at an explicit index"
+      "Calcular o erro da melhor aproximação de posto k a partir dos valores singulares",
+      "Provar a cota inferior a partir de um vetor do núcleo em um subespaço de dimensão k+1",
+      "Calcular um valor singular a/n^2 em um índice explícito"
     ]
   },
   {
-    "label": "Spectral decay of compact diagonal operators",
-    "section": "Spectral decay of compact diagonal operators",
+    "label": "Decaimento espectral de operadores diagonais compactos",
+    "section": "Decaimento espectral de operadores diagonais compactos",
     "subgoals": [
-      "Explain why singular values of a compact operator tend to zero",
-      "Count singular values strictly above a threshold",
-      "Check norm convergence of finite-rank truncations"
+      "Explicar por que os valores singulares de um operador compacto tendem a zero",
+      "Contar os valores singulares estritamente acima de um limiar",
+      "Verificar a convergência em norma das truncagens de posto finito"
     ]
   }
 ]

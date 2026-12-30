@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and parity hypotheses",
-    "section": "Put-call parity and no-arbitrage bounds: definition and assumptions",
+    "label": "Definições e hipóteses de paridade",
+    "section": "Paridade put-call e limites de não arbitragem: definição e hipóteses",
     "subgoals": [
-      "Write put-call parity with annual and continuous discount factors for European options",
-      "State the same-strike, same-expiry, European-exercise and no-dividend hypotheses",
-      "Write the call and put no-arbitrage lower bounds using the discounted strike"
+      "Escrever a paridade put-call com fatores de desconto anual e contínuo para opções europeias",
+      "Enunciar as hipóteses de mesmo preço de exercício, mesmo vencimento, exercício europeu e ausência de dividendos",
+      "Escrever os limites inferiores de não arbitragem da opção de compra e da opção de venda usando o preço de exercício descontado"
     ]
   },
   {
-    "label": "Replication proof and bounds",
-    "section": "Put-call parity and no-arbitrage bounds: derivation and core formulas",
+    "label": "Prova por replicação e limites",
+    "section": "Paridade put-call e limites de não arbitragem: dedução e fórmulas centrais",
     "subgoals": [
-      "Compare the terminal payoffs of a call-plus-bond portfolio and a put-plus-stock portfolio",
-      "Apply the law of one price to derive the parity equality from identical terminal payoffs",
-      "Derive the call lower bound by comparing the call with a financed stock position"
+      "Comparar os pagamentos no vencimento de uma carteira de opção de compra mais título e de uma carteira de opção de venda mais ação",
+      "Aplicar a lei do preço único para deduzir a igualdade de paridade a partir de pagamentos no vencimento idênticos",
+      "Deduzir o limite inferior da opção de compra comparando-a com uma posição financiada em ação"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Put-call parity and no-arbitrage bounds: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Paridade put-call e limites de não arbitragem: exemplo resolvido e casos limites",
     "subgoals": [
-      "Solve parity for the put price given a call price, stock price, strike and rate",
-      "Check the call lower bound against the observed call price",
-      "Explain why a dividend requires an additional present-value term in parity"
+      "Resolver a paridade para o preço da opção de venda dados o preço da opção de compra, o preço da ação, o preço de exercício e a taxa",
+      "Verificar o limite inferior da opção de compra em relação ao preço observado da opção de compra",
+      "Explicar por que um dividendo exige um termo adicional de valor presente na paridade"
     ]
   }
 ]

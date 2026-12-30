@@ -1,29 +1,29 @@
 [
   {
-    "label": "The generalised coefficients",
-    "section": "The generalised coefficients",
+    "label": "Os coeficientes generalizados",
+    "section": "Os coeficientes generalizados",
     "subgoals": [
-      "Form the falling product of the exponent",
-      "Divide by k factorial",
-      "Terminate for a nonnegative integer exponent"
+      "Formar o produto descendente do expoente",
+      "Dividir por k fatorial",
+      "Encerrar para um expoente inteiro não negativo"
     ]
   },
   {
-    "label": "Convergence and the radius",
-    "section": "Convergence and the radius",
+    "label": "Convergência e o raio",
+    "section": "Convergência e o raio",
     "subgoals": [
-      "Apply the ratio test to the coefficients",
-      "Find radius one",
-      "Settle the endpoints by the exponent"
+      "Aplicar o teste da razão aos coeficientes",
+      "Encontrar raio um",
+      "Decidir os extremos pelo expoente"
     ]
   },
   {
-    "label": "Where it is used",
-    "section": "Where it is used",
+    "label": "Onde é usado",
+    "section": "Onde é usada",
     "subgoals": [
-      "Expand fractional powers",
-      "Quote the first few terms",
-      "Bound the remainder by the next term"
+      "Expandir potências fracionárias",
+      "Citar os primeiros termos",
+      "Limitar o resto pelo termo seguinte"
     ]
   }
 ]

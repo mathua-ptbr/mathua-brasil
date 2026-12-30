@@ -1,29 +1,29 @@
 [
   {
-    "label": "Arithmetized proof and the Gödel sentence",
-    "section": "Arithmetized proof and the Gödel sentence",
+    "label": "Prova aritmetizada e a sentença de Gödel",
+    "section": "Prova aritmetizada e a sentença de Gödel",
     "subgoals": [
-      "Construct the Godel sentence G satisfying T proves G iff not Prov_T(code G)",
-      "Prove that a consistent recursively axiomatized extension of Q cannot prove G",
-      "Check the formalized soundness step showing G is true in the standard model when T is sound"
+      "Construir a sentença de Gödel G que satisfaz: T prova G se, e somente se, não Prov_T(código de G)",
+      "Provar que uma extensão consistente e recursivamente axiomatizada de Q não pode provar G",
+      "Verificar o passo de solidez formalizado mostrando que G é verdadeira no modelo padrão quando T é sólida"
     ]
   },
   {
-    "label": "Rosser's strengthening and the boundary of hypotheses",
-    "section": "Rosser's strengthening and the boundary of hypotheses",
+    "label": "O fortalecimento de Rosser e a fronteira das hipóteses",
+    "section": "O fortalecimento de Rosser e a fronteira das hipóteses",
     "subgoals": [
-      "Write the Rosser sentence comparing least proof codes of itself and its negation",
-      "Prove Rosser undecidability using only consistency and the minimal proof code argument",
-      "Test each hypothesis by giving a complete consistent theory or a weak decidable theory where the conclusion fails"
+      "Escrever a sentença de Rosser comparando os menores códigos de prova dela mesma e de sua negação",
+      "Provar a indecidibilidade de Rosser usando apenas a consistência e o argumento do menor código de prova",
+      "Testar cada hipótese apresentando uma teoria completa e consistente ou uma teoria fraca decidível em que a conclusão falha"
     ]
   },
   {
-    "label": "Soundness, consistency and independent sentences",
-    "section": "Soundness, consistency and independent sentences",
+    "label": "Solidez, consistência e sentenças independentes",
+    "section": "Correção, consistência e sentenças independentes",
     "subgoals": [
-      "Distinguish consistency, omega-consistency and soundness and state which one each proof branch uses",
-      "Construct a new independent sentence after adjoining the old Godel sentence to T",
-      "Explain why the full theory of true arithmetic escapes the theorem by lacking recursive axiomatizability"
+      "Distinguir consistência, ômega-consistência e solidez e indicar qual delas cada ramo da prova utiliza",
+      "Construir uma nova sentença independente após acrescentar a antiga sentença de Gödel a T",
+      "Explicar por que a teoria completa da aritmética verdadeira escapa do teorema por não ser recursivamente axiomatizável"
     ]
   }
 ]

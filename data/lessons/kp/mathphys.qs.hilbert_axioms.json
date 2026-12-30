@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pure rays, density operators and convex state space",
-    "section": "Pure rays, density operators and convex state space",
+    "label": "Raios puros, operadores densidade e espaço de estados convexo",
+    "section": "Raios puros, operadores densidade e espaço de estados convexo",
     "subgoals": [
-      "Compute the purity Tr(rho^2) and von Neumann eigenvalues of a finite-dimensional density matrix",
-      "Verify positivity, Hermiticity and unit trace for candidate mixed-state operators",
-      "Distinguish pure rank-one projections from convex mixtures on the Bloch ball"
+      "Calcular a pureza Tr(rho^2) e os autovalores de von Neumann de uma matriz densidade de dimensão finita",
+      "Verificar positividade, hermiticidade e traço unitário para candidatos a operadores de estado misto",
+      "Distinguir projeções puras de posto um de misturas convexas na esfera de Bloch"
     ]
   },
   {
-    "label": "Self-adjoint observables and spectral measures",
-    "section": "Self-adjoint observables and spectral measures",
+    "label": "Observáveis autoadjuntos e medidas espectrais",
+    "section": "Observáveis autoadjuntos e medidas espectrais",
     "subgoals": [
-      "Evaluate spectral projections and Born probabilities Tr(rho E_A(Delta)) for discrete observables",
-      "Contrast bounded self-adjoint operators with unbounded operators requiring explicit dense domains",
-      "Identify why symmetric non-self-adjoint operators lack real projection-valued measures"
+      "Calcular projeções espectrais e probabilidades de Born Tr(rho E_A(Delta)) para observáveis discretos",
+      "Contrastar operadores autoadjuntos limitados com operadores ilimitados que exigem domínios densos explícitos",
+      "Identificar por que operadores simétricos não autoadjuntos não possuem medidas de projeção com valores reais"
     ]
   },
   {
-    "label": "Born rule, expectation values and uncertainty bounds",
-    "section": "Born rule, expectation values and uncertainty bounds",
+    "label": "Regra de Born, valores esperados e limites de incerteza",
+    "section": "Regra de Born, valores esperados e cotas de incerteza",
     "subgoals": [
-      "Compute expectation values <A> and variances (Delta A)^2 for pure and mixed quantum states",
-      "Evaluate the Robertson uncertainty lower bound 1/2 |<[A, B]>| on a common domain",
-      "Verify normalization of outcome probabilities across complete orthogonal spectral projections"
+      "Calcular valores esperados <A> e variâncias (Delta A)^2 para estados quânticos puros e mistos",
+      "Calcular o limite inferior de incerteza de Robertson 1/2 |<[A, B]>| em um domínio comum",
+      "Verificar a normalização das probabilidades dos resultados em projeções espectrais ortogonais completas"
     ]
   }
 ]

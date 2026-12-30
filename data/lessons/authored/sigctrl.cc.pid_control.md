@@ -1,39 +1,39 @@
-# PID control architecture and tuning tradeoffs
+# Arquitetura de controle PID e compromissos de sintonia
 
-Proportional-integral-derivative control combines three error-driven actions that shape response speed, steady-state accuracy and damping. The parallel PID transfer function sums proportional gain, integral action and derivative action. Tuning trades speed and disturbance rejection against overshoot, noise amplification and actuator limits.
+O controle proporcional-integral-derivativo combina três ações baseadas no erro que moldam a velocidade de resposta, a precisão em regime permanente e o amortecimento. A função de transferência do PID paralelo soma o ganho proporcional, a ação integral e a ação derivativa. A sintonia troca velocidade e rejeição a perturbações por sobressinal, amplificação de ruído e limites do atuador.
 
-## Definition
+## Definição
 
-In parallel form a PID controller is $C(s)=K_p+\frac{K_i}{s}+K_d s$, where $K_p$ is proportional gain, $K_i$ is integral gain and $K_d$ is derivative gain. A PI controller sets $K_d=0$ and a PD controller sets $K_i=0$. In frequency response at $s=j\omega$ the magnitude is $|C(j\omega)|=\sqrt{K_p^2+(\omega K_d-K_i/\omega)^2}$. The frequency where integral and proportional terms have equal magnitude is $\omega=K_i/K_p$, called the PI break frequency. For a first-order plant $G(s)=1/(\tau s+1)$ under proportional control $K_p$ with unity negative feedback, the closed-loop time constant is $\tau/(1+K_p)$. Practical PID implementations filter the derivative term to avoid amplifying high-frequency sensor noise and use anti-windup to prevent integral accumulation during actuator saturation.
+Na forma paralela, um controlador PID é $C(s)=K_p+\frac{K_i}{s}+K_d s$, em que $K_p$ é o ganho proporcional, $K_i$ é o ganho integral e $K_d$ é o ganho derivativo. Um controlador PI faz $K_d=0$ e um controlador PD faz $K_i=0$. Na resposta em frequência em $s=j\omega$, o módulo é $|C(j\omega)|=\sqrt{K_p^2+(\omega K_d-K_i/\omega)^2}$. A frequência em que os termos integral e proporcional têm o mesmo módulo é $\omega=K_i/K_p$, chamada de frequência de quebra do PI. Para uma planta de primeira ordem $G(s)=1/(\tau s+1)$ sob controle proporcional $K_p$ com realimentação negativa unitária, a constante de tempo em malha fechada é $\tau/(1+K_p)$. Implementações práticas de PID filtram o termo derivativo para evitar amplificar ruído de alta frequência do sensor e usam anti-windup para impedir o acúmulo integral durante a saturação do atuador.
 
-## Parallel PID frequency response
+## Resposta em frequência do PID paralelo
 
-At a frequency $\omega$ the proportional term is real $K_p$, the integral term is purely imaginary $-jK_i/\omega$ and the derivative term is $+j\omega K_d$. Adding the imaginary parts gives $\omega K_d-K_i/\omega$, and the magnitude combines it with $K_p$ through the Pythagorean theorem. When the derivative and integral imaginary parts cancel, the magnitude equals $K_p$ alone.
+Em uma frequência $\omega$, o termo proporcional é real $K_p$, o termo integral é puramente imaginário $-jK_i/\omega$ e o termo derivativo é $+j\omega K_d$. Somando as partes imaginárias, obtém-se $\omega K_d-K_i/\omega$, e o módulo combina esse valor com $K_p$ pelo teorema de Pitágoras. Quando as partes imaginárias derivativa e integral se cancelam, o módulo é igual a $K_p$ sozinho.
 
-## Proportional control of a first-order plant
+## Controle proporcional de uma planta de primeira ordem
 
-Closing a negative feedback loop with proportional gain $K_p$ around $G(s)=K/(\tau s+1)$ moves the closed-loop pole to $s=-(1+K_pK)/\tau$ when the plant DC gain is $K$. For unit plant gain the closed-loop time constant becomes $\tau/(1+K_p)$. Larger proportional gain makes the response faster and reduces steady-state error, but eventually phase lag and actuator limits cause oscillation or saturation.
+Fechar uma malha de realimentação negativa com ganho proporcional $K_p$ em torno de $G(s)=K/(\tau s+1)$ desloca o polo de malha fechada para $s=-(1+K_pK)/\tau$ quando o ganho DC da planta é $K$. Para ganho unitário da planta, a constante de tempo em malha fechada torna-se $\tau/(1+K_p)$. Um ganho proporcional maior torna a resposta mais rápida e reduz o erro em regime permanente, mas, a partir de certo ponto, a defasagem e os limites do atuador causam oscilação ou saturação.
 
-## PI break frequency and integral action
+## Frequência de quebra do PI e ação integral
 
-For a PI controller the integral term dominates below $\omega=K_i/K_p$ and the proportional term dominates above it. The integral action adds a pole at $s=0$ to the loop, raising the system type by one and eliminating steady-state error to a constant step reference. Too much integral gain adds phase lag near crossover, reduces phase margin and can cause slow oscillation or integral windup during saturation.
+Para um controlador PI, o termo integral domina abaixo de $\omega=K_i/K_p$ e o termo proporcional domina acima disso. A ação integral adiciona um polo em $s=0$ à malha, elevando o tipo do sistema em uma unidade e eliminando o erro em regime permanente para uma referência degrau constante. Ganho integral excessivo adiciona defasagem perto da frequência de cruzamento, reduz a margem de fase e pode causar oscilação lenta ou windup integral durante a saturação.
 
-## Derivation
+## Dedução
 
-Combine the three terms over the common denominator $s$: $C(s)=(K_d s^2+K_p s+K_i)/s$, which shows one pole at the origin and two zeros whose locations depend on the gains. Evaluating on $s=j\omega$ gives $C(j\omega)=K_p+j(\omega K_d-K_i/\omega)$ and taking the modulus gives the stated magnitude formula. For the first-order closed loop, $G(s)=1/(\tau s+1)$ and $T=K_pG/(1+K_pG)=K_p/(\tau s+1+K_p)=[K_p/(1+K_p)]/[\tau s/(1+K_p)+1]$, so the pole time constant is $\tau/(1+K_p)$. Setting $|K_i/(j\omega)|=K_p$ gives $\omega=K_i/K_p$.
+Combine os três termos sobre o denominador comum $s$: $C(s)=(K_d s^2+K_p s+K_i)/s$, o que mostra um polo na origem e dois zeros cujas posições dependem dos ganhos. Avaliando em $s=j\omega$, obtém-se $C(j\omega)=K_p+j(\omega K_d-K_i/\omega)$ e, tomando o módulo, chega-se à fórmula do módulo apresentada. Para a malha fechada de primeira ordem, $G(s)=1/(\tau s+1)$ e $T=K_pG/(1+K_pG)=K_p/(\tau s+1+K_p)=[K_p/(1+K_p)]/[\tau s/(1+K_p)+1]$, de modo que a constante de tempo do polo é $\tau/(1+K_p)$. Igualando $|K_i/(j\omega)|=K_p$, obtém-se $\omega=K_i/K_p$.
 
-## Worked example
+## Exemplo resolvido
 
-For $K_p=4$, $K_i=6$, $K_d=1$ and $\omega=2$ rad/s, the imaginary part is $2\times1-6/2=2-3=-1$, so the magnitude is $\sqrt{4^2+(-1)^2}=\sqrt{17}\approx4.12$. For a plant $1/(10s+1)$ with proportional gain 4, the closed-loop time constant is $10/(1+4)=2.00$ s. For a PI controller with $K_p=5$ and $K_i=20$, the break frequency is $20/5=4.00$ rad/s.
+Para $K_p=4$, $K_i=6$, $K_d=1$ e $\omega=2$ rad/s, a parte imaginária é $2\times1-6/2=2-3=-1$, então o módulo é $\sqrt{4^2+(-1)^2}=\sqrt{17}\approx4,12$. Para uma planta $1/(10s+1)$ com ganho proporcional 4, a constante de tempo em malha fechada é $10/(1+4)=2,00$ s. Para um controlador PI com $K_p=5$ e $K_i=20$, a frequência de quebra é $20/5=4,00$ rad/s.
 
-## Counterexample
+## Contraexemplo
 
-Ideal derivative action $K_d s$ is often treated as a standard implementable block, but its magnitude grows without bound as $\omega\to\infty$. Any high-frequency measurement noise is therefore amplified arbitrarily in an ideal PID controller, and the control signal can chatter or saturate. Practical derivative action must include a first-order roll-off filter with time constant $T_f$, replacing $K_d s$ by $K_d s/(1+T_f s)$, which limits high-frequency gain.
+A ação derivativa ideal $K_d s$ é frequentemente tratada como um bloco padrão implementável, mas seu módulo cresce sem limite quando $\omega\to\infty$. Qualquer ruído de medição de alta frequência é, portanto, amplificado arbitrariamente em um controlador PID ideal, e o sinal de controle pode oscilar bruscamente ou saturar. A ação derivativa prática deve incluir um filtro de atenuação de primeira ordem com constante de tempo $T_f$, substituindo $K_d s$ por $K_d s/(1+T_f s)$, o que limita o ganho em alta frequência.
 
-### Common mistake
+### Erro comum
 
-A frequent mistake is to assume that increasing proportional gain always improves performance; beyond a point it reduces phase margin and causes overshoot or actuator saturation. Another is to neglect integral windup, where the integrator accumulates error while the actuator is saturated and then causes a large overshoot when the error reverses. Also remember that PID gains in parallel form are not the same as time-constant forms $K_p(1+1/(T_i s)+T_d s)$.
+Um erro frequente é supor que aumentar o ganho proporcional sempre melhora o desempenho; além de certo ponto, ele reduz a margem de fase e causa sobressinal ou saturação do atuador. Outro é negligenciar o windup integral, em que o integrador acumula erro enquanto o atuador está saturado e depois provoca um grande sobressinal quando o erro se inverte. Lembre-se também de que os ganhos do PID na forma paralela não são os mesmos da forma em constantes de tempo $K_p(1+1/(T_i s)+T_d s)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on System type and steady-state tracking errors and Gain margin, phase margin and robustness. It prepares Time delays and right-half-plane zero limitations and Kalman-Bucy filtering, LQG and H-infinity robustness.
+Esta aula se apoia em Tipo de sistema e erros de rastreamento em regime permanente e Margem de ganho, margem de fase e robustez. Ela prepara para Atrasos de tempo e limitações de zeros no semiplano direito e Filtragem de Kalman-Bucy, LQG e robustez H-infinito.

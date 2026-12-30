@@ -1,19 +1,19 @@
-# Integrals of floor functions
+# Integrais de funções piso
 
-The integral of a floor function is a sum of constant pieces. Each integer interval contributes its floor value times its length.
+A integral de uma função piso é uma soma de partes constantes. Cada intervalo inteiro contribui com seu valor de piso multiplicado pelo seu comprimento.
 
-## Staircase integrals
+## Integrais em escada
 
-Between consecutive integers the floor is constant. The integral over an interval is the sum of the values times the subinterval lengths. The result is exact.
+Entre inteiros consecutivos, o piso é constante. A integral em um intervalo é a soma dos valores multiplicados pelos comprimentos dos subintervalos. O resultado é exato.
 
-## Counting jumps
+## Contando saltos
 
-The number of jumps across an interval is the number of integers strictly inside it. Each jump changes the floor by one. The total integral can be computed by counting the steps.
+O número de saltos ao longo de um intervalo é o número de inteiros estritamente dentro dele. Cada salto altera o piso em uma unidade. A integral total pode ser calculada contando os passos.
 
-## The exact sum
+## A soma exata
 
-For a floor from zero to n, the integral equals the sum of the integers from zero to n minus one. The formula is n times n minus one divided by two. No approximation is needed.
+Para um piso de zero a n, a integral é igual à soma dos inteiros de zero a n menos um. A fórmula é n vezes n menos um dividido por dois. Nenhuma aproximação é necessária.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

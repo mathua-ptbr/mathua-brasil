@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the kernel",
-    "section": "Identify the kernel",
+    "label": "Identificar o núcleo",
+    "section": "Identifique o núcleo",
     "subgoals": [
-      "State the governing relation for fredholm integral equations",
-      "Identify the quantities in the identify the kernel step",
-      "Carry out the identify the kernel computation"
+      "Enunciar a relação que rege as equações integrais de Fredholm",
+      "Identificar as grandezas na etapa de identificar o núcleo",
+      "Executar o cálculo de identificar o núcleo"
     ]
   },
   {
-    "label": "Reduce a separable kernel",
-    "section": "Reduce a separable kernel",
+    "label": "Reduzir um núcleo separável",
+    "section": "Reduza um núcleo separável",
     "subgoals": [
-      "State the governing relation for fredholm integral equations",
-      "Identify the quantities in the reduce a separable kernel step",
-      "Carry out the reduce a separable kernel computation"
+      "Enunciar a relação que rege as equações integrais de Fredholm",
+      "Identificar as grandezas na etapa de reduzir um núcleo separável",
+      "Executar o cálculo de reduzir um núcleo separável"
     ]
   },
   {
-    "label": "Evaluate the resolvent",
-    "section": "Evaluate the resolvent",
+    "label": "Calcular a resolvente",
+    "section": "Calcule a resolvente",
     "subgoals": [
-      "State the governing relation for fredholm integral equations",
-      "Identify the quantities in the evaluate the resolvent step",
-      "Carry out the evaluate the resolvent computation"
+      "Enunciar a relação que rege as equações integrais de Fredholm",
+      "Identificar as grandezas na etapa de calcular a resolvente",
+      "Executar o cálculo de calcular a resolvente"
     ]
   }
 ]

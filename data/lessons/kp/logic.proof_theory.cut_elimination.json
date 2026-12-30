@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cut rule and its direct consequences",
-    "section": "The cut rule and its direct consequences",
+    "label": "A regra de corte e suas consequências diretas",
+    "section": "A regra de corte e suas consequências diretas",
     "subgoals": [
-      "Identify the cut formula and the two premise sequents in an instance of the cut rule",
-      "Derive the subformula property and consistency from cut elimination",
-      "Compose a proof of a sequent with a proof of an implication to simulate a cut"
+      "Identificar a fórmula de corte e os dois sequentes de premissa em uma instância da regra de corte",
+      "Deduzir a propriedade da subfórmula e a consistência a partir da eliminação do corte",
+      "Compor uma prova de um sequente com uma prova de uma implicação para simular um corte"
     ]
   },
   {
-    "label": "Cut rank, proof height and termination measures",
-    "section": "Cut rank, proof height and termination measures",
+    "label": "Posto de corte, altura da prova e medidas de terminação",
+    "section": "Posto de corte, altura da prova e medidas de terminação",
     "subgoals": [
-      "Compute the logical size and cut rank of a formula and a derivation",
-      "Perform a principal cut reduction on conjunction, disjunction, implication and quantifier cases",
-      "Explain why commuting conversions preserve rank while lowering the height measure"
+      "Calcular o tamanho lógico e o posto de corte de uma fórmula e de uma derivação",
+      "Realizar uma redução de corte principal nos casos de conjunção, disjunção, implicação e quantificador",
+      "Explicar por que as conversões de comutação preservam o posto enquanto diminuem a medida de altura"
     ]
   },
   {
-    "label": "Constructive content and bounds",
-    "section": "Constructive content and bounds",
+    "label": "Conteúdo construtivo e cotas",
+    "section": "Conteúdo construtivo e cotas",
     "subgoals": [
-      "State the midsequent theorem and its role in first-order cut elimination",
-      "Estimate the size increase when a cut duplicates a proof into multiple uses",
-      "Distinguish the cut-free derivation produced by reduction from the original derivation tree"
+      "Enunciar o teorema do meio-sequente e seu papel na eliminação do corte de primeira ordem",
+      "Estimar o aumento de tamanho quando um corte duplica uma prova em múltiplos usos",
+      "Distinguir a derivação sem corte produzida pela redução da árvore de derivação original"
     ]
   }
 ]

@@ -1,35 +1,35 @@
-# Tensor bundles and differential forms
+# Fibrados de tensores e formas diferenciais
 
-Tensor bundles collect multilinear objects over a manifold, and differential forms are their alternating part. Alternation reduces components and makes wedge products and pullbacks computable.
+Os fibrados de tensores reúnem objetos multilineares sobre uma variedade, e as formas diferenciais são sua parte alternada. A alternância reduz componentes e torna o produto wedge e os pullbacks computáveis.
 
-## Definition
+## Definição
 
-For a smooth $n$-manifold $M$, a tensor field of type $(r,s)$ is a smooth section of $(TM)^{\otimes r}\otimes(T^*M)^{\otimes s}$, whose fiber at $p$ has dimension $n^{r+s}$. A differential $k$-form is a smooth section of $\Lambda^kT^*M$, where the fiber consists of alternating $k$-linear maps on $T_pM$. In coordinates
+Para uma variedade suave $n$-dimensional $M$, um campo tensorial de tipo $(r,s)$ é uma seção suave de $(TM)^{\otimes r}\otimes(T^*M)^{\otimes s}$, cuja fibra em $p$ tem dimensão $n^{r+s}$. Uma $k$-forma diferencial é uma seção suave de $\Lambda^kT^*M$, onde a fibra consiste em aplicações $k$-lineares alternadas em $T_pM$. Em coordenadas
 $$\omega=\sum_{i_1<\cdots<i_k}\omega_{i_1\cdots i_k}\,dx^{i_1}\wedge\cdots\wedge dx^{i_k},$$
-with skew-symmetric components. The exterior derivative $d:\Omega^k(M)\to\Omega^{k+1}(M)$ is defined by the standard alternating formula involving derivatives and Lie brackets.
+com componentes antissimétricas. A derivada exterior $d:\Omega^k(M)\to\Omega^{k+1}(M)$ é definida pela fórmula alternada padrão envolvendo derivadas e colchetes de Lie.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The fiber $\Lambda^k(T_p^*M)$ has dimension $\binom nk$, which is zero for $k>n$. For forms of degrees $p$ and $q$,
+**Teorema.** A fibra $\Lambda^k(T_p^*M)$ tem dimensão $\binom nk$, que é zero para $k>n$. Para formas de graus $p$ e $q$,
 $$\alpha\wedge\beta=(-1)^{pq}\beta\wedge\alpha.$$
-The exterior derivative satisfies $d^2=0$ and $d(\alpha\wedge\beta)=d\alpha\wedge\beta+(-1)^p\alpha\wedge d\beta$, and smooth maps satisfy $F^*(d\alpha)=d(F^*\alpha)$.
+A derivada exterior satisfaz $d^2=0$ e $d(\alpha\wedge\beta)=d\alpha\wedge\beta+(-1)^p\alpha\wedge d\beta$, e aplicações suaves satisfazem $F^*(d\alpha)=d(F^*\alpha)$.
 
-**Proof sketch.** Choose a covector basis $e^1,\dots,e^n$. A basis of $\Lambda^k$ consists of increasing wedges $e^{i_1}\wedge\cdots\wedge e^{i_k}$ because repeats vanish and reordering changes only sign. Counting increasing $k$-tuples gives $\binom nk$. Swapping two adjacent one-forms gives a minus sign, so moving a $p$-form past a $q$-form gives $(-1)^{pq}$. In coordinates $d^2=0$ because partial derivatives commute, and naturality follows from the chain rule.
+**Esboço da demonstração.** Escolha uma base de covetores $e^1,\dots,e^n$. Uma base de $\Lambda^k$ consiste em wedges crescentes $e^{i_1}\wedge\cdots\wedge e^{i_k}$, pois repetições se anulam e reordenações mudam apenas o sinal. Contar $k$-uplas crescentes dá $\binom nk$. Trocar duas 1-formas adjacentes gera um sinal negativo, então mover uma $p$-forma além de uma $q$-forma dá $(-1)^{pq}$. Em coordenadas, $d^2=0$ porque as derivadas parciais comutam, e a naturalidade decorre da regra da cadeia.
 
-## Worked example
+## Exemplo resolvido
 
-On $\mathbb R^4$ the space of 2-forms has basis size $\binom42=6$. On $\mathbb R^3$ take $\alpha=2\,dx+3\,dy$ and $\beta=4\,dx+5\,dy$. Then
+Em $\mathbb R^4$, o espaço das 2-formas tem base de tamanho $\binom42=6$. Em $\mathbb R^3$, tome $\alpha=2\,dx+3\,dy$ e $\beta=4\,dx+5\,dy$. Então
 $$\alpha\wedge\beta=(2\cdot5-3\cdot4)\,dx\wedge dy=(10-12)\,dx\wedge dy=-2\,dx\wedge dy.$$
-The coefficient is the determinant of the $2\times2$ coefficient matrix.
+O coeficiente é o determinante da matriz $2\times2$ de coeficientes.
 
-## Counterexample
+## Contraexemplo
 
-The tensor $dx\otimes dx$ is a nonzero symmetric 2-tensor, whereas $dx\wedge dx=0$ because forms are alternating. Also $dx^1\wedge dx^2=-dx^2\wedge dx^1$, so treating the wedge product as commutative is wrong. A $k$-form with $k>n$ is identically zero.
+O tensor $dx\otimes dx$ é um 2-tensor simétrico não nulo, enquanto $dx\wedge dx=0$ porque as formas são alternadas. Além disso, $dx^1\wedge dx^2=-dx^2\wedge dx^1$, então tratar o produto wedge como comutativo está errado. Uma $k$-forma com $k>n$ é identicamente nula.
 
-## Common misconceptions
+## Erros comuns
 
-Students often treat the components of a $k$-form as unrelated functions of all indices. Only increasing index tuples are independent. Another error is to omit the sign $(-1)^p$ in the graded Leibniz rule or the factor $(-1)^{pq}$ in graded commutativity.
+Os estudantes frequentemente tratam as componentes de uma $k$-forma como funções independentes de todos os índices. Apenas as tuplas crescentes de índices são independentes. Outro erro é omitir o sinal $(-1)^p$ na regra de Leibniz graduada ou o fator $(-1)^{pq}$ na comutatividade graduada.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the cotangent bundle, multilinear tensor spaces and pullbacks. It leads to Lie derivatives, the Frobenius theorem and curvature forms on bundles.
+Baseia-se no fibrado cotangente, nos espaços tensoriais multilineares e nos pullbacks. Conduz às derivadas de Lie, ao teorema de Frobenius e às formas de curvatura em fibrados.

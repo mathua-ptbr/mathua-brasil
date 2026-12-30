@@ -1,29 +1,29 @@
 [
   {
-    "label": "Small doubling",
-    "section": "Small doubling",
+    "label": "Duplicação pequena",
+    "section": "Duplicação pequena",
     "subgoals": [
-      "Compare sizes",
-      "Name the constant",
-      "Predict structure"
+      "Comparar tamanhos",
+      "Nomear a constante",
+      "Prever a estrutura"
     ]
   },
   {
-    "label": "The 3k minus 4 bound",
-    "section": "The 3k minus 4 bound",
+    "label": "A cota 3k menos 4",
+    "section": "O limite 3k menos 4",
     "subgoals": [
-      "Apply the bound",
-      "Bound the interval",
-      "Check sharpness"
+      "Aplicar a cota",
+      "Limitar o intervalo",
+      "Verificar a precisão"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "State the inverse",
-      "Find a progression",
-      "Use the structure"
+      "Enunciar a inversa",
+      "Encontrar uma progressão",
+      "Usar a estrutura"
     ]
   }
 ]

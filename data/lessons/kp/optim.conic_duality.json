@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dual membership",
-    "section": "The dual cone",
+    "label": "Pertencimento ao dual",
+    "section": "O cone dual",
     "subgoals": [
-      "Take the inner product with each generator",
-      "Check the sign",
-      "Decide whether the vector is in the dual cone"
+      "Calcular o produto interno com cada gerador",
+      "Verificar o sinal",
+      "Decidir se o vetor pertence ao cone dual"
     ]
   },
   {
-    "label": "Conic bound",
-    "section": "Weak duality for cones",
+    "label": "Cota cônica",
+    "section": "Dualidade fraca para cones",
     "subgoals": [
-      "Evaluate the dual objective",
-      "Compare with the primal value",
-      "Report the bound"
+      "Calcular o valor da função objetivo dual",
+      "Comparar com o valor primal",
+      "Reportar a cota"
     ]
   },
   {
-    "label": "Complementary product",
-    "section": "Complementarity",
+    "label": "Produto complementar",
+    "section": "Complementaridade",
     "subgoals": [
-      "Multiply the variable by its slack",
-      "Sum over the cone",
-      "Report the product"
+      "Multiplicar a variável pela sua folga",
+      "Somar sobre o cone",
+      "Reportar o produto"
     ]
   }
 ]

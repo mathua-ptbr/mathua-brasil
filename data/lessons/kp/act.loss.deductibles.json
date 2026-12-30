@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected payment with an ordinary deductible",
-    "section": "Expected payment with an ordinary deductible",
+    "label": "Pagamento esperado com uma franquia ordinária",
+    "section": "Pagamento esperado com uma franquia ordinária",
     "subgoals": [
-      "Compute $\\mathrm{E}[(X-d)_+]=\\theta e^{-d/\\theta}$ for exponential severity",
-      "Multiply per-claim expected payment by expected claim count",
-      "Distinguish ordinary deductible payment from ground-up loss"
+      "Calcular $\\mathrm{E}[(X-d)_+]=\\theta e^{-d/\\theta}$ para severidade exponencial",
+      "Multiplicar o pagamento esperado por sinistro pela quantidade esperada de sinistros",
+      "Distinguir o pagamento com franquia ordinária da perda bruta"
     ]
   },
   {
-    "label": "Expected payment with a franchise deductible",
-    "section": "Expected payment with a franchise deductible",
+    "label": "Pagamento esperado com uma franquia dedutível total",
+    "section": "Pagamento esperado com uma franquia de franquia",
     "subgoals": [
-      "Derive and evaluate the franchise expectation $(d+\\theta)e^{-d/\\theta}$",
-      "Compare franchise and ordinary expected payments at the same $d$",
-      "Explain why franchise payment includes the full loss above $d$"
+      "Deduzir e calcular a esperança da franquia dedutível total $(d+\\theta)e^{-d/\\theta}$",
+      "Comparar os pagamentos esperados com franquia dedutível total e franquia ordinária para o mesmo $d$",
+      "Explicar por que o pagamento com franquia dedutível total inclui a perda integral acima de $d$"
     ]
   },
   {
-    "label": "Loss elimination ratio under exponential severity",
-    "section": "Loss elimination ratio under exponential severity",
+    "label": "Razão de eliminação de perdas sob severidade exponencial",
+    "section": "Razão de eliminação de perdas sob severidade exponencial",
     "subgoals": [
-      "Compute the loss elimination ratio $1-e^{-d/\\theta}$",
-      "Interpret LER as proportion of expected loss eliminated",
-      "Identify why bounded or non-exponential severities require different LER formulas"
+      "Calcular a razão de eliminação de perdas $1-e^{-d/\\theta}$",
+      "Interpretar a LER como a proporção da perda esperada eliminada",
+      "Identificar por que severidades limitadas ou não exponenciais exigem fórmulas diferentes para a LER"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Evaluate the kernel",
-      "Read the offset",
-      "Compare with the linear kernel"
+      "Calcular o kernel",
+      "Ler o deslocamento",
+      "Comparar com o kernel linear"
     ]
   },
   {
-    "label": "The feature count",
-    "section": "The feature count",
+    "label": "A contagem de atributos",
+    "section": "A contagem de características",
     "subgoals": [
-      "Count homogeneous monomials",
-      "Add lower degrees",
-      "Grow with dimension"
+      "Contar monômios homogêneos",
+      "Adicionar graus inferiores",
+      "Crescer com a dimensão"
     ]
   },
   {
-    "label": "The degree",
-    "section": "The degree",
+    "label": "O grau",
+    "section": "O grau",
     "subgoals": [
-      "Raise the degree",
-      "Bound the capacity",
-      "Choose by validation"
+      "Aumentar o grau",
+      "Limitar a capacidade",
+      "Escolher por validação"
     ]
   }
 ]

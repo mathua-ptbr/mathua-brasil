@@ -1,16 +1,16 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Set one component to zero",
-      "Identify the curve",
-      "State the flow direction on it"
+      "Igualar uma componente a zero",
+      "Identificar a curva",
+      "Indicar o sentido do fluxo sobre ela"
     ],
     "visual": {
       "type": "ode.phase",
-      "title": "Where one component stops changing",
-      "caption": "The nullclines are the curves where one derivative is zero. On the x-prime nullcline the flow is vertical, and on the y-prime nullcline it is horizontal. Their intersection is the equilibrium.",
+      "title": "Onde uma componente para de variar",
+      "caption": "As nulclinas são as curvas onde uma das derivadas é zero. Sobre a nulclina de x-linha o fluxo é vertical, e sobre a nulclina de y-linha ele é horizontal. A interseção delas é o equilíbrio.",
       "params": {
         "mode": "plane",
         "lineModel": "logistic",
@@ -18,33 +18,33 @@
         "showTrajectories": false
       },
       "predict": {
-        "question": "On the x-prime nullcline, which component of the velocity is zero?",
+        "question": "Sobre a nulclina de x-linha, qual componente da velocidade é zero?",
         "options": [
-          "The y component",
-          "The x component",
-          "Both components"
+          "A componente y",
+          "A componente x",
+          "Ambas as componentes"
         ],
         "answer": 1,
-        "explain": "The x-prime nullcline is defined by x prime equals zero. The velocity is then vertical, so only its x component vanishes."
+        "explain": "A nulclina de x-linha é definida por x-linha igual a zero. A velocidade é então vertical, de modo que apenas sua componente x se anula."
       }
     }
   },
   {
-    "label": "Reading the signs",
-    "section": "Reading the signs",
+    "label": "Leitura dos sinais",
+    "section": "Leitura dos sinais",
     "subgoals": [
-      "Pick a test point in a region",
-      "Evaluate both components",
-      "Draw the local arrow"
+      "Escolher um ponto de teste em uma região",
+      "Calcular o valor das duas componentes",
+      "Desenhar a seta local"
     ]
   },
   {
-    "label": "Fixed points and crossings",
-    "section": "Fixed points and crossings",
+    "label": "Pontos fixos e cruzamentos",
+    "section": "Pontos fixos e cruzamentos",
     "subgoals": [
-      "Intersect the two nullclines",
-      "Count the fixed points",
-      "Classify a tangential crossing"
+      "Intersectar as duas nulclinas",
+      "Contar os pontos fixos",
+      "Classificar um cruzamento tangencial"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# AdamW and decoupled weight decay
+# AdamW e decaimento de peso desacoplado
 
-Adding weight decay to the gradient couples it to the adaptive denominator, so the effective decay depends on the gradient history. AdamW applies the decay directly to the parameters instead.
+Adicionar decaimento de peso ao gradiente o acopla ao denominador adaptativo, de modo que o decaimento efetivo depende do histórico do gradiente. O AdamW aplica o decaimento diretamente aos parâmetros.
 
-## Coupled decay
+## Decaimento acoplado
 
-In the coupled form the decay term enters the gradient before the adaptive scaling. A coordinate with a large gradient history then receives a decay that is scaled down along with its gradient.
+Na forma acoplada, o termo de decaimento entra no gradiente antes do escalonamento adaptativo. Uma coordenada com um histórico de gradiente grande recebe então um decaimento que é reduzido junto com o seu gradiente.
 
-## Decoupled decay
+## Decaimento desacoplado
 
-The decoupled form shrinks each parameter by a factor before the adaptive step is added. The decay is the same for every coordinate and independent of the gradient statistics, which is the intended regularisation.
+A forma desacoplada encolhe cada parâmetro por um fator antes que o passo adaptativo seja adicionado. O decaimento é o mesmo para cada coordenada e independente das estatísticas do gradiente, que é a regularização pretendida.
 
-## The effect
+## O efeito
 
-The two forms agree only when the adaptive denominator is constant. Elsewhere they regularise differently, and the decoupled form usually gives the stronger and more predictable shrinkage.
+As duas formas coincidem apenas quando o denominador adaptativo é constante. Nos demais casos, elas regularizam de maneiras diferentes, e a forma desacoplada costuma dar o encolhimento mais forte e mais previsível.
 
-To check your understanding, add decay to the gradient, shrink the parameters and agree only when constant.
+Para verificar seu entendimento, adicione decaimento ao gradiente, encolha os parâmetros e conclua que coincidem apenas quando constante.
 
-The distinction matters because regularisation is a modelling choice, and coupling it to the optimiser's gradient history makes the model depend on an implementation detail.
+A distinção importa porque a regularização é uma escolha de modelagem, e acoplá-la ao histórico de gradiente do otimizador faz o modelo depender de um detalhe de implementação.

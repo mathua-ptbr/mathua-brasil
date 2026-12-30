@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three-eighths weights",
-    "section": "The three-eighths weights",
+    "label": "Os pesos de três oitavos",
+    "section": "Os pesos dos três oitavos",
     "subgoals": [
-      "State the four weights",
-      "Write the single panel formula",
-      "Check that the weights sum to eight"
+      "Enunciar os quatro pesos",
+      "Escrever a fórmula de um único painel",
+      "Verificar que os pesos somam oito"
     ]
   },
   {
-    "label": "The composite rule",
-    "section": "The composite rule",
+    "label": "A regra composta",
+    "section": "A regra composta",
     "subgoals": [
-      "State the composite rule",
-      "Assign weight 2 and weight 3",
-      "Count the nodes for a given n"
+      "Enunciar a regra composta",
+      "Atribuir peso 2 e peso 3",
+      "Contar os nós para um dado n"
     ]
   },
   {
-    "label": "One panel by hand",
-    "section": "One panel by hand",
+    "label": "Um painel à mão",
+    "section": "Um painel à mão",
     "subgoals": [
-      "Tabulate four values",
-      "Apply the weights",
-      "Compare with the exact integral"
+      "Tabelar quatro valores",
+      "Aplicar os pesos",
+      "Comparar com a integral exata"
     ]
   }
 ]

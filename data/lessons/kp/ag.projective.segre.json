@@ -1,29 +1,29 @@
 [
   {
-    "label": "Segre map and rank-one product coordinates",
-    "section": "Definitions and hypotheses",
+    "label": "A aplicação de Segre e coordenadas de produto de posto um",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the Segre map on representatives of two projective points",
-      "Check scaling well-definedness of products z_ij",
-      "Identify the target projective dimension"
+      "Definir a aplicação de Segre sobre representantes de dois pontos projetivos",
+      "Verificar a boa definição por escala dos produtos z_ij",
+      "Identificar a dimensão projetiva do contradomínio"
     ]
   },
   {
-    "label": "Closed embedding and minor equations",
-    "section": "Theorem and proof",
+    "label": "Imersão fechada e equações dos menores",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove injectivity by recovering x and y from a rank-one matrix",
-      "Show vanishing of all 2x2 minors cut out the image",
-      "Compute the dimension of the Segre variety"
+      "Provar a injetividade recuperando x e y a partir de uma matriz de posto um",
+      "Mostrar que o anulamento de todos os menores 2x2 define a imagem",
+      "Calcular a dimensão da variedade de Segre"
     ]
   },
   {
-    "label": "Segre quadric over F_2 and rank-two counterexample",
-    "section": "Worked example and failure modes",
+    "label": "A quádrica de Segre sobre F_2 e o contraexemplo de posto dois",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Verify the rank-one equation for P^1 times P^1 inside P^3",
-      "Count its points over F_2 and compare with 3 times 3",
-      "Exhibit a rank-two matrix point outside the image"
+      "Verificar a equação de posto um para P^1 vezes P^1 dentro de P^3",
+      "Contar seus pontos sobre F_2 e comparar com 3 vezes 3",
+      "Exibir um ponto de matriz de posto dois fora da imagem"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dependent products, dependent sums and identity types",
-    "section": "Dependent products, dependent sums and identity types",
+    "label": "Produtos dependentes, somas dependentes e tipos de identidade",
+    "section": "Produtos dependentes, somas dependentes e tipos de identidade",
     "subgoals": [
-      "Apply the Pi introduction and elimination rules when the codomain type depends on the input",
-      "Construct dependent pairs and projections for a Sigma-type over a base type",
-      "Use the J eliminator and transport along an identity proof a =_A b"
+      "Aplicar as regras de introdução e eliminação do Pi quando o tipo contradomínio depende da entrada",
+      "Construir pares dependentes e projeções para um tipo Sigma sobre um tipo base",
+      "Usar o eliminador J e o transporte ao longo de uma prova de identidade a =_A b"
     ]
   },
   {
-    "label": "Inductive families, natural numbers and vectors",
-    "section": "Inductive families, natural numbers and vectors",
+    "label": "Famílias indutivas, números naturais e vetores",
+    "section": "Famílias indutivas, números naturais e vetores",
     "subgoals": [
-      "Count elements of Vec(A,n) and prove Vec(A,1) is isomorphic to A",
-      "Apply the dependent induction principle for natural numbers to a predicate P(n)",
-      "Check that length-indexed vector constructors preserve the length index under conversion"
+      "Contar elementos de Vec(A,n) e provar que Vec(A,1) é isomorfo a A",
+      "Aplicar o princípio de indução dependente para números naturais a um predicado P(n)",
+      "Verificar que os construtores de vetores indexados por comprimento preservam o índice de comprimento sob conversão"
     ]
   },
   {
-    "label": "Universes, identity types and proof assistants",
-    "section": "Universes, identity types and proof assistants",
+    "label": "Universos, tipos de identidade e assistentes de prova",
+    "section": "Universos, tipos de identidade e assistentes de provas",
     "subgoals": [
-      "Explain why a hierarchy of universes Type_i prevents Girard's paradox",
-      "State the univalence axiom and distinguish propositional equality from definitional equality",
-      "Describe how a proof assistant kernel checks termination and conversion for dependent terms"
+      "Explicar por que uma hierarquia de universos Type_i evita o paradoxo de Girard",
+      "Enunciar o axioma da univalência e distinguir igualdade proposicional de igualdade definicional",
+      "Descrever como o núcleo de um assistente de prova verifica terminação e conversão para termos dependentes"
     ]
   }
 ]

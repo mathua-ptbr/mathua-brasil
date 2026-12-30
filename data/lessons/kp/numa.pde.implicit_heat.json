@@ -1,29 +1,29 @@
 [
   {
-    "label": "The system",
-    "section": "The system",
+    "label": "O sistema",
+    "section": "O sistema",
     "subgoals": [
-      "Form the implicit matrix",
-      "Solve a tridiagonal system",
-      "Count the solve cost"
+      "Montar a matriz implícita",
+      "Resolver um sistema tridiagonal",
+      "Contar o custo da resolução"
     ]
   },
   {
-    "label": "Stability",
-    "section": "Stability",
+    "label": "Estabilidade",
+    "section": "Estabilidade",
     "subgoals": [
-      "Write the amplification factor",
-      "Bound it by one",
-      "Remove the step limit"
+      "Escrever o fator de amplificação",
+      "Limitá-lo por um",
+      "Remover o limite do passo"
     ]
   },
   {
-    "label": "Accuracy",
-    "section": "Accuracy",
+    "label": "Precisão",
+    "section": "Precisão",
     "subgoals": [
-      "State the order in time",
-      "State the order in space",
-      "Distinguish stability from accuracy"
+      "Enunciar a ordem no tempo",
+      "Enunciar a ordem no espaço",
+      "Distinguir estabilidade de precisão"
     ]
   }
 ]

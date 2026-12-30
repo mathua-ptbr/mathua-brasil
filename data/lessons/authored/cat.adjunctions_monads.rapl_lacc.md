@@ -1,41 +1,41 @@
-# Right adjoints preserve limits
+# Adjuntos à direita preservam limites
 
-Right adjoints preserve limits and left adjoints preserve colimits. This fundamental theorem explains why forgetful functors create or preserve limits and why free functors preserve coproducts. This lesson states and proves the preservation theorem, applies it to products and coproducts in sets and computes images of pullbacks under right adjoints and left adjoints.
+Adjuntos à direita preservam limites e adjuntos à esquerda preservam colimites. Esse teorema fundamental explica por que funtores esquecidos criam ou preservam limites e por que funtores livres preservam coprodutos. Esta lição enuncia e demonstra o teorema da preservação, aplica-o a produtos e coprodutos em conjuntos e calcula imagens de pullbacks sob adjuntos à direita e adjuntos à esquerda.
 
-## Definition and notation
+## Definição e notação
 
-Let $F:\mathcal{C}\to\mathcal{D}$ be left adjoint to $G:\mathcal{D}\to\mathcal{C}$. Then $G$ preserves all limits that exist in $\mathcal{D}$ and $F$ preserves all colimits that exist in $\mathcal{C}$. Equivalently, limits in $\mathcal{D}$ that exist are carried by $G$ to limits in $\mathcal{C}$, while colimits in $\mathcal{C}$ that exist are carried by $F$ to colimits in $\mathcal{D}$. In particular $G$ preserves products, pullbacks and terminal objects, while $F$ preserves coproducts, pushouts and initial objects.
+Seja $F:\mathcal{C}\to\mathcal{D}$ adjunto à esquerda de $G:\mathcal{D}\to\mathcal{C}$. Então $G$ preserva todos os limites que existem em $\mathcal{D}$ e $F$ preserva todos os colimites que existem em $\mathcal{C}$. Equivalentemente, os limites em $\mathcal{D}$ que existem são levados por $G$ a limites em $\mathcal{C}$, enquanto os colimites em $\mathcal{C}$ que existem são levados por $F$ a colimites em $\mathcal{D}$. Em particular, $G$ preserva produtos, pullbacks e objetos terminais, enquanto $F$ preserva coprodutos, pushouts e objetos iniciais.
 
-## Right adjoints preserve limits
+## Adjuntos à direita preservam limites
 
-A right adjoint $R:\mathbf{Set}\to\mathbf{Set}$ that sends a $k$-element set to a set of $m$ elements preserves the $n$-fold product of a $k$-element set. That product has $k^n$ elements and its image under $R$ is isomorphic to the $n$-fold product of an $m$-element set, which has $m^n$ elements. The preservation theorem guarantees the isomorphism without needing to know the internal definition of $R$.
+Um adjunto à direita $R:\mathbf{Set}\to\mathbf{Set}$ que leva um conjunto de $k$ elementos a um conjunto de $m$ elementos preserva o produto $n$-ário de um conjunto de $k$ elementos. Esse produto tem $k^n$ elementos e sua imagem por $R$ é isomorfa ao produto $n$-ário de um conjunto de $m$ elementos, que tem $m^n$ elementos. O teorema da preservação garante o isomorfismo sem precisar conhecer a definição interna de $R$.
 
-## Left adjoints preserve colimits
+## Adjuntos à esquerda preservam colimites
 
-A left adjoint $L:\mathbf{Set}\to\mathbf{Set}$ that sends a $k$-element set to a set of $m$ elements preserves the $n$-fold coproduct of a $k$-element set. That coproduct has $nk$ elements and its image is the coproduct of $n$ copies of an $m$-element set, with $nm$ elements. Thus preservation of coproducts determines the image cardinality from the image of one summand.
+Um adjunto à esquerda $L:\mathbf{Set}\to\mathbf{Set}$ que leva um conjunto de $k$ elementos a um conjunto de $m$ elementos preserva o coproduto $n$-ário de um conjunto de $k$ elementos. Esse coproduto tem $nk$ elementos e sua imagem é o coproduto de $n$ cópias de um conjunto de $m$ elementos, com $nm$ elementos. Assim, a preservação de coprodutos determina a cardinalidade da imagem a partir da imagem de uma única parcela.
 
-## Preservation of pullbacks
+## Preservação de pullbacks
 
-The exponential functor $R(Y)=Y^2$ on sets, sending $Y$ to the set of functions from a two-element set to $Y$, is right adjoint to the product functor $X\mapsto X\times2$. Therefore $R$ preserves limits, including pullbacks. If a pullback $P$ has fibers of sizes $p$ and $q$ over each of $c$ base points, then $|P|=cpq$ and $|R(P)|=|P^2|=(cpq)^2$.
+O funtor exponencial $R(Y)=Y^2$ em conjuntos, que leva $Y$ ao conjunto das funções de um conjunto de dois elementos em $Y$, é adjunto à direita do funtor produto $X\mapsto X\times2$. Portanto $R$ preserva limites, incluindo pullbacks. Se um pullback $P$ tem fibras de tamanhos $p$ e $q$ sobre cada um de $c$ pontos da base, então $|P|=cpq$ e $|R(P)|=|P^2|=(cpq)^2$.
 
-## Theorem and proof sketch
+## Teorema e esboço de demonstração
 
-**Theorem.** If $F\dashv G$, then $G$ preserves all limits and $F$ preserves all colimits.
+**Teorema.** Se $F\dashv G$, então $G$ preserva todos os limites e $F$ preserva todos os colimites.
 
-- Proof. Let $D:I\to\mathcal{D}$ be a diagram with limit cone $(L,\lambda_i)$ and let $G:\mathcal{D}\to\mathcal{C}$ be right adjoint to $F$. To show $(G(L),G(\lambda_i))$ is a limit of $G\circ D$, let $(X,\mu_i)$ be any cone over $G\circ D$ in $\mathcal{C}$. By the adjunction, the morphisms $\mu_i$ correspond to morphisms $\mu_i^{\flat}:F(X)\to D(i)$ in $\mathcal{D}$ forming a cone over $D$. The limit property of $L$ gives a unique morphism $h^{\flat}:F(X)\to L$ with $\lambda_i\circ h^{\flat}=\mu_i^{\flat}$ for all $i$. Under the adjunction this corresponds to a unique $h:X\to G(L)$ with $G(\lambda_i)\circ h=\mu_i$, showing that $(G(L),G(\lambda_i))$ is limiting. The colimit statement is dual and uses the same adjunction bijection in the opposite direction.
+- Demonstração. Seja $D:I\to\mathcal{D}$ um diagrama com cone limite $(L,\lambda_i)$ e seja $G:\mathcal{D}\to\mathcal{C}$ adjunto à direita de $F$. Para mostrar que $(G(L),G(\lambda_i))$ é um limite de $G\circ D$, seja $(X,\mu_i)$ um cone qualquer sobre $G\circ D$ em $\mathcal{C}$. Pela adjunção, os morfismos $\mu_i$ correspondem a morfismos $\mu_i^{\flat}:F(X)\to D(i)$ em $\mathcal{D}$ que formam um cone sobre $D$. A propriedade de limite de $L$ fornece um único morfismo $h^{\flat}:F(X)\to L$ com $\lambda_i\circ h^{\flat}=\mu_i^{\flat}$ para todo $i$. Sob a adjunção, isso corresponde a um único $h:X\to G(L)$ com $G(\lambda_i)\circ h=\mu_i$, mostrando que $(G(L),G(\lambda_i))$ é limite. O enunciado para colimites é dual e usa a mesma bijeção da adjunção na direção oposta.
 
-## Worked example
+## Exemplo resolvido
 
-Let $R:\mathbf{Set}\to\mathbf{Set}$ be a right adjoint sending a 2-element set to a 4-element set. The product of 3 copies of a 2-element set has $2^3=8$ elements and its image under $R$ is isomorphic to the product of 3 copies of a 4-element set, which has $4^3=64$ elements. Let $L:\mathbf{Set}\to\mathbf{Set}$ be a left adjoint sending a 3-element set to a 2-element set; the coproduct of 4 copies of a 3-element set has 12 elements and its image has $4\cdot2=8$ elements. For $R(Y)=Y^2$ applied to a pullback of cardinality $2\cdot3\cdot2=12$, the image has $12^2=144$ elements.
+Seja $R:\mathbf{Set}\to\mathbf{Set}$ um adjunto à direita que leva um conjunto de 2 elementos a um conjunto de 4 elementos. O produto de 3 cópias de um conjunto de 2 elementos tem $2^3=8$ elementos e sua imagem por $R$ é isomorfa ao produto de 3 cópias de um conjunto de 4 elementos, que tem $4^3=64$ elementos. Seja $L:\mathbf{Set}\to\mathbf{Set}$ um adjunto à esquerda que leva um conjunto de 3 elementos a um conjunto de 2 elementos; o coproduto de 4 cópias de um conjunto de 3 elementos tem 12 elementos e sua imagem tem $4\cdot2=8$ elementos. Para $R(Y)=Y^2$ aplicado a um pullback de cardinalidade $2\cdot3\cdot2=12$, a imagem tem $12^2=144$ elementos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A left adjoint does not generally preserve limits and a right adjoint does not generally preserve colimits. The free group functor from sets to groups is a left adjoint and preserves coproducts, but it does not preserve products: the free group on $A\times B$ is not the product of the free groups on $A$ and $B$. Dually the forgetful functor from groups to sets is a right adjoint and preserves products, but it fails to preserve coproducts because the underlying set of a free product is much larger than the disjoint union of underlying sets.
+Um adjunto à esquerda não preserva, em geral, limites, e um adjunto à direita não preserva, em geral, colimites. O funtor grupo livre, dos conjuntos para os grupos, é um adjunto à esquerda e preserva coprodutos, mas não preserva produtos: o grupo livre sobre $A\times B$ não é o produto dos grupos livres sobre $A$ e $B$. Dualmente, o funtor esquecido dos grupos para os conjuntos é um adjunto à direita e preserva produtos, mas não preserva coprodutos, porque o conjunto subjacente de um produto livre é muito maior que a união disjunta dos conjuntos subjacentes.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to assert that any functor preserving products also preserves all limits. Products alone do not enforce equalizers or pullbacks; a functor can preserve finite products and still fail to preserve equalizers. The right-adjoint theorem is stronger because it uses the full hom-set adjunction, not just preservation of one shape of limits.
+Um erro comum é afirmar que qualquer funtor que preserva produtos também preserva todos os limites. Apenas produtos não garantem igualadores ou pullbacks; um funtor pode preservar produtos finitos e ainda assim não preservar igualadores. O teorema do adjunto à direita é mais forte porque usa a adjunção completa entre hom-conjuntos, e não apenas a preservação de uma forma de limite.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on adjunctions, limits and colimits. It leads to continuous functors, geometric morphisms, exactness conditions in abelian categories and the adjoint functor theorem.
+Esta lição se apoia em adjunções, limites e colimites. Ela conduz a funtores contínuos, morfismos geométricos, condições de exatidão em categorias abelianas e o teorema do funtor adjunto.

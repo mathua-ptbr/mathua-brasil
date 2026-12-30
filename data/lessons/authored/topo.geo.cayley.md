@@ -1,21 +1,21 @@
-# Cayley graphs
+# Grafos de Cayley
 
-The Cayley graph of a finitely generated group records multiplication by each generator. Its geometry reflects the algebra, and its degree is twice the number of generators for a free generating set.
+O grafo de Cayley de um grupo finitamente gerado registra a multiplicação por cada gerador. Sua geometria reflete a álgebra, e seu grau é o dobro do número de geradores para um conjunto gerador livre.
 
-## Degree
+## Grau
 
-For the group \(\mathbb{Z}^n\) with its standard generators, the Cayley graph is the \(n\)-dimensional grid. Each vertex has \(2n\) neighbours, so the degree is \(2n\).
+Para o grupo \(\mathbb{Z}^n\) com seus geradores padrão, o grafo de Cayley é a grade \(n\)-dimensional. Cada vértice tem \(2n\) vizinhos, então o grau é \(2n\).
 
-## Free groups
+## Grupos livres
 
-The free group \(F_k\) has a Cayley graph that is a \(2k\)-regular tree. The degree is twice the rank, and the graph is a tree because the group has no relations.
+O grupo livre \(F_k\) tem um grafo de Cayley que é uma árvore \(2k\)-regular. O grau é o dobro do posto, e o grafo é uma árvore porque o grupo não tem relações.
 
-## Generators
+## Geradores
 
-The rank of a free abelian group equals the number of standard generators. A Cayley graph of \(\mathbb{Z}^n\) therefore has \(n\) generator directions and \(2n\) edges at each vertex.
+O posto de um grupo abeliano livre é igual ao número de geradores padrão. Um grafo de Cayley de \(\mathbb{Z}^n\) tem, portanto, \(n\) direções de geradores e \(2n\) arestas em cada vértice.
 
-To check your understanding, double the dimension, double the rank and count the directions.
+Para verificar seu entendimento, dobre a dimensão, dobre o posto e conte as direções.
 
-The Cayley graph is the group's multiplication table drawn as a metric space.
+O grafo de Cayley é a tabela de multiplicação do grupo desenhada como um espaço métrico.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

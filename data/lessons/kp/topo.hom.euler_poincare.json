@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Alternate the Betti numbers",
-      "Check the sphere",
-      "Check the torus"
+      "Alternar os números de Betti",
+      "Verificar a esfera",
+      "Verificar o toro"
     ]
   },
   {
-    "label": "The torus",
-    "section": "The torus",
+    "label": "O toro",
+    "section": "O toro",
     "subgoals": [
-      "Compute the alternating sum",
-      "Compare with the cell count",
-      "Check the projective plane"
+      "Calcular a soma alternada",
+      "Comparar com a contagem de células",
+      "Verificar o plano projetivo"
     ]
   },
   {
-    "label": "The total Betti number",
-    "section": "The total Betti number",
+    "label": "O número de Betti total",
+    "section": "O número de Betti total",
     "subgoals": [
-      "Sum the Betti numbers",
-      "Check the sphere",
-      "Check the two-torus"
+      "Somar os números de Betti",
+      "Verificar a esfera",
+      "Verificar o toro duplo"
     ]
   }
 ]

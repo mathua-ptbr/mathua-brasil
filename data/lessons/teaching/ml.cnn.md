@@ -1,25 +1,25 @@
-# Convolutional Neural Networks
+# Redes Neurais Convolucionais
 
-**CNN:** Layers that slide small learnable filters over the input, reusing the same weights at every position to detect local patterns, followed by ReLU activations and pooling. Weight sharing makes them the default for image data.
+**CNN:** Camadas que deslizam pequenos filtros treináveis sobre a entrada, reutilizando os mesmos pesos em cada posição para detectar padrões locais, seguidas por ativações ReLU e pooling. O compartilhamento de pesos as torna o padrão para dados de imagem.
 
-## Worked: output size
+## Resolvido: tamanho da saída
 
-Take a $5\times 5$ image, a $3\times 3$ filter, stride 1, no padding:
-1. Slide the filter: it fits at rows 1–3, 2–4, 3–5, 3 positions vertically, 3 horizontally.
-2. In general, $(5-3)/1 + 1 = 3$ positions per side, so the output is $3\times 3$.
-3. Each output cell is one filter placement: 9 multiply-adds, 9 placements, 81 ops total.
+Considere uma imagem $5\times 5$, um filtro $3\times 3$, passo 1, sem preenchimento:
+1. Deslize o filtro: ele cabe nas linhas 1–3, 2–4, 3–5, ou seja, 3 posições na vertical e 3 na horizontal.
+2. Em geral, $(5-3)/1 + 1 = 3$ posições por lado, então a saída é $3\times 3$.
+3. Cada célula da saída corresponde a um posicionamento do filtro: 9 multiplicações e somas, 9 posicionamentos, 81 operações no total.
 
-So convolution arithmetic is placement counting: output size follows from input size, filter size, stride, and padding.
+Assim, a aritmética da convolução é uma contagem de posicionamentos: o tamanho da saída decorre do tamanho da entrada, do tamanho do filtro, do passo e do preenchimento.
 
-## Worked: why sharing saves parameters
+## Resolvido: por que o compartilhamento economiza parâmetros
 
-Take the same $5\times 5$ input mapped to 9 outputs:
-1. Fully connected needs $25\cdot 9 = 225$ weights plus 9 biases, every input-output pair is independent.
-2. A $3\times 3$ convolutional filter needs 9 weights plus 1 bias, reused at all 9 positions.
-3. Fewer parameters means less memorization and translation robustness: the same edge detector fires wherever the edge appears.
+Considere a mesma entrada $5\times 5$ mapeada para 9 saídas:
+1. Uma camada totalmente conectada precisa de $25\cdot 9 = 225$ pesos mais 9 vieses, e cada par entrada-saída é independente.
+2. Um filtro convolucional $3\times 3$ precisa de 9 pesos mais 1 viés, reutilizados nas 9 posições.
+3. Menos parâmetros significa menos memorização e mais robustez à translação: o mesmo detector de bordas é acionado onde quer que a borda apareça.
 
-So sharing trades position-specific freedom for sample efficiency, the right trade wherever location should not matter.
+Assim, o compartilhamento troca a liberdade específica de posição pela eficiência amostral, a troca certa sempre que a localização não deve importar.
 
-## When convolutions are wrong
+## Quando as convoluções estão erradas
 
-On data with no spatial locality (shuffled pixels, tabular features) the locality assumption buys nothing and the constraint only hurts. Convolve where neighbors correlate; use fully connected or attention layers where they do not.
+Em dados sem localidade espacial (pixels embaralhados, atributos tabulares), a hipótese de localidade não traz benefício algum e a restrição apenas prejudica. Use convolução onde os vizinhos se correlacionam; use camadas totalmente conectadas ou de atenção onde isso não ocorre.

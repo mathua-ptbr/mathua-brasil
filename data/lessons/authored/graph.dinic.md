@@ -1,19 +1,19 @@
-# Dinic's algorithm
+# Algoritmo de Dinic
 
-Dinic's algorithm augments along shortest paths in a layered network and finishes in a bounded number of phases.
+O algoritmo de Dinic aumenta ao longo dos caminhos mais curtos em uma rede em camadas e termina em um número limitado de fases.
 
-## The level graph
+## O grafo de níveis
 
-Breadth-first search labels each vertex with its distance from the source. The level graph keeps only edges that advance one level, and a blocking flow saturates every source-sink path in it.
+A busca em largura rotula cada vértice com sua distância a partir da fonte. O grafo de níveis mantém apenas as arestas que avançam um nível, e um fluxo bloqueante satura todos os caminhos da fonte ao sorvedouro nele.
 
-## The phase count
+## A contagem de fases
 
-The distance from source to sink strictly increases after each blocking flow, so there are at most \(n-1\) phases. On a unit-capacity network the bound improves to \(O(\sqrt{E})\) phases.
+A distância da fonte ao sorvedouro aumenta estritamente após cada fluxo bloqueante, então há no máximo \(n-1\) fases. Em uma rede de capacidade unitária, o limite melhora para \(O(\sqrt{E})\) fases.
 
-## The running time
+## O tempo de execução
 
-Each phase costs \(O(VE)\) with a simple blocking-flow routine, giving \(O(V^2E)\) overall. The unit-capacity case runs in \(O(E\sqrt{E})\), which is why Dinic is the default choice for matching as flow.
+Cada fase custa \(O(VE)\) com uma rotina simples de fluxo bloqueante, resultando em \(O(V^2E)\) no total. O caso de capacidade unitária executa em \(O(E\sqrt{E})\), e é por isso que Dinic é a escolha padrão para emparelhamento como fluxo.
 
-To check your understanding, run breadth-first search, see the distance grow and multiply phase cost by phases.
+Para verificar seu entendimento, execute a busca em largura, veja a distância crescer e multiplique o custo da fase pelo número de fases.
 
-Layering turns a flow problem into a sequence of acyclic blocking-flow problems, and each phase raises the shortest path length.
+O particionamento em camadas transforma um problema de fluxo em uma sequência de problemas de fluxo bloqueante acíclicos, e cada fase aumenta o comprimento do caminho mais curto.

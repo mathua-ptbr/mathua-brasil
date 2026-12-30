@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Iterate commutators",
-      "Check normality",
-      "Stop at the trivial group"
+      "Iterar os comutadores",
+      "Verificar a normalidade",
+      "Parar no grupo trivial"
     ]
   },
   {
-    "label": "Solvability",
-    "section": "Solvability",
+    "label": "Solubilidade",
+    "section": "Solubilidade",
     "subgoals": [
-      "Count the steps",
-      "Compare with composition series",
-      "Name the length"
+      "Contar os passos",
+      "Comparar com a série de composição",
+      "Nomear o comprimento"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Check the abelian case",
-      "Compute $S_3$",
-      "Recall $S_n$"
+      "Verificar o caso abeliano",
+      "Calcular $S_3$",
+      "Recordar $S_n$"
     ]
   }
 ]

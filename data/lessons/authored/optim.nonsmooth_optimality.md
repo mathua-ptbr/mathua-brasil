@@ -1,21 +1,21 @@
-# Nonsmooth optimality
+# Otimalidade não suave
 
-When a function has kinks, a zero gradient is not necessary for optimality. The subdifferential replaces the gradient.
+Quando uma função tem quinas, gradiente nulo não é necessário para a otimalidade. O subdiferencial substitui o gradiente.
 
-## The condition
+## A condição
 
-Zero must belong to the subdifferential at an unconstrained minimum. For a smooth function this reduces to a zero gradient.
+O zero deve pertencer ao subdiferencial em um mínimo irrestrito. Para uma função suave, isso se reduz a gradiente nulo.
 
-## Kinks
+## Quinas
 
-At a kink the subdifferential is an interval or a set. An optimum can sit exactly at the kink with no gradient defined there.
+Em uma quina, o subdiferencial é um intervalo ou um conjunto. Um ótimo pode estar exatamente na quina, sem gradiente definido ali.
 
-## Constrained form
+## Forma com restrições
 
-With constraints the condition combines the subdifferential with the normal cone of the feasible set. The sum must contain zero.
+Com restrições, a condição combina o subdiferencial com o cone normal do conjunto viável. A soma deve conter o zero.
 
-To check your understanding, check zero membership, compute a subdifferential and form a normal cone.
+Para verificar seu entendimento, verifique a pertinência do zero, calcule um subdiferencial e forme um cone normal.
 
-Nonsmooth optimality replaces an equation with a set-membership test.
+A otimalidade não suave substitui uma equação por um teste de pertinência a um conjunto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

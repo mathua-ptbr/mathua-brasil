@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction of the 2x2 transfer matrix",
-    "section": "Construction of the 2x2 transfer matrix",
+    "label": "Construção da matriz de transferência 2x2",
+    "section": "Construção da matriz de transferência 2x2",
     "subgoals": [
-      "Construct the 2x2 transfer matrix T from coupling J, magnetic field h and inverse temperature beta",
-      "Compute finite-ring partition functions Z_N^per = lambda_+^N + lambda_-^N from trace powers",
-      "Contrast periodic ring partition functions with open-chain free-boundary partition functions"
+      "Construir a matriz de transferência 2x2 T a partir do acoplamento J, do campo magnético h e da temperatura inversa beta",
+      "Calcular as funções de partição do anel finito Z_N^per = lambda_+^N + lambda_-^N a partir das potências do traço",
+      "Contrastar as funções de partição do anel periódico com as funções de partição da cadeia aberta com fronteira livre"
     ]
   },
   {
-    "label": "Exact eigenvalues and analyticity of the free energy",
-    "section": "Exact eigenvalues and analyticity of the free energy",
+    "label": "Autovalores exatos e analiticidade da energia livre",
+    "section": "Autovalores exatos e analiticidade da energia livre",
     "subgoals": [
-      "Compute exact transfer-matrix eigenvalues lambda_+/- at zero and nonzero magnetic field",
-      "Apply Perron-Frobenius positivity to prove strict gap lambda_+ > |lambda_-| and analyticity of psi(beta, h)",
-      "Compute exact zero-field free energy and internal energy per spin in the thermodynamic limit"
+      "Calcular os autovalores exatos da matriz de transferência lambda_+/- com campo magnético nulo e não nulo",
+      "Aplicar a positividade de Perron-Frobenius para provar o gap estrito lambda_+ > |lambda_-| e a analiticidade de psi(beta, h)",
+      "Calcular a energia livre exata com campo nulo e a energia interna por spin no limite termodinâmico"
     ]
   },
   {
-    "label": "Spin correlations and exponential correlation length",
-    "section": "Spin correlations and exponential correlation length",
+    "label": "Correlações de spin e comprimento de correlação exponencial",
+    "section": "Correlações de spin e comprimento de correlação exponencial",
     "subgoals": [
-      "Compute infinite-chain two-point correlations <sigma_0 sigma_r> = (lambda_- / lambda_+)^r = tanh(beta J)^r",
-      "Compute the correlation length xi = 1 / ln(lambda_+ / |lambda_-|) and its low-temperature divergence",
-      "Explain why finite-range 1D models have no T > 0 phase transition whereas long-range 1/r^alpha models do"
+      "Calcular as correlações de dois pontos da cadeia infinita <sigma_0 sigma_r> = (lambda_- / lambda_+)^r = tanh(beta J)^r",
+      "Calcular o comprimento de correlação xi = 1 / ln(lambda_+ / |lambda_-|) e sua divergência a baixas temperaturas",
+      "Explicar por que modelos unidimensionais de alcance finito não têm transição de fase para T > 0, enquanto modelos de alcance longo 1/r^alpha têm"
     ]
   }
 ]

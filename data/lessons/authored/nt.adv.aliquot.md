@@ -1,17 +1,17 @@
-# Aliquot sums
+# Somas de alíquotas
 
-The aliquot sum adds the proper divisors of a number. It separates numbers into perfect, abundant and deficient classes and begins the study of amicable pairs.
+A soma de alíquotas adiciona os divisores próprios de um número. Ela separa os números nas classes perfeito, abundante e deficiente e inicia o estudo dos pares amigáveis.
 
-## Proper divisors
+## Divisores próprios
 
-A proper divisor is a positive divisor smaller than the number. Summing them gives the aliquot sum s of n. The number itself is excluded, which is why a perfect number has s equal to n.
+Um divisor próprio é um divisor positivo menor que o número. Somá-los dá a soma de alíquotas s de n. O próprio número é excluído, e é por isso que um número perfeito tem s igual a n.
 
-## Perfect, abundant and deficient
+## Perfeito, abundante e deficiente
 
-A number is perfect when its proper divisors sum to itself. It is abundant when the sum is larger and deficient when the sum is smaller. The comparison is always between s of n and n.
+Um número é perfeito quando seus divisores próprios somam o próprio número. Ele é abundante quando a soma é maior e deficiente quando a soma é menor. A comparação é sempre entre s de n e n.
 
-## The full divisor sum
+## A soma completa dos divisores
 
-The sum of all divisors is the aliquot sum plus the number. It is written sigma of n. Factoring n turns sigma into a product of geometric series, which is faster than listing every divisor.
+A soma de todos os divisores é a soma de alíquotas mais o número. Ela é escrita como sigma de n. Fatorar n transforma sigma em um produto de séries geométricas, o que é mais rápido do que listar todos os divisores.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, para que os três movimentos permaneçam conectados.

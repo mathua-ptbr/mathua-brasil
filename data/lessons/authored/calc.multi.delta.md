@@ -1,27 +1,27 @@
-# The Dirac delta in several variables
+# O delta de Dirac em várias variáveis
 
-The Dirac delta in several variables is a unit source concentrated at a point.
+O delta de Dirac em várias variáveis é uma fonte unitária concentrada em um ponto.
 
-## The defining property
+## A propriedade que o define
 
-Integrating \(\delta(x-a)\) against a test function returns the value at \(a\).
+Integrar \(\delta(x-a)\) contra uma função teste retorna o valor em \(a\).
 
-In two variables the delta is a product of one-dimensional deltas, so the total mass is 1. Integrating \(\delta(x-a)\delta(y-b)\phi(x,y)\) over the plane gives \(\phi(a,b)\), the value at the chosen point.
+Em duas variáveis o delta é um produto de deltas unidimensionais, então a massa total é 1. Integrar \(\delta(x-a)\delta(y-b)\phi(x,y)\) sobre o plano dá \(\phi(a,b)\), o valor no ponto escolhido.
 
-For \(\phi=1+x+y\) at the point \((1,2)\) the result is 4.
+Para \(\phi=1+x+y\) no ponto \((1,2)\) o resultado é 4.
 
-## Scaling and translation
+## Escala e translação
 
-Scaling brings the absolute value of the Jacobian determinant, so in \(n\) dimensions \(\delta(cx)\) equals \(\delta(x)/|c|^{n}\).
+A escala traz o valor absoluto do determinante jacobiano, então em \(n\) dimensões \(\delta(cx)\) é igual a \(\delta(x)/|c|^{n}\).
 
-Translation moves the point without changing the mass. In the plane \(\delta(2x)\) contributes a factor \(1/4\), so its integral against the constant 8 is 2.
+A translação move o ponto sem alterar a massa. No plano \(\delta(2x)\) contribui com um fator \(1/4\), então sua integral contra a constante 8 é 2.
 
-## The delta as a measure
+## O delta como medida
 
-The delta is a measure that gives mass 1 to any set containing the origin and 0 to any set avoiding it.
+O delta é uma medida que atribui massa 1 a qualquer conjunto que contenha a origem e 0 a qualquer conjunto que a evite.
 
-Composing with a smooth function \(g\) produces a measure on the level set, weighted by \(1/|\nabla g|\). For \(g=x^{2}+y^{2}-1\) the level set is the unit circle, where \(|\nabla g|=2\).
+Compor com uma função suave \(g\) produz uma medida sobre o conjunto de nível, ponderada por \(1/|\nabla g|\). Para \(g=x^{2}+y^{2}-1\) o conjunto de nível é a circunferência unitária, onde \(|\nabla g|=2\).
 
-The mass there is the length \(2\pi\) divided by 2, which is \(\pi\).
+A massa ali é o comprimento \(2\pi\) dividido por 2, que é \(\pi\).
 
-The measure reading is the one that survives approximation.
+A leitura como medida é a que sobrevive à aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Start from tensors",
-      "Impose commutativity",
-      "Take the quotient"
+      "Partir dos tensores",
+      "Impor a comutatividade",
+      "Tomar o quociente"
     ]
   },
   {
-    "label": "Graded pieces",
-    "section": "Graded pieces",
+    "label": "Pedaços graduados",
+    "section": "Partes graduadas",
     "subgoals": [
-      "Count monomials",
-      "Apply stars and bars",
-      "Check a small case"
+      "Contar monômios",
+      "Aplicar estrelas e barras",
+      "Verificar um caso pequeno"
     ]
   },
   {
-    "label": "Polynomial model",
-    "section": "Polynomial model",
+    "label": "Modelo polinomial",
+    "section": "Modelo polinomial",
     "subgoals": [
-      "Choose a basis",
-      "Name the variables",
-      "Compare dimensions"
+      "Escolher uma base",
+      "Nomear as variáveis",
+      "Comparar dimensões"
     ]
   }
 ]

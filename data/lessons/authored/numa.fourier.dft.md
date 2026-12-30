@@ -1,27 +1,27 @@
-# The discrete Fourier transform
+# A transformada discreta de Fourier
 
-The discrete Fourier transform writes a finite signal as a sum of complex exponentials. Each coefficient measures one frequency.
+A transformada discreta de Fourier escreve um sinal finito como uma soma de exponenciais complexas. Cada coeficiente mede uma frequência.
 
-## The transform
+## A transformada
 
-For a length-\(N\) signal, \(X_k=\sum_{n=0}^{N-1}x_n e^{-2\pi i kn/N}\). The index \(k\) labels the frequency.
+Para um sinal de comprimento \(N\), \(X_k=\sum_{n=0}^{N-1}x_n e^{-2\pi i kn/N}\). O índice \(k\) rotula a frequência.
 
-The zero-frequency coefficient \(X_0\) is the sum of the samples. It measures the average or DC level.
+O coeficiente de frequência zero \(X_0\) é a soma das amostras. Ele mede o nível médio ou DC.
 
-The transform is linear, so the DFT of a sum is the sum of the DFTs.
+A transformada é linear, então a DFT de uma soma é a soma das DFTs.
 
-## Special coefficients
+## Coeficientes especiais
 
-At \(k=N/2\), the exponential alternates sign. The coefficient is the alternating sum of the samples.
+Em \(k=N/2\), a exponencial alterna de sinal. O coeficiente é a soma alternada das amostras.
 
-For a real signal, the remaining coefficients come in conjugate pairs. The transform still has \(N\) complex outputs.
+Para um sinal real, os coeficientes restantes vêm em pares conjugados. A transformada ainda tem \(N\) saídas complexas.
 
-The Nyquist coefficient is real for a real signal, which is why it can be read as an alternating sum.
+O coeficiente de Nyquist é real para um sinal real, e é por isso que ele pode ser lido como uma soma alternada.
 
-## Computational cost
+## Custo computacional
 
-A direct evaluation of all \(N\) outputs costs \(N^2\) complex multiplications. The FFT reduces that to order \(N\log N\).
+Uma avaliação direta de todas as \(N\) saídas custa \(N^2\) multiplicações complexas. A FFT reduz isso para a ordem de \(N\log N\).
 
-The DFT is the mathematical object. The FFT is an algorithm for computing it quickly.
+A DFT é o objeto matemático. A FFT é um algoritmo para calculá-la rapidamente.
 
-The saving matters most when \(N\) is large, which is why real-time signal processing depends on the FFT.
+A economia é mais importante quando \(N\) é grande, e é por isso que o processamento de sinais em tempo real depende da FFT.

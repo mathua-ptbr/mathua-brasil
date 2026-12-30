@@ -1,19 +1,19 @@
-# Differentiable layers
+# Camadas diferenciáveis
 
-A differentiable layer is a building block whose output is defined by an optimisation or a fixed point rather than by an explicit formula. The layer is trained end to end because its derivative is available.
+Uma camada diferenciável é um bloco de construção cuja saída é definida por uma otimização ou por um ponto fixo, e não por uma fórmula explícita. A camada é treinada de ponta a ponta porque sua derivada está disponível.
 
-## Construction
+## Construção
 
-The layer states an inner problem whose data depend on the input. The forward pass solves it, and the backward pass differentiates the solution through the optimality conditions.
+A camada enuncia um problema interno cujos dados dependem da entrada. A passagem direta o resolve, e a passagem reversa diferencia a solução por meio das condições de otimalidade.
 
-## The examples
+## Os exemplos
 
-Sparse coding, projection onto a convex set and equilibrium models are all differentiable layers. A projection layer is a quadratic program whose derivative is a linear system on the active set.
+Codificação esparsa, projeção sobre um conjunto convexo e modelos de equilíbrio são todos camadas diferenciáveis. Uma camada de projeção é um problema de programação quadrática cuja derivada é um sistema linear sobre o conjunto ativo.
 
-## The design constraint
+## A restrição de projeto
 
-The inner problem must be strictly convex or otherwise have a unique solution, because a nonunique solution has no well-defined derivative. Regularisation is what makes the layer well posed.
+O problema interno deve ser estritamente convexo ou, de outro modo, ter solução única, porque uma solução não única não tem derivada bem definida. A regularização é o que torna a camada bem posta.
 
-To check your understanding, define an inner problem, name sparse coding and require uniqueness.
+Para verificar sua compreensão, defina um problema interno, nomeie a codificação esparsa e exija unicidade.
 
-A differentiable layer is an optimisation embedded in a network, and uniqueness of its inner solution is the condition that makes it trainable.
+Uma camada diferenciável é uma otimização embutida em uma rede, e a unicidade de sua solução interna é a condição que a torna treinável.

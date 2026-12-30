@@ -1,21 +1,21 @@
-# Eigenfunction expansions
+# Expansões em autofunções
 
-Sturm-Liouville problems supply a complete orthogonal family, so a boundary-value solution is a sum of eigenfunctions. The coefficients come from integrating the data against each eigenfunction.
+Problemas de Sturm-Liouville fornecem uma família ortogonal completa, de modo que a solução de um problema de contorno é uma soma de autofunções. Os coeficientes vêm da integração dos dados contra cada autofunção.
 
-## The zeros
+## Os zeros
 
-On an interval of length \(L\), the \(n\)-th sine eigenfunction has \(n-1\) interior zeros. Counting zeros is a quick way to identify which mode a plot shows.
+Em um intervalo de comprimento \(L\), a \(n\)-ésima autofunção seno tem \(n-1\) zeros interiores. Contar zeros é uma maneira rápida de identificar qual modo um gráfico mostra.
 
-## The coefficients
+## Os coeficientes
 
-A truncated expansion with \(N\) terms has \(N\) coefficients. Each coefficient is an inner product of the data with its eigenfunction, divided by the norm of that eigenfunction.
+Uma expansão truncada com \(N\) termos tem \(N\) coeficientes. Cada coeficiente é um produto interno dos dados com sua autofunção, dividido pela norma dessa autofunção.
 
-## The norm
+## A norma
 
-For \(\sin(n\pi x/L)\) on \([0,L]\), the integral of the square is \(L/2\). That constant normalises every coefficient and never depends on \(n\).
+Para \(\sin(n\pi x/L)\) em \([0,L]\), a integral do quadrado é \(L/2\). Essa constante normaliza cada coeficiente e nunca depende de \(n\).
 
-To check your understanding, count interior zeros, count the terms and square the sine.
+Para verificar seu entendimento, conte os zeros interiores, conte os termos e eleve o seno ao quadrado.
 
-A boundary-value solution is a sum of orthogonal eigenfunctions.
+A solução de um problema de contorno é uma soma de autofunções ortogonais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

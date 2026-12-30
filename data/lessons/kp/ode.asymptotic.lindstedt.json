@@ -1,29 +1,29 @@
 [
   {
-    "label": "Strained coordinate",
-    "section": "Strained coordinate",
+    "label": "Coordenada distorcida",
+    "section": "Coordenada distendida",
     "subgoals": [
-      "Rescale time by the frequency",
-      "Expand the frequency",
-      "Substitute into the equation"
+      "Reescalar o tempo pela frequência",
+      "Expandir a frequência",
+      "Substituir na equação"
     ]
   },
   {
-    "label": "Choosing the frequency correction",
-    "section": "Choosing the frequency correction",
+    "label": "Escolha da correção de frequência",
+    "section": "Escolha da correção de frequência",
     "subgoals": [
-      "Find the resonant term",
-      "Set it to zero",
-      "Solve for the correction"
+      "Encontrar o termo ressonante",
+      "Igualá-lo a zero",
+      "Resolver para a correção"
     ]
   },
   {
-    "label": "The result",
-    "section": "The result",
+    "label": "O resultado",
+    "section": "O resultado",
     "subgoals": [
-      "Write the period",
-      "Compare with the linear period",
-      "Read the amplitude dependence"
+      "Escrever o período",
+      "Comparar com o período linear",
+      "Ler a dependência da amplitude"
     ]
   }
 ]

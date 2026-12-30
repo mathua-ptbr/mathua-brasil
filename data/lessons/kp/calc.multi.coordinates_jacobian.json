@@ -1,49 +1,49 @@
 [
   {
-    "label": "Cylindrical",
-    "section": "Cylindrical",
+    "label": "Cilíndricas",
+    "section": "Cilíndricas",
     "subgoals": [
-      "Write the cylindrical volume element",
-      "Explain the r factor",
-      "Evaluate it at a radius"
+      "Escrever o elemento de volume em coordenadas cilíndricas",
+      "Explicar o fator r",
+      "Calculá-lo em um raio"
     ],
     "visual": {
       "type": "calc.region",
-      "title": "The r in r dr dθ",
-      "caption": "In polar coordinates equal steps in r and θ do not sweep equal areas. Cells near the origin are small, which is exactly what the factor r accounts for.",
+      "title": "O r em r dr dθ",
+      "caption": "Em coordenadas polares, passos iguais em r e θ não varrem áreas iguais. As células próximas à origem são pequenas, e é exatamente isso que o fator r leva em conta.",
       "params": {
         "region": "polar",
         "density": "one",
         "n": 16
       },
       "predict": {
-        "question": "In polar coordinates the area element dx dy becomes:",
+        "question": "Em coordenadas polares, o elemento de área dx dy se torna:",
         "options": [
           "dr dθ",
           "r dr dθ",
           "r² dr dθ"
         ],
         "answer": 1,
-        "explain": "The Jacobian of (r, θ) is r, so dx dy = r dr dθ. The quarter disk area is π/4."
+        "explain": "O jacobiano de (r, θ) é r, então dx dy = r dr dθ. A área do quarto de disco é π/4."
       }
     }
   },
   {
-    "label": "Spherical",
-    "section": "Spherical",
+    "label": "Esféricas",
+    "section": "Esféricas",
     "subgoals": [
-      "Write the spherical volume element",
-      "Explain the sine",
-      "Evaluate it at a radius and angle"
+      "Escrever o elemento de volume em coordenadas esféricas",
+      "Explicar o seno",
+      "Calculá-lo em um raio e um ângulo"
     ]
   },
   {
-    "label": "Choosing coordinates",
-    "section": "Choosing coordinates",
+    "label": "Escolha das coordenadas",
+    "section": "Escolha das coordenadas",
     "subgoals": [
-      "Match a region to a coordinate system",
-      "State why the region's limits matter",
-      "Name the usual mistake"
+      "Associar uma região a um sistema de coordenadas",
+      "Explicar por que os limites da região importam",
+      "Nomear o erro mais comum"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The ansatz",
-    "section": "The ansatz",
+    "label": "A hipótese de forma",
+    "section": "A proposta de solução",
     "subgoals": [
-      "Write the exponential ansatz",
-      "Expand the phase",
-      "Collect the orders"
+      "Escrever a hipótese de forma exponencial",
+      "Expandir a fase",
+      "Coletar as ordens"
     ]
   },
   {
-    "label": "Eikonal and transport",
-    "section": "Eikonal and transport",
+    "label": "Eikonal e transporte",
+    "section": "Eikonal e transporte",
     "subgoals": [
-      "Solve the eikonal equation",
-      "Write the transport equation",
-      "Read the amplitude"
+      "Resolver a equação eikonal",
+      "Escrever a equação de transporte",
+      "Ler a amplitude"
     ]
   },
   {
-    "label": "Breakdown at turning points",
-    "section": "Breakdown at turning points",
+    "label": "Colapso nos pontos de retorno",
+    "section": "Colapso nos pontos de retorno",
     "subgoals": [
-      "Find where the coefficient vanishes",
-      "See the amplitude diverge",
-      "Name the local model"
+      "Encontrar onde o coeficiente se anula",
+      "Ver a amplitude divergir",
+      "Nomear o modelo local"
     ]
   }
 ]

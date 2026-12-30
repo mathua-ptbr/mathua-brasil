@@ -1,15 +1,15 @@
-# Countable Sets
+# Conjuntos Enumeráveis
 
-**Countable:** a set is countable when it is finite or can be listed as a sequence, so that every element appears at some position and no element is left out.
+**Enumerável:** um conjunto é enumerável quando é finito ou pode ser listado como uma sequência, de modo que todo elemento apareça em alguma posição e nenhum elemento fique de fora.
 
-## Listing a set
+## Listar um conjunto
 
-A set is countable when it is finite or can be put into a one-to-one correspondence with the natural numbers. The list is the whole content of countability: each element is assigned a position, and the assignment can be read backwards to recover the element. The integers are countable by listing zero, then one, then minus one, then two, then minus two, weaving the two directions together. A single explicit listing is enough to prove a set countable.
+Um conjunto é enumerável quando é finito ou pode ser colocado em correspondência biunívoca com os números naturais. A lista é todo o conteúdo da enumerabilidade: cada elemento recebe uma posição, e a atribuição pode ser lida de trás para frente para recuperar o elemento. Os números inteiros são enumeráveis listando zero, depois um, depois menos um, depois dois, depois menos dois, entrelaçando as duas direções. Uma única listagem explícita é suficiente para provar que um conjunto é enumerável.
 
-## Closure properties
+## Propriedades de fechamento
 
-Countable sets behave well under the usual constructions. Every subset of a countable set is countable, and the product of two countable sets is countable by walking the grid of pairs along its diagonals. A countable union of countable sets is countable by the same diagonal sweep, and this extends to any finite number of factors. These closure properties are the practical tools: they let a complicated set be shown countable by expressing it as a countable union of simple pieces.
+Os conjuntos enumeráveis se comportam bem sob as construções usuais. Todo subconjunto de um conjunto enumerável é enumerável, e o produto de dois conjuntos enumeráveis é enumerável percorrendo a grade de pares ao longo de suas diagonais. Uma união enumerável de conjuntos enumeráveis é enumerável pela mesma varredura diagonal, e isso se estende a qualquer número finito de fatores. Essas propriedades de fechamento são as ferramentas práticas: elas permitem mostrar que um conjunto complicado é enumerável expressando-o como uma união enumerável de partes simples.
 
-## The algebraic numbers
+## Os números algébricos
 
-An algebraic number is a root of a polynomial with integer coefficients. To show the algebraic numbers are countable, group the polynomials by degree and by the size of their coefficients. For each fixed degree and coefficient bound there are finitely many polynomials, and each has finitely many roots, so each group is finite. The groups are indexed by pairs of natural numbers, so the whole collection is a countable union of finite sets and hence countable. The transcendental numbers are what remains of the reals.
+Um número algébrico é raiz de um polinômio com coeficientes inteiros. Para mostrar que os números algébricos são enumeráveis, agrupe os polinômios por grau e pelo tamanho de seus coeficientes. Para cada grau fixado e cada limite de coeficientes há finitos polinômios, e cada um tem finitas raízes, logo cada grupo é finito. Os grupos são indexados por pares de números naturais, então toda a coleção é uma união enumerável de conjuntos finitos e, portanto, enumerável. Os números transcendentes são o que resta dos reais.

@@ -1,19 +1,19 @@
-# Girth of a Graph
+# Cintura de um Grafo
 
-## The Shortest Cycle
+## O Ciclo Mais Curto
 
-The girth of a graph is the length of its shortest cycle. A tree has no cycles, so its girth is infinite by convention. In a graph with cycles, the girth measures how far the graph is from being a tree.
+A cintura de um grafo é o comprimento do seu ciclo mais curto. Uma árvore não tem ciclos, então sua cintura é infinita por convenção. Em um grafo com ciclos, a cintura mede o quão distante o grafo está de ser uma árvore.
 
-Every cycle contains a shortest cycle, so a finite graph with at least one cycle has a well-defined girth. The value is always at least three, because simple graphs have no cycles of length one or two.
+Todo ciclo contém um ciclo mais curto, então um grafo finito com pelo menos um ciclo tem uma cintura bem definida. O valor é sempre pelo menos três, porque grafos simples não têm ciclos de comprimento um ou dois.
 
-## Girth of Common Families
+## Cintura de Famílias Comuns
 
-A cycle graph C_n has girth n, since its only cycle is the whole graph. A complete graph K_n with n at least three has girth three, because any three vertices form a triangle. A complete bipartite graph K_{m,n} with both parts of size at least two has girth four.
+Um grafo de ciclo C_n tem cintura n, já que seu único ciclo é o grafo inteiro. Um grafo completo K_n com n pelo menos três tem cintura três, porque quaisquer três vértices formam um triângulo. Um grafo bipartido completo K_{m,n} com ambas as partes de tamanho pelo menos dois tem cintura quatro.
 
-These examples show that adding edges generally lowers the girth until triangles or quadrilaterals appear. Graphs with large girth and many edges are important in extremal graph theory and in the design of expanders.
+Esses exemplos mostram que adicionar arestas geralmente diminui a cintura até que triângulos ou quadriláteros apareçam. Grafos com cintura grande e muitas arestas são importantes na teoria extremal dos grafos e no projeto de expansores.
 
-## Bipartite Graphs
+## Grafos Bipartidos
 
-A graph is bipartite exactly when it has no odd cycle. Its girth is therefore even whenever the graph contains a cycle. The smallest possible value in a bipartite graph with a cycle is four.
+Um grafo é bipartido exatamente quando não tem ciclo ímpar. Sua cintura é, portanto, par sempre que o grafo contém um ciclo. O menor valor possível em um grafo bipartido com um ciclo é quatro.
 
-Checking bipartiteness with a two-coloring also detects odd cycles, so it can certify that the girth is not three. For small graphs, a breadth-first search finds the shortest cycle directly.
+Verificar a bipartição com uma duas-coloração também detecta ciclos ímpares, então pode certificar que a cintura não é três. Para grafos pequenos, uma busca em largura encontra o ciclo mais curto diretamente.

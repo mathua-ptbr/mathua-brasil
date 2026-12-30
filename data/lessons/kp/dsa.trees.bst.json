@@ -1,29 +1,29 @@
 [
   {
-    "label": "The BST invariant",
-    "section": "The BST invariant",
+    "label": "A invariante da ABB",
+    "section": "O invariante da ABB",
     "subgoals": [
-      "Check a node against its ancestor range",
-      "Test the invariant globally",
-      "Use inorder order as a witness"
+      "Verificar um nó em relação ao intervalo de seus ancestrais",
+      "Testar a invariante globalmente",
+      "Usar a ordem em percurso em ordem como testemunho"
     ]
   },
   {
-    "label": "Search and insertion",
-    "section": "Search and insertion",
+    "label": "Busca e inserção",
+    "section": "Busca e inserção",
     "subgoals": [
-      "Follow one root-to-leaf path",
-      "Count the comparisons",
-      "Attach a new key at a leaf"
+      "Percorrer um único caminho da raiz até uma folha",
+      "Contar as comparações",
+      "Anexar uma nova chave em uma folha"
     ]
   },
   {
-    "label": "Deletion and height",
-    "section": "Deletion and height",
+    "label": "Remoção e altura",
+    "section": "Remoção e altura",
     "subgoals": [
-      "Handle a leaf and a single child",
-      "Replace a two-child node by its successor",
-      "Relate height to the worst-case cost"
+      "Tratar uma folha e um nó com um único filho",
+      "Substituir um nó com dois filhos por seu sucessor",
+      "Relacionar a altura ao custo no pior caso"
     ]
   }
 ]

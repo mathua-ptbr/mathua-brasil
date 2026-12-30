@@ -1,41 +1,41 @@
-# Bandlimited channels and the Shannon-Hartley theorem
+# Canais de banda limitada e o teorema de Shannon-Hartley
 
-The Shannon-Hartley theorem translates the discrete-time AWGN capacity into a continuous waveform bandwidth and power formula. It gives the maximum reliable bit rate of a bandlimited additive Gaussian noise channel with a given signal-to-noise ratio.
+O teorema de Shannon-Hartley traduz a capacidade AWGN em tempo discreto para uma fórmula contínua de largura de banda e potência de forma de onda. Ele fornece a taxa de bits confiável máxima de um canal de banda limitada com ruído gaussiano aditivo para uma dada relação sinal-ruído.
 
-## Bandlimited waveform channel and sampling
+## Canal de forma de onda de banda limitada e amostragem
 
-A continuous-time channel is bandlimited to bandwidth $B$ hertz when its frequency response vanishes outside $[-B,B]$. By the sampling theorem a signal bandlimited to $B$ is determined by $2B$ real samples per second. If the channel adds white Gaussian noise with power spectral density $N_0/2$ over the band, the noise power in the band is $N=N_0 B$ and each of the $2B$ real dimensions per second has noise variance $N/(2B)$. The average signal power constraint $S$ distributes as $S/(2B)$ per real dimension.
+Um canal de tempo contínuo tem banda limitada à largura de banda $B$ hertz quando sua resposta em frequência se anula fora de $[-B,B]$. Pelo teorema da amostragem, um sinal de banda limitada a $B$ é determinado por $2B$ amostras reais por segundo. Se o canal adiciona ruído gaussiano branco com densidade espectral de potência $N_0/2$ sobre a banda, a potência do ruído na banda é $N=N_0 B$ e cada uma das $2B$ dimensões reais por segundo tem variância de ruído $N/(2B)$. A restrição de potência média de sinal $S$ distribui-se como $S/(2B)$ por dimensão real.
 
-## Derivation of the Shannon-Hartley formula
+## Dedução da fórmula de Shannon-Hartley
 
-Each real dimension is an AWGN channel with signal power $S/(2B)$ and noise variance $N/(2B)$, so its capacity is
-$$\tfrac12\log_2\left(1+\frac{S}{N}\right)\text{ bits per dimension}.$$
-Multiplying by $2B$ dimensions per second gives
-$$C=B\log_2\left(1+\frac SN\right)\text{ bits per second}.$$
-The spectral efficiency is $C/B=\log_2(1+S/N)$ bits per second per hertz. When the noise is white and signal power is fixed, $N=N_0B$ grows with bandwidth, so capacity approaches $S/N_0\log_2 e$ as $B\to\infty$ rather than growing without bound.
+Cada dimensão real é um canal AWGN com potência de sinal $S/(2B)$ e variância de ruído $N/(2B)$, de modo que sua capacidade é
+$$\tfrac12\log_2\left(1+\frac{S}{N}\right)\text{ bits por dimensão}.$$
+Multiplicando por $2B$ dimensões por segundo, obtém-se
+$$C=B\log_2\left(1+\frac SN\right)\text{ bits por segundo}.$$
+A eficiência espectral é $C/B=\log_2(1+S/N)$ bits por segundo por hertz. Quando o ruído é branco e a potência de sinal é fixa, $N=N_0B$ cresce com a largura de banda, de modo que a capacidade tende a $S/N_0\log_2 e$ quando $B\to\infty$, em vez de crescer sem limite.
 
-## Bandwidth, power and required rate
+## Largura de banda, potência e taxa necessária
 
-Solving for bandwidth gives the minimum required bandwidth for a target bit rate $R$ and SNR:
+Resolvendo para a largura de banda, obtém-se a largura de banda mínima necessária para uma taxa de bits alvo $R$ e uma SNR:
 $$B_{\min}=\frac{R}{\log_2(1+S/N)}.$$
-Increasing bandwidth at fixed signal power increases capacity less than linearly because bandwidth also admits more noise. Increasing signal power increases $\log_2(1+S/N)$, which grows logarithmically for large SNR. The formula assumes ideal brick-wall bandlimiting, Gaussian noise and arbitrarily powerful coding with long blocks and no delay constraint.
+Aumentar a largura de banda com potência de sinal fixa aumenta a capacidade menos que linearmente, porque a largura de banda também admite mais ruído. Aumentar a potência de sinal aumenta $\log_2(1+S/N)$, que cresce logaritmicamente para SNR grande. A fórmula pressupõe limitação de banda ideal do tipo parede de tijolos, ruído gaussiano e codificação arbitrariamente potente com blocos longos e sem restrição de atraso.
 
-## Worked example
+## Exemplo resolvido
 
-Take a bandlimited channel with bandwidth $B=1000$ Hz and signal-to-noise ratio $S/N=15$. Its capacity is
-$$C=1000\log_2(1+15)=1000\cdot 4=4000\text{ bits per second}.$$
-The spectral efficiency is $C/B=4$ bits per second per hertz. If the requirement is $R=8000$ bits per second at SNR $S/N=3$, then $\log_2(1+3)=2$ and the required bandwidth is
+Considere um canal de banda limitada com largura de banda $B=1000$ Hz e relação sinal-ruído $S/N=15$. Sua capacidade é
+$$C=1000\log_2(1+15)=1000\cdot 4=4000\text{ bits por segundo}.$$
+A eficiência espectral é $C/B=4$ bits por segundo por hertz. Se o requisito é $R=8000$ bits por segundo com SNR $S/N=3$, então $\log_2(1+3)=2$ e a largura de banda necessária é
 $$B=\frac{8000}{2}=4000\text{ Hz}.$$
-Doubling bandwidth from 1000 Hz to 2000 Hz at fixed signal power and constant noise spectral density changes the ratio $S/N$ because $N=N_0B$ doubles, so capacity does not simply double.
+Dobrar a largura de banda de 1000 Hz para 2000 Hz com potência de sinal fixa e densidade espectral de ruído constante altera a razão $S/N$ porque $N=N_0B$ dobra, de modo que a capacidade não simplesmente dobra.
 
-## Counterexample
+## Contraexemplo
 
-The formula does not allow arbitrary capacity growth by bandwidth alone. Fix signal power $S$ and noise spectral density $N_0$ so $N=N_0B$. Then as $B\to\infty$ the capacity $B\log_2(1+S/(N_0B))$ tends to $(S/N_0)\log_2 e\approx 1.4427\,S/N_0$, a finite limit. Claiming that infinitely wide bandwidth gives infinite capacity at finite power contradicts the power-bandwidth tradeoff and the Shannon limit on energy per bit.
+A fórmula não permite crescimento arbitrário da capacidade apenas pela largura de banda. Fixe a potência de sinal $S$ e a densidade espectral de ruído $N_0$ de modo que $N=N_0B$. Então, quando $B\to\infty$, a capacidade $B\log_2(1+S/(N_0B))$ tende a $(S/N_0)\log_2 e\approx 1{,}4427\,S/N_0$, um limite finito. Afirmar que uma largura de banda infinitamente ampla fornece capacidade infinita com potência finita contradiz o compromisso entre potência e largura de banda e o limite de Shannon sobre a energia por bit.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to insert decibels directly for $S/N$ or to mix bandwidth in kilohertz with rate in bits per second without unit conversion. Another error is to assume $N$ is fixed when bandwidth changes in a white-noise model; for fixed spectral density the total noise power scales with bandwidth, which is exactly what produces the finite infinite-bandwidth limit.
+Um erro comum é inserir decibéis diretamente para $S/N$ ou misturar largura de banda em quilohertz com taxa em bits por segundo sem conversão de unidades. Outro erro é supor que $N$ é fixo quando a largura de banda muda em um modelo de ruído branco; para densidade espectral fixa, a potência total de ruído escala com a largura de banda, que é exatamente o que produz o limite finito de largura de banda infinita.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on AWGN capacity and Fourier frequency concepts and leads to power-bandwidth tradeoffs and parallel frequency-selective channels.
+Esta aula baseia-se nos conceitos de capacidade AWGN e de frequência de Fourier e leva aos compromissos entre potência e largura de banda e a canais paralelos seletivos em frequência.

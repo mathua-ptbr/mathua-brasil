@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test the curvature",
-    "section": "Testing strict convexity",
+    "label": "Testar a curvatura",
+    "section": "Testando a convexidade estrita",
     "subgoals": [
-      "use the second derivative in one variable",
-      "use positive definiteness for a quadratic",
-      "find a pair with equality to disprove"
+      "usar a segunda derivada em uma variável",
+      "usar a definição positiva para uma quadrática",
+      "encontrar um par com igualdade para refutar"
     ]
   },
   {
-    "label": "Count the minimizers",
-    "section": "Counting minimizers",
+    "label": "Contar os minimizadores",
+    "section": "Contando minimizadores",
     "subgoals": [
-      "relate strict convexity to uniqueness",
-      "describe a convex minimizer set",
-      "recognise a flat valley"
+      "relacionar convexidade estrita à unicidade",
+      "descrever um conjunto convexo de minimizadores",
+      "reconhecer um vale plano"
     ]
   },
   {
-    "label": "Apply the midpoint inequality",
-    "section": "The midpoint inequality",
+    "label": "Aplicar a desigualdade do ponto médio",
+    "section": "A desigualdade do ponto médio",
     "subgoals": [
-      "evaluate at two points and the midpoint",
-      "compare the midpoint value with the average",
-      "read the gap as local curvature"
+      "calcular o valor em dois pontos e no ponto médio",
+      "comparar o valor do ponto médio com a média",
+      "interpretar a diferença como curvatura local"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dynamic lot-sizing model",
-    "section": "Definition and notation",
+    "label": "Modelo de dimensionamento dinâmico de lotes",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define period demands, setup cost, holding cost, inventory balance and no-backlogging constraints",
-      "Write the Wagner-Whitin cost recurrence with the residual cost term",
-      "State the zero-inventory-ordering property precisely for order periods"
+      "Definir as demandas por período, o custo de preparação, o custo de manutenção de estoque, o balanço de estoque e as restrições de não atraso (sem backlogging)",
+      "Escrever a recorrência de custo de Wagner-Whitin com o termo de custo residual",
+      "Enunciar com precisão a propriedade de ordenação com estoque zero para os períodos de pedido"
     ]
   },
   {
-    "label": "Zero-inventory-ordering derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da propriedade de ordenação com estoque zero",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove ZIO by shifting early production to a later order period without raising setup cost",
-      "Derive the holding cost of a demand block from periods held per unit",
-      "Explain optimal substructure of the Wagner-Whitin recursion"
+      "Provar a propriedade ZIO deslocando a produção antecipada para um período de pedido posterior sem aumentar o custo de preparação",
+      "Deduzir o custo de manutenção de estoque de um bloco de demanda a partir dos períodos de retenção por unidade",
+      "Explicar a subestrutura ótima da recursão de Wagner-Whitin"
     ]
   },
   {
-    "label": "Three-period lot-sizing example",
-    "section": "Algorithm and worked example",
+    "label": "Exemplo de dimensionamento de lotes em três períodos",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Enumerate candidate order schedules for a three-period horizon",
-      "Compute setup plus holding cost for each schedule using demand-weighted holding periods",
-      "Count zero-inventory schedules with a specified number of order periods"
+      "Enumerar os cronogramas de pedido candidatos para um horizonte de três períodos",
+      "Calcular o custo de preparação mais o de manutenção de estoque para cada cronograma usando os períodos de retenção ponderados pela demanda",
+      "Contar os cronogramas com estoque zero com um número especificado de períodos de pedido"
     ]
   }
 ]

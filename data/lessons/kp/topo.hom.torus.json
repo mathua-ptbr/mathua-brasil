@@ -1,29 +1,29 @@
 [
   {
-    "label": "Betti numbers",
-    "section": "Betti numbers",
+    "label": "Números de Betti",
+    "section": "Números de Betti",
     "subgoals": [
-      "Read the binomial coefficient",
-      "Compute the three-torus",
-      "Compute the four-torus"
+      "Ler o coeficiente binomial",
+      "Calcular o toro tridimensional",
+      "Calcular o toro tetradimensional"
     ]
   },
   {
-    "label": "Total Betti number",
-    "section": "Total Betti number",
+    "label": "Número de Betti total",
+    "section": "Número de Betti total",
     "subgoals": [
-      "Raise two to the dimension",
-      "Check the two-torus",
-      "Check the three-torus"
+      "Elevar dois à dimensão",
+      "Verificar o toro bidimensional",
+      "Verificar o toro tridimensional"
     ]
   },
   {
-    "label": "The first Betti number",
-    "section": "The first Betti number",
+    "label": "O primeiro número de Betti",
+    "section": "O primeiro número de Betti",
     "subgoals": [
-      "Read the dimension",
-      "Check the three-torus",
-      "Compare with the sphere"
+      "Ler a dimensão",
+      "Verificar o toro tridimensional",
+      "Comparar com a esfera"
     ]
   }
 ]

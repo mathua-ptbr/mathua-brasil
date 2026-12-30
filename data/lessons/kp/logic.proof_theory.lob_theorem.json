@@ -1,29 +1,29 @@
 [
   {
-    "label": "The modal logic GL and the transparent core",
-    "section": "The modal logic GL and the transparent core",
+    "label": "A lógica modal GL e o núcleo transparente",
+    "section": "A lógica modal GL e o núcleo transparente",
     "subgoals": [
-      "List the GL axioms including the Lob axiom Box(Box p implies p) implies Box p and necessitation",
-      "Test a finite transitive irreflexive Kripke frame for validity of the Lob axiom",
-      "Identify which modal formulas correspond to the derivability conditions of a provability predicate"
+      "Listar os axiomas de GL, incluindo o axioma de Löb Box(Box p implica p) implica Box p e a necessitação",
+      "Testar um quadro de Kripke finito, transitivo e irreflexivo quanto à validade do axioma de Löb",
+      "Identificar quais fórmulas modais correspondem às condições de derivabilidade de um predicado de demonstratividade"
     ]
   },
   {
-    "label": "Fixed points and the proof of Löb's theorem",
-    "section": "Fixed points and the proof of Löb's theorem",
+    "label": "Pontos fixos e a demonstração do teorema de Löb",
+    "section": "Pontos fixos e a prova do teorema de Löb",
     "subgoals": [
-      "Construct the fixed point L satisfying T proves L iff Prov(code L) implies phi",
-      "Derive Prov(code L) implies Prov(code phi) from the derivability conditions and the reflection assumption",
-      "Conclude T proves phi and formalize the modal Lob axiom in arithmetic"
+      "Construir o ponto fixo L que satisfaz T demonstra L se e somente se Prov(código L) implica phi",
+      "Deduzir Prov(código L) implica Prov(código phi) a partir das condições de derivabilidade e da hipótese de reflexão",
+      "Concluir que T demonstra phi e formalizar o axioma modal de Löb na aritmética"
     ]
   },
   {
-    "label": "Reflection principles and iterated consistency",
-    "section": "Reflection principles and iterated consistency",
+    "label": "Princípios de reflexão e consistência iterada",
+    "section": "Princípios de reflexão e consistência iterada",
     "subgoals": [
-      "Recover the second incompleteness theorem by setting phi equal to 0=1 in Lob's theorem",
-      "Show that a consistent recursively axiomatized theory cannot prove the full local reflection schema for its own provability predicate",
-      "Explain the strict hierarchy of iterated consistency and reflection principles"
+      "Recuperar o segundo teorema da incompletude tomando phi igual a 0=1 no teorema de Löb",
+      "Mostrar que uma teoria consistente e recursivamente axiomatizada não pode demonstrar o esquema completo de reflexão local para seu próprio predicado de demonstratividade",
+      "Explicar a hierarquia estrita de consistência iterada e princípios de reflexão"
     ]
   }
 ]

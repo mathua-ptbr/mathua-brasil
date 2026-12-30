@@ -1,29 +1,29 @@
 [
   {
-    "label": "Replacing the curve by a chord",
-    "section": "Replacing the curve by a chord",
+    "label": "Substituindo a curva por uma corda",
+    "section": "Substituindo a curva por uma corda",
     "subgoals": [
-      "Join the endpoint values by a chord",
-      "Average the two heights",
-      "Multiply by the width"
+      "Unir os valores nos extremos por uma corda",
+      "Calcular a média das duas alturas",
+      "Multiplicar pela largura"
     ]
   },
   {
-    "label": "Worked: the square over an interval",
-    "section": "Worked: the square over an interval",
+    "label": "Resolvido: o quadrado em um intervalo",
+    "section": "Exemplo resolvido: a função quadrado em um intervalo",
     "subgoals": [
-      "Evaluate the function at the endpoints",
-      "Average and multiply by the width",
-      "Compare with the exact value"
+      "Calcular o valor da função nos extremos",
+      "Calcular a média e multiplicar pela largura",
+      "Comparar com o valor exato"
     ]
   },
   {
-    "label": "When it is exact and when it is not",
-    "section": "When it is exact and when it is not",
+    "label": "Quando é exato e quando não é",
+    "section": "Quando ela é exata e quando não é",
     "subgoals": [
-      "Check exactness on a line",
-      "Relate the sign of the error to curvature",
-      "Read the error order"
+      "Verificar a exatidão em uma reta",
+      "Relacionar o sinal do erro com a concavidade",
+      "Identificar a ordem do erro"
     ]
   }
 ]

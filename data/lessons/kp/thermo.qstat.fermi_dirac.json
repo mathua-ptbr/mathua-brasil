@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fermi-Dirac occupation probability around mu",
-    "section": "Fermi-Dirac occupation probability around mu",
+    "label": "Probabilidade de ocupação de Fermi-Dirac em torno de mu",
+    "section": "Probabilidade de ocupação de Fermi-Dirac em torno de mu",
     "subgoals": [
-      "Evaluate f(E) = 1 / (exp((E - mu)/(k_B T)) + 1) at arbitrary energy and temperature",
-      "Verify f(mu) = 1/2 exactly at every positive temperature T > 0",
-      "Solve for energy E - mu given a target occupation probability f(E)"
+      "Calcular f(E) = 1 / (exp((E - mu)/(k_B T)) + 1) para energia e temperatura arbitrárias",
+      "Verificar que f(mu) = 1/2 exatamente para toda temperatura positiva T > 0",
+      "Resolver para a energia E - mu dada uma probabilidade de ocupação alvo f(E)"
     ]
   },
   {
-    "label": "Zero-temperature Fermi wavevector and Fermi energy",
-    "section": "Zero-temperature Fermi wavevector and Fermi energy",
+    "label": "Vetor de onda de Fermi e energia de Fermi a temperatura zero",
+    "section": "Vetor de onda de Fermi e energia de Fermi no zero absoluto",
     "subgoals": [
-      "Compute k_F = (3 pi^2 n)^(1/3) and E_F = (hbar^2 / (2m)) (3 pi^2 n)^(2/3) for spin-1/2 fermions",
-      "Scale Fermi energy E_F proportional to n^(2/3) / m across density or mass changes",
-      "Interpret E_F as the sharp step-function cutoff of occupied orbitals at T = 0"
+      "Calcular k_F = (3 pi^2 n)^(1/3) e E_F = (hbar^2 / (2m)) (3 pi^2 n)^(2/3) para férmions de spin 1/2",
+      "Escalar a energia de Fermi E_F proporcional a n^(2/3) / m em mudanças de densidade ou massa",
+      "Interpretar E_F como o corte abrupto em forma de degrau dos orbitais ocupados em T = 0"
     ]
   },
   {
-    "label": "Fermi temperature and particle-hole symmetry",
-    "section": "Fermi temperature and particle-hole symmetry",
+    "label": "Temperatura de Fermi e simetria partícula-buraco",
+    "section": "Temperatura de Fermi e simetria partícula-buraco",
     "subgoals": [
-      "Calculate Fermi temperature T_F = E_F / k_B to judge quantum degeneracy (T << T_F)",
-      "Apply particle-hole symmetry f(mu + delta) + f(mu - delta) = 1",
-      "Estimate the thermal smearing width of order k_B T around the Fermi surface"
+      "Calcular a temperatura de Fermi T_F = E_F / k_B para avaliar a degenerescência quântica (T << T_F)",
+      "Aplicar a simetria partícula-buraco f(mu + delta) + f(mu - delta) = 1",
+      "Estimar a largura de espalhamento térmico da ordem de k_B T em torno da superfície de Fermi"
     ]
   }
 ]

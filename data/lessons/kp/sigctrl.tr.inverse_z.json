@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two simple causal poles",
-    "section": "Two simple causal poles",
+    "label": "Dois polos causais simples",
+    "section": "Dois polos causais simples",
     "subgoals": [
-      "Decompose Az over a product of two linear poles into simple fractions",
-      "Apply the inverse formula with the pole-separation denominator",
-      "Evaluate a causal sequence value at a specified sample index"
+      "Decompor Az sobre um produto de dois polos lineares em frações simples",
+      "Aplicar a fórmula inversa com o denominador de separação dos polos",
+      "Calcular o valor de uma sequência causal em um índice de amostra especificado"
     ]
   },
   {
-    "label": "Repeated poles and the n factor",
-    "section": "Repeated poles and the n factor",
+    "label": "Polos repetidos e o fator n",
+    "section": "Polos repetidos e o fator n",
     "subgoals": [
-      "Expand Az/(z-r)^2 into a squared geometric series",
-      "Derive the sequence An r^{n-1} for n at least one",
-      "Evaluate a repeated-pole inverse at a specified index"
+      "Expandir Az/(z-r)^2 em uma série geométrica ao quadrado",
+      "Deduzir a sequência An r^{n-1} para n maior ou igual a um",
+      "Calcular a inversa de um polo repetido em um índice especificado"
     ]
   },
   {
-    "label": "Residue coefficients and partial fractions",
-    "section": "Residue coefficients and partial fractions",
+    "label": "Coeficientes de resíduos e frações parciais",
+    "section": "Coeficientes por resíduos e frações parciais",
     "subgoals": [
-      "Sum residues at causal poles for X(z) z^{n-1}",
-      "Handle transforms with no numerator z factor and delayed first sample",
-      "Check the first nonzero coefficient by series expansion"
+      "Somar os resíduos nos polos causais para X(z) z^{n-1}",
+      "Tratar transformadas sem fator z no numerador e com primeira amostra atrasada",
+      "Verificar o primeiro coeficiente não nulo por expansão em série"
     ]
   }
 ]

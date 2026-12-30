@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maps that preserve addition and scaling",
-    "section": "Maps that preserve addition and scaling",
+    "label": "Aplicações que preservam adição e multiplicação por escalar",
+    "section": "Aplicações que preservam a adição e a multiplicação por escalar",
     "subgoals": [
-      "Check f(x + y) = f(x) + f(y)",
-      "Check f(rx) = r f(x)",
-      "Note the scalar is unchanged"
+      "Verificar f(x + y) = f(x) + f(y)",
+      "Verificar f(rx) = r f(x)",
+      "Observar que o escalar não se altera"
     ]
   },
   {
-    "label": "Kernels, images and injectivity",
-    "section": "Kernels, images and injectivity",
+    "label": "Núcleos, imagens e injetividade",
+    "section": "Núcleos, imagens e injetividade",
     "subgoals": [
-      "Identify the kernel as a submodule",
-      "Identify the image as a submodule",
-      "Use a zero kernel for injectivity"
+      "Identificar o núcleo como um submódulo",
+      "Identificar a imagem como um submódulo",
+      "Usar núcleo nulo para injetividade"
     ]
   },
   {
-    "label": "Worked: homomorphisms from Z_2 to Z_4",
-    "section": "Worked: homomorphisms from Z_2 to Z_4",
+    "label": "Resolvido: homomorfismos de Z_2 em Z_4",
+    "section": "Resolvido: homomorfismos de Z_2 em Z_4",
     "subgoals": [
-      "Fix the image of the class of 1",
-      "Solve 2a = 0 in Z_4",
-      "Count the two solutions"
+      "Fixar a imagem da classe de 1",
+      "Resolver 2a = 0 em Z_4",
+      "Contar as duas soluções"
     ]
   }
 ]

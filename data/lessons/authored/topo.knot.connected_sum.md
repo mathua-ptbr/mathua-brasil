@@ -1,21 +1,21 @@
-# Connected sums of knots
+# Somas conexas de nós
 
-The connected sum cuts a small arc from each knot and joins the four endpoints. Additive invariants turn the operation into arithmetic.
+A soma conexa corta um pequeno arco de cada nó e une as quatro extremidades. Invariantes aditivos transformam a operação em aritmética.
 
-## Crossing numbers
+## Números de cruzamento
 
-Crossing numbers add under connected sum. The sum of the trefoil and the figure-eight has crossing number seven.
+Os números de cruzamento se somam na soma conexa. A soma do trevo com o nó em oito tem número de cruzamento sete.
 
-## Genera
+## Gêneros
 
-Seifert genera add under connected sum. Two trefoils have genus two.
+Os gêneros de Seifert se somam na soma conexa. Dois trevos têm gênero dois.
 
-## Alexander polynomials
+## Polinômios de Alexander
 
-Alexander polynomials multiply under connected sum. Their degrees therefore add, because the leading terms multiply.
+Os polinômios de Alexander se multiplicam na soma conexa. Seus graus, portanto, se somam, porque os termos dominantes se multiplicam.
 
-To check your understanding, add the crossing numbers, add the genera and multiply the polynomials.
+Para verificar sua compreensão, some os números de cruzamento, some os gêneros e multiplique os polinômios.
 
-Connected sum is the addition of the knot monoid.
+A soma conexa é a adição do monoide dos nós.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

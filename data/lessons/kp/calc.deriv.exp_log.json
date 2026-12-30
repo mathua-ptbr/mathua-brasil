@@ -1,29 +1,29 @@
 [
   {
-    "label": "3.9 Derivatives of Exponential and Logarithmic Functions",
-    "section": "3.9 Derivatives of Exponential and Logarithmic Functions",
+    "label": "3.9 Derivadas de Funções Exponenciais e Logarítmicas",
+    "section": "3.9 Derivadas de Funções Exponenciais e Logarítmicas",
     "subgoals": [
-      "Contrast d/dx e^x = e^x with d/dx ln x = 1/x",
-      "Differentiate e^(3x) to 3e^(3x) via chain",
-      "Differentiate ln(2x+1) to 2/(2x+1)"
+      "Contrastar d/dx e^x = e^x com d/dx ln x = 1/x",
+      "Derivar e^(3x) para 3e^(3x) pela regra da cadeia",
+      "Derivar ln(2x+1) para 2/(2x+1)"
     ]
   },
   {
-    "label": "Derivative of the Exponential Function",
-    "section": "Derivative of the Exponential Function",
+    "label": "Derivada da Função Exponencial",
+    "section": "Derivada da Função Exponencial",
     "subgoals": [
-      "Differentiate e^u as e^u*u'",
-      "Combine with product on x*e^x",
-      "Evaluate the e^(x^2) slope at x = 1 as 2e"
+      "Derivar e^u como e^u*u'",
+      "Combinar com a regra do produto em x*e^x",
+      "Calcular a inclinação de e^(x^2) em x = 1 como 2e"
     ]
   },
   {
-    "label": "Theorem 3.14",
-    "section": "Theorem 3.14",
+    "label": "Teorema 3.14",
+    "section": "Teorema 3.14",
     "subgoals": [
-      "Take d/dx e^x = e^x as the base rule",
-      "Extend to e^(kx) with factor k",
-      "Differentiate e^(2x) to 2e^(2x)"
+      "Tomar d/dx e^x = e^x como regra base",
+      "Estender para e^(kx) com fator k",
+      "Derivar e^(2x) para 2e^(2x)"
     ]
   }
 ]

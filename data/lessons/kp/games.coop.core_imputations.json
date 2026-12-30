@@ -1,29 +1,29 @@
 [
   {
-    "label": "Efficiency and individual rationality",
-    "section": "Efficiency and individual rationality",
+    "label": "Eficiência e racionalidade individual",
+    "section": "Eficiência e racionalidade individual",
     "subgoals": [
-      "State the efficiency and individual rationality conditions for imputations",
-      "Compute the maximum payoff to one player given others' lower bounds",
-      "Check whether a payoff vector is an imputation"
+      "Enunciar as condições de eficiência e racionalidade individual para imputações",
+      "Calcular o pagamento máximo a um jogador dadas as cotas inferiores dos demais",
+      "Verificar se um vetor de pagamentos é uma imputação"
     ]
   },
   {
-    "label": "Coalition core constraints",
-    "section": "Coalition core constraints",
+    "label": "Restrições do núcleo para coalizões",
+    "section": "Restrições do núcleo para coalizões",
     "subgoals": [
-      "Write core constraints for two-player coalitions",
-      "Compute the minimum payoff satisfying individual rationality and core constraints",
-      "Determine whether a proposed allocation is blocked by a coalition"
+      "Escrever as restrições do núcleo para coalizões de dois jogadores",
+      "Calcular o pagamento mínimo que satisfaz a racionalidade individual e as restrições do núcleo",
+      "Determinar se uma alocação proposta é bloqueada por uma coalizão"
     ]
   },
   {
-    "label": "Core nonemptiness in a symmetric game",
-    "section": "Core nonemptiness in a symmetric game",
+    "label": "Não vacuidade do núcleo em um jogo simétrico",
+    "section": "Não vacuidade do núcleo em um jogo simétrico",
     "subgoals": [
-      "Derive the minimum grand value supporting an equal split in the core",
-      "Check blockability of an imputation by pair coalitions",
-      "Solve symmetric core existence conditions"
+      "Deduzir o valor total mínimo que sustenta uma divisão igualitária no núcleo",
+      "Verificar a possibilidade de bloqueio de uma imputação por coalizões de pares",
+      "Resolver as condições de existência do núcleo simétrico"
     ]
   }
 ]

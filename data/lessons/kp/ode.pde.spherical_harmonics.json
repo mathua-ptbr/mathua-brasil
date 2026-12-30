@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separation on the sphere",
-    "section": "Separation on the sphere",
+    "label": "Separação na esfera",
+    "section": "Separação na esfera",
     "subgoals": [
-      "Write the spherical Laplacian",
-      "Separate the azimuthal equation",
-      "Read the integer order"
+      "Escrever o laplaciano esférico",
+      "Separar a equação azimutal",
+      "Ler a ordem inteira"
     ]
   },
   {
-    "label": "Degree and order",
-    "section": "Degree and order",
+    "label": "Grau e ordem",
+    "section": "Grau e ordem",
     "subgoals": [
-      "Transform the polar equation",
-      "Apply the regularity condition",
-      "Read the degree"
+      "Transformar a equação polar",
+      "Aplicar a condição de regularidade",
+      "Ler o grau"
     ]
   },
   {
-    "label": "Degeneracy",
-    "section": "Degeneracy",
+    "label": "Degenerescência",
+    "section": "Degenerescência",
     "subgoals": [
-      "Count the allowed orders",
-      "Use the degree bound",
-      "Read the degeneracy"
+      "Contar as ordens permitidas",
+      "Usar o limite do grau",
+      "Ler a degenerescência"
     ]
   }
 ]

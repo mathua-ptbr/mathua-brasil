@@ -1,45 +1,41 @@
-# B+ trees and sequential leaf range scans
+## Árvores B+ e varreduras sequenciais de faixas nas folhas: definições e notação
 
-Storing all records in linked leaf pages maximizes internal-node branching factor and accelerates ordered range scans in database indexes. This lesson develops B+ trees and sequential leaf range scans by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Armazenar todos os registros em páginas folha encadeadas maximiza o fator de ramificação dos nós internos e acelera varreduras ordenadas de faixas em índices de banco de dados. Esta aula desenvolve as árvores B+ e as varreduras sequenciais de faixas nas folhas fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## B+ trees and sequential leaf range scans: definitions and notation
+## Árvores B+ e varreduras sequenciais de faixas nas folhas: resultado central
 
-Storing all records in linked leaf pages maximizes internal-node branching factor and accelerates ordered range scans in database indexes. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A afirmação central sobre árvores B+ e varreduras sequenciais de faixas nas folhas é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Armazenar todos os registros em páginas folha encadeadas maximiza o fator de ramificação dos nós internos e acelera varreduras ordenadas de faixas em índices de banco de dados. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## B+ trees and sequential leaf range scans: core result
+## Árvores B+ e varreduras sequenciais de faixas nas folhas: padrões resolvidos
 
-The central claim for B+ trees and sequential leaf range scans is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Storing all records in linked leaf pages maximizes internal-node branching factor and accelerates ordered range scans in database indexes. The derivation below records the structural reason this works.
+A prática de árvores B+ e varreduras sequenciais de faixas nas folhas varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## B+ trees and sequential leaf range scans: worked patterns
+## Definição
 
-Practice for B+ trees and sequential leaf range scans varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+Árvores B+ e varreduras sequenciais de faixas nas folhas: armazenar todos os registros em páginas folha encadeadas maximiza o fator de ramificação dos nós internos e acelera varreduras ordenadas de faixas em índices de banco de dados.
 
-## Definition
+## Teorema
 
-B+ trees and sequential leaf range scans: Storing all records in linked leaf pages maximizes internal-node branching factor and accelerates ordered range scans in database indexes.
+Sob as definições de árvores B+ e varreduras sequenciais de faixas nas folhas, toda instância finita satisfaz a caracterização aqui resumida: armazenar todos os registros em páginas folha encadeadas maximiza o fator de ramificação dos nós internos e acelera varreduras ordenadas de faixas em índices de banco de dados.
 
-## Theorem
+## Derivação
 
-Under the definitions of B+ trees and sequential leaf range scans, every finite instance satisfies the characterization summarized here: Storing all records in linked leaf pages maximizes internal-node branching factor and accelerates ordered range scans in database indexes.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Derivation
+## Exemplo resolvido
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Uma codificação finita para árvores B+ e varreduras sequenciais de faixas nas folhas usa palavras de comprimento 5 sobre um alfabeto de 5 símbolos. Quantas palavras são possíveis?
 
-## Worked example
+A resposta é **3125**. Cada uma das 5 posições tem 5 escolhas, o que dá 5 elevado a 5 = 3125 palavras.
 
-A finite encoding for B+ trees and sequential leaf range scans uses words of length 5 over an alphabet of 5 symbols. How many words are possible?
+## Contraexemplo
 
-The answer is **3125**. Each of the 5 positions has 5 choices, giving 5 to the 5 = 3125 words.
+Um contraexemplo para uma versão ampla demais de árvores B+ e varreduras sequenciais de faixas nas folhas remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-## Counterexample
+### Erro comum
 
-A counterexample to an overbroad version of B+ trees and sequential leaf range scans drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um erro comum em árvores B+ e varreduras sequenciais de faixas nas folhas é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-### Common mistake
+## Conceitos relacionados
 
-A common mistake in B+ trees and sequential leaf range scans is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
-
-## Related concepts
-
-This lesson builds on B-trees and external-memory branching.
+Esta aula se apoia em árvores B e ramificação em memória externa.

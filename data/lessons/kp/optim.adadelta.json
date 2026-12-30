@@ -1,29 +1,29 @@
 [
   {
-    "label": "Running averages",
-    "section": "Running averages",
+    "label": "Médias móveis",
+    "section": "Médias móveis",
     "subgoals": [
-      "Track squared gradients",
-      "Track squared updates",
-      "Choose the decay"
+      "Acompanhar os gradientes ao quadrado",
+      "Acompanhar as atualizações ao quadrado",
+      "Escolher o decaimento"
     ]
   },
   {
-    "label": "The step",
-    "section": "The step",
+    "label": "O passo",
+    "section": "O passo",
     "subgoals": [
-      "Take the root ratio",
-      "Add a stability constant",
-      "Drop the global rate"
+      "Calcular a razão das raízes",
+      "Adicionar uma constante de estabilidade",
+      "Dispensar a taxa global"
     ]
   },
   {
-    "label": "Behaviour",
-    "section": "Behaviour",
+    "label": "Comportamento",
+    "section": "Comportamento",
     "subgoals": [
-      "Start cautiously",
-      "Adapt per coordinate",
-      "Reflect seen curvature"
+      "Começar com cautela",
+      "Adaptar por coordenada",
+      "Refletir a curvatura observada"
     ]
   }
 ]

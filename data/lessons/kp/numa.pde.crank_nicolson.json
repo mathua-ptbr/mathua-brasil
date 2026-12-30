@@ -1,29 +1,29 @@
 [
   {
-    "label": "The average",
-    "section": "The average",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Split the operator in half",
-      "Form both sides",
-      "Solve the step"
+      "Dividir o operador pela metade",
+      "Formar ambos os lados",
+      "Resolver o passo"
     ]
   },
   {
-    "label": "Order",
-    "section": "Order",
+    "label": "Ordem",
+    "section": "Ordem",
     "subgoals": [
-      "Cancel the first-order term",
-      "State the second-order rate",
-      "Count the systems"
+      "Cancelar o termo de primeira ordem",
+      "Indicar a taxa de segunda ordem",
+      "Contar os sistemas"
     ]
   },
   {
-    "label": "Behaviour",
-    "section": "Behaviour",
+    "label": "Comportamento",
+    "section": "Comportamento",
     "subgoals": [
-      "Recognise the oscillation",
-      "Damp the start",
-      "Keep the stability"
+      "Reconhecer a oscilação",
+      "Amortecer o início",
+      "Manter a estabilidade"
     ]
   }
 ]

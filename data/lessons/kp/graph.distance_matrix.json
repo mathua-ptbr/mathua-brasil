@@ -1,29 +1,29 @@
 [
   {
-    "label": "The matrix",
-    "section": "The matrix",
+    "label": "A matriz",
+    "section": "A matriz",
     "subgoals": [
-      "Index the rows by vertices",
-      "Fill in shortest distances",
-      "Check symmetry"
+      "Indexe as linhas pelos vértices",
+      "Preencha as menores distâncias",
+      "Verifique a simetria"
     ]
   },
   {
-    "label": "Path sums",
-    "section": "Path sums",
+    "label": "Somas de caminhos",
+    "section": "Somas de caminhos",
     "subgoals": [
-      "Sum the distances on a path",
-      "Divide by the pair count",
-      "Compare with the order"
+      "Some as distâncias em um caminho",
+      "Divida pela contagem de pares",
+      "Compare com a ordem"
     ]
   },
   {
-    "label": "Diameter and radius",
-    "section": "Diameter and radius",
+    "label": "Diâmetro e raio",
+    "section": "Diâmetro e raio",
     "subgoals": [
-      "Take the largest entry",
-      "Take the smallest row maximum",
-      "Distinguish the two matrices"
+      "Tome a maior entrada",
+      "Tome o menor máximo de linha",
+      "Distinga as duas matrizes"
     ]
   }
 ]

@@ -1,39 +1,39 @@
-# Adjoint operators
+# Operadores adjuntos
 
-The adjoint $T^*$ of a bounded operator on a Hilbert space is characterized by the inner product identity $\langle Tx,y\rangle=\langle x,T^*y\rangle$. It has the same norm as $T$, its kernel is the orthogonal complement of the range of $T$ and double adjunction returns $T$.
+O adjunto $T^*$ de um operador limitado em um espaço de Hilbert é caracterizado pela identidade de produto interno $\langle Tx,y\rangle=\langle x,T^*y\rangle$. Ele tem a mesma norma que $T$, seu núcleo é o complemento ortogonal da imagem de $T$ e a dupla adjunção retorna $T$.
 
-## Adjoint operators and the inner product identity
+## Operadores adjuntos e a identidade de produto interno
 
-Let $H$ and $K$ be complex Hilbert spaces and let $T:H\to K$ be bounded.
+Sejam $H$ e $K$ espaços de Hilbert complexos e seja $T:H\to K$ limitado.
 
-## Theorem
+## Teorema
 
-For every $y\in K$ the map $x\mapsto\langle Tx,y\rangle$ is a bounded linear functional on $H$, so by the Riesz representation theorem there is a unique $T^*y\in H$ with $\langle Tx,y\rangle=\langle x,T^*y\rangle$ for all $x\in H$. The map $T^*:K\to H$ is linear and bounded.
+Para todo $y\in K$ a aplicação $x\mapsto\langle Tx,y\rangle$ é um funcional linear limitado em $H$, então pelo teorema da representação de Riesz existe um único $T^*y\in H$ com $\langle Tx,y\rangle=\langle x,T^*y\rangle$ para todo $x\in H$. A aplicação $T^*:K\to H$ é linear e limitada.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof of boundedness:** taking $x=T^*y/\|T^*y\|$ gives $\|T^*y\|^2=\langle T(T^*y),y\rangle\le\|T\|\|T^*y\|\|y\|$, so $\|T^*y\|\le\|T\|\|y\|$. The defining identity quantifies over all $x\in H$ and $y\in K$.
+**Demonstração da limitação:** tomando $x=T^*y/\|T^*y\|$ obtém-se $\|T^*y\|^2=\langle T(T^*y),y\rangle\le\|T\|\|T^*y\|\|y\|$, logo $\|T^*y\|\le\|T\|\|y\|$. A identidade que define o adjunto quantifica sobre todos os $x\in H$ e $y\in K$.
 
-## Worked example
+## Exemplo resolvido
 
-For the $2\times2$ matrix $A$ with entries $a,b,c,d$ and vectors $x=(u,v)$, $y=(r,s)$, the left side is $(au+bv)r+(cu+dv)s$. With $a=1$, $b=2$, $c=3$, $d=4$, $u=5$, $v=-1$, $r=2$, $s=6$ we get $Ax=(3,11)$ and $\langle Ax,y\rangle=3\cdot2+11\cdot6=72$, which equals $\langle x,A^*y\rangle$.
+Para a matriz $2\times2$ $A$ com entradas $a,b,c,d$ e vetores $x=(u,v)$, $y=(r,s)$, o lado esquerdo é $(au+bv)r+(cu+dv)s$. Com $a=1$, $b=2$, $c=3$, $d=4$, $u=5$, $v=-1$, $r=2$, $s=6$ obtemos $Ax=(3,11)$ e $\langle Ax,y\rangle=3\cdot2+11\cdot6=72$, que é igual a $\langle x,A^*y\rangle$.
 
-## Kernels, ranges and annihilators
+## Núcleos, imagens e anuladores
 
-For a bounded operator $T:H\to K$ the adjoint satisfies $\ker T^*=(\operatorname{ran}T)^\perp$ and $\overline{\operatorname{ran}T^*}=(\ker T)^\perp$. **Proof:** $y\in\ker T^*$ iff $T^*y=0$ iff $\langle x,T^*y\rangle=0$ for all $x$ iff $\langle Tx,y\rangle=0$ for all $x$ iff $y\perp\operatorname{ran}T$. The second identity follows by taking orthogonal complements, or by applying the first to $T^*$. If $T$ is a linear map from $\mathbb{C}^n$ to $\mathbb{C}^m$ of rank $r$, then $T^*$ maps $\mathbb{C}^m$ to $\mathbb{C}^n$ with the same rank $r$, so $\dim\ker T^*=m-r$. With $n=10$, $m=8$ and $r=1$ this gives $\dim\ker A^*=8-1=7$. Notice that the identity for the range uses the closure: without closed range, $\operatorname{ran}T$ need not equal $(\ker T^*)^\perp$.
+Para um operador limitado $T:H\to K$ o adjunto satisfaz $\ker T^*=(\operatorname{ran}T)^\perp$ e $\overline{\operatorname{ran}T^*}=(\ker T)^\perp$. **Demonstração:** $y\in\ker T^*$ se, e somente se, $T^*y=0$ se, e somente se, $\langle x,T^*y\rangle=0$ para todo $x$ se, e somente se, $\langle Tx,y\rangle=0$ para todo $x$ se, e somente se, $y\perp\operatorname{ran}T$. A segunda identidade segue tomando complementos ortogonais, ou aplicando a primeira a $T^*$. Se $T$ é uma aplicação linear de $\mathbb{C}^n$ em $\mathbb{C}^m$ de posto $r$, então $T^*$ aplica $\mathbb{C}^m$ em $\mathbb{C}^n$ com o mesmo posto $r$, logo $\dim\ker T^*=m-r$. Com $n=10$, $m=8$ e $r=1$ isso dá $\dim\ker A^*=8-1=7$. Observe que a identidade para a imagem usa o fecho: sem imagem fechada, $\operatorname{ran}T$ não precisa ser igual a $(\ker T^*)^\perp$.
 
-## Norm, double adjoint and positivity
+## Norma, duplo adjunto e positividade
 
-The adjoint satisfies $(T^*)^*=T$, $(S+T)^*=S^*+T^*$, $(\lambda T)^*=\overline{\lambda}T^*$ and $(TS)^*=S^*T^*$ whenever the compositions are defined. The operator norm satisfies $\|T^*\|=\|T\|$, and $\|T^*T\|=\|T\|^2$. **Proof sketch:** $\|T^*\|\le\|T\|$ was shown above; applying it to $T^*$ and using $T^{**}=T$ gives equality. For the product, $\|T^*T\|\le\|T^*\|\|T\|=\|T\|^2$, while $\|Tx\|^2=\langle Tx,Tx\rangle=\langle x,T^*Tx\rangle\le\|x\|\|T^*T\|\|x\|$ gives the reverse inequality after taking suprema over unit vectors. With $\|A\|=r=11$ the value of $\|A^*A\|$ is $11^2=121$. These identities require the Hilbert-space inner product; on a Banach space the dual operator lives on $X^*$ and has a different algebraic structure.
+O adjunto satisfaz $(T^*)^*=T$, $(S+T)^*=S^*+T^*$, $(\lambda T)^*=\overline{\lambda}T^*$ e $(TS)^*=S^*T^*$ sempre que as composições estão definidas. A norma de operador satisfaz $\|T^*\|=\|T\|$ e $\|T^*T\|=\|T\|^2$. **Esboço da demonstração:** $\|T^*\|\le\|T\|$ foi mostrado acima; aplicando-o a $T^*$ e usando $T^{**}=T$ obtém-se a igualdade. Para o produto, $\|T^*T\|\le\|T^*\|\|T\|=\|T\|^2$, enquanto $\|Tx\|^2=\langle Tx,Tx\rangle=\langle x,T^*Tx\rangle\le\|x\|\|T^*T\|\|x\|$ fornece a desigualdade inversa após tomar supremos sobre vetores unitários. Com $\|A\|=r=11$ o valor de $\|A^*A\|$ é $11^2=121$. Essas identidades exigem o produto interno do espaço de Hilbert; em um espaço de Banach o operador dual vive em $X^*$ e tem uma estrutura algébrica diferente.
 
-## Counterexample
+## Contraexemplo
 
-Let $D=\operatorname{diag}(1/n)$ on $\ell^2$. Its range is dense but not closed, and its adjoint is $D^*=D$ with $\ker D^*=\{0\}$. The orthogonal complement of $\ker D^*$ is all of $\ell^2$, while $\operatorname{ran}D$ is a proper dense subspace. This refutes the claim $\operatorname{ran}T=(\ker T^*)^\perp$; the correct identity has the closure on the left, $\overline{\operatorname{ran}T^*}=(\ker T)^\perp$.
+Seja $D=\operatorname{diag}(1/n)$ em $\ell^2$. Sua imagem é densa mas não fechada, e seu adjunto é $D^*=D$ com $\ker D^*=\{0\}$. O complemento ortogonal de $\ker D^*$ é todo o $\ell^2$, enquanto $\operatorname{ran}D$ é um subespaço próprio denso. Isso refuta a afirmação $\operatorname{ran}T=(\ker T^*)^\perp$; a identidade correta tem o fecho no lado esquerdo, $\overline{\operatorname{ran}T^*}=(\ker T)^\perp$.
 
-### Common mistake
+### Erro comum
 
-Assuming that the range equality holds without taking closures, or using the transpose without complex conjugation on a complex Hilbert space. Also forgetting that boundedness of $T$ is needed for $T^*$ to be defined on all of $K$; an unbounded operator has an adjoint only on a possibly smaller domain.
+Supor que a igualdade das imagens vale sem tomar fechos, ou usar a transposta sem conjugação complexa em um espaço de Hilbert complexo. Também esquecer que a limitação de $T$ é necessária para que $T^*$ esteja definido em todo o $K$; um operador ilimitado tem adjunto apenas em um domínio possivelmente menor.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on bounded operators and the Riesz representation theorem. It prepares Self-adjoint operators, Normal operators, Symmetric operators and domain conditions and the spectral theorem.
+Esta aula se apoia em operadores limitados e no teorema da representação de Riesz. Ela prepara Operadores autoadjuntos, Operadores normais, Operadores simétricos e condições de domínio e o teorema espectral.

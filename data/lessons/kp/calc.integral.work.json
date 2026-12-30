@@ -1,29 +1,29 @@
 [
   {
-    "label": "Work by a variable force",
-    "section": "Work by a variable force",
+    "label": "Trabalho de uma força variável",
+    "section": "Trabalho de uma força variável",
     "subgoals": [
-      "Write W as ∫F(x)dx",
-      "Integrate 2x over [0,3] to 9",
-      "Reduce to F·d for constant force"
+      "Escrever W como ∫F(x)dx",
+      "Integrar 2x em [0,3] para obter 9",
+      "Reduzir a F·d para força constante"
     ]
   },
   {
-    "label": "Power-law forces",
-    "section": "Work by a variable force",
+    "label": "Forças de lei de potência",
+    "section": "Trabalho de uma força variável",
     "subgoals": [
-      "Integrate x^2 over [1,2] to 7/3",
-      "Track units in joules",
-      "Check endpoints carefully"
+      "Integrar x^2 em [1,2] para obter 7/3",
+      "Acompanhar as unidades em joules",
+      "Verificar os extremos com atenção"
     ]
   },
   {
-    "label": "Spring work",
-    "section": "Work by a variable force",
+    "label": "Trabalho de mola",
+    "section": "Trabalho de uma força variável",
     "subgoals": [
-      "Apply Hooke's law F = kx",
-      "Integrate 4x over [0,2] to 8",
-      "Confirm W = kL^2/2 pattern"
+      "Aplicar a lei de Hooke F = kx",
+      "Integrar 4x em [0,2] para obter 8",
+      "Confirmar o padrão W = kL^2/2"
     ]
   }
 ]

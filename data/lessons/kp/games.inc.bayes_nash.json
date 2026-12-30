@@ -1,29 +1,29 @@
 [
   {
-    "label": "Best response to a belief about types",
-    "section": "Best response to a belief about types",
+    "label": "Melhor resposta a uma crença sobre tipos",
+    "section": "Melhor resposta a uma crença sobre os tipos",
     "subgoals": [
-      "Compute a Bayesian best-response threshold",
-      "Compare expected payoffs of two actions under a type belief",
-      "Interpret the threshold as a cutoff belief for choosing an action"
+      "Calcular um limiar de melhor resposta bayesiana",
+      "Comparar os pagamentos esperados de duas ações sob uma crença sobre tipos",
+      "Interpretar o limiar como uma crença de corte para escolher uma ação"
     ]
   },
   {
-    "label": "Equilibrium payoff at an indifference belief",
-    "section": "Equilibrium payoff at an indifference belief",
+    "label": "Pagamento de equilíbrio em uma crença de indiferença",
+    "section": "Pagamento de equilíbrio em uma crença de indiferença",
     "subgoals": [
-      "Evaluate expected payoff at an indifference belief",
-      "Check consistency between equilibrium mixing and beliefs",
-      "Compute the value of acting optimally under a type belief"
+      "Calcular o pagamento esperado em uma crença de indiferença",
+      "Verificar a consistência entre a mistura de equilíbrio e as crenças",
+      "Calcular o valor de agir de forma ótima sob uma crença sobre tipos"
     ]
   },
   {
-    "label": "Ex ante expected payoffs across types",
-    "section": "Ex ante expected payoffs across types",
+    "label": "Pagamentos esperados ex ante entre tipos",
+    "section": "Pagamentos esperados ex ante entre os tipos",
     "subgoals": [
-      "Compute ex ante expected payoff from type-contingent equilibrium payoffs",
-      "Weight interim payoffs by the type prior",
-      "Compare interim and ex ante welfare in a Bayesian game"
+      "Calcular o pagamento esperado ex ante a partir dos pagamentos de equilíbrio condicionais ao tipo",
+      "Ponderar os pagamentos interinos pela distribuição a priori dos tipos",
+      "Comparar o bem-estar interino e ex ante em um jogo bayesiano"
     ]
   }
 ]

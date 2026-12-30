@@ -1,29 +1,29 @@
 [
   {
-    "label": "Initial and terminal objects",
-    "section": "Initial and terminal objects",
+    "label": "Objetos inicial e terminal",
+    "section": "Objetos inicial e terminal",
     "subgoals": [
-      "State the definition and hypotheses in initial and terminal objects",
-      "Compute the finite count or construction in initial and terminal objects",
-      "Test a boundary case or counterexample for initial and terminal objects"
+      "Enunciar a definição e as hipóteses em objetos inicial e terminal",
+      "Calcular a contagem finita ou a construção em objetos inicial e terminal",
+      "Testar um caso limite ou contraexemplo para objetos inicial e terminal"
     ]
   },
   {
-    "label": "Morphisms out of an initial object",
-    "section": "Morphisms out of an initial object",
+    "label": "Morfismos a partir de um objeto inicial",
+    "section": "Morfismos saindo de um objeto inicial",
     "subgoals": [
-      "State the definition and hypotheses in morphisms out of an initial object",
-      "Compute the finite count or construction in morphisms out of an initial object",
-      "Test a boundary case or counterexample for morphisms out of an initial object"
+      "Enunciar a definição e as hipóteses em morfismos a partir de um objeto inicial",
+      "Calcular a contagem finita ou a construção em morfismos a partir de um objeto inicial",
+      "Testar um caso limite ou contraexemplo para morfismos a partir de um objeto inicial"
     ]
   },
   {
-    "label": "Uniqueness and nonuniqueness of initial objects",
-    "section": "Uniqueness and nonuniqueness of initial objects",
+    "label": "Unicidade e não unicidade de objetos iniciais",
+    "section": "Unicidade e não unicidade de objetos iniciais",
     "subgoals": [
-      "State the definition and hypotheses in uniqueness and nonuniqueness of initial objects",
-      "Compute the finite count or construction in uniqueness and nonuniqueness of initial objects",
-      "Test a boundary case or counterexample for uniqueness and nonuniqueness of initial objects"
+      "Enunciar a definição e as hipóteses em unicidade e não unicidade de objetos iniciais",
+      "Calcular a contagem finita ou a construção em unicidade e não unicidade de objetos iniciais",
+      "Testar um caso limite ou contraexemplo para unicidade e não unicidade de objetos iniciais"
     ]
   }
 ]

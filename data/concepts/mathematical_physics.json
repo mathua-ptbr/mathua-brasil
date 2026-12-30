@@ -1,7 +1,7 @@
 [
   {
     "id": "mathphys.symp.symplectic_manifolds",
-    "label": "Symplectic manifolds and nondegenerate two-forms",
+    "label": "Variedades simpléticas e 2-formas não degeneradas",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "mathphys.symp.darboux_theorem",
-    "label": "Darboux's theorem and local canonical coordinates",
+    "label": "Teorema de Darboux e coordenadas canônicas locais",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -39,7 +39,7 @@
   },
   {
     "id": "mathphys.symp.hamiltonian_vf",
-    "label": "Hamiltonian vector fields and Liouville volume",
+    "label": "Campos vetoriais hamiltonianos e volume de Liouville",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -56,7 +56,7 @@
   },
   {
     "id": "mathphys.symp.poisson_brackets",
-    "label": "Poisson brackets and Poisson manifolds",
+    "label": "Colchetes de Poisson e variedades de Poisson",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -75,7 +75,7 @@
   },
   {
     "id": "mathphys.symp.canonical_transforms",
-    "label": "Symplectomorphisms and generating functions",
+    "label": "Simplectomorfismos e funções geradoras",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -94,7 +94,7 @@
   },
   {
     "id": "mathphys.symp.lagrangian_submanifolds",
-    "label": "Lagrangian submanifolds and Hamilton-Jacobi geometry",
+    "label": "Subvariedades lagrangianas e geometria de Hamilton-Jacobi",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -111,7 +111,7 @@
   },
   {
     "id": "mathphys.symp.liouville_integrability",
-    "label": "Liouville-Arnold integrability and invariant tori",
+    "label": "Integrabilidade de Liouville-Arnold e toros invariantes",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "mathphys.symp.action_angle",
-    "label": "Action-angle coordinates and adiabatic invariants",
+    "label": "Coordenadas de ação-ângulo e invariantes adiabáticos",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -147,7 +147,7 @@
   },
   {
     "id": "mathphys.symp.momentum_maps",
-    "label": "Hamiltonian group actions and equivariant momentum maps",
+    "label": "Ações de grupo hamiltonianas e aplicações momento equivariantes",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -166,7 +166,7 @@
   },
   {
     "id": "mathphys.symp.marsden_weinstein",
-    "label": "Marsden-Weinstein symplectic reduction",
+    "label": "Redução simplética de Marsden-Weinstein",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symplectic",
     "grading_type": "numeric",
@@ -185,7 +185,7 @@
   },
   {
     "id": "mathphys.qs.hilbert_axioms",
-    "label": "Dirac-von Neumann Hilbert-space axioms of quantum mechanics",
+    "label": "Axiomas de Dirac-von Neumann em espaço de Hilbert da mecânica quântica",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -204,7 +204,7 @@
   },
   {
     "id": "mathphys.qs.stone_unitary",
-    "label": "Stone's theorem and strongly continuous unitary groups",
+    "label": "Teorema de Stone e grupos unitários fortemente contínuos",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -223,7 +223,7 @@
   },
   {
     "id": "mathphys.qs.deficiency_indices",
-    "label": "Symmetric extensions and von Neumann deficiency indices",
+    "label": "Extensões simétricas e índices de deficiência de von Neumann",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -242,7 +242,7 @@
   },
   {
     "id": "mathphys.qs.kato_rellich",
-    "label": "Relative boundedness and the Kato-Rellich theorem",
+    "label": "Limitação relativa e o teorema de Kato-Rellich",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -261,7 +261,7 @@
   },
   {
     "id": "mathphys.qs.schrodinger_spectrum",
-    "label": "Discrete and essential spectrum of Schrodinger operators",
+    "label": "Espectro discreto e essencial de operadores de Schrödinger",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -280,7 +280,7 @@
   },
   {
     "id": "mathphys.qs.minmax_courant",
-    "label": "Courant-Fischer min-max principle for eigenvalues",
+    "label": "Princípio de min-max de Courant-Fischer para autovalores",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -299,7 +299,7 @@
   },
   {
     "id": "mathphys.qs.quadratic_forms",
-    "label": "Friedrichs extension and semibounded quadratic forms",
+    "label": "Extensão de Friedrichs e formas quadráticas semilimitadas",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -318,7 +318,7 @@
   },
   {
     "id": "mathphys.qs.moller_scattering",
-    "label": "Scattering theory, Moller wave operators and S-matrix",
+    "label": "Teoria de espalhamento, operadores de onda de Møller e matriz S",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -337,7 +337,7 @@
   },
   {
     "id": "mathphys.qs.wiener_feynman_kac",
-    "label": "Wiener measure and the Feynman-Kac formula",
+    "label": "Medida de Wiener e a fórmula de Feynman-Kac",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -356,7 +356,7 @@
   },
   {
     "id": "mathphys.qs.path_integrals",
-    "label": "Trotter product formula and Feynman path integrals",
+    "label": "Fórmula do produto de Trotter e integrais de caminho de Feynman",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.quantum_spectral",
     "grading_type": "numeric",
@@ -373,7 +373,7 @@
   },
   {
     "id": "mathphys.sym.wigner_theorem",
-    "label": "Wigner's theorem on symmetry transformations",
+    "label": "Teorema de Wigner sobre transformações de simetria",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -390,7 +390,7 @@
   },
   {
     "id": "mathphys.sym.projective_reps",
-    "label": "Projective representations and central extensions",
+    "label": "Representações projetivas e extensões centrais",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -409,7 +409,7 @@
   },
   {
     "id": "mathphys.sym.su2_so3_spinors",
-    "label": "SU(2) double cover of SO(3) and spinor representations",
+    "label": "Recobrimento duplo SU(2) de SO(3) e representações espinoriais",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -429,7 +429,7 @@
   },
   {
     "id": "mathphys.sym.wigner_eckart",
-    "label": "Spherical tensor operators and the Wigner-Eckart theorem",
+    "label": "Operadores tensoriais esféricos e o teorema de Wigner-Eckart",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -448,7 +448,7 @@
   },
   {
     "id": "mathphys.sym.lorentz_group",
-    "label": "Lorentz group structure and SL(2,C) cover",
+    "label": "Estrutura do grupo de Lorentz e recobrimento SL(2,C)",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -467,7 +467,7 @@
   },
   {
     "id": "mathphys.sym.poincare_algebra",
-    "label": "Poincare group, Casimir invariants and Lie algebra",
+    "label": "Grupo de Poincaré, invariantes de Casimir e álgebra de Lie",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -486,7 +486,7 @@
   },
   {
     "id": "mathphys.sym.wigner_classification",
-    "label": "Induced representations and Wigner's particle classification",
+    "label": "Representações induzidas e classificação de partículas de Wigner",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -505,7 +505,7 @@
   },
   {
     "id": "mathphys.sym.clifford_algebras",
-    "label": "Clifford algebras and gamma-matrix representations",
+    "label": "Álgebras de Clifford e representações de matrizes gama",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -524,7 +524,7 @@
   },
   {
     "id": "mathphys.sym.dirac_equation",
-    "label": "Dirac equation, spinors and antiparticles",
+    "label": "Equação de Dirac, espinores e antipartículas",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -543,7 +543,7 @@
   },
   {
     "id": "mathphys.sym.cpt_discrete",
-    "label": "Parity, charge conjugation and time-reversal symmetries",
+    "label": "Simetrias de paridade, conjugação de carga e reversão temporal",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.symmetry_reps",
     "grading_type": "numeric",
@@ -562,7 +562,7 @@
   },
   {
     "id": "mathphys.sm.lattice_gibbs",
-    "label": "Lattice spin models and finite-volume Gibbs measures",
+    "label": "Modelos de spin em rede e medidas de Gibbs em volume finito",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -581,7 +581,7 @@
   },
   {
     "id": "mathphys.sm.dlr_equations",
-    "label": "Infinite-volume Gibbs states and DLR equations",
+    "label": "Estados de Gibbs em volume infinito e equações DLR",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -598,7 +598,7 @@
   },
   {
     "id": "mathphys.sm.thermodynamic_limit",
-    "label": "Existence of the thermodynamic limit for free energy",
+    "label": "Existência do limite termodinâmico para a energia livre",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -617,7 +617,7 @@
   },
   {
     "id": "mathphys.sm.transfer_matrix",
-    "label": "Transfer-matrix solution of the one-dimensional Ising model",
+    "label": "Solução por matriz de transferência do modelo de Ising unidimensional",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -636,7 +636,7 @@
   },
   {
     "id": "mathphys.sm.peierls_argument",
-    "label": "Peierls contour argument for 2D Ising phase transition",
+    "label": "Argumento de contorno de Peierls para a transição de fase do Ising 2D",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -655,7 +655,7 @@
   },
   {
     "id": "mathphys.sm.high_temp_cluster",
-    "label": "High-temperature and cluster expansions",
+    "label": "Expansões a alta temperatura e em aglomerados",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -672,7 +672,7 @@
   },
   {
     "id": "mathphys.sm.griffiths_fkg",
-    "label": "Correlation inequalities: Griffiths and FKG",
+    "label": "Desigualdades de correlação: Griffiths e FKG",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -689,7 +689,7 @@
   },
   {
     "id": "mathphys.sm.lee_yang",
-    "label": "Lee-Yang circle theorem and analyticity of free energy",
+    "label": "Teorema do círculo de Lee-Yang e analiticidade da energia livre",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -708,7 +708,7 @@
   },
   {
     "id": "mathphys.sm.block_spin_rg",
-    "label": "Real-space renormalization group and coarse graining",
+    "label": "Grupo de renormalização no espaço real e coarse graining",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -725,7 +725,7 @@
   },
   {
     "id": "mathphys.sm.rg_universality",
-    "label": "RG fixed points, scaling dimensions and universality",
+    "label": "Pontos fixos do GR, dimensões de escala e universalidade",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.statmech_rigorous",
     "grading_type": "numeric",
@@ -742,7 +742,7 @@
   },
   {
     "id": "mathphys.rg.lorentzian_causal",
-    "label": "Lorentzian manifolds, light cones and causal structure",
+    "label": "Variedades lorentzianas, cones de luz e estrutura causal",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -761,7 +761,7 @@
   },
   {
     "id": "mathphys.rg.timelike_geodesics",
-    "label": "Spacetime geodesics, proper time and geodesic deviation",
+    "label": "Geodésicas do espaço-tempo, tempo próprio e desvio geodésico",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -780,7 +780,7 @@
   },
   {
     "id": "mathphys.rg.einstein_equations",
-    "label": "Stress-energy conservation and Einstein field equations",
+    "label": "Conservação do tensor energia-momento e equações de campo de Einstein",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -800,7 +800,7 @@
   },
   {
     "id": "mathphys.rg.schwarzschild",
-    "label": "Schwarzschild spacetime, event horizon and Birkhoff theorem",
+    "label": "Espaço-tempo de Schwarzschild, horizonte de eventos e teorema de Birkhoff",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -817,7 +817,7 @@
   },
   {
     "id": "mathphys.rg.kerr_black_holes",
-    "label": "Rotating Kerr metric, ergosphere and frame dragging",
+    "label": "Métrica de Kerr rotativa, ergosfera e arrasto de referenciais",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -834,7 +834,7 @@
   },
   {
     "id": "mathphys.rg.energy_singularities",
-    "label": "Raychaudhuri equation, energy conditions and singularities",
+    "label": "Equação de Raychaudhuri, condições de energia e singularidades",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -853,7 +853,7 @@
   },
   {
     "id": "mathphys.rg.gauge_bundles",
-    "label": "Principal bundles, gauge potentials and covariant derivatives",
+    "label": "Fibrados principais, potenciais de gauge e derivadas covariantes",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -872,7 +872,7 @@
   },
   {
     "id": "mathphys.rg.yang_mills",
-    "label": "Yang-Mills curvature, action and field equations",
+    "label": "Curvatura de Yang-Mills, ação e equações de campo",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -892,7 +892,7 @@
   },
   {
     "id": "mathphys.rg.instantons_selfdual",
-    "label": "Self-dual Yang-Mills fields and BPST instantons",
+    "label": "Campos de Yang-Mills autoduais e instantons BPST",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",
@@ -911,7 +911,7 @@
   },
   {
     "id": "mathphys.rg.topological_charges",
-    "label": "Chern-Simons forms, monopoles and topological invariants",
+    "label": "Formas de Chern-Simons, monopolos e invariantes topológicos",
     "domain": "mathematical_physics",
     "subdomain": "mathphys.relativity_gauge",
     "grading_type": "numeric",

@@ -1,19 +1,19 @@
-# SOS1 constraints
+# Restrições SOS1
 
-A special ordered set of type one allows at most one of a group of variables to be nonzero. It expresses a choice among alternatives without introducing a binary for each alternative.
+Um conjunto ordenado especial do tipo um permite que no máximo uma variável de um grupo seja diferente de zero. Ele expressa uma escolha entre alternativas sem introduzir uma variável binária para cada alternativa.
 
-## The set
+## O conjunto
 
-The solver enforces that at most one member of the ordered set is nonzero. The variables are ordered, so a branching rule can split the set by position rather than by value.
+O solver impõe que no máximo um membro do conjunto ordenado seja diferente de zero. As variáveis são ordenadas, de modo que uma regra de ramificação pode dividir o conjunto por posição em vez de por valor.
 
-## Against big-M
+## Contra o big-M
 
-An SOS1 branch is often stronger than a binary switch because the branching decision uses the order. The model also avoids a large constant, which removes one source of numerical weakness.
+Uma ramificação SOS1 costuma ser mais forte do que um interruptor binário, porque a decisão de ramificação usa a ordem. O modelo também evita uma constante grande, o que elimina uma fonte de fragilidade numérica.
 
-## The modelling fit
+## O ajuste à modelagem
 
-Piecewise linear functions and disjunctive choices are the natural uses. A piecewise function is written as a convex combination of breakpoints with an SOS1 set on the segments, which keeps the model convex.
+Funções lineares por partes e escolhas disjuntivas são os usos naturais. Uma função definida por partes é escrita como combinação convexa dos pontos de quebra com um conjunto SOS1 sobre os segmentos, o que mantém o modelo convexo.
 
-To check your understanding, allow one nonzero, compare bound strength and write a piecewise function.
+Para verificar seu entendimento, permita um valor diferente de zero, compare a força dos limitantes e escreva uma função definida por partes.
 
-An SOS1 set is a modelling device for exclusive choice, and its advantage over big-M is a branching rule that uses the order.
+Um conjunto SOS1 é um recurso de modelagem para escolha exclusiva, e sua vantagem sobre o big-M é uma regra de ramificação que usa a ordem.

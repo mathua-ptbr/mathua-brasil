@@ -1,29 +1,29 @@
 [
   {
-    "label": "Genus",
-    "section": "Genus",
+    "label": "Gênero",
+    "section": "Gênero",
     "subgoals": [
-      "State the relation behind seifert surfaces",
-      "Identify the data in genus",
-      "Carry out the genus step"
+      "Enunciar a relação por trás das superfícies de Seifert",
+      "Identificar os dados no gênero",
+      "Executar a etapa do gênero"
     ]
   },
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "State the relation behind seifert surfaces",
-      "Identify the data in euler characteristic",
-      "Carry out the euler characteristic step"
+      "Enunciar a relação por trás das superfícies de Seifert",
+      "Identificar os dados na característica de Euler",
+      "Executar a etapa da característica de Euler"
     ]
   },
   {
-    "label": "Boundary",
-    "section": "Boundary",
+    "label": "Fronteira",
+    "section": "Bordo",
     "subgoals": [
-      "State the relation behind seifert surfaces",
-      "Identify the data in boundary",
-      "Carry out the boundary step"
+      "Enunciar a relação por trás das superfícies de Seifert",
+      "Identificar os dados na fronteira",
+      "Executar a etapa da fronteira"
     ]
   }
 ]

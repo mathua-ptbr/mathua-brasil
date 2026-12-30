@@ -1,57 +1,57 @@
-# Electrostatic boundary conditions across dielectrics
+# Condições de contorno eletrostáticas entre dielétricos
 
-Whenever an electrostatic field crosses the interface between two different insulating materials, the abrupt change in permittivity produces bound surface charges that cause electric field lines to kink and change magnitude. Applying the integral forms of $\nabla \cdot \mathbf{D} = \rho_f$ and $\nabla \times \mathbf{E} = \mathbf{0}$ to infinitesimal pillboxes and loops straddling the interface yields exact jump conditions linking the normal and tangential components on both sides. These electrostatic boundary conditions govern composite capacitors, high-voltage cable insulation and the normal-incidence reflection physics of optical waves.
+Sempre que um campo eletrostático atravessa a interface entre dois materiais isolantes diferentes, a mudança abrupta na permissividade produz cargas superficiais ligadas que fazem as linhas de campo elétrico se inclinarem e mudarem de magnitude. Aplicando as formas integrais de $\nabla \cdot \mathbf{D} = \rho_f$ e $\nabla \times \mathbf{E} = \mathbf{0}$ a caixas de pílula e laços infinitesimais que atravessam a interface, obtêm-se condições de salto exatas que ligam as componentes normal e tangencial em ambos os lados. Essas condições de contorno eletrostáticas governam capacitores compostos, isolamento de cabos de alta tensão e a física da reflexão de ondas ópticas em incidência normal.
 
-## Normal displacement jump across a charged interface
+## Salto do deslocamento normal através de uma interface carregada
 
-Across a boundary separating medium 1 (permittivity $\varepsilon_1 = \kappa_1\varepsilon_0$) and medium 2 (permittivity $\varepsilon_2 = \kappa_2\varepsilon_0$) with unit normal $\hat{\mathbf{n}}$ pointing from medium 1 into medium 2, the normal component of $\mathbf{D}$ jumps by any free surface charge density $\sigma_f$ placed on the interface:
+Através de uma fronteira que separa o meio 1 (permissividade $\varepsilon_1 = \kappa_1\varepsilon_0$) e o meio 2 (permissividade $\varepsilon_2 = \kappa_2\varepsilon_0$) com normal unitária $\hat{\mathbf{n}}$ apontando do meio 1 para o meio 2, a componente normal de $\mathbf{D}$ salta por qualquer densidade de carga superficial livre $\sigma_f$ colocada na interface:
 $$D_{2\perp} - D_{1\perp} = \sigma_f \implies \varepsilon_2 E_{2\perp} - \varepsilon_1 E_{1\perp} = \sigma_f.$$
-At a charge-free dielectric interface ($\sigma_f = 0$), $D_\perp$ is continuous: $\kappa_1 E_{1\perp} = \kappa_2 E_{2\perp}$, so the normal electric field is weaker in the higher-$\kappa$ medium.
+Em uma interface dielétrica livre de cargas ($\sigma_f = 0$), $D_\perp$ é contínuo: $\kappa_1 E_{1\perp} = \kappa_2 E_{2\perp}$, de modo que o campo elétrico normal é mais fraco no meio de maior $\kappa$.
 
-## Tangential field continuity across a dielectric boundary
+## Continuidade do campo tangencial através de uma fronteira dielétrica
 
-Because static electric fields are conservative ($\oint \mathbf{E}\cdot d\mathbf{l} = 0$), the component of $\mathbf{E}$ parallel to any interface is always continuous, even when free surface charge is present:
+Como os campos elétricos estáticos são conservativos ($\oint \mathbf{E}\cdot d\mathbf{l} = 0$), a componente de $\mathbf{E}$ paralela a qualquer interface é sempre contínua, mesmo quando há carga superficial livre presente:
 $$\mathbf{E}_{2\parallel} = \mathbf{E}_{1\parallel}.$$
-For linear dielectrics, this forces the tangential displacement field to jump in proportion to permittivity:
+Para dielétricos lineares, isso força o campo de deslocamento tangencial a saltar em proporção à permissividade:
 $$\frac{D_{2\parallel}}{\kappa_2} = \frac{D_{1\parallel}}{\kappa_1} \implies D_{2\parallel} = \frac{\kappa_2}{\kappa_1} D_{1\parallel}.$$
 
-## Refraction of electrostatic field lines at an interface
+## Refração das linhas de campo eletrostático em uma interface
 
-Let $\theta_1$ and $\theta_2$ be the angles that $\mathbf{E}_1$ and $\mathbf{E}_2$ make with the interface normal $\hat{\mathbf{n}}$ across a free-charge-free boundary ($\sigma_f = 0$). Writing $\tan\theta_i = E_{i\parallel}/E_{i\perp}$ and combining $E_{2\parallel} = E_{1\parallel}$ with $\kappa_2 E_{2\perp} = \kappa_1 E_{1\perp}$ yields the electrostatic law of field-line refraction:
+Sejam $\theta_1$ e $\theta_2$ os ângulos que $\mathbf{E}_1$ e $\mathbf{E}_2$ formam com a normal à interface $\hat{\mathbf{n}}$ através de uma fronteira livre de cargas ($\sigma_f = 0$). Escrevendo $\tan\theta_i = E_{i\parallel}/E_{i\perp}$ e combinando $E_{2\parallel} = E_{1\parallel}$ com $\kappa_2 E_{2\perp} = \kappa_1 E_{1\perp}$, obtém-se a lei eletrostática da refração das linhas de campo:
 $$\frac{\tan\theta_2}{\tan\theta_1} = \frac{\kappa_2}{\kappa_1}.$$
-Entering a higher-permittivity dielectric ($\kappa_2 > \kappa_1$), electric field lines bend *away* from the normal toward the interface plane.
+Ao entrar em um dielétrico de maior permissividade ($\kappa_2 > \kappa_1$), as linhas de campo elétrico se inclinam *para longe* da normal, em direção ao plano da interface.
 
-## Definition
+## Definição
 
-At an interface $S$ separating region 1 and region 2 with unit normal $\hat{\mathbf{n}}$ directed from region 1 toward region 2, any vector field $\mathbf{F}$ decomposes into normal scalar component $F_\perp = \mathbf{F}\cdot\hat{\mathbf{n}}$ and tangential vector $\mathbf{F}_\parallel = \mathbf{F} - F_\perp \hat{\mathbf{n}}$. The electrostatic boundary conditions are $D_{2\perp} - D_{1\perp} = \sigma_f$ (units $\text{C/m}^2$) and $\mathbf{E}_{2\parallel} - \mathbf{E}_{1\parallel} = \mathbf{0}$ (units $\text{V/m}$), while potential itself is continuous ($V_2 = V_1$) whenever no dipole layer exists on $S$.
+Em uma interface $S$ que separa a região 1 e a região 2 com normal unitária $\hat{\mathbf{n}}$ dirigida da região 1 para a região 2, qualquer campo vetorial $\mathbf{F}$ se decompõe em componente normal escalar $F_\perp = \mathbf{F}\cdot\hat{\mathbf{n}}$ e vetor tangencial $\mathbf{F}_\parallel = \mathbf{F} - F_\perp \hat{\mathbf{n}}$. As condições de contorno eletrostáticas são $D_{2\perp} - D_{1\perp} = \sigma_f$ (unidades $\text{C/m}^2$) e $\mathbf{E}_{2\parallel} - \mathbf{E}_{1\parallel} = \mathbf{0}$ (unidades $\text{V/m}$), enquanto o próprio potencial é contínuo ($V_2 = V_1$) sempre que não existe camada de dipolos em $S$.
 
-## Derivation
+## Dedução
 
-1. **Normal condition:** Construct a tiny Gaussian pillbox of face area $\Delta A$ and thickness $h \to 0$ straddling $S$, with top face in medium 2 and bottom face in medium 1. As $h \to 0$, side-wall flux vanishes and enclosed free charge is $\sigma_f \Delta A$. Gauss's law $\oint \mathbf{D}\cdot d\mathbf{A} = Q_{f,\text{enc}}$ yields $(D_{2\perp} - D_{1\perp})\Delta A = \sigma_f \Delta A$, hence $D_{2\perp} - D_{1\perp} = \sigma_f$.
-2. **Tangential condition:** Construct a narrow rectangular loop of length $L$ parallel to $S$ and height $h \to 0$ straddling $S$. As $h \to 0$, the short segments perpendicular to $S$ contribute vanishingly. Applying $\oint \mathbf{E}\cdot d\mathbf{l} = 0$ gives $(E_{2\parallel} - E_{1\parallel})L = 0$, hence $\mathbf{E}_{2\parallel} = \mathbf{E}_{1\parallel}$.
+1. **Condição normal:** Construa uma pequena caixa de pílula gaussiana de área de face $\Delta A$ e espessura $h \to 0$ atravessando $S$, com a face superior no meio 2 e a face inferior no meio 1. Quando $h \to 0$, o fluxo pelas paredes laterais se anula e a carga livre encerrada é $\sigma_f \Delta A$. A lei de Gauss $\oint \mathbf{D}\cdot d\mathbf{A} = Q_{f,\text{enc}}$ fornece $(D_{2\perp} - D_{1\perp})\Delta A = \sigma_f \Delta A$, logo $D_{2\perp} - D_{1\perp} = \sigma_f$.
+2. **Condição tangencial:** Construa um laço retangular estreito de comprimento $L$ paralelo a $S$ e altura $h \to 0$ atravessando $S$. Quando $h \to 0$, os segmentos curtos perpendiculares a $S$ contribuem de forma desprezível. Aplicando $\oint \mathbf{E}\cdot d\mathbf{l} = 0$, obtém-se $(E_{2\parallel} - E_{1\parallel})L = 0$, logo $\mathbf{E}_{2\parallel} = \mathbf{E}_{1\parallel}$.
 
-## Worked example
+## Exemplo resolvido
 
-An electric field in medium 1 ($\kappa_1 = 2.0$) approaches a charge-free flat interface with medium 2 ($\kappa_2 = 6.0$) with components $E_{1\perp} = 18\text{ kV/m}$ and $E_{1\parallel} = 8\text{ kV/m}$. Find $E_{2\perp}$, $E_{2\parallel}$ and the magnitude $E_2$ in medium 2.
+Um campo elétrico no meio 1 ($\kappa_1 = 2,0$) aproxima-se de uma interface plana livre de cargas com o meio 2 ($\kappa_2 = 6,0$) com componentes $E_{1\perp} = 18\text{ kV/m}$ e $E_{1\parallel} = 8\text{ kV/m}$. Encontre $E_{2\perp}$, $E_{2\parallel}$ e a magnitude $E_2$ no meio 2.
 
-1. Normal component ($\sigma_f = 0 \implies \kappa_2 E_{2\perp} = \kappa_1 E_{1\perp}$):
-$$E_{2\perp} = \frac{\kappa_1}{\kappa_2} E_{1\perp} = \frac{2.0}{6.0}(18\text{ kV/m}) = 6.0\text{ kV/m}.$$
-2. Tangential component (always continuous):
-$$E_{2\parallel} = E_{1\parallel} = 8.0\text{ kV/m}.$$
-3. Resultant magnitude in medium 2:
-$$E_2 = \sqrt{E_{2\perp}^2 + E_{2\parallel}^2} = \sqrt{6.0^2 + 8.0^2} = \sqrt{36 + 64} = 10.0\text{ kV/m}.$$
-Unit check: $\kappa_1/\kappa_2$ is dimensionless, so $E_2$ retains units of $\text{kV/m}$. Notice $\tan\theta_1 = 8/18 = 4/9$ while $\tan\theta_2 = 8/6 = 4/3 = 3\tan\theta_1 = (\kappa_2/\kappa_1)\tan\theta_1$.
+1. Componente normal ($\sigma_f = 0 \implies \kappa_2 E_{2\perp} = \kappa_1 E_{1\perp}$):
+$$E_{2\perp} = \frac{\kappa_1}{\kappa_2} E_{1\perp} = \frac{2,0}{6,0}(18\text{ kV/m}) = 6,0\text{ kV/m}.$$
+2. Componente tangencial (sempre contínua):
+$$E_{2\parallel} = E_{1\parallel} = 8,0\text{ kV/m}.$$
+3. Magnitude resultante no meio 2:
+$$E_2 = \sqrt{E_{2\perp}^2 + E_{2\parallel}^2} = \sqrt{6,0^2 + 8,0^2} = \sqrt{36 + 64} = 10,0\text{ kV/m}.$$
+Verificação de unidades: $\kappa_1/\kappa_2$ é adimensional, então $E_2$ mantém unidades de $\text{kV/m}$. Observe que $\tan\theta_1 = 8/18 = 4/9$, enquanto $\tan\theta_2 = 8/6 = 4/3 = 3\tan\theta_1 = (\kappa_2/\kappa_1)\tan\theta_1$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Conductor limit ($\kappa_2 \to \infty$):** $E_{2\perp} \to 0$ and tangential field vanishes inside an ideal conductor, forcing exterior field lines to meet the boundary at $\theta_1 = 0^\circ$ (purely normal).
-- **Equal-media limit ($\kappa_2 = \kappa_1, \sigma_f = 0$):** Both $E_\perp$ and $E_\parallel$ are continuous and $\theta_2 = \theta_1$, so field lines pass undeflected.
-- **Time-varying regime:** Tangential $\mathbf{E}_\parallel$ remains continuous even in full electrodynamics because the area of a vanishing-height loop encloses zero changing magnetic flux.
+- **Limite de condutor ($\kappa_2 \to \infty$):** $E_{2\perp} \to 0$ e o campo tangencial se anula no interior de um condutor ideal, forçando as linhas de campo externas a encontrar a fronteira em $\theta_1 = 0^\circ$ (puramente normal).
+- **Limite de meios iguais ($\kappa_2 = \kappa_1, \sigma_f = 0$):** Tanto $E_\perp$ quanto $E_\parallel$ são contínuos e $\theta_2 = \theta_1$, de modo que as linhas de campo passam sem desvio.
+- **Regime variável no tempo:** O campo tangencial $\mathbf{E}_\parallel$ permanece contínuo mesmo na eletrodinâmica completa, porque a área de um laço de altura desprezível encerra fluxo magnético variável nulo.
 
-### Common mistake
+### Erro comum
 
-Confusing which field is continuous normally versus tangentially (setting $E_{2\perp} = E_{1\perp}$ instead of $D_{2\perp} = D_{1\perp}$), or mistakenly applying Snell's sine law ($\sin\theta_2/\sin\theta_1$) instead of the tangent refraction law ($\tan\theta_2/\tan\theta_1 = \kappa_2/\kappa_1$) to static field lines.
+Confundir qual campo é contínuo na direção normal versus tangencial (usar $E_{2\perp} = E_{1\perp}$ em vez de $D_{2\perp} = D_{1\perp}$), ou aplicar equivocadamente a lei dos senos de Snell ($\sin\theta_2/\sin\theta_1$) em vez da lei de refração das tangentes ($\tan\theta_2/\tan\theta_1 = \kappa_2/\kappa_1$) às linhas de campo estático.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Electric displacement D and linear dielectrics and The curl of a planar field. It provides the foundation for Reflection, refraction and Fresnel equations.
+Esta aula se baseia em Deslocamento elétrico D e dielétricos lineares e em O rotacional de um campo plano. Ela fornece a base para Reflexão, refração e equações de Fresnel.

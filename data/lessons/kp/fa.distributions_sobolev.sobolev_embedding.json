@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lebesgue-Sobolev embedding and the conjugate exponent",
-    "section": "Lebesgue-Sobolev embedding and the conjugate exponent",
+    "label": "Imersão de Lebesgue-Sobolev e o expoente conjugado",
+    "section": "Imersão de Lebesgue-Sobolev e o expoente conjugado",
     "subgoals": [
-      "State the Sobolev embedding W^{k,p} into L^{p*} with its exponent condition",
-      "Compute the Sobolev conjugate p* for explicit n, k and p",
-      "Outline the Gagliardo-Nirenberg-Sobolev estimate"
+      "Enunciar a imersão de Sobolev de W^{k,p} em L^{p*} com sua condição de expoente",
+      "Calcular o conjugado de Sobolev p* para n, k e p explícitos",
+      "Esboçar a estimativa de Gagliardo-Nirenberg-Sobolev"
     ]
   },
   {
-    "label": "Morrey embedding for supercritical p",
-    "section": "Morrey embedding for supercritical p",
+    "label": "Imersão de Morrey para p supercrítico",
+    "section": "Imersão de Morrey para p supercrítico",
     "subgoals": [
-      "State the Morrey embedding for p>n and its Holder exponent",
-      "Compute the Holder exponent 1-n/p",
-      "Explain why continuity can fail for p<=n"
+      "Enunciar a imersão de Morrey para p>n e seu expoente de Hölder",
+      "Calcular o expoente de Hölder 1-n/p",
+      "Explicar por que a continuidade pode falhar para p<=n"
     ]
   },
   {
-    "label": "Critical exponent and borderline integrability",
-    "section": "Critical exponent and borderline integrability",
+    "label": "Expoente crítico e integrabilidade limítrofe",
+    "section": "Expoente crítico e integrabilidade de fronteira",
     "subgoals": [
-      "Identify the critical threshold p=n/k",
-      "Describe scaling invariance of the Sobolev inequality",
-      "Give a singular function in H1 that is unbounded"
+      "Identificar o limiar crítico p=n/k",
+      "Descrever a invariância por escala da desigualdade de Sobolev",
+      "Dar um exemplo de função singular em H1 que é ilimitada"
     ]
   }
 ]

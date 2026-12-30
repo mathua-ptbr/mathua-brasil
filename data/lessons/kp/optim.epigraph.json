@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test epigraph membership",
-    "section": "Testing an epigraph point",
+    "label": "Testar a pertinência ao epígrafo",
+    "section": "Testando um ponto da epígrafe",
     "subgoals": [
-      "compare height with the function value",
-      "use one evaluation",
-      "relate the test to the graph"
+      "comparar a altura com o valor da função",
+      "usar uma única avaliação",
+      "relacionar o teste com o gráfico"
     ]
   },
   {
-    "label": "Describe a sublevel set",
-    "section": "Finding a sublevel set",
+    "label": "Descrever um conjunto de subnível",
+    "section": "Encontrando um conjunto de subnível",
     "subgoals": [
-      "solve the defining inequality",
-      "recognise ellipsoids and half-spaces",
-      "read axes from the curvature"
+      "resolver a inequação que o define",
+      "reconhecer elipsoides e semiespaços",
+      "ler os eixos a partir da curvatura"
     ]
   },
   {
-    "label": "Link convexity to the epigraph",
-    "section": "Convexity through the epigraph",
+    "label": "Ligar a convexidade ao epígrafo",
+    "section": "Convexidade através da epígrafe",
     "subgoals": [
-      "state the equivalence",
-      "use the midpoint test on the set",
-      "see sublevel sets as sections"
+      "enunciar a equivalência",
+      "usar o teste do ponto médio no conjunto",
+      "ver os conjuntos de subnível como seções"
     ]
   }
 ]

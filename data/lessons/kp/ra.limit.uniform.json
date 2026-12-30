@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Fix epsilon",
-      "Choose one delta for the whole set",
-      "Apply it to every pair of points"
+      "Fixe épsilon",
+      "Escolha um único delta para todo o conjunto",
+      "Aplique-o a cada par de pontos"
     ]
   },
   {
-    "label": "Continuous but not uniformly",
-    "section": "Continuous but not uniformly",
+    "label": "Contínua, mas não uniformemente",
+    "section": "Contínua, mas não uniformemente",
     "subgoals": [
-      "Compare the steepness near nought",
-      "Watch the required delta shrink",
-      "Contrast with the squaring function"
+      "Compare a inclinação perto de zero",
+      "Observe o delta necessário encolher",
+      "Contraste com a função quadrática"
     ]
   },
   {
-    "label": "Heine-Cantor and its uses",
-    "section": "Heine-Cantor and its uses",
+    "label": "Heine-Cantor e suas aplicações",
+    "section": "Heine-Cantor e suas aplicações",
     "subgoals": [
-      "Restrict to a closed bounded interval",
-      "Invoke Heine-Cantor",
-      "Use it to interchange limits"
+      "Restrinja a um intervalo fechado e limitado",
+      "Invoque Heine-Cantor",
+      "Use-o para trocar limites"
     ]
   }
 ]

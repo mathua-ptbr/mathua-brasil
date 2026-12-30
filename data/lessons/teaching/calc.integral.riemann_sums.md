@@ -1,21 +1,21 @@
-# Riemann Sums
+# Somas de Riemann
 
-A Riemann sum turns a continuous function into a finite sum of rectangles. It is the bridge between adding values and integrating a function.
+Uma soma de Riemann transforma uma função contínua em uma soma finita de retângulos. Ela é a ponte entre somar valores e integrar uma função.
 
-## Partitioning an interval
+## Particionando um intervalo
 
-A partition of \([a,b]\) divides the interval into subintervals. If the subintervals have equal width and there are \(n\) of them, the width is \(\Delta x=(b-a)/n\). Choose one sample point in each subinterval, such as the left endpoint, the right endpoint or the midpoint.
+Uma partição de \([a,b]\) divide o intervalo em subintervalos. Se os subintervalos têm largura igual e há \(n\) deles, a largura é \(\Delta x=(b-a)/n\). Escolha um ponto amostral em cada subintervalo, como o extremo esquerdo, o extremo direito ou o ponto médio.
 
-The choice of sample point matters for a finite sum. For \(f(x)=x^2\) on \([0,3]\) with three subintervals, the right endpoints are 1, 2 and 3. The right Riemann sum is \(1^2+2^2+3^2=14\), because each rectangle has width one.
+A escolha do ponto amostral importa para uma soma finita. Para \(f(x)=x^2\) em \([0,3]\) com três subintervalos, os extremos direitos são 1, 2 e 3. A soma de Riemann à direita é \(1^2+2^2+3^2=14\), porque cada retângulo tem largura um.
 
-## Building a Riemann sum
+## Construindo uma soma de Riemann
 
-For a partition with widths \(\Delta x_i\) and sample points \(x_i^*\), the Riemann sum is \(\sum f(x_i^*)\Delta x_i\). A right-endpoint sum uses the right end of each subinterval. A left-endpoint sum uses the left end.
+Para uma partição com larguras \(\Delta x_i\) e pontos amostrais \(x_i^*\), a soma de Riemann é \(\sum f(x_i^*)\Delta x_i\). Uma soma pelos extremos direitos usa o extremo direito de cada subintervalo. Uma soma pelos extremos esquerdos usa o extremo esquerdo.
 
-On \([0,4]\) with four unit subintervals, the left endpoints for \(f(x)=x\) are 0, 1, 2 and 3, so the left sum is 6. The right endpoints are 1, 2, 3 and 4, so the right sum is 10. The two sums differ because the function is increasing.
+Em \([0,4]\) com quatro subintervalos unitários, os extremos esquerdos para \(f(x)=x\) são 0, 1, 2 e 3, então a soma à esquerda é 6. Os extremos direitos são 1, 2, 3 e 4, então a soma à direita é 10. As duas somas diferem porque a função é crescente.
 
-## The definite integral as a limit
+## A integral definida como um limite
 
-As the number of subintervals grows and the largest width shrinks to zero, the Riemann sums approach the definite integral. For an integrable function, \(\lim_{n\to\infty}\sum f(x_i^*)\Delta x=\int_a^b f(x)\,dx\).
+À medida que o número de subintervalos cresce e a maior largura tende a zero, as somas de Riemann se aproximam da integral definida. Para uma função integrável, \(\lim_{n\to\infty}\sum f(x_i^*)\Delta x=\int_a^b f(x)\,dx\).
 
-The limit is independent of the sample points for a continuous function. For \(f(x)=x\) on \([0,4]\), both the left and right sums approach the area 8. This limiting value is the definite integral, and it can be positive, negative or zero.
+O limite é independente dos pontos amostrais para uma função contínua. Para \(f(x)=x\) em \([0,4]\), tanto as somas à esquerda quanto à direita se aproximam da área 8. Esse valor limite é a integral definida, e ela pode ser positiva, negativa ou zero.

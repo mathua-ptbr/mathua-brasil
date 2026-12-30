@@ -1,21 +1,21 @@
-# Block coordinate descent
+# Descida por coordenadas em blocos
 
-Block coordinate descent moves one group of variables at a time and holds the rest fixed. Each step solves a smaller problem exactly or approximately.
+A descida por coordenadas em blocos move um grupo de variáveis por vez e mantém o restante fixo. Cada passo resolve um problema menor de forma exata ou aproximada.
 
-## One block at a time
+## Um bloco por vez
 
-The variables are partitioned into blocks. A step optimises one block with the others frozen, which reduces the dimension of each solve.
+As variáveis são particionadas em blocos. Um passo otimiza um bloco com os demais congelados, o que reduz a dimensão de cada resolução.
 
-## The block gradient
+## O gradiente do bloco
 
-With the other blocks fixed the gradient of the block is the matching slice of the full gradient. Its size measures how far the block is from its own optimum.
+Com os outros blocos fixos, o gradiente do bloco é a fatia correspondente do gradiente completo. Seu tamanho mede o quão distante o bloco está do seu próprio ótimo.
 
-## Sweep order
+## Ordem de varredura
 
-A cyclic sweep visits every block in order and starts again. Randomised orders can be faster when the blocks are strongly coupled.
+Uma varredura cíclica visita cada bloco em ordem e recomeça. Ordens aleatorizadas podem ser mais rápidas quando os blocos estão fortemente acoplados.
 
-To check your understanding, fix the other blocks, partition the variables and count the blocks per sweep.
+Para verificar sua compreensão, fixe os outros blocos, particione as variáveis e conte os blocos por varredura.
 
-Convergence needs each block subproblem to be solved well enough. A loose block solve can stall the sweep.
+A convergência exige que cada subproblema de bloco seja resolvido suficientemente bem. Uma resolução frouxa de um bloco pode travar a varredura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se estabilizar, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

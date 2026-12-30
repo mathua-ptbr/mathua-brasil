@@ -1,19 +1,19 @@
-# Linear congruences
+# Congruências lineares
 
-## Invertible coefficients
+## Coeficientes invertíveis
 
-A congruence whose coefficient is coprime to the modulus can be solved by multiplying both sides by the coefficient's inverse. That inverse exists because of the coprimality, and it turns the congruence into one whose coefficient is one.
+Uma congruência cujo coeficiente é coprimo com o módulo pode ser resolvida multiplicando ambos os lados pelo inverso do coeficiente. Esse inverso existe por causa da coprimalidade, e ele transforma a congruência em uma cujo coeficiente é um.
 
-Finding the inverse is the extended Euclidean algorithm, and it is the only real work in the problem.
+Encontrar o inverso é o algoritmo de Euclides estendido, e é o único trabalho real do problema.
 
-## When the coefficient is not a unit
+## Quando o coeficiente não é uma unidade
 
-A coefficient sharing a factor with the modulus may still be solvable, but the solutions are not unique: they form a set spaced by the modulus divided by the shared factor. The congruence has solutions exactly when the shared factor also divides the right-hand side.
+Um coeficiente que compartilha um fator com o módulo ainda pode ser solúvel, mas as soluções não são únicas: elas formam um conjunto espaçado pelo módulo dividido pelo fator comum. A congruência tem soluções exatamente quando o fator comum também divide o lado direito.
 
-Recognising that case matters, because there is no inverse to multiply by and the answer is a family rather than a residue.
+Reconhecer esse caso é importante, porque não há inverso pelo qual multiplicar e a resposta é uma família, e não um resíduo.
 
-## Least non-negative solutions
+## Soluções não negativas mínimas
 
-The solutions are residues, so the answer is usually given as the least one that is not negative. Two residues differing by the modulus are the same solution, and quoting the smallest keeps the answer canonical.
+As soluções são resíduos, então a resposta costuma ser dada como o menor deles que não é negativo. Dois resíduos que diferem pelo módulo são a mesma solução, e citar o menor mantém a resposta canônica.
 
-The check is a substitution: putting the answer back into the congruence must make the two sides congruent, and that verification is one multiplication.
+A verificação é uma substituição: colocar a resposta de volta na congruência deve tornar os dois lados congruentes, e essa verificação é uma multiplicação.

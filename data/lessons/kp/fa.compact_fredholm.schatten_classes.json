@@ -1,29 +1,29 @@
 [
   {
-    "label": "Schatten p-norms and singular values",
-    "section": "Schatten p-norms and singular values",
+    "label": "Normas p de Schatten e valores singulares",
+    "section": "Normas p de Schatten e valores singulares",
     "subgoals": [
-      "Define the Schatten p-norm using singular values",
-      "Identify the cases p=1, p=2 and p=infinity",
-      "Compute a Schatten p-norm from explicit singular values"
+      "Definir a norma p de Schatten usando valores singulares",
+      "Identificar os casos p=1, p=2 e p=infinito",
+      "Calcular uma norma p de Schatten a partir de valores singulares explícitos"
     ]
   },
   {
-    "label": "Duality and conjugate exponents",
-    "section": "Duality and conjugate exponents",
+    "label": "Dualidade e expoentes conjugados",
+    "section": "Dualidade e expoentes conjugados",
     "subgoals": [
-      "State the Schatten Holder inequality",
-      "Compute the conjugate exponent q=p/(p-1)",
-      "Identify dual spaces for 1<p<infinity, p=1 and p=infinity"
+      "Enunciar a desigualdade de Hölder para Schatten",
+      "Calcular o expoente conjugado q=p/(p-1)",
+      "Identificar os espaços duais para 1<p<infinito, p=1 e p=infinito"
     ]
   },
   {
-    "label": "Examples and nesting",
-    "section": "Examples and nesting",
+    "label": "Exemplos e encaixes",
+    "section": "Exemplos e encaixe",
     "subgoals": [
-      "Compare Schatten norms on finite-dimensional examples",
-      "Test membership of diagonal operators in S_p",
-      "Explain why the identity is in S_infinity but not in S_p for finite p"
+      "Comparar normas de Schatten em exemplos de dimensão finita",
+      "Testar a pertinência de operadores diagonais em S_p",
+      "Explicar por que a identidade está em S_infinito mas não em S_p para p finito"
     ]
   }
 ]

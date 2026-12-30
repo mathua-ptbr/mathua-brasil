@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Define an inner problem",
-      "Solve it forward",
-      "Differentiate its conditions"
+      "Definir um problema interno",
+      "Resolvê-lo para a frente",
+      "Diferenciar suas condições"
     ]
   },
   {
-    "label": "Examples",
-    "section": "The examples",
+    "label": "Exemplos",
+    "section": "Os exemplos",
     "subgoals": [
-      "Name sparse coding",
-      "Name a projection layer",
-      "Name equilibrium models"
+      "Nomear codificação esparsa",
+      "Nomear uma camada de projeção",
+      "Nomear modelos de equilíbrio"
     ]
   },
   {
-    "label": "Design constraint",
-    "section": "The design constraint",
+    "label": "Restrição de projeto",
+    "section": "A restrição de projeto",
     "subgoals": [
-      "Require uniqueness",
-      "Add regularisation",
-      "Reject ambiguous solutions"
+      "Exigir unicidade",
+      "Adicionar regularização",
+      "Rejeitar soluções ambíguas"
     ]
   }
 ]

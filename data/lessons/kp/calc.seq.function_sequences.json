@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Freeze x then take n to inf",
-      "Contrast moving-vs-fixed x",
-      "Preview x^n on [0,1] limit shape"
+      "Fixar x e depois tomar n tendendo ao infinito",
+      "Contrastar x variável versus x fixo",
+      "Pré-visualizar o formato do limite de x^n em [0,1]"
     ]
   },
   {
-    "label": "Pointwise convergence",
-    "section": "Pointwise convergence",
+    "label": "Convergência pontual",
+    "section": "Convergência pontual",
     "subgoals": [
-      "Compute f_n(x_0) to f(x_0) per point",
-      "Test x^n to 0 inside, to 1 at endpoint",
-      "Write the pointwise limit function"
+      "Calcular f_n(x_0) tendendo a f(x_0) ponto a ponto",
+      "Testar x^n tendendo a 0 no interior e a 1 no extremo",
+      "Escrever a função limite pontual"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Evaluate x^n at x = 1/2, 1 for n = 5, 10",
-      "Compare rates across x",
-      "Confirm the jump at x = 1"
+      "Calcular x^n em x = 1/2 e 1 para n = 5 e 10",
+      "Comparar as taxas de convergência entre os valores de x",
+      "Confirmar o salto em x = 1"
     ]
   }
 ]

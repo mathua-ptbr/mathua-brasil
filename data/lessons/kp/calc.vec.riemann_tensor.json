@@ -1,29 +1,29 @@
 [
   {
-    "label": "The commutator of covariant derivatives",
-    "section": "The commutator of covariant derivatives",
+    "label": "O comutador das derivadas covariantes",
+    "section": "O comutador das derivadas covariantes",
     "subgoals": [
-      "Compare the two orders",
-      "Extract the linear term",
-      "Observe the flat case"
+      "Comparar as duas ordens",
+      "Extrair o termo linear",
+      "Observar o caso plano"
     ]
   },
   {
-    "label": "The tensor in components",
-    "section": "The tensor in components",
+    "label": "O tensor em componentes",
+    "section": "O tensor em componentes",
     "subgoals": [
-      "Differentiate the symbols",
-      "Add the quadratic term",
-      "Use the antisymmetries"
+      "Derivar os símbolos",
+      "Adicionar o termo quadrático",
+      "Usar as antissimetrias"
     ]
   },
   {
-    "label": "A worked plane and sphere",
-    "section": "A worked plane and sphere",
+    "label": "Um exemplo resolvido: plano e esfera",
+    "section": "Um plano e uma esfera resolvidos",
     "subgoals": [
-      "Show the plane vanishes in polar form",
-      "Compute the sphere component",
-      "Read the sectional curvature"
+      "Mostrar que o plano se anula na forma polar",
+      "Calcular a componente da esfera",
+      "Ler a curvatura seccional"
     ]
   }
 ]

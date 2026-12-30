@@ -1,29 +1,29 @@
 [
   {
-    "label": "Proposals",
-    "section": "Proposals",
+    "label": "Propostas",
+    "section": "Propostas",
     "subgoals": [
-      "State the governing relation for stable matching",
-      "Identify the quantities in the proposals step",
-      "Carry out the proposals computation"
+      "Enunciar a relação que rege o emparelhamento estável",
+      "Identificar as quantidades na etapa de propostas",
+      "Realizar o cálculo das propostas"
     ]
   },
   {
-    "label": "The stable matching",
-    "section": "The stable matching",
+    "label": "O emparelhamento estável",
+    "section": "O emparelhamento estável",
     "subgoals": [
-      "State the governing relation for stable matching",
-      "Identify the quantities in the the stable matching step",
-      "Carry out the the stable matching computation"
+      "Enunciar a relação que rege o emparelhamento estável",
+      "Identificar as quantidades na etapa do emparelhamento estável",
+      "Realizar o cálculo do emparelhamento estável"
     ]
   },
   {
-    "label": "Counting proposals",
-    "section": "Counting proposals",
+    "label": "Contagem de propostas",
+    "section": "Contagem de propostas",
     "subgoals": [
-      "State the governing relation for stable matching",
-      "Identify the quantities in the counting proposals step",
-      "Carry out the counting proposals computation"
+      "Enunciar a relação que rege o emparelhamento estável",
+      "Identificar as quantidades na etapa de contagem de propostas",
+      "Realizar o cálculo da contagem de propostas"
     ]
   }
 ]

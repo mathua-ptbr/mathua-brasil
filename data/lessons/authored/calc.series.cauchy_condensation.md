@@ -1,31 +1,31 @@
-# Cauchy condensation test
+# Teste da condensação de Cauchy
 
-The Cauchy condensation test replaces a series of positive terms by a sparse series. The sparse series is often geometric, so a convergence question becomes an algebra question about one ratio.
+O teste da condensação de Cauchy substitui uma série de termos positivos por uma série esparsa. A série esparsa é frequentemente geométrica, de modo que uma questão de convergência se torna uma questão de álgebra sobre uma única razão.
 
-## Condensing the series
+## Condensando a série
 
-Let \(a_n\) be nonnegative and nonincreasing. The original series and the condensed series share the same convergence behaviour:
+Seja \(a_n\) não negativo e não crescente. A série original e a série condensada compartilham o mesmo comportamento de convergência:
 \[
-\sum_{n=1}^{\infty} a_n \quad \text{and} \quad \sum_{n=0}^{\infty} 2^n a_{2^n}.
+\sum_{n=1}^{\infty} a_n \quad \text{e} \quad \sum_{n=0}^{\infty} 2^n a_{2^n}.
 \]
-The condensed term is \(b_n=2^n a_{2^n}\). Each block of terms between \(2^n\) and \(2^{n+1}-1\) is bounded above and below by a multiple of \(b_n\), which is why the two series cannot disagree.
+O termo condensado é \(b_n=2^n a_{2^n}\). Cada bloco de termos entre \(2^n\) e \(2^{n+1}-1\) é limitado superior e inferiormente por um múltiplo de \(b_n\), e é por isso que as duas séries não podem discordar.
 
-If a problem gives \(a_n\), the first step is to substitute \(2^n\) for \(n\) and simplify. The exponent of the condensed term is usually the whole question.
+Se um problema fornece \(a_n\), o primeiro passo é substituir \(2^n\) no lugar de \(n\) e simplificar. O expoente do termo condensado costuma ser toda a questão.
 
-## The condensed geometric series
+## A série geométrica condensada
 
-For the p-series \(a_n=1/n^p\) the condensed term is
+Para a p-série \(a_n=1/n^p\), o termo condensado é
 \[
 b_n=2^n\cdot\frac{1}{(2^n)^p}=2^{n(1-p)}.
 \]
-This is geometric with ratio \(2^{1-p}\). When \(p>1\) the ratio is below 1 and the original series converges. When \(p\le1\) the ratio is at least 1 and the series diverges.
+Esta é geométrica de razão \(2^{1-p}\). Quando \(p>1\), a razão é menor que 1 e a série original converge. Quando \(p\le1\), a razão é pelo menos 1 e a série diverge.
 
-The denominator of the ratio is a power of two. Writing the ratio as \(1/m\) makes \(m=2^{p-1}\), which is an integer for every integer \(p\ge2\).
+O denominador da razão é uma potência de dois. Escrever a razão como \(1/m\) faz \(m=2^{p-1}\), que é um número inteiro para todo inteiro \(p\ge2\).
 
-## Summing the condensed series
+## Somando a série condensada
 
-When the condensed series is geometric, its sum follows from the first term and the ratio. The first term is \(b_0=a_1\). For \(a_n=1/n^p\) this term is 1 and the sum is
+Quando a série condensada é geométrica, sua soma decorre do primeiro termo e da razão. O primeiro termo é \(b_0=a_1\). Para \(a_n=1/n^p\), esse termo é 1 e a soma é
 \[
 S=\frac{1}{1-2^{1-p}}=\frac{2^{p-1}}{2^{p-1}-1}.
 \]
-A larger exponent makes the denominator closer to the numerator, so the sum approaches 1 from above. The condensed sum is not the sum of the original series. It is a comparison series, and only its convergence or divergence is shared.
+Um expoente maior aproxima o denominador do numerador, de modo que a soma se aproxima de 1 por cima. A soma condensada não é a soma da série original. É uma série de comparação, e apenas sua convergência ou divergência é compartilhada.

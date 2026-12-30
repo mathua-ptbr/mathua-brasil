@@ -1,17 +1,17 @@
-# Differential forms
+# Formas diferenciais
 
-A differential form is a field of alternating multilinear maps. One-forms eat one vector, two-forms eat two vectors, and the number of independent components is a binomial coefficient.
+Uma forma diferencial é um campo de aplicações multilineares alternadas. As 1-formas consomem um vetor, as 2-formas consomem dois vetores, e o número de componentes independentes é um coeficiente binomial.
 
-## One-forms and their action
+## 1-formas e sua ação
 
-A one-form a dx plus b dy plus c dz acts on a vector (p,q,r) by a p plus b q plus c r. The coefficients are functions on the space. At a point, the result is a scalar. The coordinate one-forms dx, dy and dz read the corresponding components of the vector.
+Uma 1-forma a dx mais b dy mais c dz atua sobre um vetor (p,q,r) por meio de a p mais b q mais c r. Os coeficientes são funções no espaço. Em um ponto, o resultado é um escalar. As 1-formas coordenadas dx, dy e dz leem as componentes correspondentes do vetor.
 
-## Two-forms on pairs of vectors
+## 2-formas sobre pares de vetores
 
-A two-form is alternating, so swapping the two vectors changes its sign. The basic forms dy wedge dz, dz wedge dx and dx wedge dy evaluate as 2 by 2 determinants. A general two-form is a linear combination of those determinants.
+Uma 2-forma é alternada, então trocar os dois vetores muda o seu sinal. As formas básicas dy cunha dz, dz cunha dx e dx cunha dy são calculadas como determinantes 2 por 2. Uma 2-forma geral é uma combinação linear desses determinantes.
 
-## The dimension of k-forms
+## A dimensão das k-formas
 
-On R^n, a k-form is determined by its values on every k-tuple of coordinate directions. Alternation removes the order and leaves one independent component for each k-element subset. The count is therefore the binomial coefficient C(n,k).
+Em R^n, uma k-forma é determinada por seus valores em cada k-upla de direções coordenadas. A alternância elimina a ordem e deixa uma componente independente para cada subconjunto de k elementos. A contagem é, portanto, o coeficiente binomial C(n,k).
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

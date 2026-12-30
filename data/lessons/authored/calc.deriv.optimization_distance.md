@@ -1,18 +1,18 @@
-# Optimization: closest point
+# Otimização: ponto mais próximo
 
-The closest point on a line to a fixed point is found by minimizing the squared distance. The squared distance avoids the square root.
+O ponto mais próximo de uma reta a um ponto fixo é encontrado minimizando a distância ao quadrado. A distância ao quadrado evita a raiz quadrada.
 
-## Distance to a line
+## Distância a uma reta
 
-The distance from a point to a line is the perpendicular segment. The closest point is the foot of the perpendicular. Its coordinates can be found by projection or by calculus.
+A distância de um ponto a uma reta é o segmento perpendicular. O ponto mais próximo é o pé da perpendicular. Suas coordenadas podem ser encontradas por projeção ou por cálculo.
 
-## The closest point
+## O ponto mais próximo
 
-For the line y equals x, the closest point to a point on the perpendicular has coordinates equal to the average of the coordinates. The midpoint of the perpendicular segment gives the foot.
+Para a reta y igual a x, o ponto mais próximo de um ponto sobre a perpendicular tem coordenadas iguais à média das coordenadas. O ponto médio do segmento perpendicular fornece o pé.
 
-## Squared distance
+## Distância ao quadrado
 
-Minimize the square of the distance to avoid the square root. The critical point of the squared distance is the same as the critical point of the distance. The second derivative confirms a minimum.
+Minimize o quadrado da distância para evitar a raiz quadrada. O ponto crítico da distância ao quadrado é o mesmo que o ponto crítico da distância. A segunda derivada confirma um mínimo.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

@@ -1,17 +1,17 @@
-# Equality-constrained optimization
+# Otimização com restrições de igualdade
 
-An equality constraint removes directions from the feasible set, so the gradient no longer has to vanish at a constrained minimum. Instead the gradient must be a linear combination of the constraint gradients. The coefficients are the Lagrange multipliers, and solving the resulting system gives the candidates.
+Uma restrição de igualdade remove direções do conjunto viável, de modo que o gradiente não precisa mais se anular em um mínimo com restrição. Em vez disso, o gradiente deve ser uma combinação linear dos gradientes das restrições. Os coeficientes são os multiplicadores de Lagrange, e resolver o sistema resultante fornece os candidatos.
 
-## Solving a two-variable problem
+## Resolvendo um problema de duas variáveis
 
-Write the Lagrangian, differentiate with respect to each variable and each multiplier, and set the derivatives to zero. The multiplier equations reproduce the constraint. Solving the system gives the stationary points of the Lagrangian, which are the constrained candidates. Substituting them back into the objective ranks them.
+Escreva a lagrangiana, derive em relação a cada variável e a cada multiplicador, e iguale as derivadas a zero. As equações dos multiplicadores reproduzem a restrição. Resolver o sistema fornece os pontos estacionários da lagrangiana, que são os candidatos com restrição. Substituí-los de volta na função objetivo os classifica.
 
-## Testing a multiplier
+## Testando um multiplicador
 
-A multiplier is valid when the stationarity equations hold with it and the constraint is satisfied. Its sign is free for an equality constraint, which distinguishes it from an inequality multiplier. A computed multiplier that fails the equations indicates an algebra error, not a different optimum.
+Um multiplicador é válido quando as equações de estacionariedade se verificam com ele e a restrição é satisfeita. Seu sinal é livre para uma restrição de igualdade, o que o distingue de um multiplicador de desigualdade. Um multiplicador calculado que não satisfaz as equações indica um erro de álgebra, não um ótimo diferente.
 
-## Classifying a constrained point
+## Classificando um ponto com restrição
 
-The second-order condition involves the Hessian of the Lagrangian restricted to the tangent space of the constraints. Positive definiteness on that subspace gives a constrained minimum. Ignoring the restriction and testing the full Hessian can misclassify a point, because directions that leave the constraint are irrelevant.
+A condição de segunda ordem envolve a hessiana da lagrangiana restrita ao espaço tangente das restrições. A definição positiva nesse subespaço fornece um mínimo com restrição. Ignorar a restrição e testar a hessiana completa pode classificar incorretamente um ponto, porque as direções que saem da restrição são irrelevantes.
 
-Equality constraints are the cleanest constrained case. The multiplier rule and the restricted second-order test are the reference for the inequality case that follows.
+As restrições de igualdade são o caso com restrição mais simples. A regra dos multiplicadores e o teste de segunda ordem restrito são a referência para o caso de desigualdade que se segue.

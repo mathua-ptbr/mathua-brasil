@@ -1,59 +1,59 @@
-# Birnbaum importance and fault-tree analysis
+# Importância de Birnbaum e análise de árvore de falhas
 
-Birnbaum importance measures how much system reliability changes when one component's reliability changes while all other component reliabilities are held fixed. It is the partial derivative of system reliability with respect to a component reliability and equals the probability that the component is pivotal: system works if the component works and fails if it fails. Importance guides fault-tree diagnosis, maintenance priorities and redundancy allocation.
+A importância de Birnbaum mede o quanto a confiabilidade do sistema muda quando a confiabilidade de um componente muda, mantendo-se fixas as confiabilidades de todos os outros componentes. É a derivada parcial da confiabilidade do sistema em relação à confiabilidade de um componente e é igual à probabilidade de que o componente seja pivotal: o sistema funciona se o componente funciona e falha se ele falha. A importância orienta o diagnóstico por árvore de falhas, as prioridades de manutenção e a alocação de redundância.
 
-## Definition and notation
+## Definição e notação
 
-For a coherent system with component reliabilities $p_1, \dots, p_n$ and system reliability $R(p_1, \dots, p_n)$, the Birnbaum importance of component $i$ is
+Para um sistema coerente com confiabilidades de componentes $p_1, \dots, p_n$ e confiabilidade do sistema $R(p_1, \dots, p_n)$, a importância de Birnbaum do componente $i$ é
 $$I_B(i) = \frac{\partial R}{\partial p_i} = R(p_i = 1) - R(p_i = 0).$$
-The equality to the difference follows because reliability is multilinear in each $p_i$ when component states are independent and binary: fixing other component states, $R$ is affine in $p_i$.
+A igualdade com a diferença decorre do fato de que a confiabilidade é multilinear em cada $p_i$ quando os estados dos componentes são independentes e binários: fixando os estados dos outros componentes, $R$ é afim em $p_i$.
 
-For a series system, the system works only if component $i$ works and all other components work, so
+Para um sistema em série, o sistema funciona somente se o componente $i$ funciona e todos os outros componentes funcionam, logo
 $$I_B(i) = \prod_{j \ne i} p_j.$$
-For a parallel system, component $i$ is pivotal only when all other components fail, so
+Para um sistema em paralelo, o componente $i$ é pivotal apenas quando todos os outros componentes falham, logo
 $$I_B(i) = \prod_{j \ne i} (1 - p_j).$$
-For a 2-out-of-3 voting system with identical component reliability $p$, system reliability is
+Para um sistema de votação 2-de-3 com confiabilidade idêntica $p$ dos componentes, a confiabilidade do sistema é
 $$R(p) = 3p^2 - 2p^3, \qquad \frac{\partial R}{\partial p_i} = 6p(1-p).$$
-The fault-tree dual uses OR gates for parallel failure logic and AND gates for series failure logic. If a top event is the union of independent basic failure events with probabilities $q_j = 1-p_j$, top-event probability can be computed by inclusion-exclusion or by fault-tree reduction.
+O dual da árvore de falhas usa portas OR para a lógica de falha em paralelo e portas AND para a lógica de falha em série. Se um evento topo é a união de eventos básicos de falha independentes com probabilidades $q_j = 1-p_j$, a probabilidade do evento topo pode ser calculada por inclusão-exclusão ou por redução da árvore de falhas.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Birnbaum importance assumes a coherent system with independent binary components, fixed mission time and component reliabilities $p_i$ that can be perturbed while others stay fixed. It assumes the system structure function does not change when a component reliability changes. It does not assume components are identical unless a formula uses a common $p$. In a fault tree, gates are assumed to represent Boolean logic on independent basic events unless common-cause dependencies are explicitly modeled.
+A importância de Birnbaum pressupõe um sistema coerente com componentes binários independentes, tempo de missão fixo e confiabilidades de componentes $p_i$ que podem ser perturbadas enquanto as demais permanecem fixas. Pressupõe que a função de estrutura do sistema não muda quando a confiabilidade de um componente muda. Não pressupõe que os componentes sejam idênticos, a menos que uma fórmula use um $p$ comum. Em uma árvore de falhas, supõe-se que as portas representem lógica booleana sobre eventos básicos independentes, a menos que dependências de causa comum sejam explicitamente modeladas.
 
-Because $R(p)$ is multilinear in each coordinate under independence, write it as $R(p) = p_i R_i(1) + (1-p_i) R_i(0)$ where $R_i(1)$ is system reliability with component $i$ forced working and other components random and $R_i(0)$ is reliability with component $i$ forced failed. Differentiating with respect to $p_i$ yields $I_B(i) = R_i(1) - R_i(0)$. This is also the probability that the component is critical, meaning other components are in a configuration where flipping component $i$ flips system state.
+Como $R(p)$ é multilinear em cada coordenada sob independência, escreva-a como $R(p) = p_i R_i(1) + (1-p_i) R_i(0)$, em que $R_i(1)$ é a confiabilidade do sistema com o componente $i$ forçado a funcionar e os demais componentes aleatórios, e $R_i(0)$ é a confiabilidade com o componente $i$ forçado a falhar. Derivando em relação a $p_i$, obtém-se $I_B(i) = R_i(1) - R_i(0)$. Essa é também a probabilidade de que o componente seja crítico, ou seja, de que os outros componentes estejam em uma configuração na qual inverter o componente $i$ inverte o estado do sistema.
 
-For a series system, forcing component $i$ failed forces system failure so $R_i(0)=0$ while forcing it working leaves reliability of the remaining series components $\prod_{j \ne i}p_j$, giving the product formula. For a parallel system, forcing component $i$ working makes system work so $R_i(1)=1$, while forcing it failed leaves system working only if another component works with probability $1 - \prod_{j \ne i}(1-p_j)$, so difference equals $\prod_{j \ne i}(1-p_j)$. For 2-out-of-3, reliability $3p^2-2p^3$ comes from exactly two or three working components; differentiating gives $6p-6p^2 = 6p(1-p)$, which attains maximum 1.5 at $p=0.5$.
+Para um sistema em série, forçar o componente $i$ a falhar força a falha do sistema, logo $R_i(0)=0$, enquanto forçá-lo a funcionar deixa a confiabilidade dos componentes restantes em série igual a $\prod_{j \ne i}p_j$, o que dá a fórmula do produto. Para um sistema em paralelo, forçar o componente $i$ a funcionar faz o sistema funcionar, logo $R_i(1)=1$, enquanto forçá-lo a falhar deixa o sistema funcionando apenas se outro componente funcionar, com probabilidade $1 - \prod_{j \ne i}(1-p_j)$, de modo que a diferença é igual a $\prod_{j \ne i}(1-p_j)$. Para 2-de-3, a confiabilidade $3p^2-2p^3$ vem de exatamente dois ou três componentes funcionando; derivando, obtém-se $6p-6p^2 = 6p(1-p)$, que atinge o máximo 1,5 em $p=0,5$.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-For a structure function, either differentiate the reliability polynomial or force component $i$ working and failed and subtract the two reliabilities. For fault-tree analysis, translate OR gates to unions and AND gates to intersections, compute minimal cut sets, then evaluate probability by inclusion-exclusion or disjoint decomposition. Rank components by $I_B$ to prioritize reliability improvements; the component with larger importance yields greater systemic reliability gain per unit increase in its reliability.
+Para uma função de estrutura, derive o polinômio de confiabilidade ou force o componente $i$ a funcionar e a falhar e subtraia as duas confiabilidades. Para a análise de árvore de falhas, traduza portas OR em uniões e portas AND em interseções, calcule os conjuntos de corte mínimos e então avalie a probabilidade por inclusão-exclusão ou decomposição disjunta. Ordene os componentes por $I_B$ para priorizar melhorias de confiabilidade; o componente com maior importância produz maior ganho de confiabilidade sistêmica por unidade de aumento em sua confiabilidade.
 
-Worked example. In a three-component series system, suppose the other two components have reliabilities 90 and 80 percent. The Birnbaum importance of the remaining component is
+Exemplo resolvido. Em um sistema em série de três componentes, suponha que os outros dois componentes tenham confiabilidades de 90 e 80 por cento. A importância de Birnbaum do componente restante é
 <!-- verify: I_B is defined by the surrounding importance formula; manual arithmetic gives 0.72 -->
-$$I_B = \frac{90}{100} \times \frac{80}{100} = 0.7200.$$
-Increasing that component's reliability by 0.01 increases system reliability by about 0.0072.
+$$I_B = \frac{90}{100} \times \frac{80}{100} = 0,7200.$$
+Aumentar a confiabilidade desse componente em 0,01 aumenta a confiabilidade do sistema em cerca de 0,0072.
 
-In a three-component parallel system with the other two reliabilities 90 and 80 percent, their failure probabilities are 0.10 and 0.20, so
+Em um sistema em paralelo de três componentes com as outras duas confiabilidades de 90 e 80 por cento, suas probabilidades de falha são 0,10 e 0,20, logo
 <!-- verify: I_B is defined by the surrounding importance formula; manual arithmetic gives 0.02 -->
-$$I_B = 0.10 \times 0.20 = 0.0200.$$
-In a parallel system a component matters most when others are unreliable.
+$$I_B = 0,10 \times 0,20 = 0,0200.$$
+Em um sistema em paralelo, um componente importa mais quando os outros são pouco confiáveis.
 
-For a 2-out-of-3 system with component reliability $p = 70$ percent,
-$$I_B = 6p(1-p) = 6 \times 0.70 \times 0.30 = 1.2600.$$
-Importance can exceed one: at $p = 0.5$ the value is 1.5, so Birnbaum importance is a sensitivity derivative rather than a probability bounded by one.
+Para um sistema 2-de-3 com confiabilidade de componente $p = 70$ por cento,
+$$I_B = 6p(1-p) = 6 \times 0,70 \times 0,30 = 1,2600.$$
+A importância pode exceder um: em $p = 0,5$ o valor é 1,5, de modo que a importância de Birnbaum é uma derivada de sensibilidade, e não uma probabilidade limitada por um.
 
-## Counterexample
+## Contraexemplo
 
-Treating Birnbaum importance as a probability constrained to $[0,1]$ leads to error for redundant systems. At $p=0.5$ in a 2-out-of-3 voting system, the derivative is 1.5. A small increase $\Delta p$ in component probability increases system reliability by approximately $1.5\Delta p$, which is possible because one component improvement can flip system state in multiple combinations of other components.
+Tratar a importância de Birnbaum como uma probabilidade restrita a $[0,1]$ leva a erro em sistemas redundantes. Em $p=0,5$ em um sistema de votação 2-de-3, a derivada é 1,5. Um pequeno aumento $\Delta p$ na probabilidade do componente aumenta a confiabilidade do sistema em aproximadamente $1,5\Delta p$, o que é possível porque a melhoria de um componente pode inverter o estado do sistema em múltiplas combinações dos outros componentes.
 
-A second counterexample is comparing importance across components when reliabilities depend on the same improvement budget but system reliability is not multilinear because components are dependent. With common-cause failures, forcing one component working may also give information about others; the difference $R(1)-R(0)$ and partial derivative formula no longer captures causal sensitivity and structural importance alone can mislead maintenance decisions.
+Um segundo contraexemplo é comparar a importância entre componentes quando as confiabilidades dependem do mesmo orçamento de melhoria, mas a confiabilidade do sistema não é multilinear porque os componentes são dependentes. Com falhas de causa comum, forçar um componente a funcionar pode também fornecer informação sobre os outros; a diferença $R(1)-R(0)$ e a fórmula da derivada parcial deixam de capturar a sensibilidade causal, e a importância estrutural isolada pode induzir a decisões de manutenção equivocadas.
 
-## Common mistakes
+## Erros comuns
 
-Students often confuse Birnbaum importance with the component's own reliability $p_i$ or with criticality probability including the component's failure probability. Birnbaum importance is the conditional pivot probability $R(1)-R(0)$ holding other reliabilities fixed, while the probability the component is critical and actually fails also multiplies by $(1-p_i)$.
+Os estudantes frequentemente confundem a importância de Birnbaum com a confiabilidade do próprio componente $p_i$ ou com a probabilidade de criticalidade incluindo a probabilidade de falha do componente. A importância de Birnbaum é a probabilidade condicional de pivotalidade $R(1)-R(0)$ mantendo as outras confiabilidades fixas, enquanto a probabilidade de que o componente seja crítico e de fato falhe também multiplica por $(1-p_i)$.
 
-Another mistake reverses series and parallel formulas, assigning product of reliabilities to parallel systems. In series, increasing a component matters in proportion to the reliability of others; in parallel it matters in proportion to the failure probability of others. Students also treat importance as ranking components independently of the system state; importance changes as component reliabilities change because it depends on other $p_j$.
+Outro erro é inverter as fórmulas de série e paralelo, atribuindo o produto das confiabilidades a sistemas em paralelo. Em série, aumentar um componente importa na proporção da confiabilidade dos outros; em paralelo, importa na proporção da probabilidade de falha dos outros. Os estudantes também tratam a importância como se ordenasse os componentes independentemente do estado do sistema; a importância muda conforme as confiabilidades dos componentes mudam, pois depende dos outros $p_j$.
 
-## Related concepts
+## Conceitos relacionados
 
-Birnbaum importance builds on coherent structure functions and differentiates series, parallel and $k$-out-of-$n$ reliability polynomials. It connects to fault-tree analysis through minimal cut sets and to maintenance prioritization and redundancy allocation in reliability engineering.
+A importância de Birnbaum baseia-se em funções de estrutura coerentes e deriva os polinômios de confiabilidade em série, em paralelo e $k$-de-$n$. Ela se conecta à análise de árvore de falhas por meio dos conjuntos de corte mínimos e à priorização de manutenção e à alocação de redundância na engenharia de confiabilidade.

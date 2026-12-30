@@ -1,29 +1,29 @@
 [
   {
-    "label": "Computing magnetic field from the curl of vector potential",
-    "section": "Computing magnetic field from the curl of vector potential",
+    "label": "Cálculo do campo magnético a partir do rotacional do potencial vetor",
+    "section": "Cálculo do campo magnético a partir do rotacional do potencial vetor",
     "subgoals": [
-      "Evaluate Cartesian curl components B = curl A from a given vector potential",
-      "Verify that div(curl A) = 0 holds identically for any smooth vector potential",
-      "Check SI units connecting T m for A to T for B"
+      "Calcular as componentes cartesianas do rotacional B = rot A a partir de um potencial vetor dado",
+      "Verificar que div(rot A) = 0 vale identicamente para qualquer potencial vetor suave",
+      "Conferir as unidades do SI que ligam T m para A a T para B"
     ]
   },
   {
-    "label": "Magnetic flux via Stokes' theorem on the vector potential",
-    "section": "Magnetic flux via Stokes' theorem on the vector potential",
+    "label": "Fluxo magnético via teorema de Stokes sobre o potencial vetor",
+    "section": "Fluxo magnético via teorema de Stokes aplicado ao potencial vetor",
     "subgoals": [
-      "Compute magnetic flux through an open surface from the closed contour integral of A",
-      "Determine azimuthal vector potential A_phi = Phi_B / (2 pi r) outside an ideal solenoid",
-      "Explain why A can remain nonzero in regions where B vanishes"
+      "Calcular o fluxo magnético através de uma superfície aberta a partir da integral de contorno fechado de A",
+      "Determinar o potencial vetor azimutal A_phi = Phi_B / (2 pi r) fora de um solenoide ideal",
+      "Explicar por que A pode permanecer não nulo em regiões onde B se anula"
     ]
   },
   {
-    "label": "Uniform-field vector potential and Coulomb gauge check",
-    "section": "Uniform-field vector potential and Coulomb gauge check",
+    "label": "Potencial vetor de campo uniforme e verificação do gauge de Coulomb",
+    "section": "Potencial vetor de campo uniforme e verificação do gauge de Coulomb",
     "subgoals": [
-      "Construct symmetric and Landau-gauge vector potentials for a uniform magnetic field",
-      "Verify the Coulomb gauge condition div A = 0 on candidate potentials",
-      "Show that adding grad Lambda to A leaves B unchanged"
+      "Construir potenciais vetores simétrico e no gauge de Landau para um campo magnético uniforme",
+      "Verificar a condição do gauge de Coulomb div A = 0 em potenciais candidatos",
+      "Mostrar que somar grad Lambda a A deixa B inalterado"
     ]
   }
 ]

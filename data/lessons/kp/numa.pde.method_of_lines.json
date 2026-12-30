@@ -1,29 +1,29 @@
 [
   {
-    "label": "Semi-discrete system",
-    "section": "Semi-discrete system",
+    "label": "Sistema semidiscreto",
+    "section": "Sistema semidiscreto",
     "subgoals": [
-      "Discretise space",
-      "Count the interior nodes",
-      "Write the ODE system"
+      "Discretizar o espaço",
+      "Contar os nós interiores",
+      "Escrever o sistema de EDOs"
     ]
   },
   {
-    "label": "Stiffness",
-    "section": "Stiffness",
+    "label": "Rigidez",
+    "section": "Rigidez",
     "subgoals": [
-      "Inspect the eigenvalues",
-      "Recognise a stiff system",
-      "Choose an implicit solver"
+      "Inspecionar os autovalores",
+      "Reconhecer um sistema rígido",
+      "Escolher um solver implícito"
     ]
   },
   {
-    "label": "Choice of solver",
-    "section": "Choice of solver",
+    "label": "Escolha do solver",
+    "section": "Escolha do solucionador",
     "subgoals": [
-      "Balance both errors",
-      "Count the linear solves",
-      "Compare explicit and implicit"
+      "Equilibrar ambos os erros",
+      "Contar as resoluções lineares",
+      "Comparar explícito e implícito"
     ]
   }
 ]

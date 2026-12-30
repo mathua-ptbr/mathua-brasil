@@ -1,30 +1,30 @@
-# Prime Number Theorem
+# Teorema dos Números Primos
 
-**Prime number theorem (PNT):** With \(\pi(x)\) counting primes up to \(x\), the ratio of \(\pi(x)\) to \(x/\log x\) tends to 1 as \(x\) grows. Equivalently the \(n\)-th prime sits near \(n \log n\), and a random integer near \(x\) is prime with probability about \(1/\log x\).
+**Teorema dos números primos (TNP):** Com \(\pi(x)\) contando os primos até \(x\), a razão entre \(\pi(x)\) e \(x/\log x\) tende a 1 conforme \(x\) cresce. Equivalentemente, o \(n\)-ésimo primo fica próximo de \(n \log n\), e um inteiro aleatório próximo de \(x\) é primo com probabilidade de cerca de \(1/\log x\).
 
-## Worked: estimating pi of 100
+## Resolvido: estimando pi de 100
 
-Compare the one-line estimate against the true count:
-1. \(\log 100\) is about 4.6, so \(100/\log 100\) is about 21.7.
-2. The actual count is 25: there are 25 primes up to 100.
-3. The estimate lands within 4 of the truth already, and the relative error shrinks as \(x\) grows.
+Compare a estimativa de uma linha com a contagem verdadeira:
+1. \(\log 100\) é aproximadamente 4,6, então \(100/\log 100\) é aproximadamente 21,7.
+2. A contagem real é 25: há 25 primos até 100.
+3. A estimativa já fica dentro de 4 do valor verdadeiro, e o erro relativo diminui conforme \(x\) cresce.
 
-So \(x/\log x\) tracks \(\pi(x)\): a one-line estimate with honest accuracy.
+Assim, \(x/\log x\) acompanha \(\pi(x)\): uma estimativa de uma linha com precisão honesta.
 
-## Worked: density near a million
+## Resolvido: densidade perto de um milhão
 
-Apply the density form \(1/\log x\) at \(x = 10^6\):
-1. \(\log 10^6\) is about 13.8.
-2. So about 1 in 14 integers near a million is prime.
-3. Equivalently a block of 140 consecutive integers there holds about 10 primes.
+Aplique a forma de densidade \(1/\log x\) em \(x = 10^6\):
+1. \(\log 10^6\) é aproximadamente 13,8.
+2. Então cerca de 1 em cada 14 inteiros perto de um milhão é primo.
+3. Equivalentemente, um bloco de 140 inteiros consecutivos ali contém cerca de 10 primos.
 
-So the theorem predicts local frequency, not just global totals: primality thins out logarithmically.
+Assim, o teorema prevê a frequência local, não apenas os totais globais: a primalidade rareia de forma logarítmica.
 
-## Worked: the nth prime heuristic
+## Resolvido: a heurística do n-ésimo primo
 
-Invert the estimate to guess the \(n\)-th prime via \(p_n \approx n \log n\):
-1. For \(n = 1000\): \(\log 1000\) is about 6.9, so the guess is about 6900.
-2. The true 1000th prime is 7919.
-3. The guess runs low by about 13 percent, typical first-order accuracy.
+Inverta a estimativa para conjecturar o \(n\)-ésimo primo via \(p_n \approx n \log n\):
+1. Para \(n = 1000\): \(\log 1000\) é aproximadamente 6,9, então a conjectura é cerca de 6900.
+2. O verdadeiro 1000º primo é 7919.
+3. A conjectura fica abaixo por cerca de 13 por cento, precisão típica de primeira ordem.
 
-So the same law reads backwards: counts give sizes, and sizes give counts.
+Assim, a mesma lei se lê ao contrário: as contagens fornecem os tamanhos, e os tamanhos fornecem as contagens.

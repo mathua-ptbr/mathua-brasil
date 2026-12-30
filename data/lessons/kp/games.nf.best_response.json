@@ -1,29 +1,29 @@
 [
   {
-    "label": "Best responses to a pure opponent action",
-    "section": "Best responses to a pure opponent action",
+    "label": "Melhores respostas a uma ação pura do oponente",
+    "section": "Melhores respostas a uma ação pura do oponente",
     "subgoals": [
-      "Find a best response to a pure opponent action",
-      "Identify payoff value and response set when there are ties",
-      "Locate best responses by scanning a column or row of a matrix"
+      "Encontrar uma melhor resposta a uma ação pura do oponente",
+      "Identificar o valor do pagamento e o conjunto de respostas quando há empates",
+      "Localizar as melhores respostas percorrendo uma coluna ou linha de uma matriz"
     ]
   },
   {
-    "label": "Best responses to a mixed opponent strategy",
-    "section": "Best responses to a mixed opponent strategy",
+    "label": "Melhores respostas a uma estratégia mista do oponente",
+    "section": "Melhores respostas a uma estratégia mista do oponente",
     "subgoals": [
-      "Compute expected payoff of an action against a mixed opponent",
-      "Compare two actions by their expected payoffs",
-      "Recognize that payoffs against unused columns do not affect the comparison"
+      "Calcular o pagamento esperado de uma ação contra um oponente misto",
+      "Comparar duas ações pelos seus pagamentos esperados",
+      "Reconhecer que os pagamentos contra colunas não utilizadas não afetam a comparação"
     ]
   },
   {
-    "label": "Indifference thresholds between responses",
-    "section": "Indifference thresholds between responses",
+    "label": "Limiares de indiferença entre respostas",
+    "section": "Limiares de indiferença entre respostas",
     "subgoals": [
-      "Solve linear expected-payoff equations for a mixing threshold",
-      "Interpret the threshold as a boundary between best responses",
-      "Check the direction of the inequality once the threshold is found"
+      "Resolver equações lineares de pagamento esperado para um limiar de mistura",
+      "Interpretar o limiar como fronteira entre as melhores respostas",
+      "Verificar a direção da desigualdade depois de encontrado o limiar"
     ]
   }
 ]

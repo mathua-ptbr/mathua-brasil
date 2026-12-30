@@ -1,17 +1,17 @@
-# The Wolfe conditions
+# As condições de Wolfe
 
-The Wolfe conditions pair sufficient decrease with a curvature condition. The first ensures progress, the second ensures the step is long enough that the slope has flattened appreciably. Together they guarantee that a quasi-Newton update based on the step keeps its curvature approximation positive definite.
+As condições de Wolfe combinam decréscimo suficiente com uma condição de curvatura. A primeira garante progresso; a segunda garante que o passo é longo o bastante para que a inclinação tenha se achatado de forma apreciável. Juntas, elas garantem que uma atualização quasi-Newton baseada no passo mantenha sua aproximação de curvatura positiva definida.
 
-## Testing the curvature condition
+## Testando a condição de curvatura
 
-The curvature condition compares the slope at the trial point with the slope at the current point, scaled by a constant near one. It requires the new slope to be at least that fraction of the old slope, which rules out steps that stop in a steep part of the descent. The test needs the gradient at the trial point.
+A condição de curvatura compara a inclinação no ponto de teste com a inclinação no ponto atual, escalada por uma constante próxima de um. Ela exige que a nova inclinação seja pelo menos essa fração da inclinação antiga, o que descarta passos que param em uma parte íngreme da descida. O teste precisa do gradiente no ponto de teste.
 
-## Testing both conditions
+## Testando ambas as condições
 
-A step is Wolfe-acceptable when it satisfies the decrease inequality and the curvature inequality at the same time. The intervals of acceptable sizes can be empty for some constants, which is why the constants are chosen with a gap between them. Checking both is two inequalities and one extra gradient.
+Um passo é aceitável segundo Wolfe quando satisfaz a desigualdade de decréscimo e a desigualdade de curvatura ao mesmo tempo. Os intervalos de tamanhos aceitáveis podem ser vazios para algumas constantes, e é por isso que as constantes são escolhidas com uma folga entre elas. Verificar ambas é duas desigualdades e um gradiente extra.
 
-## Choosing a valid step
+## Escolhendo um passo válido
 
-A bracketing search finds an interval containing acceptable sizes, then shrinks it while maintaining the bracket. The result satisfies both conditions by construction. For a quadratic, the exact minimizing step satisfies them for any admissible constants, which is a useful check on an implementation.
+Uma busca por bracketing encontra um intervalo que contém tamanhos aceitáveis e, em seguida, o encolhe mantendo o bracket. O resultado satisfaz ambas as condições por construção. Para uma quadrática, o passo que minimiza exatamente satisfaz ambas as condições para quaisquer constantes admissíveis, o que é uma verificação útil de uma implementação.
 
-The curvature condition is what makes a line search compatible with BFGS. It costs one extra gradient and buys a stable curvature update.
+A condição de curvatura é o que torna uma busca linear compatível com o BFGS. Ela custa um gradiente extra e compra uma atualização de curvatura estável.

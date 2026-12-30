@@ -1,158 +1,158 @@
-# Remarkable Limits
+# Limites Fundamentais
 
 
-## Introduction
+## Introdução
 
-Notable limits play a central role in mathematical analysis. They are used in calculations and help describe both the local behaviour of functions and their behaviour at infinity. The most important cases are collected below. They include trigonometric, exponential, and logarithmic expressions, as well as standard comparisons between quantities that grow without bound and those that tend to zero.
+Os limites notáveis desempenham um papel central na análise matemática. Eles são usados em cálculos e ajudam a descrever tanto o comportamento local das funções quanto o seu comportamento no infinito. Os casos mais importantes estão reunidos abaixo. Eles incluem expressões trigonométricas, exponenciais e logarítmicas, bem como comparações padrão entre grandezas que crescem sem limite e aquelas que tendem a zero.
 
-## The trigonometric fundamental limit
+## O limite fundamental trigonométrico
 
-The most fundamental and structurally significant trigonometric limit is given by:
+O limite trigonométrico mais fundamental e estruturalmente significativo é dado por:
 
 \[
 \lim_{x \to 0} \frac{\sin x}{x} = 1
 \]
 
-This result characterizes the local linearity of the sine function at the origin and is equivalent to the following statement:
+Esse resultado caracteriza a linearidade local da função seno na origem e é equivalente à seguinte afirmação:
 
 \[
 \left.\frac{d}{dx}\sin x\right|_{x=0} = 1
 \]
 
-From this limit, it follows directly that for any real constant a we have:
+A partir desse limite, segue diretamente que, para qualquer constante real a, temos:
 
 \[\lim_{x \to 0} \frac{\sin(ax)}{ax} = 1\]
 \[\lim_{x \to 0} \frac{\sin(ax)}{x} = a\]
 
-## The tangent limit
+## O limite da tangente
 
-To evaluate the tangent limit, consider the following identity:
+Para calcular o limite da tangente, considere a seguinte identidade:
 
 \[
 \frac{\tan x}{x} = \frac{\sin x}{x} \cdot \frac{1}{\cos x}
 \]
 
-Applying the continuity of the cosine function at the origin yields:
+Aplicando a continuidade da função cosseno na origem, obtemos:
 
 \[
 \lim_{x \to 0} \frac{\tan x}{x} = 1
 \]
 
-More generally, for any real constant \(a\) we have:
+De modo mais geral, para qualquer constante real \(a\), temos:
 
 \[
 \lim_{x \to 0} \frac{\tan(ax)}{x} = a
 \]
 
-## The cosine limit
+## O limite do cosseno
 
-Quadratic, or second-order, behaviour emerges in the evaluation of this limit:
+Um comportamento quadrático, ou de segunda ordem, surge no cálculo deste limite:
 
 \[
 \lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2}
 \]
 
-In this case, the numerator vanishes quadratically with respect to \(x\), rather than linearly. The cosine function is tangent to the horizontal line \(y = 1\) at the origin: its first derivative at \(x = 0\) is zero, and the first non-vanishing term in its Taylor expansion is of order \(x^2\). Indeed:
+Nesse caso, o numerador se anula quadraticamente em relação a \(x\), e não linearmente. A função cosseno é tangente à reta horizontal \(y = 1\) na origem: sua primeira derivada em \(x = 0\) é zero, e o primeiro termo não nulo em sua expansão de Taylor é de ordem \(x^2\). De fato:
 \[
 \cos x = 1 - \frac{x^2}{2} + o(x^2)
 \]
 
-> Here \( o(x^2) \) denotes the little-o notation, meaning a term that becomes negligible compared to \( x^2 \) as \( x \to 0 \).
+> Aqui \( o(x^2) \) denota a notação o-pequeno, significando um termo que se torna desprezível em comparação com \( x^2 \) quando \( x \to 0 \).
 
-Dividing by \(x^2\) isolates the leading quadratic term and yields the limit. More generally we have:
+Dividindo por \(x^2\), isola-se o termo quadrático dominante e obtém-se o limite. De modo mais geral, temos:
 
 \[
 \lim_{x \to 0} \frac{1 - \cos(ax)}{x^2} = \frac{a^2}{2}
 \]
 
-## The exponential fundamental limit
+## O limite fundamental exponencial
 
-The exponential function exhibits first-order behaviour near the origin: the deviation from the constant 1 is linear in \(x\):
+A função exponencial apresenta comportamento de primeira ordem próximo à origem: o desvio em relação à constante 1 é linear em \(x\):
 \[
 \lim_{x \to 0} \frac{e^x - 1}{x} = 1
 \]
-This limit reflects the fact that the derivative of \(e^x\) at the origin equals one:
+Esse limite reflete o fato de que a derivada de \(e^x\) na origem é igual a um:
 \[
 \left.\frac{d}{dx}e^x\right|_{x=0} = 1
 \]
-This result follows directly from the Taylor expansion of \(e^x\) near the origin:
+Esse resultado segue diretamente da expansão de Taylor de \(e^x\) próximo à origem:
 \[
 e^x = 1 + x + \frac{x^2}{2!} + o(x^2)
 \]
-from which dividing by \(x\) and taking the limit immediately yields 1, as all higher-order terms vanish. More generally, for any real constant \(a\) we have:
+a partir da qual, dividindo por \(x\) e tomando o limite, obtém-se imediatamente 1, pois todos os termos de ordem superior se anulam. De modo mais geral, para qualquer constante real \(a\), temos:
 \[
 \lim_{x \to 0} \frac{e^{ax} - 1}{x} = a
 \]
-which follows by substituting \(u = ax\) and reducing to the standard form.
+o que segue substituindo \(u = ax\) e reduzindo à forma padrão.
 
-> Here \(n!\) denotes the factorial of \(n\), defined as the product of all positive integers up to \(n\); in particular, \(2! = 2\).
+> Aqui \(n!\) denota o fatorial de \(n\), definido como o produto de todos os inteiros positivos até \(n\); em particular, \(2! = 2\).
 
-## The logarithmic fundamental limit
+## O limite fundamental logarítmico
 
-For the natural logarithm, the following limit holds:
+Para o logaritmo natural, vale o seguinte limite:
 \[
 \lim_{x \to 0} \frac{\ln(1+x)}{x} = 1
 \]
-This result corresponds to the derivative of \(\ln x\) evaluated at \(x = 1\):
+Esse resultado corresponde à derivada de \(\ln x\) calculada em \(x = 1\):
 \[
 \left.\frac{d}{dx}\ln x\right|_{x=1} = 1
 \]
-More generally, for any real constant \(a\) we have:
+De modo mais geral, para qualquer constante real \(a\), temos:
 \[
 \lim_{x \to 0} \frac{\ln(1+ax)}{x} = a
 \]
 
-## Limits defining exponential functions
+## Limites que definem funções exponenciais
 
-A standard limit that defines Euler's number is given by:
+Um limite padrão que define o número de Euler é dado por:
 \[
 \lim_{x \to 0} (1 + x)^{\frac{1}{x}} = e
 \]
-or equivalently, in its discrete form:
+ou, equivalentemente, em sua forma discreta:
 \[
 \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n = e
 \]
 
-> The discrete form is obtained by restricting \(x\) to values of the form \(\frac{1}{n}\), where \(n\) is a positive integer, so that \(x \to 0\) corresponds to \(n \to \infty\). Substituting yields the sequence \(\left(1 + \frac{1}{n}\right)^n\), whose limit as \(n \to \infty\) coincides with that of the continuous form.
+> A forma discreta é obtida restringindo \(x\) a valores da forma \(\frac{1}{n}\), em que \(n\) é um inteiro positivo, de modo que \(x \to 0\) corresponde a \(n \to \infty\). A substituição fornece a sequência \(\left(1 + \frac{1}{n}\right)^n\), cujo limite quando \(n \to \infty\) coincide com o da forma contínua.
 
-More generally, for any real constant \(a\) we have:
+De modo mais geral, para qualquer constante real \(a\), temos:
 \[
 \lim_{x \to 0} (1 + ax)^{\frac{1}{x}} = e^{a}
 \]
 
-## Limits involving power functions
+## Limites envolvendo funções potência
 
-For any real exponent \(\alpha\) we have:
+Para qualquer expoente real \(\alpha\), temos:
 \[
 \lim_{x \to 0} \frac{(1+x)^\alpha - 1}{x} = \alpha
 \]
 
-This result may be derived using the binomial expansion when \(\alpha\) is rational, or by applying logarithmic differentiation in the general case.
+Esse resultado pode ser obtido usando a expansão binomial quando \(\alpha\) é racional, ou aplicando derivação logarítmica no caso geral.
 
-## Asymptotic equivalence
+## Equivalência assintótica
 
-The following notable limits illustrate local asymptotic relationships:
+Os seguintes limites notáveis ilustram relações assintóticas locais:
 \[
 \sin x \sim x \qquad \tan x \sim x \qquad 1 - \cos x \sim \frac{x^2}{2}
 \]
 \[
 e^x - 1 \sim x \qquad \ln(1+x) \sim x
 \]
-More precisely, the notation \(f(x) \sim g(x)\) as \(x \to 0\) indicates that the two functions are asymptotically equivalent near the origin, meaning that:
+Mais precisamente, a notação \(f(x) \sim g(x)\) quando \(x \to 0\) indica que as duas funções são assintoticamente equivalentes próximo à origem, ou seja, que:
 \[
 \lim_{x \to 0} \frac{f(x)}{g(x)} = 1
 \]
-Each of these relationships corresponds to the first nonzero term in the local Taylor expansion of a smooth function near a regular point. Consequently, these equivalences can be used to replace more complex expressions with simpler ones when evaluating limits.
+Cada uma dessas relações corresponde ao primeiro termo não nulo na expansão de Taylor local de uma função suave próximo a um ponto regular. Consequentemente, essas equivalências podem ser usadas para substituir expressões mais complexas por outras mais simples ao calcular limites.
 
-## Structural interpretation
+## Interpretação estrutural
 
-From an advanced perspective, remarkable limits serve as expressions of differentiability and local linearization. Every limit of the form:
+De uma perspectiva mais avançada, os limites notáveis servem como expressões da diferenciabilidade e da linearização local. Todo limite da forma:
 
 \[ \lim_{x \to 0} \frac{f(x) - f(0)}{x} \]
 
-corresponds to the definition of the derivative of \(f\) at the origin. Classical remarkable limits represent particular cases where this derivative can be calculated explicitly and then utilised as a foundational method for addressing more complex indeterminate forms.
+corresponde à definição da derivada de \(f\) na origem. Os limites notáveis clássicos representam casos particulares em que essa derivada pode ser calculada explicitamente e então utilizada como método fundamental para tratar formas indeterminadas mais complexas.
 
-## Summary of the main remarkable limits
+## Resumo dos principais limites notáveis
 
 |  |  |
 |------------------|-------------------|

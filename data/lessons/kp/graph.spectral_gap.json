@@ -1,29 +1,29 @@
 [
   {
-    "label": "The second-smallest eigenvalue",
-    "section": "The second-smallest eigenvalue",
+    "label": "O segundo menor autovalor",
+    "section": "O segundo menor autovalor",
     "subgoals": [
-      "Order the Laplacian eigenvalues",
-      "Use lambda2 positive to mean connected",
-      "Read a bottleneck from a small lambda2"
+      "Ordenar os autovalores do laplaciano",
+      "Usar lambda2 positivo para significar conexo",
+      "Ler um gargalo a partir de um lambda2 pequeno"
     ]
   },
   {
-    "label": "Worked: the cycle C_6",
-    "section": "Worked: the cycle C_6",
+    "label": "Resolvido: o ciclo C_6",
+    "section": "Exemplo resolvido: o ciclo C_6",
     "subgoals": [
-      "Use the cosine formula",
-      "Evaluate at n equal to 6",
-      "Evaluate at n equal to 4"
+      "Usar a fórmula do cosseno",
+      "Calcular para n igual a 6",
+      "Calcular para n igual a 4"
     ]
   },
   {
-    "label": "Connectivity and expansion",
-    "section": "Connectivity and expansion",
+    "label": "Conectividade e expansão",
+    "section": "Conectividade e expansão",
     "subgoals": [
-      "Recall lambda2 of K_n",
-      "Recall lambda2 of K_{a,b}",
-      "Partition by the Fiedler vector"
+      "Recordar lambda2 de K_n",
+      "Recordar lambda2 de K_{a,b}",
+      "Particionar pelo vetor de Fiedler"
     ]
   }
 ]

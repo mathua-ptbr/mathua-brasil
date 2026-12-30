@@ -1,19 +1,19 @@
-# Boundary layers
+# Camadas limite
 
-A boundary layer is the region where a rapidly varying term balances the highest derivative. Its thickness is found by balancing the two terms that would otherwise be unbalanced.
+Uma camada limite é a região em que um termo que varia rapidamente equilibra a derivada de ordem mais alta. Sua espessura é encontrada igualando os dois termos que, de outra forma, estariam desequilibrados.
 
-## Balancing
+## Equilíbrio
 
-Stretch the independent variable as a power of the parameter. The derivative terms scale with different powers, and the layer exponent is the value that makes the two dominant terms comparable.
+Estique a variável independente como uma potência do parâmetro. Os termos de derivada escalam com potências diferentes, e o expoente da camada é o valor que torna os dois termos dominantes comparáveis.
 
-## Thickness
+## Espessura
 
-For a second-order equation whose highest derivative carries the parameter, the layer width is the parameter itself. A smaller parameter gives a thinner layer and a steeper transition.
+Para uma equação de segunda ordem cuja derivada de ordem mais alta carrega o parâmetro, a largura da camada é o próprio parâmetro. Um parâmetro menor dá uma camada mais fina e uma transição mais abrupta.
 
-## Matching
+## Casamento
 
-The inner solution as its scaled variable tends to the outer region must equal the outer solution as the boundary is approached. That limit fixes the free constant of the inner solution.
+A solução interna, quando sua variável escalada tende à região externa, deve ser igual à solução externa quando a fronteira é aproximada. Esse limite fixa a constante livre da solução interna.
 
-To check your understanding, stretch the variable, solve for the exponent and take the inner limit.
+Para verificar seu entendimento, estique a variável, resolva para o expoente e tome o limite interno.
 
-The layer thickness is a scaling law, and the exponent comes from an algebraic balance rather than from solving the equation.
+A espessura da camada é uma lei de escala, e o expoente vem de um equilíbrio algébrico, e não da resolução da equação.

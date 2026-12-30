@@ -1,19 +1,19 @@
-# Per-coordinate step sizes
+# Tamanhos de passo por coordenada
 
-A single global rate must accommodate the largest gradient in any coordinate. Per-coordinate rates let each coordinate move at its own scale.
+Uma única taxa global precisa acomodar o maior gradiente em qualquer coordenada. Taxas por coordenada permitem que cada coordenada se mova em sua própria escala.
 
-## The diagonal scaling
+## O escalonamento diagonal
 
-Each coordinate divides its gradient by a coordinate-specific statistic, usually a root-mean-square. The resulting step is invariant to a rescaling of that coordinate's features.
+Cada coordenada divide seu gradiente por uma estatística específica da coordenada, geralmente uma raiz da média dos quadrados. O passo resultante é invariante a uma reescalagem das características daquela coordenada.
 
-## The condition number
+## O número de condição
 
-Diagonal scaling improves the effective condition number when the Hessian is dominated by its diagonal. It cannot fix rotation, where the large curvature lies off the diagonal.
+O escalonamento diagonal melhora o número de condição efetivo quando a matriz hessiana é dominada por sua diagonal. Ele não consegue corrigir a rotação, em que a grande curvatura está fora da diagonal.
 
-## The cost
+## O custo
 
-The method stores one statistic per coordinate, which is the same order as the parameters. The arithmetic per step is linear, so the overhead is small compared with the gradient itself.
+O método armazena uma estatística por coordenada, o que é da mesma ordem que os parâmetros. A aritmética por passo é linear, então o custo adicional é pequeno em comparação com o próprio gradiente.
 
-To check your understanding, scale each coordinate, improve the diagonal case and store one statistic.
+Para verificar seu entendimento, escale cada coordenada, melhore o caso diagonal e armazene uma estatística.
 
-Per-coordinate scaling is the reason adaptive methods work well on sparse features, where most coordinates are updated rarely and a global rate would be set by the few dense ones.
+O escalonamento por coordenada é a razão pela qual os métodos adaptativos funcionam bem em características esparsas, em que a maioria das coordenadas é atualizada raramente e uma taxa global seria definida pelas poucas coordenadas densas.

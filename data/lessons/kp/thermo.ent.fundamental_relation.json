@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differential energy change from T dS - P dV",
-    "section": "Differential energy change from T dS - P dV",
+    "label": "Variação diferencial de energia a partir de T dS - P dV",
+    "section": "Variação diferencial de energia a partir de T dS - P dV",
     "subgoals": [
-      "Compute infinitesimal internal energy change dU = T dS - P dV from state variations",
-      "Recognize that dU = T dS - P dV holds between nearby equilibrium states even for irreversible paths",
-      "Track opposite signs of thermal contribution (+T dS) and mechanical expansion (-P dV)"
+      "Calcular a variação infinitesimal da energia interna dU = T dS - P dV a partir de variações de estado",
+      "Reconhecer que dU = T dS - P dV vale entre estados de equilíbrio próximos mesmo para caminhos irreversíveis",
+      "Acompanhar os sinais opostos da contribuição térmica (+T dS) e da expansão mecânica (-P dV)"
     ]
   },
   {
-    "label": "Partial derivatives for temperature and pressure",
-    "section": "Partial derivatives for temperature and pressure",
+    "label": "Derivadas parciais para temperatura e pressão",
+    "section": "Derivadas parciais para temperatura e pressão",
     "subgoals": [
-      "Identify T = (dU/dS)_V and P = -(dU/dV)_S from U(S, V)",
-      "Invert to the entropy representation 1/T = (dS/dU)_V and P/T = (dS/dV)_U",
-      "Extract equations of state directly from a given fundamental relation U(S, V) or S(U, V)"
+      "Identificar T = (dU/dS)_V e P = -(dU/dV)_S a partir de U(S, V)",
+      "Inverter para a representação da entropia 1/T = (dS/dU)_V e P/T = (dS/dV)_U",
+      "Extrair equações de estado diretamente de uma relação fundamental dada U(S, V) ou S(U, V)"
     ]
   },
   {
-    "label": "Combining first and second laws for open systems",
-    "section": "Combining first and second laws for open systems",
+    "label": "Combinar a primeira e a segunda leis para sistemas abertos",
+    "section": "Combinando a primeira e a segunda leis para sistemas abertos",
     "subgoals": [
-      "Include chemical work mu dN in the open-system identity dU = T dS - P dV + mu dN",
-      "Identify mu = (dU/dN)_{S,V} and -mu/T = (dS/dN)_{U,V}",
-      "Verify dimensional consistency across all three energy terms T dS, P dV and mu dN"
+      "Incluir o trabalho químico mu dN na identidade de sistema aberto dU = T dS - P dV + mu dN",
+      "Identificar mu = (dU/dN)_{S,V} e -mu/T = (dS/dN)_{U,V}",
+      "Verificar a consistência dimensional entre os três termos de energia T dS, P dV e mu dN"
     ]
   }
 ]

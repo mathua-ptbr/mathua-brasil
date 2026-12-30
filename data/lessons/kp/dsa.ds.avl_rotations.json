@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "AVL tree height balance and rotations: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Balanceamento de altura e rotações em árvores AVL: definições e notação",
     "subgoals": [
-      "State the definitions and notation for AVL tree height balance and rotations",
-      "Identify the variables, constraints and hypotheses in AVL tree height balance and rotations",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para o balanceamento de altura e as rotações em árvores AVL",
+      "Identificar as variáveis, restrições e hipóteses no balanceamento de altura e nas rotações em árvores AVL",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "AVL tree height balance and rotations: core result",
+    "label": "Resultado central",
+    "section": "Balanceamento de altura e rotações em árvores AVL: resultado central",
     "subgoals": [
-      "Explain the central statement for AVL tree height balance and rotations in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para o balanceamento de altura e as rotações em árvores AVL em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "AVL tree height balance and rotations: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Balanceamento de altura e rotações em árvores AVL: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for AVL tree height balance and rotations",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para o balanceamento de altura e as rotações em árvores AVL",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# The isoperimetric problem
+# O problema isoperimétrico
 
-An isoperimetric problem extremises one functional subject to a constraint on another. A Lagrange multiplier turns it into an unconstrained Euler-Lagrange problem for the combined integrand.
+Um problema isoperimétrico extremiza um funcional sujeito a uma restrição sobre outro. Um multiplicador de Lagrange o transforma em um problema de Euler-Lagrange sem restrições para o integrando combinado.
 
-## The constrained problem
+## O problema com restrição
 
-The admissible curves must satisfy a second integral condition in addition to the boundary values. The constraint defines a subset of curves, and the extremum is sought inside that subset.
+As curvas admissíveis devem satisfazer uma segunda condição integral além dos valores de contorno. A restrição define um subconjunto de curvas, e o extremo é procurado dentro desse subconjunto.
 
-## The multiplier
+## O multiplicador
 
-Subtracting a multiple of the constraint integrand from the objective produces a new Lagrangian. Stationarity of the new functional for every admissible variation is the Euler-Lagrange equation of the combination.
+Subtrair um múltiplo do integrando da restrição do objetivo produz uma nova lagrangiana. A estacionariedade do novo funcional para toda variação admissível é a equação de Euler-Lagrange da combinação.
 
-## The classical example
+## O exemplo clássico
 
-Maximising area at fixed perimeter gives a circle. The Euler-Lagrange equation of the combined integrand has constant curvature as its solution, and the multiplier is fixed by the perimeter.
+Maximizar a área com perímetro fixo resulta em uma circunferência. A equação de Euler-Lagrange do integrando combinado tem curvatura constante como solução, e o multiplicador é determinado pelo perímetro.
 
-To check your understanding, write the objective, form the combined integrand and set up area and perimeter.
+Para verificar sua compreensão, escreva o objetivo, forme o integrando combinado e monte a área e o perímetro.
 
-The multiplier is the same device as in constrained optimisation, and the variational version produces a differential equation rather than an algebraic system.
+O multiplicador é o mesmo recurso da otimização com restrições, e a versão variacional produz uma equação diferencial em vez de um sistema algébrico.

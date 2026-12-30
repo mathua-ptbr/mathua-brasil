@@ -1,29 +1,29 @@
 [
   {
-    "label": "Steady-state Fourier conduction and thermal resistance",
-    "section": "Steady-state Fourier conduction and thermal resistance",
+    "label": "Condução de Fourier em regime estacionário e resistência térmica",
+    "section": "Condução de Fourier em regime estacionário e resistência térmica",
     "subgoals": [
-      "Calculate conductive heat current Q_dot = k A Delta T / L through a homogeneous slab",
-      "Combine series slabs using additive thermal resistances R_th = L / (k A)",
-      "Determine interface temperatures in composite layered walls"
+      "Calcular a corrente de calor por condução Q_dot = k A Delta T / L através de uma placa homogênea",
+      "Combinar placas em série usando resistências térmicas aditivas R_th = L / (k A)",
+      "Determinar temperaturas de interface em paredes compostas por camadas"
     ]
   },
   {
-    "label": "Newtonian convective cooling",
-    "section": "Newtonian convective cooling",
+    "label": "Resfriamento convectivo newtoniano",
+    "section": "Resfriamento convectivo newtoniano",
     "subgoals": [
-      "Apply Newton's law of cooling Q_dot = h A (T_s - T_inf) at a solid-fluid boundary",
-      "Combine convective boundary resistance 1/(h A) with conductive wall resistance",
-      "Predict steady heat loss rate from overall heat transfer coefficients"
+      "Aplicar a lei do resfriamento de Newton Q_dot = h A (T_s - T_inf) em uma fronteira sólido-fluido",
+      "Combinar a resistência de contorno convectiva 1/(h A) com a resistência condutiva da parede",
+      "Prever a taxa de perda de calor em regime estacionário a partir dos coeficientes globais de transferência de calor"
     ]
   },
   {
-    "label": "Thermal diffusivity and diffusion timescale",
-    "section": "Thermal diffusivity and diffusion timescale",
+    "label": "Difusividade térmica e escala de tempo de difusão",
+    "section": "Difusividade térmica e escala de tempo de difusão",
     "subgoals": [
-      "Compute thermal diffusivity alpha = k / (rho c_p) from material constants",
-      "Estimate characteristic thermal equilibration time tau = L^2 / alpha",
-      "Predict how thermal penetration depth scales as sqrt(alpha t)"
+      "Calcular a difusividade térmica alpha = k / (rho c_p) a partir das constantes do material",
+      "Estimar o tempo característico de equilíbrio térmico tau = L^2 / alpha",
+      "Prever como a profundidade de penetração térmica escala como sqrt(alpha t)"
     ]
   }
 ]

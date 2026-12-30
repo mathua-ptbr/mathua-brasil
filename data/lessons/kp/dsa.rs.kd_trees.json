@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "k-d trees for multidimensional point search: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores k-d para busca multidimensional de pontos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for k-d trees for multidimensional point search",
-      "Identify the variables, constraints and hypotheses in k-d trees for multidimensional point search",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores k-d para busca de pontos multidimensionais",
+      "Identificar as variáveis, restrições e hipóteses em árvores k-d para busca de pontos multidimensionais",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "k-d trees for multidimensional point search: core result",
+    "label": "Resultado central",
+    "section": "Árvores k-d para busca multidimensional de pontos: resultado central",
     "subgoals": [
-      "Explain the central statement for k-d trees for multidimensional point search in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores k-d para busca de pontos multidimensionais em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "k-d trees for multidimensional point search: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores k-d para busca multidimensional de pontos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for k-d trees for multidimensional point search",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores k-d para busca de pontos multidimensionais",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Select mortality by policy duration",
-    "section": "Select mortality by policy duration",
+    "label": "Mortalidade seletiva por duração da apólice",
+    "section": "Mortalidade seleta por duração da apólice",
     "subgoals": [
-      "Read $q_{[x]+s}$ for a specified issue age and duration within the select period",
-      "Distinguish $q_{[x]+s}$ from the ultimate rate $q_{x+s}$",
-      "Compute a single-year select probability scaled by $r^s$ when a ratio pattern is given"
+      "Ler $q_{[x]+s}$ para uma idade de emissão e duração especificadas dentro do período seletivo",
+      "Distinguir $q_{[x]+s}$ da taxa final $q_{x+s}$",
+      "Calcular uma probabilidade seletiva de um único ano escalonada por $r^s$ quando um padrão de razão é dado"
     ]
   },
   {
-    "label": "Select period survival probability",
-    "section": "Select period survival probability",
+    "label": "Probabilidade de sobrevivência no período seletivo",
+    "section": "Probabilidade de sobrevivência no período seletivo",
     "subgoals": [
-      "Multiply select survival factors to obtain two-year survival",
-      "Check that survival decreases as the horizon extends",
-      "Compare select survival with a constant-rate approximation"
+      "Multiplicar fatores de sobrevivência seletivos para obter a sobrevivência de dois anos",
+      "Verificar que a sobrevivência diminui à medida que o horizonte se estende",
+      "Comparar a sobrevivência seletiva com uma aproximação de taxa constante"
     ]
   },
   {
-    "label": "Transition from select to ultimate mortality",
-    "section": "Transition from select to ultimate mortality",
+    "label": "Transição da mortalidade seletiva para a final",
+    "section": "Transição da mortalidade seleta para a final",
     "subgoals": [
-      "Append ultimate rates after the select period to compute longer survival",
-      "Evaluate three-year survival across the select-to-ultimate boundary",
-      "Identify the error of using select rates permanently"
+      "Acrescentar as taxas finais após o período seletivo para calcular sobrevivência mais longa",
+      "Calcular a sobrevivência de três anos através da fronteira seletiva-final",
+      "Identificar o erro de usar taxas seletivas permanentemente"
     ]
   }
 ]

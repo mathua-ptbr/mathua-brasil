@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 12 has three prime factors in Z",
-    "section": "Worked: 12 has three prime factors in Z",
+    "label": "Resolvido: 12 tem três fatores primos em Z",
+    "section": "Resolvido: 12 tem três fatores primos em Z",
     "subgoals": [
-      "Split 12 into 2, 2, 3",
-      "Check irreducibility",
-      "Count three with multiplicity"
+      "Decompor 12 em 2, 2, 3",
+      "Verificar a irredutibilidade",
+      "Contar três com multiplicidade"
     ]
   },
   {
-    "label": "Worked: 6 breaks in Z[√-5]",
-    "section": "Worked: 6 breaks in Z[√-5]",
+    "label": "Resolvido: 6 se decompõe em Z[√-5]",
+    "section": "Resolvido: 6 se decompõe de duas formas em Z[√-5]",
     "subgoals": [
-      "Factor as 2 times 3",
-      "Factor as (1+√-5)(1-√-5)",
-      "Certify difference via norms"
+      "Fatorar como 2 vezes 3",
+      "Fatorar como (1+√-5)(1-√-5)",
+      "Comprovar a diferença por meio de normas"
     ]
   },
   {
-    "label": "PID implies UFD",
-    "section": "PID implies UFD",
+    "label": "DIP implica DFU",
+    "section": "DIP implica DFU",
     "subgoals": [
-      "Pass through Bézout",
-      "Promote irreducibles to primes",
-      "Apply to Z and F[x]"
+      "Passar por Bézout",
+      "Promover irredutíveis a primos",
+      "Aplicar a Z e F[x]"
     ]
   }
 ]

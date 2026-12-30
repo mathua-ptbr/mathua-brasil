@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radicals of linear fractional expressions",
-    "section": "Radicals of linear fractional expressions",
+    "label": "Radicais de expressões fracionárias lineares",
+    "section": "Radicais de expressões fracionárias lineares",
     "subgoals": [
-      "Set t^n=(ax+b)/(cx+d) and solve x=(b-dt^n)/(ct^n-a)",
-      "Take m=lcm of indices for mixed roots of ax+b",
-      "Rationalize dx/(sqrt(x)+cbrt(x)) via x=t^6"
+      "Faça t^n=(ax+b)/(cx+d) e resolva x=(b-dt^n)/(ct^n-a)",
+      "Tome m=mmc dos índices para raízes mistas de ax+b",
+      "Racionalize dx/(sqrt(x)+cbrt(x)) via x=t^6"
     ]
   },
   {
-    "label": "The square root of a quadratic trinomial",
-    "section": "The square root of a quadratic trinomial",
+    "label": "A raiz quadrada de um trinômio quadrático",
+    "section": "A raiz quadrada de um trinômio quadrático",
     "subgoals": [
-      "Complete the square via 4aQ=(2ax+b)^2-D",
-      "Split (mx+n)/sqrt(Q) along Q' and a constant",
-      "Evaluate integral of dx/sqrt(x^2+1) as ln|x+sqrt(x^2+1)|"
+      "Complete o quadrado via 4aQ=(2ax+b)^2-D",
+      "Separe (mx+n)/sqrt(Q) em Q' e uma constante",
+      "Calcule a integral de dx/sqrt(x^2+1) como ln|x+sqrt(x^2+1)|"
     ]
   },
   {
-    "label": "The Euler substitutions",
-    "section": "The Euler substitutions",
+    "label": "As substituições de Euler",
+    "section": "As substituições de Euler",
     "subgoals": [
-      "Pick first/second/third Euler by sign of a, c, discriminant",
-      "Rationalize dx/(x sqrt(x^2+x+1)) via sqrt(...)=xt+1",
-      "Read the antiderivative as ln|(2sqrt(x^2+x+1)-x-2)/x|"
+      "Escolha a primeira/segunda/terceira substituição de Euler pelo sinal de a, c e do discriminante",
+      "Racionalize dx/(x sqrt(x^2+x+1)) via sqrt(...)=xt+1",
+      "Leia a primitiva como ln|(2sqrt(x^2+x+1)-x-2)/x|"
     ]
   }
 ]

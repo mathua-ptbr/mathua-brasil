@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dual-lattice contours and energy cost",
-    "section": "Dual-lattice contours and energy cost",
+    "label": "Contornos na rede dual e custo de energia",
+    "section": "Contornos na rede dual e custo de energia",
     "subgoals": [
-      "Compute the Peierls contour length |gamma| and energy penalty 2J|gamma| of a flipped spin cluster on Z^2",
-      "Verify that every Peierls contour on Z^2 has even length >= 4",
-      "Contrast perimeter scaling Delta E = 2J|gamma| in d >= 2 with constant kink energy 4J in d = 1"
+      "Calcular o comprimento do contorno de Peierls |gamma| e a penalidade de energia 2J|gamma| de um aglomerado de spins invertidos em Z^2",
+      "Verificar que todo contorno de Peierls em Z^2 tem comprimento par >= 4",
+      "Contrastar o escalonamento do perímetro Delta E = 2J|gamma| em d >= 2 com a energia de kink constante 4J em d = 1"
     ]
   },
   {
-    "label": "Spin-flip bijection and the Peierls probability bound",
-    "section": "Spin-flip bijection and the Peierls probability bound",
+    "label": "Bijeção de inversão de spin e o limitante de probabilidade de Peierls",
+    "section": "Bijeção de inversão de spins e o limitante de probabilidade de Peierls",
     "subgoals": [
-      "Apply the interior spin-flip bijection to prove mu_Lambda^+(gamma) <= e^(-2 beta J |gamma|)",
-      "Count non-backtracking closed dual walks enclosing the origin to bound N(l) <= (l/2) 3^(l-1)",
-      "Compute the rigorous upper bound on mu^+(sigma_0 = -1) from the geometric contour series"
+      "Aplicar a bijeção de inversão de spins no interior para provar mu_Lambda^+(gamma) <= e^(-2 beta J |gamma|)",
+      "Contar caminhadas duais fechadas sem retrocesso que envolvem a origem para limitar N(l) <= (l/2) 3^(l-1)",
+      "Calcular o limitante superior rigoroso de mu^+(sigma_0 = -1) a partir da série geométrica de contornos"
     ]
   },
   {
-    "label": "Energy-entropy balance and proof of spontaneous magnetization",
-    "section": "Energy-entropy balance and proof of spontaneous magnetization",
+    "label": "Balanço energia-entropia e prova da magnetização espontânea",
+    "section": "Balanço energia-entropia e prova da magnetização espontânea",
     "subgoals": [
-      "Compute the Peierls convergence parameter x = 3 e^(-2 beta J) and ordering threshold",
-      "Deduce a rigorous positive lower bound on magnetization <sigma_0>^+ = 1 - 2 mu^+(sigma_0 = -1)",
-      "Distinguish the Peierls sufficient threshold beta_0 from the exact Onsager critical point beta_c"
+      "Calcular o parâmetro de convergência de Peierls x = 3 e^(-2 beta J) e o limiar de ordenação",
+      "Deduzir um limitante inferior positivo rigoroso para a magnetização <sigma_0>^+ = 1 - 2 mu^+(sigma_0 = -1)",
+      "Distinguir o limiar suficiente de Peierls beta_0 do ponto crítico exato de Onsager beta_c"
     ]
   }
 ]

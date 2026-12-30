@@ -1,17 +1,17 @@
-# Projected gradient descent
+# Descida do gradiente projetado
 
-Projected gradient descent takes a gradient step and then projects the result back onto the feasible set. For a convex set the projection is unique and the method inherits the descent guarantee of the unconstrained step. It is the natural method when the feasible set is simple, such as a box or a ball.
+A descida do gradiente projetado dá um passo de gradiente e depois projeta o resultado de volta sobre o conjunto viável. Para um conjunto convexo, a projeção é única e o método herda a garantia de descida do passo irrestrito. É o método natural quando o conjunto viável é simples, como uma caixa ou uma bola.
 
-## Projecting a point
+## Projetando um ponto
 
-The projection is the closest feasible point in the Euclidean distance. For a box it clamps each coordinate to its interval. For a ball it scales the point back to the boundary when it lies outside. For a half-space it subtracts the violation along the normal. Each case has a closed form, which is why the method is practical.
+A projeção é o ponto viável mais próximo na distância euclidiana. Para uma caixa, ela limita cada coordenada ao seu intervalo. Para uma bola, ela reescala o ponto de volta à fronteira quando ele está fora. Para um semiespaço, ela subtrai a violação ao longo da normal. Cada caso tem uma forma fechada, e é por isso que o método é prático.
 
-## Taking a projected step
+## Dando um passo projetado
 
-Compute the gradient step, then project the result. The objective need not decrease along the raw step, but it decreases along the projected step when the step size is small enough and the set is convex. The projection is what restores feasibility without a constraint solve.
+Calcule o passo de gradiente e depois projete o resultado. O objetivo não precisa diminuir ao longo do passo bruto, mas diminui ao longo do passo projetado quando o tamanho do passo é suficientemente pequeno e o conjunto é convexo. A projeção é o que restaura a viabilidade sem resolver um problema com restrições.
 
-## Testing a bound constraint
+## Testando uma restrição de limite
 
-At a bound-constrained optimum, a coordinate at its lower bound has a non-negative partial derivative, and one at its upper bound has a non-positive derivative. A coordinate in the interior has a zero derivative. These are the KKT conditions specialized to a box, and they give a cheap optimality test.
+Em um ótimo com restrições de limite, uma coordenada em seu limite inferior tem derivada parcial não negativa, e uma em seu limite superior tem derivada não positiva. Uma coordenada no interior tem derivada nula. Essas são as condições KKT especializadas para uma caixa, e elas fornecem um teste de otimalidade barato.
 
-Projected gradient is the cheapest way to add constraints when projection is easy. Its optimality test is the KKT condition seen coordinate by coordinate.
+O gradiente projetado é a maneira mais barata de adicionar restrições quando a projeção é fácil. Seu teste de otimalidade é a condição KKT vista coordenada por coordenada.

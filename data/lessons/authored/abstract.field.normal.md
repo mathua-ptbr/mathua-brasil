@@ -1,21 +1,21 @@
-# Normal extensions
+# Extensões normais
 
-A normal extension contains every conjugate of each of its elements. Equivalently, it is a splitting field of a family of polynomials.
+Uma extensão normal contém todo conjugado de cada um de seus elementos. De forma equivalente, é um corpo de decomposição de uma família de polinômios.
 
-## Definition
+## Definição
 
-Every embedding of the extension into an algebraic closure lands back in the extension.
+Todo mergulho da extensão em um fecho algébrico retorna à própria extensão.
 
-## Splitting fields
+## Corpos de decomposição
 
-An extension is normal exactly when it is the splitting field of a set of polynomials.
+Uma extensão é normal exatamente quando é o corpo de decomposição de um conjunto de polinômios.
 
-## Roots of unity
+## Raízes da unidade
 
-The splitting field of \(x^n-1\) has degree \(\varphi(n)\) over the rationals.
+O corpo de decomposição de \(x^n-1\) tem grau \(\varphi(n)\) sobre os racionais.
 
-To check your understanding, embed the field, factor the polynomial and count primitive roots.
+Para verificar seu entendimento, mergulhe o corpo, fatore o polinômio e conte as raízes primitivas.
 
-Normality is stability under conjugation.
+A normalidade é a estabilidade sob conjugação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

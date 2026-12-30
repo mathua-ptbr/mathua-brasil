@@ -1,19 +1,19 @@
-# Limit Points
+# Pontos de acumulação
 
-**Limit point:** A point $x$ is a limit point of a set $A$ when every neighbourhood of $x$ contains a point of $A$ other than $x$. The point $x$ itself need not belong to $A$, which is why limits can sit outside the set.
+**Ponto de acumulação:** Um ponto $x$ é um ponto de acumulação de um conjunto $A$ quando toda vizinhança de $x$ contém um ponto de $A$ diferente de $x$. O próprio ponto $x$ não precisa pertencer a $A$, e é por isso que os limites podem estar fora do conjunto.
 
-## Every neighbourhood meets the set again
+## Toda vizinhança reencontra o conjunto
 
-The definition is local and repeatable: no matter how small the ball around $x$, it still catches some point of $A$. In a metric space this is the same as saying some sequence of points of $A$, all different from $x$, converges to $x$. A point of $A$ that is not a limit point is isolated.
+A definição é local e repetível: por menor que seja a bola em torno de $x$, ela ainda captura algum ponto de $A$. Em um espaço métrico, isso equivale a dizer que alguma sequência de pontos de $A$, todos diferentes de $x$, converge para $x$. Um ponto de $A$ que não é ponto de acumulação é isolado.
 
-## Worked: the limit point of 1/n
+## Resolvido: o ponto de acumulação de 1/n
 
-1. Take $A = \{1/n : n \ge 1\}$.
-2. Every ball around 0 has radius $r > 0$ and contains some $1/n$ once $n$ is large enough.
-3. No $1/n$ is a limit point: a ball of radius smaller than the gap to its neighbours contains no other point of $A$.
+1. Tome $A = \{1/n : n \ge 1\}$.
+2. Toda bola em torno de 0 tem raio $r > 0$ e contém algum $1/n$ assim que $n$ é suficientemente grande.
+3. Nenhum $1/n$ é ponto de acumulação: uma bola de raio menor que a distância aos seus vizinhos não contém nenhum outro ponto de $A$.
 
-So the only limit point is 0, and 0 is not in $A$.
+Portanto, o único ponto de acumulação é 0, e 0 não pertence a $A$.
 
-## Closed sets contain their limit points
+## Conjuntos fechados contêm seus pontos de acumulação
 
-A set is closed exactly when it contains all its limit points. The interval $[0,1]$ is closed because the only limits of sequences inside it are points of $[0,1]$; the interval $(0,1]$ is not closed because 0 is a limit point it omits. This is why closedness can be checked with sequences in a metric space.
+Um conjunto é fechado exatamente quando contém todos os seus pontos de acumulação. O intervalo $[0,1]$ é fechado porque os únicos limites de sequências contidas nele são pontos de $[0,1]$; o intervalo $(0,1]$ não é fechado porque 0 é um ponto de acumulação que ele omite. É por isso que a condição de fechado pode ser verificada com sequências em um espaço métrico.

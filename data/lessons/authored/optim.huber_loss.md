@@ -1,21 +1,21 @@
-# The Huber loss
+# A perda de Huber
 
-The Huber loss is quadratic near zero and linear in the tails. It keeps the smoothness of least squares while bounding the influence of an outlier.
+A perda de Huber é quadrática perto de zero e linear nas caudas. Ela mantém a suavidade dos mínimos quadrados enquanto limita a influência de um valor atípico.
 
-## Quadratic near zero
+## Quadrática perto de zero
 
-Inside the threshold the loss is half the squared residual. Small errors are treated exactly as least squares treats them.
+Dentro do limiar, a perda é metade do resíduo ao quadrado. Erros pequenos são tratados exatamente como os mínimos quadrados os tratam.
 
-## Linear in the tail
+## Linear na cauda
 
-Outside the threshold the loss grows linearly and its derivative is constant. One large residual can no longer dominate the gradient.
+Fora do limiar, a perda cresce linearmente e sua derivada é constante. Um resíduo grande não pode mais dominar o gradiente.
 
-## The transition point
+## O ponto de transição
 
-The threshold is where the two pieces meet with the same value and the same slope. Differentiability at that point is what makes the loss easy to optimise.
+O limiar é onde as duas partes se encontram com o mesmo valor e a mesma inclinação. A diferenciabilidade nesse ponto é o que torna a perda fácil de otimizar.
 
-To check your understanding, compute the residual, check the residual size and set the threshold.
+Para verificar seu entendimento, calcule o resíduo, verifique o tamanho do resíduo e defina o limiar.
 
-The loss is convex and twice differentiable except at the threshold, where the second derivative jumps. The jump is harmless for gradient methods.
+A perda é convexa e duas vezes diferenciável, exceto no limiar, onde a segunda derivada dá um salto. O salto é inofensivo para métodos de gradiente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Absolute continuity",
-    "section": "Absolute continuity",
+    "label": "Continuidade absoluta",
+    "section": "Continuidade absoluta",
     "subgoals": [
-      "Define absolute continuity of measures",
-      "Check a null set has zero measure",
-      "Compare with singularity"
+      "Definir continuidade absoluta de medidas",
+      "Verificar que um conjunto nulo tem medida zero",
+      "Comparar com singularidade"
     ]
   },
   {
-    "label": "The density",
-    "section": "The density",
+    "label": "A densidade",
+    "section": "A densidade",
     "subgoals": [
-      "State the existence of the density",
-      "Integrate the density over a set",
-      "Compute a measure from a constant density"
+      "Enunciar a existência da densidade",
+      "Integrar a densidade sobre um conjunto",
+      "Calcular uma medida a partir de uma densidade constante"
     ]
   },
   {
-    "label": "Conditional expectation",
-    "section": "Conditional expectation",
+    "label": "Esperança condicional",
+    "section": "Esperança condicional",
     "subgoals": [
-      "Define the conditional expectation",
-      "Interpret it as a Radon-Nikodym derivative",
-      "Check the defining identity"
+      "Definir a esperança condicional",
+      "Interpretá-la como uma derivada de Radon-Nikodym",
+      "Verificar a identidade que a define"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why accuracy hides the minority",
-    "section": "Why accuracy hides the minority",
+    "label": "Por que a acurácia esconde a minoria",
+    "section": "Por que a acurácia esconde a minoria",
     "subgoals": [
-      "Compare the class frequencies",
-      "See the majority dominate the count",
-      "Name the error the average hides"
+      "Comparar as frequências das classes",
+      "Ver a maioria dominar a contagem",
+      "Nomear o erro que a média esconde"
     ]
   },
   {
-    "label": "Worked: a 99 percent majority classifier",
-    "section": "Worked: a 99 percent majority classifier",
+    "label": "Resolvido: um classificador com 99 por cento de maioria",
+    "section": "Resolvido: um classificador com 99 por cento de classe majoritária",
     "subgoals": [
-      "Count 990 negatives and 10 positives",
-      "Compute 990/1000",
-      "Note the zero positive recall"
+      "Contar 990 negativos e 10 positivos",
+      "Calcular 990/1000",
+      "Observar a revocação nula para a classe positiva"
     ]
   },
   {
-    "label": "Resampling and class weights",
-    "section": "Resampling and class weights",
+    "label": "Reamostragem e pesos de classe",
+    "section": "Reamostragem e pesos de classe",
     "subgoals": [
-      "Oversample the minority or undersample the majority",
-      "Weight the loss by inverse frequency",
-      "Evaluate on the original distribution"
+      "Sobreamostrar a minoria ou subamostrar a maioria",
+      "Ponderar a perda pela frequência inversa",
+      "Avaliar na distribuição original"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Write the step and change",
-      "Apply the model",
-      "Solve the scalar case"
+      "Escrever o passo e a variação",
+      "Aplicar o modelo",
+      "Resolver o caso escalar"
     ]
   },
   {
-    "label": "Underdetermined in higher dimensions",
-    "section": "Underdetermined in higher dimensions",
+    "label": "Subdeterminado em dimensões superiores",
+    "section": "Subdeterminada em dimensões maiores",
     "subgoals": [
-      "Count equations and unknowns",
-      "Apply a minimum-change rule",
-      "Choose the rank-one update"
+      "Contar equações e incógnitas",
+      "Aplicar uma regra de variação mínima",
+      "Escolher a atualização de posto um"
     ]
   },
   {
-    "label": "Role in convergence",
-    "section": "Role in convergence",
+    "label": "Papel na convergência",
+    "section": "Papel na convergência",
     "subgoals": [
-      "Enforce the condition",
-      "Explain the superlinear rate",
-      "Recognise a stalled step"
+      "Impor a condição",
+      "Explicar a taxa superlinear",
+      "Reconhecer um passo estagnado"
     ]
   }
 ]

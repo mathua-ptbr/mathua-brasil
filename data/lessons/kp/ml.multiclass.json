@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reducing to binary problems",
-    "section": "Reducing to binary problems",
+    "label": "Redução a problemas binários",
+    "section": "Redução a problemas binários",
     "subgoals": [
-      "Explain the main idea of reducing to binary problems",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da redução a problemas binários",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Direct multiclass models",
-    "section": "Direct multiclass models",
+    "label": "Modelos multiclasse diretos",
+    "section": "Modelos multiclasse diretos",
     "subgoals": [
-      "Explain the main idea of direct multiclass models",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal dos modelos multiclasse diretos",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Evaluation",
-    "section": "Evaluation",
+    "label": "Avaliação",
+    "section": "Avaliação",
     "subgoals": [
-      "Explain the main idea of evaluation",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da avaliação",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Integrating to Infinity
+# Integrando até o Infinito
 
-**Improper integral:** an integral whose interval is infinite or whose integrand becomes unbounded, which must be handled by a change of variable or a special rule rather than a naive truncation.
+**Integral imprópria:** uma integral cujo intervalo é infinito ou cujo integrando se torna ilimitado, que deve ser tratada por uma mudança de variável ou uma regra especial em vez de um truncamento ingênuo.
 
-## Infinite intervals
+## Intervalos infinitos
 
-A finite quadrature rule cannot sample an infinite interval. One standard approach maps the infinite interval to a finite one by a change of variable, such as the tangent substitution, and then applies an ordinary rule on the finite range. Alternatively, a Gauss-type rule with Laguerre or Hermite weights absorbs the decay of the integrand into the weights.
+Uma regra de quadratura finita não consegue amostrar um intervalo infinito. Uma abordagem padrão mapeia o intervalo infinito para um intervalo finito por meio de uma mudança de variável, como a substituição pela tangente, e então aplica uma regra comum no intervalo finito. Alternativamente, uma regra do tipo Gauss com pesos de Laguerre ou Hermite absorve o decaimento do integrando nos próprios pesos.
 
-## Worked: the danger of truncation
+## Resolvido: o perigo do truncamento
 
-Truncating an infinite interval and ignoring the tail is tempting because it is easy, but a slowly decaying integrand can leave a large, silent error beyond the cut. Doubling the cut then barely improves the answer, and there is no easy way to know how much mass was missed. A substitution removes the guesswork and gives a rule with a real error bound.
+Truncar um intervalo infinito e ignorar a cauda é tentador porque é fácil, mas um integrando que decai lentamente pode deixar um erro grande e silencioso além do corte. Dobrar o corte então quase não melhora a resposta, e não há maneira fácil de saber quanto foi perdido. Uma substituição elimina o chute e fornece uma regra com um limite de erro real.
 
-## Unbounded integrands
+## Integrandos ilimitados
 
-An improper integral of the second kind has an integrand that blows up at a point inside or at the edge of the interval, which is a different difficulty from an infinite range. A substitution that removes the singularity turns it into a bounded integrand that an ordinary rule can handle. Failing that, a rule with nodes clustered toward the singular point can capture the behaviour directly.
+Uma integral imprópria do segundo tipo tem um integrando que explode em um ponto dentro ou na borda do intervalo, o que é uma dificuldade diferente de um intervalo infinito. Uma substituição que remove a singularidade a transforma em um integrando limitado que uma regra comum consegue tratar. Não sendo possível, uma regra com nós concentrados em direção ao ponto singular pode capturar o comportamento diretamente.

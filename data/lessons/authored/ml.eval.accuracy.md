@@ -1,25 +1,25 @@
-# Accuracy
+# Acurácia
 
-## The fraction correct
+## A fração correta
 
-Accuracy is the fraction of predictions the model got right:
+A acurácia é a fração de previsões que o modelo acertou:
 
 \[
-\frac{\text{true positives} + \text{true negatives}}{\text{all cases}}.
+\frac{\text{verdadeiros positivos} + \text{verdadeiros negativos}}{\text{todos os casos}}.
 \]
 
-With 40 true positives, 50 true negatives and 10 errors of each kind, the accuracy is 90 over 110, which is about 82 percent.
+Com 40 verdadeiros positivos, 50 verdadeiros negativos e 10 erros de cada tipo, a acurácia é 90 sobre 110, o que dá aproximadamente 82 por cento.
 
-It is the first metric to compute and rarely the one to decide on.
+É a primeira métrica a ser calculada e raramente aquela pela qual se decide.
 
-## What accuracy hides
+## O que a acurácia esconde
 
-Accuracy treats the two kinds of error as equally costly, which is usually false. A test for a rare disease that always says no is very accurate and completely useless, because the errors it makes are all in the class that matters.
+A acurácia trata os dois tipos de erro como igualmente custosos, o que geralmente é falso. Um teste para uma doença rara que sempre diz não é muito acurado e completamente inútil, porque os erros que comete estão todos na classe que importa.
 
-The same arithmetic problem appears whenever the classes are unbalanced: the majority class dominates the count, so a model that ignores the minority can still score well.
+O mesmo problema aritmético aparece sempre que as classes são desbalanceadas: a classe majoritária domina a contagem, então um modelo que ignora a minoria ainda pode obter uma boa pontuação.
 
-## When accuracy is the wrong metric
+## Quando a acurácia é a métrica errada
 
-Accuracy is the right summary when the classes are balanced and the two errors cost about the same, which is the case in many well-posed classification problems and almost none of the interesting ones.
+A acurácia é o resumo adequado quando as classes são balanceadas e os dois erros custam aproximadamente o mesmo, o que ocorre em muitos problemas de classificação bem formulados e em quase nenhum dos interessantes.
 
-When they are not, precision and recall separate the two error types and let the trade be chosen deliberately rather than by default.
+Quando não é o caso, precisão e revocação separam os dois tipos de erro e permitem que a escolha seja feita deliberadamente, em vez de por padrão.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 5 and 7 agree",
-    "section": "Worked: 5 and 7 agree",
+    "label": "Resolvido: 5 e 7 concordam",
+    "section": "Resolvido: 5 e 7 coincidem",
     "subgoals": [
-      "Check 5 is 1 mod 4 for a plus sign",
-      "Reduce 7 to 2 mod 5",
-      "Finish by inspecting squares mod 5"
+      "Verificar que 5 é 1 mod 4 para um sinal de mais",
+      "Reduzir 7 a 2 mod 5",
+      "Concluir inspecionando os quadrados mod 5"
     ]
   },
   {
-    "label": "Worked: 3 and 11 disagree",
-    "section": "Worked: 3 and 11 disagree",
+    "label": "Resolvido: 3 e 11 discordam",
+    "section": "Resolvido: 3 e 11 discordam",
     "subgoals": [
-      "Check both primes are 3 mod 4 for a minus sign",
-      "Reduce 11 to 2 mod 3",
-      "Flip the sign and confirm with witness 5"
+      "Verificar que ambos os primos são 3 mod 4 para um sinal de menos",
+      "Reduzir 11 a 2 mod 3",
+      "Inverter o sinal e confirmar com a testemunha 5"
     ]
   },
   {
-    "label": "Worked: computing 3 over 5 fast",
-    "section": "Worked: computing 3 over 5 fast",
+    "label": "Resolvido: calcular 3 sobre 5 rapidamente",
+    "section": "Resolvido: calculando 3 sobre 5 rapidamente",
     "subgoals": [
-      "Evaluate (3/5) directly by listing residues",
-      "Recompute via the reciprocity swap",
-      "Confirm both routes agree at -1"
+      "Calcular (3/5) diretamente listando os resíduos",
+      "Recalcular pela troca da reciprocidade",
+      "Confirmar que ambos os caminhos concordam em -1"
     ]
   }
 ]

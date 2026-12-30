@@ -1,29 +1,29 @@
 [
   {
-    "label": "Incomplete LU",
-    "section": "Incomplete LU",
+    "label": "LU incompleta",
+    "section": "LU incompleta",
     "subgoals": [
-      "Keep the original pattern",
-      "Apply a drop threshold",
-      "Compare with full LU"
+      "Manter o padrão original",
+      "Aplicar um limiar de descarte",
+      "Comparar com a LU completa"
     ]
   },
   {
-    "label": "Effect on convergence",
-    "section": "Effect on convergence",
+    "label": "Efeito na convergência",
+    "section": "Efeito na convergência",
     "subgoals": [
-      "Trade fill for steps",
-      "Measure the preconditioner",
-      "Choose a tolerance"
+      "Trocar preenchimento por passos",
+      "Medir o pré-condicionador",
+      "Escolher uma tolerância"
     ]
   },
   {
-    "label": "Stability",
-    "section": "Stability",
+    "label": "Estabilidade",
+    "section": "Estabilidade",
     "subgoals": [
-      "Detect a small pivot",
-      "Shift the diagonal",
-      "Reduce the shift"
+      "Detectar um pivô pequeno",
+      "Deslocar a diagonal",
+      "Reduzir o deslocamento"
     ]
   }
 ]

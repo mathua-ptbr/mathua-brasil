@@ -1,48 +1,48 @@
-# Saint-Venant strain compatibility conditions
+# Condições de compatibilidade de deformações de Saint-Venant
 
-A strain field cannot be prescribed arbitrarily: it must come from a single-valued continuous displacement field, at least on a simply connected body. The Saint-Venant compatibility equations are differential constraints that the six independent strain components of a three-dimensional small-strain field must satisfy so that displacements can be integrated from strains. In plane problems they reduce to a single compatibility equation. Compatibility is distinct from equilibrium; both must hold in an elastic boundary-value problem.
+Um campo de deformações não pode ser prescrito de forma arbitrária: ele deve provir de um campo de deslocamentos contínuo e unívoco, ao menos em um corpo simplesmente conexo. As equações de compatibilidade de Saint-Venant são restrições diferenciais que as seis componentes independentes de deformação de um campo tridimensional de pequenas deformações devem satisfazer para que os deslocamentos possam ser integrados a partir das deformações. Em problemas planos, elas se reduzem a uma única equação de compatibilidade. A compatibilidade é distinta do equilíbrio; ambas devem valer em um problema de valor de contorno elástico.
 
-## Saint-Venant compatibility residual in two dimensions
+## Resíduo de compatibilidade de Saint-Venant em duas dimensões
 
-For a plane infinitesimal strain field, compatibility requires
+Para um campo plano de deformações infinitesimais, a compatibilidade exige
 $$\frac{\partial^2\varepsilon_{xx}}{\partial y^2} + \frac{\partial^2\varepsilon_{yy}}{\partial x^2} = 2\frac{\partial^2\varepsilon_{xy}}{\partial x\partial y}.$$
-For the polynomial field $\varepsilon_{xx} = ay^2$, $\varepsilon_{yy} = bx^2$ and $\varepsilon_{xy} = cxy$, the residual is $2a + 2b - 2c$. With $a = 0.2\text{ m}^{-2}$, $b = 0.1\text{ m}^{-2}$ and $c = 0.4\text{ m}^{-2}$, the residual is $0.4 + 0.2 - 0.8 = -0.2\text{ m}^{-2}$. A nonzero residual proves the strain field cannot be integrated to a single-valued displacement on a simply connected domain.
+Para o campo polinomial $\varepsilon_{xx} = ay^2$, $\varepsilon_{yy} = bx^2$ e $\varepsilon_{xy} = cxy$, o resíduo é $2a + 2b - 2c$. Com $a = 0,2\text{ m}^{-2}$, $b = 0,1\text{ m}^{-2}$ e $c = 0,4\text{ m}^{-2}$, o resíduo é $0,4 + 0,2 - 0,8 = -0,2\text{ m}^{-2}$. Um resíduo não nulo prova que o campo de deformações não pode ser integrado a um deslocamento unívoco em um domínio simplesmente conexo.
 
-## Axisymmetric strain and compatibility
+## Deformação axissimétrica e compatibilidade
 
-For an axisymmetric radial displacement $u_r(r)$, the radial and hoop strains are $\varepsilon_{rr} = du_r/dr$ and $\varepsilon_{\theta\theta} = u_r/r$. Differentiating the hoop strain relation gives the axisymmetric compatibility identity
+Para um deslocamento radial axissimétrico $u_r(r)$, as deformações radial e circunferencial são $\varepsilon_{rr} = du_r/dr$ e $\varepsilon_{\theta\theta} = u_r/r$. Derivando a relação da deformação circunferencial, obtém-se a identidade de compatibilidade axissimétrica
 $$\frac{d(r\varepsilon_{\theta\theta})}{dr} = \varepsilon_{rr}.$$
-For $u_r = ar + b/r$ with $a = 0.05$ and $b = 2\text{ m}^2$, $\varepsilon_{\theta\theta} = a + b/r^2$. At $r = 2\text{ m}$, $\varepsilon_{\theta\theta} = 0.05 + 2/4 = 0.55$. The displacement is single-valued and smooth away from $r = 0$; the $b/r$ term would give an infinite hoop strain at the origin, so the domain must exclude the axis if $b$ is nonzero.
+Para $u_r = ar + b/r$ com $a = 0,05$ e $b = 2\text{ m}^2$, $\varepsilon_{\theta\theta} = a + b/r^2$. Em $r = 2\text{ m}$, $\varepsilon_{\theta\theta} = 0,05 + 2/4 = 0,55$. O deslocamento é unívoco e suave longe de $r = 0$; o termo $b/r$ daria uma deformação circunferencial infinita na origem, de modo que o domínio deve excluir o eixo se $b$ for não nulo.
 
-## Strain field from a compatible displacement
+## Campo de deformações a partir de um deslocamento compatível
 
-Given a displacement field, strains follow by differentiation. For $u_x = axy^2$ and $u_y = bx^2y$ with $a = 0.1\text{ m}^{-2}$ and $b = 0.2\text{ m}^{-2}$, $\partial_y u_x = 2axy$, $\partial_x u_y = 2bxy$ and $\varepsilon_{xx} = ay^2$, $\varepsilon_{yy} = bx^2$. The engineering shear strain is
+Dado um campo de deslocamentos, as deformações seguem por derivação. Para $u_x = axy^2$ e $u_y = bx^2y$ com $a = 0,1\text{ m}^{-2}$ e $b = 0,2\text{ m}^{-2}$, $\partial_y u_x = 2axy$, $\partial_x u_y = 2bxy$ e $\varepsilon_{xx} = ay^2$, $\varepsilon_{yy} = bx^2$. A deformação de cisalhamento de engenharia é
 $$\gamma_{xy} = \partial_y u_x + \partial_x u_y = 2(a+b)xy.$$
-At $x = 2\text{ m}$ and $y = 3\text{ m}$, $\gamma_{xy} = 2(0.3)(2)(3) = 3.60$. Because these strains came from a single-valued displacement, they automatically satisfy Saint-Venant compatibility; the compatibility equation is an identity when strains are built from displacements.
+Em $x = 2\text{ m}$ e $y = 3\text{ m}$, $\gamma_{xy} = 2(0,3)(2)(3) = 3,60$. Como essas deformações provêm de um deslocamento unívoco, elas satisfazem automaticamente a compatibilidade de Saint-Venant; a equação de compatibilidade é uma identidade quando as deformações são construídas a partir de deslocamentos.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Let $\mathbf{u}(\mathbf{x})$ be a small displacement field and $\varepsilon_{ij} = \frac{1}{2}(\partial_i u_j + \partial_j u_i)$ its infinitesimal strain tensor. Given a strain field, recovering $\mathbf{u}$ requires integrating six component expressions, which imposes integrability conditions. Eliminating the three displacement components from the six strain components yields the Saint-Venant compatibility equations $\varepsilon_{ij,kl} + \varepsilon_{kl,ij} - \varepsilon_{ik,jl} - \varepsilon_{jl,ik} = 0$ with appropriate index symmetries. In the plane case the single independent condition is $\varepsilon_{xx,yy} + \varepsilon_{yy,xx} = 2\varepsilon_{xy,xy}$. A compatible strain field on a simply connected domain determines $\mathbf{u}$ up to an infinitesimal rigid-body motion (translation and rotation). On a multiply connected domain additional integral conditions around holes may be required. In terms of the Airy stress function, compatibility combined with isotropic Hooke's law yields the biharmonic equation for the stress field in the absence of body forces.
+Seja $\mathbf{u}(\mathbf{x})$ um campo de pequenos deslocamentos e $\varepsilon_{ij} = \frac{1}{2}(\partial_i u_j + \partial_j u_i)$ seu tensor de deformações infinitesimais. Dado um campo de deformações, recuperar $\mathbf{u}$ exige integrar seis expressões de componentes, o que impõe condições de integrabilidade. Eliminando as três componentes de deslocamento das seis componentes de deformação, obtêm-se as equações de compatibilidade de Saint-Venant $\varepsilon_{ij,kl} + \varepsilon_{kl,ij} - \varepsilon_{ik,jl} - \varepsilon_{jl,ik} = 0$ com as simetrias de índices apropriadas. No caso plano, a única condição independente é $\varepsilon_{xx,yy} + \varepsilon_{yy,xx} = 2\varepsilon_{xy,xy}$. Um campo de deformações compatível em um domínio simplesmente conexo determina $\mathbf{u}$ a menos de um movimento de corpo rígido infinitesimal (translação e rotação). Em um domínio multiplamente conexo, podem ser necessárias condições integrais adicionais em torno dos furos. Em termos da função de tensão de Airy, a compatibilidade combinada com a lei de Hooke isotrópica fornece a equação biharmônica para o campo de tensões na ausência de forças de corpo.
 
-## Derivation
+## Dedução
 
-For a plane displacement field, $\varepsilon_{xx} = u_{x,x}$, $\varepsilon_{yy} = u_{y,y}$ and $2\varepsilon_{xy} = u_{x,y} + u_{y,x}$. Differentiate $\varepsilon_{xx}$ twice with respect to y and $\varepsilon_{yy}$ twice with respect to x: $\varepsilon_{xx,yy} = u_{x,xyy}$ and $\varepsilon_{yy,xx} = u_{y,yxx}$. Add them to get $\partial_{xy}(u_{x,y} + u_{y,x}) = 2\varepsilon_{xy,xy}$ because mixed partial derivatives commute for smooth displacements. This proves necessity of the plane compatibility condition. For the polynomial example, differentiation gives $2a + 2b - 2c$; if this vanishes identically the strain field is compatible and one may integrate $u_{x,x} = ay^2$ to $u_x = ay^2x + f(y)$, then use $u_{y,y} = bx^2$ and the shear relation to solve for $f$ and the y displacement. For axisymmetric displacement, direct differentiation of $\varepsilon_{\theta\theta} = u_r/r$ and use of $\varepsilon_{rr} = du_r/dr$ gives $d(r\varepsilon_{\theta\theta})/dr = du_r/dr = \varepsilon_{rr}$.
+Para um campo plano de deslocamentos, $\varepsilon_{xx} = u_{x,x}$, $\varepsilon_{yy} = u_{y,y}$ e $2\varepsilon_{xy} = u_{x,y} + u_{y,x}$. Derive $\varepsilon_{xx}$ duas vezes em relação a y e $\varepsilon_{yy}$ duas vezes em relação a x: $\varepsilon_{xx,yy} = u_{x,xyy}$ e $\varepsilon_{yy,xx} = u_{y,yxx}$. Some-as para obter $\partial_{xy}(u_{x,y} + u_{y,x}) = 2\varepsilon_{xy,xy}$, pois as derivadas parciais mistas comutam para deslocamentos suaves. Isso prova a necessidade da condição de compatibilidade plana. Para o exemplo polinomial, a derivação fornece $2a + 2b - 2c$; se isso se anula identicamente, o campo de deformações é compatível e pode-se integrar $u_{x,x} = ay^2$ para obter $u_x = ay^2x + f(y)$, depois usar $u_{y,y} = bx^2$ e a relação de cisalhamento para determinar $f$ e o deslocamento em y. Para o deslocamento axissimétrico, a derivação direta de $\varepsilon_{\theta\theta} = u_r/r$ e o uso de $\varepsilon_{rr} = du_r/dr$ fornecem $d(r\varepsilon_{\theta\theta})/dr = du_r/dr = \varepsilon_{rr}$.
 
-## Worked example
+## Exemplo resolvido
 
-A plane strain field has $\varepsilon_{xx} = 0.2y^2$, $\varepsilon_{yy} = 0.1x^2$ and $\varepsilon_{xy} = 0.4xy$ with all coefficients in 1/m². Check compatibility and evaluate the hoop strain for $u_r = 0.05r + 2/r$ at $r = 2\text{ m}$, plus the engineering shear strain for $u_x = 0.1xy^2$, $u_y = 0.2x^2y$ at $(2,3)\text{ m}$.
-1. Compatibility residual: $\partial_{yy}\varepsilon_{xx} + \partial_{xx}\varepsilon_{yy} - 2\partial_{xy}\varepsilon_{xy} = 2(0.2) + 2(0.1) - 2(0.4) = -0.2\text{ m}^{-2}$. The field is incompatible.
-2. Axisymmetric hoop strain: $\varepsilon_{\theta\theta} = 0.05 + 2/4 = 0.55$.
-3. Engineering shear: $\gamma_{xy} = 2(0.1+0.2)(2)(3) = 3.60$.
+Um campo plano de deformações tem $\varepsilon_{xx} = 0,2y^2$, $\varepsilon_{yy} = 0,1x^2$ e $\varepsilon_{xy} = 0,4xy$ com todos os coeficientes em 1/m². Verifique a compatibilidade e calcule a deformação circunferencial para $u_r = 0,05r + 2/r$ em $r = 2\text{ m}$, além da deformação de cisalhamento de engenharia para $u_x = 0,1xy^2$, $u_y = 0,2x^2y$ em $(2,3)\text{ m}$.
+1. Resíduo de compatibilidade: $\partial_{yy}\varepsilon_{xx} + \partial_{xx}\varepsilon_{yy} - 2\partial_{xy}\varepsilon_{xy} = 2(0,2) + 2(0,1) - 2(0,4) = -0,2\text{ m}^{-2}$. O campo é incompatível.
+2. Deformação circunferencial axissimétrica: $\varepsilon_{\theta\theta} = 0,05 + 2/4 = 0,55$.
+3. Cisalhamento de engenharia: $\gamma_{xy} = 2(0,1+0,2)(2)(3) = 3,60$.
 
-## Counterexample
+## Contraexemplo
 
-Suppose a student assigns a constant nonzero shear strain $\varepsilon_{xy} = \text{const}$ and zero normal strains everywhere. The compatibility residual is zero, so this is locally compatible and corresponds to uniform shear displacement $u_x = \gamma y$, $u_y = 0$ up to rotation. But if the student instead prescribes $\varepsilon_{xx} = 0$, $\varepsilon_{yy} = 0$ and $\varepsilon_{xy} = xy$ in a way that violates the mixed derivative condition, the residual $2\partial_{xy}\varepsilon_{xy} = 2$ cannot vanish, and no single-valued displacement exists. The failure is not a matter of insufficient boundary conditions; the field itself is incompatible.
+Suponha que um estudante atribua uma deformação de cisalhamento constante não nula $\varepsilon_{xy} = \text{const}$ e deformações normais nulas em toda parte. O resíduo de compatibilidade é zero, então isso é localmente compatível e corresponde a um deslocamento de cisalhamento uniforme $u_x = \gamma y$, $u_y = 0$ a menos de rotação. Mas se o estudante, em vez disso, prescrever $\varepsilon_{xx} = 0$, $\varepsilon_{yy} = 0$ e $\varepsilon_{xy} = xy$ de modo a violar a condição das derivadas mistas, o resíduo $2\partial_{xy}\varepsilon_{xy} = 2$ não pode se anular, e não existe deslocamento unívoco. A falha não é uma questão de condições de contorno insuficientes; o próprio campo é incompatível.
 
-## Common mistake
+## Erro comum
 
-Forgetting the factor of two between tensor shear strain $\varepsilon_{xy}$ and engineering shear $\gamma_{xy}$ changes the compatibility residual by a factor of two and can make a compatible field look incompatible. Another common error is to assume an equilibrium stress field is automatically compatible; equilibrium determines how stress diverges, while compatibility constrains how strain can vary, and both are required together. Finally, checking compatibility only in a subregion ignores additional integral conditions around holes in multiply connected bodies.
+Esquecer o fator dois entre a deformação de cisalhamento tensorial $\varepsilon_{xy}$ e a deformação de cisalhamento de engenharia $\gamma_{xy}$ altera o resíduo de compatibilidade por um fator dois e pode fazer um campo compatível parecer incompatível. Outro erro comum é supor que um campo de tensões em equilíbrio é automaticamente compatível; o equilíbrio determina como a tensão diverge, enquanto a compatibilidade restringe como a deformação pode variar, e ambas são necessárias em conjunto. Por fim, verificar a compatibilidade apenas em uma sub-região ignora condições integrais adicionais em torno dos furos em corpos multiplamente conexos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Finite and infinitesimal strain tensors and Navier-Cauchy equations of elastodynamics. It provides the foundation for the Airy stress function, plane elasticity boundary-value problems and Saint-Venant torsion.
+Esta aula se apoia em Tensores de deformação finita e infinitesimal e nas equações de Navier-Cauchy da elastodinâmica. Ela fornece a base para a função de tensão de Airy, os problemas de valor de contorno da elasticidade plana e a torção de Saint-Venant.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cauchy sequences do not name their limit",
-    "section": "Cauchy sequences do not name their limit",
+    "label": "As sequências de Cauchy não nomeiam seu limite",
+    "section": "Sequências de Cauchy não nomeiam seu limite",
     "subgoals": [
-      "Check pairs of terms beyond N",
-      "Separate Cauchyness from convergence",
-      "Use a gap in the space"
+      "Verificar pares de termos além de N",
+      "Separar o ser de Cauchy da convergência",
+      "Usar uma lacuna no espaço"
     ]
   },
   {
-    "label": "Worked: the rationals are not complete",
-    "section": "Worked: the rationals are not complete",
+    "label": "Resolvido: os racionais não são completos",
+    "section": "Resolvido: os racionais não são completos",
     "subgoals": [
-      "Approximate sqrt(2) by rationals",
-      "Check the sequence is Cauchy",
-      "Note the limit is irrational"
+      "Aproximar sqrt(2) por racionais",
+      "Verificar que a sequência é de Cauchy",
+      "Observar que o limite é irracional"
     ]
   },
   {
-    "label": "Compact implies complete",
-    "section": "Compact implies complete",
+    "label": "Compacto implica completo",
+    "section": "Compacto implica completo",
     "subgoals": [
-      "Extract a convergent subsequence",
-      "Compare the tail with that limit",
-      "Conclude the whole sequence converges"
+      "Extrair uma subsequência convergente",
+      "Comparar a cauda com esse limite",
+      "Concluir que a sequência inteira converge"
     ]
   }
 ]

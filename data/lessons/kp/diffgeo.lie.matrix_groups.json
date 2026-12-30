@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Matrix Lie groups using closed matrix subgroups, dimensions and connected components",
-      "Identify the ambient space, dimension and edge conditions in closed matrix subgroups, dimensions and connected components",
-      "Distinguish the intrinsic notion in Matrix Lie groups from a coordinate description"
+      "Enunciar a definição de grupos de Lie matriciais usando subgrupos matriciais fechados, dimensões e componentes conexas",
+      "Identificar o espaço ambiente, a dimensão e as condições de fronteira em subgrupos matriciais fechados, dimensões e componentes conexas",
+      "Distinguir a noção intrínseca em grupos de Lie matriciais de uma descrição por coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Matrix Lie groups with every hypothesis on closed matrix subgroups, dimensions and connected components",
-      "Reconstruct the proof step for closed matrix subgroups, dimensions and connected components in Matrix Lie groups",
-      "Locate where each hypothesis on closed matrix subgroups, dimensions and connected components is used in the proof"
+      "Enunciar o teorema para grupos de Lie matriciais com todas as hipóteses sobre subgrupos matriciais fechados, dimensões e componentes conexas",
+      "Reconstruir o passo da demonstração para subgrupos matriciais fechados, dimensões e componentes conexas em grupos de Lie matriciais",
+      "Localizar onde cada hipótese sobre subgrupos matriciais fechados, dimensões e componentes conexas é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Matrix Lie groups step by step",
-      "Test a limiting case or counterexample for closed matrix subgroups, dimensions and connected components",
-      "Correct the misconception about closed matrix subgroups, dimensions and connected components with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para grupos de Lie matriciais passo a passo",
+      "Testar um caso limite ou contraexemplo para subgrupos matriciais fechados, dimensões e componentes conexas",
+      "Corrigir a concepção equivocada sobre subgrupos matriciais fechados, dimensões e componentes conexas com condições explícitas"
     ]
   }
 ]

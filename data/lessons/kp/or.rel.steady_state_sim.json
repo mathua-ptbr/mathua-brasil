@@ -1,29 +1,29 @@
 [
   {
-    "label": "Warm-up bias and batch-means definitions",
-    "section": "Definition and notation",
+    "label": "Definições de viés de aquecimento e médias de lotes",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define initial bias decay B rho^w and warm-up deletion horizon",
-      "Define batch means, batch count b and sample standard deviation sb",
-      "Write batch-means standard error and approximate 95 percent confidence half-width"
+      "Definir o decaimento do viés inicial B rho^w e o horizonte de descarte do aquecimento",
+      "Definir médias de lotes, número de lotes b e desvio padrão amostral sb",
+      "Escrever o erro padrão das médias de lotes e a semilargura aproximada do intervalo de confiança de 95 por cento"
     ]
   },
   {
-    "label": "Variance estimation and bias-decay derivation",
-    "section": "Assumptions and derivation",
+    "label": "Estimativa de variância e dedução do decaimento do viés",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive Var of average of b independent batch means as sigma_b^2/b",
-      "Explain why batch size must exceed autocorrelation time for independence assumption",
-      "Explain geometric warm-up bias decay and why confidence intervals ignore bias"
+      "Deduzir a variância da média de b médias de lotes independentes como sigma_b^2/b",
+      "Explicar por que o tamanho do lote deve exceder o tempo de autocorrelação para a suposição de independência",
+      "Explicar o decaimento geométrico do viés de aquecimento e por que os intervalos de confiança ignoram o viés"
     ]
   },
   {
-    "label": "Steady-state output calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de saída em regime estacionário",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute batch-means standard error from sb and b",
-      "Compute 95 percent confidence half-width with factor 1.96",
-      "Calculate remaining warm-up bias after w periods from initial bias and decay factor"
+      "Calcular o erro padrão das médias de lotes a partir de sb e b",
+      "Calcular a semilargura do intervalo de confiança de 95 por cento com fator 1,96",
+      "Calcular o viés de aquecimento restante após w períodos a partir do viés inicial e do fator de decaimento"
     ]
   }
 ]

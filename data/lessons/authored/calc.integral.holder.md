@@ -1,15 +1,15 @@
-# Holder's inequality for integrals
+# Desigualdade de Hölder para integrais
 
-## The inequality
+## A desigualdade
 
-Holder's inequality bounds an integral of a product by two separate integrals: \(\int |fg| \le (\int |f|^p)^{1/p}(\int |g|^q)^{1/q}\). Equality holds when \(|f|^p\) is proportional to \(|g|^q\), which is the case of proportional powers throughout the interval. The discrete and integral forms are proved the same way, from Young's inequality for a product of two numbers.
+A desigualdade de Hölder limita a integral de um produto por duas integrais separadas: \(\int |fg| \le (\int |f|^p)^{1/p}(\int |g|^q)^{1/q}\). A igualdade vale quando \(|f|^p\) é proporcional a \(|g|^q\), que é o caso de potências proporcionais ao longo de todo o intervalo. As formas discreta e integral são demonstradas da mesma maneira, a partir da desigualdade de Young para um produto de dois números.
 
-## Conjugate exponents
+## Expoentes conjugados
 
-The exponents are conjugate, meaning \(1/p + 1/q = 1\). The pairs \(p = 2, q = 2\) and \(p = 3, q = 3/2\) both qualify, since \(1/3 + 2/3 = 1\). Cauchy-Schwarz is the case \(p = q = 2\), the most used member of the family.
+Os expoentes são conjugados, ou seja, \(1/p + 1/q = 1\). Os pares \(p = 2, q = 2\) e \(p = 3, q = 3/2\) satisfazem essa condição, pois \(1/3 + 2/3 = 1\). A desigualdade de Cauchy-Schwarz é o caso \(p = q = 2\), o membro mais utilizado da família.
 
-## A worked pair
+## Um par resolvido
 
-A worked pair: \(f(x) = x\) and \(g(x) = 1\) on the interval from 0 to 1 with \(p = q = 2\). The left side is \(\int_0^1 x\,dx = 1/2\). The right side is \(\sqrt{1/3}\) times \(\sqrt{1}\), about 0.5774. The bound holds. The gap is real rather than a rounding effect.
+Um par resolvido: \(f(x) = x\) e \(g(x) = 1\) no intervalo de 0 a 1 com \(p = q = 2\). O lado esquerdo é \(\int_0^1 x\,dx = 1/2\). O lado direito é \(\sqrt{1/3}\) vezes \(\sqrt{1}\), aproximadamente 0,5774. A cota se verifica. A diferença é real, e não um efeito de arredondamento.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de prosseguir.

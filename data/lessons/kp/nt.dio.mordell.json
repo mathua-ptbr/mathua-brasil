@@ -1,29 +1,29 @@
 [
   {
-    "label": "The curve",
-    "section": "The curve",
+    "label": "A curva",
+    "section": "A curva",
     "subgoals": [
-      "Evaluate the right side",
-      "Check distinct roots",
-      "Identify the curve"
+      "Calcular o lado direito",
+      "Verificar raízes distintas",
+      "Identificar a curva"
     ]
   },
   {
-    "label": "The discriminant",
-    "section": "The discriminant",
+    "label": "O discriminante",
+    "section": "O discriminante",
     "subgoals": [
-      "Cube the constant",
-      "Multiply by twenty-seven",
-      "Include the factor sixteen"
+      "Elevar a constante ao cubo",
+      "Multiplicar por vinte e sete",
+      "Incluir o fator dezesseis"
     ]
   },
   {
-    "label": "Integral points",
-    "section": "Integral points",
+    "label": "Pontos inteiros",
+    "section": "Pontos inteiros",
     "subgoals": [
-      "State finiteness",
-      "Test small x",
-      "Check the square"
+      "Enunciar a finitude",
+      "Testar valores pequenos de x",
+      "Verificar o quadrado"
     ]
   }
 ]

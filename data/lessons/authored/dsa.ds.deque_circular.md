@@ -1,45 +1,45 @@
-# Circular buffers, deques and monotonic queues
+# Buffers circulares, deques e filas monotônicas
 
-Circular array indexing supports constant-time double-ended queues, and monotonic queues maintain sliding-window extrema in linear total time. This lesson develops Circular buffers, deques and monotonic queues by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+A indexação em vetor circular permite deques de tempo constante em ambas as extremidades, e as filas monotônicas mantêm extremos de janela deslizante em tempo total linear. Esta aula desenvolve Buffers circulares, deques e filas monotônicas fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Circular buffers, deques and monotonic queues: definitions and notation
+## Buffers circulares, deques e filas monotônicas: definições e notação
 
-Circular array indexing supports constant-time double-ended queues, and monotonic queues maintain sliding-window extrema in linear total time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A indexação em vetor circular permite deques de tempo constante em ambas as extremidades, e as filas monotônicas mantêm extremos de janela deslizante em tempo total linear. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Circular buffers, deques and monotonic queues: core result
+## Buffers circulares, deques e filas monotônicas: resultado central
 
-The central claim for Circular buffers, deques and monotonic queues is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Circular array indexing supports constant-time double-ended queues, and monotonic queues maintain sliding-window extrema in linear total time. The derivation below records the structural reason this works.
+A afirmação central para Buffers circulares, deques e filas monotônicas é verificada desmembrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. A indexação em vetor circular permite deques de tempo constante em ambas as extremidades, e as filas monotônicas mantêm extremos de janela deslizante em tempo total linear. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Circular buffers, deques and monotonic queues: worked patterns
+## Buffers circulares, deques e filas monotônicas: padrões resolvidos
 
-Practice for Circular buffers, deques and monotonic queues varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para Buffers circulares, deques e filas monotônicas varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Circular buffers, deques and monotonic queues: Circular array indexing supports constant-time double-ended queues, and monotonic queues maintain sliding-window extrema in linear total time.
+Buffers circulares, deques e filas monotônicas: a indexação em vetor circular permite deques de tempo constante em ambas as extremidades, e as filas monotônicas mantêm extremos de janela deslizante em tempo total linear.
 
-## Theorem
+## Teorema
 
-Under the definitions of Circular buffers, deques and monotonic queues, every finite instance satisfies the characterization summarized here: Circular array indexing supports constant-time double-ended queues, and monotonic queues maintain sliding-window extrema in linear total time.
+Sob as definições de Buffers circulares, deques e filas monotônicas, toda instância finita satisfaz a caracterização aqui resumida: a indexação em vetor circular permite deques de tempo constante em ambas as extremidades, e as filas monotônicas mantêm extremos de janela deslizante em tempo total linear.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desmembre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-In a finite index set of size 66 used for Circular buffers, deques and monotonic queues, how many positive indices up to 66 are divisible by 5?
+Em um conjunto finito de índices de tamanho 66 usado para Buffers circulares, deques e filas monotônicas, quantos índices positivos até 66 são divisíveis por 5?
 
-The answer is **13**. The divisible indices are the multiples of 5 up to 66, and there are 13 such multiples.
+A resposta é **13**. Os índices divisíveis são os múltiplos de 5 até 66, e há 13 desses múltiplos.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Circular buffers, deques and monotonic queues drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Buffers circulares, deques e filas monotônicas abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Circular buffers, deques and monotonic queues is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Buffers circulares, deques e filas monotônicas é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Arrays, loops and loop invariants. It provides the foundation for 0-1 BFS, Dial's buckets and A* heuristic search.
+Esta aula se apoia em Vetores, laços e invariantes de laço. Ela fornece a base para BFS 0-1, baldes de Dial e busca heurística A*.

@@ -1,7 +1,7 @@
 [
   {
     "id": "ode.basics.concept",
-    "label": "What is a differential equation",
+    "label": "O que é uma equação diferencial",
     "domain": "differential_equations",
     "subdomain": "differential_equations.basics",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "ode.first_order.separable",
-    "label": "Separable differential equations",
+    "label": "Equações diferenciais separáveis",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -31,7 +31,7 @@
   },
   {
     "id": "ode.first_order.linear",
-    "label": "First-order linear ODEs",
+    "label": "EDOs lineares de primeira ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -46,7 +46,7 @@
   },
   {
     "id": "ode.first_order.exact",
-    "label": "Exact equations",
+    "label": "Equações exatas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -61,7 +61,7 @@
   },
   {
     "id": "ode.second_order.homogeneous",
-    "label": "Homogeneous second-order ODEs",
+    "label": "EDOs homogêneas de segunda ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -76,7 +76,7 @@
   },
   {
     "id": "ode.second_order.nonhomogeneous",
-    "label": "Non-homogeneous second-order ODEs",
+    "label": "EDOs não homogêneas de segunda ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -91,7 +91,7 @@
   },
   {
     "id": "ode.transforms.laplace",
-    "label": "Laplace transforms",
+    "label": "Transformadas de Laplace",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -106,7 +106,7 @@
   },
   {
     "id": "ode.adv.systems",
-    "label": "Systems of differential equations",
+    "label": "Sistemas de equações diferenciais",
     "domain": "differential_equations",
     "subdomain": "differential_equations.systems",
     "grading_type": "numeric",
@@ -121,7 +121,7 @@
   },
   {
     "id": "ode.second_order.variation_params",
-    "label": "Variation of parameters",
+    "label": "Variação dos parâmetros",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -135,7 +135,7 @@
   },
   {
     "id": "ode.transforms.convolution",
-    "label": "Convolution and Laplace transforms",
+    "label": "Convolução e transformadas de Laplace",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -149,7 +149,7 @@
   },
   {
     "id": "ode.systems.linear_phase",
-    "label": "Linear systems and phase portraits",
+    "label": "Sistemas lineares e retratos de fase",
     "domain": "differential_equations",
     "subdomain": "differential_equations.systems",
     "grading_type": "numeric",
@@ -163,7 +163,7 @@
   },
   {
     "id": "ode.numerical.euler",
-    "label": "Euler's method",
+    "label": "Método de Euler",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -177,7 +177,7 @@
   },
   {
     "id": "ode.numerical.rk4",
-    "label": "Runge-Kutta 4th order method",
+    "label": "Método de Runge-Kutta de 4ª ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -191,7 +191,7 @@
   },
   {
     "id": "ode.stability",
-    "label": "Stability of equilibria",
+    "label": "Estabilidade de equilíbrios",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stability",
     "grading_type": "numeric",
@@ -205,7 +205,7 @@
   },
   {
     "id": "ode.pde.characteristics",
-    "label": "First-order PDEs and characteristics",
+    "label": "EDPs de primeira ordem e características",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -220,7 +220,7 @@
   },
   {
     "id": "ode.transforms.fourier",
-    "label": "Fourier transforms and ODEs",
+    "label": "Transformadas de Fourier e EDOs",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -234,7 +234,7 @@
   },
   {
     "id": "ode.nonlinear.bifurcation",
-    "label": "Bifurcations in nonlinear ODEs",
+    "label": "Bifurcações em EDOs não lineares",
     "domain": "differential_equations",
     "subdomain": "differential_equations.nonlinear",
     "grading_type": "numeric",
@@ -248,7 +248,7 @@
   },
   {
     "id": "ode.pde.wave",
-    "label": "Wave equation and d'Alembert solution",
+    "label": "Equação da onda e solução de d'Alembert",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -262,7 +262,7 @@
   },
   {
     "id": "ode.pde.heat",
-    "label": "Heat equation and separation of variables",
+    "label": "Equação do calor e separação de variáveis",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -276,7 +276,7 @@
   },
   {
     "id": "ode.green.function",
-    "label": "Green's functions",
+    "label": "Funções de Green",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -290,7 +290,7 @@
   },
   {
     "id": "ode.sturm_liouville",
-    "label": "Sturm-Liouville theory",
+    "label": "Teoria de Sturm-Liouville",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stability",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "ode.boundary_value",
-    "label": "Boundary value problems",
+    "label": "Problemas de contorno",
     "domain": "differential_equations",
     "subdomain": "differential_equations.boundary",
     "grading_type": "numeric",
@@ -318,7 +318,7 @@
   },
   {
     "id": "ode.nonlinear.lyapunov",
-    "label": "Lyapunov functions",
+    "label": "Funções de Lyapunov",
     "domain": "differential_equations",
     "subdomain": "differential_equations.nonlinear",
     "grading_type": "numeric",
@@ -332,7 +332,7 @@
   },
   {
     "id": "ode.pde.laplace_eq",
-    "label": "Laplace equation",
+    "label": "Equação de Laplace",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -346,7 +346,7 @@
   },
   {
     "id": "ode.integral.volterra",
-    "label": "Volterra integral equations",
+    "label": "Equações integrais de Volterra",
     "domain": "differential_equations",
     "subdomain": "differential_equations.integral",
     "grading_type": "numeric",
@@ -360,7 +360,7 @@
   },
   {
     "id": "ode.ivp.evaluate",
-    "label": "Solving an initial value problem",
+    "label": "Resolvendo um problema de valor inicial",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "ode.characteristic.sum",
-    "label": "The roots of the characteristic equation",
+    "label": "As raízes da equação característica",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -388,7 +388,7 @@
   },
   {
     "id": "ode.equilibrium.nonzero",
-    "label": "Equilibrium points",
+    "label": "Pontos de equilíbrio",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stability",
     "grading_type": "numeric",
@@ -402,7 +402,7 @@
   },
   {
     "id": "ode.wronskian",
-    "label": "The Wronskian",
+    "label": "O wronskiano",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -416,7 +416,7 @@
   },
   {
     "id": "ode.numerical.steps",
-    "label": "Stepping through an interval",
+    "label": "Passo a passo em um intervalo",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -430,7 +430,7 @@
   },
   {
     "id": "ode.laplace.value",
-    "label": "Evaluating a Laplace transform",
+    "label": "Calculando uma transformada de Laplace",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -444,7 +444,7 @@
   },
   {
     "id": "ode.pde.discriminant",
-    "label": "Classifying a second-order PDE",
+    "label": "Classificando uma EDP de segunda ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -458,7 +458,7 @@
   },
   {
     "id": "ode.first_order.bernoulli",
-    "label": "Bernoulli equations",
+    "label": "Equações de Bernoulli",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -472,7 +472,7 @@
   },
   {
     "id": "ode.second_order.cauchy_euler",
-    "label": "Cauchy-Euler equations",
+    "label": "Equações de Cauchy-Euler",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -486,7 +486,7 @@
   },
   {
     "id": "ode.second_order.reduction",
-    "label": "Reduction of order",
+    "label": "Redução de ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -501,7 +501,7 @@
   },
   {
     "id": "ode.second_order.power_series",
-    "label": "Power-series solutions",
+    "label": "Soluções em séries de potências",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -516,7 +516,7 @@
   },
   {
     "id": "ode.systems.matrix_exp",
-    "label": "The matrix exponential",
+    "label": "A exponencial de matriz",
     "domain": "differential_equations",
     "subdomain": "differential_equations.systems",
     "grading_type": "numeric",
@@ -531,7 +531,7 @@
   },
   {
     "id": "ode.transforms.step",
-    "label": "Heaviside steps and impulses",
+    "label": "Funções degrau de Heaviside e impulsos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -545,7 +545,7 @@
   },
   {
     "id": "ode.second_order.spring",
-    "label": "The spring-mass system",
+    "label": "O sistema massa-mola",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -559,7 +559,7 @@
   },
   {
     "id": "ode.first_order.mixing",
-    "label": "Mixing problems",
+    "label": "Problemas de mistura",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -573,7 +573,7 @@
   },
   {
     "id": "ode.systems.predator_prey",
-    "label": "Predator-prey systems",
+    "label": "Sistemas predador-presa",
     "domain": "differential_equations",
     "subdomain": "differential_equations.systems",
     "grading_type": "numeric",
@@ -587,7 +587,7 @@
   },
   {
     "id": "ode.numerical.heun",
-    "label": "Heun's method",
+    "label": "Método de Heun",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -601,7 +601,7 @@
   },
   {
     "id": "ode.basics.slope_field",
-    "label": "Slope fields and solution curves",
+    "label": "Campos de direções e curvas-solução",
     "domain": "differential_equations",
     "subdomain": "differential_equations.basics",
     "grading_type": "numeric",
@@ -617,7 +617,7 @@
   },
   {
     "id": "ode.first_order.logistic",
-    "label": "The logistic equation",
+    "label": "A equação logística",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -632,7 +632,7 @@
   },
   {
     "id": "ode.basics.existence_uniqueness",
-    "label": "Existence and uniqueness of solutions",
+    "label": "Existência e unicidade de soluções",
     "domain": "differential_equations",
     "subdomain": "differential_equations.basics",
     "grading_type": "numeric",
@@ -647,7 +647,7 @@
   },
   {
     "id": "ode.second_order.forced",
-    "label": "Forced oscillations",
+    "label": "Oscilações forçadas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -665,7 +665,7 @@
   },
   {
     "id": "ode.first_order.homogeneous_substitution",
-    "label": "Homogeneous substitutions for first-order ODEs",
+    "label": "Substituições homogêneas para EDOs de primeira ordem",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -679,7 +679,7 @@
   },
   {
     "id": "ode.first_order.clairaut",
-    "label": "Clairaut equations",
+    "label": "Equações de Clairaut",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -693,7 +693,7 @@
   },
   {
     "id": "ode.first_order.riccati",
-    "label": "Riccati equations",
+    "label": "Equações de Riccati",
     "domain": "differential_equations",
     "subdomain": "differential_equations.first_order",
     "grading_type": "numeric",
@@ -707,7 +707,7 @@
   },
   {
     "id": "ode.transforms.inverse_laplace",
-    "label": "Inverse Laplace transforms",
+    "label": "Transformadas de Laplace inversas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -721,7 +721,7 @@
   },
   {
     "id": "ode.transforms.derivative",
-    "label": "Laplace transform of derivatives",
+    "label": "Transformada de Laplace de derivadas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -735,7 +735,7 @@
   },
   {
     "id": "ode.transforms.periodic",
-    "label": "Laplace transforms of periodic functions",
+    "label": "Transformadas de Laplace de funções periódicas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -750,7 +750,7 @@
   },
   {
     "id": "ode.transforms.initial_final",
-    "label": "Initial and final value theorems",
+    "label": "Teoremas do valor inicial e final",
     "domain": "differential_equations",
     "subdomain": "differential_equations.transforms",
     "grading_type": "numeric",
@@ -764,7 +764,7 @@
   },
   {
     "id": "ode.second_order.frobenius",
-    "label": "The Frobenius method",
+    "label": "O método de Frobenius",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -778,7 +778,7 @@
   },
   {
     "id": "ode.second_order.bessel",
-    "label": "Bessel functions",
+    "label": "Funções de Bessel",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -792,7 +792,7 @@
   },
   {
     "id": "ode.second_order.legendre",
-    "label": "Legendre polynomials",
+    "label": "Polinômios de Legendre",
     "domain": "differential_equations",
     "subdomain": "differential_equations.second_order",
     "grading_type": "numeric",
@@ -806,7 +806,7 @@
   },
   {
     "id": "ode.numerical.multistep",
-    "label": "Multistep methods",
+    "label": "Métodos de passos múltiplos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -820,7 +820,7 @@
   },
   {
     "id": "ode.numerical.rkf",
-    "label": "Runge-Kutta-Fehlberg methods",
+    "label": "Métodos de Runge-Kutta-Fehlberg",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -834,7 +834,7 @@
   },
   {
     "id": "ode.numerical.implicit",
-    "label": "Implicit Euler and stiff equations",
+    "label": "Euler implícito e equações rígidas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.numerical",
     "grading_type": "numeric",
@@ -848,7 +848,7 @@
   },
   {
     "id": "ode.boundary.shooting",
-    "label": "The shooting method",
+    "label": "O método do tiro",
     "domain": "differential_equations",
     "subdomain": "differential_equations.boundary",
     "grading_type": "numeric",
@@ -862,7 +862,7 @@
   },
   {
     "id": "ode.boundary.finite_difference",
-    "label": "Finite-difference methods for boundary-value problems",
+    "label": "Métodos de diferenças finitas para problemas de contorno",
     "domain": "differential_equations",
     "subdomain": "differential_equations.boundary",
     "grading_type": "numeric",
@@ -876,7 +876,7 @@
   },
   {
     "id": "ode.integral.fredholm",
-    "label": "Fredholm integral equations",
+    "label": "Equações integrais de Fredholm",
     "domain": "differential_equations",
     "subdomain": "differential_equations.integral",
     "grading_type": "numeric",
@@ -890,7 +890,7 @@
   },
   {
     "id": "ode.basics.delay",
-    "label": "Delay differential equations",
+    "label": "Equações diferenciais com retardo",
     "domain": "differential_equations",
     "subdomain": "differential_equations.basics",
     "grading_type": "numeric",
@@ -904,7 +904,7 @@
   },
   {
     "id": "ode.nonlinear.perturbation",
-    "label": "Perturbation methods",
+    "label": "Métodos de perturbação",
     "domain": "differential_equations",
     "subdomain": "differential_equations.nonlinear",
     "grading_type": "numeric",
@@ -918,7 +918,7 @@
   },
   {
     "id": "ode.pde.duhamel",
-    "label": "Duhamel's principle",
+    "label": "Princípio de Duhamel",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -933,7 +933,7 @@
   },
   {
     "id": "ode.pde.images",
-    "label": "The method of images",
+    "label": "O método das imagens",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde",
     "grading_type": "numeric",
@@ -947,7 +947,7 @@
   },
   {
     "id": "ode.pde.well_posed",
-    "label": "Well-posed problems",
+    "label": "Problemas bem postos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -967,7 +967,7 @@
   },
   {
     "id": "ode.pde.energy_method",
-    "label": "Energy methods for parabolic equations",
+    "label": "Métodos de energia para equações parabólicas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -987,7 +987,7 @@
   },
   {
     "id": "ode.pde.maximum_principle",
-    "label": "The parabolic maximum principle",
+    "label": "O princípio do máximo parabólico",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1007,7 +1007,7 @@
   },
   {
     "id": "ode.pde.heat_kernel",
-    "label": "The heat kernel",
+    "label": "O núcleo do calor",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1027,7 +1027,7 @@
   },
   {
     "id": "ode.pde.green_identity",
-    "label": "Green's identities for the Laplacian",
+    "label": "Identidades de Green para o laplaciano",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1047,7 +1047,7 @@
   },
   {
     "id": "ode.pde.harmonic_mean",
-    "label": "The harmonic mean value property",
+    "label": "A propriedade do valor médio para funções harmônicas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1067,7 +1067,7 @@
   },
   {
     "id": "ode.pde.polar_separation",
-    "label": "Separation in polar coordinates",
+    "label": "Separação de variáveis em coordenadas polares",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1087,7 +1087,7 @@
   },
   {
     "id": "ode.pde.spherical_harmonics",
-    "label": "Spherical harmonics",
+    "label": "Harmônicos esféricos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1107,7 +1107,7 @@
   },
   {
     "id": "ode.pde.weak_solution",
-    "label": "Weak solutions",
+    "label": "Soluções fracas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1127,7 +1127,7 @@
   },
   {
     "id": "ode.pde.characteristics_nd",
-    "label": "Characteristics in higher dimensions",
+    "label": "Características em dimensões superiores",
     "domain": "differential_equations",
     "subdomain": "differential_equations.pde_theory",
     "grading_type": "numeric",
@@ -1147,7 +1147,7 @@
   },
   {
     "id": "ode.dynamical.vector_field",
-    "label": "Vector fields and flows",
+    "label": "Campos vetoriais e fluxos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1167,7 +1167,7 @@
   },
   {
     "id": "ode.dynamical.nullcline",
-    "label": "Nullclines",
+    "label": "Nulclinas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1186,7 +1186,7 @@
   },
   {
     "id": "ode.dynamical.linearisation",
-    "label": "Linearisation at a fixed point",
+    "label": "Linearização em um ponto fixo",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1206,7 +1206,7 @@
   },
   {
     "id": "ode.dynamical.hartman_grobman",
-    "label": "The Hartman-Grobman theorem",
+    "label": "O teorema de Hartman-Grobman",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "ode.dynamical.limit_cycle",
-    "label": "Limit cycles",
+    "label": "Ciclos limite",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1245,7 +1245,7 @@
   },
   {
     "id": "ode.dynamical.poincare_bendixson",
-    "label": "The Poincare-Bendixson theorem",
+    "label": "O teorema de Poincaré-Bendixson",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1264,7 +1264,7 @@
   },
   {
     "id": "ode.dynamical.lyapunov_exponent",
-    "label": "Lyapunov exponents",
+    "label": "Expoentes de Lyapunov",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1284,7 +1284,7 @@
   },
   {
     "id": "ode.dynamical.invariant_manifold",
-    "label": "Invariant manifolds",
+    "label": "Variedades invariantes",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1303,7 +1303,7 @@
   },
   {
     "id": "ode.dynamical.hamiltonian",
-    "label": "Hamiltonian systems",
+    "label": "Sistemas hamiltonianos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1323,7 +1323,7 @@
   },
   {
     "id": "ode.dynamical.gradient_flow",
-    "label": "Gradient flows",
+    "label": "Fluxos de gradiente",
     "domain": "differential_equations",
     "subdomain": "differential_equations.dynamical",
     "grading_type": "numeric",
@@ -1342,7 +1342,7 @@
   },
   {
     "id": "ode.asymptotic.regular",
-    "label": "Regular perturbation",
+    "label": "Perturbação regular",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1362,7 +1362,7 @@
   },
   {
     "id": "ode.asymptotic.singular",
-    "label": "Singular perturbation",
+    "label": "Perturbação singular",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1382,7 +1382,7 @@
   },
   {
     "id": "ode.asymptotic.boundary_layer",
-    "label": "Boundary layers",
+    "label": "Camadas limite",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1402,7 +1402,7 @@
   },
   {
     "id": "ode.asymptotic.matched",
-    "label": "Matched asymptotic expansions",
+    "label": "Expansões assintóticas combinadas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1421,7 +1421,7 @@
   },
   {
     "id": "ode.asymptotic.multiple_scales",
-    "label": "The method of multiple scales",
+    "label": "O método das escalas múltiplas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "ode.asymptotic.wkb",
-    "label": "The WKB approximation",
+    "label": "A aproximação WKB",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1461,7 +1461,7 @@
   },
   {
     "id": "ode.asymptotic.dominant_balance",
-    "label": "Dominant balance",
+    "label": "Balanço dominante",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1480,7 +1480,7 @@
   },
   {
     "id": "ode.asymptotic.lindstedt",
-    "label": "The Poincare-Lindstedt method",
+    "label": "O método de Poincaré-Lindstedt",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1499,7 +1499,7 @@
   },
   {
     "id": "ode.asymptotic.averaging",
-    "label": "Averaging",
+    "label": "Média assintótica",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1519,7 +1519,7 @@
   },
   {
     "id": "ode.asymptotic.adiabatic",
-    "label": "Adiabatic invariants",
+    "label": "Invariantes adiabáticos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.asymptotics",
     "grading_type": "numeric",
@@ -1538,7 +1538,7 @@
   },
   {
     "id": "ode.stiff.ratio",
-    "label": "The stiffness ratio",
+    "label": "A razão de rigidez",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1558,7 +1558,7 @@
   },
   {
     "id": "ode.stiff.a_stability",
-    "label": "A-stability",
+    "label": "Estabilidade A",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1577,7 +1577,7 @@
   },
   {
     "id": "ode.stiff.l_stability",
-    "label": "L-stability",
+    "label": "Estabilidade L",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1596,7 +1596,7 @@
   },
   {
     "id": "ode.stiff.trapezoidal",
-    "label": "The trapezoidal rule",
+    "label": "Regra trapezoidal",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "ode.stiff.bdf",
-    "label": "Backward differentiation formulas",
+    "label": "Fórmulas de diferenciação regressiva",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1636,7 +1636,7 @@
   },
   {
     "id": "ode.stiff.rosenbrock",
-    "label": "Rosenbrock methods",
+    "label": "Métodos de Rosenbrock",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1656,7 +1656,7 @@
   },
   {
     "id": "ode.stiff.stability_region",
-    "label": "Stability regions",
+    "label": "Regiões de estabilidade",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1675,7 +1675,7 @@
   },
   {
     "id": "ode.stiff.step_control",
-    "label": "Step-size control",
+    "label": "Controle do tamanho do passo",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1694,7 +1694,7 @@
   },
   {
     "id": "ode.stiff.dae_index",
-    "label": "Differential-algebraic equations",
+    "label": "Equações diferenciais algébricas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1713,7 +1713,7 @@
   },
   {
     "id": "ode.stiff.symplectic",
-    "label": "Symplectic integrators",
+    "label": "Integradores simpléticos",
     "domain": "differential_equations",
     "subdomain": "differential_equations.stiff",
     "grading_type": "numeric",
@@ -1733,7 +1733,7 @@
   },
   {
     "id": "ode.variational.functional",
-    "label": "Functionals and variations",
+    "label": "Funcionais e variações",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "ode.variational.euler_lagrange",
-    "label": "The variational Euler-Lagrange equation",
+    "label": "A equação variacional de Euler-Lagrange",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1772,7 +1772,7 @@
   },
   {
     "id": "ode.variational.natural_bc",
-    "label": "Natural boundary conditions",
+    "label": "Condições de contorno naturais",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1791,7 +1791,7 @@
   },
   {
     "id": "ode.variational.legendre",
-    "label": "The Legendre transform",
+    "label": "A transformada de Legendre",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1810,7 +1810,7 @@
   },
   {
     "id": "ode.variational.hamilton_equations",
-    "label": "Hamilton's equations",
+    "label": "As equações de Hamilton",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1830,7 +1830,7 @@
   },
   {
     "id": "ode.variational.noether",
-    "label": "Noether's theorem",
+    "label": "O teorema de Noether",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "ode.variational.geodesic",
-    "label": "Geodesic equations",
+    "label": "Equações geodésicas",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1868,7 +1868,7 @@
   },
   {
     "id": "ode.variational.brachistochrone",
-    "label": "The brachistochrone",
+    "label": "A braquistócrona",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1887,7 +1887,7 @@
   },
   {
     "id": "ode.variational.isoperimetric",
-    "label": "The isoperimetric problem",
+    "label": "O problema isoperimétrico",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1906,7 +1906,7 @@
   },
   {
     "id": "ode.variational.second_variation",
-    "label": "The second variation",
+    "label": "A segunda variação",
     "domain": "differential_equations",
     "subdomain": "differential_equations.variational",
     "grading_type": "numeric",
@@ -1926,7 +1926,7 @@
   },
   {
     "id": "ode.systems.coupled",
-    "label": "Coupled oscillators",
+    "label": "Osciladores acoplados",
     "domain": "differential_equations",
     "subdomain": "differential_equations.systems",
     "grading_type": "numeric",
@@ -1945,7 +1945,7 @@
   },
   {
     "id": "ode.boundary.eigenfunction",
-    "label": "Eigenfunction expansions",
+    "label": "Expansões em autofunções",
     "domain": "differential_equations",
     "subdomain": "differential_equations.boundary",
     "grading_type": "numeric",
@@ -1964,7 +1964,7 @@
   },
   {
     "id": "ode.integral.resolvent",
-    "label": "Resolvent kernels",
+    "label": "Núcleos resolventes",
     "domain": "differential_equations",
     "subdomain": "differential_equations.integral",
     "grading_type": "numeric",
@@ -1983,7 +1983,7 @@
   },
   {
     "id": "ode.nonlinear.hopf",
-    "label": "The Hopf bifurcation",
+    "label": "A bifurcação de Hopf",
     "domain": "differential_equations",
     "subdomain": "differential_equations.nonlinear",
     "grading_type": "numeric",

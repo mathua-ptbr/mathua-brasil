@@ -1,33 +1,33 @@
-# Local Compactness
+# Compacidade Local
 
-**Locally compact:** $X$ is locally compact if every $x$ has a compact neighbourhood, meaning a compact set containing a neighbourhood of $x$. Every compact space is locally compact; $\mathbb{R}^n$ is locally compact via closed balls.
+**Localmente compacto:** $X$ é localmente compacto se todo $x$ tem uma vizinhança compacta, ou seja, um conjunto compacto que contém uma vizinhança de $x$. Todo espaço compacto é localmente compacto; $\mathbb{R}^n$ é localmente compacto por meio de bolas fechadas.
 
-## Worked: the line is locally compact
+## Resolvido: a reta é localmente compacta
 
-Find a compact neighbourhood of $x$ in $\mathbb{R}$:
+Encontre uma vizinhança compacta de $x$ em $\mathbb{R}$:
 
-1. Take the closed interval $[x-e, x+e]$ for any small positive $e$.
-2. It contains the open interval $(x-e, x+e)$, a neighbourhood of $x$.
-3. It is closed and bounded, hence compact by Heine-Borel.
+1. Tome o intervalo fechado $[x-e, x+e]$ para qualquer $e$ positivo pequeno.
+2. Ele contém o intervalo aberto $(x-e, x+e)$, uma vizinhança de $x$.
+3. Ele é fechado e limitado, logo compacto pelo teorema de Heine-Borel.
 
-So every real point sits inside a compact neighbourhood, and the same closed-ball argument works in $\mathbb{R}^n$.
+Assim, todo ponto real está dentro de uma vizinhança compacta, e o mesmo argumento da bola fechada funciona em $\mathbb{R}^n$.
 
-## Worked: the rationals are not
+## Resolvido: os racionais não são
 
-Try to find a compact neighbourhood of 0 in $\mathbb{Q}$:
+Tente encontrar uma vizinhança compacta de 0 em $\mathbb{Q}$:
 
-1. Any neighbourhood in $\mathbb{Q}$ looks like $(-e, e)$ intersected with $\mathbb{Q}$.
-2. Its closure in $\mathbb{R}$ is $[-e, e]$, which adds irrationals outside $\mathbb{Q}$.
-3. So no $\mathbb{Q}$-neighbourhood has compact closure inside $\mathbb{Q}$: local compactness fails at every point.
+1. Qualquer vizinhança em $\mathbb{Q}$ tem a forma $(-e, e)$ intersectado com $\mathbb{Q}$.
+2. Seu fecho em $\mathbb{R}$ é $[-e, e]$, que acrescenta irracionais fora de $\mathbb{Q}$.
+3. Logo nenhuma vizinhança em $\mathbb{Q}$ tem fecho compacto dentro de $\mathbb{Q}$: a compacidade local falha em todo ponto.
 
-So $\mathbb{Q}$ is nowhere locally compact; completeness of the ambient space matters.
+Assim, $\mathbb{Q}$ não é localmente compacto em nenhum ponto; a completude do espaço ambiente importa.
 
-## Worked: one-point compactification
+## Resolvido: compactificação por um ponto
 
-Compactify a locally compact Hausdorff $X$:
+Compactifique um espaço de Hausdorff $X$ localmente compacto:
 
-1. Add one point at infinity, with neighbourhoods of infinity being complements of compact sets.
-2. The result $X$ union $\{\infty\}$ is compact Hausdorff containing $X$ densely.
-3. For instance $\mathbb{R}$ union $\{\infty\}$ is homeomorphic to $S^1$.
+1. Acrescente um ponto no infinito, com as vizinhanças do infinito sendo os complementos de conjuntos compactos.
+2. O resultado $X$ união $\{\infty\}$ é Hausdorff compacto e contém $X$ de forma densa.
+3. Por exemplo, $\mathbb{R}$ união $\{\infty\}$ é homeomorfo a $S^1$.
 
-So local compactness is exactly what lets a space grow by one point into a compact Hausdorff space.
+Assim, a compacidade local é exatamente o que permite a um espaço crescer por um ponto e se tornar um espaço de Hausdorff compacto.

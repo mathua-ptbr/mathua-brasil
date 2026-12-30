@@ -1,23 +1,23 @@
-# Precision
+# Precisão
 
-## Of the positives predicted
+## Das previsões positivas
 
-Precision is the fraction of the cases the model called positive that really are positive:
+A precisão é a fração dos casos que o modelo classificou como positivos e que realmente são positivos:
 
 \[
-\frac{\text{true positives}}{\text{true positives} + \text{false positives}}.
+\frac{\text{verdadeiros positivos}}{\text{verdadeiros positivos} + \text{falsos positivos}}.
 \]
 
-With 60 true positives and 20 false positives it is 60 over 80, which is 75 percent.
+Com 60 verdadeiros positivos e 20 falsos positivos, é 60 sobre 80, o que dá 75 por cento.
 
-## The cost it measures
+## O custo que ela mede
 
-Precision answers how much a positive prediction can be trusted. It is the metric to report when a false positive is expensive: a spam filter that discards real mail, a fraud flag that freezes a legitimate account, a medical test that leads to an unnecessary procedure.
+A precisão responde o quanto uma previsão positiva pode ser confiável. É a métrica a relatar quando um falso positivo é caro: um filtro de spam que descarta e-mails reais, um alerta de fraude que bloqueia uma conta legítima, um teste médico que leva a um procedimento desnecessário.
 
-A model can raise precision by predicting positive only when it is very sure, which is exactly what lowers recall.
+Um modelo pode aumentar a precisão prevendo positivo apenas quando tem muita certeza, o que é exatamente o que reduz a revocação.
 
-## Trading against recall
+## Trocando com a revocação
 
-Precision and recall move in opposite directions as the decision threshold moves, and the choice between them is a statement about which error costs more rather than a property of the model.
+Precisão e revocação se movem em direções opostas conforme o limiar de decisão se desloca, e a escolha entre elas é uma afirmação sobre qual erro custa mais, e não uma propriedade do modelo.
 
-The trade is summarised by the F1 score, the harmonic mean of the two, which is high only when both are high. Quoting one without the other is the most common way a classification result is made to look better than it is.
+A troca é resumida pelo escore F1, a média harmônica das duas, que é alta apenas quando ambas são altas. Citar uma sem a outra é a forma mais comum de fazer um resultado de classificação parecer melhor do que realmente é.

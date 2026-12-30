@@ -1,37 +1,37 @@
-# Vanishing ideals and ideal-variety correspondence
+# Ideais de anulamento e correspondência ideal-variedade
 
-The operators V and I form a Galois connection between subsets of affine space and ideals of the polynomial ring. Over an algebraically closed field the connection restricts to an order-reversing bijection between affine algebraic sets and radical ideals. This dictionary is the central structural result of classical affine geometry and it turns questions about subvarieties and unions into questions about prime and radical ideals.
+Os operadores V e I formam uma conexão de Galois entre subconjuntos do espaço afim e ideais do anel de polinômios. Sobre um corpo algebricamente fechado, a conexão se restringe a uma bijeção que inverte a ordem entre conjuntos algébricos afins e ideais radicais. Esse dicionário é o resultado estrutural central da geometria afim clássica e transforma perguntas sobre subvariedades e uniões em perguntas sobre ideais primos e radicais.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $R=k[x_1,\dots,x_n]$ over a field $k$. For a subset $A\subset k^n$ define its vanishing ideal
-$$I(A)=\{f\in R:f(P)=0\text{ for every }P\in A\},$$
-and for $J\subset R$ define $V(J)=\{P\in k^n:f(P)=0\text{ for all }f\in J\}$.
+Seja $R=k[x_1,\dots,x_n]$ sobre um corpo $k$. Para um subconjunto $A\subset k^n$, defina seu ideal de anulamento
+$$I(A)=\{f\in R:f(P)=0\text{ para todo }P\in A\},$$
+e para $J\subset R$ defina $V(J)=\{P\in k^n:f(P)=0\text{ para todo }f\in J\}$.
 
-**Definition.** The operators $V$ and $I$ are inclusion-reversing: $A\subset B$ implies $I(B)\subset I(A)$ and $J\subset K$ implies $V(K)\subset V(J)$. Moreover for every $A$ and every ideal $J$ one has
+**Definição.** Os operadores $V$ e $I$ invertem a inclusão: $A\subset B$ implica $I(B)\subset I(A)$ e $J\subset K$ implica $V(K)\subset V(J)$. Além disso, para todo $A$ e todo ideal $J$ tem-se
 $$A\subset V(I(A)),\qquad J\subset I(V(J)),$$
-with equality $V(I(A))=V(A)$ when $A$ is affine algebraic and $I(V(J))=\sqrt{J}$ when $k$ is algebraically closed.
+com igualdade $V(I(A))=V(A)$ quando $A$ é algébrico afim e $I(V(J))=\sqrt{J}$ quando $k$ é algebricamente fechado.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem (Ideal-variety correspondence).** Let $k$ be algebraically closed. The maps $V$ and $I$ give mutually inverse, order-reversing bijections
-$$\{\text{affine algebraic sets }X\subset k^n\}\longleftrightarrow\{\text{radical ideals }J\subset k[x_1,\dots,x_n]\}.$$
-Under this bijection irreducible algebraic sets correspond to prime ideals, points correspond to maximal ideals and finite unions correspond to intersections of ideals.
+**Teorema (Correspondência ideal-variedade).** Seja $k$ algebricamente fechado. As aplicações $V$ e $I$ fornecem bijeções mutuamente inversas que invertem a ordem
+$$\{\text{conjuntos algébricos afins }X\subset k^n\}\longleftrightarrow\{\text{ideais radicais }J\subset k[x_1,\dots,x_n]\}.$$
+Sob essa bijeção, conjuntos algébricos irredutíveis correspondem a ideais primos, pontos correspondem a ideais maximais e uniões finitas correspondem a interseções de ideais.
 
-**Proof sketch.** Start with a radical ideal $J=\sqrt{J}$. The strong Nullstellensatz gives $I(V(J))=\sqrt{J}=J$, so $I\circ V$ is the identity on radical ideals. For an affine algebraic set $X=V(J)$ one has $V(I(X))=V(I(V(J)))=V(J)=X$, so $V\circ I$ is the identity on algebraic sets. Order reversal is immediate from the definitions. A prime ideal $\mathfrak{p}$ gives an irreducible set because $V(\mathfrak{p})=V(\mathfrak{a})\cup V(\mathfrak{b})=V(\mathfrak{a}\cap\mathfrak{b})$ forces $\mathfrak{p}\supset\mathfrak{a}\cap\mathfrak{b}$ and hence $\mathfrak{p}$ contains either $\mathfrak{a}$ or $\mathfrak{b}$. This derivation explains why the correspondence is exact only after taking radicals.
+**Esboço da demonstração.** Comece com um ideal radical $J=\sqrt{J}$. O Nullstellensatz forte fornece $I(V(J))=\sqrt{J}=J$, logo $I\circ V$ é a identidade sobre ideais radicais. Para um conjunto algébrico afim $X=V(J)$ tem-se $V(I(X))=V(I(V(J)))=V(J)=X$, logo $V\circ I$ é a identidade sobre conjuntos algébricos. A inversão da ordem é imediata a partir das definições. Um ideal primo $\mathfrak{p}$ fornece um conjunto irredutível porque $V(\mathfrak{p})=V(\mathfrak{a})\cup V(\mathfrak{b})=V(\mathfrak{a}\cap\mathfrak{b})$ força $\mathfrak{p}\supset\mathfrak{a}\cap\mathfrak{b}$ e, portanto, $\mathfrak{p}$ contém $\mathfrak{a}$ ou $\mathfrak{b}$. Essa dedução explica por que a correspondência só é exata após tomar radicais.
 
-Intersections of ideals correspond to finite unions because $V(J\cap K)=V(JK)=V(J)\cup V(K)$ over any field.
+Interseções de ideais correspondem a uniões finitas porque $V(J\cap K)=V(JK)=V(J)\cup V(K)$ sobre qualquer corpo.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Take two points $X=\{1,2\}\subset\mathbb{A}^1_{\mathbb{C}}$. A polynomial vanishes at both points exactly when it is divisible by $(x-1)(x-2)=x^2-3x+2$, so
+**Exemplo resolvido.** Tome dois pontos $X=\{1,2\}\subset\mathbb{A}^1_{\mathbb{C}}$. Um polinômio se anula em ambos os pontos exatamente quando é divisível por $(x-1)(x-2)=x^2-3x+2$, logo
 $$I(X)=(x^2-3x+2).$$
-This ideal is radical and its zero set is indeed $\{1,2\}$. In $\mathbb{C}[x,y]$ the parabola $V(y-x^2)$ has vanishing ideal $(y-x^2)$ because $y-x^2$ is irreducible and hence prime. The correspondence sends the point $(0,0)$ to the maximal ideal $(x,y)$.
+Esse ideal é radical e seu conjunto de zeros é de fato $\{1,2\}$. Em $\mathbb{C}[x,y]$, a parábola $V(y-x^2)$ tem ideal de anulamento $(y-x^2)$ porque $y-x^2$ é irredutível e, portanto, primo. A correspondência envia o ponto $(0,0)$ ao ideal maximal $(x,y)$.
 
-**Counterexample.** Over an algebraically closed field the ideals $(x)$ and $(x^2)$ in $k[x]$ have the same zero set $\{0\}$, yet they are distinct and only $(x)$ is radical. Thus the correspondence genuinely needs radical ideals and is not a bijection on all ideals. Over $\mathbb{R}$ the ideal $(x^2+1)$ is radical with empty zero set, showing that algebraic closure is essential even for radical ideals.
+**Contraexemplo.** Sobre um corpo algebricamente fechado, os ideais $(x)$ e $(x^2)$ em $k[x]$ têm o mesmo conjunto de zeros $\{0\}$, mas são distintos e apenas $(x)$ é radical. Assim, a correspondência realmente precisa de ideais radicais e não é uma bijeção sobre todos os ideais. Sobre $\mathbb{R}$, o ideal $(x^2+1)$ é radical com conjunto de zeros vazio, mostrando que o fechamento algébrico é essencial mesmo para ideais radicais.
 
-**Common mistake.** Students often reverse the operations of ideals and varieties. The correct identities are $V(I+J)=V(I)\cap V(J)$ and $V(I\cap J)=V(I)\cup V(J)$, the latter because $IJ\subset I\cap J\subset I,J$ and $V(IJ)=V(I)\cup V(J)$. Replacing $I\cap J$ by $I+J$ when translating ideal sums into geometric intersections produces inclusion errors that can hide extra components.
+**Erro comum.** Os estudantes frequentemente invertem as operações de ideais e variedades. As identidades corretas são $V(I+J)=V(I)\cap V(J)$ e $V(I\cap J)=V(I)\cup V(J)$, esta última porque $IJ\subset I\cap J\subset I,J$ e $V(IJ)=V(I)\cup V(J)$. Substituir $I\cap J$ por $I+J$ ao traduzir somas de ideais em interseções geométricas produz erros de inclusão que podem ocultar componentes extras.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on coordinate rings of affine varieties and affine algebraic sets. It feeds the Nullstellensatz, irreducible components and coordinate ring computations.
+Esta aula se apoia em anéis de coordenadas de variedades afins e conjuntos algébricos afins. Ela alimenta o Nullstellensatz, componentes irredutíveis e cálculos de anéis de coordenadas.

@@ -1,15 +1,15 @@
-# Existence and Uniqueness of Solutions
+# Existência e Unicidade de Soluções
 
-An initial value problem asks for a solution that passes through a given point. The existence and uniqueness theorem gives conditions under which that solution is guaranteed to exist and to be the only one near the point.
+Um problema de valor inicial pede uma solução que passa por um ponto dado. O teorema de existência e unicidade fornece condições sob as quais essa solução tem existência garantida e é a única nas proximidades do ponto.
 
-## The existence and uniqueness theorem
+## O teorema de existência e unicidade
 
-Consider $y' = f(x,y)$ with $y(x_0) = y_0$. Suppose $f$ and $\partial f/\partial y$ are continuous on a rectangle containing $(x_0,y_0)$. Then there is an interval around $x_0$ on which a solution exists, and the solution is unique on that interval.
+Considere $y' = f(x,y)$ com $y(x_0) = y_0$. Suponha que $f$ e $\partial f/\partial y$ sejam contínuas em um retângulo que contém $(x_0,y_0)$. Então existe um intervalo em torno de $x_0$ no qual uma solução existe, e a solução é única nesse intervalo.
 
-## Checking continuity
+## Verificando a continuidade
 
-Check both functions at the initial point and on a small rectangle around it. For $y' = \sqrt{y-a}$ with $y_0 > a$, the right-hand side is continuous near the point. Its $y$-partial is $1/(2\sqrt{y-a})$, which is also continuous when $y > a$. If $y_0 = a$, the partial derivative is undefined, so the theorem gives no conclusion.
+Verifique ambas as funções no ponto inicial e em um pequeno retângulo em torno dele. Para $y' = \sqrt{y-a}$ com $y_0 > a$, o lado direito é contínuo nas proximidades do ponto. Sua derivada parcial em relação a $y$ é $1/(2\sqrt{y-a})$, que também é contínua quando $y > a$. Se $y_0 = a$, a derivada parcial não está definida, então o teorema não fornece conclusão.
 
-## When the theorem does not apply
+## Quando o teorema não se aplica
 
-Failure of the hypotheses does not prove that a solution fails to exist or that it is nonunique. It only means the theorem cannot decide the question. For $y' = \sqrt{y}$ with $y(0)=0$, the right-hand side is continuous but its $y$-partial is not continuous at the initial point. Solutions still exist, and uniqueness needs a separate argument.
+A falha das hipóteses não prova que uma solução deixa de existir ou que ela não é única. Significa apenas que o teorema não pode decidir a questão. Para $y' = \sqrt{y}$ com $y(0)=0$, o lado direito é contínuo, mas sua derivada parcial em relação a $y$ não é contínua no ponto inicial. Ainda assim existem soluções, e a unicidade exige um argumento separado.

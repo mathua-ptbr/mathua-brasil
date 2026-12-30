@@ -1,59 +1,59 @@
 [
   {
-    "label": "Linearization idea",
+    "label": "Ideia de linearização",
     "section": "",
     "subgoals": [
-      "Replace f near a by its tangent line",
-      "Write L(x) = f(a) + f'(a)(x-a)",
-      "Check sqrt(x) at 4 gives 2 + (x-4)/4"
+      "Substituir f perto de a pela sua reta tangente",
+      "Escrever L(x) = f(a) + f'(a)(x-a)",
+      "Verificar que sqrt(x) em 4 dá 2 + (x-4)/4"
     ],
     "slice": {
-      "rule": "Near a point $a$, replace a function by its tangent line there. The linearization is $L(x) = f(a) + f'(a)(x-a)$. It is the best possible straight-line approximation at $a$, in the sense that it matches both value and slope.",
+      "rule": "Perto de um ponto $a$, substitua a função pela sua reta tangente nesse ponto. A linearização é $L(x) = f(a) + f'(a)(x-a)$. É a melhor aproximação por reta possível em $a$, no sentido de que coincide tanto com o valor quanto com a inclinação.",
       "examples": [
         {
-          "item": "$f(x)=\\sqrt{x}$ at $a=4$",
+          "item": "$f(x)=\\sqrt{x}$ em $a=4$",
           "says": "$L(x) = 2 + \\tfrac{1}{4}(x-4)$"
         },
         {
-          "item": "$f(x)=e^x$ at $a=0$",
+          "item": "$f(x)=e^x$ em $a=0$",
           "says": "$L(x) = 1 + x$"
         }
       ]
     }
   },
   {
-    "label": "Worked linear approximations",
+    "label": "Aproximações lineares resolvidas",
     "section": "",
     "subgoals": [
-      "Follow the tangent-line geometry",
-      "Evaluate L at nearby points",
-      "Check sqrt(1.1) approx 1.05"
+      "Acompanhar a geometria da reta tangente",
+      "Calcular L em pontos próximos",
+      "Verificar que sqrt(1,1) aprox 1,05"
     ],
     "slice": {
-      "rule": "To evaluate $L$ at a point, plug it into the line. For $\\sqrt{x}$ linearized at 4, $L(4.1) = 2 + 0.025 = 2.025$. The accuracy fades as you move away from $a$, because the curve's curvature takes over.",
+      "rule": "Para calcular $L$ em um ponto, substitua-o na reta. Para $\\sqrt{x}$ linearizada em 4, $L(4{,}1) = 2 + 0{,}025 = 2{,}025$. A precisão diminui conforme você se afasta de $a$, porque a curvatura da curva passa a dominar.",
       "examples": [
         {
-          "item": "$\\sqrt{1.1}$ via $L$ at 4",
-          "says": "not valid — 1.1 is far from $a=4$, so the approximation is poor"
+          "item": "$\\sqrt{1{,}1}$ via $L$ em 4",
+          "says": "não é válido — 1,1 está longe de $a=4$, então a aproximação é ruim"
         },
         {
-          "item": "$\\sqrt{4.1}$ via $L$ at 4",
-          "says": "$2.025$ — a good approximation"
+          "item": "$\\sqrt{4{,}1}$ via $L$ em 4",
+          "says": "$2{,}025$ — uma boa aproximação"
         }
       ],
-      "note": "Check the distance from $a$ before trusting the number."
+      "note": "Verifique a distância até $a$ antes de confiar no número."
     }
   },
   {
-    "label": "Linearization of exponentials",
+    "label": "Linearização de exponenciais",
     "section": "",
     "subgoals": [
-      "Linearize e^x at x = 0",
-      "Read off L(x) = 1 + x",
-      "Note accuracy fades far from a"
+      "Linearizar e^x em x = 0",
+      "Obter L(x) = 1 + x",
+      "Observar que a precisão diminui longe de a"
     ],
     "slice": {
-      "rule": "Linearizing $e^x$ at $x=0$ gives $L(x) = 1 + x$, since $f(0)=1$ and $f'(0)=1$. It is accurate near 0 and poor far from it: at $x=3$ it returns 4 against $e^3 \\approx 20$."
+      "rule": "Linearizar $e^x$ em $x=0$ dá $L(x) = 1 + x$, pois $f(0)=1$ e $f'(0)=1$. É precisa perto de 0 e ruim longe dele: em $x=3$ retorna 4 contra $e^3 \\approx 20$."
     }
   }
 ]

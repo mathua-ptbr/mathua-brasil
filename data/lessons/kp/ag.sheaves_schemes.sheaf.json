@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sheaf locality and gluing axioms",
-    "section": "Definitions and hypotheses",
+    "label": "Axiomas de localidade e colagem de feixes",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "State the locality and gluing axioms for a sheaf",
-      "Check that the empty open set has a unique section",
-      "Distinguish a sheaf from its underlying presheaf"
+      "Enunciar os axiomas de localidade e colagem para um feixe",
+      "Verificar que o aberto vazio tem seção única",
+      "Distinguir um feixe do pré-feixe subjacente"
     ]
   },
   {
-    "label": "Disjoint union decomposition and stalkwise isomorphism test",
-    "section": "Theorem and proof",
+    "label": "Decomposição em união disjunta e teste de isomorfismo por talos",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove sections on a disjoint union form a product",
-      "Show a morphism is an isomorphism iff all induced stalk maps are isomorphisms",
-      "Explain local lifting for sheaf surjectivity"
+      "Provar que as seções sobre uma união disjunta formam um produto",
+      "Mostrar que um morfismo é um isomorfismo se, e somente se, todos os mapas induzidos nos talos são isomorfismos",
+      "Explicar o levantamento local para a sobrejetividade de feixes"
     ]
   },
   {
-    "label": "Discrete sheaf sections and bounded function counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Seções de feixe discreto e contraexemplo com funções limitadas",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Count global sections of a sheaf on a two-point discrete space",
-      "Test bounded continuous functions over covering intervals",
-      "Identify why the glued function lies outside the bounded-function presheaf"
+      "Contar as seções globais de um feixe sobre um espaço discreto de dois pontos",
+      "Testar funções contínuas limitadas sobre intervalos de cobertura",
+      "Identificar por que a função colada está fora do pré-feixe das funções limitadas"
     ]
   }
 ]

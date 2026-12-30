@@ -1,19 +1,19 @@
 # Elastic net
 
-Elastic net studies elastic net combines L1 and L2 penalties so that selection and shrinkage happen together. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O elastic net estuda como o elastic net combina as penalidades L1 e L2, de modo que a seleção e a contração ocorram juntas. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada etapa.
 
-## The mixing denominator
+## O denominador de mistura
 
-The mixing denominator starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O denominador de mistura parte dos objetos que o definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir os números.
 
-## The soft threshold
+## O limiar suave
 
-The soft threshold carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O limiar suave realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique exatamente e mantenha os sinais e as dimensões consistentes.
 
-## The combined penalty
+## A penalidade combinada
 
-The combined penalty interprets the result and checks it against the definition. Compare with a second example and state what the answer means in elastic net.
+A penalidade combinada interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e diga o que a resposta significa no elastic net.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

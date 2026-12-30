@@ -1,29 +1,29 @@
 [
   {
-    "label": "Representable functors and representing objects",
-    "section": "Representable functors and representing objects",
+    "label": "Funtores representáveis e objetos representantes",
+    "section": "Functores representáveis e objetos que representam",
     "subgoals": [
-      "State the definition and hypotheses in representable functors and representing objects",
-      "Compute the finite count or construction in representable functors and representing objects",
-      "Test a boundary case or counterexample for representable functors and representing objects"
+      "Enunciar a definição e as hipóteses em funtores representáveis e objetos representantes",
+      "Calcular a contagem finita ou a construção em funtores representáveis e objetos representantes",
+      "Testar um caso limite ou contraexemplo para funtores representáveis e objetos representantes"
     ]
   },
   {
-    "label": "Yoneda counts natural transformations",
-    "section": "Yoneda counts natural transformations",
+    "label": "O lema de Yoneda conta transformações naturais",
+    "section": "Yoneda conta transformações naturais",
     "subgoals": [
-      "State the definition and hypotheses in yoneda counts natural transformations",
-      "Compute the finite count or construction in yoneda counts natural transformations",
-      "Test a boundary case or counterexample for yoneda counts natural transformations"
+      "Enunciar a definição e as hipóteses em o lema de Yoneda conta transformações naturais",
+      "Calcular a contagem finita ou a construção em o lema de Yoneda conta transformações naturais",
+      "Testar um caso limite ou contraexemplo para o lema de Yoneda conta transformações naturais"
     ]
   },
   {
-    "label": "Uniqueness of representing objects",
-    "section": "Uniqueness of representing objects",
+    "label": "Unicidade dos objetos representantes",
+    "section": "Unicidade dos objetos que representam",
     "subgoals": [
-      "State the definition and hypotheses in uniqueness of representing objects",
-      "Compute the finite count or construction in uniqueness of representing objects",
-      "Test a boundary case or counterexample for uniqueness of representing objects"
+      "Enunciar a definição e as hipóteses em unicidade dos objetos representantes",
+      "Calcular a contagem finita ou a construção em unicidade dos objetos representantes",
+      "Testar um caso limite ou contraexemplo para unicidade dos objetos representantes"
     ]
   }
 ]

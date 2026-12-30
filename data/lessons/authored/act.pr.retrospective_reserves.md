@@ -1,46 +1,46 @@
-# Retrospective reserves and equivalence equality
+# Reservas retrospectivas e igualdade de equivalência
 
-The retrospective reserve accumulates the premiums actually paid, minus benefits actually paid, from issue to the valuation date and divides by the surviving fund. Under the equivalence principle and consistent assumptions it equals the prospective reserve. The retrospective viewpoint is useful for analysis of surplus, policyholder dividends and the cost of insurance over a policy's history.
+A reserva retrospectiva acumula os prêmios efetivamente pagos, menos os benefícios efetivamente pagos, da emissão até a data de avaliação, e divide pelo fundo de sobreviventes. Sob o princípio da equivalência e hipóteses consistentes, ela é igual à reserva prospectiva. O ponto de vista retrospectivo é útil para a análise de excedentes, dividendos dos segurados e o custo do seguro ao longo da história de uma apólice.
 
-## Retrospective reserve from past premiums and benefits
+## Reserva retrospectiva a partir de prêmios e benefícios passados
 
-At duration $t$, past net premiums have present value at issue $P\ddot a_{x:\overline{t}|}$ and past death benefits have present value $B A^1_{x:\overline{t}|}$. Their difference is the accumulated fund attributable to the cohort. Dividing by the $t$-year pure endowment factor ${}_t E_x=v^t{}_t p_x$ converts the issue-date present value into an amount per survivor at duration $t$: ${}_tV^{\text{retro}}=(P\ddot a_{x:\overline{t}|}-B A^1_{x:\overline{t}|})/{}_t E_x$. With $P=2{,}500$, past annuity-due 5, $B=100{,}000$, past term insurance 0.03 and ${}_t E_x=0.60$, this is $(12{,}500-3{,}000)/0.60=15{,}833.33$.
+Na duração $t$, os prêmios líquidos passados têm valor presente na emissão $P\ddot a_{x:\overline{t}|}$ e os benefícios de morte passados têm valor presente $B A^1_{x:\overline{t}|}$. A diferença entre eles é o fundo acumulado atribuível à coorte. Dividir pelo fator de dote puro de $t$ anos ${}_t E_x=v^t{}_t p_x$ converte o valor presente na data de emissão em um valor por sobrevivente na duração $t$: ${}_tV^{\text{retro}}=(P\ddot a_{x:\overline{t}|}-B A^1_{x:\overline{t}|})/{}_t E_x$. Com $P=2.500$, anuidade antecipada passada 5, $B=100.000$, seguro temporário passado 0,03 e ${}_t E_x=0,60$, isso é $(12.500-3.000)/0,60=15.833,33$.
 
-## t-year pure endowment factor
+## Fator de dote puro de t anos
 
-The divisor ${}_t E_x=v^t{}_t p_x$ is the present value of one unit payable at duration $t$ contingent on survival, also called the pure endowment factor. It discounts for $t$ years and multiplies by the probability of surviving from issue to $t$. Under constant annual survival $p$ and interest $i$, ${}_t E_x=(pv)^t$. With $p=0.9$, $i=0.05$ and $t=5$, $pv=6/7$ and ${}_5 E_x=(6/7)^5=0.462664$. The factor is always between zero and one for $p<1$ and $i>0$.
+O divisor ${}_t E_x=v^t{}_t p_x$ é o valor presente de uma unidade pagável na duração $t$ condicionada à sobrevivência, também chamado de fator de dote puro. Ele desconta por $t$ anos e multiplica pela probabilidade de sobreviver da emissão até $t$. Sob sobrevivência anual constante $p$ e juros $i$, ${}_t E_x=(pv)^t$. Com $p=0,9$, $i=0,05$ e $t=5$, $pv=6/7$ e ${}_5 E_x=(6/7)^5=0,462664$. O fator está sempre entre zero e um para $p<1$ e $i>0$.
 
-## Accumulated premiums per survivor
+## Prêmios acumulados por sobrevivente
 
-The accumulated value per survivor of past premiums alone is $P\ddot a_{x:\overline{t}|}(1+i)^t/{}_t p_x$, because multiplying the issue-date present value by $(1+i)^t$ moves it to duration $t$ and dividing by survival probability expresses it per surviving policy. With $P=2{,}500$, past annuity-due 5, $i=0.05$ and survival probability 0.90, the accumulated premiums per survivor are $2{,}500(5)(1.05)^5/0.90=12{,}500(1.276282)/0.90=17{,}726.13$. Subtracting the accumulated cost of past death benefits per survivor gives the retrospective reserve; equality with the prospective reserve holds when the premium satisfies equivalence at issue.
+O valor acumulado por sobrevivente apenas dos prêmios passados é $P\ddot a_{x:\overline{t}|}(1+i)^t/{}_t p_x$, pois multiplicar o valor presente na data de emissão por $(1+i)^t$ o desloca para a duração $t$ e dividir pela probabilidade de sobrevivência o expressa por apólice sobrevivente. Com $P=2.500$, anuidade antecipada passada 5, $i=0,05$ e probabilidade de sobrevivência 0,90, os prêmios acumulados por sobrevivente são $2.500(5)(1,05)^5/0,90=12.500(1,276282)/0,90=17.726,13$. Subtrair o custo acumulado dos benefícios de morte passados por sobrevivente fornece a reserva retrospectiva; a igualdade com a reserva prospectiva vale quando o prêmio satisfaz a equivalência na emissão.
 
-## Definition and notation
+## Definição e notação
 
-The retrospective reserve at duration $t$ is ${}_tV^{\text{retro}}=(\mathrm{E}[\text{PV past premiums}]-\mathrm{E}[\text{PV past benefits}])/{}_tE_x$, where ${}_tE_x=v^t{}_t p_x$ is the pure endowment factor. For whole-life insurance with level premium $P$, face $B$ and past term value $A^1_{x:\overline{t}|}$, this is $(P\ddot a_{x:\overline{t}|}-B A^1_{x:\overline{t}|})/{}_tE_x$. The accumulated premiums per survivor are $P\ddot a_{x:\overline{t}|}(1+i)^t/{}_t p_x$. The formula requires ${}_tE_x>0$ and a survival probability strictly positive at duration $t$.
+A reserva retrospectiva na duração $t$ é ${}_tV^{\text{retro}}=(\mathrm{E}[\text{VP prêmios passados}]-\mathrm{E}[\text{VP benefícios passados}])/{}_tE_x$, onde ${}_tE_x=v^t{}_t p_x$ é o fator de dote puro. Para o seguro de vida inteira com prêmio nivelado $P$, capital segurado $B$ e valor temporário passado $A^1_{x:\overline{t}|}$, isso é $(P\ddot a_{x:\overline{t}|}-B A^1_{x:\overline{t}|})/{}_tE_x$. Os prêmios acumulados por sobrevivente são $P\ddot a_{x:\overline{t}|}(1+i)^t/{}_t p_x$. A fórmula exige ${}_tE_x>0$ e uma probabilidade de sobrevivência estritamente positiva na duração $t$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Past premiums and benefits are valued using the same mortality and interest assumptions as the prospective reserve, for the equivalence equality to hold exactly.
-- The premium $P$ is the net premium determined at issue, and past benefits consist only of death benefits paid within the first $t$ years.
-- The pure endowment factor ${}_tE_x$ is strictly positive so division is defined; this excludes zero survival probability at duration $t$.
-- Expenses, lapses and surrender benefits are excluded from the net retrospective reserve unless they are explicitly incorporated into the model.
+- Os prêmios e benefícios passados são avaliados usando as mesmas hipóteses de mortalidade e juros que a reserva prospectiva, para que a igualdade de equivalência valha exatamente.
+- O prêmio $P$ é o prêmio líquido determinado na emissão, e os benefícios passados consistem apenas nos benefícios de morte pagos dentro dos primeiros $t$ anos.
+- O fator de dote puro ${}_tE_x$ é estritamente positivo, de modo que a divisão está definida; isso exclui probabilidade de sobrevivência nula na duração $t$.
+- Despesas, cancelamentos e benefícios de resgate são excluídos da reserva retrospectiva líquida, a menos que sejam explicitamente incorporados ao modelo.
 
-## Derivation
+## Dedução
 
-At issue, the present value of premiums received during the first $t$ years is $P\sum_{k=0}^{t-1}v^k{}_k p_x=P\ddot a_{x:\overline{t}|}$. The present value of death benefits paid during those years is $B\sum_{k=0}^{t-1}v^{k+1}{}_k p_x q_{x+k}=B A^1_{x:\overline{t}|}$. Their difference is the accumulated fund at issue date. To convert to a per-survivor amount at time $t$, accumulate at interest to time $t$ and divide by the probability of survival: multiply by $(1+i)^t/{}_t p_x=1/{}_tE_x$. This gives the retrospective reserve formula. Under equivalence, the prospective and retrospective reserves are equal because both express the same zero expected loss at issue rearranged conditionally on survival to $t$.
+Na emissão, o valor presente dos prêmios recebidos durante os primeiros $t$ anos é $P\sum_{k=0}^{t-1}v^k{}_k p_x=P\ddot a_{x:\overline{t}|}$. O valor presente dos benefícios de morte pagos nesses anos é $B\sum_{k=0}^{t-1}v^{k+1}{}_k p_x q_{x+k}=B A^1_{x:\overline{t}|}$. A diferença entre eles é o fundo acumulado na data de emissão. Para convertê-lo em um valor por sobrevivente no tempo $t$, acumula-se a juros até o tempo $t$ e divide-se pela probabilidade de sobrevivência: multiplica-se por $(1+i)^t/{}_t p_x=1/{}_tE_x$. Isso fornece a fórmula da reserva retrospectiva. Sob equivalência, as reservas prospectiva e retrospectiva são iguais porque ambas expressam a mesma perda esperada nula na emissão, reorganizada condicionalmente à sobrevivência até $t$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $P=2{,}500$, past annuity-due $\ddot a_{x:\overline{t}|}=5$, $B=100{,}000$, past term insurance $A^1_{x:\overline{t}|}=0.03$ and pure endowment factor ${}_tE_x=0.60$. The numerator is $2{,}500(5)-100{,}000(0.03)=12{,}500-3{,}000=9{,}500$, so the retrospective reserve is $9{,}500/0.60=15{,}833.33$. If $p=0.9$, $i=0.05$ and $t=5$, the pure endowment factor is $(6/7)^5=0.462664$. For accumulated premiums per survivor with $P=2{,}500$, annuity-due 5, $i=0.05$ and ${}_5p_x=0.90$, the value is $2{,}500(5)(1.05)^5/0.90=17{,}726.13$. Dividing the reserve by the pure endowment factor and multiplying by survival and accumulation recovers the net accumulated fund.
+Sejam $P=2.500$, anuidade antecipada passada $\ddot a_{x:\overline{t}|}=5$, $B=100.000$, seguro temporário passado $A^1_{x:\overline{t}|}=0,03$ e fator de dote puro ${}_tE_x=0,60$. O numerador é $2.500(5)-100.000(0,03)=12.500-3.000=9.500$, então a reserva retrospectiva é $9.500/0,60=15.833,33$. Se $p=0,9$, $i=0,05$ e $t=5$, o fator de dote puro é $(6/7)^5=0,462664$. Para os prêmios acumulados por sobrevivente com $P=2.500$, anuidade antecipada 5, $i=0,05$ e ${}_5p_x=0,90$, o valor é $2.500(5)(1,05)^5/0,90=17.726,13$. Dividir a reserva pelo fator de dote puro e multiplicar pela sobrevivência e acumulação recupera o fundo líquido acumulado.
 
-## Counterexample
+## Contraexemplo
 
-The retrospective and prospective reserves are equal only when the same assumptions and equivalence premium are used. Suppose the actual premium is $P=2{,}000$ instead of the net premium $2{,}500$ in the example. The retrospective numerator becomes $2{,}000(5)-3{,}000=7{,}000$, giving $7{,}000/0.60=11{,}666.67$, while a prospective reserve using future factors consistent with equivalence may be larger; the gap measures the premium deficiency accumulated to date. Another failure is using ${}_t p_x$ instead of ${}_tE_x$ as divisor, which omits the interest accumulation $(1+i)^t$ and understates the per-survivor fund.
+As reservas retrospectiva e prospectiva são iguais apenas quando se usam as mesmas hipóteses e o prêmio de equivalência. Suponha que o prêmio efetivo seja $P=2.000$ em vez do prêmio líquido $2.500$ do exemplo. O numerador retrospectivo torna-se $2.000(5)-3.000=7.000$, dando $7.000/0,60=11.666,67$, enquanto uma reserva prospectiva usando fatores futuros consistentes com a equivalência pode ser maior; a diferença mede a deficiência de prêmio acumulada até a data. Outra falha é usar ${}_t p_x$ em vez de ${}_tE_x$ como divisor, o que omite a acumulação de juros $(1+i)^t$ e subestima o fundo por sobrevivente.
 
-## Common mistake
+## Erro comum
 
-A common error is to divide by survival probability alone rather than by the pure endowment factor $v^t{}_t p_x$; the latter both accumulates interest and adjusts for survivors, so omitting the interest factor gives values at issue date per survivor rather than at duration $t$. Another mistake is to use the face amount $B$ times the full insurance value $A_x$ instead of the past term value $A^1_{x:\overline{t}|}$ for benefits paid before $t$; deaths after $t$ have not yet generated claims and should not be subtracted in a retrospective accumulation to duration $t$.
+Um erro comum é dividir apenas pela probabilidade de sobrevivência em vez de pelo fator de dote puro $v^t{}_t p_x$; este último tanto acumula juros quanto ajusta para os sobreviventes, de modo que omitir o fator de juros fornece valores na data de emissão por sobrevivente em vez de na duração $t$. Outro erro é usar o capital segurado $B$ vezes o valor do seguro completo $A_x$ em vez do valor temporário passado $A^1_{x:\overline{t}|}$ para os benefícios pagos antes de $t$; as mortes após $t$ ainda não geraram sinistros e não devem ser subtraídas em uma acumulação retrospectiva até a duração $t$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Prospective policy values and net premium reserves. It supports later risk aggregation and capital applications in the domain.
+Esta aula se baseia em Valores de apólices prospectivos e reservas de prêmio líquido. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

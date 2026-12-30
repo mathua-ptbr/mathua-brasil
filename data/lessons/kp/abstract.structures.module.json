@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Add vectors in the abelian group (M,+)",
-      "Scale by r.(u+v) = r.u + r.v",
-      "Split (r+s).v into r.v + s.v"
+      "Somar vetores no grupo abeliano (M,+)",
+      "Multiplicar por escalar com r.(u+v) = r.u + r.v",
+      "Distribuir (r+s).v em r.v + s.v"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Multiply 0_R against v to get 0_M",
-      "Negate via (-r).v",
-      "Slide ring elements past the action"
+      "Multiplicar 0_R por v para obter 0_M",
+      "Obter o oposto via (-r).v",
+      "Permutar elementos do anel com a ação"
     ]
   },
   {
-    "label": "Algebraic hierarchy",
-    "section": "Algebraic hierarchy",
+    "label": "Hierarquia algébrica",
+    "section": "Hierarquia algébrica",
     "subgoals": [
-      "Replace field scalars by ring scalars",
-      "Recover vector spaces when R is a field",
-      "Read Z-modules as abelian groups"
+      "Substituir escalares de corpo por escalares de anel",
+      "Recuperar espaços vetoriais quando R é um corpo",
+      "Interpretar Z-módulos como grupos abelianos"
     ]
   }
 ]

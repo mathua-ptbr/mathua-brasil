@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sinusoidal trajectory and phase kinematics",
-    "section": "Sinusoidal trajectory and phase kinematics",
+    "label": "Trajetória senoidal e cinemática de fase",
+    "section": "Trajetória senoidal e cinemática de fase",
     "subgoals": [
-      "Compute angular frequency omega = sqrt(k/m), period T and frequency f for a spring oscillator",
-      "Calculate maximum speed omega A and maximum acceleration omega^2 A from amplitude and omega",
-      "Find amplitude A = sqrt(x_0^2 + (v_0/omega)^2) from initial position and initial velocity"
+      "Calcular a frequência angular omega = sqrt(k/m), o período T e a frequência f de um oscilador de mola",
+      "Calcular a velocidade máxima omega A e a aceleração máxima omega^2 A a partir da amplitude e de omega",
+      "Encontrar a amplitude A = sqrt(x_0^2 + (v_0/omega)^2) a partir da posição inicial e da velocidade inicial"
     ]
   },
   {
-    "label": "Energy exchange and phase-space ellipses",
-    "section": "Energy exchange and phase-space ellipses",
+    "label": "Troca de energia e elipses no espaço de fase",
+    "section": "Troca de energia e elipses no espaço de fase",
     "subgoals": [
-      "Compute total mechanical energy E = 1/2 k A^2 and split kinetic versus potential energy at x",
-      "Evaluate oscillator speed v = omega sqrt(A^2 - x^2) at an intermediate displacement",
-      "Determine the displacement where kinetic energy equals a specified fraction of total energy"
+      "Calcular a energia mecânica total E = 1/2 k A^2 e separar a energia cinética da potencial em x",
+      "Calcular a velocidade do oscilador v = omega sqrt(A^2 - x^2) em um deslocamento intermediário",
+      "Determinar o deslocamento em que a energia cinética é igual a uma fração especificada da energia total"
     ]
   },
   {
-    "label": "Pendula and compound harmonic systems",
-    "section": "Pendula and compound harmonic systems",
+    "label": "Pêndulos e sistemas harmônicos compostos",
+    "section": "Pêndulos e sistemas harmônicos compostos",
     "subgoals": [
-      "Compute small-angle angular frequency and period of a simple pendulum sqrt(g/l)",
-      "Compute angular frequency sqrt(mgd/I) of a physical pendulum using the parallel-axis theorem",
-      "Verify that adding a constant gravity load shifts a vertical spring's equilibrium without changing omega"
+      "Calcular a frequência angular de pequenas oscilações e o período de um pêndulo simples sqrt(g/l)",
+      "Calcular a frequência angular sqrt(mgd/I) de um pêndulo físico usando o teorema dos eixos paralelos",
+      "Verificar que adicionar uma carga gravitacional constante desloca o equilíbrio de uma mola vertical sem alterar omega"
     ]
   }
 ]

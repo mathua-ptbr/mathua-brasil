@@ -1,45 +1,45 @@
-# Splay trees and self-adjusting access
+# Árvores splay e acesso autoajustável
 
-Splaying each accessed node to the root via zig-zig and zig-zag steps achieves O(log n) amortized cost and working-set locality without balance bits. This lesson develops Splay trees and self-adjusting access by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Levar cada nó acessado até a raiz por meio de passos zig-zig e zig-zag atinge custo amortizado O(log n) e localidade de conjunto de trabalho sem bits de balanceamento. Esta lição desenvolve as árvores splay e o acesso autoajustável fixando as definições, com foco nas equações que regem o comportamento e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Splay trees and self-adjusting access: definitions and notation
+## Árvores splay e acesso autoajustável: definições e notação
 
-Splaying each accessed node to the root via zig-zig and zig-zag steps achieves O(log n) amortized cost and working-set locality without balance bits. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Levar cada nó acessado até a raiz por meio de passos zig-zig e zig-zag atinge custo amortizado O(log n) e localidade de conjunto de trabalho sem bits de balanceamento. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típica e $n$ denota uma contagem ou parâmetro finito.
 
-## Splay trees and self-adjusting access: core result
+## Árvores splay e acesso autoajustável: resultado central
 
-The central claim for Splay trees and self-adjusting access is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Splaying each accessed node to the root via zig-zig and zig-zag steps achieves O(log n) amortized cost and working-set locality without balance bits. The derivation below records the structural reason this works.
+A afirmação central sobre árvores splay e acesso autoajustável é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Levar cada nó acessado até a raiz por meio de passos zig-zig e zig-zag atinge custo amortizado O(log n) e localidade de conjunto de trabalho sem bits de balanceamento. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Splay trees and self-adjusting access: worked patterns
+## Árvores splay e acesso autoajustável: padrões resolvidos
 
-Practice for Splay trees and self-adjusting access varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática em árvores splay e acesso autoajustável varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto e, em seguida, altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Splay trees and self-adjusting access: Splaying each accessed node to the root via zig-zig and zig-zag steps achieves O(log n) amortized cost and working-set locality without balance bits.
+Árvores splay e acesso autoajustável: levar cada nó acessado até a raiz por meio de passos zig-zig e zig-zag atinge custo amortizado O(log n) e localidade de conjunto de trabalho sem bits de balanceamento.
 
-## Theorem
+## Teorema
 
-Under the definitions of Splay trees and self-adjusting access, every finite instance satisfies the characterization summarized here: Splaying each accessed node to the root via zig-zig and zig-zag steps achieves O(log n) amortized cost and working-set locality without balance bits.
+Sob as definições de árvores splay e acesso autoajustável, toda instância finita satisfaz a caracterização aqui resumida: levar cada nó acessado até a raiz por meio de passos zig-zig e zig-zag atinge custo amortizado O(log n) e localidade de conjunto de trabalho sem bits de balanceamento.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite sum associated with Splay trees and self-adjusting access adds the integers from 1 through 25. What is the total?
+Uma soma finita associada às árvores splay e ao acesso autoajustável soma os inteiros de 1 a 25. Qual é o total?
 
-The answer is **325**. The arithmetic sum formula gives 25 times 25 plus 1 divided by 2 = 325.
+A resposta é **325**. A fórmula da soma aritmética dá 25 vezes 25 mais 1 dividido por 2 = 325.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Splay trees and self-adjusting access drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais das árvores splay e do acesso autoajustável remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Splay trees and self-adjusting access is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em árvores splay e acesso autoajustável é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Potential method for amortized bounds and Binary search trees. It provides the foundation for Heavy-light decomposition and link-cut trees.
+Esta lição se baseia em Método do potencial para cotas amortizadas e Árvores binárias de busca. Ela fornece a base para Decomposição pesada-leve e árvores link-cut.

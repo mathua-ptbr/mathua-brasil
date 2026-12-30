@@ -1,29 +1,29 @@
 [
   {
-    "label": "Drawing on the outer face",
-    "section": "Drawing on the outer face",
+    "label": "Desenho na face externa",
+    "section": "Desenho na face externa",
     "subgoals": [
-      "Place every vertex on the outer face",
-      "Triangulate the polygon's interior",
-      "Decide outerplanar from the drawing"
+      "Colocar todos os vértices na face externa",
+      "Triangular o interior do polígono",
+      "Decidir se é outerplanar a partir do desenho"
     ]
   },
   {
-    "label": "Worked: the edge bound",
-    "section": "Worked: the edge bound",
+    "label": "Resolvido: o limite de arestas",
+    "section": "Resolvido: o limite de arestas",
     "subgoals": [
-      "Count n sides of the polygon",
-      "Add n - 3 diagonals",
-      "Reach 2n - 3 edges"
+      "Contar os n lados do polígono",
+      "Adicionar n - 3 diagonais",
+      "Chegar a 2n - 3 arestas"
     ]
   },
   {
-    "label": "Forbidden minors and treewidth",
-    "section": "Forbidden minors and treewidth",
+    "label": "Menores proibidos e largura de árvore",
+    "section": "Menores proibidos e largura de árvore",
     "subgoals": [
-      "Exclude $K_4$ as a minor",
-      "Exclude $K_{2,3}$ as a minor",
-      "Bound the treewidth by two"
+      "Excluir $K_4$ como menor",
+      "Excluir $K_{2,3}$ como menor",
+      "Limitar a largura de árvore a dois"
     ]
   }
 ]

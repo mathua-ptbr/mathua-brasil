@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differentiating under the integral",
-    "section": "Differentiating under the integral",
+    "label": "Derivar sob o sinal da integral",
+    "section": "Diferenciar sob a integral",
     "subgoals": [
-      "State the relation used in differentiating under the integral",
-      "Identify the quantities in the differentiating under the integral step",
-      "Carry out the differentiating under the integral computation"
+      "Enunciar a relação usada na derivação sob o sinal da integral",
+      "Identificar as quantidades na etapa de derivação sob o sinal da integral",
+      "Executar o cálculo da derivação sob o sinal da integral"
     ]
   },
   {
-    "label": "Evaluating at a parameter",
-    "section": "Evaluating at a parameter",
+    "label": "Calcular o valor em um parâmetro",
+    "section": "Calcular o valor em um parâmetro",
     "subgoals": [
-      "State the relation used in evaluating at a parameter",
-      "Identify the quantities in the evaluating at a parameter step",
-      "Carry out the evaluating at a parameter computation"
+      "Enunciar a relação usada no cálculo do valor em um parâmetro",
+      "Identificar as quantidades na etapa de cálculo do valor em um parâmetro",
+      "Executar o cálculo do valor em um parâmetro"
     ]
   },
   {
-    "label": "Integrating after differentiating",
-    "section": "Integrating after differentiating",
+    "label": "Integrar após derivar",
+    "section": "Integrar após diferenciar",
     "subgoals": [
-      "State the relation used in integrating after differentiating",
-      "Identify the quantities in the integrating after differentiating step",
-      "Carry out the integrating after differentiating computation"
+      "Enunciar a relação usada na integração após derivar",
+      "Identificar as quantidades na etapa de integração após derivar",
+      "Executar o cálculo da integração após derivar"
     ]
   }
 ]

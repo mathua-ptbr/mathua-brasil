@@ -1,16 +1,16 @@
 [
   {
-    "label": "Take a Newton step",
-    "section": "Taking a Newton step",
+    "label": "Dar um passo de Newton",
+    "section": "Dando um passo de Newton",
     "subgoals": [
-      "evaluate gradient and Hessian",
-      "solve the linear system",
-      "subtract the solution"
+      "calcular o gradiente e a matriz hessiana",
+      "resolver o sistema linear",
+      "subtrair a solução"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "Use curvature, not just the slope",
-      "caption": "Newton uses the second derivative to build the local quadratic model. The next guess is where that quadratic has zero slope, so a flat or negative curvature can stop or move the step away.",
+      "title": "Use a curvatura, não apenas a inclinação",
+      "caption": "Newton usa a segunda derivada para construir o modelo quadrático local. A próxima estimativa é onde esse quadrático tem inclinação zero, então uma curvatura nula ou negativa pode interromper o passo ou afastá-lo.",
       "params": {
         "mode": "newton",
         "startX": 1.5,
@@ -23,33 +23,33 @@
         "delta": 0
       },
       "predict": {
-        "question": "Newton starts at x = 1.5 for f(x) = x^4 - 3x^2 + x. What does the next step use?",
+        "question": "Newton começa em x = 1,5 para f(x) = x^4 - 3x^2 + x. O que o próximo passo utiliza?",
         "options": [
-          "Only the first derivative",
-          "The first and second derivatives",
-          "Only the function value"
+          "Apenas a primeira derivada",
+          "A primeira e a segunda derivadas",
+          "Apenas o valor da função"
         ],
         "answer": 1,
-        "explain": "The Newton step is minus f prime divided by f double prime. It needs both the slope and the curvature at the current guess."
+        "explain": "O passo de Newton é menos f linha dividido por f duas linhas. Ele precisa tanto da inclinação quanto da curvatura na estimativa atual."
       }
     }
   },
   {
-    "label": "Test convergence",
-    "section": "Testing convergence",
+    "label": "Testar a convergência",
+    "section": "Testando a convergência",
     "subgoals": [
-      "expect one step on a quadratic",
-      "watch the gradient norm",
-      "reject a step that increases the objective"
+      "esperar um passo em uma função quadrática",
+      "acompanhar a norma do gradiente",
+      "rejeitar um passo que aumenta o objetivo"
     ]
   },
   {
-    "label": "Compare with gradient descent",
-    "section": "Comparing with gradient descent",
+    "label": "Comparar com a descida do gradiente",
+    "section": "Comparando com a descida do gradiente",
     "subgoals": [
-      "contrast scalar and matrix scaling",
-      "use conditioning to explain the gap",
-      "state the cost of the Hessian"
+      "contrastar o escalonamento escalar e matricial",
+      "usar o condicionamento para explicar a diferença",
+      "indicar o custo da matriz hessiana"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Survival to a fractional age under UDD",
-    "section": "Survival to a fractional age under UDD",
+    "label": "Sobrevivência a uma idade fracionária sob DUD",
+    "section": "Sobrevivência a uma idade fracionária sob UDD",
     "subgoals": [
-      "Write $l_{x+s}=l_x-s d_x$ and derive ${}_s p_x=1-s q_x$",
-      "Evaluate a fractional survival probability at $s=0.25,0.5,0.75$",
-      "Use the linear interpolation endpoints to check the formula"
+      "Escreva $l_{x+s}=l_x-s d_x$ e deduza ${}_s p_x=1-s q_x$",
+      "Calcule uma probabilidade de sobrevivência fracionária em $s=0,25; 0,5; 0,75$",
+      "Use os extremos da interpolação linear para verificar a fórmula"
     ]
   },
   {
-    "label": "Fractional deaths within a policy year",
-    "section": "Fractional deaths within a policy year",
+    "label": "Mortes fracionárias dentro de um ano de apólice",
+    "section": "Mortes fracionárias dentro de um ano de apólice",
     "subgoals": [
-      "Compute an unconditional fractional death probability $(t-s)q_x$",
-      "Condition the interval probability on survival to $x+s$",
-      "Show that the fractional death probabilities over a partition sum to $q_x$"
+      "Calcule uma probabilidade de morte fracionária incondicional $(t-s)q_x$",
+      "Condicione a probabilidade do intervalo à sobrevivência até $x+s$",
+      "Mostre que as probabilidades de morte fracionárias sobre uma partição somam $q_x$"
     ]
   },
   {
-    "label": "Force of mortality under UDD",
-    "section": "Force of mortality under UDD",
+    "label": "Força de mortalidade sob DUD",
+    "section": "Força de mortalidade sob UDD",
     "subgoals": [
-      "Differentiate ${}_s p_x$ to obtain $\\mu_{x+s}=q_x/(1-s q_x)$",
-      "Evaluate the UDD force at a fractional age",
-      "Explain why UDD produces an increasing force inside the year"
+      "Derive ${}_s p_x$ para obter $\\mu_{x+s}=q_x/(1-s q_x)$",
+      "Calcule a força sob DUD em uma idade fracionária",
+      "Explique por que a DUD produz uma força crescente dentro do ano"
     ]
   }
 ]

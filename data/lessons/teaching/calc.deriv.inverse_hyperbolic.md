@@ -1,15 +1,15 @@
-# Inverse Hyperbolic Derivatives
+# Derivadas das Funções Hiperbólicas Inversas
 
-**Inverse hyperbolic derivatives:** the derivatives of arsinh, arcosh and artanh, obtained by inverting the hyperbolic functions and using the identity that connects them.
+**Derivadas das funções hiperbólicas inversas:** as derivadas de arseno hiperbólico, arcosseno hiperbólico e arcotangente hiperbólica, obtidas invertendo as funções hiperbólicas e usando a identidade que as conecta.
 
-## Inverting the hyperbolic functions
+## Invertendo as funções hiperbólicas
 
-The inverse hyperbolic functions undo sinh, cosh and tanh. Their derivatives follow from the inverse-function rule: if the input is the hyperbolic function of the output, then the derivative of the inverse is the reciprocal of the derivative of the original, evaluated at the output expressed in terms of the input. The hyperbolic identity that the square of cosh exceeds the square of sinh by one then converts that reciprocal into a form in the input alone. The results are all algebraic, with square roots and rational expressions, even though the original functions involve exponentials.
+As funções hiperbólicas inversas desfazem o seno hiperbólico, o cosseno hiperbólico e a tangente hiperbólica. Suas derivadas decorrem da regra da função inversa: se a entrada é a função hiperbólica da saída, então a derivada da inversa é o inverso da derivada da original, calculada na saída expressa em termos da entrada. A identidade hiperbólica segundo a qual o quadrado do cosseno hiperbólico excede o quadrado do seno hiperbólico em uma unidade converte então esse inverso em uma forma que depende apenas da entrada. Os resultados são todos algébricos, com raízes quadradas e expressões racionais, ainda que as funções originais envolvam exponenciais.
 
-## The three rules
+## As três regras
 
-The derivative of arsinh is one over the square root of one plus the square of the input, valid for every real input because the expression under the root is always positive. The derivative of arcosh is one over the square root of the square of the input minus one, valid where the input exceeds one, which is where arcosh is defined. The derivative of artanh is one over one minus the square of the input, valid inside the interval from minus one to one. Each domain matches the range of the original hyperbolic function, which is where the inverse is real.
+A derivada de arseno hiperbólico é um sobre a raiz quadrada de um mais o quadrado da entrada, válida para toda entrada real, pois a expressão sob a raiz é sempre positiva. A derivada de arcosseno hiperbólico é um sobre a raiz quadrada do quadrado da entrada menos um, válida onde a entrada é maior que um, que é onde o arcosseno hiperbólico está definido. A derivada de arcotangente hiperbólica é um sobre um menos o quadrado da entrada, válida no intervalo de menos um a um. Cada domínio corresponde à imagem da função hiperbólica original, que é onde a inversa é real.
 
-## Recognising them in integrals
+## Reconhecendo-as em integrais
 
-These rules are most often used backwards, as integration formulas. The integral of one over the square root of one plus the square of the input is arsinh of the input, and the integral of one over one minus the square of the input is artanh of the input. Recognising the pattern saves a trigonometric substitution and gives the answer directly in hyperbolic form. The same three expressions, with the root of a quadratic in place of a single square, are the standard first step in integrating reciprocal quadratics.
+Essas regras são usadas com mais frequência no sentido inverso, como fórmulas de integração. A integral de um sobre a raiz quadrada de um mais o quadrado da entrada é o arseno hiperbólico da entrada, e a integral de um sobre um menos o quadrado da entrada é a arcotangente hiperbólica da entrada. Reconhecer o padrão economiza uma substituição trigonométrica e fornece a resposta diretamente na forma hiperbólica. As mesmas três expressões, com a raiz de uma quadrática no lugar de um único quadrado, são o primeiro passo padrão na integração de quadráticas recíprocas.

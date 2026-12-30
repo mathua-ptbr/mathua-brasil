@@ -1,17 +1,17 @@
-# Hydrostatic Force
+# Força hidrostática
 
-**Hydrostatic force:** The force on a vertical plate is $F = \rho g \int y\, w(y)\, dy$, where $y$ is the depth below the surface, $w(y)$ the plate's width at that depth, and $\rho g$ the weight density of the fluid. Pressure grows linearly with depth, so the force is a first moment of the width.
+**Força hidrostática:** A força sobre uma placa vertical é $F = \rho g \int y\, w(y)\, dy$, em que $y$ é a profundidade abaixo da superfície, $w(y)$ a largura da placa nessa profundidade e $\rho g$ o peso específico do fluido. A pressão cresce linearmente com a profundidade, de modo que a força é um momento de primeira ordem da largura.
 
-## Pressure grows with depth
+## A pressão cresce com a profundidade
 
-At depth $y$ the pressure is $\rho g y$. A thin horizontal strip of height $dy$ and width $w(y)$ has area $w(y)\,dy$, so the force on it is $\rho g\, y\, w(y)\, dy$. Adding the strips turns the force into the integral above.
+Na profundidade $y$ a pressão é $\rho g y$. Uma faixa horizontal fina de altura $dy$ e largura $w(y)$ tem área $w(y)\,dy$, então a força sobre ela é $\rho g\, y\, w(y)\, dy$. Somando as faixas, a força se torna a integral acima.
 
-## Worked: a rectangular plate
+## Exemplo resolvido: uma placa retangular
 
-1. A plate 2 metres wide has its top at depth 0 and bottom at depth 3, with $\rho g = 10$.
-2. The force is $10 \cdot 2 \int_0^3 y\,dy = 10 \cdot 2 \cdot 9/2 = 90$.
-3. If a 2-metre plate sits between depths 1 and 3, the force is $10 \cdot 2\,(9 - 1)/2 = 80$.
+1. Uma placa de 2 metros de largura tem o topo na profundidade 0 e a base na profundidade 3, com $\rho g = 10$.
+2. A força é $10 \cdot 2 \int_0^3 y\,dy = 10 \cdot 2 \cdot 9/2 = 90$.
+3. Se uma placa de 2 metros está entre as profundidades 1 e 3, a força é $10 \cdot 2\,(9 - 1)/2 = 80$.
 
-## Why the integral appears
+## Por que a integral aparece
 
-The pressure is not constant over the plate, so multiplying the total area by one pressure would be wrong. The integral weights each strip by its depth, which is why a deeper plate feels more force even when its area is unchanged. The same formula with a variable width handles triangles, semicircles and any other vertical shape.
+A pressão não é constante ao longo da placa, então multiplicar a área total por uma única pressão estaria errado. A integral pondera cada faixa pela sua profundidade, e é por isso que uma placa mais profunda sente mais força mesmo quando sua área não muda. A mesma fórmula com uma largura variável dá conta de triângulos, semicírculos e qualquer outra forma vertical.

@@ -1,19 +1,19 @@
-# Dedekind cuts
+# Cortes de Dedekind
 
-A Dedekind cut is a way to build a real number out of rationals alone. It is a partition of the rationals into a lower set and an upper set, with the lower set closed downward and carrying no greatest element.
+Um corte de Dedekind é uma maneira de construir um número real apenas a partir dos racionais. É uma partição dos racionais em um conjunto inferior e um conjunto superior, com o conjunto inferior fechado para baixo e sem elemento máximo.
 
-The construction matters because it fills the gaps that the rationals leave. The cut for \(\sqrt{2}\) is the set of rationals whose square is less than two. That set is a number even though no rational sits at its edge.
+A construção importa porque preenche as lacunas que os racionais deixam. O corte para \(\sqrt{2}\) é o conjunto dos racionais cujo quadrado é menor que dois. Esse conjunto é um número, ainda que nenhum racional esteja em sua borda.
 
-## Cuts of the rationals
+## Cortes dos racionais
 
-Write \(A\) for the lower set. The cut for \(\sqrt{2}\) contains 1.4, since \(1.4^2 = 1.96 < 2\). It excludes 1.5, since \(2.25 > 2\). Every rational below a member is a member, and no member is greatest, because a rational just below \(\sqrt{2}\) always has a larger rational still below it.
+Escreva \(A\) para o conjunto inferior. O corte para \(\sqrt{2}\) contém 1,4, pois \(1,4^2 = 1,96 < 2\). Ele exclui 1,5, pois \(2,25 > 2\). Todo racional abaixo de um membro é um membro, e nenhum membro é máximo, porque um racional logo abaixo de \(\sqrt{2}\) sempre tem um racional maior ainda abaixo dele.
 
-## Completeness from cuts
+## Completude a partir dos cortes
 
-A set of cuts that is bounded above has a least upper bound, namely the union of its lower sets. The cuts \(A_n\) for \(1 - 1/n\) have union the cut for 1, which is their supremum. This is the completeness property that the rationals lack.
+Um conjunto de cortes limitado superiormente tem um supremo, a saber, a união de seus conjuntos inferiores. Os cortes \(A_n\) para \(1 - 1/n\) têm como união o corte para 1, que é o seu supremo. Essa é a propriedade de completude que falta aos racionais.
 
-## Comparing constructions
+## Comparando construções
 
-Cuts and Cauchy sequences both complete the rationals, and the resulting ordered fields are isomorphic. Addition of cuts is defined by adding lower sets, so the cut for \(\sqrt{2}\) added to itself gives the cut for \(2\sqrt{2}\). The cut construction keeps the order visible at every step.
+Cortes e sequências de Cauchy completam os racionais de ambas as formas, e os corpos ordenados resultantes são isomorfos. A adição de cortes é definida somando os conjuntos inferiores, de modo que o corte para \(\sqrt{2}\) somado a si mesmo dá o corte para \(2\sqrt{2}\). A construção por cortes mantém a ordem visível em cada passo.
 
-A cut turns a gap into an object, and the union of cuts supplies the least upper bound that the rationals cannot produce.
+Um corte transforma uma lacuna em um objeto, e a união de cortes fornece o supremo que os racionais não conseguem produzir.

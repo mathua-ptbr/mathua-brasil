@@ -1,29 +1,29 @@
 [
   {
-    "label": "Area under a function: from curve to integral",
-    "section": "Area under a function: from curve to integral",
+    "label": "Área sob uma função: da curva à integral",
+    "section": "Área sob uma função: da curva à integral",
     "subgoals": [
-      "Read definite integral as signed area under f",
-      "Split above- vs below-axis regions",
-      "Preview rectangles converging to area"
+      "Ler a integral definida como área com sinal sob f",
+      "Separar regiões acima e abaixo do eixo",
+      "Pré-visualizar retângulos convergindo para a área"
     ]
   },
   {
-    "label": "Approximating area with rectangular sums",
-    "section": "Approximating area with rectangular sums",
+    "label": "Aproximar a área com somas retangulares",
+    "section": "Aproximação da área por somas de retângulos",
     "subgoals": [
-      "Sum f(x_i) dx over n rectangles",
-      "Refine with midpoint heights",
-      "Take n to inf for the exact area"
+      "Somar f(x_i) dx sobre n retângulos",
+      "Refinar com alturas no ponto médio",
+      "Tomar n tendendo ao infinito para a área exata"
     ]
   },
   {
-    "label": "Computing definite integrals",
-    "section": "Computing definite integrals",
+    "label": "Calcular integrais definidas",
+    "section": "Cálculo de integrais definidas",
     "subgoals": [
-      "Find antiderivative F then compute F(b)-F(a)",
-      "Split integral of x^2 over [-1,1] at 0",
-      "Evaluate integral of x over [0,2] as 2"
+      "Encontrar a primitiva F e calcular F(b)-F(a)",
+      "Dividir a integral de x^2 em [-1,1] no ponto 0",
+      "Calcular a integral de x em [0,2] como 2"
     ]
   }
 ]

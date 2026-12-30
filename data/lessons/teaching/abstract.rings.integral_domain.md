@@ -1,17 +1,17 @@
-# Integral Domains
+# Domínios de Integridade
 
-**Integral domain:** A commutative ring with identity is an integral domain if $1 \neq 0$ and it has no zero divisors: $ab = 0$ forces $a = 0$ or $b = 0$. The integers $Z$ and every field are the standard examples.
+**Domínio de integridade:** Um anel comutativo com identidade é um domínio de integridade se $1 \neq 0$ e não possui divisores de zero: $ab = 0$ implica $a = 0$ ou $b = 0$. Os inteiros $Z$ e todo corpo são os exemplos padrão.
 
-## A commutative ring with no zero divisors
+## Um anel comutativo sem divisores de zero
 
-The defining property is multiplicative, and it is what makes the ring behave like $Z$: products of nonzero elements stay nonzero and cancellation is available. The condition $1 \neq 0$ excludes the zero ring. The polynomial ring over an integral domain is again an integral domain, because the leading coefficient of a product is the product of the leading coefficients.
+A propriedade que o define é multiplicativa, e é o que faz o anel se comportar como $Z$: produtos de elementos não nulos permanecem não nulos e o cancelamento está disponível. A condição $1 \neq 0$ exclui o anel nulo. O anel de polinômios sobre um domínio de integridade é novamente um domínio de integridade, pois o coeficiente líder de um produto é o produto dos coeficientes líderes.
 
-## Worked: Z_7 is a domain, M_2(R) is not
+## Resolvido: Z_7 é um domínio, M_2(R) não é
 
-1. $Z_7$ is a field, and every field is an integral domain: a nonzero $a$ has an inverse, so $ab = 0$ gives $b = a^{-1} \cdot 0 = 0$.
-2. In the ring of 2x2 real matrices take a matrix with a 1 in its top-left corner and a matrix with a 1 in its bottom-right corner.
-3. Their product is the zero matrix, yet neither matrix is zero, so $M_2(R)$ has zero divisors and is not an integral domain.
+1. $Z_7$ é um corpo, e todo corpo é um domínio de integridade: um $a$ não nulo tem inverso, então $ab = 0$ dá $b = a^{-1} \cdot 0 = 0$.
+2. No anel das matrizes reais 2x2, tome uma matriz com um 1 na sua entrada superior esquerda e uma matriz com um 1 na sua entrada inferior direita.
+3. O produto delas é a matriz nula, mas nenhuma das matrizes é nula, então $M_2(R)$ possui divisores de zero e não é um domínio de integridade.
 
-## Finite domains are fields
+## Domínios finitos são corpos
 
-If $D$ is a finite integral domain and $a \neq 0$, the map $x \mapsto ax$ is injective, since $ax = ay$ implies $a(x - y) = 0$ and hence $x = y$. An injective map from a finite set to itself is surjective, so $ax = 1$ has a solution and $a$ is a unit. Every nonzero element is invertible, so $D$ is a field.
+Se $D$ é um domínio de integridade finito e $a \neq 0$, a aplicação $x \mapsto ax$ é injetora, pois $ax = ay$ implica $a(x - y) = 0$ e, portanto, $x = y$. Uma aplicação injetora de um conjunto finito nele mesmo é sobrejetora, então $ax = 1$ tem solução e $a$ é uma unidade. Todo elemento não nulo é invertível, logo $D$ é um corpo.

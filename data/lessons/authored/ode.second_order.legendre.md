@@ -1,17 +1,17 @@
-# Legendre polynomials
+# Polinômios de Legendre
 
-Legendre polynomials solve Legendre's equation on the interval from minus one to one. They are orthogonal with respect to the constant weight.
+Os polinômios de Legendre resolvem a equação de Legendre no intervalo de menos um a um. Eles são ortogonais em relação ao peso constante.
 
-## Evaluate a Legendre polynomial
+## Calcular um polinômio de Legendre
 
-Use the Rodrigues formula or the recurrence. The first polynomials are 1, x, (3x squared minus 1) over 2 and (5x cubed minus 3x) over 2. The value at plus or minus one is plus or minus one raised to n.
+Use a fórmula de Rodrigues ou a recorrência. Os primeiros polinômios são 1, x, (3x ao quadrado menos 1) sobre 2 e (5x ao cubo menos 3x) sobre 2. O valor em mais ou menos um é mais ou menos um elevado a n.
 
-## Use orthogonality
+## Usar a ortogonalidade
 
-The integral of P sub m P sub n over the interval is zero when m and n differ. When they agree the integral is 2 over 2n plus 1. This is the factor that normalises a Legendre expansion.
+A integral de P índice m P índice n no intervalo é zero quando m e n diferem. Quando coincidem, a integral é 2 sobre 2n mais 1. Esse é o fator que normaliza uma expansão em polinômios de Legendre.
 
-## Apply the recurrence
+## Aplicar a recorrência
 
-The three-term recurrence relates P sub n plus 1, P sub n and P sub n minus 1. It is the fastest way to evaluate a high-degree polynomial at a point. The recurrence is stable for arguments in the interval.
+A recorrência de três termos relaciona P índice n mais 1, P índice n e P índice n menos 1. É a maneira mais rápida de calcular um polinômio de grau elevado em um ponto. A recorrência é estável para argumentos no intervalo.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

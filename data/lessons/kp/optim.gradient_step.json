@@ -1,16 +1,16 @@
 [
   {
-    "label": "Compute one step",
-    "section": "Taking one step",
+    "label": "Calcular um passo",
+    "section": "Dando um passo",
     "subgoals": [
-      "evaluate the gradient",
-      "scale by the step size",
-      "subtract and check the objective decreased"
+      "calcular o gradiente",
+      "multiplicar pelo tamanho do passo",
+      "subtrair e verificar se a função objetivo diminuiu"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "Step against the gradient",
-      "caption": "The contour lines are the actual objective x squared plus 2 y squared. Each dot is one step opposite the gradient at the previous point.",
+      "title": "Passo contra o gradiente",
+      "caption": "As curvas de nível são a função objetivo real x ao quadrado mais 2 y ao quadrado. Cada ponto é um passo no sentido oposto ao gradiente no ponto anterior.",
       "params": {
         "mode": "descent",
         "startX": 2.5,
@@ -19,33 +19,33 @@
         "steps": 6
       },
       "predict": {
-        "question": "Which direction does one gradient-descent step move?",
+        "question": "Em qual direção um passo de descida do gradiente se move?",
         "options": [
-          "Along the gradient",
-          "Opposite the gradient",
-          "Along a contour line"
+          "Ao longo do gradiente",
+          "Oposto ao gradiente",
+          "Ao longo de uma curva de nível"
         ],
         "answer": 1,
-        "explain": "The update subtracts the scaled gradient, so it moves opposite the gradient and lowers the objective."
+        "explain": "A atualização subtrai o gradiente multiplicado pelo passo, então ela se move no sentido oposto ao gradiente e diminui a função objetivo."
       }
     }
   },
   {
-    "label": "Predict the second iterate",
-    "section": "Predicting the next iterate",
+    "label": "Prever a segunda iteração",
+    "section": "Prevendo a próxima iteração",
     "subgoals": [
-      "apply the update again",
-      "use the geometric error factor",
-      "compare the prediction with a direct evaluation"
+      "aplicar a atualização novamente",
+      "usar o fator de erro geométrico",
+      "comparar a previsão com uma avaliação direta"
     ]
   },
   {
-    "label": "Compare directions",
-    "section": "Comparing two directions",
+    "label": "Comparar direções",
+    "section": "Comparando duas direções",
     "subgoals": [
-      "take the inner product with the gradient",
-      "compare trial objective values",
-      "prefer the steeper decrease"
+      "calcular o produto interno com o gradiente",
+      "comparar os valores da função objetivo testados",
+      "preferir a diminuição mais acentuada"
     ]
   }
 ]

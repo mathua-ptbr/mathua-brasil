@@ -1,19 +1,19 @@
-# Control variates
+# Variáveis de controle
 
-A control variate is a random quantity with a known mean that is correlated with the estimator. Subtracting it and adding its mean reduces variance without changing the expectation.
+Uma variável de controle é uma quantidade aleatória com média conhecida que está correlacionada com o estimador. Subtraí-la e somar sua média reduz a variância sem alterar a esperança.
 
-## The estimator
+## O estimador
 
-For a sample gradient G and a control variate H with known mean, the corrected estimator is G - H + mean(H). The correction is unbiased for any H, and it is effective when H tracks the part of G that fluctuates.
+Para um gradiente amostral G e uma variável de controle H com média conhecida, o estimador corrigido é G - H + média(H). A correção é não viesada para qualquer H, e é eficaz quando H acompanha a parte de G que flutua.
 
-## Choosing the coefficient
+## Escolha do coeficiente
 
-A scalar coefficient scales the control variate. The variance-minimising coefficient is the covariance of G and H divided by the variance of H. In practice the coefficient is estimated or fixed from a pilot run.
+Um coeficiente escalar escala a variável de controle. O coeficiente que minimiza a variância é a covariância de G e H dividida pela variância de H. Na prática, o coeficiente é estimado ou fixado a partir de uma execução piloto.
 
-## The variance reduction
+## A redução de variância
 
-The remaining variance is the original variance times one minus the squared correlation. A control variate that correlates strongly with the gradient can remove most of the noise at almost no cost.
+A variância restante é a variância original multiplicada por um menos o quadrado da correlação. Uma variável de controle que se correlaciona fortemente com o gradiente pode remover a maior parte do ruído a um custo quase nulo.
 
-To check your understanding, subtract the variate, use the covariance ratio and square the correlation.
+Para verificar seu entendimento, subtraia a variável, use a razão de covariâncias e eleve a correlação ao quadrado.
 
-Control variates explain why snapshot gradients work. The snapshot is the control variate, its mean is the full gradient, and the correlation comes from evaluating the same sample at two nearby points.
+As variáveis de controle explicam por que os gradientes de snapshot funcionam. O snapshot é a variável de controle, sua média é o gradiente completo, e a correlação vem de calcular a mesma amostra em dois pontos próximos.

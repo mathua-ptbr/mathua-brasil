@@ -1,48 +1,48 @@
-# Fixed-charge network design and cut inequalities
+# Projeto de redes com custo fixo e desigualdades de corte
 
-Fixed-charge network design pays a binary opening cost for each arc that carries positive flow, in addition to a per-unit flow cost. This models infrastructure decisions such as building links, laying cable or expanding capacity, where cost is dominated by a setup charge rather than usage. Cut inequalities express the requirement that enough capacity crosses every partition separating demand from supply and they form the basis of cutting-plane algorithms for network design.
+O projeto de redes com custo fixo paga um custo binário de abertura para cada arco que transporta fluxo positivo, além de um custo por unidade de fluxo. Isso modela decisões de infraestrutura, como construir enlaces, instalar cabos ou ampliar capacidade, nas quais o custo é dominado por uma taxa de instalação e não pelo uso. As desigualdades de corte expressam a exigência de que capacidade suficiente atravesse toda partição que separa a demanda da oferta, e elas formam a base dos algoritmos de planos de corte para projeto de redes.
 
-## Definition and notation
+## Definição e notação
 
-Let $G = (V, A)$ be a directed network with binary design variables $y_a \in \{0,1\}$ for arcs $a \in A$, fixed opening cost $f_a \ge 0$, capacity $U_a \ge 0$ and variable flow cost $c_a \ge 0$. Flow variables $f_a$ (or $x_a$) satisfy $0 \le x_a \le U_a y_a$, so flow on arc $a$ is allowed only if the arc is opened. A single-commodity fixed-charge network design model minimizes
+Seja $G = (V, A)$ uma rede direcionada com variáveis binárias de projeto $y_a \in \{0,1\}$ para arcos $a \in A$, custo fixo de abertura $f_a \ge 0$, capacidade $U_a \ge 0$ e custo variável de fluxo $c_a \ge 0$. As variáveis de fluxo $f_a$ (ou $x_a$) satisfazem $0 \le x_a \le U_a y_a$, de modo que o fluxo no arco $a$ só é permitido se o arco estiver aberto. Um modelo de projeto de redes com custo fixo de mercadoria única minimiza
 $$\sum_{a \in A} f_a y_a + \sum_{a \in A} c_a x_a$$
-subject to flow conservation with source supply $D$ and sink demand $D$, linking constraints $x_a \le U_a y_a$ and integrality $y_a \in \{0,1\}$. In the undirected Steiner tree problem, terminals must be connected by a minimum-edge-cost subgraph and every cut separating terminals must contain at least one selected edge.
+sujeito à conservação de fluxo com oferta na fonte $D$ e demanda no sumidouro $D$, às restrições de acoplamento $x_a \le U_a y_a$ e à integralidade $y_a \in \{0,1\}$. No problema da árvore de Steiner não direcionada, os terminais devem ser conectados por um subgrafo de custo de aresta mínimo, e todo corte que separa terminais deve conter ao menos uma aresta selecionada.
 
-For a cut $(S, V \setminus S)$, let $\delta(S)$ denote the set of arcs with one endpoint in $S$ and one outside. In an undirected complete graph with $|S| = a$ and $|V \setminus S| = b$, the number of crossing edges is $ab$.
+Para um corte $(S, V \setminus S)$, seja $\delta(S)$ o conjunto de arcos com uma extremidade em $S$ e outra fora. Em um grafo completo não direcionado com $|S| = a$ e $|V \setminus S| = b$, o número de arestas que cruzam o corte é $ab$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The fixed-charge model assumes costs and capacities are known constants, opening an arc incurs its full fixed cost whether flow is tiny or large and arc flow is continuous. The LP relaxation replaces $y_a \in \{0,1\}$ with $0 \le y_a \le 1$ and often sets $y_a = x_a/U_a$ at optimum, which underprices fractional capacity.
+O modelo de custo fixo supõe que custos e capacidades são constantes conhecidas, que abrir um arco incorre em seu custo fixo integral, seja o fluxo minúsculo ou grande, e que o fluxo no arco é contínuo. A relaxação linear substitui $y_a \in \{0,1\}$ por $0 \le y_a \le 1$ e, com frequência, assume $y_a = x_a/U_a$ no ótimo, o que subestima o preço da capacidade fracionária.
 
-A cut inequality for a single commodity with demand $D$ follows from summing flow conservation over all nodes in $S$ when $S$ contains the source and not the sink. Internal arcs cancel because each contributes once positively and once negatively, leaving
+Uma desigualdade de corte para uma mercadoria única com demanda $D$ decorre da soma da conservação de fluxo sobre todos os nós de $S$ quando $S$ contém a fonte e não o sumidouro. Os arcos internos se cancelam, pois cada um contribui uma vez positivamente e uma vez negativamente, restando
 $$\sum_{a \in \delta^+(S)} x_a - \sum_{a \in \delta^-(S)} x_a = D.$$
-Since reverse flow is nonnegative, $\sum_{a \in \delta^+(S)} x_a \ge D$. Combined with $x_a \le U_a y_a$, this yields the capacity cut inequality $\sum_{a \in \delta^+(S)} U_a y_a \ge D$. Every feasible integer design must satisfy it for every $s$-$t$ cut.
+Como o fluxo reverso é não negativo, $\sum_{a \in \delta^+(S)} x_a \ge D$. Combinado com $x_a \le U_a y_a$, isso produz a desigualdade de corte de capacidade $\sum_{a \in \delta^+(S)} U_a y_a \ge D$. Todo projeto inteiro viável deve satisfazê-la para todo corte $s$-$t$.
 
-When capacity must be met by opening parallel identical arcs of capacity $u$, demand $d$ requires at least $\lceil d/u \rceil$ open arcs. That ceiling is itself a cut inequality summed over the parallel arc set. In general, cut inequalities are necessary conditions and the LP relaxation strengthened by them gives lower bounds used inside branch-and-cut.
+Quando a capacidade deve ser atendida abrindo arcos paralelos idênticos de capacidade $u$, a demanda $d$ exige ao menos $\lceil d/u \rceil$ arcos abertos. Esse teto é, ele próprio, uma desigualdade de corte somada sobre o conjunto de arcos paralelos. Em geral, as desigualdades de corte são condições necessárias, e a relaxação linear reforçada por elas fornece limitantes inferiores usados dentro de branch-and-cut.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-A basic branch-and-cut scheme solves the LP relaxation with linking constraints, separates violated cut inequalities by finding minimum cuts with capacities $U_a y_a$, adds the violated cuts and branches on fractional $y_a$ variables. For the pure fixed-charge transshipment with a small network, the same method is known as the fixed-charge network flow problem. The Steiner tree variant can be solved by dynamic programming over terminal subsets for small terminal counts or by integer programming with cut constraints.
+Um esquema básico de branch-and-cut resolve a relaxação linear com as restrições de acoplamento, separa as desigualdades de corte violadas encontrando cortes mínimos com capacidades $U_a y_a$, adiciona os cortes violados e ramifica sobre as variáveis $y_a$ fracionárias. Para o transbordo puro com custo fixo em uma rede pequena, o mesmo método é conhecido como o problema de fluxo em redes com custo fixo. A variante da árvore de Steiner pode ser resolvida por programação dinâmica sobre subconjuntos de terminais, para poucos terminais, ou por programação inteira com restrições de corte.
 
-Worked example. A design opens two arcs with fixed charges $f_1 = 150$ and $f_2 = 80$. It sends $d = 12$ units of flow on the first arc at unit cost $c_1 = 3$ and no flow on the second. Total cost is
+Exemplo resolvido. Um projeto abre dois arcos com custos fixos $f_1 = 150$ e $f_2 = 80$. Ele envia $d = 12$ unidades de fluxo pelo primeiro arco a um custo unitário $c_1 = 3$ e nenhum fluxo pelo segundo. O custo total é
 $$150 + 80 + 12 \times 3 = 230 + 36 = 266.$$
 
-In a complete graph cut separating $a = 4$ nodes from $b = 6$ nodes, the number of crossing edges is $4 \times 6 = 24$. Every Steiner tree connecting terminals on both sides must include at least one of those 24 edges.
+Em um corte de grafo completo que separa $a = 4$ nós de $b = 6$ nós, o número de arestas que cruzam o corte é $4 \times 6 = 24$. Toda árvore de Steiner que conecta terminais dos dois lados deve incluir ao menos uma dessas 24 arestas.
 
-For capacity expansion, suppose demand is $d = 50$, each parallel candidate arc has capacity $u = 20$ and fixed opening cost $f = 100$. The minimum number of arcs by cut capacity is $\lceil 50/20 \rceil = 3$, so the minimum opening cost is $3 \times 100 = 300$.
+Para ampliação de capacidade, suponha que a demanda seja $d = 50$, que cada arco candidato paralelo tenha capacidade $u = 20$ e custo fixo de abertura $f = 100$. O número mínimo de arcos pela capacidade do corte é $\lceil 50/20 \rceil = 3$, logo o custo mínimo de abertura é $3 \times 100 = 300$.
 
-## Counterexample
+## Contraexemplo
 
-The LP relaxation of the linking constraints can be strictly fractional and far below the integer optimum. Suppose demand is 10, a single arc has capacity 10 and fixed cost 100 and unit flow cost is zero. Setting $y = 0.5$ and $x = 5$ is feasible in the relaxation and costs 50, but no integer design can carry 10 units unless $y = 1$, costing 100. The relaxation underprices the fixed charge because it scales the opening decision linearly with flow.
+A relaxação linear das restrições de acoplamento pode ser estritamente fracionária e muito inferior ao ótimo inteiro. Suponha que a demanda seja 10, que um único arco tenha capacidade 10, custo fixo 100 e custo unitário de fluxo zero. Definir $y = 0,5$ e $x = 5$ é viável na relaxação e custa 50, mas nenhum projeto inteiro pode transportar 10 unidades a menos que $y = 1$, o que custa 100. A relaxação subestima o custo fixo porque escala a decisão de abertura linearmente com o fluxo.
 
-Another failure is checking cut capacity only for the minimum cardinality cut. Different cuts have different opened capacities. A design can satisfy the cut with fewest edges and still violate a cut whose opened arcs are saturated. Every separating cut must be checked or separated algorithmically.
+Outra falha é verificar a capacidade de corte apenas para o corte de cardinalidade mínima. Cortes diferentes têm capacidades abertas diferentes. Um projeto pode satisfazer o corte com menos arestas e ainda violar um corte cujos arcos abertos estão saturados. Todo corte que separa deve ser verificado ou separado algoritmicamente.
 
-## Common mistakes
+## Erros comuns
 
-Students often write $x_a \le U_a$ without the $y_a$ multiplier, allowing flow on unopened arcs. Another mistake treats fixed cost as a per-unit charge, which removes the binary decision and gives an invalid lower bound that may understate total cost.
+Os estudantes frequentemente escrevem $x_a \le U_a$ sem o multiplicador $y_a$, permitindo fluxo em arcos não abertos. Outro erro é tratar o custo fixo como um encargo por unidade, o que elimina a decisão binária e fornece um limitante inferior inválido que pode subestimar o custo total.
 
-In cut inequalities, forgetting the direction of $\delta^+(S)$ and $\delta^-(S)$ can produce a bound with the wrong sign. Students also assume satisfying the three obvious cuts of a small graph guarantees connectedness; cut conditions must hold for all subsets or the formulation is incomplete.
+Nas desigualdades de corte, esquecer a direção de $\delta^+(S)$ e $\delta^-(S)$ pode produzir um limitante com o sinal errado. Os estudantes também supõem que satisfazer os três cortes óbvios de um grafo pequeno garante a conectividade; as condições de corte devem valer para todos os subconjuntos, ou a formulação fica incompleta.
 
-## Related concepts
+## Conceitos relacionados
 
-Fixed-charge network design extends minimum-cost flow and multi-commodity flow by adding binary arc decisions. It uses cut inequalities and cutting planes much as the TSP uses subtour cuts and its capacitated variants connect to facility location when arcs stand for open links with throughput limits.
+O projeto de redes com custo fixo estende o fluxo de custo mínimo e o fluxo multicommodity ao adicionar decisões binárias de arco. Ele usa desigualdades de corte e planos de corte de modo muito semelhante ao uso de cortes de subciclo pelo TSP, e suas variantes capacitadas se conectam à localização de instalações quando os arcos representam enlaces abertos com limites de vazão.

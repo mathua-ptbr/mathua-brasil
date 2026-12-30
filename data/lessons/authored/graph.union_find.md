@@ -1,19 +1,19 @@
-# Disjoint-set union
+# União e busca (Union-Find)
 
-A disjoint-set structure maintains a partition of vertices under union operations. Union by size keeps the trees shallow and find returns a representative.
+Uma estrutura de união e busca mantém uma partição de vértices sob operações de união. A união por tamanho mantém as árvores rasas e a busca retorna um representante.
 
-## Union by size
+## União por tamanho
 
-Each set starts as a singleton with size 1. A union attaches the smaller root under the larger root. The size of the new root is the sum of the two sizes. This keeps the depth logarithmic.
+Cada conjunto começa como um singleton de tamanho 1. Uma união anexa a raiz menor sob a raiz maior. O tamanho da nova raiz é a soma dos dois tamanhos. Isso mantém a profundidade logarítmica.
 
-## Roots
+## Raízes
 
-The representative of a set is the root of its tree. Path compression points every visited vertex directly at the root. Two vertices are in the same set exactly when their roots are equal.
+O representante de um conjunto é a raiz de sua árvore. A compressão de caminhos aponta cada vértice visitado diretamente para a raiz. Dois vértices estão no mesmo conjunto exatamente quando suas raízes são iguais.
 
-## Component size
+## Tamanho da componente
 
-The size stored at a root is the number of vertices in its component. After all unions, the root of a target vertex gives the component that contains it. The stored size is the answer.
+O tamanho armazenado em uma raiz é o número de vértices em sua componente. Após todas as uniões, a raiz de um vértice alvo fornece a componente que o contém. O tamanho armazenado é a resposta.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

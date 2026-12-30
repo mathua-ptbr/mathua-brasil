@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ideal gas entropy change with temperature and volume",
-    "section": "Ideal gas entropy change with temperature and volume",
+    "label": "Variação de entropia de gás ideal com temperatura e volume",
+    "section": "Variação de entropia de gás ideal com temperatura e volume",
     "subgoals": [
-      "Evaluate Delta S = n C_V ln(T_2/T_1) + n R ln(V_2/V_1) for ideal gases",
-      "Apply the pressure form Delta S = n C_P ln(T_2/T_1) - n R ln(P_2/P_1)",
-      "Use the state-function formula directly for irreversible transitions like free expansion"
+      "Calcular Delta S = n C_V ln(T_2/T_1) + n R ln(V_2/V_1) para gases ideais",
+      "Aplicar a forma com pressão Delta S = n C_P ln(T_2/T_1) - n R ln(P_2/P_1)",
+      "Usar diretamente a fórmula de função de estado para transições irreversíveis como a expansão livre"
     ]
   },
   {
-    "label": "Isobaric and isochoric entropy integrals",
-    "section": "Isobaric and isochoric entropy integrals",
+    "label": "Integrais de entropia isobárica e isocórica",
+    "section": "Integrais de entropia isobárica e isocórica",
     "subgoals": [
-      "Compute Delta S = C ln(T_2/T_1) for a constant-heat-capacity solid or liquid",
-      "Evaluate total entropy generation when two finite bodies equilibrate thermally",
-      "Verify that thermal equilibration always satisfies Delta S_1 + Delta S_2 >= 0"
+      "Calcular Delta S = C ln(T_2/T_1) para um sólido ou líquido com capacidade térmica constante",
+      "Calcular a geração total de entropia quando dois corpos finitos atingem o equilíbrio térmico",
+      "Verificar que o equilíbrio térmico sempre satisfaz Delta S_1 + Delta S_2 >= 0"
     ]
   },
   {
-    "label": "Entropy of mixing for distinct ideal gases",
-    "section": "Entropy of mixing for distinct ideal gases",
+    "label": "Entropia de mistura para gases ideais distintos",
+    "section": "Entropia de mistura para gases ideais distintos",
     "subgoals": [
-      "Compute Delta S_mix = -R sum n_i ln x_i for distinct ideal gases at fixed T and P",
-      "Evaluate Delta S_mix = n R ln 2 for equal molar amounts of two distinct gases",
-      "Recognize that Delta S_mix = 0 when identical gases at equal T and P are connected"
+      "Calcular Delta S_mix = -R sum n_i ln x_i para gases ideais distintos a T e P fixos",
+      "Calcular Delta S_mix = n R ln 2 para quantidades molares iguais de dois gases distintos",
+      "Reconhecer que Delta S_mix = 0 quando gases idênticos a T e P iguais são conectados"
     ]
   }
 ]

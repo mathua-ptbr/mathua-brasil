@@ -1,49 +1,49 @@
 [
   {
-    "label": "The plane that matches the surface",
-    "section": "The plane that matches the surface",
+    "label": "O plano que acompanha a superfície",
+    "section": "O plano que acompanha a superfície",
     "subgoals": [
-      "Write the tangent plane",
-      "Explain the two partial derivatives",
-      "Compute one"
+      "Escrever o plano tangente",
+      "Explicar as duas derivadas parciais",
+      "Calcular uma"
     ],
     "visual": {
       "type": "calc.surface",
-      "title": "Two slopes make one plane",
-      "caption": "The shaded patch touches the surface at the probe. Its two slopes are the partial derivatives, so the plane matches the surface value and both directional slopes there.",
+      "title": "Duas inclinações formam um plano",
+      "caption": "A região sombreada toca a superfície no ponto de sondagem. Suas duas inclinações são as derivadas parciais, então o plano acompanha o valor da superfície e ambas as inclinações direcionais nesse ponto.",
       "params": {
         "field": "bowl",
         "x0": 1,
         "y0": 0.6
       },
       "predict": {
-        "question": "What supplies the coefficients of the tangent plane?",
+        "question": "O que fornece os coeficientes do plano tangente?",
         "options": [
-          "The two partial derivatives",
-          "The two second derivatives",
-          "The function value alone"
+          "As duas derivadas parciais",
+          "As duas derivadas segundas",
+          "Apenas o valor da função"
         ],
         "answer": 0,
-        "explain": "z = f(x0, y0) + fx (x − x0) + fy (y − y0). The two slopes are the partial derivatives at the probe."
+        "explain": "z = f(x0, y0) + fx (x − x0) + fy (y − y0). As duas inclinações são as derivadas parciais no ponto de sondagem."
       }
     }
   },
   {
-    "label": "Linear approximation",
-    "section": "Linear approximation",
+    "label": "Aproximação linear",
+    "section": "Aproximação linear",
     "subgoals": [
-      "Drop the higher-order terms",
-      "Estimate a small change",
-      "Read it as error propagation"
+      "Descartar os termos de ordem superior",
+      "Estimar uma pequena variação",
+      "Interpretar como propagação de erro"
     ]
   },
   {
-    "label": "Where the approximation is exact",
-    "section": "Where the approximation is exact",
+    "label": "Onde a aproximação é exata",
+    "section": "Onde a aproximação é exata",
     "subgoals": [
-      "For a quadratic step of one",
-      "Say when the plane is good",
-      "Compare with the one-variable case"
+      "Para um passo quadrático de um",
+      "Dizer quando o plano é bom",
+      "Comparar com o caso de uma variável"
     ]
   }
 ]

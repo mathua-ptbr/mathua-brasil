@@ -1,29 +1,29 @@
 [
   {
-    "label": "Margin",
-    "section": "Margin",
+    "label": "Margem",
+    "section": "Margem",
     "subgoals": [
-      "Identify the given information for margin.",
-      "Apply the relationship in margin.",
-      "Check the result against the original hinge loss problem."
+      "Identificar as informações dadas para a margem.",
+      "Aplicar a relação na margem.",
+      "Conferir o resultado com o problema original de perda hinge."
     ]
   },
   {
-    "label": "Loss",
-    "section": "Loss",
+    "label": "Perda",
+    "section": "Perda",
     "subgoals": [
-      "Identify the given information for loss.",
-      "Apply the relationship in loss.",
-      "Check the result against the original hinge loss problem."
+      "Identificar as informações dadas para a perda.",
+      "Aplicar a relação na perda.",
+      "Conferir o resultado com o problema original de perda hinge."
     ]
   },
   {
-    "label": "Subgradient",
-    "section": "Subgradient",
+    "label": "Subgradiente",
+    "section": "Subgradiente",
     "subgoals": [
-      "Identify the given information for subgradient.",
-      "Apply the relationship in subgradient.",
-      "Check the result against the original hinge loss problem."
+      "Identificar as informações dadas para o subgradiente.",
+      "Aplicar a relação no subgradiente.",
+      "Conferir o resultado com o problema original de perda hinge."
     ]
   }
 ]

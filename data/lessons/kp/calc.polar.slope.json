@@ -1,29 +1,29 @@
 [
   {
-    "label": "The derivative in polar form",
-    "section": "The derivative in polar form",
+    "label": "A derivada na forma polar",
+    "section": "A derivada na forma polar",
     "subgoals": [
-      "Write the formula",
-      "See the curve as parametrised",
-      "Compute one slope"
+      "Escrever a fórmula",
+      "Ver a curva como parametrizada",
+      "Calcular um coeficiente angular"
     ]
   },
   {
-    "label": "Where it simplifies",
-    "section": "Where it simplifies",
+    "label": "Onde ela se simplifica",
+    "section": "Onde ela se simplifica",
     "subgoals": [
-      "Use a constant radius",
-      "Reduce to minus cotangent",
-      "Detect a vertical tangent"
+      "Usar um raio constante",
+      "Reduzir a menos cotangente",
+      "Detectar uma reta tangente vertical"
     ]
   },
   {
-    "label": "Checking against the geometry",
-    "section": "Checking against the geometry",
+    "label": "Conferindo com a geometria",
+    "section": "Verificando com a geometria",
     "subgoals": [
-      "Draw the point and heading",
-      "Interpret the slope's sign",
-      "Catch a transposed term"
+      "Desenhar o ponto e a direção",
+      "Interpretar o sinal do coeficiente angular",
+      "Perceber um termo transposto"
     ]
   }
 ]

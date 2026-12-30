@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Sturm-Liouville form",
-    "section": "The Sturm-Liouville form",
+    "label": "A forma de Sturm-Liouville",
+    "section": "A forma de Sturm-Liouville",
     "subgoals": [
-      "Write the self-adjoint form",
-      "Identify the weight",
-      "Move derivatives by parts"
+      "Escrever a forma autoadjunta",
+      "Identificar o peso",
+      "Mover as derivadas por partes"
     ]
   },
   {
-    "label": "Eigenvalues and eigenfunctions",
-    "section": "Eigenvalues and eigenfunctions",
+    "label": "Autovalores e autofunções",
+    "section": "Autovalores e autofunções",
     "subgoals": [
-      "List the spectral facts",
-      "State weighted orthogonality",
-      "Count eigenfunctions per eigenvalue"
+      "Listar os fatos espectrais",
+      "Enunciar a ortogonalidade com peso",
+      "Contar as autofunções por autovalor"
     ]
   },
   {
-    "label": "An example on an interval",
-    "section": "An example on an interval",
+    "label": "Um exemplo em um intervalo",
+    "section": "Um exemplo em um intervalo",
     "subgoals": [
-      "Fix the interval and data",
-      "Solve for the eigenvalues",
-      "Check the norm and orthogonality"
+      "Fixar o intervalo e os dados",
+      "Resolver para os autovalores",
+      "Verificar a norma e a ortogonalidade"
     ]
   }
 ]

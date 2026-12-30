@@ -1,21 +1,21 @@
-# Eigenvalue sensitivity
+# Sensibilidade dos autovalores
 
-An eigenvalue moves when the matrix is perturbed, and the movement depends on the angle between its left and right eigenvectors. Near-defective eigenvalues are far more sensitive than the matrix condition number suggests.
+Um autovalor se desloca quando a matriz é perturbada, e esse deslocamento depende do ângulo entre seus autovetores à esquerda e à direita. Autovalores quase defectivos são muito mais sensíveis do que sugere o número de condição da matriz.
 
-## First-order shift
+## Deslocamento de primeira ordem
 
-For a simple eigenvalue, \(d\lambda=v^{T}Eu/(v^{T}u)\), where \(u\) and \(v\) are right and left eigenvectors. The denominator can be tiny even when \(A\) is well conditioned.
+Para um autovalor simples, \(d\lambda=v^{T}Eu/(v^{T}u)\), em que \(u\) e \(v\) são os autovetores à direita e à esquerda. O denominador pode ser minúsculo mesmo quando \(A\) é bem condicionada.
 
-## The amplification factor
+## O fator de amplificação
 
-The quantity \(1/|v^{T}u|\) is the condition number of the eigenvalue. It equals one for a normal matrix and grows without bound as the eigenvalue becomes defective.
+A quantidade \(1/|v^{T}u|\) é o número de condição do autovalor. Ele é igual a um para uma matriz normal e cresce sem limite à medida que o autovalor se torna defectivo.
 
-## Practical reading
+## Leitura prática
 
-A cluster of eigenvalues is hard to resolve individually because perturbations mix the cluster. Algorithms therefore compute invariant subspaces rather than single vectors.
+Um aglomerado de autovalores é difícil de resolver individualmente porque as perturbações misturam o aglomerado. Por isso, os algoritmos calculam subespaços invariantes em vez de vetores isolados.
 
-To check your understanding, perturb the matrix, form the reciprocal overlap and resolve a cluster.
+Para verificar sua compreensão, perturbe a matriz, forme a sobreposição recíproca e resolva um aglomerado.
 
-An eigenvalue is only as stable as the angle between its two eigenvectors.
+Um autovalor é tão estável quanto o ângulo entre seus dois autovetores.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

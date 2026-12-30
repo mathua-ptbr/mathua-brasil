@@ -1,19 +1,19 @@
-# Breadth-first search
+# Busca em largura
 
-Breadth-first search visits vertices in layers by distance. It finds shortest paths in an unweighted graph.
+A busca em largura visita os vértices em camadas por distância. Ela encontra caminhos mínimos em um grafo não ponderado.
 
-## Layers
+## Camadas
 
-The source is at distance 0. Its neighbours are at distance 1. Every vertex is reached by a shortest path, so its distance is the number of layers between it and the source.
+A origem está à distância 0. Seus vizinhos estão à distância 1. Todo vértice é alcançado por um caminho mínimo, de modo que sua distância é o número de camadas entre ele e a origem.
 
-## The queue order
+## A ordem da fila
 
-A queue processes vertices in the order they were discovered. All vertices at one distance are processed before any vertex at the next distance. The visit order is therefore nondecreasing in distance.
+Uma fila processa os vértices na ordem em que foram descobertos. Todos os vértices de uma mesma distância são processados antes de qualquer vértice da distância seguinte. A ordem de visita é, portanto, não decrescente em distância.
 
-## Counting a layer
+## Contando uma camada
 
-The number of vertices at a given distance can be counted from the distance array. It is not the same as the number of vertices within that distance. The layer is exactly the set of vertices whose distance equals the target distance.
+O número de vértices a uma dada distância pode ser contado a partir do vetor de distâncias. Ele não é o mesmo que o número de vértices dentro dessa distância. A camada é exatamente o conjunto de vértices cuja distância é igual à distância alvo.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The eventual envelope",
-    "section": "The eventual envelope",
+    "label": "A envoltória eventual",
+    "section": "A envoltória eventual",
     "subgoals": [
-      "Take the supremum of each tail",
-      "Take the infimum over the tails",
-      "Match it with the limit inferior"
+      "Tomar o supremo de cada cauda",
+      "Tomar o ínfimo sobre as caudas",
+      "Comparar com o limite inferior"
     ]
   },
   {
-    "label": "Convergence and the two limits",
-    "section": "Convergence and the two limits",
+    "label": "Convergência e os dois limites",
+    "section": "Convergência e os dois limites",
     "subgoals": [
-      "Compare the two eventual bounds",
-      "Squeeze the tail when they agree",
-      "Read oscillation when they differ"
+      "Comparar as duas cotas eventuais",
+      "Aplicar o teorema do confronto à cauda quando coincidem",
+      "Ler a oscilação quando diferem"
     ]
   },
   {
-    "label": "Uses and comparison",
-    "section": "Uses and comparison",
+    "label": "Usos e comparação",
+    "section": "Usos e comparação",
     "subgoals": [
-      "Use them when the limit may not exist",
-      "State the ratio and root tests with them",
-      "Recover the Bolzano-Weierstrass theorem"
+      "Usá-los quando o limite pode não existir",
+      "Enunciar os testes da razão e da raiz com eles",
+      "Recuperar o teorema de Bolzano-Weierstrass"
     ]
   }
 ]

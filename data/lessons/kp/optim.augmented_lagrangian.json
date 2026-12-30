@@ -1,29 +1,29 @@
 [
   {
-    "label": "Update the multiplier",
-    "section": "Updating a multiplier",
+    "label": "Atualizar o multiplicador",
+    "section": "Atualizando um multiplicador",
     "subgoals": [
-      "take the current constraint value",
-      "multiply by the weight",
-      "add to the multiplier"
+      "tomar o valor atual da restrição",
+      "multiplicar pelo peso",
+      "somar ao multiplicador"
     ]
   },
   {
-    "label": "Evaluate the augmented objective",
-    "section": "Evaluating the augmented objective",
+    "label": "Calcular o valor do objetivo aumentado",
+    "section": "Calculando o valor do objetivo aumentado",
     "subgoals": [
-      "add the multiplier term",
-      "add the quadratic penalty",
-      "minimize over the primal variables"
+      "somar o termo do multiplicador",
+      "somar a penalidade quadrática",
+      "minimizar em relação às variáveis primais"
     ]
   },
   {
-    "label": "Test convergence",
-    "section": "Evaluating the augmented objective",
+    "label": "Testar a convergência",
+    "section": "Calculando o valor do objetivo aumentado",
     "subgoals": [
-      "check the violation",
-      "check the multiplier change",
-      "decide whether to raise the weight"
+      "verificar a violação",
+      "verificar a variação do multiplicador",
+      "decidir se o peso deve ser aumentado"
     ]
   }
 ]

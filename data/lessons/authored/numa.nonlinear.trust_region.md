@@ -1,21 +1,21 @@
-# Trust-region methods
+# Métodos de região de confiança
 
-A trust-region method minimises a local model inside a ball whose radius it controls. The radius grows when the model predicts well and shrinks when it does not.
+Um método de região de confiança minimiza um modelo local dentro de uma bola cujo raio ele controla. O raio cresce quando o modelo prevê bem e diminui quando não prevê.
 
-## The ratio
+## A razão
 
-The agreement ratio is the actual reduction divided by the predicted reduction. A ratio above 0.75 suggests a larger radius; below 0.25 suggests a smaller one.
+A razão de concordância é a redução real dividida pela redução prevista. Uma razão acima de 0,75 sugere um raio maior; abaixo de 0,25 sugere um raio menor.
 
-## The subproblem
+## O subproblema
 
-Minimising a quadratic inside a ball is a constrained problem solved by a dogleg or conjugate-gradient iteration. The solution lies on the boundary when the model is unbounded below.
+Minimizar uma quadrática dentro de uma bola é um problema com restrição resolvido por uma iteração dogleg ou de gradiente conjugado. A solução fica na fronteira quando o modelo é ilimitado inferiormente.
 
-## Robustness
+## Robustez
 
-Because every step is bounded, convergence can be proved from remote starting points. A line search needs more care to achieve the same guarantee.
+Como cada passo é limitado, a convergência pode ser provada a partir de pontos de partida distantes. Uma busca linear precisa de mais cuidado para alcançar a mesma garantia.
 
-To check your understanding, compute actual reduction, solve in the ball and bound every step.
+Para verificar seu entendimento, calcule a redução real, resolva dentro da bola e limite cada passo.
 
-The trust radius is a measured claim about how far the model can be believed.
+O raio de confiança é uma afirmação medida sobre até onde o modelo pode ser considerado confiável.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

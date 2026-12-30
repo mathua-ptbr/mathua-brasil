@@ -1,19 +1,19 @@
-# Evaluating a higher-order derivative
+# Calculando uma derivada de ordem superior
 
-## The power rule applied k times
+## A regra da potência aplicada k vezes
 
-The k-th derivative of a power is found by applying the power rule k times, and each application brings the current exponent down as a factor and reduces it by one. So the result is a falling product of the exponents times the exponent that remains.
+A k-ésima derivada de uma potência é obtida aplicando a regra da potência k vezes, e cada aplicação traz o expoente atual para baixo como fator e o reduz em uma unidade. Assim, o resultado é um produto decrescente dos expoentes vezes o expoente que resta.
 
-For a power of x the computation is therefore a product and a subtraction, and nothing about it needs the intermediate derivatives written out.
+Para uma potência de x, o cálculo é, portanto, um produto e uma subtração, e nada nele exige que as derivadas intermediárias sejam escritas.
 
-## The falling factorial
+## O fatorial decrescente
 
-The factors that come down are the exponents counted downward, which is the falling factorial. It is why a derivative of a power eventually reaches zero: after as many steps as the exponent, one of the factors is zero, and every later derivative of a polynomial is zero too.
+Os fatores que descem são os expoentes contados de forma decrescente, o que é o fatorial decrescente. É por isso que uma derivada de uma potência eventualmente chega a zero: após tantos passos quantos forem o expoente, um dos fatores é zero, e toda derivada posterior de um polinômio também é zero.
 
-That is the reason a polynomial of degree n has derivatives of every order up to n and none above.
+Essa é a razão pela qual um polinômio de grau n tem derivadas de todas as ordens até n e nenhuma acima disso.
 
-## Evaluating at a point
+## Calculando em um ponto
 
-Substituting the point into the k-th derivative does not need the derivative written as a function: substitute into the product form directly. The exponent that remains is the original one minus the number of steps, so a value can be computed without any intermediate algebra.
+Substituir o ponto na k-ésima derivada não exige que a derivada seja escrita como função: substitua diretamente na forma do produto. O expoente que resta é o original menos o número de passos, de modo que um valor pode ser calculado sem nenhuma álgebra intermediária.
 
-The check is that the sign follows the parity of the point and the power in the way the product says, which catches a lost factor or a forgotten step.
+A verificação é que o sinal segue a paridade do ponto e da potência conforme o produto indica, o que detecta um fator perdido ou um passo esquecido.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Colored noise as parallel subchannels",
-    "section": "Colored noise as parallel subchannels",
+    "label": "Ruído colorido como subcanais paralelos",
+    "section": "Ruído colorido como subcanais paralelos",
     "subgoals": [
-      "State the definition and hypotheses for Colored noise as parallel subchannels",
-      "Work through the derivation or bound in Colored noise as parallel subchannels",
-      "Apply Colored noise as parallel subchannels to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Ruído colorido como subcanais paralelos",
+      "Desenvolver a dedução ou o limitante em Ruído colorido como subcanais paralelos",
+      "Aplicar Ruído colorido como subcanais paralelos a uma instância finita concreta"
     ]
   },
   {
-    "label": "Spectral water-filling",
-    "section": "Spectral water-filling",
+    "label": "Preenchimento espectral de água",
+    "section": "Preenchimento espectral de água",
     "subgoals": [
-      "State the definition and hypotheses for Spectral water-filling",
-      "Work through the derivation or bound in Spectral water-filling",
-      "Apply Spectral water-filling to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Preenchimento espectral de água",
+      "Desenvolver a dedução ou o limitante em Preenchimento espectral de água",
+      "Aplicar Preenchimento espectral de água a uma instância finita concreta"
     ]
   },
   {
-    "label": "White versus colored noise examples",
-    "section": "White versus colored noise examples",
+    "label": "Exemplos de ruído branco versus colorido",
+    "section": "Exemplos com ruído branco versus colorido",
     "subgoals": [
-      "State the definition and hypotheses for White versus colored noise examples",
-      "Work through the derivation or bound in White versus colored noise examples",
-      "Apply White versus colored noise examples to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Exemplos de ruído branco versus colorido",
+      "Desenvolver a dedução ou o limitante em Exemplos de ruído branco versus colorido",
+      "Aplicar Exemplos de ruído branco versus colorido a uma instância finita concreta"
     ]
   }
 ]

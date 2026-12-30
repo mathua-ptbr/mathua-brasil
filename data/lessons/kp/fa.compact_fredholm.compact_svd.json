@@ -1,29 +1,29 @@
 [
   {
-    "label": "Singular value decomposition of compact operators",
-    "section": "Singular value decomposition of compact operators",
+    "label": "Decomposição em valores singulares de operadores compactos",
+    "section": "Decomposição em valores singulares de operadores compactos",
     "subgoals": [
-      "State the SVD series for a compact operator",
-      "Build f_n from Te_n and s_n from T*T",
-      "Prove orthonormality of the right and left singular vectors"
+      "Enunciar a série da SVD para um operador compacto",
+      "Construir f_n a partir de Te_n e s_n a partir de T*T",
+      "Provar a ortonormalidade dos vetores singulares à direita e à esquerda"
     ]
   },
   {
-    "label": "Eigenvalues of T*T and singular values",
-    "section": "Eigenvalues of T*T and singular values",
+    "label": "Autovalores de T*T e valores singulares",
+    "section": "Autovalores de T*T e valores singulares",
     "subgoals": [
-      "Compute singular values from eigenvalues of T*T",
-      "Express operator, Hilbert-Schmidt and nuclear norms in singular values",
-      "Use the minimax characterization of singular values"
+      "Calcular os valores singulares a partir dos autovalores de T*T",
+      "Expressar as normas de operador, de Hilbert-Schmidt e nuclear em termos dos valores singulares",
+      "Usar a caracterização minimax dos valores singulares"
     ]
   },
   {
-    "label": "Diagonal and finite-dimensional examples",
-    "section": "Diagonal and finite-dimensional examples",
+    "label": "Exemplos diagonais e de dimensão finita",
+    "section": "Exemplos diagonais e de dimensão finita",
     "subgoals": [
-      "Compute singular values of a diagonal operator",
-      "Count rank and zero singular values from a diagonal matrix",
-      "Explain why the SVD series fails to converge in norm for the identity"
+      "Calcular os valores singulares de um operador diagonal",
+      "Contar o posto e os valores singulares nulos a partir de uma matriz diagonal",
+      "Explicar por que a série da SVD não converge em norma para a identidade"
     ]
   }
 ]

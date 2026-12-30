@@ -1,50 +1,50 @@
-# Nonhomogeneous Linear ODEs
+# EDOs Lineares Não Homogêneas
 
-A second-order linear nonhomogeneous ODE has the form:
+Uma EDO linear não homogênea de segunda ordem tem a forma:
 
 $$y'' + p(x)y' + q(x)y = r(x)$$
 
-where $r(x) \neq 0$. The **general solution** is:
+onde $r(x) \neq 0$. A **solução geral** é:
 
 $$y = y_h + y_p$$
 
-where $y_h$ solves the homogeneous equation ($y'' + py' + qy = 0$) and $y_p$ is any particular solution.
+onde $y_h$ resolve a equação homogênea ($y'' + py' + qy = 0$) e $y_p$ é qualquer solução particular.
 
-## Method of Undetermined Coefficients
+## Método dos Coeficientes a Determinar
 
-For constant-coefficient equations with $r(x)$ of special form:
+Para equações de coeficientes constantes com $r(x)$ de forma especial:
 
-**Case 1:** $r(x) = e^{\alpha x}$, Try $y_p = Ae^{\alpha x}$.
-**Case 2:** $r(x) = \cos(\beta x)$ or $\sin(\beta x)$, Try $y_p = A\cos(\beta x) + B\sin(\beta x)$.
-**Case 3:** $r(x) = polynomial$, Try $y_p$ as a general polynomial of the same degree.
+**Caso 1:** $r(x) = e^{\alpha x}$, Tente $y_p = Ae^{\alpha x}$.
+**Caso 2:** $r(x) = \cos(\beta x)$ ou $\sin(\beta x)$, Tente $y_p = A\cos(\beta x) + B\sin(\beta x)$.
+**Caso 3:** $r(x) = polinômio$, Tente $y_p$ como um polinômio geral de mesmo grau.
 
-**Modification Rule:** If the trial form is already a solution of the homogeneous equation, multiply by $x$ (or $x^2$ if needed).
+**Regra de modificação:** Se a forma tentativa já for solução da equação homogênea, multiplique por $x$ (ou $x^2$ se necessário).
 
-**Example 1:** Solve $y'' - 3y' + 2y = e^{3x}$.
+**Exemplo 1:** Resolva $y'' - 3y' + 2y = e^{3x}$.
 
-Homogeneous: $r^2 - 3r + 2 = 0$, roots $r = 1, 2$.
+Homogênea: $r^2 - 3r + 2 = 0$, raízes $r = 1, 2$.
 $y_h = C_1e^x + C_2e^{2x}$
 
-Particular: Try $y_p = Ae^{3x}$, substitute:
-$9Ae^{3x} - 9Ae^{3x} + 2Ae^{3x} = 2Ae^{3x} = e^{3x}$, so $A = 1/2$.
+Particular: Tente $y_p = Ae^{3x}$, substitua:
+$9Ae^{3x} - 9Ae^{3x} + 2Ae^{3x} = 2Ae^{3x} = e^{3x}$, então $A = 1/2$.
 
-General solution: $y = C_1e^x + C_2e^{2x} + \frac{1}{2}e^{3x}$
+Solução geral: $y = C_1e^x + C_2e^{2x} + \frac{1}{2}e^{3x}$
 
-**Example 2:** Solve $y'' + y = \sin x$.
+**Exemplo 2:** Resolva $y'' + y = \sin x$.
 
-Homogeneous: $r^2 + 1 = 0$, roots $r = \pm i$.
+Homogênea: $r^2 + 1 = 0$, raízes $r = \pm i$.
 $y_h = C_1\cos x + C_2\sin x$
 
-Particular: Since $\sin x$ is already in $y_h$, try $y_p = Ax\cos x + Bx\sin x$.
-After substitution: $A = 0$, $B = -\frac{1}{2}$.
+Particular: Como $\sin x$ já está em $y_h$, tente $y_p = Ax\cos x + Bx\sin x$.
+Após a substituição: $A = 0$, $B = -\frac{1}{2}$.
 $y_p = -\frac{1}{2}x\cos x$
 
-General solution: $y = C_1\cos x + C_2\sin x - \frac{1}{2}x\cos x$
+Solução geral: $y = C_1\cos x + C_2\sin x - \frac{1}{2}x\cos x$
 
-## Variation of Parameters
+## Variação dos Parâmetros
 
-For any $r(x)$, given two linearly independent solutions $y_1, y_2$ of the homogeneous equation:
+Para qualquer $r(x)$, dadas duas soluções linearmente independentes $y_1, y_2$ da equação homogênea:
 
 $$y_p = -y_1 \int \frac{y_2 r}{W} dx + y_2 \int \frac{y_1 r}{W} dx$$
 
-where $W = y_1y_2' - y_2y_1'$ is the Wronskian.
+onde $W = y_1y_2' - y_2y_1'$ é o wronskiano.

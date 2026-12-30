@@ -1,41 +1,41 @@
-# Backward induction in perfect-information games
+# Indução retroativa em jogos de informação perfeita
 
-Backward induction solves finite perfect-information games by starting at the last decision nodes and replacing each with the payoff of the mover's best continuation. Repeating this rollback toward the root yields a subgame-perfect equilibrium and a unique equilibrium payoff in generic games. The method captures sequential rationality because every decision is optimal given the continuation play that actually follows.
+A indução retroativa resolve jogos finitos de informação perfeita começando pelos últimos nós de decisão e substituindo cada um pelo pagamento da melhor continuação de quem decide. Repetir esse retrocesso em direção à raiz produz um equilíbrio perfeito em subjogos e um pagamento de equilíbrio único em jogos genéricos. O método captura a racionalidade sequencial porque cada decisão é ótima dado o jogo de continuação que de fato se segue.
 
-## Backward induction at terminal decision nodes
+## Indução retroativa em nós de decisão terminais
 
-At a final decision node the mover has no future choices to anticipate and simply selects the largest available continuation payoff. If the two terminal payoffs at the node are $u$ and $v$, backward induction replaces the node with $\max(u,v)$. For example if the final mover can end with 30 or 47, the node value is 47. This replacement step is the base case of the rollback algorithm.
+Em um nó de decisão final, quem decide não tem escolhas futuras a antecipar e simplesmente seleciona o maior pagamento de continuação disponível. Se os dois pagamentos terminais no nó são $u$ e $v$, a indução retroativa substitui o nó por $\max(u,v)$. Por exemplo, se quem decide por último pode terminar com 30 ou 47, o valor do nó é 47. Esse passo de substituição é o caso base do algoritmo de retrocesso.
 
-## Rollback across stages
+## Retrocesso ao longo dos estágios
 
-Rolling back a two-stage game requires evaluating each subgame from the bottom up. Suppose player 1 can stop for payoff $u_1$ or move to a node where player 2 chooses between payoffs $u_2$ and $u_3$ for player 1 while player 2 minimizes player 1's payoff. Player 2 chooses $\min(u_2,u_3)$ at that node, and player 1 then chooses
+Retroceder um jogo de dois estágios exige avaliar cada subjogo de baixo para cima. Suponha que o jogador 1 pode parar com pagamento $u_1$ ou avançar para um nó em que o jogador 2 escolhe entre os pagamentos $u_2$ e $u_3$ para o jogador 1, enquanto o jogador 2 minimiza o pagamento do jogador 1. O jogador 2 escolhe $\min(u_2,u_3)$ nesse nó, e o jogador 1 então escolhe
 $$\max\bigl(u_1,\min(u_2,u_3)\bigr).$$
-For $u_1=5$, $u_2=8$, $u_3=3$ the continuation value is 3 and player 1 chooses 5. The order of operations matters: evaluate the later node first.
+Para $u_1=5$, $u_2=8$, $u_3=3$ o valor de continuação é 3 e o jogador 1 escolhe 5. A ordem das operações importa: avalie primeiro o nó posterior.
 
-## Take-away games and winning positions
+## Jogos de retirada e posições vencedoras
 
-Backward induction also solves combinatorial games. In a take-away game where players alternately remove 1 or 2 tokens and the player taking the last token wins, a pile of 0 tokens is losing for the player to move because the opponent just took the last token. Working upward shows that multiples of 3 are losing positions: from a multiple of 3 any removal leaves a non-multiple, while from any non-multiple the mover can remove the remainder modulo 3 to leave a multiple of 3. For $n=14$ the first player removes 2 tokens to leave 12.
+A indução retroativa também resolve jogos combinatórios. Em um jogo de retirada em que os jogadores alternadamente removem 1 ou 2 fichas e o jogador que retira a última ficha vence, uma pilha de 0 fichas é perdedora para quem deve jogar, porque o oponente acabou de retirar a última ficha. Trabalhando de baixo para cima, mostra-se que os múltiplos de 3 são posições perdedoras: a partir de um múltiplo de 3, qualquer retirada deixa um não múltiplo, enquanto a partir de qualquer não múltiplo quem joga pode remover o resto módulo 3 para deixar um múltiplo de 3. Para $n=14$ o primeiro jogador remove 2 fichas para deixar 12.
 
-## Definition
+## Definição
 
-A finite extensive-form game with perfect information has a tree in which every information set is a singleton and all terminal histories are finite. Backward induction assigns each terminal node its payoff vector and then works from the deepest decision nodes upward: at a node controlled by player $i$, keep the continuation whose payoff to player $i$ is maximal. The values assigned at the root are the backward-induction payoffs, and the selected actions form a subgame-perfect equilibrium.
+Um jogo finito em forma extensiva com informação perfeita tem uma árvore na qual todo conjunto de informação é unitário e todas as histórias terminais são finitas. A indução retroativa atribui a cada nó terminal seu vetor de pagamentos e então trabalha dos nós de decisão mais profundos para cima: em um nó controlado pelo jogador $i$, mantém a continuação cujo pagamento ao jogador $i$ é máximo. Os valores atribuídos na raiz são os pagamentos da indução retroativa, e as ações selecionadas formam um equilíbrio perfeito em subjogos.
 
-## Derivation
+## Dedução
 
-Prove by induction on the height of a node that backward induction yields a subgame-perfect equilibrium in the subtree rooted there. At a terminal node the action set is empty and the statement is immediate. At a decision node of height $h>0$, by the induction hypothesis each child subtree has a subgame-perfect continuation. Player $i$'s best response at the node must choose a child whose continuation payoff is maximal; otherwise a unilateral deviation to a better child would raise payoff. Selecting such a child and combining it with the inductive continuations yields subgame perfection for the whole subtree, and the root case completes the proof.
+Prove por indução sobre a altura de um nó que a indução retroativa produz um equilíbrio perfeito em subjogos na subárvore enraizada ali. Em um nó terminal o conjunto de ações é vazio e a afirmação é imediata. Em um nó de decisão de altura $h>0$, pela hipótese de indução cada subárvore filha tem uma continuação perfeita em subjogos. A melhor resposta do jogador $i$ no nó deve escolher um filho cujo pagamento de continuação seja máximo; caso contrário, um desvio unilateral para um filho melhor aumentaria o pagamento. Selecionar tal filho e combiná-lo com as continuações indutivas produz a perfeição em subjogos para toda a subárvore, e o caso da raiz conclui a prova.
 
-## Worked example
+## Exemplo resolvido
 
-In a market-entry tree, player 1 chooses Out for payoff 4 or In. After In, player 2 chooses Fight or Accommodate. Fight gives player 1 payoff 0 and player 2 payoff $-2$, while Accommodate gives player 1 payoff 6 and player 2 payoff 3. Working backward, player 2 prefers Accommodate because $3>-2$. Thus In leads to payoff 6 for player 1, and at the root player 1 compares Out's 4 with 6 and chooses In. The subgame-perfect outcome is $(6,3)$.
+Em uma árvore de entrada em mercado, o jogador 1 escolhe Fora, com pagamento 4, ou Entrar. Após Entrar, o jogador 2 escolhe Lutar ou Acomodar. Lutar dá ao jogador 1 pagamento 0 e ao jogador 2 pagamento $-2$, enquanto Acomodar dá ao jogador 1 pagamento 6 e ao jogador 2 pagamento 3. Trabalhando de trás para frente, o jogador 2 prefere Acomodar porque $3>-2$. Assim, Entrar leva ao pagamento 6 para o jogador 1, e na raiz o jogador 1 compara o 4 de Fora com 6 e escolhe Entrar. O resultado perfeito em subjogos é $(6,3)$.
 
-## Counterexample
+## Contraexemplo
 
-A noncredible threat can change the normal-form Nash set but not the backward-induction outcome. Suppose player 2 announces that after In it will play Fight even though Accommodate gives 3 rather than $-2$. The profile (Out, Fight) can be a Nash equilibrium of the strategic form if player 2's fight threat deters entry, but it is not subgame perfect because at player 2's node Fighting is strictly worse than Accommodating. Backward induction rejects the threat.
+Uma ameaça não crível pode mudar o conjunto de equilíbrios de Nash da forma normal, mas não o resultado da indução retroativa. Suponha que o jogador 2 anuncie que, após Entrar, jogará Lutar, embora Acomodar dê 3 em vez de $-2$. O perfil (Fora, Lutar) pode ser um equilíbrio de Nash da forma estratégica se a ameaça de lutar do jogador 2 dissuadir a entrada, mas não é perfeito em subjogos porque, no nó do jogador 2, Lutar é estritamente pior do que Acomodar. A indução retroativa rejeita a ameaça.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to evaluate a root decision before evaluating the deeper node that follows it, or to assume a player chooses an action that is optimal only conditional on a noncredible continuation. Always start from terminal nodes and move toward the root one decision at a time.
+Um erro comum é avaliar uma decisão da raiz antes de avaliar o nó mais profundo que a segue, ou supor que um jogador escolhe uma ação que só é ótima condicionada a uma continuação não crível. Comece sempre pelos nós terminais e avance em direção à raiz uma decisão de cada vez.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Extensive-form games and information sets. It provides the foundation for Subgame-perfect Nash equilibrium.
+Esta aula se baseia em Jogos em forma extensiva e conjuntos de informação. Ela fornece a base para o Equilíbrio de Nash perfeito em subjogos.

@@ -1,21 +1,21 @@
-# The Svarc-Milnor lemma
+# O lema de Švarc-Milnor
 
-The Švarc–Milnor lemma says a group acting properly and cocompactly by isometries on a geodesic space is finitely generated and quasi-isometric to that space.
+O lema de Švarc-Milnor diz que um grupo que age de forma própria e cocompacta por isometrias em um espaço geodésico é finitamente gerado e quase-isométrico a esse espaço.
 
-## The orbit map
+## A aplicação de órbita
 
-Choose a basepoint in the space. The map sending a group element to its translate of that point is a quasi-isometry when the action is proper and cocompact.
+Escolha um ponto base no espaço. A aplicação que leva um elemento do grupo ao seu transladado desse ponto é uma quase-isometria quando a ação é própria e cocompacta.
 
-## The orbit count
+## A contagem de órbitas
 
-Cocompactness means the quotient by the action is compact. The space is then a union of finitely many translates of a compact fundamental domain.
+Cocompacidade significa que o quociente pela ação é compacto. O espaço é, então, uma união de finitas transladadas de um domínio fundamental compacto.
 
-## Consequences
+## Consequências
 
-The group is finitely generated and has the same growth degree as the space. Hence the fundamental group of a compact manifold is quasi-isometric to its universal cover.
+O grupo é finitamente gerado e tem o mesmo grau de crescimento que o espaço. Portanto, o grupo fundamental de uma variedade compacta é quase-isométrico ao seu recobrimento universal.
 
-To check your understanding, choose a basepoint, read cocompactness and infer finite generation.
+Para verificar sua compreensão, escolha um ponto base, leia a cocompacidade e infira a geração finita.
 
-Švarc–Milnor links group actions to large-scale geometry.
+Švarc-Milnor relaciona ações de grupo à geometria em larga escala.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

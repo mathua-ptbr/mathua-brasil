@@ -1,47 +1,47 @@
-# Pure-strategy Nash equilibrium
+# Equilíbrio de Nash em estratégias puras
 
-A pure-strategy Nash equilibrium is a strategy profile in which no player can increase payoff by unilaterally changing strategy while the others stay fixed. It formalizes a self-enforcing prediction: once the profile is expected, every player's strategy is optimal. Pure equilibria may fail to exist, may be multiple or may coexist with mixed equilibria.
+Um equilíbrio de Nash em estratégias puras é um perfil de estratégias no qual nenhum jogador pode aumentar seu pagamento mudando unilateralmente de estratégia enquanto os demais permanecem fixos. Ele formaliza uma previsão autoimposta: uma vez que o perfil é esperado, a estratégia de cada jogador é ótima. Equilíbrios puros podem não existir, podem ser múltiplos ou podem coexistir com equilíbrios mistos.
 
-## Nash equilibrium as mutual best response
+## Equilíbrio de Nash como melhor resposta mútua
 
-At a profile $(s_i,s_{-i})$, player $i$ has a profitable unilateral deviation exactly when some $s_i'\ne s_i$ satisfies $u_i(s_i',s_{-i})>u_i(s_i,s_{-i})$. In a two-by-two game the row player has at most one alternative row and the column player at most one alternative column, so the count of profitable deviations at a cell is 0, 1 or 2. The profile is a pure Nash equilibrium precisely when this count is zero.
+Em um perfil $(s_i,s_{-i})$, o jogador $i$ tem um desvio unilateral lucrativo exatamente quando algum $s_i'\ne s_i$ satisfaz $u_i(s_i',s_{-i})>u_i(s_i,s_{-i})$. Em um jogo dois por dois, o jogador das linhas tem no máximo uma linha alternativa e o jogador das colunas tem no máximo uma coluna alternativa, de modo que a contagem de desvios lucrativos em uma célula é 0, 1 ou 2. O perfil é um equilíbrio de Nash puro precisamente quando essa contagem é zero.
 
-## Counting pure Nash equilibria
+## Contando equilíbrios de Nash puros
 
-In a two-by-two game with payoff pairs $(a,e)$, $(b,f)$, $(c,g)$ and $(d,h)$, a cell is a pure Nash equilibrium when the row payoff is weakly maximal in its column and the column payoff is weakly maximal in its row:
-$$\text{(top-left)}\iff a\ge c\ \text{and}\ e\ge f.$$
-The other three cells have analogous conditions. The total number of pure equilibria is the number of cells satisfying both inequalities, and it can range from zero to four when ties are allowed.
+Em um jogo dois por dois com pares de pagamentos $(a,e)$, $(b,f)$, $(c,g)$ e $(d,h)$, uma célula é um equilíbrio de Nash puro quando o pagamento da linha é fracamente maximal em sua coluna e o pagamento da coluna é fracamente maximal em sua linha:
+$$\text{(superior esquerdo)}\iff a\ge c\ \text{e}\ e\ge f.$$
+As outras três células têm condições análogas. O número total de equilíbrios puros é o número de células que satisfazem ambas as desigualdades, e pode variar de zero a quatro quando empates são permitidos.
 
-## Dominant-strategy equilibrium payoff
+## Pagamento de equilíbrio em estratégias dominantes
 
-When row 1 strictly dominates row 2 and column 1 strictly dominates column 2, the unique pure Nash equilibrium is the top-left cell. The row player's equilibrium payoff is the top-left row payoff, obtained by adding the row dominance margin to the bottom-row payoff in that column. Strict dominance rules out any other pure or mixed equilibrium and makes the equilibrium payoff immediate.
+Quando a linha 1 domina estritamente a linha 2 e a coluna 1 domina estritamente a coluna 2, o único equilíbrio de Nash puro é a célula superior esquerda. O pagamento de equilíbrio do jogador das linhas é o pagamento da linha superior esquerda, obtido somando a margem de dominância da linha ao pagamento da linha inferior naquela coluna. A dominância estrita descarta qualquer outro equilíbrio puro ou misto e torna o pagamento de equilíbrio imediato.
 
-## Definition
+## Definição
 
-A pure strategy profile $s^*=(s_1^*,\dots,s_n^*)\in S$ is a Nash equilibrium if for every player $i$ and every alternative strategy $s_i\in S_i$,
+Um perfil de estratégias puras $s^*=(s_1^*,\dots,s_n^*)\in S$ é um equilíbrio de Nash se, para todo jogador $i$ e toda estratégia alternativa $s_i\in S_i$,
 $$u_i(s_i^*,s_{-i}^*)\ge u_i(s_i,s_{-i}^*).$$
-The inequality uses weak comparison because a player with tied payoffs has no strict incentive to deviate. The equilibrium is strict if every inequality is strict for all $s_i\ne s_i^*$.
+A desigualdade usa comparação fraca porque um jogador com pagamentos empatados não tem incentivo estrito para desviar. O equilíbrio é estrito se toda desigualdade é estrita para todo $s_i\ne s_i^*$.
 
-## Derivation
+## Dedução
 
-For each column of a two-player matrix, identify the row-player best response and mark it. For each row, identify the column-player best response and mark it. A cell with both marks is a pure Nash equilibrium because neither player can improve by switching to an alternative row or column while the other action is held fixed. This marking procedure is exactly the intersection of the two best-response correspondences and it exhausts all pure candidates.
+Para cada coluna de uma matriz de dois jogadores, identifique a melhor resposta do jogador das linhas e marque-a. Para cada linha, identifique a melhor resposta do jogador das colunas e marque-a. Uma célula com ambas as marcas é um equilíbrio de Nash puro porque nenhum jogador pode melhorar trocando para uma linha ou coluna alternativa enquanto a outra ação é mantida fixa. Esse procedimento de marcação é exatamente a interseção das duas correspondências de melhor resposta e esgota todos os candidatos puros.
 
-## Worked example
+## Exemplo resolvido
 
-In the game
+No jogo
 $$\begin{pmatrix}(3,3)&(0,4)\\(4,0)&(1,1)\end{pmatrix}$$
-check the top-left cell $(3,3)$: row 1 gives 3 against column 1 while row 2 gives 4, so the row player would deviate and top-left is not an equilibrium. At bottom-left $(4,0)$, row 2 is best against column 1 since $4>3$, but the column player prefers column 2 since $1>0$, so it is not an equilibrium either. At bottom-right $(1,1)$, row 2 is best since $1>0$ and column 2 is best since $1>0$, so bottom-right is the unique pure Nash equilibrium, with payoff 1 for each player.
+verifique a célula superior esquerda $(3,3)$: a linha 1 dá 3 contra a coluna 1, enquanto a linha 2 dá 4, então o jogador das linhas desviaria e o superior esquerdo não é um equilíbrio. No inferior esquerdo $(4,0)$, a linha 2 é a melhor contra a coluna 1, pois $4>3$, mas o jogador das colunas prefere a coluna 2, pois $1>0$, então também não é um equilíbrio. No inferior direito $(1,1)$, a linha 2 é a melhor, pois $1>0$, e a coluna 2 é a melhor, pois $1>0$, então o inferior direito é o único equilíbrio de Nash puro, com pagamento 1 para cada jogador.
 
-## Counterexample
+## Contraexemplo
 
-A game need not have a pure Nash equilibrium. In matching pennies
+Um jogo não precisa ter um equilíbrio de Nash puro. No jogo de par ou ímpar
 $$\begin{pmatrix}(1,-1)&(-1,1)\\(-1,1)&(1,-1)\end{pmatrix}$$
-if the row player chooses row 1 the column player prefers column 2, if the column player chooses column 2 the row player prefers row 2, and continuing around the four cells produces a cycle with no fixed cell. This is why mixed strategies are needed even though the game is finite.
+se o jogador das linhas escolhe a linha 1, o jogador das colunas prefere a coluna 2; se o jogador das colunas escolhe a coluna 2, o jogador das linhas prefere a linha 2; e continuando ao redor das quatro células produz-se um ciclo sem célula fixa. É por isso que estratégias mistas são necessárias, mesmo que o jogo seja finito.
 
-### Common mistake
+### Erro comum
 
-Students often call a cell a Nash equilibrium when one player has no profitable deviation but the other does, or treat a weak tie as a profitable deviation. Check both players independently at the same profile, and remember that equality of payoffs means no deviation is profitable.
+Os estudantes frequentemente chamam uma célula de equilíbrio de Nash quando um jogador não tem desvio lucrativo, mas o outro tem, ou tratam um empate fraco como desvio lucrativo. Verifique ambos os jogadores independentemente no mesmo perfil e lembre-se de que igualdade de pagamentos significa que nenhum desvio é lucrativo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Best-response correspondences. It provides the foundation for Mixed strategies and expected payoffs, Potential games and congestion equilibria, Subgame-perfect Nash equilibrium and Evolutionarily stable strategies.
+Esta aula se baseia em Correspondências de melhor resposta. Ela fornece a base para Estratégias mistas e pagamentos esperados, Jogos potenciais e equilíbrios de congestionamento, Equilíbrio de Nash perfeito em subjogos e Estratégias evolutivamente estáveis.

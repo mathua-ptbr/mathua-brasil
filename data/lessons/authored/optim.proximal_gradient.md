@@ -1,21 +1,21 @@
-# Proximal gradient
+# Gradiente proximal
 
-Proximal gradient takes a gradient step on the smooth part and applies the proximal operator of the nonsmooth part.
+O gradiente proximal dá um passo de gradiente na parte suave e aplica o operador proximal da parte não suave.
 
-## The iteration
+## A iteração
 
-The step first moves along the negative gradient of the smooth term. The proximal operator then handles the penalty.
+O passo primeiro avança ao longo do negativo do gradiente do termo suave. O operador proximal então trata a penalidade.
 
-## The step size
+## O tamanho do passo
 
-A step below one over the Lipschitz constant guarantees descent. A larger step can diverge even when the proximal part is exact.
+Um passo menor que o inverso da constante de Lipschitz garante decrescimento. Um passo maior pode divergir mesmo quando a parte proximal é exata.
 
-## Convergence
+## Convergência
 
-With a suitable step the objective decreases at every iteration and the iterates converge to a minimiser. The rate depends on the strong convexity of the smooth part.
+Com um passo adequado, o objetivo decresce a cada iteração e as iteradas convergem para um minimizador. A taxa depende da convexidade forte da parte suave.
 
-To check your understanding, take the gradient step, bound the step and check descent.
+Para verificar seu entendimento, dê o passo de gradiente, limite o passo e confira o decrescimento.
 
-Proximal gradient is gradient descent that leaves the differentiable world only once per step.
+O gradiente proximal é a descida do gradiente que deixa o mundo diferenciável apenas uma vez por passo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounded formulas and decidable predicates",
-    "section": "Bounded formulas and decidable predicates",
+    "label": "Fórmulas limitadas e predicados decidíveis",
+    "section": "Fórmulas limitadas e predicados decidíveis",
     "subgoals": [
-      "Identify bounded quantifiers and evaluate a bounded arithmetic formula over a finite range",
-      "Prove that every Delta_0 formula is decidable by finite search over the bounds",
-      "Show the Kleene proof predicate and computation predicates are primitive recursive"
+      "Identificar quantificadores limitados e calcular o valor de uma fórmula aritmética limitada em um intervalo finito",
+      "Provar que toda fórmula Delta_0 é decidível por busca finita sobre os limites",
+      "Mostrar que o predicado de prova de Kleene e os predicados de computação são primitivos recursivos"
     ]
   },
   {
-    "label": "Quantifier alternation and the levels of the hierarchy",
-    "section": "Quantifier alternation and the levels of the hierarchy",
+    "label": "Alternância de quantificadores e os níveis da hierarquia",
+    "section": "Alternância de quantificadores e os níveis da hierarquia",
     "subgoals": [
-      "Convert a formula to prenex normal form and classify it as Sigma_n or Pi_n by alternation blocks",
-      "Merge adjacent existential quantifiers using pairing and count prefix strings by alternation count",
-      "Distinguish syntactic classification from equivalence over the standard model"
+      "Converter uma fórmula para a forma normal prenex e classificá-la como Sigma_n ou Pi_n pelos blocos de alternância",
+      "Fundir quantificadores existenciais adjacentes usando emparelhamento e contar cadeias de prefixo pelo número de alternâncias",
+      "Distinguir a classificação sintática da equivalência sobre o modelo padrão"
     ]
   },
   {
-    "label": "Post's theorem and complete sets",
-    "section": "Post's theorem and complete sets",
+    "label": "Teorema de Post e conjuntos completos",
+    "section": "Teorema de Post e conjuntos completos",
     "subgoals": [
-      "Relate Sigma_{n+1} sets to sets r.e. in the n-th jump and Delta_{n+1} sets to Turing reducibility to that jump",
-      "Place totality of recursive functions and finiteness of r.e. sets at their Sigma or Pi levels",
-      "Prove strictness of the hierarchy using the complete sets empty^(n) and the direct sum D_n"
+      "Relacionar conjuntos Sigma_{n+1} a conjuntos recursivamente enumeráveis no n-ésimo salto e conjuntos Delta_{n+1} à redutibilidade de Turing a esse salto",
+      "Posicionar a totalidade das funções recursivas e a finitude dos conjuntos recursivamente enumeráveis em seus níveis Sigma ou Pi",
+      "Provar a estritude da hierarquia usando os conjuntos completos vazio^(n) e a soma direta D_n"
     ]
   }
 ]

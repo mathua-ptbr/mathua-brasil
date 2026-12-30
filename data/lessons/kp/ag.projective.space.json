@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quotient definition and homogeneous points",
-    "section": "Definitions and hypotheses",
+    "label": "Definição por quociente e pontos homogêneos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define projective n-space as nonzero vectors modulo scalar rescaling",
-      "Explain why a homogeneous polynomial has a well-defined zero set",
-      "Identify the standard affine chart U_i and its coordinates"
+      "Definir o espaço projetivo n-dimensional como vetores não nulos módulo reescalonamento por escalar",
+      "Explicar por que um polinômio homogêneo tem conjunto de zeros bem definido",
+      "Identificar a carta afim padrão U_i e suas coordenadas"
     ]
   },
   {
-    "label": "Affine chart covering and finite-field point count",
-    "section": "Theorem and proof",
+    "label": "Cobertura por cartas afins e contagem de pontos em corpo finito",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove that the charts U_i cover projective space",
-      "Show each chart is isomorphic to affine n-space",
-      "Derive the point count (q^(n+1)-1)/(q-1) over F_q"
+      "Provar que as cartas U_i cobrem o espaço projetivo",
+      "Mostrar que cada carta é isomorfa ao espaço afim n-dimensional",
+      "Deduzir a contagem de pontos (q^(n+1)-1)/(q-1) sobre F_q"
     ]
   },
   {
-    "label": "Explicit F_2 projective plane and vector overcount",
-    "section": "Worked example and failure modes",
+    "label": "Plano projetivo explícito sobre F_2 e contagem excessiva de vetores",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "List all seven points of P^2 over F_2",
-      "Describe the four points in the chart U_0",
-      "Correct the naive count q^(n+1) by excluding the zero vector and rescaling orbits"
+      "Listar todos os sete pontos de P^2 sobre F_2",
+      "Descrever os quatro pontos na carta U_0",
+      "Corrigir a contagem ingênua q^(n+1) excluindo o vetor nulo e as órbitas de reescalonamento"
     ]
   }
 ]

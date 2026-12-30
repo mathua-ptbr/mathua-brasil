@@ -1,31 +1,31 @@
-# Exponential map of a Riemannian manifold
+# Aplicação exponencial de uma variedade riemanniana
 
-The Riemannian exponential map sends a tangent vector to the point reached at time one along the geodesic with that initial velocity. Near the origin it is a diffeomorphism and produces geodesic normal coordinates.
+A aplicação exponencial riemanniana envia um vetor tangente ao ponto alcançado no tempo um ao longo da geodésica com essa velocidade inicial. Perto da origem, ela é um difeomorfismo e produz coordenadas normais geodésicas.
 
-## Definition
+## Definição
 
-Let $(M,g)$ be a Riemannian manifold and $p\in M$. For $v\in T_pM$, let $\gamma_v$ be the maximal geodesic with $\gamma_v(0)=p$ and $\gamma_v'(0)=v$. The exponential map at $p$ is
+Sejam $(M,g)$ uma variedade riemanniana e $p\in M$. Para $v\in T_pM$, seja $\gamma_v$ a geodésica maximal com $\gamma_v(0)=p$ e $\gamma_v'(0)=v$. A aplicação exponencial em $p$ é
 $$\exp_p(v)=\gamma_v(1)$$
-for all $v$ for which $\gamma_v$ is defined on $[0,1]$. Its domain is an open star-shaped neighborhood of $0\in T_pM$. On a complete manifold $\exp_p$ is defined on all of $T_pM$. Identifying $T_0(T_pM)$ with $T_pM$, the differential satisfies $d(\exp_p)_0=\mathrm{id}_{T_pM}$.
+para todo $v$ para o qual $\gamma_v$ está definida em $[0,1]$. Seu domínio é uma vizinhança aberta em forma de estrela de $0\in T_pM$. Em uma variedade completa, $\exp_p$ está definida em todo o $T_pM$. Identificando $T_0(T_pM)$ com $T_pM$, a diferencial satisfaz $d(\exp_p)_0=\mathrm{id}_{T_pM}$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The exponential map $\exp_p$ is smooth on its domain, maps $t\mapsto\exp_p(tv)$ to the geodesic with initial velocity $v$, and is a diffeomorphism from a small ball around 0 onto a neighborhood of $p$. Its inverse on that neighborhood defines normal coordinates. On a complete manifold $\exp_p$ is defined on all $T_pM$, and the injectivity radius at $p$ is the supremum of radii on which $\exp_p$ is a diffeomorphism.
+**Teorema.** A aplicação exponencial $\exp_p$ é suave em seu domínio, leva $t\mapsto\exp_p(tv)$ à geodésica com velocidade inicial $v$ e é um difeomorfismo de uma pequena bola em torno de 0 sobre uma vizinhança de $p$. Sua inversa nessa vizinhança define coordenadas normais. Em uma variedade completa, $\exp_p$ está definida em todo o $T_pM$, e o raio de injetividade em $p$ é o supremo dos raios nos quais $\exp_p$ é um difeomorfismo.
 
-**Proof sketch.** Smooth dependence of geodesics on their initial data follows from the ODE theorem applied to the geodesic equation. The curve $t\mapsto\exp_p(tv)=\gamma_v(t)$ is the geodesic with initial velocity $v$. For $v=0$ the geodesic is constant, and the derivative of $\exp_p$ at 0 in direction $v$ is the derivative of $\gamma_{tv}$ at $t=0$, which is $v$; hence $d(\exp_p)_0=id$. The inverse function theorem then makes $\exp_p$ a local diffeomorphism near 0. On a complete manifold geodesics exist for all time by Hopf-Rinow, so the domain is all of $T_pM$.
+**Esboço da demonstração.** A dependência suave das geodésicas em relação aos seus dados iniciais decorre do teorema de EDO aplicado à equação das geodésicas. A curva $t\mapsto\exp_p(tv)=\gamma_v(t)$ é a geodésica com velocidade inicial $v$. Para $v=0$, a geodésica é constante, e a derivada de $\exp_p$ em 0 na direção $v$ é a derivada de $\gamma_{tv}$ em $t=0$, que é $v$; logo $d(\exp_p)_0=id$. O teorema da função inversa então torna $\exp_p$ um difeomorfismo local perto de 0. Em uma variedade completa, as geodésicas existem para todo tempo pelo teorema de Hopf-Rinow, de modo que o domínio é todo o $T_pM$.
 
-## Worked example
+## Exemplo resolvido
 
-In flat Euclidean space the geodesic with initial data $(p,v)$ is $\gamma(t)=p+tv$, so $\exp_p(v)=p+v$. For $p=(1,2)$ and $v=(3,-1)$, $\exp_p(v)=(4,1)$, whose squared distance from the origin is $4^2+1^2=17$. On a round sphere of radius $R$, a tangent vector of norm $\pi R/3$ decays to a chord of length $2R\sin(\pi/6)=R$ between $p$ and $\exp_p(v)$.
+No espaço euclidiano plano, a geodésica com dados iniciais $(p,v)$ é $\gamma(t)=p+tv$, logo $\exp_p(v)=p+v$. Para $p=(1,2)$ e $v=(3,-1)$, $\exp_p(v)=(4,1)$, cuja distância ao quadrado até a origem é $4^2+1^2=17$. Em uma esfera redonda de raio $R$, um vetor tangente de norma $\pi R/3$ decai para uma corda de comprimento $2R\sin(\pi/6)=R$ entre $p$ e $\exp_p(v)$.
 
-## Counterexample
+## Contraexemplo
 
-On $S^2$ the map $\exp_p$ is not injective globally: $\exp_p(v)=\exp_p(v')$ whenever $v'$ is obtained by adding a $2\pi$ multiple along the same great-circle direction, and vectors of length $\pi$ in opposite directions both map to the antipode. At the antipode the differential of $\exp_p$ is singular. On complete manifolds $\exp_p$ can still fail to be a global diffeomorphism beyond the cut locus.
+Em $S^2$, a aplicação $\exp_p$ não é injetora globalmente: $\exp_p(v)=\exp_p(v')$ sempre que $v'$ é obtido somando um múltiplo de $2\pi$ ao longo da mesma direção de círculo máximo, e vetores de comprimento $\pi$ em direções opostas ambos são levados ao antípoda. No antípoda, a diferencial de $\exp_p$ é singular. Em variedades completas, $\exp_p$ ainda pode deixar de ser um difeomorfismo global além do lugar de corte.
 
-## Common misconceptions
+## Erros comuns
 
-The exponential map is only a local diffeomorphism near 0; it need not be global or injective. Also, it is distinct from the Lie group exponential map in general: they coincide for bi-invariant metrics on Lie groups but not for arbitrary left-invariant metrics.
+A aplicação exponencial é apenas um difeomorfismo local perto de 0; ela não precisa ser global nem injetora. Além disso, ela é distinta da aplicação exponencial de grupos de Lie em geral: elas coincidem para métricas bi-invariantes em grupos de Lie, mas não para métricas left-invariantes arbitrárias.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on geodesics and the inverse function theorem. It leads to normal coordinates, Gauss's lemma and the Hopf-Rinow theorem.
+Baseia-se em geodésicas e no teorema da função inversa. Ela conduz às coordenadas normais, ao lema de Gauss e ao teorema de Hopf-Rinow.

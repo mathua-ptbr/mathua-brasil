@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and growth objective",
-    "section": "Log-optimal growth and Kelly betting: definition and assumptions",
+    "label": "Definições e objetivo de crescimento",
+    "section": "Crescimento log-ótimo e apostas de Kelly: definição e hipóteses",
     "subgoals": [
-      "Define bankroll fraction, win probability p and net odds b for a repeated binary bet",
-      "Write the expected log growth rate g(f) and state the domain 0 <= f < 1",
-      "Identify the no-edge boundary where the optimal stake is zero"
+      "Definir a fração do capital, a probabilidade de vitória p e as chances líquidas b para uma aposta binária repetida",
+      "Escrever a taxa de crescimento logarítmico esperado g(f) e indicar o domínio 0 <= f < 1",
+      "Identificar a fronteira sem vantagem em que a aposta ótima é zero"
     ]
   },
   {
-    "label": "Kelly first-order condition derivation",
-    "section": "Log-optimal growth and Kelly betting: derivation and core formulas",
+    "label": "Dedução da condição de primeira ordem de Kelly",
+    "section": "Crescimento log-ótimo e apostas de Kelly: dedução e fórmulas centrais",
     "subgoals": [
-      "Differentiate expected log growth with respect to f and solve the first-order condition",
-      "Check the second derivative to confirm the critical point is a maximum",
-      "Substitute the optimal fraction into g to obtain the optimal growth rate"
+      "Derivar o crescimento logarítmico esperado em relação a f e resolver a condição de primeira ordem",
+      "Verificar a derivada segunda para confirmar que o ponto crítico é um máximo",
+      "Substituir a fração ótima em g para obter a taxa de crescimento ótima"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Log-optimal growth and Kelly betting: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Crescimento log-ótimo e apostas de Kelly: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the full Kelly fraction and expected log growth rate for a positive-edge bet",
-      "Compute a fractional Kelly stake and compare its growth and risk with full Kelly",
-      "Show that staking the full bankroll maximizes expected wealth but destroys log growth through ruin"
+      "Calcular a fração de Kelly completa e a taxa de crescimento logarítmico esperado para uma aposta com vantagem positiva",
+      "Calcular uma aposta de Kelly fracionária e comparar seu crescimento e risco com a de Kelly completa",
+      "Mostrar que apostar todo o capital maximiza a riqueza esperada, mas destrói o crescimento logarítmico por meio da ruína"
     ]
   }
 ]

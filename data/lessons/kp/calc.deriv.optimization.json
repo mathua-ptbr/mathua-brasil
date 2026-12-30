@@ -1,29 +1,29 @@
 [
   {
-    "label": "Global maximum and minimum points",
-    "section": "Global maximum and minimum points",
+    "label": "Pontos de máximo e mínimo globais",
+    "section": "Pontos de máximo e mínimo globais",
     "subgoals": [
-      "Translate the story into maximize f(x)",
-      "Solve f'(x) = 0 plus endpoints",
-      "Evaluate f at each candidate to pick max"
+      "Traduza o problema para maximizar f(x)",
+      "Resolva f'(x) = 0 mais os extremos",
+      "Calcule f em cada candidato para escolher o máximo"
     ]
   },
   {
-    "label": "Local maximum and minimum points",
-    "section": "Local maximum and minimum points",
+    "label": "Pontos de máximo e mínimo locais",
+    "section": "Pontos de máximo e mínimo locais",
     "subgoals": [
-      "Solve f'(x) = 0 for local candidates",
-      "Classify each via sign change",
-      "Test x^3-3x to get max at -1, min at 1"
+      "Resolva f'(x) = 0 para candidatos locais",
+      "Classifique cada um pela mudança de sinal",
+      "Teste x^3-3x para obter máximo em -1 e mínimo em 1"
     ]
   },
   {
-    "label": "Upward and downward concavity",
-    "section": "Upward and downward concavity",
+    "label": "Concavidade para cima e para baixo",
+    "section": "Concavidade para cima e para baixo",
     "subgoals": [
-      "Compute f'' to read cup-up vs cup-down",
-      "Confirm maxima sit in cup-down zones",
-      "Check x^2 vs -x^2"
+      "Calcule f'' para identificar concavidade para cima ou para baixo",
+      "Confirme que os máximos ficam em regiões de concavidade para baixo",
+      "Verifique x^2 versus -x^2"
     ]
   }
 ]

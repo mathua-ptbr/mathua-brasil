@@ -1,21 +1,21 @@
-# Jacobi rotations
+# Rotações de Jacobi
 
-The Jacobi method drives a symmetric matrix towards diagonal form with plane rotations. Each rotation annihilates one off-diagonal pair and leaves the spectrum unchanged.
+O método de Jacobi conduz uma matriz simétrica à forma diagonal por meio de rotações no plano. Cada rotação anula um par fora da diagonal e mantém o espectro inalterado.
 
-## One rotation
+## Uma rotação
 
-The angle is chosen so the chosen off-diagonal entry becomes zero. The rotation acts on rows and columns p and q only, so the rest of the matrix is untouched.
+O ângulo é escolhido de modo que a entrada escolhada fora da diagonal se torne zero. A rotação atua apenas sobre as linhas e colunas \(p\) e \(q\), de modo que o restante da matriz permanece intocado.
 
-## A sweep
+## Uma varredura
 
-A sweep applies one rotation to every off-diagonal pair, so it performs \(n(n-1)/2\) rotations. Repeated sweeps converge quadratically once the matrix is nearly diagonal.
+Uma varredura aplica uma rotação a cada par fora da diagonal, de modo que realiza \(n(n-1)/2\) rotações. Varreduras repetidas convergem quadraticamente quando a matriz está próxima da forma diagonal.
 
-## Guarantees
+## Garantias
 
-Every rotation is orthogonal, so the eigenvalues are preserved exactly in exact arithmetic. The method is slower than QR but remarkably robust.
+Toda rotação é ortogonal, de modo que os autovalores são preservados exatamente em aritmética exata. O método é mais lento que o QR, mas notavelmente robusto.
 
-To check your understanding, choose the rotation angle, count the pairs and preserve the spectrum.
+Para verificar seu entendimento, escolha o ângulo de rotação, conte os pares e preserve o espectro.
 
-Jacobi buys certainty with arithmetic that is easy to verify.
+Jacobi compra certeza com uma aritmética fácil de verificar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

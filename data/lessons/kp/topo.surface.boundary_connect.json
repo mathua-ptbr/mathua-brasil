@@ -1,29 +1,29 @@
 [
   {
-    "label": "Genus",
-    "section": "Genus",
+    "label": "Gênero",
+    "section": "Gênero",
     "subgoals": [
-      "Add the genera",
-      "Check two annuli",
-      "Compare with the closed sum"
+      "Somar os gêneros",
+      "Verificar dois anéis",
+      "Comparar com a soma fechada"
     ]
   },
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Subtract one",
-      "Check a disc and an annulus",
-      "Compare with the closed sum"
+      "Subtrair um",
+      "Verificar um disco e um anel",
+      "Comparar com a soma fechada"
     ]
   },
   {
-    "label": "Boundary circles",
-    "section": "Boundary circles",
+    "label": "Círculos de fronteira",
+    "section": "Círculos de fronteira",
     "subgoals": [
-      "Add and subtract one",
-      "Check two annuli",
-      "Check two discs"
+      "Somar e subtrair um",
+      "Verificar dois anéis",
+      "Verificar dois discos"
     ]
   }
 ]

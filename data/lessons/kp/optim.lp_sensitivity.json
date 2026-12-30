@@ -1,49 +1,49 @@
 [
   {
-    "label": "Derive a range",
-    "section": "Finding an allowable range",
+    "label": "Deduzir o intervalo",
+    "section": "Encontrando uma faixa admissível",
     "subgoals": [
-      "hold the basis fixed",
-      "require non-negative basic values",
-      "solve the resulting inequalities"
+      "manter a base fixa",
+      "exigir valores básicos não negativos",
+      "resolver as inequações resultantes"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "How far can the bound move?",
-      "caption": "The allowable range keeps the same active set. For x + 2y the bound can move from 2.5 to 10 before a nonnegativity bound joins or leaves the basis.",
+      "title": "Até onde o limite pode variar?",
+      "caption": "O intervalo admissível mantém o mesmo conjunto ativo. Para x + 2y o limite pode variar de 2,5 a 10 antes que uma restrição de não negatividade entre ou saia da base.",
       "params": {
         "mode": "feasible",
         "candidateX": 2,
         "candidateY": 1
       },
       "predict": {
-        "question": "While both resource constraints stay active, what is the allowable range for the bound x + 2y?",
+        "question": "Enquanto ambas as restrições de recursos permanecem ativas, qual é o intervalo admissível para o limite x + 2y?",
         "options": [
-          "From 4 to 5",
-          "From 2.5 to 10",
-          "From 0 to 4"
+          "De 4 a 5",
+          "De 2,5 a 10",
+          "De 0 a 4"
         ],
         "answer": 1,
-        "explain": "Solving the two active equalities for x and y gives x = (10 − b)/3 and y = (2b − 5)/3. Requiring both nonnegative gives 2.5 ≤ b ≤ 10."
+        "explain": "Resolver as duas igualdades ativas para x e y dá x = (10 − b)/3 e y = (2b − 5)/3. Exigir que ambos sejam não negativos dá 2,5 ≤ b ≤ 10."
       }
     }
   },
   {
-    "label": "Test a change",
-    "section": "Testing a coefficient change",
+    "label": "Testar uma variação",
+    "section": "Testando uma alteração de coeficiente",
     "subgoals": [
-      "substitute the coefficient",
-      "check basis feasibility",
-      "stop when the basis changes"
+      "substituir o coeficiente",
+      "verificar a viabilidade da base",
+      "parar quando a base mudar"
     ]
   },
   {
-    "label": "Update the objective",
-    "section": "Updating the objective",
+    "label": "Atualizar o objetivo",
+    "section": "Atualizando a função objetivo",
     "subgoals": [
-      "use the price times the change",
-      "use the variable value for a cost change",
-      "avoid a full re-solve inside the range"
+      "usar o preço vezes a variação",
+      "usar o valor da variável para uma variação de custo",
+      "evitar uma nova resolução completa dentro do intervalo"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Topological Sort
+# Ordenação Topológica
 
-**Topological order:** A topological order of a directed graph is a linear ordering of its vertices such that every edge points from an earlier vertex to a later one. Such an order exists exactly when the graph is a DAG.
+**Ordem topológica:** Uma ordem topológica de um grafo direcionado é uma ordenação linear de seus vértices tal que toda aresta aponta de um vértice anterior para um posterior. Tal ordem existe exatamente quando o grafo é um DAG.
 
-## Ordering a DAG
+## Ordenando um DAG
 
-A directed cycle has no first vertex, because every vertex on the cycle has a predecessor on the cycle, so a cyclic digraph cannot be ordered. Conversely, every acyclic digraph has a source, a vertex of in-degree zero, and removing it leaves an acyclic digraph, so a topological order exists by induction. Topological orders are the formal version of a dependency order, such as the order in which a build system must compile files.
+Um ciclo direcionado não tem primeiro vértice, pois todo vértice do ciclo tem um antecessor no ciclo, de modo que um dígrafo cíclico não pode ser ordenado. Reciprocamente, todo dígrafo acíclico tem uma fonte, um vértice de grau de entrada zero, e removê-la deixa um dígrafo acíclico, logo uma ordem topológica existe por indução. As ordens topológicas são a versão formal de uma ordem de dependência, como a ordem na qual um sistema de compilação deve compilar arquivos.
 
-## Worked: Kahn's algorithm
+## Resolvido: algoritmo de Kahn
 
-Kahn's algorithm makes the induction constructive. Start with the set of vertices of in-degree zero and output one of them, then delete it and its outgoing edges, updating the in-degrees of its neighbours. Any neighbour whose in-degree drops to zero joins the ready set, and the process repeats until the graph is empty. If vertices remain but none has in-degree zero, those vertices contain a directed cycle, which certifies that no topological order exists. The algorithm runs in time linear in the number of vertices and edges.
+O algoritmo de Kahn torna a indução construtiva. Comece com o conjunto de vértices de grau de entrada zero e produza um deles, depois remova-o e suas arestas de saída, atualizando os graus de entrada de seus vizinhos. Qualquer vizinho cujo grau de entrada caia a zero entra no conjunto de prontos, e o processo se repete até que o grafo esteja vazio. Se restarem vértices mas nenhum tiver grau de entrada zero, esses vértices contêm um ciclo direcionado, o que certifica que nenhuma ordem topológica existe. O algoritmo executa em tempo linear no número de vértices e arestas.
 
-## Uniqueness and choice
+## Unicidade e escolha
 
-A topological order is not unique in general, and any member of the ready set may be taken next, which is why different runs of Kahn's algorithm can produce different valid orders. The order is unique exactly when the DAG has a Hamiltonian directed path, so that at every step exactly one vertex has in-degree zero. In an application this freedom is useful: a scheduler can break ties by priority without ever violating the dependency edges.
+Uma ordem topológica não é única em geral, e qualquer membro do conjunto de prontos pode ser tomado em seguida, razão pela qual execuções diferentes do algoritmo de Kahn podem produzir ordens válidas diferentes. A ordem é única exatamente quando o DAG tem um caminho direcionado hamiltoniano, de modo que, a cada passo, exatamente um vértice tem grau de entrada zero. Em uma aplicação, essa liberdade é útil: um escalonador pode desempatar por prioridade sem nunca violar as arestas de dependência.

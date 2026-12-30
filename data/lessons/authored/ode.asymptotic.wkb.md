@@ -1,19 +1,19 @@
-# The WKB approximation
+# A aproximação WKB
 
-The WKB method approximates solutions of a slowly varying oscillator by an amplitude and a rapidly accumulating phase. The phase is the integral of the local wave number, and the amplitude follows from conservation of a flux.
+O método WKB aproxima soluções de um oscilador de variação lenta por meio de uma amplitude e de uma fase que se acumula rapidamente. A fase é a integral do número de onda local, e a amplitude decorre da conservação de um fluxo.
 
-## The ansatz
+## A proposta de solução
 
-The solution is written as an exponential of a phase divided by a small parameter. Expanding the phase in powers of the parameter turns the differential equation into a sequence of algebraic relations.
+A solução é escrita como uma exponencial de uma fase dividida por um parâmetro pequeno. Expandir a fase em potências do parâmetro transforma a equação diferencial em uma sequência de relações algébricas.
 
-## Eikonal and transport
+## Eikonal e transporte
 
-The leading order gives the square of the phase derivative as the local coefficient. The next order gives a transport equation whose solution is an amplitude proportional to the inverse square root of that derivative.
+A ordem dominante fornece o quadrado da derivada da fase como o coeficiente local. A ordem seguinte fornece uma equação de transporte cuja solução é uma amplitude proporcional ao inverso da raiz quadrada dessa derivada.
 
-## Breakdown at turning points
+## Colapso nos pontos de retorno
 
-Where the local coefficient vanishes the two phase branches meet and the amplitude diverges. The approximation fails there and must be replaced by a local Airy analysis.
+Onde o coeficiente local se anula, os dois ramos de fase se encontram e a amplitude diverge. A aproximação falha nesse ponto e deve ser substituída por uma análise local de Airy.
 
-To check your understanding, write the exponential ansatz, solve the eikonal equation and find where the coefficient vanishes.
+Para verificar sua compreensão, escreva a proposta exponencial, resolva a equação eikonal e encontre onde o coeficiente se anula.
 
-WKB is the semiclassical approximation, and its turning points are where the classical picture runs out.
+WKB é a aproximação semiclássica, e seus pontos de retorno são onde o quadro clássico deixa de valer.

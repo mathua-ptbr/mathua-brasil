@@ -1,29 +1,29 @@
 [
   {
-    "label": "Airy stress function and stress components",
-    "section": "Airy stress function and stress components",
+    "label": "Função de tensão de Airy e componentes de tensão",
+    "section": "Função de tensão de Airy e componentes de tensão",
     "subgoals": [
-      "Derive stress components from an Airy stress function by partial differentiation",
-      "Verify that Airy stresses satisfy equilibrium without body force",
-      "Evaluate shear stress at a point from a cubic Airy polynomial"
+      "Deduzir as componentes de tensão a partir de uma função de tensão de Airy por derivação parcial",
+      "Verificar que as tensões de Airy satisfazem o equilíbrio sem força de corpo",
+      "Calcular a tensão de cisalhamento em um ponto a partir de um polinômio de Airy cúbico"
     ]
   },
   {
-    "label": "Biharmonic condition for Airy stress",
-    "section": "Biharmonic condition for Airy stress",
+    "label": "Condição biharmônica para a tensão de Airy",
+    "section": "Condição biharmônica para a tensão de Airy",
     "subgoals": [
-      "Compute the biharmonic operator on a quartic Airy polynomial",
-      "Relate compatibility to the biharmonic equation for phi",
-      "Recognise which low-degree Airy polynomials are biharmonic"
+      "Calcular o operador biharmônico em um polinômio de Airy quártico",
+      "Relacionar a compatibilidade à equação biharmônica para phi",
+      "Reconhecer quais polinômios de Airy de baixo grau são biharmônicos"
     ]
   },
   {
-    "label": "Plane stress versus plane strain effective modulus",
-    "section": "Plane stress versus plane strain effective modulus",
+    "label": "Módulo efetivo em tensão plana versus deformação plana",
+    "section": "Módulo efetivo em tensão plana versus deformação plana",
     "subgoals": [
-      "Distinguish plane stress from plane strain assumptions and their engineering settings",
-      "Compute plane-strain effective modulus E/(1-nu^2)",
-      "Explain why plane strain is stiffer than plane stress for the same in-plane loading"
+      "Distinguir as hipóteses de tensão plana e de deformação plana e seus contextos de engenharia",
+      "Calcular o módulo efetivo em deformação plana E/(1-nu^2)",
+      "Explicar por que a deformação plana é mais rígida que a tensão plana para o mesmo carregamento no plano"
     ]
   }
 ]

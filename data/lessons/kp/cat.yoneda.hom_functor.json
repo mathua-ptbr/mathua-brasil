@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covariant and contravariant hom functors",
-    "section": "Covariant and contravariant hom functors",
+    "label": "Funtores hom covariantes e contravariantes",
+    "section": "Funtores hom covariante e contravariante",
     "subgoals": [
-      "State the definition and hypotheses in covariant and contravariant hom functors",
-      "Compute the finite count or construction in covariant and contravariant hom functors",
-      "Test a boundary case or counterexample for covariant and contravariant hom functors"
+      "Enunciar a definição e as hipóteses em funtores hom covariantes e contravariantes",
+      "Calcular a contagem finita ou a construção em funtores hom covariantes e contravariantes",
+      "Testar um caso limite ou contraexemplo para funtores hom covariantes e contravariantes"
     ]
   },
   {
-    "label": "Hom functor action on morphisms",
-    "section": "Hom functor action on morphisms",
+    "label": "Ação do funtor hom sobre morfismos",
+    "section": "Ação do funtor hom sobre morfismos",
     "subgoals": [
-      "State the definition and hypotheses in hom functor action on morphisms",
-      "Compute the finite count or construction in hom functor action on morphisms",
-      "Test a boundary case or counterexample for hom functor action on morphisms"
+      "Enunciar a definição e as hipóteses na ação do funtor hom sobre morfismos",
+      "Calcular a contagem finita ou a construção na ação do funtor hom sobre morfismos",
+      "Testar um caso limite ou contraexemplo para a ação do funtor hom sobre morfismos"
     ]
   },
   {
-    "label": "Hom functors on thin categories",
-    "section": "Hom functors on thin categories",
+    "label": "Funtores hom em categorias finas",
+    "section": "Funtores hom em categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in hom functors on thin categories",
-      "Compute the finite count or construction in hom functors on thin categories",
-      "Test a boundary case or counterexample for hom functors on thin categories"
+      "Enunciar a definição e as hipóteses em funtores hom em categorias finas",
+      "Calcular a contagem finita ou a construção em funtores hom em categorias finas",
+      "Testar um caso limite ou contraexemplo para funtores hom em categorias finas"
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# The Perceptron
+# O Perceptron
 
-**Perceptron:** For inputs $x$ and weights $w$ with bias $b$, output $\text{step}(w \cdot x + b)$: 1 when the weighted sum plus bias is positive, 0 otherwise. It is the simplest neural unit, a linear score followed by a threshold.
+**Perceptron:** Para entradas $x$ e pesos $w$ com viés $b$, a saída é $\text{step}(w \cdot x + b)$: 1 quando a soma ponderada mais o viés é positiva, 0 caso contrário. É a unidade neural mais simples, uma pontuação linear seguida de um limiar.
 
-## Worked: one forward computation
+## Resolvido: uma computação direta
 
-Take weights $w=[1, 2]$, inputs $x=[3, 4]$, bias $-10$:
-1. Form the dot product: $1\cdot 3 + 2\cdot 4 = 11$.
-2. Add the bias: $11 - 10 = 1$.
-3. Apply the step: 1 is positive, so the perceptron outputs 1.
+Tome os pesos $w=[1, 2]$, as entradas $x=[3, 4]$, viés $-10$:
+1. Calcule o produto escalar: $1\cdot 3 + 2\cdot 4 = 11$.
+2. Some o viés: $11 - 10 = 1$.
+3. Aplique o degrau: 1 é positivo, então o perceptron produz 1.
 
-So the bias shifts the decision boundary: without it the sum 11 would still give 1, but a bias of $-12$ would flip the same input to 0.
+Assim, o viés desloca a fronteira de decisão: sem ele, a soma 11 ainda daria 1, mas um viés de $-12$ inverteria a mesma entrada para 0.
 
-## Worked: why XOR needs more
+## Resolvido: por que o XOR precisa de mais
 
-A single perceptron draws one straight line, so it separates only linearly separable sets:
-1. AND is separable: $w=[1, 1]$, $b=-1.5$ gives outputs 0, 0, 0, 1 on the four corners, correct.
-2. XOR labels opposite corners the same: no single line puts $(0,1)$ and $(1,0)$ on one side with $(0,0)$ and $(1,1)$ on the other.
-3. Hence no choice of $w$ and $b$ solves XOR, check: any line leaving $(0,0)$ at 0 and $(1,1)$ at 0 traps one of the 1-corners on the wrong side.
+Um único perceptron traça uma única reta, então separa apenas conjuntos linearmente separáveis:
+1. O AND é separável: $w=[1, 1]$, $b=-1.5$ produz as saídas 0, 0, 0, 1 nos quatro cantos, correto.
+2. O XOR rotula cantos opostos da mesma forma: nenhuma reta coloca $(0,1)$ e $(1,0)$ de um lado com $(0,0)$ e $(1,1)$ do outro.
+3. Logo, nenhuma escolha de $w$ e $b$ resolve o XOR; verifique: qualquer reta que deixe $(0,0)$ em 0 e $(1,1)$ em 0 prende um dos cantos de valor 1 no lado errado.
 
-So linear threshold units compose into multilayer networks: one hidden layer of two perceptrons solves XOR.
+Assim, unidades de limiar linear se compõem em redes multicamadas: uma camada oculta de dois perceptrons resolve o XOR.
 
-## When the step is not enough
+## Quando o degrau não é suficiente
 
-The step activation has zero gradient almost everywhere, so it cannot be trained by gradient descent. Sigmoid or ReLU replacements keep the same weighted-sum front end but pass a usable derivative backward, the perceptron idea survives, the threshold does not.
+A ativação degrau tem gradiente nulo em quase toda parte, então não pode ser treinada por descida do gradiente. Substituições por sigmoide ou ReLU mantêm a mesma frente de soma ponderada, mas propagam uma derivada utilizável para trás; a ideia do perceptron sobrevive, o limiar não.

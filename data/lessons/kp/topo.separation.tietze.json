@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: extending from two points",
-    "section": "Worked: extending from two points",
+    "label": "Resolvido: extensão a partir de dois pontos",
+    "section": "Resolvido: estendendo a partir de dois pontos",
     "subgoals": [
-      "Check the two-point set is closed",
-      "Interpolate linearly between the values",
-      "Extend constantly outside"
+      "Verificar que o conjunto de dois pontos é fechado",
+      "Interpolar linearmente entre os valores",
+      "Estender constantemente fora"
     ]
   },
   {
-    "label": "Worked: Urysohn as a corollary",
-    "section": "Worked: Urysohn as a corollary",
+    "label": "Resolvido: Urysohn como corolário",
+    "section": "Resolvido: Urysohn como corolário",
     "subgoals": [
-      "Glue the two closed sets into one domain",
-      "Define 0 on one piece and 1 on the other",
-      "Extend by Tietze to the separator"
+      "Colar os dois conjuntos fechados em um único domínio",
+      "Definir 0 em uma parte e 1 na outra",
+      "Estender por Tietze ao separador"
     ]
   },
   {
-    "label": "When the subset is not closed",
-    "section": "When the subset is not closed",
+    "label": "Quando o subconjunto não é fechado",
+    "section": "Quando o subconjunto não é fechado",
     "subgoals": [
-      "Find a limit point outside Q",
-      "Oscillate toward conflicting limits",
-      "Conclude extension fails in general"
+      "Encontrar um ponto de acumulação fora de Q",
+      "Oscilar em direção a limites conflitantes",
+      "Concluir que a extensão falha em geral"
     ]
   }
 ]

@@ -1,39 +1,39 @@
-# Integrating power series
+# Integração de séries de potências
 
-A power series may be integrated term by term inside its interval of convergence. The resulting series has the same radius of convergence, and its coefficients are the old coefficients divided by the new exponent.
+Uma série de potências pode ser integrada termo a termo dentro do seu intervalo de convergência. A série resultante tem o mesmo raio de convergência, e seus coeficientes são os coeficientes antigos divididos pelo novo expoente.
 
-## Term-by-term integration
+## Integração termo a termo
 
-If \(f(x)=\sum a_n x^n\) on an interval around zero, then
+Se \(f(x)=\sum a_n x^n\) em um intervalo em torno de zero, então
 \[
 \int_0^x f(t)\,dt=\sum_{n=0}^{\infty}\frac{a_n}{n+1}x^{n+1}.
 \]
-The coefficient of \(x^{n+1}\) is \(a_n/(n+1)\). An integration question therefore reduces to dividing one coefficient by one integer.
+O coeficiente de \(x^{n+1}\) é \(a_n/(n+1)\). Uma questão de integração, portanto, se reduz a dividir um coeficiente por um número inteiro.
 
-The constant of integration is fixed by the lower limit. Starting at zero removes the constant and keeps the answer a power series.
+A constante de integração é fixada pelo limite inferior. Começar em zero elimina a constante e mantém a resposta como uma série de potências.
 
-## The logarithmic series
+## A série logarítmica
 
-The geometric series is
+A série geométrica é
 \[
 \sum_{n=0}^{\infty}x^n=\frac{1}{1-x}.
 \]
-Integrating from zero gives
+Integrando a partir de zero, obtém-se
 \[
 \sum_{n=0}^{\infty}\frac{x^{n+1}}{n+1}=-\ln(1-x).
 \]
-The coefficient of \(x^m\) is \(1/m\) for every \(m\ge1\). This identity is the source of many logarithm series and of the alternating harmonic sum at \(x=-1\).
+O coeficiente de \(x^m\) é \(1/m\) para todo \(m\ge1\). Essa identidade é a origem de muitas séries logarítmicas e da soma harmônica alternada em \(x=-1\).
 
-The radius of convergence is still 1. At the endpoint \(x=1\) the series diverges, while at \(x=-1\) it converges to \(\ln2\).
+O raio de convergência continua sendo 1. No extremo \(x=1\) a série diverge, enquanto em \(x=-1\) ela converge para \(\ln2\).
 
-## The inverse hyperbolic series
+## As séries das funções hiperbólicas inversas
 
-Integrating the even geometric series gives another useful family. Starting from
+Integrar a série geométrica par fornece outra família útil. Partindo de
 \[
 \sum_{n=0}^{\infty}x^{2n}=\frac{1}{1-x^2},
 \]
-term-by-term integration produces
+a integração termo a termo produz
 \[
 \sum_{n=0}^{\infty}\frac{x^{2n+1}}{2n+1}=\operatorname{artanh}x.
 \]
-The coefficient of \(x^{2k+1}\) is \(1/(2k+1)\). Only odd powers appear, and each coefficient is the reciprocal of the exponent.
+O coeficiente de \(x^{2k+1}\) é \(1/(2k+1)\). Apenas potências ímpares aparecem, e cada coeficiente é o inverso do expoente.

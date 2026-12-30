@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exponential fundamental limit",
-    "section": "The exponential fundamental limit",
+    "label": "Limite fundamental exponencial",
+    "section": "O limite fundamental exponencial",
     "subgoals": [
-      "State (e^x-1)/x → 1",
-      "Define e via (1+1/n)^n",
-      "Pair with ln(1+x)/x → 1"
+      "Enunciar (e^x-1)/x → 1",
+      "Definir e por meio de (1+1/n)^n",
+      "Combinar com ln(1+x)/x → 1"
     ]
   },
   {
-    "label": "Exponential-defining limits",
-    "section": "Limits defining exponential functions",
+    "label": "Limites que definem a exponencial",
+    "section": "Limites que definem funções exponenciais",
     "subgoals": [
-      "Take (1+1/n)^n to e",
-      "Extend to continuous compounding",
-      "Check sequence-to-function transfer"
+      "Levar (1+1/n)^n a e",
+      "Estender para capitalização contínua",
+      "Verificar a passagem de sequência para função"
     ]
   },
   {
-    "label": "Logarithmic companion",
-    "section": "The logarithmic fundamental limit",
+    "label": "Companheiro logarítmico",
+    "section": "O limite fundamental logarítmico",
     "subgoals": [
-      "State ln(1+x)/x → 1",
-      "Derive from the exponential limit",
-      "Use in log-rate problems"
+      "Enunciar ln(1+x)/x → 1",
+      "Deduzir a partir do limite exponencial",
+      "Usar em problemas de taxa logarítmica"
     ]
   }
 ]

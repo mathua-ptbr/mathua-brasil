@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two colours",
-    "section": "Two colours",
+    "label": "Duas cores",
+    "section": "Duas cores",
     "subgoals": [
-      "Colour each edge red or blue",
-      "Look for a monochromatic clique",
-      "Swap colours to see R(a,b) equals R(b,a)"
+      "Colorir cada aresta de vermelho ou azul",
+      "Procurar um clique monocromático",
+      "Trocar as cores para ver que R(a,b) é igual a R(b,a)"
     ]
   },
   {
-    "label": "Worked: R(3,3) equals 6",
-    "section": "Worked: R(3,3) equals 6",
+    "label": "Resolvido: R(3,3) é igual a 6",
+    "section": "Resolvido: R(3,3) é igual a 6",
     "subgoals": [
-      "Show five vertices admit a 5-cycle coloring",
-      "Pigeonhole three edges at one vertex",
-      "Close a monochromatic triangle"
+      "Mostrar que cinco vértices admitem uma coloração em ciclo de 5",
+      "Aplicar o princípio da casa dos pombos em três arestas de um vértice",
+      "Fechar um triângulo monocromático"
     ]
   },
   {
-    "label": "Known values and growth",
-    "section": "Known values and growth",
+    "label": "Valores conhecidos e crescimento",
+    "section": "Valores conhecidos e crescimento",
     "subgoals": [
-      "Recall R(2,k) equals k",
-      "Quote R(3,4), R(3,5), R(4,4)",
-      "Note the open diagonal growth"
+      "Lembrar que R(2,k) é igual a k",
+      "Citar R(3,4), R(3,5), R(4,4)",
+      "Observar o crescimento da diagonal em aberto"
     ]
   }
 ]

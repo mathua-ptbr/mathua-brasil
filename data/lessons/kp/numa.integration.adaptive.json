@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spending effort where it is needed",
-    "section": "Spending effort where it is needed",
+    "label": "Concentrar esforço onde ele é necessário",
+    "section": "Concentrando esforço onde ele é necessário",
     "subgoals": [
-      "Estimate the local error on each piece",
-      "Compare with the local tolerance share",
-      "Split only the pieces that miss"
+      "Estimar o erro local em cada pedaço",
+      "Comparar com a parcela de tolerância local",
+      "Subdividir apenas os pedaços que não atingem a tolerância"
     ]
   },
   {
-    "label": "Worked: a local error estimate",
-    "section": "Worked: a local error estimate",
+    "label": "Resolvido: uma estimativa de erro local",
+    "section": "Resolvido: uma estimativa de erro local",
     "subgoals": [
-      "Compute the two rule estimates",
-      "Take their difference as the error estimate",
-      "Split or accept the subinterval"
+      "Calcular as duas estimativas da regra",
+      "Tomar a diferença entre elas como estimativa do erro",
+      "Subdividir ou aceitar o subintervalo"
     ]
   },
   {
-    "label": "Why it pays off",
-    "section": "Why it pays off",
+    "label": "Por que vale a pena",
+    "section": "Por que compensa",
     "subgoals": [
-      "List the hard integrands",
-      "Compare the evaluation counts",
-      "Accept the bookkeeping as the price"
+      "Listar os integrandos difíceis",
+      "Comparar as contagens de avaliações",
+      "Aceitar a contabilidade como o preço a pagar"
     ]
   }
 ]

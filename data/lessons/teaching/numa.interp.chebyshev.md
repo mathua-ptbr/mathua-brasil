@@ -1,15 +1,15 @@
-# Chebyshev Nodes
+# Nós de Chebyshev
 
-**Chebyshev nodes:** a set of interpolation nodes clustered toward the ends of the interval that minimises the largest absolute value of the node product, controlling Runge's phenomenon.
+**Nós de Chebyshev:** um conjunto de nós de interpolação agrupados em direção às extremidades do intervalo que minimiza o maior valor absoluto do produto dos nós, controlando o fenômeno de Runge.
 
-## Clustering toward the ends
+## Agrupamento em direção às extremidades
 
-Equally spaced nodes are dense in the middle and sparse at the ends, which is exactly where the node product is largest and the interpolant oscillates. Chebyshev nodes are spaced by a cosine rule so that they crowd toward the endpoints and thin out in the middle. The crowding cancels the growth of the derivative term and keeps the error bounded.
+Nós igualmente espaçados são densos no meio e esparsos nas extremidades, que é exatamente onde o produto dos nós é maior e o interpolante oscila. Os nós de Chebyshev são espaçados por uma regra de cosseno, de modo que se adensam em direção aos extremos e se tornam mais esparsos no meio. Esse adensamento cancela o crescimento do termo da derivada e mantém o erro limitado.
 
-## Worked: a bounded error
+## Resolvido: um erro limitado
 
-With Chebyshev nodes the node product has the smallest possible maximum absolute value among all node sets of the same size. The minimax property is the definition of the Chebyshev polynomial, and it makes the node product bounded instead of growing. The interpolant then converges for any function with a little smoothness.
+Com os nós de Chebyshev, o produto dos nós tem o menor valor absoluto máximo possível entre todos os conjuntos de nós do mesmo tamanho. A propriedade minimax é a definição do polinômio de Chebyshev, e ela faz com que o produto dos nós seja limitado em vez de crescer. O interpolante então converge para qualquer função com um pouco de suavidade.
 
-## From theory to practice
+## Da teoria à prática
 
-Chebyshev nodes are used whenever interpolation or quadrature must be accurate on a fixed interval. The same clustering underlies Chebyshev quadrature and the fast methods for approximating smooth functions. They are the standard answer to the question of where to place sample points.
+Os nós de Chebyshev são usados sempre que a interpolação ou a quadratura precisa ser precisa em um intervalo fixo. O mesmo agrupamento está na base da quadratura de Chebyshev e dos métodos rápidos para aproximar funções suaves. Eles são a resposta padrão à questão de onde colocar os pontos de amostragem.

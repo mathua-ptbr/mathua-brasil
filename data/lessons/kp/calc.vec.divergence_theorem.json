@@ -1,49 +1,49 @@
 [
   {
-    "label": "Flux out of a closed surface",
-    "section": "Flux out of a closed surface",
+    "label": "Fluxo através de uma superfície fechada",
+    "section": "Fluxo através de uma superfície fechada",
     "subgoals": [
-      "State the divergence theorem",
-      "Match it to Green's theorem",
-      "Identify what each side measures"
+      "Enunciar o teorema da divergência",
+      "Relacioná-lo ao teorema de Green",
+      "Identificar o que cada lado mede"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "Flux out of a closed surface",
-      "caption": "The source field leaves every closed loop. The outward flux grows with the radius, and the divergence times the enclosed area gives the same value, which is the divergence theorem in the plane.",
+      "title": "Fluxo através de uma superfície fechada",
+      "caption": "O campo de fonte deixa cada curva fechada. O fluxo para fora cresce com o raio, e a divergência multiplicada pela área envolvida dá o mesmo valor, o que é o teorema da divergência no plano.",
       "params": {
         "preset": "source",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "The divergence theorem equates the flux out of a closed surface to:",
+        "question": "O teorema da divergência iguala o fluxo através de uma superfície fechada a:",
         "options": [
-          "The circulation on the boundary",
-          "The triple integral of the divergence inside",
-          "The surface area of the boundary"
+          "A circulação na fronteira",
+          "A integral tripla da divergência no interior",
+          "A área da superfície da fronteira"
         ],
         "answer": 1,
-        "explain": "∮F·n dS = ∭div F dV. For F = (x, y) the outward flux 2πr² equals the divergence 2 times the area πr²."
+        "explain": "∮F·n dS = ∭div F dV. Para F = (x, y), o fluxo para fora 2πr² é igual à divergência 2 vezes a área πr²."
       }
     }
   },
   {
-    "label": "A box",
-    "section": "A box",
+    "label": "Uma caixa",
+    "section": "Uma caixa",
     "subgoals": [
-      "Compute a constant divergence",
-      "Multiply it by the volume",
-      "Solve a flux without the faces"
+      "Calcular uma divergência constante",
+      "Multiplicá-la pelo volume",
+      "Resolver um fluxo sem as faces"
     ]
   },
   {
-    "label": "What the theorem says",
-    "section": "What the theorem says",
+    "label": "O que o teorema diz",
+    "section": "O que o teorema diz",
     "subgoals": [
-      "Explain the cancellation",
-      "Read divergence as flux per volume",
-      "See why only the boundary survives"
+      "Explicar o cancelamento",
+      "Ler a divergência como fluxo por volume",
+      "Ver por que apenas a fronteira sobrevive"
     ]
   }
 ]

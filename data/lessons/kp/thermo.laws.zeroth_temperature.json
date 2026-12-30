@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transitivity of thermal equilibrium",
-    "section": "Transitivity of thermal equilibrium",
+    "label": "Transitividade do equilíbrio térmico",
+    "section": "Transitividade do equilíbrio térmico",
     "subgoals": [
-      "Distinguish adiabatic walls from diathermal walls in composite thermal systems",
-      "Apply transitivity of thermal equilibrium to define empirical isotherms",
-      "Interpolate empirical temperature from a linear thermometric property between fixed points"
+      "Distinguir paredes adiabáticas de paredes diatérmicas em sistemas térmicos compostos",
+      "Aplicar a transitividade do equilíbrio térmico para definir isotermas empíricas",
+      "Interpolar a temperatura empírica a partir de uma propriedade termométrica linear entre pontos fixos"
     ]
   },
   {
-    "label": "Absolute Kelvin and empirical temperature scales",
-    "section": "Absolute Kelvin and empirical temperature scales",
+    "label": "Escalas de temperatura absoluta Kelvin e empírica",
+    "section": "Escalas Kelvin absoluta e de temperatura empírica",
     "subgoals": [
-      "Convert temperatures accurately between Celsius, Kelvin and Fahrenheit scales",
-      "Distinguish absolute temperature values from temperature intervals across scales",
-      "Calibrate an arbitrary linear thermometer against ice and steam reference points"
+      "Converter temperaturas com precisão entre as escalas Celsius, Kelvin e Fahrenheit",
+      "Distinguir valores de temperatura absoluta de intervalos de temperatura entre escalas",
+      "Calibrar um termômetro linear arbitrário em relação aos pontos de referência de gelo e vapor"
     ]
   },
   {
-    "label": "Constant-volume gas thermometry",
-    "section": "Constant-volume gas thermometry",
+    "label": "Termometria a gás a volume constante",
+    "section": "Termometria a gás a volume constante",
     "subgoals": [
-      "Express ideal-gas temperature using pressure ratios relative to the water triple point",
-      "Take the zero-pressure extrapolation limit to eliminate gas-dependent deviations",
-      "Check dimensional consistency and positivity of absolute Kelvin readings"
+      "Expressar a temperatura do gás ideal usando razões de pressão em relação ao ponto triplo da água",
+      "Tomar o limite de extrapolação para pressão zero a fim de eliminar desvios dependentes do gás",
+      "Verificar a consistência dimensional e a positividade das leituras em Kelvin absoluto"
     ]
   }
 ]

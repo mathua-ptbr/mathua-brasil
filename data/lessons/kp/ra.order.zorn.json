@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial orders",
-    "section": "Partial orders",
+    "label": "Ordens parciais",
+    "section": "Ordens parciais",
     "subgoals": [
-      "Explain the main idea of partial orders.",
-      "Apply the result in partial orders to a concrete example.",
-      "Recognise a common mistake involving partial orders."
+      "Explicar a ideia principal de ordens parciais.",
+      "Aplicar o resultado em ordens parciais a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo ordens parciais."
     ]
   },
   {
-    "label": "Maximal elements",
-    "section": "Maximal elements",
+    "label": "Elementos maximais",
+    "section": "Elementos maximais",
     "subgoals": [
-      "Explain the main idea of maximal elements.",
-      "Apply the result in maximal elements to a concrete example.",
-      "Recognise a common mistake involving maximal elements."
+      "Explicar a ideia principal de elementos maximais.",
+      "Aplicar o resultado em elementos maximais a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo elementos maximais."
     ]
   },
   {
-    "label": "An application",
-    "section": "An application",
+    "label": "Uma aplicação",
+    "section": "Uma aplicação",
     "subgoals": [
-      "Explain the main idea of an application.",
-      "Apply the result in an application to a concrete example.",
-      "Recognise a common mistake involving an application."
+      "Explicar a ideia principal de uma aplicação.",
+      "Aplicar o resultado em uma aplicação a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo uma aplicação."
     ]
   }
 ]

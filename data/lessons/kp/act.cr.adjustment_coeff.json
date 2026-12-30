@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adjustment coefficient for exponential claims",
-    "section": "Adjustment coefficient for exponential claims",
+    "label": "Coeficiente de ajuste para sinistros exponenciais",
+    "section": "Coeficiente de ajustamento para sinistros exponenciais",
     "subgoals": [
-      "State the Lundberg equation $\\lambda M_X(R)=\\lambda+cR$ and its root condition",
-      "Derive $R=\\theta/((1+\\theta)\\mu)$ for exponential claims",
-      "Check units and sign of the adjustment coefficient"
+      "Enunciar a equação de Lundberg $\\lambda M_X(R)=\\lambda+cR$ e sua condição de raiz",
+      "Deduzir $R=\\theta/((1+\\theta)\\mu)$ para sinistros exponenciais",
+      "Verificar as unidades e o sinal do coeficiente de ajuste"
     ]
   },
   {
-    "label": "Moment generating function at the adjustment coefficient",
-    "section": "Moment generating function at the adjustment coefficient",
+    "label": "Função geradora de momentos no coeficiente de ajuste",
+    "section": "Função geradora de momentos no coeficiente de ajustamento",
     "subgoals": [
-      "Evaluate the exponential moment generating function $1/(1-\\mu R)$",
-      "Compute $M_X(R)$ for a given admissible $\\mu$ and $R$",
-      "Explain why $\\mu R<1$ is required"
+      "Calcular a função geradora de momentos exponencial $1/(1-\\mu R)$",
+      "Calcular $M_X(R)$ para um dado $\\mu$ admissível e um dado $R$",
+      "Explicar por que é necessário que $\\mu R<1$"
     ]
   },
   {
-    "label": "Safety loading for a target adjustment coefficient",
-    "section": "Safety loading for a target adjustment coefficient",
+    "label": "Carregamento de segurança para um coeficiente de ajuste alvo",
+    "section": "Carregamento de segurança para um coeficiente de ajustamento desejado",
     "subgoals": [
-      "Invert $R=\\theta/((1+\\theta)\\mu)$ to get $\\theta=\\mu R/(1-\\mu R)$",
-      "Compute required loading for a target $R$",
-      "Check the boundary $\\mu R\\to1$ where loading explodes"
+      "Inverter $R=\\theta/((1+\\theta)\\mu)$ para obter $\\theta=\\mu R/(1-\\mu R)$",
+      "Calcular o carregamento necessário para um $R$ alvo",
+      "Verificar a fronteira $\\mu R\\to1$, em que o carregamento tende ao infinito"
     ]
   }
 ]

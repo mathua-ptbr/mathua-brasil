@@ -1,19 +1,19 @@
-# Bilevel programs
+# Programas de dois níveis
 
-A bilevel program has an outer objective and an inner optimisation whose solution depends on the outer variables. The outer decision is evaluated at the inner optimum, not at any other feasible point.
+Um programa de dois níveis tem um objetivo externo e uma otimização interna cuja solução depende das variáveis externas. A decisão externa é avaliada no ótimo interno, e não em qualquer outro ponto viável.
 
-## The nested structure
+## A estrutura aninhada
 
-For each outer choice the inner problem is solved to optimality and the resulting inner variable is substituted into the outer objective. The outer feasible set may itself depend on the inner solution.
+Para cada escolha externa, o problema interno é resolvido até a otimalidade e a variável interna resultante é substituída no objetivo externo. O conjunto viável externo pode, ele mesmo, depender da solução interna.
 
-## Reformulations
+## Reformulações
 
-When the inner problem is convex, its optimality conditions can replace it. That produces a single-level problem with complementarity constraints, which is nonconvex even though the inner problem is convex.
+Quando o problema interno é convexo, suas condições de otimalidade podem substituí-lo. Isso produz um problema de um único nível com restrições de complementaridade, que é não convexo ainda que o problema interno seja convexo.
 
-## Why they are hard
+## Por que são difíceis
 
-The value function of the inner problem is generally nonsmooth and the bilevel feasible set is not convex. Gradient methods need a derivative of the inner solution, which is where implicit differentiation enters.
+A função valor do problema interno é, em geral, não suave, e o conjunto viável do problema de dois níveis não é convexo. Métodos de gradiente precisam de uma derivada da solução interna, e é aí que entra a diferenciação implícita.
 
-To check your understanding, solve the inner problem, replace the inner problem by its conditions and face a nonsmooth value function.
+Para verificar sua compreensão, resolva o problema interno, substitua o problema interno por suas condições e enfrente uma função valor não suave.
 
-A bilevel program is a nested decision, and the single-level reformulation trades an inner solver for complementarity constraints.
+Um programa de dois níveis é uma decisão aninhada, e a reformulação de um único nível troca um solucionador interno por restrições de complementaridade.

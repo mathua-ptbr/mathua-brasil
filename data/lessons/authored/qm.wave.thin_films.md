@@ -1,46 +1,46 @@
-# Thin-film interference and phase shifts
+# Interferência em filmes finos e deslocamentos de fase
 
-Iridescent soap bubbles, oil slicks on wet roads and antireflection lens coatings all arise from interference between light reflected from the front and back surfaces of a thin dielectric layer. Thin films combine two phase sources: the optical path difference $2 n_2 t\cos\theta_t$ inside the film of index $n_2$ and thickness $t$, plus a $\pi$ phase inversion whenever light reflects off a higher-index medium. Counting boundary phase flips accurately is the key step in every thin-film calculation.
+Bolhas de sabão iridescentes, manchas de óleo em estradas molhadas e revestimentos antirreflexo de lentes surgem todos da interferência entre a luz refletida nas superfícies frontal e traseira de uma camada dielétrica fina. Filmes finos combinam duas fontes de fase: a diferença de caminho óptico $2 n_2 t\cos\theta_t$ dentro do filme de índice $n_2$ e espessura $t$, mais uma inversão de fase de $\pi$ sempre que a luz se reflete em um meio de índice maior. Contar com precisão as inversões de fase nas fronteiras é o passo fundamental em todo cálculo de filme fino.
 
-## Boundary reflection phase shifts
+## Deslocamentos de fase na reflexão nas fronteiras
 
-At near-normal incidence, reflection from medium $n_a$ against medium $n_b$ adds a $\pi$ phase shift ($\lambda/2$ equivalent path) if $n_b > n_a$ and 0 if $n_b < n_a$. For a stack $n_1 | n_2 | n_3$, count flips at each interface: zero or two flips give net $\Delta\phi_{\text{refl}} = 0$ while exactly one flip gives net $\Delta\phi_{\text{refl}} = \pi$.
+Em incidência quase normal, a reflexão do meio $n_a$ contra o meio $n_b$ adiciona um deslocamento de fase de $\pi$ (caminho equivalente a $\lambda/2$) se $n_b > n_a$ e 0 se $n_b < n_a$. Para uma pilha $n_1 | n_2 | n_3$, conte as inversões em cada interface: zero ou duas inversões dão $\Delta\phi_{\text{refl}} = 0$ líquido, enquanto exatamente uma inversão dá $\Delta\phi_{\text{refl}} = \pi$ líquido.
 
-## Normal-incidence constructive and destructive conditions
+## Condições de interferência construtiva e destrutiva em incidência normal
 
-At normal incidence ($\theta_t = 0$), the round-trip optical path is $2 n_2 t$. With one net $\pi$ flip (soap film in air, $n_1 = 1 < n_2 > n_3 = 1$), constructive reflection obeys $2 n_2 t = (m + \frac{1}{2})\lambda$ and destructive obeys $2 n_2 t = m\lambda$. With zero or two flips (antireflection coating $n_1 < n_2 < n_3$), destructive reflection occurs at $2 n_2 t = (m + \frac{1}{2})\lambda$, giving quarter-wave minimum thickness $t_{\min} = \lambda/(4 n_2)$.
+Em incidência normal ($\theta_t = 0$), o caminho óptico de ida e volta é $2 n_2 t$. Com uma inversão de $\pi$ líquida (filme de sabão no ar, $n_1 = 1 < n_2 > n_3 = 1$), a reflexão construtiva obedece $2 n_2 t = (m + \frac{1}{2})\lambda$ e a destrutiva obedece $2 n_2 t = m\lambda$. Com zero ou duas inversões (revestimento antirreflexo $n_1 < n_2 < n_3$), a reflexão destrutiva ocorre em $2 n_2 t = (m + \frac{1}{2})\lambda$, dando espessura mínima de um quarto de onda $t_{\min} = \lambda/(4 n_2)$.
 
-## Oblique incidence and wedge fringes
+## Incidência oblíqua e franjas de cunha
 
-At internal angle $\theta_t$, path difference shrinks to $2 n_2 t\cos\theta_t$, shifting reflected hues toward shorter wavelengths as viewing angle increases. In an air wedge of small angle $\alpha$ between glass plates ($n = 1$, one flip), dark fringes appear with spacing $\Delta x = \lambda/(2\alpha)$.
+No ângulo interno $\theta_t$, a diferença de caminho diminui para $2 n_2 t\cos\theta_t$, deslocando as cores refletidas para comprimentos de onda mais curtos à medida que o ângulo de visão aumenta. Em uma cunha de ar de pequeno ângulo $\alpha$ entre placas de vidro ($n = 1$, uma inversão), franjas escuras aparecem com espaçamento $\Delta x = \lambda/(2\alpha)$.
 
-## Definition
+## Definição
 
-A film of thickness $t > 0$ ($\mathrm{m}$, dimension $L$) and index $n_2$ lies between $n_1$ and $n_3$ under wavelength $\lambda > 0$ ($\mathrm{m}$) at internal angle $\theta_t$. Set $\Delta\phi_{\text{refl}} = \pi$ when exactly one of $n_2 > n_1$ or $n_3 > n_2$ holds; otherwise set $\Delta\phi_{\text{refl}} = 0$. Total phase ($\mathrm{rad}$) is $\Delta\phi = (4\pi n_2 t\cos\theta_t)/\lambda + \Delta\phi_{\text{refl}}$; constructive reflection obeys $\Delta\phi = 2\pi m$ and destructive obeys $(2m + 1)\pi$.
+Um filme de espessura $t > 0$ ($\mathrm{m}$, dimensão $L$) e índice $n_2$ situa-se entre $n_1$ e $n_3$ sob comprimento de onda $\lambda > 0$ ($\mathrm{m}$) no ângulo interno $\theta_t$. Defina $\Delta\phi_{\text{refl}} = \pi$ quando exatamente uma das condições $n_2 > n_1$ ou $n_3 > n_2$ for verdadeira; caso contrário, defina $\Delta\phi_{\text{refl}} = 0$. A fase total ($\mathrm{rad}$) é $\Delta\phi = (4\pi n_2 t\cos\theta_t)/\lambda + \Delta\phi_{\text{refl}}$; a reflexão construtiva obedece $\Delta\phi = 2\pi m$ e a destrutiva obedece $(2m + 1)\pi$.
 
-## Derivation
+## Dedução
 
-An incident ray at $\theta_i$ refracts via $n_1\sin\theta_i = n_2\sin\theta_t$, travels $2t/\cos\theta_t$ inside the film while the front ray travels $2t\tan\theta_t\sin\theta_i$ in $n_1$:
+Um raio incidente em $\theta_i$ refrata via $n_1\sin\theta_i = n_2\sin\theta_t$, percorre $2t/\cos\theta_t$ dentro do filme enquanto o raio frontal percorre $2t\tan\theta_t\sin\theta_i$ em $n_1$:
 $$\Delta(\mathrm{OPL}) = \frac{2 n_2 t}{\cos\theta_t} - 2 n_1 t\tan\theta_t\sin\theta_i = \frac{2 n_2 t}{\cos\theta_t}(1 - \sin^2\theta_t) = 2 n_2 t\cos\theta_t.$$
-Multiplying by $2\pi/\lambda$ and adding $\Delta\phi_{\text{refl}}$ gives $\Delta\phi$.
+Multiplicando por $2\pi/\lambda$ e somando $\Delta\phi_{\text{refl}}$ obtém-se $\Delta\phi$.
 
-## Worked example
+## Exemplo resolvido
 
-An $\text{MgF}_2$ coating ($n_2 = 1.38$) on glass ($n_3 = 1.52$) in air ($n_1 = 1.00$) suppresses green light ($\lambda = 552\,\mathrm{nm}$) at normal incidence. Find $t_{\min}$.
+Um revestimento de $\text{MgF}_2$ ($n_2 = 1.38$) sobre vidro ($n_3 = 1.52$) no ar ($n_1 = 1.00$) suprime a luz verde ($\lambda = 552\,\mathrm{nm}$) em incidência normal. Encontre $t_{\min}$.
 
-1. Phase flips: air-to-$\text{MgF}_2$ ($1.00 < 1.38$, flip) and $\text{MgF}_2$-to-glass ($1.38 < 1.52$, flip). Two flips cancel ($\Delta\phi_{\text{refl}} = 0$).
-2. Destructive condition $2 n_2 t = (m + \frac{1}{2})\lambda$ at $m = 0$:
+1. Inversões de fase: ar para $\text{MgF}_2$ ($1.00 < 1.38$, inversão) e $\text{MgF}_2$ para vidro ($1.38 < 1.52$, inversão). Duas inversões se cancelam ($\Delta\phi_{\text{refl}} = 0$).
+2. Condição destrutiva $2 n_2 t = (m + \frac{1}{2})\lambda$ em $m = 0$:
 $$t_{\min} = \frac{\lambda}{4 n_2} = \frac{552\,\mathrm{nm}}{4 \times 1.38} = 100\,\mathrm{nm}.$$
-Unit check: $\mathrm{nm}$ divided by dimensionless $n_2$ gives $\mathrm{nm}$.
+Verificação de unidades: $\mathrm{nm}$ dividido pelo $n_2$ adimensional dá $\mathrm{nm}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $t \to 0$ on a soap film in air, $2 n_2 t \to 0$ and the single $\pi$ flip gives complete destructive interference, making ultrathin soap regions look black. When $2 n_2 t$ exceeds source coherence length $L_c$, fringes wash out. High-reflectance dielectric stacks require summing all multiple internal reflections rather than just two rays.
+Quando $t \to 0$ em um filme de sabão no ar, $2 n_2 t \to 0$ e a única inversão de $\pi$ dá interferência destrutiva completa, fazendo as regiões ultrafinas do sabão parecerem pretas. Quando $2 n_2 t$ excede o comprimento de coerência da fonte $L_c$, as franjas se desfazem. Pilhas dielétricas de alta refletância exigem somar todas as múltiplas reflexões internas, e não apenas dois raios.
 
-### Common mistake
+### Erro comum
 
-Students frequently omit $n_2$ from $2 n_2 t$ or apply the soap-film rule $2 n t = m\lambda$ for dark reflection to an antireflection coating on glass. Always check both boundaries for $n_{\text{next}} > n_{\text{prev}}$ first.
+Os estudantes frequentemente omitem $n_2$ de $2 n_2 t$ ou aplicam a regra do filme de sabão $2 n t = m\lambda$ para reflexão escura a um revestimento antirreflexo sobre vidro. Sempre verifique ambas as fronteiras para $n_{\text{next}} > n_{\text{prev}}$ primeiro.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Coherence and Young's double-slit interference and Reflection, refraction and Fresnel equations.
+Esta aula baseia-se em Coerência e interferência de dupla fenda de Young e Reflexão, refração e equações de Fresnel.

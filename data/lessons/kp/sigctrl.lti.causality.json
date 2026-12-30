@@ -1,29 +1,29 @@
 [
   {
-    "label": "Impulse-response support test",
-    "section": "Impulse-response support test",
+    "label": "Teste de suporte da resposta ao impulso",
+    "section": "Teste de suporte da resposta ao impulso",
     "subgoals": [
-      "State the necessary and sufficient support condition for LTI causality",
-      "Identify a noncausal impulse response from its negative-time support",
-      "Connect the support condition to the lower integration limit"
+      "Enunciar a condição de suporte necessária e suficiente para a causalidade de sistemas LIT",
+      "Identificar uma resposta ao impulso não causal a partir de seu suporte em tempos negativos",
+      "Relacionar a condição de suporte ao limite inferior de integração"
     ]
   },
   {
-    "label": "Delayed inputs and outputs",
-    "section": "Delayed inputs and outputs",
+    "label": "Entradas e saídas atrasadas",
+    "section": "Entradas e saídas atrasadas",
     "subgoals": [
-      "Compute a delayed exponential response using elapsed time T minus delay",
-      "Evaluate a delayed discrete impulse response from h[N-n0]",
-      "Explain why a causal output vanishes before the input delay"
+      "Calcular uma resposta exponencial atrasada usando o tempo decorrido T menos o atraso",
+      "Calcular uma resposta ao impulso discreta atrasada a partir de h[N-n0]",
+      "Explicar por que uma saída causal se anula antes do atraso da entrada"
     ]
   },
   {
-    "label": "Finite windows and causal sums",
-    "section": "Finite windows and causal sums",
+    "label": "Janelas finitas e somas causais",
+    "section": "Janelas finitas e somas causais",
     "subgoals": [
-      "Count active taps in a causal FIR window at a given sample",
-      "Evaluate a constant-amplitude step response before and after saturation",
-      "Relate finite support to finite memory in the convolution sum"
+      "Contar os coeficientes ativos em uma janela FIR causal em uma dada amostra",
+      "Calcular uma resposta ao degrau de amplitude constante antes e depois da saturação",
+      "Relacionar suporte finito a memória finita na soma de convolução"
     ]
   }
 ]

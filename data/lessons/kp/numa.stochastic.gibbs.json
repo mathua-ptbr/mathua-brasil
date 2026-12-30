@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sweep",
-    "section": "The sweep",
+    "label": "A varredura",
+    "section": "A varredura",
     "subgoals": [
-      "Draw each coordinate",
-      "Use its full conditional",
-      "Complete the sweep"
+      "Sortear cada coordenada",
+      "Usar sua condicional completa",
+      "Completar a varredura"
     ]
   },
   {
-    "label": "Relation to Metropolis",
-    "section": "Relation to Metropolis",
+    "label": "Relação com Metropolis",
+    "section": "Relação com Metropolis",
     "subgoals": [
-      "Set the acceptance to one",
-      "Identify the proposal",
-      "Compare the algorithms"
+      "Definir a aceitação como um",
+      "Identificar a proposta",
+      "Comparar os algoritmos"
     ]
   },
   {
-    "label": "Limitations",
-    "section": "Limitations",
+    "label": "Limitações",
+    "section": "Limitações",
     "subgoals": [
-      "Spot dependent coordinates",
-      "Reparametrise the model",
-      "Block the updates"
+      "Detectar coordenadas dependentes",
+      "Reparametrizar o modelo",
+      "Bloquear as atualizações"
     ]
   }
 ]

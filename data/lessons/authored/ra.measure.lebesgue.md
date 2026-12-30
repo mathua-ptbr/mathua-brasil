@@ -1,17 +1,17 @@
-# Lebesgue measure
+# Medida de Lebesgue
 
-Lebesgue measure extends length to very general subsets of the real line. It is countably additive on disjoint measurable sets and agrees with ordinary length on intervals.
+A medida de Lebesgue estende o comprimento a subconjuntos muito gerais da reta real. Ela é aditivamente enumerável em conjuntos mensuráveis disjuntos e coincide com o comprimento usual em intervalos.
 
-## Measure of an interval
+## Medida de um intervalo
 
-The Lebesgue measure of the interval from a to b is b minus a. Endpoints do not change the measure, so open, closed and half-open intervals of the same endpoints have the same length. A single point has measure zero.
+A medida de Lebesgue do intervalo de a a b é b menos a. Os extremos não alteram a medida, então intervalos abertos, fechados e semiabertos com os mesmos extremos têm o mesmo comprimento. Um único ponto tem medida zero.
 
-## Disjoint unions
+## Uniões disjuntas
 
-The measure of a finite or countable union of disjoint measurable sets is the sum of their measures. Two separated intervals therefore add their lengths. This is the additivity that makes measure a genuine extension of length. The measure of the support of a function is the measure of the set where the function is nonzero. That is still a set measure, not an integral.
+A medida de uma união finita ou enumerável de conjuntos mensuráveis disjuntos é a soma de suas medidas. Dois intervalos separados, portanto, somam seus comprimentos. Essa é a aditividade que faz da medida uma extensão genuína do comprimento. A medida do suporte de uma função é a medida do conjunto onde a função é não nula. Isso ainda é uma medida de conjunto, não uma integral.
 
-## Overlapping intervals
+## Intervalos sobrepostos
 
-When intervals overlap, adding their lengths counts the overlap twice. The measure of the union is the length of the larger interval, or the sum of lengths minus the overlap. For intervals from a to b and c to d with a less than c less than b less than d, the union is a to d.
+Quando intervalos se sobrepõem, somar seus comprimentos conta a sobreposição duas vezes. A medida da união é o comprimento do intervalo maior, ou a soma dos comprimentos menos a sobreposição. Para intervalos de a a b e de c a d com a menor que c menor que b menor que d, a união é de a a d.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

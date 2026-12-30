@@ -1,29 +1,29 @@
 [
   {
-    "label": "Canonical embedding and reflexivity",
-    "section": "Canonical embedding and reflexivity",
+    "label": "Imersão canônica e reflexividade",
+    "section": "Imersão canônica e reflexividade",
     "subgoals": [
-      "Define the canonical embedding J and prove it is an isometry",
-      "Relate reflexivity to surjectivity onto the bidual",
-      "Check reflexivity in finite dimensions"
+      "Definir a imersão canônica J e provar que ela é uma isometria",
+      "Relacionar a reflexividade à sobrejetividade sobre o bidual",
+      "Verificar a reflexividade em dimensão finita"
     ]
   },
   {
-    "label": "Dual norms and Riesz representation",
-    "section": "Dual norms and Riesz representation",
+    "label": "Normas duais e representação de Riesz",
+    "section": "Normas duais e representação de Riesz",
     "subgoals": [
-      "Use Riesz representation to compute a dual norm in Hilbert space",
-      "Compute the dual norm of a functional on l1^2",
-      "Verify reflexivity of l^p for 1 < p < infinity"
+      "Usar a representação de Riesz para calcular uma norma dual em espaço de Hilbert",
+      "Calcular a norma dual de um funcional em l1^2",
+      "Verificar a reflexividade de l^p para 1 < p < infinito"
     ]
   },
   {
-    "label": "Reflexivity, weak compactness and finite-dimensional checks",
-    "section": "Reflexivity, weak compactness and finite-dimensional checks",
+    "label": "Reflexividade, compacidade fraca e verificações em dimensão finita",
+    "section": "Reflexividade, compacidade fraca e verificações em dimensão finita",
     "subgoals": [
-      "State James' characterization by weak compactness of the ball",
-      "Distinguish weak and weak-star topologies using reflexivity",
-      "Explain why c0 and l1 fail reflexivity"
+      "Enunciar a caracterização de James por meio da compacidade fraca da bola",
+      "Distinguir as topologias fraca e fraca-* usando a reflexividade",
+      "Explicar por que c0 e l1 não são reflexivos"
     ]
   }
 ]

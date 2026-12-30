@@ -1,21 +1,21 @@
-# Least-squares objectives
+# Objetivos de mínimos quadrados
 
-A least-squares problem minimises the squared distance between a model and data. Its normal equations are linear.
+Um problema de mínimos quadrados minimiza a distância ao quadrado entre um modelo e os dados. Suas equações normais são lineares.
 
-## The objective
+## O objetivo
 
-The residual is the data minus the model, and the objective is the sum of squared residuals. Squaring makes the objective smooth and convex.
+O resíduo é os dados menos o modelo, e o objetivo é a soma dos resíduos ao quadrado. Elevar ao quadrado torna o objetivo suave e convexo.
 
-## The normal equations
+## As equações normais
 
-Setting the gradient to zero gives a linear system with the transpose times the matrix on the left. The right-hand side is the transpose times the data.
+Igualar o gradiente a zero fornece um sistema linear com a transposta vezes a matriz do lado esquerdo. O lado direito é a transposta vezes os dados.
 
-## Residual at the solution
+## Resíduo na solução
 
-At the optimum the residual is orthogonal to the columns of the matrix. That orthogonality is the geometric content of the normal equations.
+No ótimo, o resíduo é ortogonal às colunas da matriz. Essa ortogonalidade é o conteúdo geométrico das equações normais.
 
-To check your understanding, evaluate a residual, form the left side and compute the residual.
+Para verificar seu entendimento, calcule um resíduo, monte o lado esquerdo e compute o resíduo.
 
-Least squares is the meeting point of linear algebra and optimisation.
+Mínimos quadrados é o ponto de encontro da álgebra linear com a otimização.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,45 +1,45 @@
-# Imputations and the core of a coalitional game
+# Imputações e o núcleo de um jogo coalicional
 
-An imputation is a payoff vector that exhausts the grand coalition's value and gives every player at least its singleton value. The core strengthens individual rationality by requiring every coalition to receive at least what it could achieve on its own. Core allocations are stable against coalitional blocking, and the core can be empty when coalitions' demands cannot be reconciled.
+Uma imputação é um vetor de pagamentos que esgota o valor da grande coalizão e dá a cada jogador pelo menos o seu valor individual. O núcleo reforça a racionalidade individual ao exigir que toda coalizão receba pelo menos o que poderia obter por conta própria. As alocações do núcleo são estáveis contra bloqueios coalicionais, e o núcleo pode ser vazio quando as demandas das coalizões não podem ser reconciliadas.
 
-## Efficiency and individual rationality
+## Eficiência e racionalidade individual
 
-An imputation $x=(x_1,\dots,x_n)$ satisfies efficiency $\sum_{i\in N}x_i=v(N)$ and individual rationality $x_i\ge v(\{i\})$ for every player. In a three-player game with grand value $V$ and singleton values $v_1,v_2,v_3$, if players 1 and 2 receive their minimum $v_1$ and $v_2$, the largest possible payoff to player 3 is
+Uma imputação $x=(x_1,\dots,x_n)$ satisfaz a eficiência $\sum_{i\in N}x_i=v(N)$ e a racionalidade individual $x_i\ge v(\{i\})$ para cada jogador. Em um jogo de três jogadores com valor da grande coalizão $V$ e valores individuais $v_1,v_2,v_3$, se os jogadores 1 e 2 recebem o seu mínimo $v_1$ e $v_2$, o maior pagamento possível ao jogador 3 é
 $$x_3=V-v_1-v_2.$$
-For example with $V=100$, $v_1=10$, $v_2=20$ and $v_3=15$, the largest $x_3$ is 70, which is at least $v_3=15$ and therefore defines a valid imputation.
+Por exemplo, com $V=100$, $v_1=10$, $v_2=20$ e $v_3=15$, o maior $x_3$ é 70, que é pelo menos $v_3=15$ e, portanto, define uma imputação válida.
 
-## Coalition core constraints
+## Restrições do núcleo para coalizões
 
-The core consists of imputations $x$ satisfying $\sum_{i\in S}x_i\ge v(S)$ for every coalition $S\subseteq N$. For a pair coalition $\{1,2\}$ with value $v_{12}$, the constraint is $x_1+x_2\ge v_{12}$. If player 1 receives $x_1$ and player 2 has singleton value $v_2$, the smallest permissible payoff to player 2 is
+O núcleo consiste nas imputações $x$ que satisfazem $\sum_{i\in S}x_i\ge v(S)$ para toda coalizão $S\subseteq N$. Para uma coalizão de par $\{1,2\}$ com valor $v_{12}$, a restrição é $x_1+x_2\ge v_{12}$. Se o jogador 1 recebe $x_1$ e o jogador 2 tem valor individual $v_2$, o menor pagamento admissível ao jogador 2 é
 $$x_2\ge\max(v_{12}-x_1,\ v_2).$$
-For example with $v_{12}=90$, $x_1=50$ and $v_2=25$, the core needs $x_2\ge40$ and individual rationality needs $x_2\ge25$, so the binding lower bound is 40.
+Por exemplo, com $v_{12}=90$, $x_1=50$ e $v_2=25$, o núcleo exige $x_2\ge40$ e a racionalidade individual exige $x_2\ge25$, de modo que o limite inferior ativo é 40.
 
-## Core nonemptiness in a symmetric game
+## Não vacuidade do núcleo em um jogo simétrico
 
-Consider a symmetric three-player game where every pair has value $p$. Under equal division $x_i=V/3$, each pair receives $2V/3$, so the pair core constraints require $2V/3\ge p$, or
+Considere um jogo simétrico de três jogadores em que todo par tem valor $p$. Sob divisão igualitária $x_i=V/3$, cada par recebe $2V/3$, de modo que as restrições do núcleo para os pares exigem $2V/3\ge p$, ou
 $$V\ge\frac{3p}{2}.$$
-For example if $p=40$, the minimum grand-coalition value for the equal split to lie in the core is $3(40)/2=60$. At $V=60$ the equal split gives each player 20 and each pair 40, exactly meeting the pair value. Below $V=60$ summing the three pair constraints would require $2V\ge3p=120$, which is impossible, so no core allocation exists.
+Por exemplo, se $p=40$, o valor mínimo da grande coalizão para que a divisão igualitária esteja no núcleo é $3(40)/2=60$. Em $V=60$, a divisão igualitária dá 20 a cada jogador e 40 a cada par, atendendo exatamente ao valor do par. Abaixo de $V=60$, somar as três restrições de par exigiria $2V\ge3p=120$, o que é impossível, de modo que não existe alocação no núcleo.
 
-## Definition
+## Definição
 
-An imputation in a TU game $v$ on player set $N$ is a vector $x\in\mathbb{R}^N$ satisfying efficiency $\sum_{i\in N}x_i=v(N)$ and individual rationality $x_i\ge v(\{i\})$ for all $i\in N$. The core of $v$ is the set of imputations satisfying the strong coalitional constraints $\sum_{i\in S}x_i\ge v(S)$ for every $S\subseteq N$. Equivalently $x$ is in the core if no coalition $S$ can improve on its allocation $x(S)$ by deviating to its own value $v(S)$.
+Uma imputação em um jogo de utilidade transferível $v$ sobre o conjunto de jogadores $N$ é um vetor $x\in\mathbb{R}^N$ que satisfaz a eficiência $\sum_{i\in N}x_i=v(N)$ e a racionalidade individual $x_i\ge v(\{i\})$ para todo $i\in N$. O núcleo de $v$ é o conjunto das imputações que satisfazem as restrições coalicionais fortes $\sum_{i\in S}x_i\ge v(S)$ para todo $S\subseteq N$. Equivalentemente, $x$ está no núcleo se nenhuma coalizão $S$ pode melhorar a sua alocação $x(S)$ desviando-se para o seu próprio valor $v(S)$.
 
-## Derivation
+## Dedução
 
-For the pair coalition $\{1,2\}$ the core inequality is $x_1+x_2\ge v_{12}$. Given $x_1$ and individual rationality $x_2\ge v_2$, moving $x_1$ to the other side yields $x_2\ge v_{12}-x_1$, and intersecting with $x_2\ge v_2$ gives the lower bound $\max(v_{12}-x_1,v_2)$. For the symmetric three-player game under equal division $x_i=V/3$, the pair sum is $2V/3$, and setting it at least $p$ yields $V\ge3p/2$; all three pair constraints are identical by symmetry. If this inequality fails, every imputation gives some pair less than $p$, and that pair blocks.
+Para a coalizão de par $\{1,2\}$, a desigualdade do núcleo é $x_1+x_2\ge v_{12}$. Dados $x_1$ e a racionalidade individual $x_2\ge v_2$, passar $x_1$ para o outro lado fornece $x_2\ge v_{12}-x_1$, e a interseção com $x_2\ge v_2$ dá o limite inferior $\max(v_{12}-x_1,v_2)$. Para o jogo simétrico de três jogadores sob divisão igualitária $x_i=V/3$, a soma do par é $2V/3$, e impô-la pelo menos igual a $p$ fornece $V\ge3p/2$; as três restrições de par são idênticas por simetria. Se essa desigualdade falha, toda imputação dá a algum par menos que $p$, e esse par bloqueia.
 
-## Worked example
+## Exemplo resolvido
 
-A three-player game has grand value $V=120$ and singleton values $v_1=10$, $v_2=20$, $v_3=30$. The allocation $x=(30,30,60)$ is an imputation because $30+30+60=120$ and each component is at least its singleton value. Suppose pair $\{1,2\}$ has value 70. Then their allocation is only $30+30=60<70$, so coalition $\{1,2\}$ blocks $x$ and $x$ is not in the core. Raising $x_1+x_2$ to at least 70 would satisfy that pair's core constraint.
+Um jogo de três jogadores tem valor da grande coalizão $V=120$ e valores individuais $v_1=10$, $v_2=20$, $v_3=30$. A alocação $x=(30,30,60)$ é uma imputação porque $30+30+60=120$ e cada componente é pelo menos o seu valor individual. Suponha que o par $\{1,2\}$ tenha valor 70. Então a sua alocação é apenas $30+30=60<70$, de modo que a coalizão $\{1,2\}$ bloqueia $x$ e $x$ não está no núcleo. Elevar $x_1+x_2$ para pelo menos 70 satisfaria a restrição do núcleo para esse par.
 
-## Counterexample
+## Contraexemplo
 
-The core can be empty even though imputations exist. In a symmetric three-player game with pair values $p=40$ and grand value $V=50$, any imputation sums to 50, so the three pair sums add to $2V=100$. If each pair had to receive at least 40, the three pair sums would total at least $120>100$, an impossibility. Thus no allocation satisfies all pair core constraints and the core is empty.
+O núcleo pode ser vazio mesmo que existam imputações. Em um jogo simétrico de três jogadores com valores de par $p=40$ e valor da grande coalizão $V=50$, qualquer imputação soma 50, de modo que as três somas de par totalizam $2V=100$. Se cada par tivesse de receber pelo menos 40, as três somas de par totalizariam pelo menos $120>100$, uma impossibilidade. Assim, nenhuma alocação satisfaz todas as restrições do núcleo para os pares e o núcleo é vazio.
 
-### Common mistake
+### Erro comum
 
-Students sometimes check only efficiency and individual rationality and forget coalition constraints beyond singletons, or use $x_i>v(\{i\})$ when the core definition requires weak inequality. The core allows equality and requires all coalitions, not only the grand coalition and singletons.
+Os estudantes às vezes verificam apenas a eficiência e a racionalidade individual e esquecem as restrições de coalizão além dos conjuntos unitários, ou usam $x_i>v(\{i\})$ quando a definição do núcleo exige desigualdade fraca. O núcleo admite igualdade e exige todas as coalizões, não apenas a grande coalizão e os conjuntos unitários.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Transferable-utility coalitional games. It provides the foundation for Balanced collections and the Bondareva-Shapley theorem, Excess vectors and the nucleolus, Supermodular convex cooperative games and Two-sided matching and Gale-Shapley deferred acceptance.
+Esta aula se baseia em Jogos coalicionais de utilidade transferível. Ela fornece a base para Coleções balanceadas e o teorema de Bondareva-Shapley, Vetores de excesso e o nucleolus, Jogos cooperativos convexos supermodulares e Casamento bilateral e aceitação diferida de Gale-Shapley.

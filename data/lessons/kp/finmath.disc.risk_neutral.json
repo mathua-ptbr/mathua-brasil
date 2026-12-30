@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of risk-neutral measure",
-    "section": "Risk-neutral probability and martingale pricing: definition and assumptions",
+    "label": "Definições de medida neutra ao risco",
+    "section": "Probabilidade neutra ao risco e precificação por martingal: definição e hipóteses",
     "subgoals": [
-      "Define a risk-neutral measure by the discounted-price martingale condition",
-      "Write the risk-neutral pricing formula for a general claim and for a digital up-state claim",
-      "State the equivalence to physical probability, positivity and no-arbitrage assumptions"
+      "Definir uma medida neutra ao risco pela condição de martingal do preço descontado",
+      "Escrever a fórmula de precificação neutra ao risco para um ativo contingente geral e para um ativo contingente digital no estado de alta",
+      "Enunciar a equivalência com a probabilidade física, a positividade e as hipóteses de não arbitragem"
     ]
   },
   {
-    "label": "Martingale pricing derivation",
-    "section": "Risk-neutral probability and martingale pricing: derivation and core formulas",
+    "label": "Dedução da precificação por martingais",
+    "section": "Probabilidade neutra ao risco e precificação por martingal: dedução e fórmulas centrais",
     "subgoals": [
-      "Solve the one-step stock martingale equation for the risk-neutral up probability",
-      "Show that the replicated claim price equals the discounted risk-neutral expectation",
-      "Derive the risk-neutral price of a digital claim from its state-contingent payoff"
+      "Resolver a equação de martingal da ação em um passo para a probabilidade neutra ao risco de alta",
+      "Mostrar que o preço do ativo contingente replicado é igual à esperança neutra ao risco descontada",
+      "Deduzir o preço neutro ao risco de um ativo contingente digital a partir de seu pagamento contingente ao estado"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Risk-neutral probability and martingale pricing: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Probabilidade neutra ao risco e precificação por martingal: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the risk-neutral probability and discounted stock expectation for a two-state model",
-      "Price a call and a digital claim using the risk-neutral measure",
-      "Contrast physical and risk-neutral expected stock prices for the same states"
+      "Calcular a probabilidade neutra ao risco e a esperança descontada da ação para um modelo de dois estados",
+      "Precificar uma opção de compra e um ativo contingente digital usando a medida neutra ao risco",
+      "Contrastar os preços esperados da ação físico e neutro ao risco para os mesmos estados"
     ]
   }
 ]

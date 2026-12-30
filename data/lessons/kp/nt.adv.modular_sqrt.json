@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two roots when one exists",
-    "section": "Two roots when one exists",
+    "label": "Duas raízes quando uma existe",
+    "section": "Duas raízes quando uma existe",
     "subgoals": [
-      "Check a is a quadratic residue",
-      "Find one root by search or Tonelli",
-      "Pair it with p - x"
+      "Verificar se a é um resíduo quadrático",
+      "Encontrar uma raiz por busca ou por Tonelli",
+      "Emparelhá-la com p - x"
     ]
   },
   {
-    "label": "Worked: roots modulo 11 and 13",
-    "section": "Worked: roots modulo 11 and 13",
+    "label": "Resolvido: raízes módulo 11 e 13",
+    "section": "Resolvido: raízes módulo 11 e 13",
     "subgoals": [
-      "Find 4 and 7 for 5 mod 11",
-      "Find 4 and 9 for 3 mod 13",
-      "Take the smaller root"
+      "Encontrar 4 e 7 para 5 módulo 11",
+      "Encontrar 4 e 9 para 3 módulo 13",
+      "Tomar a raiz menor"
     ]
   },
   {
-    "label": "Finding a root in practice",
-    "section": "Finding a root in practice",
+    "label": "Encontrar uma raiz na prática",
+    "section": "Encontrando uma raiz na prática",
     "subgoals": [
-      "Use a^((p+1)/4) when p is 3 mod 4",
-      "Use Tonelli-Shanks when p is 1 mod 4",
-      "Find a nonresidue first"
+      "Usar a^((p+1)/4) quando p é 3 módulo 4",
+      "Usar Tonelli-Shanks quando p é 1 módulo 4",
+      "Encontrar primeiro um não resíduo"
     ]
   }
 ]

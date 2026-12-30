@@ -1,25 +1,25 @@
 # Q-Learning
 
-**Q-learning:** Learn action values $Q(s, a)$ off-policy and model-free via the Bellman backup $Q(s,a) \leftarrow Q(s,a) + \alpha[r + \gamma\max_{a'}Q(s',a') - Q(s,a)]$. Act greedily in $Q$; learn from any sufficiently exploratory behavior.
+**Q-learning:** Aprenda valores de ação $Q(s, a)$ off-policy e sem modelo por meio da atualização de Bellman $Q(s,a) \leftarrow Q(s,a) + \alpha[r + \gamma\max_{a'}Q(s',a') - Q(s,a)]$. Aja de forma gulosa em $Q$; aprenda a partir de qualquer comportamento suficientemente exploratório.
 
-## Worked: one Bellman update
+## Exemplo resolvido: uma atualização de Bellman
 
-Take $Q(s, a) = 0$, learning rate $\alpha = 0.5$, reward $r = 2$, discount $\gamma = 0.9$, best next value $\max Q(s', a') = 4$:
-1. Form the target: $2 + 0.9\cdot 4 = 5.6$, immediate reward plus discounted best future.
-2. Compute the surprise: $5.6 - 0 = 5.6$.
-3. Update halfway: $Q \leftarrow 0 + 0.5\cdot 5.6 = 2.8$.
+Tome $Q(s, a) = 0$, taxa de aprendizado $\alpha = 0,5$, recompensa $r = 2$, fator de desconto $\gamma = 0,9$, melhor valor seguinte $\max Q(s', a') = 4$:
+1. Forme o alvo: $2 + 0,9\cdot 4 = 5,6$, recompensa imediata mais o melhor valor futuro descontado.
+2. Calcule a surpresa: $5,6 - 0 = 5,6$.
+3. Atualize pela metade: $Q \leftarrow 0 + 0,5\cdot 5,6 = 2,8$.
 
-So each update drags $Q$ toward a one-step-lookahead target: reward now plus the best the agent can do next.
+Assim, cada atualização puxa $Q$ em direção a um alvo de um passo à frente: a recompensa agora mais o melhor que o agente pode fazer em seguida.
 
-## Worked: reading the greedy policy
+## Exemplo resolvido: lendo a política gulosa
 
-Take a state with $Q$ values $[1, 5, 3]$ over three actions:
-1. The greedy action is $\arg\max$: action 2 with value 5.
-2. With $\epsilon = 0.1$ exploration, the agent exploits with probability 0.9 and tries a random action with probability 0.1.
-3. As $Q$ converges to $Q^*$, the greedy policy converges to optimal, learning is off-policy (values assume greedy future) while behavior stays exploratory.
+Tome um estado com valores $Q$ $[1, 5, 3]$ sobre três ações:
+1. A ação gulosa é o $\arg\max$: ação 2 com valor 5.
+2. Com exploração $\epsilon = 0,1$, o agente explota com probabilidade 0,9 e tenta uma ação aleatória com probabilidade 0,1.
+3. À medida que $Q$ converge para $Q^*$, a política gulosa converge para a ótima; o aprendizado é off-policy (os valores assumem futuro guloso) enquanto o comportamento permanece exploratório.
 
-So policy and learning decouple: behave epsilon-greedy, evaluate as if fully greedy from the next step on.
+Assim, política e aprendizado se desacoplam: comporte-se de forma épsilon-gulosa, avalie como se fosse totalmente guloso a partir do próximo passo.
 
-## When the max bites back
+## Quando o max se volta contra você
 
-The $\max$ in the target is optimistic: noisy overestimates get selected and propagate, causing overestimation bias. Double Q-learning separates selection from evaluation with two estimators, keep the single estimator only where noise is low.
+O $\max$ no alvo é otimista: superestimativas ruidosas são selecionadas e propagadas, causando viés de superestimação. O Double Q-learning separa a seleção da avaliação com dois estimadores; mantenha o estimador único apenas onde o ruído é baixo.

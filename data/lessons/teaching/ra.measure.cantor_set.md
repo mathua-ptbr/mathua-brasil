@@ -1,19 +1,19 @@
-# The Cantor Set
+# O Conjunto de Cantor
 
-## Constructing the Cantor set
+## Construindo o conjunto de Cantor
 
-Begin with the closed interval from 0 to 1. Remove the open middle third, leaving two closed thirds. Remove the middle third of each remaining interval, and continue indefinitely. The Cantor set is the intersection of all the stages. It is closed because it is an intersection of closed sets, and it is bounded, hence compact.
+Comece com o intervalo fechado de 0 a 1. Remova o terço médio aberto, deixando dois terços fechados. Remova o terço médio de cada intervalo restante e continue indefinidamente. O conjunto de Cantor é a interseção de todas as etapas. Ele é fechado porque é uma interseção de conjuntos fechados, e é limitado, logo é compacto.
 
-At stage n there are 2 to the n closed intervals, each of length 3 to the minus n. The total length of the stage is therefore (2/3)^n, which tends to zero. The limiting set is not empty: endpoints of removed intervals survive, and many more points survive as well.
+Na etapa n há 2 elevado a n intervalos fechados, cada um de comprimento 3 elevado a menos n. O comprimento total da etapa é, portanto, (2/3)^n, que tende a zero. O conjunto limite não é vazio: os extremos dos intervalos removidos sobrevivem, e muitos outros pontos também sobrevivem.
 
-## What is removed
+## O que é removido
 
-The complement is a countable union of open intervals, so its measure is the sum of the removed lengths. After n stages the removed total is 1 minus (2/3)^n, and in the limit the complement has measure 1. The Cantor set therefore has measure zero even though it is uncountable.
+O complemento é uma união enumerável de intervalos abertos, então sua medida é a soma dos comprimentos removidos. Após n etapas o total removido é 1 menos (2/3)^n, e no limite o complemento tem medida 1. O conjunto de Cantor, portanto, tem medida zero, ainda que seja não enumerável.
 
-Membership can be described in base three. A point belongs to the Cantor set exactly when it has a ternary expansion using only the digits 0 and 2. This digit description makes the uncountability transparent: every binary sequence corresponds to a ternary sequence of 0s and 2s, and different sequences give different points.
+A pertinência pode ser descrita na base três. Um ponto pertence ao conjunto de Cantor exatamente quando possui uma expansão ternária usando apenas os dígitos 0 e 2. Essa descrição por dígitos torna a não enumerabilidade transparente: toda sequência binária corresponde a uma sequência ternária de 0s e 2s, e sequências diferentes dão pontos diferentes.
 
-## Properties of the remainder
+## Propriedades do que resta
 
-The Cantor set is uncountable, has empty interior and has measure zero. It is a standard example showing that uncountable does not imply positive measure and that a set can be large in cardinality while small in length. It is also totally disconnected: between any two of its points there is a gap.
+O conjunto de Cantor é não enumerável, tem interior vazio e tem medida zero. É um exemplo padrão que mostra que não enumerável não implica medida positiva e que um conjunto pode ser grande em cardinalidade enquanto pequeno em comprimento. Ele também é totalmente desconexo: entre quaisquer dois de seus pontos há uma lacuna.
 
-The set is self-similar, and its Hausdorff dimension is log 2 divided by log 3, a number between zero and one. That fractional dimension captures the way the set sits between a point and an interval. The Cantor set reappears in real analysis as a source of counterexamples and as a building block for singular functions.
+O conjunto é autossemelhante, e sua dimensão de Hausdorff é log 2 dividido por log 3, um número entre zero e um. Essa dimensão fracionária captura o modo como o conjunto se situa entre um ponto e um intervalo. O conjunto de Cantor reaparece na análise real como fonte de contraexemplos e como bloco de construção para funções singulares.

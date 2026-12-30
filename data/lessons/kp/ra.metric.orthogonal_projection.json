@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closest points",
-    "section": "Closest points",
+    "label": "Pontos mais próximos",
+    "section": "Pontos mais próximos",
     "subgoals": [
-      "Minimise the distance to a subspace",
-      "Set the derivative to zero",
-      "Solve for the coefficient"
+      "Minimizar a distância a um subespaço",
+      "Igualar a derivada a zero",
+      "Resolver para o coeficiente"
     ]
   },
   {
-    "label": "The projection theorem",
-    "section": "The projection theorem",
+    "label": "O teorema da projeção",
+    "section": "O teorema da projeção",
     "subgoals": [
-      "Show the residual is orthogonal",
-      "Show the projection is unique",
-      "Decompose the space"
+      "Mostrar que o resíduo é ortogonal",
+      "Mostrar que a projeção é única",
+      "Decompor o espaço"
     ]
   },
   {
-    "label": "Orthonormal expansions",
-    "section": "Orthonormal expansions",
+    "label": "Expansões ortonormais",
+    "section": "Expansões ortonormais",
     "subgoals": [
-      "Expand in an orthonormal basis",
-      "Compute the coefficients",
-      "Check Parseval's identity"
+      "Expandir em uma base ortonormal",
+      "Calcular os coeficientes",
+      "Verificar a identidade de Parseval"
     ]
   }
 ]

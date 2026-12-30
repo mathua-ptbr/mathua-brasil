@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "FM-index and backward compressed string search: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Índice FM e busca de cadeias comprimidas de trás para frente: definições e notação",
     "subgoals": [
-      "State the definitions and notation for FM-index and backward compressed string search",
-      "Identify the variables, constraints and hypotheses in FM-index and backward compressed string search",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para o FM-index e a busca em cadeia comprimida de trás para frente",
+      "Identificar as variáveis, restrições e hipóteses no FM-index e na busca em cadeia comprimida de trás para frente",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "FM-index and backward compressed string search: core result",
+    "label": "Resultado central",
+    "section": "Índice FM e busca de cadeias comprimidas de trás para frente: resultado central",
     "subgoals": [
-      "Explain the central statement for FM-index and backward compressed string search in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para o FM-index e a busca em cadeia comprimida de trás para frente em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "FM-index and backward compressed string search: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Índice FM e busca de cadeias comprimidas de trás para frente: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for FM-index and backward compressed string search",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para o FM-index e a busca em cadeia comprimida de trás para frente",
+      "Identificar um caso-limite em que uma hipótese falha"
     ]
   }
 ]

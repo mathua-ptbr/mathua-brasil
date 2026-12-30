@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separation and connectedness",
-    "section": "Separation and connectedness",
+    "label": "Separação e conexidade",
+    "section": "Separação e conexidade",
     "subgoals": [
-      "Deny a separation into two pieces",
-      "Keep each piece away from the other",
-      "Identify intervals as the connected sets"
+      "Negar uma separação em duas partes",
+      "Manter cada parte afastada da outra",
+      "Identificar os intervalos como os conjuntos conexos"
     ]
   },
   {
-    "label": "Why intervals are connected",
-    "section": "Why intervals are connected",
+    "label": "Por que os intervalos são conexos",
+    "section": "Por que os intervalos são conexos",
     "subgoals": [
-      "Choose a point in each piece",
-      "Stay inside the interval between them",
-      "Show the change point belongs to neither piece"
+      "Escolher um ponto em cada parte",
+      "Permanecer dentro do intervalo entre eles",
+      "Mostrar que o ponto de mudança não pertence a nenhuma das partes"
     ]
   },
   {
-    "label": "Continuity preserves connectedness",
-    "section": "Continuity preserves connectedness",
+    "label": "A continuidade preserva a conexidade",
+    "section": "A continuidade preserva a conexidade",
     "subgoals": [
-      "Pull a separation of the image back",
-      "Use continuity to keep the pieces apart",
-      "Read the image as an interval"
+      "Puxar uma separação da imagem de volta",
+      "Usar a continuidade para manter as partes afastadas",
+      "Ler a imagem como um intervalo"
     ]
   }
 ]

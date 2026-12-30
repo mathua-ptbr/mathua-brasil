@@ -1,49 +1,49 @@
 [
   {
-    "label": "When the equation gives a function",
-    "section": "When the equation gives a function",
+    "label": "Quando a equação define uma função",
+    "section": "Quando a equação define uma função",
     "subgoals": [
-      "Look at a contour of the equation",
-      "Require a nonzero partial in the dependent variable",
-      "Get a local single-valued branch"
+      "Observar uma curva de nível da equação",
+      "Exigir uma derivada parcial não nula na variável dependente",
+      "Obter um ramo local unívoco"
     ],
     "visual": {
       "type": "calc.surface",
-      "title": "A level set as a graph",
-      "caption": "A contour of F(x, y) = 0 is locally a curve. When the partial in y is nonzero, that curve can be read as y as a function of x, which is what the implicit function theorem promises.",
+      "title": "Um conjunto de nível como gráfico",
+      "caption": "Uma curva de nível de F(x, y) = 0 é localmente uma curva. Quando a derivada parcial em y é não nula, essa curva pode ser lida como y em função de x, que é o que o teorema da função implícita garante.",
       "params": {
         "field": "ripple",
         "x0": 0,
         "y0": 1
       },
       "predict": {
-        "question": "F(x, y) = 0 defines y locally as a function of x when:",
+        "question": "F(x, y) = 0 define y localmente como função de x quando:",
         "options": [
           "F_y ≠ 0",
           "F_x = 0",
-          "F is zero everywhere"
+          "F é zero em todos os pontos"
         ],
         "answer": 0,
-        "explain": "The theorem needs a nonzero partial in the dependent variable. With F_y ≠ 0 the contour can be solved for y near the point."
+        "explain": "O teorema exige uma derivada parcial não nula na variável dependente. Com F_y ≠ 0, a curva de nível pode ser resolvida para y nas proximidades do ponto."
       }
     }
   },
   {
-    "label": "The derivative formula",
-    "section": "The derivative formula",
+    "label": "A fórmula da derivada",
+    "section": "A fórmula da derivada",
     "subgoals": [
-      "Differentiate the equation as an identity",
-      "Solve for the slope",
-      "Take the ratio of the two partials with a minus sign"
+      "Derivar a equação como uma identidade",
+      "Resolver para o coeficiente angular",
+      "Tomar a razão das duas derivadas parciais com um sinal de menos"
     ]
   },
   {
-    "label": "Consequences and uses",
-    "section": "Consequences and uses",
+    "label": "Consequências e aplicações",
+    "section": "Consequências e usos",
     "subgoals": [
-      "Describe level sets as graphs",
-      "Support the tangent plane and the inverse theorem",
-      "Keep the conclusion local"
+      "Descrever conjuntos de nível como gráficos",
+      "Sustentar o plano tangente e o teorema da função inversa",
+      "Manter a conclusão local"
     ]
   }
 ]

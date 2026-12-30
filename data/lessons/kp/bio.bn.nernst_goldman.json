@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nernst equilibrium potential",
-    "section": "Nernst equilibrium potential",
+    "label": "Potencial de equilíbrio de Nernst",
+    "section": "Potencial de equilíbrio de Nernst",
     "subgoals": [
-      "Write the Nernst equation E=RT/(zF) ln(out/in) and compute it in mV at 310 K",
-      "Explain the sign of the potential for a cation versus an anion",
-      "Show that a divalent ion has half the monovalent potential for the same ratio"
+      "Escrever a equação de Nernst E=RT/(zF) ln(fora/dentro) e calculá-la em mV a 310 K",
+      "Explicar o sinal do potencial para um cátion versus um ânion",
+      "Mostrar que um íon divalente tem metade do potencial monovalente para a mesma razão"
     ]
   },
   {
-    "label": "Goldman-Hodgkin-Katz voltage",
-    "section": "Goldman-Hodgkin-Katz voltage",
+    "label": "Voltagem de Goldman-Hodgkin-Katz",
+    "section": "Voltagem de Goldman-Hodgkin-Katz",
     "subgoals": [
-      "Write the two-ion GHK equation and evaluate its log argument",
-      "Reduce GHK to the Nernst equation when one permeability vanishes",
-      "Predict the direction of voltage change when PK increases relative to PNa"
+      "Escrever a equação GHK de dois íons e calcular o argumento do logaritmo",
+      "Reduzir a GHK à equação de Nernst quando uma permeabilidade se anula",
+      "Prever a direção da variação de voltagem quando PK aumenta em relação a PNa"
     ]
   },
   {
-    "label": "Divalent ions and resting membrane potential",
-    "section": "Divalent ions and resting membrane potential",
+    "label": "Íons divalentes e potencial de repouso da membrana",
+    "section": "Íons divalentes e potencial de repouso da membrana",
     "subgoals": [
-      "Compute a divalent Nernst potential by dividing RT/F by z",
-      "Explain why the resting potential lies near E_K when potassium permeability dominates",
-      "Distinguish steady-state GHK voltage from individual ion equilibrium"
+      "Calcular um potencial de Nernst divalente dividindo RT/F por z",
+      "Explicar por que o potencial de repouso fica próximo de E_K quando a permeabilidade ao potássio domina",
+      "Distinguir a voltagem GHK de estado estacionário do equilíbrio individual de cada íon"
     ]
   }
 ]

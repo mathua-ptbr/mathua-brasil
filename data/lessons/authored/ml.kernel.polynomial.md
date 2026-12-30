@@ -1,21 +1,21 @@
-# Polynomial kernels
+# Kernels polinomiais
 
-A polynomial kernel raises an affine combination of the inner product to a power. It corresponds to a finite feature space of monomials up to a fixed degree.
+Um kernel polinomial eleva a potência uma combinação afim do produto interno. Ele corresponde a um espaço de características finito de monômios até um grau fixo.
 
-## The formula
+## A fórmula
 
-The kernel is \((x\cdot y+c)^d\) with degree \(d\) and offset \(c\). The offset adds monomials of lower degree.
+O kernel é \((x\cdot y+c)^d\) com grau \(d\) e deslocamento \(c\). O deslocamento acrescenta monômios de grau inferior.
 
-## The feature count
+## A contagem de características
 
-Homogeneous monomials of degree \(d\) in \(n\) variables number \(\binom{n+d-1}{d}\). The full polynomial space adds the lower degrees.
+Monômios homogêneos de grau \(d\) em \(n\) variáveis totalizam \(\binom{n+d-1}{d}\). O espaço polinomial completo acrescenta os graus inferiores.
 
-## The degree
+## O grau
 
-A higher degree widens the hypothesis class. The cost grows with the number of monomials, so degree is a capacity control.
+Um grau mais alto amplia a classe de hipóteses. O custo cresce com o número de monômios, então o grau é um controle de capacidade.
 
-To check your understanding, evaluate the kernel, count homogeneous monomials and raise the degree.
+Para verificar seu entendimento, calcule o valor do kernel, conte os monômios homogêneos e aumente o grau.
 
-A polynomial kernel makes the inner product compute a monomial expansion implicitly.
+Um kernel polinomial faz o produto interno calcular uma expansão em monômios de forma implícita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

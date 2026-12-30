@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "LCP arrays and Kasai's linear-time algorithm: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Vetores LCP e o algoritmo linear de Kasai: definições e notação",
     "subgoals": [
-      "State the definitions and notation for LCP arrays and Kasai's linear-time algorithm",
-      "Identify the variables, constraints and hypotheses in LCP arrays and Kasai's linear-time algorithm",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para vetores de LCP e o algoritmo linear de Kasai",
+      "Identificar as variáveis, restrições e hipóteses em vetores de LCP e no algoritmo linear de Kasai",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "LCP arrays and Kasai's linear-time algorithm: core result",
+    "label": "Resultado central",
+    "section": "Vetores LCP e o algoritmo linear de Kasai: resultado central",
     "subgoals": [
-      "Explain the central statement for LCP arrays and Kasai's linear-time algorithm in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para vetores de LCP e o algoritmo linear de Kasai em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "LCP arrays and Kasai's linear-time algorithm: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Vetores LCP e o algoritmo linear de Kasai: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for LCP arrays and Kasai's linear-time algorithm",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para vetores de LCP e o algoritmo linear de Kasai",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

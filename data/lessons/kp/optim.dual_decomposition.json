@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block objective",
-    "section": "Split the objective",
+    "label": "Objetivo do bloco",
+    "section": "Separar o objetivo",
     "subgoals": [
-      "Fix the shared price",
-      "Minimise the block Lagrangian",
-      "Report the block value"
+      "Fixar o preço compartilhado",
+      "Minimizar a lagrangiana do bloco",
+      "Reportar o valor do bloco"
     ]
   },
   {
-    "label": "Price sum",
-    "section": "The dual price",
+    "label": "Soma dos preços",
+    "section": "O preço dual",
     "subgoals": [
-      "Multiply each shared constraint by its price",
-      "Sum the terms",
-      "Report the total"
+      "Multiplicar cada restrição compartilhada pelo seu preço",
+      "Somar os termos",
+      "Reportar o total"
     ]
   },
   {
-    "label": "Subproblem count",
-    "section": "Coordinating subproblems",
+    "label": "Contagem de subproblemas",
+    "section": "Coordenar os subproblemas",
     "subgoals": [
-      "Count the blocks",
-      "Check that each block has its own variables",
-      "Report the number of subproblems"
+      "Contar os blocos",
+      "Verificar que cada bloco tem suas próprias variáveis",
+      "Reportar o número de subproblemas"
     ]
   }
 ]

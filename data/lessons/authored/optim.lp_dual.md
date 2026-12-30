@@ -1,17 +1,17 @@
-# The dual linear program
+# O problema dual de programação linear
 
-Every linear program has a dual, built from the same data with the roles of objective and right-hand side exchanged. The dual has one variable per primal constraint and one constraint per primal variable. Weak duality says every dual-feasible value bounds every primal-feasible value, which is the source of certificates of optimality.
+Todo problema de programação linear tem um dual, construído a partir dos mesmos dados com os papéis do objetivo e do lado direito trocados. O dual tem uma variável para cada restrição do primal e uma restrição para cada variável do primal. A dualidade fraca diz que todo valor viável do dual limita todo valor viável do primal, o que é a fonte dos certificados de otimalidade.
 
-## Writing the dual
+## Escrevendo o dual
 
-For a primal with a minimizing objective, equality constraints and non-negative variables, the dual maximizes the product of the right-hand side with the dual variables subject to the transpose of the constraint matrix times those variables being at most the objective costs. The direction of each dual constraint follows from the sign restriction of the corresponding primal variable.
+Para um primal com objetivo de minimização, restrições de igualdade e variáveis não negativas, o dual maximiza o produto do lado direito pelas variáveis duais, sujeito a que a transposta da matriz de restrições multiplicada por essas variáveis seja no máximo os custos do objetivo. A direção de cada restrição dual decorre da restrição de sinal da variável primal correspondente.
 
-## Reading a dual variable
+## Lendo uma variável dual
 
-A dual variable is associated with one primal constraint and measures the sensitivity of the optimal value to that constraint's right-hand side. Its sign and size are meaningful only at optimality or within a range. Reading it correctly requires knowing the primal form and the sign conventions.
+Uma variável dual está associada a uma restrição do primal e mede a sensibilidade do valor ótimo ao lado direito dessa restrição. Seu sinal e seu tamanho só têm significado na otimalidade ou dentro de um intervalo. Lê-la corretamente exige conhecer a forma do primal e as convenções de sinal.
 
-## Comparing dimensions
+## Comparando dimensões
 
-The primal has as many constraints as the dual has variables, and as many variables as the dual has constraints. The constraint matrix of the dual is the transpose of the primal matrix. Checking those counts after a conversion catches the most common transcription error.
+O primal tem tantas restrições quantas variáveis tem o dual, e tantas variáveis quantas restrições tem o dual. A matriz de restrições do dual é a transposta da matriz do primal. Conferir essas contagens após uma conversão detecta o erro de transcrição mais comum.
 
-The dual is not a second problem to solve from scratch. It is a certificate, a sensitivity report and a bound, all encoded in the same matrix.
+O dual não é um segundo problema a ser resolvido do zero. É um certificado, um relatório de sensibilidade e um limitante, todos codificados na mesma matriz.

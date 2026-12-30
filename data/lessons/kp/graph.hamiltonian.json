@@ -1,29 +1,29 @@
 [
   {
-    "label": "Visiting Every Vertex Once",
-    "section": "Visiting Every Vertex Once",
+    "label": "Visitando cada vértice uma vez",
+    "section": "Visitando Cada Vértice Uma Vez",
     "subgoals": [
-      "Explain visiting every vertex once",
-      "Apply visiting every vertex once to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar como visitar cada vértice uma vez",
+      "Aplicar a visita a cada vértice uma vez em um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Dirac's Sufficient Condition",
-    "section": "Dirac's Sufficient Condition",
+    "label": "Condição suficiente de Dirac",
+    "section": "A Condição Suficiente de Dirac",
     "subgoals": [
-      "Explain dirac's sufficient condition",
-      "Apply dirac's sufficient condition to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a condição suficiente de Dirac",
+      "Aplicar a condição suficiente de Dirac em um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Counting Cycles",
-    "section": "Counting Cycles",
+    "label": "Contagem de ciclos",
+    "section": "Contando Ciclos",
     "subgoals": [
-      "Explain counting cycles",
-      "Apply counting cycles to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a contagem de ciclos",
+      "Aplicar a contagem de ciclos em um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   }
 ]

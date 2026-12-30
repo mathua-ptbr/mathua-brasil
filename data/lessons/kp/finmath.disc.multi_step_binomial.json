@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of tree parameters and backward induction",
-    "section": "Multi-step binomial trees and backward induction: definition and assumptions",
+    "label": "Definições dos parâmetros da árvore e indução retroativa",
+    "section": "Árvores binomiais de múltiplos passos e indução retroativa: definição e hipóteses",
     "subgoals": [
-      "Define step length, up and down factors and recombining binomial tree nodes",
-      "Write the CRR up factor formula from volatility and step size",
-      "State the no-arbitrage condition 0 < q < 1 and the complete-market assumptions"
+      "Definir o comprimento do passo, os fatores de alta e de baixa e os nós de uma árvore binomial recombinante",
+      "Escrever a fórmula do fator de alta de CRR a partir da volatilidade e do tamanho do passo",
+      "Enunciar a condição de não arbitragem 0 < q < 1 e as hipóteses de mercado completo"
     ]
   },
   {
-    "label": "Risk-neutral recursion and binomial sum",
-    "section": "Multi-step binomial trees and backward induction: derivation and core formulas",
+    "label": "Recursão neutra ao risco e soma binomial",
+    "section": "Árvores binomiais de múltiplos passos e indução retroativa: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the backward-induction recursion for a node from its two children",
-      "Derive the binomial sum over terminal nodes with j up moves and binomial weights",
-      "Explain why recombining nodes collapse paths with the same number of up moves"
+      "Deduzir a recursão de indução retroativa para um nó a partir de seus dois filhos",
+      "Deduzir a soma binomial sobre os nós terminais com j movimentos de alta e pesos binomiais",
+      "Explicar por que os nós recombinantes colapsam caminhos com o mesmo número de movimentos de alta"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Multi-step binomial trees and backward induction: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Árvores binomiais de múltiplos passos e indução retroativa: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Price a two-step European call by backward induction and verify with the binomial sum",
-      "Check the one-step boundary and the zero-payoff deep out-of-the-money case",
-      "Show that violating d < 1+r < u produces a risk-neutral probability outside zero to one"
+      "Precificar uma opção de compra europeia de dois passos por indução retroativa e verificar com a soma binomial",
+      "Verificar a fronteira de um passo e o caso de payoff nulo bem fora do dinheiro",
+      "Mostrar que violar d < 1+r < u produz uma probabilidade neutra ao risco fora do intervalo de zero a um"
     ]
   }
 ]

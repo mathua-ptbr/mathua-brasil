@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stream function and velocity components",
-    "section": "Stream function and velocity components",
+    "label": "Função corrente e componentes da velocidade",
+    "section": "Função de corrente e componentes da velocidade",
     "subgoals": [
-      "Differentiate a stream function to recover u and v",
-      "Evaluate velocity components at a point from psi",
-      "Verify that level curves of psi are streamlines"
+      "Derivar uma função corrente para recuperar u e v",
+      "Calcular as componentes da velocidade em um ponto a partir de psi",
+      "Verificar que as curvas de nível de psi são linhas de corrente"
     ]
   },
   {
-    "label": "Flow rate between streamlines",
-    "section": "Flow rate between streamlines",
+    "label": "Vazão entre linhas de corrente",
+    "section": "Vazão entre linhas de corrente",
     "subgoals": [
-      "Compute volume flow rate per unit depth from stream-function differences",
-      "Evaluate psi at two streamlines and take the flux magnitude",
-      "Interpret the sign of a stream-function difference"
+      "Calcular a vazão volumétrica por unidade de profundidade a partir das diferenças da função corrente",
+      "Calcular psi em duas linhas de corrente e tomar o módulo do fluxo",
+      "Interpretar o sinal de uma diferença da função corrente"
     ]
   },
   {
-    "label": "Stream function in polar coordinates",
-    "section": "Stream function in polar coordinates",
+    "label": "Função corrente em coordenadas polares",
+    "section": "Função de corrente em coordenadas polares",
     "subgoals": [
-      "Convert a polar stream function to radial and tangential velocities",
-      "Evaluate radial velocity for a uniform stream plus point source",
-      "Explain why a source stream function contains a multivalued angle term"
+      "Converter uma função corrente polar em velocidades radial e tangencial",
+      "Calcular a velocidade radial para um escoamento uniforme somado a uma fonte pontual",
+      "Explicar por que a função corrente de uma fonte contém um termo angular multivalente"
     ]
   }
 ]

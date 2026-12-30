@@ -1,35 +1,35 @@
-# Arbitrage pricing theory and linear factor models
+# Teoria de precificação por arbitragem e modelos lineares de fatores
 
-Arbitrage pricing theory prices assets through linear factor exposures rather than through a single market portfolio. If many assets are driven by a small number of common factors, then well-diversified portfolios with the same factor sensitivities must earn the same expected return, otherwise a zero-cost arbitrage portfolio can be constructed.
+A teoria de precificação por arbitragem precifica ativos por meio de exposições lineares a fatores, em vez de um único portfólio de mercado. Se muitos ativos são movidos por um pequeno número de fatores comuns, então carteiras bem diversificadas com as mesmas sensibilidades aos fatores devem obter o mesmo retorno esperado; caso contrário, é possível construir uma carteira de arbitragem de custo zero.
 
-## Arbitrage pricing theory and factor models: definition and assumptions
+## Teoria de precificação por arbitragem e modelos de fatores: definição e hipóteses
 
-A $K$-factor linear return model writes asset returns as
+Um modelo linear de retorno com $K$ fatores escreve os retornos dos ativos como
 $$R_i=a_i+\sum_{k=1}^{K}\beta_{ik}F_k+\varepsilon_i,$$
-where $F_k$ are common factor realizations, $\beta_{ik}$ are factor loadings and $\varepsilon_i$ is an idiosyncratic shock with $E[\varepsilon_i]=0$ and negligible exposure in a well-diversified portfolio. Arbitrage pricing theory implies that expected returns of well-diversified portfolios satisfy
+em que $F_k$ são as realizações dos fatores comuns, $\beta_{ik}$ são as cargas fatoriais e $\varepsilon_i$ é um choque idiossincrático com $E[\varepsilon_i]=0$ e exposição desprezível em uma carteira bem diversificada. A teoria de precificação por arbitragem implica que os retornos esperados de carteiras bem diversificadas satisfazem
 $$E[R_i]=r_f+\sum_{k=1}^{K}\beta_{ik}\lambda_k,$$
-where $\lambda_k$ is the risk premium per unit of factor $k$. For a portfolio with weights $w_i$, factor betas are linear, $\beta_{p,k}=\sum_i w_i\beta_{ik}$, and the expected return is the same weighted combination. A factor-neutral portfolio has $\sum_i w_i\beta_{ik}=0$ for every factor. The derivation assumes no arbitrage, a linear factor structure, a small number of factors relative to the number of assets and well-diversified portfolios; it does not require the single market factor of CAPM and it does not pin down the idiosyncratic intercept $a_i$ of an individual security.
+em que $\lambda_k$ é o prêmio de risco por unidade do fator $k$. Para uma carteira com pesos $w_i$, os betas dos fatores são lineares, $\beta_{p,k}=\sum_i w_i\beta_{ik}$, e o retorno esperado é a mesma combinação ponderada. Uma carteira neutra em fatores tem $\sum_i w_i\beta_{ik}=0$ para todo fator. A dedução pressupõe ausência de arbitragem, uma estrutura linear de fatores, um número pequeno de fatores em relação ao número de ativos e carteiras bem diversificadas; não exige o único fator de mercado do CAPM e não determina o intercepto idiossincrático $a_i$ de um título individual.
 
-## Arbitrage pricing theory and factor models: derivation and core formulas
+## Teoria de precificação por arbitragem e modelos de fatores: dedução e fórmulas centrais
 
-Construct $K$ factor-mimicking portfolios that each have exposure one to one factor and zero to the others. Any well-diversified portfolio can be written as a combination of the risk-free asset and these $K$ factor portfolios using its beta vector. Suppose two such combinations had different expected returns but identical factor exposures. Short the expensive portfolio and buy the cheap one: the position has zero net cost, zero factor exposure, and idiosyncratic risk diversified to nearly zero across many assets, leaving a positive expected payoff with vanishing risk, which is an arbitrage. No-arbitrage therefore forces expected return to be linear in the beta vector, giving the APT pricing equation. For a two-asset factor-neutral position, solving $w_A\beta_A+(1-w_A)\beta_B=0$ gives $w_A=-\beta_B/(\beta_A-\beta_B)$.
+Construa $K$ carteiras que mimetizam fatores, cada uma com exposição um a um fator e zero aos demais. Qualquer carteira bem diversificada pode ser escrita como uma combinação do ativo livre de risco e dessas $K$ carteiras de fatores usando seu vetor de betas. Suponha que duas dessas combinações tivessem retornos esperados diferentes, mas exposições idênticas aos fatores. Venda a descoberto a carteira cara e compre a barata: a posição tem custo líquido zero, exposição fatorial zero e risco idiossincrático diversificado para quase zero entre muitos ativos, deixando um pagamento esperado positivo com risco que tende a zero, o que é uma arbitragem. A ausência de arbitragem, portanto, força o retorno esperado a ser linear no vetor de betas, o que dá a equação de precificação da APT. Para uma posição neutra em fatores com dois ativos, resolver $w_A\beta_A+(1-w_A)\beta_B=0$ dá $w_A=-\beta_B/(\beta_A-\beta_B)$.
 
-## Arbitrage pricing theory and factor models: worked example and boundary cases
+## Teoria de precificação por arbitragem e modelos de fatores: exemplo resolvido e casos-limite
 
-Suppose the risk-free rate is 2 percent and two factor risk premiums are 4 percent and 3 percent. An asset with exposures $\beta_1=1.2$ and $\beta_2=0.5$ has APT expected return
-$$E[R]=2+1.2(4)+0.5(3)=8.30\text{ percent}.$$
-For a factor-neutral portfolio using two assets with betas 1.5 and 0.5,
-$$w_A(1.5)+(1-w_A)(0.5)=0,$$
-so $w_A=-0.5/1.0=-0.50$. The investor shorts 50 percent of the portfolio in asset A and holds 150 percent in asset B, giving zero net factor exposure. As boundary checks, an asset with zero beta on all factors earns the risk-free rate, and a single-factor APT with the market as the only factor reduces to the CAPM expected return equation.
+Suponha que a taxa livre de risco seja 2 por cento e que dois prêmios de risco de fatores sejam 4 por cento e 3 por cento. Um ativo com exposições $\beta_1=1,2$ e $\beta_2=0,5$ tem retorno esperado pela APT
+$$E[R]=2+1,2(4)+0,5(3)=8,30\text{ por cento}.$$
+Para uma carteira neutra em fatores usando dois ativos com betas 1,5 e 0,5,
+$$w_A(1,5)+(1-w_A)(0,5)=0,$$
+logo $w_A=-0,5/1,0=-0,50$. O investidor vende a descoberto 50 por cento da carteira no ativo A e mantém 150 por cento no ativo B, obtendo exposição fatorial líquida zero. Como verificações de fronteira, um ativo com beta zero em todos os fatores rende a taxa livre de risco, e uma APT de fator único com o mercado como único fator se reduz à equação de retorno esperado do CAPM.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that APT determines an expected return for every individual asset is false. APT constrains well-diversified portfolios whose idiosyncratic risk has been diversified away; an individual asset can have a nonzero idiosyncratic expected component $a_i$ not tied to its factor betas. For example, a stock with beta zero to all factors can have an expected return above the risk-free rate if its idiosyncratic news has positive mean, without creating an arbitrage because a single name still carries undiversifiable idiosyncratic risk. The example respects a linear factor model and shows why APT is weaker than a complete asset-pricing formula for arbitrary securities.
+A afirmação de que a APT determina um retorno esperado para cada ativo individual é falsa. A APT restringe carteiras bem diversificadas cujo risco idiossincrático foi diversificado; um ativo individual pode ter uma componente esperada idiossincrática $a_i$ não nula, não vinculada aos seus betas de fatores. Por exemplo, uma ação com beta zero em todos os fatores pode ter retorno esperado acima da taxa livre de risco se suas notícias idiossincráticas tiverem média positiva, sem criar arbitragem, porque um único ativo ainda carrega risco idiossincrático não diversificável. O exemplo respeita um modelo linear de fatores e mostra por que a APT é mais fraca do que uma fórmula completa de precificação de ativos para títulos arbitrários.
 
-### Common mistake
+### Erro comum
 
-A common misconception is that a factor model must have exactly one factor or that APT betas are the same as CAPM market beta. Multifactor models include terms such as size, value, momentum or credit factors, and the APT equation requires one risk premium per factor. Another mistake is to assume a factor-neutral portfolio has zero expected return; neutrality removes factor exposure but the risk-free and any mispricing components remain, and the weights must sum to one for a fully invested portfolio.
+Um equívoco comum é que um modelo de fatores deve ter exatamente um fator ou que os betas da APT são iguais ao beta de mercado do CAPM. Modelos multifatoriais incluem termos como fatores de tamanho, valor, momento ou crédito, e a equação da APT exige um prêmio de risco por fator. Outro erro é supor que uma carteira neutra em fatores tem retorno esperado zero; a neutralidade remove a exposição aos fatores, mas a taxa livre de risco e quaisquer componentes de precificação incorreta permanecem, e os pesos devem somar um para uma carteira totalmente investida.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the capital asset pricing model, covariance and linear algebra rank. It underlies empirical multifactor models, factor-mimicking portfolios, performance attribution and factor-neutral hedging, and it connects to the portfolio variance decomposition in risk-parity analysis.
+Esta aula se apoia no modelo de precificação de ativos de capital, na covariância e no posto em álgebra linear. Ela fundamenta modelos multifatoriais empíricos, carteiras que mimetizam fatores, atribuição de desempenho e hedge neutro em fatores, e se conecta à decomposição da variância da carteira na análise de paridade de risco.

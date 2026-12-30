@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covariant Dirac equation and positive probability current",
-    "section": "Covariant Dirac equation and positive probability current",
+    "label": "Equação de Dirac covariante e corrente de probabilidade positiva",
+    "section": "Equação de Dirac covariante e corrente de probabilidade positiva",
     "subgoals": [
-      "Verify Klein-Gordon factorization (Box + m^2) psi = 0 from the first-order Dirac operator",
-      "Check four-current conservation partial_mu (psi_bar gamma^mu psi) = 0 and positivity of j^0 = psi^dagger psi",
-      "Explain why psi_bar psi is Lorentz-invariant whereas psi^dagger psi transforms as a four-vector density"
+      "Verificar a fatoração de Klein-Gordon (Box + m^2) psi = 0 a partir do operador de Dirac de primeira ordem",
+      "Verificar a conservação da quadricorrente partial_mu (psi_bar gamma^mu psi) = 0 e a positividade de j^0 = psi^dagger psi",
+      "Explicar por que psi_bar psi é invariante de Lorentz, enquanto psi^dagger psi se transforma como uma densidade de quadrivetor"
     ]
   },
   {
-    "label": "Plane-wave eigenspaces and positive/negative energy projectors",
-    "section": "Plane-wave eigenspaces and positive/negative energy projectors",
+    "label": "Autoespaços de onda plana e projetores de energia positiva/negativa",
+    "section": "Autoespaços de onda plana e projetores de energia positiva/negativa",
     "subgoals": [
-      "Compute Dirac Hamiltonian eigenvalues +/- sqrt(|p|^2 + m^2) and prove equal multiplicity two from Tr(H_D) = 0",
-      "Verify the on-shell Dirac equations (p_slash - m)u(p) = 0 and (p_slash + m)v(p) = 0",
-      "Evaluate positive- and negative-energy projection operators Lambda_+/- = (m +/- p_slash)/(2m)"
+      "Calcular os autovalores do hamiltoniano de Dirac +/- sqrt(|p|^2 + m^2) e provar multiplicidade igual a dois a partir de Tr(H_D) = 0",
+      "Verificar as equações de Dirac on-shell (p_slash - m)u(p) = 0 e (p_slash + m)v(p) = 0",
+      "Calcular os operadores de projeção de energia positiva e negativa Lambda_+/- = (m +/- p_slash)/(2m)"
     ]
   },
   {
-    "label": "Spin completeness sums and chirality decomposition",
-    "section": "Spin completeness sums and chirality decomposition",
+    "label": "Somas de completeza de spin e decomposição em quiralidade",
+    "section": "Somas de completeza de spin e decomposição em quiralidade",
     "subgoals": [
-      "Compute spin-summed traces Tr((p_slash + m)(q_slash + m)) = 4(p dot q + m^2) for relativistic scattering",
-      "Decompose a four-component Dirac spinor into left- and right-handed Weyl components via P_{L,R} = (1 +/- gamma_5)/2",
-      "Verify that a nonzero Dirac mass couples psi_L and psi_R while massless Weyl equations decouple"
+      "Calcular os traços com soma sobre spin Tr((p_slash + m)(q_slash + m)) = 4(p dot q + m^2) para espalhamento relativístico",
+      "Decompor um espinor de Dirac de quatro componentes em componentes de Weyl canhotas e destras via P_{L,R} = (1 +/- gamma_5)/2",
+      "Verificar que uma massa de Dirac não nula acopla psi_L e psi_R, enquanto as equações de Weyl sem massa se desacoplam"
     ]
   }
 ]

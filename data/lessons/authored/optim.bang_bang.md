@@ -1,19 +1,19 @@
-# Bang-bang control
+# Controle bang-bang
 
-When the Hamiltonian is linear in the control, the pointwise minimum sits at a bound unless the coefficient vanishes. The optimal control then switches between extremes, which is bang-bang behaviour.
+Quando o hamiltoniano é linear no controle, o mínimo pontual fica em um extremo, a menos que o coeficiente se anule. O controle ótimo então alterna entre os extremos, o que é o comportamento bang-bang.
 
-## The switching function
+## A função de comutação
 
-The coefficient of the control in the Hamiltonian is the switching function. Its sign selects the lower or the upper bound, and its zeros are the candidate switching times.
+O coeficiente do controle no hamiltoniano é a função de comutação. Seu sinal seleciona o limite inferior ou o superior, e seus zeros são os candidatos a instantes de comutação.
 
-## Singular arcs
+## Arcos singulares
 
-If the switching function vanishes over an interval, the control is not determined by the first-order condition. A singular arc requires higher derivatives of the switching function to be analysed, and it may be optimal or not.
+Se a função de comutação se anula em um intervalo, o controle não é determinado pela condição de primeira ordem. Um arco singular exige a análise de derivadas de ordem superior da função de comutação, e pode ser ótimo ou não.
 
-## Why it matters
+## Por que isso importa
 
-Bang-bang controls are the rule in time-optimal problems and in actuator-limited systems. They also produce chattering when implemented on a real actuator, so the theoretical solution is often smoothed before use.
+Controles bang-bang são a regra em problemas de tempo ótimo e em sistemas com atuadores limitados. Eles também produzem chattering quando implementados em um atuador real, de modo que a solução teórica costuma ser suavizada antes do uso.
 
-To check your understanding, read the control coefficient, detect a vanishing interval and solve time-optimal problems.
+Para verificar sua compreensão, leia o coeficiente do controle, detecte um intervalo de anulação e resolva problemas de tempo ótimo.
 
-Bang-bang control is what a linear Hamiltonian implies, and the singular arc is the case where the first-order condition goes silent.
+O controle bang-bang é o que um hamiltoniano linear implica, e o arco singular é o caso em que a condição de primeira ordem se cala.

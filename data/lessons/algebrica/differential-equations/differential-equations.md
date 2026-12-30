@@ -1,161 +1,161 @@
-> Content sourced from [Algebrica](https://algebrica.org/differential-equations/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/differential-equations/), CC BY-NC 4.0
 
-## What Are Differential Equations?
+## O que são equações diferenciais?
 
-An ordinary differential equation is a relation involving a function \( f(x) \), defined on an interval \( I \subset \mathbb{R} \), together with a finite number of its [derivatives](<../derivatives>). The equation is required to hold for all \( x \) in the interval \( I \). The general form of an ordinary differential equation of order \( n \) is:
+Uma equação diferencial ordinária é uma relação que envolve uma função \( f(x) \), definida em um intervalo \( I \subset \mathbb{R} \), juntamente com um número finito de suas [derivadas](<../derivatives>). A equação deve ser satisfeita para todo \( x \) no intervalo \( I \). A forma geral de uma equação diferencial ordinária de ordem \( n \) é:
 
 \[F\left(x, f(x), f'(x), f''(x), \dots, f^{(n)}(x)\right) = 0 \]
 
-where \( F \) is a given function that depends on the independent variable \( x \), the unknown function \(y = f(x) \), and its derivatives up to order \( n \). An example of a differential equation is:
+onde \( F \) é uma função dada que depende da variável independente \( x \), da função incógnita \(y = f(x) \) e de suas derivadas até a ordem \( n \). Um exemplo de equação diferencial é:
 
-\[f'(x) + x f(x) = 0 \quad \text{or} \quad y' + x y = 0 \]
+\[f'(x) + x f(x) = 0 \quad \text{ou} \quad y' + x y = 0 \]
 
-## Order of a differential equation
+## Ordem de uma equação diferencial
 
-The order of a differential equation is defined as the order of the highest derivative that appears in the equation. For example, the following differential equation is of third order because the third derivative of \( y \) is the highest-order derivative appearing in the equation:
+A ordem de uma equação diferencial é definida como a ordem da derivada mais alta que aparece na equação. Por exemplo, a seguinte equação diferencial é de terceira ordem, pois a terceira derivada de \( y \) é a derivada de ordem mais alta que aparece na equação:
 
 \[y'’ - 3y' + 2y = 0 \]
 
-Differential equations are often considered challenging. For this reason, we will introduce the concepts gradually, with the goal of building a solid understanding of the methods used to solve them.
+As equações diferenciais costumam ser consideradas desafiadoras. Por esse motivo, vamos introduzir os conceitos gradualmente, com o objetivo de construir uma compreensão sólida dos métodos usados para resolvê-las.
 
-## Solutions of a differential equation
+## Soluções de uma equação diferencial
 
-In general, a differential equation may admit infinitely many solutions. A general solution is a family of functions depending on \( n \) arbitrary constants, where \( n \) corresponds to the order of the equation. This family includes every possible solution of the differential equation.
+Em geral, uma equação diferencial pode admitir infinitas soluções. Uma solução geral é uma família de funções que depende de \( n \) constantes arbitrárias, onde \( n \) corresponde à ordem da equação. Essa família inclui todas as soluções possíveis da equação diferencial.
 
-  * Any function that satisfies the differential equation is called a solution, or integral of the equation.
+  * Qualquer função que satisfaça a equação diferencial é chamada de solução, ou integral da equação.
 
-  * A particular solution of a differential equation is a specific function obtained by assigning concrete values to the arbitrary constants in the general solution.
+  * Uma solução particular de uma equação diferencial é uma função específica obtida ao atribuir valores concretos às constantes arbitrárias da solução geral.
 
-  * Initial conditions are constraints that allow us to select a particular solution from the general family.
+  * As condições iniciais são restrições que nos permitem selecionar uma solução particular dentro da família geral.
 
 
-## Forms and Types of Differential Equations
+## Formas e tipos de equações diferenciais
 
-A differential equation is said to be in normal form when it can be written as:
+Diz-se que uma equação diferencial está na forma normal quando pode ser escrita como:
 
 \[y^{(n)} = F(x, y, \dots, y^{(n-1)}) \]
 
-That is, the equation is explicitly solved with respect to the highest-order derivative.
+Ou seja, a equação está explicitamente resolvida em relação à derivada de ordem mais alta.
 
 
-A differential equation is said to be autonomous if the independent variable does not appear explicitly in its expression. The equation\(y' = y^2 - 1\) is autonomous, since the right-hand side depends only on \( y \), not on the independent variable \( x \).
+Diz-se que uma equação diferencial é autônoma se a variável independente não aparece explicitamente em sua expressão. A equação \(y' = y^2 - 1\) é autônoma, pois o lado direito depende apenas de \( y \), e não da variável independente \( x \).
 
 
-Given a differential equation along with a set of initial conditions, the problem of finding a solution that satisfies both the equation and the specified conditions is called a Cauchy problem. A Cauchy problem for a first-order differential equation is typically written as:
+Dada uma equação diferencial juntamente com um conjunto de condições iniciais, o problema de encontrar uma solução que satisfaça tanto a equação quanto as condições especificadas é chamado de problema de Cauchy. Um problema de Cauchy para uma equação diferencial de primeira ordem é tipicamente escrito como:
 
 \[\begin{cases} y'(x) = f(x, y(x)) \\\\[0.5em] y(x_0) = y_0 \end{cases} \]
 
-where \( y'(x) = f(x, y(x)) \) is the differential equation, and \( y(x_0) = y_0 \) is the initial condition, specifying the value of the solution at \( x = x_0 \).
+onde \( y'(x) = f(x, y(x)) \) é a equação diferencial, e \( y(x_0) = y_0 \) é a condição inicial, que especifica o valor da solução em \( x = x_0 \).
 
-## How to solve simple differential equations
+## Como resolver equações diferenciais simples
 
-Let’s begin by solving very simple differential equations, specifically first-order equations of the form \( y' = f(x) \). In this case, the solution is obtained by [integrating](<../indefinite-integrals/>) both sides of the equation, yielding:
+Vamos começar resolvendo equações diferenciais bem simples, especificamente equações de primeira ordem da forma \( y' = f(x) \). Nesse caso, a solução é obtida [integrando](<../indefinite-integrals/>) ambos os lados da equação, o que resulta em:
 
 \[\int y' \, dx = \int f(x) \, dx \]
 
-For this type of equation, the general solution is given by:
+Para esse tipo de equação, a solução geral é dada por:
 
 \[y(x) = \int f(x) \,dx + c \]
 
-where \( c \in \mathbb{R} \) is an arbitrary constant.
+onde \( c \in \mathbb{R} \) é uma constante arbitrária.
 
-## Example 1
+## Exemplo 1
 
-Let’s solve the differential equation:
+Vamos resolver a equação diferencial:
 
 \[y' - 3x = 0 \]
 
 
-Let’s rewrite it in standard form and integrate both sides:
+Vamos reescrevê-la na forma padrão e integrar ambos os lados:
 
 \[y' = 3x \]
 
 \[\int y' \,dx = \int 3x \, dx \rightarrow y(x) = \frac{3}{2}x^2 + c \]
 
 
-The solutions are represented by the integral curves given by the equation:
+As soluções são representadas pelas curvas integrais dadas pela equação:
 
 \[y(x) = \frac{3}{2}x^2 + c\]
 
 ![](/diagrams/algebrica/differential-equations-1-1.png)
 
 
-##### Each curve represents a particular solution of the general form. The value of \( C \) determines the vertical position (a vertical translation) of the curve. All the curves share the same upward-opening [parabolic](<../parabola>) shape, but they are vertically shifted depending on the value of \( C \). Together, this family of curves represents the complete set of solutions to the differential equation.
+##### Cada curva representa uma solução particular da forma geral. O valor de \( C \) determina a posição vertical (uma translação vertical) da curva. Todas as curvas compartilham a mesma forma [parabólica](<../parabola>) com concavidade para cima, mas são deslocadas verticalmente dependendo do valor de \( C \). Juntas, essa família de curvas representa o conjunto completo de soluções da equação diferencial.
 
-The solution is:
+A solução é:
 
 \[y(x) = \frac{3}{2}x^2 + c\]
 
-## Separable Differential Equations
+## Equações diferenciais separáveis
 
-A first-order differential equation is said to be separable if it can be rewritten in the form:
+Diz-se que uma equação diferencial de primeira ordem é separável se pode ser reescrita na forma:
 
 \[y' = a(x) b(y) \]
 
-To find the general integral of this type of equation, we begin by dividing both sides of the equation by \( b(y) \). We obtain:
+Para encontrar a integral geral desse tipo de equação, começamos dividindo ambos os lados da equação por \( b(y) \). Obtemos:
 
 \[\frac{y'}{b(y)} = a(x) \]
 
-We then integrate both sides with respect to \( x \), obtaining:
+Em seguida, integramos ambos os lados em relação a \( x \), obtendo:
 
 \[\int \frac{y(x)'}{b(y(x))}\, dx = \int a(x) \, dx + c \]
 
-By substituting \( y = y(x) \), we obtain:
+Substituindo \( y = y(x) \), obtemos:
 
 \[\int \frac{dy}{b(y)}\, dx = \int a(x) \, dx + c \]
 
-## Example 2
+## Exemplo 2
 
-Let’s solve the differential equation:
+Vamos resolver a equação diferencial:
 
 \[y' = xy\]
 
 
-We have a separable differential equation. We rewrite all the terms involving \( y \) on one side and those involving \( x \) on the other:
+Temos uma equação diferencial separável. Reescrevemos todos os termos que envolvem \( y \) de um lado e os que envolvem \( x \) do outro:
 
 \[\frac{1}{y} \, dy = x \, dx \]
 
 
-We integrate both sides and obtain:
+Integramos ambos os lados e obtemos:
 
 \[\int \frac{1}{y} \, dy = \int x \, dx \]
 
 \[\ln |y| = \frac{x^2}{2} + c \]
 
-##### For a complete overview of integration rules and common integrals, see the [dedicated entry](<../indefinite-integral>) on the topic.
+##### Para uma visão completa das regras de integração e das integrais mais comuns, consulte a [entrada dedicada](<../indefinite-integral>) ao tema.
 
 
-To isolate \( y \), we eliminate the logarithm by exponentiating both sides:
+Para isolar \( y \), eliminamos o logaritmo exponenciando ambos os lados:
 
 \[|y| = e^{\frac{x^2}{2} + c} = e^c \cdot e^{\frac{x^2}{2}} = c e^{\frac{x^2}{2}} \]
 
-where \( c \) is a constant representing \( e^c \).
+onde \( c \) é uma constante que representa \( e^c \).
 
-Since \( c \) is an arbitrary constant in \( \mathbb{R} \), which may be either positive or negative, we can write the general solution of the equation as:
+Como \( c \) é uma constante arbitrária em \( \mathbb{R} \), que pode ser positiva ou negativa, podemos escrever a solução geral da equação como:
 
 \[y(x) = c e^{\frac{x^2}{2}}, \quad c \in \mathbb{R} \]
 
 
-The solutions are represented by the following integral curves:
+As soluções são representadas pelas seguintes curvas integrais:
 
 ![](/diagrams/algebrica/differential-equations-2.png)
 
-Therefore, the general solution is:
+Portanto, a solução geral é:
 
 \[y(x) = c e^{\frac{x^2}{2}}, \quad c \in \mathbb{R} \]
 
-## Glossary
+## Glossário
 
-  * Ordinary differential equation: a relation involving a function defined on an interval and a finite number of its derivatives, which holds true at all points in the interval.
+  * Equação diferencial ordinária: uma relação que envolve uma função definida em um intervalo e um número finito de suas derivadas, válida em todos os pontos do intervalo.
 
-  * Order of a differential equation: the order of the highest derivative present in the equation.
+  * Ordem de uma equação diferencial: a ordem da derivada mais alta presente na equação.
 
-  * General solution: a family of functions that satisfies the differential equation and contains arbitrary constants equal in number to the order of the equation.
+  * Solução geral: uma família de funções que satisfaz a equação diferencial e contém constantes arbitrárias em número igual à ordem da equação.
 
-  * Particular solution: a specific function obtained from the general solution by assigning concrete values to the arbitrary constants.
+  * Solução particular: uma função específica obtida a partir da solução geral ao atribuir valores concretos às constantes arbitrárias.
 
-  * Initial conditions: conditions specifying the value of the solution and possibly its derivatives at a particular point, used to determine a unique particular solution.
+  * Condições iniciais: condições que especificam o valor da solução e, possivelmente, de suas derivadas em um ponto particular, usadas para determinar uma solução particular única.
 
-  * Cauchy problem: the task of finding a solution to a differential equation that satisfies given initial conditions, typically expressed as: \[y(x_0) = y_0,\quad y'(x_0) = y_1, \ldots \]
+  * Problema de Cauchy: a tarefa de encontrar uma solução de uma equação diferencial que satisfaça condições iniciais dadas, tipicamente expressas como: \[y(x_0) = y_0,\quad y'(x_0) = y_1, \ldots \]
 
-  * Integral curves: the graphs of the solutions of a differential equation, representing how the function evolves along the plane.
+  * Curvas integrais: os gráficos das soluções de uma equação diferencial, que representam como a função evolui no plano.

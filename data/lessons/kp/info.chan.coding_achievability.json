@@ -1,29 +1,29 @@
 [
   {
-    "label": "Achievability and random coding",
-    "section": "Achievability and random coding",
+    "label": "Atingibilidade e codificação aleatória",
+    "section": "Atingibilidade e codificação aleatória",
     "subgoals": [
-      "State the definition and hypotheses for Achievability and random coding",
-      "Work through the derivation or bound in Achievability and random coding",
-      "Apply Achievability and random coding to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Atingibilidade e codificação aleatória",
+      "Desenvolver a dedução ou o limitante em Atingibilidade e codificação aleatória",
+      "Aplicar Atingibilidade e codificação aleatória a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Rate, block length and message count",
-    "section": "Rate, block length and message count",
+    "label": "Taxa, comprimento de bloco e número de mensagens",
+    "section": "Taxa, comprimento de bloco e número de mensagens",
     "subgoals": [
-      "State the definition and hypotheses for Rate, block length and message count",
-      "Work through the derivation or bound in Rate, block length and message count",
-      "Apply Rate, block length and message count to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Taxa, comprimento de bloco e número de mensagens",
+      "Desenvolver a dedução ou o limitante em Taxa, comprimento de bloco e número de mensagens",
+      "Aplicar Taxa, comprimento de bloco e número de mensagens a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Joint typical decoding and the union bound",
-    "section": "Joint typical decoding and the union bound",
+    "label": "Decodificação típica conjunta e a cota de união",
+    "section": "Decodificação conjuntamente típica e a cota de união",
     "subgoals": [
-      "State the definition and hypotheses for Joint typical decoding and the union bound",
-      "Work through the derivation or bound in Joint typical decoding and the union bound",
-      "Apply Joint typical decoding and the union bound to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Decodificação típica conjunta e a cota de união",
+      "Desenvolver a dedução ou o limitante em Decodificação típica conjunta e a cota de união",
+      "Aplicar Decodificação típica conjunta e a cota de união a um exemplo finito concreto"
     ]
   }
 ]

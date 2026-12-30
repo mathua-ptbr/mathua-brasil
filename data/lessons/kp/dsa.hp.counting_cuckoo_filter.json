@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Counting Bloom and cuckoo membership filters: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Filtros de pertinência Counting Bloom e cuckoo: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Counting Bloom and cuckoo membership filters",
-      "Identify the variables, constraints and hypotheses in Counting Bloom and cuckoo membership filters",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para filtros de pertinência Counting Bloom e cuckoo",
+      "Identificar as variáveis, restrições e hipóteses nos filtros de pertinência Counting Bloom e cuckoo",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Counting Bloom and cuckoo membership filters: core result",
+    "label": "Resultado central",
+    "section": "Filtros de pertinência Counting Bloom e cuckoo: resultado central",
     "subgoals": [
-      "Explain the central statement for Counting Bloom and cuckoo membership filters in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para filtros de pertinência Counting Bloom e cuckoo em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Counting Bloom and cuckoo membership filters: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Filtros de pertinência Counting Bloom e cuckoo: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Counting Bloom and cuckoo membership filters",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para filtros de pertinência Counting Bloom e cuckoo",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

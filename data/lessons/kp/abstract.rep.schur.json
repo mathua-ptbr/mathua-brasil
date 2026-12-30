@@ -1,29 +1,29 @@
 [
   {
-    "label": "Endomorphisms",
-    "section": "Endomorphisms",
+    "label": "Endomorfismos",
+    "section": "Endomorfismos",
     "subgoals": [
-      "State the relation behind schur's lemma",
-      "Identify the data in endomorphisms",
-      "Carry out the endomorphisms step"
+      "Enunciar a relação por trás do lema de Schur",
+      "Identificar os dados nos endomorfismos",
+      "Executar a etapa dos endomorfismos"
     ]
   },
   {
-    "label": "Division algebras",
-    "section": "Division algebras",
+    "label": "Álgebras de divisão",
+    "section": "Álgebras de divisão",
     "subgoals": [
-      "State the relation behind schur's lemma",
-      "Identify the data in division algebras",
-      "Carry out the division algebras step"
+      "Enunciar a relação por trás do lema de Schur",
+      "Identificar os dados nas álgebras de divisão",
+      "Executar a etapa das álgebras de divisão"
     ]
   },
   {
-    "label": "Intertwiners",
-    "section": "Intertwiners",
+    "label": "Entrelaçadores",
+    "section": "Entrelaçamentos",
     "subgoals": [
-      "State the relation behind schur's lemma",
-      "Identify the data in intertwiners",
-      "Carry out the intertwiners step"
+      "Enunciar a relação por trás do lema de Schur",
+      "Identificar os dados nos entrelaçadores",
+      "Executar a etapa dos entrelaçadores"
     ]
   }
 ]

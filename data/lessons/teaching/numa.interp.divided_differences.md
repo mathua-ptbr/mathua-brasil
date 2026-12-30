@@ -1,15 +1,15 @@
-# Newton's Divided Differences
+# Diferenças divididas de Newton
 
-**Divided differences:** the successive slopes that build the Newton form of the interpolant, which can be extended to a new node without rebuilding the earlier terms.
+**Diferenças divididas:** as inclinações sucessivas que constroem a forma de Newton do interpolador, que pode ser estendida a um novo nó sem reconstruir os termos anteriores.
 
-## Successive slopes
+## Inclinações sucessivas
 
-The first divided difference of two points is their slope. Higher divided differences divide the difference of two lower ones by the distance between the outer nodes. They generalise the idea of a derivative to data that are spread out, and the leading divided difference is the leading coefficient of the interpolant.
+A primeira diferença dividida de dois pontos é a inclinação entre eles. Diferenças divididas de ordem superior dividem a diferença de duas de ordem inferior pela distância entre os nós externos. Elas generalizam a ideia de derivada para dados que estão espalhados, e a diferença dividida principal é o coeficiente principal do interpolador.
 
-## Worked: a first difference
+## Exemplo resolvido: uma primeira diferença
 
-For the points one, two and four, eleven, the first divided difference is eleven minus two divided by four minus one, which is three. That slope is the coefficient of the first power in the Newton form of the interpolant. Further points add further terms without changing the ones already computed.
+Para os pontos um, dois e quatro, onze, a primeira diferença dividida é onze menos dois dividido por quatro menos um, que é três. Essa inclinação é o coeficiente da primeira potência na forma de Newton do interpolador. Pontos adicionais acrescentam novos termos sem alterar os que já foram calculados.
 
-## The Newton form
+## A forma de Newton
 
-The interpolant is the first value plus the first difference times the first distance plus the second difference times two distances, and so on. Because each term only involves the new node, a new point appends one term and leaves the rest untouched. This is the practical advantage of divided differences over the Lagrange construction.
+O interpolador é o primeiro valor mais a primeira diferença vezes a primeira distância mais a segunda diferença vezes duas distâncias, e assim por diante. Como cada termo envolve apenas o novo nó, um novo ponto acrescenta um termo e deixa o restante intacto. Essa é a vantagem prática das diferenças divididas em relação à construção de Lagrange.

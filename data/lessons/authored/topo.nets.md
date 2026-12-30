@@ -1,17 +1,17 @@
-# Nets and convergence
+# Redes e convergência
 
-A net is a generalised sequence indexed by a directed set. It converges when it is eventually inside every neighbourhood of a point.
+Uma rede é uma sequência generalizada indexada por um conjunto dirigido. Ela converge quando está eventualmente dentro de toda vizinhança de um ponto.
 
-## Directed sets
+## Conjuntos dirigidos
 
-A directed set is a partially ordered set in which every two elements have an upper bound. The finite subsets of a finite set ordered by inclusion form a directed set. A net assigns a value to every element of the directed set.
+Um conjunto dirigido é um conjunto parcialmente ordenado no qual quaisquer dois elementos têm um limitante superior. Os subconjuntos finitos de um conjunto finito ordenados por inclusão formam um conjunto dirigido. Uma rede associa um valor a cada elemento do conjunto dirigido.
 
-## Convergence
+## Convergência
 
-A net converges to a point when every neighbourhood of the point contains all values beyond some index. An eventually constant net converges to its eventual value. A net that alternates between two values has two cluster points.
+Uma rede converge para um ponto quando toda vizinhança do ponto contém todos os valores além de algum índice. Uma rede eventualmente constante converge para o seu valor eventual. Uma rede que alterna entre dois valores tem dois pontos de acumulação.
 
-## Cluster points
+## Pontos de acumulação
 
-A cluster point is a point that every neighbourhood meets arbitrarily far out in the net. Even and odd subsequences can converge to different cluster points. The set of cluster points describes the possible limits of subnets.
+Um ponto de acumulação é um ponto que toda vizinhança encontra arbitrariamente longe na rede. Subsequências pares e ímpares podem convergir para pontos de acumulação diferentes. O conjunto dos pontos de acumulação descreve os possíveis limites das sub-redes.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.

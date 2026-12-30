@@ -1,33 +1,33 @@
-# Smooth partitions of unity
+# Partições da unidade suaves
 
-Smooth partitions of unity convert local constructions into global ones. They exist on smooth manifolds and are normalized bump functions summing to one.
+As partições da unidade suaves convertem construções locais em construções globais. Elas existem em variedades diferenciáveis e são funções de suporte compacto (bump functions) normalizadas que somam um.
 
-## Definition
+## Definição
 
-Let $\{U_\alpha\}$ be an open cover of a smooth manifold $M$. A smooth partition of unity subordinate to the cover is a family of smooth functions $\rho_i:M\to[0,1]$ such that the supports $\operatorname{supp}\rho_i=\{x:\rho_i(x)\ne0\}$ form a locally finite family, each support lies in some $U_\alpha$, and $\sum_i\rho_i(x)=1$ for every $x\in M$. On a compact manifold or compact subset the sum may be taken finite. Smooth bump functions on Euclidean space vanish outside a compact ball and equal 1 on a smaller ball.
+Seja $\{U_\alpha\}$ uma cobertura aberta de uma variedade diferenciável $M$. Uma partição da unidade suave subordinada à cobertura é uma família de funções suaves $\rho_i:M\to[0,1]$ tal que os suportes $\operatorname{supp}\rho_i=\{x:\rho_i(x)\ne0\}$ formam uma família localmente finita, cada suporte está contido em algum $U_\alpha$, e $\sum_i\rho_i(x)=1$ para todo $x\in M$. Em uma variedade compacta ou em um subconjunto compacto, a soma pode ser tomada finita. As funções de suporte compacto suaves no espaço euclidiano se anulam fora de uma bola compacta e valem 1 em uma bola menor.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Every open cover of a smooth manifold admits a smooth subordinate partition of unity. If locally defined positive semidefinite $(0,2)$-tensors $g_\alpha$ are given on the cover, then
+**Teorema.** Toda cobertura aberta de uma variedade diferenciável admite uma partição da unidade suave subordinada. Se tensores $(0,2)$ semidefinidos positivos $g_\alpha$ definidos localmente são dados sobre a cobertura, então
 $$g=\sum_i\rho_i\,g_{\alpha(i)}$$
-defines a smooth positive semidefinite global tensor, and it is positive definite if at least one summand is positive definite at each point. Local sums are finite because of local finiteness.
+define um tensor global suave semidefinido positivo, e é definido positivo se ao menos uma parcela for definida positiva em cada ponto. As somas locais são finitas por causa da finitude local.
 
-**Proof sketch.** Take a locally finite refinement by coordinate balls whose closures lie in the original open sets. Put a smooth bump function around each ball that is positive on a smaller ball still covering $M$. The global sum $S=\sum_i\psi_i$ is locally finite, smooth and strictly positive. Set $\rho_i=\psi_i/S$; smoothness of $S>0$ preserves smoothness of each $\rho_i$, and the weights sum to one. Local finiteness makes every point see only finitely many nonzero terms.
+**Esboço da demonstração.** Tome um refinamento localmente finito por bolas coordenadas cujos fechos estão contidos nos abertos originais. Coloque uma função de suporte compacto suave em torno de cada bola que seja positiva em uma bola menor que ainda cobre $M$. A soma global $S=\sum_i\psi_i$ é localmente finita, suave e estritamente positiva. Defina $\rho_i=\psi_i/S$; a suavidade de $S>0$ preserva a suavidade de cada $\rho_i$, e os pesos somam um. A finitude local faz com que cada ponto veja apenas um número finito de termos não nulos.
 
-## Worked example
+## Exemplo resolvido
 
-Cover $S^1$ by two overlapping arcs $U_1$ and $U_2$. Choose smooth bumps $\psi_1$ supported in $U_1$ and $\psi_2$ supported in $U_2$ with $\psi_1+\psi_2>0$ everywhere. At a point where $\psi_1=2/3$ and $\psi_2=1/3$ define
+Cubra $S^1$ com dois arcos sobrepostos $U_1$ e $U_2$. Escolha funções de suporte compacto suaves $\psi_1$ com suporte em $U_1$ e $\psi_2$ com suporte em $U_2$ tais que $\psi_1+\psi_2>0$ em todos os pontos. Em um ponto onde $\psi_1=2/3$ e $\psi_2=1/3$, defina
 $$\rho_1=\frac{2/3}{2/3+1/3}=\frac23,\qquad \rho_2=\frac{1/3}{2/3+1/3}=\frac13.$$
-Then $\rho_1+\rho_2=1$. Along a tangent vector $\rho_1'+\rho_2'=0$, so in a three-function partition the third derivative is the negative sum of the other two derivative terms.
+Então $\rho_1+\rho_2=1$. Ao longo de um vetor tangente, $\rho_1'+\rho_2'=0$, de modo que, em uma partição com três funções, a derivada da terceira é a soma negativa das derivadas das outras duas.
 
-## Counterexample
+## Contraexemplo
 
-On $\mathbb R$ define $\rho(x)=0$ for $x\le0$ and $\rho(x)=1$ for $x>0$. This is not continuous at 0, so it cannot be part of a smooth partition. An infinite family that is not locally finite can also fail because infinitely many nonzero bumps near one point make the sum undefined.
+Em $\mathbb R$, defina $\rho(x)=0$ para $x\le0$ e $\rho(x)=1$ para $x>0$. Esta função não é contínua em 0, portanto não pode fazer parte de uma partição suave. Uma família infinita que não é localmente finita também pode falhar, pois infinitas funções de suporte compacto não nulas próximas de um ponto tornam a soma indefinida.
 
-## Common misconceptions
+## Erros comuns
 
-A partition of unity on a noncompact manifold is locally finite but not necessarily finite. Also, the bump functions must be normalized by their positive sum; unnormalized bumps do not sum to one.
+Uma partição da unidade em uma variedade não compacta é localmente finita, mas não necessariamente finita. Além disso, as funções de suporte compacto devem ser normalizadas pela sua soma positiva; funções de suporte compacto não normalizadas não somam um.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on smooth atlases, tubular neighborhoods and compactness. It is used to construct Riemannian metrics, connections and Haar measures on Lie groups.
+Baseia-se em atlas suaves, vizinhanças tubulares e compacidade. É usada para construir métricas riemannianas, conexões e medidas de Haar em grupos de Lie.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "One-sided limits exist",
-    "section": "One-sided limits exist",
+    "label": "Os limites laterais existem",
+    "section": "Os limites laterais existem",
     "subgoals": [
-      "Take a monotone function increasing",
-      "Use the supremum on the left",
-      "Use the infimum on the right"
+      "Tomar uma função monótona crescente",
+      "Usar o supremo à esquerda",
+      "Usar o ínfimo à direita"
     ]
   },
   {
-    "label": "Countably many jumps",
-    "section": "Countably many jumps",
+    "label": "Quantidade enumerável de saltos",
+    "section": "Enumeráveis saltos",
     "subgoals": [
-      "Associate a rational to each jump",
-      "Keep the assignment injective",
-      "Conclude countably many jumps"
+      "Associar um número racional a cada salto",
+      "Manter a associação injetora",
+      "Concluir que os saltos são enumeráveis"
     ]
   },
   {
-    "label": "Integrability and the left limit",
-    "section": "Integrability and the left limit",
+    "label": "Integrabilidade e o limite à esquerda",
+    "section": "Integrabilidade e o limite à esquerda",
     "subgoals": [
-      "List the jumps as a null set",
-      "Read the left limit as a supremum",
-      "Describe the image interval"
+      "Listar os saltos como um conjunto de medida nula",
+      "Ler o limite à esquerda como um supremo",
+      "Descrever o intervalo imagem"
     ]
   }
 ]

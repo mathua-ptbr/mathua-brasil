@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Normal Vector",
-    "section": "The Normal Vector",
+    "label": "O Vetor Normal",
+    "section": "O Vetor Normal",
     "subgoals": [
-      "Explain the normal vector",
-      "Apply the normal vector in a worked problem"
+      "Explicar o vetor normal",
+      "Aplicar o vetor normal em um problema resolvido"
     ]
   },
   {
-    "label": "The Tangent Plane",
-    "section": "The Tangent Plane",
+    "label": "O Plano Tangente",
+    "section": "O Plano Tangente",
     "subgoals": [
-      "Explain the tangent plane",
-      "Apply the tangent plane in a worked problem"
+      "Explicar o plano tangente",
+      "Aplicar o plano tangente em um problema resolvido"
     ]
   },
   {
-    "label": "Parameterized Surfaces",
-    "section": "Parameterized Surfaces",
+    "label": "Superfícies Parametrizadas",
+    "section": "Superfícies Parametrizadas",
     "subgoals": [
-      "Explain parameterized surfaces",
-      "Apply parameterized surfaces in a worked problem"
+      "Explicar superfícies parametrizadas",
+      "Aplicar superfícies parametrizadas em um problema resolvido"
     ]
   }
 ]

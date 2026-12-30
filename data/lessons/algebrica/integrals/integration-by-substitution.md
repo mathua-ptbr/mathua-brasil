@@ -1,53 +1,53 @@
-# Integration by Substitution
+# Integração por Substituição
 
 
-## How substitution simplifies integration
+## Como a substituição simplifica a integração
 
-Integration by substitution is a technique used to simplify an integral by introducing a suitable substitution. When the integral is not straightforward to compute, this method proves highly useful as it allows rewriting the integral of a function \(f(x)\) in terms of a new variable \(u\), simplifying the computation:
+A integração por substituição é uma técnica usada para simplificar uma integral introduzindo uma substituição adequada. Quando a integral não é direta de calcular, este método se mostra muito útil, pois permite reescrever a integral de uma função \(f(x)\) em termos de uma nova variável \(u\), simplificando o cálculo:
 
 \[\int f(g(x))\\,g'(x)\\,dx = \int f(u)\\,du\]
 
-The process involves the following steps:
+O processo envolve os seguintes passos:
 
-+ Introduce a change of variable by defining \( u = g(x) \), where \( g(x) \) is an appropriately chosen function.
-+ Compute the differential transformation, given by \( du = g'(x)dx. \)
-+ Rewrite the integral in terms of \( u \), replacing \( x \) and \( dx \) accordingly, to obtain an equivalent expression that is often more straightforward to solve.
-+ Once the integral is evaluated, revert to the original variable \( x \) to express the final result in its initial form.
++ Introduza uma mudança de variável definindo \( u = g(x) \), em que \( g(x) \) é uma função escolhida adequadamente.
++ Calcule a transformação diferencial, dada por \( du = g'(x)dx. \)
++ Reescreva a integral em termos de \( u \), substituindo \( x \) e \( dx \) adequadamente, para obter uma expressão equivalente que costuma ser mais simples de resolver.
++ Depois de calcular a integral, volte à variável original \( x \) para expressar o resultado final em sua forma inicial.
 
-> The key insight is that substitution reverses the chain rule: recognizing this connection makes it easier to identify when and how to apply the technique.
+> A ideia central é que a substituição reverte a regra da cadeia: reconhecer essa conexão facilita identificar quando e como aplicar a técnica.
 
 
-The method of substitution is a direct consequence of the chain rule for derivatives. If \( F(x) = H(g(x)) \), then by the chain rule:
+O método de substituição é uma consequência direta da regra da cadeia para derivadas. Se \( F(x) = H(g(x)) \), então, pela regra da cadeia:
 
 \[
 F'(x) = H'(g(x))\\, g'(x)
 \]
 
-Therefore, whenever an integrand has the form \(H'(g(x))\\, g'(x)\) it is the derivative of the composite function \( H(g(x)) \). Integration by substitution simply reverses this process by introducing \( u = g(x) \), reducing the integral to:
+Portanto, sempre que o integrando tem a forma \(H'(g(x))\\, g'(x)\), ele é a derivada da função composta \( H(g(x)) \). A integração por substituição simplesmente reverte esse processo introduzindo \( u = g(x) \), reduzindo a integral a:
 
 \[
 \int H'(u)\\, du = H(u) + c
 \]
 
-## Recognizing when to use substitution
+## Reconhecendo quando usar a substituição
 
-Before proceeding to concrete examples, it is useful to understand when a substitution is likely to be effective. The technique is most natural when the integrand contains a composite function. In many cases, the integral has the general form:
+Antes de passar a exemplos concretos, é útil entender quando uma substituição provavelmente será eficaz. A técnica é mais natural quando o integrando contém uma função composta. Em muitos casos, a integral tem a forma geral:
 
 \[
 f(g(x))\\,g'(x)
 \]
 
-or differs from it only by a constant factor. When this pattern appears, choosing \( u = g(x) \) simplifies the expression by reducing the composite structure to a single variable. A common signal is the presence of expressions such as \( (ax+b)^n \), \( \sqrt{ax+b} \), \( \ln(ax+b) \), or \( e^{ax+b} \). In these cases, the inner linear function \( ax+b \) is often a natural candidate for substitution. Similarly, in rational expressions of the form:
+ou difere dela apenas por um fator constante. Quando esse padrão aparece, escolher \( u = g(x) \) simplifica a expressão, reduzindo a estrutura composta a uma única variável. Um sinal comum é a presença de expressões como \( (ax+b)^n \), \( \sqrt{ax+b} \), \( \ln(ax+b) \) ou \( e^{ax+b} \). Nesses casos, a função linear interna \( ax+b \) costuma ser uma candidata natural à substituição. De modo semelhante, em expressões racionais da forma:
 
 \[
 \frac{g'(x)}{g(x)}
 \]
 
-the derivative of the denominator suggests the substitution \( u = g(x) \).
+a derivada do denominador sugere a substituição \( u = g(x) \).
 
-> In practice, the key idea is to look for an inner expression whose derivative also appears, exactly or up to a multiplicative constant, elsewhere in the integrand. When such a relationship is present, substitution typically transforms the integral into a simpler form.
+> Na prática, a ideia central é procurar uma expressão interna cuja derivada também apareça, exatamente ou a menos de uma constante multiplicativa, em outra parte do integrando. Quando essa relação está presente, a substituição normalmente transforma a integral em uma forma mais simples.
 
-## Substitution patterns
+## Padrões de substituição
 
 |                                        |                  |
 | -------------------------------------- | ---------------- |
@@ -56,131 +56,131 @@ the derivative of the denominator suggests the substitution \( u = g(x) \).
 | \[ \int e^{ax+b}\]                   | \[ u = ax+b \] |
 | \[\int \ln(ax+b)\\, dx \]            | \[ u = ax+b \] |
 | \[ \int \dfrac{g'(x)}{g(x)}\\, dx \] | \[ u = g(x) \] |
-## Example 1
+## Exemplo 1
 
-Consider the following integral:
+Considere a seguinte integral:
 
 \[\int (2x+1)^3 \\,dx\]
 
 
-Let \( u = 2x + 1 \), which simplifies the exponentiation. Differentiating both sides with respect to \( x \) we have:
+Seja \( u = 2x + 1 \), o que simplifica a potenciação. Derivando ambos os lados em relação a \( x \), temos:
 
 \[du = 2\\,dx\]
 
-Solving for \( dx \) we obtain:
+Resolvendo para \( dx \), obtemos:
 
 \[dx = \frac{du}{2}\]
 
 
-Expressing the integral entirely in terms of \( u \):
+Expressando a integral inteiramente em termos de \( u \):
 
 \[\int u^3 \cdot \frac{du}{2} = \frac{1}{2} \int u^3 \\,du\]
 
-We now proceed to solve the integral in \( u \), which has been reduced to a power integral of the form \( u^a \). We obtain:
+Agora calculamos a integral em \( u \), que foi reduzida a uma integral de potência da forma \( u^a \). Obtemos:
 
 \[\frac{1}{2} \cdot \frac{u^4}{4} + c = \frac{1}{8} u^4 + c\]
 
-Substituting back \( u = 2x+1 \), we get:
+Substituindo de volta \( u = 2x+1 \), obtemos:
 
 \[\frac{1}{8} (2x+1)^4 + c\]
 
-## Example 2
+## Exemplo 2
 
-Evaluate the following integral:
+Calcule a seguinte integral:
 
 \[\int \frac{1}{3x-5} \\,dx\]
 
 
-Let \( u = 3x - 5 \), which simplifies the denominator. Differentiating both sides with respect to \( x \), we have:
+Seja \( u = 3x - 5 \), o que simplifica o denominador. Derivando ambos os lados em relação a \( x \), temos:
 
 \[du = 3\\,dx\]
 
-Solving for \( dx \), we obtain:
+Resolvendo para \( dx \), obtemos:
 
 \[dx = \frac{du}{3}\]
 
 
-Expressing the integral entirely in terms of \( u \):
+Expressando a integral inteiramente em termos de \( u \):
 
 \[\int \frac{1}{u} \cdot \frac{du}{3} = \frac{1}{3} \int \frac{du}{u}\]
 
-We now proceed to solve the integral in \( u \), which has been reduced to a logarithmic integral of the form \( 1/u \). We obtain:
+Agora calculamos a integral em \( u \), que foi reduzida a uma integral logarítmica da forma \( 1/u \). Obtemos:
 
 \[\frac{1}{3} \ln |u| + c\]
 
-Substituting back \( u = 3x - 5 \), we get:
+Substituindo de volta \( u = 3x - 5 \), obtemos:
 
 \[\frac{1}{3} \ln |3x - 5| + c\]
 
-> Integration by substitution is an effective technique, but selecting the right substitution requires practice and the ability to recognize the structure of the integrand.
+> A integração por substituição é uma técnica eficaz, mas escolher a substituição correta exige prática e a capacidade de reconhecer a estrutura do integrando.
 
-## Example 3
+## Exemplo 3
 
-Evaluate the following integral:
+Calcule a seguinte integral:
 
 \[\int x \sin(x^2)\\,dx\]
 
 
-The substitution is less immediate here, since the integrand does not match the standard pattern as directly as in the previous examples. Let \( u = x^2 \), which simplifies the argument of the sine function. Differentiating both sides with respect to \( x \), we get:
+A substituição é menos imediata aqui, pois o integrando não corresponde ao padrão usual tão diretamente quanto nos exemplos anteriores. Seja \( u = x^2 \), o que simplifica o argumento da função seno. Derivando ambos os lados em relação a \( x \), obtemos:
 
 \[du = 2x\\,dx\]
 
-Solving for \( dx \) we obtain:
+Resolvendo para \( dx \), obtemos:
 
 \[dx = \frac{du}{2x}\]
 
 
-Rewriting everything in terms of \( u \), and since \( du = 2x\\,dx \), we have:
+Reescrevendo tudo em termos de \( u \), e como \( du = 2x\\,dx \), temos:
 
 \[\int x \sin(u) \cdot \frac{du}{2x} = \frac{1}{2} \int \sin(u)\\,du\]
 
 
-We now proceed to solve the integral in \( u \):
+Agora calculamos a integral em \( u \):
 
 \[\int \sin u\\,du = -\cos u\]
 
-Thus:
+Assim:
 
 \[\frac{1}{2} (-\cos u) + c = -\frac{1}{2} \cos u + c\]
 
-Substituting back \( u = x^2 \), we obtain:
+Substituindo de volta \( u = x^2 \), obtemos:
 
 \[-\frac{1}{2} \cos(x^2) + c\]
 
-## Example 4
+## Exemplo 4
 
-Evaluate the following integral:
+Calcule a seguinte integral:
 
 \[\int \cos x \sqrt{\sin x}\\,dx\]
 
 
-Let \( u = \sin x \), which simplifies the square root term. Differentiating both sides with respect to \( x \), we get:
+Seja \( u = \sin x \), o que simplifica o termo com a raiz quadrada. Derivando ambos os lados em relação a \( x \), obtemos:
 
 \[du = \cos x\\,dx\]
 
-Since \( du = \cos x\\,dx \), we can substitute directly into the integral.
+Como \( du = \cos x\\,dx \), podemos substituir diretamente na integral.
 
 
-Substituting \( u = \sin x \) and \( du = \cos x\\,dx \) into the integral, we obtain:
+Substituindo \( u = \sin x \) e \( du = \cos x\\,dx \) na integral, obtemos:
 
 \[\int \sqrt{u}\\,du = \int u^{1/2}\\,du\]
 
 
-We now compute the integral:
+Agora calculamos a integral:
 
 \[\int u^{1/2}\\,du = \frac{u^{3/2}}{\frac{3}{2}} = \frac{2}{3}u^{3/2} + c\]
 
-Substituting back \( u = \sin x \), we obtain:
+Substituindo de volta \( u = \sin x \), obtemos:
 
 \[\frac{2}{3} (\sin x)^{3/2} + c\]
 
-## Trigonometric substitutions
+## Substituições trigonométricas
 
-Trigonometric substitution applies when an integral involves polynomial, rational, or algebraic expressions that can be simplified using the fundamental trigonometric identity:
+A substituição trigonométrica se aplica quando uma integral envolve expressões polinomiais, racionais ou algébricas que podem ser simplificadas usando a identidade trigonométrica fundamental:
 
 \[\sin^2 x + \cos^2 x = 1\]
 
-which can be expressed in the following forms:
+que pode ser expressa nas seguintes formas:
 
 \[
 \begin{align*}
@@ -190,123 +190,123 @@ which can be expressed in the following forms:
 \end{align*}
 \]
 
-To simplify an integral, choose an appropriate substitution based on the expression present in the integrand:
+Para simplificar uma integral, escolha uma substituição adequada com base na expressão presente no integrando:
 
-- If the integrand contains \( 1 - x^2 \), use \( x = \sin u \).
-- If the integrand contains \( 1 + x^2 \), use \( x = \tan u \).
-- If the integrand contains \( x^2 - 1 \), use \( x = \sec u \).
+- Se o integrando contém \( 1 - x^2 \), use \( x = \sin u \).
+- Se o integrando contém \( 1 + x^2 \), use \( x = \tan u \).
+- Se o integrando contém \( x^2 - 1 \), use \( x = \sec u \).
 
-> A complete discussion of trigonometric substitution, including the geometric rationale and fully worked examples, is presented in the dedicated section Trigonometric Substitution for Integrals.
+> Uma discussão completa da substituição trigonométrica, incluindo a justificativa geométrica e exemplos totalmente resolvidos, é apresentada na seção dedicada Substituição Trigonométrica para Integrais.
 
-## Example 5
+## Exemplo 5
 
-Evaluate the following integral:
+Calcule a seguinte integral:
 
 \[\int \frac{1}{\sqrt{9-x^2}}\\,dx\]
 
 
-For expressions of the form \( a^2 - x^2 \), a natural substitution is:
+Para expressões da forma \( a^2 - x^2 \), uma substituição natural é:
 
 \[x = 3\sin u\]
 
-Differentiating both sides:
+Derivando ambos os lados:
 
 \[dx = 3\cos u\\,du\]
 
 
-Substituting \( x = 3\sin u \) in the denominator:
+Substituindo \( x = 3\sin u \) no denominador:
 
 \[\sqrt{9-x^2} = \sqrt{9-9\sin^2 u} = \sqrt{9(1-\sin^2 u)}\]
 
-Since \( \sin^2 u + \cos^2 u = 1 \), we obtain:
+Como \( \sin^2 u + \cos^2 u = 1 \), obtemos:
 
 \[\sqrt{9(1-\sin^2 u)} = \sqrt{9\cos^2 u} = 3\cos u\]
 
-Thus, the integral transforms into:
+Assim, a integral se transforma em:
 
 \[\int \frac{3\cos u\\,du}{3\cos u} = \int du = u+c\]
 
-> This step assumes \( \cos u \geq 0 \), which holds since the substitution \( x = 3\sin u \) implies \( u \in [-\pi/2,\\,\pi/2] \).
+> Este passo pressupõe \( \cos u \geq 0 \), o que vale, pois a substituição \( x = 3\sin u \) implica \( u \in [-\pi/2,\\,\pi/2] \).
 
 
-From the substitution \( x = 3\sin u \), solving for \( u \) via the arcsine function gives:
+A partir da substituição \( x = 3\sin u \), resolvendo para \( u \) pela função arco-seno, obtemos:
 
 \[u = \arcsin\left(\frac{x}{3}\right)\]
 
-Thus:
+Assim:
 
 \[\arcsin\left(\frac{x}{3}\right) + c\]
 
-## Substitution rule for definite integrals
+## Regra de substituição para integrais definidas
 
-When applying substitution to evaluate definite integrals, the limits of integration must be adjusted to reflect the new variable. If the limits are not changed, the result will be incorrect. Given the substitution \( u = g(x) \), we have:
+Ao aplicar a substituição para calcular integrais definidas, os limites de integração devem ser ajustados para refletir a nova variável. Se os limites não forem alterados, o resultado será incorreto. Dada a substituição \( u = g(x) \), temos:
 
 \[\int_{a}^{b} f(g(x))\\,g'(x)\\,dx = \int_{g(a)}^{g(b)} f(u)\\,du\]
 
-## Example 6
+## Exemplo 6
 
-Evaluate the following definite integral:
+Calcule a seguinte integral definida:
 
 \[\int_{0}^{1} x\cos(x^2)\\,dx\]
 
 
-Using the substitution \( u = x^2 \), we get:
+Usando a substituição \( u = x^2 \), obtemos:
 
 \[du = 2x\\,dx \qquad dx = \frac{du}{2x}\]
 
 
-The limits of integration must be updated. When \( x = 0 \), then \( u = 0 \); when \( x = 1 \), then \( u = 1 \). In this case the transformed limits coincide with the original ones, though this is not generally the case. We obtain:
+Os limites de integração devem ser atualizados. Quando \( x = 0 \), então \( u = 0 \); quando \( x = 1 \), então \( u = 1 \). Neste caso, os limites transformados coincidem com os originais, embora isso não ocorra em geral. Obtemos:
 
 \[\int_{0}^{1} x\cos(x^2)\\,dx = \int_{0}^{1} \cos u \cdot \frac{du}{2} = \frac{1}{2}\int_{0}^{1} \cos u\\,du\]
 
-Evaluating the integral we obtain:
+Calculando a integral, obtemos:
 
 \[\frac{1}{2}\sin u\Big|_{0}^{1} = \frac{1}{2}(\sin 1 - \sin 0) = \frac{\sin 1}{2}\]
 
-## Flowchart
+## Fluxograma
 
-- `Integral to solve`
-  - **IF** the integrand matches a known form
-    - _integrate directly_ apply the corresponding standard formula (power, exponential, trigonometric…)
-  - `ELSE IF` the integrand contains \( a^2 - x^2 \) or \( a^2 + x^2 \) or \( x^2 - a^2 \)
-    - _choose the trigonometric substitution_
+- `Integral a resolver`
+  - **SE** o integrando corresponde a uma forma conhecida
+    - _integre diretamente_ aplique a fórmula padrão correspondente (potência, exponencial, trigonométrica…)
+  - `SENÃO SE` o integrando contém \( a^2 - x^2 \) ou \( a^2 + x^2 \) ou \( x^2 - a^2 \)
+    - _escolha a substituição trigonométrica_
        \[\begin{align*}
       a^2 - x^2 &\rightarrow x = a\sin u \\\\[3pt]
       a^2 + x^2 &\rightarrow x = a\tan u \\\\[3pt]
       x^2 - a^2 &\rightarrow x = a\sec u
       \end{align*}\]
-    - _compute \( dx \) from the substitution_
-      differentiate both sides: e.g. \( x = a\sin u \rightarrow dx = a\cos u\\,du \)
-    - _apply the Pythagorean identity_
-      the radical collapses to a single trigonometric function
-    - _integrate in \( u \)_
-      the result is now a standard trigonometric integral
-    - **IF** the integral is definite
-      - _update the limits of integration_
-        replace \( a \) and \( b \) with the corresponding values of \( u \) before evaluating
-      - _evaluate and stop_
-        the result is a number, no back-substitution needed
-    - `ELSE`
-      - _back-substitute using the inverse function_
-        express the result in terms of the original variable \( x \)
-  - `ELSE IF` the integrand has the form \( f(g(x)) \cdot g'(x) \)
-    - _set \( u = g(x) \)_
-      choose the inner function whose derivative appears in the integrand
-    - _compute \( du = g'(x)\\,dx \)_
-      if needed, solve for \( dx \) and adjust for any constant factor
-    - _rewrite the integral entirely in \( u \)_
-      every occurrence of \( x \) and \( dx \) must be replaced
-    - _integrate in \( u \)_
-      apply the appropriate standard formula
-    - **IF** the integral is definite
-      - _update the limits of integration_
-         replace \( a \) and \( b \) with \( g(a) \) and \( g(b) \) before evaluating
-      - _evaluate and stop_
-        the result is a number, no back-substitution needed
-    - `ELSE`
-      - _substitute back \( u = g(x) \)_
-        express the antiderivative in terms of the original variable \( x \)
-  - `ELSE`
-    - _simplify the integrand first_
-      expand, factor, use trigonometric identities, or split into partial fractions
-    - _restart_
+    - _calcule \( dx \) a partir da substituição_
+      derive ambos os lados: por exemplo, \( x = a\sin u \rightarrow dx = a\cos u\\,du \)
+    - _aplique a identidade pitagórica_
+      o radical se reduz a uma única função trigonométrica
+    - _integre em \( u \) _
+      o resultado agora é uma integral trigonométrica padrão
+    - **SE** a integral é definida
+      - _atualize os limites de integração_
+        substitua \( a \) e \( b \) pelos valores correspondentes de \( u \) antes de calcular
+      - _calcule e pare_
+        o resultado é um número, não é necessário voltar à variável original
+    - `SENÃO`
+      - _volte à variável original usando a função inversa_
+        expresse o resultado em termos da variável original \( x \)
+  - `SENÃO SE` o integrando tem a forma \( f(g(x)) \cdot g'(x) \)
+    - _faça \( u = g(x) \) _
+      escolha a função interna cuja derivada aparece no integrando
+    - _calcule \( du = g'(x)\\,dx \) _
+      se necessário, resolva para \( dx \) e ajuste qualquer fator constante
+    - _reescreva a integral inteiramente em \( u \) _
+      toda ocorrência de \( x \) e \( dx \) deve ser substituída
+    - _integre em \( u \) _
+      aplique a fórmula padrão adequada
+    - **SE** a integral é definida
+      - _atualize os limites de integração_
+         substitua \( a \) e \( b \) por \( g(a) \) e \( g(b) \) antes de calcular
+      - _calcule e pare_
+        o resultado é um número, não é necessário voltar à variável original
+    - `SENÃO`
+      - _substitua de volta \( u = g(x) \) _
+        expresse a primitiva em termos da variável original \( x \)
+  - `SENÃO`
+    - _simplifique o integrando primeiro_
+      expanda, fatore, use identidades trigonométricas ou decomponha em frações parciais
+    - _recomece_

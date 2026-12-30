@@ -1,29 +1,29 @@
 [
   {
-    "label": "Countable seminorm families and translation-invariant metrics",
-    "section": "Countable seminorm families and translation-invariant metrics",
+    "label": "Famílias enumeráveis de seminormas e métricas invariantes por translação",
+    "section": "Famílias enumeráveis de seminormas e métricas invariantes por translação",
     "subgoals": [
-      "Build the weighted metric from a countable separating seminorm family",
-      "Verify that the metric topology equals the seminorm topology",
-      "Check the separation condition for a seminorm family"
+      "Construir a métrica ponderada a partir de uma família enumerável e separante de seminormas",
+      "Verificar que a topologia da métrica coincide com a topologia das seminormas",
+      "Verificar a condição de separação para uma família de seminormas"
     ]
   },
   {
-    "label": "Completeness and the Frechet metric",
-    "section": "Completeness and the Frechet metric",
+    "label": "Completude e a métrica de Fréchet",
+    "section": "Completude e a métrica de Fréchet",
     "subgoals": [
-      "State the Cauchy condition in terms of every seminorm",
-      "Prove that the weighted metric does not change Cauchy sequences",
-      "Compute the scaled truncated Frechet metric for constant seminorm values"
+      "Enunciar a condição de Cauchy em termos de cada seminorma",
+      "Provar que a métrica ponderada não altera as sequências de Cauchy",
+      "Calcular a métrica de Fréchet truncada e escalonada para valores constantes de seminorma"
     ]
   },
   {
-    "label": "Derivative seminorms on smooth functions",
-    "section": "Derivative seminorms on smooth functions",
+    "label": "Seminormas de derivadas em funções suaves",
+    "section": "Seminormas das derivadas em funções suaves",
     "subgoals": [
-      "Evaluate derivative seminorms of monomials",
-      "Compute coordinate partial-sum seminorms on sequence spaces",
-      "Distinguish completeness from mere metrizability"
+      "Calcular seminormas de derivadas de monômios",
+      "Calcular seminormas de somas parciais coordenadas em espaços de sequências",
+      "Distinguir completude de mera metrizabilidade"
     ]
   }
 ]

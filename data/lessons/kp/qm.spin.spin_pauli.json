@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spin-1/2 operators and Pauli matrix algebra",
-    "section": "Spin-1/2 operators and Pauli matrix algebra",
+    "label": "Operadores de spin-1/2 e álgebra das matrizes de Pauli",
+    "section": "Operadores de spin-1/2 e álgebra das matrizes de Pauli",
     "subgoals": [
-      "Evaluate products, commutators and anticommutators of Pauli matrices using sigma_i sigma_j = delta_ij I + i epsilon_ijk sigma_k",
-      "Compute eigenvalues of linear combinations a*I + b_x sigma_x + b_y sigma_y + b_z sigma_z",
-      "Verify that S^2 = (3/4) hbar^2 I and S_i^2 = (1/4) hbar^2 I on every spin-1/2 state"
+      "Calcular produtos, comutadores e anticomutadores das matrizes de Pauli usando sigma_i sigma_j = delta_ij I + i epsilon_ijk sigma_k",
+      "Calcular autovalores de combinações lineares a*I + b_x sigma_x + b_y sigma_y + b_z sigma_z",
+      "Verificar que S^2 = (3/4) hbar^2 I e S_i^2 = (1/4) hbar^2 I em todo estado de spin-1/2"
     ]
   },
   {
-    "label": "Eigenstates along arbitrary directions and Bloch sphere",
-    "section": "Eigenstates along arbitrary directions and Bloch sphere",
+    "label": "Autoestados ao longo de direções arbitrárias e esfera de Bloch",
+    "section": "Autoestados ao longo de direções arbitrárias e esfera de Bloch",
     "subgoals": [
-      "Construct normalized +hbar/2 and -hbar/2 eigenstates of S_x, S_y and general n . S from Bloch angles (theta, phi)",
-      "Compute measurement probabilities P(+hbar/2) and P(-hbar/2) along any axis n for a given spinor",
-      "Map between spinor amplitudes (a, b) and Bloch vector components (<sigma_x>, <sigma_y>, <sigma_z>)"
+      "Construir autoestados normalizados de +hbar/2 e -hbar/2 de S_x, S_y e de n . S geral a partir dos ângulos de Bloch (theta, phi)",
+      "Calcular as probabilidades de medição P(+hbar/2) e P(-hbar/2) ao longo de qualquer eixo n para um spinor dado",
+      "Fazer a correspondência entre as amplitudes do spinor (a, b) e as componentes do vetor de Bloch (<sigma_x>, <sigma_y>, <sigma_z>)"
     ]
   },
   {
-    "label": "Spin-1/2 expectation values and SU(2) rotations",
-    "section": "Spin-1/2 expectation values and $SU(2)$ rotations",
+    "label": "Valores esperados de spin-1/2 e rotações SU(2)",
+    "section": "Valores esperados de spin-1/2 e rotações $SU(2)$",
     "subgoals": [
-      "Compute <S_x>, <S_y>, <S_z> and verify |<sigma>| = 1 for pure spinors",
-      "Apply SU(2) rotation matrix U_n(alpha) = cos(alpha/2) I - i sin(alpha/2)(n . sigma) to a spinor",
-      "Verify the 2 pi phase flip U_n(2 pi) = -I and 4 pi identity of spin-1/2 states"
+      "Calcular <S_x>, <S_y>, <S_z> e verificar |<sigma>| = 1 para spinores puros",
+      "Aplicar a matriz de rotação SU(2) U_n(alpha) = cos(alpha/2) I - i sin(alpha/2)(n . sigma) a um spinor",
+      "Verificar a inversão de fase de 2 pi U_n(2 pi) = -I e a identidade de 4 pi dos estados de spin-1/2"
     ]
   }
 ]

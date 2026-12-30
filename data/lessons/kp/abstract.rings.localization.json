@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: halving odd denominators",
-    "section": "Worked: halving odd denominators",
+    "label": "Resolvido: dividir ao meio denominadores ímpares",
+    "section": "Resolvido: dividindo pela metade denominadores ímpares",
     "subgoals": [
-      "Take denominator 4",
-      "Add 2/4 and 1/4",
-      "Read 3/4 inside the ring"
+      "Tomar o denominador 4",
+      "Somar 2/4 e 1/4",
+      "Ler 3/4 dentro do anel"
     ]
   },
   {
-    "label": "Worked: Z_(p) has one maximal ideal",
-    "section": "Worked: Z_(p) has one maximal ideal",
+    "label": "Resolvido: Z_(p) tem um único ideal maximal",
+    "section": "Resolvido: Z_(p) tem um único ideal maximal",
     "subgoals": [
-      "Restrict denominators away from p",
-      "Show outsiders are units",
-      "Collect non-units into one ideal"
+      "Restringir os denominadores longe de p",
+      "Mostrar que os elementos de fora são unidades",
+      "Reunir os não unidades em um único ideal"
     ]
   },
   {
-    "label": "Fractions as localization",
-    "section": "Fractions as localization",
+    "label": "Frações como localização",
+    "section": "Frações como localização",
     "subgoals": [
-      "Invert all nonzero elements",
-      "Watch the ring become a field",
-      "Generalize to any domain"
+      "Inverter todos os elementos não nulos",
+      "Observar o anel se tornar um corpo",
+      "Generalizar para qualquer domínio"
     ]
   }
 ]

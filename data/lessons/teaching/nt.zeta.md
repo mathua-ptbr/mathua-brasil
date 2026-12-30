@@ -1,30 +1,30 @@
-# Riemann Zeta Function
+# Função zeta de Riemann
 
-**Riemann zeta:** \(\zeta(s) = \sum 1/n^s\) over \(n\) from 1 upward converges for \(\Re(s)\) above 1 and continues analytically to every \(s\) except 1, where it has a simple pole. Its Euler product ties it to the primes: \(\zeta(s) = \prod_p (1-p^{-s})^{-1}\).
+**Zeta de Riemann:** \(\zeta(s) = \sum 1/n^s\) com \(n\) de 1 em diante converge para \(\Re(s)\) maior que 1 e se prolonga analiticamente a todo \(s\), exceto 1, onde tem um polo simples. Seu produto de Euler a liga aos primos: \(\zeta(s) = \prod_p (1-p^{-s})^{-1}\).
 
-## Worked: Basel at 2
+## Resolvido: Basileia em 2
 
-Evaluate at \(s = 2\) two ways:
-1. Series: 1 + 1/4 + 1/9 + 1/16 already reaches about 1.42, climbing toward the limit.
-2. Closed form: \(\zeta(2) = \pi^2/6\), about 1.64.
-3. The partial sum sits below the limit, as a positive-terms series must.
+Calcule em \(s = 2\) de duas maneiras:
+1. Série: 1 + 1/4 + 1/9 + 1/16 já chega a cerca de 1,42, subindo em direção ao limite.
+2. Forma fechada: \(\zeta(2) = \pi^2/6\), aproximadamente 1,64.
+3. A soma parcial fica abaixo do limite, como deve ocorrer em uma série de termos positivos.
 
-So \(\zeta(2)\) is the settled value of the reciprocal squares: Basel's answer in zeta language.
+Assim, \(\zeta(2)\) é o valor estabelecido dos inversos dos quadrados: a resposta de Basileia na linguagem da zeta.
 
-## Worked: Euler product at 2
+## Resolvido: produto de Euler em 2
 
-Factor the same value over primes:
-1. The \(p = 2\) factor is \((1-1/4)^{-1} = 4/3\).
-2. Times the \(p = 3\) factor \((1-1/9)^{-1} = 9/8\): the running product is \(4/3 \cdot 9/8 = 3/2\).
-3. More primes push 3/2 upward toward \(\pi^2/6\): the product over all primes equals the sum over all integers.
+Fatore o mesmo valor sobre os primos:
+1. O fator \(p = 2\) é \((1-1/4)^{-1} = 4/3\).
+2. Vezes o fator \(p = 3\), \((1-1/9)^{-1} = 9/8\): o produto corrente é \(4/3 \cdot 9/8 = 3/2\).
+3. Mais primos empurram 3/2 para cima em direção a \(\pi^2/6\): o produto sobre todos os primos é igual à soma sobre todos os inteiros.
 
-So the prime factorization of integers becomes a product formula for \(\zeta\): analysis meets arithmetic.
+Assim, a fatoração em primos dos inteiros se torna uma fórmula de produto para \(\zeta\): a análise encontra a aritmética.
 
-## Worked: pole and zeros
+## Resolvido: polo e zeros
 
-Locate the pole and the two zero families:
-1. At \(s = 1\) the harmonic series diverges, so \(\zeta\) has a pole there with residue 1.
-2. Trivial zeros sit at the negative even integers -2, -4, and so on.
-3. The remaining zeros are conjectured onto the line \(\Re(s) = 1/2\): the Riemann hypothesis.
+Localize o polo e as duas famílias de zeros:
+1. Em \(s = 1\) a série harmônica diverge, então \(\zeta\) tem um polo ali com resíduo 1.
+2. Os zeros triviais ficam nos inteiros pares negativos -2, -4 e assim por diante.
+3. Conjectura-se que os zeros restantes estejam sobre a reta \(\Re(s) = 1/2\): a hipótese de Riemann.
 
-So one pole, predictable trivial zeros, and one famous open line: the anatomy of \(\zeta\) in three facts.
+Assim, um polo, zeros triviais previsíveis e uma famosa reta aberta: a anatomia de \(\zeta\) em três fatos.

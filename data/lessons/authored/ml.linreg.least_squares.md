@@ -1,23 +1,23 @@
-# The least-squares line
+# A reta de mínimos quadrados
 
-## The line through the middle
+## A reta que passa pelo meio
 
-Fitting a line to data means choosing the slope and intercept that make the vertical distances to the points as small as possible. Squaring those distances and adding them gives a single number to minimise, and the line that minimises it is the least-squares line.
+Ajustar uma reta aos dados significa escolher o coeficiente angular e o coeficiente linear que tornam as distâncias verticais até os pontos as menores possíveis. Elevar essas distâncias ao quadrado e somá-las fornece um único número a minimizar, e a reta que o minimiza é a reta de mínimos quadrados.
 
-The solution has a closed form, which is why a first course computes it by hand rather than by iterating.
+A solução tem forma fechada, e é por isso que um primeiro curso a calcula à mão em vez de por iteração.
 
-## The formulas
+## As fórmulas
 
-The slope is the covariance of the two variables divided by the variance of the input:
+O coeficiente angular é a covariância das duas variáveis dividida pela variância da entrada:
 
 \[
 m = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2},
 \]
 
-and the line then passes through the point of averages, which fixes the intercept. That the fit passes through the mean point is worth remembering as a check.
+e a reta então passa pelo ponto das médias, o que determina o coeficiente linear. Vale lembrar, como verificação, que o ajuste passa pelo ponto médio.
 
-## Why squared
+## Por que ao quadrado
 
-Squaring makes every distance positive, so errors in the two directions cannot cancel, and it makes the problem differentiable, so the minimum has a formula rather than needing a search. The cost is that a single outlier pulls the line much harder than it should.
+Elevar ao quadrado torna toda distância positiva, de modo que erros nas duas direções não podem se cancelar, e torna o problema diferenciável, de modo que o mínimo tem uma fórmula em vez de exigir uma busca. O custo é que um único valor atípico puxa a reta com muito mais força do que deveria.
 
-Minimising the absolute distances instead is more robust and has no closed form, which is the trade written into almost every fitting method.
+Minimizar as distâncias absolutas em vez disso é mais robusto e não tem forma fechada, o que é o compromisso embutido em quase todo método de ajuste.

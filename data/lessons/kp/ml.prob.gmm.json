@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parameter count",
-    "section": "Parameter count",
+    "label": "Contagem de parâmetros",
+    "section": "Contagem de parâmetros",
     "subgoals": [
-      "Count means and covariances",
-      "Count the weights",
-      "Compare diagonal and full"
+      "Contar as médias e as covariâncias",
+      "Contar os pesos",
+      "Comparar diagonal e completa"
     ]
   },
   {
-    "label": "Responsibilities",
-    "section": "Responsibilities",
+    "label": "Responsabilidades",
+    "section": "Responsabilidades",
     "subgoals": [
-      "Compute a responsibility",
-      "Check the sum",
-      "Read the posterior"
+      "Calcular uma responsabilidade",
+      "Verificar a soma",
+      "Ler a posteriori"
     ]
   },
   {
-    "label": "The EM update",
-    "section": "The EM update",
+    "label": "A atualização do EM",
+    "section": "A atualização do EM",
     "subgoals": [
-      "Weight the mean",
-      "Weight the covariance",
-      "Update the mixing weight"
+      "Ponderar a média",
+      "Ponderar a covariância",
+      "Atualizar o peso de mistura"
     ]
   }
 ]

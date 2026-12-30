@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parentheses in a series",
-    "section": "Parentheses in a series",
+    "label": "Parênteses em uma série",
+    "section": "Parênteses em uma série",
     "subgoals": [
-      "Describe parentheses as a subsequence of partial sums",
-      "Write a grouped series",
-      "Compute its partial sums"
+      "Descrever os parênteses como uma subsequência das somas parciais",
+      "Escrever uma série agrupada",
+      "Calcular suas somas parciais"
     ]
   },
   {
-    "label": "Grouping a convergent series",
-    "section": "Grouping a convergent series",
+    "label": "Agrupando uma série convergente",
+    "section": "Agrupando uma série convergente",
     "subgoals": [
-      "Group a convergent series in pairs",
-      "Total the first few groups",
-      "Compare with the known limit"
+      "Agrupar uma série convergente em pares",
+      "Somar os primeiros grupos",
+      "Comparar com o limite conhecido"
     ]
   },
   {
-    "label": "Grouping a divergent series",
-    "section": "Grouping a divergent series",
+    "label": "Agrupando uma série divergente",
+    "section": "Agrupando uma série divergente",
     "subgoals": [
-      "Group a divergent series",
-      "Show the original partial sums fail",
-      "State the direction in which grouping is safe"
+      "Agrupar uma série divergente",
+      "Mostrar que as somas parciais originais falham",
+      "Enunciar em que direção o agrupamento é seguro"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The deck transformation group",
-    "section": "The deck transformation group",
+    "label": "O grupo de transformações de recobrimento",
+    "section": "O grupo de transformações de recobrimento",
     "subgoals": [
-      "State the relation for deck transformations",
-      "Identify the quantities in the deck transformations step",
-      "Carry out the deck transformations computation"
+      "Enunciar a relação para transformações de recobrimento",
+      "Identificar as grandezas na etapa de transformações de recobrimento",
+      "Realizar o cálculo de transformações de recobrimento"
     ]
   },
   {
-    "label": "The deck group",
-    "section": "The deck group",
+    "label": "O grupo de recobrimento",
+    "section": "O grupo de recobrimento",
     "subgoals": [
-      "State the relation for deck transformations",
-      "Identify the quantities in the the deck group step",
-      "Carry out the the deck group computation"
+      "Enunciar a relação para transformações de recobrimento",
+      "Identificar as grandezas na etapa do grupo de recobrimento",
+      "Realizar o cálculo do grupo de recobrimento"
     ]
   },
   {
-    "label": "Regular coverings",
-    "section": "Regular coverings",
+    "label": "Recobrimentos regulares",
+    "section": "Recobrimentos regulares",
     "subgoals": [
-      "State the relation for deck transformations",
-      "Identify the quantities in the regular coverings step",
-      "Carry out the regular coverings computation"
+      "Enunciar a relação para transformações de recobrimento",
+      "Identificar as grandezas na etapa de recobrimentos regulares",
+      "Realizar o cálculo de recobrimentos regulares"
     ]
   }
 ]

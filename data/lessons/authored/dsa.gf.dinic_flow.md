@@ -1,45 +1,45 @@
-# Level graphs and Dinic's blocking-flow algorithm
+# Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic
 
-Constructing BFS level graphs and finding blocking flows via DFS with current-arc pointers achieves O(V^2 E) general and O(E sqrt(V)) unit-network flow. This lesson develops Level graphs and Dinic's blocking-flow algorithm by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Construir grafos de níveis por BFS e encontrar fluxos bloqueantes via DFS com ponteiros de arco atual atinge O(V^2 E) no caso geral e O(E sqrt(V)) para fluxo em redes unitárias. Esta aula desenvolve os grafos de níveis e o algoritmo de fluxo bloqueante de Dinic fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Level graphs and Dinic's blocking-flow algorithm: definitions and notation
+## Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: definições e notação
 
-Constructing BFS level graphs and finding blocking flows via DFS with current-arc pointers achieves O(V^2 E) general and O(E sqrt(V)) unit-network flow. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Construir grafos de níveis por BFS e encontrar fluxos bloqueantes via DFS com ponteiros de arco atual atinge O(V^2 E) no caso geral e O(E sqrt(V)) para fluxo em redes unitárias. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Level graphs and Dinic's blocking-flow algorithm: core result
+## Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: resultado central
 
-The central claim for Level graphs and Dinic's blocking-flow algorithm is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Constructing BFS level graphs and finding blocking flows via DFS with current-arc pointers achieves O(V^2 E) general and O(E sqrt(V)) unit-network flow. The derivation below records the structural reason this works.
+A afirmação central sobre os grafos de níveis e o algoritmo de fluxo bloqueante de Dinic é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Construir grafos de níveis por BFS e encontrar fluxos bloqueantes via DFS com ponteiros de arco atual atinge O(V^2 E) no caso geral e O(E sqrt(V)) para fluxo em redes unitárias. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Level graphs and Dinic's blocking-flow algorithm: worked patterns
+## Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: padrões resolvidos
 
-Practice for Level graphs and Dinic's blocking-flow algorithm varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática com grafos de níveis e o algoritmo de fluxo bloqueante de Dinic varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Level graphs and Dinic's blocking-flow algorithm: Constructing BFS level graphs and finding blocking flows via DFS with current-arc pointers achieves O(V^2 E) general and O(E sqrt(V)) unit-network flow.
+Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: construir grafos de níveis por BFS e encontrar fluxos bloqueantes via DFS com ponteiros de arco atual atinge O(V^2 E) no caso geral e O(E sqrt(V)) para fluxo em redes unitárias.
 
-## Theorem
+## Teorema
 
-Under the definitions of Level graphs and Dinic's blocking-flow algorithm, every finite instance satisfies the characterization summarized here: Constructing BFS level graphs and finding blocking flows via DFS with current-arc pointers achieves O(V^2 E) general and O(E sqrt(V)) unit-network flow.
+Sob as definições dos grafos de níveis e do algoritmo de fluxo bloqueante de Dinic, toda instância finita satisfaz a caracterização aqui resumida: construir grafos de níveis por BFS e encontrar fluxos bloqueantes via DFS com ponteiros de arco atual atinge O(V^2 E) no caso geral e O(E sqrt(V)) para fluxo em redes unitárias.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A quadratic model for Level graphs and Dinic's blocking-flow algorithm has value 4 times the square of a parameter plus 10. What is the value when the parameter equals 10?
+Um modelo quadrático para os grafos de níveis e o algoritmo de fluxo bloqueante de Dinic tem valor igual a 4 vezes o quadrado de um parâmetro mais 10. Qual é o valor quando o parâmetro é igual a 10?
 
-The answer is **410**. Substitute the parameter 10: 4 times 10 squared plus 10 = 410.
+A resposta é **410**. Substitua o parâmetro 10: 4 vezes 10 ao quadrado mais 10 = 410.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Level graphs and Dinic's blocking-flow algorithm drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais dos grafos de níveis e do algoritmo de fluxo bloqueante de Dinic remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Level graphs and Dinic's blocking-flow algorithm is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum nos grafos de níveis e no algoritmo de fluxo bloqueante de Dinic é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Edmonds-Karp shortest augmenting paths. It provides the foundation for Push-relabel preflow max-flow algorithms, Successive shortest paths for min-cost max-flow and Hopcroft-Karp bipartite matching in O(E sqrt(V)).
+Esta aula se apoia nos caminhos aumentantes mais curtos de Edmonds-Karp. Ela fornece a base para os algoritmos de pré-fluxo e elevação de rótulos (push-relabel) para fluxo máximo, para os caminhos mais curtos sucessivos para fluxo máximo de custo mínimo e para o emparelhamento bipartido de Hopcroft-Karp em O(E sqrt(V)).

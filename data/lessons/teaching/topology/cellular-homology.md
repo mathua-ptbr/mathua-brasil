@@ -1,37 +1,36 @@
-# Cellular Homology
+# Homologia Celular
 
-Cellular homology counts holes by building a space from balls and doing linear
-algebra on how they attach. A **CW complex** is assembled inductively: start
-with 0-cells (points), attach 1-cells (intervals) by gluing endpoints to the
-0-skeleton, attach 2-cells (disks) along loops in the 1-skeleton, and so on.
-Spheres, tori, projective spaces, and most spaces in practice admit small CW
-structures.
+A homologia celular conta buracos construindo um espaço a partir de bolas e fazendo álgebra
+linear sobre como elas se colam. Um **complexo CW** é montado indutivamente: comece
+com 0-células (pontos), cole 1-células (intervalos) colando as extremidades ao
+0-esqueleto, cole 2-células (discos) ao longo de laços no 1-esqueleto, e assim por diante.
+Esferas, toros, espaços projetivos e a maioria dos espaços na prática admitem pequenas estruturas CW.
 
-## The Cellular Chain Complex
+## O Complexo de Cadeias Celular
 
-Let \(C_n(X)\) be the free abelian group on the \(n\)-cells of \(X\). The
-**cellular boundary** \(d_n: C_n \to C_{n-1}\) records, for each \(n\)-cell,
-the degree with which its attaching map wraps each \((n-1)\)-cell. These maps
-satisfy \(d_{n-1} \circ d_n = 0\), forming a chain complex
+Seja \(C_n(X)\) o grupo abeliano livre sobre as \(n\)-células de \(X\). A
+**fronteira celular** \(d_n: C_n \to C_{n-1}\) registra, para cada \(n\)-célula,
+o grau com que sua aplicação de colagem envolve cada \((n-1)\)-célula. Essas aplicações
+satisfazem \(d_{n-1} \circ d_n = 0\), formando um complexo de cadeias
 \(\dots \to C_2 \xrightarrow{d_2} C_1 \xrightarrow{d_1} C_0 \to 0\).
 
-## Cycles Modulo Boundaries
+## Ciclos Módulo Fronteiras
 
-Cellular homology is \(H_n(X) = \ker d_n / \operatorname{im} d_{n+1}\): cycles
-modulo boundaries. A class survives exactly when it wraps a hole no higher
-cell fills. Because \(d^2 = 0\) is automatic, computing homology is Smith
-normal form on integer matrices, which is why this is the computable version
-of the theory.
+A homologia celular é \(H_n(X) = \ker d_n / \operatorname{im} d_{n+1}\): ciclos
+módulo fronteiras. Uma classe sobrevive exatamente quando envolve um buraco que nenhuma célula
+de dimensão superior preenche. Como \(d^2 = 0\) é automático, calcular homologia é a forma
+normal de Smith sobre matrizes inteiras, e é por isso que esta é a versão computável
+da teoria.
 
-## Sample Computations
+## Exemplos de Cálculo
 
-The \(n\)-sphere \(S^n\) has one 0-cell and one \(n\)-cell with constant
-attaching map (degree 0), so \(H_n(S^n) \cong \mathbb{Z}\) and all other
-reduced groups vanish: one \(n\)-dimensional hole, nothing else.
+A \(n\)-esfera \(S^n\) tem uma 0-célula e uma \(n\)-célula com aplicação de colagem
+constante (grau 0), então \(H_n(S^n) \cong \mathbb{Z}\) e todos os outros
+grupos reduzidos se anulam: um buraco \(n\)-dimensional, nada mais.
 
-The torus \(T\) has one 0-cell, two 1-cells \(a, b\), and one 2-cell attached
-along the commutator \(aba^{-1}b^{-1}\). Abelianizing kills the commutator, so
-\(d_2 = 0\) and \(H_1(T) \cong \mathbb{Z} \oplus \mathbb{Z}\),
-\(H_2(T) \cong \mathbb{Z}\): two independent loops and one enclosed void. The
-Klein bottle differs by one sign in the attaching word, giving
-\(H_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2\): torsion records the twist.
+O toro \(T\) tem uma 0-célula, duas 1-células \(a, b\), e uma 2-célula colada
+ao longo do comutador \(aba^{-1}b^{-1}\). Abelianizar elimina o comutador, então
+\(d_2 = 0\) e \(H_1(T) \cong \mathbb{Z} \oplus \mathbb{Z}\),
+\(H_2(T) \cong \mathbb{Z}\): dois laços independentes e uma cavidade fechada. A
+garrafa de Klein difere por um sinal na palavra de colagem, dando
+\(H_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2\): a torção registra o giro.

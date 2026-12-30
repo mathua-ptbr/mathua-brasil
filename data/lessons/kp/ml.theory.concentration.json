@@ -3,27 +3,27 @@
     "label": "Hoeffding",
     "section": "Hoeffding",
     "subgoals": [
-      "Set the interval width",
-      "Apply the exponent",
-      "Increase the sample"
+      "Definir a largura do intervalo",
+      "Aplicar o expoente",
+      "Aumentar a amostra"
     ]
   },
   {
     "label": "Chernoff",
     "section": "Chernoff",
     "subgoals": [
-      "Use the multiplicative form",
-      "Compare with Hoeffding",
-      "Read the deviation"
+      "Usar a forma multiplicativa",
+      "Comparar com Hoeffding",
+      "Ler o desvio"
     ]
   },
   {
-    "label": "Union bounds",
-    "section": "Union bounds",
+    "label": "União de eventos",
+    "section": "Uniões de eventos",
     "subgoals": [
-      "Count the events",
-      "Multiply the failure",
-      "Add the logarithm"
+      "Contar os eventos",
+      "Multiplicar a falha",
+      "Somar o logaritmo"
     ]
   }
 ]

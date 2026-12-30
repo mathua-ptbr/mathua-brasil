@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "The definition",
+    "label": "Definição",
+    "section": "A definição",
     "subgoals": [
-      "Maximise over the second block",
-      "Minimise over the first block",
-      "Subtract the two values"
+      "Maximizar sobre o segundo bloco",
+      "Minimizar sobre o primeiro bloco",
+      "Subtrair os dois valores"
     ]
   },
   {
-    "label": "Certification",
-    "section": "Certification",
+    "label": "Certificação",
+    "section": "Certificação",
     "subgoals": [
-      "Bound the distance to equilibrium",
-      "Avoid assuming convergence",
-      "Use it as a stopping rule"
+      "Limitar a distância até o equilíbrio",
+      "Evitar assumir convergência",
+      "Usá-lo como regra de parada"
     ]
   },
   {
-    "label": "Computing the gap",
-    "section": "Computing the gap",
+    "label": "Cálculo do gap",
+    "section": "Calculando a lacuna",
     "subgoals": [
-      "Solve two single-block problems",
-      "Exploit bilinear structure",
-      "Price the certificate"
+      "Resolver dois problemas de bloco único",
+      "Explorar a estrutura bilinear",
+      "Precificar o certificado"
     ]
   }
 ]

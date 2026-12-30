@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Place vertices on the spine",
-      "Assign edges to pages",
-      "Forbid same-page crossings"
+      "Colocar os vértices na espinha",
+      "Atribuir as arestas às páginas",
+      "Proibir cruzamentos na mesma página"
     ]
   },
   {
-    "label": "Outerplanar graphs",
-    "section": "Outerplanar graphs",
+    "label": "Grafos outerplanares",
+    "section": "Grafos outerplanares",
     "subgoals": [
-      "Draw one page",
-      "Recognise an outerplanar graph",
-      "Check a tree"
+      "Desenhar uma página",
+      "Reconhecer um grafo outerplanar",
+      "Verificar uma árvore"
     ]
   },
   {
-    "label": "Complete graphs",
-    "section": "Complete graphs",
+    "label": "Grafos completos",
+    "section": "Grafos completos",
     "subgoals": [
-      "State the page count",
-      "Derive the lower bound",
-      "Compute a small case"
+      "Enunciar o número de páginas",
+      "Deduzir a cota inferior",
+      "Calcular um caso pequeno"
     ]
   }
 ]

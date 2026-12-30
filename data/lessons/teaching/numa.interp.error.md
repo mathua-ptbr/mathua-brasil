@@ -1,15 +1,15 @@
-# The Interpolation Error
+# O Erro de Interpolação
 
-**Interpolation error:** the difference between a function and its interpolating polynomial, proportional to the product of the distances to the nodes and to the next derivative of the function.
+**Erro de interpolação:** a diferença entre uma função e seu polinômio interpolador, proporcional ao produto das distâncias aos nós e à derivada seguinte da função.
 
-## The error formula
+## A fórmula do erro
 
-The error at a point is the product of the distances from that point to every node, times the value of the (n+1)-th derivative at some unknown point inside the interval, divided by a factorial. The node product vanishes at the nodes, so the interpolant matches the function exactly there, and it grows between the nodes, where the error lives.
+O erro em um ponto é o produto das distâncias desse ponto a cada nó, vezes o valor da derivada de ordem (n+1) em algum ponto desconhecido dentro do intervalo, dividido por um fatorial. O produto dos nós se anula nos nós, de modo que o interpolador coincide exatamente com a função nesses pontos, e cresce entre os nós, onde o erro reside.
 
-## Worked: the node product
+## Resolvido: o produto dos nós
 
-With equally spaced nodes at nought, one and two, the node product at a point between one and two is small, because the point is close to two nodes. Near the midpoint of a gap the product is largest. This is the shape of the error curve and the reason more nodes do not always help at the ends.
+Com nós igualmente espaçados em zero, um e dois, o produto dos nós em um ponto entre um e dois é pequeno, porque o ponto está próximo de dois nós. Perto do ponto médio de um intervalo o produto é máximo. Essa é a forma da curva de erro e a razão pela qual mais nós nem sempre ajudam nas extremidades.
 
-## Runge's phenomenon
+## O fenômeno de Runge
 
-Adding equally spaced nodes can make the interpolant oscillate wildly near the ends of the interval even when the function is smooth. The higher derivatives grow faster than the node product shrinks, so the maximum error diverges. Choosing the nodes differently, or giving up the single polynomial for splines, is the remedy.
+Adicionar nós igualmente espaçados pode fazer o interpolador oscilar violentamente perto das extremidades do intervalo, mesmo quando a função é suave. As derivadas de ordem superior crescem mais rápido do que o produto dos nós diminui, de modo que o erro máximo diverge. Escolher os nós de outra forma, ou abandonar o polinômio único em favor de splines, é o remédio.

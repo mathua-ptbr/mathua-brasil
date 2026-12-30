@@ -1,29 +1,29 @@
 [
   {
-    "label": "The zeros",
-    "section": "The zeros",
+    "label": "Os zeros",
+    "section": "Os zeros",
     "subgoals": [
-      "Count interior zeros",
-      "Index the mode",
-      "Read the plot"
+      "Contar os zeros interiores",
+      "Indexar o modo",
+      "Ler o gráfico"
     ]
   },
   {
-    "label": "The coefficients",
-    "section": "The coefficients",
+    "label": "Os coeficientes",
+    "section": "Os coeficientes",
     "subgoals": [
-      "Count the terms",
-      "Integrate against each mode",
-      "Divide by the norm"
+      "Contar os termos",
+      "Integrar contra cada modo",
+      "Dividir pela norma"
     ]
   },
   {
-    "label": "The norm",
-    "section": "The norm",
+    "label": "A norma",
+    "section": "A norma",
     "subgoals": [
-      "Square the sine",
-      "Integrate over the interval",
-      "Recover the length"
+      "Elevar o seno ao quadrado",
+      "Integrar no intervalo",
+      "Recuperar o comprimento"
     ]
   }
 ]

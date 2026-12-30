@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parallel PID frequency response",
-    "section": "Parallel PID frequency response",
+    "label": "Resposta em frequência do PID paralelo",
+    "section": "Resposta em frequência do PID paralelo",
     "subgoals": [
-      "Combine proportional, integral and derivative terms at s = j omega",
-      "Compute imaginary part omega Kd minus Ki over omega",
-      "Calculate PID magnitude from real and imaginary parts"
+      "Combinar os termos proporcional, integral e derivativo em s = j ômega",
+      "Calcular a parte imaginária ômega Kd menos Ki sobre ômega",
+      "Calcular o módulo do PID a partir das partes real e imaginária"
     ]
   },
   {
-    "label": "Proportional control of a first-order plant",
-    "section": "Proportional control of a first-order plant",
+    "label": "Controle proporcional de uma planta de primeira ordem",
+    "section": "Controle proporcional de uma planta de primeira ordem",
     "subgoals": [
-      "Derive closed-loop time constant tau/(1+Kp)",
-      "Explain speed versus stability tradeoff of proportional gain",
-      "Compute steady-state offset reduction with proportional feedback"
+      "Deduzir a constante de tempo de malha fechada tau/(1+Kp)",
+      "Explicar o compromisso entre velocidade e estabilidade do ganho proporcional",
+      "Calcular a redução do erro em regime permanente com realimentação proporcional"
     ]
   },
   {
-    "label": "PI break frequency and integral action",
-    "section": "PI break frequency and integral action",
+    "label": "Frequência de quebra do PI e ação integral",
+    "section": "Frequência de quebra do PI e ação integral",
     "subgoals": [
-      "Find break frequency Ki/Kp from gain values",
-      "Explain how integral action raises system type",
-      "Identify phase lag and windup risks of integral control"
+      "Encontrar a frequência de quebra Ki/Kp a partir dos valores de ganho",
+      "Explicar como a ação integral eleva o tipo do sistema",
+      "Identificar os riscos de atraso de fase e windup do controle integral"
     ]
   }
 ]

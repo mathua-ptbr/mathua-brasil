@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Find the valuation",
-      "Check completeness",
-      "Count the residue field"
+      "Encontrar a valoração",
+      "Verificar a completude",
+      "Contar o corpo de resíduos"
     ]
   },
   {
-    "label": "Ramification",
-    "section": "Ramification",
+    "label": "Ramificação",
+    "section": "Ramificação",
     "subgoals": [
-      "Compute e",
-      "Compute f",
-      "Multiply them"
+      "Calcular e",
+      "Calcular f",
+      "Multiplicá-los"
     ]
   },
   {
-    "label": "Residue field",
-    "section": "Residue field",
+    "label": "Corpo de resíduos",
+    "section": "Corpo residual",
     "subgoals": [
-      "Take the quotient",
-      "Count elements",
-      "Write the prime power"
+      "Tomar o quociente",
+      "Contar os elementos",
+      "Escrever a potência de primo"
     ]
   }
 ]

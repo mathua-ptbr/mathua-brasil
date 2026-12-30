@@ -1,55 +1,55 @@
-# Action-reaction pairs and Newton's third law
+# Pares ação-reação e a terceira lei de Newton
 
-Forces in nature never exist in isolation; every physical push or pull is a mutual interaction between two distinct bodies. When a sprinter's shoe pushes backward against the track, the track pushes forward on the shoe with the exact same magnitude at the exact same instant. Newton's third law enforces this symmetry across contact forces, tension and gravitation, ensuring that internal interactions cancel cleanly in pairs when we analyze systems of many particles and laying the groundwork for conservation of linear momentum.
+As forças na natureza nunca existem isoladamente; todo empurrão ou puxão físico é uma interação mútua entre dois corpos distintos. Quando o tênis de um velocista empurra para trás contra a pista, a pista empurra para frente sobre o tênis com exatamente a mesma intensidade no exato mesmo instante. A terceira lei de Newton impõe essa simetria às forças de contato, à tração e à gravitação, garantindo que as interações internas se cancelem de forma limpa em pares quando analisamos sistemas de muitas partículas e estabelecendo as bases para a conservação do momento linear.
 
-## Definition
+## Definição
 
-For any two bodies $A$ and $B$ interacting mutually, let $\mathbf{F}_{A \text{ on } B}$ denote the force exerted by $A$ on $B$ ($\text{N} = \text{kg}\cdot\text{m/s}^2$, dimension $[M][L][T]^{-2}$). Newton's third law states:
+Para quaisquer dois corpos $A$ e $B$ que interagem mutuamente, seja $\mathbf{F}_{A \text{ on } B}$ a força exercida por $A$ sobre $B$ ($\text{N} = \text{kg}\cdot\text{m/s}^2$, dimensão $[M][L][T]^{-2}$). A terceira lei de Newton afirma:
 $$\mathbf{F}_{A \text{ on } B} = -\mathbf{F}_{B \text{ on } A}.$$
-The two forces have identical magnitude ($\|\mathbf{F}_{A \text{ on } B}\| = \|\mathbf{F}_{B \text{ on } A}\|$), opposite directions, identical physical interaction type (both normal, both gravitational, both electrostatic) and act on two different bodies. The strong form adds that both forces lie along the line connecting the two particles.
+As duas forças têm intensidade idêntica ($\|\mathbf{F}_{A \text{ on } B}\| = \|\mathbf{F}_{B \text{ on } A}\|$), sentidos opostos, mesmo tipo físico de interação (ambas normais, ambas gravitacionais, ambas eletrostáticas) e atuam sobre dois corpos diferentes. A forma forte acrescenta que ambas as forças estão ao longo da linha que une as duas partículas.
 
-## Equal-and-opposite contact forces in coupled blocks
+## Forças de contato iguais e opostas em blocos acoplados
 
-Consider two blocks of masses $m_1$ and $m_2$ pushed across a frictionless horizontal floor by an external horizontal force $F$ applied to $m_1$. Both blocks move together with shared acceleration $a = F/(m_1 + m_2)$. The internal contact force $F_{12}$ exerted by block 1 on block 2 accelerates block 2 alone:
+Considere dois blocos de massas $m_1$ e $m_2$ empurrados sobre um piso horizontal sem atrito por uma força horizontal externa $F$ aplicada a $m_1$. Ambos os blocos se movem juntos com aceleração comum $a = F/(m_1 + m_2)$. A força de contato interna $F_{12}$ exercida pelo bloco 1 sobre o bloco 2 acelera apenas o bloco 2:
 $$F_{12} = m_2 a = \frac{m_2}{m_1 + m_2}F,$$
-and by Newton's third law block 2 pushes back on block 1 with $F_{21} = -F_{12}$. Notice that pushing the same pair from the opposite side ($F$ applied to $m_2$) changes the contact force magnitude to $m_1 F/(m_1 + m_2)$ unless $m_1 = m_2$.
+e, pela terceira lei de Newton, o bloco 2 empurra de volta o bloco 1 com $F_{21} = -F_{12}$. Observe que empurrar o mesmo par pelo lado oposto ($F$ aplicada a $m_2$) muda a intensidade da força de contato para $m_1 F/(m_1 + m_2)$, a menos que $m_1 = m_2$.
 
-## Recoil accelerations and mass-ratio scaling
+## Acelerações de recuo e proporção entre massas
 
-When two isolated bodies of masses $m_1$ and $m_2$ exert a mutual force $F$ on each other (such as an astronaut pushing off a spacecraft or two carts pushed apart by a compressed spring), their accelerations have opposite directions and magnitudes inversely proportional to their masses:
+Quando dois corpos isolados de massas $m_1$ e $m_2$ exercem uma força mútua $F$ um sobre o outro (como um astronauta se afastando de uma espaçonave ou dois carrinhos separados por uma mola comprimida), suas acelerações têm sentidos opostos e intensidades inversamente proporcionais às suas massas:
 $$|a_1| = \frac{F}{m_1}, \qquad |a_2| = \frac{F}{m_2}, \qquad \frac{|a_1|}{|a_2|} = \frac{m_2}{m_1}.$$
-The lighter body accelerates much more strongly even though both experience the exact same force magnitude.
+O corpo mais leve acelera muito mais intensamente, ainda que ambos experimentem exatamente a mesma intensidade de força.
 
-## Distinguishing third-law pairs from equilibrium forces
+## Distinguir pares da terceira lei de forças de equilíbrio
 
-Two forces acting on the same body can never be a Newton's third-law pair, even when they are equal and opposite. For a book resting on a table, Earth's downward gravity on the book and the table's upward normal force on the book balance by Newton's first law (equilibrium on one body). The third-law partner of Earth's downward gravity on the book is the book's upward gravitational pull on Earth; the partner of the table's upward normal force on the book is the book's downward normal push on the table.
+Duas forças que atuam sobre o mesmo corpo nunca podem formar um par da terceira lei de Newton, mesmo quando são iguais e opostas. Para um livro apoiado sobre uma mesa, a gravidade da Terra para baixo sobre o livro e a força normal da mesa para cima sobre o livro se equilibram pela primeira lei de Newton (equilíbrio sobre um único corpo). O parceiro da terceira lei da gravidade da Terra para baixo sobre o livro é a atração gravitacional do livro para cima sobre a Terra; o parceiro da força normal da mesa para cima sobre o livro é o empurrão normal do livro para baixo sobre a mesa.
 
-## Derivation
+## Dedução
 
-Write Newton's second law for each of two blocks in contact along the $+x$-axis when an external push $F$ acts on $m_1$ on a frictionless surface:
+Escreva a segunda lei de Newton para cada um de dois blocos em contato ao longo do eixo $+x$ quando uma força externa $F$ atua sobre $m_1$ em uma superfície sem atrito:
 $$m_1 a = F + F_{21}, \qquad m_2 a = F_{12}.$$
-Invoking Newton's third law $F_{21} = -F_{12}$ and adding the two equations cancels the internal contact pair identically:
+Invocando a terceira lei de Newton $F_{21} = -F_{12}$ e somando as duas equações, o par de contato interno se cancela identicamente:
 $$(m_1 + m_2)a = F + F_{21} + F_{12} = F \implies a = \frac{F}{m_1 + m_2}.$$
-Substituting $a$ back into the equation for $m_2$ immediately gives $F_{12} = m_2 F/(m_1 + m_2)$, and checking $m_1$ confirms $F - F_{12} = m_1 F/(m_1 + m_2) = m_1 a$.
+Substituindo $a$ de volta na equação de $m_2$, obtém-se imediatamente $F_{12} = m_2 F/(m_1 + m_2)$, e verificar $m_1$ confirma $F - F_{12} = m_1 F/(m_1 + m_2) = m_1 a$.
 
-## Worked example
+## Exemplo resolvido
 
-Three crates of masses $m_1 = 4\text{ kg}$, $m_2 = 6\text{ kg}$ and $m_3 = 10\text{ kg}$ sit in contact in a line on a smooth horizontal warehouse floor ($+x$ to the right). A worker applies a horizontal force $F = 80\text{ N}$ to the left face of crate 1. Find the common acceleration and the contact force between crate 2 and crate 3.
+Três caixotes de massas $m_1 = 4\text{ kg}$, $m_2 = 6\text{ kg}$ e $m_3 = 10\text{ kg}$ estão em contato, em linha, sobre um piso horizontal liso de um armazém ($+x$ para a direita). Um trabalhador aplica uma força horizontal $F = 80\text{ N}$ à face esquerda do caixote 1. Determine a aceleração comum e a força de contato entre o caixote 2 e o caixote 3.
 
-Treat all three crates together as a single system of total mass $M = 4 + 6 + 10 = 20\text{ kg}$. Because internal contact forces cancel in action-reaction pairs,
+Trate os três caixotes juntos como um único sistema de massa total $M = 4 + 6 + 10 = 20\text{ kg}$. Como as forças de contato internas se cancelam em pares ação-reação,
 $$a = \frac{F}{M} = \frac{80\text{ N}}{20\text{ kg}} = 4\text{ m/s}^2.$$
-Isolate crate 3 alone: the only horizontal force acting on it is the forward contact force $F_{23}$ from crate 2, so
+Isole apenas o caixote 3: a única força horizontal que atua sobre ele é a força de contato para frente $F_{23}$ exercida pelo caixote 2, logo
 $$F_{23} = m_3 a = (10\text{ kg})(4\text{ m/s}^2) = 40\text{ N}.$$
-By Newton's third law, crate 3 pushes backward on crate 2 with $F_{32} = -40\text{ N}$. Dimensional check: $\text{kg}\cdot\text{m/s}^2 = \text{N}$.
+Pela terceira lei de Newton, o caixote 3 empurra para trás o caixote 2 com $F_{32} = -40\text{ N}$. Verificação dimensional: $\text{kg}\cdot\text{m/s}^2 = \text{N}$.
 
-## Limiting cases and validity
+## Casos-limite e validade
 
-If $m_2 \to 0$ in a two-block train pushed on $m_1$, the contact force $F_{12} = m_2 F/(m_1 + m_2) \to 0$ because a massless second block needs no force to accelerate. If $m_2 \gg m_1$, $F_{12} \to F$ because nearly the entire push must transmit through $m_1$ to move $m_2$. Newton's third law for instantaneous action-at-a-distance breaks down in electrodynamics with moving charges, where electromagnetic fields themselves carry momentum and restore overall momentum conservation.
+Se $m_2 \to 0$ em um trem de dois blocos empurrado em $m_1$, a força de contato $F_{12} = m_2 F/(m_1 + m_2) \to 0$, pois um segundo bloco sem massa não precisa de força para acelerar. Se $m_2 \gg m_1$, $F_{12} \to F$, pois quase todo o empurrão deve se transmitir através de $m_1$ para mover $m_2$. A terceira lei de Newton para ação à distância instantânea falha na eletrodinâmica com cargas em movimento, em que os próprios campos eletromagnéticos carregam momento e restauram a conservação global do momento.
 
-### Common mistake
+### Erro comum
 
-Students frequently argue that if action and reaction are equal and opposite, they should cancel out so nothing can ever accelerate. Action and reaction never cancel in one body's equation of motion because they act on two separate objects; only forces acting on the same body appear in that body's free-body diagram.
+Os estudantes frequentemente argumentam que, se ação e reação são iguais e opostas, elas deveriam se cancelar, de modo que nada poderia jamais acelerar. Ação e reação nunca se cancelam na equação de movimento de um único corpo, porque atuam sobre dois objetos separados; apenas as forças que atuam sobre o mesmo corpo aparecem no diagrama de corpo livre desse corpo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Newton's second law and equation of motion. It underpins Center of mass of particle systems, Internal forces and many-particle dynamics and Linear momentum and impulse.
+Esta aula se baseia na segunda lei de Newton e na equação de movimento. Ela fundamenta o Centro de massa de sistemas de partículas, Forças internas e dinâmica de muitas partículas e Momento linear e impulso.

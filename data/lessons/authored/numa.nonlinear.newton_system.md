@@ -1,21 +1,21 @@
-# Newton's method for systems
+# Método de Newton para sistemas
 
-Newton's method for a system solves a linear model at each iterate and updates by its solution. The Jacobian replaces the scalar derivative.
+O método de Newton para um sistema resolve um modelo linear a cada iteração e atualiza pela sua solução. O jacobiano substitui a derivada escalar.
 
-## The step
+## O passo
 
-Solve \(J(x_k)s_k=-F(x_k)\), then set \(x_{k+1}=x_k+s_k\). The Jacobian is \(n\times n\) and changes at every step.
+Resolva \(J(x_k)s_k=-F(x_k)\), depois faça \(x_{k+1}=x_k+s_k\). O jacobiano é \(n\times n\) e muda a cada passo.
 
-## Local convergence
+## Convergência local
 
-Near a simple root the error is squared at each step. Away from a root the step can be large or the Jacobian can be singular.
+Perto de uma raiz simples, o erro é elevado ao quadrado a cada passo. Longe de uma raiz, o passo pode ser grande ou o jacobiano pode ser singular.
 
-## Cost
+## Custo
 
-Each step needs a Jacobian evaluation and a linear solve costing \(O(n^{3})\) densely. Quasi-Newton methods trade that cost for slower convergence.
+Cada passo exige uma avaliação do jacobiano e uma resolução linear que custa \(O(n^{3})\) no caso denso. Métodos quase-Newton trocam esse custo por convergência mais lenta.
 
-To check your understanding, evaluate the Jacobian, square the error and count the Jacobian entries.
+Para verificar sua compreensão, calcule o jacobiano, eleve o erro ao quadrado e conte as entradas do jacobiano.
 
-The Jacobian is the whole difficulty of Newton's method in more than one variable.
+O jacobiano é toda a dificuldade do método de Newton em mais de uma variável.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a convergir, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

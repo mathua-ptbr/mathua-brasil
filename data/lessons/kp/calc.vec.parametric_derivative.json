@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dividing the derivatives",
-    "section": "Dividing the derivatives",
+    "label": "Dividindo as derivadas",
+    "section": "Dividindo as derivadas",
     "subgoals": [
-      "Read the chain rule backwards",
-      "Compute both derivatives in t",
-      "Divide them to get the slope"
+      "Ler a regra da cadeia ao contrário",
+      "Calcular ambas as derivadas em t",
+      "Dividi-las para obter o coeficiente angular"
     ]
   },
   {
-    "label": "The slope at a point",
-    "section": "The slope at a point",
+    "label": "O coeficiente angular em um ponto",
+    "section": "A inclinação em um ponto",
     "subgoals": [
-      "Evaluate dy/dx at a given t",
-      "Compare two parameter values at one point",
-      "Detect a vertical tangent"
+      "Calcular dy/dx em um t dado",
+      "Comparar dois valores de parâmetro em um mesmo ponto",
+      "Detectar uma reta tangente vertical"
     ]
   },
   {
-    "label": "Curves a graph cannot carry",
-    "section": "Curves a graph cannot carry",
+    "label": "Curvas que um gráfico não consegue representar",
+    "section": "Curvas que um gráfico não consegue representar",
     "subgoals": [
-      "Parametrise a circle",
-      "Find where the slope is undefined",
-      "Explain why the path is still smooth"
+      "Parametrizar uma circunferência",
+      "Encontrar onde o coeficiente angular é indefinido",
+      "Explicar por que o caminho ainda é suave"
     ]
   }
 ]

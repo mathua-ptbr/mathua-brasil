@@ -1,29 +1,29 @@
 [
   {
-    "label": "Clearing below the pivot",
-    "section": "Clearing below the pivot",
+    "label": "Zerando abaixo do pivô",
+    "section": "Zerando abaixo do pivô",
     "subgoals": [
-      "Choose the pivot row",
-      "Subtract a multiple to zero an entry",
-      "Repeat for the next unknown"
+      "Escolher a linha do pivô",
+      "Subtrair um múltiplo para zerar uma entrada",
+      "Repetir para a próxima incógnita"
     ]
   },
   {
-    "label": "Worked: a two-by-two system",
-    "section": "Worked: a two-by-two system",
+    "label": "Resolvido: um sistema dois por dois",
+    "section": "Resolvido: um sistema dois por dois",
     "subgoals": [
-      "Form the multiplier",
-      "Subtract to eliminate",
-      "Back-substitute for the remaining unknown"
+      "Formar o multiplicador",
+      "Subtrair para eliminar",
+      "Fazer a substituição regressiva para a incógnita restante"
     ]
   },
   {
-    "label": "Cost and the back substitution",
-    "section": "Cost and the back substitution",
+    "label": "Custo e a substituição regressiva",
+    "section": "Custo e a substituição regressiva",
     "subgoals": [
-      "Count the operations",
-      "Note the directness",
-      "Link accuracy to the pivots"
+      "Contar as operações",
+      "Observar a objetividade",
+      "Relacionar a precisão aos pivôs"
     ]
   }
 ]

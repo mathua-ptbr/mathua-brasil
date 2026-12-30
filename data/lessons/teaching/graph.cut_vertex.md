@@ -1,19 +1,19 @@
-# Cut Vertices
+# Vértices de corte
 
-**Cut vertex:** A vertex $v$ is a cut vertex of a connected graph when deleting $v$ disconnects the remaining graph. Equivalently, some pair of vertices other than $v$ has every path between them passing through $v$.
+**Vértice de corte:** Um vértice $v$ é um vértice de corte de um grafo conexo quando a remoção de $v$ desconecta o grafo restante. De forma equivalente, algum par de vértices diferente de $v$ tem todos os caminhos entre eles passando por $v$.
 
-## Vertices whose removal disconnects
+## Vértices cuja remoção desconecta
 
-Cut vertices are the bottlenecks of a connected graph. A graph with no cut vertex is 2-connected, and every connected graph decomposes into maximal 2-connected pieces, its blocks, joined at cut vertices. Finding cut vertices is a depth-first search that tracks discovery and low values.
+Os vértices de corte são os gargalos de um grafo conexo. Um grafo sem vértice de corte é 2-conexo, e todo grafo conexo se decompõe em peças maximais 2-conexas, seus blocos, unidas nos vértices de corte. Encontrar vértices de corte é uma busca em profundidade que acompanha os valores de descoberta e low.
 
-## Worked: paths and stars
+## Resolvido: caminhos e estrelas
 
-1. The path $P_4$ has two internal vertices, and removing either splits the path, so it has 2 cut vertices.
-2. The path $P_5$ has three internal vertices, hence 3 cut vertices.
-3. The star $K_{1,4}$ has exactly one cut vertex, its centre; removing a leaf leaves the rest connected.
+1. O caminho $P_4$ tem dois vértices internos, e remover qualquer um deles divide o caminho, então ele tem 2 vértices de corte.
+2. O caminho $P_5$ tem três vértices internos, portanto 3 vértices de corte.
+3. A estrela $K_{1,4}$ tem exatamente um vértice de corte, seu centro; remover uma folha deixa o restante conexo.
 
-A cycle has no cut vertex, because removing one vertex leaves a path, which is still connected.
+Um ciclo não tem vértice de corte, pois remover um vértice deixa um caminho, que ainda é conexo.
 
-## Blocks and 2-connectivity
+## Blocos e 2-conexidade
 
-A block is a maximal subgraph with no cut vertex; every edge lies in exactly one block. A connected graph is 2-connected exactly when it has no cut vertex, which by Menger is the same as every pair of vertices having two internally disjoint paths. The block-cut tree records how the blocks meet at cut vertices.
+Um bloco é um subgrafo maximal sem vértice de corte; toda aresta pertence a exatamente um bloco. Um grafo conexo é 2-conexo exatamente quando não tem vértice de corte, o que, por Menger, é o mesmo que todo par de vértices ter dois caminhos internamente disjuntos. A árvore de blocos e cortes registra como os blocos se encontram nos vértices de corte.

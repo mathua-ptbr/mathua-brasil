@@ -1,54 +1,54 @@
-# Coherent reliability systems and structure functions
+# Sistemas de confiabilidade coerentes e funções de estrutura
 
-A reliability system combines component working states into a system working state. Coherent systems are those whose structure function is monotone: improving a component from failed to working cannot turn a working system into a failed one, a system of all failed components fails and a system of all working components works. Series and parallel configurations are the building blocks of coherent systems and their reliabilities combine under assumed independence.
+Um sistema de confiabilidade combina os estados de funcionamento dos componentes em um estado de funcionamento do sistema. Sistemas coerentes são aqueles cuja função de estrutura é monótona: melhorar um componente de falho para funcional não pode transformar um sistema funcional em um sistema falho, um sistema com todos os componentes falhos falha e um sistema com todos os componentes funcionais funciona. As configurações em série e em paralelo são os blocos de construção dos sistemas coerentes, e suas confiabilidades se combinam sob a hipótese de independência.
 
-## Definition and notation
+## Definição e notação
 
-Let components be indexed $i = 1, \dots, n$ with binary states $x_i \in \{0,1\}$, where $x_i = 1$ means component $i$ works and $x_i = 0$ means it fails. A system state is given by a Boolean structure function $\phi(x_1,\dots,x_n) \in \{0,1\}$. The system is coherent if $\phi$ is nondecreasing in each coordinate, $\phi(0,\dots,0) = 0$ and $\phi(1,\dots,1) = 1$. A minimal path set is a smallest set of components whose all working guarantees system working; a minimal cut set is a smallest set whose all failing guarantees system failure.
+Sejam os componentes indexados por $i = 1, \dots, n$ com estados binários $x_i \in \{0,1\}$, em que $x_i = 1$ significa que o componente $i$ funciona e $x_i = 0$ significa que ele falha. O estado do sistema é dado por uma função de estrutura booleana $\phi(x_1,\dots,x_n) \in \{0,1\}$. O sistema é coerente se $\phi$ é não decrescente em cada coordenada, $\phi(0,\dots,0) = 0$ e $\phi(1,\dots,1) = 1$. Um conjunto de caminho mínimo é um menor conjunto de componentes cujo funcionamento de todos garante o funcionamento do sistema; um conjunto de corte mínimo é um menor conjunto cujo falhar de todos garante a falha do sistema.
 
-Series and parallel structure functions are
-$$\phi_{\text{series}}(x) = \prod_{i=1}^{n} x_i, \qquad \phi_{\text{parallel}}(x) = 1 - \prod_{i=1}^{n}(1 - x_i).$$
-When components are independent with working probabilities $p_i$, system reliability is
-$$R_{\text{series}} = \prod_{i=1}^{n} p_i, \qquad R_{\text{parallel}} = 1 - \prod_{i=1}^{n}(1-p_i).$$
-For a two-branch series-parallel system where branch 1 has components 1 and 2 in series and branch 2 has component 3, reliability is
+As funções de estrutura em série e em paralelo são
+$$\phi_{\text{série}}(x) = \prod_{i=1}^{n} x_i, \qquad \phi_{\text{paralelo}}(x) = 1 - \prod_{i=1}^{n}(1 - x_i).$$
+Quando os componentes são independentes com probabilidades de funcionamento $p_i$, a confiabilidade do sistema é
+$$R_{\text{série}} = \prod_{i=1}^{n} p_i, \qquad R_{\text{paralelo}} = 1 - \prod_{i=1}^{n}(1-p_i).$$
+Para um sistema série-paralelo de dois ramos, em que o ramo 1 tem os componentes 1 e 2 em série e o ramo 2 tem o componente 3, a confiabilidade é
 $$R = 1 - (1 - p_1 p_2)(1 - p_3).$$
-In percent, a reliability probability $R$ corresponds to $100R$ percent.
+Em porcentagem, uma probabilidade de confiabilidade $R$ corresponde a $100R$ por cento.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Reliability formulas for combined systems assume component states are independent random variables, each component has a fixed working probability over the mission period and component failures are binary and permanent within the period. Coherence assumes monotonicity and boundary conditions on the structure function; it does not by itself imply independence or identical component probabilities.
+As fórmulas de confiabilidade para sistemas combinados supõem que os estados dos componentes são variáveis aleatórias independentes, que cada componente tem uma probabilidade de funcionamento fixa ao longo do período de missão e que as falhas dos componentes são binárias e permanentes dentro do período. A coerência supõe monotonicidade e condições de contorno sobre a função de estrutura; por si só, ela não implica independência nem probabilidades idênticas entre componentes.
 
-For a series system, the system works if and only if every component works and by independence the joint probability is the product of individual probabilities. Its minimal cut sets are the singletons: any one component failing suffices to fail the system. Its only minimal path set is all $n$ components.
+Para um sistema em série, o sistema funciona se e somente se todos os componentes funcionam e, pela independência, a probabilidade conjunta é o produto das probabilidades individuais. Seus conjuntos de corte mínimos são os conjuntos unitários: a falha de qualquer um dos componentes basta para fazer o sistema falhar. Seu único conjunto de caminho mínimo é o conjunto de todos os $n$ componentes.
 
-For a parallel system, the system fails if and only if every component fails. Independence gives failure probability $\prod_i(1-p_i)$, so reliability is one minus that product. Minimal path sets are singletons because any one working component suffices and the minimal cut set is all components.
+Para um sistema em paralelo, o sistema falha se e somente se todos os componentes falham. A independência fornece a probabilidade de falha $\prod_i(1-p_i)$, de modo que a confiabilidade é um menos esse produto. Os conjuntos de caminho mínimos são conjuntos unitários, pois o funcionamento de qualquer um dos componentes basta, e o conjunto de corte mínimo é o conjunto de todos os componentes.
 
-For the series-parallel configuration, branch 1 works with probability $p_1 p_2$ by series multiplication. The two branches operate in parallel, so failure requires branch 1 to fail and branch 2 to fail; independence of all components gives failure probability $(1-p_1p_2)(1-p_3)$ and reliability one minus failure probability. Minimal path sets are $\{1,2\}$ and $\{3\}$; minimal cut sets are $\{3\}$ combined with any one of $\{1\}$ or $\{2\}$, giving $\{1,3\}$ and $\{2,3\}$. Computing reliability by inclusion-exclusion of minimal cuts yields the same result.
+Para a configuração série-paralelo, o ramo 1 funciona com probabilidade $p_1 p_2$ pela multiplicação em série. Os dois ramos operam em paralelo, então a falha exige que o ramo 1 falhe e o ramo 2 falhe; a independência de todos os componentes fornece a probabilidade de falha $(1-p_1p_2)(1-p_3)$ e a confiabilidade é um menos a probabilidade de falha. Os conjuntos de caminho mínimos são $\{1,2\}$ e $\{3\}$; os conjuntos de corte mínimos são $\{3\}$ combinado com qualquer um de $\{1\}$ ou $\{2\}$, resultando em $\{1,3\}$ e $\{2,3\}$. Calcular a confiabilidade pela inclusão-exclusão dos cortes mínimos produz o mesmo resultado.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Identify the system logic as a monotone Boolean function, reduce it to minimal path sets or minimal cut sets, then compute probability under independence using products for series and one minus products for parallel. For a small tree of series and parallel blocks, simplify bottom-up block by block; each block's reliability becomes the effective component probability at its parent. Check boundary cases: a block with no path fails, a parallel block with any perfectly reliable component is perfectly reliable.
+Identifique a lógica do sistema como uma função booleana monótona, reduza-a a conjuntos de caminho mínimos ou a conjuntos de corte mínimos e, em seguida, calcule a probabilidade sob independência usando produtos para série e um menos produtos para paralelo. Para uma pequena árvore de blocos em série e em paralelo, simplifique de baixo para cima, bloco a bloco; a confiabilidade de cada bloco torna-se a probabilidade efetiva do componente em seu nível superior. Verifique os casos de contorno: um bloco sem caminho falha, e um bloco em paralelo com qualquer componente perfeitamente confiável é perfeitamente confiável.
 
-Worked example. A series system has three independent components with reliabilities 90, 80 and 70 percent. Its system reliability is
-$$R = 0.90 \times 0.80 \times 0.70 = 0.504 = 50.40 \text{ percent}.$$
+Exemplo resolvido. Um sistema em série tem três componentes independentes com confiabilidades de 90, 80 e 70 por cento. Sua confiabilidade de sistema é
+$$R = 0{,}90 \times 0{,}80 \times 0{,}70 = 0{,}504 = 50{,}40 \text{ por cento}.$$
 
-A parallel system has three independent components with reliabilities 50, 40 and 30 percent. Its failure probability is $0.50 \times 0.60 \times 0.70 = 0.21$, so system reliability is
-$$R = 1 - 0.21 = 0.79 = 79.00 \text{ percent}.$$
+Um sistema em paralelo tem três componentes independentes com confiabilidades de 50, 40 e 30 por cento. Sua probabilidade de falha é $0{,}50 \times 0{,}60 \times 0{,}70 = 0{,}21$, de modo que a confiabilidade do sistema é
+$$R = 1 - 0{,}21 = 0{,}79 = 79{,}00 \text{ por cento}.$$
 
-For a two-branch series-parallel system, let $p_1 = 80$ percent and $p_2 = 90$ percent be components in series on branch 1 and let $p_3 = 60$ percent be the single component on branch 2. Branch 1 reliability is $0.80 \times 0.90 = 0.72$. Then
-$$R = 1 - (1 - 0.72)(1 - 0.60) = 1 - 0.28 \times 0.40 = 1 - 0.112 = 0.888 = 88.80 \text{ percent}.$$
+Para um sistema série-paralelo de dois ramos, sejam $p_1 = 80$ por cento e $p_2 = 90$ por cento os componentes em série no ramo 1 e seja $p_3 = 60$ por cento o único componente no ramo 2. A confiabilidade do ramo 1 é $0{,}80 \times 0{,}90 = 0{,}72$. Então
+$$R = 1 - (1 - 0{,}72)(1 - 0{,}60) = 1 - 0{,}28 \times 0{,}40 = 1 - 0{,}112 = 0{,}888 = 88{,}80 \text{ por cento}.$$
 
-## Counterexample
+## Contraexemplo
 
-Independence is essential to multiplying component reliabilities in series. Suppose two components each have reliability 0.90 but fail together due to a shared power supply so their states are perfectly correlated. Then the series system works only when both work, which occurs with probability 0.90, not $0.90^2 = 0.81$. Positive dependence increases series reliability relative to the independence product while reducing parallel reliability because common-cause failure defeats redundancy.
+A independência é essencial para multiplicar as confiabilidades dos componentes em série. Suponha que dois componentes tenham cada um confiabilidade 0,90, mas falhem juntos devido a uma fonte de alimentação compartilhada, de modo que seus estados sejam perfeitamente correlacionados. Então o sistema em série funciona apenas quando ambos funcionam, o que ocorre com probabilidade 0,90, e não $0{,}90^2 = 0{,}81$. A dependência positiva aumenta a confiabilidade em série em relação ao produto de independência, ao mesmo tempo que reduz a confiabilidade em paralelo, porque a falha por causa comum anula a redundância.
 
-A second counterexample is a nonmonotone structure function such as a system that works only if exactly one of two components works (an exclusive-or configuration). It fails if both work, so improving one component from working to failed can turn a working system into a failed one; coherence fails and series-parallel reliability algebra does not apply.
+Um segundo contraexemplo é uma função de estrutura não monótona, como um sistema que funciona apenas se exatamente um de dois componentes funcionar (uma configuração ou-exclusivo). Ele falha se ambos funcionarem, então melhorar um componente de funcional para falho pode transformar um sistema funcional em um sistema falho; a coerência falha e a álgebra de confiabilidade série-paralelo não se aplica.
 
-## Common mistakes
+## Erros comuns
 
-Students frequently multiply failure probabilities for a parallel system instead of multiplying them for failure and then subtracting from one. For two components with reliabilities 0.9 and 0.9, parallel reliability is $1 - 0.1 \times 0.1 = 0.99$, not $0.1 \times 0.1 = 0.01$ or $0.9 \times 0.9 = 0.81$.
+Os estudantes frequentemente multiplicam as probabilidades de falha de um sistema em paralelo em vez de multiplicá-las para a falha e depois subtrair de um. Para dois componentes com confiabilidades 0,9 e 0,9, a confiabilidade em paralelo é $1 - 0{,}1 \times 0{,}1 = 0{,}99$, e não $0{,}1 \times 0{,}1 = 0{,}01$ nem $0{,}9 \times 0{,}9 = 0{,}81$.
 
-Another mistake applies independence formulas to components with shared environment or common-cause failures. A third confuses a minimal path set with a minimal cut set; path sets are sufficient for success while cut sets are sufficient for failure. When combining branch reliabilities, students sometimes average reliabilities of parallel branches instead of computing $1 - \prod(1-R_i)$.
+Outro erro aplica fórmulas de independência a componentes com ambiente compartilhado ou falhas por causa comum. Um terceiro confunde um conjunto de caminho mínimo com um conjunto de corte mínimo; os conjuntos de caminho são suficientes para o sucesso, enquanto os conjuntos de corte são suficientes para a falha. Ao combinar confiabilidades de ramos, os estudantes às vezes calculam a média das confiabilidades dos ramos em paralelo em vez de calcular $1 - \prod(1-R_i)$.
 
-## Related concepts
+## Conceitos relacionados
 
-Coherent systems theory underpins series and parallel reliability and $k$-out-of-$n$ systems. Birnbaum importance differentiates system reliability with respect to component reliability and fault trees combine OR and AND gates corresponding to parallel and series failure logic.
+A teoria dos sistemas coerentes sustenta a confiabilidade em série e em paralelo e os sistemas $k$-de-$n$. A importância de Birnbaum diferencia a confiabilidade do sistema em relação à confiabilidade do componente, e as árvores de falhas combinam portas OR e AND correspondentes à lógica de falha em paralelo e em série.

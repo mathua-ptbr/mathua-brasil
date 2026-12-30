@@ -1,19 +1,19 @@
-# Spherical harmonics
+# Harmônicos esféricos
 
-On the sphere the eigenfunctions of the Laplace-Beltrami operator are the spherical harmonics. Their degree and order index a finite-dimensional space whose size fixes how many independent patterns share one eigenvalue.
+Na esfera, as autofunções do operador de Laplace-Beltrami são os harmônicos esféricos. Seu grau e sua ordem indexam um espaço de dimensão finita cujo tamanho determina quantos padrões independentes compartilham um mesmo autovalor.
 
-## Separation on the sphere
+## Separação na esfera
 
-The spherical Laplacian separates into a polar equation and an azimuthal equation. The azimuthal equation is periodic, so its separation constant is an integer.
+O laplaciano esférico se separa em uma equação polar e uma equação azimutal. A equação azimutal é periódica, de modo que sua constante de separação é um número inteiro.
 
-## Degree and order
+## Grau e ordem
 
-The polar equation becomes Legendre's equation after a change of variable. Its regular solutions exist only when the separation constant has the form of a degree times the degree plus one, and the degree bounds the order.
+A equação polar se torna a equação de Legendre após uma mudança de variável. Suas soluções regulares existem apenas quando a constante de separação tem a forma de um grau multiplicado pelo grau mais um, e o grau limita a ordem.
 
-## Degeneracy
+## Degenerescência
 
-For a fixed degree the order runs over a finite symmetric range. The number of independent harmonics of that degree is therefore fixed, and it grows linearly with the degree.
+Para um grau fixo, a ordem percorre um intervalo simétrico finito. O número de harmônicos independentes desse grau é, portanto, fixo, e cresce linearmente com o grau.
 
-To check your understanding, write the spherical Laplacian, transform the polar equation and count the allowed orders.
+Para verificar sua compreensão, escreva o laplaciano esférico, transforme a equação polar e conte as ordens permitidas.
 
-The degeneracy count explains why a spherically symmetric problem produces multiplets rather than a single mode, a fact that reappears in the quantum theory of angular momentum.
+A contagem de degenerescência explica por que um problema com simetria esférica produz múltiplos em vez de um único modo, fato que reaparece na teoria quântica do momento angular.

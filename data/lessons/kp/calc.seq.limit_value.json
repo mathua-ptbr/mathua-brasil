@@ -1,29 +1,29 @@
 [
   {
-    "label": "Only the highest powers matter",
-    "section": "Only the highest powers matter",
+    "label": "Apenas as potências mais altas importam",
+    "section": "Apenas as potências mais altas importam",
     "subgoals": [
-      "Divide by the highest power",
-      "Read off the leading coefficients",
-      "See the lower terms vanish"
+      "Dividir pela potência mais alta",
+      "Ler os coeficientes principais",
+      "Ver os termos de menor grau desaparecerem"
     ]
   },
   {
-    "label": "Comparing the degrees",
-    "section": "Comparing the degrees",
+    "label": "Comparando os graus",
+    "section": "Comparando os graus",
     "subgoals": [
-      "State the equal-degree case",
-      "State the higher-numerator case",
-      "State the higher-denominator case"
+      "Enunciar o caso de graus iguais",
+      "Enunciar o caso de numerador de grau maior",
+      "Enunciar o caso de denominador de grau maior"
     ]
   },
   {
-    "label": "When the degrees differ",
-    "section": "When the degrees differ",
+    "label": "Quando os graus são diferentes",
+    "section": "Quando os graus diferem",
     "subgoals": [
-      "Explain divergence to infinity",
-      "Explain the limit of zero",
-      "Identify the finite case"
+      "Explicar a divergência para o infinito",
+      "Explicar o limite igual a zero",
+      "Identificar o caso finito"
     ]
   }
 ]

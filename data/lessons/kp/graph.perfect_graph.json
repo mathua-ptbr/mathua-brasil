@@ -1,29 +1,29 @@
 [
   {
-    "label": "Clique number equals chromatic number",
-    "section": "Clique number equals chromatic number",
+    "label": "Número de clique igual ao número cromático",
+    "section": "Número de clique igual ao número cromático",
     "subgoals": [
-      "Compare omega and chi",
-      "Check every induced subgraph",
-      "Name chordal and bipartite examples"
+      "Comparar ômega e chi",
+      "Verificar cada subgrafo induzido",
+      "Nomear exemplos cordais e bipartidos"
     ]
   },
   {
-    "label": "Worked: bipartite and odd cycles",
-    "section": "Worked: bipartite and odd cycles",
+    "label": "Resolvido: ciclos bipartidos e ímpares",
+    "section": "Resolvido: grafos bipartidos e ciclos ímpares",
     "subgoals": [
-      "See omega = chi <= 2 for bipartite",
-      "See 2 versus 3 for C_5",
-      "See the complement of C_5"
+      "Ver ômega = chi <= 2 para bipartido",
+      "Ver 2 versus 3 para C_5",
+      "Ver o complemento de C_5"
     ]
   },
   {
-    "label": "The strong perfect graph theorem",
-    "section": "The strong perfect graph theorem",
+    "label": "O teorema forte dos grafos perfeitos",
+    "section": "O teorema forte dos grafos perfeitos",
     "subgoals": [
-      "Exclude odd holes",
-      "Exclude odd antiholes",
-      "Credit the 2002 proof"
+      "Excluir buracos ímpares",
+      "Excluir antiburacos ímpares",
+      "Creditar a prova de 2002"
     ]
   }
 ]

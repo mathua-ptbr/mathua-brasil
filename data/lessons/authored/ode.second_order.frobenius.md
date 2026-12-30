@@ -1,17 +1,17 @@
-# The Frobenius method
+# O método de Frobenius
 
-The Frobenius method finds a series solution near a regular singular point. The indicial equation gives the possible exponents.
+O método de Frobenius encontra uma solução em série nas proximidades de um ponto singular regular. A equação indicial fornece os possíveis expoentes.
 
-## Find the indicial roots
+## Encontre as raízes indiciais
 
-Substitute a series with exponent r into the differential equation. The lowest power of x gives the indicial equation. Its roots r1 and r2 are the possible leading exponents.
+Substitua uma série com expoente r na equação diferencial. A menor potência de x fornece a equação indicial. Suas raízes r1 e r2 são os possíveis expoentes iniciais.
 
-## Build the recurrence
+## Construa a recorrência
 
-The next powers of x give a recurrence for the coefficients. The recurrence starts from the indicial root and determines every later coefficient. A repeated root or roots differing by an integer can require a logarithmic term.
+As potências seguintes de x fornecem uma recorrência para os coeficientes. A recorrência parte da raiz indicial e determina cada coeficiente posterior. Uma raiz repetida ou raízes que diferem por um número inteiro podem exigir um termo logarítmico.
 
-## State the solution near the singularity
+## Enuncie a solução nas proximidades da singularidade
 
-The series with the larger real part is the first solution. A second independent solution may need a logarithm or a second series. The radius of convergence reaches the next singular point.
+A série com a maior parte real é a primeira solução. Uma segunda solução independente pode precisar de um logaritmo ou de uma segunda série. O raio de convergência alcança o próximo ponto singular.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectadas a definição, a computação e a interpretação.

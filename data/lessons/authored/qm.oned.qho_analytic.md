@@ -1,47 +1,47 @@
-# Quantum harmonic oscillator analytic eigenfunctions
+# Autofunções analíticas do oscilador harmônico quântico
 
-Any smooth potential energy minimum $V(x)$ is locally quadratic around equilibrium: $V(x) \approx V(x_0) + \frac{1}{2}m\omega^2(x - x_0)^2$. This universality makes the quantum harmonic oscillator (QHO) the primary model of molecular vibrations, crystal phonons, trapped ions and quantized electromagnetic modes. Solving the TISE via Frobenius power series forces termination into Hermite polynomials $H_n(\xi)$ times a Gaussian envelope, producing equally spaced energy levels $E_n = (n + \frac{1}{2})\hbar\omega$ ($n = 0, 1, 2, \dots$) with irreducible zero-point energy $\frac{1}{2}\hbar\omega$.
+Qualquer mínimo suave de energia potencial $V(x)$ é localmente quadrático em torno do equilíbrio: $V(x) \approx V(x_0) + \frac{1}{2}m\omega^2(x - x_0)^2$. Essa universalidade faz do oscilador harmônico quântico (OHQ) o modelo principal de vibrações moleculares, fônons em cristais, íons aprisionados e modos eletromagnéticos quantizados. Resolver a equação de Schrödinger independente do tempo (ESIT) por séries de potências de Frobenius força o truncamento em polinômios de Hermite $H_n(\xi)$ multiplicados por um envelope gaussiano, produzindo níveis de energia igualmente espaçados $E_n = (n + \frac{1}{2})\hbar\omega$ ($n = 0, 1, 2, \dots$) com energia de ponto zero irredutível $\frac{1}{2}\hbar\omega$.
 
-## Characteristic length scale and dimensionless TISE
+## Escala de comprimento característica e ESIT adimensional
 
-Defining oscillator length $x_0 = \sqrt{\hbar/(m\omega)}$ and $\xi = x/x_0$ casts the TISE as $\psi''(\xi) + (\varepsilon - \xi^2)\psi(\xi) = 0$ with $\varepsilon = 2E/(\hbar\omega)$. Factoring out the asymptotic Gaussian $e^{-\xi^2/2}$ leaves Hermite's equation $h'' - 2\xi h' + (\varepsilon - 1)h = 0$.
+Definindo o comprimento do oscilador $x_0 = \sqrt{\hbar/(m\omega)}$ e $\xi = x/x_0$, a ESIT se escreve como $\psi''(\xi) + (\varepsilon - \xi^2)\psi(\xi) = 0$ com $\varepsilon = 2E/(\hbar\omega)$. Fatorando a gaussiana assintótica $e^{-\xi^2/2}$, resta a equação de Hermite $h'' - 2\xi h' + (\varepsilon - 1)h = 0$.
 
-## Hermite polynomials, nodes and parity
+## Polinômios de Hermite, nós e paridade
 
-Normalizability forces $\varepsilon - 1 = 2n$ ($n = 0, 1, 2, \dots$), reducing $h(\xi)$ to the $n$-th Hermite polynomial $H_n(\xi)$ ($H_0 = 1$, $H_1 = 2\xi$, $H_2 = 4\xi^2 - 2$, $H_3 = 8\xi^3 - 12\xi$). Eigenstate $\psi_n$ has parity $(-1)^n$ and exactly $n$ real nodes.
+A normalizabilidade força $\varepsilon - 1 = 2n$ ($n = 0, 1, 2, \dots$), reduzindo $h(\xi)$ ao $n$-ésimo polinômio de Hermite $H_n(\xi)$ ($H_0 = 1$, $H_1 = 2\xi$, $H_2 = 4\xi^2 - 2$, $H_3 = 8\xi^3 - 12\xi$). O autoestado $\psi_n$ tem paridade $(-1)^n$ e exatamente $n$ nós reais.
 
-## Equally spaced spectrum and turning points
+## Espectro igualmente espaçado e pontos de retorno
 
-Every adjacent pair of QHO levels is separated by $\Delta E = \hbar\omega$. Classical turning points where $E_n = \frac{1}{2}m\omega^2 x_{\text{tp}}^2$ sit at $x_{\text{tp}} = \pm x_0\sqrt{2n + 1}$; beyond $|x| > x_{\text{tp}}$, Gaussian tails extend into the classically forbidden region ($15.7\%$ of ground-state probability lies outside $\pm x_0$).
+Cada par adjacente de níveis do OHQ é separado por $\Delta E = \hbar\omega$. Os pontos de retorno clássicos, onde $E_n = \frac{1}{2}m\omega^2 x_{\text{tp}}^2$, ficam em $x_{\text{tp}} = \pm x_0\sqrt{2n + 1}$; além de $|x| > x_{\text{tp}}$, as caudas gaussianas se estendem para a região classicamente proibida ($15,7\%$ da probabilidade do estado fundamental está fora de $\pm x_0$).
 
-## Definition
+## Definição
 
-For $V(x) = \frac{1}{2}m\omega^2 x^2$ ($m > 0$ in $\mathrm{kg}$; $\omega > 0$ in $\mathrm{rad/s}$), set $x_0 = \sqrt{\hbar/(m\omega)}$ ($\mathrm{m}$, dimension $L$) and $\xi = x/x_0$. For $n = 0, 1, 2, \dots$:
+Para $V(x) = \frac{1}{2}m\omega^2 x^2$ ($m > 0$ em $\mathrm{kg}$; $\omega > 0$ em $\mathrm{rad/s}$), tome $x_0 = \sqrt{\hbar/(m\omega)}$ ($\mathrm{m}$, dimensão $L$) e $\xi = x/x_0$. Para $n = 0, 1, 2, \dots$:
 $$E_n = \left(n + \frac{1}{2}\right)\hbar\omega, \qquad \psi_n(x) = \frac{1}{\sqrt{2^n n!\sqrt{\pi}\,x_0}}\,H_n\!\left(\frac{x}{x_0}\right)e^{-x^2/(2x_0^2)},$$
 $$x_{\text{tp},n} = x_0\sqrt{2n + 1}, \qquad \sigma_{x,n} = x_0\sqrt{n + \frac{1}{2}}.$$
 
-## Derivation
+## Dedução
 
-Substitute $\psi(\xi) = h(\xi)e^{-\xi^2/2}$ into $\psi'' + (\varepsilon - \xi^2)\psi = 0$ to cancel $\xi^2 h$, leaving $h'' - 2\xi h' + (\varepsilon - 1)h = 0$. Expanding $h(\xi) = \sum_{j=0}^\infty a_j \xi^j$ yields the recursion
+Substitua $\psi(\xi) = h(\xi)e^{-\xi^2/2}$ em $\psi'' + (\varepsilon - \xi^2)\psi = 0$ para cancelar $\xi^2 h$, restando $h'' - 2\xi h' + (\varepsilon - 1)h = 0$. Expandindo $h(\xi) = \sum_{j=0}^\infty a_j \xi^j$, obtém-se a recorrência
 $$a_{j+2} = \frac{2j + 1 - \varepsilon}{(j + 1)(j + 2)}\,a_j.$$
-A non-terminating series obeys $a_{j+2}/a_j \sim 2/j$ like $e^{+\xi^2}$, making $\psi \sim e^{+\xi^2/2}$ diverge. Truncation at degree $n$ demands $\varepsilon = 2n + 1$, fixing $E_n = (n + \frac{1}{2})\hbar\omega$ and yielding $H_n(\xi)$.
+Uma série que não termina obedece $a_{j+2}/a_j \sim 2/j$ como $e^{+\xi^2}$, fazendo $\psi \sim e^{+\xi^2/2}$ divergir. O truncamento no grau $n$ exige $\varepsilon = 2n + 1$, fixando $E_n = (n + \frac{1}{2})\hbar\omega$ e produzindo $H_n(\xi)$.
 
-## Worked example
+## Exemplo resolvido
 
-A vibrating molecule has $\hbar\omega = 0.24\,\mathrm{eV}$ and $x_0 = 0.010\,\mathrm{nm}$. Find $E_0$, $E_4$, $x_{\text{tp},4}$ and $\sigma_{x,4}$.
+Uma molécula vibrante tem $\hbar\omega = 0,24\,\mathrm{eV}$ e $x_0 = 0,010\,\mathrm{nm}$. Encontre $E_0$, $E_4$, $x_{\text{tp},4}$ e $\sigma_{x,4}$.
 
-1. Zero-point and $n = 4$ energies: $E_0 = 0.5(0.24) = 0.12\,\mathrm{eV}$ and $E_4 = 4.5(0.24) = 1.08\,\mathrm{eV}$. Unit check: $\mathrm{eV}$.
-2. Turning point: $x_{\text{tp},4} = 0.010\sqrt{2(4) + 1} = 0.030\,\mathrm{nm}$.
-3. Position spread: $\sigma_{x,4} = 0.010\sqrt{4.5} \approx 0.0212\,\mathrm{nm}$.
+1. Energias de ponto zero e $n = 4$: $E_0 = 0,5(0,24) = 0,12\,\mathrm{eV}$ e $E_4 = 4,5(0,24) = 1,08\,\mathrm{eV}$. Verificação de unidade: $\mathrm{eV}$.
+2. Ponto de retorno: $x_{\text{tp},4} = 0,010\sqrt{2(4) + 1} = 0,030\,\mathrm{nm}$.
+3. Dispersão de posição: $\sigma_{x,4} = 0,010\sqrt{4,5} \approx 0,0212\,\mathrm{nm}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $n \to \infty$, the envelope of $|\psi_n|^2$ peaks near $\pm x_{\text{tp}}$, matching classical dwell density $[\pi\sqrt{x_{\text{tp}}^2 - x^2}]^{-1}$. As $\hbar \to 0$, $E_0 \to 0$ and the spectrum becomes continuous. Real molecular bonds soften at large stretch (Morse anharmonicity), shrinking high vibrational spacings toward dissociation.
+Quando $n \to \infty$, o envelope de $|\psi_n|^2$ atinge máximos próximos de $\pm x_{\text{tp}}$, coincidindo com a densidade de permanência clássica $[\pi\sqrt{x_{\text{tp}}^2 - x^2}]^{-1}$. Quando $\hbar \to 0$, $E_0 \to 0$ e o espectro se torna contínuo. Ligações moleculares reais amolecem em grandes alongamentos (anarmonicidade de Morse), reduzindo os espaçamentos vibracionais elevados em direção à dissociação.
 
-### Common mistake
+### Erro comum
 
-Students often start the QHO index at $n = 1$ (as in the infinite well) or set $E_0 = 0$. The harmonic oscillator starts at $n = 0$ with 0 nodes and nonzero zero-point energy $\frac{1}{2}\hbar\omega$.
+Os estudantes frequentemente começam o índice do OHQ em $n = 1$ (como no poço infinito) ou fazem $E_0 = 0$. O oscilador harmônico começa em $n = 0$ com 0 nós e energia de ponto zero não nula $\frac{1}{2}\hbar\omega$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Infinite square well and quantized energies and Simple harmonic oscillator dynamics. It leads directly to Creation and annihilation ladder operators.
+Esta aula se apoia em Poço quadrado infinito e energias quantizadas e Dinâmica do oscilador harmônico simples. Ela leva diretamente a Operadores de criação e aniquilação (escada).

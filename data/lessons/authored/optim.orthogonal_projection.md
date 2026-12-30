@@ -1,21 +1,21 @@
-# Orthogonal projection
+# Projeção ortogonal
 
-The orthogonal projection returns the closest point of a set to a given point. For a convex set it is unique and nonexpansive.
+A projeção ortogonal retorna o ponto de um conjunto mais próximo de um ponto dado. Para um conjunto convexo, ela é única e não expansiva.
 
-## The definition
+## A definição
 
-The projection minimises the distance to the input over the set. The residual is orthogonal to every feasible direction at the projection.
+A projeção minimiza a distância até a entrada sobre o conjunto. O resíduo é ortogonal a toda direção viável na projeção.
 
-## A convex set
+## Um conjunto convexo
 
-For a convex set the projection is unique. A nonconvex set can have several nearest points and the projection may jump as the input moves.
+Para um conjunto convexo, a projeção é única. Um conjunto não convexo pode ter vários pontos mais próximos, e a projeção pode saltar conforme a entrada se move.
 
-## Nonexpansiveness
+## Não expansividade
 
-Projections onto convex sets never increase distances between points. That property is what makes projected methods stable.
+Projeções sobre conjuntos convexos nunca aumentam as distâncias entre pontos. Essa propriedade é o que torna os métodos projetados estáveis.
 
-To check your understanding, project a point, project onto a convex set and compare two projections.
+Para verificar seu entendimento, projete um ponto, projete sobre um conjunto convexo e compare duas projeções.
 
-Projection is how a constrained step becomes feasible without a constrained solve.
+A projeção é como um passo com restrição se torna viável sem uma resolução com restrição.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

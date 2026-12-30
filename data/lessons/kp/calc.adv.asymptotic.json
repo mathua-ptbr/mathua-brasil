@@ -1,29 +1,29 @@
 [
   {
-    "label": "The meaning of an asymptotic series",
-    "section": "The meaning of an asymptotic series",
+    "label": "O significado de uma série assintótica",
+    "section": "O significado de uma série assintótica",
     "subgoals": [
-      "Compare the remainder with the last term",
-      "Allow divergence",
-      "Locate the best truncation"
+      "Comparar o resto com o último termo",
+      "Permitir divergência",
+      "Localizar o melhor truncamento"
     ]
   },
   {
-    "label": "Integrating by parts repeatedly",
-    "section": "Integrating by parts repeatedly",
+    "label": "Integrar por partes repetidamente",
+    "section": "Integrando por partes repetidamente",
     "subgoals": [
-      "Integrate once",
-      "Collect the factorial",
-      "See the terms grow"
+      "Integrar uma vez",
+      "Coletar o fatorial",
+      "Ver os termos crescerem"
     ]
   },
   {
-    "label": "A worked expansion",
-    "section": "A worked expansion",
+    "label": "Uma expansão resolvida",
+    "section": "Uma expansão desenvolvida",
     "subgoals": [
-      "Evaluate the prefactor",
-      "Add successive corrections",
-      "Compare with the true value"
+      "Calcular o fator inicial",
+      "Adicionar correções sucessivas",
+      "Comparar com o valor verdadeiro"
     ]
   }
 ]

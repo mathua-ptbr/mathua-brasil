@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: differentiating back to an ODE",
-    "section": "Worked: differentiating back to an ODE",
+    "label": "Resolvido: diferenciando de volta para uma EDO",
+    "section": "Resolvido: derivando de volta para uma EDO",
     "subgoals": [
-      "Differentiate to y' = 2y",
-      "Read y(0) = 1 from x = 0",
-      "Solve to y = e^{2x} and y(1) = e^2"
+      "Derivar para y' = 2y",
+      "Ler y(0) = 1 a partir de x = 0",
+      "Resolver para y = e^{2x} e y(1) = e^2"
     ]
   },
   {
-    "label": "Worked: Picard iterates converge",
-    "section": "Worked: Picard iterates converge",
+    "label": "Resolvido: iteradas de Picard convergem",
+    "section": "Resolvido: as iteradas de Picard convergem",
     "subgoals": [
-      "Iterate 1 to 1 + x",
-      "Iterate again to 1 + x + x^2/2",
-      "Recognize the exponential series"
+      "Iterar 1 para 1 + x",
+      "Iterar novamente para 1 + x + x^2/2",
+      "Reconhecer a série exponencial"
     ]
   },
   {
-    "label": "Resolvent and Laplace routes",
-    "section": "Resolvent and Laplace routes",
+    "label": "Rotas via resolvente e Laplace",
+    "section": "Resolvente e caminhos via Laplace",
     "subgoals": [
-      "Sum kernels into the resolvent",
-      "Route convolution kernels through Laplace",
-      "Pick differentiate vs iterate vs transform"
+      "Somar núcleos no resolvente",
+      "Encaminhar núcleos de convolução por Laplace",
+      "Escolher entre diferenciar, iterar ou transformar"
     ]
   }
 ]

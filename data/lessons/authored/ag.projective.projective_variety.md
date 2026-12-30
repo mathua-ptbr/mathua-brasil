@@ -1,29 +1,29 @@
-# Projective varieties
+# Variedades projetivas
 
-A projective variety is an irreducible closed subset of projective space. Unlike an affine variety it has no missing points at infinity, so projective curves and surfaces enjoy strong finiteness properties such as Bezout's theorem and completeness. Its homogeneous coordinate ring carries one more dimension than the variety because it also records the scaling direction through the affine cone over the variety.
+Uma variedade projetiva é um subconjunto fechado irredutível do espaço projetivo. Diferentemente de uma variedade afim, ela não tem pontos faltantes no infinito, de modo que curvas e superfícies projetivas gozam de fortes propriedades de finitude, como o teorema de Bézout e a completude. Seu anel de coordenadas homogêneo carrega uma dimensão a mais do que a variedade porque também registra a direção de escala por meio do cone afim sobre a variedade.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be an algebraically closed field and let $I\subset S=k[x_0,\dots,x_n]$ be a homogeneous radical saturated ideal with $V_h(I)\neq\emptyset$ and $S/I$ a domain. The projective variety associated with $I$ is
-$$X=V_h(I)=\{[x]\in\mathbb{P}^n_k:F(x)=0\text{ for all homogeneous }F\in I\},$$
-with the Zariski topology whose closed sets are intersections with zero sets of homogeneous ideals.
+Seja $k$ um corpo algebricamente fechado e seja $I\subset S=k[x_0,\dots,x_n]$ um ideal homogêneo, radical e saturado com $V_h(I)\neq\emptyset$ e $S/I$ um domínio. A variedade projetiva associada a $I$ é
+$$X=V_h(I)=\{[x]\in\mathbb{P}^n_k:F(x)=0\text{ para todo }F\text{ homogêneo em }I\},$$
+com a topologia de Zariski cujos conjuntos fechados são interseções com conjuntos de zeros de ideais homogêneos.
 
-**Definition.** The homogeneous coordinate ring of $X$ is $S(X)=S/I(X)$, where $I(X)$ is the homogeneous ideal of all homogeneous polynomials vanishing on $X$. The dimension of $X$ is the maximum length $d$ of a chain of nonempty irreducible closed subsets $X_0\subsetneq X_1\subsetneq\dots\subsetneq X_d=X$. Equivalently $\dim X=\dim S(X)-1$ by the principal ideal theorem for the affine cone.
+**Definição.** O anel de coordenadas homogêneo de $X$ é $S(X)=S/I(X)$, onde $I(X)$ é o ideal homogêneo de todos os polinômios homogêneos que se anulam em $X$. A dimensão de $X$ é o comprimento máximo $d$ de uma cadeia de subconjuntos fechados irredutíveis não vazios $X_0\subsetneq X_1\subsetneq\dots\subsetneq X_d=X$. Equivalentemente, $\dim X=\dim S(X)-1$ pelo teorema do ideal principal para o cone afim.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $X\subset\mathbb{P}^n_k$ be a projective variety cut out by a homogeneous ideal $I$ of height $c$. Then every minimal prime component of $X$ has dimension $n-c$, and the coordinate ring $S(X)$ is a finitely generated graded domain whose graded pieces are finite dimensional. If $X$ is irreducible and defined by $r$ equations forming a regular sequence of homogeneous degrees $d_1,\dots,d_r$, then $\dim X=n-r$ and the Hilbert polynomial leading coefficient is proportional to the product of the degrees.
+**Teorema.** Seja $X\subset\mathbb{P}^n_k$ uma variedade projetiva definida por um ideal homogêneo $I$ de altura $c$. Então toda componente prima minimal de $X$ tem dimensão $n-c$, e o anel de coordenadas $S(X)$ é um domínio graduado finitamente gerado cujas partes graduadas têm dimensão finita. Se $X$ é irredutível e definida por $r$ equações que formam uma sequência regular de graus homogêneos $d_1,\dots,d_r$, então $\dim X=n-r$ e o coeficiente líder do polinômio de Hilbert é proporcional ao produto dos graus.
 
-**Proof sketch.** The affine cone $C(X)=\{x\in k^{n+1}:F(x)=0\text{ for all }F\in I\}$ has coordinate ring $S(X)$ and is a domain when $S(X)$ is a domain. Its Krull dimension equals $\dim S(X)$, and projectivizing removes the one-dimensional scaling direction, which lowers the dimension by one. Hence $\dim X=\dim C(X)-1$. For a complete intersection of $r$ homogeneous equations in $n+1$ affine variables, Krull's height theorem gives $\dim C(X)=n+1-r$, so $\dim X=n-r$. The degree statement follows from the leading term of the Hilbert series $\prod_{i=1}^r(1-t^{d_i})/(1-t)^{n+1}$. This derivation explains the exact dimension shift between projective and affine cones.
+**Esboço da demonstração.** O cone afim $C(X)=\{x\in k^{n+1}:F(x)=0\text{ para todo }F\in I\}$ tem anel de coordenadas $S(X)$ e é um domínio quando $S(X)$ é um domínio. Sua dimensão de Krull é igual a $\dim S(X)$, e a projetivização remove a direção de escala unidimensional, o que diminui a dimensão em uma unidade. Logo $\dim X=\dim C(X)-1$. Para uma interseção completa de $r$ equações homogêneas em $n+1$ variáveis afins, o teorema da altura de Krull fornece $\dim C(X)=n+1-r$, de modo que $\dim X=n-r$. A afirmação sobre o grau decorre do termo líder da série de Hilbert $\prod_{i=1}^r(1-t^{d_i})/(1-t)^{n+1}$. Essa dedução explica o deslocamento exato de dimensão entre os cones projetivo e afim.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** The projective line $\mathbb{P}^1_k\subset\mathbb{P}^1_k$ is defined by the zero ideal and has dimension 1. A single point $P=[1:0:1]\in\mathbb{P}^2_k$ is the projective variety cut out by the two independent homogeneous linear forms $x_1=0$ and $x_0-x_2=0$, whose common zero locus has dimension $2-2=0$. In homogeneous coordinates the point satisfies $x_1=0$ and $x_0=x_2$, so every representative is a nonzero multiple of $(1,0,1)$.
+**Exemplo resolvido.** A reta projetiva $\mathbb{P}^1_k\subset\mathbb{P}^1_k$ é definida pelo ideal nulo e tem dimensão 1. Um único ponto $P=[1:0:1]\in\mathbb{P}^2_k$ é a variedade projetiva definida pelas duas formas lineares homogêneas independentes $x_1=0$ e $x_0-x_2=0$, cujo lugar de zeros comum tem dimensão $2-2=0$. Em coordenadas homogêneas, o ponto satisfaz $x_1=0$ e $x_0=x_2$, de modo que todo representante é um múltiplo não nulo de $(1,0,1)$.
 
-**Counterexample.** The affine line $\mathbb{A}^1_k$ is not a projective variety in the naive sense of being a closed subset of some $\mathbb{P}^n$ isomorphic to $\mathbb{A}^1$. Any closed subset of $\mathbb{P}^1$ is either finite or all of $\mathbb{P}^1$ because every nonzero homogeneous polynomial in two variables has only finitely many projective roots. The missing point at infinity cannot be restored inside $\mathbb{P}^1$, so $\mathbb{A}^1$ is not complete in the same way as a projective variety.
+**Contraexemplo.** A reta afim $\mathbb{A}^1_k$ não é uma variedade projetiva no sentido ingênuo de ser um subconjunto fechado de algum $\mathbb{P}^n$ isomorfo a $\mathbb{A}^1$. Qualquer subconjunto fechado de $\mathbb{P}^1$ é finito ou é todo o $\mathbb{P}^1$, pois todo polinômio homogêneo não nulo em duas variáveis tem apenas um número finito de raízes projetivas. O ponto faltante no infinito não pode ser restaurado dentro de $\mathbb{P}^1$, de modo que $\mathbb{A}^1$ não é completa da mesma forma que uma variedade projetiva.
 
-**Common mistake.** Students often announce that the dimension of a projective curve defined by one homogeneous equation in $\mathbb{P}^2$ is 2 because the coordinate ring has three variables before imposing one relation. The affine cone has dimension $3-1=2$, but the projective curve has dimension 1 after projectivization. Always subtract one from the affine cone dimension, so a plane curve in $\mathbb{P}^2$ is one-dimensional.
+**Erro comum.** Os estudantes frequentemente afirmam que a dimensão de uma curva projetiva definida por uma equação homogênea em $\mathbb{P}^2$ é 2 porque o anel de coordenadas tem três variáveis antes de impor uma relação. O cone afim tem dimensão $3-1=2$, mas a curva projetiva tem dimensão 1 após a projetivização. Subtraia sempre uma unidade da dimensão do cone afim, de modo que uma curva plana em $\mathbb{P}^2$ é unidimensional.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on projective space, homogeneous ideals and affine dimension. It leads to Bezout's theorem, curves and their genus and projective embeddings such as the Segre and Veronese maps.
+Esta aula se baseia em espaço projetivo, ideais homogêneos e dimensão afim. Ela conduz ao teorema de Bézout, a curvas e seu gênero e a mergulhos projetivos como as aplicações de Segre e de Veronese.

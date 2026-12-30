@@ -1,26 +1,25 @@
-# Universal covering spaces
+# Recobrimentos universais
 
-## Lifting Paths
+## Levantamento de caminhos
 
-A covering map is a local homeomorphism with evenly covered fibres. Paths and homotopies lift uniquely once a starting point is chosen. This lifting property is the technical heart of covering space theory and the reason covering spaces compute fundamental groups.
+Um recobrimento é um homeomorfismo local com fibras uniformemente recobertas. Caminhos e homotopias se levantam de forma única assim que se escolhe um ponto inicial. Essa propriedade de levantamento é o coração técnico da teoria dos recobrimentos e a razão pela qual os recobrimentos calculam grupos fundamentais.
 
-The circle is the model case. The map from the real line to the circle sending t to the point at angle 2 pi t is a covering. A path in the circle lifts to a path in the line, and the endpoint records the winding number.
+A circunferência é o caso modelo. A aplicação da reta real na circunferência que leva t ao ponto de ângulo 2 pi t é um recobrimento. Um caminho na circunferência se levanta a um caminho na reta, e o ponto final registra o número de voltas.
 
-Lifting is unique for a fixed starting point. That uniqueness turns the set of lifts into a discrete fibre and gives a bijection between the fibre and the fundamental group under suitable hypotheses.
+O levantamento é único para um ponto inicial fixado. Essa unicidade transforma o conjunto dos levantamentos em uma fibra discreta e dá uma bijeção entre a fibra e o grupo fundamental sob hipóteses adequadas.
 
-## The Universal Cover
+## O recobrimento universal
 
-A universal cover is a simply connected covering space. It exists whenever the space is connected, locally path connected and semilocally simply connected. The universal cover of the circle is the real line, and the universal cover of the torus is the plane.
+Um recobrimento universal é um recobrimento simplesmente conexo. Ele existe sempre que o espaço é conexo, localmente conexo por caminhos e semilocalmente simplesmente conexo. O recobrimento universal da circunferência é a reta real, e o recobrimento universal do toro é o plano.
 
-The universal cover is unique up to homeomorphism over the base. Its group of deck transformations is isomorphic to the fundamental group of the base. The cover is regular, and every other connected cover is a quotient of it by a subgroup.
+O recobrimento universal é único a menos de homeomorfismo sobre a base. Seu grupo de transformações de recobrimento é isomorfo ao grupo fundamental da base. O recobrimento é regular, e todo outro recobrimento conexo é um quociente dele por um subgrupo.
 
-The sphere covers the real projective plane with two sheets. The plane covers the torus with infinitely many sheets. These examples show how the fibre size records the index of the corresponding subgroup.
+A esfera recobre o plano projetivo real com duas folhas. O plano recobre o toro com infinitas folhas. Esses exemplos mostram como o tamanho da fibra registra o índice do subgrupo correspondente.
 
-## Deck Transformations
+## Transformações de recobrimento
 
-A deck transformation is a homeomorphism of the cover that commutes with the covering map. Deck transformations form a group under composition, and for the universal cover that group is the fundamental group of the base.
+Uma transformação de recobrimento é um homeomorfismo do recobrimento que comuta com a aplicação de recobrimento. As transformações de recobrimento formam um grupo sob composição, e, para o recobrimento universal, esse grupo é o grupo fundamental da base.
 
-The action of the deck group is free and properly discontinuous when the cover is universal. The quotient by the action recovers the base. This gives a dictionary between connected covers, subgroups of the fundamental group and actions of the group.
+A ação do grupo de recobrimento é livre e propriamente descontínua quando o recobrimento é universal. O quociente pela ação recupera a base. Isso dá um dicionário entre recobrimentos conexos, subgrupos do grupo fundamental e ações do grupo.
 
-Computing the deck group is often the quickest route to the fundamental group. For the circle the deck group is the integers, acting by translation. For the torus it is the integer lattice acting by translation on the plane.
-
+Calcular o grupo de recobrimento costuma ser o caminho mais rápido para o grupo fundamental. Para a circunferência, o grupo de recobrimento é os inteiros, agindo por translação. Para o toro, é a rede inteira agindo por translação no plano.

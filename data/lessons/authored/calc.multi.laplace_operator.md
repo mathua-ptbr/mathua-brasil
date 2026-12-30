@@ -1,27 +1,27 @@
-# The Laplacian
+# O Laplaciano
 
-The Laplacian of a scalar field is the sum of its pure second partial derivatives.
+O Laplaciano de um campo escalar é a soma de suas derivadas parciais segundas puras.
 
-## The sum of second partials
+## A soma das derivadas parciais segundas
 
-The two-dimensional Laplacian is \(f_{xx}+f_{yy}\), written \(\Delta f\), with a third term \(f_{zz}\) in three dimensions.
+O Laplaciano bidimensional é \(f_{xx}+f_{yy}\), escrito \(\Delta f\), com um terceiro termo \(f_{zz}\) em três dimensões.
 
-Each term differentiates in one variable and holds the others fixed. A value above its surrounding average has a negative Laplacian.
+Cada termo deriva em uma variável e mantém as outras fixas. Um valor acima da média ao seu redor tem Laplaciano negativo.
 
-For \(f(x,y)=x^{3}y^{2}\) the second derivatives are \(6xy^{2}\) and \(2x^{3}\), so at \((1,2)\) the sum is 24 plus 2, which is 26.
+Para \(f(x,y)=x^{3}y^{2}\) as derivadas segundas são \(6xy^{2}\) e \(2x^{3}\), então em \((1,2)\) a soma é 24 mais 2, que é 26.
 
-## The Laplacian in polar coordinates
+## O Laplaciano em coordenadas polares
 
-In polar coordinates the sum becomes \(f_{rr}+\frac{1}{r}f_{r}+\frac{1}{r^{2}}f_{\theta\theta}\).
+Em coordenadas polares a soma se torna \(f_{rr}+\frac{1}{r}f_{r}+\frac{1}{r^{2}}f_{\theta\theta}\).
 
-The middle term carries the curvature of the coordinate lines, so a radial function still has a nonzero Laplacian. For \(f=r^{2}\) the formula gives 2 plus 2, which is 4, matching \(\Delta(x^{2}+y^{2})\).
+O termo do meio carrega a curvatura das linhas coordenadas, então uma função radial ainda tem Laplaciano não nulo. Para \(f=r^{2}\) a fórmula dá 2 mais 2, que é 4, coincidindo com \(\Delta(x^{2}+y^{2})\).
 
-For \(f=\ln r\) the terms cancel and the Laplacian is zero at every radius.
+Para \(f=\ln r\) os termos se cancelam e o Laplaciano é zero em todo raio.
 
-## A worked computation
+## Um cálculo resolvido
 
-Take the upward bowl \(f(x,y)=x^{2}+3y^{2}\), whose second derivatives are 2 and 6.
+Tome a tigela voltada para cima \(f(x,y)=x^{2}+3y^{2}\), cujas derivadas segundas são 2 e 6.
 
-The Laplacian is their sum, so it is 8 at every point. At \((2,1)\) the value is still 8. The function \(x^{2}-y^{2}\) is harmonic instead, since 2 and -2 cancel.
+O Laplaciano é a soma delas, então é 8 em todo ponto. Em \((2,1)\) o valor ainda é 8. A função \(x^{2}-y^{2}\) é harmônica, em vez disso, já que 2 e -2 se cancelam.
 
-The Laplacian is the divergence of the gradient, which is why it governs every quantity that spreads out.
+O Laplaciano é o divergente do gradiente, e é por isso que ele governa toda grandeza que se espalha.

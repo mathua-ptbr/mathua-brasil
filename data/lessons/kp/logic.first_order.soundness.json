@@ -1,29 +1,29 @@
 [
   {
-    "label": "Syntactic derivations, axioms and inference rules",
-    "section": "Syntactic derivations, axioms and inference rules",
+    "label": "Derivações sintáticas, axiomas e regras de inferência",
+    "section": "Derivações sintáticas, axiomas e regras de inferência",
     "subgoals": [
-      "Compute leaf counts and total node counts in a derivation tree from modus ponens and unary rule counts",
-      "Identify logical axioms, premises and inference rules applied at each step of a formal derivation",
-      "Check syntactic side conditions such as free-for substitution and non-free eigenvariables"
+      "Calcular a contagem de folhas e o número total de nós em uma árvore de derivação a partir de modus ponens e contagens de regras unárias",
+      "Identificar axiomas lógicos, premissas e regras de inferência aplicadas em cada passo de uma derivação formal",
+      "Verificar condições laterais sintáticas, como substituição livre para e variáveis próprias não livres"
     ]
   },
   {
-    "label": "Soundness by induction on derivation length",
-    "section": "Soundness by induction on derivation length",
+    "label": "Correção por indução no comprimento da derivação",
+    "section": "Correção por indução no comprimento da derivação",
     "subgoals": [
-      "Verify that a candidate inference rule preserves semantic consequence across all structures and assignments",
-      "Trace the base and inductive cases in the proof of soundness for Hilbert or natural-deduction systems",
-      "Explain why omitting the eigenvariable or free-for side condition breaks the inductive step"
+      "Verificar que uma regra de inferência candidata preserva a consequência semântica em todas as estruturas e atribuições",
+      "Acompanhar os casos base e indutivo na prova de correção para sistemas de Hilbert ou de dedução natural",
+      "Explicar por que omitir a condição lateral de variável própria ou de substituição livre quebra o passo indutivo"
     ]
   },
   {
-    "label": "Independence proofs and consistency via models",
-    "section": "Independence proofs and consistency via models",
+    "label": "Provas de independência e consistência por meio de modelos",
+    "section": "Provas de independência e consistência via modelos",
     "subgoals": [
-      "Deduce syntactic consistency of a theory from the existence of a single satisfying model",
-      "Prove independence of a sentence from axioms by constructing countermodels of both the sentence and its negation",
-      "Count finite truth-table or relational models that witness soundness failure of an invalid rule"
+      "Deduzir a consistência sintática de uma teoria a partir da existência de um único modelo que a satisfaz",
+      "Provar a independência de uma sentença em relação a axiomas construindo contra-modelos tanto da sentença quanto de sua negação",
+      "Contar tabelas-verdade finitas ou modelos relacionais que testemunham a falha de correção de uma regra inválida"
     ]
   }
 ]

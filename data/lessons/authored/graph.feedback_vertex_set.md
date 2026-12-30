@@ -1,13 +1,13 @@
-# Minimum feedback vertex sets
+# Conjuntos mínimos de retroalimentação de vértices
 
-## Breaking every cycle
+## Quebrando todos os ciclos
 
-A feedback vertex set is a set of vertices whose removal leaves a forest. A minimum feedback vertex set has the smallest possible size. Every cycle must lose at least one vertex. In a disjoint union of cycles, one vertex from each cycle is necessary and sufficient. Three disjoint cycles therefore need three vertices.
+Um conjunto de retroalimentação de vértices é um conjunto de vértices cuja remoção deixa uma floresta. Um conjunto mínimo de retroalimentação de vértices tem o menor tamanho possível. Todo ciclo deve perder pelo menos um vértice. Em uma união disjunta de ciclos, um vértice de cada ciclo é necessário e suficiente. Três ciclos disjuntos, portanto, precisam de três vértices.
 
-## Testing a proposed set
+## Testando um conjunto proposto
 
-Remove every vertex in the proposed set and inspect the remaining graph. A cycle that contains none of the removed vertices still remains. Count those cycles rather than guessing from the size of the set. A large set can still miss a cycle, while a small set can hit every cycle. The edge list is the reliable source for this test.
+Remova todos os vértices do conjunto proposto e inspecione o grafo restante. Um ciclo que não contém nenhum dos vértices removidos ainda permanece. Conte esses ciclos em vez de adivinhar pelo tamanho do conjunto. Um conjunto grande ainda pode deixar passar um ciclo, enquanto um conjunto pequeno pode atingir todos os ciclos. A lista de arestas é a fonte confiável para esse teste.
 
-## Counting the remaining forest
+## Contando a floresta restante
 
-A cycle of length L becomes a path with L - 2 edges after one vertex is removed. Summing L - 2 over all cycles gives the number of edges in the resulting forest. This count is a useful check that the removal really broke every cycle. A forest on n vertices has at most n - 1 edges, which is another check.
+Um ciclo de comprimento L se torna um caminho com L - 2 arestas após a remoção de um vértice. Somar L - 2 sobre todos os ciclos dá o número de arestas na floresta resultante. Essa contagem é uma verificação útil de que a remoção realmente quebrou todos os ciclos. Uma floresta com n vértices tem no máximo n - 1 arestas, o que é outra verificação.

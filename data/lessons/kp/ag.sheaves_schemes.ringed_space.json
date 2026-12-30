@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ringed spaces and morphisms with sheaf pullback",
-    "section": "Definitions and hypotheses",
+    "label": "Espaços anelados e morfismos com pullback de feixes",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define a ringed space as a pair of space and structure sheaf",
-      "Specify a morphism by a continuous map and a sheaf ring map",
-      "Compare inverse image and pushforward formulations"
+      "Definir um espaço anelado como um par de espaço e feixe de estrutura",
+      "Especificar um morfismo por um mapa contínuo e um homomorfismo de anéis de feixes",
+      "Comparar as formulações por imagem inversa e por pushforward"
     ]
   },
   {
-    "label": "Local ringed spaces and affine scheme equivalence",
-    "section": "Theorem and proof",
+    "label": "Espaços anelados locais e equivalência com esquemas afins",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Define local ringed spaces via local stalks and local homomorphisms",
-      "Relate affine schemes to commutative rings contravariantly",
-      "Compute global sections of a spectrum as the original ring"
+      "Definir espaços anelados locais via talos locais e homomorfismos locais",
+      "Relacionar esquemas afins a anéis comutativos de forma contravariante",
+      "Calcular as seções globais de um espectro como o anel original"
     ]
   },
   {
-    "label": "Two-point discrete spectrum and nonlocal product ring",
-    "section": "Worked example and failure modes",
+    "label": "Espectro discreto de dois pontos e anel produto não local",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Give the sheaf on a two-point discrete space with stalks fields",
-      "Identify it with Spec(k times k)",
-      "Show why one point with ring k times k is not locally ringed"
+      "Apresentar o feixe sobre um espaço discreto de dois pontos com talos que são corpos",
+      "Identificá-lo com Spec(k vezes k)",
+      "Mostrar por que um ponto com anel k vezes k não é localmente anelado"
     ]
   }
 ]

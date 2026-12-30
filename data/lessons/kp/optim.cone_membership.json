@@ -1,29 +1,29 @@
 [
   {
-    "label": "Squared norm",
-    "section": "The second-order cone",
+    "label": "Norma ao quadrado",
+    "section": "O cone de segunda ordem",
     "subgoals": [
-      "Square each tail entry",
-      "Sum the squares",
-      "Report the squared norm"
+      "Elevar ao quadrado cada entrada da cauda",
+      "Somar os quadrados",
+      "Informar a norma ao quadrado"
     ]
   },
   {
-    "label": "Membership test",
-    "section": "Testing a point",
+    "label": "Teste de pertinência",
+    "section": "Testando um ponto",
     "subgoals": [
-      "Compare the scalar with the norm",
-      "Handle the negative scalar case",
-      "Decide whether the point is in the cone"
+      "Comparar o escalar com a norma",
+      "Tratar o caso de escalar negativo",
+      "Decidir se o ponto pertence ao cone"
     ]
   },
   {
-    "label": "Cone margin",
-    "section": "The boundary",
+    "label": "Margem do cone",
+    "section": "A fronteira",
     "subgoals": [
-      "Take the norm of the tail",
-      "Subtract it from the scalar",
-      "Report the margin"
+      "Calcular a norma da cauda",
+      "Subtraí-la do escalar",
+      "Informar a margem"
     ]
   }
 ]

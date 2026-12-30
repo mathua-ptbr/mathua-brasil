@@ -1,29 +1,29 @@
 [
   {
-    "label": "The objective",
-    "section": "The objective",
+    "label": "O objetivo",
+    "section": "O objetivo",
     "subgoals": [
-      "Evaluate a residual",
-      "Square and sum",
-      "Compare two fits"
+      "Calcular um resíduo",
+      "Elevar ao quadrado e somar",
+      "Comparar dois ajustes"
     ]
   },
   {
-    "label": "The normal equations",
-    "section": "The normal equations",
+    "label": "As equações normais",
+    "section": "As equações normais",
     "subgoals": [
-      "Form the left side",
-      "Form the right side",
-      "Solve the system"
+      "Formar o lado esquerdo",
+      "Formar o lado direito",
+      "Resolver o sistema"
     ]
   },
   {
-    "label": "Residual at the solution",
-    "section": "Residual at the solution",
+    "label": "Resíduo na solução",
+    "section": "Resíduo na solução",
     "subgoals": [
-      "Compute the residual",
-      "Test orthogonality",
-      "Read the fit"
+      "Calcular o resíduo",
+      "Testar a ortogonalidade",
+      "Interpretar o ajuste"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# R-trees and bounding-box spatial indexes
+# R-trees e índices espaciais de caixas delimitadoras
 
-Grouping geometric objects into hierarchical minimum bounding rectangles extends B-tree page efficiency to spatial database queries. This lesson develops R-trees and bounding-box spatial indexes by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Agrupar objetos geométricos em retângulos delimitadores mínimos hierárquicos estende a eficiência de páginas da árvore B a consultas em bancos de dados espaciais. Esta aula desenvolve R-trees e índices espaciais de caixas delimitadoras fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## R-trees and bounding-box spatial indexes: definitions and notation
+## R-trees e índices espaciais de caixas delimitadoras: definições e notação
 
-Grouping geometric objects into hierarchical minimum bounding rectangles extends B-tree page efficiency to spatial database queries. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Agrupar objetos geométricos em retângulos delimitadores mínimos hierárquicos estende a eficiência de páginas da árvore B a consultas em bancos de dados espaciais. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## R-trees and bounding-box spatial indexes: core result
+## R-trees e índices espaciais de caixas delimitadoras: resultado central
 
-The central claim for R-trees and bounding-box spatial indexes is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Grouping geometric objects into hierarchical minimum bounding rectangles extends B-tree page efficiency to spatial database queries. The derivation below records the structural reason this works.
+A afirmação central sobre R-trees e índices espaciais de caixas delimitadoras é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Agrupar objetos geométricos em retângulos delimitadores mínimos hierárquicos estende a eficiência de páginas da árvore B a consultas em bancos de dados espaciais. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## R-trees and bounding-box spatial indexes: worked patterns
+## R-trees e índices espaciais de caixas delimitadoras: padrões resolvidos
 
-Practice for R-trees and bounding-box spatial indexes varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática em R-trees e índices espaciais de caixas delimitadoras varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-R-trees and bounding-box spatial indexes: Grouping geometric objects into hierarchical minimum bounding rectangles extends B-tree page efficiency to spatial database queries.
+R-trees e índices espaciais de caixas delimitadoras: agrupar objetos geométricos em retângulos delimitadores mínimos hierárquicos estende a eficiência de páginas da árvore B a consultas em bancos de dados espaciais.
 
-## Theorem
+## Teorema
 
-Under the definitions of R-trees and bounding-box spatial indexes, every finite instance satisfies the characterization summarized here: Grouping geometric objects into hierarchical minimum bounding rectangles extends B-tree page efficiency to spatial database queries.
+Sob as definições de R-trees e índices espaciais de caixas delimitadoras, toda instância finita satisfaz a caracterização aqui resumida: agrupar objetos geométricos em retângulos delimitadores mínimos hierárquicos estende a eficiência de páginas da árvore B a consultas em bancos de dados espaciais.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite array in a model for R-trees and bounding-box spatial indexes has 8 rows and 8 columns. How many entries does it contain?
+Um vetor finito em um modelo para R-trees e índices espaciais de caixas delimitadoras tem 8 linhas e 8 colunas. Quantas entradas ele contém?
 
-The answer is **64**. The array fills 8 rows of 8 entries, giving 8 times 8 = 64 entries.
+A resposta é **64**. O vetor preenche 8 linhas de 8 entradas, o que dá 8 vezes 8 = 64 entradas.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of R-trees and bounding-box spatial indexes drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de R-trees e índices espaciais de caixas delimitadoras remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in R-trees and bounding-box spatial indexes is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em R-trees e índices espaciais de caixas delimitadoras é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on B-trees and external-memory branching and k-d trees for multidimensional point search.
+Esta aula se apoia em árvores B e ramificação em memória externa e em k-d trees para busca multidimensional de pontos.

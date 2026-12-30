@@ -3,27 +3,27 @@
     "label": "Ext",
     "section": "Ext",
     "subgoals": [
-      "State the relation for ext and tor",
-      "Identify the quantities in the ext step",
-      "Carry out the ext computation"
+      "Enunciar a relação para Ext e Tor",
+      "Identificar as quantidades na etapa de Ext",
+      "Realizar o cálculo de Ext"
     ]
   },
   {
     "label": "Tor",
     "section": "Tor",
     "subgoals": [
-      "State the relation for ext and tor",
-      "Identify the quantities in the tor step",
-      "Carry out the tor computation"
+      "Enunciar a relação para Ext e Tor",
+      "Identificar as quantidades na etapa de Tor",
+      "Realizar o cálculo de Tor"
     ]
   },
   {
-    "label": "Exact sequences",
-    "section": "Exact sequences",
+    "label": "Sequências exatas",
+    "section": "Sequências exatas",
     "subgoals": [
-      "State the relation for ext and tor",
-      "Identify the quantities in the exact sequences step",
-      "Carry out the exact sequences computation"
+      "Enunciar a relação para Ext e Tor",
+      "Identificar as quantidades na etapa de sequências exatas",
+      "Realizar o cálculo de sequências exatas"
     ]
   }
 ]

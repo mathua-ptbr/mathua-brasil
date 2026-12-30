@@ -1,21 +1,21 @@
-# Hinge loss
+# Perda hinge
 
-## Margin
+## Margem
 
-The margin of a classifier is the label times the score. A positive margin means the prediction is on the correct side. A margin of at least one is required for zero hinge loss.
+A margem de um classificador é o rótulo multiplicado pelo escore. Uma margem positiva significa que a previsão está do lado correto. Uma margem de pelo menos um é necessária para perda hinge nula.
 
-The margin combines the true label and the score into one number. It is not the same as the score alone.
+A margem combina o rótulo verdadeiro e o escore em um único número. Ela não é o mesmo que o escore isolado.
 
-## Loss
+## Perda
 
-Hinge loss is the maximum of zero and one minus the margin. A margin above one contributes no loss. A margin below one contributes a positive penalty that grows as the margin becomes more negative.
+A perda hinge é o máximo entre zero e um menos a margem. Uma margem acima de um não contribui com perda alguma. Uma margem abaixo de um contribui com uma penalidade positiva que cresce à medida que a margem se torna mais negativa.
 
-The loss is piecewise linear. It punishes confident mistakes more than uncertain correct predictions.
+A perda é linear por partes. Ela pune erros confiantes mais do que previsões corretas incertas.
 
-## Subgradient
+## Subgradiente
 
-The subgradient of hinge loss with respect to the score is negative label when the margin is below one, and zero otherwise. At the margin equal to one the subgradient is set-valued, and either endpoint can be used.
+O subgradiente da perda hinge em relação ao escore é o rótulo negativo quando a margem está abaixo de um, e zero caso contrário. Na margem igual a um, o subgradiente é multivalorado, e qualquer um dos extremos pode ser usado.
 
-The subgradient drives the update. A zero subgradient means the example is already correct with a sufficient margin and does not move the classifier.
+O subgradiente orienta a atualização. Um subgradiente nulo significa que o exemplo já está correto com margem suficiente e não move o classificador.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reafirmar a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

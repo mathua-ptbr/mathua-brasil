@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Find a free cover",
-      "Split the surjection",
-      "Identify the summand"
+      "Encontrar uma cobertura livre",
+      "Dividir a sobrejeção",
+      "Identificar a parcela"
     ]
   },
   {
-    "label": "Lifting",
-    "section": "Lifting",
+    "label": "Levantamento",
+    "section": "Levantamento",
     "subgoals": [
-      "Draw the square",
-      "Lift the map",
-      "Check commutativity"
+      "Desenhar o quadrado",
+      "Levantar a aplicação",
+      "Verificar a comutatividade"
     ]
   },
   {
-    "label": "Rank",
-    "section": "Rank",
+    "label": "Posto",
+    "section": "Posto",
     "subgoals": [
-      "Localise",
-      "Use freeness",
-      "Compute the rank"
+      "Localizar",
+      "Usar a liberdade",
+      "Calcular o posto"
     ]
   }
 ]

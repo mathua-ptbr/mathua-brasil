@@ -1,45 +1,45 @@
-# Hedonic games and coalition structure stability
+# Jogos hedônicos e estabilidade de estruturas de coalizão
 
-Hedonic coalition formation models players who care only about the membership of their own coalition. A coalition structure partitions the players into disjoint coalitions, and stability notions such as Nash equilibrium, individual stability and core stability describe when no player or group wants to reorganize. Hedonic games are useful for modeling teams, alliances and jurisdictions.
+Modelos de formação de coalizões hedônicas descrevem jogadores que se importam apenas com a composição da própria coalizão. Uma estrutura de coalizão particiona os jogadores em coalizões disjuntas, e noções de estabilidade como equilíbrio de Nash, estabilidade individual e estabilidade do núcleo descrevem quando nenhum jogador ou grupo deseja se reorganizar. Jogos hedônicos são úteis para modelar equipes, alianças e jurisdições.
 
-## Coalition payoffs and per-member values
+## Pagamentos de coalizão e valores por membro
 
-Suppose a coalition of size $k$ generates total value $v(k)=ak+bk^2$ that is shared equally among its members. Each member receives
+Suponha que uma coalizão de tamanho $k$ gere valor total $v(k)=ak+bk^2$ que é dividido igualmente entre seus membros. Cada membro recebe
 $$\frac{v(k)}{k}=a+bk.$$
-For example with $a=12$, $b=3$ and $k=4$, total value is $12(4)+3(16)=96$ and each of the four members receives $96/4=24$, which also equals $12+3(4)=24$. The per-member payoff is the object each player compares when deciding whether to leave or join a coalition.
+Por exemplo, com $a=12$, $b=3$ e $k=4$, o valor total é $12(4)+3(16)=96$ e cada um dos quatro membros recebe $96/4=24$, que também é igual a $12+3(4)=24$. O pagamento por membro é o objeto que cada jogador compara ao decidir se sai ou entra em uma coalizão.
 
-## Individual deviation incentives
+## Incentivos de desvio individual
 
-In a simple congestion hedonic game a player in a coalition of size $k$ receives payoff $B-Ck$, where $B$ is a benefit and $C>0$ is a congestion cost. If the player leaves and forms a singleton coalition of size 1, the payoff becomes $B-C$. The gain from leaving is
+Em um jogo hedônico simples de congestionamento, um jogador em uma coalizão de tamanho $k$ recebe pagamento $B-Ck$, em que $B$ é um benefício e $C>0$ é um custo de congestionamento. Se o jogador sai e forma uma coalizão unitária de tamanho 1, o pagamento passa a ser $B-C$. O ganho ao sair é
 $$(B-C)-(B-Ck)=C(k-1).$$
-For example with $B=100$, $C=8$ and $k=6$, the current payoff is $100-48=52$, the singleton payoff is 92, and the gain from leaving is $8(5)=40>0$. In this additive-cost specification players always prefer smaller coalitions, so singletons are stable.
+Por exemplo, com $B=100$, $C=8$ e $k=6$, o pagamento atual é $100-48=52$, o pagamento unitário é 92, e o ganho ao sair é $8(5)=40>0$. Nessa especificação de custo aditivo, os jogadores sempre preferem coalizões menores, de modo que as coalizões unitárias são estáveis.
 
-## Coalition structure counts
+## Contagens de estruturas de coalizão
 
-A coalition structure partitions $n$ players into disjoint coalitions. If all coalitions have the same size $k$, the number of coalitions in the partition is
+Uma estrutura de coalizão particiona $n$ jogadores em coalizões disjuntas. Se todas as coalizões têm o mesmo tamanho $k$, o número de coalizões na partição é
 $$\frac{n}{k}.$$
-For example partitioning 12 players into coalitions of size 3 yields $12/3=4$ coalitions. The total number of unrestricted partitions is given by Bell numbers, but equal-size structures have this immediate divisibility count. Stability can be assessed coalition by coalition once the structure is specified.
+Por exemplo, particionar 12 jogadores em coalizões de tamanho 3 produz $12/3=4$ coalizões. O número total de partições irrestritas é dado pelos números de Bell, mas estruturas de tamanho igual têm essa contagem imediata de divisibilidade. A estabilidade pode ser avaliada coalizão por coalizão uma vez especificada a estrutura.
 
-## Definition
+## Definição
 
-A hedonic coalition formation game consists of a finite player set $N$ and for each player $i$ a preference relation over coalitions containing $i$. A coalition structure is a partition $\pi$ of $N$ into disjoint nonempty coalitions. A coalition structure is Nash stable if no player prefers another coalition (including the empty coalition representing singletons) to its current coalition, and core stable if no group of players can profitably deviate to form a new coalition. In a transferable-utility hedonic model, each coalition $C$ generates value $v(C)$ shared among members according to a specified rule.
+Um jogo de formação de coalizões hedônicas consiste em um conjunto finito de jogadores $N$ e, para cada jogador $i$, uma relação de preferência sobre as coalizões que contêm $i$. Uma estrutura de coalizão é uma partição $\pi$ de $N$ em coalizões disjuntas não vazias. Uma estrutura de coalizão é Nash estável se nenhum jogador prefere outra coalizão (incluindo a coalizão vazia que representa as unitárias) à sua coalizão atual, e núcleo estável se nenhum grupo de jogadores pode desviar-se de forma lucrativa para formar uma nova coalizão. Em um modelo hedônico com utilidade transferível, cada coalizão $C$ gera valor $v(C)$ dividido entre os membros de acordo com uma regra especificada.
 
-## Derivation
+## Dedução
 
-For equal per-member sharing of $v(k)=ak+bk^2$, total value divided by coalition size is $(ak+bk^2)/k=a+bk$. For the congestion payoff $u_i(k)=B-Ck$, a unilateral move to a singleton changes the coalition size faced by the deviating player from $k$ to 1, so the payoff difference is $(B-C)-(B-Ck)=C(k-1)$, positive whenever $k>1$ and $C>0$. A partition of $n$ players into $q$ disjoint coalitions each of size $k$ must satisfy $qk=n$, so $q=n/k$ and such a partition exists only when $k$ divides $n$.
+Para divisão igual por membro de $v(k)=ak+bk^2$, o valor total dividido pelo tamanho da coalizão é $(ak+bk^2)/k=a+bk$. Para o pagamento de congestionamento $u_i(k)=B-Ck$, um movimento unilateral para uma coalizão unitária muda o tamanho da coalizão enfrentado pelo jogador que se desvia de $k$ para 1, de modo que a diferença de pagamento é $(B-C)-(B-Ck)=C(k-1)$, positiva sempre que $k>1$ e $C>0$. Uma partição de $n$ jogadores em $q$ coalizões disjuntas, cada uma de tamanho $k$, deve satisfazer $qk=n$, logo $q=n/k$, e tal partição existe apenas quando $k$ divide $n$.
 
-## Worked example
+## Exemplo resolvido
 
-Five players form coalitions according to total value $v(k)=10k+2k^2$ shared equally. In a structure with coalitions of sizes 3 and 2, members of the size-3 coalition each receive $10+2(3)=16$, while members of the size-2 coalition each receive $10+2(2)=14$. A member of the size-2 coalition would like to join the size-3 coalition if allowed because membership size raises payoff by 2 per added member; whether such a merger is feasible depends on whether the size-3 coalition accepts. If all five players formed one coalition of size 5, each would receive $10+2(5)=20$ and no member would improve by moving to a singleton of payoff 12.
+Cinco jogadores formam coalizões de acordo com o valor total $v(k)=10k+2k^2$ dividido igualmente. Em uma estrutura com coalizões de tamanhos 3 e 2, os membros da coalizão de tamanho 3 recebem cada um $10+2(3)=16$, enquanto os membros da coalizão de tamanho 2 recebem cada um $10+2(2)=14$. Um membro da coalizão de tamanho 2 gostaria de entrar na coalizão de tamanho 3, se permitido, porque o tamanho da participação aumenta o pagamento em 2 por membro adicionado; se tal fusão é viável depende de a coalizão de tamanho 3 aceitar. Se todos os cinco jogadores formassem uma única coalizão de tamanho 5, cada um receberia $10+2(5)=20$ e nenhum membro melhoraria ao se mover para uma coalizão unitária de pagamento 12.
 
-## Counterexample
+## Contraexemplo
 
-A structure can be blocked by a group deviation even when no single player wants to leave. Suppose two small coalitions each give their members payoff 10, while merging them into one coalition would give each member 12. No player can improve unilaterally if unilateral movement is restricted or if moving alone yields only 11, but the pair of coalitions can jointly deviate to the larger coalition and raise every member's payoff. Thus Nash stability does not imply core stability in hedonic games.
+Uma estrutura pode ser bloqueada por um desvio de grupo mesmo quando nenhum jogador individual quer sair. Suponha que duas coalizões pequenas deem a seus membros pagamento 10, enquanto fundi-las em uma única coalizão daria a cada membro 12. Nenhum jogador pode melhorar unilateralmente se o movimento unilateral for restrito ou se mover-se sozinho produzir apenas 11, mas o par de coalizões pode desviar-se conjuntamente para a coalizão maior e elevar o pagamento de todos os membros. Assim, a estabilidade de Nash não implica estabilidade do núcleo em jogos hedônicos.
 
-### Common mistake
+### Erro comum
 
-Students sometimes divide a coalition's total value by the number of coalitions instead of the number of members, or compare a player's current payoff with the total value of another coalition rather than with its per-member share. Always convert coalition value to the payoff an individual member would actually receive.
+Os estudantes às vezes dividem o valor total de uma coalizão pelo número de coalizões em vez do número de membros, ou comparam o pagamento atual de um jogador com o valor total de outra coalizão em vez de com a parte por membro. Sempre converta o valor da coalizão no pagamento que um membro individual realmente receberia.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Transferable-utility coalitional games.
+Esta aula se baseia em Jogos coalizionais com utilidade transferível.

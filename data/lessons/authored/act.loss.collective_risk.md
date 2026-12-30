@@ -1,46 +1,46 @@
-# Collective risk model and compound distributions
+# Modelo de risco coletivo e distribuições compostas
 
-The collective risk model lets the number of claims be random and independent of claim severities. Aggregate loss is a compound distribution $S=X_1+\dots+X_N$, where $N$ is a frequency random variable and the $X_i$ are independent severities. Unlike the individual risk model, the number of policies or opportunities is not fixed. The model is the standard framework for aggregate claims in property and casualty insurance.
+O modelo de risco coletivo permite que o número de sinistros seja aleatório e independente das severidades dos sinistros. A perda agregada é uma distribuição composta $S=X_1+\dots+X_N$, em que $N$ é uma variável aleatória de frequência e os $X_i$ são severidades independentes. Diferentemente do modelo de risco individual, o número de apólices ou de oportunidades não é fixo. O modelo é o arcabouço padrão para sinistros agregados em seguros de danos e responsabilidade civil.
 
-## Compound aggregate variance from frequency and severity moments
+## Variância agregada composta a partir dos momentos de frequência e severidade
 
-Let $S=\sum_{i=1}^N X_i$ with $N$ independent of the severities $X_i$, which are identically distributed with mean $\mu_X$ and variance $\sigma_X^2$. Conditioning on $N$ gives $\mathrm{E}[S]=\mathrm{E}[N]\mu_X$. The law of total variance gives $\operatorname{Var}(S)=\mathrm{E}[N]\sigma_X^2+\operatorname{Var}(N)\mu_X^2$. If $\mathrm{E}[N]=m_N$, $\operatorname{Var}(N)=v_N$, $\mathrm{E}[X]=m_X$ and $\operatorname{Var}(X)=v_X$, the variance is $m_N v_X+v_N m_X^2$. With $m_N=5$, $v_N=8$, $m_X=2{,}000$ and $v_X=500{,}000$, the variance is $5(500{,}000)+8(4{,}000{,}000)=34{,}500{,}000$.
+Seja $S=\sum_{i=1}^N X_i$ com $N$ independente das severidades $X_i$, que são identicamente distribuídas com média $\mu_X$ e variância $\sigma_X^2$. Condicionar em $N$ fornece $\mathrm{E}[S]=\mathrm{E}[N]\mu_X$. A lei da variância total fornece $\operatorname{Var}(S)=\mathrm{E}[N]\sigma_X^2+\operatorname{Var}(N)\mu_X^2$. Se $\mathrm{E}[N]=m_N$, $\operatorname{Var}(N)=v_N$, $\mathrm{E}[X]=m_X$ e $\operatorname{Var}(X)=v_X$, a variância é $m_N v_X+v_N m_X^2$. Com $m_N=5$, $v_N=8$, $m_X=2{,}000$ e $v_X=500{,}000$, a variância é $5(500{,}000)+8(4{,}000{,}000)=34{,}500{,}000$.
 
-## Compound Poisson-gamma aggregate variance
+## Variância agregada composta Poisson-gama
 
-For compound Poisson frequency $N\sim\text{Poisson}(\lambda)$ and gamma severity with shape $\alpha$ and scale $\theta$, $\mathrm{E}[N]=\operatorname{Var}(N)=\lambda$. The gamma severity has mean $\alpha\theta$ and variance $\alpha\theta^2$, so its second moment is $\mathrm{E}[X^2]=\alpha\theta^2+(\alpha\theta)^2=\alpha(\alpha+1)\theta^2$. The compound Poisson variance simplifies to $\operatorname{Var}(S)=\lambda\mathrm{E}[X^2]=\lambda\alpha(\alpha+1)\theta^2$. With $\lambda=3$, $\alpha=2$ and $\theta=500$, the variance is $3(2)(3)(250{,}000)=4{,}500{,}000$.
+Para frequência composta de Poisson $N\sim\text{Poisson}(\lambda)$ e severidade gama com forma $\alpha$ e escala $\theta$, $\mathrm{E}[N]=\operatorname{Var}(N)=\lambda$. A severidade gama tem média $\alpha\theta$ e variância $\alpha\theta^2$, de modo que seu segundo momento é $\mathrm{E}[X^2]=\alpha\theta^2+(\alpha\theta)^2=\alpha(\alpha+1)\theta^2$. A variância composta de Poisson simplifica-se para $\operatorname{Var}(S)=\lambda\mathrm{E}[X^2]=\lambda\alpha(\alpha+1)\theta^2$. Com $\lambda=3$, $\alpha=2$ e $\theta=500$, a variância é $3(2)(3)(250{,}000)=4{,}500{,}000$.
 
-## Probability of zero aggregate claims under Poisson frequency
+## Probabilidade de sinistros agregados nulos sob frequência de Poisson
 
-The probability of no aggregate claims equals the probability that the claim count is zero when every severity is strictly positive, so $\Pr(S=0)=\Pr(N=0)$. For Poisson frequency with mean $\lambda$, this is $e^{-\lambda}$; for a portfolio of $n$ independent Poisson-insured units each with mean $\lambda$, total frequency is Poisson with mean $n\lambda$ and $\Pr(S=0)=e^{-n\lambda}$. With $n=20$ units and $\lambda=0.02$, $\Pr(S=0)=e^{-0.4}=0.670320$. This probability is useful for zero-claim discounts, reserves and aggregate stop-loss layers.
+A probabilidade de nenhum sinistro agregado é igual à probabilidade de que a contagem de sinistros seja zero quando toda severidade é estritamente positiva, logo $\Pr(S=0)=\Pr(N=0)$. Para frequência de Poisson com média $\lambda$, isso é $e^{-\lambda}$; para uma carteira de $n$ unidades independentes seguradas por Poisson, cada uma com média $\lambda$, a frequência total é Poisson com média $n\lambda$ e $\Pr(S=0)=e^{-n\lambda}$. Com $n=20$ unidades e $\lambda=0.02$, $\Pr(S=0)=e^{-0.4}=0.670320$. Essa probabilidade é útil para descontos por ausência de sinistros, reservas e camadas de stop-loss agregado.
 
-## Definition and notation
+## Definição e notação
 
-In the collective risk model, aggregate loss is $S=\sum_{i=1}^N X_i$ where $N$ is a nonnegative integer-valued frequency random variable independent of the i.i.d. severities $X_i$. If $\mathrm{E}[N]=m_N$, $\operatorname{Var}(N)=v_N$, $\mathrm{E}[X]=m_X$ and $\operatorname{Var}(X)=v_X$, then $\mathrm{E}[S]=m_Nm_X$ and $\operatorname{Var}(S)=m_Nv_X+v_Nm_X^2$. For $N\sim\text{Poisson}(\lambda)$, $\mathrm{E}[S]=\lambda m_X$ and $\operatorname{Var}(S)=\lambda\mathrm{E}[X^2]$. For nonnegative severities with no mass at zero, $\Pr(S=0)=\Pr(N=0)$.
+No modelo de risco coletivo, a perda agregada é $S=\sum_{i=1}^N X_i$, em que $N$ é uma variável aleatória de frequência com valores inteiros não negativos, independente das severidades i.i.d. $X_i$. Se $\mathrm{E}[N]=m_N$, $\operatorname{Var}(N)=v_N$, $\mathrm{E}[X]=m_X$ e $\operatorname{Var}(X)=v_X$, então $\mathrm{E}[S]=m_Nm_X$ e $\operatorname{Var}(S)=m_Nv_X+v_Nm_X^2$. Para $N\sim\text{Poisson}(\lambda)$, $\mathrm{E}[S]=\lambda m_X$ e $\operatorname{Var}(S)=\lambda\mathrm{E}[X^2]$. Para severidades não negativas sem massa em zero, $\Pr(S=0)=\Pr(N=0)$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The claim count $N$ is independent of the individual claim severities $X_i$, and conditional on $N$ the severities are i.i.d.
-- Frequency $N$ is a nonnegative integer random variable with finite mean and variance, and severities have finite first and second moments when variance is used.
-- The aggregate loss sums individual claim amounts without a per-claim limit unless a truncated severity variable is used.
-- Severities are nonnegative, so $S=0$ occurs exactly when $N=0$; zero severity claims could change the zero probability.
+- A contagem de sinistros $N$ é independente das severidades individuais dos sinistros $X_i$ e, condicionada a $N$, as severidades são i.i.d.
+- A frequência $N$ é uma variável aleatória inteira não negativa com média e variância finitas, e as severidades têm primeiro e segundo momentos finitos quando se usa a variância.
+- A perda agregada soma os valores individuais dos sinistros sem limite por sinistro, a menos que se use uma variável de severidade truncada.
+- As severidades são não negativas, de modo que $S=0$ ocorre exatamente quando $N=0$; sinistros com severidade zero poderiam alterar a probabilidade de zero.
 
-## Derivation
+## Dedução
 
-Using iterated expectation, $\mathrm{E}[S]=\mathrm{E}[\mathrm{E}[S\mid N]]=\mathrm{E}[N\mu_X]=\mu_X\mathrm{E}[N]$. For variance, condition on $N$: $\operatorname{Var}(S\mid N)=N\sigma_X^2$ and $\mathrm{E}[S\mid N]=N\mu_X$. The law of total variance gives $\operatorname{Var}(S)=\mathrm{E}[N\sigma_X^2]+\operatorname{Var}(N\mu_X)=\sigma_X^2\mathrm{E}[N]+\mu_X^2\operatorname{Var}(N)$. For Poisson frequency, $\mathrm{E}[N]=\operatorname{Var}(N)=\lambda$, so $\operatorname{Var}(S)=\lambda(\sigma_X^2+\mu_X^2)=\lambda\mathrm{E}[X^2]$. If severities are gamma with mean $\alpha\theta$ and variance $\alpha\theta^2$, then $\mathrm{E}[X^2]=\alpha\theta^2+\alpha^2\theta^2=\alpha(\alpha+1)\theta^2$. When severities are strictly positive, $S=0$ requires $N=0$, so the probabilities equal.
+Usando a esperança iterada, $\mathrm{E}[S]=\mathrm{E}[\mathrm{E}[S\mid N]]=\mathrm{E}[N\mu_X]=\mu_X\mathrm{E}[N]$. Para a variância, condicione em $N$: $\operatorname{Var}(S\mid N)=N\sigma_X^2$ e $\mathrm{E}[S\mid N]=N\mu_X$. A lei da variância total fornece $\operatorname{Var}(S)=\mathrm{E}[N\sigma_X^2]+\operatorname{Var}(N\mu_X)=\sigma_X^2\mathrm{E}[N]+\mu_X^2\operatorname{Var}(N)$. Para frequência de Poisson, $\mathrm{E}[N]=\operatorname{Var}(N)=\lambda$, logo $\operatorname{Var}(S)=\lambda(\sigma_X^2+\mu_X^2)=\lambda\mathrm{E}[X^2]$. Se as severidades são gama com média $\alpha\theta$ e variância $\alpha\theta^2$, então $\mathrm{E}[X^2]=\alpha\theta^2+\alpha^2\theta^2=\alpha(\alpha+1)\theta^2$. Quando as severidades são estritamente positivas, $S=0$ exige $N=0$, de modo que as probabilidades são iguais.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a collective risk model with frequency mean $m_N=5$, frequency variance $v_N=8$, severity mean $m_X=2{,}000$ and severity variance $v_X=500{,}000$. Expected aggregate loss is $5(2{,}000)=10{,}000$. Variance is $m_Nv_X+v_Nm_X^2=5(500{,}000)+8(4{,}000{,}000)=2{,}500{,}000+32{,}000{,}000=34{,}500{,}000$. For a compound Poisson model with $\lambda=3$, gamma severity shape $\alpha=2$ and scale $\theta=500$, the variance is $3(2)(3)(250{,}000)=4{,}500{,}000$. For $n=20$ independent Poisson units with $\lambda=0.02$ each, the total rate is 0.40, so $\Pr(S=0)=e^{-0.40}=0.670320$.
+Considere um modelo de risco coletivo com média de frequência $m_N=5$, variância de frequência $v_N=8$, média de severidade $m_X=2{,}000$ e variância de severidade $v_X=500{,}000$. A perda agregada esperada é $5(2{,}000)=10{,}000$. A variância é $m_Nv_X+v_Nm_X^2=5(500{,}000)+8(4{,}000{,}000)=2{,}500{,}000+32{,}000{,}000=34{,}500{,}000$. Para um modelo composto de Poisson com $\lambda=3$, severidade gama com forma $\alpha=2$ e escala $\theta=500$, a variância é $3(2)(3)(250{,}000)=4{,}500{,}000$. Para $n=20$ unidades independentes de Poisson com $\lambda=0.02$ cada, a taxa total é 0,40, logo $\Pr(S=0)=e^{-0.40}=0.670320$.
 
-## Counterexample
+## Contraexemplo
 
-If claim frequency and severity are dependent, conditioning on $N$ no longer gives $\mathrm{E}[S\mid N]=N\mu_X$ with constant $\mu_X$. Suppose claims are more frequent in catastrophe years and also larger; then $N$ and $X_i$ are positively associated, and the formula $\mathrm{E}[S]=\mathrm{E}[N]\mu_X$ understates expected loss. Another failure is applying the compound Poisson variance formula to an overdispersed frequency such as negative binomial without replacing $\lambda$ by the frequency variance. For negative binomial with mean $\lambda$, variance exceeds $\lambda$, so $\operatorname{Var}(S)$ includes an extra $\operatorname{Var}(N)\mu_X^2$ term.
+Se a frequência e a severidade dos sinistros forem dependentes, condicionar em $N$ deixa de fornecer $\mathrm{E}[S\mid N]=N\mu_X$ com $\mu_X$ constante. Suponha que os sinistros sejam mais frequentes em anos de catástrofe e também maiores; então $N$ e $X_i$ estão positivamente associados, e a fórmula $\mathrm{E}[S]=\mathrm{E}[N]\mu_X$ subestima a perda esperada. Outra falha é aplicar a fórmula da variância composta de Poisson a uma frequência com sobredispersão, como a binomial negativa, sem substituir $\lambda$ pela variância da frequência. Para a binomial negativa com média $\lambda$, a variância excede $\lambda$, de modo que $\operatorname{Var}(S)$ inclui um termo extra $\operatorname{Var}(N)\mu_X^2$.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to confuse the collective model variance with the fixed-portfolio individual risk variance, omitting the frequency variance term $\operatorname{Var}(N)\mu_X^2$. Another error is to use $\mathrm{E}[N]\mathrm{E}[X^2]$ as variance for arbitrary frequency; that expression equals variance only when $\mathrm{E}[N]=\operatorname{Var}(N)$, as in the Poisson case. Finally, assuming $\Pr(S=0)=e^{-\mathrm{E}[N]}$ for any frequency is wrong: it is the Poisson zero probability, while for binomial frequency $\Pr(S=0)=(1-q)^n$ and for negative binomial it is $(1+\theta)^{-\alpha}$.
+Um erro comum é confundir a variância do modelo coletivo com a variância do risco individual de carteira fixa, omitindo o termo de variância da frequência $\operatorname{Var}(N)\mu_X^2$. Outro erro é usar $\mathrm{E}[N]\mathrm{E}[X^2]$ como variância para frequência arbitrária; essa expressão só é igual à variância quando $\mathrm{E}[N]=\operatorname{Var}(N)$, como no caso de Poisson. Por fim, supor que $\Pr(S=0)=e^{-\mathrm{E}[N]}$ para qualquer frequência é incorreto: essa é a probabilidade de zero de Poisson, enquanto para frequência binomial $\Pr(S=0)=(1-q)^n$ e para a binomial negativa é $(1+\theta)^{-\alpha}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Claim frequency and severity distributions and The law of total expectation. It provides the foundation for Compound Poisson additivity and thinning, Limited fluctuation classical credibility and Value-at-Risk quantile capital measure.
+Esta aula baseia-se em Distribuições de frequência e severidade de sinistros e na Lei da esperança total. Ela fornece a base para Aditividade e afinamento do composto de Poisson, Credibilidade clássica de flutuação limitada e Medida de capital pelo quantil de Valor em Risco.

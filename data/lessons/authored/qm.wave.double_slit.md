@@ -1,46 +1,46 @@
-# Coherence and Young's double-slit interference
+# Coerência e interferência da dupla fenda de Young
 
-Thomas Young's 1801 double-slit experiment confirmed the wave nature of light by projecting alternating bright and dark fringes from two narrow slits lit by one coherent source. The exact same interference pattern builds up dot by dot when single electrons, neutrons or molecules traverse a double slit, demonstrating that quantum probability amplitudes interfere like waves. Steady fringes require both temporal coherence (narrow spectral width) and spatial coherence (fixed phase relation across both slits).
+O experimento da dupla fenda de Thomas Young, de 1801, confirmou a natureza ondulatória da luz ao projetar franjas claras e escuras alternadas a partir de duas fendas estreitas iluminadas por uma única fonte coerente. O mesmo padrão de interferência se forma ponto a ponto quando elétrons, nêutrons ou moléculas individuais atravessam uma dupla fenda, demonstrando que as amplitudes de probabilidade quânticas interferem como ondas. Franjas estáveis exigem tanto coerência temporal (largura espectral estreita) quanto coerência espacial (relação de fase fixa entre as duas fendas).
 
-## Double-slit fringe positions and spacing
+## Posições e espaçamento das franjas na dupla fenda
 
-Two narrow slits separated by $d$ illuminate a screen at distance $L \gg d$ with wavelength $\lambda$. Extra path length $\Delta r = d\sin\theta$ produces bright fringes at $d\sin\theta = m\lambda$ ($m \in \mathbb{Z}$) and dark fringes at $d\sin\theta = (m + \frac{1}{2})\lambda$. For small angles ($\sin\theta \approx y/L$), bright fringes have uniform spacing $\Delta y = \lambda L/d$.
+Duas fendas estreitas separadas por $d$ iluminam uma tela a uma distância $L \gg d$ com comprimento de onda $\lambda$. O caminho adicional $\Delta r = d\sin\theta$ produz franjas claras em $d\sin\theta = m\lambda$ ($m \in \mathbb{Z}$) e franjas escuras em $d\sin\theta = (m + \frac{1}{2})\lambda$. Para ângulos pequenos ($\sin\theta \approx y/L$), as franjas claras têm espaçamento uniforme $\Delta y = \lambda L/d$.
 
-## Double-slit intensity distribution
+## Distribuição de intensidade na dupla fenda
 
-With equal single-slit intensities $I_0$ and negligible slit width, phase difference $\phi = (2\pi d\sin\theta)/\lambda$ gives complex field $E_0(1 + e^{i\phi})$ and intensity $I(\theta) = 4 I_0\cos^2(\phi/2) = 4 I_0\cos^2[(\pi d\sin\theta)/\lambda]$.
+Com intensidades iguais de fenda simples $I_0$ e largura de fenda desprezível, a diferença de fase $\phi = (2\pi d\sin\theta)/\lambda$ fornece o campo complexo $E_0(1 + e^{i\phi})$ e a intensidade $I(\theta) = 4 I_0\cos^2(\phi/2) = 4 I_0\cos^2[(\pi d\sin\theta)/\lambda]$.
 
-## Temporal coherence length and fringe visibility
+## Comprimento de coerência temporal e visibilidade das franjas
 
-A source of bandwidth $\Delta\lambda$ has coherence length $L_c \approx \lambda^2/\Delta\lambda$; clear fringes require $\Delta r \ll L_c$. For unequal beam intensities $I_1$ and $I_2$, fringe contrast is measured by visibility $V = (I_{\max} - I_{\min})/(I_{\max} + I_{\min}) = 2\sqrt{I_1 I_2}/(I_1 + I_2)$.
+Uma fonte de largura de banda $\Delta\lambda$ tem comprimento de coerência $L_c \approx \lambda^2/\Delta\lambda$; franjas nítidas exigem $\Delta r \ll L_c$. Para intensidades desiguais dos feixes $I_1$ e $I_2$, o contraste das franjas é medido pela visibilidade $V = (I_{\max} - I_{\min})/(I_{\max} + I_{\min}) = 2\sqrt{I_1 I_2}/(I_1 + I_2)$.
 
-## Definition
+## Definição
 
-For slit separation $d > 0$ ($\mathrm{m}$), screen distance $L \gg d$ ($\mathrm{m}$) and wavelength $\lambda > 0$ ($\mathrm{m}$, dimension $L$), phase offset is $\phi = 2\pi d\sin\theta/\lambda$ ($\mathrm{rad}$). Bright orders $m \in \mathbb{Z}$, paraxial spacing $\Delta y$ ($\mathrm{m}$), intensity $I(\theta)$ ($\mathrm{W/m^2}$) and visibility $V \in [0, 1]$ obey
+Para separação entre fendas $d > 0$ ($\mathrm{m}$), distância à tela $L \gg d$ ($\mathrm{m}$) e comprimento de onda $\lambda > 0$ ($\mathrm{m}$, dimensão $L$), o deslocamento de fase é $\phi = 2\pi d\sin\theta/\lambda$ ($\mathrm{rad}$). As ordens claras $m \in \mathbb{Z}$, o espaçamento paraxial $\Delta y$ ($\mathrm{m}$), a intensidade $I(\theta)$ ($\mathrm{W/m^2}$) e a visibilidade $V \in [0, 1]$ obedecem a
 $$d\sin\theta_m = m\lambda, \qquad \Delta y = \frac{\lambda L}{d}, \qquad I(\theta) = 4 I_0\cos^2\!\left(\frac{\phi}{2}\right), \qquad V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}.$$
 
-## Derivation
+## Dedução
 
-In the far field ($L \gg d$), rays from the two slits are nearly parallel with path difference $\Delta r = d\sin\theta$ and phase difference $\phi = (2\pi/\lambda)d\sin\theta$. Summing complex electric-field phasors gives
+No campo distante ($L \gg d$), os raios provenientes das duas fendas são quase paralelos, com diferença de caminho $\Delta r = d\sin\theta$ e diferença de fase $\phi = (2\pi/\lambda)d\sin\theta$. Somando os fasores complexos do campo elétrico, obtém-se
 $$E_P = E_0(1 + e^{i\phi}) = E_0 e^{i\phi/2}\left(e^{-i\phi/2} + e^{i\phi/2}\right) = 2 E_0 e^{i\phi/2}\cos\!\left(\frac{\phi}{2}\right).$$
-Since $I \propto |E_P|^2$ and $I_0 \propto |E_0|^2$, we obtain $I(\theta) = 4 I_0\cos^2(\phi/2)$. Averaging $\cos^2(\phi/2) = \frac{1}{2}$ across fringes yields $\langle I\rangle = 2 I_0$, conserving total energy.
+Como $I \propto |E_P|^2$ e $I_0 \propto |E_0|^2$, obtemos $I(\theta) = 4 I_0\cos^2(\phi/2)$. A média de $\cos^2(\phi/2) = \frac{1}{2}$ ao longo das franjas fornece $\langle I\rangle = 2 I_0$, conservando a energia total.
 
-## Worked example
+## Exemplo resolvido
 
-Light of $\lambda = 600\,\mathrm{nm}$ passes through two slits ($d = 0.30\,\mathrm{mm}$) onto a screen $L = 2.0\,\mathrm{m}$ away. Find $\Delta y$, $y_3$ and $I/I_{\max}$ at $y = 1.0\,\mathrm{mm}$.
+Luz de $\lambda = 600\,\mathrm{nm}$ passa por duas fendas ($d = 0.30\,\mathrm{mm}$) e incide em uma tela a $L = 2.0\,\mathrm{m}$ de distância. Determine $\Delta y$, $y_3$ e $I/I_{\max}$ em $y = 1.0\,\mathrm{mm}$.
 
-1. Fringe spacing: $\Delta y = (6.0 \times 10^{-7}\,\mathrm{m})(2.0\,\mathrm{m})/(3.0 \times 10^{-4}\,\mathrm{m}) = 4.0\,\mathrm{mm}$. Unit check: $\mathrm{m^2/m} = \mathrm{m}$.
-2. Third bright order: $y_3 = 3\Delta y = 12.0\,\mathrm{mm}$.
-3. At $y = 1.0\,\mathrm{mm} = \Delta y/4$, $\phi/2 = \pi/4$, so $I/I_{\max} = \cos^2(\pi/4) = 0.50$.
+1. Espaçamento das franjas: $\Delta y = (6.0 \times 10^{-7}\,\mathrm{m})(2.0\,\mathrm{m})/(3.0 \times 10^{-4}\,\mathrm{m}) = 4.0\,\mathrm{mm}$. Verificação de unidades: $\mathrm{m^2/m} = \mathrm{m}$.
+2. Terceira ordem clara: $y_3 = 3\Delta y = 12.0\,\mathrm{mm}$.
+3. Em $y = 1.0\,\mathrm{mm} = \Delta y/4$, $\phi/2 = \pi/4$, logo $I/I_{\max} = \cos^2(\pi/4) = 0.50$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $\lambda/d \to 0$, $\Delta y \to 0$ and fringes blur into uniform geometric light. If $d < \lambda$, only $m = 0$ satisfies $|\sin\theta| \le 1$. At wide angles ($y \sim L$), the small-angle approximation fails and $y_m = L\tan[\arcsin(m\lambda/d)]$ must replace $m\lambda L/d$.
+Quando $\lambda/d \to 0$, $\Delta y \to 0$ e as franjas se desfocam em luz geométrica uniforme. Se $d < \lambda$, apenas $m = 0$ satisfaz $|\sin\theta| \le 1$. Em ângulos amplos ($y \sim L$), a aproximação de ângulos pequenos falha e $y_m = L\tan[\arcsin(m\lambda/d)]$ deve substituir $m\lambda L/d$.
 
-### Common mistake
+### Erro comum
 
-Students often set $I_{\max} = 2 I_0$ instead of $4 I_0$. Constructive addition doubles field amplitude to $2 E_0$, quadrupling peak intensity to $4 I_0$ while dark fringes fall to zero.
+Os estudantes frequentemente definem $I_{\max} = 2 I_0$ em vez de $4 I_0$. A adição construtiva dobra a amplitude do campo para $2 E_0$, quadruplicando a intensidade de pico para $4 I_0$, enquanto as franjas escuras caem a zero.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Wave superposition and beat frequencies and Plane electromagnetic waves and polarization. It leads directly to Thin-film interference and phase shifts, Single-slit and grating Fraunhofer diffraction and de Broglie matter waves and electron diffraction.
+Esta aula se baseia em Superposição de ondas e frequências de batimento e em Ondas eletromagnéticas planas e polarização. Ela leva diretamente a Interferência em filmes finos e deslocamentos de fase, Difração de Fraunhofer por fenda simples e rede de difração e Ondas de matéria de de Broglie e difração de elétrons.

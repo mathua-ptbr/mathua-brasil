@@ -1,19 +1,19 @@
-# The curl in three dimensions
+# O rotacional em três dimensões
 
-## Three cross-partial differences
+## Três diferenças de derivadas parciais cruzadas
 
-For a field \((P, Q, R)\) in space, the curl is the vector
+Para um campo \((P, Q, R)\) no espaço, o rotacional é o vetor
 
 \[\left(\frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z},\ \frac{\partial P}{\partial z} - \frac{\partial R}{\partial x},\ \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right).\]
 
-Each component is the planar curl of the field's behaviour in the plane perpendicular to that axis, which is why the formula is cyclic: the \(z\) component is the one from the plane.
+Cada componente é o rotacional plano do comportamento do campo no plano perpendicular àquele eixo, e é por isso que a fórmula é cíclica: a componente \(z\) é a que vem do plano.
 
-## Reading one component
+## Interpretando uma componente
 
-For \((ay, bz, cx)\) the components are \(-b\), \(-c\) and \(-a\). Checking the \(x\) component: the \(y\)-derivative of the third component is zero and the \(z\)-derivative of the second is \(b\), so the component is \(-b\).
+Para \((ay, bz, cx)\) as componentes são \(-b\), \(-c\) e \(-a\). Verificando a componente \(x\): a derivada em relação a \(y\) da terceira componente é zero e a derivada em relação a \(z\) da segunda é \(b\), logo a componente é \(-b\).
 
-The pattern is worth noticing rather than memorising: each component pairs one derivative of a later component against one of an earlier one.
+Vale a pena notar o padrão em vez de memorizá-lo: cada componente combina uma derivada de uma componente posterior com uma de uma componente anterior.
 
-## What the curl measures
+## O que o rotacional mede
 
-The curl at a point is the axis and rate of the local rotation, which is why its direction matters in three dimensions where the planar curl was a single number. A field with zero curl is a gradient, on a simply connected region, and a field with zero divergence is incompressible; a field can have either property without the other.
+O rotacional em um ponto é o eixo e a taxa da rotação local, e é por isso que sua direção importa em três dimensões, onde o rotacional plano era um único número. Um campo com rotacional nulo é um gradiente, em uma região simplesmente conexa, e um campo com divergente nulo é incompressível; um campo pode ter qualquer uma dessas propriedades sem a outra.

@@ -1,21 +1,21 @@
-# Federated learning
+# Aprendizado federado
 
-Federated learning trains a shared model across clients that keep their data local. Clients compute updates, and a server aggregates them.
+O aprendizado federado treina um modelo compartilhado entre clientes que mantêm seus dados locais. Os clientes calculam atualizações, e um servidor as agrega.
 
-## The round
+## A rodada
 
-Each round selects a subset of clients, sends the model and collects updates. The number of rounds sets the communication cost.
+Cada rodada seleciona um subconjunto de clientes, envia o modelo e coleta atualizações. O número de rodadas define o custo de comunicação.
 
-## Averaging
+## A média
 
-The server averages client updates, often weighted by sample count. A weighted average reduces to the pooled gradient when clients are honest.
+O servidor calcula a média das atualizações dos clientes, frequentemente ponderada pela contagem de amostras. Uma média ponderada se reduz ao gradiente agrupado quando os clientes são honestos.
 
-## The heterogeneity
+## A heterogeneidade
 
-Client distributions differ, so their gradients point in different directions. That disagreement slows convergence relative to independent and identical data.
+As distribuições dos clientes diferem, então seus gradientes apontam em direções diferentes. Essa discordância retarda a convergência em relação a dados independentes e identicamente distribuídos.
 
-To check your understanding, select clients, weight by samples and measure the disagreement.
+Para verificar seu entendimento, selecione clientes, pondere pelas amostras e meça a discordância.
 
-Federated learning moves computation to the data instead of the data to the model.
+O aprendizado federado move a computação até os dados em vez de mover os dados até o modelo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

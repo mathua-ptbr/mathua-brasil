@@ -1,19 +1,19 @@
-# Well-posed problems
+# Problemas bem postos
 
-A boundary-value problem is well posed when it has exactly one solution and that solution depends continuously on its data. Hadamard separated the three requirements because a problem can fail any one of them while still looking harmless.
+Um problema de valor de contorno é bem posto quando tem exatamente uma solução e essa solução depende continuamente de seus dados. Hadamard separou os três requisitos porque um problema pode falhar em qualquer um deles e ainda assim parecer inofensivo.
 
-## The three requirements
+## Os três requisitos
 
-Existence asks that a solution be available, uniqueness asks that there be only one, and continuous dependence asks that a small change of data produce a small change of solution. All three are needed before a numerical answer can be trusted.
+A existência pede que haja uma solução disponível, a unicidade pede que haja apenas uma, e a dependência contínua pede que uma pequena mudança nos dados produza uma pequena mudança na solução. Os três são necessários para que uma resposta numérica possa ser confiável.
 
-## Failure by data
+## Falha pelos dados
 
-Hadamard's Cauchy problem for Laplace's equation is the standard counterexample. The boundary data can be changed by an arbitrarily small amount while the solution changes by an arbitrarily large amount, so the third requirement fails even though a solution exists.
+O problema de Cauchy de Hadamard para a equação de Laplace é o contraexemplo padrão. Os dados de contorno podem ser alterados por uma quantidade arbitrariamente pequena enquanto a solução muda por uma quantidade arbitrariamente grande, de modo que o terceiro requisito falha mesmo que exista uma solução.
 
-## Why the definition matters
+## Por que a definição importa
 
-A discretisation inherits the conditioning of the continuous problem. An ill-posed problem needs regularisation before discretisation, because a finer mesh makes the discrete answer worse rather than better.
+Uma discretização herda o condicionamento do problema contínuo. Um problema mal posto precisa de regularização antes da discretização, porque uma malha mais fina torna a resposta discreta pior em vez de melhor.
 
-To check your understanding, state the three Hadamard requirements, state the data for the Cauchy problem and relate conditioning to discretisation.
+Para verificar sua compreensão, enuncie os três requisitos de Hadamard, enuncie os dados do problema de Cauchy e relacione o condicionamento à discretização.
 
-Well-posedness is a property of the problem and its data, not of the method used to solve it.
+A boa postura é uma propriedade do problema e de seus dados, não do método usado para resolvê-lo.

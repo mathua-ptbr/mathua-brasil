@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and cost-of-carry assumptions",
-    "section": "Forwards, futures and cost of carry: definition and assumptions",
+    "label": "Definições e hipóteses de custo de carregamento",
+    "section": "Forwards, futuros e custo de carregamento: definição e hipóteses",
     "subgoals": [
-      "Define the forward price and distinguish it from the futures price with daily settlement",
-      "Write the continuous-dividend and discrete-cost cost-of-carry formulas with their sign conventions",
-      "State the frictionless-market, known-rate, known-income and no-default assumptions"
+      "Definir o preço a termo e distingui-lo do preço futuro com liquidação diária",
+      "Escrever as fórmulas de custo de carregamento com dividendo contínuo e com custo discreto, com suas convenções de sinal",
+      "Enunciar as hipóteses de mercado sem fricções, taxa conhecida, rendimento conhecido e ausência de inadimplência"
     ]
   },
   {
-    "label": "Replication derivation and mispricing",
-    "section": "Forwards, futures and cost of carry: derivation and core formulas",
+    "label": "Derivação por replicação e precificação incorreta",
+    "section": "Forwards, futuros e custo de carregamento: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the forward price by buying spot and financing the position net of income received",
-      "Construct cash-and-carry and reverse cash-and-carry trades when the market forward price differs from fair value",
-      "Check the zero-maturity, zero-yield and yield-equal-rate boundary cases"
+      "Deduzir o preço a termo comprando à vista e financiando a posição líquida do rendimento recebido",
+      "Construir operações de cash-and-carry e de cash-and-carry reverso quando o preço a termo de mercado difere do valor justo",
+      "Verificar os casos-limite de vencimento zero, rendimento zero e rendimento igual à taxa"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Forwards, futures and cost of carry: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Forwards, futuros e custo de carregamento: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute a one-year forward price with a continuous dividend yield",
-      "Compute signed mispricing between an observed futures price and the fair forward price",
-      "Show that a dividend yield above the interest rate pushes the forward price below spot"
+      "Calcular um preço a termo de um ano com dividendo contínuo",
+      "Calcular a precificação incorreta com sinal entre um preço futuro observado e o preço a termo justo",
+      "Mostrar que um rendimento de dividendos acima da taxa de juros leva o preço a termo abaixo do preço à vista"
     ]
   }
 ]

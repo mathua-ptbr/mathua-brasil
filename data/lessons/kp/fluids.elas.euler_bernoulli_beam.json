@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cantilever deflection under a tip load",
-    "section": "Cantilever deflection under a tip load",
+    "label": "Deflexão de viga em balanço sob carga na extremidade",
+    "section": "Deflexão de viga em balanço sob carga na extremidade",
     "subgoals": [
-      "Compute cantilever tip deflection from load, length and flexural rigidity",
-      "Convert second moment of area from cm^4 to m^4",
-      "Explain the L^3 scaling of beam deflection with length"
+      "Calcular a deflexão na extremidade da viga em balanço a partir da carga, do comprimento e da rigidez à flexão",
+      "Converter o segundo momento de área de cm^4 para m^4",
+      "Explicar a proporcionalidade com L^3 da deflexão da viga em relação ao comprimento"
     ]
   },
   {
-    "label": "Bending stress in a simply supported beam",
-    "section": "Bending stress in a simply supported beam",
+    "label": "Tensão de flexão em uma viga simplesmente apoiada",
+    "section": "Tensão de flexão em uma viga simplesmente apoiada",
     "subgoals": [
-      "Compute maximum bending moment for a uniformly loaded simply supported beam",
-      "Calculate extreme-fiber bending stress for a rectangular cross-section",
-      "Explain why bending stress scales as square of depth for fixed moment"
+      "Calcular o momento fletor máximo para uma viga simplesmente apoiada com carga uniformemente distribuída",
+      "Calcular a tensão de flexão na fibra extrema para uma seção transversal retangular",
+      "Explicar por que a tensão de flexão é proporcional ao quadrado da altura para um momento fixo"
     ]
   },
   {
-    "label": "Cantilever deflection under uniform load",
-    "section": "Cantilever deflection under uniform load",
+    "label": "Deflexão de viga em balanço sob carga uniforme",
+    "section": "Deflexão de viga em balanço sob carga uniforme",
     "subgoals": [
-      "Compute cantilever free-end deflection under a uniformly distributed load",
-      "Integrate the beam equation with clamped and free boundary conditions",
-      "Compare fixed-end moment with the simply supported maximum moment"
+      "Calcular a deflexão na extremidade livre da viga em balanço sob carga uniformemente distribuída",
+      "Integrar a equação da viga com condições de contorno de engaste e extremidade livre",
+      "Comparar o momento na extremidade engastada com o momento máximo da viga simplesmente apoiada"
     ]
   }
 ]

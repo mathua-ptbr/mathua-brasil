@@ -1,15 +1,15 @@
-# Ordinary generating functions as series
+# Funções geradoras ordinárias como séries
 
-## From sequence to series
+## Da sequência à série
 
-A generating function packs a sequence into a power series: \(G(x) = \sum a_n x^n\). For \(a_n = n\) the series is \(x + 2x^2 + 3x^3 + \cdots\), which sums to \(x/(1-x)^2\) inside the unit interval. At \(x = 0.1\) the first three terms give 0.12 against the closed value 0.1235.
+Uma função geradora empacota uma sequência em uma série de potências: \(G(x) = \sum a_n x^n\). Para \(a_n = n\) a série é \(x + 2x^2 + 3x^3 + \cdots\), que soma \(x/(1-x)^2\) dentro do intervalo unitário. Em \(x = 0,1\) os três primeiros termos dão 0,12 contra o valor fechado 0,1235.
 
-## Extracting a coefficient
+## Extraindo um coeficiente
 
-The coefficient is recovered by differentiation: \(a_n = G^{(n)}(0)/n!\). For \(G(x) = 1/(1-2x) = \sum 2^n x^n\) the coefficient of \(x^3\) is 8. Three derivatives at zero give \(48/6 = 8\). Division in closed form is often the shorter route when the pattern is visible.
+O coeficiente é recuperado por derivação: \(a_n = G^{(n)}(0)/n!\). Para \(G(x) = 1/(1-2x) = \sum 2^n x^n\) o coeficiente de \(x^3\) é 8. Três derivadas em zero dão \(48/6 = 8\). A divisão na forma fechada costuma ser o caminho mais curto quando o padrão é visível.
 
-## The geometric generating function
+## A função geradora geométrica
 
-The geometric generating function is the base case: \(\sum x^n = 1/(1-x)\) has every coefficient equal to 1. At \(x = 1/2\) the series totals 2. Differentiating and multiplying by \(x\) gives \(x/(1-x)^2 = \sum n x^n\), which at \(x = 1/2\) also totals 2, so \(\sum n/2^n = 2\).
+A função geradora geométrica é o caso base: \(\sum x^n = 1/(1-x)\) tem todos os coeficientes iguais a 1. Em \(x = 1/2\) a série totaliza 2. Derivar e multiplicar por \(x\) dá \(x/(1-x)^2 = \sum n x^n\), que em \(x = 1/2\) também totaliza 2, logo \(\sum n/2^n = 2\).
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de prosseguir.

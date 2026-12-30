@@ -1,39 +1,39 @@
-# Feedback invariance of memoryless channel capacity
+# Invariância da capacidade de canal sem memória sob realimentação
 
-With noiseless feedback the encoder sees past channel outputs and can adapt future inputs. For a discrete memoryless channel this adaptivity cannot increase the ordinary capacity, although feedback can simplify coding and improve variable-length error behavior.
+Com realimentação sem ruído, o codificador vê as saídas passadas do canal e pode adaptar as entradas futuras. Para um canal discreto sem memória, essa adaptatividade não pode aumentar a capacidade ordinária, embora a realimentação possa simplificar a codificação e melhorar o comportamento de erro em comprimento variável.
 
-## Feedback model and memoryless invariance
+## Modelo de realimentação e invariância sem memória
 
-In a channel with feedback the input at time $i$ may depend on the message $W$ and all past outputs $Y^{i-1}$, so $X_i=f_i(W,Y^{i-1})$. The channel remains memoryless in the forward direction: $p(y_i\mid x_i,y^{i-1})=W(y_i\mid x_i)$. Feedback does not change the alphabet, the noise law or the physical number of channel uses. The capacity with feedback is the supremum of rates $\log_2 M/n$ for which vanishing block error is achievable under these causal encoder rules.
+Em um canal com realimentação, a entrada no instante $i$ pode depender da mensagem $W$ e de todas as saídas passadas $Y^{i-1}$, de modo que $X_i=f_i(W,Y^{i-1})$. O canal permanece sem memória na direção direta: $p(y_i\mid x_i,y^{i-1})=W(y_i\mid x_i)$. A realimentação não altera o alfabeto, a lei de ruído nem o número físico de usos do canal. A capacidade com realimentação é o supremo das taxas $\log_2 M/n$ para as quais se pode atingir erro de bloco tendendo a zero sob essas regras causais do codificador.
 
-## Feedback cannot increase DMC capacity
+## A realimentação não pode aumentar a capacidade de um CDSM
 
-Shannon's feedback theorem states that for a discrete memoryless channel the ordinary capacity and the feedback capacity coincide: $C_{\mathrm{fb}}=C$. For the upper bound expand the message information along the channel outputs:
+O teorema da realimentação de Shannon afirma que, para um canal discreto sem memória, a capacidade ordinária e a capacidade com realimentação coincidem: $C_{\mathrm{fb}}=C$. Para a cota superior, expanda a informação da mensagem ao longo das saídas do canal:
 $$\log_2 M=H(W)=I(W;Y^n)+H(W\mid Y^n)\le\sum_{i=1}^n I(W;Y_i\mid Y^{i-1})+1+P_e nR.$$
-Because $X_i$ is a function of $(W,Y^{i-1})$ and the channel is memoryless, conditioned on $Y^{i-1}$ the pair $(W,X_i)$ has the same effect on $Y_i$ through $X_i$, so $I(W;Y_i\mid Y^{i-1})\le I(X_i;Y_i\mid Y^{i-1})\le C$. Summing and dividing by $n$ yields the same converse rate bound as without feedback.
+Como $X_i$ é uma função de $(W,Y^{i-1})$ e o canal é sem memória, condicionado a $Y^{i-1}$ o par $(W,X_i)$ tem o mesmo efeito sobre $Y_i$ através de $X_i$, logo $I(W;Y_i\mid Y^{i-1})\le I(X_i;Y_i\mid Y^{i-1})\le C$. Somando e dividindo por $n$, obtém-se a mesma cota de taxa da recíproca que no caso sem realimentação.
 
-## Feedback benefits in erasure channels
+## Benefícios da realimentação em canais com apagamento
 
-Feedback can simplify achievability schemes. Over a binary erasure channel with erasure probability $\epsilon$ the sender can retransmit erased symbols until they arrive, giving an ARQ scheme with zero error in variable length. The number of transmissions for one symbol is geometric with success probability $1-\epsilon$, so expected uses per delivered symbol is $1/(1-\epsilon)$. Throughput measured in delivered bits per used channel time is $1-\epsilon=C_{\mathrm{BEC}}$, matching the feedback-invariant capacity. Feedback can also enlarge zero-error or variable-length capabilities without changing ordinary capacity.
+A realimentação pode simplificar esquemas de atingibilidade. Em um canal binário com apagamento e probabilidade de apagamento $\epsilon$, o transmissor pode retransmitir os símbolos apagados até que cheguem, dando um esquema ARQ com erro zero em comprimento variável. O número de transmissões de um símbolo é geométrico com probabilidade de sucesso $1-\epsilon$, então o número esperado de usos por símbolo entregue é $1/(1-\epsilon)$. A vazão medida em bits entregues por unidade de tempo de canal usado é $1-\epsilon=C_{\mathrm{BEC}}$, coincidindo com a capacidade invariante sob realimentação. A realimentação também pode ampliar capacidades de erro zero ou de comprimento variável sem alterar a capacidade ordinária.
 
-## Theorem
+## Teorema
 
-For every discrete memoryless channel, feedback does not increase capacity: $C_{\mathrm{fb}}=C$. For an upper bound expand the message information along the outputs:
+Para todo canal discreto sem memória, a realimentação não aumenta a capacidade: $C_{\mathrm{fb}}=C$. Para uma cota superior, expanda a informação da mensagem ao longo das saídas:
 $$H(W)=I(W;Y^n)+H(W\mid Y^n)\le\sum_{i=1}^n I(W;Y_i\mid Y^{i-1})+1+P_e nR.$$
-Because $X_i$ is a function of $(W,Y^{i-1})$ and the channel is memoryless, $I(W;Y_i\mid Y^{i-1})\le I(X_i;Y_i\mid Y^{i-1})\le C$, so $R\le (nC+1)/(n(1-P_e))$. The no-feedback achievability argument applies unchanged, so the two capacities coincide.
+Como $X_i$ é uma função de $(W,Y^{i-1})$ e o canal é sem memória, $I(W;Y_i\mid Y^{i-1})\le I(X_i;Y_i\mid Y^{i-1})\le C$, logo $R\le (nC+1)/(n(1-P_e))$. O argumento de atingibilidade sem realimentação se aplica sem alterações, de modo que as duas capacidades coincidem.
 
-## Worked example
+## Exemplo resolvido
 
-Take a BEC with erasure probability $\epsilon=1/4$. Its capacity with or without feedback is $C_{\mathrm{fb}}=1-1/4=0.75$ bits per use. With a simple retransmission rule over the feedback channel the expected number of uses per delivered bit is $1/(1-\epsilon)=1/(3/4)=4/3=1.333333$, whose inverse is 0.75 bits per use. For a BSC with crossover $1/4$ the feedback capacity is still $1-h_2(1/4)=0.188722$ bits per use, exactly the value without feedback. Feedback changes coding convenience but not these numbers.
+Considere um BEC com probabilidade de apagamento $\epsilon=1/4$. Sua capacidade com ou sem realimentação é $C_{\mathrm{fb}}=1-1/4=0,75$ bits por uso. Com uma regra simples de retransmissão pelo canal de realimentação, o número esperado de usos por bit entregue é $1/(1-\epsilon)=1/(3/4)=4/3=1,333333$, cujo inverso é 0,75 bits por uso. Para um BSC com probabilidade de cruzamento $1/4$, a capacidade com realimentação ainda é $1-h_2(1/4)=0,188722$ bits por uso, exatamente o valor sem realimentação. A realimentação altera a conveniência de codificação, mas não esses números.
 
-## Counterexample
+## Contraexemplo
 
-Feedback does not increase ordinary capacity, but it can change zero-error or finite-length performance. Over a BEC with any $\epsilon>0$, fixed-length codes have positive probability of at least one erasure and hence cannot achieve zero error at finite block length. With noiseless feedback a retransmission scheme achieves zero error after a random finite number of uses with probability one and finite expectation. Thus saying feedback is useless is too strong, while saying it raises capacity is false.
+A realimentação não aumenta a capacidade ordinária, mas pode alterar o desempenho com erro zero ou em comprimento finito. Em um BEC com qualquer $\epsilon>0$, códigos de comprimento fixo têm probabilidade positiva de pelo menos um apagamento e, portanto, não podem atingir erro zero em comprimento de bloco finito. Com realimentação sem ruído, um esquema de retransmissão atinge erro zero após um número aleatório finito de usos com probabilidade um e esperança finita. Assim, dizer que a realimentação é inútil é forte demais, enquanto dizer que ela aumenta a capacidade é falso.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to allow the encoder to choose inputs based on the current noise realization rather than only past outputs, which would require noncausal state information at the transmitter and can increase capacity. Another error is to confuse expected variable-length throughput with fixed-length capacity; capacity is defined with fixed block length and vanishing average error.
+Um erro comum é permitir que o codificador escolha as entradas com base na realização atual do ruído, em vez de apenas nas saídas passadas, o que exigiria informação não causal do estado no transmissor e pode aumentar a capacidade. Outro erro é confundir a vazão esperada em comprimento variável com a capacidade em comprimento fixo; a capacidade é definida com comprimento de bloco fixo e erro médio tendendo a zero.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on channel coding converse and BEC models and connects to ARQ protocols and source-channel separation.
+Esta aula se baseia na recíproca da codificação de canal e nos modelos de BEC e se conecta a protocolos ARQ e à separação fonte-canal.

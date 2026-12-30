@@ -1,29 +1,29 @@
 [
   {
-    "label": "From graph to matrix",
-    "section": "From graph to matrix",
+    "label": "Do grafo à matriz",
+    "section": "Do grafo à matriz",
     "subgoals": [
-      "Write one for each edge",
-      "Sum a row for the degree",
-      "Read symmetry from the graph"
+      "Escrever uma para cada aresta",
+      "Somar uma linha para obter o grau",
+      "Ler a simetria a partir do grafo"
     ]
   },
   {
-    "label": "Worked: walks of length two",
-    "section": "Worked: walks of length two",
+    "label": "Resolvido: passeios de comprimento dois",
+    "section": "Resolvido: passeios de comprimento dois",
     "subgoals": [
-      "Multiply A by itself",
-      "Count the length-two walks",
-      "Read the degree on the diagonal"
+      "Multiplicar A por ela mesma",
+      "Contar os passeios de comprimento dois",
+      "Ler o grau na diagonal"
     ]
   },
   {
-    "label": "What the spectrum sees",
-    "section": "What the spectrum sees",
+    "label": "O que o espectro enxerga",
+    "section": "O que o espectro enxerga",
     "subgoals": [
-      "Sum powers for closed walks",
-      "Test bipartiteness by symmetry",
-      "Meet cospectral non-isomorphic graphs"
+      "Somar potências para passeios fechados",
+      "Testar a bipartição pela simetria",
+      "Conhecer grafos coespectrais não isomorfos"
     ]
   }
 ]

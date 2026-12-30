@@ -1,29 +1,29 @@
 [
   {
-    "label": "SIR with births and deaths",
-    "section": "SIR with births and deaths",
+    "label": "SIR com nascimentos e mortes",
+    "section": "SIR com nascimentos e mortes",
     "subgoals": [
-      "Write the SIR equations with births and deaths and verify constant N",
-      "Derive R0=beta/(gamma+mu) when recovery and mortality both remove infectious individuals",
-      "Identify the disease-free equilibrium S=N, I=0, R=0"
+      "Escrever as equações SIR com nascimentos e mortes e verificar que N é constante",
+      "Deduzir R0=beta/(gamma+mu) quando tanto a recuperação quanto a mortalidade removem indivíduos infecciosos",
+      "Identificar o equilíbrio livre de doença S=N, I=0, R=0"
     ]
   },
   {
-    "label": "Endemic equilibrium with demography",
-    "section": "Endemic equilibrium with demography",
+    "label": "Equilíbrio endêmico com demografia",
+    "section": "Equilíbrio endêmico com demografia",
     "subgoals": [
-      "Solve dI/dt=0 and dS/dt=0 for the endemic equilibrium",
-      "Derive I*=(mu/beta)(R0-1)",
-      "Verify that the endemic equilibrium requires R0>1"
+      "Resolver dI/dt=0 e dS/dt=0 para o equilíbrio endêmico",
+      "Deduzir I*=(mu/beta)(R0-1)",
+      "Verificar que o equilíbrio endêmico exige R0>1"
     ]
   },
   {
-    "label": "Damped oscillations and damping rate",
-    "section": "Damped oscillations and damping rate",
+    "label": "Oscilações amortecidas e taxa de amortecimento",
+    "section": "Oscilações amortecidas e taxa de amortecimento",
     "subgoals": [
-      "Linearize the endemic system and show the trace is -mu R0",
-      "Derive the damping rate mu R0/2 from the eigenvalue real part",
-      "Explain how demographic turnover produces damped endemic cycles"
+      "Linearizar o sistema endêmico e mostrar que o traço é -mu R0",
+      "Deduzir a taxa de amortecimento mu R0/2 a partir da parte real do autovalor",
+      "Explicar como a renovação demográfica produz ciclos endêmicos amortecidos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Photon energy and frequency-wavelength conversion",
-    "section": "Photon energy and frequency-wavelength conversion",
+    "label": "Energia do fóton e conversão entre frequência e comprimento de onda",
+    "section": "Energia do fóton e conversão frequência-comprimento de onda",
     "subgoals": [
-      "Compute single-photon energy E = hf = hc/lambda in joules and electronvolts",
-      "Calculate photon arrival rate (photons per second) from optical beam power and wavelength",
-      "Convert freely between optical frequency, vacuum wavelength and photon energy"
+      "Calcular a energia de um único fóton E = hf = hc/lambda em joules e em elétrons-volt",
+      "Calcular a taxa de chegada de fótons (fótons por segundo) a partir da potência e do comprimento de onda de um feixe óptico",
+      "Converter livremente entre frequência óptica, comprimento de onda no vácuo e energia do fóton"
     ]
   },
   {
-    "label": "Work function and threshold frequency",
-    "section": "Work function and threshold frequency",
+    "label": "Função trabalho e frequência de corte",
+    "section": "Função trabalho e frequência de corte",
     "subgoals": [
-      "Compute cutoff wavelength lambda_0 = hc/phi and threshold frequency f_0 = phi/h for a metal",
-      "Test whether a given incident wavelength ejects photoelectrons from a specified work function",
-      "Determine a metal's work function from two stopping-potential measurements at different wavelengths"
+      "Calcular o comprimento de onda de corte lambda_0 = hc/phi e a frequência de corte f_0 = phi/h para um metal",
+      "Verificar se um dado comprimento de onda incidente ejeta fotoelétrons de uma função trabalho especificada",
+      "Determinar a função trabalho de um metal a partir de duas medidas de potencial de corte em comprimentos de onda diferentes"
     ]
   },
   {
-    "label": "Stopping potential and maximum kinetic energy",
-    "section": "Stopping potential and maximum kinetic energy",
+    "label": "Potencial de corte e energia cinética máxima",
+    "section": "Potencial de corte e energia cinética máxima",
     "subgoals": [
-      "Calculate maximum photoelectron kinetic energy K_max = hf - phi and stopping potential V_0 = K_max / e",
-      "Compute maximum photoelectron exit speed from nonrelativistic K_max = (1/2) m_e v_max^2",
-      "Predict how photocurrent and stopping potential respond separately to changes in intensity versus frequency"
+      "Calcular a energia cinética máxima do fotoelétron K_max = hf - phi e o potencial de corte V_0 = K_max / e",
+      "Calcular a velocidade máxima de saída do fotoelétron a partir de K_max = (1/2) m_e v_max^2 no regime não relativístico",
+      "Prever como a fotocorrente e o potencial de corte respondem separadamente a variações na intensidade e na frequência"
     ]
   }
 ]

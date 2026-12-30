@@ -1,45 +1,45 @@
-# FFT polynomial multiplication and NTT
+# Multiplicação de polinômios por FFT e NTT
 
-Evaluating polynomials at complex or modular roots of unity, multiplying pointwise and interpolating multiplies degree-n polynomials in O(n log n). This lesson develops FFT polynomial multiplication and NTT by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Avaliar polinômios em raízes da unidade complexas ou modulares, multiplicar ponto a ponto e interpolar multiplica polinômios de grau n em O(n log n). Esta aula desenvolve a multiplicação de polinômios por FFT e NTT fixando as definições, com foco nas equações que regem o processo e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## FFT polynomial multiplication and NTT: definitions and notation
+## Multiplicação de polinômios por FFT e NTT: definições e notação
 
-Evaluating polynomials at complex or modular roots of unity, multiplying pointwise and interpolating multiplies degree-n polynomials in O(n log n). The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Avaliar polinômios em raízes da unidade complexas ou modulares, multiplicar ponto a ponto e interpolar multiplica polinômios de grau n em O(n log n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## FFT polynomial multiplication and NTT: core result
+## Multiplicação de polinômios por FFT e NTT: resultado central
 
-The central claim for FFT polynomial multiplication and NTT is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Evaluating polynomials at complex or modular roots of unity, multiplying pointwise and interpolating multiplies degree-n polynomials in O(n log n). The derivation below records the structural reason this works.
+A afirmação central para a multiplicação de polinômios por FFT e NTT é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Avaliar polinômios em raízes da unidade complexas ou modulares, multiplicar ponto a ponto e interpolar multiplica polinômios de grau n em O(n log n). A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## FFT polynomial multiplication and NTT: worked patterns
+## Multiplicação de polinômios por FFT e NTT: padrões resolvidos
 
-Practice for FFT polynomial multiplication and NTT varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de multiplicação de polinômios por FFT e NTT varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-FFT polynomial multiplication and NTT: Evaluating polynomials at complex or modular roots of unity, multiplying pointwise and interpolating multiplies degree-n polynomials in O(n log n).
+Multiplicação de polinômios por FFT e NTT: avaliar polinômios em raízes da unidade complexas ou modulares, multiplicar ponto a ponto e interpolar multiplica polinômios de grau n em O(n log n).
 
-## Theorem
+## Teorema
 
-Under the definitions of FFT polynomial multiplication and NTT, every finite instance satisfies the characterization summarized here: Evaluating polynomials at complex or modular roots of unity, multiplying pointwise and interpolating multiplies degree-n polynomials in O(n log n).
+Sob as definições de multiplicação de polinômios por FFT e NTT, toda instância finita satisfaz a caracterização aqui resumida: avaliar polinômios em raízes da unidade complexas ou modulares, multiplicar ponto a ponto e interpolar multiplica polinômios de grau n em O(n log n).
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite encoding for FFT polynomial multiplication and NTT uses words of length 5 over an alphabet of 5 symbols. How many words are possible?
+Uma codificação finita para a multiplicação de polinômios por FFT e NTT usa palavras de comprimento 5 sobre um alfabeto de 5 símbolos. Quantas palavras são possíveis?
 
-The answer is **3125**. Each of the 5 positions has 5 choices, giving 5 to the 5 = 3125 words.
+A resposta é **3125**. Cada uma das 5 posições tem 5 escolhas, o que dá 5 elevado a 5 = 3125 palavras.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of FFT polynomial multiplication and NTT drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais da multiplicação de polinômios por FFT e NTT remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in FFT polynomial multiplication and NTT is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em multiplicação de polinômios por FFT e NTT é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cooley-Tukey fast Fourier transform complexity and Recurrences and divide-and-conquer analysis.
+Esta aula se baseia na complexidade da transformada rápida de Fourier de Cooley-Tukey e em Recorrências e análise de divisão e conquista.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euclid's Construction",
-    "section": "Euclid's Construction",
+    "label": "Construção de Euclides",
+    "section": "A Construção de Euclides",
     "subgoals": [
-      "Multiply the listed primes together",
-      "Add 1 to form N",
-      "Argue N brings a new prime factor"
+      "Multiplicar os primos listados entre si",
+      "Somar 1 para formar N",
+      "Argumentar que N traz um novo fator primo"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Form 2x3x5+1=31",
-      "Check 31 against 2, 3, 5",
-      "Split 30031 into 59x509 for the composite case"
+      "Formar 2x3x5+1=31",
+      "Verificar 31 em relação a 2, 3, 5",
+      "Decompor 30031 em 59x509 para o caso composto"
     ]
   },
   {
-    "label": "Why This Proves Infinitude",
-    "section": "Why This Proves Infinitude",
+    "label": "Por que isso prova a infinitude",
+    "section": "Por Que Isso Prova a Infinitude",
     "subgoals": [
-      "Assume finitely many primes",
-      "Apply the construction to the full list",
-      "Conclude a contradiction"
+      "Supor que há uma quantidade finita de primos",
+      "Aplicar a construção à lista completa",
+      "Concluir uma contradição"
     ]
   }
 ]

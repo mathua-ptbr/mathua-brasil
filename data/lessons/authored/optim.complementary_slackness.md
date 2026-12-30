@@ -1,17 +1,17 @@
-# Complementary slackness
+# Folgas complementares
 
-Complementary slackness pairs each inequality constraint with its multiplier and requires at least one of them to be zero. A constraint with positive slack has a zero price, and a positive price means the constraint is tight. The condition is necessary and sufficient for optimality together with primal and dual feasibility.
+As folgas complementares emparelham cada restrição de desigualdade com o seu multiplicador e exigem que pelo menos um deles seja zero. Uma restrição com folga positiva tem preço zero, e um preço positivo significa que a restrição está ativa. A condição é necessária e suficiente para a otimalidade, juntamente com a viabilidade primal e dual.
 
-## Testing a pair
+## Testando um par
 
-For each inequality, multiply the slack by the multiplier and check that the product is zero. A positive product means the pair is not complementary. The test is arithmetic once the slack and the multiplier are known, and it is the quickest way to confirm a claimed solution.
+Para cada desigualdade, multiplique a folga pelo multiplicador e verifique que o produto é zero. Um produto positivo significa que o par não é complementar. O teste é aritmético uma vez conhecidas a folga e o multiplicador, e é a maneira mais rápida de confirmar uma solução proposta.
 
-## Finding a complementary solution
+## Encontrando uma solução complementar
 
-Given an optimal basis, the multipliers come from the dual equations and the slacks from the primal values. The complementary pattern says which constraints can be tight. Solving the resulting smaller system gives the candidate, which is then checked for feasibility and optimality.
+Dada uma base ótima, os multiplicadores vêm das equações duais e as folgas dos valores primais. O padrão complementar indica quais restrições podem estar ativas. Resolver o sistema menor resultante fornece o candidato, que é então verificado quanto à viabilidade e à otimalidade.
 
-## Using a positive multiplier
+## Usando um multiplicador positivo
 
-A positive multiplier marks a binding constraint and measures its marginal value. A zero multiplier on a binding constraint is allowed, but a positive multiplier on a slack constraint is not. The distinction matters when a price is quoted for relaxing a constraint.
+Um multiplicador positivo marca uma restrição ativa e mede o seu valor marginal. Um multiplicador zero em uma restrição ativa é permitido, mas um multiplicador positivo em uma restrição com folga não é. A distinção importa quando se cota um preço para relaxar uma restrição.
 
-Complementary slackness is the bridge between a solution and its prices. It explains which constraints matter at the optimum and which can be ignored locally.
+As folgas complementares são a ponte entre uma solução e os seus preços. Elas explicam quais restrições importam no ótimo e quais podem ser ignoradas localmente.

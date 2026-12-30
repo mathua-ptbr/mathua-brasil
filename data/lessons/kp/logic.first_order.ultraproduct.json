@@ -1,29 +1,29 @@
 [
   {
-    "label": "Filters, ultrafilters and finite-index voting",
-    "section": "Filters, ultrafilters and finite-index voting",
+    "label": "Filtros, ultrafiltros e votação de índice finito",
+    "section": "Filtros, ultrafiltros e votação em índices finitos",
     "subgoals": [
-      "Count subsets in a principal ultrafilter and count total ultrafilters on a finite index set",
-      "Verify the filter intersection, upward-closure and ultrafilter dichotomy axioms",
-      "Distinguish principal ultrafilters on finite sets from non-principal ultrafilters extending the cofinite filter"
+      "Contar subconjuntos em um ultrafiltro principal e contar o total de ultrafiltros em um conjunto de índices finito",
+      "Verificar os axiomas de interseção de filtros, fechamento para cima e dicotomia de ultrafiltros",
+      "Distinguir ultrafiltros principais em conjuntos finitos de ultrafiltros não principais que estendem o filtro cofinito"
     ]
   },
   {
-    "label": "Reduced products and ultraproduct quotient structures",
-    "section": "Reduced products and ultraproduct quotient structures",
+    "label": "Produtos reduzidos e estruturas quociente de ultraprodutos",
+    "section": "Produtos reduzidos e estruturas quociente de ultraproduto",
     "subgoals": [
-      "Compute Cartesian product size versus quotient cardinality of a finite ultraproduct modulo a principal ultrafilter",
-      "Verify well-definedness of constants, functions and relations on equivalence classes modulo an ultrafilter",
-      "Construct the diagonal elementary embedding of a structure into its ultrapower"
+      "Calcular o tamanho do produto cartesiano versus a cardinalidade do quociente de um ultraproduto finito módulo um ultrafiltro principal",
+      "Verificar a boa definição de constantes, funções e relações em classes de equivalência módulo um ultrafiltro",
+      "Construir a imersão elementar diagonal de uma estrutura em seu ultrapotência"
     ]
   },
   {
-    "label": "Los's Fundamental Theorem and compactness without syntax",
-    "section": "Los's Fundamental Theorem and compactness without syntax",
+    "label": "Teorema Fundamental de Łoś e compacidade sem sintaxe",
+    "section": "O Teorema Fundamental de Łoś e a compacidade sem sintaxe",
     "subgoals": [
-      "Determine sentence truth in an ultraproduct from the index set of coordinates satisfying the sentence",
-      "Trace where the ultrafilter dichotomy and Axiom of Choice enter the proof of Los's theorem",
-      "Show how a proper non-ultrafilter breaks disjunction transfer in a reduced product"
+      "Determinar a verdade de uma sentença em um ultraproduto a partir do conjunto de índices de coordenadas que satisfazem a sentença",
+      "Rastrear onde a dicotomia de ultrafiltros e o Axioma da Escolha entram na prova do teorema de Łoś",
+      "Mostrar como um não-ultrafiltro próprio quebra a transferência de disjunção em um produto reduzido"
     ]
   }
 ]

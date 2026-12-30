@@ -1,29 +1,29 @@
 [
   {
-    "label": "The reproducing property",
-    "section": "The reproducing property",
+    "label": "A propriedade de reprodução",
+    "section": "A propriedade de reprodução",
     "subgoals": [
-      "State the identity",
-      "Reproduce a value",
-      "Identify the kernel section"
+      "Enunciar a identidade",
+      "Reproduzir um valor",
+      "Identificar a seção do kernel"
     ]
   },
   {
-    "label": "The representer theorem",
-    "section": "The representer theorem",
+    "label": "O teorema do representante",
+    "section": "O teorema do representante",
     "subgoals": [
-      "Count the coefficients",
-      "Span the data",
-      "Add the penalty"
+      "Contar os coeficientes",
+      "Gerar o espaço dos dados",
+      "Adicionar a penalidade"
     ]
   },
   {
-    "label": "The norm",
-    "section": "The norm",
+    "label": "A norma",
+    "section": "A norma",
     "subgoals": [
-      "Write the quadratic form",
-      "Apply the Gram matrix",
-      "Penalise the coefficients"
+      "Escrever a forma quadrática",
+      "Aplicar a matriz de Gram",
+      "Penalizar os coeficientes"
     ]
   }
 ]

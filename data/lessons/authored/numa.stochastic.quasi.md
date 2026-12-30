@@ -1,21 +1,21 @@
 # Quasi-Monte Carlo
 
-Quasi-Monte Carlo replaces random points with a low-discrepancy sequence. The points fill the domain more evenly, so the error falls faster than the random rate in low dimension.
+O Quasi-Monte Carlo substitui pontos aleatórios por uma sequência de baixa discrepância. Os pontos preenchem o domínio de forma mais uniforme, de modo que o erro cai mais rápido do que a taxa aleatória em dimensão baixa.
 
-## Discrepancy
+## Discrepância
 
-Discrepancy measures the largest gap between the empirical and true fraction of points in a box. A low-discrepancy sequence keeps it small.
+A discrepância mede a maior diferença entre a fração empírica e a fração verdadeira de pontos em uma caixa. Uma sequência de baixa discrepância mantém essa diferença pequena.
 
-## Error rate
+## Taxa de erro
 
-For a smooth integrand the error is about \(O((\log N)^{d}/N)\), better than \(N^{-1/2}\) when d is modest. The logarithm eventually dominates in high dimension.
+Para um integrando suave, o erro é aproximadamente \(O((\log N)^{d}/N)\), melhor do que \(N^{-1/2}\) quando d é modesto. O logaritmo acaba dominando em dimensão alta.
 
-## Randomisation
+## Aleatorização
 
-Scrambling restores unbiasedness and gives a computable error estimate. The scrambled sequence keeps its low discrepancy.
+O scrambling restaura a ausência de viés e fornece uma estimativa de erro computável. A sequência embaralhada mantém sua baixa discrepância.
 
-To check your understanding, compare counts in a box, compare with the random rate and scramble the sequence.
+Para verificar seu entendimento, compare as contagens em uma caixa, compare com a taxa aleatória e embaralhe a sequência.
 
-Evenly spread points beat random ones until the dimension catches up.
+Pontos uniformemente distribuídos superam os aleatórios até que a dimensão se torne o fator dominante.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

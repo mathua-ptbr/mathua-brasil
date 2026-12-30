@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three conditions",
-    "section": "The three conditions",
+    "label": "As três condições",
+    "section": "As três condições",
     "subgoals": [
-      "Test relevance",
-      "Assume exclusion",
-      "Assume independence"
+      "Testar a relevância",
+      "Assumir a exclusão",
+      "Assumir a independência"
     ]
   },
   {
-    "label": "Two-stage least squares",
-    "section": "Two-stage least squares",
+    "label": "Mínimos quadrados em dois estágios",
+    "section": "Mínimos quadrados em dois estágios",
     "subgoals": [
-      "Predict the treatment",
-      "Regress the outcome",
-      "Count the stages"
+      "Prever o tratamento",
+      "Regredir o desfecho",
+      "Contar os estágios"
     ]
   },
   {
-    "label": "Weak instruments",
-    "section": "Weak instruments",
+    "label": "Instrumentos fracos",
+    "section": "Instrumentos fracos",
     "subgoals": [
-      "Read the F statistic",
-      "Inflate the variance",
-      "Reject a weak instrument"
+      "Ler a estatística F",
+      "Inflar a variância",
+      "Rejeitar um instrumento fraco"
     ]
   }
 ]

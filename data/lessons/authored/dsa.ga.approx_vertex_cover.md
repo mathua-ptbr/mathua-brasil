@@ -1,45 +1,45 @@
-# Approximation ratios: vertex cover and metric TSP
+# Razões de aproximação: cobertura de vértices e TSP métrico
 
-Maximal matchings give a 2-approximation for NP-hard vertex cover, and MST doubling plus Christofides matching give 2- and 1.5-approximations for metric TSP. This lesson develops Approximation ratios: vertex cover and metric TSP by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Emparelhamentos maximais fornecem uma 2-aproximação para a cobertura de vértices NP-difícil, e a duplicação da AGM mais o emparelhamento de Christofides fornecem aproximações de 2 e 1,5 para o TSP métrico. Esta lição desenvolve Razões de aproximação: cobertura de vértices e TSP métrico fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Approximation ratios: vertex cover and metric TSP: definitions and notation
+## Razões de aproximação: cobertura de vértices e TSP métrico: definições e notação
 
-Maximal matchings give a 2-approximation for NP-hard vertex cover, and MST doubling plus Christofides matching give 2- and 1.5-approximations for metric TSP. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Emparelhamentos maximais fornecem uma 2-aproximação para a cobertura de vértices NP-difícil, e a duplicação da AGM mais o emparelhamento de Christofides fornecem aproximações de 2 e 1,5 para o TSP métrico. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Approximation ratios: vertex cover and metric TSP: core result
+## Razões de aproximação: cobertura de vértices e TSP métrico: resultado central
 
-The central claim for Approximation ratios: vertex cover and metric TSP is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Maximal matchings give a 2-approximation for NP-hard vertex cover, and MST doubling plus Christofides matching give 2- and 1.5-approximations for metric TSP. The derivation below records the structural reason this works.
+A afirmação central para Razões de aproximação: cobertura de vértices e TSP métrico é verificada desmembrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Emparelhamentos maximais fornecem uma 2-aproximação para a cobertura de vértices NP-difícil, e a duplicação da AGM mais o emparelhamento de Christofides fornecem aproximações de 2 e 1,5 para o TSP métrico. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Approximation ratios: vertex cover and metric TSP: worked patterns
+## Razões de aproximação: cobertura de vértices e TSP métrico: padrões resolvidos
 
-Practice for Approximation ratios: vertex cover and metric TSP varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para Razões de aproximação: cobertura de vértices e TSP métrico varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Approximation ratios: vertex cover and metric TSP: Maximal matchings give a 2-approximation for NP-hard vertex cover, and MST doubling plus Christofides matching give 2- and 1.5-approximations for metric TSP.
+Razões de aproximação: cobertura de vértices e TSP métrico: Emparelhamentos maximais fornecem uma 2-aproximação para a cobertura de vértices NP-difícil, e a duplicação da AGM mais o emparelhamento de Christofides fornecem aproximações de 2 e 1,5 para o TSP métrico.
 
-## Theorem
+## Teorema
 
-Under the definitions of Approximation ratios: vertex cover and metric TSP, every finite instance satisfies the characterization summarized here: Maximal matchings give a 2-approximation for NP-hard vertex cover, and MST doubling plus Christofides matching give 2- and 1.5-approximations for metric TSP.
+Sob as definições de Razões de aproximação: cobertura de vértices e TSP métrico, toda instância finita satisfaz a caracterização aqui resumida: Emparelhamentos maximais fornecem uma 2-aproximação para a cobertura de vértices NP-difícil, e a duplicação da AGM mais o emparelhamento de Christofides fornecem aproximações de 2 e 1,5 para o TSP métrico.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desmembre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A paired construction for Approximation ratios: vertex cover and metric TSP offers 9 choices in the first slot and 9 choices in the second. How many ordered pairs are possible?
+Uma construção emparelhada para Razões de aproximação: cobertura de vértices e TSP métrico oferece 9 escolhas na primeira posição e 9 escolhas na segunda. Quantos pares ordenados são possíveis?
 
-The answer is **81**. Independent choices multiply, giving 9 times 9 = 81 ordered pairs.
+A resposta é **81**. Escolhas independentes se multiplicam, dando 9 vezes 9 = 81 pares ordenados.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Approximation ratios: vertex cover and metric TSP drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Razões de aproximação: cobertura de vértices e TSP métrico remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Approximation ratios: vertex cover and metric TSP is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Razões de aproximação: cobertura de vértices e TSP métrico é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on NP-complete problems and Kruskal's and Prim's minimum spanning trees. It provides the foundation for Set cover harmonic approximation and PTAS knapsack.
+Esta lição se baseia em problemas NP-completos e nas árvores geradoras mínimas de Kruskal e Prim. Ela fornece a base para a aproximação harmônica da cobertura de conjuntos e para o PTAS da mochila.

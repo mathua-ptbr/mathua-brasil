@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fitting without matching",
-    "section": "Fitting without matching",
+    "label": "Ajustar sem corresponder exatamente",
+    "section": "Ajuste sem correspondência exata",
     "subgoals": [
-      "Count the data against the free parameters",
-      "Form the sum of squared gaps",
-      "Minimise that sum"
+      "Contar os dados em relação aos parâmetros livres",
+      "Formar a soma dos quadrados dos desvios",
+      "Minimizar essa soma"
     ]
   },
   {
-    "label": "Worked: the slope of a line",
-    "section": "Worked: the slope of a line",
+    "label": "Resolvido: o coeficiente angular de uma reta",
+    "section": "Exemplo resolvido: o coeficiente angular de uma reta",
     "subgoals": [
-      "Centre the data by subtracting the means",
-      "Form the centred cross sum",
-      "Divide by the centred sum of squares"
+      "Centrar os dados subtraindo as médias",
+      "Formar a soma dos produtos centrados",
+      "Dividir pela soma dos quadrados centrados"
     ]
   },
   {
-    "label": "Why least squares is popular",
-    "section": "Why least squares is popular",
+    "label": "Por que os mínimos quadrados são populares",
+    "section": "Por que os mínimos quadrados são populares",
     "subgoals": [
-      "Note the uniqueness",
-      "Connect it to Gaussian errors",
-      "See the effect of an outlier"
+      "Observar a unicidade",
+      "Relacioná-los aos erros gaussianos",
+      "Ver o efeito de um valor atípico"
     ]
   }
 ]

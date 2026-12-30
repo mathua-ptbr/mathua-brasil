@@ -1,29 +1,29 @@
 [
   {
-    "label": "Simple functions",
-    "section": "Simple functions",
+    "label": "Funções simples",
+    "section": "Funções simples",
     "subgoals": [
-      "Write the governing relation for the integral of a simple function",
-      "Substitute the given values in the simple functions step",
-      "Simplify and state the simple functions result"
+      "Escrever a relação que rege a integral de uma função simples",
+      "Substituir os valores dados na etapa de funções simples",
+      "Simplificar e indicar o resultado de funções simples"
     ]
   },
   {
-    "label": "Integrating over disjoint intervals",
-    "section": "Integrating over disjoint intervals",
+    "label": "Integração em intervalos disjuntos",
+    "section": "Integrando sobre intervalos disjuntos",
     "subgoals": [
-      "Write the governing relation for the integral of a simple function",
-      "Substitute the given values in the integrating over disjoint intervals step",
-      "Simplify and state the integrating over disjoint intervals result"
+      "Escrever a relação que rege a integral de uma função simples",
+      "Substituir os valores dados na etapa de integração em intervalos disjuntos",
+      "Simplificar e indicar o resultado da integração em intervalos disjuntos"
     ]
   },
   {
-    "label": "Counting measure",
-    "section": "Counting measure",
+    "label": "Medida de contagem",
+    "section": "Medida de contagem",
     "subgoals": [
-      "Write the governing relation for the integral of a simple function",
-      "Substitute the given values in the counting measure step",
-      "Simplify and state the counting measure result"
+      "Escrever a relação que rege a integral de uma função simples",
+      "Substituir os valores dados na etapa de medida de contagem",
+      "Simplificar e indicar o resultado da medida de contagem"
     ]
   }
 ]

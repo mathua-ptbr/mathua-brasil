@@ -1,15 +1,15 @@
-# The Implicit Function Theorem
+# O Teorema da Função Implícita
 
-**Implicit function theorem:** an equation in two variables defines one variable as a function of the other near a point where the partial derivative in that variable is not zero, with the derivative given by a ratio.
+**Teorema da função implícita:** uma equação em duas variáveis define uma variável como função da outra nas proximidades de um ponto em que a derivada parcial em relação a essa variável não é zero, com a derivada dada por uma razão.
 
-## When the equation gives a function
+## Quando a equação define uma função
 
-An equation in two variables usually does not name one variable as a function of the other, but near a point it often does. The implicit function theorem says that if the partial derivative with respect to the dependent variable is not zero at the point, then the equation can be solved for that variable on a small neighbourhood, giving a differentiable function whose graph lies on the contour. The nonvanishing derivative is the condition that the contour crosses the point transversally rather than turning back on itself, which is exactly what makes a single-valued branch possible.
+Uma equação em duas variáveis geralmente não nomeia uma variável como função da outra, mas nas proximidades de um ponto ela frequentemente o faz. O teorema da função implícita diz que, se a derivada parcial em relação à variável dependente não é zero no ponto, então a equação pode ser resolvida para essa variável em uma pequena vizinhança, dando uma função diferenciável cujo gráfico está sobre a curva de nível. A derivada não nula é a condição de que a curva de nível atravessa o ponto transversalmente, em vez de retornar sobre si mesma, o que é exatamente o que torna possível um ramo unívoco.
 
-## The derivative formula
+## A fórmula da derivada
 
-The derivative of the implicit function is minus the ratio of the partial derivative with respect to the independent variable to the partial derivative with respect to the dependent variable. The minus sign comes from differentiating the equation and solving for the slope, since the total derivative of the constant is zero. Differentiating again gives the second derivative and the curvature. The formula is the two-variable version of the one-variable implicit differentiation already used on circles and other curves.
+A derivada da função implícita é menos a razão entre a derivada parcial em relação à variável independente e a derivada parcial em relação à variável dependente. O sinal de menos vem de derivar a equação e resolver para o coeficiente angular, já que a derivada total da constante é zero. Derivar novamente fornece a segunda derivada e a curvatura. A fórmula é a versão em duas variáveis da derivação implícita em uma variável, já usada em circunferências e outras curvas.
 
-## Consequences and uses
+## Consequências e usos
 
-The theorem is what lets the level sets of a function be described as graphs, and it underlies the implicit and inverse function theorems in several variables, the tangent plane to a level surface, and the way constraints are handled in optimisation. In economics it gives the marginal rate of substitution as a ratio of partial derivatives. Its hypothesis is local: away from the point the branch may fail to exist or may split, which is why the conclusion is only about a neighbourhood.
+O teorema é o que permite descrever os conjuntos de nível de uma função como gráficos, e está na base dos teoremas da função implícita e da função inversa em várias variáveis, do plano tangente a uma superfície de nível e da forma como as restrições são tratadas em otimização. Em economia, ele fornece a taxa marginal de substituição como uma razão de derivadas parciais. Sua hipótese é local: longe do ponto, o ramo pode deixar de existir ou pode se dividir, e é por isso que a conclusão se refere apenas a uma vizinhança.

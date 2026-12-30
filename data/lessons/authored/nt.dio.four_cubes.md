@@ -1,21 +1,21 @@
-# Sums of four cubes
+# Somas de quatro cubos
 
-Sums of four cubes represent many integers, but a modulo nine obstruction excludes two residue classes. The problem is a famous open case of Waring's problem.
+As somas de quatro cubos representam muitos inteiros, mas uma obstrução módulo nove exclui duas classes de resíduos. O problema é um famoso caso em aberto do problema de Waring.
 
-## The obstruction
+## A obstrução
 
-A cube is congruent to zero, one or minus one modulo nine. A sum of four cubes therefore cannot be congruent to four or five modulo nine.
+Um cubo é congruente a zero, um ou menos um módulo nove. Uma soma de quatro cubos, portanto, não pode ser congruente a quatro ou cinco módulo nove.
 
-## Small solutions
+## Soluções pequenas
 
-Many small integers have explicit four-cube representations. One is one cubed plus one cubed plus minus one cubed, and the pattern extends.
+Muitos inteiros pequenos têm representações explícitas em quatro cubos. Um deles é um ao cubo mais um ao cubo mais menos um ao cubo, e o padrão se estende.
 
-## The open problem
+## O problema em aberto
 
-Whether every integer avoiding the obstruction is a sum of four cubes is open. The answer for three cubes was settled only recently.
+Se todo inteiro que evita a obstrução é uma soma de quatro cubos é uma questão em aberto. A resposta para três cubos só foi estabelecida recentemente.
 
-To check your understanding, list cube residues, cube each term and state the conjecture.
+Para verificar sua compreensão, liste os resíduos dos cubos, eleve cada termo ao cubo e enuncie a conjectura.
 
-Four cubes are blocked by a congruence modulo nine, and clearing that block is one of the remaining hard problems in additive number theory.
+Os quatro cubos são bloqueados por uma congruência módulo nove, e remover esse bloqueio é um dos problemas difíceis que restam na teoria aditiva dos números.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

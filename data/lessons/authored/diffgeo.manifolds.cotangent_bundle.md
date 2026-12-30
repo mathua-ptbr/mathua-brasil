@@ -1,35 +1,35 @@
-# Cotangent bundle
+# Fibrado cotangente
 
-The cotangent bundle is dual to the tangent bundle and carries a canonical one-form and symplectic form. These structures require no metric or coordinate choice.
+O fibrado cotangente é dual ao fibrado tangente e carrega uma 1-forma canônica e uma forma simplética. Essas estruturas não exigem escolha de métrica nem de coordenadas.
 
-## Definition
+## Definição
 
-For a smooth $n$-manifold $M$, the cotangent space is $T_p^*M=\operatorname{Hom}_{\mathbb R}(T_pM,\mathbb R)$ and the cotangent bundle is
+Para uma variedade suave $n$-dimensional $M$, o espaço cotangente é $T_p^*M=\operatorname{Hom}_{\mathbb R}(T_pM,\mathbb R)$ e o fibrado cotangente é
 $$T^*M=\{(p,\alpha):p\in M,\ \alpha\in T_p^*M\}$$
-with projection $\pi(p,\alpha)=p$. It is a smooth rank-$n$ vector bundle and a manifold of dimension $2n$. In local coordinates $(x^1,\dots,x^n)$, a covector is $\alpha=\sum_i p_i\,dx^i$, and on overlaps $p'_j=\sum_i p_i\,\partial x^i/\partial y^j$.
+com projeção $\pi(p,\alpha)=p$. É um fibrado vetorial suave de posto $n$ e uma variedade de dimensão $2n$. Em coordenadas locais $(x^1,\dots,x^n)$, um covetor é $\alpha=\sum_i p_i\,dx^i$, e nas sobreposições $p'_j=\sum_i p_i\,\partial x^i/\partial y^j$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The cotangent bundle is a smooth rank-$n$ vector bundle. The Liouville one-form
+**Teorema.** O fibrado cotangente é um fibrado vetorial suave de posto $n$. A 1-forma de Liouville
 $$\theta=\sum_{i=1}^n p_i\,dx^i$$
-is defined invariantly by $\theta_{(p,\alpha)}(v)=\alpha(d\pi_{(p,\alpha)}v)$. Its exterior derivative $\omega=-d\theta=\sum_i dx^i\wedge dp_i$ is closed and nondegenerate, hence a symplectic form on $T^*M$.
+é definida de forma invariante por $\theta_{(p,\alpha)}(v)=\alpha(d\pi_{(p,\alpha)}v)$. Sua derivada exterior $\omega=-d\theta=\sum_i dx^i\wedge dp_i$ é fechada e não degenerada, logo é uma forma simplética em $T^*M$.
 
-**Proof sketch.** The transition law for $p_i$ is the dual of the tangent transformation law because $\alpha(v)$ is invariant. The cocycle identity for inverse transpose Jacobians follows from the chain rule. Under a coordinate change, the term from transforming $dx^i$ cancels the transformation of $p_i$, so $\theta$ is global. In cotangent coordinates $-d\theta=\sum_i dx^i\wedge dp_i$ is a constant nondegenerate skew form, and $d\omega=0$ follows from $d^2=0$.
+**Esboço da demonstração.** A lei de transformação para $p_i$ é a dual da lei de transformação tangente porque $\alpha(v)$ é invariante. A identidade de cociclo para as jacobianas transpostas inversas decorre da regra da cadeia. Sob uma mudança de coordenadas, o termo proveniente da transformação de $dx^i$ cancela a transformação de $p_i$, de modo que $\theta$ é global. Em coordenadas cotangentes, $-d\theta=\sum_i dx^i\wedge dp_i$ é uma forma skew constante não degenerada, e $d\omega=0$ decorre de $d^2=0$.
 
-## Worked example
+## Exemplo resolvido
 
-On $T^*\mathbb R^2$ with coordinates $(x,y,p_x,p_y)$ the Liouville form is $\theta=p_x\,dx+p_y\,dy$. At the point $(0,0,3,-1)$ apply $\theta$ to the tangent vector $v=(2,4,5,6)$. Since $d\pi(v)=(2,4)$,
+Em $T^*\mathbb R^2$ com coordenadas $(x,y,p_x,p_y)$, a forma de Liouville é $\theta=p_x\,dx+p_y\,dy$. No ponto $(0,0,3,-1)$, aplique $\theta$ ao vetor tangente $v=(2,4,5,6)$. Como $d\pi(v)=(2,4)$,
 $$\theta(v)=p_x\cdot2+p_y\cdot4=3\cdot2+(-1)\cdot4=2.$$
-The momentum components 5 and 6 do not contribute because $\theta$ vanishes on vertical vectors.
+As componentes de momento 5 e 6 não contribuem porque $\theta$ se anula em vetores verticais.
 
-## Counterexample
+## Contraexemplo
 
-The tangent and cotangent bundles of a general manifold are not canonically isomorphic. In polar coordinates tangent components transform contravariantly while covector components transform covariantly. Also, with $\theta=\sum p_i\,dx^i$ the symplectic form is $\omega=-d\theta$; some texts use $\theta=-\sum p_i\,dx^i$ and $\omega=d\theta$.
+Os fibrados tangente e cotangente de uma variedade geral não são canonicamente isomorfos. Em coordenadas polares, as componentes tangentes se transformam de forma contravariante, enquanto as componentes de covetor se transformam de forma covariante. Além disso, com $\theta=\sum p_i\,dx^i$ a forma simplética é $\omega=-d\theta$; alguns textos usam $\theta=-\sum p_i\,dx^i$ e $\omega=d\theta$.
 
-## Common misconceptions
+## Erros comuns
 
-A covector is not a tangent vector with the same coordinate transformation law. The fiber of $T_p^*M$ has dimension $n$, not $2n$; the total space has dimension $2n$ because the base contributes another $n$ dimensions.
+Um covetor não é um vetor tangente com a mesma lei de transformação de coordenadas. A fibra de $T_p^*M$ tem dimensão $n$, não $2n$; o espaço total tem dimensão $2n$ porque a base contribui com outras $n$ dimensões.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on tangent maps and differential forms. It leads to tensor bundles, the metric identification of tangent and cotangent spaces and symplectic geometry.
+Baseia-se em aplicações tangentes e formas diferenciais. Conduz a fibrados tensoriais, à identificação métrica dos espaços tangente e cotangente e à geometria simplética.

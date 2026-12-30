@@ -1,21 +1,21 @@
-# The Rayleigh quotient
+# O quociente de Rayleigh
 
-The Rayleigh quotient is a weighted average of the eigenvalues with weights from the vector components. It is stationary exactly at the eigenvectors.
+O quociente de Rayleigh é uma média ponderada dos autovalores, com pesos provenientes das componentes do vetor. Ele é estacionário exatamente nos autovetores.
 
-## Definition
+## Definição
 
-For a symmetric matrix, \(R(x)=x^{T}Ax/x^{T}x\) lies between the smallest and largest eigenvalue. Scaling \(x\) leaves the quotient unchanged.
+Para uma matriz simétrica, \(R(x)=x^{T}Ax/x^{T}x\) está entre o menor e o maior autovalor. Escalar \(x\) deixa o quociente inalterado.
 
-## Stationarity
+## Estacionariedade
 
-A vanishing gradient means \(Ax=R(x)x\), so every stationary point is an eigenvector. The quotient there equals the corresponding eigenvalue.
+Um gradiente nulo significa \(Ax=R(x)x\), logo todo ponto estacionário é um autovetor. O quociente nesse ponto é igual ao autovalor correspondente.
 
-## Convergence rate
+## Taxa de convergência
 
-Power iteration converges at a rate set by the ratio of the two largest eigenvalues in modulus. The quotient converges twice as fast as the vector.
+A iteração das potências converge a uma taxa determinada pela razão entre os dois maiores autovalores em módulo. O quociente converge duas vezes mais rápido que o vetor.
 
-To check your understanding, compute the quotient, set the gradient to zero and compare the eigenvalue ratio.
+Para verificar sua compreensão, calcule o quociente, iguale o gradiente a zero e compare a razão entre os autovalores.
 
-The quotient turns a vector into the eigenvalue it is closest to representing.
+O quociente transforma um vetor no autovalor que ele representa mais proximamente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,15 +1,15 @@
-# The Fundamental Theorem of Calculus
+# O Teorema Fundamental do Cálculo
 
-**Fundamental theorem of calculus:** differentiation and integration are inverse processes, so an integral with a variable upper limit differentiates back to the integrand, and a definite integral is the change in an antiderivative.
+**Teorema fundamental do cálculo:** a diferenciação e a integração são processos inversos, de modo que uma integral com limite superior variável se diferencia de volta para o integrando, e uma integral definida é a variação de uma primitiva.
 
-## Two halves
+## Duas metades
 
-The theorem has two halves that face each other. The first says that if a function is continuous then the integral from a fixed base to a variable upper limit, as a function of the limit, has derivative equal to the integrand at that limit. The second says that a definite integral equals the difference of any antiderivative evaluated at the endpoints. Together they invert differentiation and integration, converting the hard limit of sums into the easy search for an antiderivative.
+O teorema tem duas metades que se encaram mutuamente. A primeira diz que, se uma função é contínua, então a integral de uma base fixa até um limite superior variável, como função do limite, tem derivada igual ao integrando nesse limite. A segunda diz que uma integral definida é igual à diferença de qualquer primitiva calculada nos extremos. Juntas, elas invertem a diferenciação e a integração, convertendo o difícil limite de somas na fácil busca por uma primitiva.
 
-## Why it holds
+## Por que ele vale
 
-The variable-limit integral changes by roughly the integrand at the upper limit times the small increment of the limit, because on a tiny interval the function is nearly constant. Dividing by the increment and letting it shrink makes the difference quotient tend to the integrand, which is the first half. The second half follows by writing the variable-limit integral as an antiderivative and using the mean value theorem to show that every antiderivative differs from it by a constant, so the change over an interval is the same for all of them.
+A integral com limite variável varia aproximadamente pelo integrando no limite superior vezes o pequeno acréscimo do limite, porque em um intervalo minúsculo a função é quase constante. Dividir pelo acréscimo e fazê-lo tender a zero faz o quociente de diferenças tender ao integrando, o que é a primeira metade. A segunda metade decorre de escrever a integral com limite variável como uma primitiva e usar o teorema do valor médio para mostrar que toda primitiva difere dela por uma constante, de modo que a variação ao longo de um intervalo é a mesma para todas elas.
 
-## Worked: a definite integral
+## Resolvido: uma integral definida
 
-For a linear integrand the antiderivative is a quadratic plus a linear term, and evaluating it at the upper endpoint and subtracting its value at the lower endpoint gives the integral. Evaluating at the lower endpoint removes the constant of integration, so only the change in the antiderivative survives. This is the routine practice of the second half: find one antiderivative, evaluate it at both endpoints, and subtract. The value is exact, because the antiderivative already encodes the limit of the sums.
+Para um integrando linear, a primitiva é uma função quadrática mais um termo linear, e calculá-la no extremo superior e subtrair seu valor no extremo inferior dá a integral. Calcular no extremo inferior elimina a constante de integração, de modo que apenas a variação da primitiva sobrevive. Esta é a prática rotineira da segunda metade: encontrar uma primitiva, calculá-la nos dois extremos e subtrair. O valor é exato, porque a primitiva já codifica o limite das somas.

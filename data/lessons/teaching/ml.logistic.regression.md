@@ -1,19 +1,19 @@
-# Logistic Regression
+# Regressão Logística
 
-**Logistic regression:** Model the probability of a binary label as $\sigma(w \cdot x + b)$, where $\sigma$ is the sigmoid. The linear score decides the direction and the sigmoid turns it into a probability, so the model is a linear classifier with a probabilistic output.
+**Regressão logística:** Modela a probabilidade de um rótulo binário como $\sigma(w \cdot x + b)$, em que $\sigma$ é a sigmoide. O escore linear decide a direção e a sigmoide o transforma em uma probabilidade, de modo que o modelo é um classificador linear com saída probabilística.
 
-## A linear score turned into a probability
+## Um escore linear transformado em probabilidade
 
-Training chooses $w$ and $b$ to make the observed labels likely, which is the same as minimising cross-entropy. The model is not a regression on the label itself: fitting a line to 0/1 targets with squared error gives predictions outside the unit interval, while the sigmoid keeps them inside it.
+O treinamento escolhe $w$ e $b$ para tornar os rótulos observados prováveis, o que é o mesmo que minimizar a entropia cruzada. O modelo não é uma regressão sobre o próprio rótulo: ajustar uma reta aos alvos 0/1 com erro quadrático produz previsões fora do intervalo unitário, enquanto a sigmoide as mantém dentro dele.
 
-## Worked: classifying at the 0.5 threshold
+## Resolvido: classificar no limiar de 0,5
 
-1. A point has score $w \cdot x + b = 2$.
-2. The sigmoid gives $\sigma(2) \approx 0.88$, above the threshold.
-3. So the point is classified positive; a score of $-2$ gives about 0.12 and the negative class.
+1. Um ponto tem escore $w \cdot x + b = 2$.
+2. A sigmoide dá $\sigma(2) \approx 0,88$, acima do limiar.
+3. Logo, o ponto é classificado como positivo; um escore de $-2$ dá cerca de 0,12 e a classe negativa.
 
-The threshold 0.5 is the score zero, because $\sigma(0) = 0.5$.
+O limiar 0,5 é o escore zero, porque $\sigma(0) = 0,5$.
 
-## Why the boundary stays linear
+## Por que a fronteira permanece linear
 
-The predicted class flips exactly where $\sigma(w \cdot x + b) = 0.5$, which is where $w \cdot x + b = 0$: a hyperplane. The probability is nonlinear in the inputs, but the decision boundary is not, which is why logistic regression is called a linear classifier.
+A classe prevista muda exatamente onde $\sigma(w \cdot x + b) = 0,5$, que é onde $w \cdot x + b = 0$: um hiperplano. A probabilidade é não linear nas entradas, mas a fronteira de decisão não é, e é por isso que a regressão logística é chamada de classificador linear.

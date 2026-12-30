@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Shrink all distances by a factor below one",
-      "Show the iterates are Cauchy",
-      "Use completeness and uniqueness"
+      "Contrair todas as distâncias por um fator menor que um",
+      "Mostrar que as iteradas são de Cauchy",
+      "Usar a completude e a unicidade"
     ]
   },
   {
-    "label": "Error and rate",
-    "section": "Error and rate",
+    "label": "Erro e taxa",
+    "section": "Erro e taxa",
     "subgoals": [
-      "Bound the error geometrically",
-      "Read the fixed rate per step",
-      "Use it as a numerical method"
+      "Limitar o erro geometricamente",
+      "Ler a taxa fixa por passo",
+      "Usá-la como método numérico"
     ]
   },
   {
-    "label": "Worked: an affine contraction",
-    "section": "Worked: an affine contraction",
+    "label": "Resolvido: uma contração afim",
+    "section": "Exemplo resolvido: uma contração afim",
     "subgoals": [
-      "Write the fixed-point equation",
-      "Solve for the fixed point",
-      "Check the fraction is below one"
+      "Escrever a equação do ponto fixo",
+      "Resolver para o ponto fixo",
+      "Verificar que a fração é menor que um"
     ]
   }
 ]

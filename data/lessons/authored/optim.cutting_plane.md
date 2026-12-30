@@ -1,17 +1,17 @@
-# Cutting planes
+# Planos de corte
 
-A cutting plane is an inequality that every integer feasible point satisfies and that the current fractional relaxation solution violates. Adding cuts tightens the relaxation without removing integer points. Repeating the process moves the relaxation optimum toward the integer hull.
+Um plano de corte é uma inequação que todo ponto viável inteiro satisfaz e que a solução fracionária atual da relaxação viola. Adicionar cortes aperta a relaxação sem remover pontos inteiros. Repetir o processo desloca o ótimo da relaxação em direção ao envoltório inteiro.
 
-## Testing a cut
+## Testando um corte
 
-Evaluate the cut at the current relaxation solution. If the left side violates the inequality, the cut separates that point. Then check that no integer feasible point violates it, which is what makes the cut valid. A cut that separates but is invalid can remove the true optimum.
+Calcule o valor do corte na solução atual da relaxação. Se o lado esquerdo violar a inequação, o corte separa esse ponto. Em seguida, verifique que nenhum ponto viável inteiro a viola, o que é o que torna o corte válido. Um corte que separa, mas é inválido, pode remover o ótimo verdadeiro.
 
-## Adding a valid inequality
+## Adicionando uma inequação válida
 
-A valid inequality can come from a logical implication of the model, from rounding a constraint with integer coefficients or from a known family such as cover inequalities. It is added to the relaxation and the linear program is re-solved. The objective value can only improve for a minimization.
+Uma inequação válida pode vir de uma implicação lógica do modelo, do arredondamento de uma restrição com coeficientes inteiros ou de uma família conhecida, como as inequações de cobertura. Ela é adicionada à relaxação e o problema de programação linear é resolvido novamente. O valor da função objetivo só pode melhorar em um problema de minimização.
 
-## Deciding whether a cut is violated
+## Decidindo se um corte é violado
 
-Compute the left side minus the right side at the candidate point. A positive difference for a less-than-or-equal cut means violation. The size of the difference measures how deep the cut cuts, and a tiny violation may be numerical noise rather than a useful cut.
+Calcule o lado esquerdo menos o lado direito no ponto candidato. Uma diferença positiva para um corte do tipo menor ou igual significa violação. O tamanho da diferença mede o quão profundo o corte corta, e uma violação muito pequena pode ser ruído numérico em vez de um corte útil.
 
-Cuts are how a solver learns global facts about the integer set. They reduce the tree that branch and bound would otherwise have to explore.
+Os cortes são a forma como um solver aprende fatos globais sobre o conjunto inteiro. Eles reduzem a árvore que o branch and bound teria, de outra forma, de explorar.

@@ -1,19 +1,19 @@
-# Limit cycles
+# Ciclos-limite
 
-A limit cycle is an isolated closed orbit that nearby trajectories approach or leave. It is the standard model of a self-sustained oscillation, and its amplitude is set by the system rather than by the initial data.
+Um ciclo-limite é uma órbita fechada isolada que trajetórias próximas se aproximam ou da qual se afastam. É o modelo padrão de uma oscilação autossustentada, e sua amplitude é determinada pelo sistema, e não pelos dados iniciais.
 
-## An isolated closed orbit
+## Uma órbita fechada isolada
 
-A closed orbit is a periodic solution. It is a limit cycle when a neighbourhood contains no other closed orbit, so the period and amplitude are not shared by a continuous family.
+Uma órbita fechada é uma solução periódica. Ela é um ciclo-limite quando uma vizinhança não contém nenhuma outra órbita fechada, de modo que o período e a amplitude não são compartilhados por uma família contínua.
 
-## Stability
+## Estabilidade
 
-The Poincare map sends a point on a cross-section to its next return. The derivative of that map at the fixed point decides whether the cycle attracts, repels, or attracts from one side and repels from the other.
+A aplicação de Poincaré leva um ponto em uma seção transversal ao seu próximo retorno. A derivada dessa aplicação no ponto fixo decide se o ciclo atrai, repele, ou atrai de um lado e repele do outro.
 
-## Amplitude and frequency
+## Amplitude e frequência
 
-On a linear centre the amplitude is fixed by the initial condition. On a limit cycle the amplitude is fixed by the balance of energy gain and loss, so trajectories started inside and outside settle onto the same oscillation.
+Em um centro linear, a amplitude é fixada pela condição inicial. Em um ciclo-limite, a amplitude é fixada pelo balanço entre ganho e perda de energia, de modo que trajetórias iniciadas dentro e fora acabam convergindo para a mesma oscilação.
 
-To check your understanding, identify a periodic solution, define the Poincare map and compare two initial conditions.
+Para verificar sua compreensão, identifique uma solução periódica, defina a aplicação de Poincaré e compare duas condições iniciais.
 
-A limit cycle is the mechanism behind a clock, a heartbeat and a predator-prey oscillation, and all three share the same isolation property.
+Um ciclo-limite é o mecanismo por trás de um relógio, de um batimento cardíaco e de uma oscilação predador-presa, e os três compartilham a mesma propriedade de isolamento.

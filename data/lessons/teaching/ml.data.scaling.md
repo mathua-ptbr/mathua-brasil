@@ -1,19 +1,19 @@
-# Feature Scaling
+# Escalonamento de atributos
 
-**Standardization:** Replace a feature $x$ by $z = (x - \text{mean})/\text{sd}$, using the mean and standard deviation of the training data. The result has mean 0 and standard deviation 1, so features measured in different units become comparable.
+**Padronização:** Substitua um atributo $x$ por $z = (x - \text{média})/\text{dp}$, usando a média e o desvio padrão dos dados de treino. O resultado tem média 0 e desvio padrão 1, de modo que atributos medidos em unidades diferentes se tornam comparáveis.
 
-## Standardization and the z-score
+## Padronização e o escore z
 
-The z-score says how many standard deviations a value sits from the mean. It is affine, so it preserves the shape of the distribution; it does not make skewed data normal. Min-max scaling to the interval from 0 to 1 is an alternative when bounds matter more than the spread.
+O escore z indica quantos desvios padrão um valor está distante da média. Ele é afim, portanto preserva a forma da distribuição; ele não torna dados assimétricos normais. O escalonamento min-max para o intervalo de 0 a 1 é uma alternativa quando os limites importam mais do que a dispersão.
 
-## Worked: standardizing three values
+## Resolvido: padronizando três valores
 
-Take mean 4 and standard deviation 2.
+Considere média 4 e desvio padrão 2.
 
-1. $x = 10$ gives $(10 - 4)/2 = 3$.
-2. $x = 4$ gives $(4 - 4)/2 = 0$.
-3. $x = 2$ gives $(2 - 4)/2 = -1$.
+1. $x = 10$ dá $(10 - 4)/2 = 3$.
+2. $x = 4$ dá $(4 - 4)/2 = 0$.
+3. $x = 2$ dá $(2 - 4)/2 = -1$.
 
-## Why unscaled features distort distance
+## Por que atributos não escalonados distorcem a distância
 
-A distance such as the one kNN and k-means use sums squared differences across features. A feature measured in thousands then dominates one measured in tenths, so the model effectively ignores the small-scale feature. Fit the mean and standard deviation on the training split only; using the whole dataset leaks test information into the transform.
+Uma distância como a que o kNN e o k-médias usam soma diferenças ao quadrado entre atributos. Um atributo medido em milhares então domina um medido em décimos, de modo que o modelo efetivamente ignora o atributo de pequena escala. Ajuste a média e o desvio padrão apenas na partição de treino; usar o conjunto de dados inteiro vaza informação de teste para a transformação.

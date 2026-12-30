@@ -1,19 +1,19 @@
-# Derivatives of sign functions
+# Derivadas de funções sinal
 
-The sign function is minus one for negative inputs, zero at zero and one for positive inputs. It is constant on each side of zero.
+A função sinal é menos um para entradas negativas, zero em zero e um para entradas positivas. Ela é constante em cada lado do zero.
 
-## The sign function
+## A função sinal
 
-The derivative is zero for every nonzero input. At zero the function jumps from minus one to one. The derivative does not exist at the jump.
+A derivada é zero para toda entrada não nula. Em zero a função salta de menos um para um. A derivada não existe no salto.
 
-## The jump
+## O salto
 
-The jump size is two. The function is not continuous at zero, so it cannot be differentiable there. The derivative exists on both open sides.
+O tamanho do salto é dois. A função não é contínua em zero, logo não pode ser diferenciável ali. A derivada existe em ambos os lados abertos.
 
-## Products with sign
+## Produtos com o sinal
 
-A product involving the sign function may have a product-rule derivative away from zero. The sign is constant there. At zero the product may still be differentiable if the other factor vanishes.
+Um produto envolvendo a função sinal pode ter derivada pela regra do produto longe do zero. O sinal é constante ali. Em zero o produto ainda pode ser diferenciável se o outro fator se anular.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

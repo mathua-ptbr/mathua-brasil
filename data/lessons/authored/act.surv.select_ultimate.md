@@ -1,46 +1,46 @@
-# Select-and-ultimate mortality tables
+# Tábuas de mortalidade seletas e finais
 
-Select-and-ultimate mortality tables recognize that recently underwritten lives experience lower mortality than lives of the same age who were insured years earlier. A select table indexes mortality by both current age and policy duration for an initial select period, after which mortality depends only on attained age. This structure is central to pricing new policies because underwriting selection fades over time.
+As tábuas de mortalidade seletas e finais reconhecem que vidas recentemente subscritas apresentam mortalidade menor do que vidas da mesma idade que foram seguradas anos antes. Uma tábua seleta indexa a mortalidade tanto pela idade atual quanto pela duração da apólice durante um período seletivo inicial, após o qual a mortalidade depende apenas da idade alcançada. Essa estrutura é central para a precificação de novas apólices, pois a seleção de subscrição se atenua ao longo do tempo.
 
-## Select mortality by policy duration
+## Mortalidade seleta por duração da apólice
 
-In a select-and-ultimate table with select period $r$, the one-year death probability is written $q_{[x]+s}$ for $0\le s<r$, where $[x]$ denotes the issue age and $s$ denotes duration since selection. After $r$ years the rate is $q_{x+r}$, the ultimate rate depending only on attained age $x+r$. For example with a two-year select period and selection age 50, the sequence for durations $s=0$ and $s=1$ uses $q_{[50]}$ and $q_{[50]+1}$, and from duration 2 onward the rate is $q_{52}$ regardless of when the life was selected. This duration dependence captures the effect of medical underwriting.
+Em uma tábua seleta e final com período seletivo $r$, a probabilidade de morte em um ano é escrita $q_{[x]+s}$ para $0\le s<r$, onde $[x]$ denota a idade de emissão e $s$ denota a duração desde a seleção. Após $r$ anos, a taxa é $q_{x+r}$, a taxa final que depende apenas da idade alcançada $x+r$. Por exemplo, com um período seletivo de dois anos e idade de seleção 50, a sequência para as durações $s=0$ e $s=1$ usa $q_{[50]}$ e $q_{[50]+1}$, e a partir da duração 2 em diante a taxa é $q_{52}$, independentemente de quando a vida foi selecionada. Essa dependência da duração captura o efeito da subscrição médica.
 
-## Select period survival probability
+## Probabilidade de sobrevivência no período seletivo
 
-Survival over the select period multiplies the select survival factors. With a two-year select period, the probability that a newly selected life aged 50 survives two years is $(1-q_{[50]})(1-q_{[50]+1})$. If the select period is shorter than the horizon, subsequent years use ultimate rates. For the three-year horizon, survival is $(1-q_{[50]})(1-q_{[50]+1})(1-q_{52})$. More generally, for a select period of $r$ years, survival to duration $t\le r$ is $\prod_{s=0}^{t-1}(1-q_{[x]+s})$, and survival beyond $r$ appends the ultimate factors $\prod_{j=r}^{t-1}(1-q_{x+j})$.
+A sobrevivência ao longo do período seletivo multiplica os fatores de sobrevivência seletos. Com um período seletivo de dois anos, a probabilidade de que uma vida recém-selecionada com idade 50 sobreviva dois anos é $(1-q_{[50]})(1-q_{[50]+1})$. Se o período seletivo for mais curto que o horizonte, os anos subsequentes usam as taxas finais. Para o horizonte de três anos, a sobrevivência é $(1-q_{[50]})(1-q_{[50]+1})(1-q_{52})$. De modo mais geral, para um período seletivo de $r$ anos, a sobrevivência até a duração $t\le r$ é $\prod_{s=0}^{t-1}(1-q_{[x]+s})$, e a sobrevivência além de $r$ acrescenta os fatores finais $\prod_{j=r}^{t-1}(1-q_{x+j})$.
 
-## Transition from select to ultimate mortality
+## Transição da mortalidade seleta para a final
 
-Select mortality is usually lower than ultimate mortality at the same attained age, so ignoring the select period overstates early claims and premiums. Suppose $q_{[50]}=0.002$, $q_{[50]+1}=0.003$ and the ultimate rate at age 52 is $q_{52}=0.006$. A newly selected 50-year-old has first-year mortality 0.002, while a life who was selected earlier and attained age 50 would use $q_{50}$ from the ultimate column, typically higher. The difference between select and ultimate rates narrows as duration approaches $r$, and many tables set the final select rate equal to the ultimate rate at the attained age to avoid a jump.
+A mortalidade seleta é geralmente menor que a mortalidade final na mesma idade alcançada, de modo que ignorar o período seletivo superestima os sinistros e prêmios iniciais. Suponha $q_{[50]}=0,002$, $q_{[50]+1}=0,003$ e a taxa final na idade 52 seja $q_{52}=0,006$. Uma vida recém-selecionada de 50 anos tem mortalidade no primeiro ano de 0,002, enquanto uma vida que foi selecionada antes e alcançou a idade 50 usaria $q_{50}$ da coluna final, tipicamente maior. A diferença entre as taxas seletas e finais diminui à medida que a duração se aproxima de $r$, e muitas tábuas igualam a taxa seleta final à taxa final na idade alcançada para evitar um salto.
 
-## Definition and notation
+## Definição e notação
 
-A select-and-ultimate life table with select period $r\ge1$ assigns one-year death probabilities $q_{[x]+s}$ to a life selected at age $x$ at duration $s=0,1,\dots,r-1$, and assigns ultimate probabilities $q_{x+s}$ for duration $s\ge r$. Survival from selection over an integer number of years is the product of the applicable annual survival factors $(1-q)$ along the path of attained ages. The table is defined only when all listed probabilities lie in $[0,1]$, and the notation distinguishes $q_{[x]+s}$ from the ultimate $q_{x+s}$.
+Uma tábua de vida seleta e final com período seletivo $r\ge1$ atribui probabilidades de morte em um ano $q_{[x]+s}$ a uma vida selecionada na idade $x$ na duração $s=0,1,\dots,r-1$, e atribui probabilidades finais $q_{x+s}$ para a duração $s\ge r$. A sobrevivência desde a seleção ao longo de um número inteiro de anos é o produto dos fatores de sobrevivência anuais aplicáveis $(1-q)$ ao longo do caminho das idades alcançadas. A tábua é definida apenas quando todas as probabilidades listadas estão em $[0,1]$, e a notação distingue $q_{[x]+s}$ da taxa final $q_{x+s}$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The select period has a fixed integer length $r$, and all durations beyond $r$ use ultimate rates indexed only by attained age.
-- Rates for different durations are annual probabilities conditional on survival to the start of that policy year.
-- Underwriting selection affects mortality only through the duration-dependent rates; no separate frailty variable is carried.
-- When $s=r$ the select designation ends, so $q_{[x]+r}$ is not used; the ultimate rate $q_{x+r}$ applies.
+- O período seletivo tem comprimento inteiro fixo $r$, e todas as durações além de $r$ usam taxas finais indexadas apenas pela idade alcançada.
+- As taxas para durações diferentes são probabilidades anuais condicionadas à sobrevivência ao início daquele ano de apólice.
+- A seleção de subscrição afeta a mortalidade apenas por meio das taxas dependentes da duração; nenhuma variável de fragilidade separada é carregada.
+- Quando $s=r$, a designação seleta termina, então $q_{[x]+r}$ não é usada; aplica-se a taxa final $q_{x+r}$.
 
-## Derivation
+## Dedução
 
-For each year of coverage, survival through duration $s$ means surviving a Bernoulli death probability $q_{[x]+s}$, independently in the sense of the annual conditional probabilities. Thus survival through $t$ durations is the product $\prod_{s=0}^{t-1}(1-q_{[x]+s})$ when $t\le r$. For $t>r$, split the product at duration $r$: the first $r$ factors use select rates and the remaining factors use the ultimate rates $q_{x+j}$ for attained ages $x+j$. Because the probabilities are conditional on being alive at each duration, the multiplication rule of conditional probability justifies multiplying the factors. The complement of the product gives the probability of dying within the horizon.
+Para cada ano de cobertura, sobreviver até a duração $s$ significa sobreviver a uma probabilidade de morte de Bernoulli $q_{[x]+s}$, independentemente no sentido das probabilidades condicionais anuais. Assim, a sobrevivência ao longo de $t$ durações é o produto $\prod_{s=0}^{t-1}(1-q_{[x]+s})$ quando $t\le r$. Para $t>r$, divida o produto na duração $r$: os primeiros $r$ fatores usam taxas seletas e os fatores restantes usam as taxas finais $q_{x+j}$ para as idades alcançadas $x+j$. Como as probabilidades são condicionais a estar vivo em cada duração, a regra da multiplicação da probabilidade condicional justifica multiplicar os fatores. O complemento do produto fornece a probabilidade de morrer dentro do horizonte.
 
-## Worked example
+## Exemplo resolvido
 
-Use a two-year select table with $q_{[50]}=0.002$, $q_{[50]+1}=0.003$ and ultimate $q_{52}=0.006$. Survival through the two-year select period is $(1-0.002)(1-0.003)=0.998(0.997)=0.995006$. Survival for three years from selection is $0.995006(1-0.006)=0.995006(0.994)=0.989036$. Hence the three-year death probability is $1-0.989036=0.010964$. By comparison, if the life were priced with a constant rate equal to the ultimate $q_{52}=0.006$ for all three years, survival would be $0.994^3=0.982108$, understating survival by about 0.0069.
+Use uma tábua seleta de dois anos com $q_{[50]}=0,002$, $q_{[50]+1}=0,003$ e final $q_{52}=0,006$. A sobrevivência ao longo do período seletivo de dois anos é $(1-0,002)(1-0,003)=0,998(0,997)=0,995006$. A sobrevivência por três anos desde a seleção é $0,995006(1-0,006)=0,995006(0,994)=0,989036$. Portanto, a probabilidade de morte em três anos é $1-0,989036=0,010964$. Em comparação, se a vida fosse precificada com uma taxa constante igual à final $q_{52}=0,006$ para todos os três anos, a sobrevivência seria $0,994^3=0,982108$, subestimando a sobrevivência em cerca de 0,0069.
 
-## Counterexample
+## Contraexemplo
 
-Using the ultimate rate $q_x$ for a newly selected life ignores the effect of underwriting and violates the table's indexing rule. For example, if the ultimate rate at age 50 is $q_{50}=0.005$ while the select rate is $q_{[50]}=0.002$, then substituting the ultimate value overstates first-year mortality by a factor of 2.5. Conversely, treating the select rate as permanent beyond the select period understates later mortality: using $q_{[50]}=0.002$ for age 52 instead of $q_{52}=0.006$ would give three-year survival $0.998^3=0.994012$ instead of 0.989036. Both errors come from applying a rate outside the age and duration pair at which the table defines it.
+Usar a taxa final $q_x$ para uma vida recém-selecionada ignora o efeito da subscrição e viola a regra de indexação da tábua. Por exemplo, se a taxa final na idade 50 é $q_{50}=0,005$ enquanto a taxa seleta é $q_{[50]}=0,002$, então substituir o valor final superestima a mortalidade no primeiro ano por um fator de 2,5. Por outro lado, tratar a taxa seleta como permanente além do período seletivo subestima a mortalidade posterior: usar $q_{[50]}=0,002$ para a idade 52 em vez de $q_{52}=0,006$ daria sobrevivência de três anos $0,998^3=0,994012$ em vez de 0,989036. Ambos os erros vêm de aplicar uma taxa fora do par idade e duração no qual a tábua a define.
 
-## Common mistake
+## Erro comum
 
-A common notation error is to write $q_{[x+1]}$ when one means $q_{[x]+1}$. Brackets around the issue age indicate that selection occurred at age $x$, while the duration $s$ sits outside the bracket; $q_{[x+1]}$ would mean a life selected at age $x+1$ with zero duration, a different cell of the table. A second mistake is to mix select and ultimate probabilities within the same year, for example using both $q_{[50]+1}$ and $q_{51}$ in the second year; exactly one rate applies to each policy year.
+Um erro comum de notação é escrever $q_{[x+1]}$ quando se quer dizer $q_{[x]+1}$. Os colchetes em torno da idade de emissão indicam que a seleção ocorreu na idade $x$, enquanto a duração $s$ fica fora do colchete; $q_{[x+1]}$ significaria uma vida selecionada na idade $x+1$ com duração zero, uma célula diferente da tábua. Um segundo erro é misturar probabilidades seletas e finais dentro do mesmo ano, por exemplo usando tanto $q_{[50]+1}$ quanto $q_{51}$ no segundo ano; exatamente uma taxa se aplica a cada ano de apólice.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Life tables and radix survivorship counts. It supports later risk aggregation and capital applications in the domain.
+Esta aula baseia-se em Tábuas de vida e contagens de sobrevivência com raiz. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

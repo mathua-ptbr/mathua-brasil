@@ -1,29 +1,29 @@
 [
   {
-    "label": "Matching Values and Slopes",
-    "section": "Matching Values and Slopes",
+    "label": "Correspondência de valores e inclinações",
+    "section": "Igualando Valores e Inclinações",
     "subgoals": [
-      "Explain the idea behind matching values and slopes.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da correspondência de valores e inclinações.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Divided Differences with Repetition",
-    "section": "Divided Differences with Repetition",
+    "label": "Diferenças divididas com repetição",
+    "section": "Diferenças Divididas com Repetição",
     "subgoals": [
-      "Explain the idea behind divided differences with repetition.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das diferenças divididas com repetição.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Error and Examples",
-    "section": "Error and Examples",
+    "label": "Erro e exemplos",
+    "section": "Erro e Exemplos",
     "subgoals": [
-      "Explain the idea behind error and examples.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás do erro e dos exemplos.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

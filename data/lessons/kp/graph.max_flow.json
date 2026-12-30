@@ -1,49 +1,49 @@
 [
   {
-    "label": "Flows and cuts",
-    "section": "Flows and cuts",
+    "label": "Fluxos e cortes",
+    "section": "Fluxos e cortes",
     "subgoals": [
-      "Respect the capacities",
-      "Conserve flow at interior vertices",
-      "Bound any flow by any cut"
+      "Respeitar as capacidades",
+      "Conservar o fluxo nos vértices internos",
+      "Limitar qualquer fluxo por qualquer corte"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "A flow is bounded by every cut",
-      "caption": "Each edge carries a flow no larger than its capacity, and every interior vertex conserves flow. The maximum flow equals the capacity of the minimum cut, and the cut separates the source from the sink.",
+      "title": "Um fluxo é limitado por todo corte",
+      "caption": "Cada aresta transporta um fluxo não maior que sua capacidade, e todo vértice interno conserva o fluxo. O fluxo máximo é igual à capacidade do corte mínimo, e o corte separa a fonte do sumidouro.",
       "params": {
         "algorithm": "maxflow",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "What is the maximum flow from S to T in this network?",
+        "question": "Qual é o fluxo máximo de S para T nesta rede?",
         "options": [
           "4",
           "5",
           "6"
         ],
         "answer": 1,
-        "explain": "The source sends 3 and 2, so at most 5 leaves S. The cut with source side S and sink side A, B, T also has capacity 5, so the maximum is 5."
+        "explain": "A fonte envia 3 e 2, então no máximo 5 saem de S. O corte com lado da fonte S e lado do sumidouro A, B, T também tem capacidade 5, então o máximo é 5."
       }
     }
   },
   {
-    "label": "Worked: a small network",
-    "section": "Worked: a small network",
+    "label": "Resolvido: uma rede pequena",
+    "section": "Resolvido: uma pequena rede",
     "subgoals": [
-      "Send 2 units through the first path",
-      "Send 3 units through the second",
-      "Match the cut capacity 5"
+      "Enviar 2 unidades pelo primeiro caminho",
+      "Enviar 3 unidades pelo segundo",
+      "Igualar a capacidade do corte 5"
     ]
   },
   {
-    "label": "Residual graphs and integrality",
-    "section": "Residual graphs and integrality",
+    "label": "Grafos residuais e integralidade",
+    "section": "Grafos residuais e integralidade",
     "subgoals": [
-      "Build the residual graph",
-      "Augment along a residual path",
-      "Read the minimum cut from the reachable set"
+      "Construir o grafo residual",
+      "Aumentar ao longo de um caminho residual",
+      "Ler o corte mínimo a partir do conjunto alcançável"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Haar approximation coefficients",
-    "section": "Haar approximation coefficients",
+    "label": "Coeficientes de aproximação de Haar",
+    "section": "Coeficientes de aproximação de Haar",
     "subgoals": [
-      "Compute (a+b)/sqrt(2) from a two-sample input pair",
-      "Interpret approximation as local averaging at scale two",
-      "Evaluate approximation coefficients when both samples are equal"
+      "Calcular (a+b)/sqrt(2) a partir de um par de amostras de entrada",
+      "Interpretar a aproximação como média local na escala dois",
+      "Calcular os coeficientes de aproximação quando ambas as amostras são iguais"
     ]
   },
   {
-    "label": "Haar detail coefficients",
-    "section": "Haar detail coefficients",
+    "label": "Coeficientes de detalhe de Haar",
+    "section": "Coeficientes de detalhe de Haar",
     "subgoals": [
-      "Compute (a-b)/sqrt(2) from a two-sample input pair",
-      "Identify zero detail for a locally constant pair",
-      "Interpret large detail magnitude as a local jump"
+      "Calcular (a-b)/sqrt(2) a partir de um par de amostras de entrada",
+      "Identificar detalhe nulo para um par localmente constante",
+      "Interpretar um detalhe de grande magnitude como um salto local"
     ]
   },
   {
-    "label": "Detail subband energy conservation",
-    "section": "Detail subband energy conservation",
+    "label": "Conservação de energia na sub-banda de detalhe",
+    "section": "Conservação de energia da sub-banda de detalhe",
     "subgoals": [
-      "Compute squared sum of level-one detail coefficients",
-      "Verify total energy split between approximation and detail",
-      "Explain why orthonormal normalization is required for energy equality"
+      "Calcular a soma dos quadrados dos coeficientes de detalhe de nível um",
+      "Verificar a divisão da energia total entre aproximação e detalhe",
+      "Explicar por que a normalização ortonormal é necessária para a igualdade de energia"
     ]
   }
 ]

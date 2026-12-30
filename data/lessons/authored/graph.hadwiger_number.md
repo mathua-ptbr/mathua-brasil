@@ -1,21 +1,21 @@
-# The Hadwiger number
+# O número de Hadwiger
 
-The Hadwiger number is the order of the largest complete graph that appears as a minor.
+O número de Hadwiger é a ordem do maior grafo completo que aparece como menor.
 
-## The definition
+## A definição
 
-The Hadwiger number \(h(G)\) is the largest \(t\) such that \(K_t\) is a minor of \(G\). Contracting edges and deleting vertices and edges produces the minor.
+O número de Hadwiger \(h(G)\) é o maior \(t\) tal que \(K_t\) é um menor de \(G\). Contrair arestas e excluir vértices e arestas produz o menor.
 
-## Relation to colouring
+## Relação com a coloração
 
-Hadwiger's conjecture states that \(\chi(G)\le h(G)\). The conjecture holds for \(t\le 6\), and it would imply the four colour theorem at \(t=5\).
+A conjectura de Hadwiger afirma que \(\chi(G)\le h(G)\). A conjectura vale para \(t\le 6\), e implicaria o teorema das quatro cores em \(t=5\).
 
-## Values
+## Valores
 
-The complete graph \(K_n\) has \(h=n\). A path has \(h=2\), and a cycle has \(h=3\) because contracting a path leaves a triangle. A tree with at least one edge also has \(h=2\).
+O grafo completo \(K_n\) tem \(h=n\). Um caminho tem \(h=2\), e um ciclo tem \(h=3\), porque contrair um caminho deixa um triângulo. Uma árvore com pelo menos uma aresta também tem \(h=2\).
 
-To check your understanding, contract an edge, state the conjecture and compute a complete graph.
+Para verificar sua compreensão, contraia uma aresta, enuncie a conjectura e calcule um grafo completo.
 
-Minors can only make a graph denser, and the largest complete minor measures how dense it is.
+Os menores só podem tornar um grafo mais denso, e o maior menor completo mede o quão denso ele é.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

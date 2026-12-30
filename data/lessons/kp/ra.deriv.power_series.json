@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radius of convergence",
-    "section": "Radius of convergence",
+    "label": "Raio de convergência",
+    "section": "Raio de convergência",
     "subgoals": [
-      "Form the series in powers of the variable",
-      "Apply the root or ratio test",
-      "Read the radius from the coefficients"
+      "Formar a série em potências da variável",
+      "Aplicar o teste da raiz ou da razão",
+      "Ler o raio a partir dos coeficientes"
     ]
   },
   {
-    "label": "Term-by-term operations",
-    "section": "Term-by-term operations",
+    "label": "Operações termo a termo",
+    "section": "Operações termo a termo",
     "subgoals": [
-      "Differentiate the general term",
-      "Integrate the general term",
-      "Trust the same radius inside"
+      "Derivar o termo geral",
+      "Integrar o termo geral",
+      "Confiar no mesmo raio no interior"
     ]
   },
   {
-    "label": "Worked: a geometric radius",
-    "section": "Worked: a geometric radius",
+    "label": "Resolvido: um raio geométrico",
+    "section": "Resolvido: um raio geométrico",
     "subgoals": [
-      "Take the ratio of successive terms",
-      "Impose the ratio below one",
-      "Invert the constant for the radius"
+      "Tomar a razão entre termos consecutivos",
+      "Impor que a razão seja menor que um",
+      "Inverter a constante para obter o raio"
     ]
   }
 ]

@@ -1,53 +1,53 @@
-# Otto, Diesel and Brayton thermodynamic cycles
+# Ciclos termodinâmicos de Otto, Diesel e Brayton
 
-Practical internal-combustion engines and gas turbines do not follow Carnot isotherms because transferring heat rapidly at constant temperature is mechanically impractical. Instead, spark-ignition cars follow the **Otto cycle**, compression-ignition engines follow the **Diesel cycle** and jet turbines follow the **Brayton cycle**. Idealized air-standard models treat the working fluid as an ideal gas with constant $\gamma$, turning each cycle into four closed-form reversible steps whose efficiencies depend directly on geometric compression or pressure ratios.
+Motores de combustão interna reais e turbinas a gás não seguem as isotermas de Carnot porque transferir calor rapidamente a temperatura constante é mecanicamente impraticável. Em vez disso, carros com ignição por centelha seguem o **ciclo de Otto**, motores de ignição por compressão seguem o **ciclo de Diesel** e turbinas a jato seguem o **ciclo de Brayton**. Modelos idealizados de ar-padrão tratam o fluido de trabalho como um gás ideal com $\gamma$ constante, transformando cada ciclo em quatro etapas reversíveis de forma fechada cujos rendimentos dependem diretamente da razão de compressão ou de pressão geométrica.
 
-## Air-standard Otto cycle thermal efficiency
+## Rendimento térmico do ciclo de Otto padrão a ar
 
-The Otto cycle consists of isentropic compression ($1 \to 2$, compression ratio $r = V_1/V_2$), isochoric heat addition ($2 \to 3$), isentropic expansion ($3 \to 4$) and isochoric heat rejection ($4 \to 1$). Its efficiency depends solely on $r$ and $\gamma$:
+O ciclo de Otto consiste em compressão isentrópica ($1 \to 2$, razão de compressão $r = V_1/V_2$), adição de calor isocórica ($2 \to 3$), expansão isentrópica ($3 \to 4$) e rejeição de calor isocórica ($4 \to 1$). Seu rendimento depende apenas de $r$ e $\gamma$:
 $$\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma - 1}}.$$
 
-## Brayton cycle efficiency from pressure ratio
+## Rendimento do ciclo de Brayton a partir da razão de pressão
 
-The Brayton cycle (used in gas turbines) replaces the two isochors with two isobars: isentropic compression from $P_1$ to $P_2$ (pressure ratio $r_p = P_2/P_1$), isobaric heat addition, isentropic turbine expansion back to $P_1$ and isobaric heat rejection. Its thermal efficiency is
+O ciclo de Brayton (usado em turbinas a gás) substitui as duas isocóricas por duas isobáricas: compressão isentrópica de $P_1$ a $P_2$ (razão de pressão $r_p = P_2/P_1$), adição de calor isobárica, expansão isentrópica na turbina de volta a $P_1$ e rejeição de calor isobárica. Seu rendimento térmico é
 $$\eta_{\text{Brayton}} = 1 - r_p^{(1 - \gamma)/\gamma}.$$
 
-## Diesel cycle cutoff ratio and work output
+## Razão de corte e trabalho do ciclo de Diesel
 
-In the Diesel cycle, fuel ignites at constant pressure as the volume expands from $V_2$ to $V_3$, defining the **cutoff ratio** $r_c = V_3 / V_2 > 1$ alongside the compression ratio $r = V_1 / V_2$. Its efficiency is
+No ciclo de Diesel, o combustível inflama a pressão constante enquanto o volume se expande de $V_2$ a $V_3$, definindo a **razão de corte** $r_c = V_3 / V_2 > 1$ juntamente com a razão de compressão $r = V_1 / V_2$. Seu rendimento é
 $$\eta_{\text{Diesel}} = 1 - \frac{1}{r^{\gamma - 1}}\left[\frac{r_c^{\gamma} - 1}{\gamma(r_c - 1)}\right].$$
-Because $(r_c^\gamma - 1)/[\gamma(r_c - 1)] > 1$ for $r_c > 1$, an Otto engine is more efficient than a Diesel engine at the same $r$, though real Diesels operate at much higher $r$ without fuel knock.
+Como $(r_c^\gamma - 1)/[\gamma(r_c - 1)] > 1$ para $r_c > 1$, um motor de Otto é mais eficiente que um motor de Diesel na mesma $r$, embora motores Diesel reais operem com $r$ muito maior sem detonação do combustível.
 
-## Definition
+## Definição
 
-The **compression ratio** is $r = V_{\max}/V_{\min} > 1$, the **pressure ratio** is $r_p = P_{\max}/P_{\min} > 1$ and the **cutoff ratio** is $r_c = V_3/V_2 \ge 1$ (all dimensionless). Cycle thermal efficiency $\eta = W_{\text{net}}/Q_{\text{in}}$ is dimensionless, with $W_{\text{net}} = Q_{\text{in}} - Q_{\text{out}}$ in $\text{J}$ and adiabatic index $\gamma = C_P/C_V > 1$.
+A **razão de compressão** é $r = V_{\max}/V_{\min} > 1$, a **razão de pressão** é $r_p = P_{\max}/P_{\min} > 1$ e a **razão de corte** é $r_c = V_3/V_2 \ge 1$ (todas adimensionais). O rendimento térmico do ciclo $\eta = W_{\text{net}}/Q_{\text{in}}$ é adimensional, com $W_{\text{net}} = Q_{\text{in}} - Q_{\text{out}}$ em $\text{J}$ e índice adiabático $\gamma = C_P/C_V > 1$.
 
-## Derivation
+## Dedução
 
-For the Otto cycle, heat enters along the isochor $2 \to 3$ as $Q_{\text{in}} = n C_V (T_3 - T_2)$ and leaves along $4 \to 1$ as $Q_{\text{out}} = n C_V (T_4 - T_1)$. Thus
+Para o ciclo de Otto, o calor entra ao longo da isocórica $2 \to 3$ como $Q_{\text{in}} = n C_V (T_3 - T_2)$ e sai ao longo de $4 \to 1$ como $Q_{\text{out}} = n C_V (T_4 - T_1)$. Assim,
 $$\eta_{\text{Otto}} = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{T_4 - T_1}{T_3 - T_2}.$$
-Along the two isentropic legs with $V_1/V_2 = V_4/V_3 = r$, we have $T_2 = T_1 r^{\gamma - 1}$ and $T_3 = T_4 r^{\gamma - 1}$. Factoring $r^{\gamma - 1}$ from the denominator gives
+Ao longo das duas etapas isentrópicas com $V_1/V_2 = V_4/V_3 = r$, temos $T_2 = T_1 r^{\gamma - 1}$ e $T_3 = T_4 r^{\gamma - 1}$. Colocando $r^{\gamma - 1}$ em evidência no denominador, obtemos
 $$T_3 - T_2 = r^{\gamma - 1}(T_4 - T_1) \implies \eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma - 1}}.$$
-An identical derivation for the Brayton cycle using $Q_{\text{in}} = n C_P (T_3 - T_2)$, $Q_{\text{out}} = n C_P (T_4 - T_1)$ and $T_2/T_1 = T_3/T_4 = r_p^{(\gamma-1)/\gamma}$ produces $\eta_{\text{Brayton}} = 1 - r_p^{(1-\gamma)/\gamma}$.
+Uma dedução idêntica para o ciclo de Brayton usando $Q_{\text{in}} = n C_P (T_3 - T_2)$, $Q_{\text{out}} = n C_P (T_4 - T_1)$ e $T_2/T_1 = T_3/T_4 = r_p^{(\gamma-1)/\gamma}$ produz $\eta_{\text{Brayton}} = 1 - r_p^{(1-\gamma)/\gamma}$.
 
-## Worked example
+## Exemplo resolvido
 
-An air-standard Otto engine operates with diatomic air ($\gamma = 1.4$), compression ratio $r = 8.0$ and heat input $Q_{\text{in}} = 1500\text{ J}$ per cycle. Compute $\eta_{\text{Otto}}$ and the net work $W_{\text{net}}$ per cycle.
+Um motor de Otto padrão a ar opera com ar diatômico ($\gamma = 1.4$), razão de compressão $r = 8.0$ e calor fornecido $Q_{\text{in}} = 1500\text{ J}$ por ciclo. Calcule $\eta_{\text{Otto}}$ e o trabalho líquido $W_{\text{net}}$ por ciclo.
 
-Evaluate $r^{\gamma - 1} = 8.0^{0.4} = (2^3)^{0.4} = 2^{1.2} \approx 2.2974$:
-$$\eta_{\text{Otto}} = 1 - \frac{1}{2.2974} = 1 - 0.4353 = 0.5647\text{ (56.5\%)}.$$
-The net work output per cycle is
+Calcule $r^{\gamma - 1} = 8.0^{0.4} = (2^3)^{0.4} = 2^{1.2} \approx 2.2974$:
+$$\eta_{\text{Otto}} = 1 - \frac{1}{2.2974} = 1 - 0.4353 = 0.5647\text{ (56,5\%)}.$$
+O trabalho líquido por ciclo é
 $$W_{\text{net}} = \eta_{\text{Otto}} Q_{\text{in}} = 0.5647 \times 1500\text{ J} = 847.1\text{ J}.$$
-Dimensional check: $r$ and $\gamma$ are dimensionless, giving dimensionless $\eta_{\text{Otto}}$ and work in $\text{J}$.
+Verificação dimensional: $r$ e $\gamma$ são adimensionais, resultando em $\eta_{\text{Otto}}$ adimensional e trabalho em $\text{J}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In the limit $r_c \to 1^+$ (vanishing constant-pressure burn duration), L'Hopital's rule gives $(r_c^\gamma - 1)/[\gamma(r_c - 1)] \to 1$, so the Diesel efficiency reduces smoothly to the Otto efficiency. As $r \to 1$ (no compression), $\eta_{\text{Otto}} \to 0$. All three efficiencies stay strictly below the Carnot efficiency $1 - T_{\min}/T_{\max}$ because heat is absorbed over a rising temperature interval rather than at a single peak temperature $T_{\max}$. Real engines fall further below air-standard values due to friction, heat loss through cylinder walls and temperature-dependent $\gamma(T)$.
+No limite $r_c \to 1^+$ (duração da queima a pressão constante tendendo a zero), a regra de L'Hôpital fornece $(r_c^\gamma - 1)/[\gamma(r_c - 1)] \to 1$, de modo que o rendimento de Diesel se reduz suavemente ao rendimento de Otto. Quando $r \to 1$ (sem compressão), $\eta_{\text{Otto}} \to 0$. Os três rendimentos permanecem estritamente abaixo do rendimento de Carnot $1 - T_{\min}/T_{\max}$ porque o calor é absorvido ao longo de um intervalo de temperatura crescente, e não a uma única temperatura de pico $T_{\max}$. Motores reais ficam ainda mais abaixo dos valores de ar-padrão devido ao atrito, perda de calor pelas paredes do cilindro e dependência de $\gamma(T)$ com a temperatura.
 
-### Common mistake
+### Erro comum
 
-Comparing an Otto engine's efficiency $1 - r^{1-\gamma}$ directly against $1 - T_1/T_3$ and assuming they should match overlooks that $T_2 = T_1 r^{\gamma-1} < T_3$; the Otto efficiency equals $1 - T_1/T_2$, which is strictly smaller than the Carnot limit $1 - T_1/T_3$.
+Comparar diretamente o rendimento de um motor de Otto $1 - r^{1-\gamma}$ com $1 - T_1/T_3$ e supor que deveriam coincidir ignora que $T_2 = T_1 r^{\gamma-1} < T_3$; o rendimento de Otto é igual a $1 - T_1/T_2$, que é estritamente menor que o limite de Carnot $1 - T_1/T_3$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Carnot cycle and reversible efficiency and Adiabatic processes and polytropic relations.
+Esta aula se baseia em Ciclo de Carnot e rendimento reversível e em Processos adiabáticos e relações politrópicas.

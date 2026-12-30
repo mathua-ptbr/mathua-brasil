@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vertices that meet every edge",
-    "section": "Vertices that meet every edge",
+    "label": "Vértices que cobrem todas as arestas",
+    "section": "Vértices que intersectam todas as arestas",
     "subgoals": [
-      "Hit every edge",
-      "Minimise the chosen vertices",
-      "Complement to an independent set"
+      "Cobrir todas as arestas",
+      "Minimizar os vértices escolhidos",
+      "Complemento de um conjunto independente"
     ]
   },
   {
-    "label": "Worked: paths and stars",
-    "section": "Worked: paths and stars",
+    "label": "Resolvido: caminhos e estrelas",
+    "section": "Resolvido: caminhos e estrelas",
     "subgoals": [
-      "Cover P_4 with two vertices",
-      "Cover a star with its centre",
-      "Cover K_{2,3} with the smaller side"
+      "Cobrir P_4 com dois vértices",
+      "Cobrir uma estrela com seu centro",
+      "Cobrir K_{2,3} com o lado menor"
     ]
   },
   {
-    "label": "König's theorem",
-    "section": "König's theorem",
+    "label": "Teorema de König",
+    "section": "Teorema de König",
     "subgoals": [
-      "Equate cover and matching on bipartite graphs",
-      "Use the equality algorithmically",
-      "See the gap on C_5"
+      "Igualar cobertura e emparelhamento em grafos bipartidos",
+      "Usar a igualdade algoritmicamente",
+      "Ver a diferença em C_5"
     ]
   }
 ]

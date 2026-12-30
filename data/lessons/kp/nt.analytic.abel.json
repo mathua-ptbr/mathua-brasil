@@ -1,29 +1,29 @@
 [
   {
-    "label": "The identity",
-    "section": "The identity",
+    "label": "A identidade",
+    "section": "A identidade",
     "subgoals": [
-      "Write the boundary term",
-      "Write the integral",
-      "Check the signs"
+      "Escrever o termo de fronteira",
+      "Escrever a integral",
+      "Verificar os sinais"
     ]
   },
   {
-    "label": "Polynomial weights",
-    "section": "Polynomial weights",
+    "label": "Pesos polinomiais",
+    "section": "Pesos polinomiais",
     "subgoals": [
-      "Sum unit coefficients",
-      "Integrate the weight",
-      "Evaluate at the top"
+      "Somar coeficientes unitários",
+      "Integrar o peso",
+      "Calcular no limite superior"
     ]
   },
   {
-    "label": "Why it helps",
-    "section": "Why it helps",
+    "label": "Por que isso ajuda",
+    "section": "Por que isso ajuda",
     "subgoals": [
-      "Replace coefficients by averages",
-      "Estimate the integral",
-      "Recover the boundary"
+      "Substituir coeficientes por médias",
+      "Estimar a integral",
+      "Recuperar a fronteira"
     ]
   }
 ]

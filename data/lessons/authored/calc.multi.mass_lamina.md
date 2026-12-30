@@ -1,19 +1,19 @@
-# The mass of a lamina
+# A massa de uma lâmina
 
-## Density times area
+## Densidade vezes área
 
-A flat plate with a uniform density has a mass equal to the density multiplied by its area. The units multiply the same way: mass per unit area times area leaves mass.
+Uma placa plana com densidade uniforme tem massa igual à densidade multiplicada por sua área. As unidades se multiplicam da mesma forma: massa por unidade de área vezes área resulta em massa.
 
-That is the whole computation when the density is constant, and it is the case worth recognising so that the calculus is reserved for the cases that need it.
+Essa é toda a conta quando a densidade é constante, e é o caso que vale a pena reconhecer para que o cálculo seja reservado aos casos que precisam dele.
 
-## When the density varies
+## Quando a densidade varia
 
-A real plate is rarely uniform, and the mass is then the double integral of the density over the region. The integral is the limit of a sum of small pieces, each with its own local density, which is why it generalises the multiplication rather than replacing it.
+Uma placa real raramente é uniforme, e a massa é então a integral dupla da densidade sobre a região. A integral é o limite de uma soma de pequenos pedaços, cada um com sua própria densidade local, e é por isso que ela generaliza a multiplicação em vez de substituí-la.
 
-Reading a double integral of a density as a mass is what makes the multivariable integral physical rather than formal.
+Ler uma integral dupla de uma densidade como uma massa é o que torna a integral de várias variáveis física em vez de formal.
 
-## Reading the units
+## Lendo as unidades
 
-The integral of a density over an area has units of mass, and the integral of a density over a length has units of mass as well, over a different shape. The units are the check that the right kind of integral was set up: an area integral of a linear density would not be a mass.
+A integral de uma densidade sobre uma área tem unidades de massa, e a integral de uma densidade sobre um comprimento também tem unidades de massa, sobre uma forma diferente. As unidades são a verificação de que o tipo certo de integral foi montado: uma integral de área de uma densidade linear não seria uma massa.
 
-Checking the units before integrating is fast, and it catches a wrong measure more often than the algebra does.
+Verificar as unidades antes de integrar é rápido, e detecta uma medida errada com mais frequência do que a álgebra.

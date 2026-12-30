@@ -1,21 +1,21 @@
-# Dual coordinate ascent
+# Ascensão coordenada dual
 
-Dual coordinate ascent updates one dual variable at a time while holding the others fixed. Each update is cheap and often has a closed form.
+A ascensão coordenada dual atualiza uma variável dual por vez, mantendo as demais fixas. Cada atualização é barata e frequentemente tem forma fechada.
 
-## One coordinate at a time
+## Uma coordenada por vez
 
-Fixing every other multiplier reduces the dual to a function of one variable. Maximising that function gives the new value.
+Fixar todos os outros multiplicadores reduz o dual a uma função de uma variável. Maximizar essa função fornece o novo valor.
 
-## The update
+## A atualização
 
-With box constraints the update is a projection of an unconstrained maximiser onto the box. Clamping the maximiser to the bounds gives the answer.
+Com restrições de caixa, a atualização é a projeção de um maximizador irrestrito sobre a caixa. Restringir o maximizador aos limites fornece a resposta.
 
-## Convergence
+## Convergência
 
-A sweep costs one pass over the coordinates. The method converges when the largest coordinate change falls below a tolerance.
+Uma varredura custa uma passagem pelas coordenadas. O método converge quando a maior variação de coordenada fica abaixo de uma tolerância.
 
-To check your understanding, fix the other multipliers, compute the unconstrained value and measure a sweep.
+Para verificar seu entendimento, fixe os outros multiplicadores, calcule o valor irrestrito e meça uma varredura.
 
-Coordinate ascent is the dual counterpart of coordinate descent.
+A ascensão coordenada é a contraparte dual da descida coordenada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

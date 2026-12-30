@@ -1,29 +1,29 @@
 [
   {
-    "label": "Typical set definition and probability bounds",
-    "section": "Typical set definition and probability bounds",
+    "label": "Definição de conjunto típico e cotas de probabilidade",
+    "section": "Definição de conjunto típico e cotas de probabilidade",
     "subgoals": [
-      "State the definition and hypotheses for Typical set definition and probability bounds",
-      "Work through the derivation or bound in Typical set definition and probability bounds",
-      "Apply Typical set definition and probability bounds to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Definição de conjunto típico e cotas de probabilidade",
+      "Desenvolver a dedução ou a cota em Definição de conjunto típico e cotas de probabilidade",
+      "Aplicar Definição de conjunto típico e cotas de probabilidade a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Size and volume bounds",
-    "section": "Size and volume bounds",
+    "label": "Cotas de tamanho e volume",
+    "section": "Cotas de tamanho e de volume",
     "subgoals": [
-      "State the definition and hypotheses for Size and volume bounds",
-      "Work through the derivation or bound in Size and volume bounds",
-      "Apply Size and volume bounds to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Cotas de tamanho e volume",
+      "Desenvolver a dedução ou a cota em Cotas de tamanho e volume",
+      "Aplicar Cotas de tamanho e volume a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Union bound and applications",
-    "section": "Union bound and applications",
+    "label": "Cota da união e aplicações",
+    "section": "Cota de união e aplicações",
     "subgoals": [
-      "State the definition and hypotheses for Union bound and applications",
-      "Work through the derivation or bound in Union bound and applications",
-      "Apply Union bound and applications to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Cota da união e aplicações",
+      "Desenvolver a dedução ou a cota em Cota da união e aplicações",
+      "Aplicar Cota da união e aplicações a um exemplo finito concreto"
     ]
   }
 ]

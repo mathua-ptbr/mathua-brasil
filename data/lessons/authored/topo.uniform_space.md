@@ -1,19 +1,19 @@
-# Uniform spaces
+# Espaços uniformes
 
-Uniform spaces studies a uniform space abstracts the idea of points being uniformly close without a metric. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Espaços uniformes estuda um espaço uniforme que abstrai a ideia de pontos estarem uniformemente próximos sem uma métrica. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
 ## Entourages
 
-Entourages starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Entourages parte dos objetos que definem o conceito. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Uniform continuity
+## Continuidade uniforme
 
-Uniform continuity carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Continuidade uniforme realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique com exatidão e mantenha os sinais e as dimensões consistentes.
 
-## Completion
+## Completamento
 
-Completion interprets the result and checks it against the definition. Compare with a second example and state what the answer means in uniform spaces.
+Completamento interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e declare o que a resposta significa em espaços uniformes.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

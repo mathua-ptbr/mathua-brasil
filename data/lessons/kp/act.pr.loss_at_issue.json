@@ -1,29 +1,29 @@
 [
   {
-    "label": "Realized loss at issue for a death at year n",
-    "section": "Realized loss at issue for a death at year n",
+    "label": "Perda realizada na emissão para um falecimento no ano n",
+    "section": "Perda realizada na emissão para uma morte no ano n",
     "subgoals": [
-      "Condition on death at year $n$ to write $L_0(n)=Bv^n-P(1-v^n)/d$",
-      "Evaluate a realized loss at issue for given $B,P,i,n$",
-      "Check the sign of the realized loss when $n$ is large"
+      "Condicionar ao falecimento no ano $n$ para escrever $L_0(n)=Bv^n-P(1-v^n)/d$",
+      "Calcular uma perda realizada na emissão para $B,P,i,n$ dados",
+      "Verificar o sinal da perda realizada quando $n$ é grande"
     ]
   },
   {
-    "label": "Expected loss at issue and premium adequacy",
-    "section": "Expected loss at issue and premium adequacy",
+    "label": "Perda esperada na emissão e adequação do prêmio",
+    "section": "Perda esperada na emissão e adequação do prêmio",
     "subgoals": [
-      "Derive $\\mathrm{E}[L_0]=B A_x-P\\ddot a_x$ from the affine form",
-      "Compute expected loss when the premium differs from the net premium",
-      "Explain what zero expected loss under equivalence implies"
+      "Deduzir $\\mathrm{E}[L_0]=B A_x-P\\ddot a_x$ a partir da forma afim",
+      "Calcular a perda esperada quando o prêmio difere do prêmio puro",
+      "Explicar o que implica perda esperada nula sob o princípio da equivalência"
     ]
   },
   {
-    "label": "Variance of loss at issue for whole life",
-    "section": "Variance of loss at issue for whole life",
+    "label": "Variância da perda na emissão para vida inteira",
+    "section": "Variância da perda na emissão para vida inteira",
     "subgoals": [
-      "Write $L_0=(B+P/d)Z-P/d$ in terms of discounted death benefits",
-      "Compute $\\operatorname{Var}(L_0)=(B+P/d)^2\\operatorname{Var}(Z)$",
-      "Identify why term insurance does not use the whole-life affine formula"
+      "Escrever $L_0=(B+P/d)Z-P/d$ em termos dos benefícios por morte descontados",
+      "Calcular $\\operatorname{Var}(L_0)=(B+P/d)^2\\operatorname{Var}(Z)$",
+      "Identificar por que o seguro temporário não usa a fórmula afim de vida inteira"
     ]
   }
 ]

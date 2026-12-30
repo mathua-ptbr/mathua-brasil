@@ -1,39 +1,39 @@
-# Minimum spanning trees
+# Árvores geradoras mínimas
 
-Objective: prove the cut and cycle properties, run Kruskal's and Prim's algorithms and use an exchange argument to show that a locally safe edge belongs to some minimum spanning tree. This concept closes the sequence by combining greedy choice, disjoint-set union and graph traversal.
+Objetivo: provar as propriedades do corte e do ciclo, executar os algoritmos de Kruskal e Prim e usar um argumento de troca para mostrar que uma aresta localmente segura pertence a alguma árvore geradora mínima. Este conceito encerra a sequência combinando escolha gulosa, união e busca (Union-Find) e travessia de grafos.
 
-## Cuts and the greedy choice
+## Cortes e a escolha gulosa
 
-A cut partitions the vertices into two non-empty sets. An edge crosses the cut when its endpoints lie on different sides. The cut property says that a minimum-weight edge crossing a cut is safe: there is a minimum spanning tree that contains it. The proof is an exchange argument. Take a minimum spanning tree that does not contain the edge, add the edge to form a cycle and remove another edge of that cycle that crosses the same cut. The result is still a spanning tree and its total weight does not increase, so a minimum spanning tree containing the chosen edge exists.
+Um corte particiona os vértices em dois conjuntos não vazios. Uma aresta cruza o corte quando suas extremidades estão em lados diferentes. A propriedade do corte diz que uma aresta de peso mínimo que cruza um corte é segura: existe uma árvore geradora mínima que a contém. A prova é um argumento de troca. Tome uma árvore geradora mínima que não contém a aresta, adicione a aresta formando um ciclo e remova outra aresta desse ciclo que cruza o mesmo corte. O resultado ainda é uma árvore geradora e seu peso total não aumenta, logo existe uma árvore geradora mínima que contém a aresta escolhida.
 
-## Kruskal and Prim
+## Kruskal e Prim
 
-Kruskal sorts all edges by weight and adds an edge when its endpoints are in different components, using disjoint-set union to test that condition. It examines edges in increasing order and stops when the tree has \(V-1\) edges. Prim grows one tree from a start vertex and repeatedly adds the lightest edge leaving the tree, using a priority queue. Both are greedy; they differ in whether the frontier is a set of edges or a set of vertices. On a connected graph every spanning tree has exactly \(V-1\) edges.
+Kruskal ordena todas as arestas por peso e adiciona uma aresta quando suas extremidades estão em componentes diferentes, usando união e busca (Union-Find) para testar essa condição. Ele examina as arestas em ordem crescente e para quando a árvore tem \(V-1\) arestas. Prim cresce uma única árvore a partir de um vértice inicial e adiciona repetidamente a aresta mais leve que sai da árvore, usando uma fila de prioridades. Ambos são gulosos; diferem em se a fronteira é um conjunto de arestas ou um conjunto de vértices. Em um grafo conexo, toda árvore geradora tem exatamente \(V-1\) arestas.
 
-## The exchange argument
+## O argumento de troca
 
-The cycle property is the dual statement: the heaviest edge on a cycle is not needed by any minimum spanning tree, provided the weights are distinct. Together the two properties justify every greedy choice and explain why the algorithms can commit to an edge without looking ahead. If weights tie, several minimum spanning trees may exist and "the" tree is not unique, but the total weight is. The correctness argument is about the weight, not about a particular tree.
+A propriedade do ciclo é o enunciado dual: a aresta mais pesada de um ciclo não é necessária a nenhuma árvore geradora mínima, desde que os pesos sejam distintos. Juntas, as duas propriedades justificam toda escolha gulosa e explicam por que os algoritmos podem se comprometer com uma aresta sem olhar adiante. Se houver empates de peso, podem existir várias árvores geradoras mínimas e "a" árvore não é única, mas o peso total é. O argumento de correção é sobre o peso, não sobre uma árvore em particular.
 
-The learner should be able to identify a safe edge, trace Kruskal's edge order, compute a total weight and present the exchange argument that justifies the greedy choice.
+O estudante deve ser capaz de identificar uma aresta segura, traçar a ordem de arestas de Kruskal, calcular um peso total e apresentar o argumento de troca que justifica a escolha gulosa.
 
-## Definition
+## Definição
 
-A minimum spanning tree of a connected weighted graph is a spanning tree whose total edge weight is as small as possible. For a cut, the set of edges with one endpoint on each side, the cut property states that a minimum-weight edge crossing the cut belongs to some minimum spanning tree.
+Uma árvore geradora mínima de um grafo ponderado conexo é uma árvore geradora cujo peso total das arestas é o menor possível. Para um corte, o conjunto de arestas com uma extremidade em cada lado, a propriedade do corte afirma que uma aresta de peso mínimo que cruza o corte pertence a alguma árvore geradora mínima.
 
-## Worked example
+## Exemplo resolvido
 
-Take four vertices \(A, B, C, D\) with edges \(AB = 1\), \(BC = 2\), \(CD = 3\), \(AC = 4\) and \(BD = 5\). Kruskal sorts the edges and adds each one that does not close a cycle: \(AB\) joins \(A\) and \(B\), \(BC\) joins \(C\) to that component, \(CD\) joins \(D\). The next edge \(AC\) would close the cycle \(A-B-C-A\) and is rejected, and \(BD\) would close \(B-C-D-B\) and is rejected. The tree has weight \(1 + 2 + 3 = 6\) and three edges, which is correct for four vertices.
+Tome quatro vértices \(A, B, C, D\) com arestas \(AB = 1\), \(BC = 2\), \(CD = 3\), \(AC = 4\) e \(BD = 5\). Kruskal ordena as arestas e adiciona cada uma que não fecha um ciclo: \(AB\) une \(A\) e \(B\), \(BC\) une \(C\) a essa componente, \(CD\) une \(D\). A próxima aresta \(AC\) fecharia o ciclo \(A-B-C-A\) e é rejeitada, e \(BD\) fecharia \(B-C-D-B\) e é rejeitada. A árvore tem peso \(1 + 2 + 3 = 6\) e três arestas, o que está correto para quatro vértices.
 
-## Derivation
+## Dedução
 
-The cut property is proved by an exchange argument. Let \(e = \{u, v\}\) be a minimum-weight edge across a cut \((S, V \setminus S)\), and let \(T\) be a minimum spanning tree that does not contain \(e\). Adding \(e\) to \(T\) creates exactly one cycle, and that cycle crosses the cut an even number of times, so it contains another crossing edge \(e'\). The tree \(T' = T - e' + e\) is spanning, and its weight is at most that of \(T\) because \(e\) is minimum across the cut. Since \(T\) was minimum, \(T'\) is minimum too and contains \(e\).
+A propriedade do corte é provada por um argumento de troca. Seja \(e = \{u, v\}\) uma aresta de peso mínimo que cruza um corte \((S, V \setminus S)\), e seja \(T\) uma árvore geradora mínima que não contém \(e\). Adicionar \(e\) a \(T\) cria exatamente um ciclo, e esse ciclo cruza o corte um número par de vezes, logo contém outra aresta de cruzamento \(e'\). A árvore \(T' = T - e' + e\) é geradora, e seu peso é no máximo o de \(T\) porque \(e\) é mínima no corte. Como \(T\) era mínima, \(T'\) também é mínima e contém \(e\).
 
-Kruskal applies the property to the cut between the vertices already joined and the rest. Prim applies it to the cut between the growing tree and the untouched vertices. Both are correct for the same reason, and neither needs to compare trees directly.
+Kruskal aplica a propriedade ao corte entre os vértices já unidos e o restante. Prim aplica-a ao corte entre a árvore em crescimento e os vértices ainda não tocados. Ambos estão corretos pelo mesmo motivo, e nenhum precisa comparar árvores diretamente.
 
-### Common mistake
+### Erro comum
 
-The exchange argument needs \(e'\) to exist on the cycle and to cross the same cut. If the cut is chosen after the tree, or if \(e\) is merely a light edge somewhere in the graph, the swap can increase the weight, and the greedy choice is no longer justified.
+O argumento de troca exige que \(e'\) exista no ciclo e cruze o mesmo corte. Se o corte for escolhido depois da árvore, ou se \(e\) for apenas uma aresta leve em algum lugar do grafo, a troca pode aumentar o peso, e a escolha gulosa deixa de ser justificada.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Union-find with ranking and path compression, Breadth-first and depth-first traversal, Minimum spanning trees and Heaps, heapsort and priority queues and applies them to Kruskal's and Prim's minimum spanning trees.
+Esta aula se apoia em União e busca com ranking e compressão de caminhos, Travessia em largura e em profundidade, Árvores geradoras mínimas e Heaps, heapsort e filas de prioridades e os aplica às árvores geradoras mínimas de Kruskal e Prim.

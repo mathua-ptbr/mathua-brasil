@@ -1,21 +1,21 @@
-# Radial basis function kernels
+# Kernels de função de base radial
 
-The radial basis function kernel depends only on the distance between points. A length scale sets how quickly similarity decays, and the kernel is positive definite for every positive scale.
+O kernel de função de base radial depende apenas da distância entre pontos. Uma escala de comprimento define a rapidez com que a similaridade decai, e o kernel é positivo definido para toda escala positiva.
 
-## The formula
+## A fórmula
 
-The kernel is \(\exp(-\gamma\|x-y\|^2)\) for a positive \(\gamma\). At zero distance its value is one.
+O kernel é \(\exp(-\gamma\|x-y\|^2)\) para um \(\gamma\) positivo. À distância zero, seu valor é um.
 
-## The length scale
+## A escala de comprimento
 
-Writing \(\gamma=1/(2\sigma^2)\) makes \(\sigma\) the length scale. Doubling \(\sigma\) makes distant points more similar.
+Escrever \(\gamma=1/(2\sigma^2)\) faz de \(\sigma\) a escala de comprimento. Dobrar \(\sigma\) torna pontos distantes mais semelhantes.
 
-## The feature space
+## O espaço de características
 
-The kernel expands into an infinite-dimensional feature space. That expansion is why a finite data set can still be separated by a smooth boundary.
+O kernel se expande em um espaço de características de dimensão infinita. Essa expansão é o motivo pelo qual um conjunto de dados finito ainda pode ser separado por uma fronteira suave.
 
-To check your understanding, evaluate at zero distance, convert gamma to sigma and name the dimension.
+Para verificar seu entendimento, calcule o valor à distância zero, converta gama em sigma e nomeie a dimensão.
 
-The RBF kernel measures similarity with a Gaussian bump around each point.
+O kernel RBF mede a similaridade com uma protuberância gaussiana em torno de cada ponto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

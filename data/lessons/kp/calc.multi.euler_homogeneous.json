@@ -1,29 +1,29 @@
 [
   {
-    "label": "Homogeneity and its degree",
-    "section": "Homogeneity and its degree",
+    "label": "Homogeneidade e seu grau",
+    "section": "Homogeneidade e seu grau",
     "subgoals": [
-      "Scale every input",
-      "Read the power as the degree",
-      "Recognise equal-total-degree polynomials"
+      "Escalar cada entrada",
+      "Ler a potência como o grau",
+      "Reconhecer polinômios de grau total igual"
     ]
   },
   {
-    "label": "Euler's identity",
-    "section": "Euler's identity",
+    "label": "Identidade de Euler",
+    "section": "A identidade de Euler",
     "subgoals": [
-      "Differentiate the scaling identity",
-      "Set the scale to one",
-      "Sum inputs times partial derivatives"
+      "Derivar a identidade de escala",
+      "Igualar o fator de escala a um",
+      "Somar as entradas vezes as derivadas parciais"
     ]
   },
   {
-    "label": "Using the identity",
-    "section": "Using the identity",
+    "label": "Usando a identidade",
+    "section": "Usando a identidade",
     "subgoals": [
-      "Skip differentiating and use the value",
-      "Read the degree-one economic statement",
-      "Check computed gradients for consistency"
+      "Dispensar a derivação e usar o valor",
+      "Ler o enunciado econômico de grau um",
+      "Conferir os gradientes calculados quanto à consistência"
     ]
   }
 ]

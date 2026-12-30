@@ -1,29 +1,29 @@
 [
   {
-    "label": "Formula",
-    "section": "Formula",
+    "label": "Fórmula",
+    "section": "Fórmula",
     "subgoals": [
-      "Sum fixed points",
-      "Divide by the order",
-      "Count orbits"
+      "Somar os pontos fixos",
+      "Dividir pela ordem",
+      "Contar as órbitas"
     ]
   },
   {
-    "label": "Identity",
-    "section": "Identity",
+    "label": "Identidade",
+    "section": "Identidade",
     "subgoals": [
-      "Count the set",
-      "Apply the identity",
-      "Check the average"
+      "Contar o conjunto",
+      "Aplicar a identidade",
+      "Verificar a média"
     ]
   },
   {
-    "label": "Rotations",
-    "section": "Rotations",
+    "label": "Rotações",
+    "section": "Rotações",
     "subgoals": [
-      "Check transitivity",
-      "Count the orbit",
-      "Confirm with the formula"
+      "Verificar a transitividade",
+      "Contar a órbita",
+      "Confirmar com a fórmula"
     ]
   }
 ]

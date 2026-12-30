@@ -1,17 +1,17 @@
-# All-pairs shortest paths
+# Caminhos mais curtos entre todos os pares
 
-Floyd-Warshall computes the shortest distance between every pair of vertices. It adds one intermediate vertex at a time.
+O algoritmo de Floyd-Warshall calcula a menor distância entre todos os pares de vértices. Ele adiciona um vértice intermediário por vez.
 
-## The distance matrix
+## A matriz de distâncias
 
-Initialize the diagonal to 0 and every direct edge to its weight. For each intermediate vertex k, update every pair i and j through k. After all k, the matrix holds all-pairs shortest distances.
+Inicialize a diagonal com 0 e cada aresta direta com o seu peso. Para cada vértice intermediário k, atualize todos os pares i e j passando por k. Depois de todos os k, a matriz contém as menores distâncias entre todos os pares.
 
-## Diameter
+## Diâmetro
 
-The diameter is the largest finite shortest-path distance between distinct vertices. It is read from the distance matrix after the algorithm finishes. An unreachable pair is ignored because its distance is infinite.
+O diâmetro é a maior distância finita de caminho mais curto entre vértices distintos. Ele é lido da matriz de distâncias após o término do algoritmo. Um par inalcançável é ignorado, pois sua distância é infinita.
 
-## Finite pairs
+## Pares finitos
 
-A pair is reachable when its entry in the distance matrix is finite. Counting the finite off-diagonal entries gives the number of ordered reachable pairs. The diagonal is excluded because it is always zero.
+Um par é alcançável quando a sua entrada na matriz de distâncias é finita. Contar as entradas finitas fora da diagonal fornece o número de pares alcançáveis ordenados. A diagonal é excluída porque é sempre zero.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

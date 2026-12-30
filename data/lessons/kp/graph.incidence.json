@@ -1,29 +1,29 @@
 [
   {
-    "label": "The matrix",
-    "section": "The matrix",
+    "label": "A matriz",
+    "section": "A matriz",
     "subgoals": [
-      "Size the matrix",
-      "Mark the endpoints",
-      "Read a column"
+      "Dimensionar a matriz",
+      "Marcar os extremos",
+      "Ler uma coluna"
     ]
   },
   {
-    "label": "The Gram matrix",
-    "section": "The Gram matrix",
+    "label": "A matriz de Gram",
+    "section": "A matriz de Gram",
     "subgoals": [
-      "Multiply the incidence matrix",
-      "Recover the degrees",
-      "Recover the adjacency"
+      "Multiplicar a matriz de incidência",
+      "Recuperar os graus",
+      "Recuperar a adjacência"
     ]
   },
   {
-    "label": "Rank and components",
-    "section": "Rank and components",
+    "label": "Posto e componentes",
+    "section": "Posto e componentes",
     "subgoals": [
-      "Count the components",
-      "Subtract from the order",
-      "Identify the null space"
+      "Contar as componentes",
+      "Subtrair da ordem",
+      "Identificar o núcleo"
     ]
   }
 ]

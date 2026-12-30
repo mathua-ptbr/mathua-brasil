@@ -1,15 +1,15 @@
-# The Moore Bound
+# A cota de Moore
 
-**Moore bound:** A graph with maximum degree $d$ and diameter two has at most $d^2 + 1$ vertices.
+**Cota de Moore:** Um grafo com grau máximo $d$ e diâmetro dois tem no máximo $d^2 + 1$ vértices.
 
-## Degree and diameter
+## Grau e diâmetro
 
-Fix a vertex $v$. It contributes one vertex at distance zero, at most $d$ neighbours at distance one, and at most $d(d-1)$ vertices at distance two, because each neighbour has at most $d-1$ further neighbours. A graph of diameter two contains every vertex within that reach, so the total is at most $1 + d + d(d-1) = d^2 + 1$. The argument extends to any diameter $k$ and gives the Moore bound for the degree-diameter problem.
+Fixe um vértice $v$. Ele contribui com um vértice a distância zero, no máximo $d$ vizinhos a distância um e no máximo $d(d-1)$ vértices a distância dois, pois cada vizinho tem no máximo $d-1$ vizinhos adicionais. Um grafo de diâmetro dois contém todos os vértices dentro desse alcance, então o total é no máximo $1 + d + d(d-1) = d^2 + 1$. O argumento se estende a qualquer diâmetro $k$ e fornece a cota de Moore para o problema grau-diâmetro.
 
-## Worked: the Petersen graph
+## Resolvido: o grafo de Petersen
 
-With $d = 3$ the bound is $3^2 + 1 = 10$, and the Petersen graph attains it: it is 3-regular, has diameter two, and has exactly ten vertices. The cycle $C_5$ attains the bound for $d = 2$, since $2^2 + 1 = 5$. When the bound is met every vertex has $d$ neighbours and no two neighbours of $v$ share another neighbour, so the graph is as efficient as a network can be.
+Com $d = 3$ a cota é $3^2 + 1 = 10$, e o grafo de Petersen a atinge: ele é 3-regular, tem diâmetro dois e possui exatamente dez vértices. O ciclo $C_5$ atinge a cota para $d = 2$, pois $2^2 + 1 = 5$. Quando a cota é atingida, todo vértice tem $d$ vizinhos e dois vizinhos de $v$ não compartilham outro vizinho, de modo que o grafo é tão eficiente quanto uma rede pode ser.
 
-## Moore graphs and the degree-diameter problem
+## Grafos de Moore e o problema grau-diâmetro
 
-A Moore graph meets the bound exactly. The known Moore graphs are the odd cycles for $d = 2$, the Petersen graph for $d = 3$, the Hoffman-Singleton graph for $d = 7$, and the complete graph for $d = 2$ in diameter one. The degree-diameter problem asks for the largest graph with given degree and diameter, and the Moore bound is the first upper bound against which every construction is measured.
+Um grafo de Moore atinge a cota exatamente. Os grafos de Moore conhecidos são os ciclos ímpares para $d = 2$, o grafo de Petersen para $d = 3$, o grafo de Hoffman-Singleton para $d = 7$ e o grafo completo para $d = 2$ com diâmetro um. O problema grau-diâmetro pergunta qual é o maior grafo com dado grau e diâmetro, e a cota de Moore é a primeira cota superior pela qual toda construção é medida.

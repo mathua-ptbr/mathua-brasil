@@ -1,53 +1,53 @@
-# Kirchhoff's junction and loop rules
+# Leis dos nós e das malhas de Kirchhoff
 
-Complex electrical networks with multiple voltage sources and cross-linked branches cannot always be simplified by series and parallel resistor reductions. Kirchhoff's two circuit laws provide a universal algebraic framework for solving any lumped-element DC or quasistatic network. The junction rule expresses local conservation of electric charge at every wire node, while the loop rule expresses the conservative nature of electrostatic potential around every closed path. Together they transform a physical circuit schematic into a linear system of equations for all unknown branch currents.
+Redes elétricas complexas com múltiplas fontes de tensão e ramos interligados nem sempre podem ser simplificadas por reduções de resistores em série e em paralelo. As duas leis de circuitos de Kirchhoff fornecem um arcabouço algébrico universal para resolver qualquer rede de corrente contínua ou quase estática de elementos concentrados. A lei dos nós expressa a conservação local da carga elétrica em cada nó do circuito, enquanto a lei das malhas expressa a natureza conservativa do potencial eletrostático ao longo de todo caminho fechado. Juntas, elas transformam um esquema físico de circuito em um sistema linear de equações para todas as correntes de ramo desconhecidas.
 
-## Kirchhoff's junction rule for branch currents
+## Lei dos nós de Kirchhoff para correntes de ramo
 
-At any circuit node (junction) where conducting branches meet and no charge accumulates, the sum of currents entering the node equals the sum of currents leaving it:
-$$\sum I_{\text{in}} = \sum I_{\text{out}}, \qquad \text{equivalently } \sum_k I_k = 0$$
-with entering currents taken positive and leaving currents taken negative. For a circuit with $N$ nodes, exactly $N - 1$ junction equations are linearly independent.
+Em qualquer nó (junção) do circuito onde ramos condutores se encontram e nenhuma carga se acumula, a soma das correntes que entram no nó é igual à soma das correntes que saem dele:
+$$\sum I_{\text{in}} = \sum I_{\text{out}}, \qquad \text{equivalentemente } \sum_k I_k = 0$$
+com correntes que entram tomadas como positivas e correntes que saem tomadas como negativas. Para um circuito com $N$ nós, exatamente $N - 1$ equações de nó são linearmente independentes.
 
-## Single-loop circuit current and terminal voltage
+## Corrente e tensão terminal em circuito de malha única
 
-Around a single closed loop containing batteries with electromotive forces $\mathcal{E}_k$, internal resistances $r_k$ and external load resistors $R_j$, traverse the loop in one chosen direction (clockwise or counterclockwise):
-- Crossing a battery from $-$ to $+$ adds $+\mathcal{E}$; from $+$ to $-$ subtracts $\mathcal{E}$.
-- Crossing a resistor in the assumed direction of current subtracts $I R$; against current adds $+I R$.
-For a battery of EMF $\mathcal{E}$ and internal resistance $r$ driving load $R$, $I = \mathcal{E}/(R + r)$ and the measurable terminal voltage is $V_{\text{term}} = \mathcal{E} - I r$.
+Ao longo de uma única malha fechada contendo baterias com forças eletromotrizes $\mathcal{E}_k$, resistências internas $r_k$ e resistores de carga externos $R_j$, percorra a malha em um sentido escolhido (horário ou anti-horário):
+- Atravessar uma bateria de $-$ para $+$ soma $+\mathcal{E}$; de $+$ para $-$ subtrai $\mathcal{E}$.
+- Atravessar um resistor no sentido suposto da corrente subtrai $I R$; contra a corrente soma $+I R$.
+Para uma bateria de fem $\mathcal{E}$ e resistência interna $r$ alimentando uma carga $R$, $I = \mathcal{E}/(R + r)$ e a tensão terminal mensurável é $V_{\text{term}} = \mathcal{E} - I r$.
 
-## Two-loop DC network current analysis
+## Análise de correntes em rede CC de duas malhas
 
-In a two-loop circuit sharing a central branch, assign three branch currents $I_1, I_2, I_3$ with arbitrary reference arrows. Write one independent junction equation (for example $I_1 + I_2 = I_3$) and two independent closed-loop equations $\sum \Delta V = 0$. Solving the resulting $2 \times 2$ or $3 \times 3$ linear system yields every branch current; a negative numeric result simply means the actual current flows opposite to the initially drawn arrow.
+Em um circuito de duas malhas que compartilham um ramo central, atribua três correntes de ramo $I_1, I_2, I_3$ com setas de referência arbitrárias. Escreva uma equação de nó independente (por exemplo $I_1 + I_2 = I_3$) e duas equações de malha fechada independentes $\sum \Delta V = 0$. Resolver o sistema linear resultante $2 \times 2$ ou $3 \times 3$ fornece todas as correntes de ramo; um resultado numérico negativo significa simplesmente que a corrente real flui em sentido oposto ao da seta inicialmente desenhada.
 
-## Definition
+## Definição
 
-Kirchhoff's **junction rule** (KCL) states $\sum_k I_k = 0$ at every node (SI unit $\text{A}$). Kirchhoff's **loop rule** (KVL) states $\sum_j \Delta V_j = 0$ around every closed circuit loop (SI unit $\text{V}$). Electromotive force $\mathcal{E}$ has SI unit volt ($\text{V} = \text{J/C}$) and represents work done per unit charge by a non-electrostatic source. Passive sign convention: traversing a resistor along the reference current arrow registers a potential drop $-I R$.
+A **lei dos nós** de Kirchhoff (LKC) afirma que $\sum_k I_k = 0$ em cada nó (unidade SI $\text{A}$). A **lei das malhas** de Kirchhoff (LKT) afirma que $\sum_j \Delta V_j = 0$ ao longo de toda malha fechada do circuito (unidade SI $\text{V}$). A força eletromotriz $\mathcal{E}$ tem unidade SI volt ($\text{V} = \text{J/C}$) e representa o trabalho realizado por unidade de carga por uma fonte não eletrostática. Convenção de sinal passivo: percorrer um resistor no sentido da seta de corrente de referência registra uma queda de potencial $-I R$.
 
-## Derivation
+## Dedução
 
-1. **Junction rule from charge continuity:** Enclose a circuit node inside a small closed surface $S$. The continuity equation gives $\oint_S \mathbf{J}\cdot d\mathbf{A} = -dQ_{\text{node}}/dt$. In the lumped steady-current limit, wire junctions hold negligible capacitance so $dQ_{\text{node}}/dt = 0$, leaving $\sum I_{\text{out}} - \sum I_{\text{in}} = 0$.
-2. **Loop rule from conservative fields:** In static or low-frequency circuits where changing magnetic flux through the loop area is negligible ($\partial\Phi_B/\partial t \approx 0$), Faraday's law reduces to $\oint \mathbf{E}\cdot d\mathbf{l} = 0$. Summing potential changes across every lumped battery and resistor around the closed path therefore gives $\sum \Delta V_j = 0$.
+1. **Lei dos nós a partir da continuidade da carga:** Envolva um nó do circuito dentro de uma pequena superfície fechada $S$. A equação da continuidade fornece $\oint_S \mathbf{J}\cdot d\mathbf{A} = -dQ_{\text{nó}}/dt$. No limite de corrente estacionária concentrada, as junções dos fios têm capacitância desprezível, de modo que $dQ_{\text{nó}}/dt = 0$, restando $\sum I_{\text{out}} - \sum I_{\text{in}} = 0$.
+2. **Lei das malhas a partir de campos conservativos:** Em circuitos estáticos ou de baixa frequência, nos quais a variação do fluxo magnético através da área da malha é desprezível ($\partial\Phi_B/\partial t \approx 0$), a lei de Faraday se reduz a $\oint \mathbf{E}\cdot d\mathbf{l} = 0$. Somar as variações de potencial em cada bateria e resistor concentrados ao longo do caminho fechado fornece, portanto, $\sum \Delta V_j = 0$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a two-loop circuit with a shared central resistor $R_3 = 4\,\Omega$. The left branch has battery $\mathcal{E}_1 = 18\text{ V}$ and series resistor $R_1 = 2\,\Omega$; the right branch has battery $\mathcal{E}_2 = 6\text{ V}$ and series resistor $R_2 = 6\,\Omega$. Both batteries have their positive terminals at the top node. Find the current $I_3$ flowing downward through $R_3$.
+Considere um circuito de duas malhas com um resistor central compartilhado $R_3 = 4\,\Omega$. O ramo esquerdo tem bateria $\mathcal{E}_1 = 18\text{ V}$ e resistor em série $R_1 = 2\,\Omega$; o ramo direito tem bateria $\mathcal{E}_2 = 6\text{ V}$ e resistor em série $R_2 = 6\,\Omega$. Ambas as baterias têm seus terminais positivos no nó superior. Encontre a corrente $I_3$ que flui para baixo através de $R_3$.
 
-1. Let $I_1$ flow upward through the left branch, $I_2$ flow upward through the right branch and $I_3 = I_1 + I_2$ flow downward through the center $R_3$.
-2. Left loop (clockwise): $18 - 2 I_1 - 4 I_3 = 0 \implies I_1 = 9 - 2 I_3$.
-3. Right loop (counterclockwise): $6 - 6 I_2 - 4 I_3 = 0 \implies I_2 = 1 - \frac{2}{3} I_3$.
-4. Substitute into the junction rule $I_1 + I_2 = I_3$:
-$$(9 - 2 I_3) + \left(1 - \frac{2}{3} I_3\right) = I_3 \implies 10 = \frac{11}{3} I_3 \implies I_3 = \frac{30}{11} \approx 2.73\text{ A}.$$
-Unit check: $\text{V}/\Omega = \text{A}$. Checking $I_1 = 9 - 60/11 = 39/11\text{ A}$ and $I_2 = 1 - 20/11 = -9/11\text{ A}$ (meaning $9/11\text{ A}$ actually enters the $6\text{ V}$ battery, charging it) confirms $I_1 + I_2 = 30/11 = I_3$.
+1. Seja $I_1$ fluindo para cima pelo ramo esquerdo, $I_2$ fluindo para cima pelo ramo direito e $I_3 = I_1 + I_2$ fluindo para baixo pelo $R_3$ central.
+2. Malha esquerda (horário): $18 - 2 I_1 - 4 I_3 = 0 \implies I_1 = 9 - 2 I_3$.
+3. Malha direita (anti-horário): $6 - 6 I_2 - 4 I_3 = 0 \implies I_2 = 1 - \frac{2}{3} I_3$.
+4. Substitua na lei dos nós $I_1 + I_2 = I_3$:
+$$(9 - 2 I_3) + \left(1 - \frac{2}{3} I_3\right) = I_3 \implies 10 = \frac{11}{3} I_3 \implies I_3 = \frac{30}{11} \approx 2,73\text{ A}.$$
+Verificação de unidades: $\text{V}/\Omega = \text{A}$. Verificando $I_1 = 9 - 60/11 = 39/11\text{ A}$ e $I_2 = 1 - 20/11 = -9/11\text{ A}$ (o que significa que $9/11\text{ A}$ na verdade entram na bateria de $6\text{ V}$, carregando-a) confirma $I_1 + I_2 = 30/11 = I_3$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Short-circuit and open-circuit limits:** Setting $R \to 0$ across a battery gives maximum short-circuit current $I_{\text{sc}} = \mathcal{E}/r$ and $V_{\text{term}} = 0$; setting $R \to \infty$ gives $I = 0$ and $V_{\text{term}} = \mathcal{E}$.
-- **Quasistatic breakdown:** When circuit dimensions approach a significant fraction of the electromagnetic wavelength $\lambda = c/f$ or when strong time-varying magnetic flux threads the loop, $\oint \mathbf{E}\cdot d\mathbf{l} = -d\Phi_B/dt \neq 0$ and distributed transmission-line analysis replaces simple KVL.
+- **Limites de curto-circuito e circuito aberto:** Fazer $R \to 0$ em uma bateria fornece a corrente máxima de curto-circuito $I_{\text{cc}} = \mathcal{E}/r$ e $V_{\text{term}} = 0$; fazer $R \to \infty$ fornece $I = 0$ e $V_{\text{term}} = \mathcal{E}$.
+- **Ruptura do regime quase estático:** Quando as dimensões do circuito se aproximam de uma fração significativa do comprimento de onda eletromagnético $\lambda = c/f$ ou quando um fluxo magnético fortemente variável no tempo atravessa a malha, $\oint \mathbf{E}\cdot d\mathbf{l} = -d\Phi_B/dt \neq 0$ e a análise distribuída de linhas de transmissão substitui a LKT simples.
 
-### Common mistake
+### Erro comum
 
-Inconsistently flipping sign conventions mid-loop when traversing a resistor against the assumed current direction, or writing a redundant third outer-loop equation that is merely the sum of the two inner-loop equations instead of using the junction rule.
+Inverter de forma inconsistente as convenções de sinal no meio da malha ao percorrer um resistor contra o sentido suposto da corrente, ou escrever uma terceira equação redundante da malha externa que é apenas a soma das duas equações das malhas internas em vez de usar a lei dos nós.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Ohm's law, resistivity and Joule heating and Solving systems with matrices. It provides the foundation for RC charging and discharging transients.
+Esta aula se apoia na lei de Ohm, resistividade e efeito Joule e em Resolução de sistemas com matrizes. Ela fornece a base para transitórios de carga e descarga de circuitos RC.

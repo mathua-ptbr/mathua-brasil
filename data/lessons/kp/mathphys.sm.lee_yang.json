@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fugacity polynomials and complex partition-function zeros",
-    "section": "Fugacity polynomials and complex partition-function zeros",
+    "label": "Polinômios de fugacidade e zeros complexos da função de partição",
+    "section": "Polinômios de fugacidade e zeros complexos da função de partição",
     "subgoals": [
-      "Form the palindromic Lee-Yang polynomial P_Lambda(z) in fugacity z = e^(-2 beta h)",
-      "Compute the exact complex roots and phase angles theta = arccos(-a) for small ferromagnetic graphs",
-      "Verify palindromic root pairing z <-> 1/z from spin-flip symmetry"
+      "Formar o polinômio palindrômico de Lee-Yang P_Lambda(z) na fugacidade z = e^(-2 beta h)",
+      "Calcular as raízes complexas exatas e os ângulos de fase theta = arccos(-a) para grafos ferromagnéticos pequenos",
+      "Verificar o emparelhamento palindrômico de raízes z <-> 1/z a partir da simetria de inversão de spin"
     ]
   },
   {
-    "label": "The Lee-Yang circle theorem",
-    "section": "The Lee-Yang circle theorem",
+    "label": "O teorema do círculo de Lee-Yang",
+    "section": "O teorema do círculo de Lee-Yang",
     "subgoals": [
-      "Verify |z_k| = 1 for ferromagnetic couplings a = e^(-2 beta J) in (0, 1]",
-      "Apply Asano's contraction step to preserve zero-freeness inside the open unit disk",
-      "Contrast ferromagnetic unit-circle zeros with antiferromagnetic real zeros off the unit circle"
+      "Verificar |z_k| = 1 para acoplamentos ferromagnéticos a = e^(-2 beta J) em (0, 1]",
+      "Aplicar o passo de contração de Asano para preservar a ausência de zeros dentro do disco unitário aberto",
+      "Contrastar os zeros ferromagnéticos no círculo unitário com os zeros reais antiferromagnéticos fora do círculo unitário"
     ]
   },
   {
-    "label": "Vitali's theorem and analyticity for h != 0",
-    "section": "Vitali's theorem and analyticity for h != 0",
+    "label": "O teorema de Vitali e a analiticidade para h != 0",
+    "section": "Teorema de Vitali e analiticidade para h != 0",
     "subgoals": [
-      "Deduce analyticity of the limiting pressure psi(beta, h) for h != 0 from zero-free regions",
-      "Locate the pinch point z = 1 (h = 0) where Lee-Yang zeros accumulate below T_c",
-      "Compute the zero-angle gap delta_theta separating Lee-Yang zeros from z = 1 at high temperature"
+      "Deduzir a analiticidade da pressão limite psi(beta, h) para h != 0 a partir das regiões livres de zeros",
+      "Localizar o ponto de estrangulamento z = 1 (h = 0) onde os zeros de Lee-Yang se acumulam abaixo de T_c",
+      "Calcular a lacuna de ângulo zero delta_theta que separa os zeros de Lee-Yang de z = 1 em alta temperatura"
     ]
   }
 ]

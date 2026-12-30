@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reduced cost",
-    "section": "Too many columns",
+    "label": "Custo reduzido",
+    "section": "Colunas demais",
     "subgoals": [
-      "Take the column's cost",
-      "Subtract the priced constraint contributions",
-      "Report the reduced cost"
+      "Tomar o custo da coluna",
+      "Subtrair as contribuições das restrições precificadas",
+      "Reportar o custo reduzido"
     ]
   },
   {
-    "label": "Pricing choice",
-    "section": "The pricing problem",
+    "label": "Escolha de precificação",
+    "section": "O problema de precificação",
     "subgoals": [
-      "Compare the reduced costs",
-      "Choose the most negative",
-      "Decide whether any column improves"
+      "Comparar os custos reduzidos",
+      "Escolher o mais negativo",
+      "Decidir se alguma coluna melhora"
     ]
   },
   {
-    "label": "Iteration count",
-    "section": "The restricted master",
+    "label": "Contagem de iterações",
+    "section": "O mestre restrito",
     "subgoals": [
-      "Count the columns added",
-      "Stop when pricing finds none",
-      "Report the number of rounds"
+      "Contar as colunas adicionadas",
+      "Parar quando a precificação não encontrar nenhuma",
+      "Reportar o número de rodadas"
     ]
   }
 ]

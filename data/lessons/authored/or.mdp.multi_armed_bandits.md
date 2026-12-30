@@ -1,55 +1,55 @@
-# Multi-armed bandits and regret lower bounds
+# Bandits de múltiplos braços e limites inferiores de arrependimento
 
-Multi-armed bandit problems model sequential experiments with several unknown reward distributions, where each pull yields a reward and updates knowledge only about the chosen arm. The goal is to maximize cumulative reward or minimize regret relative to pulling the best arm from the start. Exploration is necessary to identify good arms, while exploitation earns reward and the tradeoff is quantified by asymptotic regret lower bounds involving Kullback-Leibler divergence.
+Problemas de bandit de múltiplos braços modelam experimentos sequenciais com várias distribuições de recompensa desconhecidas, em que cada acionamento produz uma recompensa e atualiza o conhecimento apenas sobre o braço escolhido. O objetivo é maximizar a recompensa acumulada ou minimizar o arrependimento em relação a acionar o melhor braço desde o início. A exploração é necessária para identificar bons braços, enquanto a explotação rende recompensa, e o compromisso é quantificado por limites inferiores assintóticos de arrependimento envolvendo a divergência de Kullback-Leibler.
 
-## Definition and notation
+## Definição e notação
 
-There are $K$ arms with reward distributions having means $\mu_1,\dots,\mu_K$. At each time $t = 1,\dots,T$ the learner selects an arm $I_t$, observes reward $X_t$ drawn independently from that arm's distribution and accumulates $\sum_{t=1}^T X_t$. Let $\mu^* = \max_k \mu_k$ be the best mean. Cumulative regret is
+Há $K$ braços com distribuições de recompensa tendo médias $\mu_1,\dots,\mu_K$. A cada instante $t = 1,\dots,T$ o aprendiz seleciona um braço $I_t$, observa a recompensa $X_t$ sorteada independentemente da distribuição desse braço e acumula $\sum_{t=1}^T X_t$. Seja $\mu^* = \max_k \mu_k$ a melhor média. O arrependimento acumulado é
 $$R_T = T \mu^* - \mathbb{E}\left[\sum_{t=1}^T X_t\right] = \sum_{k=1}^{K} \Delta_k \mathbb{E}[N_k(T)],$$
-where $\Delta_k = \mu^* - \mu_k$ is the suboptimality gap and $N_k(T)$ is the number of pulls of arm $k$. Simple regret at horizon $T$ is the gap $\Delta_{\hat{k}_T}$ of the recommended arm, a different quantity.
+em que $\Delta_k = \mu^* - \mu_k$ é a lacuna de subotimalidade e $N_k(T)$ é o número de acionamentos do braço $k$. O arrependimento simples no horizonte $T$ é a lacuna $\Delta_{\hat{k}_T}$ do braço recomendado, uma grandeza diferente.
 
-For Bernoulli arms with success probabilities $p$ and $q$, Kullback-Leibler divergence is
+Para braços de Bernoulli com probabilidades de sucesso $p$ e $q$, a divergência de Kullback-Leibler é
 $$D_{\mathrm{KL}}(p \| q) = p \ln\frac{p}{q} + (1-p)\ln\frac{1-p}{1-q}.$$
-For two Bernoulli arms with means $p$ and $q$, the Lai-Robbins asymptotic lower bound states that any uniformly good policy satisfies
+Para dois braços de Bernoulli com médias $p$ e $q$, o limite inferior assintótico de Lai-Robbins afirma que qualquer política uniformemente boa satisfaz
 $$\liminf_{T \to \infty} \frac{\mathbb{E}[N_k(T)]}{\ln T} \ge \frac{1}{D_{\mathrm{KL}}(p_k \| p^*)}$$
-for each suboptimal arm $k$, implying a regret lower bound of order $\sum_k \Delta_k \ln T / D_{\mathrm{KL}}(p_k \| p^*)$.
+para cada braço subótimo $k$, implicando um limite inferior de arrependimento da ordem de $\sum_k \Delta_k \ln T / D_{\mathrm{KL}}(p_k \| p^*)$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The standard bandit model assumes arms are independent, rewards from a fixed arm are independent over time and identically distributed, the learner observes only the chosen arm's reward and the horizon or objective is known. Lai-Robbins lower bounds assume the distributions belong to a regular parametric family, the policy is uniformly good across parameter values and the gap is positive. For finite-time bounds, additional assumptions such as sub-Gaussian or bounded rewards are needed to obtain explicit constants.
+O modelo padrão de bandit supõe que os braços são independentes, que as recompensas de um braço fixo são independentes ao longo do tempo e identicamente distribuídas, que o aprendiz observa apenas a recompensa do braço escolhido e que o horizonte ou o objetivo é conhecido. Os limites inferiores de Lai-Robbins supõem que as distribuições pertencem a uma família paramétrica regular, que a política é uniformemente boa em todos os valores dos parâmetros e que a lacuna é positiva. Para limites em tempo finito, hipóteses adicionais, como recompensas subgaussianas ou limitadas, são necessárias para obter constantes explícitas.
 
-The regret decomposition follows by noting that optimal mean $\mu^*$ is earned at every pull if the best arm is always played. Each pull of arm $k$ loses $\Delta_k$ in expectation relative to that benchmark, so linearity of expectation gives $R_T = \sum_k \Delta_k \mathbb{E}[N_k(T)]$. This identity converts reward maximization into minimizing expected suboptimal pulls.
+A decomposição do arrependimento decorre de observar que a média ótima $\mu^*$ é obtida em cada acionamento se o melhor braço for sempre jogado. Cada acionamento do braço $k$ perde $\Delta_k$ em esperança em relação a essa referência, de modo que a linearidade da esperança fornece $R_T = \sum_k \Delta_k \mathbb{E}[N_k(T)]$. Essa identidade converte a maximização de recompensa em minimização de acionamentos subótimos esperados.
 
-The KL lower bound arises from hypothesis testing between two bandit instances that differ only in arm $k$'s distribution. To perform nearly as well under both instances, the policy must gather enough information to distinguish them. The expected number of pulls of arm $k$ required to separate distributions with KL divergence $D_{\mathrm{KL}}(p_k \| p^*)$ grows like $\ln T / D_{\mathrm{KL}}$ by the change-of-measure inequality for sequential probability ratios. If arm $k$ is pulled much less, the two instances are statistically indistinguishable with nonvanishing error, forcing either large regret under one instance or failure of the uniformly good condition. Summing over suboptimal arms yields the logarithmic regret lower bound.
+O limite inferior de KL surge do teste de hipóteses entre duas instâncias de bandit que diferem apenas na distribuição do braço $k$. Para ter desempenho quase igualmente bom sob ambas as instâncias, a política precisa reunir informação suficiente para distingui-las. O número esperado de acionamentos do braço $k$ necessário para separar distribuições com divergência de KL $D_{\mathrm{KL}}(p_k \| p^*)$ cresce como $\ln T / D_{\mathrm{KL}}$ pela desigualdade de mudança de medida para razões de probabilidade sequenciais. Se o braço $k$ for acionado muito menos, as duas instâncias são estatisticamente indistinguíveis com erro não desprezível, forçando ou grande arrependimento sob uma instância ou falha da condição de uniformemente boa. Somando sobre os braços subótimos, obtém-se o limite inferior logarítmico de arrependimento.
 
-An upper-confidence-bound algorithm such as UCB1 balances exploration by adding a bonus $\sqrt{2\ln T/n_k}$ to each arm's empirical mean with $n_k$ pulls. The bonus shrinks as an arm is sampled and grows slowly with horizon $T$, guaranteeing that every suboptimal arm is pulled only logarithmically often and matching the order of the lower bound up to constants.
+Um algoritmo de limite superior de confiança, como o UCB1, equilibra a exploração adicionando um bônus $\sqrt{2\ln T/n_k}$ à média empírica de cada braço com $n_k$ acionamentos. O bônus diminui à medida que um braço é amostrado e cresce lentamente com o horizonte $T$, garantindo que cada braço subótimo seja acionado apenas logaritmicamente poucas vezes e igualando a ordem do limite inferior a menos de constantes.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-For UCB-style learning, initialize each arm with one pull, compute empirical mean $\hat\mu_k$ and pull count $n_k$, select the arm maximizing $\hat\mu_k + \sqrt{2\ln t / n_k}$ at time $t$, observe reward, update mean and count and repeat. For analyzing regret, compute gaps $\Delta_k$, pull counts and the regret decomposition; for Bernoulli information, compute KL divergences in nats.
+Para o aprendizado no estilo UCB, inicialize cada braço com um acionamento, calcule a média empírica $\hat\mu_k$ e a contagem de acionamentos $n_k$, selecione o braço que maximiza $\hat\mu_k + \sqrt{2\ln t / n_k}$ no instante $t$, observe a recompensa, atualize a média e a contagem e repita. Para analisar o arrependimento, calcule as lacunas $\Delta_k$, as contagens de acionamentos e a decomposição do arrependimento; para informação de Bernoulli, calcule as divergências de KL em nats.
 
-Worked example. A two-arm bandit compares Bernoulli arms with success probabilities $p = 0.70$ and $q = 0.30$. The KL divergence is
-$$D_{\mathrm{KL}}(0.7 \| 0.3) = 0.7 \ln\frac{0.7}{0.3} + 0.3 \ln\frac{0.3}{0.7}.$$
-Since $\ln(0.3/0.7) = -\ln(0.7/0.3)$, this simplifies to $(0.7 - 0.3)\ln(7/3) = 0.4 \times 0.8473 \approx 0.3389$ nats.
+Exemplo resolvido. Um bandit de dois braços compara braços de Bernoulli com probabilidades de sucesso $p = 0,70$ e $q = 0,30$. A divergência de KL é
+$$D_{\mathrm{KL}}(0,7 \| 0,3) = 0,7 \ln\frac{0,7}{0,3} + 0,3 \ln\frac{0,3}{0,7}.$$
+Como $\ln(0,3/0,7) = -\ln(0,7/0,3)$, isso simplifica para $(0,7 - 0,3)\ln(7/3) = 0,4 \times 0,8473 \approx 0,3389$ nats.
 
-For cumulative regret, suppose horizon is $T = 500$, arm 1 is pulled 120 times with gap $\Delta_1 = 3$ reward units and the remaining 380 pulls are on arm 2 with gap $\Delta_2 = 1$. Then
+Para o arrependimento acumulado, suponha que o horizonte seja $T = 500$, que o braço 1 seja acionado 120 vezes com lacuna $\Delta_1 = 3$ unidades de recompensa e que os 380 acionamentos restantes sejam no braço 2 com lacuna $\Delta_2 = 1$. Então
 $$R_T = 120 \times 3 + 380 \times 1 = 360 + 380 = 740.$$
 
-For UCB exploration bonus with horizon $T = 400$ and an arm pulled $n = 16$ times,
-$$\sqrt{\frac{2\ln 400}{16}} = \sqrt{\frac{2 \times 5.9915}{16}} = \sqrt{0.7489} \approx 0.8654.$$
+Para o bônus de exploração do UCB com horizonte $T = 400$ e um braço acionado $n = 16$ vezes,
+$$\sqrt{\frac{2\ln 400}{16}} = \sqrt{\frac{2 \times 5,9915}{16}} = \sqrt{0,7489} \approx 0,8654.$$
 
-## Counterexample
+## Contraexemplo
 
-A purely greedy algorithm that always pulls the arm with the highest empirical mean can lock onto a suboptimal arm forever. Suppose arm 1 is optimal with mean 0.8 and arm 2 has mean 0.4, but on the first pull arm 2 happens to return 1 and arm 1 returns 0. Greedy sees empirical means 0 versus 1, continues pulling arm 2 and may never gather enough samples on arm 1 to correct its estimate. Expected regret then grows linearly in $T$ with positive probability, violating the logarithmic optimality rate.
+Um algoritmo puramente guloso que sempre aciona o braço com a maior média empírica pode se fixar em um braço subótimo para sempre. Suponha que o braço 1 seja ótimo com média 0,8 e o braço 2 tenha média 0,4, mas que no primeiro acionamento o braço 2 retorne 1 e o braço 1 retorne 0. O guloso vê médias empíricas 0 contra 1, continua acionando o braço 2 e pode nunca reunir amostras suficientes do braço 1 para corrigir sua estimativa. O arrependimento esperado então cresce linearmente em $T$ com probabilidade positiva, violando a taxa de otimalidade logarítmica.
 
-A second counterexample is applying the Lai-Robbins lower bound to deterministic or perfectly correlated arms where the KL divergence between distributions is zero or infinite. If two arms are indistinguishable ($p_k = p^*$), the gap is zero and the bound is not informative. If arms are correlated or rewards occur in nonstationary environments, the independent fixed-distribution assumptions fail and index policies need not be optimal.
+Um segundo contraexemplo é aplicar o limite inferior de Lai-Robbins a braços determinísticos ou perfeitamente correlacionados, em que a divergência de KL entre as distribuições é zero ou infinita. Se dois braços são indistinguíveis ($p_k = p^*$), a lacuna é zero e o limite não é informativo. Se os braços são correlacionados ou as recompensas ocorrem em ambientes não estacionários, as hipóteses de distribuição fixa e independente falham e as políticas de índice podem não ser ótimas.
 
-## Common mistakes
+## Erros comuns
 
-Students often minimize simple regret or maximize immediate empirical mean while ignoring exploration. The bandit objective is cumulative regret over the pull sequence, which penalizes every suboptimal pull rather than only the final recommendation.
+Os estudantes frequentemente minimizam o arrependimento simples ou maximizam a média empírica imediata ignorando a exploração. O objetivo do bandit é o arrependimento acumulado ao longo da sequência de acionamentos, que penaliza cada acionamento subótimo, e não apenas a recomendação final.
 
-A frequent error swaps the arguments of KL divergence. $D_{\mathrm{KL}}(p \| q)$ is not symmetric: $D_{\mathrm{KL}}(0.7 \| 0.3)$ differs from $D_{\mathrm{KL}}(0.3 \| 0.7)$ unless $p+q=1$, where they happen to coincide. In general denominators and probabilities must match the true versus alternative distributions. Another common mistake uses standard error without the $\ln T$ exploration term in UCB or treats the UCB index as an estimate of true mean rather than an optimistic upper bound.
+Um erro frequente troca os argumentos da divergência de KL. $D_{\mathrm{KL}}(p \| q)$ não é simétrica: $D_{\mathrm{KL}}(0,7 \| 0,3)$ difere de $D_{\mathrm{KL}}(0,3 \| 0,7)$ a menos que $p+q=1$, caso em que coincidem. Em geral, denominadores e probabilidades devem corresponder às distribuições verdadeira e alternativa. Outro erro comum usa o erro padrão sem o termo de exploração $\ln T$ no UCB ou trata o índice UCB como uma estimativa da média verdadeira em vez de um limite superior otimista.
 
-## Related concepts
+## Conceitos relacionados
 
-Multi-armed bandits connect probability and information theory through regret decomposition and KL divergence. They lead to Gittins index policies and upper confidence bound algorithms and they share the exploration-exploitation dynamic programming structure of MDPs and simulation optimization.
+Bandits de múltiplos braços conectam probabilidade e teoria da informação por meio da decomposição do arrependimento e da divergência de KL. Eles levam a políticas de índice de Gittins e algoritmos de limite superior de confiança e compartilham a estrutura de programação dinâmica de exploração-explotacão dos MDPs e da otimização por simulação.

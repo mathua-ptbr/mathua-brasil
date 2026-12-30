@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tree",
-    "section": "The tree",
+    "label": "A árvore",
+    "section": "A árvore",
     "subgoals": [
-      "Count the tree edges",
-      "Read a path minimum",
-      "Match it to a graph cut"
+      "Contar as arestas da árvore",
+      "Ler o mínimo de um caminho",
+      "Associá-lo a um corte do grafo"
     ]
   },
   {
-    "label": "Construction cost",
-    "section": "Construction cost",
+    "label": "Custo de construção",
+    "section": "Custo de construção",
     "subgoals": [
-      "Count the flow computations",
-      "Split a component",
-      "Repeat until all vertices are separated"
+      "Contar os cálculos de fluxo",
+      "Dividir uma componente",
+      "Repetir até que todos os vértices estejam separados"
     ]
   },
   {
-    "label": "Cuts on the tree",
-    "section": "Cuts on the tree",
+    "label": "Cortes na árvore",
+    "section": "Cortes na árvore",
     "subgoals": [
-      "Remove one tree edge",
-      "Name the two sides",
-      "Check the cut value"
+      "Remover uma aresta da árvore",
+      "Nomear os dois lados",
+      "Verificar o valor do corte"
     ]
   }
 ]

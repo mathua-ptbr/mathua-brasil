@@ -1,29 +1,29 @@
 [
   {
-    "label": "The density",
-    "section": "The density",
+    "label": "A densidade",
+    "section": "A densidade",
     "subgoals": [
-      "Read the chromatic number",
-      "Form the density factor",
-      "Apply the asymptotic formula"
+      "Ler o número cromático",
+      "Formar o fator de densidade",
+      "Aplicar a fórmula assintótica"
     ]
   },
   {
-    "label": "The Tur\u00e1n graph",
-    "section": "The Tur\u00e1n graph",
+    "label": "O grafo de Turán",
+    "section": "O grafo de Turán",
     "subgoals": [
-      "Choose the number of parts",
-      "Balance the part sizes",
-      "Count the edges"
+      "Escolher o número de partes",
+      "Equilibrar os tamanhos das partes",
+      "Contar as arestas"
     ]
   },
   {
-    "label": "Bipartite exceptions",
-    "section": "Bipartite exceptions",
+    "label": "Exceções bipartidas",
+    "section": "Exceções bipartidas",
     "subgoals": [
-      "Recognise a bipartite forbidden graph",
-      "See why the density vanishes",
-      "Name the exact replacement"
+      "Reconhecer um grafo proibido bipartido",
+      "Ver por que a densidade se anula",
+      "Nomear a substituição exata"
     ]
   }
 ]

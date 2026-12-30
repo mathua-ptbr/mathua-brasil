@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pullbacks as fiber products",
-    "section": "Pullbacks as fiber products",
+    "label": "Pullbacks como produtos fibrados",
+    "section": "Pullbacks como produtos fibrados",
     "subgoals": [
-      "State the definition and hypotheses in pullbacks as fiber products",
-      "Compute the finite count or construction in pullbacks as fiber products",
-      "Test a boundary case or counterexample for pullbacks as fiber products"
+      "Enunciar a definição e as hipóteses em pullbacks como produtos fibrados",
+      "Calcular a contagem finita ou a construção em pullbacks como produtos fibrados",
+      "Testar um caso limite ou contraexemplo para pullbacks como produtos fibrados"
     ]
   },
   {
-    "label": "Pullbacks in thin categories",
-    "section": "Pullbacks in thin categories",
+    "label": "Pullbacks em categorias finas",
+    "section": "Pullbacks em categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in pullbacks in thin categories",
-      "Compute the finite count or construction in pullbacks in thin categories",
-      "Test a boundary case or counterexample for pullbacks in thin categories"
+      "Enunciar a definição e as hipóteses em pullbacks em categorias finas",
+      "Calcular a contagem finita ou a construção em pullbacks em categorias finas",
+      "Testar um caso limite ou contraexemplo para pullbacks em categorias finas"
     ]
   },
   {
-    "label": "Pullbacks along inclusions",
-    "section": "Pullbacks along inclusions",
+    "label": "Pullbacks ao longo de inclusões",
+    "section": "Pullbacks ao longo de inclusões",
     "subgoals": [
-      "State the definition and hypotheses in pullbacks along inclusions",
-      "Compute the finite count or construction in pullbacks along inclusions",
-      "Test a boundary case or counterexample for pullbacks along inclusions"
+      "Enunciar a definição e as hipóteses em pullbacks ao longo de inclusões",
+      "Calcular a contagem finita ou a construção em pullbacks ao longo de inclusões",
+      "Testar um caso limite ou contraexemplo para pullbacks ao longo de inclusões"
     ]
   }
 ]

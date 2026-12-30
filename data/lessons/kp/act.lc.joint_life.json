@@ -1,29 +1,29 @@
 [
   {
-    "label": "Joint-life survival probability over t years",
-    "section": "Joint-life survival probability over t years",
+    "label": "Probabilidade de sobrevivência de vida conjunta ao longo de t anos",
+    "section": "Probabilidade de sobrevivência de vida conjunta ao longo de t anos",
     "subgoals": [
-      "Use independence to write ${}_t p_{xy}={}_t p_x{}_t p_y$",
-      "Evaluate $(p_1p_2)^t$ for a stated pair of survival probabilities",
-      "Explain how dependence breaks the product formula"
+      "Usar a independência para escrever ${}_t p_{xy}={}_t p_x{}_t p_y$",
+      "Calcular $(p_1p_2)^t$ para um par de probabilidades de sobrevivência dado",
+      "Explicar como a dependência quebra a fórmula do produto"
     ]
   },
   {
-    "label": "Joint-life annuity-due present value",
-    "section": "Joint-life annuity-due present value",
+    "label": "Valor presente de renda vitalícia antecipada de vida conjunta",
+    "section": "Valor presente da renda vitalícia antecipada de vida conjunta",
     "subgoals": [
-      "Sum $(p_1p_2 v)^k$ to obtain the joint-life annuity-due",
-      "Compare a joint-life annuity-due with single-life annuity values",
-      "Check the geometric convergence condition $p_1p_2v<1$"
+      "Somar $(p_1p_2 v)^k$ para obter a renda vitalícia antecipada de vida conjunta",
+      "Comparar uma renda vitalícia antecipada de vida conjunta com valores de rendas vitalícias de vida única",
+      "Verificar a condição de convergência geométrica $p_1p_2v<1$"
     ]
   },
   {
-    "label": "Last-survivor insurance present value",
-    "section": "Last-survivor insurance present value",
+    "label": "Valor presente de seguro de último sobrevivente",
+    "section": "Valor presente do seguro de último sobrevivente",
     "subgoals": [
-      "Compute first-death insurance from joint survival probabilities",
-      "Use $A_{\\overline{xy}}=A_x+A_y-A_{xy}^{\\text{first}}$ for last-survivor insurance",
-      "Verify that the second-death value is discounted more heavily than a single-life value"
+      "Calcular o seguro de primeiro falecimento a partir das probabilidades de sobrevivência conjunta",
+      "Usar $A_{\\overline{xy}}=A_x+A_y-A_{xy}^{\\text{first}}$ para o seguro de último sobrevivente",
+      "Verificar que o valor do segundo falecimento é descontado com mais intensidade do que um valor de vida única"
     ]
   }
 ]

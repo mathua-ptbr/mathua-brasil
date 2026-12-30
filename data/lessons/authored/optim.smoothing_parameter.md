@@ -1,21 +1,21 @@
-# Choosing a smoothing parameter
+# Escolha de um parâmetro de suavização
 
-The smoothing parameter sets both the accuracy and the conditioning. A schedule is often better than one fixed value.
+O parâmetro de suavização define tanto a precisão quanto o condicionamento. Um cronograma (escala) costuma ser melhor do que um valor fixo único.
 
-## The accuracy trade
+## O compromisso com a precisão
 
-A small parameter keeps the solution accurate but makes the gradient change quickly. A large parameter conditions the problem and blurs the answer.
+Um parâmetro pequeno mantém a solução precisa, mas faz o gradiente variar rapidamente. Um parâmetro grande condiciona o problema e borra a resposta.
 
-## Choosing one value
+## Escolher um valor único
 
-A fixed value must balance the two errors. The best fixed choice often scales with the square root of the target accuracy.
+Um valor fixo deve equilibrar os dois erros. A melhor escolha fixa costuma escalar com a raiz quadrada da precisão desejada.
 
-## The schedule
+## O cronograma
 
-A decreasing schedule starts smooth and sharpens over time. It reaches high accuracy without paying the conditioning cost from the first iteration.
+Um cronograma decrescente começa suave e vai se tornando mais preciso ao longo do tempo. Ele alcança alta precisão sem pagar o custo de condicionamento desde a primeira iteração.
 
-To check your understanding, multiply the parameter by the Lipschitz constant, estimate the conditioning and halve the parameter.
+Para verificar seu entendimento, multiplique o parâmetro pela constante de Lipschitz, estime o condicionamento e divida o parâmetro pela metade.
 
-The error from smoothing is linear in the parameter, while the iteration cost grows as its inverse. The balance is what a schedule exploits.
+O erro proveniente da suavização é linear no parâmetro, enquanto o custo de iteração cresce com o seu inverso. O equilíbrio é o que um cronograma explora.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

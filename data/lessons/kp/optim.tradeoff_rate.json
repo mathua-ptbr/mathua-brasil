@@ -1,29 +1,29 @@
 [
   {
-    "label": "Marginal rate",
-    "section": "Marginal rate",
+    "label": "Taxa marginal",
+    "section": "Taxa marginal",
     "subgoals": [
-      "Compute a slope",
-      "Interpret its sign",
-      "Compare two regions"
+      "Calcular um coeficiente angular",
+      "Interpretar seu sinal",
+      "Comparar duas regiões"
     ]
   },
   {
-    "label": "Units",
-    "section": "Units",
+    "label": "Unidades",
+    "section": "Unidades",
     "subgoals": [
-      "Attach units",
-      "Normalise objectives",
-      "Avoid a false comparison"
+      "Atribuir unidades",
+      "Normalizar objetivos",
+      "Evitar uma comparação falsa"
     ]
   },
   {
-    "label": "Reading a front",
-    "section": "Reading a front",
+    "label": "Leitura de uma fronteira",
+    "section": "Leitura de uma fronteira",
     "subgoals": [
-      "Use two points",
-      "Estimate a derivative",
-      "Decide where to move"
+      "Usar dois pontos",
+      "Estimar uma derivada",
+      "Decidir para onde se mover"
     ]
   }
 ]

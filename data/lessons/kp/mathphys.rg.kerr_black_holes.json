@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boyer-Lindquist metric and inner/outer horizons",
-    "section": "Boyer-Lindquist metric and inner/outer horizons",
+    "label": "Métrica de Boyer-Lindquist e horizontes interno/externo",
+    "section": "Métrica de Boyer-Lindquist e horizontes interno/externo",
     "subgoals": [
-      "Compute outer and inner Kerr horizon radii r_+/- = M +/- sqrt(M^2 - a^2) and verify r_+ + r_- = 2M",
-      "Check the sub-extremal, extremal (|a| = M) and naked-singularity (|a| > M) regimes",
-      "Compute the Kerr horizon area A_H = 8pi M r_+ and irreducible mass M_irr = sqrt(M r_+ / 2)"
+      "Calcular os raios dos horizontes de Kerr externo e interno r_+/- = M +/- sqrt(M^2 - a^2) e verificar que r_+ + r_- = 2M",
+      "Verificar os regimes subextremo, extremo (|a| = M) e de singularidade nua (|a| > M)",
+      "Calcular a área do horizonte de Kerr A_H = 8pi M r_+ e a massa irredutível M_irr = sqrt(M r_+ / 2)"
     ]
   },
   {
-    "label": "Ergosphere, static limit and frame dragging",
-    "section": "Ergosphere, static limit and frame dragging",
+    "label": "Ergosfera, limite estático e arrasto de referenciais",
+    "section": "Ergosfera, limite estático e arrasto de referenciais",
     "subgoals": [
-      "Compute the static limit r_erg(theta) = M + sqrt(M^2 - a^2 cos^2 theta) and equatorial ergosphere width",
-      "Compute the ZAMO frame-dragging rate omega = -g_{t phi} / g_{phi phi} and horizon velocity Omega_H = a / (2M r_+)",
-      "Distinguish the static limit g_{tt} = 0 from the event horizon Delta = 0"
+      "Calcular o limite estático r_erg(theta) = M + sqrt(M^2 - a^2 cos^2 theta) e a largura da ergosfera no equador",
+      "Calcular a taxa de arrasto de referenciais do referencial ZAMO omega = -g_{t phi} / g_{phi phi} e a velocidade do horizonte Omega_H = a / (2M r_+)",
+      "Distinguir o limite estático g_{tt} = 0 do horizonte de eventos Delta = 0"
     ]
   },
   {
-    "label": "Penrose process and irreducible mass bound",
-    "section": "Penrose process and irreducible mass bound",
+    "label": "Processo de Penrose e limite da massa irredutível",
+    "section": "Processo de Penrose e limite da massa irredutível",
     "subgoals": [
-      "Apply the Penrose energy-extraction inequality delta M >= Omega_H delta J to negative-energy orbits",
-      "Compute maximum extractable rotational energy M - M_irr for sub-extremal and extremal Kerr black holes",
-      "Verify that the horizon Killing vector chi = partial_t + Omega_H partial_phi is null on r = r_+"
+      "Aplicar a desigualdade de extração de energia de Penrose delta M >= Omega_H delta J a órbitas de energia negativa",
+      "Calcular a energia rotacional máxima extraível M - M_irr para buracos negros de Kerr subextremos e extremos",
+      "Verificar que o vetor de Killing do horizonte chi = partial_t + Omega_H partial_phi é nulo em r = r_+"
     ]
   }
 ]

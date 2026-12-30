@@ -1,29 +1,29 @@
 [
   {
-    "label": "Random-coding error exponent",
-    "section": "Random-coding error exponent",
+    "label": "Expoente de erro de codificação aleatória",
+    "section": "Expoente de erro de codificação aleatória",
     "subgoals": [
-      "State the definition and hypotheses for Random-coding error exponent",
-      "Work through the derivation or bound in Random-coding error exponent",
-      "Apply Random-coding error exponent to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do expoente de erro de codificação aleatória",
+      "Desenvolver a dedução ou o limitante do expoente de erro de codificação aleatória",
+      "Aplicar o expoente de erro de codificação aleatória a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Bhattacharyya parameter and cutoff rate",
-    "section": "Bhattacharyya parameter and cutoff rate",
+    "label": "Parâmetro de Bhattacharyya e taxa de corte",
+    "section": "Parâmetro de Bhattacharyya e taxa de corte",
     "subgoals": [
-      "State the definition and hypotheses for Bhattacharyya parameter and cutoff rate",
-      "Work through the derivation or bound in Bhattacharyya parameter and cutoff rate",
-      "Apply Bhattacharyya parameter and cutoff rate to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do parâmetro de Bhattacharyya e da taxa de corte",
+      "Desenvolver a dedução ou o limitante do parâmetro de Bhattacharyya e da taxa de corte",
+      "Aplicar o parâmetro de Bhattacharyya e a taxa de corte a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Union bound and reliability function",
-    "section": "Union bound and reliability function",
+    "label": "Limitante de união e função de confiabilidade",
+    "section": "Cota de união e função de confiabilidade",
     "subgoals": [
-      "State the definition and hypotheses for Union bound and reliability function",
-      "Work through the derivation or bound in Union bound and reliability function",
-      "Apply Union bound and reliability function to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do limitante de união e da função de confiabilidade",
+      "Desenvolver a dedução ou o limitante do limitante de união e da função de confiabilidade",
+      "Aplicar o limitante de união e a função de confiabilidade a um exemplo finito concreto"
     ]
   }
 ]

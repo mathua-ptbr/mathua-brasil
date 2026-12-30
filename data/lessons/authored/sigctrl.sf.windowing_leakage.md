@@ -1,39 +1,39 @@
-# Finite windowing and spectral leakage
+# Janelamento finito e vazamento espectral
 
-Any finite-record DFT implicitly multiplies the signal by a rectangular window, broadening each tone into a main lobe and a train of sidelobes. Leakage causes energy from a frequency between bins to appear in many bins. Tapered windows such as Hann trade a wider main lobe for much lower sidelobes, with quantifiable bin spacing and equivalent noise bandwidth.
+Qualquer DFT de registro finito multiplica implicitamente o sinal por uma janela retangular, alargando cada tom em um lóbulo principal e um trem de lóbulos laterais. O vazamento faz com que a energia de uma frequência entre bins apareça em muitos bins. Janelas suavizadas, como a de Hann, trocam um lóbulo principal mais largo por lóbulos laterais muito menores, com espaçamento entre bins e largura de banda de ruído equivalente quantificáveis.
 
-## Definition
+## Definição
 
-Let $x[n]$ be sampled at rate $f_s$ and observed for $N$ samples with window $w[n]$, $0\le n\le N-1$. The windowed DFT is $X_w[k]=\sum_{n=0}^{N-1}x[n]w[n]e^{-j2\pi kn/N}$. Adjacent DFT bin spacing is $\Delta f=f_s/N$. The rectangular window $w[n]=1$ has first positive null at $f_s/N$ and null-to-null main-lobe width $2f_s/N$. The Hann window $w[n]=0.5-0.5\cos(2\pi n/(N-1))$ has null-to-null main-lobe width $4f_s/N$ and equivalent noise bandwidth $\mathrm{ENBW}=1.5f_s/N$.
+Seja $x[n]$ amostrado à taxa $f_s$ e observado por $N$ amostras com janela $w[n]$, $0\le n\le N-1$. A DFT janelada é $X_w[k]=\sum_{n=0}^{N-1}x[n]w[n]e^{-j2\pi kn/N}$. O espaçamento entre bins adjacentes da DFT é $\Delta f=f_s/N$. A janela retangular $w[n]=1$ tem primeiro nulo positivo em $f_s/N$ e largura do lóbulo principal de nulo a nulo $2f_s/N$. A janela de Hann $w[n]=0.5-0.5\cos(2\pi n/(N-1))$ tem largura do lóbulo principal de nulo a nulo $4f_s/N$ e largura de banda de ruído equivalente $\mathrm{ENBW}=1.5f_s/N$.
 
-## Bin spacing and rectangular first null
+## Espaçamento entre bins e primeiro nulo da janela retangular
 
-The DFT samples frequency at multiples of $f_s/N$. A rectangular window of $N$ samples has a Dirichlet-kernel transform whose first positive zero occurs exactly one bin away at $f_s/N$, and whose null-to-null width is $2f_s/N$. A longer observation narrows the main lobe and improves the ability to separate two tones with nearby frequencies.
+A DFT amostra a frequência em múltiplos de $f_s/N$. Uma janela retangular de $N$ amostras tem uma transformada de núcleo de Dirichlet cujo primeiro zero positivo ocorre exatamente a um bin de distância, em $f_s/N$, e cuja largura de nulo a nulo é $2f_s/N$. Uma observação mais longa estreita o lóbulo principal e melhora a capacidade de separar dois tons com frequências próximas.
 
-## Hann main-lobe width
+## Largura do lóbulo principal da janela de Hann
 
-The Hann window is a raised cosine with taper to zero at both ends. In the frequency domain it is a sum of shifted Dirichlet kernels that broadens the main lobe to twice that of the rectangular window. Its null-to-null width is $4f_s/N$. The wider main lobe is the price paid for much lower sidelobes and reduced leakage from strong out-of-bin tones.
+A janela de Hann é um cosseno elevado com suavização até zero em ambas as extremidades. No domínio da frequência, é uma soma de núcleos de Dirichlet deslocados que alarga o lóbulo principal para o dobro do da janela retangular. Sua largura de nulo a nulo é $4f_s/N$. O lóbulo principal mais largo é o preço pago por lóbulos laterais muito menores e vazamento reduzido de tons fortes fora do bin.
 
-## Equivalent noise bandwidth
+## Largura de banda de ruído equivalente
 
-Equivalent noise bandwidth measures the width of an ideal rectangular noise window passing the same total noise power as the chosen window. For Hann it equals 1.5 DFT bins, so in hertz $\mathrm{ENBW}=1.5f_s/N$. The rectangular window has ENBW equal to one bin. When estimating broadband noise power spectral density, the coherent gain of the window must also be accounted for.
+A largura de banda de ruído equivalente mede a largura de uma janela de ruído retangular ideal que passa a mesma potência total de ruído que a janela escolhida. Para a janela de Hann, ela equivale a 1,5 bins da DFT, portanto em hertz $\mathrm{ENBW}=1.5f_s/N$. A janela retangular tem ENBW igual a um bin. Ao estimar a densidade espectral de potência de ruído de banda larga, o ganho coerente da janela também deve ser levado em conta.
 
-## Derivation
+## Dedução
 
-Multiply the infinite-duration signal by a finite window in time, which convolves its spectrum with the window transform and replaces each pure tone by a shifted copy of that transform. For the rectangular window, sum the geometric series $\sum_{n=0}^{N-1}e^{-j2\pi fn T_s}$; its magnitude is $|\sin(\pi fNT_s)/\sin(\pi fT_s)|$, with zeros at integer multiples of $f_s/N$ away from zero. The Hann window is a linear combination of rectangular-window kernels shifted by one bin, doubling the main-lobe width. Integrating the squared window transform and dividing by its squared peak gives ENBW in bins.
+Multiplique o sinal de duração infinita por uma janela finita no tempo, o que convolve seu espectro com a transformada da janela e substitui cada tom puro por uma cópia deslocada dessa transformada. Para a janela retangular, some a série geométrica $\sum_{n=0}^{N-1}e^{-j2\pi fn T_s}$; seu módulo é $|\sin(\pi fNT_s)/\sin(\pi fT_s)|$, com zeros em múltiplos inteiros de $f_s/N$ afastados de zero. A janela de Hann é uma combinação linear de núcleos de janela retangular deslocados de um bin, dobrando a largura do lóbulo principal. Integrar a transformada da janela ao quadrado e dividir pelo seu pico ao quadrado fornece a ENBW em bins.
 
-## Worked example
+## Exemplo resolvido
 
-Take $f_s=1000$ Hz and $N=100$ samples. The bin spacing is $1000/100=10$ Hz. The rectangular first null lies 10 Hz from the tone center. A Hann window of the same length has null-to-null width $4\times1000/100=40$ Hz and ENBW $1.5\times1000/100=15$ Hz.
+Tome $f_s=1000$ Hz e $N=100$ amostras. O espaçamento entre bins é $1000/100=10$ Hz. O primeiro nulo da janela retangular fica a 10 Hz do centro do tom. Uma janela de Hann do mesmo comprimento tem largura de nulo a nulo $4\times1000/100=40$ Hz e ENBW $1.5\times1000/100=15$ Hz.
 
-## Counterexample
+## Contraexemplo
 
-Suppose $f_s=100$ Hz and $N=100$ so bins are spaced by 1 Hz. A pure 5.5 Hz tone does not fall on a bin center. Its rectangular-window DFT spreads energy across many bins instead of appearing in one bin, and increasing $N$ narrows the leakage pattern but never confines an off-bin tone to a single bin. A single-bin spectrum occurs only when the tone frequency is an exact bin multiple and the observation has an integer number of periods.
+Suponha $f_s=100$ Hz e $N=100$, de modo que os bins estejam espaçados de 1 Hz. Um tom puro de 5,5 Hz não cai sobre o centro de um bin. Sua DFT com janela retangular espalha energia por muitos bins em vez de aparecer em um único bin, e aumentar $N$ estreita o padrão de vazamento, mas nunca confina um tom fora do bin a um único bin. Um espectro de bin único ocorre apenas quando a frequência do tom é um múltiplo exato de bin e a observação contém um número inteiro de períodos.
 
-### Common mistake
+### Erro comum
 
-Students frequently confuse bin spacing $f_s/N$ with main-lobe width $2f_s/N$ or $4f_s/N$, and mistakenly claim that a longer window eliminates leakage completely. Longer windows reduce leakage between nearby frequencies, but off-bin tones still leak unless the tone frequency is an exact bin center or a specialized interpolation method is used. Another error is applying a Hann window without correcting its coherent gain of about one half when measuring amplitudes.
+Os estudantes frequentemente confundem o espaçamento entre bins $f_s/N$ com a largura do lóbulo principal $2f_s/N$ ou $4f_s/N$, e afirmam erroneamente que uma janela mais longa elimina completamente o vazamento. Janelas mais longas reduzem o vazamento entre frequências próximas, mas tons fora do bin ainda vazam, a menos que a frequência do tom esteja exatamente no centro de um bin ou que se use um método de interpolação especializado. Outro erro é aplicar uma janela de Hann sem corrigir seu ganho coerente de cerca de um meio ao medir amplitudes.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Discrete Fourier transform and circular convolution. It prepares Linear-phase FIR digital filters, Short-time Fourier transform and time-frequency resolution and Haar and multiresolution wavelet filter banks.
+Esta aula se baseia na Transformada Discreta de Fourier e na convolução circular. Ela prepara para Filtros digitais FIR de fase linear, Transformada de Fourier de tempo curto e resolução tempo-frequência e Bancos de filtros wavelet de Haar e multirresolução.

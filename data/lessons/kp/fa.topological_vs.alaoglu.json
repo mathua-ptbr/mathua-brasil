@@ -1,29 +1,29 @@
 [
   {
-    "label": "Banach-Alaoglu theorem and its hypotheses",
-    "section": "Banach-Alaoglu theorem and its hypotheses",
+    "label": "Teorema de Banach-Alaoglu e suas hipóteses",
+    "section": "Teorema de Banach-Alaoglu e suas hipóteses",
     "subgoals": [
-      "State the exact hypotheses of Banach-Alaoglu for a normed space X",
-      "Embed the dual unit ball into a product of compact disks",
-      "Show that the coordinate map is a weak-star homeomorphism"
+      "Enunciar as hipóteses exatas de Banach-Alaoglu para um espaço normado X",
+      "Mergulhar a bola unitária do dual em um produto de discos compactos",
+      "Mostrar que a aplicação de coordenadas é um homeomorfismo fraco-estrela"
     ]
   },
   {
-    "label": "Weak-star compactness from Tychonoff",
-    "section": "Weak-star compactness from Tychonoff",
+    "label": "Compacidade fraco-estrela a partir de Tychonoff",
+    "section": "Compacidade fraca-estrela a partir de Tychonoff",
     "subgoals": [
-      "Translate compactness of the dual ball into subnet convergence",
-      "Distinguish subnets from subsequences",
-      "Check the finite-dimensional cube description of the dual ball"
+      "Traduzir a compacidade da bola do dual em convergência de sub-redes",
+      "Distinguir sub-redes de subsequências",
+      "Verificar a descrição da bola do dual como cubo de dimensão finita"
     ]
   },
   {
-    "label": "Dual bounds and extreme points of finite-dimensional balls",
-    "section": "Dual bounds and extreme points of finite-dimensional balls",
+    "label": "Cotas do dual e pontos extremos de bolas de dimensão finita",
+    "section": "Cotas duais e pontos extremos de bolas finito-dimensionais",
     "subgoals": [
-      "Prove the dual bound |f(x)| <= M R",
-      "Compute support extrema over an l1 ball with equal coordinates",
-      "Count extreme points of a finite-dimensional cube dual ball"
+      "Provar a cota do dual |f(x)| <= M R",
+      "Calcular os extremos de suporte sobre uma bola l1 com coordenadas iguais",
+      "Contar os pontos extremos da bola do dual de um cubo de dimensão finita"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Buckingham-Pi construction and drag coefficient",
-    "section": "Buckingham-Pi construction and drag coefficient",
+    "label": "Construção de Buckingham-Pi e coeficiente de arrasto",
+    "section": "Construção de Buckingham-Pi e coeficiente de arrasto",
     "subgoals": [
-      "State the Buckingham Pi theorem and count dimensionless groups",
-      "Derive and evaluate the drag coefficient from force, density, speed and diameter",
-      "Verify dimensional homogeneity by cancelling mass, length and time units"
+      "Enunciar o teorema de Buckingham Pi e contar os grupos adimensionais",
+      "Deduzir e calcular o coeficiente de arrasto a partir de força, densidade, velocidade e diâmetro",
+      "Verificar a homogeneidade dimensional cancelando as unidades de massa, comprimento e tempo"
     ]
   },
   {
-    "label": "Strouhal number for vortex shedding",
-    "section": "Strouhal number for vortex shedding",
+    "label": "Número de Strouhal para desprendimento de vórtices",
+    "section": "Número de Strouhal para desprendimento de vórtices",
     "subgoals": [
-      "Define and compute the Strouhal number from frequency, length and speed",
-      "Use dimensional homogeneity to confirm St is dimensionless",
-      "Explain why a nearly constant St connects model and full-scale shedding"
+      "Definir e calcular o número de Strouhal a partir de frequência, comprimento e velocidade",
+      "Usar a homogeneidade dimensional para confirmar que St é adimensional",
+      "Explicar por que um St aproximadamente constante conecta o desprendimento em modelo e em escala real"
     ]
   },
   {
-    "label": "Euler number and dynamic pressure scaling",
-    "section": "Euler number and dynamic pressure scaling",
+    "label": "Número de Euler e escala de pressão dinâmica",
+    "section": "Número de Euler e escala de pressão dinâmica",
     "subgoals": [
-      "Compute the Euler number from pressure difference, density and speed",
-      "Explain the relation between Euler number and dynamic pressure",
-      "Note the factor-of-two convention difference between Euler number definitions"
+      "Calcular o número de Euler a partir da diferença de pressão, densidade e velocidade",
+      "Explicar a relação entre o número de Euler e a pressão dinâmica",
+      "Observar a diferença de convenção do fator dois entre as definições do número de Euler"
     ]
   }
 ]

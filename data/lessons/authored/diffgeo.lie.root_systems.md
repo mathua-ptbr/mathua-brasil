@@ -1,43 +1,43 @@
-# Root systems and Cartan matrices
+# Sistemas de raízes e matrizes de Cartan
 
-Root systems encode the structure of complex semisimple Lie algebras through the eigenvalues of a Cartan subalgebra. Cartan matrices and Dynkin diagrams classify the finite irreducible root systems.
+Os sistemas de raízes codificam a estrutura das álgebras de Lie semissimples complexas por meio dos autovalores de uma subálgebra de Cartan. As matrizes de Cartan e os diagramas de Dynkin classificam os sistemas de raízes finitos irredutíveis.
 
-## Definition
+## Definição
 
-Let $\mathfrak g$ be a finite-dimensional complex semisimple Lie algebra. A Cartan subalgebra $\mathfrak h$ is a maximal abelian subalgebra consisting of semisimple elements and equal to its own normalizer. For $\alpha\in\mathfrak h^*$ define the root space
-$$\mathfrak g_\alpha=\{X\in\mathfrak g:[H,X]=\alpha(H)X\text{ for all }H\in\mathfrak h\}.$$
-The roots $\Phi=\{\alpha\ne0:\mathfrak g_\alpha\ne0\}$ form a finite root system in $\mathfrak h^*$: it spans $\mathfrak h^*$, is invariant under reflections $s_\alpha(\beta)=\beta-\frac{2\langle\beta,\alpha\rangle}{\langle\alpha,\alpha\rangle}\alpha$, and satisfies $\frac{2\langle\beta,\alpha\rangle}{\langle\alpha,\alpha\rangle}\in\mathbb Z$. Choose simple roots $\alpha_1,\dots,\alpha_r$ with $r=\dim\mathfrak h$. The Cartan matrix is
+Seja $\mathfrak g$ uma álgebra de Lie semissimples complexa de dimensão finita. Uma subálgebra de Cartan $\mathfrak h$ é uma subálgebra abeliana maximal formada por elementos semissimples e igual ao seu próprio normalizador. Para $\alpha\in\mathfrak h^*$ defina o espaço de raiz
+$$\mathfrak g_\alpha=\{X\in\mathfrak g:[H,X]=\alpha(H)X\text{ para todo }H\in\mathfrak h\}.$$
+As raízes $\Phi=\{\alpha\ne0:\mathfrak g_\alpha\ne0\}$ formam um sistema de raízes finito em $\mathfrak h^*$: ele gera $\mathfrak h^*$, é invariante sob as reflexões $s_\alpha(\beta)=\beta-\frac{2\langle\beta,\alpha\rangle}{\langle\alpha,\alpha\rangle}\alpha$ e satisfaz $\frac{2\langle\beta,\alpha\rangle}{\langle\alpha,\alpha\rangle}\in\mathbb Z$. Escolha raízes simples $\alpha_1,\dots,\alpha_r$ com $r=\dim\mathfrak h$. A matriz de Cartan é
 $$A_{ij}=\frac{2\langle\alpha_i,\alpha_j\rangle}{\langle\alpha_j,\alpha_j\rangle}$$
-(in a standard column convention), with diagonal entries 2, nonpositive off-diagonal integers and $A_{ij}A_{ji}\in\{0,1,2,3\}$ for simple roots.
+(em uma convenção padrão de colunas), com entradas diagonais iguais a 2, entradas fora da diagonal inteiras não positivas e $A_{ij}A_{ji}\in\{0,1,2,3\}$ para raízes simples.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Root space decomposition: for a complex semisimple Lie algebra,
+**Teorema.** Decomposição em espaços de raiz: para uma álgebra de Lie semissimples complexa,
 $$\mathfrak g=\mathfrak h\oplus\bigoplus_{\alpha\in\Phi}\mathfrak g_\alpha,$$
-each root space $\mathfrak g_\alpha$ is one-dimensional and $\dim\mathfrak g=\operatorname{rank}\mathfrak g+|\Phi|$. The finite irreducible reduced root systems are classified by the Dynkin diagrams/types
+cada espaço de raiz $\mathfrak g_\alpha$ é unidimensional e $\dim\mathfrak g=\operatorname{rank}\mathfrak g+|\Phi|$. Os sistemas de raízes finitos irredutíveis reduzidos são classificados pelos diagramas/tipos de Dynkin
 $A_n$ ($n\ge1$), $B_n$ ($n\ge2$), $C_n$ ($n\ge2$), $D_n$ ($n\ge4$), $E_6,E_7,E_8,F_4,G_2$.
-The root counts include $|\Phi(A_n)|=n(n+1)$, $|\Phi(B_n)|=2n^2$, $|\Phi(C_n)|=2n^2$ and $|\Phi(D_n)|=2n(n-1)$. The Cartan matrix of a rank-$r$ simple Lie algebra is an $r\times r$ integer matrix, and $\mathfrak h$ is abelian so all Cartan matrices commute with the root decomposition; in particular $\mathfrak{sl}(n+1,\mathbb C)$ has type $A_n$ and $\dim\mathfrak{sl}(n+1,\mathbb C)=(n+1)^2-1=r+|\Phi|=n+n(n+1)$.
+As contagens de raízes incluem $|\Phi(A_n)|=n(n+1)$, $|\Phi(B_n)|=2n^2$, $|\Phi(C_n)|=2n^2$ e $|\Phi(D_n)|=2n(n-1)$. A matriz de Cartan de uma álgebra de Lie simples de posto $r$ é uma matriz inteira $r\times r$, e $\mathfrak h$ é abeliana, de modo que todas as matrizes de Cartan comutam com a decomposição em raízes; em particular $\mathfrak{sl}(n+1,\mathbb C)$ tem tipo $A_n$ e $\dim\mathfrak{sl}(n+1,\mathbb C)=(n+1)^2-1=r+|\Phi|=n+n(n+1)$.
 
-**Proof sketch.** The existence of a Cartan subalgebra follows from the structure theory of complex semisimple Lie algebras via the adjoint representation and primary decomposition; since $\mathfrak h$ acts semisimply on $\mathfrak g$, $\mathfrak g$ is the direct sum of the zero weight space $\mathfrak h$ and the weight spaces $\mathfrak g_\alpha$. The Killing form restricted to $\mathfrak h$ is nondegenerate, so it identifies $\mathfrak h^*$ with $\mathfrak h$ and provides the inner product on roots. The representation theory of $\mathfrak{sl}(2,\mathbb C)$ applied to each root string shows that each $\mathfrak g_\alpha$ is one-dimensional, that $2\alpha/\langle\alpha,\alpha\rangle$ defines a coroot, and that the reflections $s_\alpha$ map roots to roots with integer Cartan integers. Irreducibility of the root system corresponds to a connected Dynkin diagram, and the classification of connected Dynkin diagrams follows from the finite reflection group constraints on the Gram matrix of simple roots; computing the positive roots for each classical family gives the stated counts $n(n+1)$ for $A_n$ and $2n^2$ for $B_n$.
+**Esboço da demonstração.** A existência de uma subálgebra de Cartan decorre da teoria da estrutura das álgebras de Lie semissimples complexas por meio da representação adjunta e da decomposição primária; como $\mathfrak h$ age de forma semissimples sobre $\mathfrak g$, $\mathfrak g$ é a soma direta do espaço de peso nulo $\mathfrak h$ e dos espaços de peso $\mathfrak g_\alpha$. A forma de Killing restrita a $\mathfrak h$ é não degenerada, de modo que identifica $\mathfrak h^*$ com $\mathfrak h$ e fornece o produto interno sobre as raízes. A teoria das representações de $\mathfrak{sl}(2,\mathbb C)$ aplicada a cada cadeia de raízes mostra que cada $\mathfrak g_\alpha$ é unidimensional, que $2\alpha/\langle\alpha,\alpha\rangle$ define uma corraiz e que as reflexões $s_\alpha$ levam raízes em raízes com inteiros de Cartan inteiros. A irredutibilidade do sistema de raízes corresponde a um diagrama de Dynkin conexo, e a classificação dos diagramas de Dynkin conexos decorre das restrições impostas pelo grupo de reflexões finito à matriz de Gram das raízes simples; o cálculo das raízes positivas para cada família clássica fornece as contagens indicadas $n(n+1)$ para $A_n$ e $2n^2$ para $B_n$.
 
-## Worked example
+## Exemplo resolvido
 
-The type $A_2$ root system corresponds to $\mathfrak{sl}(3,\mathbb C)$. Its rank is 2, and the number of roots is
+O sistema de raízes de tipo $A_2$ corresponde a $\mathfrak{sl}(3,\mathbb C)$. Seu posto é 2, e o número de raízes é
 $$|\Phi|=2(2+1)=6.$$
-The dimension is $\operatorname{rank}+|\Phi|=2+6=8=3^2-1$. The simple roots give the Cartan matrix
+A dimensão é $\operatorname{rank}+|\Phi|=2+6=8=3^2-1$. As raízes simples fornecem a matriz de Cartan
 $$\begin{pmatrix}2&-1\\-1&2\end{pmatrix},$$
-whose determinant is $4-1=3$. For type $B_3$ the root count is $2\cdot3^2=18$, so the corresponding simple Lie algebra has dimension $3+18=21=\dim\mathfrak{so}(7,\mathbb C)$. The Cartan matrix of a rank-4 simple Lie algebra has $4^2=16$ entries.
+cujo determinante é $4-1=3$. Para o tipo $B_3$ a contagem de raízes é $2\cdot3^2=18$, de modo que a álgebra de Lie simples correspondente tem dimensão $3+18=21=\dim\mathfrak{so}(7,\mathbb C)$. A matriz de Cartan de uma álgebra de Lie simples de posto 4 tem $4^2=16$ entradas.
 
-## Counterexample
+## Contraexemplo
 
-The symmetric integer matrix
+A matriz inteira simétrica
 $$\begin{pmatrix}2&-2\\-2&2\end{pmatrix}$$
-has diagonal entries 2 and nonpositive off-diagonal entries, and its determinant is zero, so it is a Cartan matrix of affine type $A_1^{(1)}$, not of a finite-dimensional semisimple Lie algebra. Similarly an arbitrary integer matrix with diagonal 2 need not satisfy the root system constraints: a matrix with off-diagonal product greater than 3 does not come from a finite root system. Thus checking the diagonal only is insufficient.
+tem entradas diagonais iguais a 2 e entradas fora da diagonal não positivas, e seu determinante é zero, de modo que é uma matriz de Cartan de tipo afim $A_1^{(1)}$, e não de uma álgebra de Lie semissimples de dimensão finita. De modo análogo, uma matriz inteira arbitrária com diagonal 2 não precisa satisfazer as restrições do sistema de raízes: uma matriz com produto fora da diagonal maior que 3 não provém de um sistema de raízes finito. Assim, verificar apenas a diagonal é insuficiente.
 
-## Common misconceptions
+## Erros comuns
 
-Cartan matrices need not be symmetric: types $B_n$ and $C_n$ have non-symmetric Cartan matrices, and the classification uses symmetrized Cartan matrices and Dynkin diagrams. Also, rank and dimension differ: the dimension of a semisimple Lie algebra is rank plus the number of roots, not twice the rank or the number of positive roots.
+As matrizes de Cartan não precisam ser simétricas: os tipos $B_n$ e $C_n$ têm matrizes de Cartan não simétricas, e a classificação usa matrizes de Cartan simetrizadas e diagramas de Dynkin. Além disso, posto e dimensão são diferentes: a dimensão de uma álgebra de Lie semissimples é o posto mais o número de raízes, e não o dobro do posto nem o número de raízes positivas.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the Killing form, adjoint representation and eigenvalues. It leads to representation theory of semisimple Lie algebras, the Weyl group and the classification of compact Lie groups.
+Baseia-se na forma de Killing, na representação adjunta e em autovalores. Conduz à teoria das representações das álgebras de Lie semissimples, ao grupo de Weyl e à classificação dos grupos de Lie compactos.

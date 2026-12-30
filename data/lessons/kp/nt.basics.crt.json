@@ -1,29 +1,29 @@
 [
   {
-    "label": "Constructing the Solution",
-    "section": "Constructing the Solution",
+    "label": "Construindo a solução",
+    "section": "Construindo a Solução",
     "subgoals": [
-      "Check the moduli are coprime",
-      "Build M1, M2 and their inverses",
-      "Assemble x=r1M1y1+r2M2y2"
+      "Verificar se os módulos são coprimos",
+      "Construir M1, M2 e seus inversos",
+      "Montar x=r1M1y1+r2M2y2"
     ]
   },
   {
-    "label": "Combining Congruences",
-    "section": "Combining Congruences",
+    "label": "Combinando congruências",
+    "section": "Combinando Congruências",
     "subgoals": [
-      "Split M into M1 and M2",
-      "Invert M1 mod m1 and M2 mod m2",
-      "Add the weighted terms mod M"
+      "Dividir M em M1 e M2",
+      "Inverter M1 módulo m1 e M2 módulo m2",
+      "Somar os termos ponderados módulo M"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Set M=15 with inverses 2 and 2",
-      "Compute 2x5x2+3x3x2=38",
-      "Reduce to 8 and check both congruences"
+      "Definir M=15 com inversos 2 e 2",
+      "Calcular 2x5x2+3x3x2=38",
+      "Reduzir a 8 e verificar ambas as congruências"
     ]
   }
 ]

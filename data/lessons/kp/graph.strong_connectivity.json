@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reachability both ways",
-    "section": "Reachability both ways",
+    "label": "Alcançabilidade nos dois sentidos",
+    "section": "Alcançabilidade nos dois sentidos",
     "subgoals": [
-      "Require a path in each direction",
-      "Distinguish it from undirected connectivity",
-      "Partition into maximal mutually reachable sets"
+      "Exigir um caminho em cada direção",
+      "Distinguir da conexidade não direcionada",
+      "Particionar em conjuntos maximais mutuamente alcançáveis"
     ]
   },
   {
-    "label": "Worked: the condensation",
-    "section": "Worked: the condensation",
+    "label": "Resolvido: a condensação",
+    "section": "Resolvido: a condensação",
     "subgoals": [
-      "Contract each component to a vertex",
-      "Keep only edges between components",
-      "See that a cycle would merge components"
+      "Contrair cada componente a um vértice",
+      "Manter apenas as arestas entre componentes",
+      "Observar que um ciclo fundiria componentes"
     ]
   },
   {
-    "label": "Testing strong connectivity",
-    "section": "Testing strong connectivity",
+    "label": "Testar a conexidade forte",
+    "section": "Testando a conectividade forte",
     "subgoals": [
-      "Run Tarjan's single depth-first search",
-      "Run Kosaraju on the reversed graph",
-      "Use two searches to decide connectivity"
+      "Executar a busca em profundidade única de Tarjan",
+      "Executar Kosaraju no grafo reverso",
+      "Usar duas buscas para decidir a conexidade"
     ]
   }
 ]

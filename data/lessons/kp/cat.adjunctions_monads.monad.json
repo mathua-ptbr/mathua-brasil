@@ -1,29 +1,29 @@
 [
   {
-    "label": "Monads and the reader monad",
-    "section": "Monads and the reader monad",
+    "label": "Mônadas e a mônada leitora",
+    "section": "Mônadas e a mônada leitora",
     "subgoals": [
-      "State the definition and hypotheses in monads and the reader monad",
-      "Compute the finite count or construction in monads and the reader monad",
-      "Test a boundary case or counterexample for monads and the reader monad"
+      "Enunciar a definição e as hipóteses em mônadas e a mônada leitora",
+      "Calcular a contagem finita ou a construção em mônadas e a mônada leitora",
+      "Testar um caso limite ou contraexemplo para mônadas e a mônada leitora"
     ]
   },
   {
-    "label": "Monad multiplication and iterated functor",
-    "section": "Monad multiplication and iterated functor",
+    "label": "Multiplicação de mônadas e funtor iterado",
+    "section": "Multiplicação da mônada e functor iterado",
     "subgoals": [
-      "State the definition and hypotheses in monad multiplication and iterated functor",
-      "Compute the finite count or construction in monad multiplication and iterated functor",
-      "Test a boundary case or counterexample for monad multiplication and iterated functor"
+      "Enunciar a definição e as hipóteses em multiplicação de mônadas e funtor iterado",
+      "Calcular a contagem finita ou a construção em multiplicação de mônadas e funtor iterado",
+      "Testar um caso limite ou contraexemplo para multiplicação de mônadas e funtor iterado"
     ]
   },
   {
-    "label": "Writer monads and finite monoids",
-    "section": "Writer monads and finite monoids",
+    "label": "Mônadas escritoras e monoides finitos",
+    "section": "Mônadas escritoras e monoides finitos",
     "subgoals": [
-      "State the definition and hypotheses in writer monads and finite monoids",
-      "Compute the finite count or construction in writer monads and finite monoids",
-      "Test a boundary case or counterexample for writer monads and finite monoids"
+      "Enunciar a definição e as hipóteses em mônadas escritoras e monoides finitos",
+      "Calcular a contagem finita ou a construção em mônadas escritoras e monoides finitos",
+      "Testar um caso limite ou contraexemplo para mônadas escritoras e monoides finitos"
     ]
   }
 ]

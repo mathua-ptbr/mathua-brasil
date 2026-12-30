@@ -1,19 +1,19 @@
-# A definite integral by substitution
+# Uma integral definida por substituição
 
-## Changing the limits
+## Mudando os limites
 
-A definite integral by substitution changes the limits along with the variable: when the variable is replaced, the limits are expressed in the new variable too. So a limit of zero in x becomes the corresponding value of the substituted expression, and the two need not match.
+Uma integral definida por substituição muda os limites junto com a variável: quando a variável é substituída, os limites também são expressos na nova variável. Assim, um limite zero em x torna-se o valor correspondente da expressão substituída, e os dois não precisam coincidir.
 
-Skipping that step and substituting back at the end is the longer route, and it is where most errors enter.
+Pular essa etapa e substituir de volta no final é o caminho mais longo, e é onde a maioria dos erros aparece.
 
-## Why the factor has to be there
+## Por que o fator precisa estar lá
 
-Substitution is the chain rule read backwards, so the derivative of the inner function has to appear in the integrand. When it does, the substitution turns the integral into one of the standard form; when it does not, another method is needed.
+A substituição é a regra da cadeia lida ao contrário, então a derivada da função interna precisa aparecer no integrando. Quando ela aparece, a substituição transforma a integral em uma da forma padrão; quando não aparece, outro método é necessário.
 
-That is why an integrand is inspected for a factor that is the derivative of something inside it rather than substituted blindly.
+É por isso que um integrando é inspecionado em busca de um fator que seja a derivada de algo dentro dele, em vez de ser substituído às cegas.
 
-## Checking by differentiating
+## Verificando por derivação
 
-An antiderivative can always be checked by differentiating it, and that check costs one line. For a definite integral the check is on the antiderivative rather than the number, so it catches the substitution error rather than an arithmetic one.
+Uma primitiva sempre pode ser verificada por derivação, e essa verificação custa uma linha. Para uma integral definida, a verificação é feita na primitiva e não no número, de modo que ela captura o erro de substituição e não um erro aritmético.
 
-The two checks are worth separating: a right antiderivative with a wrong evaluation is a different mistake from a wrong antiderivative.
+Vale a pena separar as duas verificações: uma primitiva correta com uma avaliação errada é um erro diferente de uma primitiva errada.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Left and right formulas",
-    "section": "Left and right formulas",
+    "label": "Fórmulas laterais à esquerda e à direita",
+    "section": "Fórmulas à esquerda e à direita",
     "subgoals": [
-      "Remove the absolute value on the left",
-      "Remove it on the right",
-      "Compute each one-sided limit"
+      "Remover o valor absoluto à esquerda",
+      "Remover o valor absoluto à direita",
+      "Calcular cada limite lateral"
     ]
   },
   {
-    "label": "When the two-sided limit fails",
-    "section": "When the two-sided limit fails",
+    "label": "Quando o limite bilateral não existe",
+    "section": "Quando o limite bilateral não existe",
     "subgoals": [
-      "Compare one-sided limits",
-      "Recognize a jump discontinuity",
-      "Explain why the two-sided limit fails"
+      "Comparar os limites laterais",
+      "Reconhecer uma descontinuidade de salto",
+      "Explicar por que o limite bilateral não existe"
     ]
   },
   {
-    "label": "Sign and direction",
-    "section": "Sign and direction",
+    "label": "Sinal e direção",
+    "section": "Sinal e direção",
     "subgoals": [
-      "Read the sign from the direction",
-      "Avoid reversing the denominator",
-      "Interpret the quotient geometrically"
+      "Ler o sinal a partir da direção",
+      "Evitar inverter o denominador",
+      "Interpretar o quociente geometricamente"
     ]
   }
 ]

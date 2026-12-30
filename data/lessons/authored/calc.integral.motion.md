@@ -1,29 +1,29 @@
-# Motion problems with integrals
+# Problemas de movimento com integrais
 
-For a particle with position \(s(t)\), velocity is the derivative and displacement is the integral of velocity.
+Para uma partícula com posição \(s(t)\), a velocidade é a derivada e o deslocamento é a integral da velocidade.
 
-## Velocity and position
+## Velocidade e posição
 
-Velocity is \(s'(t)\). Position is an antiderivative of velocity, determined up to a constant.
+A velocidade é \(s'(t)\). A posição é uma primitiva da velocidade, determinada a menos de uma constante.
 
-For \(s(t)=t^2+bt\), velocity is \(2t+b\).
+Para \(s(t)=t^2+bt\), a velocidade é \(2t+b\).
 
-The constant of integration is fixed by an initial position.
+A constante de integração é fixada por uma posição inicial.
 
-## Displacement
+## Deslocamento
 
-Displacement over \([a,c]\) is \(s(c)-s(a)\), which also equals \(\int_a^c v(t)dt\).
+O deslocamento em \([a,c]\) é \(s(c)-s(a)\), que também é igual a \(\int_a^c v(t)dt\).
 
-Displacement is a signed quantity. It can be zero even when the particle moved.
+O deslocamento é uma grandeza com sinal. Ele pode ser zero mesmo quando a partícula se moveu.
 
-Distance travelled is the integral of speed, which is different from displacement.
+A distância percorrida é a integral do módulo da velocidade, que é diferente do deslocamento.
 
-## Average velocity
+## Velocidade média
 
-Average velocity is displacement divided by elapsed time. It is not the average of the endpoint velocities in general.
+A velocidade média é o deslocamento dividido pelo tempo decorrido. Em geral, ela não é a média das velocidades nos extremos.
 
-For a linear velocity, the average over an interval equals the velocity at the midpoint.
+Para uma velocidade linear, a média em um intervalo é igual à velocidade no ponto médio.
 
-Average speed uses distance, while average velocity uses displacement.
+A velocidade escalar média usa a distância, enquanto a velocidade média usa o deslocamento.
 
-If velocity is linear, average velocity equals the velocity at the midpoint of the time interval. That midpoint rule is a useful check.
+Se a velocidade é linear, a velocidade média é igual à velocidade no ponto médio do intervalo de tempo. Essa regra do ponto médio é uma verificação útil.

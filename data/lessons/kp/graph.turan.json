@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Turán graph",
-    "section": "The Turán graph",
+    "label": "O grafo de Turán",
+    "section": "O grafo de Turán",
     "subgoals": [
-      "Split n vertices into r near-equal parts",
-      "Join only across parts",
-      "Count floor of 1 - 1/r times n squared over two"
+      "Divida n vértices em r partes quase iguais",
+      "Conecte apenas entre partes",
+      "Calcule o piso de 1 - 1/r vezes n ao quadrado sobre dois"
     ]
   },
   {
-    "label": "Worked: K_4-free on six vertices",
-    "section": "Worked: K_4-free on six vertices",
+    "label": "Resolvido: livre de K_4 em seis vértices",
+    "section": "Resolvido: livre de K_4 em seis vértices",
     "subgoals": [
-      "Choose three parts of size two",
-      "Count 3 times 4 cross edges",
-      "Check four vertices exceed three parts"
+      "Escolha três partes de tamanho dois",
+      "Conte 3 vezes 4 arestas cruzadas",
+      "Verifique que quatro vértices excedem três partes"
     ]
   },
   {
-    "label": "The general bound and beyond",
-    "section": "The general bound and beyond",
+    "label": "A cota geral e além",
+    "section": "O limite geral e além",
     "subgoals": [
-      "Apply the quadratic formula",
-      "Compare Turán with Mantel at r equal to two",
-      "Contrast a bipartite forbidden graph"
+      "Aplique a fórmula quadrática",
+      "Compare Turán com Mantel para r igual a dois",
+      "Contraste com um grafo bipartido proibido"
     ]
   }
 ]

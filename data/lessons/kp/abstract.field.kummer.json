@@ -1,29 +1,29 @@
 [
   {
-    "label": "Setting",
-    "section": "Setting",
+    "label": "Configuração",
+    "section": "Configuração",
     "subgoals": [
-      "Adjoin a root of unity",
-      "Check the power map",
-      "Prepare the extension"
+      "Adjuncionar uma raiz da unidade",
+      "Verificar a aplicação potência",
+      "Preparar a extensão"
     ]
   },
   {
-    "label": "Degree",
-    "section": "Degree",
+    "label": "Grau",
+    "section": "Grau",
     "subgoals": [
-      "Adjoin the root",
-      "Compute the degree",
-      "Divide by n"
+      "Adjuncionar a raiz",
+      "Calcular o grau",
+      "Dividir por n"
     ]
   },
   {
-    "label": "Galois group",
-    "section": "Galois group",
+    "label": "Grupo de Galois",
+    "section": "Grupo de Galois",
     "subgoals": [
-      "Act on the root",
-      "Identify the multiplier",
-      "Read the subgroup"
+      "Agir sobre a raiz",
+      "Identificar o multiplicador",
+      "Ler o subgrupo"
     ]
   }
 ]

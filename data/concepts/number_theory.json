@@ -1,7 +1,7 @@
 [
   {
     "id": "nt.basics.divisibility",
-    "label": "Divisibility rules",
+    "label": "Regras de divisibilidade",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -15,7 +15,7 @@
   },
   {
     "id": "nt.basics.gcd_euclidean",
-    "label": "Euclidean algorithm for GCD",
+    "label": "Algoritmo de Euclides para o MDC",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -30,7 +30,7 @@
   },
   {
     "id": "nt.basics.modular",
-    "label": "Modular arithmetic",
+    "label": "Aritmética modular",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -45,7 +45,7 @@
   },
   {
     "id": "nt.basics.congruence",
-    "label": "Congruence relations",
+    "label": "Relações de congruência",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -59,7 +59,7 @@
   },
   {
     "id": "nt.adv.fermat_little",
-    "label": "Fermat's little theorem",
+    "label": "Pequeno teorema de Fermat",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -74,7 +74,7 @@
   },
   {
     "id": "nt.adv.euler_phi",
-    "label": "Euler's totient function",
+    "label": "Função totiente de Euler",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -89,7 +89,7 @@
   },
   {
     "id": "nt.adv.diophantine",
-    "label": "Linear Diophantine equations",
+    "label": "Equações diofantinas lineares",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -104,7 +104,7 @@
   },
   {
     "id": "nt.app.crypto",
-    "label": "Introduction to RSA cryptography",
+    "label": "Introdução à criptografia RSA",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -118,7 +118,7 @@
   },
   {
     "id": "nt.basics.bezout",
-    "label": "B\u00e9zout's identity",
+    "label": "Identidade de Bézout",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -132,7 +132,7 @@
   },
   {
     "id": "nt.basics.crt",
-    "label": "Chinese remainder theorem",
+    "label": "Teorema chinês dos restos",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -147,7 +147,7 @@
   },
   {
     "id": "nt.adv.wilson",
-    "label": "Wilson's theorem",
+    "label": "Teorema de Wilson",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -161,7 +161,7 @@
   },
   {
     "id": "nt.basics.prime_inf",
-    "label": "Infinitude of primes",
+    "label": "Infinitude dos primos",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -175,7 +175,7 @@
   },
   {
     "id": "nt.adv.legendre",
-    "label": "Legendre symbol",
+    "label": "Símbolo de Legendre",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -189,7 +189,7 @@
   },
   {
     "id": "nt.adv.quadratic_reciprocity",
-    "label": "Quadratic reciprocity",
+    "label": "Reciprocidade quadrática",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -203,7 +203,7 @@
   },
   {
     "id": "nt.basics.order_mod",
-    "label": "Order modulo n",
+    "label": "Ordem módulo n",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "nt.adv.primitive_root",
-    "label": "Primitive roots",
+    "label": "Raízes primitivas",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -232,7 +232,7 @@
   },
   {
     "id": "nt.adv.mobius",
-    "label": "M\u00f6bius function and inversion",
+    "label": "Função de Möbius e inversão",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -246,7 +246,7 @@
   },
   {
     "id": "nt.analytic.prime_number_theorem",
-    "label": "Prime number theorem",
+    "label": "Teorema dos números primos",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -261,7 +261,7 @@
   },
   {
     "id": "nt.adv.dirichlet",
-    "label": "Dirichlet's theorem on arithmetic progressions",
+    "label": "Teorema de Dirichlet sobre progressões aritméticas",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -276,7 +276,7 @@
   },
   {
     "id": "nt.adv.sieve",
-    "label": "Sieve of Eratosthenes and Brun's sieve",
+    "label": "Crivo de Eratóstenes e crivo de Brun",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -290,7 +290,7 @@
   },
   {
     "id": "nt.analytic.zeta",
-    "label": "Riemann zeta function",
+    "label": "Função zeta de Riemann",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "nt.adv.chebyshev",
-    "label": "Chebyshev functions",
+    "label": "Funções de Chebyshev",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -318,7 +318,7 @@
   },
   {
     "id": "nt.adv.elliptic_curve",
-    "label": "Elliptic curves and BSD",
+    "label": "Curvas elípticas e BSD",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -332,7 +332,7 @@
   },
   {
     "id": "nt.adv.continued_fractions",
-    "label": "Continued fractions",
+    "label": "Frações continuadas",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -346,7 +346,7 @@
   },
   {
     "id": "nt.adv.class_number",
-    "label": "Class numbers",
+    "label": "Números de classe",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -360,7 +360,7 @@
   },
   {
     "id": "nt.divisor.count",
-    "label": "Counting divisors",
+    "label": "Contagem de divisores",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "nt.divisor.sum",
-    "label": "The sum of the divisors",
+    "label": "A soma dos divisores",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -388,7 +388,7 @@
   },
   {
     "id": "nt.prime.exponent",
-    "label": "The exponent of a prime in a factorial",
+    "label": "O expoente de um primo em um fatorial",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -402,7 +402,7 @@
   },
   {
     "id": "nt.congruence.linear",
-    "label": "Linear congruences",
+    "label": "Congruências lineares",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -416,7 +416,7 @@
   },
   {
     "id": "nt.pythagorean.hypotenuse",
-    "label": "Primitive Pythagorean triples",
+    "label": "Ternos pitagóricos primitivos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -430,7 +430,7 @@
   },
   {
     "id": "nt.residue.count",
-    "label": "Quadratic residues",
+    "label": "Resíduos quadráticos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -444,7 +444,7 @@
   },
   {
     "id": "nt.base.convert",
-    "label": "Writing a number in another base",
+    "label": "Escrever um número em outra base",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -458,7 +458,7 @@
   },
   {
     "id": "nt.adv.jacobi",
-    "label": "The Jacobi symbol",
+    "label": "O símbolo de Jacobi",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -472,7 +472,7 @@
   },
   {
     "id": "nt.adv.discrete_log",
-    "label": "Discrete logarithms",
+    "label": "Logaritmos discretos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -486,7 +486,7 @@
   },
   {
     "id": "nt.adv.modular_sqrt",
-    "label": "Square roots modulo a prime",
+    "label": "Raízes quadradas módulo um primo",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -500,7 +500,7 @@
   },
   {
     "id": "nt.adv.two_squares",
-    "label": "Sums of two squares",
+    "label": "Somas de dois quadrados",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -514,7 +514,7 @@
   },
   {
     "id": "nt.adv.pell",
-    "label": "Pell's equation",
+    "label": "Equação de Pell",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -528,7 +528,7 @@
   },
   {
     "id": "nt.adv.pisano",
-    "label": "Pisano periods",
+    "label": "Períodos de Pisano",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -542,7 +542,7 @@
   },
   {
     "id": "nt.adv.carmichael_function",
-    "label": "The Carmichael function",
+    "label": "A função de Carmichael",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -556,7 +556,7 @@
   },
   {
     "id": "nt.adv.miller_rabin",
-    "label": "The Miller-Rabin test",
+    "label": "O teste de Miller-Rabin",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -570,7 +570,7 @@
   },
   {
     "id": "nt.adv.prime_gap",
-    "label": "Prime gaps and the next prime",
+    "label": "Lacunas entre primos e o próximo primo",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -584,7 +584,7 @@
   },
   {
     "id": "nt.adv.bertrand",
-    "label": "Bertrand's postulate",
+    "label": "Postulado de Bertrand",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -598,7 +598,7 @@
   },
   {
     "id": "nt.basics.fta",
-    "label": "Fundamental theorem of arithmetic",
+    "label": "Teorema fundamental da aritmética",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -613,7 +613,7 @@
   },
   {
     "id": "nt.adv.arithmetic_functions",
-    "label": "Arithmetic functions and Dirichlet convolution",
+    "label": "Funções aritméticas e convolução de Dirichlet",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -628,7 +628,7 @@
   },
   {
     "id": "nt.adv.gaussian_integers",
-    "label": "Gaussian integers",
+    "label": "Inteiros gaussianos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -643,7 +643,7 @@
   },
   {
     "id": "nt.adv.four_squares",
-    "label": "Lagrange's four-square theorem",
+    "label": "Teorema dos quatro quadrados de Lagrange",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -658,7 +658,7 @@
   },
   {
     "id": "nt.adv.hensel",
-    "label": "Hensel's lemma",
+    "label": "Lema de Hensel",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -673,7 +673,7 @@
   },
   {
     "id": "nt.adv.farey",
-    "label": "Farey sequences",
+    "label": "Sequências de Farey",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -688,7 +688,7 @@
   },
   {
     "id": "nt.app.key_exchange",
-    "label": "Diffie-Hellman key exchange",
+    "label": "Troca de chaves de Diffie-Hellman",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -703,7 +703,7 @@
   },
   {
     "id": "nt.adv.quadratic_forms",
-    "label": "Binary quadratic forms",
+    "label": "Formas quadráticas binárias",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -718,7 +718,7 @@
   },
   {
     "id": "nt.adv.valuation",
-    "label": "p-adic valuations",
+    "label": "Valorações p-ádicas",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -733,7 +733,7 @@
   },
   {
     "id": "nt.basics.mod_power",
-    "label": "Modular exponentiation",
+    "label": "Exponenciação modular",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -747,7 +747,7 @@
   },
   {
     "id": "nt.basics.mod_inverse",
-    "label": "Modular inverses",
+    "label": "Inversos modulares",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -761,7 +761,7 @@
   },
   {
     "id": "nt.basics.euler_theorem",
-    "label": "Euler's theorem",
+    "label": "Teorema de Euler",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -776,7 +776,7 @@
   },
   {
     "id": "nt.basics.decimal_period",
-    "label": "Repeating decimal periods",
+    "label": "Períodos de dízimas periódicas",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -790,7 +790,7 @@
   },
   {
     "id": "nt.basics.digital_root",
-    "label": "Digital roots and casting out nines",
+    "label": "Raízes digitais e prova dos noves",
     "domain": "number_theory",
     "subdomain": "number_theory.basics",
     "grading_type": "numeric",
@@ -804,7 +804,7 @@
   },
   {
     "id": "nt.adv.aliquot",
-    "label": "Aliquot sums",
+    "label": "Somas alíquotas",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -818,7 +818,7 @@
   },
   {
     "id": "nt.adv.perfect_numbers",
-    "label": "Perfect, abundant and deficient numbers",
+    "label": "Números perfeitos, abundantes e deficientes",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -832,7 +832,7 @@
   },
   {
     "id": "nt.adv.mersenne",
-    "label": "Mersenne numbers and primes",
+    "label": "Números e primos de Mersenne",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -846,7 +846,7 @@
   },
   {
     "id": "nt.adv.fermat_numbers",
-    "label": "Fermat numbers",
+    "label": "Números de Fermat",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -874,7 +874,7 @@
   },
   {
     "id": "nt.adv.prime_counting",
-    "label": "The prime-counting function",
+    "label": "A função de contagem de primos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -889,7 +889,7 @@
   },
   {
     "id": "nt.adv.twin_primes",
-    "label": "Twin primes",
+    "label": "Primos gêmeos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -903,7 +903,7 @@
   },
   {
     "id": "nt.adv.goldbach",
-    "label": "Goldbach partitions",
+    "label": "Partições de Goldbach",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -917,7 +917,7 @@
   },
   {
     "id": "nt.adv.polygonal",
-    "label": "Polygonal numbers",
+    "label": "Números poligonais",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -931,7 +931,7 @@
   },
   {
     "id": "nt.adv.pentagonal",
-    "label": "Pentagonal numbers",
+    "label": "Números pentagonais",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -945,7 +945,7 @@
   },
   {
     "id": "nt.adv.egyptian",
-    "label": "Egyptian fractions",
+    "label": "Frações egípcias",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -959,7 +959,7 @@
   },
   {
     "id": "nt.adv.highly_composite",
-    "label": "Highly composite numbers",
+    "label": "Números altamente compostos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -973,7 +973,7 @@
   },
   {
     "id": "nt.adv.amicable",
-    "label": "Amicable numbers",
+    "label": "Números amigáveis",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -987,7 +987,7 @@
   },
   {
     "id": "nt.adv.happy",
-    "label": "Happy numbers",
+    "label": "Números felizes",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "nt.adv.consecutive_sums",
-    "label": "Sums of consecutive integers",
+    "label": "Somas de inteiros consecutivos",
     "domain": "number_theory",
     "subdomain": "number_theory.advanced",
     "grading_type": "numeric",
@@ -1015,7 +1015,7 @@
   },
   {
     "id": "nt.analytic.dirichlet_series",
-    "label": "Dirichlet series of arithmetic functions",
+    "label": "Séries de Dirichlet de funções aritméticas",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1029,7 +1029,7 @@
   },
   {
     "id": "nt.analytic.euler_product",
-    "label": "The Euler product",
+    "label": "O produto de Euler",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1043,7 +1043,7 @@
   },
   {
     "id": "nt.analytic.continuation",
-    "label": "Continuing the zeta function",
+    "label": "Continuação da função zeta",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "nt.analytic.functional_equation",
-    "label": "The zeta functional equation",
+    "label": "A equação funcional da zeta",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1071,7 +1071,7 @@
   },
   {
     "id": "nt.analytic.zero_count",
-    "label": "Counting zeta zeros",
+    "label": "Contagem de zeros da zeta",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1085,7 +1085,7 @@
   },
   {
     "id": "nt.analytic.explicit_formula",
-    "label": "The explicit formula",
+    "label": "A fórmula explícita",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1100,7 +1100,7 @@
   },
   {
     "id": "nt.analytic.mertens",
-    "label": "Mertens theorems",
+    "label": "Teoremas de Mertens",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1114,7 +1114,7 @@
   },
   {
     "id": "nt.analytic.abel",
-    "label": "Abel summation",
+    "label": "Soma de Abel",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1128,7 +1128,7 @@
   },
   {
     "id": "nt.analytic.dirichlet_l",
-    "label": "Dirichlet L-functions",
+    "label": "Funções L de Dirichlet",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1143,7 +1143,7 @@
   },
   {
     "id": "nt.analytic.bias",
-    "label": "Chebyshev's bias",
+    "label": "Viés de Chebyshev",
     "domain": "number_theory",
     "subdomain": "number_theory.analytic",
     "grading_type": "numeric",
@@ -1158,7 +1158,7 @@
   },
   {
     "id": "nt.app.rsa_keygen",
-    "label": "RSA key generation",
+    "label": "Geração de chaves RSA",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1173,7 +1173,7 @@
   },
   {
     "id": "nt.app.elgamal",
-    "label": "ElGamal encryption",
+    "label": "Criptografia ElGamal",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1188,7 +1188,7 @@
   },
   {
     "id": "nt.app.secret_sharing",
-    "label": "Shamir secret sharing",
+    "label": "Compartilhamento de segredo de Shamir",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1203,7 +1203,7 @@
   },
   {
     "id": "nt.app.checksum",
-    "label": "Modular checksums",
+    "label": "Somas de verificação modulares",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1217,7 +1217,7 @@
   },
   {
     "id": "nt.app.zero_knowledge",
-    "label": "Zero-knowledge proofs",
+    "label": "Provas de conhecimento zero",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1231,7 +1231,7 @@
   },
   {
     "id": "nt.app.ecc",
-    "label": "Elliptic curve cryptography",
+    "label": "Criptografia de curva elíptica",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1246,7 +1246,7 @@
   },
   {
     "id": "nt.app.primality_cert",
-    "label": "Primality certificates",
+    "label": "Certificados de primalidade",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1260,7 +1260,7 @@
   },
   {
     "id": "nt.app.reed_solomon",
-    "label": "Reed-Solomon error correction",
+    "label": "Correção de erros de Reed-Solomon",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1275,7 +1275,7 @@
   },
   {
     "id": "nt.app.factorization",
-    "label": "Factorisation algorithms",
+    "label": "Algoritmos de fatoração",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1290,7 +1290,7 @@
   },
   {
     "id": "nt.app.universal_hashing",
-    "label": "Universal hashing",
+    "label": "Hashing universal",
     "domain": "number_theory",
     "subdomain": "number_theory.applications",
     "grading_type": "numeric",
@@ -1304,7 +1304,7 @@
   },
   {
     "id": "nt.dio.three_squares",
-    "label": "Sums of three squares",
+    "label": "Somas de três quadrados",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1318,7 +1318,7 @@
   },
   {
     "id": "nt.dio.waring",
-    "label": "Waring's problem",
+    "label": "Problema de Waring",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1332,7 +1332,7 @@
   },
   {
     "id": "nt.dio.markov",
-    "label": "The Markov equation",
+    "label": "A equação de Markov",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1346,7 +1346,7 @@
   },
   {
     "id": "nt.dio.mordell",
-    "label": "Mordell equations",
+    "label": "Equações de Mordell",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1360,7 +1360,7 @@
   },
   {
     "id": "nt.dio.catalan",
-    "label": "Catalan's conjecture",
+    "label": "Conjectura de Catalan",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1374,7 +1374,7 @@
   },
   {
     "id": "nt.dio.abc",
-    "label": "The abc conjecture",
+    "label": "A conjectura abc",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1388,7 +1388,7 @@
   },
   {
     "id": "nt.dio.taxicab",
-    "label": "Taxicab numbers",
+    "label": "Números taxicab",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1402,7 +1402,7 @@
   },
   {
     "id": "nt.dio.frobenius",
-    "label": "The Frobenius coin problem",
+    "label": "O problema das moedas de Frobenius",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1416,7 +1416,7 @@
   },
   {
     "id": "nt.dio.fermat_last",
-    "label": "Fermat's last theorem",
+    "label": "Último teorema de Fermat",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1430,7 +1430,7 @@
   },
   {
     "id": "nt.dio.four_cubes",
-    "label": "Sums of four cubes",
+    "label": "Somas de quatro cubos",
     "domain": "number_theory",
     "subdomain": "number_theory.diophantine",
     "grading_type": "numeric",
@@ -1444,7 +1444,7 @@
   },
   {
     "id": "nt.comp.trial_division",
-    "label": "Trial division",
+    "label": "Divisão por tentativa",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1473,7 +1473,7 @@
   },
   {
     "id": "nt.comp.quadratic_sieve",
-    "label": "The quadratic sieve",
+    "label": "O crivo quadrático",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1488,7 +1488,7 @@
   },
   {
     "id": "nt.comp.aks",
-    "label": "The AKS primality test",
+    "label": "O teste de primalidade AKS",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1502,7 +1502,7 @@
   },
   {
     "id": "nt.comp.bsgs",
-    "label": "Baby-step giant-step",
+    "label": "Passo de bebê, passo de gigante",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1516,7 +1516,7 @@
   },
   {
     "id": "nt.comp.pohlig_hellman",
-    "label": "The Pohlig-Hellman algorithm",
+    "label": "O algoritmo de Pohlig-Hellman",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "nt.comp.lll",
-    "label": "Lattice reduction",
+    "label": "Redução de reticulados",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1544,7 +1544,7 @@
   },
   {
     "id": "nt.comp.pratt",
-    "label": "Pratt certificates",
+    "label": "Certificados de Pratt",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1559,7 +1559,7 @@
   },
   {
     "id": "nt.comp.cf_factor",
-    "label": "Continued fraction factorisation",
+    "label": "Fatoração por frações continuadas",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1574,7 +1574,7 @@
   },
   {
     "id": "nt.comp.nfs",
-    "label": "The number field sieve",
+    "label": "O crivo de corpo de números",
     "domain": "number_theory",
     "subdomain": "number_theory.computational",
     "grading_type": "numeric",
@@ -1588,7 +1588,7 @@
   },
   {
     "id": "nt.add.partitions",
-    "label": "Partitions of an integer",
+    "label": "Partições de um inteiro",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": "nt.add.vinogradov",
-    "label": "Vinogradov's theorem",
+    "label": "Teorema de Vinogradov",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "nt.add.circle_method",
-    "label": "The circle method",
+    "label": "O método do círculo",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1630,7 +1630,7 @@
   },
   {
     "id": "nt.add.schnirelmann",
-    "label": "Schnirelmann density",
+    "label": "Densidade de Schnirelmann",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1644,7 +1644,7 @@
   },
   {
     "id": "nt.add.sumsets",
-    "label": "Sumsets",
+    "label": "Conjuntos soma",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1658,7 +1658,7 @@
   },
   {
     "id": "nt.add.cauchy_davenport",
-    "label": "The Cauchy-Davenport theorem",
+    "label": "O teorema de Cauchy-Davenport",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1672,7 +1672,7 @@
   },
   {
     "id": "nt.add.freiman",
-    "label": "Freiman's theorem",
+    "label": "Teorema de Freiman",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1686,7 +1686,7 @@
   },
   {
     "id": "nt.add.additive_bases",
-    "label": "Additive bases",
+    "label": "Bases aditivas",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1700,7 +1700,7 @@
   },
   {
     "id": "nt.add.goldbach_count",
-    "label": "Counting Goldbach partitions",
+    "label": "Contagem de partições de Goldbach",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",
@@ -1715,7 +1715,7 @@
   },
   {
     "id": "nt.add.additive_energy",
-    "label": "Additive energy",
+    "label": "Energia aditiva",
     "domain": "number_theory",
     "subdomain": "number_theory.additive",
     "grading_type": "numeric",

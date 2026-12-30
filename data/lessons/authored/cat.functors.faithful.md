@@ -1,41 +1,41 @@
-# Faithful functors
+# Funtores fiéis
 
-A faithful functor does not merge distinct parallel morphisms: it maps each hom-set injectively into the corresponding hom-set of the target. Faithfulness is one half of the condition for a fully faithful functor and is the property of forgetful functors in concrete categories. This lesson defines faithfulness, counts faithful functors between thin and discrete categories and shows why functors into thin categories are automatically faithful.
+Um funtor fiel não funde morfismos paralelos distintos: ele aplica cada hom-conjunto injetivamente no hom-conjunto correspondente do contradomínio. A fidelidade é uma das metades da condição para um funtor plenamente fiel e é a propriedade dos funtores esquecidos em categorias concretas. Esta lição define fidelidade, conta funtores fiéis entre categorias finas e discretas e mostra por que funtores com valores em categorias finas são automaticamente fiéis.
 
-## Definition and notation
+## Definição e notação
 
-A functor $F:\mathcal{C}\to\mathcal{D}$ is **faithful** when for every pair of objects $x,y$ the induced map $F_{x,y}:\operatorname{Hom}_{\mathcal{C}}(x,y)\to\operatorname{Hom}_{\mathcal{D}}(F(x),F(y))$ is injective. It is **full** when every such map is surjective. A functor that is both faithful and full is **fully faithful**.
+Um funtor $F:\mathcal{C}\to\mathcal{D}$ é **fiel** quando, para todo par de objetos $x,y$, a aplicação induzida $F_{x,y}:\operatorname{Hom}_{\mathcal{C}}(x,y)\to\operatorname{Hom}_{\mathcal{D}}(F(x),F(y))$ é injetora. Ele é **pleno** quando toda aplicação desse tipo é sobrejetora. Um funtor que é simultaneamente fiel e pleno é **plenamente fiel**.
 
-## Faithfulness as injectivity on hom-sets
+## Fidelidade como injetividade nos hom-conjuntos
 
-Faithfulness is a condition on each hom-set separately. If the source category is discrete, every hom-set has at most the identity morphism, so every functor from a discrete category is automatically faithful. The number of functors from the discrete category on $n$ objects to the discrete category on $m$ objects is therefore simply $m^n$.
+A fidelidade é uma condição sobre cada hom-conjunto separadamente. Se a categoria de origem é discreta, todo hom-conjunto tem no máximo o morfismo identidade, de modo que todo funtor com origem em uma categoria discreta é automaticamente fiel. O número de funtores da categoria discreta sobre $n$ objetos para a categoria discreta sobre $m$ objetos é, portanto, simplesmente $m^n$.
 
-## Faithful functors between thin categories
+## Funtores fiéis entre categorias finas
 
-If the source category is thin, every hom-set has at most one element, so the induced map on any hom-set is automatically injective. Hence every functor between thin categories is faithful. In particular the faithful functors from a chain of $m$ elements to a chain of $n$ elements are precisely the order-preserving maps, of which there are $\binom{m+n-1}{m}$.
+Se a categoria de origem é fina, todo hom-conjunto tem no máximo um elemento, de modo que a aplicação induzida em qualquer hom-conjunto é automaticamente injetora. Logo, todo funtor entre categorias finas é fiel. Em particular, os funtores fiéis de uma cadeia de $m$ elementos para uma cadeia de $n$ elementos são precisamente as aplicações que preservam a ordem, das quais há $\binom{m+n-1}{m}$.
 
-## Constant functors from a chain to a discrete category
+## Funtores constantes de uma cadeia para uma categoria discreta
 
-A functor from a chain with $m\ge2$ objects to a discrete category on $n$ objects must send every object to the same target object, because any nonidentity morphism $x\to y$ would otherwise have to map to a morphism between distinct objects in a discrete category, where none exists. Thus there are $n$ constant functors. Each is faithful because each source hom-set has at most one element and maps to a singleton identity hom-set, so injectivity on hom-sets holds.
+Um funtor de uma cadeia com $m\ge2$ objetos para uma categoria discreta sobre $n$ objetos deve enviar todo objeto ao mesmo objeto do contradomínio, pois qualquer morfismo não identidade $x\to y$ teria, caso contrário, de ser aplicado em um morfismo entre objetos distintos em uma categoria discreta, onde nenhum existe. Assim, há $n$ funtores constantes. Cada um é fiel porque cada hom-conjunto de origem tem no máximo um elemento e é aplicado em um hom-conjunto identidade unitário, de modo que a injetividade nos hom-conjuntos vale.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** The composition of two faithful functors is faithful and a faithful functor reflects equality of parallel morphisms.
+**Proposição.** A composição de dois funtores fiéis é fiel e um funtor fiel reflete a igualdade de morfismos paralelos.
 
-- Proof. Let $F:\mathcal{C}\to\mathcal{D}$ and $G:\mathcal{D}\to\mathcal{E}$ be faithful. For morphisms $f,g:x\to y$ with $(G\circ F)(f)=(G\circ F)(g)$, faithfulness of $G$ gives $F(f)=F(g)$ and faithfulness of $F$ gives $f=g$. Thus $G\circ F$ is faithful. The second statement is just the contrapositive of injectivity: if $F(f)=F(g)$ for parallel $f,g$, then $f=g$; equivalently if $f\ne g$ then $F(f)\ne F(g)$.
+- Prova. Sejam $F:\mathcal{C}\to\mathcal{D}$ e $G:\mathcal{D}\to\mathcal{E}$ fiéis. Para morfismos $f,g:x\to y$ com $(G\circ F)(f)=(G\circ F)(g)$, a fidelidade de $G$ dá $F(f)=F(g)$ e a fidelidade de $F$ dá $f=g$. Assim, $G\circ F$ é fiel. A segunda afirmação é apenas a contrapositiva da injetividade: se $F(f)=F(g)$ para $f,g$ paralelos, então $f=g$; equivalentemente, se $f\ne g$, então $F(f)\ne F(g)$.
 
-## Worked example
+## Exemplo resolvido
 
-A functor from the discrete category on 3 objects to the discrete category on 5 objects has $5^3=125$ choices and all are faithful. The number of faithful functors from a 3-element chain to a 5-element chain is $\binom{3+5-1}{3}=\binom{7}{3}=35$. The number of functors from a chain of 4 objects to a discrete category on 6 objects is 6, namely the constant functors and all 6 are faithful.
+Um funtor da categoria discreta sobre 3 objetos para a categoria discreta sobre 5 objetos tem $5^3=125$ escolhas e todas são fiéis. O número de funtores fiéis de uma cadeia de 3 elementos para uma cadeia de 5 elementos é $\binom{3+5-1}{3}=\binom{7}{3}=35$. O número de funtores de uma cadeia de 4 objetos para uma categoria discreta sobre 6 objetos é 6, a saber, os funtores constantes, e todos os 6 são fiéis.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The forgetful functor from the category of groups to sets is faithful because a group homomorphism is determined by its underlying function. The forgetful functor from the category of topological spaces to sets is faithful as well, even though a continuous map may fail to be injective or surjective. Faithfulness of a functor does not assert that it is injective on objects or that it reflects isomorphisms.
+O funtor esquecido da categoria dos grupos para a categoria dos conjuntos é fiel porque um homomorfismo de grupos é determinado pela sua função subjacente. O funtor esquecido da categoria dos espaços topológicos para a categoria dos conjuntos também é fiel, ainda que uma aplicação contínua possa não ser injetora nem sobrejetora. A fidelidade de um funtor não afirma que ele é injetor sobre objetos nem que reflete isomorfismos.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse faithfulness with injectivity on objects. A faithful functor can send distinct objects to the same target object. For example, a functor from a discrete two-object category to a one-object category sends both objects to the one object and is still faithful because the only hom-sets are singletons and map to the singleton identity.
+Um erro comum é confundir fidelidade com injetividade sobre objetos. Um funtor fiel pode enviar objetos distintos ao mesmo objeto do contradomínio. Por exemplo, um funtor de uma categoria discreta com dois objetos para uma categoria com um objeto envia ambos os objetos ao único objeto e ainda é fiel, porque os únicos hom-conjuntos são unitários e são aplicados no hom-conjunto identidade unitário.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on covariant functors. It leads to full functors, fully faithful embeddings, equivalences of categories and the Yoneda embedding, which is fully faithful.
+Esta lição se apoia em funtores covariantes. Ela conduz a funtores plenos, imersões plenamente fiéis, equivalências de categorias e ao mergulho de Yoneda, que é plenamente fiel.

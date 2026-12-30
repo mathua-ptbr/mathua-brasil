@@ -1,33 +1,33 @@
-# Completely Regular Spaces
+# Espaços Completamente Regulares
 
-**Completely regular:** For each closed $A$ and point $x$ outside $A$, there is a continuous $f:X\to[0, 1]$ with $f(x)=1$ and $f=0$ on $A$. With $T_1$ this is Tychonoff; normal spaces and metric spaces are completely regular.
+**Completamente regular:** Para cada fechado $A$ e ponto $x$ fora de $A$, existe uma função contínua $f:X\to[0, 1]$ com $f(x)=1$ e $f=0$ em $A$. Com $T_1$ isso é Tychonoff; espaços normais e espaços métricos são completamente regulares.
 
-## Worked: the metric separator
+## Resolvido: o separador métrico
 
-Separate $x$ from closed $A$ in a metric space with distance $d$:
+Separe $x$ do fechado $A$ em um espaço métrico com distância $d$:
 
-1. Set $f(y)=d(y, A)/(d(y, A)+d(y, x))$; the denominator is positive since $x$ stays off $A$.
-2. On $A$ the numerator vanishes, so $f=0$ there; at $x$ the second term vanishes, so $f(x)=1$.
-3. Distance functions are continuous, so $f$ is continuous with values in [0, 1].
+1. Defina $f(y)=d(y, A)/(d(y, A)+d(y, x))$; o denominador é positivo, pois $x$ permanece fora de $A$.
+2. Em $A$ o numerador se anula, logo $f=0$ ali; em $x$ o segundo termo se anula, logo $f(x)=1$.
+3. Funções distância são contínuas, então $f$ é contínua com valores em [0, 1].
 
-So metric spaces are completely regular by an explicit ratio formula.
+Assim, espaços métricos são completamente regulares por uma fórmula explícita de razão.
 
-## Worked: products stay Tychonoff
+## Resolvido: produtos permanecem Tychonoff
 
-Check a product of Tychonoff spaces:
+Verifique um produto de espaços Tychonoff:
 
-1. To separate $x=(x_i)$ from closed $A$, find one coordinate $i$ and a basic neighbourhood missing $A$.
-2. The factor space gives a separator $g$ on $X_i$ vanishing off that neighbourhood.
-3. Compose with the projection $\pi_i$: $f=g$ after $\pi_i$ separates $x$ from $A$ on the product.
+1. Para separar $x=(x_i)$ do fechado $A$, encontre uma coordenada $i$ e uma vizinhança básica que não intersecta $A$.
+2. O espaço fator fornece um separador $g$ em $X_i$ que se anula fora dessa vizinhança.
+3. Componha com a projeção $\pi_i$: $f=g$ após $\pi_i$ separa $x$ de $A$ no produto.
 
-So products of completely regular spaces are completely regular; $\mathbb{R}^n$ is Tychonoff.
+Assim, produtos de espaços completamente regulares são completamente regulares; $\mathbb{R}^n$ é Tychonoff.
 
-## Worked: subspaces of compact Hausdorff
+## Resolvido: subespaços de Hausdorff compacto
 
-Place a Tychonoff $X$ inside a compact Hausdorff space:
+Coloque um $X$ Tychonoff dentro de um espaço de Hausdorff compacto:
 
-1. For each pair $(x, A)$ take the separating function into [0, 1].
-2. Assemble all of them into one map from $X$ into a cube $[0, 1]^J$.
-3. The map is an embedding, and its closure is compact Hausdorff.
+1. Para cada par $(x, A)$ tome a função separadora em [0, 1].
+2. Reúna todas elas em uma única aplicação de $X$ em um cubo $[0, 1]^J$.
+3. A aplicação é um mergulho, e seu fecho é Hausdorff compacto.
 
-So Tychonoff spaces are exactly the subspaces of compact Hausdorff spaces: complete regularity is the embeddability condition.
+Assim, espaços Tychonoff são exatamente os subespaços de espaços de Hausdorff compactos: a regularidade completa é a condição de mergulhabilidade.

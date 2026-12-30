@@ -1,123 +1,123 @@
-# Definite integrals
+# Integrais definidas
 
 
-## Area under a function: from curve to integral
+## Área sob uma função: da curva à integral
 
-Consider a function \( f(x) \) defined on a closed interval \( [a, b] \). The definite integral of \( f(x) \) over this interval represents the oriented area of the region bounded by the graph of the function, the x-axis, and the vertical lines \( x = a \) and \( x = b \):
+Considere uma função \( f(x) \) definida em um intervalo fechado \( [a, b] \). A integral definida de \( f(x) \) nesse intervalo representa a área orientada da região limitada pelo gráfico da função, pelo eixo x e pelas retas verticais \( x = a \) e \( x = b \):
 
 \[\int_{a}^{b} f(x) \\, dx\]
 
-When \( f(x) \) is continuous on \( [a, b] \), this region is called a curvilinear trapezoid: a planar figure bounded above by the graph of \( f(x) \), below by the x-axis, and laterally by the vertical lines \( x = a \) and \( x = b \).
+Quando \( f(x) \) é contínua em \( [a, b] \), essa região é chamada de trapézio curvilíneo: uma figura plana limitada superiormente pelo gráfico de \( f(x) \), inferiormente pelo eixo x e lateralmente pelas retas verticais \( x = a \) e \( x = b \).
 
 ![Img. 1](svg/definite-integrals-1.svg)
 
-Its area cannot be determined by the standard formulas of elementary geometry, since one of its sides is a curve rather than a straight segment.
+Sua área não pode ser determinada pelas fórmulas usuais da geometria elementar, pois um de seus lados é uma curva e não um segmento de reta.
 
-## Approximating area with rectangular sums
+## Aproximação da área por somas de retângulos
 
-The area of the curvilinear trapezoid can be approximated by dividing the interval \( [a, b] \) into \( n \) subintervals of equal width:
+A área do trapézio curvilíneo pode ser aproximada dividindo o intervalo \( [a, b] \) em \( n \) subintervalos de mesma largura:
 
 \[\Delta x = \frac{b - a}{n}\]
 
-Over each subinterval, the region is approximated by a rectangle, and the sum of the areas of these rectangles provides an estimate of the total area.
+Em cada subintervalo, a região é aproximada por um retângulo, e a soma das áreas desses retângulos fornece uma estimativa da área total.
 
 ![Img. 2](svg/definite-integrals-2.svg)
 
-Denoting by \( m_i \) and \( M_i \) respectively the minimum and maximum values of \( f(x) \) on the \( i \)-th subinterval, the lower and upper sums are defined as:
+Denotando por \( m_i \) e \( M_i \), respectivamente, os valores mínimo e máximo de \( f(x) \) no \( i \)-ésimo subintervalo, as somas inferior e superior são definidas como:
 
 \[s_n^{-} = \sum_{i=1}^{n} m_i \\,\Delta x_i \qquad s_n^{+} = \sum_{i=1}^{n} M_i \\,\Delta x_i\]
 
-The lower sum \( s_n^{-} \) approximates the area from below, the upper sum \( s_n^{+} \) from above.
+A soma inferior \( s_n^{-} \) aproxima a área por baixo, e a soma superior \( s_n^{+} \), por cima.
 
 ![Img. 3](svg/definite-integrals-3.svg)
 
-As the width \( \Delta x \) tends to zero, both sums converge to the same limit. A bounded function \( f(x) \) on \( [a, b] \) is said to be integrable if:
+À medida que a largura \( \Delta x \) tende a zero, ambas as somas convergem para o mesmo limite. Uma função limitada \( f(x) \) em \( [a, b] \) é dita integrável se:
 
 \[\lim_{\Delta x \to 0} s_n^{-} = \lim_{\Delta x \to 0} s_n^{+} = I\]
 
-This common limit is the definite integral of \( f(x) \) over \( [a, b] \):
+Esse limite comum é a integral definida de \( f(x) \) em \( [a, b] \):
 
 \[I = \int_{a}^{b} f(x) \\, dx\]
 
-This approach, based on the convergence of lower and upper sums, is known as the Riemann definition of the integral. The values \( a \) and \( b \) are called the lower and upper limits of integration, and \( f(x) \) is the integrand. Geometrically, \( f(x) \) and \( dx \) represent the height and the base of the infinitesimal rectangles whose areas are summed in the limit.
+Essa abordagem, baseada na convergência das somas inferior e superior, é conhecida como definição de Riemann da integral. Os valores \( a \) e \( b \) são chamados de limites inferior e superior de integração, e \( f(x) \) é o integrando. Geometricamente, \( f(x) \) e \( dx \) representam a altura e a base dos retângulos infinitesimais cujas áreas são somadas no limite.
 
-## Computing definite integrals
+## Cálculo de integrais definidas
 
-If \( f(x) \) is a continuous function on \( [a, b] \) and \( F(x) \) is any antiderivative of \( f(x) \), then:
+Se \( f(x) \) é uma função contínua em \( [a, b] \) e \( F(x) \) é uma primitiva qualquer de \( f(x) \), então:
 
 \[\int_{a}^{b} f(x) \\, dx = F(b) - F(a)\]
 
-- \( F(x) \) satisfies \( F'(x) = f(x) \) for all \( x \in [a, b] \).
-- \( F(b) \) and \( F(a) \) are the values of the antiderivative evaluated at the upper and lower limits of integration, respectively.
+- \( F(x) \) satisfaz \( F'(x) = f(x) \) para todo \( x \in [a, b] \).
+- \( F(b) \) e \( F(a) \) são os valores da primitiva calculados nos limites superior e inferior de integração, respectivamente.
 
-This formula is the conclusion of the Second Fundamental Theorem of Calculus. The First Fundamental Theorem establishes that the function defined by accumulating area from a fixed point is differentiable, with derivative equal to the original integrand. Specifically, if:
+Essa fórmula é a conclusão do Segundo Teorema Fundamental do Cálculo. O Primeiro Teorema Fundamental estabelece que a função definida pelo acúmulo de área a partir de um ponto fixo é diferenciável, com derivada igual ao integrando original. Especificamente, se:
 
 \[F(x) = \int_a^x f(t) \\, dt\]
 
-then \( F'(x) = f(x) \), making differentiation and integration inverse operations in a precise sense. Both results are covered in the dedicated page on the Fundamental Theorem of Calculus.
+então \( F'(x) = f(x) \), o que torna a diferenciação e a integração operações inversas em um sentido preciso. Ambos os resultados são abordados na página dedicada ao Teorema Fundamental do Cálculo.
 
-## Properties
+## Propriedades
 
-When the two extremes of integration coincide, the integral is zero:
+Quando os dois extremos de integração coincidem, a integral é nula:
 
 \[\int_{a}^{a} f(x) \\, dx = 0\]
 
-This follows directly from the definition: if the interval has no width, there is no area to accumulate. Reversing the limits of integration changes the sign of the integral:
+Isso decorre diretamente da definição: se o intervalo não tem largura, não há área a acumular. Inverter os limites de integração muda o sinal da integral:
 
 \[\int_{a}^{b} f(x) \\, dx = -\int_{b}^{a} f(x) \\, dx\]
 
-This reflects the oriented nature of the definite integral: traversing the interval in the opposite direction reverses the sign of the accumulated area.
+Isso reflete a natureza orientada da integral definida: percorrer o intervalo no sentido oposto inverte o sinal da área acumulada.
 
-If \( f(x) = k \) is constant on \( [a, b] \), the region under the graph is a rectangle of height \( k \) and base \( b - a \):
+Se \( f(x) = k \) é constante em \( [a, b] \), a região sob o gráfico é um retângulo de altura \( k \) e base \( b - a \):
 
 \[\int_{a}^{b} k \\, dx = k(b - a)\]
 
-If \( k \) is a constant, a constant factor can be moved outside the integral:
+Se \( k \) é uma constante, um fator constante pode ser retirado para fora da integral:
 
 \[\int_{a}^{b} k \cdot f(x) \\, dx = k \int_{a}^{b} f(x) \\, dx\]
 
 
-The integral is additive over sums of functions:
+A integral é aditiva em relação a somas de funções:
 
 \[\int_{a}^{b} \left( f(x) + g(x) \right) \\, dx = \int_{a}^{b} f(x) \\, dx + \int_{a}^{b} g(x) \\, dx\]
 
-Together, these two properties make the definite integral a linear operator. The integral is also additive over adjacent intervals: if \( a \), \( b \), and \( c \) are points in the domain of \( f \), then:
+Juntas, essas duas propriedades fazem da integral definida um operador linear. A integral também é aditiva em relação a intervalos adjacentes: se \( a \), \( b \) e \( c \) são pontos do domínio de \( f \), então:
 
 \[\int_{a}^{c} f(x) \\, dx = \int_{a}^{b} f(x) \\, dx + \int_{b}^{c} f(x) \\, dx\]
 
-If \( f(x) \leq g(x) \) for every \( x \in [a, b] \), then:
+Se \( f(x) \leq g(x) \) para todo \( x \in [a, b] \), então:
 
 \[\int_{a}^{b} f(x) \\, dx \leq \int_{a}^{b} g(x) \\, dx\]
 
-> This is known as the comparison property of integrals. Geometrically, it states that the area under \( f \) does not exceed the area under \( g \) over the same interval.
+> Isso é conhecido como propriedade de comparação das integrais. Geometricamente, ela afirma que a área sob \( f \) não excede a área sob \( g \) no mesmo intervalo.
 
-## Mean Value Theorem for Integrals
+## Teorema do Valor Médio para Integrais
 
-If \( f(x) \) is continuous on \( [a, b] \), then there exists at least one point \( c \in (a, b) \) such that:
+Se \( f(x) \) é contínua em \( [a, b] \), então existe pelo menos um ponto \( c \in (a, b) \) tal que:
 
 \[\int_{a}^{b} f(x) \\, dx = f\(c\)(b - a)\]
 
-The value \( f\(c\) \) is the average value of the function over the interval. Geometrically, there exists a rectangle with base \( b - a \) and height \( f\(c\) \) whose area equals exactly the area under the curve. The theorem guarantees the existence of such a point without providing a method to locate it. The average value of \( f \) over \( [a, b] \) can be written explicitly as:
+O valor \( f\(c\) \) é o valor médio da função no intervalo. Geometricamente, existe um retângulo de base \( b - a \) e altura \( f\(c\) \) cuja área é exatamente igual à área sob a curva. O teorema garante a existência de tal ponto sem fornecer um método para localizá-lo. O valor médio de \( f \) em \( [a, b] \) pode ser escrito explicitamente como:
 
 \[f\(c\) = \frac{1}{b - a} \int_{a}^{b} f(x) \\, dx\]
 
-> The Mean Value Theorem for Integrals is the integral counterpart of Lagrange's Mean Value Theorem. While the latter guarantees a point where the instantaneous rate of change equals the average rate of change, this theorem guarantees a point where the function value equals the average value over the interval.
+> O Teorema do Valor Médio para Integrais é a contraparte integral do Teorema do Valor Médio de Lagrange. Enquanto este último garante um ponto em que a taxa de variação instantânea é igual à taxa de variação média, esse teorema garante um ponto em que o valor da função é igual ao valor médio no intervalo.
 
-## Example 1
+## Exemplo 1
 
-Compute the following definite integral:
+Calcule a seguinte integral definida:
 
 \[\int_{0}^{3} (3x - x^2) \\, dx\]
 
-Applying linearity and moving the constant factor outside the first integral gives:
+Aplicando a linearidade e retirando o fator constante para fora da primeira integral, obtemos:
 
 \[3\int_{0}^{3} x \\, dx - \int_{0}^{3} x^2 \\, dx\]
 
-Computing the antiderivative of each term:
+Calculando a primitiva de cada termo:
 
 \[F(x) = \frac{3x^2}{2} - \frac{x^3}{3}\]
 
-Evaluating \( F(3) - F(0) \):
+Calculando \( F(3) - F(0) \):
 
 \[\begin{align}
 F(3) - F(0) &= \left( \frac{3 \cdot 9}{2} - \frac{27}{3} \right) - \left( \frac{3 \cdot 0}{2} - \frac{0}{3} \right) \\\\[6pt]
@@ -126,32 +126,32 @@ F(3) - F(0) &= \left( \frac{3 \cdot 9}{2} - \frac{27}{3} \right) - \left( \frac{
 &= \frac{9}{2}
 \end{align}\]
 
-> For a systematic treatment of antiderivatives and their properties, see the page on indefinite integrals.
+> Para um tratamento sistemático das primitivas e de suas propriedades, consulte a página sobre integrais indefinidas.
 
-The area of the region bounded by the graph of \( f(x) = 3x - x^2 \) and the x-axis over \( [0, 3] \) is equal to: 
+A área da região limitada pelo gráfico de \( f(x) = 3x - x^2 \) e pelo eixo x em \( [0, 3] \) é igual a:
 
 \[ \dfrac{9}{2} \]
 
-> This is just a simple example that generally shows the procedure for calculating definite integrals. Very often, integrals are not so straightforward to compute, and it is necessary to resort to other solving methods such as substitution and integration by parts.
+> Este é apenas um exemplo simples que mostra, de modo geral, o procedimento para calcular integrais definidas. Muitas vezes, as integrais não são tão diretas de calcular, e é necessário recorrer a outros métodos de resolução, como substituição e integração por partes.
 
-## Example 2
+## Exemplo 2
 
-Compute the following definite integral:
+Calcule a seguinte integral definida:
 
 \[\int_{0}^{\pi} (x + \sin x) \\, dx\]
 
-> This example combines a polynomial term with a trigonometric function. For a review of the relevant antiderivatives, see the page on integrals of trigonometric functions.
+> Este exemplo combina um termo polinomial com uma função trigonométrica. Para uma revisão das primitivas relevantes, consulte a página sobre integrais de funções trigonométricas.
 
 
-Applying linearity:
+Aplicando a linearidade:
 
 \[\int_{0}^{\pi} x \\, dx + \int_{0}^{\pi} \sin x \\, dx\]
 
-Computing the antiderivative of each term:
+Calculando a primitiva de cada termo:
 
 \[F(x) = \frac{x^2}{2} - \cos x\]
 
-Evaluating \( F(\pi) - F(0) \):
+Calculando \( F(\pi) - F(0) \):
 
 \[\begin{align}
 F(\pi) - F(0) &= \left( \frac{\pi^2}{2} - \cos\pi \right) - \left( \frac{0}{2} - \cos 0 \right) \\\\[6pt]
@@ -159,50 +159,50 @@ F(\pi) - F(0) &= \left( \frac{\pi^2}{2} - \cos\pi \right) - \left( \frac{0}{2} -
 &= \frac{\pi^2}{2} + 2
 \end{align}\]
 
-The area of the region bounded by the graph of \( f(x) = x + \sin x \) and the x-axis over \( [0, \pi] \) is equal to:
+A área da região limitada pelo gráfico de \( f(x) = x + \sin x \) e pelo eixo x em \( [0, \pi] \) é igual a:
 
 \[
 \frac{\pi^2}{2} + 2
 \]
 
-## Handling definite integrals with positive and negative areas
+## Tratamento de integrais definidas com áreas positivas e negativas
 
-The interpretation of the definite integral as an area holds when \( f(x) \geq 0 \) throughout \( [a, b] \). When \( f(x) \) changes sign within the interval, the integral assigns a negative value to the portions of the region lying below the x-axis, so the result is an oriented area rather than a geometric one.
+A interpretação da integral definida como área vale quando \( f(x) \geq 0 \) em todo o \( [a, b] \). Quando \( f(x) \) muda de sinal dentro do intervalo, a integral atribui um valor negativo às porções da região que ficam abaixo do eixo x, de modo que o resultado é uma área orientada e não uma área geométrica.
 
 ![Img. 4](svg/definite-integrals-4.svg)
 
-The interval \( [a, b] \) must be divided into subintervals over which \( f(x) \) maintains constant sign. If \( f(x) > 0 \) on \( [a, c] \) and \( f(x) < 0 \) on \( [c, b] \), the integral over each subinterval is computed separately and the results combined algebraically:
+O intervalo \( [a, b] \) deve ser dividido em subintervalos nos quais \( f(x) \) mantém sinal constante. Se \( f(x) > 0 \) em \( [a, c] \) e \( f(x) < 0 \) em \( [c, b] \), a integral em cada subintervalo é calculada separadamente e os resultados são combinados algebricamente:
 
 \[\int_{a}^{b} f(x) \\, dx = \int_{a}^{c} f(x) \\, dx + \int_{c}^{b} f(x) \\, dx\]
 
-For an even function, symmetry about the y-axis implies that the contributions from \( [-a, 0] \) and \( [0, a] \) are equal, so:
+Para uma função par, a simetria em relação ao eixo y implica que as contribuições de \( [-a, 0] \) e \( [0, a] \) são iguais, logo:
 
 \[\int_{-a}^{a} f(x) \\, dx = 2\int_{0}^{a} f(x) \\, dx\]
 
 ![Img. 5](svg/definite-integrals-5.svg)
 
-For an odd function, symmetry about the origin implies that the contributions from \( [-a, 0] \) and \( [0, a] \) are equal in magnitude but opposite in sign, so:
+Para uma função ímpar, a simetria em relação à origem implica que as contribuições de \( [-a, 0] \) e \( [0, a] \) são iguais em módulo, mas de sinais opostos, logo:
 
 \[\int_{-a}^{a} f(x) \\, dx = 0\]
 
 ![Img. 6](svg/definite-integrals-6.svg)
 
-In both cases, the geometric area enclosed between the graph of \( f(x) \) and the x-axis over \( [-a, a] \) is obtained by integrating the absolute value of the function. For an even function this coincides with the oriented integral:
+Em ambos os casos, a área geométrica delimitada entre o gráfico de \( f(x) \) e o eixo x em \( [-a, a] \) é obtida integrando o valor absoluto da função. Para uma função par, isso coincide com a integral orientada:
 
 \[S = 2\int_{0}^{a} f(x) \\, dx\]
 
-For an odd function, where the oriented integral vanishes, the geometric area is:
+Para uma função ímpar, em que a integral orientada se anula, a área geométrica é:
 
 \[S = 2\int_{0}^{a} |f(x)| \\, dx\]
 
-## Improper integrals
+## Integrais impróprias
 
-Everything covered on this page assumes that the interval \( [a, b] \) is finite and that \( f(x) \) remains bounded throughout. These conditions are not always satisfied: it is common to encounter integrals over unbounded intervals, or functions that diverge at some point in the domain.
+Tudo o que foi abordado nesta página pressupõe que o intervalo \( [a, b] \) é finito e que \( f(x) \) permanece limitada em todo ele. Essas condições nem sempre são satisfeitas: é comum encontrar integrais em intervalos ilimitados, ou funções que divergem em algum ponto do domínio.
 
-The standard Riemann integral cannot handle these cases directly. The approach is to replace the problematic bound with a parameter and take a limit. An integral over an unbounded interval is defined as:
+A integral de Riemann padrão não consegue lidar diretamente com esses casos. A abordagem consiste em substituir o limite problemático por um parâmetro e tomar um limite. Uma integral em um intervalo ilimitado é definida como:
 
 \[\int_{a}^{+\infty} f(x) \\, dx = \lim_{t \to +\infty} \int_{a}^{t} f(x) \\, dx\]
 
-When the limit exists and is finite, the integral converges; otherwise it diverges. These cases are treated in the dedicated page on improper integrals.
+Quando o limite existe e é finito, a integral converge; caso contrário, diverge. Esses casos são tratados na página dedicada às integrais impróprias.
 
-> The definite integral, as developed on this page, measures signed area and provides a precise way to compute accumulated quantities. One of the most direct applications is finding the area of regions bounded by curves, a problem that reduces entirely to setting up and evaluating definite integrals of the kind studied here. This is covered in detail in the dedicated page on finding areas by integration.
+> A integral definida, tal como desenvolvida nesta página, mede área com sinal e fornece uma maneira precisa de calcular quantidades acumuladas. Uma de suas aplicações mais diretas é encontrar a área de regiões limitadas por curvas, um problema que se reduz inteiramente a montar e calcular integrais definidas do tipo estudado aqui. Isso é abordado em detalhes na página dedicada ao cálculo de áreas por integração.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shapley value from marginal contributions",
-    "section": "Shapley value from marginal contributions",
+    "label": "Valor de Shapley a partir das contribuições marginais",
+    "section": "Valor de Shapley a partir das contribuições marginais",
     "subgoals": [
-      "Apply the Shapley formula to a three-player game",
-      "Compute marginal contributions for each coalition size",
-      "Verify that Shapley values sum to the grand-coalition value"
+      "Aplicar a fórmula de Shapley a um jogo de três jogadores",
+      "Calcular as contribuições marginais para cada tamanho de coalizão",
+      "Verificar que os valores de Shapley somam o valor da grande coalizão"
     ]
   },
   {
-    "label": "Shapley value of a quadratic game",
-    "section": "Shapley value of a quadratic game",
+    "label": "Valor de Shapley de um jogo quadrático",
+    "section": "Valor de Shapley de um jogo quadrático",
     "subgoals": [
-      "Derive marginal contributions for a quadratic game",
-      "Average marginal contributions over random ordering positions",
-      "Check efficiency of the resulting Shapley value"
+      "Deduzir as contribuições marginais para um jogo quadrático",
+      "Calcular a média das contribuições marginais sobre posições aleatórias de ordenação",
+      "Verificar a eficiência do valor de Shapley resultante"
     ]
   },
   {
-    "label": "Linearity of the Shapley value",
-    "section": "Linearity of the Shapley value",
+    "label": "Linearidade do valor de Shapley",
+    "section": "Linearidade do valor de Shapley",
     "subgoals": [
-      "Apply additivity of the Shapley value to sum games",
-      "Verify linearity from marginal contributions",
-      "Use the Shapley axioms to compute values in composite games"
+      "Aplicar a aditividade do valor de Shapley a jogos de soma",
+      "Verificar a linearidade a partir das contribuições marginais",
+      "Usar os axiomas de Shapley para calcular valores em jogos compostos"
     ]
   }
 ]

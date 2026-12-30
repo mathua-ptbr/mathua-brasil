@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hom-set bijections for adjunctions",
-    "section": "Hom-set bijections for adjunctions",
+    "label": "Bijeções entre conjuntos de morfismos para adjunções",
+    "section": "Bijeções de hom-sets para adjunções",
     "subgoals": [
-      "State the definition and hypotheses in hom-set bijections for adjunctions",
-      "Compute the finite count or construction in hom-set bijections for adjunctions",
-      "Test a boundary case or counterexample for hom-set bijections for adjunctions"
+      "Enunciar a definição e as hipóteses em bijeções entre conjuntos de morfismos para adjunções",
+      "Calcular a contagem finita ou a construção em bijeções entre conjuntos de morfismos para adjunções",
+      "Testar um caso limite ou contraexemplo em bijeções entre conjuntos de morfismos para adjunções"
     ]
   },
   {
-    "label": "Naturality in both variables",
-    "section": "Naturality in both variables",
+    "label": "Naturalidade em ambas as variáveis",
+    "section": "Naturalidade em ambas as variáveis",
     "subgoals": [
-      "State the definition and hypotheses in naturality in both variables",
-      "Compute the finite count or construction in naturality in both variables",
-      "Test a boundary case or counterexample for naturality in both variables"
+      "Enunciar a definição e as hipóteses em naturalidade em ambas as variáveis",
+      "Calcular a contagem finita ou a construção em naturalidade em ambas as variáveis",
+      "Testar um caso limite ou contraexemplo em naturalidade em ambas as variáveis"
     ]
   },
   {
-    "label": "Hom-sets in finite categories",
-    "section": "Hom-sets in finite categories",
+    "label": "Conjuntos de morfismos em categorias finitas",
+    "section": "Hom-sets em categorias finitas",
     "subgoals": [
-      "State the definition and hypotheses in hom-sets in finite categories",
-      "Compute the finite count or construction in hom-sets in finite categories",
-      "Test a boundary case or counterexample for hom-sets in finite categories"
+      "Enunciar a definição e as hipóteses em conjuntos de morfismos em categorias finitas",
+      "Calcular a contagem finita ou a construção em conjuntos de morfismos em categorias finitas",
+      "Testar um caso limite ou contraexemplo em conjuntos de morfismos em categorias finitas"
     ]
   }
 ]

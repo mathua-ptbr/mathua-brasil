@@ -1,23 +1,23 @@
-# The tangent plane and linear approximation
+# O plano tangente e a aproximação linear
 
-## The plane that matches the surface
+## O plano que acompanha a superfície
 
-The tangent plane to a surface at a point is the plane that matches the surface's value and both of its slopes there:
+O plano tangente a uma superfície em um ponto é o plano que acompanha o valor da superfície e ambas as suas inclinações nesse ponto:
 
 \[
 z = f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b).
 \]
 
-It is the two-variable version of the tangent line, and its coefficients are the two partial derivatives because a plane has one slope in each direction.
+É a versão em duas variáveis da reta tangente, e seus coeficientes são as duas derivadas parciais porque um plano tem uma inclinação em cada direção.
 
-## Linear approximation
+## Aproximação linear
 
-Dropping the higher-order terms turns the tangent plane into an estimate: near the point, the change in the function is approximately the two partial derivatives times the two changes in the inputs.
+Descartar os termos de ordem superior transforma o plano tangente em uma estimativa: perto do ponto, a variação da função é aproximadamente as duas derivadas parciais multiplicadas pelas duas variações das entradas.
 
-That is how a small error in each input contributes to the error in the output, which is the same content as error propagation in one variable with a second input added.
+É assim que um pequeno erro em cada entrada contribui para o erro na saída, o que é o mesmo conteúdo da propagação de erros em uma variável com uma segunda entrada acrescentada.
 
-## Where the approximation is exact
+## Onde a aproximação é exata
 
-For a quadratic function the tangent plane's estimate is not an estimate at all: the second-order terms are exactly what the plane omits, and for a step of one unit those terms are constants that the formula happens to include.
+Para uma função quadrática, a estimativa do plano tangente não é uma estimativa de modo algum: os termos de segunda ordem são exatamente o que o plano omite, e, para um passo de uma unidade, esses termos são constantes que a fórmula acaba incluindo.
 
-Knowing when the approximation is good is the practical question, and the answer is that it is as good as the second derivatives are small over the step taken.
+Saber quando a aproximação é boa é a questão prática, e a resposta é que ela é tão boa quanto menores forem as derivadas segundas ao longo do passo dado.

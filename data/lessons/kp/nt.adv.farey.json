@@ -1,26 +1,26 @@
 [
   {
-    "label": "Farey Fractions",
-    "section": "Farey Fractions",
+    "label": "Frações de Farey",
+    "section": "Frações de Farey",
     "subgoals": [
-      "List the fractions of a Farey sequence in order",
-      "Apply farey fractions to a concrete example"
+      "Listar as frações de uma sequência de Farey em ordem",
+      "Aplicar as frações de Farey a um exemplo concreto"
     ]
   },
   {
-    "label": "The Length Formula",
-    "section": "The Length Formula",
+    "label": "A Fórmula do Comprimento",
+    "section": "A Fórmula do Comprimento",
     "subgoals": [
-      "Count terms with the length formula",
-      "Apply the length formula to a concrete example"
+      "Contar termos com a fórmula do comprimento",
+      "Aplicar a fórmula do comprimento a um exemplo concreto"
     ]
   },
   {
-    "label": "Mediants and Neighbours",
-    "section": "Mediants and Neighbours",
+    "label": "Mediantes e Vizinhos",
+    "section": "Mediantes e Vizinhos",
     "subgoals": [
-      "Find the mediant of neighbouring fractions",
-      "Apply mediants and neighbours to a concrete example"
+      "Encontrar a mediana de frações vizinhas",
+      "Aplicar mediantes e vizinhos a um exemplo concreto"
     ]
   }
 ]

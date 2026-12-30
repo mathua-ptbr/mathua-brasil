@@ -1,26 +1,26 @@
 [
   {
-    "label": "Public and Private Values",
-    "section": "Public and Private Values",
+    "label": "Valores públicos e privados",
+    "section": "Valores Públicos e Privados",
     "subgoals": [
-      "Choose a private exponent and publish its power",
-      "Apply public and private values to a concrete example"
+      "Escolher um expoente privado e publicar sua potência",
+      "Aplicar valores públicos e privados a um exemplo concreto"
     ]
   },
   {
-    "label": "The Shared Secret",
-    "section": "The Shared Secret",
+    "label": "O segredo compartilhado",
+    "section": "O Segredo Compartilhado",
     "subgoals": [
-      "Derive the shared secret from the other public value",
-      "Apply the shared secret to a concrete example"
+      "Obter o segredo compartilhado a partir do outro valor público",
+      "Aplicar o segredo compartilhado a um exemplo concreto"
     ]
   },
   {
-    "label": "Choosing Parameters",
-    "section": "Choosing Parameters",
+    "label": "Escolha dos parâmetros",
+    "section": "Escolha dos Parâmetros",
     "subgoals": [
-      "Check that the parameters give a large subgroup",
-      "Apply choosing parameters to a concrete example"
+      "Verificar que os parâmetros fornecem um subgrupo grande",
+      "Aplicar a escolha dos parâmetros a um exemplo concreto"
     ]
   }
 ]

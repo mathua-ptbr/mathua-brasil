@@ -1,39 +1,39 @@
-# Test functions
+# Funções teste
 
-Test functions are smooth functions with compact support. They are the probes against which distributions are defined, they shrink under mollification and they are dense in Sobolev and Lebesgue spaces on suitable domains.
+Funções teste são funções suaves com suporte compacto. Elas são as sondas contra as quais as distribuições são definidas, encolhem sob molificação e são densas em espaços de Sobolev e de Lebesgue em domínios adequados.
 
-## Compactly supported smooth functions and supports
+## Funções suaves com suporte compacto e suportes
 
-Let $\Omega\subseteq\mathbb{R}^n$ be an open set. The space $C_c^\infty(\Omega)$ consists of functions $\varphi:\Omega\to\mathbb{C}$ that are infinitely differentiable and whose support $\operatorname{supp}\varphi=\overline{\{x:\varphi(x)\ne0\}}$ is a compact subset of $\Omega$. The support is the closure of the nonzero set, not the nonzero set itself. Standard bump functions exist: for $|x|<1$ put $\varphi(x)=\exp(-1/(1-|x|^2))$ and $\varphi(x)=0$ for $|x|\ge1$; then $\varphi\in C_c^\infty(\mathbb{R}^n)$ with support the closed unit ball. The space $C_c^\infty(\Omega)$ is not empty for any nonempty open $\Omega$, because one may rescale and translate a bump function into a small ball inside $\Omega$. A function supported in a compact interval $[a,b]\subset\mathbb{R}$ has support length $b-a$; with $a=6$ and $b=23$ the length is 17. Products, derivatives and linear combinations of test functions remain in $C_c^\infty(\Omega)$, and the support of a derivative is contained in the support of the original function.
+Seja $\Omega\subseteq\mathbb{R}^n$ um conjunto aberto. O espaço $C_c^\infty(\Omega)$ consiste nas funções $\varphi:\Omega\to\mathbb{C}$ que são infinitamente diferenciáveis e cujo suporte $\operatorname{supp}\varphi=\overline{\{x:\varphi(x)\ne0\}}$ é um subconjunto compacto de $\Omega$. O suporte é o fecho do conjunto dos pontos onde a função é não nula, não o próprio conjunto dos pontos não nulos. Existem funções de saliência padrão: para $|x|<1$ tome $\varphi(x)=\exp(-1/(1-|x|^2))$ e $\varphi(x)=0$ para $|x|\ge1$; então $\varphi\in C_c^\infty(\mathbb{R}^n)$ com suporte igual à bola unitária fechada. O espaço $C_c^\infty(\Omega)$ não é vazio para nenhum aberto não vazio $\Omega$, pois pode-se reescalar e transladar uma função de saliência para dentro de uma pequena bola contida em $\Omega$. Uma função com suporte em um intervalo compacto $[a,b]\subset\mathbb{R}$ tem comprimento de suporte $b-a$; com $a=6$ e $b=23$ o comprimento é 17. Produtos, derivadas e combinações lineares de funções teste permanecem em $C_c^\infty(\Omega)$, e o suporte de uma derivada está contido no suporte da função original.
 
-## Mollifiers and scaling
+## Molificadores e escalonamento
 
-Let $\eta\in C_c^\infty(\mathbb{R}^n)$ be nonnegative with $\int\eta=1$ and support in the unit ball. For $\varepsilon>0$ define $\eta_\varepsilon(x)=\varepsilon^{-n}\eta(x/\varepsilon)$.
+Seja $\eta\in C_c^\infty(\mathbb{R}^n)$ não negativa com $\int\eta=1$ e suporte na bola unitária. Para $\varepsilon>0$ defina $\eta_\varepsilon(x)=\varepsilon^{-n}\eta(x/\varepsilon)$.
 
-## Theorem
+## Teorema
 
-Then $\eta_\varepsilon\in C_c^\infty(\mathbb{R}^n)$, $\int\eta_\varepsilon=1$ and $\operatorname{supp}\eta_\varepsilon\subseteq\{x:|x|\le\varepsilon\}$.
+Então $\eta_\varepsilon\in C_c^\infty(\mathbb{R}^n)$, $\int\eta_\varepsilon=1$ e $\operatorname{supp}\eta_\varepsilon\subseteq\{x:|x|\le\varepsilon\}$.
 
-### Proof sketch
+### Esboço da prova
 
-The factor $\varepsilon^{-n}$ compensates the change of variables so that the integral remains 1, while the pointwise height scales by $\varepsilon^{-n}$: if the unscaled peak is $A=1000$ and $\varepsilon=5$ in $\mathbb{R}^3$, the new peak is $1000/5^3=8$.
+O fator $\varepsilon^{-n}$ compensa a mudança de variáveis de modo que a integral permaneça 1, enquanto a altura pontual escala por $\varepsilon^{-n}$: se o pico não escalonado é $A=1000$ e $\varepsilon=5$ em $\mathbb{R}^3$, o novo pico é $1000/5^3=8$.
 
-## Worked example
+## Exemplo resolvido
 
-For a rectangular support box $[-a,a]\times[-b,b]$ rescaled by $\varepsilon$, the area is $(2\varepsilon a)(2\varepsilon b)=4ab\varepsilon^2$; with $a=5$, $b=1$ and $\varepsilon=6$ this is $4\cdot5\cdot1\cdot36=720$. For every multi-index $\alpha$ the derivative scales as $\partial^\alpha\eta_\varepsilon(x)=\varepsilon^{-n-|\alpha|}(\partial^\alpha\eta)(x/\varepsilon)$. For $f\in C(\mathbb{R}^n)$ the convolution $f*\eta_\varepsilon$ converges uniformly to $f$ on compact sets, and for $f\in C^\infty$ the same holds for all derivatives on compact sets.
+Para uma caixa de suporte retangular $[-a,a]\times[-b,b]$ reescalada por $\varepsilon$, a área é $(2\varepsilon a)(2\varepsilon b)=4ab\varepsilon^2$; com $a=5$, $b=1$ e $\varepsilon=6$ isso dá $4\cdot5\cdot1\cdot36=720$. Para todo multi-índice $\alpha$ a derivada escala como $\partial^\alpha\eta_\varepsilon(x)=\varepsilon^{-n-|\alpha|}(\partial^\alpha\eta)(x/\varepsilon)$. Para $f\in C(\mathbb{R}^n)$ a convolução $f*\eta_\varepsilon$ converge uniformemente para $f$ em conjuntos compactos, e para $f\in C^\infty$ o mesmo vale para todas as derivadas em conjuntos compactos.
 
-## Localization and density properties
+## Propriedades de localização e densidade
 
-Test functions can localize integrations and integrate by parts without boundary terms. If $\varphi\in C_c^\infty(\Omega)$, then the boundary term in the divergence theorem vanishes because $\varphi$ and all its derivatives are zero near $\partial\Omega$. Using scalings and sums of bump functions one constructs partitions of unity subordinate to locally finite open covers of a compact set. On $\mathbb{R}^n$ the space $C_c^\infty(\mathbb{R}^n)$ is dense in $L^p(\mathbb{R}^n)$ for $1\le p<\infty$ and in the Sobolev spaces $W^{k,p}(\mathbb{R}^n)$; on a smooth bounded domain one needs extension or boundary-regularity hypotheses for density in $W^{k,p}(\Omega)$. The proof on $\mathbb{R}^n$ truncates $f$ with a cutoff supported in a large ball and convolves with $\eta_\varepsilon$, using approximation by simple functions for $L^p$ and derivative control for Sobolev regularity. This density is why weak derivatives can be tested against smooth compactly supported functions.
+Funções teste permitem localizar integrações e integrar por partes sem termos de fronteira. Se $\varphi\in C_c^\infty(\Omega)$, então o termo de fronteira no teorema da divergência se anula porque $\varphi$ e todas as suas derivadas são nulas perto de $\partial\Omega$. Usando escalonamentos e somas de funções de saliência, constroem-se partições da unidade subordinadas a coberturas abertas localmente finitas de um conjunto compacto. Em $\mathbb{R}^n$ o espaço $C_c^\infty(\mathbb{R}^n)$ é denso em $L^p(\mathbb{R}^n)$ para $1\le p<\infty$ e nos espaços de Sobolev $W^{k,p}(\mathbb{R}^n)$; em um domínio limitado suave, são necessárias hipóteses de extensão ou de regularidade de fronteira para a densidade em $W^{k,p}(\Omega)$. A prova em $\mathbb{R}^n$ trunca $f$ com uma função de corte com suporte em uma bola grande e convolui com $\eta_\varepsilon$, usando aproximação por funções simples para $L^p$ e controle das derivadas para a regularidade de Sobolev. Essa densidade é a razão pela qual as derivadas fracas podem ser testadas contra funções suaves com suporte compacto.
 
-## Counterexample
+## Contraexemplo
 
-The characteristic function $\chi_{[0,1]}$ on $\mathbb{R}$ is compactly supported and lies in $L^\infty(\mathbb{R})$, but it is not a test function: it has jump discontinuities at 0 and 1 and is not even continuous, let alone infinitely differentiable. In the other direction, a compactly supported real-analytic function on $\mathbb{R}$ is identically zero by the identity theorem, so the smooth compactly supported bump functions of $C_c^\infty$ cannot be replaced by analytic functions. Smoothness without analyticity is exactly what permits nontrivial compact support.
+A função característica $\chi_{[0,1]}$ em $\mathbb{R}$ tem suporte compacto e pertence a $L^\infty(\mathbb{R})$, mas não é uma função teste: ela tem descontinuidades de salto em 0 e 1 e não é sequer contínua, muito menos infinitamente diferenciável. Na direção oposta, uma função analítica real com suporte compacto em $\mathbb{R}$ é identicamente nula pelo teorema da identidade, de modo que as funções de saliência suaves com suporte compacto de $C_c^\infty$ não podem ser substituídas por funções analíticas. A suavidade sem analiticidade é exatamente o que permite suporte compacto não trivial.
 
-### Common mistake
+### Erro comum
 
-Confusing the nonzero set $\{x:\varphi(x)\ne0\}$ with the support, which is its closure, or assuming that every compactly supported integrable function is a test function. The definition requires all partial derivatives of every order to exist and be continuous, so step functions and delta-like spikes are excluded.
+Confundir o conjunto dos pontos não nulos $\{x:\varphi(x)\ne0\}$ com o suporte, que é o seu fecho, ou supor que toda função integrável com suporte compacto é uma função teste. A definição exige que todas as derivadas parciais de todas as ordens existam e sejam contínuas, de modo que funções escada e picos do tipo delta são excluídos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on smooth functions, compactness and Lebesgue integration. It prepares Distributions, Distributional derivatives and Sobolev spaces on domains.
+Esta aula se apoia em funções suaves, compacidade e integração de Lebesgue. Ela prepara Distribuições, Derivadas distribucionais e Espaços de Sobolev em domínios.

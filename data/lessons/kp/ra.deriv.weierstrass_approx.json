@@ -1,29 +1,29 @@
 [
   {
-    "label": "Polynomial approximation",
-    "section": "Polynomial approximation",
+    "label": "Aproximação polinomial",
+    "section": "Aproximação polinomial",
     "subgoals": [
-      "Explain the main idea of polynomial approximation.",
-      "Apply the result in polynomial approximation to a concrete example.",
-      "Recognise a common mistake involving polynomial approximation."
+      "Explicar a ideia principal da aproximação polinomial.",
+      "Aplicar o resultado da aproximação polinomial a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo a aproximação polinomial."
     ]
   },
   {
-    "label": "Bernstein polynomials",
-    "section": "Bernstein polynomials",
+    "label": "Polinômios de Bernstein",
+    "section": "Polinômios de Bernstein",
     "subgoals": [
-      "Explain the main idea of bernstein polynomials.",
-      "Apply the result in bernstein polynomials to a concrete example.",
-      "Recognise a common mistake involving bernstein polynomials."
+      "Explicar a ideia principal dos polinômios de Bernstein.",
+      "Aplicar o resultado dos polinômios de Bernstein a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo os polinômios de Bernstein."
     ]
   },
   {
-    "label": "Density of polynomials",
-    "section": "Density of polynomials",
+    "label": "Densidade dos polinômios",
+    "section": "Densidade dos polinômios",
     "subgoals": [
-      "Explain the main idea of density of polynomials.",
-      "Apply the result in density of polynomials to a concrete example.",
-      "Recognise a common mistake involving density of polynomials."
+      "Explicar a ideia principal da densidade dos polinômios.",
+      "Aplicar o resultado da densidade dos polinômios a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo a densidade dos polinômios."
     ]
   }
 ]

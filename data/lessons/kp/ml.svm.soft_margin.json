@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slack",
-    "section": "Slack",
+    "label": "Folga",
+    "section": "Variáveis de folga",
     "subgoals": [
-      "State the relation behind soft-margin support vector machines",
-      "Identify the data in slack",
-      "Carry out the slack step"
+      "Enunciar a relação por trás das máquinas de vetores de suporte com margem flexível",
+      "Identificar os dados na folga",
+      "Executar o passo da folga"
     ]
   },
   {
-    "label": "The margin",
-    "section": "The margin",
+    "label": "A margem",
+    "section": "A margem",
     "subgoals": [
-      "State the relation behind soft-margin support vector machines",
-      "Identify the data in the margin",
-      "Carry out the the margin step"
+      "Enunciar a relação por trás das máquinas de vetores de suporte com margem flexível",
+      "Identificar os dados na margem",
+      "Executar o passo da margem"
     ]
   },
   {
-    "label": "The effect of C",
-    "section": "The effect of C",
+    "label": "O efeito de C",
+    "section": "O efeito de C",
     "subgoals": [
-      "State the relation behind soft-margin support vector machines",
-      "Identify the data in the effect of c",
-      "Carry out the the effect of c step"
+      "Enunciar a relação por trás das máquinas de vetores de suporte com margem flexível",
+      "Identificar os dados no efeito de C",
+      "Executar o passo do efeito de C"
     ]
   }
 ]

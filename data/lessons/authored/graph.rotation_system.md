@@ -1,21 +1,21 @@
-# Rotation systems
+# Sistemas de rotação
 
-A rotation system records the cyclic order of edges around each vertex, and that order determines the faces of an embedding.
+Um sistema de rotação registra a ordem cíclica das arestas ao redor de cada vértice, e essa ordem determina as faces de um mergulho.
 
-## Darts
+## Dardos
 
-Each edge has two darts, one in each direction. A graph with \(m\) edges has \(2m\) darts, and a rotation system orders the darts out of each vertex cyclically.
+Cada aresta tem dois dardos, um em cada direção. Um grafo com \(m\) arestas tem \(2m\) dardos, e um sistema de rotação ordena os dardos que saem de cada vértice de forma cíclica.
 
-## Faces from the rotation
+## Faces a partir da rotação
 
-Following the rule that the next dart is the successor of the reverse dart traces the faces. For a connected planar embedding, Euler's formula gives \(f=m-n+2\) faces.
+Seguindo a regra de que o próximo dardo é o sucessor do dardo reverso, traçam-se as faces. Para um mergulho planar conexo, a fórmula de Euler dá \(f=m-n+2\) faces.
 
-## Genus
+## Gênero
 
-The rotation system determines the embedding surface through \(n-m+f=2-2g\) for an orientable surface of genus \(g\). A planar rotation system has genus zero, and every other rotation system reveals a handle.
+O sistema de rotação determina a superfície de mergulho por meio de \(n-m+f=2-2g\) para uma superfície orientável de gênero \(g\). Um sistema de rotação planar tem gênero zero, e qualquer outro sistema de rotação revela uma alça.
 
-To check your understanding, double the edge count, follow the successor rule and count vertices, edges and faces.
+Para verificar sua compreensão, dobre a contagem de arestas, siga a regra do sucessor e conte vértices, arestas e faces.
 
-A cyclic order at each vertex is enough to reconstruct the faces and the surface.
+Uma ordem cíclica em cada vértice é suficiente para reconstruir as faces e a superfície.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

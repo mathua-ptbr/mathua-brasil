@@ -1,29 +1,29 @@
 [
   {
-    "label": "TSP and VRP model definitions",
-    "section": "Definition and notation",
+    "label": "Definições dos modelos de TSP e VRP",
+    "section": "Definição e notação",
     "subgoals": [
-      "Write degree constraints and subtour elimination inequalities for symmetric TSP",
-      "Define VRP routes, customer demands and vehicle capacity constraints",
-      "State symmetry conventions for counting tours and subsets"
+      "Escrever restrições de grau e desigualdades de eliminação de subciclos para o TSP simétrico",
+      "Definir rotas do VRP, demandas dos clientes e restrições de capacidade dos veículos",
+      "Enunciar as convenções de simetria para a contagem de rotas e subconjuntos"
     ]
   },
   {
-    "label": "Subtour counting and capacity bounds",
-    "section": "Assumptions and derivation",
+    "label": "Contagem de subciclos e cotas de capacidade",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the count of distinct nontrivial subtour inequalities as 2^(n-1)-n-1",
-      "Prove the demand-based minimum vehicle lower bound by ceiling total demand over capacity",
-      "Explain why degree constraints alone allow disconnected cycle covers"
+      "Deduzir a contagem de desigualdades distintas de subciclos não triviais como 2^(n-1)-n-1",
+      "Provar a cota inferior de veículos baseada na demanda, pelo teto da demanda total dividida pela capacidade",
+      "Explicar por que apenas as restrições de grau permitem coberturas de ciclos desconexos"
     ]
   },
   {
-    "label": "Routing counts and capacity example",
-    "section": "Algorithm and worked example",
+    "label": "Contagens de roteamento e exemplo de capacidade",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute the number of subtour inequalities for a small symmetric TSP",
-      "Count candidate customer subsets for a single vehicle route",
-      "Calculate the minimum vehicle count from customer demands and capacity"
+      "Calcular o número de desigualdades de subciclos para um TSP simétrico pequeno",
+      "Contar subconjuntos candidatos de clientes para uma única rota de veículo",
+      "Calcular o número mínimo de veículos a partir das demandas dos clientes e da capacidade"
     ]
   }
 ]

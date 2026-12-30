@@ -1,29 +1,29 @@
 [
   {
-    "label": "From straight segments to curved arcs",
-    "section": "From straight segments to curved arcs",
+    "label": "De segmentos retos a arcos curvos",
+    "section": "De segmentos de reta a arcos curvos",
     "subgoals": [
-      "Approximate the curve by polygonal segments",
-      "Sum sqrt(dx^2+dy^2) over segments",
-      "Pass to integral of sqrt(1+(y')^2) dx"
+      "Aproximar a curva por segmentos poligonais",
+      "Somar sqrt(dx^2+dy^2) sobre os segmentos",
+      "Passar para a integral de sqrt(1+(y')^2) dx"
     ]
   },
   {
-    "label": "Polygonal approximation and the differential element",
-    "section": "Polygonal approximation and the differential element",
+    "label": "Aproximação poligonal e o elemento diferencial",
+    "section": "Aproximação poligonal e o elemento diferencial",
     "subgoals": [
-      "Slice [a,b] and sum hypotenuse pieces",
-      "Factor dx out of each segment",
-      "Read ds = sqrt(1+(y')^2) dx"
+      "Fatiar [a,b] e somar as peças da hipotenusa",
+      "Fatorar dx de cada segmento",
+      "Ler ds = sqrt(1+(y')^2) dx"
     ]
   },
   {
-    "label": "Arc length in Cartesian form",
-    "section": "Arc length in Cartesian form",
+    "label": "Comprimento de arco na forma cartesiana",
+    "section": "Comprimento de arco na forma cartesiana",
     "subgoals": [
-      "Set up integral of sqrt(1+(y')^2) over [a,b]",
-      "Compute y' and square it",
-      "Evaluate for y = x^2 on [0,1]"
+      "Montar a integral de sqrt(1+(y')^2) em [a,b]",
+      "Calcular y' e elevá-la ao quadrado",
+      "Calcular para y = x^2 em [0,1]"
     ]
   }
 ]

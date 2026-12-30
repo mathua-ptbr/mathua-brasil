@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the substitution",
-    "section": "Identify the substitution",
+    "label": "Identificar a substituição",
+    "section": "Identificar a substituição",
     "subgoals": [
-      "State the governing relation for homogeneous substitutions for first-order odes",
-      "Identify the quantities in the identify the substitution step",
-      "Carry out the identify the substitution computation"
+      "Enunciar a relação que rege as substituições homogêneas para EDOs de primeira ordem",
+      "Identificar as grandezas na etapa de identificar a substituição",
+      "Executar o cálculo da etapa de identificar a substituição"
     ]
   },
   {
-    "label": "Transform the equation",
-    "section": "Transform the equation",
+    "label": "Transformar a equação",
+    "section": "Transformar a equação",
     "subgoals": [
-      "State the governing relation for homogeneous substitutions for first-order odes",
-      "Identify the quantities in the transform the equation step",
-      "Carry out the transform the equation computation"
+      "Enunciar a relação que rege as substituições homogêneas para EDOs de primeira ordem",
+      "Identificar as grandezas na etapa de transformar a equação",
+      "Executar o cálculo da etapa de transformar a equação"
     ]
   },
   {
-    "label": "Solve the separated equation",
-    "section": "Solve the separated equation",
+    "label": "Resolver a equação separada",
+    "section": "Resolver a equação separada",
     "subgoals": [
-      "State the governing relation for homogeneous substitutions for first-order odes",
-      "Identify the quantities in the solve the separated equation step",
-      "Carry out the solve the separated equation computation"
+      "Enunciar a relação que rege as substituições homogêneas para EDOs de primeira ordem",
+      "Identificar as grandezas na etapa de resolver a equação separada",
+      "Executar o cálculo da etapa de resolver a equação separada"
     ]
   }
 ]

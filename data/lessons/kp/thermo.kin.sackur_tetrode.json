@@ -1,29 +1,29 @@
 [
   {
-    "label": "Thermal de Broglie wavelength and quantum concentration",
-    "section": "Thermal de Broglie wavelength and quantum concentration",
+    "label": "Comprimento de onda térmico de de Broglie e concentração quântica",
+    "section": "Comprimento de onda térmico de de Broglie e concentração quântica",
     "subgoals": [
-      "Compute thermal de Broglie wavelength lambda_T = h / sqrt(2 pi m k_B T)",
-      "Evaluate quantum concentration n_Q = 1 / lambda_T^3 and single-particle Z_1 = V / lambda_T^3",
-      "Check the classical diluteness criterion n_num lambda_T^3 << 1"
+      "Calcular o comprimento de onda térmico de de Broglie lambda_T = h / sqrt(2 pi m k_B T)",
+      "Calcular a concentração quântica n_Q = 1 / lambda_T^3 e a função de partição de uma partícula Z_1 = V / lambda_T^3",
+      "Verificar o critério clássico de diluição n_num lambda_T^3 << 1"
     ]
   },
   {
-    "label": "Indistinguishable 1/N! factor and Gibbs paradox resolution",
-    "section": "Indistinguishable 1/N! factor and Gibbs paradox resolution",
+    "label": "Fator 1/N! de indistinguibilidade e resolução do paradoxo de Gibbs",
+    "section": "Fator $1/N!$ de indistinguibilidade e resolução do paradoxo de Gibbs",
     "subgoals": [
-      "Write Z_N = Z_1^N / N! = (V / lambda_T^3)^N / N! for N indistinguishable ideal gas atoms",
-      "Show why omitting 1/N! produces non-extensive entropy S(2V, 2N) != 2 S(V, N)",
-      "Verify that including 1/N! yields zero entropy of mixing for identical gases"
+      "Escrever Z_N = Z_1^N / N! = (V / lambda_T^3)^N / N! para N átomos indistinguíveis de um gás ideal",
+      "Mostrar por que omitir 1/N! produz uma entropia não extensiva S(2V, 2N) != 2 S(V, N)",
+      "Verificar que incluir 1/N! resulta em entropia de mistura nula para gases idênticos"
     ]
   },
   {
-    "label": "Sackur-Tetrode entropy and scaling with T, V and m",
-    "section": "Sackur-Tetrode entropy and scaling with T, V and m",
+    "label": "Entropia de Sackur-Tetrode e escala com T, V e m",
+    "section": "Entropia de Sackur-Tetrode e escala com T, V e m",
     "subgoals": [
-      "Evaluate the Sackur-Tetrode equation S = N k_B [ln((V/N) / lambda_T^3) + 5/2]",
-      "Compute chemical potential mu = k_B T ln(n_num lambda_T^3) for a classical ideal gas",
-      "Calculate entropy changes from mass, temperature or volume ratios using Sackur-Tetrode"
+      "Calcular a equação de Sackur-Tetrode S = N k_B [ln((V/N) / lambda_T^3) + 5/2]",
+      "Calcular o potencial químico mu = k_B T ln(n_num lambda_T^3) para um gás ideal clássico",
+      "Calcular variações de entropia a partir de razões de massa, temperatura ou volume usando Sackur-Tetrode"
     ]
   }
 ]

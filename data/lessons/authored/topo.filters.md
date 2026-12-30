@@ -1,19 +1,19 @@
-# Filters and ultrafilters
+# Filtros e ultrafiltros
 
-Filters and ultrafilters studies a filter records the sets that are large enough to contain a limit. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Filtros e ultrafiltros estuda como um filtro registra os conjuntos que são grandes o suficiente para conter um limite. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Principal filters
+## Filtros principais
 
-Principal filters starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Filtros principais parte dos objetos que definem o conceito. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Ultrafilters
+## Ultrafiltros
 
-Ultrafilters carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Ultrafiltros realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Convergence
+## Convergência
 
-Convergence interprets the result and checks it against the definition. Compare with a second example and state what the answer means in filters and ultrafilters.
+Convergência interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e declare o que a resposta significa em filtros e ultrafiltros.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

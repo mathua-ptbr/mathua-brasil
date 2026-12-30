@@ -1,29 +1,29 @@
 [
   {
-    "label": "The exponent of the unit group",
-    "section": "The exponent of the unit group",
+    "label": "O expoente do grupo de unidades",
+    "section": "O expoente do grupo de unidades",
     "subgoals": [
-      "Minimise k with a^k = 1",
-      "Divide Euler phi",
-      "Read the exponent as a group invariant"
+      "Minimizar k com a^k = 1",
+      "Dividir o phi de Euler",
+      "Ler o expoente como um invariante de grupo"
     ]
   },
   {
-    "label": "Worked: prime powers and products",
-    "section": "Worked: prime powers and products",
+    "label": "Resolvido: potências de primos e produtos",
+    "section": "Resolvido: potências de primos e produtos",
     "subgoals": [
-      "Compute lambda(8) = 2",
-      "Compute lambda(9) = 6",
-      "Take lcm(1,4) for lambda(10)"
+      "Calcular lambda(8) = 2",
+      "Calcular lambda(9) = 6",
+      "Tomar mmc(1,4) para lambda(10)"
     ]
   },
   {
     "label": "Carmichael versus Euler",
     "section": "Carmichael versus Euler",
     "subgoals": [
-      "Compare lambda(8) with phi(8)",
-      "See every odd square is 1 mod 8",
-      "Use lambda in RSA key construction"
+      "Comparar lambda(8) com phi(8)",
+      "Ver que todo quadrado ímpar é 1 módulo 8",
+      "Usar lambda na construção de chaves RSA"
     ]
   }
 ]

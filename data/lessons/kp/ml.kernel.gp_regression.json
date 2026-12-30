@@ -1,29 +1,29 @@
 [
   {
-    "label": "The posterior mean",
-    "section": "The posterior mean",
+    "label": "A média a posteriori",
+    "section": "A média a posteriori",
     "subgoals": [
-      "Build the kernel vector",
-      "Invert the regularised matrix",
-      "Combine the targets"
+      "Construir o vetor de kernel",
+      "Inverter a matriz regularizada",
+      "Combinar os alvos"
     ]
   },
   {
-    "label": "The posterior variance",
-    "section": "The posterior variance",
+    "label": "A variância a posteriori",
+    "section": "A variância a posteriori",
     "subgoals": [
-      "Subtract the quadratic form",
-      "Check the observation limit",
-      "Read the noise floor"
+      "Subtrair a forma quadrática",
+      "Verificar o limite de observação",
+      "Ler o piso de ruído"
     ]
   },
   {
-    "label": "The marginal likelihood",
-    "section": "The marginal likelihood",
+    "label": "A verossimilhança marginal",
+    "section": "A verossimilhança marginal",
     "subgoals": [
-      "Name the three terms",
-      "Tune the hyperparameters",
-      "Balance fit and complexity"
+      "Nomear os três termos",
+      "Ajustar os hiperparâmetros",
+      "Equilibrar ajuste e complexidade"
     ]
   }
 ]

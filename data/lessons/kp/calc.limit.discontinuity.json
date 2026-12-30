@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Sort into removable, jump, infinite",
-      "Compute left vs right limits",
-      "Preview (x^2-1)/(x-1) hole at x = 1"
+      "Classificar em removível, de salto, infinita",
+      "Calcular limites laterais à esquerda e à direita",
+      "Prévia de (x^2-1)/(x-1) com buraco em x = 1"
     ]
   },
   {
-    "label": "Recall of continuity",
-    "section": "Recall of continuity",
+    "label": "Revisão de continuidade",
+    "section": "Recordação de continuidade",
     "subgoals": [
-      "Recheck lim(x to a) vs f(a)",
-      "Name which equality fails",
-      "Test |x|/x at 0 for jump"
+      "Reverificar lim(x tendendo a a) versus f(a)",
+      "Nomear qual igualdade falha",
+      "Testar |x|/x em 0 para salto"
     ]
   },
   {
-    "label": "Removable discontinuity",
-    "section": "Removable discontinuity",
+    "label": "Descontinuidade removível",
+    "section": "Descontinuidade removível",
     "subgoals": [
-      "Cancel the hole factor (x-1)",
-      "Fill f(1) = 2 to repair",
-      "Confirm repaired function continuous"
+      "Cancelar o fator do buraco (x-1)",
+      "Definir f(1) = 2 para reparar",
+      "Confirmar que a função reparada é contínua"
     ]
   }
 ]

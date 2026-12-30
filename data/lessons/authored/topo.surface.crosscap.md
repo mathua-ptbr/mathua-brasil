@@ -1,21 +1,21 @@
-# The crosscap number
+# O número de crosscaps
 
-The crosscap number is the number of projective planes in a connected sum decomposition of a nonorientable surface. It plays the role that genus plays in the orientable classification.
+O número de crosscaps é o número de planos projetivos em uma decomposição em soma conexa de uma superfície não orientável. Ele desempenha o papel que o gênero desempenha na classificação orientável.
 
-## Euler characteristic
+## Característica de Euler
 
-A closed nonorientable surface with crosscap number \(k\) has \(\chi = 2 - k\). The sphere has crosscap number zero, the projective plane one and the Klein bottle two.
+Uma superfície não orientável fechada com número de crosscaps \(k\) tem \(\chi = 2 - k\). A esfera tem número de crosscaps zero, o plano projetivo um e a garrafa de Klein dois.
 
-## Recovering the number
+## Recuperando o número
 
-Given the Euler characteristic, \(k = 2 - \chi\). A nonorientable surface with \(\chi = -2\) is the connected sum of four projective planes.
+Dada a característica de Euler, \(k = 2 - \chi\). Uma superfície não orientável com \(\chi = -2\) é a soma conexa de quatro planos projetivos.
 
-## Sums and boundaries
+## Somas e fronteiras
 
-Crosscap numbers add under connected sum. A boundary circle lowers the Euler characteristic by one without changing the crosscap number.
+Os números de crosscaps se somam sob soma conexa. Um círculo de fronteira diminui a característica de Euler em uma unidade sem alterar o número de crosscaps.
 
-To check your understanding, subtract the crosscap number from two, solve for the crosscap number and add crosscap numbers.
+Para verificar sua compreensão, subtraia o número de crosscaps de dois, resolva para o número de crosscaps e some números de crosscaps.
 
-The crosscap number and the Euler characteristic determine each other for closed nonorientable surfaces.
+O número de crosscaps e a característica de Euler determinam-se mutuamente para superfícies não orientáveis fechadas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

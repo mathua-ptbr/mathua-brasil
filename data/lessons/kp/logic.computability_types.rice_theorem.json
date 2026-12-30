@@ -1,29 +1,29 @@
 [
   {
-    "label": "Semantic properties and extensional equivalence",
-    "section": "Semantic properties and extensional equivalence",
+    "label": "Propriedades semânticas e equivalência extensional",
+    "section": "Propriedades semânticas e equivalência extensional",
     "subgoals": [
-      "Test whether an index property is extensional by checking invariance under equality of partial functions",
-      "Define the Rice transition program T(e,x) that runs phi_e(x) and then behaves as a fixed program b",
-      "Derive a decision procedure for the halting problem from a decider for a nontrivial extensional set"
+      "Testar se uma propriedade de índices é extensional verificando a invariância sob igualdade de funções parciais",
+      "Definir o programa de transição de Rice T(e,x) que executa phi_e(x) e depois se comporta como um programa fixo b",
+      "Deduzir um procedimento de decisão para o problema da parada a partir de um decisor para um conjunto extensional não trivial"
     ]
   },
   {
-    "label": "Consequence for recursively enumerable sets and index sets",
-    "section": "Consequence for recursively enumerable sets and index sets",
+    "label": "Consequência para conjuntos recursivamente enumeráveis e conjuntos de índices",
+    "section": "Consequência para conjuntos recursivamente enumeráveis e conjuntos de índices",
     "subgoals": [
-      "Count behavior classes and the unions of classes that define extensional properties",
-      "Give examples of semantic properties that are r.e. and explain why Rice's theorem still allows them",
-      "Distinguish decidable syntactic properties from undecidable semantic properties of programs"
+      "Contar classes de comportamento e as uniões de classes que definem propriedades extensionais",
+      "Dar exemplos de propriedades semânticas que são r.e. e explicar por que o teorema de Rice ainda as permite",
+      "Distinguir propriedades sintáticas decidíveis de propriedades semânticas indecidíveis de programas"
     ]
   },
   {
-    "label": "Index sets, padding and syntactic versus semantic properties",
-    "section": "Index sets, padding and syntactic versus semantic properties",
+    "label": "Conjuntos de índices, padding e propriedades sintáticas versus semânticas",
+    "section": "Conjuntos de índices, padding e propriedades sintáticas versus semânticas",
     "subgoals": [
-      "Use the padding lemma to produce infinitely many indices of the same partial recursive function",
-      "Construct a decidable index set that is not extensional to show the necessity of the extensionality hypothesis",
-      "Apply the s-m-n theorem to build the computable map g(e,x) used in Rice's proof"
+      "Usar o lema do padding para produzir infinitos índices da mesma função recursiva parcial",
+      "Construir um conjunto de índices decidível que não é extensional para mostrar a necessidade da hipótese de extensionalidade",
+      "Aplicar o teorema s-m-n para construir a aplicação computável g(e,x) usada na prova de Rice"
     ]
   }
 ]

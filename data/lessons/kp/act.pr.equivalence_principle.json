@@ -1,29 +1,29 @@
 [
   {
-    "label": "Net level annual premium for whole-life insurance",
-    "section": "Net level annual premium for whole-life insurance",
+    "label": "Prêmio anual líquido nivelado para seguro de vida inteira",
+    "section": "Prêmio líquido anual nivelado para seguro de vida inteira",
     "subgoals": [
-      "Set $P\\ddot a_x=B A_x$ and solve for the whole-life net premium",
-      "Compute a level whole-life premium for given face amount and factors",
-      "Check that premium times annuity-due returns the benefit value"
+      "Montar $P\\ddot a_x=B A_x$ e resolver para o prêmio líquido de vida inteira",
+      "Calcular um prêmio nivelado de vida inteira para um capital segurado e fatores dados",
+      "Verificar que o prêmio multiplicado pela renda antecipada retorna o valor do benefício"
     ]
   },
   {
-    "label": "Net premium for term insurance",
-    "section": "Net premium for term insurance",
+    "label": "Prêmio líquido para seguro temporário",
+    "section": "Prêmio líquido para seguro temporário",
     "subgoals": [
-      "Match the term insurance value with the temporary annuity-due",
-      "Compute a term premium without using whole-life annuity factors",
-      "Identify the funding shortfall from using a longer annuity-due"
+      "Igualar o valor do seguro temporário à renda antecipada temporária",
+      "Calcular um prêmio temporário sem usar fatores de renda de vida inteira",
+      "Identificar a insuficiência de recursos por usar uma renda antecipada mais longa"
     ]
   },
   {
-    "label": "Net premium with limited premium payment period",
-    "section": "Net premium with limited premium payment period",
+    "label": "Prêmio líquido com período limitado de pagamento de prêmios",
+    "section": "Prêmio líquido com período limitado de pagamento de prêmios",
     "subgoals": [
-      "Use the limited-premium equation $P\\ddot a_{x:\\overline{h}|}=B A_x$",
-      "Compare limited-premium and whole-life level premiums",
-      "Explain why a shorter premium period raises the annual premium"
+      "Usar a equação de prêmio limitado $P\\ddot a_{x:\\overline{h}|}=B A_x$",
+      "Comparar prêmios nivelados de prêmio limitado e de vida inteira",
+      "Explicar por que um período de pagamento mais curto eleva o prêmio anual"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Termwise Differentiation and Integration
+# Diferenciação e Integração Termo a Termo
 
-Inside the interval of convergence, a power series can be differentiated and integrated one term at a time. The new series keeps the same radius of convergence.
+Dentro do intervalo de convergência, uma série de potências pode ser diferenciada e integrada termo a termo. A nova série mantém o mesmo raio de convergência.
 
-## Differentiating a power series
+## Diferenciando uma série de potências
 
-If \(f(x)=\sum a_n x^n\), then \(f'(x)=\sum n a_n x^{n-1}\) inside the interval of convergence. The constant term disappears, and the coefficient of \(x^{n-1}\) becomes \(n a_n\).
+Se \(f(x)=\sum a_n x^n\), então \(f'(x)=\sum n a_n x^{n-1}\) dentro do intervalo de convergência. O termo constante desaparece, e o coeficiente de \(x^{n-1}\) torna-se \(n a_n\).
 
-For \(f(x)=1+x+2x^2+3x^3\), the derivative is \(1+4x+9x^2\). The coefficient of \(x^2\) in the derivative is 9, which is three times the coefficient of \(x^3\) in the original series.
+Para \(f(x)=1+x+2x^2+3x^3\), a derivada é \(1+4x+9x^2\). O coeficiente de \(x^2\) na derivada é 9, que é três vezes o coeficiente de \(x^3\) na série original.
 
-## Integrating a power series
+## Integrando uma série de potências
 
-Termwise integration gives \(\int f(x)\,dx=C+\sum a_n x^{n+1}/(n+1)\). The coefficient of \(x^{n+1}\) is \(a_n/(n+1)\). The constant of integration is chosen by the initial condition.
+A integração termo a termo fornece \(\int f(x)\,dx=C+\sum a_n x^{n+1}/(n+1)\). O coeficiente de \(x^{n+1}\) é \(a_n/(n+1)\). A constante de integração é escolhida pela condição inicial.
 
-For \(f(x)=1+2x+3x^2\), the antiderivative with value zero at the origin is \(x+x^2+x^3\). The coefficient of \(x^3\) is one, which is the original coefficient 3 divided by 3.
+Para \(f(x)=1+2x+3x^2\), a primitiva com valor zero na origem é \(x+x^2+x^3\). O coeficiente de \(x^3\) é um, que é o coeficiente original 3 dividido por 3.
 
-## When termwise operations are valid
+## Quando as operações termo a termo são válidas
 
-Termwise differentiation and integration are valid inside the interval of convergence because the series converges uniformly on every closed subinterval there. The radius of convergence does not change under either operation.
+A diferenciação e a integração termo a termo são válidas dentro do intervalo de convergência porque a série converge uniformemente em todo subintervalo fechado ali. O raio de convergência não muda sob nenhuma das duas operações.
 
-Endpoints require separate checking. A series may converge at an endpoint while its derivative diverges there, or the integrated series may converge at a point where the original did not. Always test endpoints with the original and the new series.
+Os extremos exigem verificação separada. Uma série pode convergir em um extremo enquanto sua derivada diverge ali, ou a série integrada pode convergir em um ponto onde a original não convergia. Sempre teste os extremos com a série original e com a nova série.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kelvin circulation conservation under area change",
-    "section": "Kelvin circulation conservation under area change",
+    "label": "Conservação da circulação de Kelvin sob variação de área",
+    "section": "Conservação da circulação de Kelvin sob variação de área",
     "subgoals": [
-      "State Kelvin's circulation theorem and its barotropic inviscid assumptions",
-      "Apply constant circulation omega times area to compute new vorticity",
-      "Explain why contraction amplifies vorticity magnitude"
+      "Enunciar o teorema da circulação de Kelvin e suas hipóteses barotrópica e não viscosa",
+      "Aplicar circulação constante igual a ômega vezes área para calcular a nova vorticidade",
+      "Explicar por que a contração amplifica o módulo da vorticidade"
     ]
   },
   {
-    "label": "Helmholtz vortex tube stretching",
-    "section": "Helmholtz vortex tube stretching",
+    "label": "Estiramento de tubo de vórtice de Helmholtz",
+    "section": "Estiramento de tubo de vórtice de Helmholtz",
     "subgoals": [
-      "State Helmholtz vortex line and vortex tube theorems",
-      "Compute vorticity amplification from axial vortex stretching",
-      "Combine volume conservation with circulation conservation for a stretching tube"
+      "Enunciar os teoremas de Helmholtz das linhas de vórtice e dos tubos de vórtice",
+      "Calcular a amplificação da vorticidade a partir do estiramento axial do vórtice",
+      "Combinar a conservação de volume com a conservação de circulação para um tubo em estiramento"
     ]
   },
   {
-    "label": "Baroclinic generation of circulation",
-    "section": "Baroclinic generation of circulation",
+    "label": "Geração baroclínica de circulação",
+    "section": "Geração baroclínica de circulação",
     "subgoals": [
-      "Derive the baroclinic source term in Kelvin's theorem",
-      "Compute circulation generation from misaligned density and pressure gradients",
-      "Explain why barotropic flow has zero baroclinic vorticity production"
+      "Deduzir o termo fonte baroclínico no teorema de Kelvin",
+      "Calcular a geração de circulação a partir de gradientes de densidade e pressão desalinhados",
+      "Explicar por que o escoamento barotrópico tem produção baroclínica de vorticidade nula"
     ]
   }
 ]

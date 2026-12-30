@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and regular distributions",
-    "section": "Definition and regular distributions",
+    "label": "Definição e distribuições regulares",
+    "section": "Definição e distribuições regulares",
     "subgoals": [
-      "State the continuity estimate defining a distribution",
-      "Evaluate delta combinations on polynomial test functions",
-      "Prove that a locally integrable function defines a distribution"
+      "Enunciar a estimativa de continuidade que define uma distribuição",
+      "Calcular combinações de deltas em funções teste polinomiais",
+      "Provar que uma função localmente integrável define uma distribuição"
     ]
   },
   {
-    "label": "Order, multi-index derivatives and support",
-    "section": "Order, multi-index derivatives and support",
+    "label": "Ordem, derivadas de multi-índice e suporte",
+    "section": "Ordem, derivadas de multi-índice e suporte",
     "subgoals": [
-      "Define the order of a distribution and of a multi-index derivative of delta",
-      "Compute total order from a multi-index in R^n",
-      "Determine the support of a finite combination of delta distributions"
+      "Definir a ordem de uma distribuição e de uma derivada de multi-índice do delta",
+      "Calcular a ordem total a partir de um multi-índice em R^n",
+      "Determinar o suporte de uma combinação finita de distribuições delta"
     ]
   },
   {
-    "label": "Operations on distributions",
-    "section": "Operations on distributions",
+    "label": "Operações com distribuições",
+    "section": "Operações sobre distribuições",
     "subgoals": [
-      "Differentiate a distribution by transferring the derivative to the test function",
-      "Apply the product rule for smooth multipliers",
-      "Explain why a product of two delta distributions is undefined"
+      "Derivar uma distribuição transferindo a derivada para a função teste",
+      "Aplicar a regra do produto para multiplicadores suaves",
+      "Explicar por que o produto de duas distribuições delta é indefinido"
     ]
   }
 ]

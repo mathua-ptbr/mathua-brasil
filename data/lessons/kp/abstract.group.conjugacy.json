@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting classes",
-    "section": "Counting classes",
+    "label": "Contagem de classes",
+    "section": "Contagem de classes",
     "subgoals": [
-      "Count partitions",
-      "Match cycle types",
-      "Use the class equation"
+      "Contar partições",
+      "Identificar tipos de ciclo",
+      "Usar a equação de classe"
     ]
   },
   {
-    "label": "Dihedral classes",
-    "section": "Dihedral classes",
+    "label": "Classes diedrais",
+    "section": "Classes no grupo diedral",
     "subgoals": [
-      "Separate rotations",
-      "Count reflection classes",
-      "Check parity"
+      "Separar rotações",
+      "Contar classes de reflexão",
+      "Verificar paridade"
     ]
   },
   {
-    "label": "Abelian case",
-    "section": "Abelian case",
+    "label": "Caso abeliano",
+    "section": "Caso abeliano",
     "subgoals": [
-      "Identify singletons",
-      "Count elements",
-      "Relate to characters"
+      "Identificar classes unitárias",
+      "Contar elementos",
+      "Relacionar com caracteres"
     ]
   }
 ]

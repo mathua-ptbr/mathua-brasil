@@ -1,29 +1,29 @@
 [
   {
-    "label": "Approximation by continuous functions",
-    "section": "Approximation by continuous functions",
+    "label": "Aproximação por funções contínuas",
+    "section": "Aproximação por funções contínuas",
     "subgoals": [
-      "Approximate a measurable function",
-      "Control the sup error",
-      "Use Tietze extension"
+      "Aproximar uma função mensurável",
+      "Controlar o erro do supremo",
+      "Usar a extensão de Tietze"
     ]
   },
   {
-    "label": "Closed sets",
-    "section": "Closed sets",
+    "label": "Conjuntos fechados",
+    "section": "Conjuntos fechados",
     "subgoals": [
-      "Remove a small open set",
-      "Restrict to the closed remainder",
-      "Check continuity on the remainder"
+      "Remover um conjunto aberto pequeno",
+      "Restringir ao restante fechado",
+      "Verificar a continuidade no restante"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Approximate in measure",
-      "Compare with the density of continuous functions",
-      "Apply to bounded measurable functions"
+      "Aproximar em medida",
+      "Comparar com a densidade das funções contínuas",
+      "Aplicar a funções mensuráveis limitadas"
     ]
   }
 ]

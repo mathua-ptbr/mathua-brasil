@@ -1,29 +1,29 @@
 [
   {
-    "label": "AWGN channel model and capacity",
-    "section": "AWGN channel model and capacity",
+    "label": "Modelo de canal AWGN e capacidade",
+    "section": "Modelo do canal AWGN e capacidade",
     "subgoals": [
-      "State the definition and hypotheses for AWGN channel model and capacity",
-      "Work through the derivation or bound in AWGN channel model and capacity",
-      "Apply AWGN channel model and capacity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do modelo de canal AWGN e capacidade",
+      "Desenvolver a dedução ou o limitante do modelo de canal AWGN e capacidade",
+      "Aplicar o modelo de canal AWGN e capacidade a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Signal-to-noise ratio and spectral efficiency",
-    "section": "Signal-to-noise ratio and spectral efficiency",
+    "label": "Relação sinal-ruído e eficiência espectral",
+    "section": "Relação sinal-ruído e eficiência espectral",
     "subgoals": [
-      "State the definition and hypotheses for Signal-to-noise ratio and spectral efficiency",
-      "Work through the derivation or bound in Signal-to-noise ratio and spectral efficiency",
-      "Apply Signal-to-noise ratio and spectral efficiency to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da relação sinal-ruído e eficiência espectral",
+      "Desenvolver a dedução ou o limitante da relação sinal-ruído e eficiência espectral",
+      "Aplicar a relação sinal-ruído e eficiência espectral a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Required SNR and operating points",
-    "section": "Required SNR and operating points",
+    "label": "SNR necessária e pontos de operação",
+    "section": "SNR necessário e pontos de operação",
     "subgoals": [
-      "State the definition and hypotheses for Required SNR and operating points",
-      "Work through the derivation or bound in Required SNR and operating points",
-      "Apply Required SNR and operating points to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da SNR necessária e pontos de operação",
+      "Desenvolver a dedução ou o limitante da SNR necessária e pontos de operação",
+      "Aplicar a SNR necessária e pontos de operação a um exemplo finito concreto"
     ]
   }
 ]

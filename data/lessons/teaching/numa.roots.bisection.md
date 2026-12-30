@@ -1,15 +1,15 @@
-# The Bisection Method
+# O Método da Bissecção
 
-**Bisection:** repeatedly halve an interval that contains a sign change of the function, keeping the half whose endpoints still bracket a root.
+**Bissecção:** dividir repetidamente pela metade um intervalo que contém uma mudança de sinal da função, mantendo a metade cujos extremos ainda delimitam uma raiz.
 
-## Halving a bracket
+## Dividindo um intervalo pela metade
 
-If a continuous function has opposite signs at two points, it has a root between them. Evaluating the midpoint decides which half still brackets a root, and the interval is replaced by that half. Each step halves the uncertainty in the location of the root, so the width falls by a factor of two every time.
+Se uma função contínua tem sinais opostos em dois pontos, ela tem uma raiz entre eles. Calcular o ponto médio decide qual metade ainda delimita uma raiz, e o intervalo é substituído por essa metade. Cada passo reduz pela metade a incerteza na localização da raiz, de modo que a largura cai por um fator de dois a cada vez.
 
-## Worked: counting the steps
+## Resolvido: contando os passos
 
-Starting from an interval of width eight, each bisection halves the width. To bring the width down to one half, the ratio is sixteen, and the base-two logarithm of sixteen is four, so four steps suffice. In general the number of steps is the smallest integer at least as large as the logarithm base two of the starting width divided by the tolerance.
+Partindo de um intervalo de largura oito, cada bissecção reduz a largura pela metade. Para levar a largura até um meio, a razão é dezesseis, e o logaritmo na base dois de dezesseis é quatro, então quatro passos bastam. Em geral, o número de passos é o menor inteiro maior ou igual ao logaritmo na base dois da largura inicial dividida pela tolerância.
 
-## Strengths and limits
+## Pontos fortes e limitações
 
-Bisection always converges when the initial bracket is valid, and its error bound is known in advance. It uses only the sign of the function, so it needs no derivative and cannot diverge. Its price is speed: it discards the size of the function values, so it converges linearly and slowly compared with methods that use them.
+A bissecção sempre converge quando o intervalo inicial é válido, e seu limitante de erro é conhecido de antemão. Ela usa apenas o sinal da função, portanto não precisa de derivada e não pode divergir. Seu preço é a velocidade: ela descarta o valor numérico das imagens da função, então converge linearmente e devagar em comparação com métodos que os utilizam.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Law of mass action for elementary reactions",
-    "section": "Law of mass action for elementary reactions",
+    "label": "Lei da ação das massas para reações elementares",
+    "section": "Lei da ação das massas para reações elementares",
     "subgoals": [
-      "Write the mass-action rate k[A][B] and the corresponding ODEs",
-      "State how stoichiometric coefficients set signs and multipliers",
-      "Determine units of k from reaction order"
+      "Escrever a taxa de ação das massas k[A][B] e as EDOs correspondentes",
+      "Explicar como os coeficientes estequiométricos determinam sinais e multiplicadores",
+      "Determinar as unidades de k a partir da ordem da reação"
     ]
   },
   {
-    "label": "Reversible first-order equilibrium",
-    "section": "Reversible first-order equilibrium",
+    "label": "Equilíbrio reversível de primeira ordem",
+    "section": "Equilíbrio reversível de primeira ordem",
     "subgoals": [
-      "Derive [B]=k1 A0/(k1+k2) from the equilibrium ratio and conservation",
-      "Solve for the relaxation rate k1+k2",
-      "Find the equilibrium ratio k1/k2 from detailed balance"
+      "Deduzir [B]=k1 A0/(k1+k2) a partir da razão de equilíbrio e da conservação",
+      "Resolver para a taxa de relaxação k1+k2",
+      "Encontrar a razão de equilíbrio k1/k2 a partir do balanço detalhado"
     ]
   },
   {
-    "label": "Second-order decay kinetics",
-    "section": "Second-order decay kinetics",
+    "label": "Cinética de decaimento de segunda ordem",
+    "section": "Cinética de decaimento de segunda ordem",
     "subgoals": [
-      "Integrate dA/dt=-kA^2 to obtain A(t)=A0/(1+kA0t)",
-      "Show the half-life is 1/(k A0) and depends on concentration",
-      "Remember the stoichiometric factor when two A molecules react"
+      "Integrar dA/dt=-kA^2 para obter A(t)=A0/(1+kA0t)",
+      "Mostrar que a meia-vida é 1/(k A0) e depende da concentração",
+      "Lembrar o fator estequiométrico quando duas moléculas de A reagem"
     ]
   }
 ]

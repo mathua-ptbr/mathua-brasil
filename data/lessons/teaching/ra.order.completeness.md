@@ -1,15 +1,15 @@
-# The Completeness Axiom
+# O Axioma da Completude
 
-**Completeness:** the axiom that every nonempty set of real numbers bounded above has a least upper bound in the reals; it is the property that separates the reals from the rationals.
+**Completude:** o axioma que afirma que todo conjunto não vazio de números reais limitado superiormente tem um supremo nos reais; é a propriedade que separa os reais dos racionais.
 
-## The axiom
+## O axioma
 
-An ordered field can satisfy the arithmetic and order axioms and still be full of gaps. The completeness axiom closes every gap at once: it asserts that any nonempty set bounded above has a supremum that is itself a real number. Together with the ordered-field axioms this pins the reals down uniquely. Completeness is not a theorem about arithmetic; it is the extra assumption that makes the real line a continuum rather than a dense collection of holes.
+Um corpo ordenado pode satisfazer os axiomas da aritmética e da ordem e ainda assim estar cheio de lacunas. O axioma da completude fecha todas as lacunas de uma só vez: ele afirma que qualquer conjunto não vazio limitado superiormente tem um supremo que é, ele próprio, um número real. Juntamente com os axiomas de corpo ordenado, isso determina os reais de forma única. A completude não é um teorema sobre aritmética; é a suposição adicional que faz da reta real um contínuo, em vez de uma coleção densa de buracos.
 
-## Why the rationals fail
+## Por que os racionais falham
 
-The rationals are an ordered field, but they are not complete. Consider the set of rationals whose square is less than two. It is nonempty and bounded above, because every element is less than two. If it had a rational supremum that supremum would have to square to two, and no rational number does. So the set is bounded above but has no least upper bound inside the rationals. The missing bound is the square root of two, and its absence is the gap that completeness fills.
+Os racionais formam um corpo ordenado, mas não são completos. Considere o conjunto dos racionais cujo quadrado é menor que dois. Ele é não vazio e limitado superiormente, pois todo elemento é menor que dois. Se ele tivesse um supremo racional, esse supremo teria de ter quadrado igual a dois, e nenhum número racional tem essa propriedade. Logo, o conjunto é limitado superiormente, mas não tem menor cota superior dentro dos racionais. A cota que falta é a raiz quadrada de dois, e sua ausência é a lacuna que a completude preenche.
 
-## Equivalent formulations
+## Formulações equivalentes
 
-Completeness can be stated in several equivalent ways. It is equivalent to the nested interval property, to the convergence of every bounded monotone sequence, to the Bolzano-Weierstrass theorem, and to the statement that every Cauchy sequence of reals converges. Each formulation is a different face of the same single assumption, and any one of them may be taken as the axiom and the rest proved. This is why a proof may cite the bounded monotone theorem when it really needs completeness.
+A completude pode ser enunciada de várias maneiras equivalentes. Ela é equivalente à propriedade dos intervalos encaixantes, à convergência de toda sequência monótona limitada, ao teorema de Bolzano-Weierstrass e ao enunciado de que toda sequência de Cauchy de reais converge. Cada formulação é uma face diferente da mesma suposição única, e qualquer uma delas pode ser tomada como axioma, com as demais sendo demonstradas. É por isso que uma demonstração pode invocar o teorema da sequência monótona limitada quando, na verdade, precisa da completude.

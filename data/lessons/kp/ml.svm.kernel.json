@@ -1,29 +1,29 @@
 [
   {
-    "label": "From inner products to kernels",
-    "section": "From inner products to kernels",
+    "label": "Dos produtos internos aos kernels",
+    "section": "De produtos internos a kernels",
     "subgoals": [
-      "Explain the main idea of from inner products to kernels",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal de dos produtos internos aos kernels",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Common kernels",
-    "section": "Common kernels",
+    "label": "Kernels comuns",
+    "section": "Kernels comuns",
     "subgoals": [
-      "Explain the main idea of common kernels",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal de kernels comuns",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Kernel matrices",
-    "section": "Kernel matrices",
+    "label": "Matrizes de kernel",
+    "section": "Matrizes de kernel",
     "subgoals": [
-      "Explain the main idea of kernel matrices",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal de matrizes de kernel",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

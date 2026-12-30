@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the Bessel order",
-    "section": "Identify the Bessel order",
+    "label": "Identificar a ordem da função de Bessel",
+    "section": "Identifique a ordem de Bessel",
     "subgoals": [
-      "State the governing relation for bessel functions",
-      "Identify the quantities in the identify the bessel order step",
-      "Carry out the identify the bessel order computation"
+      "Enunciar a relação que rege as funções de Bessel",
+      "Identificar as grandezas na etapa de identificar a ordem da função de Bessel",
+      "Executar o cálculo de identificar a ordem da função de Bessel"
     ]
   },
   {
-    "label": "Use the recurrence",
-    "section": "Use the recurrence",
+    "label": "Usar a recorrência",
+    "section": "Use a recorrência",
     "subgoals": [
-      "State the governing relation for bessel functions",
-      "Identify the quantities in the use the recurrence step",
-      "Carry out the use the recurrence computation"
+      "Enunciar a relação que rege as funções de Bessel",
+      "Identificar as grandezas na etapa de usar a recorrência",
+      "Executar o cálculo de usar a recorrência"
     ]
   },
   {
-    "label": "Evaluate a Bessel value",
-    "section": "Evaluate a Bessel value",
+    "label": "Calcular o valor de uma função de Bessel",
+    "section": "Calcule um valor de Bessel",
     "subgoals": [
-      "State the governing relation for bessel functions",
-      "Identify the quantities in the evaluate a bessel value step",
-      "Carry out the evaluate a bessel value computation"
+      "Enunciar a relação que rege as funções de Bessel",
+      "Identificar as grandezas na etapa de calcular o valor de uma função de Bessel",
+      "Executar o cálculo de calcular o valor de uma função de Bessel"
     ]
   }
 ]

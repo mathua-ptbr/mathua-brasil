@@ -1,25 +1,25 @@
-# Policy Gradients
+# Gradientes de Política
 
-**Policy gradient:** For a parameterized policy $\pi_\theta$, ascend $\nabla_\theta J = \mathbb{E}[G_t \nabla\log\pi_\theta(a|s)]$ (REINFORCE): weight each action's score gradient by its Monte Carlo return $G_t$. On-policy, unbiased, and high-variance without a baseline.
+**Gradiente de política:** Para uma política parametrizada $\pi_\theta$, ascenda $\nabla_\theta J = \mathbb{E}[G_t \nabla\log\pi_\theta(a|s)]$ (REINFORCE): pondere o gradiente de score de cada ação pelo seu retorno de Monte Carlo $G_t$. É on-policy, não enviesado e de alta variância sem uma linha de base.
 
-## Worked: one REINFORCE step
+## Resolvido: um passo de REINFORCE
 
-Take learning rate $\alpha = 0.1$, return $G_t = 4$, score gradient $\nabla\log\pi = 0.5$:
-1. Scale return by gradient: $4\cdot 0.5 = 2$, good outcomes push the action up.
-2. Scale by the rate: $0.1\cdot 2 = 0.2$.
-3. Update: $\theta \leftarrow \theta + 0.2$, raising the probability of an action that returned 4.
+Tome a taxa de aprendizado $\alpha = 0,1$, retorno $G_t = 4$, gradiente de score $\nabla\log\pi = 0,5$:
+1. Escale o retorno pelo gradiente: $4\cdot 0,5 = 2$, bons resultados empurram a ação para cima.
+2. Escale pela taxa: $0,1\cdot 2 = 0,2$.
+3. Atualize: $\theta \leftarrow \theta + 0,2$, aumentando a probabilidade de uma ação que retornou 4.
 
-So REINFORCE is reward-weighted imitation of the agent's own behavior: repeat what worked, in proportion to how well it worked.
+Assim, REINFORCE é uma imitação ponderada pela recompensa do próprio comportamento do agente: repita o que funcionou, na proporção de quão bem funcionou.
 
-## Worked: subtracting a baseline
+## Resolvido: subtraindo uma linha de base
 
-Take state value $V = 5$ with action values $Q = 7$ and $Q = 3$:
-1. Advantages: $7 - 5 = 2$ for the good action, $3 - 5 = -2$ for the bad one.
-2. The update now pushes actions relative to average, above-average up, below-average down, instead of pushing everything up by its raw return.
-3. The baseline adds no bias (it does not depend on the action) but cuts variance: learning no longer swings with the state's intrinsic goodness.
+Tome o valor do estado $V = 5$ com valores de ação $Q = 7$ e $Q = 3$:
+1. Vantagens: $7 - 5 = 2$ para a boa ação, $3 - 5 = -2$ para a ruim.
+2. A atualização agora empurra as ações em relação à média, acima da média para cima, abaixo da média para baixo, em vez de empurrar tudo para cima pelo seu retorno bruto.
+3. A linha de base não adiciona viés (ela não depende da ação), mas reduz a variância: o aprendizado não oscila mais com a bondade intrínseca do estado.
 
-So advantage $A = Q - V$ centers the signal: the baseline absorbs luck of the state, the residual judges the action.
+Assim, a vantagem $A = Q - V$ centra o sinal: a linha de base absorve a sorte do estado, o resíduo julga a ação.
 
-## When gradients need structure
+## Quando os gradientes precisam de estrutura
 
-Raw REINFORCE on long episodes drowns in variance; actor-critic methods learn the baseline (critic) alongside the policy (actor), and PPO clips the surrogate objective to stay near the current policy. Add entropy bonuses to keep exploration alive, pure exploitation collapses early.
+O REINFORCE puro em episódios longos se afoga em variância; métodos ator-crítico aprendem a linha de base (crítico) junto com a política (ator), e o PPO limita o objetivo substituto para permanecer próximo da política atual. Adicione bônus de entropia para manter a exploração viva; a pura explotação colapsa cedo.

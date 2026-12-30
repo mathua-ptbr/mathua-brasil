@@ -1,29 +1,29 @@
 [
   {
-    "label": "The iteration",
-    "section": "The iteration",
+    "label": "A iteração",
+    "section": "A iteração",
     "subgoals": [
-      "Take the gradient step",
-      "Apply the proximal operator",
-      "Evaluate the objective"
+      "Dar o passo do gradiente",
+      "Aplicar o operador proximal",
+      "Calcular o valor da função objetivo"
     ]
   },
   {
-    "label": "The step size",
-    "section": "The step size",
+    "label": "O tamanho do passo",
+    "section": "O tamanho do passo",
     "subgoals": [
-      "Bound the step",
-      "Test a large step",
-      "Choose a safe one"
+      "Limitar o passo",
+      "Testar um passo grande",
+      "Escolher um passo seguro"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Check descent",
-      "Read the rate",
-      "Stop at a tolerance"
+      "Verificar a descida",
+      "Ler a taxa",
+      "Parar em uma tolerância"
     ]
   }
 ]

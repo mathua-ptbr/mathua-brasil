@@ -1,29 +1,29 @@
 [
   {
-    "label": "Michaelis-Menten mechanism and QSSA",
-    "section": "Michaelis-Menten mechanism and QSSA",
+    "label": "Mecanismo de Michaelis-Menten e QSSA",
+    "section": "Mecanismo de Michaelis-Menten e a QSSA",
     "subgoals": [
-      "Write the mass-action ODE for [ES] and impose d[ES]/dt=0",
-      "Solve for [ES] and identify Km=(k_{-1}+k_2)/k_1 and Vmax=k_2 E_T",
-      "State the excess-substrate condition for the QSSA to hold"
+      "Escrever a EDO de ação das massas para [ES] e impor d[ES]/dt=0",
+      "Resolver para [ES] e identificar Km=(k_{-1}+k_2)/k_1 e Vmax=k_2 E_T",
+      "Enunciar a condição de excesso de substrato para que a QSSA seja válida"
     ]
   },
   {
-    "label": "Velocity law and substrate saturation",
-    "section": "Velocity law and substrate saturation",
+    "label": "Lei de velocidade e saturação pelo substrato",
+    "section": "Lei de velocidade e saturação pelo substrato",
     "subgoals": [
-      "Evaluate v=Vmax S/(Km+S) and the half-saturation point S=Km",
-      "Identify first-order and zero-order regimes at low and high substrate",
-      "Interpret Vmax/Km as low-substrate catalytic efficiency"
+      "Calcular v=Vmax S/(Km+S) e o ponto de meia saturação S=Km",
+      "Identificar os regimes de primeira ordem e de ordem zero em substrato baixo e alto",
+      "Interpretar Vmax/Km como eficiência catalítica em substrato baixo"
     ]
   },
   {
-    "label": "Inverting the velocity law for Km",
-    "section": "Inverting the velocity law for Km",
+    "label": "Inverter a lei de velocidade para obter Km",
+    "section": "Invertendo a lei de velocidade para obter Km",
     "subgoals": [
-      "Rearrange v=Vmax S/(Km+S) to express Km from Vmax, v and S",
-      "Use f=v/Vmax to find S=Km f/(1-f)",
-      "Recognize non-identifiability when v equals Vmax"
+      "Reorganizar v=Vmax S/(Km+S) para expressar Km em função de Vmax, v e S",
+      "Usar f=v/Vmax para encontrar S=Km f/(1-f)",
+      "Reconhecer a não identificabilidade quando v é igual a Vmax"
     ]
   }
 ]

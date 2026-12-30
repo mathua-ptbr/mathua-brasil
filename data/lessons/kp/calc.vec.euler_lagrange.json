@@ -1,29 +1,29 @@
 [
   {
-    "label": "Functional derivative",
-    "section": "Functional derivative",
+    "label": "Derivada funcional",
+    "section": "Derivada funcional",
     "subgoals": [
-      "Write the governing relation for the euler-lagrange equation",
-      "Substitute the given values in the functional derivative step",
-      "Simplify and state the functional derivative result"
+      "Escreva a relação que rege a equação de Euler-Lagrange",
+      "Substitua os valores dados na etapa da derivada funcional",
+      "Simplifique e apresente o resultado da derivada funcional"
     ]
   },
   {
-    "label": "Solving the equation",
-    "section": "Solving the equation",
+    "label": "Resolução da equação",
+    "section": "Resolvendo a equação",
     "subgoals": [
-      "Write the governing relation for the euler-lagrange equation",
-      "Substitute the given values in the solving the equation step",
-      "Simplify and state the solving the equation result"
+      "Escreva a relação que rege a equação de Euler-Lagrange",
+      "Substitua os valores dados na etapa de resolução da equação",
+      "Simplifique e apresente o resultado da resolução da equação"
     ]
   },
   {
-    "label": "Straight-line check",
-    "section": "Straight-line check",
+    "label": "Verificação da reta",
+    "section": "Verificação da reta",
     "subgoals": [
-      "Write the governing relation for the euler-lagrange equation",
-      "Substitute the given values in the straight-line check step",
-      "Simplify and state the straight-line check result"
+      "Escreva a relação que rege a equação de Euler-Lagrange",
+      "Substitua os valores dados na etapa de verificação da reta",
+      "Simplifique e apresente o resultado da verificação da reta"
     ]
   }
 ]

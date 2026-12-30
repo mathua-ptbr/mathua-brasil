@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prime divisibility",
-    "section": "Prime divisibility",
+    "label": "Divisibilidade por primo",
+    "section": "Divisibilidade por um primo",
     "subgoals": [
-      "State the relation behind eisenstein's criterion",
-      "Identify the data in prime divisibility",
-      "Carry out the prime divisibility step"
+      "Enunciar a relação por trás do critério de Eisenstein",
+      "Identificar os dados na divisibilidade por primo",
+      "Executar a etapa de divisibilidade por primo"
     ]
   },
   {
-    "label": "Irreducibility",
-    "section": "Irreducibility",
+    "label": "Irredutibilidade",
+    "section": "Irredutibilidade",
     "subgoals": [
-      "State the relation behind eisenstein's criterion",
-      "Identify the data in irreducibility",
-      "Carry out the irreducibility step"
+      "Enunciar a relação por trás do critério de Eisenstein",
+      "Identificar os dados na irredutibilidade",
+      "Executar a etapa de irredutibilidade"
     ]
   },
   {
-    "label": "The constant term",
-    "section": "The constant term",
+    "label": "O termo constante",
+    "section": "O termo constante",
     "subgoals": [
-      "State the relation behind eisenstein's criterion",
-      "Identify the data in the constant term",
-      "Carry out the the constant term step"
+      "Enunciar a relação por trás do critério de Eisenstein",
+      "Identificar os dados no termo constante",
+      "Executar a etapa do termo constante"
     ]
   }
 ]

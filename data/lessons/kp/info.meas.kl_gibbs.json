@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition of relative entropy",
-    "section": "Definition of relative entropy",
+    "label": "Definição de entropia relativa",
+    "section": "Definição de entropia relativa",
     "subgoals": [
-      "State the definition and hypotheses for Definition of relative entropy",
-      "Work through the derivation or bound in Definition of relative entropy",
-      "Apply Definition of relative entropy to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da Definição de entropia relativa",
+      "Desenvolver a dedução ou o limitante na Definição de entropia relativa",
+      "Aplicar a Definição de entropia relativa a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Gibbs' inequality and strict positivity",
-    "section": "Gibbs' inequality and strict positivity",
+    "label": "Desigualdade de Gibbs e positividade estrita",
+    "section": "A desigualdade de Gibbs e a positividade estrita",
     "subgoals": [
-      "State the definition and hypotheses for Gibbs' inequality and strict positivity",
-      "Work through the derivation or bound in Gibbs' inequality and strict positivity",
-      "Apply Gibbs' inequality and strict positivity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da Desigualdade de Gibbs e positividade estrita",
+      "Desenvolver a dedução ou o limitante na Desigualdade de Gibbs e positividade estrita",
+      "Aplicar a Desigualdade de Gibbs e positividade estrita a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Chain rule and information projections",
-    "section": "Chain rule and information projections",
+    "label": "Regra da cadeia e projeções de informação",
+    "section": "Regra da cadeia e projeções de informação",
     "subgoals": [
-      "State the definition and hypotheses for Chain rule and information projections",
-      "Work through the derivation or bound in Chain rule and information projections",
-      "Apply Chain rule and information projections to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da Regra da cadeia e projeções de informação",
+      "Desenvolver a dedução ou o limitante na Regra da cadeia e projeções de informação",
+      "Aplicar a Regra da cadeia e projeções de informação a um exemplo finito concreto"
     ]
   }
 ]

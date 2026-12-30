@@ -1,15 +1,15 @@
-# The Binomial Series
+# A série binomial
 
-**Binomial series:** the expansion of one plus the variable raised to a power, whose coefficient of the k-th power is the generalised binomial coefficient.
+**Série binomial:** a expansão de um mais a variável elevado a uma potência, cujo coeficiente da k-ésima potência é o coeficiente binomial generalizado.
 
-## The generalised coefficients
+## Os coeficientes generalizados
 
-The binomial series expands one plus the variable raised to a real exponent as a power series whose coefficient of the k-th power is the product of the exponent and all integers below it down to the exponent minus k plus one, divided by k factorial. For a nonnegative integer exponent the product hits zero after finitely many factors, so the series is the ordinary binomial expansion and terminates. For other exponents the series continues forever and must be justified by convergence. The coefficients are read off one at a time by the same pattern.
+A série binomial expande um mais a variável elevado a um expoente real como uma série de potências cujo coeficiente da k-ésima potência é o produto do expoente e de todos os inteiros abaixo dele até o expoente menos k mais um, dividido por k fatorial. Para um expoente inteiro não negativo, o produto se anula após um número finito de fatores, de modo que a série é a expansão binomial ordinária e termina. Para outros expoentes, a série continua indefinidamente e precisa ser justificada por convergência. Os coeficientes são obtidos um a um pelo mesmo padrão.
 
-## Convergence and the radius
+## Convergência e o raio
 
-The binomial series converges for inputs strictly inside the unit interval, by the ratio test applied to its coefficients, and the radius is one whatever the exponent. At the two endpoints the behaviour depends on the exponent: it converges for an exponent above minus one, and diverges otherwise. This is the same radius as the geometric series because the coefficients grow like a fixed power of the index. Inside the radius the series is equal to the power of one plus the variable, which is the identity that makes the expansion useful.
+A série binomial converge para entradas estritamente dentro do intervalo unitário, pelo teste da razão aplicado aos seus coeficientes, e o raio é um qualquer que seja o expoente. Nos dois extremos, o comportamento depende do expoente: ela converge para um expoente maior que menos um, e diverge caso contrário. Esse é o mesmo raio da série geométrica, porque os coeficientes crescem como uma potência fixa do índice. Dentro do raio, a série é igual à potência de um mais a variável, que é a identidade que torna a expansão útil.
 
-## Where it is used
+## Onde é usada
 
-The binomial series gives the expansions of square roots and other fractional powers, such as the square root of one plus the variable near zero, which is used to expand relativistic corrections and small-parameter physical formulas. The coefficients can also be read as ordinary binomial coefficients with a real top, using factorials replaced by the gamma function. The first few terms are the ones usually quoted, and the remainder is bounded by the next term when the series alternates.
+A série binomial fornece as expansões de raízes quadradas e de outras potências fracionárias, como a raiz quadrada de um mais a variável próxima de zero, que é usada para expandir correções relativísticas e fórmulas físicas de parâmetro pequeno. Os coeficientes também podem ser lidos como coeficientes binomiais ordinários com um topo real, usando fatoriais substituídos pela função gama. Os primeiros termos são os que costumam ser citados, e o resto é limitado pelo termo seguinte quando a série é alternada.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrete valuation, zeros and poles",
-    "section": "Definitions and hypotheses",
+    "label": "Valoração discreta, zeros e polos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the vanishing order of a rational function at a smooth point",
-      "Classify zeros, poles and units by the sign of the valuation",
-      "State the valuation inequality for sums"
+      "Definir a ordem de anulamento de uma função racional em um ponto liso",
+      "Classificar zeros, polos e unidades pelo sinal da valoração",
+      "Enunciar a desigualdade de valoração para somas"
     ]
   },
   {
-    "label": "Valuation product additivity and degree-zero theorem",
-    "section": "Theorem and proof",
+    "label": "Aditividade do produto de valorações e teorema do grau zero",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove the set of nonzero valuations is finite",
-      "Show total zero order equals total pole order via a degree map",
-      "Match closed points with discrete valuations of k(C)"
+      "Provar que o conjunto de valorações não nulas é finito",
+      "Mostrar que a ordem total dos zeros é igual à ordem total dos polos por meio de uma aplicação de grau",
+      "Associar pontos fechados às valorações discretas de k(C)"
     ]
   },
   {
-    "label": "Rational function on P1 and cancellation counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Função racional em P1 e contraexemplo de cancelamento",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute orders of t^2 over t minus 1 at zero, one and infinity",
-      "Verify the sum of orders equals zero",
-      "Exhibit cancellation where the sum has strictly larger valuation than the minimum"
+      "Calcular as ordens de t^2 sobre t menos 1 em zero, um e infinito",
+      "Verificar que a soma das ordens é igual a zero",
+      "Exibir um cancelamento em que a soma tem valoração estritamente maior que o mínimo"
     ]
   }
 ]

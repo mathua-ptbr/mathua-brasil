@@ -1,19 +1,19 @@
-# Handle decompositions
+# Decomposições em alças
 
-A handle decomposition builds a surface by attaching handles of index zero, one and two. The counts of handles are read directly from the genus and the number of boundary circles.
+Uma decomposição em alças constrói uma superfície anexando alças de índice zero, um e dois. As contagens de alças são lidas diretamente do gênero e do número de círculos de fronteira.
 
-## Handle counts
+## Contagens de alças
 
-A closed orientable surface of genus \(g\) has one 0-handle, \(2g\) 1-handles and one 2-handle. The total is \(2g + 2\), which matches the Euler characteristic after cancellation.
+Uma superfície orientável fechada de gênero \(g\) tem uma 0-alça, \(2g\) 1-alças e uma 2-alça. O total é \(2g + 2\), que coincide com a característica de Euler após o cancelamento.
 
-## Boundary
+## Fronteira
 
-Each boundary circle is created by omitting a 2-handle or by attaching a 1-handle between two boundary components. A surface of genus \(g\) with \(b\) boundary circles has \(b\) fewer 2-handles than its closed completion.
+Cada círculo de fronteira é criado omitindo uma 2-alça ou anexando uma 1-alça entre duas componentes de fronteira. Uma superfície de gênero \(g\) com \(b\) círculos de fronteira tem \(b\) 2-alças a menos que seu completamento fechado.
 
-## Reading the genus
+## Lendo o gênero
 
-The number of 1-handles equals twice the genus for an orientable surface without boundary. A single 1-handle attached with a twist produces a Möbius band and changes orientability rather than genus.
+O número de 1-alças é igual ao dobro do gênero para uma superfície orientável sem fronteira. Uma única 1-alça anexada com uma torção produz uma faixa de Möbius e altera a orientabilidade em vez do gênero.
 
-To check your understanding, count the 1-handles, relate boundary circles to omitted handles and halve the 1-handle count.
+Para verificar seu entendimento, conte as 1-alças, relacione os círculos de fronteira às alças omitidas e divida a contagem de 1-alças por dois.
 
-Handles turn the classification into arithmetic on three small counts.
+As alças transformam a classificação em aritmética sobre três pequenas contagens.

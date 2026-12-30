@@ -1,29 +1,29 @@
 [
   {
-    "label": "Phase-space volume of an ideal gas and harmonic oscillator",
-    "section": "Phase-space volume of an ideal gas and harmonic oscillator",
+    "label": "Volume do espaço de fase de um gás ideal e do oscilador harmônico",
+    "section": "Volume do espaço de fase de um gás ideal e de um oscilador harmônico",
     "subgoals": [
-      "Count semiclassical microstates by dividing phase-space volume by h^f",
-      "Compute the 1D harmonic oscillator phase-space ellipse area pi a b = 2 pi E / omega",
-      "Determine the scaling Omega(E, V, N) proportional to V^N E^(3N/2) for a classical ideal gas"
+      "Contar microestados semiclássicos dividindo o volume do espaço de fase por h^f",
+      "Calcular a área da elipse do espaço de fase do oscilador harmônico unidimensional pi a b = 2 pi E / omega",
+      "Determinar o escalonamento Omega(E, V, N) proporcional a V^N E^(3N/2) para um gás ideal clássico"
     ]
   },
   {
-    "label": "Microcanonical temperature from d(ln Omega)/dE",
-    "section": "Microcanonical temperature from d(ln Omega)/dE",
+    "label": "Temperatura microcanônica a partir de d(ln Omega)/dE",
+    "section": "Temperatura microcanônica a partir de d(ln Omega)/dE",
     "subgoals": [
-      "Compute inverse temperature 1/(k_B T) = d(ln Omega)/dE for an isolated system",
-      "Derive E = (3/2) N k_B T from Omega proportional to E^(3N/2)",
-      "Analyze systems with bounded energy spectra that permit negative spin temperatures"
+      "Calcular a temperatura inversa 1/(k_B T) = d(ln Omega)/dE para um sistema isolado",
+      "Deduzir E = (3/2) N k_B T a partir de Omega proporcional a E^(3N/2)",
+      "Analisar sistemas com espectros de energia limitados que permitem temperaturas de spin negativas"
     ]
   },
   {
-    "label": "Thermal equilibrium from maximizing joint multiplicity",
-    "section": "Thermal equilibrium from maximizing joint multiplicity",
+    "label": "Equilíbrio térmico a partir da maximização da multiplicidade conjunta",
+    "section": "Equilíbrio térmico a partir da maximização da multiplicidade conjunta",
     "subgoals": [
-      "Maximize Omega_1(E_1) Omega_2(E_tot - E_1) over energy partition E_1",
-      "Show that equal microcanonical temperatures d(ln Omega_1)/dE_1 = d(ln Omega_2)/dE_2 maximize Omega_tot",
-      "Compute microcanonical pressure P/T = k_B (d ln Omega / dV)_E"
+      "Maximizar Omega_1(E_1) Omega_2(E_tot - E_1) em relação à partição de energia E_1",
+      "Mostrar que temperaturas microcanônicas iguais d(ln Omega_1)/dE_1 = d(ln Omega_2)/dE_2 maximizam Omega_tot",
+      "Calcular a pressão microcanônica P/T = k_B (d ln Omega / dV)_E"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lundberg inequality upper bound",
-    "section": "Lundberg inequality upper bound",
+    "label": "Cota superior da desigualdade de Lundberg",
+    "section": "Limite superior da desigualdade de Lundberg",
     "subgoals": [
-      "Compute Lundberg's bound $e^{-Ru}$ from $R$ and $u$",
-      "Explain why $e^{-R U(\\tau)}\\ge1$ at ruin yields the upper bound",
-      "Contrast the bound with an exact probability"
+      "Calcular a cota de Lundberg $e^{-Ru}$ a partir de $R$ e $u$",
+      "Explicar por que $e^{-R U(\\tau)}\\ge1$ na ruína fornece a cota superior",
+      "Contrastar a cota com uma probabilidade exata"
     ]
   },
   {
-    "label": "Exact ruin probability for exponential claims",
-    "section": "Exact ruin probability for exponential claims",
+    "label": "Probabilidade exata de ruína para sinistros exponenciais",
+    "section": "Probabilidade exata de ruína para sinistros exponenciais",
     "subgoals": [
-      "Evaluate $\\psi(u)=\\frac{1}{1+\\theta}e^{-Ru}$ for exponential claims",
-      "Compute $R=\\theta/((1+\\theta)\\mu)$ and substitute into $\\psi(u)$",
-      "Check $\\psi(0)=1/(1+\\theta)$ under positive loading"
+      "Calcular $\\psi(u)=\\frac{1}{1+\\theta}e^{-Ru}$ para sinistros exponenciais",
+      "Calcular $R=\\theta/((1+\\theta)\\mu)$ e substituir em $\\psi(u)$",
+      "Verificar $\\psi(0)=1/(1+\\theta)$ sob carregamento positivo"
     ]
   },
   {
-    "label": "Initial surplus for a target ruin probability",
-    "section": "Initial surplus for a target ruin probability",
+    "label": "Capital inicial para uma probabilidade de ruína alvo",
+    "section": "Capital inicial para uma probabilidade de ruína alvo",
     "subgoals": [
-      "Invert the exact ruin probability to solve for initial capital",
-      "Compute $u=\\frac{(1+\\theta)\\mu}{\\theta}\\ln\\frac{1}{(1+\\theta)\\eta}$",
-      "Identify the domain restriction $\\eta<1/(1+\\theta)$"
+      "Inverter a probabilidade exata de ruína para resolver o capital inicial",
+      "Calcular $u=\\frac{(1+\\theta)\\mu}{\\theta}\\ln\\frac{1}{(1+\\theta)\\eta}$",
+      "Identificar a restrição de domínio $\\eta<1/(1+\\theta)$"
     ]
   }
 ]

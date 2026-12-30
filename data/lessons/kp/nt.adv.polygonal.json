@@ -1,29 +1,29 @@
 [
   {
-    "label": "The polygonal formula",
-    "section": "The polygonal formula",
+    "label": "A fórmula dos números poligonais",
+    "section": "A fórmula poligonal",
     "subgoals": [
-      "State the governing relation for polygonal numbers",
-      "Identify the quantities in the the polygonal formula step",
-      "Carry out the the polygonal formula computation"
+      "Enunciar a relação que rege os números poligonais",
+      "Identificar as grandezas na etapa da fórmula dos números poligonais",
+      "Executar o cálculo da fórmula dos números poligonais"
     ]
   },
   {
-    "label": "Recovering the index",
-    "section": "Recovering the index",
+    "label": "Recuperando o índice",
+    "section": "Recuperando o índice",
     "subgoals": [
-      "State the governing relation for polygonal numbers",
-      "Identify the quantities in the recovering the index step",
-      "Carry out the recovering the index computation"
+      "Enunciar a relação que rege os números poligonais",
+      "Identificar as grandezas na etapa de recuperação do índice",
+      "Executar o cálculo de recuperação do índice"
     ]
   },
   {
-    "label": "Consecutive differences",
-    "section": "Consecutive differences",
+    "label": "Diferenças consecutivas",
+    "section": "Diferenças consecutivas",
     "subgoals": [
-      "State the governing relation for polygonal numbers",
-      "Identify the quantities in the consecutive differences step",
-      "Carry out the consecutive differences computation"
+      "Enunciar a relação que rege os números poligonais",
+      "Identificar as grandezas na etapa das diferenças consecutivas",
+      "Executar o cálculo das diferenças consecutivas"
     ]
   }
 ]

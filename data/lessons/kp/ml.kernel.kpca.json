@@ -1,29 +1,29 @@
 [
   {
-    "label": "Centring",
-    "section": "Centring",
+    "label": "Centralização",
+    "section": "Centralização",
     "subgoals": [
-      "Subtract the row means",
-      "Subtract the grand mean",
-      "Check zero mean"
+      "Subtrair as médias das linhas",
+      "Subtrair a média geral",
+      "Verificar média zero"
     ]
   },
   {
-    "label": "The eigenproblem",
-    "section": "The eigenproblem",
+    "label": "O problema de autovalores",
+    "section": "O problema de autovalores",
     "subgoals": [
-      "Size the matrix",
-      "Count non-zero eigenvalues",
-      "Order the components"
+      "Dimensionar a matriz",
+      "Contar os autovalores não nulos",
+      "Ordenar as componentes"
     ]
   },
   {
-    "label": "Projection",
-    "section": "Projection",
+    "label": "Projeção",
+    "section": "Projeção",
     "subgoals": [
-      "Evaluate the kernels",
-      "Weight the eigenvectors",
-      "Count the cost"
+      "Calcular os kernels",
+      "Ponderar os autovetores",
+      "Contar o custo"
     ]
   }
 ]

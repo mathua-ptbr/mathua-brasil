@@ -1,39 +1,39 @@
-# Optimal Wiener filtering for noisy signals
+# Filtragem ótima de Wiener para sinais ruidosos
 
-The Wiener filter is the linear estimator that minimizes mean-square error when signal and additive noise are jointly stationary with known power spectral densities. In the noncausal frequency-domain solution the optimal gain at each frequency is a ratio of signal PSD to total signal-plus-noise PSD. The residual error and normalized mean-square error quantify how much noise remains after filtering.
+O filtro de Wiener é o estimador linear que minimiza o erro quadrático médio quando o sinal e o ruído aditivo são conjuntamente estacionários com densidades espectrais de potência conhecidas. Na solução não causal no domínio da frequência, o ganho ótimo em cada frequência é uma razão entre a densidade espectral de potência do sinal e a densidade espectral de potência total (sinal mais ruído). O erro residual e o erro quadrático médio normalizado quantificam quanto ruído permanece após a filtragem.
 
-## Definition
+## Definição
 
-Let the observed signal be $z(t)=s(t)+n(t)$, where $s$ and $n$ are uncorrelated zero-mean wide-sense stationary processes with power spectral densities $S_{ss}(\omega)$ and $S_{nn}(\omega)$. The noncausal optimal Wiener filter has frequency response $H(\omega)=\frac{S_{ss}(\omega)}{S_{ss}(\omega)+S_{nn}(\omega)}$. The minimum mean-square error spectral density is $S_{ee}(\omega)=\frac{S_{ss}(\omega)S_{nn}(\omega)}{S_{ss}(\omega)+S_{nn}(\omega)}$, and normalized mean-square error at a frequency is $S_{ee}/S_{ss}=S_{nn}/(S_{ss}+S_{nn})$. Causal Wiener filtering requires spectral factorization and generally gives a different, higher error.
+Seja o sinal observado $z(t)=s(t)+n(t)$, em que $s$ e $n$ são processos estacionários no sentido amplo, de média zero e não correlacionados, com densidades espectrais de potência $S_{ss}(\omega)$ e $S_{nn}(\omega)$. O filtro de Wiener ótimo não causal tem resposta em frequência $H(\omega)=\frac{S_{ss}(\omega)}{S_{ss}(\omega)+S_{nn}(\omega)}$. A densidade espectral do erro quadrático médio mínimo é $S_{ee}(\omega)=\frac{S_{ss}(\omega)S_{nn}(\omega)}{S_{ss}(\omega)+S_{nn}(\omega)}$, e o erro quadrático médio normalizado em uma frequência é $S_{ee}/S_{ss}=S_{nn}/(S_{ss}+S_{nn})$. A filtragem de Wiener causal exige fatoração espectral e, em geral, fornece um erro diferente e maior.
 
-## Optimal frequency-domain gain
+## Ganho ótimo no domínio da frequência
 
-At a single frequency the Wiener gain $H=S_{ss}/(S_{ss}+S_{nn})$ lies strictly between zero and one for positive spectral densities. It equals the signal-to-noise ratio divided by one plus that ratio. When signal power is much larger than noise power the gain approaches one, passing the observation almost unchanged; when noise dominates the gain approaches zero, suppressing both signal and noise at that frequency.
+Em uma única frequência, o ganho de Wiener $H=S_{ss}/(S_{ss}+S_{nn})$ está estritamente entre zero e um para densidades espectrais positivas. Ele é igual à razão sinal-ruído dividida por um mais essa razão. Quando a potência do sinal é muito maior que a potência do ruído, o ganho tende a um, deixando a observação praticamente inalterada; quando o ruído domina, o ganho tende a zero, suprimindo tanto o sinal quanto o ruído naquela frequência.
 
-## Residual error spectrum
+## Espectro do erro residual
 
-The error after the optimal filter has spectral density $S_{ee}=S_{ss}S_{nn}/(S_{ss}+S_{nn})$. This is smaller than both $S_{ss}$ and $S_{nn}$ individually because the filter balances attenuation of noise against distortion of the signal. If noise density goes to zero, residual error goes to zero; if signal density goes to zero, residual error also vanishes because complete suppression incurs no error when there is no signal to distort.
+O erro após o filtro ótimo tem densidade espectral $S_{ee}=S_{ss}S_{nn}/(S_{ss}+S_{nn})$. Esse valor é menor que $S_{ss}$ e que $S_{nn}$ individualmente, porque o filtro equilibra a atenuação do ruído com a distorção do sinal. Se a densidade do ruído tende a zero, o erro residual tende a zero; se a densidade do sinal tende a zero, o erro residual também se anula, pois a supressão completa não gera erro quando não há sinal a distorcer.
 
-## Normalized mean-square error
+## Erro quadrático médio normalizado
 
-Dividing residual error by signal PSD gives the normalized error $S_{nn}/(S_{ss}+S_{nn})$, a dimensionless fraction in $(0,1)$. It equals the reciprocal of one plus the signal-to-noise ratio at that frequency. In the high-SNR limit the normalized error approaches zero; at equal signal and noise power the normalized error is exactly one half regardless of the common scale.
+Dividindo o erro residual pela densidade espectral de potência do sinal, obtém-se o erro normalizado $S_{nn}/(S_{ss}+S_{nn})$, uma fração adimensional em $(0,1)$. Ele é igual ao inverso de um mais a razão sinal-ruído naquela frequência. No limite de razão sinal-ruído alta, o erro normalizado tende a zero; quando as potências de sinal e ruído são iguais, o erro normalizado é exatamente um meio, independentemente da escala comum.
 
-## Derivation
+## Dedução
 
-For a frequency component write the estimate as $\hat S=H Z$ and minimize $J(H)=\mathbb{E}|\hat S-S|^2$. Expanding with uncorrelated signal and noise gives $J=|H|^2(S_{ss}+S_{nn})-2\operatorname{Re}(H)S_{ss}+S_{ss}$. Completing the square in the complex plane yields the minimum at real nonnegative $H=S_{ss}/(S_{ss}+S_{nn})$ with minimum value $S_{ss}S_{nn}/(S_{ss}+S_{nn})$. Dividing by $S_{ss}$ produces the normalized fraction. The causal constraint prevents using future observations and requires projection with a causal spectral factor.
+Para uma componente de frequência, escreva a estimativa como $\hat S=H Z$ e minimize $J(H)=\mathbb{E}|\hat S-S|^2$. Expandindo com sinal e ruído não correlacionados, obtém-se $J=|H|^2(S_{ss}+S_{nn})-2\operatorname{Re}(H)S_{ss}+S_{ss}$. Completando o quadrado no plano complexo, obtém-se o mínimo em $H=S_{ss}/(S_{ss}+S_{nn})$ real e não negativo, com valor mínimo $S_{ss}S_{nn}/(S_{ss}+S_{nn})$. Dividindo por $S_{ss}$, obtém-se a fração normalizada. A restrição de causalidade impede o uso de observações futuras e exige projeção com um fator espectral causal.
 
-## Worked example
+## Exemplo resolvido
 
-Suppose at a frequency $S_{ss}=60$ and $S_{nn}=20$ in compatible units. The optimal gain is $H=60/(60+20)=0.75$. The residual error spectral density is $S_{ee}=60\times20/80=15.00$, and the normalized mean-square error is $20/(60+20)=0.25$. Thus one quarter of the signal power remains as unavoidable estimation error at that frequency.
+Suponha que, em uma frequência, $S_{ss}=60$ e $S_{nn}=20$ em unidades compatíveis. O ganho ótimo é $H=60/(60+20)=0,75$. A densidade espectral do erro residual é $S_{ee}=60\times20/80=15,00$, e o erro quadrático médio normalizado é $20/(60+20)=0,25$. Assim, um quarto da potência do sinal permanece como erro de estimação inevitável naquela frequência.
 
-## Counterexample
+## Contraexemplo
 
-Using $H=S_{ss}/S_{nn}$ or $H=1/(1+S_{nn}/S_{ss})$ is not equivalent to the Wiener ratio. At equal densities $S_{ss}=S_{nn}=1$, the correct gain is $1/2$ with residual error $1/2$. Choosing $H=S_{ss}/S_{nn}=1$ passes the noise unchanged and gives error 1, while choosing $H=1/(1+1)=1/2$ happens to agree here but fails at other ratios because it is the complement of the correct expression. Testing unequal densities exposes the error.
+Usar $H=S_{ss}/S_{nn}$ ou $H=1/(1+S_{nn}/S_{ss})$ não é equivalente à razão de Wiener. Com densidades iguais $S_{ss}=S_{nn}=1$, o ganho correto é $1/2$, com erro residual $1/2$. Escolher $H=S_{ss}/S_{nn}=1$ deixa o ruído inalterado e fornece erro 1, enquanto escolher $H=1/(1+1)=1/2$ coincide aqui por acaso, mas falha em outras razões, pois é o complemento da expressão correta. Testar densidades desiguais expõe o erro.
 
-### Common mistake
+### Erro comum
 
-Common mistakes include confusing the Wiener gain with the sensitivity function, dropping the assumption that signal and noise are uncorrelated and using the noncausal formula as if it were causal. Another error is to report residual error as noise reduction without checking whether signal distortion has increased; the Wiener filter minimizes total mean-square error, not noise power alone.
+Erros comuns incluem confundir o ganho de Wiener com a função de sensibilidade, abandonar a hipótese de que sinal e ruído são não correlacionados e usar a fórmula não causal como se fosse causal. Outro erro é relatar o erro residual como redução de ruído sem verificar se a distorção do sinal aumentou; o filtro de Wiener minimiza o erro quadrático médio total, e não apenas a potência do ruído.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Autocorrelation and Wiener-Khinchin power spectral density. It prepares Kalman-Bucy filtering, LQG and H-infinity robustness and Kalman controllability rank test and Gramian.
+Esta aula se baseia em Autocorrelação e densidade espectral de potência de Wiener-Khinchin. Ela prepara a filtragem de Kalman-Bucy, a robustez LQG e H-infinito e o teste de posto de controlabilidade de Kalman e a gramiana.

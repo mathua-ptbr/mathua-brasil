@@ -1,21 +1,21 @@
-# Group boundaries
+# Fronteiras de grupos
 
-The boundary of a hyperbolic group is the set of directions at infinity. A line has two boundary points, a lattice in \(n\) dimensions has a sphere, and a free group has a Cantor set.
+A fronteira de um grupo hiperbólico é o conjunto de direções no infinito. Uma reta tem dois pontos de fronteira, um reticulado em \(n\) dimensões tem uma esfera, e um grupo livre tem um conjunto de Cantor.
 
-## The line
+## A reta
 
-The boundary of \(\mathbb{Z}\) consists of two points, one at each end. It is the zero-dimensional sphere \(S^0\).
+A fronteira de \(\mathbb{Z}\) consiste em dois pontos, um em cada extremidade. É a esfera de dimensão zero \(S^0\).
 
-## Lattices
+## Reticulados
 
-The boundary of \(\mathbb{Z}^n\) for \(n \ge 2\) is a sphere of dimension \(n - 1\). The plane gives a circle, and three-space gives a two-sphere.
+A fronteira de \(\mathbb{Z}^n\) para \(n \ge 2\) é uma esfera de dimensão \(n - 1\). O plano dá um círculo, e o espaço tridimensional dá uma esfera bidimensional.
 
-## Free groups
+## Grupos livres
 
-The boundary of a free group of rank at least two is a Cantor set. It has topological dimension zero, unlike the spherical boundaries of lattices.
+A fronteira de um grupo livre de posto pelo menos dois é um conjunto de Cantor. Tem dimensão topológica zero, ao contrário das fronteiras esféricas dos reticulados.
 
-To check your understanding, count the boundary points, subtract one from the dimension and recognise the Cantor set.
+Para verificar sua compreensão, conte os pontos de fronteira, subtraia um da dimensão e reconheça o conjunto de Cantor.
 
-The boundary records the directions in which a group can escape.
+A fronteira registra as direções nas quais um grupo pode escapar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

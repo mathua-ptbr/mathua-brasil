@@ -1,25 +1,25 @@
-# The Forward Pass
+# A Passagem Direta
 
-**Forward pass:** For layer inputs $a$, compute $z = Wa + b$ then $a' = \sigma(z)$, layer after layer from input to output. It turns data into predictions and into the loss that backpropagation later differentiates.
+**Passagem direta:** Para entradas da camada $a$, calcule $z = Wa + b$ e então $a' = \sigma(z)$, camada após camada, da entrada à saída. Ela transforma dados em previsões e na perda que a retropropagação diferencia em seguida.
 
-## Worked: an identity layer
+## Exemplo resolvido: uma camada identidade
 
-Take $W=[[1, 0], [0, 1]]$ (identity), $b=[0, 0]$, input $x=[2, 3]$, activation $\sigma$ the identity:
-1. Multiply: $Wx = [1\cdot 2 + 0\cdot 3,\; 0\cdot 2 + 1\cdot 3] = [2, 3]$.
-2. Add the bias: $[2, 3] + [0, 0] = [2, 3]$.
-3. Apply $\sigma$: identity leaves $[2, 3]$ unchanged.
+Tome $W=[[1, 0], [0, 1]]$ (identidade), $b=[0, 0]$, entrada $x=[2, 3]$, ativação $\sigma$ a identidade:
+1. Multiplique: $Wx = [1\cdot 2 + 0\cdot 3,\; 0\cdot 2 + 1\cdot 3] = [2, 3]$.
+2. Some o viés: $[2, 3] + [0, 0] = [2, 3]$.
+3. Aplique $\sigma$: a identidade deixa $[2, 3]$ inalterado.
 
-So a layer with identity weights and zero bias passes its input through untouched, the base case every deeper computation builds on.
+Assim, uma camada com pesos identidade e viés nulo passa sua entrada sem alteração, o caso base sobre o qual toda computação mais profunda se constrói.
 
-## Worked: a ReLU layer
+## Exemplo resolvido: uma camada ReLU
 
-Take $W=[[1, -1]]$, $b=[0]$, $x=[2, 5]$, $\sigma = \text{ReLU}$:
-1. Multiply and add: $z = 1\cdot 2 + (-1)\cdot 5 + 0 = -3$.
-2. Apply ReLU: $\max(0, -3) = 0$.
-3. The neuron is silent: its output 0 carries no signal to the next layer.
+Tome $W=[[1, -1]]$, $b=[0]$, $x=[2, 5]$, $\sigma = \text{ReLU}$:
+1. Multiplique e some: $z = 1\cdot 2 + (-1)\cdot 5 + 0 = -3$.
+2. Aplique ReLU: $\max(0, -3) = 0$.
+3. O neurônio fica silencioso: sua saída 0 não carrega sinal para a próxima camada.
 
-So each layer is just affine map plus pointwise nonlinearity, repeated: the output of one layer is the next layer's input.
+Assim, cada camada é apenas um mapa afim mais uma não linearidade ponto a ponto, repetidos: a saída de uma camada é a entrada da camada seguinte.
 
-## Before backpropagation
+## Antes da retropropagação
 
-The forward pass must finish before gradients exist: predictions feed the loss, the loss feeds the backward sweep. The order is always input, then forward pass, then loss, then backpropagation, then the gradient descent update, never reversed.
+A passagem direta precisa terminar antes que os gradientes existam: as previsões alimentam a perda, a perda alimenta a varredura reversa. A ordem é sempre entrada, depois passagem direta, depois perda, depois retropropagação, depois a atualização por descida do gradiente, nunca invertida.

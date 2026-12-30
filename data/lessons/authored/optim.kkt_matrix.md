@@ -1,17 +1,17 @@
-# The KKT matrix
+# A matriz KKT
 
-The KKT matrix assembles the Hessian of the Lagrangian and the constraint Jacobian into one block matrix. Solving a linear system with it gives the Newton step for an equality-constrained problem together with the new multipliers. Its structure determines whether the step is unique.
+A matriz KKT reúne a Hessiana da lagrangiana e o jacobiano das restrições em uma única matriz em blocos. Resolver um sistema linear com ela fornece o passo de Newton para um problema com restrições de igualdade, juntamente com os novos multiplicadores. Sua estrutura determina se o passo é único.
 
-## Assembling the matrix
+## Montando a matriz
 
-Place the Hessian of the Lagrangian in the top-left block, the constraint Jacobian in the top-right and its transpose in the bottom-left, with zeros in the bottom-right. The right-hand side combines the negative gradient and the constraint residual. The sign conventions must match the definition of the Lagrangian.
+Coloque a Hessiana da lagrangiana no bloco superior esquerdo, o jacobiano das restrições no bloco superior direito e sua transposta no bloco inferior esquerdo, com zeros no bloco inferior direito. O lado direito combina o negativo do gradiente e o resíduo das restrições. As convenções de sinal devem ser compatíveis com a definição da lagrangiana.
 
-## Testing nonsingularity
+## Testando a não singularidade
 
-The KKT matrix is nonsingular when the Hessian is positive definite on the null space of the Jacobian and the Jacobian has full row rank. A rank-deficient Jacobian means the constraints are dependent and the multipliers are not unique. Checking the rank is part of checking the model.
+A matriz KKT é não singular quando a Hessiana é positiva definida no núcleo do jacobiano e o jacobiano tem posto linha completo. Um jacobiano com posto deficiente significa que as restrições são dependentes e os multiplicadores não são únicos. Verificar o posto faz parte de verificar o modelo.
 
-## Solving a small system
+## Resolvendo um sistema pequeno
 
-For a small problem, write the block equations and eliminate the step to get a reduced system in the multipliers, then back-substitute. The reduced system has the size of the number of constraints, which is often much smaller than the number of variables. This elimination is the Schur complement step.
+Para um problema pequeno, escreva as equações em blocos e elimine o passo para obter um sistema reduzido nos multiplicadores, depois faça a substituição regressiva. O sistema reduzido tem o tamanho do número de restrições, que muitas vezes é bem menor que o número de variáveis. Essa eliminação é o passo do complemento de Schur.
 
-The KKT matrix is the linear algebra of constrained optimization. Its blocks, rank and factorization explain both Newton steps and the conditions under which multipliers are unique.
+A matriz KKT é a álgebra linear da otimização com restrições. Seus blocos, seu posto e sua fatoração explicam tanto os passos de Newton quanto as condições sob as quais os multiplicadores são únicos.

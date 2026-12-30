@@ -1,19 +1,19 @@
-# Implicit differentiation of layers
+# Diferenciação implícita de camadas
 
-Many layers compute their output by solving an equation rather than by a fixed formula. Implicit differentiation differentiates through that solution without unrolling the solver.
+Muitas camadas calculam sua saída resolvendo uma equação em vez de usar uma fórmula fixa. A diferenciação implícita deriva através dessa solução sem desenrolar o solucionador.
 
-## The implicit function theorem
+## O teorema da função implícita
 
-If the output satisfies an equation with a nonsingular derivative in the output, the derivative of the output with respect to the parameters exists and solves a linear system. That system is built from the same Jacobian the solver already factorises.
+Se a saída satisfaz uma equação com derivada não singular na saída, a derivada da saída em relação aos parâmetros existe e resolve um sistema linear. Esse sistema é construído a partir do mesmo jacobiano que o solucionador já fatora.
 
-## The adjoint solve
+## A resolução adjunta
 
-The gradient of a loss with respect to the parameters needs one linear solve with the transposed Jacobian. The cost equals one solver step regardless of how many iterations the forward solve took.
+O gradiente de uma perda em relação aos parâmetros exige uma resolução linear com o jacobiano transposto. O custo equivale a um passo do solucionador, independentemente de quantas iterações a resolução direta levou.
 
-## The fixed-point case
+## O caso do ponto fixo
 
-When the layer outputs a fixed point, the derivative is obtained from the fixed-point equation directly. This is what makes implicit layers cheap and what makes their memory independent of depth.
+Quando a camada produz um ponto fixo, a derivada é obtida diretamente da equação do ponto fixo. É isso que torna as camadas implícitas baratas e que faz sua memória ser independente da profundidade.
 
-To check your understanding, state the defining equation, use the transposed Jacobian and differentiate the fixed-point equation.
+Para verificar seu entendimento, escreva a equação que define o problema, use o jacobiano transposto e derive a equação do ponto fixo.
 
-Implicit differentiation removes the memory cost of unrolling and replaces it with one linear solve, which is the same system the forward pass already handles.
+A diferenciação implícita elimina o custo de memória do desenrolar e o substitui por uma resolução linear, que é o mesmo sistema que a passagem direta já resolve.

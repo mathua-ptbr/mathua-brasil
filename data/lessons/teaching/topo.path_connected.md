@@ -1,33 +1,33 @@
-# Path-Connected Spaces
+# Espaços Conexos por Caminhos
 
-**Path-connected:** $X$ is path-connected if any two points $x,y$ join by a continuous path $p:[0, 1]\to X$ with $p(0)=x$ and $p(1)=y$. Every path-connected space is connected; the converse fails.
+**Conexo por caminhos:** $X$ é conexo por caminhos se quaisquer dois pontos $x,y$ se ligam por um caminho contínuo $p:[0, 1]\to X$ com $p(0)=x$ e $p(1)=y$. Todo espaço conexo por caminhos é conexo; a recíproca é falsa.
 
-## Worked: intervals are path-connected
+## Resolvido: intervalos são conexos por caminhos
 
-Join $x$ and $y$ in $(0, 1)$:
+Ligue $x$ e $y$ em $(0, 1)$:
 
-1. Set $p(t)=(1-t)x+ty$, the straight-line segment between them.
-2. Each $p(t)$ stays strictly between $x$ and $y$, hence inside $(0, 1)$.
-3. $p$ is continuous with $p(0)=x$ and $p(1)=y$.
+1. Defina $p(t)=(1-t)x+ty$, o segmento de reta entre eles.
+2. Cada $p(t)$ permanece estritamente entre $x$ e $y$, logo dentro de $(0, 1)$.
+3. $p$ é contínua com $p(0)=x$ e $p(1)=y$.
 
-So intervals are path-connected via linear paths, and the same formula works in $\mathbb{R}^n$.
+Assim, os intervalos são conexos por caminhos por meio de caminhos lineares, e a mesma fórmula funciona em $\mathbb{R}^n$.
 
-## Worked: the punctured plane stays path-connected
+## Resolvido: o plano perfurado permanece conexo por caminhos
 
-Join two points in $\mathbb{R}^2$ minus the origin:
+Ligue dois pontos em $\mathbb{R}^2$ menos a origem:
 
-1. If the straight segment misses the origin, take it.
-2. Otherwise detour: travel from $x$ outward to a circle clearing the origin, arc around, then head into $y$.
-3. The detour is a concatenation of continuous paths, hence a path in the punctured plane.
+1. Se o segmento de reta não passa pela origem, tome-o.
+2. Caso contrário, faça um desvio: viaje de $x$ para fora até um círculo que contorne a origem, percorra um arco ao redor e depois siga em direção a $y$.
+3. O desvio é uma concatenação de caminhos contínuos, logo um caminho no plano perfurado.
 
-So deleting one point does not disconnect by paths: go around the hole.
+Assim, remover um único ponto não desconecta por caminhos: contorne o buraco.
 
-## When connected does not imply path-connected
+## Quando conexo não implica conexo por caminhos
 
-Inspect the topologist's sine curve $S=\{(x,\sin(1/x)):x>0\}$ plus its limit segment $L=\{0\}\times[-1, 1]$:
+Examine a curva seno do topólogo $S=\{(x,\sin(1/x)):x>0\}$ mais o seu segmento limite $L=\{0\}\times[-1, 1]$:
 
-1. $S$ union $L$ is connected: $L$ consists of limit points of $S$.
-2. Any path from $S$ to $L$ would have to oscillate infinitely fast approaching $L$, breaking continuity at the endpoint.
-3. Hence no path joins the curve to the segment, though no open split separates them.
+1. $S$ união $L$ é conexo: $L$ é formado por pontos de acumulação de $S$.
+2. Qualquer caminho de $S$ para $L$ teria de oscilar infinitamente rápido ao se aproximar de $L$, quebrando a continuidade no ponto final.
+3. Logo, nenhum caminho liga a curva ao segmento, embora nenhuma separação aberta os separe.
 
-So path-connected is strictly stronger: this space is connected but not path-connected, and $\mathbb{Q}$ is neither.
+Portanto, conexo por caminhos é estritamente mais forte: este espaço é conexo mas não é conexo por caminhos, e $\mathbb{Q}$ não é nem um nem outro.

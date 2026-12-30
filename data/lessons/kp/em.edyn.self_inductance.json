@@ -1,29 +1,29 @@
 [
   {
-    "label": "Self-inductance of a solenoid and back EMF",
-    "section": "Self-inductance of a solenoid and back EMF",
+    "label": "Autoindutância de um solenoide e força contraeletromotriz",
+    "section": "Autoindutância de um solenoide e fem de reação",
     "subgoals": [
-      "Compute solenoid self-inductance L = mu_0 mu_r N^2 A / l",
-      "Evaluate self-induced back EMF E_L = -L dI/dt for a ramping current",
-      "Explain the quadratic N^2 dependence of inductance on turn count"
+      "Calcular a autoindutância do solenoide L = mu_0 mu_r N^2 A / l",
+      "Calcular a força contraeletromotriz autoinduzida E_L = -L dI/dt para uma corrente variável",
+      "Explicar a dependência quadrática N^2 da indutância em relação ao número de espiras"
     ]
   },
   {
-    "label": "Stored magnetic energy in an inductor and RL time constant",
-    "section": "Stored magnetic energy in an inductor and RL time constant",
+    "label": "Energia magnética armazenada em um indutor e constante de tempo RL",
+    "section": "Energia magnética armazenada em um indutor e constante de tempo RL",
     "subgoals": [
-      "Calculate magnetic energy U_B = (1/2) L I^2 stored in an energized inductor",
-      "Compute inductive RL time constant tau = L / R and exponential current growth",
-      "Verify SI unit equivalence between H/ohm and seconds"
+      "Calcular a energia magnética U_B = (1/2) L I^2 armazenada em um indutor energizado",
+      "Calcular a constante de tempo indutiva RL tau = L / R e o crescimento exponencial da corrente",
+      "Verificar a equivalência de unidades do SI entre H/ohm e segundos"
     ]
   },
   {
-    "label": "Magnetic field energy density in vacuum and linear cores",
-    "section": "Magnetic field energy density in vacuum and linear cores",
+    "label": "Densidade de energia do campo magnético no vácuo e em núcleos lineares",
+    "section": "Densidade de energia do campo magnético no vácuo e em núcleos lineares",
     "subgoals": [
-      "Compute magnetic energy density u_B = B^2 / (2 mu_0) in vacuum or B^2 / (2 mu) in media",
-      "Integrate uniform energy density over solenoid volume to recover (1/2) L I^2",
-      "Check SI units verifying that T^2 / (H/m) equals J/m^3"
+      "Calcular a densidade de energia magnética u_B = B^2 / (2 mu_0) no vácuo ou B^2 / (2 mu) em meios materiais",
+      "Integrar a densidade de energia uniforme sobre o volume do solenoide para recuperar (1/2) L I^2",
+      "Verificar as unidades do SI confirmando que T^2 / (H/m) é igual a J/m^3"
     ]
   }
 ]

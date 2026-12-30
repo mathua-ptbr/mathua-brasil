@@ -1,29 +1,29 @@
 [
   {
-    "label": "The odd-component condition",
-    "section": "The odd-component condition",
+    "label": "A condição das componentes ímpares",
+    "section": "A condição das componentes ímpares",
     "subgoals": [
-      "Delete S and count odd components",
-      "Compare with |S|",
-      "Require the bound for every S"
+      "Remover S e contar as componentes ímpares",
+      "Comparar com |S|",
+      "Exigir a cota para todo S"
     ]
   },
   {
-    "label": "Worked: an odd vertex count",
-    "section": "Worked: an odd vertex count",
+    "label": "Resolvido: uma contagem ímpar de vértices",
+    "section": "Exemplo resolvido: uma quantidade ímpar de vértices",
     "subgoals": [
-      "Take S empty",
-      "See one odd component",
-      "Fail the inequality"
+      "Tomar S vazio",
+      "Observar uma componente ímpar",
+      "Não satisfazer a desigualdade"
     ]
   },
   {
-    "label": "Generalizing Hall",
-    "section": "Generalizing Hall",
+    "label": "Generalizando Hall",
+    "section": "Generalizando Hall",
     "subgoals": [
-      "Reduce to bipartite Hall",
-      "Handle odd cycles internally",
-      "Place a bridge in the matching"
+      "Reduzir ao caso bipartido de Hall",
+      "Tratar os ciclos ímpares internamente",
+      "Colocar uma ponte no emparelhamento"
     ]
   }
 ]

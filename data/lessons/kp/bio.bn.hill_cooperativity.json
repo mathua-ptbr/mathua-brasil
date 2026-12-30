@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hill binding function",
-    "section": "Hill binding function",
+    "label": "Função de ligação de Hill",
+    "section": "Função de ligação de Hill",
     "subgoals": [
-      "Evaluate theta=S^n/(Kd^n+S^n) at S=0, S=Kd and large S",
-      "Show theta(Kd)=1/2 for every positive n",
-      "Recognize n>1 as sigmoidal cooperativity and n=1 as hyperbolic binding"
+      "Calcular theta=S^n/(Kd^n+S^n) em S=0, S=Kd e S grande",
+      "Mostrar que theta(Kd)=1/2 para todo n positivo",
+      "Reconhecer n>1 como cooperatividade sigmoidal e n=1 como ligação hiperbólica"
     ]
   },
   {
-    "label": "Half-saturation and Hill coefficient",
-    "section": "Half-saturation and Hill coefficient",
+    "label": "Meia-saturação e coeficiente de Hill",
+    "section": "Meia saturação e coeficiente de Hill",
     "subgoals": [
-      "Solve theta=f for S=Kd[f/(1-f)]^(1/n)",
-      "Show the logit-log transform y=n ln(S/Kd) has slope n",
-      "Interpret steep Hill coefficient as sharp switch-like response"
+      "Resolver theta=f para S=Kd[f/(1-f)]^(1/n)",
+      "Mostrar que a transformação logit-log y=n ln(S/Kd) tem coeficiente angular n",
+      "Interpretar um coeficiente de Hill elevado como resposta abrupta do tipo interruptor"
     ]
   },
   {
-    "label": "Logarithmic sensitivity and ultrasensitivity",
-    "section": "Logarithmic sensitivity and ultrasensitivity",
+    "label": "Sensibilidade logarítmica e ultrasensibilidade",
+    "section": "Sensibilidade logarítmica e ultrasensibilidade",
     "subgoals": [
-      "Derive d theta/dS and the log-log sensitivity n(1-theta)",
-      "Evaluate sensitivity at low occupancy and at half saturation",
-      "Explain how n>1 produces ultrasensitive response"
+      "Deduzir d theta/dS e a sensibilidade log-log n(1-theta)",
+      "Calcular a sensibilidade em baixa ocupação e na meia-saturação",
+      "Explicar como n>1 produz uma resposta ultrasensível"
     ]
   }
 ]

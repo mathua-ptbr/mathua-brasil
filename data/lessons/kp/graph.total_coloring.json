@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Colour vertices and edges",
-      "List the conflict pairs",
-      "Check a small graph"
+      "Colorir vértices e arestas",
+      "Listar os pares em conflito",
+      "Verificar um grafo pequeno"
     ]
   },
   {
-    "label": "The lower bound",
-    "section": "The lower bound",
+    "label": "A cota inferior",
+    "section": "A cota inferior",
     "subgoals": [
-      "Build the conflict clique",
-      "Count its elements",
-      "Conclude the lower bound"
+      "Construir a clique de conflitos",
+      "Contar seus elementos",
+      "Concluir a cota inferior"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Colour a complete graph",
-      "Colour a path",
-      "Colour a cycle"
+      "Colorir um grafo completo",
+      "Colorir um caminho",
+      "Colorir um ciclo"
     ]
   }
 ]

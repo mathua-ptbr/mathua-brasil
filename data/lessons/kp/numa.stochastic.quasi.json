@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrepancy",
-    "section": "Discrepancy",
+    "label": "Discrepância",
+    "section": "Discrepância",
     "subgoals": [
-      "Compare counts in a box",
-      "Bound the discrepancy",
-      "Use a low-discrepancy sequence"
+      "Comparar contagens em uma caixa",
+      "Limitar a discrepância",
+      "Usar uma sequência de baixa discrepância"
     ]
   },
   {
-    "label": "Error rate",
-    "section": "Error rate",
+    "label": "Taxa de erro",
+    "section": "Taxa de erro",
     "subgoals": [
-      "Compare with the random rate",
-      "See the logarithm",
-      "Limit the dimension"
+      "Comparar com a taxa aleatória",
+      "Observar o logaritmo",
+      "Limitar a dimensão"
     ]
   },
   {
-    "label": "Randomisation",
-    "section": "Randomisation",
+    "label": "Randomização",
+    "section": "Aleatorização",
     "subgoals": [
-      "Scramble the sequence",
-      "Recover unbiasedness",
-      "Estimate the error"
+      "Embaralhar a sequência",
+      "Recuperar a não tendenciosidade",
+      "Estimar o erro"
     ]
   }
 ]

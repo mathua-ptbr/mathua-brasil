@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gross premium with percent commission and fixed expenses",
-    "section": "Gross premium with percent commission and fixed expenses",
+    "label": "Prêmio comercial com comissão percentual e despesas fixas",
+    "section": "Prêmio bruto com comissão percentual e despesas fixas",
     "subgoals": [
-      "Set up the gross premium balance with fixed and proportional expenses",
-      "Solve for $G$ with $(1-c)$ in the denominator",
-      "Check the equation by substituting the gross premium back"
+      "Montar o balanço do prêmio comercial com despesas fixas e proporcionais",
+      "Resolver para $G$ com $(1-c)$ no denominador",
+      "Conferir a equação substituindo o prêmio comercial de volta"
     ]
   },
   {
-    "label": "Gross premium with target profit margin",
-    "section": "Gross premium with target profit margin",
+    "label": "Prêmio comercial com margem de lucro alvo",
+    "section": "Prêmio bruto com margem de lucro alvo",
     "subgoals": [
-      "Derive $G=B A/((1-c-r)\\ddot a)$ for proportional loading",
-      "Compute a gross premium from expense and profit ratios",
-      "Explain why $c+r<1$ is required for a positive solution"
+      "Deduzir $G=B A/((1-c-r)\\ddot a)$ para carregamento proporcional",
+      "Calcular um prêmio comercial a partir das razões de despesa e lucro",
+      "Explicar por que $c+r<1$ é necessário para uma solução positiva"
     ]
   },
   {
-    "label": "Gross premium for term insurance with acquisition expense",
-    "section": "Gross premium for term insurance with acquisition expense",
+    "label": "Prêmio comercial para seguro temporário com despesa de aquisição",
+    "section": "Prêmio bruto para seguro temporário com despesa de aquisição",
     "subgoals": [
-      "Include acquisition expense and annual fixed expense for term insurance",
-      "Compute a term gross premium over a temporary annuity-due",
-      "Separate initial expense loading from recurring expense loading"
+      "Incluir despesa de aquisição e despesa fixa anual para seguro temporário",
+      "Calcular um prêmio comercial temporário sobre uma renda antecipada temporária",
+      "Separar o carregamento de despesa inicial do carregamento de despesa recorrente"
     ]
   }
 ]

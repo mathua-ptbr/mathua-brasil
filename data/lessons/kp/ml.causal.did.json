@@ -1,29 +1,29 @@
 [
   {
-    "label": "The estimator",
-    "section": "The estimator",
+    "label": "O estimador",
+    "section": "O estimador",
     "subgoals": [
-      "Take the treated change",
-      "Take the control change",
-      "Subtract"
+      "Calcular a variação do grupo tratado",
+      "Calcular a variação do grupo de controle",
+      "Subtrair"
     ]
   },
   {
-    "label": "The table",
-    "section": "The table",
+    "label": "A tabela",
+    "section": "A tabela",
     "subgoals": [
-      "Fill the four cells",
-      "Apply the signs",
-      "Read the estimate"
+      "Preencher as quatro células",
+      "Aplicar os sinais",
+      "Ler a estimativa"
     ]
   },
   {
-    "label": "The assumption",
-    "section": "The assumption",
+    "label": "A hipótese",
+    "section": "A hipótese",
     "subgoals": [
-      "State parallel trends",
-      "Plot the pre-period",
-      "Test what is testable"
+      "Enunciar tendências paralelas",
+      "Traçar o gráfico do período pré-tratamento",
+      "Testar o que é testável"
     ]
   }
 ]

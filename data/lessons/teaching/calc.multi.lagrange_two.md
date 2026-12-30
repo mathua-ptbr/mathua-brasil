@@ -1,15 +1,15 @@
-# Lagrange Multipliers with Two Constraints
+# Multiplicadores de Lagrange com Duas Restrições
 
-**Two constraints:** one multiplier is introduced per constraint, so the gradient of the objective lies in the plane spanned by the two constraint gradients at an extremum.
+**Duas restrições:** introduz-se um multiplicador por restrição, de modo que o gradiente da função objetivo pertence ao plano gerado pelos dois gradientes das restrições em um extremo.
 
-## The system of equations
+## O sistema de equações
 
-To extremise a function subject to two constraints, the gradient of the objective is set equal to one multiple of the first constraint gradient plus another multiple of the second. Along with the two constraint equations themselves, this gives as many equations as unknowns: the coordinates and the two multipliers. The geometric meaning is that the objective's gradient lies in the plane spanned by the two constraint gradients, so no small step that keeps both constraints satisfied can increase the objective.
+Para extremar uma função sujeita a duas restrições, o gradiente da função objetivo é igualado a um múltiplo do gradiente da primeira restrição mais outro múltiplo do gradiente da segunda. Juntamente com as duas equações de restrição propriamente ditas, isso fornece tantas equações quantas são as incógnitas: as coordenadas e os dois multiplicadores. O significado geométrico é que o gradiente da função objetivo pertence ao plano gerado pelos dois gradientes das restrições, de modo que nenhum pequeno deslocamento que mantenha ambas as restrições satisfeitas pode aumentar o valor da função objetivo.
 
-## The geometry of two constraints
+## A geometria de duas restrições
 
-Two smooth constraints cut out a curve, and a small motion along that curve is tangent to both constraint surfaces, so it is perpendicular to both constraint gradients. At an extremum the directional derivative of the objective along every such tangent must vanish, which holds exactly when the objective's gradient is a combination of the two constraint gradients. If the two constraint gradients are parallel, the constraints are degenerate at that point and the method must be applied on a smaller set; this is the analogue of a vanishing derivative in the one-constraint case.
+Duas restrições suaves recortam uma curva, e um pequeno movimento ao longo dessa curva é tangente a ambas as superfícies de restrição, portanto é perpendicular aos dois gradientes das restrições. Em um extremo, a derivada direcional da função objetivo ao longo de cada uma dessas tangentes deve se anular, o que ocorre exatamente quando o gradiente da função objetivo é uma combinação dos dois gradientes das restrições. Se os dois gradientes das restrições forem paralelos, as restrições são degeneradas nesse ponto e o método deve ser aplicado sobre um conjunto menor; este é o análogo de uma derivada que se anula no caso de uma única restrição.
 
-## Solving and checking
+## Resolvendo e verificando
 
-Solving the system usually means eliminating the multipliers first and then the constraints, or using the multipliers to express coordinates in terms of them. Every solution of the system is a candidate, and the extrema are found among the candidates, including any points where the constraint gradients are degenerate. When the constrained set is compact the objective attains its extrema, so the candidate list is finite and the comparison is direct, exactly as in unconstrained optimisation.
+Resolver o sistema geralmente significa eliminar primeiro os multiplicadores e depois as restrições, ou usar os multiplicadores para expressar as coordenadas em termos deles. Toda solução do sistema é um candidato, e os extremos são encontrados entre os candidatos, incluindo quaisquer pontos em que os gradientes das restrições sejam degenerados. Quando o conjunto com restrições é compacto, a função objetivo atinge seus extremos, de modo que a lista de candidatos é finita e a comparação é direta, exatamente como na otimização sem restrições.

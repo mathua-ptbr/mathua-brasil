@@ -1,29 +1,29 @@
 [
   {
-    "label": "The estimator",
-    "section": "The estimator",
+    "label": "O estimador",
+    "section": "O estimador",
     "subgoals": [
-      "Form the corrected gradient",
-      "Check the expectation",
-      "Compare with a sample gradient"
+      "Formar o gradiente corrigido",
+      "Verificar a esperança",
+      "Comparar com um gradiente amostral"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Amortise a snapshot",
-      "Count cheap steps",
-      "Choose the epoch length"
+      "Amortizar um snapshot",
+      "Contar passos baratos",
+      "Escolher o comprimento da época"
     ]
   },
   {
-    "label": "A simple form",
-    "section": "A simple form",
+    "label": "Uma forma simples",
+    "section": "Uma forma simples",
     "subgoals": [
-      "Use a constant step",
-      "Refresh the snapshot",
-      "Bound the variance"
+      "Usar um passo constante",
+      "Atualizar o snapshot",
+      "Limitar a variância"
     ]
   }
 ]

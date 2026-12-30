@@ -1,21 +1,21 @@
-# Lagrange multipliers
+# Multiplicadores de Lagrange
 
-## Gradients in line
+## Gradientes alinhados
 
-At an extremum of \(f\) subject to a constraint \(g = c\), the two gradients are parallel:
+Em um extremo de \(f\) sujeito a uma restrição \(g = c\), os dois gradientes são paralelos:
 
 \[\nabla f = \lambda \nabla g.\]
 
-If they were not, a small move along the constraint curve would still change \(f\), so the point would not be an extremum. The constant \(\lambda\) is the multiplier, and it measures how much the optimum would improve if the constraint were relaxed.
+Se não fossem, um pequeno deslocamento ao longo da curva de restrição ainda alteraria \(f\), de modo que o ponto não seria um extremo. A constante \(\lambda\) é o multiplicador, e ela mede o quanto o ótimo melhoraria se a restrição fosse relaxada.
 
-## The method
+## O método
 
-Write the two partial equations together with the constraint and solve. Maximising \(xy\) subject to \(x + y = 10\) gives \(y = \lambda\), \(x = \lambda\) and so \(x = y = 5\), with a maximum value of 25.
+Escreva as duas equações das derivadas parciais junto com a restrição e resolva. Maximizar \(xy\) sujeito a \(x + y = 10\) dá \(y = \lambda\), \(x = \lambda\) e, portanto, \(x = y = 5\), com valor máximo de 25.
 
-Three equations in three unknowns is the usual shape, and the constraint is one of them: it is not solved and substituted, it is carried along.
+Três equações em três incógnitas é o formato usual, e a restrição é uma delas: ela não é resolvida e substituída, é carregada junto.
 
-## Why the tangency condition
+## Por que a condição de tangência
 
-The constraint curve is a level set of \(g\), so its tangent is perpendicular to \(\nabla g\). The level sets of \(f\) are perpendicular to \(\nabla f\). An extremum along the curve is a point where the curve touches a level set of \(f\) rather than crossing it, so the two normals point the same way, which is the parallel condition again.
+A curva de restrição é um conjunto de nível de \(g\), então sua tangente é perpendicular a \(\nabla g\). Os conjuntos de nível de \(f\) são perpendiculares a \(\nabla f\). Um extremo ao longo da curva é um ponto em que a curva toca um conjunto de nível de \(f\) em vez de cruzá-lo, então as duas normais apontam na mesma direção, o que é novamente a condição de paralelismo.
 
-That geometric picture also explains the failure modes: a corner of the constraint, or a point where \(\nabla g\) vanishes, needs to be checked separately because the tangent is not defined there.
+Essa imagem geométrica também explica os casos de falha: um canto da restrição, ou um ponto em que \(\nabla g\) se anula, precisa ser verificado separadamente porque a tangente não está definida ali.

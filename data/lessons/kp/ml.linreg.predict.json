@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substituting into the model",
-    "section": "Substituting into the model",
+    "label": "Substituindo no modelo",
+    "section": "Substituindo no modelo",
     "subgoals": [
-      "Evaluate a fitted line",
-      "Check the arithmetic first",
-      "Report the prediction"
+      "Calcular o valor de uma reta ajustada",
+      "Conferir primeiro a aritmética",
+      "Relatar a previsão"
     ]
   },
   {
-    "label": "What a prediction is not",
-    "section": "What a prediction is not",
+    "label": "O que uma previsão não é",
+    "section": "O que uma predição não é",
     "subgoals": [
-      "Describe it as an average outcome",
-      "Name the spread it omits",
-      "Say why over-trust is common"
+      "Descrevê-la como um resultado médio",
+      "Nomear a dispersão que ela omite",
+      "Explicar por que a confiança excessiva é comum"
     ]
   },
   {
-    "label": "Extrapolation",
-    "section": "Extrapolation",
+    "label": "Extrapolação",
+    "section": "Extrapolação",
     "subgoals": [
-      "Compare the input with the training range",
-      "Say why the line keeps going",
-      "Report an outside-range prediction"
+      "Comparar a entrada com o intervalo de treino",
+      "Explicar por que a reta continua",
+      "Relatar uma previsão fora do intervalo"
     ]
   }
 ]

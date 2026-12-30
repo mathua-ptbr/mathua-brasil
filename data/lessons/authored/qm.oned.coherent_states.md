@@ -1,45 +1,45 @@
-# Coherent states of the harmonic oscillator
+# Estados coerentes do oscilador harmônico
 
-Stationary Fock eigenstates $|n\rangle$ of a harmonic oscillator have fixed energy and permanently zero mean displacement $\langle x\rangle = 0$, looking nothing like a swinging classical pendulum. Erwin Schrodinger and Roy Glauber constructed the most classical-like quantum states of an oscillator or laser mode: coherent states $|\alpha\rangle$, defined as eigenstates of the annihilation operator $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ for any complex number $\alpha$. A coherent state preserves minimum uncertainty $\sigma_x\sigma_p = \hbar/2$ forever without spreading while its centroid executes exact classical sinusoidal motion.
+Os autoestados estacionários de Fock $|n\rangle$ de um oscilador harmônico têm energia fixa e deslocamento médio permanentemente nulo $\langle x\rangle = 0$, não se parecendo em nada com um pêndulo clássico em oscilação. Erwin Schrödinger e Roy Glauber construíram os estados quânticos mais próximos do clássico de um oscilador ou modo de laser: os estados coerentes $|\alpha\rangle$, definidos como autoestados do operador de aniquilação $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ para qualquer número complexo $\alpha$. Um estado coerente preserva a incerteza mínima $\sigma_x\sigma_p = \hbar/2$ para sempre, sem se espalhar, enquanto seu centro executa um movimento senoidal clássico exato.
 
-## Annihilation eigenstates and Poisson Fock statistics
+## Autoestados de aniquilação e estatística de Fock de Poisson
 
-Solving $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ in the Fock basis gives $|\alpha\rangle = e^{-|\alpha|^2/2}\sum_{n=0}^\infty (\alpha^n/\sqrt{n!})|n\rangle$. Photon or phonon counts follow a Poisson distribution $P(n) = e^{-\bar{n}}\bar{n}^n/n!$ with mean $\bar{n} = |\alpha|^2$ and standard deviation $\Delta N = |\alpha|$.
+Resolvendo $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ na base de Fock, obtém-se $|\alpha\rangle = e^{-|\alpha|^2/2}\sum_{n=0}^\infty (\alpha^n/\sqrt{n!})|n\rangle$. As contagens de fótons ou fônons seguem uma distribuição de Poisson $P(n) = e^{-\bar{n}}\bar{n}^n/n!$ com média $\bar{n} = |\alpha|^2$ e desvio padrão $\Delta N = |\alpha|$.
 
-## Minimum uncertainty and non-spreading time evolution
+## Incerteza mínima e evolução temporal sem espalhamento
 
-Under $\hat{H} = \hbar\omega(\hat{N} + \frac{1}{2})$, each Fock component gains $e^{-i(n+1/2)\omega t}$, rotating the eigenvalue to $|\alpha(t)\rangle = e^{-i\omega t/2}|\alpha e^{-i\omega t}\rangle$. Centroids oscillate classically as $\langle x\rangle(t) = \sqrt{2}\,x_0|\alpha|\cos(\omega t - \phi)$ while $\sigma_x = x_0/\sqrt{2}$ and $\sigma_p = p_0/\sqrt{2}$ remain frozen.
+Sob $\hat{H} = \hbar\omega(\hat{N} + \frac{1}{2})$, cada componente de Fock ganha $e^{-i(n+1/2)\omega t}$, rotacionando o autovalor para $|\alpha(t)\rangle = e^{-i\omega t/2}|\alpha e^{-i\omega t}\rangle$. Os centros oscilam classicamente como $\langle x\rangle(t) = \sqrt{2}\,x_0|\alpha|\cos(\omega t - \phi)$, enquanto $\sigma_x = x_0/\sqrt{2}$ e $\sigma_p = p_0/\sqrt{2}$ permanecem congelados.
 
-## Overcompleteness and coherent-state overlap
+## Supercompletude e sobreposição de estados coerentes
 
-Because $\hat{a}$ is non-Hermitian, distinct coherent states are NOT orthogonal: $|\langle\beta|\alpha\rangle|^2 = \exp(-|\alpha - \beta|^2)$. Two coherent states approach orthogonality only when phase-space separation $|\alpha - \beta| \gg 1$.
+Como $\hat{a}$ não é hermitiano, estados coerentes distintos NÃO são ortogonais: $|\langle\beta|\alpha\rangle|^2 = \exp(-|\alpha - \beta|^2)$. Dois estados coerentes se aproximam da ortogonalidade apenas quando a separação no espaço de fase satisfaz $|\alpha - \beta| \gg 1$.
 
-## Definition
+## Definição
 
-For complex $\alpha \in \mathbb{C}$, the normalized coherent state $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ satisfies
+Para $\alpha \in \mathbb{C}$ complexo, o estado coerente normalizado $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ satisfaz
 $$|\alpha\rangle = e^{-|\alpha|^2/2}\sum_{n=0}^\infty \frac{\alpha^n}{\sqrt{n!}}|n\rangle, \qquad P(n) = e^{-|\alpha|^2}\frac{|\alpha|^{2n}}{n!}, \qquad |\langle\beta|\alpha\rangle|^2 = e^{-|\alpha - \beta|^2},$$
-with $\langle\hat{N}\rangle = |\alpha|^2$, $\Delta N = |\alpha|$, $\langle\hat{H}\rangle = \hbar\omega(|\alpha|^2 + \frac{1}{2})$ and $\Delta H = \hbar\omega|\alpha|$.
+com $\langle\hat{N}\rangle = |\alpha|^2$, $\Delta N = |\alpha|$, $\langle\hat{H}\rangle = \hbar\omega(|\alpha|^2 + \frac{1}{2})$ e $\Delta H = \hbar\omega|\alpha|$.
 
-## Derivation
+## Dedução
 
-Putting $|\alpha\rangle = \sum c_n|n\rangle$ into $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$ gives $c_{n+1}\sqrt{n+1} = \alpha c_n \implies c_n = (\alpha^n/\sqrt{n!})c_0$; normalization $|c_0|^2 e^{|\alpha|^2} = 1$ sets $c_0 = e^{-|\alpha|^2/2}$. Normal-ordering $\hat{N}^2 = (\hat{a}^\dagger)^2\hat{a}^2 + \hat{a}^\dagger\hat{a}$ gives $\langle\hat{N}^2\rangle = |\alpha|^4 + |\alpha|^2 \implies \Delta N = |\alpha|$. Summing $\langle\beta|\alpha\rangle = e^{-(|\alpha|^2+|\beta|^2)/2}e^{\beta^*\alpha}$ yields $|\langle\beta|\alpha\rangle|^2 = e^{-|\alpha - \beta|^2}$.
+Substituindo $|\alpha\rangle = \sum c_n|n\rangle$ em $\hat{a}|\alpha\rangle = \alpha|\alpha\rangle$, obtém-se $c_{n+1}\sqrt{n+1} = \alpha c_n \implies c_n = (\alpha^n/\sqrt{n!})c_0$; a normalização $|c_0|^2 e^{|\alpha|^2} = 1$ fixa $c_0 = e^{-|\alpha|^2/2}$. Ordenando normalmente $\hat{N}^2 = (\hat{a}^\dagger)^2\hat{a}^2 + \hat{a}^\dagger\hat{a}$, obtém-se $\langle\hat{N}^2\rangle = |\alpha|^4 + |\alpha|^2 \implies \Delta N = |\alpha|$. Somando $\langle\beta|\alpha\rangle = e^{-(|\alpha|^2+|\beta|^2)/2}e^{\beta^*\alpha}$, chega-se a $|\langle\beta|\alpha\rangle|^2 = e^{-|\alpha - \beta|^2}$.
 
-## Worked example
+## Exemplo resolvido
 
-An optical cavity mode ($\hbar\omega = 2.0\,\mathrm{eV}$) is in coherent state $|\alpha = 3.0\rangle$. Find $\bar{n}$, $\Delta N$, $\langle H\rangle$, $\Delta H$ and $|\langle 2.0|3.0\rangle|^2$.
+Um modo de cavidade óptica ($\hbar\omega = 2.0\,\mathrm{eV}$) está no estado coerente $|\alpha = 3.0\rangle$. Encontre $\bar{n}$, $\Delta N$, $\langle H\rangle$, $\Delta H$ e $|\langle 2.0|3.0\rangle|^2$.
 
-1. Number statistics: $\bar{n} = |\alpha|^2 = 9.0$ and $\Delta N = |\alpha| = 3.0$.
-2. Energy statistics: $\langle H\rangle = 2.0(9.0 + 0.5) = 19.0\,\mathrm{eV}$ and $\Delta H = 2.0(3.0) = 6.0\,\mathrm{eV}$. Unit check: $\mathrm{eV}$.
-3. Overlap: $|\langle 2.0|3.0\rangle|^2 = e^{-|3.0 - 2.0|^2} = e^{-1} \approx 0.3679$.
+1. Estatística do número: $\bar{n} = |\alpha|^2 = 9.0$ e $\Delta N = |\alpha| = 3.0$.
+2. Estatística da energia: $\langle H\rangle = 2.0(9.0 + 0.5) = 19.0\,\mathrm{eV}$ e $\Delta H = 2.0(3.0) = 6.0\,\mathrm{eV}$. Verificação de unidade: $\mathrm{eV}$.
+3. Sobreposição: $|\langle 2.0|3.0\rangle|^2 = e^{-|3.0 - 2.0|^2} = e^{-1} \approx 0.3679$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $|\alpha| \to 0$, $|\alpha\rangle \to |0\rangle$ recovers the vacuum ground state. As $|\alpha| \to \infty$ (classical laser), relative fluctuation $\Delta N/\bar{n} = 1/|\alpha| \to 0$ vanishes. Non-spreading evolution requires strictly harmonic $\hat{H}$; Kerr nonlinearities distort coherent states into nonclassical squeezed states.
+Quando $|\alpha| \to 0$, $|\alpha\rangle \to |0\rangle$ recupera o estado fundamental de vácuo. Quando $|\alpha| \to \infty$ (laser clássico), a flutuação relativa $\Delta N/\bar{n} = 1/|\alpha| \to 0$ se anula. A evolução sem espalhamento exige $\hat{H}$ estritamente harmônico; não linearidades de Kerr distorcem os estados coerentes em estados comprimidos não clássicos.
 
-### Common mistake
+### Erro comum
 
-Students often assume distinct coherent states are orthogonal or confuse $|\alpha = 2\rangle$ with Fock state $|n = 2\rangle$. Coherent states always overlap with $|\langle\beta|\alpha\rangle|^2 = e^{-|\alpha-\beta|^2} > 0$, and $|\alpha = 2\rangle$ has mean $\bar{n} = 4$ spread across all $n \ge 0$.
+Os estudantes frequentemente supõem que estados coerentes distintos são ortogonais ou confundem $|\alpha = 2\rangle$ com o estado de Fock $|n = 2\rangle$. Os estados coerentes sempre se sobrepõem com $|\langle\beta|\alpha\rangle|^2 = e^{-|\alpha-\beta|^2} > 0$, e $|\alpha = 2\rangle$ tem média $\bar{n} = 4$ distribuída por todos os $n \ge 0$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Creation and annihilation ladder operators and underpins shot-noise limits in laser interferometry.
+Esta aula se baseia nos operadores escada de criação e aniquilação e fundamenta os limites de ruído de disparo na interferometria a laser.

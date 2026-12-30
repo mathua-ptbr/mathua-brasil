@@ -1,17 +1,17 @@
-# Orthogonal projection
+# Projeção ortogonal
 
-Orthogonal projection finds the point of a closed subspace closest to a given vector. In a Hilbert space the closest point is unique and the error is orthogonal to the subspace.
+A projeção ortogonal encontra o ponto de um subespaço fechado mais próximo de um vetor dado. Em um espaço de Hilbert, o ponto mais próximo é único e o erro é ortogonal ao subespaço.
 
-## Closest points
+## Pontos mais próximos
 
-Take the subspace \(M\) spanned by \((1,1)\) in \(\mathbb{R}^2\) and the point \(x = (2,0)\). The closest point of \(M\) is \((1,1)\), and the distance is \(\sqrt{2} \approx 1.414\). Any other multiple of \((1,1)\) is farther away, so the nearest point is unique.
+Tome o subespaço \(M\) gerado por \((1,1)\) em \(\mathbb{R}^2\) e o ponto \(x = (2,0)\). O ponto mais próximo de \(M\) é \((1,1)\), e a distância é \(\sqrt{2} \approx 1,414\). Qualquer outro múltiplo de \((1,1)\) está mais distante, então o ponto mais próximo é único.
 
-## The projection theorem
+## O teorema da projeção
 
-For a closed subspace \(M\) of a Hilbert space every \(x\) splits uniquely as \(Px + (x - Px)\), with \(Px\) in \(M\) and \(x - Px\) orthogonal to \(M\). Here \(x - Px = (1,-1)\), whose inner product with \((1,1)\) is 0. The map \(P\) is linear and has norm at most 1.
+Para um subespaço fechado \(M\) de um espaço de Hilbert, todo \(x\) se decompõe de forma única como \(Px + (x - Px)\), com \(Px\) em \(M\) e \(x - Px\) ortogonal a \(M\). Aqui \(x - Px = (1,-1)\), cujo produto interno com \((1,1)\) é 0. A aplicação \(P\) é linear e tem norma no máximo 1.
 
-## Orthonormal expansions
+## Expansões ortonormais
 
-With an orthonormal basis \(e_n\), the projection onto the span of the first \(N\) vectors is \(\sum_{n \le N} \langle x, e_n\rangle e_n\). For \(x = (2,0)\) and \(e_1 = (1,1)/\sqrt{2}\), the coefficient is \(\sqrt{2}\) and the projection is \((1,1)\). Best approximation and Fourier expansion are the same operation.
+Com uma base ortonormal \(e_n\), a projeção sobre o subespaço gerado pelos primeiros \(N\) vetores é \(\sum_{n \le N} \langle x, e_n\rangle e_n\). Para \(x = (2,0)\) e \(e_1 = (1,1)/\sqrt{2}\), o coeficiente é \(\sqrt{2}\) e a projeção é \((1,1)\). Melhor aproximação e expansão de Fourier são a mesma operação.
 
-Projection replaces a vector by its shadow, and orthogonality is what makes the shadow the closest point.
+A projeção substitui um vetor por sua sombra, e a ortogonalidade é o que faz da sombra o ponto mais próximo.

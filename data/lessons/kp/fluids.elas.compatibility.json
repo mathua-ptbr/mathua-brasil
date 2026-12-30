@@ -1,29 +1,29 @@
 [
   {
-    "label": "Saint-Venant compatibility residual in two dimensions",
-    "section": "Saint-Venant compatibility residual in two dimensions",
+    "label": "Resíduo de compatibilidade de Saint-Venant em duas dimensões",
+    "section": "Resíduo de compatibilidade de Saint-Venant em duas dimensões",
     "subgoals": [
-      "Differentiate a polynomial plane strain field twice to form the compatibility residual",
-      "Identify a strain field as compatible only when the residual vanishes identically",
-      "Explain why compatibility is required for single-valued displacement"
+      "Derivar duas vezes um campo polinomial de deformação plana para formar o resíduo de compatibilidade",
+      "Identificar um campo de deformação como compatível apenas quando o resíduo se anula identicamente",
+      "Explicar por que a compatibilidade é necessária para que o deslocamento seja unívoco"
     ]
   },
   {
-    "label": "Axisymmetric strain and compatibility",
-    "section": "Axisymmetric strain and compatibility",
+    "label": "Deformação axissimétrica e compatibilidade",
+    "section": "Deformação axissimétrica e compatibilidade",
     "subgoals": [
-      "Express radial and hoop strains in terms of axisymmetric radial displacement",
-      "Verify the axisymmetric compatibility relation by differentiation",
-      "Check the domain restriction at r = 0 for a 1/r displacement term"
+      "Expressar as deformações radial e circunferencial em termos do deslocamento radial axissimétrico",
+      "Verificar a relação de compatibilidade axissimétrica por derivação",
+      "Verificar a restrição de domínio em r = 0 para um termo de deslocamento 1/r"
     ]
   },
   {
-    "label": "Strain field from a compatible displacement",
-    "section": "Strain field from a compatible displacement",
+    "label": "Campo de deformação a partir de um deslocamento compatível",
+    "section": "Campo de deformações a partir de um deslocamento compatível",
     "subgoals": [
-      "Compute normal and engineering shear strains from a polynomial displacement field",
-      "Evaluate engineering shear strain at a specified point",
-      "Explain why strain fields constructed from displacements are automatically compatible"
+      "Calcular as deformações normais e a deformação de cisalhamento de engenharia a partir de um campo polinomial de deslocamento",
+      "Calcular a deformação de cisalhamento de engenharia em um ponto especificado",
+      "Explicar por que campos de deformação construídos a partir de deslocamentos são automaticamente compatíveis"
     ]
   }
 ]

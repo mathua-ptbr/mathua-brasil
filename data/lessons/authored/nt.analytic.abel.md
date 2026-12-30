@@ -1,21 +1,21 @@
-# Abel summation
+# Soma de Abel
 
-Abel summation converts a sum of coefficients times a smooth weight into an integral of the partial sums. It is the discrete analogue of integration by parts.
+A soma de Abel converte uma soma de coeficientes multiplicados por um peso suave em uma integral das somas parciais. É o análogo discreto da integração por partes.
 
-## The identity
+## A identidade
 
-The sum of a(n) f(n) equals the partial sum at the top times f at the top, minus an integral of the partial sums against the derivative of f.
+A soma de a(n) f(n) é igual à soma parcial no limite superior vezes f no limite superior, menos uma integral das somas parciais contra a derivada de f.
 
-## Polynomial weights
+## Pesos polinomiais
 
-When the coefficients are all one, the partial sums are the identity. Summing a polynomial then reduces to an integral of a polynomial.
+Quando os coeficientes são todos iguais a um, as somas parciais são a identidade. Somar um polinômio então se reduz a uma integral de um polinômio.
 
-## Why it helps
+## Por que isso ajuda
 
-The identity replaces pointwise knowledge of the coefficients with knowledge of their averages. Average information is usually easier to estimate.
+A identidade substitui o conhecimento pontual dos coeficientes pelo conhecimento de suas médias. Informação sobre médias costuma ser mais fácil de estimar.
 
-To check your understanding, write the boundary term, sum unit coefficients and replace coefficients by averages.
+Para verificar seu entendimento, escreva o termo de fronteira, some coeficientes unitários e substitua os coeficientes por médias.
 
-Abel summation trades a sum for an integral, and the price is only a boundary term.
+A soma de Abel troca uma soma por uma integral, e o preço é apenas um termo de fronteira.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

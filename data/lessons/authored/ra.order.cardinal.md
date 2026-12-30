@@ -1,17 +1,17 @@
-# Cardinal arithmetic
+# Aritmética cardinal
 
-Two sets have the same cardinal when a bijection joins them. Cardinal arithmetic studies the operations of disjoint union and Cartesian product on these sizes.
+Dois conjuntos têm o mesmo cardinal quando uma bijeção os une. A aritmética cardinal estuda as operações de união disjunta e produto cartesiano sobre esses tamanhos.
 
-## Cardinal numbers
+## Números cardinais
 
-The cardinal of a finite set is its number of elements. The cardinal of the natural numbers is \(\aleph_0\), and the evens also have cardinal \(\aleph_0\) because \(n \mapsto 2n\) is a bijection. A set is countable exactly when it is finite or has cardinal \(\aleph_0\).
+O cardinal de um conjunto finito é o seu número de elementos. O cardinal dos números naturais é \(\aleph_0\), e os números pares também têm cardinal \(\aleph_0\) porque \(n \mapsto 2n\) é uma bijeção. Um conjunto é enumerável exatamente quando é finito ou tem cardinal \(\aleph_0\).
 
-## Sums and products
+## Somas e produtos
 
-The sum \(|A| + |B|\) is the cardinal of the disjoint union. The product \(|A| \cdot |B|\) is the cardinal of \(A \times B\). For infinite cardinals both operations collapse to the larger factor: \(\aleph_0 + \aleph_0 = \aleph_0\), and \(\aleph_0 \cdot \aleph_0 = \aleph_0\). The grid of pairs of naturals is countable by diagonals, so the product of two countable sets is countable.
+A soma \(|A| + |B|\) é o cardinal da união disjunta. O produto \(|A| \cdot |B|\) é o cardinal de \(A \times B\). Para cardinais infinitos, ambas as operações se reduzem ao fator maior: \(\aleph_0 + \aleph_0 = \aleph_0\), e \(\aleph_0 \cdot \aleph_0 = \aleph_0\). A grade de pares de naturais é enumerável por diagonais, então o produto de dois conjuntos enumeráveis é enumerável.
 
-## Counting the continuum
+## Contando o contínuo
 
-The real numbers have cardinal \(2^{\aleph_0}\), the cardinal of the power set of the naturals. The interval \((0,1)\) alone has this cardinal, since a tangent substitution bijects it with the line. Addition and multiplication fix it: \(2^{\aleph_0} + 2^{\aleph_0} = 2^{\aleph_0}\), and the plane has the same cardinal as the line. Whether \(2^{\aleph_0}\) is \(\aleph_1\) is independent of the usual axioms.
+Os números reais têm cardinal \(2^{\aleph_0}\), o cardinal do conjunto das partes dos naturais. O intervalo \((0,1)\) sozinho tem esse cardinal, pois uma substituição por tangente o coloca em bijeção com a reta. A adição e a multiplicação o fixam: \(2^{\aleph_0} + 2^{\aleph_0} = 2^{\aleph_0}\), e o plano tem o mesmo cardinal que a reta. Se \(2^{\aleph_0}\) é \(\aleph_1\) é independente dos axiomas usuais.
 
-Cardinal arithmetic counts without ordering, and its laws show that infinity absorbs the operations that enlarge finite sets.
+A aritmética cardinal conta sem ordenar, e suas leis mostram que o infinito absorve as operações que ampliam conjuntos finitos.

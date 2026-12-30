@@ -1,41 +1,41 @@
-# Concrete categories
+# Categorias concretas
 
-A concrete category is equipped with a faithful forgetful functor to the category of sets, so each object has an underlying set and each morphism has an underlying function. The forgetful functor remembers enough to distinguish morphisms but need not preserve injectivity or surjectivity in both directions. This lesson studies the forgetful functor, monomorphisms and isomorphisms in concrete categories.
+Uma categoria concreta é equipada com um funtor fiel de esquecimento para a categoria dos conjuntos, de modo que cada objeto tem um conjunto subjacente e cada morfismo tem uma função subjacente. O funtor de esquecimento lembra o suficiente para distinguir morfismos, mas não precisa preservar a injetividade ou a sobrejetividade em ambas as direções. Esta lição estuda o funtor de esquecimento, os monomorfismos e os isomorfismos em categorias concretas.
 
-## Definition and notation
+## Definição e notação
 
-A **concrete category** is a pair $(\mathcal{C},U)$ where $\mathcal{C}$ is a category and $U:\mathcal{C}\to\mathbf{Set}$ is a faithful functor. The set $U(x)$ is the **underlying set** of an object $x$ and $U(f)$ is the **underlying function** of a morphism $f$. Faithfulness means that if $U(f)=U(g)$ for morphisms with the same domain and codomain, then $f=g$.
+Uma **categoria concreta** é um par $(\mathcal{C},U)$ em que $\mathcal{C}$ é uma categoria e $U:\mathcal{C}\to\mathbf{Set}$ é um funtor fiel. O conjunto $U(x)$ é o **conjunto subjacente** de um objeto $x$ e $U(f)$ é a **função subjacente** de um morfismo $f$. A fidelidade significa que, se $U(f)=U(g)$ para morfismos com o mesmo domínio e contradomínio, então $f=g$.
 
-## Concrete categories and the forgetful functor
+## Categorias concretas e o funtor de esquecimento
 
-The category of sets with its identity functor is the prototypical concrete category; the category of groups with its forgetful functor to sets is another. For finite sets, the underlying function of a morphism from an $n$-element set to an $m$-element set is simply a function, so there are $m^n$ morphisms. Faithfulness guarantees that two distinct morphisms cannot have the same underlying function, so counting underlying functions counts morphisms.
+A categoria dos conjuntos com seu funtor identidade é a categoria concreta prototípica; a categoria dos grupos com seu funtor de esquecimento para os conjuntos é outra. Para conjuntos finitos, a função subjacente de um morfismo de um conjunto de $n$ elementos para um conjunto de $m$ elementos é simplesmente uma função, de modo que há $m^n$ morfismos. A fidelidade garante que dois morfismos distintos não podem ter a mesma função subjacente, então contar funções subjacentes é contar morfismos.
 
-## Monomorphisms under a faithful forgetful functor
+## Monomorfismos sob um funtor de esquecimento fiel
 
-In a concrete category, a morphism whose underlying function is injective is always a monomorphism. If $U(f)$ is injective and $f\circ g=f\circ h$, then $U(f)\circ U(g)=U(f)\circ U(h)$, so injectivity of $U(f)$ gives $U(g)=U(h)$ and faithfulness of $U$ gives $g=h$. In the concrete category of finite sets every monomorphism has injective underlying function, so monomorphisms from an $a$-element set to a $b$-element set number the falling factorial $b(b-1)\cdots(b-a+1)$.
+Em uma categoria concreta, um morfismo cuja função subjacente é injetiva é sempre um monomorfismo. Se $U(f)$ é injetiva e $f\circ g=f\circ h$, então $U(f)\circ U(g)=U(f)\circ U(h)$, de modo que a injetividade de $U(f)$ dá $U(g)=U(h)$ e a fidelidade de $U$ dá $g=h$. Na categoria concreta dos conjuntos finitos, todo monomorfismo tem função subjacente injetiva, então os monomorfismos de um conjunto de $a$ elementos para um conjunto de $b$ elementos são em número do fatorial decrescente $b(b-1)\cdots(b-a+1)$.
 
-## Isomorphisms in concrete categories
+## Isomorfismos em categorias concretas
 
-An isomorphism in a concrete category has a bijective underlying function, but the converse can fail when the bijection does not respect the extra structure. In the concrete category of finite sets, structure is trivial, so isomorphisms are exactly bijections. An isomorphism from an $n$-element set to an $m$-element set exists exactly when $n=m$ and then there are $n!$ isomorphisms.
+Um isomorfismo em uma categoria concreta tem uma função subjacente bijetiva, mas a recíproca pode falhar quando a bijeção não respeita a estrutura adicional. Na categoria concreta dos conjuntos finitos, a estrutura é trivial, então os isomorfismos são exatamente as bijeções. Um isomorfismo de um conjunto de $n$ elementos para um conjunto de $m$ elementos existe exatamente quando $n=m$ e, nesse caso, há $n!$ isomorfismos.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Let $(\mathcal{C},U)$ be a concrete category. If $f:x\to y$ is a morphism whose underlying function $U(f)$ is injective, then $f$ is a monomorphism of $\mathcal{C}$.
+**Proposição.** Seja $(\mathcal{C},U)$ uma categoria concreta. Se $f:x\to y$ é um morfismo cuja função subjacente $U(f)$ é injetiva, então $f$ é um monomorfismo de $\mathcal{C}$.
 
-- Proof. Let $g,h:z\to x$ satisfy $f\circ g=f\circ h$. Applying the functor $U$ gives $U(f)\circ U(g)=U(f)\circ U(h)$. Since $U(f)$ is an injective function, composing on the left by $U(f)$ cancels and yields $U(g)=U(h)$. Faithfulness of $U$ now implies $g=h$. Hence $f$ is left-cancellable, which is the definition of a monomorphism.
+- Prova. Sejam $g,h:z\to x$ tais que $f\circ g=f\circ h$. Aplicando o funtor $U$, obtemos $U(f)\circ U(g)=U(f)\circ U(h)$. Como $U(f)$ é uma função injetiva, compor à esquerda por $U(f)$ cancela e resulta em $U(g)=U(h)$. A fidelidade de $U$ agora implica $g=h$. Logo, $f$ é cancelável à esquerda, que é a definição de monomorfismo.
 
-## Worked example
+## Exemplo resolvido
 
-In the concrete category of finite sets, consider morphisms from a 3-element set to a 7-element set. The number of monomorphisms is $7\cdot 6\cdot 5=210$, since the first input has 7 possible images, the second has 6 and the third has 5. The number of isomorphisms from a 4-element set to another 4-element set is $4!=24$.
+Na categoria concreta dos conjuntos finitos, considere morfismos de um conjunto de 3 elementos para um conjunto de 7 elementos. O número de monomorfismos é $7\cdot 6\cdot 5=210$, pois a primeira entrada tem 7 imagens possíveis, a segunda tem 6 e a terceira tem 5. O número de isomorfismos de um conjunto de 4 elementos para outro conjunto de 4 elementos é $4!=24$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The forgetful functor from groups to sets is faithful, yet a group homomorphism with bijective underlying function is an isomorphism only because the inverse function automatically respects multiplication: if $\varphi(ab)=\varphi(a)\varphi(b)$ and $\varphi$ is bijective, then $\varphi^{-1}(xy)=\varphi^{-1}(x)\varphi^{-1}(y)$. For a category of topological spaces, however, a continuous bijection need not have continuous inverse, so not every bijective underlying map is an isomorphism.
+O funtor de esquecimento dos grupos para os conjuntos é fiel, mas um homomorfismo de grupos com função subjacente bijetiva é um isomorfismo apenas porque a função inversa respeita automaticamente a multiplicação: se $\varphi(ab)=\varphi(a)\varphi(b)$ e $\varphi$ é bijetiva, então $\varphi^{-1}(xy)=\varphi^{-1}(x)\varphi^{-1}(y)$. Para uma categoria de espaços topológicos, no entanto, uma bijeção contínua não precisa ter inversa contínua, então nem toda aplicação subjacente bijetiva é um isomorfismo.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to assume that a faithful forgetful functor reflects every categorical property in the strongest possible sense. Faithfulness gives injectivity on each hom-set, so monomorphisms with injective underlying function are monomorphisms, but monomorphisms in the concrete category need not always have injective underlying function; stronger conditions such as the existence of a free object are needed for that reflection.
+Um erro comum é supor que um funtor de esquecimento fiel reflete toda propriedade categórica no sentido mais forte possível. A fidelidade dá injetividade em cada hom-conjunto, então monomorfismos com função subjacente injetiva são monomorfismos, mas os monomorfismos na categoria concreta nem sempre precisam ter função subjacente injetiva; condições mais fortes, como a existência de um objeto livre, são necessárias para essa reflexão.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on subcategories and the definition of a group. It leads to free-forgetful adjunctions, representable functors and the Yoneda embedding, which turns any category into a concrete category of presheaves.
+Esta lição se baseia em subcategorias e na definição de grupo. Ela conduz às adjunções livre-esquecimento, aos funtores representáveis e ao mergulho de Yoneda, que transforma qualquer categoria em uma categoria concreta de pré-feixes.

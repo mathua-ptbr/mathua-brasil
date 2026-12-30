@@ -3,27 +3,27 @@
     "label": "Cliques",
     "section": "Cliques",
     "subgoals": [
-      "State the governing relation for clique number",
-      "Identify the quantities in the cliques step",
-      "Carry out the cliques computation"
+      "Enunciar a relação que rege o número de clique",
+      "Identificar as quantidades na etapa de cliques",
+      "Realizar o cálculo de cliques"
     ]
   },
   {
-    "label": "The clique number",
-    "section": "The clique number",
+    "label": "O número de clique",
+    "section": "O número de clique",
     "subgoals": [
-      "State the governing relation for clique number",
-      "Identify the quantities in the the clique number step",
-      "Carry out the the clique number computation"
+      "Enunciar a relação que rege o número de clique",
+      "Identificar as quantidades na etapa do número de clique",
+      "Realizar o cálculo do número de clique"
     ]
   },
   {
-    "label": "Maximum cliques",
-    "section": "Maximum cliques",
+    "label": "Cliques máximas",
+    "section": "Cliques máximos",
     "subgoals": [
-      "State the governing relation for clique number",
-      "Identify the quantities in the maximum cliques step",
-      "Carry out the maximum cliques computation"
+      "Enunciar a relação que rege o número de clique",
+      "Identificar as quantidades na etapa de cliques máximas",
+      "Realizar o cálculo de cliques máximas"
     ]
   }
 ]

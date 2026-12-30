@@ -1,21 +1,21 @@
-# Armijo sufficient decrease
+# Condição de Armijo para decréscimo suficiente
 
-The Armijo condition requires a sufficient decrease in the objective along the search direction. It rules out steps that are too long to help and too short to make progress.
+A condição de Armijo exige um decréscimo suficiente da função objetivo ao longo da direção de busca. Ela descarta passos longos demais para ajudar e curtos demais para gerar progresso.
 
-## Statement
+## Enunciado
 
-\(f(x+\alpha p)\le f(x)+c\alpha\nabla f(x)^{T}p\) with a small constant \(c\), typically \(10^{-4}\). The right side is a line with slight negative slope.
+\(f(x+\alpha p)\le f(x)+c\alpha\nabla f(x)^{T}p\) com uma constante pequena \(c\), tipicamente \(10^{-4}\). O lado direito é uma reta com leve inclinação negativa.
 
-## Backtracking
+## Retrocesso
 
-Starting from \(\alpha=1\), the step is multiplied by a factor \(\rho\in(0,1)\) until the condition holds. Each trial costs one function evaluation.
+Partindo de \(\alpha=1\), o passo é multiplicado por um fator \(\rho\in(0,1)\) até que a condição seja satisfeita. Cada tentativa custa uma avaliação da função.
 
-## Why it suffices
+## Por que é suficiente
 
-Together with a curvature condition on the same step, Armijo guarantees convergence of the line-search method. Alone it still prevents unbounded increase.
+Junto com uma condição de curvatura no mesmo passo, Armijo garante a convergência do método de busca linear. Sozinha, ainda impede crescimento ilimitado.
 
-To check your understanding, write the inequality, start at one and pair with curvature.
+Para verificar seu entendimento, escreva a desigualdade, comece em um e combine com a curvatura.
 
-Armijo asks for a fraction of the decrease the gradient predicts.
+Armijo pede uma fração do decréscimo que o gradiente prevê.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

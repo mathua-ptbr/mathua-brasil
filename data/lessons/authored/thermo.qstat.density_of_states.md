@@ -1,48 +1,48 @@
-# Quantum density of states in momentum space
+# Densidade de estados quântica no espaço de momentos
 
-Replacing discrete sums over quantum wavevectors $\mathbf{k}$ with smooth integrals requires knowing how many single-particle orbitals pack into each energy interval $[E, E + dE]$. That weighting function — the **density of states** $g(E)$ — depends purely on spatial dimensionality $d$, the dispersion relation $E(k)$ and internal spin degeneracy $g_s$. It is the geometric backbone of Fermi gases, Bose-Einstein condensates, Planck radiation and Debye phonons.
+Substituir somas discretas sobre vetores de onda quânticos $\mathbf{k}$ por integrais suaves exige saber quantos orbitais de partícula única cabem em cada intervalo de energia $[E, E + dE]$. Essa função de ponderação — a **densidade de estados** $g(E)$ — depende puramente da dimensionalidade espacial $d$, da relação de dispersão $E(k)$ e da degenerescência de spin interna $g_s$. Ela é a espinha dorsal geométrica dos gases de Fermi, dos condensados de Bose-Einstein, da radiação de Planck e dos fônons de Debye.
 
-## Momentum-space k-state counting in a cubic box
+## Contagem de estados k no espaço de momentos em uma caixa cúbica
 
-For a particle in a 3D cubic box of volume $V = L^3$ with periodic boundary conditions, allowed wavevectors form a grid $k_i = 2\pi n_i / L$ with spacing $2\pi/L$, so each orbital occupies $k$-space volume $(2\pi)^3 / V$. Including spin degeneracy $g_s$, the total number of orbitals with $|\mathbf{k}| \le k$ is
+Para uma partícula em uma caixa cúbica 3D de volume $V = L^3$ com condições de contorno periódicas, os vetores de onda permitidos formam uma grade $k_i = 2\pi n_i / L$ com espaçamento $2\pi/L$, de modo que cada orbital ocupa um volume no espaço $k$ de $(2\pi)^3 / V$. Incluindo a degenerescência de spin $g_s$, o número total de orbitais com $|\mathbf{k}| \le k$ é
 $$N(k) = g_s \frac{\frac{4}{3}\pi k^3}{(2\pi)^3/V} = g_s \frac{V k^3}{6\pi^2}.$$
 
-## Energy density of states g(E) in 1D, 2D and 3D
+## Densidade de estados em energia g(E) em 1D, 2D e 3D
 
-For non-relativistic particles with quadratic dispersion $E = \hbar^2 k^2 / (2m)$, converting $N(k)$ to $N(E)$ and differentiating gives $g(E) = dN/dE \propto E^{d/2 - 1}$:
-$$g_{3\text{D}}(E) = g_s \frac{V}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2} E^{1/2}, \qquad g_{2\text{D}}(E) = g_s \frac{A m}{2\pi \hbar^2}\text{ (constant)}, \qquad g_{1\text{D}}(E) \propto E^{-1/2}.$$
+Para partículas não relativísticas com dispersão quadrática $E = \hbar^2 k^2 / (2m)$, converter $N(k)$ em $N(E)$ e derivar fornece $g(E) = dN/dE \propto E^{d/2 - 1}$:
+$$g_{3\text{D}}(E) = g_s \frac{V}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2} E^{1/2}, \qquad g_{2\text{D}}(E) = g_s \frac{A m}{2\pi \hbar^2}\text{ (constante)}, \qquad g_{1\text{D}}(E) \propto E^{-1/2}.$$
 
-## Spin degeneracy and relativistic linear-dispersion DOS
+## Degenerescência de spin e densidade de estados relativística com dispersão linear
 
-For massless bosons (photons or acoustic phonons with $E = \hbar c k$ and polarization count $g_s$), substituting $k = E/(\hbar c)$ into $N(k)$ in 3D gives
+Para bósons sem massa (fótons ou fônons acústicos com $E = \hbar c k$ e número de polarizações $g_s$), substituir $k = E/(\hbar c)$ em $N(k)$ em 3D fornece
 $$N(E) = g_s \frac{V E^3}{6\pi^2 (\hbar c)^3} \implies g_{\text{rel}}(E) = g_s \frac{V E^2}{2\pi^2 (\hbar c)^3} \propto E^2.$$
 
-## Definition
+## Definição
 
-The **density of states** $g(E) = dN/dE$ has SI unit $\text{J}^{-1}$ (or $\text{J}^{-1}\text{m}^{-3}$ per unit volume), so $g(E)\,dE$ is the dimensionless number of single-particle quantum states in $[E, E + dE]$. Here $V$ ($\text{m}^3$), $k$ ($\text{m}^{-1}$) and $\hbar = 1.055 \times 10^{-34}\text{ J}\cdot\text{s}$.
+A **densidade de estados** $g(E) = dN/dE$ tem unidade no SI $\text{J}^{-1}$ (ou $\text{J}^{-1}\text{m}^{-3}$ por unidade de volume), de modo que $g(E)\,dE$ é o número adimensional de estados quânticos de partícula única em $[E, E + dE]$. Aqui $V$ ($\text{m}^3$), $k$ ($\text{m}^{-1}$) e $\hbar = 1,055 \times 10^{-34}\text{ J}\cdot\text{s}$.
 
-## Derivation
+## Dedução
 
-With hard-wall boundary conditions $\psi = 0$ on the faces of a cube of side $L$, $k_x, k_y, k_z = \pi n_i / L$ with *positive* integers $n_i \ge 1$, giving $k$-cell volume $(\pi/L)^3$ restricted to the positive octant ($\frac{1}{8}$ of the sphere). Thus
+Com condições de contorno de parede rígida $\psi = 0$ nas faces de um cubo de lado $L$, $k_x, k_y, k_z = \pi n_i / L$ com inteiros *positivos* $n_i \ge 1$, dando volume de célula em $k$ igual a $(\pi/L)^3$ restrito ao octante positivo ($\frac{1}{8}$ da esfera). Assim,
 $$N(k) = g_s \frac{\frac{1}{8}\left(\frac{4}{3}\pi k^3\right)}{(\pi/L)^3} = g_s \frac{V k^3}{6\pi^2},$$
-identical to periodic boundary conditions. Substituting $k = \sqrt{2mE}/\hbar$ gives $N(E) = g_s \frac{V}{6\pi^2}(2m/\hbar^2)^{3/2} E^{3/2}$; differentiating with respect to $E$ produces $g_{3\text{D}}(E) = g_s \frac{V}{4\pi^2}(2m/\hbar^2)^{3/2} E^{1/2}$.
+idêntico ao caso de condições de contorno periódicas. Substituir $k = \sqrt{2mE}/\hbar$ fornece $N(E) = g_s \frac{V}{6\pi^2}(2m/\hbar^2)^{3/2} E^{3/2}$; derivar em relação a $E$ produz $g_{3\text{D}}(E) = g_s \frac{V}{4\pi^2}(2m/\hbar^2)^{3/2} E^{1/2}$.
 
-## Worked example
+## Exemplo resolvido
 
-A 3D non-relativistic gas ($g(E) = C V E^{1/2}$) has $g(E_0) = 1.20 \times 10^{22}\text{ J}^{-1}$ at $E_0 = 4.0\text{ eV}$ in volume $V_0$. Find $g(E)$ when energy rises to $E_1 = 9.0\text{ eV}$ and volume doubles to $V_1 = 2 V_0$. Also find the ratio $N_{\text{rel}}(2E)/N_{\text{rel}}(E)$ for 3D photons.
+Um gás não relativístico 3D ($g(E) = C V E^{1/2}$) tem $g(E_0) = 1,20 \times 10^{22}\text{ J}^{-1}$ em $E_0 = 4,0\text{ eV}$ no volume $V_0$. Encontre $g(E)$ quando a energia sobe para $E_1 = 9,0\text{ eV}$ e o volume dobra para $V_1 = 2 V_0$. Encontre também a razão $N_{\text{rel}}(2E)/N_{\text{rel}}(E)$ para fótons em 3D.
 
-Because $g_{3\text{D}}(E) \propto V E^{1/2}$:
-$$g(E_1, V_1) = g(E_0, V_0)\left(\frac{V_1}{V_0}\right)\left(\frac{E_1}{E_0}\right)^{1/2} = (1.20 \times 10^{22})(2)\sqrt{\frac{9.0}{4.0}} = (2.40 \times 10^{22})(1.5) = 3.60 \times 10^{22}\text{ J}^{-1}.$$
-For 3D photons, $N(E) \propto E^3$, so doubling the cutoff energy multiplies the state count by $2^3 = 8$. Dimensional check: all ratios are dimensionless, preserving $\text{J}^{-1}$.
+Como $g_{3\text{D}}(E) \propto V E^{1/2}$:
+$$g(E_1, V_1) = g(E_0, V_0)\left(\frac{V_1}{V_0}\right)\left(\frac{E_1}{E_0}\right)^{1/2} = (1,20 \times 10^{22})(2)\sqrt{\frac{9,0}{4,0}} = (2,40 \times 10^{22})(1,5) = 3,60 \times 10^{22}\text{ J}^{-1}.$$
+Para fótons em 3D, $N(E) \propto E^3$, de modo que dobrar a energia de corte multiplica a contagem de estados por $2^3 = 8$. Verificação dimensional: todas as razões são adimensionais, preservando $\text{J}^{-1}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In the macroscopic limit $L \to \infty$, level spacing $\Delta E \propto L^{-2} \to 0$ becomes much smaller than $k_B T$, justifying the continuum integral $\sum_k \to \int g(E)\,dE$. In mesoscopic quantum dots or nanowires where $\Delta E \gtrsim k_B T$, the continuum DOS fails and discrete energy levels must be summed directly. Note also that $g_{3\text{D}}(0) = 0$, which suppresses low-energy states unless a macroscopic ground-state condensate forms separately (as in BEC).
+No limite macroscópico $L \to \infty$, o espaçamento entre níveis $\Delta E \propto L^{-2} \to 0$ torna-se muito menor que $k_B T$, justificando a integral no contínuo $\sum_k \to \int g(E)\,dE$. Em pontos quânticos ou nanofios mesoscópicos, onde $\Delta E \gtrsim k_B T$, a densidade de estados no contínuo falha e os níveis discretos de energia devem ser somados diretamente. Observe também que $g_{3\text{D}}(0) = 0$, o que suprime estados de baixa energia a menos que um condensado macroscópico de estado fundamental se forme separadamente (como no CBE).
 
-### Common mistake
+### Erro comum
 
-Forgetting to divide by 8 when using hard-wall $k_i = \pi n_i / L$ (counting all eight octants instead of only $n_i > 0$) overcounts $N(k)$ and $g(E)$ by a factor of 8. Periodic boundary conditions avoid this sign pitfall automatically.
+Esquecer de dividir por 8 ao usar $k_i = \pi n_i / L$ com parede rígida (contando todos os oito octantes em vez de apenas $n_i > 0$) superestima $N(k)$ e $g(E)$ por um fator de 8. As condições de contorno periódicas evitam automaticamente essa armadilha de sinal.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Microcanonical ensemble and phase-space volume and Triple integrals over a box. It directly supports Indistinguishable bosons and fermions in grand canonical ensembles and Time-dependent perturbations and Fermi's golden rule.
+Esta aula se apoia em Conjunto microcanônico e volume do espaço de fases e Integrais triplas sobre uma caixa. Ela dá suporte direto a Bósons e férmions indistinguíveis em conjuntos grande canônicos e Perturbações dependentes do tempo e regra de ouro de Fermi.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Monod growth and chemostat balance",
-    "section": "Monod growth and chemostat balance",
+    "label": "Crescimento de Monod e balanço do quimiostato",
+    "section": "Crescimento de Monod e balanço do quimiostato",
     "subgoals": [
-      "Evaluate Monod specific growth rate from S, Ks and mu_max",
-      "Write the chemostat substrate and biomass balance equations",
-      "Use dX/dt=0 at positive biomass to get mu(S*)=D"
+      "Calcular a taxa de crescimento específico de Monod a partir de S, Ks e mu_max",
+      "Escrever as equações de balanço de substrato e biomassa do quimiostato",
+      "Usar dX/dt=0 com biomassa positiva para obter mu(S*)=D"
     ]
   },
   {
-    "label": "Steady-state substrate and washout",
-    "section": "Steady-state substrate and washout",
+    "label": "Substrato em estado estacionário e lavagem",
+    "section": "Substrato no estado estacionário e lavagem",
     "subgoals": [
-      "Solve mu(S*)=D for residual substrate S*=D Ks/(mu_max-D)",
-      "Identify the washout condition D>=mu_max",
-      "Explain why residual substrate can exceed inflow concentration near washout"
+      "Resolver mu(S*)=D para o substrato residual S*=D Ks/(mu_max-D)",
+      "Identificar a condição de lavagem D>=mu_max",
+      "Explicar por que o substrato residual pode exceder a concentração de entrada próximo à lavagem"
     ]
   },
   {
-    "label": "Biomass yield and dilution rate",
-    "section": "Biomass yield and dilution rate",
+    "label": "Rendimento de biomassa e taxa de diluição",
+    "section": "Rendimento de biomassa e taxa de diluição",
     "subgoals": [
-      "Derive X*=Y(S0-S*) at positive steady state",
-      "Check the feasibility condition S0>S*",
-      "Explain why biomass concentration falls as D approaches washout"
+      "Deduzir X*=Y(S0-S*) no estado estacionário positivo",
+      "Verificar a condição de viabilidade S0>S*",
+      "Explicar por que a concentração de biomassa cai à medida que D se aproxima da lavagem"
     ]
   }
 ]

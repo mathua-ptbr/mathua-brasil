@@ -1,7 +1,7 @@
 [
   {
     "id": "bio.pop.malthusian",
-    "label": "Exponential population growth and doubling time",
+    "label": "Crescimento populacional exponencial e tempo de duplicação",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -18,7 +18,7 @@
   },
   {
     "id": "bio.pop.logistic",
-    "label": "Logistic growth and carrying capacity",
+    "label": "Crescimento logístico e capacidade de suporte",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "bio.pop.allee_effect",
-    "label": "Allee effect and extinction thresholds",
+    "label": "Efeito Allee e limiares de extinção",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "bio.pop.harvesting_bifurc",
-    "label": "Harvesting, maximum sustainable yield and saddle-node tipping",
+    "label": "Colheita, rendimento máximo sustentável e bifurcação sela-nó",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "bio.pop.spruce_budworm",
-    "label": "Hysteresis and multistable ecological outbreaks",
+    "label": "Histerese e surtos ecológicos multiestáveis",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -90,7 +90,7 @@
   },
   {
     "id": "bio.pop.discrete_maps",
-    "label": "Discrete-time Ricker and Beverton-Holt models",
+    "label": "Modelos de Ricker e Beverton-Holt em tempo discreto",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -109,7 +109,7 @@
   },
   {
     "id": "bio.pop.logistic_chaos",
-    "label": "Period doubling and chaos in the discrete logistic map",
+    "label": "Duplicação de período e caos no mapa logístico discreto",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "bio.pop.cobweb_stability",
-    "label": "Cobweb diagrams and multiplier stability for maps",
+    "label": "Diagramas de teia e estabilidade pelo multiplicador em mapas",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -143,7 +143,7 @@
   },
   {
     "id": "bio.pop.leslie_matrices",
-    "label": "Age-structured Leslie matrix dynamics",
+    "label": "Dinâmica de matriz de Leslie estruturada por idade",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -162,7 +162,7 @@
   },
   {
     "id": "bio.pop.perron_frobenius_bio",
-    "label": "Stable age distribution and net reproductive rate",
+    "label": "Distribuição etária estável e taxa líquida de reprodução",
     "domain": "math_biology",
     "subdomain": "bio.populations",
     "grading_type": "numeric",
@@ -179,7 +179,7 @@
   },
   {
     "id": "bio.int.lv_predator_prey",
-    "label": "Lotka-Volterra predator-prey oscillations",
+    "label": "Oscilações predador-presa de Lotka-Volterra",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -198,7 +198,7 @@
   },
   {
     "id": "bio.int.lv_competition",
-    "label": "Lotka-Volterra competition and competitive exclusion",
+    "label": "Competição de Lotka-Volterra e exclusão competitiva",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "bio.int.holling_responses",
-    "label": "Holling Type I, II and III functional responses",
+    "label": "Respostas funcionais de Holling dos tipos I, II e III",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -234,7 +234,7 @@
   },
   {
     "id": "bio.int.rosenzweig_macarthur",
-    "label": "Rosenzweig-MacArthur limit cycles and enrichment paradox",
+    "label": "Ciclos-limite de Rosenzweig-MacArthur e paradoxo do enriquecimento",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -254,7 +254,7 @@
   },
   {
     "id": "bio.int.mutualism",
-    "label": "Obligate and facultative mutualism dynamics",
+    "label": "Dinâmica de mutualismo obrigatório e facultativo",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -271,7 +271,7 @@
   },
   {
     "id": "bio.int.chemostat",
-    "label": "Chemostat microbial growth and Monod kinetics",
+    "label": "Crescimento microbiano em quimiostato e cinética de Monod",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -288,7 +288,7 @@
   },
   {
     "id": "bio.int.levins_metapop",
-    "label": "Levins metapopulation patch dynamics",
+    "label": "Dinâmica de manchas de metapopulação de Levins",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -305,7 +305,7 @@
   },
   {
     "id": "bio.int.habitat_destruction",
-    "label": "Habitat loss and extinction debt in metapopulations",
+    "label": "Perda de habitat e dívida de extinção em metapopulações",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -322,7 +322,7 @@
   },
   {
     "id": "bio.int.community_matrix",
-    "label": "Community Jacobian matrix and local ecological stability",
+    "label": "Matriz jacobiana da comunidade e estabilidade ecológica local",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -341,7 +341,7 @@
   },
   {
     "id": "bio.int.may_complexity",
-    "label": "Food-web complexity and May's stability bound",
+    "label": "Complexidade de teias alimentares e limite de estabilidade de May",
     "domain": "math_biology",
     "subdomain": "bio.interacting",
     "grading_type": "numeric",
@@ -358,7 +358,7 @@
   },
   {
     "id": "bio.epi.sir_model",
-    "label": "Kermack-McKendrick SIR epidemic model",
+    "label": "Modelo epidêmico SIR de Kermack-McKendrick",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -377,7 +377,7 @@
   },
   {
     "id": "bio.epi.r0_threshold",
-    "label": "Basic reproduction number and epidemic threshold",
+    "label": "Número básico de reprodução e limiar epidêmico",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -394,7 +394,7 @@
   },
   {
     "id": "bio.epi.final_size",
-    "label": "Epidemic peak and final-size relation",
+    "label": "Pico epidêmico e relação de tamanho final",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -411,7 +411,7 @@
   },
   {
     "id": "bio.epi.herd_immunity",
-    "label": "Herd immunity and critical vaccination threshold",
+    "label": "Imunidade coletiva e limiar crítico de vacinação",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -428,7 +428,7 @@
   },
   {
     "id": "bio.epi.sis_endemic",
-    "label": "SIS dynamics and endemic equilibria",
+    "label": "Dinâmica SIS e equilíbrios endêmicos",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -447,7 +447,7 @@
   },
   {
     "id": "bio.epi.seir_latency",
-    "label": "SEIR latency and serial-interval dynamics",
+    "label": "Latência SEIR e dinâmica do intervalo serial",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -464,7 +464,7 @@
   },
   {
     "id": "bio.epi.vital_dynamics",
-    "label": "SIR with births, deaths and damped endemic cycles",
+    "label": "SIR com nascimentos, mortes e ciclos endêmicos amortecidos",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -483,7 +483,7 @@
   },
   {
     "id": "bio.epi.next_generation",
-    "label": "Structured populations and the next-generation matrix",
+    "label": "Populações estruturadas e matriz de próxima geração",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -502,7 +502,7 @@
   },
   {
     "id": "bio.epi.vector_borne",
-    "label": "Ross-Macdonald vector-borne disease dynamics",
+    "label": "Dinâmica de doenças transmitidas por vetores de Ross-Macdonald",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -519,7 +519,7 @@
   },
   {
     "id": "bio.epi.stochastic_outbreaks",
-    "label": "Branching-process outbreaks and extinction probability",
+    "label": "Surtos por processo de ramificação e probabilidade de extinção",
     "domain": "math_biology",
     "subdomain": "bio.epidemiology",
     "grading_type": "numeric",
@@ -538,7 +538,7 @@
   },
   {
     "id": "bio.bn.mass_action",
-    "label": "Law of mass action in biochemical reaction networks",
+    "label": "Lei de ação das massas em redes de reações bioquímicas",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -557,7 +557,7 @@
   },
   {
     "id": "bio.bn.michaelis_menten",
-    "label": "Michaelis-Menten enzyme kinetics and QSSA",
+    "label": "Cinética enzimática de Michaelis-Menten e QSSA",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -576,7 +576,7 @@
   },
   {
     "id": "bio.bn.enzyme_inhibition",
-    "label": "Competitive and noncompetitive enzyme inhibition",
+    "label": "Inibição enzimática competitiva e não competitiva",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -593,7 +593,7 @@
   },
   {
     "id": "bio.bn.hill_cooperativity",
-    "label": "Cooperative binding and the Hill function",
+    "label": "Ligação cooperativa e função de Hill",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -610,7 +610,7 @@
   },
   {
     "id": "bio.bn.gene_toggle",
-    "label": "Genetic toggle switch and transcriptional bistability",
+    "label": "Interruptor genético e bistabilidade transcricional",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -629,7 +629,7 @@
   },
   {
     "id": "bio.bn.repressilator",
-    "label": "Feedback delays and the genetic repressilator",
+    "label": "Atrasos de realimentação e repressilator genético",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -648,7 +648,7 @@
   },
   {
     "id": "bio.bn.nernst_goldman",
-    "label": "Membrane potential, Nernst and Goldman equations",
+    "label": "Potencial de membrana, equações de Nernst e de Goldman",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -667,7 +667,7 @@
   },
   {
     "id": "bio.bn.hodgkin_huxley",
-    "label": "Hodgkin-Huxley conductance model of action potentials",
+    "label": "Modelo de condutância de Hodgkin-Huxley para potenciais de ação",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -686,7 +686,7 @@
   },
   {
     "id": "bio.bn.fitzhugh_nagumo",
-    "label": "FitzHugh-Nagumo phase-plane excitability",
+    "label": "Excitabilidade no plano de fase de FitzHugh-Nagumo",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -705,7 +705,7 @@
   },
   {
     "id": "bio.bn.integrate_fire",
-    "label": "Leaky integrate-and-fire neurons and firing rate",
+    "label": "Neurônios integra-e-dispara com vazamento e taxa de disparo",
     "domain": "math_biology",
     "subdomain": "bio.biochem_neuro",
     "grading_type": "numeric",
@@ -722,7 +722,7 @@
   },
   {
     "id": "bio.se.fisher_kpp",
-    "label": "Fisher-KPP reaction-diffusion traveling waves",
+    "label": "Ondas viajantes de reação-difusão de Fisher-KPP",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -741,7 +741,7 @@
   },
   {
     "id": "bio.se.chemotaxis",
-    "label": "Keller-Segel chemotaxis and cellular aggregation",
+    "label": "Quimiotaxia de Keller-Segel e agregação celular",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -760,7 +760,7 @@
   },
   {
     "id": "bio.se.turing_instability",
-    "label": "Two-species reaction-diffusion and Turing patterns",
+    "label": "Reação-difusão de duas espécies e padrões de Turing",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -779,7 +779,7 @@
   },
   {
     "id": "bio.se.hardy_weinberg",
-    "label": "Hardy-Weinberg diploid genotype equilibrium",
+    "label": "Equilíbrio genotípico diploide de Hardy-Weinberg",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -796,7 +796,7 @@
   },
   {
     "id": "bio.se.natural_selection",
-    "label": "Haploid and diploid selection dynamics",
+    "label": "Dinâmica de seleção haploide e diploide",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -813,7 +813,7 @@
   },
   {
     "id": "bio.se.mutation_selection",
-    "label": "Mutation-selection balance and quasispecies error threshold",
+    "label": "Equilíbrio mutação-seleção e limiar de erro de quasispécies",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -830,7 +830,7 @@
   },
   {
     "id": "bio.se.wright_fisher",
-    "label": "Wright-Fisher genetic drift and fixation probability",
+    "label": "Deriva genética de Wright-Fisher e probabilidade de fixação",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -849,7 +849,7 @@
   },
   {
     "id": "bio.se.coalescent",
-    "label": "Kingman coalescent and expected time to common ancestor",
+    "label": "Coalescente de Kingman e tempo esperado até o ancestral comum",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -866,7 +866,7 @@
   },
   {
     "id": "bio.se.replicator_dynamics",
-    "label": "Replicator equation for evolutionary games",
+    "label": "Equação do replicador para jogos evolutivos",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",
@@ -885,7 +885,7 @@
   },
   {
     "id": "bio.se.ess",
-    "label": "Evolutionarily stable strategies",
+    "label": "Estratégias evolutivamente estáveis",
     "domain": "math_biology",
     "subdomain": "bio.spatial_evolution",
     "grading_type": "numeric",

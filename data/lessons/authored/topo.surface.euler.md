@@ -1,21 +1,21 @@
-# Surface Euler characteristic
+# Característica de Euler de superfícies
 
-Every closed surface has an Euler characteristic fixed by its classification. For orientable surfaces it is \(2 - 2g\), and for nonorientable surfaces it is \(2 - k\).
+Toda superfície fechada tem uma característica de Euler fixada por sua classificação. Para superfícies orientáveis ela é \(2 - 2g\), e para superfícies não orientáveis ela é \(2 - k\).
 
-## Orientable surfaces
+## Superfícies orientáveis
 
-A closed orientable surface of genus \(g\) has \(\chi = 2 - 2g\). The sphere gives two, the torus zero and the double torus minus two.
+Uma superfície fechada orientável de gênero \(g\) tem \(\chi = 2 - 2g\). A esfera dá dois, o toro zero e o toro duplo menos dois.
 
-## Nonorientable surfaces
+## Superfícies não orientáveis
 
-A closed nonorientable surface with crosscap number \(k\) has \(\chi = 2 - k\). The projective plane gives one and the Klein bottle zero.
+Uma superfície fechada não orientável com número de crosscaps \(k\) tem \(\chi = 2 - k\). O plano projetivo dá um e a garrafa de Klein zero.
 
-## Boundary
+## Fronteira
 
-Each boundary circle lowers the Euler characteristic by one. A disc has \(\chi = 1\), an annulus zero and a pair of pants minus one.
+Cada circunferência de fronteira diminui a característica de Euler em uma unidade. Um disco tem \(\chi = 1\), uma coroa circular zero e um par de calças menos um.
 
-To check your understanding, apply two minus twice the genus, apply two minus the crosscap number and subtract one per boundary circle.
+Para verificar sua compreensão, aplique dois menos o dobro do gênero, aplique dois menos o número de crosscaps e subtraia um por circunferência de fronteira.
 
-The Euler characteristic is the single number that separates the surfaces.
+A característica de Euler é o único número que separa as superfícies.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

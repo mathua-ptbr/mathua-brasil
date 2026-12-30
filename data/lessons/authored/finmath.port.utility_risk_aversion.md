@@ -1,39 +1,39 @@
-# Expected utility and Arrow-Pratt risk aversion
+# Utilidade esperada e aversão ao risco de Arrow-Pratt
 
-Expected utility ranks uncertain payoffs by weighting the utility of each outcome by its probability. Concavity of the utility function captures risk aversion, and the Arrow-Pratt coefficients measure how strongly a marginal dollar of risk is disliked at a given wealth level.
+A utilidade esperada ordena pagamentos incertos ponderando a utilidade de cada resultado pela sua probabilidade. A concavidade da função de utilidade captura a aversão ao risco, e os coeficientes de Arrow-Pratt medem quão fortemente um dólar marginal de risco é indesejado em um dado nível de riqueza.
 
-## Expected utility and risk aversion: definition and assumptions
+## Utilidade esperada e aversão ao risco: definição e hipóteses
 
-Let $U$ be a utility function over wealth $w$ in an interval of the positive real line, twice differentiable with $U'(w)>0$. For a random wealth $W$ with probabilities $p_i$, expected utility is
+Seja $U$ uma função de utilidade sobre a riqueza $w$ em um intervalo da reta real positiva, duas vezes diferenciável com $U'(w)>0$. Para uma riqueza aleatória $W$ com probabilidades $p_i$, a utilidade esperada é
 $$E[U(W)]=\sum_i p_i U(w_i).$$
-Risk aversion means $U''(w)<0$ so $U$ is strictly concave. The Arrow-Pratt absolute risk aversion coefficient is
+Aversão ao risco significa $U''(w)<0$, de modo que $U$ é estritamente côncava. O coeficiente de aversão absoluta ao risco de Arrow-Pratt é
 $$A(w)=-\frac{U''(w)}{U'(w)},$$
-and relative risk aversion is $R(w)=wA(w)$. For constant relative risk aversion (CRRA) utility
+e a aversão relativa ao risco é $R(w)=wA(w)$. Para a utilidade com aversão relativa ao risco constante (CRRA)
 $$U(w)=\frac{w^{1-\gamma}}{1-\gamma},\qquad \gamma>0,\ \gamma\ne 1,$$
-with $U(w)=\ln w$ at $\gamma=1$, one obtains $A(w)=\gamma/w$ and $R(w)=\gamma$. For exponential utility $U(w)=-e^{-aw}$ with $a>0$, $A(w)=a$ is constant. For a small zero-mean gamble $X$ with variance $\sigma^2$, the second-order risk premium is $\pi\approx\frac{1}{2}A(w)\sigma^2$. The derivation uses a von Neumann-Morgenstern expected utility representation and smooth positive wealth; it does not apply directly if wealth can become negative under power utility.
+com $U(w)=\ln w$ em $\gamma=1$, obtém-se $A(w)=\gamma/w$ e $R(w)=\gamma$. Para a utilidade exponencial $U(w)=-e^{-aw}$ com $a>0$, $A(w)=a$ é constante. Para um pequeno jogo de média zero $X$ com variância $\sigma^2$, o prêmio de risco de segunda ordem é $\pi\approx\frac{1}{2}A(w)\sigma^2$. A dedução usa uma representação de utilidade esperada de von Neumann-Morgenstern e riqueza positiva suave; ela não se aplica diretamente se a riqueza puder se tornar negativa sob utilidade potência.
 
-## Expected utility and risk aversion: derivation and core formulas
+## Utilidade esperada e aversão ao risco: dedução e fórmulas centrais
 
-Take a Taylor expansion of $U$ around current wealth $w$ for a small gamble $X$ with $E[X]=0$ and $\operatorname{Var}(X)=\sigma^2$:
+Tome uma expansão de Taylor de $U$ em torno da riqueza atual $w$ para um pequeno jogo $X$ com $E[X]=0$ e $\operatorname{Var}(X)=\sigma^2$:
 $$E[U(w+X)]\approx U(w)+\frac{1}{2}U''(w)\sigma^2.$$
-The certainty equivalent $w-\pi$ satisfies $U(w-\pi)\approx U(w)-\pi U'(w)$. Equating the two expressions and solving gives
+O equivalente certo $w-\pi$ satisfaz $U(w-\pi)\approx U(w)-\pi U'(w)$. Igualando as duas expressões e resolvendo, obtém-se
 $$\pi\approx-\frac{U''(w)}{2U'(w)}\sigma^2=\frac{1}{2}A(w)\sigma^2.$$
-For CRRA utility, differentiate $U'(w)=w^{-\gamma}$ to get $U''(w)=-\gamma w^{-\gamma-1}$, so $A(w)=\gamma/w$ and $R(w)=w(\gamma/w)=\gamma$. For log utility $\gamma=1$, expected utility is $E[\ln W]$ and its inverse maps expected utility back to a geometric mean certainty equivalent. The relative risk aversion coefficient is scale-invariant because multiplying wealth and gamble size by a constant leaves $R$ unchanged.
+Para a utilidade CRRA, derive $U'(w)=w^{-\gamma}$ para obter $U''(w)=-\gamma w^{-\gamma-1}$, de modo que $A(w)=\gamma/w$ e $R(w)=w(\gamma/w)=\gamma$. Para a utilidade logarítmica $\gamma=1$, a utilidade esperada é $E[\ln W]$ e sua inversa mapeia a utilidade esperada de volta para um equivalente certo dado pela média geométrica. O coeficiente de aversão relativa ao risco é invariante à escala porque multiplicar a riqueza e o tamanho do jogo por uma constante deixa $R$ inalterado.
 
-## Expected utility and risk aversion: worked example and boundary cases
+## Utilidade esperada e aversão ao risco: exemplo resolvido e casos-limite
 
-Suppose an investor with log utility faces a fair gamble paying 150 dollars or 50 dollars with equal probabilities. Expected utility is
-$$E[\ln W]=0.5\ln 150+0.5\ln 50=\ln\sqrt{7500}\approx 4.46.$$
-The certainty equivalent is $\sqrt{150\times 50}=86.60$ dollars, while the expected value is 100 dollars, so the risk premium is $100-86.60=13.40$ dollars. For a CRRA investor with $\gamma=2$ and wealth 100 dollars, absolute risk aversion is $A=2/100=0.02$. A small gamble with standard deviation 10 dollars therefore has risk premium $\pi\approx 0.5\times 0.02\times 100=1.00$ dollars, while doubling the standard deviation to 20 dollars raises the approximate premium to 4.00 dollars.
+Suponha que um investidor com utilidade logarítmica enfrente um jogo justo que paga 150 dólares ou 50 dólares com probabilidades iguais. A utilidade esperada é
+$$E[\ln W]=0,5\ln 150+0,5\ln 50=\ln\sqrt{7500}\approx 4,46.$$
+O equivalente certo é $\sqrt{150\times 50}=86,60$ dólares, enquanto o valor esperado é 100 dólares, de modo que o prêmio de risco é $100-86,60=13,40$ dólares. Para um investidor CRRA com $\gamma=2$ e riqueza de 100 dólares, a aversão absoluta ao risco é $A=2/100=0,02$. Um pequeno jogo com desvio padrão de 10 dólares tem, portanto, prêmio de risco $\pi\approx 0,5\times 0,02\times 100=1,00$ dólar, enquanto dobrar o desvio padrão para 20 dólares eleva o prêmio aproximado para 4,00 dólares.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that risk premium scales linearly with standard deviation is false in the Arrow-Pratt approximation. For the same CRRA investor with $A=0.02$, a gamble with standard deviation 10 dollars has approximate premium 1.00 dollar, while a gamble with standard deviation 20 dollars has approximate premium 4.00 dollars rather than 2.00 dollars, because $\pi\approx\frac{1}{2}A\sigma^2$ is quadratic in volatility. The approximation satisfies all smooth-utility hypotheses and shows why doubling risk quadruples the second-order compensation.
+A afirmação de que o prêmio de risco escala linearmente com o desvio padrão é falsa na aproximação de Arrow-Pratt. Para o mesmo investidor CRRA com $A=0,02$, um jogo com desvio padrão de 10 dólares tem prêmio aproximado de 1,00 dólar, enquanto um jogo com desvio padrão de 20 dólares tem prêmio aproximado de 4,00 dólares em vez de 2,00 dólares, porque $\pi\approx\frac{1}{2}A\sigma^2$ é quadrático na volatilidade. A aproximação satisfaz todas as hipóteses de utilidade suave e mostra por que dobrar o risco quadruplica a compensação de segunda ordem.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse absolute and relative risk aversion. For CRRA utility, relative risk aversion equals the constant $\gamma$, while absolute risk aversion is $\gamma/w$ and decreases as wealth rises. Another error is to use expected wealth rather than expected utility to rank gambles, which ignores risk aversion, or to apply the small-gamble approximation to large gambles with negative outcomes where the Taylor expansion is inaccurate and power utility may be undefined.
+Um erro comum é confundir aversão absoluta e relativa ao risco. Para a utilidade CRRA, a aversão relativa ao risco é igual à constante $\gamma$, enquanto a aversão absoluta ao risco é $\gamma/w$ e diminui à medida que a riqueza aumenta. Outro erro é usar a riqueza esperada em vez da utilidade esperada para ordenar jogos, o que ignora a aversão ao risco, ou aplicar a aproximação para pequenos jogos a jogos grandes com resultados negativos, nos quais a expansão de Taylor é imprecisa e a utilidade potência pode não estar definida.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on probability expectation and differential calculus. It leads to certainty equivalents, mean-variance utility as a quadratic approximation, the Kelly criterion for log utility and risk-premium calculations in portfolio choice.
+Esta aula se baseia em esperança de probabilidade e cálculo diferencial. Ela leva a equivalentes certos, utilidade média-variância como aproximação quadrática, o critério de Kelly para utilidade logarítmica e cálculos de prêmio de risco na escolha de carteiras.

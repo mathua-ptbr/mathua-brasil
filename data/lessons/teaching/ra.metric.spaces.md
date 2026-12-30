@@ -1,15 +1,15 @@
-# Metric Spaces
+# Espaços Métricos
 
-**Metric space:** a set with a distance function that is nonnegative, symmetric, vanishes exactly on equal points and obeys the triangle inequality.
+**Espaço métrico:** um conjunto com uma função distância que é não negativa, simétrica, anula-se exatamente em pontos iguais e obedece à desigualdade triangular.
 
-## The axioms
+## Os axiomas
 
-A metric on a set is a function that assigns to each ordered pair of points a nonnegative number, called their distance, subject to four conditions: the distance is zero exactly when the points are equal, it is symmetric, and it satisfies the triangle inequality that the distance from one point to a third never exceeds the sum of the distances through any intermediate point. The triangle inequality is the one that does the work, because it controls how errors accumulate. Every argument on the line that used the absolute value generalises once these four properties are assumed.
+Uma métrica em um conjunto é uma função que associa a cada par ordenado de pontos um número não negativo, chamado de distância entre eles, sujeita a quatro condições: a distância é zero exatamente quando os pontos são iguais, é simétrica e satisfaz à desigualdade triangular, segundo a qual a distância de um ponto a um terceiro nunca excede a soma das distâncias passando por qualquer ponto intermediário. A desigualdade triangular é a que faz o trabalho, porque controla como os erros se acumulam. Todo argumento na reta que usava o valor absoluto se generaliza uma vez que essas quatro propriedades são assumidas.
 
-## The examples
+## Os exemplos
 
-The real line with the absolute value, the plane with the usual straight-line distance, and any set with the discrete metric that assigns one to distinct points and zero to equal ones are all metric spaces. So are spaces of functions, where the distance between two functions is the supremum of their difference, provided the supremum is finite. The same abstract language describes all of them, so a theorem proved from the axioms holds for every example at once, which is the economy a metric space buys.
+A reta real com o valor absoluto, o plano com a distância usual em linha reta e qualquer conjunto com a métrica discreta, que atribui um a pontos distintos e zero a pontos iguais, são todos espaços métricos. Também o são espaços de funções, em que a distância entre duas funções é o supremo de sua diferença, desde que o supremo seja finito. A mesma linguagem abstrata descreve todos eles, de modo que um teorema demonstrado a partir dos axiomas vale para todos os exemplos ao mesmo tempo, o que é a economia que um espaço métrico proporciona.
 
-## Balls and the topology
+## Bolas e a topologia
 
-The open ball of radius r around a point is the set of points whose distance from it is strictly less than r. Balls are the metric reading of open intervals, and they generate the open sets: a set is open when every point of it has a ball contained in the set. Two metrics on the same set are equivalent when they generate the same open sets, which is also the same notion of convergence. The whole topological vocabulary of neighbourhood, interior, closure and compactness is rebuilt from balls.
+A bola aberta de raio r em torno de um ponto é o conjunto dos pontos cuja distância a ele é estritamente menor que r. As bolas são a leitura métrica dos intervalos abertos e geram os conjuntos abertos: um conjunto é aberto quando todo ponto dele tem uma bola contida no conjunto. Duas métricas no mesmo conjunto são equivalentes quando geram os mesmos conjuntos abertos, o que também é a mesma noção de convergência. Todo o vocabulário topológico de vizinhança, interior, fecho e compacidade é reconstruído a partir das bolas.

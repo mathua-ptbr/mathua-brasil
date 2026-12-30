@@ -1,29 +1,29 @@
 [
   {
-    "label": "Contravariant functors reverse composition",
-    "section": "Contravariant functors reverse composition",
+    "label": "Funtores contravariantes invertem a composição",
+    "section": "Funtores contravariantes invertem a composição",
     "subgoals": [
-      "State the definition and hypotheses in contravariant functors reverse composition",
-      "Compute the finite count or construction in contravariant functors reverse composition",
-      "Test a boundary case or counterexample for contravariant functors reverse composition"
+      "Enunciar a definição e as hipóteses em funtores contravariantes invertem a composição",
+      "Calcular a contagem finita ou a construção em funtores contravariantes invertem a composição",
+      "Testar um caso limite ou contraexemplo para funtores contravariantes invertem a composição"
     ]
   },
   {
-    "label": "Contravariant functors on discrete categories",
-    "section": "Contravariant functors on discrete categories",
+    "label": "Funtores contravariantes em categorias discretas",
+    "section": "Funtores contravariantes em categorias discretas",
     "subgoals": [
-      "State the definition and hypotheses in contravariant functors on discrete categories",
-      "Compute the finite count or construction in contravariant functors on discrete categories",
-      "Test a boundary case or counterexample for contravariant functors on discrete categories"
+      "Enunciar a definição e as hipóteses em funtores contravariantes em categorias discretas",
+      "Calcular a contagem finita ou a construção em funtores contravariantes em categorias discretas",
+      "Testar um caso limite ou contraexemplo para funtores contravariantes em categorias discretas"
     ]
   },
   {
-    "label": "Contravariant functors between cyclic monoids",
-    "section": "Contravariant functors between cyclic monoids",
+    "label": "Funtores contravariantes entre monoides cíclicos",
+    "section": "Funtores contravariantes entre monoides cíclicos",
     "subgoals": [
-      "State the definition and hypotheses in contravariant functors between cyclic monoids",
-      "Compute the finite count or construction in contravariant functors between cyclic monoids",
-      "Test a boundary case or counterexample for contravariant functors between cyclic monoids"
+      "Enunciar a definição e as hipóteses em funtores contravariantes entre monoides cíclicos",
+      "Calcular a contagem finita ou a construção em funtores contravariantes entre monoides cíclicos",
+      "Testar um caso limite ou contraexemplo para funtores contravariantes entre monoides cíclicos"
     ]
   }
 ]

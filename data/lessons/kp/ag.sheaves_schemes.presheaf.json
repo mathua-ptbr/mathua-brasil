@@ -1,29 +1,29 @@
 [
   {
-    "label": "Contravariant functor definition and restriction maps",
-    "section": "Definitions and hypotheses",
+    "label": "Definição de funtor contravariante e aplicações de restrição",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define F(U) and restriction maps res over inclusions",
-      "Check the presheaf functoriality identities",
-      "Describe the category of presheaves as a functor category"
+      "Definir F(U) e as aplicações de restrição res sobre inclusões",
+      "Verificar as identidades de funtorialidade do pré-feixe",
+      "Descrever a categoria dos pré-feixes como uma categoria de funtores"
     ]
   },
   {
-    "label": "Sheaf equalizer condition and locality gluing",
-    "section": "Theorem and proof",
+    "label": "Condição de equalizador de feixe e colagem por localidade",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the sheaf axioms as injectivity and gluing over an open cover",
-      "Write the equalizer diagram for compatible sections",
-      "Explain why pairwise overlap compatibility is enough"
+      "Enunciar os axiomas de feixe como injetividade e colagem sobre uma cobertura aberta",
+      "Escrever o diagrama de equalizador para seções compatíveis",
+      "Explicar por que a compatibilidade em sobreposições dois a dois é suficiente"
     ]
   },
   {
-    "label": "Discrete presheaf sheaf and constant presheaf failure",
-    "section": "Worked example and failure modes",
+    "label": "Pré-feixe discreto, feixe e falha do pré-feixe constante",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Verify the sheaf condition on a two-point discrete space",
-      "Show constant presheaves fail gluing for disjoint nonempty opens",
-      "Distinguish a presheaf from its sheafification"
+      "Verificar a condição de feixe em um espaço discreto de dois pontos",
+      "Mostrar que pré-feixes constantes falham na colagem para abertos disjuntos não vazios",
+      "Distinguir um pré-feixe de sua feixificação"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Artinian rings
+# Anéis artinianos
 
-An Artinian ring satisfies the descending chain condition on ideals. In the commutative case it is a finite product of Artinian local rings.
+Um anel artiniano satisfaz a condição da cadeia descendente para ideais. No caso comutativo, é um produto finito de anéis artinianos locais.
 
-## Definition
+## Definição
 
-Every descending chain of ideals stabilises, which is the mirror image of the Noetherian condition.
+Toda cadeia descendente de ideais se estabiliza, o que é a imagem espelhada da condição noetheriana.
 
-## Structure
+## Estrutura
 
-A commutative Artinian ring is a finite direct product of local Artinian rings.
+Um anel artiniano comutativo é um produto direto finito de anéis artinianos locais.
 
-## Examples
+## Exemplos
 
-The quotient \(k[x]/(x^n)\) has dimension \(n\) and is Artinian.
+O quociente \(k[x]/(x^n)\) tem dimensão \(n\) e é artiniano.
 
-To check your understanding, take a descending chain, factor the ring and compute the dimension.
+Para verificar sua compreensão, tome uma cadeia descendente, fatore o anel e calcule a dimensão.
 
-Artinian rings are built from finitely many local pieces.
+Os anéis artinianos são construídos a partir de finitas peças locais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

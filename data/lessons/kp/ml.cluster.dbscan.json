@@ -1,29 +1,29 @@
 [
   {
-    "label": "Core points",
-    "section": "Core points",
+    "label": "Pontos centrais",
+    "section": "Pontos centrais",
     "subgoals": [
-      "State the relation behind dbscan",
-      "Identify the data in core points",
-      "Carry out the core points step"
+      "Enunciar a relação por trás do dbscan",
+      "Identificar os dados em pontos centrais",
+      "Executar a etapa de pontos centrais"
     ]
   },
   {
-    "label": "Clusters",
-    "section": "Clusters",
+    "label": "Agrupamentos",
+    "section": "Agrupamentos",
     "subgoals": [
-      "State the relation behind dbscan",
-      "Identify the data in clusters",
-      "Carry out the clusters step"
+      "Enunciar a relação por trás do dbscan",
+      "Identificar os dados em agrupamentos",
+      "Executar a etapa de agrupamentos"
     ]
   },
   {
-    "label": "Noise",
-    "section": "Noise",
+    "label": "Ruído",
+    "section": "Ruído",
     "subgoals": [
-      "State the relation behind dbscan",
-      "Identify the data in noise",
-      "Carry out the noise step"
+      "Enunciar a relação por trás do dbscan",
+      "Identificar os dados em ruído",
+      "Executar a etapa de ruído"
     ]
   }
 ]

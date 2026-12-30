@@ -1,30 +1,30 @@
-# Class Numbers
+# Números de Classe
 
-**Class number:** \(h(D)\) counts ideal classes in the quadratic order of discriminant \(D\); \(h(D) = 1\) exactly when the order is a PID, hence a UFD. Gauss asked which \(D\) give 1; Heegner's nine fundamental cases \(-1, -2, -3, -7, -11, -19, -43, -67, -163\) close the negative side.
+**Número de classe:** \(h(D)\) conta as classes de ideais na ordem quadrática de discriminante \(D\); \(h(D) = 1\) exatamente quando a ordem é um DIP, logo um DFU. Gauss perguntou quais \(D\) dão 1; os nove casos fundamentais de Heegner \(-1, -2, -3, -7, -11, -19, -43, -67, -163\) encerram o lado negativo.
 
-## Worked: 6 factors two ways
+## Resolvido: 6 fatora de duas maneiras
 
-In \(\mathbb{Z}[\sqrt{-5}]\), the number 6 splits twice:
-1. \(6 = 2 \cdot 3\), and neither factor splits further: \(a^2+5b^2\) never equals 2 or 3, so no element has norm 2 or 3 to divide them.
-2. Also \(6 = (1+\sqrt{-5})(1-\sqrt{-5})\): each bracket has norm \(1+5 = 6\), irreducible since norms 2 and 3 are missing.
-3. The factorizations are genuinely distinct: 2 divides neither bracket (the quotients would need half-integer coefficients).
+Em \(\mathbb{Z}[\sqrt{-5}]\), o número 6 se decompõe duas vezes:
+1. \(6 = 2 \cdot 3\), e nenhum dos fatores se decompõe mais: \(a^2+5b^2\) nunca é igual a 2 ou 3, então nenhum elemento tem norma 2 ou 3 para dividi-los.
+2. Também \(6 = (1+\sqrt{-5})(1-\sqrt{-5})\): cada parêntese tem norma \(1+5 = 6\), irredutível já que as normas 2 e 3 estão ausentes.
+3. As fatorações são genuinamente distintas: 2 não divide nenhum dos parênteses (os quocientes precisariam de coeficientes semi-inteiros).
 
-So unique factorization fails: one number, two irreducible factorizations, hence the class number exceeds 1 (it is 2).
+Assim, a fatoração única falha: um número, duas fatorações em irredutíveis, logo o número de classe excede 1 (é 2).
 
-## Worked: Gaussian integers have class number 1
+## Resolvido: os inteiros gaussianos têm número de classe 1
 
-\(\mathbb{Z}[i]\) is Euclidean under the norm, hence a PID:
-1. For any \(\alpha\) and nonzero \(\beta\), round \(\alpha/\beta\) to the nearest lattice point: the error has norm at most 1/2, below 1.
-2. So division leaves a remainder of strictly smaller norm: the Euclidean algorithm runs.
-3. Euclidean implies PID implies UFD: every factorization into irreducibles is unique, so \(h(-4) = 1\).
+\(\mathbb{Z}[i]\) é euclidiano sob a norma, logo um DIP:
+1. Para quaisquer \(\alpha\) e \(\beta\) não nulo, arredonde \(\alpha/\beta\) para o ponto da rede mais próximo: o erro tem norma no máximo 1/2, abaixo de 1.
+2. Então a divisão deixa um resto de norma estritamente menor: o algoritmo de Euclides funciona.
+3. Euclidiano implica DIP implica DFU: toda fatoração em irredutíveis é única, logo \(h(-4) = 1\).
 
-So geometry decides arithmetic: the square lattice is fine enough to divide with remainder.
+Assim, a geometria decide a aritmética: a rede quadrada é fina o suficiente para dividir com resto.
 
-## Worked: the formula at minus 163
+## Resolvido: a fórmula em menos 163
 
-Dirichlet's class number formula links \(h(D)\) to \(L(1,\chi_D)\):
-1. Plug \(D = -163\) (two roots of unity) into \(h = (w\sqrt{|D|}/2\pi) L(1,\chi_D)\).
-2. The square root and the L-value combine to exactly 1: the largest Heegner discriminant.
-3. So the analytic value certifies the algebraic fact: class number 1, unique factorization in that order.
+A fórmula do número de classe de Dirichlet liga \(h(D)\) a \(L(1,\chi_D)\):
+1. Substitua \(D = -163\) (duas raízes da unidade) em \(h = (w\sqrt{|D|}/2\pi) L(1,\chi_D)\).
+2. A raiz quadrada e o valor L se combinam para dar exatamente 1: o maior discriminante de Heegner.
+3. Assim, o valor analítico certifica o fato algébrico: número de classe 1, fatoração única nessa ordem.
 
-So the formula converts analysis into arithmetic: an L-value proves a factorization claim.
+Assim, a fórmula converte análise em aritmética: um valor L prova uma afirmação sobre fatoração.

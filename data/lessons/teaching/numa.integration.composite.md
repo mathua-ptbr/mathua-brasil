@@ -1,15 +1,15 @@
-# Composite Rules
+# Regras compostas
 
-**Composite rules:** split the interval into many small pieces, apply a simple rule on each piece, and add the results, so the error falls with the width of the pieces.
+**Regras compostas:** divida o intervalo em muitos pedaços pequenos, aplique uma regra simples em cada pedaço e some os resultados, de modo que o erro diminui com a largura dos pedaços.
 
-## Many small pieces
+## Muitos pedaços pequenos
 
-A single trapezoid over a wide interval is inaccurate, but many narrow trapezoids together follow the curve closely. The composite rule applies the basic rule on each subinterval and sums. Interior sample points are shared by two neighbours, so in the composite trapezoid rule the two end values carry weight one half while every interior value carries weight one.
+Um único trapézio sobre um intervalo largo é impreciso, mas muitos trapézios estreitos juntos acompanham a curva de perto. A regra composta aplica a regra básica em cada subintervalo e soma. Os pontos de amostragem interiores são compartilhados por dois vizinhos, então na regra composta do trapézio os dois valores das extremidades carregam peso um meio, enquanto todo valor interior carrega peso um.
 
-## Worked: a few subintervals
+## Resolvido: alguns subintervalos
 
-For the square function on the interval from nought to one with two subintervals, the width is one half and the sample values are nought, a quarter and one. The weighted sum is nought plus a quarter plus a half, times the width, giving 0.375. The exact value is one third, so the error has fallen from the single-trapezoid case as the pieces multiplied.
+Para a função quadrado no intervalo de zero a um com dois subintervalos, a largura é um meio e os valores de amostragem são zero, um quarto e um. A soma ponderada é zero mais um quarto mais um meio, vezes a largura, resultando em 0,375. O valor exato é um terço, então o erro caiu em relação ao caso do trapézio único à medida que os pedaços se multiplicaram.
 
-## The convergence rate
+## A taxa de convergência
 
-Because each piece contributes an error proportional to the cube of its width, the total error over a fixed interval is proportional to the square of the width, so halving the width quarters the error. For the composite Simpson rule the total error is proportional to the fourth power of the width, so halving it divides the error by sixteen. This is why composite rules are used in every serious quadrature routine.
+Como cada pedaço contribui com um erro proporcional ao cubo de sua largura, o erro total sobre um intervalo fixo é proporcional ao quadrado da largura, então reduzir a largura à metade divide o erro por quatro. Para a regra composta de Simpson, o erro total é proporcional à quarta potência da largura, então reduzi-la à metade divide o erro por dezesseis. É por isso que as regras compostas são usadas em toda rotina séria de quadratura.

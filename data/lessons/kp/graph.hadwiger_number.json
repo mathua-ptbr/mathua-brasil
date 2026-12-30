@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Contract an edge",
-      "Delete an element",
-      "Identify the largest clique minor"
+      "Contrair uma aresta",
+      "Excluir um elemento",
+      "Identificar o menor menor de clique"
     ]
   },
   {
-    "label": "Relation to colouring",
-    "section": "Relation to colouring",
+    "label": "Relação com a coloração",
+    "section": "Relação com a coloração",
     "subgoals": [
-      "State the conjecture",
-      "Check the small cases",
-      "Connect to the four colour theorem"
+      "Enunciar a conjectura",
+      "Verificar os casos pequenos",
+      "Conectar ao teorema das quatro cores"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Compute a complete graph",
-      "Compute a cycle",
-      "Compute a tree"
+      "Calcular um grafo completo",
+      "Calcular um ciclo",
+      "Calcular uma árvore"
     ]
   }
 ]

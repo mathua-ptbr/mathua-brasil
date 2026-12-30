@@ -1,29 +1,29 @@
 [
   {
-    "label": "Moller wave operators and intertwining",
-    "section": "Moller wave operators and intertwining",
+    "label": "Operadores de onda de Moller e entrelaçamento",
+    "section": "Operadores de onda de Moller e entrelaçamento",
     "subgoals": [
-      "Verify the isometry identity Omega* Omega = I and intertwining relation e^(-isH) Omega = Omega e^(-isH_0)",
-      "Show orthogonality of Ran(Omega_+/-) to the pure-point bound-state subspace",
-      "Interpret incoming and outgoing asymptotic states through the strong limit e^(itH) e^(-itH_0)"
+      "Verificar a identidade de isometria Omega* Omega = I e a relação de entrelaçamento e^(-isH) Omega = Omega e^(-isH_0)",
+      "Mostrar a ortogonalidade de Ran(Omega_+/-) em relação ao subespaço de estados ligados de espectro puramente pontual",
+      "Interpretar os estados assintóticos de entrada e de saída por meio do limite forte e^(itH) e^(-itH_0)"
     ]
   },
   {
-    "label": "Cook's method and short-range existence",
-    "section": "Cook's method and short-range existence",
+    "label": "Método de Cook e existência para potencial de curto alcance",
+    "section": "O método de Cook e a existência para alcance curto",
     "subgoals": [
-      "Test whether a power-law potential V(r) ~ r^(-alpha) satisfies Cook's short-range condition alpha > 1",
-      "Estimate dispersive decay rates of free wavepackets in Cook's integral",
-      "Explain why the Coulomb 1/r tail breaks ordinary Moller limits and needs a logarithmic phase"
+      "Testar se um potencial de lei de potência V(r) ~ r^(-alpha) satisfaz a condição de curto alcance de Cook alpha > 1",
+      "Estimar as taxas de decaimento dispersivo de pacotes de onda livres na integral de Cook",
+      "Explicar por que a cauda coulombiana 1/r quebra os limites ordinários de Moller e exige uma fase logarítmica"
     ]
   },
   {
-    "label": "Asymptotic completeness, S-matrix unitarity and phase shifts",
-    "section": "Asymptotic completeness, S-matrix unitarity and phase shifts",
+    "label": "Completude assintótica, unitariedade da matriz S e defasagens",
+    "section": "Completude assintótica, unitariedade da matriz S e deslocamentos de fase",
     "subgoals": [
-      "Check S-matrix unitarity S*S = I and flux conservation |r|^2 + |t|^2 = 1",
-      "Compute partial-wave cross sections (4pi/k^2)(2l+1) sin^2(delta_l) from scattering phase shifts",
-      "Relate asymptotic completeness Ran(Omega_+) = Ran(Omega_-) to unitarity of S"
+      "Verificar a unitariedade da matriz S S*S = I e a conservação de fluxo |r|^2 + |t|^2 = 1",
+      "Calcular as seções de choque por onda parcial (4pi/k^2)(2l+1) sin^2(delta_l) a partir das defasagens de espalhamento",
+      "Relacionar a completude assintótica Ran(Omega_+) = Ran(Omega_-) à unitariedade de S"
     ]
   }
 ]

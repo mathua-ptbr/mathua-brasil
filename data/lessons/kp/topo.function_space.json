@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting functions",
-    "section": "Counting functions",
+    "label": "Contagem de funções",
+    "section": "Contagem de funções",
     "subgoals": [
-      "State the relation behind the compact-open topology",
-      "Identify the data in counting functions",
-      "Carry out the counting functions step"
+      "Enunciar a relação por trás da topologia compacto-aberta",
+      "Identificar os dados na contagem de funções",
+      "Executar a etapa de contagem de funções"
     ]
   },
   {
-    "label": "Evaluation",
-    "section": "Evaluation",
+    "label": "Avaliação",
+    "section": "Avaliação",
     "subgoals": [
-      "State the relation behind the compact-open topology",
-      "Identify the data in evaluation",
-      "Carry out the evaluation step"
+      "Enunciar a relação por trás da topologia compacto-aberta",
+      "Identificar os dados na avaliação",
+      "Executar a etapa de avaliação"
     ]
   },
   {
-    "label": "Pointwise convergence",
-    "section": "Pointwise convergence",
+    "label": "Convergência pontual",
+    "section": "Convergência pontual",
     "subgoals": [
-      "State the relation behind the compact-open topology",
-      "Identify the data in pointwise convergence",
-      "Carry out the pointwise convergence step"
+      "Enunciar a relação por trás da topologia compacto-aberta",
+      "Identificar os dados na convergência pontual",
+      "Executar a etapa de convergência pontual"
     ]
   }
 ]

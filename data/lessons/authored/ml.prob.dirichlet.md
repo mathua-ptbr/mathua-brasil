@@ -1,21 +1,21 @@
-# Dirichlet priors
+# Priores de Dirichlet
 
-A Dirichlet distribution is a prior over probability vectors. Each component has a Gamma marginal, and the total concentration controls how far the vector strays from its mean.
+Uma distribuição de Dirichlet é um prior sobre vetores de probabilidade. Cada componente tem uma marginal Gama, e a concentração total controla o quanto o vetor se afasta de sua média.
 
-## The parameter vector
+## O vetor de parâmetros
 
-A Dirichlet on \(k\) categories has \(k\) positive parameters. The sum of the parameters is the concentration.
+Uma Dirichlet sobre \(k\) categorias tem \(k\) parâmetros positivos. A soma dos parâmetros é a concentração.
 
-## The mean
+## A média
 
-Component \(i\) has mean \(\alpha_i/\alpha_0\), where \(\alpha_0\) is the total concentration. The means sum to one by construction.
+A componente \(i\) tem média \(\alpha_i/\alpha_0\), onde \(\alpha_0\) é a concentração total. As médias somam um por construção.
 
-## Conjugacy
+## Conjugação
 
-Multinomial observations add to the corresponding parameters. The posterior stays Dirichlet, which is why the prior is convenient for topic models.
+Observações multinomiais somam-se aos parâmetros correspondentes. A posterior permanece Dirichlet, e é por isso que o prior é conveniente para modelos de tópicos.
 
-To check your understanding, count the parameters, compute the mean and add the counts.
+Para verificar seu entendimento, conte os parâmetros, calcule a média e some as contagens.
 
-The Dirichlet is the natural prior for weights that must sum to one.
+A Dirichlet é o prior natural para pesos que devem somar um.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

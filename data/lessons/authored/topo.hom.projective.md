@@ -1,21 +1,21 @@
-# Homology of projective spaces
+# Homologia dos espaços projetivos
 
-Real projective space has two-torsion in every positive degree below its dimension. Its integral homology is therefore not free, unlike that of a sphere.
+O espaço projetivo real tem torção de ordem dois em todo grau positivo abaixo de sua dimensão. Sua homologia integral, portanto, não é livre, ao contrário da de uma esfera.
 
-## Euler characteristic
+## Característica de Euler
 
-The Euler characteristic of \(\mathbb{RP}^n\) is one for even \(n\) and zero for odd \(n\). The alternating sum of the cell counts cancels in pairs.
+A característica de Euler de \(\mathbb{RP}^n\) é um para \(n\) par e zero para \(n\) ímpar. A soma alternada das contagens de células se cancela em pares.
 
-## The first homology
+## A primeira homologia
 
-For \(n \ge 2\), \(H_1(\mathbb{RP}^n; \mathbb{Z}) \cong \mathbb{Z}/2\), of order two. The torsion reflects the antipodal quotient of the sphere.
+Para \(n \ge 2\), \(H_1(\mathbb{RP}^n; \mathbb{Z}) \cong \mathbb{Z}/2\), de ordem dois. A torção reflete o quociente antipodal da esfera.
 
-## Modulo two coefficients
+## Coeficientes módulo dois
 
-With \(\mathbb{Z}/2\) coefficients every degree from zero to \(n\) contributes one dimension. The total Betti number is then \(n + 1\).
+Com coeficientes em \(\mathbb{Z}/2\), todo grau de zero a \(n\) contribui com uma dimensão. O número de Betti total é então \(n + 1\).
 
-To check your understanding, check the parity of the dimension, read the torsion order and count the degrees.
+Para verificar sua compreensão, confira a paridade da dimensão, leia a ordem da torção e conte os graus.
 
-Projective spaces trade free homology for torsion.
+Os espaços projetivos trocam homologia livre por torção.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

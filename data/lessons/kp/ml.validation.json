@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one 5-fold split",
-    "section": "Worked: one 5-fold split",
+    "label": "Resolvido: uma divisão em 5 partes",
+    "section": "Exemplo resolvido: uma divisão em 5 folds",
     "subgoals": [
-      "Cut the data into k equal folds",
-      "Rotate the held-out fold",
-      "Average the validation errors"
+      "Divida os dados em k partes iguais",
+      "Alterne a parte deixada de fora",
+      "Faça a média dos erros de validação"
     ]
   },
   {
-    "label": "Worked: the cost of peeking",
-    "section": "Worked: the cost of peeking",
+    "label": "Resolvido: o custo de espiar",
+    "section": "Exemplo resolvido: o custo de espiar",
     "subgoals": [
-      "Tune on validation, report on test",
-      "Price tuning directly on test",
-      "Freeze choices before the final report"
+      "Ajuste na validação, reporte no teste",
+      "Avalie o custo de ajustar diretamente no teste",
+      "Congele as escolhas antes do relatório final"
     ]
   },
   {
-    "label": "When a single split suffices",
-    "section": "When a single split suffices",
+    "label": "Quando uma única divisão é suficiente",
+    "section": "Quando uma única divisão basta",
     "subgoals": [
-      "Judge split noise against data size",
-      "Hold out once on large data",
-      "Reserve folds for small data"
+      "Julgue o ruído da divisão em relação ao tamanho dos dados",
+      "Separe uma vez em dados grandes",
+      "Reserve partes para dados pequenos"
     ]
   }
 ]

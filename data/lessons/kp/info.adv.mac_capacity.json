@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gaussian multiple-access channel model",
-    "section": "Gaussian multiple-access channel model",
+    "label": "Modelo de canal de acesso múltiplo gaussiano",
+    "section": "Modelo do canal gaussiano de múltiplo acesso",
     "subgoals": [
-      "State the definition and hypotheses for Gaussian multiple-access channel model",
-      "Work through the derivation or bound in Gaussian multiple-access channel model",
-      "Apply Gaussian multiple-access channel model to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do modelo de canal de acesso múltiplo gaussiano",
+      "Desenvolver a dedução ou o limitante no modelo de canal de acesso múltiplo gaussiano",
+      "Aplicar o modelo de canal de acesso múltiplo gaussiano a uma instância finita concreta"
     ]
   },
   {
-    "label": "Capacity region and corner points",
-    "section": "Capacity region and corner points",
+    "label": "Região de capacidade e pontos extremos",
+    "section": "Região de capacidade e pontos de canto",
     "subgoals": [
-      "State the definition and hypotheses for Capacity region and corner points",
-      "Work through the derivation or bound in Capacity region and corner points",
-      "Apply Capacity region and corner points to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da região de capacidade e dos pontos extremos",
+      "Desenvolver a dedução ou o limitante na região de capacidade e nos pontos extremos",
+      "Aplicar a região de capacidade e os pontos extremos a uma instância finita concreta"
     ]
   },
   {
-    "label": "Achievability: successive cancellation and time sharing",
-    "section": "Achievability: successive cancellation and time sharing",
+    "label": "Atingibilidade: cancelamento sucessivo e compartilhamento de tempo",
+    "section": "Alcançabilidade: cancelamento sucessivo e compartilhamento de tempo",
     "subgoals": [
-      "State the definition and hypotheses for Achievability: successive cancellation and time sharing",
-      "Work through the derivation or bound in Achievability: successive cancellation and time sharing",
-      "Apply Achievability: successive cancellation and time sharing to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da atingibilidade: cancelamento sucessivo e compartilhamento de tempo",
+      "Desenvolver a dedução ou o limitante na atingibilidade: cancelamento sucessivo e compartilhamento de tempo",
+      "Aplicar a atingibilidade: cancelamento sucessivo e compartilhamento de tempo a uma instância finita concreta"
     ]
   }
 ]

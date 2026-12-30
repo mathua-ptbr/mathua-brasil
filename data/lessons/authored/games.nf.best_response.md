@@ -1,53 +1,53 @@
-# Best-response correspondences
+# Correspondências de melhor resposta
 
-A best response is the foundation of strategic reasoning: it is a strategy that maximizes a player's payoff given a belief or a fixed action of the opponents. Collecting all payoff-maximizing strategies into a set-valued map gives the best-response correspondence. Nash equilibria are precisely profiles that lie in the intersection of all players' best-response correspondences.
+Uma melhor resposta é a base do raciocínio estratégico: é uma estratégia que maximiza o pagamento de um jogador dada uma crença ou uma ação fixa dos oponentes. Reunir todas as estratégias que maximizam o pagamento em uma aplicação a valores conjuntos dá a correspondência de melhor resposta. Os equilíbrios de Nash são precisamente os perfis que estão na interseção de todas as correspondências de melhor resposta dos jogadores.
 
-## Best responses to a pure opponent action
+## Melhores respostas a uma ação pura do oponente
 
-Against a pure profile $s_{-i}$, player $i$'s best-response set is $\arg\max_{s_i\in S_i}u_i(s_i,s_{-i})$. For a row player facing the left column in a $2\times2$ game with left-column payoffs $a$ in row 1 and $c$ in row 2, the best-response payoff is $\max(a,c)$. Every action attaining the maximum belongs to the best-response correspondence, so ties produce multiple best responses.
+Contra um perfil puro $s_{-i}$, o conjunto de melhor resposta do jogador $i$ é $\arg\max_{s_i\in S_i}u_i(s_i,s_{-i})$. Para um jogador linha enfrentando a coluna esquerda em um jogo $2\times2$ com pagamentos da coluna esquerda $a$ na linha 1 e $c$ na linha 2, o pagamento da melhor resposta é $\max(a,c)$. Toda ação que atinge o máximo pertence à correspondência de melhor resposta, de modo que empates produzem múltiplas melhores respostas.
 
-## Best responses to a mixed opponent strategy
+## Melhores respostas a uma estratégia mista do oponente
 
-When the opponent plays a mixed strategy, player $i$ compares expected payoffs. If the opponent plays the left column with probability $p/100$ and the right column otherwise, action $A$ with payoffs $(a_1,a_2)$ yields
+Quando o oponente joga uma estratégia mista, o jogador $i$ compara pagamentos esperados. Se o oponente joga a coluna esquerda com probabilidade $p/100$ e a coluna direita caso contrário, a ação $A$ com pagamentos $(a_1,a_2)$ produz
 $$E[A]=\frac{p}{100}a_1+\left(1-\frac{p}{100}\right)a_2.$$
-For instance if $p=50$, $a_1=390$ and $a_2=330$, the expected payoff is $(50\cdot390+50\cdot330)/100=360$. Linearity of expectation means each pure action's expected payoff is a weighted average of its column payoffs.
+Por exemplo, se $p=50$, $a_1=390$ e $a_2=330$, o pagamento esperado é $(50\cdot390+50\cdot330)/100=360$. A linearidade da esperança significa que o pagamento esperado de cada ação pura é uma média ponderada de seus pagamentos por coluna.
 
-## Indifference thresholds between responses
+## Limiares de indiferença entre respostas
 
-If action $A$ has payoffs $(A_1,A_2)$ and action $B$ has payoffs $(B_1,B_2)$, with $A$ better against the left column and $B$ better against the right column, indifferences occurs when
+Se a ação $A$ tem pagamentos $(A_1,A_2)$ e a ação $B$ tem pagamentos $(B_1,B_2)$, com $A$ melhor contra a coluna esquerda e $B$ melhor contra a coluna direita, a indiferença ocorre quando
 $$p(A_1-B_1)+(100-p)(A_2-B_2)=0.$$
-Solving for the percentage $p$ gives
+Resolvendo para a porcentagem $p$, obtém-se
 $$p^*=\frac{100(B_2-A_2)}{(A_1-B_1)+(B_2-A_2)}.$$
-Above $p^*$ the left-column advantage outweighs the right-column disadvantage and $A$ is the better response; below it $B$ is better.
+Acima de $p^*$, a vantagem na coluna esquerda supera a desvantagem na coluna direita e $A$ é a melhor resposta; abaixo dele, $B$ é melhor.
 
-## Definition
+## Definição
 
-For player $i$ and a belief $\sigma_{-i}\in\prod_{j\ne i}\Delta(S_j)$, the best-response correspondence is
+Para o jogador $i$ e uma crença $\sigma_{-i}\in\prod_{j\ne i}\Delta(S_j)$, a correspondência de melhor resposta é
 $$BR_i(\sigma_{-i})=\arg\max_{s_i\in S_i}\sum_{s_{-i}}\sigma_{-i}(s_{-i})\,u_i(s_i,s_{-i}).$$
-For a pure opponent profile $s_{-i}$ this reduces to $\arg\max_{s_i}u_i(s_i,s_{-i})$. When the maximum is attained by several strategies the correspondence is multi-valued.
+Para um perfil puro de oponentes $s_{-i}$, isso se reduz a $\arg\max_{s_i}u_i(s_i,s_{-i})$. Quando o máximo é atingido por várias estratégias, a correspondência é multivalorada.
 
-## Derivation
+## Dedução
 
-Expected payoff against a two-column mixed opponent is linear in the row player's action probabilities, so the maximum over the simplex of mixed strategies occurs at a pure action unless several pure actions tie. Hence to find $BR_i$ it suffices to compare the expected payoff of each pure strategy. Comparing actions $A$ and $B$ gives the linear difference
+O pagamento esperado contra um oponente misto de duas colunas é linear nas probabilidades das ações do jogador linha, de modo que o máximo sobre o simplex das estratégias mistas ocorre em uma ação pura, a menos que várias ações puras empatem. Assim, para encontrar $BR_i$, basta comparar o pagamento esperado de cada estratégia pura. Comparar as ações $A$ e $B$ dá a diferença linear
 $$\Delta(p)=p(A_1-B_1)+(100-p)(A_2-B_2)/100,$$
-which is affine in $p$, so it changes sign at most once and the threshold formula follows from $\Delta(p)=0$.
+que é afim em $p$, de modo que troca de sinal no máximo uma vez e a fórmula do limiar decorre de $\Delta(p)=0$.
 
-## Worked example
+## Exemplo resolvido
 
-In the game
+No jogo
 $$\begin{pmatrix}9&1\\3&7\end{pmatrix}$$
-the row player faces the left column with payoffs 9 and 3, so the best response is row 1 with payoff 9. Against a mixed column playing left with probability 60 percent, row 1 yields $(60\cdot9+40\cdot1)/100=5.8$ and row 2 yields $(60\cdot3+40\cdot7)/100=4.6$, so row 1 remains the unique best response. The threshold where they tie solves $60(9-3)+(40)(1-7)$ after dividing by 100: $p(6)+(100-p)(-6)=0$ gives $p=50$ percent.
+o jogador linha enfrenta a coluna esquerda com pagamentos 9 e 3, então a melhor resposta é a linha 1 com pagamento 9. Contra uma coluna mista jogando esquerda com probabilidade 60 por cento, a linha 1 produz $(60\cdot9+40\cdot1)/100=5,8$ e a linha 2 produz $(60\cdot3+40\cdot7)/100=4,6$, então a linha 1 continua sendo a única melhor resposta. O limiar em que elas empatam resolve $60(9-3)+(40)(1-7)$ após dividir por 100: $p(6)+(100-p)(-6)=0$ dá $p=50$ por cento.
 
-## Counterexample
+## Contraexemplo
 
-A strategy that is a best response to one belief need not be a best response to another. In
+Uma estratégia que é melhor resposta a uma crença não precisa ser melhor resposta a outra. Em
 $$\begin{pmatrix}5&0\\0&4\end{pmatrix}$$
-row 1 is best when the column player plays left with high probability, while row 2 is best when the column player plays right with high probability. At the exact mixing probability making the two rows indifferent both rows are best responses, which is why the best-response set can have more than one element.
+a linha 1 é melhor quando o jogador coluna joga esquerda com alta probabilidade, enquanto a linha 2 é melhor quando o jogador coluna joga direita com alta probabilidade. Na probabilidade de mistura exata que torna as duas linhas indiferentes, ambas as linhas são melhores respostas, e é por isso que o conjunto de melhor resposta pode ter mais de um elemento.
 
-### Common mistake
+### Erro comum
 
-A common slip is to compute the average of all four payoffs in a row when the opponent is not uniform, or to forget to compare only payoffs in the column the opponent actually plays. Weight each column payoff by the opponent's probability of that column before comparing actions.
+Um deslize comum é calcular a média de todos os quatro pagamentos de uma linha quando o oponente não é uniforme, ou esquecer de comparar apenas os pagamentos na coluna que o oponente realmente joga. Pondere cada pagamento de coluna pela probabilidade do oponente de jogar aquela coluna antes de comparar as ações.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Normal-form games and payoff matrices. It provides the foundation for Pure-strategy Nash equilibrium.
+Esta aula se baseia em Jogos na forma normal e matrizes de pagamento. Ela fornece a base para o Equilíbrio de Nash em estratégias puras.

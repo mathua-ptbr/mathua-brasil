@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitions and sums",
-    "section": "Partitions and sums",
+    "label": "Partições e somas",
+    "section": "Partições e somas",
     "subgoals": [
-      "Cut the interval into subintervals",
-      "Multiply a value by each length",
-      "Take the limit as the mesh shrinks"
+      "Dividir o intervalo em subintervalos",
+      "Multiplicar um valor por cada comprimento",
+      "Tomar o limite quando a malha diminui"
     ]
   },
   {
-    "label": "Upper and lower sums",
-    "section": "Upper and lower sums",
+    "label": "Somas superiores e inferiores",
+    "section": "Somas superior e inferior",
     "subgoals": [
-      "Bound the sum above and below",
-      "Refine to tighten the bounds",
-      "Meet at one number to be integrable"
+      "Limitar a soma por cima e por baixo",
+      "Refinar para apertar os limitantes",
+      "Encontrar um único número para ser integrável"
     ]
   },
   {
-    "label": "Worked: a right-endpoint sum",
-    "section": "Worked: a right-endpoint sum",
+    "label": "Resolvido: uma soma pelo extremo direito",
+    "section": "Resolvido: uma soma com extremos direitos",
     "subgoals": [
-      "Write the right-endpoint sum",
-      "Use the triangular sum",
-      "Take the limit in n"
+      "Escrever a soma pelo extremo direito",
+      "Usar a soma triangular",
+      "Tomar o limite em n"
     ]
   }
 ]

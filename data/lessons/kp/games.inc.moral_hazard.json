@@ -1,29 +1,29 @@
 [
   {
-    "label": "Incentive compatibility and minimum bonus",
-    "section": "Incentive compatibility and minimum bonus",
+    "label": "Compatibilidade de incentivos e bônus mínimo",
+    "section": "Compatibilidade de incentivos e bônus mínimo",
     "subgoals": [
-      "Derive the minimum success bonus inducing high effort",
-      "Check incentive compatibility for hidden effort",
-      "Interpret the roles of probability difference and cost difference"
+      "Deduzir o bônus mínimo de sucesso que induz esforço alto",
+      "Verificar a compatibilidade de incentivos para esforço oculto",
+      "Interpretar os papéis da diferença de probabilidade e da diferença de custo"
     ]
   },
   {
-    "label": "Principal's expected profit",
-    "section": "Principal's expected profit",
+    "label": "Lucro esperado do principal",
+    "section": "Lucro esperado do principal",
     "subgoals": [
-      "Compute principal expected profit under a success-contingent bonus",
-      "Apply the probability weighting to net surplus on success",
-      "Connect contract terms to expected profit and participation"
+      "Calcular o lucro esperado do principal sob um bônus condicionado ao sucesso",
+      "Aplicar a ponderação de probabilidade ao excedente líquido em caso de sucesso",
+      "Conectar os termos do contrato ao lucro esperado e à participação"
     ]
   },
   {
-    "label": "Agent rent and limited liability",
-    "section": "Agent rent and limited liability",
+    "label": "Renda do agente e responsabilidade limitada",
+    "section": "Renda do agente e responsabilidade limitada",
     "subgoals": [
-      "Compute the agent's expected utility under a bonus contract",
-      "Explain information rent under limited liability",
-      "Contrast success-contingent bonuses with fixed wages"
+      "Calcular a utilidade esperada do agente sob um contrato de bônus",
+      "Explicar a renda informacional sob responsabilidade limitada",
+      "Contrastar bônus condicionados ao sucesso com salários fixos"
     ]
   }
 ]

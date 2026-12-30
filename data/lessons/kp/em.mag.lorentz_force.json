@@ -1,29 +1,29 @@
 [
   {
-    "label": "Magnetic force magnitude and right-hand rule",
-    "section": "Magnetic force magnitude and right-hand rule",
+    "label": "Módulo da força magnética e regra da mão direita",
+    "section": "Módulo da força magnética e regra da mão direita",
     "subgoals": [
-      "Compute magnetic force magnitude F = |q| v B sin(theta) from charge, speed and field",
-      "Determine force direction with the right-hand rule accounting for charge sign",
-      "Explain why a static magnetic field does zero mechanical work on a moving charge"
+      "Calcular o módulo da força magnética F = |q| v B sin(theta) a partir da carga, da velocidade e do campo",
+      "Determinar a direção da força com a regra da mão direita levando em conta o sinal da carga",
+      "Explicar por que um campo magnético estático realiza trabalho mecânico nulo sobre uma carga em movimento"
     ]
   },
   {
-    "label": "Cyclotron radius and angular frequency",
-    "section": "Cyclotron radius and angular frequency",
+    "label": "Raio de cíclotron e frequência angular",
+    "section": "Raio de ciclotron e frequência angular",
     "subgoals": [
-      "Calculate cyclotron orbit radius r = m v / (|q| B) for perpendicular injection",
-      "Compute cyclotron angular frequency omega_c = |q| B / m and orbital period",
-      "Decompose oblique velocity into circular cyclotron motion and parallel helical drift"
+      "Calcular o raio da órbita de cíclotron r = m v / (|q| B) para injeção perpendicular",
+      "Calcular a frequência angular de cíclotron omega_c = |q| B / m e o período orbital",
+      "Decompor a velocidade oblíqua em movimento circular de cíclotron e deriva helicoidal paralela"
     ]
   },
   {
-    "label": "Crossed electric and magnetic velocity selector",
-    "section": "Crossed electric and magnetic velocity selector",
+    "label": "Seletor de velocidades com campos elétrico e magnético cruzados",
+    "section": "Seletor de velocidades com campos elétrico e magnético cruzados",
     "subgoals": [
-      "Equate electric and magnetic forces to find selected speed v = E / B",
-      "Compute net Lorentz force components in superposed electric and magnetic fields",
-      "Verify SI unit cancellation connecting V/m, T and m/s"
+      "Igualar as forças elétrica e magnética para encontrar a velocidade selecionada v = E / B",
+      "Calcular as componentes da força de Lorentz resultante em campos elétrico e magnético superpostos",
+      "Verificar o cancelamento de unidades do SI conectando V/m, T e m/s"
     ]
   }
 ]

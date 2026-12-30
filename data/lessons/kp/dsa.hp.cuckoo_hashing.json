@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Cuckoo hashing and O(1) worst-case lookup: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Hashing cuckoo e busca no pior caso O(1): definições e notação",
     "subgoals": [
-      "State the definitions and notation for Cuckoo hashing and O(1) worst-case lookup",
-      "Identify the variables, constraints and hypotheses in Cuckoo hashing and O(1) worst-case lookup",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para hashing cuckoo e busca em tempo O(1) no pior caso",
+      "Identificar as variáveis, restrições e hipóteses em hashing cuckoo e busca em tempo O(1) no pior caso",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Cuckoo hashing and O(1) worst-case lookup: core result",
+    "label": "Resultado central",
+    "section": "Hashing cuckoo e busca no pior caso O(1): resultado central",
     "subgoals": [
-      "Explain the central statement for Cuckoo hashing and O(1) worst-case lookup in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para hashing cuckoo e busca em tempo O(1) no pior caso em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Cuckoo hashing and O(1) worst-case lookup: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Hashing cuckoo e busca no pior caso O(1): padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Cuckoo hashing and O(1) worst-case lookup",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para hashing cuckoo e busca em tempo O(1) no pior caso",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

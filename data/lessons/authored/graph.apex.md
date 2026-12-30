@@ -1,19 +1,19 @@
-# Apex graphs
+# Grafos apex
 
-An apex graph becomes planar after deleting one vertex, so a single vertex carries every obstruction to planarity.
+Um grafo apex torna-se planar após a remoção de um vértice, de modo que um único vértice carrega toda a obstrução à planaridade.
 
-## One vertex away from planar
+## A um vértice de ser planar
 
-A graph is apex when some vertex \(v\) has \(G-v\) planar. Every planar graph is apex because deleting any vertex keeps it planar, and \(K_5\) is apex because deleting one vertex leaves \(K_4\), which is planar.
+Um grafo é apex quando algum vértice \(v\) tem \(G-v\) planar. Todo grafo planar é apex porque remover qualquer vértice o mantém planar, e \(K_5\) é apex porque remover um vértice deixa \(K_4\), que é planar.
 
-## The edge budget
+## O orçamento de arestas
 
-Deleting one vertex removes its incident edges and leaves at most \(3(n-1)-6\) edges by the planar bound. The deleted vertex contributes at most \(n-1\) edges, so an apex graph on \(n\) vertices has at most \(4n-9\) edges.
+Remover um vértice elimina suas arestas incidentes e deixa no máximo \(3(n-1)-6\) arestas pela cota planar. O vértice removido contribui com no máximo \(n-1\) arestas, então um grafo apex com \(n\) vértices tem no máximo \(4n-9\) arestas.
 
-## Obstructions
+## Obstruções
 
-The apex property is minor-closed, and the forbidden minors are exactly the graphs that stay nonplanar after any single deletion. A graph with an apex vertex is planar plus one cone, which is why apex graphs sit between planar and toroidal graphs in the minor order.
+A propriedade apex é fechada por menores, e os menores proibidos são exatamente os grafos que permanecem não planares após qualquer remoção de um único vértice. Um grafo com um vértice apex é planar mais um cone, e é por isso que os grafos apex ficam entre os grafos planares e os toroidais na ordem de menores.
 
-To check your understanding, delete a vertex and test planarity, apply the planar bound after deletion and close the class under minors.
+Para verificar seu entendimento, remova um vértice e teste a planaridade, aplique a cota planar após a remoção e feche a classe sob menores.
 
-A single vertex can absorb the whole obstruction, and that is what the apex bound measures.
+Um único vértice pode absorver toda a obstrução, e é isso que a cota apex mede.

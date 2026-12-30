@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kalman controllability matrix rank test",
-    "section": "Kalman controllability matrix rank test",
+    "label": "Teste de posto da matriz de controlabilidade de Kalman",
+    "section": "Teste de posto da matriz de controlabilidade de Kalman",
     "subgoals": [
-      "Build [B, AB] and compute its determinant for a diagonal pair",
-      "Compute the triangular determinant formula p(b-a-cp)",
-      "Interpret nonzero rank as full state reachability"
+      "Construir [B, AB] e calcular seu determinante para um par diagonal",
+      "Calcular a fórmula do determinante triangular p(b-a-cp)",
+      "Interpretar posto não nulo como alcançabilidade completa do estado"
     ]
   },
   {
-    "label": "Controllability Gramian and control energy",
-    "section": "Controllability Gramian and control energy",
+    "label": "Gramiano de controlabilidade e energia de controle",
+    "section": "Gramiano de controlabilidade e energia de controle",
     "subgoals": [
-      "Integrate the scalar Gramian b^2/(2a)",
-      "Connect small Gramian to large minimum control energy",
-      "Recognize zero Gramian when B is zero"
+      "Integrar o gramiano escalar b^2/(2a)",
+      "Relacionar gramiano pequeno a grande energia mínima de controle",
+      "Reconhecer gramiano nulo quando B é zero"
     ]
   },
   {
-    "label": "PBH eigenvector test and mode loss",
-    "section": "PBH eigenvector test and mode loss",
+    "label": "Teste PBH por autovetor e perda de modo",
+    "section": "Teste PBH por autovetor e perda de modo",
     "subgoals": [
-      "Find a left eigenvector orthogonal to B to identify an uncontrollable mode",
-      "Apply PBH rank condition for repeated eigenvalues",
-      "Explain why a zero input entry loses its diagonal mode"
+      "Encontrar um autovetor à esquerda ortogonal a B para identificar um modo não controlável",
+      "Aplicar a condição de posto PBH para autovalores repetidos",
+      "Explicar por que uma entrada nula perde seu modo diagonal"
     ]
   }
 ]

@@ -1,35 +1,35 @@
-# Implied forward rates and no-arbitrage curve
+# Taxas a termo implícitas e curva sem arbitragem
 
-A forward rate is the interest rate fixed today for borrowing or lending over a future interval. No-arbitrage links forward rates to the spot curve: investing for the longer maturity must produce the same growth as investing to an intermediate date and rolling over at the locked forward rate.
+Uma taxa a termo é a taxa de juros fixada hoje para emprestar ou tomar emprestado em um intervalo futuro. A ausência de arbitragem liga as taxas a termo à curva à vista: investir até o vencimento mais longo deve produzir o mesmo crescimento que investir até uma data intermediária e renovar o investimento à taxa a termo travada.
 
-## Implied forward rates and no-arbitrage: definition and assumptions
+## Taxas a termo implícitas e ausência de arbitragem: definição e hipóteses
 
-Let $s_{t_1}$ and $s_{t_2}$ be annual effective spot rates for maturities $0\le t_1<t_2$, with both rates greater than $-1$. The annually compounded forward rate $f_{t_1,t_2}$ for the interval $[t_1,t_2]$ is defined by
+Sejam $s_{t_1}$ e $s_{t_2}$ as taxas à vista efetivas anuais para os vencimentos $0\le t_1<t_2$, com ambas as taxas maiores que $-1$. A taxa a termo $f_{t_1,t_2}$ com capitalização anual para o intervalo $[t_1,t_2]$ é definida por
 $$(1+s_{t_2})^{t_2}=(1+s_{t_1})^{t_1}(1+f_{t_1,t_2})^{t_2-t_1}.$$
-Solving gives
+Resolvendo, obtém-se
 $$f_{t_1,t_2}=\left[\frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}\right]^{1/(t_2-t_1)}-1.$$
-The corresponding no-arbitrage forward price today of a zero-coupon bond paying $F$ at $t_2$ and purchased at $t_1$ is $F(1+s_{t_1})^{t_1}/(1+s_{t_2})^{t_2}$. The calculation assumes a single default-free curve, no transaction costs and no arbitrage. The case $t_1=t_2$ is not defined because the investment interval has zero length, and on a flat curve $s_{t_1}=s_{t_2}=s$ every forward rate equals $s$.
+O preço a termo sem arbitragem hoje, correspondente a um título de cupom zero que paga $F$ em $t_2$ e é adquirido em $t_1$, é $F(1+s_{t_1})^{t_1}/(1+s_{t_2})^{t_2}$. O cálculo pressupõe uma única curva livre de risco de crédito, ausência de custos de transação e ausência de arbitragem. O caso $t_1=t_2$ não está definido, pois o intervalo de investimento tem comprimento zero, e em uma curva plana $s_{t_1}=s_{t_2}=s$ toda taxa a termo é igual a $s$.
 
-## Implied forward rates and no-arbitrage: derivation and core formulas
+## Taxas a termo implícitas e ausência de arbitragem: dedução e fórmulas centrais
 
-Consider two replication strategies over $[0,t_2]$. The first invests one dollar at the $t_2$ spot rate and grows to $(1+s_{t_2})^{t_2}$. The second invests at the $t_1$ spot rate to reach $(1+s_{t_1})^{t_1}$ at date $t_1$ and then contracts today to roll that amount forward at the rate $f_{t_1,t_2}$ for the remaining $t_2-t_1$ years. Its terminal wealth is $(1+s_{t_1})^{t_1}(1+f_{t_1,t_2})^{t_2-t_1}$. If the two terminal amounts differed, an investor could borrow in the cheaper strategy and lend in the more expensive one for a riskless profit, so no arbitrage forces equality. Rearranging the equality proves the forward-rate formula. For $t_2=t_1+1$ it reduces to $(1+s_{t_1,t_1+1})=(1+s_{t_1+1})^{t_1+1}/(1+s_{t_1})^{t_1}$.
+Considere duas estratégias de replicação ao longo de $[0,t_2]$. A primeira investe um real à taxa à vista de $t_2$ e cresce para $(1+s_{t_2})^{t_2}$. A segunda investe à taxa à vista de $t_1$ para alcançar $(1+s_{t_1})^{t_1}$ na data $t_1$ e, em seguida, contrata hoje a renovação desse montante à taxa $f_{t_1,t_2}$ pelos $t_2-t_1$ anos restantes. Seu montante final é $(1+s_{t_1})^{t_1}(1+f_{t_1,t_2})^{t_2-t_1}$. Se os dois montantes finais fossem diferentes, um investidor poderia tomar emprestado na estratégia mais barata e emprestar na mais cara, obtendo lucro sem risco; assim, a ausência de arbitragem força a igualdade. Reorganizando a igualdade, prova-se a fórmula da taxa a termo. Para $t_2=t_1+1$, ela se reduz a $(1+s_{t_1,t_1+1})=(1+s_{t_1+1})^{t_1+1}/(1+s_{t_1})^{t_1}$.
 
-## Implied forward rates and no-arbitrage: worked example and boundary cases
+## Taxas a termo implícitas e ausência de arbitragem: exemplo resolvido e casos-limite
 
-Suppose $s_1=4$ percent and $s_2=5$ percent with annual compounding. The one-year forward rate one year from now is
-$$f_{1,2}=\frac{(1.05)^2}{1.04}-1=0.0601\approx 6.01\text{ percent}.$$
-The no-arbitrage forward price today of a zero-coupon bond paying 100 dollars at year two and delivered at year one is
-$$F_0=\frac{100(1.04)}{(1.05)^2}=94.33\text{ dollars}.$$
-The forward rate exceeds the two-year spot rate because the upward-sloping curve makes the later interval command a higher rate. In the limiting case of a flat curve at 5 percent, the formula returns exactly 5 percent for every interval, and when $t_1=0$ the forward rate equals $s_{t_2}$.
+Suponha $s_1=4$ por cento e $s_2=5$ por cento com capitalização anual. A taxa a termo de um ano, daqui a um ano, é
+$$f_{1,2}=\frac{(1,05)^2}{1,04}-1=0,0601\approx 6,01\text{ por cento}.$$
+O preço a termo sem arbitragem hoje de um título de cupom zero que paga 100 reais no ano dois e é entregue no ano um é
+$$F_0=\frac{100(1,04)}{(1,05)^2}=94,33\text{ reais}.$$
+A taxa a termo supera a taxa à vista de dois anos porque a curva ascendente faz com que o intervalo posterior exija uma taxa mais alta. No caso-limite de uma curva plana a 5 por cento, a fórmula retorna exatamente 5 por cento para todo intervalo e, quando $t_1=0$, a taxa a termo é igual a $s_{t_2}$.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-Substituting the arithmetic average of the two spot rates, 4.5 percent, for the forward rate is incorrect. At 4.5 percent the rollover strategy grows to $100(1.04)(1.045)=108.68$ dollars, while the two-year spot investment grows to $100(1.05)^2=110.25$ dollars, leaving a riskless arbitrage difference of 1.57 dollars per 100 invested. Both spot rates satisfy the no-arbitrage curve hypotheses, so the example refutes the averaging shortcut.
+Substituir a média aritmética das duas taxas à vista, 4,5 por cento, pela taxa a termo é incorreto. A 4,5 por cento, a estratégia de renovação cresce para $100(1,04)(1,045)=108,68$ reais, enquanto o investimento à vista de dois anos cresce para $100(1,05)^2=110,25$ reais, deixando uma diferença de arbitragem sem risco de 1,57 reais por 100 investidos. Ambas as taxas à vista satisfazem as hipóteses da curva sem arbitragem, de modo que o exemplo refuta o atalho da média.
 
-### Common mistake
+### Erro comum
 
-A common misconception is that a forward rate is a forecast of future spot rates. It is instead the rate locked in today by no-arbitrage; realized spot rates may differ and the expectations hypothesis is an additional behavioral assumption, not an identity. Another mistake is to compute a forward rate over an interval while ignoring the exponent $1/(t_2-t_1)$ when the interval is longer than one year.
+Uma concepção equivocada frequente é que a taxa a termo é uma previsão das taxas à vista futuras. Ela é, na verdade, a taxa travada hoje pela ausência de arbitragem; as taxas à vista realizadas podem diferir, e a hipótese das expectativas é uma suposição comportamental adicional, não uma identidade. Outro erro é calcular uma taxa a termo em um intervalo ignorando o expoente $1/(t_2-t_1)$ quando o intervalo é maior que um ano.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on zero-coupon spot rates and bootstrapping. Forward rates feed directly into forward rate agreements, interest rate swaps, floating-rate notes, forward prices with cost of carry and the Heath-Jarrow-Morton forward-curve framework.
+Esta aula se apoia em taxas à vista de cupom zero e no método de bootstrap. As taxas a termo alimentam diretamente os contratos a termo de taxa de juros, os swaps de taxa de juros, as notas de taxa flutuante, os preços a termo com custo de carregamento e a estrutura de curva a termo de Heath-Jarrow-Morton.

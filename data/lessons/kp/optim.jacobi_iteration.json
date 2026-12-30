@@ -1,29 +1,29 @@
 [
   {
-    "label": "Diagonal dominance",
-    "section": "Simultaneous updates",
+    "label": "Dominância diagonal",
+    "section": "Atualizações simultâneas",
     "subgoals": [
-      "Sum the off-diagonal magnitudes in a row",
-      "Compare with the diagonal magnitude",
-      "Decide whether the row is dominant"
+      "Somar os módulos dos elementos fora da diagonal em uma linha",
+      "Comparar com o módulo do elemento diagonal",
+      "Decidir se a linha é dominante"
     ]
   },
   {
-    "label": "Iteration count",
-    "section": "The iteration matrix",
+    "label": "Contagem de iterações",
+    "section": "A matriz de iteração",
     "subgoals": [
-      "Apply one sweep",
-      "Check the residual against the tolerance",
-      "Report the number of sweeps"
+      "Aplicar uma varredura",
+      "Verificar o resíduo em relação à tolerância",
+      "Informar o número de varreduras"
     ]
   },
   {
-    "label": "Updated value",
-    "section": "Spectral radius",
+    "label": "Valor atualizado",
+    "section": "Raio espectral",
     "subgoals": [
-      "Read the previous iterate",
-      "Apply the diagonal update",
-      "Report the new value"
+      "Ler a iterada anterior",
+      "Aplicar a atualização diagonal",
+      "Informar o novo valor"
     ]
   }
 ]

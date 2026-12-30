@@ -1,29 +1,29 @@
 [
   {
-    "label": "Traction vector from Cauchy stress",
-    "section": "Traction vector from Cauchy stress",
+    "label": "Vetor de tração a partir da tensão de Cauchy",
+    "section": "Vetor de tração a partir do tensor de tensões de Cauchy",
     "subgoals": [
-      "Compute a traction vector by multiplying the stress tensor by a unit normal",
-      "Evaluate the magnitude of traction on an inclined plane",
-      "Recognise that stress has units of force per area and tension positive"
+      "Calcular um vetor de tração multiplicando o tensor de tensões por um vetor normal unitário",
+      "Calcular o módulo da tração em um plano inclinado",
+      "Reconhecer que a tensão tem unidades de força por área e que a tração é positiva"
     ]
   },
   {
-    "label": "Normal and shear traction components",
-    "section": "Normal and shear traction components",
+    "label": "Componentes normal e cisalhante da tração",
+    "section": "Componentes normal e cisalhante da tração",
     "subgoals": [
-      "Project a traction vector onto the plane normal to get normal stress",
-      "Apply the plane-stress normal stress transformation formula",
-      "Obtain shear traction from the Pythagorean relation between traction and normal stress"
+      "Projetar um vetor de tração sobre a normal ao plano para obter a tensão normal",
+      "Aplicar a fórmula de transformação da tensão normal no estado plano de tensões",
+      "Obter a tração cisalhante a partir da relação pitagórica entre a tração e a tensão normal"
     ]
   },
   {
-    "label": "Hydrostatic pressure and mean stress",
-    "section": "Hydrostatic pressure and mean stress",
+    "label": "Pressão hidrostática e tensão média",
+    "section": "Pressão hidrostática e tensão média",
     "subgoals": [
-      "Compute hydrostatic pressure from the negative trace of stress",
-      "Recognise isotropic compressive stress sigma = -p I",
-      "Keep tension-positive and pressure-positive conventions distinct"
+      "Calcular a pressão hidrostática a partir do traço negativo do tensor de tensões",
+      "Reconhecer a tensão compressiva isotrópica sigma = -p I",
+      "Manter distintas as convenções de tração positiva e pressão positiva"
     ]
   }
 ]

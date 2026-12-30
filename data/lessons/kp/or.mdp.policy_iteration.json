@@ -1,29 +1,29 @@
 [
   {
-    "label": "Policy evaluation and improvement definitions",
-    "section": "Definition and notation",
+    "label": "Definições de avaliação e melhoria de política",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define stationary deterministic policy, policy evaluation linear system and action value Q",
-      "Write the matrix form V=(I-beta P)^-1 r and policy improvement rule",
-      "Count deterministic stationary policies as A^S"
+      "Definir política determinística estacionária, sistema linear de avaliação de política e valor de ação Q",
+      "Escrever a forma matricial V=(I-beta P)^-1 r e a regra de melhoria de política",
+      "Contar políticas determinísticas estacionárias como A^S"
     ]
   },
   {
-    "label": "Policy improvement proof",
-    "section": "Assumptions and derivation",
+    "label": "Prova de melhoria de política",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Show invertibility of I-beta P via spectral radius and Neumann series",
-      "Prove policy improvement increases value using monotonicity of policy backup",
-      "Explain finite termination because policies are finite and improvements strict"
+      "Mostrar a invertibilidade de I-beta P via raio espectral e série de Neumann",
+      "Provar que a melhoria de política aumenta o valor usando a monotonicidade do backup de política",
+      "Explicar a terminação finita porque as políticas são finitas e as melhorias são estritas"
     ]
   },
   {
-    "label": "Policy iteration calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de iteração de política",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Solve one-state policy evaluation with self-loop probability and discount",
-      "Compute action advantages and select an improving action",
-      "Count deterministic stationary policies from state and action counts"
+      "Resolver a avaliação de política de um estado com probabilidade de auto-laço e desconto",
+      "Calcular as vantagens das ações e selecionar uma ação de melhoria",
+      "Contar políticas determinísticas estacionárias a partir das contagens de estados e ações"
     ]
   }
 ]

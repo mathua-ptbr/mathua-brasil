@@ -1,29 +1,29 @@
 [
   {
-    "label": "From a factorisation",
-    "section": "From a factorisation",
+    "label": "A partir de uma fatoração",
+    "section": "A partir de uma fatoração",
     "subgoals": [
-      "Read the divisor count off the exponents",
-      "See a divisor as one choice per prime",
-      "Say no divisor needs listing"
+      "Ler a contagem de divisores a partir dos expoentes",
+      "Ver um divisor como uma escolha por primo",
+      "Dizer que nenhum divisor precisa ser listado"
     ]
   },
   {
-    "label": "Choosing an exponent for each prime",
-    "section": "Choosing an exponent for each prime",
+    "label": "Escolher um expoente para cada primo",
+    "section": "Escolhendo um expoente para cada primo",
     "subgoals": [
-      "Count the options per prime",
-      "Multiply across the primes",
-      "Note the square case"
+      "Contar as opções por primo",
+      "Multiplicar entre os primos",
+      "Observar o caso do quadrado"
     ]
   },
   {
-    "label": "Why the exponents multiply",
-    "section": "Why the exponents multiply",
+    "label": "Por que os expoentes se multiplicam",
+    "section": "Por que os expoentes se multiplicam",
     "subgoals": [
-      "Invoke the multiplication principle",
-      "Say the choices are independent",
-      "Read the formula as options"
+      "Invocar o princípio multiplicativo",
+      "Dizer que as escolhas são independentes",
+      "Ler a fórmula como opções"
     ]
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "label": "The logarithm as an antiderivative",
-    "section": "The logarithm as an antiderivative",
+    "label": "O logaritmo como primitiva",
+    "section": "O logaritmo como primitiva",
     "subgoals": [
-      "The integral of one over x is the natural logarithm of the absolute value.",
-      "A linear inner function contributes a reciprocal factor."
+      "A integral de um sobre x é o logaritmo natural do valor absoluto.",
+      "Uma função interna linear contribui com um fator recíproco."
     ]
   },
   {
-    "label": "Integration by parts with logarithms",
-    "section": "Integration by parts with logarithms",
+    "label": "Integração por partes com logaritmos",
+    "section": "Integração por partes com logaritmos",
     "subgoals": [
-      "Take the logarithm as the differentiated factor.",
-      "The remaining factor is often a power."
+      "Tome o logaritmo como o fator a ser derivado.",
+      "O fator restante costuma ser uma potência."
     ]
   },
   {
-    "label": "Logarithmic substitution",
-    "section": "Logarithmic substitution",
+    "label": "Substituição logarítmica",
+    "section": "Substituição logarítmica",
     "subgoals": [
-      "A logarithm in the integrand suggests substituting for the logarithm.",
-      "The derivative of the logarithm supplies the remaining factor."
+      "Um logaritmo no integrando sugere substituir pelo logaritmo.",
+      "A derivada do logaritmo fornece o fator restante."
     ]
   }
 ]

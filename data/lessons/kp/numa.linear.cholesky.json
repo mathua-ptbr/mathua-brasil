@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetric Positive Definite Matrices",
-    "section": "Symmetric Positive Definite Matrices",
+    "label": "Matrizes simétricas positivas definidas",
+    "section": "Matrizes Simétricas Definidas Positivas",
     "subgoals": [
-      "Explain the idea behind symmetric positive definite matrices.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das matrizes simétricas positivas definidas.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "The Cholesky Factor",
-    "section": "The Cholesky Factor",
+    "label": "O fator de Cholesky",
+    "section": "O Fator de Cholesky",
     "subgoals": [
-      "Explain the idea behind the cholesky factor.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás do fator de Cholesky.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Solving with the Factor",
-    "section": "Solving with the Factor",
+    "label": "Resolução com o fator",
+    "section": "Resolvendo com o Fator",
     "subgoals": [
-      "Explain the idea behind solving with the factor.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da resolução com o fator.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

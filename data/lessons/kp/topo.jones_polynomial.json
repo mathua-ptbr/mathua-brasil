@@ -1,29 +1,29 @@
 [
   {
-    "label": "Value at one",
-    "section": "Value at one",
+    "label": "Valor em um",
+    "section": "Valor em um",
     "subgoals": [
-      "State the relation behind the jones polynomial",
-      "Identify the data in value at one",
-      "Carry out the value at one step"
+      "Enunciar a relação por trás do polinômio de Jones",
+      "Identificar os dados em valor em um",
+      "Executar a etapa de valor em um"
     ]
   },
   {
-    "label": "Skein exponent",
-    "section": "Skein exponent",
+    "label": "Expoente de skein",
+    "section": "Expoente de skein",
     "subgoals": [
-      "State the relation behind the jones polynomial",
-      "Identify the data in skein exponent",
-      "Carry out the skein exponent step"
+      "Enunciar a relação por trás do polinômio de Jones",
+      "Identificar os dados em expoente de skein",
+      "Executar a etapa de expoente de skein"
     ]
   },
   {
-    "label": "Crossing change",
-    "section": "Crossing change",
+    "label": "Mudança de cruzamento",
+    "section": "Mudança de cruzamento",
     "subgoals": [
-      "State the relation behind the jones polynomial",
-      "Identify the data in crossing change",
-      "Carry out the crossing change step"
+      "Enunciar a relação por trás do polinômio de Jones",
+      "Identificar os dados em mudança de cruzamento",
+      "Executar a etapa de mudança de cruzamento"
     ]
   }
 ]

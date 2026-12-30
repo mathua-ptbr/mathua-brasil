@@ -1,49 +1,49 @@
 [
   {
-    "label": "Area between two curves using definite integrals",
-    "section": "Area between two curves using definite integrals",
+    "label": "Área entre duas curvas usando integrais definidas",
+    "section": "Área entre duas curvas usando integrais definidas",
     "subgoals": [
-      "Subtract lower curve from upper: integral of (f-g)",
-      "Split at intersection x-values",
-      "Integrate x^2 vs x on [0,1] to get 1/6"
+      "Subtraia a curva inferior da superior: integral de (f-g)",
+      "Divida nos valores de x das interseções",
+      "Integre x^2 vs x em [0,1] para obter 1/6"
     ],
     "visual": {
       "type": "calc.region",
-      "title": "Subtract the lower curve",
-      "caption": "The shaded region is bounded above by y = x and below by y = x². Its area is the integral of the difference, not the difference of the two integrals taken separately.",
+      "title": "Subtraia a curva inferior",
+      "caption": "A região sombreada é limitada superiormente por y = x e inferiormente por y = x². Sua área é a integral da diferença, não a diferença das duas integrais tomadas separadamente.",
       "params": {
         "region": "between",
         "density": "one",
         "n": 20
       },
       "predict": {
-        "question": "The area between y = x and y = x² on [0, 1] is:",
+        "question": "A área entre y = x e y = x² em [0, 1] é:",
         "options": [
           "1/2",
           "1/6",
           "1/3"
         ],
         "answer": 1,
-        "explain": "Integrate the upper minus the lower: ∫₀¹ (x − x²) dx = 1/6. The curves meet at x = 0 and x = 1, so no split is needed."
+        "explain": "Integre a superior menos a inferior: ∫₀¹ (x − x²) dx = 1/6. As curvas se encontram em x = 0 e x = 1, então não é necessário dividir."
       }
     }
   },
   {
-    "label": "Areas between intersecting curves",
-    "section": "Areas between intersecting curves",
+    "label": "Áreas entre curvas que se intersectam",
+    "section": "Áreas entre curvas que se intersectam",
     "subgoals": [
-      "Solve f(x) = g(x) for crossing points",
-      "Test which curve sits on top per interval",
-      "Add signed pieces separately"
+      "Resolva f(x) = g(x) para encontrar os pontos de cruzamento",
+      "Teste qual curva está por cima em cada intervalo",
+      "Some as partes com sinal separadamente"
     ]
   },
   {
-    "label": "Flowchart",
-    "section": "Flowchart",
+    "label": "Fluxograma",
+    "section": "Fluxograma",
     "subgoals": [
-      "Decide dx vs dy from curve layout",
-      "Branch on intersect vs enclose",
-      "Route to split-at-crossings"
+      "Decida entre dx e dy a partir do arranjo das curvas",
+      "Ramifique entre intersectar vs envolver",
+      "Encaminhe para dividir nos cruzamentos"
     ]
   }
 ]

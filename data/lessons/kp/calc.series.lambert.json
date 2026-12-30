@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Lambert-series form",
-    "section": "The Lambert-series form",
+    "label": "A forma da série de Lambert",
+    "section": "A forma da série de Lambert",
     "subgoals": [
-      "State the Lambert-series form",
-      "Identify the quantities in the lambert series step",
-      "Carry out the lambert series computation"
+      "Enunciar a forma da série de Lambert",
+      "Identificar as quantidades na etapa da série de Lambert",
+      "Realizar o cálculo da série de Lambert"
     ]
   },
   {
-    "label": "Divisor coefficients",
-    "section": "Divisor coefficients",
+    "label": "Coeficientes divisores",
+    "section": "Coeficientes de divisores",
     "subgoals": [
-      "State the relation used in divisor coefficients",
-      "Identify the quantities in the divisor coefficients step",
-      "Carry out the divisor coefficients computation"
+      "Enunciar a relação usada nos coeficientes divisores",
+      "Identificar as quantidades na etapa dos coeficientes divisores",
+      "Realizar o cálculo dos coeficientes divisores"
     ]
   },
   {
-    "label": "Evaluating at zero",
-    "section": "Evaluating at zero",
+    "label": "Avaliação em zero",
+    "section": "Avaliação em zero",
     "subgoals": [
-      "State the relation used in evaluating at zero",
-      "Identify the quantities in the evaluating at zero step",
-      "Carry out the evaluating at zero computation"
+      "Enunciar a relação usada na avaliação em zero",
+      "Identificar as quantidades na etapa da avaliação em zero",
+      "Realizar o cálculo da avaliação em zero"
     ]
   }
 ]

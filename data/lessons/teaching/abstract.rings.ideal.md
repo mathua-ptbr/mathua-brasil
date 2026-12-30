@@ -1,25 +1,25 @@
-# Ideals in Rings
+# Ideais em Anéis
 
-**Ideal:** $I \subseteq R$ is an ideal if it is closed under addition and absorbs multiplication: $r \cdot x \in I$ for every $r \in R$, $x \in I$. Ideals are exactly the kernels of ring homomorphisms and exactly what quotients require.
+**Ideal:** $I \subseteq R$ é um ideal se for fechado sob adição e absorver a multiplicação: $r \cdot x \in I$ para todo $r \in R$, $x \in I$. Os ideais são exatamente os núcleos dos homomorfismos de anéis e exatamente o que os quocientes exigem.
 
-## Worked: {0,1,2} fails in Z_6
+## Resolvido: {0,1,2} falha em Z_6
 
-Test closure under addition mod 6:
-1. $2 + 2 = 4$ mod 6.
-2. 4 lies outside $\{0, 1, 2\}$.
-3. So the set is not closed, hence not an ideal, one computation kills it.
+Teste o fechamento sob adição módulo 6:
+1. $2 + 2 = 4$ módulo 6.
+2. 4 está fora de $\{0, 1, 2\}$.
+3. Logo o conjunto não é fechado, portanto não é um ideal; um único cálculo o elimina.
 
-So ideal checks fail fast: a single escaped sum is a complete disproof.
+Assim, as verificações de ideal falham rapidamente: uma única soma que escapa é uma refutação completa.
 
-## Worked: 3Z passes in Z
+## Resolvido: 3Z passa em Z
 
-Test both axioms for multiples of 3:
-1. Closure: $3a + 3b = 3(a+b)$ stays a multiple of 3.
-2. Absorption: $r \cdot 3a = 3(ra)$ stays a multiple of 3, for any integer $r$.
-3. So $3Z$ is an ideal and $Z/3Z \cong Z_3$ is the quotient it builds.
+Teste os dois axiomas para os múltiplos de 3:
+1. Fechamento: $3a + 3b = 3(a+b)$ continua sendo múltiplo de 3.
+2. Absorção: $r \cdot 3a = 3(ra)$ continua sendo múltiplo de 3, para qualquer inteiro $r$.
+3. Logo $3Z$ é um ideal e $Z/3Z \cong Z_3$ é o quociente que ele constrói.
 
-So the two checks together certify an ideal; the quotient is the reward.
+Assim, as duas verificações juntas certificam um ideal; o quociente é a recompensa.
 
-## The zero-constant-term ideal
+## O ideal de termo constante nulo
 
-Polynomials in $R[x]$ with zero constant term form an ideal (sums and multiples keep zero constant term): it is the kernel of evaluation at 0, with quotient $R$.
+Os polinômios em $R[x]$ com termo constante nulo formam um ideal (somas e múltiplos mantêm o termo constante nulo): é o núcleo da avaliação em 0, com quociente $R$.

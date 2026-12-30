@@ -1,39 +1,39 @@
-# Observability rank test and duality
+# Teste de posto de observabilidade e dualidade
 
-Observability asks whether the internal state of a linear system can be reconstructed from a finite record of outputs. The observability matrix stacks the output and its derivatives or shifts to form an algebraic rank test. Duality relates observability of $(A,C)$ to controllability of $(A^T,C^T)$, so the two theories share all major formulas.
+A observabilidade pergunta se o estado interno de um sistema linear pode ser reconstruído a partir de um registro finito de saídas. A matriz de observabilidade empilha a saída e suas derivadas ou deslocamentos para formar um teste de posto algébrico. A dualidade relaciona a observabilidade de $(A,C)$ à controlabilidade de $(A^T,C^T)$, de modo que as duas teorias compartilham todas as fórmulas principais.
 
-## Definition
+## Definição
 
-A pair $(A,C)$ is observable when knowledge of the output $y(t)=Cx(t)$ plus input over a finite interval determines the initial state uniquely. The observability matrix is $O=\begin{pmatrix}C\\ CA\\ \vdots\\ CA^{n-1}\end{pmatrix}$ and the system is observable if and only if $\operatorname{rank}(O)=n$. The unobservable subspace is the nullspace of $O$. The dual system has state matrix $A^T$ and input matrix $C^T$, and observability of $(A,C)$ equals controllability of $(A^T,C^T)$. The observability Gramian $W_o=\int_0^{\infty}e^{A^Tt}C^TCe^{At}\,dt$ is positive definite exactly when the pair is observable for stable $A$ and solves $A^TW_o+W_oA+C^TC=0$.
+Um par $(A,C)$ é observável quando o conhecimento da saída $y(t)=Cx(t)$ mais a entrada em um intervalo finito determina o estado inicial de forma única. A matriz de observabilidade é $O=\begin{pmatrix}C\\ CA\\ \vdots\\ CA^{n-1}\end{pmatrix}$ e o sistema é observável se e somente se $\operatorname{rank}(O)=n$. O subespaço não observável é o núcleo de $O$. O sistema dual tem matriz de estado $A^T$ e matriz de entrada $C^T$, e a observabilidade de $(A,C)$ é igual à controlabilidade de $(A^T,C^T)$. A gramiana de observabilidade $W_o=\int_0^{\infty}e^{A^Tt}C^TCe^{At}\,dt$ é positiva definida exatamente quando o par é observável para $A$ estável e satisfaz $A^TW_o+W_oA+C^TC=0$.
 
-## Observability matrix rank test
+## Teste de posto da matriz de observabilidade
 
-For two states with diagonal $A=\operatorname{diag}(\lambda_1,\lambda_2)$ and output row $C=[c_1,c_2]$, the observability matrix has rows $[c_1,c_2]$ and $[c_1\lambda_1,c_2\lambda_2]$. Its determinant is $c_1c_2(\lambda_2-\lambda_1)$. Both output weights must be nonzero to observe both modes when eigenvalues are distinct. For lower triangular matrices the determinant can be read from the two rows after multiplying $CA$.
+Para dois estados com $A=\operatorname{diag}(\lambda_1,\lambda_2)$ diagonal e linha de saída $C=[c_1,c_2]$, a matriz de observabilidade tem linhas $[c_1,c_2]$ e $[c_1\lambda_1,c_2\lambda_2]$. Seu determinante é $c_1c_2(\lambda_2-\lambda_1)$. Ambos os pesos de saída devem ser não nulos para observar ambos os modos quando os autovalores são distintos. Para matrizes triangulares inferiores, o determinante pode ser lido a partir das duas linhas após multiplicar $CA$.
 
-## Observability Gramian and duality
+## Gramiana de observabilidade e dualidade
 
-For a stable scalar system $\dot{x}=-ax$ with measurement $y=cx$ and $a>0$, the observability Gramian is $W_o=\int_0^{\infty}e^{-a t}c^2e^{-a t}\,dt=c^2/(2a)$, the same formula as the controllability Gramian with $B$ replaced by $C$. More generally transposing $(A,C)$ turns the observability Gramian equation into the controllability equation of the dual pair. Stronger measurement gain improves observability and reduces the effect of initial state uncertainty.
+Para um sistema escalar estável $\dot{x}=-ax$ com medição $y=cx$ e $a>0$, a gramiana de observabilidade é $W_o=\int_0^{\infty}e^{-a t}c^2e^{-a t}\,dt=c^2/(2a)$, a mesma fórmula da gramiana de controlabilidade com $B$ substituído por $C$. De modo mais geral, transpor $(A,C)$ transforma a equação da gramiana de observabilidade na equação de controlabilidade do par dual. Um ganho de medição mais forte melhora a observabilidade e reduz o efeito da incerteza do estado inicial.
 
-## Unobservable modes and hidden states
+## Modos não observáveis e estados ocultos
 
-A state direction is unobservable when it produces zero output for all time. For distinct-diagonal systems a mode is hidden exactly when its output weight is zero. The PBH observability test states that no nonzero right eigenvector $v$ of $A$ satisfies $Cv=0$. The dimension of the unobservable subspace equals $n-\operatorname{rank}(O)$ and these hidden directions do not appear in the input-output transfer function even though they may affect internal state evolution.
+Uma direção de estado é não observável quando produz saída nula para todo o tempo. Para sistemas com diagonal de autovalores distintos, um modo é oculto exatamente quando seu peso de saída é zero. O teste de observabilidade PBH afirma que nenhum autovetor à direita não nulo $v$ de $A$ satisfaz $Cv=0$. A dimensão do subespaço não observável é igual a $n-\operatorname{rank}(O)$ e essas direções ocultas não aparecem na função de transferência de entrada-saída, embora possam afetar a evolução do estado interno.
 
-## Derivation
+## Dedução
 
-Differentiate the output successively: $y=Cx$, $\dot{y}=CAx$, and in general the $k$th derivative involves $CA^k$ for autonomous dynamics. The stacked matrix $O$ maps the initial state to the vector of output and its first $n-1$ derivatives; uniqueness of reconstruction requires $O$ to have trivial nullspace, hence full column rank $n$ by Cayley-Hamilton. Duality follows by replacing $(A,B)$ with $(A^T,C^T)$ in the controllability matrix: the transpose of the observability matrix is the controllability matrix of the dual pair, so ranks coincide. The Gramian equation follows from integrating the derivative of $e^{A^Tt}C^TCe^{At}$.
+Derive a saída sucessivamente: $y=Cx$, $\dot{y}=CAx$ e, em geral, a $k$-ésima derivada envolve $CA^k$ para dinâmica autônoma. A matriz empilhada $O$ mapeia o estado inicial para o vetor da saída e suas primeiras $n-1$ derivadas; a unicidade da reconstrução exige que $O$ tenha núcleo trivial, portanto posto coluna completo $n$ pelo teorema de Cayley-Hamilton. A dualidade segue substituindo $(A,B)$ por $(A^T,C^T)$ na matriz de controlabilidade: a transposta da matriz de observabilidade é a matriz de controlabilidade do par dual, de modo que os postos coincidem. A equação da gramiana segue da integração da derivada de $e^{A^Tt}C^TCe^{At}$.
 
-## Worked example
+## Exemplo resolvido
 
-For $A=\operatorname{diag}(-1,-3)$ and $C=[2,4]$, the observability determinant is $2\times4\times(-3-(-1))=8(-2)=-16\neq0$, so the pair is observable. For $A=-4$ and $C=6$, the observability Gramian is $36/(2\times4)=4.50$. For $A=\begin{pmatrix}2&0\\3&-1\end{pmatrix}$ and $C=[1,2]$, the determinant of $[C;CA]$ is $q[p(b-a)-qc]$ with $p=1$, $q=2$, $a=2$, $b=-1$ and $c=3$, giving $2[1(-1-2)-2\times3]=2(-3-6)=-18$.
+Para $A=\operatorname{diag}(-1,-3)$ e $C=[2,4]$, o determinante de observabilidade é $2\times4\times(-3-(-1))=8(-2)=-16\neq0$, logo o par é observável. Para $A=-4$ e $C=6$, a gramiana de observabilidade é $36/(2\times4)=4,50$. Para $A=\begin{pmatrix}2&0\\3&-1\end{pmatrix}$ e $C=[1,2]$, o determinante de $[C;CA]$ é $q[p(b-a)-qc]$ com $p=1$, $q=2$, $a=2$, $b=-1$ e $c=3$, resultando em $2[1(-1-2)-2\times3]=2(-3-6)=-18$.
 
-## Counterexample
+## Contraexemplo
 
-Take $A=\operatorname{diag}(-1,-2)$ and $C=[1,0]$. The second state never appears in the output because $C[0,1]^T=0$ and $CA=[-1,0]$ also has zero second component. The observability matrix has rows $[1,0]$ and $[-1,0]$, rank one. The initial state $x(0)=[0,1]^T$ produces identically zero output for all time and cannot be reconstructed from measurements.
+Tome $A=\operatorname{diag}(-1,-2)$ e $C=[1,0]$. O segundo estado nunca aparece na saída porque $C[0,1]^T=0$ e $CA=[-1,0]$ também tem segunda componente nula. A matriz de observabilidade tem linhas $[1,0]$ e $[-1,0]$, posto um. O estado inicial $x(0)=[0,1]^T$ produz saída identicamente nula para todo o tempo e não pode ser reconstruído a partir das medições.
 
-### Common mistake
+### Erro comum
 
-Common errors are to use $C$ alone instead of stacking $CA,CA^2,\dots$ and to write $CA$ with the wrong multiplication order, which changes the rank test for non-diagonal systems. Another mistake is to forget the duality correspondence: observability of $(A,C)$ is controllability of $(A^T,C^T)$, not of $(A,C^T)$ or $(A^T,C)$.
+Erros comuns são usar $C$ sozinho em vez de empilhar $CA,CA^2,\dots$ e escrever $CA$ com a ordem de multiplicação errada, o que altera o teste de posto para sistemas não diagonais. Outro erro é esquecer a correspondência de dualidade: a observabilidade de $(A,C)$ é a controlabilidade de $(A^T,C^T)$, e não de $(A,C^T)$ ou $(A^T,C)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Kalman controllability rank test and Gramian. It prepares Minimal realizations and Kalman decomposition, Luenberger state observers and estimation error and Output feedback and the separation principle.
+Esta aula se apoia no teste de posto de controlabilidade de Kalman e na gramiana. Ela prepara Realizações mínimas e decomposição de Kalman, Observadores de estado de Luenberger e erro de estimação e Realimentação de saída e o princípio da separação.

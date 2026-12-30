@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Factor the order",
-      "Count the primes",
-      "Conclude solvability"
+      "Fatorar a ordem",
+      "Contar os primos",
+      "Concluir a solubilidade"
     ]
   },
   {
-    "label": "Character input",
-    "section": "Character input",
+    "label": "Entrada de caractere",
+    "section": "Insumo de caracteres",
     "subgoals": [
-      "Take a non-linear character",
-      "Check the degree",
-      "Find the divisor"
+      "Tomar um caractere não linear",
+      "Verificar o grau",
+      "Encontrar o divisor"
     ]
   },
   {
-    "label": "Consequence",
-    "section": "Consequence",
+    "label": "Consequência",
+    "section": "Consequência",
     "subgoals": [
-      "Find a normal subgroup",
-      "Pass to the quotient",
-      "Induct on the order"
+      "Encontrar um subgrupo normal",
+      "Passar ao quociente",
+      "Induzir sobre a ordem"
     ]
   }
 ]

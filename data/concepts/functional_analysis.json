@@ -1,7 +1,7 @@
 [
   {
     "id": "fa.topological_vs.locally_convex",
-    "label": "Locally convex spaces",
+    "label": "Espaços localmente convexos",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "fa.topological_vs.seminorms",
-    "label": "Seminorms and gauges",
+    "label": "Seminormas e gauges",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "fa.topological_vs.frechet",
-    "label": "Frechet spaces",
+    "label": "Espaços de Fréchet",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -56,7 +56,7 @@
   },
   {
     "id": "fa.topological_vs.dual_pairs",
-    "label": "Dual pairs",
+    "label": "Pares duais",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -75,7 +75,7 @@
   },
   {
     "id": "fa.topological_vs.weak_topology",
-    "label": "Weak topology",
+    "label": "Topologia fraca",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -94,7 +94,7 @@
   },
   {
     "id": "fa.topological_vs.weak_star_topology",
-    "label": "Weak-star topology",
+    "label": "Topologia fraca-estrela",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -111,7 +111,7 @@
   },
   {
     "id": "fa.topological_vs.alaoglu",
-    "label": "Banach-Alaoglu theorem",
+    "label": "Teorema de Banach-Alaoglu",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "fa.topological_vs.krein_milman",
-    "label": "Krein-Milman theorem",
+    "label": "Teorema de Krein-Milman",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -149,7 +149,7 @@
   },
   {
     "id": "fa.topological_vs.extreme_points",
-    "label": "Extreme points and faces",
+    "label": "Pontos extremos e faces",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -166,7 +166,7 @@
   },
   {
     "id": "fa.topological_vs.reflexive",
-    "label": "Reflexive Banach spaces",
+    "label": "Espaços de Banach reflexivos",
     "domain": "functional_analysis",
     "subdomain": "fa.topological_vs",
     "grading_type": "numeric",
@@ -185,7 +185,7 @@
   },
   {
     "id": "fa.banach_algebras.banach_algebra",
-    "label": "Banach algebras",
+    "label": "Álgebras de Banach",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -204,7 +204,7 @@
   },
   {
     "id": "fa.banach_algebras.units_group",
-    "label": "Invertible group of a Banach algebra",
+    "label": "Grupo dos invertíveis de uma álgebra de Banach",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -221,7 +221,7 @@
   },
   {
     "id": "fa.banach_algebras.spectrum",
-    "label": "Spectrum of an element",
+    "label": "Espectro de um elemento",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -238,7 +238,7 @@
   },
   {
     "id": "fa.banach_algebras.resolvent",
-    "label": "Resolvent set and resolvent",
+    "label": "Conjunto resolvente e resolvente",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -255,7 +255,7 @@
   },
   {
     "id": "fa.banach_algebras.spectral_radius",
-    "label": "Spectral radius formula",
+    "label": "Fórmula do raio espectral",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -272,7 +272,7 @@
   },
   {
     "id": "fa.banach_algebras.gelfand_transform",
-    "label": "Gelfand transform",
+    "label": "Transformada de Gelfand",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -291,7 +291,7 @@
   },
   {
     "id": "fa.banach_algebras.characters",
-    "label": "Characters and maximal ideals",
+    "label": "Caracteres e ideais maximais",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -310,7 +310,7 @@
   },
   {
     "id": "fa.banach_algebras.functional_calculus",
-    "label": "Holomorphic functional calculus",
+    "label": "Cálculo funcional holomorfo",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -329,7 +329,7 @@
   },
   {
     "id": "fa.banach_algebras.cstar_algebra",
-    "label": "C-star algebras",
+    "label": "Álgebras C-estrela",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -348,7 +348,7 @@
   },
   {
     "id": "fa.banach_algebras.gelfand_naimark",
-    "label": "Gelfand-Naimark theorem",
+    "label": "Teorema de Gelfand-Naimark",
     "domain": "functional_analysis",
     "subdomain": "fa.banach_algebras",
     "grading_type": "numeric",
@@ -367,7 +367,7 @@
   },
   {
     "id": "fa.compact_fredholm.compact_operators",
-    "label": "Compact operators",
+    "label": "Operadores compactos",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -384,7 +384,7 @@
   },
   {
     "id": "fa.compact_fredholm.finite_rank",
-    "label": "Finite-rank approximation",
+    "label": "Aproximação por posto finito",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -401,7 +401,7 @@
   },
   {
     "id": "fa.compact_fredholm.riesz_schauder",
-    "label": "Riesz-Schauder theory",
+    "label": "Teoria de Riesz-Schauder",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -420,7 +420,7 @@
   },
   {
     "id": "fa.compact_fredholm.essential_spectrum",
-    "label": "Essential spectrum",
+    "label": "Espectro essencial",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -439,7 +439,7 @@
   },
   {
     "id": "fa.compact_fredholm.fredholm_operators",
-    "label": "Fredholm operators",
+    "label": "Operadores de Fredholm",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -456,7 +456,7 @@
   },
   {
     "id": "fa.compact_fredholm.fredholm_index",
-    "label": "Fredholm index",
+    "label": "Índice de Fredholm",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -473,7 +473,7 @@
   },
   {
     "id": "fa.compact_fredholm.hilbert_schmidt",
-    "label": "Hilbert-Schmidt operators",
+    "label": "Operadores de Hilbert-Schmidt",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -492,7 +492,7 @@
   },
   {
     "id": "fa.compact_fredholm.trace_class",
-    "label": "Trace-class operators",
+    "label": "Operadores de classe traço",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -509,7 +509,7 @@
   },
   {
     "id": "fa.compact_fredholm.schatten_classes",
-    "label": "Schatten classes",
+    "label": "Classes de Schatten",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -526,7 +526,7 @@
   },
   {
     "id": "fa.compact_fredholm.compact_svd",
-    "label": "Singular value decomposition of compact operators",
+    "label": "Decomposição em valores singulares de operadores compactos",
     "domain": "functional_analysis",
     "subdomain": "fa.compact_fredholm",
     "grading_type": "numeric",
@@ -545,7 +545,7 @@
   },
   {
     "id": "fa.spectral_theory.adjoint_operator",
-    "label": "Adjoint operators",
+    "label": "Operadores adjuntos",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -564,7 +564,7 @@
   },
   {
     "id": "fa.spectral_theory.self_adjoint",
-    "label": "Self-adjoint operators",
+    "label": "Operadores autoadjuntos",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -583,7 +583,7 @@
   },
   {
     "id": "fa.spectral_theory.normal_operators",
-    "label": "Normal operators",
+    "label": "Operadores normais",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -600,7 +600,7 @@
   },
   {
     "id": "fa.spectral_theory.unitary_operators",
-    "label": "Unitary operators",
+    "label": "Operadores unitários",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -619,7 +619,7 @@
   },
   {
     "id": "fa.spectral_theory.symmetric_domain",
-    "label": "Symmetric operators and domain conditions",
+    "label": "Operadores simétricos e condições de domínio",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -638,7 +638,7 @@
   },
   {
     "id": "fa.spectral_theory.spectral_self_adjoint",
-    "label": "Spectral theorem for bounded self-adjoint operators",
+    "label": "Teorema espectral para operadores autoadjuntos limitados",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -657,7 +657,7 @@
   },
   {
     "id": "fa.spectral_theory.spectral_normal",
-    "label": "Spectral theorem for normal operators",
+    "label": "Teorema espectral para operadores normais",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -674,7 +674,7 @@
   },
   {
     "id": "fa.spectral_theory.projection_valued",
-    "label": "Projection-valued measures",
+    "label": "Medidas a valores de projeção",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -691,7 +691,7 @@
   },
   {
     "id": "fa.spectral_theory.unbounded_operators",
-    "label": "Unbounded operators",
+    "label": "Operadores ilimitados",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -708,7 +708,7 @@
   },
   {
     "id": "fa.spectral_theory.stone_theorem",
-    "label": "Stone's theorem",
+    "label": "Teorema de Stone",
     "domain": "functional_analysis",
     "subdomain": "fa.spectral_theory",
     "grading_type": "numeric",
@@ -727,7 +727,7 @@
   },
   {
     "id": "fa.distributions_sobolev.test_functions",
-    "label": "Test functions",
+    "label": "Funções teste",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -746,7 +746,7 @@
   },
   {
     "id": "fa.distributions_sobolev.distributions",
-    "label": "Distributions",
+    "label": "Distribuições",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -763,7 +763,7 @@
   },
   {
     "id": "fa.distributions_sobolev.distributional_derivative",
-    "label": "Distributional derivatives",
+    "label": "Derivadas no sentido das distribuições",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -780,7 +780,7 @@
   },
   {
     "id": "fa.distributions_sobolev.tempered_distributions",
-    "label": "Tempered distributions",
+    "label": "Distribuições temperadas",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -799,7 +799,7 @@
   },
   {
     "id": "fa.distributions_sobolev.fourier_tempered",
-    "label": "Fourier transform of tempered distributions",
+    "label": "Transformada de Fourier de distribuições temperadas",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -816,7 +816,7 @@
   },
   {
     "id": "fa.distributions_sobolev.sobolev_spaces",
-    "label": "Sobolev spaces on domains",
+    "label": "Espaços de Sobolev em domínios",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -835,7 +835,7 @@
   },
   {
     "id": "fa.distributions_sobolev.sobolev_embedding",
-    "label": "Sobolev embedding theorem",
+    "label": "Teorema de imersão de Sobolev",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -852,7 +852,7 @@
   },
   {
     "id": "fa.distributions_sobolev.rellich_kondrachov",
-    "label": "Rellich-Kondrachov theorem",
+    "label": "Teorema de Rellich-Kondrachov",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -871,7 +871,7 @@
   },
   {
     "id": "fa.distributions_sobolev.lax_milgram",
-    "label": "Lax-Milgram theorem",
+    "label": "Teorema de Lax-Milgram",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",
@@ -890,7 +890,7 @@
   },
   {
     "id": "fa.distributions_sobolev.semigroups_hille_yosida",
-    "label": "Strongly continuous semigroups and Hille-Yosida",
+    "label": "Semigrupos fortemente contínuos e Hille-Yosida",
     "domain": "functional_analysis",
     "subdomain": "fa.distributions_sobolev",
     "grading_type": "numeric",

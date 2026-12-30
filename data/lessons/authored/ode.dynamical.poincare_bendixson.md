@@ -1,19 +1,19 @@
-# The Poincare-Bendixson theorem
+# O teorema de Poincaré-Bendixson
 
-In the plane a bounded trajectory that stays inside a closed region without a fixed point must approach a closed orbit. The theorem rules out chaos in two dimensions and proves that a limit cycle exists.
+No plano, uma trajetória limitada que permanece dentro de uma região fechada sem ponto fixo deve se aproximar de uma órbita fechada. O teorema descarta o caos em duas dimensões e prova que existe um ciclo limite.
 
-## The trapping region
+## A região de captura
 
-A trapping region is compact and the flow enters it across the boundary and never leaves. The boundary is usually built from nullclines or from a large circle where the field points inward.
+Uma região de captura é compacta e o fluxo entra nela através da fronteira e nunca a deixa. A fronteira é geralmente construída a partir de nulclinas ou de um círculo grande onde o campo aponta para dentro.
 
-## The statement
+## O enunciado
 
-A non-empty compact limit set of a planar flow that contains no fixed point is a closed orbit. The trajectory starting inside the trapping region therefore spirals onto a periodic solution.
+Um conjunto limite compacto não vazio de um fluxo planar que não contém ponto fixo é uma órbita fechada. A trajetória que começa dentro da região de captura, portanto, espirala em direção a uma solução periódica.
 
-## Consequences and limits
+## Consequências e limites
 
-The theorem proves existence without producing a formula, and it fails in three dimensions where a bounded orbit can wander without repeating. That failure is the opening for chaotic attractors.
+O teorema prova a existência sem produzir uma fórmula, e falha em três dimensões, onde uma órbita limitada pode vagar sem se repetir. Essa falha é a porta de entrada para os atratores caóticos.
 
-To check your understanding, construct the boundary, rule out fixed points and state what the theorem does not give.
+Para verificar sua compreensão, construa a fronteira, descarte os pontos fixos e diga o que o teorema não fornece.
 
-Poincare-Bendixson is an existence theorem with a topological proof, and its dimensional restriction is as important as its conclusion.
+Poincaré-Bendixson é um teorema de existência com uma prova topológica, e sua restrição dimensional é tão importante quanto sua conclusão.

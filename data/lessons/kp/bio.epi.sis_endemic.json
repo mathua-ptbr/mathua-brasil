@@ -1,29 +1,29 @@
 [
   {
-    "label": "SIS model with no immunity",
-    "section": "SIS model with no immunity",
+    "label": "Modelo SIS sem imunidade",
+    "section": "Modelo SIS sem imunidade",
     "subgoals": [
-      "Write dI/dt=beta I(1-I/N)-gamma I for the SIS model",
-      "Check the sign of dI/dt at I=0 and I=N",
-      "Explain why no permanent immune class exists"
+      "Escrever dI/dt=beta I(1-I/N)-gamma I para o modelo SIS",
+      "Verificar o sinal de dI/dt em I=0 e em I=N",
+      "Explicar por que não existe uma classe de imunes permanente"
     ]
   },
   {
-    "label": "Endemic equilibrium",
-    "section": "Endemic equilibrium",
+    "label": "Equilíbrio endêmico",
+    "section": "Equilíbrio endêmico",
     "subgoals": [
-      "Solve dI/dt=0 for the endemic prevalence 1-gamma/beta",
-      "Compute endemic infected count N(1-gamma/beta)",
-      "Classify stability of the disease-free and endemic equilibria"
+      "Resolver dI/dt=0 para a prevalência endêmica 1-gamma/beta",
+      "Calcular o número de infectados endêmicos N(1-gamma/beta)",
+      "Classificar a estabilidade dos equilíbrios livre de doença e endêmico"
     ]
   },
   {
-    "label": "Net growth away from equilibrium",
-    "section": "Net growth away from equilibrium",
+    "label": "Crescimento líquido fora do equilíbrio",
+    "section": "Crescimento líquido fora do equilíbrio",
     "subgoals": [
-      "Evaluate dI/dt at a given prevalence I in the SIS model",
-      "Compute the per-capita growth rate beta(1-I/N)-gamma",
-      "Find the local decay rate around the endemic equilibrium"
+      "Calcular dI/dt em uma prevalência I dada no modelo SIS",
+      "Calcular a taxa de crescimento per capita beta(1-I/N)-gamma",
+      "Encontrar a taxa de decaimento local em torno do equilíbrio endêmico"
     ]
   }
 ]

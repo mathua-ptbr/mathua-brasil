@@ -1,29 +1,29 @@
 [
   {
-    "label": "An isolated closed orbit",
-    "section": "An isolated closed orbit",
+    "label": "Uma órbita fechada isolada",
+    "section": "Uma órbita fechada isolada",
     "subgoals": [
-      "Identify a periodic solution",
-      "Check that nearby orbits are not closed",
-      "State the amplitude"
+      "Identificar uma solução periódica",
+      "Verificar que as órbitas próximas não são fechadas",
+      "Enunciar a amplitude"
     ]
   },
   {
-    "label": "Stability",
-    "section": "Stability",
+    "label": "Estabilidade",
+    "section": "Estabilidade",
     "subgoals": [
-      "Define the Poincare map",
-      "Evaluate its derivative",
-      "Classify the cycle"
+      "Definir a aplicação de Poincaré",
+      "Calcular sua derivada",
+      "Classificar o ciclo"
     ]
   },
   {
-    "label": "Amplitude and frequency",
-    "section": "Amplitude and frequency",
+    "label": "Amplitude e frequência",
+    "section": "Amplitude e frequência",
     "subgoals": [
-      "Compare two initial conditions",
-      "Track the energy balance",
-      "Read the limiting amplitude"
+      "Comparar duas condições iniciais",
+      "Acompanhar o balanço de energia",
+      "Ler a amplitude limite"
     ]
   }
 ]

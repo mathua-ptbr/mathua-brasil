@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fixed points",
-    "section": "Fixed points",
+    "label": "Pontos fixos",
+    "section": "Pontos fixos",
     "subgoals": [
-      "State the relation behind the brouwer fixed point theorem",
-      "Identify the data in fixed points",
-      "Carry out the fixed points step"
+      "Enunciar a relação por trás do teorema do ponto fixo de Brouwer",
+      "Identificar os dados em pontos fixos",
+      "Executar a etapa de pontos fixos"
     ]
   },
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "State the relation behind the brouwer fixed point theorem",
-      "Identify the data in dimension",
-      "Carry out the dimension step"
+      "Enunciar a relação por trás do teorema do ponto fixo de Brouwer",
+      "Identificar os dados em dimensão",
+      "Executar a etapa de dimensão"
     ]
   },
   {
-    "label": "The open disk",
-    "section": "The open disk",
+    "label": "O disco aberto",
+    "section": "O disco aberto",
     "subgoals": [
-      "State the relation behind the brouwer fixed point theorem",
-      "Identify the data in the open disk",
-      "Carry out the the open disk step"
+      "Enunciar a relação por trás do teorema do ponto fixo de Brouwer",
+      "Identificar os dados no disco aberto",
+      "Executar a etapa do disco aberto"
     ]
   }
 ]

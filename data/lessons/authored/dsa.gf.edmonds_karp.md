@@ -1,45 +1,45 @@
-# Edmonds-Karp shortest augmenting paths
+# Caminhos aumentantes mais curtos de Edmonds-Karp
 
-Selecting shortest augmenting paths via BFS guarantees nondecreasing source distances and terminates in at most O(VE) augmentations and O(VE^2) time. This lesson develops Edmonds-Karp shortest augmenting paths by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Selecionar caminhos aumentantes mais curtos via BFS garante distâncias da fonte não decrescentes e termina em no máximo O(VE) aumentos e O(VE^2) tempo. Esta lição desenvolve os caminhos aumentantes mais curtos de Edmonds-Karp fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Edmonds-Karp shortest augmenting paths: definitions and notation
+## Caminhos aumentantes mais curtos de Edmonds-Karp: definições e notação
 
-Selecting shortest augmenting paths via BFS guarantees nondecreasing source distances and terminates in at most O(VE) augmentations and O(VE^2) time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Selecionar caminhos aumentantes mais curtos via BFS garante distâncias da fonte não decrescentes e termina em no máximo O(VE) aumentos e O(VE^2) tempo. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Edmonds-Karp shortest augmenting paths: core result
+## Caminhos aumentantes mais curtos de Edmonds-Karp: resultado central
 
-The central claim for Edmonds-Karp shortest augmenting paths is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Selecting shortest augmenting paths via BFS guarantees nondecreasing source distances and terminates in at most O(VE) augmentations and O(VE^2) time. The derivation below records the structural reason this works.
+A afirmação central sobre os caminhos aumentantes mais curtos de Edmonds-Karp é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Selecionar caminhos aumentantes mais curtos via BFS garante distâncias da fonte não decrescentes e termina em no máximo O(VE) aumentos e O(VE^2) tempo. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Edmonds-Karp shortest augmenting paths: worked patterns
+## Caminhos aumentantes mais curtos de Edmonds-Karp: padrões resolvidos
 
-Practice for Edmonds-Karp shortest augmenting paths varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para os caminhos aumentantes mais curtos de Edmonds-Karp varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Edmonds-Karp shortest augmenting paths: Selecting shortest augmenting paths via BFS guarantees nondecreasing source distances and terminates in at most O(VE) augmentations and O(VE^2) time.
+Caminhos aumentantes mais curtos de Edmonds-Karp: selecionar caminhos aumentantes mais curtos via BFS garante distâncias da fonte não decrescentes e termina em no máximo O(VE) aumentos e O(VE^2) tempo.
 
-## Theorem
+## Teorema
 
-Under the definitions of Edmonds-Karp shortest augmenting paths, every finite instance satisfies the characterization summarized here: Selecting shortest augmenting paths via BFS guarantees nondecreasing source distances and terminates in at most O(VE) augmentations and O(VE^2) time.
+Sob as definições dos caminhos aumentantes mais curtos de Edmonds-Karp, toda instância finita satisfaz a caracterização aqui resumida: selecionar caminhos aumentantes mais curtos via BFS garante distâncias da fonte não decrescentes e termina em no máximo O(VE) aumentos e O(VE^2) tempo.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A paired construction for Edmonds-Karp shortest augmenting paths offers 9 choices in the first slot and 9 choices in the second. How many ordered pairs are possible?
+Uma construção pareada para os caminhos aumentantes mais curtos de Edmonds-Karp oferece 9 escolhas na primeira posição e 9 escolhas na segunda. Quantos pares ordenados são possíveis?
 
-The answer is **81**. Independent choices multiply, giving 9 times 9 = 81 ordered pairs.
+A resposta é **81**. Escolhas independentes se multiplicam, dando 9 vezes 9 = 81 pares ordenados.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Edmonds-Karp shortest augmenting paths drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais dos caminhos aumentantes mais curtos de Edmonds-Karp remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Edmonds-Karp shortest augmenting paths is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum nos caminhos aumentantes mais curtos de Edmonds-Karp é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Residual networks and Ford-Fulkerson max flow. It provides the foundation for Level graphs and Dinic's blocking-flow algorithm.
+Esta lição se baseia em Redes residuais e Fluxo máximo de Ford-Fulkerson. Ela fornece a base para Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic.

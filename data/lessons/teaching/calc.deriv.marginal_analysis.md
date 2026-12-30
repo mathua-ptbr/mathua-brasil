@@ -1,15 +1,15 @@
-# Marginal Analysis
+# Análise marginal
 
-**Marginal analysis:** the use of the derivative of a cost, revenue or profit function to read the rate of change of an economic quantity per additional unit.
+**Análise marginal:** o uso da derivada de uma função de custo, receita ou lucro para ler a taxa de variação de uma quantidade econômica por unidade adicional.
 
-## Marginals as derivatives
+## Marginais como derivadas
 
-In economics the marginal cost is the derivative of the total cost with respect to the quantity produced, and the marginal revenue is the derivative of total revenue. These are the rates at which the totals change when one more unit is made or sold, approximated by the derivative. A firm comparing marginal cost with marginal revenue is comparing the derivative of cost with the derivative of revenue, and the profit is maximised where the two marginal rates are equal, because that is where profit stops increasing with quantity.
+Em economia, o custo marginal é a derivada do custo total em relação à quantidade produzida, e a receita marginal é a derivada da receita total. Essas são as taxas com que os totais variam quando uma unidade a mais é produzida ou vendida, aproximadas pela derivada. Uma empresa que compara custo marginal com receita marginal está comparando a derivada do custo com a derivada da receita, e o lucro é maximizado onde as duas taxas marginais são iguais, porque é aí que o lucro deixa de aumentar com a quantidade.
 
-## Reading the cost curve
+## Lendo a curva de custo
 
-A typical cost function has a fixed term and a variable term that grows faster than linearly, so the marginal cost increases with quantity. The marginal cost at a chosen quantity is just the derivative evaluated there, a single arithmetic substitution once the cost function is differentiated. Average cost is the total divided by the quantity, and the average cost is minimised where it equals the marginal cost, a fact that follows from differentiating the quotient. Marginal and average cost therefore answer different questions about the same curve.
+Uma função de custo típica tem um termo fixo e um termo variável que cresce mais rápido que linearmente, de modo que o custo marginal aumenta com a quantidade. O custo marginal em uma quantidade escolhida é apenas a derivada calculada nesse ponto, uma única substituição aritmética depois de derivar a função de custo. O custo médio é o total dividido pela quantidade, e o custo médio é minimizado onde ele é igual ao custo marginal, um fato que decorre de derivar o quociente. Custo marginal e custo médio, portanto, respondem a perguntas diferentes sobre a mesma curva.
 
-## Elasticity and decisions
+## Elasticidade e decisões
 
-Marginal reasoning extends to elasticity, the proportional change in demand per proportional change in price, which is built from derivatives of the demand function. A decision to produce one more unit is worthwhile when the marginal revenue exceeds the marginal cost, and the point of equality is the profit-maximising quantity. Because these are derivative conditions, they find interior optima, and the endpoints of the feasible range must be checked separately, exactly as in any optimisation problem.
+O raciocínio marginal se estende à elasticidade, a variação proporcional na demanda por variação proporcional no preço, que é construída a partir de derivadas da função de demanda. A decisão de produzir uma unidade a mais vale a pena quando a receita marginal supera o custo marginal, e o ponto de igualdade é a quantidade que maximiza o lucro. Como essas são condições de derivada, elas encontram ótimos interiores, e os extremos do intervalo viável devem ser verificados separadamente, exatamente como em qualquer problema de otimização.

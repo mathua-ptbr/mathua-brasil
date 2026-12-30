@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cone",
-    "section": "The cone",
+    "label": "O cone",
+    "section": "O cone",
     "subgoals": [
-      "Test a point for membership",
-      "Find the smallest cone scalar",
-      "Use the norm"
+      "Testar se um ponto pertence ao cone",
+      "Encontrar o menor escalar do cone",
+      "Usar a norma"
     ]
   },
   {
-    "label": "The dual",
-    "section": "The dual",
+    "label": "O dual",
+    "section": "O dual",
     "subgoals": [
-      "Write a dual pair",
-      "Compute the complementarity product",
-      "Check self-duality"
+      "Escrever um par dual",
+      "Calcular o produto de complementaridade",
+      "Verificar a autodualidade"
     ]
   },
   {
-    "label": "A simple model",
-    "section": "A simple model",
+    "label": "Um modelo simples",
+    "section": "Um modelo simples",
     "subgoals": [
-      "Fix the linear relation",
-      "Compute the norm",
-      "Return the optimal scalar"
+      "Fixar a relação linear",
+      "Calcular a norma",
+      "Retornar o escalar ótimo"
     ]
   }
 ]

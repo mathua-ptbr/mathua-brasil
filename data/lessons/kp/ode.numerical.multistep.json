@@ -1,29 +1,29 @@
 [
   {
-    "label": "Apply the multistep formula",
-    "section": "Apply the multistep formula",
+    "label": "Aplicar a fórmula de múltiplos passos",
+    "section": "Aplicar a fórmula de múltiplos passos",
     "subgoals": [
-      "State the governing relation for multistep methods",
-      "Identify the quantities in the apply the multistep formula step",
-      "Carry out the apply the multistep formula computation"
+      "Enunciar a relação que rege os métodos de múltiplos passos",
+      "Identificar as grandezas na etapa de aplicar a fórmula de múltiplos passos",
+      "Executar o cálculo de aplicar a fórmula de múltiplos passos"
     ]
   },
   {
-    "label": "Determine the order",
-    "section": "Determine the order",
+    "label": "Determinar a ordem",
+    "section": "Determinar a ordem",
     "subgoals": [
-      "State the governing relation for multistep methods",
-      "Identify the quantities in the determine the order step",
-      "Carry out the determine the order computation"
+      "Enunciar a relação que rege os métodos de múltiplos passos",
+      "Identificar as grandezas na etapa de determinar a ordem",
+      "Executar o cálculo de determinar a ordem"
     ]
   },
   {
-    "label": "Check zero stability",
-    "section": "Check zero stability",
+    "label": "Verificar a estabilidade zero",
+    "section": "Verificar a estabilidade zero",
     "subgoals": [
-      "State the governing relation for multistep methods",
-      "Identify the quantities in the check zero stability step",
-      "Carry out the check zero stability computation"
+      "Enunciar a relação que rege os métodos de múltiplos passos",
+      "Identificar as grandezas na etapa de verificar a estabilidade zero",
+      "Executar o cálculo de verificar a estabilidade zero"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Tauberian theorems
+# Teoremas tauberianos
 
-A Tauberian theorem recovers ordinary convergence from a generalized sum under an extra condition. The condition rules out oscillation.
+Um teorema tauberiano recupera a convergência ordinária a partir de uma soma generalizada sob uma condição extra. A condição exclui oscilação.
 
-## Tauberian implication
+## Implicação tauberiana
 
-A generalized method may sum a divergent series. A Tauberian theorem adds a hypothesis that forces ordinary convergence. The conclusion is then the same sum.
+Um método generalizado pode somar uma série divergente. Um teorema tauberiano acrescenta uma hipótese que força a convergência ordinária. A conclusão é, então, a mesma soma.
 
-## The condition
+## A condição
 
-A common condition bounds the terms or their partial sums. Without such a condition, a generalized sum does not imply convergence. The condition is the price of the implication.
+Uma condição comum limita os termos ou suas somas parciais. Sem tal condição, uma soma generalizada não implica convergência. A condição é o preço da implicação.
 
-## A counterexample
+## Um contraexemplo
 
-The series with terms alternating between plus one and minus one has a Cesaro mean but does not converge. The terms do not tend to zero. This shows why the Tauberian hypothesis is necessary.
+A série cujos termos alternam entre mais um e menos um tem média de Cesàro, mas não converge. Os termos não tendem a zero. Isso mostra por que a hipótese tauberiana é necessária.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

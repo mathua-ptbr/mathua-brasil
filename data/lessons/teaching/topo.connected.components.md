@@ -1,26 +1,25 @@
-# Connected components
+# Componentes conexas
 
-## Components as Equivalence Classes
+## Componentes como classes de equivalência
 
-Declare two points equivalent when some connected subset contains both. The relation is reflexive because a singleton is connected, symmetric by definition, and transitive because the union of two connected sets that meet is connected. The equivalence classes are the connected components.
+Declare dois pontos equivalentes quando algum subconjunto conexo contém ambos. A relação é reflexiva porque um conjunto unitário é conexo, simétrica por definição e transitiva porque a união de dois conjuntos conexos que se intersectam é conexa. As classes de equivalência são as componentes conexas.
 
-Each component is connected, and distinct components are separated. In fact every component is closed, because the closure of a connected set is connected. A space is connected exactly when it has one component.
+Cada componente é conexa, e componentes distintas são separadas. De fato, toda componente é fechada, porque o fecho de um conjunto conexo é conexo. Um espaço é conexo exatamente quando tem uma única componente.
 
-Components give a canonical decomposition of a space into connected pieces. The decomposition is not usually a quotient map in the naive sense, but it is well behaved for locally connected spaces, where components are also open.
+As componentes fornecem uma decomposição canônica de um espaço em partes conexas. A decomposição geralmente não é uma aplicação quociente no sentido ingênuo, mas comporta-se bem para espaços localmente conexos, nos quais as componentes também são abertas.
 
-## Counting Components
+## Contando componentes
 
-Counting components is often easier than proving connectedness directly. A disjoint union of k nonempty connected spaces has k components. A circle has one component, two disjoint circles have two, and a space with an isolated point has at least one component consisting of that point alone.
+Contar componentes costuma ser mais fácil do que provar a conexidade diretamente. Uma união disjunta de k espaços conexos não vazios tem k componentes. Uma circunferência tem uma componente, duas circunferências disjuntas têm duas, e um espaço com um ponto isolado tem pelo menos uma componente formada apenas por esse ponto.
 
-Removing points can change the count. The real line is connected, but removing n distinct points leaves n plus one open intervals, hence n plus one components. Removing a closed interval from the line leaves two unbounded components.
+Remover pontos pode alterar a contagem. A reta real é conexa, mas remover n pontos distintos deixa n mais um intervalos abertos, portanto n mais uma componentes. Remover um intervalo fechado da reta deixa duas componentes ilimitadas.
 
-Products behave predictably when the factors are nonempty. The product of a space with k components and a space with m components has k times m components, because a product is connected exactly when both factors are connected.
+Os produtos comportam-se de forma previsível quando os fatores são não vazios. O produto de um espaço com k componentes por um espaço com m componentes tem k vezes m componentes, porque um produto é conexo exatamente quando ambos os fatores são conexos.
 
-## Components and Continuity
+## Componentes e continuidade
 
-A continuous map sends connected sets to connected sets, so it sends each component into a single component of the target. This gives a necessary condition for continuity and a quick way to rule out maps that would split a component.
+Uma aplicação contínua leva conjuntos conexos em conjuntos conexos, logo leva cada componente em uma única componente do contradomínio. Isso fornece uma condição necessária para a continuidade e uma maneira rápida de descartar aplicações que dividiriam uma componente.
 
-The converse fails: a map that preserves components need not be continuous. Components are a coarse invariant, and many different maps preserve them. Stronger invariants such as path components or homology are needed when the component count is not enough.
+A recíproca é falsa: uma aplicação que preserva componentes não precisa ser contínua. As componentes são um invariante grosseiro, e muitas aplicações diferentes as preservam. Invariantes mais fortes, como componentes por caminhos ou homologia, são necessários quando a contagem de componentes não basta.
 
-In a locally connected space, components and path components coincide and are open. In the topologist's sine curve they do not coincide: the space is connected but has two path components. That example is the standard warning against treating the two notions as interchangeable.
-
+Em um espaço localmente conexo, as componentes e as componentes por caminhos coincidem e são abertas. Na curva do topólogo elas não coincidem: o espaço é conexo, mas tem duas componentes por caminhos. Esse exemplo é o alerta padrão contra tratar as duas noções como intercambiáveis.

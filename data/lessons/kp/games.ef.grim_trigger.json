@@ -1,29 +1,29 @@
 [
   {
-    "label": "Patience threshold for grim trigger",
-    "section": "Patience threshold for grim trigger",
+    "label": "Limiar de paciência para o gatilho implacável",
+    "section": "Limiar de paciência para o gatilho implacável",
     "subgoals": [
-      "Derive the grim-trigger patience threshold",
-      "Check whether a given discount factor sustains cooperation",
-      "Interpret the roles of deviation gain and punishment severity"
+      "Deduzir o limiar de paciência do gatilho implacável",
+      "Verificar se um dado fator de desconto sustenta a cooperação",
+      "Interpretar os papéis do ganho de desvio e da severidade da punição"
     ]
   },
   {
-    "label": "Value of deviating then serving punishment",
-    "section": "Value of deviating then serving punishment",
+    "label": "Valor de desviar e depois cumprir a punição",
+    "section": "Valor de desviar e depois cumprir a punição",
     "subgoals": [
-      "Compute the present value of deviating once",
-      "Evaluate continuation punishment streams",
-      "Connect deviation value to the sustainability inequality"
+      "Calcular o valor presente de desviar uma vez",
+      "Avaliar os fluxos de punição continuada",
+      "Conectar o valor do desvio à desigualdade de sustentabilidade"
     ]
   },
   {
-    "label": "Net gain from deviating and punishment severity",
-    "section": "Net gain from deviating and punishment severity",
+    "label": "Ganho líquido do desvio e severidade da punição",
+    "section": "Ganho líquido de desviar e severidade da punição",
     "subgoals": [
-      "Compute the net gain from a one-period deviation",
-      "Relate punishment severity to incentive compatibility",
-      "Determine the sign of the deviation gain from given payoffs"
+      "Calcular o ganho líquido de um desvio de um período",
+      "Relacionar a severidade da punição à compatibilidade de incentivos",
+      "Determinar o sinal do ganho de desvio a partir dos pagamentos dados"
     ]
   }
 ]

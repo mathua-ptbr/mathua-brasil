@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cosine integral",
-    "section": "The cosine integral",
+    "label": "A integral do cosseno",
+    "section": "A integral do cosseno",
     "subgoals": [
-      "Write the oscillatory integrand",
-      "Sum the Maclaurin series",
-      "Round the numerical value"
+      "Escrever o integrando oscilatório",
+      "Somar a série de Maclaurin",
+      "Arredondar o valor numérico"
     ]
   },
   {
-    "label": "The sine integral",
-    "section": "The sine integral",
+    "label": "A integral do seno",
+    "section": "A integral do seno",
     "subgoals": [
-      "Write the sine integrand",
-      "Sum the Maclaurin series",
-      "Round the numerical value"
+      "Escrever o integrando do seno",
+      "Somar a série de Maclaurin",
+      "Arredondar o valor numérico"
     ]
   },
   {
-    "label": "Maclaurin coefficients",
-    "section": "Maclaurin coefficients",
+    "label": "Coeficientes de Maclaurin",
+    "section": "Coeficientes de Maclaurin",
     "subgoals": [
-      "Identify the coefficient index",
-      "Substitute the index into the formula",
-      "Round the coefficient"
+      "Identificar o índice do coeficiente",
+      "Substituir o índice na fórmula",
+      "Arredondar o coeficiente"
     ]
   }
 ]

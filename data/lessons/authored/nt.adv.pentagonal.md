@@ -1,17 +1,17 @@
-# Pentagonal numbers
+# Números pentagonais
 
-Pentagonal numbers are the five-sided case of the polygonal family. They also appear in Euler's partition recurrence and in the theory of modular forms.
+Os números pentagonais são o caso de cinco lados da família dos polígonais. Eles também aparecem na recorrência de partições de Euler e na teoria das formas modulares.
 
-## The pentagonal sequence
+## A sequência pentagonal
 
-The nth pentagonal number is n times 3n minus 1 divided by 2. The sequence begins 1, 5, 12, 22 and 35. It is the s equal to 5 case of the polygonal formula.
+O n-ésimo número pentagonal é n vezes 3n menos 1 dividido por 2. A sequência começa em 1, 5, 12, 22 e 35. É o caso s igual a 5 da fórmula dos polígonais.
 
-## The inverse index
+## O índice inverso
 
-Given a pentagonal value, solve n times 3n minus 1 divided by 2 equal to the value. The positive root is the index. For small values, testing successive indices is quicker.
+Dado um valor pentagonal, resolva n vezes 3n menos 1 dividido por 2 igual ao valor. A raiz positiva é o índice. Para valores pequenos, testar índices sucessivos é mais rápido.
 
-## Counting pentagonal numbers
+## Contando números pentagonais
 
-The pentagonal numbers grow quadratically, so only about the square root of a bound of them fit below it. Count by generating terms until the next one exceeds the bound. The count is the index of the largest term that fits.
+Os números pentagonais crescem quadraticamente, então apenas cerca da raiz quadrada de um limite deles cabem abaixo dele. Conte gerando termos até que o próximo ultrapasse o limite. A contagem é o índice do maior termo que cabe.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

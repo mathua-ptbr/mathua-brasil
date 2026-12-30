@@ -1,46 +1,46 @@
-# Gross premiums, expenses and profit loading
+# Prêmios brutos, despesas e carregamento de lucro
 
-Gross premiums include the net cost of benefits plus margins for expenses, commissions, taxes and profit. The gross premium equation balances the present value of all premiums against the present value of benefits and expenses, often with expenses split into per-policy amounts and percentages of premium. Solving the balance equation for the premium gives the premium actually charged to policyholders.
+Os prêmios brutos incluem o custo líquido dos benefícios mais margens para despesas, comissões, impostos e lucro. A equação do prêmio bruto equilibra o valor presente de todos os prêmios com o valor presente dos benefícios e despesas, frequentemente com as despesas divididas em valores por apólice e percentuais do prêmio. Resolver a equação de equilíbrio para o prêmio fornece o prêmio efetivamente cobrado dos segurados.
 
-## Gross premium with percent commission and fixed expenses
+## Prêmio bruto com comissão percentual e despesas fixas
 
-Suppose a policy with face amount $B$ and insurance value $A$ has annual annuity-due $\ddot a$, initial expense $E_0$ at issue, fixed annual expense $e$ and commission $c$ as a fraction of each premium. Equating present values gives $G\ddot a=B A+E_0+(e+cG)\ddot a$, which rearranges to $G=(B A+E_0+e\ddot a)/((1-c)\ddot a)$. The factor $(1-c)$ in the denominator reflects that each premium dollar simultaneously funds benefits and costs, while only $1-c$ is available net of commission. With $B=100{,}000$, $A=0.30$, $\ddot a=12$, $E_0=2{,}000$, $e=200$ and $c=0.10$, the gross premium is $(30{,}000+2{,}000+2{,}400)/((0.90)(12))=34{,}400/10.8=3{,}185.19$.
+Suponha uma apólice com capital segurado $B$ e valor do seguro $A$ tenha anuidade antecipada anual $\ddot a$, despesa inicial $E_0$ na emissão, despesa anual fixa $e$ e comissão $c$ como fração de cada prêmio. Igualando os valores presentes, obtém-se $G\ddot a=B A+E_0+(e+cG)\ddot a$, que se rearranja para $G=(B A+E_0+e\ddot a)/((1-c)\ddot a)$. O fator $(1-c)$ no denominador reflete que cada unidade monetária do prêmio financia simultaneamente benefícios e custos, enquanto apenas $1-c$ fica disponível líquido de comissão. Com $B=100{,}000$, $A=0.30$, $\ddot a=12$, $E_0=2{,}000$, $e=200$ e $c=0.10$, o prêmio bruto é $(30{,}000+2{,}000+2{,}400)/((0.90)(12))=34{,}400/10.8=3{,}185.19$.
 
-## Gross premium with target profit margin
+## Prêmio bruto com margem de lucro alvo
 
-When expenses and profit are specified as percentages of premium with no fixed amounts, the gross premium equation is $G\ddot a=B A+(c+r)G\ddot a$, where $c$ is the expense ratio and $r$ the target profit margin. Solving gives $G=B A/((1-c-r)\ddot a)$. For $B=100{,}000$, $A=0.30$, $\ddot a=12$, $c=0.10$ and $r=0.05$, the gross premium is $30{,}000/((0.85)(12))=30{,}000/10.2=2{,}941.18$. The combined load $c+r=0.15$ means 15 percent of each premium is diverted from benefit funding, so the denominator shrinks by a factor of 0.85 and the premium rises relative to the net premium of $2{,}500$.
+Quando despesas e lucro são especificados como percentuais do prêmio sem valores fixos, a equação do prêmio bruto é $G\ddot a=B A+(c+r)G\ddot a$, em que $c$ é a razão de despesas e $r$ a margem de lucro alvo. Resolvendo, obtém-se $G=B A/((1-c-r)\ddot a)$. Para $B=100{,}000$, $A=0.30$, $\ddot a=12$, $c=0.10$ e $r=0.05$, o prêmio bruto é $30{,}000/((0.85)(12))=30{,}000/10.2=2{,}941.18$. O carregamento combinado $c+r=0.15$ significa que 15 por cento de cada prêmio é desviado do financiamento dos benefícios, de modo que o denominador encolhe por um fator de 0.85 e o prêmio sobe em relação ao prêmio líquido de $2{,}500$.
 
-## Gross premium for term insurance with acquisition expense
+## Prêmio bruto para seguro temporário com despesa de aquisição
 
-For term insurance with a short premium period, the same balance includes acquisition expenses spread over the temporary annuity-due. If $B=100{,}000$, term insurance value $A^1_{x:\overline{n}|}=0.08$, temporary annuity-due $\ddot a_{x:\overline{n}|}=8$, initial expense $E_0=1{,}500$ and annual fixed expense $e=150$, then $G=(B A^1_{x:\overline{n}|}+E_0+e\ddot a_{x:\overline{n}|})/\ddot a_{x:\overline{n}|}$. Substituting gives $G=(8{,}000+1{,}500+1{,}200)/8=10{,}700/8=1{,}337.50$. The initial expense alone adds $E_0/\ddot a=187.50$ per year on top of the net premium and recurring expense.
+Para seguro temporário com período de prêmio curto, o mesmo equilíbrio inclui despesas de aquisição distribuídas sobre a anuidade antecipada temporária. Se $B=100{,}000$, valor do seguro temporário $A^1_{x:\overline{n}|}=0.08$, anuidade antecipada temporária $\ddot a_{x:\overline{n}|}=8$, despesa inicial $E_0=1{,}500$ e despesa anual fixa $e=150$, então $G=(B A^1_{x:\overline{n}|}+E_0+e\ddot a_{x:\overline{n}|})/\ddot a_{x:\overline{n}|}$. Substituindo, obtém-se $G=(8{,}000+1{,}500+1{,}200)/8=10{,}700/8=1{,}337.50$. A despesa inicial sozinha acrescenta $E_0/\ddot a=187.50$ por ano além do prêmio líquido e da despesa recorrente.
 
-## Definition and notation
+## Definição e notação
 
-The gross premium balance equation is $\mathrm{E}[\text{PV gross premiums}]=\mathrm{E}[\text{PV benefits}]+\mathrm{E}[\text{PV expenses and margins}]$. For a level gross premium $G$, benefit present value $B A$, annuity-due $\ddot a$, initial expense $E_0$, fixed annual expense $e$ and proportional loading terms $c$ (commission) and $r$ (profit margin), the general equation is $G\ddot a=B A+E_0+(e+(c+r)G)\ddot a$. Solving requires $1-c-r>0$ and $\ddot a>0$; otherwise no positive finite premium exists.
+A equação de equilíbrio do prêmio bruto é $\mathrm{E}[\text{PV gross premiums}]=\mathrm{E}[\text{PV benefits}]+\mathrm{E}[\text{PV expenses and margins}]$. Para um prêmio bruto nivelado $G$, valor presente dos benefícios $B A$, anuidade antecipada $\ddot a$, despesa inicial $E_0$, despesa anual fixa $e$ e termos de carregamento proporcionais $c$ (comissão) e $r$ (margem de lucro), a equação geral é $G\ddot a=B A+E_0+(e+(c+r)G)\ddot a$. A resolução exige $1-c-r>0$ e $\ddot a>0$; caso contrário, não existe prêmio positivo finito.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- All premiums, expenses and benefits are evaluated at the same issue date using consistent survival and interest assumptions unless expense timing explicitly differs.
-- Expense percentages apply to each gross premium and fixed expenses are incurred while the policy remains in force according to the stated pattern.
-- Initial expenses occur at issue and are not persisted; renewal expenses and commissions may depend on premium or duration as specified.
-- A finite positive solution requires the total proportional loading $c+r<1$ and a strictly positive annuity-due.
+- Todos os prêmios, despesas e benefícios são avaliados na mesma data de emissão usando hipóteses consistentes de sobrevivência e juros, a menos que o momento das despesas difira explicitamente.
+- Os percentuais de despesas aplicam-se a cada prêmio bruto e as despesas fixas são incorridas enquanto a apólice permanece em vigor conforme o padrão declarado.
+- As despesas iniciais ocorrem na emissão e não persistem; despesas de renovação e comissões podem depender do prêmio ou da duração conforme especificado.
+- Uma solução positiva finita exige o carregamento proporcional total $c+r<1$ e uma anuidade antecipada estritamente positiva.
 
-## Derivation
+## Dedução
 
-Start with the present value identity for one policy: expected premiums plus any initial contribution equal expected benefits plus expenses and profit. For level annual premiums $G$ payable while alive over the premium period, the expected premium value is $G\ddot a$. Benefits contribute $B A$, initial expenses $E_0$, annual fixed expenses $e\ddot a$, commission $cG\ddot a$ and profit margin $rG\ddot a$. Combining gives $G\ddot a=B A+E_0+e\ddot a+(c+r)G\ddot a$. Move the $G$ terms to the left and factor: $G(1-c-r)\ddot a=B A+E_0+e\ddot a$. Dividing by $(1-c-r)\ddot a$ yields the gross premium formula. Each simplification in the sections is this equation with the unused terms set to zero.
+Comece com a identidade de valor presente para uma apólice: prêmios esperados mais qualquer contribuição inicial igualam benefícios esperados mais despesas e lucro. Para prêmios anuais nivelados $G$ pagáveis enquanto vivo ao longo do período de prêmio, o valor esperado do prêmio é $G\ddot a$. Os benefícios contribuem com $B A$, as despesas iniciais com $E_0$, as despesas anuais fixas com $e\ddot a$, a comissão com $cG\ddot a$ e a margem de lucro com $rG\ddot a$. Combinando, obtém-se $G\ddot a=B A+E_0+e\ddot a+(c+r)G\ddot a$. Mova os termos com $G$ para a esquerda e fatore: $G(1-c-r)\ddot a=B A+E_0+e\ddot a$. Dividindo por $(1-c-r)\ddot a$, obtém-se a fórmula do prêmio bruto. Cada simplificação nas seções é essa equação com os termos não utilizados igualados a zero.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a whole-life policy with $B=100{,}000$, $A=0.30$ and $\ddot a=12$. First take $E_0=2{,}000$, $e=200$, $c=0.10$ and no profit margin. Then $G\ddot a=30{,}000+2{,}000+200(12)+0.10G(12)$, so $0.90(12)G=34{,}400$ and $G=3{,}185.19$. If instead expenses and profit are purely proportional with $c=0.10$ and $r=0.05$ and no fixed amounts, $G=30{,}000/((0.85)(12))=2{,}941.18$. Finally for a term policy with $B A^1=8{,}000$, $\ddot a=8$, $E_0=1{,}500$ and $e=150$, the gross premium is $(8{,}000+1{,}500+1{,}200)/8=1{,}337.50$. In each case multiplying the premium by the annuity-due returns the benefit value plus expenses.
+Considere uma apólice de vida inteira com $B=100{,}000$, $A=0.30$ e $\ddot a=12$. Primeiro tome $E_0=2{,}000$, $e=200$, $c=0.10$ e sem margem de lucro. Então $G\ddot a=30{,}000+2{,}000+200(12)+0.10G(12)$, logo $0.90(12)G=34{,}400$ e $G=3{,}185.19$. Se, em vez disso, despesas e lucro forem puramente proporcionais com $c=0.10$ e $r=0.05$ e sem valores fixos, $G=30{,}000/((0.85)(12))=2{,}941.18$. Por fim, para uma apólice temporária com $B A^1=8{,}000$, $\ddot a=8$, $E_0=1{,}500$ e $e=150$, o prêmio bruto é $(8{,}000+1{,}500+1{,}200)/8=1{,}337.50$. Em cada caso, multiplicar o prêmio pela anuidade antecipada retorna o valor dos benefícios mais as despesas.
 
-## Counterexample
+## Contraexemplo
 
-If $c+r\ge1$, the gross premium formula has a zero or negative denominator and no positive finite premium can fund the contract. For example with $c=0.70$ and $r=0.30$, each premium dollar is entirely consumed by commission and profit target, leaving nothing for benefits. A second failure is ignoring expenses in the premium but then subtracting them from surplus; this creates an immediate expected loss even though the net premium satisfied equivalence. Finally, treating initial expenses as a percentage of premium is wrong when they are fixed per policy, because dividing by $(1-c-r)$ would not recover a fixed dollar acquisition cost.
+Se $c+r\ge1$, a fórmula do prêmio bruto tem denominador zero ou negativo e nenhum prêmio positivo finito pode financiar o contrato. Por exemplo, com $c=0.70$ e $r=0.30$, cada unidade monetária do prêmio é inteiramente consumida pela comissão e pela meta de lucro, nada restando para os benefícios. Uma segunda falha é ignorar as despesas no prêmio, mas depois subtraí-las do excedente; isso cria uma perda esperada imediata mesmo que o prêmio líquido satisfizesse a equivalência. Por fim, tratar as despesas iniciais como percentual do prêmio é errado quando elas são fixas por apólice, pois dividir por $(1-c-r)$ não recuperaria um custo de aquisição fixo em unidades monetárias.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to put the commission addition in the numerator as $(1+c)$ instead of subtracting $c$ from the denominator. Because commission is a fraction of the premium itself, $cG\ddot a$ must move to the left side, giving $(1-c)$ in the denominator; using $(1+c)$ understates the gross premium. Another frequent error is applying the profit margin to benefits rather than to premium or mixing the net premium with a gross expense ratio; the load percentage must multiply the same gross premium being solved for.
+Um erro comum é colocar a adição da comissão no numerador como $(1+c)$ em vez de subtrair $c$ do denominador. Como a comissão é uma fração do próprio prêmio, $cG\ddot a$ deve ir para o lado esquerdo, resultando em $(1-c)$ no denominador; usar $(1+c)$ subestima o prêmio bruto. Outro erro frequente é aplicar a margem de lucro aos benefícios em vez de ao prêmio, ou misturar o prêmio líquido com uma razão de despesas bruta; o percentual de carregamento deve multiplicar o mesmo prêmio bruto que está sendo calculado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Future loss-at-issue random variable. It provides the foundation for Cash-flow profit testing and asset shares.
+Esta lição baseia-se em Variável aleatória de perda futura na emissão. Ela fornece a base para Teste de lucro por fluxo de caixa e cotas patrimoniais.

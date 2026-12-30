@@ -1,29 +1,29 @@
 [
   {
-    "label": "Tree decompositions",
-    "section": "Tree decompositions",
+    "label": "Decomposições em árvore",
+    "section": "Decomposições em árvore",
     "subgoals": [
-      "Place each vertex in a connected set of bags",
-      "Place each edge in one bag",
-      "Read the width from the largest bag"
+      "Colocar cada vértice em um conjunto conexo de sacos",
+      "Colocar cada aresta em um saco",
+      "Ler a largura a partir do maior saco"
     ]
   },
   {
-    "label": "Worked: the cycle C_6",
-    "section": "Worked: the cycle C_6",
+    "label": "Resolvido: o ciclo C_6",
+    "section": "Resolvido: o ciclo C_6",
     "subgoals": [
-      "Use the edges as bags on a path",
-      "Notice a cycle is not a forest",
-      "Conclude treewidth two"
+      "Usar as arestas como sacos em um caminho",
+      "Observar que um ciclo não é uma floresta",
+      "Concluir que a largura de árvore é dois"
     ]
   },
   {
-    "label": "Bounded treewidth and algorithms",
-    "section": "Bounded treewidth and algorithms",
+    "label": "Largura de árvore limitada e algoritmos",
+    "section": "Largura de árvore limitada e algoritmos",
     "subgoals": [
-      "Choose a bounded-width decomposition",
-      "Dynamic-program over the bags",
-      "Compute min(r,c) for the grid"
+      "Escolher uma decomposição de largura limitada",
+      "Aplicar programação dinâmica sobre os sacos",
+      "Calcular min(r,c) para a grade"
     ]
   }
 ]

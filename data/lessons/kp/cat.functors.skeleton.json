@@ -1,29 +1,29 @@
 [
   {
-    "label": "Skeletons and isomorphism classes",
-    "section": "Skeletons and isomorphism classes",
+    "label": "Esqueletos e classes de isomorfismo",
+    "section": "Esqueletos e classes de isomorfismo",
     "subgoals": [
-      "State the definition and hypotheses in skeletons and isomorphism classes",
-      "Compute the finite count or construction in skeletons and isomorphism classes",
-      "Test a boundary case or counterexample for skeletons and isomorphism classes"
+      "Enunciar a definição e as hipóteses em esqueletos e classes de isomorfismo",
+      "Calcular a contagem finita ou a construção em esqueletos e classes de isomorfismo",
+      "Testar um caso limite ou contraexemplo para esqueletos e classes de isomorfismo"
     ]
   },
   {
-    "label": "Skeletons of groupoids",
-    "section": "Skeletons of groupoids",
+    "label": "Esqueletos de grupoides",
+    "section": "Esqueletos de grupoides",
     "subgoals": [
-      "State the definition and hypotheses in skeletons of groupoids",
-      "Compute the finite count or construction in skeletons of groupoids",
-      "Test a boundary case or counterexample for skeletons of groupoids"
+      "Enunciar a definição e as hipóteses em esqueletos de grupoides",
+      "Calcular a contagem finita ou a construção em esqueletos de grupoides",
+      "Testar um caso limite ou contraexemplo para esqueletos de grupoides"
     ]
   },
   {
-    "label": "Skeletons of thin categories",
-    "section": "Skeletons of thin categories",
+    "label": "Esqueletos de categorias finas",
+    "section": "Esqueletos de categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in skeletons of thin categories",
-      "Compute the finite count or construction in skeletons of thin categories",
-      "Test a boundary case or counterexample for skeletons of thin categories"
+      "Enunciar a definição e as hipóteses em esqueletos de categorias finas",
+      "Calcular a contagem finita ou a construção em esqueletos de categorias finas",
+      "Testar um caso limite ou contraexemplo para esqueletos de categorias finas"
     ]
   }
 ]

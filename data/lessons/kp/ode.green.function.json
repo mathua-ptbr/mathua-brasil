@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the jump across the spike",
-    "section": "Worked: the jump across the spike",
+    "label": "Resolvido: o salto através do pico",
+    "section": "Resolvido: o salto através do pico",
     "subgoals": [
-      "Hold G continuous across xi",
-      "Measure the unit slope kink",
-      "Join two straight segments at the kink"
+      "Manter G contínua em xi",
+      "Medir a quebra de inclinação unitária",
+      "Unir dois segmentos de reta na quebra"
     ]
   },
   {
-    "label": "Worked: piecewise G on the unit interval",
-    "section": "Worked: piecewise G on the unit interval",
+    "label": "Resolvido: G definida por partes no intervalo unitário",
+    "section": "Resolvido: G por partes no intervalo unitário",
     "subgoals": [
-      "Write the x(1-xi) / xi(1-x) branches",
-      "Check the kink magnitude",
-      "Integrate against f = -1 to get x(x-1)/2"
+      "Escrever os ramos x(1-xi) / xi(1-x)",
+      "Verificar a magnitude da quebra",
+      "Integrar contra f = -1 para obter x(x-1)/2"
     ]
   },
   {
-    "label": "Symmetry and spectra",
-    "section": "Symmetry and spectra",
+    "label": "Simetria e espectros",
+    "section": "Simetria e espectros",
     "subgoals": [
-      "State reciprocity for self-adjoint L",
-      "Expand G in eigenfunctions",
-      "Read G as the inverse operator"
+      "Enunciar a reciprocidade para L autoadjunto",
+      "Expandir G em autofunções",
+      "Ler G como o operador inverso"
     ]
   }
 ]

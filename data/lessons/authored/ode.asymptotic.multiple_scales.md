@@ -1,19 +1,19 @@
-# The method of multiple scales
+# O método das escalas múltiplas
 
-The method of multiple scales introduces slow times beside the fast time so that secular terms can be absorbed rather than growing without bound. It turns a weakly nonlinear oscillation into a slow amplitude equation.
+O método das escalas múltiplas introduz tempos lentos ao lado do tempo rápido, de modo que os termos seculares possam ser absorvidos em vez de crescerem sem limite. Ele transforma uma oscilação fracamente não linear em uma equação de amplitude lenta.
 
-## Slow times
+## Tempos lentos
 
-The solution is allowed to depend on the fast time and on one or more slow times scaled by powers of the parameter. The ordinary derivative becomes a sum of partial derivatives with respect to each time.
+Permite-se que a solução dependa do tempo rápido e de um ou mais tempos lentos escalonados por potências do parâmetro. A derivada ordinária torna-se uma soma de derivadas parciais em relação a cada tempo.
 
-## Removing secular terms
+## Remoção dos termos seculares
 
-At each order the equation is a forced oscillator. A forcing at the natural frequency produces a response that grows linearly in time, and setting that resonant coefficient to zero is the solvability condition.
+Em cada ordem, a equação é um oscilador forçado. Um forçamento na frequência natural produz uma resposta que cresce linearmente com o tempo, e igualar esse coeficiente ressonante a zero é a condição de solubilidade.
 
-## The amplitude equation
+## A equação de amplitude
 
-The solvability conditions are a first-order system for the amplitude and phase on the slow time. Its solutions describe how the oscillation grows, decays, or shifts frequency over long times.
+As condições de solubilidade formam um sistema de primeira ordem para a amplitude e a fase no tempo lento. Suas soluções descrevem como a oscilação cresce, decai ou desloca a frequência ao longo de tempos longos.
 
-To check your understanding, introduce the slow time, identify the resonant forcing and collect the conditions.
+Para verificar sua compreensão, introduza o tempo lento, identifique o forçamento ressonante e colete as condições.
 
-Multiple scales is the systematic way to derive an amplitude equation, and the secular terms are the bookkeeping that makes it work.
+Escalas múltiplas é a maneira sistemática de deduzir uma equação de amplitude, e os termos seculares são a contabilidade que faz isso funcionar.

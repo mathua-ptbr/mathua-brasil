@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Model integers as pairs (a, b) encoding a - b",
-      "Read (2, 5) as -3 via net difference",
-      "Test class equality via a + d = b + c"
+      "Modelar números inteiros como pares (a, b) que codificam a - b",
+      "Ler (2, 5) como -3 pela diferença líquida",
+      "Testar a igualdade de classes via a + d = b + c"
     ]
   },
   {
-    "label": "The Integers as an algebraic ring",
-    "section": "The Integers as an algebraic ring",
+    "label": "Os números inteiros como anel algébrico",
+    "section": "Os inteiros como anel algébrico",
     "subgoals": [
-      "Close Z under addition and multiplication",
-      "Anchor neutrals a + 0 = a and a*1 = a",
-      "Distribute a(b + c) = ab + ac with commuting factors"
+      "Fechar Z sob adição e multiplicação",
+      "Ancorar os neutros a + 0 = a e a*1 = a",
+      "Distribuir a(b + c) = ab + ac com fatores comutativos"
     ]
   },
   {
-    "label": "Fundamental properties of the integers",
-    "section": "Fundamental properties of the integers",
+    "label": "Propriedades fundamentais dos números inteiros",
+    "section": "Propriedades fundamentais dos inteiros",
     "subgoals": [
-      "Preserve equality adding c or multiplying by c",
-      "Carry neutrals 0 and 1 through expressions",
-      "Note only +/-1 invert inside Z, unlike Q"
+      "Preservar a igualdade somando c ou multiplicando por c",
+      "Transportar os neutros 0 e 1 pelas expressões",
+      "Observar que apenas +/-1 é invertível em Z, ao contrário de Q"
     ]
   }
 ]

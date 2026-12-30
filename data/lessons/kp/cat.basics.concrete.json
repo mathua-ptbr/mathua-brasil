@@ -1,29 +1,29 @@
 [
   {
-    "label": "Concrete categories and the forgetful functor",
-    "section": "Concrete categories and the forgetful functor",
+    "label": "Categorias concretas e o funtor esquecimento",
+    "section": "Categorias concretas e o funtor de esquecimento",
     "subgoals": [
-      "Define the objects and morphisms involved in concrete categories and the forgetful functor",
-      "Apply the stated property in concrete categories and the forgetful functor to a finite configuration",
-      "Check a boundary case or counterexample for concrete categories and the forgetful functor"
+      "Definir os objetos e morfismos envolvidos em categorias concretas e o funtor esquecimento",
+      "Aplicar a propriedade enunciada em categorias concretas e o funtor esquecimento a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para categorias concretas e o funtor esquecimento"
     ]
   },
   {
-    "label": "Monomorphisms under a faithful forgetful functor",
-    "section": "Monomorphisms under a faithful forgetful functor",
+    "label": "Monomorfismos sob um funtor esquecimento fiel",
+    "section": "Monomorfismos sob um funtor de esquecimento fiel",
     "subgoals": [
-      "Define the objects and morphisms involved in monomorphisms under a faithful forgetful functor",
-      "Apply the stated property in monomorphisms under a faithful forgetful functor to a finite configuration",
-      "Check a boundary case or counterexample for monomorphisms under a faithful forgetful functor"
+      "Definir os objetos e morfismos envolvidos em monomorfismos sob um funtor esquecimento fiel",
+      "Aplicar a propriedade enunciada em monomorfismos sob um funtor esquecimento fiel a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para monomorfismos sob um funtor esquecimento fiel"
     ]
   },
   {
-    "label": "Isomorphisms in concrete categories",
-    "section": "Isomorphisms in concrete categories",
+    "label": "Isomorfismos em categorias concretas",
+    "section": "Isomorfismos em categorias concretas",
     "subgoals": [
-      "Define the objects and morphisms involved in isomorphisms in concrete categories",
-      "Apply the stated property in isomorphisms in concrete categories to a finite configuration",
-      "Check a boundary case or counterexample for isomorphisms in concrete categories"
+      "Definir os objetos e morfismos envolvidos em isomorfismos em categorias concretas",
+      "Aplicar a propriedade enunciada em isomorfismos em categorias concretas a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para isomorfismos em categorias concretas"
     ]
   }
 ]

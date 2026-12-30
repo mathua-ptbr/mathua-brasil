@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Suffix trees and Ukkonen's online construction: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores de sufixos e construção online de Ukkonen: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Suffix trees and Ukkonen's online construction",
-      "Identify the variables, constraints and hypotheses in Suffix trees and Ukkonen's online construction",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores de sufixos e a construção online de Ukkonen",
+      "Identificar as variáveis, restrições e hipóteses em árvores de sufixos e na construção online de Ukkonen",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Suffix trees and Ukkonen's online construction: core result",
+    "label": "Resultado central",
+    "section": "Árvores de sufixos e construção online de Ukkonen: resultado central",
     "subgoals": [
-      "Explain the central statement for Suffix trees and Ukkonen's online construction in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores de sufixos e a construção online de Ukkonen em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Suffix trees and Ukkonen's online construction: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores de sufixos e construção online de Ukkonen: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Suffix trees and Ukkonen's online construction",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores de sufixos e a construção online de Ukkonen",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

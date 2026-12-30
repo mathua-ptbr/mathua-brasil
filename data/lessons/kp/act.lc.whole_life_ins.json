@@ -1,29 +1,29 @@
 [
   {
-    "label": "Whole-life insurance present value from geometric survival",
-    "section": "Whole-life insurance present value from geometric survival",
+    "label": "Valor presente do seguro de vida inteira a partir de sobrevivência geométrica",
+    "section": "Valor presente do seguro de vida inteira a partir da sobrevivência geométrica",
     "subgoals": [
-      "Write $Z=v^{K_x+1}$ and condition on $K_x=k$ to form the whole-life sum",
-      "Evaluate $A_x=qv/(1-pv)$ for given $p$ and $i$",
-      "Check that $A_x\\to1$ as the interest rate approaches zero"
+      "Escrever $Z=v^{K_x+1}$ e condicionar em $K_x=k$ para formar a soma do seguro de vida inteira",
+      "Calcular $A_x=qv/(1-pv)$ para $p$ e $i$ dados",
+      "Verificar que $A_x\\to1$ quando a taxa de juros tende a zero"
     ]
   },
   {
-    "label": "Annuity-insurance identity for whole life",
-    "section": "Annuity-insurance identity for whole life",
+    "label": "Identidade entre anuidade e seguro para vida inteira",
+    "section": "Identidade entre renda e seguro para a vida inteira",
     "subgoals": [
-      "Derive $A_x=1-d\\ddot a_x$ from $1-v^{K_x+1}=d\\ddot a_{\\overline{K_x+1}|}$",
-      "Compute $\\ddot a_x=1/(1-pv)$ and the discount rate $d=i/(1+i)$",
-      "Use the identity to recover $A_x$ from an annuity-due value"
+      "Deduzir $A_x=1-d\\ddot a_x$ a partir de $1-v^{K_x+1}=d\\ddot a_{\\overline{K_x+1}|}$",
+      "Calcular $\\ddot a_x=1/(1-pv)$ e a taxa de desconto $d=i/(1+i)$",
+      "Usar a identidade para recuperar $A_x$ a partir do valor de uma anuidade antecipada"
     ]
   },
   {
-    "label": "Benefit scaling for a whole-life policy",
-    "section": "Benefit scaling for a whole-life policy",
+    "label": "Escalonamento do benefício para uma apólice de vida inteira",
+    "section": "Escalonamento do benefício para uma apólice de vida inteira",
     "subgoals": [
-      "Scale a unit insurance value to a face amount $B$",
-      "Compute a single benefit premium for a specified policy face",
-      "Explain why the single premium is linear in the death benefit"
+      "Escalonar um valor unitário de seguro para um capital segurado $B$",
+      "Calcular o prêmio único de benefício para um capital segurado especificado",
+      "Explicar por que o prêmio único é linear em relação ao capital segurado por morte"
     ]
   }
 ]

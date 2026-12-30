@@ -1,52 +1,52 @@
-# Linear programming formulation of discounted MDPs
+# Formulação em programação linear de MDPs com desconto
 
-Discounted Markov decision processes can be solved as linear programs over value variables. The Bellman optimality equation is nonlinear because of the max over actions, but it is equivalent to a linear program that minimizes the sum of state values subject to one linear inequality per state-action pair. The dual linear program uses discounted occupancy measures and has an economic interpretation as maximizing expected discounted reward over stationary occupancy flows.
+Processos de decisão de Markov com desconto podem ser resolvidos como programas lineares sobre variáveis de valor. A equação de otimalidade de Bellman é não linear por causa do máximo sobre as ações, mas é equivalente a um programa linear que minimiza a soma dos valores dos estados sujeito a uma desigualdade linear por par estado-ação. O programa linear dual usa medidas de ocupação com desconto e tem interpretação econômica como a maximização da recompensa esperada com desconto sobre fluxos de ocupação estacionários.
 
-## Definition and notation
+## Definição e notação
 
-For a discounted MDP with $n = |S|$ states, action sets $A(s)$, transition probabilities $P(s' \mid s,a)$, rewards $r(s,a)$ and discount factor $0 \le \beta < 1$, the primal LP has one variable $V(s)$ per state and one constraint per state-action pair $(s,a)$:
-$$\min \sum_{s \in S} V(s) \quad \text{subject to} \quad V(s) - \beta \sum_{s' \in S} P(s' \mid s,a) V(s') \ge r(s,a) \quad \forall s \in S,\; a \in A(s).$$
-The number of constraints is $\sum_s |A(s)|$, equal to $n m$ when every state has $m$ actions and the number of decision variables is $n$. If the total number of state-action pairs is $M = \sum_s |A(s)|$, the primal has $n$ variables and $M$ inequality constraints plus nonnegativity or free variables depending on sign conventions.
+Para um MDP com desconto com $n = |S|$ estados, conjuntos de ações $A(s)$, probabilidades de transição $P(s' \mid s,a)$, recompensas $r(s,a)$ e fator de desconto $0 \le \beta < 1$, o PL primal tem uma variável $V(s)$ por estado e uma restrição por par estado-ação $(s,a)$:
+$$\min \sum_{s \in S} V(s) \quad \text{sujeito a} \quad V(s) - \beta \sum_{s' \in S} P(s' \mid s,a) V(s') \ge r(s,a) \quad \forall s \in S,\; a \in A(s).$$
+O número de restrições é $\sum_s |A(s)|$, igual a $n m$ quando todo estado tem $m$ ações, e o número de variáveis de decisão é $n$. Se o número total de pares estado-ação é $M = \sum_s |A(s)|$, o primal tem $n$ variáveis e $M$ restrições de desigualdade, mais variáveis não negativas ou livres, dependendo das convenções de sinal.
 
-The Bellman constraint slack for state $s$ and action $a$ at a candidate value $V$ is
+A folga da restrição de Bellman para o estado $s$ e a ação $a$ em um valor candidato $V$ é
 $$V(s) - r(s,a) - \beta \sum_{s'} P(s' \mid s,a) V(s').$$
-For a policy with constant reward $r$ and discount $\beta$ forever, dual total discounted reward is $r/(1-\beta)$.
+Para uma política com recompensa constante $r$ e desconto $\beta$ para sempre, a recompensa total com desconto no dual é $r/(1-\beta)$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The LP formulation assumes finite states and actions, bounded rewards and $0 \le \beta < 1$. It requires the feasible region to be nonempty and bounded below; with $\beta < 1$ the optimal value function $V^*$ is finite and feasible and the minimization prevents values from being driven downward arbitrarily because constraints require $V(s)$ to exceed rewards plus discounted future values.
+A formulação em PL supõe estados e ações finitos, recompensas limitadas e $0 \le \beta < 1$. Ela exige que a região viável seja não vazia e limitada inferiormente; com $\beta < 1$, a função valor ótima $V^*$ é finita e viável, e a minimização impede que os valores sejam empurrados para baixo arbitrariamente, pois as restrições exigem que $V(s)$ supere as recompensas mais os valores futuros descontados.
 
-Why does minimizing sum of $V(s)$ produce $V^*$? The Bellman optimality equation requires $V(s) \ge r(s,a) + \beta \sum P V$ for every action at every state, so any feasible $V$ satisfies $V \ge T V$. Monotonicity of $T$ implies $V \ge V^*$ componentwise: starting from feasible $V$, repeated application of $T$ contracts toward $V^*$ while staying below $V$ by monotonicity. Thus every feasible solution is an upper bound on $V^*$ and $V^*$ itself is feasible because it satisfies equality at maximizing actions and inequality at all others. Minimizing the sum of components therefore selects the componentwise smallest feasible vector, which is $V^*$. Once $V^*$ is found, any action attaining the equality gives an optimal policy.
+Por que a minimização da soma dos $V(s)$ produz $V^*$? A equação de otimalidade de Bellman exige $V(s) \ge r(s,a) + \beta \sum P V$ para toda ação em todo estado, de modo que qualquer $V$ viável satisfaz $V \ge T V$. A monotonicidade de $T$ implica $V \ge V^*$ componente a componente: partindo de um $V$ viável, a aplicação repetida de $T$ contrai em direção a $V^*$ enquanto permanece abaixo de $V$ por monotonicidade. Assim, toda solução viável é uma cota superior para $V^*$, e o próprio $V^*$ é viável porque satisfaz a igualdade nas ações maximizadoras e a desigualdade em todas as outras. Minimizar a soma das componentes, portanto, seleciona o vetor viável componente a componente menor, que é $V^*$. Uma vez encontrado $V^*$, qualquer ação que atinja a igualdade fornece uma política ótima.
 
-The dual LP uses occupation measures $y(s,a) \ge 0$ and maximizes $\sum_{s,a} y(s,a) r(s,a)$ subject to flow balance $\sum_a y(s',a) - \beta \sum_{s,a} P(s' \mid s,a) y(s,a) \le$ initial-state weighting, with normalization on total discounted occupancy. For a single repeating state with constant reward $r$ and discount $\beta$, total discounted occupancy sums to $\sum_{t=0}^\infty \beta^t = 1/(1-\beta)$, so dual objective is $r/(1-\beta)$. The discounted factor ensures this geometric sum is finite.
+O PL dual usa medidas de ocupação $y(s,a) \ge 0$ e maximiza $\sum_{s,a} y(s,a) r(s,a)$ sujeito ao balanço de fluxo $\sum_a y(s',a) - \beta \sum_{s,a} P(s' \mid s,a) y(s,a) \le$ ponderação do estado inicial, com normalização sobre a ocupação total com desconto. Para um único estado repetido com recompensa constante $r$ e desconto $\beta$, a ocupação total com desconto soma $\sum_{t=0}^\infty \beta^t = 1/(1-\beta)$, de modo que o objetivo dual é $r/(1-\beta)$. O fator de desconto garante que essa soma geométrica seja finita.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Build one variable per state and one inequality per state-action pair. Solve the LP with a standard simplex or interior-point solver. Extract $V^*$ and choose for each state an action whose constraint is tight (or whose Q-value is maximal). Check optimality by verifying no Bellman constraint has negative slack $V(s) - r - \beta V'>0$ at an action exceeding the maximizing value; at optimum all slacks are nonnegative and at least one per state is zero.
+Construa uma variável por estado e uma desigualdade por par estado-ação. Resolva o PL com um solver padrão de simplex ou de pontos interiores. Extraia $V^*$ e escolha, para cada estado, uma ação cuja restrição esteja ativa (ou cujo valor Q seja máximo). Verifique a otimalidade confirmando que nenhuma restrição de Bellman tem folga negativa $V(s) - r - \beta V'>0$ em uma ação que exceda o valor maximizador; no ótimo, todas as folgas são não negativas e ao menos uma por estado é zero.
 
-Worked example. A discounted MDP has $n = 5$ states and $m = 3$ actions per state. The primal Bellman LP has one constraint for every state-action pair, so the number of constraints is
+Exemplo resolvido. Um MDP com desconto tem $n = 5$ estados e $m = 3$ ações por estado. O PL primal de Bellman tem uma restrição para cada par estado-ação, então o número de restrições é
 $$5 \times 3 = 15.$$
-The primal has 5 value variables before any free-variable splitting.
+O primal tem 5 variáveis de valor antes de qualquer separação em variáveis livres.
 
-For a slack calculation, suppose a candidate value function assigns $V(s) = 100$ to state $s$. For an action with immediate reward $r = 10$ and next-state value $V(s') = 60$ under discount factor $\beta = 0.5$, the Bellman right-hand side is
+Para um cálculo de folga, suponha que uma função valor candidata atribua $V(s) = 100$ ao estado $s$. Para uma ação com recompensa imediata $r = 10$ e valor do próximo estado $V(s') = 60$ sob fator de desconto $\beta = 0.5$, o lado direito de Bellman é
 $$10 + 0.5 \times 60 = 40,$$
-so the constraint slack is $V(s) - 40 = 100 - 40 = 60.00$. A nonnegative slack satisfies the inequality; the optimal policy uses an action with zero slack in each state.
+de modo que a folga da restrição é $V(s) - 40 = 100 - 40 = 60,00$. Uma folga não negativa satisfaz a desigualdade; a política ótima usa uma ação com folga zero em cada estado.
 
-For a constant-reward policy with $r = 80$ every period forever and $\beta = 0.5$, the dual total discounted reward is
-$$\frac{80}{1 - 0.5} = 160.00.$$
+Para uma política de recompensa constante com $r = 80$ a cada período para sempre e $\beta = 0.5$, a recompensa total com desconto no dual é
+$$\frac{80}{1 - 0.5} = 160,00.$$
 
-## Counterexample
+## Contraexemplo
 
-The minimization direction is essential. If one instead maximizes $\sum_s V(s)$ subject to $V(s) \ge r+\beta P V$, the objective is unbounded above because adding any positive constant $C$ to all values preserves the inequalities when $\beta < 1$: $V(s)+C - \beta \sum P (V(s')+C) = V(s) - \beta \sum P V(s') + (1-\beta)C$. With $\beta < 1$, the slack increases as $C$ grows, so no finite maximum exists. Minimization picks the smallest feasible supersolution, which is the optimal value.
+A direção de minimização é essencial. Se, em vez disso, maximizássemos $\sum_s V(s)$ sujeito a $V(s) \ge r+\beta P V$, o objetivo seria ilimitado superiormente, pois somar qualquer constante positiva $C$ a todos os valores preserva as desigualdades quando $\beta < 1$: $V(s)+C - \beta \sum P (V(s')+C) = V(s) - \beta \sum P V(s') + (1-\beta)C$. Com $\beta < 1$, a folga aumenta conforme $C$ cresce, de modo que não existe máximo finito. A minimização escolhe a menor supersolução viável, que é o valor ótimo.
 
-A second counterexample is setting $\beta = 1$ in the LP formulation without additional constraints or average-reward normalization. Then adding a constant to all values leaves all constraints unchanged because $1-\beta = 0$, the primal objective is indifferent to shifts and the problem is unbounded or degenerate. Discounting $\beta < 1$ is what makes the Bellman LP well-posed.
+Um segundo contraexemplo é fixar $\beta = 1$ na formulação em PL sem restrições adicionais ou normalização de recompensa média. Então, somar uma constante a todos os valores deixa todas as restrições inalteradas porque $1-\beta = 0$, o objetivo primal é indiferente a deslocamentos e o problema é ilimitado ou degenerado. O desconto $\beta < 1$ é o que torna o PL de Bellman bem posto.
 
-## Common mistakes
+## Erros comuns
 
-Students often maximize the primal objective or forget that feasible solutions are upper bounds on $V^*$. The primal LP is a minimization over supersolutions, not a maximization. Another mistake writes the inequality with the wrong sign, such as $V(s) \le r + \beta P V$, which would force $V$ below $V^*$ and makes the problem infeasible for positive rewards.
+Os estudantes frequentemente maximizam o objetivo primal ou esquecem que as soluções viáveis são cotas superiores de $V^*$. O PL primal é uma minimização sobre supersoluções, não uma maximização. Outro erro é escrever a desigualdade com o sinal trocado, como $V(s) \le r + \beta P V$, o que forçaria $V$ abaixo de $V^*$ e tornaria o problema inviável para recompensas positivas.
 
-A frequent error omits the discount factor $\beta$ from transition terms or multiplies the reward by $\beta$ under a beginning-of-period convention inconsistently with the value definition. Students also forget that the number of constraints is the number of state-action pairs, not just the number of states; constraints for suboptimal actions enforce the Bellman inequalities but may be nonbinding at optimum.
+Um erro frequente é omitir o fator de desconto $\beta$ dos termos de transição ou multiplicar a recompensa por $\beta$ sob uma convenção de início de período inconsistente com a definição do valor. Os estudantes também esquecem que o número de restrições é o número de pares estado-ação, não apenas o número de estados; as restrições para ações subótimas impõem as desigualdades de Bellman, mas podem não estar ativas no ótimo.
 
-## Related concepts
+## Conceitos relacionados
 
-The discounted MDP linear program connects Bellman optimality to linear programming duality and occupancy measures. It shares the value-policy equivalence of value and policy iteration and its dual structure links to the simplex method and to average-reward and multi-objective MDP formulations.
+O programa linear de MDP com desconto conecta a otimalidade de Bellman à dualidade da programação linear e às medidas de ocupação. Ele compartilha a equivalência valor-política da iteração de valor e da iteração de política, e sua estrutura dual se liga ao método simplex e a formulações de MDP com recompensa média e multiobjetivo.

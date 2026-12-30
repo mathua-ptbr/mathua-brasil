@@ -1,29 +1,29 @@
 [
   {
-    "label": "The closure",
-    "section": "The closure",
+    "label": "O fecho",
+    "section": "O fecho",
     "subgoals": [
-      "Add the limit points to the set",
-      "Characterise by balls meeting the set",
-      "Use a convergent sequence instead"
+      "Adicionar os pontos de acumulação ao conjunto",
+      "Caracterizar por bolas que intersectam o conjunto",
+      "Usar uma sequência convergente em vez disso"
     ]
   },
   {
-    "label": "The interior",
-    "section": "The interior",
+    "label": "O interior",
+    "section": "O interior",
     "subgoals": [
-      "Collect the points with a ball inside",
-      "Dualise it against the closure",
-      "Equate openness with the set being its interior"
+      "Reunir os pontos com uma bola contida",
+      "Dualizar em relação ao fecho",
+      "Equiparar a abertura ao conjunto ser seu próprio interior"
     ]
   },
   {
-    "label": "The boundary",
-    "section": "The boundary",
+    "label": "A fronteira",
+    "section": "A fronteira",
     "subgoals": [
-      "Meet both the set and its complement",
-      "Subtract the interior from the closure",
-      "Read closedness as containing the boundary"
+      "Intersectar tanto o conjunto quanto seu complemento",
+      "Subtrair o interior do fecho",
+      "Ler a fechadura como contendo a fronteira"
     ]
   }
 ]

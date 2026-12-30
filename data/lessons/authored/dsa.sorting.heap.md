@@ -1,47 +1,47 @@
-# Heaps, heapsort and priority queues
+# Heaps, heapsort e filas de prioridade
 
-Objective: maintain the heap property under insertion and removal, derive the linear-time build-heap bound and use a heap as a priority queue. A heap is the first data structure in this sequence whose correctness is stated as an invariant on an array.
+Objetivo: manter a propriedade de heap sob inserção e remoção, deduzir o limite de tempo linear da construção do heap e usar um heap como fila de prioridade. Um heap é a primeira estrutura de dados nesta sequência cuja correção é enunciada como um invariante sobre um vetor.
 
-## The heap property
+## A propriedade de heap
 
-A max-heap is a complete binary tree stored in an array. For every index \(i\) other than the root, the key at \(i\) is at most the key at its parent \(\lfloor i/2 \rfloor\). The children of \(i\) are at \(2i\) and \(2i+1\). The shape is complete, so the height is \(\lfloor \log_2 n \rfloor\) and the array representation wastes no space.
+Um max-heap é uma árvore binária completa armazenada em um vetor. Para todo índice \(i\) diferente da raiz, a chave em \(i\) é no máximo a chave de seu pai \(\lfloor i/2 \rfloor\). Os filhos de \(i\) estão em \(2i\) e \(2i+1\). A forma é completa, então a altura é \(\lfloor \log_2 n \rfloor\) e a representação em vetor não desperdiça espaço.
 
-## Sift-down and heapsort
+## Sift-down e heapsort
 
-Sift-down repairs the heap after the root is replaced. Compare the new key with its larger child, swap if the child is larger and continue down the tree. The invariant is that every subtree except possibly the one on the path to the root is already a heap. Sift-down costs \(O(\log n)\). Heapsort builds a heap, then repeatedly swaps the root with the last element, shrinks the heap and sifts down. Each of the \(n-1\) removals costs \(O(\log n)\), so heapsort is \(\Theta(n \log n)\) in the worst case and in place.
+O sift-down repara o heap após a raiz ser substituída. Compare a nova chave com seu filho maior, troque se o filho for maior e continue descendo pela árvore. O invariante é que toda subárvore, exceto possivelmente a que está no caminho até a raiz, já é um heap. O sift-down custa \(O(\log n)\). O heapsort constrói um heap e, em seguida, troca repetidamente a raiz com o último elemento, reduz o heap e aplica o sift-down. Cada uma das \(n-1\) remoções custa \(O(\log n)\), então o heapsort é \(\Theta(n \log n)\) no pior caso e é in-place.
 
-## Build-heap and priority queues
+## Construção do heap e filas de prioridade
 
-Building a heap bottom-up sifts down every internal node from the last parent to the root. Although one sift-down can cost \(\log n\), most nodes are near the bottom and have little height. Summing \(n/2^{h+1}\) nodes at height \(h\) gives a total of \(O(n)\), so build-heap is linear. This is an amortized-style summation over a fixed structure, not a claim that every insertion is constant.
+Construir um heap de baixo para cima aplica o sift-down em todo nó interno, do último pai até a raiz. Embora um sift-down possa custar \(\log n\), a maioria dos nós está próxima da base e tem pouca altura. Somando \(n/2^{h+1}\) nós na altura \(h\), obtém-se um total de \(O(n)\), então a construção do heap é linear. Essa é uma soma no estilo amortizado sobre uma estrutura fixa, não a afirmação de que toda inserção é constante.
 
-A priority queue exposes insert, find-maximum and extract-maximum. A heap implements all three in \(O(\log n)\) except find-maximum, which is \(O(1)\). The heap property alone does not keep the array sorted, and that is the point: a heap pays only for the order it needs.
+Uma fila de prioridade expõe inserção, busca do máximo e extração do máximo. Um heap implementa as três em \(O(\log n)\), exceto a busca do máximo, que é \(O(1)\). A propriedade de heap por si só não mantém o vetor ordenado, e é justamente esse o ponto: um heap paga apenas pela ordem de que precisa.
 
-The learner should be able to repair a heap by hand, distinguish build-heap from heapsort and state which operation each bound describes.
+O estudante deve ser capaz de reparar um heap à mão, distinguir a construção do heap do heapsort e dizer qual operação cada limite descreve.
 
-## Definition
+## Definição
 
-A binary max-heap is an array that satisfies the heap property: the value at index \(i\) is at least the values at indices \(2i+1\) and \(2i+2\). The root is therefore the maximum, and the array shape is a complete binary tree with no gaps.
+Um max-heap binário é um vetor que satisfaz a propriedade de heap: o valor no índice \(i\) é pelo menos os valores nos índices \(2i+1\) e \(2i+2\). A raiz é, portanto, o máximo, e a forma do vetor é uma árvore binária completa sem lacunas.
 
-## Worked example
+## Exemplo resolvido
 
-Build a heap from \([4, 10, 3, 5, 1]\). The last parent is at index 1. Its children are 5 and 1, and 10 already exceeds both, so nothing moves. At index 0 the value is 4, its children are 10 and 3, so 10 moves up and 4 moves down: \([10, 4, 3, 5, 1]\). Continue sift-down at index 1, where 4 has children 5 and 1: swap with 5, giving \([10, 5, 3, 4, 1]\). The array is now a heap.
+Construa um heap a partir de \([4, 10, 3, 5, 1]\). O último pai está no índice 1. Seus filhos são 5 e 1, e 10 já supera ambos, então nada se move. No índice 0 o valor é 4, seus filhos são 10 e 3, então 10 sobe e 4 desce: \([10, 4, 3, 5, 1]\). Continue o sift-down no índice 1, onde 4 tem filhos 5 e 1: troque com 5, obtendo \([10, 5, 3, 4, 1]\). O vetor agora é um heap.
 
-Heapsort then swaps the root with the last entry, shrinks the heap and sifts down. The swaps produce \([1,5,3,4,10]\), then \([5,4,3,1,10]\), then \([1,4,3,5,10]\), then \([4,1,3,5,10]\), then \([3,1,4,5,10]\) and finally \([1,3,4,5,10]\), which is sorted.
+O heapsort então troca a raiz com a última entrada, reduz o heap e aplica o sift-down. As trocas produzem \([1,5,3,4,10]\), depois \([5,4,3,1,10]\), depois \([1,4,3,5,10]\), depois \([4,1,3,5,10]\), depois \([3,1,4,5,10]\) e, por fim, \([1,3,4,5,10]\), que está ordenado.
 
-## Derivation
+## Dedução
 
-Sift-down on a heap of height \(h\) costs at most \(h\) swaps, and a node at height \(h\) sits in a subtree of at most \(2^{h+1}-1\) nodes. Build-heap calls sift-down on every internal node from the bottom up, and the number of nodes of height \(h\) is at most \(n/2^{h+1}\). The total work is bounded by
+O sift-down em um heap de altura \(h\) custa no máximo \(h\) trocas, e um nó na altura \(h\) está em uma subárvore de no máximo \(2^{h+1}-1\) nós. A construção do heap chama o sift-down em todo nó interno, de baixo para cima, e o número de nós de altura \(h\) é no máximo \(n/2^{h+1}\). O trabalho total é limitado por
 
 \[
 \sum_{h \ge 0} \frac{n}{2^{h+1}} \, h = \frac{n}{2} \sum_{h \ge 0} \frac{h}{2^h} = n.
 \]
 
-So building the heap is \(O(n)\), not \(O(n \log n)\); the sum converges because the geometric decay beats the linear factor. Heapsort then performs \(n-1\) extractions, each \(O(\log n)\), for \(O(n \log n)\) total. The bound is tight in the worst case, and the sort is in place apart from a constant amount of state.
+Assim, construir o heap é \(O(n)\), e não \(O(n \log n)\); a soma converge porque o decaimento geométrico supera o fator linear. O heapsort então realiza \(n-1\) extrações, cada uma \(O(\log n)\), totalizando \(O(n \log n)\). O limite é justo no pior caso, e a ordenação é in-place, exceto por uma quantidade constante de estado.
 
-### Common mistake
+### Erro comum
 
-Building the heap by inserting entries one at a time costs \(O(n \log n)\), because each insertion sifts up from the bottom. That is a correct heap but a slower build, and the difference between the two build procedures is exactly the sum above.
+Construir o heap inserindo as entradas uma a uma custa \(O(n \log n)\), porque cada inserção faz o sift-up a partir da base. Isso produz um heap correto, mas uma construção mais lenta, e a diferença entre os dois procedimentos de construção é exatamente a soma acima.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Arrays, loops and loop invariants, Trees and spanning trees and Cost models and asymptotic notation and provides the foundation for Dijkstra's algorithm and shortest paths and Kruskal's and Prim's minimum spanning trees.
+Esta aula se apoia em Vetores, laços e invariantes de laço, Árvores e árvores geradoras e Modelos de custo e notação assintótica e fornece a base para o algoritmo de Dijkstra e caminhos mínimos e as árvores geradoras mínimas de Kruskal e Prim.

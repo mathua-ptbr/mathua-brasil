@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mersenne numbers",
-    "section": "Mersenne numbers",
+    "label": "Números de Mersenne",
+    "section": "Números de Mersenne",
     "subgoals": [
-      "State the governing relation for mersenne numbers and primes",
-      "Identify the quantities in the mersenne numbers step",
-      "Carry out the mersenne numbers computation"
+      "Enunciar a relação que rege os números e primos de Mersenne",
+      "Identificar as quantidades na etapa dos números de Mersenne",
+      "Realizar o cálculo dos números de Mersenne"
     ]
   },
   {
-    "label": "Primality of Mersenne numbers",
-    "section": "Primality of Mersenne numbers",
+    "label": "Primalidade dos números de Mersenne",
+    "section": "Primalidade dos números de Mersenne",
     "subgoals": [
-      "State the governing relation for mersenne numbers and primes",
-      "Identify the quantities in the primality of mersenne numbers step",
-      "Carry out the primality of mersenne numbers computation"
+      "Enunciar a relação que rege os números e primos de Mersenne",
+      "Identificar as quantidades na etapa da primalidade dos números de Mersenne",
+      "Realizar o cálculo da primalidade dos números de Mersenne"
     ]
   },
   {
-    "label": "Residues of Mersenne numbers",
-    "section": "Residues of Mersenne numbers",
+    "label": "Resíduos dos números de Mersenne",
+    "section": "Resíduos de números de Mersenne",
     "subgoals": [
-      "State the governing relation for mersenne numbers and primes",
-      "Identify the quantities in the residues of mersenne numbers step",
-      "Carry out the residues of mersenne numbers computation"
+      "Enunciar a relação que rege os números e primos de Mersenne",
+      "Identificar as quantidades na etapa dos resíduos dos números de Mersenne",
+      "Realizar o cálculo dos resíduos dos números de Mersenne"
     ]
   }
 ]

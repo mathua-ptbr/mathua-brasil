@@ -1,29 +1,29 @@
 [
   {
-    "label": "The hypothesis",
-    "section": "The hypothesis",
+    "label": "A hipótese",
+    "section": "A hipótese",
     "subgoals": [
-      "State the relation behind nakayama's lemma",
-      "Identify the data in the hypothesis",
-      "Carry out the the hypothesis step"
+      "Enunciar a relação por trás do lema de Nakayama",
+      "Identificar os dados na hipótese",
+      "Executar a etapa da hipótese"
     ]
   },
   {
-    "label": "Minimal generators",
-    "section": "Minimal generators",
+    "label": "Geradores minimais",
+    "section": "Geradores minimais",
     "subgoals": [
-      "State the relation behind nakayama's lemma",
-      "Identify the data in minimal generators",
-      "Carry out the minimal generators step"
+      "Enunciar a relação por trás do lema de Nakayama",
+      "Identificar os dados em geradores minimais",
+      "Executar a etapa dos geradores minimais"
     ]
   },
   {
-    "label": "The quotient",
-    "section": "The quotient",
+    "label": "O quociente",
+    "section": "O quociente",
     "subgoals": [
-      "State the relation behind nakayama's lemma",
-      "Identify the data in the quotient",
-      "Carry out the the quotient step"
+      "Enunciar a relação por trás do lema de Nakayama",
+      "Identificar os dados no quociente",
+      "Executar a etapa do quociente"
     ]
   }
 ]

@@ -1,39 +1,39 @@
-# Causality and impulse-response support
+# Causalidade e suporte da resposta ao impulso
 
-Causality means a system cannot produce an output before the input that causes it arrives. For linear time-invariant systems this physical requirement becomes a support condition on the impulse response. Causality constrains convolution limits and determines whether a practical real-time implementation is possible.
+Causalidade significa que um sistema não pode produzir uma saída antes que a entrada que a causa chegue. Para sistemas lineares e invariantes no tempo, esse requisito físico se torna uma condição de suporte sobre a resposta ao impulso. A causalidade restringe os limites da convolução e determina se uma implementação prática em tempo real é possível.
 
-## Definition
+## Definição
 
-A system is causal when the output at time $t$ depends only on input values $x(\tau)$ with $\tau\le t$ for all initial states and inputs. In particular, a causal system with zero initial rest satisfies $x(t)=0$ for all $t<t_0\Rightarrow y(t)=0$ for all $t<t_0$. For an LTI system with impulse response $h$, causality is equivalent to $h(t)=0$ for $t<0$ in continuous time and $h[n]=0$ for $n<0$ in discrete time. A finite-horizon causal convolution evaluates upper limits at the current output time rather than at infinity.
+Um sistema é causal quando a saída no instante $t$ depende apenas dos valores de entrada $x(\tau)$ com $\tau\le t$, para todos os estados iniciais e entradas. Em particular, um sistema causal com repouso inicial nulo satisfaz $x(t)=0$ para todo $t<t_0\Rightarrow y(t)=0$ para todo $t<t_0$. Para um sistema LIT com resposta ao impulso $h$, a causalidade é equivalente a $h(t)=0$ para $t<0$ no tempo contínuo e $h[n]=0$ para $n<0$ no tempo discreto. Uma convolução causal de horizonte finito avalia os limites superiores no instante atual da saída, e não no infinito.
 
-## Impulse-response support test
+## Teste de suporte da resposta ao impulso
 
-The impulse response is the output to an impulse applied at time zero. If $h(t)$ is nonzero for any $t<0$, an impulse at zero produces output before it was applied, so the system is noncausal. Conversely, when $h(t)$ vanishes for negative time, the convolution integral only reads input values at times no later than $t$. For discrete systems the same test reads $h[n]=0$ for all negative integers.
+A resposta ao impulso é a saída para um impulso aplicado no instante zero. Se $h(t)$ é não nulo para algum $t<0$, um impulso em zero produz saída antes de ter sido aplicado, logo o sistema é não causal. Reciprocamente, quando $h(t)$ se anula para tempos negativos, a integral de convolução só lê valores de entrada em instantes não posteriores a $t$. Para sistemas discretos, o mesmo teste lê $h[n]=0$ para todos os inteiros negativos.
 
-## Delayed inputs and outputs
+## Entradas e saídas atrasadas
 
-If a causal LTI system has impulse response $h$ and the input is delayed by $t_d$, then the output is delayed by the same amount. For first-order $h(t)=Ae^{-at}u(t)$ driven by $u(t-t_d)$, the output at $T\ge t_d$ is $A(1-e^{-a(T-t_d)})/a$. The delay $T-t_d$, not the absolute time $T$, enters the exponent. For an impulse input $\delta[n-n_0]$, the output at $n\ge n_0$ is simply $h[n-n_0]$.
+Se um sistema LIT causal tem resposta ao impulso $h$ e a entrada é atrasada por $t_d$, então a saída é atrasada pela mesma quantidade. Para $h(t)=Ae^{-at}u(t)$ de primeira ordem excitada por $u(t-t_d)$, a saída em $T\ge t_d$ é $A(1-e^{-a(T-t_d)})/a$. O atraso $T-t_d$, e não o tempo absoluto $T$, entra no expoente. Para uma entrada de impulso $\delta[n-n_0]$, a saída em $n\ge n_0$ é simplesmente $h[n-n_0]$.
 
-## Finite windows and causal sums
+## Janelas finitas e somas causais
 
-When $h[n]$ is supported on $0\le n\le L-1$ and the input is the step $x[n]=Au[n]$, the output at $n$ sums only the taps that see a past or present input. The number of active taps is $\min(n+1,L)$, so $y[n]=A\min(n+1,L)$. The output rises in steps until the window fills, then holds constant. A causal anti-aliasing or smoothing filter therefore cannot respond before its first input arrives.
+Quando $h[n]$ tem suporte em $0\le n\le L-1$ e a entrada é o degrau $x[n]=Au[n]$, a saída em $n$ soma apenas os coeficientes que enxergam uma entrada passada ou presente. O número de coeficientes ativos é $\min(n+1,L)$, logo $y[n]=A\min(n+1,L)$. A saída cresce em degraus até a janela se preencher e então permanece constante. Um filtro causal de anti-aliasing ou de suavização, portanto, não pode responder antes que sua primeira entrada chegue.
 
-## Derivation
+## Dedução
 
-Write the convolution output $y(t)=\int h(\tau)x(t-\tau)\,d\tau$. Causality of $h$ means $h(\tau)=0$ for $\tau<0$, so the integral runs from 0 to $\infty$ instead of over all real numbers. If $x(t)=0$ for $t<t_d$, then $x(t-\tau)=0$ whenever $t-\tau<t_d$, that is $\tau>t-t_d$. Intersecting this with $\tau\ge0$ gives the effective upper limit $t-t_d$ and hence the delayed first-order response.
+Escreva a saída da convolução $y(t)=\int h(\tau)x(t-\tau)\,d\tau$. A causalidade de $h$ significa $h(\tau)=0$ para $\tau<0$, então a integral vai de 0 a $\infty$ em vez de percorrer todos os números reais. Se $x(t)=0$ para $t<t_d$, então $x(t-\tau)=0$ sempre que $t-\tau<t_d$, isto é, $\tau>t-t_d$. Interseccionando isso com $\tau\ge0$, obtém-se o limite superior efetivo $t-t_d$ e, portanto, a resposta de primeira ordem atrasada.
 
-## Worked example
+## Exemplo resolvido
 
-Take the causal system $h(t)=5e^{-2t}u(t)$ with input $x(t)=u(t-2)$. At $T=5$, the elapsed causal window is $T-t_d=3$, so $y(5)=5(1-e^{-6})/2=2.5(1-0.002479)\approx2.49$. For the discrete causal response $h[n]=8/2^n$ for $n\ge0$ and zero otherwise, input $\delta[n-2]$ produces at $n=5$ the value $h[5-2]=8/2^3=1.00$. For the FIR filter $h[n]=1$ on $0\le n\le7$ and step input $x[n]=6u[n]$, at $n=14$ the sum uses all eight taps, giving $6\times8=48$.
+Tome o sistema causal $h(t)=5e^{-2t}u(t)$ com entrada $x(t)=u(t-2)$. Em $T=5$, a janela causal decorrida é $T-t_d=3$, logo $y(5)=5(1-e^{-6})/2=2,5(1-0,002479)\approx2,49$. Para a resposta causal discreta $h[n]=8/2^n$ para $n\ge0$ e zero caso contrário, a entrada $\delta[n-2]$ produz em $n=5$ o valor $h[5-2]=8/2^3=1,00$. Para o filtro FIR $h[n]=1$ em $0\le n\le7$ e entrada degrau $x[n]=6u[n]$, em $n=14$ a soma usa todos os oito coeficientes, resultando em $6\times8=48$.
 
-## Counterexample
+## Contraexemplo
 
-The impulse response $h(t)=e^{t}u(-t)$ is supported entirely on negative time. It is noncausal: an impulse at $t=0$ produces a nonzero response at $t<0$. Its bilateral Laplace transform exists in a left-half-plane region of convergence, which shows why the region of convergence must be specified alongside a transform when causality matters.
+A resposta ao impulso $h(t)=e^{t}u(-t)$ tem suporte inteiramente em tempos negativos. Ela é não causal: um impulso em $t=0$ produz uma resposta não nula em $t<0$. Sua transformada de Laplace bilateral existe em uma região de convergência no semiplano esquerdo, o que mostra por que a região de convergência deve ser especificada junto com uma transformada quando a causalidade importa.
 
-### Common mistake
+### Erro comum
 
-Causality and stability are often conflated. A causal system can be unstable, as with $h(t)=e^{t}u(t)$, and a noncausal system can be stable, as with $h(t)=e^{-|t|}$. A second error is applying $h[t-t_d]$ when the system shift enters the convolution variable with the opposite sign; always check the support inequality directly.
+Causalidade e estabilidade são frequentemente confundidas. Um sistema causal pode ser instável, como em $h(t)=e^{t}u(t)$, e um sistema não causal pode ser estável, como em $h(t)=e^{-|t|}$. Um segundo erro é aplicar $h[t-t_d]$ quando o deslocamento do sistema entra na variável de convolução com o sinal oposto; verifique sempre a desigualdade de suporte diretamente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Unit impulse, unit step and sifting property and Linearity, time invariance and memory. It prepares BIBO stability and absolute summability and Bilateral Laplace transform and regions of convergence.
+Esta aula se apoia em Impulso unitário, degrau unitário e propriedade de peneiramento e em Linearidade, invariância no tempo e memória. Ela prepara Estabilidade BIBO e somabilidade absoluta e Transformada de Laplace bilateral e regiões de convergência.

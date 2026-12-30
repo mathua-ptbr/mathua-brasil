@@ -1,39 +1,39 @@
-# Linear-phase FIR digital filters
+# Filtros digitais FIR de fase linear
 
-Finite impulse response filters have finite length and can achieve exact linear phase when their taps are symmetric. Linear phase means constant group delay and no phase distortion of the passed waveform. Ideal low-pass impulse responses are sinc sequences whose truncation and windowing determine the practical tradeoff between transition width and ripple.
+Filtros de resposta ao impulso finita têm comprimento finito e podem atingir fase linear exata quando seus coeficientes são simétricos. Fase linear significa atraso de grupo constante e nenhuma distorção de fase da forma de onda transmitida. As respostas ao impulso ideais de passa-baixa são sequências sinc cujo truncamento e janelamento determinam o compromisso prático entre largura de transição e ondulação.
 
-## Definition
+## Definição
 
-An FIR filter of length $L$ has finite impulse response $h[0],\dots,h[L-1]$ and frequency response $H(e^{j\Omega})=\sum_{n=0}^{L-1}h[n]e^{-j\Omega n}$. It has linear phase when the taps satisfy symmetry $h[n]=h[L-1-n]$ or antisymmetry $h[n]=-h[L-1-n]$. A symmetric FIR has constant group delay $\tau=(L-1)/2$ samples. The ideal discrete-time low-pass impulse response with normalized cutoff $f_c$ in cycles per sample is $h_{\mathrm{ideal}}[n]=2f_c\,\mathrm{sinc}(2f_c(n-M))$ centered at $M$, with center tap $2f_c$. A uniform moving average of length $L$ sampled at $f_s$ has spectral nulls at nonzero multiples of $f_s/L$.
+Um filtro FIR de comprimento $L$ tem resposta ao impulso finita $h[0],\dots,h[L-1]$ e resposta em frequência $H(e^{j\Omega})=\sum_{n=0}^{L-1}h[n]e^{-j\Omega n}$. Ele tem fase linear quando os coeficientes satisfazem a simetria $h[n]=h[L-1-n]$ ou a antissimetria $h[n]=-h[L-1-n]$. Um FIR simétrico tem atraso de grupo constante $\tau=(L-1)/2$ amostras. A resposta ao impulso ideal de passa-baixa em tempo discreto com frequência de corte normalizada $f_c$ em ciclos por amostra é $h_{\mathrm{ideal}}[n]=2f_c\,\mathrm{sinc}(2f_c(n-M))$ centrada em $M$, com coeficiente central $2f_c$. Uma média móvel uniforme de comprimento $L$ amostrada em $f_s$ tem nulos espectrais em múltiplos não nulos de $f_s/L$.
 
-## Symmetry and constant group delay
+## Simetria e atraso de grupo constante
 
-When $h[n]=h[L-1-n]$, pairing each term $e^{-j\Omega n}$ with $e^{-j\Omega(L-1-n)}$ factors out $e^{-j\Omega(L-1)/2}$ and leaves a real trigonometric function. The phase is therefore linear with slope $-(L-1)/2$, and the group delay is $(L-1)/2$ samples at every frequency. Odd length gives an integer delay while even length gives a half-sample delay.
+Quando $h[n]=h[L-1-n]$, emparelhar cada termo $e^{-j\Omega n}$ com $e^{-j\Omega(L-1-n)}$ coloca $e^{-j\Omega(L-1)/2}$ em evidência e deixa uma função trigonométrica real. A fase é, portanto, linear com inclinação $-(L-1)/2$, e o atraso de grupo é $(L-1)/2$ amostras em todas as frequências. Comprimento ímpar dá um atraso inteiro, enquanto comprimento par dá um atraso de meia amostra.
 
-## Low-pass sinc center tap
+## Coeficiente central do sinc passa-baixa
 
-The ideal low-pass frequency response equals one on $|f|\le f_c$ and zero elsewhere in the fundamental frequency interval, where $f_c$ is measured in cycles per sample. Its inverse discrete-time Fourier transform is a sinc sequence with peak $2f_c$ at the center index. Truncating to a finite symmetric length leaves the center tap unchanged at $2f_c$ and determines the passband width of the windowed design.
+A resposta em frequência ideal de passa-baixa é igual a um em $|f|\le f_c$ e zero fora disso no intervalo fundamental de frequências, onde $f_c$ é medido em ciclos por amostra. Sua transformada inversa de Fourier em tempo discreto é uma sequência sinc com pico $2f_c$ no índice central. Truncar para um comprimento simétrico finito deixa o coeficiente central inalterado em $2f_c$ e determina a largura da faixa de passagem do projeto janelado.
 
-## Moving-average frequency nulls
+## Nulos de frequência da média móvel
 
-An $L$-tap moving average has all taps equal to $1/L$. Its magnitude is proportional to $|\sin(\pi L f/f_s)/\sin(\pi f/f_s)|$, which vanishes whenever $L f/f_s$ is a nonzero integer. The first positive spectral null is therefore at $f_s/L$. Longer averaging suppresses higher-frequency components more strongly but moves the first null lower, narrowing the passband.
+Uma média móvel de $L$ coeficientes tem todos os coeficientes iguais a $1/L$. Seu módulo é proporcional a $|\sin(\pi L f/f_s)/\sin(\pi f/f_s)|$, que se anula sempre que $L f/f_s$ é um inteiro não nulo. O primeiro nulo espectral positivo está, portanto, em $f_s/L$. Médias mais longas suprimem componentes de frequência mais alta com mais força, mas deslocam o primeiro nulo para baixo, estreitando a faixa de passagem.
 
-## Derivation
+## Dedução
 
-For symmetry, substitute $n'=L-1-n$ in the frequency-response sum and combine the paired exponentials into cosines: $e^{-j\Omega n}+e^{-j\Omega(L-1-n)}=2e^{-j\Omega(L-1)/2}\cos(\Omega(n-(L-1)/2))$. The common exponential is the entire phase factor, proving constant group delay. The ideal lowpass inverse transform integrates $e^{j\Omega n}$ over the passband, producing a sinc with peak width $2f_c$ at its center. For equal taps, summing the finite geometric series $\sum_{n=0}^{L-1}e^{-j\Omega n}$ gives a numerator sine with zeros when $L\Omega$ is a multiple of $2\pi$.
+Para a simetria, substitua $n'=L-1-n$ na soma da resposta em frequência e combine as exponenciais emparelhadas em cossenos: $e^{-j\Omega n}+e^{-j\Omega(L-1-n)}=2e^{-j\Omega(L-1)/2}\cos(\Omega(n-(L-1)/2))$. A exponencial comum é todo o fator de fase, o que prova o atraso de grupo constante. A transformada inversa ideal de passa-baixa integra $e^{j\Omega n}$ sobre a faixa de passagem, produzindo um sinc com largura de pico $2f_c$ em seu centro. Para coeficientes iguais, somar a série geométrica finita $\sum_{n=0}^{L-1}e^{-j\Omega n}$ dá um seno no numerador com zeros quando $L\Omega$ é múltiplo de $2\pi$.
 
-## Worked example
+## Exemplo resolvido
 
-A symmetric FIR of length 9 has group delay $(9-1)/2=4.00$ samples. An ideal low-pass with normalized cutoff $f_c=0.3$ cycles per sample has center tap $2\times0.3=0.60$. A 5-tap moving average sampled at 20 kHz has its first positive spectral null at $20/5=4.00$ kHz.
+Um FIR simétrico de comprimento 9 tem atraso de grupo $(9-1)/2=4,00$ amostras. Um passa-baixa ideal com frequência de corte normalizada $f_c=0,3$ ciclos por amostra tem coeficiente central $2\times0,3=0,60$. Uma média móvel de 5 coeficientes amostrada em 20 kHz tem seu primeiro nulo espectral positivo em $20/5=4,00$ kHz.
 
-## Counterexample
+## Contraexemplo
 
-An even-length symmetric FIR filter cannot implement a high-pass response because its frequency response at the Nyquist frequency $\Omega=\pi$ is forced to zero. For example the length-four symmetric taps $[1,2,2,1]$ give $H(e^{j\pi})=1-2+2-1=0$. More generally a Type II symmetric filter has a null at $\Omega=\pi$, so a high-pass design must use an odd length or a different symmetry class.
+Um filtro FIR simétrico de comprimento par não pode implementar uma resposta passa-alta porque sua resposta em frequência na frequência de Nyquist $\Omega=\pi$ é forçada a zero. Por exemplo, os coeficientes simétricos de comprimento quatro $[1,2,2,1]$ dão $H(e^{j\pi})=1-2+2-1=0$. De modo mais geral, um filtro simétrico do Tipo II tem um nulo em $\Omega=\pi$, então um projeto passa-alta deve usar comprimento ímpar ou uma classe de simetria diferente.
 
-### Common mistake
+### Erro comum
 
-The common error is to give the group delay of a length-$L$ linear-phase FIR as $L/2$ instead of $(L-1)/2$, off by half a sample. Another is to assume every FIR filter has linear phase; arbitrary tap values generally distort phase. Finally, cutoff frequency must be normalized consistently: cycles per sample versus radians per sample differ by $2\pi$.
+O erro comum é dar o atraso de grupo de um FIR de fase linear de comprimento $L$ como $L/2$ em vez de $(L-1)/2$, com diferença de meia amostra. Outro é supor que todo filtro FIR tem fase linear; valores de coeficientes arbitrários geralmente distorcem a fase. Por fim, a frequência de corte deve ser normalizada de forma consistente: ciclos por amostra e radianos por amostra diferem por $2\pi$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Finite windowing and spectral leakage and Z-transform and discrete regions of convergence. It prepares Decimation, interpolation and polyphase resampling and Minimum-phase and all-pass systems.
+Esta aula se baseia em Janelamento finito e vazamento espectral e em Transformada Z e regiões de convergência discretas. Ela prepara Decimação, interpolação e reamostragem polifásica e Sistemas de fase mínima e passa-tudo.

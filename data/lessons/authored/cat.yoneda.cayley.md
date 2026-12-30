@@ -1,41 +1,41 @@
-# Cayley embedding via Yoneda
+# Imersão de Cayley via Yoneda
 
-The classical Cayley theorem embeds every group into a symmetric group via left translation. Yoneda reveals this as a special case of the Yoneda embedding: a group viewed as a one-object category embeds into presheaves, which are group actions and the regular action gives the Cayley representation. This lesson states the Cayley embedding, counts its image and nonidentity elements and computes the index in a symmetric group.
+O teorema clássico de Cayley imerge todo grupo em um grupo simétrico por meio da translação à esquerda. Yoneda revela isso como um caso particular da imersão de Yoneda: um grupo visto como uma categoria com um único objeto imerge em pré-feixes, que são ações de grupo, e a ação regular fornece a representação de Cayley. Esta aula enuncia a imersão de Cayley, conta sua imagem e seus elementos não identidade e calcula o índice em um grupo simétrico.
 
-## Definition and notation
+## Definição e notação
 
-**Cayley's theorem.** Every group $G$ embeds into the symmetric group $\operatorname{Sym}(G)$ of all permutations of its underlying set by sending $g$ to the left translation $L_g(h)=gh$.
+**Teorema de Cayley.** Todo grupo $G$ imerge no grupo simétrico $\operatorname{Sym}(G)$ de todas as permutações de seu conjunto subjacente, enviando $g$ na translação à esquerda $L_g(h)=gh$.
 
-## Cayley embedding by Yoneda
+## Imersão de Cayley por Yoneda
 
-View a group $G$ as a one-object category. Its Yoneda embedding sends the unique object to the representable presheaf, which is the regular left $G$-action on the underlying set of $G$. For a finite group $G$ obtained as the direct product of cyclic groups of orders $a$ and $b$, the group has $ab$ elements, so the image subgroup of $\operatorname{Sym}(G)$ consists of $ab$ permutations.
+Considere um grupo $G$ como uma categoria com um único objeto. Sua imersão de Yoneda envia o único objeto ao pré-feixe representável, que é a ação regular à esquerda de $G$ sobre o conjunto subjacente de $G$. Para um grupo finito $G$ obtido como o produto direto de grupos cíclicos de ordens $a$ e $b$, o grupo tem $ab$ elementos, de modo que o subgrupo imagem de $\operatorname{Sym}(G)$ consiste em $ab$ permutações.
 
-## Image and nonidentity elements
+## Imagem e elementos não identidade
 
-The map $g\mapsto L_g$ is injective because $L_g(1)=g$, so the image subgroup has exactly as many elements as $G$. In the direct product of cyclic groups of orders $a$ and $b$ this gives $ab$ image elements, of which $ab-1$ are nonidentity permutations. The identity corresponds to the identity element of $G$, which acts trivially on the underlying set.
+A aplicação $g\mapsto L_g$ é injetora porque $L_g(1)=g$, então o subgrupo imagem tem exatamente tantos elementos quanto $G$. No produto direto de grupos cíclicos de ordens $a$ e $b$, isso dá $ab$ elementos na imagem, dos quais $ab-1$ são permutações não identidade. A identidade corresponde ao elemento neutro de $G$, que age trivialmente sobre o conjunto subjacente.
 
-## Cosets of the Cayley image
+## Classes laterais da imagem de Cayley
 
-Since the Cayley image is a subgroup of $\operatorname{Sym}(G)$ of order $|G|$ and $|\operatorname{Sym}(G)|=|G|!$, Lagrange's theorem gives the index as $|G|!/|G|=(|G|-1)!$. For a group of order $g$, the number of left cosets of the Cayley image subgroup in $\operatorname{Sym}(G)$ is therefore $(g-1)!$.
+Como a imagem de Cayley é um subgrupo de $\operatorname{Sym}(G)$ de ordem $|G|$ e $|\operatorname{Sym}(G)|=|G|!$, o teorema de Lagrange dá o índice como $|G|!/|G|=(|G|-1)!$. Para um grupo de ordem $g$, o número de classes laterais à esquerda do subgrupo imagem de Cayley em $\operatorname{Sym}(G)$ é, portanto, $(g-1)!$.
 
-## Theorem and proof sketch
+## Teorema e esboço da demonstração
 
-**Theorem (Cayley).** The map $g\mapsto L_g$ is an injective group homomorphism from $G$ into $\operatorname{Sym}(G)$.
+**Teorema (Cayley).** A aplicação $g\mapsto L_g$ é um homomorfismo de grupos injetor de $G$ em $\operatorname{Sym}(G)$.
 
-- Proof. For $g,h,k\in G$, $L_g(L_h(k))=g(hk)=(gh)k=L_{gh}(k)$ by associativity, so $L_g\circ L_h=L_{gh}$. The identity element acts as the identity permutation because $1\cdot k=k$. The inverse of $L_g$ is $L_{g^{-1}}$, so each $L_g$ is a permutation. If $L_g=L_h$, then evaluating at 1 gives $g=h$, so the homomorphism is injective and its image has $|G|$ elements.
+- Demonstração. Para $g,h,k\in G$, $L_g(L_h(k))=g(hk)=(gh)k=L_{gh}(k)$ pela associatividade, logo $L_g\circ L_h=L_{gh}$. O elemento neutro age como a permutação identidade porque $1\cdot k=k$. O inverso de $L_g$ é $L_{g^{-1}}$, então cada $L_g$ é uma permutação. Se $L_g=L_h$, então avaliando em 1 obtemos $g=h$, logo o homomorfismo é injetor e sua imagem tem $|G|$ elementos.
 
-## Worked example
+## Exemplo resolvido
 
-Let $G$ be the direct product of cyclic groups of orders 2 and 3, so $|G|=6$. The Cayley image in $\operatorname{Sym}(G)$ has 6 permutations, of which 5 are nonidentity. The symmetric group has order $6!=720$, so the subgroup has index $720/6=120=(6-1)!$.
+Seja $G$ o produto direto de grupos cíclicos de ordens 2 e 3, de modo que $|G|=6$. A imagem de Cayley em $\operatorname{Sym}(G)$ tem 6 permutações, das quais 5 são não identidade. O grupo simétrico tem ordem $6!=720$, então o subgrupo tem índice $720/6=120=(6-1)!$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The Cayley embedding uses left translations, not arbitrary permutations. Not every permutation of the underlying set of $G$ is a left translation: for the cyclic group $C_3=\{0,1,2\}$, the transposition swapping 1 and 2 while fixing 0 is not any translation $x\mapsto x+g$. So the image is a proper subgroup of the symmetric group when $|G|\ge3$.
+A imersão de Cayley usa translações à esquerda, não permutações arbitrárias. Nem toda permutação do conjunto subjacente de $G$ é uma translação à esquerda: para o grupo cíclico $C_3=\{0,1,2\}$, a transposição que troca 1 e 2 e fixa 0 não é nenhuma translação $x\mapsto x+g$. Assim, a imagem é um subgrupo próprio do grupo simétrico quando $|G|\ge3$.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to count the image of the Cayley embedding as the order of the symmetric group rather than the order of $G$. The embedding is injective, so the image has exactly $|G|$ elements, while $|\operatorname{Sym}(G)|=|G|!$. Confusing these leads to incorrect counts of cosets and nonidentity elements.
+Um erro comum é contar a imagem da imersão de Cayley como a ordem do grupo simétrico em vez da ordem de $G$. A imersão é injetora, então a imagem tem exatamente $|G|$ elementos, enquanto $|\operatorname{Sym}(G)|=|G|!$. Confundir esses valores leva a contagens incorretas de classes laterais e de elementos não identidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the Yoneda embedding and group actions. It leads to group actions as presheaves on one-object categories, the Yoneda lemma for groups and representations of groups on sets.
+Esta aula se apoia na imersão de Yoneda e em ações de grupo. Ela conduz às ações de grupo como pré-feixes em categorias com um único objeto, ao lema de Yoneda para grupos e às representações de grupos sobre conjuntos.

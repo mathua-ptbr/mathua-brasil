@@ -1,25 +1,25 @@
-# Noetherian Rings
+# Anéis Noetherianos
 
-**Noetherian ring:** Every ascending chain of ideals stabilizes, equivalently, every ideal is finitely generated. Noetherian means ideal theory stays finite: no infinite strictly-growing towers.
+**Anel noetheriano:** Toda cadeia ascendente de ideais estaciona; equivalentemente, todo ideal é finitamente gerado. Noetheriano significa que a teoria dos ideais permanece finita: não há torres infinitas estritamente crescentes.
 
-## Worked: the failing chain in k[x_1, x_2, ...]
+## Resolvido: a cadeia que falha em k[x_1, x_2, ...]
 
-Build $(x_1) \subset (x_1, x_2) \subset (x_1, x_2, x_3) \subset \cdots$:
-1. Each step adds a fresh variable no earlier ideal contains: $x_{n+1} \notin (x_1, \dots, x_n)$.
-2. So every inclusion is strict, forever.
-3. Hence $k[x_1, x_2, \dots]$ is not Noetherian, infinitely many variables defeat finiteness.
+Construa $(x_1) \subset (x_1, x_2) \subset (x_1, x_2, x_3) \subset \cdots$:
+1. Cada passo acrescenta uma variável nova que nenhum ideal anterior contém: $x_{n+1} \notin (x_1, \dots, x_n)$.
+2. Logo, toda inclusão é estrita, para sempre.
+3. Portanto, $k[x_1, x_2, \dots]$ não é noetheriano; infinitas variáveis derrotam a finitude.
 
-So non-Noetherian means a concrete infinite tower exists, not an abstract failure.
+Assim, não noetheriano significa que existe uma torre infinita concreta, e não uma falha abstrata.
 
-## Worked: (6, 10) = (2) in Z
+## Resolvido: (6, 10) = (2) em Z
 
-Find one generator for the ideal $(6, 10)$:
-1. Any common divisor story: $d$ generates iff $d = \gcd(6, 10)$.
-2. $\gcd(6, 10) = 2$: indeed $6 = 2 \cdot 3$ and $10 = 2 \cdot 5$, and $2 = 10 - 6$ lies in the ideal.
-3. So $(6, 10) = (2)$: principal, as Noetherian (here PID) structure demands.
+Encontre um gerador para o ideal $(6, 10)$:
+1. Qualquer história de divisor comum: $d$ gera se, e somente se, $d = \gcd(6, 10)$.
+2. $\gcd(6, 10) = 2$: de fato, $6 = 2 \cdot 3$ e $10 = 2 \cdot 5$, e $2 = 10 - 6$ está no ideal.
+3. Portanto, $(6, 10) = (2)$: principal, como exige a estrutura noetheriana (aqui, DIP).
 
-So in a PID every multi-generator ideal collapses to a gcd computation.
+Assim, em um DIP todo ideal com vários geradores se reduz a um cálculo de MDC.
 
-## Hilbert basis
+## Base de Hilbert
 
-$R$ Noetherian implies $R[x]$ Noetherian: adjoining one variable preserves finiteness. By induction, $k[x_1, \dots, x_n]$ is Noetherian for finite $n$, only infinitely many variables break it.
+$R$ noetheriano implica $R[x]$ noetheriano: acrescentar uma variável preserva a finitude. Por indução, $k[x_1, \dots, x_n]$ é noetheriano para $n$ finito; apenas infinitas variáveis o quebram.

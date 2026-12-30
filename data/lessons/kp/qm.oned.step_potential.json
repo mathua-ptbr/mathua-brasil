@@ -1,29 +1,29 @@
 [
   {
-    "label": "Above-step reflection and transmission (E > V_0)",
-    "section": "Above-step reflection and transmission ($E > V_0$)",
+    "label": "Reflexão e transmissão acima do degrau (E > V_0)",
+    "section": "Reflexão e transmissão acima do degrau ($E > V_0$)",
     "subgoals": [
-      "Compute wavenumber ratio k_2/k_1 = sqrt((E - V_0)/E) for an upward or downward potential step",
-      "Calculate reflection probability R = ((k_1 - k_2)/(k_1 + k_2))^2 and transmission probability T = 4 k_1 k_2 / (k_1 + k_2)^2",
-      "Solve for incident energy E or step height V_0 given a target reflection coefficient R"
+      "Calcular a razão dos números de onda k_2/k_1 = sqrt((E - V_0)/E) para um degrau de potencial ascendente ou descendente",
+      "Calcular a probabilidade de reflexão R = ((k_1 - k_2)/(k_1 + k_2))^2 e a probabilidade de transmissão T = 4 k_1 k_2 / (k_1 + k_2)^2",
+      "Determinar a energia incidente E ou a altura do degrau V_0 dado um coeficiente de reflexão R desejado"
     ]
   },
   {
-    "label": "Flux conservation and velocity-ratio factor",
-    "section": "Flux conservation and velocity-ratio factor",
+    "label": "Conservação de fluxo e fator de razão de velocidades",
+    "section": "Conservação de fluxo e fator de razão de velocidades",
     "subgoals": [
-      "Compute transmitted wave amplitude t = 2 k_1 / (k_1 + k_2) and convert |t|^2 to probability flux T = (k_2/k_1)|t|^2",
-      "Verify flux conservation R + T = 1 across both upward (V_0 > 0) and downward (V_0 < 0) steps",
-      "Explain why quantum reflection occurs even at a sudden drop in potential energy"
+      "Calcular a amplitude da onda transmitida t = 2 k_1 / (k_1 + k_2) e converter |t|^2 em fluxo de probabilidade T = (k_2/k_1)|t|^2",
+      "Verificar a conservação de fluxo R + T = 1 tanto para degraus ascendentes (V_0 > 0) quanto descendentes (V_0 < 0)",
+      "Explicar por que ocorre reflexão quântica mesmo em uma queda súbita de energia potencial"
     ]
   },
   {
-    "label": "Below-step total reflection and evanescent penetration (E < V_0)",
-    "section": "Below-step total reflection and evanescent penetration ($E < V_0$)",
+    "label": "Reflexão total abaixo do degrau e penetração evanescente (E < V_0)",
+    "section": "Reflexão total abaixo do degrau e penetração evanescente ($E < V_0$)",
     "subgoals": [
-      "Calculate evanescent decay constant kappa = sqrt(2m(V_0 - E))/hbar and probability penetration depth 1/(2 kappa)",
-      "Compute the probability density attenuation factor exp(-2 kappa x) inside a classically forbidden step",
-      "Evaluate the reflected-wave phase shift delta = -2 arctan(kappa / k_1) when R = 1"
+      "Calcular a constante de decaimento evanescente kappa = sqrt(2m(V_0 - E))/hbar e a profundidade de penetração de probabilidade 1/(2 kappa)",
+      "Calcular o fator de atenuação da densidade de probabilidade exp(-2 kappa x) dentro de um degrau classicamente proibido",
+      "Determinar a defasagem da onda refletida delta = -2 arctan(kappa / k_1) quando R = 1"
     ]
   }
 ]

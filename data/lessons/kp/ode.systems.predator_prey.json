@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two coupled populations",
-    "section": "Two coupled populations",
+    "label": "Duas populações acopladas",
+    "section": "Duas populações acopladas",
     "subgoals": [
-      "Read the prey and predator terms",
-      "Set x' = 0 for y = a/b",
-      "Set y' = 0 for x = c/d"
+      "Interpretar os termos de presa e predador",
+      "Fazer x' = 0 para y = a/b",
+      "Fazer y' = 0 para x = c/d"
     ]
   },
   {
-    "label": "Worked: the nonzero equilibrium",
-    "section": "Worked: the nonzero equilibrium",
+    "label": "Resolvido: o equilíbrio não nulo",
+    "section": "Resolvido: o equilíbrio não nulo",
     "subgoals": [
-      "Take a=2, b=1, c=3, d=1",
-      "Compute x = 3",
-      "Compute y = 2"
+      "Tomar a=2, b=1, c=3, d=1",
+      "Calcular x = 3",
+      "Calcular y = 2"
     ]
   },
   {
-    "label": "Cycles and linearization",
-    "section": "Cycles and linearization",
+    "label": "Ciclos e linearização",
+    "section": "Ciclos e linearização",
     "subgoals": [
-      "Linearize at the equilibrium",
-      "Find purely imaginary eigenvalues",
-      "Use the conserved quantity for closed orbits"
+      "Linearizar no equilíbrio",
+      "Encontrar autovalores puramente imaginários",
+      "Usar a quantidade conservada para órbitas fechadas"
     ]
   }
 ]

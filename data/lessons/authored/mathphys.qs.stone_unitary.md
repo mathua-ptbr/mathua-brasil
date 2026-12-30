@@ -1,56 +1,56 @@
-# Stone's theorem and strongly continuous unitary groups
+# Teorema de Stone e grupos unitários fortemente contínuos
 
-Quantum time evolution must preserve inner products (so transition probabilities stay constant), compose smoothly in time ($U(t+s) = U(t)U(s)$) and move states continuously in Hilbert-space norm rather than jumping discontinuously. Stone's theorem establishes an exact bijection between such strongly continuous one-parameter unitary groups $U(t)$ and densely defined self-adjoint generators $H$ via $U(t) = e^{-itH/\hbar}$. This theorem explains why the Schrodinger equation exists precisely when the Hamiltonian is self-adjoint and why conserved symmetry generators must be self-adjoint operators.
+A evolução temporal quântica deve preservar produtos internos (para que as probabilidades de transição permaneçam constantes), compor-se suavemente no tempo ($U(t+s) = U(t)U(s)$) e mover os estados continuamente na norma do espaço de Hilbert, em vez de saltar descontinuamente. O teorema de Stone estabelece uma bijeção exata entre tais grupos unitários de um parâmetro fortemente contínuos $U(t)$ e geradores autoadjuntos densamente definidos $H$ por meio de $U(t) = e^{-itH/\hbar}$. Esse teorema explica por que a equação de Schrödinger existe precisamente quando o hamiltoniano é autoadjunto e por que os geradores de simetria conservados devem ser operadores autoadjuntos.
 
-## Strong continuity versus norm continuity
+## Continuidade forte versus continuidade na norma
 
-A one-parameter unitary group $\{U(t)\}_{t \in \mathbb{R}}$ on $\mathcal{H}$ satisfies $U(0) = I$, $U(t+s) = U(t)U(s)$ and $U(t)^{*} = U(t)^{-1} = U(-t)$. It is **strongly continuous** if $\lim_{t \to 0} \|U(t)\psi - \psi\| = 0$ for every $\psi \in \mathcal{H}$. Strong continuity is strictly weaker than operator-norm continuity $\lim_{t \to 0}\|U(t) - I\| = 0$: translations $(U(t)\psi)(x) = \psi(x - t)$ on $L^2(\mathbb{R})$ are strongly continuous yet satisfy $\|U(t) - I\| = 2$ for every $t \neq 0$. Norm continuity occurs if and only if the generator $H$ is bounded.
+Um grupo unitário de um parâmetro $\{U(t)\}_{t \in \mathbb{R}}$ em $\mathcal{H}$ satisfaz $U(0) = I$, $U(t+s) = U(t)U(s)$ e $U(t)^{*} = U(t)^{-1} = U(-t)$. Ele é **fortemente contínuo** se $\lim_{t \to 0} \|U(t)\psi - \psi\| = 0$ para todo $\psi \in \mathcal{H}$. A continuidade forte é estritamente mais fraca que a continuidade na norma de operadores $\lim_{t \to 0}\|U(t) - I\| = 0$: as translações $(U(t)\psi)(x) = \psi(x - t)$ em $L^2(\mathbb{R})$ são fortemente contínuas, mas satisfazem $\|U(t) - I\| = 2$ para todo $t \neq 0$. A continuidade na norma ocorre se e somente se o gerador $H$ é limitado.
 
-## Infinitesimal generator and spectral representation
+## Gerador infinitesimal e representação espectral
 
-Given a self-adjoint operator $H = \int_{\mathbb{R}} \lambda\,dE_H(\lambda)$, the functional calculus defines $U(t) = e^{-itH} = \int_{\mathbb{R}} e^{-it\lambda}\,dE_H(\lambda)$ (in units $\hbar = 1$). Because $|e^{-it\lambda}| = 1$, $U(t)$ is unitary; dominated convergence in the spectral measure $\mu_\psi(\Delta) = \|E_H(\Delta)\psi\|^2$ guarantees $\|U(t)\psi - \psi\|^2 = \int |e^{-it\lambda} - 1|^2\,d\mu_\psi(\lambda) \to 0$ as $t \to 0$. Conversely, Stone's theorem recovers $H$ as the infinitesimal generator $H\psi = i\lim_{t \to 0} \frac{U(t)\psi - \psi}{t}$ on the exact domain $\mathcal{D}(H)$ where this strong limit exists.
+Dado um operador autoadjunto $H = \int_{\mathbb{R}} \lambda\,dE_H(\lambda)$, o cálculo funcional define $U(t) = e^{-itH} = \int_{\mathbb{R}} e^{-it\lambda}\,dE_H(\lambda)$ (em unidades $\hbar = 1$). Como $|e^{-it\lambda}| = 1$, $U(t)$ é unitário; a convergência dominada na medida espectral $\mu_\psi(\Delta) = \|E_H(\Delta)\psi\|^2$ garante $\|U(t)\psi - \psi\|^2 = \int |e^{-it\lambda} - 1|^2\,d\mu_\psi(\lambda) \to 0$ quando $t \to 0$. Reciprocamente, o teorema de Stone recupera $H$ como o gerador infinitesimal $H\psi = i\lim_{t \to 0} \frac{U(t)\psi - \psi}{t}$ no domínio exato $\mathcal{D}(H)$ onde esse limite forte existe.
 
-## Dynamics on the generator domain and conservation laws
+## Dinâmica no domínio do gerador e leis de conservação
 
-For every $\psi_0 \in \mathcal{D}(H)$, the trajectory $\psi(t) = U(t)\psi_0$ stays in $\mathcal{D}(H)$ for all $t \in \mathbb{R}$ and solves the abstract Schrodinger equation $i\frac{d}{dt}\psi(t) = H\psi(t)$ in norm. Moreover, a bounded operator $B$ commutes with the unitary group ($U(t)B = BU(t)$ for all $t$) if and only if $B$ commutes with every spectral projection $E_H(\Delta)$, providing the rigorous quantum Noether correspondence between unitary symmetries and conserved observables.
+Para todo $\psi_0 \in \mathcal{D}(H)$, a trajetória $\psi(t) = U(t)\psi_0$ permanece em $\mathcal{D}(H)$ para todo $t \in \mathbb{R}$ e resolve a equação de Schrödinger abstrata $i\frac{d}{dt}\psi(t) = H\psi(t)$ na norma. Além disso, um operador limitado $B$ comuta com o grupo unitário ($U(t)B = BU(t)$ para todo $t$) se e somente se $B$ comuta com toda projeção espectral $E_H(\Delta)$, fornecendo a correspondência quântica rigorosa de Noether entre simetrias unitárias e observáveis conservados.
 
-## Definition
+## Definição
 
-A family $\{U(t)\}_{t \in \mathbb{R}}$ of unitary operators on a Hilbert space $\mathcal{H}$ is a **strongly continuous one-parameter unitary group** if:
-1. $U(0) = I$ and $U(t + s) = U(t)U(s)$ for all $t, s \in \mathbb{R}$;
-2. $\lim_{t \to 0} \|U(t)\psi - \psi\| = 0$ for every $\psi \in \mathcal{H}$.
+Uma família $\{U(t)\}_{t \in \mathbb{R}}$ de operadores unitários em um espaço de Hilbert $\mathcal{H}$ é um **grupo unitário de um parâmetro fortemente contínuo** se:
+1. $U(0) = I$ e $U(t + s) = U(t)U(s)$ para todos $t, s \in \mathbb{R}$;
+2. $\lim_{t \to 0} \|U(t)\psi - \psi\| = 0$ para todo $\psi \in \mathcal{H}$.
 
-Its **infinitesimal generator** (in units $\hbar = 1$) is the linear operator $H$ with domain
-$$\mathcal{D}(H) = \left\{\psi \in \mathcal{H} : \lim_{t \to 0} \frac{U(t)\psi - \psi}{t} \text{ exists in }\mathcal{H}\right\}, \qquad H\psi = i\lim_{t \to 0} \frac{U(t)\psi - \psi}{t}.$$
+Seu **gerador infinitesimal** (em unidades $\hbar = 1$) é o operador linear $H$ com domínio
+$$\mathcal{D}(H) = \left\{\psi \in \mathcal{H} : \lim_{t \to 0} \frac{U(t)\psi - \psi}{t} \text{ existe em }\mathcal{H}\right\}, \qquad H\psi = i\lim_{t \to 0} \frac{U(t)\psi - \psi}{t}.$$
 
-## Theorem
+## Teorema
 
-**Stone's Theorem.** Let $\{U(t)\}_{t \in \mathbb{R}}$ be a strongly continuous one-parameter unitary group on $\mathcal{H}$. Then its infinitesimal generator $H$ is densely defined and self-adjoint on $\mathcal{D}(H)$, and $U(t) = e^{-itH}$ for all $t \in \mathbb{R}$. Conversely, every self-adjoint operator $H$ generates a unique strongly continuous unitary group $U(t) = e^{-itH}$.
+**Teorema de Stone.** Seja $\{U(t)\}_{t \in \mathbb{R}}$ um grupo unitário de um parâmetro fortemente contínuo em $\mathcal{H}$. Então seu gerador infinitesimal $H$ é densamente definido e autoadjunto em $\mathcal{D}(H)$, e $U(t) = e^{-itH}$ para todo $t \in \mathbb{R}$. Reciprocamente, todo operador autoadjunto $H$ gera um único grupo unitário fortemente contínuo $U(t) = e^{-itH}$.
 
-## Proof
+## Demonstração
 
-We prove the essential direction from a strongly continuous group $U(t)$ to self-adjointness of $H$. First construct a dense subspace inside $\mathcal{D}(H)$ by mollifying vectors against compactly supported smooth test functions $f \in C_c^{\infty}(\mathbb{R})$: define $\psi_f = \int_{\mathbb{R}} f(s) U(s)\psi\,ds$ (Bochner integral, well-defined by strong continuity of $s \mapsto U(s)\psi$). Changing variables $u = s + t$ gives
+Provamos a direção essencial, de um grupo fortemente contínuo $U(t)$ para a autoadjunção de $H$. Primeiro construímos um subespaço denso dentro de $\mathcal{D}(H)$ suavizando vetores contra funções de teste suaves de suporte compacto $f \in C_c^{\infty}(\mathbb{R})$: defina $\psi_f = \int_{\mathbb{R}} f(s) U(s)\psi\,ds$ (integral de Bochner, bem definida pela continuidade forte de $s \mapsto U(s)\psi$). Mudando as variáveis $u = s + t$, obtemos
 $$\frac{U(t)\psi_f - \psi_f}{t} = \int_{\mathbb{R}} \frac{f(u - t) - f(u)}{t} U(u)\psi\,du \xrightarrow{t \to 0} -\int_{\mathbb{R}} f'(u) U(u)\psi\,du$$
-in norm. Hence $\psi_f \in \mathcal{D}(H)$ with $H\psi_f = -i\psi_{f'}$. Choosing an approximate identity $f_n \to \delta_0$ shows $\psi_{f_n} \to \psi$, so $\mathcal{D}(H)$ is dense in $\mathcal{H}$.
+na norma. Logo $\psi_f \in \mathcal{D}(H)$ com $H\psi_f = -i\psi_{f'}$. Escolhendo uma identidade aproximada $f_n \to \delta_0$, mostra-se que $\psi_{f_n} \to \psi$, de modo que $\mathcal{D}(H)$ é denso em $\mathcal{H}$.
 
-Next, $H$ is symmetric: for $\phi, \psi \in \mathcal{D}(H)$, using unitarity $\langle U(t)\phi, \psi \rangle = \langle \phi, U(-t)\psi \rangle$,
+Em seguida, $H$ é simétrico: para $\phi, \psi \in \mathcal{D}(H)$, usando a unitariedade $\langle U(t)\phi, \psi \rangle = \langle \phi, U(-t)\psi \rangle$,
 $$\langle H\phi, \psi \rangle = -i\lim_{t \to 0}\left\langle \frac{U(t)\phi - \phi}{t}, \psi \right\rangle = i\lim_{t \to 0}\left\langle \phi, \frac{U(-t)\psi - \psi}{-t} \right\rangle = \langle \phi, H\psi \rangle.$$
-To prove $H = H^{*}$, show $\ker(H^{*} \mp iI) = \{0\}$. Suppose $H^{*}\phi = i\phi$. Then for any $\psi \in \mathcal{D}(H)$, $g(t) = \langle \phi, U(t)\psi \rangle$ satisfies $g'(t) = \langle \phi, -iH U(t)\psi \rangle = -i\langle H^{*}\phi, U(t)\psi \rangle = -i\langle i\phi, U(t)\psi \rangle = -g(t)$ (with physics convention antilinear in the first argument, $\langle i\phi, \cdot \rangle = -i\langle \phi, \cdot \rangle$, giving $g'(t) = -g(t)$ or $+g(t)$). Solving gives $g(t) = g(0)e^{\pm t}$. Yet $|g(t)| \le \|\phi\|\,\|U(t)\psi\| = \|\phi\|\,\|\psi\|$ is bounded for all $t \in \mathbb{R}$, forcing $g(0) = \langle \phi, \psi \rangle = 0$ for all $\psi \in \mathcal{D}(H)$. By density, $\phi = 0$. The same argument rules out $H^{*}\phi = -i\phi$, so $H$ is self-adjoint by the basic criterion for self-adjointness.
+Para provar $H = H^{*}$, mostramos que $\ker(H^{*} \mp iI) = \{0\}$. Suponha $H^{*}\phi = i\phi$. Então, para qualquer $\psi \in \mathcal{D}(H)$, $g(t) = \langle \phi, U(t)\psi \rangle$ satisfaz $g'(t) = \langle \phi, -iH U(t)\psi \rangle = -i\langle H^{*}\phi, U(t)\psi \rangle = -i\langle i\phi, U(t)\psi \rangle = -g(t)$ (com a convenção da física antilinear no primeiro argumento, $\langle i\phi, \cdot \rangle = -i\langle \phi, \cdot \rangle$, dando $g'(t) = -g(t)$ ou $+g(t)$). Resolvendo, obtemos $g(t) = g(0)e^{\pm t}$. No entanto, $|g(t)| \le \|\phi\|\,\|U(t)\psi\| = \|\phi\|\,\|\psi\|$ é limitado para todo $t \in \mathbb{R}$, forçando $g(0) = \langle \phi, \psi \rangle = 0$ para todo $\psi \in \mathcal{D}(H)$. Por densidade, $\phi = 0$. O mesmo argumento descarta $H^{*}\phi = -i\phi$, de modo que $H$ é autoadjunto pelo critério básico de autoadjunção.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a two-state system with $\hbar = 1$ and Hamiltonian $H = \operatorname{diag}(E_1, E_2)$ where $E_1 = 2$ and $E_2 = 6$, evolving the normalized state $\psi_0 = \frac{1}{\sqrt{5}}(1, 2)^{T}$. Under Stone's unitary group $U(t) = e^{-itH} = \operatorname{diag}(e^{-2it}, e^{-6it})$, the survival probability (fidelity) at time $t$ is
+Considere um sistema de dois estados com $\hbar = 1$ e hamiltoniano $H = \operatorname{diag}(E_1, E_2)$ onde $E_1 = 2$ e $E_2 = 6$, evoluindo o estado normalizado $\psi_0 = \frac{1}{\sqrt{5}}(1, 2)^{T}$. Sob o grupo unitário de Stone $U(t) = e^{-itH} = \operatorname{diag}(e^{-2it}, e^{-6it})$, a probabilidade de sobrevivência (fidelidade) no tempo $t$ é
 $$P(t) = |\langle \psi_0, U(t)\psi_0 \rangle|^2 = \left|\frac{1}{5}e^{-2it} + \frac{4}{5}e^{-6it}\right|^2 = \frac{1 + 16 + 8\cos(4t)}{25} = \frac{17 + 8\cos(4t)}{25}.$$
-At $t = \pi/4$, $\cos(\pi) = -1$, yielding $P(\pi/4) = \frac{17 - 8}{25} = \frac{9}{25} = 0.36$; the first exact revival $P(T) = 1$ occurs at $T = 2\pi/(E_2 - E_1) = \pi/2$.
+Em $t = \pi/4$, $\cos(\pi) = -1$, resultando em $P(\pi/4) = \frac{17 - 8}{25} = \frac{9}{25} = 0,36$; o primeiro revival exato $P(T) = 1$ ocorre em $T = 2\pi/(E_2 - E_1) = \pi/2$.
 
-## Counterexample
+## Contraexemplo
 
-Weakening strong continuity breaks Stone's theorem. Let $\mathcal{H} = L^2(\mathbb{R})$ and define $U(t) = e^{i f(t)} I$ where $f \colon \mathbb{R} \to \mathbb{R}$ is a discontinuous additive Hamel-basis function ($f(t+s) = f(t) + f(s)$, non-measurable). Then $U(t)$ is unitary and obeys $U(t+s) = U(t)U(s)$ with $U(0) = I$, yet $t \mapsto U(t)\psi$ is discontinuous at $t = 0$ for every $\psi \neq 0$, so $U(t)$ has no infinitesimal generator. Likewise, dropping unitarity allows semigroups $T(t) = e^{-tA}$ ($t \ge 0$) that do not extend backwards in time to bounded operators when $A$ is unbounded above.
+Enfraquecer a continuidade forte quebra o teorema de Stone. Seja $\mathcal{H} = L^2(\mathbb{R})$ e defina $U(t) = e^{i f(t)} I$ onde $f \colon \mathbb{R} \to \mathbb{R}$ é uma função aditiva descontínua de base de Hamel ($f(t+s) = f(t) + f(s)$, não mensurável). Então $U(t)$ é unitário e obedece $U(t+s) = U(t)U(s)$ com $U(0) = I$, mas $t \mapsto U(t)\psi$ é descontínua em $t = 0$ para todo $\psi \neq 0$, de modo que $U(t)$ não tem gerador infinitesimal. Da mesma forma, abandonar a unitariedade permite semigrupos $T(t) = e^{-tA}$ ($t \ge 0$) que não se estendem para trás no tempo a operadores limitados quando $A$ é ilimitado superiormente.
 
-### Common mistake
+### Erro comum
 
-Learners often write $U(t) = \sum_{n=0}^{\infty} \frac{(-itH)^n}{n!}$ as a norm-convergent power series for unbounded Hamiltonians such as $H = -\Delta + V$. That power series diverges on generic states in $L^2(\mathbb{R}^d)$ because $\mathcal{D}(H^n)$ shrinks as $n$ grows; the exponential $e^{-itH}$ must be constructed via the spectral theorem (or Hille-Yosida resolvent limits), not by naive Taylor expansion.
+Os estudantes frequentemente escrevem $U(t) = \sum_{n=0}^{\infty} \frac{(-itH)^n}{n!}$ como uma série de potências convergente na norma para hamiltonianos ilimitados como $H = -\Delta + V$. Essa série de potências diverge em estados genéricos em $L^2(\mathbb{R}^d)$ porque $\mathcal{D}(H^n)$ encolhe à medida que $n$ cresce; a exponencial $e^{-itH}$ deve ser construída via o teorema espectral (ou limites de resolvente de Hille-Yosida), e não por expansão ingênua de Taylor.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Stone's theorem and Unitary time evolution and Heisenberg picture. It provides the foundation for Scattering theory, Moller wave operators and S-matrix and Wiener measure and the Feynman-Kac formula.
+Esta aula se baseia no Teorema de Stone e na Evolução temporal unitária e no quadro de Heisenberg. Ela fornece a base para a Teoria de espalhamento, operadores de onda de Møller e matriz S e a medida de Wiener e a fórmula de Feynman-Kac.

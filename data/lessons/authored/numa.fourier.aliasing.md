@@ -1,27 +1,27 @@
 # Aliasing
 
-Aliasing occurs when a signal is sampled too slowly. High frequencies then appear as lower frequencies in the sampled data.
+O aliasing ocorre quando um sinal é amostrado de forma lenta demais. As frequências altas passam, então, a aparecer como frequências mais baixas nos dados amostrados.
 
-## The Nyquist limit
+## O limite de Nyquist
 
-The Nyquist frequency is half the sampling rate. Frequencies above it cannot be represented unambiguously.
+A frequência de Nyquist é metade da taxa de amostragem. Frequências acima dela não podem ser representadas de forma inequívoca.
 
-To avoid aliasing, sample faster than twice the highest frequency in the signal.
+Para evitar o aliasing, amostre mais rápido que o dobro da maior frequência do sinal.
 
-The limit is a property of the sampling process, not of the reconstruction algorithm.
+O limite é uma propriedade do processo de amostragem, não do algoritmo de reconstrução.
 
-## Folding frequencies
+## Frequências dobradas
 
-A frequency \(f\) sampled at \(f_s\) appears at \(|f-kf_s|\) for an integer \(k\) that brings it below Nyquist.
+Uma frequência \(f\) amostrada a \(f_s\) aparece em \(|f-kf_s|\) para um número inteiro \(k\) que a traga para baixo da frequência de Nyquist.
 
-The alias is not a physical lower frequency. It is the same samples interpreted at a different frequency.
+O alias não é uma frequência física mais baixa. São as mesmas amostras interpretadas a uma frequência diferente.
 
-Two different frequencies can produce identical samples, so the original cannot be recovered without more information.
+Duas frequências diferentes podem produzir amostras idênticas, de modo que o sinal original não pode ser recuperado sem mais informações.
 
-## Preventing aliasing
+## Como evitar o aliasing
 
-An anti-aliasing filter removes frequencies above Nyquist before sampling. Increasing the sampling rate also raises the limit.
+Um filtro anti-aliasing remove as frequências acima da frequência de Nyquist antes da amostragem. Aumentar a taxa de amostragem também eleva o limite.
 
-Once aliasing has occurred, no post-processing can separate the folded frequencies in general.
+Uma vez que o aliasing ocorreu, nenhum pós-processamento consegue, em geral, separar as frequências dobradas.
 
-A higher sampling rate costs storage and power, so the filter and rate are chosen together.
+Uma taxa de amostragem mais alta custa armazenamento e energia, por isso o filtro e a taxa são escolhidos em conjunto.

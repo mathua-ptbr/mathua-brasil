@@ -1,29 +1,29 @@
 [
   {
-    "label": "Disjoint paths and cuts",
-    "section": "Disjoint paths and cuts",
+    "label": "Caminhos disjuntos e cortes",
+    "section": "Caminhos disjuntos e cortes",
     "subgoals": [
-      "Pack internally disjoint paths",
-      "Find the smallest separating set",
-      "Equate packing and covering"
+      "Empacotar caminhos internamente disjuntos",
+      "Encontrar o menor conjunto separador",
+      "Equiparar empacotamento e cobertura"
     ]
   },
   {
-    "label": "Worked: a small separation",
-    "section": "Worked: a small separation",
+    "label": "Resolvido: uma pequena separação",
+    "section": "Exemplo resolvido: uma pequena separação",
     "subgoals": [
-      "Take two triangles sharing a vertex",
-      "See one separating vertex",
-      "See one internally disjoint path"
+      "Tomar dois triângulos que compartilham um vértice",
+      "Identificar um vértice separador",
+      "Identificar um caminho internamente disjunto"
     ]
   },
   {
-    "label": "Packing and covering",
-    "section": "Packing and covering",
+    "label": "Empacotamento e cobertura",
+    "section": "Empacotamento e cobertura",
     "subgoals": [
-      "Specialise to edge-disjoint paths",
-      "Derive kappa <= lambda <= delta",
-      "Compare with max-flow min-cut"
+      "Particularizar para caminhos aresta-disjuntos",
+      "Deduzir kappa <= lambda <= delta",
+      "Comparar com o fluxo máximo-corte mínimo"
     ]
   }
 ]

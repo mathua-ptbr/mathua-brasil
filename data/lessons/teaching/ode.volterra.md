@@ -1,25 +1,25 @@
-# Volterra Integral Equations
+# Equações Integrais de Volterra
 
-**Volterra of the second kind:** $y(x) = f(x) + \int_0^x K(x,t) y(t) dt$ with continuous kernel $K$, the upper limit moves with $x$, so the past accumulates. Continuous $K$ and $f$ guarantee exactly one continuous solution.
+**Volterra de segunda espécie:** $y(x) = f(x) + \int_0^x K(x,t) y(t) dt$ com núcleo contínuo $K$, o limite superior se move com $x$, então o passado se acumula. $K$ e $f$ contínuos garantem exatamente uma solução contínua.
 
-## Worked: differentiating back to an ODE
+## Resolvido: derivando de volta para uma EDO
 
-Solve $y(x) = 1 + \int_0^x 2y(t) dt$:
-1. Differentiate: $y' = 2y$ (the integral's upper limit gives the integrand at $x$).
-2. Read the initial value from the equation at $x = 0$: $y(0) = 1$.
-3. Solve $y' = 2y$, $y(0) = 1$: $y = e^{2x}$, so $y(1) = e^2$.
+Resolva $y(x) = 1 + \int_0^x 2y(t) dt$:
+1. Derive: $y' = 2y$ (o limite superior da integral fornece o integrando em $x$).
+2. Leia o valor inicial da equação em $x = 0$: $y(0) = 1$.
+3. Resolva $y' = 2y$, $y(0) = 1$: $y = e^{2x}$, logo $y(1) = e^2$.
 
-So convolution-free Volterra equations with constant kernels are ODEs in disguise.
+Assim, equações de Volterra sem convolução com núcleos constantes são EDOs disfarçadas.
 
-## Worked: Picard iterates converge
+## Resolvido: as iteradas de Picard convergem
 
-Build $y(x) = 1 + \int_0^x y(t) dt$ by iteration from $y_0 = 1$:
+Construa $y(x) = 1 + \int_0^x y(t) dt$ por iteração a partir de $y_0 = 1$:
 1. $y_1 = 1 + \int_0^x 1 \, dt = 1 + x$.
 2. $y_2 = 1 + \int_0^x (1 + t) dt = 1 + x + x^2/2$.
-3. The pattern is the exponential series: $y_n \to e^x$.
+3. O padrão é a série exponencial: $y_n \to e^x$.
 
-So Picard iteration converges to the unique solution, the same $e^x$ that differentiation gives.
+Assim, a iteração de Picard converge para a solução única, o mesmo $e^x$ que a derivação fornece.
 
-## Resolvent and Laplace routes
+## Resolvente e caminhos via Laplace
 
-Repeated kernels sum to the resolvent $R$ with $y = f + \int R f$ (a Neumann series that always converges for Volterra), and convolution kernels $K(x - t)$ surrender to Laplace transforms. Differentiate when the kernel is simple; iterate or transform otherwise.
+Núcleos repetidos somam-se à resolvente $R$ com $y = f + \int R f$ (uma série de Neumann que sempre converge para Volterra), e núcleos de convolução $K(x - t)$ se entregam às transformadas de Laplace. Derive quando o núcleo for simples; itere ou transforme caso contrário.

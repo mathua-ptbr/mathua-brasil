@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inverse congruence",
-    "section": "The inverse congruence",
+    "label": "A congruência inversa",
+    "section": "A congruência inversa",
     "subgoals": [
-      "State the governing relation for modular inverses",
-      "Identify the quantities in the the inverse congruence step",
-      "Carry out the the inverse congruence computation"
+      "Enunciar a relação que rege os inversos modulares",
+      "Identificar as quantidades na etapa da congruência inversa",
+      "Realizar o cálculo da congruência inversa"
     ]
   },
   {
-    "label": "Solving a linear congruence",
-    "section": "Solving a linear congruence",
+    "label": "Resolvendo uma congruência linear",
+    "section": "Resolvendo uma congruência linear",
     "subgoals": [
-      "State the governing relation for modular inverses",
-      "Identify the quantities in the solving a linear congruence step",
-      "Carry out the solving a linear congruence computation"
+      "Enunciar a relação que rege os inversos modulares",
+      "Identificar as quantidades na etapa de resolução de uma congruência linear",
+      "Realizar o cálculo da resolução de uma congruência linear"
     ]
   },
   {
-    "label": "Why coprimality matters",
-    "section": "Why coprimality matters",
+    "label": "Por que a coprimalidade importa",
+    "section": "Por que a coprimalidade importa",
     "subgoals": [
-      "State the governing relation for modular inverses",
-      "Identify the quantities in the why coprimality matters step",
-      "Carry out the why coprimality matters computation"
+      "Enunciar a relação que rege os inversos modulares",
+      "Identificar as quantidades na etapa de por que a coprimalidade importa",
+      "Realizar o cálculo de por que a coprimalidade importa"
     ]
   }
 ]

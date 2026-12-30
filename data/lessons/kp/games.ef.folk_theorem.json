@@ -1,29 +1,29 @@
 [
   {
-    "label": "Feasible payoffs and convex combinations",
-    "section": "Feasible payoffs and convex combinations",
+    "label": "Payoffs viáveis e combinações convexas",
+    "section": "Pagamentos viáveis e combinações convexas",
     "subgoals": [
-      "Compute convex combinations of stage payoffs",
-      "Describe feasible payoff sets as convex hulls",
-      "Explain how time sharing implements intermediate payoffs"
+      "Calcular combinações convexas de payoffs de etapa",
+      "Descrever conjuntos de payoffs viáveis como envoltórias convexas",
+      "Explicar como o compartilhamento de tempo implementa payoffs intermediários"
     ]
   },
   {
-    "label": "Long-run average payoffs and cycles",
-    "section": "Long-run average payoffs and cycles",
+    "label": "Payoffs médios de longo prazo e ciclos",
+    "section": "Pagamentos médios de longo prazo e ciclos",
     "subgoals": [
-      "Compute long-run average payoff of a payoff cycle",
-      "Relate time averages to convex hull payoffs",
-      "Identify the patience requirement in the folk theorem"
+      "Calcular o payoff médio de longo prazo de um ciclo de payoffs",
+      "Relacionar médias temporais com payoffs da envoltória convexa",
+      "Identificar o requisito de paciência no teorema folk"
     ]
   },
   {
-    "label": "Individual rationality and minmax values",
-    "section": "Individual rationality and minmax values",
+    "label": "Racionalidade individual e valores minimax",
+    "section": "Racionalidade individual e valores de minmax",
     "subgoals": [
-      "Compute the minmax value of a stage game",
-      "Explain individual rationality in repeated games",
-      "Compare maximin guarantees with feasible payoff averages"
+      "Calcular o valor minimax de um jogo de etapa",
+      "Explicar a racionalidade individual em jogos repetidos",
+      "Comparar garantias maximin com médias de payoffs viáveis"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Similar triangles",
-    "section": "Similar triangles",
+    "label": "Triângulos semelhantes",
+    "section": "Triângulos semelhantes",
     "subgoals": [
-      "State the relation used in similar triangles",
-      "Identify the quantities in the similar triangles step",
-      "Carry out the similar triangles computation"
+      "Enunciar a relação usada em triângulos semelhantes",
+      "Identificar as grandezas na etapa de triângulos semelhantes",
+      "Realizar o cálculo de triângulos semelhantes"
     ]
   },
   {
-    "label": "Shadow rate",
-    "section": "Shadow rate",
+    "label": "Taxa da sombra",
+    "section": "Taxa da sombra",
     "subgoals": [
-      "State the relation used in shadow rate",
-      "Identify the quantities in the shadow rate step",
-      "Carry out the shadow rate computation"
+      "Enunciar a relação usada na taxa da sombra",
+      "Identificar as grandezas na etapa da taxa da sombra",
+      "Realizar o cálculo da taxa da sombra"
     ]
   },
   {
-    "label": "The tip distance",
-    "section": "The tip distance",
+    "label": "A distância da ponta",
+    "section": "A distância da ponta",
     "subgoals": [
-      "State the relation used in the tip distance",
-      "Identify the quantities in the the tip distance step",
-      "Carry out the the tip distance computation"
+      "Enunciar a relação usada na distância da ponta",
+      "Identificar as grandezas na etapa da distância da ponta",
+      "Realizar o cálculo da distância da ponta"
     ]
   }
 ]

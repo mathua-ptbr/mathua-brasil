@@ -1,19 +1,19 @@
-# Interpolation line search
+# Busca linear por interpolação
 
-A line search chooses a step length along a descent direction. An interpolation search fits a low-degree polynomial to the values already sampled and takes its minimiser as the next trial.
+Uma busca linear escolhe um comprimento de passo ao longo de uma direção de descida. Uma busca por interpolação ajusta um polinômio de grau baixo aos valores já amostrados e toma seu minimizador como o próximo teste.
 
-## The first trial
+## O primeiro teste
 
-The initial step comes from the previous iteration or from a unit step. A quadratic fit through the value and slope at zero and the value at the trial gives the next candidate in closed form.
+O passo inicial vem da iteração anterior ou de um passo unitário. Um ajuste quadrático pelos valores da função e da inclinação em zero e pelo valor no teste fornece o próximo candidato de forma fechada.
 
-## The safeguards
+## As salvaguardas
 
-The interpolation is bracketed by a minimum and maximum step, so a bad fit cannot produce a wild trial. A cubic fit replaces the quadratic once two points are available.
+A interpolação é limitada por um passo mínimo e um máximo, de modo que um ajuste ruim não pode produzir um teste absurdo. Um ajuste cúbico substitui o quadrático assim que dois pontos estão disponíveis.
 
-## The acceptance test
+## O teste de aceitação
 
-A trial is accepted when it satisfies sufficient decrease and, for a quasi-Newton method, the curvature condition. Interpolation continues until both hold or the interval collapses.
+Um teste é aceito quando satisfaz a diminuição suficiente e, para um método quase-Newton, a condição de curvatura. A interpolação continua até que ambas sejam satisfeitas ou o intervalo colapse.
 
-To check your understanding, reuse the previous step, bracket the step and check sufficient decrease.
+Para verificar seu entendimento, reutilize o passo anterior, limite o passo e verifique a diminuição suficiente.
 
-An interpolation line search spends a few function values to find a step that satisfies the same conditions a bisection would reach more slowly.
+Uma busca linear por interpolação gasta alguns valores da função para encontrar um passo que satisfaça as mesmas condições que uma bissecção alcançaria mais lentamente.

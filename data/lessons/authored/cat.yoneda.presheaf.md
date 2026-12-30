@@ -1,41 +1,41 @@
-# Presheaves
+# Pré-feixes
 
-A presheaf on a category is a contravariant functor into sets, so it assigns a set of sections to each object and restriction maps to each morphism. Presheaves appear as sheaves, as the values of the Yoneda embedding and as the objects of the functor category that realizes any category concretely. This lesson defines presheaves, counts them on discrete and thin categories and studies natural transformations between them.
+Um pré-feixe sobre uma categoria é um funtor contravariante em conjuntos, de modo que associa um conjunto de seções a cada objeto e aplicações de restrição a cada morfismo. Pré-feixes aparecem como feixes, como os valores do mergulho de Yoneda e como os objetos da categoria de funtores que realiza qualquer categoria concretamente. Esta lição define pré-feixes, conta-os em categorias discretas e finas e estuda transformações naturais entre eles.
 
-## Definition and notation
+## Definição e notação
 
-A **presheaf** on a small category $\mathcal{C}$ with values in a category $\mathcal{D}$ is a functor $F:\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$. When $\mathcal{D}=\mathbf{Set}$, it assigns to each object $c$ a set $F(c)$ and to each morphism $f:c\to d$ a restriction map $F(f):F(d)\to F(c)$ satisfying $F(1_c)=1_{F(c)}$ and $F(g\circ f)=F(f)\circ F(g)$.
+Um **pré-feixe** sobre uma categoria pequena $\mathcal{C}$ com valores em uma categoria $\mathcal{D}$ é um funtor $F:\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$. Quando $\mathcal{D}=\mathbf{Set}$, ele associa a cada objeto $c$ um conjunto $F(c)$ e a cada morfismo $f:c\to d$ uma aplicação de restrição $F(f):F(d)\to F(c)$ satisfazendo $F(1_c)=1_{F(c)}$ e $F(g\circ f)=F(f)\circ F(g)$.
 
-## Presheaves as contravariant functors
+## Pré-feixes como funtores contravariantes
 
-If $\mathcal{C}$ is a discrete category on $n$ objects, there are no nonidentity morphisms, so a presheaf into sets is just a choice of one set for each object. If each object chooses a subset from a fixed $k$-element set, then each object has $2^k$ choices and independence over the $n$ objects gives $(2^k)^n=2^{nk}$ presheaves. More generally a presheaf into a discrete category on $m$ objects has $m^n$ objects.
+Se $\mathcal{C}$ é uma categoria discreta sobre $n$ objetos, não há morfismos além das identidades, de modo que um pré-feixe em conjuntos é apenas uma escolha de um conjunto para cada objeto. Se cada objeto escolhe um subconjunto de um conjunto fixo de $k$ elementos, então cada objeto tem $2^k$ escolhas e a independência sobre os $n$ objetos dá $(2^k)^n=2^{nk}$ pré-feixes. De modo mais geral, um pré-feixe em uma categoria discreta sobre $m$ objetos tem $m^n$ objetos.
 
-## Presheaves valued in a poset
+## Pré-feixes com valores em um poset
 
-A presheaf from a thin category $\mathcal{C}$ to a chain category $\mathcal{D}$ is a contravariant functor between thin categories, hence an order-reversing map. For a chain with $n$ elements as source and a chain with $m$ elements as target, order-reversing maps are in bijection with order-preserving maps by reversing the target. The number is therefore $\binom{n+m-1}{n}$.
+Um pré-feixe de uma categoria fina $\mathcal{C}$ para uma categoria em cadeia $\mathcal{D}$ é um funtor contravariante entre categorias finas, portanto uma aplicação que inverte a ordem. Para uma cadeia com $n$ elementos como fonte e uma cadeia com $m$ elementos como alvo, as aplicações que invertem a ordem estão em bijeção com as aplicações que preservam a ordem ao inverter o alvo. O número é, portanto, $\binom{n+m-1}{n}$.
 
-## Natural transformations of presheaves
+## Transformações naturais de pré-feixes
 
-A morphism of presheaves is a natural transformation. On the discrete category with $n$ objects, suppose $F$ assigns a $k$-element set to each object and $G$ assigns an $m$-element set to each object. A natural transformation has a component function $F(i)\to G(i)$ at each object, giving $m^k$ choices per object and the discrete source has no naturality constraints. Hence there are $(m^k)^n=m^{kn}$ natural transformations from $F$ to $G$.
+Um morfismo de pré-feixes é uma transformação natural. Na categoria discreta com $n$ objetos, suponha que $F$ associe um conjunto de $k$ elementos a cada objeto e $G$ associe um conjunto de $m$ elementos a cada objeto. Uma transformação natural tem uma função componente $F(i)\to G(i)$ em cada objeto, dando $m^k$ escolhas por objeto, e a fonte discreta não tem restrições de naturalidade. Logo, há $(m^k)^n=m^{kn}$ transformações naturais de $F$ para $G$.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Presheaves on $\mathcal{C}$ with values in $\mathcal{D}$ form a category with natural transformations as morphisms and the Yoneda embedding sends each object to a representable presheaf.
+**Proposição.** Os pré-feixes sobre $\mathcal{C}$ com valores em $\mathcal{D}$ formam uma categoria com transformações naturais como morfismos, e o mergulho de Yoneda envia cada objeto a um pré-feixe representável.
 
-- Proof. Composition of natural transformations is componentwise composition of morphisms in $\mathcal{D}$, so associativity and identities follow from those of $\mathcal{D}$. For an object $A$ of $\mathcal{C}$, the assignment $x\mapsto\operatorname{Hom}_{\mathcal{C}}(x,A)$ is functorial because precomposition reverses arrows and preserves composition and identities. Thus it is a presheaf and a morphism $A\to B$ gives a natural transformation by postcomposition.
+- Prova. A composição de transformações naturais é a composição componente a componente dos morfismos em $\mathcal{D}$, de modo que a associatividade e as identidades decorrem das de $\mathcal{D}$. Para um objeto $A$ de $\mathcal{C}$, a atribuição $x\mapsto\operatorname{Hom}_{\mathcal{C}}(x,A)$ é funtorial porque a pré-composição inverte as flechas e preserva composição e identidades. Assim, é um pré-feixe, e um morfismo $A\to B$ dá uma transformação natural por pós-composição.
 
-## Worked example
+## Exemplo resolvido
 
-For a discrete category on 3 objects, choosing a subset of a fixed 2-element set at each object gives $(2^2)^3=4^3=64$ presheaves. The number of presheaves from a chain of 3 elements to a chain of 4 elements is $\binom{3+4-1}{3}=\binom{6}{3}=20$. On a discrete category on 2 objects, presheaves with 2-element values and 3-element values have $(3^2)^2=81$ natural transformations between them.
+Para uma categoria discreta sobre 3 objetos, escolher um subconjunto de um conjunto fixo de 2 elementos em cada objeto dá $(2^2)^3=4^3=64$ pré-feixes. O número de pré-feixes de uma cadeia de 3 elementos para uma cadeia de 4 elementos é $\binom{3+4-1}{3}=\binom{6}{3}=20$. Em uma categoria discreta sobre 2 objetos, pré-feixes com valores de 2 elementos e valores de 3 elementos têm $(3^2)^2=81$ transformações naturais entre eles.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Not every presheaf is representable. The constant presheaf with value the empty set on a nonempty category is not representable because any representable presheaf has a section $1_A$ at $A$, so its value at $A$ is nonempty. The representable presheaves form a full subcategory of the presheaf category but do not exhaust it.
+Nem todo pré-feixe é representável. O pré-feixe constante com valor o conjunto vazio sobre uma categoria não vazia não é representável porque qualquer pré-feixe representável tem uma seção $1_A$ em $A$, de modo que seu valor em $A$ é não vazio. Os pré-feixes representáveis formam uma subcategoria plena da categoria de pré-feixes, mas não a esgotam.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to call presheaves covariant functors on $\mathcal{C}$. By convention a presheaf is contravariant, $F:\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$, so restriction maps go backwards along morphisms. Confusing presheaves with covariant functors reverses the order of composition in every restriction equation.
+Um erro comum é chamar os pré-feixes de funtores covariantes sobre $\mathcal{C}$. Por convenção, um pré-feixe é contravariante, $F:\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$, de modo que as aplicações de restrição vão no sentido contrário ao dos morfismos. Confundir pré-feixes com funtores covariantes inverte a ordem da composição em toda equação de restrição.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on contravariant functors and functor categories. It leads to presheaf categories, sheaves on topological spaces, the Yoneda embedding and the category of elements.
+Esta lição se apoia em funtores contravariantes e categorias de funtores. Ela leva a categorias de pré-feixes, feixes sobre espaços topológicos, o mergulho de Yoneda e a categoria de elementos.

@@ -1,17 +1,17 @@
-# Laplace transform of derivatives
+# Transformada de Laplace de derivadas
 
-The Laplace transform turns a derivative into multiplication by s minus an initial value. This is what converts an initial-value problem into algebra.
+A transformada de Laplace transforma uma derivada em multiplicação por s menos um valor inicial. É isso que converte um problema de valor inicial em álgebra.
 
-## Transform a derivative
+## Transformar uma derivada
 
-The transform of y prime is s times the transform of y minus y at zero. For a second derivative, multiply by s squared and subtract s y at zero and y prime at zero. Each derivative adds one factor of s and one initial condition.
+A transformada de y linha é s vezes a transformada de y menos y em zero. Para uma segunda derivada, multiplique por s ao quadrado e subtraia s y em zero e y linha em zero. Cada derivada acrescenta um fator de s e uma condição inicial.
 
-## Insert the initial condition
+## Inserir a condição inicial
 
-Substitute the given value of y at zero into the transform formula. The transformed equation is then an algebraic equation in the transform of y. No derivative remains.
+Substitua o valor dado de y em zero na fórmula da transformada. A equação transformada é, então, uma equação algébrica na transformada de y. Nenhuma derivada permanece.
 
-## Solve the transformed equation
+## Resolver a equação transformada
 
-Collect the transform of y on one side. Divide by the polynomial in s that multiplies it. The inverse Laplace transform of the result is the solution in time.
+Reúna a transformada de y em um dos lados. Divida pelo polinômio em s que a multiplica. A transformada de Laplace inversa do resultado é a solução no domínio do tempo.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

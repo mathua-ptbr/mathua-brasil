@@ -1,29 +1,29 @@
 [
   {
-    "label": "The resultant of two linear polynomials",
-    "section": "The resultant of two linear polynomials",
+    "label": "O resultante de dois polinômios lineares",
+    "section": "A resultante de dois polinômios lineares",
     "subgoals": [
-      "State the relation behind resultants",
-      "Identify the data in the resultant of two linear polynomials",
-      "Carry out the the resultant of two linear polynomials step"
+      "Enunciar a relação por trás dos resultantes",
+      "Identificar os dados no resultante de dois polinômios lineares",
+      "Executar a etapa do resultante de dois polinômios lineares"
     ]
   },
   {
-    "label": "Common roots",
-    "section": "Common roots",
+    "label": "Raízes comuns",
+    "section": "Raízes comuns",
     "subgoals": [
-      "State the relation behind resultants",
-      "Identify the data in common roots",
-      "Carry out the common roots step"
+      "Enunciar a relação por trás dos resultantes",
+      "Identificar os dados em raízes comuns",
+      "Executar a etapa de raízes comuns"
     ]
   },
   {
-    "label": "The product formula",
-    "section": "The product formula",
+    "label": "A fórmula do produto",
+    "section": "A fórmula do produto",
     "subgoals": [
-      "State the relation behind resultants",
-      "Identify the data in the product formula",
-      "Carry out the the product formula step"
+      "Enunciar a relação por trás dos resultantes",
+      "Identificar os dados na fórmula do produto",
+      "Executar a etapa da fórmula do produto"
     ]
   }
 ]

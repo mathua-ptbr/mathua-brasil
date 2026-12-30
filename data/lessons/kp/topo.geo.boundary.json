@@ -1,29 +1,29 @@
 [
   {
-    "label": "The line",
-    "section": "The line",
+    "label": "A reta",
+    "section": "A reta",
     "subgoals": [
-      "Count the boundary points",
-      "Check the ends",
-      "Compare with a circle"
+      "Contar os pontos de fronteira",
+      "Verificar as extremidades",
+      "Comparar com um círculo"
     ]
   },
   {
-    "label": "Lattices",
-    "section": "Lattices",
+    "label": "Retículos",
+    "section": "Reticulados",
     "subgoals": [
-      "Subtract one from the dimension",
-      "Check the plane",
-      "Check three dimensions"
+      "Subtrair um da dimensão",
+      "Verificar o plano",
+      "Verificar três dimensões"
     ]
   },
   {
-    "label": "Free groups",
-    "section": "Free groups",
+    "label": "Grupos livres",
+    "section": "Grupos livres",
     "subgoals": [
-      "Recognise the Cantor set",
-      "Read its dimension",
-      "Compare with lattices"
+      "Reconhecer o conjunto de Cantor",
+      "Ler sua dimensão",
+      "Comparar com retículos"
     ]
   }
 ]

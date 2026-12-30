@@ -1,15 +1,15 @@
-# Interchange of Limits
+# Troca de limites
 
-**Interchange of limits:** the passage of a limit through a derivative, an integral or a second limit; it is valid under uniform convergence and fails in general without it.
+**Troca de limites:** a passagem de um limite por uma derivada, uma integral ou um segundo limite; é válida sob convergência uniforme e falha em geral sem ela.
 
-## Which interchanges need care
+## Quais trocas exigem cuidado
 
-Many operations in analysis are themselves limits, and asking whether two limits can be taken in either order is asking whether they commute. Differentiation is the delicate one: the derivative of the limit need not be the limit of the derivatives, even when the functions converge everywhere. Integration and continuity are more forgiving under uniform convergence. The general lesson is that an interchange of limits needs a hypothesis stronger than pointwise convergence, and uniform convergence supplies it for integrals, continuity and, with the derived series, for differentiation.
+Muitas operações em análise são elas próprias limites, e perguntar se dois limites podem ser tomados em qualquer ordem é perguntar se eles comutam. A derivação é a delicada: a derivada do limite não precisa ser o limite das derivadas, mesmo quando as funções convergem em todos os pontos. A integração e a continuidade são mais tolerantes sob convergência uniforme. A lição geral é que uma troca de limites exige uma hipótese mais forte que a convergência pontual, e a convergência uniforme a fornece para integrais, continuidade e, com a série das derivadas, para a derivação.
 
-## Interchanging the integral
+## Troca da integral
 
-If a sequence of integrable functions converges uniformly on a closed bounded interval, then the integrals converge to the integral of the limit. The reason is that the error between each function and the limit is bounded by the uniform error over the whole interval, and the integral of a constant over a bounded interval is the constant times the length. Pointwise convergence gives no such bound, so the limit of the integrals can differ from the integral of the limit, and the standard counterexample is a tall narrow spike sliding toward an endpoint.
+Se uma sequência de funções integráveis converge uniformemente em um intervalo fechado e limitado, então as integrais convergem para a integral do limite. A razão é que o erro entre cada função e o limite é limitado pelo erro uniforme ao longo de todo o intervalo, e a integral de uma constante em um intervalo limitado é a constante vezes o comprimento. A convergência pontual não fornece tal limitação, de modo que o limite das integrais pode diferir da integral do limite, e o contraexemplo padrão é um pico alto e estreito deslizando em direção a um extremo.
 
-## Differentiating a series
+## Derivação de uma série
 
-To differentiate a series of functions term by term, it is not enough that the original series converge uniformly; the series of derivatives must converge uniformly. When it does, the derivative of the sum is the sum of the derivatives, because the mean value theorem lets the difference quotient of the original series be controlled by the derived series. This is the cleanest hypothesis for differentiating a power series inside its radius, and it is why power series behave so well.
+Para derivar uma série de funções termo a termo, não basta que a série original convirja uniformemente; a série das derivadas deve convergir uniformemente. Quando isso ocorre, a derivada da soma é a soma das derivadas, porque o teorema do valor médio permite controlar o quociente de diferenças da série original pela série das derivadas. Esta é a hipótese mais limpa para derivar uma série de potências dentro de seu raio, e é por isso que as séries de potências se comportam tão bem.

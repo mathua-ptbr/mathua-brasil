@@ -1,29 +1,29 @@
 [
   {
-    "label": "Crash time and linear slope model",
-    "section": "Definition and notation",
+    "label": "Tempo de aceleração e modelo de inclinação linear",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define normal time, crash time, normal cost, crash cost and maximum crash amount",
-      "Write the linear crashing cost slope and activity duration after crashing",
-      "State the target-duration constraint and cost additivity assumptions"
+      "Definir tempo normal, tempo de aceleração, custo normal, custo de aceleração e quantidade máxima de aceleração",
+      "Escrever a inclinação do custo de aceleração linear e a duração da atividade após a aceleração",
+      "Enunciar a restrição de duração alvo e as hipóteses de aditividade de custos"
     ]
   },
   {
-    "label": "Critical-path cut derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução do corte no caminho crítico",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Explain why crashing a noncritical activity cannot reduce project duration",
-      "Prove greedy slope ordering optimality for a serial chain",
-      "Derive the minimum marginal crash cost as a cut of critical paths"
+      "Explicar por que acelerar uma atividade não crítica não pode reduzir a duração do projeto",
+      "Provar a otimalidade da ordenação gulosa por inclinação para uma cadeia serial",
+      "Deduzir o custo marginal mínimo de aceleração como um corte dos caminhos críticos"
     ]
   },
   {
-    "label": "Crashing cost and chain optimization",
-    "section": "Algorithm and worked example",
+    "label": "Custo de aceleração e otimização de cadeia",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute total cost after crashing a single activity by a specified amount",
-      "Calculate a crash-cost slope from normal and crash endpoints",
-      "Select cheapest crash capacity along a serial chain to meet a reduction target"
+      "Calcular o custo total após acelerar uma única atividade em uma quantidade especificada",
+      "Calcular a inclinação do custo de aceleração a partir dos extremos normal e de aceleração",
+      "Selecionar a capacidade de aceleração mais barata ao longo de uma cadeia serial para atingir uma meta de redução"
     ]
   }
 ]

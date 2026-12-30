@@ -1,54 +1,54 @@
-# Multi-echelon serial supply chains and Clark-Scarf
+# Cadeias de suprimento seriais multi-echelon e Clark-Scarf
 
-A multi-echelon supply chain links successive inventory stages, such as factory, central warehouse and retail store, where each stage replenishes the next with a lead time. Lead times add along the chain and demand uncertainty at downstream customers propagates upstream over cumulative lead times. Clark-Scarf decomposition solves certain serial stochastic inventory problems by transforming echelon inventory variables and separating the stages into a single-stage dynamic program.
+Uma cadeia de suprimento multi-echelon liga estágios sucessivos de estoque, como fábrica, centro de distribuição central e loja de varejo, em que cada estágio reabastece o próximo com um lead time. Os lead times se somam ao longo da cadeia e a incerteza de demanda dos clientes a jusante se propaga a montante ao longo dos lead times acumulados. A decomposição de Clark-Scarf resolve certos problemas seriais de estoque estocástico transformando as variáveis de estoque de echelon e separando os estágios em um programa dinâmico de estágio único.
 
-## Definition and notation
+## Definição e notação
 
-Consider a serial chain of stages $1, \dots, m$ with stage lead times $L_1, \dots, L_m$ measured in periods. The total supply-chain lead time from upstream supply to the final customer is the sum
+Considere uma cadeia serial de estágios $1, \dots, m$ com lead times de estágio $L_1, \dots, L_m$ medidos em períodos. O lead time total da cadeia de suprimento, do fornecimento a montante até o cliente final, é a soma
 $$L_{\text{tot}} = \sum_{i=1}^m L_i.$$
-Demand rate is $d$ units per period. Pipeline inventory carried between stages over lead times $L_1$ and $L_2$ is $d(L_1 + L_2)$. At stage $i$, echelon inventory includes local stock at stage $i$ and all downstream stock, while local inventory includes only stock physically at that stage.
+A taxa de demanda é $d$ unidades por período. O estoque em trânsito (pipeline) carregado entre os estágios ao longo dos lead times $L_1$ e $L_2$ é $d(L_1 + L_2)$. No estágio $i$, o estoque de echelon inclui o estoque local no estágio $i$ e todo o estoque a jusante, enquanto o estoque local inclui apenas o estoque fisicamente naquele estágio.
 
-For a two-stage serial chain with independent stage demand-rate variances $v_1$ and $v_2$ and corresponding lead times $L_1$ and $L_2$, echelon lead-time demand variance is
+Para uma cadeia serial de dois estágios com variâncias independentes da taxa de demanda por estágio $v_1$ e $v_2$ e lead times correspondentes $L_1$ e $L_2$, a variância da demanda no lead time de echelon é
 $$\operatorname{Var}_L = v_1 L_1 + v_2 L_2,$$
-and safety stock with safety factor $z$ is
+e o estoque de segurança com fator de segurança $z$ é
 $$SS = z\sqrt{v_1 L_1 + v_2 L_2}.$$
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The serial multi-echelon model assumes a linear chain of stages, deterministic stage lead times, stationary demand and no capacity or lot-sizing constraints in the basic echelon base-stock version. It assumes each stage can place orders with its upstream supplier and that information about downstream demand is available for echelon inventory accounting. Clark-Scarf decomposition requires a specific separable cost structure and no batch-ordering constraints; with fixed order costs or capacity limits, the decomposition no longer applies directly.
+O modelo serial multi-echelon assume uma cadeia linear de estágios, lead times de estágio determinísticos, demanda estacionária e ausência de restrições de capacidade ou de dimensionamento de lote na versão básica de política base-stock de echelon. Assume que cada estágio pode fazer pedidos ao seu fornecedor a montante e que as informações sobre a demanda a jusante estão disponíveis para a contabilização do estoque de echelon. A decomposição de Clark-Scarf exige uma estrutura de custos separável específica e ausência de restrições de pedidos em lote; com custos fixos de pedido ou limites de capacidade, a decomposição deixa de se aplicar diretamente.
 
-Lead times add along a serial chain because a replenishment must traverse every upstream stage before reaching the downstream stage. If stage 1 takes $L_1$ periods to replenish stage 2 and stage 2 takes $L_2$ periods to replenish stage 3, an order triggered at stage 3 sees a total replenishment delay of $L_1 + L_2$ or more depending on which stage holds the trigger. In deterministic flow, pipeline inventory equals throughput times the total time spent in the pipeline, giving $d$ times total lead time by Little's law.
+Os lead times se somam ao longo de uma cadeia serial porque um reabastecimento precisa atravessar todos os estágios a montante antes de chegar ao estágio a jusante. Se o estágio 1 leva $L_1$ períodos para reabastecer o estágio 2 e o estágio 2 leva $L_2$ períodos para reabastecer o estágio 3, um pedido disparado no estágio 3 observa um atraso total de reabastecimento de $L_1 + L_2$ ou mais, dependendo de qual estágio detém o gatilho. Em fluxo determinístico, o estoque em trânsito é igual à vazão multiplicada pelo tempo total gasto no pipeline, resultando em $d$ vezes o lead time total pela lei de Little.
 
-Variance of lead-time demand aggregates independent variance contributions across stages. If stage $i$ contributes variance $v_i$ per period over $L_i$ periods of exposure, the combined variance is the sum $v_i L_i$. Standard deviation is the square root and safety stock at service factor $z$ is proportional to that standard deviation. This aggregation is why long multi-stage chains need larger buffers unless information sharing or postponement reduces effective lead times.
+A variância da demanda no lead time agrega contribuições independentes de variância entre os estágios. Se o estágio $i$ contribui com variância $v_i$ por período ao longo de $L_i$ períodos de exposição, a variância combinada é a soma $v_i L_i$. O desvio padrão é a raiz quadrada e o estoque de segurança no fator de serviço $z$ é proporcional a esse desvio padrão. Essa agregação é a razão pela qual cadeias longas de múltiplos estágios precisam de buffers maiores, a menos que o compartilhamento de informações ou a postergação reduzam os lead times efetivos.
 
-Clark-Scarf transformation defines echelon inventory position at each stage as local inventory position plus all downstream inventory and scheduled receipts. In the echelon variables, ordering decisions decouple into single-stage inventory problems solved backward from the most downstream stage. For deterministic and stationary cases, the optimal echelon base-stock levels satisfy newsvendor-type critical fractile conditions at each stage.
+A transformação de Clark-Scarf define a posição de estoque de echelon em cada estágio como a posição de estoque local mais todo o estoque a jusante e os recebimentos programados. Nas variáveis de echelon, as decisões de pedido se desacoplam em problemas de estoque de estágio único resolvidos de trás para frente, a partir do estágio mais a jusante. Para casos determinísticos e estacionários, os níveis ótimos de base-stock de echelon satisfazem condições de fractil crítico do tipo newsvendor em cada estágio.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-To analyze a serial chain, sum stage lead times to obtain total lead time, compute pipeline inventory as demand rate times lead time, then aggregate stage variance exposures $v_i L_i$, take the square root and multiply by the safety factor. For full dynamic optimization, transform to echelon inventory variables, solve the most downstream stage's single-stage problem and work backward through upstream stages using the Clark-Scarf decomposition.
+Para analisar uma cadeia serial, some os lead times dos estágios para obter o lead time total, calcule o estoque em trânsito como a taxa de demanda vezes o lead time, depois agregue as exposições de variância por estágio $v_i L_i$, extraia a raiz quadrada e multiplique pelo fator de segurança. Para a otimização dinâmica completa, transforme para as variáveis de estoque de echelon, resolva o problema de estágio único do estágio mais a jusante e prossiga de trás para frente pelos estágios a montante usando a decomposição de Clark-Scarf.
 
-Worked example. A three-echelon serial supply chain has stage lead times $L_1 = 2$, $L_2 = 3$ and $L_3 = 4$ periods. Total lead time is
-$$L_{\text{tot}} = 2 + 3 + 4 = 9 \text{ periods}.$$
-With constant demand $d = 50$ units per period, pipeline inventory across the first two stages is
-$$50 \times (2 + 3) = 50 \times 5 = 250 \text{ units}.$$
+Exemplo resolvido. Uma cadeia de suprimento serial de três echelons tem lead times de estágio $L_1 = 2$, $L_2 = 3$ e $L_3 = 4$ períodos. O lead time total é
+$$L_{\text{tot}} = 2 + 3 + 4 = 9 \text{ períodos}.$$
+Com demanda constante $d = 50$ unidades por período, o estoque em trânsito ao longo dos dois primeiros estágios é
+$$50 \times (2 + 3) = 50 \times 5 = 250 \text{ unidades}.$$
 
-For a two-echelon chain, suppose stage variance inputs are $v_1 = 10$ with $L_1 = 2$ and $v_2 = 15$ with $L_2 = 3$ and safety factor $z = 2$. Lead-time variance is
+Para uma cadeia de dois echelons, suponha que as entradas de variância por estágio sejam $v_1 = 10$ com $L_1 = 2$ e $v_2 = 15$ com $L_2 = 3$ e fator de segurança $z = 2$. A variância do lead time é
 $$v_1 L_1 + v_2 L_2 = 10 \times 2 + 15 \times 3 = 20 + 45 = 65.$$
-The standard deviation is $\sqrt{65} \approx 8.062$, so safety stock is
-$$SS = 2 \times \sqrt{65} \approx 16.12 \text{ units}.$$
+O desvio padrão é $\sqrt{65} \approx 8{,}062$, então o estoque de segurança é
+$$SS = 2 \times \sqrt{65} \approx 16{,}12 \text{ unidades}.$$
 
-## Counterexample
+## Contraexemplo
 
-Treating each echelon as an independent single-stage inventory system ignores that downstream demand is served from upstream stock and that lead times compound. If each stage sets safety stock using only its own local lead time and local demand variance, total chain safety stock can be insufficient during correlated demand surges. Conversely, summing independent safety stocks at every stage can overstock because a unit of echelon safety stock at an upstream stage buffers multiple downstream positions in a serial chain.
+Tratar cada echelon como um sistema de estoque de estágio único independente ignora que a demanda a jusante é atendida a partir do estoque a montante e que os lead times se acumulam. Se cada estágio define o estoque de segurança usando apenas seu próprio lead time local e a variância de demanda local, o estoque de segurança total da cadeia pode ser insuficiente durante picos de demanda correlacionados. Por outro lado, somar estoques de segurança independentes em cada estágio pode gerar excesso de estoque, porque uma unidade de estoque de segurança de echelon em um estágio a montante protege múltiplas posições a jusante em uma cadeia serial.
 
-A second failure is applying Clark-Scarf decomposition when fixed ordering costs exist at stages. The decomposition assumes separable stage costs without batch setup charges. With fixed order costs, echelon base-stock policies are generally not optimal and the problem becomes a multi-echelon lot-sizing problem.
+Uma segunda falha é aplicar a decomposição de Clark-Scarf quando existem custos fixos de pedido nos estágios. A decomposição assume custos de estágio separáveis sem encargos de setup de lote. Com custos fixos de pedido, as políticas base-stock de echelon geralmente não são ótimas e o problema se torna um problema de dimensionamento de lotes multi-echelon.
 
-## Common mistakes
+## Erros comuns
 
-Students often add stage standard deviations instead of aggregating variances $v_i L_i$ before taking the square root. Standard deviations do not add unless random variables are perfectly correlated. Another mistake uses only the local lead time $L_i$ for an upstream stage when downstream exposure actually spans cumulative lead time.
+Os estudantes frequentemente somam os desvios padrão dos estágios em vez de agregar as variâncias $v_i L_i$ antes de extrair a raiz quadrada. Desvios padrão não se somam, a menos que as variáveis aleatórias sejam perfeitamente correlacionadas. Outro erro usa apenas o lead time local $L_i$ para um estágio a montante quando a exposição a jusante na verdade abrange o lead time acumulado.
 
-A frequent conceptual error confuses pipeline inventory with safety stock. Pipeline inventory is in-transit stock equal to demand rate times lead time, while safety stock is extra buffer held against uncertainty. Finally, treating echelon holding cost as the same as local holding cost distorts stage tradeoffs; echelon cost accounts for value added across stages.
+Um erro conceitual frequente confunde estoque em trânsito com estoque de segurança. O estoque em trânsito é o estoque em trânsito igual à taxa de demanda vezes o lead time, enquanto o estoque de segurança é o buffer extra mantido contra a incerteza. Por fim, tratar o custo de manutenção de echelon como igual ao custo de manutenção local distorce os tradeoffs entre estágios; o custo de echelon contabiliza o valor agregado ao longo dos estágios.
 
-## Related concepts
+## Conceitos relacionados
 
-Multi-echelon serial chains extend base-stock policies and risk pooling across stages. They connect to the bullwhip effect because lead times and forecasting amplify orders upstream and to discrete-event simulation when exact Clark-Scarf assumptions fail under capacity or batch constraints.
+Cadeias seriais multi-echelon estendem as políticas base-stock e o agrupamento de riscos entre estágios. Elas se conectam ao efeito chicote (bullwhip) porque lead times e previsões amplificam os pedidos a montante, e à simulação de eventos discretos quando as hipóteses exatas de Clark-Scarf falham sob restrições de capacidade ou de lote.

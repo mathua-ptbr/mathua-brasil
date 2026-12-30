@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kutta-Joukowski lift per unit span",
-    "section": "Kutta-Joukowski lift per unit span",
+    "label": "Sustentação de Kutta-Joukowski por unidade de envergadura",
+    "section": "Sustentação por unidade de envergadura de Kutta-Joukowski",
     "subgoals": [
-      "Compute lift per unit span from density, speed and circulation",
-      "State the incompressible steady two-dimensional assumptions",
-      "Relate circulation sign to lift direction"
+      "Calcular a sustentação por unidade de envergadura a partir da densidade, da velocidade e da circulação",
+      "Enunciar as hipóteses de escoamento incompressível, permanente e bidimensional",
+      "Relacionar o sinal da circulação com a direção da sustentação"
     ]
   },
   {
-    "label": "Kutta condition for a circular cylinder",
-    "section": "Kutta condition for a circular cylinder",
+    "label": "Condição de Kutta para um cilindro circular",
+    "section": "Condição de Kutta para um cilindro circular",
     "subgoals": [
-      "Apply the Kutta condition to a circular cylinder at incidence",
-      "Compute circulation from freestream speed, radius and angle of attack",
-      "Explain how circulation moves the stagnation points"
+      "Aplicar a condição de Kutta a um cilindro circular com incidência",
+      "Calcular a circulação a partir da velocidade do escoamento livre, do raio e do ângulo de ataque",
+      "Explicar como a circulação desloca os pontos de estagnação"
     ]
   },
   {
-    "label": "Thin-airfoil lift and angle of attack",
-    "section": "Thin-airfoil lift and angle of attack",
+    "label": "Sustentação e ângulo de ataque na teoria do aerofólio fino",
+    "section": "Sustentação de perfil fino e ângulo de ataque",
     "subgoals": [
-      "Compute thin-airfoil lift per unit span from chord, speed and incidence",
-      "Convert angle of attack from degrees to sine and radians",
-      "State the small-angle and attached-flow limits of thin-airfoil theory"
+      "Calcular a sustentação por unidade de envergadura na teoria do aerofólio fino a partir da corda, da velocidade e da incidência",
+      "Converter o ângulo de ataque de graus para seno e radianos",
+      "Enunciar os limites de pequeno ângulo e de escoamento aderente da teoria do aerofólio fino"
     ]
   }
 ]

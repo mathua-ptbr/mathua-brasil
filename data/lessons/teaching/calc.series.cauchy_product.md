@@ -1,15 +1,15 @@
-# The Cauchy Product
+# O produto de Cauchy
 
-**Cauchy product:** the series whose terms are the sums of all pairwise products with matching index, the correct way to multiply two series term by term.
+**Produto de Cauchy:** a série cujos termos são as somas de todos os produtos dois a dois com índices que somam o mesmo valor, a maneira correta de multiplicar duas séries termo a termo.
 
-## Multiplying series
+## Multiplicando séries
 
-The product of two series is not formed by multiplying them term by term; it is formed by collecting all pairs of terms whose indices sum to the same value. The coefficient of the n-th power in the product is the sum of the products of the coefficients whose indices add to n. This is exactly what happens when two polynomials are multiplied and then the finite sums are replaced by series, so the Cauchy product is the natural extension of polynomial multiplication to infinite series.
+O produto de duas séries não é formado multiplicando-as termo a termo; ele é formado reunindo todos os pares de termos cujos índices somam o mesmo valor. O coeficiente da n-ésima potência no produto é a soma dos produtos dos coeficientes cujos índices somam n. É exatamente o que acontece quando dois polinômios são multiplicados e, em seguida, as somas finitas são substituídas por séries, de modo que o produto de Cauchy é a extensão natural da multiplicação de polinômios para séries infinitas.
 
-## Convergence of the product
+## Convergência do produto
 
-When both series converge absolutely, the Cauchy product converges absolutely and its sum is the product of the two sums. The proof groups the double sum by the index sum, which absolute convergence lets you do without changing the value. If only one series is absolutely convergent and the other merely convergent, the product still converges to the product of the sums, by the Mertens theorem. If neither is absolutely convergent, the product may fail to converge at all, so the hypothesis is not cosmetic.
+Quando ambas as séries convergem absolutamente, o produto de Cauchy converge absolutamente e sua soma é o produto das duas somas. A demonstração agrupa a soma dupla pelo índice da soma, o que a convergência absoluta permite fazer sem alterar o valor. Se apenas uma série é absolutamente convergente e a outra é meramente convergente, o produto ainda converge para o produto das somas, pelo teorema de Mertens. Se nenhuma delas é absolutamente convergente, o produto pode não convergir de modo algum, portanto a hipótese não é apenas estética.
 
-## The geometric example
+## O exemplo geométrico
 
-Multiplying the geometric series by itself is the cleanest example: the coefficient of the n-th power is the number of index pairs that add to n, which is n plus one. The product is therefore the series of n plus one times the n-th power, whose radius matches the geometrically determined radius of the factors. Reading the coefficient as a count of pairs is the intuition behind every Cauchy product and shows why the coefficient grows rather than staying constant.
+Multiplicar a série geométrica por ela mesma é o exemplo mais claro: o coeficiente da n-ésima potência é o número de pares de índices que somam n, que é n mais um. O produto é, portanto, a série de n mais um vezes a n-ésima potência, cujo raio coincide com o raio geometricamente determinado dos fatores. Ler o coeficiente como uma contagem de pares é a intuição por trás de todo produto de Cauchy e mostra por que o coeficiente cresce em vez de permanecer constante.

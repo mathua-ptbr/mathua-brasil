@@ -1,19 +1,19 @@
-# The saddle-point gap
+# A lacuna do ponto de sela
 
-The saddle gap measures how far a pair is from equilibrium. It is the worst improvement either player could make by moving alone, so a small gap certifies that the pair is nearly optimal.
+A lacuna do ponto de sela mede o quão longe um par está do equilíbrio. É a pior melhoria que qualquer um dos jogadores poderia obter movendo-se sozinho, de modo que uma lacuna pequena certifica que o par é quase ótimo.
 
-## The definition
+## A definição
 
-The gap is the maximum over the second block of the value minus the minimum over the first block, evaluated at the candidate pair. Both terms are single-block optimisations, so the gap can often be bounded without solving the full problem.
+A lacuna é o máximo sobre o segundo bloco do valor menos o mínimo sobre o primeiro bloco, avaliados no par candidato. Ambos os termos são otimizações de um único bloco, de modo que a lacuna frequentemente pode ser limitada sem resolver o problema completo.
 
-## Certification
+## Certificação
 
-A gap below a tolerance proves that the candidate pair is within that tolerance of the equilibrium value, for any function, convex or not. That makes the gap a stopping rule that does not assume the method converges.
+Uma lacuna abaixo de uma tolerância prova que o par candidato está dentro dessa tolerância do valor de equilíbrio, para qualquer função, convexa ou não. Isso faz da lacuna uma regra de parada que não pressupõe que o método converge.
 
-## Computing the gap
+## Calculando a lacuna
 
-For a bilinear problem the two single-block maxima are linear programs, so the gap is computable exactly. For a general convex-concave function the two terms need a small inner solve, and that cost is the price of a certificate.
+Para um problema bilinear, os dois máximos de um único bloco são programas lineares, de modo que a lacuna é computável exatamente. Para uma função convexa-côncava geral, os dois termos exigem uma pequena resolução interna, e esse custo é o preço de um certificado.
 
-To check your understanding, maximise over the second block, bound the distance to equilibrium and solve two single-block problems.
+Para verificar seu entendimento, maximize sobre o segundo bloco, limite a distância ao equilíbrio e resolva dois problemas de um único bloco.
 
-The saddle gap turns a convergence claim into a number, and a number can be checked.
+A lacuna do ponto de sela transforma uma afirmação de convergência em um número, e um número pode ser verificado.

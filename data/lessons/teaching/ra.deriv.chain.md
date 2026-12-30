@@ -1,15 +1,15 @@
-# The Chain Rule
+# A Regra da Cadeia
 
-**Chain rule:** the derivative of a composition is the derivative of the outer function at the inner value times the derivative of the inner function, so rates multiply along a chain.
+**Regra da cadeia:** a derivada de uma composição é a derivada da função externa no valor interno vezes a derivada da função interna, de modo que as taxas se multiplicam ao longo de uma cadeia.
 
-## Rates multiply
+## As taxas se multiplicam
 
-If a quantity depends on an intermediate quantity which in turn depends on the input, the overall rate of change is the product of the two rates. Written for a composition, the derivative of the outer function at the inner value times the derivative of the inner function at the input gives the derivative of the composition. The rule is not an approximation: dividing the change in the outer value by the change in the input and inserting the intermediate change in numerator and denominator turns the two quotients into the two derivatives in the limit.
+Se uma grandeza depende de uma grandeza intermediária que, por sua vez, depende da entrada, a taxa de variação total é o produto das duas taxas. Escrita para uma composição, a derivada da função externa no valor interno vezes a derivada da função interna na entrada fornece a derivada da composição. A regra não é uma aproximação: dividir a variação do valor externo pela variação da entrada e inserir a variação intermediária no numerador e no denominador transforma os dois quocientes nas duas derivadas no limite.
 
-## Worked: a power of a linear function
+## Resolvido: uma potência de uma função afim
 
-For the function that raises a linear expression to a whole power, the chain rule applies the power rule to the outer function and multiplies by the slope of the linear expression. If the inner value at the chosen point is some number, the derivative is the exponent times the coefficient times that inner value raised to the exponent minus one. Every step is arithmetic once the inner value is computed, and the result is the slope of the tangent to the composite curve at the point.
+Para a função que eleva uma expressão afim a uma potência inteira, a regra da cadeia aplica a regra da potência à função externa e multiplica pelo coeficiente angular da expressão afim. Se o valor interno no ponto escolhido é um certo número, a derivada é o expoente vezes o coeficiente vezes esse valor interno elevado ao expoente menos um. Cada passo é aritmético depois que o valor interno é calculado, e o resultado é o coeficiente angular da reta tangente à curva composta no ponto.
 
-## Chains of three and more
+## Cadeias de três e mais funções
 
-The rule extends to longer compositions: each link contributes its derivative, evaluated at the value it receives, and the derivatives multiply. For a composition of three functions the derivative is the outer derivative at the middle value times the middle derivative at the inner value times the inner derivative at the input. In differential notation the intermediate variables cancel formally, which is the bookkeeping that makes the chain rule look like ordinary fraction multiplication without pretending the derivatives are fractions.
+A regra se estende a composições mais longas: cada elo contribui com sua derivada, calculada no valor que recebe, e as derivadas se multiplicam. Para uma composição de três funções, a derivada é a derivada externa no valor intermediário vezes a derivada intermediária no valor interno vezes a derivada interna na entrada. Na notação diferencial, as variáveis intermediárias se cancelam formalmente, o que é a contabilidade que faz a regra da cadeia parecer uma multiplicação comum de frações sem fingir que as derivadas são frações.

@@ -1,21 +1,21 @@
-# Preconditioning
+# Pré-condicionamento
 
-A preconditioner multiplies the system by an approximate inverse. A good one reduces the condition number and with it the iteration count.
+Um pré-condicionador multiplica o sistema por uma inversa aproximada. Um bom pré-condicionador reduz o número de condição e, com ele, o número de iterações.
 
-## The idea
+## A ideia
 
-Solving a transformed system with the same solution can be easier. The preconditioner should be cheap to apply and close to the inverse of the matrix.
+Resolver um sistema transformado com a mesma solução pode ser mais fácil. O pré-condicionador deve ser barato de aplicar e próximo da inversa da matriz.
 
-## Condition number
+## Número de condição
 
-The iteration count of a first-order or Krylov method grows with the condition number. A preconditioner that lowers it lowers the count.
+O número de iterações de um método de primeira ordem ou de Krylov cresce com o número de condição. Um pré-condicionador que o reduz diminui a contagem.
 
-## Cost
+## Custo
 
-Each iteration pays for one preconditioner application. A strong preconditioner that is expensive can lose to a weak cheap one.
+Cada iteração paga por uma aplicação do pré-condicionador. Um pré-condicionador forte que é caro pode perder para um fraco e barato.
 
-To check your understanding, apply a preconditioner, compute a condition number and cost an application.
+Para verificar seu entendimento, aplique um pré-condicionador, calcule um número de condição e estime o custo de uma aplicação.
 
-Preconditioning is the art of changing the problem without changing its answer.
+O pré-condicionamento é a arte de mudar o problema sem mudar sua resposta.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

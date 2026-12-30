@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Tensor a sequence",
-      "Check exactness",
-      "Compare with projectives"
+      "Tensorizar uma sequência",
+      "Verificar a exatidão",
+      "Comparar com os projetivos"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Test the rationals",
-      "Test a cyclic group",
-      "Find the torsion obstruction"
+      "Testar os racionais",
+      "Testar um grupo cíclico",
+      "Encontrar o obstáculo de torção"
     ]
   },
   {
-    "label": "Local test",
-    "section": "Local test",
+    "label": "Teste local",
+    "section": "Teste local",
     "subgoals": [
-      "Localise at maximals",
-      "Test each piece",
-      "Conclude globally"
+      "Localizar nos maximais",
+      "Testar cada parte",
+      "Concluir globalmente"
     ]
   }
 ]

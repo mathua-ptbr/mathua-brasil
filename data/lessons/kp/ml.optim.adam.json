@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the first update",
-    "section": "Worked: the first update",
+    "label": "Resolvido: a primeira atualização",
+    "section": "Resolvido: a primeira atualização",
     "subgoals": [
-      "Accumulate the first and second moments",
-      "Divide out the initialization bias",
-      "Step with the corrected moments"
+      "Acumular o primeiro e o segundo momentos",
+      "Dividir o viés de inicialização",
+      "Dar o passo com os momentos corrigidos"
     ]
   },
   {
-    "label": "Worked: why moments adapt",
-    "section": "Worked: why moments adapt",
+    "label": "Resolvido: por que os momentos se adaptam",
+    "section": "Resolvido: por que os momentos se adaptam",
     "subgoals": [
-      "Average oscillations with momentum",
-      "Scale each weight by its variance",
-      "Read direction from m, size from v"
+      "Suavizar as oscilações com o momento",
+      "Escalar cada peso pela sua variância",
+      "Ler a direção em m e o tamanho em v"
     ]
   },
   {
-    "label": "When Adam is not the answer",
-    "section": "When Adam is not the answer",
+    "label": "Quando o Adam não é a resposta",
+    "section": "Quando o Adam não é a resposta",
     "subgoals": [
-      "Compare final generalization with SGD",
-      "Weigh prototyping speed against accuracy",
-      "Switch optimizers where it matters"
+      "Comparar a generalização final com o SGD",
+      "Pesar a velocidade de prototipagem contra a acurácia",
+      "Trocar de otimizador onde isso importa"
     ]
   }
 ]

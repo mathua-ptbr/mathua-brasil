@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rearranging the terms",
-    "section": "Rearranging the terms",
+    "label": "Reordenando os termos",
+    "section": "Rearranjando os termos",
     "subgoals": [
-      "Describe the reordering as a bijection",
-      "Compare partial sums through different finite sets",
-      "Ask whether the limit is unchanged"
+      "Descrever a reordenação como uma bijeção",
+      "Comparar somas parciais por meio de diferentes conjuntos finitos",
+      "Perguntar se o limite permanece inalterado"
     ]
   },
   {
-    "label": "Absolutely convergent series are order-blind",
-    "section": "Absolutely convergent series are order-blind",
+    "label": "Séries absolutamente convergentes são insensíveis à ordem",
+    "section": "Séries absolutamente convergentes são cegas à ordem",
     "subgoals": [
-      "Use the convergence of the absolute series",
-      "Bound the displaced mass",
-      "Show both partial sums meet at the same limit"
+      "Usar a convergência da série dos valores absolutos",
+      "Limitar a massa deslocada",
+      "Mostrar que ambas as somas parciais chegam ao mesmo limite"
     ]
   },
   {
-    "label": "Riemann's rearrangement theorem",
-    "section": "Riemann's rearrangement theorem",
+    "label": "Teorema da reordenação de Riemann",
+    "section": "Teorema do rearranjo de Riemann",
     "subgoals": [
-      "Split into positive and negative parts",
-      "Push the sum above the target",
-      "Pull it back below it"
+      "Separar em partes positiva e negativa",
+      "Empurrar a soma acima do alvo",
+      "Trazê-la de volta para baixo do alvo"
     ]
   }
 ]

@@ -1,13 +1,13 @@
-# Arithmetic Functions and Dirichlet Convolution
+# Funções Aritméticas e Convolução de Dirichlet
 
-## Divisor Functions
+## Funções Divisoras
 
-An arithmetic function assigns a number to each positive integer. The divisor function d(n) counts divisors, the sum-of-divisors function sigma(n) adds them, and Euler's totient phi(n) counts the integers up to n that are coprime to n. These functions are the vocabulary in which much of elementary number theory is written.
+Uma função aritmética associa um número a cada inteiro positivo. A função divisora d(n) conta os divisores, a função soma dos divisores sigma(n) os soma, e a função totiente de Euler phi(n) conta os inteiros até n que são coprimos com n. Essas funções são o vocabulário no qual boa parte da teoria elementar dos números é escrita.
 
-## Dirichlet Convolution
+## Convolução de Dirichlet
 
-The Dirichlet convolution of two arithmetic functions is defined by summing over pairs whose product is n. Convolution turns the pointwise product of Dirichlet series into a new function and makes the divisor sum the convolution of the constant function one with the identity. The Mobius function is the inverse of the constant function under this operation.
+A convolução de Dirichlet de duas funções aritméticas é definida somando sobre pares cujo produto é n. A convolução transforma o produto ponto a ponto de séries de Dirichlet em uma nova função e faz da soma dos divisores a convolução da função constante um com a identidade. A função de Möbius é o inverso da função constante sob essa operação.
 
-## Multiplicative Functions
+## Funções Multiplicativas
 
-Many arithmetic functions are multiplicative, meaning that their value on a product of coprime arguments is the product of their values. A multiplicative function is therefore determined by its values on prime powers. This reduces a computation on a large integer to a small table indexed by the primes that divide it.
+Muitas funções aritméticas são multiplicativas, o que significa que seu valor em um produto de argumentos coprimos é o produto de seus valores. Uma função multiplicativa é, portanto, determinada por seus valores nas potências de primos. Isso reduz um cálculo sobre um inteiro grande a uma pequena tabela indexada pelos primos que o dividem.

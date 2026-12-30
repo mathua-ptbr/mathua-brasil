@@ -1,21 +1,21 @@
-# Cheeger's inequality
+# Desigualdade de Cheeger
 
-Cheeger's inequality relates the edge expansion of a graph to the second eigenvalue of its normalized Laplacian.
+A desigualdade de Cheeger relaciona a expansão de arestas de um grafo ao segundo autovalor do seu laplaciano normalizado.
 
-## Edge expansion
+## Expansão de arestas
 
-The Cheeger constant \(h(G)\) is the minimum of \(|\partial S|/|S|\) over sets \(S\) of at most half the vertices. It measures the cheapest way to cut off a small piece.
+A constante de Cheeger \(h(G)\) é o mínimo de \(|\partial S|/|S|\) sobre conjuntos \(S\) com no máximo metade dos vértices. Ela mede a maneira mais barata de separar uma pequena parte.
 
-## The inequality
+## A desigualdade
 
-For the normalized Laplacian, \(\frac{1-\lambda_2}{2}\le h(G)\le\sqrt{2(1-\lambda_2)}\). A large spectral gap therefore forces good expansion, and good expansion forces a gap, up to a square root.
+Para o laplaciano normalizado, \(\frac{1-\lambda_2}{2}\le h(G)\le\sqrt{2(1-\lambda_2)}\). Portanto, um intervalo espectral grande força uma boa expansão, e uma boa expansão força um intervalo, a menos de uma raiz quadrada.
 
-## Examples
+## Exemplos
 
-The complete graph \(K_n\) has \(h=n/2\) and \(\lambda_2=n/(n-1)\), so the upper bound is far from tight. A long path has small \(h\) and small \(\lambda_2\), and the two sides of the inequality are of the same order.
+O grafo completo \(K_n\) tem \(h=n/2\) e \(\lambda_2=n/(n-1)\), de modo que a cota superior está longe de ser justa. Um caminho longo tem \(h\) pequeno e \(\lambda_2\) pequeno, e os dois lados da desigualdade são da mesma ordem.
 
-To check your understanding, choose a small set, lower bound the gap and compute the complete graph case.
+Para verificar seu entendimento, escolha um conjunto pequeno, obtenha uma cota inferior para o intervalo e calcule o caso do grafo completo.
 
-The spectral gap and the cheapest cut bound each other, with a square-root loss in one direction.
+O intervalo espectral e o corte mais barato limitam-se mutuamente, com uma perda de raiz quadrada em uma das direções.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

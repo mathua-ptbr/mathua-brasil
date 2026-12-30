@@ -1,21 +1,21 @@
-# Growth rates of groups
+# Taxas de crescimento de grupos
 
-The growth function counts elements inside a ball of radius \(n\) in the Cayley graph. Abelian groups grow polynomially, free groups grow exponentially, and the degree is a quasi-isometry invariant.
+A função de crescimento conta os elementos dentro de uma bola de raio \(n\) no grafo de Cayley. Grupos abelianos crescem polinomialmente, grupos livres crescem exponencialmente, e o grau é um invariante de quase-isometria.
 
-## Abelian groups
+## Grupos abelianos
 
-The group \(\mathbb{Z}^n\) has polynomial growth of degree \(n\). The ball of radius \(r\) has roughly \(r^n\) elements.
+O grupo \(\mathbb{Z}^n\) tem crescimento polinomial de grau \(n\). A bola de raio \(r\) tem aproximadamente \(r^n\) elementos.
 
-## Products
+## Produtos
 
-Polynomial growth degrees add under direct product. The group \(\mathbb{Z}^n \times \mathbb{Z}^m\) has growth degree \(n + m\).
+Os graus de crescimento polinomial se somam no produto direto. O grupo \(\mathbb{Z}^n \times \mathbb{Z}^m\) tem grau de crescimento \(n + m\).
 
-## Free groups
+## Grupos livres
 
-A free group of rank at least two has exponential growth. The number of reduced words of length \(n\) grows exponentially, because every generator may be followed by any generator except its inverse.
+Um grupo livre de posto pelo menos dois tem crescimento exponencial. O número de palavras reduzidas de comprimento \(n\) cresce exponencialmente, porque cada gerador pode ser seguido por qualquer gerador exceto o seu inverso.
 
-To check your understanding, read the dimension, add the degrees and recognise exponential growth.
+Para verificar sua compreensão, leia a dimensão, some os graus e reconheça o crescimento exponencial.
 
-Growth degree is the dimension of an abelian group seen from infinity.
+O grau de crescimento é a dimensão de um grupo abeliano vista do infinito.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

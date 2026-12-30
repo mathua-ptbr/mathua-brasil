@@ -1,49 +1,49 @@
 [
   {
-    "label": "Discovery and finish times",
-    "section": "Discovery and finish times",
+    "label": "Tempos de descoberta e de término",
+    "section": "Tempos de descoberta e de término",
     "subgoals": [
-      "State the governing relation for depth-first search",
-      "Identify the quantities in the discovery and finish times step",
-      "Carry out the discovery and finish times computation"
+      "Enunciar a relação que rege a busca em profundidade",
+      "Identificar as grandezas na etapa de tempos de descoberta e de término",
+      "Realizar o cálculo dos tempos de descoberta e de término"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "Depth-first follows one branch",
-      "caption": "Depth-first search follows one neighbour as far as it can before backtracking. The visit order is the discovery order, and the highlighted edges form the depth-first tree.",
+      "title": "A busca em profundidade segue um único ramo",
+      "caption": "A busca em profundidade segue um vizinho o mais longe que pode antes de retroceder. A ordem de visita é a ordem de descoberta, e as arestas destacadas formam a árvore de busca em profundidade.",
       "params": {
         "algorithm": "dfs",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "After A → B → C, which node does depth-first discover next?",
+        "question": "Após A → B → C, qual nó a busca em profundidade descobre em seguida?",
         "options": [
           "D",
           "F",
           "E"
         ],
         "answer": 1,
-        "explain": "From C the unvisited neighbour is F, so depth-first goes to F before returning to C. D and E are reached only after that branch is exhausted."
+        "explain": "A partir de C, o vizinho não visitado é F, então a busca em profundidade vai para F antes de retornar a C. D e E só são alcançados depois que esse ramo se esgota."
       }
     }
   },
   {
-    "label": "The DFS tree",
-    "section": "The DFS tree",
+    "label": "A árvore de busca em profundidade",
+    "section": "A árvore da DFS",
     "subgoals": [
-      "State the governing relation for depth-first search",
-      "Identify the quantities in the the dfs tree step",
-      "Carry out the the dfs tree computation"
+      "Enunciar a relação que rege a busca em profundidade",
+      "Identificar as grandezas na etapa da árvore de busca em profundidade",
+      "Realizar o cálculo da árvore de busca em profundidade"
     ]
   },
   {
-    "label": "Why order matters",
-    "section": "Why order matters",
+    "label": "Por que a ordem importa",
+    "section": "Por que a ordem importa",
     "subgoals": [
-      "State the governing relation for depth-first search",
-      "Identify the quantities in the why order matters step",
-      "Carry out the why order matters computation"
+      "Enunciar a relação que rege a busca em profundidade",
+      "Identificar as grandezas na etapa de por que a ordem importa",
+      "Realizar o cálculo de por que a ordem importa"
     ]
   }
 ]

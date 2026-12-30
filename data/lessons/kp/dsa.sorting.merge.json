@@ -1,29 +1,29 @@
 [
   {
-    "label": "The merge step",
-    "section": "The merge step",
+    "label": "A etapa de intercalação",
+    "section": "A etapa de intercalação",
     "subgoals": [
-      "Compare the two run fronts",
-      "Preserve sortedness of the output",
-      "Count the comparisons in a merge"
+      "Comparar as frentes das duas sequências ordenadas",
+      "Preservar a ordenação da saída",
+      "Contar as comparações em uma intercalação"
     ]
   },
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Write T(n)=2T(n/2)+Theta(n)",
-      "Apply the master theorem",
-      "Distinguish the levels from the leaves"
+      "Escrever T(n)=2T(n/2)+Theta(n)",
+      "Aplicar o teorema mestre",
+      "Distinguir os níveis das folhas"
     ]
   },
   {
-    "label": "Stability and inversions",
-    "section": "Stability and inversions",
+    "label": "Estabilidade e inversões",
+    "section": "Estabilidade e inversões",
     "subgoals": [
-      "Break ties to the left run",
-      "Identify the inversion pairs",
-      "Count inversions across a merge"
+      "Desempatar para a sequência da esquerda",
+      "Identificar os pares de inversão",
+      "Contar inversões ao longo de uma intercalação"
     ]
   }
 ]

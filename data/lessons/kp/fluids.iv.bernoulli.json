@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bernoulli's equation between two stations",
-    "section": "Bernoulli's equation between two stations",
+    "label": "Equação de Bernoulli entre duas seções",
+    "section": "Equação de Bernoulli entre duas seções",
     "subgoals": [
-      "Apply Bernoulli's equation between two points on a streamline",
-      "Compute downstream pressure from velocity change and elevation change",
-      "Convert dynamic and hydrostatic head contributions to pressure in kPa"
+      "Aplicar a equação de Bernoulli entre dois pontos de uma linha de corrente",
+      "Calcular a pressão a jusante a partir da variação de velocidade e da variação de elevação",
+      "Converter as contribuições de carga dinâmica e hidrostática em pressão em kPa"
     ]
   },
   {
-    "label": "Torricelli efflux speed and discharge",
-    "section": "Torricelli efflux speed and discharge",
+    "label": "Velocidade de efusão de Torricelli e vazão",
+    "section": "Velocidade de efusão de Torricelli e vazão",
     "subgoals": [
-      "Derive Torricelli efflux speed from Bernoulli without losses",
-      "Compute discharge flow rate including a discharge coefficient",
-      "State the large-tank and atmospheric-pressure assumptions"
+      "Deduzir a velocidade de efusão de Torricelli a partir de Bernoulli sem perdas",
+      "Calcular a vazão incluindo um coeficiente de descarga",
+      "Enunciar as hipóteses de tanque grande e de pressão atmosférica"
     ]
   },
   {
-    "label": "Venturi meter flow rate",
-    "section": "Venturi meter flow rate",
+    "label": "Vazão em medidor Venturi",
+    "section": "Vazão em medidor Venturi",
     "subgoals": [
-      "Derive the Venturi flow-rate formula from Bernoulli and continuity",
-      "Compute ideal flow rate from throat diameter, pressure drop and density",
-      "Explain why a discharge coefficient lowers the ideal flow rate"
+      "Deduzir a fórmula de vazão do Venturi a partir de Bernoulli e da continuidade",
+      "Calcular a vazão ideal a partir do diâmetro da garganta, da queda de pressão e da densidade",
+      "Explicar por que um coeficiente de descarga reduz a vazão ideal"
     ]
   }
 ]

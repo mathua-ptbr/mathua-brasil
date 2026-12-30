@@ -1,29 +1,29 @@
 [
   {
-    "label": "The state",
-    "section": "The state",
+    "label": "O estado",
+    "section": "O estado",
     "subgoals": [
-      "Count position and velocity",
-      "Double the oscillator count",
-      "Write the first-order size"
+      "Contar posição e velocidade",
+      "Dobrar o número de osciladores",
+      "Escrever o tamanho de primeira ordem"
     ]
   },
   {
-    "label": "The stiffness matrix",
-    "section": "The stiffness matrix",
+    "label": "A matriz de rigidez",
+    "section": "A matriz de rigidez",
     "subgoals": [
-      "Count the entries",
-      "Read the symmetry",
-      "Identify the mode shapes"
+      "Contar as entradas",
+      "Ler a simetria",
+      "Identificar os modos de vibração"
     ]
   },
   {
-    "label": "Two equal masses",
-    "section": "Two equal masses",
+    "label": "Duas massas iguais",
+    "section": "Duas massas iguais",
     "subgoals": [
-      "Find the zero mode",
-      "Square the relative frequency",
-      "Separate translation from motion"
+      "Encontrar o modo nulo",
+      "Elevar ao quadrado a frequência relativa",
+      "Separar a translação do movimento"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Topological equivalence",
-    "section": "Topological equivalence",
+    "label": "Equivalência topológica",
+    "section": "Equivalência topológica",
     "subgoals": [
-      "Compare the two collections of open sets",
-      "Inherit sequences and continuity",
-      "Keep the distances out of it"
+      "Comparar as duas coleções de conjuntos abertos",
+      "Herdar sequências e continuidade",
+      "Deixar as distâncias de fora"
     ]
   },
   {
-    "label": "Bounded and unbounded metrics",
-    "section": "Bounded and unbounded metrics",
+    "label": "Métricas limitadas e ilimitadas",
+    "section": "Métricas limitadas e ilimitadas",
     "subgoals": [
-      "Make every distance below one",
-      "Notice the open sets are unchanged",
-      "See that Cauchy sequences can change"
+      "Fazer com que toda distância seja menor que um",
+      "Observar que os conjuntos abertos não mudam",
+      "Ver que as sequências de Cauchy podem mudar"
     ]
   },
   {
-    "label": "Lipschitz and uniform equivalence",
-    "section": "Lipschitz and uniform equivalence",
+    "label": "Equivalência de Lipschitz e uniforme",
+    "section": "Equivalência de Lipschitz e uniforme",
     "subgoals": [
-      "Bound one metric by a constant times the other",
-      "Preserve Cauchy sequences and completeness",
-      "Place uniform equivalence in between"
+      "Limitar uma métrica por uma constante vezes a outra",
+      "Preservar sequências de Cauchy e completude",
+      "Colocar a equivalência uniforme no meio"
     ]
   }
 ]

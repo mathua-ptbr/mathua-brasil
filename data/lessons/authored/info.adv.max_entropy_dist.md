@@ -1,43 +1,43 @@
-# Maximum-entropy distributions under moment constraints
+# Distribuições de máxima entropia sob restrições de momentos
 
-The maximum-entropy principle selects the least informative distribution compatible with known moments. Under support and moment constraints the solution is an exponential-family distribution whose Lagrange multipliers encode the constraints.
+O princípio da máxima entropia seleciona a distribuição menos informativa compatível com os momentos conhecidos. Sob restrições de suporte e de momentos, a solução é uma distribuição da família exponencial cujos multiplicadores de Lagrange codificam as restrições.
 
-## Maximum entropy principle and moment constraints
+## Princípio da máxima entropia e restrições de momentos
 
-Given a set of distributions $\mathcal P$ satisfying normalization and expectation constraints $\mathbb E[f_i(X)]=c_i$, the maximum-entropy distribution maximizes $H(X)=-\sum p(x)\log_2 p(x)$ over $\mathcal P$. For finite discrete alphabets the optimum exists if $\mathcal P$ is nonempty. The Lagrangian has the form $L(p)=-\sum_x p(x)\log_2 p(x)+\lambda_0(\sum_x p(x)-1)+\sum_i\lambda_i(\sum_x p(x)f_i(x)-c_i)$, and setting derivatives to zero gives the exponential-family form
+Dado um conjunto de distribuições $\mathcal P$ que satisfazem a normalização e as restrições de esperança $\mathbb E[f_i(X)]=c_i$, a distribuição de máxima entropia maximiza $H(X)=-\sum p(x)\log_2 p(x)$ sobre $\mathcal P$. Para alfabetos discretos finitos, o ótimo existe se $\mathcal P$ for não vazio. A lagrangiana tem a forma $L(p)=-\sum_x p(x)\log_2 p(x)+\lambda_0(\sum_x p(x)-1)+\sum_i\lambda_i(\sum_x p(x)f_i(x)-c_i)$, e igualar as derivadas a zero fornece a forma da família exponencial
 $$p(x)\propto 2^{\sum_i\lambda_i f_i(x)}.$$
-The multipliers are chosen to satisfy the constraints, and the maximum is unique because entropy is strictly concave.
+Os multiplicadores são escolhidos para satisfazer as restrições, e o máximo é único porque a entropia é estritamente côncava.
 
-## Discrete distributions: uniform and geometric
+## Distribuições discretas: uniforme e geométrica
 
-With only normalization on a finite set of size $n$ all multipliers vanish and the uniform distribution maximizes entropy with $H=\log_2 n$. For nonnegative integers $\{0,1,2,\dots\}$ with prescribed mean $\mu$ the maximum entropy distribution is geometric with parameter $1/(1+\mu)$:
+Com apenas a normalização em um conjunto finito de tamanho $n$, todos os multiplicadores se anulam e a distribuição uniforme maximiza a entropia com $H=\log_2 n$. Para os inteiros não negativos $\{0,1,2,\dots\}$ com média prescrita $\mu$, a distribuição de máxima entropia é a geométrica com parâmetro $1/(1+\mu)$:
 $$p(k)=\frac{1}{1+\mu}\left(\frac{\mu}{1+\mu}\right)^k,\qquad H=(1+\mu)\log_2(1+\mu)-\mu\log_2\mu.$$
-For $\mu=1$ this gives $p(k)=2^{-(k+1)}$ and $H=2$ bits. The geometric distribution is the discrete analogue of the exponential distribution for a mean constraint.
+Para $\mu=1$, isso dá $p(k)=2^{-(k+1)}$ e $H=2$ bits. A distribuição geométrica é o análogo discreto da distribuição exponencial para uma restrição de média.
 
-## Continuous distributions: uniform, exponential and Gaussian
+## Distribuições contínuas: uniforme, exponencial e gaussiana
 
-On a bounded interval $[a,b]$ the maximum-entropy density is uniform with $h=\log_2(b-a)$. On $[0,\infty)$ with mean $\mu$ it is exponential with density $e^{-x/\mu}/\mu$ and $h=\log_2(e\mu)$. On $\mathbb R$ with mean $\mu$ and variance $\sigma^2$ it is Gaussian $N(\mu,\sigma^2)$ with $h=\tfrac12\log_2(2\pi e\sigma^2)$. Each case follows from the exponential-family form with the support indicator and the corresponding moment or support constraints; KL divergence to the maximizer certifies optimality by Gibbs' inequality.
+Em um intervalo limitado $[a,b]$, a densidade de máxima entropia é uniforme com $h=\log_2(b-a)$. Em $[0,\infty)$ com média $\mu$, é exponencial com densidade $e^{-x/\mu}/\mu$ e $h=\log_2(e\mu)$. Em $\mathbb R$ com média $\mu$ e variância $\sigma^2$, é a gaussiana $N(\mu,\sigma^2)$ com $h=\tfrac12\log_2(2\pi e\sigma^2)$. Cada caso decorre da forma da família exponencial com o indicador de suporte e a correspondente restrição de momento ou de suporte; a divergência KL em relação ao maximizador certifica a otimalidade pela desigualdade de Gibbs.
 
-## Theorem
+## Teorema
 
-Among distributions satisfying normalization and moment constraints $\mathbb E[f_i(X)]=c_i$, entropy is maximized by an exponential-family law
+Entre as distribuições que satisfazem a normalização e as restrições de momentos $\mathbb E[f_i(X)]=c_i$, a entropia é maximizada por uma lei da família exponencial
 $$p(x)\propto 2^{\sum_i\lambda_i f_i(x)}$$
-with multipliers chosen to meet the constraints. Setting the derivative of the Lagrangian to zero gives $\log_2 p(x)=\text{const}+\sum_i\lambda_i f_i(x)$ on the support, and strict concavity of entropy makes the maximizer unique. The uniform, geometric, exponential and Gaussian laws are the instances for their respective support and moment constraints.
+com multiplicadores escolhidos para atender às restrições. Igualar a derivada da lagrangiana a zero fornece $\log_2 p(x)=\text{const}+\sum_i\lambda_i f_i(x)$ no suporte, e a concavidade estrita da entropia torna o maximizador único. As leis uniforme, geométrica, exponencial e gaussiana são as instâncias para suas respectivas restrições de suporte e de momentos.
 
-## Worked example
+## Exemplo resolvido
 
-Take a geometric distribution with mean $\mu=3$. Its maximum entropy is
+Tome uma distribuição geométrica com média $\mu=3$. Sua entropia máxima é
 $$H=(1+3)\log_2 4-3\log_2 3=4\cdot 2-3\cdot 1.584963=8-4.754889=3.245112\text{ bits}.$$
-The geometric probabilities are $p(k)=\tfrac14(\tfrac34)^k$ for $k=0,1,2,\dots$ with mean $\mu=(1-p)/p=3$. For comparison, a uniform distribution on five points has entropy $\log_2 5=2.321928$ bits but does not match a geometric tail constraint, while an exponential density with mean 4 has differential entropy $\log_2(4e)=2+1.442695=3.442695$ bits. A Gaussian with variance 4 has $h=\tfrac12\log_2(8\pi e)=3.047096$ bits.
+As probabilidades geométricas são $p(k)=\tfrac14(\tfrac34)^k$ para $k=0,1,2,\dots$ com média $\mu=(1-p)/p=3$. Para comparação, uma distribuição uniforme em cinco pontos tem entropia $\log_2 5=2.321928$ bits, mas não corresponde a uma restrição de cauda geométrica, enquanto uma densidade exponencial com média 4 tem entropia diferencial $\log_2(4e)=2+1.442695=3.442695$ bits. Uma gaussiana com variância 4 tem $h=\tfrac12\log_2(8\pi e)=3.047096$ bits.
 
-## Counterexample
+## Contraexemplo
 
-There is no uniform maximum-entropy distribution on the countably infinite nonnegative integers. If one assigns equal probability to every nonnegative integer, total mass cannot sum to one. The geometric distribution maximizes entropy under a finite mean constraint, and without any mean constraint the supremum of entropy over distributions on the countable set is infinite because one can spread mass over an arbitrarily large finite prefix. Claiming that finite support uniform extends directly to infinite countable support is false.
+Não existe distribuição uniforme de máxima entropia sobre os inteiros não negativos infinitos enumeráveis. Se atribuirmos probabilidade igual a cada inteiro não negativo, a massa total não pode somar um. A distribuição geométrica maximiza a entropia sob uma restrição de média finita, e sem qualquer restrição de média o supremo da entropia sobre distribuições no conjunto enumerável é infinito, pois é possível espalhar massa sobre um prefixo finito arbitrariamente grande. Afirmar que a uniforme de suporte finito se estende diretamente ao suporte enumerável infinito é falso.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to apply the Gaussian maximum-entropy form to a variable supported on $[0,\infty)$, where the Gaussian assigns negative values and is not feasible. Another error is to maximize entropy without enforcing the expectation constraints and then quote the uniform distribution; the moment constraints are precisely what produce the geometric, exponential or Gaussian forms.
+Um erro comum é aplicar a forma gaussiana de máxima entropia a uma variável com suporte em $[0,\infty)$, onde a gaussiana atribui valores negativos e não é viável. Outro erro é maximizar a entropia sem impor as restrições de esperança e então citar a distribuição uniforme; as restrições de momentos são precisamente o que produz as formas geométrica, exponencial ou gaussiana.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on KL divergence and Gibbs' inequality and leads to maximum-entropy modeling, exponential families and Sanov's theorem.
+Esta aula se apoia na divergência KL e na desigualdade de Gibbs e conduz à modelagem por máxima entropia, às famílias exponenciais e ao teorema de Sanov.

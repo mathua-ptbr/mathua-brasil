@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rectangular cavity resonant mode frequencies",
-    "section": "Rectangular cavity resonant mode frequencies",
+    "label": "Frequências dos modos ressonantes de uma cavidade retangular",
+    "section": "Frequências dos modos ressonantes de uma cavidade retangular",
     "subgoals": [
-      "Evaluate cavity mode frequency f_mnp = (v/2) sqrt((m/a)^2 + (n/b)^2 + (p/d)^2)",
-      "Identify valid index combinations for TE and TM resonant modes",
-      "Determine the lowest fundamental resonant mode from cavity side lengths"
+      "Calcular a frequência do modo da cavidade f_mnp = (v/2) sqrt((m/a)^2 + (n/b)^2 + (p/d)^2)",
+      "Identificar combinações válidas de índices para os modos ressonantes TE e TM",
+      "Determinar o modo ressonante fundamental mais baixo a partir dos comprimentos dos lados da cavidade"
     ]
   },
   {
-    "label": "Quality factor, stored energy and power dissipation",
-    "section": "Quality factor, stored energy and power dissipation",
+    "label": "Fator de qualidade, energia armazenada e dissipação de potência",
+    "section": "Fator de qualidade, energia armazenada e dissipação de potência",
     "subgoals": [
-      "Compute quality factor Q = omega_0 U / P_loss from stored energy and wall loss power",
-      "Solve for wall power dissipation given resonant frequency, energy and Q",
-      "Relate cavity Q geometrically to volume divided by skin depth times wall area"
+      "Calcular o fator de qualidade Q = omega_0 U / P_loss a partir da energia armazenada e da potência dissipada nas paredes",
+      "Determinar a potência dissipada nas paredes dadas a frequência de ressonância, a energia e o Q",
+      "Relacionar geometricamente o Q da cavidade ao volume dividido pela profundidade pelicular vezes a área das paredes"
     ]
   },
   {
-    "label": "Resonance bandwidth and energy decay time",
-    "section": "Resonance bandwidth and energy decay time",
+    "label": "Largura de banda de ressonância e tempo de decaimento da energia",
+    "section": "Largura de banda da ressonância e tempo de decaimento da energia",
     "subgoals": [
-      "Compute FWHM resonance bandwidth delta-f = f_0 / Q for a high-Q cavity",
-      "Evaluate exponential energy ring-down time tau_E = Q / omega_0",
-      "Distinguish energy decay time tau_E from field-amplitude decay time 2 tau_E"
+      "Calcular a largura de banda de ressonância a meia altura delta-f = f_0 / Q para uma cavidade de alto Q",
+      "Calcular o tempo de decaimento exponencial da energia tau_E = Q / omega_0",
+      "Distinguir o tempo de decaimento da energia tau_E do tempo de decaimento da amplitude do campo 2 tau_E"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The Alexander polynomial
+# O polinômio de Alexander
 
-The Alexander polynomial is a Laurent polynomial invariant of a knot. It is defined up to multiplication by a power of the variable, and its degree bounds the Seifert genus.
+O polinômio de Alexander é um invariante de nó dado por um polinômio de Laurent. Ele é definido a menos de multiplicação por uma potência da variável, e seu grau limita o gênero de Seifert.
 
-## The degree
+## O grau
 
-The trefoil has Alexander polynomial \(t^2 - t + 1\), of degree two. The degree equals twice the Seifert genus.
+O nó trevo tem polinômio de Alexander \(t^2 - t + 1\), de grau dois. O grau é igual ao dobro do gênero de Seifert.
 
-## Evaluation at one
+## Avaliação em um
 
-Every Alexander polynomial satisfies \(\Delta(1) = \pm 1\). The absolute value is one for every knot.
+Todo polinômio de Alexander satisfaz \(\Delta(1) = \pm 1\). O valor absoluto é um para todo nó.
 
-## Torus knots
+## Nós toroidais
 
-The torus knot \(T(p,q)\) has Alexander polynomial of degree \((p-1)(q-1)\). The trefoil gives degree two.
+O nó toroidal \(T(p,q)\) tem polinômio de Alexander de grau \((p-1)(q-1)\). O trevo fornece grau dois.
 
-To check your understanding, read the polynomial degree, evaluate at one and multiply the shifted parameters.
+Para verificar seu entendimento, leia o grau do polinômio, avalie em um e multiplique os parâmetros deslocados.
 
-The Alexander polynomial is the classical computable knot invariant.
+O polinômio de Alexander é o invariante de nó computável clássico.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,39 +1,39 @@
-# Closed-loop feedback, sensitivity and disturbance rejection
+# Realimentação em malha fechada, sensibilidade e rejeição de distúrbios
 
-Negative feedback compares a measured output with a reference and uses the error to drive a plant. It reduces sensitivity to plant variations, rejects disturbances and shapes bandwidth, but it also introduces stability constraints. The closed-loop transfer function, sensitivity function and disturbance transfer function are the basic algebraic objects of feedback analysis.
+A realimentação negativa compara uma saída medida com uma referência e usa o erro para acionar uma planta. Ela reduz a sensibilidade a variações da planta, rejeita distúrbios e molda a largura de banda, mas também introduz restrições de estabilidade. A função de transferência em malha fechada, a função sensibilidade e a função de transferência de distúrbio são os objetos algébricos básicos da análise de realimentação.
 
-## Definition
+## Definição
 
-Consider a linear time-invariant feedback loop with forward transfer function $G(s)$ and feedback transfer function $H(s)$ in the path returning the output to a negative summing junction. The closed-loop transfer function is $T(s)=G(s)/(1+G(s)H(s))$ and the sensitivity function is $S(s)=1/(1+G(s)H(s))$. The identity $S+HT=1$ holds. For unity feedback $H=1$ this becomes $S+T=1$. If a disturbance $D(s)$ enters at the plant input, its contribution to the output is $G(s)D(s)/(1+G(s)H(s))$. All formulas require $1+GH$ not identically zero at the operating frequency and assume the loop is internally stable.
+Considere um laço de realimentação linear e invariante no tempo com função de transferência direta $G(s)$ e função de transferência de realimentação $H(s)$ no caminho que retorna a saída a um somador negativo. A função de transferência em malha fechada é $T(s)=G(s)/(1+G(s)H(s))$ e a função sensibilidade é $S(s)=1/(1+G(s)H(s))$. Vale a identidade $S+HT=1$. Para realimentação unitária $H=1$, isso se torna $S+T=1$. Se um distúrbio $D(s)$ entra na entrada da planta, sua contribuição para a saída é $G(s)D(s)/(1+G(s)H(s))$. Todas as fórmulas exigem que $1+GH$ não seja identicamente nulo na frequência de operação e assumem que o laço é internamente estável.
 
-## Closed-loop gain from forward and feedback paths
+## Ganho em malha fechada a partir dos caminhos direto e de realimentação
 
-The negative-feedback loop reduces the role of the forward gain in the closed-loop response. At DC with forward gain $G$ and feedback $H$, the closed-loop gain is $T=G/(1+GH)$. When $GH$ is much larger than one, $T$ approaches $1/H$, so the closed-loop gain is set mainly by the feedback network as long as the loop remains stable. Increasing $G$ with fixed positive $H$ increases $T$ toward the limit $1/H$ from below.
+O laço de realimentação negativa reduz o papel do ganho direto na resposta em malha fechada. Em corrente contínua, com ganho direto $G$ e realimentação $H$, o ganho em malha fechada é $T=G/(1+GH)$. Quando $GH$ é muito maior que um, $T$ se aproxima de $1/H$, de modo que o ganho em malha fechada é determinado principalmente pela rede de realimentação, desde que o laço permaneça estável. Aumentar $G$ com $H$ positivo fixo aumenta $T$ em direção ao limite $1/H$ por baixo.
 
-## Sensitivity and disturbance rejection
+## Sensibilidade e rejeição de distúrbios
 
-The sensitivity $S=1/(1+GH)$ measures how strongly closed-loop behavior depends on multiplicative plant variations and captures low-frequency disturbance rejection. For a disturbance $D$ entering at the plant input, the output contribution is $PD/(1+PC)$ where $P$ is the plant and $C$ the controller. Large loop gain $PC$ makes this disturbance transfer small. At the same time the reference transfer $PC/(1+PC)$ approaches one, so the output tracks the command.
+A sensibilidade $S=1/(1+GH)$ mede quão fortemente o comportamento em malha fechada depende de variações multiplicativas da planta e captura a rejeição de distúrbios em baixa frequência. Para um distúrbio $D$ que entra na entrada da planta, a contribuição na saída é $PD/(1+PC)$, em que $P$ é a planta e $C$ o controlador. Um ganho de laço $PC$ grande torna essa função de transferência de distúrbio pequena. Ao mesmo tempo, a função de transferência de referência $PC/(1+PC)$ se aproxima de um, de modo que a saída segue o comando.
 
-## Waterbed tradeoff and robustness
+## Compromisso do colchão d'água e robustez
 
-Feedback cannot make the sensitivity small at every frequency while respecting causality and stability. The Bode sensitivity integral constrains how much sensitivity can be pushed below one when complementary sensitivity exceeds one elsewhere. High loop gain at frequencies where the plant has phase lag can destabilize the loop rather than reject disturbances. Designers shape the loop crossover so that $|T|$ rolls off before phase reaches $-180^\circ$ and use phase and gain margins to measure robustness.
+A realimentação não pode tornar a sensibilidade pequena em todas as frequências respeitando causalidade e estabilidade. A integral de sensibilidade de Bode restringe o quanto a sensibilidade pode ser empurrada para baixo de um quando a sensibilidade complementar excede um em outras frequências. Ganho de laço alto em frequências em que a planta tem atraso de fase pode desestabilizar o laço em vez de rejeitar distúrbios. Os projetistas moldam o cruzamento do laço de modo que $|T|$ decaia antes que a fase atinja $-180^\circ$ e usam margens de fase e de ganho para medir a robustez.
 
-## Derivation
+## Dedução
 
-At the summing junction the error is $E=R-HY$ and the plant equation is $Y=GE$. Substitute $E=R-HY$ into $Y=GE$ to obtain $Y=G(R-HY)$, hence $Y(1+GH)=GR$ and $T=Y/R=G/(1+GH)$. The error transfer is $E/R=1/(1+GH)=S$, and $R-Y=(1-T)R=HTR$ gives the complementary relation. For a disturbance $D$ added to the plant input, $Y=G(D+E)=G(D+R-HY)$; setting $R=0$ gives $Y=GD/(1+GH)$.
+No somador, o erro é $E=R-HY$ e a equação da planta é $Y=GE$. Substitua $E=R-HY$ em $Y=GE$ para obter $Y=G(R-HY)$, logo $Y(1+GH)=GR$ e $T=Y/R=G/(1+GH)$. A função de transferência do erro é $E/R=1/(1+GH)=S$, e $R-Y=(1-T)R=HTR$ fornece a relação complementar. Para um distúrbio $D$ somado à entrada da planta, $Y=G(D+E)=G(D+R-HY)$; fazendo $R=0$, obtém-se $Y=GD/(1+GH)$.
 
-## Worked example
+## Exemplo resolvido
 
-For $G=20$ and $H=3$, the closed-loop DC gain is $T=20/(1+60)=20/61\approx0.33$. With $G=5$ and $H=1$, the sensitivity is $S=1/(1+5)=1/6\approx0.17$, so about seventeen percent of a low-frequency plant gain change passes into the relative closed-loop response when complementary sensitivity is near one. For plant $P=8$ and controller $C=5$ with disturbance $D=3$ at the plant input, the steady output contribution is $P D/(1+PC)=24/(1+40)=24/41\approx0.59$.
+Para $G=20$ e $H=3$, o ganho em malha fechada em corrente contínua é $T=20/(1+60)=20/61\approx0.33$. Com $G=5$ e $H=1$, a sensibilidade é $S=1/(1+5)=1/6\approx0.17$, de modo que cerca de dezessete por cento de uma variação de ganho da planta em baixa frequência passa para a resposta relativa em malha fechada quando a sensibilidade complementar está próxima de um. Para planta $P=8$ e controlador $C=5$ com distúrbio $D=3$ na entrada da planta, a contribuição em regime permanente na saída é $P D/(1+PC)=24/(1+40)=24/41\approx0.59$.
 
-## Counterexample
+## Contraexemplo
 
-Feedback improvement is not unconditional with respect to sign. If the feedback path has negative sign such that $H=-0.5$ with forward $G=2$, then $GH=-1$ and the denominator $1+GH$ vanishes. The algebraic closed-loop gain $G/(1+GH)$ is undefined and the loop has a pole on the stability boundary, so increasing gain near such a condition cannot reduce sensitivity; it drives the loop toward instability.
+A melhoria por realimentação não é incondicional em relação ao sinal. Se o caminho de realimentação tem sinal negativo tal que $H=-0.5$ com ganho direto $G=2$, então $GH=-1$ e o denominador $1+GH$ se anula. O ganho algébrico em malha fechada $G/(1+GH)$ é indefinido e o laço tem um polo na fronteira de estabilidade, de modo que aumentar o ganho perto de tal condição não pode reduzir a sensibilidade; ele leva o laço em direção à instabilidade.
 
-### Common mistake
+### Erro comum
 
-A common error is to confuse sensitivity $S$ with closed-loop gain $T$ and to write $S+T=1$ when feedback $H$ is not unity; the correct general identity is $S+HT=1$. Another mistake is to forget the sign of negative feedback in the denominator and to use $1-GH$ by accident, which reverses stability conclusions and can predict gain where the real loop has none.
+Um erro comum é confundir a sensibilidade $S$ com o ganho em malha fechada $T$ e escrever $S+T=1$ quando a realimentação $H$ não é unitária; a identidade geral correta é $S+HT=1$. Outro erro é esquecer o sinal da realimentação negativa no denominador e usar $1-GH$ por engano, o que inverte as conclusões de estabilidade e pode prever ganho onde o laço real não tem nenhum.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Series, parallel and feedback LTI interconnections and Bilateral Laplace transform and regions of convergence. It prepares System type and steady-state tracking errors, Routh-Hurwitz algebraic stability criterion and Gain margin, phase margin and robustness.
+Esta aula se baseia em Interconexões LTI em série, paralelo e realimentação e em Transformada de Laplace bilateral e regiões de convergência. Ela prepara Tipo de sistema e erros de rastreamento em regime permanente, Critério algébrico de estabilidade de Routh-Hurwitz e Margem de ganho, margem de fase e robustez.

@@ -1,19 +1,19 @@
-# Optimistic gradient
+# Gradiente otimista
 
-Optimistic gradient predicts the next gradient and uses the prediction in the current step. It keeps the last gradient, adds it with a negative sign to the current one and thus approximates the extragradient correction with one evaluation per step.
+O gradiente otimista prevê o próximo gradiente e usa a previsão no passo atual. Ele guarda o último gradiente, adiciona-o com sinal negativo ao atual e, assim, aproxima a correção do extragradiente com uma avaliação por passo.
 
-## The extrapolation
+## A extrapolação
 
-The update direction is twice the current gradient minus the previous gradient. When the gradient changes slowly the extrapolation is close to the trial-point gradient, and the two-step recurrence damps oscillation.
+A direção de atualização é o dobro do gradiente atual menos o gradiente anterior. Quando o gradiente varia lentamente, a extrapolação fica próxima do gradiente no ponto de teste, e a recorrência de dois passos amortece a oscilação.
 
-## Convergence conditions
+## Condições de convergência
 
-The method converges for monotone operators under a step bound, like extragradient, and it keeps a single gradient in memory. The guarantee is asymptotic for the last iterate and in the average for general monotone problems.
+O método converge para operadores monótonos sob um limite de passo, como o extragradiente, e mantém um único gradiente na memória. A garantia é assintótica para a última iterada e em média para problemas monótonos gerais.
 
-## Where it is used
+## Onde é usado
 
-Generative adversarial training and primal-dual imaging are the common settings, because both are saddle problems with cheap gradients and a strong oscillation.
+O treinamento de redes adversárias generativas e o imageamento primal-dual são os contextos comuns, pois ambos são problemas de sela com gradientes baratos e forte oscilação.
 
-To check your understanding, double the current gradient, assume monotonicity and name adversarial training.
+Para verificar sua compreensão, dobre o gradiente atual, assuma a monotonicidade e nomeie o treinamento adversário.
 
-Optimistic gradient is the cheap relative of extragradient: one gradient per step, one extra vector in memory and the same rotational damping.
+O gradiente otimista é o parente barato do extragradiente: um gradiente por passo, um vetor extra na memória e o mesmo amortecimento rotacional.

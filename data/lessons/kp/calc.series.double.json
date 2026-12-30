@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sums over a grid",
-    "section": "Sums over a grid",
+    "label": "Somas sobre uma grade",
+    "section": "Somas sobre uma grade",
     "subgoals": [
-      "Write a double sum over the grid",
-      "Total a finite block",
-      "Take the limit of the block totals"
+      "Escrever uma soma dupla sobre a grade",
+      "Somar um bloco finito",
+      "Tomar o limite das somas dos blocos"
     ]
   },
   {
-    "label": "Absolute convergence",
-    "section": "Absolute convergence",
+    "label": "Convergência absoluta",
+    "section": "Convergência absoluta",
     "subgoals": [
-      "Define absolute convergence for a grid",
-      "Split into even and odd parts",
-      "Show the order does not matter"
+      "Definir convergência absoluta para uma grade",
+      "Separar em partes par e ímpar",
+      "Mostrar que a ordem não importa"
     ]
   },
   {
-    "label": "Separating the factors",
-    "section": "Separating the factors",
+    "label": "Separando os fatores",
+    "section": "Separando os fatores",
     "subgoals": [
-      "Factor a product summand",
-      "Multiply the two series values",
-      "Check against a finite block"
+      "Fatorar um somando em produto",
+      "Multiplicar os valores das duas séries",
+      "Conferir com um bloco finito"
     ]
   }
 ]

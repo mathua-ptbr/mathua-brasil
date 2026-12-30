@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Shift by an imaginary step",
-      "Read the imaginary part",
-      "Divide by the step"
+      "Deslocar por um passo imaginário",
+      "Ler a parte imaginária",
+      "Dividir pelo passo"
     ]
   },
   {
-    "label": "Step size",
-    "section": "The step size",
+    "label": "Tamanho do passo",
+    "section": "O tamanho do passo",
     "subgoals": [
-      "Avoid cancellation",
-      "Choose a tiny step",
-      "Accept second-order truncation"
+      "Evitar cancelamento",
+      "Escolher um passo muito pequeno",
+      "Aceitar truncamento de segunda ordem"
     ]
   },
   {
-    "label": "The requirement",
-    "section": "The requirement",
+    "label": "O requisito",
+    "section": "O requisito",
     "subgoals": [
-      "Require analyticity",
-      "Accept complex arguments",
-      "Avoid branch cuts"
+      "Exigir analiticidade",
+      "Aceitar argumentos complexos",
+      "Evitar cortes de ramificação"
     ]
   }
 ]

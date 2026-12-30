@@ -1,29 +1,29 @@
 [
   {
-    "label": "The divergence theorem",
-    "section": "The divergence theorem",
+    "label": "O teorema da divergência",
+    "section": "O teorema da divergência",
     "subgoals": [
-      "Build the vector field",
-      "Apply the divergence theorem",
-      "Identify the boundary flux"
+      "Construir o campo vetorial",
+      "Aplicar o teorema da divergência",
+      "Identificar o fluxo na fronteira"
     ]
   },
   {
-    "label": "The first identity",
-    "section": "The first identity",
+    "label": "A primeira identidade",
+    "section": "A primeira identidade",
     "subgoals": [
-      "Integrate one Laplacian by parts",
-      "Collect the gradient term",
-      "Read the boundary contribution"
+      "Integrar um laplaciano por partes",
+      "Coletar o termo do gradiente",
+      "Ler a contribuição na fronteira"
     ]
   },
   {
-    "label": "The second identity",
-    "section": "The second identity",
+    "label": "A segunda identidade",
+    "section": "A segunda identidade",
     "subgoals": [
-      "Subtract the two orderings",
-      "Cancel the symmetric term",
-      "Read the normal derivative terms"
+      "Subtrair as duas ordenações",
+      "Cancelar o termo simétrico",
+      "Ler os termos da derivada normal"
     ]
   }
 ]

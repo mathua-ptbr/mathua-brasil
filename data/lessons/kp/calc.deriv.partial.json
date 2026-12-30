@@ -1,49 +1,49 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Hold y fixed and differentiate in x for fx",
-      "Hold x fixed and differentiate in y for fy",
-      "Compute fx, fy of x^2 y + sin y"
+      "Mantenha y fixo e derive em relação a x para obter fx",
+      "Mantenha x fixo e derive em relação a y para obter fy",
+      "Calcule fx e fy de x^2 y + sin y"
     ],
     "visual": {
       "type": "calc.surface",
-      "title": "Hold one variable still",
-      "caption": "The tangent plane has two slopes because the surface can be sliced two ways. The probe sits on z = xy, and each partial derivative is the slope of one slice.",
+      "title": "Mantenha uma variável fixa",
+      "caption": "O plano tangente tem duas inclinações porque a superfície pode ser cortada de duas maneiras. A sonda fica sobre z = xy, e cada derivada parcial é a inclinação de um corte.",
       "params": {
         "field": "product",
         "x0": 1,
         "y0": 2
       },
       "predict": {
-        "question": "At (1, 2) for f = xy, the partial derivative fx is:",
+        "question": "Em (1, 2) para f = xy, a derivada parcial fx é:",
         "options": [
           "1",
           "2",
           "3"
         ],
         "answer": 1,
-        "explain": "fx differentiates in x with y held fixed, so fx = y = 2 at that point."
+        "explain": "fx deriva em relação a x com y mantido fixo, então fx = y = 2 nesse ponto."
       }
     }
   },
   {
-    "label": "Higher-order partial derivatives",
-    "section": "Higher-order partial derivatives",
+    "label": "Derivadas parciais de ordem superior",
+    "section": "Derivadas parciais de ordem superior",
     "subgoals": [
-      "Differentiate fx again for fxx",
-      "Cross-differentiate for fxy",
-      "Compute all four second partials of x^3 y^2"
+      "Derive fx novamente para obter fxx",
+      "Derive cruzadamente para obter fxy",
+      "Calcule todas as quatro derivadas parciais segundas de x^3 y^2"
     ]
   },
   {
-    "label": "Schwarz’s theorem",
-    "section": "Schwarz’s theorem",
+    "label": "Teorema de Schwarz",
+    "section": "Teorema de Schwarz",
     "subgoals": [
-      "Check continuity before swapping order",
-      "Equate fxy with fyx",
-      "Confirm on x^2 y^3 both give 6xy^2"
+      "Verifique a continuidade antes de trocar a ordem",
+      "Iguale fxy com fyx",
+      "Confirme em x^2 y^3 que ambas dão 6xy^2"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Method of Undetermined Coefficients",
-    "section": "Method of Undetermined Coefficients",
+    "label": "Método dos Coeficientes a Determinar",
+    "section": "Método dos Coeficientes a Determinar",
     "subgoals": [
-      "Solve the homogeneous part for y_h",
-      "Match r(x) to the exponential/trig/polynomial trial",
-      "Multiply by x when resonance hits"
+      "Resolver a parte homogênea para obter y_h",
+      "Igualar r(x) ao palpite exponencial/trigonométrico/polinomial",
+      "Multiplicar por x quando houver ressonância"
     ]
   },
   {
-    "label": "Worked coefficient solve",
-    "section": "Method of Undetermined Coefficients",
+    "label": "Resolução dos coeficientes passo a passo",
+    "section": "Método dos Coeficientes a Determinar",
     "subgoals": [
-      "Find roots 1, 2 for y'' - 3y' + 2y = e^{3x}",
-      "Try Ae^{3x} to get A = 1/2",
-      "Add y_h + y_p"
+      "Encontrar as raízes 1, 2 para y'' - 3y' + 2y = e^{3x}",
+      "Tentar Ae^{3x} para obter A = 1/2",
+      "Somar y_h + y_p"
     ]
   },
   {
-    "label": "Variation of Parameters",
-    "section": "Variation of Parameters",
+    "label": "Variação dos Parâmetros",
+    "section": "Variação dos Parâmetros",
     "subgoals": [
-      "Build the Wronskian from y1, y2",
-      "Integrate u1' = -y2 r/W and u2' = y1 r/W",
-      "Assemble y_p = u1 y1 + u2 y2"
+      "Construir o wronskiano a partir de y1, y2",
+      "Integrar u1' = -y2 r/W e u2' = y1 r/W",
+      "Montar y_p = u1 y1 + u2 y2"
     ]
   }
 ]

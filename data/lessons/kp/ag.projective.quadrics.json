@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic forms, symmetric matrices and rank",
-    "section": "Definitions and hypotheses",
+    "label": "Formas quadráticas, matrizes simétricas e posto",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write a quadratic form as a symmetric matrix and define its rank",
-      "Connect smoothness of a quadric to nonsingularity of the matrix",
-      "Count quadratic monomials in n plus one homogeneous variables"
+      "Escrever uma forma quadrática como uma matriz simétrica e definir seu posto",
+      "Relacionar a suavidade de uma quádrica com a não singularidade da matriz",
+      "Contar os monômios quadráticos em n mais uma variável homogênea"
     ]
   },
   {
-    "label": "Diagonalization and smoothness criteria",
-    "section": "Theorem and proof",
+    "label": "Diagonalização e critérios de suavidade",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Diagonalize a quadratic form over an algebraically closed field of characteristic not two",
-      "Relate smooth quadric dimension to the number of variables",
-      "Count rational points on a smooth conic over a finite field"
+      "Diagonalizar uma forma quadrática sobre um corpo algebricamente fechado de característica diferente de dois",
+      "Relacionar a dimensão de uma quádrica suave ao número de variáveis",
+      "Contar os pontos racionais em uma cônica suave sobre um corpo finito"
     ]
   },
   {
-    "label": "Smooth conic tangent line and degenerate line pair",
-    "section": "Worked example and failure modes",
+    "label": "Reta tangente a uma cônica suave e par de retas degenerado",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Determine the tangent line intersection multiplicity on a smooth conic",
-      "Show xy equals zero splits into two lines with a node",
-      "Distinguish complex smoothness from real points on a quadric"
+      "Determinar a multiplicidade de interseção da reta tangente em uma cônica suave",
+      "Mostrar que xy igual a zero se decompõe em duas retas com um nó",
+      "Distinguir a suavidade complexa dos pontos reais em uma quádrica"
     ]
   }
 ]

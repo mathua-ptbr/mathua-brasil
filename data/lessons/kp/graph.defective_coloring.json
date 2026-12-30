@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Allow \\(d\\) same-colour neighbours",
-      "Recover ordinary colouring",
-      "State the pair \\((k,d)\\)"
+      "Permitir \\(d\\) vizinhos de mesma cor",
+      "Recuperar a coloração usual",
+      "Enunciar o par \\((k,d)\\)"
     ]
   },
   {
-    "label": "The degree bound",
-    "section": "The degree bound",
+    "label": "A cota pelo grau",
+    "section": "O limite de grau",
     "subgoals": [
-      "Order by degree",
-      "Reserve colours for neighbours",
-      "Check the inequality"
+      "Ordenar por grau",
+      "Reservar cores para os vizinhos",
+      "Verificar a desigualdade"
     ]
   },
   {
-    "label": "Edge counts",
-    "section": "Edge counts",
+    "label": "Contagem de arestas",
+    "section": "Contagem de arestas",
     "subgoals": [
-      "Bound one colour class",
-      "Sum over classes",
-      "Compare with all edges"
+      "Limitar uma classe de cor",
+      "Somar sobre as classes",
+      "Comparar com todas as arestas"
     ]
   }
 ]

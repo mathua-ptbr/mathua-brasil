@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separating equilibrium payoffs and incentives",
-    "section": "Separating equilibrium payoffs and incentives",
+    "label": "Payoffs e incentivos do equilíbrio separador",
+    "section": "Payoffs e incentivos no equilíbrio separador",
     "subgoals": [
-      "Compute the high type's net separating advantage",
-      "Check both types' incentive constraints in a separating equilibrium",
-      "Explain why separation requires different education costs across types"
+      "Calcular a vantagem líquida de separação do tipo alto",
+      "Verificar as restrições de incentivo de ambos os tipos em um equilíbrio separador",
+      "Explicar por que a separação exige custos de educação diferentes entre os tipos"
     ]
   },
   {
-    "label": "Pooling equilibrium and the pooling wage",
-    "section": "Pooling equilibrium and the pooling wage",
+    "label": "Equilíbrio agregador e o salário agregador",
+    "section": "Equilíbrio agregador e o salário de agregação",
     "subgoals": [
-      "Compute a pooling wage from prior and type productivities",
-      "State conditions for a pooling equilibrium",
-      "Explain the role of off-path beliefs in supporting pooling"
+      "Calcular um salário agregador a partir das produtividades prévias e dos tipos",
+      "Enunciar as condições para um equilíbrio agregador",
+      "Explicar o papel das crenças fora do caminho de equilíbrio no sustento da agregação"
     ]
   },
   {
-    "label": "Incentive-compatible education threshold",
-    "section": "Incentive-compatible education threshold",
+    "label": "Limiar de educação compatível com incentivos",
+    "section": "Limiar de educação compatível com incentivos",
     "subgoals": [
-      "Derive the minimum education level preventing low-type mimicry",
-      "Evaluate the pooling wage at equal priors",
-      "Check the indifference boundary in a separating equilibrium"
+      "Deduzir o nível mínimo de educação que impede a imitação pelo tipo baixo",
+      "Calcular o salário agregador com probabilidades prévias iguais",
+      "Verificar a fronteira de indiferença em um equilíbrio separador"
     ]
   }
 ]

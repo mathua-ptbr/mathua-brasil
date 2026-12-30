@@ -1,25 +1,25 @@
-# Green's Functions
+# Funções de Green
 
-**Green's function:** for linear $Ly = f$ with boundary conditions, the impulse response $G(x, \xi)$ satisfying $LG = \delta(x - \xi)$, so that $y(x) = \int G(x, \xi) f(\xi) d\xi$. It is the inverse of the differential operator $L$.
+**Função de Green:** para $Ly = f$ linear com condições de contorno, a resposta ao impulso $G(x, \xi)$ satisfazendo $LG = \delta(x - \xi)$, de modo que $y(x) = \int G(x, \xi) f(\xi) d\xi$. É a inversa do operador diferencial $L$.
 
-## Worked: the jump across the spike
+## Resolvido: o salto através do pico
 
-Integrate $G_{xx} = \delta(x - \xi)$ from $\xi^-$ to $\xi^+$:
-1. $G$ itself stays continuous: no jump in value.
-2. The slope kinks: $|G_x(\xi^+) - G_x(\xi^-)| = 1$, the spike bends $G$ by one unit of slope.
-3. Away from $\xi$, $G_{xx} = 0$, so $G$ is two straight segments joined at that kink.
+Integre $G_{xx} = \delta(x - \xi)$ de $\xi^-$ a $\xi^+$:
+1. O próprio $G$ permanece contínuo: não há salto no valor.
+2. A inclinação sofre uma quebra: $|G_x(\xi^+) - G_x(\xi^-)| = 1$, o pico dobra $G$ em uma unidade de inclinação.
+3. Longe de $\xi$, $G_{xx} = 0$, então $G$ é formada por dois segmentos de reta unidos nessa quebra.
 
-So a delta spike bends $G$ by exactly one unit of slope and nothing else.
+Assim, um pico delta dobra $G$ em exatamente uma unidade de inclinação e nada mais.
 
-## Worked: piecewise G on the unit interval
+## Resolvido: G por partes no intervalo unitário
 
-For $y'' = f$ with $y(0) = y(1) = 0$:
-1. Straight segments vanishing at the ends give $G(x, \xi) = x(1-\xi)$ for $x < \xi$ and $\xi(1-x)$ for $x > \xi$.
-2. Check the kink: slope from the right minus slope from the left is $-\xi - (1-\xi) = -1$, magnitude 1 as required.
-3. Test with $f = -1$: $y(x) = -\int_0^1 G \, d\xi = x(x-1)/2$, and indeed $y'' = 1$ with $y(0) = y(1) = 0$.
+Para $y'' = f$ com $y(0) = y(1) = 0$:
+1. Segmentos de reta que se anulam nas extremidades dão $G(x, \xi) = x(1-\xi)$ para $x < \xi$ e $\xi(1-x)$ para $x > \xi$.
+2. Verifique a quebra: a inclinação pela direita menos a inclinação pela esquerda é $-\xi - (1-\xi) = -1$, com magnitude 1, como exigido.
+3. Teste com $f = -1$: $y(x) = -\int_0^1 G \, d\xi = x(x-1)/2$, e de fato $y'' = 1$ com $y(0) = y(1) = 0$.
 
-So $G$ spreads each point load $f(\xi)$ into the tent shape the boundaries allow.
+Assim, $G$ espalha cada carga pontual $f(\xi)$ na forma de tenda que as fronteiras permitem.
 
-## Symmetry and spectra
+## Simetria e espectros
 
-Self-adjoint $L$ gives reciprocity $G(x, \xi) = G(\xi, x)$, and eigenfunctions expand it as $G = \sum \phi_n(x)\phi_n(\xi)/\lambda_n$, the inverse operator written one mode at a time.
+$L$ autoadjunto dá a reciprocidade $G(x, \xi) = G(\xi, x)$, e as autofunções o expandem como $G = \sum \phi_n(x)\phi_n(\xi)/\lambda_n$, o operador inverso escrito modo a modo.

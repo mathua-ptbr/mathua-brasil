@@ -1,29 +1,29 @@
 [
   {
-    "label": "The determinant condition",
-    "section": "The determinant condition",
+    "label": "A condição do determinante",
+    "section": "A condição do determinante",
     "subgoals": [
-      "Form the Jacobian matrix",
-      "Compute its determinant",
-      "Read nonzero as invertible near the point"
+      "Formar a matriz jacobiana",
+      "Calcular seu determinante",
+      "Interpretar o valor não nulo como invertível perto do ponto"
     ]
   },
   {
-    "label": "The inverse and its derivative",
-    "section": "The inverse and its derivative",
+    "label": "A inversa e sua derivada",
+    "section": "A inversa e sua derivada",
     "subgoals": [
-      "Invert the Jacobian matrix",
-      "Divide by the determinant",
-      "Recover the one-variable reciprocal rule"
+      "Inverter a matriz jacobiana",
+      "Dividir pelo determinante",
+      "Recuperar a regra do inverso para uma variável"
     ]
   },
   {
-    "label": "The polar map and friends",
-    "section": "The polar map and friends",
+    "label": "A aplicação polar e afins",
+    "section": "A aplicação polar e companhia",
     "subgoals": [
-      "Check the polar map determinant",
-      "Recover the polar area element",
-      "Apply it to change of variables"
+      "Verificar o determinante da aplicação polar",
+      "Recuperar o elemento de área polar",
+      "Aplicá-lo à mudança de variáveis"
     ]
   }
 ]

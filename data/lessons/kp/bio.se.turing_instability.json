@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two-species reaction-diffusion linearization",
-    "section": "Two-species reaction-diffusion linearization",
+    "label": "Linearização de um sistema de reação-difusão com duas espécies",
+    "section": "Linearização da reação-difusão de duas espécies",
     "subgoals": [
-      "Linearize a two-species reaction-diffusion system around a uniform steady state",
-      "Derive the mode matrix J-k^2 D",
-      "State the reaction stability conditions trace<0 and determinant>0"
+      "Linearizar um sistema de reação-difusão com duas espécies em torno de um estado estacionário uniforme",
+      "Deduzir a matriz de modos J-k^2 D",
+      "Enunciar as condições de estabilidade da reação traço<0 e determinante>0"
     ]
   },
   {
-    "label": "Turing instability conditions",
-    "section": "Turing instability conditions",
+    "label": "Condições de instabilidade de Turing",
+    "section": "Condições de instabilidade de Turing",
     "subgoals": [
-      "Expand det(J-k^2 D) as a quadratic in y=k^2",
-      "Locate the wavenumber minimizing the determinant",
-      "Derive the condition a Dv - d Du > 2 sqrt(Du Dv Delta)"
+      "Expandir det(J-k^2 D) como um polinômio quadrático em y=k^2",
+      "Localizar o número de onda que minimiza o determinante",
+      "Deduzir a condição a Dv - d Du > 2 sqrt(Du Dv Delta)"
     ]
   },
   {
-    "label": "Critical diffusivity ratio and patterns",
-    "section": "Critical diffusivity ratio and patterns",
+    "label": "Razão crítica de difusividade e padrões",
+    "section": "Razão de difusividade crítica e padrões",
     "subgoals": [
-      "Solve a r - d = 2 sqrt(r Delta) for the critical ratio r_c",
-      "Identify the unstable band of wavenumbers around k^2=y*",
-      "Explain why the inhibitor usually must diffuse faster than the activator"
+      "Resolver a r - d = 2 sqrt(r Delta) para a razão crítica r_c",
+      "Identificar a faixa instável de números de onda em torno de k^2=y*",
+      "Explicar por que o inibidor geralmente deve difundir mais rápido que o ativador"
     ]
   }
 ]

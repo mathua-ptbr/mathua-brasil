@@ -1,29 +1,29 @@
 [
   {
-    "label": "Presheaves as contravariant functors",
-    "section": "Presheaves as contravariant functors",
+    "label": "Pré-feixes como funtores contravariantes",
+    "section": "Pré-feixes como funtores contravariantes",
     "subgoals": [
-      "State the definition and hypotheses in presheaves as contravariant functors",
-      "Compute the finite count or construction in presheaves as contravariant functors",
-      "Test a boundary case or counterexample for presheaves as contravariant functors"
+      "Enunciar a definição e as hipóteses em pré-feixes como funtores contravariantes",
+      "Calcular a contagem finita ou a construção em pré-feixes como funtores contravariantes",
+      "Testar um caso limite ou contraexemplo para pré-feixes como funtores contravariantes"
     ]
   },
   {
-    "label": "Presheaves valued in a poset",
-    "section": "Presheaves valued in a poset",
+    "label": "Pré-feixes com valores em um poset",
+    "section": "Pré-feixes com valores em um poset",
     "subgoals": [
-      "State the definition and hypotheses in presheaves valued in a poset",
-      "Compute the finite count or construction in presheaves valued in a poset",
-      "Test a boundary case or counterexample for presheaves valued in a poset"
+      "Enunciar a definição e as hipóteses em pré-feixes com valores em um poset",
+      "Calcular a contagem finita ou a construção em pré-feixes com valores em um poset",
+      "Testar um caso limite ou contraexemplo para pré-feixes com valores em um poset"
     ]
   },
   {
-    "label": "Natural transformations of presheaves",
-    "section": "Natural transformations of presheaves",
+    "label": "Transformações naturais de pré-feixes",
+    "section": "Transformações naturais de pré-feixes",
     "subgoals": [
-      "State the definition and hypotheses in natural transformations of presheaves",
-      "Compute the finite count or construction in natural transformations of presheaves",
-      "Test a boundary case or counterexample for natural transformations of presheaves"
+      "Enunciar a definição e as hipóteses em transformações naturais de pré-feixes",
+      "Calcular a contagem finita ou a construção em transformações naturais de pré-feixes",
+      "Testar um caso limite ou contraexemplo para transformações naturais de pré-feixes"
     ]
   }
 ]

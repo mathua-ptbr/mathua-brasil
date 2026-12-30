@@ -1,29 +1,29 @@
 [
   {
-    "label": "The embedded pair",
-    "section": "The embedded pair",
+    "label": "O par embutido",
+    "section": "O par embutido",
     "subgoals": [
-      "Count the nodes",
-      "Identify the embedded rule",
-      "Compare the two estimates"
+      "Contar os nós",
+      "Identificar a regra embutida",
+      "Comparar as duas estimativas"
     ]
   },
   {
-    "label": "The error estimate",
-    "section": "The error estimate",
+    "label": "A estimativa do erro",
+    "section": "A estimativa de erro",
     "subgoals": [
-      "Form the error estimate",
-      "Interpret a large difference",
-      "Explain the shared evaluations"
+      "Formar a estimativa do erro",
+      "Interpretar uma diferença grande",
+      "Explicar as avaliações compartilhadas"
     ]
   },
   {
-    "label": "Composite cost",
-    "section": "Composite cost",
+    "label": "Custo composto",
+    "section": "Custo composto",
     "subgoals": [
-      "Compute composite cost",
-      "Describe adaptive refinement",
-      "Connect cost to accuracy"
+      "Calcular o custo composto",
+      "Descrever o refinamento adaptativo",
+      "Relacionar o custo à precisão"
     ]
   }
 ]

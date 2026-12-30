@@ -1,31 +1,31 @@
-# Call and put option payoffs and combinations
+# Payoffs e combinações de opções de compra e de venda
 
-An option payoff at expiry is a piecewise-linear function of the underlying price. A long call benefits from prices above the strike, a long put benefits from prices below the strike and combinations such as straddles add several option positions to shape the payoff profile. Option profit subtracts the premium paid from the expiry payoff.
+O payoff de uma opção no vencimento é uma função linear por partes do preço do ativo subjacente. Uma opção de compra comprada (posição comprada) se beneficia de preços acima do preço de exercício, uma opção de venda comprada se beneficia de preços abaixo do preço de exercício, e combinações como straddles somam várias posições de opções para moldar o perfil de payoff. O lucro da opção subtrai o prêmio pago do payoff no vencimento.
 
-## Call and put option payoffs: definition and assumptions
+## Payoffs de opções de compra e de venda: definição e hipóteses
 
-Let $S_T>0$ be the underlying price at expiry $T$ and $K>0$ the strike price. A European call payoff per unit of underlying is
+Seja $S_T>0$ o preço do ativo subjacente no vencimento $T$ e $K>0$ o preço de exercício. O payoff de uma opção de compra europeia por unidade do ativo subjacente é
 $$\Pi_{\text{call}}=\max(S_T-K,0),$$
-and a European put payoff is
+e o payoff de uma opção de venda europeia é
 $$\Pi_{\text{put}}=\max(K-S_T,0).$$
-A long straddle holds one call and one put with the same strike and expiry, so its payoff is $|S_T-K|$. A short position reverses the sign of the payoff and can create negative payoffs; a short call has unbounded loss as $S_T$ rises. Profit differs from payoff by the option premium: a long call purchased for premium $c$ has profit $\max(S_T-K,0)-c$. The formulas apply at expiry after all contractual payments have been determined, before taxes and transaction costs, and assume the option is European so it cannot be exercised earlier. At $S_T=K$ both call and put pay zero; for $S_T>K$ the put is out of the money and for $S_T<K$ the call is out of the money.
+Um straddle comprado mantém uma opção de compra e uma opção de venda com o mesmo preço de exercício e vencimento, de modo que seu payoff é $|S_T-K|$. Uma posição vendida inverte o sinal do payoff e pode gerar payoffs negativos; uma opção de compra vendida tem perda ilimitada à medida que $S_T$ aumenta. O lucro difere do payoff pelo prêmio da opção: uma opção de compra comprada por um prêmio $c$ tem lucro $\max(S_T-K,0)-c$. As fórmulas se aplicam no vencimento, após a determinação de todos os pagamentos contratuais, antes de impostos e custos de transação, e supõem que a opção é europeia, de modo que não pode ser exercida antecipadamente. Em $S_T=K$, tanto a opção de compra quanto a de venda pagam zero; para $S_T>K$, a opção de venda está fora do dinheiro e, para $S_T<K$, a opção de compra está fora do dinheiro.
 
-## Call and put option payoffs: derivation and core formulas
+## Payoffs de opções de compra e de venda: dedução e fórmulas principais
 
-Because a call payoff equals zero below $K$ and $S_T-K$ above $K$, it can be written as $(S_T-K)^+$ and is continuous and piecewise linear with a kink at $K$. The put payoff is $(K-S_T)^+$, also nonnegative and piecewise linear. Adding a long call and a long put at the same strike gives $(S_T-K)^++(K-S_T)^+=|S_T-K|$, a V-shaped payoff symmetric around the strike. More complex combinations are built by adding these piecewise-linear functions with positive or negative signs. A long payoff is bounded below by zero, but a short position has sign reversed, so a short call payoff is $-(S_T-K)^+$ and tends to $-\infty$ as $S_T$ grows.
+Como o payoff de uma opção de compra é igual a zero abaixo de $K$ e $S_T-K$ acima de $K$, ele pode ser escrito como $(S_T-K)^+$ e é contínuo e linear por partes, com um vértice em $K$. O payoff da opção de venda é $(K-S_T)^+$, também não negativo e linear por partes. Somar uma opção de compra comprada e uma opção de venda comprada com o mesmo preço de exercício dá $(S_T-K)^++(K-S_T)^+=|S_T-K|$, um payoff em forma de V simétrico em torno do preço de exercício. Combinações mais complexas são construídas somando essas funções lineares por partes com sinais positivos ou negativos. Um payoff comprado é limitado inferiormente por zero, mas uma posição vendida tem o sinal invertido, de modo que o payoff de uma opção de compra vendida é $-(S_T-K)^+$ e tende a $-\infty$ à medida que $S_T$ cresce.
 
-## Call and put option payoffs: worked example and boundary cases
+## Payoffs de opções de compra e de venda: exemplo resolvido e casos-limite
 
-Suppose at expiry the stock trades at 110 dollars and the option strike is 100 dollars. The call payoff is $\max(110-100,0)=10.00$ dollars and the put payoff is $\max(100-110,0)=0$ dollars. A long straddle with this strike therefore pays $10.00+0=10.00$ dollars. If the call premium was 4 dollars, the call buyer's profit is $10.00-4=6.00$ dollars, while the payoff excludes the premium. In the boundary case $S_T=K$, both option payoffs are zero and a long straddle expires worthless; when $S_T=90$, the call pays zero and the put pays 10 dollars, so the straddle still pays 10 dollars.
+Suponha que, no vencimento, a ação seja negociada a 110 dólares e o preço de exercício da opção seja 100 dólares. O payoff da opção de compra é $\max(110-100,0)=10,00$ dólares e o payoff da opção de venda é $\max(100-110,0)=0$ dólares. Um straddle comprado com esse preço de exercício, portanto, paga $10,00+0=10,00$ dólares. Se o prêmio da opção de compra foi de 4 dólares, o lucro do comprador da opção de compra é $10,00-4=6,00$ dólares, enquanto o payoff exclui o prêmio. No caso-limite $S_T=K$, ambos os payoffs das opções são zero e um straddle comprado vence sem valor; quando $S_T=90$, a opção de compra paga zero e a opção de venda paga 10 dólares, de modo que o straddle ainda paga 10 dólares.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that the payoff of a long call can be negative is false. Since the payoff is $\max(S_T-K,0)$, it is never below zero for any $S_T$; what can be negative is profit after subtracting a positive premium, as when $S_T=100$, $K=100$ and the premium was 4 dollars, giving payoff 0 and profit $-4$ dollars. The distinction between payoff and profit resolves the confusion without violating the nonnegative limited-liability feature of a long option position.
+A afirmação de que o payoff de uma opção de compra comprada pode ser negativo é falsa. Como o payoff é $\max(S_T-K,0)$, ele nunca é inferior a zero para qualquer $S_T$; o que pode ser negativo é o lucro após subtrair um prêmio positivo, como quando $S_T=100$, $K=100$ e o prêmio foi de 4 dólares, resultando em payoff 0 e lucro $-4$ dólares. A distinção entre payoff e lucro resolve a confusão sem violar a característica de responsabilidade limitada e não negativa de uma posição comprada em opção.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compute an option payoff as $S_T-K$ even when that quantity is negative, which turns a long option into a forward-like obligation. Another error is to confuse payoff with profit and omit the premium, or to forget that writing an option reverses the sign and creates margin obligations. For combinations, check each leg separately and then add, paying attention to whether each leg is long or short and to whether strikes differ.
+Um erro comum é calcular o payoff de uma opção como $S_T-K$ mesmo quando essa quantidade é negativa, o que transforma uma opção comprada em uma obrigação semelhante a um contrato a termo. Outro erro é confundir payoff com lucro e omitir o prêmio, ou esquecer que lançar uma opção inverte o sinal e cria obrigações de margem. Para combinações, verifique cada perna separadamente e depois some, atentando para se cada perna é comprada ou vendida e para se os preços de exercício são diferentes.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on forward contracts and introduces the option payoff functions needed for put-call parity, binomial pricing and the Black-Scholes formula. It also prepares for option combinations such as spreads, strangles and covered calls used in hedging.
+Esta aula se baseia em contratos a termo e introduz as funções de payoff de opções necessárias para a paridade put-call, a precificação binomial e a fórmula de Black-Scholes. Ela também prepara para combinações de opções, como spreads, strangles e covered calls usadas em hedge.

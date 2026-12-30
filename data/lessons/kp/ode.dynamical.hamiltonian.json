@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hamilton's equations",
-    "section": "Hamilton's equations",
+    "label": "Equações de Hamilton",
+    "section": "Equações de Hamilton",
     "subgoals": [
-      "Write both equations",
-      "Identify the Hamiltonian",
-      "Check the sign pattern"
+      "Escrever as duas equações",
+      "Identificar a hamiltoniana",
+      "Verificar o padrão de sinais"
     ]
   },
   {
-    "label": "Conservation",
-    "section": "Conservation",
+    "label": "Conservação",
+    "section": "Conservação",
     "subgoals": [
-      "Differentiate the Hamiltonian",
-      "Substitute the equations",
-      "Conclude constancy"
+      "Derivar a hamiltoniana",
+      "Substituir as equações",
+      "Concluir a constância"
     ]
   },
   {
-    "label": "Volume and spectra",
-    "section": "Volume and spectra",
+    "label": "Volume e espectro",
+    "section": "Volume e espectro",
     "subgoals": [
-      "Compute the divergence",
-      "Pair the eigenvalues",
-      "Rule out an attractor"
+      "Calcular o divergente",
+      "Emparelhar os autovalores",
+      "Descartar um atrator"
     ]
   }
 ]

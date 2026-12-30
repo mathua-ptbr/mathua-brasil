@@ -1,19 +1,19 @@
 # Branch and cut
 
-Branch and cut combines branch and bound with cutting planes. Cuts tighten the relaxation at each node, and branching splits the remaining region when the relaxation is still fractional.
+Branch and cut combina branch and bound com planos de corte. Os cortes apertam a relaxação em cada nó, e o ramificação divide a região restante quando a relaxação ainda é fracionária.
 
-## The loop at a node
+## O laço em um nó
 
-The node relaxation is solved, then valid inequalities that the fractional solution violates are added and the relaxation is re-solved. The loop stops when no violated cut is found.
+A relaxação do nó é resolvida, então desigualdades válidas que a solução fracionária viola são adicionadas e a relaxação é resolvida novamente. O laço para quando nenhum corte violado é encontrado.
 
-## The bound
+## O limitante
 
-The relaxed value is a bound for every integer point in the node's region. Pruning happens when that bound is worse than the best known integer solution, so tighter cuts prune sooner.
+O valor relaxado é um limitante para todo ponto inteiro na região do nó. A poda acontece quando esse limitante é pior que a melhor solução inteira conhecida, então cortes mais apertados podam mais cedo.
 
-## Separation
+## Separação
 
-A cut is useful only if it can be found without enumerating the integer points. Separation routines are heuristics for finding a violated inequality, and their strength determines the practical speed of the solver.
+Um corte só é útil se puder ser encontrado sem enumerar os pontos inteiros. As rotinas de separação são heurísticas para encontrar uma desigualdade violada, e sua força determina a velocidade prática do solver.
 
-To check your understanding, solve the relaxation, bound the node region and find a violated inequality.
+Para verificar seu entendimento, resolva a relaxação, limite a região do nó e encontre uma desigualdade violada.
 
-Branch and cut is branch and bound with a relaxation that keeps improving at each node, and separation is the engine that makes the improvement cheap.
+Branch and cut é branch and bound com uma relaxação que continua melhorando em cada nó, e a separação é o motor que torna essa melhoria barata.

@@ -1,33 +1,33 @@
-# Cartier divisors and line bundles
+# Divisores de Cartier e fibrados de retas
 
-Cartier divisors describe divisors locally by single rational functions, making them compatible with line bundles and local trivializations. On a smooth curve they agree with Weil divisors, but on singular varieties Weil divisors can fail to be Cartier because a local ring may not be factorial. The line bundle associated with a divisor turns linear equivalence into isomorphism of invertible sheaves.
+Os divisores de Cartier descrevem divisores localmente por meio de funções racionais únicas, tornando-os compatíveis com fibrados de retas e trivializações locais. Sobre uma curva lisa, eles coincidem com os divisores de Weil, mas em variedades singulares os divisores de Weil podem não ser de Cartier porque um anel local pode não ser fatorial. O fibrado de retas associado a um divisor transforma equivalência linear em isomorfismo de feixes invertíveis.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X$ be a smooth projective curve over an algebraically closed field $k$. A Cartier divisor on $X$ is given by a cover $\{U_i\}$ of $X$ and rational functions $f_i\in k(X)^\times$ such that $f_i/f_j$ is a regular nowhere-zero function on $U_i\cap U_j$. Two such data define the same Cartier divisor when they differ by a global unit on every overlap.
+Seja $X$ uma curva projetiva lisa sobre um corpo algebricamente fechado $k$. Um divisor de Cartier sobre $X$ é dado por uma cobertura $\{U_i\}$ de $X$ e funções racionais $f_i\in k(X)^\times$ tais que $f_i/f_j$ é uma função regular que não se anula em $U_i\cap U_j$. Dois desses dados definem o mesmo divisor de Cartier quando diferem por uma unidade global em cada interseção.
 
-**Definition.** The Cartier divisor represented by $\{(U_i,f_i)\}$ is locally the divisor of $f_i$; on a smooth curve this agrees with the Weil divisor $\sum_P v_P(f_i)P$ on each $U_i$. The associated line bundle $\mathcal{O}_X(D)$ has transition functions $g_{ij}=f_j/f_i$ and local sections multiplying by $f_i$. A Cartier divisor is principal if it is globally represented by a single rational function, and effective if its local defining functions satisfy $f_i\in\mathcal{O}_{U_i}$.
+**Definição.** O divisor de Cartier representado por $\{(U_i,f_i)\}$ é localmente o divisor de $f_i$; sobre uma curva lisa, isso coincide com o divisor de Weil $\sum_P v_P(f_i)P$ em cada $U_i$. O fibrado de retas associado $\mathcal{O}_X(D)$ tem funções de transição $g_{ij}=f_j/f_i$ e seções locais obtidas multiplicando por $f_i$. Um divisor de Cartier é principal se é globalmente representado por uma única função racional, e efetivo se suas funções definidoras locais satisfazem $f_i\in\mathcal{O}_{U_i}$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $C$ be a smooth projective curve over an algebraically closed field. Then:
-1. Cartier divisors on $C$ coincide with Weil divisors, and the degree homomorphism extends to this group.
-2. There is a bijection between linear equivalence classes of Cartier divisors and isomorphism classes of invertible sheaves (line bundles) on $C$.
-3. The degree of $\mathcal{O}_C(D)$ equals $\deg D$, and $H^0(C,\mathcal{O}_C(D))\cong L(D)=\{f\in k(C)^\times:\operatorname{div}(f)+D\ge0\}\cup\{0\}$.
-4. For the projective line, every line bundle is isomorphic to $\mathcal{O}_{\mathbb{P}^1}(n)$ for a unique integer $n$, and $h^0(\mathbb{P}^1,\mathcal{O}(n))=n+1$ for $n\ge0$ and 0 for $n<0$.
+**Teorema.** Seja $C$ uma curva projetiva lisa sobre um corpo algebricamente fechado. Então:
+1. Os divisores de Cartier sobre $C$ coincidem com os divisores de Weil, e o homomorfismo de grau se estende a esse grupo.
+2. Existe uma bijeção entre as classes de equivalência linear de divisores de Cartier e as classes de isomorfismo de feixes invertíveis (fibrados de retas) sobre $C$.
+3. O grau de $\mathcal{O}_C(D)$ é igual a $\deg D$, e $H^0(C,\mathcal{O}_C(D))\cong L(D)=\{f\in k(C)^\times:\operatorname{div}(f)+D\ge0\}\cup\{0\}$.
+4. Para a reta projetiva, todo fibrado de retas é isomorfo a $\mathcal{O}_{\mathbb{P}^1}(n)$ para um único inteiro $n$, e $h^0(\mathbb{P}^1,\mathcal{O}(n))=n+1$ para $n\ge0$ e 0 para $n<0$.
 
-**Proof sketch.** On a smooth curve every local ring is a discrete valuation ring, hence a principal ideal domain. A Weil divisor supported at a finite set of points gives local equations $t_P^{n_P}$ on small neighborhoods, and these define a Cartier divisor by choosing a finite open cover separating the points. The transition functions of a Cartier divisor satisfy the cocycle relation, so they glue a line bundle; conversely a line bundle with chosen local trivializations yields transition functions and hence local rational equations defining a Cartier divisor. Linear equivalence corresponds to multiplying by a global rational function, which is an isomorphism of the associated line bundles. Sections of $\mathcal{O}(D)$ are rational functions whose poles are bounded by $D$, which gives $L(D)$. On $\mathbb{P}^1$ the divisor $n\cdot[\infty]$ gives $\mathcal{O}(n)$ with sections homogeneous polynomials of degree $n$, dimension $n+1$. This derivation shows how divisor arithmetic becomes sheaf cohomology.
+**Esboço da demonstração.** Sobre uma curva lisa, todo anel local é um anel de valoração discreta, logo um domínio de ideais principais. Um divisor de Weil com suporte em um conjunto finito de pontos fornece equações locais $t_P^{n_P}$ em vizinhanças pequenas, e estas definem um divisor de Cartier ao se escolher uma cobertura aberta finita que separa os pontos. As funções de transição de um divisor de Cartier satisfazem a relação de cociclo, de modo que colam um fibrado de retas; reciprocamente, um fibrado de retas com trivializações locais escolhidas fornece funções de transição e, portanto, equações racionais locais que definem um divisor de Cartier. A equivalência linear corresponde à multiplicação por uma função racional global, que é um isomorfismo dos fibrados de retas associados. As seções de $\mathcal{O}(D)$ são funções racionais cujos polos são limitados por $D$, o que dá $L(D)$. Sobre $\mathbb{P}^1$, o divisor $n\cdot[\infty]$ dá $\mathcal{O}(n)$ com seções dadas por polinômios homogêneos de grau $n$, de dimensão $n+1$. Essa dedução mostra como a aritmética de divisores se torna cohomologia de feixes.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** On $\mathbb{P}^1_k$ take the Cartier divisor $D=3[\infty]$, defined on the chart $x_0\neq0$ by the function 1 and on the chart $x_1\neq0$ by the function $t^3$ where $t=x_1/x_0$. The transition ratio $t^3$ is regular and nonzero away from $x_1=0$, matching the local description. The line bundle is $\mathcal{O}_{\mathbb{P}^1}(3)$, and
+**Exemplo resolvido.** Sobre $\mathbb{P}^1_k$, tome o divisor de Cartier $D=3[\infty]$, definido na carta $x_0\neq0$ pela função 1 e na carta $x_1\neq0$ pela função $t^3$, onde $t=x_1/x_0$. A razão de transição $t^3$ é regular e não nula fora de $x_1=0$, o que confirma a descrição local. O fibrado de retas é $\mathcal{O}_{\mathbb{P}^1}(3)$, e
 $$H^0(\mathbb{P}^1,\mathcal{O}(3))\cong\langle 1,t,t^2,t^3\rangle$$
-has dimension $4=3+1$. A Cartier divisor $D=[P]+[Q]$ of degree two has section space of dimension three, spanned by rational functions with poles at most simple at $P,Q$ and bounded at infinity.
+tem dimensão $4=3+1$. Um divisor de Cartier $D=[P]+[Q]$ de grau dois tem espaço de seções de dimensão três, gerado por funções racionais com polos no máximo simples em $P,Q$ e limitadas no infinito.
 
-**Counterexample.** On a singular curve a Weil divisor need not be Cartier. For the nodal cubic $C=V(y^2-x^2(x+1))$ at the origin, the local ring $\mathcal{O}_{C,0}$ is not a unique factorization domain and its maximal ideal $(x,y)$ has height one but is not principal. Because the local class group is nontrivial, a Weil divisor supported at the node cannot be prescribed by a single local equation: the ideal $(x,y)$ defines a coherent rank-one sheaf that is not invertible locally, so the corresponding Weil divisor is not Cartier. Smoothness is the hypothesis that makes Weil and Cartier agree.
+**Contraexemplo.** Sobre uma curva singular, um divisor de Weil não precisa ser de Cartier. Para a cúbica nodal $C=V(y^2-x^2(x+1))$ na origem, o anel local $\mathcal{O}_{C,0}$ não é um domínio de fatoração única e seu ideal maximal $(x,y)$ tem altura um, mas não é principal. Como o grupo de classes local é não trivial, um divisor de Weil com suporte no nó não pode ser prescrito por uma única equação local: o ideal $(x,y)$ define um feixe coerente de posto um que não é invertível localmente, de modo que o divisor de Weil correspondente não é de Cartier. A lisura é a hipótese que faz com que Weil e Cartier coincidam.
 
-**Common mistake.** Students often assume every Weil divisor is Cartier on every variety and therefore every rank-one reflexive sheaf is a line bundle. On smooth curves the equality holds, but on singular curves or higher-dimensional singular varieties the local class group can be nonzero. Also one must remember $\mathcal{O}(D)$ has global sections only when $D$ is effective or has sufficiently large degree; a negative-degree divisor has no nonzero sections on a projective curve.
+**Erro comum.** Os estudantes frequentemente supõem que todo divisor de Weil é de Cartier em qualquer variedade e, portanto, que todo feixe reflexivo de posto um é um fibrado de retas. Sobre curvas lisas a igualdade vale, mas em curvas singulares ou em variedades singulares de dimensão superior o grupo de classes local pode ser não nulo. Além disso, é preciso lembrar que $\mathcal{O}(D)$ tem seções globais apenas quando $D$ é efetivo ou tem grau suficientemente grande; um divisor de grau negativo não tem seções não nulas sobre uma curva projetiva.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Weil divisors and local rings. It leads to linear systems, Riemann-Roch, Serre duality and sheaf cohomology of line bundles on curves.
+Esta aula se apoia em divisores de Weil e anéis locais. Ela conduz a sistemas lineares, Riemann-Roch, dualidade de Serre e cohomologia de feixes de fibrados de retas sobre curvas.

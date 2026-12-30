@@ -1,29 +1,29 @@
 [
   {
-    "label": "The interior maximum",
-    "section": "The interior maximum",
+    "label": "O máximo interior",
+    "section": "O máximo interior",
     "subgoals": [
-      "Write the sign conditions at an interior maximum",
-      "Substitute into the heat equation",
-      "Conclude the solution is constant"
+      "Escrever as condições de sinal em um máximo interior",
+      "Substituir na equação do calor",
+      "Concluir que a solução é constante"
     ]
   },
   {
-    "label": "Boundary data",
-    "section": "Boundary data",
+    "label": "Dados de fronteira",
+    "section": "Dados de fronteira",
     "subgoals": [
-      "Identify the parabolic boundary",
-      "Locate the maximum",
-      "Read the bound from the data"
+      "Identificar a fronteira parabólica",
+      "Localizar o máximo",
+      "Ler a cota a partir dos dados"
     ]
   },
   {
-    "label": "Comparison principle",
-    "section": "Comparison principle",
+    "label": "Princípio de comparação",
+    "section": "Princípio de comparação",
     "subgoals": [
-      "Compare two ordered solutions",
-      "Apply the principle at an interior point",
-      "Derive uniqueness"
+      "Comparar duas soluções ordenadas",
+      "Aplicar o princípio em um ponto interior",
+      "Deduzir a unicidade"
     ]
   }
 ]

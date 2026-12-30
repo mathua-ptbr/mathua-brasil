@@ -1,15 +1,15 @@
-# Convergence of Sequences
+# Convergência de Sequências
 
-**Convergence:** a sequence converges to L when, beyond some position, every term lies within any prescribed positive distance of L; L is then the limit of the sequence.
+**Convergência:** uma sequência converge para L quando, a partir de certa posição, todo termo fica a uma distância positiva prescrita qualquer de L; L é então o limite da sequência.
 
-## The epsilon definition
+## A definição por épsilon
 
-A sequence converges to L when for every positive epsilon there is a positive integer N such that every term from position N onward is within epsilon of L. The order of the quantifiers matters: epsilon is chosen first and by an adversary, and N may depend on epsilon. The definition does not say how fast the terms approach L, only that they eventually stay close. A sequence that does not converge is divergent, and divergence includes both escape to infinity and endless oscillation.
+Uma sequência converge para L quando, para todo épsilon positivo, existe um inteiro positivo N tal que todo termo a partir da posição N fica a menos de épsilon de L. A ordem dos quantificadores importa: o épsilon é escolhido primeiro e por um adversário, e N pode depender de épsilon. A definição não diz com que rapidez os termos se aproximam de L, apenas que eles eventualmente permanecem próximos. Uma sequência que não converge é divergente, e a divergência inclui tanto a fuga para o infinito quanto a oscilação sem fim.
 
-## Worked: a ratio of polynomials
+## Resolvido: uma razão de polinômios
 
-Consider the term formed by a n plus b over c n plus d, with c nonzero. Divide numerator and denominator by n, which does not change the fraction but reveals its tail: the constant terms contribute b over n and d over n, both of which shrink to zero, leaving the ratio a over c. So the limit is the ratio of the leading coefficients, whatever the constants. The constants b and d affect how soon the terms are close, but not where they settle.
+Considere o termo formado por a n mais b sobre c n mais d, com c diferente de zero. Divida numerador e denominador por n, o que não altera a fração, mas revela sua cauda: os termos constantes contribuem com b sobre n e d sobre n, ambos os quais encolhem para zero, deixando a razão a sobre c. Assim, o limite é a razão dos coeficientes principais, quaisquer que sejam as constantes. As constantes b e d afetam quão cedo os termos ficam próximos, mas não onde eles se estabilizam.
 
-## Uniqueness and boundedness
+## Unicidade e limitação
 
-A sequence has at most one limit, because two different limits would each have to keep the tail close while the two neighbourhoods are disjoint. Every convergent sequence is bounded, since the tail stays near the limit and only finitely many earlier terms remain. The converse fails: alternating between minus one and one is bounded but not convergent, because the tail never settles. Boundedness is necessary for convergence but not sufficient, and the missing ingredient is that the terms must stop wandering.
+Uma sequência tem no máximo um limite, pois dois limites diferentes teriam cada um de manter a cauda próxima enquanto as duas vizinhanças são disjuntas. Toda sequência convergente é limitada, já que a cauda permanece perto do limite e apenas finitos termos anteriores restam. A recíproca é falsa: alternar entre menos um e um é limitado, mas não convergente, porque a cauda nunca se estabiliza. A limitação é necessária para a convergência, mas não suficiente, e o ingrediente que falta é que os termos devem parar de vagar.

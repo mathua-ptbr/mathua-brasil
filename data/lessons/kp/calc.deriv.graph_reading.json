@@ -1,26 +1,26 @@
 [
   {
-    "label": "Slope and sign from a graph",
-    "section": "Slope and sign from a graph",
+    "label": "Coeficiente angular e sinal a partir de um gráfico",
+    "section": "Inclinação e sinal a partir de um gráfico",
     "subgoals": [
-      "Explain slope and sign from a graph",
-      "Apply slope and sign from a graph to an example"
+      "Explicar coeficiente angular e sinal a partir de um gráfico",
+      "Aplicar coeficiente angular e sinal a partir de um gráfico a um exemplo"
     ]
   },
   {
-    "label": "Turning points and extrema",
-    "section": "Turning points and extrema",
+    "label": "Pontos de inflexão e extremos",
+    "section": "Pontos de inflexão e extremos",
     "subgoals": [
-      "Explain turning points and extrema",
-      "Apply turning points and extrema to an example"
+      "Explicar pontos de inflexão e extremos",
+      "Aplicar pontos de inflexão e extremos a um exemplo"
     ]
   },
   {
-    "label": "Relating the graphs of f and f prime",
-    "section": "Relating the graphs of f and f prime",
+    "label": "Relacionar os gráficos de f e f linha",
+    "section": "Relacionando os gráficos de f e de f linha",
     "subgoals": [
-      "Explain relating the graphs of f and f prime",
-      "Apply relating the graphs of f and f prime to an example"
+      "Explicar a relação entre os gráficos de f e f linha",
+      "Aplicar a relação entre os gráficos de f e f linha a um exemplo"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Global convergence of trust region
+# Convergência global do método de região de confiança
 
-A trust-region method is globally convergent because every accepted step lowers the objective or leaves the radius shrinking.
+Um método de região de confiança é globalmente convergente porque todo passo aceito reduz a função objetivo ou deixa o raio encolhendo.
 
-## The ratio test
+## O teste da razão
 
-The ratio compares the actual decrease with the decrease predicted by the model. A ratio near one accepts the step and a ratio near zero rejects it.
+A razão compara a redução real com a redução prevista pelo modelo. Uma razão próxima de um aceita o passo e uma razão próxima de zero o rejeita.
 
-## The radius
+## O raio
 
-An accepted step can grow the radius and a rejected step shrinks it. The radius therefore tracks the region where the model is trustworthy.
+Um passo aceito pode aumentar o raio e um passo rejeitado o diminui. O raio, portanto, acompanha a região em que o modelo é confiável.
 
-## Global convergence
+## Convergência global
 
-If the gradient did not vanish the model would predict a decrease and a small enough radius would realise it. That contradiction forces the gradient to zero in the limit.
+Se o gradiente não se anulasse, o modelo preveria uma redução e um raio suficientemente pequeno a realizaria. Essa contradição força o gradiente a se anular no limite.
 
-To check your understanding, compute the ratio, shrink the radius and argue by contradiction.
+Para verificar seu entendimento, calcule a razão, reduza o raio e argumente por contradição.
 
-Trust region is a local model with a leash, and the leash is what makes it globally safe.
+A região de confiança é um modelo local com uma coleira, e é a coleira que a torna globalmente segura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

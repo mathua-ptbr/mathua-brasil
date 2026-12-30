@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coequalizers as quotient constructions",
-    "section": "Coequalizers as quotient constructions",
+    "label": "Coigualadores como construções quociente",
+    "section": "Coequalizadores como construções de quociente",
     "subgoals": [
-      "State the definition and hypotheses in coequalizers as quotient constructions",
-      "Compute the finite count or construction in coequalizers as quotient constructions",
-      "Test a boundary case or counterexample for coequalizers as quotient constructions"
+      "Enunciar a definição e as hipóteses em coigualadores como construções quociente",
+      "Calcular a contagem finita ou a construção em coigualadores como construções quociente",
+      "Testar um caso limite ou contraexemplo para coigualadores como construções quociente"
     ]
   },
   {
-    "label": "Coequalizers are epimorphisms",
-    "section": "Coequalizers are epimorphisms",
+    "label": "Coigualadores são epimorfismos",
+    "section": "Coequalizadores são epimorfismos",
     "subgoals": [
-      "State the definition and hypotheses in coequalizers are epimorphisms",
-      "Compute the finite count or construction in coequalizers are epimorphisms",
-      "Test a boundary case or counterexample for coequalizers are epimorphisms"
+      "Enunciar a definição e as hipóteses em coigualadores são epimorfismos",
+      "Calcular a contagem finita ou a construção em coigualadores são epimorfismos",
+      "Testar um caso limite ou contraexemplo para coigualadores são epimorfismos"
     ]
   },
   {
-    "label": "Graph components and coequalizers",
-    "section": "Graph components and coequalizers",
+    "label": "Componentes de grafos e coigualadores",
+    "section": "Componentes de grafos e coequalizadores",
     "subgoals": [
-      "State the definition and hypotheses in graph components and coequalizers",
-      "Compute the finite count or construction in graph components and coequalizers",
-      "Test a boundary case or counterexample for graph components and coequalizers"
+      "Enunciar a definição e as hipóteses em componentes de grafos e coigualadores",
+      "Calcular a contagem finita ou a construção em componentes de grafos e coigualadores",
+      "Testar um caso limite ou contraexemplo para componentes de grafos e coigualadores"
     ]
   }
 ]

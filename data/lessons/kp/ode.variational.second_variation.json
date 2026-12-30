@@ -1,29 +1,29 @@
 [
   {
-    "label": "The quadratic form",
-    "section": "The quadratic form",
+    "label": "A forma quadrática",
+    "section": "A forma quadrática",
     "subgoals": [
-      "Differentiate the functional twice",
-      "Collect the quadratic terms",
-      "Identify the coefficient"
+      "Derivar o funcional duas vezes",
+      "Reunir os termos quadráticos",
+      "Identificar o coeficiente"
     ]
   },
   {
-    "label": "Legendre condition",
-    "section": "Legendre condition",
+    "label": "Condição de Legendre",
+    "section": "Condição de Legendre",
     "subgoals": [
-      "Evaluate the slope coefficient",
-      "Impose positivity",
-      "Rule out a minimum when it fails"
+      "Calcular o coeficiente angular",
+      "Impor a positividade",
+      "Descartar um mínimo quando ela falha"
     ]
   },
   {
-    "label": "Conjugate points",
-    "section": "Conjugate points",
+    "label": "Pontos conjugados",
+    "section": "Pontos conjugados",
     "subgoals": [
-      "Write the Jacobi equation",
-      "Find an interior zero",
-      "Decide minimality"
+      "Escrever a equação de Jacobi",
+      "Encontrar um zero interior",
+      "Decidir a minimalidade"
     ]
   }
 ]

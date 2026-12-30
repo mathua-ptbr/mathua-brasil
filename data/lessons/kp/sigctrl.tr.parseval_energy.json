@@ -1,29 +1,29 @@
 [
   {
-    "label": "DFT energy identity",
-    "section": "DFT energy identity",
+    "label": "Identidade de energia da DFT",
+    "section": "Identidade de energia da DFT",
     "subgoals": [
-      "Apply 1/N normalization to sum squared DFT magnitudes",
-      "Compute time energy from a specified set of active bins",
-      "Compare energy before and after changing bin magnitude"
+      "Aplicar a normalização 1/N à soma dos quadrados dos módulos da DFT",
+      "Calcular a energia no domínio do tempo a partir de um conjunto especificado de bins ativos",
+      "Comparar a energia antes e depois de alterar o módulo de um bin"
     ]
   },
   {
-    "label": "Plancherel for continuous-time signals",
-    "section": "Plancherel for continuous-time signals",
+    "label": "Plancherel para sinais de tempo contínuo",
+    "section": "Plancherel para sinais de tempo contínuo",
     "subgoals": [
-      "Integrate the squared two-sided exponential to find energy",
-      "Connect time-domain energy to frequency-domain energy",
-      "State the convergence condition for both energy integrals"
+      "Integrar o quadrado da exponencial bilateral para encontrar a energia",
+      "Relacionar a energia no domínio do tempo com a energia no domínio da frequência",
+      "Enunciar a condição de convergência para ambas as integrais de energia"
     ]
   },
   {
-    "label": "Power of orthogonal sinusoids",
-    "section": "Power of orthogonal sinusoids",
+    "label": "Potência de senoides ortogonais",
+    "section": "Potência de senoides ortogonais",
     "subgoals": [
-      "Use orthogonality of cosine and sine to average cross terms to zero",
-      "Compute periodic average power from quadrature amplitudes",
-      "Relate mean square power to squared amplitude over two"
+      "Usar a ortogonalidade do cosseno e do seno para anular a média dos termos cruzados",
+      "Calcular a potência média periódica a partir das amplitudes em quadratura",
+      "Relacionar a potência média quadrática ao quadrado da amplitude sobre dois"
     ]
   }
 ]

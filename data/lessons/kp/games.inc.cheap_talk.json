@@ -1,29 +1,29 @@
 [
   {
-    "label": "Crawford-Sobel partitions and cut points",
-    "section": "Crawford-Sobel partitions and cut points",
+    "label": "Partições e pontos de corte de Crawford-Sobel",
+    "section": "Partições de Crawford-Sobel e pontos de corte",
     "subgoals": [
-      "Count contiguous partitions of a finite state space",
-      "Interpret Crawford-Sobel message intervals as partitions",
-      "Relate number of messages to number of cut points"
+      "Contar partições contíguas de um espaço de estados finito",
+      "Interpretar intervalos de mensagens de Crawford-Sobel como partições",
+      "Relacionar o número de mensagens ao número de pontos de corte"
     ]
   },
   {
-    "label": "Babbling and uninformative equilibria",
-    "section": "Babbling and uninformative equilibria",
+    "label": "Equilíbrios balbuciantes e não informativos",
+    "section": "Equilíbrios de balbucio e não informativos",
     "subgoals": [
-      "Compute receiver payoff in a babbling equilibrium",
-      "Explain why babbling is always an equilibrium",
-      "Identify when cheap talk conveys no information"
+      "Calcular o pagamento do receptor em um equilíbrio balbuciante",
+      "Explicar por que o balbucio é sempre um equilíbrio",
+      "Identificar quando a conversa fiada não transmite informação"
     ]
   },
   {
-    "label": "Value of information over babbling",
-    "section": "Value of information over babbling",
+    "label": "Valor da informação em relação ao balbucio",
+    "section": "Valor da informação em relação ao balbucio",
     "subgoals": [
-      "Compute the value of full information relative to babbling",
-      "Evaluate average payoff with equally likely states",
-      "Bound the welfare gain from cheap-talk communication"
+      "Calcular o valor da informação completa em relação ao balbucio",
+      "Avaliar o pagamento médio com estados igualmente prováveis",
+      "Limitar o ganho de bem-estar da comunicação por conversa fiada"
     ]
   }
 ]

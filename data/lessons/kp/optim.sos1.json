@@ -1,29 +1,29 @@
 [
   {
-    "label": "The set",
-    "section": "The set",
+    "label": "O conjunto",
+    "section": "O conjunto",
     "subgoals": [
-      "Allow one nonzero",
-      "Order the members",
-      "Branch by position"
+      "Permitir um não nulo",
+      "Ordenar os elementos",
+      "Ramificar por posição"
     ]
   },
   {
-    "label": "Against big-M",
-    "section": "Against big-M",
+    "label": "Contra o big-M",
+    "section": "Contra o big-M",
     "subgoals": [
-      "Compare bound strength",
-      "Remove the constant",
-      "Read the branching rule"
+      "Comparar a força do limitante",
+      "Remover a constante",
+      "Ler a regra de ramificação"
     ]
   },
   {
-    "label": "Modelling fit",
-    "section": "The modelling fit",
+    "label": "Adequação da modelagem",
+    "section": "O ajuste à modelagem",
     "subgoals": [
-      "Write a piecewise function",
-      "Select one segment",
-      "Keep the model convex"
+      "Escrever uma função definida por partes",
+      "Selecionar um segmento",
+      "Manter o modelo convexo"
     ]
   }
 ]

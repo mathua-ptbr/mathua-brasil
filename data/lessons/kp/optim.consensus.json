@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local copies",
-    "section": "Local copies",
+    "label": "Cópias locais",
+    "section": "Cópias locais",
     "subgoals": [
-      "Write the consensus constraint",
-      "Count the copies",
-      "Separate local objectives"
+      "Escrever a restrição de consenso",
+      "Contar as cópias",
+      "Separar os objetivos locais"
     ]
   },
   {
-    "label": "Averaging",
-    "section": "Averaging",
+    "label": "Média",
+    "section": "Média",
     "subgoals": [
-      "Compute the average",
-      "Take a local step",
-      "Pull toward the mean"
+      "Calcular a média",
+      "Dar um passo local",
+      "Puxar em direção à média"
     ]
   },
   {
-    "label": "Agreement",
-    "section": "Agreement",
+    "label": "Concordância",
+    "section": "Concordância",
     "subgoals": [
-      "Measure the spread",
-      "Test consensus",
-      "Bound the disagreement"
+      "Medir a dispersão",
+      "Testar o consenso",
+      "Limitar a discordância"
     ]
   }
 ]

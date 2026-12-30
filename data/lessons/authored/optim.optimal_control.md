@@ -1,19 +1,19 @@
-# Optimal control problems
+# Problemas de controle ótimo
 
-An optimal control problem chooses a control signal that steers a dynamical system while minimising a cost. The state evolves under a differential equation, the control is bounded, and the cost accumulates over time.
+Um problema de controle ótimo escolhe um sinal de controle que conduz um sistema dinâmico enquanto minimiza um custo. O estado evolui segundo uma equação diferencial, o controle é limitado e o custo se acumula ao longo do tempo.
 
-## The three ingredients
+## Os três ingredientes
 
-A dynamics model maps the state and control to a state derivative. A running cost charges the state and control at each instant. A terminal cost charges the final state, and the horizon is either fixed or free.
+Um modelo de dinâmica associa o estado e o controle a uma derivada do estado. Um custo corrente penaliza o estado e o controle a cada instante. Um custo terminal penaliza o estado final, e o horizonte é fixo ou livre.
 
-## The decision variable
+## A variável de decisão
 
-The unknown is a function of time, not a vector. Discretising the horizon turns it into a finite vector, and the discretisation is a modelling choice that changes the feasible set.
+A incógnita é uma função do tempo, não um vetor. Discretizar o horizonte a transforma em um vetor finito, e a discretização é uma escolha de modelagem que altera o conjunto viável.
 
-## Constraints
+## As restrições
 
-Control bounds, state bounds and path constraints all appear as pointwise inequalities. A path constraint couples every instant, which is what separates optimal control from a stack of independent optimisations.
+Limites de controle, limites de estado e restrições de trajetória aparecem todos como inequações pontuais. Uma restrição de trajetória acopla cada instante, e é isso que separa o controle ótimo de um conjunto de otimizações independentes.
 
-To check your understanding, define the dynamics, choose a control function and bound the control.
+Para verificar sua compreensão, defina a dinâmica, escolha uma função de controle e limite o controle.
 
-An optimal control problem is an optimisation over functions, and every practical method is a choice about how to make that finite.
+Um problema de controle ótimo é uma otimização sobre funções, e todo método prático é uma escolha sobre como tornar isso finito.

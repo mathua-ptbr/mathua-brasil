@@ -1,27 +1,27 @@
-# Limits of complex fractions
+# Limites de frações complexas
 
-A complex fraction has fractions inside a fraction. Combining them into a single quotient usually reveals a cancelling factor.
+Uma fração complexa tem frações dentro de uma fração. Combiná-las em um único quociente geralmente revela um fator que se cancela.
 
-## Combining the fractions
+## Combinando as frações
 
-Write the numerator as one fraction with a common denominator. Then divide by the outer factor by multiplying by its reciprocal.
+Escreva o numerador como uma única fração com um denominador comum. Em seguida, divida pelo fator externo multiplicando pelo seu inverso.
 
-The common denominator is the product of the small denominators. Keep track of signs when subtracting.
+O denominador comum é o produto dos pequenos denominadores. Fique atento aos sinais ao subtrair.
 
-A complex fraction is not a new operation, only a quotient written in a compressed form.
+Uma fração complexa não é uma nova operação, apenas um quociente escrito de forma comprimida.
 
-## Cancelling the zero
+## Cancelando o zero
 
-After combining, a factor equal to the variable difference appears in both numerator and denominator. Cancel it before substituting.
+Após combinar, um fator igual à diferença das variáveis aparece tanto no numerador quanto no denominador. Cancele-o antes de substituir.
 
-The cancelled factor is zero at the limit point, which is why direct substitution failed.
+O fator cancelado é zero no ponto do limite, e é por isso que a substituição direta falhou.
 
-Cancellation is valid near the limit point, not necessarily at the point itself.
+O cancelamento é válido nas proximidades do ponto do limite, não necessariamente no próprio ponto.
 
-## The limiting value
+## O valor do limite
 
-For \((1/x-1/a)/(x-a)\), the limit is \(-1/a^2\). The sign comes from the subtraction order.
+Para \((1/x-1/a)/(x-a)\), o limite é \(-1/a^2\). O sinal vem da ordem da subtração.
 
-A quick check with a numerical value of \(a\) catches a sign error. The magnitude scales like \(1/a^2\).
+Uma verificação rápida com um valor numérico de \(a\) detecta um erro de sinal. A magnitude varia como \(1/a^2\).
 
-As \(a\) grows, the limit gets closer to zero. The formula shows that trend directly.
+À medida que \(a\) cresce, o limite se aproxima de zero. A fórmula mostra essa tendência diretamente.

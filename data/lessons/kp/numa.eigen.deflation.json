@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetric deflation",
-    "section": "Symmetric deflation",
+    "label": "Deflação simétrica",
+    "section": "Deflação simétrica",
     "subgoals": [
-      "Subtract the rank-one term",
-      "Keep the other eigenpairs",
-      "Send the found value to zero"
+      "Subtrair o termo de posto um",
+      "Manter os outros autopares",
+      "Enviar o valor encontrado para zero"
     ]
   },
   {
-    "label": "Nonsymmetric deflation",
-    "section": "Nonsymmetric deflation",
+    "label": "Deflação não simétrica",
+    "section": "Deflação não simétrica",
     "subgoals": [
-      "Use left and right vectors",
-      "Preserve the remaining spectrum",
-      "Apply the rank-one update"
+      "Usar vetores à esquerda e à direita",
+      "Preservar o espectro restante",
+      "Aplicar a atualização de posto um"
     ]
   },
   {
-    "label": "Use in practice",
-    "section": "Use in practice",
+    "label": "Uso na prática",
+    "section": "Uso na prática",
     "subgoals": [
-      "Deflate a block",
-      "Count the update cost",
-      "Compare with a fresh solve"
+      "Deflacionar um bloco",
+      "Contar o custo da atualização",
+      "Comparar com uma nova resolução"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Convex sets
+# Conjuntos convexos
 
-A set is convex when the segment between any two of its points stays inside it. The definition is short, and it is the property that makes optimization tractable, because a convex feasible set plus a convex objective rules out the second valley. Testing convexity is therefore a routine check on a model, not an advanced topic.
+Um conjunto é convexo quando o segmento entre dois quaisquer de seus pontos permanece dentro dele. A definição é curta, e é a propriedade que torna a otimização tratável, porque um conjunto viável convexo somado a um objetivo convexo descarta o segundo vale. Testar a convexidade é, portanto, uma verificação de rotina em um modelo, não um tópico avançado.
 
-## Testing a combination
+## Testando uma combinação
 
-Take two points in the set and a weight between zero and one, then form the weighted combination. The set is convex when the combination lies in the set for every such choice. A single pair whose segment leaves the set disproves convexity, so a counterexample is the efficient test. A proof needs an argument that covers all pairs, usually by showing the set is an intersection of half-spaces or a sublevel set of a convex function.
+Tome dois pontos do conjunto e um peso entre zero e um, depois forme a combinação ponderada. O conjunto é convexo quando a combinação está no conjunto para toda escolha desse tipo. Um único par cujo segmento sai do conjunto refuta a convexidade, então um contraexemplo é o teste eficiente. Uma prova precisa de um argumento que cubra todos os pares, geralmente mostrando que o conjunto é uma interseção de semiespaços ou um conjunto de subnível de uma função convexa.
 
-## Separating lines
+## Retas separadoras
 
-When a point lies outside a closed convex set, a line separates the two, with the set on one side and the point on the other. The separating line is useful because it turns a membership question into a single linear inequality. For a polygon, the line can be chosen along a violated edge, and the distance from the point to that edge measures how far outside the point is.
+Quando um ponto está fora de um conjunto convexo fechado, uma reta separa os dois, com o conjunto de um lado e o ponto do outro. A reta separadora é útil porque transforma uma questão de pertinência em uma única inequação linear. Para um polígono, a reta pode ser escolhida ao longo de uma aresta violada, e a distância do ponto até essa aresta mede o quão fora o ponto está.
 
-## Convexity from a description
+## Convexidade a partir de uma descrição
 
-Several descriptions are immediately convex. A half-space is convex. An intersection of convex sets is convex. A ball, a box and a simplex are convex. A union of two disjoint disks is not, and a set with a hole is not, because a segment can cross the gap. Reading a description for unions and holes is the fastest way to decide the common cases.
+Várias descrições são imediatamente convexas. Um semiespaço é convexo. Uma interseção de conjuntos convexos é convexa. Uma bola, uma caixa e um simplex são convexos. Uma união de dois discos disjuntos não é, e um conjunto com um furo não é, porque um segmento pode atravessar a lacuna. Ler uma descrição em busca de uniões e furos é a maneira mais rápida de decidir os casos comuns.
 
-Convexity is what licenses a local certificate to be a global one. Checking it early tells the modeller whether a fast method is valid or whether the problem needs a global search.
+A convexidade é o que autoriza um certificado local a ser global. Verificá-la cedo diz ao modelador se um método rápido é válido ou se o problema exige uma busca global.

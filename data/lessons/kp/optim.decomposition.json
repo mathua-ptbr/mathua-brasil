@@ -1,29 +1,29 @@
 [
   {
-    "label": "Blocks",
-    "section": "Blocks",
+    "label": "Blocos",
+    "section": "Blocos",
     "subgoals": [
-      "Identify independent blocks",
-      "Count coupling rows",
-      "Size each subproblem"
+      "Identificar blocos independentes",
+      "Contar linhas de acoplamento",
+      "Dimensionar cada subproblema"
     ]
   },
   {
-    "label": "Coordinating",
-    "section": "Coordinating",
+    "label": "Coordenação",
+    "section": "Coordenação",
     "subgoals": [
-      "Set prices",
-      "Solve subproblems",
-      "Check agreement"
+      "Definir preços",
+      "Resolver subproblemas",
+      "Verificar a concordância"
     ]
   },
   {
-    "label": "Dual prices",
-    "section": "Dual prices",
+    "label": "Preços duais",
+    "section": "Preços duais",
     "subgoals": [
-      "Read a shadow price",
-      "Adjust a price",
-      "Interpret a sign"
+      "Ler um preço sombra",
+      "Ajustar um preço",
+      "Interpretar um sinal"
     ]
   }
 ]

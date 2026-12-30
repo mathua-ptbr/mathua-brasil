@@ -1,54 +1,54 @@
-# Classical ideal gas partition function and Gibbs paradox
+# Função de partição do gás ideal clássico e paradoxo de Gibbs
 
-Computing the partition function of a classical monatomic ideal gas looks straightforward until one checks extensivity: treating $N$ identical atoms as distinguishable gives $Z_N = Z_1^N$, which falsely predicts a positive entropy jump of $2Nk_B \ln 2$ when a partition between two chambers of the *same* gas is removed — the **Gibbs paradox**. Dividing $Z_1^N$ by $N!$ to reflect quantum indistinguishability restores extensivity and yields the celebrated **Sackur-Tetrode equation** for absolute gas entropy.
+Calcular a função de partição de um gás ideal monoatômico clássico parece direto até que se verifique a extensividade: tratar $N$ átomos idênticos como distinguíveis dá $Z_N = Z_1^N$, o que prevê falsamente um salto positivo de entropia de $2Nk_B \ln 2$ quando uma partição entre duas câmaras do *mesmo* gás é removida — o **paradoxo de Gibbs**. Dividir $Z_1^N$ por $N!$ para refletir a indistinguibilidade quântica restaura a extensividade e fornece a célebre **equação de Sackur-Tetrode** para a entropia absoluta do gás.
 
-## Thermal de Broglie wavelength and quantum concentration
+## Comprimento de onda térmico de de Broglie e concentração quântica
 
-Integrating the single-particle Boltzmann factor over phase space in units of $h^3$ yields $Z_1 = V / \lambda_T^3 = V n_Q$, where the **thermal de Broglie wavelength** $\lambda_T$ and **quantum concentration** $n_Q$ are
+Integrar o fator de Boltzmann de uma partícula no espaço de fase em unidades de $h^3$ fornece $Z_1 = V / \lambda_T^3 = V n_Q$, onde o **comprimento de onda térmico de de Broglie** $\lambda_T$ e a **concentração quântica** $n_Q$ são
 $$\lambda_T = \frac{h}{\sqrt{2\pi m k_B T}}, \qquad n_Q = \frac{1}{\lambda_T^3} = \left(\frac{2\pi m k_B T}{h^2}\right)^{3/2}.$$
-The gas behaves classically whenever $n_{\text{num}} \lambda_T^3 \ll 1$ (interparticle spacing far exceeds $\lambda_T$).
+O gás se comporta classicamente sempre que $n_{\text{num}} \lambda_T^3 \ll 1$ (o espaçamento entre partículas excede em muito $\lambda_T$).
 
-## Indistinguishable 1/N! factor and Gibbs paradox resolution
+## Fator $1/N!$ de indistinguibilidade e resolução do paradoxo de Gibbs
 
-Because permuting $N$ identical atoms leaves the quantum state unchanged (and multiple occupancy of a single state is negligible when $n_{\text{num}}\lambda_T^3 \ll 1$), the $N$-particle canonical partition function is
+Como permutar $N$ átomos idênticos deixa o estado quântico inalterado (e a ocupação múltipla de um único estado é desprezível quando $n_{\text{num}}\lambda_T^3 \ll 1$), a função de partição canônica de $N$ partículas é
 $$Z_N = \frac{Z_1^N}{N!} = \frac{1}{N!}\left(\frac{V}{\lambda_T^3}\right)^N.$$
-With $1/N!$, Stirling's formula turns $V^N/N!$ into $(e V / N)^N$, making $S$ depend only on intensive $V/N$ and giving $\Delta S_{\text{mix}} = 0$ for identical gases.
+Com $1/N!$, a fórmula de Stirling transforma $V^N/N!$ em $(e V / N)^N$, fazendo $S$ depender apenas da grandeza intensiva $V/N$ e dando $\Delta S_{\text{mix}} = 0$ para gases idênticos.
 
-## Sackur-Tetrode entropy and scaling with T, V and m
+## Entropia de Sackur-Tetrode e escala com T, V e m
 
-From $F = -k_B T \ln Z_N = -N k_B T [\ln(V/(N\lambda_T^3)) + 1]$, differentiating gives the **Sackur-Tetrode equation** and chemical potential:
+De $F = -k_B T \ln Z_N = -N k_B T [\ln(V/(N\lambda_T^3)) + 1]$, derivando obtém-se a **equação de Sackur-Tetrode** e o potencial químico:
 $$S = N k_B \left[\ln\!\left(\frac{V}{N\lambda_T^3}\right) + \frac{5}{2}\right], \qquad \mu = k_B T \ln(n_{\text{num}}\lambda_T^3).$$
 
-## Definition
+## Definição
 
-**Thermal de Broglie wavelength** $\lambda_T$ has SI unit $\text{m}$, **quantum concentration** $n_Q = \lambda_T^{-3}$ has unit $\text{m}^{-3}$, $h = 6.626 \times 10^{-34}\text{ J}\cdot\text{s}$ and absolute entropy $S$ has unit $\text{J/K}$.
+O **comprimento de onda térmico de de Broglie** $\lambda_T$ tem unidade SI $\text{m}$, a **concentração quântica** $n_Q = \lambda_T^{-3}$ tem unidade $\text{m}^{-3}$, $h = 6,626 \times 10^{-34}\text{ J}\cdot\text{s}$ e a entropia absoluta $S$ tem unidade $\text{J/K}$.
 
-## Derivation
+## Dedução
 
-For one free atom of mass $m$ in volume $V$, the semiclassical partition function is
+Para um átomo livre de massa $m$ em um volume $V$, a função de partição semiclássica é
 $$Z_1 = \frac{1}{h^3}\int_V d^3r \int_{\mathbb{R}^3} e^{-p^2/(2m k_B T)}\,d^3p = \frac{V}{h^3}\left(\sqrt{2\pi m k_B T}\right)^3 = \frac{V}{\lambda_T^3}.$$
-Dividing $Z_1^N$ by $N!$ and applying Stirling's formula $\ln(N!) \approx N\ln N - N$ gives
+Dividindo $Z_1^N$ por $N!$ e aplicando a fórmula de Stirling $\ln(N!) \approx N\ln N - N$, obtém-se
 $$\ln Z_N = N\ln\!\left(\frac{V}{\lambda_T^3}\right) - N\ln N + N = N\left[\ln\!\left(\frac{V}{N\lambda_T^3}\right) + 1\right].$$
-Since $F = -k_B T \ln Z_N$ and $\lambda_T^{-3} \propto T^{3/2}$, taking $S = -(\partial F/\partial T)_{V,N}$ adds $\frac{3}{2}N k_B$ to $N k_B[\ln(V/(N\lambda_T^3)) + 1]$, yielding $S = N k_B[\ln(V/(N\lambda_T^3)) + \frac{5}{2}]$.
+Como $F = -k_B T \ln Z_N$ e $\lambda_T^{-3} \propto T^{3/2}$, tomar $S = -(\partial F/\partial T)_{V,N}$ acrescenta $\frac{3}{2}N k_B$ a $N k_B[\ln(V/(N\lambda_T^3)) + 1]$, resultando em $S = N k_B[\ln(V/(N\lambda_T^3)) + \frac{5}{2}]$.
 
-## Worked example
+## Exemplo resolvido
 
-A monatomic ideal gas has $n_{\text{num}} \lambda_T^3 = e^{-15}$ (so $V/(N\lambda_T^3) = e^{15}$). Compute its dimensionless molar entropy $S/(nR)$ and its dimensionless chemical potential $\mu/(k_B T)$.
+Um gás ideal monoatômico tem $n_{\text{num}} \lambda_T^3 = e^{-15}$ (logo $V/(N\lambda_T^3) = e^{15}$). Calcule sua entropia molar adimensional $S/(nR)$ e seu potencial químico adimensional $\mu/(k_B T)$.
 
-Substitute $V/(N\lambda_T^3) = e^{15}$ into the Sackur-Tetrode formula:
-$$\frac{S}{nR} = \frac{S}{N k_B} = \ln(e^{15}) + \frac{5}{2} = 15 + 2.5 = 17.5.$$
-Using $R = 8.314\text{ J/(mol}\cdot\text{K)}$, $S_m = 17.5 \times 8.314 = 145.5\text{ J/(mol}\cdot\text{K)}$. The chemical potential is
-$$\frac{\mu}{k_B T} = \ln(n_{\text{num}}\lambda_T^3) = \ln(e^{-15}) = -15.0.$$
-Dimensional check: $V/(N\lambda_T^3)$ is dimensionless, and $\mu < 0$ confirms the classical dilute regime.
+Substitua $V/(N\lambda_T^3) = e^{15}$ na fórmula de Sackur-Tetrode:
+$$\frac{S}{nR} = \frac{S}{N k_B} = \ln(e^{15}) + \frac{5}{2} = 15 + 2,5 = 17,5.$$
+Usando $R = 8,314\text{ J/(mol}\cdot\text{K)}$, $S_m = 17,5 \times 8,314 = 145,5\text{ J/(mol}\cdot\text{K)}$. O potencial químico é
+$$\frac{\mu}{k_B T} = \ln(n_{\text{num}}\lambda_T^3) = \ln(e^{-15}) = -15,0.$$
+Verificação dimensional: $V/(N\lambda_T^3)$ é adimensional, e $\mu < 0$ confirma o regime clássico diluído.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $T \to \infty$ or $V/N \to \infty$, $n_{\text{num}}\lambda_T^3 \to 0$, so $S > 0$ grows logarithmically and $\mu \to -\infty$. As $T \to 0$ at fixed density, $V/(N\lambda_T^3) \propto T^{3/2} \to 0$, causing the Sackur-Tetrode entropy to turn unphysically negative when $n_{\text{num}}\lambda_T^3 \gtrsim e^{5/2}$ — signaling the exact onset of quantum degeneracy where Fermi-Dirac or Bose-Einstein statistics replace $Z_1^N/N!$.
+Quando $T \to \infty$ ou $V/N \to \infty$, $n_{\text{num}}\lambda_T^3 \to 0$, então $S > 0$ cresce logaritmicamente e $\mu \to -\infty$. Quando $T \to 0$ com densidade fixa, $V/(N\lambda_T^3) \propto T^{3/2} \to 0$, fazendo a entropia de Sackur-Tetrode se tornar negativa de forma não física quando $n_{\text{num}}\lambda_T^3 \gtrsim e^{5/2}$ — sinalizando o início exato da degenerescência quântica, em que as estatísticas de Fermi-Dirac ou Bose-Einstein substituem $Z_1^N/N!$.
 
-### Common mistake
+### Erro comum
 
-Treating $N!$ as an ad hoc classical trick rather than a dilute-limit consequence of quantum exchange symmetry leads to confusion when $n_{\text{num}}\lambda_T^3 \sim 1$. Even with $1/N!$, the classical formula breaks down once wavepackets overlap.
+Tratar $N!$ como um artifício clássico ad hoc, em vez de uma consequência do limite diluído da simetria de troca quântica, leva a confusão quando $n_{\text{num}}\lambda_T^3 \sim 1$. Mesmo com $1/N!$, a fórmula clássica deixa de valer assim que os pacotes de onda se sobrepõem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Canonical partition function and free energy and Microstates, multiplicity and Boltzmann entropy.
+Esta aula se baseia em Função de partição canônica e energia livre e em Microestados, multiplicidade e entropia de Boltzmann.

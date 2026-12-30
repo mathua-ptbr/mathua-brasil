@@ -1,49 +1,49 @@
-# Finite-horizon dynamic programming and Bellman recursion
+# Programação dinâmica com horizonte finito e recursão de Bellman
 
-Finite-horizon dynamic programming solves sequential decision problems over a known number of stages by working backward from the terminal period. At each stage and state, the planner chooses the action that maximizes immediate reward plus expected continuation value. The Bellman recursion is the computational heart of this backward induction principle.
+A programação dinâmica com horizonte finito resolve problemas de decisão sequencial ao longo de um número conhecido de estágios, trabalhando de trás para frente a partir do período terminal. Em cada estágio e estado, o planejador escolhe a ação que maximiza a recompensa imediata mais o valor esperado de continuação. A recursão de Bellman é o núcleo computacional desse princípio de indução retroativa.
 
-## Definition and notation
+## Definição e notação
 
-A finite-horizon Markov decision process has a finite state set $S$, a finite action set $A(s)$ available in each state $s \in S$, horizon $T \ge 1$ stages and time-homogeneous transition probabilities $P(s' \mid s, a)$ and rewards $r(s,a)$. Let $V_t(s)$ be the maximum expected total reward obtainable starting in state $s$ with $t$ stages remaining. The terminal value is $V_0(s) = 0$ unless a terminal reward is specified. The Bellman recursion is
+Um processo de decisão de Markov com horizonte finito tem um conjunto finito de estados $S$, um conjunto finito de ações $A(s)$ disponíveis em cada estado $s \in S$, horizonte de $T \ge 1$ estágios e probabilidades de transição homogêneas no tempo $P(s' \mid s, a)$ e recompensas $r(s,a)$. Seja $V_t(s)$ a recompensa total esperada máxima obtenível partindo do estado $s$ com $t$ estágios restantes. O valor terminal é $V_0(s) = 0$, a menos que uma recompensa terminal seja especificada. A recursão de Bellman é
 $$V_{t+1}(s) = \max_{a \in A(s)} \left[ r(s,a) + \sum_{s' \in S} P(s' \mid s, a) V_t(s') \right], \qquad t = 0,1,\dots,T-1.$$
-An optimal action at stage with $t+1$ stages remaining is any action attaining the maximum. The optimal value from an initial state $s_0$ with horizon $T$ is $V_T(s_0)$.
+Uma ação ótima no estágio com $t+1$ estágios restantes é qualquer ação que atinja o máximo. O valor ótimo a partir de um estado inicial $s_0$ com horizonte $T$ é $V_T(s_0)$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The recursion assumes a finite state and action space, Markov transitions depending only on current state and action, additive rewards, known transition probabilities and rewards and risk-neutral expected-value optimization. It assumes no discounting within the finite horizon, though a discount factor can multiply the continuation term if desired. It also assumes the horizon and reward structure are known in advance.
+A recursão pressupõe um espaço finito de estados e ações, transições de Markov dependendo apenas do estado e da ação atuais, recompensas aditivas, probabilidades de transição e recompensas conhecidas e otimização do valor esperado com neutralidade ao risco. Pressupõe que não há desconto dentro do horizonte finito, embora um fator de desconto possa multiplicar o termo de continuação, se desejado. Também pressupõe que o horizonte e a estrutura de recompensas são conhecidos de antemão.
 
-The proof is by backward induction on remaining stages. For $t = 0$, no decisions remain, so value is zero or the prescribed terminal payoff. Suppose the formula holds for $t$ stages. With $t+1$ stages remaining, choose an action $a$; receive immediate reward $r(s,a)$, transition to random next state $s'$ with probability $P(s' \mid s, a)$ and then obtain optimal expected value $V_t(s')$ from that state with $t$ stages left. Because the decision after observing $s'$ can be optimized separately in each state, the best expected total from choosing $a$ is the bracketed expression. Taking the maximum over available actions yields $V_{t+1}(s)$. This proves both optimality of the recursion and existence of deterministic Markov optimal policies at each stage.
+A prova é por indução retroativa sobre os estágios restantes. Para $t = 0$, não restam decisões, então o valor é zero ou o pagamento terminal prescrito. Suponha que a fórmula valha para $t$ estágios. Com $t+1$ estágios restantes, escolha uma ação $a$; receba a recompensa imediata $r(s,a)$, transicione para o próximo estado aleatório $s'$ com probabilidade $P(s' \mid s, a)$ e então obtenha o valor esperado ótimo $V_t(s')$ a partir desse estado com $t$ estágios restantes. Como a decisão após observar $s'$ pode ser otimizada separadamente em cada estado, o melhor total esperado ao escolher $a$ é a expressão entre colchetes. Tomar o máximo sobre as ações disponíveis produz $V_{t+1}(s)$. Isso prova tanto a otimalidade da recursão quanto a existência de políticas ótimas de Markov determinísticas em cada estágio.
 
-A useful special case is a deterministic reward $r$ received every period for $T$ periods with discount factor $\beta \in [0,1)$:
+Um caso especial útil é uma recompensa determinística $r$ recebida a cada período por $T$ períodos com fator de desconto $\beta \in [0,1)$:
 $$V_T = r + \beta r + \dots + \beta^{T-1}r = r\frac{1-\beta^T}{1-\beta}.$$
-For a single state with two actions and known continuation values, the recursion reduces to comparing two numbers $r_a + \beta V_{a}'$ and $r_b + \beta V_b'$.
+Para um único estado com duas ações e valores de continuação conhecidos, a recursão se reduz a comparar dois números $r_a + \beta V_{a}'$ e $r_b + \beta V_b'$.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Initialize $V_0(s)$ for every state. For stage $t = 0, \dots, T-1$, compute for each state $s$ the expected value of each action using $V_t$ on the right-hand side and store the maximum in $V_{t+1}(s)$. Store the maximizing action for policy recovery. Values from stage $t$ must remain intact until all stage $t+1$ values are computed, because updates are synchronous across states. After $T$ stages, $V_T(s_0)$ is the optimal expected reward and backtracking through argmax actions gives an optimal policy.
+Inicialize $V_0(s)$ para cada estado. Para o estágio $t = 0, \dots, T-1$, calcule para cada estado $s$ o valor esperado de cada ação usando $V_t$ no lado direito e armazene o máximo em $V_{t+1}(s)$. Armazene a ação maximizadora para recuperar a política. Os valores do estágio $t$ devem permanecer intactos até que todos os valores do estágio $t+1$ sejam calculados, pois as atualizações são síncronas entre os estados. Após $T$ estágios, $V_T(s_0)$ é a recompensa esperada ótima e o retrocesso pelas ações argmax fornece uma política ótima.
 
-Worked example. At a finite-horizon state, action A yields immediate reward $r_A = 12$ and continuation value $v_A = 30$, while action B yields $r_B = 18$ and $v_B = 20$. The Bellman values are
+Exemplo resolvido. Em um estado de horizonte finito, a ação A produz recompensa imediata $r_A = 12$ e valor de continuação $v_A = 30$, enquanto a ação B produz $r_B = 18$ e $v_B = 20$. Os valores de Bellman são
 $$Q_A = 12 + 30 = 42, \qquad Q_B = 18 + 20 = 38,$$
-so the optimal value is $\max(42, 38) = 42$ and action A is optimal.
+então o valor ótimo é $\max(42, 38) = 42$ e a ação A é ótima.
 
-For a probabilistic backup with immediate reward $r = 5$, probability $p = 60$ percent of continuation value $V_1 = 40$ and 40 percent of continuation value $V_2 = 20$, the expected value is
-$$V = 5 + 0.60 \times 40 + 0.40 \times 20 = 5 + 24 + 8 = 37.00.$$
+Para um backup probabilístico com recompensa imediata $r = 5$, probabilidade $p = 60$ por cento do valor de continuação $V_1 = 40$ e 40 por cento do valor de continuação $V_2 = 20$, o valor esperado é
+$$V = 5 + 0,60 \times 40 + 0,40 \times 20 = 5 + 24 + 8 = 37,00.$$
 
-For a constant reward $r = 50$ received for $T = 4$ periods with discount factor $\beta = 0.5$, the finite geometric sum is
-$$V_4 = 50 \frac{1 - 0.5^4}{1 - 0.5} = 50 \frac{0.9375}{0.5} = 93.75.$$
+Para uma recompensa constante $r = 50$ recebida por $T = 4$ períodos com fator de desconto $\beta = 0,5$, a soma geométrica finita é
+$$V_4 = 50 \frac{1 - 0,5^4}{1 - 0,5} = 50 \frac{0,9375}{0,5} = 93,75.$$
 
-## Counterexample
+## Contraexemplo
 
-Choosing the action with the largest immediate reward ignores continuation value. Suppose action A gives immediate reward 5 but leads to continuation value 100, while action B gives immediate reward 20 but leads to continuation value 0. Myopic selection chooses B with total 20, while action A gives 105 and is far better. The Bellman recursion combines immediate and future rewards; a greedy rule that examines only $r(s,a)$ is not Bellman optimal.
+Escolher a ação com a maior recompensa imediata ignora o valor de continuação. Suponha que a ação A dê recompensa imediata 5, mas leve a um valor de continuação 100, enquanto a ação B dê recompensa imediata 20, mas leve a um valor de continuação 0. A seleção míope escolhe B com total 20, enquanto a ação A dá 105 e é muito melhor. A recursão de Bellman combina recompensas imediatas e futuras; uma regra gulosa que examina apenas $r(s,a)$ não é ótima no sentido de Bellman.
 
-A second failure is applying an infinite-horizon stationary policy rule to a finite-horizon problem without tracking time remaining. With finite horizon, the optimal action can depend on stages remaining because the continuation value $V_t$ changes with $t$. Reusing a single policy computed for stationary rewards can be suboptimal near the horizon end.
+Uma segunda falha é aplicar uma regra de política estacionária de horizonte infinito a um problema de horizonte finito sem acompanhar o tempo restante. Com horizonte finito, a ação ótima pode depender dos estágios restantes, pois o valor de continuação $V_t$ muda com $t$. Reutilizar uma única política calculada para recompensas estacionárias pode ser subótima perto do fim do horizonte.
 
-## Common mistakes
+## Erros comuns
 
-Students often update $V_{t+1}(s)$ in place while still using it for other states at the same stage, effectively mixing stages and breaking backward induction. Use separate arrays for old and new values or update in a careful order only when the transition graph is acyclic and direction is known.
+Os estudantes frequentemente atualizam $V_{t+1}(s)$ no próprio lugar enquanto ainda o usam para outros estados no mesmo estágio, misturando efetivamente os estágios e quebrando a indução retroativa. Use vetores separados para valores antigos e novos ou atualize em uma ordem cuidadosa apenas quando o grafo de transição for acíclico e a direção for conhecida.
 
-Another common mistake adds immediate reward at every transition including terminal stage or forgets terminal payoff $V_0(s)$. A third mistakes a probability-weighted continuation for an unweighted average of next-state values; probabilities must multiply $V_t(s')$ inside the sum before taking the maximum.
+Outro erro comum é adicionar a recompensa imediata em toda transição, incluindo o estágio terminal, ou esquecer o pagamento terminal $V_0(s)$. Um terceiro erro é confundir uma continuação ponderada por probabilidades com uma média não ponderada dos valores do próximo estado; as probabilidades devem multiplicar $V_t(s')$ dentro do somatório antes de tomar o máximo.
 
-## Related concepts
+## Conceitos relacionados
 
-Finite-horizon dynamic programming builds on the principle of optimality and dynamic programming over sequential stages. Adding discounting and infinite horizon yields discounted Markov decision processes solved by value iteration or policy iteration. Optimal stopping and inventory lot sizing are finite-horizon Bellman recursions with specific action sets.
+A programação dinâmica com horizonte finito baseia-se no princípio da otimalidade e na programação dinâmica ao longo de estágios sequenciais. Adicionar desconto e horizonte infinito produz processos de decisão de Markov descontados, resolvidos por iteração de valor ou iteração de política. Parada ótima e dimensionamento de lotes de estoque são recursões de Bellman com horizonte finito e conjuntos de ações específicos.

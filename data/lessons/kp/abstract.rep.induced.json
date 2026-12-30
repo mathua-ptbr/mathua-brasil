@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree of an induced representation",
-    "section": "Degree of an induced representation",
+    "label": "Grau de uma representação induzida",
+    "section": "Grau de uma representação induzida",
     "subgoals": [
-      "State the relation behind induced representations",
-      "Identify the data in degree of an induced representation",
-      "Carry out the degree of an induced representation step"
+      "Enunciar a relação por trás das representações induzidas",
+      "Identificar os dados no grau de uma representação induzida",
+      "Executar a etapa do grau de uma representação induzida"
     ]
   },
   {
-    "label": "Character at the identity",
-    "section": "Character at the identity",
+    "label": "Caráter na identidade",
+    "section": "Caráter na identidade",
     "subgoals": [
-      "State the relation behind induced representations",
-      "Identify the data in character at the identity",
-      "Carry out the character at the identity step"
+      "Enunciar a relação por trás das representações induzidas",
+      "Identificar os dados no caráter na identidade",
+      "Executar a etapa do caráter na identidade"
     ]
   },
   {
-    "label": "Frobenius reciprocity",
-    "section": "Frobenius reciprocity",
+    "label": "Reciprocidade de Frobenius",
+    "section": "Reciprocidade de Frobenius",
     "subgoals": [
-      "State the relation behind induced representations",
-      "Identify the data in frobenius reciprocity",
-      "Carry out the frobenius reciprocity step"
+      "Enunciar a relação por trás das representações induzidas",
+      "Identificar os dados na reciprocidade de Frobenius",
+      "Executar a etapa da reciprocidade de Frobenius"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "One-sided existence",
-    "section": "Conditions for limit existence and continuity",
+    "label": "Existência lateral",
+    "section": "Condições para a existência do limite e continuidade",
     "subgoals": [
-      "Compute left and right limits",
-      "Require agreement for two-sided",
-      "Check |x-1|/(x-1) splits ±1"
+      "Calcular os limites laterais à esquerda e à direita",
+      "Exigir concordância para o limite bilateral",
+      "Verificar que |x-1|/(x-1) se divide em ±1"
     ]
   },
   {
-    "label": "Infinite one-sided behavior",
-    "section": "Definition",
+    "label": "Comportamento lateral infinito",
+    "section": "Definição",
     "subgoals": [
-      "Track 1/x from right to +∞",
-      "Track 1/x from left to -∞",
-      "Conclude no two-sided limit at 0"
+      "Acompanhar 1/x pela direita até +∞",
+      "Acompanhar 1/x pela esquerda até -∞",
+      "Concluir que não existe limite bilateral em 0"
     ]
   },
   {
-    "label": "Limit intuition",
-    "section": "Understanding limits in calculus",
+    "label": "Intuição de limite",
+    "section": "Compreendendo os limites no cálculo",
     "subgoals": [
-      "Approach from each side numerically",
-      "Graph the split behavior",
-      "Confirm agreement rule"
+      "Aproximar-se de cada lado numericamente",
+      "Esboçar o comportamento da divisão no gráfico",
+      "Confirmar a regra de concordância"
     ]
   }
 ]

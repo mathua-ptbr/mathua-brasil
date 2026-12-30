@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continuous-review policy and safety-stock definitions",
-    "section": "Definition and notation",
+    "label": "Política de revisão contínua e definições de estoque de segurança",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define order quantity Q, reorder point R, safety factor z and safety stock",
-      "Write safety stock, reorder point and average inventory formulas",
-      "State the cycle service level interpretation of the safety factor"
+      "Definir a quantidade de pedido Q, o ponto de pedido R, o fator de segurança z e o estoque de segurança",
+      "Escrever as fórmulas de estoque de segurança, ponto de pedido e estoque médio",
+      "Enunciar a interpretação do fator de segurança como nível de serviço do ciclo"
     ]
   },
   {
-    "label": "Lead-time volatility derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da volatilidade do tempo de reposição",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive lead-time demand mean and variance from per-period demand parameters",
-      "Show how z sets the normal cycle service level through the standardized threshold",
-      "Describe when random lead times or correlated demand break the variance formula"
+      "Deduzir a média e a variância da demanda durante o tempo de reposição a partir dos parâmetros de demanda por período",
+      "Mostrar como z define o nível de serviço do ciclo normal por meio do limiar padronizado",
+      "Descrever quando tempos de reposição aleatórios ou demanda correlacionada invalidam a fórmula da variância"
     ]
   },
   {
-    "label": "Q,R parameter calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos dos parâmetros Q e R",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute safety stock from safety factor, demand standard deviation and lead time",
-      "Calculate reorder point from mean demand, lead time and safety stock",
-      "Compute average inventory from order quantity and safety stock"
+      "Calcular o estoque de segurança a partir do fator de segurança, do desvio padrão da demanda e do tempo de reposição",
+      "Calcular o ponto de pedido a partir da demanda média, do tempo de reposição e do estoque de segurança",
+      "Calcular o estoque médio a partir da quantidade de pedido e do estoque de segurança"
     ]
   }
 ]

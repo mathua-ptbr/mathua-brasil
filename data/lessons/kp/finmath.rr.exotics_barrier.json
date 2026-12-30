@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of barrier and lookback payoffs",
-    "section": "Barrier and lookback path-dependent options: definition and assumptions",
+    "label": "Definições dos payoffs de barreira e lookback",
+    "section": "Opções com barreira e lookback dependentes da trajetória: definição e hipóteses",
     "subgoals": [
-      "Define knock-in and knock-out barrier conditions and distinguish down/up and call/put barrier options",
-      "Define floating-strike lookback call and put payoffs using the running minimum and maximum",
-      "State the continuous-monitoring, driftless or constant-parameter assumptions for reflection formulas"
+      "Definir as condições de barreira knock-in e knock-out e distinguir opções de barreira down/up e call/put",
+      "Definir os payoffs de lookback call e put de strike flutuante usando o mínimo e o máximo correntes",
+      "Enunciar as hipóteses de monitoramento contínuo, sem deriva ou de parâmetros constantes para as fórmulas de reflexão"
     ]
   },
   {
-    "label": "Reflection principle and boundary-value derivation",
-    "section": "Barrier and lookback path-dependent options: derivation and core formulas",
+    "label": "Princípio da reflexão e derivação por valor de contorno",
+    "section": "Opções com barreira e lookback dependentes da trajetória: dedução e fórmulas centrais",
     "subgoals": [
-      "Use the reflection principle for driftless Brownian motion to derive the upper-barrier hit probability",
-      "Set up the absorbing-boundary PDE for a down-and-out call with zero value at the barrier",
-      "Explain how lookback payoffs add the running extremum as an extra state variable in pricing"
+      "Usar o princípio da reflexão para o movimento browniano sem deriva para derivar a probabilidade de toque da barreira superior",
+      "Montar a EDP de fronteira absorvente para uma call down-and-out com valor nulo na barreira",
+      "Explicar como os payoffs de lookback acrescentam o extremo corrente como variável de estado extra na precificação"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Barrier and lookback path-dependent options: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Opções com barreira e lookback dependentes da trajetória: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute an upper-barrier hit probability from spot, barrier, volatility and maturity",
-      "Compute a lookback call payoff from terminal price and running minimum",
-      "Contrast a down-and-out payoff with a vanilla payoff when the path touches the barrier"
+      "Calcular a probabilidade de toque da barreira superior a partir do preço à vista, da barreira, da volatilidade e do vencimento",
+      "Calcular o payoff de uma lookback call a partir do preço terminal e do mínimo corrente",
+      "Contrastar um payoff down-and-out com um payoff vanilla quando a trajetória toca a barreira"
     ]
   }
 ]

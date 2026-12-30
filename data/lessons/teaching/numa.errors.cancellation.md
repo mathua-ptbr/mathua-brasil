@@ -1,15 +1,15 @@
-# Catastrophic Cancellation
+# Cancelamento Catastrófico
 
-**Cancellation:** the loss of leading significant digits when two nearly equal numbers are subtracted, which amplifies the relative error already present in the inputs.
+**Cancelamento:** a perda de algarismos significativos iniciais quando dois números quase iguais são subtraídos, o que amplifica o erro relativo já presente nas entradas.
 
-## Subtracting close numbers
+## Subtração de números próximos
 
-If two numbers agree in their first several digits, the subtraction cancels those digits and leaves a result made mostly of the digits that were uncertain. The absolute error is unchanged but the result is small, so the relative error blows up. The amplification is roughly the sum of the sizes divided by the size of the difference.
+Se dois números coincidem em seus primeiros vários algarismos, a subtração cancela esses algarismos e deixa um resultado formado principalmente pelos algarismos que eram incertos. O erro absoluto permanece inalterado, mas o resultado é pequeno, de modo que o erro relativo explode. A amplificação é aproximadamente a soma das ordens de grandeza dividida pela ordem de grandeza da diferença.
 
-## Worked: a close difference
+## Resolvido: uma diferença próxima
 
-Subtracting nine hundred ninety nine from one thousand and one gives two, a result with one significant digit, while each input carried at least four. The amplification factor is two thousand divided by two, which is a thousand, so an input relative error of one part in a million becomes an output error of one part in a thousand.
+Subtrair novecentos e noventa e nove de mil e um dá dois, um resultado com um algarismo significativo, enquanto cada entrada carregava pelo menos quatro. O fator de amplificação é dois mil dividido por dois, que é mil, de modo que um erro relativo de entrada de uma parte em um milhão torna-se um erro de saída de uma parte em mil.
 
-## Avoiding cancellation
+## Evitando o cancelamento
 
-Cancellation is often avoidable by rearranging the algebra before computing. The quadratic formula is the classic case: the smaller root is computed through a difference of nearly equal quantities, but rewriting it as the product of the roots divided by the larger root removes the subtraction of close numbers. Good algorithms choose the stable form of a formula.
+O cancelamento muitas vezes é evitável reorganizando a álgebra antes de calcular. A fórmula de Bhaskara é o caso clássico: a menor raiz é calculada por meio de uma diferença de quantidades quase iguais, mas reescrevê-la como o produto das raízes dividido pela maior raiz elimina a subtração de números próximos. Bons algoritmos escolhem a forma estável de uma fórmula.

@@ -1,50 +1,50 @@
-# Conservative forces and potential energy
+# Forças conservativas e energia potencial
 
-Gravity and ideal springs share a remarkable book-keeping property: the work they perform between two points depends solely on the start and finish locations, never on the meandering route taken in between. Because work around any closed loop vanishes, we can store that work cleanly as a scalar potential energy function $U(\mathbf{r})$ assigned to each point in space. By contrast, friction and fluid drag dissipate energy around every loop and admit no potential energy function.
+A gravidade e as molas ideais compartilham uma notável propriedade de contabilidade: o trabalho que realizam entre dois pontos depende exclusivamente das posições inicial e final, nunca do caminho sinuoso percorrido entre elas. Como o trabalho ao longo de qualquer laço fechado se anula, podemos armazenar esse trabalho de forma limpa como uma função escalar de energia potencial $U(\mathbf{r})$ atribuída a cada ponto do espaço. Em contrapartida, o atrito e o arrasto de fluidos dissipam energia ao longo de cada laço e não admitem função de energia potencial.
 
-## Definition
+## Definição
 
-A force field $\mathbf{F}(\mathbf{r})$ ($\text{N}$) defined on a simply connected region is conservative if $\oint_C \mathbf{F}\cdot d\mathbf{r} = 0$ for every closed loop $C$ (equivalently $\nabla \times \mathbf{F} = \mathbf{0}$). It then derives from a scalar potential energy $U(\mathbf{r})$ ($\text{J}$, dimension $[M][L]^2[T]^{-2}$) via
+Um campo de forças $\mathbf{F}(\mathbf{r})$ ($\text{N}$) definido em uma região simplesmente conexa é conservativo se $\oint_C \mathbf{F}\cdot d\mathbf{r} = 0$ para todo laço fechado $C$ (equivalentemente $\nabla \times \mathbf{F} = \mathbf{0}$). Ele então deriva de uma energia potencial escalar $U(\mathbf{r})$ ($\text{J}$, dimensão $[M][L]^2[T]^{-2}$) por meio de
 $$\mathbf{F}(\mathbf{r}) = -\nabla U(\mathbf{r}), \qquad \Delta U = U(\mathbf{r}_2) - U(\mathbf{r}_1) = -\int_{\mathbf{r}_1}^{\mathbf{r}_2} \mathbf{F}\cdot d\mathbf{r}.$$
-In one dimension, $F_x(x) = -dU/dx$, so force always points downhill toward lower potential energy. Shifting $U(\mathbf{r})$ by any constant $U_0$ leaves $\mathbf{F}$ and all energy differences $\Delta U$ unchanged.
+Em uma dimensão, $F_x(x) = -dU/dx$, de modo que a força sempre aponta ladeira abaixo, na direção de menor energia potencial. Deslocar $U(\mathbf{r})$ por qualquer constante $U_0$ deixa $\mathbf{F}$ e todas as diferenças de energia $\Delta U$ inalteradas.
 
-## Path independence and curl test
+## Independência do caminho e teste do rotacional
 
-For a conservative force, moving a particle along two distinct paths $C_1$ and $C_2$ from $A$ to $B$ yields identical work $W_{C_1} = W_{C_2} = U(A) - U(B)$. In Cartesian coordinates, a smooth planar field $\mathbf{F} = (F_x, F_y)$ is conservative on $\mathbb{R}^2$ if and only if $\partial F_y/\partial x - \partial F_x/\partial y = 0$.
+Para uma força conservativa, mover uma partícula ao longo de dois caminhos distintos $C_1$ e $C_2$ de $A$ até $B$ produz trabalho idêntico $W_{C_1} = W_{C_2} = U(A) - U(B)$. Em coordenadas cartesianas, um campo plano suave $\mathbf{F} = (F_x, F_y)$ é conservativo em $\mathbb{R}^2$ se e somente se $\partial F_y/\partial x - \partial F_x/\partial y = 0$.
 
-## Gravitational and elastic potential energies
+## Energias potenciais gravitacional e elástica
 
-Near Earth's surface ($\mathbf{F}_g = -mg\hat{\mathbf{j}}$), $U_g(y) = mgy$ (choosing $U_g = 0$ at $y = 0$). For a Hookean spring ($F_s = -kx$), $U_s(x) = \frac{1}{2}kx^2$ (with $U_s = 0$ at equilibrium $x = 0$). For universal gravitation ($F_r = -GMm/r^2$), $U_G(r) = -GMm/r$ (choosing $U_G \to 0$ as $r \to \infty$).
+Próximo à superfície da Terra ($\mathbf{F}_g = -mg\hat{\mathbf{j}}$), $U_g(y) = mgy$ (escolhendo $U_g = 0$ em $y = 0$). Para uma mola hookeana ($F_s = -kx$), $U_s(x) = \frac{1}{2}kx^2$ (com $U_s = 0$ no equilíbrio $x = 0$). Para a gravitação universal ($F_r = -GMm/r^2$), $U_G(r) = -GMm/r$ (escolhendo $U_G \to 0$ quando $r \to \infty$).
 
-## Recovering force from a potential energy gradient
+## Recuperando a força a partir do gradiente da energia potencial
 
-Given any analytical potential $U(x, y, z)$, partial differentiation immediately produces every force component:
+Dado qualquer potencial analítico $U(x, y, z)$, a diferenciação parcial produz imediatamente cada componente da força:
 $$F_x = -\frac{\partial U}{\partial x}, \qquad F_y = -\frac{\partial U}{\partial y}, \qquad F_z = -\frac{\partial U}{\partial z}.$$
 
-## Derivation
+## Dedução
 
-Suppose $\mathbf{F} = -\nabla U$ everywhere in a domain. Along any smooth path $\mathbf{r}(t)$ from $\mathbf{r}_1$ to $\mathbf{r}_2$, the chain rule gives $dU = \nabla U\cdot d\mathbf{r} = -\mathbf{F}\cdot d\mathbf{r}$. Integrating from $\mathbf{r}_1$ to $\mathbf{r}_2$ yields
+Suponha que $\mathbf{F} = -\nabla U$ em todo um domínio. Ao longo de qualquer caminho suave $\mathbf{r}(t)$ de $\mathbf{r}_1$ até $\mathbf{r}_2$, a regra da cadeia fornece $dU = \nabla U\cdot d\mathbf{r} = -\mathbf{F}\cdot d\mathbf{r}$. Integrando de $\mathbf{r}_1$ até $\mathbf{r}_2$, obtém-se
 $$W_{1\to 2} = \int_{\mathbf{r}_1}^{\mathbf{r}_2} \mathbf{F}\cdot d\mathbf{r} = -\int_{\mathbf{r}_1}^{\mathbf{r}_2} dU = U(\mathbf{r}_1) - U(\mathbf{r}_2) = -\Delta U.$$
-If $\mathbf{r}_2 = \mathbf{r}_1$ (a closed loop), $W = U(\mathbf{r}_1) - U(\mathbf{r}_1) = 0$. Moreover, for smooth $U$, equality of mixed partials guarantees $(\nabla \times \mathbf{F})_z = \partial_x(-\partial_y U) - \partial_y(-\partial_x U) = 0$.
+Se $\mathbf{r}_2 = \mathbf{r}_1$ (um laço fechado), $W = U(\mathbf{r}_1) - U(\mathbf{r}_1) = 0$. Além disso, para $U$ suave, a igualdade das derivadas parciais mistas garante que $(\nabla \times \mathbf{F})_z = \partial_x(-\partial_y U) - \partial_y(-\partial_x U) = 0$.
 
-## Worked example
+## Exemplo resolvido
 
-A particle moves in one dimension under the potential energy $U(x) = 3x^3 - 12x$ (in joules, with $x$ in meters). Find the force $F_x(x)$ at $x = 2\text{ m}$ and the work done by this force as the particle moves from $x_1 = 1\text{ m}$ to $x_2 = 3\text{ m}$.
+Uma partícula se move em uma dimensão sob a energia potencial $U(x) = 3x^3 - 12x$ (em joules, com $x$ em metros). Encontre a força $F_x(x)$ em $x = 2\text{ m}$ e o trabalho realizado por essa força quando a partícula se desloca de $x_1 = 1\text{ m}$ até $x_2 = 3\text{ m}$.
 
-Differentiate with the minus sign:
+Derive com o sinal de menos:
 $$F_x(x) = -\frac{dU}{dx} = -(9x^2 - 12) = 12 - 9x^2.$$
-At $x = 2\text{ m}$, $F_x(2) = 12 - 9(4) = 12 - 36 = -24\text{ N}$ (pointing in the $-x$ direction). Evaluate $U$ at the endpoints: $U(1) = 3(1) - 12(1) = -9\text{ J}$ and $U(3) = 3(27) - 12(3) = 81 - 36 = 45\text{ J}$. The work done by the conservative force is
+Em $x = 2\text{ m}$, $F_x(2) = 12 - 9(4) = 12 - 36 = -24\text{ N}$ (apontando no sentido $-x$). Calcule $U$ nos extremos: $U(1) = 3(1) - 12(1) = -9\text{ J}$ e $U(3) = 3(27) - 12(3) = 81 - 36 = 45\text{ J}$. O trabalho realizado pela força conservativa é
 $$W_{1\to 2} = U(1) - U(3) = -9 - 45 = -54\text{ J}.$$
-Dimensional check: $dU/dx$ has units $\text{J}/\text{m} = \text{N}$, and $U(1) - U(3)$ is in joules.
+Verificação dimensional: $dU/dx$ tem unidades $\text{J}/\text{m} = \text{N}$, e $U(1) - U(3)$ está em joules.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-Where $U(x)$ is flat ($dU/dx = 0$), the force vanishes ($F_x = 0$). Adding $+100\text{ J}$ to $U(x)$ leaves both $F_x(2) = -24\text{ N}$ and $W_{1\to 2} = -54\text{ J}$ completely unchanged. Velocity-dependent forces (drag, magnetic Lorentz forces) and time-dependent forces cannot be written as $-\nabla U(\mathbf{r})$; on a punctured domain with a hole, $\nabla \times \mathbf{F} = \mathbf{0}$ alone is insufficient if circulation around the hole is nonzero.
+Onde $U(x)$ é plana ($dU/dx = 0$), a força se anula ($F_x = 0$). Somar $+100\text{ J}$ a $U(x)$ deixa tanto $F_x(2) = -24\text{ N}$ quanto $W_{1\to 2} = -54\text{ J}$ completamente inalterados. Forças dependentes da velocidade (arrasto, forças magnéticas de Lorentz) e forças dependentes do tempo não podem ser escritas como $-\nabla U(\mathbf{r})$; em um domínio perfurado com um buraco, $\nabla \times \mathbf{F} = \mathbf{0}$ sozinho é insuficiente se a circulação em torno do buraco for não nula.
 
-### Common mistake
+### Erro comum
 
-Students frequently omit the minus sign in $F_x = -dU/dx$ or write $W = U_2 - U_1$ instead of $W = U_1 - U_2$. Remember that as a stone falls downward, gravity does positive work while gravitational potential energy decreases ($\Delta U < 0$), confirming $W = -\Delta U$.
+Os estudantes frequentemente omitem o sinal de menos em $F_x = -dU/dx$ ou escrevem $W = U_2 - U_1$ em vez de $W = U_1 - U_2$. Lembre-se de que, quando uma pedra cai, a gravidade realiza trabalho positivo enquanto a energia potencial gravitacional diminui ($\Delta U < 0$), confirmando $W = -\Delta U$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Mechanical work and the work-energy theorem, Testing a field for a potential and Gradient of a multivariable function. It leads to Conservation of mechanical energy and turning points and Newtonian gravitation and Gauss's law for gravity.
+Esta aula se baseia em Trabalho mecânico e o teorema trabalho-energia, Testando um campo para um potencial e Gradiente de uma função de várias variáveis. Ela conduz a Conservação da energia mecânica e pontos de retorno e Gravitação newtoniana e lei de Gauss para a gravidade.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Excess of a coalition",
-    "section": "Excess of a coalition",
+    "label": "Excesso de uma coalizão",
+    "section": "Excesso de uma coalizão",
     "subgoals": [
-      "Compute the excess of a coalition under an allocation",
-      "Interpret positive and negative excess",
-      "Connect zero excess to core stability"
+      "Calcular o excesso de uma coalizão sob uma alocação",
+      "Interpretar excesso positivo e negativo",
+      "Relacionar excesso nulo à estabilidade do núcleo"
     ]
   },
   {
-    "label": "Least-core excess in a symmetric game",
-    "section": "Least-core excess in a symmetric game",
+    "label": "Excesso do núcleo mínimo em um jogo simétrico",
+    "section": "Excesso do núcleo mínimo em um jogo simétrico",
     "subgoals": [
-      "Compute pair excess under equal division",
-      "Identify when symmetric pair coalitions block an allocation",
-      "Relate least-core threshold to core nonemptiness"
+      "Calcular o excesso de pares sob divisão igualitária",
+      "Identificar quando coalizões simétricas de pares bloqueiam uma alocação",
+      "Relacionar o limiar do núcleo mínimo à não vacuidade do núcleo"
     ]
   },
   {
-    "label": "Nucleolus in symmetric games",
-    "section": "Nucleolus in symmetric games",
+    "label": "Nucleolus em jogos simétricos",
+    "section": "Nucleolus em jogos simétricos",
     "subgoals": [
-      "Apply symmetry to determine nucleolus payoffs",
-      "Compute equal division from grand value and player count",
-      "Explain why the nucleolus is unique"
+      "Aplicar a simetria para determinar os pagamentos do nucleolus",
+      "Calcular a divisão igualitária a partir do valor total e do número de jogadores",
+      "Explicar por que o nucleolus é único"
     ]
   }
 ]

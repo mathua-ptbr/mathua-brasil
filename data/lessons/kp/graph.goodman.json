@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Count all triangles",
-      "Sum the mixed pairs",
-      "Halve and subtract"
+      "Contar todos os triângulos",
+      "Somar os pares mistos",
+      "Dividir por dois e subtrair"
     ]
   },
   {
-    "label": "The two-colour split",
-    "section": "The two-colour split",
+    "label": "A divisão em duas cores",
+    "section": "A divisão em duas cores",
     "subgoals": [
-      "Split the edges at a vertex",
-      "Multiply the two sides",
-      "See why each bad triangle is counted twice"
+      "Dividir as arestas em um vértice",
+      "Multiplicar os dois lados",
+      "Entender por que cada triângulo ruim é contado duas vezes"
     ]
   },
   {
-    "label": "The lower bound",
-    "section": "The lower bound",
+    "label": "A cota inferior",
+    "section": "A cota inferior",
     "subgoals": [
-      "Evaluate the formula on a degree list",
-      "Compare regular and irregular cases",
-      "Apply the \\(K_6\\) case"
+      "Calcular o valor da fórmula em uma lista de graus",
+      "Comparar os casos regular e irregular",
+      "Aplicar o caso \\(K_6\\)"
     ]
   }
 ]

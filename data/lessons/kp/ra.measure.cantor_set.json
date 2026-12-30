@@ -1,29 +1,29 @@
 [
   {
-    "label": "Constructing the Cantor set",
-    "section": "Constructing the Cantor set",
+    "label": "Construção do conjunto de Cantor",
+    "section": "Construindo o conjunto de Cantor",
     "subgoals": [
-      "Explain the main idea of constructing the cantor set.",
-      "Apply the result in constructing the cantor set to a concrete example.",
-      "Recognise a common mistake involving constructing the cantor set."
+      "Explicar a ideia principal da construção do conjunto de Cantor.",
+      "Aplicar o resultado da construção do conjunto de Cantor a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo a construção do conjunto de Cantor."
     ]
   },
   {
-    "label": "What is removed",
-    "section": "What is removed",
+    "label": "O que é removido",
+    "section": "O que é removido",
     "subgoals": [
-      "Explain the main idea of what is removed.",
-      "Apply the result in what is removed to a concrete example.",
-      "Recognise a common mistake involving what is removed."
+      "Explicar a ideia principal do que é removido.",
+      "Aplicar o resultado do que é removido a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo o que é removido."
     ]
   },
   {
-    "label": "Properties of the remainder",
-    "section": "Properties of the remainder",
+    "label": "Propriedades do que resta",
+    "section": "Propriedades do que resta",
     "subgoals": [
-      "Explain the main idea of properties of the remainder.",
-      "Apply the result in properties of the remainder to a concrete example.",
-      "Recognise a common mistake involving properties of the remainder."
+      "Explicar a ideia principal das propriedades do que resta.",
+      "Aplicar o resultado das propriedades do que resta a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo as propriedades do que resta."
     ]
   }
 ]

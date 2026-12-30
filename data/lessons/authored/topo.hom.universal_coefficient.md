@@ -1,21 +1,21 @@
-# The universal coefficient theorem
+# O teorema dos coeficientes universais
 
-The universal coefficient theorem relates cohomology to homology with a tensor term and an Ext term. The Ext term records torsion and vanishes when the homology is free.
+O teorema dos coeficientes universais relaciona a cohomologia com a homologia por meio de um termo tensorial e um termo Ext. O termo Ext registra a torção e se anula quando a homologia é livre.
 
-## The circle
+## O círculo
 
-The first cohomology of the circle is \(\mathbb{Z}\), of rank one. The homology is free, so the Ext term vanishes.
+A primeira cohomologia do círculo é \(\mathbb{Z}\), de posto um. A homologia é livre, então o termo Ext se anula.
 
-## The Ext term
+## O termo Ext
 
-For free homology groups the Ext term is zero. Cohomology then has the same rank as homology in each degree.
+Para grupos de homologia livres o termo Ext é zero. A cohomologia então tem o mesmo posto que a homologia em cada grau.
 
-## Projective space
+## Espaço projetivo
 
-The first integral cohomology of the projective plane is \(\mathbb{Z}/2\), of order two. The torsion comes from the Ext term applied to the two-torsion in homology.
+A primeira cohomologia integral do plano projetivo é \(\mathbb{Z}/2\), de ordem dois. A torção vem do termo Ext aplicado à torção de ordem dois na homologia.
 
-To check your understanding, read the rank, decide whether homology is free and read the torsion order.
+Para verificar sua compreensão, leia o posto, decida se a homologia é livre e leia a ordem da torção.
 
-Cohomology equals homology up to a torsion correction.
+A cohomologia é igual à homologia a menos de uma correção de torção.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

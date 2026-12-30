@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gains from trade and bilateral surplus",
-    "section": "Gains from trade and bilateral surplus",
+    "label": "Ganhos do comércio e excedente bilateral",
+    "section": "Ganhos do comércio e excedente bilateral",
     "subgoals": [
-      "Compute total gains from trade for given buyer and seller values",
-      "Identify the efficient trade condition b greater than s",
-      "Describe the feasible price range in bilateral trade"
+      "Calcular os ganhos totais do comércio para valores dados do comprador e do vendedor",
+      "Identificar a condição de comércio eficiente b maior que s",
+      "Descrever a faixa de preços viável no comércio bilateral"
     ]
   },
   {
-    "label": "Price, buyer surplus and seller surplus",
-    "section": "Price, buyer surplus and seller surplus",
+    "label": "Preço, excedente do comprador e excedente do vendedor",
+    "section": "Preço, excedente do comprador e excedente do vendedor",
     "subgoals": [
-      "Compute buyer and seller surplus at a trade price",
-      "Verify that surplus shares sum to total gains from trade",
-      "Analyze how price changes redistribute bilateral surplus"
+      "Calcular o excedente do comprador e do vendedor a um preço de comércio",
+      "Verificar que as parcelas de excedente somam os ganhos totais do comércio",
+      "Analisar como as variações de preço redistribuem o excedente bilateral"
     ]
   },
   {
-    "label": "Expected gains under uniform private values",
-    "section": "Expected gains under uniform private values",
+    "label": "Ganhos esperados sob valores privados uniformes",
+    "section": "Ganhos esperados sob valores privados uniformes",
     "subgoals": [
-      "Compute expected gains from trade for uniform private values",
-      "State the Myerson-Satterthwaite impossibility hypotheses",
-      "Explain the trade-off between efficiency, budget balance and incentives"
+      "Calcular os ganhos esperados do comércio para valores privados uniformes",
+      "Enunciar as hipóteses da impossibilidade de Myerson-Satterthwaite",
+      "Explicar o trade-off entre eficiência, equilíbrio orçamentário e incentivos"
     ]
   }
 ]

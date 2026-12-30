@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spruce budworm model with avian predation",
-    "section": "Spruce budworm model with avian predation",
+    "label": "Modelo da lagarta do broto do abeto com predação por aves",
+    "section": "Modelo da lagarta do broto do abeto com predação por aves",
     "subgoals": [
-      "Write total growth as logistic recruitment minus saturating bird predation",
-      "Compute the predation fraction N^2/(B^2+N^2) at a given density",
-      "Explain the biological meaning of the half-saturation density B"
+      "Escrever o crescimento total como recrutamento logístico menos predação saturante por aves",
+      "Calcular a fração de predação N^2/(B^2+N^2) em uma dada densidade",
+      "Explicar o significado biológico da densidade de meia saturação B"
     ]
   },
   {
-    "label": "Bistability and hysteresis loops",
-    "section": "Bistability and hysteresis loops",
+    "label": "Biestabilidade e ciclos de histerese",
+    "section": "Bistabilidade e ciclos de histerese",
     "subgoals": [
-      "Sketch the three equilibria when g(N) has two stable roots and one unstable root",
-      "Describe the two saddle-node folds that bound the hysteresis loop",
-      "Explain why the outbreak branch persists after the original trigger is reversed"
+      "Esboçar os três equilíbrios quando g(N) tem duas raízes estáveis e uma raiz instável",
+      "Descrever as duas dobras sela-nó que delimitam o ciclo de histerese",
+      "Explicar por que o ramo de surto persiste após a reversão do gatilho original"
     ]
   },
   {
-    "label": "Outbreak threshold and relaxation to refuge",
-    "section": "Outbreak threshold and relaxation to refuge",
+    "label": "Limiar de surto e relaxação para o refúgio",
+    "section": "Limiar de surto e relaxação para o refúgio",
     "subgoals": [
-      "Locate the unstable threshold root and interpret its basin boundary",
-      "Estimate local relaxation rate from the derivative at a stable equilibrium",
-      "Relate proximity to a fold to slowing recovery"
+      "Localizar a raiz limiar instável e interpretar sua fronteira de bacia",
+      "Estimar a taxa de relaxação local a partir da derivada em um equilíbrio estável",
+      "Relacionar a proximidade de uma dobra à desaceleração da recuperação"
     ]
   }
 ]

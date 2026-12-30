@@ -1,19 +1,19 @@
-# Quadric Surfaces
+# Superfícies Quádricas
 
-## Ellipsoids and Spheres
+## Elipsoides e Esferas
 
-An ellipsoid is the three-dimensional analogue of an ellipse. In standard position its equation is \(x^2/a^2+y^2/b^2+z^2/c^2=1\), and all three coordinates appear squared with positive coefficients. When the three denominators are equal the surface is a sphere, so a sphere is a special ellipsoid rather than a separate family. The intercepts with the coordinate axes are at plus or minus \(a\), \(b\) and \(c\), which makes the standard form easy to sketch.
+Um elipsoide é o análogo tridimensional de uma elipse. Na posição padrão, sua equação é \(x^2/a^2+y^2/b^2+z^2/c^2=1\), e as três coordenadas aparecem ao quadrado com coeficientes positivos. Quando os três denominadores são iguais, a superfície é uma esfera, de modo que uma esfera é um elipsoide especial, e não uma família separada. As interseções com os eixos coordenados ocorrem em mais ou menos \(a\), \(b\) e \(c\), o que torna a forma padrão fácil de esboçar.
 
-A level curve at a fixed value of \(z\) is an ellipse, and the same is true at a fixed value of \(x\) or \(y\). This is the quickest way to recognise an ellipsoid: every slice by a coordinate plane is a bounded ellipse. If one denominator differs, the cross sections are still ellipses but their aspect ratio changes with height.
+Uma curva de nível para um valor fixo de \(z\) é uma elipse, e o mesmo vale para um valor fixo de \(x\) ou \(y\). Essa é a maneira mais rápida de reconhecer um elipsoide: toda secção por um plano coordenado é uma elipse limitada. Se um denominador for diferente, as seções transversais continuam sendo elipses, mas sua razão de aspecto muda com a altura.
 
-## Hyperboloids and Cones
+## Hiperboloides e Cones
 
-A hyperboloid of one sheet has one negative term, for example \(x^2+y^2-z^2=1\). Its horizontal slices are circles that grow without bound, and the surface is connected, narrowing to a waist at \(z=0\). A hyperboloid of two sheets has two negative terms, and its slices split into two separate pieces when the remaining coordinate is small. The sign pattern in the equation is enough to tell the two cases apart.
+Um hiperboloide de uma folha tem um termo negativo, por exemplo \(x^2+y^2-z^2=1\). Suas secções horizontais são circunferências que crescem sem limite, e a superfície é conexa, estreitando-se até uma cintura em \(z=0\). Um hiperboloide de duas folhas tem dois termos negativos, e suas secções se dividem em duas partes separadas quando a coordenada restante é pequena. O padrão de sinais na equação é suficiente para distinguir os dois casos.
 
-A cone such as \(x^2+y^2=z^2\) sits between the hyperboloid families. Every slice by a plane \(z=k\) is a circle whose radius grows linearly with the height, and the vertex is the single point where all three coordinates vanish. The cone is often written as the limiting case of a hyperboloid as the constant on the right-hand side goes to zero.
+Um cone como \(x^2+y^2=z^2\) situa-se entre as famílias de hiperboloides. Toda secção por um plano \(z=k\) é uma circunferência cujo raio cresce linearmente com a altura, e o vértice é o único ponto em que as três coordenadas se anulam. O cone é frequentemente escrito como o caso limite de um hiperboloide quando a constante do lado direito tende a zero.
 
-## Paraboloids and Saddles
+## Paraboloides e Selas
 
-An elliptic paraboloid has the form \(z=x^2+y^2\), with only one variable raised to the first power. Its horizontal slices are circles or ellipses, and the surface opens along a single axis. A hyperbolic paraboloid has the form \(z=x^2-y^2\), whose horizontal slices are hyperbolas and whose vertical slices alternate between upward and downward parabolas. The hyperbolic paraboloid is the saddle surface that appears in multivariable optimisation.
+Um paraboloide elíptico tem a forma \(z=x^2+y^2\), com apenas uma variável elevada à primeira potência. Suas secções horizontais são circunferências ou elipses, e a superfície se abre ao longo de um único eixo. Um paraboloide hiperbólico tem a forma \(z=x^2-y^2\), cujas secções horizontais são hipérboles e cujas secções verticais alternam entre parábolas voltadas para cima e para baixo. O paraboloide hiperbólico é a superfície em sela que aparece na otimização em várias variáveis.
 
-To classify a quadric surface, first count the negative signs and the squared terms, then check whether every coordinate-plane slice is bounded. Ellipsoids are bounded in all directions, paraboloids are bounded in two directions, and hyperboloids and cones are unbounded. A quick table of sign patterns and slice types is more reliable than memorising every equation separately.
+Para classificar uma superfície quádrica, primeiro conte os sinais negativos e os termos ao quadrado, depois verifique se toda secção por plano coordenado é limitada. Os elipsoides são limitados em todas as direções, os paraboloides são limitados em duas direções, e os hiperboloides e cones são ilimitados. Uma tabela rápida de padrões de sinais e tipos de secção é mais confiável do que memorizar cada equação separadamente.

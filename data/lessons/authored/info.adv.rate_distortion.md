@@ -1,49 +1,49 @@
-# Lossy compression and the rate-distortion function
+# Compressão com perdas e a função taxa-distorção
 
-Lossy compression allows a controlled amount of distortion in exchange for a lower rate. The rate-distortion function gives the minimum mutual information needed to represent a source at distortion no larger than a prescribed level.
+A compressão com perdas permite uma quantidade controlada de distorção em troca de uma taxa menor. A função taxa-distorção fornece a informação mútua mínima necessária para representar uma fonte com distorção não superior a um nível prescrito.
 
-## Rate-distortion function definition
+## Definição da função taxa-distorção
 
-Let $X$ be a source with distribution $p(x)$ on a finite or continuous alphabet and let $d(x,\hat x)\ge0$ be a per-symbol distortion measure. For $D\ge0$ the rate-distortion function in bits per source symbol is
+Seja $X$ uma fonte com distribuição $p(x)$ sobre um alfabeto finito ou contínuo e seja $d(x,\hat x)\ge0$ uma medida de distorção por símbolo. Para $D\ge0$, a função taxa-distorção em bits por símbolo da fonte é
 $$R(D)=\min_{p(\hat x\mid x):\ \mathbb E[d(X,\hat X)]\le D} I(X;\hat X),$$
-where the joint law must have marginal $p(x)$ and the expectation is over $p(x)p(\hat x\mid x)$. The function is nonincreasing and convex in $D$, satisfies $R(D)=0$ for $D\ge D_{\max}=\min_{\hat x}\mathbb E[d(X,\hat x)]$ and is the infimum of rates for which block codes exist with average distortion at most $D$.
+em que a lei conjunta deve ter marginal $p(x)$ e a esperança é calculada sobre $p(x)p(\hat x\mid x)$. A função é não crescente e convexa em $D$, satisfaz $R(D)=0$ para $D\ge D_{\max}=\min_{\hat x}\mathbb E[d(X,\hat x)]$ e é o ínfimo das taxas para as quais existem códigos de bloco com distorção média no máximo $D$.
 
-## Binary source under Hamming distortion
+## Fonte binária sob distorção de Hamming
 
-For a Bernoulli$(p)$ source with Hamming distortion $d(x,\hat x)=\mathbf 1\{x\ne\hat x\}$ the rate-distortion function is
+Para uma fonte Bernoulli$(p)$ com distorção de Hamming $d(x,\hat x)=\mathbf 1\{x\ne\hat x\}$, a função taxa-distorção é
 $$R(D)=h_2(p)-h_2(D),\qquad 0\le D\le\min(p,1-p),$$
-and $R(D)=0$ for $D\ge\min(p,1-p)$. For a fair binary source $p=1/2$ this simplifies to $R(D)=1-h_2(D)$ for $0\le D\le 1/2$. Achievability uses random covering of typical sequences by $2^{nR}$ reproduction codewords whose Hamming balls of radius $D$ cover the typical set. The converse applies Fano's inequality to the reconstruction.
+e $R(D)=0$ para $D\ge\min(p,1-p)$. Para uma fonte binária equilibrada $p=1/2$, isso se simplifica para $R(D)=1-h_2(D)$ para $0\le D\le 1/2$. A atingibilidade usa cobertura aleatória de sequências típicas por $2^{nR}$ palavras-código de reprodução cujas bolas de Hamming de raio $D$ cobrem o conjunto típico. A recíproca aplica a desigualdade de Fano à reconstrução.
 
-## Gaussian source under squared-error distortion
+## Fonte gaussiana sob distorção de erro quadrático
 
-For a Gaussian source with variance $\sigma^2$ and squared-error distortion $d(x,\hat x)=(x-\hat x)^2$ the rate-distortion function is
+Para uma fonte gaussiana com variância $\sigma^2$ e distorção de erro quadrático $d(x,\hat x)=(x-\hat x)^2$, a função taxa-distorção é
 $$R(D)=\frac12\log_2\frac{\sigma^2}{D},\qquad 0<D\le\sigma^2,$$
-and $R(D)=0$ for $D\ge\sigma^2$. Inverting gives the minimum distortion at rate $R$:
+e $R(D)=0$ para $D\ge\sigma^2$. Invertendo, obtém-se a distorção mínima à taxa $R$:
 $$D(R)=\sigma^2\,2^{-2R}.$$
-The achiever is a test channel $\hat X=X+Z$ with Gaussian backward noise, and the converse follows from the maximum-entropy bound $h(X-\hat X)\le\tfrac12\log_2(2\pi e D)$ together with the data-processing and conditional entropy identities.
+O canal de teste que atinge o limite é $\hat X=X+Z$ com ruído reverso gaussiano, e a recíproca decorre do limite de entropia máxima $h(X-\hat X)\le\tfrac12\log_2(2\pi e D)$ juntamente com as identidades de processamento de dados e de entropia condicional.
 
-## Derivation
+## Dedução
 
-For a Bernoulli$(p)$ source under Hamming distortion, a binary symmetric test channel with crossover $D$ gives $I(X;\hat X)=H(X)-H(X\mid\hat X)=h_2(p)-h_2(D)$ for $0\le D\le\min(p,1-p)$, and Fano's inequality on the reconstruction supplies the matching converse. For a Gaussian source with variance $\sigma^2$ and squared error, the backward Gaussian test channel $X=\hat X+Z$ with $Z\sim N(0,D)$ gives
+Para uma fonte Bernoulli$(p)$ sob distorção de Hamming, um canal de teste binário simétrico com probabilidade de cruzamento $D$ fornece $I(X;\hat X)=H(X)-H(X\mid\hat X)=h_2(p)-h_2(D)$ para $0\le D\le\min(p,1-p)$, e a desigualdade de Fano sobre a reconstrução fornece a recíproca correspondente. Para uma fonte gaussiana com variância $\sigma^2$ e erro quadrático, o canal de teste gaussiano reverso $X=\hat X+Z$ com $Z\sim N(0,D)$ fornece
 $$I(X;\hat X)=h(X)-h(Z)=\tfrac12\log_2\frac{\sigma^2}{D},$$
-while $h(X-\hat X)\le\tfrac12\log_2(2\pi e D)$ bounds the converse from below.
+enquanto $h(X-\hat X)\le\tfrac12\log_2(2\pi e D)$ limita a recíproca por baixo.
 
-## Worked example
+## Exemplo resolvido
 
-Take a Bernoulli source with $p=1/4$ and Hamming distortion $D=1/8$. Since $1/8\le\min(1/4,3/4)$, the rate-distortion formula applies:
-$$R(1/8)=h_2(1/4)-h_2(1/8)=0.811278-0.543564=0.267714\text{ bits per symbol}.$$
-For a Gaussian source with variance $\sigma^2=16$ and squared-error distortion $D=1$ the rate is
-$$R(1)=\tfrac12\log_2\frac{16}{1}=\tfrac12\cdot 4=2\text{ bits per symbol}.$$
-Running the Gaussian formula backward at rate $R=2$ gives distortion $D=16\cdot 2^{-4}=1$, consistent with the forward value.
+Considere uma fonte Bernoulli com $p=1/4$ e distorção de Hamming $D=1/8$. Como $1/8\le\min(1/4,3/4)$, a fórmula taxa-distorção se aplica:
+$$R(1/8)=h_2(1/4)-h_2(1/8)=0,811278-0,543564=0,267714\text{ bits por símbolo}.$$
+Para uma fonte gaussiana com variância $\sigma^2=16$ e distorção de erro quadrático $D=1$, a taxa é
+$$R(1)=\tfrac12\log_2\frac{16}{1}=\tfrac12\cdot 4=2\text{ bits por símbolo}.$$
+Aplicando a fórmula gaussiana de trás para frente com taxa $R=2$, obtém-se a distorção $D=16\cdot 2^{-4}=1$, consistente com o valor obtido diretamente.
 
-## Counterexample
+## Contraexemplo
 
-The binary formula must be clamped at zero beyond $D_{\max}$. For a Bernoulli source with $p=0.1$, the expression $h_2(0.1)-h_2(0.5)=0.469 -1=-0.531$ bits is negative when $D=1/2$. The true value is $R(1/2)=0$ because the distortion threshold is $D_{\max}=\min(p,1-p)=0.1$, and any distortion above 0.1 can be achieved with a constant reconstruction at rate zero. Negative rates are impossible by the definition as a mutual information.
+A fórmula binária deve ser truncada em zero além de $D_{\max}$. Para uma fonte Bernoulli com $p=0,1$, a expressão $h_2(0,1)-h_2(0,5)=0,469 -1=-0,531$ bits é negativa quando $D=1/2$. O valor verdadeiro é $R(1/2)=0$, pois o limiar de distorção é $D_{\max}=\min(p,1-p)=0,1$, e qualquer distorção acima de 0,1 pode ser atingida com uma reconstrução constante à taxa zero. Taxas negativas são impossíveis pela definição como informação mútua.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to evaluate the binary rate-distortion formula outside its domain $0\le D\le\min(p,1-p)$, or to use the Gaussian squared-error formula with Hamming distortion. Another error is to confuse the distortion variable $D$ with a distortion-rate slope or to forget that $R(D)$ is convex decreasing with a vertical tangent at $D=0$ for the binary fair source.
+Um erro comum é calcular a fórmula binária de taxa-distorção fora de seu domínio $0\le D\le\min(p,1-p)$, ou usar a fórmula gaussiana de erro quadrático com distorção de Hamming. Outro erro é confundir a variável de distorção $D$ com uma inclinação de taxa-distorção ou esquecer que $R(D)$ é convexa e decrescente, com tangente vertical em $D=0$ para a fonte binária equilibrada.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on source coding and mutual information and leads to binary and Gaussian rate-distortion curves, quantization and joint source-channel coding.
+Esta aula se baseia em codificação de fonte e informação mútua e conduz às curvas binária e gaussiana de taxa-distorção, à quantização e à codificação conjunta de fonte e canal.

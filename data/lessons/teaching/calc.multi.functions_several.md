@@ -1,21 +1,21 @@
-# Functions of Several Variables
+# Funções de Várias Variáveis
 
-A function of several variables assigns one output to a point with several coordinates. Its domain, range and graph are richer than in one variable.
+Uma função de várias variáveis associa uma única saída a um ponto com várias coordenadas. Seu domínio, sua imagem e seu gráfico são mais ricos do que no caso de uma variável.
 
-## Inputs and outputs
+## Entradas e saídas
 
-A function \(f(x,y)\) takes a point \((x,y)\) in the plane and returns a real number. The domain is the set of points where the formula is defined, and the range is the set of output values. Evaluating the function means substituting both coordinates.
+Uma função \(f(x,y)\) recebe um ponto \((x,y)\) do plano e retorna um número real. O domínio é o conjunto dos pontos em que a fórmula está definida, e a imagem é o conjunto dos valores de saída. Calcular o valor da função significa substituir ambas as coordenadas.
 
-For \(f(x,y)=x^2+2y\), the value at \((3,1)\) is \(9+2=11\). The order of the coordinates matters: at \((1,3)\) the value is \(1+6=7\), not 11.
+Para \(f(x,y)=x^2+2y\), o valor em \((3,1)\) é \(9+2=11\). A ordem das coordenadas importa: em \((1,3)\) o valor é \(1+6=7\), e não 11.
 
-## Domain and range
+## Domínio e imagem
 
-Square roots require a nonnegative argument, and logarithms require a positive argument. For \(f(x,y)=\sqrt{9-x-y}\), the domain is \(x+y\le 9\). For \(g(x,y)=\ln(9-x-y)\), the boundary is excluded, so the domain is \(x+y<9\).
+Raízes quadradas exigem um radicando não negativo, e logaritmos exigem um argumento positivo. Para \(f(x,y)=\sqrt{9-x-y}\), o domínio é \(x+y\le 9\). Para \(g(x,y)=\ln(9-x-y)\), a fronteira é excluída, então o domínio é \(x+y<9\).
 
-The range of \(\sqrt{9-x-y}\) is \([0,\infty)\), because the square root is never negative. The range of \(x^2+y^2+1\) is \([1,\infty)\), because the sum of squares is at least zero.
+A imagem de \(\sqrt{9-x-y}\) é \([0,\infty)\), pois a raiz quadrada nunca é negativa. A imagem de \(x^2+y^2+1\) é \([1,\infty)\), pois a soma dos quadrados é no mínimo zero.
 
-## Graphs and level sets
+## Gráficos e conjuntos de nível
 
-The graph of \(z=f(x,y)\) is a surface in three dimensions. A level set fixes the output and looks at the corresponding points in the plane. For \(f(x,y)=x^2+y^2\), the level set \(f=9\) is the circle of radius 3.
+O gráfico de \(z=f(x,y)\) é uma superfície no espaço tridimensional. Um conjunto de nível fixa a saída e observa os pontos correspondentes no plano. Para \(f(x,y)=x^2+y^2\), o conjunto de nível \(f=9\) é a circunferência de raio 3.
 
-Level sets compress a three-dimensional graph into a two-dimensional picture. Closely spaced level curves mean the function changes quickly, while widely spaced curves mean it changes slowly.
+Os conjuntos de nível comprimem um gráfico tridimensional em uma figura bidimensional. Curvas de nível próximas entre si indicam que a função varia rapidamente, enquanto curvas afastadas indicam que ela varia lentamente.

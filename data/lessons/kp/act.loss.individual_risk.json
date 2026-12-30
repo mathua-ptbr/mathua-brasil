@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mean aggregate loss for homogeneous individual risks",
-    "section": "Mean aggregate loss for homogeneous individual risks",
+    "label": "Perda agregada média para riscos individuais homogêneos",
+    "section": "Perda agregada média para riscos individuais homogêneos",
     "subgoals": [
-      "Write $S=c\\sum I_i$ and compute $\\mathrm{E}[S]=ncq$",
-      "Compute expected loss for a homogeneous fixed portfolio",
-      "Contrast the fixed portfolio size with a Poisson collective model"
+      "Escrever $S=c\\sum I_i$ e calcular $\\mathrm{E}[S]=ncq$",
+      "Calcular a perda esperada para uma carteira fixa homogênea",
+      "Contrastar o tamanho da carteira fixa com um modelo coletivo de Poisson"
     ]
   },
   {
-    "label": "Variance of homogeneous individual risk aggregate",
-    "section": "Variance of homogeneous individual risk aggregate",
+    "label": "Variância da perda agregada de riscos individuais homogêneos",
+    "section": "Variância da perda agregada de riscos individuais homogêneos",
     "subgoals": [
-      "Derive $\\operatorname{Var}(S)=nq(1-q)c^2$ from Bernoulli indicators",
-      "Compute variance and standard deviation for a homogeneous portfolio",
-      "Explain why independence is needed for variance additivity"
+      "Deduzir $\\operatorname{Var}(S)=nq(1-q)c^2$ a partir de indicadores de Bernoulli",
+      "Calcular a variância e o desvio padrão para uma carteira homogênea",
+      "Explicar por que a independência é necessária para a aditividade da variância"
     ]
   },
   {
-    "label": "Expected loss for two heterogeneous risk classes",
-    "section": "Expected loss for two heterogeneous risk classes",
+    "label": "Perda esperada para duas classes de risco heterogêneas",
+    "section": "Perda esperada para duas classes de risco heterogêneas",
     "subgoals": [
-      "Add expected losses across heterogeneous risk classes",
-      "Compute expected aggregate loss from two class descriptions",
-      "Identify the limitation of mean-only formulas when classes are correlated"
+      "Somar as perdas esperadas entre classes de risco heterogêneas",
+      "Calcular a perda agregada esperada a partir de duas descrições de classe",
+      "Identificar a limitação das fórmulas que usam apenas a média quando as classes são correlacionadas"
     ]
   }
 ]

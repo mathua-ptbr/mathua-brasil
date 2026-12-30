@@ -1,29 +1,29 @@
 [
   {
-    "label": "Darts",
-    "section": "Darts",
+    "label": "Dardos",
+    "section": "Dardos",
     "subgoals": [
-      "Double the edge count",
-      "Order the darts at a vertex",
-      "Read a rotation"
+      "Dobrar o número de arestas",
+      "Ordenar os dardos em um vértice",
+      "Ler uma rotação"
     ]
   },
   {
-    "label": "Faces from the rotation",
-    "section": "Faces from the rotation",
+    "label": "Faces a partir da rotação",
+    "section": "Faces a partir da rotação",
     "subgoals": [
-      "Follow the successor rule",
-      "Close a face",
-      "Apply Euler's formula"
+      "Seguir a regra do sucessor",
+      "Fechar uma face",
+      "Aplicar a fórmula de Euler"
     ]
   },
   {
-    "label": "Genus",
-    "section": "Genus",
+    "label": "Gênero",
+    "section": "Gênero",
     "subgoals": [
-      "Count vertices, edges and faces",
-      "Solve for the genus",
-      "Distinguish planar from higher genus"
+      "Contar vértices, arestas e faces",
+      "Resolver para o gênero",
+      "Distinguir planar de gênero superior"
     ]
   }
 ]

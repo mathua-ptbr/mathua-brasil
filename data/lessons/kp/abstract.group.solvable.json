@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: S_3 is solvable in two steps",
-    "section": "Worked: S_3 is solvable in two steps",
+    "label": "Resolvido: S_3 é solúvel em dois passos",
+    "section": "Resolvido: S_3 é solúvel em dois passos",
     "subgoals": [
-      "Compute S_3' as A_3",
-      "Compute A_3' as 1",
-      "Count two steps to 1"
+      "Calcular S_3' como A_3",
+      "Calcular A_3' como 1",
+      "Contar dois passos até 1"
     ]
   },
   {
-    "label": "Worked: S_5 is not solvable",
-    "section": "Worked: S_5 is not solvable",
+    "label": "Resolvido: S_5 não é solúvel",
+    "section": "Resolvido: S_5 não é solúvel",
     "subgoals": [
-      "Find the only normal subgroup A_5",
-      "Show no abelian quotient appears",
-      "Link to quintic unsolvability"
+      "Encontrar o único subgrupo normal A_5",
+      "Mostrar que nenhum quociente abeliano aparece",
+      "Relacionar com a insolubilidade da quíntica"
     ]
   },
   {
-    "label": "p-groups are solvable",
-    "section": "p-groups are solvable",
+    "label": "p-grupos são solúveis",
+    "section": "p-grupos são solúveis",
     "subgoals": [
-      "Recall p-groups are nilpotent",
-      "Pass through nilpotent to solvable",
-      "Contrast with S_n for n at least 5"
+      "Lembrar que p-grupos são nilpotentes",
+      "Passar de nilpotente para solúvel",
+      "Contrastar com S_n para n maior ou igual a 5"
     ]
   }
 ]

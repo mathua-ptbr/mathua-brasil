@@ -1,29 +1,29 @@
 [
   {
-    "label": "Community Jacobian and linearization",
-    "section": "Community Jacobian and linearization",
+    "label": "Jacobiano da comunidade e linearização",
+    "section": "Matriz jacobiana da comunidade e linearização",
     "subgoals": [
-      "Construct the Jacobian matrix from partial derivatives at equilibrium",
-      "Compute trace and determinant from the matrix entries",
-      "State the meaning of negative diagonal entries as self-regulation"
+      "Construir a matriz jacobiana a partir das derivadas parciais no equilíbrio",
+      "Calcular o traço e o determinante a partir das entradas da matriz",
+      "Enunciar o significado de entradas negativas na diagonal como autorregulação"
     ]
   },
   {
-    "label": "Trace and determinant stability criteria",
-    "section": "Trace and determinant stability criteria",
+    "label": "Critérios de estabilidade por traço e determinante",
+    "section": "Critérios de estabilidade por traço e determinante",
     "subgoals": [
-      "Derive the two-by-two stability criteria T<0 and D>0",
-      "Show that ad>bc is required for the self-regulation sign pattern",
-      "Classify saddle, unstable and neutral cases from T and D"
+      "Deduzir os critérios de estabilidade dois por dois T<0 e D>0",
+      "Mostrar que ad>bc é necessário para o padrão de sinais de autorregulação",
+      "Classificar os casos de sela, instável e neutro a partir de T e D"
     ]
   },
   {
-    "label": "Eigenvalues and dominant decay rate",
-    "section": "Eigenvalues and dominant decay rate",
+    "label": "Autovalores e taxa de decaimento dominante",
+    "section": "Autovalores e taxa de decaimento dominante",
     "subgoals": [
-      "Compute the two eigenvalues from trace and discriminant",
-      "Identify the dominant eigenvalue as the one with largest real part",
-      "Relate weak self-regulation and strong coupling to instability"
+      "Calcular os dois autovalores a partir do traço e do discriminante",
+      "Identificar o autovalor dominante como aquele com maior parte real",
+      "Relacionar autorregulação fraca e acoplamento forte à instabilidade"
     ]
   }
 ]

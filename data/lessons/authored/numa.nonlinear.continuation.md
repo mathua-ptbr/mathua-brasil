@@ -1,21 +1,21 @@
-# Continuation methods
+# Métodos de continuação
 
-Continuation tracks a solution as a parameter varies, using each solution as the starting point for the next. It turns a hard global problem into a sequence of easy local ones.
+A continuação acompanha uma solução à medida que um parâmetro varia, usando cada solução como ponto de partida para a próxima. Ela transforma um problema global difícil em uma sequência de problemas locais fáceis.
 
-## Prediction and correction
+## Predição e correção
 
-A tangent predictor estimates the next point and Newton correction restores the constraint. Adaptive step control shrinks the step near folds.
+Um preditor tangente estima o próximo ponto e a correção de Newton restaura a restrição. O controle adaptativo do passo reduz o passo perto de dobras.
 
-## Parameter stepping
+## Avanço no parâmetro
 
-With step h over a parameter interval of length L, at least L/h steps are needed. Each step costs one or two linear solves.
+Com passo h ao longo de um intervalo de parâmetro de comprimento L, são necessários pelo menos L/h passos. Cada passo custa uma ou duas resoluções de sistema linear.
 
-## Folds
+## Dobras
 
-At a turning point the solution branch bends back, so the parameter cannot serve as the continuation variable. Arc-length continuation parametrises by distance along the curve instead.
+Em um ponto de retorno, o ramo de solução se dobra para trás, de modo que o parâmetro não pode servir como variável de continuação. A continuação por comprimento de arco parametriza pela distância ao longo da curva.
 
-To check your understanding, take a tangent predictor, count the steps and recognise a turning point.
+Para verificar sua compreensão, use um preditor tangente, conte os passos e reconheça um ponto de retorno.
 
-Continuation starts from a solution that is known and walks to one that is not.
+A continuação parte de uma solução conhecida e caminha até uma que não é conhecida.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

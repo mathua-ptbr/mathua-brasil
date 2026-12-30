@@ -1,26 +1,26 @@
 [
   {
-    "label": "Linearity of the integral",
-    "section": "Linearity of the integral",
+    "label": "Linearidade da integral",
+    "section": "Linearidade da integral",
     "subgoals": [
-      "Explain linearity of the integral",
-      "Apply linearity of the integral to an example"
+      "Explicar a linearidade da integral",
+      "Aplicar a linearidade da integral a um exemplo"
     ]
   },
   {
-    "label": "Splitting an interval",
-    "section": "Splitting an interval",
+    "label": "Divisão de um intervalo",
+    "section": "Dividindo um intervalo",
     "subgoals": [
-      "Explain splitting an interval",
-      "Apply splitting an interval to an example"
+      "Explicar a divisão de um intervalo",
+      "Aplicar a divisão de um intervalo a um exemplo"
     ]
   },
   {
-    "label": "Symmetry shortcuts",
-    "section": "Symmetry shortcuts",
+    "label": "Atalhos de simetria",
+    "section": "Atalhos de simetria",
     "subgoals": [
-      "Explain symmetry shortcuts",
-      "Apply symmetry shortcuts to an example"
+      "Explicar os atalhos de simetria",
+      "Aplicar os atalhos de simetria a um exemplo"
     ]
   }
 ]

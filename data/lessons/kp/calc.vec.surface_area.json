@@ -1,29 +1,29 @@
 [
   {
-    "label": "The area element",
-    "section": "The area element",
+    "label": "O elemento de área",
+    "section": "O elemento de área",
     "subgoals": [
-      "Write the area element",
-      "Explain the factor's two terms",
-      "See it as a cross-product length"
+      "Escrever o elemento de área",
+      "Explicar os dois termos do fator",
+      "Vê-lo como o comprimento de um produto vetorial"
     ]
   },
   {
-    "label": "A tilted plane",
-    "section": "A tilted plane",
+    "label": "Um plano inclinado",
+    "section": "Um plano inclinado",
     "subgoals": [
-      "Compute the factor for a plane",
-      "Multiply by the rectangle's area",
-      "Check the flat case gives 1"
+      "Calcular o fator para um plano",
+      "Multiplicar pela área do retângulo",
+      "Verificar que o caso plano dá 1"
     ]
   },
   {
-    "label": "When the factor varies",
-    "section": "When the factor varies",
+    "label": "Quando o fator varia",
+    "section": "Quando o fator varia",
     "subgoals": [
-      "Keep a varying factor inside the integral",
-      "Compare a patch with its shadow",
-      "Say what the surface integral counts"
+      "Manter um fator variável dentro da integral",
+      "Comparar um pedaço com sua sombra",
+      "Dizer o que a integral de superfície mede"
     ]
   }
 ]

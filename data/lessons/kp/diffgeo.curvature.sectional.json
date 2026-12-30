@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Sectional curvature using sectional curvature of tangent 2-planes and its polarization",
-      "Identify the ambient space, dimension and edge conditions in sectional curvature of tangent 2-planes and its polarization",
-      "Distinguish the intrinsic notion in Sectional curvature from a coordinate description"
+      "Enunciar a definição de curvatura seccional usando a curvatura seccional de 2-planos tangentes e sua polarização",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno na curvatura seccional de 2-planos tangentes e sua polarização",
+      "Distinguir a noção intrínseca em curvatura seccional de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Sectional curvature with every hypothesis on sectional curvature of tangent 2-planes and its polarization",
-      "Reconstruct the proof step for sectional curvature of tangent 2-planes and its polarization in Sectional curvature",
-      "Locate where each hypothesis on sectional curvature of tangent 2-planes and its polarization is used in the proof"
+      "Enunciar o teorema para a curvatura seccional com todas as hipóteses sobre a curvatura seccional de 2-planos tangentes e sua polarização",
+      "Reconstruir o passo da demonstração para a curvatura seccional de 2-planos tangentes e sua polarização em curvatura seccional",
+      "Localizar onde cada hipótese sobre a curvatura seccional de 2-planos tangentes e sua polarização é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Sectional curvature step by step",
-      "Test a limiting case or counterexample for sectional curvature of tangent 2-planes and its polarization",
-      "Correct the misconception about sectional curvature of tangent 2-planes and its polarization with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para a curvatura seccional passo a passo",
+      "Testar um caso limite ou contraexemplo para a curvatura seccional de 2-planos tangentes e sua polarização",
+      "Corrigir o equívoco sobre a curvatura seccional de 2-planos tangentes e sua polarização com condições explícitas"
     ]
   }
 ]

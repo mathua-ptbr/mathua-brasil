@@ -1,29 +1,29 @@
 [
   {
-    "label": "Averages over intervals",
-    "section": "Averages over intervals",
+    "label": "Médias em intervalos",
+    "section": "Médias em intervalos",
     "subgoals": [
-      "Write the governing relation for the lebesgue differentiation theorem",
-      "Substitute the given values in the averages over intervals step",
-      "Simplify and state the averages over intervals result"
+      "Escrever a relação que rege o teorema da diferenciação de Lebesgue",
+      "Substituir os valores dados na etapa de médias em intervalos",
+      "Simplificar e enunciar o resultado de médias em intervalos"
     ]
   },
   {
-    "label": "Derivative of an integral",
-    "section": "Derivative of an integral",
+    "label": "Derivada de uma integral",
+    "section": "Derivada de uma integral",
     "subgoals": [
-      "Write the governing relation for the lebesgue differentiation theorem",
-      "Substitute the given values in the derivative of an integral step",
-      "Simplify and state the derivative of an integral result"
+      "Escrever a relação que rege o teorema da diferenciação de Lebesgue",
+      "Substituir os valores dados na etapa de derivada de uma integral",
+      "Simplificar e enunciar o resultado de derivada de uma integral"
     ]
   },
   {
-    "label": "Lebesgue points",
-    "section": "Lebesgue points",
+    "label": "Pontos de Lebesgue",
+    "section": "Pontos de Lebesgue",
     "subgoals": [
-      "Write the governing relation for the lebesgue differentiation theorem",
-      "Substitute the given values in the lebesgue points step",
-      "Simplify and state the lebesgue points result"
+      "Escrever a relação que rege o teorema da diferenciação de Lebesgue",
+      "Substituir os valores dados na etapa de pontos de Lebesgue",
+      "Simplificar e enunciar o resultado de pontos de Lebesgue"
     ]
   }
 ]

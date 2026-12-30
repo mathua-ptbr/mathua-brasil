@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of completeness and rank",
-    "section": "Market completeness and the second fundamental theorem: definition and assumptions",
+    "label": "Definições de completude e posto",
+    "section": "Completude de mercado e o segundo teorema fundamental: definição e hipóteses",
     "subgoals": [
-      "Define replicability of a contingent claim as membership of its payoff vector in the column space of the asset payoff matrix",
-      "State that a finite market is complete if and only if the payoff matrix has rank equal to the number of states",
-      "State the second fundamental theorem relating completeness to uniqueness of the risk-neutral measure"
+      "Definir a replicabilidade de um ativo contingente como o fato de seu vetor de payoff pertencer ao espaço coluna da matriz de payoffs dos ativos",
+      "Enunciar que um mercado finito é completo se, e somente se, a matriz de payoffs tem posto igual ao número de estados",
+      "Enunciar o segundo teorema fundamental relacionando a completude à unicidade da medida neutra ao risco"
     ]
   },
   {
-    "label": "Linear algebra derivation and replication",
-    "section": "Market completeness and the second fundamental theorem: derivation and core formulas",
+    "label": "Dedução por álgebra linear e replicação",
+    "section": "Completude de mercado e o segundo teorema fundamental: dedução e fórmulas centrais",
     "subgoals": [
-      "Relate replicability to the column space of the payoff matrix and derive the rank condition for completeness",
-      "Solve the state-price linear system and explain when a positive solution is unique",
-      "Construct the replicating portfolio in a complete two-state market from stock and bond payoffs"
+      "Relacionar a replicabilidade ao espaço coluna da matriz de payoffs e deduzir a condição de posto para a completude",
+      "Resolver o sistema linear de preços de estado e explicar quando uma solução positiva é única",
+      "Construir a carteira replicante em um mercado completo de dois estados a partir dos payoffs de uma ação e de um título"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Market completeness and the second fundamental theorem: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Completude de mercado e o segundo teorema fundamental: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Solve for the unique risk-neutral probability in a complete two-state market",
-      "Compute a two-asset replicating portfolio for a digital payoff and verify its cost",
-      "Show that two proportional assets in a two-state market are rank deficient and incomplete"
+      "Determinar a probabilidade neutra ao risco única em um mercado completo de dois estados",
+      "Calcular uma carteira replicante de dois ativos para um payoff digital e verificar seu custo",
+      "Mostrar que dois ativos proporcionais em um mercado de dois estados têm posto deficiente e são incompletos"
     ]
   }
 ]

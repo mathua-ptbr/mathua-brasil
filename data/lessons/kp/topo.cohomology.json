@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the torus",
-    "section": "Worked: the torus",
+    "label": "Resolvido: o toro",
+    "section": "Resolvido: o toro",
     "subgoals": [
-      "Count the connected components",
-      "Read two 1-cycles off the factors",
-      "Cup the generators into H^2"
+      "Contar as componentes conexas",
+      "Ler dois 1-ciclos a partir dos fatores",
+      "Fazer o cup dos geradores em H^2"
     ]
   },
   {
-    "label": "Worked: de Rham on the circle",
-    "section": "Worked: de Rham on the circle",
+    "label": "Resolvido: de Rham na circunferência",
+    "section": "Resolvido: de Rham na circunferência",
     "subgoals": [
-      "Write closed 1-forms as multiples of dt",
-      "Integrate exact forms to zero",
-      "Count one class per hole"
+      "Escrever as 1-formas fechadas como múltiplos de dt",
+      "Integrar formas exatas e obter zero",
+      "Contar uma classe por buraco"
     ]
   },
   {
-    "label": "Worked: homotopy invariance",
-    "section": "Worked: homotopy invariance",
+    "label": "Resolvido: invariância por homotopia",
+    "section": "Resolvido: invariância por homotopia",
     "subgoals": [
-      "Retract the punctured plane to the circle",
-      "Carry cohomology along the retraction",
-      "Read H^1 off the circle"
+      "Retrair o plano perfurado à circunferência",
+      "Transportar a cohomologia ao longo da retração",
+      "Ler H^1 a partir da circunferência"
     ]
   }
 ]

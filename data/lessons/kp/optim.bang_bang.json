@@ -1,29 +1,29 @@
 [
   {
-    "label": "Switching function",
-    "section": "The switching function",
+    "label": "Função de comutação",
+    "section": "A função de comutação",
     "subgoals": [
-      "Read the control coefficient",
-      "Choose a bound by its sign",
-      "Locate its zeros"
+      "Ler o coeficiente de controle",
+      "Escolher um extremo pelo seu sinal",
+      "Localizar seus zeros"
     ]
   },
   {
-    "label": "Singular arcs",
-    "section": "Singular arcs",
+    "label": "Arcos singulares",
+    "section": "Arcos singulares",
     "subgoals": [
-      "Detect a vanishing interval",
-      "Differentiate again",
-      "Test optimality separately"
+      "Detectar um intervalo em que ela se anula",
+      "Derivar novamente",
+      "Testar a otimalidade separadamente"
     ]
   },
   {
-    "label": "Why it matters",
-    "section": "Why it matters",
+    "label": "Por que isso importa",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Solve time-optimal problems",
-      "Respect actuator limits",
-      "Smooth before implementation"
+      "Resolver problemas de tempo ótimo",
+      "Respeitar os limites do atuador",
+      "Suavizar antes da implementação"
     ]
   }
 ]

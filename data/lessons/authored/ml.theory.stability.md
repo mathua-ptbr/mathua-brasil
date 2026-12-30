@@ -1,21 +1,21 @@
-# Algorithmic stability
+# Estabilidade algorítmica
 
-Algorithmic stability bounds generalisation by how much the output changes when one training point is replaced. It avoids capacity measures entirely.
+A estabilidade algorítmica limita a generalização pela variação da saída quando um ponto de treino é substituído. Ela evita completamente medidas de capacidade.
 
-## Replace-one stability
+## Estabilidade de substituição de um ponto
 
-Change one point and compare the two outputs. A small expected change implies a small generalisation gap.
+Altere um ponto e compare as duas saídas. Uma pequena variação esperada implica uma pequena lacuna de generalização.
 
-## The bound
+## O limitante
 
-The gap is at most twice the stability parameter plus a confidence term. Regularisation usually supplies the stability.
+A lacuna é no máximo o dobro do parâmetro de estabilidade mais um termo de confiança. A regularização geralmente fornece a estabilidade.
 
-## The appeal
+## O atrativo
 
-Stability applies to any algorithm, including those with unbounded VC dimension. The price is a bound that can be loose in practice.
+A estabilidade se aplica a qualquer algoritmo, inclusive aqueles com dimensão VC ilimitada. O preço é um limitante que pode ser frouxo na prática.
 
-To check your understanding, replace a point, double the parameter and skip the capacity.
+Para verificar seu entendimento, substitua um ponto, dobre o parâmetro e ignore a capacidade.
 
-Stability measures sensitivity to a single training point.
+A estabilidade mede a sensibilidade a um único ponto de treino.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

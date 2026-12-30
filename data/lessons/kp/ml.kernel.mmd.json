@@ -1,29 +1,29 @@
 [
   {
-    "label": "The embedding",
-    "section": "The embedding",
+    "label": "A imersão",
+    "section": "A imersão",
     "subgoals": [
-      "Define the mean map",
-      "Check injectivity",
-      "Read the distance"
+      "Definir a aplicação média",
+      "Verificar a injetividade",
+      "Ler a distância"
     ]
   },
   {
-    "label": "The estimator",
-    "section": "The estimator",
+    "label": "O estimador",
+    "section": "O estimador",
     "subgoals": [
-      "Average within each sample",
-      "Average across samples",
-      "Count the evaluations"
+      "Calcular a média dentro de cada amostra",
+      "Calcular a média entre as amostras",
+      "Contar as avaliações"
     ]
   },
   {
-    "label": "The test",
-    "section": "The test",
+    "label": "O teste",
+    "section": "O teste",
     "subgoals": [
-      "Permute the labels",
-      "Calibrate the null",
-      "Choose the kernel"
+      "Permutar os rótulos",
+      "Calibrar a hipótese nula",
+      "Escolher o kernel"
     ]
   }
 ]

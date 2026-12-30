@@ -1,19 +1,19 @@
-# Subgradient optimisation of the Lagrangian
+# Otimização por subgradiente da lagrangiana
 
-The Lagrangian dual is concave and usually nonsmooth, so its multipliers are updated by subgradient steps. Each step uses the constraint residual at the relaxed solution as the subgradient.
+O dual lagrangiano é côncavo e geralmente não suave, então seus multiplicadores são atualizados por passos de subgradiente. Cada passo usa o resíduo da restrição na solução relaxada como subgradiente.
 
-## The dual function
+## A função dual
 
-The dual value is the minimum of the Lagrangian over the integer variables. It is concave in the multipliers and its subgradient is the vector of constraint residuals at the minimiser.
+O valor dual é o mínimo da lagrangiana sobre as variáveis inteiras. Ele é côncavo nos multiplicadores e seu subgradiente é o vetor dos resíduos das restrições no ponto de mínimo.
 
-## The step rule
+## A regra do passo
 
-A subgradient step moves the multipliers in the direction of the residual. The step size must decrease or be normalised against the estimated gap, otherwise the iterates oscillate.
+Um passo de subgradiente move os multiplicadores na direção do resíduo. O tamanho do passo deve diminuir ou ser normalizado em relação à lacuna estimada, caso contrário as iteradas oscilam.
 
-## The stopping rule
+## A regra de parada
 
-The dual value rises toward the true bound, so a small increase over several iterations is the signal to stop. The best multipliers found are used, not the last ones.
+O valor dual sobe em direção ao limite verdadeiro, então um pequeno aumento ao longo de várias iterações é o sinal para parar. Usam-se os melhores multiplicadores encontrados, não os últimos.
 
-To check your understanding, minimise over integers, move along the residual and track the best dual value.
+Para verificar sua compreensão, minimize sobre os inteiros, avance ao longo do resíduo e acompanhe o melhor valor dual.
 
-Subgradient optimisation of the Lagrangian is a multiplier search, and its step rule is the only place where quality is decided.
+A otimização por subgradiente da lagrangiana é uma busca por multiplicadores, e sua regra do passo é o único lugar onde a qualidade é decidida.

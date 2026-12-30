@@ -1,29 +1,29 @@
 [
   {
-    "label": "Seminorm axioms and kernels",
-    "section": "Seminorm axioms and kernels",
+    "label": "Axiomas de seminormas e núcleos",
+    "section": "Axiomas de seminorma e núcleos",
     "subgoals": [
-      "Verify homogeneity and subadditivity of an explicit seminorm",
-      "Identify the kernel subspace of a seminorm",
-      "Construct the quotient norm when the kernel is closed"
+      "Verificar a homogeneidade e a subaditividade de uma seminorma explícita",
+      "Identificar o subespaço núcleo de uma seminorma",
+      "Construir a norma quociente quando o núcleo é fechado"
     ]
   },
   {
-    "label": "Minkowski gauges of balanced absorbing sets",
-    "section": "Minkowski gauges of balanced absorbing sets",
+    "label": "Gauges de Minkowski de conjuntos balanceados absorventes",
+    "section": "Gauges de Minkowski de conjuntos balanceados e absorventes",
     "subgoals": [
-      "Derive a seminorm from an absorbing balanced convex set",
-      "Prove homogeneity and subadditivity of the Minkowski gauge",
-      "Test why balancedness and convexity are each necessary"
+      "Deduzir uma seminorma a partir de um conjunto absorvente, balanceado e convexo",
+      "Provar a homogeneidade e a subaditividade do gauge de Minkowski",
+      "Testar por que o balanceamento e a convexidade são cada um necessário"
     ]
   },
   {
-    "label": "Weighted box and l1 gauges",
-    "section": "Weighted box and l1 gauges",
+    "label": "Gauges de caixa ponderada e l1 ponderada",
+    "section": "Gauges de caixa ponderada e de l1",
     "subgoals": [
-      "Evaluate weighted box and weighted l1 gauges at scaled points",
-      "Compare gauges with their defining unit sets",
-      "Detect a homogeneous function that is not subadditive"
+      "Calcular gauges de caixa ponderada e l1 ponderada em pontos escalonados",
+      "Comparar gauges com seus conjuntos unitários definidores",
+      "Detectar uma função homogênea que não é subaditiva"
     ]
   }
 ]

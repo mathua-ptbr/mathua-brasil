@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Raabe limit",
-    "section": "The Raabe limit",
+    "label": "O limite de Raabe",
+    "section": "O limite de Raabe",
     "subgoals": [
-      "Write the Raabe expression",
-      "Take the limit of the ratio",
-      "Apply the convergence threshold"
+      "Escrever a expressão de Raabe",
+      "Calcular o limite da razão",
+      "Aplicar o critério de convergência"
     ]
   },
   {
-    "label": "Power-law terms",
-    "section": "Power-law terms",
+    "label": "Termos de lei de potência",
+    "section": "Termos de lei de potência",
     "subgoals": [
-      "Expand the ratio of powers",
-      "Read the coefficient of 1/n",
-      "Report the limit for 1/n^p"
+      "Expandir a razão de potências",
+      "Identificar o coeficiente de 1/n",
+      "Indicar o limite para 1/n^p"
     ]
   },
   {
-    "label": "Shifted power terms",
-    "section": "Shifted power terms",
+    "label": "Termos de potência deslocados",
+    "section": "Termos de potência deslocados",
     "subgoals": [
-      "Account for a numerator shift",
-      "Account for a denominator shift",
-      "Combine the two contributions"
+      "Considerar um deslocamento no numerador",
+      "Considerar um deslocamento no denominador",
+      "Combinar as duas contribuições"
     ]
   }
 ]

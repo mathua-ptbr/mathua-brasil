@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block elimination",
-    "section": "Block elimination",
+    "label": "Eliminação em blocos",
+    "section": "Eliminação de blocos",
     "subgoals": [
-      "Eliminate the primal block",
-      "Form the Schur complement",
-      "Solve for the multipliers"
+      "Eliminar o bloco primal",
+      "Formar o complemento de Schur",
+      "Resolver para os multiplicadores"
     ]
   },
   {
-    "label": "Indefinite factorisation",
-    "section": "Symmetric indefinite factorisation",
+    "label": "Fatoração indefinida",
+    "section": "Fatoração simétrica indefinida",
     "subgoals": [
-      "Factor the full matrix",
-      "Pivot symmetrically",
-      "Read the inertia"
+      "Fatorar a matriz completa",
+      "Pivotear simetricamente",
+      "Ler a inércia"
     ]
   },
   {
-    "label": "Which to choose",
-    "section": "Which to choose",
+    "label": "Qual escolher",
+    "section": "Qual escolher",
     "subgoals": [
-      "Count multipliers",
-      "Check primal conditioning",
-      "Weigh robustness against speed"
+      "Contar os multiplicadores",
+      "Verificar o condicionamento primal",
+      "Pesar robustez contra velocidade"
     ]
   }
 ]

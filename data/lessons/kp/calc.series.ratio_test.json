@@ -1,48 +1,48 @@
 [
   {
-    "label": "The ratio test",
-    "section": "The test",
+    "label": "O teste da razão",
+    "section": "O teste",
     "subgoals": [
-      "Form the ratio of consecutive terms",
-      "Take its limit and read L<1, L>1 or L=1",
-      "See why L<1 compares to a geometric series"
+      "Formar a razão entre termos consecutivos",
+      "Calcular seu limite e ler L<1, L>1 ou L=1",
+      "Entender por que L<1 se compara a uma série geométrica"
     ],
     "visual": {
       "type": "calc.seriessum",
-      "title": "Compare the tail to a geometric series",
-      "caption": "The ratio of consecutive terms is the number the test reads. When it settles below one, the tail is smaller than a geometric series that converges.",
+      "title": "Comparar a cauda com uma série geométrica",
+      "caption": "A razão entre termos consecutivos é o número que o teste lê. Quando ela se estabiliza abaixo de um, a cauda é menor que a de uma série geométrica convergente.",
       "params": {
         "kind": "geometric",
         "terms": 12
       },
       "predict": {
-        "question": "The ratio test concludes convergence when the limit L of |aₙ₊₁/aₙ| is:",
+        "question": "O teste da razão conclui convergência quando o limite L de |aₙ₊₁/aₙ| é:",
         "options": [
           "L < 1",
           "L > 1",
           "L = 1"
         ],
         "answer": 0,
-        "explain": "L < 1 bounds the tail by a geometric series with ratio L. Here every ratio is 1/2, and the partial sums converge to 1."
+        "explain": "L < 1 limita a cauda por uma série geométrica de razão L. Aqui toda razão é 1/2, e as somas parciais convergem para 1."
       }
     }
   },
   {
-    "label": "Worked examples",
-    "section": "Worked examples",
+    "label": "Exemplos resolvidos",
+    "section": "Exemplos resolvidos",
     "subgoals": [
-      "Cancel factorials and powers before limiting",
-      "Recognise the (1+1/n)^n limit as e",
-      "Watch the same terms diverge when the fraction inverts"
+      "Cancelar fatoriais e potências antes de tomar o limite",
+      "Reconhecer o limite (1+1/n)^n como e",
+      "Observar que os mesmos termos divergem quando a fração se inverte"
     ]
   },
   {
-    "label": "When it is inconclusive",
-    "section": "When it is inconclusive",
+    "label": "Quando é inconclusivo",
+    "section": "Quando é inconclusivo",
     "subgoals": [
-      "See why every p-series gives L=1",
-      "Reach for the root test when powers dominate",
-      "Know which comparisons no ratio can settle"
+      "Entender por que toda p-série dá L=1",
+      "Recorrer ao teste da raiz quando potências dominam",
+      "Saber quais comparações nenhuma razão consegue resolver"
     ]
   }
 ]

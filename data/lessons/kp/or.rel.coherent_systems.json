@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coherent system structure functions",
-    "section": "Definition and notation",
+    "label": "Funções de estrutura de sistemas coerentes",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define component states and monotone structure function with boundary conditions",
-      "Write series and parallel structure functions and minimal path and cut set definitions",
-      "Write series, parallel and series-parallel reliability formulas under independence"
+      "Definir estados dos componentes e função de estrutura monótona com condições de contorno",
+      "Escrever funções de estrutura em série e em paralelo e as definições de caminho mínimo e corte mínimo",
+      "Escrever as fórmulas de confiabilidade em série, em paralelo e série-paralelo sob independência"
     ]
   },
   {
-    "label": "Independence derivation for combined systems",
-    "section": "Assumptions and derivation",
+    "label": "Dedução por independência para sistemas combinados",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive series reliability as the product of component reliabilities",
-      "Derive parallel reliability as one minus the product of failure probabilities",
-      "Derive series-parallel reliability block by block and check minimal cut sets"
+      "Deduzir a confiabilidade em série como o produto das confiabilidades dos componentes",
+      "Deduzir a confiabilidade em paralelo como um menos o produto das probabilidades de falha",
+      "Deduzir a confiabilidade série-paralelo bloco a bloco e verificar os cortes mínimos"
     ]
   },
   {
-    "label": "System reliability calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de confiabilidade de sistemas",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute series reliability for three independent components in percent",
-      "Compute parallel reliability for three independent components in percent",
-      "Evaluate a two-branch series-parallel system from branch reliabilities"
+      "Calcular a confiabilidade em série para três componentes independentes em porcentagem",
+      "Calcular a confiabilidade em paralelo para três componentes independentes em porcentagem",
+      "Calcular a confiabilidade de um sistema série-paralelo de dois ramos a partir das confiabilidades dos ramos"
     ]
   }
 ]

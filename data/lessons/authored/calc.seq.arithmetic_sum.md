@@ -1,19 +1,19 @@
-# The sum of an arithmetic sequence
+# A soma de uma progressão aritmética
 
-## Pairing the ends
+## Emparelhando os extremos
 
-An arithmetic sequence grows by a fixed difference each step, so its first and last terms average to the same value as its second and second-to-last, and so on. Pairing the terms from the ends gives a set of pairs all with the same sum.
+Uma progressão aritmética cresce por uma diferença fixa a cada passo, então seus primeiro e último termos têm a mesma média que o segundo e o penúltimo, e assim por diante. Emparelhar os termos a partir dos extremos forma um conjunto de pares todos com a mesma soma.
 
-That pairing is Gauss's method, and it reduces a sum of many terms to a multiplication.
+Esse emparelhamento é o método de Gauss, e ele reduz uma soma de muitos termos a uma multiplicação.
 
-## The average of the pair
+## A média do par
 
-Every pair has the same average, which is the average of the first and last terms. So the total is the number of terms times that average, and the formula is that sentence written in symbols.
+Todo par tem a mesma média, que é a média do primeiro e do último termos. Assim, o total é o número de termos vezes essa média, e a fórmula é essa frase escrita em símbolos.
 
-The reason the method works is symmetry: the sequence is equally spaced, so reflecting it about its centre leaves the same list.
+A razão pela qual o método funciona é a simetria: a progressão é igualmente espaçada, então refleti-la em torno de seu centro deixa a mesma lista.
 
-## Why the number of terms matters
+## Por que o número de termos importa
 
-The average of a pair is easy to compute but it is not the answer on its own: the total is the average multiplied by how many terms there are. Forgetting the count is the usual error, and it is invisible without checking the size of the result.
+A média de um par é fácil de calcular, mas não é a resposta por si só: o total é a média multiplicada por quantos termos existem. Esquecer a contagem é o erro habitual, e ele é invisível sem verificar a ordem de grandeza do resultado.
 
-A quick estimate catches it: a sum of twenty terms each around ten must be near two hundred, not near ten.
+Uma estimativa rápida o detecta: uma soma de vinte termos em torno de dez deve ficar perto de duzentos, não perto de dez.

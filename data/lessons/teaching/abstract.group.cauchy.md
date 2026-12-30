@@ -1,27 +1,27 @@
-# Cauchy's theorem for groups
+# Teorema de Cauchy para grupos
 
-Cauchy's theorem for groups is part of the abstract algebra curriculum. This lesson develops the idea in three sections, from the defining picture through the main computation to the interpretation.
+O teorema de Cauchy para grupos faz parte do currículo de álgebra abstrata. Esta aula desenvolve a ideia em três seções, desde a imagem que o define, passando pelo cálculo principal, até a interpretação.
 
-## The Theorem
+## O Teorema
 
-Cauchy's theorem states that if a finite group G has order n and a prime p divides n, then G contains an element of order p. The element need not be unique, and the subgroup it generates has order p by Lagrange's theorem. The result is a converse of the elementary fact that the order of an element divides the order of the group.
+O teorema de Cauchy afirma que, se um grupo finito G tem ordem n e um primo p divide n, então G contém um elemento de ordem p. O elemento não precisa ser único, e o subgrupo que ele gera tem ordem p pelo teorema de Lagrange. O resultado é uma recíproca do fato elementar de que a ordem de um elemento divide a ordem do grupo.
 
-The theorem is weaker than the full Sylow theorems but much easier to state. It guarantees at least one element of each prime order, not a subgroup of the largest possible prime power. For a group of order 12, for example, it guarantees elements of orders 2 and 3, while Sylow theory describes the subgroups of orders 4 and 3.
+O teorema é mais fraco do que os teoremas de Sylow completos, mas muito mais fácil de enunciar. Ele garante pelo menos um elemento de cada ordem prima, não um subgrupo da maior potência de primo possível. Para um grupo de ordem 12, por exemplo, ele garante elementos de ordens 2 e 3, enquanto a teoria de Sylow descreve os subgrupos de ordens 4 e 3.
 
-The proof can be built from the class equation or from a group action on ordered tuples. The action approach counts tuples whose entries multiply to the identity and shows that the number of fixed tuples is divisible by p. A fixed tuple with all entries equal gives the required element.
+A demonstração pode ser construída a partir da equação de classe ou a partir de uma ação de grupo sobre tuplas ordenadas. A abordagem por ação conta as tuplas cujas entradas se multiplicam até a identidade e mostra que o número de tuplas fixas é divisível por p. Uma tupla fixa com todas as entradas iguais fornece o elemento procurado.
 
-## Prime Divisors
+## Divisores Primos
 
-The number of distinct prime divisors of the group order is the number of different prime orders that Cauchy guarantees. For n = 60 = 2^2 times 3 times 5, the theorem guarantees elements of orders 2, 3 and 5. It does not guarantee elements of orders 4 or 6, because those are not prime.
+O número de divisores primos distintos da ordem do grupo é o número de ordens primas diferentes que Cauchy garante. Para n = 60 = 2^2 vezes 3 vezes 5, o teorema garante elementos de ordens 2, 3 e 5. Ele não garante elementos de ordens 4 ou 6, porque essas não são primas.
 
-The largest prime divisor gives the largest prime order that must appear. This is often useful in a quick existence question. A group of order 100 = 2^2 times 5^2 must contain an element of order 5, and the largest guaranteed prime order is 5, not 25.
+O maior divisor primo fornece a maior ordem prima que deve aparecer. Isso costuma ser útil em uma questão rápida de existência. Um grupo de ordem 100 = 2^2 vezes 5^2 deve conter um elemento de ordem 5, e a maior ordem prima garantida é 5, não 25.
 
-Counting prime divisors is a matter of factoring n and discarding repeated factors. The exponent of a prime does not change the count, because the theorem asks for an element of order p rather than p to a power. That distinction is the most common source of errors in exercises.
+Contar divisores primos é uma questão de fatorar n e descartar os fatores repetidos. O expoente de um primo não altera a contagem, porque o teorema pede um elemento de ordem p, e não p elevado a uma potência. Essa distinção é a fonte mais comum de erros nos exercícios.
 
-## Prime Power Groups
+## Grupos de Potência de Primo
 
-A group whose order is p^k for a prime p is called a p-group. In such a group the only prime divisor is p, so Cauchy guarantees an element of order p. The centre of a nontrivial p-group is also nontrivial, which follows from the class equation and is a separate but related result.
+Um grupo cuja ordem é p^k, para um primo p, é chamado de p-grupo. Em tal grupo, o único divisor primo é p, então Cauchy garante um elemento de ordem p. O centro de um p-grupo não trivial também é não trivial, o que decorre da equação de classe e é um resultado separado, mas relacionado.
 
-Not every element of a p-group has order p. An element can have order p^2 or higher, up to p^k. The theorem only promises that at least one element has the smallest nontrivial prime order. For a cyclic group of order p^k there is exactly one subgroup of order p, and its non-identity elements all have order p.
+Nem todo elemento de um p-grupo tem ordem p. Um elemento pode ter ordem p^2 ou superior, até p^k. O teorema apenas promete que pelo menos um elemento tem a menor ordem prima não trivial. Para um grupo cíclico de ordem p^k, existe exatamente um subgrupo de ordem p, e seus elementos não identidade têm todos ordem p.
 
-If the order is written as p^k, the exponent k counts repeated prime factors. Finding it is the same as finding the exponent in the prime factorisation. For n = 81 = 3^4, the group is a 3-group and Cauchy guarantees an element of order 3, while the exponent of the group order is 4.
+Se a ordem é escrita como p^k, o expoente k conta os fatores primos repetidos. Encontrá-lo é o mesmo que encontrar o expoente na fatoração em primos. Para n = 81 = 3^4, o grupo é um 3-grupo e Cauchy garante um elemento de ordem 3, enquanto o expoente da ordem do grupo é 4.

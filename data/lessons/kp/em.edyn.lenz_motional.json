@@ -1,29 +1,29 @@
 [
   {
-    "label": "Motional EMF across a conducting rod sliding on rails",
-    "section": "Motional EMF across a conducting rod sliding on rails",
+    "label": "Força eletromotriz de movimento em uma barra condutora deslizando sobre trilhos",
+    "section": "Força eletromotriz de movimento em uma barra condutora deslizando sobre trilhos",
     "subgoals": [
-      "Compute motional EMF E = B L v for a rod moving perpendicular to B",
-      "Identify high-potential and low-potential rod ends using v x B",
-      "Connect motional EMF to the flux-rule rate -dPhi_B/dt"
+      "Calcular a força eletromotriz de movimento E = B L v para uma barra que se move perpendicularmente a B",
+      "Identificar as extremidades da barra de maior e menor potencial usando v x B",
+      "Relacionar a força eletromotriz de movimento à taxa da regra do fluxo -dPhi_B/dt"
     ]
   },
   {
-    "label": "Induced current, braking force and power balance",
-    "section": "Induced current, braking force and power balance",
+    "label": "Corrente induzida, força de frenagem e balanço de potência",
+    "section": "Corrente induzida, força de frenagem e balanço de potência",
     "subgoals": [
-      "Calculate induced current I = B L v / R and magnetic drag F = B^2 L^2 v / R",
-      "Verify that external mechanical power F v equals resistive Joule power I^2 R",
-      "Apply Lenz's law to predict induced current direction for both increasing and decreasing flux"
+      "Calcular a corrente induzida I = B L v / R e a força de arrasto magnético F = B^2 L^2 v / R",
+      "Verificar que a potência mecânica externa F v é igual à potência Joule dissipada I^2 R",
+      "Aplicar a lei de Lenz para prever o sentido da corrente induzida tanto para fluxo crescente quanto decrescente"
     ]
   },
   {
-    "label": "AC generator peak EMF from a rotating coil",
-    "section": "AC generator peak EMF from a rotating coil",
+    "label": "Força eletromotriz de pico de um gerador CA a partir de uma bobina em rotação",
+    "section": "Força eletromotriz de pico de um gerador de corrente alternada a partir de uma bobina em rotação",
     "subgoals": [
-      "Compute peak alternating EMF E_max = N B A omega for a rotating coil",
-      "Determine instantaneous EMF phase relative to coil orientation in a uniform field",
-      "Verify SI units connecting N, T, m^2 and rad/s to volts"
+      "Calcular a força eletromotriz alternada de pico E_max = N B A omega para uma bobina em rotação",
+      "Determinar a fase da força eletromotriz instantânea em relação à orientação da bobina em um campo uniforme",
+      "Verificar as unidades do SI que relacionam N, T, m^2 e rad/s a volts"
     ]
   }
 ]

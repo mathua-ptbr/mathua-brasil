@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the series",
-      "Name its half-plane",
-      "Separate growth from coefficients"
+      "Escrever a série",
+      "Nomear seu semiplano",
+      "Separar o crescimento dos coeficientes"
     ]
   },
   {
-    "label": "Products and convolution",
-    "section": "Products and convolution",
+    "label": "Produtos e convolução",
+    "section": "Produtos e convolução",
     "subgoals": [
-      "Multiply two series",
-      "Identify Dirichlet convolution",
-      "Recognise the divisor function"
+      "Multiplicar duas séries",
+      "Identificar a convolução de Dirichlet",
+      "Reconhecer a função divisor"
     ]
   },
   {
-    "label": "Coefficients of powers",
-    "section": "Coefficients of powers",
+    "label": "Coeficientes de potências",
+    "section": "Coeficientes de potências",
     "subgoals": [
-      "Expand a prime power",
-      "Count ordered factorisations",
-      "Evaluate the binomial coefficient"
+      "Expandir uma potência de primo",
+      "Contar fatorações ordenadas",
+      "Calcular o coeficiente binomial"
     ]
   }
 ]

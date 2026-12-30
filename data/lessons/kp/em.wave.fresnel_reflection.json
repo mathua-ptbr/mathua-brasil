@@ -1,29 +1,29 @@
 [
   {
-    "label": "Snell's law and critical angle for total internal reflection",
-    "section": "Snell's law and critical angle for total internal reflection",
+    "label": "Lei de Snell e ângulo crítico para reflexão interna total",
+    "section": "Lei de Snell e ângulo crítico para reflexão interna total",
     "subgoals": [
-      "Calculate refracted angle using Snell's law n_1 sin(theta_1) = n_2 sin(theta_2)",
-      "Compute critical angle theta_c = arcsin(n_2 / n_1) for dense-to-rare interfaces",
-      "Determine when total internal reflection occurs from incident angle and indices"
+      "Calcular o ângulo refratado usando a lei de Snell n_1 sin(theta_1) = n_2 sin(theta_2)",
+      "Calcular o ângulo crítico theta_c = arcsin(n_2 / n_1) para interfaces do meio mais denso para o menos denso",
+      "Determinar quando ocorre reflexão interna total a partir do ângulo de incidência e dos índices"
     ]
   },
   {
-    "label": "Normal-incidence Fresnel reflectance and transmittance",
-    "section": "Normal-incidence Fresnel reflectance and transmittance",
+    "label": "Reflectância e transmitância de Fresnel na incidência normal",
+    "section": "Refletância e transmitância de Fresnel na incidência normal",
     "subgoals": [
-      "Evaluate normal-incidence power reflectance R = ((n_1 - n_2)/(n_1 + n_2))^2",
-      "Compute power transmittance T = 1 - R = 4 n_1 n_2 / (n_1 + n_2)^2",
-      "Identify the pi phase shift upon external reflection when n_2 > n_1"
+      "Calcular a reflectância de potência na incidência normal R = ((n_1 - n_2)/(n_1 + n_2))^2",
+      "Calcular a transmitância de potência T = 1 - R = 4 n_1 n_2 / (n_1 + n_2)^2",
+      "Identificar a mudança de fase de pi na reflexão externa quando n_2 > n_1"
     ]
   },
   {
-    "label": "Brewster's polarizing angle for zero p-wave reflection",
-    "section": "Brewster's polarizing angle for zero p-wave reflection",
+    "label": "Ângulo polarizante de Brewster para reflexão nula da onda p",
+    "section": "Ângulo polarizante de Brewster para reflexão nula da onda p",
     "subgoals": [
-      "Compute Brewster's angle theta_B = arctan(n_2 / n_1) for non-magnetic dielectrics",
-      "Verify that reflected and refracted rays are orthogonal at Brewster's angle",
-      "Explain why reflected light at theta_B is purely s-polarized"
+      "Calcular o ângulo de Brewster theta_B = arctan(n_2 / n_1) para dielétricos não magnéticos",
+      "Verificar que os raios refletido e refratado são ortogonais no ângulo de Brewster",
+      "Explicar por que a luz refletida em theta_B é puramente polarizada em s"
     ]
   }
 ]

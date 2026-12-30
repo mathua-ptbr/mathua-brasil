@@ -1,111 +1,111 @@
-> Content sourced from [Algebrica](https://algebrica.org/leibniz-criterion/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/leibniz-criterion/), CC BY-NC 4.0
 
-## What is Leibniz’s criterion used for
+## Para que serve o critério de Leibniz
 
-Leibniz’s criterion is used to study the convergence of alternating [series](<../series>), those composed of an infinite sequence of positive and negative terms that alternate in sign. Consider the alternating series \[\sum_{n=1}^{+\infty} (-1)^n a_n \]
+O critério de Leibniz é usado para estudar a convergência de [séries](<../series>) alternadas, aquelas compostas por uma sequência infinita de termos positivos e negativos que se alternam em sinal. Considere a série alternada \[\sum_{n=1}^{+\infty} (-1)^n a_n \]
 
-where \( a_n \geq 0 \forall n \in \mathbb{N} \). Leibniz’s criterion states that the series converges if the following conditions are satisfied:
+em que \( a_n \geq 0 \forall n \in \mathbb{N} \). O critério de Leibniz afirma que a série converge se as seguintes condições forem satisfeitas:
 
-  * The [sequence](<../sequence>) \( {a_n} \) is infinitesimal, that is the [limit](<../limits>) exists and is finite: \[\lim_{n \to +\infty} a_n = 0 \]
+  * A [sequência](<../sequence>) \( {a_n} \) é infinitesimal, isto é, o [limite](<../limits>) existe e é finito: \[\lim_{n \to +\infty} a_n = 0 \]
 
-  * \( {a_n} \) is eventually non-increasing, that is there exists an index \( n_0 \) such that for every \( n \geq n_0 \), it holds that: \[a_{n+1} \leq a_n \]
-
-
-In practice, Leibniz’s criterion allows one to immediately establish the convergence of a series based solely on the verification of the above conditions. However, the test is not generalizable and applies only to alternating series.
+  * \( {a_n} \) é eventualmente não crescente, isto é, existe um índice \( n_0 \) tal que, para todo \( n \geq n_0 \), vale: \[a_{n+1} \leq a_n \]
 
 
-If the series
+Na prática, o critério de Leibniz permite estabelecer imediatamente a convergência de uma série apenas com a verificação das condições acima. No entanto, o teste não é generalizável e se aplica somente a séries alternadas.
+
+
+Se a série
 
 \[\sum_{n=1}^{+\infty} (-1)^k a_k \]
 
-is convergent and \( S \) is its sum, then for every \( n \in \mathbb{N} \), the error made by truncating the series at the \( n \)-th term is at most equal to the next term \( a_{n+1} \):
+é convergente e \( S \) é a sua soma, então, para todo \( n \in \mathbb{N} \), o erro cometido ao truncar a série no \( n \)-ésimo termo é no máximo igual ao termo seguinte \( a_{n+1} \):
 
 \[\left| S - \sum_{k=1}^{n} (-1)^k a_k \right| \leq a_{n+1}. \]
 
-This means that if you are summing the alternating [harmonic series](<../harmonic-series>):
+Isso significa que, se você está somando a [série harmônica](<../harmonic-series>) alternada:
 
 \[\sum_{n=1}^{+\infty} \frac{(-1)^n}{n} \]
 
-and you stop at the term \( n = 10 \), then the maximum error you are making is:
+e para no termo \( n = 10 \), então o erro máximo que você está cometendo é:
 
 \[\left| S - \sum_{k=1}^{10} \frac{(-1)^k}{k} \right| \leq \frac{1}{11} \]
 
-Leibniz’s criterion only tells us whether an alternating series converges; it provides no information about the actual sum of the series. To compute the sum, one must use other tools such as Taylor or Maclaurin series expansions, when available.
+O critério de Leibniz apenas nos diz se uma série alternada converge; ele não fornece nenhuma informação sobre a soma real da série. Para calcular a soma, é preciso usar outras ferramentas, como expansões em séries de Taylor ou de Maclaurin, quando disponíveis.
 
-## Proof
+## Demonstração
 
-Let \( {a_n} \) be a sequence of [positive real numbers](<../series-with-positive-terms/>) such that \( a_n \geq a_{n+1} \forall \, n \), and \( \lim_{n \to \infty} a_n = 0 \). We consider the alternating series:
+Seja \( {a_n} \) uma sequência de [números reais positivos](<../series-with-positive-terms/>) tal que \( a_n \geq a_{n+1} \forall \, n \), e \( \lim_{n \to \infty} a_n = 0 \). Consideramos a série alternada:
 
 \[\sum_{n=1}^{\infty} (-1)^{n+1} a_n \]
 
-and aim to prove that it converges.
+e pretendemos provar que ela converge.
 
 
-To do this, we examine the sequence of partial sums:
+Para isso, examinamos a sequência de somas parciais:
 
 \[S_n = \sum_{k=1}^{n} (-1)^{k+1} a_k \]
 
-We analyze this sequence by distinguishing between the even and odd partial sums. When \( n \) is even, say \( n = 2m \), the sum becomes:
+Analisamos essa sequência distinguindo entre as somas parciais pares e ímpares. Quando \( n \) é par, digamos \( n = 2m \), a soma se torna:
 
 \[S_{2m} = a_1 - a_2 + a_3 - a_4 + \cdots + a_{2m-1} - a_{2m}. \]
 
-Grouping the terms in pairs gives:
+Agrupando os termos em pares, obtemos:
 
 \[S_{2m} = (a_1 - a_2) + (a_3 - a_4) + \cdots + (a_{2m-1} - a_{2m}). \]
 
-Since the sequence \( {a_n} \) is decreasing, each difference \( a_{k} - a_{k+1} \) is non-negative. Therefore, each term in the grouped sum is positive, and the sequence \( \lbrace S_{2m} \rbrace \) is increasing. Additionally, since each \( a_n > 0 \), the total sum is bounded above by \( a_1 \). Thus the subsequence \( \lbrace S_{2m} \rbrace \) converges.
+Como a sequência \( {a_n} \) é decrescente, cada diferença \( a_{k} - a_{k+1} \) é não negativa. Portanto, cada termo da soma agrupada é positivo, e a sequência \( \lbrace S_{2m} \rbrace \) é crescente. Além disso, como cada \( a_n > 0 \), a soma total é limitada superiormente por \( a_1 \). Assim, a subsequência \( \lbrace S_{2m} \rbrace \) converge.
 
 
-Next, we observe that the odd partial sums can be written as
+Em seguida, observamos que as somas parciais ímpares podem ser escritas como
 
 \[S_{2m+1} = S_{2m} + a_{2m+1}. \]
 
-Since \( \lim_{n \to \infty} a_n = 0 \), the difference between \( S_{2m+1} \) and \( S_{2m} \) tends to zero as \( m \to \infty \). Therefore, both subsequences \( \lbrace S_{2m} \rbrace \) and \( \lbrace S_{2m+1} \rbrace \) converge to the same limit.
+Como \( \lim_{n \to \infty} a_n = 0 \), a diferença entre \( S_{2m+1} \) e \( S_{2m} \) tende a zero quando \( m \to \infty \). Portanto, ambas as subsequências \( \lbrace S_{2m} \rbrace \) e \( \lbrace S_{2m+1} \rbrace \) convergem para o mesmo limite.
 
-It follows that the full sequence \( \lbrace S_n \rbrace \) of partial sums converges, and hence the alternating series is convergent.
+Segue que a sequência completa \( \lbrace S_n \rbrace \) de somas parciais converge e, portanto, a série alternada é convergente.
 
-## Example
+## Exemplo
 
-Let us consider the following alternating series:
+Consideremos a seguinte série alternada:
 
 \[\sum_{n=1}^{+\infty} \frac{(-1)^n}{n!} \]
 
-We define \( a_n = \frac{1}{n!} \), in this way we focus on analyzing the behavior of the [absolute values](<../absolute-value>) of the terms, which is essential when applying Leibniz’s criterion.
+Definimos \( a_n = \frac{1}{n!} \), dessa forma focamos em analisar o comportamento dos [valores absolutos](<../absolute-value>) dos termos, o que é essencial ao aplicar o critério de Leibniz.
 
 
-To apply Leibniz’s criterion, we need to verify three conditions. First, the terms \( a_n \) are all positive for every \( n \in \mathbb{N} \). Second, the sequence \( {a_n} \) is decreasing. In fact, since the [factorial](<../factorial>) function grows rapidly, we have:
+Para aplicar o critério de Leibniz, precisamos verificar três condições. Primeiro, os termos \( a_n \) são todos positivos para todo \( n \in \mathbb{N} \). Segundo, a sequência \( {a_n} \) é decrescente. De fato, como a função [fatorial](<../factorial>) cresce rapidamente, temos:
 
 \[a_{n+1} = \frac{1}{(n+1)!} < \frac{1}{n!} = a_n \]
 
-This confirms that the sequence is strictly decreasing. Third, the limit of the general term is zero:
+Isso confirma que a sequência é estritamente decrescente. Terceiro, o limite do termo geral é zero:
 
 \[\lim_{n \to +\infty} \frac{1}{n!} = 0 \]
 
-Since all three conditions are satisfied, Leibniz’s criterion ensures that the series
+Como as três condições são satisfeitas, o critério de Leibniz garante que a série
 
 \[\sum_{n=1}^{+\infty} \frac{(-1)^n}{n!} \]
 
-converges.
+converge.
 
-## Determine the nature of the following series.
+## Determine a natureza das seguintes séries.
 
-  * \[\text{1. } \quad \sum_{n=3}^{\infty} (-1)^n \frac{1}{\log n}\] [solution](<#>)
+  * \[\text{1. } \quad \sum_{n=3}^{\infty} (-1)^n \frac{1}{\log n}\] [solução](<#>)
 
-  * \[\text{2. } \quad \sum_{n=1}^{\infty} (-1)^n \sin\left(\frac{1}{n}\right) \] [solution](<#>)
+  * \[\text{2. } \quad \sum_{n=1}^{\infty} (-1)^n \sin\left(\frac{1}{n}\right) \] [solução](<#>)
 
-  * \[\text{3. } \quad \sum_{n=1}^{\infty} (-1)^n \frac{\log n}{n e^n} \] [solution](<#>)
+  * \[\text{3. } \quad \sum_{n=1}^{\infty} (-1)^n \frac{\log n}{n e^n} \] [solução](<#>)
 
 
-##### The proposed alternating series are selected to help you strengthen your understanding of convergence using Leibniz’s criterion. Try analyzing each series to determine whether the conditions are satisfied before checking the provided solutions.
+##### As séries alternadas propostas foram selecionadas para ajudá-lo a fortalecer sua compreensão da convergência usando o critério de Leibniz. Tente analisar cada série para determinar se as condições são satisfeitas antes de verificar as soluções fornecidas.
 
-## Glossary
+## Glossário
 
-  * Alternating series: a series in which the terms alternate in sign.
+  * Série alternada: uma série em que os termos se alternam em sinal.
 
-  * Convergence: the property of an infinite series whose partial sums approach a finite limit as the number of terms increases indefinitely.
+  * Convergência: a propriedade de uma série infinita cujas somas parciais se aproximam de um limite finito à medida que o número de termos aumenta indefinidamente.
 
-  * Leibniz’s Criterion: a test used to determine the convergence of alternating series based on the properties of the sequence of the absolute values of the terms.
+  * Critério de Leibniz: um teste usado para determinar a convergência de séries alternadas com base nas propriedades da sequência dos valores absolutos dos termos.
 
-  * Infinitesimal sequence: a sequence whose limit as the index approaches infinity is zero.
+  * Sequência infinitesimal: uma sequência cujo limite, quando o índice tende ao infinito, é zero.
 
-  * Sum of a series: the finite limit that the partial sums of a convergent series approach. Partial Sum: The sum of the first n terms of an infinite series.
+  * Soma de uma série: o limite finito para o qual as somas parciais de uma série convergente se aproximam. Soma parcial: a soma dos primeiros n termos de uma série infinita.

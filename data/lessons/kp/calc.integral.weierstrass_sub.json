@@ -1,29 +1,29 @@
 [
   {
-    "label": "The class of integrals we want to handle",
-    "section": "The class of integrals we want to handle",
+    "label": "A classe de integrais que queremos tratar",
+    "section": "A classe de integrais que queremos tratar",
     "subgoals": [
-      "Flag rational-in-sin/cos integrands",
-      "Route integral dth/(2+cos th) to t-sub",
-      "Preview rational function in t"
+      "Identificar integrandos racionais em seno/cosseno",
+      "Encaminhar a integral dθ/(2+cos θ) para a substituição t",
+      "Pré-visualizar a função racional em t"
     ]
   },
   {
-    "label": "The substitution \\\\( t = \\tan(x/2) \\\\)",
-    "section": "The substitution \\\\( t = \\tan(x/2) \\\\)",
+    "label": "A substituição \\\\( t = \\tan(x/2) \\\\)",
+    "section": "A substituição \\( t = \\tan(x/2) \\)",
     "subgoals": [
-      "Set t = tan(x/2)",
-      "Replace dx by 2dt/(1+t^2)",
-      "Restrict x != pi + 2k pi"
+      "Definir t = tan(x/2)",
+      "Substituir dx por 2dt/(1+t^2)",
+      "Restringir x != π + 2kπ"
     ]
   },
   {
-    "label": "Translating sine, cosine, and the differential",
-    "section": "Translating sine, cosine, and the differential",
+    "label": "Traduzindo o seno, o cosseno e o diferencial",
+    "section": "Traduzindo seno, cosseno e a diferencial",
     "subgoals": [
-      "Replace sin x by 2t/(1+t^2)",
-      "Replace cos x by (1-t^2)/(1+t^2)",
-      "Integrate the resulting rational function in t"
+      "Substituir sen x por 2t/(1+t^2)",
+      "Substituir cos x por (1-t^2)/(1+t^2)",
+      "Integrar a função racional resultante em t"
     ]
   }
 ]

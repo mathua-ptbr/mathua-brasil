@@ -1,49 +1,49 @@
-# Kinematic constraints and degrees of freedom
+# Restrições cinemáticas e graus de liberdade
 
-Particles in real mechanisms rarely wander freely through three-dimensional space: a bead stays on a wire, two blocks tied by a taut cord move in lockstep and the atoms of a rigid body maintain fixed mutual distances. Each geometric restriction removes independent ways the system can move and generates a constraint relation linking positions, velocities and accelerations. Counting the remaining degrees of freedom and differentiating constraint equations prepares both Newtonian pulley problems and the generalized coordinates of Lagrangian mechanics.
+Partículas em mecanismos reais raramente vagam livremente pelo espaço tridimensional: uma conta permanece em um arame, dois blocos unidos por um fio esticado se movem em sincronia e os átomos de um corpo rígido mantêm distâncias mútuas fixas. Cada restrição geométrica elimina formas independentes de o sistema se mover e gera uma relação de restrição que liga posições, velocidades e acelerações. Contar os graus de liberdade restantes e derivar as equações de restrição prepara tanto os problemas newtonianos de polias quanto as coordenadas generalizadas da mecânica lagrangiana.
 
-## Definition
+## Definição
 
-A system of $N$ point particles in $d$-dimensional Euclidean space ($d \in \{1, 2, 3\}$) starts with $dN$ unconstrained Cartesian coordinates (each with dimension $[L]$). A holonomic constraint is an algebraic equation of the form $f_j(\mathbf{r}_1, \dots, \mathbf{r}_N, t) = 0$ for $j = 1, \dots, m$. When the $m$ holonomic constraints are independent (their Jacobian matrix has full row rank $m$), the number of configuration degrees of freedom is
+Um sistema de $N$ partículas pontuais no espaço euclidiano $d$-dimensional ($d \in \{1, 2, 3\}$) começa com $dN$ coordenadas cartesianas irrestritas (cada uma com dimensão $[L]$). Uma restrição holonômica é uma equação algébrica da forma $f_j(\mathbf{r}_1, \dots, \mathbf{r}_N, t) = 0$ para $j = 1, \dots, m$. Quando as $m$ restrições holonômicas são independentes (sua matriz jacobiana tem posto linha completo $m$), o número de graus de liberdade de configuração é
 $$n = dN - m.$$
-A constraint is scleronomic if $\partial f_j/\partial t = 0$ (time-independent) and rheonomic if $t$ appears explicitly. Nonholonomic constraints take non-integrable differential form or inequalities (such as a particle resting on a sphere $r \ge R$ that can lift off).
+Uma restrição é escleronômica se $\partial f_j/\partial t = 0$ (independente do tempo) e reonômica se $t$ aparece explicitamente. Restrições não holonômicas assumem forma diferencial não integrável ou desigualdades (como uma partícula apoiada sobre uma esfera $r \ge R$ que pode se desprender).
 
-## Holonomic constraints and degree-of-freedom counting
+## Restrições holonômicas e contagem de graus de liberdade
 
-For $N$ particles in 3D joined by $m$ rigid massless rods of fixed lengths, each independent distance relation $\|\mathbf{r}_a - \mathbf{r}_b\|^2 = \ell_{ab}^2$ subtracts one degree of freedom. A rigid body of $N \ge 3$ non-collinear particles in 3D has exactly $n = 6$ degrees of freedom (three translational coordinates of one point plus three orientation angles), because fixing the mutual distances of three non-collinear points already fixes the entire body's rigid frame ($3(3) - 3 = 6$ and each additional particle adds 3 coordinates and 3 distance constraints).
+Para $N$ partículas em 3D unidas por $m$ hastes rígidas sem massa de comprimentos fixos, cada relação de distância independente $\|\mathbf{r}_a - \mathbf{r}_b\|^2 = \ell_{ab}^2$ subtrai um grau de liberdade. Um corpo rígido de $N \ge 3$ partículas não colineares em 3D tem exatamente $n = 6$ graus de liberdade (três coordenadas de translação de um ponto mais três ângulos de orientação), pois fixar as distâncias mútuas de três pontos não colineares já fixa todo o referencial rígido do corpo ($3(3) - 3 = 6$ e cada partícula adicional acrescenta 3 coordenadas e 3 restrições de distância).
 
-## Differentiating constraints for velocity and acceleration links
+## Derivar restrições para vínculos de velocidade e aceleração
 
-Differentiating a scleronomic constraint $f(\mathbf{r}_1, \dots, \mathbf{r}_N) = 0$ once with respect to time links the velocities and differentiating twice links the accelerations. For an inextensible rope of constant length $L$ wrapped over pulleys, writing $L$ as a linear combination of segment lengths,
+Derivar uma restrição escleronômica $f(\mathbf{r}_1, \dots, \mathbf{r}_N) = 0$ uma vez em relação ao tempo liga as velocidades, e derivar duas vezes liga as acelerações. Para uma corda inextensível de comprimento constante $L$ passando por polias, escrevendo $L$ como combinação linear dos comprimentos dos segmentos,
 $$c_1 x_1 + c_2 x_2 + \dots + c_k x_k = L_{\text{eff}},$$
-immediately yields $c_1 v_1 + c_2 v_2 + \dots + c_k v_k = 0$ and $c_1 a_1 + c_2 a_2 + \dots + c_k a_k = 0$.
+obtém-se imediatamente $c_1 v_1 + c_2 v_2 + \dots + c_k v_k = 0$ e $c_1 a_1 + c_2 a_2 + \dots + c_k a_k = 0$.
 
-## Rolling and velocity-level constraints
+## Restrições de rolamento e no nível da velocidade
 
-A wheel of radius $R$ rolling without slipping along a straight line has zero velocity at the instantaneous contact point, yielding the velocity constraint $v_{\text{cm}} = R\omega$ (and $a_{\text{cm}} = R\alpha$). In one dimension this integrates to the holonomic relation $x_{\text{cm}} - R\theta = \text{const}$, reducing a two-coordinate disk $(x, \theta)$ to $n = 1$ degree of freedom. By contrast, a sphere rolling without slipping on a flat plane has 5 configuration coordinates $(x, y, \text{three angles})$ and 2 non-integrable no-slip velocity constraints, giving a classic nonholonomic system.
+Uma roda de raio $R$ rolando sem deslizar ao longo de uma reta tem velocidade nula no ponto de contato instantâneo, o que fornece a restrição de velocidade $v_{\text{cm}} = R\omega$ (e $a_{\text{cm}} = R\alpha$). Em uma dimensão, isso se integra à relação holonômica $x_{\text{cm}} - R\theta = \text{const}$, reduzindo um disco de duas coordenadas $(x, \theta)$ a $n = 1$ grau de liberdade. Em contrapartida, uma esfera rolando sem deslizar sobre um plano horizontal tem 5 coordenadas de configuração $(x, y, \text{três ângulos})$ e 2 restrições de velocidade de não deslizamento não integráveis, resultando em um sistema não holonômico clássico.
 
-## Derivation
+## Dedução
 
-Consider a double-pulley hoist where a fixed-length rope of total length $L$ starts at a ceiling anchor, runs down around a movable pulley holding mass $B$ at depth $y_B$, goes up over a fixed pulley and connects to mass $A$ at depth $y_A$ (positive $y$ downward from the ceiling). Ignoring constant wrap lengths around pulley rims, the rope length satisfies
+Considere um guincho de polia dupla em que uma corda de comprimento total fixo $L$ parte de uma âncora no teto, desce contornando uma polia móvel que sustenta a massa $B$ a uma profundidade $y_B$, sobe por uma polia fixa e se conecta à massa $A$ a uma profundidade $y_A$ ($y$ positivo para baixo a partir do teto). Desprezando os comprimentos constantes de enrolamento em torno dos aros das polias, o comprimento da corda satisfaz
 $$y_A + 2y_B = L_{\text{eff}}.$$
-Because the rope is inextensible ($dL_{\text{eff}}/dt = 0$), differentiating once gives $\dot{y}_A + 2\dot{y}_B = 0 \implies v_A = -2v_B$. Differentiating a second time gives $\ddot{y}_A + 2\ddot{y}_B = 0 \implies a_A = -2a_B$. The kinematic mechanical advantage of 2 emerges purely from geometry, independent of masses or friction.
+Como a corda é inextensível ($dL_{\text{eff}}/dt = 0$), derivar uma vez dá $\dot{y}_A + 2\dot{y}_B = 0 \implies v_A = -2v_B$. Derivar uma segunda vez dá $\ddot{y}_A + 2\ddot{y}_B = 0 \implies a_A = -2a_B$. A vantagem mecânica cinemática de 2 surge puramente da geometria, independentemente das massas ou do atrito.
 
-## Worked example
+## Exemplo resolvido
 
-Consider $N = 4$ beads in 3D space, where bead 1 is pinned to a fixed sphere of radius $R$, beads 1 and 2 are joined by a rigid rod, beads 2 and 3 are joined by a rigid rod and beads 3 and 4 are joined by a rigid rod (an open chain with no closed triangles). Count the degrees of freedom. In addition, for a pulley system obeying $2y_1 + 3y_2 = L_{\text{eff}}$, find the acceleration $a_1$ when $a_2 = 4\text{ m/s}^2$.
+Considere $N = 4$ contas no espaço 3D, em que a conta 1 está fixada a uma esfera fixa de raio $R$, as contas 1 e 2 estão unidas por uma haste rígida, as contas 2 e 3 estão unidas por uma haste rígida e as contas 3 e 4 estão unidas por uma haste rígida (uma cadeia aberta sem triângulos fechados). Conte os graus de liberdade. Além disso, para um sistema de polias que obedece a $2y_1 + 3y_2 = L_{\text{eff}}$, encontre a aceleração $a_1$ quando $a_2 = 4\text{ m/s}^2$.
 
-For the beads, unconstrained 3D space provides $3N = 3(4) = 12$ coordinates. The sphere surface adds 1 independent constraint and the 3 non-redundant rods add 3 more, giving $m = 4$ independent holonomic constraints and $n = 12 - 4 = 8$ degrees of freedom. For the pulley rope, differentiating $2y_1 + 3y_2 = L_{\text{eff}}$ twice yields $2a_1 + 3a_2 = 0$, so
+Para as contas, o espaço 3D irrestrito fornece $3N = 3(4) = 12$ coordenadas. A superfície esférica acrescenta 1 restrição independente e as 3 hastes não redundantes acrescentam mais 3, resultando em $m = 4$ restrições holonômicas independentes e $n = 12 - 4 = 8$ graus de liberdade. Para a corda da polia, derivar $2y_1 + 3y_2 = L_{\text{eff}}$ duas vezes fornece $2a_1 + 3a_2 = 0$, logo
 $$a_1 = -\frac{3}{2}a_2 = -\frac{3}{2}(4\text{ m/s}^2) = -6\text{ m/s}^2.$$
-The negative sign means mass 1 accelerates upward at $6\text{ m/s}^2$ while mass 2 accelerates downward at $4\text{ m/s}^2$.
+O sinal negativo significa que a massa 1 acelera para cima a $6\text{ m/s}^2$ enquanto a massa 2 acelera para baixo a $4\text{ m/s}^2$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $m = 0$ (no constraints), $n = dN$ recovers free particles. If a redundant constraint is added (for instance a fourth rod whose length is already fixed by three rods in a rigid tetrahedron), the Jacobian rank does not increase and $n$ stays unchanged. Rope constraints break down immediately if the tension drops to zero and the rope goes slack, turning the equality $c_1 y_1 + c_2 y_2 = L_{\text{eff}}$ into an inequality $\le L_{\text{eff}}$.
+Quando $m = 0$ (sem restrições), $n = dN$ recupera partículas livres. Se uma restrição redundante é adicionada (por exemplo, uma quarta haste cujo comprimento já está fixado por três hastes em um tetraedro rígido), o posto da jacobiana não aumenta e $n$ permanece inalterado. As restrições de corda deixam de valer imediatamente se a tração cai a zero e a corda fica frouxa, transformando a igualdade $c_1 y_1 + c_2 y_2 = L_{\text{eff}}$ em uma desigualdade $\le L_{\text{eff}}$.
 
-### Common mistake
+### Erro comum
 
-Students often subtract the raw number of constraint equations without checking whether the equations are independent, or they count a collinear rod of three beads as having 6 degrees of freedom like a 3D rigid body. Three collinear particles have only 5 degrees of freedom because rotation around the rod axis does not move any point mass.
+Os estudantes frequentemente subtraem o número bruto de equações de restrição sem verificar se as equações são independentes, ou contam uma haste colinear de três contas como tendo 6 graus de liberdade, como um corpo rígido 3D. Três partículas colineares têm apenas 5 graus de liberdade, pois a rotação em torno do eixo da haste não move nenhuma massa pontual.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Acceleration in polar and cylindrical coordinates and Rank of a matrix. It directly supports Atwood machines and constrained dynamics and Generalized coordinates and virtual work.
+Esta aula se baseia em Aceleração em coordenadas polares e cilíndricas e Posto de uma matriz. Ela dá suporte direto a Máquinas de Atwood e dinâmica com restrições e Coordenadas generalizadas e trabalho virtual.

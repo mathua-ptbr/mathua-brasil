@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "Write the governing relation for holder's inequality",
-      "Substitute the given values in the the inequality step",
-      "Simplify and state the the inequality result"
+      "Escrever a relação que rege a desigualdade de Hölder",
+      "Substituir os valores dados na etapa da desigualdade",
+      "Simplificar e enunciar o resultado da desigualdade"
     ]
   },
   {
-    "label": "The equality case",
-    "section": "The equality case",
+    "label": "O caso de igualdade",
+    "section": "O caso de igualdade",
     "subgoals": [
-      "Write the governing relation for holder's inequality",
-      "Substitute the given values in the the equality case step",
-      "Simplify and state the the equality case result"
+      "Escrever a relação que rege a desigualdade de Hölder",
+      "Substituir os valores dados na etapa do caso de igualdade",
+      "Simplificar e enunciar o resultado do caso de igualdade"
     ]
   },
   {
-    "label": "Conjugate exponents",
-    "section": "Conjugate exponents",
+    "label": "Expoentes conjugados",
+    "section": "Expoentes conjugados",
     "subgoals": [
-      "Write the governing relation for holder's inequality",
-      "Substitute the given values in the conjugate exponents step",
-      "Simplify and state the conjugate exponents result"
+      "Escrever a relação que rege a desigualdade de Hölder",
+      "Substituir os valores dados na etapa dos expoentes conjugados",
+      "Simplificar e enunciar o resultado dos expoentes conjugados"
     ]
   }
 ]

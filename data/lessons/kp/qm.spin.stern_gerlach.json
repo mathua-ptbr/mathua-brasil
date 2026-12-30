@@ -1,29 +1,29 @@
 [
   {
-    "label": "Magnetic dipole force and spatial beam splitting",
-    "section": "Magnetic dipole force and spatial beam splitting",
+    "label": "Força do dipolo magnético e separação espacial do feixe",
+    "section": "Força de dipolo magnético e separação espacial do feixe",
     "subgoals": [
-      "Compute magnetic dipole force F_z = +/- mu_B (dB/dz) and beam exit deflection z = F_z L^2 / (2 M v^2)",
-      "Count the 2j + 1 discrete detector spots produced by atoms of arbitrary total angular momentum j",
-      "Calculate total transverse beam separation between spin-up and spin-down components at a downstream screen"
+      "Calcular a força do dipolo magnético F_z = +/- mu_B (dB/dz) e a deflexão do feixe na saída z = F_z L^2 / (2 M v^2)",
+      "Contar os 2j + 1 pontos discretos no detector produzidos por átomos de momento angular total j arbitrário",
+      "Calcular a separação transversal total do feixe entre as componentes spin para cima e spin para baixo em um anteparo a jusante"
     ]
   },
   {
-    "label": "Tilted-analyzer transmission law (cos^2(theta/2))",
-    "section": "Tilted-analyzer transmission law ($\\cos^2(\\theta/2)$)",
+    "label": "Lei de transmissão do analisador inclinado (cos^2(theta/2))",
+    "section": "Lei de transmissão do analisador inclinado ($\\cos^2(\\theta/2)$)",
     "subgoals": [
-      "Compute transmission probabilities cos^2(theta/2) and sin^2(theta/2) between two SG filters tilted by angle theta",
-      "Evaluate transition probability (1 + n_1 . n_2)/2 from arbitrary 3D analyzer unit vectors",
-      "Contrast spin-1/2 half-angle projection cos^2(theta/2) with optical polarization Malus law cos^2(theta)"
+      "Calcular as probabilidades de transmissão cos^2(theta/2) e sin^2(theta/2) entre dois filtros SG inclinados por um ângulo theta",
+      "Calcular a probabilidade de transição (1 + n_1 . n_2)/2 a partir de vetores unitários arbitrários do analisador em 3D",
+      "Contrastar a projeção de meio ângulo cos^2(theta/2) para spin 1/2 com a lei de Malus da polarização óptica cos^2(theta)"
     ]
   },
   {
-    "label": "Sequential Stern-Gerlach cascades",
-    "section": "Sequential Stern-Gerlach cascades",
+    "label": "Cascatas sequenciais de Stern-Gerlach",
+    "section": "Cascatas sequenciais de Stern-Gerlach",
     "subgoals": [
-      "Calculate cumulative beam survival fraction across a multi-stage sequence of tilted SG analyzers",
-      "Compute expected atom counts emerging from a 3-stage filter starting from an unpolarized or polarized source",
-      "Analyze quantum Zeno steering probability [cos^2(pi / (2N))]^N across N finely stepped analyzers"
+      "Calcular a fração de sobrevivência acumulada do feixe ao longo de uma sequência de múltiplos estágios de analisadores SG inclinados",
+      "Calcular as contagens esperadas de átomos que emergem de um filtro de 3 estágios partindo de uma fonte não polarizada ou polarizada",
+      "Analisar a probabilidade de direcionamento do efeito Zeno quântico [cos^2(pi / (2N))]^N ao longo de N analisadores finamente espaçados"
     ]
   }
 ]

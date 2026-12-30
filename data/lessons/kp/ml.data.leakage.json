@@ -1,29 +1,29 @@
 [
   {
-    "label": "Leakage",
-    "section": "Leakage",
+    "label": "Vazamento de dados",
+    "section": "Vazamento",
     "subgoals": [
-      "State the relation behind data leakage",
-      "Identify the data in leakage",
-      "Carry out the leakage step"
+      "Enunciar a relação por trás do vazamento de dados",
+      "Identificar os dados no vazamento de dados",
+      "Executar a etapa de vazamento de dados"
     ]
   },
   {
-    "label": "Contaminated features",
-    "section": "Contaminated features",
+    "label": "Atributos contaminados",
+    "section": "Atributos contaminados",
     "subgoals": [
-      "State the relation behind data leakage",
-      "Identify the data in contaminated features",
-      "Carry out the contaminated features step"
+      "Enunciar a relação por trás do vazamento de dados",
+      "Identificar os dados nos atributos contaminados",
+      "Executar a etapa de atributos contaminados"
     ]
   },
   {
-    "label": "Train-test separation",
-    "section": "Train-test separation",
+    "label": "Separação entre treino e teste",
+    "section": "Separação entre treino e teste",
     "subgoals": [
-      "State the relation behind data leakage",
-      "Identify the data in train-test separation",
-      "Carry out the train-test separation step"
+      "Enunciar a relação por trás do vazamento de dados",
+      "Identificar os dados na separação entre treino e teste",
+      "Executar a etapa de separação entre treino e teste"
     ]
   }
 ]

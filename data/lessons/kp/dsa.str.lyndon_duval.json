@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Lyndon words and Duval's factorization: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Palavras de Lyndon e fatoração de Duval: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Lyndon words and Duval's factorization",
-      "Identify the variables, constraints and hypotheses in Lyndon words and Duval's factorization",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para palavras de Lyndon e a fatoração de Duval",
+      "Identificar as variáveis, restrições e hipóteses em palavras de Lyndon e na fatoração de Duval",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Lyndon words and Duval's factorization: core result",
+    "label": "Resultado central",
+    "section": "Palavras de Lyndon e fatoração de Duval: resultado central",
     "subgoals": [
-      "Explain the central statement for Lyndon words and Duval's factorization in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para palavras de Lyndon e a fatoração de Duval em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Lyndon words and Duval's factorization: worked patterns",
+    "label": "Padrões trabalhados",
+    "section": "Palavras de Lyndon e fatoração de Duval: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Lyndon words and Duval's factorization",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para palavras de Lyndon e a fatoração de Duval",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Meeting every open set",
-    "section": "Meeting every open set",
+    "label": "Encontrar todo conjunto aberto",
+    "section": "Intersectando todo conjunto aberto",
     "subgoals": [
-      "Show every nonempty open set meets D",
-      "Relate density to the closure",
-      "Allow D to be open or closed"
+      "Mostrar que todo conjunto aberto não vazio intersecta D",
+      "Relacionar densidade ao fecho",
+      "Permitir que D seja aberto ou fechado"
     ]
   },
   {
-    "label": "Worked: the rationals are dense",
-    "section": "Worked: the rationals are dense",
+    "label": "Resolvido: os racionais são densos",
+    "section": "Resolvido: os racionais são densos",
     "subgoals": [
-      "Take an interval (a,b)",
-      "Place a rational between a and b",
-      "Conclude every interval meets Q"
+      "Tomar um intervalo (a,b)",
+      "Colocar um racional entre a e b",
+      "Concluir que todo intervalo intersecta Q"
     ]
   },
   {
-    "label": "Separable spaces",
-    "section": "Separable spaces",
+    "label": "Espaços separáveis",
+    "section": "Espaços separáveis",
     "subgoals": [
-      "Find a countable dense subset",
-      "Use rational coordinates in R^n",
-      "Contrast an uncountable discrete space"
+      "Encontrar um subconjunto denso enumerável",
+      "Usar coordenadas racionais em R^n",
+      "Contrastar com um espaço discreto não enumerável"
     ]
   }
 ]

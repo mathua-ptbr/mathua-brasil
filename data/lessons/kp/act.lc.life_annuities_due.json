@@ -1,29 +1,29 @@
 [
   {
-    "label": "Whole-life annuity-due present value",
-    "section": "Whole-life annuity-due present value",
+    "label": "Valor presente de renda vitalícia antecipada",
+    "section": "Valor presente da anuidade vitalícia antecipada",
     "subgoals": [
-      "Sum discounted survival probabilities to evaluate $\\ddot a_x$",
-      "Use the geometric closed form $1/(1-pv)$ under constant survival",
-      "Interpret why the issue payment makes the due annuity larger"
+      "Somar as probabilidades de sobrevivência descontadas para calcular $\\ddot a_x$",
+      "Usar a forma fechada geométrica $1/(1-pv)$ sob sobrevivência constante",
+      "Interpretar por que o pagamento na emissão torna a renda antecipada maior"
     ]
   },
   {
-    "label": "Annuity-immediate from annuity-due",
-    "section": "Annuity-immediate from annuity-due",
+    "label": "Renda postecipada a partir da renda antecipada",
+    "section": "Anuidade postecipada a partir da antecipada",
     "subgoals": [
-      "Derive $a_x=\\ddot a_x-1$ from payment timing",
-      "Compute $a_x=pv/(1-pv)$ for specified $p$ and $i$",
-      "Contrast annuity-due and annuity-immediate cash-flow timing"
+      "Deduzir $a_x=\\ddot a_x-1$ a partir do momento dos pagamentos",
+      "Calcular $a_x=pv/(1-pv)$ para $p$ e $i$ dados",
+      "Contrastar o momento dos fluxos de caixa da renda antecipada e da renda postecipada"
     ]
   },
   {
-    "label": "Temporary life annuity-due",
-    "section": "Temporary life annuity-due",
+    "label": "Renda vitalícia temporária antecipada",
+    "section": "Anuidade vitalícia temporária antecipada",
     "subgoals": [
-      "Truncate the due sum at $n$ payments to get $\\ddot a_{x:\\overline{n}|}$",
-      "Evaluate a temporary annuity-due for given $n,p,i$",
-      "Check convergence of the infinite annuity at $p=1$ and $i=0$"
+      "Truncar a soma antecipada em $n$ pagamentos para obter $\\ddot a_{x:\\overline{n}|}$",
+      "Calcular uma renda temporária antecipada para $n,p,i$ dados",
+      "Verificar a convergência da renda infinita em $p=1$ e $i=0$"
     ]
   }
 ]

@@ -1,19 +1,19 @@
 # Gradient boosting
 
-Gradient boosting builds an additive model by fitting each new tree to the residual of the current model.
+O gradient boosting constrói um modelo aditivo ajustando cada nova árvore ao resíduo do modelo atual.
 
-## Residuals
+## Resíduos
 
-The residual is the target minus the current prediction. A new weak learner is fitted to that residual. The residual measures the part of the target the current model has not explained.
+O resíduo é o valor-alvo menos a previsão atual. Um novo aprendiz fraco é ajustado a esse resíduo. O resíduo mede a parte do valor-alvo que o modelo atual não explicou.
 
-## Learning rate
+## Taxa de aprendizado
 
-The new tree is added with a learning rate. A rate of one half adds half of the fitted residual. A smaller rate takes a shorter step and usually needs more trees.
+A nova árvore é adicionada com uma taxa de aprendizado. Uma taxa de um meio adiciona metade do resíduo ajustado. Uma taxa menor dá um passo mais curto e geralmente precisa de mais árvores.
 
-## The additive model
+## O modelo aditivo
 
-After several trees the prediction is the base value plus the sum of the scaled tree outputs. The final prediction is therefore an additive combination. The order of the trees matters only through the residuals they fit.
+Após várias árvores, a previsão é o valor base mais a soma das saídas escalonadas das árvores. A previsão final é, portanto, uma combinação aditiva. A ordem das árvores importa apenas pelos resíduos que elas ajustam.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto.
 
-A complete answer names the relation, substitutes the quantities in the question and states the result in the language of the concept. Where a second computation is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui as quantidades da questão e enuncia o resultado na linguagem do conceito. Quando houver um segundo cálculo disponível, compare os dois resultados antes de prosseguir.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Skew-symmetric pairings and even dimension",
-    "section": "Skew-symmetric pairings and even dimension",
+    "label": "Emparelhamentos antissimétricos e dimensão par",
+    "section": "Emparelhamentos antissimétricos e dimensão par",
     "subgoals": [
-      "Evaluate the canonical symplectic two-form on pairs of phase-space tangent vectors",
-      "Verify skew-symmetry and nondegeneracy of a two-form matrix using its determinant",
-      "Determine phase-space dimension from configuration degrees of freedom"
+      "Calcular a forma simplética canônica em pares de vetores tangentes do espaço de fase",
+      "Verificar a antissimetria e a não degenerescência da matriz de uma 2-forma usando seu determinante",
+      "Determinar a dimensão do espaço de fase a partir dos graus de liberdade de configuração"
     ]
   },
   {
-    "label": "Closedness and the cotangent bundle prototype",
-    "section": "Closedness and the cotangent bundle prototype",
+    "label": "Fechamento e o protótipo do fibrado cotangente",
+    "section": "Fechamento e o protótipo do fibrado cotangente",
     "subgoals": [
-      "Compute the exterior derivative of a two-form to test closedness",
-      "Derive the canonical symplectic form on a cotangent bundle from the tautological one-form",
-      "Track the symplectic sign convention between dq wedge dp and dp wedge dq"
+      "Calcular a derivada exterior de uma 2-forma para testar o fechamento",
+      "Deduzir a forma simplética canônica em um fibrado cotangente a partir da 1-forma tautológica",
+      "Acompanhar a convenção de sinal simplética entre dq cunha dp e dp cunha dq"
     ]
   },
   {
-    "label": "Symplectic linear algebra and volume forms",
-    "section": "Symplectic linear algebra and volume forms",
+    "label": "Álgebra linear simplética e formas de volume",
+    "section": "Álgebra linear simplética e formas de volume",
     "subgoals": [
-      "Construct a symplectic basis from a nondegenerate skew-symmetric form",
-      "Compute the Liouville volume form from the n-th exterior power of omega",
-      "Use de Rham cohomology obstruction to rule out symplectic structures on compact manifolds"
+      "Construir uma base simplética a partir de uma forma antissimétrica não degenerada",
+      "Calcular a forma de volume de Liouville a partir da n-ésima potência exterior de omega",
+      "Usar a obstrução da cohomologia de de Rham para descartar estruturas simpléticas em variedades compactas"
     ]
   }
 ]

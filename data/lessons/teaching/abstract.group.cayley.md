@@ -1,29 +1,29 @@
-# Cayley's theorem
+# Teorema de Cayley
 
-## Left Multiplication
+## Multiplicação à Esquerda
 
-Let a group act on itself by left multiplication. Each group element sends another element to a product.
+Seja um grupo agindo sobre si mesmo por multiplicação à esquerda. Cada elemento do grupo envia outro elemento a um produto.
 
-The action is faithful because only the identity fixes every element.
+A ação é fiel porque apenas a identidade fixa todos os elementos.
 
-This construction turns an abstract group into a set of permutations.
+Essa construção transforma um grupo abstrato em um conjunto de permutações.
 
-## The Symmetric Group
+## O Grupo Simétrico
 
-If the group has n elements, the permutations act on n symbols.
+Se o grupo tem n elementos, as permutações agem sobre n símbolos.
 
-The image is therefore a subgroup of the symmetric group on n symbols.
+A imagem é, portanto, um subgrupo do grupo simétrico sobre n símbolos.
 
-The degree of the representation is the order of the group.
+O grau da representação é a ordem do grupo.
 
-## What the Theorem Says
+## O que o Teorema Afirma
 
-Cayley's theorem gives an embedding, not a classification.
+O teorema de Cayley fornece um mergulho, não uma classificação.
 
-It shows that permutation groups are universal examples of groups.
+Ele mostra que os grupos de permutações são exemplos universais de grupos.
 
-Questions usually ask for the ambient symmetric group or the size of the image.
+As questões geralmente pedem o grupo simétrico ambiente ou o tamanho da imagem.
 
-To answer a question about Cayley's theorem, first identify the group order and then name the symmetric group on that many symbols. The image size equals the group order, so no further calculation is needed for the embedding itself.
+Para responder a uma questão sobre o teorema de Cayley, primeiro identifique a ordem do grupo e depois nomeie o grupo simétrico sobre essa quantidade de símbolos. O tamanho da imagem é igual à ordem do grupo, então nenhum cálculo adicional é necessário para o mergulho em si.
 
-Because the action is by left multiplication, every nonidentity element moves the identity to a different point. That single observation proves the representation is faithful and completes the embedding argument.
+Como a ação é por multiplicação à esquerda, todo elemento diferente da identidade leva a identidade a um ponto diferente. Essa única observação prova que a representação é fiel e completa o argumento do mergulho.

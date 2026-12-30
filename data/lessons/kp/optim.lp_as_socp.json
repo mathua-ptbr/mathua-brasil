@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slack in the cone",
-    "section": "A linear program in conic form",
+    "label": "Folga no cone",
+    "section": "Um programa linear na forma cônica",
     "subgoals": [
-      "Split each free variable into two nonnegative parts",
-      "Write each slack as a cone entry",
-      "Count the entries the cone needs"
+      "Dividir cada variável livre em duas partes não negativas",
+      "Escrever cada folga como uma entrada do cone",
+      "Contar as entradas que o cone precisa"
     ]
   },
   {
-    "label": "Scalar membership",
-    "section": "The scalar cone",
+    "label": "Pertencimento escalar",
+    "section": "O cone escalar",
     "subgoals": [
-      "Compare the scalar with the norm of the empty tail",
-      "Check the sign of the scalar",
-      "Decide whether the point is in the cone"
+      "Comparar o escalar com a norma da cauda vazia",
+      "Verificar o sinal do escalar",
+      "Decidir se o ponto pertence ao cone"
     ]
   },
   {
-    "label": "Reformulation size",
-    "section": "What the reformulation buys",
+    "label": "Tamanho da reformulação",
+    "section": "O que a reformulação traz",
     "subgoals": [
-      "Count original constraints",
-      "Add one slack per inequality",
-      "Report the cone dimension"
+      "Contar as restrições originais",
+      "Adicionar uma folga por inequação",
+      "Informar a dimensão do cone"
     ]
   }
 ]

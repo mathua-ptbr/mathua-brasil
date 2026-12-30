@@ -1,19 +1,19 @@
-# Linearisation at a fixed point
+# Linearização em um ponto fixo
 
-Near a fixed point the dynamics is approximated by the Jacobian matrix. The trace and determinant of that matrix classify the linear phase portrait without solving the system.
+Perto de um ponto fixo, a dinâmica é aproximada pela matriz jacobiana. O traço e o determinante dessa matriz classificam o retrato de fase linear sem resolver o sistema.
 
-## The Jacobian
+## A matriz jacobiana
 
-The Jacobian collects the first derivatives of the field at the fixed point. A small perturbation then evolves according to the linear system whose matrix is that Jacobian, to first order in the perturbation.
+A matriz jacobiana reúne as derivadas primeiras do campo no ponto fixo. Uma pequena perturbação então evolui de acordo com o sistema linear cuja matriz é essa jacobiana, até a primeira ordem na perturbação.
 
-## Trace and determinant
+## Traço e determinante
 
-The eigenvalues solve a quadratic whose coefficients are the trace and the determinant. A negative determinant gives a saddle, and a positive determinant splits into nodes and spirals according to the discriminant.
+Os autovalores resolvem uma equação quadrática cujos coeficientes são o traço e o determinante. Um determinante negativo dá uma sela, e um determinante positivo se divide em nós e focos (espirais) de acordo com o discriminante.
 
-## When the approximation is valid
+## Quando a aproximação é válida
 
-The linear picture is faithful when no eigenvalue has zero real part. Such a fixed point is called hyperbolic, and the next concept records the theorem that justifies the approximation.
+O retrato linear é fiel quando nenhum autovalor tem parte real nula. Tal ponto fixo é chamado de hiperbólico, e o próximo conceito registra o teorema que justifica a aproximação.
 
-To check your understanding, differentiate both components, compute the trace and compute the eigenvalues.
+Para verificar sua compreensão, derive ambas as componentes, calcule o traço e calcule os autovalores.
 
-The trace and determinant are usually easier to compute than the eigenvalues, and they already give the qualitative portrait.
+O traço e o determinante costumam ser mais fáceis de calcular do que os autovalores, e já fornecem o retrato qualitativo.

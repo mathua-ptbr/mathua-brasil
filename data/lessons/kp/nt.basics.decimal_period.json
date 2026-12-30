@@ -1,29 +1,29 @@
 [
   {
-    "label": "The period as an order",
-    "section": "The period as an order",
+    "label": "O período como ordem",
+    "section": "O período como uma ordem",
     "subgoals": [
-      "State the governing relation for repeating decimal periods",
-      "Identify the quantities in the the period as an order step",
-      "Carry out the the period as an order computation"
+      "Enunciar a relação que rege os períodos das dízimas periódicas",
+      "Identificar as quantidades na etapa do período como ordem",
+      "Executar o cálculo do período como ordem"
     ]
   },
   {
-    "label": "Reducing the fraction",
-    "section": "Reducing the fraction",
+    "label": "Reduzir a fração",
+    "section": "Reduzindo a fração",
     "subgoals": [
-      "State the governing relation for repeating decimal periods",
-      "Identify the quantities in the reducing the fraction step",
-      "Carry out the reducing the fraction computation"
+      "Enunciar a relação que rege os períodos das dízimas periódicas",
+      "Identificar as quantidades na etapa de reduzir a fração",
+      "Executar o cálculo de reduzir a fração"
     ]
   },
   {
-    "label": "Removing terminating factors",
-    "section": "Removing terminating factors",
+    "label": "Remover fatores que geram decimais exatos",
+    "section": "Removendo fatores que geram decimais exatos",
     "subgoals": [
-      "State the governing relation for repeating decimal periods",
-      "Identify the quantities in the removing terminating factors step",
-      "Carry out the removing terminating factors computation"
+      "Enunciar a relação que rege os períodos das dízimas periódicas",
+      "Identificar as quantidades na etapa de remover fatores que geram decimais exatos",
+      "Executar o cálculo de remover fatores que geram decimais exatos"
     ]
   }
 ]

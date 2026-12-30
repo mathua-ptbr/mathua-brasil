@@ -1,21 +1,21 @@
-# Stochastic averaging
+# Média estocástica
 
-Averaging the iterates of a stochastic method reduces the variance of the final estimate without changing the steps.
+Fazer a média das iteradas de um método estocástico reduz a variância da estimativa final sem alterar os passos.
 
-## The average
+## A média
 
-The returned point is the mean of the iterates rather than the last iterate. The mean cancels part of the noise that the last point carries.
+O ponto retornado é a média das iteradas, e não a última iterada. A média cancela parte do ruído que o último ponto carrega.
 
-## Variance
+## Variância
 
-Averaging many roughly independent iterates divides their variance by the count. The benefit is largest when the steps are small and the iterates are close.
+Fazer a média de muitas iteradas aproximadamente independentes divide sua variância pela contagem. O benefício é maior quando os passos são pequenos e as iteradas estão próximas.
 
-## Weighting
+## Ponderação
 
-A uniform average treats every iterate equally. A weighted average can favour later iterates when the early ones are far from the solution.
+Uma média uniforme trata cada iterada igualmente. Uma média ponderada pode favorecer as iteradas posteriores quando as iniciais estão longe da solução.
 
-To check your understanding, average two iterates, divide the variance and choose weights.
+Para verificar seu entendimento, faça a média de duas iteradas, divida a variância e escolha os pesos.
 
-Averaging is the cheapest variance reduction available once the iterates exist.
+Fazer a média é a redução de variância mais barata disponível uma vez que as iteradas existem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

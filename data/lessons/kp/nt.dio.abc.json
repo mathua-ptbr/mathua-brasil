@@ -1,29 +1,29 @@
 [
   {
-    "label": "The radical",
-    "section": "The radical",
+    "label": "O radical",
+    "section": "O radical",
     "subgoals": [
-      "Factor each part",
-      "Drop multiplicities",
-      "Multiply the distinct primes"
+      "Fatorar cada parte",
+      "Descartar as multiplicidades",
+      "Multiplicar os primos distintos"
     ]
   },
   {
-    "label": "The quality",
-    "section": "The quality",
+    "label": "A qualidade",
+    "section": "A qualidade",
     "subgoals": [
-      "Take logarithms",
-      "Compare c with the radical",
-      "Identify exceptional triples"
+      "Tomar logaritmos",
+      "Comparar c com o radical",
+      "Identificar ternos excepcionais"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "State a consequence",
-      "Connect to Fermat",
-      "Explain finiteness"
+      "Enunciar uma consequência",
+      "Conectar com Fermat",
+      "Explicar a finitude"
     ]
   }
 ]

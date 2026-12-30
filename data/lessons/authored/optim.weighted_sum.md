@@ -1,21 +1,21 @@
-# Weighted-sum scalarisation
+# Escalarização por soma ponderada
 
-A weighted sum turns several objectives into one by giving each a weight. Minimising the sum returns a point on the front.
+Uma soma ponderada transforma vários objetivos em um só, atribuindo um peso a cada um. Minimizar a soma retorna um ponto na fronteira.
 
-## The scalarisation
+## A escalarização
 
-The combined objective is the sum of each weight times its objective. Minimising it for positive weights returns a Pareto optimal point.
+O objetivo combinado é a soma de cada peso multiplicado pelo seu objetivo. Minimizá-lo para pesos positivos retorna um ponto Pareto ótimo.
 
-## Supported points
+## Pontos suportados
 
-Every weighted-sum optimum is Pareto optimal, but not every Pareto point is the optimum of any weighted sum. Points hidden in a nonconvex part of the front are unsupported.
+Todo ótimo de soma ponderada é Pareto ótimo, mas nem todo ponto Pareto é o ótimo de alguma soma ponderada. Pontos escondidos em uma parte não convexa da fronteira são não suportados.
 
-## Weights and trade-offs
+## Pesos e trade-offs
 
-Along a smooth front the ratio of two weights equals the negative slope between the objectives. Weights therefore encode a local exchange rate.
+Ao longo de uma fronteira suave, a razão entre dois pesos é igual ao negativo da inclinação entre os objetivos. Os pesos, portanto, codificam uma taxa de troca local.
 
-To check your understanding, form a weighted sum, recognise a supported point and read a slope.
+Para verificar seu entendimento, forme uma soma ponderada, reconheça um ponto suportado e leia uma inclinação.
 
-A weighted sum is simple and fast, and it cannot see the nonconvex part of a front.
+Uma soma ponderada é simples e rápida, e não consegue enxergar a parte não convexa de uma fronteira.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

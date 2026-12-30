@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three kinds",
-    "section": "The three kinds",
+    "label": "Os três tipos",
+    "section": "Os três tipos",
     "subgoals": [
-      "Check whether the two-sided limit exists",
-      "Compare the one-sided limits",
-      "Name the kind from the failure"
+      "Verificar se o limite bilateral existe",
+      "Comparar os limites laterais",
+      "Nomear o tipo a partir da falha"
     ]
   },
   {
-    "label": "Removable and jump examples",
-    "section": "Removable and jump examples",
+    "label": "Exemplos removível e de salto",
+    "section": "Exemplos de removível e de salto",
     "subgoals": [
-      "Locate the limit and the value",
-      "Reconstruct a removable gap",
-      "Show a jump cannot be repaired"
+      "Localizar o limite e o valor",
+      "Reconstruir uma lacuna removível",
+      "Mostrar que um salto não pode ser reparado"
     ]
   },
   {
-    "label": "Points at infinity and oscillation",
-    "section": "Points at infinity and oscillation",
+    "label": "Pontos no infinito e oscilação",
+    "section": "Pontos no infinito e oscilação",
     "subgoals": [
-      "Send the function to infinity at the point",
-      "Let the values oscillate without a limit",
-      "Contrast with the monotone case"
+      "Levar a função ao infinito no ponto",
+      "Deixar os valores oscilarem sem limite",
+      "Contrastar com o caso monótono"
     ]
   }
 ]

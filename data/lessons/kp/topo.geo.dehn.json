@@ -1,29 +1,29 @@
 [
   {
-    "label": "The line",
-    "section": "The line",
+    "label": "A reta",
+    "section": "A reta",
     "subgoals": [
-      "Read the exponent",
-      "Check a loop on a line",
-      "Compare with the plane"
+      "Ler o expoente",
+      "Verificar um laço em uma reta",
+      "Comparar com o plano"
     ]
   },
   {
-    "label": "The plane",
-    "section": "The plane",
+    "label": "O plano",
+    "section": "O plano",
     "subgoals": [
-      "Read the exponent",
-      "Compare area with perimeter",
-      "Check the square"
+      "Ler o expoente",
+      "Comparar área com perímetro",
+      "Verificar o quadrado"
     ]
   },
   {
-    "label": "Hyperbolic groups",
-    "section": "Hyperbolic groups",
+    "label": "Grupos hiperbólicos",
+    "section": "Grupos hiperbólicos",
     "subgoals": [
-      "Read the exponent",
-      "Use thin triangles",
-      "Compare with the plane"
+      "Ler o expoente",
+      "Usar triângulos finos",
+      "Comparar com o plano"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Karush-Kuhn-Tucker conditions
+# Condições de Karush-Kuhn-Tucker
 
-The KKT conditions extend the Lagrange multiplier rule to inequality constraints. They combine stationarity of the Lagrangian, primal feasibility, dual feasibility and complementary slackness. For a convex problem satisfying a qualification they are sufficient as well as necessary.
+As condições de KKT estendem a regra dos multiplicadores de Lagrange para restrições de desigualdade. Elas combinam a estacionariedade da lagrangiana, a viabilidade primal, a viabilidade dual e a folga complementar. Para um problema convexo que satisfaz uma qualificação, elas são suficientes além de necessárias.
 
-## Testing a KKT point
+## Testando um ponto de KKT
 
-Check four things: the gradient of the Lagrangian vanishes, every constraint holds, every inequality multiplier is non-negative, and each slack times its multiplier is zero. A failure in any one disqualifies the point. The order of the checks matters only for readability, not for the conclusion.
+Verifique quatro coisas: o gradiente da lagrangiana se anula, toda restrição é satisfeita, todo multiplicador de desigualdade é não negativo, e cada folga multiplicada pelo seu multiplicador é zero. Uma falha em qualquer uma delas desqualifica o ponto. A ordem das verificações importa apenas para a legibilidade, não para a conclusão.
 
-## Solving a small system
+## Resolvendo um pequeno sistema
 
-Assume an active set, set the inactive multipliers to zero, solve the stationarity equations together with the active constraints, then verify the signs and the inactive feasibility. If a multiplier has the wrong sign, the assumed active set is wrong and another must be tried. For small problems this enumeration is practical.
+Suponha um conjunto ativo, iguale a zero os multiplicadores inativos, resolva as equações de estacionariedade junto com as restrições ativas, depois verifique os sinais e a viabilidade dos inativos. Se um multiplicador tiver o sinal errado, o conjunto ativo suposto está errado e outro deve ser testado. Para problemas pequenos, essa enumeração é prática.
 
-## Identifying a missing condition
+## Identificando uma condição ausente
 
-A candidate that satisfies stationarity and feasibility but not the multiplier signs is not a KKT point. The missing condition is almost always dual feasibility or complementary slackness. Naming which one fails is more useful than reporting a generic failure.
+Um candidato que satisfaz a estacionariedade e a viabilidade, mas não os sinais dos multiplicadores, não é um ponto de KKT. A condição ausente é quase sempre a viabilidade dual ou a folga complementar. Nomear qual delas falha é mais útil do que relatar uma falha genérica.
 
-KKT is the standard optimality certificate for constrained problems. It unifies equality and inequality constraints and gives the multipliers that sensitivity analysis reads.
+KKT é o certificado de otimalidade padrão para problemas com restrições. Ele unifica restrições de igualdade e de desigualdade e fornece os multiplicadores que a análise de sensibilidade lê.

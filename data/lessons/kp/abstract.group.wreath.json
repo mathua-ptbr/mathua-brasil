@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order of a wreath product",
-    "section": "Order of a wreath product",
+    "label": "Ordem de um produto entrelaçado",
+    "section": "Ordem de um produto coroa",
     "subgoals": [
-      "State the relation behind wreath products",
-      "Identify the data in order of a wreath product",
-      "Carry out the order of a wreath product step"
+      "Enunciar a relação por trás dos produtos entrelaçados",
+      "Identificar os dados na ordem de um produto entrelaçado",
+      "Executar o passo da ordem de um produto entrelaçado"
     ]
   },
   {
-    "label": "Size of the base group",
-    "section": "Size of the base group",
+    "label": "Tamanho do grupo base",
+    "section": "Tamanho do grupo base",
     "subgoals": [
-      "State the relation behind wreath products",
-      "Identify the data in size of the base group",
-      "Carry out the size of the base group step"
+      "Enunciar a relação por trás dos produtos entrelaçados",
+      "Identificar os dados no tamanho do grupo base",
+      "Executar o passo do tamanho do grupo base"
     ]
   },
   {
-    "label": "Permutation action on coordinates",
-    "section": "Permutation action on coordinates",
+    "label": "Ação de permutação sobre as coordenadas",
+    "section": "Ação de permutação sobre as coordenadas",
     "subgoals": [
-      "State the relation behind wreath products",
-      "Identify the data in permutation action on coordinates",
-      "Carry out the permutation action on coordinates step"
+      "Enunciar a relação por trás dos produtos entrelaçados",
+      "Identificar os dados na ação de permutação sobre as coordenadas",
+      "Executar o passo da ação de permutação sobre as coordenadas"
     ]
   }
 ]

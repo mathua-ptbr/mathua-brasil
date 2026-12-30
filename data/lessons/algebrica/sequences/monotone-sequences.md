@@ -1,108 +1,108 @@
-> Content sourced from [Algebrica](https://algebrica.org/monotone-sequences/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/monotone-sequences/), CC BY-NC 4.0
 
-## Definition
+## Definição
 
-1.A [sequence](<../sequences/>) of real numbers may exhibit a particularly regular pattern of growth or decay: each term may be consistently larger than the previous one, or consistently smaller. Sequences with this property are called monotone. Let $\\{a_n\\}_{n \in \mathbb{N}}$ be a sequence of real numbers. The sequence is said to be monotonically increasing if the following condition holds for every index:
+1.Uma [sequência](<../sequences/>) de números reais pode exibir um padrão particularmente regular de crescimento ou decaimento: cada termo pode ser consistentemente maior que o anterior, ou consistentemente menor. Sequências com essa propriedade são chamadas de monótonas. Seja $\\{a_n\\}_{n \in \mathbb{N}}$ uma sequência de números reais. A sequência é dita monotonicamente crescente se a seguinte condição vale para todo índice:
 
 $$ a_n \leq a_{n+1} \quad \forall n \in \mathbb{N} $$
 
-2.If the inequality is strict, the sequence is called strictly increasing. Similarly, the sequence is monotonically decreasing if the reverse holds for every index:
+2.Se a desigualdade for estrita, a sequência é chamada de estritamente crescente. De modo análogo, a sequência é monotonicamente decrescente se o inverso valer para todo índice:
 
 $$ a_n \geq a_{n+1} \quad \forall n \in \mathbb{N} $$
 
-3.and strictly decreasing if $a_n > a_{n+1}$ for all $n$. A sequence is called monotone if it is either monotonically increasing or monotonically decreasing.
+3.e estritamente decrescente se $a_n > a_{n+1}$ para todo $n$. Uma sequência é chamada de monótona se for monotonicamente crescente ou monotonicamente decrescente.
 
-4.A constant sequence, in which every term equals the same value, satisfies both $a_n \leq a_{n+1}$ and $a_n \geq a_{n+1}$ for all $n$, and is therefore both increasing and decreasing under the non-strict definition. It is, however, neither strictly increasing nor strictly decreasing, since the condition $a_n = a_{n+1}$ holds throughout.
+4.Uma sequência constante, na qual todo termo é igual ao mesmo valor, satisfaz tanto $a_n \leq a_{n+1}$ quanto $a_n \geq a_{n+1}$ para todo $n$, e é, portanto, tanto crescente quanto decrescente sob a definição não estrita. Ela não é, no entanto, nem estritamente crescente nem estritamente decrescente, já que a condição $a_n = a_{n+1}$ vale ao longo de toda a sequência.
 
-## The monotone convergence theorem
+## O teorema da convergência monótona
 
-5.The importance of monotone sequences lies in the following result, which gives a complete characterization of their convergence. A monotone sequence of [real numbers](<../properties-of-real-numbers/>) converges if and only if it is bounded. Moreover, if $\\{a_n\\}$ is monotonically increasing and bounded above, then its [limit](<../limits/>) equals the supremum of its range.
+5.A importância das sequências monótonas reside no resultado a seguir, que fornece uma caracterização completa de sua convergência. Uma sequência monótona de [números reais](<../properties-of-real-numbers/>) converge se e somente se é limitada. Além disso, se $\\{a_n\\}$ é monotonicamente crescente e limitada superiormente, então seu [limite](<../limits/>) é igual ao supremo de sua imagem.
 
 $$ \lim_{n \to \infty} a_n = \sup\\\\{a_n : n \in \mathbb{N}\\\\} $$
 
-6.Analogously, if $\\{a_n\\}$ is monotonically decreasing and bounded below, then its limit equals the infimum of its range.
+6.De modo análogo, se $\\{a_n\\}$ é monotonicamente decrescente e limitada inferiormente, então seu limite é igual ao ínfimo de sua imagem.
 
 $$ \lim_{n \to \infty} a_n = \inf\\\\{a_n : n \in \mathbb{N}\\\\} $$
 
-7.The proof of the increasing case runs as follows. Let $L = \sup\\{a_n : n \in \mathbb{N}\\}$, which exists as a finite real number because the sequence is bounded above. Let $\varepsilon > 0$.
+7.A demonstração do caso crescente é a seguinte. Seja $L = \sup\\{a_n : n \in \mathbb{N}\\}$, que existe como número real finito porque a sequência é limitada superiormente. Seja $\varepsilon > 0$.
 
-8.Since $L$ is the least upper bound, the value $L - \varepsilon$ is not an upper bound for the sequence, and there exists therefore an index $N$ such that $a_N > L - \varepsilon$.
+8.Como $L$ é a menor cota superior, o valor $L - \varepsilon$ não é uma cota superior para a sequência, e existe, portanto, um índice $N$ tal que $a_N > L - \varepsilon$.
 
-9.Because the sequence is increasing, every subsequent term satisfies $a_n \geq a_N > L - \varepsilon$ for all $n \geq N$. Since $L$ is an upper bound, we also have $a_n \leq L < L + \varepsilon$ for all $n$.
+9.Como a sequência é crescente, todo termo subsequente satisfaz $a_n \geq a_N > L - \varepsilon$ para todo $n \geq N$. Como $L$ é uma cota superior, temos também $a_n \leq L < L + \varepsilon$ para todo $n$.
 
-10.Combining these two inequalities gives $|a_n - L| < \varepsilon \forall n \geq N$, which is exactly the definition of convergence to $L$.
+10.Combinando essas duas desigualdades, obtemos $|a_n - L| < \varepsilon \forall n \geq N$, que é exatamente a definição de convergência para $L$.
 
 > 11.
 > 
-> The theorem connects convergence directly to the [supremum and infimum](<../supremum-and-infimum/>) of the sequence, showing that monotone sequences always converge to a boundary value of their range when they are bounded, and diverge to infinity when they are not.
+> O teorema conecta a convergência diretamente ao [supremo e ao ínfimo](<../supremum-and-infimum/>) da sequência, mostrando que sequências monótonas sempre convergem para um valor de fronteira de sua imagem quando são limitadas, e divergem para o infinito quando não são.
 
-## Example
+## Exemplo
 
-12.Consider the sequence defined by the following expression:
+12.Considere a sequência definida pela seguinte expressão:
 
 $$ a_n = 1 - \frac{1}{n} $$
 
-13.Each term satisfies $a_n < a_{n+1}$, since subtracting a smaller quantity from 1 yields a larger result as $n$ increases. The sequence is therefore strictly increasing. It is also bounded above by 1, since $a_n < 1$ for every finite $n$. By the monotone convergence theorem, the sequence converges, and its limit equals the supremum of its range.
+13.Cada termo satisfaz $a_n < a_{n+1}$, pois subtrair uma quantidade menor de 1 produz um resultado maior à medida que $n$ aumenta. A sequência é, portanto, estritamente crescente. Ela também é limitada superiormente por 1, já que $a_n < 1$ para todo $n$ finito. Pelo teorema da convergência monótona, a sequência converge, e seu limite é igual ao supremo de sua imagem.
 
 $$ \lim_{n \to \infty} \left(1 - \frac{1}{n}\right) = 1 $$
 
 
-14.As a second example, consider the sequence defined recursively as follows:
+14.Como segundo exemplo, considere a sequência definida recursivamente da seguinte forma:
 
 $$ a_1 = 2, \qquad a_{n+1} = \frac{a_n}{2} + \frac{1}{a_n} $$
 
-15.To show that the sequence is decreasing, we examine the sign of $a_{n+1} - a_n$.
+15.Para mostrar que a sequência é decrescente, examinamos o sinal de $a_{n+1} - a_n$.
 
 $$ a_{n+1} - a_n = \frac{a_n}{2} + \frac{1}{a_n} - a_n = \frac{1}{a_n} - \frac{a_n}{2} = \frac{2 - a_n^2}{2a_n} $$
 
-16.This expression is negative whenever $a_n > \sqrt{2}$, which we now show holds for all $n \geq 1$. By the AM-GM inequality applied to $\frac{a_n}{2}$ and $\frac{1}{a_n}$, we have the following:
+16.Essa expressão é negativa sempre que $a_n > \sqrt{2}$, o que agora mostramos valer para todo $n \geq 1$. Pela desigualdade AM-GM aplicada a $\frac{a_n}{2}$ e $\frac{1}{a_n}$, temos o seguinte:
 
 $$ a_{n+1} = \frac{a_n}{2} + \frac{1}{a_n} \geq 2\sqrt{\frac{a_n}{2} \cdot \frac{1}{a_n}} = 2 \cdot \frac{1}{\sqrt{2}} = \sqrt{2} $$
 
-17.Since $a_1 = 2 > \sqrt{2}$, and each term satisfies $a_{n+1} \geq \sqrt{2}$, the sequence is bounded below by $\sqrt{2}$ and strictly decreasing. The monotone convergence theorem therefore guarantees that it converges to some limit $L \geq \sqrt{2}$.
+17.Como $a_1 = 2 > \sqrt{2}$, e cada termo satisfaz $a_{n+1} \geq \sqrt{2}$, a sequência é limitada inferiormente por $\sqrt{2}$ e estritamente decrescente. O teorema da convergência monótona garante, portanto, que ela converge para algum limite $L \geq \sqrt{2}$.
 
-18.To identify $L$, we pass to the limit in the recursive relation. Since $a_{n+1} \to L$ and $a_n \to L$, we obtain the equation:
+18.Para identificar $L$, passamos ao limite na relação recursiva. Como $a_{n+1} \to L$ e $a_n \to L$, obtemos a equação:
 
 $$L = \frac{L}{2} + \frac{1}{L}$$
 
-19.which simplifies to $L^2 = 2$. Given that $L \geq \sqrt{2} > 0$, we conclude that $L = \sqrt{2}$. This example illustrates how the monotone convergence theorem can be used to establish convergence and locate the limit of a recursively defined sequence, even when no closed-form expression for the general term is available.
+19.que se simplifica para $L^2 = 2$. Dado que $L \geq \sqrt{2} > 0$, concluímos que $L = \sqrt{2}$. Este exemplo ilustra como o teorema da convergência monótona pode ser usado para estabelecer a convergência e localizar o limite de uma sequência definida recursivamente, mesmo quando não há uma expressão de forma fechada disponível para o termo geral.
 
-## Unbounded monotone sequences
+## Sequências monótonas ilimitadas
 
-20.If a monotone sequence is not bounded, the monotone convergence theorem implies that it cannot converge to any finite limit. This is not merely a failure of the theorem: it is a precise statement about the behavior of the sequence. An increasing sequence that is unbounded above has terms that eventually exceed any fixed real number, no matter how large, and the sequence therefore diverges to $+\infty$. Symmetrically, a decreasing sequence that is unbounded below diverges to $-\infty$.
+20.Se uma sequência monótona não é limitada, o teorema da convergência monótona implica que ela não pode convergir para nenhum limite finito. Isso não é meramente uma falha do teorema: é uma afirmação precisa sobre o comportamento da sequência. Uma sequência crescente que é ilimitada superiormente tem termos que eventualmente excedem qualquer número real fixado, por maior que seja, e a sequência, portanto, diverge para $+\infty$. De modo simétrico, uma sequência decrescente que é ilimitada inferiormente diverge para $-\infty$.
 
-21.The sequence $a_n = n$ is the simplest example of the former case. It is strictly increasing and has no upper bound, so it diverges to $+\infty$. A less immediate example is the sequence of partial sums of the harmonic series, defined by the following expression:
+21.A sequência $a_n = n$ é o exemplo mais simples do primeiro caso. Ela é estritamente crescente e não tem cota superior, logo diverge para $+\infty$. Um exemplo menos imediato é a sequência das somas parciais da série harmônica, definida pela seguinte expressão:
 
 $$ s_n = \sum_{k=1}^{n} \frac{1}{k} = 1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n} $$
 
-22.This sequence is strictly increasing, since each new term adds a positive quantity. Whether it is bounded above is a non-trivial question, and the answer is negative: the harmonic series diverges, so $s_n \to +\infty$.
+22.Essa sequência é estritamente crescente, pois cada novo termo adiciona uma quantidade positiva. Se ela é limitada superiormente é uma questão não trivial, e a resposta é negativa: a série harmônica diverge, logo $s_n \to +\infty$.
 
-23.The divergence is slow enough that the unboundedness is not immediately apparent from numerical inspection (for instance, $s_{100} \approx 5.187$ and $s_{10000} \approx 9.787$) yet the sequence grows without bound.
+23.A divergência é lenta o suficiente para que a ausência de limitação não seja imediatamente aparente pela inspeção numérica (por exemplo, $s_{100} \approx 5{,}187$ e $s_{10000} \approx 9{,}787$), mas a sequência cresce sem limite.
 
 > 24.
 > 
-> This example shows that an increasing sequence can be unbounded even when its terms grow very slowly, and that the monotone convergence theorem provides no shortcut: boundedness must be verified, not assumed.
+> Este exemplo mostra que uma sequência crescente pode ser ilimitada mesmo quando seus termos crescem muito lentamente, e que o teorema da convergência monótona não oferece atalho: a limitação deve ser verificada, não presumida.
 
-## Eventual monotonicity
+## Monotonicidade eventual
 
-25.In practice, the condition of monotonicity need not hold from the very first term of a sequence. A sequence is called eventually increasing if there exists an index $N$ such that $a_n \leq a_{n+1}$ for all $n \geq N$, and eventually decreasing if $a_n \geq a_{n+1}$ for all $n \geq N$. The initial segment of the sequence, consisting of the finitely many terms before index $N$, is irrelevant to the question of convergence.
+25.Na prática, a condição de monotonicidade não precisa valer desde o primeiro termo de uma sequência. Uma sequência é chamada de eventualmente crescente se existe um índice $N$ tal que $a_n \leq a_{n+1}$ para todo $n \geq N$, e eventualmente decrescente se $a_n \geq a_{n+1}$ para todo $n \geq N$. O segmento inicial da sequência, constituído pelos finitos termos anteriores ao índice $N$, é irrelevante para a questão da convergência.
 
-26.This is a consequence of a general principle in the theory of sequences: convergence is a property of the tail of a sequence, meaning it depends only on what happens for sufficiently large indices. Modifying or removing any finite number of terms at the beginning of a sequence leaves its convergence and its limit entirely unchanged. The monotone convergence theorem therefore applies without modification to eventually monotone sequences:
+26.Isso é consequência de um princípio geral na teoria das sequências: a convergência é uma propriedade da cauda de uma sequência, ou seja, depende apenas do que acontece para índices suficientemente grandes. Modificar ou remover qualquer número finito de termos no início de uma sequência deixa sua convergência e seu limite inteiramente inalterados. O teorema da convergência monótona, portanto, aplica-se sem modificação a sequências eventualmente monótonas:
 
 27.
 
-  * If a sequence is eventually increasing and bounded above, it converges.
-  * If it is eventually decreasing and bounded below, it converges as well.
+  * Se uma sequência é eventualmente crescente e limitada superiormente, ela converge.
+  * Se ela é eventualmente decrescente e limitada inferiormente, ela também converge.
 
 
-28.As an illustration, consider the sequence whose general term is the following:
+28.Como ilustração, considere a sequência cujo termo geral é o seguinte:
 
 $$ a_n = \frac{n^2 - 5n}{n + 1} $$
 
-29.The first few terms are negative and the sequence initially decreases, but from a certain index onward the terms become positive and the sequence increases without bound. The sequence is eventually increasing but unbounded above, so it diverges. Boundedness cannot be dropped from the hypothesis of the theorem.
+29.Os primeiros termos são negativos e a sequência inicialmente decresce, mas a partir de um certo índice os termos se tornam positivos e a sequência cresce sem limite. A sequência é eventualmente crescente, mas ilimitada superiormente, logo diverge. A limitação não pode ser retirada da hipótese do teorema.
 
-The Graph
+O Gráfico
 
-Definition
+Definição
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.

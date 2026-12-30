@@ -1,19 +1,19 @@
-# The central path
+# O caminho central
 
-The central path is the curve of points that minimise a barrier-penalised objective as the barrier parameter falls. It turns an inequality-constrained problem into a sequence of smooth ones.
+O caminho central é a curva de pontos que minimizam um objetivo penalizado por barreira à medida que o parâmetro de barreira diminui. Ele transforma um problema com restrições de desigualdade em uma sequência de problemas suaves.
 
-## The barrier family
+## A família de barreiras
 
-For a problem with m inequalities the barrier objective is f(x) minus mu times the sum of the logarithms of the slacks. Each positive mu gives one point on the path, and the point moves as mu changes.
+Para um problema com m desigualdades, o objetivo de barreira é f(x) menos mu vezes a soma dos logaritmos das folgas. Cada mu positivo fornece um ponto sobre o caminho, e o ponto se desloca à medida que mu varia.
 
-## Following the parameter
+## Acompanhando o parâmetro
 
-Reducing mu pushes the point toward the boundary and toward the constrained optimum. The duality gap along the path is bounded by m mu, so a small parameter certifies a small gap.
+Reduzir mu empurra o ponto em direção à fronteira e em direção ao ótimo com restrições. A lacuna de dualidade ao longo do caminho é limitada por m mu, de modo que um parâmetro pequeno certifica uma lacuna pequena.
 
-## Reading a point
+## Lendo um ponto
 
-At a path point the barrier gradient vanishes. The multiplier estimate is mu divided by the matching slack, which is why multipliers grow as slacks shrink.
+Em um ponto do caminho, o gradiente da barreira se anula. A estimativa do multiplicador é mu dividido pela folga correspondente, e é por isso que os multiplicadores crescem à medida que as folgas diminuem.
 
-To check your understanding, write the barrier objective, predict the direction of movement and solve the stationarity equation.
+Para verificar seu entendimento, escreva o objetivo de barreira, preveja a direção do movimento e resolva a equação de estacionariedade.
 
-Central-path methods trade one hard constrained problem for a sequence of smooth unconstrained ones.
+Os métodos de caminho central trocam um problema difícil com restrições por uma sequência de problemas suaves sem restrições.

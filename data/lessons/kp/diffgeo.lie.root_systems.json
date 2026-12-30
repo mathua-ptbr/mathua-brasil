@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Root systems and Cartan matrices using root spaces, Cartan matrices and Dynkin classification",
-      "Identify the ambient space, dimension and edge conditions in root spaces, Cartan matrices and Dynkin classification",
-      "Distinguish the intrinsic notion in Root systems and Cartan matrices from a coordinate description"
+      "Enunciar a definição de sistemas de raízes e matrizes de Cartan usando espaços de raízes, matrizes de Cartan e classificação de Dynkin",
+      "Identificar o espaço ambiente, a dimensão e as condições de aresta em espaços de raízes, matrizes de Cartan e classificação de Dynkin",
+      "Distinguir a noção intrínseca em sistemas de raízes e matrizes de Cartan de uma descrição por coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Root systems and Cartan matrices with every hypothesis on root spaces, Cartan matrices and Dynkin classification",
-      "Reconstruct the proof step for root spaces, Cartan matrices and Dynkin classification in Root systems and Cartan matrices",
-      "Locate where each hypothesis on root spaces, Cartan matrices and Dynkin classification is used in the proof"
+      "Enunciar o teorema para sistemas de raízes e matrizes de Cartan com todas as hipóteses sobre espaços de raízes, matrizes de Cartan e classificação de Dynkin",
+      "Reconstruir o passo da demonstração para espaços de raízes, matrizes de Cartan e classificação de Dynkin em sistemas de raízes e matrizes de Cartan",
+      "Localizar onde cada hipótese sobre espaços de raízes, matrizes de Cartan e classificação de Dynkin é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Root systems and Cartan matrices step by step",
-      "Test a limiting case or counterexample for root spaces, Cartan matrices and Dynkin classification",
-      "Correct the misconception about root spaces, Cartan matrices and Dynkin classification with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para sistemas de raízes e matrizes de Cartan passo a passo",
+      "Testar um caso limite ou contraexemplo para espaços de raízes, matrizes de Cartan e classificação de Dynkin",
+      "Corrigir o equívoco sobre espaços de raízes, matrizes de Cartan e classificação de Dynkin com condições explícitas"
     ]
   }
 ]

@@ -1,23 +1,23 @@
-# Christoffel symbols
+# Símbolos de Christoffel
 
-Christoffel symbols are the coordinate expressions for the derivative of basis vectors, measuring how the coordinate frame turns.
+Os símbolos de Christoffel são as expressões em coordenadas para a derivada dos vetores da base, medindo como o referencial de coordenadas gira.
 
-## The metric connection
+## A conexão métrica
 
-The Levi-Civita connection is the unique connection that is torsion free and compatible with the metric. Compatibility says the inner product of transported vectors does not change.
+A conexão de Levi-Civita é a única conexão livre de torção e compatível com a métrica. A compatibilidade diz que o produto interno de vetores transportados não muda.
 
-Torsion freedom says the connection is symmetric in its two lower indices. Those conditions fix the symbols from the metric. In two dimensions 3 distinct symbols remain.
+A ausência de torção diz que a conexão é simétrica em seus dois índices inferiores. Essas condições determinam os símbolos a partir da métrica. Em duas dimensões, restam 3 símbolos distintos.
 
-## The formula in coordinates
+## A fórmula em coordenadas
 
-The symbols are half the inverse metric contracted with derivatives of the metric: one derivative of each of two entries minus one derivative of the third. The index pattern is what makes the connection metric compatible.
+Os símbolos são metade da métrica inversa contraída com derivadas da métrica: uma derivada de cada uma de duas entradas menos uma derivada da terceira. O padrão dos índices é o que torna a conexão compatível com a métrica.
 
-In polar coordinates the metric has entries 1 and \(r^{2}\). The nonvanishing symbols are \(-r\) for two \(\phi\) indices and \(1/r\) for one \(r\) and one \(\phi\). At \(r=2\) they are -2 and 0.5.
+Em coordenadas polares, a métrica tem entradas 1 e \(r^{2}\). Os símbolos não nulos são \(-r\) para dois índices \(\phi\) e \(1/r\) para um \(r\) e um \(\phi\). Em \(r=2\), eles são -2 e 0,5.
 
-## A worked surface
+## Uma superfície resolvida
 
-On the unit sphere the metric is \(d\theta^{2}+\sin^{2}\theta\,d\phi^{2}\). The symbol with two \(\phi\) indices is \(-\sin\theta\cos\theta\). The mixed one is \(\cot\theta\).
+Na esfera unitária, a métrica é \(d\theta^{2}+\sin^{2}\theta\,d\phi^{2}\). O símbolo com dois índices \(\phi\) é \(-\sin\theta\cos\theta\). O misto é \(\cot\theta\).
 
-At \(\theta=\pi/4\) the two values are -0.5 and 1. The first is minus the product of sine and cosine. The second is their ratio.
+Em \(\theta=\pi/4\), os dois valores são -0,5 e 1. O primeiro é menos o produto do seno pelo cosseno. O segundo é a razão entre eles.
 
-The symbols are not components of a tensor. They change with the coordinates through an extra term with a second derivative.
+Os símbolos não são componentes de um tensor. Eles mudam com as coordenadas por meio de um termo extra com uma derivada segunda.

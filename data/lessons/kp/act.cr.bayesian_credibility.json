@@ -1,29 +1,29 @@
 [
   {
-    "label": "Poisson-gamma posterior mean",
-    "section": "Poisson-gamma posterior mean",
+    "label": "Média a posteriori de Poisson-gama",
+    "section": "Média a posteriori Poisson-gama",
     "subgoals": [
-      "Multiply Gamma prior and Poisson likelihood to get Gamma($\\alpha+X,\\beta+E$)",
-      "Compute posterior mean $(\\alpha+X)/(\\beta+E)$ for given sufficient statistics",
-      "Rewrite posterior mean as credibility weight on observed frequency"
+      "Multiplicar a priori Gama e a verossimilhança de Poisson para obter Gama($\\alpha+X,\\beta+E$)",
+      "Calcular a média a posteriori $(\\alpha+X)/(\\beta+E)$ para as estatísticas suficientes dadas",
+      "Reescrever a média a posteriori como peso de credibilidade sobre a frequência observada"
     ]
   },
   {
-    "label": "Posterior standard deviation of claim frequency",
-    "section": "Posterior standard deviation of claim frequency",
+    "label": "Desvio padrão a posteriori da frequência de sinistros",
+    "section": "Desvio padrão a posteriori da frequência de sinistros",
     "subgoals": [
-      "Derive posterior variance and standard deviation for Gamma($\\alpha',\\beta'$)",
-      "Compute $\\sqrt{\\alpha+X}/(\\beta+E)$",
-      "Explain how exposure $E$ increases posterior precision"
+      "Deduzir a variância e o desvio padrão a posteriori para Gama($\\alpha',\\beta'$)",
+      "Calcular $\\sqrt{\\alpha+X}/(\\beta+E)$",
+      "Explicar como a exposição $E$ aumenta a precisão a posteriori"
     ]
   },
   {
-    "label": "Binomial-beta posterior mean",
-    "section": "Binomial-beta posterior mean",
+    "label": "Média a posteriori de binomial-beta",
+    "section": "Média a posteriori binomial-beta",
     "subgoals": [
-      "Update Beta($a,b$) with $X$ claims in $n$ trials to Beta($a+X,b+n-X$)",
-      "Compute binomial-beta posterior mean",
-      "Identify the sufficient statistics for conjugate binomial updating"
+      "Atualizar Beta($a,b$) com $X$ sinistros em $n$ ensaios para Beta($a+X,b+n-X$)",
+      "Calcular a média a posteriori de binomial-beta",
+      "Identificar as estatísticas suficientes para a atualização conjugada binomial"
     ]
   }
 ]

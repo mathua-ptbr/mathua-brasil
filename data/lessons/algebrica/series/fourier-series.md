@@ -1,83 +1,83 @@
-> Content sourced from [Algebrica](https://algebrica.org/fourier-series/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/fourier-series/), CC BY-NC 4.0
 
-## Definition
+## Definição
 
-A Fourier series represents a periodic function as an infinite sum of [sine](<../sine-function/>) and [cosine functions](<../cosine-function>). More precisely, it shows that periodic behavior can be decomposed into elementary harmonic oscillations. This result expresses a structural property of periodic [functions](<../functions>): oscillatory components form a natural coordinate system for describing repetition.
+Uma série de Fourier representa uma função periódica como uma soma infinita de [funções seno](<../sine-function/>) e [cosseno](<../cosine-function>). Mais precisamente, ela mostra que o comportamento periódico pode ser decomposto em oscilações harmônicas elementares. Esse resultado expressa uma propriedade estrutural das [funções](<../functions>) periódicas: as componentes oscilatórias formam um sistema de coordenadas natural para descrever a repetição.
 
 
-Let \( f : \mathbb{R} \to \mathbb{R} \) be a function that is periodic with period \( 2\pi \), meaning:
+Seja \( f : \mathbb{R} \to \mathbb{R} \) uma função periódica de período \( 2\pi \), ou seja:
 
 \[f(x + 2\pi) = f(x) \, \forall x \in \mathbb{R} \]
 
-Assume that \( f \) is [integrable](<../definite-integrals/>) on the [interval](<../intervals/>) \( [-\pi,\pi] \). The Fourier series of \( f \) is the formal trigonometric expansion:
+Suponha que \( f \) seja [integrável](<../definite-integrals/>) no [intervalo](<../intervals/>) \( [-\pi,\pi] \). A série de Fourier de \( f \) é a expansão trigonométrica formal:
 
 \[f(x) \sim \frac{a_0}{2} + \sum_{n=1}^{\infty} a_n \cos(nx) + b_n \sin(nx) \]
 
-  * The symbol \( \sim \) emphasizes that we are not yet asserting equality (we are defining a trigonometric series associated with \( f \)).
-  * The question of whether the series converges to \( f \) will be addressed later.
-  * Each term \( \cos(nx) \) and \( \sin(nx) \) represents an oscillation of frequency \( n \).
-  * The expansion therefore decomposes \( f \) into its harmonic components.
+  * O símbolo \( \sim \) enfatiza que ainda não estamos afirmando uma igualdade (estamos definindo uma série trigonométrica associada a \( f \)).
+  * A questão de saber se a série converge para \( f \) será abordada mais adiante.
+  * Cada termo \( \cos(nx) \) e \( \sin(nx) \) representa uma oscilação de frequência \( n \).
+  * A expansão, portanto, decompõe \( f \) em suas componentes harmônicas.
 
 
-## Fourier Coefficients
+## Coeficientes de Fourier
 
-The coefficients \( a_n \) and \( b_n \) are defined by the following integrals:
+Os coeficientes \( a_n \) e \( b_n \) são definidos pelas seguintes integrais:
 
 \[\begin{align} a_0 &= \frac{1}{\pi} \int_{-\pi}^{\pi} f(x)\,dx \\\ a_n &= \frac{1}{\pi} \int_{-\pi}^{\pi} f(x)\cos(nx)\,dx \\\ b_n &= \frac{1}{\pi} \int_{-\pi}^{\pi} f(x)\sin(nx)\,dx \quad n \ge 1 \end{align} \]
 
-These expressions are not introduced by convention, and they are not chosen just because they work. They follow from a structural fact about [sines and cosines](<../sine-and-cosine/>): over a full period they are orthogonal to one another. On the interval \( [-\pi,\pi] \), trigonometric waves with different frequencies remain independent under integration, which is exactly what lets us isolate one harmonic at a time and read off the corresponding coefficient.
+Essas expressões não são introduzidas por convenção, e não são escolhidas apenas porque funcionam. Elas decorrem de um fato estrutural sobre [senos e cossenos](<../sine-and-cosine/>): ao longo de um período completo, eles são ortogonais entre si. No intervalo \( [-\pi,\pi] \), ondas trigonométricas com frequências diferentes permanecem independentes sob integração, o que é exatamente o que nos permite isolar uma harmônica de cada vez e ler o coeficiente correspondente.
 
 \[\begin{align} \int_{-\pi}^{\pi} \cos(nx)\cos(mx)\,dx &= \begin{cases} \pi & n=m\neq 0 \\\ 0 & n\ne m \end{cases} \\\\[6pt] \int_{-\pi}^{\pi} \sin(nx)\sin(mx)\,dx &= \begin{cases} \pi & n=m \\\ 0 & n\ne m \end{cases} \\\\[6pt] \int_{-\pi}^{\pi} \sin(nx)\cos(mx)\,dx &= 0 \end{align} \]
 
-These relations imply that the trigonometric system behaves like an orthogonal basis under the inner product:
+Essas relações implicam que o sistema trigonométrico se comporta como uma base ortogonal sob o produto interno:
 
 \[\langle f, g \rangle = \int_{-\pi}^{\pi} f(x)g(x)\,dx \]
 
-Each coefficient measures how much of a specific harmonic direction is present in the function. In this sense, the Fourier expansion is a projection process in an infinite-dimensional space.
+Cada coeficiente mede quanto de uma direção harmônica específica está presente na função. Nesse sentido, a expansão de Fourier é um processo de projeção em um espaço de dimensão infinita.
 
-## Example 1
+## Exemplo 1
 
-This example illustrates how even a simple linear function acquires a rich harmonic structure when periodically extended. Consider the function \(f(x) = x\), defined on \( (-\pi,\pi) \) and extended periodically with period \( 2\pi \). This function is odd. Therefore:
+Este exemplo ilustra como até mesmo uma função linear simples adquire uma rica estrutura harmônica quando estendida periodicamente. Considere a função \(f(x) = x\), definida em \( (-\pi,\pi) \) e estendida periodicamente com período \( 2\pi \). Essa função é ímpar. Portanto:
 
 \[a_0 = 0 \quad a_n = 0 \]
 
-We compute the [sine](<../sine-and-cosine/>) coefficients:
+Calculamos os coeficientes do [seno](<../sine-and-cosine/>):
 
 \[b_n = \frac{1}{\pi} \int_{-\pi}^{\pi} x\sin(nx)\,dx \]
 
-Using [integration by parts](<../integration-by-parts/>), we obtain:
+Usando [integração por partes](<../integration-by-parts/>), obtemos:
 
 \[b_n = \frac{2(-1)^{n+1}}{n} \]
 
-Hence the Fourier series is:
+Logo, a série de Fourier é:
 
 \[x \sim 2 \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n} \sin(nx) \]
 
-###### The coefficients decay like \( \frac{1}{n} \). The slower decay reflects the fact that \( f \) is continuous but not differentiable at the endpoints of the period. The periodic extension introduces jump discontinuities at multiples of \( \pi \), which influences convergence behavior.
+###### Os coeficientes decaem como \( \frac{1}{n} \). O decaimento mais lento reflete o fato de que \( f \) é contínua, mas não diferenciável nos extremos do período. A extensão periódica introduz descontinuidades de salto em múltiplos de \( \pi \), o que influencia o comportamento da convergência.
 
-## Convergence of Fourier series
+## Convergência das séries de Fourier
 
-The definition of the Fourier series does not automatically guarantee convergence to the original function. A classical result states that if \( f \) satisfies the following [Dirichlet conditions](<../dirichlet-function/>):
+A definição da série de Fourier não garante automaticamente a convergência para a função original. Um resultado clássico afirma que, se \( f \) satisfaz as seguintes [condições de Dirichlet](<../dirichlet-function/>):
 
-  * \( f \) is piecewise continuous
-  * \( f \) has finitely many local extrema in \( [-\pi,\pi] \)
-  * \( f \) has finitely many jump discontinuities
+  * \( f \) é contínua por partes
+  * \( f \) tem um número finito de extremos locais em \( [-\pi,\pi] \)
+  * \( f \) tem um número finito de descontinuidades de salto
 
 
-then the Fourier series converges at every point \( x. \) More precisely consider the \(N\)-th partial sum:
+então a série de Fourier converge em todo ponto \( x. \) Mais precisamente, considere a \(N\)-ésima soma parcial:
 
 \[S_N(x) = \frac{a_0}{2} + \sum_{n=1}^{N} a_n\cos(nx)+b_n\sin(nx) \]
 
 \[\lim_{N\to\infty} S_N(x) = \frac{f(x^+)+f(x^-)}{2} \]
 
-At points where \( f \) is continuous, the series converges to \( f(x) \). At jump discontinuities, it converges to the midpoint of the left and right [limits](<../limits>). This behavior reveals a fundamental property of Fourier approximation: it respects average local behavior rather than pointwise values at discontinuities.
+Nos pontos em que \( f \) é contínua, a série converge para \( f(x) \). Nas descontinuidades de salto, ela converge para o ponto médio dos [limites](<../limits>) à esquerda e à direita. Esse comportamento revela uma propriedade fundamental da aproximação de Fourier: ela respeita o comportamento local médio, e não os valores pontuais nas descontinuidades.
 
-  * If \( f \) is continuously differentiable, coefficients decay faster.
-  * If \( f \) has discontinuities, decay is slower.
-  * The smoother the function, the more rapidly the harmonic amplitudes decrease.
+  * Se \( f \) é continuamente diferenciável, os coeficientes decaem mais rapidamente.
+  * Se \( f \) tem descontinuidades, o decaimento é mais lento.
+  * Quanto mais suave for a função, mais rapidamente as amplitudes harmônicas diminuem.
 
 
-## Selected references
+## Referências selecionadas
 
   * **E. M. Stein, R. Shakarchi**. [Fourier Analysis: An Introduction](https://kryakin.site/am2/Stein-Shakarchi-1-Fourier_Analysis.pdf)
   * **L. Grafakos**. [Classical Fourier Analysis](https://www.math.stonybrook.edu/~bishop/classes/math638.F20/Grafakos_Classical_Fourier_Analysis.pdf)

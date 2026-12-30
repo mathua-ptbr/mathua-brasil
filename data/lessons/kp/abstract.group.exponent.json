@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take the lcm",
-      "Check Lagrange",
-      "Find the least value"
+      "Calcular o MMC",
+      "Verificar Lagrange",
+      "Encontrar o menor valor"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Compute the cyclic case",
-      "Compute the symmetric case",
-      "Compare with the order"
+      "Calcular o caso cíclico",
+      "Calcular o caso simétrico",
+      "Comparar com a ordem"
     ]
   },
   {
-    "label": "Dihedral case",
-    "section": "Dihedral case",
+    "label": "Caso diedral",
+    "section": "Caso diedral",
     "subgoals": [
-      "Combine rotations",
-      "Include reflections",
-      "Take the lcm"
+      "Combinar rotações",
+      "Incluir reflexões",
+      "Calcular o MMC"
     ]
   }
 ]

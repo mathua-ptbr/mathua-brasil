@@ -1,42 +1,42 @@
-# Power-bandwidth tradeoff and Shannon limit
+# Compromisso entre largura de banda e potência e limite de Shannon
 
-Communication systems trade bandwidth for energy efficiency. The Shannon-Hartley theorem yields a minimum energy per bit when bandwidth is unlimited and shows how spectral efficiency and required energy per bit move in opposite directions.
+Os sistemas de comunicação trocam largura de banda por eficiência energética. O teorema de Shannon-Hartley fornece uma energia mínima por bit quando a largura de banda é ilimitada e mostra como a eficiência espectral e a energia necessária por bit se movem em direções opostas.
 
-## Bandwidth expansion and Eb/N0
+## Expansão de largura de banda e Eb/N0
 
-Let $R$ be the bit rate in bits per second, $W$ the bandwidth in hertz, $E_b$ the energy per bit and $N_0/2$ the noise power spectral density. The noise power is $N=N_0W$ and the signal power is $S=E_bR$. Define spectral efficiency $r=R/W$ and bandwidth expansion factor $b=W/R=1/r$. The Shannon-Hartley theorem $R\le W\log_2(1+S/N)$ becomes
+Seja $R$ a taxa de bits em bits por segundo, $W$ a largura de banda em hertz, $E_b$ a energia por bit e $N_0/2$ a densidade espectral de potência do ruído. A potência do ruído é $N=N_0W$ e a potência do sinal é $S=E_bR$. Defina a eficiência espectral $r=R/W$ e o fator de expansão de largura de banda $b=W/R=1/r$. O teorema de Shannon-Hartley $R\le W\log_2(1+S/N)$ torna-se
 $$r\le\log_2\left(1+\frac{E_b}{N_0}r\right).$$
-At equality the required energy per bit satisfies
+Na igualdade, a energia necessária por bit satisfaz
 $$\frac{E_b}{N_0}=\frac{2^r-1}{r}=b\left(2^{1/b}-1\right).$$
 
-## The infinite-bandwidth Shannon limit
+## O limite de Shannon com largura de banda infinita
 
-For fixed bit rate and energy per bit, increasing bandwidth $b\to\infty$ makes $2^{1/b}-1=\frac{\ln2}{b}+O(1/b^2)$ and therefore
-$$\lim_{b\to\infty} b\left(2^{1/b}-1\right)=\ln 2\approx 0.693147.$$
-In decibels this is $10\log_{10}(\ln 2)\approx -1.591\text{ dB}$. This is the Shannon limit: no reliable communication scheme can operate below $E_b/N_0=\ln 2$ linear no matter how much bandwidth is available. The limit is approached from above as bandwidth grows, so at finite bandwidth the required energy per bit is strictly larger than $\ln 2$.
+Para taxa de bits e energia por bit fixas, aumentar a largura de banda $b\to\infty$ faz $2^{1/b}-1=\frac{\ln2}{b}+O(1/b^2)$ e, portanto,
+$$\lim_{b\to\infty} b\left(2^{1/b}-1\right)=\ln 2\approx 0,693147.$$
+Em decibéis, isso é $10\log_{10}(\ln 2)\approx -1,591\text{ dB}$. Este é o limite de Shannon: nenhum esquema de comunicação confiável pode operar abaixo de $E_b/N_0=\ln 2$ em unidades lineares, por mais largura de banda que esteja disponível. O limite é aproximado por cima à medida que a largura de banda cresce, de modo que, com largura de banda finita, a energia necessária por bit é estritamente maior que $\ln 2$.
 
-## Energy efficiency versus spectral efficiency
+## Eficiência energética versus eficiência espectral
 
-At small spectral efficiency $r\to 0$ the required $E_b/N_0$ approaches $\ln 2$, which is energy-efficient but uses enormous bandwidth. At $r=1$ bit per second per hertz the required $E_b/N_0$ is $(2^1-1)/1=1$, which is 0 dB. To get $r=2$ bits per second per hertz requires $(2^2-1)/2=1.5$, about 1.761 dB. Increasing spectral efficiency above one therefore costs exponential energy per bit. The tradeoff is a universal bound on any reliable coding scheme over an AWGN channel.
+Para eficiência espectral pequena $r\to 0$, o $E_b/N_0$ necessário se aproxima de $\ln 2$, o que é energeticamente eficiente, mas usa uma largura de banda enorme. Em $r=1$ bit por segundo por hertz, o $E_b/N_0$ necessário é $(2^1-1)/1=1$, que é 0 dB. Para obter $r=2$ bits por segundo por hertz, é preciso $(2^2-1)/2=1,5$, cerca de 1,761 dB. Aumentar a eficiência espectral acima de um custa, portanto, energia por bit exponencial. O compromisso é um limite universal para qualquer esquema de codificação confiável em um canal AWGN.
 
-## Derivation
+## Dedução
 
-Set $r=R/W$, $N=N_0W$ and $S=E_bR$. Shannon-Hartley gives $R\le W\log_2(1+S/N)$, which divides by $W$ to yield $r\le\log_2(1+(E_b/N_0)r)$. Solving equality for $E_b/N_0$ gives $(2^r-1)/r$, and substituting $b=1/r$ gives $b(2^{1/b}-1)$. As $b\to\infty$, $2^{1/b}-1=(\ln2)/b+O(b^{-2})$, so the product tends to $\ln2$ from above and hence $E_b/N_0\ge\ln2$.
+Defina $r=R/W$, $N=N_0W$ e $S=E_bR$. Shannon-Hartley fornece $R\le W\log_2(1+S/N)$, que, dividido por $W$, resulta em $r\le\log_2(1+(E_b/N_0)r)$. Resolver a igualdade para $E_b/N_0$ fornece $(2^r-1)/r$, e substituir $b=1/r$ fornece $b(2^{1/b}-1)$. Quando $b\to\infty$, $2^{1/b}-1=(\ln2)/b+O(b^{-2})$, então o produto tende a $\ln2$ por cima e, portanto, $E_b/N_0\ge\ln2$.
 
-## Worked example
+## Exemplo resolvido
 
-Take bandwidth expansion factor $b=4$, so each bit is spread over four hertz of bandwidth. The required energy per bit is
-$$\frac{E_b}{N_0}=4\left(2^{1/4}-1\right)=4(1.189207-1)=0.756828,$$
-which is $-1.210$ dB. The gap above the Shannon limit is $0.756828-\ln 2=0.756828-0.693147=0.063681$ in linear units. At spectral efficiency $r=2$ bits per second per hertz the required linear ratio is $(2^2-1)/2=1.5$, which equals $10\log_{10}1.5=1.760913$ dB. These values show the rapid energy penalty when pushing spectral efficiency above one bit per second per hertz.
+Tome o fator de expansão de largura de banda $b=4$, de modo que cada bit é espalhado por quatro hertz de largura de banda. A energia necessária por bit é
+$$\frac{E_b}{N_0}=4\left(2^{1/4}-1\right)=4(1,189207-1)=0,756828,$$
+que é $-1,210$ dB. A diferença acima do limite de Shannon é $0,756828-\ln 2=0,756828-0,693147=0,063681$ em unidades lineares. Na eficiência espectral $r=2$ bits por segundo por hertz, a razão linear necessária é $(2^2-1)/2=1,5$, que equivale a $10\log_{10}1,5=1,760913$ dB. Esses valores mostram a rápida penalidade energética ao empurrar a eficiência espectral acima de um bit por segundo por hertz.
 
-## Counterexample
+## Contraexemplo
 
-The Shannon limit is not 0 dB or 1 linear. The 0 dB point corresponds to spectral efficiency $r=1$ bit per second per hertz where $(2^1-1)/1=1$. Using the infinite-bandwidth limit at finite spectral efficiency underestimates the required energy; for example at $r=2$ the actual minimum is 1.5 linear or 1.761 dB, not $-1.591$ dB. Conversely one cannot achieve negative decibels below $-1.591$ dB by adding more bandwidth.
+O limite de Shannon não é 0 dB nem 1 em unidades lineares. O ponto de 0 dB corresponde à eficiência espectral $r=1$ bit por segundo por hertz, em que $(2^1-1)/1=1$. Usar o limite de largura de banda infinita com eficiência espectral finita subestima a energia necessária; por exemplo, em $r=2$ o mínimo real é 1,5 em unidades lineares ou 1,761 dB, e não $-1,591$ dB. Por outro lado, não se pode alcançar decibéis negativos abaixo de $-1,591$ dB adicionando mais largura de banda.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to use $2^r$ in place of $2^r-1$ when inverting the capacity equation. Another error is to state that infinite bandwidth makes $E_b/N_0$ tend to zero; it tends to $\ln 2$ because noise power grows proportionally to bandwidth. Finally spectral efficiency $r$ is bits per second per hertz and must not be confused with total rate in bits per second.
+Um erro comum é usar $2^r$ no lugar de $2^r-1$ ao inverter a equação da capacidade. Outro erro é afirmar que a largura de banda infinita faz $E_b/N_0$ tender a zero; ele tende a $\ln 2$ porque a potência do ruído cresce proporcionalmente à largura de banda. Por fim, a eficiência espectral $r$ é medida em bits por segundo por hertz e não deve ser confundida com a taxa total em bits por segundo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Shannon-Hartley and AWGN capacity and connects to coding bounds and link-budget analysis.
+Esta aula se baseia em Shannon-Hartley e na capacidade do canal AWGN e se conecta a limites de codificação e à análise de orçamento de enlace.

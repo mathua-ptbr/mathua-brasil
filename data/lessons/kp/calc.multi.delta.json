@@ -1,29 +1,29 @@
 [
   {
-    "label": "The defining property",
-    "section": "The defining property",
+    "label": "A propriedade que define",
+    "section": "A propriedade que o define",
     "subgoals": [
-      "Integrate against a test function",
-      "Read the value at the point",
-      "Write the product form"
+      "Integrar contra uma função teste",
+      "Ler o valor no ponto",
+      "Escrever a forma do produto"
     ]
   },
   {
-    "label": "Scaling and translation",
-    "section": "Scaling and translation",
+    "label": "Escala e translação",
+    "section": "Escala e translação",
     "subgoals": [
-      "Bring in the Jacobian factor",
-      "Apply the scaling in the plane",
-      "Move the point by translation"
+      "Introduzir o fator jacobiano",
+      "Aplicar a escala no plano",
+      "Mover o ponto por translação"
     ]
   },
   {
-    "label": "The delta as a measure",
-    "section": "The delta as a measure",
+    "label": "O delta como medida",
+    "section": "O delta como medida",
     "subgoals": [
-      "Assign mass to a set",
-      "Compose with a level function",
-      "Divide by the gradient length"
+      "Atribuir massa a um conjunto",
+      "Compor com uma função de nível",
+      "Dividir pelo módulo do gradiente"
     ]
   }
 ]

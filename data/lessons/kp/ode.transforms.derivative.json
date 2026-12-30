@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transform a derivative",
-    "section": "Transform a derivative",
+    "label": "Transformar uma derivada",
+    "section": "Transformar uma derivada",
     "subgoals": [
-      "State the governing relation for laplace transform of derivatives",
-      "Identify the quantities in the transform a derivative step",
-      "Carry out the transform a derivative computation"
+      "Enunciar a relação que rege a transformada de Laplace de derivadas",
+      "Identificar as quantidades na etapa de transformar uma derivada",
+      "Executar o cálculo de transformar uma derivada"
     ]
   },
   {
-    "label": "Insert the initial condition",
-    "section": "Insert the initial condition",
+    "label": "Inserir a condição inicial",
+    "section": "Inserir a condição inicial",
     "subgoals": [
-      "State the governing relation for laplace transform of derivatives",
-      "Identify the quantities in the insert the initial condition step",
-      "Carry out the insert the initial condition computation"
+      "Enunciar a relação que rege a transformada de Laplace de derivadas",
+      "Identificar as quantidades na etapa de inserir a condição inicial",
+      "Executar o cálculo de inserir a condição inicial"
     ]
   },
   {
-    "label": "Solve the transformed equation",
-    "section": "Solve the transformed equation",
+    "label": "Resolver a equação transformada",
+    "section": "Resolver a equação transformada",
     "subgoals": [
-      "State the governing relation for laplace transform of derivatives",
-      "Identify the quantities in the solve the transformed equation step",
-      "Carry out the solve the transformed equation computation"
+      "Enunciar a relação que rege a transformada de Laplace de derivadas",
+      "Identificar as quantidades na etapa de resolver a equação transformada",
+      "Executar o cálculo de resolver a equação transformada"
     ]
   }
 ]

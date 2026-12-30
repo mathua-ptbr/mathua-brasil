@@ -1,39 +1,39 @@
-# Autocorrelation and Wiener-Khinchin power spectral density
+# Autocorrelação e densidade espectral de potência de Wiener-Khinchin
 
-For a wide-sense stationary random process the autocorrelation depends only on time lag and the Wiener-Khinchin theorem identifies its Fourier transform as the power spectral density. The PSD describes how mean-square power is distributed over frequency, and its integral over all frequencies equals the autocorrelation at zero lag. White noise and random-phase sinusoids are standard stationary models with simple spectra.
+Para um processo aleatório estacionário no sentido amplo, a autocorrelação depende apenas do atraso temporal e o teorema de Wiener-Khinchin identifica sua transformada de Fourier como a densidade espectral de potência. A DEP descreve como a potência média quadrática se distribui em frequência, e sua integral sobre todas as frequências é igual à autocorrelação no atraso zero. Ruído branco e senoides de fase aleatória são modelos estacionários padrão com espectros simples.
 
-## Definition
+## Definição
 
-A real process $x(t)$ is wide-sense stationary when its mean is constant and its autocorrelation $R(\tau)=\mathbb{E}[x(t+\tau)x(t)]$ depends only on the lag $\tau$. The Wiener-Khinchin theorem states that the power spectral density is $S(\omega)=\int_{-\infty}^{\infty}R(\tau)e^{-j\omega\tau}\,d\tau$ for an absolutely integrable autocorrelation, with inverse $R(\tau)=\frac{1}{2\pi}\int_{-\infty}^{\infty}S(\omega)e^{j\omega\tau}\,d\omega$. Total mean-square power is $R(0)=\frac{1}{2\pi}\int S(\omega)\,d\omega$. For a random-phase sinusoid $A\cos(\omega_0t+\Theta)$ with $\Theta$ uniform on $[0,2\pi)$, the autocorrelation is $\frac{A^2}{2}\cos(\omega_0\tau)$.
+Um processo real $x(t)$ é estacionário no sentido amplo quando sua média é constante e sua autocorrelação $R(\tau)=\mathbb{E}[x(t+\tau)x(t)]$ depende apenas do atraso $\tau$. O teorema de Wiener-Khinchin afirma que a densidade espectral de potência é $S(\omega)=\int_{-\infty}^{\infty}R(\tau)e^{-j\omega\tau}\,d\tau$ para uma autocorrelação absolutamente integrável, com inversa $R(\tau)=\frac{1}{2\pi}\int_{-\infty}^{\infty}S(\omega)e^{j\omega\tau}\,d\omega$. A potência média quadrática total é $R(0)=\frac{1}{2\pi}\int S(\omega)\,d\omega$. Para uma senoide de fase aleatória $A\cos(\omega_0t+\Theta)$ com $\Theta$ uniforme em $[0,2\pi)$, a autocorrelação é $\frac{A^2}{2}\cos(\omega_0\tau)$.
 
-## Exponential autocorrelation and PSD
+## Autocorrelação exponencial e DEP
 
-For $R(\tau)=Ae^{-a|\tau|}$ with $A>0$ and $a>0$, the squared magnitude is even and the Fourier integral gives $S(\omega)=\frac{2Aa}{a^2+\omega^2}$. At zero frequency the PSD equals $2A/a$, while $R(0)=A$ is the total power obtained by integrating the Lorentzian spectrum over all frequencies. Larger decay rate $a$ broadens the spectrum while keeping total power fixed.
+Para $R(\tau)=Ae^{-a|\tau|}$ com $A>0$ e $a>0$, o módulo ao quadrado é par e a integral de Fourier fornece $S(\omega)=\frac{2Aa}{a^2+\omega^2}$. Na frequência zero a DEP é igual a $2A/a$, enquanto $R(0)=A$ é a potência total obtida integrando o espectro lorentziano sobre todas as frequências. Uma taxa de decaimento $a$ maior alarga o espectro mantendo a potência total fixa.
 
-## Flat PSD and band-limited power
+## DEP plana e potência limitada em banda
 
-Ideal white noise has constant two-sided PSD $S(f)=N_0/2$ over all frequencies. Passing it through an ideal bandpass filter covering $[-B,B]$ yields power $P=\int_{-B}^{B}(N_0/2)\,df=N_0B$. The two-sided density halves the total weight, and the symmetric interval length $2B$ cancels that half. Total power over all frequencies would be infinite, so physical white noise is always bandlimited.
+O ruído branco ideal tem DEP bilateral constante $S(f)=N_0/2$ sobre todas as frequências. Ao passá-lo por um filtro passa-faixa ideal cobrindo $[-B,B]$, obtém-se a potência $P=\int_{-B}^{B}(N_0/2)\,df=N_0B$. A densidade bilateral divide o peso total pela metade, e o comprimento do intervalo simétrico $2B$ cancela essa metade. A potência total sobre todas as frequências seria infinita, portanto o ruído branco físico é sempre limitado em banda.
 
-## Random-phase sinusoid autocorrelation
+## Autocorrelação de senoide de fase aleatória
 
-A sinusoid with uniformly distributed random phase has zero mean and autocorrelation $R(\tau)=\frac{A^2}{2}\cos(\omega_0\tau)$. Its value at zero lag is $A^2/2$, matching the average power computed over one period. Two independent random-phase sinusoids at distinct frequencies add their autocorrelations, so their total mean-square power is the sum $(A^2+B^2)/2$.
+Uma senoide com fase aleatória uniformemente distribuída tem média zero e autocorrelação $R(\tau)=\frac{A^2}{2}\cos(\omega_0\tau)$. Seu valor no atraso zero é $A^2/2$, coincidindo com a potência média calculada em um período. Duas senoides independentes de fase aleatória em frequências distintas somam suas autocorrelações, de modo que sua potência média quadrática total é a soma $(A^2+B^2)/2$.
 
-## Derivation
+## Dedução
 
-Substitute the autocorrelation definition into the Fourier transform and average over the random phase or expectation. For the exponential, split the integral at zero and evaluate two decaying exponentials to obtain the Lorentzian. For the random sinusoid, write the product in terms of sum and difference angles and average over the uniform phase; the term at twice the carrier frequency averages to zero, leaving $\frac{A^2}{2}\cos(\omega_0\tau)$. Independence of the two sinusoids kills cross terms at distinct frequencies.
+Substitua a definição de autocorrelação na transformada de Fourier e faça a média sobre a fase aleatória ou a esperança. Para a exponencial, divida a integral em zero e calcule duas exponenciais decrescentes para obter a lorentziana. Para a senoide aleatória, escreva o produto em termos de ângulos de soma e diferença e faça a média sobre a fase uniforme; o termo no dobro da frequência da portadora tem média zero, restando $\frac{A^2}{2}\cos(\omega_0\tau)$. A independência das duas senoides elimina os termos cruzados em frequências distintas.
 
-## Worked example
+## Exemplo resolvido
 
-For $R(\tau)=6e^{-3|\tau|}$, the zero-frequency PSD is $S(0)=2\times6/3=4.00$. White noise with two-sided PSD $N_0/2$ where $N_0=20$ mV$^2$/Hz passed over $[-50,50]$ Hz has power $N_0B=20\times50=1000$ mV$^2$. Two independent random-phase sinusoids with amplitudes 3 and 4 have total power $(3^2+4^2)/2=12.5$.
+Para $R(\tau)=6e^{-3|\tau|}$, a DEP na frequência zero é $S(0)=2\times6/3=4,00$. Ruído branco com DEP bilateral $N_0/2$ em que $N_0=20$ mV$^2$/Hz passado por $[-50,50]$ Hz tem potência $N_0B=20\times50=1000$ mV$^2$. Duas senoides independentes de fase aleatória com amplitudes 3 e 4 têm potência total $(3^2+4^2)/2=12,5$.
 
-## Counterexample
+## Contraexemplo
 
-If one forgets the two-sided factor in the exponential autocorrelation transform, one might write $S(\omega)=Aa/(a^2+\omega^2)$ instead of $2Aa/(a^2+\omega^2)$. Integrating that candidate over all frequencies gives half the known total power $R(0)=A$, so it violates the requirement that the PSD integrates to the zero-lag autocorrelation. The missing factor of two comes from integrating both positive and negative lags.
+Se alguém esquecer o fator bilateral na transformada da autocorrelação exponencial, pode escrever $S(\omega)=Aa/(a^2+\omega^2)$ em vez de $2Aa/(a^2+\omega^2)$. Integrar esse candidato sobre todas as frequências fornece metade da potência total conhecida $R(0)=A$, violando a exigência de que a DEP integre à autocorrelação no atraso zero. O fator dois ausente vem de integrar tanto os atrasos positivos quanto os negativos.
 
-### Common mistake
+### Erro comum
 
-The main mistakes are mixing one-sided and two-sided PSD conventions, forgetting the factor of two in $2A/a$ and using amplitude rather than amplitude squared over two for a random-phase sinusoid. Another error is assuming every deterministic signal has a conventional PSD; periodic or finite-power signals require impulses or limiting spectra rather than ordinary integrable functions.
+Os principais erros são misturar as convenções de DEP unilateral e bilateral, esquecer o fator dois em $2A/a$ e usar a amplitude em vez da amplitude ao quadrado sobre dois para uma senoide de fase aleatória. Outro erro é supor que todo sinal determinístico tem uma DEP convencional; sinais periódicos ou de potência finita exigem impulsos ou espectros limites em vez de funções integráveis ordinárias.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Continuous-time Fourier transform and duality and Stationary random processes. It prepares Optimal Wiener filtering for noisy signals and Kalman-Bucy filtering, LQG and H-infinity robustness.
+Esta aula se apoia em Transformada de Fourier em tempo contínuo e dualidade e Processos aleatórios estacionários. Ela prepara para Filtragem de Wiener ótima para sinais ruidosos e filtragem de Kalman-Bucy, LQG e robustez H-infinito.

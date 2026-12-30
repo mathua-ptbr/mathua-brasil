@@ -1,29 +1,29 @@
 [
   {
-    "label": "The obstruction",
-    "section": "The obstruction",
+    "label": "A obstrução",
+    "section": "A obstrução",
     "subgoals": [
-      "List cube residues",
-      "Sum four of them",
-      "Identify the missing classes"
+      "Listar os resíduos cúbicos",
+      "Somar quatro deles",
+      "Identificar as classes ausentes"
     ]
   },
   {
-    "label": "Small solutions",
-    "section": "Small solutions",
+    "label": "Soluções pequenas",
+    "section": "Soluções pequenas",
     "subgoals": [
-      "Cube each term",
-      "Add with signs",
-      "Check the target"
+      "Elevar cada termo ao cubo",
+      "Somar com sinais",
+      "Verificar o alvo"
     ]
   },
   {
-    "label": "The open problem",
-    "section": "The open problem",
+    "label": "O problema em aberto",
+    "section": "O problema em aberto",
     "subgoals": [
-      "State the conjecture",
-      "Compare three cubes",
-      "Explain the obstruction"
+      "Enunciar a conjectura",
+      "Comparar três cubos",
+      "Explicar a obstrução"
     ]
   }
 ]

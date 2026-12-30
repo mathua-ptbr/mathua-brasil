@@ -1,21 +1,21 @@
-# Unknotting numbers
+# Números de desatamento
 
-The unknotting number is the minimum number of crossing changes needed to turn a knot into the unknot. It measures how far a knot is from being trivial.
+O número de desatamento é a quantidade mínima de mudanças de cruzamento necessárias para transformar um nó no nó trivial. Ele mede o quão distante um nó está de ser trivial.
 
-## The trefoil
+## O trevo
 
-The trefoil has unknotting number one. Changing either crossing of its standard diagram produces the unknot.
+O trevo tem número de desatamento um. Mudar qualquer um dos cruzamentos de seu diagrama padrão produz o nó trivial.
 
-## The figure-eight
+## O nó em oito
 
-The figure-eight knot also has unknotting number one. One crossing change is enough, although the knot is amphichiral.
+O nó em oito também tem número de desatamento um. Uma mudança de cruzamento é suficiente, embora o nó seja anfiquiral.
 
-## Connected sums
+## Somas conexas
 
-Unknotting numbers are subadditive: \(u(K_1 \# K_2) \le u(K_1) + u(K_2)\). The sum of two trefoils has unknotting number at most two.
+Os números de desatamento são subaditivos: \(u(K_1 \# K_2) \le u(K_1) + u(K_2)\). A soma de dois trevos tem número de desatamento no máximo dois.
 
-To check your understanding, change one crossing, recall its unknotting number and add the two numbers.
+Para verificar sua compreensão, mude um cruzamento, recorde seu número de desatamento e some os dois números.
 
-The unknotting number counts crossing changes rather than crossings.
+O número de desatamento conta mudanças de cruzamento, e não cruzamentos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, e não uma aproximação.

@@ -1,17 +1,17 @@
-# Maschke's theorem
+# Teorema de Maschke
 
-Maschke's theorem studies Maschke's theorem turns a representation into a direct sum of irreducibles when the characteristic does not divide the group order. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O teorema de Maschke estuda como o teorema de Maschke transforma uma representação em uma soma direta de irredutíveis quando a característica não divide a ordem do grupo. A aula separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## The characteristic condition
+## A condição sobre a característica
 
-The characteristic condition starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A condição sobre a característica parte dos objetos definidores. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Averaging
+## Média
 
-Averaging carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A média realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Semisimple decomposition
+## Decomposição semissimples
 
-Semisimple decomposition interprets the result and checks it against the definition. Compare with a second example and state what the answer means in maschke's theorem.
+A decomposição semissimples interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e diga o que a resposta significa no teorema de Maschke.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

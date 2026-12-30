@@ -1,21 +1,21 @@
-# Linking numbers
+# Números de enlaçamento
 
-The linking number measures how two components of a link wind around each other. It is half the signed sum of the crossings between the two components.
+O número de enlaçamento mede como dois componentes de um enlace se enrolam um em torno do outro. Ele é a metade da soma com sinal dos cruzamentos entre os dois componentes.
 
-## The crossing sum
+## A soma dos cruzamentos
 
-For a two-component link, the linking number is half the signed sum of mixed crossings. Only crossings between the two components are counted.
+Para um enlace de dois componentes, o número de enlaçamento é a metade da soma com sinal dos cruzamentos mistos. Apenas os cruzamentos entre os dois componentes são contados.
 
-## The Hopf link
+## O enlace de Hopf
 
-The Hopf link has two mixed crossings of the same sign. Its linking number is one.
+O enlace de Hopf tem dois cruzamentos mistos de mesmo sinal. Seu número de enlaçamento é um.
 
-## The unlink
+## O enlace trivial
 
-Two separated circles have no mixed crossings. Their linking number is zero, and any link with linking number zero may still be nontrivial.
+Dois círculos separados não têm cruzamentos mistos. Seu número de enlaçamento é zero, e qualquer enlace com número de enlaçamento zero ainda pode ser não trivial.
 
-To check your understanding, sum the mixed crossings, count the mixed crossings and count the mixed crossings.
+Para verificar sua compreensão, some os cruzamentos mistos, conte os cruzamentos mistos e conte os cruzamentos mistos.
 
-Linking number is the simplest invariant of a two-component link.
+O número de enlaçamento é o invariante mais simples de um enlace de dois componentes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

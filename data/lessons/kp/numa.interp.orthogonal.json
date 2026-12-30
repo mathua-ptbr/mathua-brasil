@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why orthogonality helps",
-    "section": "Why orthogonality helps",
+    "label": "Por que a ortogonalidade ajuda",
+    "section": "Por que a ortogonalidade ajuda",
     "subgoals": [
-      "Choose an orthogonal basis",
-      "Kill the off-diagonal inner products",
-      "Solve each coefficient separately"
+      "Escolher uma base ortogonal",
+      "Anular os produtos internos fora da diagonal",
+      "Resolver cada coeficiente separadamente"
     ]
   },
   {
-    "label": "Worked: a coefficient",
-    "section": "Worked: a coefficient",
+    "label": "Exemplo resolvido: um coeficiente",
+    "section": "Resolvido: um coeficiente",
     "subgoals": [
-      "Form the inner product with the function",
-      "Divide by the squared norm",
-      "Read the coefficient"
+      "Formar o produto interno com a função",
+      "Dividir pela norma ao quadrado",
+      "Ler o coeficiente"
     ]
   },
   {
-    "label": "The classical families",
-    "section": "The classical families",
+    "label": "As famílias clássicas",
+    "section": "As famílias clássicas",
     "subgoals": [
-      "Name the weight of Legendre polynomials",
-      "Name the weight of Chebyshev polynomials",
-      "Reject the monomials as ill conditioned"
+      "Nomear o peso dos polinômios de Legendre",
+      "Nomear o peso dos polinômios de Chebyshev",
+      "Rejeitar os monômios por serem mal condicionados"
     ]
   }
 ]

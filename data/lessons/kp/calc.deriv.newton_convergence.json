@@ -1,29 +1,29 @@
 [
   {
-    "label": "The step and the plant",
-    "section": "The step and the plant",
+    "label": "O passo e a planta",
+    "section": "O passo e a planta",
     "subgoals": [
-      "Replace the function by its tangent",
-      "Subtract the value over the derivative",
-      "Require a nonzero slope at the root"
+      "Substituir a função pela sua reta tangente",
+      "Subtrair o valor sobre a derivada",
+      "Exigir coeficiente angular não nulo na raiz"
     ]
   },
   {
-    "label": "Why the error squares",
-    "section": "Why the error squares",
+    "label": "Por que o erro é elevado ao quadrado",
+    "section": "Por que o erro é elevado ao quadrado",
     "subgoals": [
-      "Subtract the old error from the new",
-      "See the new error as the square",
-      "Read the factor as curvature over slope"
+      "Subtrair o erro antigo do novo",
+      "Ver o novo erro como o quadrado",
+      "Ler o fator como curvatura sobre coeficiente angular"
     ]
   },
   {
-    "label": "When it fails",
-    "section": "When it fails",
+    "label": "Quando falha",
+    "section": "Quando ele falha",
     "subgoals": [
-      "Watch for a vanishing slope",
-      "Guard the step against a bad start",
-      "Use a bracket for a good guess"
+      "Ficar atento a um coeficiente angular que se anula",
+      "Proteger o passo contra um chute inicial ruim",
+      "Usar um intervalo para obter um bom palpite"
     ]
   }
 ]

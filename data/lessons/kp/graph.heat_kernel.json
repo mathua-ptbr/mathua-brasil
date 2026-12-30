@@ -1,29 +1,29 @@
 [
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Write the heat equation",
-      "Exponentiate the Laplacian",
-      "Evolve an initial function"
+      "Escrever a equação do calor",
+      "Exponenciar o laplaciano",
+      "Evoluir uma função inicial"
     ]
   },
   {
-    "label": "Spectral form",
-    "section": "Spectral form",
+    "label": "Forma espectral",
+    "section": "Forma espectral",
     "subgoals": [
-      "Expand in eigenvectors",
-      "Attach a decay rate",
-      "Identify the surviving mode"
+      "Expandir em autovetores",
+      "Atribuir uma taxa de decaimento",
+      "Identificar o modo sobrevivente"
     ]
   },
   {
-    "label": "The limit",
-    "section": "The limit",
+    "label": "O limite",
+    "section": "O limite",
     "subgoals": [
-      "Send time to infinity",
-      "Project onto constants",
-      "Read the stationary distribution"
+      "Levar o tempo ao infinito",
+      "Projetar sobre as constantes",
+      "Ler a distribuição estacionária"
     ]
   }
 ]

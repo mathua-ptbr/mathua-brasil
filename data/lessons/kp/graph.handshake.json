@@ -1,29 +1,29 @@
 [
   {
-    "label": "Summing the degrees",
-    "section": "Summing the degrees",
+    "label": "Somar os graus",
+    "section": "Somando os graus",
     "subgoals": [
-      "Double the edge count",
-      "Sum a degree list",
-      "Check the parity"
+      "Dobrar o número de arestas",
+      "Somar uma lista de graus",
+      "Verificar a paridade"
     ]
   },
   {
-    "label": "Counting odd vertices",
-    "section": "Counting odd vertices",
+    "label": "Contar vértices de grau ímpar",
+    "section": "Contando vértices ímpares",
     "subgoals": [
-      "Count odd degrees",
-      "Decide whether a sequence is drawable",
-      "Use the parity rule"
+      "Contar graus ímpares",
+      "Decidir se uma sequência é desenhável",
+      "Usar a regra de paridade"
     ]
   },
   {
-    "label": "Average degree",
-    "section": "Average degree",
+    "label": "Grau médio",
+    "section": "Grau médio",
     "subgoals": [
-      "Divide the degree sum by the order",
-      "Recover the edge count",
-      "Bound edges from a minimum degree"
+      "Dividir a soma dos graus pela ordem",
+      "Recuperar o número de arestas",
+      "Limitar arestas a partir de um grau mínimo"
     ]
   }
 ]

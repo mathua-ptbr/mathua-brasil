@@ -1,19 +1,19 @@
-# Solving an initial value problem
+# Resolvendo um problema de valor inicial
 
-## One constant per integration
+## Uma constante por integração
 
-Integrating a first-order equation introduces one constant, and the general solution carries it. The initial condition is what fixes it: substituting the given point into the general solution leaves one equation in one unknown.
+Integrar uma equação de primeira ordem introduz uma constante, e a solução geral carrega essa constante. A condição inicial é o que a determina: substituir o ponto dado na solução geral deixa uma equação com uma incógnita.
 
-So an initial value problem is an integration followed by a substitution, and the order of those two steps matters.
+Assim, um problema de valor inicial é uma integração seguida de uma substituição, e a ordem desses dois passos importa.
 
-## Using the initial condition
+## Usando a condição inicial
 
-The condition is usually given at zero, which makes the substitution immediate, but any point works the same way. Solving for the constant is the step to show, because it is where the answer stops being a family.
+A condição geralmente é dada em zero, o que torna a substituição imediata, mas qualquer ponto funciona da mesma forma. Resolver para a constante é o passo que deve ser mostrado, pois é onde a resposta deixa de ser uma família.
 
-A solution with a constant still in it has not answered the question the initial value asked.
+Uma solução que ainda contém uma constante não respondeu à pergunta que o valor inicial fez.
 
-## Evaluating at a point
+## Calculando o valor em um ponto
 
-Once the constant is known the solution is a function, and a question can ask for its value anywhere. Evaluating is then arithmetic, and it is worth doing last, after the constant is fixed, rather than substituting both points into the general form.
+Uma vez conhecida a constante, a solução é uma função, e uma questão pode pedir seu valor em qualquer ponto. Calcular o valor é, então, aritmética, e vale a pena fazê-lo por último, depois de fixada a constante, em vez de substituir os dois pontos na forma geral.
 
-The check is the initial condition itself: the finished solution must give the given value at the given point.
+A verificação é a própria condição inicial: a solução final deve fornecer o valor dado no ponto dado.

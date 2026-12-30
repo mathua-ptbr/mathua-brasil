@@ -1,29 +1,29 @@
 [
   {
-    "label": "Refining a subgroup chain until the factors are simple",
-    "section": "Refining a subgroup chain until the factors are simple",
+    "label": "Refinando uma cadeia de subgrupos até que os fatores sejam simples",
+    "section": "Refinando uma cadeia de subgrupos até que os fatores sejam simples",
     "subgoals": [
-      "Start from a normal series",
-      "Lift a normal subgroup of a quotient",
-      "Insert it and repeat"
+      "Partir de uma série normal",
+      "Levantar um subgrupo normal de um quociente",
+      "Inseri-lo e repetir"
     ]
   },
   {
-    "label": "Worked: the composition factors of Z_12",
-    "section": "Worked: the composition factors of Z_12",
+    "label": "Resolvido: os fatores de composição de Z_12",
+    "section": "Resolvido: os fatores de composição de Z_12",
     "subgoals": [
-      "Build the chain by subgroup orders",
-      "Compute each quotient",
-      "Read off Z_2, Z_2, Z_3"
+      "Construir a cadeia pelas ordens dos subgrupos",
+      "Calcular cada quociente",
+      "Identificar Z_2, Z_2, Z_3"
     ]
   },
   {
-    "label": "Jordan-Holder and solvable groups",
-    "section": "Jordan-Holder and solvable groups",
+    "label": "Jordan-Hölder e grupos solúveis",
+    "section": "Jordan-Hölder e grupos solúveis",
     "subgoals": [
-      "Compare two series factor by factor",
-      "State the factor multiset is invariant",
-      "Characterize solvable groups by prime-cyclic factors"
+      "Comparar duas séries fator a fator",
+      "Enunciar que o multiconjunto de fatores é invariante",
+      "Caracterizar grupos solúveis por fatores cíclicos de ordem prima"
     ]
   }
 ]

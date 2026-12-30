@@ -1,19 +1,19 @@
-# Dual averaging
+# Média dual
 
-Dual averaging accumulates gradients in a dual space and returns a primal point from the running sum. It is the lazy counterpart of mirror descent, which applies each gradient immediately.
+A média dual acumula gradientes em um espaço dual e retorna um ponto primal a partir da soma acumulada. É a contraparte preguiçosa do espelho descendente, que aplica cada gradiente imediatamente.
 
-## The running average
+## A média acumulada
 
-The method adds each gradient to a dual accumulator and then maps the accumulator back through the divergence. The primal iterate is therefore a function of the whole history rather than of the last step.
+O método adiciona cada gradiente a um acumulador dual e então mapeia o acumulador de volta através da divergência. A iterada primal é, portanto, uma função de todo o histórico, e não do último passo.
 
-## Lazy versus greedy
+## Preguiçoso versus guloso
 
-Mirror descent is greedy: it moves as soon as a gradient arrives. Dual averaging is lazy: it stays near the current average and moves only when the accumulated evidence shifts, which gives smoother iterates and simpler regularisation.
+O espelho descendente é guloso: ele se move assim que um gradiente chega. A média dual é preguiçosa: ela permanece próxima da média atual e só se move quando a evidência acumulada muda, o que produz iteradas mais suaves e regularização mais simples.
 
-## The regulariser view
+## A visão do regularizador
 
-The accumulator can be read as a penalty that pulls the iterate toward the origin of the dual space. Changing the penalty changes the method, and the proximal form of the penalty recovers several known algorithms.
+O acumulador pode ser lido como uma penalidade que puxa a iterada em direção à origem do espaço dual. Alterar a penalidade altera o método, e a forma proximal da penalidade recupera vários algoritmos conhecidos.
 
-To check your understanding, accumulate gradients in the dual, contrast with mirror descent and read the accumulator as a penalty.
+Para verificar seu entendimento, acumule gradientes no dual, compare com o espelho descendente e leia o acumulador como uma penalidade.
 
-Dual averaging trades immediate responsiveness for a stable average, which is why it suits problems where the gradient is noisy and the regulariser is part of the objective.
+A média dual troca a capacidade de resposta imediata por uma média estável, e é por isso que ela se adequa a problemas em que o gradiente é ruidoso e o regularizador faz parte do objetivo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The score",
-    "section": "The score",
+    "label": "O escore",
+    "section": "O escore",
     "subgoals": [
-      "Fit the model",
-      "Read the probability",
-      "Summarise the covariates"
+      "Ajustar o modelo",
+      "Ler a probabilidade",
+      "Resumir as covariáveis"
     ]
   },
   {
-    "label": "Inverse weighting",
-    "section": "Inverse weighting",
+    "label": "Ponderação inversa",
+    "section": "Ponderação inversa",
     "subgoals": [
-      "Weight the treated",
-      "Weight the controls",
-      "Check the balance"
+      "Ponderar os tratados",
+      "Ponderar os controles",
+      "Verificar o balanceamento"
     ]
   },
   {
-    "label": "Matching",
-    "section": "Matching",
+    "label": "Pareamento",
+    "section": "Emparelhamento",
     "subgoals": [
-      "Find a neighbour",
-      "Pair the units",
-      "Compare the means"
+      "Encontrar um vizinho",
+      "Emparelhar as unidades",
+      "Comparar as médias"
     ]
   }
 ]

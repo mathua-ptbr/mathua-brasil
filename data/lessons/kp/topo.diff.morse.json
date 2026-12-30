@@ -1,29 +1,29 @@
 [
   {
-    "label": "The weak inequality",
-    "section": "The weak inequality",
+    "label": "A desigualdade fraca",
+    "section": "A desigualdade fraca",
     "subgoals": [
-      "Compare counts with Betti numbers",
-      "Check the torus",
-      "Check the sphere"
+      "Comparar as contagens com os números de Betti",
+      "Verificar o toro",
+      "Verificar a esfera"
     ]
   },
   {
-    "label": "The alternating sum",
-    "section": "The alternating sum",
+    "label": "A soma alternada",
+    "section": "A soma alternada",
     "subgoals": [
-      "Compute the alternating sum",
-      "Use the Euler characteristic",
-      "Check genus two"
+      "Calcular a soma alternada",
+      "Usar a característica de Euler",
+      "Verificar o gênero dois"
     ]
   },
   {
-    "label": "Total critical points",
-    "section": "Total critical points",
+    "label": "Total de pontos críticos",
+    "section": "Total de pontos críticos",
     "subgoals": [
-      "Add the Betti numbers",
-      "Check the sphere",
-      "Check the torus"
+      "Somar os números de Betti",
+      "Verificar a esfera",
+      "Verificar o toro"
     ]
   }
 ]

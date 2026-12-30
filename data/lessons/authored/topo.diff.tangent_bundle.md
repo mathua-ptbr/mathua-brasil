@@ -1,21 +1,21 @@
-# Tangent bundles
+# Fibrados tangentes
 
-The tangent bundle collects every tangent space into one smooth manifold. Its dimension is twice the dimension of the base, and its rank is the dimension of the base.
+O fibrado tangente reúne todos os espaços tangentes em uma única variedade diferenciável. Sua dimensão é o dobro da dimensão da base, e seu posto é a dimensão da base.
 
-## Dimension
+## Dimensão
 
-If \(M\) has dimension \(n\), the tangent bundle \(TM\) has dimension \(2n\). The fibre over each point is an \(n\)-dimensional vector space.
+Se \(M\) tem dimensão \(n\), o fibrado tangente \(TM\) tem dimensão \(2n\). A fibra sobre cada ponto é um espaço vetorial de dimensão \(n\).
 
-## Rank
+## Posto
 
-The tangent bundle is a vector bundle of rank \(n\) over an \(n\)-manifold. The rank counts the fibre dimension rather than the total dimension.
+O fibrado tangente é um fibrado vetorial de posto \(n\) sobre uma variedade \(n\)-dimensional. O posto conta a dimensão da fibra, e não a dimensão total.
 
-## The unit tangent bundle
+## O fibrado tangente unitário
 
-Restricting to unit vectors leaves a sphere of dimension \(n - 1\) in each fibre. The unit tangent bundle therefore has dimension \(2n - 1\).
+Restringindo aos vetores unitários, resta uma esfera de dimensão \(n - 1\) em cada fibra. O fibrado tangente unitário tem, portanto, dimensão \(2n - 1\).
 
-To check your understanding, double the base dimension, read the fibre dimension and subtract one from twice the dimension.
+Para verificar sua compreensão, dobre a dimensão da base, leia a dimensão da fibra e subtraia um do dobro da dimensão.
 
-The tangent bundle doubles the dimension and keeps the rank.
+O fibrado tangente dobra a dimensão e mantém o posto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

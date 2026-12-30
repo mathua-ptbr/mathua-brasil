@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hom-set characterization of adjunctions",
-    "section": "Definition and hom-set characterization of adjunctions",
+    "label": "Definição e caracterização de adjunções por hom-conjuntos",
+    "section": "Definição e caracterização de adjunções por conjuntos de morfismos",
     "subgoals": [
-      "State the definition and hypotheses in definition and hom-set characterization of adjunctions",
-      "Compute the finite count or construction in definition and hom-set characterization of adjunctions",
-      "Test a boundary case or counterexample for definition and hom-set characterization of adjunctions"
+      "Enunciar a definição e as hipóteses em definição e caracterização de adjunções por hom-conjuntos",
+      "Calcular a contagem finita ou a construção em definição e caracterização de adjunções por hom-conjuntos",
+      "Testar um caso limite ou contraexemplo para definição e caracterização de adjunções por hom-conjuntos"
     ]
   },
   {
-    "label": "Product-exponential adjunction in sets",
-    "section": "Product-exponential adjunction in sets",
+    "label": "Adjunção produto-exponencial em conjuntos",
+    "section": "Adjunção produto-exponencial em conjuntos",
     "subgoals": [
-      "State the definition and hypotheses in product-exponential adjunction in sets",
-      "Compute the finite count or construction in product-exponential adjunction in sets",
-      "Test a boundary case or counterexample for product-exponential adjunction in sets"
+      "Enunciar a definição e as hipóteses em adjunção produto-exponencial em conjuntos",
+      "Calcular a contagem finita ou a construção em adjunção produto-exponencial em conjuntos",
+      "Testar um caso limite ou contraexemplo para adjunção produto-exponencial em conjuntos"
     ]
   },
   {
-    "label": "Adjunctions between discrete categories",
-    "section": "Adjunctions between discrete categories",
+    "label": "Adjunções entre categorias discretas",
+    "section": "Adjunções entre categorias discretas",
     "subgoals": [
-      "State the definition and hypotheses in adjunctions between discrete categories",
-      "Compute the finite count or construction in adjunctions between discrete categories",
-      "Test a boundary case or counterexample for adjunctions between discrete categories"
+      "Enunciar a definição e as hipóteses em adjunções entre categorias discretas",
+      "Calcular a contagem finita ou a construção em adjunções entre categorias discretas",
+      "Testar um caso limite ou contraexemplo para adjunções entre categorias discretas"
     ]
   }
 ]

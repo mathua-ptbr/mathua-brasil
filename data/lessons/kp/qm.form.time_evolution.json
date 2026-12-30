@@ -1,29 +1,29 @@
 [
   {
-    "label": "Unitary time-evolution operator",
-    "section": "Unitary time-evolution operator",
+    "label": "Operador unitário de evolução temporal",
+    "section": "Operador de evolução temporal unitária",
     "subgoals": [
-      "Construct U(t) = sum exp(-i E_n t / hbar) |E_n><E_n| and verify unitarity U^dagger U = I",
-      "Compute survival probability |<psi(0)|U(t)|psi(0)>|^2 and revival times for two-level or multi-level systems",
-      "Check energy-time oscillation phases for unitary evolution under diagonal and Pauli Hamiltonians"
+      "Construir U(t) = soma exp(-i E_n t / hbar) |E_n><E_n| e verificar a unitariedade U^dagger U = I",
+      "Calcular a probabilidade de sobrevivência |<psi(0)|U(t)|psi(0)>|^2 e os tempos de revival para sistemas de dois níveis ou multiníveis",
+      "Verificar as fases de oscilação energia-tempo para a evolução unitária sob hamiltonianos diagonais e de Pauli"
     ]
   },
   {
-    "label": "Heisenberg picture and operator equations of motion",
-    "section": "Heisenberg picture and operator equations of motion",
+    "label": "Representação de Heisenberg e equações de movimento dos operadores",
+    "section": "Quadro de Heisenberg e equações de movimento para operadores",
     "subgoals": [
-      "Compute dA_H/dt = (i/hbar)[H, A_H] + (dA/dt)_H for position, momentum and spin observables",
-      "Identify conserved observables by testing [H, A] = 0",
-      "Verify that Schrodinger and Heisenberg pictures yield identical time-dependent expectation values"
+      "Calcular dA_H/dt = (i/hbar)[H, A_H] + (dA/dt)_H para os observáveis posição, momento e spin",
+      "Identificar observáveis conservados testando [H, A] = 0",
+      "Verificar que as representações de Schrödinger e de Heisenberg fornecem valores esperados dependentes do tempo idênticos"
     ]
   },
   {
-    "label": "Exact operator solutions via Baker-Campbell-Hausdorff",
-    "section": "Exact operator solutions via Baker-Campbell-Hausdorff",
+    "label": "Soluções exatas de operadores via Baker-Campbell-Hausdorff",
+    "section": "Soluções exatas para operadores via Baker-Campbell-Hausdorff",
     "subgoals": [
-      "Evaluate free-particle Heisenberg operator x_H(t) = x_0 + (p_0/m)t and compute unequal-time commutators [x_H(t), x_H(0)]",
-      "Solve harmonic oscillator ladder evolution a_H(t) = a_0 e^(-i omega t) and position evolution x_H(t)",
-      "Compute Larmor spin precession expectation values <S_x(t)> and <S_y(t)> in a static magnetic field"
+      "Calcular o operador de Heisenberg da partícula livre x_H(t) = x_0 + (p_0/m)t e calcular os comutadores em tempos distintos [x_H(t), x_H(0)]",
+      "Resolver a evolução dos operadores escada do oscilador harmônico a_H(t) = a_0 e^(-i omega t) e a evolução da posição x_H(t)",
+      "Calcular os valores esperados da precessão de spin de Larmor <S_x(t)> e <S_y(t)> em um campo magnético estático"
     ]
   }
 ]

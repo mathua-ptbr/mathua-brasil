@@ -1,29 +1,29 @@
 [
   {
-    "label": "The iteration count",
-    "section": "The iteration count",
+    "label": "O número de iterações",
+    "section": "O número de iterações",
     "subgoals": [
-      "Apply a reduction factor",
-      "Count the steps",
-      "Reach a target gap"
+      "Aplicar um fator de redução",
+      "Contar os passos",
+      "Atingir uma lacuna alvo"
     ]
   },
   {
-    "label": "Work per iteration",
-    "section": "Work per iteration",
+    "label": "Trabalho por iteração",
+    "section": "Trabalho por iteração",
     "subgoals": [
-      "Estimate a factorisation",
-      "Multiply by the steps",
-      "Compare two sizes"
+      "Estimar uma fatoração",
+      "Multiplicar pelos passos",
+      "Comparar dois tamanhos"
     ]
   },
   {
-    "label": "Polynomial bounds",
-    "section": "Polynomial bounds",
+    "label": "Cotas polinomiais",
+    "section": "Cotas polinomiais",
     "subgoals": [
-      "Read a worst-case bound",
-      "Separate dimension from accuracy",
-      "Predict the scaling"
+      "Ler uma cota de pior caso",
+      "Separar dimensão de precisão",
+      "Prever o escalonamento"
     ]
   }
 ]

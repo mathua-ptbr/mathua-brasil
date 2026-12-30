@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subsection Divisibility",
-    "section": "Subsection Divisibility",
+    "label": "Subseção Divisibilidade",
+    "section": "Subseção Divisibilidade",
     "subgoals": [
-      "Test whether m divides n via remainders",
-      "Write a as q times b plus remainder",
-      "Apply the division algorithm"
+      "Testar se m divide n por meio de restos",
+      "Escrever a como q vezes b mais o resto",
+      "Aplicar o algoritmo da divisão"
     ]
   },
   {
-    "label": "Subsection Solving Congruences",
-    "section": "Subsection Solving Congruences",
+    "label": "Subseção Resolução de Congruências",
+    "section": "Subseção Resolvendo Congruências",
     "subgoals": [
-      "Trial x in 0 through 4 for 3x+2=4 mod 5",
-      "Confirm x=4 as the least solution",
-      "Lift the solution to 4+5k"
+      "Testar x de 0 a 4 para 3x+2=4 módulo 5",
+      "Confirmar x=4 como a menor solução",
+      "Elevar a solução para 4+5k"
     ]
   },
   {
-    "label": "Subsection Solving Linear Diophantine Equations",
-    "section": "Subsection Solving Linear Diophantine Equations",
+    "label": "Subseção Resolução de Equações Diofantinas Lineares",
+    "section": "Subseção Resolvendo Equações Diofantinas Lineares",
     "subgoals": [
-      "Check gcd(51,87) divides 123",
-      "Convert to a congruence modulo 17",
-      "Plug back to solve for x and y"
+      "Verificar se mdc(51,87) divide 123",
+      "Converter para uma congruência módulo 17",
+      "Substituir de volta para resolver em x e y"
     ]
   }
 ]

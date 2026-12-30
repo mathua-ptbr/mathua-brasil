@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pairwise majority contests",
-    "section": "Pairwise majority contests",
+    "label": "Disputas por maioria em confrontos dois a dois",
+    "section": "Disputas majoritárias par a par",
     "subgoals": [
-      "Count pairwise majority contests among alternatives",
-      "Define a Condorcet winner and a Condorcet cycle",
-      "Explain how pairwise comparisons expose majority intransitivity"
+      "Contar disputas por maioria em confrontos dois a dois entre alternativas",
+      "Definir um vencedor de Condorcet e um ciclo de Condorcet",
+      "Explicar como as comparações dois a dois revelam a intransitividade da maioria"
     ]
   },
   {
-    "label": "Borda count and positional scoring",
-    "section": "Borda count and positional scoring",
+    "label": "Contagem de Borda e pontuação posicional",
+    "section": "Contagem de Borda e pontuação posicional",
     "subgoals": [
-      "Compute Borda points for a candidate at a given rank",
-      "Compare Borda scores under different ranking profiles",
-      "Explain why positional scoring can disagree with pairwise majority"
+      "Calcular os pontos de Borda de um candidato em uma dada posição",
+      "Comparar as pontuações de Borda sob diferentes perfis de ordenação",
+      "Explicar por que a pontuação posicional pode divergir da maioria em confrontos dois a dois"
     ]
   },
   {
-    "label": "Condorcet margins from a preference profile",
-    "section": "Condorcet margins from a preference profile",
+    "label": "Margens de Condorcet a partir de um perfil de preferências",
+    "section": "Margens de Condorcet a partir de um perfil de preferências",
     "subgoals": [
-      "Compute a pairwise majority margin from a three-type profile",
-      "Recognize a Condorcet cycle from cyclic preferences",
-      "Translate percentage support into winning and losing coalitions"
+      "Calcular uma margem de maioria dois a dois a partir de um perfil de três tipos",
+      "Reconhecer um ciclo de Condorcet a partir de preferências cíclicas",
+      "Traduzir o apoio percentual em coalizões vencedoras e perdedoras"
     ]
   }
 ]

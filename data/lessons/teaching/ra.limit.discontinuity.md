@@ -1,15 +1,15 @@
-# Classification of Discontinuities
+# Classificação de Descontinuidades
 
-**Discontinuity:** a point at which a function fails to be continuous; the failure is classified by whether the one-sided limits exist and whether they agree with each other and with the value.
+**Descontinuidade:** um ponto no qual uma função deixa de ser contínua; a falha é classificada conforme os limites laterais existam e conforme concordem entre si e com o valor.
 
-## The three kinds
+## Os três tipos
 
-A discontinuity at a point is classified by the behaviour of the one-sided limits. It is removable when the two-sided limit exists but differs from the value, or the value is undefined; the gap can be closed by redefining a single number. It is a jump when both one-sided limits exist, are finite, and are different. It is essential, or of the second kind, when at least one one-sided limit fails to exist, whether by escaping to infinity or by oscillating without a limit.
+Uma descontinuidade em um ponto é classificada pelo comportamento dos limites laterais. Ela é removível quando o limite bilateral existe, mas difere do valor, ou quando o valor não está definido; a lacuna pode ser fechada redefinindo um único número. Ela é de salto quando ambos os limites laterais existem, são finitos e são diferentes. Ela é essencial, ou de segunda espécie, quando ao menos um limite lateral não existe, seja escapando para o infinito, seja oscilando sem limite.
 
-## Removable and jump examples
+## Exemplos de removível e de salto
 
-The function equal to zero everywhere except at zero, where it equals one, has a removable discontinuity: the limit there is zero and the value is one, so redefining the single value repairs the function. The sign function has a jump at zero, with left limit minus one and right limit one, and no redefinition at the single point can bridge the two. The distinction matters because a removable discontinuity leaves the limit intact, while a jump is a genuine step that no change at one point can remove.
+A função igual a zero em todos os pontos, exceto em zero, onde vale um, tem uma descontinuidade removível: o limite ali é zero e o valor é um, de modo que redefinir o único valor conserta a função. A função sinal tem um salto em zero, com limite à esquerda igual a menos um e limite à direita igual a um, e nenhuma redefinição no ponto isolado consegue unir os dois. A distinção importa porque uma descontinuidade removível deixa o limite intacto, enquanto um salto é um degrau genuíno que nenhuma mudança em um único ponto consegue eliminar.
 
-## Points at infinity and oscillation
+## Pontos no infinito e oscilação
 
-Discontinuities are not only finite jumps. The function one over x has an infinite discontinuity at zero, since neither one-sided limit is finite. The function that oscillates faster and faster near zero, such as sine of one over x, has an essential discontinuity there because the one-sided limits do not exist at all. Monotone functions are better behaved: their only discontinuities can be jumps, and there can be no more than countably many of them.
+As descontinuidades não são apenas saltos finitos. A função um sobre x tem uma descontinuidade infinita em zero, pois nenhum dos limites laterais é finito. A função que oscila cada vez mais rápido perto de zero, como o seno de um sobre x, tem ali uma descontinuidade essencial porque os limites laterais não existem de modo algum. As funções monótonas têm comportamento melhor: suas únicas descontinuidades podem ser saltos, e não pode haver mais do que uma quantidade enumerável delas.

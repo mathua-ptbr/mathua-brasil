@@ -1,29 +1,29 @@
 [
   {
-    "label": "Binary rate-distortion curve",
-    "section": "Binary rate-distortion curve",
+    "label": "Curva taxa-distorção binária",
+    "section": "Curva de taxa-distorção binária",
     "subgoals": [
-      "State the definition and hypotheses for Binary rate-distortion curve",
-      "Work through the derivation or bound in Binary rate-distortion curve",
-      "Apply Binary rate-distortion curve to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da curva taxa-distorção binária",
+      "Desenvolver a dedução ou o limitante da curva taxa-distorção binária",
+      "Aplicar a curva taxa-distorção binária a um caso finito concreto"
     ]
   },
   {
-    "label": "Gaussian rate-distortion curve",
-    "section": "Gaussian rate-distortion curve",
+    "label": "Curva taxa-distorção gaussiana",
+    "section": "Curva de taxa-distorção gaussiana",
     "subgoals": [
-      "State the definition and hypotheses for Gaussian rate-distortion curve",
-      "Work through the derivation or bound in Gaussian rate-distortion curve",
-      "Apply Gaussian rate-distortion curve to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da curva taxa-distorção gaussiana",
+      "Desenvolver a dedução ou o limitante da curva taxa-distorção gaussiana",
+      "Aplicar a curva taxa-distorção gaussiana a um caso finito concreto"
     ]
   },
   {
-    "label": "Comparing curves and designing quantizers",
-    "section": "Comparing curves and designing quantizers",
+    "label": "Comparação de curvas e projeto de quantizadores",
+    "section": "Comparando curvas e projetando quantizadores",
     "subgoals": [
-      "State the definition and hypotheses for Comparing curves and designing quantizers",
-      "Work through the derivation or bound in Comparing curves and designing quantizers",
-      "Apply Comparing curves and designing quantizers to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da comparação de curvas e projeto de quantizadores",
+      "Desenvolver a dedução ou o limitante da comparação de curvas e projeto de quantizadores",
+      "Aplicar a comparação de curvas e projeto de quantizadores a um caso finito concreto"
     ]
   }
 ]

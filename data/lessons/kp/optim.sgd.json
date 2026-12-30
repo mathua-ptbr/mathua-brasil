@@ -1,29 +1,29 @@
 [
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Apply one sampled step",
-      "Predict the next iterate",
-      "Compare two directions"
+      "Aplicar um passo amostrado",
+      "Prever a próxima iterada",
+      "Comparar duas direções"
     ]
   },
   {
-    "label": "Step sizes",
-    "section": "Step sizes",
+    "label": "Tamanhos do passo",
+    "section": "Tamanhos do passo",
     "subgoals": [
-      "Evaluate a schedule",
-      "Choose a fixed step",
-      "Shrink the neighbourhood"
+      "Avaliar um cronograma",
+      "Escolher um passo fixo",
+      "Reduzir a vizinhança"
     ]
   },
   {
-    "label": "What is guaranteed",
-    "section": "What is guaranteed",
+    "label": "O que é garantido",
+    "section": "O que é garantido",
     "subgoals": [
-      "State the stationarity target",
-      "Average the iterates",
-      "Separate convex from nonconvex"
+      "Enunciar o alvo de estacionariedade",
+      "Fazer a média das iteradas",
+      "Separar o caso convexo do não convexo"
     ]
   }
 ]

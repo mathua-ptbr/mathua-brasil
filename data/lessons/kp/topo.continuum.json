@@ -1,29 +1,29 @@
 [
   {
-    "label": "Connected unions",
-    "section": "Connected unions",
+    "label": "Uniões conexas",
+    "section": "Uniões conexas",
     "subgoals": [
-      "State the relation behind continua",
-      "Identify the data in connected unions",
-      "Carry out the connected unions step"
+      "Enunciar a relação por trás dos contínuos",
+      "Identificar os dados em uniões conexas",
+      "Executar a etapa de uniões conexas"
     ]
   },
   {
-    "label": "The continuum test",
-    "section": "The continuum test",
+    "label": "O teste do contínuo",
+    "section": "O teste do contínuo",
     "subgoals": [
-      "State the relation behind continua",
-      "Identify the data in the continuum test",
-      "Carry out the the continuum test step"
+      "Enunciar a relação por trás dos contínuos",
+      "Identificar os dados no teste do contínuo",
+      "Executar a etapa do teste do contínuo"
     ]
   },
   {
-    "label": "Cut points",
-    "section": "Cut points",
+    "label": "Pontos de corte",
+    "section": "Pontos de corte",
     "subgoals": [
-      "State the relation behind continua",
-      "Identify the data in cut points",
-      "Carry out the cut points step"
+      "Enunciar a relação por trás dos contínuos",
+      "Identificar os dados em pontos de corte",
+      "Executar a etapa de pontos de corte"
     ]
   }
 ]

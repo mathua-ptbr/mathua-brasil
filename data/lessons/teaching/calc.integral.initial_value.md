@@ -1,27 +1,27 @@
-# Initial value problems for antiderivatives
+# Problemas de valor inicial para primitivas
 
-This lesson develops initial value problems for antiderivatives through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve problemas de valor inicial para primitivas por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## From a rate to a family of functions
+## De uma taxa a uma família de funções
 
-An antiderivative recovers a function from its derivative, but only up to an additive constant. The constant represents a vertical shift and does not change the derivative.
+Uma primitiva recupera uma função a partir de sua derivada, mas apenas a menos de uma constante aditiva. A constante representa um deslocamento vertical e não altera a derivada.
 
-Write the general antiderivative with a plus C. The family contains every function with the given derivative. A graph of the family is a stack of parallel curves.
+Escreva a primitiva geral com um mais C. A família contém todas as funções com a derivada dada. O gráfico da família é um empilhamento de curvas paralelas.
 
-The indefinite integral sign denotes the whole family. A definite integral denotes one number. Keeping the two notations separate avoids confusion later.
+O sinal de integral indefinida denota toda a família. Uma integral definida denota um único número. Manter as duas notações separadas evita confusão mais adiante.
 
-## Using an initial condition
+## Usando uma condição inicial
 
-An initial condition gives the value of the function at one input. Substitute that input and value into the general antiderivative and solve for the constant.
+Uma condição inicial fornece o valor da função em uma entrada. Substitua essa entrada e esse valor na primitiva geral e resolva para a constante.
 
-After the constant is known, the solution is unique on the interval where the antiderivative is valid. State that interval when the function has a restricted domain.
+Depois que a constante é conhecida, a solução é única no intervalo em que a primitiva é válida. Enuncie esse intervalo quando a função tiver domínio restrito.
 
-Check the answer by differentiating it and by substituting the initial input. Both checks should recover the original data.
+Verifique a resposta derivando-a e substituindo a entrada inicial. Ambas as verificações devem recuperar os dados originais.
 
-## Second-order initial value problems
+## Problemas de valor inicial de segunda ordem
 
-When the second derivative is given, integrate once to obtain the first derivative and again to obtain the function. Each integration introduces a constant.
+Quando a segunda derivada é dada, integre uma vez para obter a primeira derivada e novamente para obter a função. Cada integração introduz uma constante.
 
-Two initial conditions are therefore needed, typically the value of the function and the value of its derivative at the same input. Use the derivative condition first.
+Duas condições iniciais são, portanto, necessárias, tipicamente o valor da função e o valor de sua derivada na mesma entrada. Use primeiro a condição sobre a derivada.
 
-This pattern is the simplest differential equation. The same idea extends to higher derivatives, where one condition is needed for each integration.
+Esse padrão é a equação diferencial mais simples. A mesma ideia se estende a derivadas de ordem superior, em que é necessária uma condição para cada integração.

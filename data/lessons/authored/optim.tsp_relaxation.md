@@ -1,19 +1,19 @@
-# Travelling salesman relaxations
+# Relaxações do problema do caixeiro viajante
 
-The travelling salesman problem asks for the shortest tour that visits every city once. Its standard relaxation assigns two edges to every city, which permits a set of disjoint subtours rather than a single tour.
+O problema do caixeiro viajante pede o passeio mais curto que visita cada cidade uma vez. Sua relaxação padrão atribui duas arestas a cada cidade, o que permite um conjunto de subtours disjuntos em vez de um único passeio.
 
-## The degree relaxation
+## A relaxação de grau
 
-The assignment relaxation is easy and its bound is usually weak. The gap comes from solutions made of several disjoint cycles, each satisfying the degree constraints locally.
+A relaxação de designação é fácil e seu limitante costuma ser fraco. A folga vem de soluções formadas por vários ciclos disjuntos, cada um satisfazendo localmente as restrições de grau.
 
-## Subtour elimination
+## Eliminação de subtours
 
-A cut forbids a subset of cities from forming a closed cycle. There are exponentially many subsets, so the cuts are separated on demand by a min-cut computation.
+Um corte proíbe que um subconjunto de cidades forme um ciclo fechado. Há exponencialmente muitos subconjuntos, então os cortes são separados sob demanda por meio de um cálculo de corte mínimo.
 
-## The strength ladder
+## A escada de força
 
-Adding subtour cuts, then comb inequalities, then general blossom inequalities tightens the bound step by step. Each level costs a harder separation routine and buys a smaller gap.
+Adicionar cortes de subtour, depois desigualdades de corte e, em seguida, desigualdades gerais de blossom aperta o limitante passo a passo. Cada nível custa uma rotina de separação mais difícil e compra uma folga menor.
 
-To check your understanding, assign two edges per city, separate a city subset and add subtour cuts.
+Para verificar seu entendimento, atribua duas arestas por cidade, separe um subconjunto de cidades e adicione cortes de subtour.
 
-The salesman relaxation is a degree problem plus cycle elimination, and the value of a cut family is measured by how much of the gap it closes.
+A relaxação do caixeiro viajante é um problema de grau mais eliminação de ciclos, e o valor de uma família de cortes é medido por quanto da folga ela fecha.

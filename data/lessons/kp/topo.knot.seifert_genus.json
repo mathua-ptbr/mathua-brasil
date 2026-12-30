@@ -1,29 +1,29 @@
 [
   {
-    "label": "Torus knots",
-    "section": "Torus knots",
+    "label": "Nós no toro",
+    "section": "Nós toroidais",
     "subgoals": [
-      "Multiply the shifted parameters",
-      "Halve the product",
-      "Check the trefoil"
+      "Multiplicar os parâmetros deslocados",
+      "Dividir o produto pela metade",
+      "Verificar o trevo"
     ]
   },
   {
-    "label": "Connected sums",
-    "section": "Connected sums",
+    "label": "Somas conexas",
+    "section": "Somas conexas",
     "subgoals": [
-      "Add the genera",
-      "Check two trefoils",
-      "Compare with the crossing number"
+      "Somar os gêneros",
+      "Verificar dois trevos",
+      "Comparar com o número de cruzamentos"
     ]
   },
   {
-    "label": "The unknot",
-    "section": "The unknot",
+    "label": "O nó trivial",
+    "section": "O nó trivial",
     "subgoals": [
-      "Read the genus",
-      "Recognise the disc",
-      "Check the trefoil"
+      "Ler o gênero",
+      "Reconhecer o disco",
+      "Verificar o trevo"
     ]
   }
 ]

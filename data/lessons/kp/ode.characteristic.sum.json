@@ -1,29 +1,29 @@
 [
   {
-    "label": "From the equation to the polynomial",
-    "section": "From the equation to the polynomial",
+    "label": "Da equação ao polinômio",
+    "section": "Da equação ao polinômio",
     "subgoals": [
-      "Replace derivatives by powers",
-      "Name the characteristic equation",
-      "Say why the substitution works"
+      "Substituir derivadas por potências",
+      "Nomear a equação característica",
+      "Explicar por que a substituição funciona"
     ]
   },
   {
-    "label": "The coefficients as sums and products",
-    "section": "The coefficients as sums and products",
+    "label": "Os coeficientes como somas e produtos",
+    "section": "Os coeficientes como somas e produtos",
     "subgoals": [
-      "State the sum of the roots",
-      "State the product",
-      "Read them without solving"
+      "Enunciar a soma das raízes",
+      "Enunciar o produto",
+      "Lê-los sem resolver"
     ]
   },
   {
-    "label": "Why the sum matters",
-    "section": "Why the sum matters",
+    "label": "Por que a soma importa",
+    "section": "Por que a soma importa",
     "subgoals": [
-      "Connect the sum to stability",
-      "Connect the product to the shape",
-      "Answer a stability question"
+      "Relacionar a soma à estabilidade",
+      "Relacionar o produto à forma",
+      "Responder a uma questão de estabilidade"
     ]
   }
 ]

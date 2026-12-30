@@ -1,29 +1,29 @@
 [
   {
-    "label": "Leslie matrix construction",
-    "section": "Leslie matrix construction",
+    "label": "Construção da matriz de Leslie",
+    "section": "Construção da matriz de Leslie",
     "subgoals": [
-      "Build a two-stage Leslie matrix from fecundities and survival",
-      "Project an age vector one step by matrix multiplication",
-      "Verify that survival entries lie in [0,1] and fecundities are nonnegative"
+      "Construir uma matriz de Leslie de dois estágios a partir das fecundidades e da sobrevivência",
+      "Projetar um vetor de idades em um passo por multiplicação de matrizes",
+      "Verificar que as entradas de sobrevivência estão em [0,1] e que as fecundidades são não negativas"
     ]
   },
   {
-    "label": "Eigenvalues and asymptotic growth",
-    "section": "Eigenvalues and asymptotic growth",
+    "label": "Autovalores e crescimento assintótico",
+    "section": "Autovalores e crescimento assintótico",
     "subgoals": [
-      "Derive the characteristic equation of a two-stage Leslie matrix",
-      "Solve the quadratic for the dominant eigenvalue",
-      "Explain why the dominant eigenvalue determines long-run growth"
+      "Deduzir a equação característica de uma matriz de Leslie de dois estágios",
+      "Resolver a equação do 2º grau para o autovalor dominante",
+      "Explicar por que o autovalor dominante determina o crescimento a longo prazo"
     ]
   },
   {
-    "label": "Stable age distribution",
-    "section": "Stable age distribution",
+    "label": "Distribuição etária estável",
+    "section": "Distribuição etária estável",
     "subgoals": [
-      "Solve Lv=lambda v for the eigenvector of a two-stage matrix",
-      "Normalize the eigenvector to obtain age-class fractions",
-      "Show how survival and the dominant eigenvalue set the older stage share"
+      "Resolver Lv=lambda v para o autovetor de uma matriz de dois estágios",
+      "Normalizar o autovetor para obter as frações das classes de idade",
+      "Mostrar como a sobrevivência e o autovalor dominante determinam a proporção do estágio mais velho"
     ]
   }
 ]

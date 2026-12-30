@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covariate shift",
-    "section": "Covariate shift",
+    "label": "Deslocamento de covariáveis",
+    "section": "Deslocamento de covariáveis",
     "subgoals": [
-      "Fix the conditional",
-      "Move the inputs",
-      "Reweight by the ratio"
+      "Fixar a condicional",
+      "Mover as entradas",
+      "Reponderar pela razão"
     ]
   },
   {
-    "label": "Label shift",
-    "section": "Label shift",
+    "label": "Deslocamento de rótulos",
+    "section": "Deslocamento de rótulos",
     "subgoals": [
-      "Fix the class conditionals",
-      "Move the prior",
-      "Adjust the prediction"
+      "Fixar as condicionais de classe",
+      "Mover a priori",
+      "Ajustar a predição"
     ]
   },
   {
-    "label": "The measurement",
-    "section": "The measurement",
+    "label": "A medição",
+    "section": "A medida",
     "subgoals": [
-      "Compute the distance",
-      "Bound the change",
-      "Compare with zero"
+      "Calcular a distância",
+      "Limitar a mudança",
+      "Comparar com zero"
     ]
   }
 ]

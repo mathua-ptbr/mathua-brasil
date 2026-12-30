@@ -1,21 +1,21 @@
-# RMSProp optimization
+# Otimização RMSProp
 
-## The decayed average
+## A média decaída
 
-RMSProp keeps a decayed average of squared gradients. The average gives more weight to recent gradients and less to old ones. The decay rate controls how quickly the memory fades.
+O RMSProp mantém uma média decaída dos gradientes ao quadrado. A média dá mais peso aos gradientes recentes e menos aos antigos. A taxa de decaimento controla a rapidez com que a memória se desvanece.
 
-The square root of the average scales the gradient. A large average produces a smaller update, which stabilizes training.
+A raiz quadrada da média escala o gradiente. Uma média grande produz uma atualização menor, o que estabiliza o treinamento.
 
-## The update
+## A atualização
 
-The update is the learning rate times the gradient divided by the square root of the decayed average. The parameter moves opposite the gradient.
+A atualização é a taxa de aprendizado multiplicada pelo gradiente dividido pela raiz quadrada da média decaída. O parâmetro se move em sentido oposto ao gradiente.
 
-A small constant is often added inside the square root to avoid division by zero. The structure of the update is the same with or without it.
+Uma pequena constante costuma ser adicionada dentro da raiz quadrada para evitar divisão por zero. A estrutura da atualização é a mesma com ou sem ela.
 
-## Comparing with AdaGrad
+## Comparando com o AdaGrad
 
-AdaGrad accumulates every squared gradient, so its denominator grows without bound. RMSProp forgets old gradients, so its denominator can shrink and its updates can remain useful.
+O AdaGrad acumula todos os gradientes ao quadrado, então seu denominador cresce sem limite. O RMSProp esquece os gradientes antigos, então seu denominador pode diminuir e suas atualizações podem continuar úteis.
 
-The decay rate is the main difference. A decay near one remembers longer, while a smaller decay reacts faster to recent gradients.
+A taxa de decaimento é a principal diferença. Um decaimento próximo de um lembra por mais tempo, enquanto um decaimento menor reage mais rápido aos gradientes recentes.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reafirmar a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

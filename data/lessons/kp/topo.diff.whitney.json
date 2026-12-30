@@ -1,29 +1,29 @@
 [
   {
-    "label": "The embedding dimension",
-    "section": "The embedding dimension",
+    "label": "A dimensão de mergulho",
+    "section": "A dimensão de imersão",
     "subgoals": [
-      "Double the manifold dimension",
-      "Check a curve",
-      "Check a surface"
+      "Dobrar a dimensão da variedade",
+      "Verificar uma curva",
+      "Verificar uma superfície"
     ]
   },
   {
-    "label": "Immersions",
-    "section": "Immersions",
+    "label": "Imersões",
+    "section": "Imersões",
     "subgoals": [
-      "Subtract one from twice the dimension",
-      "Check a surface",
-      "Check a three-manifold"
+      "Subtrair um do dobro da dimensão",
+      "Verificar uma superfície",
+      "Verificar uma variedade tridimensional"
     ]
   },
   {
-    "label": "Codimension",
-    "section": "Codimension",
+    "label": "Codimensão",
+    "section": "Codimensão",
     "subgoals": [
-      "Read the codimension",
-      "Check a curve in the plane",
-      "Check a surface in four-space"
+      "Ler a codimensão",
+      "Verificar uma curva no plano",
+      "Verificar uma superfície no espaço quadridimensional"
     ]
   }
 ]

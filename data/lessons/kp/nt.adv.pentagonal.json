@@ -1,29 +1,29 @@
 [
   {
-    "label": "The pentagonal sequence",
-    "section": "The pentagonal sequence",
+    "label": "A sequência pentagonal",
+    "section": "A sequência pentagonal",
     "subgoals": [
-      "State the governing relation for pentagonal numbers",
-      "Identify the quantities in the pentagonal numbers step",
-      "Carry out the pentagonal numbers computation"
+      "Enunciar a relação que rege os números pentagonais",
+      "Identificar as quantidades na etapa dos números pentagonais",
+      "Realizar o cálculo dos números pentagonais"
     ]
   },
   {
-    "label": "The inverse index",
-    "section": "The inverse index",
+    "label": "O índice inverso",
+    "section": "O índice inverso",
     "subgoals": [
-      "State the governing relation for pentagonal numbers",
-      "Identify the quantities in the the inverse index step",
-      "Carry out the the inverse index computation"
+      "Enunciar a relação que rege os números pentagonais",
+      "Identificar as quantidades na etapa do índice inverso",
+      "Realizar o cálculo do índice inverso"
     ]
   },
   {
-    "label": "Counting pentagonal numbers",
-    "section": "Counting pentagonal numbers",
+    "label": "Contagem de números pentagonais",
+    "section": "Contando números pentagonais",
     "subgoals": [
-      "State the governing relation for pentagonal numbers",
-      "Identify the quantities in the counting pentagonal numbers step",
-      "Carry out the counting pentagonal numbers computation"
+      "Enunciar a relação que rege os números pentagonais",
+      "Identificar as quantidades na etapa da contagem de números pentagonais",
+      "Realizar o cálculo da contagem de números pentagonais"
     ]
   }
 ]

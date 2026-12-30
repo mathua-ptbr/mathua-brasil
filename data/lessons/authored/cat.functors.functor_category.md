@@ -1,41 +1,41 @@
-# Functor categories
+# Categorias de funtores
 
-Given categories $\mathcal{C}$ and $\mathcal{D}$, the functor category $[\mathcal{C},\mathcal{D}]$ has functors as objects and natural transformations as morphisms. It packages all functors and all coherent comparisons between them into one category. This lesson defines the functor category, counts its objects and morphisms on discrete and thin categories and studies its isomorphisms.
+Dadas as categorias $\mathcal{C}$ e $\mathcal{D}$, a categoria de funtores $[\mathcal{C},\mathcal{D}]$ tem funtores como objetos e transformações naturais como morfismos. Ela empacota todos os funtores e todas as comparações coerentes entre eles em uma única categoria. Esta lição define a categoria de funtores, conta seus objetos e morfismos em categorias discretas e finas e estuda seus isomorfismos.
 
-## Definition and notation
+## Definição e notação
 
-For categories $\mathcal{C}$ and $\mathcal{D}$, the **functor category** $[\mathcal{C},\mathcal{D}]$ has as objects all functors $F:\mathcal{C}\to\mathcal{D}$. A morphism from $F$ to $G$ is a natural transformation $\alpha:F\Rightarrow G$, with composition given by vertical composition of natural transformations and identity morphisms given by identity natural transformations. When $\mathcal{D}=\mathbf{Set}$, the functor category $[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ is the category of presheaves on $\mathcal{C}$.
+Para categorias $\mathcal{C}$ e $\mathcal{D}$, a **categoria de funtores** $[\mathcal{C},\mathcal{D}]$ tem como objetos todos os funtores $F:\mathcal{C}\to\mathcal{D}$. Um morfismo de $F$ para $G$ é uma transformação natural $\alpha:F\Rightarrow G$, com composição dada pela composição vertical de transformações naturais e morfismos identidade dados por transformações naturais identidade. Quando $\mathcal{D}=\mathbf{Set}$, a categoria de funtores $[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ é a categoria de pré-feixes sobre $\mathcal{C}$.
 
-## Objects of a functor category
+## Objetos de uma categoria de funtores
 
-Objects of $[\mathcal{C},\mathcal{D}]$ are functors. If both categories are discrete with $n$ and $m$ objects, a functor is an arbitrary assignment of one of the $m$ target objects to each of the $n$ source objects, so the functor category has $m^n$ objects. There are no nontrivial morphism constraints because the source has only identities.
+Os objetos de $[\mathcal{C},\mathcal{D}]$ são funtores. Se ambas as categorias são discretas com $n$ e $m$ objetos, um funtor é uma atribuição arbitrária de um dos $m$ objetos-alvo a cada um dos $n$ objetos-fonte, de modo que a categoria de funtores tem $m^n$ objetos. Não há restrições não triviais sobre morfismos porque a fonte tem apenas identidades.
 
-## Natural transformations as morphisms
+## Transformações naturais como morfismos
 
-Morphisms in a functor category are natural transformations. Let $D$ be the discrete category on $n$ objects and $C$ the thin category of a chain with $m$ elements. A morphism $F\to G$ in $[D,C]$ is a natural transformation, which chooses for each of the $n$ objects a pair of values $f\le g$ in the chain. There are $m(m+1)/2$ such pairs per object and the choices are independent, so the functor category has $(m(m+1)/2)^n$ morphisms in total.
+Os morfismos em uma categoria de funtores são transformações naturais. Seja $D$ a categoria discreta sobre $n$ objetos e $C$ a categoria fina de uma cadeia com $m$ elementos. Um morfismo $F\to G$ em $[D,C]$ é uma transformação natural, que escolhe para cada um dos $n$ objetos um par de valores $f\le g$ na cadeia. Há $m(m+1)/2$ tais pares por objeto e as escolhas são independentes, de modo que a categoria de funtores tem $(m(m+1)/2)^n$ morfismos no total.
 
-## Isomorphisms in a functor category
+## Isomorfismos em uma categoria de funtores
 
-Isomorphisms in $[D,C]$ are natural isomorphisms. Since $C$ is a thin category, its only isomorphisms are identities, so a natural isomorphism $F\to G$ forces $F=G$ and is the identity transformation. Every object has exactly one automorphism and there are no isomorphisms between distinct objects. Since there are $m^n$ objects, the functor category has exactly $m^n$ isomorphisms in total.
+Os isomorfismos em $[D,C]$ são isomorfismos naturais. Como $C$ é uma categoria fina, seus únicos isomorfismos são identidades, então um isomorfismo natural $F\to G$ força $F=G$ e é a transformação identidade. Todo objeto tem exatamente um automorfismo e não há isomorfismos entre objetos distintos. Como há $m^n$ objetos, a categoria de funtores tem exatamente $m^n$ isomorfismos no total.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** The functor category $[\mathcal{C},\mathcal{D}]$ is a category and its isomorphisms are precisely the natural isomorphisms.
+**Proposição.** A categoria de funtores $[\mathcal{C},\mathcal{D}]$ é uma categoria e seus isomorfismos são precisamente os isomorfismos naturais.
 
-- Proof. Composition of natural transformations is associative and has identity components $1_{F(x)}$, so the category axioms hold. If a natural transformation $\alpha:F\Rightarrow G$ is an isomorphism in $[\mathcal{C},\mathcal{D}]$, it has a natural inverse $\beta$ and evaluating at each object shows every component $\alpha_x$ is an isomorphism. Conversely if every component is an isomorphism, the componentwise inverses assemble into a natural transformation by the same calculation as in the theorem on natural isomorphisms, so $\alpha$ is invertible in the functor category.
+- Prova. A composição de transformações naturais é associativa e tem componentes identidade $1_{F(x)}$, de modo que os axiomas de categoria valem. Se uma transformação natural $\alpha:F\Rightarrow G$ é um isomorfismo em $[\mathcal{C},\mathcal{D}]$, ela tem um inverso natural $\beta$ e avaliar em cada objeto mostra que toda componente $\alpha_x$ é um isomorfismo. Reciprocamente, se toda componente é um isomorfismo, os inversos componente a componente se organizam em uma transformação natural pelo mesmo cálculo do teorema sobre isomorfismos naturais, de modo que $\alpha$ é invertível na categoria de funtores.
 
-## Worked example
+## Exemplo resolvido
 
-For discrete $D$ on 3 objects and discrete $E$ on 4 objects, the functor category $[D,E]$ has $4^3=64$ objects and only identity morphisms. For $D$ discrete on 2 objects and $C$ a chain of 3 elements, $[D,C]$ has $3^2=9$ objects and $(3\cdot4/2)^2=6^2=36$ morphisms in total, of which 9 are identities and 9 are isomorphisms.
+Para $D$ discreta sobre 3 objetos e $E$ discreta sobre 4 objetos, a categoria de funtores $[D,E]$ tem $4^3=64$ objetos e apenas morfismos identidade. Para $D$ discreta sobre 2 objetos e $C$ uma cadeia de 3 elementos, $[D,C]$ tem $3^2=9$ objetos e $(3\cdot4/2)^2=6^2=36$ morfismos no total, dos quais 9 são identidades e 9 são isomorfismos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The functor category $[\mathbf{Set},\mathbf{Set}]$ is not thin and morphisms in a functor category are not arbitrary families. Let $F=G$ be the identity functor on $\mathbf{Set}$ and define $\alpha_X:X\to X$ to be the identity for every set $X$ except $X=\{0,1\}$, where $\alpha_X$ swaps 0 and 1. Take the function $f:\{*\}\to\{0,1\}$ with $f(*)=0$. Naturality would require $\alpha_{\{0,1\}}(f(*))=f(\alpha_{\{*\}}(*))$, which says $1=0$, a contradiction. Hence this family of components is not a natural transformation.
+A categoria de funtores $[\mathbf{Set},\mathbf{Set}]$ não é fina e os morfismos em uma categoria de funtores não são famílias arbitrárias. Seja $F=G$ o funtor identidade em $\mathbf{Set}$ e defina $\alpha_X:X\to X$ como a identidade para todo conjunto $X$, exceto $X=\{0,1\}$, onde $\alpha_X$ troca 0 e 1. Tome a função $f:\{*\}\to\{0,1\}$ com $f(*)=0$. A naturalidade exigiria $\alpha_{\{0,1\}}(f(*))=f(\alpha_{\{*\}}(*))$, o que diz $1=0$, uma contradição. Portanto, essa família de componentes não é uma transformação natural.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to treat morphisms in a functor category as arbitrary families of morphisms in the target. A family $(\alpha_x)$ is a morphism only if every naturality square commutes. On a discrete source category the naturality condition happens to be empty, which can hide this requirement in simple examples.
+Um erro comum é tratar os morfismos em uma categoria de funtores como famílias arbitrárias de morfismos no alvo. Uma família $(\alpha_x)$ é um morfismo somente se todo quadrado de naturalidade comuta. Em uma categoria-fonte discreta, a condição de naturalidade acaba sendo vazia, o que pode ocultar esse requisito em exemplos simples.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on natural transformations and functor categories. It leads to the Yoneda embedding, presheaf categories, equivalences of categories and the definition of adjoint functors via natural isomorphisms of hom-functors.
+Esta lição se baseia em transformações naturais e categorias de funtores. Ela leva ao mergulho de Yoneda, às categorias de pré-feixes, às equivalências de categorias e à definição de funtores adjuntos por meio de isomorfismos naturais de hom-funtores.

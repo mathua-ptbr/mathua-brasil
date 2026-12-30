@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Assign a list to each vertex",
-      "Choose one colour per list",
-      "Keep adjacent choices distinct"
+      "Atribuir uma lista a cada vértice",
+      "Escolher uma cor por lista",
+      "Manter escolhas distintas entre vértices adjacentes"
     ]
   },
   {
-    "label": "Relation to chromatic number",
-    "section": "Relation to chromatic number",
+    "label": "Relação com o número cromático",
+    "section": "Relação com o número cromático",
     "subgoals": [
-      "Use identical lists",
-      "Recover ordinary colouring",
-      "Find a strict gap"
+      "Usar listas idênticas",
+      "Recuperar a coloração usual",
+      "Encontrar uma diferença estrita"
     ]
   },
   {
-    "label": "Basic values",
-    "section": "Basic values",
+    "label": "Valores básicos",
+    "section": "Valores básicos",
     "subgoals": [
-      "Colour a path from lists",
-      "Handle an even cycle",
-      "Handle an odd cycle"
+      "Colorir um caminho a partir de listas",
+      "Tratar um ciclo par",
+      "Tratar um ciclo ímpar"
     ]
   }
 ]

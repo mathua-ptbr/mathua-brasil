@@ -1,17 +1,17 @@
-# Prime and Maximal Ideals
+# Ideais primos e maximais
 
-Throughout this lesson $R$ is a commutative ring with identity. That convention matters, because the equivalences below read the quotient $R/I$, and the commutative setting is what makes $R/I$ a ring whose arithmetic reflects divisibility in $R$.
+Ao longo desta aula, $R$ é um anel comutativo com identidade. Essa convenção importa, porque as equivalências abaixo leem o quociente $R/I$, e é o contexto comutativo que faz de $R/I$ um anel cuja aritmética reflete a divisibilidade em $R$.
 
-## Quotients that are domains or fields
+## Quocientes que são domínios ou corpos
 
-An ideal $P$ is prime when $R/P$ is an integral domain, and an ideal $M$ is maximal when $R/M$ is a field. Multiplication in the quotient is $(a + P)(b + P) = ab + P$, so $ab \in P$ exactly when the product of the two classes is zero. Hence $P$ is prime exactly when $ab \in P$ forces $a \in P$ or $b \in P$.
+Um ideal $P$ é primo quando $R/P$ é um domínio de integridade, e um ideal $M$ é maximal quando $R/M$ é um corpo. A multiplicação no quociente é $(a + P)(b + P) = ab + P$, então $ab \in P$ exatamente quando o produto das duas classes é zero. Portanto, $P$ é primo exatamente quando $ab \in P$ implica $a \in P$ ou $b \in P$.
 
-## Worked: prime and maximal ideals of Z
+## Resolvido: ideais primos e maximais de Z
 
-1. $Z/(n)$ is isomorphic to $Z_n$, which is an integral domain exactly when $n$ is prime.
-2. So the prime ideals of $Z$ are $(0)$ together with $(p)$ for each prime $p$.
-3. Every nonzero prime ideal $(p)$ is maximal, because $Z_p$ is a field; the ideal $(0)$ is prime because $Z$ is a domain but is not maximal because $Z$ is not a field.
+1. $Z/(n)$ é isomorfo a $Z_n$, que é um domínio de integridade exatamente quando $n$ é primo.
+2. Assim, os ideais primos de $Z$ são $(0)$ juntamente com $(p)$ para cada primo $p$.
+3. Todo ideal primo não nulo $(p)$ é maximal, porque $Z_p$ é um corpo; o ideal $(0)$ é primo porque $Z$ é um domínio, mas não é maximal porque $Z$ não é um corpo.
 
-## Prime does not always mean maximal
+## Primo nem sempre significa maximal
 
-A maximal ideal is always prime, since a field is an integral domain. The converse fails. In $Z[x]$ the ideal $(0)$ is prime but not maximal, and $(x)$ is prime because $Z[x]/(x)$ is isomorphic to $Z$, which is a domain but not a field. The two notions are kept distinct precisely because containment can continue past a prime ideal.
+Um ideal maximal é sempre primo, já que um corpo é um domínio de integridade. A recíproca falha. Em $Z[x]$, o ideal $(0)$ é primo, mas não é maximal, e $(x)$ é primo porque $Z[x]/(x)$ é isomorfo a $Z$, que é um domínio, mas não um corpo. As duas noções são mantidas distintas justamente porque a contenção pode continuar além de um ideal primo.

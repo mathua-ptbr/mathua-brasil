@@ -1,19 +1,19 @@
-# Hamilton's equations
+# Equações de Hamilton
 
-Hamilton's equations are the Euler-Lagrange equations rewritten in phase space. They are first order and symmetric, and the Hamiltonian is conserved whenever the Lagrangian has no explicit time dependence.
+As equações de Hamilton são as equações de Euler-Lagrange reescritas no espaço de fase. Elas são de primeira ordem e simétricas, e a hamiltoniana é conservada sempre que a lagrangiana não tem dependência explícita do tempo.
 
-## From Lagrangian to Hamiltonian
+## Da lagrangiana à hamiltoniana
 
-The momentum is defined as the velocity derivative of the Lagrangian. The Hamiltonian is the Legendre transform in the velocities, and the Euler-Lagrange equation becomes two first-order equations.
+O momento é definido como a derivada da lagrangiana em relação à velocidade. A hamiltoniana é a transformada de Legendre nas velocidades, e a equação de Euler-Lagrange se torna duas equações de primeira ordem.
 
-## The equations
+## As equações
 
-The position derivative is the momentum derivative of the Hamiltonian and the momentum derivative is minus the position derivative. The antisymmetric sign pattern is what distinguishes a Hamiltonian system from a gradient flow.
+A derivada da posição é a derivada da hamiltoniana em relação ao momento, e a derivada do momento é menos a derivada da hamiltoniana em relação à posição. O padrão de sinais antissimétrico é o que distingue um sistema hamiltoniano de um fluxo de gradiente.
 
-## Conservation
+## Conservação
 
-The total time derivative of the Hamiltonian equals its explicit time derivative. An autonomous Lagrangian therefore gives a conserved Hamiltonian, which is the energy for a mechanical system.
+A derivada total da hamiltoniana em relação ao tempo é igual à sua derivada explícita em relação ao tempo. Uma lagrangiana autônoma, portanto, dá uma hamiltoniana conservada, que é a energia para um sistema mecânico.
 
-To check your understanding, define the momentum, write both equations and differentiate the Hamiltonian.
+Para verificar seu entendimento, defina o momento, escreva ambas as equações e derive a hamiltoniana.
 
-Hamilton's equations double the dimension of the state but halve the order, and the symmetry of the result is the reason the theory is geometrically natural.
+As equações de Hamilton dobram a dimensão do estado, mas reduzem a ordem pela metade, e a simetria do resultado é a razão pela qual a teoria é geometricamente natural.

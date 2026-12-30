@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nonlinear Least Squares",
-    "section": "Nonlinear Least Squares",
+    "label": "Mínimos Quadrados Não Lineares",
+    "section": "Mínimos Quadrados Não Lineares",
     "subgoals": [
-      "Explain the idea behind nonlinear least squares.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás dos mínimos quadrados não lineares.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "The Normal Equations",
-    "section": "The Normal Equations",
+    "label": "As Equações Normais",
+    "section": "As Equações Normais",
     "subgoals": [
-      "Explain the idea behind the normal equations.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das equações normais.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Explain the idea behind convergence.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da convergência.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

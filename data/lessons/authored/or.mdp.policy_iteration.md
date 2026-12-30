@@ -1,54 +1,54 @@
-# Policy evaluation and Howard policy iteration
+# Avaliação de política e iteração de política de Howard
 
-Policy iteration solves discounted Markov decision processes by alternating two steps: evaluate the exact value of the current stationary policy by solving a linear system, then improve the policy greedily with respect to that value. Because only finitely many deterministic stationary policies exist, Howard's policy iteration terminates in finitely many improvements and returns an optimal policy.
+A iteração de política resolve processos de decisão de Markov descontados alternando duas etapas: avaliar o valor exato da política estacionária atual resolvendo um sistema linear e, em seguida, melhorar a política de forma gulosa em relação a esse valor. Como existem apenas finitamente muitas políticas estacionárias determinísticas, a iteração de política de Howard termina em um número finito de melhorias e retorna uma política ótima.
 
-## Definition and notation
+## Definição e notação
 
-For a discounted MDP with state set $S$, action set $A(s)$, transition probabilities $P(s' \mid s,a)$, rewards $r(s,a)$ and discount factor $0 \le \beta < 1$, a stationary deterministic policy $\pi$ chooses one action $\pi(s) \in A(s)$ per state. Policy evaluation for $\pi$ computes the unique solution $V^\pi$ of the linear system
+Para um MDP descontado com conjunto de estados $S$, conjunto de ações $A(s)$, probabilidades de transição $P(s' \mid s,a)$, recompensas $r(s,a)$ e fator de desconto $0 \le \beta < 1$, uma política determinística estacionária $\pi$ escolhe uma ação $\pi(s) \in A(s)$ por estado. A avaliação de política para $\pi$ calcula a solução única $V^\pi$ do sistema linear
 $$V^\pi(s) = r(s,\pi(s)) + \beta \sum_{s' \in S} P(s' \mid s, \pi(s)) V^\pi(s'), \qquad s \in S,$$
-or in matrix form $V^\pi = (I - \beta P_\pi)^{-1} r_\pi$. Given $V^\pi$, define action values
+ou, na forma matricial, $V^\pi = (I - \beta P_\pi)^{-1} r_\pi$. Dado $V^\pi$, definem-se os valores de ação
 $$Q^\pi(s,a) = r(s,a) + \beta \sum_{s'} P(s' \mid s,a) V^\pi(s').$$
-Policy improvement sets $\pi'(s) \in \arg\max_{a \in A(s)} Q^\pi(s,a)$ for every state. If no action achieves a strict improvement over $\pi(s)$, then $V^\pi = V^*$ and $\pi$ is optimal. The advantage of action $a$ over current policy action is $A^\pi(s,a) = Q^\pi(s,a) - V^\pi(s) \ge 0$ for the improved candidate comparison.
+A melhoria de política define $\pi'(s) \in \arg\max_{a \in A(s)} Q^\pi(s,a)$ para cada estado. Se nenhuma ação proporciona uma melhoria estrita em relação a $\pi(s)$, então $V^\pi = V^*$ e $\pi$ é ótima. A vantagem da ação $a$ sobre a ação da política atual é $A^\pi(s,a) = Q^\pi(s,a) - V^\pi(s) \ge 0$ para a comparação do candidato melhorado.
 
-The number of deterministic stationary policies is $|A|^{|S|}$ when every state has the same number of actions $|A|$; this is an upper bound on the number of policy evaluations before termination.
+O número de políticas estacionárias determinísticas é $|A|^{|S|}$ quando todo estado tem o mesmo número de ações $|A|$; esse é um limite superior para o número de avaliações de política antes da terminação.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The method assumes finite states and actions, bounded rewards, $0 \le \beta < 1$, known transition model and ability to solve linear systems exactly. It assumes stationary deterministic policies suffice, which holds for discounted MDPs. It does not require that transitions be acyclic; cycles and self-loops are handled by the matrix inverse $(I-\beta P_\pi)^{-1}$.
+O método pressupõe estados e ações finitos, recompensas limitadas, $0 \le \beta < 1$, modelo de transição conhecido e capacidade de resolver sistemas lineares exatamente. Pressupõe que políticas determinísticas estacionárias são suficientes, o que vale para MDPs descontados. Não exige que as transições sejam acíclicas; ciclos e auto-laços são tratados pela inversa matricial $(I-\beta P_\pi)^{-1}$.
 
-Invertibility of $I - \beta P_\pi$ follows because $P_\pi$ is a stochastic matrix with spectral radius one, so $\beta P_\pi$ has spectral radius at most $\beta < 1$. The Neumann series $\sum_{k=0}^{\infty} \beta^k P_\pi^k = (I-\beta P_\pi)^{-1}$ converges and equals the expected discounted occupancy kernel, so the solution $V^\pi$ is the expected discounted reward starting from each state.
+A invertibilidade de $I - \beta P_\pi$ decorre de $P_\pi$ ser uma matriz estocástica com raio espectral um, de modo que $\beta P_\pi$ tem raio espectral no máximo $\beta < 1$. A série de Neumann $\sum_{k=0}^{\infty} \beta^k P_\pi^k = (I-\beta P_\pi)^{-1}$ converge e é igual ao núcleo de ocupação descontada esperada, de modo que a solução $V^\pi$ é a recompensa descontada esperada a partir de cada estado.
 
-For policy improvement, suppose $\pi'$ chooses actions satisfying $Q^\pi(s,\pi'(s)) \ge V^\pi(s) = Q^\pi(s,\pi(s))$ for all states with strict inequality in at least one state. Then
+Para a melhoria de política, suponha que $\pi'$ escolhe ações satisfazendo $Q^\pi(s,\pi'(s)) \ge V^\pi(s) = Q^\pi(s,\pi(s))$ para todos os estados, com desigualdade estrita em pelo menos um estado. Então
 $$T_{\pi'} V^\pi \ge V^\pi,$$
-where $T_{\pi'}$ is policy backup operator. Because $T_{\pi'}$ is a monotone $\beta$-contraction, iterating gives $V^{\pi'} \ge V^\pi$, with strict improvement in at least one state when there is a strict action advantage. Since there are finitely many deterministic policies, the sequence of policy values strictly increases until no improving action remains. At termination, $T V^\pi = V^\pi$, so $V^\pi$ satisfies Bellman optimality and $\pi$ is optimal.
+onde $T_{\pi'}$ é o operador de backup da política. Como $T_{\pi'}$ é uma $\beta$-contração monótona, iterar fornece $V^{\pi'} \ge V^\pi$, com melhoria estrita em pelo menos um estado quando há vantagem de ação estrita. Como há finitamente muitas políticas determinísticas, a sequência de valores de política cresce estritamente até que nenhuma ação de melhoria permaneça. Na terminação, $T V^\pi = V^\pi$, de modo que $V^\pi$ satisfaz a otimalidade de Bellman e $\pi$ é ótima.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Initialize any stationary deterministic policy $\pi_0$. Repeat: evaluate $V^\pi$ by solving $(I-\beta P_\pi)V = r_\pi$, compute $Q^\pi(s,a)$ for all state-action pairs, set $\pi'(s)$ to a maximizing action and stop if $\pi' = \pi$. Ties can be broken by keeping the current action to avoid unnecessary switching, though discounted Howard improvement still converges with consistent tie-breaking.
+Inicialize qualquer política determinística estacionária $\pi_0$. Repita: avalie $V^\pi$ resolvendo $(I-\beta P_\pi)V = r_\pi$, calcule $Q^\pi(s,a)$ para todos os pares estado-ação, defina $\pi'(s)$ como uma ação maximizadora e pare se $\pi' = \pi$. Empates podem ser resolvidos mantendo a ação atual para evitar trocas desnecessárias, embora a melhoria de Howard descontada ainda convirja com desempate consistente.
 
-Worked example. A one-state discounted MDP has immediate reward $r = 40$, self-loop probability $p = 0.8$ under the current policy and discount factor $\beta = 0.5$. Policy evaluation solves
-$$V = 40 + 0.5 \times 0.8 V = 40 + 0.4V,$$
-so $0.6V = 40$ and $V = 40/0.6 \approx 66.67$.
+Exemplo resolvido. Um MDP descontado de um único estado tem recompensa imediata $r = 40$, probabilidade de auto-laço $p = 0,8$ sob a política atual e fator de desconto $\beta = 0,5$. A avaliação de política resolve
+$$V = 40 + 0,5 \times 0,8 V = 40 + 0,4V,$$
+de modo que $0,6V = 40$ e $V = 40/0,6 \approx 66,67$.
 
-For a policy-improvement comparison, action A gives reward 15 and next value 40, while action B gives reward 10 and next value 30, with $\beta = 0.5$. Then
-$$Q_A = 15 + 0.5 \times 40 = 35, \qquad Q_B = 10 + 0.5 \times 30 = 25,$$
-so the advantage of A over B is $35 - 25 = 10$ and A is selected.
+Para uma comparação de melhoria de política, a ação A dá recompensa 15 e próximo valor 40, enquanto a ação B dá recompensa 10 e próximo valor 30, com $\beta = 0,5$. Então
+$$Q_A = 15 + 0,5 \times 40 = 35, \qquad Q_B = 10 + 0,5 \times 30 = 25,$$
+de modo que a vantagem de A sobre B é $35 - 25 = 10$ e A é selecionada.
 
-For a finite MDP with $S = 4$ states and $A = 3$ actions per state, the number of deterministic stationary policies is
+Para um MDP finito com $S = 4$ estados e $A = 3$ ações por estado, o número de políticas estacionárias determinísticas é
 $$3^4 = 81.$$
 
-## Counterexample
+## Contraexemplo
 
-In average-reward or undiscounted multichain MDPs, naive policy iteration can cycle or fail to converge because different states may have different long-run average gains and comparison of biases is subtle. Discounted MDPs avoid this pathology because $I-\beta P_\pi$ is always invertible and policy improvement strictly increases a bounded value vector. Thus the finite termination guarantee is specific to the discounted setting or requires extra structure in average-reward methods.
+Em MDPs de recompensa média ou não descontados multicadeia, a iteração de política ingênua pode ciclar ou não convergir, porque estados diferentes podem ter ganhos médios de longo prazo diferentes e a comparação de vieses é sutil. MDPs descontados evitam essa patologia porque $I-\beta P_\pi$ é sempre invertível e a melhoria de política aumenta estritamente um vetor de valor limitado. Assim, a garantia de terminação finita é específica do cenário descontado ou exige estrutura adicional em métodos de recompensa média.
 
-A second failure is performing policy improvement without exact policy evaluation, for example using only one-step lookahead values. One-step greedy choices without solving the evaluation equations can oscillate between policies and are not Howard policy iteration. Exact evaluation of $V^\pi$ is needed to guarantee monotone improvement.
+Uma segunda falha é realizar a melhoria de política sem avaliação de política exata, por exemplo usando apenas valores de lookahead de um passo. Escolhas gulosas de um passo sem resolver as equações de avaliação podem oscilar entre políticas e não constituem a iteração de política de Howard. A avaliação exata de $V^\pi$ é necessária para garantir melhoria monótona.
 
-## Common mistakes
+## Erros comuns
 
-Students often update the policy inside the evaluation solve or use old action values after changing only some states. Policy iteration requires a complete evaluation of the current policy before computing improvements for all states. Another common error solves $(I-\beta P_\pi)V = r_\pi$ with wrong sign or omits $\beta$ on transitions; the matrix has ones on the diagonal minus $\beta P_\pi$, not plus.
+Os estudantes frequentemente atualizam a política dentro da resolução da avaliação ou usam valores de ação antigos após alterar apenas alguns estados. A iteração de política exige uma avaliação completa da política atual antes de calcular melhorias para todos os estados. Outro erro comum é resolver $(I-\beta P_\pi)V = r_\pi$ com sinal errado ou omitir $\beta$ nas transições; a matriz tem uns na diagonal menos $\beta P_\pi$, não mais.
 
-A frequent mistake forgets that policy evaluation value includes rewards starting at the current state with the current action, so the first reward is not discounted by $\beta$ in the standard convention. Finally, counting policies as $|A| \times |S|$ instead of $|A|^{|S|}$ misses independent action choices per state.
+Um erro frequente é esquecer que o valor da avaliação de política inclui recompensas a partir do estado atual com a ação atual, de modo que a primeira recompensa não é descontada por $\beta$ na convenção padrão. Por fim, contar políticas como $|A| \times |S|$ em vez de $|A|^{|S|}$ ignora as escolhas independentes de ação por estado.
 
-## Related concepts
+## Conceitos relacionados
 
-Policy iteration is an alternative to value iteration for discounted MDPs and relies on linear systems and the Bellman optimality equation. It connects to the simplex method for linear programming through the primal-dual structure of the LP formulation and its greedy improvement step reappears in reinforcement learning and average-reward policy iteration.
+A iteração de política é uma alternativa à iteração de valor para MDPs descontados e baseia-se em sistemas lineares e na equação de otimalidade de Bellman. Ela se conecta ao método simplex de programação linear por meio da estrutura primal-dual da formulação de PL, e seu passo de melhoria gulosa reaparece no aprendizado por reforço e na iteração de política de recompensa média.

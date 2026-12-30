@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed orientable surfaces",
-    "section": "Closed orientable surfaces",
+    "label": "Superfícies fechadas orientáveis",
+    "section": "Superfícies fechadas orientáveis",
     "subgoals": [
-      "Subtract from two",
-      "Halve the result",
-      "Check the torus"
+      "Subtraia de dois",
+      "Divida o resultado pela metade",
+      "Verifique o toro"
     ]
   },
   {
-    "label": "With boundary",
-    "section": "With boundary",
+    "label": "Com fronteira",
+    "section": "Com fronteira",
     "subgoals": [
-      "Include the boundary count",
-      "Check the pair of pants",
-      "Check a genus-two surface with one boundary"
+      "Inclua a contagem da fronteira",
+      "Verifique o par de calças",
+      "Verifique uma superfície de gênero dois com uma fronteira"
     ]
   },
   {
-    "label": "Nonorientable surfaces",
-    "section": "Nonorientable surfaces",
+    "label": "Superfícies não orientáveis",
+    "section": "Superfícies não orientáveis",
     "subgoals": [
-      "Subtract from two",
-      "Check the Klein bottle",
-      "Check four crosscaps"
+      "Subtraia de dois",
+      "Verifique a garrafa de Klein",
+      "Verifique quatro crosscaps"
     ]
   }
 ]

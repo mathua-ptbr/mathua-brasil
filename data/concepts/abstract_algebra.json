@@ -1,7 +1,7 @@
 [
   {
     "id": "abstract.group.def",
-    "label": "Definition of a group",
+    "label": "Definição de grupo",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "abstract.group.examples",
-    "label": "Examples of groups",
+    "label": "Exemplos de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -30,7 +30,7 @@
   },
   {
     "id": "abstract.group.symmetric",
-    "label": "Symmetric groups S_n",
+    "label": "Grupos simétricos S_n",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -45,7 +45,7 @@
   },
   {
     "id": "abstract.group.dihedral",
-    "label": "Dihedral groups",
+    "label": "Grupos diedrais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -60,7 +60,7 @@
   },
   {
     "id": "abstract.group.subgroup",
-    "label": "Subgroups and cosets",
+    "label": "Subgrupos e classes laterais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -74,7 +74,7 @@
   },
   {
     "id": "abstract.rings.def",
-    "label": "Rings and fields",
+    "label": "Anéis e corpos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -89,7 +89,7 @@
   },
   {
     "id": "abstract.group.homomorphism",
-    "label": "Group homomorphisms",
+    "label": "Homomorfismos de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -104,7 +104,7 @@
   },
   {
     "id": "abstract.structures.field",
-    "label": "Fields: definition, examples, and properties",
+    "label": "Corpos: definição, exemplos e propriedades",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -118,7 +118,7 @@
   },
   {
     "id": "abstract.structures.module",
-    "label": "Modules: definition, examples, and properties",
+    "label": "Módulos: definição, exemplos e propriedades",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -132,7 +132,7 @@
   },
   {
     "id": "abstract.group.cyclic",
-    "label": "Cyclic groups",
+    "label": "Grupos cíclicos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -146,7 +146,7 @@
   },
   {
     "id": "abstract.group.order",
-    "label": "Order of a group and its elements",
+    "label": "Ordem de um grupo e de seus elementos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "abstract.rings.ideal",
-    "label": "Ideals in rings",
+    "label": "Ideais em anéis",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -174,7 +174,7 @@
   },
   {
     "id": "abstract.rings.quotient",
-    "label": "Quotient rings",
+    "label": "Anéis quocientes",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -189,7 +189,7 @@
   },
   {
     "id": "abstract.group.normal",
-    "label": "Normal subgroups and conjugacy",
+    "label": "Subgrupos normais e conjugação",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -203,7 +203,7 @@
   },
   {
     "id": "abstract.group.lagrange",
-    "label": "Lagrange's theorem",
+    "label": "Teorema de Lagrange",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -218,7 +218,7 @@
   },
   {
     "id": "abstract.group.quotient_group",
-    "label": "Quotient groups and isomorphism theorems",
+    "label": "Grupos quocientes e teoremas do isomorfismo",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -234,7 +234,7 @@
   },
   {
     "id": "abstract.rings.polynomial",
-    "label": "Polynomial rings and field extensions",
+    "label": "Anéis de polinômios e extensões de corpos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -249,7 +249,7 @@
   },
   {
     "id": "abstract.group.action",
-    "label": "Group actions and orbit-stabilizer",
+    "label": "Ações de grupo e órbita-estabilizador",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -263,7 +263,7 @@
   },
   {
     "id": "abstract.group.sylow",
-    "label": "Sylow theorems",
+    "label": "Teoremas de Sylow",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -278,7 +278,7 @@
   },
   {
     "id": "abstract.rings.ufd",
-    "label": "Unique factorization domains",
+    "label": "Domínios de fatoração única",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -292,7 +292,7 @@
   },
   {
     "id": "abstract.field.extension",
-    "label": "Field extensions and splitting fields",
+    "label": "Extensões de corpos e corpos de decomposição",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -307,7 +307,7 @@
   },
   {
     "id": "abstract.structures.galois",
-    "label": "Galois correspondence",
+    "label": "Correspondência de Galois",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -322,7 +322,7 @@
   },
   {
     "id": "abstract.rings.localization",
-    "label": "Localization of rings",
+    "label": "Localização de anéis",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -336,7 +336,7 @@
   },
   {
     "id": "abstract.field.finite",
-    "label": "Finite fields",
+    "label": "Corpos finitos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -350,7 +350,7 @@
   },
   {
     "id": "abstract.group.nilpotent",
-    "label": "Nilpotent and solvable groups",
+    "label": "Grupos nilpotentes e solúveis",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -364,7 +364,7 @@
   },
   {
     "id": "abstract.structures.tensor",
-    "label": "Tensor products of modules",
+    "label": "Produtos tensoriais de módulos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -379,7 +379,7 @@
   },
   {
     "id": "abstract.group.solvable",
-    "label": "Solvable groups and composition series",
+    "label": "Grupos solúveis e séries de composição",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -393,7 +393,7 @@
   },
   {
     "id": "abstract.group.free",
-    "label": "Free groups and presentations",
+    "label": "Grupos livres e apresentações",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -407,7 +407,7 @@
   },
   {
     "id": "abstract.rings.noetherian",
-    "label": "Noetherian rings and Hilbert basis theorem",
+    "label": "Anéis noetherianos e teorema da base de Hilbert",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -421,7 +421,7 @@
   },
   {
     "id": "abstract.field.galois_group",
-    "label": "Galois groups of polynomials",
+    "label": "Grupos de Galois de polinômios",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -435,7 +435,7 @@
   },
   {
     "id": "abstract.structures.exact_sequence",
-    "label": "Exact sequences",
+    "label": "Sequências exatas",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -449,7 +449,7 @@
   },
   {
     "id": "abstract.group.commutator",
-    "label": "Commutator subgroup and abelianization",
+    "label": "Subgrupo comutador e abelianização",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -463,7 +463,7 @@
   },
   {
     "id": "abstract.group.center",
-    "label": "Center of a group",
+    "label": "Centro de um grupo",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -478,7 +478,7 @@
   },
   {
     "id": "abstract.group.automorphism",
-    "label": "Group automorphisms",
+    "label": "Automorfismos de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -493,7 +493,7 @@
   },
   {
     "id": "abstract.group.simple",
-    "label": "Simple groups",
+    "label": "Grupos simples",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -508,7 +508,7 @@
   },
   {
     "id": "abstract.group.p_group",
-    "label": "p-groups",
+    "label": "p-grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -524,7 +524,7 @@
   },
   {
     "id": "abstract.group.composition_series",
-    "label": "Composition series",
+    "label": "Séries de composição",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -539,7 +539,7 @@
   },
   {
     "id": "abstract.rings.zero_divisor",
-    "label": "Zero divisors and cancellation",
+    "label": "Divisores de zero e cancelamento",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -553,7 +553,7 @@
   },
   {
     "id": "abstract.rings.integral_domain",
-    "label": "Integral domains",
+    "label": "Domínios de integridade",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -568,7 +568,7 @@
   },
   {
     "id": "abstract.rings.prime_ideal",
-    "label": "Prime and maximal ideals",
+    "label": "Ideais primos e maximais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -584,7 +584,7 @@
   },
   {
     "id": "abstract.rings.euclidean",
-    "label": "Euclidean domains",
+    "label": "Domínios euclidianos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -600,7 +600,7 @@
   },
   {
     "id": "abstract.field.characteristic",
-    "label": "Characteristic of a field",
+    "label": "Característica de um corpo",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -615,7 +615,7 @@
   },
   {
     "id": "abstract.field.algebraic",
-    "label": "Algebraic and transcendental elements",
+    "label": "Elementos algébricos e transcendentes",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -630,7 +630,7 @@
   },
   {
     "id": "abstract.structures.submodule",
-    "label": "Submodules and quotient modules",
+    "label": "Submódulos e módulos quocientes",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -645,7 +645,7 @@
   },
   {
     "id": "abstract.structures.module_hom",
-    "label": "Module homomorphisms",
+    "label": "Homomorfismos de módulos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -660,7 +660,7 @@
   },
   {
     "id": "abstract.rings.pid",
-    "label": "Principal ideal domains",
+    "label": "Domínios de ideais principais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -675,7 +675,7 @@
   },
   {
     "id": "abstract.group.cayley",
-    "label": "Cayley's theorem",
+    "label": "Teorema de Cayley",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -690,7 +690,7 @@
   },
   {
     "id": "abstract.group.direct_product",
-    "label": "Direct products of groups",
+    "label": "Produtos diretos de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -705,7 +705,7 @@
   },
   {
     "id": "abstract.rings.irreducibility",
-    "label": "Irreducible polynomials",
+    "label": "Polinômios irredutíveis",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -720,7 +720,7 @@
   },
   {
     "id": "abstract.group.abelian_classification",
-    "label": "Classification of finite abelian groups",
+    "label": "Classificação dos grupos abelianos finitos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -735,7 +735,7 @@
   },
   {
     "id": "abstract.field.cyclotomic",
-    "label": "Cyclotomic polynomials",
+    "label": "Polinômios ciclotômicos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -750,7 +750,7 @@
   },
   {
     "id": "abstract.field.algebraic_closure",
-    "label": "Algebraic closure",
+    "label": "Fecho algébrico",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -765,7 +765,7 @@
   },
   {
     "id": "abstract.structures.fg_module",
-    "label": "Finitely generated modules",
+    "label": "Módulos finitamente gerados",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -780,7 +780,7 @@
   },
   {
     "id": "abstract.field.radicals",
-    "label": "Solvability by radicals",
+    "label": "Solubilidade por radicais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -795,7 +795,7 @@
   },
   {
     "id": "abstract.field.separable",
-    "label": "Separable extensions",
+    "label": "Extensões separáveis",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -810,7 +810,7 @@
   },
   {
     "id": "abstract.group.cauchy",
-    "label": "Cauchy's theorem for groups",
+    "label": "Teorema de Cauchy para grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -828,7 +828,7 @@
   },
   {
     "id": "abstract.group.semidirect",
-    "label": "Semidirect products",
+    "label": "Produtos semidiretos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -843,7 +843,7 @@
   },
   {
     "id": "abstract.rep.representation",
-    "label": "Group representations",
+    "label": "Representações de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -858,7 +858,7 @@
   },
   {
     "id": "abstract.poly.symmetric",
-    "label": "Symmetric polynomials",
+    "label": "Polinômios simétricos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -872,7 +872,7 @@
   },
   {
     "id": "abstract.structures.ext",
-    "label": "Ext and Tor",
+    "label": "Ext e Tor",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -887,7 +887,7 @@
   },
   {
     "id": "abstract.group.wreath",
-    "label": "Wreath products",
+    "label": "Produtos coroa",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -901,7 +901,7 @@
   },
   {
     "id": "abstract.group.free_product",
-    "label": "Free products",
+    "label": "Produtos livres",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -915,7 +915,7 @@
   },
   {
     "id": "abstract.group.extension",
-    "label": "Group extensions",
+    "label": "Extensões de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -930,7 +930,7 @@
   },
   {
     "id": "abstract.rep.character",
-    "label": "Characters of group representations",
+    "label": "Caracteres de representações de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -944,7 +944,7 @@
   },
   {
     "id": "abstract.rep.maschke",
-    "label": "Maschke's theorem",
+    "label": "Teorema de Maschke",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -959,7 +959,7 @@
   },
   {
     "id": "abstract.rep.schur",
-    "label": "Schur's lemma",
+    "label": "Lema de Schur",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -973,7 +973,7 @@
   },
   {
     "id": "abstract.rep.induced",
-    "label": "Induced representations",
+    "label": "Representações induzidas",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -987,7 +987,7 @@
   },
   {
     "id": "abstract.poly.resultant",
-    "label": "Resultants",
+    "label": "Resultantes",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "abstract.poly.discriminant",
-    "label": "Discriminants of polynomials",
+    "label": "Discriminantes de polinômios",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1015,7 +1015,7 @@
   },
   {
     "id": "abstract.poly.eisenstein",
-    "label": "Eisenstein's criterion",
+    "label": "Critério de Eisenstein",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1029,7 +1029,7 @@
   },
   {
     "id": "abstract.rings.fractional_ideal",
-    "label": "Fractional ideals",
+    "label": "Ideais fracionários",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1043,7 +1043,7 @@
   },
   {
     "id": "abstract.rings.dedekind",
-    "label": "Dedekind domains",
+    "label": "Domínios de Dedekind",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1058,7 +1058,7 @@
   },
   {
     "id": "abstract.rings.valuation",
-    "label": "Valuation rings",
+    "label": "Anéis de valoração",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "abstract.rings.primary",
-    "label": "Primary decomposition",
+    "label": "Decomposição primária",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1087,7 +1087,7 @@
   },
   {
     "id": "abstract.structures.nakayama",
-    "label": "Nakayama's lemma",
+    "label": "Lema de Nakayama",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1101,7 +1101,7 @@
   },
   {
     "id": "abstract.structures.exterior",
-    "label": "Exterior algebra",
+    "label": "Álgebra exterior",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1115,7 +1115,7 @@
   },
   {
     "id": "abstract.group.conjugacy",
-    "label": "Conjugacy classes",
+    "label": "Classes de conjugação",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1134,7 +1134,7 @@
   },
   {
     "id": "abstract.group.normalizer",
-    "label": "Normalizers and centralizers",
+    "label": "Normalizadores e centralizadores",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "abstract.group.derived_series",
-    "label": "The derived series",
+    "label": "A série derivada",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1172,7 +1172,7 @@
   },
   {
     "id": "abstract.group.frattini",
-    "label": "The Frattini subgroup",
+    "label": "O subgrupo de Frattini",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1191,7 +1191,7 @@
   },
   {
     "id": "abstract.group.hall",
-    "label": "Hall subgroups",
+    "label": "Subgrupos de Hall",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1210,7 +1210,7 @@
   },
   {
     "id": "abstract.group.exponent",
-    "label": "The exponent of a group",
+    "label": "O expoente de um grupo",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1229,7 +1229,7 @@
   },
   {
     "id": "abstract.group.transfer",
-    "label": "The transfer homomorphism",
+    "label": "O homomorfismo de transferência",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1248,7 +1248,7 @@
   },
   {
     "id": "abstract.group.cohomology",
-    "label": "Group cohomology",
+    "label": "Cohomologia de grupos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1267,7 +1267,7 @@
   },
   {
     "id": "abstract.group.burnside_lemma",
-    "label": "Burnside's orbit formula",
+    "label": "Fórmula da órbita de Burnside",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1286,7 +1286,7 @@
   },
   {
     "id": "abstract.group.permutation_character",
-    "label": "Permutation characters",
+    "label": "Caracteres de permutação",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.groups",
     "grading_type": "numeric",
@@ -1305,7 +1305,7 @@
   },
   {
     "id": "abstract.rings.groebner",
-    "label": "Groebner bases",
+    "label": "Bases de Groebner",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "abstract.rings.regular",
-    "label": "Regular local rings",
+    "label": "Anéis locais regulares",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1343,7 +1343,7 @@
   },
   {
     "id": "abstract.rings.krull",
-    "label": "Krull dimension",
+    "label": "Dimensão de Krull",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1362,7 +1362,7 @@
   },
   {
     "id": "abstract.rings.integral_closure",
-    "label": "Integral closure",
+    "label": "Fecho integral",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1381,7 +1381,7 @@
   },
   {
     "id": "abstract.rings.dvr",
-    "label": "Discrete valuation rings",
+    "label": "Anéis de valoração discreta",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1400,7 +1400,7 @@
   },
   {
     "id": "abstract.rings.artinian",
-    "label": "Artinian rings",
+    "label": "Anéis artinianos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1419,7 +1419,7 @@
   },
   {
     "id": "abstract.rings.local",
-    "label": "Local rings",
+    "label": "Anéis locais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1438,7 +1438,7 @@
   },
   {
     "id": "abstract.rings.symmetric_algebra",
-    "label": "Symmetric algebras",
+    "label": "Álgebras simétricas",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1457,7 +1457,7 @@
   },
   {
     "id": "abstract.rings.flat",
-    "label": "Flat modules",
+    "label": "Módulos planos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1476,7 +1476,7 @@
   },
   {
     "id": "abstract.rings.completion",
-    "label": "Completions of rings",
+    "label": "Completamentos de anéis",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.rings",
     "grading_type": "numeric",
@@ -1495,7 +1495,7 @@
   },
   {
     "id": "abstract.structures.projective",
-    "label": "Projective modules",
+    "label": "Módulos projetivos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "abstract.structures.injective",
-    "label": "Injective modules",
+    "label": "Módulos injetivos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1533,7 +1533,7 @@
   },
   {
     "id": "abstract.structures.spectral_sequence",
-    "label": "Spectral sequences",
+    "label": "Sequências espectrais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1552,7 +1552,7 @@
   },
   {
     "id": "abstract.structures.chain_homotopy",
-    "label": "Chain homotopies",
+    "label": "Homotopias de cadeias",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1571,7 +1571,7 @@
   },
   {
     "id": "abstract.structures.derived_functor",
-    "label": "Derived functors",
+    "label": "Funtores derivados",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1590,7 +1590,7 @@
   },
   {
     "id": "abstract.structures.exact_functor",
-    "label": "Exact functors",
+    "label": "Funtores exatos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "abstract.structures.direct_limit",
-    "label": "Direct limits",
+    "label": "Limites diretos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1628,7 +1628,7 @@
   },
   {
     "id": "abstract.structures.free_resolution",
-    "label": "Free resolutions",
+    "label": "Resoluções livres",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.structures",
     "grading_type": "numeric",
@@ -1647,7 +1647,7 @@
   },
   {
     "id": "abstract.field.perfect",
-    "label": "Perfect fields",
+    "label": "Corpos perfeitos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1666,7 +1666,7 @@
   },
   {
     "id": "abstract.field.normal",
-    "label": "Normal extensions",
+    "label": "Extensões normais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1685,7 +1685,7 @@
   },
   {
     "id": "abstract.field.primitive_element",
-    "label": "The primitive element theorem",
+    "label": "O teorema do elemento primitivo",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1704,7 +1704,7 @@
   },
   {
     "id": "abstract.field.artin",
-    "label": "Artin's theorem",
+    "label": "Teorema de Artin",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1723,7 +1723,7 @@
   },
   {
     "id": "abstract.field.kummer",
-    "label": "Kummer extensions",
+    "label": "Extensões de Kummer",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1742,7 +1742,7 @@
   },
   {
     "id": "abstract.field.hilbert90",
-    "label": "Hilbert's theorem 90",
+    "label": "Teorema 90 de Hilbert",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1761,7 +1761,7 @@
   },
   {
     "id": "abstract.field.local",
-    "label": "Local fields",
+    "label": "Corpos locais",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1780,7 +1780,7 @@
   },
   {
     "id": "abstract.field.padic",
-    "label": "The p-adic numbers",
+    "label": "Os números p-ádicos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.fields",
     "grading_type": "numeric",
@@ -1799,7 +1799,7 @@
   },
   {
     "id": "abstract.rep.orthogonality",
-    "label": "Orthogonality relations",
+    "label": "Relações de ortogonalidade",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1818,7 +1818,7 @@
   },
   {
     "id": "abstract.rep.regular",
-    "label": "The regular representation",
+    "label": "A representação regular",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1837,7 +1837,7 @@
   },
   {
     "id": "abstract.rep.tensor",
-    "label": "Tensor products of representations",
+    "label": "Produtos tensoriais de representações",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1856,7 +1856,7 @@
   },
   {
     "id": "abstract.rep.restriction",
-    "label": "Restriction of representations",
+    "label": "Restrição de representações",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1875,7 +1875,7 @@
   },
   {
     "id": "abstract.rep.frobenius",
-    "label": "Frobenius reciprocity",
+    "label": "Reciprocidade de Frobenius",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1894,7 +1894,7 @@
   },
   {
     "id": "abstract.rep.fourier",
-    "label": "Fourier analysis on finite groups",
+    "label": "Análise de Fourier em grupos finitos",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1913,7 +1913,7 @@
   },
   {
     "id": "abstract.rep.young",
-    "label": "Young tableaux",
+    "label": "Tableaux de Young",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",
@@ -1932,7 +1932,7 @@
   },
   {
     "id": "abstract.rep.burnside_pq",
-    "label": "Burnside's p^q theorem",
+    "label": "Teorema p^q de Burnside",
     "domain": "abstract_algebra",
     "subdomain": "abstract_algebra.representations",
     "grading_type": "numeric",

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Karger's randomized contraction for global min-cut: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Contração aleatória de Karger para corte mínimo global: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Karger's randomized contraction for global min-cut",
-      "Identify the variables, constraints and hypotheses in Karger's randomized contraction for global min-cut",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação da contração aleatória de Karger para o corte mínimo global",
+      "Identificar as variáveis, restrições e hipóteses na contração aleatória de Karger para o corte mínimo global",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Karger's randomized contraction for global min-cut: core result",
+    "label": "Resultado central",
+    "section": "Contração aleatória de Karger para corte mínimo global: resultado central",
     "subgoals": [
-      "Explain the central statement for Karger's randomized contraction for global min-cut in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central da contração aleatória de Karger para o corte mínimo global em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Karger's randomized contraction for global min-cut: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Contração aleatória de Karger para corte mínimo global: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Karger's randomized contraction for global min-cut",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para a contração aleatória de Karger para o corte mínimo global",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Birnbaum importance definitions and formulas",
-    "section": "Definition and notation",
+    "label": "Definições e fórmulas da importância de Birnbaum",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define Birnbaum importance as partial derivative and pivotal probability difference",
-      "Write series and parallel importance product formulas",
-      "Write the 2-out-of-3 voting reliability and importance derivative"
+      "Definir a importância de Birnbaum como derivada parcial e diferença de probabilidade pivotal",
+      "Escrever as fórmulas de importância em produto para sistemas em série e em paralelo",
+      "Escrever a confiabilidade e a derivada de importância do sistema de votação 2 de 3"
     ]
   },
   {
-    "label": "Multilinear reliability derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da confiabilidade multilinear",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove R is affine in each component reliability under independence",
-      "Derive importance as R(p_i=1)-R(p_i=0) and pivot probability",
-      "Explain fault-tree OR and AND gate probability calculations and dependence caveats"
+      "Provar que R é afim em cada confiabilidade de componente sob independência",
+      "Deduzir a importância como R(p_i=1)-R(p_i=0) e a probabilidade pivotal",
+      "Explicar os cálculos de probabilidade das portas OR e AND em árvore de falhas e as ressalvas sobre dependência"
     ]
   },
   {
-    "label": "Birnbaum importance calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos da importância de Birnbaum",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute series-system importance from other component reliabilities",
-      "Compute parallel-system importance from other failure probabilities",
-      "Evaluate voting-system importance at a given component reliability"
+      "Calcular a importância de um sistema em série a partir das confiabilidades dos demais componentes",
+      "Calcular a importância de um sistema em paralelo a partir das probabilidades de falha dos demais componentes",
+      "Calcular a importância de um sistema de votação para uma dada confiabilidade de componente"
     ]
   }
 ]

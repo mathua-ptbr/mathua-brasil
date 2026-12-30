@@ -1,29 +1,29 @@
 [
   {
-    "label": "Telescoping mechanism",
+    "label": "Mecanismo telescópico",
     "section": "Séries conhecidas",
     "subgoals": [
-      "Split terms into differences",
-      "Cancel interior terms",
-      "Sum 1/n - 1/(n+1) to 1"
+      "Decompor os termos em diferenças",
+      "Cancelar os termos internos",
+      "Somar 1/n - 1/(n+1) até 1"
     ]
   },
   {
-    "label": "Partial fractions setup",
+    "label": "Configuração por frações parciais",
     "section": "Séries conhecidas",
     "subgoals": [
-      "Decompose 1/(n(n+1))",
-      "Expose the telescoping form",
-      "Take the limit of partial sums"
+      "Decompor 1/(n(n+1))",
+      "Expor a forma telescópica",
+      "Tomar o limite das somas parciais"
     ]
   },
   {
-    "label": "Series glossary",
+    "label": "Glossário de séries",
     "section": "Glossário",
     "subgoals": [
-      "Define telescoping as interior cancellation",
-      "Distinguish from geometric series",
-      "File the pattern for reuse"
+      "Definir telescópica como cancelamento interno",
+      "Distinguir de série geométrica",
+      "Arquivar o padrão para reutilização"
     ]
   }
 ]

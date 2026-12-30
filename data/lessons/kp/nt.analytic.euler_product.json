@@ -1,29 +1,29 @@
 [
   {
-    "label": "The identity",
-    "section": "The identity",
+    "label": "A identidade",
+    "section": "A identidade",
     "subgoals": [
-      "Expand one prime factor",
-      "Recover a geometric series",
-      "Connect to unique factorisation"
+      "Expandir um fator primo",
+      "Recuperar uma série geométrica",
+      "Conectar com a fatoração única"
     ]
   },
   {
-    "label": "Truncation",
-    "section": "Truncation",
+    "label": "Truncamento",
+    "section": "O truncamento",
     "subgoals": [
-      "Bound the primes",
-      "Count exponent choices",
-      "Multiply the local counts"
+      "Limitar os primos",
+      "Contar as escolhas de expoente",
+      "Multiplicar as contagens locais"
     ]
   },
   {
-    "label": "The reciprocal",
-    "section": "The reciprocal",
+    "label": "O inverso",
+    "section": "O inverso",
     "subgoals": [
-      "Invert the local factor",
-      "Read off the sign",
-      "Identify the M\u00f6bius coefficient"
+      "Inverter o fator local",
+      "Identificar o sinal",
+      "Identificar o coeficiente de Möbius"
     ]
   }
 ]

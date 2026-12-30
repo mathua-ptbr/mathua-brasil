@@ -1,21 +1,21 @@
-# Mertens theorems
+# Teoremas de Mertens
 
-Mertens theorems describe the average behaviour of the Möbius function. They say that cancellations are strong enough to keep the summatory function small.
+Os teoremas de Mertens descrevem o comportamento médio da função de Möbius. Eles afirmam que os cancelamentos são fortes o suficiente para manter a função somatória pequena.
 
-## The summatory function
+## A função somatória
 
-The Mertens function sums the Möbius function up to n. Its value records the imbalance between integers with an even and an odd number of prime factors.
+A função de Mertens soma a função de Möbius até n. Seu valor registra o desequilíbrio entre inteiros com um número par e um número ímpar de fatores primos.
 
-## The square-root bound
+## A cota da raiz quadrada
 
-Elementary estimates keep the Mertens function below the square root of n. The bound is not sharp, but it is enough for many arguments.
+Estimativas elementares mantêm a função de Mertens abaixo da raiz quadrada de n. A cota não é justa, mas é suficiente para muitos argumentos.
 
-## Squarefree density
+## Densidade dos livres de quadrados
 
-The Möbius function is nonzero exactly on squarefree integers. Their density is six over pi squared, so most integers contribute nothing to the sum.
+A função de Möbius é não nula exatamente nos inteiros livres de quadrados. Sua densidade é seis sobre pi ao quadrado, então a maioria dos inteiros não contribui em nada para a soma.
 
-To check your understanding, sum the Möbius values, state the bound and count squarefree integers.
+Para verificar sua compreensão, some os valores da função de Möbius, enuncie a cota e conte os inteiros livres de quadrados.
 
-Mertens theorems are statements about cancellation, and cancellation is what makes the Möbius function useful in analytic estimates.
+Os teoremas de Mertens são afirmações sobre cancelamento, e o cancelamento é o que torna a função de Möbius útil em estimativas analíticas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

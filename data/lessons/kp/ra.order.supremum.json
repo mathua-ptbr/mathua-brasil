@@ -1,29 +1,29 @@
 [
   {
-    "label": "The least upper bound",
-    "section": "The least upper bound",
+    "label": "O menor limitante superior",
+    "section": "A menor cota superior",
     "subgoals": [
-      "State what it means to be an upper bound",
-      "Compare the candidate upper bounds",
-      "Take the smallest of them as the supremum"
+      "Enunciar o que significa ser um limitante superior",
+      "Comparar os candidatos a limitante superior",
+      "Tomar o menor deles como o supremo"
     ]
   },
   {
-    "label": "Worked: a half-open interval",
-    "section": "Worked: a half-open interval",
+    "label": "Resolvido: um intervalo semiaberto",
+    "section": "Resolvido: um intervalo semiaberto",
     "subgoals": [
-      "Test a candidate bound against the set",
-      "Decide whether the bound belongs to the set",
-      "Read off whether a maximum exists"
+      "Testar um candidato a limitante contra o conjunto",
+      "Decidir se o limitante pertence ao conjunto",
+      "Identificar se existe um máximo"
     ]
   },
   {
-    "label": "Supremum versus maximum",
-    "section": "Supremum versus maximum",
+    "label": "Supremo versus máximo",
+    "section": "Supremo versus máximo",
     "subgoals": [
-      "Require the maximum to lie in the set",
-      "Allow the supremum to lie outside",
-      "Send an unbounded set to the extended line"
+      "Exigir que o máximo pertença ao conjunto",
+      "Permitir que o supremo esteja fora do conjunto",
+      "Enviar um conjunto ilimitado à reta estendida"
     ]
   }
 ]

@@ -1,148 +1,150 @@
-> Content sourced from [Algebrica](https://algebrica.org/algebra-of-limits/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/algebra-of-limits/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-The definition of a [limit](<../limits/>) offers a framework for describing how a function \(f(x)\) approaches a specific value near a given point \(x_0\). This definition by itself is not enough for practical calculations. In most cases, we deal with limits when [functions](<../functions>) are added, multiplied, composed, or divided.
+A definição de [limite](<../limits/>) oferece um arcabouço para descrever como uma função \(f(x)\) se aproxima de um valor específico nas proximidades de um ponto dado \(x_0\). Essa definição, por si só, não é suficiente para cálculos práticos. Na maioria dos casos, lidamos com limites quando [funções](<../functions>) são somadas, multiplicadas, compostas ou divididas.
 
-The algebra of limits consists of operational rules derived directly from the formal definition of a limit. These rules illustrate the structural compatibility between limits and standard algebraic operations. To illustrate these rules, it is assumed that \( L \) and \( M \) are [real numbers](<../properties-of-real-numbers/>) such that:
+A álgebra dos limites consiste em regras operacionais derivadas diretamente da definição formal de limite. Essas regras ilustram a compatibilidade estrutural entre limites e as operações algébricas usuais. Para ilustrar essas regras, supõe-se que \( L \) e \( M \) são [números reais](<../properties-of-real-numbers/>) tais que:
 
-\[\lim_{x \to x_0} f(x) = L \quad \text{and} \quad \lim_{x \to x_0} g(x) = M \]
+\[\lim_{x \to x_0} f(x) = L \quad \text{e} \quad \lim_{x \to x_0} g(x) = M \]
 
-## Limit of a sum
+## Limite de uma soma
 
-When two functions approach finite values near a point, the sum of the functions approaches the sum of those values. Specifically, if \( f(x) \) remains close to \( L \) and \( g(x) \) remains close to \( M \), then their combined variation remains close to \( L + M \). Formally we have:
+Quando duas funções se aproximam de valores finitos nas proximidades de um ponto, a soma das funções se aproxima da soma desses valores. Especificamente, se \( f(x) \) permanece próximo de \( L \) e \( g(x) \) permanece próximo de \( M \), então sua variação combinada permanece próxima de \( L + M \). Formalmente, temos:
 
 \[\lim_{x \to x_0} \big(f(x) + g(x)\big) = L + M \]
 
-This property follows directly from the definition of a limit. For any tolerance around \( L + M \), the deviations of \( f(x) \) and \( g(x) \) can be controlled independently to ensure that their combined deviation remains within the prescribed bound. Consider, for instance, the following expressions that involve [sine](<../sine-function/>) and [cosine functions](<../cosine-function/>):
+Essa propriedade decorre diretamente da definição de limite. Para qualquer tolerância em torno de \( L + M \), os desvios de \( f(x) \) e \( g(x) \) podem ser controlados independentemente para garantir que seu desvio combinado permaneça dentro do limite prescrito. Considere, por exemplo, as seguintes expressões que envolvem [seno](<../sine-function/>) e [funções cosseno](<../cosine-function/>):
 
 \[f(x) = \frac{\sin x}{x} \quad g(x) = \frac{1 - \cos x}{x^2} \]
 
-and suppose we wish to compute the sum:
+e suponha que desejamos calcular a soma:
 
 \[\lim_{x \to 0} \big(f(x) + g(x)\big) \]
 
-Neither function is defined at \( x = 0 \), which prevents evaluating the limit by direct substitution. Nevertheless, two established results from the analysis provide:
+Nenhuma das funções está definida em \( x = 0 \), o que impede avaliar o limite por substituição direta. No entanto, dois resultados estabelecidos da análise fornecem:
 
 \[\lim_{x \to 0} \frac{\sin x}{x} = 1 \quad \lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2} \]
 
-By the sum rule for limits, we conclude: \[\lim_{x \to 0} \big(f(x) + g(x)\big) = 1 + \frac{1}{2} = \frac{3}{2} \]
+Pela regra da soma para limites, concluímos: \[\lim_{x \to 0} \big(f(x) + g(x)\big) = 1 + \frac{1}{2} = \frac{3}{2} \]
 
-###### This example demonstrates the utility of the sum rule. Instead of analysing the combined expression directly, which would require substantial algebraic manipulation, the rule permits decomposition of the problem into two independent limits, each of which can be addressed separately.
+###### Este exemplo demonstra a utilidade da regra da soma. Em vez de analisar a expressão combinada diretamente, o que exigiria manipulação algébrica substancial, a regra permite decompor o problema em dois limites independentes, cada um dos quais pode ser tratado separadamente.
 
-## Limit of a difference
+## Limite de uma diferença
 
-A similar argument applies to subtraction. If two functions approach \(L\) and \(M\), then their difference approaches \(L - M\). The algebraic properties of the real numbers ensure that subtraction is consistent with the limit process.
+Um argumento semelhante se aplica à subtração. Se duas funções se aproximam de \(L\) e \(M\), então sua diferença se aproxima de \(L - M\). As propriedades algébricas dos números reais garantem que a subtração é consistente com o processo de limite.
 
 \[\lim_{x \to x_0} \big(f(x) - g(x)\big) = L - M \]
 
-The proof parallels that of the sum because subtraction can be interpreted as the addition of the additive inverse. For instance consider the functions: \[f(x) = \frac{1 - \cos x}{x^2} \quad g(x) = \frac{\sin^2 x}{2x^2} \] Suppose we wish to compute the difference: \[\lim_{x \to 0} \big(f(x) - g(x)\big) \] Neither function is defined at \( x = 0 \), so direct substitution is not available. However, two known results give:
+A demonstração é análoga à da soma, pois a subtração pode ser interpretada como a adição do inverso aditivo. Por exemplo, considere as funções: \[f(x) = \frac{1 - \cos x}{x^2} \quad g(x) = \frac{\sin^2 x}{2x^2} \] Suponha que desejamos calcular a diferença: \[\lim_{x \to 0} \big(f(x) - g(x)\big) \] Nenhuma das funções está definida em \( x = 0 \), então a substituição direta não está disponível. No entanto, dois resultados conhecidos fornecem:
 
 \[\lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2} \quad \lim_{x \to 0} \frac{\sin^2 x}{2x^2} = \frac{1}{2} \]
 
-The second result comes from the fact that \( \lim_{x \to 0} \frac{\sin x}{x} = 1 \). Using the difference rule for limits, we find:
+O segundo resultado decorre do fato de que \( \lim_{x \to 0} \frac{\sin x}{x} = 1 \). Usando a regra da diferença para limites, encontramos:
 
-\[\lim_{x \to 0} \big(f(x) - g(x)\big) = \frac{1}{2} - \frac{1}{2} = 0 \] At first, this result is not obvious from the combined expression: \[\frac{1 - \cos x}{x^2} - \frac{\sin^2 x}{2x^2} \]
+\[\lim_{x \to 0} \big(f(x) - g(x)\big) = \frac{1}{2} - \frac{1}{2} = 0 \] À primeira vista, esse resultado não é óbvio a partir da expressão combinada: \[\frac{1 - \cos x}{x^2} - \frac{\sin^2 x}{2x^2} \]
 
-because each term approaches \( \frac{1}{2} \), and finding their difference takes some careful work. The difference rule, like the sum rule, lets us break the problem into two simpler limits, which makes the calculation easier.
+porque cada termo se aproxima de \( \frac{1}{2} \), e encontrar sua diferença exige um trabalho cuidadoso. A regra da diferença, assim como a regra da soma, permite dividir o problema em dois limites mais simples, o que facilita o cálculo.
 
-## Limit of a constant multiple
+## Limite de um múltiplo constante
 
-If a function gets closer to a value \( L \), multiplying it by a constant will also multiply the limit by that constant. This shows that limits behave linearly. In general, for any real constant \( c \), we have:
+Se uma função se aproxima de um valor \( L \), multiplicá-la por uma constante também multiplicará o limite por essa constante. Isso mostra que os limites se comportam linearmente. Em geral, para qualquer constante real \( c \), temos:
 
 \[\lim_{x \to x_0} c\,f(x) = cL \]
 
-The constant does not affect the limit but just changes the final value by scaling it. To analyse this case, suppose we want to find:
+A constante não afeta o limite, mas apenas altera o valor final, escalonando-o. Para analisar esse caso, suponha que queremos encontrar:
 
 \[\lim_{x \to 0} 3 \frac{\ln(1 + x)}{x} \]
 
-The [logarithmic function](<../logarithmic-function/>) is not defined at \( x = 0 \), so we can’t use direct substitution. However, a well-known result from analysis tells us:
+A [função logarítmica](<../logarithmic-function/>) não está definida em \( x = 0 \), então não podemos usar substituição direta. No entanto, um resultado bem conhecido da análise nos diz que:
 
 \[\lim_{x \to 0} \frac{\ln(1 + x)}{x} = 1 \]
 
-Using the constant multiple rule for limits, we get:
+Usando a regra do múltiplo constante para limites, obtemos:
 
 \[\lim_{x \to 0} 3 \cdot \frac{\ln(1 + x)}{x} = 3 \cdot 1 = 3 \]
 
-## Limit of a product
+## Limite de um produto
 
-If two functions get close to certain values near a point, their product also gets close to the product of those values. For example, if \( f(x) \) stays near \( L \) and \( g(x) \) stays near \( M \), then their product stays near \( L \cdot M \): \[\lim_{x \to x_0} \big(f(x) \cdot g(x)\big) = L \cdot M \]
+Se duas funções se aproximam de certos valores nas proximidades de um ponto, seu produto também se aproxima do produto desses valores. Por exemplo, se \( f(x) \) permanece próximo de \( L \) e \( g(x) \) permanece próximo de \( M \), então seu produto permanece próximo de \( L \cdot M \): \[\lim_{x \to x_0} \big(f(x) \cdot g(x)\big) = L \cdot M \]
 
-The key idea behind this rule is that both factors can be controlled independently near \( x_0 \), and their combined effect remains bounded. To illustrate this, consider the following functions: \[f(x) = \frac{e^x - 1}{x} \quad g(x) = \frac{\ln(1 + x)}{x} \]
+A ideia central por trás dessa regra é que ambos os fatores podem ser controlados independentemente nas proximidades de \( x_0 \), e seu efeito combinado permanece limitado. Para ilustrar isso, considere as seguintes funções: \[f(x) = \frac{e^x - 1}{x} \quad g(x) = \frac{\ln(1 + x)}{x} \]
 
-Neither function is defined at \( x = 0 \), so direct substitution is not available. However, both are remarkable limits whose values are known: \[\lim_{x \to 0} \frac{e^x - 1}{x} = 1 \quad \lim_{x \to 0} \frac{\ln(1 + x)}{x} = 1 \]
+Nenhuma das funções está definida em \( x = 0 \), então a substituição direta não está disponível. No entanto, ambas são limites notáveis cujos valores são conhecidos: \[\lim_{x \to 0} \frac{e^x - 1}{x} = 1 \quad \lim_{x \to 0} \frac{\ln(1 + x)}{x} = 1 \]
 
-By the product rule, we can now compute the limit of their product: \[\lim_{x \to 0} \frac{(e^x - 1)\ln(1 + x)}{x^2} = 1 \cdot 1 = 1 \]
+Pela regra do produto, podemos agora calcular o limite de seu produto: \[\lim_{x \to 0} \frac{(e^x - 1)\ln(1 + x)}{x^2} = 1 \cdot 1 = 1 \]
 
-## Limit of a quotient
+## Limite de um quociente
 
-When dividing two or more limits, there is an important restriction to keep in mind. If \( g(x) \) gets close to a nonzero value \( M \neq 0 \), the quotient acts normally near \( x_0 \). But if the denominator’s limit is zero, the result can become unpredictable. Assuming \( M \neq 0 \), we have:
+Ao dividir dois ou mais limites, há uma restrição importante a ter em mente. Se \( g(x) \) se aproxima de um valor não nulo \( M \neq 0 \), o quociente se comporta normalmente nas proximidades de \( x_0 \). Mas se o limite do denominador for zero, o resultado pode se tornar imprevisível. Supondo \( M \neq 0 \), temos:
 
 \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = \frac{L}{M} \]
 
-The main idea is that because \( g(x) \) stays close to a nonzero number near \( x_0 \), it does not get close to zero there. This ensures the quotient does not give rise to any division-by-zero issues near \( x_0 \), and the limit behaves as expected. Let’s look at the following functions to analyse this case:
+A ideia principal é que, como \( g(x) \) permanece próximo de um número não nulo nas proximidades de \( x_0 \), ele não se aproxima de zero ali. Isso garante que o quociente não dê origem a problemas de divisão por zero nas proximidades de \( x_0 \), e o limite se comporta como esperado. Vamos analisar as seguintes funções para estudar esse caso:
 
 \[f(x) = \frac{e^x - 1}{x} \quad g(x) = \frac{x^2 + 1}{x + 1} \]
 
-Suppose we want to find the quotient: \[\lim_{x \to 0} \frac{f(x)}{g(x)} \]
+Suponha que queremos encontrar o quociente: \[\lim_{x \to 0} \frac{f(x)}{g(x)} \]
 
-The function \( f(x) \) is not defined at \( x = 0 \), so we cannot use direct substitution for the numerator. However we know that: \[\lim_{x \to 0} \frac{e^x - 1}{x} = 1 \]
+A função \( f(x) \) não está definida em \( x = 0 \), então não podemos usar substituição direta para o numerador. No entanto, sabemos que: \[\lim_{x \to 0} \frac{e^x - 1}{x} = 1 \]
 
-For the denominator, we can use direct substitution because \( g(x) \) is defined at \( x = 0 \): \[\lim_{x \to 0} \frac{x^2 + 1}{x + 1} = \frac{0 + 1}{0 + 1} = 1 \] Since the denominator’s limit is \( M = 1 \) and not zero, we can use the quotient rule and get: \[\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{1}{1} = 1 \]
+Para o denominador, podemos usar substituição direta porque \( g(x) \) está definida em \( x = 0 \): \[\lim_{x \to 0} \frac{x^2 + 1}{x + 1} = \frac{0 + 1}{0 + 1} = 1 \] Como o limite do denominador é \( M = 1 \) e não zero, podemos usar a regra do quociente e obter: \[\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{1}{1} = 1 \]
 
-###### This example shows why it is important to check that the denominator’s limit is not zero before using the quotient rule. In this case, \( g(x) \) stays close to 1 near \( x = 0 \), so there is no risk of dividing by zero.
+###### Este exemplo mostra por que é importante verificar que o limite do denominador não é zero antes de usar a regra do quociente. Neste caso, \( g(x) \) permanece próximo de 1 nas proximidades de \( x = 0 \), então não há risco de divisão por zero.
 
-## Limits of powers and polynomials
+## Limites de potências e polinômios
 
-When we have repeated multiplication, we encounter limits on powers. If \(f(x)\) approaches \(L\), then for any positive integer \(n\) we have:
+Quando temos multiplicação repetida, encontramos limites de potências. Se \(f(x)\) se aproxima de \(L\), então para qualquer inteiro positivo \(n\) temos:
 
 \[\lim_{x \to x_0} (f(x))^n = L^n \]
 
-This property means you can find the limit of a [polynomial](<../polynomials/>) by plugging the limiting value into the polynomial. Since polynomials use only sums and products, they follow the same rules for limits as these operations. Consider the following function limit: \[\lim_{x \to 0} \left(\frac{e^x - 1}{x}\right)^4 \]
+Essa propriedade significa que você pode encontrar o limite de um [polinômio](<../polynomials/>) substituindo o valor limite no polinômio. Como os polinômios usam apenas somas e produtos, eles seguem as mesmas regras de limites que essas operações. Considere o seguinte limite de função: \[\lim_{x \to 0} \left(\frac{e^x - 1}{x}\right)^4 \]
 
-The function is not defined at \( x = 0 \), so direct substitution is not available. However, as a [remarkable limit](<../remarkable-limits>), we know that:
+A função não está definida em \( x = 0 \), então a substituição direta não está disponível. No entanto, como [limite notável](<../remarkable-limits>), sabemos que:
 
 \[\lim_{x \to 0} \frac{e^x - 1}{x} = 1 \]
 
-If we use the power rule with \( n = 4 \), we get:
+Se usarmos a regra da potência com \( n = 4 \), obtemos:
 
 \[\lim_{x \to 0} \left(\frac{e^x - 1}{x}\right)^4 = 1^4 = 1 \]
 
-The power rule allows us to avoid expanding the expression directly, which would make the calculation much harder. Instead, once the limit of the base function is known, we just raise that value to the required power in a single step: \[\left(\frac{e^x - 1}{x}\right)^4 \to 1^4 = 1 \]
+A regra da potência permite evitar expandir a expressão diretamente, o que tornaria o cálculo muito mais difícil. Em vez disso, uma vez conhecido o limite da função base, basta elevar esse valor à potência necessária em um único passo: \[\left(\frac{e^x - 1}{x}\right)^4 \to 1^4 = 1 \]
 
-## Limit of a Composition
+## Limite de uma composição
 
-We now consider the case of function composition. Given two functions \( \varphi \) and \( f \), their composition \( \varphi(f(x)) \) consists of applying \( f \) first and then \( \varphi \) to the result. Suppose that:
+Consideramos agora o caso da composição de funções. Dadas duas funções \( \varphi \) e \( f \), sua composição \( \varphi(f(x)) \) consiste em aplicar \( f \) primeiro e depois \( \varphi \) ao resultado. Suponha que:
 
 \[\lim_{x \to x_0} f(x) = L \]
 
-Now, if \( \varphi \) is continuous at \( L \), the limit can be taken through the function: \[\lim_{x \to x_0} \varphi(f(x)) = \varphi(L) \]
+Agora, se \( \varphi \) é contínua em \( L \), o limite pode ser tomado através da função: \[\lim_{x \to x_0} \varphi(f(x)) = \varphi(L) \]
 
-This property connects the algebra of limits with [continuity](<../continuous-functions/>). The continuity of \( \varphi \) ensures that small variations in the input near \( L \) produce small variations in the output. Without continuity, this rule cannot be guaranteed.
+Essa propriedade conecta a álgebra dos limites com a [continuidade](<../continuous-functions/>). A continuidade de \( \varphi \) garante que pequenas variações na entrada nas proximidades de \( L \) produzem pequenas variações na saída. Sem continuidade, essa regra não pode ser garantida.
 
-For instance, consider the following function: \[f(x) = \frac{\ln(1 + x)}{x} \quad \varphi(t) = \sqrt{t} \]
+Por exemplo, considere a seguinte função: \[f(x) = \frac{\ln(1 + x)}{x} \quad \varphi(t) = \sqrt{t} \]
 
-Suppose we want to find the limit: \[\lim_{x \to 0} \sqrt{\frac{\ln(1 + x)}{x}} \]
+Suponha que queremos encontrar o limite: \[\lim_{x \to 0} \sqrt{\frac{\ln(1 + x)}{x}} \]
 
-The function \( f(x) \) is not defined at \( x = 0 \), so direct substitution is not available. However, this is one of the remarkable limits, and its value is known to be: \[\lim_{x \to 0} \frac{\ln(1 + x)}{x} = 1 \]
+A função \( f(x) \) não está definida em \( x = 0 \), então a substituição direta não está disponível. No entanto, este é um dos limites notáveis, e seu valor é conhecido:
 
-Since \( \varphi(t) = \sqrt{t} \) is continuous at \( t = 1 \), the limit can be taken through the outer function: \[\lim_{x \to 0} \sqrt{\frac{\ln(1 + x)}{x}} = \sqrt{1} = 1 \]
+\[\lim_{x \to 0} \frac{\ln(1 + x)}{x} = 1 \]
 
-###### This example shows that the composition rule reduces the problem to two separate steps: first identifying the limit of the inner function, and then evaluating the outer function at that value. This procedure is justified only if \( \varphi \) is continuous at \( L = 1 \).
+Como \( \varphi(t) = \sqrt{t} \) é contínua em \( t = 1 \), o limite pode ser tomado através da função externa: \[\lim_{x \to 0} \sqrt{\frac{\ln(1 + x)}{x}} = \sqrt{1} = 1 \]
 
-## Summary
+###### Este exemplo mostra que a regra da composição reduz o problema a duas etapas separadas: primeiro identificar o limite da função interna, e depois calcular a função externa nesse valor. Esse procedimento só é justificado se \( \varphi \) é contínua em \( L = 1 \).
+
+## Resumo
 
 |   
 ---|---  
-Sum| \[\lim_{x \to x_0} \big(f(x) + g(x)\big) = L + M \]  
-Difference| \[\lim_{x \to x_0} \big(f(x) - g(x)\big) = L - M \]  
-Constant multiple| \[\lim_{x \to x_0} c\,f(x) = cL \]  
-Product| \[\lim_{x \to x_0} \big(f(x) \cdot g(x)\big) = L \cdot M \]  
-Quotient| \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = \frac{L}{M} \quad M \neq 0 \]  
-Power| \[\lim_{x \to x_0} \big(f(x)\big)^n = L^n \]  
-Composition| \[\lim_{x \to x_0} \varphi(f(x)) = \varphi(L) \quad \varphi \text{ continuous at } L \]  
+Soma| \[\lim_{x \to x_0} \big(f(x) + g(x)\big) = L + M \]  
+Diferença| \[\lim_{x \to x_0} \big(f(x) - g(x)\big) = L - M \]  
+Múltiplo constante| \[\lim_{x \to x_0} c\,f(x) = cL \]  
+Produto| \[\lim_{x \to x_0} \big(f(x) \cdot g(x)\big) = L \cdot M \]  
+Quociente| \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = \frac{L}{M} \quad M \neq 0 \]  
+Potência| \[\lim_{x \to x_0} \big(f(x)\big)^n = L^n \]  
+Composição| \[\lim_{x \to x_0} \varphi(f(x)) = \varphi(L) \quad \varphi \text{ contínua em } L \]  
   
-## Selected references
+## Referências selecionadas
 
   * **University of Washington, M. Greenberg**. [Basic Theorems About Limits](https://sites.math.washington.edu//~greenber/MATH327-LimitTheorems.pdf)
 

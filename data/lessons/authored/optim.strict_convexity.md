@@ -1,17 +1,17 @@
-# Strict convexity and uniqueness
+# Convexidade estrita e unicidade
 
-Strict convexity strengthens the midpoint condition to a strict inequality for distinct points. Its practical value is uniqueness: a strictly convex function on a convex set has at most one minimizer. Many objectives are convex but not strictly convex, and the difference shows up as a flat valley or a whole segment of minimizers.
+A convexidade estrita reforça a condição do ponto médio para uma desigualdade estrita em pontos distintos. Seu valor prático é a unicidade: uma função estritamente convexa em um conjunto convexo tem no máximo um minimizador. Muitos objetivos são convexos, mas não estritamente convexos, e a diferença aparece como um vale plano ou todo um segmento de minimizadores.
 
-## Testing strict convexity
+## Testando a convexidade estrita
 
-For a twice differentiable function of one variable, strict convexity follows from a positive second derivative everywhere, and a zero second derivative at isolated points is allowed. For a quadratic with matrix, the test is positive definiteness rather than positive semidefiniteness. A single pair of distinct points with equality in the midpoint inequality is enough to show the function is not strictly convex.
+Para uma função duas vezes diferenciável de uma variável, a convexidade estrita decorre de uma segunda derivada positiva em todos os pontos, e uma segunda derivada nula em pontos isolados é permitida. Para uma função quadrática com matriz, o teste é a definição positiva, e não a semidefinição positiva. Um único par de pontos distintos com igualdade na desigualdade do ponto médio já basta para mostrar que a função não é estritamente convexa.
 
-## Counting minimizers
+## Contando minimizadores
 
-If the function is strictly convex and a minimizer exists, there is exactly one. If it is merely convex, the minimizer set is convex, so it can be a segment or a face. A constant function on an interval is the extreme case, with every point minimal. Counting minimizers therefore starts with the definiteness of the curvature, not with the solver output.
+Se a função é estritamente convexa e existe um minimizador, há exatamente um. Se ela é apenas convexa, o conjunto de minimizadores é convexo, de modo que pode ser um segmento ou uma face. Uma função constante em um intervalo é o caso extremo, com todos os pontos minimizadores. Contar minimizadores, portanto, começa pela definição da curvatura, e não pela saída do solucionador.
 
-## The midpoint inequality
+## A desigualdade do ponto médio
 
-The midpoint form says the value at the average is below the average of the values, with equality allowed only for convexity and forbidden for distinct points under strict convexity. Rearranging it gives a numerical test: evaluate the function at two points and at their midpoint, then compare. The size of the gap measures how curved the function is over that interval and is the quantity a line search implicitly exploits.
+A forma do ponto médio diz que o valor na média está abaixo da média dos valores, com igualdade permitida apenas para convexidade e proibida para pontos distintos sob convexidade estrita. Reorganizando-a, obtém-se um teste numérico: calcule a função em dois pontos e em seu ponto médio e, em seguida, compare. O tamanho da diferença mede o quanto a função é curvada nesse intervalo e é a quantidade que uma busca linear explora implicitamente.
 
-Uniqueness is what lets a solver stop with confidence and what lets a proof say the solution rather than a solution. Strict convexity is the usual hypothesis behind that word.
+A unicidade é o que permite a um solucionador parar com confiança e o que permite a uma demonstração dizer a solução, em vez de uma solução. A convexidade estrita é a hipótese usual por trás dessa palavra.

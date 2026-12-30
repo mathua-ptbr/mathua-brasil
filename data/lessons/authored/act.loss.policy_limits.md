@@ -1,46 +1,46 @@
-# Policy limits, coinsurance and limited expected value
+# Limites de apólice, cosseguro e valor esperado limitado
 
-Policy limits cap the insurer's payment on a loss, protecting against severe individual claims, while coinsurance shares the loss between insurer and policyholder. Combining deductibles, limits and coinsurance gives a layered payment function. Limited expected value $E[X\wedge u]$ is the basic building block for pricing limits and for computing stop-loss premiums and reinsurance layers.
+Os limites de apólice limitam o pagamento da seguradora sobre um sinistro, protegendo contra sinistros individuais severos, enquanto o cosseguro divide o sinistro entre seguradora e segurado. Combinar franquias, limites e cosseguro produz uma função de pagamento em camadas. O valor esperado limitado $E[X\wedge u]$ é o bloco de construção básico para precificar limites e para calcular prêmios de excesso de danos e camadas de resseguro.
 
-## Limited expected value for a policy limit
+## Valor esperado limitado para um limite de apólice
 
-The limited expected value of a ground-up loss $X$ at limit $u$ is $\mathrm{E}[X\wedge u]=\mathrm{E}[\min(X,u)]$. For exponential severity with mean $\theta$, $\mathrm{E}[X\wedge u]=\int_0^u(1-e^{-x/\theta})\,dx=\theta(1-e^{-u/\theta})$, or equivalently $\mathrm{E}[X]-\mathrm{E}[(X-u)_+]=\theta-\theta e^{-u/\theta}$. With $\theta=1{,}000$ and $u=500$, $\mathrm{E}[X\wedge u]=1{,}000(1-e^{-0.5})=1{,}000(0.393469)=393.47$. As $u\to\infty$ the limited expected value approaches the mean $\theta$; at $u=0$ it equals zero.
+O valor esperado limitado de um sinistro bruto $X$ no limite $u$ é $\mathrm{E}[X\wedge u]=\mathrm{E}[\min(X,u)]$. Para severidade exponencial com média $\theta$, $\mathrm{E}[X\wedge u]=\int_0^u(1-e^{-x/\theta})\,dx=\theta(1-e^{-u/\theta})$, ou equivalentemente $\mathrm{E}[X]-\mathrm{E}[(X-u)_+]=\theta-\theta e^{-u/\theta}$. Com $\theta=1.000$ e $u=500$, $\mathrm{E}[X\wedge u]=1.000(1-e^{-0,5})=1.000(0,393469)=393,47$. Quando $u\to\infty$, o valor esperado limitado se aproxima da média $\theta$; em $u=0$ ele é igual a zero.
 
-## Expected payment with a deductible and a policy limit
+## Pagamento esperado com franquia e limite de apólice
 
-With both an ordinary deductible $d$ and a maximum covered loss $u>d$, the insurer pays $Y=\min((X-d)_+,u-d)$, which is the ordinary deductible layer between $d$ and $u$. Its expectation is $\mathrm{E}[(X-d)_+]-\mathrm{E}[(X-u)_+]=\mathrm{E}[X\wedge u]-\mathrm{E}[X\wedge d]$; for exponential severity this is $\theta(e^{-d/\theta}-e^{-u/\theta})$. With $\theta=1{,}000$, $d=200$ and $u=800$, this is $1{,}000(e^{-0.2}-e^{-0.8})=1{,}000(0.818731-0.449329)=369.40$. The result is positive, smaller than the deductible-only payment $\theta e^{-200/1000}=818.73$, and vanishes if $u=d$.
+Com uma franquia ordinária $d$ e um sinistro máximo coberto $u>d$, a seguradora paga $Y=\min((X-d)_+,u-d)$, que é a camada de franquia ordinária entre $d$ e $u$. Sua esperança é $\mathrm{E}[(X-d)_+]-\mathrm{E}[(X-u)_+]=\mathrm{E}[X\wedge u]-\mathrm{E}[X\wedge d]$; para severidade exponencial, isso é $\theta(e^{-d/\theta}-e^{-u/\theta})$. Com $\theta=1.000$, $d=200$ e $u=800$, isso é $1.000(e^{-0,2}-e^{-0,8})=1.000(0,818731-0,449329)=369,40$. O resultado é positivo, menor que o pagamento apenas com franquia $\theta e^{-200/1000}=818,73$, e se anula se $u=d$.
 
-## Coinsurance share on a deductible claim
+## Participação do cosseguro em um sinistro com franquia
 
-Coinsurance with share $c\in[0,1]$ makes the insurer pay fraction $c$ of the loss remaining after any deductible. With an ordinary deductible $d$ and no limit, expected insurer payment is $c\theta e^{-d/\theta}$ for exponential severity. With coinsurance $c$ and a policy limit, multiply the layer expectation by $c$. With $\theta=1{,}000$, $d=200$ and $c=0.80$, the expected payment per loss is $0.80(1{,}000)e^{-0.2}=654.99$. Coinsurance scales both the benefits and the variability linearly in $c$, whereas a fixed deductible affects small losses proportionally more.
+O cosseguro com participação $c\in[0,1]$ faz a seguradora pagar a fração $c$ do sinistro remanescente após qualquer franquia. Com uma franquia ordinária $d$ e sem limite, o pagamento esperado da seguradora é $c\theta e^{-d/\theta}$ para severidade exponencial. Com cosseguro $c$ e um limite de apólice, multiplique a esperança da camada por $c$. Com $\theta=1.000$, $d=200$ e $c=0,80$, o pagamento esperado por sinistro é $0,80(1.000)e^{-0,2}=654,99$. O cosseguro escala tanto os benefícios quanto a variabilidade linearmente em $c$, enquanto uma franquia fixa afeta proporcionalmente mais os sinistros pequenos.
 
-## Definition and notation
+## Definição e notação
 
-The limited expected value of a nonnegative loss $X$ at limit $u\ge0$ is $\mathrm{E}[X\wedge u]=\mathrm{E}[\min(X,u)]$. For exponential severity with mean $\theta>0$, $\mathrm{E}[X\wedge u]=\theta(1-e^{-u/\theta})$. With ordinary deductible $d\ge0$, maximum covered loss $u\ge d$ and coinsurance share $c\in[0,1]$, the insurer payment is $Y=c\min((X-d)_+,u-d)$. Its expectation for exponential severity is $c\theta(e^{-d/\theta}-e^{-u/\theta})$. When $u=d$ the layer has zero width and expected payment is zero; when $d=0$ the expression reduces to coinsurance on a limited loss.
+O valor esperado limitado de um sinistro não negativo $X$ no limite $u\ge0$ é $\mathrm{E}[X\wedge u]=\mathrm{E}[\min(X,u)]$. Para severidade exponencial com média $\theta>0$, $\mathrm{E}[X\wedge u]=\theta(1-e^{-u/\theta})$. Com franquia ordinária $d\ge0$, sinistro máximo coberto $u\ge d$ e participação do cosseguro $c\in[0,1]$, o pagamento da seguradora é $Y=c\min((X-d)_+,u-d)$. Sua esperança para severidade exponencial é $c\theta(e^{-d/\theta}-e^{-u/\theta})$. Quando $u=d$, a camada tem largura zero e o pagamento esperado é zero; quando $d=0$, a expressão se reduz ao cosseguro sobre um sinistro limitado.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Loss $X$ is nonnegative and the policy limit $u$, deductible $d$ and coinsurance share $c$ are fixed contract parameters with $0\le c\le1$ and $0\le d\le u$.
-- The payment function is applied loss by loss unless an aggregate limit is specified, and the expectations assume independent claims with identical severity distribution.
-- Exponential severity has constant mean $\theta$ and memoryless tail; other severity distributions require their own limited expected value formulas.
-- Coinsurance multiplies the insurer's share of the covered loss, while policyholder retains the remaining fraction including amounts below the deductible.
+- O sinistro $X$ é não negativo e o limite de apólice $u$, a franquia $d$ e a participação do cosseguro $c$ são parâmetros contratuais fixos com $0\le c\le1$ e $0\le d\le u$.
+- A função de pagamento é aplicada sinistro a sinistro, a menos que um limite agregado seja especificado, e as esperanças assumem sinistros independentes com distribuição de severidade idêntica.
+- A severidade exponencial tem média constante $\theta$ e cauda sem memória; outras distribuições de severidade exigem suas próprias fórmulas de valor esperado limitado.
+- O cosseguro multiplica a participação da seguradora no sinistro coberto, enquanto o segurado retém a fração restante, incluindo valores abaixo da franquia.
 
-## Derivation
+## Dedução
 
-The limited expected value identity follows from integrating the survival function: $\mathrm{E}[X\wedge u]=\int_0^u\Pr(X>t)\,dt$. For exponential survival $e^{-t/\theta}$ this integral is $\theta(1-e^{-u/\theta})$. Alternatively, $\mathrm{E}[X\wedge u]=\mathrm{E}[X]-\mathrm{E}[(X-u)_+]=\theta-\theta e^{-u/\theta}$ using the stop-loss identity. The deductible-limit payment can be written $(X-d)_+-(X-u)_+$ for $X\ge d$, which equals $\min((X-d)_+,u-d)$; taking expectations gives $\theta e^{-d/\theta}-\theta e^{-u/\theta}$. Multiplying by coinsurance share $c$ scales the entire expectation by $c$, completing the formula.
+A identidade do valor esperado limitado decorre da integração da função de sobrevivência: $\mathrm{E}[X\wedge u]=\int_0^u\Pr(X>t)\,dt$. Para sobrevivência exponencial $e^{-t/\theta}$, essa integral é $\theta(1-e^{-u/\theta})$. Alternativamente, $\mathrm{E}[X\wedge u]=\mathrm{E}[X]-\mathrm{E}[(X-u)_+]=\theta-\theta e^{-u/\theta}$ usando a identidade de excesso de danos. O pagamento com franquia e limite pode ser escrito $(X-d)_+-(X-u)_+$ para $X\ge d$, que é igual a $\min((X-d)_+,u-d)$; tomando as esperanças, obtém-se $\theta e^{-d/\theta}-\theta e^{-u/\theta}$. Multiplicar pela participação do cosseguro $c$ escala toda a esperança por $c$, completando a fórmula.
 
-## Worked example
+## Exemplo resolvido
 
-Take exponential severity with mean $\theta=1{,}000$. At limit $u=500$, limited expected value is $1{,}000(1-e^{-0.5})=393.47$. With deductible $d=200$ and maximum covered loss $u=800$, expected insurer payment is $1{,}000(e^{-0.2}-e^{-0.8})=1{,}000(0.818731-0.449329)=369.40$. Adding coinsurance $c=0.80$ with $d=200$ and no limit gives $0.80(1{,}000)e^{-0.2}=654.99$. As a check, the limited expected value at $d=200$ is $1{,}000(1-e^{-0.2})=181.27$, at $u=800$ is $1{,}000(1-e^{-0.8})=550.67$, and their difference $550.67-181.27=369.40$ matches the layer formula.
+Considere severidade exponencial com média $\theta=1.000$. No limite $u=500$, o valor esperado limitado é $1.000(1-e^{-0,5})=393,47$. Com franquia $d=200$ e sinistro máximo coberto $u=800$, o pagamento esperado da seguradora é $1.000(e^{-0,2}-e^{-0,8})=1.000(0,818731-0,449329)=369,40$. Adicionando cosseguro $c=0,80$ com $d=200$ e sem limite, obtém-se $0,80(1.000)e^{-0,2}=654,99$. Como verificação, o valor esperado limitado em $d=200$ é $1.000(1-e^{-0,2})=181,27$, em $u=800$ é $1.000(1-e^{-0,8})=550,67$, e sua diferença $550,67-181,27=369,40$ confere com a fórmula da camada.
 
-## Counterexample
+## Contraexemplo
 
-The formula $\mathrm{E}[X\wedge u]=\theta(1-e^{-u/\theta})$ is specific to exponential severity and fails for a heavy-tailed Pareto loss. For a Pareto with tail index $\alpha>1$, $X\wedge u$ has expectation that grows to a finite mean as $u\to\infty$ only if $\alpha>1$, and the convergence is slower than exponential; applying the exponential formula would understate the limited expected value at moderate limits. Another failure is to use $u$ without checking $u\ge d$: if $u<d$, the expression $\min((X-d)_+,u-d)$ becomes negative, violating limited liability, so the contract must specify $u\ge d$ and the formula must be restricted accordingly.
+A fórmula $\mathrm{E}[X\wedge u]=\theta(1-e^{-u/\theta})$ é específica para severidade exponencial e falha para um sinistro de Pareto de cauda pesada. Para um Pareto com índice de cauda $\alpha>1$, $X\wedge u$ tem esperança que cresce até uma média finita quando $u\to\infty$ somente se $\alpha>1$, e a convergência é mais lenta que a exponencial; aplicar a fórmula exponencial subestimaria o valor esperado limitado em limites moderados. Outra falha é usar $u$ sem verificar $u\ge d$: se $u<d$, a expressão $\min((X-d)_+,u-d)$ se torna negativa, violando a responsabilidade limitada, de modo que o contrato deve especificar $u\ge d$ e a fórmula deve ser restrita de acordo.
 
-## Common mistake
+## Erro comum
 
-A common error is to write $\mathrm{E}[X\wedge u]=\theta(1-e^{-u/\theta})$ but then treat the policy limit as applying after the deductible to the full loss; the layer expectation is the difference of limited expected values at $u$ and $d$, not simply the limited expected value at $u-d$. Another mistake is to multiply by coinsurance after taking the difference incorrectly or to forget that coinsurance scales both expected payment and variance by $c^2$ for variance. Learners also confuse maximum covered loss $u$ with the payment limit $u-d$; the contract parameter $u$ is the loss threshold, while the insurer's maximum payment in the layer is $u-d$ before coinsurance.
+Um erro comum é escrever $\mathrm{E}[X\wedge u]=\theta(1-e^{-u/\theta})$, mas depois tratar o limite de apólice como se aplicasse após a franquia ao sinistro total; a esperança da camada é a diferença dos valores esperados limitados em $u$ e $d$, e não simplesmente o valor esperado limitado em $u-d$. Outro erro é multiplicar pelo cosseguro após tomar a diferença incorretamente ou esquecer que o cosseguro escala tanto o pagamento esperado quanto a variância por $c^2$ para a variância. Os estudantes também confundem o sinistro máximo coberto $u$ com o limite de pagamento $u-d$; o parâmetro contratual $u$ é o limiar do sinistro, enquanto o pagamento máximo da seguradora na camada é $u-d$ antes do cosseguro.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Ordinary and franchise deductibles and loss elimination. It provides the foundation for Quota-share and excess-of-loss reinsurance.
+Esta aula se baseia em Franquias ordinárias e franchise e eliminação de sinistros. Ela fornece a base para Resseguro de quota-parte e excesso de danos.

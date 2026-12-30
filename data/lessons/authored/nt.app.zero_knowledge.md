@@ -1,21 +1,21 @@
-# Zero-knowledge proofs
+# Provas de conhecimento zero
 
-A zero-knowledge proof convinces a verifier that a statement is true without revealing why. Repeated random challenges make the soundness error shrink geometrically.
+Uma prova de conhecimento zero convence um verificador de que uma afirmação é verdadeira sem revelar o porquê. Desafios aleatórios repetidos fazem o erro de solidez encolher geometricamente.
 
-## Commit and challenge
+## Compromisso e desafio
 
-The prover commits to a random value, the verifier issues a challenge, and the prover answers in a way that only works if the secret is known.
+O provador se compromete com um valor aleatório, o verificador emite um desafio, e o provador responde de uma forma que só funciona se o segredo for conhecido.
 
-## Soundness error
+## Erro de solidez
 
-A cheating prover passes one challenge with probability one half. Repeating the protocol independently raises the failure cost exponentially.
+Um provador trapaceiro passa em um desafio com probabilidade um meio. Repetir o protocolo de forma independente eleva o custo da falha exponencialmente.
 
-## Repetition count
+## Número de repetições
 
-To reach a soundness error below one part in a chosen power of two, the protocol needs that many independent repetitions.
+Para atingir um erro de solidez abaixo de uma parte em uma potência de dois escolhida, o protocolo precisa desse número de repetições independentes.
 
-To check your understanding, commit to a random value, compute one-round error and choose a target exponent.
+Para verificar sua compreensão, comprometa-se com um valor aleatório, calcule o erro de uma rodada e escolha um expoente alvo.
 
-Zero knowledge trades certainty for probability, and the number of repetitions is the dial that buys the certainty.
+O conhecimento zero troca certeza por probabilidade, e o número de repetições é o botão que compra a certeza.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

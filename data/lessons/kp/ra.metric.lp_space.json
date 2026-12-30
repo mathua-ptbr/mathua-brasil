@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Lp norm",
-    "section": "The Lp norm",
+    "label": "A norma Lp",
+    "section": "A norma Lp",
     "subgoals": [
-      "Write the governing relation for lp spaces",
-      "Substitute the given values in the the lp norm step",
-      "Simplify and state the the lp norm result"
+      "Escrever a relação que rege os espaços lp",
+      "Substituir os valores dados na etapa da norma lp",
+      "Simplificar e enunciar o resultado da norma lp"
     ]
   },
   {
-    "label": "The p equals 2 case",
-    "section": "The p equals 2 case",
+    "label": "O caso p igual a 2",
+    "section": "O caso em que p é igual a 2",
     "subgoals": [
-      "Write the governing relation for lp spaces",
-      "Substitute the given values in the the p equals 2 case step",
-      "Simplify and state the the p equals 2 case result"
+      "Escrever a relação que rege os espaços lp",
+      "Substituir os valores dados na etapa do caso p igual a 2",
+      "Simplificar e enunciar o resultado do caso p igual a 2"
     ]
   },
   {
-    "label": "Finite sequence spaces",
-    "section": "Finite sequence spaces",
+    "label": "Espaços de sequências finitas",
+    "section": "Espaços de sequências finitas",
     "subgoals": [
-      "Write the governing relation for lp spaces",
-      "Substitute the given values in the finite sequence spaces step",
-      "Simplify and state the finite sequence spaces result"
+      "Escrever a relação que rege os espaços lp",
+      "Substituir os valores dados na etapa dos espaços de sequências finitas",
+      "Simplificar e enunciar o resultado dos espaços de sequências finitas"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The AKS primality test
+# O teste de primalidade AKS
 
-The AKS test decides primality in deterministic polynomial time. It replaces random bases with an identity between polynomials.
+O teste AKS decide a primalidade em tempo polinomial determinístico. Ele substitui bases aleatórias por uma identidade entre polinômios.
 
-## The identity
+## A identidade
 
-A number n is prime exactly when the polynomial X plus a raised to n is congruent to X to the n plus a modulo n for every a in a bounded range.
+Um número n é primo exatamente quando o polinômio X mais a elevado a n é congruente a X elevado a n mais a módulo n para todo a em um intervalo limitado.
 
-## The modulus
+## O módulo
 
-The test works modulo X to the r minus one for a carefully chosen r. The choice of r keeps the polynomial degree small and the number of checks bounded.
+O teste funciona módulo X elevado a r menos um para um r escolhido com cuidado. A escolha de r mantém o grau do polinômio pequeno e o número de verificações limitado.
 
-## The cost
+## O custo
 
-The original analysis gave a sixth power of the logarithm. Later work reduced the exponent, but the test remains slower than probabilistic methods in practice.
+A análise original forneceu uma sexta potência do logaritmo. Trabalhos posteriores reduziram o expoente, mas o teste continua mais lento do que os métodos probabilísticos na prática.
 
-To check your understanding, raise the polynomial, choose r and state the exponent.
+Para verificar seu entendimento, eleve o polinômio, escolha r e declare o expoente.
 
-AKS is a proof that primality is in deterministic polynomial time, and its polynomial identity is the certificate that randomness is unnecessary.
+AKS é uma prova de que a primalidade está em tempo polinomial determinístico, e sua identidade polinomial é o certificado de que a aleatoriedade é desnecessária.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

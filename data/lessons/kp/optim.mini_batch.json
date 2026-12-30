@@ -1,29 +1,29 @@
 [
   {
-    "label": "The average",
-    "section": "The average",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Average two gradients",
-      "Keep the expectation",
-      "Reduce the variance"
+      "Calcular a média de dois gradientes",
+      "Manter a esperança",
+      "Reduzir a variância"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Count the arithmetic",
-      "Compare batch sizes",
-      "Choose for throughput"
+      "Contar a aritmética",
+      "Comparar tamanhos de lote",
+      "Escolher pela vazão"
     ]
   },
   {
-    "label": "Choosing a batch",
-    "section": "Choosing a batch",
+    "label": "Escolhendo um lote",
+    "section": "Escolhendo um lote",
     "subgoals": [
-      "Measure the speedup",
-      "Find the knee",
-      "Stop doubling"
+      "Medir o ganho de velocidade",
+      "Encontrar o joelho",
+      "Parar de dobrar"
     ]
   }
 ]

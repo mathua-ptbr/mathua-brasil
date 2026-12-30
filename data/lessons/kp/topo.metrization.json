@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the interval is metrizable",
-    "section": "Worked: the interval is metrizable",
+    "label": "Resolvido: o intervalo é metrizável",
+    "section": "Exemplo resolvido: o intervalo é metrizável",
     "subgoals": [
-      "Separate points by subintervals",
-      "Separate points from closed sets",
-      "Exhibit the rational-endpoint base"
+      "Separar pontos por subintervalos",
+      "Separar pontos de conjuntos fechados",
+      "Exibir a base de extremos racionais"
     ]
   },
   {
-    "label": "Worked: embedding into Hilbert space",
-    "section": "Worked: embedding into Hilbert space",
+    "label": "Resolvido: imersão no espaço de Hilbert",
+    "section": "Exemplo resolvido: imersão no espaço de Hilbert",
     "subgoals": [
-      "Collect countably many Urysohn functions",
-      "Assemble them into the cube map",
-      "Pull the metric back along the embedding"
+      "Reunir uma quantidade enumerável de funções de Urysohn",
+      "Montá-las na aplicação cubo",
+      "Puxar a métrica de volta ao longo da imersão"
     ]
   },
   {
-    "label": "When metrizability fails",
-    "section": "When metrizability fails",
+    "label": "Quando a metrizabilidade falha",
+    "section": "Quando a metrizabilidade falha",
     "subgoals": [
-      "Confirm regularity and Hausdorff",
-      "Count the forced basic opens",
-      "Conclude no metric fits"
+      "Confirmar regularidade e Hausdorff",
+      "Contar os abertos básicos forçados",
+      "Concluir que nenhuma métrica se ajusta"
     ]
   }
 ]

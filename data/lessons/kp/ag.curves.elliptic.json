@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weierstrass elliptic curves and chord-tangent group law",
-    "section": "Definitions and hypotheses",
+    "label": "Curvas elípticas de Weierstrass e lei de grupo por corda-tangente",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define elliptic curve as smooth genus-one curve with origin O",
-      "Write the Weierstrass equation and nonzero discriminant condition",
-      "State the divisor condition defining P plus Q equals R"
+      "Definir curva elíptica como curva suave de gênero um com origem O",
+      "Escrever a equação de Weierstrass e a condição de discriminante não nulo",
+      "Enunciar a condição de divisores que define P mais Q igual a R"
     ]
   },
   {
-    "label": "Picard identification, multiplication degree and torsion",
-    "section": "Theorem and proof",
+    "label": "Identificação de Picard, grau da multiplicação e torção",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Identify E(k) with Pic^0(E) via P maps to P minus O",
-      "Prove multiplication by n has degree n squared",
-      "Count n-torsion points as n squared over an algebraically closed field"
+      "Identificar E(k) com Pic^0(E) via P mapeado em P menos O",
+      "Provar que a multiplicação por n tem grau n ao quadrado",
+      "Contar os pontos de n-torção como n ao quadrado sobre um corpo algebricamente fechado"
     ]
   },
   {
-    "label": "Order-two point calculation and nodal cubic failure",
-    "section": "Worked example and failure modes",
+    "label": "Cálculo do ponto de ordem dois e falha da cúbica nodal",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Check that (0,0) is a point of order two on y^2 equals x^3 minus x",
-      "Find the three two-torsion points from roots of x^3 minus x",
-      "Explain why nodal cubic smooth locus is not an elliptic curve"
+      "Verificar que (0,0) é um ponto de ordem dois em y^2 igual a x^3 menos x",
+      "Encontrar os três pontos de dois-torção a partir das raízes de x^3 menos x",
+      "Explicar por que o lugar suave da cúbica nodal não é uma curva elíptica"
     ]
   }
 ]

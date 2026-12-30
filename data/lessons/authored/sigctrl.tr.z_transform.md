@@ -1,39 +1,39 @@
-# Z-transform and discrete regions of convergence
+# Transformada Z e regiões de convergência discretas
 
-The Z-transform extends the DTFT to complex $z$ and turns constant-coefficient difference equations into rational algebraic expressions. Its region of convergence is an annulus or the exterior or interior of a circle determined by signal support. Evaluating a Z-transform at a point requires that point to lie inside the region of convergence.
+A transformada Z estende a DTFT para $z$ complexo e transforma equações de diferenças de coeficientes constantes em expressões algébricas racionais. Sua região de convergência é um anel ou o exterior ou interior de um círculo determinado pelo suporte do sinal. Calcular a transformada Z em um ponto exige que esse ponto esteja dentro da região de convergência.
 
-## Definition
+## Definição
 
-For a sequence $x[n]$, the bilateral Z-transform is $X(z)=\sum_{n=-\infty}^{\infty}x[n]z^{-n}$ for complex $z$ where the series converges absolutely. The region of convergence is an open annulus $r_1<|z|<r_2$ possibly extending to zero or infinity. The causal geometric sequence $x[n]=Ar^nu[n]$ with $|r|$ finite has $X(z)=Az/(z-r)=A/(1-rz^{-1})$ on $|z|>|r|$. A finite sequence is entire in $z^{-1}$ except possibly at $z=0$, and its region is the whole plane minus zero.
+Para uma sequência $x[n]$, a transformada Z bilateral é $X(z)=\sum_{n=-\infty}^{\infty}x[n]z^{-n}$ para $z$ complexo onde a série converge absolutamente. A região de convergência é um anel aberto $r_1<|z|<r_2$, podendo estender-se até zero ou infinito. A sequência geométrica causal $x[n]=Ar^nu[n]$ com $|r|$ finito tem $X(z)=Az/(z-r)=A/(1-rz^{-1})$ em $|z|>|r|$. Uma sequência finita é inteira em $z^{-1}$ exceto possivelmente em $z=0$, e sua região é todo o plano menos a origem.
 
-## Causal geometric sequences and ROC
+## Sequências geométricas causais e RDC
 
-For $|z|>|r|$, the Z-transform of $Ar^nu[n]$ is the geometric sum $A/(1-rz^{-1})=Az/(z-r)$. Evaluating at a real $z_0$ with $|z_0|>|r|$ gives $Az_0/(z_0-r)$. The pole at $z=r$ sits inside the region boundary; values with $|z|\le|r|$ make the series diverge unless $r=0$.
+Para $|z|>|r|$, a transformada Z de $Ar^nu[n]$ é a soma geométrica $A/(1-rz^{-1})=Az/(z-r)$. Calcular em um $z_0$ real com $|z_0|>|r|$ fornece $Az_0/(z_0-r)$. O polo em $z=r$ fica dentro da fronteira da região; valores com $|z|\le|r|$ fazem a série divergir, a menos que $r=0$.
 
-## Finite sequences at a point
+## Sequências finitas em um ponto
 
-A finite sequence equal to $A$ on $0\le n\le N-1$ has transform $X(z)=A(1-z^{-N})/(1-z^{-1})$ for $z\neq1$, with value $AN$ at $z=1$. At a specified point $z_0\neq1$ the value is $A(1-z_0^{-N})/(1-z_0^{-1})$. Because the sum has finitely many terms, convergence is guaranteed for every $z_0\neq0$; the apparent pole at $z=1$ is removable.
+Uma sequência finita igual a $A$ em $0\le n\le N-1$ tem transformada $X(z)=A(1-z^{-N})/(1-z^{-1})$ para $z\neq1$, com valor $AN$ em $z=1$. Em um ponto especificado $z_0\neq1$ o valor é $A(1-z_0^{-N})/(1-z_0^{-1})$. Como a soma tem finitos termos, a convergência é garantida para todo $z_0\neq0$; o aparente polo em $z=1$ é removível.
 
-## Delay property and finite support
+## Propriedade de atraso e suporte finito
 
-Multiplying a sequence by $z^{-n_0}$ delays it by $n_0$ samples: if $x[n]\leftrightarrow X(z)$ then $x[n-n_0]\leftrightarrow z^{-n_0}X(z)$. For a finite sequence $x[n]=A\delta[n-1]+B\delta[n-2]$, the transform is $Az^{-1}+Bz^{-2}$, which evaluates at $z=z_0$ to $A/z_0+B/z_0^2$. Delays therefore create negative powers of $z$ without changing magnitudes in the time domain.
+Multiplicar uma sequência por $z^{-n_0}$ a atrasa em $n_0$ amostras: se $x[n]\leftrightarrow X(z)$ então $x[n-n_0]\leftrightarrow z^{-n_0}X(z)$. Para uma sequência finita $x[n]=A\delta[n-1]+B\delta[n-2]$, a transformada é $Az^{-1}+Bz^{-2}$, que calculada em $z=z_0$ dá $A/z_0+B/z_0^2$. Os atrasos, portanto, criam potências negativas de $z$ sem alterar as magnitudes no domínio do tempo.
 
-## Derivation
+## Dedução
 
-Start from the defining series for $Ar^nu[n]$: $X(z)=\sum_{n=0}^{\infty}A(rz^{-1})^n$. The ratio $|r/z|$ is less than one precisely when $|z|>|r|$, giving $A/(1-rz^{-1})=Az/(z-r)$. For the finite constant sequence, sum $A\sum_{n=0}^{N-1}(z^{-1})^n$ as a finite geometric series to obtain $A(1-z^{-N})/(1-z^{-1})$, with the removable-value limit $AN$ at $z=1$. For a delayed impulse, $\delta[n-n_0]$ contributes $z^{-n_0}$ directly from the definition.
+Comece pela série definidora para $Ar^nu[n]$: $X(z)=\sum_{n=0}^{\infty}A(rz^{-1})^n$. A razão $|r/z|$ é menor que um precisamente quando $|z|>|r|$, resultando em $A/(1-rz^{-1})=Az/(z-r)$. Para a sequência constante finita, some $A\sum_{n=0}^{N-1}(z^{-1})^n$ como uma série geométrica finita para obter $A(1-z^{-N})/(1-z^{-1})$, com o limite de valor removível $AN$ em $z=1$. Para um impulso atrasado, $\delta[n-n_0]$ contribui com $z^{-n_0}$ diretamente da definição.
 
-## Worked example
+## Exemplo resolvido
 
-For $x[n]=6(0.5)^nu[n]$ and $z=3$, the transform value is $6\times3/(3-0.5)=18/2.5=7.20$. For a length-four sequence equal to 3 on $0\le n\le3$ at $z=2$, the value is $3(1-2^{-4})/(1-1/2)=3(15/16)/(1/2)=45/8\approx5.63$. For $x[n]=5\delta[n-1]-2\delta[n-2]$ at $z=2$, $X(2)=5/2-2/4=2.50-0.50=2.00$.
+Para $x[n]=6(0,5)^nu[n]$ e $z=3$, o valor da transformada é $6\times3/(3-0,5)=18/2,5=7,20$. Para uma sequência de comprimento quatro igual a 3 em $0\le n\le3$ com $z=2$, o valor é $3(1-2^{-4})/(1-1/2)=3(15/16)/(1/2)=45/8\approx5,63$. Para $x[n]=5\delta[n-1]-2\delta[n-2]$ com $z=2$, $X(2)=5/2-2/4=2,50-0,50=2,00$.
 
-## Counterexample
+## Contraexemplo
 
-The causal sequence $x[n]=6(0.5)^nu[n]$ has region $|z|>0.5$. Evaluating its rational transform $6z/(z-0.5)$ at $z=0.25$ gives the finite number $-6$, but the defining series $\sum 6(0.5)^n(0.25)^{-n}=\sum 6\cdot2^n$ diverges. A finite algebraic value outside the region of convergence does not represent the transform of that sequence.
+A sequência causal $x[n]=6(0,5)^nu[n]$ tem região $|z|>0,5$. Calcular sua transformada racional $6z/(z-0,5)$ em $z=0,25$ fornece o número finito $-6$, mas a série definidora $\sum 6(0,5)^n(0,25)^{-n}=\sum 6\cdot2^n$ diverge. Um valor algébrico finito fora da região de convergência não representa a transformada dessa sequência.
 
-### Common mistake
+### Erro comum
 
-The main error is to state the transform without its region of convergence or to confuse the variable $z$ with $z^{-1}$ in the delay property. Remember that a finite sequence is entire except at zero, a causal infinite sequence has an exterior region and an anti-causal sequence has an interior region. Also check the removable singularity at $z=1$ for the finite sum formula.
+O principal erro é enunciar a transformada sem sua região de convergência ou confundir a variável $z$ com $z^{-1}$ na propriedade de atraso. Lembre-se de que uma sequência finita é inteira exceto na origem, uma sequência infinita causal tem região exterior e uma sequência anticausal tem região interior. Verifique também a singularidade removível em $z=1$ para a fórmula da soma finita.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Discrete-time Fourier transform and spectral periodicity and Linear constant-coefficient difference equations. It prepares Inverse Z-transform via partial fractions and residues, Poles, zeros and geometric frequency response and Linear-phase FIR digital filters.
+Esta lição baseia-se em Transformada de Fourier de tempo discreto e periodicidade espectral e em Equações de diferenças lineares de coeficientes constantes. Ela prepara para Transformada Z inversa via frações parciais e resíduos, Polos, zeros e resposta em frequência geométrica e Filtros digitais FIR de fase linear.

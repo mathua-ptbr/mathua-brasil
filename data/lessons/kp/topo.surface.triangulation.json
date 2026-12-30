@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Add vertices and faces",
-      "Subtract edges",
-      "Check a tetrahedron"
+      "Somar vértices e faces",
+      "Subtrair arestas",
+      "Verificar um tetraedro"
     ]
   },
   {
-    "label": "Counting edges",
-    "section": "Counting edges",
+    "label": "Contagem de arestas",
+    "section": "Contagem de arestas",
     "subgoals": [
-      "Use three faces per edge count",
-      "Subtract the Euler characteristic",
-      "Check the icosahedron"
+      "Usar três faces por contagem de arestas",
+      "Subtrair a característica de Euler",
+      "Verificar o icosaedro"
     ]
   },
   {
-    "label": "Counting faces",
-    "section": "Counting faces",
+    "label": "Contagem de faces",
+    "section": "Contagem de faces",
     "subgoals": [
-      "Double the vertex surplus",
-      "Check the torus",
-      "Check the sphere"
+      "Dobrar o excedente de vértices",
+      "Verificar o toro",
+      "Verificar a esfera"
     ]
   }
 ]

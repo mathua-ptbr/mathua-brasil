@@ -1,29 +1,29 @@
 [
   {
-    "label": "Jacobian definition",
-    "section": "Jacobian matrix",
+    "label": "Definição de jacobiano",
+    "section": "Matriz jacobiana",
     "subgoals": [
-      "Stack all first-order partials",
-      "Read row i, column j as dT_i/dx_j",
-      "Compute [[1,1],[1,-1]] for (x+y, x-y)"
+      "Empilhar todas as derivadas parciais de primeira ordem",
+      "Ler a linha i, coluna j como dT_i/dx_j",
+      "Calcular [[1,1],[1,-1]] para (x+y, x-y)"
     ]
   },
   {
-    "label": "Computing Jacobians",
-    "section": "Definition",
+    "label": "Cálculo de jacobianos",
+    "section": "Definição",
     "subgoals": [
-      "Differentiate each component function",
-      "Arrange partials row by row",
-      "Check (x^2, y^2) diagonal form"
+      "Derivar cada função componente",
+      "Organizar as derivadas parciais linha por linha",
+      "Verificar a forma diagonal de (x^2, y^2)"
     ]
   },
   {
-    "label": "Worked Jacobian examples",
-    "section": "Example 1",
+    "label": "Exemplos resolvidos de jacobiano",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Differentiate each component of the worked map",
-      "Arrange partials row by row",
-      "Confirm the layout convention"
+      "Derivar cada componente da aplicação do exemplo",
+      "Organizar as derivadas parciais linha por linha",
+      "Confirmar a convenção de disposição"
     ]
   }
 ]

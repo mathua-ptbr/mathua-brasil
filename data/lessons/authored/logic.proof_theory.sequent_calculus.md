@@ -1,65 +1,65 @@
-# Sequent calculus
+# Cálculo de sequentes
 
-Sequent calculus rewrites natural deduction into a symmetric calculus of **sequents** $\Gamma \vdash \Delta$, where $\Gamma$ is the multiset of formulas available as assumptions and $\Delta$ is the multiset of formulas that may be concluded. The symmetry between the left and right sides makes every connective's introduction rules look dual, and it exposes structural rules such as weakening, contraction and cut as first-class objects. Gentzen introduced the system to analyze the consistency and combinatorial structure of proofs through cut elimination.
+O cálculo de sequentes reescreve a dedução natural como um cálculo simétrico de **sequentes** $\Gamma \vdash \Delta$, em que $\Gamma$ é o multiconjunto de fórmulas disponíveis como hipóteses e $\Delta$ é o multiconjunto de fórmulas que podem ser concluídas. A simetria entre os lados esquerdo e direito faz com que as regras de introdução de cada conectivo pareçam duais, e expõe regras estruturais como enfraquecimento, contração e corte como objetos de primeira classe. Gentzen introduziu o sistema para analisar a consistência e a estrutura combinatória das provas por meio da eliminação do corte.
 
-## Sequents, structural rules and initial axioms
+## Sequentes, regras estruturais e axiomas iniciais
 
-A **sequent** over a first-order language $\mathcal{L}$ is an expression $\Gamma \vdash \Delta$ where $\Gamma$ and $\Delta$ are finite multisets of $\mathcal{L}$-formulas. Its intended reading is that the conjunction of the formulas in $\Gamma$ entails the disjunction of the formulas in $\Delta$. In classical sequent calculus, the identity axioms are
-$$\overline{\Gamma, A \vdash \Delta, A} \qquad \text{and} \qquad \overline{\Gamma, \bot \vdash \Delta},$$
-with $A$ an atomic formula; the second axiom is sometimes replaced by a rule for negation. The **structural rules** are weakening (add a formula on either side), contraction (delete a duplicate occurrence on either side), exchange (reorder) and the cut rule
+Um **sequente** sobre uma linguagem de primeira ordem $\mathcal{L}$ é uma expressão $\Gamma \vdash \Delta$ em que $\Gamma$ e $\Delta$ são multiconjuntos finitos de fórmulas de $\mathcal{L}$. Sua leitura pretendida é que a conjunção das fórmulas em $\Gamma$ implica a disjunção das fórmulas em $\Delta$. No cálculo de sequentes clássico, os axiomas de identidade são
+$$\overline{\Gamma, A \vdash \Delta, A} \qquad \text{e} \qquad \overline{\Gamma, \bot \vdash \Delta},$$
+com $A$ uma fórmula atômica; o segundo axioma às vezes é substituído por uma regra para a negação. As **regras estruturais** são o enfraquecimento (acrescentar uma fórmula em qualquer dos lados), a contração (eliminar uma ocorrência duplicada em qualquer dos lados), a troca (reordenar) e a regra do corte
 $$\frac{\Gamma \vdash \Delta, A \qquad A, \Pi \vdash \Sigma}{\Gamma, \Pi \vdash \Delta, \Sigma}\;(\mathrm{Cut}).$$
-Cut expresses transitivity of entailment: a lemma $A$ proved on the right is used as an assumption on the left.
+O corte expressa a transitividade da implicação: um lema $A$ provado à direita é usado como hipótese à esquerda.
 
-In the intuitionistic version only the right side has at most one formula, written $\Gamma \vdash A$ or $\Gamma \vdash\;\;$, and the structural rules are restricted accordingly. In a **cut-free** proof every non-axiom inference is a left or right introduction rule for a connective or quantifier; the cut rule is never used.
+Na versão intuicionista, apenas o lado direito tem no máximo uma fórmula, escrito $\Gamma \vdash A$ ou $\Gamma \vdash\;\;$, e as regras estruturais são restringidas de acordo. Em uma prova **sem corte**, toda inferência que não seja axioma é uma regra de introdução à esquerda ou à direita para um conectivo ou quantificador; a regra do corte nunca é usada.
 
-## Left and right introduction rules
+## Regras de introdução à esquerda e à direita
 
-The classical rules are symmetric between the two sides of the turnstile. For conjunction,
+As regras clássicas são simétricas entre os dois lados do símbolo de dedução. Para a conjunção,
 $$\frac{\Gamma, A, B \vdash \Delta}{\Gamma, A \land B \vdash \Delta}\;(\land L), \qquad
 \frac{\Gamma \vdash \Delta, A \quad \Gamma \vdash \Delta, B}{\Gamma \vdash \Delta, A \land B}\;(\land R).$$
-For disjunction,
+Para a disjunção,
 $$\frac{\Gamma, A \vdash \Delta \quad \Gamma, B \vdash \Delta}{\Gamma, A \lor B \vdash \Delta}\;(\lor L), \qquad
 \frac{\Gamma \vdash \Delta, A}{\Gamma \vdash \Delta, A \lor B}\;(\lor R_1), \qquad
 \frac{\Gamma \vdash \Delta, B}{\Gamma \vdash \Delta, A \lor B}\;(\lor R_2).$$
-Implication is left and right introduced by
+A implicação é introduzida à esquerda e à direita por
 $$\frac{\Gamma \vdash \Delta, A \quad \Gamma, B \vdash \Delta}{\Gamma, A \to B \vdash \Delta}\;(\to L), \qquad
 \frac{\Gamma, A \vdash \Delta, B}{\Gamma \vdash \Delta, A \to B}\;(\to R).$$
-Negation is primitive or defined as $A \to \bot$; the quantifier rules carry the usual eigenvariable side conditions, for example
+A negação é primitiva ou definida como $A \to \bot$; as regras dos quantificadores carregam as condições laterais usuais de variável própria, por exemplo
 $$\frac{\Gamma \vdash \Delta, A(a)}{\Gamma \vdash \Delta, \forall x\,A(x)}\;(\forall R), \quad a \notin \mathrm{FV}(\Gamma,\Delta),$$
-and dually $(\forall L)$ substitutes an arbitrary term $t$ free for $x$ in $A(x)$.
+e, dualmente, $(\forall L)$ substitui um termo arbitrário $t$ livre por $x$ em $A(x)$.
 
-## Proof trees, heights and cut-free derivations
+## Árvores de prova, alturas e derivações sem corte
 
-A **proof** of $\Gamma \vdash \Delta$ is a finite rooted tree whose leaves are axioms and whose internal nodes are inference instances. The **height** of a proof is the maximum number of inference nodes on a branch from a leaf to the root, and the **size** is the total number of sequents in the tree. If every inference has at most $b$ premises, a complete tree of height $h$ has at most $b^h$ branches; in the binary case it has exactly $2^h$ leaves when every branch reaches height $h$.
+Uma **prova** de $\Gamma \vdash \Delta$ é uma árvore finita com raiz cujas folhas são axiomas e cujos nós internos são instâncias de inferência. A **altura** de uma prova é o número máximo de nós de inferência em um ramo de uma folha até a raiz, e o **tamanho** é o número total de sequentes na árvore. Se toda inferência tem no máximo $b$ premissas, uma árvore completa de altura $h$ tem no máximo $b^h$ ramos; no caso binário, tem exatamente $2^h$ folhas quando todo ramo atinge a altura $h$.
 
-A key property of a cut-free derivation is the **subformula property**: every formula appearing anywhere in the derivation is a subformula of some formula in the conclusion sequent. This fails for cut because the cut formula $A$ disappears at the cut; its proof can involve arbitrary detours. Cut elimination removes the detour and restores the subformula property, from which consistency and interpolation follow.
+Uma propriedade fundamental de uma derivação sem corte é a **propriedade da subfórmula**: toda fórmula que aparece em qualquer lugar da derivação é uma subfórmula de alguma fórmula do sequente de conclusão. Isso falha para o corte porque a fórmula de corte $A$ desaparece no corte; sua prova pode envolver desvios arbitrários. A eliminação do corte remove o desvio e restaura a propriedade da subfórmula, da qual decorrem a consistência e a interpolação.
 
-## Definition
+## Definição
 
-Let $\mathcal{L}$ be a first-order language. A **sequent calculus derivation** is a finite tree of sequents in which every leaf is an axiom $\Gamma, A \vdash \Delta, A$ (with $A$ atomic) or $\Gamma, \bot \vdash \Delta$ and every internal node is obtained by one of the structural rules, the cut rule or the left and right introduction rules for the connectives and quantifiers, with eigenvariable conditions enforced for $(\forall R)$ and $(\exists L)$. A derivation is **cut-free** if no internal node uses $(\mathrm{Cut})$.
+Seja $\mathcal{L}$ uma linguagem de primeira ordem. Uma **derivação no cálculo de sequentes** é uma árvore finita de sequentes em que toda folha é um axioma $\Gamma, A \vdash \Delta, A$ (com $A$ atômica) ou $\Gamma, \bot \vdash \Delta$ e todo nó interno é obtido por uma das regras estruturais, pela regra do corte ou pelas regras de introdução à esquerda e à direita para os conectivos e quantificadores, com as condições de variável própria impostas para $(\forall R)$ e $(\exists L)$. Uma derivação é **sem corte** se nenhum nó interno usa $(\mathrm{Cut})$.
 
-## Theorem
+## Teorema
 
-**Cut elimination for first-order sequent calculus.** If a sequent $\Gamma \vdash \Delta$ has a derivation in classical first-order sequent calculus, then it has a cut-free derivation. The same statement holds for intuitionistic sequent calculus with at most one formula on the right. Moreover the cut-free proof can be taken to have the subformula property, and the calculus without cut proves exactly the same sequents as the calculus with cut.
+**Eliminação do corte para o cálculo de sequentes de primeira ordem.** Se um sequente $\Gamma \vdash \Delta$ tem uma derivação no cálculo de sequentes clássico de primeira ordem, então ele tem uma derivação sem corte. O mesmo enunciado vale para o cálculo de sequentes intuicionista com no máximo uma fórmula à direita. Além disso, a prova sem corte pode ser tomada com a propriedade da subfórmula, e o cálculo sem corte prova exatamente os mesmos sequentes que o cálculo com corte.
 
-## Proof
+## Demonstração
 
-The standard proof assigns to each derivation a finite **cut rank** equal to the maximum size (number of connectives and quantifiers) of a cut formula, and proves the statement by double induction on the cut rank and on the sum of the heights of the subderivations above the uppermost cut. Suppose a derivation ends with a cut on $A$:
+A demonstração padrão associa a cada derivação um **posto de corte** finito igual ao tamanho máximo (número de conectivos e quantificadores) de uma fórmula de corte, e prova o enunciado por indução dupla sobre o posto de corte e sobre a soma das alturas das subderivações acima do corte mais alto. Suponha que uma derivação termine com um corte em $A$:
 $$\frac{\Gamma \vdash \Delta, A \qquad A, \Pi \vdash \Sigma}{\Gamma, \Pi \vdash \Delta, \Sigma}.$$
-If $A$ is not principal in the left subderivation, permute the cut upward past the last inference of that subderivation, producing cuts on the same formula with strictly smaller height sums. If $A$ is principal in both subderivations, for example $A = B \land C$, the left conclusion came from $(\land R)$ on $B$ and $C$ while the right used $(\land L)$; replace the cut by cuts on the strictly smaller formulas $B$ and $C$. For $A = B \to C$ the key case uses cuts on $B$ and $C$ after combining the right introduction of $B \to C$ with the left implication rule. Quantifier cases lower the rank by substituting the witnessing term and applying the eigenvariable condition to rename bound variables. Every case strictly lowers the lexicographic pair of cut rank and height sum, which are natural numbers, so induction terminates.
+Se $A$ não é principal na subderivação à esquerda, permute o corte para cima, ultrapassando a última inferência dessa subderivação, produzindo cortes sobre a mesma fórmula com somas de alturas estritamente menores. Se $A$ é principal em ambas as subderivações, por exemplo $A = B \land C$, a conclusão à esquerda veio de $(\land R)$ sobre $B$ e $C$, enquanto a direita usou $(\land L)$; substitua o corte por cortes sobre as fórmulas estritamente menores $B$ e $C$. Para $A = B \to C$, o caso-chave usa cortes sobre $B$ e $C$ após combinar a introdução à direita de $B \to C$ com a regra da implicação à esquerda. Os casos dos quantificadores baixam o posto substituindo o termo testemunha e aplicando a condição de variável própria para renomear variáveis ligadas. Todo caso baixa estritamente o par lexicográfico formado pelo posto de corte e pela soma das alturas, que são números naturais, de modo que a indução termina.
 
-## Worked example
+## Exemplo resolvido
 
-Derive the sequent $A \lor B \vdash B \lor A$ in a cut-free way. Start with the two identity axioms $A \vdash A$ and $B \vdash B$. Apply weakening to get $B \vdash A, B$ and $A \vdash A, B$ as needed. Apply $(\lor R_2)$ to $A \vdash A, B$ to obtain $A \vdash A, B \lor A$, and apply $(\lor R_1)$ to $B \vdash A, B$ to obtain $B \vdash A, B \lor A$. Now apply $(\lor L)$ to these two derivations with principal formula $A \lor B$ to conclude $A \lor B \vdash A, B \lor A$. Finally apply contraction on the right if $A$ is unwanted, or take the more direct derivation yielding $A \lor B \vdash B \lor A$ by keeping only $B \lor A$ on the right after weakening away $A$. Counting the binary tree: a complete cut-free proof tree of height 3 with two premises per inference has $2^3 = 8$ leaves and $1 + 2 + 4 = 7$ internal inference nodes, so it contains 15 sequents in total. A proof with 9 axiom leaves has 8 internal nodes and 17 sequents by the full binary tree identity.
+Derive o sequente $A \lor B \vdash B \lor A$ de modo sem corte. Comece com os dois axiomas de identidade $A \vdash A$ e $B \vdash B$. Aplique enfraquecimento para obter $B \vdash A, B$ e $A \vdash A, B$ conforme necessário. Aplique $(\lor R_2)$ a $A \vdash A, B$ para obter $A \vdash A, B \lor A$, e aplique $(\lor R_1)$ a $B \vdash A, B$ para obter $B \vdash A, B \lor A$. Agora aplique $(\lor L)$ a essas duas derivações com fórmula principal $A \lor B$ para concluir $A \lor B \vdash A, B \lor A$. Por fim, aplique contração à direita se $A$ não for desejada, ou tome a derivação mais direta que produz $A \lor B \vdash B \lor A$ mantendo apenas $B \lor A$ à direita após enfraquecer $A$. Contando a árvore binária: uma árvore de prova completa sem corte de altura 3 com duas premissas por inferência tem $2^3 = 8$ folhas e $1 + 2 + 4 = 7$ nós internos de inferência, de modo que contém 15 sequentes no total. Uma prova com 9 folhas de axioma tem 8 nós internos e 17 sequentes pela identidade da árvore binária completa.
 
-## Counterexample
+## Contraexemplo
 
-Cut elimination fails if the contraction rule is dropped while the cut rule is kept, or if the eigenvariable condition is omitted. For a simple demonstration of the eigenvariable issue, dropping $a \notin \mathrm{FV}(\Gamma,\Delta)$ in $(\forall R)$ proves the invalid sequent $P(a) \vdash \forall x\,P(x)$: apply $(\forall R)$ to the axiom $P(a) \vdash P(a)$ and displace the free $a$ under the quantifier. In the structure with domain $\{0, 1\}$ where $P$ holds only at 0, the assignment $a = 0$ satisfies the premise $P(a)$ while $\forall x\,P(x)$ is false. The side condition prevents both this unsound inference and the corresponding collapse of the cut-elimination argument.
+A eliminação do corte falha se a regra de contração for descartada enquanto a regra do corte é mantida, ou se a condição de variável própria for omitida. Para uma demonstração simples do problema da variável própria, omitir $a \notin \mathrm{FV}(\Gamma,\Delta)$ em $(\forall R)$ prova o sequente inválido $P(a) \vdash \forall x\,P(x)$: aplique $(\forall R)$ ao axioma $P(a) \vdash P(a)$ e desloque o $a$ livre para debaixo do quantificador. Na estrutura com domínio $\{0, 1\}$ em que $P$ vale apenas em 0, a atribuição $a = 0$ satisfaz a premissa $P(a)$ enquanto $\forall x\,P(x)$ é falsa. A condição lateral impede tanto essa inferência incorreta quanto o colapso correspondente do argumento de eliminação do corte.
 
-### Common mistake
+### Erro comum
 
-Students often write the cut rule with the two middle formulas $A$ in mismatched positions, or apply a right rule to a formula on the left side of the turnstile. In $\frac{\Gamma \vdash \Delta, A \quad A, \Pi \vdash \Sigma}{\Gamma, \Pi \vdash \Delta, \Sigma}$, the principal formula $A$ must be on the right in the first premise and on the left in the second, and the contexts must be combined rather than identified. Keeping track of which side of the turnstile each occurrence occupies is the main bookkeeping discipline of the calculus.
+Os estudantes frequentemente escrevem a regra do corte com as duas fórmulas intermediárias $A$ em posições trocadas, ou aplicam uma regra à direita a uma fórmula do lado esquerdo do símbolo de dedução. Em $\frac{\Gamma \vdash \Delta, A \quad A, \Pi \vdash \Sigma}{\Gamma, \Pi \vdash \Delta, \Sigma}$, a fórmula principal $A$ deve estar à direita na primeira premissa e à esquerda na segunda, e os contextos devem ser combinados, e não identificados. Acompanhar qual lado do símbolo de dedução cada ocorrência ocupa é a principal disciplina de escrituração do cálculo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Natural deduction. It provides the foundation for Cut elimination and Gödel's incompleteness theorems through the analysis of formal proofs.
+Esta aula se baseia na Dedução natural. Ela fornece a base para a Eliminação do corte e os teoremas da incompletude de Gödel por meio da análise de provas formais.

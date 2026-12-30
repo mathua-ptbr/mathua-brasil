@@ -1,19 +1,19 @@
-# Poincare duality
+# Dualidade de Poincaré
 
-Poincare duality studies Poincare duality pairs cohomology in complementary degrees on a closed orientable manifold. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+A dualidade de Poincaré estuda pares de dualidade de Poincaré que relacionam a cohomologia em graus complementares em uma variedade fechada orientável. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Betti numbers
+## Números de Betti
 
-Betti numbers starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Os números de Betti partem dos objetos que os definem. Identifique o que é dado, enuncie a relação que os rege e verifique as hipóteses antes de substituir números.
 
-## Euler parity
+## Paridade de Euler
 
-Euler parity carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A paridade de Euler realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Dimension
+## Dimensão
 
-Dimension interprets the result and checks it against the definition. Compare with a second example and state what the answer means in poincare duality.
+A dimensão interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e enuncie o que a resposta significa na dualidade de Poincaré.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

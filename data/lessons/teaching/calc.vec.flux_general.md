@@ -1,15 +1,15 @@
-# General Flux Integrals
+# Integrais de Fluxo Gerais
 
-**Flux integral:** the integral of the normal component of a vector field over an oriented surface, measuring the total flow through the surface.
+**Integral de fluxo:** a integral da componente normal de um campo vetorial sobre uma superfície orientada, medindo o fluxo total através da superfície.
 
-## Normal components
+## Componentes normais
 
-The flux of a vector field through a surface is the integral over the surface of the component of the field normal to the surface, per unit area. Only the part of the field perpendicular to the surface carries through it, so the flux is the field dotted with the unit normal, integrated with the surface element. The orientation, the choice of which way the normal points, is part of the data: reversing it reverses the sign of the flux, and a closed surface is conventionally oriented outward.
+O fluxo de um campo vetorial através de uma superfície é a integral sobre a superfície da componente do campo normal à superfície, por unidade de área. Apenas a parte do campo perpendicular à superfície a atravessa, de modo que o fluxo é o campo escalarmente multiplicado pelo vetor normal unitário, integrado com o elemento de área. A orientação, a escolha de para onde o vetor normal aponta, faz parte dos dados: invertê-la inverte o sinal do fluxo, e uma superfície fechada é convencionalmente orientada para fora.
 
-## Constant fields and flat surfaces
+## Campos constantes e superfícies planas
 
-For a constant field and a flat surface the normal is the same everywhere, so the dot product with the field is a constant and the flux is that constant times the area. Only the field component along the normal matters, and the components parallel to the surface contribute nothing because they lie along it. This is the simplest case of the flux integral and the one that gives the intuition for the general formula, in which the normal varies and the field may vary with position.
+Para um campo constante e uma superfície plana, o vetor normal é o mesmo em todos os pontos, de modo que o produto escalar com o campo é uma constante e o fluxo é essa constante multiplicada pela área. Apenas a componente do campo ao longo do vetor normal importa, e as componentes paralelas à superfície nada contribuem porque estão contidas nela. Este é o caso mais simples da integral de fluxo e o que fornece a intuição para a fórmula geral, na qual o vetor normal varia e o campo pode variar com a posição.
 
-## The divergence theorem
+## O teorema da divergência
 
-The divergence theorem turns the flux of a field through a closed surface into the integral of its divergence over the enclosed solid, which is often easier. When the divergence is zero the field is solenoidal and the flux through any closed surface is zero, being the difference of what flows in and what flows out. The scalar surface integral, the flux integral and the divergence theorem form a ladder, and each rung is used in turn to convert a surface problem into a volume problem or the reverse.
+O teorema da divergência transforma o fluxo de um campo através de uma superfície fechada na integral de seu divergente sobre o sólido envolvido, o que frequentemente é mais fácil. Quando o divergente é zero, o campo é solenoidal e o fluxo através de qualquer superfície fechada é zero, sendo a diferença entre o que entra e o que sai. A integral de superfície escalar, a integral de fluxo e o teorema da divergência formam uma escada, e cada degrau é usado por sua vez para converter um problema de superfície em um problema de volume ou o inverso.

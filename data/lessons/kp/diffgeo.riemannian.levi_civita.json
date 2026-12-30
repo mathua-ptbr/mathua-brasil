@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Levi-Civita connection using torsion-free metric-compatible connection and Christoffel symbols",
-      "Identify the ambient space, dimension and edge conditions in torsion-free metric-compatible connection and Christoffel symbols",
-      "Distinguish the intrinsic notion in Levi-Civita connection from a coordinate description"
+      "Enunciar a definição de conexão de Levi-Civita usando conexão livre de torção e compatível com a métrica e os símbolos de Christoffel",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em conexão livre de torção e compatível com a métrica e os símbolos de Christoffel",
+      "Distinguir a noção intrínseca na conexão de Levi-Civita de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Levi-Civita connection with every hypothesis on torsion-free metric-compatible connection and Christoffel symbols",
-      "Reconstruct the proof step for torsion-free metric-compatible connection and Christoffel symbols in Levi-Civita connection",
-      "Locate where each hypothesis on torsion-free metric-compatible connection and Christoffel symbols is used in the proof"
+      "Enunciar o teorema para a conexão de Levi-Civita com todas as hipóteses sobre conexão livre de torção e compatível com a métrica e os símbolos de Christoffel",
+      "Reconstruir o passo da demonstração para conexão livre de torção e compatível com a métrica e os símbolos de Christoffel na conexão de Levi-Civita",
+      "Localizar onde cada hipótese sobre conexão livre de torção e compatível com a métrica e os símbolos de Christoffel é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Levi-Civita connection step by step",
-      "Test a limiting case or counterexample for torsion-free metric-compatible connection and Christoffel symbols",
-      "Correct the misconception about torsion-free metric-compatible connection and Christoffel symbols with explicit conditions"
+      "Realizar o cálculo resolvido para a conexão de Levi-Civita passo a passo",
+      "Testar um caso limite ou contraexemplo para conexão livre de torção e compatível com a métrica e os símbolos de Christoffel",
+      "Corrigir o equívoco sobre conexão livre de torção e compatível com a métrica e os símbolos de Christoffel com condições explícitas"
     ]
   }
 ]

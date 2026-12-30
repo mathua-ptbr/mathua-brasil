@@ -1,19 +1,19 @@
-# The Complement of a Graph
+# O Complemento de um Grafo
 
-**Complement:** For a simple graph $G$ on $n$ vertices, the complement $\overline{G}$ has the same vertex set and exactly the edges that $G$ does not have. Its edge count is $\binom{n}{2} - |E(G)|$.
+**Complemento:** Para um grafo simples $G$ com $n$ vértices, o complemento $\overline{G}$ tem o mesmo conjunto de vértices e exatamente as arestas que $G$ não possui. Sua contagem de arestas é $\binom{n}{2} - |E(G)|$.
 
-## Edges that are not there
+## Arestas que não estão lá
 
-The complement records absence rather than presence. A pair of vertices is adjacent in $\overline{G}$ exactly when it is non-adjacent in $G$. Taking the complement twice returns the original graph. The construction turns questions about independent sets into questions about cliques, because an independent set in $G$ is a clique in $\overline{G}$.
+O complemento registra a ausência em vez da presença. Um par de vértices é adjacente em $\overline{G}$ exatamente quando não é adjacente em $G$. Tomar o complemento duas vezes retorna o grafo original. A construção transforma perguntas sobre conjuntos independentes em perguntas sobre cliques, porque um conjunto independente em $G$ é um clique em $\overline{G}$.
 
-## Worked: the complement of P_4
+## Resolvido: o complemento de P_4
 
-1. The path $P_4$ has 4 vertices and 3 edges.
-2. A graph on 4 vertices has $\binom{4}{2} = 6$ possible edges.
-3. So $\overline{P_4}$ has $6 - 3 = 3$ edges: the two diagonals and the edge joining the endpoints.
+1. O caminho $P_4$ tem 4 vértices e 3 arestas.
+2. Um grafo com 4 vértices tem $\binom{4}{2} = 6$ arestas possíveis.
+3. Então $\overline{P_4}$ tem $6 - 3 = 3$ arestas: as duas diagonais e a aresta que une os extremos.
 
-In general the complement of $P_4$ is again a path, so $P_4$ is self-complementary.
+Em geral, o complemento de $P_4$ é novamente um caminho, então $P_4$ é autocomplementar.
 
-## Self-complementary graphs
+## Grafos autocomplementares
 
-A graph is self-complementary when it is isomorphic to its complement, which forces it to have exactly half of the possible edges. $P_4$ is the smallest example. Self-complementary graphs exist only when $n \equiv 0$ or $1 \pmod 4$, because $\binom{n}{2}$ must be even. The complement is a cheap source of invariants: a graph and its complement share the same automorphism group.
+Um grafo é autocomplementar quando é isomorfo ao seu complemento, o que o obriga a ter exatamente metade das arestas possíveis. $P_4$ é o menor exemplo. Grafos autocomplementares existem apenas quando $n \equiv 0$ ou $1 \pmod 4$, porque $\binom{n}{2}$ deve ser par. O complemento é uma fonte barata de invariantes: um grafo e seu complemento compartilham o mesmo grupo de automorfismos.

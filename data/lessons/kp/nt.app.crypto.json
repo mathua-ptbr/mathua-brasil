@@ -1,29 +1,29 @@
 [
   {
-    "label": "Key Generation",
-    "section": "Key Generation",
+    "label": "Geração de chaves",
+    "section": "Geração de Chaves",
     "subgoals": [
-      "Multiply n = pq with phi(n) = (p-1)(q-1)",
-      "Pick e coprime to phi(n), e.g. e = 3 for phi = 40",
-      "Invert d = e^-1 mod phi(n), e.g. d = 27"
+      "Multiplicar n = pq com phi(n) = (p-1)(q-1)",
+      "Escolher e coprimo com phi(n), por exemplo e = 3 para phi = 40",
+      "Inverter d = e^-1 mod phi(n), por exemplo d = 27"
     ]
   },
   {
-    "label": "Encryption",
-    "section": "Encryption",
+    "label": "Criptografia",
+    "section": "Criptografia",
     "subgoals": [
-      "Encode the message as integer m < n",
-      "Raise c = m^e mod n, e.g. 7^3 = 13 mod 55",
-      "Publish (n, e) keeping d secret"
+      "Codificar a mensagem como inteiro m < n",
+      "Elevar c = m^e mod n, por exemplo 7^3 = 13 mod 55",
+      "Publicar (n, e) mantendo d em segredo"
     ]
   },
   {
-    "label": "Decryption",
-    "section": "Decryption",
+    "label": "Descriptografia",
+    "section": "Descriptografia",
     "subgoals": [
-      "Raise m = c^d mod n, e.g. 13^27 = 7 mod 55",
-      "Expand ed = 1 + k*phi(n) for the Euler collapse",
-      "Factor n to break it - infeasible at 2048 bits"
+      "Elevar m = c^d mod n, por exemplo 13^27 = 7 mod 55",
+      "Expandir ed = 1 + k*phi(n) para o colapso de Euler",
+      "Fatorar n para quebrá-lo - inviável com 2048 bits"
     ]
   }
 ]

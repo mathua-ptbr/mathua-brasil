@@ -1,39 +1,39 @@
-# Finitely repeated games and unraveling
+# Jogos repetidos finitamente e desenrolar
 
-Finite repetition allows players to condition current play on past actions, but a known terminal date creates backward-induction pressure. In finitely repeated games with a unique stage-game equilibrium, cooperation unravels from the last period to the first. Total payoffs are undiscounted sums of stage payoffs over the known number of periods.
+A repetição finita permite que os jogadores condicionem o jogo atual às ações passadas, mas uma data terminal conhecida cria pressão de indução retroativa. Em jogos repetidos finitamente com um único equilíbrio do jogo-estágio, a cooperação se desenrola do último período até o primeiro. Os pagamentos totais são somas não descontadas dos pagamentos de estágio ao longo do número conhecido de períodos.
 
-## Stage payoffs over a finite horizon
+## Pagamentos de estágio em um horizonte finito
 
-If a stage game is played for $T$ periods and yields payoff $u$ in every period, total payoff is $Tu$. For example $T=8$ and $u=6$ give 48. When payoffs vary across periods, total payoff is the sum $u_1+u_2+\dots+u_T$ rather than the product. Repetition with observable past actions enlarges the strategy space because a player's action can depend on the history of play.
+Se um jogo-estágio é jogado por $T$ períodos e rende pagamento $u$ em todos os períodos, o pagamento total é $Tu$. Por exemplo, $T=8$ e $u=6$ dão 48. Quando os pagamentos variam entre os períodos, o pagamento total é a soma $u_1+u_2+\dots+u_T$ em vez do produto. A repetição com ações passadas observáveis amplia o espaço de estratégias porque a ação de um jogador pode depender do histórico de jogo.
 
-## Unraveling and backward induction
+## Desenrolar e indução retroativa
 
-Suppose a stage game has a unique Nash equilibrium payoff $d$ and mutual cooperation would pay $c>d$. In the final period cooperation cannot be sustained because it is the last chance and the stage Nash action is dominant there. Knowing the final period yields $d$, the penultimate period also has no future reward for cooperation and therefore yields $d$, and induction unravels cooperation across all $T$ periods. The unique subgame-perfect equilibrium payoff is $Td$. For example with $T=5$ and $d=3$ total payoff is 15 even if cooperation would pay 5 per period.
+Suponha que um jogo-estágio tenha um único pagamento de equilíbrio de Nash $d$ e que a cooperação mútua pagaria $c>d$. No período final, a cooperação não pode ser sustentada porque é a última chance e a ação de Nash do estágio é dominante ali. Sabendo que o período final rende $d$, o penúltimo período também não tem recompensa futura pela cooperação e, portanto, rende $d$, e a indução desenrola a cooperação ao longo de todos os $T$ períodos. O único pagamento de equilíbrio perfeito em subjogos é $Td$. Por exemplo, com $T=5$ e $d=3$, o pagamento total é 15 mesmo que a cooperação pagasse 5 por período.
 
-## Last-period deviation incentives
+## Incentivos de desvio no último período
 
-In the final period there is no continuation payoff to punish or reward play, so a player compares immediate deviation payoff $t$ with cooperation payoff $c$. The one-period gain from deviating is $t-c$. For example if cooperation pays 4 and deviation pays 9, the final-period gain is 5. In earlier periods this gain can be offset by future punishment, but with a sure end date backward induction removes that offset period by period.
+No período final não há pagamento de continuação para punir ou recompensar o jogo, então um jogador compara o pagamento imediato de desvio $t$ com o pagamento de cooperação $c$. O ganho de um período ao desviar é $t-c$. Por exemplo, se a cooperação paga 4 e o desvio paga 9, o ganho no período final é 5. Em períodos anteriores, esse ganho pode ser compensado por punição futura, mas com uma data de término certa a indução retroativa remove essa compensação período a período.
 
-## Definition
+## Definição
 
-Let $G$ be a finite stage game played in periods $t=1,\dots,T$ where $T$ is finite and known. A repeated-game strategy for player $i$ maps every public history of past actions to an action in the stage game. Total undiscounted payoff is $\sum_{t=1}^T u_i(a^t)$. A strategy profile is a subgame-perfect equilibrium of the repeated game if its restriction to every history is a Nash equilibrium of the continuation game.
+Seja $G$ um jogo-estágio finito jogado nos períodos $t=1,\dots,T$, onde $T$ é finito e conhecido. Uma estratégia de jogo repetido para o jogador $i$ mapeia todo histórico público de ações passadas para uma ação no jogo-estágio. O pagamento total não descontado é $\sum_{t=1}^T u_i(a^t)$. Um perfil de estratégias é um equilíbrio perfeito em subjogos do jogo repetido se sua restrição a todo histórico for um equilíbrio de Nash do jogo de continuação.
 
-## Derivation
+## Dedução
 
-Prove by induction on the number of remaining periods that the stage-game Nash equilibrium is played in every remaining period. With one period left the statement is the definition of a stage-game equilibrium. Suppose it holds whenever at most $k$ periods remain and consider a history with $k+1$ periods left. Whatever action a player takes today, play in all later periods is determined by the induction hypothesis and yields the same continuation payoff independent of today's action. Hence today's optimal action must maximize the current period payoff and therefore must be a stage-game best response. Induction gives unraveling to the first period.
+Prove por indução sobre o número de períodos restantes que o equilíbrio de Nash do jogo-estágio é jogado em todos os períodos restantes. Com um período restante, a afirmação é a definição de um equilíbrio do jogo-estágio. Suponha que valha sempre que restarem no máximo $k$ períodos e considere um histórico com $k+1$ períodos restantes. Qualquer que seja a ação que um jogador tome hoje, o jogo em todos os períodos posteriores é determinado pela hipótese de indução e rende o mesmo pagamento de continuação, independentemente da ação de hoje. Logo, a ação ótima de hoje deve maximizar o pagamento do período atual e, portanto, deve ser uma melhor resposta do jogo-estágio. A indução dá o desenrolar até o primeiro período.
 
-## Worked example
+## Exemplo resolvido
 
-A prisoner's dilemma stage game pays 3 under mutual cooperation, 5 for unilateral defection against a cooperator, 2 under mutual defection and 0 for being exploited. The unique stage Nash equilibrium is mutual defection with payoff 2 each. In a game repeated $T=7$ times, backward induction says both defect in every period, so total payoff is $7\cdot2=14$ each. In the last period alone, deviating from cooperation would gain $5-3=2$ immediately with no future loss.
+Um jogo-estágio de dilema dos prisioneiros paga 3 sob cooperação mútua, 5 por desvio unilateral contra um cooperador, 2 sob desvio mútuo e 0 por ser explorado. O único equilíbrio de Nash do estágio é o desvio mútuo com pagamento 2 para cada um. Em um jogo repetido $T=7$ vezes, a indução retroativa diz que ambos desviam em todos os períodos, então o pagamento total é $7\cdot2=14$ para cada um. Apenas no último período, desviar da cooperação ganharia $5-3=2$ imediatamente, sem perda futura.
 
-## Counterexample
+## Contraexemplo
 
-Finite repetition does not always force unraveling when the stage game has multiple Nash equilibria or when players have imperfect monitoring and private information. For example in a stage game with two equilibria, an equilibrium can use one as reward and another as punishment, so history-dependent beliefs can sustain different outcomes even though the horizon is finite. The unraveling argument requires the stage continuation value to be uniquely determined at the end.
+A repetição finita nem sempre força o desenrolar quando o jogo-estágio tem múltiplos equilíbrios de Nash ou quando os jogadores têm monitoramento imperfeito e informação privada. Por exemplo, em um jogo-estágio com dois equilíbrios, um equilíbrio pode usar um como recompensa e outro como punição, de modo que crenças dependentes do histórico podem sustentar resultados diferentes mesmo que o horizonte seja finito. O argumento do desenrolar exige que o valor de continuação do estágio seja determinado de forma única no final.
 
-### Common mistake
+### Erro comum
 
-Students sometimes think a long finite repetition behaves like an infinite one, or forget that the last period has no future punishment. Backward induction starts at the known terminal period and works backward, so the terminal condition determines whether cooperation survives.
+Os estudantes às vezes pensam que uma longa repetição finita se comporta como uma infinita, ou esquecem que o último período não tem punição futura. A indução retroativa começa no período terminal conhecido e trabalha de trás para frente, então a condição terminal determina se a cooperação sobrevive.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Subgame-perfect Nash equilibrium. It provides the foundation for Infinitely repeated games and discounted payoffs and Reputation building under incomplete information.
+Esta aula se baseia no equilíbrio de Nash perfeito em subjogos. Ela fornece a base para Jogos repetidos infinitamente e pagamentos descontados e Construção de reputação sob informação incompleta.

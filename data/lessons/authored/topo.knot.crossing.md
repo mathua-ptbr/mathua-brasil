@@ -1,21 +1,21 @@
-# Crossing numbers
+# Números de cruzamento
 
-The crossing number is the minimum number of double points in any diagram of a knot. It is the simplest measure of how tangled a knot is.
+O número de cruzamento é o número mínimo de pontos duplos em qualquer diagrama de um nó. É a medida mais simples de quão emaranhado um nó é.
 
-## Torus knots
+## Nós de toro
 
-The torus knot \(T(p,q)\) has crossing number \(pq - \max(p,q)\). The trefoil is \(T(2,3)\), and \(6 - 3 = 3\).
+O nó de toro \(T(p,q)\) tem número de cruzamento \(pq - \max(p,q)\). O trevo é \(T(2,3)\), e \(6 - 3 = 3\).
 
-## Small knots
+## Nós pequenos
 
-The trefoil has crossing number three and the figure-eight knot has crossing number four. These are the two simplest nontrivial knots.
+O trevo tem número de cruzamento três e o nó em oito tem número de cruzamento quatro. Esses são os dois nós não triviais mais simples.
 
-## Connected sums
+## Somas conexas
 
-Crossing numbers are subadditive under connected sum. The connected sum of two trefoils is a knot with crossing number six.
+Os números de cruzamento são subaditivos sob soma conexa. A soma conexa de dois trevos é um nó com número de cruzamento seis.
 
-To check your understanding, multiply the parameters, recall the trefoil and add the crossing numbers.
+Para verificar sua compreensão, multiplique os parâmetros, lembre-se do trevo e some os números de cruzamento.
 
-The crossing number is the first invariant a diagram reveals.
+O número de cruzamento é o primeiro invariante que um diagrama revela.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

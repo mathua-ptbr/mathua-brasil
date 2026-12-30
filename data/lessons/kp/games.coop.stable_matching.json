@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting matchings in one-to-one markets",
-    "section": "Counting matchings in one-to-one markets",
+    "label": "Contagem de emparelhamentos em mercados um a um",
+    "section": "Contagem de emparelhamentos em mercados um a um",
     "subgoals": [
-      "Count injective matchings between two sets of different sizes",
-      "Compare partial matchings with perfect matchings",
-      "Apply the falling factorial to a two-sided matching market"
+      "Contar emparelhamentos injetivos entre dois conjuntos de tamanhos diferentes",
+      "Comparar emparelhamentos parciais com emparelhamentos perfeitos",
+      "Aplicar o fatorial decrescente a um mercado de emparelhamento bilateral"
     ]
   },
   {
-    "label": "Blocking pairs and stability",
-    "section": "Blocking pairs and stability",
+    "label": "Pares bloqueadores e estabilidade",
+    "section": "Pares bloqueadores e estabilidade",
     "subgoals": [
-      "Count unmatched pairs in a complete matching",
-      "Define a blocking pair in a two-sided market",
-      "Explain why stability rules out all blocking pairs"
+      "Contar pares não emparelhados em um emparelhamento completo",
+      "Definir um par bloqueador em um mercado bilateral",
+      "Explicar por que a estabilidade exclui todos os pares bloqueadores"
     ]
   },
   {
-    "label": "Deferred acceptance proposal bounds",
-    "section": "Deferred acceptance proposal bounds",
+    "label": "Limites de propostas na aceitação diferida",
+    "section": "Limites de propostas na aceitação diferida",
     "subgoals": [
-      "Bound the total number of proposals in deferred acceptance",
-      "Explain why deferred acceptance terminates",
-      "Connect rejection history to the finite proposal count"
+      "Limitar o número total de propostas na aceitação diferida",
+      "Explicar por que a aceitação diferida termina",
+      "Relacionar o histórico de rejeições ao número finito de propostas"
     ]
   }
 ]

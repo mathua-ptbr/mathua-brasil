@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coding finite sequences by prime powers",
-    "section": "Coding finite sequences by prime powers",
+    "label": "Codificação de sequências finitas por potências de primos",
+    "section": "Codificação de sequências finitas por potências de primos",
     "subgoals": [
-      "Encode a finite symbol string by prime powers and decode it uniquely by prime factorization",
-      "Verify that concatenation, length and symbol extraction are primitive recursive on prime power codes",
-      "Compute the Godel code of a concrete triple and recover the original symbols from its factorization"
+      "Codificar uma cadeia finita de símbolos por potências de primos e decodificá-la de forma única pela fatoração em primos",
+      "Verificar que a concatenação, o comprimento e a extração de símbolos são recursivos primitivos sobre códigos de potências de primos",
+      "Calcular o código de Gödel de um terno concreto e recuperar os símbolos originais a partir de sua fatoração"
     ]
   },
   {
-    "label": "The diagonal lemma and self-reference",
-    "section": "The diagonal lemma and self-reference",
+    "label": "O lema diagonal e a autorreferência",
+    "section": "O lema da diagonal e a autorreferência",
     "subgoals": [
-      "Define the substitution function sub(u,v) and prove it is representable in Q",
-      "Construct the fixed-point sentence for an arbitrary formula psi(x) using the diagonal function d(u)=sub(u,u)",
-      "Explain why the fixed point contains a numeral code rather than a circular syntactic self-inclusion"
+      "Definir a função de substituição sub(u,v) e provar que ela é representável em Q",
+      "Construir a sentença de ponto fixo para uma fórmula arbitrária psi(x) usando a função diagonal d(u)=sub(u,u)",
+      "Explicar por que o ponto fixo contém um código numeral em vez de uma autoinclusão sintática circular"
     ]
   },
   {
-    "label": "Arithmetized proof and the provability predicate",
-    "section": "Arithmetized proof and the provability predicate",
+    "label": "Prova aritmetizada e o predicado de demonstrabilidade",
+    "section": "Prova aritmetizada e o predicado de demonstrabilidade",
     "subgoals": [
-      "Show that the proof predicate Prf_T(x,y) is primitive recursive for a recursively axiomatized theory",
-      "Form the Sigma-1 provability predicate Prov_T(y)=exists x Prf_T(x,y) and check its numeral instances",
-      "Use the s-m-n construction or padding to verify that theorem codes are recursively enumerable"
+      "Mostrar que o predicado de prova Prf_T(x,y) é recursivo primitivo para uma teoria axiomatizada recursivamente",
+      "Formar o predicado de demonstrabilidade Sigma-1 Prov_T(y)=existe x Prf_T(x,y) e verificar suas instâncias numerais",
+      "Usar a construção s-m-n ou o preenchimento (padding) para verificar que os códigos de teoremas são recursivamente enumeráveis"
     ]
   }
 ]

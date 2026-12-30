@@ -1,17 +1,17 @@
-# Finite-difference methods for boundary-value problems
+# Métodos de diferenças finitas para problemas de contorno
 
-Finite differences replace derivatives by differences on a grid. The boundary-value problem becomes a linear system.
+As diferenças finitas substituem as derivadas por diferenças em uma malha. O problema de contorno se torna um sistema linear.
 
-## Build the grid equations
+## Montar as equações da malha
 
-Divide the interval into N subintervals of width h. At each interior point replace y double prime by the centred second difference. The result is one linear equation per interior point.
+Divida o intervalo em N subintervalos de largura h. Em cada ponto interior, substitua y duas linhas por pela diferença central de segunda ordem. O resultado é uma equação linear por ponto interior.
 
-## Insert the boundary values
+## Inserir os valores de contorno
 
-The first and last grid values are known from the boundary conditions. Move those known terms to the right-hand side. The interior unknowns remain in a tridiagonal system.
+O primeiro e o último valores da malha são conhecidos pelas condições de contorno. Mova esses termos conhecidos para o lado direito. As incógnitas interiores permanecem em um sistema tridiagonal.
 
-## Solve the linear system
+## Resolver o sistema linear
 
-The tridiagonal system is solved by elimination or a specialised algorithm. The solution values approximate y at the grid points. The accuracy improves as h is reduced.
+O sistema tridiagonal é resolvido por eliminação ou por um algoritmo especializado. Os valores da solução aproximam y nos pontos da malha. A precisão melhora à medida que h é reduzido.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação governante, substitui os valores dados e lê o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

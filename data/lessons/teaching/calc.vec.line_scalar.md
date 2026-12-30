@@ -1,15 +1,15 @@
-# Scalar Line Integrals
+# Integrais de Linha Escalares
 
-**Scalar line integral:** the integral of a scalar function along a curve, with the arc length element, giving the total of the function weighted by length.
+**Integral de linha escalar:** a integral de uma função escalar ao longo de uma curva, com o elemento de comprimento de arco, dando o total da função ponderado pelo comprimento.
 
-## The arc length element
+## O elemento de comprimento de arco
 
-A scalar line integral accumulates the values of a function along a curve, weighting each small piece by its length. When the curve is given parametrically the arc length element is the length of the velocity vector times the differential of the parameter, so the integral becomes an ordinary one-variable integral of the function times that speed. Unlike the flux and work integrals, the scalar line integral does not care about the direction of travel, because it depends only on the arc length element, which is nonnegative.
+Uma integral de linha escalar acumula os valores de uma função ao longo de uma curva, ponderando cada pequeno pedaço pelo seu comprimento. Quando a curva é dada parametricamente, o elemento de comprimento de arco é o comprimento do vetor velocidade vezes o diferencial do parâmetro, de modo que a integral se torna uma integral ordinária de uma variável da função vezes essa velocidade. Diferentemente das integrais de fluxo e de trabalho, a integral de linha escalar não se importa com o sentido de percurso, porque depende apenas do elemento de comprimento de arco, que é não negativo.
 
-## Computing along a segment
+## Cálculo ao longo de um segmento
 
-Along a straight segment from the origin the coordinates are constant multiples of the parameter and the speed is constant, so the integral of a coordinate reduces to the integral of a linear function over the unit parameter interval. The value is the arc length times the average of the coordinate along the segment. This is why the scalar integral of a coordinate over a straight segment is a simple product, and why the Pythagorean lengths of common segments reappear in the answers.
+Ao longo de um segmento de reta a partir da origem, as coordenadas são múltiplos constantes do parâmetro e a velocidade é constante, de modo que a integral de uma coordenada se reduz à integral de uma função linear sobre o intervalo unitário do parâmetro. O valor é o comprimento de arco vezes a média da coordenada ao longo do segmento. É por isso que a integral escalar de uma coordenada sobre um segmento de reta é um produto simples, e por que os comprimentos pitagóricos de segmentos comuns reaparecem nas respostas.
 
-## Mass, average and arc length
+## Massa, média e comprimento de arco
 
-Taking the function to be one gives the arc length of the curve, the simplest scalar line integral. Taking it to be a density per unit length gives the total mass of a wire, and dividing by the arc length gives the average density. The scalar line integral therefore generalises the length of a curve in the same way that the definite integral generalises the length of an interval, and it is the prerequisite for the work integral, which adds direction.
+Tomar a função igual a um dá o comprimento de arco da curva, a integral de linha escalar mais simples. Tomá-la como uma densidade por unidade de comprimento dá a massa total de um fio, e dividir pelo comprimento de arco dá a densidade média. A integral de linha escalar, portanto, generaliza o comprimento de uma curva da mesma forma que a integral definida generaliza o comprimento de um intervalo, e é o pré-requisito para a integral de trabalho, que acrescenta direção.

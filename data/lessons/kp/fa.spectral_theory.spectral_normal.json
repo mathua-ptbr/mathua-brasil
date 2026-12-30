@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spectral theorem for normal operators",
-    "section": "Spectral theorem for normal operators",
+    "label": "Teorema espectral para operadores normais",
+    "section": "Teorema espectral para operadores normais",
     "subgoals": [
-      "State the spectral theorem for bounded normal operators",
-      "Identify the support of the spectral measure as the spectrum",
-      "Compute the norm from the largest spectral modulus"
+      "Enunciar o teorema espectral para operadores normais limitados",
+      "Identificar o suporte da medida espectral como o espectro",
+      "Calcular a norma a partir do maior módulo espectral"
     ]
   },
   {
-    "label": "Polynomial and functional calculus norms",
-    "section": "Polynomial and functional calculus norms",
+    "label": "Normas do cálculo polinomial e funcional",
+    "section": "Normas do cálculo polinomial e funcional",
     "subgoals": [
-      "Compute polynomial norms using the sup formula on the spectrum",
-      "Apply the functional calculus to z^k and quadratic polynomials",
-      "Explain why normality is needed for the isometric functional calculus"
+      "Calcular normas de polinômios usando a fórmula do supremo sobre o espectro",
+      "Aplicar o cálculo funcional a z^k e a polinômios quadráticos",
+      "Explicar por que a normalidade é necessária para o cálculo funcional isométrico"
     ]
   },
   {
-    "label": "Frobenius norms and spectral diagonalization",
-    "section": "Frobenius norms and spectral diagonalization",
+    "label": "Normas de Frobenius e diagonalização espectral",
+    "section": "Normas de Frobenius e diagonalização espectral",
     "subgoals": [
-      "Show unitary diagonalization preserves Frobenius norm and trace",
-      "Compute Hilbert-Schmidt norms from eigenvalue moduli",
-      "Relate spectral projections to orthogonal eigenspace projections"
+      "Mostrar que a diagonalização unitária preserva a norma de Frobenius e o traço",
+      "Calcular normas de Hilbert-Schmidt a partir dos módulos dos autovalores",
+      "Relacionar as projeções espectrais às projeções ortogonais sobre os autoespaços"
     ]
   }
 ]

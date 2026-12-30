@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed and exact forms",
-    "section": "Closed and exact forms",
+    "label": "Formas fechadas e exatas",
+    "section": "Formas fechadas e exatas",
     "subgoals": [
-      "Differentiate to test closure",
-      "Look for a primitive",
-      "See why exact implies closed"
+      "Derivar para testar o fechamento",
+      "Procurar uma primitiva",
+      "Ver por que exata implica fechada"
     ]
   },
   {
-    "label": "The cohomology groups",
-    "section": "The cohomology groups",
+    "label": "Os grupos de cohomologia",
+    "section": "Os grupos de cohomologia",
     "subgoals": [
-      "Form the quotient",
-      "Read the zeroth group",
-      "Name the Betti numbers"
+      "Formar o quociente",
+      "Interpretar o grupo de grau zero",
+      "Nomear os números de Betti"
     ]
   },
   {
-    "label": "The circle and the punctured plane",
-    "section": "The circle and the punctured plane",
+    "label": "A circunferência e o plano perfurado",
+    "section": "A circunferência e o plano perfurado",
     "subgoals": [
-      "Write the angle form",
-      "Integrate around the circle",
-      "Conclude that the form is not exact"
+      "Escrever a forma ângulo",
+      "Integrar ao longo da circunferência",
+      "Concluir que a forma não é exata"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# Path copying and persistent segment trees
+# Cópia de caminho e árvores de segmentos persistentes
 
-Copying only the O(log n) nodes along a root-to-leaf update path preserves every historical version and answers online range k-th order queries. This lesson develops Path copying and persistent segment trees by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Copiar apenas os O(log n) nós ao longo de um caminho de atualização da raiz até a folha preserva todas as versões históricas e responde a consultas online de k-ésima ordem em intervalos. Esta aula desenvolve a cópia de caminho e as árvores de segmentos persistentes fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Path copying and persistent segment trees: definitions and notation
+## Cópia de caminho e árvores de segmentos persistentes: definições e notação
 
-Copying only the O(log n) nodes along a root-to-leaf update path preserves every historical version and answers online range k-th order queries. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Copiar apenas os O(log n) nós ao longo de um caminho de atualização da raiz até a folha preserva todas as versões históricas e responde a consultas online de k-ésima ordem em intervalos. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Path copying and persistent segment trees: core result
+## Cópia de caminho e árvores de segmentos persistentes: resultado central
 
-The central claim for Path copying and persistent segment trees is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Copying only the O(log n) nodes along a root-to-leaf update path preserves every historical version and answers online range k-th order queries. The derivation below records the structural reason this works.
+A afirmação central para a cópia de caminho e as árvores de segmentos persistentes é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Copiar apenas os O(log n) nós ao longo de um caminho de atualização da raiz até a folha preserva todas as versões históricas e responde a consultas online de k-ésima ordem em intervalos. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Path copying and persistent segment trees: worked patterns
+## Cópia de caminho e árvores de segmentos persistentes: padrões resolvidos
 
-Practice for Path copying and persistent segment trees varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para a cópia de caminho e as árvores de segmentos persistentes varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Path copying and persistent segment trees: Copying only the O(log n) nodes along a root-to-leaf update path preserves every historical version and answers online range k-th order queries.
+Cópia de caminho e árvores de segmentos persistentes: copiar apenas os O(log n) nós ao longo de um caminho de atualização da raiz até a folha preserva todas as versões históricas e responde a consultas online de k-ésima ordem em intervalos.
 
-## Theorem
+## Teorema
 
-Under the definitions of Path copying and persistent segment trees, every finite instance satisfies the characterization summarized here: Copying only the O(log n) nodes along a root-to-leaf update path preserves every historical version and answers online range k-th order queries.
+Sob as definições de cópia de caminho e árvores de segmentos persistentes, toda instância finita satisfaz a caracterização aqui resumida: copiar apenas os O(log n) nós ao longo de um caminho de atualização da raiz até a folha preserva todas as versões históricas e responde a consultas online de k-ésima ordem em intervalos.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A quantitative rule for Path copying and persistent segment trees has value 7 times a parameter plus 10. What is the value when the parameter equals 13?
+Uma regra quantitativa para a cópia de caminho e as árvores de segmentos persistentes tem valor 7 vezes um parâmetro mais 10. Qual é o valor quando o parâmetro é igual a 13?
 
-The answer is **101**. Substitute the parameter value 13: 7 times 13 plus 10 = 101.
+A resposta é **101**. Substitua o valor do parâmetro 13: 7 vezes 13 mais 10 = 101.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Path copying and persistent segment trees drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais da cópia de caminho e das árvores de segmentos persistentes remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Path copying and persistent segment trees is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum na cópia de caminho e nas árvores de segmentos persistentes é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Segment trees for associative range queries. It provides the foundation for Wavelet trees for rank, quantile and range counting.
+Esta aula se baseia em Árvores de segmentos para consultas associativas em intervalos. Ela fornece a base para Árvores de wavelet para classificação, quantis e contagem em intervalos.

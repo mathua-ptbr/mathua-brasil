@@ -1,26 +1,26 @@
 [
   {
-    "label": "Finite Generation",
-    "section": "Finite Generation",
+    "label": "Geração finita",
+    "section": "Geração finita",
     "subgoals": [
-      "A module is finitely generated when finitely many elements produce every element by linear combinations.",
-      "Over a principal ideal domain the structure theorem separates a free part from a torsion part."
+      "Um módulo é finitamente gerado quando uma quantidade finita de elementos produz todos os elementos por meio de combinações lineares.",
+      "Sobre um domínio de ideais principais, o teorema de estrutura separa uma parte livre de uma parte de torção."
     ]
   },
   {
-    "label": "Free Rank and Torsion",
-    "section": "Free Rank and Torsion",
+    "label": "Posto livre e torção",
+    "section": "Posto livre e torção",
     "subgoals": [
-      "The rank of the free part is the number of independent generators.",
-      "The torsion submodule contains the elements annihilated by a nonzero scalar."
+      "O posto da parte livre é o número de geradores independentes.",
+      "O submódulo de torção contém os elementos anulados por um escalar não nulo."
     ]
   },
   {
-    "label": "Fields versus the Integers",
-    "section": "Fields versus the Integers",
+    "label": "Corpos versus os inteiros",
+    "section": "Corpos versus os inteiros",
     "subgoals": [
-      "Over a field every finitely generated module is a finite-dimensional vector space, so the torsion part vanishes.",
-      "Over the integers the torsion part can be nontrivial."
+      "Sobre um corpo, todo módulo finitamente gerado é um espaço vetorial de dimensão finita, de modo que a parte de torção se anula.",
+      "Sobre os inteiros, a parte de torção pode ser não trivial."
     ]
   }
 ]

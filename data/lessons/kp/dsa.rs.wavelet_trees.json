@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Wavelet trees for rank, quantile and range counting: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores wavelet para rank, quantil e contagem de intervalos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Wavelet trees for rank, quantile and range counting",
-      "Identify the variables, constraints and hypotheses in Wavelet trees for rank, quantile and range counting",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores wavelet em contagem por posto, quantil e intervalo",
+      "Identificar as variáveis, restrições e hipóteses em árvores wavelet para contagem por posto, quantil e intervalo",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Wavelet trees for rank, quantile and range counting: core result",
+    "label": "Resultado central",
+    "section": "Árvores wavelet para rank, quantil e contagem de intervalos: resultado central",
     "subgoals": [
-      "Explain the central statement for Wavelet trees for rank, quantile and range counting in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores wavelet em contagem por posto, quantil e intervalo em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Wavelet trees for rank, quantile and range counting: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores wavelet para rank, quantil e contagem de intervalos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Wavelet trees for rank, quantile and range counting",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores wavelet em contagem por posto, quantil e intervalo",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

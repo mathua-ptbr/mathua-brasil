@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and inheritance",
-    "section": "Definition and inheritance",
+    "label": "Definição e herança",
+    "section": "Definição e herança",
     "subgoals": [
-      "Choose strictly increasing positions",
-      "Use the original threshold",
-      "Conclude the same limit"
+      "Escolher posições estritamente crescentes",
+      "Usar o limiar original",
+      "Concluir o mesmo limite"
     ]
   },
   {
-    "label": "Convergence through subsequences",
-    "section": "Convergence through subsequences",
+    "label": "Convergência por meio de subsequências",
+    "section": "Convergência por meio de subsequências",
     "subgoals": [
-      "Assume every subsequence converges",
-      "Pick a subsequence avoiding the limit",
-      "Reach the contradiction"
+      "Supor que toda subsequência converge",
+      "Escolher uma subsequência que evita o limite",
+      "Chegar à contradição"
     ]
   },
   {
-    "label": "Limits and cluster points",
-    "section": "Limits and cluster points",
+    "label": "Limites e pontos de acumulação",
+    "section": "Limites e pontos de acumulação",
     "subgoals": [
-      "Collect the subsequential limits",
-      "Note the convergent case has one",
-      "Read the extremes as lim sup and lim inf"
+      "Reunir os limites de subsequências",
+      "Observar que o caso convergente tem um",
+      "Ler os extremos como lim sup e lim inf"
     ]
   }
 ]

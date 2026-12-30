@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compactly supported smooth functions and supports",
-    "section": "Compactly supported smooth functions and supports",
+    "label": "Funções suaves de suporte compacto e suportes",
+    "section": "Funções suaves com suporte compacto e suportes",
     "subgoals": [
-      "Define C_c^infty and the support as the closure of the nonzero set",
-      "Construct a standard bump function supported in a ball",
-      "Compute the length of a compact support interval"
+      "Definir C_c^infty e o suporte como o fecho do conjunto dos pontos em que a função é não nula",
+      "Construir uma função bump padrão com suporte em uma bola",
+      "Calcular o comprimento de um intervalo de suporte compacto"
     ]
   },
   {
-    "label": "Mollifiers and scaling",
-    "section": "Mollifiers and scaling",
+    "label": "Mollifiers e escalonamento",
+    "section": "Molificadores e escalonamento",
     "subgoals": [
-      "Define mollifier scaling and prove integral normalization",
-      "Compute rescaled support volume and rescaled peak height",
-      "Explain why derivatives of test functions remain test functions"
+      "Definir o escalonamento de mollifiers e provar a normalização da integral",
+      "Calcular o volume do suporte reescalado e a altura do pico reescalado",
+      "Explicar por que as derivadas de funções teste continuam sendo funções teste"
     ]
   },
   {
-    "label": "Localization and density properties",
-    "section": "Localization and density properties",
+    "label": "Localização e propriedades de densidade",
+    "section": "Propriedades de localização e densidade",
     "subgoals": [
-      "Integrate by parts with a test function without boundary terms",
-      "Use bump functions to localize an integral",
-      "Explain density of test functions in Lp and Sobolev spaces"
+      "Integrar por partes com uma função teste sem termos de fronteira",
+      "Usar funções bump para localizar uma integral",
+      "Explicar a densidade das funções teste em Lp e em espaços de Sobolev"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Complex potential of uniform flow and a source",
-    "section": "Complex potential of uniform flow and a source",
+    "label": "Potencial complexo de escoamento uniforme e uma fonte",
+    "section": "Potencial complexo de escoamento uniforme e de uma fonte",
     "subgoals": [
-      "Differentiate a complex potential to obtain complex velocity",
-      "Extract u and v from real and imaginary parts of dW/dz",
-      "Superpose uniform flow and a source by adding complex potentials"
+      "Derivar um potencial complexo para obter a velocidade complexa",
+      "Extrair u e v das partes real e imaginária de dW/dz",
+      "Superpor escoamento uniforme e uma fonte somando os potenciais complexos"
     ]
   },
   {
-    "label": "Complex velocity from an analytic polynomial potential",
-    "section": "Complex velocity from an analytic polynomial potential",
+    "label": "Velocidade complexa a partir de um potencial polinomial analítico",
+    "section": "Velocidade complexa a partir de um potencial polinomial analítico",
     "subgoals": [
-      "Differentiate a complex polynomial potential to find complex velocity",
-      "Convert complex velocity to Cartesian components u and v",
-      "Explain the convention that identifies u - iv with dW/dz"
+      "Derivar um potencial polinomial complexo para encontrar a velocidade complexa",
+      "Converter a velocidade complexa nas componentes cartesianas u e v",
+      "Explicar a convenção que identifica u - iv com dW/dz"
     ]
   },
   {
-    "label": "Joukowski map of a circular cylinder",
-    "section": "Joukowski map of a circular cylinder",
+    "label": "Transformação de Joukowski de um cilindro circular",
+    "section": "Mapeamento de Joukowski de um cilindro circular",
     "subgoals": [
-      "Apply the Joukowski map to a point on a circle in the zeta plane",
-      "Identify ellipse semi-axes from R and a",
-      "Explain how a shifted circle maps to a cambered airfoil"
+      "Aplicar a transformação de Joukowski a um ponto sobre uma circunferência no plano zeta",
+      "Identificar os semieixos da elipse a partir de R e a",
+      "Explicar como uma circunferência deslocada se transforma em um perfil aerodinâmico com curvatura"
     ]
   }
 ]

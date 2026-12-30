@@ -1,29 +1,29 @@
-# The wave equation in one dimension
+# A equação da onda em uma dimensão
 
-The wave equation describes a vibrating string whose solutions travel without changing shape.
+A equação da onda descreve uma corda vibrante cujas soluções viajam sem mudar de forma.
 
-## The travelling wave form
+## A forma de onda viajante
 
-With unit speed the equation is \(u_{tt}=u_{xx}\), whose general solution is \(f(x-t)+g(x+t)\).
+Com velocidade unitária a equação é \(u_{tt}=u_{xx}\), cuja solução geral é \(f(x-t)+g(x+t)\).
 
-One profile moves right and the other left, both at speed 1. Each solves the equation on its own.
+Um perfil se move para a direita e o outro para a esquerda, ambos com velocidade 1. Cada um resolve a equação por si só.
 
-Take \(f(x)=x^{2}\). Then \(f(x-t)=(x-t)^{2}\) has second time derivative 2 and second space derivative 2, so it solves the equation.
+Tome \(f(x)=x^{2}\). Então \(f(x-t)=(x-t)^{2}\) tem segunda derivada em relação ao tempo igual a 2 e segunda derivada em relação ao espaço igual a 2, logo resolve a equação.
 
-## D'Alembert's formula
+## A fórmula de D'Alembert
 
-The solution with initial position \(p\) and velocity \(v\) is \(\frac{p(x-t)+p(x+t)}{2}+\frac{1}{2}\int_{x-t}^{x+t}v(s)\,ds\).
+A solução com posição inicial \(p\) e velocidade \(v\) é \(\frac{p(x-t)+p(x+t)}{2}+\frac{1}{2}\int_{x-t}^{x+t}v(s)\,ds\).
 
-The first part splits the initial shape into two halves. The second integrates the velocity. With zero velocity and \(p(x)=\sin x\) the formula gives \(\sin x\cos t\).
+A primeira parte divide a forma inicial em duas metades. A segunda integra a velocidade. Com velocidade nula e \(p(x)=\sin x\) a fórmula dá \(\sin x\cos t\).
 
-At \(x=\pi/6\) and \(t=\pi/3\) the factors are 0.5 and 0.5, so \(u=0.25\).
+Em \(x=\pi/6\) e \(t=\pi/3\) os fatores são 0,5 e 0,5, logo \(u=0,25\).
 
-## A worked initial profile
+## Um perfil inicial resolvido
 
-A string released from rest keeps its shape and oscillates in place, since the two halves travel and then recombine.
+Uma corda solta a partir do repouso mantém sua forma e oscila no lugar, pois as duas metades viajam e depois se recombinam.
 
-For the sine profile the value at time zero is \(\sin x\), as required. The peak falls from 1 to 0.5 at \(t=\pi/3\).
+Para o perfil senoidal o valor no instante zero é \(\sin x\), como esperado. O pico cai de 1 para 0,5 em \(t=\pi/3\).
 
-A plucked string behaves differently, because its corner splits into two travelling corners.
+Uma corda pinçada se comporta de modo diferente, porque seu canto se divide em dois cantos viajantes.
 
-The two descriptions agree everywhere. The choice between them is one of convenience.
+As duas descrições coincidem em todos os pontos. A escolha entre elas é uma questão de conveniência.

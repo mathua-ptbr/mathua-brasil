@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pairing",
-    "section": "Pairing",
+    "label": "Emparelhamento",
+    "section": "Emparelhamento",
     "subgoals": [
-      "Reflect the uniform",
-      "Average the pair",
-      "Count the evaluations"
+      "Refletir a uniforme",
+      "Fazer a média do par",
+      "Contar as avaliações"
     ]
   },
   {
-    "label": "Variance",
-    "section": "Variance",
+    "label": "Variância",
+    "section": "Variância",
     "subgoals": [
-      "Use the correlation",
-      "Form the pair variance",
-      "Prefer negative correlation"
+      "Usar a correlação",
+      "Formar a variância do par",
+      "Preferir correlação negativa"
     ]
   },
   {
-    "label": "Limits",
-    "section": "Limits",
+    "label": "Limites",
+    "section": "Limites",
     "subgoals": [
-      "Check monotonicity",
-      "Watch for variance growth",
-      "Compare with plain sampling"
+      "Verificar a monotonicidade",
+      "Observar o crescimento da variância",
+      "Comparar com a amostragem simples"
     ]
   }
 ]

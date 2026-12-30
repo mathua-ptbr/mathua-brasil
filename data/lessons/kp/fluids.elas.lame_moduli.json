@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lame first parameter and shear modulus",
-    "section": "Lame first parameter and shear modulus",
+    "label": "Primeiro parâmetro de Lamé e módulo de cisalhamento",
+    "section": "Primeiro parâmetro de Lamé e módulo de cisalhamento",
     "subgoals": [
-      "Convert Young's modulus and Poisson's ratio to the first Lame parameter",
-      "Compute the second Lame parameter as shear modulus",
-      "State the stability conditions on elastic constants"
+      "Converter o módulo de Young e o coeficiente de Poisson no primeiro parâmetro de Lamé",
+      "Calcular o segundo parâmetro de Lamé como módulo de cisalhamento",
+      "Enunciar as condições de estabilidade sobre as constantes elásticas"
     ]
   },
   {
-    "label": "Young's modulus from Lame constants",
-    "section": "Young's modulus from Lame constants",
+    "label": "Módulo de Young a partir das constantes de Lamé",
+    "section": "Módulo de Young a partir das constantes de Lamé",
     "subgoals": [
-      "Convert Lame parameters to Young's modulus and Poisson's ratio",
-      "Evaluate the algebraic combination mu(3lambda+2mu)/(lambda+mu)",
-      "Check positive definiteness of the elastic constants"
+      "Converter os parâmetros de Lamé no módulo de Young e no coeficiente de Poisson",
+      "Calcular a combinação algébrica mu(3lambda+2mu)/(lambda+mu)",
+      "Verificar a positividade definida das constantes elásticas"
     ]
   },
   {
-    "label": "Bulk modulus and incompressibility limit",
-    "section": "Bulk modulus and incompressibility limit",
+    "label": "Módulo de compressibilidade e limite de incompressibilidade",
+    "section": "Módulo de compressibilidade e limite de incompressibilidade",
     "subgoals": [
-      "Compute bulk modulus from Young's modulus and Poisson's ratio",
-      "Explain why bulk modulus diverges as Poisson's ratio approaches one half",
-      "Compare shear and bulk stiffness of incompressible-like materials"
+      "Calcular o módulo de compressibilidade a partir do módulo de Young e do coeficiente de Poisson",
+      "Explicar por que o módulo de compressibilidade diverge quando o coeficiente de Poisson se aproxima de um meio",
+      "Comparar a rigidez ao cisalhamento e à compressão de materiais quase incompressíveis"
     ]
   }
 ]

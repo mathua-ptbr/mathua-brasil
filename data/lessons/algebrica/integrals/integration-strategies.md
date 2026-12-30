@@ -1,85 +1,85 @@
-## Recognising the form of an integrand
+## Reconhecendo a forma de um integrando
 
-At first, integration often seems more difficult than differentiation. The notation is unfamiliar, the definition uses a limit of sums over partitions, and an exercise usually requires a choice before the calculation begins. Most integrals in a calculus course, however, use a small table of antiderivatives, a few general methods and the ability to recognise the form of the integrand.
+À primeira vista, a integração costuma parecer mais difícil que a derivação. A notação é desconhecida, a definição usa um limite de somas sobre partições, e um exercício geralmente exige uma escolha antes que o cálculo comece. A maioria das integrais em um curso de cálculo, no entanto, usa uma pequena tabela de primitivas, alguns métodos gerais e a capacidade de reconhecer a forma do integrando.
 
-Differentiation has a fixed procedure at this level. For an elementary function built from differentiable components, the rules for sums, products, quotients and compositions produce its derivative in finitely many steps. Integration has no corresponding procedure. In particular, the antiderivative of a product or quotient cannot be obtained directly from antiderivatives of its factors. The form of the integrand determines which rewriting or method is appropriate.
+A derivação tem um procedimento fixo nesse nível. Para uma função elementar construída a partir de componentes deriváveis, as regras para somas, produtos, quocientes e composições produzem sua derivada em um número finito de passos. A integração não tem procedimento correspondente. Em particular, a primitiva de um produto ou quociente não pode ser obtida diretamente das primitivas de seus fatores. A forma do integrando determina qual reescrita ou método é apropriado.
 
-The same integrand may be evaluated by substitution, integration by parts or algebraic rewriting, and the resulting calculations can have very different lengths. A good choice makes the next integral simpler. A poor choice may make it longer or start a repetition that does not terminate. For example, integration by parts applied to $\int xe^x \ dx,$ with the exponential differentiated and the power integrated, gives:
+O mesmo integrando pode ser calculado por substituição, integração por partes ou reescrita algébrica, e os cálculos resultantes podem ter comprimentos muito diferentes. Uma boa escolha torna a próxima integral mais simples. Uma escolha ruim pode torná-la mais longa ou iniciar uma repetição que não termina. Por exemplo, a integração por partes aplicada a $\int xe^x \ dx,$ com a exponencial derivada e a potência integrada, dá:
 
 $$\int xe^x \ dx = \frac{x^2}{2}e^x - \int \frac{x^2}{2}e^x \ dx$$
 
-Repeating this choice raises the degree of the algebraic factor at every step. With $u=x$ and $dv=e^x \ dx,$ differentiation lowers the degree of the polynomial factor, and one application gives the antiderivative. A substitution passes the same test only when the new integrand is simpler than the original one.
+Repetir essa escolha aumenta o grau do fator algébrico a cada passo. Com $u=x$ e $dv=e^x \ dx,$ a derivação diminui o grau do fator polinomial, e uma aplicação dá a primitiva. Uma substituição passa pelo mesmo teste apenas quando o novo integrando é mais simples que o original.
 
-Within the families treated in a standard calculus course, the calculation is largely mechanical once the form of the integrand has been recognised. Even a complicated integrand usually reduces to a finite sequence of algebraic rewritings and standard techniques. Experience is needed chiefly to choose a short sequence and to abandon a substitution or integration by parts when it makes the expression more complicated.
+Dentro das famílias tratadas em um curso padrão de cálculo, o cálculo é em grande parte mecânico uma vez que a forma do integrando foi reconhecida. Mesmo um integrando complicado geralmente se reduz a uma sequência finita de reescritas algébricas e técnicas padrão. A experiência é necessária principalmente para escolher uma sequência curta e abandonar uma substituição ou integração por partes quando ela torna a expressão mais complicada.
 
-Memorisation is part of this process. The basic antiderivatives and a small set of algebraic and trigonometric identities must be memorised. When these formulas are recalled immediately, a complicated integrand can be separated into familiar parts. If each formula has to be derived or consulted, the underlying pattern is harder to see.
+A memorização faz parte desse processo. As primitivas básicas e um pequeno conjunto de identidades algébricas e trigonométricas devem ser memorizados. Quando essas fórmulas são lembradas imediatamente, um integrando complicado pode ser separado em partes familiares. Se cada fórmula tiver que ser deduzida ou consultada, o padrão subjacente é mais difícil de perceber.
 
-Differentiation checks every proposed antiderivative. If the derivative is the original integrand, the calculation is correct, regardless of how the antiderivative was found.
+A derivação verifica toda primitiva proposta. Se a derivada é o integrando original, o cálculo está correto, independentemente de como a primitiva foi encontrada.
 
-Throughout this page, every formula is understood on a connected interval where all the expressions involved are defined.
+Ao longo desta página, toda fórmula é entendida em um intervalo conexo onde todas as expressões envolvidas estão definidas.
 
-## Basic antiderivatives
+## Primitivas básicas
 
-A short table of basic antiderivatives is the starting point for longer calculations. The simplest case is the integral of the zero function:
+Uma pequena tabela de primitivas básicas é o ponto de partida para cálculos mais longos. O caso mais simples é a integral da função nula:
 
 $$\int 0 \ dx = c$$
 
-By Lagrange's theorem, a function with zero derivative on an interval is constant. Thus the antiderivatives of the zero function are exactly the constant functions. For the constant function equal to 1, the integrand is often left implicit:
+Pelo teorema de Lagrange, uma função com derivada nula em um intervalo é constante. Assim, as primitivas da função nula são exatamente as funções constantes. Para a função constante igual a 1, o integrando muitas vezes é deixado implícito:
 
 $$\int 1 \ dx = \int dx = x + c$$
 
-The identity holds because $\frac{d}{dx}x=1.$
+A identidade vale porque $\frac{d}{dx}x=1.$
 
 - - -
 
-The power rule holds for every real exponent except $-1,$ on each interval where the power is defined:
+A regra da potência vale para todo expoente real exceto $-1,$ em cada intervalo onde a potência está definida:
 
 $$\int x^n \ dx = \frac{x^{n+1}}{n+1} + c \qquad n \neq -1$$
 
-Differentiating the right-hand side confirms it:
+Derivar o lado direito confirma isso:
 
 $$\frac{d}{dx}\left(\frac{x^{n+1}}{n+1}\right) = \frac{(n+1)x^{n}}{n+1} = x^{n}$$
 
-The exponent $n=-1$ is excluded because it makes the denominator vanish. Its antiderivative is logarithmic:
+O expoente $n=-1$ é excluído porque faz o denominador se anular. Sua primitiva é logarítmica:
 
 $$\int \frac{1}{x} \ dx = \ln|x| + c$$
 
-The absolute value is present because $1/x$ is defined on both $(-\infty,0)$ and $(0,+\infty),$ while the logarithmic function accepts only positive arguments.
+O valor absoluto está presente porque $1/x$ está definida tanto em $(-\infty,0)$ quanto em $(0,+\infty),$ enquanto a função logarítmica aceita apenas argumentos positivos.
 
 - - -
 
-The table below contains the formulas used most often. Each one is an entry in the table of derivatives read in reverse.
+A tabela abaixo contém as fórmulas usadas com mais frequência. Cada uma é uma entrada na tabela de derivadas lida ao contrário.
 
 
 |                     |                                                                        |
 | ------------------- | ---------------------------------------------------------------------- |
-| Zero function       | $$\int 0 \ dx = c$$                                                    |
-| Constant            | $$\int dx = x + c$$                                                    |
-| Power rule          | $$\int x^n \ dx = \dfrac{x^{n+1}}{n+1} + c \quad n \neq -1$$           |
-| Logarithmic case    | $$\int \dfrac{1}{x} \ dx = \ln \lvert x \rvert + c$$                   |
-| Natural exponential | $$\int e^x \ dx = e^x + c$$                                            |
-| General exponential | $$\int a^x \ dx = \dfrac{a^x}{\ln a} + c \quad a > 0, \ a \neq 1$$     |
-| Sine                | $$\int \sin x \ dx = -\cos x + c$$                                     |
-| Cosine              | $$\int \cos x \ dx = \sin x + c$$                                      |
-| Squared secant      | $$\int \dfrac{1}{\cos^2 x} \ dx = \tan x + c$$                         |
-| Squared cosecant    | $$\int \dfrac{1}{\sin^2 x} \ dx = -\cot x + c$$                        |
-| Arctangent          | $$\int \dfrac{1}{1 + x^2} \ dx = \arctan x + c$$                       |
-| Arcsine             | $$\int \dfrac{1}{\sqrt{1 - x^2}} \ dx = \arcsin x + c$$                |
-| Hyperbolic sine | $$\int \sinh x \ dx = \cosh x + c$$                                    |
-| Hyperbolic cosine   | $$\int \cosh x \ dx = \sinh x + c$$                                    |
+| Função nula       | $$\int 0 \ dx = c$$                                                    |
+| Constante            | $$\int dx = x + c$$                                                    |
+| Regra da potência          | $$\int x^n \ dx = \dfrac{x^{n+1}}{n+1} + c \quad n \neq -1$$           |
+| Caso logarítmico    | $$\int \dfrac{1}{x} \ dx = \ln \lvert x \rvert + c$$                   |
+| Exponencial natural | $$\int e^x \ dx = e^x + c$$                                            |
+| Exponencial geral | $$\int a^x \ dx = \dfrac{a^x}{\ln a} + c \quad a > 0, \ a \neq 1$$     |
+| Seno                | $$\int \sin x \ dx = -\cos x + c$$                                     |
+| Cosseno                | $$\int \cos x \ dx = \sin x + c$$                                      |
+| Secante ao quadrado      | $$\int \dfrac{1}{\cos^2 x} \ dx = \tan x + c$$                         |
+| Cossecante ao quadrado    | $$\int \dfrac{1}{\sin^2 x} \ dx = -\cot x + c$$                        |
+| Arco-tangente          | $$\int \dfrac{1}{1 + x^2} \ dx = \arctan x + c$$                       |
+| Arco-seno             | $$\int \dfrac{1}{\sqrt{1 - x^2}} \ dx = \arcsin x + c$$                |
+| Seno hiperbólico | $$\int \sinh x \ dx = \cosh x + c$$                                    |
+| Cosseno hiperbólico   | $$\int \cosh x \ dx = \sinh x + c$$                                    |
 
 
-> The page on indefinite integrals contains the complete list and a derivation of each entry. The remaining circular and hyperbolic functions are treated in integral of trigonometric functions, and the exponential cases in integral of the exponential function.
+> A página sobre integrais indefinidas contém a lista completa e uma dedução de cada entrada. As demais funções circulares e hiperbólicas são tratadas em integral de funções trigonométricas, e os casos exponenciais em integral da função exponencial.
 
-## Linearity of the integral
+## Linearidade da integral
 
-If $F'=f$ and $G'=g,$ integration is linear up to the arbitrary additive constant:
+Se $F'=f$ e $G'=g,$ a integração é linear a menos da constante aditiva arbitrária:
 
 $$\int [\alpha f(x) + \beta g(x)] \ dx = \alpha F(x) + \beta G(x) + c \qquad \alpha, \beta \in \mathbb{R}$$
 
-This formula is the linearity of differentiation read in reverse. It separates a sum into terms that can be matched individually with the table of basic antiderivatives.
+Essa fórmula é a linearidade da derivação lida ao contrário. Ela separa uma soma em termos que podem ser combinados individualmente com a tabela de primitivas básicas.
 
-For the integrand below, linearity separates three standard terms:
+Para o integrando abaixo, a linearidade separa três termos padrão:
 
 $$\int \left(6x^5 - 4\sqrt[3]{x} + \frac{7}{x}\right) \ dx$$
 
@@ -91,23 +91,23 @@ $$
 \end{align}
 $$
 
-The antiderivative is therefore $x^6-3x^{4/3}+7\ln|x|+c.$
+A primitiva é, portanto, $x^6-3x^{4/3}+7\ln|x|+c.$
 
 - - -
 
-Linearity applies to sums, but it has no counterpart for products or quotients. To see the failure for products, take $f(x)=g(x)=x.$ The integral of their product is:
+A linearidade se aplica a somas, mas não tem contrapartida para produtos ou quocientes. Para ver a falha no caso de produtos, tome $f(x)=g(x)=x.$ A integral de seu produto é:
 
 $$\int x^2 \ dx = \frac{x^3}{3} + c$$
 
-The product of one antiderivative of $f$ and one antiderivative of $g$ is:
+O produto de uma primitiva de $f$ e uma primitiva de $g$ é:
 
 $$\frac{x^2}{2} \cdot \frac{x^2}{2} = \frac{x^4}{4}$$
 
-The derivative of the second expression is $x^3,$ not $x^2.$ Thus the integral of a product is not the product of the integrals. The same failure occurs for quotients. A product may require integration by parts or substitution, while a quotient may require algebraic rewriting or partial fraction decomposition.
+A derivada da segunda expressão é $x^3,$ não $x^2.$ Assim, a integral de um produto não é o produto das integrais. A mesma falha ocorre para quocientes. Um produto pode exigir integração por partes ou substituição, enquanto um quociente pode exigir reescrita algébrica ou decomposição em frações parciais.
 
 - - -
 
-Algebraic simplification often turns the integrand into a sum of standard terms. Here, it is enough to expand the square:
+A simplificação algébrica muitas vezes transforma o integrando em uma soma de termos padrão. Aqui, basta expandir o quadrado:
 
 $$\int \frac{(x+1)^2}{x} \ dx$$
 
@@ -119,9 +119,9 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{x^2}{2}+2x+\ln|x|+c.$
+A primitiva é $\frac{x^2}{2}+2x+\ln|x|+c.$
 
-The next integral only requires division term by term:
+A próxima integral exige apenas a divisão termo a termo:
 
 $$\int \frac{2x^4 - 3}{x^2} \ dx$$
 
@@ -133,19 +133,19 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{2x^3}{3}+\frac{3}{x}+c.$
+A primitiva é $\frac{2x^3}{3}+\frac{3}{x}+c.$
 
-> This rewriting is ordinary algebra and should come before the choice of an integration method whenever it reduces the integrand to standard terms.
+> Essa reescrita é álgebra comum e deve vir antes da escolha de um método de integração sempre que reduz o integrando a termos padrão.
 
-## The composite power rule
+## A regra da potência composta
 
-The power rule extends to a power of a differentiable function multiplied by its derivative:
+A regra da potência se estende a uma potência de uma função derivável multiplicada por sua derivada:
 
 $$\int [f(x)]^n f'(x) \ dx = \frac{[f(x)]^{n+1}}{n+1} + c \qquad n \neq -1$$
 
-The chain rule shows that the derivative of the right-hand side is the integrand. The formula applies when a power of $f(x)$ occurs together with $f'(x),$ possibly up to a nonzero constant factor.
+A regra da cadeia mostra que a derivada do lado direito é o integrando. A fórmula se aplica quando uma potência de $f(x)$ aparece junto com $f'(x),$ possivelmente a menos de um fator constante não nulo.
 
-With $f(x)=x^2+1,$ the factor $x$ is half of $f'(x):$
+Com $f(x)=x^2+1,$ o fator $x$ é metade de $f'(x):$
 
 $$\int x(x^2+1)^5 \ dx$$
 
@@ -157,11 +157,11 @@ $$
 \end{align}
 $$
 
-The factor $1/2$ compensates for the derivative of $x^2+1,$ so the antiderivative is $\frac{(x^2+1)^6}{12}+c.$
+O fator $1/2$ compensa a derivada de $x^2+1,$ então a primitiva é $\frac{(x^2+1)^6}{12}+c.$
 
 - - -
 
-Negative and fractional exponents require no new rule. With $f(x)=x^3+8$ and $n=-1/2,$ we have:
+Expoentes negativos e fracionários não exigem nova regra. Com $f(x)=x^3+8$ e $n=-1/2,$ temos:
 
 $$\int \frac{x^2}{\sqrt{x^3+8}} \ dx$$
 
@@ -173,11 +173,11 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{2}{3}\sqrt{x^3+8}+c.$
+A primitiva é $\frac{2}{3}\sqrt{x^3+8}+c.$
 
 - - -
 
-The inner function may also be trigonometric. Since $(\sin x)'=\cos x,$ we have:
+A função interna também pode ser trigonométrica. Como $(\sin x)'=\cos x,$ temos:
 
 $$\int \sin^3 x \cos x \ dx$$
 
@@ -188,25 +188,25 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{\sin^4 x}{4}+c.$
+A primitiva é $\frac{\sin^4 x}{4}+c.$
 
-## The logarithmic derivative
+## A derivada logarítmica
 
-For the excluded exponent $n=-1,$ the composite formula is logarithmic. Its numerator is the derivative of its denominator:
+Para o expoente excluído $n=-1,$ a fórmula composta é logarítmica. Seu numerador é a derivada de seu denominador:
 
 $$\int \frac{f'(x)}{f(x)} \ dx = \ln|f(x)| + c$$
 
-This is the chain rule applied to $\ln|f(x)|.$ A constant multiple of $f'(x)$ can be adjusted by linearity.
+Essa é a regra da cadeia aplicada a $\ln|f(x)|.$ Um múltiplo constante de $f'(x)$ pode ser ajustado pela linearidade.
 
-> To apply this formula directly, the numerator must be $f'(x),$ up to a nonzero constant factor. In general, the integral of $1/f(x)$ is not $\ln|f(x)|.$ A linear denominator has a constant derivative, so $\int \frac{dx}{ax+b}$ has a logarithmic antiderivative. By contrast, $\int \frac{dx}{x^2+1}$ has an arctangent as its antiderivative.
+> Para aplicar essa fórmula diretamente, o numerador deve ser $f'(x),$ a menos de um fator constante não nulo. Em geral, a integral de $1/f(x)$ não é $\ln|f(x)|.$ Um denominador linear tem derivada constante, então $\int \frac{dx}{ax+b}$ tem primitiva logarítmica. Em contrapartida, $\int \frac{dx}{x^2+1}$ tem um arco-tangente como primitiva.
 
 - - -
 
-For a linear denominator, the formula is:
+Para um denominador linear, a fórmula é:
 
 $$\int \frac{dx}{ax+b} = \frac{1}{a}\ln|ax+b| + c \qquad a \neq 0$$
 
-The factor $1/a$ compensates for the derivative $a$ of the denominator. With the denominator $2x+7,$ the coefficient is $1/2:$
+O fator $1/a$ compensa a derivada $a$ do denominador. Com o denominador $2x+7,$ o coeficiente é $1/2:$
 
 $$\int \frac{dx}{2x+7}$$
 
@@ -217,11 +217,11 @@ $$
 \end{align}
 $$
 
-Thus the antiderivative is $\frac{1}{2}\ln|2x+7|+c.$
+Assim, a primitiva é $\frac{1}{2}\ln|2x+7|+c.$
 
 - - -
 
-Trigonometric quotients often have the logarithmic form because the derivative of the denominator is already present in the numerator. Since $(\cos x)'=-\sin x,$ the tangent function requires a minus sign:
+Quocientes trigonométricos muitas vezes têm a forma logarítmica porque a derivada do denominador já está presente no numerador. Como $(\cos x)'=-\sin x,$ a função tangente exige um sinal de menos:
 
 $$\int \tan x \ dx$$
 
@@ -233,11 +233,11 @@ $$
 \end{align}
 $$
 
-The logarithmic form gives $\int \tan x \ dx=-\ln|\cos x|+c.$
+A forma logarítmica dá $\int \tan x \ dx=-\ln|\cos x|+c.$
 
 - - -
 
-For $f(x)=1+\sin x,$ the numerator is exactly $f'(x):$
+Para $f(x)=1+\sin x,$ o numerador é exatamente $f'(x):$
 
 $$\int \frac{\cos x}{1 + \sin x} \ dx$$
 
@@ -248,11 +248,11 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\ln|1+\sin x|+c.$
+A primitiva é $\ln|1+\sin x|+c.$
 
 - - -
 
-An algebraic or trigonometric rewriting may reveal the logarithmic form. Dividing numerator and denominator by $\cos^2 x$ produces the derivative of $\tan x$ in the numerator:
+Uma reescrita algébrica ou trigonométrica pode revelar a forma logarítmica. Dividir numerador e denominador por $\cos^2 x$ produz a derivada de $\tan x$ no numerador:
 
 $$\int \frac{dx}{\sin x \cos x}$$
 
@@ -265,29 +265,29 @@ $$
 \end{align}
 $$
 
-Therefore the antiderivative is $\ln|\tan x|+c$ on each interval where the integrand is defined.
+Portanto, a primitiva é $\ln|\tan x|+c$ em cada intervalo onde o integrando está definido.
 
-## Antiderivatives of composite functions
+## Primitivas de funções compostas
 
-The composite power rule and the logarithmic derivative both follow from the chain rule. More generally, if $F'=g,$ then:
+A regra da potência composta e a derivada logarítmica decorrem ambas da regra da cadeia. De modo mais geral, se $F'=g,$ então:
 
 $$\int g(f(x))f'(x) \ dx=F(f(x))+c$$
 
-Each basic antiderivative has a composite form in which the derivative of the inner function is also present. When this form is visible, no temporary variable is needed.
+Cada primitiva básica tem uma forma composta na qual a derivada da função interna também está presente. Quando essa forma é visível, nenhuma variável temporária é necessária.
 
 
 |             |                                                                                       |
 | ----------- | ------------------------------------------------------------------------------------- |
-| Power       | $$\int [f(x)]^n f'(x) \ dx = \dfrac{[f(x)]^{n+1}}{n+1} + c \quad n \neq -1$$           |
-| Logarithm   | $$\int \dfrac{f'(x)}{f(x)} \ dx = \ln \lvert f(x) \rvert + c$$                         |
-| Exponential | $$\int e^{f(x)} f'(x) \ dx = e^{f(x)} + c$$                                            |
-| Sine        | $$\int \sin(f(x))f'(x) \ dx = -\cos(f(x)) + c$$                                          |
-| Cosine      | $$\int \cos(f(x))f'(x) \ dx = \sin(f(x)) + c$$                                           |
-| Arctangent  | $$\int \dfrac{f'(x)}{1 + [f(x)]^2} \ dx = \arctan f(x) + c$$                           |
-| Arcsine     | $$\int \dfrac{f'(x)}{\sqrt{1 - [f(x)]^2}} \ dx = \arcsin f(x) + c$$                    |
+| Potência       | $$\int [f(x)]^n f'(x) \ dx = \dfrac{[f(x)]^{n+1}}{n+1} + c \quad n \neq -1$$           |
+| Logaritmo   | $$\int \dfrac{f'(x)}{f(x)} \ dx = \ln \lvert f(x) \rvert + c$$                         |
+| Exponencial | $$\int e^{f(x)} f'(x) \ dx = e^{f(x)} + c$$                                            |
+| Seno        | $$\int \sin(f(x))f'(x) \ dx = -\cos(f(x)) + c$$                                          |
+| Cosseno      | $$\int \cos(f(x))f'(x) \ dx = \sin(f(x)) + c$$                                           |
+| Arco-tangente  | $$\int \dfrac{f'(x)}{1 + [f(x)]^2} \ dx = \arctan f(x) + c$$                           |
+| Arco-seno     | $$\int \dfrac{f'(x)}{\sqrt{1 - [f(x)]^2}} \ dx = \arcsin f(x) + c$$                    |
 
 
-For the inner function $\arctan x,$ the derivative $1/(1+x^2)$ is already present:
+Para a função interna $\arctan x,$ a derivada $1/(1+x^2)$ já está presente:
 
 $$\int \frac{e^{\arctan x}}{1+x^2} \ dx$$
 
@@ -298,27 +298,27 @@ $$
 \end{align}
 $$
 
-Since $(\arctan x)'=1/(1+x^2),$ the antiderivative is $e^{\arctan x}+c.$
+Como $(\arctan x)'=1/(1+x^2),$ a primitiva é $e^{\arctan x}+c.$
 
-## Substitution
+## Substituição
 
-Integration by substitution replaces an inner function by a new variable and rewrites the integral in terms of that variable:
+A integração por substituição troca uma função interna por uma nova variável e reescreve a integral em termos dessa variável:
 
 $$\int f(g(x)) g'(x) \ dx = \int f(u) \ du \qquad u = g(x), \quad du = g'(x) \ dx$$
 
-The method has four steps. Choose $u=g(x),$ compute $du=g'(x) \ dx,$ rewrite every part of the integral in terms of $u,$ and substitute $g(x)$ back into the antiderivative. The composite power rule and the logarithmic derivative are the special cases in which the new integrand is a power or a reciprocal.
+O método tem quatro passos. Escolha $u=g(x),$ calcule $du=g'(x) \ dx,$ reescreva cada parte da integral em termos de $u,$ e substitua $g(x)$ de volta na primitiva. A regra da potência composta e a derivada logarítmica são os casos especiais em que o novo integrando é uma potência ou um recíproco.
 
-If the inner function is linear and $F$ is an antiderivative of $f,$ then:
+Se a função interna é linear e $F$ é uma primitiva de $f,$ então:
 
 $$\int f(ax+b) \ dx = \frac{1}{a}F(ax+b) + c \qquad a \neq 0$$
 
-Every entry in the table therefore has a version with a linear argument, and its coefficient is $1/a.$
+Cada entrada da tabela tem, portanto, uma versão com argumento linear, e seu coeficiente é $1/a.$
 
-> A substitution should make the integrand simpler. If the new expression is longer, or if both variables remain without a simple relation between them, choose a different substitution or method.
+> Uma substituição deve tornar o integrando mais simples. Se a nova expressão for mais longa, ou se ambas as variáveis permanecerem sem uma relação simples entre elas, escolha uma substituição ou método diferente.
 
 - - -
 
-A substitution need not remove every occurrence of $x$ by cancellation. If $u=g(x)$ can be solved for $x,$ the remaining occurrences of $x$ can be expressed in terms of $u.$ With $u=x+4,$ we also have $x=u-4:$
+Uma substituição não precisa remover toda ocorrência de $x$ por cancelamento. Se $u=g(x)$ pode ser resolvida para $x,$ as ocorrências restantes de $x$ podem ser expressas em termos de $u.$ Com $u=x+4,$ temos também $x=u-4:$
 
 $$\int \frac{x}{\sqrt{x+4}} \ dx$$
 
@@ -333,11 +333,11 @@ $$
 \end{align}
 $$
 
-Substitution back into the final expression gives $\frac{2}{3}(x+4)^{3/2}-8\sqrt{x+4}+c.$
+A substituição de volta na expressão final dá $\frac{2}{3}(x+4)^{3/2}-8\sqrt{x+4}+c.$
 
 - - -
 
-The choice $u=e^x$ turns the exponential function in the integrand below into a rational function:
+A escolha $u=e^x$ transforma a função exponencial no integrando abaixo em uma função racional:
 
 $$\int \frac{dx}{e^x + 1}$$
 
@@ -352,13 +352,13 @@ $$
 \end{align}
 $$
 
-The resulting antiderivative is $x-\ln(e^x+1)+c.$
+A primitiva resultante é $x-\ln(e^x+1)+c.$
 
-> The decomposition of $\frac{1}{u(u+1)}$ into two simpler fractions is partial fraction decomposition, the general method for integrals of rational functions. Since $e^x>0$ and $e^x+1>0,$ the last line has no absolute values.
+> A decomposição de $\frac{1}{u(u+1)}$ em duas frações mais simples é a decomposição em frações parciais, o método geral para integrais de funções racionais. Como $e^x>0$ e $e^x+1>0,$ a última linha não tem valores absolutos.
 
 - - -
 
-For an integrand containing $\sqrt{x},$ the choice $u=\sqrt{x}$ removes the radical:
+Para um integrando contendo $\sqrt{x},$ a escolha $u=\sqrt{x}$ remove o radical:
 
 $$\int \frac{dx}{\sqrt{x}(1+x)}$$
 
@@ -373,11 +373,11 @@ $$
 \end{align}
 $$
 
-The substitution gives the antiderivative $2\arctan\sqrt{x}+c.$
+A substituição dá a primitiva $2\arctan\sqrt{x}+c.$
 
 - - -
 
-For each family in the following table, the indicated substitution turns the integrand into a rational function. Division and partial fraction decomposition then give an elementary antiderivative. Here $R$ denotes a rational expression in its arguments. The radical indices are positive integers. In the second row, $\alpha\delta-\beta\gamma\neq0,$ and in the exponential row, $a\neq0.$
+Para cada família na tabela a seguir, a substituição indicada transforma o integrando em uma função racional. A divisão e a decomposição em frações parciais dão então uma primitiva elementar. Aqui $R$ denota uma expressão racional em seus argumentos. Os índices dos radicais são inteiros positivos. Na segunda linha, $\alpha\delta-\beta\gamma\neq0,$ e na linha exponencial, $a\neq0.$
 
 
 |                                                       |                                                              |
@@ -391,11 +391,11 @@ For each family in the following table, the indicated substitution turns the int
 | $$\int R(\sin x, \cos x) \ dx$$                       | $$t = \tan\frac{x}{2}$$                                      |
 
 
-The last two rows have different ranges of application. The Weierstrass substitution $t=\tan\frac{x}{2}$ rationalises every rational expression in $\sin x$ and $\cos x,$ but it may produce denominators of high degree. When sine and cosine occur only through even powers or through the tangent, $t=\tan x$ gives a rational function of lower degree. The required identities are:
+As duas últimas linhas têm intervalos de aplicação diferentes. A substituição de Weierstrass $t=\tan\frac{x}{2}$ racionaliza toda expressão racional em $\sin x$ e $\cos x,$ mas pode produzir denominadores de grau elevado. Quando seno e cosseno aparecem apenas por meio de potências pares ou da tangente, $t=\tan x$ dá uma função racional de grau menor. As identidades necessárias são:
 
 $$\sin^2 x = \frac{t^2}{1+t^2} \qquad \cos^2 x = \frac{1}{1+t^2} \qquad dx = \frac{dt}{1+t^2}$$
 
-They reduce the following integral to a rational one:
+Elas reduzem a integral a seguir a uma integral racional:
 
 $$\int \frac{dx}{1+\sin^2 x}$$
 
@@ -408,27 +408,27 @@ $$
 \end{align}
 $$
 
-On each interval where $\tan x$ is continuous, the antiderivative is:
+Em cada intervalo onde $\tan x$ é contínua, a primitiva é:
 
 $$\frac{1}{\sqrt{2}}\arctan(\sqrt{2}\tan x)+c.$$
 
-> The last formula is local because $\tan x$ is undefined at $x=\frac{\pi}{2}+k\pi,$ where $k\in\mathbb{Z}.$ The original integrand is defined at these points, so constants on adjacent intervals must be chosen so that the local antiderivatives join across them. For an integrand containing $\sqrt{ax^2+bx+c},$ Euler substitutions give rational forms, while trigonometric substitution is often simpler.
+> A última fórmula é local porque $\tan x$ é indefinida em $x=\frac{\pi}{2}+k\pi,$ onde $k\in\mathbb{Z}.$ O integrando original está definido nesses pontos, então as constantes em intervalos adjacentes devem ser escolhidas de modo que as primitivas locais se juntem através deles. Para um integrando contendo $\sqrt{ax^2+bx+c},$ as substituições de Euler dão formas racionais, enquanto a substituição trigonométrica costuma ser mais simples.
 
-## Integration by parts
+## Integração por partes
 
-Integration by parts is often suitable when a product has no evident composite derivative. Its formula transfers a derivative from one factor to the other:
+A integração por partes costuma ser adequada quando um produto não tem derivada composta evidente. Sua fórmula transfere uma derivada de um fator para o outro:
 
 $$\int f(x)g'(x) \ dx = f(x)g(x) - \int f'(x)g(x) \ dx + c$$
 
-In compact notation, with $u=f(x)$ and $dv=g'(x) \ dx:$
+Em notação compacta, com $u=f(x)$ e $dv=g'(x) \ dx:$
 
 $$\int u \ dv = uv - \int v \ du + c$$
 
-The formula is a rearrangement of the product rule. The factor chosen as $u$ should become simpler when differentiated, and the factor chosen as $dv$ should have a known antiderivative. The LIATE order, discussed on the dedicated page, is a heuristic for choosing $u.$ It gives priority to logarithmic, inverse trigonometric, algebraic, trigonometric and exponential factors, in that order.
+A fórmula é um rearranjo da regra do produto. O fator escolhido como $u$ deve se tornar mais simples ao ser derivado, e o fator escolhido como $dv$ deve ter uma primitiva conhecida. A ordem LIATE, discutida na página dedicada, é uma heurística para escolher $u.$ Ela dá prioridade a fatores logarítmicos, trigonométricos inversos, algébricos, trigonométricos e exponenciais, nessa ordem.
 
 - - -
 
-An integrand with a single factor is also a product with the constant 1. For $\arctan x,$ take $u=\arctan x$ and $dv=dx:$
+Um integrando com um único fator também é um produto com a constante 1. Para $\arctan x,$ tome $u=\arctan x$ e $dv=dx:$
 
 $$\int \arctan x \ dx$$
 
@@ -442,13 +442,13 @@ $$
 \end{align}
 $$
 
-The antiderivative is $x\arctan x-\frac{1}{2}\ln(1+x^2)+c.$
+A primitiva é $x\arctan x-\frac{1}{2}\ln(1+x^2)+c.$
 
-> The choice $dv=dx$ also applies to $\ln x$ and the other inverse trigonometric functions. The last logarithm has no absolute value because $1+x^2>0$ for every real $x.$
+> A escolha $dv=dx$ também se aplica a $\ln x$ e às demais funções trigonométricas inversas. O último logaritmo não tem valor absoluto porque $1+x^2>0$ para todo $x$ real.
 
 - - -
 
-Some integrals need substitution followed by integration by parts. Here substitution removes the square root from the argument, and integration by parts treats the resulting product:
+Algumas integrais precisam de substituição seguida de integração por partes. Aqui a substituição remove a raiz quadrada do argumento, e a integração por partes trata o produto resultante:
 
 $$\int \sin\sqrt{x} \ dx$$
 
@@ -463,38 +463,38 @@ $$
 \end{align}
 $$
 
-After replacing $t$ by $\sqrt{x},$ the antiderivative is $2\sin\sqrt{x}-2\sqrt{x}\cos\sqrt{x}+c.$
+Depois de substituir $t$ por $\sqrt{x},$ a primitiva é $2\sin\sqrt{x}-2\sqrt{x}\cos\sqrt{x}+c.$
 
-> In the second line, $u=t$ and $dv=\sin t \ dt,$ so $du=dt$ and $v=-\cos t.$ The remaining integral is a basic antiderivative.
+> Na segunda linha, $u=t$ e $dv=\sin t \ dt,$ então $du=dt$ e $v=-\cos t.$ A integral restante é uma primitiva básica.
 
 - - -
 
-For a product of a polynomial with an exponential, sine, or cosine, repeated integration by parts can be recorded in a table. Differentiate the polynomial until it becomes zero, integrate the other factor repeatedly, and combine the products with alternating signs. For $\int x^3e^x \ dx,$ the table is:
+Para um produto de um polinômio com uma exponencial, seno ou cosseno, a integração por partes repetida pode ser registrada em uma tabela. Derive o polinômio até que ele se torne zero, integre o outro fator repetidamente, e combine os produtos com sinais alternados. Para $\int x^3e^x \ dx,$ a tabela é:
 
-| Sign | Derivative of $x^3$ | Antiderivative of $e^x$ |
+| Sinal | Derivada de $x^3$ | Primitiva de $e^x$ |
 | ---- | ------------------- | ----------------------- |
 | $+$  | $x^3$               | $e^x$                   |
 | $-$  | $3x^2$              | $e^x$                   |
 | $+$  | $6x$                | $e^x$                   |
 | $-$  | 6                   | $e^x$                   |
 
-The next derivative is 0, so the tabular process stops after the row containing 6. Combining the four rows gives:
+A próxima derivada é 0, então o processo tabular para após a linha que contém 6. Combinar as quatro linhas dá:
 
 $$\int x^3e^x \ dx=e^x(x^3-3x^2+6x-6)+c$$
 
-The table is a shorthand for four applications of integration by parts. For $J_n=\int x^ne^{ax} \ dx,$ where $n\geq1$ is an integer, the same calculation has the reduction formula:
+A tabela é uma abreviação para quatro aplicações da integração por partes. Para $J_n=\int x^ne^{ax} \ dx,$ onde $n\geq1$ é um inteiro, o mesmo cálculo tem a fórmula de redução:
 
 $$J_n=\frac{x^ne^{ax}}{a}-\frac{n}{a}J_{n-1}+c \qquad a\neq0$$
 
-Each application lowers the degree of the polynomial by one, so the process ends at $J_0.$
+Cada aplicação diminui o grau do polinômio em uma unidade, então o processo termina em $J_0.$
 
 - - -
 
-Repeated integration by parts returns the original integral when the derivatives repeat. Temporarily omitting the arbitrary constants, set $I$ equal to the integral:
+A integração por partes repetida retorna à integral original quando as derivadas se repetem. Omitindo temporariamente as constantes arbitrárias, faça $I$ igual à integral:
 
 $$I=\int e^x\cos x \ dx$$
 
-Two applications return the original integral:
+Duas aplicações retornam à integral original:
 
 $$
 \begin{align}
@@ -503,17 +503,17 @@ I &= e^x\sin x-\int e^x\sin x \ dx \\[6pt]
 \end{align}
 $$
 
-Collecting the two occurrences of $I$ and restoring the arbitrary constant gives:
+Reunindo as duas ocorrências de $I$ e restaurando a constante arbitrária, obtemos:
 
 $$I=\frac{e^x(\sin x+\cos x)}{2}+c$$
 
-This cyclic calculation works whenever repeated differentiation returns the original factors. After collecting the occurrences of the integral on one side, their total coefficient must be nonzero. If they cancel, the calculation gives an identity rather than an antiderivative.
+Esse cálculo cíclico funciona sempre que a derivação repetida retorna aos fatores originais. Depois de reunir as ocorrências da integral em um lado, seu coeficiente total deve ser não nulo. Se elas se cancelarem, o cálculo dá uma identidade em vez de uma primitiva.
 
-## Quadratic denominators
+## Denominadores quadráticos
 
-After polynomial division, a rational function with a quadratic denominator has a numerator of degree at most one. Write this numerator as a multiple of the derivative of the denominator plus a constant. The first part gives a logarithmic term. For the constant part, write the denominator as $ax^2+bx+c,$ where $a\neq0.$ Its discriminant $\Delta=b^2-4ac$ determines the antiderivative. Since multiplying the numerator and denominator by $-1$ does not change the fraction, we may assume $a>0.$ Distinct real roots give logarithms, a repeated root gives a reciprocal power, and a quadratic with no real roots gives an arctangent.
+Após a divisão de polinômios, uma função racional com denominador quadrático tem numerador de grau no máximo um. Escreva esse numerador como um múltiplo da derivada do denominador mais uma constante. A primeira parte dá um termo logarítmico. Para a parte constante, escreva o denominador como $ax^2+bx+c,$ onde $a\neq0.$ Seu discriminante $\Delta=b^2-4ac$ determina a primitiva. Como multiplicar o numerador e o denominador por $-1$ não altera a fração, podemos supor $a>0.$ Raízes reais distintas dão logaritmos, uma raiz dupla dá uma potência recíproca, e um quadrático sem raízes reais dá um arco-tangente.
 
-When $\Delta>0,$ the denominator has two distinct linear factors, and partial fraction decomposition gives two logarithmic terms. For the denominator $x^2-x-6=(x-3)(x+2),$ we have:
+Quando $\Delta>0,$ o denominador tem dois fatores lineares distintos, e a decomposição em frações parciais dá dois termos logarítmicos. Para o denominador $x^2-x-6=(x-3)(x+2),$ temos:
 
 $$\int \frac{x+5}{x^2-x-6} \ dx$$
 
@@ -526,11 +526,11 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{8}{5}\ln|x-3|-\frac{3}{5}\ln|x+2|+c.$
+A primitiva é $\frac{8}{5}\ln|x-3|-\frac{3}{5}\ln|x+2|+c.$
 
 - - -
 
-When $\Delta=0,$ the denominator has the form $a(x-x_0)^2.$ The substitution $u=x-x_0$ separates the fraction into a term $\alpha/u$ and a term $\beta/u^2.$ For the denominator $(x+3)^2,$ set $u=x+3:$
+Quando $\Delta=0,$ o denominador tem a forma $a(x-x_0)^2.$ A substituição $u=x-x_0$ separa a fração em um termo $\alpha/u$ e um termo $\beta/u^2.$ Para o denominador $(x+3)^2,$ faça $u=x+3:$
 
 $$\int \frac{2x+5}{x^2+6x+9} \ dx$$
 
@@ -545,11 +545,11 @@ $$
 \end{align}
 $$
 
-The two terms give $2\ln|x+3|+\frac{1}{x+3}+c.$
+Os dois termos dão $2\ln|x+3|+\frac{1}{x+3}+c.$
 
 - - -
 
-When $\Delta<0,$ the denominator has no real linear factors. Completing the square gives a positive multiple of a square plus a positive constant, whose reciprocal has an arctangent as an antiderivative. For $x^2+4x+13,$ the completed square is $(x+2)^2+9:$
+Quando $\Delta<0,$ o denominador não tem fatores lineares reais. Completar o quadrado dá um múltiplo positivo de um quadrado mais uma constante positiva, cujo recíproco tem um arco-tangente como primitiva. Para $x^2+4x+13,$ o quadrado completado é $(x+2)^2+9:$
 
 $$\int \frac{dx}{x^2+4x+13}$$
 
@@ -562,11 +562,11 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{1}{3}\arctan\frac{x+2}{3}+c.$
+A primitiva é $\frac{1}{3}\arctan\frac{x+2}{3}+c.$
 
 - - -
 
-For a first-degree numerator, decompose it into a multiple of the derivative of the denominator and a constant. For the denominator $x^2+2x+5,$ write $x=\frac{1}{2}(2x+2)-1:$
+Para um numerador de primeiro grau, decomponha-o em um múltiplo da derivada do denominador e uma constante. Para o denominador $x^2+2x+5,$ escreva $x=\frac{1}{2}(2x+2)-1:$
 
 $$\int \frac{x}{x^2+2x+5} \ dx$$
 
@@ -579,13 +579,13 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\frac{1}{2}\ln(x^2+2x+5)-\frac{1}{2}\arctan\frac{x+1}{2}+c.$
+A primitiva é $\frac{1}{2}\ln(x^2+2x+5)-\frac{1}{2}\arctan\frac{x+1}{2}+c.$
 
-> The logarithm has no absolute value because a quadratic with $\Delta<0$ and positive leading coefficient is positive for every real $x.$ The same decomposition applies to any first-degree numerator. Matching the leading term determines the coefficient of the logarithm, and the remaining numerator is constant.
+> O logaritmo não tem valor absoluto porque um quadrático com $\Delta<0$ e coeficiente líder positivo é positivo para todo $x$ real. A mesma decomposição se aplica a qualquer numerador de primeiro grau. Igualar o termo líder determina o coeficiente do logaritmo, e o numerador restante é constante.
 
 - - -
 
-After completing the square, a quadratic under a square root reduces to one of the following forms:
+Depois de completar o quadrado, um quadrático sob uma raiz quadrada se reduz a uma das seguintes formas:
 
 $$
 \begin{align}
@@ -594,9 +594,9 @@ $$
 \end{align}
 $$
 
-The formulas hold on each interval where their integrands are defined.
+As fórmulas valem em cada intervalo onde seus integrandos estão definidos.
 
-For $5-4x-x^2=9-(x+2)^2,$ the first formula applies:
+Para $5-4x-x^2=9-(x+2)^2,$ a primeira fórmula se aplica:
 
 $$\int \frac{dx}{\sqrt{5-4x-x^2}}$$
 
@@ -607,15 +607,15 @@ $$
 \end{align}
 $$
 
-The antiderivative is $\arcsin\frac{x+2}{3}+c.$
+A primitiva é $\arcsin\frac{x+2}{3}+c.$
 
-> A first-degree numerator over such a radical has the same decomposition. A multiple of the derivative of the radicand $g(x)$ gives a term $\int [g(x)]^{-1/2}g'(x) \ dx,$ while the remaining numerator is constant. If this decomposition is insufficient, trigonometric substitution is a systematic method.
+> Um numerador de primeiro grau sobre tal radical tem a mesma decomposição. Um múltiplo da derivada do radicando $g(x)$ dá um termo $\int [g(x)]^{-1/2}g'(x) \ dx,$ enquanto o numerador restante é constante. Se essa decomposição for insuficiente, a substituição trigonométrica é um método sistemático.
 
-## Algebraic and trigonometric reductions
+## Reduções algébricas e trigonométricas
 
-The remaining examples require an algebraic or trigonometric rewriting before a standard antiderivative appears.
+Os exemplos restantes exigem uma reescrita algébrica ou trigonométrica antes que uma primitiva padrão apareça.
 
-If the numerator of a rational integrand has degree at least that of the denominator, polynomial division gives a polynomial and a proper fraction. Here, adding and subtracting 1 performs the division directly:
+Se o numerador de um integrando racional tem grau pelo menos igual ao do denominador, a divisão de polinômios dá um polinômio e uma fração própria. Aqui, somar e subtrair 1 realiza a divisão diretamente:
 
 $$\int \frac{x^2}{x^2+1} \ dx$$
 
@@ -627,11 +627,11 @@ $$
 \end{align}
 $$
 
-The decomposition gives the antiderivative $x-\arctan x+c.$
+A decomposição dá a primitiva $x-\arctan x+c.$
 
 - - -
 
-Multiplying the numerator and denominator by a conjugate produces an expression that the Pythagorean identity may simplify. For the denominator $1+\sin x,$ use the conjugate $1-\sin x:$
+Multiplicar o numerador e o denominador por um conjugado produz uma expressão que a identidade pitagórica pode simplificar. Para o denominador $1+\sin x,$ use o conjugado $1-\sin x:$
 
 $$\int \frac{dx}{1+\sin x}$$
 
@@ -646,17 +646,17 @@ $$
 \end{align}
 $$
 
-The antiderivative is $-\frac{\cos x}{1+\sin x}+c$ on each interval where the integrand is defined. The intermediate rewriting assumes $\cos x\neq 0,$ but the final expression extends across the points where $\sin x=1.$
+A primitiva é $-\frac{\cos x}{1+\sin x}+c$ em cada intervalo onde o integrando está definido. A reescrita intermediária supõe $\cos x\neq 0,$ mas a expressão final se estende pelos pontos onde $\sin x=1.$
 
-> The first integral in the fourth line is $\tan x.$ The second uses the composite power rule with $f(x)=\cos x$ and $n=-2,$ since $\int (\cos x)^{-2}\sin x \ dx=-\int (\cos x)^{-2}(\cos x)' \ dx=(\cos x)^{-1}.$ For $\sec x,$ multiply the numerator and denominator by $\sec x+\tan x$ to obtain $\int \sec x \ dx=\ln|\sec x+\tan x|+c.$
+> A primeira integral na quarta linha é $\tan x.$ A segunda usa a regra da potência composta com $f(x)=\cos x$ e $n=-2,$ pois $\int (\cos x)^{-2}\sin x \ dx=-\int (\cos x)^{-2}(\cos x)' \ dx=(\cos x)^{-1}.$ Para $\sec x,$ multiplique o numerador e o denominador por $\sec x+\tan x$ para obter $\int \sec x \ dx=\ln|\sec x+\tan x|+c.$
 
 - - -
 
-A conjugate also removes a sum or difference of radicals from a denominator. The product of the following denominator and its conjugate is equal to $1:$
+Um conjugado também remove uma soma ou diferença de radicais de um denominador. O produto do denominador a seguir e seu conjugado é igual a $1:$
 
 $$\left(\sqrt{x+1}+\sqrt{x}\right)\left(\sqrt{x+1}-\sqrt{x}\right)=1$$
 
-Therefore multiplication by the conjugate removes the denominator:
+Portanto, a multiplicação pelo conjugado remove o denominador:
 
 $$
 \begin{align}
@@ -665,11 +665,11 @@ $$
 \end{align}
 $$
 
-The formula holds for $x\geq0,$ which is the real domain of the integrand.
+A fórmula vale para $x\geq0,$ que é o domínio real do integrando.
 
 - - -
 
-For an odd power of sine or cosine, separate one factor and rewrite the remaining even power with $\sin^2 x+\cos^2 x=1.$ For $\sin^3 x,$ this gives:
+Para uma potência ímpar de seno ou cosseno, separe um fator e reescreva a potência par restante com $\sin^2 x+\cos^2 x=1.$ Para $\sin^3 x,$ isso dá:
 
 $$\int \sin^3 x \ dx$$
 
@@ -681,9 +681,9 @@ $$
 \end{align}
 $$
 
-The antiderivative is $-\cos x+\frac{\cos^3 x}{3}+c.$
+A primitiva é $-\cos x+\frac{\cos^3 x}{3}+c.$
 
-The product-to-sum identities convert products of sines and cosines with different angles into sums. Applying $\sin(\alpha)\cos(\beta)=\frac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)]$ to $\sin 3x\cos x$ gives:
+As identidades de produto para soma convertem produtos de senos e cossenos com ângulos diferentes em somas. Aplicando $\sin(\alpha)\cos(\beta)=\frac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)]$ a $\sin 3x\cos x$ obtemos:
 
 $$\int \sin 3x \cos x \ dx$$
 
@@ -694,11 +694,11 @@ $$
 \end{align}
 $$
 
-The two resulting sine integrals give $-\frac{\cos 4x}{8}-\frac{\cos 2x}{4}+c.$
+As duas integrais de seno resultantes dão $-\frac{\cos 4x}{8}-\frac{\cos 2x}{4}+c.$
 
 - - -
 
-For even powers of a single sine or cosine, the Pythagorean identity does not lower the exponent. The power-reduction formula $\cos^2 x=\frac{1+\cos 2x}{2}$ gives:
+Para potências pares de um único seno ou cosseno, a identidade pitagórica não diminui o expoente. A fórmula de redução de potência $\cos^2 x=\frac{1+\cos 2x}{2}$ dá:
 
 $$
 \begin{align}
@@ -707,9 +707,9 @@ $$
 \end{align}
 $$
 
-Thus $\int \cos^2 x \ dx=\frac{x}{2}+\frac{\sin 2x}{4}+c.$
+Assim, $\int \cos^2 x \ dx=\frac{x}{2}+\frac{\sin 2x}{4}+c.$
 
-The power-reduction identity above treats the square directly. For an arbitrary integer exponent $n\geq2,$ integration by parts gives the reduction formulas:
+A identidade de redução de potência acima trata o quadrado diretamente. Para um expoente inteiro arbitrário $n\geq2,$ a integração por partes dá as fórmulas de redução:
 
 $$
 \begin{align}
@@ -718,11 +718,11 @@ $$
 \end{align}
 $$
 
-Each recurrence lowers the exponent by two. It ends with the integral of 1 when $n$ is even and with the integral of $\sin x$ or $\cos x$ when $n$ is odd.
+Cada recorrência diminui o expoente em duas unidades. Ela termina com a integral de 1 quando $n$ é par e com a integral de $\sin x$ ou $\cos x$ quando $n$ é ímpar.
 
 - - -
 
-For products $\tan^m x\sec^n x,$ where $m$ and $n$ are nonnegative integers, the parity of the exponents determines the substitution. If $n$ is even and positive, reserve one factor $\sec^2 x \ dx,$ rewrite the remaining secant powers through $\sec^2x=1+\tan^2x,$ and set $u=\tan x.$ If $m$ is odd and $n$ is positive, reserve $\sec x\tan x \ dx,$ rewrite the remaining tangent powers through $\tan^2x=\sec^2x-1,$ and set $u=\sec x.$ For example:
+Para produtos $\tan^m x\sec^n x,$ onde $m$ e $n$ são inteiros não negativos, a paridade dos expoentes determina a substituição. Se $n$ é par e positivo, reserve um fator $\sec^2 x \ dx,$ reescreva as potências restantes da secante por meio de $\sec^2x=1+\tan^2x,$ e faça $u=\tan x.$ Se $m$ é ímpar e $n$ é positivo, reserve $\sec x\tan x \ dx,$ reescreva as potências restantes da tangente por meio de $\tan^2x=\sec^2x-1,$ e faça $u=\sec x.$ Por exemplo:
 
 $$
 \begin{align}
@@ -732,15 +732,15 @@ $$
 \end{align}
 $$
 
-The corresponding rules for powers of cotangent and cosecant follow from $\csc^2x=1+\cot^2x,$ $(\cot x)'=-\csc^2x,$ and $(\csc x)'=-\csc x\cot x.$
+As regras correspondentes para potências de cotangente e cossecante decorrem de $\csc^2x=1+\cot^2x,$ $(\cot x)'=-\csc^2x,$ e $(\csc x)'=-\csc x\cot x.$
 
 - - -
 
-Since $(e^xf(x))'=e^x[f(x)+f'(x)],$ the product rule gives:
+Como $(e^xf(x))'=e^x[f(x)+f'(x)],$ a regra do produto dá:
 
 $$\int e^x[f(x) + f'(x)] \ dx = e^x f(x) + c$$
 
-With $f(x)=\ln x,$ the identity becomes:
+Com $f(x)=\ln x,$ a identidade se torna:
 
 $$\int e^x\left(\ln x + \frac{1}{x}\right) \ dx$$
 
@@ -752,33 +752,33 @@ $$
 \end{align}
 $$
 
-The antiderivative is $e^x\ln x+c.$
+A primitiva é $e^x\ln x+c.$
 
-When the integrand is $e^{ax}P(x),$ with $a\neq0$ and $P$ a nonzero polynomial, its antiderivative has the form $e^{ax}Q(x),$ where $Q$ has the same degree as $P.$ The derivative of this expression is:
+Quando o integrando é $e^{ax}P(x),$ com $a\neq0$ e $P$ um polinômio não nulo, sua primitiva tem a forma $e^{ax}Q(x),$ onde $Q$ tem o mesmo grau que $P.$ A derivada dessa expressão é:
 
 $$\left(e^{ax}Q(x)\right)'=e^{ax}\left[Q'(x)+aQ(x)\right]$$
 
-The coefficients of $Q$ are therefore determined by the polynomial equation $Q'+aQ=P.$ Consider the integral:
+Os coeficientes de $Q$ são, portanto, determinados pela equação polinomial $Q'+aQ=P.$ Considere a integral:
 
 $$\int e^x(x^2+1) \ dx$$
 
-Set $Q(x)=Ax^2+Bx+C.$ Its derivative gives:
+Faça $Q(x)=Ax^2+Bx+C.$ Sua derivada dá:
 
 $$Q+Q'=Ax^2+(B+2A)x+(C+B)$$
 
-Comparison with $x^2+1$ gives $A=1,$ $B=-2$ and $C=3.$ The antiderivative is:
+A comparação com $x^2+1$ dá $A=1,$ $B=-2$ e $C=3.$ A primitiva é:
 
 $$\int e^x(x^2+1) \ dx=e^x(x^2-2x+3)+c$$
 
-This coefficient method gives the same result as repeated integration by parts without writing the intermediate integrals.
+Esse método dos coeficientes dá o mesmo resultado que a integração por partes repetida, sem escrever as integrais intermediárias.
 
-The quotient rule gives the analogous identity:
+A regra do quociente dá a identidade análoga:
 
 $$\int \frac{f'(x)g(x)-f(x)g'(x)}{[g(x)]^2} \ dx=\frac{f(x)}{g(x)}+c$$
 
 - - -
 
-For an integrand containing an absolute value, its zeros divide the interval into parts on which the sign is fixed. The piecewise definition then allows the absolute value to be removed separately on each part. For example, $|x-1|=1-x$ when $x\leq1$ and $|x-1|=x-1$ when $x\geq1,$ so:
+Para um integrando contendo um valor absoluto, seus zeros dividem o intervalo em partes nas quais o sinal é fixo. A definição por partes permite então remover o valor absoluto separadamente em cada parte. Por exemplo, $|x-1|=1-x$ quando $x\leq1$ e $|x-1|=x-1$ quando $x\geq1,$ então:
 
 $$
 \begin{align}
@@ -788,19 +788,19 @@ $$
 \end{align}
 $$
 
-The splitting points are the zeros of the expressions inside the absolute values; with several factors, all such zeros must be ordered before the integral is divided.
+Os pontos de divisão são os zeros das expressões dentro dos valores absolutos; com vários fatores, todos esses zeros devem ser ordenados antes que a integral seja dividida.
 
 - - -
 
-For definite integrals, symmetry may determine the value without an antiderivative. An odd function has integral zero over an interval symmetric about the origin. For example:
+Para integrais definidas, a simetria pode determinar o valor sem uma primitiva. Uma função ímpar tem integral zero em um intervalo simétrico em relação à origem. Por exemplo:
 
 $$\int_{-1}^{1} \frac{x^3\cos x}{1+x^2} \ dx = 0$$
 
-The numerator is odd and the denominator is even, so the integrand is odd. For an even integrand, the integral over $[-1,1]$ is twice the integral over $[0,1].$
+O numerador é ímpar e o denominador é par, então o integrando é ímpar. Para um integrando par, a integral em $[-1,1]$ é o dobro da integral em $[0,1].$
 
 - - -
 
-For an integrable function $f$ on $[a,b],$ the substitution $x=a+b-t$ reverses the endpoints and gives, after renaming the integration variable:
+Para uma função integrável $f$ em $[a,b],$ a substituição $x=a+b-t$ inverte os extremos e dá, após renomear a variável de integração:
 
 $$
 \begin{align}
@@ -809,11 +809,11 @@ $$
 \end{align}
 $$
 
-The average in the second line is useful when the two terms simplify after they are added. For example, define the integral:
+A média na segunda linha é útil quando os dois termos se simplificam depois de somados. Por exemplo, defina a integral:
 
 $$I=\int_0^1\frac{x}{x^2+(1-x)^2} \ dx$$
 
-Reflection about $x=1/2$ replaces the numerator $x$ by $1-x$ and leaves the denominator unchanged. Adding the two forms gives:
+A reflexão em torno de $x=1/2$ substitui o numerador $x$ por $1-x$ e deixa o denominador inalterado. Somar as duas formas dá:
 
 $$
 \begin{align}
@@ -823,19 +823,19 @@ $$
 \end{align}
 $$
 
-Therefore $I=\pi/4.$
+Portanto, $I=\pi/4.$
 
 - - -
 
-For an improper integral on $(0,+\infty),$ the reciprocal substitution $x=1/t$ has $dx=-dt/t^2$ and reverses the endpoints. Restoring their order gives, whenever the integrals converge:
+Para uma integral imprópria em $(0,+\infty),$ a substituição recíproca $x=1/t$ tem $dx=-dt/t^2$ e inverte os extremos. Restaurando sua ordem, obtemos, sempre que as integrais convergem:
 
 $$\int_0^{+\infty}f(x) \ dx=\int_0^{+\infty}\frac{f(1/x)}{x^2} \ dx$$
 
-The identity is useful when $f(1/x)/x^2$ is equal to $f(x)$ or $-f(x),$ or when the sum of the two expressions is simpler. Consider the absolutely convergent integral:
+A identidade é útil quando $f(1/x)/x^2$ é igual a $f(x)$ ou $-f(x),$ ou quando a soma das duas expressões é mais simples. Considere a integral absolutamente convergente:
 
 $$I=\int_0^{+\infty}\frac{\ln x}{1+x^2} \ dx$$
 
-The reciprocal substitution gives:
+A substituição recíproca dá:
 
 $$
 \begin{align}
@@ -845,56 +845,56 @@ I &= \int_0^{+\infty}\frac{\ln(1/x)}{1+1/x^2}\frac{dx}{x^2} \\[6pt]
 \end{align}
 $$
 
-The integral is absolutely convergent, so $I=-I$ implies $I=0.$
+A integral é absolutamente convergente, então $I=-I$ implica $I=0.$
 
 - - -
 
-Symmetry can also compare a pair of definite integrals. If the integrals are equal and their sum is elementary, each one is half of the sum. The substitution $x=t+\frac{\pi}{2}$ and periodicity give:
+A simetria também pode comparar um par de integrais definidas. Se as integrais são iguais e sua soma é elementar, cada uma é metade da soma. A substituição $x=t+\frac{\pi}{2}$ e a periodicidade dão:
 
 $$\int_{0}^{2\pi} \sin^2 x \ dx = \int_{0}^{2\pi} \cos^2 x \ dx$$
 
-Their sum is determined by the Pythagorean identity:
+Sua soma é determinada pela identidade pitagórica:
 
 $$\int_{0}^{2\pi} \left(\sin^2 x + \cos^2 x\right) \ dx = \int_{0}^{2\pi} dx = 2\pi$$
 
-The two equal integrals have sum $2\pi,$ so each is equal to $\pi.$ On an interval where the two integrals are not equal, the power-reduction formula gives their values separately.
+As duas integrais iguais têm soma $2\pi,$ então cada uma é igual a $\pi.$ Em um intervalo onde as duas integrais não são iguais, a fórmula de redução de potência dá seus valores separadamente.
 
-## Choosing an integration method
+## Escolhendo um método de integração
 
-For an unfamiliar integrand, work through these checks in order. If the integrand already matches one of the later cases, start with that case.
+Para um integrando desconhecido, percorra estas verificações em ordem. Se o integrando já corresponde a um dos casos posteriores, comece por esse caso.
 
-+ Simplify the integrand. Expand products and squares when this exposes standard terms, divide polynomials, split fractions, apply trigonometric identities, write radicals as powers, and use a conjugate when it removes a radical or simplifies a denominator. For an absolute value, split the interval at every point where its argument changes sign.
-+ Check the table. If the integrand is a table entry, possibly with a linear argument $\alpha x+\beta$ and $\alpha\neq0,$ write the answer directly and divide by $\alpha.$
-+ Look for an inner function together with its derivative. The composite forms include a power of $f$ times $f',$ a quotient $f'/f,$ and the exponential and trigonometric analogues. Linearity supplies a missing constant factor.
-+ Try a substitution. Common choices are the argument of a composition, the expression under a radical and the denominator of a fraction. The resulting integral should be entirely in the new variable and simpler than the original one.
-+ For a rational integrand, divide if the numerator has degree at least that of the denominator. With a quadratic denominator, compute $\Delta$ and follow the corresponding case; with a denominator of higher degree, factor it and apply partial fraction decomposition.
-+ For powers of sine and cosine, use parity first and a reduction formula when the exponent remains high. For products of tangent and secant, reserve $\sec^2x \ dx$ when the secant exponent is even or $\sec x\tan x \ dx$ when the tangent exponent is odd and a secant factor is present.
-+ For a product of factors from different families, apply integration by parts with $u$ chosen by the LIATE heuristic. Use the tabular form when a polynomial is differentiated repeatedly. If the original integral returns, collect its occurrences and solve the resulting linear equation.
-+ For a single factor such as $\ln x$ or an inverse trigonometric function, use integration by parts with $dv=dx.$
-+ For an integrand $e^{ax}P(x)$ with $a\neq0$ and $P$ a nonzero polynomial, seek an antiderivative $e^{ax}Q(x)$ of the same polynomial degree and determine the coefficients from $Q'+aQ=P.$
-+ For radicals of the form $\sqrt{a^2-x^2},$ $\sqrt{a^2+x^2}$ or $\sqrt{x^2-a^2},$ use trigonometric substitution. For the other families in the table of rationalising substitutions, use the corresponding substitution and integrate the resulting rational function.
-+ For a definite integral, test parity, reflection about the midpoint and periodicity before finding an antiderivative. On $(0,+\infty),$ also test the reciprocal substitution $x=1/t.$
-+ Differentiate the result. This check detects sign errors, incorrect coefficients and misapplied rules.
++ Simplifique o integrando. Expanda produtos e quadrados quando isso revelar termos padrão, divida polinômios, separe frações, aplique identidades trigonométricas, escreva radicais como potências, e use um conjugado quando ele remover um radical ou simplificar um denominador. Para um valor absoluto, divida o intervalo em cada ponto onde seu argumento muda de sinal.
++ Verifique a tabela. Se o integrando é uma entrada da tabela, possivelmente com um argumento linear $\alpha x+\beta$ e $\alpha\neq0,$ escreva a resposta diretamente e divida por $\alpha.$
++ Procure uma função interna junto com sua derivada. As formas compostas incluem uma potência de $f$ vezes $f',$ um quociente $f'/f,$ e os análogos exponenciais e trigonométricos. A linearidade fornece um fator constante que falta.
++ Tente uma substituição. Escolhas comuns são o argumento de uma composição, a expressão sob um radical e o denominador de uma fração. A integral resultante deve estar inteiramente na nova variável e ser mais simples que a original.
++ Para um integrando racional, divida se o numerador tem grau pelo menos igual ao do denominador. Com um denominador quadrático, calcule $\Delta$ e siga o caso correspondente; com um denominador de grau maior, fatore-o e aplique a decomposição em frações parciais.
++ Para potências de seno e cosseno, use a paridade primeiro e uma fórmula de redução quando o expoente permanecer alto. Para produtos de tangente e secante, reserve $\sec^2x \ dx$ quando o expoente da secante é par ou $\sec x\tan x \ dx$ quando o expoente da tangente é ímpar e um fator secante está presente.
++ Para um produto de fatores de famílias diferentes, aplique a integração por partes com $u$ escolhido pela heurística LIATE. Use a forma tabular quando um polinômio é derivado repetidamente. Se a integral original retornar, reúna suas ocorrências e resolva a equação linear resultante.
++ Para um único fator como $\ln x$ ou uma função trigonométrica inversa, use integração por partes com $dv=dx.$
++ Para um integrando $e^{ax}P(x)$ com $a\neq0$ e $P$ um polinômio não nulo, procure uma primitiva $e^{ax}Q(x)$ do mesmo grau polinomial e determine os coeficientes a partir de $Q'+aQ=P.$
++ Para radicais da forma $\sqrt{a^2-x^2},$ $\sqrt{a^2+x^2}$ ou $\sqrt{x^2-a^2},$ use substituição trigonométrica. Para as outras famílias na tabela de substituições racionalizantes, use a substituição correspondente e integre a função racional resultante.
++ Para uma integral definida, teste paridade, reflexão em torno do ponto médio e periodicidade antes de encontrar uma primitiva. Em $(0,+\infty),$ teste também a substituição recíproca $x=1/t.$
++ Derive o resultado. Essa verificação detecta erros de sinal, coeficientes incorretos e regras mal aplicadas.
 
-## Non-elementary antiderivatives
+## Primitivas não elementares
 
-An elementary function need not have an elementary antiderivative. In such a case, no finite expression formed from algebraic functions, exponentials, logarithms, trigonometric functions, inverse trigonometric functions and their compositions has the required derivative. Three standard examples are:
+Uma função elementar não precisa ter uma primitiva elementar. Nesse caso, nenhuma expressão finita formada por funções algébricas, exponenciais, logaritmos, funções trigonométricas, funções trigonométricas inversas e suas composições tem a derivada necessária. Três exemplos padrão são:
 
 $$\int e^{-x^2} \ dx \qquad \int \frac{\sin x}{x} \ dx \qquad \int \frac{dx}{\ln x}$$
 
-Each integrand is continuous on a suitable interval, so the Fundamental Theorem of Calculus defines an antiderivative as an integral function. The obstruction concerns an elementary closed form. Liouville's theorem on integration in finite terms characterises the possible form of such an antiderivative.
+Cada integrando é contínuo em um intervalo adequado, então o Teorema Fundamental do Cálculo define uma primitiva como função integral. O obstáculo diz respeito a uma forma fechada elementar. O teorema de Liouville sobre integração em termos finitos caracteriza a forma possível de tal primitiva.
 
-> Chebyshev's theorem gives a complete criterion for one family. The binomial differential $\int x^q(a+bx^r)^s \ dx,$ where $q,$ $r$ and $s$ are rational and $a,b,r\neq 0,$ has an elementary antiderivative if and only if at least one of $s,$ $\frac{q+1}{r}$ and $s+\frac{q+1}{r}$ is an integer. When one of these numbers is an integer, a substitution reduces the integral to a rational function. Otherwise, the antiderivative is not elementary.
+> O teorema de Chebyshev dá um critério completo para uma família. O diferencial binomial $\int x^q(a+bx^r)^s \ dx,$ onde $q,$ $r$ e $s$ são racionais e $a,b,r\neq 0,$ tem primitiva elementar se e somente se pelo menos um dos números $s,$ $\frac{q+1}{r}$ e $s+\frac{q+1}{r}$ for inteiro. Quando um desses números é inteiro, uma substituição reduz a integral a uma função racional. Caso contrário, a primitiva não é elementar.
 
 - - -
 
-Even without an elementary antiderivative, a definite integral may exist and have a computable value. Numerical integration gives an approximation, a power series may be integrated term by term, and an auxiliary parameter sometimes gives an exact value.
+Mesmo sem uma primitiva elementar, uma integral definida pode existir e ter um valor calculável. A integração numérica dá uma aproximação, uma série de potências pode ser integrada termo a termo, e um parâmetro auxiliar às vezes dá um valor exato.
 
-For the sine integral, multiply the integrand by $e^{-bx}$ and define the family:
+Para a integral do seno, multiplique o integrando por $e^{-bx}$ e defina a família:
 
 $$I(b) = \int_{0}^{+\infty} \frac{\sin x}{x}e^{-bx} \ dx \qquad b > 0$$
 
-The partial derivative in $b$ removes the factor $1/x,$ and the remaining integral is elementary:
+A derivada parcial em $b$ remove o fator $1/x,$ e a integral restante é elementar:
 
 $$
 \begin{align}
@@ -904,10 +904,10 @@ I'(b) &= \int_{0}^{+\infty} \frac{\partial}{\partial b}\left(\frac{\sin x}{x}e^{
 \end{align}
 $$
 
-Integration in $b$ gives $I(b)=-\arctan b+k.$ Since $|\sin x|\leq x$ on $(0,+\infty),$ the estimate $|I(b)|\leq\int_{0}^{+\infty}e^{-bx} \ dx=1/b$ holds. Hence $I(b)\to 0$ as $b\to+\infty,$ and $k=\frac{\pi}{2}.$ The limit as $b\to 0^+$ then gives:
+A integração em $b$ dá $I(b)=-\arctan b+k.$ Como $|\sin x|\leq x$ em $(0,+\infty),$ vale a estimativa $|I(b)|\leq\int_{0}^{+\infty}e^{-bx} \ dx=1/b.$ Logo $I(b)\to 0$ quando $b\to+\infty,$ e $k=\frac{\pi}{2}.$ O limite quando $b\to 0^+$ dá então:
 
 $$\int_{0}^{+\infty} \frac{\sin x}{x} \ dx = \lim_{b \to 0^+} \left(\frac{\pi}{2} - \arctan b\right) = \frac{\pi}{2}$$
 
-Both operations require justification. On every half-line $b\geq b_0>0,$ the derivative in $b$ is dominated by the integrable function $e^{-b_0x}.$ For the limit $b\to 0^+,$ dominated convergence applies on every finite interval. On the remaining tail, Dirichlet's estimate is uniform for $b\geq 0,$ which gives continuity at $b=0.$ The integral at $b=0$ is only conditionally convergent.
+Ambas as operações exigem justificativa. Em cada semirreta $b\geq b_0>0,$ a derivada em $b$ é dominada pela função integrável $e^{-b_0x}.$ Para o limite $b\to 0^+,$ a convergência dominada se aplica em cada intervalo finito. Na cauda restante, a estimativa de Dirichlet é uniforme para $b\geq 0,$ o que dá continuidade em $b=0.$ A integral em $b=0$ é apenas condicionalmente convergente.
 
-The factor $e^{-bx}$ works because differentiation in $b$ removes $1/x,$ while exponential decay controls the improper integral for $b>0.$ A parameter method requires a family whose derivative is simpler than the original integrand, so it is less systematic than the preceding strategies.
+O fator $e^{-bx}$ funciona porque a derivação em $b$ remove $1/x,$ enquanto o decaimento exponencial controla a integral imprópria para $b>0.$ Um método de parâmetro exige uma família cuja derivada seja mais simples que o integrando original, então ele é menos sistemático que as estratégias anteriores.

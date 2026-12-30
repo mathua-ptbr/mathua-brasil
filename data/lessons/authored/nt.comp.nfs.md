@@ -1,21 +1,21 @@
-# The number field sieve
+# O crivo do corpo de números
 
-The number field sieve is the fastest known classical factorisation method for large numbers. It replaces the quadratic polynomial with a number field.
+O crivo do corpo de números é o método de fatoração clássico mais rápido conhecido para números grandes. Ele substitui o polinômio quadrático por um corpo de números.
 
-## The idea
+## A ideia
 
-Two polynomials with a common root modulo n produce pairs of smooth values in two different rings. The pairs combine into a congruence of squares.
+Dois polinômios com uma raiz comum módulo n produzem pares de valores suaves em dois anéis diferentes. Os pares se combinam em uma congruência de quadrados.
 
-## The complexity
+## A complexidade
 
-The heuristic running time is exponential in the cube root of the logarithm times a power of the log log. The constant is the cube root of sixty-four ninths.
+O tempo de execução heurístico é exponencial na raiz cúbica do logaritmo vezes uma potência do log log. A constante é a raiz cúbica de sessenta e quatro nonos.
 
-## The record
+## O recorde
 
-The method set the records for factoring RSA challenge numbers. Its subexponential growth is why RSA key sizes grew with computing power.
+O método estabeleceu os recordes de fatoração dos números desafio RSA. Seu crescimento subexponencial é a razão pela qual os tamanhos das chaves RSA cresceram com o poder computacional.
 
-To check your understanding, choose two polynomials, state the exponent and name a record.
+Para verificar sua compreensão, escolha dois polinômios, indique o expoente e nomeie um recorde.
 
-The number field sieve is the quadratic sieve lifted into a number field, and the lift buys a cube root in the exponent.
+O crivo do corpo de números é o crivo quadrático elevado a um corpo de números, e essa elevação rende uma raiz cúbica no expoente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,39 +1,39 @@
-# The Ratio Test
+# O Teste da Razão
 
-## The test
+## O teste
 
-For \(\sum a_{n}\) with \(a_{n} \neq 0\), compute
+Para \(\sum a_{n}\) com \(a_{n} \neq 0\), calcule
 
 \[L = \lim_{n\to\infty}\left|\frac{a_{n+1}}{a_{n}}\right|\]
 
-Then \(L < 1\) forces absolute convergence, \(L > 1\) (including \(\infty\)) forces divergence, and \(L = 1\) is inconclusive, the test says nothing and a comparison, integral, or root test is needed.
+Então \(L < 1\) força convergência absoluta, \(L > 1\) (incluindo \(\infty\)) força divergência, e \(L = 1\) é inconclusivo, o teste não diz nada e é necessário um teste de comparação, da integral ou da raiz.
 
-The ratio is the asymptotic growth factor of the terms. If \(|a_{n+1}|/|a_{n}|\) settles below some \(q < 1\), every term is eventually smaller than \(q\) times the one before it, so the tail is dominated by a geometric series \(q^{N}(1 + q + q^{2} + \cdots)\). That comparison is the proof: \(L<1\) means the terms decay geometrically, and geometric decay is what absolute convergence is.
+A razão é o fator de crescimento assintótico dos termos. Se \(|a_{n+1}|/|a_{n}|\) se estabiliza abaixo de algum \(q < 1\), cada termo é eventualmente menor que \(q\) vezes o anterior, então a cauda é dominada por uma série geométrica \(q^{N}(1 + q + q^{2} + \cdots)\). Essa comparação é a prova: \(L<1\) significa que os termos decaem geometricamente, e decaimento geométrico é o que a convergência absoluta é.
 
-The other direction is not a comparison but a term test. If \(L>1\), the ratio is eventually above 1, so the magnitudes increase and cannot tend to zero; a series whose terms do not tend to zero diverges. At \(L=\infty\) the same argument holds with no strengthening needed.
+A outra direção não é uma comparação, mas um teste do termo geral. Se \(L>1\), a razão é eventualmente maior que 1, então os módulos aumentam e não podem tender a zero; uma série cujos termos não tendem a zero diverge. Em \(L=\infty\) o mesmo argumento vale sem necessidade de reforço.
 
-## Worked examples
+## Exemplos resolvidos
 
-For \(\sum 1/n!\): \(|a_{n+1}/a_{n}| = 1/(n+1) \to 0 < 1\), so the series converges. For \(\sum n!/n^{n}\): the ratio tends to \(1/e < 1\), so it converges too.
+Para \(\sum 1/n!\): \(|a_{n+1}/a_{n}| = 1/(n+1) \to 0 < 1\), então a série converge. Para \(\sum n!/n^{n}\): a razão tende a \(1/e < 1\), então também converge.
 
-The second ratio is worth writing out, because the algebra is the whole method. With \(a_{n} = n!/n^{n}\),
+Vale a pena escrever a segunda razão, porque a álgebra é o método inteiro. Com \(a_{n} = n!/n^{n}\),
 
 \[\frac{a_{n+1}}{a_{n}} = \frac{(n+1)!}{(n+1)^{n+1}}\cdot\frac{n^{n}}{n!} = \frac{n^{n}}{(n+1)^{n}} = \left(\frac{n}{n+1}\right)^{n} = \frac{1}{(1+1/n)^{n}} \to \frac{1}{e}.\]
 
-The limit is not obvious until the \(n^{n}/(n+1)^{n}\) step, which is the reason factorials and powers are the test's natural subjects: the ratio cancels almost everything.
+O limite não é óbvio até o passo \(n^{n}/(n+1)^{n}\), que é a razão pela qual fatoriais e potências são os sujeitos naturais do teste: a razão cancela quase tudo.
 
-A ratio above 1 looks like the same computation. For \(\sum n!/2^{n}\) the ratio is \((n+1)/2 \to \infty\), so the terms grow and the series diverges. For \(\sum 2^{n}/n!\) the ratio is \(2/(n+1) \to 0\), so it converges, which is the same pair of terms with the fraction inverted.
+Uma razão maior que 1 se parece com o mesmo cálculo. Para \(\sum n!/2^{n}\) a razão é \((n+1)/2 \to \infty\), então os termos crescem e a série diverge. Para \(\sum 2^{n}/n!\) a razão é \(2/(n+1) \to 0\), então converge, que é o mesmo par de termos com a fração invertida.
 
-The test is useless for a \(p\)-series. With \(a_{n} = 1/n^{p}\),
+O teste é inútil para uma \(p\)-série. Com \(a_{n} = 1/n^{p}\),
 
 \[\frac{a_{n+1}}{a_{n}} = \left(\frac{n}{n+1}\right)^{p} = \left(1+\frac{1}{n}\right)^{-p} \to 1,\]
 
-so every \(p\) gives \(L=1\) and the test cannot separate the harmonic series from \(\sum 1/n^{2}\). The same collapse happens for any rational function of \(n\), because the ratio of two polynomials of the same degree tends to 1.
+então todo \(p\) dá \(L=1\) e o teste não consegue separar a série harmônica de \(\sum 1/n^{2}\). O mesmo colapso acontece para qualquer função racional de \(n\), porque a razão de dois polinômios de mesmo grau tende a 1.
 
-## When it is inconclusive
+## Quando é inconclusivo
 
-The case \(L=1\) is not a gap in the proof but a statement about the borderline: growth factors that tend to 1 are exactly the ones a geometric comparison cannot resolve, so the answer depends on how fast the approach to 1 happens. That is why the \(p\)-series sits on the line, converging for \(p>1\) and diverging for \(p\le1\).
+O caso \(L=1\) não é uma lacuna na prova, mas uma afirmação sobre a fronteira: fatores de crescimento que tendem a 1 são exatamente os que uma comparação geométrica não consegue resolver, então a resposta depende de quão rápido ocorre a aproximação a 1. É por isso que a \(p\)-série fica na linha, convergindo para \(p>1\) e divergindo para \(p\le1\).
 
-The root test resolves some of the same cases and sometimes reports where the ratio cannot: with \(L' = \limsup |a_{n}|^{1/n}\), the conclusions \(L'<1\) and \(L'>1\) are the same as the ratio's, but the limit superior exists more often. For series whose terms contain \(n\)-th powers, the root is the shorter computation, because \(|a_{n}|^{1/n}\) removes the power while the ratio keeps it.
+O teste da raiz resolve alguns dos mesmos casos e às vezes informa onde a razão não consegue: com \(L' = \limsup |a_{n}|^{1/n}\), as conclusões \(L'<1\) e \(L'>1\) são as mesmas da razão, mas o limite superior existe com mais frequência. Para séries cujos termos contêm potências \(n\)-ésimas, a raiz é o cálculo mais curto, porque \(|a_{n}|^{1/n}\) elimina a potência enquanto a razão a mantém.
 
-What is left after both is a genuinely borderline comparison. \(\sum 1/(n\log n)\) has ratio and root limit 1, and it diverges only because the integral test can see the logarithm; \(\sum 1/(n(\log n)^{2})\) converges for the same reason. No ratio can separate those two, which is the honest reading of \(L=1\): the test has told you that the terms decay, and nothing about how fast.
+O que resta depois de ambos é uma comparação genuinamente de fronteira. \(\sum 1/(n\log n)\) tem limite 1 tanto pela razão quanto pela raiz, e diverge apenas porque o teste da integral consegue enxergar o logaritmo; \(\sum 1/(n(\log n)^{2})\) converge pelo mesmo motivo. Nenhuma razão consegue separar esses dois, que é a leitura honesta de \(L=1\): o teste lhe disse que os termos decaem, e nada sobre quão rápido.

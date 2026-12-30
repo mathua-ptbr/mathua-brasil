@@ -1,29 +1,29 @@
 [
   {
-    "label": "The extra condition",
-    "section": "The extra condition",
+    "label": "A condição extra",
+    "section": "A condição extra",
     "subgoals": [
-      "State the limit at infinity",
-      "Relate it to damping",
-      "Compare with A-stability"
+      "Enunciar o limite no infinito",
+      "Relacioná-lo ao amortecimento",
+      "Comparar com a estabilidade A"
     ]
   },
   {
-    "label": "Backward Euler",
-    "section": "Backward Euler",
+    "label": "Euler implícito",
+    "section": "Euler implícito",
     "subgoals": [
-      "Write its stability function",
-      "Take the limit",
-      "Decide L-stability"
+      "Escrever sua função de estabilidade",
+      "Calcular o limite",
+      "Decidir sobre a estabilidade L"
     ]
   },
   {
-    "label": "Practical effect",
-    "section": "Practical effect",
+    "label": "Efeito prático",
+    "section": "Efeito prático",
     "subgoals": [
-      "Apply to a stiff mode",
-      "Look for alternation",
-      "Choose the damped method"
+      "Aplicar a um modo rígido",
+      "Procurar alternância",
+      "Escolher o método amortecido"
     ]
   }
 ]

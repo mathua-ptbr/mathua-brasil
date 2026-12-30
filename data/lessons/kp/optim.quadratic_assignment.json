@@ -1,29 +1,29 @@
 [
   {
-    "label": "The model",
-    "section": "The model",
+    "label": "O modelo",
+    "section": "O modelo",
     "subgoals": [
-      "Assign by a permutation",
-      "Couple facility pairs",
-      "Read a quadratic objective"
+      "Atribuir por uma permutação",
+      "Acoplar pares de instalações",
+      "Interpretar um objetivo quadrático"
     ]
   },
   {
-    "label": "Linearisation",
-    "section": "Linearisation",
+    "label": "Linearização",
+    "section": "Linearização",
     "subgoals": [
-      "Create pair variables",
-      "Linearise the products",
-      "Accept quartic growth"
+      "Criar variáveis de pares",
+      "Linearizar os produtos",
+      "Aceitar o crescimento quártico"
     ]
   },
   {
-    "label": "Why it is hard",
-    "section": "Why it is hard",
+    "label": "Por que é difícil",
+    "section": "Por que é difícil",
     "subgoals": [
-      "Contain the salesman",
-      "Contain partitioning",
-      "Lean on heuristics"
+      "Conter o caixeiro-viajante",
+      "Conter a partição",
+      "Apoiar-se em heurísticas"
     ]
   }
 ]

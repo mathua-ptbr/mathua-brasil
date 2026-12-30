@@ -1,45 +1,45 @@
-# Binary lifting and O(log n) lowest common ancestor
+# Binary lifting e ancestral comum mais baixo em O(log n)
 
-Storing 2^k-th ancestor pointers at each tree node computes lowest common ancestors and weighted tree-path aggregates in O(log n) time. This lesson develops Binary lifting and O(log n) lowest common ancestor by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Armazenar ponteiros para o 2^k-ésimo ancestral em cada nó da árvore calcula ancestrais comuns mais baixos e agregados ponderados de caminhos na árvore em tempo O(log n). Esta aula desenvolve Binary lifting e ancestral comum mais baixo em O(log n) fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Binary lifting and O(log n) lowest common ancestor: definitions and notation
+## Binary lifting e ancestral comum mais baixo em O(log n): definições e notação
 
-Storing 2^k-th ancestor pointers at each tree node computes lowest common ancestors and weighted tree-path aggregates in O(log n) time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Armazenar ponteiros para o 2^k-ésimo ancestral em cada nó da árvore calcula ancestrais comuns mais baixos e agregados ponderados de caminhos na árvore em tempo O(log n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Binary lifting and O(log n) lowest common ancestor: core result
+## Binary lifting e ancestral comum mais baixo em O(log n): resultado central
 
-The central claim for Binary lifting and O(log n) lowest common ancestor is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Storing 2^k-th ancestor pointers at each tree node computes lowest common ancestors and weighted tree-path aggregates in O(log n) time. The derivation below records the structural reason this works.
+A afirmação central para Binary lifting e ancestral comum mais baixo em O(log n) é verificada desmembrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Armazenar ponteiros para o 2^k-ésimo ancestral em cada nó da árvore calcula ancestrais comuns mais baixos e agregados ponderados de caminhos na árvore em tempo O(log n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Binary lifting and O(log n) lowest common ancestor: worked patterns
+## Binary lifting e ancestral comum mais baixo em O(log n): padrões resolvidos
 
-Practice for Binary lifting and O(log n) lowest common ancestor varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Binary lifting e ancestral comum mais baixo em O(log n) varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Binary lifting and O(log n) lowest common ancestor: Storing 2^k-th ancestor pointers at each tree node computes lowest common ancestors and weighted tree-path aggregates in O(log n) time.
+Binary lifting e ancestral comum mais baixo em O(log n): armazenar ponteiros para o 2^k-ésimo ancestral em cada nó da árvore calcula ancestrais comuns mais baixos e agregados ponderados de caminhos na árvore em tempo O(log n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Binary lifting and O(log n) lowest common ancestor, every finite instance satisfies the characterization summarized here: Storing 2^k-th ancestor pointers at each tree node computes lowest common ancestors and weighted tree-path aggregates in O(log n) time.
+Sob as definições de Binary lifting e ancestral comum mais baixo em O(log n), toda instância finita satisfaz a caracterização aqui resumida: armazenar ponteiros para o 2^k-ésimo ancestral em cada nó da árvore calcula ancestrais comuns mais baixos e agregados ponderados de caminhos na árvore em tempo O(log n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desmembre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite encoding for Binary lifting and O(log n) lowest common ancestor uses words of length 5 over an alphabet of 5 symbols. How many words are possible?
+Uma codificação finita para Binary lifting e ancestral comum mais baixo em O(log n) usa palavras de comprimento 5 sobre um alfabeto de 5 símbolos. Quantas palavras são possíveis?
 
-The answer is **3125**. Each of the 5 positions has 5 choices, giving 5 to the 5 = 3125 words.
+A resposta é **3125**. Cada uma das 5 posições tem 5 escolhas, o que dá 5 elevado a 5 = 3125 palavras.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Binary lifting and O(log n) lowest common ancestor drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Binary lifting e ancestral comum mais baixo em O(log n) remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Binary lifting and O(log n) lowest common ancestor is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Binary lifting e ancestral comum mais baixo em O(log n) é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Sparse tables and O(1) idempotent RMQ and Breadth-first and depth-first traversal.
+Esta aula se apoia em Tabelas esparsas e RMQ idempotente em O(1) e em Percurso em largura e em profundidade.

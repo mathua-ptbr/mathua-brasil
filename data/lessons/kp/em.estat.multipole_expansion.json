@@ -1,29 +1,29 @@
 [
   {
-    "label": "Electric dipole moment and axial far-field potential",
-    "section": "Electric dipole moment and axial far-field potential",
+    "label": "Momento de dipolo elétrico e potencial axial no campo distante",
+    "section": "Momento de dipolo elétrico e potencial axial no campo distante",
     "subgoals": [
-      "Compute electric dipole moment p = q d oriented from negative to positive charge",
-      "Evaluate the far-field dipole potential V = k_e p cos(theta) / r^2",
-      "Check when the dipole moment is independent of coordinate origin"
+      "Calcular o momento de dipolo elétrico p = q d orientado da carga negativa para a positiva",
+      "Calcular o potencial de dipolo no campo distante V = k_e p cos(theta) / r^2",
+      "Verificar quando o momento de dipolo é independente da origem do sistema de coordenadas"
     ]
   },
   {
-    "label": "Axial and equatorial dipole electric field magnitudes",
-    "section": "Axial and equatorial dipole electric field magnitudes",
+    "label": "Módulos do campo elétrico de dipolo axial e equatorial",
+    "section": "Módulos do campo elétrico dipolar axial e equatorial",
     "subgoals": [
-      "Evaluate the axial dipole field 2 k_e p / r^3 and equatorial field k_e p / r^3",
-      "Distinguish the 1/r^3 dipole field decay from the 1/r^2 point-charge decay",
-      "Determine field orientation along the axis versus the equatorial bisector"
+      "Calcular o campo de dipolo axial 2 k_e p / r^3 e o campo equatorial k_e p / r^3",
+      "Distinguir o decaimento do campo de dipolo em 1/r^3 do decaimento em 1/r^2 de uma carga puntiforme",
+      "Determinar a orientação do campo ao longo do eixo em comparação com a mediatriz equatorial"
     ]
   },
   {
-    "label": "Torque and potential energy of a dipole in a uniform field",
-    "section": "Torque and potential energy of a dipole in a uniform field",
+    "label": "Torque e energia potencial de um dipolo em campo uniforme",
+    "section": "Torque e energia potencial de um dipolo em campo uniforme",
     "subgoals": [
-      "Compute dipole torque magnitude tau = p E sin(theta) in a uniform electric field",
-      "Evaluate orientational potential energy U = -p E cos(theta) and rotation work",
-      "Identify stable equilibrium at theta = 0 and unstable equilibrium at theta = 180 degrees"
+      "Calcular o módulo do torque de dipolo tau = p E sin(theta) em um campo elétrico uniforme",
+      "Calcular a energia potencial de orientação U = -p E cos(theta) e o trabalho de rotação",
+      "Identificar o equilíbrio estável em theta = 0 e o equilíbrio instável em theta = 180 graus"
     ]
   }
 ]

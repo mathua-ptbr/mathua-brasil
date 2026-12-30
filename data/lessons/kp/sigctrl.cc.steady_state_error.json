@@ -1,29 +1,29 @@
 [
   {
-    "label": "Type 0 and step tracking",
-    "section": "Type 0 and step tracking",
+    "label": "Tipo 0 e rastreamento de degrau",
+    "section": "Tipo 0 e rastreamento de degrau",
     "subgoals": [
-      "Compute type-0 step error A/(1+Kp) from DC gain",
-      "Identify that a type-0 loop cannot track a step with zero error",
-      "Relate position error constant to open-loop DC gain"
+      "Calcular o erro de degrau do tipo 0 A/(1+Kp) a partir do ganho CC",
+      "Identificar que uma malha do tipo 0 não consegue rastrear um degrau com erro nulo",
+      "Relacionar a constante de erro de posição ao ganho CC em malha aberta"
     ]
   },
   {
-    "label": "Type 1 and ramp tracking",
-    "section": "Type 1 and ramp tracking",
+    "label": "Tipo 1 e rastreamento de rampa",
+    "section": "Tipo 1 e rastreamento de rampa",
     "subgoals": [
-      "Evaluate velocity error constant as lim sG(s)",
-      "Compute ramp steady-state error R/Kv",
-      "Explain why a type-1 loop has zero step error"
+      "Calcular a constante de erro de velocidade como lim sG(s)",
+      "Calcular o erro de regime permanente de rampa R/Kv",
+      "Explicar por que uma malha do tipo 1 tem erro de degrau nulo"
     ]
   },
   {
-    "label": "Type 2 and parabolic tracking",
-    "section": "Type 2 and parabolic tracking",
+    "label": "Tipo 2 e rastreamento parabólico",
+    "section": "Tipo 2 e rastreamento parabólico",
     "subgoals": [
-      "Evaluate acceleration error constant as lim s^2 G(s)",
-      "Compute parabolic error C/Ka for a type-2 loop",
-      "Compare tracking performance across types zero, one and two"
+      "Calcular a constante de erro de aceleração como lim s^2 G(s)",
+      "Calcular o erro parabólico C/Ka para uma malha do tipo 2",
+      "Comparar o desempenho de rastreamento entre os tipos zero, um e dois"
     ]
   }
 ]

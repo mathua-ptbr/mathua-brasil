@@ -1,19 +1,19 @@
-# The Poincare-Lindstedt method
+# O método de Poincaré-Lindstedt
 
-The Poincare-Lindstedt method removes secular terms from a weakly nonlinear oscillator by letting the frequency depend on the amplitude. The expansion stays periodic at every order instead of drifting in phase.
+O método de Poincaré-Lindstedt remove termos seculares de um oscilador fracamente não linear ao permitir que a frequência dependa da amplitude. A expansão permanece periódica em todas as ordens, em vez de derivar em fase.
 
-## Strained coordinate
+## Coordenada distendida
 
-Time is rescaled by a frequency that is itself expanded in the parameter. The unknown frequency corrections are chosen together with the solution, so periodicity becomes a condition on them.
+O tempo é reescalado por uma frequência que também é expandida no parâmetro. As correções desconhecidas da frequência são escolhidas juntamente com a solução, de modo que a periodicidade se torna uma condição sobre elas.
 
-## Choosing the frequency correction
+## Escolha da correção de frequência
 
-The first correction removes the resonant cosine from the first-order equation. With that choice the correction is periodic, and the frequency shift is proportional to the square of the amplitude for a symmetric nonlinearity.
+A primeira correção remove o cosseno ressonante da equação de primeira ordem. Com essa escolha, a correção é periódica, e o deslocamento de frequência é proporcional ao quadrado da amplitude para uma não linearidade simétrica.
 
-## The result
+## O resultado
 
-The oscillation keeps a fixed period at each order, and the period depends on amplitude. That amplitude dependence is the hallmark of a nonlinear oscillator and agrees with the exact pendulum period at small amplitude.
+A oscilação mantém um período fixo em cada ordem, e o período depende da amplitude. Essa dependência da amplitude é a marca de um oscilador não linear e concorda com o período exato do pêndulo para pequenas amplitudes.
 
-To check your understanding, rescale time by the frequency, find the resonant term and write the period.
+Para verificar seu entendimento, reescale o tempo pela frequência, encontre o termo ressonante e escreva o período.
 
-Straining the time replaces the growing secular term with a physically meaningful frequency shift.
+Distender o tempo substitui o termo secular crescente por um deslocamento de frequência fisicamente significativo.

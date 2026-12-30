@@ -1,16 +1,16 @@
 [
   {
-    "label": "Worked: a saddle from diag(2, -3)",
-    "section": "Worked: a saddle from diag(2, -3)",
+    "label": "Resolvido: uma sela a partir de diag(2, -3)",
+    "section": "Resolvido: uma sela a partir de diag(2, -3)",
     "subgoals": [
-      "Read eigenvalues 2 and -3",
-      "Assign approach vs departure axes",
-      "Sketch the hyperbolic flow"
+      "Ler os autovalores 2 e -3",
+      "Atribuir os eixos de aproximação e de afastamento",
+      "Esboçar o fluxo hiperbólico"
     ],
     "visual": {
       "type": "ode.phase",
-      "title": "One stable direction and one unstable direction",
-      "caption": "The phase plane draws the vector field of a linear system. A saddle has one eigenvalue positive and one negative, so solutions leave along one eigenvector and approach along the other.",
+      "title": "Uma direção estável e uma direção instável",
+      "caption": "O plano de fase desenha o campo vetorial de um sistema linear. Uma sela tem um autovalor positivo e um negativo, então as soluções se afastam ao longo de um autovetor e se aproximam ao longo do outro.",
       "params": {
         "mode": "plane",
         "lineModel": "logistic",
@@ -18,33 +18,33 @@
         "showTrajectories": true
       },
       "predict": {
-        "question": "The matrix diag(2, minus 3) has eigenvalues 2 and minus 3. What kind of equilibrium is the origin?",
+        "question": "A matriz diag(2, menos 3) tem autovalores 2 e menos 3. Que tipo de equilíbrio é a origem?",
         "options": [
-          "A stable node",
-          "A centre",
-          "A saddle"
+          "Um nó estável",
+          "Um centro",
+          "Uma sela"
         ],
         "answer": 2,
-        "explain": "One eigenvalue is positive and one is negative. The origin is a saddle, with departure along the positive eigenvector and approach along the negative one."
+        "explain": "Um autovalor é positivo e o outro é negativo. A origem é uma sela, com afastamento ao longo do autovetor positivo e aproximação ao longo do negativo."
       }
     }
   },
   {
-    "label": "Worked: a node and a spiral",
-    "section": "Worked: a node and a spiral",
+    "label": "Resolvido: um nó e uma espiral",
+    "section": "Resolvido: um nó e uma espiral",
     "subgoals": [
-      "Sink all directions for -1, -2",
-      "Split 0.5 +- 2i into growth and rotation",
-      "Classify the unstable spiral"
+      "Convergir em todas as direções para -1, -2",
+      "Separar 0,5 +- 2i em crescimento e rotação",
+      "Classificar a espiral instável"
     ]
   },
   {
-    "label": "Eigenvalues decide the portrait",
-    "section": "Eigenvalues decide the portrait",
+    "label": "Os autovalores decidem o retrato de fase",
+    "section": "Os autovalores decidem o retrato de fase",
     "subgoals": [
-      "Sort real pairs into node vs saddle",
-      "Read stability off the complex real part",
-      "Handle the zero-eigenvalue line case"
+      "Classificar pares reais em nó ou sela",
+      "Ler a estabilidade a partir da parte real complexa",
+      "Tratar o caso da reta de autovalor nulo"
     ]
   }
 ]

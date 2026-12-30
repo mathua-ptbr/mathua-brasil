@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Manacher's linear-time palindromic substrings: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Substrings palindrômicas em tempo linear de Manacher: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Manacher's linear-time palindromic substrings",
-      "Identify the variables, constraints and hypotheses in Manacher's linear-time palindromic substrings",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação do algoritmo de Manacher para subcadeias palindrômicas em tempo linear",
+      "Identificar as variáveis, restrições e hipóteses do algoritmo de Manacher para subcadeias palindrômicas em tempo linear",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Manacher's linear-time palindromic substrings: core result",
+    "label": "Resultado central",
+    "section": "Substrings palindrômicas em tempo linear de Manacher: resultado central",
     "subgoals": [
-      "Explain the central statement for Manacher's linear-time palindromic substrings in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central do algoritmo de Manacher para subcadeias palindrômicas em tempo linear em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Manacher's linear-time palindromic substrings: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Substrings palindrômicas em tempo linear de Manacher: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Manacher's linear-time palindromic substrings",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para o algoritmo de Manacher para subcadeias palindrômicas em tempo linear",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

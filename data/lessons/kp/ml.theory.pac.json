@@ -1,29 +1,29 @@
 [
   {
-    "label": "The guarantee",
-    "section": "The guarantee",
+    "label": "A garantia",
+    "section": "A garantia",
     "subgoals": [
-      "Name epsilon",
-      "Name delta",
-      "Read the probability"
+      "Nomear épsilon",
+      "Nomear delta",
+      "Ler a probabilidade"
     ]
   },
   {
-    "label": "The sample bound",
-    "section": "The sample bound",
+    "label": "O limite amostral",
+    "section": "O limite de amostra",
     "subgoals": [
-      "Count the class",
-      "Invert epsilon",
-      "Add the confidence term"
+      "Contar a classe",
+      "Inverter épsilon",
+      "Adicionar o termo de confiança"
     ]
   },
   {
-    "label": "Realizability",
-    "section": "Realizability",
+    "label": "Realizabilidade",
+    "section": "Realizabilidade",
     "subgoals": [
-      "Assume a perfect fit",
-      "Compare with agnostic",
-      "Relax the assumption"
+      "Supor um ajuste perfeito",
+      "Comparar com agnóstico",
+      "Relaxar a suposição"
     ]
   }
 ]

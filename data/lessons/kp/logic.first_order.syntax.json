@@ -1,29 +1,29 @@
 [
   {
-    "label": "Signatures, terms and atomic formulas",
-    "section": "Signatures, terms and atomic formulas",
+    "label": "Assinaturas, termos e fórmulas atômicas",
+    "section": "Assinaturas, termos e fórmulas atômicas",
     "subgoals": [
-      "Classify symbols of a first-order signature into constants, function symbols and relation symbols with exact arities",
-      "Construct well-formed terms and count term-tree nodes from function arities and variable or constant leaves",
-      "Distinguish valid atomic formulas from ill-formed applications of relations inside terms"
+      "Classificar os símbolos de uma assinatura de primeira ordem em constantes, símbolos de função e símbolos de relação com suas aridades exatas",
+      "Construir termos bem formados e contar os nós da árvore de um termo a partir das aridades das funções e das folhas variáveis ou constantes",
+      "Distinguir fórmulas atômicas válidas de aplicações mal formadas de relações dentro de termos"
     ]
   },
   {
-    "label": "Inductive formulas, parse trees and unique readability",
-    "section": "Inductive formulas, parse trees and unique readability",
+    "label": "Fórmulas indutivas, árvores sintáticas e leitura única",
+    "section": "Fórmulas indutivas, árvores sintáticas e leitura única",
     "subgoals": [
-      "Compute node, leaf and depth counts of a first-order formula parse tree from its connective and quantifier counts",
-      "Trace the parenthesis-balance invariant used to establish unique readability of binary formulas",
-      "Recover the unique main connective or quantifier and immediate subformulas of a fully parenthesized formula"
+      "Calcular as contagens de nós, folhas e profundidade da árvore sintática de uma fórmula de primeira ordem a partir de suas contagens de conectivos e quantificadores",
+      "Acompanhar o invariante de equilíbrio de parênteses usado para estabelecer a leitura única de fórmulas binárias",
+      "Recuperar o conectivo principal ou quantificador único e as subfórmulas imediatas de uma fórmula totalmente parentetizada"
     ]
   },
   {
-    "label": "Free variables, bound occurrences and capture-avoiding substitution",
-    "section": "Free variables, bound occurrences and capture-avoiding substitution",
+    "label": "Variáveis livres, ocorrências ligadas e substituição que evita captura",
+    "section": "Variáveis livres, ocorrências ligadas e substituição que evita captura",
     "subgoals": [
-      "Determine the set of free variables and count free versus bound occurrences in a quantified formula",
-      "Test whether a term is free for a variable in a formula to detect quantifier capture",
-      "Perform alpha-renaming of bound variables prior to substitution"
+      "Determinar o conjunto de variáveis livres e contar as ocorrências livres versus ligadas em uma fórmula quantificada",
+      "Testar se um termo é livre para uma variável em uma fórmula, a fim de detectar captura por quantificador",
+      "Realizar renomeação alfa de variáveis ligadas antes da substituição"
     ]
   }
 ]

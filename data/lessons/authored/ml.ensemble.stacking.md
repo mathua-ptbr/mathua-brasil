@@ -1,21 +1,21 @@
-# Stacking ensembles
+# Ensembles de empilhamento
 
-## Base models
+## Modelos base
 
-A stacking ensemble trains several base models and combines their predictions with a meta-model. The base models should make different kinds of errors so the combination adds information.
+Um ensemble de empilhamento treina vários modelos base e combina suas previsões com um metamodelo. Os modelos base devem cometer tipos diferentes de erros para que a combinação acrescente informação.
 
-The meta-model is trained on out-of-fold predictions. Training it on predictions the base models saw during fitting would leak information.
+O metamodelo é treinado com previsões fora da amostra (out-of-fold). Treiná-lo com previsões que os modelos base viram durante o ajuste vazaria informação.
 
-## Meta-features
+## Metacaracterísticas
 
-The meta-features are the base predictions. A linear meta-model combines them with weights and a bias. The weighted sum is the meta-prediction.
+As metacaracterísticas são as previsões base. Um metamodelo linear as combina com pesos e um viés. A soma ponderada é a metaprevisão.
 
-The meta-weights measure how much each base model contributes. A large positive weight means the base prediction is useful in the combination.
+Os metapesos medem quanto cada modelo base contribui. Um peso positivo grande significa que a previsão base é útil na combinação.
 
-## Comparing models
+## Comparando modelos
 
-A stacking ensemble is useful when it predicts better than the best base model. Compare absolute errors on held-out data, not on the training data.
+Um ensemble de empilhamento é útil quando prevê melhor do que o melhor modelo base. Compare os erros absolutos em dados separados para teste, não nos dados de treino.
 
-A more complex ensemble is not automatically better. If the meta-model overfits, a simple base model can win.
+Um ensemble mais complexo não é automaticamente melhor. Se o metamodelo sofrer sobreajuste, um modelo base simples pode vencer.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

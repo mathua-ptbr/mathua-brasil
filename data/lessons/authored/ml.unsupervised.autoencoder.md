@@ -1,19 +1,19 @@
 # Autoencoders
 
-Autoencoders studies an autoencoder learns a compressed representation by reconstructing its input. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Autoencoders estuda como um autoencoder aprende uma representação comprimida ao reconstruir sua entrada. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## The bottleneck
+## O gargalo
 
-The bottleneck starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O gargalo parte dos objetos que definem o problema. Identifique o que é dado, estabeleça a relação que governa o fenômeno e verifique as hipóteses antes de substituir números.
 
-## Parameters
+## Parâmetros
 
-Parameters carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Parâmetros realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Reconstruction loss
+## Perda de reconstrução
 
-Reconstruction loss interprets the result and checks it against the definition. Compare with a second example and state what the answer means in autoencoders.
+A perda de reconstrução interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e declare o que a resposta significa em autoencoders.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e declara o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

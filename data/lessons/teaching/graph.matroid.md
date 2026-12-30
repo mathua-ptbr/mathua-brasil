@@ -1,19 +1,19 @@
-# Matroids
+# Matroides
 
-## Independence and Rank
+## Independência e Posto
 
-A matroid is a set with a notion of independence that satisfies the hereditary and exchange axioms. The rank of a subset is the size of the largest independent subset it contains. Graphic matroids take the edges of a graph as the ground set and forests as the independent sets.
+Um matroide é um conjunto com uma noção de independência que satisfaz os axiomas hereditário e de troca. O posto de um subconjunto é o tamanho do maior subconjunto independente que ele contém. Matroides gráficos tomam as arestas de um grafo como conjunto base e as florestas como conjuntos independentes.
 
-Matroids abstract the parts of linear algebra and graph theory that behave alike. The same rank language describes linearly independent vectors and acyclic edge sets, which is why the theory appears in both subjects.
+Os matroides abstraem as partes da álgebra linear e da teoria dos grafos que se comportam de maneira semelhante. A mesma linguagem de posto descreve vetores linearmente independentes e conjuntos de arestas acíclicos, e é por isso que a teoria aparece em ambas as áreas.
 
-## Bases and Circuits
+## Bases e Circuitos
 
-A basis is a maximal independent set, and every basis of a matroid has the same size, called the rank. A circuit is a minimal dependent set. In a graphic matroid, bases are spanning forests and circuits are simple cycles.
+Uma base é um conjunto independente maximal, e toda base de um matroide tem o mesmo tamanho, chamado de posto. Um circuito é um conjunto dependente minimal. Em um matroide gráfico, as bases são florestas geradoras e os circuitos são ciclos simples.
 
-The uniform matroid U_{r,n} declares every set of at most r elements independent. Its bases are the r-element subsets of an n-element ground set, so their number is the binomial coefficient C(n,r). Its circuits all have size r+1.
+O matroide uniforme U_{r,n} declara todo conjunto de no máximo r elementos como independente. Suas bases são os subconjuntos de r elementos de um conjunto base de n elementos, de modo que seu número é o coeficiente binomial C(n,r). Seus circuitos têm todos tamanho r+1.
 
-## The Graphic Matroid
+## O Matroide Gráfico
 
-For a connected graph on n vertices, the graphic matroid has rank n-1, the number of edges in a spanning tree. Every spanning tree is a basis, and every cycle is a circuit. Disconnected graphs have rank n minus the number of components.
+Para um grafo conexo com n vértices, o matroide gráfico tem posto n-1, o número de arestas em uma árvore geradora. Toda árvore geradora é uma base, e todo ciclo é um circuito. Grafos desconexos têm posto n menos o número de componentes.
 
-This dictionary lets graph algorithms be read as matroid algorithms. Kruskal's algorithm, for example, grows a maximum independent set by adding edges that do not create a circuit.
+Esse dicionário permite que algoritmos de grafos sejam lidos como algoritmos de matroides. O algoritmo de Kruskal, por exemplo, constrói um conjunto independente máximo adicionando arestas que não criam um circuito.

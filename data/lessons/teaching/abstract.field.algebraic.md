@@ -1,17 +1,17 @@
-# Algebraic and Transcendental Elements
+# Elementos Algébricos e Transcendentes
 
-**Algebraic element:** Let $F$ be a field and let $\alpha$ lie in an extension of $F$. Then $\alpha$ is algebraic over $F$ if it is a root of some nonzero polynomial with coefficients in $F$, and transcendental over $F$ otherwise.
+**Elemento algébrico:** Seja $F$ um corpo e seja $\alpha$ um elemento de uma extensão de $F$. Então $\alpha$ é algébrico sobre $F$ se for raiz de algum polinômio não nulo com coeficientes em $F$, e transcendente sobre $F$ caso contrário.
 
-## Elements that satisfy a polynomial
+## Elementos que satisfazem um polinômio
 
-The test is existence: produce one nonzero polynomial that vanishes at $\alpha$. Every rational number is algebraic over $Q$, and so is every root of an integer polynomial. Transcendence is a negative statement and therefore harder, since it says that no nonzero rational polynomial has the element as a root. The numbers $\pi$ and $e$ are transcendental over $Q$, and so is $1/\pi$.
+O teste é de existência: produzir um polinômio não nulo que se anule em $\alpha$. Todo número racional é algébrico sobre $Q$, e o mesmo vale para toda raiz de um polinômio com coeficientes inteiros. A transcendência é uma afirmação negativa e, portanto, mais difícil, pois diz que nenhum polinômio racional não nulo tem o elemento como raiz. Os números $\pi$ e $e$ são transcendentes sobre $Q$, e o mesmo vale para $1/\pi$.
 
-## Worked: sqrt(2) is algebraic, pi is not
+## Resolvido: sqrt(2) é algébrico, pi não é
 
-1. $\sqrt{2}$ satisfies $x^2 - 2 = 0$, a nonzero polynomial over $Q$, so it is algebraic.
-2. $\sqrt{3}$ satisfies $x^2 - 3 = 0$, so it is algebraic too.
-3. $\pi$ satisfies no nonzero polynomial with rational coefficients, so it is transcendental.
+1. $\sqrt{2}$ satisfaz $x^2 - 2 = 0$, um polinômio não nulo sobre $Q$, logo é algébrico.
+2. $\sqrt{3}$ satisfaz $x^2 - 3 = 0$, logo também é algébrico.
+3. $\pi$ não satisfaz nenhum polinômio não nulo com coeficientes racionais, logo é transcendente.
 
-## The minimal polynomial sets the degree
+## O polinômio minimal determina o grau
 
-Among the polynomials vanishing at an algebraic $\alpha$, the monic one of least degree is the minimal polynomial, and it is irreducible over $F$. The extension $F(\alpha)$ consists of polynomials in $\alpha$ of degree below that minimum, so its degree over $F$ equals the degree of the minimal polynomial. For $\alpha = \sqrt{2}$ the minimal polynomial $x^2 - 2$ has degree 2, so $[Q(\sqrt{2}) : Q] = 2$ and $Q(\sqrt{2})$ is a finite extension of $Q$.
+Entre os polinômios que se anulam em um $\alpha$ algébrico, o mônico de menor grau é o polinômio minimal, e ele é irredutível sobre $F$. A extensão $F(\alpha)$ consiste em polinômios em $\alpha$ de grau inferior a esse mínimo, de modo que seu grau sobre $F$ é igual ao grau do polinômio minimal. Para $\alpha = \sqrt{2}$, o polinômio minimal $x^2 - 2$ tem grau 2, logo $[Q(\sqrt{2}) : Q] = 2$ e $Q(\sqrt{2})$ é uma extensão finita de $Q$.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "FRA and Eurodollar conventions",
-    "section": "Forward rate agreements and Eurodollar conventions: definition and assumptions",
+    "label": "Convenções de FRA e Eurodollar",
+    "section": "Acordos de taxa futura e convenções do Eurodólar: definição e hipóteses",
     "subgoals": [
-      "Define the FRA notional, contract rate, reference rate and actual/360 accrual over d days",
-      "State the convention that a Eurodollar futures price Q implies a rate of 100 minus Q in percent",
-      "Identify the long FRA cash-flow direction as receiving floating and paying fixed"
+      "Definir o valor nocional do FRA, a taxa contratada, a taxa de referência e a contagem de dias em base actual/360 ao longo de d dias",
+      "Enunciar a convenção de que um preço de futuro de Eurodollar Q implica uma taxa de 100 menos Q, em porcentagem",
+      "Identificar a direção dos fluxos de caixa de um FRA comprado como recebimento da taxa flutuante e pagamento da taxa fixa"
     ]
   },
   {
-    "label": "Settlement and implied forward derivation",
-    "section": "Forward rate agreements and Eurodollar conventions: derivation and core formulas",
+    "label": "Liquidação e derivação da taxa a termo implícita",
+    "section": "Acordos de taxa futura e convenções do Eurodólar: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the discounted FRA settlement by discounting the accrual gain from period end to start",
-      "Equate money-market growth factors to derive the simple implied forward rate between two maturities",
-      "Compute Eurodollar futures implied 90-day interest from the quoted price and notional"
+      "Deduzir a liquidação descontada do FRA descontando o ganho de accrual do fim do período para o início",
+      "Igualar os fatores de crescimento do mercado monetário para deduzir a taxa a termo implícita simples entre dois vencimentos",
+      "Calcular os juros implícitos de 90 dias do futuro de Eurodollar a partir do preço cotado e do valor nocional"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Forward rate agreements and Eurodollar conventions: worked example and boundary cases",
+    "label": "Exemplo resolvido e limites",
+    "section": "Acordos de taxa futura e convenções do Eurodólar: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute discounted FRA settlement when the market rate exceeds the contract rate",
-      "Compute Eurodollar implied interest and check the quote of 100 boundary",
-      "Explain why ignoring settlement discounting or using 365 days changes the answer"
+      "Calcular a liquidação descontada do FRA quando a taxa de mercado excede a taxa contratada",
+      "Calcular os juros implícitos do Eurodollar e verificar a cotação de limite de 100",
+      "Explicar por que ignorar o desconto da liquidação ou usar 365 dias altera a resposta"
     ]
   }
 ]

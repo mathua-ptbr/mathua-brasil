@@ -1,58 +1,58 @@
-# Projective representations and central extensions
+# Representações projetivas e extensões centrais
 
-Because Wigner's theorem determines the unitary representative $U(g)$ of each symmetry $g \in G$ only up to a phase factor, composing two group elements $g_1$ and $g_2$ need not satisfy the strict group law $U(g_1)U(g_2) = U(g_1 g_2)$: instead it obeys $U(g_1)U(g_2) = \omega(g_1, g_2) U(g_1 g_2)$ for a phase multiplier $\omega(g_1, g_2) \in \mathrm{U}(1)$. Such projective representations are not a mathematical nuisance; they are the exact origin of half-integer spin for $\mathrm{SO}(3)$ and of mass as a central charge in the Galilei group! Classifying them via group cohomology $H^2(G, \mathrm{U}(1))$ and Bargmann's theorem reduces projective representations to ordinary unitary representations of a central extension $\widehat{G}$.
+Como o teorema de Wigner determina o representante unitário $U(g)$ de cada simetria $g \in G$ apenas a menos de um fator de fase, compor dois elementos do grupo $g_1$ e $g_2$ não precisa satisfazer a lei de grupo estrita $U(g_1)U(g_2) = U(g_1 g_2)$: em vez disso, obedece a $U(g_1)U(g_2) = \omega(g_1, g_2) U(g_1 g_2)$ para um multiplicador de fase $\omega(g_1, g_2) \in \mathrm{U}(1)$. Tais representações projetivas não são um incômodo matemático; são a origem exata do spin semi-inteiro para $\mathrm{SO}(3)$ e da massa como carga central no grupo de Galilei! Classificá-las via cohomologia de grupos $H^2(G, \mathrm{U}(1))$ e o teorema de Bargmann reduz representações projetivas a representações unitárias ordinárias de uma extensão central $\widehat{G}$.
 
-## Multiplier 2-cocycles and projective equivalence
+## 2-cociclos multiplicadores e equivalência projetiva
 
-Associativity $(U(g_1)U(g_2))U(g_3) = U(g_1)(U(g_2)U(g_3))$ imposes the **2-cocycle identity** on the phase function $\omega \colon G \times G \to \mathrm{U}(1)$:
+A associatividade $(U(g_1)U(g_2))U(g_3) = U(g_1)(U(g_2)U(g_3))$ impõe a **identidade de 2-cociclo** sobre a função de fase $\omega \colon G \times G \to \mathrm{U}(1)$:
 $$\omega(g_1, g_2)\,\omega(g_1 g_2, g_3) = \omega(g_1, g_2 g_3)\,\omega(g_2, g_3).$$
-Redefining the phases of each representative by $\tilde{U}(g) = \lambda(g) U(g)$ ($\lambda \colon G \to \mathrm{U}(1)$) changes the multiplier by a **2-coboundary**: $\tilde{\omega}(g_1, g_2) = \frac{\lambda(g_1)\lambda(g_2)}{\lambda(g_1 g_2)}\omega(g_1, g_2)$. A projective representation lifts to an ordinary linear representation of $G$ if and only if $\omega$ is a coboundary, i.e., its class $[\omega]$ is trivial in the second cohomology group $H^2(G, \mathrm{U}(1))$.
+Redefinir as fases de cada representante por $\tilde{U}(g) = \lambda(g) U(g)$ ($\lambda \colon G \to \mathrm{U}(1)$) altera o multiplicador por um **2-cobordo**: $\tilde{\omega}(g_1, g_2) = \frac{\lambda(g_1)\lambda(g_2)}{\lambda(g_1 g_2)}\omega(g_1, g_2)$. Uma representação projetiva se levanta a uma representação linear ordinária de $G$ se e somente se $\omega$ é um cobordo, isto é, sua classe $[\omega]$ é trivial no segundo grupo de cohomologia $H^2(G, \mathrm{U}(1))$.
 
-## Central extensions and lifting to ordinary representations
+## Extensões centrais e levantamento a representações ordinárias
 
-Every 2-cocycle $\omega$ builds a **central extension** $G_\omega = \mathrm{U}(1) \times_\omega G$ with multiplication $(z_1, g_1)(z_2, g_2) = (z_1 z_2 \omega(g_1, g_2),\, g_1 g_2)$, fitting into the short exact sequence $1 \to \mathrm{U}(1) \to G_\omega \to G \to 1$ with $\mathrm{U}(1)$ inside the center of $G_\omega$. Setting $\widehat{U}(z, g) = z U(g)$ turns the projective representation $U$ of $G$ into an honest unitary representation of $G_\omega$.
+Todo 2-cociclo $\omega$ constrói uma **extensão central** $G_\omega = \mathrm{U}(1) \times_\omega G$ com multiplicação $(z_1, g_1)(z_2, g_2) = (z_1 z_2 \omega(g_1, g_2),\, g_1 g_2)$, encaixando-se na sequência exata curta $1 \to \mathrm{U}(1) \to G_\omega \to G \to 1$ com $\mathrm{U}(1)$ dentro do centro de $G_\omega$. Definir $\widehat{U}(z, g) = z U(g)$ transforma a representação projetiva $U$ de $G$ em uma representação unitária legítima de $G_\omega$.
 
-## Bargmann's theorem and Lie algebra central charges
+## Teorema de Bargmann e cargas centrais da álgebra de Lie
 
-For a connected Lie group $G$ with Lie algebra $\mathfrak{g}$, projective obstructions split into two parts: a **topological obstruction** measured by $\pi_1(G)$ (eliminated by passing to the universal covering group $\widetilde{G}$, such as $\mathrm{SU}(2) \to \mathrm{SO}(3)$) and an **algebraic obstruction** measured by Lie algebra cohomology $H^2(\mathfrak{g}, \mathbb{R})$ (central charges in $[X, Y] = Z + c(X, Y)I$, such as $[Q, P] = i\hbar I$ in the Heisenberg algebra or mass $m$ in the Galilei algebra). Bargmann's theorem proves that if $G$ is simply connected and $H^2(\mathfrak{g}, \mathbb{R}) = 0$ (which holds for every semisimple Lie group like $\mathrm{SU}(2)$ and $\mathrm{SL}(2, \mathbb{C})$), every continuous projective representation lifts to an ordinary unitary representation of $G$.
+Para um grupo de Lie conexo $G$ com álgebra de Lie $\mathfrak{g}$, as obstruções projetivas se dividem em duas partes: uma **obstrução topológica** medida por $\pi_1(G)$ (eliminada passando ao grupo de recobrimento universal $\widetilde{G}$, como $\mathrm{SU}(2) \to \mathrm{SO}(3)$) e uma **obstrução algébrica** medida pela cohomologia da álgebra de Lie $H^2(\mathfrak{g}, \mathbb{R})$ (cargas centrais em $[X, Y] = Z + c(X, Y)I$, como $[Q, P] = i\hbar I$ na álgebra de Heisenberg ou a massa $m$ na álgebra de Galilei). O teorema de Bargmann prova que, se $G$ é simplesmente conexo e $H^2(\mathfrak{g}, \mathbb{R}) = 0$ (o que vale para todo grupo de Lie semissimples como $\mathrm{SU}(2)$ e $\mathrm{SL}(2, \mathbb{C})$), toda representação projetiva contínua se levanta a uma representação unitária ordinária de $G$.
 
-## Definition
+## Definição
 
-A **projective unitary representation** of a group $G$ on a Hilbert space $\mathcal{H}$ is a map $U \colon G \to \mathrm{U}(\mathcal{H})$ such that $U(e) = I$ and
-$$U(g_1)U(g_2) = \omega(g_1, g_2) U(g_1 g_2) \qquad \text{for all }g_1, g_2 \in G,$$
-where the **2-cocycle** (Schur multiplier) $\omega \colon G \times G \to \mathrm{U}(1)$ satisfies $\omega(g_1, g_2)\omega(g_1 g_2, g_3) = \omega(g_1, g_2 g_3)\omega(g_2, g_3)$. A **central extension** of $G$ by an abelian group $A$ is a group $\widehat{G}$ with exact sequence $1 \to A \xrightarrow{i} \widehat{G} \xrightarrow{\pi} G \to 1$ such that $i(A) \subset Z(\widehat{G})$.
+Uma **representação unitária projetiva** de um grupo $G$ em um espaço de Hilbert $\mathcal{H}$ é uma aplicação $U \colon G \to \mathrm{U}(\mathcal{H})$ tal que $U(e) = I$ e
+$$U(g_1)U(g_2) = \omega(g_1, g_2) U(g_1 g_2) \qquad \text{para todo }g_1, g_2 \in G,$$
+onde o **2-cociclo** (multiplicador de Schur) $\omega \colon G \times G \to \mathrm{U}(1)$ satisfaz $\omega(g_1, g_2)\omega(g_1 g_2, g_3) = \omega(g_1, g_2 g_3)\omega(g_2, g_3)$. Uma **extensão central** de $G$ por um grupo abeliano $A$ é um grupo $\widehat{G}$ com sequência exata $1 \to A \xrightarrow{i} \widehat{G} \xrightarrow{\pi} G \to 1$ tal que $i(A) \subset Z(\widehat{G})$.
 
-## Theorem
+## Teorema
 
-**Central Extension Lifting Theorem (Schur-Bargmann).** Let $U \colon G \to \mathrm{U}(\mathcal{H})$ be a projective unitary representation with 2-cocycle $\omega$. Then:
-1. $G_\omega = \mathrm{U}(1) \times G$ with product $(z_1, g_1)\cdot(z_2, g_2) = (z_1 z_2 \omega(g_1, g_2), g_1 g_2)$ is a central extension of $G$ by $\mathrm{U}(1)$ and $\widehat{U}(z, g) = z U(g)$ is an ordinary unitary representation of $G_\omega$.
-2. $U$ is phase-equivalent to an ordinary unitary representation of $G$ if and only if there exists $\lambda \colon G \to \mathrm{U}(1)$ with $\omega(g_1, g_2) = \lambda(g_1 g_2)\lambda(g_1)^{-1}\lambda(g_2)^{-1}$.
+**Teorema do Levantamento por Extensão Central (Schur-Bargmann).** Seja $U \colon G \to \mathrm{U}(\mathcal{H})$ uma representação unitária projetiva com 2-cociclo $\omega$. Então:
+1. $G_\omega = \mathrm{U}(1) \times G$ com produto $(z_1, g_1)\cdot(z_2, g_2) = (z_1 z_2 \omega(g_1, g_2), g_1 g_2)$ é uma extensão central de $G$ por $\mathrm{U}(1)$ e $\widehat{U}(z, g) = z U(g)$ é uma representação unitária ordinária de $G_\omega$.
+2. $U$ é equivalente a menos de fase a uma representação unitária ordinária de $G$ se e somente se existe $\lambda \colon G \to \mathrm{U}(1)$ com $\omega(g_1, g_2) = \lambda(g_1 g_2)\lambda(g_1)^{-1}\lambda(g_2)^{-1}$.
 
-## Proof
+## Demonstração
 
-For (1), check associativity of $G_\omega$:
+Para (1), verifique a associatividade de $G_\omega$:
 $$\bigl((z_1, g_1)(z_2, g_2)\bigr)(z_3, g_3) = \bigl(z_1 z_2 z_3\,\omega(g_1, g_2)\omega(g_1 g_2, g_3),\; g_1 g_2 g_3\bigr),$$
 $$(z_1, g_1)\bigl((z_2, g_2)(z_3, g_3)\bigr) = \bigl(z_1 z_2 z_3\,\omega(g_2, g_3)\omega(g_1, g_2 g_3),\; g_1 g_2 g_3\bigr).$$
-Equality holds for all triples precisely because $\omega$ satisfies the 2-cocycle identity. Since $\omega(e, g) = \omega(g, e) = 1$ (from $U(e) = I$), $(1, e)$ is the identity, $(z, g)^{-1} = (z^{-1}\omega(g, g^{-1})^{-1}, g^{-1})$ and $(z, e)$ commutes with every $(w, g)$, placing $\mathrm{U}(1) \times \{e\}$ in $Z(G_\omega)$. Finally,
+A igualdade vale para todas as triplas precisamente porque $\omega$ satisfaz a identidade de 2-cociclo. Como $\omega(e, g) = \omega(g, e) = 1$ (de $U(e) = I$), $(1, e)$ é o elemento neutro, $(z, g)^{-1} = (z^{-1}\omega(g, g^{-1})^{-1}, g^{-1})$ e $(z, e)$ comuta com todo $(w, g)$, colocando $\mathrm{U}(1) \times \{e\}$ em $Z(G_\omega)$. Por fim,
 $$\widehat{U}(z_1, g_1)\widehat{U}(z_2, g_2) = z_1 z_2 U(g_1)U(g_2) = z_1 z_2 \omega(g_1, g_2) U(g_1 g_2) = \widehat{U}\bigl((z_1, g_1)(z_2, g_2)\bigr),$$
-so $\widehat{U}$ is a group homomorphism into $\mathrm{U}(\mathcal{H})$.
+logo $\widehat{U}$ é um homomorfismo de grupos em $\mathrm{U}(\mathcal{H})$.
 
-For (2), if $\tilde{U}(g) = \lambda(g)U(g)$ is an ordinary representation, then $\lambda(g_1)\lambda(g_2)U(g_1)U(g_2) = \lambda(g_1 g_2)U(g_1 g_2)$; canceling $U(g_1 g_2)$ gives $\omega(g_1, g_2) = \lambda(g_1 g_2)\lambda(g_1)^{-1}\lambda(g_2)^{-1}$. Conversely, multiplying $U(g)$ by $\lambda(g)$ cancels $\omega$ and gives $\tilde{U}(g_1)\tilde{U}(g_2) = \tilde{U}(g_1 g_2)$.
+Para (2), se $\tilde{U}(g) = \lambda(g)U(g)$ é uma representação ordinária, então $\lambda(g_1)\lambda(g_2)U(g_1)U(g_2) = \lambda(g_1 g_2)U(g_1 g_2)$; cancelando $U(g_1 g_2)$ obtém-se $\omega(g_1, g_2) = \lambda(g_1 g_2)\lambda(g_1)^{-1}\lambda(g_2)^{-1}$. Reciprocamente, multiplicar $U(g)$ por $\lambda(g)$ cancela $\omega$ e fornece $\tilde{U}(g_1)\tilde{U}(g_2) = \tilde{U}(g_1 g_2)$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the abelian group $G = \mathbb{Z}_2 \times \mathbb{Z}_2 = \{(a, b) : a, b \in \{0, 1\}\}$ represented on $\mathbb{C}^2$ by the Pauli matrices: $U(0, 0) = I$, $U(1, 0) = \sigma_x$, $U(0, 1) = \sigma_z$ and $U(1, 1) = \sigma_x\sigma_z = -i\sigma_y$. Compute the multiplier $\omega(g_1, g_2)$:
+Considere o grupo abeliano $G = \mathbb{Z}_2 \times \mathbb{Z}_2 = \{(a, b) : a, b \in \{0, 1\}\}$ representado em $\mathbb{C}^2$ pelas matrizes de Pauli: $U(0, 0) = I$, $U(1, 0) = \sigma_x$, $U(0, 1) = \sigma_z$ e $U(1, 1) = \sigma_x\sigma_z = -i\sigma_y$. Calcule o multiplicador $\omega(g_1, g_2)$:
 $$U(0, 1)U(1, 0) = \sigma_z \sigma_x = -\sigma_x \sigma_z = -U(1, 1) \implies \omega((0, 1), (1, 0)) = -1,$$
-whereas $\omega((1, 0), (0, 1)) = +1$. Notice that for any coboundary $\delta\lambda(g_1, g_2) = \frac{\lambda(g_1)\lambda(g_2)}{\lambda(g_1 g_2)}$ on an *abelian* group $G$, $\delta\lambda(g_1, g_2) = \delta\lambda(g_2, g_1)$ is symmetric! Because $\omega((1, 0), (0, 1)) / \omega((0, 1), (1, 0)) = -1 \neq 1$, no phase redefinition can eliminate $\omega$: the Pauli operators form a genuinely nontrivial projective representation of $\mathbb{Z}_2 \times \mathbb{Z}_2$, lifting to the 8-element dihedral/Pauli central extension.
+enquanto $\omega((1, 0), (0, 1)) = +1$. Observe que, para qualquer cobordo $\delta\lambda(g_1, g_2) = \frac{\lambda(g_1)\lambda(g_2)}{\lambda(g_1 g_2)}$ em um grupo *abeliano* $G$, $\delta\lambda(g_1, g_2) = \delta\lambda(g_2, g_1)$ é simétrico! Como $\omega((1, 0), (0, 1)) / \omega((0, 1), (1, 0)) = -1 \neq 1$, nenhuma redefinição de fase pode eliminar $\omega$: os operadores de Pauli formam uma representação projetiva genuinamente não trivial de $\mathbb{Z}_2 \times \mathbb{Z}_2$, que se levanta à extensão central diedral/de Pauli de 8 elementos.
 
-## Counterexample
+## Contraexemplo
 
-For the non-compact abelian group $G = \mathbb{R}^2$ of phase-space translations $(a, b)$ acting on $L^2(\mathbb{R})$ by Weyl operators $W(a, b) = e^{i(aQ + bP)/\hbar}$, we have $W(a_1, b_1)W(a_2, b_2) = \exp\!\left(\frac{i}{2\hbar}(a_1 b_2 - a_2 b_1)\right) W(a_1 + a_2, b_1 + b_2)$. Even though $\mathbb{R}^2$ is **simply connected** ($\pi_1(\mathbb{R}^2) = 0$), $H^2(\mathbb{R}^2, \mathbb{R}) \cong \mathbb{R} \neq 0$, so Bargmann's lifting theorem does NOT trivialize this cocycle: the symplectic multiplier $e^{\frac{i}{2\hbar}(a_1 b_2 - a_2 b_1)}$ is strictly non-trivial and forces the Heisenberg central extension!
+Para o grupo abeliano não compacto $G = \mathbb{R}^2$ das translações no espaço de fase $(a, b)$ agindo sobre $L^2(\mathbb{R})$ pelos operadores de Weyl $W(a, b) = e^{i(aQ + bP)/\hbar}$, temos $W(a_1, b_1)W(a_2, b_2) = \exp\!\left(\frac{i}{2\hbar}(a_1 b_2 - a_2 b_1)\right) W(a_1 + a_2, b_1 + b_2)$. Ainda que $\mathbb{R}^2$ seja **simplesmente conexo** ($\pi_1(\mathbb{R}^2) = 0$), $H^2(\mathbb{R}^2, \mathbb{R}) \cong \mathbb{R} \neq 0$, de modo que o teorema do levantamento de Bargmann NÃO trivializa este cociclo: o multiplicador simplético $e^{\frac{i}{2\hbar}(a_1 b_2 - a_2 b_1)}$ é estritamente não trivial e força a extensão central de Heisenberg!
 
-### Common mistake
+### Erro comum
 
-Students often remember only the topological half of Bargmann's theorem ("pass to the universal cover $\widetilde{G}$") and forget the Lie algebra cohomology condition $H^2(\mathfrak{g}, \mathbb{R}) = 0$. The Galilei group and $\mathbb{R}^2$ translations remain obstructed even on their universal covers because their Lie algebras admit nontrivial central charges (mass $m$ and Planck constant $\hbar$, respectively).
+Os estudantes frequentemente lembram apenas da metade topológica do teorema de Bargmann ("passe ao recobrimento universal $\widetilde{G}$") e esquecem a condição de cohomologia da álgebra de Lie $H^2(\mathfrak{g}, \mathbb{R}) = 0$. O grupo de Galilei e as translações de $\mathbb{R}^2$ permanecem obstruídos mesmo em seus recobrimentos universais porque suas álgebras de Lie admitem cargas centrais não triviais (massa $m$ e constante de Planck $\hbar$, respectivamente).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Wigner's theorem on symmetry transformations and Lie group homomorphisms and Lie functor. It provides the foundation for SU(2) double cover of SO(3) and spinor representations.
+Esta aula se baseia no teorema de Wigner sobre transformações de simetria e em homomorfismos de grupos de Lie e no funtor de Lie. Ela fornece a base para o recobrimento duplo SU(2) de SO(3) e para as representações espinoriais.

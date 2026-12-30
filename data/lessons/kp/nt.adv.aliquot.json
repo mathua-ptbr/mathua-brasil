@@ -1,29 +1,29 @@
 [
   {
-    "label": "Proper divisors",
-    "section": "Proper divisors",
+    "label": "Divisores próprios",
+    "section": "Divisores próprios",
     "subgoals": [
-      "State the governing relation for aliquot sums",
-      "Identify the quantities in the proper divisors step",
-      "Carry out the proper divisors computation"
+      "Enunciar a relação que rege as somas alíquotas",
+      "Identificar as quantidades na etapa dos divisores próprios",
+      "Realizar o cálculo dos divisores próprios"
     ]
   },
   {
-    "label": "Perfect, abundant and deficient",
-    "section": "Perfect, abundant and deficient",
+    "label": "Perfeitos, abundantes e deficientes",
+    "section": "Perfeito, abundante e deficiente",
     "subgoals": [
-      "State the governing relation for aliquot sums",
-      "Identify the quantities in the perfect, abundant and deficient step",
-      "Carry out the perfect, abundant and deficient computation"
+      "Enunciar a relação que rege as somas alíquotas",
+      "Identificar as quantidades na etapa dos perfeitos, abundantes e deficientes",
+      "Realizar o cálculo dos perfeitos, abundantes e deficientes"
     ]
   },
   {
-    "label": "The full divisor sum",
-    "section": "The full divisor sum",
+    "label": "A soma total dos divisores",
+    "section": "A soma completa dos divisores",
     "subgoals": [
-      "State the governing relation for aliquot sums",
-      "Identify the quantities in the the full divisor sum step",
-      "Carry out the the full divisor sum computation"
+      "Enunciar a relação que rege as somas alíquotas",
+      "Identificar as quantidades na etapa da soma total dos divisores",
+      "Realizar o cálculo da soma total dos divisores"
     ]
   }
 ]

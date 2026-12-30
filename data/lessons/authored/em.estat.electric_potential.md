@@ -1,57 +1,57 @@
-# Electric potential and conservative electrostatic fields
+# Potencial elétrico e campos eletrostáticos conservativos
 
-Every static electric field is conservative: the work done by the field when moving a test charge between two points depends only on the endpoints and never on the path taken. This path independence allows the entire three-component vector field $\mathbf{E}(\mathbf{r})$ to be encoded in a single scalar function, the electric potential $V(\mathbf{r})$. Potential differences directly measure the work per unit charge needed to transport charge across circuits, cavities and vacuum gaps, while taking the negative spatial gradient recovers the electric field vector everywhere. This scalar-potential representation holds strictly in electrostatics where $\partial\mathbf{B}/\partial t = \mathbf{0}$.
+Todo campo elétrico estático é conservativo: o trabalho realizado pelo campo ao mover uma carga de prova entre dois pontos depende apenas dos pontos inicial e final e nunca do caminho percorrido. Essa independência do caminho permite que todo o campo vetorial de três componentes $\mathbf{E}(\mathbf{r})$ seja codificado em uma única função escalar, o potencial elétrico $V(\mathbf{r})$. As diferenças de potencial medem diretamente o trabalho por unidade de carga necessário para transportar carga através de circuitos, cavidades e lacunas no vácuo, enquanto tomar o gradiente espacial negativo recupera o vetor campo elétrico em todos os pontos. Essa representação por potencial escalar vale estritamente na eletrostática, onde $\partial\mathbf{B}/\partial t = \mathbf{0}$.
 
-## Potential of point charges and superposition
+## Potencial de cargas puntiformes e superposição
 
-With the zero of potential fixed at infinity ($V(\infty) = 0$), a point charge $q$ creates a scalar potential at distance $r$ equal to
+Com o zero do potencial fixado no infinito ($V(\infty) = 0$), uma carga puntiforme $q$ cria um potencial escalar à distância $r$ igual a
 $$V(r) = \frac{1}{4\pi\varepsilon_0}\frac{q}{r} = \frac{k_e q}{r}.$$
-Because $V$ is a scalar, the total potential of multiple point charges is an ordinary algebraic sum $V(\mathbf{r}) = \sum_i k_e q_i / |\mathbf{r} - \mathbf{r}_i|$ with no vector components to resolve. Positive charges contribute positive potential and negative charges contribute negative potential.
+Como $V$ é um escalar, o potencial total de várias cargas puntiformes é uma soma algébrica comum $V(\mathbf{r}) = \sum_i k_e q_i / |\mathbf{r} - \mathbf{r}_i|$, sem componentes vetoriais a decompor. Cargas positivas contribuem com potencial positivo e cargas negativas contribuem com potencial negativo.
 
-## Work done moving a charge across a potential difference
+## Trabalho realizado ao mover uma carga através de uma diferença de potencial
 
-Moving a test charge $q$ quasi-statically from point $A$ to point $B$ requires an external agent to do work
+Mover uma carga de prova $q$ quase estaticamente do ponto $A$ ao ponto $B$ exige que um agente externo realize o trabalho
 $$W_{\text{ext}}(A \to B) = q\bigl(V(B) - V(A)\bigr) = q\,\Delta V,$$
-while the electric field itself performs work $W_{\text{elec}} = -q\,\Delta V = q\bigl(V(A) - V(B)\bigr)$. When $q$ moves freely under the electrostatic force alone, energy conservation converts lost potential energy into kinetic energy: $\Delta K = -q\,\Delta V$.
+enquanto o próprio campo elétrico realiza o trabalho $W_{\text{elec}} = -q\,\Delta V = q\bigl(V(A) - V(B)\bigr)$. Quando $q$ se move livremente apenas sob a força eletrostática, a conservação de energia converte a energia potencial perdida em energia cinética: $\Delta K = -q\,\Delta V$.
 
-## Recovering the electric field from potential gradients
+## Recuperando o campo elétrico a partir do gradiente do potencial
 
-Because $dV = -\mathbf{E}\cdot d\mathbf{l}$, the electric field equals the negative gradient of the electric potential:
+Como $dV = -\mathbf{E}\cdot d\mathbf{l}$, o campo elétrico é igual ao negativo do gradiente do potencial elétrico:
 $$\mathbf{E} = -\nabla V = -\left(\frac{\partial V}{\partial x}\hat{\mathbf{x}} + \frac{\partial V}{\partial y}\hat{\mathbf{y}} + \frac{\partial V}{\partial z}\hat{\mathbf{z}}\right).$$
-Consequently, $\mathbf{E}$ always points perpendicular to equipotential surfaces in the direction of steepest decrease in $V$. Between large parallel plates separated by $d$ with potential difference $\Delta V$, the uniform field magnitude is $E = |\Delta V|/d$.
+Consequentemente, $\mathbf{E}$ sempre aponta perpendicularmente às superfícies equipotenciais, na direção de maior decréscimo de $V$. Entre placas paralelas grandes separadas por $d$ com diferença de potencial $\Delta V$, o módulo do campo uniforme é $E = |\Delta V|/d$.
 
-## Definition
+## Definição
 
-The electric potential difference between reference point $O$ and point $\mathbf{r}$ is defined by the path-independent line integral
+A diferença de potencial elétrico entre o ponto de referência $O$ e o ponto $\mathbf{r}$ é definida pela integral de linha independente do caminho
 $$V(\mathbf{r}) - V(O) = -\int_O^{\mathbf{r}} \mathbf{E}(\mathbf{r}') \cdot d\mathbf{l}'.$$
-Potential $V$ has SI unit volt ($\text{V} = \text{J/C} = \text{kg}\cdot\text{m}^2/(\text{s}^3\cdot\text{A})$) and dimensions $\text{M}\cdot\text{L}^2\cdot\text{T}^{-3}\cdot\text{I}^{-1}$. Only differences $\Delta V$ are physically observable; adding any constant $C$ to $V(\mathbf{r})$ leaves $\mathbf{E} = -\nabla V$ unchanged. For bounded charge distributions, the standard reference is $V(\infty) = 0$.
+O potencial $V$ tem unidade SI volt ($\text{V} = \text{J/C} = \text{kg}\cdot\text{m}^2/(\text{s}^3\cdot\text{A})$) e dimensões $\text{M}\cdot\text{L}^2\cdot\text{T}^{-3}\cdot\text{I}^{-1}$. Apenas as diferenças $\Delta V$ são fisicamente observáveis; somar qualquer constante $C$ a $V(\mathbf{r})$ deixa $\mathbf{E} = -\nabla V$ inalterado. Para distribuições de carga limitadas, a referência padrão é $V(\infty) = 0$.
 
-## Derivation
+## Dedução
 
-For a single point charge $q$ at the origin, $\mathbf{E} = k_e q \hat{\mathbf{r}}/r^2$ is purely radial. Along any smooth path from $r_A$ to $r_B$, the infinitesimal displacement projects onto $\hat{\mathbf{r}}$ as $\hat{\mathbf{r}} \cdot d\mathbf{l} = dr$, so
+Para uma única carga puntiforme $q$ na origem, $\mathbf{E} = k_e q \hat{\mathbf{r}}/r^2$ é puramente radial. Ao longo de qualquer caminho suave de $r_A$ a $r_B$, o deslocamento infinitesimal se projeta sobre $\hat{\mathbf{r}}$ como $\hat{\mathbf{r}} \cdot d\mathbf{l} = dr$, logo
 $$\int_A^B \mathbf{E}\cdot d\mathbf{l} = \int_{r_A}^{r_B} \frac{k_e q}{r^2}\,dr = k_e q\left(\frac{1}{r_A} - \frac{1}{r_B}\right).$$
-Around any closed loop ($r_A = r_B$), $\oint \mathbf{E}\cdot d\mathbf{l} = 0$, which by Stokes' theorem implies $\nabla \times \mathbf{E} = \mathbf{0}$. By linear superposition, every static charge distribution satisfies $\nabla \times \mathbf{E} = \mathbf{0}$, guaranteeing the existence of a scalar potential $V$ with $\mathbf{E} = -\nabla V$. Taking the reference at $r_A \to \infty$ gives $V(r) = k_e q/r$.
+Ao longo de qualquer caminho fechado ($r_A = r_B$), $\oint \mathbf{E}\cdot d\mathbf{l} = 0$, o que, pelo teorema de Stokes, implica $\nabla \times \mathbf{E} = \mathbf{0}$. Por superposição linear, toda distribuição de carga estática satisfaz $\nabla \times \mathbf{E} = \mathbf{0}$, garantindo a existência de um potencial escalar $V$ com $\mathbf{E} = -\nabla V$. Tomando a referência em $r_A \to \infty$, obtém-se $V(r) = k_e q/r$.
 
-## Worked example
+## Exemplo resolvido
 
-In a region of space, the electric potential is $V(x, y) = 5x^2 - 12xy + 3y^2$ (with $V$ in volts and $x, y$ in meters). Find the electric field component $E_x$ at $(x, y) = (2\text{ m}, 1\text{ m})$ and the work done by an external agent moving a charge $q = 4\,\mu\text{C}$ from $(0, 0)$ to $(2\text{ m}, 1\text{ m})$.
+Em uma região do espaço, o potencial elétrico é $V(x, y) = 5x^2 - 12xy + 3y^2$ (com $V$ em volts e $x, y$ em metros). Encontre a componente $E_x$ do campo elétrico em $(x, y) = (2\text{ m}, 1\text{ m})$ e o trabalho realizado por um agente externo ao mover uma carga $q = 4\,\mu\text{C}$ de $(0, 0)$ a $(2\text{ m}, 1\text{ m})$.
 
-1. Compute the partial derivative with respect to $x$:
+1. Calcule a derivada parcial em relação a $x$:
 $$E_x(x, y) = -\frac{\partial V}{\partial x} = -(10x - 12y).$$
-At $(2, 1)$: $E_x = -(20 - 12) = -8\text{ V/m}$.
-2. Evaluate potential at the endpoints: $V(0, 0) = 0\text{ V}$ and $V(2, 1) = 5(4) - 12(2)(1) + 3(1) = 20 - 24 + 3 = -1\text{ V}$.
-3. External work: $W_{\text{ext}} = q\bigl(V(2, 1) - V(0, 0)\bigr) = (4 \times 10^{-6}\text{ C})(-1\text{ V}) = -4.0\,\mu\text{J}$.
-Unit check: $\text{V}/\text{m} = \text{N/C}$ for $E_x$, and $\text{C}\cdot\text{V} = \text{J}$ for work.
+Em $(2, 1)$: $E_x = -(20 - 12) = -8\text{ V/m}$.
+2. Calcule o potencial nos extremos: $V(0, 0) = 0\text{ V}$ e $V(2, 1) = 5(4) - 12(2)(1) + 3(1) = 20 - 24 + 3 = -1\text{ V}$.
+3. Trabalho externo: $W_{\text{ext}} = q\bigl(V(2, 1) - V(0, 0)\bigr) = (4 \times 10^{-6}\text{ C})(-1\text{ V}) = -4.0\,\mu\text{J}$.
+Verificação de unidades: $\text{V}/\text{m} = \text{N/C}$ para $E_x$, e $\text{C}\cdot\text{V} = \text{J}$ para o trabalho.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Infinite charge distributions:** For an infinite charged line or sheet, the integral from $\infty$ diverges logarithmically or linearly, so one must choose a finite reference point $r_0$ where $V(r_0) = 0$.
-- **Time-varying magnetic fields:** When $\partial\mathbf{B}/\partial t \neq \mathbf{0}$, Faraday's law gives $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t \neq \mathbf{0}$; $\mathbf{E}$ is no longer conservative and cannot be written solely as $-\nabla V$.
+- **Distribuições de carga infinitas:** Para uma linha ou folha carregada infinita, a integral a partir de $\infty$ diverge logaritmicamente ou linearmente, de modo que se deve escolher um ponto de referência finito $r_0$ onde $V(r_0) = 0$.
+- **Campos magnéticos variáveis no tempo:** Quando $\partial\mathbf{B}/\partial t \neq \mathbf{0}$, a lei de Faraday dá $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t \neq \mathbf{0}$; $\mathbf{E}$ deixa de ser conservativo e não pode ser escrito apenas como $-\nabla V$.
 
-### Common mistake
+### Erro comum
 
-Forgetting the minus sign in $\mathbf{E} = -\nabla V$ or confusing $W_{\text{ext}} = +q\,\Delta V$ with the work done by the electric field $W_{\text{elec}} = -q\,\Delta V$. Another frequent error is treating $V = 0$ at a point as implying $\mathbf{E} = \mathbf{0}$ there; midpoint potential between $+q$ and $-q$ is zero even though $\mathbf{E}$ is large.
+Esquecer o sinal de menos em $\mathbf{E} = -\nabla V$ ou confundir $W_{\text{ext}} = +q\,\Delta V$ com o trabalho realizado pelo campo elétrico $W_{\text{elec}} = -q\,\Delta V$. Outro erro frequente é tratar $V = 0$ em um ponto como implicando $\mathbf{E} = \mathbf{0}$ ali; o potencial no ponto médio entre $+q$ e $-q$ é zero, embora $\mathbf{E}$ seja grande.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Electric field and field lines, Line integrals and Gradient of a multivariable function. It provides the foundation for Poisson and Laplace equations in electrostatics, Electrostatic potential energy and field energy density, Electrostatic equilibrium in conductors and shielding, Multipole expansion and electric dipoles, Membrane potential, Nernst and Goldman equations and Hydrogen atom energy spectrum and degeneracy.
+Esta aula se apoia em Campo elétrico e linhas de campo, Integrais de linha e Gradiente de uma função de várias variáveis. Ela fornece a base para Equações de Poisson e Laplace na eletrostática, Energia potencial eletrostática e densidade de energia do campo, Equilíbrio eletrostático em condutores e blindagem, Expansão multipolar e dipolos elétricos, Potencial de membrana, equações de Nernst e Goldman e Espectro de energia e degenerescência do átomo de hidrogênio.

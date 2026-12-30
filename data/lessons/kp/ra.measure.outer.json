@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covering by intervals",
-    "section": "Covering by intervals",
+    "label": "Cobertura por intervalos",
+    "section": "Cobertura por intervalos",
     "subgoals": [
-      "Cover a set by open intervals",
-      "Take the infimum of total lengths",
-      "Compute the measure of an interval"
+      "Cobrir um conjunto por intervalos abertos",
+      "Tomar o ínfimo dos comprimentos totais",
+      "Calcular a medida de um intervalo"
     ]
   },
   {
-    "label": "Monotonicity and subadditivity",
-    "section": "Monotonicity and subadditivity",
+    "label": "Monotonicidade e subaditividade",
+    "section": "Monotonicidade e subaditividade",
     "subgoals": [
-      "Show a subset has no larger measure",
-      "Bound a countable union",
-      "Handle a null set"
+      "Mostrar que um subconjunto não tem medida maior",
+      "Limitar uma união enumerável",
+      "Tratar um conjunto de medida nula"
     ]
   },
   {
-    "label": "From outer to Lebesgue",
-    "section": "From outer to Lebesgue",
+    "label": "Da medida exterior à de Lebesgue",
+    "section": "Da medida exterior à medida de Lebesgue",
     "subgoals": [
-      "Restrict to measurable sets",
-      "Check countable additivity",
-      "Compare with the length of an interval"
+      "Restringir aos conjuntos mensuráveis",
+      "Verificar a aditividade enumerável",
+      "Comparar com o comprimento de um intervalo"
     ]
   }
 ]

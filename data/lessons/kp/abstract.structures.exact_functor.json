@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Apply the functor",
-      "Check the sequence",
-      "Confirm exactness"
+      "Aplicar o funtor",
+      "Verificar a sequência",
+      "Confirmar a exatidão"
     ]
   },
   {
-    "label": "One-sided",
-    "section": "One-sided",
+    "label": "Unilateral",
+    "section": "Unilateral",
     "subgoals": [
-      "Keep the kernel",
-      "Compare with the cokernel",
-      "Name the side"
+      "Manter o núcleo",
+      "Comparar com o conúcleo",
+      "Nomear o lado"
     ]
   },
   {
-    "label": "Terms",
-    "section": "Terms",
+    "label": "Termos",
+    "section": "Termos",
     "subgoals": [
-      "Count the terms",
-      "Apply the functor",
-      "Compare the counts"
+      "Contar os termos",
+      "Aplicar o funtor",
+      "Comparar as contagens"
     ]
   }
 ]

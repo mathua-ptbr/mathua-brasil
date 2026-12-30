@@ -1,50 +1,50 @@
-# Coupled oscillators and normal modes
+# Osciladores acoplados e modos normais
 
-Connect two pendulums with a light spring and pull one aside: it swings for a few cycles, slows to a complete halt as its energy drains into the second pendulum, then steals the energy right back in mesmerizing beats! Though individual coordinates look complicated, every linear coupled system decomposes into a set of independent collective motions called normal modes, where every mass oscillates sinusoidally at one shared normal frequency with fixed amplitude ratios.
+Conecte dois pêndulos com uma mola leve e afaste um deles: ele oscila por alguns ciclos, desacelera até parar completamente enquanto sua energia se transfere para o segundo pêndulo, e então retoma a energia de volta em batimentos fascinantes! Embora as coordenadas individuais pareçam complicadas, todo sistema linear acoplado se decompõe em um conjunto de movimentos coletivos independentes chamados modos normais, nos quais cada massa oscila senoidalmente com uma frequência normal compartilhada e razões de amplitude fixas.
 
-## Definition
+## Definição
 
-For $N$ coupled masses with displacement vector $\mathbf{x} = (x_1, \dots, x_N)^T$ ($\text{m}$), symmetric positive-definite mass matrix $\mathbf{M}$ ($\text{kg}$) and symmetric stiffness matrix $\mathbf{K}$ ($\text{N/m}$), the linearized equations of motion are $\mathbf{M}\ddot{\mathbf{x}} + \mathbf{K}\mathbf{x} = \mathbf{0}$. Trying a normal mode $\mathbf{x}(t) = \mathbf{a}\cos(\omega t + \phi)$ yields the generalized eigenvalue problem
+Para $N$ massas acopladas com vetor de deslocamento $\mathbf{x} = (x_1, \dots, x_N)^T$ ($\text{m}$), matriz de massa simétrica definida positiva $\mathbf{M}$ ($\text{kg}$) e matriz de rigidez simétrica $\mathbf{K}$ ($\text{N/m}$), as equações de movimento linearizadas são $\mathbf{M}\ddot{\mathbf{x}} + \mathbf{K}\mathbf{x} = \mathbf{0}$. Tentando um modo normal $\mathbf{x}(t) = \mathbf{a}\cos(\omega t + \phi)$, obtém-se o problema de autovalores generalizado
 $$(\mathbf{K} - \omega^2\mathbf{M})\mathbf{a} = \mathbf{0}, \qquad \det(\mathbf{K} - \omega^2\mathbf{M}) = 0.$$
-Each eigenvalue $\omega_\alpha^2 \ge 0$ gives a normal frequency $\omega_\alpha$ ($\text{rad/s}$), and its eigenvector $\mathbf{a}_\alpha$ specifies the relative displacements in mode $\alpha$.
+Cada autovalor $\omega_\alpha^2 \ge 0$ fornece uma frequência normal $\omega_\alpha$ ($\text{rad/s}$), e seu autovetor $\mathbf{a}_\alpha$ especifica os deslocamentos relativos no modo $\alpha$.
 
-## Two-mass symmetric coupled oscillator
+## Oscilador acoplado simétrico de duas massas
 
-Two identical masses $m$ connected to fixed walls by outer springs $k$ and to each other by a central coupling spring $k_c$ obey $m\ddot{x}_1 = -kx_1 - k_c(x_1 - x_2)$ and $m\ddot{x}_2 = -kx_2 - k_c(x_2 - x_1)$. Adding and subtracting decouples the system into two normal modes:
-- Symmetric in-phase mode ($x_1 = x_2$, central spring unstretched): $\omega_1 = \sqrt{k/m}$.
-- Antisymmetric out-of-phase mode ($x_1 = -x_2$, central spring doubly compressed): $\omega_2 = \sqrt{(k + 2k_c)/m}$.
+Duas massas idênticas $m$ conectadas a paredes fixas por molas externas $k$ e entre si por uma mola de acoplamento central $k_c$ obedecem a $m\ddot{x}_1 = -kx_1 - k_c(x_1 - x_2)$ e $m\ddot{x}_2 = -kx_2 - k_c(x_2 - x_1)$. Somando e subtraindo, o sistema se desacopla em dois modos normais:
+- Modo simétrico em fase ($x_1 = x_2$, mola central não distendida): $\omega_1 = \sqrt{k/m}$.
+- Modo antissimétrico em oposição de fase ($x_1 = -x_2$, mola central duplamente comprimida): $\omega_2 = \sqrt{(k + 2k_c)/m}$.
 
-## Normal coordinates, superposition and beat frequency
+## Coordenadas normais, superposição e frequência de batimento
 
-Defining normal coordinates $q_1 = (x_1 + x_2)/\sqrt{2}$ and $q_2 = (x_1 - x_2)/\sqrt{2}$ turns the coupled system into two uncoupled 1D oscillators: $\ddot{q}_1 + \omega_1^2 q_1 = 0$ and $\ddot{q}_2 + \omega_2^2 q_2 = 0$. Releasing mass 1 from $x_1(0) = A, x_2(0) = 0$ excites both modes equally, producing energy-exchange beats at envelope beat frequency $\omega_{\text{beat}} = |\omega_2 - \omega_1|$ (full energy transfer in time $t_{\text{transfer}} = \pi/|\omega_2 - \omega_1|$).
+Definindo as coordenadas normais $q_1 = (x_1 + x_2)/\sqrt{2}$ e $q_2 = (x_1 - x_2)/\sqrt{2}$, o sistema acoplado se transforma em dois osciladores unidimensionais desacoplados: $\ddot{q}_1 + \omega_1^2 q_1 = 0$ e $\ddot{q}_2 + \omega_2^2 q_2 = 0$. Liberar a massa 1 a partir de $x_1(0) = A, x_2(0) = 0$ excita ambos os modos igualmente, produzindo batimentos de troca de energia com frequência de batimento da envoltória $\omega_{\text{beat}} = |\omega_2 - \omega_1|$ (transferência total de energia no tempo $t_{\text{transfer}} = \pi/|\omega_2 - \omega_1|$).
 
-## Free molecular modes and zero-frequency translation
+## Modos moleculares livres e translação de frequência zero
 
-For a free diatomic molecule (two masses $m_1, m_2$ joined by spring $k$ with no walls), $\det(\mathbf{K} - \omega^2\mathbf{M}) = 0$ yields one zero-frequency rigid translation mode ($\omega_1 = 0$, $x_1 = x_2$) and one internal stretch mode with reduced mass $\mu = m_1 m_2/(m_1 + m_2)$:
+Para uma molécula diatômica livre (duas massas $m_1, m_2$ unidas por uma mola $k$ sem paredes), $\det(\mathbf{K} - \omega^2\mathbf{M}) = 0$ fornece um modo de translação rígida de frequência zero ($\omega_1 = 0$, $x_1 = x_2$) e um modo de estiramento interno com massa reduzida $\mu = m_1 m_2/(m_1 + m_2)$:
 $$\omega_2 = \sqrt{\frac{k}{\mu}} = \sqrt{k\left(\frac{1}{m_1} + \frac{1}{m_2}\right)}.$$
 
-## Derivation
+## Dedução
 
-For two equal masses $m$ with wall springs $k$ and coupling spring $k_c$, the matrices are $\mathbf{M} = m\mathbf{1}$ and $\mathbf{K} = \begin{pmatrix} k + k_c & -k_c \\ -k_c & k + k_c \end{pmatrix}$. Setting $\det(\mathbf{K} - m\omega^2\mathbf{1}) = 0$ gives
+Para duas massas iguais $m$ com molas de parede $k$ e mola de acoplamento $k_c$, as matrizes são $\mathbf{M} = m\mathbf{1}$ e $\mathbf{K} = \begin{pmatrix} k + k_c & -k_c \\ -k_c & k + k_c \end{pmatrix}$. Impondo $\det(\mathbf{K} - m\omega^2\mathbf{1}) = 0$, obtém-se
 $$(k + k_c - m\omega^2)^2 - k_c^2 = 0 \implies k + k_c - m\omega^2 = \pm k_c.$$
-Choosing $+k_c$ gives $m\omega_1^2 = k$ with eigenvector $(1, 1)^T$; choosing $-k_c$ gives $m\omega_2^2 = k + 2k_c$ with eigenvector $(1, -1)^T$. Since $\mathbf{K}$ is symmetric, distinct eigenvectors are strictly orthogonal under $\mathbf{M}$ ($\mathbf{a}_1^T\mathbf{M}\mathbf{a}_2 = 0$).
+Escolhendo $+k_c$, obtém-se $m\omega_1^2 = k$ com autovetor $(1, 1)^T$; escolhendo $-k_c$, obtém-se $m\omega_2^2 = k + 2k_c$ com autovetor $(1, -1)^T$. Como $\mathbf{K}$ é simétrica, autovetores distintos são estritamente ortogonais em relação a $\mathbf{M}$ ($\mathbf{a}_1^T\mathbf{M}\mathbf{a}_2 = 0$).
 
-## Worked example
+## Exemplo resolvido
 
-Two identical carts of mass $m = 2\text{ kg}$ are tied to walls by outer springs $k = 18\text{ N/m}$ and linked by a center spring $k_c = 16\text{ N/m}$. Find both normal frequencies $\omega_1$ and $\omega_2$ and the beat transfer time $t_{\text{transfer}}$ when one cart is pulled aside and released from rest.
+Dois carrinhos idênticos de massa $m = 2\text{ kg}$ estão presos a paredes por molas externas $k = 18\text{ N/m}$ e ligados por uma mola central $k_c = 16\text{ N/m}$. Encontre ambas as frequências normais $\omega_1$ e $\omega_2$ e o tempo de transferência de batimento $t_{\text{transfer}}$ quando um carrinho é afastado e liberado a partir do repouso.
 
-Compute the symmetric mode frequency: $\omega_1 = \sqrt{k/m} = \sqrt{18/2} = \sqrt{9} = 3\text{ rad/s}$. Compute the antisymmetric mode frequency:
+Calcule a frequência do modo simétrico: $\omega_1 = \sqrt{k/m} = \sqrt{18/2} = \sqrt{9} = 3\text{ rad/s}$. Calcule a frequência do modo antissimétrico:
 $$\omega_2 = \sqrt{\frac{k + 2k_c}{m}} = \sqrt{\frac{18 + 32}{2}} = \sqrt{25} = 5\text{ rad/s}.$$
-The beat difference is $\omega_2 - \omega_1 = 5 - 3 = 2\text{ rad/s}$, so complete energy transfer from cart 1 to cart 2 occurs at $t_{\text{transfer}} = \pi/(\omega_2 - \omega_1) = \pi/2 \approx 1.57\text{ s}$. Dimensional check: $\sqrt{(\text{N/m})/\text{kg}} = \text{rad/s}$.
+A diferença de batimento é $\omega_2 - \omega_1 = 5 - 3 = 2\text{ rad/s}$, então a transferência completa de energia do carrinho 1 para o carrinho 2 ocorre em $t_{\text{transfer}} = \pi/(\omega_2 - \omega_1) = \pi/2 \approx 1,57\text{ s}$. Verificação dimensional: $\sqrt{(\text{N/m})/\text{kg}} = \text{rad/s}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $k_c \to 0$, $\omega_2 \to \omega_1 = \sqrt{k/m}$ and the two oscillators become independent (infinite transfer time). When $k \to 0$ (no walls), $\omega_1 = 0$ (free center-of-mass drift) and $\omega_2 = \sqrt{2k_c/m}$ (free two-mass stretch). Normal-mode superposition assumes linear restoring forces (small amplitudes) and negligible damping; strong nonlinear coupling mixes modes and leads to energy sharing (Fermi-Pasta-Ulam-Tsingou dynamics).
+Quando $k_c \to 0$, $\omega_2 \to \omega_1 = \sqrt{k/m}$ e os dois osciladores se tornam independentes (tempo de transferência infinito). Quando $k \to 0$ (sem paredes), $\omega_1 = 0$ (deriva livre do centro de massa) e $\omega_2 = \sqrt{2k_c/m}$ (estiramento livre de duas massas). A superposição de modos normais pressupõe forças restauradoras lineares (pequenas amplitudes) e amortecimento desprezível; acoplamento não linear forte mistura os modos e leva ao compartilhamento de energia (dinâmica de Fermi-Pasta-Ulam-Tsingou).
 
-### Common mistake
+### Erro comum
 
-Students often write $\omega_2 = \sqrt{(k + k_c)/m}$ for the antisymmetric mode instead of $\sqrt{(k + 2k_c)/m}$. When mass 1 moves $+a$ and mass 2 moves $-a$, the coupling spring changes length by $2a$, doubling its restoring force on each mass.
+Estudantes frequentemente escrevem $\omega_2 = \sqrt{(k + k_c)/m}$ para o modo antissimétrico em vez de $\sqrt{(k + 2k_c)/m}$. Quando a massa 1 se desloca $+a$ e a massa 2 se desloca $-a$, a mola de acoplamento varia de comprimento em $2a$, dobrando sua força restauradora sobre cada massa.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Simple harmonic oscillator dynamics and Eigenvalues and eigenvectors concept. It prepares Phonons and the Debye model of solids and Lagrangian mechanics for physical systems.
+Esta aula se baseia em Dinâmica do oscilador harmônico simples e no conceito de Autovalores e autovetores. Ela prepara para Fônons e o modelo de Debye para sólidos e Mecânica lagrangiana para sistemas físicos.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Colour properly",
-      "Inspect every colour pair",
-      "Require a forest"
+      "Colorir adequadamente",
+      "Inspecionar cada par de cores",
+      "Exigir uma floresta"
     ]
   },
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "A cota",
+    "section": "A cota",
     "subgoals": [
-      "State the degree bound",
-      "Compare trees and complete graphs",
-      "Note the gap to ordinary colouring"
+      "Enunciar a cota de grau",
+      "Comparar árvores e grafos completos",
+      "Observar a diferença em relação à coloração comum"
     ]
   },
   {
-    "label": "Basic values",
-    "section": "Basic values",
+    "label": "Valores básicos",
+    "section": "Valores básicos",
     "subgoals": [
-      "Colour a tree",
-      "Colour a complete graph",
-      "Colour a cycle"
+      "Colorir uma árvore",
+      "Colorir um grafo completo",
+      "Colorir um ciclo"
     ]
   }
 ]

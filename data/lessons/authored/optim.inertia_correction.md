@@ -1,19 +1,19 @@
-# Inertia correction
+# Correção de inércia
 
-A trust-region step needs the reduced Hessian to be positive definite. Inertia correction shifts the Hessian until the KKT factorisation reports the right number of negative eigenvalues.
+Um passo de região de confiança precisa que a Hessiana reduzida seja positiva definida. A correção de inércia desloca a Hessiana até que a fatoração KKT reporte o número correto de autovalores negativos.
 
-## The inertia test
+## O teste de inércia
 
-A symmetric factorisation yields the number of positive, negative and zero eigenvalues of the shifted matrix. The step is a descent step only when the reduced Hessian has the expected inertia.
+Uma fatoração simétrica fornece o número de autovalores positivos, negativos e nulos da matriz deslocada. O passo é um passo de descida somente quando a Hessiana reduzida tem a inércia esperada.
 
-## The shift
+## O deslocamento
 
-If the inertia is wrong the primal block is shifted by a positive multiple of the identity and the factorisation is repeated. The shift is increased until the inertia matches, so the step approaches a gradient direction in the worst case.
+Se a inércia estiver errada, o bloco primal é deslocado por um múltiplo positivo da identidade e a fatoração é repetida. O deslocamento é aumentado até que a inércia corresponda, de modo que o passo se aproxima de uma direção de gradiente no pior caso.
 
-## The trade
+## O compromisso
 
-A large shift produces a short, safe step and slow progress. An adaptive update that increases the shift on failure and decreases it on success keeps the method close to a pure Newton step when the problem allows it.
+Um deslocamento grande produz um passo curto e seguro e um progresso lento. Uma atualização adaptativa que aumenta o deslocamento em caso de falha e o diminui em caso de sucesso mantém o método próximo de um passo de Newton puro quando o problema permite.
 
-To check your understanding, factor the KKT matrix, add a multiple of identity and shorten the step.
+Para verificar seu entendimento, fatore a matriz KKT, adicione um múltiplo da identidade e encurte o passo.
 
-Inertia correction is the mechanism that keeps a constrained Newton method moving when the local model is not convex.
+A correção de inércia é o mecanismo que mantém um método de Newton com restrições em movimento quando o modelo local não é convexo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cardinal numbers",
-    "section": "Cardinal numbers",
+    "label": "Números cardinais",
+    "section": "Números cardinais",
     "subgoals": [
-      "Define equipotence",
-      "Name the cardinal of a finite set",
-      "Compare two countable sets"
+      "Definir equipotência",
+      "Nomear o cardinal de um conjunto finito",
+      "Comparar dois conjuntos enumeráveis"
     ]
   },
   {
-    "label": "Sums and products",
-    "section": "Sums and products",
+    "label": "Somas e produtos",
+    "section": "Somas e produtos",
     "subgoals": [
-      "Add cardinalities of disjoint sets",
-      "Multiply cardinalities of products",
-      "Compute the power set cardinality"
+      "Somar cardinalidades de conjuntos disjuntos",
+      "Multiplicar cardinalidades de produtos",
+      "Calcular a cardinalidade do conjunto das partes"
     ]
   },
   {
-    "label": "Counting the continuum",
-    "section": "Counting the continuum",
+    "label": "Contando o contínuo",
+    "section": "Contando o contínuo",
     "subgoals": [
-      "Show the reals are uncountable",
-      "Compare the cardinal of the continuum",
-      "State the continuum hypothesis"
+      "Mostrar que os reais são não enumeráveis",
+      "Comparar o cardinal do contínuo",
+      "Enunciar a hipótese do contínuo"
     ]
   }
 ]

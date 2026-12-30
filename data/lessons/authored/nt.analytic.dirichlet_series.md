@@ -1,21 +1,21 @@
-# Dirichlet series of arithmetic functions
+# Séries de Dirichlet de funções aritméticas
 
-A Dirichlet series encodes an arithmetic function as a sum over the positive integers. Multiplication of series becomes Dirichlet convolution of the coefficients.
+Uma série de Dirichlet codifica uma função aritmética como uma soma sobre os inteiros positivos. A multiplicação de séries torna-se a convolução de Dirichlet dos coeficientes.
 
-## Definition
+## Definição
 
-For a sequence a(n), the Dirichlet series is the sum of a(n) n^{-s}. It converges in a right half-plane, and its abscissa of convergence depends on how fast a(n) grows.
+Para uma sequência a(n), a série de Dirichlet é a soma de a(n) n^{-s}. Ela converge em um semiplano à direita, e sua abcissa de convergência depende de quão rápido a(n) cresce.
 
-## Products and convolution
+## Produtos e convolução
 
-The product of two Dirichlet series has coefficients given by Dirichlet convolution. This is why the divisor function generates the square of the zeta function.
+O produto de duas séries de Dirichlet tem coeficientes dados pela convolução de Dirichlet. É por isso que a função divisor gera o quadrado da função zeta.
 
-## Coefficients of powers
+## Coeficientes de potências
 
-In the k-th power of the zeta function, the coefficient at a prime power p^a is the binomial coefficient that counts ordered factorisations into k parts.
+Na k-ésima potência da função zeta, o coeficiente em uma potência de primo p^a é o coeficiente binomial que conta fatorações ordenadas em k partes.
 
-To check your understanding, write the series, multiply two series and expand a prime power.
+Para verificar sua compreensão, escreva a série, multiplique duas séries e expanda uma potência de primo.
 
-A Dirichlet series turns convolution into multiplication, and prime powers expose the binomial coefficients behind that product.
+Uma série de Dirichlet transforma convolução em multiplicação, e as potências de primos expõem os coeficientes binomiais por trás desse produto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

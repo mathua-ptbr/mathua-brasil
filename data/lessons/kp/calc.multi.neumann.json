@@ -1,29 +1,29 @@
 [
   {
-    "label": "Normal derivative",
-    "section": "Normal derivative",
+    "label": "Derivada normal",
+    "section": "Derivada normal",
     "subgoals": [
-      "Write the governing relation for the neumann problem",
-      "Substitute the given values in the normal derivative step",
-      "Simplify and state the normal derivative result"
+      "Escrever a relação que rege o problema de Neumann",
+      "Substituir os valores dados na etapa da derivada normal",
+      "Simplificar e enunciar o resultado da derivada normal"
     ]
   },
   {
-    "label": "Compatibility integral",
-    "section": "Compatibility integral",
+    "label": "Integral de compatibilidade",
+    "section": "Integral de compatibilidade",
     "subgoals": [
-      "Write the governing relation for the neumann problem",
-      "Substitute the given values in the compatibility integral step",
-      "Simplify and state the compatibility integral result"
+      "Escrever a relação que rege o problema de Neumann",
+      "Substituir os valores dados na etapa da integral de compatibilidade",
+      "Simplificar e enunciar o resultado da integral de compatibilidade"
     ]
   },
   {
-    "label": "Constant shift",
-    "section": "Constant shift",
+    "label": "Deslocamento constante",
+    "section": "Deslocamento constante",
     "subgoals": [
-      "Write the governing relation for the neumann problem",
-      "Substitute the given values in the constant shift step",
-      "Simplify and state the constant shift result"
+      "Escrever a relação que rege o problema de Neumann",
+      "Substituir os valores dados na etapa do deslocamento constante",
+      "Simplificar e enunciar o resultado do deslocamento constante"
     ]
   }
 ]

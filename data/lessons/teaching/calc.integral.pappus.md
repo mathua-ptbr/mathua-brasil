@@ -1,17 +1,17 @@
-# Pappus's Centroid Theorem
+# Teorema do centroide de Pappus
 
-**Pappus's centroid theorem:** When a plane region of area $A$ is revolved about an external axis in its plane that does not cut the region, the volume swept is $V = 2\pi d A$, where $d$ is the distance from the centroid to the axis. The same theorem gives a surface area when a curve of length $L$ is revolved: $S = 2\pi d L$.
+**Teorema do centroide de Pappus:** Quando uma região plana de área $A$ é girada em torno de um eixo externo em seu plano que não corta a região, o volume gerado é $V = 2\pi d A$, em que $d$ é a distância do centroide ao eixo. O mesmo teorema fornece uma área de superfície quando uma curva de comprimento $L$ é girada: $S = 2\pi d L$.
 
-## Revolving a region about an external axis
+## Girar uma região em torno de um eixo externo
 
-The centroid travels a circular path of circumference $2\pi d$, and the swept volume is the area times the distance that its centroid travels. The theorem converts a solid-of-revolution integral into a product, provided the axis is external and the region does not cross it.
+O centroide percorre uma trajetória circular de comprimento $2\pi d$, e o volume gerado é a área multiplicada pela distância percorrida por seu centroide. O teorema converte uma integral de sólido de revolução em um produto, desde que o eixo seja externo e a região não o atravesse.
 
-## Worked: a rectangle and a triangle
+## Resolvido: um retângulo e um triângulo
 
-1. A rectangle of area 6 with its centroid 5 units from the axis sweeps $2\pi \cdot 5 \cdot 6 = 60\pi$.
-2. A triangle of area 4 with centroid 3 units from the axis sweeps $2\pi \cdot 3 \cdot 4 = 24\pi$.
-3. A region of area 10 with its centroid 1 unit from the axis sweeps $20\pi$.
+1. Um retângulo de área 6 com seu centroide a 5 unidades do eixo gera $2\pi \cdot 5 \cdot 6 = 60\pi$.
+2. Um triângulo de área 4 com centroide a 3 unidades do eixo gera $2\pi \cdot 3 \cdot 4 = 24\pi$.
+3. Uma região de área 10 com seu centroide a 1 unidade do eixo gera $20\pi$.
 
-## The conditions that make it valid
+## As condições que o tornam válido
 
-The axis must lie outside the region, in the same plane, and must not cut it; otherwise the revolution self-intersects and the product no longer counts distinct volume. The centroid distance is measured perpendicular to the axis. The theorem is a shortcut, not a replacement for the disk or shell method, and the two must agree whenever both apply.
+O eixo deve estar fora da região, no mesmo plano, e não pode cortá-la; caso contrário, a revolução se autointersecta e o produto deixa de contar volume distinto. A distância do centroide é medida perpendicularmente ao eixo. O teorema é um atalho, não um substituto do método dos discos ou das cascas, e os dois devem concordar sempre que ambos se aplicarem.

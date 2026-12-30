@@ -1,21 +1,21 @@
-# Finite elements
+# Elementos finitos
 
-The finite element method approximates the solution by piecewise polynomials on a mesh. It enforces the weak form element by element, which suits irregular geometry.
+O método dos elementos finitos aproxima a solução por polinômios definidos por partes sobre uma malha. Ele impõe a forma fraca elemento por elemento, o que se adapta a geometrias irregulares.
 
-## Weak form
+## Forma fraca
 
-Multiplying by a test function and integrating by parts lowers the derivative order. Boundary conditions enter the integral rather than the approximation space.
+Multiplicar por uma função de teste e integrar por partes reduz a ordem das derivadas. As condições de contorno entram na integral em vez de no espaço de aproximação.
 
-## Basis functions
+## Funções de base
 
-Each node carries a hat function that equals one there and zero at neighbouring nodes. In one dimension n elements give n+1 nodes.
+Cada nó carrega uma função chapéu que vale um nesse nó e zero nos nós vizinhos. Em uma dimensão, n elementos dão n+1 nós.
 
-## Assembly
+## Montagem
 
-Element matrices are added into the global matrix at shared nodes. The global matrix is sparse because each basis function overlaps only its neighbours.
+As matrizes dos elementos são somadas à matriz global nos nós compartilhados. A matriz global é esparsa porque cada função de base se sobrepõe apenas aos seus vizinhos.
 
-To check your understanding, multiply by a test function, draw a hat function and assemble element matrices.
+Para verificar seu entendimento, multiplique por uma função de teste, desenhe uma função chapéu e monte as matrizes dos elementos.
 
-The weak form moves differentiation onto test functions and leaves a sparse system.
+A forma fraca transfere a derivação para as funções de teste e deixa um sistema esparso.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

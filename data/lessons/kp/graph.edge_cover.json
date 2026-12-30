@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covering every vertex",
-    "section": "Covering every vertex",
+    "label": "Cobrindo todos os vértices",
+    "section": "Cobrindo todos os vértices",
     "subgoals": [
-      "Identify every vertex that must be covered.",
-      "Choose edges that touch all vertices.",
-      "Minimize the number of chosen edges."
+      "Identifique todos os vértices que precisam ser cobertos.",
+      "Escolha arestas que toquem todos os vértices.",
+      "Minimize o número de arestas escolhidas."
     ]
   },
   {
-    "label": "Testing a proposed cover",
-    "section": "Testing a proposed cover",
+    "label": "Testando uma cobertura proposta",
+    "section": "Testando uma cobertura proposta",
     "subgoals": [
-      "Mark the endpoints of every proposed edge.",
-      "Count the vertices that remain unmarked.",
-      "Decide whether the proposed set is an edge cover."
+      "Marque as extremidades de cada aresta proposta.",
+      "Conte os vértices que permanecem não marcados.",
+      "Decida se o conjunto proposto é uma cobertura por arestas."
     ]
   },
   {
-    "label": "Edge covers and matchings",
-    "section": "Edge covers and matchings",
+    "label": "Coberturas por arestas e emparelhamentos",
+    "section": "Coberturas de arestas e emparelhamentos",
     "subgoals": [
-      "Find a maximum matching.",
-      "Subtract its size from the number of vertices.",
-      "Check that no vertex is isolated."
+      "Encontre um emparelhamento máximo.",
+      "Subtraia seu tamanho do número de vértices.",
+      "Verifique que nenhum vértice está isolado."
     ]
   }
 ]

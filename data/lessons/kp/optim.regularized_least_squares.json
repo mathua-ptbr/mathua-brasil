@@ -1,29 +1,29 @@
 [
   {
-    "label": "The penalty",
-    "section": "The penalty",
+    "label": "A penalidade",
+    "section": "A penalidade",
     "subgoals": [
-      "Write the penalised objective",
-      "Evaluate it",
-      "Shift the diagonal"
+      "Escrever o objetivo penalizado",
+      "Calculá-lo",
+      "Deslocar a diagonal"
     ]
   },
   {
-    "label": "The effect",
-    "section": "The effect",
+    "label": "O efeito",
+    "section": "O efeito",
     "subgoals": [
-      "Compare two penalties",
-      "Measure the shrinkage",
-      "Read the residual"
+      "Comparar duas penalidades",
+      "Medir a retração",
+      "Ler o resíduo"
     ]
   },
   {
-    "label": "Choosing the penalty",
-    "section": "Choosing the penalty",
+    "label": "Escolher a penalidade",
+    "section": "Escolhendo a penalidade",
     "subgoals": [
-      "Try a grid",
-      "Validate",
-      "Choose a strength"
+      "Testar uma grade",
+      "Validar",
+      "Escolher uma intensidade"
     ]
   }
 ]

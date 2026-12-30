@@ -1,103 +1,103 @@
-# Rings
+# Anéis
 
 
-## Definition
+## Definição
 
-A ring is an algebraic structure that extends the notion of a group by introducing a second binary operation. The concept arises from the observation that several fundamental objects, such as the integers, the polynomials with real coefficients, and the square matrices of a given size, share a common pattern. They admit both an addition and a multiplication, the two operations interact in a predictable way, and yet multiplication need not be commutative and need not admit inverses. A ring is a set \(R\) together with two binary operations \(+\) and \(\cdot\) (addition and multiplication), satisfying the following axioms:
+Um anel é uma estrutura algébrica que estende a noção de grupo ao introduzir uma segunda operação binária. O conceito surge da observação de que vários objetos fundamentais, como os números inteiros, os polinômios com coeficientes reais e as matrizes quadradas de uma dada ordem, compartilham um padrão comum. Eles admitem tanto uma adição quanto uma multiplicação, as duas operações interagem de maneira previsível e, ainda assim, a multiplicação não precisa ser comutativa nem precisa admitir inversos. Um anel é um conjunto \(R\) junto com duas operações binárias \(+\) e \(\cdot\) (adição e multiplicação), satisfazendo os seguintes axiomas:
 
-- \((R, +)\) is an abelian group. In particular, there exists an element \(0 \in R\) such that \(a + 0 = a\) for all \(a \in R\), and for every \(a \in R\) there exists \(-a \in R\) with \(a + (-a) = 0\).
-- Associativity of multiplication: for all \(a, b, c \in R\), one has \((a \cdot b) \cdot c = a \cdot (b \cdot c)\).
-- Distributivity: for all \(a, b, c \in R\), one has \(a \cdot (b + c) = a \cdot b + a \cdot c\) and \((a + b) \cdot c = a \cdot c + b \cdot c\).
+- \((R, +)\) é um grupo abeliano. Em particular, existe um elemento \(0 \in R\) tal que \(a + 0 = a\) para todo \(a \in R\), e para cada \(a \in R\) existe \(-a \in R\) com \(a + (-a) = 0\).
+- Associatividade da multiplicação: para todos \(a, b, c \in R\), tem-se \((a \cdot b) \cdot c = a \cdot (b \cdot c)\).
+- Distributividade: para todos \(a, b, c \in R\), tem-se \(a \cdot (b + c) = a \cdot b + a \cdot c\) e \((a + b) \cdot c = a \cdot c + b \cdot c\).
 
-A ring \((R, +, \cdot)\) is called commutative if \(a \cdot b = b \cdot a\) for all \(a, b \in R\). It is called a ring with unity, or unital ring, if there exists a multiplicative identity element \(1 \in R\) such that \(1 \cdot a = a \cdot 1 = a\) for all \(a \in R\).
+Um anel \((R, +, \cdot)\) é chamado de comutativo se \(a \cdot b = b \cdot a\) para todos \(a, b \in R\). Ele é chamado de anel com unidade, ou anel unitário, se existe um elemento identidade multiplicativo \(1 \in R\) tal que \(1 \cdot a = a \cdot 1 = a\) para todo \(a \in R\).
 
-## Properties
+## Propriedades
 
-Several consequences follow directly from the axioms. For any \(a \in R\), multiplication by the additive identity satisfies \(a \cdot 0 = 0 \cdot a = 0\). This is a consequence of distributivity. One writes:
+Várias consequências decorrem diretamente dos axiomas. Para qualquer \(a \in R\), a multiplicação pelo elemento neutro aditivo satisfaz \(a \cdot 0 = 0 \cdot a = 0\). Isso é uma consequência da distributividade. Escreve-se:
 
 \[a \cdot 0 = a \cdot (0 + 0) = a \cdot 0 + a \cdot 0\]
 
-and then cancels \(a \cdot 0\) from both sides using the group structure of \((R, +)\). Similarly, for all \(a, b \in R\) one has the following identity:
+e então cancela-se \(a \cdot 0\) de ambos os lados usando a estrutura de grupo de \((R, +)\). De modo análogo, para todos \(a, b \in R\) tem-se a seguinte identidade:
 
 \[
 (-a) \cdot b = a \cdot (-b) = -(a \cdot b)
 \]
 
-In particular, \((-1) \cdot a = -a\) whenever \(R\) has a unity. These sign rules hold in any ring.
+Em particular, \((-1) \cdot a = -a\) sempre que \(R\) possui unidade. Essas regras de sinais valem em qualquer anel.
 
-+ A nonzero element \(a \in R\) is called a zero divisor if there exists a nonzero element \(b \in R\) such that \(a \cdot b = 0\) or \(b \cdot a = 0\).
++ Um elemento não nulo \(a \in R\) é chamado de divisor de zero se existe um elemento não nulo \(b \in R\) tal que \(a \cdot b = 0\) ou \(b \cdot a = 0\).
 
-+ Zero divisors are a feature that distinguishes rings from fields: in a field, no nonzero element can be a zero divisor.
++ Os divisores de zero são uma característica que distingue os anéis dos corpos: em um corpo, nenhum elemento não nulo pode ser divisor de zero.
 
-+ A commutative ring with unity that contains no zero divisors is called an integral domain.
++ Um anel comutativo com unidade que não contém divisores de zero é chamado de domínio de integridade.
 
-## Algebraic hierarchy
+## Hierarquia algébrica
 
-A group is the most elementary of these structures. It consists of a set equipped with a single binary operation satisfying closure, associativity, the existence of an identity element, and the existence of inverses.
+Um grupo é a mais elementar dessas estruturas. Ele consiste em um conjunto equipado com uma única operação binária que satisfaz fechamento, associatividade, existência de um elemento neutro e existência de inversos.
 
-A ring extends this framework by introducing a second operation, multiplication, required to be associative and to distribute over addition, but not necessarily commutative and not required to admit inverses.
+Um anel estende esse arcabouço ao introduzir uma segunda operação, a multiplicação, exigida associativa e distributiva em relação à adição, mas não necessariamente comutativa e sem exigir que admita inversos.
 
-When the additional requirement that every nonzero element possess a multiplicative inverse is imposed on a commutative ring with unity, the structure becomes a field. The three structures thus form a chain of increasing rigidity:
+Quando a exigência adicional de que todo elemento não nulo possua um inverso multiplicativo é imposta a um anel comutativo com unidade, a estrutura torna-se um corpo. As três estruturas formam, assim, uma cadeia de rigidez crescente:
 
-- A group carries one operation with inverses.
-- A ring carries two operations, with inverses guaranteed only for addition.
-- A field carries two operations, with inverses guaranteed for both addition and all nonzero elements under multiplication.
+- Um grupo carrega uma operação com inversos.
+- Um anel carrega duas operações, com inversos garantidos apenas para a adição.
+- Um corpo carrega duas operações, com inversos garantidos tanto para a adição quanto para todos os elementos não nulos sob multiplicação.
 
-> The integers \(\\mathbb{Z}\) are the most natural example of a ring that is not a field: every integer has an additive inverse, yet \(2^{-1}\) does not belong to \(\\mathbb{Z}.\) The rational numbers \(\\mathbb{Q}\), by contrast, form a field.
+> Os números inteiros \(\mathbb{Z}\) são o exemplo mais natural de um anel que não é um corpo: todo inteiro possui inverso aditivo, mas \(2^{-1}\) não pertence a \(\mathbb{Z}.\) Os números racionais \(\mathbb{Q}\), por contraste, formam um corpo.
 
-## Examples
+## Exemplos
 
-The set \(\mathbb{Z}\) of integers, equipped with ordinary addition and multiplication, is the most simple example of a commutative ring with unity. The additive identity is 0, the multiplicative identity is 1, and every integer has an additive inverse. The integers form an integral domain, since the product of two nonzero integers is always nonzero.
+O conjunto \(\mathbb{Z}\) dos números inteiros, equipado com a adição e a multiplicação usuais, é o exemplo mais simples de um anel comutativo com unidade. O elemento neutro aditivo é 0, o elemento identidade multiplicativo é 1, e todo inteiro possui inverso aditivo. Os inteiros formam um domínio de integridade, pois o produto de dois inteiros não nulos é sempre não nulo.
 
-The set of polynomials with real coefficients, denoted \(\mathbb{R}[x]\), forms a commutative ring with unity under the usual addition and multiplication of polynomials. The additive identity is the zero polynomial, and the multiplicative identity is the constant polynomial 1. This ring is also an integral domain.
+O conjunto dos polinômios com coeficientes reais, denotado por \(\mathbb{R}[x]\), forma um anel comutativo com unidade sob a adição e a multiplicação usuais de polinômios. O elemento neutro aditivo é o polinômio nulo, e o elemento identidade multiplicativo é o polinômio constante 1. Esse anel também é um domínio de integridade.
 
 
-Let \(n\) be a positive integer. The set \(\mathbb{Z}/n\mathbb{Z} = \{0, 1, \ldots, n-1\}\), equipped with addition and multiplication modulo \(n\), forms a commutative ring with unity. For example, in \(\mathbb{Z}/6\mathbb{Z}\) one has \(2 \cdot 3 = 0\), so 2 and 3 are zero divisors and \(\mathbb{Z}/6\mathbb{Z}\) is not an integral domain. When \(n\) is prime, however, \(\mathbb{Z}/n\mathbb{Z}\) contains no zero divisors and is in fact a field.
+Seja \(n\) um inteiro positivo. O conjunto \(\mathbb{Z}/n\mathbb{Z} = \{0, 1, \ldots, n-1\}\), equipado com a adição e a multiplicação módulo \(n\), forma um anel comutativo com unidade. Por exemplo, em \(\mathbb{Z}/6\mathbb{Z}\) tem-se \(2 \cdot 3 = 0\), logo 2 e 3 são divisores de zero e \(\mathbb{Z}/6\mathbb{Z}\) não é um domínio de integridade. Quando \(n\) é primo, entretanto, \(\mathbb{Z}/n\mathbb{Z}\) não contém divisores de zero e é, de fato, um corpo.
 
-Let \(F\) be a field and let \(n\) be a positive integer. The set \(\mathrm{M}\_n(F)\) of all \(n \times n\) matrices with entries in \(F\) forms a ring under matrix addition and multiplication. The additive identity is the zero matrix, and the multiplicative identity is the identity matrix \(I_n\). For \(n \geq 2\), this ring is not commutative, since matrix multiplication does not commute in general, and it contains zero divisors.
+Seja \(F\) um corpo e seja \(n\) um inteiro positivo. O conjunto \(\mathrm{M}\_n(F)\) de todas as matrizes \(n \times n\) com entradas em \(F\) forma um anel sob a adição e a multiplicação de matrizes. O elemento neutro aditivo é a matriz nula, e o elemento identidade multiplicativo é a matriz identidade \(I_n\). Para \(n \geq 2\), esse anel não é comutativo, pois a multiplicação de matrizes não comuta em geral, e contém divisores de zero.
 
-## Subrings
+## Subanéis
 
-A subset \(S\) of a ring \(R\) is called a subring if \(S\) is itself a ring under the operations inherited from \(R\). A nonempty subset \(S \subseteq R\) is a subring of \(R\) if and only if it is closed under subtraction and under multiplication, that is, for all \(a, b \in S\) one has \(a - b \in S\) and \(a \cdot b \in S\). Closure under subtraction is equivalent to requiring that \(S\) be a subgroup of \((R, +)\), and closure under multiplication then ensures that the second operation is also well-defined on \(S\). Every ring \(R\) contains at least two subrings:
+Um subconjunto \(S\) de um anel \(R\) é chamado de subanel se \(S\) é ele próprio um anel sob as operações herdadas de \(R\). Um subconjunto não vazio \(S \subseteq R\) é um subanel de \(R\) se, e somente se, é fechado sob subtração e sob multiplicação, isto é, para todos \(a, b \in S\) tem-se \(a - b \in S\) e \(a \cdot b \in S\). O fechamento sob subtração é equivalente a exigir que \(S\) seja um subgrupo de \((R, +)\), e o fechamento sob multiplicação então garante que a segunda operação também esteja bem definida em \(S\). Todo anel \(R\) contém pelo menos dois subanéis:
 
-+ the trivial subring \(\{0\}\)
-+ \(R\) itself.
++ o subanel trivial \(\{0\}\)
++ o próprio \(R\).
 
-Any subring other than \(R\) is called a proper subring.
+Qualquer subanel diferente de \(R\) é chamado de subanel próprio.
 
-As an example, the set of even integers \(2\mathbb{Z} = \\{\ldots, -4, -2, 0, 2, 4, \ldots\\}\) is a subring of \((\mathbb{Z}, +, \cdot)\). For any two even integers \(a = 2m\) and \(b = 2k\), one has \(a - b = 2(m-k) \in 2\mathbb{Z}\) and \(a \cdot b = 4mk \in 2\mathbb{Z}\), so both conditions are satisfied. Note that \(2\mathbb{Z}\) does not contain the multiplicative identity 1 of \(\mathbb{Z}\), which illustrates that a subring of a unital ring need not itself be unital.
+Como exemplo, o conjunto dos inteiros pares \(2\mathbb{Z} = \{\ldots, -4, -2, 0, 2, 4, \ldots\}\) é um subanel de \((\mathbb{Z}, +, \cdot)\). Para quaisquer dois inteiros pares \(a = 2m\) e \(b = 2k\), tem-se \(a - b = 2(m-k) \in 2\mathbb{Z}\) e \(a \cdot b = 4mk \in 2\mathbb{Z}\), logo ambas as condições são satisfeitas. Observe que \(2\mathbb{Z}\) não contém o elemento identidade multiplicativo 1 de \(\mathbb{Z}\), o que ilustra que um subanel de um anel unitário não precisa ser ele próprio unitário.
 
-## Ideals
+## Ideais
 
-Ideals are the subsets that allow the construction of quotient rings, playing a role analogous to normal subgroups in group theory. A nonempty subset \(I \subseteq R\)
-is called a left ideal of \(R\) if it is closed under addition and under left multiplication by elements of \(R\), that is, for all \(a \in I\) and \(r \in R\)
-one has \(r \cdot a \in I\). A right ideal is defined analogously with right multiplication. A subset that is simultaneously a left and a right ideal is called a
-two-sided ideal, or simply an ideal.
+Os ideais são os subconjuntos que permitem a construção de anéis quocientes, desempenhando um papel análogo ao dos subgrupos normais na teoria dos grupos. Um subconjunto não vazio \(I \subseteq R\)
+é chamado de ideal à esquerda de \(R\) se é fechado sob adição e sob multiplicação à esquerda por elementos de \(R\), isto é, para todos \(a \in I\) e \(r \in R\)
+tem-se \(r \cdot a \in I\). Um ideal à direita é definido de modo análogo com a multiplicação à direita. Um subconjunto que é simultaneamente um ideal à esquerda e à direita é chamado de
+ideal bilateral, ou simplesmente ideal.
 
-The set \(n\mathbb{Z}\) of all multiples of a fixed integer \(n\) is an ideal of
-\(\mathbb{Z}\): for any \(a = nk \in n\mathbb{Z}\) and any \(r \in \mathbb{Z}\)
-one has:
+O conjunto \(n\mathbb{Z}\) de todos os múltiplos de um inteiro fixado \(n\) é um ideal de
+\(\mathbb{Z}\): para qualquer \(a = nk \in n\mathbb{Z}\) e qualquer \(r \in \mathbb{Z}\)
+tem-se:
 
 \[r \cdot a = n(rk) \in n\mathbb{Z}\]
 
-> Ideals are precisely the kernels of  ring homomorphisms, a fact that makes them the natural tool for constructing quotient rings and studying the structure of rings through their homomorphic images.
+> Os ideais são precisamente os núcleos dos homomorfismos de anéis, um fato que os torna a ferramenta natural para construir anéis quocientes e estudar a estrutura dos anéis por meio de suas imagens homomorfas.
 
-## Ring homomorphisms and isomorphisms
+## Homomorfismos e isomorfismos de anéis
 
-A ring homomorphism is a function between two rings that preserves both operations. Given two rings \((R, +, \cdot)\) and \((S, \oplus, \odot)\), a function \(\varphi : R \to S\) is a ring homomorphism if for all \(a, b \in R\):
+Um homomorfismo de anéis é uma função entre dois anéis que preserva ambas as operações. Dados dois anéis \((R, +, \cdot)\) e \((S, \oplus, \odot)\), uma função \(\varphi : R \to S\) é um homomorfismo de anéis se, para todos \(a, b \in R\):
 
 \[\varphi(a + b) = \varphi(a) \oplus \varphi(b)\]
 \[\varphi(a \cdot b) = \varphi(a) \odot \varphi(b)\]
 
-The first condition requires that \(\varphi\) be a group homomorphism between the additive groups, and the second that it preserve multiplication. As a consequence, \(\varphi\) maps the additive identity of \(R\) to the additive identity of \(S\). If both rings are unital, one often additionally requires that \(\varphi(1_R) = 1_S\). The kernel and image of a ring homomorphism \(\varphi : R \to S\) are defined as in the case of groups:
+A primeira condição exige que \(\varphi\) seja um homomorfismo de grupos entre os grupos aditivos, e a segunda que ele preserve a multiplicação. Como consequência, \(\varphi\) leva o elemento neutro aditivo de \(R\) no elemento neutro aditivo de \(S\). Se ambos os anéis são unitários, costuma-se exigir adicionalmente que \(\varphi(1_R) = 1_S\). O núcleo e a imagem de um homomorfismo de anéis \(\varphi : R \to S\) são definidos como no caso dos grupos:
 
 \[
-\ker(\varphi) = \\{a \in R : \varphi(a) = 0_S\\} \]
-\[ \qquad \mathrm{im}(\varphi) = \\{\varphi(a) : a \in R\\}\]
+\ker(\varphi) = \{a \in R : \varphi(a) = 0_S\} \]
+\[ \qquad \mathrm{im}(\varphi) = \{\varphi(a) : a \in R\}\]
 
-The kernel is always an ideal of \(R\), and the image is always a subring of \(S\). A homomorphism is injective if and only if its kernel contains only the additive identity of \(R.\)
+O núcleo é sempre um ideal de \(R\), e a imagem é sempre um subanel de \(S\). Um homomorfismo é injetor se, e somente se, seu núcleo contém apenas o elemento neutro aditivo de \(R.\)
 
 
-A ring homomorphism that is injective and surjective is called a ring isomorphism. Two rings are isomorphic, written \(R \cong S\), if an isomorphism between them exists. Isomorphic rings are structurally identical and share all properties that are intrinsic to their ring structure.
+Um homomorfismo de anéis que é injetor e sobrejetor é chamado de isomorfismo de anéis. Dois anéis são isomorfos, escrito \(R \cong S\), se existe um isomorfismo entre eles. Anéis isomorfos são estruturalmente idênticos e compartilham todas as propriedades intrínsecas à sua estrutura de anel.
 
-As an example, consider the map \(\varphi : \mathbb{Z} \to \mathbb{Z}/n\mathbb{Z}\) defined by \(\varphi(a) = a \bmod n\). This map preserves addition and multiplication, since \((a + b) \bmod n = (a \bmod n) + (b \bmod n)\) and analogously for multiplication. It is therefore a ring homomorphism, and its kernel is precisely \(n\mathbb{Z}\), the ideal of multiples of \(n\).
+Como exemplo, considere a aplicação \(\varphi : \mathbb{Z} \to \mathbb{Z}/n\mathbb{Z}\) definida por \(\varphi(a) = a \bmod n\). Essa aplicação preserva a adição e a multiplicação, pois \((a + b) \bmod n = (a \bmod n) + (b \bmod n)\) e de modo análogo para a multiplicação. Ela é, portanto, um homomorfismo de anéis, e seu núcleo é precisamente \(n\mathbb{Z}\), o ideal dos múltiplos de \(n\).

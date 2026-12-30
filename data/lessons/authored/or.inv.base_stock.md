@@ -1,49 +1,49 @@
-# Periodic-review base-stock policies
+# Políticas de estoque-base com revisão periódica
 
-A periodic-review base-stock policy reviews inventory at regular intervals and raises the inventory position to a fixed order-up-to level whenever it falls below that level. The policy is optimal for a single-stage stochastic periodic-review problem without fixed ordering costs because every period's decision is a fresh newsvendor problem. Inventory position, not on-hand inventory alone, drives the order decision because units already in the pipeline will arrive before future reviews.
+Uma política de estoque-base com revisão periódica revisa o inventário em intervalos regulares e eleva a posição de estoque a um nível fixo de pedido até quando ela cai abaixo desse nível. A política é ótima para um problema de revisão periódica estocástico de estágio único sem custos fixos de pedido, porque a decisão de cada período é um novo problema do jornaleiro. A posição de estoque, e não apenas o estoque disponível, orienta a decisão de pedido, pois as unidades já no pipeline chegarão antes das revisões futuras.
 
-## Definition and notation
+## Definição e notação
 
-Let inventory position be
-$$IP = \text{on-hand inventory} + \text{on-order pipeline} - \text{backorders}.$$
-A base-stock policy has a fixed base-stock level $S$ and places an order
+Seja a posição de estoque
+$$IP = \text{estoque disponível} + \text{pipeline de pedidos em trânsito} - \text{pedidos em atraso}.$$
+Uma política de estoque-base tem um nível fixo de estoque-base $S$ e faz um pedido
 $$q = \max(0, S - IP)$$
-at each review. In a deterministic setting with demand $d$ per period, lead time $L$ periods and review interval $R$ periods, the risk period spans $L + R$ periods and the base-stock level is $S = d(L+R)$. In a stochastic setting with per-period demand mean $d$, standard deviation $\sigma$, lead time $L$ and safety factor $z$, the level is $S = dL + z\sigma\sqrt{L}$.
+a cada revisão. Em um cenário determinístico com demanda $d$ por período, prazo de entrega $L$ períodos e intervalo de revisão $R$ períodos, o período de risco abrange $L + R$ períodos e o nível de estoque-base é $S = d(L+R)$. Em um cenário estocástico com média de demanda por período $d$, desvio padrão $\sigma$, prazo de entrega $L$ e fator de segurança $z$, o nível é $S = dL + z\sigma\sqrt{L}$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The policy assumes periodic review with a fixed interval, known demand distribution or deterministic demand, no fixed ordering cost, no capacity constraint on order size and independent identically distributed demand across periods when the square-root safety stock is used. Lead time is deterministic or the demand over lead time is summarized by mean $dL$ and standard deviation $\sigma\sqrt{L}$. Orders arrive after lead time and inventory position includes all outstanding orders.
+A política pressupõe revisão periódica com intervalo fixo, distribuição de demanda conhecida ou demanda determinística, ausência de custo fixo de pedido, ausência de restrição de capacidade no tamanho do pedido e demanda independente e identicamente distribuída entre períodos quando se usa o estoque de segurança com raiz quadrada. O prazo de entrega é determinístico ou a demanda ao longo do prazo de entrega é resumida pela média $dL$ e pelo desvio padrão $\sigma\sqrt{L}$. Os pedidos chegam após o prazo de entrega e a posição de estoque inclui todos os pedidos pendentes.
 
-With no fixed cost, ordering up to $S$ each period is optimal because the only tradeoff is between shortage and holding cost. When lead-time demand is normally distributed with mean $\mu_L = dL$ and standard deviation $\sigma_L = \sigma\sqrt{L}$, the cycle service level for base-stock $S$ is
+Sem custo fixo, pedir até $S$ a cada período é ótimo, pois o único trade-off é entre custo de falta e custo de manutenção. Quando a demanda ao longo do prazo de entrega é normalmente distribuída com média $\mu_L = dL$ e desvio padrão $\sigma_L = \sigma\sqrt{L}$, o nível de serviço de ciclo para o estoque-base $S$ é
 $$\Pr(D_L \le S) = \Phi\left(\frac{S - \mu_L}{\sigma_L}\right).$$
-Choosing $S = \mu_L + z\sigma_L$ sets the service level to $\Phi(z)$. The safety stock is the buffer $z\sigma_L$ above expected lead-time demand.
+Escolher $S = \mu_L + z\sigma_L$ define o nível de serviço como $\Phi(z)$. O estoque de segurança é a folga $z\sigma_L$ acima da demanda esperada ao longo do prazo de entrega.
 
-For deterministic demand, demand during the time until the next order after the current one arrives is $d(L+R)$ because a review takes $R$ periods and delivery takes $L$ periods. The order-up-to level must cover both lead time and review interval to avoid a stockout before the next opportunity to order. The order quantity then simply closes the gap $S - IP$.
+Para demanda determinística, a demanda durante o tempo até o próximo pedido após a chegada do pedido atual é $d(L+R)$, pois uma revisão leva $R$ períodos e a entrega leva $L$ períodos. O nível de pedido até deve cobrir tanto o prazo de entrega quanto o intervalo de revisão para evitar falta de estoque antes da próxima oportunidade de pedir. A quantidade do pedido então simplesmente fecha a lacuna $S - IP$.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-At each review, observe on-hand inventory, pipeline orders and backorders, compute inventory position $IP$, compare it with $S$ and order $\max(0,S-IP)$. To set $S$ in the stochastic case, estimate lead-time demand mean $dL$ and standard deviation $\sigma\sqrt{L}$, choose a safety factor $z$ from the target service level and add safety stock to the mean. In the deterministic case, multiply demand rate by lead time plus review interval.
+A cada revisão, observe o estoque disponível, os pedidos no pipeline e os pedidos em atraso, calcule a posição de estoque $IP$, compare-a com $S$ e peça $\max(0,S-IP)$. Para definir $S$ no caso estocástico, estime a média da demanda ao longo do prazo de entrega $dL$ e o desvio padrão $\sigma\sqrt{L}$, escolha um fator de segurança $z$ a partir do nível de serviço desejado e some o estoque de segurança à média. No caso determinístico, multiplique a taxa de demanda pelo prazo de entrega mais o intervalo de revisão.
 
-Worked example. A periodic-review system has deterministic demand $d = 40$ units per period, lead time $L = 3$ periods, per-period demand standard deviation $\sigma = 8$ and safety factor $z = 2$. Its base-stock level is
-$$S = 40 \times 3 + 2 \times 8 \times \sqrt{3} \approx 120 + 27.71 = 147.71 \text{ units}.$$
+Exemplo resolvido. Um sistema de revisão periódica tem demanda determinística $d = 40$ unidades por período, prazo de entrega $L = 3$ períodos, desvio padrão da demanda por período $\sigma = 8$ e fator de segurança $z = 2$. Seu nível de estoque-base é
+$$S = 40 \times 3 + 2 \times 8 \times \sqrt{3} \approx 120 + 27{,}71 = 147{,}71 \text{ unidades}.$$
 
-For an order decision, suppose the base-stock level is $S = 200$. On-hand inventory is 85 units and 60 units are already on order in the pipeline, with no backorders. Inventory position is $85 + 60 = 145$, so the order quantity is
-$$q = \max(0, 200 - 145) = 55 \text{ units}.$$
+Para uma decisão de pedido, suponha que o nível de estoque-base seja $S = 200$. O estoque disponível é de 85 unidades e 60 unidades já estão em pedido no pipeline, sem pedidos em atraso. A posição de estoque é $85 + 60 = 145$, então a quantidade do pedido é
+$$q = \max(0, 200 - 145) = 55 \text{ unidades}.$$
 
-For a deterministic policy with $d = 30$, $L = 2$ and $R = 1$, the risk period is $L + R = 3$ periods, so $S = 30 \times 3 = 90$ units.
+Para uma política determinística com $d = 30$, $L = 2$ e $R = 1$, o período de risco é $L + R = 3$ períodos, então $S = 30 \times 3 = 90$ unidades.
 
-## Counterexample
+## Contraexemplo
 
-A base-stock policy can be a poor fit when fixed ordering costs are significant. If placing an order costs $K = 500$ regardless of quantity, ordering a small amount $q = S - IP$ every time inventory dips below $S$ incurs repeated setup costs. The optimal policy with fixed cost is an $(s,S)$ policy that waits until inventory position falls to a lower trigger $s$ and then orders a larger lot up to $S$. Ignoring $K$ and using base-stock can multiply ordering cost and increase total cost.
+Uma política de estoque-base pode ser inadequada quando os custos fixos de pedido são significativos. Se fazer um pedido custa $K = 500$ independentemente da quantidade, pedir uma quantidade pequena $q = S - IP$ toda vez que o estoque cai abaixo de $S$ incorre em custos de preparação repetidos. A política ótima com custo fixo é uma política $(s,S)$ que espera até que a posição de estoque caia a um gatilho inferior $s$ e então pede um lote maior até $S$. Ignorar $K$ e usar o estoque-base pode multiplicar o custo de pedido e aumentar o custo total.
 
-A second counterexample is treating inventory position as on-hand inventory only. If on-hand inventory is 20, pipeline is 100 and $S = 150$, using only on-hand would order 130 units, bringing true inventory position to 250 and creating avoidable excess inventory when the pipeline arrives.
+Um segundo contraexemplo é tratar a posição de estoque como apenas o estoque disponível. Se o estoque disponível é 20, o pipeline é 100 e $S = 150$, usar apenas o disponível pediria 130 unidades, levando a posição de estoque real a 250 e criando excesso de estoque evitável quando o pipeline chegar.
 
-## Common mistakes
+## Erros comuns
 
-A common mistake omits the review period $R$ from the deterministic risk period and sets $S = dL$, causing a stockout during the interval between reviews. Another mistake includes pipeline orders twice or omits backorders when computing inventory position.
+Um erro comum omite o período de revisão $R$ do período de risco determinístico e define $S = dL$, causando falta de estoque durante o intervalo entre revisões. Outro erro inclui os pedidos do pipeline duas vezes ou omite os pedidos em atraso ao calcular a posição de estoque.
 
-In stochastic formulas, students use $\sigma$ instead of $\sigma\sqrt{L}$ for lead-time demand standard deviation, which ignores variance accumulation across $L$ periods. A related error treats the safety factor $z$ as a probability instead of the standard normal quantile corresponding to the target cycle service level.
+Nas fórmulas estocásticas, os estudantes usam $\sigma$ em vez de $\sigma\sqrt{L}$ para o desvio padrão da demanda ao longo do prazo de entrega, o que ignora a acumulação de variância ao longo de $L$ períodos. Um erro relacionado trata o fator de segurança $z$ como uma probabilidade em vez do quantil da normal padrão correspondente ao nível de serviço de ciclo desejado.
 
-## Related concepts
+## Conceitos relacionados
 
-Periodic-review base-stock policies connect directly to the newsvendor critical fractile and to continuous-review $(Q,R)$ policies. They are the building block for multi-echelon serial supply chains and for bullwhip models, where forecast updating and lead time amplify orders.
+As políticas de estoque-base com revisão periódica conectam-se diretamente ao fractil crítico do jornaleiro e às políticas $(Q,R)$ com revisão contínua. Elas são o bloco de construção para cadeias de suprimentos seriais multi-echelon e para modelos de efeito chicote, nos quais a atualização de previsões e o prazo de entrega amplificam os pedidos.

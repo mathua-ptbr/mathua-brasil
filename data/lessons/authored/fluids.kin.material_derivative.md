@@ -1,47 +1,47 @@
-# Material derivative and convective acceleration
+# Derivada material e aceleração convectiva
 
-A fluid particle changes a property because time passes at fixed position and because the particle moves into regions where the property differs. The material derivative combines both effects: $D/Dt = \partial/\partial t + (\mathbf{u}\cdot\nabla)$. Applied to velocity, it produces the acceleration that enters Newton's second law for a continuum and the Cauchy momentum equation.
+Uma partícula de fluido altera uma propriedade porque o tempo passa em posição fixa e porque a partícula se move para regiões onde a propriedade difere. A derivada material combina ambos os efeitos: $D/Dt = \partial/\partial t + (\mathbf{u}\cdot\nabla)$. Aplicada à velocidade, ela produz a aceleração que entra na segunda lei de Newton para um contínuo e na equação do momento de Cauchy.
 
-## Material derivative of a scalar field
+## Derivada material de um campo escalar
 
-For a scalar field $\phi(\mathbf{x},t)$ the material derivative is
+Para um campo escalar $\phi(\mathbf{x},t)$ a derivada material é
 $$\frac{D\phi}{Dt} = \frac{\partial\phi}{\partial t} + \mathbf{u}\cdot\nabla\phi.$$
-The first term is the local rate at a fixed point and the second is the convective rate caused by motion through the spatial gradient. In one dimension with $\phi(x,t) = Ax + Bt$, $A = 3\text{ kg/m}^4$, $B = 4\text{ kg/(m}^3\text{s)}$ and $u = 5\text{ m/s}$, the material derivative is $D\phi/Dt = B + uA = 4 + 15 = 19\text{ kg/(m}^3\text{s)}$.
+O primeiro termo é a taxa local em um ponto fixo e o segundo é a taxa convectiva causada pelo movimento através do gradiente espacial. Em uma dimensão com $\phi(x,t) = Ax + Bt$, $A = 3\text{ kg/m}^4$, $B = 4\text{ kg/(m}^3\text{s)}$ e $u = 5\text{ m/s}$, a derivada material é $D\phi/Dt = B + uA = 4 + 15 = 19\text{ kg/(m}^3\text{s)}$.
 
-## Convective acceleration in a steady flow
+## Aceleração convectiva em um escoamento permanente
 
-For steady flow the material derivative of velocity reduces to the convective acceleration
+Para escoamento permanente a derivada material da velocidade se reduz à aceleração convectiva
 $$\mathbf{a} = (\mathbf{u}\cdot\nabla)\mathbf{u}.$$
-In one dimension this is $a = u\,du/dx$. For $u(x) = ax + b$ with $a = 0.5\text{ s}^{-1}$, $b = 2\text{ m/s}$ and $x = 4\text{ m}$, $du/dx = a = 0.5\text{ s}^{-1}$ and $u = 4\text{ m/s}$, so $a_c = u\,du/dx = 2.00\text{ m/s}^2$. Even though the velocity field is steady, individual particles accelerate as they move into faster regions.
+Em uma dimensão isso é $a = u\,du/dx$. Para $u(x) = ax + b$ com $a = 0.5\text{ s}^{-1}$, $b = 2\text{ m/s}$ e $x = 4\text{ m}$, $du/dx = a = 0.5\text{ s}^{-1}$ e $u = 4\text{ m/s}$, logo $a_c = u\,du/dx = 2.00\text{ m/s}^2$. Ainda que o campo de velocidade seja permanente, partículas individuais aceleram ao se moverem para regiões mais rápidas.
 
-## Material acceleration in two and three dimensions
+## Aceleração material em duas e três dimensões
 
-In several dimensions each component satisfies $a_i = \partial_t u_i + u_j\,\partial_j u_i$ with the summation convention over repeated indices. For the incompressible planar stagnation flow $\mathbf{u} = (ax, -ay)$ with $a = 0.2\text{ s}^{-1}$, the components are $a_x = a^2 x$ and $a_y = a^2 y$, so at $(x,y) = (3,4)\text{ m}$ the acceleration magnitude is $a^2\sqrt{x^2+y^2} = 0.20\text{ m/s}^2$. The flow is irrotational and steady, yet its acceleration points radially outward with constant magnitude on circles.
+Em várias dimensões cada componente satisfaz $a_i = \partial_t u_i + u_j\,\partial_j u_i$ com a convenção de soma sobre índices repetidos. Para o escoamento de estagnação plano incompressível $\mathbf{u} = (ax, -ay)$ com $a = 0.2\text{ s}^{-1}$, as componentes são $a_x = a^2 x$ e $a_y = a^2 y$, logo em $(x,y) = (3,4)\text{ m}$ o módulo da aceleração é $a^2\sqrt{x^2+y^2} = 0.20\text{ m/s}^2$. O escoamento é irrotacional e permanente, mas sua aceleração aponta radialmente para fora com módulo constante sobre círculos.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Write $\mathbf{x}(\mathbf{X},t)$ for particle position and $\phi(\mathbf{x}(\mathbf{X},t),t)$ for a property carried by that particle. Differentiating with respect to time at fixed material label $\mathbf{X}$ gives $D\phi/Dt = \partial_t\phi + (\partial\phi/\partial x_i)(\partial x_i/\partial t) = \partial_t\phi + u_i\partial_i\phi$. For velocity components, $a_i = Du_i/Dt = \partial_t u_i + u_j\partial_j u_i$. The local term $\partial_t u_i$ is measured by a fixed probe; the convective term accounts for motion through a spatially varying field. For incompressible stagnation flow $u_x = ax$ and $u_y = -ay$, continuity demands $\partial_x u_x + \partial_y u_y = a - a = 0$, and the acceleration reduces to $(a^2x, a^2y)$.
+Escreva $\mathbf{x}(\mathbf{X},t)$ para a posição da partícula e $\phi(\mathbf{x}(\mathbf{X},t),t)$ para uma propriedade carregada por essa partícula. Derivando em relação ao tempo com rótulo material fixo $\mathbf{X}$ obtém-se $D\phi/Dt = \partial_t\phi + (\partial\phi/\partial x_i)(\partial x_i/\partial t) = \partial_t\phi + u_i\partial_i\phi$. Para as componentes da velocidade, $a_i = Du_i/Dt = \partial_t u_i + u_j\partial_j u_i$. O termo local $\partial_t u_i$ é medido por uma sonda fixa; o termo convectivo responde pelo movimento através de um campo que varia espacialmente. Para o escoamento de estagnação incompressível $u_x = ax$ e $u_y = -ay$, a continuidade exige $\partial_x u_x + \partial_y u_y = a - a = 0$, e a aceleração se reduz a $(a^2x, a^2y)$.
 
-## Derivation
+## Dedução
 
-Apply the product rule to the time derivative along a path parameterised by $t$: $d\phi/dt = \phi_t + \phi_x\dot x + \phi_y\dot y + \phi_z\dot z$. Because $\dot{\mathbf{x}} = \mathbf{u}$, this is exactly the material derivative. For the linear one-dimensional field $u = ax + b$, particle acceleration is $du/dt = (du/dx)(dx/dt) = a(ax+b)$, which follows either from the chain rule or from integrating the path. In vector form the convective acceleration $(\mathbf{u}\cdot\nabla)\mathbf{u}$ is nonlinear in the velocity, which is why even steady Euler and Navier-Stokes equations remain nonlinear.
+Aplique a regra do produto à derivada temporal ao longo de um caminho parametrizado por $t$: $d\phi/dt = \phi_t + \phi_x\dot x + \phi_y\dot y + \phi_z\dot z$. Como $\dot{\mathbf{x}} = \mathbf{u}$, isso é exatamente a derivada material. Para o campo linear unidimensional $u = ax + b$, a aceleração da partícula é $du/dt = (du/dx)(dx/dt) = a(ax+b)$, o que decorre tanto da regra da cadeia quanto da integração do caminho. Na forma vetorial a aceleração convectiva $(\mathbf{u}\cdot\nabla)\mathbf{u}$ é não linear na velocidade, e é por isso que mesmo as equações de Euler e de Navier-Stokes permanentes continuam não lineares.
 
-## Worked example
+## Exemplo resolvido
 
-A steady velocity field is $u(x) = 0.5x + 2$ with $x$ in m and $u$ in m/s. Find the acceleration of a particle at $x = 4\text{ m}$ and compare with the local derivative measured by a fixed probe.
-1. Velocity at the point: $u = 0.5(4) + 2 = 4\text{ m/s}$.
-2. Velocity gradient: $du/dx = 0.5\text{ s}^{-1}$.
-3. Convective acceleration: $a = u\,du/dx = 4 \times 0.5 = 2\text{ m/s}^2$.
-4. Local derivative: $\partial u/\partial t = 0$ because the field is steady. The particle still accelerates by $2\text{ m/s}^2$ while moving toward larger $x$.
+Um campo de velocidade permanente é $u(x) = 0.5x + 2$ com $x$ em m e $u$ em m/s. Encontre a aceleração de uma partícula em $x = 4\text{ m}$ e compare com a derivada local medida por uma sonda fixa.
+1. Velocidade no ponto: $u = 0.5(4) + 2 = 4\text{ m/s}$.
+2. Gradiente de velocidade: $du/dx = 0.5\text{ s}^{-1}$.
+3. Aceleração convectiva: $a = u\,du/dx = 4 \times 0.5 = 2\text{ m/s}^2$.
+4. Derivada local: $\partial u/\partial t = 0$ porque o campo é permanente. A partícula ainda acelera a $2\text{ m/s}^2$ enquanto se move para $x$ maiores.
 
-## Counterexample
+## Contraexemplo
 
-For the field $\phi(x,t) = 3x + 4t$ with uniform $u = 5\text{ m/s}$, evaluating $\partial\phi/\partial t = 4$ alone gives only the local rate. Along a particle path $x = x_0 + 5t$, the total rate is $d\phi/dt = 3(5) + 4 = 19\text{ kg/(m}^3\text{s)}$, which is not 4. Treating the partial derivative as the material derivative is a counterexample whenever $u\,\nabla\phi \ne 0$.
+Para o campo $\phi(x,t) = 3x + 4t$ com $u = 5\text{ m/s}$ uniforme, calcular apenas $\partial\phi/\partial t = 4$ fornece somente a taxa local. Ao longo de um caminho de partícula $x = x_0 + 5t$, a taxa total é $d\phi/dt = 3(5) + 4 = 19\text{ kg/(m}^3\text{s)}$, que não é 4. Tratar a derivada parcial como derivada material é um contraexemplo sempre que $u\,\nabla\phi \ne 0$.
 
-## Common mistake
+## Erro comum
 
-Students often add the convective term $u\,\partial u/\partial x$ to the local acceleration even when the flow is one-dimensional and steady, where the local term is zero, or they forget that the convective acceleration is nonlinear and therefore requires the velocity at the point being evaluated. In multiple dimensions, dropping either component of $\mathbf{u}\cdot\nabla$ loses real acceleration.
+Os estudantes frequentemente somam o termo convectivo $u\,\partial u/\partial x$ à aceleração local mesmo quando o escoamento é unidimensional e permanente, caso em que o termo local é zero, ou esquecem que a aceleração convectiva é não linear e, portanto, exige a velocidade no ponto que está sendo avaliado. Em várias dimensões, omitir qualquer componente de $\mathbf{u}\cdot\nabla$ perde aceleração real.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Lagrangian and Eulerian flow descriptions and Multivariable chain rule. It provides the foundation for the Reynolds transport theorem, the Cauchy momentum equation and the Euler and Navier-Stokes equations.
+Esta aula se apoia nas descrições lagrangiana e euleriana do escoamento e na regra da cadeia para várias variáveis. Ela fornece a base para o teorema do transporte de Reynolds, a equação do momento de Cauchy e as equações de Euler e de Navier-Stokes.

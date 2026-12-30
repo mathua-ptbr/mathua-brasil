@@ -1,15 +1,15 @@
-# Limit Superior and Limit Inferior
+# Limite superior e limite inferior
 
-**Limit superior:** the least number that the suprema of the tails of a sequence approach, with the limit inferior the matching infimum; the two agree exactly when the sequence converges.
+**Limite superior:** o menor número do qual os supremos das caudas de uma sequência se aproximam, sendo o limite inferior o ínfimo correspondente; os dois coincidem exatamente quando a sequência converge.
 
-## The eventual envelope
+## A envoltória eventual
 
-The limit superior of a bounded sequence is the infimum, over all starting points, of the supremum of the tail from that point onward. As the starting point moves to the right the tail loses terms and its supremum can only fall or stay level, so these suprema form a decreasing sequence bounded below, and its infimum is the limit superior. The limit inferior is the same construction with supremum and infimum swapped. Together they describe the eventual envelope of the sequence: the highest and lowest levels the terms keep returning near.
+O limite superior de uma sequência limitada é o ínfimo, sobre todos os pontos de partida, do supremo da cauda a partir desse ponto. À medida que o ponto de partida se desloca para a direita, a cauda perde termos e seu supremo só pode diminuir ou permanecer igual, de modo que esses supremos formam uma sequência decrescente e limitada inferiormente, cujo ínfimo é o limite superior. O limite inferior é a mesma construção com supremo e ínfimo trocados. Juntos, eles descrevem a envoltória eventual da sequência: os níveis mais alto e mais baixo dos quais os termos continuam se aproximando repetidamente.
 
-## Convergence and the two limits
+## Convergência e os dois limites
 
-A bounded sequence converges exactly when its limit superior and limit inferior are equal. When the two numbers are the same, the whole tail is squeezed between values that are equal in the limit, so the sequence has that common value as a limit. When the two differ, the sequence keeps visiting two separated levels and cannot converge, as the alternating sequence between minus one and one does, with limit superior one and limit inferior minus one. The pair therefore detects oscillation that a single limit cannot.
+Uma sequência limitada converge exatamente quando seu limite superior e seu limite inferior são iguais. Quando os dois números são iguais, toda a cauda fica comprimida entre valores que são iguais no limite, de modo que a sequência tem esse valor comum como limite. Quando os dois diferem, a sequência continua visitando dois níveis separados e não pode convergir, como faz a sequência alternada entre menos um e um, com limite superior um e limite inferior menos um. O par, portanto, detecta a oscilação que um único limite não consegue.
 
-## Uses and comparison
+## Usos e comparação
 
-Limit superior and limit inferior are the right tool when a limit may fail to exist but a decision is still needed. The ratio test and the root test for series are stated with limit superior precisely because the ratios need not converge. The oscillation of a function, and hence continuity, can be expressed through the same shrinking-envelope idea. And a sequence has a convergent subsequence exactly when its limit inferior is at most its limit superior and both are finite, which is the Bolzano-Weierstrass theorem in this language.
+O limite superior e o limite inferior são a ferramenta adequada quando um limite pode não existir, mas ainda é preciso tomar uma decisão. O teste da razão e o teste da raiz para séries são enunciados com o limite superior justamente porque as razões não precisam convergir. A oscilação de uma função, e portanto a continuidade, pode ser expressa por meio da mesma ideia de envoltória que encolhe. E uma sequência tem uma subsequência convergente exatamente quando seu limite inferior é menor ou igual ao seu limite superior e ambos são finitos, o que é o teorema de Bolzano-Weierstrass nessa linguagem.

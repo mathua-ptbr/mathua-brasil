@@ -1,19 +1,19 @@
-# Konig's theorem
+# Teorema de König
 
-Konig's theorem equates the maximum matching and the minimum vertex cover in a bipartite graph.
+O teorema de König iguala o emparelhamento máximo e a cobertura por vértices mínima em um grafo bipartido.
 
-## The equality
+## A igualdade
 
-In a bipartite graph the size of a maximum matching equals the size of a minimum vertex cover. One inequality is immediate, since a cover must meet every edge of a matching, and the other comes from an augmenting-path argument.
+Em um grafo bipartido, o tamanho de um emparelhamento máximo é igual ao tamanho de uma cobertura por vértices mínima. Uma das desigualdades é imediata, pois uma cobertura deve atingir toda aresta de um emparelhamento, e a outra vem de um argumento de caminho aumentante.
 
-## Duality
+## Dualidade
 
-The theorem is the integral case of linear-programming duality for the matching polytope. The matching and cover problems are a primal-dual pair, and bipartiteness makes both optima integral.
+O teorema é o caso integral da dualidade da programação linear para o politopo de emparelhamento. Os problemas de emparelhamento e de cobertura formam um par primal-dual, e a bipartição torna ambos os ótimos inteiros.
 
-## Small examples
+## Pequenos exemplos
 
-A path on \(n\) vertices has a maximum matching of \(\lfloor n/2\rfloor\) and a minimum cover of the same size. A cycle on \(n\) vertices has matching \(\lfloor n/2\rfloor\) and cover \(\lfloor n/2\rfloor\). The complete bipartite graph \(K_{m,n}\) has both equal to \(\min(m,n)\).
+Um caminho com \(n\) vértices tem emparelhamento máximo \(\lfloor n/2\rfloor\) e cobertura mínima do mesmo tamanho. Um ciclo com \(n\) vértices tem emparelhamento \(\lfloor n/2\rfloor\) e cobertura \(\lfloor n/2\rfloor\). O grafo bipartido completo \(K_{m,n}\) tem ambos iguais a \(\min(m,n)\).
 
-To check your understanding, bound a cover below by a matching, write the matching LP and compute a path matching.
+Para verificar seu entendimento, limite uma cobertura inferiormente por um emparelhamento, escreva a PL do emparelhamento e calcule um emparelhamento de caminho.
 
-Matchings and vertex covers are dual in bipartite graphs, and their optimal values coincide.
+Emparelhamentos e coberturas por vértices são duais em grafos bipartidos, e seus valores ótimos coincidem.

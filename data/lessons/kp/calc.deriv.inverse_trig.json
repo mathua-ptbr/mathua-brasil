@@ -1,29 +1,29 @@
 [
   {
-    "label": "Arcsine and arccosine derivatives",
-    "section": "Fundamental derivatives",
+    "label": "Derivadas de arco-seno e arco-cosseno",
+    "section": "Derivadas fundamentais",
     "subgoals": [
-      "Recall arcsin and arccos as inverse trig",
-      "Apply d/dx arcsin(x) = 1/sqrt(1-x^2)",
-      "Apply d/dx arccos(x) = -1/sqrt(1-x^2)"
+      "Recordar arco-seno e arco-cosseno como funções trigonométricas inversas",
+      "Aplicar d/dx arcsin(x) = 1/sqrt(1-x^2)",
+      "Aplicar d/dx arccos(x) = -1/sqrt(1-x^2)"
     ]
   },
   {
-    "label": "Arctangent derivative",
-    "section": "Fundamental derivatives",
+    "label": "Derivada de arco-tangente",
+    "section": "Derivadas fundamentais",
     "subgoals": [
-      "Recall arctan as the inverse of tan",
-      "Apply d/dx arctan(x) = 1/(1+x^2)",
-      "Note the domain is all real x"
+      "Recordar arco-tangente como a inversa da tangente",
+      "Aplicar d/dx arctan(x) = 1/(1+x^2)",
+      "Observar que o domínio é todo o conjunto dos números reais"
     ]
   },
   {
-    "label": "Inverse trig with chain rule",
-    "section": "Operations with derivatives",
+    "label": "Funções trigonométricas inversas com a regra da cadeia",
+    "section": "Operações com derivadas",
     "subgoals": [
-      "Identify the outer inverse-trig function",
-      "Multiply by the inner derivative",
-      "Check with arctan(2x) and arcsin(3x)"
+      "Identificar a função trigonométrica inversa externa",
+      "Multiplicar pela derivada da função interna",
+      "Verificar com arctan(2x) e arcsin(3x)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The boundary condition",
-    "section": "The boundary condition",
+    "label": "A condição de fronteira",
+    "section": "A condição de bordo",
     "subgoals": [
-      "Count the boundary maps",
-      "Check that two boundaries vanish",
-      "Recognise a cycle"
+      "Contar as aplicações de fronteira",
+      "Verificar que duas fronteiras se anulam",
+      "Reconhecer um ciclo"
     ]
   },
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Alternate the ranks",
-      "Compare with Betti numbers",
-      "Check a two-term complex"
+      "Alternar os postos",
+      "Comparar com os números de Betti",
+      "Verificar um complexo de dois termos"
     ]
   },
   {
-    "label": "Cycles and boundaries",
-    "section": "Cycles and boundaries",
+    "label": "Ciclos e fronteiras",
+    "section": "Ciclos e bordos",
     "subgoals": [
-      "Quotient cycles by boundaries",
-      "Read the Betti number",
-      "Check a contractible complex"
+      "Quocientar ciclos por fronteiras",
+      "Ler o número de Betti",
+      "Verificar um complexo contrátil"
     ]
   }
 ]

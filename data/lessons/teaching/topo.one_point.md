@@ -1,33 +1,33 @@
-# One-Point Compactification
+# Compactificação por um ponto
 
-**One-point (Alexandroff) compactification:** For locally compact Hausdorff $X$, form $X^*=X$ union $\{\infty\}$ where neighbourhoods of $\infty$ are complements of compact sets. Then $X^*$ is compact Hausdorff containing $X$ densely.
+**Compactificação por um ponto (de Alexandroff):** Para $X$ localmente compacto de Hausdorff, forme $X^*=X$ união $\{\infty\}$, em que as vizinhanças de $\infty$ são os complementos dos conjuntos compactos. Então $X^*$ é compacto de Hausdorff e contém $X$ de forma densa.
 
-## Worked: the line closes into a circle
+## Resolvido: a reta se fecha em uma circunferência
 
-Compactify $\mathbb{R}$ by one point:
+Compactifique $\mathbb{R}$ por um ponto:
 
-1. Compact sets in $\mathbb{R}$ are exactly the closed bounded sets.
-2. A neighbourhood of $\infty$ is therefore $(-\infty, a)$ union $(b, \infty)$ plus $\infty$: both tails at once.
-3. Sending $x$ to its stereographic image and $\infty$ to the north pole matches these with circle arcs.
+1. Os conjuntos compactos em $\mathbb{R}$ são exatamente os conjuntos fechados e limitados.
+2. Uma vizinhança de $\infty$ é, portanto, $(-\infty, a)$ união $(b, \infty)$ mais $\infty$: ambas as caudas ao mesmo tempo.
+3. Enviar $x$ à sua imagem estereográfica e $\infty$ ao polo norte faz corresponder essas vizinhanças a arcos da circunferência.
 
-So $\mathbb{R}$ union $\{\infty\}$ is homeomorphic to $S^1$: the two ends join at infinity.
+Assim, $\mathbb{R}$ união $\{\infty\}$ é homeomorfo a $S^1$: as duas extremidades se juntam no infinito.
 
-## Worked: the plane closes into a sphere
+## Resolvido: o plano se fecha em uma esfera
 
-Repeat for $\mathbb{R}^2$:
+Repita para $\mathbb{R}^2$:
 
-1. Complements of large closed discs, plus $\infty$, form the neighbourhoods of infinity.
-2. Stereographic projection sends each such neighbourhood to a cap around the north pole.
-3. The bijection extends continuously both ways.
+1. Os complementos de discos fechados grandes, mais $\infty$, formam as vizinhanças do infinito.
+2. A projeção estereográfica envia cada uma dessas vizinhanças a uma calota em torno do polo norte.
+3. A bijeção se estende continuamente nos dois sentidos.
 
-So $\mathbb{R}^2$ union $\{\infty\}$ is homeomorphic to $S^2$; one point compactifies the plane into a sphere.
+Assim, $\mathbb{R}^2$ união $\{\infty\}$ é homeomorfo a $S^2$; um ponto compactifica o plano em uma esfera.
 
-## When compactification fails
+## Quando a compactificação falha
 
-Try the procedure on $\mathbb{Q}$:
+Tente o procedimento em $\mathbb{Q}$:
 
-1. $\mathbb{Q}$ is not locally compact: no point has a compact neighbourhood inside $\mathbb{Q}$.
-2. The complement-of-compact neighbourhoods of $\infty$ then fail to separate $\infty$ from points of $\mathbb{Q}$.
-3. The result is not Hausdorff compact, so Alexandroff needs local compactness.
+1. $\mathbb{Q}$ não é localmente compacto: nenhum ponto tem uma vizinhança compacta dentro de $\mathbb{Q}$.
+2. As vizinhanças de $\infty$ dadas por complementos de compactos então falham em separar $\infty$ dos pontos de $\mathbb{Q}$.
+3. O resultado não é compacto de Hausdorff, logo Alexandroff exige compacidade local.
 
-So the construction is sharp: locally compact Hausdorff in, compact Hausdorff out; already-compact spaces gain nothing.
+Assim, a construção é precisa: entra localmente compacto de Hausdorff, sai compacto de Hausdorff; espaços já compactos não ganham nada.

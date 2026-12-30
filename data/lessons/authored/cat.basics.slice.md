@@ -1,41 +1,41 @@
-# Slice and coslice categories
+# Categorias fatia e cofatia
 
-A slice category collects all morphisms into a fixed object, while a coslice category collects all morphisms out of it. Both constructions are ordinary categories whose morphisms are commuting triangles. They encode generalized elements, pointed objects and overcategories and their finite counts are easy to compute in thin categories and in categories with uniform hom-sets.
+Uma categoria fatia reúne todos os morfismos que chegam a um objeto fixo, enquanto uma categoria cofatia reúne todos os morfismos que partem dele. Ambas as construções são categorias comuns cujos morfismos são triângulos comutativos. Elas codificam elementos generalizados, objetos pontuados e sobrecategorias, e suas contagens finitas são fáceis de calcular em categorias finas e em categorias com hom-conjuntos uniformes.
 
-## Definition and notation
+## Definição e notação
 
-Let $\mathcal{C}$ be a category and $c$ an object. The **slice category** $\mathcal{C}/c$ has as objects the morphisms $f:x\to c$ of $\mathcal{C}$. A morphism in $\mathcal{C}/c$ from $f:x\to c$ to $g:y\to c$ is a morphism $h:x\to y$ in $\mathcal{C}$ with $g\circ h=f$. The **coslice category** $c/\mathcal{C}$ has objects the morphisms $c\to x$; a morphism from $c\to x$ to $c\to y$ is a morphism $h:x\to y$ with $h\circ f=g$.
+Seja $\mathcal{C}$ uma categoria e $c$ um objeto. A **categoria fatia** $\mathcal{C}/c$ tem como objetos os morfismos $f:x\to c$ de $\mathcal{C}$. Um morfismo em $\mathcal{C}/c$ de $f:x\to c$ para $g:y\to c$ é um morfismo $h:x\to y$ em $\mathcal{C}$ com $g\circ h=f$. A **categoria cofatia** $c/\mathcal{C}$ tem como objetos os morfismos $c\to x$; um morfismo de $c\to x$ para $c\to y$ é um morfismo $h:x\to y$ com $h\circ f=g$.
 
-## Objects of a slice category
+## Objetos de uma categoria fatia
 
-Objects of $\mathcal{C}/c$ are the morphisms with codomain $c$. If a finite category has $n$ objects, $k$ endomorphisms at each object and $m$ morphisms from each other object into a fixed object $c$, then the objects of $\mathcal{C}/c$ are the $k$ endomorphisms of $c$ together with the $(n-1)m$ morphisms from the other objects into $c$. The total is $k+(n-1)m$. In a thin category of a chain with $n$ elements, the slice over the $j$-th object has exactly $j$ objects, corresponding to the chain elements at or below $j$.
+Os objetos de $\mathcal{C}/c$ são os morfismos com contradomínio $c$. Se uma categoria finita tem $n$ objetos, $k$ endomorfismos em cada objeto e $m$ morfismos de cada outro objeto para um objeto fixo $c$, então os objetos de $\mathcal{C}/c$ são os $k$ endomorfismos de $c$ juntamente com os $(n-1)m$ morfismos dos outros objetos para $c$. O total é $k+(n-1)m$. Em uma categoria fina de uma cadeia com $n$ elementos, a fatia sobre o $j$-ésimo objeto tem exatamente $j$ objetos, correspondentes aos elementos da cadeia em $j$ ou abaixo de $j$.
 
-## Coslice categories and reversed arrows
+## Categorias cofatia e setas invertidas
 
-The coslice category $c/\mathcal{C}$ is the opposite of the slice category in the opposite category: $c/\mathcal{C}=(\mathcal{C}^{\mathrm{op}}/c)^{\mathrm{op}}$. Its objects are the morphisms out of $c$. In the thin category of a chain with $n$ elements, the coslice under the $i$-th object is the thin category of the upper interval from $i$ to $n$, which has $n-i+1$ objects.
+A categoria cofatia $c/\mathcal{C}$ é o oposto da categoria fatia na categoria oposta: $c/\mathcal{C}=(\mathcal{C}^{\mathrm{op}}/c)^{\mathrm{op}}$. Seus objetos são os morfismos que partem de $c$. Na categoria fina de uma cadeia com $n$ elementos, a cofatia sob o $i$-ésimo objeto é a categoria fina do intervalo superior de $i$ até $n$, que tem $n-i+1$ objetos.
 
-## Slice morphisms in a finite category
+## Morfismos de fatia em uma categoria finita
 
-In a slice category, morphisms are commuting triangles over $c$. If the ambient category is thin, a slice $\mathcal{C}/c$ is itself thin: its objects are the morphisms $x\to c$ and there is at most one morphism between two such objects. Over the $j$-th object of a chain with $n$ elements the slice is a chain with $j$ objects, hence it has $j(j+1)/2$ morphisms in total. Similarly the coslice under the $i$-th object is a chain with $n-i+1$ objects and $(n-i+1)(n-i+2)/2$ morphisms.
+Em uma categoria fatia, os morfismos são triângulos comutativos sobre $c$. Se a categoria ambiente é fina, uma fatia $\mathcal{C}/c$ é ela própria fina: seus objetos são os morfismos $x\to c$ e há no máximo um morfismo entre dois desses objetos. Sobre o $j$-ésimo objeto de uma cadeia com $n$ elementos, a fatia é uma cadeia com $j$ objetos, logo tem $j(j+1)/2$ morfismos no total. De modo análogo, a cofatia sob o $i$-ésimo objeto é uma cadeia com $n-i+1$ objetos e $(n-i+1)(n-i+2)/2$ morfismos.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** The slice category $\mathcal{C}/c$ is a category and its identity at the object $f:x\to c$ is the identity $1_x$ of $x$ in $\mathcal{C}$.
+**Proposição.** A categoria fatia $\mathcal{C}/c$ é uma categoria e sua identidade no objeto $f:x\to c$ é a identidade $1_x$ de $x$ em $\mathcal{C}$.
 
-- Proof. For $f:x\to c$, the commuting triangle condition for $1_x$ is $f\circ 1_x=f$, which holds by the identity law in $\mathcal{C}$. If $h:f\to g$ and $k:g\to l$ are slice morphisms with representatives $h:x\to y$ and $k:y\to z$, then $g\circ h=f$ and $l\circ k=g$. Associativity gives $l\circ(k\circ h)=(l\circ k)\circ h=g\circ h=f$, so $k\circ h$ is a slice morphism from $f$ to $l$. Associativity and identity laws are inherited from $\mathcal{C}$.
+- Prova. Para $f:x\to c$, a condição do triângulo comutativo para $1_x$ é $f\circ 1_x=f$, que vale pela lei da identidade em $\mathcal{C}$. Se $h:f\to g$ e $k:g\to l$ são morfismos de fatia com representantes $h:x\to y$ e $k:y\to z$, então $g\circ h=f$ e $l\circ k=g$. A associatividade dá $l\circ(k\circ h)=(l\circ k)\circ h=g\circ h=f$, logo $k\circ h$ é um morfismo de fatia de $f$ para $l$. As leis de associatividade e de identidade são herdadas de $\mathcal{C}$.
 
-## Worked example
+## Exemplo resolvido
 
-In the chain category with $n=6$ objects, the slice over the 4-th object is a chain with 4 objects and has $4\cdot5/2=10$ morphisms. The coslice under the 2-nd object has $6-2+1=5$ objects and has $5\cdot6/2=15$ morphisms. For a general finite category with 5 objects, 3 endomorphisms at each object and 2 morphisms from each other object into a fixed $c$, the slice over $c$ has $3+4\cdot2=11$ objects.
+Na categoria em cadeia com $n=6$ objetos, a fatia sobre o 4º objeto é uma cadeia com 4 objetos e tem $4\cdot5/2=10$ morfismos. A cofatia sob o 2º objeto tem $6-2+1=5$ objetos e tem $5\cdot6/2=15$ morfismos. Para uma categoria finita geral com 5 objetos, 3 endomorfismos em cada objeto e 2 morfismos de cada outro objeto para um $c$ fixo, a fatia sobre $c$ tem $3+4\cdot2=11$ objetos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The slice category is not the full subcategory of $\mathcal{C}$ on the objects that map to $c$. For instance, in the category of sets, the slice $\mathbf{Set}/\{1,2\}$ has objects all functions into a two-element set; two different functions from the same domain are distinct objects even though they have the same domain object. Forgetful functors exist, but the slice remembers the structure map, not just the ambient object.
+A categoria fatia não é a subcategoria plena de $\mathcal{C}$ sobre os objetos que mapeiam para $c$. Por exemplo, na categoria dos conjuntos, a fatia $\mathbf{Set}/\{1,2\}$ tem como objetos todas as funções para um conjunto de dois elementos; duas funções diferentes com o mesmo domínio são objetos distintos, ainda que tenham o mesmo objeto de domínio. Existem funtores esquecidos, mas a fatia lembra o morfismo estrutural, não apenas o objeto ambiente.
 
-### Common mistake
+### Erro comum
 
-Students sometimes forget the commuting condition and define slice morphisms to be arbitrary morphisms between the domains of the structure maps. If $f:x\to c$ and $g:y\to c$, an arbitrary $h:x\to y$ is not a morphism in $\mathcal{C}/c$ unless $g\circ h=f$. Omitting this triangle condition breaks composition and identity.
+Os estudantes às vezes esquecem a condição de comutatividade e definem os morfismos de fatia como morfismos arbitrários entre os domínios dos morfismos estruturais. Se $f:x\to c$ e $g:y\to c$, um $h:x\to y$ arbitrário não é um morfismo em $\mathcal{C}/c$ a menos que $g\circ h=f$. Omitir essa condição do triângulo quebra a composição e a identidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on categories and composition. It leads to category of elements, presheaves, universal elements and the comma categories used to define adjunctions.
+Esta aula se apoia em categorias e composição. Ela conduz à categoria dos elementos, aos pré-feixes, aos elementos universais e às categorias vírgula usadas para definir adjunções.

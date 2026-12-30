@@ -1,29 +1,29 @@
 [
   {
-    "label": "Haploid selection dynamics",
-    "section": "Haploid selection dynamics",
+    "label": "Dinâmica de seleção em haploides",
+    "section": "Dinâmica de seleção haploide",
     "subgoals": [
-      "Derive p'=p w1/(p w1+(1-p)w2) for haploid viability selection",
-      "Compute Delta p and show its sign follows w1-w2",
-      "Explain why selection reaches fixation at the boundary"
+      "Deduzir p'=p w1/(p w1+(1-p)w2) para seleção de viabilidade em haploides",
+      "Calcular Delta p e mostrar que seu sinal segue w1-w2",
+      "Explicar por que a seleção atinge a fixação na fronteira"
     ]
   },
   {
-    "label": "Diploid overdominance and equilibrium",
-    "section": "Diploid overdominance and equilibrium",
+    "label": "Sobredominância em diploides e equilíbrio",
+    "section": "Sobredominância diploide e equilíbrio",
     "subgoals": [
-      "Write mean fitness for overdominance fitnesses 1-s, 1, 1-t",
-      "Solve Delta p=0 for the equilibrium p*=t/(s+t)",
-      "Explain why overdominance produces a stable polymorphism"
+      "Escrever a aptidão média para aptidões de sobredominância 1-s, 1, 1-t",
+      "Resolver Delta p=0 para o equilíbrio p*=t/(s+t)",
+      "Explicar por que a sobredominância produz um polimorfismo estável"
     ]
   },
   {
-    "label": "Mean fitness under selection",
-    "section": "Mean fitness under selection",
+    "label": "Aptidão média sob seleção",
+    "section": "Aptidão média sob seleção",
     "subgoals": [
-      "Evaluate mean fitness p^2(1-s)+2p(1-p)+(1-p)^2(1-t)",
-      "Check mean fitness increases toward a stable equilibrium",
-      "Relate mean fitness to the normalization of post-selection frequencies"
+      "Calcular a aptidão média p^2(1-s)+2p(1-p)+(1-p)^2(1-t)",
+      "Verificar que a aptidão média aumenta em direção a um equilíbrio estável",
+      "Relacionar a aptidão média à normalização das frequências após a seleção"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# The harmonic mean value property
+# A propriedade do valor médio para funções harmônicas
 
-A harmonic function equals its average over every sphere centred inside its domain. The mean value property is equivalent to harmonicity and gives the maximum principle without any differentiability argument.
+Uma função harmônica é igual à sua média sobre toda esfera centrada dentro do seu domínio. A propriedade do valor médio é equivalente à harmonicidade e fornece o princípio do máximo sem qualquer argumento de diferenciabilidade.
 
-## Average over a circle
+## Média sobre uma circunferência
 
-For a point inside the domain, the average of the function over a circle centred at that point equals the value at the centre. The radius must be small enough that the whole circle stays in the domain.
+Para um ponto dentro do domínio, a média da função sobre uma circunferência centrada nesse ponto é igual ao valor no centro. O raio deve ser pequeno o suficiente para que toda a circunferência permaneça no domínio.
 
-## Consequence for maxima
+## Consequência para máximos
 
-An average cannot exceed the largest value on the circle. If a harmonic function attained a strict interior maximum, a small circle around it would average to something smaller, which contradicts the property.
+Uma média não pode exceder o maior valor sobre a circunferência. Se uma função harmônica atingisse um máximo interior estrito, uma pequena circunferência em torno dele teria média menor, o que contradiz a propriedade.
 
-## The converse
+## A recíproca
 
-If the mean value property holds for every sufficiently small sphere then the function is harmonic. Expanding the average in powers of the radius isolates the Laplacian as the first non-vanishing coefficient.
+Se a propriedade do valor médio vale para toda esfera suficientemente pequena, então a função é harmônica. Expandir a média em potências do raio isola o laplaciano como o primeiro coeficiente não nulo.
 
-To check your understanding, write the circular average, bound the average by the maximum and expand the average in the radius.
+Para verificar sua compreensão, escreva a média circular, limite a média pelo máximo e expanda a média em potências do raio.
 
-The property converts a differential equation into an averaging rule, and the averaging rule is what makes harmonic functions so rigid.
+A propriedade converte uma equação diferencial em uma regra de média, e é a regra de média que torna as funções harmônicas tão rígidas.

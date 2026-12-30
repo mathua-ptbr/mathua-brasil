@@ -1,21 +1,21 @@
-# VC dimension
+# Dimensão VC
 
-The VC dimension is the largest set a hypothesis class can shatter. It measures capacity without reference to a data distribution.
+A dimensão VC é o maior conjunto que uma classe de hipóteses consegue estilhaçar. Ela mede a capacidade sem referência a uma distribuição de dados.
 
-## Intervals on a line
+## Intervalos em uma reta
 
-Intervals shatter two points but not three. Their VC dimension is two.
+Intervalos estilhaçam dois pontos, mas não três. Sua dimensão VC é dois.
 
-## Half-spaces
+## Semiespaços
 
-Affine half-spaces in \(d\) dimensions have VC dimension \(d+1\). The extra dimension comes from the bias term.
+Semiespaços afins em \(d\) dimensões têm dimensão VC \(d+1\). A dimensão extra vem do termo de viés.
 
-## Rectangles
+## Retângulos
 
-Axis-aligned rectangles in the plane shatter four points but not five. Their VC dimension is four.
+Retângulos alinhados aos eixos no plano estilhaçam quatro pontos, mas não cinco. Sua dimensão VC é quatro.
 
-To check your understanding, shatter two points, count the parameters and shatter four points.
+Para verificar seu entendimento, estilhaçe dois pontos, conte os parâmetros e estilhaçe quatro pontos.
 
-VC dimension counts the points a class can label in every possible way.
+A dimensão VC conta os pontos que uma classe consegue rotular de todas as maneiras possíveis.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

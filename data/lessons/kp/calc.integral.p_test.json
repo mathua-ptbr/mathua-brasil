@@ -1,29 +1,29 @@
 [
   {
-    "label": "p-integral test",
-    "section": "The \\\\(p\\\\)-Integral Test",
+    "label": "teste da integral p",
+    "section": "O Teste da \\(p\\)-Integral",
     "subgoals": [
-      "Test integral of dx/x^p over [1,inf): converge iff p > 1",
-      "Check 1/x^3 converges",
-      "Reject 1/x (p = 1)"
+      "Testar a integral de dx/x^p em [1,inf): converge se, e somente se, p > 1",
+      "Verificar que 1/x^3 converge",
+      "Rejeitar 1/x (p = 1)"
     ]
   },
   {
-    "label": "Unbounded intervals",
-    "section": "Improper integrals over unbounded intervals",
+    "label": "Intervalos ilimitados",
+    "section": "Integrais impróprias em intervalos ilimitados",
     "subgoals": [
-      "Set up the limit at infinity",
-      "Evaluate the antiderivative first",
-      "Take the limit last"
+      "Montar o limite no infinito",
+      "Calcular a primitiva primeiro",
+      "Tomar o limite por último"
     ]
   },
   {
-    "label": "Worked p-test",
-    "section": "Example 4",
+    "label": "Teste p resolvido",
+    "section": "Exemplo 4",
     "subgoals": [
-      "Evaluate integral of dx/x^3 over [1,inf) = 1/2",
-      "Contrast p > 1 vs p <= 1",
-      "Note the flipped rule at 0"
+      "Calcular a integral de dx/x^3 em [1,inf) = 1/2",
+      "Contrastar p > 1 com p <= 1",
+      "Observar a regra invertida em 0"
     ]
   }
 ]

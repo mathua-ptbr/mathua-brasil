@@ -1,29 +1,29 @@
 [
   {
-    "label": "Wedge dimension",
-    "section": "Wedge dimension",
+    "label": "Dimensão do produto wedge",
+    "section": "Dimensão do produto wedge",
     "subgoals": [
-      "State the relation behind exterior algebra",
-      "Identify the data in wedge dimension",
-      "Carry out the wedge dimension step"
+      "Enunciar a relação por trás da álgebra exterior",
+      "Identificar os dados na dimensão do produto wedge",
+      "Executar a etapa da dimensão do produto wedge"
     ]
   },
   {
-    "label": "Square-zero",
-    "section": "Square-zero",
+    "label": "Quadrado nulo",
+    "section": "Quadrado nulo",
     "subgoals": [
-      "State the relation behind exterior algebra",
-      "Identify the data in square-zero",
-      "Carry out the square-zero step"
+      "Enunciar a relação por trás da álgebra exterior",
+      "Identificar os dados no quadrado nulo",
+      "Executar a etapa do quadrado nulo"
     ]
   },
   {
-    "label": "Total dimension",
-    "section": "Total dimension",
+    "label": "Dimensão total",
+    "section": "Dimensão total",
     "subgoals": [
-      "State the relation behind exterior algebra",
-      "Identify the data in total dimension",
-      "Carry out the total dimension step"
+      "Enunciar a relação por trás da álgebra exterior",
+      "Identificar os dados na dimensão total",
+      "Executar a etapa da dimensão total"
     ]
   }
 ]

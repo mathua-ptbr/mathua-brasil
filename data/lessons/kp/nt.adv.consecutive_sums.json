@@ -1,29 +1,29 @@
 [
   {
-    "label": "Odd divisors",
-    "section": "Odd divisors",
+    "label": "Divisores ímpares",
+    "section": "Divisores ímpares",
     "subgoals": [
-      "State the governing relation for sums of consecutive integers",
-      "Identify the quantities in the odd divisors step",
-      "Carry out the odd divisors computation"
+      "Enunciar a relação que rege as somas de inteiros consecutivos",
+      "Identificar as quantidades na etapa dos divisores ímpares",
+      "Realizar o cálculo dos divisores ímpares"
     ]
   },
   {
-    "label": "The shortest block",
-    "section": "The shortest block",
+    "label": "O bloco mais curto",
+    "section": "O bloco mais curto",
     "subgoals": [
-      "State the governing relation for sums of consecutive integers",
-      "Identify the quantities in the the shortest block step",
-      "Carry out the the shortest block computation"
+      "Enunciar a relação que rege as somas de inteiros consecutivos",
+      "Identificar as quantidades na etapa do bloco mais curto",
+      "Realizar o cálculo do bloco mais curto"
     ]
   },
   {
-    "label": "Powers of two",
-    "section": "Powers of two",
+    "label": "Potências de dois",
+    "section": "Potências de dois",
     "subgoals": [
-      "State the governing relation for sums of consecutive integers",
-      "Identify the quantities in the powers of two step",
-      "Carry out the powers of two computation"
+      "Enunciar a relação que rege as somas de inteiros consecutivos",
+      "Identificar as quantidades na etapa das potências de dois",
+      "Realizar o cálculo das potências de dois"
     ]
   }
 ]

@@ -1,48 +1,48 @@
-# Second law of thermodynamics: Kelvin and Clausius
+# Segunda lei da termodinâmica: Kelvin e Clausius
 
-The first law permits energy to move in any direction as long as the total is conserved, yet in nature coffee cools to room temperature and friction turns work into heat while the reverse never happens spontaneously. The second law introduces thermodynamic directionality by placing fundamental limits on converting disordered thermal energy into organized mechanical work. It governs every macroscopic heat engine, refrigerator and irreversible transport process.
+A primeira lei permite que a energia se mova em qualquer direção, desde que o total seja conservado; no entanto, na natureza o café esfria até a temperatura ambiente e o atrito transforma trabalho em calor, enquanto o inverso nunca acontece espontaneamente. A segunda lei introduz a direcionalidade termodinâmica ao impor limites fundamentais à conversão de energia térmica desordenada em trabalho mecânico organizado. Ela governa toda máquina térmica macroscópica, refrigerador e processo de transporte irreversível.
 
-## Heat engine energy balance and thermal efficiency
+## Balanço de energia de uma máquina térmica e rendimento térmico
 
-A cyclic heat engine absorbs heat $Q_H > 0$ from a hot reservoir at temperature $T_H$, performs net work $W > 0$ and rejects heat $Q_C > 0$ to a cold reservoir at $T_C$. Because $\Delta U_{\text{cycle}} = 0$, energy conservation gives $W = Q_H - Q_C$ and the **thermal efficiency** is
+Uma máquina térmica cíclica absorve calor $Q_H > 0$ de um reservatório quente à temperatura $T_H$, realiza trabalho líquido $W > 0$ e rejeita calor $Q_C > 0$ para um reservatório frio à temperatura $T_C$. Como $\Delta U_{\text{cycle}} = 0$, a conservação de energia fornece $W = Q_H - Q_C$ e o **rendimento térmico** é
 $$\eta = \frac{W}{Q_H} = 1 - \frac{Q_C}{Q_H}.$$
 
-## Kelvin-Planck and Clausius impossibility bounds
+## Limites de impossibilidade de Kelvin-Planck e Clausius
 
-Two equivalent empirical postulates define the second law. The **Kelvin-Planck statement** forbids any cyclic device whose sole effect is extracting heat from a single reservoir and converting it completely into work ($\eta < 1$, so $Q_C > 0$ strictly). The **Clausius statement** forbids any cyclic device whose sole effect is transferring heat from a colder body to a hotter body without external work input.
+Dois postulados empíricos equivalentes definem a segunda lei. O **enunciado de Kelvin-Planck** proíbe qualquer dispositivo cíclico cujo único efeito seja extrair calor de um único reservatório e convertê-lo completamente em trabalho ($\eta < 1$, logo $Q_C > 0$ estritamente). O **enunciado de Clausius** proíbe qualquer dispositivo cíclico cujo único efeito seja transferir calor de um corpo mais frio para um corpo mais quente sem fornecimento de trabalho externo.
 
-## Spontaneous heat flow and entropy sign
+## Fluxo espontâneo de calor e sinal da entropia
 
-When heat $Q > 0$ flows directly from a hot reservoir at $T_H$ to a cold reservoir at $T_C < T_H$, the total entropy change of the two reservoirs is
+Quando o calor $Q > 0$ flui diretamente de um reservatório quente à temperatura $T_H$ para um reservatório frio à temperatura $T_C < T_H$, a variação total de entropia dos dois reservatórios é
 $$\Delta S_{\text{tot}} = \frac{Q}{T_C} - \frac{Q}{T_H} = Q\left(\frac{1}{T_C} - \frac{1}{T_H}\right) > 0.$$
-Reversing the heat flow without work would give $\Delta S_{\text{tot}} < 0$, which the second law prohibits.
+Inverter o fluxo de calor sem trabalho daria $\Delta S_{\text{tot}} < 0$, o que a segunda lei proíbe.
 
-## Definition
+## Definição
 
-**Thermal efficiency** $\eta = W / Q_H$ is dimensionless ($0 \le \eta < 1$), where $Q_H$, $Q_C$ and $W$ are positive magnitudes in joules ($\text{J}$; dimension $\text{M L}^2\text{T}^{-2}$) and $T_H > T_C > 0$ are absolute temperatures ($\text{K}$). The sign convention for the working substance follows $\Delta U = Q_{\text{net}} - W$ with $Q_{\text{net}} = Q_H - Q_C$.
+O **rendimento térmico** $\eta = W / Q_H$ é adimensional ($0 \le \eta < 1$), em que $Q_H$, $Q_C$ e $W$ são magnitudes positivas em joules ($\text{J}$; dimensão $\text{M L}^2\text{T}^{-2}$) e $T_H > T_C > 0$ são temperaturas absolutas ($\text{K}$). A convenção de sinais para a substância de trabalho segue $\Delta U = Q_{\text{net}} - W$ com $Q_{\text{net}} = Q_H - Q_C$.
 
-## Derivation
+## Dedução
 
-To prove equivalence of the Kelvin-Planck and Clausius statements, suppose a Clausius-violating device transfers heat $Q_C$ spontaneously from $T_C$ to $T_H$ with zero work input. Couple it to an ordinary heat engine operating between $T_H$ and $T_C$ that absorbs $Q_H$, rejects $Q_C$ to the cold reservoir and outputs work $W = Q_H - Q_C$. The cold reservoir experiences zero net heat transfer ($Q_C$ in from the engine and $Q_C$ out via the Clausius violator). The combined cyclic machine extracts net heat $Q_H - Q_C$ solely from the hot reservoir and converts all of it into work $W = Q_H - Q_C$, violating the Kelvin-Planck statement. Conversely, feeding the work output of a Kelvin-Planck violator into a refrigerator produces a Clausius violator. Hence both statements forbid the exact same set of impossible processes.
+Para provar a equivalência dos enunciados de Kelvin-Planck e Clausius, suponha um dispositivo que viola Clausius e transfere calor $Q_C$ espontaneamente de $T_C$ para $T_H$ com fornecimento de trabalho nulo. Acople-o a uma máquina térmica comum que opera entre $T_H$ e $T_C$, absorve $Q_H$, rejeita $Q_C$ para o reservatório frio e fornece trabalho $W = Q_H - Q_C$. O reservatório frio experimenta transferência líquida de calor nula ($Q_C$ entra vindo da máquina e $Q_C$ sai pelo violador de Clausius). A máquina cíclica combinada extrai calor líquido $Q_H - Q_C$ apenas do reservatório quente e converte tudo em trabalho $W = Q_H - Q_C$, violando o enunciado de Kelvin-Planck. Reciprocamente, alimentar um refrigerador com o trabalho fornecido por um violador de Kelvin-Planck produz um violador de Clausius. Portanto, ambos os enunciados proíbem exatamente o mesmo conjunto de processos impossíveis.
 
-## Worked example
+## Exemplo resolvido
 
-A power plant absorbs $Q_H = 800\text{ MJ}$ of heat per cycle from a boiler at $T_H = 600\text{ K}$ and delivers $W = 240\text{ MJ}$ of mechanical work while rejecting heat to a river at $T_C = 300\text{ K}$. Find the rejected heat $Q_C$, the actual efficiency $\eta$ and the total reservoir entropy change per cycle.
+Uma usina absorve $Q_H = 800\text{ MJ}$ de calor por ciclo de uma caldeira a $T_H = 600\text{ K}$ e fornece $W = 240\text{ MJ}$ de trabalho mecânico, rejeitando calor para um rio a $T_C = 300\text{ K}$. Determine o calor rejeitado $Q_C$, o rendimento real $\eta$ e a variação total de entropia dos reservatórios por ciclo.
 
-Energy balance gives
-$$Q_C = Q_H - W = 800\text{ MJ} - 240\text{ MJ} = 560\text{ MJ}, \qquad \eta = \frac{240\text{ MJ}}{800\text{ MJ}} = 0.30.$$
-The total entropy change of the reservoirs is
-$$\Delta S_{\text{tot}} = \frac{Q_C}{T_C} - \frac{Q_H}{T_H} = \frac{560 \times 10^6\text{ J}}{300\text{ K}} - \frac{800 \times 10^6\text{ J}}{600\text{ K}} = 1.867 \times 10^6 - 1.333 \times 10^6 = 5.33 \times 10^5\text{ J/K} > 0.$$
-Dimensional check: $\text{J/K}$ for entropy and $\text{MJ}/\text{MJ} = 1$ for $\eta$. Because $\Delta S_{\text{tot}} > 0$, the cycle is irreversible and physically allowed.
+O balanço de energia fornece
+$$Q_C = Q_H - W = 800\text{ MJ} - 240\text{ MJ} = 560\text{ MJ}, \qquad \eta = \frac{240\text{ MJ}}{800\text{ MJ}} = 0,30.$$
+A variação total de entropia dos reservatórios é
+$$\Delta S_{\text{tot}} = \frac{Q_C}{T_C} - \frac{Q_H}{T_H} = \frac{560 \times 10^6\text{ J}}{300\text{ K}} - \frac{800 \times 10^6\text{ J}}{600\text{ K}} = 1,867 \times 10^6 - 1,333 \times 10^6 = 5,33 \times 10^5\text{ J/K} > 0.$$
+Verificação dimensional: $\text{J/K}$ para a entropia e $\text{MJ}/\text{MJ} = 1$ para $\eta$. Como $\Delta S_{\text{tot}} > 0$, o ciclo é irreversível e fisicamente permitido.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $T_C \to T_H$, direct heat transfer approaches equilibrium and $\Delta S_{\text{tot}} = Q(1/T_C - 1/T_H) \to 0$; no net work can be extracted from a single-temperature bath ($\eta \to 0$). In the microscopic limit of very small systems (tens of molecules over short times), statistical fluctuations can produce brief negative entropy trajectories quantified by fluctuation theorems, though the ensemble average always satisfies $\langle \Delta S_{\text{tot}} \rangle \ge 0$.
+Quando $T_C \to T_H$, a transferência direta de calor se aproxima do equilíbrio e $\Delta S_{\text{tot}} = Q(1/T_C - 1/T_H) \to 0$; nenhum trabalho líquido pode ser extraído de um banho a temperatura única ($\eta \to 0$). No limite microscópico de sistemas muito pequenos (dezenas de moléculas em tempos curtos), flutuações estatísticas podem produzir breves trajetórias de entropia negativa quantificadas por teoremas de flutuação, embora a média do ensemble sempre satisfaça $\langle \Delta S_{\text{tot}} \rangle \ge 0$.
 
-### Common mistake
+### Erro comum
 
-Thinking that a single non-cyclic isothermal expansion of an ideal gas (where $Q = W$ and $\Delta U = 0$) violates the Kelvin-Planck statement misses the crucial word *cyclic*. Because the gas volume increased, the system did not return to its initial state; restoring it requires compression work and heat rejection.
+Pensar que uma única expansão isotérmica não cíclica de um gás ideal (em que $Q = W$ e $\Delta U = 0$) viola o enunciado de Kelvin-Planck ignora a palavra crucial *cíclica*. Como o volume do gás aumentou, o sistema não retornou ao seu estado inicial; restaurá-lo exige trabalho de compressão e rejeição de calor.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Heat, internal energy and the first law. It leads directly to Carnot cycle and reversible efficiency and Rankine-Hugoniot jump relations and normal shocks.
+Esta aula se baseia em Calor, energia interna e a primeira lei. Ela leva diretamente ao ciclo de Carnot e rendimento reversível e às relações de salto de Rankine-Hugoniot e ondas de choque normais.

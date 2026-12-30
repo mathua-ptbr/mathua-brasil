@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subdivisions",
-    "section": "Subdivisions",
+    "label": "Subdivisões",
+    "section": "Subdivisões",
     "subgoals": [
-      "Replace an edge by a degree-two path",
-      "Keep the embedding across the subdivision",
-      "Name the two forbidden graphs"
+      "Substituir uma aresta por um caminho de grau dois",
+      "Manter a imersão ao longo da subdivisão",
+      "Nomear os dois grafos proibidos"
     ]
   },
   {
-    "label": "Worked: why K_{3,3} is not planar",
-    "section": "Worked: why K_{3,3} is not planar",
+    "label": "Resolvido: por que K_{3,3} não é planar",
+    "section": "Resolvido: por que $K_{3,3}$ não é planar",
     "subgoals": [
-      "Count 6 vertices and 9 edges",
-      "Use the bipartite face bound 2n - 4",
-      "Reach 9 > 8 as the contradiction"
+      "Contar 6 vértices e 9 arestas",
+      "Usar a cota de faces para grafos bipartidos 2n - 4",
+      "Chegar a 9 > 8 como a contradição"
     ]
   },
   {
-    "label": "Forbidden subdivisions and minors",
-    "section": "Forbidden subdivisions and minors",
+    "label": "Subdivisões e menores proibidos",
+    "section": "Subdivisões e menores proibidos",
     "subgoals": [
-      "State Wagner's minor version",
-      "Compare subdivision with minor",
-      "Use planarity of $K_4$ and $C_5$"
+      "Enunciar a versão de menores de Wagner",
+      "Comparar subdivisão com menor",
+      "Usar a planaridade de $K_4$ e $C_5$"
     ]
   }
 ]

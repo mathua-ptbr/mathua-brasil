@@ -1,29 +1,29 @@
 [
   {
-    "label": "Powers of the prime in the factorial",
-    "section": "Powers of the prime in the factorial",
+    "label": "Potências do primo no fatorial",
+    "section": "Potências do primo no fatorial",
     "subgoals": [
-      "See each factor's copies",
-      "Count the copies in total",
-      "Say why it is a counting problem"
+      "Ver as cópias de cada fator",
+      "Contar as cópias no total",
+      "Explicar por que é um problema de contagem"
     ]
   },
   {
-    "label": "Counting with floors",
-    "section": "Counting with floors",
+    "label": "Contagem com partes inteiras",
+    "section": "Contando com partes inteiras",
     "subgoals": [
-      "Count multiples of the prime",
-      "Add the multiples of its squares",
-      "Stop when the power exceeds n"
+      "Contar os múltiplos do primo",
+      "Somar os múltiplos de seus quadrados",
+      "Parar quando a potência exceder n"
     ]
   },
   {
-    "label": "Why each power is counted once",
-    "section": "Why each power is counted once",
+    "label": "Por que cada potência é contada uma vez",
+    "section": "Por que cada potência é contada uma vez",
     "subgoals": [
-      "Explain the repeated counting",
-      "Match copies to powers",
-      "Name Legendre's formula"
+      "Explicar a contagem repetida",
+      "Relacionar as cópias às potências",
+      "Nomear a fórmula de Legendre"
     ]
   }
 ]

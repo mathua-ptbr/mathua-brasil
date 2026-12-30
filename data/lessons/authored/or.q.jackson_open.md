@@ -1,46 +1,46 @@
-# Open Jackson queueing networks
+# Redes de filas de Jackson abertas
 
-An open Jackson network generalizes tandem queues to a network of nodes where external arrivals enter, customers move between nodes according to routing probabilities and eventually leave. Under Markovian assumptions, the stationary distribution of the joint queue-length vector has product form, so each node behaves like an independent $M/M/c$ queue with arrival rate equal to its total traffic. Traffic equations determine those total arrival rates from external arrivals and routing probabilities.
+Uma rede de Jackson aberta generaliza filas em tandem para uma rede de nós onde chegadas externas entram, clientes se movem entre nós de acordo com probabilidades de roteamento e eventualmente saem. Sob hipóteses markovianas, a distribuição estacionária do vetor conjunto de comprimentos de fila tem forma de produto, de modo que cada nó se comporta como uma fila $M/M/c$ independente com taxa de chegada igual ao seu tráfego total. As equações de tráfego determinam essas taxas de chegada totais a partir das chegadas externas e das probabilidades de roteamento.
 
-## Definition and notation
+## Definição e notação
 
-Let nodes be $i = 1, \dots, m$. External arrivals to node $i$ form a Poisson process of rate $r_i \ge 0$. A customer departing node $j$ routes to node $i$ with probability $p_{ji}$, leaves the network with probability $1 - \sum_i p_{ji}$ and all routing choices are independent of queue states. Node $i$ has $c_i$ identical exponential servers with per-server rate $\mu_i$. The traffic equations for total arrival rates $\lambda_i$ are
+Sejam os nós $i = 1, \dots, m$. As chegadas externas ao nó $i$ formam um processo de Poisson de taxa $r_i \ge 0$. Um cliente que sai do nó $j$ é roteado para o nó $i$ com probabilidade $p_{ji}$, deixa a rede com probabilidade $1 - \sum_i p_{ji}$ e todas as escolhas de roteamento são independentes dos estados das filas. O nó $i$ tem $c_i$ servidores exponenciais idênticos com taxa por servidor $\mu_i$. As equações de tráfego para as taxas de chegada totais $\lambda_i$ são
 $$\lambda_i = r_i + \sum_{j=1}^{m} \lambda_j p_{ji}, \qquad i = 1,\dots,m.$$
-Stability requires $\lambda_i < c_i \mu_i$ at every node, with utilization $\rho_i = \lambda_i/(c_i\mu_i)$. The stationary joint distribution is product form:
+A estabilidade exige $\lambda_i < c_i \mu_i$ em cada nó, com utilização $\rho_i = \lambda_i/(c_i\mu_i)$. A distribuição conjunta estacionária tem forma de produto:
 $$P(n_1,\dots,n_m) = \prod_{i=1}^{m} P_i(n_i),$$
-where $P_i(n_i)$ is the stationary distribution of an isolated $M/M/c_i$ queue with arrival rate $\lambda_i$ and service rate $\mu_i$. For single-server nodes this gives $P_i(0) = 1-\rho_i$ and in particular the probability all nodes are empty is $\prod_i (1-\rho_i)$.
+onde $P_i(n_i)$ é a distribuição estacionária de uma fila $M/M/c_i$ isolada com taxa de chegada $\lambda_i$ e taxa de serviço $\mu_i$. Para nós com um único servidor, isso dá $P_i(0) = 1-\rho_i$ e, em particular, a probabilidade de todos os nós estarem vazios é $\prod_i (1-\rho_i)$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Open Jackson networks assume Poisson external arrivals, exponential service times at each server, independent routing decisions with fixed probabilities, unlimited buffers and no state-dependent routing or blocking. The network is open because customers can leave and external customers can enter, so the total number in the network has no conservation constraint. Stability requires the effective traffic at every node to be below its service capacity.
+As redes de Jackson abertas assumem chegadas externas de Poisson, tempos de serviço exponenciais em cada servidor, decisões de roteamento independentes com probabilidades fixas, buffers ilimitados e ausência de roteamento ou bloqueio dependentes do estado. A rede é aberta porque clientes podem sair e clientes externos podem entrar, de modo que o número total na rede não tem restrição de conservação. A estabilidade exige que o tráfego efetivo em cada nó esteja abaixo de sua capacidade de serviço.
 
-The traffic equation derivation is flow balance over long time. Arrivals to node $i$ come from external stream $r_i$ plus departures from every node $j$ routed to $i$. In stationarity the departure rate from node $j$ equals its arrival rate $\lambda_j$ because each customer eventually leaves the node. Thus total inflow rate to $i$ is $r_i + \sum_j \lambda_j p_{ji}$ and stationarity sets this equal to $\lambda_i$. In matrix form $\lambda = r + \lambda P$ where $P$ is the routing matrix; if spectral radius of $P$ is below one, $(I-P^T)\lambda = r$ has a unique nonnegative solution.
+A dedução da equação de tráfego é o balanço de fluxo ao longo do tempo. As chegadas ao nó $i$ vêm do fluxo externo $r_i$ mais as saídas de cada nó $j$ roteadas para $i$. Na estacionariedade, a taxa de saída do nó $j$ é igual à sua taxa de chegada $\lambda_j$, porque cada cliente eventualmente deixa o nó. Assim, a taxa de fluxo total que entra em $i$ é $r_i + \sum_j \lambda_j p_{ji}$ e a estacionariedade iguala isso a $\lambda_i$. Na forma matricial, $\lambda = r + \lambda P$, onde $P$ é a matriz de roteamento; se o raio espectral de $P$ for menor que um, $(I-P^T)\lambda = r$ tem uma única solução não negativa.
 
-Jackson's theorem proves product form by substituting the product-form candidate into the global balance equations of the continuous-time Markov chain. Transitions that increase or decrease one node's queue length combine with routing terms from other nodes. The routing probabilities fold into effective arrival rates satisfying the traffic equations, making the balance equations separate node by node exactly as for independent birth-death queues. Once product form holds, node marginals are $M/M/c_i$ distributions and queue lengths at distinct nodes are independent at a fixed time. Expected total number in network is $\sum_i L_i$ and probability a path of nodes is empty factors across nodes.
+O teorema de Jackson prova a forma de produto substituindo o candidato de forma de produto nas equações de balanço global da cadeia de Markov em tempo contínuo. As transições que aumentam ou diminuem o comprimento da fila de um nó se combinam com os termos de roteamento dos outros nós. As probabilidades de roteamento se incorporam às taxas de chegada efetivas que satisfazem as equações de tráfego, fazendo com que as equações de balanço se separem nó a nó exatamente como no caso de filas de nascimento e morte independentes. Uma vez que a forma de produto vale, as marginais dos nós são distribuições $M/M/c_i$ e os comprimentos de fila em nós distintos são independentes em um instante fixo. O número total esperado na rede é $\sum_i L_i$ e a probabilidade de um caminho de nós estar vazio se fatora entre os nós.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Solve the traffic equations for all $\lambda_i$, verify $\lambda_i < c_i\mu_i$, compute each node's utilization and isolated $M/M/c_i$ stationary distribution, then multiply probabilities across nodes for joint events and sum means for expected totals. For a feedforward network where routing goes only from node 1 to node 2, the equations solve sequentially; for cycles, solve a linear system.
+Resolva as equações de tráfego para todos os $\lambda_i$, verifique $\lambda_i < c_i\mu_i$, calcule a utilização de cada nó e a distribuição estacionária $M/M/c_i$ isolada, depois multiplique as probabilidades entre os nós para eventos conjuntos e some as médias para os totais esperados. Para uma rede alimentada adiante, em que o roteamento vai apenas do nó 1 para o nó 2, as equações se resolvem sequencialmente; para ciclos, resolva um sistema linear.
 
-Worked example. An open network has two nodes. External arrivals are $r_1 = 10$ per hour at node 1 and $r_2 = 4$ per hour at node 2. A fraction $p = 25$ percent of node 1 departures routes to node 2. Then $\lambda_1 = r_1 = 10$ and the traffic equation for node 2 gives
-$$\lambda_2 = r_2 + 0.25 \lambda_1 = 4 + 0.25 \times 10 = 6.50 \text{ per hour}.$$
-If node 2 has service rate $\mu_2 = 13$ per hour, its utilization is $\rho_2 = 6.5/13 = 0.50$.
+Exemplo resolvido. Uma rede aberta tem dois nós. As chegadas externas são $r_1 = 10$ por hora no nó 1 e $r_2 = 4$ por hora no nó 2. Uma fração $p = 25$ por cento das saídas do nó 1 é roteada para o nó 2. Então $\lambda_1 = r_1 = 10$ e a equação de tráfego para o nó 2 dá
+$$\lambda_2 = r_2 + 0,25 \lambda_1 = 4 + 0,25 \times 10 = 6,50 \text{ por hora}.$$
+Se o nó 2 tem taxa de serviço $\mu_2 = 13$ por hora, sua utilização é $\rho_2 = 6,5/13 = 0,50$.
 
-For a two-node network with single-server nodes, suppose node 1 has arrival rate 4 and service rate 8 and node 2 has arrival rate 6 and service rate 10. Then $\rho_1 = 0.5$ and $\rho_2 = 0.6$, so the stationary probability both nodes are empty is
-$$P(0,0) = (1-0.5)(1-0.6) = 0.5 \times 0.4 = 0.20.$$
+Para uma rede de dois nós com nós de um único servidor, suponha que o nó 1 tenha taxa de chegada 4 e taxa de serviço 8 e que o nó 2 tenha taxa de chegada 6 e taxa de serviço 10. Então $\rho_1 = 0,5$ e $\rho_2 = 0,6$, de modo que a probabilidade estacionária de ambos os nós estarem vazios é
+$$P(0,0) = (1-0,5)(1-0,6) = 0,5 \times 0,4 = 0,20.$$
 
-## Counterexample
+## Contraexemplo
 
-A closed network has no external arrivals and a fixed customer population $N$, so its traffic equations differ by a normalization constant and queue lengths are not independent. Applying the open product-form formula $\prod(1-\rho_i)$ to a closed network ignores the fixed-population constraint and the normalizing constant over states with $\sum n_i = N$. The open traffic equation with $r_i = 0$ has only the trivial solution $\lambda = 0$ when routing is conservative, confirming that throughput in a closed network is determined by the customer population rather than external rates.
+Uma rede fechada não tem chegadas externas e tem uma população fixa de clientes $N$, de modo que suas equações de tráfego diferem por uma constante de normalização e os comprimentos de fila não são independentes. Aplicar a fórmula de forma de produto aberta $\prod(1-\rho_i)$ a uma rede fechada ignora a restrição de população fixa e a constante de normalização sobre os estados com $\sum n_i = N$. A equação de tráfego aberta com $r_i = 0$ tem apenas a solução trivial $\lambda = 0$ quando o roteamento é conservativo, confirmando que a vazão em uma rede fechada é determinada pela população de clientes e não por taxas externas.
 
-A second counterexample is a network with blocking or finite buffers. If node 2 is full, node 1 cannot transfer customers, which couples queue lengths and violates the independent routing and unlimited-buffer assumptions. Product form no longer holds and the open Jackson traffic equations overestimate throughput because they ignore blocking.
+Um segundo contraexemplo é uma rede com bloqueio ou buffers finitos. Se o nó 2 está cheio, o nó 1 não pode transferir clientes, o que acopla os comprimentos de fila e viola as hipóteses de roteamento independente e buffer ilimitado. A forma de produto deixa de valer e as equações de tráfego de Jackson abertas superestimam a vazão porque ignoram o bloqueio.
 
-## Common mistakes
+## Erros comuns
 
-Students often transpose the routing matrix in the traffic equation or use external rate $r_i$ as total arrival rate. Total rate includes all internal routed flow from other nodes, so a node with zero external arrivals can still have positive $\lambda_i$.
+Os estudantes frequentemente transpõem a matriz de roteamento na equação de tráfego ou usam a taxa externa $r_i$ como taxa de chegada total. A taxa total inclui todo o fluxo interno roteado dos outros nós, de modo que um nó com chegadas externas nulas ainda pode ter $\lambda_i$ positivo.
 
-A frequent error multiplies probabilities of node events without checking that product form applies or assumes departures from one node are independent of its queue state at every time. The independence in Jackson product form concerns joint stationary queue lengths, not arbitrary temporal independence. Students also forget to check stability at every node, not just total network utilization.
+Um erro frequente é multiplicar probabilidades de eventos dos nós sem verificar que a forma de produto se aplica, ou assumir que as saídas de um nó são independentes de seu estado de fila em todos os instantes. A independência na forma de produto de Jackson diz respeito aos comprimentos de fila conjuntos estacionários, não a uma independência temporal arbitrária. Os estudantes também esquecem de verificar a estabilidade em cada nó, e não apenas a utilização total da rede.
 
-## Related concepts
+## Conceitos relacionados
 
-Open Jackson networks generalize Burke's theorem and tandem queues to arbitrary routing topologies. They rely on traffic flow balance, Markovian birth-death marginals and product-form stationary distributions. Closed networks require Gordon-Newell analysis, while non-Markovian or blocking networks need approximation or discrete-event simulation.
+As redes de Jackson abertas generalizam o teorema de Burke e as filas em tandem para topologias de roteamento arbitrárias. Elas se apoiam no balanço de fluxo de tráfego, em marginais markovianas de nascimento e morte e em distribuições estacionárias de forma de produto. Redes fechadas exigem a análise de Gordon-Newell, enquanto redes não markovianas ou com bloqueio precisam de aproximação ou simulação de eventos discretos.

@@ -1,32 +1,32 @@
-# Fixed-rate bond pricing and accrued interest
+# Precificação de títulos de taxa fixa e juros acumulados
 
-A fixed-rate bond promises a stream of level coupon payments and repayment of face value at maturity. Its price is the present value of those contractual cash flows discounted at the bond yield. Between coupon dates the seller is also entitled to interest that has already accrued, so clean prices must be adjusted by accrued interest to obtain the dirty price.
+Um título de taxa fixa promete um fluxo de pagamentos de cupom constantes e o reembolso do valor nominal no vencimento. Seu preço é o valor presente desses fluxos de caixa contratuais descontados pela taxa de retorno do título. Entre as datas de cupom, o vendedor também tem direito aos juros já acumulados, de modo que os preços limpos devem ser ajustados pelos juros acumulados para se obter o preço sujo.
 
-## Fixed-rate bond pricing: definition and assumptions
+## Precificação de títulos de taxa fixa: definição e hipóteses
 
-Let $F>0$ be face value, $c>0$ the annual coupon rate as a decimal, $n\in\mathbb{Z}_{n\ge 1}$ the number of annual periods to maturity and $y>-1$ the annual yield to maturity. The annual coupon is $C=cF$. The bond price is
+Seja $F>0$ o valor nominal, $c>0$ a taxa de cupom anual em decimal, $n\in\mathbb{Z}_{n\ge 1}$ o número de períodos anuais até o vencimento e $y>-1$ a taxa de retorno anual até o vencimento. O cupom anual é $C=cF$. O preço do título é
 $$P=\sum_{t=1}^{n}\frac{C}{(1+y)^t}+\frac{F}{(1+y)^n}
 =C\frac{1-(1+y)^{-n}}{y}+\frac{F}{(1+y)^n}$$
-when $y\ne 0$. For semiannual coupons the periodic coupon is $cF/2$, the periodic yield is $y/2$ and there are $2n$ periods. When a bond trades between coupon dates, accrued interest is $AI=C\,d_{\text{elapsed}}/d_{\text{period}}$, and the dirty price equals the quoted clean price plus $AI$. The formula assumes no default, no embedded options and a single constant discount rate.
+quando $y\ne 0$. Para cupons semestrais, o cupom periódico é $cF/2$, a taxa periódica é $y/2$ e há $2n$ períodos. Quando um título é negociado entre datas de cupom, os juros acumulados são $AI=C\,d_{\text{elapsed}}/d_{\text{period}}$, e o preço sujo é igual ao preço limpo cotado mais $AI$. A fórmula pressupõe ausência de inadimplência, ausência de opções embutidas e uma única taxa de desconto constante.
 
-## Fixed-rate bond pricing: derivation and core formulas
+## Precificação de títulos de taxa fixa: dedução e fórmulas principais
 
-Discount each contractual cash flow at the yield $y$ and add the present values. The coupon stream is an ordinary annuity with payment $C$, so its value is $C[1-(1+y)^{-n}]/y$; the principal repayment is a single cash flow worth $F(1+y)^{-n}$. Summing these two terms gives the price formula. Two useful consequences follow directly. If $c=y$, then $C=cF=yF$ and the price simplifies to $F$, so a bond priced at par has coupon equal to yield. If $c>y$, the coupon annuity is worth more than $yF$ times its factor, which pulls the price above par. Differentiating the price with respect to $y$ shows that price falls as yield rises for $n\ge 1$.
+Desconte cada fluxo de caixa contratual pela taxa de retorno $y$ e some os valores presentes. O fluxo de cupons é uma anuidade ordinária com pagamento $C$, de modo que seu valor é $C[1-(1+y)^{-n}]/y$; o reembolso do principal é um único fluxo de caixa que vale $F(1+y)^{-n}$. Somando esses dois termos, obtém-se a fórmula do preço. Duas consequências úteis decorrem diretamente. Se $c=y$, então $C=cF=yF$ e o preço se simplifica para $F$, de modo que um título precificado ao par tem cupom igual à taxa de retorno. Se $c>y$, a anuidade de cupons vale mais do que $yF$ vezes seu fator, o que eleva o preço acima do par. Derivando o preço em relação a $y$, mostra-se que o preço cai à medida que a taxa de retorno sobe para $n\ge 1$.
 
-## Fixed-rate bond pricing: worked example and boundary cases
+## Precificação de títulos de taxa fixa: exemplo resolvido e casos-limite
 
-Consider a three-year annual-coupon bond with face value 1000 dollars, coupon rate 5 percent and yield 6 percent. Each coupon is 50 dollars. The annuity factor is $(1-1.06^{-3})/0.06=2.67$ and the face-value discount factor is $1.06^{-3}=0.84$. Therefore
-$$P=50\times 2.67+1000\times 0.84=973.27\text{ dollars}.$$
-Because the coupon rate is below the yield, the bond trades at a discount. For accrued interest, suppose a semiannual bond with face value 1000 dollars and annual coupon rate 5 percent has accrued 90 days in a 180-day coupon period. The semiannual coupon is 25 dollars, so $AI=25\times 90/180=25.00$ dollars. At the coupon date $d_{\text{elapsed}}=0$ gives zero accrued interest and at period end it equals the full coupon.
+Considere um título de cupom anual de três anos com valor nominal de 1.000 dólares, taxa de cupom de 5 por cento e taxa de retorno de 6 por cento. Cada cupom é de 50 dólares. O fator de anuidade é $(1-1.06^{-3})/0.06=2.67$ e o fator de desconto do valor nominal é $1.06^{-3}=0.84$. Portanto
+$$P=50\times 2.67+1000\times 0.84=973.27\text{ dólares}.$$
+Como a taxa de cupom está abaixo da taxa de retorno, o título é negociado com desconto. Para os juros acumulados, suponha que um título semestral com valor nominal de 1.000 dólares e taxa de cupom anual de 5 por cento tenha acumulado 90 dias em um período de cupom de 180 dias. O cupom semestral é de 25 dólares, logo $AI=25\times 90/180=25.00$ dólares. Na data do cupom, $d_{\text{elapsed}}=0$ resulta em juros acumulados nulos e, no fim do período, eles equivalem ao cupom integral.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The statement that a bond with a coupon rate above its yield must trade below par is false. Take a two-year annual bond with face value 1000 dollars, coupon rate 7 percent and yield 5 percent. Its price is $70/1.05+1070/1.05^2\approx 1037.19$ dollars, which is above par. Both cash flows and discounting satisfy the pricing formula, so the counterexample shows why the relation between coupon and yield determines the direction of the premium or discount.
+A afirmação de que um título com taxa de cupom acima de sua taxa de retorno deve ser negociado abaixo do par é falsa. Tome um título anual de dois anos com valor nominal de 1.000 dólares, taxa de cupom de 7 por cento e taxa de retorno de 5 por cento. Seu preço é $70/1.05+1070/1.05^2\approx 1037.19$ dólares, que está acima do par. Tanto os fluxos de caixa quanto o desconto satisfazem a fórmula de precificação, de modo que o contraexemplo mostra por que a relação entre cupom e taxa de retorno determina a direção do ágio ou do desconto.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compare the current yield $C/P$ with the yield to maturity and treat them as identical; the current yield ignores the capital gain or loss as the bond converges to face value. Another mistake is quoting a clean price without adding accrued interest when settling a trade between coupon dates, or discounting semiannual coupons with an annual yield without dividing the yield by two.
+Um erro comum é comparar a taxa de retorno corrente $C/P$ com a taxa de retorno até o vencimento e tratá-las como idênticas; a taxa de retorno corrente ignora o ganho ou a perda de capital à medida que o título converge para o valor nominal. Outro erro é cotar um preço limpo sem adicionar os juros acumulados ao liquidar uma negociação entre datas de cupom, ou descontar cupons semestrais com uma taxa de retorno anual sem dividir a taxa por dois.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson applies present value and annuity valuation to contractual cash flows. It leads to yield to maturity, duration, convexity, spot-rate bootstrapping and the credit-risk models that relax the assumption of certain payment.
+Esta aula aplica o valor presente e a avaliação de anuidades a fluxos de caixa contratuais. Ela conduz à taxa de retorno até o vencimento, à duration, à convexidade, à construção da curva de taxas à vista (bootstrapping) e aos modelos de risco de crédito que relaxam a hipótese de pagamento certo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Chern-Simons three-form and level quantization",
-    "section": "Chern-Simons three-form and level quantization",
+    "label": "Forma tridimensional de Chern-Simons e quantização do nível",
+    "section": "A forma tridimensional de Chern-Simons e a quantização do nível",
     "subgoals": [
-      "Verify the transgression identity d omega_CS(A) = Tr(F wedge F) and connect it to instanton number",
-      "Compute the Chern-Simons action shift 2pi k m under a degree-m large gauge transformation on S^3",
-      "Explain why path-integral gauge invariance quantizes the non-abelian Chern-Simons level k to integers"
+      "Verificar a identidade de transgressão d omega_CS(A) = Tr(F wedge F) e conectá-la ao número de instanton",
+      "Calcular o deslocamento da ação de Chern-Simons 2pi k m sob uma transformação de gauge grande de grau m em S^3",
+      "Explicar por que a invariância de gauge da integral de caminho quantiza o nível k de Chern-Simons não abeliano em números inteiros"
     ]
   },
   {
-    "label": "Dirac quantization and the first Chern number",
-    "section": "Dirac quantization and the first Chern number",
+    "label": "Quantização de Dirac e o primeiro número de Chern",
+    "section": "Quantização de Dirac e o primeiro número de Chern",
     "subgoals": [
-      "Apply the Dirac quantization condition e g_m = 2pi n to compute allowed magnetic monopole charges",
-      "Compute the first Chern number c_1 = (1/2pi) int_{S^2} F from magnetic flux through a closed sphere",
-      "Verify that the Dirac string carries zero observable Aharonov-Bohm phase when e g_m in 2pi Z"
+      "Aplicar a condição de quantização de Dirac e g_m = 2pi n para calcular as cargas magnéticas permitidas de um monopolo",
+      "Calcular o primeiro número de Chern c_1 = (1/2pi) int_{S^2} F a partir do fluxo magnético através de uma esfera fechada",
+      "Verificar que a corda de Dirac carrega fase de Aharonov-Bohm observável nula quando e g_m em 2pi Z"
     ]
   },
   {
-    "label": "t Hooft-Polyakov monopoles and the Bogomolny-Prasad-Sommerfield bound",
-    "section": "t Hooft-Polyakov monopoles and the Bogomolny-Prasad-Sommerfield bound",
+    "label": "Monopolos de t Hooft-Polyakov e a cota de Bogomolny-Prasad-Sommerfield",
+    "section": "Monopólos de 't Hooft-Polyakov e a cota de Bogomolny-Prasad-Sommerfield",
     "subgoals": [
-      "Compute the BPS monopole mass lower bound M_BPS = 4pi v |m| / g from Higgs VEV v, coupling g and charge m",
-      "Identify the homotopy group pi_2(G/H) classifying smooth monopoles after symmetry breaking G -> H",
-      "Verify saturation of the BPS bound by the first-order Bogomolny equation B_i = +/- D_i Phi"
+      "Calcular a cota inferior de massa do monopolo BPS M_BPS = 4pi v |m| / g a partir do VEV de Higgs v, do acoplamento g e da carga m",
+      "Identificar o grupo de homotopia pi_2(G/H) que classifica monopolos suaves após a quebra de simetria G -> H",
+      "Verificar a saturação da cota BPS pela equação de Bogomolny de primeira ordem B_i = +/- D_i Phi"
     ]
   }
 ]

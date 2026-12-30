@@ -1,41 +1,41 @@
-# Covariant functors
+# Funtores covariantes
 
-A covariant functor transports objects and morphisms from one category to another while preserving identities and composition. It is the categorical notion of a structure-preserving map between categories and it turns diagrams in the source into diagrams in the target. This lesson defines covariant functors, counts them on discrete categories, thin categories and one-object categories and proves the basic composition law.
+Um funtor covariante transporta objetos e morfismos de uma categoria para outra, preservando identidades e composição. É a noção categórica de aplicação que preserva estrutura entre categorias e transforma diagramas na origem em diagramas no destino. Esta aula define funtores covariantes, conta-os em categorias discretas, categorias finas e categorias com um único objeto e prova a lei básica de composição.
 
-## Definition and notation
+## Definição e notação
 
-A **covariant functor** $F:\mathcal{C}\to\mathcal{D}$ assigns an object $F(x)$ of $\mathcal{D}$ to every object $x$ of $\mathcal{C}$ and a morphism $F(f):F(x)\to F(y)$ to every morphism $f:x\to y$ in $\mathcal{C}$. It satisfies $F(1_x)=1_{F(x)}$ for every object and $F(g\circ f)=F(g)\circ F(f)$ for every composable pair. A functor from a category to itself is an **endofunctor**.
+Um **funtor covariante** $F:\mathcal{C}\to\mathcal{D}$ associa um objeto $F(x)$ de $\mathcal{D}$ a cada objeto $x$ de $\mathcal{C}$ e um morfismo $F(f):F(x)\to F(y)$ a cada morfismo $f:x\to y$ em $\mathcal{C}$. Ele satisfaz $F(1_x)=1_{F(x)}$ para todo objeto e $F(g\circ f)=F(g)\circ F(f)$ para todo par composável. Um funtor de uma categoria para si mesma é um **endofuntor**.
 
-## Functoriality and discrete categories
+## Functorialidade e categorias discretas
 
-A functor from the discrete category on $n$ objects has no composition equations to check beyond preserving the identity of each object. It is therefore determined by an arbitrary choice of one of the $m$ objects in a target discrete category for each of the $n$ source objects, giving $m^n$ functors. More generally, functoriality means that every commuting diagram in the source maps to a commuting diagram in the target because the two composites of a diagram are sent to the two composites in the target.
+Um funtor da categoria discreta sobre $n$ objetos não tem equações de composição a verificar além de preservar a identidade de cada objeto. Ele é, portanto, determinado por uma escolha arbitrária de um dos $m$ objetos em uma categoria discreta de destino para cada um dos $n$ objetos da origem, o que dá $m^n$ funtores. De modo mais geral, a functorialidade significa que todo diagrama comutativo na origem é levado a um diagrama comutativo no destino, pois os dois compostos de um diagrama são enviados aos dois compostos no destino.
 
-## Functors between thin categories
+## Funtores entre categorias finas
 
-When source and target are thin categories, a functor exists exactly when the buyer's map on objects is order-preserving: $x\le y$ implies $F(x)\le F(y)$. The morphism sending condition is automatic because each nonempty hom-set is a singleton and the unique arrow must map to the unique arrow. The number of order-preserving maps from a chain of $m$ elements to a chain of $n$ elements is the binomial coefficient $\binom{m+n-1}{m}$.
+Quando a origem e o destino são categorias finas, um funtor existe exatamente quando a aplicação sobre os objetos preserva a ordem: $x\le y$ implica $F(x)\le F(y)$. A condição de envio de morfismos é automática, pois cada hom-conjunto não vazio é um singleton e a única flecha deve ser levada à única flecha. O número de aplicações que preservam a ordem de uma cadeia de $m$ elementos para uma cadeia de $n$ elementos é o coeficiente binomial $\binom{m+n-1}{m}$.
 
-## Functors between one-object categories
+## Funtores entre categorias com um único objeto
 
-A one-object category is a monoid and a covariant functor between one-object categories is a monoid homomorphism preserving the identity and multiplication. For cyclic groups $C_m$ and $C_n$ viewed as one-object categories, a homomorphism is determined by the image of the generator, which may be any element of $C_n$ whose order divides both $m$ and $n$. The number of such elements is $\gcd(m,n)$, so there are $\gcd(m,n)$ covariant functors $C_m\to C_n$.
+Uma categoria com um único objeto é um monoide, e um funtor covariante entre categorias com um único objeto é um homomorfismo de monoides que preserva a identidade e a multiplicação. Para os grupos cíclicos $C_m$ e $C_n$ vistos como categorias com um único objeto, um homomorfismo é determinado pela imagem do gerador, que pode ser qualquer elemento de $C_n$ cuja ordem divida tanto $m$ quanto $n$. O número de tais elementos é $\gcd(m,n)$, logo há $\gcd(m,n)$ funtores covariantes $C_m\to C_n$.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** Covariant functors preserve isomorphisms and commute with composition of functors.
+**Teorema.** Funtores covariantes preservam isomorfismos e comutam com a composição de funtores.
 
-- Proof. Let $F:\mathcal{C}\to\mathcal{D}$ be a functor and let $f:x\to y$ have inverse $g:y\to x$. Then $F(g)\circ F(f)=F(g\circ f)=F(1_x)=1_{F(x)}$ and similarly $F(f)\circ F(g)=1_{F(y)}$, so $F(f)$ is an isomorphism with inverse $F(g)$. If $F:\mathcal{C}\to\mathcal{D}$ and $G:\mathcal{D}\to\mathcal{E}$ are functors, then $(G\circ F)(1_x)=G(1_{F(x)})=1_{G(F(x))}$ and $(G\circ F)(g\circ f)=G(F(g)\circ F(f))=G(F(g))\circ G(F(f))$, so $G\circ F$ is a functor.
+- Prova. Seja $F:\mathcal{C}\to\mathcal{D}$ um funtor e seja $f:x\to y$ com inverso $g:y\to x$. Então $F(g)\circ F(f)=F(g\circ f)=F(1_x)=1_{F(x)}$ e, de modo análogo, $F(f)\circ F(g)=1_{F(y)}$, logo $F(f)$ é um isomorfismo com inverso $F(g)$. Se $F:\mathcal{C}\to\mathcal{D}$ e $G:\mathcal{D}\to\mathcal{E}$ são funtores, então $(G\circ F)(1_x)=G(1_{F(x)})=1_{G(F(x))}$ e $(G\circ F)(g\circ f)=G(F(g)\circ F(f))=G(F(g))\circ G(F(f))$, logo $G\circ F$ é um funtor.
 
-## Worked example
+## Exemplo resolvido
 
-A covariant functor from the discrete category on 3 objects to the discrete category on 4 objects has $4^3=64$ choices. The number of covariant functors from a chain of 3 elements to a chain of 4 elements is $\binom{3+4-1}{3}=\binom{6}{3}=20$. The number of functors from the cyclic group $C_6$ to the cyclic group $C_9$ viewed as one-object categories is $\gcd(6,9)=3$.
+Um funtor covariante da categoria discreta sobre 3 objetos para a categoria discreta sobre 4 objetos tem $4^3=64$ escolhas. O número de funtores covariantes de uma cadeia de 3 elementos para uma cadeia de 4 elementos é $\binom{3+4-1}{3}=\binom{6}{3}=20$. O número de funtores do grupo cíclico $C_6$ para o grupo cíclico $C_9$ vistos como categorias com um único objeto é $\gcd(6,9)=3$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The forgetful functor from groups to sets is covariant, but the power-set construction $X\mapsto\mathcal{P}(X)$ is not covariant in the naive direct-image way for all functions: direct image preserves identity and unions, but direct image of a composition is the composite of direct images only in one order and inverse image is the contravariant construction. Mixing direct and inverse image breaks functoriality.
+O funtor esquecimento de grupos para conjuntos é covariante, mas a construção do conjunto das partes $X\mapsto\mathcal{P}(X)$ não é covariante da maneira ingênua via imagem direta para todas as funções: a imagem direta preserva a identidade e as uniões, mas a imagem direta de uma composição é o composto das imagens diretas apenas em uma ordem, e a imagem inversa é a construção contravariante. Misturar imagem direta e imagem inversa quebra a functorialidade.
 
-### Common mistake
+### Erro comum
 
-A common error is to check only that $F$ sends morphisms to morphisms and forget the composition equation $F(g\circ f)=F(g)\circ F(f)$. For example, sending every object of a category to a fixed object and every morphism to a fixed nonidentity endomorphism of that object fails functoriality because identities must map to identities.
+Um erro comum é verificar apenas que $F$ envia morfismos a morfismos e esquecer a equação de composição $F(g\circ f)=F(g)\circ F(f)$. Por exemplo, enviar todo objeto de uma categoria a um objeto fixo e todo morfismo a um endomorfismo fixo não identidade desse objeto falha na functorialidade, pois as identidades devem ser levadas a identidades.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on categories and composition. It leads to contravariant functors, natural transformations, functor categories and equivalence of categories.
+Esta aula se apoia em categorias e composição. Ela conduz a funtores contravariantes, transformações naturais, categorias de funtores e equivalência de categorias.

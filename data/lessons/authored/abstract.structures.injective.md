@@ -1,21 +1,21 @@
-# Injective modules
+# Módulos injetivos
 
-An injective module extends maps along injections. Over the integers, the rationals are injective and the integers are not.
+Um módulo injetivo estende aplicações ao longo de injeções. Sobre os inteiros, os racionais são injetivos e os inteiros não são.
 
-## Definition
+## Definição
 
-Every injection into an injective module extends a map out of it to any larger module.
+Toda injeção em um módulo injetivo estende uma aplicação que sai dele para qualquer módulo maior.
 
-## Examples
+## Exemplos
 
-\(\mathbb{Q}\) is injective over \(\mathbb{Z}\), while \(\mathbb{Z}\) is not.
+\(\mathbb{Q}\) é injetivo sobre \(\mathbb{Z}\), enquanto \(\mathbb{Z}\) não é.
 
-## Divisibility
+## Divisibilidade
 
-Over a principal ideal domain, injective modules are exactly the divisible ones.
+Sobre um domínio de ideais principais, os módulos injetivos são exatamente os divisíveis.
 
-To check your understanding, draw the extension, test the rationals and divide by integers.
+Para verificar seu entendimento, desenhe a extensão, teste os racionais e divida por inteiros.
 
-Injectivity is the dual of projectivity.
+A injetividade é a dual da projetividade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

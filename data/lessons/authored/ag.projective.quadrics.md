@@ -1,31 +1,31 @@
-# Conics and quadrics
+# Cônicas e quádricas
 
-Quadrics are projective varieties defined by homogeneous polynomials of degree two. Over an algebraically closed field of characteristic not two, every quadratic form can be diagonalized and its zero locus depends only on the rank and the number of variables. Smooth conics in the projective plane are all isomorphic to the projective line, while higher-dimensional smooth quadrics carry rich geometry accessed through their rank and tangent hyperplanes.
+Quádricas são variedades projetivas definidas por polinômios homogêneos de grau dois. Sobre um corpo algebricamente fechado de característica diferente de dois, toda forma quadrática pode ser diagonalizada e seu conjunto de zeros depende apenas do posto e do número de variáveis. Cônicas suaves no plano projetivo são todas isomorfas à reta projetiva, enquanto quádricas suaves de dimensão superior carregam uma geometria rica, acessada por meio de seu posto e de seus hiperplanos tangentes.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be an algebraically closed field with $\operatorname{char} k\neq2$. A homogeneous quadratic polynomial in $n+1$ variables is
+Seja $k$ um corpo algebricamente fechado com $\operatorname{char} k\neq2$. Um polinômio quadrático homogêneo em $n+1$ variáveis é
 $$Q(x)=\sum_{i,j=0}^{n} a_{ij}x_ix_j,$$
-which determines a symmetric matrix $A=(a_{ij})$ after collecting cross terms, with $Q(x)=x^T A x$. The projective quadric is $Q_{\mathrm{pr}}=V_h(Q)\subset\mathbb{P}^n_k$.
+que determina uma matriz simétrica $A=(a_{ij})$ após agrupar os termos cruzados, com $Q(x)=x^T A x$. A quádrica projetiva é $Q_{\mathrm{pr}}=V_h(Q)\subset\mathbb{P}^n_k$.
 
-**Definition.** The rank of the quadric is the rank of the symmetric matrix $A$. The quadric is smooth when $A$ is nonsingular, equivalently when the partial derivatives $\partial Q/\partial x_i$ have no common nonzero zero. A conic is the case $n=2$, where a nonzero quadratic form has six monomial coefficients before projectivization.
+**Definição.** O posto da quádrica é o posto da matriz simétrica $A$. A quádrica é suave quando $A$ é não singular, equivalentemente quando as derivadas parciais $\partial Q/\partial x_i$ não têm zero comum não nulo. Uma cônica é o caso $n=2$, em que uma forma quadrática não nula tem seis coeficientes monomiais antes da projetivização.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Over an algebraically closed field of characteristic not two, every quadratic form $Q$ in $n+1$ variables is equivalent under a linear change of coordinates to a sum of $r$ squares
+**Teorema.** Sobre um corpo algebricamente fechado de característica diferente de dois, toda forma quadrática $Q$ em $n+1$ variáveis é equivalente, sob uma mudança linear de coordenadas, a uma soma de $r$ quadrados
 $$Q\sim x_0^2+\dots+x_{r-1}^2,$$
-where $r=\operatorname{rank}(A)$. The quadric $Q=0$ is smooth if and only if $r=n+1$. If $r=n+1$ the projective quadric is irreducible of dimension $n-1$ and is smooth at every point. Over the finite field $\mathbb{F}_q$ with $q$ odd every smooth conic in $\mathbb{P}^2_{\mathbb{F}_q}$ has $q+1$ rational points.
+onde $r=\operatorname{rank}(A)$. A quádrica $Q=0$ é suave se e somente se $r=n+1$. Se $r=n+1$, a quádrica projetiva é irredutível de dimensão $n-1$ e é suave em todos os pontos. Sobre o corpo finito $\mathbb{F}_q$ com $q$ ímpar, toda cônica suave em $\mathbb{P}^2_{\mathbb{F}_q}$ tem $q+1$ pontos racionais.
 
-**Proof sketch.** Symmetric bilinear forms over a field of characteristic not two are diagonalizable by congruent operations, and over an algebraically closed field every nonzero diagonal entry can be scaled to 1. Thus only the number of nonzero diagonal entries, the rank $r$, matters. The partial derivatives of the diagonal form are $2x_i$ for $i<r$ and zero otherwise, so they vanish simultaneously only when $x_0=\dots=x_{r-1}=0$; a nonzero common zero exists precisely when $r<n+1$ because the remaining variables are free. When $r=n+1$ the quadric is a smooth hypersurface of degree two in $\mathbb{P}^n$ and has dimension $n-1$ by the principal ideal theorem. A smooth conic has genus zero and is isomorphic to $\mathbb{P}^1$, which gives $q+1$ points over $\mathbb{F}_q$. This derivation reduces all quadrics to diagonal forms.
+**Esboço da demonstração.** Formas bilineares simétricas sobre um corpo de característica diferente de dois são diagonalizáveis por operações congruentes, e sobre um corpo algebricamente fechado toda entrada diagonal não nula pode ser escalada para 1. Assim, apenas o número de entradas diagonais não nulas, o posto $r$, importa. As derivadas parciais da forma diagonal são $2x_i$ para $i<r$ e zero caso contrário, de modo que se anulam simultaneamente apenas quando $x_0=\dots=x_{r-1}=0$; um zero comum não nulo existe precisamente quando $r<n+1$, pois as variáveis restantes são livres. Quando $r=n+1$, a quádrica é uma hipersuperfície suave de grau dois em $\mathbb{P}^n$ e tem dimensão $n-1$ pelo teorema do ideal principal. Uma cônica suave tem gênero zero e é isomorfa a $\mathbb{P}^1$, o que fornece $q+1$ pontos sobre $\mathbb{F}_q$. Essa derivação reduz todas as quádricas a formas diagonais.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** In $\mathbb{P}^2_{\mathbb{C}}$ take $Q=x^2+y^2-z^2$. Its matrix is diagonal with entries $1,1,-1$ and rank 3, so the conic $C=V_h(Q)$ is smooth. The line $z=x$ meets $C$ where $x^2+y^2-x^2=y^2=0$, giving the single point $[1:0:1]$ with multiplicity 2. The line $z=0$ meets $C$ at the two points $[1:i:0]$ and $[1:-i:0]$, each with multiplicity one. Over $\mathbb{F}_5$ the smooth conic has $5+1=6$ rational points.
+**Exemplo resolvido.** Em $\mathbb{P}^2_{\mathbb{C}}$, tome $Q=x^2+y^2-z^2$. Sua matriz é diagonal com entradas $1,1,-1$ e posto 3, logo a cônica $C=V_h(Q)$ é suave. A reta $z=x$ intersecta $C$ onde $x^2+y^2-x^2=y^2=0$, dando o único ponto $[1:0:1]$ com multiplicidade 2. A reta $z=0$ intersecta $C$ nos dois pontos $[1:i:0]$ e $[1:-i:0]$, cada um com multiplicidade um. Sobre $\mathbb{F}_5$, a cônica suave tem $5+1=6$ pontos racionais.
 
-**Counterexample.** The degenerate quadratic form $Q=xy$ has matrix rank $2<3$, so the conic $V_h(xy)$ is singular. It factors as $V_h(x)\cup V_h(y)$, the union of two projective lines meeting at the singular point $[0:0:1]$. Over $\mathbb{R}$ the form $x^2+y^2+z^2$ is nonsingular as a complex conic but has no real points; smoothness over the algebraic closure does not guarantee real points on the projective quadric.
+**Contraexemplo.** A forma quadrática degenerada $Q=xy$ tem matriz de posto $2<3$, logo a cônica $V_h(xy)$ é singular. Ela se fatora como $V_h(x)\cup V_h(y)$, a união de duas retas projetivas que se encontram no ponto singular $[0:0:1]$. Sobre $\mathbb{R}$, a forma $x^2+y^2+z^2$ é não singular como cônica complexa, mas não tem pontos reais; a suavidade sobre o fecho algébrico não garante pontos reais na quádrica projetiva.
 
-**Common mistake.** A student may identify two quadratic forms over a field of characteristic not two by comparing the number of variables or the nondegeneracy alone without checking rank and the base field. Over an algebraically closed field of characteristic not two rank is the complete invariant for projective zero sets up to linear change. Over $\mathbb{R}$ signature also matters: $x^2+y^2-z^2=0$ and $x^2+y^2+z^2=0$ both have rank three yet one is empty over $\mathbb{R}$ and the other is a real conic.
+**Erro comum.** Um estudante pode identificar duas formas quadráticas sobre um corpo de característica diferente de dois comparando apenas o número de variáveis ou a não degenerescência, sem verificar o posto e o corpo base. Sobre um corpo algebricamente fechado de característica diferente de dois, o posto é o invariante completo para os conjuntos de zeros projetivos a menos de mudança linear. Sobre $\mathbb{R}$, a assinatura também importa: $x^2+y^2-z^2=0$ e $x^2+y^2+z^2=0$ têm ambas posto três, mas uma é vazia sobre $\mathbb{R}$ e a outra é uma cônica real.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on projective varieties, homogeneous quadratic polynomials and smoothness. It leads to higher-dimensional quadrics, genus zero conics and bilinear forms in projective geometry.
+Esta aula se apoia em variedades projetivas, polinômios quadráticos homogêneos e suavidade. Ela conduz a quádricas de dimensão superior, cônicas de gênero zero e formas bilineares em geometria projetiva.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Transcription",
-    "section": "The transcription",
+    "label": "Transcrição",
+    "section": "A transcrição",
     "subgoals": [
-      "Split the horizon",
-      "Approximate the state on each interval",
-      "Impose dynamics at nodes"
+      "Dividir o horizonte",
+      "Aproximar o estado em cada intervalo",
+      "Impor a dinâmica nos nós"
     ]
   },
   {
-    "label": "Sparsity",
-    "section": "Sparsity",
+    "label": "Esparsidade",
+    "section": "Esparsidade",
     "subgoals": [
-      "Couple neighbouring intervals",
-      "Keep the Jacobian banded",
-      "Use a sparse solver"
+      "Acoplar intervalos vizinhos",
+      "Manter o jacobiano em banda",
+      "Usar um solucionador esparso"
     ]
   },
   {
-    "label": "Accuracy against robustness",
-    "section": "Accuracy against robustness",
+    "label": "Precisão versus robustez",
+    "section": "Precisão versus robustez",
     "subgoals": [
-      "Add nodes for accuracy",
-      "Accept a larger problem",
-      "Tolerate unstable dynamics"
+      "Adicionar nós para maior precisão",
+      "Aceitar um problema maior",
+      "Tolerar dinâmica instável"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Suffix automaton and endpos equivalence classes: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Autômato de sufixos e classes de equivalência endpos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Suffix automaton and endpos equivalence classes",
-      "Identify the variables, constraints and hypotheses in Suffix automaton and endpos equivalence classes",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para autômato de sufixos e classes de equivalência de endpos",
+      "Identificar as variáveis, restrições e hipóteses em autômato de sufixos e classes de equivalência de endpos",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Suffix automaton and endpos equivalence classes: core result",
+    "label": "Resultado central",
+    "section": "Autômato de sufixos e classes de equivalência endpos: resultado central",
     "subgoals": [
-      "Explain the central statement for Suffix automaton and endpos equivalence classes in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para autômato de sufixos e classes de equivalência de endpos em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Suffix automaton and endpos equivalence classes: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Autômato de sufixos e classes de equivalência endpos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Suffix automaton and endpos equivalence classes",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para autômato de sufixos e classes de equivalência de endpos",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

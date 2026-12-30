@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of intensity and survival",
-    "section": "Reduced-form intensity models and credit default swaps: definition and assumptions",
+    "label": "Definições de intensidade e sobrevivência",
+    "section": "Modelos de intensidade de forma reduzida e credit default swaps: definição e hipóteses",
     "subgoals": [
-      "Define the default time, hazard rate and conditional default probability over a small interval",
-      "Write the survival probability and default density for constant and time-varying intensity",
-      "State the CDS premium and protection legs and the recovery rate parameter domain"
+      "Definir o tempo de inadimplência, a taxa de risco e a probabilidade condicional de inadimplência em um pequeno intervalo",
+      "Escrever a probabilidade de sobrevivência e a densidade de inadimplência para intensidade constante e variável no tempo",
+      "Enunciar as pernas de prêmio e de proteção do CDS e o domínio do parâmetro de taxa de recuperação"
     ]
   },
   {
-    "label": "Survival and CDS spread derivation",
-    "section": "Reduced-form intensity models and credit default swaps: derivation and core formulas",
+    "label": "Dedução da sobrevivência e do spread do CDS",
+    "section": "Modelos de intensidade de forma reduzida e credit default swaps: dedução e fórmulas centrais",
     "subgoals": [
-      "Solve the survival ODE to derive exponential survival for constant intensity",
-      "Equate premium and protection legs to derive the approximate par spread lambda times one minus recovery",
-      "Integrate discounted expected loss over the horizon to derive the closed-form expected loss present value"
+      "Resolver a EDO de sobrevivência para deduzir a sobrevivência exponencial com intensidade constante",
+      "Igualar as pernas de prêmio e de proteção para deduzir o spread par aproximado lambda vezes um menos a recuperação",
+      "Integrar a perda esperada descontada ao longo do horizonte para deduzir o valor presente da perda esperada em forma fechada"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Reduced-form intensity models and credit default swaps: worked example and boundary cases",
+    "label": "Exemplo resolvido e limites",
+    "section": "Modelos de intensidade de forma reduzida e credit default swaps: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute survival probability and approximate CDS spread from intensity and recovery",
-      "Compute expected present value of credit losses for given notional, rate, intensity and horizon",
-      "Show that linear default probability lambda t exceeds one while exact survival remains valid"
+      "Calcular a probabilidade de sobrevivência e o spread aproximado do CDS a partir da intensidade e da recuperação",
+      "Calcular o valor presente esperado das perdas de crédito para um valor nominal, taxa, intensidade e horizonte dados",
+      "Mostrar que a probabilidade de inadimplência linear lambda t ultrapassa um, enquanto a sobrevivência exata permanece válida"
     ]
   }
 ]

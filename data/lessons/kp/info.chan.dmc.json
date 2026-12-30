@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrete memoryless channels and transition matrices",
-    "section": "Discrete memoryless channels and transition matrices",
+    "label": "Canais discretos sem memória e matrizes de transição",
+    "section": "Canais discretos sem memória e matrizes de transição",
     "subgoals": [
-      "State the definition and hypotheses for Discrete memoryless channels and transition matrices",
-      "Work through the derivation or bound in Discrete memoryless channels and transition matrices",
-      "Apply Discrete memoryless channels and transition matrices to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de canais discretos sem memória e matrizes de transição",
+      "Desenvolver a dedução ou o limitante em canais discretos sem memória e matrizes de transição",
+      "Aplicar canais discretos sem memória e matrizes de transição a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Channel composition and conditional output entropy",
-    "section": "Channel composition and conditional output entropy",
+    "label": "Composição de canais e entropia condicional da saída",
+    "section": "Composição de canais e entropia condicional de saída",
     "subgoals": [
-      "State the definition and hypotheses for Channel composition and conditional output entropy",
-      "Work through the derivation or bound in Channel composition and conditional output entropy",
-      "Apply Channel composition and conditional output entropy to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de composição de canais e entropia condicional da saída",
+      "Desenvolver a dedução ou o limitante em composição de canais e entropia condicional da saída",
+      "Aplicar composição de canais e entropia condicional da saída a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Worked evaluations and zero-error support",
-    "section": "Worked evaluations and zero-error support",
+    "label": "Avaliações resolvidas e suporte de erro zero",
+    "section": "Avaliações resolvidas e suporte de erro zero",
     "subgoals": [
-      "State the definition and hypotheses for Worked evaluations and zero-error support",
-      "Work through the derivation or bound in Worked evaluations and zero-error support",
-      "Apply Worked evaluations and zero-error support to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de avaliações resolvidas e suporte de erro zero",
+      "Desenvolver a dedução ou o limitante em avaliações resolvidas e suporte de erro zero",
+      "Aplicar avaliações resolvidas e suporte de erro zero a um exemplo finito concreto"
     ]
   }
 ]

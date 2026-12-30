@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take a descending chain",
-      "Wait for stabilisation",
-      "Compare with Noetherian"
+      "Tomar uma cadeia descendente",
+      "Aguardar a estabilização",
+      "Comparar com noetheriano"
     ]
   },
   {
-    "label": "Structure",
-    "section": "Structure",
+    "label": "Estrutura",
+    "section": "Estrutura",
     "subgoals": [
-      "Factor the ring",
-      "Identify the local factors",
-      "Count them"
+      "Fatorar o anel",
+      "Identificar os fatores locais",
+      "Contá-los"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Compute the dimension",
-      "Check the chain condition",
-      "Identify the maximal ideal"
+      "Calcular a dimensão",
+      "Verificar a condição de cadeia",
+      "Identificar o ideal maximal"
     ]
   }
 ]

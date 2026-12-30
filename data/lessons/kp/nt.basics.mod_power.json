@@ -1,16 +1,16 @@
 [
   {
-    "label": "Repeated squaring",
-    "section": "Repeated squaring",
+    "label": "Quadratura repetida",
+    "section": "Quadratura repetida",
     "subgoals": [
-      "State the governing relation for modular exponentiation",
-      "Identify the quantities in the repeated squaring step",
-      "Carry out the repeated squaring computation"
+      "Enunciar a relação que rege a exponenciação modular",
+      "Identificar as quantidades na etapa de quadratura repetida",
+      "Realizar o cálculo de quadratura repetida"
     ],
     "visual": {
       "type": "nt.modular",
-      "title": "Repeated squaring modulo five",
-      "caption": "Repeated squaring records the running residue at each bit of the exponent. The final value is the same as multiplying the base by itself the stated number of times.",
+      "title": "Quadratura repetida módulo cinco",
+      "caption": "A quadratura repetida registra o resto corrente em cada bit do expoente. O valor final é o mesmo que multiplicar a base por si mesma o número indicado de vezes.",
       "params": {
         "mode": "power",
         "base": 2,
@@ -18,33 +18,33 @@
         "n": 5
       },
       "predict": {
-        "question": "What is 2 to the tenth power modulo 5?",
+        "question": "Quanto é 2 elevado à décima potência módulo 5?",
         "options": [
           "2",
           "4",
           "0"
         ],
         "answer": 1,
-        "explain": "Powers of 2 modulo 5 cycle 2, 4, 3, 1. The tenth power lands on 4."
+        "explain": "As potências de 2 módulo 5 se repetem no ciclo 2, 4, 3, 1. A décima potência cai em 4."
       }
     }
   },
   {
-    "label": "Reducing the exponent",
-    "section": "Reducing the exponent",
+    "label": "Reduzindo o expoente",
+    "section": "Reduzindo o expoente",
     "subgoals": [
-      "State the governing relation for modular exponentiation",
-      "Identify the quantities in the reducing the exponent step",
-      "Carry out the reducing the exponent computation"
+      "Enunciar a relação que rege a exponenciação modular",
+      "Identificar as quantidades na etapa de redução do expoente",
+      "Realizar o cálculo de redução do expoente"
     ]
   },
   {
-    "label": "Multiplying residues",
-    "section": "Multiplying residues",
+    "label": "Multiplicando restos",
+    "section": "Multiplicando restos",
     "subgoals": [
-      "State the governing relation for modular exponentiation",
-      "Identify the quantities in the multiplying residues step",
-      "Carry out the multiplying residues computation"
+      "Enunciar a relação que rege a exponenciação modular",
+      "Identificar as quantidades na etapa de multiplicação dos restos",
+      "Realizar o cálculo de multiplicação dos restos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The x-coordinate",
-    "section": "The x-coordinate",
+    "label": "A coordenada x",
+    "section": "A coordenada x",
     "subgoals": [
-      "Average the endpoint x-values",
-      "Use the arc length weight",
-      "Report the coordinate"
+      "Calcular a média dos valores de x dos extremos",
+      "Usar o peso do comprimento de arco",
+      "Indicar a coordenada"
     ]
   },
   {
-    "label": "The y-coordinate",
-    "section": "The y-coordinate",
+    "label": "A coordenada y",
+    "section": "A coordenada y",
     "subgoals": [
-      "Average the endpoint y-values",
-      "Use the arc length weight",
-      "Report the coordinate"
+      "Calcular a média dos valores de y dos extremos",
+      "Usar o peso do comprimento de arco",
+      "Indicar a coordenada"
     ]
   },
   {
-    "label": "Arc length",
-    "section": "Arc length",
+    "label": "Comprimento de arco",
+    "section": "Comprimento de arco",
     "subgoals": [
-      "Compute the displacement",
-      "Apply the distance formula",
-      "Use the length in the centroid formula"
+      "Calcular o deslocamento",
+      "Aplicar a fórmula da distância",
+      "Usar o comprimento na fórmula do centroide"
     ]
   }
 ]

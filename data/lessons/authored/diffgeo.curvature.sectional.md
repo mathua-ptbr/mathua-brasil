@@ -1,33 +1,33 @@
-# Sectional curvature
+# Curvatura seccional
 
-Sectional curvature assigns a real number to each tangent 2-plane. It packages the curvature tensor in a geometrically meaningful way and determines the tensor by polarization.
+A curvatura seccional associa um número real a cada 2-plano tangente. Ela empacota o tensor de curvatura de uma forma geometricamente significativa e determina o tensor por polarização.
 
-## Definition
+## Definição
 
-Let $(M,g)$ be a Riemannian manifold and $P\subseteq T_pM$ a two-dimensional subspace. For independent $u,v\in P$ the sectional curvature of $P$ is
+Seja $(M,g)$ uma variedade riemanniana e $P\subseteq T_pM$ um subespaço bidimensional. Para $u,v\in P$ linearmente independentes, a curvatura seccional de $P$ é
 $$K(P)=\frac{\langle R(u,v)v,u\rangle}{\langle u,u\rangle\langle v,v\rangle-\langle u,v\rangle^2}.$$
-The denominator is the squared area of the parallelogram spanned by $u$ and $v$ and is positive because $u$ and $v$ are independent. The number is independent of the basis chosen for $P$. For a surface, $K(P)$ is the Gaussian curvature at the point.
+O denominador é a área ao quadrado do paralelogramo gerado por $u$ e $v$ e é positivo porque $u$ e $v$ são linearmente independentes. O número é independente da base escolhida para $P$. Para uma superfície, $K(P)$ é a curvatura gaussiana no ponto.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Sectional curvature determines the curvature tensor by polarization. A Riemannian manifold has constant sectional curvature $K$ if and only if
+**Teorema.** A curvatura seccional determina o tensor de curvatura por polarização. Uma variedade riemanniana tem curvatura seccional constante $K$ se e somente se
 $$R(X,Y)Z=K\bigl(\langle Y,Z\rangle X-\langle X,Z\rangle Y\bigr)$$
-for all vector fields. In dimension two scalar curvature is $S=2K$, and for a surface in $\mathbb R^3$ with principal curvatures $k_1,k_2$ at a point the Gaussian curvature is $K=k_1k_2$.
+para todos os campos vetoriais. Em dimensão dois, a curvatura escalar é $S=2K$, e para uma superfície em $\mathbb R^3$ com curvaturas principais $k_1,k_2$ em um ponto, a curvatura gaussiana é $K=k_1k_2$.
 
-**Proof sketch.** Choose an orthonormal pair $e_i,e_j$ spanning each coordinate 2-plane and let $R_{ijij}=K_{ij}$. Pair symmetry and the algebraic Bianchi identity express every component $R_{ijkl}$ as a linear combination of the values $R_{ijij}$. This reconstruction is polarization in the space of algebraic curvature tensors. If all sectional curvatures equal $K$, then every component has the constant-curvature form. Conversely the displayed constant-curvature tensor gives $K$ on every orthonormal pair and zero cross terms. In dimension two there is only one 2-plane, so the single component equals $K$ and the Ricci trace is $K$ in both directions, giving scalar curvature $2K$. For a surface in $\mathbb R^3$ the Gauss equation says $K=\det S=k_1k_2$.
+**Esboço da demonstração.** Escolha um par ortonormal $e_i,e_j$ que gera cada 2-plano coordenado e seja $R_{ijij}=K_{ij}$. A simetria de par e a identidade de Bianchi algébrica expressam cada componente $R_{ijkl}$ como combinação linear dos valores $R_{ijij}$. Essa reconstrução é a polarização no espaço dos tensores de curvatura algébricos. Se todas as curvaturas seccionais são iguais a $K$, então cada componente tem a forma de curvatura constante. Reciprocamente, o tensor de curvatura constante exibido fornece $K$ em todo par ortonormal e termos cruzados nulos. Em dimensão dois há apenas um 2-plano, então a única componente é igual a $K$ e o traço de Ricci é $K$ em ambas as direções, resultando na curvatura escalar $2K$. Para uma superfície em $\mathbb R^3$, a equação de Gauss diz que $K=\det S=k_1k_2$.
 
-## Worked example
+## Exemplo resolvido
 
-On a round sphere of radius $R=2$ every tangent 2-plane has sectional curvature $K=1/R^2=1/4$. If $u$ and $v$ are orthogonal tangent vectors of lengths 3 and 4, the denominator is $9\cdot16=144$. Since $K=1/4$, the numerator must be $K\cdot144=36$, and indeed $\langle R(u,v)v,u\rangle=36$. On a flat cylinder the Gaussian curvature is $K=0$ although one principal curvature is nonzero.
+Em uma esfera redonda de raio $R=2$, todo 2-plano tangente tem curvatura seccional $K=1/R^2=1/4$. Se $u$ e $v$ são vetores tangentes ortogonais de comprimentos 3 e 4, o denominador é $9\cdot16=144$. Como $K=1/4$, o numerador deve ser $K\cdot144=36$, e de fato $\langle R(u,v)v,u\rangle=36$. Em um cilindro plano, a curvatura gaussiana é $K=0$, embora uma das curvaturas principais seja não nula.
 
-## Counterexample
+## Contraexemplo
 
-Scaling a metric by a positive factor $c^2$ scales sectional curvature by $c^{-2}$. The unit sphere has $K=1$, while the sphere of radius 2 has $K=1/4$; sectional curvature is not invariant under scaling of the metric. Also, a symmetric bilinear form on 2-planes with the wrong Bianchi signs need not come from a curvature tensor, so not every assignment of numbers to planes is realized.
+Escalar uma métrica por um fator positivo $c^2$ escala a curvatura seccional por $c^{-2}$. A esfera unitária tem $K=1$, enquanto a esfera de raio 2 tem $K=1/4$; a curvatura seccional não é invariante sob escalonamento da métrica. Além disso, uma forma bilinear simétrica sobre 2-planos com os sinais de Bianchi errados pode não vir de um tensor de curvatura, de modo que nem toda atribuição de números a planos é realizada.
 
-## Common misconceptions
+## Erros comuns
 
-Sectional curvature is not the Ricci curvature of a vector and not the scalar curvature of a point. In dimension $n$, Ricci curvature on a unit vector is the sum of $n-1$ sectional curvatures of planes containing it, and scalar curvature is the sum over an orthonormal basis of Ricci terms. Sign conventions for $R$ also change the sign of $K$.
+A curvatura seccional não é a curvatura de Ricci de um vetor nem a curvatura escalar de um ponto. Em dimensão $n$, a curvatura de Ricci sobre um vetor unitário é a soma das $n-1$ curvaturas seccionais dos planos que o contêm, e a curvatura escalar é a soma, sobre uma base ortonormal, dos termos de Ricci. Convenções de sinal para $R$ também alteram o sinal de $K$.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the curvature tensor and bilinear form ranks. It leads to Ricci curvature, scalar curvature, Gauss-Bonnet and comparison theorems.
+Baseia-se no tensor de curvatura e nos postos de formas bilineares. Conduz à curvatura de Ricci, à curvatura escalar, a Gauss-Bonnet e aos teoremas de comparação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The design entry",
-    "section": "The design entry",
+    "label": "A entrada do projeto",
+    "section": "A entrada do modelo",
     "subgoals": [
-      "State the relation behind polynomial regression",
-      "Identify the data in the design entry",
-      "Carry out the the design entry step"
+      "Enunciar a relação por trás da regressão polinomial",
+      "Identificar os dados na entrada do projeto",
+      "Executar a etapa da entrada do projeto"
     ]
   },
   {
-    "label": "The degree",
-    "section": "The degree",
+    "label": "O grau",
+    "section": "O grau",
     "subgoals": [
-      "State the relation behind polynomial regression",
-      "Identify the data in the degree",
-      "Carry out the the degree step"
+      "Enunciar a relação por trás da regressão polinomial",
+      "Identificar os dados no grau",
+      "Executar a etapa do grau"
     ]
   },
   {
-    "label": "The prediction",
-    "section": "The prediction",
+    "label": "A previsão",
+    "section": "A previsão",
     "subgoals": [
-      "State the relation behind polynomial regression",
-      "Identify the data in the prediction",
-      "Carry out the the prediction step"
+      "Enunciar a relação por trás da regressão polinomial",
+      "Identificar os dados na previsão",
+      "Executar a etapa da previsão"
     ]
   }
 ]

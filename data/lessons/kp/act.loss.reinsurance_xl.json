@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quota-share reinsurer expected loss",
-    "section": "Quota-share reinsurer expected loss",
+    "label": "Perda esperada do ressegurador em quota-parte",
+    "section": "Perda esperada da resseguradora em quota-parte",
     "subgoals": [
-      "Compute reinsurer expected loss $q\\mathrm{E}[S]$ under quota share",
-      "Find the retained share $(1-q)\\mathrm{E}[S]$",
-      "Explain how quota share scales expected loss and variance"
+      "Calcular a perda esperada do ressegurador $q\\mathrm{E}[S]$ em quota-parte",
+      "Encontrar a parcela retida $(1-q)\\mathrm{E}[S]$",
+      "Explicar como a quota-parte escala a perda esperada e a variância"
     ]
   },
   {
-    "label": "Excess-of-loss layer expected recovery",
-    "section": "Excess-of-loss layer expected recovery",
+    "label": "Recuperação esperada em camada de excesso de perdas",
+    "section": "Recuperação esperada de uma camada de excesso de danos",
     "subgoals": [
-      "Write per-loss XL payment as $(X-a)_+-(X-a-L)_+$",
-      "Evaluate expected recovery $\\theta(e^{-a/\\theta}-e^{-(a+L)/\\theta})$",
-      "Multiply by expected claim count for aggregate recovery"
+      "Escrever o pagamento XL por sinistro como $(X-a)_+-(X-a-L)_+$",
+      "Calcular a recuperação esperada $\\theta(e^{-a/\\theta}-e^{-(a+L)/\\theta})$",
+      "Multiplicar pelo número esperado de sinistros para obter a recuperação agregada"
     ]
   },
   {
-    "label": "Quota share ceded on an excess-of-loss layer",
-    "section": "Quota share ceded on an excess-of-loss layer",
+    "label": "Quota-parte cedida sobre uma camada de excesso de perdas",
+    "section": "Quota-parte cedida sobre uma camada de excesso de danos",
     "subgoals": [
-      "Scale an XL layer expectation by quota-share fraction $q$",
-      "Compute quota-share reinsurer expected payment on a layer",
-      "Identify when order of quota share and XL contracts matters"
+      "Escalar a esperança de uma camada XL pela fração de quota-parte $q$",
+      "Calcular o pagamento esperado do ressegurador de quota-parte sobre uma camada",
+      "Identificar quando a ordem dos contratos de quota-parte e XL importa"
     ]
   }
 ]

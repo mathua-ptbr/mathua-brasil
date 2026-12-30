@@ -1,49 +1,49 @@
-# Quantifier elimination
+# Eliminação de quantificadores
 
-Nested quantifiers make first-order formulas hard to evaluate and difficult to classify geometrically. A theory $T$ admits **quantifier elimination (QE)** when every formula $\varphi(\bar{x})$ is equivalent modulo $T$ to a quantifier-free formula $\psi(\bar{x})$ using the same free variables. When QE holds—as in dense linear orders without endpoints (DLO), algebraically closed fields (ACF) and real closed fields (RCF)—every definable set reduces to a finite Boolean combination of atomic conditions, making completeness, model-completeness and decidability vastly easier to establish.
+Quantificadores aninhados tornam as fórmulas de primeira ordem difíceis de avaliar e de classificar geometricamente. Uma teoria $T$ admite **eliminação de quantificadores (EQ)** quando toda fórmula $\varphi(\bar{x})$ é equivalente, módulo $T$, a uma fórmula sem quantificadores $\psi(\bar{x})$ com as mesmas variáveis livres. Quando a EQ vale — como nas ordens lineares densas sem extremos (DLO), nos corpos algebricamente fechados (ACF) e nos corpos reais fechados (RCF) —, todo conjunto definível se reduz a uma combinação booleana finita de condições atômicas, o que torna a completude, a modelocompletude e a decidibilidade muito mais fáceis de estabelecer.
 
-## Quantifier-free equivalence and single-quantifier reduction
+## Equivalência sem quantificadores e redução a um único quantificador
 
-A theory $T$ has **quantifier elimination** if for every $\mathcal{L}$-formula $\varphi(\bar{x})$, there exists a quantifier-free $\mathcal{L}$-formula $\psi(\bar{x})$ such that $T \models \forall \bar{x}\,(\varphi(\bar{x}) \leftrightarrow \psi(\bar{x}))$. To prove QE, one does not need to eliminate arbitrary quantifier blocks at once: it suffices to eliminate a single existential quantifier applied to a conjunction of literals (atomic and negated atomic formulas), $\exists y\,\bigwedge_{i=1}^m \ell_i(\bar{x}, y)$. Applying that step innermost-outward removes all quantifiers inductively because $\forall y\,\theta \equiv \neg\exists y\,\neg\theta$ and every quantifier-free formula converts to disjunctive normal form.
+Uma teoria $T$ tem **eliminação de quantificadores** se, para toda $\mathcal{L}$-fórmula $\varphi(\bar{x})$, existe uma $\mathcal{L}$-fórmula sem quantificadores $\psi(\bar{x})$ tal que $T \models \forall \bar{x}\,(\varphi(\bar{x}) \leftrightarrow \psi(\bar{x}))$. Para provar a EQ, não é necessário eliminar blocos arbitrários de quantificadores de uma só vez: basta eliminar um único quantificador existencial aplicado a uma conjunção de literais (fórmulas atômicas e atômicas negadas), $\exists y\,\bigwedge_{i=1}^m \ell_i(\bar{x}, y)$. Aplicar esse passo de dentro para fora remove todos os quantificadores indutivamente, pois $\forall y\,\theta \equiv \neg\exists y\,\neg\theta$ e toda fórmula sem quantificadores se converte à forma normal disjuntiva.
 
-## Classical QE examples: DLO, ACF and RCF
+## Exemplos clássicos de EQ: DLO, ACF e RCF
 
-In **DLO** ($\mathcal{L} = \{<\}$), a conjunction of order literals in $y$ imposes lower bounds $x_i < y$, upper bounds $y < x_j$, equalities $y = x_k$ and inequalities $y \neq x_r$. Because the order is dense without endpoints, $\exists y\,(\bigwedge_i x_i < y \land \bigwedge_j y < x_j)$ holds iff every lower bound lies strictly below every upper bound: $\bigwedge_{i, j} (x_i < x_j)$. In **$\mathrm{ACF}_p$** ($\mathcal{L} = \{0, 1, +, -, \cdot\}$), Chevalley's theorem shows projections of constructible sets are constructible, yielding QE. In **RCF** ($\mathcal{L} = \{0, 1, +, -, \cdot, <\}$), Tarski-Seidenberg elimination reduces $\exists y$ on polynomial inequalities to quantifier-free semi-algebraic conditions, such as $\exists y\,(a y^2 + b y + c = 0) \iff (a \neq 0 \land b^2 - 4ac \ge 0) \lor (a = 0 \land (b \neq 0 \lor c = 0))$.
+Em **DLO** ($\mathcal{L} = \{<\}$), uma conjunção de literais de ordem em $y$ impõe cotas inferiores $x_i < y$, cotas superiores $y < x_j$, igualdades $y = x_k$ e desigualdades $y \neq x_r$. Como a ordem é densa e sem extremos, $\exists y\,(\bigwedge_i x_i < y \land \bigwedge_j y < x_j)$ vale se, e somente se, toda cota inferior estiver estritamente abaixo de toda cota superior: $\bigwedge_{i, j} (x_i < x_j)$. Em **$\mathrm{ACF}_p$** ($\mathcal{L} = \{0, 1, +, -, \cdot\}$), o teorema de Chevalley mostra que projeções de conjuntos construtíveis são construtíveis, o que fornece a EQ. Em **RCF** ($\mathcal{L} = \{0, 1, +, -, \cdot, <\}$), a eliminação de Tarski-Seidenberg reduz $\exists y$ sobre desigualdades polinomiais a condições semialgébricas sem quantificadores, como $\exists y\,(a y^2 + b y + c = 0) \iff (a \neq 0 \land b^2 - 4ac \ge 0) \lor (a = 0 \land (b \neq 0 \lor c = 0))$.
 
-## Consequences: model-completeness, substructure test and completeness
+## Consequências: modelocompletude, teste de subestrutura e completude
 
-Whenever $T$ has quantifier elimination, every embedding $j \colon \mathcal{M} \hookrightarrow \mathcal{N}$ between models of $T$ is automatically an **elementary embedding** ($T$ is **model-complete**), because quantifier-free truth is preserved by all embeddings. If additionally $T$ has a prime substructure embedding into every model of $T$ (for instance $\mathbb{F}_p$ in $\mathrm{ACF}_p$, or the empty substructure in DLO), then $T$ is **complete**: every sentence reduces to a quantifier-free sentence whose truth is fixed by that common substructure.
+Sempre que $T$ tem eliminação de quantificadores, todo mergulho $j \colon \mathcal{M} \hookrightarrow \mathcal{N}$ entre modelos de $T$ é automaticamente um **mergulho elementar** ($T$ é **modelocompleta**), pois a verdade sem quantificadores é preservada por todos os mergulhos. Se, além disso, $T$ tem uma subestrutura prima que se mergulha em todo modelo de $T$ (por exemplo, $\mathbb{F}_p$ em $\mathrm{ACF}_p$, ou a subestrutura vazia em DLO), então $T$ é **completa**: toda sentença se reduz a uma sentença sem quantificadores cuja verdade é fixada por essa subestrutura comum.
 
-## Definition
+## Definição
 
-Let $T$ be an $\mathcal{L}$-theory.
-1. $T$ **admits quantifier elimination (QE)** iff for every $\mathcal{L}$-formula $\varphi(x_1, \dots, x_n)$ (including $n = 0$ if $\mathcal{L}$ has constants, or allowing $\top, \bot$), there exists a quantifier-free $\mathcal{L}$-formula $\psi(x_1, \dots, x_n)$ such that $T \models \forall x_1 \dots \forall x_n\,(\varphi(\bar{x}) \leftrightarrow \psi(\bar{x}))$.
-2. A formula $\theta$ is **primitive existential** if it has the form $\exists y\,\bigwedge_{i=1}^m \ell_i(\bar{x}, y)$ where each $\ell_i$ is an atomic or negated atomic formula.
+Seja $T$ uma $\mathcal{L}$-teoria.
+1. $T$ **admite eliminação de quantificadores (EQ)** se, e somente se, para toda $\mathcal{L}$-fórmula $\varphi(x_1, \dots, x_n)$ (incluindo $n = 0$ se $\mathcal{L}$ tem constantes, ou permitindo $\top, \bot$), existe uma $\mathcal{L}$-fórmula sem quantificadores $\psi(x_1, \dots, x_n)$ tal que $T \models \forall x_1 \dots \forall x_n\,(\varphi(\bar{x}) \leftrightarrow \psi(\bar{x}))$.
+2. Uma fórmula $\theta$ é **existencial primitiva** se tem a forma $\exists y\,\bigwedge_{i=1}^m \ell_i(\bar{x}, y)$, em que cada $\ell_i$ é uma fórmula atômica ou atômica negada.
 
-## Theorem
+## Teorema
 
-**Primitive Existential Reduction Criterion for QE.** An $\mathcal{L}$-theory $T$ admits quantifier elimination if and only if every primitive existential formula $\exists y\,\bigwedge_{i=1}^m \ell_i(\bar{x}, y)$ is equivalent modulo $T$ to a quantifier-free formula $\psi(\bar{x})$.
+**Critério de redução existencial primitiva para a EQ.** Uma $\mathcal{L}$-teoria $T$ admite eliminação de quantificadores se, e somente se, toda fórmula existencial primitiva $\exists y\,\bigwedge_{i=1}^m \ell_i(\bar{x}, y)$ é equivalente, módulo $T$, a uma fórmula sem quantificadores $\psi(\bar{x})$.
 
-## Proof
+## Demonstração
 
-Necessity is immediate since primitive existential formulas are $\mathcal{L}$-formulas. For sufficiency, prove by structural induction on $\varphi$ that every $\mathcal{L}$-formula is $T$-equivalent to a quantifier-free formula. Atomic formulas are already quantifier-free, and Boolean combinations of quantifier-free formulas remain quantifier-free. Since $\forall y\,\theta \equiv \neg\exists y\,\neg\theta$, it suffices to treat $\varphi = \exists y\,\theta(\bar{x}, y)$. By the induction hypothesis, $\theta(\bar{x}, y)$ is $T$-equivalent to a quantifier-free formula $\theta'(\bar{x}, y)$. Put $\theta'(\bar{x}, y)$ into disjunctive normal form $\bigvee_{r=1}^k C_r(\bar{x}, y)$, where each $C_r$ is a conjunction of literals. Since $\exists y$ distributes over finite disjunctions,
+A necessidade é imediata, pois fórmulas existenciais primitivas são $\mathcal{L}$-fórmulas. Para a suficiência, prove por indução estrutural sobre $\varphi$ que toda $\mathcal{L}$-fórmula é $T$-equivalente a uma fórmula sem quantificadores. As fórmulas atômicas já são sem quantificadores, e combinações booleanas de fórmulas sem quantificadores permanecem sem quantificadores. Como $\forall y\,\theta \equiv \neg\exists y\,\neg\theta$, basta tratar $\varphi = \exists y\,\theta(\bar{x}, y)$. Pela hipótese de indução, $\theta(\bar{x}, y)$ é $T$-equivalente a uma fórmula sem quantificadores $\theta'(\bar{x}, y)$. Coloque $\theta'(\bar{x}, y)$ na forma normal disjuntiva $\bigvee_{r=1}^k C_r(\bar{x}, y)$, em que cada $C_r$ é uma conjunção de literais. Como $\exists y$ distribui sobre disjunções finitas,
 $$T \models \exists y\,\theta(\bar{x}, y) \leftrightarrow \bigvee_{r=1}^k \exists y\,C_r(\bar{x}, y).$$
-By hypothesis, each disjunct $\exists y\,C_r(\bar{x}, y)$ is $T$-equivalent to a quantifier-free formula $\psi_r(\bar{x})$, so $\bigvee_{r=1}^k \psi_r(\bar{x})$ is quantifier-free and $T$-equivalent to $\varphi$.
+Pela hipótese, cada disjunto $\exists y\,C_r(\bar{x}, y)$ é $T$-equivalente a uma fórmula sem quantificadores $\psi_r(\bar{x})$, logo $\bigvee_{r=1}^k \psi_r(\bar{x})$ é sem quantificadores e $T$-equivalente a $\varphi$.
 
-## Worked example
+## Exemplo resolvido
 
-Eliminate the quantifier from $\varphi(x_1, x_2, x_3, y_1, y_2) \equiv \exists z\,\bigl(x_1 < z \land x_2 < z \land x_3 < z \land z < y_1 \land z < y_2\bigr)$ in DLO. A witness $z$ exists strictly between the maximum of $\{x_1, x_2, x_3\}$ and the minimum of $\{y_1, y_2\}$ iff every lower bound is strictly less than every upper bound:
+Elimine o quantificador de $\varphi(x_1, x_2, x_3, y_1, y_2) \equiv \exists z\,\bigl(x_1 < z \land x_2 < z \land x_3 < z \land z < y_1 \land z < y_2\bigr)$ em DLO. Existe uma testemunha $z$ estritamente entre o máximo de $\{x_1, x_2, x_3\}$ e o mínimo de $\{y_1, y_2\}$ se, e somente se, toda cota inferior for estritamente menor que toda cota superior:
 $$\psi \equiv \bigwedge_{i=1}^3 \bigwedge_{j=1}^2 (x_i < y_j).$$
-This quantifier-free conjunction has $3 \cdot 2 = 6$ atomic order inequalities. In general, eliminating $\exists z$ with $p$ strict lower bounds and $q$ strict upper bounds produces $p \cdot q$ atomic comparisons.
+Essa conjunção sem quantificadores tem $3 \cdot 2 = 6$ desigualdades de ordem atômicas. Em geral, eliminar $\exists z$ com $p$ cotas inferiores estritas e $q$ cotas superiores estritas produz $p \cdot q$ comparações atômicas.
 
-## Counterexample
+## Contraexemplo
 
-Quantifier elimination depends sensitively on the chosen signature $\mathcal{L}$. The theory of the ordered field of real numbers $\mathrm{Th}(\mathbb{R}, 0, 1, +, -, \cdot)$ **without** the order symbol $<$ does *not* admit quantifier elimination: the formula $\varphi(x) \equiv \exists y\,(y \neq 0 \land x = y \cdot y)$ defines the positive half-line $(0, \infty)$. Every quantifier-free formula in $\{0, 1, +, -, \cdot\}$ in one variable $x$ defines a finite Boolean combination of polynomial zero-sets—hence either a finite set or a cofinite set of $\mathbb{R}$. Since $(0, \infty)$ is neither finite nor cofinite, $\varphi(x)$ has no quantifier-free equivalent until $<$ is added to the signature.
+A eliminação de quantificadores depende sensivelmente da assinatura escolhida $\mathcal{L}$. A teoria do corpo ordenado dos números reais $\mathrm{Th}(\mathbb{R}, 0, 1, +, -, \cdot)$ **sem** o símbolo de ordem $<$ *não* admite eliminação de quantificadores: a fórmula $\varphi(x) \equiv \exists y\,(y \neq 0 \land x = y \cdot y)$ define a semirreta positiva $(0, \infty)$. Toda fórmula sem quantificadores em $\{0, 1, +, -, \cdot\}$ em uma variável $x$ define uma combinação booleana finita de conjuntos de zeros de polinômios — portanto, ou um conjunto finito, ou um conjunto cofinito de $\mathbb{R}$. Como $(0, \infty)$ não é finito nem cofinito, $\varphi(x)$ não tem equivalente sem quantificadores enquanto $<$ não for acrescentado à assinatura.
 
-### Common mistake
+### Erro comum
 
-Students often believe that if a theory fails quantifier elimination in a signature $\mathcal{L}$, its theory must be incomplete or undecidable. Failure of QE only means the signature lacks basic predicates for some definable sets: Presburger arithmetic $(\mathbb{Z}, 0, 1, +, <)$ lacks QE as written, yet becomes QE (and decidable) once the divisibility predicates $D_m(x) \equiv \exists y\,(m y = x)$ are added for all $m \ge 2$.
+Os estudantes costumam acreditar que, se uma teoria falha na eliminação de quantificadores em uma assinatura $\mathcal{L}$, então sua teoria deve ser incompleta ou indecidível. A falha da EQ significa apenas que a assinatura carece de predicados básicos para alguns conjuntos definíveis: a aritmética de Presburger $(\mathbb{Z}, 0, 1, +, <)$ não tem EQ como escrita, mas passa a ter EQ (e a ser decidível) quando os predicados de divisibilidade $D_m(x) \equiv \exists y\,(m y = x)$ são acrescentados para todo $m \ge 2$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Validity and semantic consequence and Elementary equivalence. It provides the foundation for Definable sets, O-minimal structures and Types and type spaces.
+Esta aula se baseia em Validade e consequência semântica e em Equivalência elementar. Ela fornece a base para Conjuntos definíveis, Estruturas o-minimais e Tipos e espaços de tipos.

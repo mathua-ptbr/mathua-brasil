@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fiber product universal property and tensor formula",
-    "section": "Definitions and hypotheses",
+    "label": "Propriedade universal do produto fibrado e fórmula tensorial",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "State the universal property of X times S Y",
-      "Express the affine fiber product as Spec of a tensor product",
-      "Define the fiber over a point using the residue field"
+      "Enunciar a propriedade universal de X vezes S Y",
+      "Expressar o produto fibrado afim como Spec de um produto tensorial",
+      "Definir a fibra sobre um ponto usando o corpo residual"
     ]
   },
   {
-    "label": "Existence by affine gluing and fiber base change",
-    "section": "Theorem and proof",
+    "label": "Existência por colagem afim e mudança de base da fibra",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove the affine tensor universal property",
-      "Glue local affine fiber products over an affine cover",
-      "Check uniqueness up to unique isomorphism"
+      "Provar a propriedade universal tensorial afim",
+      "Colar produtos fibrados afins locais sobre uma cobertura afim",
+      "Verificar a unicidade a menos de isomorfismo único"
     ]
   },
   {
-    "label": "Affine plane product and empty characteristic fiber",
-    "section": "Worked example and failure modes",
+    "label": "Produto de planos afins e fibra característica vazia",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the fiber product of two affine lines over F_q",
-      "Count its rational points as q squared",
-      "Show Spec Q times over Spec Z Spec F_p is empty"
+      "Calcular o produto fibrado de duas retas afins sobre F_q",
+      "Contar seus pontos racionais como q ao quadrado",
+      "Mostrar que Spec Q vezes sobre Spec Z Spec F_p é vazio"
     ]
   }
 ]

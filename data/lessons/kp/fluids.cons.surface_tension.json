@@ -1,29 +1,29 @@
 [
   {
-    "label": "Young-Laplace pressure jump across a spherical interface",
-    "section": "Young-Laplace pressure jump across a spherical interface",
+    "label": "Salto de pressão de Young-Laplace em uma interface esférica",
+    "section": "Salto de pressão de Young-Laplace em uma interface esférica",
     "subgoals": [
-      "Compute the pressure jump across a spherical droplet using 2 gamma/R",
-      "Identify the concave side as the higher-pressure side",
-      "Relate surface tension units N/m and energy per area"
+      "Calcular o salto de pressão em uma gota esférica usando 2 gama/R",
+      "Identificar o lado côncavo como o lado de maior pressão",
+      "Relacionar as unidades de tensão superficial N/m e energia por área"
     ]
   },
   {
-    "label": "Capillary rise in a circular tube",
-    "section": "Capillary rise in a circular tube",
+    "label": "Ascensão capilar em um tubo circular",
+    "section": "Ascensão capilar em um tubo circular",
     "subgoals": [
-      "Balance surface tension force against column weight to find capillary rise",
-      "Compute capillary rise from surface tension, contact angle, density and radius",
-      "Distinguish wetting rise from nonwetting depression"
+      "Equilibrar a força de tensão superficial com o peso da coluna para encontrar a ascensão capilar",
+      "Calcular a ascensão capilar a partir da tensão superficial, do ângulo de contato, da densidade e do raio",
+      "Distinguir a ascensão em líquidos que molham da depressão em líquidos que não molham"
     ]
   },
   {
-    "label": "Excess pressure of a soap bubble",
-    "section": "Excess pressure of a soap bubble",
+    "label": "Pressão em excesso de uma bolha de sabão",
+    "section": "Pressão em excesso de uma bolha de sabão",
     "subgoals": [
-      "Derive the factor of four for a two-surface soap bubble",
-      "Compute excess pressure for a soap bubble from radius and surface tension",
-      "Compare a bubble with a single-interface droplet"
+      "Deduzir o fator quatro para uma bolha de sabão com duas superfícies",
+      "Calcular a pressão em excesso de uma bolha de sabão a partir do raio e da tensão superficial",
+      "Comparar uma bolha com uma gota de interface única"
     ]
   }
 ]

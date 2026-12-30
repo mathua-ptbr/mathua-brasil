@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Abel test",
-    "section": "The Abel test",
+    "label": "O teste de Abel",
+    "section": "O teste de Abel",
     "subgoals": [
-      "State the two hypotheses",
-      "Multiply by the factor",
-      "Conclude convergence"
+      "Enunciar as duas hipóteses",
+      "Multiplicar pelo fator",
+      "Concluir a convergência"
     ]
   },
   {
-    "label": "Bounded monotone factors",
-    "section": "Bounded monotone factors",
+    "label": "Fatores monótonos limitados",
+    "section": "Fatores limitados e monótonos",
     "subgoals": [
-      "Check boundedness",
-      "Check monotonicity",
-      "Decide whether the test applies"
+      "Verificar a limitação",
+      "Verificar a monotonicidade",
+      "Decidir se o teste se aplica"
     ]
   },
   {
-    "label": "Checking the hypothesis",
-    "section": "Checking the hypothesis",
+    "label": "Verificando a hipótese",
+    "section": "Verificando a hipótese",
     "subgoals": [
-      "Separate the two conditions",
-      "Reject an unbounded factor",
-      "Reject an oscillating factor"
+      "Separar as duas condições",
+      "Rejeitar um fator ilimitado",
+      "Rejeitar um fator oscilante"
     ]
   }
 ]

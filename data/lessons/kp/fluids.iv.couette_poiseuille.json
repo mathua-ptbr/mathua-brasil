@@ -1,29 +1,29 @@
 [
   {
-    "label": "Plane Couette velocity profile",
-    "section": "Plane Couette velocity profile",
+    "label": "Perfil de velocidade do escoamento de Couette plano",
+    "section": "Perfil de velocidade do Couette plano",
     "subgoals": [
-      "Solve plane Couette flow for a linear velocity profile",
-      "Evaluate velocity at a point between the plates",
-      "Compute constant shear rate and wall shear stress in Couette flow"
+      "Resolver o escoamento de Couette plano para um perfil de velocidade linear",
+      "Calcular a velocidade em um ponto entre as placas",
+      "Calcular a taxa de cisalhamento constante e a tensão de cisalhamento na parede no escoamento de Couette"
     ]
   },
   {
-    "label": "Plane Poiseuille maximum velocity",
-    "section": "Plane Poiseuille maximum velocity",
+    "label": "Velocidade máxima do escoamento de Poiseuille plano",
+    "section": "Velocidade máxima do Poiseuille plano",
     "subgoals": [
-      "Derive the plane Poiseuille parabolic profile and maximum velocity",
-      "Compute maximum velocity from gap, pressure drop, viscosity and length",
-      "Apply no-slip boundary conditions at both plates"
+      "Deduzir o perfil parabólico de Poiseuille plano e a velocidade máxima",
+      "Calcular a velocidade máxima a partir da folga, da queda de pressão, da viscosidade e do comprimento",
+      "Aplicar as condições de contorno de não deslizamento em ambas as placas"
     ]
   },
   {
-    "label": "Hagen-Poiseuille pipe flow",
-    "section": "Hagen-Poiseuille pipe flow",
+    "label": "Escoamento em tubo de Hagen-Poiseuille",
+    "section": "Escoamento em tubo de Hagen-Poiseuille",
     "subgoals": [
-      "Derive Hagen-Poiseuille flow rate from the circular pipe momentum balance",
-      "Compute pipe flow rate from diameter, pressure drop, viscosity and length",
-      "Explain the fourth-power dependence on pipe radius and its practical consequence"
+      "Deduzir a vazão de Hagen-Poiseuille a partir do balanço de quantidade de movimento em um tubo circular",
+      "Calcular a vazão no tubo a partir do diâmetro, da queda de pressão, da viscosidade e do comprimento",
+      "Explicar a dependência com a quarta potência do raio do tubo e sua consequência prática"
     ]
   }
 ]

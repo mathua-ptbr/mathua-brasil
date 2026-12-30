@@ -1,29 +1,29 @@
 [
   {
-    "label": "Portfolio risk",
-    "section": "Risk as a norm",
+    "label": "Risco da carteira",
+    "section": "Risco como uma norma",
     "subgoals": [
-      "Multiply the weights by the covariance square root",
-      "Take the norm of the result",
-      "Report the risk"
+      "Multiplicar os pesos pela raiz quadrada da covariância",
+      "Calcular a norma do resultado",
+      "Reportar o risco"
     ]
   },
   {
-    "label": "Return test",
-    "section": "The return constraint",
+    "label": "Teste de retorno",
+    "section": "A restrição de retorno",
     "subgoals": [
-      "Multiply the weights by expected returns",
-      "Compare with the required return",
-      "Decide whether the portfolio qualifies"
+      "Multiplicar os pesos pelos retornos esperados",
+      "Comparar com o retorno exigido",
+      "Decidir se a carteira é elegível"
     ]
   },
   {
-    "label": "Frontier comparison",
-    "section": "The efficient frontier",
+    "label": "Comparação de fronteiras",
+    "section": "A fronteira eficiente",
     "subgoals": [
-      "Compare risk at equal return",
-      "Compare return at equal risk",
-      "Choose the dominating portfolio"
+      "Comparar o risco com retorno igual",
+      "Comparar o retorno com risco igual",
+      "Escolher a carteira dominante"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrete assemblies and standard solid shapes",
-    "section": "Discrete assemblies and standard solid shapes",
+    "label": "Conjuntos discretos e sólidos de forma padrão",
+    "section": "Conjuntos discretos e sólidos padrão",
     "subgoals": [
-      "Sum m_i r_i^2 for a discrete assembly of point masses about a specified axis",
-      "Evaluate standard moments of inertia for hoops, disks, spheres and uniform rods",
-      "Compute rotational kinetic energy 1/2 I omega^2 and angular momentum I omega"
+      "Somar m_i r_i^2 para um conjunto discreto de massas pontuais em relação a um eixo especificado",
+      "Calcular momentos de inércia padrão para aros, discos, esferas e hastes uniformes",
+      "Calcular a energia cinética de rotação 1/2 I omega^2 e o momento angular I omega"
     ]
   },
   {
-    "label": "Parallel-axis theorem (Steiner's theorem)",
-    "section": "Parallel-axis theorem (Steiner's theorem)",
+    "label": "Teorema dos eixos paralelos (teorema de Steiner)",
+    "section": "Teorema dos eixos paralelos (teorema de Steiner)",
     "subgoals": [
-      "Apply I = I_cm + M d^2 to find moment of inertia about an offset parallel axis",
-      "Shift between two non-CM parallel axes by passing through I_cm first",
-      "Compute moment of inertia of a composite rigid body with attached point masses"
+      "Aplicar I = I_cm + M d^2 para encontrar o momento de inércia em relação a um eixo paralelo deslocado",
+      "Mudar entre dois eixos paralelos que não passam pelo centro de massa passando primeiro por I_cm",
+      "Calcular o momento de inércia de um corpo rígido composto com massas pontuais acopladas"
     ]
   },
   {
-    "label": "Perpendicular-axis theorem for planar laminas",
-    "section": "Perpendicular-axis theorem for planar laminas",
+    "label": "Teorema dos eixos perpendiculares para lâminas planas",
+    "section": "Teorema dos eixos perpendiculares para lâminas planas",
     "subgoals": [
-      "Apply I_z = I_x + I_y to compute the in-plane diameter moment of a thin disk or ring",
-      "Compute out-of-plane moment of a flat rectangular plate from its orthogonal axis moments",
-      "Check the zero-thickness validity requirement of the perpendicular-axis theorem"
+      "Aplicar I_z = I_x + I_y para calcular o momento em relação ao diâmetro no plano de um disco ou anel fino",
+      "Calcular o momento fora do plano de uma placa retangular plana a partir de seus momentos em relação aos eixos ortogonais",
+      "Verificar o requisito de validade de espessura nula do teorema dos eixos perpendiculares"
     ]
   }
 ]

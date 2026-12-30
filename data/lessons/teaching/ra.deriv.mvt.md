@@ -1,15 +1,15 @@
-# The Mean Value Theorem
+# O Teorema do Valor Médio
 
-**Mean value theorem:** a differentiable function on a closed interval has a point where the instantaneous rate equals the average rate over the interval, so the tangent is parallel to the secant.
+**Teorema do valor médio:** uma função diferenciável em um intervalo fechado tem um ponto em que a taxa instantânea é igual à taxa média ao longo do intervalo, de modo que a reta tangente é paralela à reta secante.
 
-## The statement
+## O enunciado
 
-If a function is continuous on a closed interval and differentiable on its interior, then there is at least one interior point where the derivative equals the average slope over the interval: the change in the values divided by the length of the interval. Rolle's theorem is the special case where the endpoint values are equal, so the average slope is zero and the derivative vanishes somewhere inside. The theorem is the bridge between local information, the derivative at a point, and global information, the change over an interval.
+Se uma função é contínua em um intervalo fechado e diferenciável em seu interior, então existe pelo menos um ponto interior em que a derivada é igual ao coeficiente angular médio ao longo do intervalo: a variação dos valores dividida pelo comprimento do intervalo. O teorema de Rolle é o caso particular em que os valores nos extremos são iguais, de modo que o coeficiente angular médio é zero e a derivada se anula em algum ponto do interior. O teorema é a ponte entre a informação local, a derivada em um ponto, e a informação global, a variação ao longo de um intervalo.
 
-## Proof from Rolle's theorem
+## Demonstração a partir do teorema de Rolle
 
-The mean value theorem follows from Rolle's theorem by tilting. Subtract the linear function whose graph is the secant line from the original function; the difference vanishes at both endpoints, so Rolle's theorem gives an interior point where its derivative is zero. That derivative is the original derivative minus the constant slope of the secant, so the original derivative equals the average slope at that point. This is why the mean value theorem is never proved from first principles in practice: it is Rolle's theorem with the secant removed.
+O teorema do valor médio decorre do teorema de Rolle por uma inclinação. Subtraia da função original a função afim cujo gráfico é a reta secante; a diferença se anula em ambos os extremos, de modo que o teorema de Rolle fornece um ponto interior em que sua derivada é zero. Essa derivada é a derivada original menos o coeficiente angular constante da secante, logo a derivada original é igual ao coeficiente angular médio naquele ponto. É por isso que o teorema do valor médio nunca é demonstrado a partir dos primeiros princípios na prática: ele é o teorema de Rolle com a secante removida.
 
-## Consequences
+## Consequências
 
-The mean value theorem is the source of most inequalities between function values and derivatives. It shows that a function with zero derivative on an interval is constant there, that a positive derivative makes a function increasing, and that the difference between two values is bounded by the largest derivative times the distance. It also underlies the error term of the linear approximation and the convergence proofs for Newton's method, because both compare the actual change with the derivative times the step.
+O teorema do valor médio é a origem da maioria das desigualdades entre valores de funções e derivadas. Ele mostra que uma função com derivada nula em um intervalo é constante nesse intervalo, que uma derivada positiva torna a função crescente e que a diferença entre dois valores é limitada pela maior derivada multiplicada pela distância. Ele também fundamenta o termo de erro da aproximação linear e as demonstrações de convergência do método de Newton, pois ambos comparam a variação real com a derivada multiplicada pelo passo.

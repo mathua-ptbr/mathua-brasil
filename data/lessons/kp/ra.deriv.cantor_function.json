@@ -1,29 +1,29 @@
 [
   {
-    "label": "The staircase construction",
-    "section": "The staircase construction",
+    "label": "A construção em escada",
+    "section": "A construção em escada",
     "subgoals": [
-      "Define the function on the middle thirds",
-      "Extend by the Cantor set",
-      "Evaluate at a ternary endpoint"
+      "Definir a função nos terços médios",
+      "Estender pelo conjunto de Cantor",
+      "Calcular o valor em um extremo ternário"
     ]
   },
   {
-    "label": "Flat intervals",
-    "section": "Flat intervals",
+    "label": "Intervalos constantes",
+    "section": "Intervalos constantes",
     "subgoals": [
-      "Identify the removed intervals",
-      "Show the derivative is zero there",
-      "Compute the total length removed"
+      "Identificar os intervalos removidos",
+      "Mostrar que a derivada é zero neles",
+      "Calcular o comprimento total removido"
     ]
   },
   {
-    "label": "A singular function",
-    "section": "A singular function",
+    "label": "Uma função singular",
+    "section": "Uma função singular",
     "subgoals": [
-      "Show the function is continuous",
-      "Show it is not absolutely continuous",
-      "Relate it to the Cantor measure"
+      "Mostrar que a função é contínua",
+      "Mostrar que ela não é absolutamente contínua",
+      "Relacioná-la à medida de Cantor"
     ]
   }
 ]

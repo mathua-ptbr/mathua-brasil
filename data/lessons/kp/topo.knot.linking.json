@@ -1,29 +1,29 @@
 [
   {
-    "label": "The crossing sum",
-    "section": "The crossing sum",
+    "label": "A soma dos cruzamentos",
+    "section": "A soma dos cruzamentos",
     "subgoals": [
-      "Sum the mixed crossings",
-      "Halve the sum",
-      "Check equal signs"
+      "Somar os cruzamentos mistos",
+      "Dividir a soma pela metade",
+      "Verificar os sinais iguais"
     ]
   },
   {
-    "label": "The Hopf link",
-    "section": "The Hopf link",
+    "label": "O enlace de Hopf",
+    "section": "O enlace de Hopf",
     "subgoals": [
-      "Count the mixed crossings",
-      "Apply the sign",
-      "Halve the result"
+      "Contar os cruzamentos mistos",
+      "Aplicar o sinal",
+      "Dividir o resultado pela metade"
     ]
   },
   {
-    "label": "The unlink",
-    "section": "The unlink",
+    "label": "O enlace trivial",
+    "section": "O enlace trivial",
     "subgoals": [
-      "Count the mixed crossings",
-      "Read the linking number",
-      "Distinguish link from unlink"
+      "Contar os cruzamentos mistos",
+      "Ler o número de enlaçamento",
+      "Distinguir enlace de enlace trivial"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The recurrence",
-    "section": "The recurrence",
+    "label": "A recorrência",
+    "section": "A recorrência",
     "subgoals": [
-      "Write the three-term recurrence",
-      "Inherit orthogonality from symmetry",
-      "Keep two previous vectors"
+      "Escrever a recorrência de três termos",
+      "Herdar a ortogonalidade da simetria",
+      "Manter os dois vetores anteriores"
     ]
   },
   {
-    "label": "The projected problem",
-    "section": "The projected problem",
+    "label": "O problema projetado",
+    "section": "O problema projetado",
     "subgoals": [
-      "Form the tridiagonal matrix",
-      "Estimate extreme eigenvalues",
-      "Increase the subspace size"
+      "Formar a matriz tridiagonal",
+      "Estimar os autovalores extremos",
+      "Aumentar o tamanho do subespaço"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count matrix-vector products",
-      "Count stored vectors",
-      "Compare with a factorisation"
+      "Contar os produtos matriz-vetor",
+      "Contar os vetores armazenados",
+      "Comparar com uma fatoração"
     ]
   }
 ]

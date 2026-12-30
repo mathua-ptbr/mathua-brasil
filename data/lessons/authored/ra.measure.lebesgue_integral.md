@@ -1,19 +1,19 @@
-# The Lebesgue integral
+# A integral de Lebesgue
 
-The Lebesgue integral extends the simple-function integral to a much larger class of functions. It agrees with the Riemann integral when both exist.
+A integral de Lebesgue estende a integral de funções simples a uma classe muito maior de funções. Ela coincide com a integral de Riemann quando ambas existem.
 
-## Step functions
+## Funções escada
 
-A step function is constant on finitely many measurable sets. Its integral is the sum of each constant times the measure of its set. The definition is the same as for simple functions.
+Uma função escada é constante em uma quantidade finita de conjuntos mensuráveis. Sua integral é a soma de cada constante multiplicada pela medida de seu conjunto. A definição é a mesma que para funções simples.
 
-## Comparison with Riemann
+## Comparação com Riemann
 
-For a step function, the Riemann and Lebesgue integrals agree. The Lebesgue theory also integrates functions that are not Riemann integrable. The comparison is a consistency check, not a new value.
+Para uma função escada, as integrais de Riemann e de Lebesgue coincidem. A teoria de Lebesgue também integra funções que não são integráveis à Riemann. A comparação é uma verificação de consistência, não um novo valor.
 
-## Counting measure
+## Medida de contagem
 
-Under counting measure, the integral is a weighted sum. The weights play the role of lengths. This finite model makes the abstract definition concrete.
+Sob a medida de contagem, a integral é uma soma ponderada. Os pesos desempenham o papel dos comprimentos. Esse modelo finito torna concreta a definição abstrata.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

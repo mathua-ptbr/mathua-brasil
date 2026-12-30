@@ -1,21 +1,21 @@
-# Control variate estimators
+# Estimadores com variáveis de controle
 
-A control variate is a correlated quantity whose mean is known. Subtracting its centred value from the estimator removes part of the noise.
+Uma variável de controle é uma grandeza correlacionada cuja média é conhecida. Subtrair seu valor centrado do estimador remove parte do ruído.
 
-## The estimator
+## O estimador
 
-\(\hat\theta=X-\beta(Y-\mu_Y)\), where \(\mu_Y\) is known. The correction has mean zero, so the estimator stays unbiased for any beta.
+\(\hat\theta=X-\beta(Y-\mu_Y)\), em que \(\mu_Y\) é conhecido. A correção tem média zero, então o estimador permanece não viesado para qualquer beta.
 
-## Optimal coefficient
+## Coeficiente ótimo
 
-The variance is minimised at \(\beta^{*}=\mathrm{Cov}(X,Y)/\mathrm{Var}(Y)\). The remaining variance is \(\sigma_X^{2}(1-\rho^{2})\).
+A variância é minimizada em \(\beta^{*}=\mathrm{Cov}(X,Y)/\mathrm{Var}(Y)\). A variância restante é \(\sigma_X^{2}(1-\rho^{2})\).
 
-## Many controls
+## Muitos controles
 
-Several control variates can be combined by a small least-squares fit. The fit costs little compared with the sampling.
+Várias variáveis de controle podem ser combinadas por um pequeno ajuste de mínimos quadrados. O ajuste custa pouco em comparação com a amostragem.
 
-To check your understanding, subtract the centred control, use the covariance ratio and fit several coefficients.
+Para verificar seu entendimento, subtraia o controle centrado, use a razão de covariâncias e ajuste vários coeficientes.
 
-A control variate spends a known mean to buy a smaller variance.
+Uma variável de controle gasta uma média conhecida para comprar uma variância menor.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

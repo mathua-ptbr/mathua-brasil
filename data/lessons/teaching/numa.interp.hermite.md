@@ -1,25 +1,25 @@
-# Hermite Interpolation
+# Interpolação de Hermite
 
-## Matching Values and Slopes
+## Igualando Valores e Inclinações
 
-Hermite interpolation matches both the value and the derivative of a function at each node. Two nodes therefore supply four conditions, enough to determine a cubic polynomial uniquely.
+A interpolação de Hermite iguala tanto o valor quanto a derivada de uma função em cada nó. Dois nós fornecem, portanto, quatro condições, o suficiente para determinar um polinômio cúbico de forma única.
 
-The extra derivative information makes the interpolant follow the local direction of the data instead of merely passing through the points. That is why Hermite curves look smooth at joins in computer graphics and in motion planning.
+A informação extra da derivada faz com que o interpolante siga a direção local dos dados em vez de apenas passar pelos pontos. É por isso que as curvas de Hermite parecem suaves nas junções em computação gráfica e em planejamento de movimento.
 
-The data are written as repeated nodes in a divided-difference table. Repeating a node lets the table encode a derivative in the same framework used for ordinary interpolation.
+Os dados são escritos como nós repetidos em uma tabela de diferenças divididas. Repetir um nó permite que a tabela codifique uma derivada no mesmo arcabouço usado para a interpolação comum.
 
-## Divided Differences with Repetition
+## Diferenças Divididas com Repetição
 
-The divided-difference table is built exactly as before, except that a repeated node uses the derivative in place of the usual quotient. Each repetition raises the order of the derivative that can be matched.
+A tabela de diferenças divididas é construída exatamente como antes, exceto que um nó repetido usa a derivada no lugar do quociente usual. Cada repetição eleva a ordem da derivada que pode ser igualada.
 
-For two nodes with one derivative each, the table has four entries along the diagonal. The resulting polynomial has degree at most three and reproduces all four conditions.
+Para dois nós com uma derivada cada, a tabela tem quatro entradas ao longo da diagonal. O polinômio resultante tem grau no máximo três e reproduz todas as quatro condições.
 
-The error term contains a product over the nodes, with each node appearing as many times as the number of conditions imposed there. This explains why derivative information improves accuracy near the nodes.
+O termo de erro contém um produto sobre os nós, com cada nó aparecendo tantas vezes quantas forem as condições impostas nele. Isso explica por que a informação da derivada melhora a precisão nas proximidades dos nós.
 
-## Error and Examples
+## Erro e Exemplos
 
-The interpolation error is proportional to the next derivative of the function and to the product of the distances to the nodes. Repeating a node effectively squares its distance factor, which usually reduces the error nearby.
+O erro de interpolação é proporcional à derivada seguinte da função e ao produto das distâncias aos nós. Repetir um nó efetivamente eleva ao quadrado o seu fator de distância, o que geralmente reduz o erro nas proximidades.
 
-A common example matches position and velocity at the start and end of an interval. The cubic that results is the same curve used for smooth camera paths and keyframe animation.
+Um exemplo comum iguala posição e velocidade no início e no fim de um intervalo. A cúbica resultante é a mesma curva usada para trajetórias suaves de câmera e animação por quadros-chave.
 
-Hermite interpolation is also the building block of cubic splines. A spline adds continuity of second derivatives across the joins, which turns a collection of local Hermite pieces into a globally smooth curve.
+A interpolação de Hermite também é o bloco de construção das splines cúbicas. Uma spline acrescenta a continuidade das derivadas segundas nas junções, o que transforma uma coleção de peças locais de Hermite em uma curva globalmente suave.

@@ -1,26 +1,25 @@
-# Degree of a map
+# Grau de uma aplicação
 
-## Winding and Degree
+## Número de voltas e grau
 
-The degree of a map from the circle to itself counts how many times the target is wrapped, with sign. The map sending z to z to the k is the model: its degree is k. The constant map has degree zero.
+O grau de uma aplicação do círculo nele mesmo conta quantas vezes o alvo é envolvido, com sinal. A aplicação que leva z a z elevado a k é o modelo: seu grau é k. A aplicação constante tem grau zero.
 
-For maps between spheres of the same dimension, degree is defined by the induced map on top homology. It is an integer, and it is a homotopy invariant. Two maps of the circle are homotopic exactly when they have the same degree.
+Para aplicações entre esferas de mesma dimensão, o grau é definido pela aplicação induzida na homologia de dimensão máxima. É um número inteiro e é um invariante de homotopia. Duas aplicações do círculo são homotópicas exatamente quando têm o mesmo grau.
 
-Degree can also be computed by counting preimages of a regular value with signs. That formula is the bridge between the homological definition and the differential-topology definition used in degree theory.
+O grau também pode ser calculado contando as pré-imagens de um valor regular com sinais. Essa fórmula é a ponte entre a definição homológica e a definição da topologia diferencial usada na teoria do grau.
 
-## Properties of Degree
+## Propriedades do grau
 
-Degree is multiplicative under composition. The degree of a composite is the product of the degrees. It is additive under connected sums in the appropriate sense, and it changes sign when the orientation of the target is reversed.
+O grau é multiplicativo sob composição. O grau de uma composta é o produto dos graus. Ele é aditivo sob somas conexas no sentido apropriado, e muda de sinal quando a orientação do alvo é invertida.
 
-The antipodal map on the n-sphere has degree minus one to the power n plus one. On the circle it has degree one, on the two-sphere it has degree minus one, and the sign alternates with dimension.
+A aplicação antípoda na n-esfera tem grau menos um elevado a n mais um. No círculo ela tem grau um, na esfera bidimensional tem grau menos um, e o sinal alterna com a dimensão.
 
-Degree detects surjectivity for maps of spheres. A map of nonzero degree is surjective, because a missing point would allow the map to factor through a contractible space and have degree zero.
+O grau detecta a sobrejetividade para aplicações de esferas. Uma aplicação de grau não nulo é sobrejetora, pois um ponto faltante permitiria que a aplicação fatorasse por um espaço contráctil e tivesse grau zero.
 
-## Computing Examples
+## Exemplos de cálculo
 
-For the map z to z to the k on the circle, degree is k. For the map z to the conjugate of z to the k, degree is minus k. For a rotation, degree is one, and for a reflection, degree is minus one.
+Para a aplicação que leva z a z elevado a k no círculo, o grau é k. Para a aplicação que leva z ao conjugado de z elevado a k, o grau é menos k. Para uma rotação, o grau é um, e para uma reflexão, o grau é menos um.
 
-Products of maps have degree equal to the product of the degrees. The suspension of a map of the circle has the same degree on the suspended sphere. These operations let one build examples in every dimension.
+Produtos de aplicações têm grau igual ao produto dos graus. A suspensão de uma aplicação do círculo tem o mesmo grau na esfera suspensa. Essas operações permitem construir exemplos em todas as dimensões.
 
-Degree is stable under homotopy, so a numerical computation can be done on any convenient representative. This is why degree is useful in fixed point theory and in the study of vector fields on manifolds.
-
+O grau é estável sob homotopia, de modo que um cálculo numérico pode ser feito em qualquer representante conveniente. É por isso que o grau é útil na teoria dos pontos fixos e no estudo de campos vetoriais em variedades.

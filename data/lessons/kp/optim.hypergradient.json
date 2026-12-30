@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stationarity route",
-    "section": "The stationarity route",
+    "label": "Rota da estacionariedade",
+    "section": "A rota da estacionariedade",
     "subgoals": [
-      "Differentiate the stationarity identity",
-      "Solve for the weight derivative",
-      "Apply the chain rule"
+      "Derivar a identidade de estacionariedade",
+      "Resolver para a derivada dos pesos",
+      "Aplicar a regra da cadeia"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Form a Hessian-vector product",
-      "Solve with conjugate gradient",
-      "Avoid forming the Hessian"
+      "Formar um produto hessiano-vetor",
+      "Resolver com gradiente conjugado",
+      "Evitar formar a hessiana"
     ]
   },
   {
-    "label": "Why it beats grid search",
-    "section": "Why it beats grid search",
+    "label": "Por que supera a busca em grade",
+    "section": "Por que supera a busca em grade",
     "subgoals": [
-      "Follow the validation surface",
-      "Reduce retraining",
-      "Scale to several hyperparameters"
+      "Acompanhar a superfície de validação",
+      "Reduzir o retreinamento",
+      "Escalar para vários hiperparâmetros"
     ]
   }
 ]

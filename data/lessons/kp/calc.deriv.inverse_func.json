@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inverse function rule",
-    "section": "Operations with derivatives",
+    "label": "Regra da função inversa",
+    "section": "Operações com derivadas",
     "subgoals": [
-      "State (f^-1)'(y) = 1/f'(x)",
-      "Require f'(x) nonzero",
-      "Match y = f(x) pairs"
+      "Enunciar (f^-1)'(y) = 1/f'(x)",
+      "Exigir que f'(x) seja diferente de zero",
+      "Relacionar os pares y = f(x)"
     ]
   },
   {
-    "label": "Worked inverse examples",
-    "section": "Example 1",
+    "label": "Exemplos resolvidos de inversa",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Evaluate f'(2) = 12 for x^3 at the preimage",
-      "Pair y = 8 with x = 2",
-      "Take the reciprocal to 1/12"
+      "Calcular f'(2) = 12 para x^3 na pré-imagem",
+      "Relacionar y = 8 com x = 2",
+      "Tomar o inverso, obtendo 1/12"
     ]
   },
   {
-    "label": "Fundamental derivative table",
-    "section": "Fundamental derivatives",
+    "label": "Tabela fundamental de derivadas",
+    "section": "Derivadas fundamentais",
     "subgoals": [
-      "Differentiate x^3 to 3x^2 for the outer map",
-      "Read f'(1) = 4 off the power rule",
-      "Invert to (f^-1)'(f(1)) = 1/4"
+      "Derivar x^3 para 3x^2 na função externa",
+      "Obter f'(1) = 4 pela regra da potência",
+      "Inverter para (f^-1)'(f(1)) = 1/4"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Valuation",
-    "section": "Valuation",
+    "label": "Valoração",
+    "section": "Valoração",
     "subgoals": [
-      "Factor out p",
-      "Read the exponent",
-      "Compute the value"
+      "Colocar p em evidência",
+      "Ler o expoente",
+      "Calcular o valor"
     ]
   },
   {
-    "label": "Expansions",
-    "section": "Expansions",
+    "label": "Expansões",
+    "section": "Expansões",
     "subgoals": [
-      "Write base p",
-      "Count the digits",
-      "Check convergence"
+      "Escrever na base p",
+      "Contar os dígitos",
+      "Verificar a convergência"
     ]
   },
   {
-    "label": "Residue field",
-    "section": "Residue field",
+    "label": "Corpo residual",
+    "section": "Corpo de resíduos",
     "subgoals": [
-      "Reduce modulo p",
-      "Count the classes",
-      "Identify the field"
+      "Reduzir módulo p",
+      "Contar as classes",
+      "Identificar o corpo"
     ]
   }
 ]

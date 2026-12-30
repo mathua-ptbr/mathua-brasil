@@ -1,19 +1,19 @@
-# Characteristics in higher dimensions
+# Características em dimensões superiores
 
-A first-order linear partial differential equation transports its initial data along curves. In more than one space dimension the curves are characteristics, and their geometry decides whether a solution exists near a surface.
+Uma equação diferencial parcial linear de primeira ordem transporta seus dados iniciais ao longo de curvas. Em mais de uma dimensão espacial, as curvas são características, e sua geometria decide se existe uma solução nas proximidades de uma superfície.
 
-## Characteristic surfaces
+## Superfícies características
 
-A surface is non-characteristic when the coefficient vector of the equation is not tangent to it. Data posed on a non-characteristic surface determine the normal derivative and hence a Taylor series for the solution.
+Uma superfície é não característica quando o vetor de coeficientes da equação não é tangente a ela. Dados impostos sobre uma superfície não característica determinam a derivada normal e, portanto, uma série de Taylor para a solução.
 
-## Transport in several variables
+## Transporte em várias variáveis
 
-For a constant coefficient equation with no source term, the solution is constant along every line whose direction is the coefficient vector. The initial data therefore propagates unchanged along those lines.
+Para uma equação de coeficientes constantes sem termo fonte, a solução é constante ao longo de cada reta cuja direção é o vetor de coeficientes. Os dados iniciais, portanto, propagam-se sem alteração ao longo dessas retas.
 
-## Breakdown
+## Colapso
 
-Two characteristics that meet carry the data from different initial points. If the data disagree the solution cannot be single-valued at the meeting point, and a classical solution stops existing there.
+Duas características que se encontram carregam os dados de pontos iniciais diferentes. Se os dados forem incompatíveis, a solução não pode ser unívoca no ponto de encontro, e uma solução clássica deixa de existir ali.
 
-To check your understanding, write the coefficient vector, write the characteristic lines and find where two characteristics meet.
+Para verificar sua compreensão, escreva o vetor de coeficientes, escreva as linhas características e encontre onde duas características se encontram.
 
-The characteristic geometry is the same in any dimension; what changes is that surfaces, not just curves, can be characteristic.
+A geometria das características é a mesma em qualquer dimensão; o que muda é que superfícies, e não apenas curvas, podem ser características.

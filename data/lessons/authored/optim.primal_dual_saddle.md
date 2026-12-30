@@ -1,19 +1,19 @@
-# The primal-dual saddle formulation
+# A formulação primal-dual de sela
 
-A constrained convex problem becomes a saddle problem through its Lagrangian. The primal variable minimises and the multiplier maximises, and the saddle point is exactly the primal-dual optimal pair when strong duality holds.
+Um problema convexo com restrições torna-se um problema de sela por meio de sua lagrangiana. A variável primal minimiza e o multiplicador maximiza, e o ponto de sela é exatamente o par ótimo primal-dual quando vale a dualidade forte.
 
-## The Lagrangian as a saddle function
+## A lagrangiana como função de sela
 
-The Lagrangian is convex in the primal variable for fixed multipliers and affine in the multipliers for a fixed primal variable. That makes it convex-concave, which is the structure the saddle theory needs.
+A lagrangiana é convexa na variável primal para multiplicadores fixos e afim nos multiplicadores para uma variável primal fixa. Isso a torna convexa-côncava, que é a estrutura de que a teoria de sela precisa.
 
-## Recovering the optimum
+## Recuperando o ótimo
 
-At a saddle point the primal coordinate solves the constrained problem and the multiplier coordinate is an optimal dual certificate. Complementary slackness appears as the condition that the multiplier vanishes where the constraint is slack.
+Em um ponto de sela, a coordenada primal resolve o problema com restrições e a coordenada do multiplicador é um certificado dual ótimo. A folga complementar aparece como a condição de que o multiplicador se anula onde a restrição está folgada.
 
-## Why the reformulation helps
+## Por que a reformulação ajuda
 
-The saddle form removes the constraint from the update and replaces it with a gradient step on the multiplier. That makes first-order methods applicable to constrained problems without an inner solve, at the cost of a two-timescale dynamic.
+A forma de sela remove a restrição da atualização e a substitui por um passo de gradiente sobre o multiplicador. Isso torna os métodos de primeira ordem aplicáveis a problemas com restrições sem uma resolução interna, ao custo de uma dinâmica de duas escalas de tempo.
 
-To check your understanding, keep convexity in the primal block, read the primal coordinate and move the constraint into an update.
+Para verificar sua compreensão, mantenha a convexidade no bloco primal, leia a coordenada primal e mova a restrição para uma atualização.
 
-The saddle formulation turns a constraint into a second variable, and the price is that convergence now depends on the balance between the two blocks.
+A formulação de sela transforma uma restrição em uma segunda variável, e o preço é que a convergência agora depende do equilíbrio entre os dois blocos.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Seminorm-generated topologies and convex neighborhoods",
-    "section": "Seminorm-generated topologies and convex neighborhoods",
+    "label": "Topologias geradas por seminormas e vizinhanças convexas",
+    "section": "Topologias geradas por seminormas e vizinhanças convexas",
     "subgoals": [
-      "State the local convexity condition using convex neighborhoods of zero",
-      "Verify separation of points for a given seminorm family",
-      "Explain why only finite intersections enter a basic weak neighborhood"
+      "Enunciar a condição de convexidade local usando vizinhanças convexas da origem",
+      "Verificar a separação de pontos para uma dada família de seminormas",
+      "Explicar por que apenas interseções finitas entram em uma vizinhança fraca básica"
     ]
   },
   {
-    "label": "Minkowski functionals of absorbing balanced sets",
-    "section": "Minkowski functionals of absorbing balanced sets",
+    "label": "Funcionais de Minkowski de conjuntos absorventes e equilibrados",
+    "section": "Funcionais de Minkowski de conjuntos absorventes e equilibrados",
     "subgoals": [
-      "Define the Minkowski functional of an absorbing balanced convex set",
-      "Prove subadditivity from convexity and homogeneity from balancedness",
-      "Distinguish the open and closed unit sets of a gauge"
+      "Definir o funcional de Minkowski de um conjunto absorvente, equilibrado e convexo",
+      "Provar a subaditividade a partir da convexidade e a homogeneidade a partir do equilíbrio",
+      "Distinguir os conjuntos unitários aberto e fechado de um gauge"
     ]
   },
   {
-    "label": "Gauge formulas on boxes, ellipses and diamonds",
-    "section": "Gauge formulas on boxes, ellipses and diamonds",
+    "label": "Fórmulas de gauge em caixas, elipses e losangos",
+    "section": "Fórmulas de Minkowski em caixas, elipses e losangos",
     "subgoals": [
-      "Compute box, ellipse and diamond gauges at scaled points",
-      "Check whether a gauge is a norm from its kernel",
-      "Compare the three unit balls and their extreme directions"
+      "Calcular os gauges de caixa, elipse e losango em pontos escalonados",
+      "Verificar se um gauge é uma norma a partir de seu núcleo",
+      "Comparar as três bolas unitárias e suas direções extremas"
     ]
   }
 ]

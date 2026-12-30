@@ -1,29 +1,29 @@
 [
   {
-    "label": "Digit sums",
-    "section": "Digit sums",
+    "label": "Somas dos algarismos",
+    "section": "Somas de dígitos",
     "subgoals": [
-      "State the governing relation for digital roots and casting out nines",
-      "Identify the quantities in the digit sums step",
-      "Carry out the digit sums computation"
+      "Enunciar a relação que rege a raiz digital e a prova dos noves",
+      "Identificar as quantidades na etapa de soma dos algarismos",
+      "Realizar o cálculo da soma dos algarismos"
     ]
   },
   {
-    "label": "Casting out nines",
-    "section": "Casting out nines",
+    "label": "Prova dos noves",
+    "section": "Prova dos nove",
     "subgoals": [
-      "State the governing relation for digital roots and casting out nines",
-      "Identify the quantities in the casting out nines step",
-      "Carry out the casting out nines computation"
+      "Enunciar a relação que rege a raiz digital e a prova dos noves",
+      "Identificar as quantidades na etapa da prova dos noves",
+      "Realizar o cálculo da prova dos noves"
     ]
   },
   {
-    "label": "Sums and products",
-    "section": "Sums and products",
+    "label": "Somas e produtos",
+    "section": "Somas e produtos",
     "subgoals": [
-      "State the governing relation for digital roots and casting out nines",
-      "Identify the quantities in the sums and products step",
-      "Carry out the sums and products computation"
+      "Enunciar a relação que rege a raiz digital e a prova dos noves",
+      "Identificar as quantidades na etapa de somas e produtos",
+      "Realizar o cálculo de somas e produtos"
     ]
   }
 ]

@@ -1,47 +1,47 @@
-# Channel coding converse via Fano's inequality
+# Conversa do teorema da codificação de canal via desigualdade de Fano
 
-The converse to the noisy-channel coding theorem shows that no code with rate above capacity can achieve vanishing error probability. Fano's inequality links the decoder error to residual uncertainty about the message and turns capacity into an unavoidable upper bound on rate.
+A recíproca do teorema da codificação de canal com ruído mostra que nenhum código com taxa acima da capacidade pode atingir probabilidade de erro que tende a zero. A desigualdade de Fano relaciona o erro do decodificador à incerteza residual sobre a mensagem e transforma a capacidade em um limite superior inevitável para a taxa.
 
-## Fano converse and rate upper bound
+## Recíproca de Fano e limite superior da taxa
 
-Let a block code of length $n$ carry $M=2^{nR}$ equiprobable messages over a discrete memoryless channel of capacity $C$, and let $P_e=\Pr(\hat W\ne W)$ be the block error probability. Fano's inequality gives $H(W\mid Y^n)\le 1+P_e\log_2(M-1)\le 1+P_e nR$. On the other hand channel capacity bounds the information carried by $n$ uses:
+Considere um código de bloco de comprimento $n$ que transporta $M=2^{nR}$ mensagens equiprováveis por um canal discreto sem memória de capacidade $C$, e seja $P_e=\Pr(\hat W\ne W)$ a probabilidade de erro de bloco. A desigualdade de Fano fornece $H(W\mid Y^n)\le 1+P_e\log_2(M-1)\le 1+P_e nR$. Por outro lado, a capacidade do canal limita a informação transportada por $n$ usos:
 $$I(W;Y^n)\le nC.$$
-Combining $\log_2 M=H(W)=I(W;Y^n)+H(W\mid Y^n)$ yields
+Combinando $\log_2 M=H(W)=I(W;Y^n)+H(W\mid Y^n)$ obtém-se
 $$nR\le nC+1+P_e nR,\qquad R\le\frac{nC+1}{n(1-P_e)}=\frac{C+1/n}{1-P_e}.$$
-If $P_e\to 0$ then $\limsup R\le C$.
+Se $P_e\to 0$, então $\limsup R\le C$.
 
-## Weak and strong converse statements
+## Enunciados da recíproca fraca e da recíproca forte
 
-The weak converse states that for any sequence of codes with rates $R_n$ and block error probabilities $P_{e,n}$, if $P_{e,n}\to 0$ then $\limsup R_n\le C$. Rearranging the Fano bound gives $R_n\le (C+1/n)/(1-P_{e,n})$, which approaches $C$ as $P_{e,n}\to 0$. The strong converse is sharper: for any $R>C$ the error probability satisfies $P_{e,n}\to 1$ as $n\to\infty$, so reliable communication is not merely impossible at rate above capacity but the decoder fails almost always in the limit. The converse applies to memoryless channels where capacity $C$ is the single-letter capacity.
+A recíproca fraca afirma que, para qualquer sequência de códigos com taxas $R_n$ e probabilidades de erro de bloco $P_{e,n}$, se $P_{e,n}\to 0$, então $\limsup R_n\le C$. Reorganizando o limite de Fano obtém-se $R_n\le (C+1/n)/(1-P_{e,n})$, que tende a $C$ quando $P_{e,n}\to 0$. A recíproca forte é mais precisa: para qualquer $R>C$, a probabilidade de erro satisfaz $P_{e,n}\to 1$ quando $n\to\infty$, de modo que a comunicação confiável não é apenas impossível a taxas acima da capacidade, mas o decodificador falha quase sempre no limite. A recíproca se aplica a canais sem memória, em que a capacidade $C$ é a capacidade de letra única.
 
-## Equivocation and error tradeoff
+## Compromisso entre equivocação e erro
 
-Fano's inequality also bounds the posterior equivocation about the message by
+A desigualdade de Fano também limita a equivocação a posteriori sobre a mensagem por
 $$H(W\mid Y^n)\le h_2(P_e)+P_e\log_2(M-1).$$
-For small $P_e$ this is roughly $h_2(P_e)+P_e nR$, which is small when $P_e$ is small. At $P_e=0$ the bound is zero, meaning the decoder determines the message exactly. At $P_e=1/2$ for binary messages it equals one bit, the largest possible binary uncertainty. Thus residual entropy and decoding error cannot both be large arbitrarily; one trades against the other.
+Para $P_e$ pequeno, isso é aproximadamente $h_2(P_e)+P_e nR$, que é pequeno quando $P_e$ é pequeno. Em $P_e=0$, o limite é zero, o que significa que o decodificador determina a mensagem exatamente. Em $P_e=1/2$ para mensagens binárias, ele é igual a um bit, a maior incerteza binária possível. Assim, a entropia residual e o erro de decodificação não podem ser ambos arbitrariamente grandes; um se troca pelo outro.
 
-## Theorem
+## Teorema
 
-For a block code of length $n$ with $M=2^{nR}$ equiprobable messages over a discrete memoryless channel of capacity $C$, Fano's inequality gives $H(W\mid Y^n)\le 1+P_e nR$ and the capacity bound gives $I(W;Y^n)\le nC$. Since $\log_2 M=H(W)=I(W;Y^n)+H(W\mid Y^n)$,
+Para um código de bloco de comprimento $n$ com $M=2^{nR}$ mensagens equiprováveis por um canal discreto sem memória de capacidade $C$, a desigualdade de Fano fornece $H(W\mid Y^n)\le 1+P_e nR$ e o limite de capacidade fornece $I(W;Y^n)\le nC$. Como $\log_2 M=H(W)=I(W;Y^n)+H(W\mid Y^n)$,
 $$nR\le nC+1+P_e nR,\qquad R\le\frac{nC+1}{n(1-P_e)}.$$
-Letting $P_e\to0$ gives $\limsup R\le C$, and at $P_e=0$ the decoder determines the message exactly.
+Fazendo $P_e\to0$ obtém-se $\limsup R\le C$, e em $P_e=0$ o decodificador determina a mensagem exatamente.
 
-## Worked example
+## Exemplo resolvido
 
-Take a channel with capacity $C=2$ bits per use, block length $n=5$ and block error probability $P_e=0.1$. The Fano bound gives
-$$R\le\frac{5\cdot 2+1}{5(1-0.1)}=\frac{11}{4.5}=2.444444\text{ bits per use}.$$
-For a code with $M=8$ messages and $P_e=1/8$, Fano's equivocation bound is
+Considere um canal com capacidade $C=2$ bits por uso, comprimento de bloco $n=5$ e probabilidade de erro de bloco $P_e=0.1$. O limite de Fano fornece
+$$R\le\frac{5\cdot 2+1}{5(1-0.1)}=\frac{11}{4.5}=2.444444\text{ bits por uso}.$$
+Para um código com $M=8$ mensagens e $P_e=1/8$, o limite de equivocação de Fano é
 $$H(W\mid Y)\le h_2(1/8)+\tfrac18\log_2 7=0.543564+0.125(2.807355)=0.894483\text{ bits}.$$
-Both numbers follow directly from Fano's inequality and show that finite block length adds an overhead term that disappears at rate $O(1/n)$.
+Ambos os números decorrem diretamente da desigualdade de Fano e mostram que o comprimento de bloco finito acrescenta um termo de sobrecarga que desaparece a uma taxa $O(1/n)$.
 
-## Counterexample
+## Contraexemplo
 
-Fano's converse does not rule out codes that achieve zero error at finite block length below capacity, nor does it imply $R\le C$ exactly at finite $n$. For $P_e=0$ the bound is $R\le C+1/n$, which allows a small positive excess over $C$ at short blocks. The asymptotic statement requires $n\to\infty$ and, for the clean single-letter form, channels where $I(W;Y^n)\le nC$ holds with a fixed capacity per use.
+A recíproca de Fano não descarta códigos que atingem erro zero com comprimento de bloco finito abaixo da capacidade, nem implica $R\le C$ exatamente para $n$ finito. Para $P_e=0$, o limite é $R\le C+1/n$, o que permite um pequeno excesso positivo sobre $C$ em blocos curtos. O enunciado assintótico exige $n\to\infty$ e, para a forma limpa de letra única, canais em que $I(W;Y^n)\le nC$ vale com uma capacidade fixa por uso.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to omit the plus-one term in Fano's inequality and claim $R\le C$ for every finite block. Another error is to use the strong converse to say error is exactly one at every finite $n$ for $R>C$; it is a limit statement. Finally, applying the single-letter converse to channels with memory or feedback requires a capacity defined with the appropriate conditioning.
+Um erro comum é omitir o termo mais um na desigualdade de Fano e afirmar $R\le C$ para todo bloco finito. Outro erro é usar a recíproca forte para dizer que o erro é exatamente um em todo $n$ finito para $R>C$; trata-se de um enunciado de limite. Por fim, aplicar a recíproca de letra única a canais com memória ou realimentação exige uma capacidade definida com o condicionamento apropriado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Fano's inequality and coding achievability and leads to feedback invariance, source-channel separation and error exponents.
+Esta aula se baseia na desigualdade de Fano e na atingibilidade da codificação e leva à invariância sob realimentação, à separação fonte-canal e aos expoentes de erro.

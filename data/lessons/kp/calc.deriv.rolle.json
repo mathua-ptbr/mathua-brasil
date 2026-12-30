@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Check continuity, differentiability, f(a) = f(b)",
-      "Locate c with f'(c) = 0",
-      "Test x^2-4 on [-2,2] to get c = 0"
+      "Verificar continuidade, diferenciabilidade e f(a) = f(b)",
+      "Localizar c com f'(c) = 0",
+      "Testar x^2-4 em [-2,2] para obter c = 0"
     ]
   },
   {
-    "label": "A geometric view of Rolle’s theorem",
-    "section": "A geometric view of Rolle’s theorem",
+    "label": "Uma visão geométrica do teorema de Rolle",
+    "section": "Uma visão geométrica do teorema de Rolle",
     "subgoals": [
-      "Read f'(c) = 0 as horizontal tangent",
-      "Spot the peak/valley between equal endpoints",
-      "Sketch the flat tangent inside (a,b)"
+      "Ler f'(c) = 0 como reta tangente horizontal",
+      "Identificar o pico/vale entre extremos iguais",
+      "Esboçar a reta tangente horizontal dentro de (a,b)"
     ]
   },
   {
-    "label": "Proof",
-    "section": "Proof",
+    "label": "Demonstração",
+    "section": "Demonstração",
     "subgoals": [
-      "Push the max inside via f(a) = f(b)",
-      "Invoke Fermat at the interior extremum",
-      "Conclude f'(c) = 0"
+      "Levar o máximo para o interior via f(a) = f(b)",
+      "Invocar o teorema de Fermat no extremo interior",
+      "Concluir que f'(c) = 0"
     ]
   }
 ]

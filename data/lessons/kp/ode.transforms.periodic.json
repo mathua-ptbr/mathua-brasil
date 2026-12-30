@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute a periodic transform",
-    "section": "Compute a periodic transform",
+    "label": "Calcular uma transformada periódica",
+    "section": "Calcular a transformada de uma função periódica",
     "subgoals": [
-      "State the governing relation for laplace transforms of periodic functions",
-      "Identify the quantities in the compute a periodic transform step",
-      "Carry out the compute a periodic transform computation"
+      "Enunciar a relação que rege as transformadas de Laplace de funções periódicas",
+      "Identificar as grandezas na etapa de calcular uma transformada periódica",
+      "Executar o cálculo de calcular uma transformada periódica"
     ]
   },
   {
-    "label": "Identify the period",
-    "section": "Identify the period",
+    "label": "Identificar o período",
+    "section": "Identificar o período",
     "subgoals": [
-      "State the governing relation for laplace transforms of periodic functions",
-      "Identify the quantities in the identify the period step",
-      "Carry out the identify the period computation"
+      "Enunciar a relação que rege as transformadas de Laplace de funções periódicas",
+      "Identificar as grandezas na etapa de identificar o período",
+      "Executar o cálculo de identificar o período"
     ]
   },
   {
-    "label": "Invert the periodic response",
-    "section": "Invert the periodic response",
+    "label": "Inverter a resposta periódica",
+    "section": "Inverter a resposta periódica",
     "subgoals": [
-      "State the governing relation for laplace transforms of periodic functions",
-      "Identify the quantities in the invert the periodic response step",
-      "Carry out the invert the periodic response computation"
+      "Enunciar a relação que rege as transformadas de Laplace de funções periódicas",
+      "Identificar as grandezas na etapa de inverter a resposta periódica",
+      "Executar o cálculo de inverter a resposta periódica"
     ]
   }
 ]

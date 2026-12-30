@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radius of convergence",
-    "section": "Radius of Convergence",
+    "label": "Raio de convergência",
+    "section": "Raio de convergência",
     "subgoals": [
-      "Distinguish absolute convergence inside from divergence outside",
-      "Handle the R-equals-0 and R-equals-infinity extremes",
-      "Work the factorial over factorial worked example"
+      "Distinguir a convergência absoluta no interior da divergência no exterior",
+      "Tratar os casos extremos R igual a 0 e R igual a infinito",
+      "Resolver o exemplo trabalhado de fatorial sobre fatorial"
     ]
   },
   {
-    "label": "Differentiating term by term",
-    "section": "Differentiating Term by Term",
+    "label": "Derivação termo a termo",
+    "section": "Diferenciação termo a termo",
     "subgoals": [
-      "Track how endpoints can flip under differentiation",
-      "Apply the preserved-radius rule to a new series",
-      "Check the x-equals-1 divergence in the example"
+      "Acompanhar como os extremos podem mudar sob derivação",
+      "Aplicar a regra do raio preservado a uma nova série",
+      "Verificar a divergência em x igual a 1 no exemplo"
     ]
   },
   {
-    "label": "Taylor series connection",
-    "section": "Taylor Series Connection",
+    "label": "Conexão com a série de Taylor",
+    "section": "Conexão com a série de Taylor",
     "subgoals": [
-      "Use c-n equals f-nth over n-factorial",
-      "Explain the flat-function counterexample",
-      "State the remainder requirement for equality"
+      "Usar c n igual a f enésima sobre n fatorial",
+      "Explicar o contraexemplo da função plana",
+      "Enunciar a exigência do resto para a igualdade"
     ]
   }
 ]

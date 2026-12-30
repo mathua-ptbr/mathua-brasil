@@ -1,29 +1,29 @@
 [
   {
-    "label": "The split",
-    "section": "The split",
+    "label": "A divisão",
+    "section": "A divisão",
     "subgoals": [
-      "Write the copy constraint",
-      "Identify the blocks",
-      "Choose an order"
+      "Escrever a restrição de cópia",
+      "Identificar os blocos",
+      "Escolher uma ordem"
     ]
   },
   {
-    "label": "The steps",
-    "section": "The steps",
+    "label": "Os passos",
+    "section": "Os passos",
     "subgoals": [
-      "Minimise one block",
-      "Minimise the other",
-      "Update the dual"
+      "Minimizar um bloco",
+      "Minimizar o outro",
+      "Atualizar o dual"
     ]
   },
   {
-    "label": "The penalty",
-    "section": "The penalty",
+    "label": "A penalidade",
+    "section": "A penalidade",
     "subgoals": [
-      "Choose a penalty",
-      "Measure a residual",
-      "Adjust the penalty"
+      "Escolher uma penalidade",
+      "Medir um resíduo",
+      "Ajustar a penalidade"
     ]
   }
 ]

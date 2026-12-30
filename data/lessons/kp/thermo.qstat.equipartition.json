@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic degrees of freedom and mean energy",
-    "section": "Quadratic degrees of freedom and mean energy",
+    "label": "Graus de liberdade quadráticos e energia média",
+    "section": "Graus de liberdade quadráticos e energia média",
     "subgoals": [
-      "Count active quadratic coordinates and momenta f in a classical Hamiltonian",
-      "Assign (1/2) k_B T average thermal energy per active quadratic term",
-      "Compute total internal energy U = (f/2) n R T for classical gases and lattices"
+      "Contar coordenadas e momentos quadráticos ativos f em um hamiltoniano clássico",
+      "Atribuir (1/2) k_B T de energia térmica média por termo quadrático ativo",
+      "Calcular a energia interna total U = (f/2) n R T para gases clássicos e redes cristalinas"
     ]
   },
   {
-    "label": "Molar heat capacities of gases and Dulong-Petit solids",
-    "section": "Molar heat capacities of gases and Dulong-Petit solids",
+    "label": "Capacidades térmicas molares de gases e sólidos de Dulong-Petit",
+    "section": "Capacidades térmicas molares de gases e sólidos de Dulong-Petit",
     "subgoals": [
-      "Predict C_V = (f/2) R, C_P = (f/2 + 1) R and gamma = 1 + 2/f from active degrees of freedom",
-      "Derive the Dulong-Petit law C_V = 3 R for 3D harmonic solids (f = 6)",
-      "Contrast monatomic (f=3), rigid diatomic (f=5) and vibrating diatomic (f=7) heat capacities"
+      "Prever C_V = (f/2) R, C_P = (f/2 + 1) R e gama = 1 + 2/f a partir dos graus de liberdade ativos",
+      "Deduzir a lei de Dulong-Petit C_V = 3 R para sólidos harmônicos 3D (f = 6)",
+      "Contrastar as capacidades térmicas de gás monoatômico (f=3), diatômico rígido (f=5) e diatômico vibrante (f=7)"
     ]
   },
   {
-    "label": "Quantum freeze-out of rotational and vibrational modes",
-    "section": "Quantum freeze-out of rotational and vibrational modes",
+    "label": "Congelamento quântico dos modos rotacionais e vibracionais",
+    "section": "Congelamento quântico dos modos rotacionais e vibracionais",
     "subgoals": [
-      "Compare k_B T against level spacing Delta E to identify frozen versus active modes",
-      "Explain the stepped rise of diatomic C_V(T) from (3/2)R to (5/2)R to (7/2)R",
-      "Relate freeze-out to the violation of classical equipartition at low temperature"
+      "Comparar k_B T com o espaçamento entre níveis Delta E para identificar modos congelados versus ativos",
+      "Explicar a elevação em degraus de C_V(T) de um gás diatômico de (3/2)R para (5/2)R e para (7/2)R",
+      "Relacionar o congelamento à violação da equipartição clássica em baixas temperaturas"
     ]
   }
 ]

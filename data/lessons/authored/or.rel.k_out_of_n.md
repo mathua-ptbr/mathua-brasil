@@ -1,57 +1,57 @@
-# Series, parallel and k-out-of-n system reliability
+# Confiabilidade de sistemas em série, em paralelo e k-de-n
 
-A $k$-out-of-$n$ system works when at least $k$ of its $n$ components work. This single family includes series systems ($k = n$), parallel systems ($k = 1$) and majority voting systems ($k$ slightly above half). For identical independent components with common reliability $p$, the system reliability is a binomial tail probability. Expected working component count follows from linearity of expectation even when components differ.
+Um sistema $k$-de-$n$ funciona quando pelo menos $k$ de seus $n$ componentes funcionam. Essa única família inclui sistemas em série ($k = n$), sistemas em paralelo ($k = 1$) e sistemas de votação por maioria ($k$ ligeiramente acima da metade). Para componentes idênticos e independentes com confiabilidade comum $p$, a confiabilidade do sistema é uma probabilidade da cauda binomial. O número esperado de componentes em funcionamento decorre da linearidade da esperança mesmo quando os componentes são diferentes.
 
-## Definition and notation
+## Definição e notação
 
-Let $n \ge 1$ components have independent working probabilities $p_i$. A $k$-out-of-$n$ system operates if at least $k$ components operate. For identical components with common probability $p$, the number working is $X \sim \mathrm{Binomial}(n,p)$ and system reliability is
+Sejam $n \ge 1$ componentes com probabilidades de funcionamento independentes $p_i$. Um sistema $k$-de-$n$ opera se pelo menos $k$ componentes operam. Para componentes idênticos com probabilidade comum $p$, o número em funcionamento é $X \sim \mathrm{Binomial}(n,p)$ e a confiabilidade do sistema é
 $$R_{k,n}(p) = \Pr(X \ge k) = \sum_{i=k}^{n} \binom{n}{i} p^i (1-p)^{n-i}.$$
-Cases include $k = n$ giving $p^n$ (series) and $k = 1$ giving $1-(1-p)^n$ (parallel). A majority system on $n$ components requires $k = \lfloor n/2 \rfloor + 1$ working components. The maximum number of component failures the system tolerates is $n - k$.
+Os casos incluem $k = n$, que dá $p^n$ (série), e $k = 1$, que dá $1-(1-p)^n$ (paralelo). Um sistema de maioria em $n$ componentes exige $k = \lfloor n/2 \rfloor + 1$ componentes em funcionamento. O número máximo de falhas de componentes que o sistema tolera é $n - k$.
 
-The expected number of working components is
+O número esperado de componentes em funcionamento é
 $$\mathbb{E}[X] = \sum_{i=1}^{n} p_i,$$
-which reduces to $np$ when all components have the same probability $p$. For percent reliability $p_{\%}$, probability is $p = p_{\%}/100$.
+que se reduz a $np$ quando todos os componentes têm a mesma probabilidade $p$. Para confiabilidade percentual $p_{\%}$, a probabilidade é $p = p_{\%}/100$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The binomial reliability formula assumes components are independent, identical and have constant working probability $p$ over the mission. It assumes system success depends only on the count of working components, not on their positions or identities. If components have different reliabilities, the Poisson-binomial distribution or direct subset summation is required rather than a single binomial formula. If failures are correlated, binomial independence fails.
+A fórmula binomial de confiabilidade pressupõe que os componentes são independentes, idênticos e têm probabilidade de funcionamento constante $p$ ao longo da missão. Pressupõe que o sucesso do sistema depende apenas da contagem de componentes em funcionamento, não de suas posições ou identidades. Se os componentes tiverem confiabilidades diferentes, é necessário usar a distribuição de Poisson-binomial ou a soma direta sobre subconjuntos, em vez de uma única fórmula binomial. Se as falhas forem correlacionadas, a independência binomial falha.
 
-To derive $R_{k,n}(p)$, sum probabilities of disjoint events that exactly $i$ components work. There are $\binom{n}{i}$ ways to choose which $i$ components work, each configuration has probability $p^i(1-p)^{n-i}$ by independence and identical probability and system success is the union over $i = k,\dots,n$ of these disjoint events. Summing gives the binomial tail formula.
+Para deduzir $R_{k,n}(p)$, somam-se as probabilidades de eventos disjuntos em que exatamente $i$ componentes funcionam. Há $\binom{n}{i}$ maneiras de escolher quais $i$ componentes funcionam, cada configuração tem probabilidade $p^i(1-p)^{n-i}$ por independência e probabilidade idêntica, e o sucesso do sistema é a união sobre $i = k,\dots,n$ desses eventos disjuntos. A soma dá a fórmula da cauda binomial.
 
-Boundary cases follow directly: for $k = 0$ the sum includes $i=0$ and totals one, for $k = n$ only the all-working configuration remains with probability $p^n$ and for $k=1$ the complement is the all-failed event of probability $(1-p)^n$. Linearity of expectation gives $\mathbb{E}[X] = \sum_i \mathbb{E}[X_i] = \sum_i p_i$ without any independence assumption, because expectation of a sum is always additive.
+Os casos-limite decorrem diretamente: para $k = 0$ a soma inclui $i=0$ e totaliza um; para $k = n$ resta apenas a configuração em que todos funcionam, com probabilidade $p^n$; e para $k=1$ o complemento é o evento em que todos falham, de probabilidade $(1-p)^n$. A linearidade da esperança dá $\mathbb{E}[X] = \sum_i \mathbb{E}[X_i] = \sum_i p_i$ sem qualquer hipótese de independência, porque a esperança de uma soma é sempre aditiva.
 
-The majority threshold $k = \lfloor n/2 \rfloor + 1$ is the smallest integer strictly greater than $n/2$, ensuring more working than failed components. For odd $n = 2m+1$, $k = m+1$; for even $n = 2m$, a strict majority requires $m+1$ while an at-least-half rule would allow ties at $m$.
+O limiar de maioria $k = \lfloor n/2 \rfloor + 1$ é o menor inteiro estritamente maior que $n/2$, garantindo mais componentes em funcionamento do que falhos. Para $n$ ímpar, $n = 2m+1$, tem-se $k = m+1$; para $n$ par, $n = 2m$, uma maioria estrita exige $m+1$, enquanto uma regra de pelo menos metade permitiria empate em $m$.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Identify $n$ and required $k$, verify or assume identical independent component probability $p$, then sum binomial terms from $i = k$ to $n$ using combinations, powers $p^i$ and $(1-p)^{n-i}$. For expected working components, multiply $n$ by $p$ when identical. For failure tolerance, subtract $k$ from $n$. Use enough precision or exact arithmetic when probabilities are close to boundaries.
+Identifique $n$ e o $k$ exigido, verifique ou suponha a probabilidade idêntica e independente $p$ dos componentes e, em seguida, some os termos binomiais de $i = k$ até $n$ usando combinações, potências $p^i$ e $(1-p)^{n-i}$. Para o número esperado de componentes em funcionamento, multiplique $n$ por $p$ quando forem idênticos. Para a tolerância a falhas, subtraia $k$ de $n$. Use precisão suficiente ou aritmética exata quando as probabilidades estiverem próximas dos limites.
 
-Worked example. A 2-out-of-3 system has $n = 3$ identical independent components with working probability $p = 0.80$. Its reliability is
-$$R_{2,3}(0.8) = \binom{3}{2}(0.8)^2(0.2) + \binom{3}{3}(0.8)^3 = 3 \times 0.64 \times 0.2 + 0.512 = 0.384 + 0.512 = 0.896.$$
-Thus the system works with probability 0.8960.
+Exemplo resolvido. Um sistema 2-de-3 tem $n = 3$ componentes idênticos e independentes com probabilidade de funcionamento $p = 0,80$. Sua confiabilidade é
+$$R_{2,3}(0,8) = \binom{3}{2}(0,8)^2(0,2) + \binom{3}{3}(0,8)^3 = 3 \times 0,64 \times 0,2 + 0,512 = 0,384 + 0,512 = 0,896.$$
+Assim, o sistema funciona com probabilidade 0,8960.
 
-If a system has $n = 50$ independent components each working with probability 90 percent, expected working count is
-$$\mathbb{E}[X] = 50 \times 0.90 = 45.00 \text{ components}.$$
+Se um sistema tem $n = 50$ componentes independentes, cada um funcionando com probabilidade de 90 por cento, o número esperado em funcionamento é
+$$\mathbb{E}[X] = 50 \times 0,90 = 45,00 \text{ componentes}.$$
 
-For a majority system on $n = 7$ components, the minimum required working count is $k = \lfloor 7/2 \rfloor + 1 = 4$, so the system tolerates up to
-$$7 - 4 = 3 \text{ component failures}.$$
+Para um sistema de maioria em $n = 7$ componentes, o número mínimo exigido de componentes em funcionamento é $k = \lfloor 7/2 \rfloor + 1 = 4$, de modo que o sistema tolera até
+$$7 - 4 = 3 \text{ falhas de componentes}.$$
 
-## Counterexample
+## Contraexemplo
 
-A 2-out-of-3 system with heterogeneous components cannot use a single binomial sum with a common $p$. Suppose components have reliabilities 0.9, 0.8 and 0.5. The system works if exactly two or all three work, with probability
+Um sistema 2-de-3 com componentes heterogêneos não pode usar uma única soma binomial com um $p$ comum. Suponha que os componentes tenham confiabilidades 0,9, 0,8 e 0,5. O sistema funciona se exatamente dois ou todos os três funcionarem, com probabilidade
 $$p_1p_2(1-p_3) + p_1(1-p_2)p_3 + (1-p_1)p_2p_3 + p_1p_2p_3.$$
-Substituting the three reliabilities gives
-$$0.9 \times 0.8 \times 0.5 + 0.9 \times 0.2 \times 0.5 + 0.1 \times 0.8 \times 0.5 + 0.9 \times 0.8 \times 0.5 = 0.36 + 0.09 + 0.04 + 0.36 = 0.85.$$
-Using a common average $p = (0.9+0.8+0.5)/3 \approx 0.7333$ in the binomial formula $3p^2-2p^3$ gives about 0.8244, which differs from 0.85, so treating heterogeneous components as identical is invalid.
+Substituindo as três confiabilidades, obtém-se
+$$0,9 \times 0,8 \times 0,5 + 0,9 \times 0,2 \times 0,5 + 0,1 \times 0,8 \times 0,5 + 0,9 \times 0,8 \times 0,5 = 0,36 + 0,09 + 0,04 + 0,36 = 0,85.$$
+Usar uma média comum $p = (0,9+0,8+0,5)/3 \approx 0,7333$ na fórmula binomial $3p^2-2p^3$ dá cerca de 0,8244, que difere de 0,85, portanto tratar componentes heterogêneos como idênticos é inválido.
 
-A second counterexample to independence is correlated failure. If three components are in a 2-out-of-3 arrangement but share a common power supply that fails with probability 0.1, then system reliability is bounded by 0.9 times the conditional reliability, potentially much lower than the independent calculation. The binomial model ignores common-cause failures.
+Um segundo contraexemplo à independência é a falha correlacionada. Se três componentes estão em um arranjo 2-de-3, mas compartilham uma fonte de alimentação comum que falha com probabilidade 0,1, então a confiabilidade do sistema é limitada por 0,9 vezes a confiabilidade condicional, podendo ser muito menor que o cálculo independente. O modelo binomial ignora falhas de causa comum.
 
-## Common mistakes
+## Erros comuns
 
-Students often write the sum starting at $i = k-1$ or use strict inequality, which shifts the threshold by one. For 2-out-of-3, terms $i=2$ and $i=3$ only, not $i=1$. Another mistake computes reliability as $\binom{n}{k}p^k(1-p)^{n-k}$ alone, counting only exactly $k$ working components and omitting configurations with more than $k$ working.
+Os estudantes frequentemente escrevem a soma começando em $i = k-1$ ou usam desigualdade estrita, o que desloca o limiar em uma unidade. Para 2-de-3, apenas os termos $i=2$ e $i=3$, não $i=1$. Outro erro calcula a confiabilidade apenas como $\binom{n}{k}p^k(1-p)^{n-k}$, contando somente exatamente $k$ componentes em funcionamento e omitindo configurações com mais de $k$ componentes em funcionamento.
 
-A common conceptual error assumes expected number of working components is $n$ times reliability or that linearity of expectation requires independence. Linearity holds regardless, but variance and system reliability need dependence structure. Finally, students confuse failure tolerance $n-k$ with allowed failed components before system failure and with $k-1$ in majority definitions.
+Um erro conceitual comum é supor que o número esperado de componentes em funcionamento é $n$ vezes a confiabilidade, ou que a linearidade da esperança exige independência. A linearidade vale independentemente disso, mas a variância e a confiabilidade do sistema precisam da estrutura de dependência. Por fim, os estudantes confundem a tolerância a falhas $n-k$ com o número de componentes falhos permitidos antes da falha do sistema e com $k-1$ nas definições de maioria.
 
-## Related concepts
+## Conceitos relacionados
 
-The $k$-out-of-$n$ model generalizes series and parallel coherent systems and uses the binomial distribution. Its reliability derivative connects to Birnbaum importance for voting systems and its structure under dependence connects to fault-tree common-cause analysis and reliability block diagrams.
+O modelo $k$-de-$n$ generaliza os sistemas coerentes em série e em paralelo e usa a distribuição binomial. Sua derivada de confiabilidade se conecta à importância de Birnbaum para sistemas de votação, e sua estrutura sob dependência se conecta à análise de causa comum em árvores de falhas e a diagramas de blocos de confiabilidade.

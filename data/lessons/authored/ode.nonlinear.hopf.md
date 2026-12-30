@@ -1,21 +1,21 @@
-# The Hopf bifurcation
+# A bifurcação de Hopf
 
-A Hopf bifurcation occurs when a pair of complex eigenvalues crosses the imaginary axis. A steady state then gives way to a small limit cycle whose amplitude grows from zero.
+Uma bifurcação de Hopf ocorre quando um par de autovalores complexos cruza o eixo imaginário. Um ponto de equilíbrio então dá lugar a um pequeno ciclo limite cuja amplitude cresce a partir de zero.
 
-## The critical parameter
+## O parâmetro crítico
 
-The bifurcation happens at the parameter value where the eigenvalue pair reaches the imaginary axis. Below that value the steady state is stable and above it the cycle appears.
+A bifurcação acontece no valor do parâmetro em que o par de autovalores atinge o eixo imaginário. Abaixo desse valor o ponto de equilíbrio é estável e acima dele o ciclo aparece.
 
-## The frequency
+## A frequência
 
-At the crossing the imaginary part gives the angular frequency of the new cycle. For a linear part with squared frequency \(k\), the frequency itself is \(\sqrt{k}\).
+No cruzamento, a parte imaginária fornece a frequência angular do novo ciclo. Para uma parte linear com frequência ao quadrado \(k\), a frequência em si é \(\sqrt{k}\).
 
-## The amplitude
+## A amplitude
 
-Just past the bifurcation the cycle amplitude grows like the square root of the distance from the critical parameter. The squared amplitude is therefore proportional to that distance.
+Logo após a bifurcação, a amplitude do ciclo cresce como a raiz quadrada da distância ao parâmetro crítico. A amplitude ao quadrado é, portanto, proporcional a essa distância.
 
-To check your understanding, locate the imaginary crossing, read the imaginary part and measure the parameter gap.
+Para verificar sua compreensão, localize o cruzamento imaginário, leia a parte imaginária e meça a diferença de parâmetro.
 
-A Hopf bifurcation trades a steady state for a limit cycle.
+Uma bifurcação de Hopf troca um ponto de equilíbrio por um ciclo limite.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Each prime contributes a series",
-    "section": "Each prime contributes a series",
+    "label": "Cada primo contribui com uma série",
+    "section": "Cada primo contribui com uma série",
     "subgoals": [
-      "Write a prime power's divisors",
-      "Sum them as a series",
-      "See the factorisation"
+      "Escrever os divisores de uma potência de primo",
+      "Somá-los como uma série",
+      "Ver a fatoração"
     ]
   },
   {
-    "label": "Multiplying the series",
-    "section": "Multiplying the series",
+    "label": "Multiplicando as séries",
+    "section": "Multiplicando as séries",
     "subgoals": [
-      "Multiply the series",
-      "Expand to see the divisors",
-      "Note the closed form"
+      "Multiplicar as séries",
+      "Expandir para ver os divisores",
+      "Observar a forma fechada"
     ]
   },
   {
-    "label": "Perfect numbers",
-    "section": "Perfect numbers",
+    "label": "Números perfeitos",
+    "section": "Números perfeitos",
     "subgoals": [
-      "Define a perfect number by the sum",
-      "Write it as an equation",
-      "Name the Euclid-Euler theorem"
+      "Definir um número perfeito pela soma",
+      "Escrevê-lo como uma equação",
+      "Nomear o teorema de Euclides-Euler"
     ]
   }
 ]

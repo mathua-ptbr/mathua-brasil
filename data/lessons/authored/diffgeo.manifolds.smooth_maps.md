@@ -1,33 +1,33 @@
-# Smooth maps and diffeomorphisms
+# Aplicações suaves e difeomorfismos
 
-Smooth maps are the morphisms of smooth manifolds, and diffeomorphisms are their isomorphisms. The differential carries the local first-order information and the chain rule controls compositions.
+Aplicações suaves são os morfismos das variedades diferenciáveis, e os difeomorfismos são seus isomorfismos. A diferencial carrega a informação local de primeira ordem e a regra da cadeia controla as composições.
 
-## Definition
+## Definição
 
-Let $M^m$ and $N^n$ be smooth manifolds. A map $f:M\to N$ is smooth if for every $p\in M$ there are charts $(U,\varphi)$ around $p$ and $(V,\psi)$ around $f(p)$ with $f(U)\subseteq V$ such that $\psi\circ f\circ\varphi^{-1}:\varphi(U)\cap f^{-1}(V)\to\psi(V)$ is smooth. A diffeomorphism is a smooth bijection with smooth inverse. An everywhere invertible differential makes $f$ a local diffeomorphism; a global diffeomorphism also requires bijectivity.
+Sejam $M^m$ e $N^n$ variedades diferenciáveis. Uma aplicação $f:M\to N$ é suave se, para todo $p\in M$, existem cartas $(U,\varphi)$ em torno de $p$ e $(V,\psi)$ em torno de $f(p)$ com $f(U)\subseteq V$ tais que $\psi\circ f\circ\varphi^{-1}:\varphi(U)\cap f^{-1}(V)\to\psi(V)$ é suave. Um difeomorfismo é uma bijeção suave com inversa suave. Uma diferencial invertível em todo ponto torna $f$ um difeomorfismo local; um difeomorfismo global também exige bijetividade.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** For smooth maps $f:M\to N$ and $g:N\to P$,
+**Teorema.** Para aplicações suaves $f:M\to N$ e $g:N\to P$,
 $$d(g\circ f)_p=dg_{f(p)}\circ df_p.$$
-If $f$ is a diffeomorphism then $df_p$ is an isomorphism for every $p$; if $df_p$ is invertible at $p$, then $f$ restricts to a local diffeomorphism near $p$.
+Se $f$ é um difeomorfismo, então $df_p$ é um isomorfismo para todo $p$; se $df_p$ é invertível em $p$, então $f$ se restringe a um difeomorfismo local próximo de $p$.
 
-**Proof sketch.** In charts the derivative of a composition is the product of Jacobian matrices, which gives the chain rule. If $f^{-1}$ is smooth then $d(f^{-1})_{f(p)}\circ df_p=I$. If $df_p$ is invertible, the coordinate map has invertible Jacobian, so $m=n$ and the inverse function theorem yields a smooth local inverse.
+**Esboço da demonstração.** Em cartas, a derivada de uma composição é o produto das matrizes jacobianas, o que fornece a regra da cadeia. Se $f^{-1}$ é suave, então $d(f^{-1})_{f(p)}\circ df_p=I$. Se $df_p$ é invertível, a aplicação em coordenadas tem jacobiano invertível, logo $m=n$ e o teorema da função inversa fornece uma inversa local suave.
 
-## Worked example
+## Exemplo resolvido
 
-Define $F:\mathbb R^2\to\mathbb R^2$ by $F(x,y)=(e^x\cos y,e^x\sin y)$. Its Jacobian is
+Defina $F:\mathbb R^2\to\mathbb R^2$ por $F(x,y)=(e^x\cos y,e^x\sin y)$. Seu jacobiano é
 $$DF(x,y)=\begin{pmatrix}e^x\cos y&-e^x\sin y\\e^x\sin y&e^x\cos y\end{pmatrix}.$$
-The determinant is $e^{2x}(\cos^2y+\sin^2y)=e^{2x}>0$. At $(0,0)$ the determinant is 1, so $F$ is a local diffeomorphism near every point. It is not a global diffeomorphism because $F(x,y+2\pi)=F(x,y)$.
+O determinante é $e^{2x}(\cos^2y+\sin^2y)=e^{2x}>0$. Em $(0,0)$ o determinante é 1, logo $F$ é um difeomorfismo local próximo de todo ponto. Não é um difeomorfismo global porque $F(x,y+2\pi)=F(x,y)$.
 
-## Counterexample
+## Contraexemplo
 
-The map $f(x)=x^3$ on $\mathbb R$ is smooth and bijective, but $f'(0)=0$ and the inverse $f^{-1}(y)=y^{1/3}$ is not differentiable at 0. Thus a smooth bijection need not be a diffeomorphism.
+A aplicação $f(x)=x^3$ em $\mathbb R$ é suave e bijetora, mas $f'(0)=0$ e a inversa $f^{-1}(y)=y^{1/3}$ não é diferenciável em 0. Assim, uma bijeção suave não precisa ser um difeomorfismo.
 
-## Common misconceptions
+## Erros comuns
 
-Bijectivity alone does not give a diffeomorphism; the inverse must be smooth. Also, invertibility of one differential gives only a local diffeomorphism. The exponential map example is locally invertible everywhere yet periodic and not globally injective.
+A bijetividade por si só não garante um difeomorfismo; a inversa precisa ser suave. Além disso, a invertibilidade de uma única diferencial fornece apenas um difeomorfismo local. O exemplo da aplicação exponencial é localmente invertível em todo ponto, porém periódica e não globalmente injetora.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on smooth atlases and transition maps. It prepares tangent maps and differentials and is used in immersions and submersions.
+Baseia-se em atlas suaves e aplicações de transição. Prepara aplicações tangentes e diferenciais e é usado em imersões e submersões.

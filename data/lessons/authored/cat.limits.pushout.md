@@ -1,41 +1,41 @@
 # Pushouts
 
-A pushout is the colimit of a span $Y\leftarrow Z\to X$; in sets it glues two sets along a common subset or along the images of a shared set. Pushouts are dual to pullbacks and underlie amalgamation, attachment and quotient constructions. This lesson defines pushouts, counts them in sets and thin categories and computes pushouts involving a surjection and an injection.
+Um pushout é o colimite de um span $Y\leftarrow Z\to X$; em conjuntos, ele cola dois conjuntos ao longo de um subconjunto comum ou ao longo das imagens de um conjunto compartilhado. Pushouts são duais dos pullbacks e estão na base de construções de amalgamação, colagem e quociente. Esta aula define pushouts, conta-os em conjuntos e em categorias finas e calcula pushouts envolvendo uma sobrejeção e uma injeção.
 
-## Definition and notation
+## Definição e notação
 
-In a category $\mathcal{C}$, a **pushout** of morphisms $f:Z\to X$ and $g:Z\to Y$ is an object $P$ with morphisms $i_X:X\to P$ and $i_Y:Y\to P$ satisfying $i_X\circ f=i_Y\circ g$, universal among such cocones: for every $Q$ with maps $j_X:X\to Q$ and $j_Y:Y\to Q$ satisfying $j_X\circ f=j_Y\circ g$, there is a unique $v:P\to Q$ with $v\circ i_X=j_X$ and $v\circ i_Y=j_Y$.
+Em uma categoria $\mathcal{C}$, um **pushout** dos morfismos $f:Z\to X$ e $g:Z\to Y$ é um objeto $P$ com morfismos $i_X:X\to P$ e $i_Y:Y\to P$ satisfazendo $i_X\circ f=i_Y\circ g$, universal entre tais cocones: para todo $Q$ com mapas $j_X:X\to Q$ e $j_Y:Y\to Q$ satisfazendo $j_X\circ f=j_Y\circ g$, existe um único $v:P\to Q$ com $v\circ i_X=j_X$ e $v\circ i_Y=j_Y$.
 
-## Pushouts as gluings
+## Pushouts como colagens
 
-In $\mathbf{Set}$ the pushout of a span is obtained from the disjoint union $X\sqcup Y$ by identifying $f(z)$ with $g(z)$ for every $z\in Z$ and then taking the quotient by the generated equivalence relation. If $f$ and $g$ are inclusions of an $a$-element set and a $b$-element set whose images overlap in $c$ elements, the pushout is the union with the overlap identified, of cardinality $a+b-c$.
+Em $\mathbf{Set}$, o pushout de um span é obtido a partir da união disjunta $X\sqcup Y$ identificando $f(z)$ com $g(z)$ para todo $z\in Z$ e tomando em seguida o quociente pela relação de equivalência gerada. Se $f$ e $g$ são inclusões de um conjunto de $a$ elementos e de um conjunto de $b$ elementos cujas imagens se sobrepõem em $c$ elementos, o pushout é a união com a sobreposição identificada, de cardinalidade $a+b-c$.
 
-## Pushouts in thin categories
+## Pushouts em categorias finas
 
-In a thin category a pushout of two arrows out of $Z$ is their join when it exists, the least object receiving morphisms from both. In a chain with $n$ objects the join is the maximum and the number of ordered pairs of objects with maximum equal to the $c$-th object is $c^2-(c-1)^2=2c-1$. In a product of chains of $a$ and $b$ elements the join is coordinatewise and the count for the top element is $(2a-1)(2b-1)$.
+Em uma categoria fina, o pushout de duas flechas que partem de $Z$ é o seu join quando ele existe, o menor objeto que recebe morfismos de ambos. Em uma cadeia com $n$ objetos, o join é o máximo e o número de pares ordenados de objetos cujo máximo é igual ao $c$-ésimo objeto é $c^2-(c-1)^2=2c-1$. Em um produto de cadeias de $a$ e $b$ elementos, o join é coordenada a coordenada e a contagem para o elemento máximo é $(2a-1)(2b-1)$.
 
-## Pushouts of surjections and injections
+## Pushouts de sobrejeções e injeções
 
-Let $f:Z\to X$ be a surjection with $|Z|=z$ and $|X|=x$ and let $g:Z\to Y$ be an injection with $|Y|=y$. In the pushout all $z$ elements of $g(Z)$ are identified with their images in $X$ and distinct elements of $Z$ that have the same image under $f$ cause their images in $Y$ to be identified as well. The surviving elements are the $x$ elements of $X$ and the $y-z$ elements of $Y$ outside $g(Z)$, giving $x+y-z$ elements.
+Seja $f:Z\to X$ uma sobrejeção com $|Z|=z$ e $|X|=x$ e seja $g:Z\to Y$ uma injeção com $|Y|=y$. No pushout, todos os $z$ elementos de $g(Z)$ são identificados com suas imagens em $X$ e elementos distintos de $Z$ que têm a mesma imagem sob $f$ fazem com que suas imagens em $Y$ também sejam identificadas. Os elementos sobreviventes são os $x$ elementos de $X$ e os $y-z$ elementos de $Y$ fora de $g(Z)$, dando $x+y-z$ elementos.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** Pushouts are unique up to unique isomorphism and when products and coproducts exist a pushout can be constructed as the coequalizer of the two composites $Z\to X\to X\sqcup Y$ and $Z\to Y\to X\sqcup Y$.
+**Teorema.** Pushouts são únicos a menos de isomorfismo único e, quando produtos e coprodutos existem, um pushout pode ser construído como o coigualador dos dois compostos $Z\to X\to X\sqcup Y$ e $Z\to Y\to X\sqcup Y$.
 
-- Proof. Let $i_X:X\to X\sqcup Y$ and $i_Y:Y\to X\sqcup Y$ be the coproduct inclusions. Form the two maps $a=i_X\circ f$ and $b=i_Y\circ g$ from $Z$ to $X\sqcup Y$ and let $q:X\sqcup Y\to Q$ be their coequalizer. Then $q\circ i_X\circ f=q\circ i_Y\circ g$, so $q\circ i_X$ and $q\circ i_Y$ form a cocone. Any cocone $j_X,j_Y$ satisfying $j_X\circ f=j_Y\circ g$ determines by the coproduct property a unique map $h:X\sqcup Y\to Q$ with $h\circ i_X=j_X$ and $h\circ i_Y=j_Y$; the compatibility condition says $h\circ a=h\circ b$, so by coequalizer universality $h$ factors uniquely through $Q$. Hence $Q$ is a pushout. Uniqueness follows from uniqueness of colimits.
+- Prova. Sejam $i_X:X\to X\sqcup Y$ e $i_Y:Y\to X\sqcup Y$ as inclusões do coproduto. Forme os dois mapas $a=i_X\circ f$ e $b=i_Y\circ g$ de $Z$ para $X\sqcup Y$ e seja $q:X\sqcup Y\to Q$ o seu coigualador. Então $q\circ i_X\circ f=q\circ i_Y\circ g$, logo $q\circ i_X$ e $q\circ i_Y$ formam um cocone. Qualquer cocone $j_X,j_Y$ satisfazendo $j_X\circ f=j_Y\circ g$ determina, pela propriedade do coproduto, um único mapa $h:X\sqcup Y\to Q$ com $h\circ i_X=j_X$ e $h\circ i_Y=j_Y$; a condição de compatibilidade diz que $h\circ a=h\circ b$, então, pela universalidade do coigualador, $h$ se fatora de modo único por $Q$. Portanto $Q$ é um pushout. A unicidade decorre da unicidade dos colimites.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$ let two 5-element sets overlap in 2 elements. Their pushout has $5+5-2=8$ elements. In a chain with 7 objects, the number of ordered pairs whose pushout is the 4-th object is $2\cdot4-1=7$. For a surjection $Z\to X$ with $|Z|=5$ and $|X|=2$ and an injection $Z\to Y$ with $|Y|=8$, the pushout has $2+8-5=5$ elements.
+Em $\mathbf{Set}$, sejam dois conjuntos de 5 elementos que se sobrepõem em 2 elementos. O pushout deles tem $5+5-2=8$ elementos. Em uma cadeia com 7 objetos, o número de pares ordenados cujo pushout é o 4º objeto é $2\cdot4-1=7$. Para uma sobrejeção $Z\to X$ com $|Z|=5$ e $|X|=2$ e uma injeção $Z\to Y$ com $|Y|=8$, o pushout tem $2+8-5=5$ elementos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The pushout of two monomorphisms in sets is not simply their union as sets if the maps are not inclusions into a common ambient set. One must first take the disjoint union and then identify points according to the span. Ignoring the tagging can collapse points that should remain distinct.
+O pushout de dois monomorfismos em conjuntos não é simplesmente a sua união como conjuntos se os mapas não forem inclusões em um conjunto ambiente comum. É preciso primeiro tomar a união disjunta e depois identificar os pontos de acordo com o span. Ignorar a marcação pode colapsar pontos que deveriam permanecer distintos.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compute a pushout of a span by taking the intersection of the images, which is the dual pullback intuition. For the span with $Z=\{*\}$, $X=\{0\}$, $Y=\{1\}$, $f(*)=0$, $g(*)=1$, the pushout of sets is a single point, not the empty intersection. Pushouts identify the two images of every element of $Z$.
+Um erro comum é calcular o pushout de um span tomando a interseção das imagens, que é a intuição dual do pullback. Para o span com $Z=\{*\}$, $X=\{0\}$, $Y=\{1\}$, $f(*)=0$, $g(*)=1$, o pushout de conjuntos é um único ponto, não a interseção vazia. Pushouts identificam as duas imagens de cada elemento de $Z$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on pullbacks and coproducts. It leads to amalgamated free products, adjunction spaces, gluing schemes along open subsets and cocompleteness of presheaf categories.
+Esta aula se apoia em pullbacks e coprodutos. Ela leva a produtos livres amalgamados, espaços de adjunção, colagem de esquemas ao longo de subconjuntos abertos e cocompletude de categorias de pré-feixes.

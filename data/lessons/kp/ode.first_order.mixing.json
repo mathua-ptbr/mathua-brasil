@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rate in minus rate out",
-    "section": "Rate in minus rate out",
+    "label": "Taxa de entrada menos taxa de saída",
+    "section": "Taxa de entrada menos taxa de saída",
     "subgoals": [
-      "Write dQ/dt = r c - r Q/V",
-      "Recognise a linear equation",
-      "Set the derivative to zero"
+      "Escrever dQ/dt = r c - r Q/V",
+      "Reconhecer uma equação linear",
+      "Igualar a derivada a zero"
     ]
   },
   {
-    "label": "Worked: a brine tank",
-    "section": "Worked: a brine tank",
+    "label": "Resolvido: um tanque de salmoura",
+    "section": "Resolvido: um tanque de salmoura",
     "subgoals": [
-      "Take V = 100, c = 0.2, r = 5",
-      "Write Q' = 1 - Q/20",
-      "Solve Q = 20"
+      "Tomar V = 100, c = 0,2, r = 5",
+      "Escrever Q' = 1 - Q/20",
+      "Resolver Q = 20"
     ]
   },
   {
-    "label": "The limiting amount",
-    "section": "The limiting amount",
+    "label": "A quantidade limite",
+    "section": "A quantidade limite",
     "subgoals": [
-      "Identify Q = V c",
-      "Note the flow rate cancels",
-      "Handle unequal inflow and outflow"
+      "Identificar Q = V c",
+      "Observar que a vazão se cancela",
+      "Tratar entrada e saída desiguais"
     ]
   }
 ]

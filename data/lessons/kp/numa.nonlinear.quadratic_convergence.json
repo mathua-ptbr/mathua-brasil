@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Write the error bound",
-      "Identify the constant",
-      "Square the previous error"
+      "Escrever a cota de erro",
+      "Identificar a constante",
+      "Elevar ao quadrado o erro anterior"
     ]
   },
   {
-    "label": "Digit count",
-    "section": "Digit count",
+    "label": "Contagem de dígitos",
+    "section": "Contagem de dígitos",
     "subgoals": [
-      "Double the digits",
-      "Count the steps",
-      "Reach machine precision"
+      "Dobrar os dígitos",
+      "Contar os passos",
+      "Alcançar a precisão de máquina"
     ]
   },
   {
-    "label": "Failure modes",
-    "section": "Failure modes",
+    "label": "Modos de falha",
+    "section": "Modos de falha",
     "subgoals": [
-      "Recognise a multiple root",
-      "Lose the quadratic term",
-      "Detect a poor Jacobian"
+      "Reconhecer uma raiz múltipla",
+      "Perder o termo quadrático",
+      "Detectar um jacobiano ruim"
     ]
   }
 ]

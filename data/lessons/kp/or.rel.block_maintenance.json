@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block replacement and inspection definitions",
-    "section": "Definition and notation",
+    "label": "Definições de substituição em bloco e inspeção",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define block interval T, preventive cost cp, failure cost cf and expected failures per block",
-      "Write long-run block replacement cost rate and finite-horizon inspection count floor(H/T)",
-      "State renewal and constant-hazard assumptions for block cost formulas"
+      "Definir o intervalo de bloco T, o custo preventivo cp, o custo de falha cf e as falhas esperadas por bloco",
+      "Escrever a taxa de custo de substituição em bloco de longo prazo e a contagem de inspeções em horizonte finito floor(H/T)",
+      "Enunciar as hipóteses de renovação e de taxa de falha constante para as fórmulas de custo em bloco"
     ]
   },
   {
-    "label": "Cost-rate derivation and horizon counting",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da taxa de custo e contagem no horizonte",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive block cost rate as expected block cost over block length from renewal-reward",
-      "Show the constant failure-rate form cp/T + cf lambda and its monotone behavior",
-      "Derive floor(H/T) scheduled inspection count by counting positive multiples of T up to H"
+      "Deduzir a taxa de custo em bloco como o custo esperado do bloco dividido pelo comprimento do bloco a partir da recompensa de renovação",
+      "Mostrar a forma de taxa de falha constante cp/T + cf lambda e seu comportamento monótono",
+      "Deduzir a contagem de inspeções programadas floor(H/T) contando os múltiplos positivos de T até H"
     ]
   },
   {
-    "label": "Maintenance cost calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de custo de manutenção",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute long-run average block replacement cost per period",
-      "Calculate total inspection cost over a finite horizon using floor counts",
-      "Calculate total preventive replacement cost over a finite horizon"
+      "Calcular o custo médio de substituição em bloco por período no longo prazo",
+      "Calcular o custo total de inspeção em um horizonte finito usando contagens floor",
+      "Calcular o custo total de substituição preventiva em um horizonte finito"
     ]
   }
 ]

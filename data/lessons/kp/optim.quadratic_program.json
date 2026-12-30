@@ -1,29 +1,29 @@
 [
   {
-    "label": "The form",
-    "section": "The form",
+    "label": "A forma",
+    "section": "A forma",
     "subgoals": [
-      "Evaluate the objective",
-      "Check convexity",
-      "Write the constraints"
+      "Calcular o valor da função objetivo",
+      "Verificar a convexidade",
+      "Escrever as restrições"
     ]
   },
   {
-    "label": "The KKT system",
-    "section": "The KKT system",
+    "label": "O sistema KKT",
+    "section": "O sistema KKT",
     "subgoals": [
-      "Form the stationarity condition",
-      "Identify active constraints",
-      "Solve a small system"
+      "Formar a condição de estacionariedade",
+      "Identificar as restrições ativas",
+      "Resolver um sistema pequeno"
     ]
   },
   {
-    "label": "Solving it",
-    "section": "Solving it",
+    "label": "Resolvendo",
+    "section": "Como resolver",
     "subgoals": [
-      "Take an active-set step",
-      "Apply a barrier",
-      "Compare methods"
+      "Dar um passo de conjunto ativo",
+      "Aplicar uma barreira",
+      "Comparar métodos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bilinear pairings and weak topology",
-    "section": "Bilinear pairings and weak topology",
+    "label": "Pareamentos bilineares e topologia fraca",
+    "section": "Emparelhamentos bilineares e topologia fraca",
     "subgoals": [
-      "Check nondegeneracy of a bilinear pairing on both sides",
-      "Describe a basic neighborhood in the weak topology sigma(X,Y)",
-      "Compare the pairing on R^n with the l^p-l^q pairing"
+      "Verificar a não degenerescência de um pareamento bilinear em ambos os lados",
+      "Descrever uma vizinhança básica na topologia fraca sigma(X,Y)",
+      "Comparar o pareamento em R^n com o pareamento l^p-l^q"
     ]
   },
   {
-    "label": "Polar sets and the bipolar theorem",
-    "section": "Polar sets and the bipolar theorem",
+    "label": "Conjuntos polares e o teorema bipolar",
+    "section": "Conjuntos polares e o teorema bipolar",
     "subgoals": [
-      "Define the polar of a set in the paired space",
-      "Prove both inclusions of the bipolar theorem",
-      "Check why closure and the origin are needed in the bipolar statement"
+      "Definir o polar de um conjunto no espaço pareado",
+      "Provar ambas as inclusões do teorema bipolar",
+      "Verificar por que o fecho e a origem são necessários no enunciado do teorema bipolar"
     ]
   },
   {
-    "label": "Holder conjugation and pairing bounds",
-    "section": "Holder conjugation and pairing bounds",
+    "label": "Conjugação de Hölder e cotas de pareamento",
+    "section": "Conjugação de Hölder e cotas de emparelhamento",
     "subgoals": [
-      "Compute a dot-product pairing in R^3",
-      "Compute the support function of a box",
-      "Relate the Holder conjugate exponent to the dual pairing"
+      "Calcular um pareamento por produto escalar em R^3",
+      "Calcular a função suporte de um paralelepípedo",
+      "Relacionar o expoente conjugado de Hölder ao pareamento dual"
     ]
   }
 ]

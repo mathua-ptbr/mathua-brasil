@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subproblem value",
-    "section": "Complicating variables",
+    "label": "Valor do subproblema",
+    "section": "Variáveis complicadoras",
     "subgoals": [
-      "Fix the master variables",
-      "Solve the continuous subproblem",
-      "Report its optimal value"
+      "Fixar as variáveis do problema mestre",
+      "Resolver o subproblema contínuo",
+      "Reportar seu valor ótimo"
     ]
   },
   {
-    "label": "Cut intercept",
-    "section": "The cut",
+    "label": "Interseção do corte",
+    "section": "O corte",
     "subgoals": [
-      "Evaluate the dual multipliers",
-      "Subtract the priced terms from the value",
-      "Report the intercept"
+      "Calcular os multiplicadores duais",
+      "Subtrair os termos precificados do valor",
+      "Reportar a interseção"
     ]
   },
   {
     "label": "Gap",
-    "section": "The master sequence",
+    "section": "A sequência do mestre",
     "subgoals": [
-      "Compare the master value with the subproblem value",
-      "Subtract the smaller from the larger",
-      "Report the gap"
+      "Comparar o valor do problema mestre com o valor do subproblema",
+      "Subtrair o menor do maior",
+      "Reportar o gap"
     ]
   }
 ]

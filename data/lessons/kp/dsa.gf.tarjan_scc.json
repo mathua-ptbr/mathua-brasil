@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Tarjan and Kosaraju strongly connected components: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Componentes fortemente conexos de Tarjan e Kosaraju: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Tarjan and Kosaraju strongly connected components",
-      "Identify the variables, constraints and hypotheses in Tarjan and Kosaraju strongly connected components",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para componentes fortemente conexas de Tarjan e Kosaraju",
+      "Identificar as variáveis, restrições e hipóteses em componentes fortemente conexas de Tarjan e Kosaraju",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Tarjan and Kosaraju strongly connected components: core result",
+    "label": "Resultado central",
+    "section": "Componentes fortemente conexos de Tarjan e Kosaraju: resultado central",
     "subgoals": [
-      "Explain the central statement for Tarjan and Kosaraju strongly connected components in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para componentes fortemente conexas de Tarjan e Kosaraju em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Tarjan and Kosaraju strongly connected components: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Componentes fortemente conexos de Tarjan e Kosaraju: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Tarjan and Kosaraju strongly connected components",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para componentes fortemente conexas de Tarjan e Kosaraju",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

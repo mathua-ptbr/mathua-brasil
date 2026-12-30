@@ -1,21 +1,21 @@
-# Semidefinite programs
+# Programas semidefinidos
 
-A semidefinite program optimises a linear function of a symmetric matrix subject to a linear matrix inequality. The cone is the set of positive semidefinite matrices.
+Um programa semidefinido otimiza uma função linear de uma matriz simétrica sujeita a uma desigualdade matricial linear. O cone é o conjunto das matrizes positivas semidefinidas.
 
-## The cone
+## O cone
 
-A symmetric matrix is positive semidefinite when every eigenvalue is nonnegative. The cone is convex, and its interior is the positive definite matrices.
+Uma matriz simétrica é positiva semidefinida quando todo autovalor é não negativo. O cone é convexo, e seu interior é formado pelas matrizes positivas definidas.
 
-## The constraint
+## A restrição
 
-A linear matrix inequality writes a symmetric matrix that depends affinely on the variables as positive semidefinite. It generalises a scalar inequality to a matrix order.
+Uma desigualdade matricial linear escreve uma matriz simétrica que depende afim das variáveis como positiva semidefinida. Ela generaliza uma desigualdade escalar para uma ordem matricial.
 
-## The dual
+## A dual
 
-The dual variable is a positive semidefinite matrix, and the duality gap is the trace of a product of two such matrices. Strong duality holds under a strict feasibility condition.
+A variável dual é uma matriz positiva semidefinida, e a brecha de dualidade é o traço de um produto de duas dessas matrizes. A dualidade forte vale sob uma condição de viabilidade estrita.
 
-To check your understanding, test a diagonal matrix, evaluate an affine matrix and form the dual matrix.
+Para verificar seu entendimento, teste uma matriz diagonal, calcule uma matriz afim e forme a matriz dual.
 
-Semidefinite programming turns eigenvalue conditions into convex constraints.
+A programação semidefinida transforma condições de autovalores em restrições convexas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Action variable",
-    "section": "Action variable",
+    "label": "Variável de ação",
+    "section": "Variável de ação",
     "subgoals": [
-      "Write the action integral",
-      "Relate it to energy and frequency",
-      "Compute it for an oscillator"
+      "Escrever a integral de ação",
+      "Relacioná-la à energia e à frequência",
+      "Calculá-la para um oscilador"
     ]
   },
   {
-    "label": "Slow parameter change",
-    "section": "Slow parameter change",
+    "label": "Mudança lenta de parâmetro",
+    "section": "Variação lenta de parâmetro",
     "subgoals": [
-      "Compare the two time scales",
-      "Estimate the change per period",
-      "Bound the accumulation"
+      "Comparar as duas escalas de tempo",
+      "Estimar a mudança por período",
+      "Limitar a acumulação"
     ]
   },
   {
-    "label": "Consequence",
-    "section": "Consequence",
+    "label": "Consequência",
+    "section": "Consequência",
     "subgoals": [
-      "Hold the action fixed",
-      "Change the frequency",
-      "Read the energy change"
+      "Manter a ação fixa",
+      "Alterar a frequência",
+      "Ler a variação de energia"
     ]
   }
 ]

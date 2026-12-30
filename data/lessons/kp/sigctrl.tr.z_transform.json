@@ -1,29 +1,29 @@
 [
   {
-    "label": "Causal geometric sequences and ROC",
-    "section": "Causal geometric sequences and ROC",
+    "label": "Sequências geométricas causais e ROC",
+    "section": "Sequências geométricas causais e RDC",
     "subgoals": [
-      "Derive Az/(z-r) for a causal geometric sequence",
-      "State the exterior region absolute z greater than absolute r",
-      "Evaluate a geometry transform at an interior point of its ROC"
+      "Deduzir Az/(z-r) para uma sequência geométrica causal",
+      "Enunciar a região exterior módulo de z maior que módulo de r",
+      "Calcular a transformada de uma sequência geométrica em um ponto interior de sua ROC"
     ]
   },
   {
-    "label": "Finite sequences at a point",
-    "section": "Finite sequences at a point",
+    "label": "Sequências finitas em um ponto",
+    "section": "Sequências finitas em um ponto",
     "subgoals": [
-      "Use the finite geometric sum formula for a rectangular sequence",
-      "Handle the removable singularity at z equals one by counting terms",
-      "Evaluate a finite sequence transform at a specified z value"
+      "Usar a fórmula da soma geométrica finita para uma sequência retangular",
+      "Tratar a singularidade removível em z igual a um contando os termos",
+      "Calcular a transformada de uma sequência finita em um valor de z especificado"
     ]
   },
   {
-    "label": "Delay property and finite support",
-    "section": "Delay property and finite support",
+    "label": "Propriedade de atraso e suporte finito",
+    "section": "Propriedade de atraso e suporte finito",
     "subgoals": [
-      "Apply a one-sample or two-sample delay as multiplication by z^{-1} or z^{-2}",
-      "Evaluate a two-impulse delayed transform at a point",
-      "Explain why delays do not alter the absolute summability of finite support"
+      "Aplicar um atraso de uma ou duas amostras como multiplicação por z^{-1} ou z^{-2}",
+      "Calcular a transformada de dois impulsos atrasados em um ponto",
+      "Explicar por que os atrasos não alteram a somabilidade absoluta de suporte finito"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Displacement current density from a changing electric field",
-    "section": "Displacement current density from a changing electric field",
+    "label": "Densidade de corrente de deslocamento a partir de um campo elétrico variável",
+    "section": "Densidade de corrente de deslocamento a partir de um campo elétrico variável",
     "subgoals": [
-      "Compute vacuum displacement current density J_d = epsilon_0 dE/dt",
-      "Evaluate dielectric displacement current density J_d = kappa epsilon_0 dE/dt",
-      "Compare conduction current density to displacement current density via omega epsilon / sigma"
+      "Calcular a densidade de corrente de deslocamento no vácuo J_d = epsilon_0 dE/dt",
+      "Calcular a densidade de corrente de deslocamento em um dielétrico J_d = kappa epsilon_0 dE/dt",
+      "Comparar a densidade de corrente de condução com a densidade de corrente de deslocamento por meio de omega epsilon / sigma"
     ]
   },
   {
-    "label": "Total displacement current inside a charging capacitor",
-    "section": "Total displacement current inside a charging capacitor",
+    "label": "Corrente de deslocamento total no interior de um capacitor em carga",
+    "section": "Corrente de deslocamento total dentro de um capacitor em carga",
     "subgoals": [
-      "Compute total displacement current I_d = epsilon_0 dPhi_E/dt = C dV/dt",
-      "Show that displacement current across a capacitor gap equals wire conduction current",
-      "Verify how displacement current resolves the Ampere-continuity contradiction"
+      "Calcular a corrente de deslocamento total I_d = epsilon_0 dPhi_E/dt = C dV/dt",
+      "Mostrar que a corrente de deslocamento através do espaço entre as placas de um capacitor é igual à corrente de condução no fio",
+      "Verificar como a corrente de deslocamento resolve a contradição entre a lei de Ampère e a continuidade"
     ]
   },
   {
-    "label": "Induced magnetic field inside a circular charging capacitor",
-    "section": "Induced magnetic field inside a circular charging capacitor",
+    "label": "Campo magnético induzido no interior de um capacitor circular em carga",
+    "section": "Campo magnético induzido dentro de um capacitor circular em carga",
     "subgoals": [
-      "Apply the Ampere-Maxwell law to compute B(r) = mu_0 I r / (2 pi R^2) inside a circular gap",
-      "Relate induced B directly to (1/2) mu_0 epsilon_0 r dE/dt",
-      "Verify continuous field matching at the plate edge r = R"
+      "Aplicar a lei de Ampère-Maxwell para calcular B(r) = mu_0 I r / (2 pi R^2) no interior de um espaço circular entre as placas",
+      "Relacionar o campo B induzido diretamente a (1/2) mu_0 epsilon_0 r dE/dt",
+      "Verificar a continuidade do campo na borda da placa r = R"
     ]
   }
 ]

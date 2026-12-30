@@ -1,29 +1,29 @@
 [
   {
-    "label": "Smoothed value",
-    "section": "Why the dual is rough",
+    "label": "Valor suavizado",
+    "section": "Por que o dual é irregular",
     "subgoals": [
-      "Evaluate the rough dual",
-      "Add the smoothing term",
-      "Report the value"
+      "Calcular o dual aproximado",
+      "Adicionar o termo de suavização",
+      "Informar o valor"
     ]
   },
   {
-    "label": "Entropy term",
-    "section": "The smoothing term",
+    "label": "Termo de entropia",
+    "section": "O termo de suavização",
     "subgoals": [
-      "Compute the probabilities",
-      "Take the weighted logarithms",
-      "Multiply by the temperature"
+      "Calcular as probabilidades",
+      "Tomar os logaritmos ponderados",
+      "Multiplicar pela temperatura"
     ]
   },
   {
-    "label": "Error bound",
-    "section": "The temperature",
+    "label": "Cota de erro",
+    "section": "A temperatura",
     "subgoals": [
-      "Compare the smoothed and rough values",
-      "Divide by the smoothing parameter",
-      "Report the bound factor"
+      "Comparar os valores suavizado e aproximado",
+      "Dividir pelo parâmetro de suavização",
+      "Informar o fator da cota"
     ]
   }
 ]

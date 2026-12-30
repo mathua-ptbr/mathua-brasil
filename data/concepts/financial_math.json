@@ -1,7 +1,7 @@
 [
   {
     "id": "finmath.fi.compounding",
-    "label": "Discrete and continuous compounding conventions",
+    "label": "Convenções de capitalização discreta e contínua",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "finmath.fi.pv_cashflows",
-    "label": "Present value, annuities and net present value",
+    "label": "Valor presente, anuidades e valor presente líquido",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "finmath.fi.bond_pricing",
-    "label": "Fixed-rate bond pricing and accrued interest",
+    "label": "Precificação de títulos de taxa fixa e juros acumulados",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "finmath.fi.ytm",
-    "label": "Yield to maturity and internal rate of return",
+    "label": "Yield até o vencimento e taxa interna de retorno",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "finmath.fi.duration",
-    "label": "Macaulay and modified duration",
+    "label": "Duration de Macaulay e modificada",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -92,7 +92,7 @@
   },
   {
     "id": "finmath.fi.convexity_immunization",
-    "label": "Bond convexity and portfolio immunization",
+    "label": "Convexidade de títulos e imunização de carteiras",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -109,7 +109,7 @@
   },
   {
     "id": "finmath.fi.spot_rates",
-    "label": "Zero-coupon yield curve and bootstrapping",
+    "label": "Curva de juros a vista e bootstrapping",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "finmath.fi.forward_rates",
-    "label": "Implied forward rates and no-arbitrage curve",
+    "label": "Taxas a termo implícitas e curva sem arbitragem",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -143,7 +143,7 @@
   },
   {
     "id": "finmath.fi.interest_rate_swaps",
-    "label": "Interest rate swaps and par swap rates",
+    "label": "Swaps de taxa de juros e taxas par de swap",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "finmath.fi.fra_futures",
-    "label": "Forward rate agreements and Eurodollar conventions",
+    "label": "Contratos a termo de taxa e convenções de Eurodólar",
     "domain": "financial_math",
     "subdomain": "finmath.fixed_income",
     "grading_type": "numeric",
@@ -177,7 +177,7 @@
   },
   {
     "id": "finmath.port.return_risk",
-    "label": "Expected return, variance and covariance of portfolios",
+    "label": "Retorno esperado, variância e covariância de carteiras",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -197,7 +197,7 @@
   },
   {
     "id": "finmath.port.mean_variance",
-    "label": "Markowitz mean-variance optimization",
+    "label": "Otimização média-variância de Markowitz",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -216,7 +216,7 @@
   },
   {
     "id": "finmath.port.efficient_frontier",
-    "label": "Efficient frontier and two-fund separation",
+    "label": "Fronteira eficiente e separação em dois fundos",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -233,7 +233,7 @@
   },
   {
     "id": "finmath.port.capm",
-    "label": "Capital asset pricing model and market beta",
+    "label": "Modelo de precificação de ativos de capital e beta de mercado",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -250,7 +250,7 @@
   },
   {
     "id": "finmath.port.sharpe_sortino",
-    "label": "Sharpe ratio, Sortino ratio and information ratio",
+    "label": "Índice de Sharpe, índice de Sortino e índice de informação",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -267,7 +267,7 @@
   },
   {
     "id": "finmath.port.apt_factors",
-    "label": "Arbitrage pricing theory and linear factor models",
+    "label": "Teoria de precificação por arbitragem e modelos de fatores lineares",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -286,7 +286,7 @@
   },
   {
     "id": "finmath.port.utility_risk_aversion",
-    "label": "Expected utility and Arrow-Pratt risk aversion",
+    "label": "Utilidade esperada e aversão ao risco de Arrow-Pratt",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -305,7 +305,7 @@
   },
   {
     "id": "finmath.port.certainty_equivalent",
-    "label": "Certainty equivalents and portfolio choice",
+    "label": "Equivalentes de certeza e escolha de carteira",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -324,7 +324,7 @@
   },
   {
     "id": "finmath.port.kelly_criterion",
-    "label": "Log-optimal growth and the Kelly criterion",
+    "label": "Crescimento log-ótimo e critério de Kelly",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -343,7 +343,7 @@
   },
   {
     "id": "finmath.port.risk_parity",
-    "label": "Diversification, marginal risk contribution and risk parity",
+    "label": "Diversificação, contribuição marginal ao risco e paridade de risco",
     "domain": "financial_math",
     "subdomain": "finmath.portfolio",
     "grading_type": "numeric",
@@ -360,7 +360,7 @@
   },
   {
     "id": "finmath.disc.forwards_futures",
-    "label": "Forwards, futures and cost-of-carry pricing",
+    "label": "Contratos a termo, futuros e precificação pelo custo de carregamento",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -377,7 +377,7 @@
   },
   {
     "id": "finmath.disc.options_payoffs",
-    "label": "Call and put option payoffs and combinations",
+    "label": "Payoffs de opções de compra e de venda e combinações",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -394,7 +394,7 @@
   },
   {
     "id": "finmath.disc.put_call_parity",
-    "label": "Put-call parity and no-arbitrage bounds",
+    "label": "Paridade put-call e limites sem arbitragem",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -411,7 +411,7 @@
   },
   {
     "id": "finmath.disc.one_step_binomial",
-    "label": "One-step binomial replication and no-arbitrage",
+    "label": "Replicação binomial de um passo e ausência de arbitragem",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -430,7 +430,7 @@
   },
   {
     "id": "finmath.disc.risk_neutral",
-    "label": "Risk-neutral probability and martingale pricing",
+    "label": "Probabilidade neutra ao risco e precificação por martingal",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -449,7 +449,7 @@
   },
   {
     "id": "finmath.disc.multi_step_binomial",
-    "label": "Multi-step binomial trees and backward induction",
+    "label": "Árvores binomiais de múltiplos passos e indução retroativa",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -466,7 +466,7 @@
   },
   {
     "id": "finmath.disc.ftap_first",
-    "label": "First Fundamental Theorem of Asset Pricing",
+    "label": "Primeiro Teorema Fundamental da Precificação de Ativos",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -485,7 +485,7 @@
   },
   {
     "id": "finmath.disc.ftap_second",
-    "label": "Market completeness and Second Fundamental Theorem",
+    "label": "Completude de mercado e Segundo Teorema Fundamental",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -502,7 +502,7 @@
   },
   {
     "id": "finmath.disc.american_options",
-    "label": "American options and optimal stopping on trees",
+    "label": "Opções americanas e parada ótima em árvores",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -521,7 +521,7 @@
   },
   {
     "id": "finmath.disc.discrete_dividends",
-    "label": "Discrete dividends and early-exercise boundaries",
+    "label": "Dividendos discretos e fronteiras de exercício antecipado",
     "domain": "financial_math",
     "subdomain": "finmath.discrete_derivatives",
     "grading_type": "numeric",
@@ -538,7 +538,7 @@
   },
   {
     "id": "finmath.bs.gbm",
-    "label": "Geometric Brownian motion and lognormal returns",
+    "label": "Movimento browniano geométrico e retornos lognormais",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -557,7 +557,7 @@
   },
   {
     "id": "finmath.bs.pde_derivation",
-    "label": "Black-Scholes-Merton PDE via delta hedging",
+    "label": "EDP de Black-Scholes-Merton via hedge delta",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -576,7 +576,7 @@
   },
   {
     "id": "finmath.bs.closed_form",
-    "label": "Black-Scholes closed-form pricing formula",
+    "label": "Fórmula de precificação fechada de Black-Scholes",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -595,7 +595,7 @@
   },
   {
     "id": "finmath.bs.girsanov_numeraire",
-    "label": "Girsanov theorem and change of numeraire",
+    "label": "Teorema de Girsanov e mudança de numerário",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -614,7 +614,7 @@
   },
   {
     "id": "finmath.bs.delta_gamma",
-    "label": "Option Greeks: Delta and Gamma",
+    "label": "Gregas de opções: delta e gamma",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -631,7 +631,7 @@
   },
   {
     "id": "finmath.bs.vega_theta_rho",
-    "label": "Option Greeks: Vega, Theta and Rho",
+    "label": "Gregas de opções: vega, theta e rho",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -648,7 +648,7 @@
   },
   {
     "id": "finmath.bs.delta_gamma_hedging",
-    "label": "Dynamic delta and delta-gamma hedging",
+    "label": "Hedge dinâmico delta e delta-gamma",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -665,7 +665,7 @@
   },
   {
     "id": "finmath.bs.implied_volatility",
-    "label": "Implied volatility and the volatility smile",
+    "label": "Volatilidade implícita e sorriso de volatilidade",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -684,7 +684,7 @@
   },
   {
     "id": "finmath.bs.feynman_kac",
-    "label": "Feynman-Kac link between PDEs and expectations",
+    "label": "Relação de Feynman-Kac entre EDPs e esperanças",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -703,7 +703,7 @@
   },
   {
     "id": "finmath.bs.merton_dividends",
-    "label": "Continuous dividends and Garman-Kohlhagen FX options",
+    "label": "Dividendos contínuos e opções de câmbio de Garman-Kohlhagen",
     "domain": "financial_math",
     "subdomain": "finmath.black_scholes",
     "grading_type": "numeric",
@@ -720,7 +720,7 @@
   },
   {
     "id": "finmath.rr.vasicek_cir",
-    "label": "Short-rate models: Vasicek and Cox-Ingersoll-Ross",
+    "label": "Modelos de taxa curta: Vasicek e Cox-Ingersoll-Ross",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -739,7 +739,7 @@
   },
   {
     "id": "finmath.rr.hull_white",
-    "label": "No-arbitrage calibration and Hull-White model",
+    "label": "Calibração sem arbitragem e modelo de Hull-White",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -756,7 +756,7 @@
   },
   {
     "id": "finmath.rr.hjm_framework",
-    "label": "Heath-Jarrow-Morton forward-rate drift condition",
+    "label": "Condição de drift de taxa a termo de Heath-Jarrow-Morton",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -775,7 +775,7 @@
   },
   {
     "id": "finmath.rr.exotics_barrier",
-    "label": "Barrier and lookback path-dependent options",
+    "label": "Opções dependentes da trajetória: barreira e lookback",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -792,7 +792,7 @@
   },
   {
     "id": "finmath.rr.asian_options",
-    "label": "Asian arithmetic and geometric average options",
+    "label": "Opções asiáticas de média aritmética e geométrica",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -809,7 +809,7 @@
   },
   {
     "id": "finmath.rr.local_vol_dupire",
-    "label": "Local volatility and Dupire's equation",
+    "label": "Volatilidade local e equação de Dupire",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -826,7 +826,7 @@
   },
   {
     "id": "finmath.rr.stochastic_vol_heston",
-    "label": "Stochastic volatility and the Heston model",
+    "label": "Volatilidade estocástica e modelo de Heston",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -845,7 +845,7 @@
   },
   {
     "id": "finmath.rr.credit_merton",
-    "label": "Structural credit risk and Merton's default model",
+    "label": "Risco de crédito estrutural e modelo de inadimplência de Merton",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -862,7 +862,7 @@
   },
   {
     "id": "finmath.rr.credit_intensity",
-    "label": "Reduced-form intensity models and credit default swaps",
+    "label": "Modelos de intensidade de forma reduzida e credit default swaps",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",
@@ -881,7 +881,7 @@
   },
   {
     "id": "finmath.rr.monte_carlo_pricing",
-    "label": "Monte Carlo option pricing and variance reduction",
+    "label": "Precificação de opções por Monte Carlo e redução de variância",
     "domain": "financial_math",
     "subdomain": "finmath.rates_risk",
     "grading_type": "numeric",

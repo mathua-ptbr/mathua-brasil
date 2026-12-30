@@ -1,21 +1,21 @@
-# The Second Derivative of a Parametric Curve
+# A Segunda Derivada de uma Curva Paramétrica
 
-**Parametric second derivative:** For a curve $x = x(t)$, $y = y(t)$, the slope is $dy/dx = y'/x'$ and the concavity is
+**Segunda derivada paramétrica:** Para uma curva $x = x(t)$, $y = y(t)$, o coeficiente angular é $dy/dx = y'/x'$ e a concavidade é
 $$ \frac{d^2y}{dx^2} = \frac{x'y'' - y'x''}{(x')^3}. $$
-The denominator is $(x')^3$, not $x'$, because the slope is differentiated with respect to $t$ and then divided by $dx/dt$ once more.
+O denominador é $(x')^3$, e não $x'$, porque o coeficiente angular é derivado em relação a $t$ e depois dividido por $dx/dt$ mais uma vez.
 
-## Differentiate the slope, not the coordinates
+## Derive o coeficiente angular, não as coordenadas
 
-It is tempting to write $y''/x''$, which is wrong: the second derivative is the rate of change of the slope with respect to $x$. Starting from $dy/dx = y'/x'$, differentiate with respect to $t$ by the quotient rule to get $(x'y'' - y'x'')/(x')^2$, then divide by $x'$ to convert the $t$-derivative into an $x$-derivative.
+É tentador escrever $y''/x''$, o que está errado: a segunda derivada é a taxa de variação do coeficiente angular em relação a $x$. Partindo de $dy/dx = y'/x'$, derive em relação a $t$ pela regra do quociente para obter $(x'y'' - y'x'')/(x')^2$, depois divida por $x'$ para converter a derivada em $t$ numa derivada em $x$.
 
-## Worked: a parametric parabola
+## Resolvido: uma parábola paramétrica
 
-1. Take $x = t$, $y = t^2$, so $x' = 1$, $y' = 2t$, $x'' = 0$ and $y'' = 2$.
-2. The formula gives $(1 \cdot 2 - 2t \cdot 0)/1^3 = 2$.
-3. Since $y = x^2$ here, the result matches the ordinary second derivative, as it must.
+1. Tome $x = t$, $y = t^2$, de modo que $x' = 1$, $y' = 2t$, $x'' = 0$ e $y'' = 2$.
+2. A fórmula dá $(1 \cdot 2 - 2t \cdot 0)/1^3 = 2$.
+3. Como aqui $y = x^2$, o resultado coincide com a segunda derivada comum, como deve ser.
 
-At a point with $x' = 2$, $y' = 3$, $x'' = 2$ and $y'' = 6$, the value is $(12 - 6)/8 = 0.75$.
+Num ponto com $x' = 2$, $y' = 3$, $x'' = 2$ e $y'' = 6$, o valor é $(12 - 6)/8 = 0,75$.
 
-## Concavity from the second derivative
+## Concavidade a partir da segunda derivada
 
-A positive second derivative means the curve is concave up with respect to $x$, a negative one concave down, provided $x'$ is nonzero. Where $x' = 0$ the curve has a vertical tangent and the formula does not apply; the concavity must be read from the geometry instead. The sign of the denominator matters too, because $(x')^3$ keeps the sign of $x'$.
+Uma segunda derivada positiva significa que a curva tem concavidade para cima em relação a $x$, e uma negativa, concavidade para baixo, desde que $x'$ seja diferente de zero. Onde $x' = 0$ a curva tem reta tangente vertical e a fórmula não se aplica; a concavidade deve ser lida pela geometria. O sinal do denominador também importa, porque $(x')^3$ conserva o sinal de $x'$.

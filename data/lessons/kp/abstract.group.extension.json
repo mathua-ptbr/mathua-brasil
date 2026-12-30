@@ -1,29 +1,29 @@
 [
   {
-    "label": "Order of an extension",
-    "section": "Order of an extension",
+    "label": "Ordem de uma extensão",
+    "section": "Ordem de uma extensão",
     "subgoals": [
-      "State the relation behind group extensions",
-      "Identify the data in order of an extension",
-      "Carry out the order of an extension step"
+      "Enunciar a relação por trás das extensões de grupos",
+      "Identificar os dados na ordem de uma extensão",
+      "Executar a etapa da ordem de uma extensão"
     ]
   },
   {
-    "label": "The quotient",
-    "section": "The quotient",
+    "label": "O quociente",
+    "section": "O quociente",
     "subgoals": [
-      "State the relation behind group extensions",
-      "Identify the data in the quotient",
-      "Carry out the the quotient step"
+      "Enunciar a relação por trás das extensões de grupos",
+      "Identificar os dados no quociente",
+      "Executar a etapa do quociente"
     ]
   },
   {
-    "label": "The splitting condition",
-    "section": "The splitting condition",
+    "label": "A condição de cisão",
+    "section": "A condição de cisão",
     "subgoals": [
-      "State the relation behind group extensions",
-      "Identify the data in the splitting condition",
-      "Carry out the the splitting condition step"
+      "Enunciar a relação por trás das extensões de grupos",
+      "Identificar os dados na condição de cisão",
+      "Executar a etapa da condição de cisão"
     ]
   }
 ]

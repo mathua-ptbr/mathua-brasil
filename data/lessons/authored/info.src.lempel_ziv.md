@@ -1,39 +1,39 @@
-# Dictionary parsing and Lempel-Ziv compression
+# Análise de dicionário e compressão de Lempel-Ziv
 
-Lempel-Ziv coding parses a source string into phrases and stores each phrase by referring to an earlier phrase plus one new symbol. It is a universal scheme that adapts to the empirical structure of the input without knowing the source distribution in advance.
+A codificação de Lempel-Ziv analisa uma cadeia de origem em frases e armazena cada frase referindo-se a uma frase anterior mais um novo símbolo. É um esquema universal que se adapta à estrutura empírica da entrada sem conhecer previamente a distribuição da fonte.
 
-## Dictionary parsing and LZ78 phrases
+## Análise de dicionário e frases de LZ78
 
-LZ78 builds a dictionary containing the empty phrase. Scanning left to right, it extends the current phrase until adding the next symbol produces a string not yet in the dictionary. That new string becomes a dictionary entry and a phrase, encoded as the pointer to its prefix and the new symbol. Parsing then restarts after that symbol. Each phrase is new and the dictionary grows by one entry per phrase, so after $m$ phrases there are $m+1$ entries including the empty phrase.
+O LZ78 constrói um dicionário que contém a frase vazia. Percorrendo da esquerda para a direita, ele estende a frase atual até que acrescentar o próximo símbolo produza uma cadeia que ainda não está no dicionário. Essa nova cadeia torna-se uma entrada do dicionário e uma frase, codificada como o ponteiro para o seu prefixo e o novo símbolo. A análise então recomeça após esse símbolo. Cada frase é nova e o dicionário cresce em uma entrada por frase, de modo que, após $m$ frases, há $m+1$ entradas, incluindo a frase vazia.
 
-## Compression bounds for universal parsing
+## Limites de compressão para análise universal
 
-The number of phrases $c(s)$ in a string of length $n$ over an alphabet of size $k$ satisfies $c(s)\le n/(1-\epsilon)\log_k n$ for large $n$ and suitable small $\epsilon$ by a phrase-counting argument: if there are $c$ phrases their total length is at most the sum of the lengths needed to distinguish them in the dictionary. For a stationary ergodic source the compressed length per symbol converges to the entropy rate $H(\mathcal X)$ because the dictionary eventually contains essentially all high-probability phrases. The convergence is slow but requires no model of the source.
+O número de frases $c(s)$ em uma cadeia de comprimento $n$ sobre um alfabeto de tamanho $k$ satisfaz $c(s)\le n/(1-\epsilon)\log_k n$ para $n$ grande e um $\epsilon$ pequeno adequado, por um argumento de contagem de frases: se há $c$ frases, seu comprimento total é no máximo a soma dos comprimentos necessários para distingui-las no dicionário. Para uma fonte estacionária ergódica, o comprimento comprimido por símbolo converge para a taxa de entropia $H(\mathcal X)$, porque o dicionário acaba contendo essencialmente todas as frases de alta probabilidade. A convergência é lenta, mas não exige nenhum modelo da fonte.
 
-## Dictionary capacity and pointer coding
+## Capacidade do dicionário e codificação de ponteiros
 
-The number of distinct nonempty binary strings of length at most $L$ is
+O número de cadeias binárias não vazias distintas de comprimento no máximo $L$ é
 $$\sum_{m=1}^{L}2^m=2^{L+1}-2.$$
-If the dictionary currently holds $D$ phrases, a pointer must select among $D+1$ options including the empty phrase, requiring $\lceil\log_2(D+1)\rceil$ bits. Each phrase also transmits the new symbol using $\lceil\log_2 k\rceil$ bits for a $k$-ary alphabet. Thus phrase cost grows logarithmically with dictionary size while each phrase covers an increasing number of source symbols.
+Se o dicionário contém atualmente $D$ frases, um ponteiro deve selecionar entre $D+1$ opções, incluindo a frase vazia, o que exige $\lceil\log_2(D+1)\rceil$ bits. Cada frase também transmite o novo símbolo usando $\lceil\log_2 k\rceil$ bits para um alfabeto de tamanho $k$. Assim, o custo por frase cresce logaritmicamente com o tamanho do dicionário, enquanto cada frase cobre um número crescente de símbolos da fonte.
 
-## Derivation
+## Dedução
 
-LZ78 adds one new dictionary entry per phrase, so after $c$ phrases the dictionary has $c+1$ entries including the empty phrase. Distinguishing $c$ phrases whose total length is $n$ through their dictionary prefixes gives the phrase-count bound $c(s)\le n/(1-\epsilon)\log_k n$ for large $n$. The number of distinct nonempty binary strings of length at most $L$ is
+O LZ78 acrescenta uma nova entrada ao dicionário por frase, de modo que, após $c$ frases, o dicionário tem $c+1$ entradas, incluindo a frase vazia. Distinguir $c$ frases cujo comprimento total é $n$ por meio de seus prefixos no dicionário fornece o limite de contagem de frases $c(s)\le n/(1-\epsilon)\log_k n$ para $n$ grande. O número de cadeias binárias não vazias distintas de comprimento no máximo $L$ é
 $$\sum_{m=1}^L 2^m=2^{L+1}-2,$$
-so a pointer into $D+1$ dictionary options costs $\lceil\log_2(D+1)\rceil$ bits, and the new symbol costs $\lceil\log_2 k\rceil$ bits over a $k$-ary alphabet.
+de modo que um ponteiro para $D+1$ opções do dicionário custa $\lceil\log_2(D+1)\rceil$ bits, e o novo símbolo custa $\lceil\log_2 k\rceil$ bits sobre um alfabeto de tamanho $k$.
 
-## Worked example
+## Exemplo resolvido
 
-Parse the binary string 010011 with LZ78. Reading left to right, the first new phrase is 0, then 1, then 00 because 0 is in the dictionary and 00 is new, then 11 because 1 is known and 11 is new. The parsing produces four phrases and the dictionary after parsing has five entries including the empty string. A dictionary of $D=10$ phrases requires $\lceil\log_2 11\rceil=4$ pointer bits. A complete binary dictionary containing all nonempty strings of length at most 4 has $2^5-2=30$ entries.
+Analise a cadeia binária 010011 com o LZ78. Lendo da esquerda para a direita, a primeira frase nova é 0, depois 1, depois 00, porque 0 está no dicionário e 00 é nova, e depois 11, porque 1 é conhecido e 11 é nova. A análise produz quatro frases e o dicionário após a análise tem cinco entradas, incluindo a cadeia vazia. Um dicionário de $D=10$ frases exige $\lceil\log_2 11\rceil=4$ bits de ponteiro. Um dicionário binário completo contendo todas as cadeias não vazias de comprimento no máximo 4 tem $2^5-2=30$ entradas.
 
-## Counterexample
+## Contraexemplo
 
-Lempel-Ziv compression can expand very short strings. The string 01 parses into two phrases of length one, and each LZ78 phrase requires a pointer plus a symbol bit, so the encoded representation uses more than the two raw bits of the input. Optimality is asymptotic over long strings and valid sources; it does not guarantee that every individual short message shrinks.
+A compressão de Lempel-Ziv pode expandir cadeias muito curtas. A cadeia 01 é analisada em duas frases de comprimento um, e cada frase de LZ78 exige um ponteiro mais um bit de símbolo, de modo que a representação codificada usa mais do que os dois bits brutos da entrada. A otimalidade é assintótica para cadeias longas e fontes válidas; ela não garante que toda mensagem curta individual diminua.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to omit the empty phrase when computing pointer width, using $\lceil\log_2 D\rceil$ instead of $\lceil\log_2(D+1)\rceil$. Another error is to believe that LZ78 needs the source distribution or that its phrases are all single symbols; phrases reuse earlier dictionary entries and grow over time.
+Um erro comum é omitir a frase vazia ao calcular a largura do ponteiro, usando $\lceil\log_2 D\rceil$ em vez de $\lceil\log_2(D+1)\rceil$. Outro erro é acreditar que o LZ78 precisa da distribuição da fonte ou que suas frases são todas símbolos únicos; as frases reutilizam entradas anteriores do dicionário e crescem com o tempo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on entropy rate and arithmetic coding and leads to universal source coding and minimax redundancy.
+Esta aula se apoia na taxa de entropia e na codificação aritmética e conduz à codificação universal de fonte e à redundância minimax.

@@ -1,49 +1,49 @@
-# Potential games and congestion equilibria
+# Jogos de potencial e equilíbrios de congestionamento
 
-Congestion games model crowds choosing shared resources where each user's cost depends on how many users share the resource. They admit an exact potential function whose change under a unilateral move equals the mover's change in cost. Because every improvement move increases the finite potential, congestion games always have pure Nash equilibria and better-response dynamics converge.
+Os jogos de congestionamento modelam multidões escolhendo recursos compartilhados, em que o custo de cada usuário depende de quantos usuários compartilham o recurso. Eles admitem uma função potencial exata cuja variação sob um movimento unilateral é igual à variação de custo de quem se move. Como todo movimento de melhoria aumenta o potencial finito, os jogos de congestionamento sempre têm equilíbrios de Nash puros e a dinâmica de melhor resposta converge.
 
-## Exact potential and unilateral deviations
+## Potencial exato e desvios unilaterais
 
-In a congestion game with resource latency functions $c_r(k)$, Rosenthal's exact potential is
+Em um jogo de congestionamento com funções de latência de recurso $c_r(k)$, o potencial exato de Rosenthal é
 $$\Phi(s)=\sum_{r}\sum_{m=1}^{k_r(s)}c_r(m),$$
-where $k_r(s)$ is the number of users of resource $r$ in profile $s$. A player currently on resource $r$ with $k$ users who moves to resource $r'$ with $j$ users changes cost by $c_{r'}(j+1)-c_r(k)$. For linear latency $c_r(m)=a_r m$ the change is $a_{r'}(j+1)-a_r k$, which equals the change in $\Phi$. For example with $a=4$, $k=3$ and $j=1$, moving changes cost by $4(2)-4(3)=-4$.
+em que $k_r(s)$ é o número de usuários do recurso $r$ no perfil $s$. Um jogador atualmente no recurso $r$ com $k$ usuários que se move para o recurso $r'$ com $j$ usuários altera seu custo em $c_{r'}(j+1)-c_r(k)$. Para latência linear $c_r(m)=a_r m$, a variação é $a_{r'}(j+1)-a_r k$, que é igual à variação de $\Phi$. Por exemplo, com $a=4$, $k=3$ e $j=1$, o movimento altera o custo em $4(2)-4(3)=-4$.
 
-## Congestion equilibria and social cost
+## Equilíbrios de congestionamento e custo social
 
-On a resource with latency $a m$ used by $k$ players, each player pays $ak$ and the total social cost is $k\cdot ak=ak^2$. With two resources the total latency cost is
+Em um recurso com latência $a m$ usado por $k$ jogadores, cada jogador paga $ak$ e o custo social total é $k\cdot ak=ak^2$. Com dois recursos, o custo total de latência é
 $$\text{SC}=a k_1^2+b k_2^2.$$
-For example if resource 1 has $k_1=2$ users with slope 3 and resource 2 has $k_2=4$ users with slope 1, total cost is $3(2^2)+1(4^2)=12+16=28$. A pure Nash equilibrium of the congestion game is a profile in which no player can lower its own cost by unilaterally changing resources.
+Por exemplo, se o recurso 1 tem $k_1=2$ usuários com inclinação 3 e o recurso 2 tem $k_2=4$ usuários com inclinação 1, o custo total é $3(2^2)+1(4^2)=12+16=28$. Um equilíbrio de Nash puro do jogo de congestionamento é um perfil no qual nenhum jogador pode reduzir seu próprio custo mudando unilateralmente de recurso.
 
-## Rosenthal's potential value
+## Valor do potencial de Rosenthal
 
-For linear latencies $c_r(m)=a_r m$, Rosenthal's potential sums the integer latency increments:
+Para latências lineares $c_r(m)=a_r m$, o potencial de Rosenthal soma os incrementos inteiros de latência:
 $$\Phi(k_1,k_2)=a\sum_{m=1}^{k_1}m+b\sum_{m=1}^{k_2}m=\frac{a k_1(k_1+1)}2+\frac{b k_2(k_2+1)}2.$$
-For $a=2$, $k_1=3$, $b=5$, $k_2=2$, the value is $2(3)(4)/2+5(2)(3)/2=12+15=27$. The potential is not the same as social cost; it accumulates marginal costs and is designed so that unilateral moves align with potential differences.
+Para $a=2$, $k_1=3$, $b=5$, $k_2=2$, o valor é $2(3)(4)/2+5(2)(3)/2=12+15=27$. O potencial não é o mesmo que o custo social; ele acumula custos marginais e é construído de modo que movimentos unilaterais correspondam a diferenças de potencial.
 
-## Definition
+## Definição
 
-A congestion game has a finite set of players $N$, a finite set of resources $R$ and nondecreasing latency functions $c_r\colon\{0,1,\dots,|N|\}\to\mathbb{R}$ for each $r\in R$. Strategy $s_i\subseteq R$ is a subset of resources chosen by player $i$, and the cost of player $i$ is
+Um jogo de congestionamento tem um conjunto finito de jogadores $N$, um conjunto finito de recursos $R$ e funções de latência não decrescentes $c_r\colon\{0,1,\dots,|N|\}\to\mathbb{R}$ para cada $r\in R$. A estratégia $s_i\subseteq R$ é um subconjunto de recursos escolhido pelo jogador $i$, e o custo do jogador $i$ é
 $$u_i^{\text{cost}}(s)=\sum_{r\in s_i}c_r(k_r(s)),\qquad k_r(s)=\#\{j\in N:r\in s_j\}.$$
-A potential function $\Phi\colon\prod_i S_i\to\mathbb{R}$ is exact if for every unilateral move from $s$ to $s'$ changing only player $i$'s strategy, $\Phi(s')-\Phi(s)=u_i^{\text{cost}}(s')-u_i^{\text{cost}}(s)$.
+Uma função potencial $\Phi\colon\prod_i S_i\to\mathbb{R}$ é exata se, para todo movimento unilateral de $s$ para $s'$ alterando apenas a estratégia do jogador $i$, $\Phi(s')-\Phi(s)=u_i^{\text{cost}}(s')-u_i^{\text{cost}}(s)$.
 
-## Derivation
+## Dedução
 
-Consider moving a player from resource $r$ with $k$ users to resource $r'$ with $j$ users. Let $s$ be before the move and $s'$ after. In $\Phi$, the sum on resource $r$ loses its $k$-th term $c_r(k)$ and the sum on $r'$ gains its $(j+1)$-th term $c_{r'}(j+1)$; all other resources are unchanged. Hence
+Considere mover um jogador do recurso $r$ com $k$ usuários para o recurso $r'$ com $j$ usuários. Seja $s$ o perfil antes do movimento e $s'$ depois. Em $\Phi$, a soma sobre o recurso $r$ perde seu $k$-ésimo termo $c_r(k)$ e a soma sobre $r'$ ganha seu $(j+1)$-ésimo termo $c_{r'}(j+1)$; todos os outros recursos permanecem inalterados. Portanto,
 $$\Phi(s')-\Phi(s)=c_{r'}(j+1)-c_r(k)=u_i^{\text{cost}}(s')-u_i^{\text{cost}}(s).$$
-For linear latencies $c_r(m)=a_r m$ this gives the closed form $\Phi=\sum_r a_r k_r(k_r+1)/2$ and the move change $a_{r'}(j+1)-a_r k$.
+Para latências lineares $c_r(m)=a_r m$, isso dá a forma fechada $\Phi=\sum_r a_r k_r(k_r+1)/2$ e a variação do movimento $a_{r'}(j+1)-a_r k$.
 
-## Worked example
+## Exemplo resolvido
 
-Two resources have latencies $4m$ and $m$, meaning $a=4$ and $b=1$. Suppose resource 1 currently has $k_1=3$ users and resource 2 has $k_2=1$ user. A player on resource 1 pays $4(3)=12$ and considers moving to resource 2, where joining makes 2 users and the cost becomes $1(2)=2$, a change of $2-12=-10$. The total social cost before the move is $4(9)+1(1)=37$; the potential is $4(3)(4)/2+1(1)(2)/2=24+1=25$. After the move the social cost becomes $4(2^2)+1(2^2)=16+4=20$ and the potential becomes $4(2)(3)/2+1(2)(3)/2=12+3=15$, a potential decrease of 10 that matches the mover's cost decrease.
+Dois recursos têm latências $4m$ e $m$, ou seja, $a=4$ e $b=1$. Suponha que o recurso 1 tenha atualmente $k_1=3$ usuários e o recurso 2 tenha $k_2=1$ usuário. Um jogador no recurso 1 paga $4(3)=12$ e considera mudar para o recurso 2, onde entrar faz com que haja 2 usuários e o custo passa a ser $1(2)=2$, uma variação de $2-12=-10$. O custo social total antes do movimento é $4(9)+1(1)=37$; o potencial é $4(3)(4)/2+1(1)(2)/2=24+1=25$. Após o movimento, o custo social passa a ser $4(2^2)+1(2^2)=16+4=20$ e o potencial passa a ser $4(2)(3)/2+1(2)(3)/2=12+3=15$, uma redução de potencial de 10 que corresponde à redução de custo de quem se move.
 
-## Counterexample
+## Contraexemplo
 
-Not every game has an exact potential. In a two-player matching-pennies game the payoff differences around the four possible unilateral moves form a cycle: moving right then down increases payoff while moving down then right decreases it, so no scalar function can reproduce all changes. Congestion games avoid this because each resource's contribution depends only on the number of users and marginal costs are symmetric across users.
+Nem todo jogo tem um potencial exato. Em um jogo de par-ou-ímpar com dois jogadores, as diferenças de pagamento em torno dos quatro movimentos unilaterais possíveis formam um ciclo: mover para a direita e depois para baixo aumenta o pagamento, enquanto mover para baixo e depois para a direita o diminui, de modo que nenhuma função escalar pode reproduzir todas as variações. Os jogos de congestionamento evitam isso porque a contribuição de cada recurso depende apenas do número de usuários e os custos marginais são simétricos entre os usuários.
 
-### Common mistake
+### Erro comum
 
-Students sometimes evaluate social cost by summing only the marginal cost of the last user instead of every user's latency, or treat the potential as equal to social cost. Social cost is $a k^2$ on one linear resource while the potential is $a k(k+1)/2$; they coincide only for $k=1$.
+Os estudantes às vezes calculam o custo social somando apenas o custo marginal do último usuário em vez da latência de cada usuário, ou tratam o potencial como igual ao custo social. O custo social é $a k^2$ em um recurso linear, enquanto o potencial é $a k(k+1)/2$; eles coincidem apenas para $k=1$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Pure-strategy Nash equilibrium.
+Esta aula se baseia em Equilíbrio de Nash em estratégias puras.

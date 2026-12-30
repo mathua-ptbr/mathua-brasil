@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differential form",
-    "section": "The differential form",
+    "label": "Forma diferencial",
+    "section": "A forma diferencial",
     "subgoals": [
-      "Integrate backward",
-      "Start from the terminal weight",
-      "Preserve semidefiniteness"
+      "Integrar de trás para frente",
+      "Partir do peso terminal",
+      "Preservar a semidefinitude"
     ]
   },
   {
-    "label": "Algebraic form",
-    "section": "The algebraic form",
+    "label": "Forma algébrica",
+    "section": "A forma algébrica",
     "subgoals": [
-      "Set the derivative to zero",
-      "Select the stabilising root",
-      "Rely on detectability"
+      "Igualar a derivada a zero",
+      "Selecionar a raiz estabilizante",
+      "Contar com a detectabilidade"
     ]
   },
   {
-    "label": "Solving it",
-    "section": "Solving it",
+    "label": "Resolvendo-a",
+    "section": "Resolvendo-a",
     "subgoals": [
-      "Iterate to convergence",
-      "Use a Hamiltonian Schur form",
-      "Prefer the stable eigensolver"
+      "Iterar até a convergência",
+      "Usar uma forma de Schur hamiltoniana",
+      "Preferir o autossolver estável"
     ]
   }
 ]

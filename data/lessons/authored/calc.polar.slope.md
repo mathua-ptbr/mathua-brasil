@@ -1,23 +1,23 @@
-# The slope of a polar curve
+# A inclinação de uma curva polar
 
-## The derivative in polar form
+## A derivada na forma polar
 
-A polar curve has \(x = r\cos\theta\) and \(y = r\sin\theta\) with \(r\) a function of the angle, so it is a parametrised curve in disguise. Differentiating both and dividing gives
+Uma curva polar tem \(x = r\cos\theta\) e \(y = r\sin\theta\) com \(r\) uma função do ângulo, de modo que é uma curva parametrizada disfarçada. Derivando ambas e dividindo, obtém-se
 
 \[
 \frac{dy}{dx} = \frac{r'\sin\theta + r\cos\theta}{r'\cos\theta - r\sin\theta}.
 \]
 
-The formula is not worth memorising as a formula: it is worth recognising that the curve is parametrised and that the derivatives are the two in the quotient.
+Não vale a pena memorizar a fórmula como fórmula: vale a pena reconhecer que a curva é parametrizada e que as derivadas são as duas do quociente.
 
-## Where it simplifies
+## Onde ela se simplifica
 
-For a circle the radius is constant, so \(r' = 0\) and the slope reduces to \(-\cot\theta\), which is the tangent to a circle at the point angle \(\theta\) measures. That special case is a good check on the general formula, since the geometry of a circle is known independently.
+Para uma circunferência o raio é constante, então \(r' = 0\) e a inclinação se reduz a \(-\cot\theta\), que é a reta tangente a uma circunferência no ponto que o ângulo \(\theta\) mede. Esse caso especial é uma boa verificação da fórmula geral, já que a geometria de uma circunferência é conhecida de forma independente.
 
-At a point where the denominator vanishes the ratio is undefined, which corresponds to a vertical tangent: the same failure the parametric form has, and the honest answer there.
+Em um ponto onde o denominador se anula, a razão é indefinida, o que corresponde a uma reta tangente vertical: a mesma falha que a forma paramétrica apresenta, e a resposta honesta nesse caso.
 
-## Checking against the geometry
+## Verificando com a geometria
 
-Every polar derivative can be checked by drawing the point and asking which way the curve is heading. A slope of \(-1\) at 45 degrees says the tangent runs down and to the right, which is what a circle's tangent does at that point.
+Toda derivada polar pode ser verificada desenhando o ponto e perguntando para onde a curva está indo. Uma inclinação de \(-1\) a 45 graus diz que a reta tangente desce e vai para a direita, que é o que a reta tangente de uma circunferência faz nesse ponto.
 
-That check is worth doing because the two terms in the quotient are easy to transpose, and the drawing catches the error in a second.
+Vale a pena fazer essa verificação porque os dois termos do quociente são fáceis de transpor, e o desenho detecta o erro em um segundo.

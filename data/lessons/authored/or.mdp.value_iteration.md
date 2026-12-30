@@ -1,60 +1,60 @@
-# Value iteration and contraction error bounds
+# Iteração de valor e cotas de erro por contração
 
-Value iteration computes the optimal value function of a discounted Markov decision process by repeatedly applying the Bellman optimality operator. Because the operator is a contraction in the supremum norm with modulus $\beta$, each iteration geometrically shrinks the error by factor $\beta$ in the fixed-point sense. Contraction bounds quantify how many iterations are needed to guarantee a target accuracy without knowing the optimal value.
+A iteração de valor calcula a função de valor ótima de um processo de decisão de Markov com desconto aplicando repetidamente o operador de otimalidade de Bellman. Como o operador é uma contração na norma do supremo com módulo $\beta$, cada iteração reduz geometricamente o erro por um fator $\beta$ no sentido do ponto fixo. As cotas de contração quantificam quantas iterações são necessárias para garantir uma precisão desejada sem conhecer o valor ótimo.
 
-## Definition and notation
+## Definição e notação
 
-Let $T$ be the Bellman optimality operator for a discounted MDP with discount factor $\beta \in [0,1)$. Value iteration starts from a bounded initial value function $V_0$ and defines
+Seja $T$ o operador de otimalidade de Bellman para um MDP com desconto e fator de desconto $\beta \in [0,1)$. A iteração de valor parte de uma função de valor inicial limitada $V_0$ e define
 $$V_{k+1} = T V_k, \qquad k = 0,1,2,\dots$$
-If $d = \|V_0 - V^*\|_\infty$ is the unknown initial sup-norm error, then after $k$ iterations
+Se $d = \|V_0 - V^*\|_\infty$ é o erro inicial desconhecido na norma do supremo, então após $k$ iterações
 $$\|V_k - V^*\|_\infty \le \beta^k \|V_0 - V^*\|_\infty = \beta^k d.$$
-If instead the initial Bellman residual is known, $\delta = \|T V_0 - V_0\|_\infty$, then
+Se, em vez disso, o resíduo inicial de Bellman for conhecido, $\delta = \|T V_0 - V_0\|_\infty$, então
 $$\|V_k - V^*\|_\infty \le \frac{\beta^k}{1-\beta}\delta.$$
-For any two value functions $U$ and $W$, $\|TU - TW\|_\infty \le \beta \|U - W\|_\infty$.
+Para quaisquer duas funções de valor $U$ e $W$, $\|TU - TW\|_\infty \le \beta \|U - W\|_\infty$.
 
-To guarantee error at most $\epsilon > 0$ using the residual bound, it suffices to choose the smallest integer $k$ satisfying
+Para garantir erro de no máximo $\epsilon > 0$ usando a cota do resíduo, basta escolher o menor inteiro $k$ que satisfaça
 $$\frac{\beta^k}{1-\beta}\delta \le \epsilon, \qquad k \ge \frac{\ln(\epsilon(1-\beta)/\delta)}{\ln \beta},$$
-with a ceiling because $k$ is an integer and $\ln \beta < 0$ reverses the inequality carefully.
+com arredondamento para cima, pois $k$ é inteiro e $\ln \beta < 0$ inverte o sentido da desigualdade com cuidado.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The bounds assume a discounted MDP with finite states and actions, bounded rewards and $0 \le \beta < 1$. They assume exact Bellman backups without approximation. The residual bound requires knowing $\delta = \|TV_0 - V_0\|_\infty$, which can be computed from $V_0$; the direct bound using $d$ requires knowing $V^*$ or an upper bound on it.
+As cotas pressupõem um MDP com desconto, com estados e ações finitos, recompensas limitadas e $0 \le \beta < 1$. Pressupõem também retropropagações de Bellman exatas, sem aproximação. A cota do resíduo exige conhecer $\delta = \|TV_0 - V_0\|_\infty$, que pode ser calculado a partir de $V_0$; a cota direta usando $d$ exige conhecer $V^*$ ou uma cota superior para ele.
 
-The contraction inequality follows from the max inequality and the triangle inequality on probability mixtures:
+A desigualdade de contração decorre da desigualdade do máximo e da desigualdade triangular aplicadas a misturas de probabilidades:
 $$\|TU - TW\|_\infty = \max_s \left|\max_a [r(s,a)+\beta \sum P U] - \max_a [r(s,a)+\beta \sum P W]\right| \le \beta \max_s |U(s)-W(s)|.$$
-By induction, $\|V_k - V^*\|_\infty = \|T^k V_0 - T^k V^*\|_\infty \le \beta^k \|V_0 - V^*\|_\infty$.
+Por indução, $\|V_k - V^*\|_\infty = \|T^k V_0 - T^k V^*\|_\infty \le \beta^k \|V_0 - V^*\|_\infty$.
 
-To derive the residual bound, write $V_0 - V^* = (V_0 - TV_0) + (TV_0 - TV^*) = (V_0 - TV_0) + T(V_0 - V^*)$ because $TV^* = V^*$. Taking sup norms gives
+Para deduzir a cota do resíduo, escreva $V_0 - V^* = (V_0 - TV_0) + (TV_0 - TV^*) = (V_0 - TV_0) + T(V_0 - V^*)$ porque $TV^* = V^*$. Tomando normas do supremo, obtém-se
 $$\|V_0 - V^*\|_\infty \le \delta + \beta \|V_0 - V^*\|_\infty,$$
-hence $\|V_0 - V^*\|_\infty \le \delta/(1-\beta)$. Applying the $\beta^k$ contraction bound then yields $\|V_k - V^*\|_\infty \le \beta^k \delta/(1-\beta)$. Taking logarithms of $\beta^k \delta/(1-\beta) \le \epsilon$ gives the iteration count formula; since $\ln \beta < 0$, the inequality direction flips when dividing and the smallest valid integer is the ceiling of the resulting ratio.
+logo $\|V_0 - V^*\|_\infty \le \delta/(1-\beta)$. Aplicando então a cota de contração $\beta^k$, obtém-se $\|V_k - V^*\|_\infty \le \beta^k \delta/(1-\beta)$. Tomando logaritmos de $\beta^k \delta/(1-\beta) \le \epsilon$, chega-se à fórmula do número de iterações; como $\ln \beta < 0$, o sentido da desigualdade se inverte ao dividir, e o menor inteiro válido é o teto da razão resultante.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Initialize $V_0$, compute residual $\delta = \|TV_0 - V_0\|_\infty$ and choose a stopping tolerance $\epsilon$. Compute required iterations from the logarithmic bound or iterate and monitor the contraction bound $\beta^k \delta/(1-\beta)$. At each step form $V_{k+1}(s) = \max_a [r(s,a) + \beta \sum_{s'}P(s'|s,a)V_k(s')]$ for every state using old values simultaneously. Stop when the certified bound is at most $\epsilon$ and extract a greedy policy from $V_k$.
+Inicialize $V_0$, calcule o resíduo $\delta = \|TV_0 - V_0\|_\infty$ e escolha uma tolerância de parada $\epsilon$. Calcule o número de iterações necessário a partir da cota logarítmica ou itere e monitore a cota de contração $\beta^k \delta/(1-\beta)$. A cada passo, forme $V_{k+1}(s) = \max_a [r(s,a) + \beta \sum_{s'}P(s'|s,a)V_k(s')]$ para cada estado, usando simultaneamente os valores antigos. Pare quando a cota certificada for no máximo $\epsilon$ e extraia uma política gulosa a partir de $V_k$.
 
-Worked example. Suppose discount factor is $\beta = 0.8$, initial residual is $\delta = 10$ and $k = 5$ iterations have been completed. The certified error bound is
+Exemplo resolvido. Suponha que o fator de desconto seja $\beta = 0.8$, o resíduo inicial seja $\delta = 10$ e $k = 5$ iterações tenham sido concluídas. A cota de erro certificada é
 $$\frac{\beta^k}{1-\beta}\delta = \frac{0.8^5}{0.2} \times 10 = \frac{0.32768}{0.2} \times 10 = 16.3840.$$
 
-If two initial value functions differ by at most $D = 50$, after $k = 3$ Bellman applications with $\beta = 0.8$, their difference is at most
+Se duas funções de valor iniciais diferem em no máximo $D = 50$, após $k = 3$ aplicações de Bellman com $\beta = 0.8$, a diferença entre elas é no máximo
 $$\beta^3 D = 0.512 \times 50 = 25.6000.$$
 
-For an iteration count, let $\delta = 10$, $\beta = 0.8$ and target $\epsilon = 0.001$. Then
+Para o número de iterações, sejam $\delta = 10$, $\beta = 0.8$ e alvo $\epsilon = 0.001$. Então
 $$\frac{\epsilon(1-\beta)}{\delta} = \frac{0.001 \times 0.2}{10} = 0.00002,$$
-and
+e
 $$k = \left\lceil \frac{\ln(0.00002)}{\ln(0.8)} \right\rceil = \left\lceil \frac{-10.8198}{-0.2231} \right\rceil = \lceil 48.49 \rceil = 49.$$
 
-## Counterexample
+## Contraexemplo
 
-The contraction error bound is invalid if $\beta \ge 1$ or if rewards are unbounded without a growth condition. With $\beta = 1$, $\|TU-TW\|_\infty \le \|U-W\|_\infty$ is only nonexpansive, not a contraction and value iteration need not converge to a unique fixed point. With $\beta > 1$ on a growing reward, values may diverge.
+A cota de erro por contração é inválida se $\beta \ge 1$ ou se as recompensas forem ilimitadas sem uma condição de crescimento. Com $\beta = 1$, $\|TU-TW\|_\infty \le \|U-W\|_\infty$ é apenas não expansiva, não uma contração, e a iteração de valor pode não convergir para um ponto fixo único. Com $\beta > 1$ sobre uma recompensa crescente, os valores podem divergir.
 
-A subtler counterexample is using the difference between successive iterates $\|V_{k+1}-V_k\|_\infty$ as if it equaled the true error. That difference equals about $(1-\beta)$ times the remaining error in the worst case, so stopping when successive difference is below $\epsilon$ can leave true error as large as $\epsilon/(1-\beta)$. Near $\beta = 0.99$, true error can be a hundred times larger than the stopping change. The residual bound must divide by $1-\beta$ to be conservative.
+Um contraexemplo mais sutil é usar a diferença entre iteradas sucessivas $\|V_{k+1}-V_k\|_\infty$ como se ela fosse igual ao erro verdadeiro. Essa diferença equivale a cerca de $(1-\beta)$ vezes o erro restante no pior caso, de modo que parar quando a diferença entre iteradas sucessivas fica abaixo de $\epsilon$ pode deixar o erro verdadeiro tão grande quanto $\epsilon/(1-\beta)$. Perto de $\beta = 0.99$, o erro verdadeiro pode ser cem vezes maior que a variação usada como critério de parada. A cota do resíduo deve dividir por $1-\beta$ para ser conservadora.
 
-## Common mistakes
+## Erros comuns
 
-A frequent error forgets the $(1-\beta)$ denominator in the residual bound and reports $\beta^k \delta$ as the error bound. Another mistake rounds the logarithmic iteration count down instead of taking the ceiling, stopping one iteration early. Since $\ln \beta$ is negative, algebra with inequality signs must be handled carefully; testing the resulting integer $k$ directly by evaluating $\beta^k \delta/(1-\beta) \le \epsilon$ avoids sign errors.
+Um erro frequente é esquecer o denominador $(1-\beta)$ na cota do resíduo e reportar $\beta^k \delta$ como cota de erro. Outro erro é arredondar o número logarítmico de iterações para baixo em vez de tomar o teto, parando uma iteração cedo demais. Como $\ln \beta$ é negativo, a álgebra com sinais de desigualdade deve ser tratada com cuidado; testar diretamente o inteiro $k$ resultante avaliando $\beta^k \delta/(1-\beta) \le \epsilon$ evita erros de sinal.
 
-Students also update one state at a time and immediately use the updated value for other states within the same iteration, which changes the algorithm to Gauss-Seidel asynchronous iteration and invalidates the standard contraction iteration-count formula unless analyzed separately. Finally, extracting a policy from an early iterate before $\epsilon$ is small can produce a suboptimal policy even when values look close.
+Os estudantes também atualizam um estado por vez e usam imediatamente o valor atualizado para outros estados dentro da mesma iteração, o que transforma o algoritmo em iteração assíncrona de Gauss-Seidel e invalida a fórmula padrão do número de iterações por contração, a menos que seja analisada separadamente. Por fim, extrair uma política de uma iterada inicial antes que $\epsilon$ seja pequeno pode produzir uma política subótima mesmo quando os valores parecem próximos.
 
-## Related concepts
+## Conceitos relacionados
 
-Value iteration is the direct fixed-point iteration for discounted MDPs and is built on the Bellman operator and contraction mapping theorem. Policy iteration solves the same optimality equation through linear systems and greedy improvement, while the LP formulation encodes the fixed point as a program. Approximate dynamic programming replaces exact backups with sampled or projected approximations.
+A iteração de valor é a iteração de ponto fixo direta para MDPs com desconto e baseia-se no operador de Bellman e no teorema da contração. A iteração de política resolve a mesma equação de otimalidade por meio de sistemas lineares e melhoria gulosa, enquanto a formulação por PL codifica o ponto fixo como um programa. A programação dinâmica aproximada substitui as retropropagações exatas por aproximações amostradas ou projetadas.

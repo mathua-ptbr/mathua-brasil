@@ -1,21 +1,21 @@
-# Quadratic programs
+# Programas quadráticos
 
-A quadratic program minimises a quadratic objective over linear constraints. It is the simplest constrained problem with a curved objective.
+Um programa quadrático minimiza um objetivo quadrático sujeito a restrições lineares. É o problema com restrições mais simples que tem um objetivo curvo.
 
-## The form
+## A forma
 
-The objective is half x transposed H x plus c transposed x, and the constraints are linear. A positive semidefinite H makes the problem convex.
+O objetivo é meio x transposto H x mais c transposto x, e as restrições são lineares. Uma matriz H semidefinida positiva torna o problema convexo.
 
-## The KKT system
+## O sistema KKT
 
-At an optimum the gradient is balanced by a combination of active constraint gradients. The multipliers of inactive constraints are zero.
+No ótimo, o gradiente é equilibrado por uma combinação dos gradientes das restrições ativas. Os multiplicadores das restrições inativas são nulos.
 
-## Solving it
+## Como resolver
 
-Active-set methods add and remove constraints. Interior-point methods solve a sequence of smooth problems and are often faster on large instances.
+Os métodos de conjunto ativo adicionam e removem restrições. Os métodos de ponto interior resolvem uma sequência de problemas suaves e costumam ser mais rápidos em instâncias grandes.
 
-To check your understanding, evaluate the objective, form the stationarity condition and take an active-set step.
+Para verificar sua compreensão, calcule o valor do objetivo, monte a condição de estacionariedade e dê um passo de conjunto ativo.
 
-A quadratic program is the workhorse behind portfolio, control and fitting models.
+Um programa quadrático é a ferramenta central por trás de modelos de carteira, controle e ajuste.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Batch averaging",
-    "section": "Batch averaging",
+    "label": "Média por lote",
+    "section": "Média do lote",
     "subgoals": [
-      "Average independent samples",
-      "Halve the variance",
-      "Drop the deviation by root two"
+      "Calcular a média de amostras independentes",
+      "Reduzir a variância pela metade",
+      "Reduzir o desvio pela raiz de dois"
     ]
   },
   {
-    "label": "Correlated samples",
-    "section": "Correlated samples",
+    "label": "Amostras correlacionadas",
+    "section": "Amostras correlacionadas",
     "subgoals": [
-      "Account for correlation",
-      "Compute effective size",
-      "Expect slower decay"
+      "Considerar a correlação",
+      "Calcular o tamanho efetivo",
+      "Esperar decaimento mais lento"
     ]
   },
   {
-    "label": "Cost accounting",
-    "section": "Cost accounting",
+    "label": "Contabilização de custo",
+    "section": "Contabilização de custos",
     "subgoals": [
-      "Spend one budget",
-      "Produce one direction",
-      "Compare with single steps"
+      "Gastar um orçamento",
+      "Produzir uma direção",
+      "Comparar com passos individuais"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local charge density and solenoidality from divergence equations",
-    "section": "Local charge density and solenoidality from divergence equations",
+    "label": "Densidade de carga local e solenoidalidade a partir das equações de divergência",
+    "section": "Densidade de carga local e solenoidabilidade a partir das equações de divergência",
     "subgoals": [
-      "Recover local volume charge density rho = epsilon_0 div E from an explicit electric field",
-      "Impose div B = 0 to constrain spatial coefficients of a candidate magnetic field",
-      "Explain why Faraday's law automatically preserves div B = 0 over time"
+      "Recuperar a densidade volumétrica de carga local rho = epsilon_0 div E a partir de um campo elétrico explícito",
+      "Impor div B = 0 para restringir os coeficientes espaciais de um campo magnético candidato",
+      "Explicar por que a lei de Faraday preserva automaticamente div B = 0 ao longo do tempo"
     ]
   },
   {
-    "label": "Faraday curl linking spatial E variation to time-varying B",
-    "section": "Faraday curl linking spatial E variation to time-varying B",
+    "label": "Rotacional de Faraday ligando a variação espacial de E ao B variável no tempo",
+    "section": "Rotacional de Faraday ligando a variação espacial de E à variação temporal de B",
     "subgoals": [
-      "Compute curl E in Cartesian coordinates to determine -dB/dt",
-      "Verify sign and component pairing between transverse E gradients and time-varying B",
-      "Check SI unit identity between V/m^2 and T/s"
+      "Calcular o rotacional de E em coordenadas cartesianas para determinar -dB/dt",
+      "Verificar o sinal e o pareamento de componentes entre gradientes transversais de E e B variável no tempo",
+      "Conferir a identidade de unidades do SI entre V/m^2 e T/s"
     ]
   },
   {
-    "label": "Ampere-Maxwell curl combining conduction and displacement currents",
-    "section": "Ampere-Maxwell curl combining conduction and displacement currents",
+    "label": "Rotacional de Ampère-Maxwell combinando correntes de condução e de deslocamento",
+    "section": "Rotacional de Ampère-Maxwell combinando correntes de condução e de deslocamento",
     "subgoals": [
-      "Compute required conduction current density J from curl B and dE/dt",
-      "Derive local charge continuity directly from the divergence of Ampere-Maxwell",
-      "Identify the static decoupling limit where electricity and magnetism separate"
+      "Calcular a densidade de corrente de condução J necessária a partir do rotacional de B e de dE/dt",
+      "Deduzir a continuidade local da carga diretamente do divergente da equação de Ampère-Maxwell",
+      "Identificar o limite de desacoplamento estático em que eletricidade e magnetismo se separam"
     ]
   }
 ]

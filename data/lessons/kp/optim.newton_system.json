@@ -1,29 +1,29 @@
 [
   {
-    "label": "The block form",
-    "section": "The block form",
+    "label": "A forma em blocos",
+    "section": "A forma em blocos",
     "subgoals": [
-      "Identify the blocks",
-      "Compute the trace",
-      "Check the zero corner"
+      "Identificar os blocos",
+      "Calcular o traço",
+      "Verificar o canto nulo"
     ]
   },
   {
-    "label": "The Schur complement",
-    "section": "The Schur complement",
+    "label": "O complemento de Schur",
+    "section": "O complemento de Schur",
     "subgoals": [
-      "Eliminate the primal block",
-      "Count the multiplier system",
-      "Compare the sizes"
+      "Eliminar o bloco primal",
+      "Contar o sistema de multiplicadores",
+      "Comparar os tamanhos"
     ]
   },
   {
-    "label": "The conditioning",
-    "section": "The conditioning",
+    "label": "O condicionamento",
+    "section": "O condicionamento",
     "subgoals": [
-      "Compute a diagonal term",
-      "Watch the parameter",
-      "Choose a remedy"
+      "Calcular um termo diagonal",
+      "Observar o parâmetro",
+      "Escolher um remédio"
     ]
   }
 ]

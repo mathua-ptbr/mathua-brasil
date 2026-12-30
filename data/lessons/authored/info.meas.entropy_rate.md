@@ -1,41 +1,41 @@
-# Entropy rate of stationary stochastic processes
+# Taxa de entropia de processos estocásticos estacionários
 
-The entropy rate measures the average uncertainty per symbol in a long stationary sequence. For iid sources it is the single-symbol entropy while for Markov sources it is the stationary-weighted average of conditional row entropies.
+A taxa de entropia mede a incerteza média por símbolo em uma longa sequência estacionária. Para fontes iid ela é a entropia de um único símbolo, enquanto para fontes de Markov é a média ponderada pela distribuição estacionária das entropias condicionais das linhas.
 
-## Entropy rate of a stationary process
+## Taxa de entropia de um processo estacionário
 
-For a stationary discrete-time stochastic process $\{X_n\}$ the entropy rate is
+Para um processo estocástico discreto no tempo estacionário $\{X_n\}$ a taxa de entropia é
 $$H(\mathcal X)=\lim_{n\to\infty}\frac1n H(X_1,\dots,X_n),$$
-and by subadditivity the limit exists and equals $\lim_{n\to\infty}H(X_n\mid X^{n-1})$. Stationarity makes the conditional entropy nonincreasing in $n$ because conditioning on more past variables cannot increase entropy. For a finite-state process the rate lies between 0 and $\log_2|\mathcal X|$ bits per symbol.
+e pela subaditividade o limite existe e é igual a $\lim_{n\to\infty}H(X_n\mid X^{n-1})$. A estacionariedade faz com que a entropia condicional seja não crescente em $n$, pois condicionar a mais variáveis passadas não pode aumentar a entropia. Para um processo com espaço de estados finito a taxa está entre 0 e $\log_2|\mathcal X|$ bits por símbolo.
 
-## Entropy rate of iid and Markov sources
+## Taxa de entropia de fontes iid e de Markov
 
-If the symbols are iid with distribution $p$ then $H(\mathcal X)=H(X_1)$ and for a uniform alphabet of size $K$ the rate is $\log_2 K$. For a first-order stationary Markov chain with transition matrix $P$ and stationary distribution $\pi$ the chain rule and stationarity give
+Se os símbolos são iid com distribuição $p$, então $H(\mathcal X)=H(X_1)$ e, para um alfabeto uniforme de tamanho $K$, a taxa é $\log_2 K$. Para uma cadeia de Markov estacionária de primeira ordem com matriz de transição $P$ e distribuição estacionária $\pi$, a regra da cadeia e a estacionariedade fornecem
 $$H(\mathcal X)=\sum_i \pi_i H(P_{i\cdot}),$$
-where $H(P_{i\cdot})$ is the entropy of row $i$. For a two-state chain with flip probabilities $a=P(1\mid 0)$ and $b=P(0\mid 1)$ stationarity gives $\pi_0=b/(a+b)$ and $\pi_1=a/(a+b)$.
+em que $H(P_{i\cdot})$ é a entropia da linha $i$. Para uma cadeia de dois estados com probabilidades de transição $a=P(1\mid 0)$ e $b=P(0\mid 1)$, a estacionariedade fornece $\pi_0=b/(a+b)$ e $\pi_1=a/(a+b)$.
 
-## Block entropy and the chain rule limit
+## Entropia de bloco e o limite da regra da cadeia
 
-For any finite block the chain rule states $H(X_1,\dots,X_n)=\sum_{i=1}^n H(X_i\mid X^{i-1})$. If every conditional term after the first equals $r$ bits and $H(X_1)=h_1$, this gives $H(X_1,\dots,X_n)=h_1+(n-1)r$. Dividing by $n$ and taking the limit recovers $H(\mathcal X)=r$. For a stationary Markov chain the conditional entropy of each new symbol given its immediate predecessor is already $r$, so notation should distinguish the single-symbol entropy $H(X_1)$ from the rate.
+Para qualquer bloco finito a regra da cadeia afirma que $H(X_1,\dots,X_n)=\sum_{i=1}^n H(X_i\mid X^{i-1})$. Se cada termo condicional após o primeiro é igual a $r$ bits e $H(X_1)=h_1$, isso fornece $H(X_1,\dots,X_n)=h_1+(n-1)r$. Dividindo por $n$ e tomando o limite, recupera-se $H(\mathcal X)=r$. Para uma cadeia de Markov estacionária, a entropia condicional de cada novo símbolo dado seu antecessor imediato já é $r$, de modo que a notação deve distinguir a entropia de um único símbolo $H(X_1)$ da taxa.
 
-## Derivation
+## Dedução
 
-By the chain rule $H(X_1,\dots,X_n)=\sum_{i=1}^n H(X_i\mid X^{i-1})$. For a stationary process the terms $H(X_n\mid X^{n-1})$ are nonincreasing in $n$ because conditioning on more past variables cannot increase entropy. Their Cesaro average therefore converges to $\lim_{n\to\infty}H(X_n\mid X^{n-1})$, which proves both the existence of the entropy rate and its equality with the block-entropy limit. For iid symbols every term is $H(X_1)$; for a stationary Markov chain it is $H(X_2\mid X_1)=\sum_i\pi_i H(P_{i\cdot})$.
+Pela regra da cadeia, $H(X_1,\dots,X_n)=\sum_{i=1}^n H(X_i\mid X^{i-1})$. Para um processo estacionário os termos $H(X_n\mid X^{n-1})$ são não crescentes em $n$, pois condicionar a mais variáveis passadas não pode aumentar a entropia. Sua média de Cesàro, portanto, converge para $\lim_{n\to\infty}H(X_n\mid X^{n-1})$, o que prova tanto a existência da taxa de entropia quanto sua igualdade com o limite da entropia de bloco. Para símbolos iid todo termo é $H(X_1)$; para uma cadeia de Markov estacionária é $H(X_2\mid X_1)=\sum_i\pi_i H(P_{i\cdot})$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a stationary binary Markov chain with $P(1\mid 0)=1/4$ and $P(0\mid 1)=1/2$. The stationary probabilities solve $\pi_0=2\pi_1$ together with $\pi_0+\pi_1=1$, giving $\pi_0=2/3$ and $\pi_1=1/3$. The row entropies are $h_2(1/4)=0.811278$ and $h_2(1/2)=1$. The entropy rate is therefore
-$$H(\mathcal X)=\tfrac23(0.811278)+\tfrac13(1)=0.540852+0.333333=0.874185\text{ bits per symbol}.$$
-A uniform average of the two rows would give 0.905639 bits and would be wrong because the chain spends twice as much time in state 0.
+Considere uma cadeia de Markov binária estacionária com $P(1\mid 0)=1/4$ e $P(0\mid 1)=1/2$. As probabilidades estacionárias satisfazem $\pi_0=2\pi_1$ juntamente com $\pi_0+\pi_1=1$, fornecendo $\pi_0=2/3$ e $\pi_1=1/3$. As entropias das linhas são $h_2(1/4)=0,811278$ e $h_2(1/2)=1$. A taxa de entropia é, portanto,
+$$H(\mathcal X)=\tfrac23(0,811278)+\tfrac13(1)=0,540852+0,333333=0,874185\text{ bits por símbolo}.$$
+Uma média uniforme das duas linhas daria 0,905639 bits e estaria errada, pois a cadeia passa o dobro do tempo no estado 0.
 
-## Counterexample
+## Contraexemplo
 
-Entropy rate is not equal to the entropy of a single symbol. A deterministic two-state chain that always flips, so $a=b=1$, has stationary uniform marginals with $H(X_1)=1$ bit but conditional entropy $h_2(1)=0$, hence entropy rate 0. Conversely an iid source over the same states has rate 1 bit. Reporting $H(X_1)$ in place of the rate overstates the information per symbol.
+A taxa de entropia não é igual à entropia de um único símbolo. Uma cadeia determinística de dois estados que sempre alterna, de modo que $a=b=1$, tem marginais estacionárias uniformes com $H(X_1)=1$ bit, mas entropia condicional $h_2(1)=0$, logo taxa de entropia 0. Por outro lado, uma fonte iid sobre os mesmos estados tem taxa 1 bit. Reportar $H(X_1)$ no lugar da taxa superestima a informação por símbolo.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to average Markov row entropies with equal weights instead of the stationary distribution. Another error is to assume the entropy rate equals $H(X_n\mid X_{n-1})$ for every finite $n$ when the order of dependence is higher than one. For first-order stationary chains the equality holds while for higher-order sources the conditioning must include enough past symbols.
+Um erro comum é calcular a média das entropias das linhas de Markov com pesos iguais em vez de usar a distribuição estacionária. Outro erro é supor que a taxa de entropia é igual a $H(X_n\mid X_{n-1})$ para todo $n$ finito quando a ordem de dependência é maior que um. Para cadeias estacionárias de primeira ordem a igualdade vale, enquanto para fontes de ordem superior o condicionamento deve incluir símbolos passados suficientes.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on chain rules and stationary processes and leads to the asymptotic equipartition property, typical sets and source coding for Markov sources.
+Esta aula se apoia em regras da cadeia e processos estacionários e conduz à propriedade de equipartição assintótica, aos conjuntos típicos e à codificação de fonte para fontes de Markov.

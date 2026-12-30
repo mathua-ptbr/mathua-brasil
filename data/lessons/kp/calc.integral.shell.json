@@ -1,48 +1,48 @@
 [
   {
-    "label": "The volume of a cylindrical shell",
-    "section": "The volume of a cylindrical shell",
+    "label": "O volume de uma casca cilíndrica",
+    "section": "O volume de uma casca cilíndrica",
     "subgoals": [
-      "Factor the shell volume to 2pi times mean radius times height times thickness",
-      "Read the mean radius as the strip midpoint x*",
-      "Write V = 2pi times the integral of x times [f(x)-g(x)]"
+      "Fatore o volume da casca como 2pi vezes raio médio vezes altura vezes espessura",
+      "Leia o raio médio como o ponto médio da faixa x*",
+      "Escreva V = 2pi vezes a integral de x vezes [f(x)-g(x)]"
     ],
     "visual": {
       "type": "calc.solidrev",
-      "title": "Unroll the tube",
-      "caption": "The shell is a thin tube at radius x. Cut it open and it flattens to a slab whose length is the circumference, which is where the 2πx comes from.",
+      "title": "Desenrole o tubo",
+      "caption": "A casca é um tubo fino de raio x. Corte-o e ele se achata em uma placa cujo comprimento é a circunferência, que é de onde vem o 2πx.",
       "params": {
         "mode": "shell",
         "slice": 1.2
       },
       "predict": {
-        "question": "A shell slice has volume:",
+        "question": "Uma fatia de casca tem volume:",
         "options": [
-          "2π · radius · height · thickness",
-          "π · radius² · height",
-          "2π · radius² · thickness"
+          "2π · raio · altura · espessura",
+          "π · raio² · altura",
+          "2π · raio² · espessura"
         ],
         "answer": 0,
-        "explain": "Unrolled, the shell is a slab of length 2πx, height f(x) and thickness dx. That gives 2πx f(x) dx."
+        "explain": "Desenrolada, a casca é uma placa de comprimento 2πx, altura f(x) e espessura dx. Isso dá 2πx f(x) dx."
       }
     }
   },
   {
-    "label": "Example 2",
-    "section": "Example 2",
+    "label": "Exemplo 2",
+    "section": "Exemplo 2",
     "subgoals": [
-      "Read the strip height 2x^2-x^3 on [0,2]",
-      "Multiply by radius x to raise the degree to four",
-      "Evaluate the polynomial integral to 16pi/5"
+      "Leia a altura da faixa 2x^2-x^3 em [0,2]",
+      "Multiplique pelo raio x para elevar o grau a quatro",
+      "Calcule a integral do polinômio e obtenha 16pi/5"
     ]
   },
   {
-    "label": "How to choose the method",
-    "section": "How to choose the method",
+    "label": "Como escolher o método",
+    "section": "Como escolher o método",
     "subgoals": [
-      "Use discs or washers when the region matches the axis variable",
-      "Use shells when the region matches the perpendicular variable",
-      "Prefer the method that avoids inverting the boundary curves"
+      "Use discos ou anéis quando a região acompanha a variável do eixo",
+      "Use cascas quando a região acompanha a variável perpendicular",
+      "Prefira o método que evita inverter as curvas de fronteira"
     ]
   }
 ]

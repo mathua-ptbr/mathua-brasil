@@ -1,26 +1,26 @@
 [
   {
-    "label": "Ellipsoids and Spheres",
-    "section": "Ellipsoids and Spheres",
+    "label": "Elipsoides e Esferas",
+    "section": "Elipsoides e Esferas",
     "subgoals": [
-      "Explain ellipsoids and spheres",
-      "Apply ellipsoids and spheres in a worked problem"
+      "Explicar elipsoides e esferas",
+      "Aplicar elipsoides e esferas em um problema resolvido"
     ]
   },
   {
-    "label": "Hyperboloids and Cones",
-    "section": "Hyperboloids and Cones",
+    "label": "Hiperboloides e Cones",
+    "section": "Hiperboloides e Cones",
     "subgoals": [
-      "Explain hyperboloids and cones",
-      "Apply hyperboloids and cones in a worked problem"
+      "Explicar hiperboloides e cones",
+      "Aplicar hiperboloides e cones em um problema resolvido"
     ]
   },
   {
-    "label": "Paraboloids and Saddles",
-    "section": "Paraboloids and Saddles",
+    "label": "Paraboloides e Selas",
+    "section": "Paraboloides e Selas",
     "subgoals": [
-      "Explain paraboloids and saddles",
-      "Apply paraboloids and saddles in a worked problem"
+      "Explicar paraboloides e selas",
+      "Aplicar paraboloides e selas em um problema resolvido"
     ]
   }
 ]

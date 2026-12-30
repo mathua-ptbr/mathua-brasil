@@ -1,29 +1,29 @@
 [
   {
-    "label": "Right adjoints preserve limits",
-    "section": "Right adjoints preserve limits",
+    "label": "Adjuntos à direita preservam limites",
+    "section": "Adjuntos à direita preservam limites",
     "subgoals": [
-      "State the definition and hypotheses in right adjoints preserve limits",
-      "Compute the finite count or construction in right adjoints preserve limits",
-      "Test a boundary case or counterexample for right adjoints preserve limits"
+      "Enunciar a definição e as hipóteses em adjuntos à direita preservam limites",
+      "Calcular a contagem finita ou a construção em adjuntos à direita preservam limites",
+      "Testar um caso limite ou contraexemplo para adjuntos à direita preservam limites"
     ]
   },
   {
-    "label": "Left adjoints preserve colimits",
-    "section": "Left adjoints preserve colimits",
+    "label": "Adjuntos à esquerda preservam colimites",
+    "section": "Adjuntos à esquerda preservam colimites",
     "subgoals": [
-      "State the definition and hypotheses in left adjoints preserve colimits",
-      "Compute the finite count or construction in left adjoints preserve colimits",
-      "Test a boundary case or counterexample for left adjoints preserve colimits"
+      "Enunciar a definição e as hipóteses em adjuntos à esquerda preservam colimites",
+      "Calcular a contagem finita ou a construção em adjuntos à esquerda preservam colimites",
+      "Testar um caso limite ou contraexemplo para adjuntos à esquerda preservam colimites"
     ]
   },
   {
-    "label": "Preservation of pullbacks",
-    "section": "Preservation of pullbacks",
+    "label": "Preservação de pullbacks",
+    "section": "Preservação de pullbacks",
     "subgoals": [
-      "State the definition and hypotheses in preservation of pullbacks",
-      "Compute the finite count or construction in preservation of pullbacks",
-      "Test a boundary case or counterexample for preservation of pullbacks"
+      "Enunciar a definição e as hipóteses em preservação de pullbacks",
+      "Calcular a contagem finita ou a construção em preservação de pullbacks",
+      "Testar um caso limite ou contraexemplo para preservação de pullbacks"
     ]
   }
 ]

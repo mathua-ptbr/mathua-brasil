@@ -1,29 +1,29 @@
 [
   {
-    "label": "Periodicity and finite sequences",
-    "section": "Periodicity and finite sequences",
+    "label": "Periodicidade e sequências finitas",
+    "section": "Periodicidade e sequências finitas",
     "subgoals": [
-      "Sum a finite constant sequence at zero frequency",
-      "Reduce an angle modulo 2pi before evaluating the DTFT",
-      "Explain why the DTFT repeats with period 2pi"
+      "Somar uma sequência constante finita na frequência zero",
+      "Reduzir um ângulo módulo 2pi antes de calcular a DTFT",
+      "Explicar por que a DTFT se repete com período 2pi"
     ]
   },
   {
-    "label": "Geometric sequences on the unit circle",
-    "section": "Geometric sequences on the unit circle",
+    "label": "Sequências geométricas no círculo unitário",
+    "section": "Sequências geométricas na circunferência unitária",
     "subgoals": [
-      "Evaluate a causal geometric DTFT at Omega equal to pi",
-      "Compare alternating and DC sums of the same geometric sequence",
-      "State the convergence condition absolute value of r less than one"
+      "Calcular a DTFT de uma sequência geométrica causal em Omega igual a pi",
+      "Comparar as somas alternada e DC da mesma sequência geométrica",
+      "Enunciar a condição de convergência: valor absoluto de r menor que um"
     ]
   },
   {
-    "label": "Delay phase and quadrature superposition",
-    "section": "Delay phase and quadrature superposition",
+    "label": "Fase de atraso e superposição em quadratura",
+    "section": "Fase de atraso e superposição em quadratura",
     "subgoals": [
-      "Compute the phase factor of a one-sample delay",
-      "Form the complex sum of two delayed impulses",
-      "Calculate the magnitude of a quadrature pair at Omega equal to pi over two"
+      "Calcular o fator de fase de um atraso de uma amostra",
+      "Formar a soma complexa de dois impulsos atrasados",
+      "Calcular o módulo de um par em quadratura em Omega igual a pi sobre dois"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Variational inference
+# Inferência variacional
 
-Variational inference replaces an intractable posterior with the closest member of a simpler family. Closeness is measured by the Kullback-Leibler divergence, and the evidence lower bound turns minimisation into maximisation.
+A inferência variacional substitui uma posterior intratável pelo membro mais próximo de uma família mais simples. A proximidade é medida pela divergência de Kullback-Leibler, e o limite inferior da evidência transforma a minimização em maximização.
 
-## The evidence lower bound
+## O limite inferior da evidência
 
-The bound is the expected log likelihood minus the divergence to the prior. Both terms are expectations under the approximate posterior.
+O limite é o logaritmo da verossimilhança esperado menos a divergência em relação à priori. Ambos os termos são esperanças sob a posterior aproximada.
 
-## The gap
+## A lacuna
 
-The difference between the log evidence and the bound is the divergence from the approximation to the true posterior. That gap is non-negative.
+A diferença entre o logaritmo da evidência e o limite é a divergência da aproximação em relação à posterior verdadeira. Essa lacuna é não negativa.
 
-## Optimisation
+## Otimização
 
-Gradients of the bound are estimated by sampling from the approximation. The reparameterisation trick moves the randomness out of the parameters.
+Os gradientes do limite são estimados por amostragem da aproximação. O truque da reparametrização move a aleatoriedade para fora dos parâmetros.
 
-To check your understanding, name the two terms, state the gap and sample the approximation.
+Para verificar sua compreensão, nomeie os dois termos, declare a lacuna e amostre a aproximação.
 
-Variational inference trades exactness for a bound that can be optimised.
+A inferência variacional troca a exatidão por um limite que pode ser otimizado.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

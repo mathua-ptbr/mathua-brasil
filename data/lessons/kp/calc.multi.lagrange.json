@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gradients in line",
-    "section": "Gradients in line",
+    "label": "Gradientes alinhados",
+    "section": "Gradientes alinhados",
     "subgoals": [
-      "State the parallel condition",
-      "Explain what lambda measures",
-      "Show why non-parallel fails"
+      "Enunciar a condição de paralelismo",
+      "Explicar o que lambda mede",
+      "Mostrar por que o caso não paralelo falha"
     ]
   },
   {
-    "label": "The method",
-    "section": "The method",
+    "label": "O método",
+    "section": "O método",
     "subgoals": [
-      "Write the multiplier equations",
-      "Carry the constraint along",
-      "Solve a three-equation system"
+      "Escrever as equações dos multiplicadores",
+      "Carregar a restrição junto",
+      "Resolver um sistema de três equações"
     ]
   },
   {
-    "label": "Why the tangency condition",
-    "section": "Why the tangency condition",
+    "label": "Por que a condição de tangência",
+    "section": "Por que a condição de tangência",
     "subgoals": [
-      "Relate tangents to gradients",
-      "Describe tangency between level sets",
-      "Name the cases the method misses"
+      "Relacionar retas tangentes a gradientes",
+      "Descrever a tangência entre curvas de nível",
+      "Nomear os casos que o método não cobre"
     ]
   }
 ]

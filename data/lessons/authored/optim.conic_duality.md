@@ -1,21 +1,21 @@
-# Duality over cones
+# Dualidade sobre cones
 
-Cone programs have a dual built from the dual cone. The pairing reproduces weak duality and complementary slackness with a cone in place of the nonnegative orthant.
+Os programas de cone têm uma dual construída a partir do cone dual. O emparelhamento reproduz a dualidade fraca e a folga complementar com um cone no lugar do ortante não negativo.
 
-## The dual cone
+## O cone dual
 
-The dual cone holds every vector whose inner product with every member of the original cone is nonnegative. For the nonnegative orthant it is the orthant itself.
+O cone dual contém todo vetor cujo produto interno com cada membro do cone original é não negativo. Para o ortante não negativo, ele é o próprio ortante.
 
-## Weak duality for cones
+## Dualidade fraca para cones
 
-Any dual feasible point bounds the primal value from below. The proof is one inner-product inequality and does not depend on the cone being polyhedral.
+Qualquer ponto viável dual limita o valor primal por baixo. A prova é uma desigualdade de produto interno e não depende de o cone ser poliédrico.
 
-## Complementarity
+## Complementaridade
 
-At an optimum the product of each cone variable and its dual slack is zero. The statement is the same as in linear programming, with the cone product replacing the scalar one.
+No ótimo, o produto de cada variável do cone pelo seu slack dual é zero. O enunciado é o mesmo da programação linear, com o produto de cone substituindo o produto escalar.
 
-To check your understanding, take the inner product with each generator, evaluate the dual objective and multiply the variable by its slack.
+Para verificar seu entendimento, tome o produto interno com cada gerador, calcule o objetivo dual e multiplique a variável pelo seu slack.
 
-The dual cone is the only new object. Once it is known, the algebra of linear programming carries over unchanged.
+O cone dual é o único objeto novo. Uma vez conhecido, a álgebra da programação linear se transporta sem alterações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

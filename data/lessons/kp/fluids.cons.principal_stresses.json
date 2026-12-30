@@ -1,29 +1,29 @@
 [
   {
-    "label": "Principal stresses in two dimensions",
-    "section": "Principal stresses in two dimensions",
+    "label": "Tensões principais em duas dimensões",
+    "section": "Tensões principais em duas dimensões",
     "subgoals": [
-      "Compute principal stresses for a symmetric two-dimensional stress tensor",
-      "Identify the eigenvector directions where shear stress vanishes",
-      "Use the mean and radius of the Mohr circle to find extreme normal stresses"
+      "Calcular as tensões principais para um tensor de tensões bidimensional simétrico",
+      "Identificar as direções dos autovetores onde a tensão de cisalhamento se anula",
+      "Usar a média e o raio do círculo de Mohr para encontrar as tensões normais extremas"
     ]
   },
   {
-    "label": "Stress invariants and the determinant",
-    "section": "Stress invariants and the determinant",
+    "label": "Invariantes de tensão e o determinante",
+    "section": "Invariantes de tensão e o determinante",
     "subgoals": [
-      "Compute the determinant invariant of a two-dimensional stress tensor",
-      "Explain why eigenvalues are invariant under coordinate rotation",
-      "Infer principal stress signs from the sign of the determinant"
+      "Calcular o invariante determinante de um tensor de tensões bidimensional",
+      "Explicar por que os autovalores são invariantes sob rotação de coordenadas",
+      "Inferir os sinais das tensões principais a partir do sinal do determinante"
     ]
   },
   {
-    "label": "Maximum shear stress and Mohr circle",
-    "section": "Maximum shear stress and Mohr circle",
+    "label": "Tensão de cisalhamento máxima e círculo de Mohr",
+    "section": "Tensão de cisalhamento máxima e círculo de Mohr",
     "subgoals": [
-      "Compute maximum in-plane shear stress from stress components",
-      "Locate maximum shear planes at 45 degrees to principal axes",
-      "Check the out-of-plane principal stress in a three-dimensional state"
+      "Calcular a tensão de cisalhamento máxima no plano a partir das componentes de tensão",
+      "Localizar os planos de cisalhamento máximo a 45 graus dos eixos principais",
+      "Verificar a tensão principal fora do plano em um estado tridimensional"
     ]
   }
 ]

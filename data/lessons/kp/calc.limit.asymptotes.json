@@ -1,29 +1,29 @@
 [
   {
-    "label": "Horizontal asymptotes",
-    "section": "Horizontal asymptotes",
+    "label": "Assíntotas horizontais",
+    "section": "Assíntotas horizontais",
     "subgoals": [
-      "Compute lim(x to +inf) vs lim(x to -inf)",
-      "Read y = L as horizontal line",
-      "Check 1/x to 0 both ends"
+      "Calcular lim(x tende a +inf) versus lim(x tende a -inf)",
+      "Interpretar y = L como reta horizontal",
+      "Verificar que 1/x tende a 0 nos dois extremos"
     ]
   },
   {
-    "label": "Vertical asymptotes",
-    "section": "Vertical asymptotes",
+    "label": "Assíntotas verticais",
+    "section": "Assíntotas verticais",
     "subgoals": [
-      "Solve denominator = 0 for candidates",
-      "Take one-sided limits at each candidate",
-      "Confirm x = 2 pole of 1/(x-2)"
+      "Resolver denominador = 0 para encontrar candidatos",
+      "Calcular os limites laterais em cada candidato",
+      "Confirmar que x = 2 é polo de 1/(x-2)"
     ]
   },
   {
-    "label": "Oblique asymptotes",
-    "section": "Oblique asymptotes",
+    "label": "Assíntotas oblíquas",
+    "section": "Assíntotas oblíquas",
     "subgoals": [
-      "Divide to get mx+b remainder",
-      "Take the linear part as slant line",
-      "Check (x^2+1)/x toward y = x"
+      "Dividir para obter mx+b com resto",
+      "Tomar a parte linear como reta inclinada",
+      "Verificar que (x^2+1)/x tende a y = x"
     ]
   }
 ]

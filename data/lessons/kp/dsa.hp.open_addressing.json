@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Linear, quadratic and double-hashing probes: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Sondagens linear, quadrática e de hash duplo: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Linear, quadratic and double-hashing probes",
-      "Identify the variables, constraints and hypotheses in Linear, quadratic and double-hashing probes",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para sondagens linear, quadrática e de hash duplo",
+      "Identificar as variáveis, restrições e hipóteses nas sondagens linear, quadrática e de hash duplo",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Linear, quadratic and double-hashing probes: core result",
+    "label": "Resultado central",
+    "section": "Sondagens linear, quadrática e de hash duplo: resultado central",
     "subgoals": [
-      "Explain the central statement for Linear, quadratic and double-hashing probes in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para as sondagens linear, quadrática e de hash duplo em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Linear, quadratic and double-hashing probes: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Sondagens linear, quadrática e de hash duplo: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Linear, quadratic and double-hashing probes",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para as sondagens linear, quadrática e de hash duplo",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

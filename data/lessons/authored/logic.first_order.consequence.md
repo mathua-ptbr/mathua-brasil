@@ -1,50 +1,50 @@
-# Validity and semantic consequence
+# Validade e consequência semântica
 
-Mathematics asks not merely whether a statement happens to hold in one chosen structure, such as the integers, but whether it follows inevitably from a list of axioms in *every* structure satisfying those axioms. Semantic consequence ($\Gamma \models \varphi$) formalizes this model-theoretic entailment across all $\mathcal{L}$-structures and assignments, while validity ($\models \varphi$) isolates pure logical laws that hold regardless of how non-logical symbols are interpreted. Together they provide the semantic target that formal proof systems strive to capture.
+A matemática não pergunta apenas se um enunciado vale em uma estrutura escolhida, como os inteiros, mas se ele decorre inevitavelmente de uma lista de axiomas em *toda* estrutura que satisfaça esses axiomas. A consequência semântica ($\Gamma \models \varphi$) formaliza essa implicação modelo-teórica em todas as $\mathcal{L}$-estruturas e atribuições, enquanto a validade ($\models \varphi$) isola leis puramente lógicas que valem independentemente de como os símbolos não lógicos são interpretados. Juntas, elas fornecem o alvo semântico que os sistemas formais de prova buscam capturar.
 
-## Logical validity, satisfiability and countermodels
+## Validade lógica, satisfatibilidade e contramodelos
 
-A formula $\varphi$ is **valid** ($\models \varphi$) if $\mathcal{M} \models \varphi[s]$ holds for every $\mathcal{L}$-structure $\mathcal{M}$ and every assignment $s \colon \mathrm{Var} \to M$. A set of formulas $\Gamma$ is **satisfiable** if there exist $\mathcal{M}$ and $s$ such that $\mathcal{M} \models \gamma[s]$ for every $\gamma \in \Gamma$. Consequently, $\varphi$ is valid if and only if $\{\neg\varphi\}$ is unsatisfiable, and a single **countermodel** $(\mathcal{M}, s)$ with $\mathcal{M} \models \neg\varphi[s]$ refutes validity.
+Uma fórmula $\varphi$ é **válida** ($\models \varphi$) se $\mathcal{M} \models \varphi[s]$ vale para toda $\mathcal{L}$-estrutura $\mathcal{M}$ e toda atribuição $s \colon \mathrm{Var} \to M$. Um conjunto de fórmulas $\Gamma$ é **satisfatível** se existem $\mathcal{M}$ e $s$ tais que $\mathcal{M} \models \gamma[s]$ para todo $\gamma \in \Gamma$. Consequentemente, $\varphi$ é válida se e somente se $\{\neg\varphi\}$ é insatisfatível, e um único **contramodelo** $(\mathcal{M}, s)$ com $\mathcal{M} \models \neg\varphi[s]$ refuta a validade.
 
-## Semantic consequence and the semantic deduction theorem
+## Consequência semântica e o teorema da dedução semântica
 
-A formula $\varphi$ is a **semantic consequence** of a premise set $\Gamma$, written $\Gamma \models \varphi$, if for every structure $\mathcal{M}$ and assignment $s$, whenever $\mathcal{M} \models \gamma[s]$ for all $\gamma \in \Gamma$, we also have $\mathcal{M} \models \varphi[s]$. Semantic consequence is reflexive ($\Gamma \cup \{\varphi\} \models \varphi$), monotone ($\Gamma \subseteq \Delta$ and $\Gamma \models \varphi \implies \Delta \models \varphi$) and transitive (cut). Moreover, $\Gamma \cup \{\psi\} \models \varphi$ holds if and only if $\Gamma \models (\psi \to \varphi)$, which is the Semantic Deduction Theorem.
+Uma fórmula $\varphi$ é **consequência semântica** de um conjunto de premissas $\Gamma$, escrito $\Gamma \models \varphi$, se para toda estrutura $\mathcal{M}$ e atribuição $s$, sempre que $\mathcal{M} \models \gamma[s]$ para todo $\gamma \in \Gamma$, também temos $\mathcal{M} \models \varphi[s]$. A consequência semântica é reflexiva ($\Gamma \cup \{\varphi\} \models \varphi$), monótona ($\Gamma \subseteq \Delta$ e $\Gamma \models \varphi \implies \Delta \models \varphi$) e transitiva (corte). Além disso, $\Gamma \cup \{\psi\} \models \varphi$ vale se e somente se $\Gamma \models (\psi \to \varphi)$, que é o Teorema da Dedução Semântica.
 
-## Finite-domain spectrum and countermodel counting
+## Espectro de domínio finito e contagem de contramodelos
 
-Over a fixed finite universe $M$ of size $d$, we can count how many interpretations of a signature make all premises in $\Gamma$ true while falsifying $\varphi$. Every such interpretation is a finite countermodel demonstrating $\Gamma \not\models \varphi$. Conversely, semantic equivalence $\varphi \equiv \psi$ ($\varphi \models \psi$ and $\psi \models \varphi$) guarantees identical satisfaction sets in every structure, including all finite domains.
+Sobre um universo finito fixo $M$ de tamanho $d$, podemos contar quantas interpretações de uma assinatura tornam todas as premissas em $\Gamma$ verdadeiras enquanto falsificam $\varphi$. Cada uma dessas interpretações é um contramodelo finito que demonstra $\Gamma \not\models \varphi$. Reciprocamente, a equivalência semântica $\varphi \equiv \psi$ ($\varphi \models \psi$ e $\psi \models \varphi$) garante conjuntos de satisfação idênticos em toda estrutura, incluindo todos os domínios finitos.
 
-## Definition
+## Definição
 
-Let $\Gamma \subseteq \mathrm{Form}(\sigma)$ and $\varphi \in \mathrm{Form}(\sigma)$.
-1. $\Gamma$ **semantically entails** $\varphi$ ($\Gamma \models \varphi$) iff for every $\mathcal{L}(\sigma)$-structure $\mathcal{M}$ and every assignment $s \colon \mathrm{Var} \to M$, if $\mathcal{M} \models \gamma[s]$ for all $\gamma \in \Gamma$, then $\mathcal{M} \models \varphi[s]$.
-2. $\varphi$ is **logically valid** ($\models \varphi$) iff $\emptyset \models \varphi$.
-3. $\varphi$ and $\psi$ are **logically equivalent** ($\varphi \equiv \psi$) iff $\models (\varphi \leftrightarrow \psi)$.
+Sejam $\Gamma \subseteq \mathrm{Form}(\sigma)$ e $\varphi \in \mathrm{Form}(\sigma)$.
+1. $\Gamma$ **implica semanticamente** $\varphi$ ($\Gamma \models \varphi$) se, e somente se, para toda $\mathcal{L}(\sigma)$-estrutura $\mathcal{M}$ e toda atribuição $s \colon \mathrm{Var} \to M$, se $\mathcal{M} \models \gamma[s]$ para todo $\gamma \in \Gamma$, então $\mathcal{M} \models \varphi[s]$.
+2. $\varphi$ é **logicamente válida** ($\models \varphi$) se, e somente se, $\emptyset \models \varphi$.
+3. $\varphi$ e $\psi$ são **logicamente equivalentes** ($\varphi \equiv \psi$) se, e somente se, $\models (\varphi \leftrightarrow \psi)$.
 
-## Theorem
+## Teorema
 
-**Semantic Deduction and Refutation Equivalence.** For any set of formulas $\Gamma$ and formulas $\varphi, \psi \in \mathrm{Form}(\sigma)$:
-1. $\Gamma \cup \{\psi\} \models \varphi$ if and only if $\Gamma \models (\psi \to \varphi)$.
-2. $\Gamma \models \varphi$ if and only if $\Gamma \cup \{\neg\varphi\}$ is unsatisfiable.
+**Equivalência entre Dedução Semântica e Refutação.** Para qualquer conjunto de fórmulas $\Gamma$ e fórmulas $\varphi, \psi \in \mathrm{Form}(\sigma)$:
+1. $\Gamma \cup \{\psi\} \models \varphi$ se e somente se $\Gamma \models (\psi \to \varphi)$.
+2. $\Gamma \models \varphi$ se e somente se $\Gamma \cup \{\neg\varphi\}$ é insatisfatível.
 
-## Proof
+## Demonstração
 
-For (1), suppose $\Gamma \cup \{\psi\} \models \varphi$ and let $(\mathcal{M}, s)$ satisfy every formula in $\Gamma$. Either $\mathcal{M} \not\models \psi[s]$, in which case $\mathcal{M} \models (\psi \to \varphi)[s]$ by the Tarski implication clause, or $\mathcal{M} \models \psi[s]$, in which case $(\mathcal{M}, s)$ satisfies $\Gamma \cup \{\psi\}$ and hence $\mathcal{M} \models \varphi[s]$, again giving $\mathcal{M} \models (\psi \to \varphi)[s]$. Conversely, suppose $\Gamma \models (\psi \to \varphi)$ and let $(\mathcal{M}, s)$ satisfy $\Gamma \cup \{\psi\}$. Then $\mathcal{M} \models (\psi \to \varphi)[s]$ and $\mathcal{M} \models \psi[s]$, which by the implication clause forces $\mathcal{M} \models \varphi[s]$. For (2), $\Gamma \not\models \varphi$ holds iff there exists $(\mathcal{M}, s)$ satisfying all of $\Gamma$ with $\mathcal{M} \not\models \varphi[s]$, which by the negation clause holds iff $(\mathcal{M}, s)$ satisfies $\Gamma \cup \{\neg\varphi\}$.
+Para (1), suponha $\Gamma \cup \{\psi\} \models \varphi$ e seja $(\mathcal{M}, s)$ satisfazendo toda fórmula em $\Gamma$. Ou $\mathcal{M} \not\models \psi[s]$, caso em que $\mathcal{M} \models (\psi \to \varphi)[s]$ pela cláusula da implicação de Tarski, ou $\mathcal{M} \models \psi[s]$, caso em que $(\mathcal{M}, s)$ satisfaz $\Gamma \cup \{\psi\}$ e, portanto, $\mathcal{M} \models \varphi[s]$, dando novamente $\mathcal{M} \models (\psi \to \varphi)[s]$. Reciprocamente, suponha $\Gamma \models (\psi \to \varphi)$ e seja $(\mathcal{M}, s)$ satisfazendo $\Gamma \cup \{\psi\}$. Então $\mathcal{M} \models (\psi \to \varphi)[s]$ e $\mathcal{M} \models \psi[s]$, o que pela cláusula da implicação força $\mathcal{M} \models \varphi[s]$. Para (2), $\Gamma \not\models \varphi$ vale se, e somente se, existe $(\mathcal{M}, s)$ satisfazendo todo $\Gamma$ com $\mathcal{M} \not\models \varphi[s]$, o que pela cláusula da negação vale se, e somente se, $(\mathcal{M}, s)$ satisfaz $\Gamma \cup \{\neg\varphi\}$.
 
-## Worked example
+## Exemplo resolvido
 
-Test whether $\exists x\,P(x) \land \exists x\,Q(x) \models \exists x\,(P(x) \land Q(x))$ on a fixed domain $M$ of size $d = 3$. An interpretation chooses subsets $P^{\mathcal{M}}, Q^{\mathcal{M}} \subseteq M$ ($2^3 = 8$ choices each, 64 structures total). To satisfy the premise, both $P^{\mathcal{M}}$ and $Q^{\mathcal{M}}$ must be nonempty; to falsify the conclusion, they must be disjoint ($P^{\mathcal{M}} \cap Q^{\mathcal{M}} = \emptyset$). Each element $a \in M$ can be placed in $P$ only, $Q$ only or neither ($3^d = 27$ disjoint pairs), and subtracting pairs where $P = \emptyset$ ($2^d$), $Q = \emptyset$ ($2^d$) and adding back $P = Q = \emptyset$ (1) gives $3^3 - 2 \cdot 2^3 + 1 = 27 - 16 + 1 = 12$ countermodels on $M$. Since a countermodel exists, the entailment fails.
+Teste se $\exists x\,P(x) \land \exists x\,Q(x) \models \exists x\,(P(x) \land Q(x))$ em um domínio fixo $M$ de tamanho $d = 3$. Uma interpretação escolhe subconjuntos $P^{\mathcal{M}}, Q^{\mathcal{M}} \subseteq M$ ($2^3 = 8$ escolhas cada, 64 estruturas no total). Para satisfazer a premissa, tanto $P^{\mathcal{M}}$ quanto $Q^{\mathcal{M}}$ devem ser não vazios; para falsificar a conclusão, eles devem ser disjuntos ($P^{\mathcal{M}} \cap Q^{\mathcal{M}} = \emptyset$). Cada elemento $a \in M$ pode ser colocado apenas em $P$, apenas em $Q$ ou em nenhum ($3^d = 27$ pares disjuntos), e subtraindo os pares em que $P = \emptyset$ ($2^d$), $Q = \emptyset$ ($2^d$) e somando de volta $P = Q = \emptyset$ (1) obtemos $3^3 - 2 \cdot 2^3 + 1 = 27 - 16 + 1 = 12$ contramodelos em $M$. Como existe um contramodelo, a implicação falha.
 
-## Counterexample
+## Contraexemplo
 
-A formula can be valid in every *finite* structure yet fail to be logically valid. Let $\sigma = \{<\}$ and let $\theta$ be the sentence asserting that $<$ is a strict linear order with no greatest element:
+Uma fórmula pode ser válida em toda estrutura *finita* e ainda assim não ser logicamente válida. Seja $\sigma = \{<\}$ e seja $\theta$ a sentença que afirma que $<$ é uma ordem linear estrita sem elemento máximo:
 $$\theta \equiv \forall x\,\neg(x < x) \land \forall x\,\forall y\,\forall z\,((x < y \land y < z) \to x < z) \land \forall x\,\forall y\,(x < y \lor x = y \lor y < x) \land \forall x\,\exists y\,(x < y).$$
-Every finite nonempty linear order has a maximum element, so $\neg\theta$ is true in every finite structure; yet $(\mathbb{N}, <) \models \theta$, so $\not\models \neg\theta$.
+Toda ordem linear finita não vazia tem um elemento máximo, então $\neg\theta$ é verdadeira em toda estrutura finita; no entanto, $(\mathbb{N}, <) \models \theta$, logo $\not\models \neg\theta$.
 
-### Common mistake
+### Erro comum
 
-Learners often conflate $\varphi \models \forall x\,\varphi$ for an open formula with the sentence-level universal closure rule. Under the assignment-preserving definition of $\Gamma \models \varphi$, $P(x) \not\models \forall x\,P(x)$ because a structure with $M = \{0, 1\}$, $P^{\mathcal{M}} = \{0\}$ and $s(x) = 0$ satisfies $P(x)[s]$ while falsifying $\forall x\,P(x)[s]$.
+Os estudantes frequentemente confundem $\varphi \models \forall x\,\varphi$ para uma fórmula aberta com a regra de fechamento universal no nível de sentenças. Sob a definição de $\Gamma \models \varphi$ que preserva atribuições, $P(x) \not\models \forall x\,P(x)$, pois uma estrutura com $M = \{0, 1\}$, $P^{\mathcal{M}} = \{0\}$ e $s(x) = 0$ satisfaz $P(x)[s]$ enquanto falsifica $\forall x\,P(x)[s]$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Tarski satisfaction and truth and Tautologies, contradictions and contingencies. It provides the foundation for Soundness of proof systems, Elementary equivalence and Quantifier elimination.
+Esta aula se baseia em Satisfação e verdade de Tarski e em Tautologias, contradições e contingências. Ela fornece a base para Correção de sistemas de prova, Equivalência elementar e Eliminação de quantificadores.

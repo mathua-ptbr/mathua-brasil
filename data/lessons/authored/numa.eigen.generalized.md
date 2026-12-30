@@ -1,21 +1,21 @@
-# The generalized eigenvalue problem
+# O problema de autovalores generalizado
 
-The generalized problem \(Ax=\lambda Bx\) appears when a mass matrix or a constraint sits beside the operator. It reduces to a standard problem once \(B\) is factored.
+O problema generalizado \(Ax=\lambda Bx\) aparece quando uma matriz de massa ou uma restrição fica ao lado do operador. Ele se reduz a um problema padrão depois que \(B\) é fatorada.
 
-## Cholesky reduction
+## Redução por Cholesky
 
-When \(B\) is symmetric positive definite, write \(B=LL^{T}\) and solve the standard problem for \(L^{-1}AL^{-T}\). Symmetry is preserved.
+Quando \(B\) é simétrica positiva definida, escreva \(B=LL^{T}\) e resolva o problema padrão para \(L^{-1}AL^{-T}\). A simetria é preservada.
 
-## Singular B
+## B singular
 
-If B is singular the pencil has infinite eigenvalues, one for each null direction. Those directions have no finite vibration frequency.
+Se B é singular, o feixe tem autovalores infinitos, um para cada direção nula. Essas direções não têm frequência de vibração finita.
 
-## Applications
+## Aplicações
 
-Generalized problems arise from vibration analysis, constrained least squares and elliptic operators with weighted inner products.
+Problemas generalizados surgem da análise de vibrações, dos mínimos quadrados com restrições e de operadores elípticos com produtos internos ponderados.
 
-To check your understanding, factor the mass matrix, find the null directions and recognise vibration analysis.
+Para verificar sua compreensão, fatore a matriz de massa, encontre as direções nulas e reconheça a análise de vibrações.
 
-Factoring the second matrix turns a two-matrix problem back into a familiar one.
+Fatorar a segunda matriz transforma um problema de duas matrizes de volta em um problema familiar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

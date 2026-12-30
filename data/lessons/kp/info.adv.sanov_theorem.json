@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sanov's theorem and empirical distributions",
-    "section": "Sanov's theorem and empirical distributions",
+    "label": "Teorema de Sanov e distribuições empíricas",
+    "section": "Teorema de Sanov e distribuições empíricas",
     "subgoals": [
-      "State the definition and hypotheses for Sanov's theorem and empirical distributions",
-      "Work through the derivation or bound in Sanov's theorem and empirical distributions",
-      "Apply Sanov's theorem and empirical distributions to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do teorema de Sanov e das distribuições empíricas",
+      "Desenvolver a dedução ou a cota no teorema de Sanov e nas distribuições empíricas",
+      "Aplicar o teorema de Sanov e as distribuições empíricas a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Large-deviation exponent and type counting",
-    "section": "Large-deviation exponent and type counting",
+    "label": "Expoente de grandes desvios e contagem de tipos",
+    "section": "Expoente de grandes desvios e contagem de tipos",
     "subgoals": [
-      "State the definition and hypotheses for Large-deviation exponent and type counting",
-      "Work through the derivation or bound in Large-deviation exponent and type counting",
-      "Apply Large-deviation exponent and type counting to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do expoente de grandes desvios e da contagem de tipos",
+      "Desenvolver a dedução ou a cota no expoente de grandes desvios e na contagem de tipos",
+      "Aplicar o expoente de grandes desvios e a contagem de tipos a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Sanov in bits and nats",
-    "section": "Sanov in bits and nats",
+    "label": "Sanov em bits e nats",
+    "section": "Sanov em bits e em nats",
     "subgoals": [
-      "State the definition and hypotheses for Sanov in bits and nats",
-      "Work through the derivation or bound in Sanov in bits and nats",
-      "Apply Sanov in bits and nats to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Sanov em bits e nats",
+      "Desenvolver a dedução ou a cota em Sanov em bits e nats",
+      "Aplicar Sanov em bits e nats a um exemplo finito concreto"
     ]
   }
 ]

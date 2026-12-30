@@ -1,29 +1,29 @@
 [
   {
-    "label": "Loop at a node",
-    "section": "The loop at a node",
+    "label": "Laço em um nó",
+    "section": "O laço em um nó",
     "subgoals": [
-      "Solve the relaxation",
-      "Separate violated cuts",
-      "Re-solve with the cuts"
+      "Resolver a relaxação",
+      "Separar cortes violados",
+      "Resolver novamente com os cortes"
     ]
   },
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "O limitante",
+    "section": "O limitante",
     "subgoals": [
-      "Bound the node region",
-      "Prune against the incumbent",
-      "Prefer tighter relaxations"
+      "Limitar a região do nó",
+      "Podar em relação ao incumbente",
+      "Preferir relaxações mais justas"
     ]
   },
   {
-    "label": "Separation",
-    "section": "Separation",
+    "label": "Separação",
+    "section": "Separação",
     "subgoals": [
-      "Find a violated inequality",
-      "Avoid enumeration",
-      "Judge cut strength"
+      "Encontrar uma desigualdade violada",
+      "Evitar a enumeração",
+      "Julgar a força do corte"
     ]
   }
 ]

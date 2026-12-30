@@ -1,17 +1,17 @@
-# Strong duality
+# Dualidade forte
 
-Strong duality says the best dual value equals the primal optimum, so the gap closes. For convex problems it holds under a constraint qualification such as Slater's condition. When it holds, a dual solution certifies a primal one and the multipliers become meaningful prices.
+A dualidade forte diz que o melhor valor dual é igual ao ótimo primal, de modo que a folga se fecha. Para problemas convexos, ela vale sob uma qualificação de restrição, como a condição de Slater. Quando ela vale, uma solução dual certifica uma solução primal e os multiplicadores passam a ter significado como preços.
 
-## Testing a zero gap
+## Testando uma folga nula
 
-Compute the best primal value and the best dual value, then compare. Equality certifies strong duality for that instance. A small nonzero gap may be numerical or may indicate that the qualification fails, and the two cannot be distinguished from the numbers alone.
+Calcule o melhor valor primal e o melhor valor dual e, em seguida, compare-os. A igualdade certifica a dualidade forte para aquela instância. Uma folga pequena e não nula pode ser numérica ou pode indicar que a qualificação falha, e as duas situações não podem ser distinguidas apenas pelos números.
 
-## Finding a primal-dual pair
+## Encontrando um par primal-dual
 
-A pair is optimal when both are feasible and the gap is zero. In practice a solver returns both, and checking feasibility plus the gap is the verification. For a linear program the pair also satisfies complementary slackness, which gives a second check.
+Um par é ótimo quando ambos são viáveis e a folga é nula. Na prática, um solver retorna ambos, e a verificação consiste em checar a viabilidade e a folga. Para um problema de programação linear, o par também satisfaz a folga complementar, o que fornece uma segunda verificação.
 
-## Deciding applicability
+## Decidindo a aplicabilidade
 
-Strong duality is guaranteed for linear programs and for convex problems satisfying a qualification. It can fail for nonconvex problems, and it can fail for convex problems without a qualification. Deciding applicability means checking the class of the problem and, for the convex case, checking the qualification rather than assuming it.
+A dualidade forte é garantida para problemas de programação linear e para problemas convexos que satisfazem uma qualificação. Ela pode falhar para problemas não convexos e também pode falhar para problemas convexos sem uma qualificação. Decidir a aplicabilidade significa verificar a classe do problema e, no caso convexo, verificar a qualificação em vez de assumi-la.
 
-Strong duality converts a bound into an equality. It is what lets a dual solution stand in for a primal one and what makes shadow prices exact rather than approximate.
+A dualidade forte converte um limitante em uma igualdade. É o que permite que uma solução dual substitua uma solução primal e o que torna os preços-sombra exatos em vez de aproximados.

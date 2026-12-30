@@ -1,21 +1,21 @@
-# The Crank-Nicolson scheme
+# O esquema de Crank-Nicolson
 
-Crank-Nicolson averages the explicit and implicit operators at the two time levels. It is second order in time and unconditionally stable, which makes it a default for diffusion.
+Crank-Nicolson faz a média dos operadores explícito e implícito nos dois níveis de tempo. É de segunda ordem no tempo e incondicionalmente estável, o que o torna um padrão para difusão.
 
-## The average
+## A média
 
-The scheme uses \(\theta=1/2\), so each side carries half the spatial operator. The update solves \((I-\tfrac{r}{2}L)u^{n+1}=(I+\tfrac{r}{2}L)u^{n}\).
+O esquema usa \(\theta=1/2\), de modo que cada lado carrega metade do operador espacial. A atualização resolve \((I-\tfrac{r}{2}L)u^{n+1}=(I+\tfrac{r}{2}L)u^{n}\).
 
-## Order
+## Ordem
 
-The time truncation error cancels to second order. The price is a linear system at every step.
+O erro de truncamento no tempo se cancela até a segunda ordem. O preço é um sistema linear a cada passo.
 
-## Behaviour
+## Comportamento
 
-Very large steps produce oscillatory transients near sharp initial data even though the scheme is stable. A few fully implicit steps at the start damp them.
+Passos muito grandes produzem transientes oscilatórios perto de dados iniciais com variações bruscas, mesmo que o esquema seja estável. Alguns passos totalmente implícitos no início os amortecem.
 
-To check your understanding, split the operator in half, cancel the first-order term and recognise the oscillation.
+Para verificar seu entendimento, divida o operador pela metade, cancele o termo de primeira ordem e reconheça a oscilação.
 
-Crank-Nicolson is the midpoint rule applied to a stiff spatial operator.
+Crank-Nicolson é a regra do ponto médio aplicada a um operador espacial rígido.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo se recusar a convergir, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um erro de sinal ou de ordem das operações, não uma aproximação.

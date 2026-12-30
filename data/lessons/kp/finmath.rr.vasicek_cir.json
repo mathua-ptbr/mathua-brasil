@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of Vasicek and CIR processes",
-    "section": "Vasicek and CIR short-rate models: definition and assumptions",
+    "label": "Definições dos processos de Vasicek e CIR",
+    "section": "Modelos de taxa curta de Vasicek e CIR: definição e hipóteses",
     "subgoals": [
-      "Write the Vasicek and CIR stochastic differential equations with their parameter domains",
-      "State the Feller condition 2 kappa theta >= sigma squared and its boundary interpretation",
-      "Write the conditional mean and variance of the short rate and the affine bond price ansatz"
+      "Escrever as equações diferenciais estocásticas de Vasicek e CIR com seus domínios de parâmetros",
+      "Enunciar a condição de Feller 2 kappa theta >= sigma ao quadrado e sua interpretação de fronteira",
+      "Escrever a média e a variância condicionais da taxa curta e o ansatz afim do preço do título"
     ]
   },
   {
-    "label": "SDE solution and Feller condition derivation",
-    "section": "Vasicek and CIR short-rate models: derivation and core formulas",
+    "label": "Solução da EDE e dedução da condição de Feller",
+    "section": "Modelos de taxa curta de Vasicek e CIR: dedução e fórmulas centrais",
     "subgoals": [
-      "Solve the mean ODE to derive the expected short rate for both models",
-      "Solve the linear SDE explicitly to obtain the Vasicek variance and Gaussian distribution",
-      "Explain how the square-root diffusion and Feller condition control the zero boundary in CIR"
+      "Resolver a EDO da média para deduzir a taxa curta esperada para ambos os modelos",
+      "Resolver explicitamente a EDE linear para obter a variância de Vasicek e a distribuição gaussiana",
+      "Explicar como a difusão de raiz quadrada e a condição de Feller controlam a fronteira zero no CIR"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Vasicek and CIR short-rate models: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Modelos de taxa curta de Vasicek e CIR: exemplo resolvido e casos de fronteira",
     "subgoals": [
-      "Compute expected short rate at a future time for given Vasicek parameters",
-      "Compute the CIR Feller ratio and determine whether the origin is inaccessible",
-      "Check the zero-time and zero-mean-reversion boundary behavior of the expectation formula"
+      "Calcular a taxa curta esperada em um instante futuro para parâmetros de Vasicek dados",
+      "Calcular a razão de Feller do CIR e determinar se a origem é inacessível",
+      "Verificar o comportamento da fórmula da esperança nas fronteiras de tempo zero e de reversão à média zero"
     ]
   }
 ]

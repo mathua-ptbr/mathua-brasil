@@ -1,29 +1,29 @@
 [
   {
-    "label": "The test equation",
-    "section": "The test equation",
+    "label": "A equação de teste",
+    "section": "A equação de teste",
     "subgoals": [
-      "Write the scalar test problem",
-      "Form the complex step parameter",
-      "Interpret the real part"
+      "Escrever o problema de teste escalar",
+      "Formar o parâmetro de passo complexo",
+      "Interpretar a parte real"
     ]
   },
   {
-    "label": "Stability function",
-    "section": "Stability function",
+    "label": "Função de estabilidade",
+    "section": "Função de estabilidade",
     "subgoals": [
-      "Apply one step",
-      "Read the stability function",
-      "Impose the modulus bound"
+      "Aplicar um passo",
+      "Ler a função de estabilidade",
+      "Impor a cota do módulo"
     ]
   },
   {
-    "label": "Stability on the half-plane",
-    "section": "Stability on the half-plane",
+    "label": "Estabilidade no semiplano",
+    "section": "Estabilidade no semiplano",
     "subgoals": [
-      "State the half-plane condition",
-      "Check an implicit method",
-      "Rule out an explicit method"
+      "Enunciar a condição do semiplano",
+      "Verificar um método implícito",
+      "Descartar um método explícito"
     ]
   }
 ]

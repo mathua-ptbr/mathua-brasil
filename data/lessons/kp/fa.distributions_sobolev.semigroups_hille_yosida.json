@@ -1,29 +1,29 @@
 [
   {
-    "label": "Strongly continuous semigroups and their generators",
-    "section": "Strongly continuous semigroups and their generators",
+    "label": "Semigrupos fortemente contínuos e seus geradores",
+    "section": "Semigrupos fortemente contínuos e seus geradores",
     "subgoals": [
-      "Define a strongly continuous semigroup and its infinitesimal generator",
-      "State the Hille-Yosida resolvent bounds for all powers n",
-      "Compute the first resolvent bound M/(lambda-omega)"
+      "Definir um semigrupo fortemente contínuo e seu gerador infinitesimal",
+      "Enunciar as cotas do resolvente de Hille-Yosida para todas as potências n",
+      "Calcular a primeira cota do resolvente M/(lambda-omega)"
     ]
   },
   {
-    "label": "Growth bounds for diagonal finite-dimensional semigroups",
-    "section": "Growth bounds for diagonal finite-dimensional semigroups",
+    "label": "Cotas de crescimento para semigrupos diagonais de dimensão finita",
+    "section": "Cotas de crescimento para semigrupos diagonais de dimensão finita",
     "subgoals": [
-      "Compute growth bounds of diagonal finite-dimensional semigroups",
-      "Relate the growth bound to spectral eigenvalues in finite dimensions",
-      "Distinguish the growth bound from the spectral bound in general"
+      "Calcular cotas de crescimento de semigrupos diagonais de dimensão finita",
+      "Relacionar a cota de crescimento aos autovalores espectrais em dimensão finita",
+      "Distinguir a cota de crescimento da cota espectral em geral"
     ]
   },
   {
-    "label": "Contraction semigroups and exponential decay rates",
-    "section": "Contraction semigroups and exponential decay rates",
+    "label": "Semigrupos de contração e taxas de decaimento exponencial",
+    "section": "Semigrupos de contração e taxas de decaimento exponencial",
     "subgoals": [
-      "Define dissipative operators and contraction semigroups",
-      "Compute decay rates from negative generator eigenvalues",
-      "Explain why the slowest decaying eigenvalue controls long-time decay"
+      "Definir operadores dissipativos e semigrupos de contração",
+      "Calcular taxas de decaimento a partir de autovalores negativos do gerador",
+      "Explicar por que o autovalor de decaimento mais lento controla o decaimento em tempos longos"
     ]
   }
 ]

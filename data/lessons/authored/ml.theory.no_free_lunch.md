@@ -1,21 +1,21 @@
-# The no free lunch theorem
+# O teorema da ausência de almoço grátis
 
-The no free lunch theorem says that averaged over all possible objectives, every optimisation algorithm performs the same. Any advantage on one problem is paid for on another.
+O teorema da ausência de almoço grátis diz que, em média sobre todos os objetivos possíveis, todo algoritmo de otimização tem o mesmo desempenho. Qualquer vantagem em um problema é paga em outro.
 
-## The averaging
+## A média
 
-Uniformly average over all functions from a finite domain to a finite range. Every algorithm has the same expected performance.
+Faça a média uniforme sobre todas as funções de um domínio finito para um contradomínio finito. Todo algoritmo tem o mesmo desempenho esperado.
 
-## The count
+## A contagem
 
-With \(n\) binary inputs there are \(2^n\) objectives. The symmetry of the average is what forces the result.
+Com \(n\) entradas binárias há \(2^n\) objetivos. A simetria da média é o que força o resultado.
 
-## The escape
+## A saída
 
-Real problems are not uniform over all objectives. A prior or an inductive bias is what makes learning possible.
+Problemas reais não são uniformes sobre todos os objetivos. Uma priori ou um viés indutivo é o que torna o aprendizado possível.
 
-To check your understanding, average over functions, count the objectives and name the prior.
+Para verificar sua compreensão, faça a média sobre funções, conte os objetivos e nomeie a priori.
 
-No free lunch is a statement about averages, not about every problem.
+A ausência de almoço grátis é uma afirmação sobre médias, não sobre cada problema.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

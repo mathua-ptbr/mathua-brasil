@@ -1,26 +1,26 @@
 [
   {
-    "label": "The limit of a difference quotient",
-    "section": "The limit of a difference quotient",
+    "label": "O limite de um quociente de diferenças",
+    "section": "O limite de um quociente de diferenças",
     "subgoals": [
-      "Explain the limit of a difference quotient",
-      "Apply the limit of a difference quotient to an example"
+      "Explicar o limite de um quociente de diferenças",
+      "Aplicar o limite de um quociente de diferenças a um exemplo"
     ]
   },
   {
-    "label": "Evaluating the limit algebraically",
-    "section": "Evaluating the limit algebraically",
+    "label": "Calcular o limite algebricamente",
+    "section": "Calcular o limite algebricamente",
     "subgoals": [
-      "Explain evaluating the limit algebraically",
-      "Apply evaluating the limit algebraically to an example"
+      "Explicar como calcular o limite algebricamente",
+      "Aplicar o cálculo do limite algebricamente a um exemplo"
     ]
   },
   {
-    "label": "Interpreting the derivative",
-    "section": "Interpreting the derivative",
+    "label": "Interpretar a derivada",
+    "section": "Interpretar a derivada",
     "subgoals": [
-      "Explain interpreting the derivative",
-      "Apply interpreting the derivative to an example"
+      "Explicar a interpretação da derivada",
+      "Aplicar a interpretação da derivada a um exemplo"
     ]
   }
 ]

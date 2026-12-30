@@ -1,25 +1,25 @@
-# First-Order PDEs and Characteristics
+# EDPs de Primeira Ordem e Características
 
-**First-order PDE:** $a(x,y) u_x + b(x,y) u_y = c$, with **characteristics** the curves $x(t), y(t)$ satisfying $dx/dt = a$ and $dy/dt = b$. Along a characteristic the PDE collapses to the ODE $du/dt = c$.
+**EDP de primeira ordem:** $a(x,y) u_x + b(x,y) u_y = c$, com **características** sendo as curvas $x(t), y(t)$ que satisfazem $dx/dt = a$ e $dy/dt = b$. Ao longo de uma característica, a EDP se reduz à EDO $du/dt = c$.
 
-## Worked: riding the transport equation
+## Resolvido: percorrendo a equação de transporte
 
-Solve $u_t + 2 u_x = 0$ with $u(x, 0) = x^2$:
-1. Characteristics satisfy $dx/dt = 2$, so $x - 2t$ is constant along each one.
-2. With $c = 0$, $du/dt = 0$ along characteristics: $u$ is constant on each line $x - 2t = \text{const}$.
-3. Trace back to $t = 0$: $u(x, t) = (x - 2t)^2$. At the point $(5, 1)$ this gives $u = 9$.
+Resolva $u_t + 2 u_x = 0$ com $u(x, 0) = x^2$:
+1. As características satisfazem $dx/dt = 2$, então $x - 2t$ é constante ao longo de cada uma delas.
+2. Com $c = 0$, $du/dt = 0$ ao longo das características: $u$ é constante em cada reta $x - 2t = \text{const}$.
+3. Volte até $t = 0$: $u(x, t) = (x - 2t)^2$. No ponto $(5, 1)$ isso dá $u = 9$.
 
-So the initial parabola slides right at speed 2 unchanged, transport just shifts data along characteristics.
+Assim, a parábola inicial desliza para a direita com velocidade 2 sem se alterar; o transporte apenas desloca os dados ao longo das características.
 
-## Worked: reading char ODEs
+## Resolvido: lendo as EDOs das características
 
-Take $3 u_x + u_y = 0$:
-1. Write the char ODEs $dx/3 = dy/1$: along characteristics $x - 3y$ is constant.
-2. With zero right side, $u$ is constant on each characteristic, so $u = f(x - 3y)$ for some $f$.
-3. Check: $u_x = f'$, $u_y = -3f'$, and $3f' - 3f' = 0$.
+Considere $3 u_x + u_y = 0$:
+1. Escreva as EDOs das características $dx/3 = dy/1$: ao longo das características, $x - 3y$ é constante.
+2. Com o lado direito nulo, $u$ é constante em cada característica, logo $u = f(x - 3y)$ para alguma $f$.
+3. Verifique: $u_x = f'$, $u_y = -3f'$, e $3f' - 3f' = 0$.
 
-So $dx/a = dy/b$ finds the curves, and constancy of $u$ along them writes the solution.
+Assim, $dx/a = dy/b$ encontra as curvas, e a constância de $u$ ao longo delas escreve a solução.
 
-## When characteristics cross
+## Quando as características se cruzam
 
-If characteristics intersect, they carry two different data values to one point and the solution turns multi-valued, a shock forms. Quasi-linear equations, where $u$ feeds back into $a$ and $b$, bend their own characteristics and are the usual shock producers.
+Se as características se intersectam, elas carregam dois valores de dados diferentes para um mesmo ponto e a solução se torna multivalente, formando uma onda de choque. Equações quase lineares, em que $u$ realimenta $a$ e $b$, curvam suas próprias características e são as produtoras usuais de choques.

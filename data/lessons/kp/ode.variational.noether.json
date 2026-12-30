@@ -1,29 +1,29 @@
 [
   {
-    "label": "A one-parameter symmetry",
-    "section": "A one-parameter symmetry",
+    "label": "Uma simetria de um parâmetro",
+    "section": "Uma simetria de um parâmetro",
     "subgoals": [
-      "Write the transformation",
-      "Check the action",
-      "Allow a total derivative"
+      "Escrever a transformação",
+      "Verificar a ação",
+      "Permitir uma derivada total"
     ]
   },
   {
-    "label": "The conserved current",
-    "section": "The conserved current",
+    "label": "A corrente conservada",
+    "section": "A corrente conservada",
     "subgoals": [
-      "Vary the Lagrangian",
-      "Integrate by parts",
-      "Read the constant"
+      "Variar a lagrangiana",
+      "Integrar por partes",
+      "Identificar a constante"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Match a translation to momentum",
-      "Match a time shift to energy",
-      "Match a rotation to angular momentum"
+      "Associar uma translação ao momento linear",
+      "Associar uma translação temporal à energia",
+      "Associar uma rotação ao momento angular"
     ]
   }
 ]

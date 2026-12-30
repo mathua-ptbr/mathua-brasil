@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test coercivity",
-    "section": "Testing coercivity",
+    "label": "Testar a coercividade",
+    "section": "Testando a coercividade",
     "subgoals": [
-      "inspect growth in every direction",
-      "use positive definiteness for a quadratic",
-      "find a flat direction to disprove"
+      "inspecionar o crescimento em todas as direções",
+      "usar a definição positiva para uma quadrática",
+      "encontrar uma direção plana para refutar"
     ]
   },
   {
-    "label": "Decide existence",
-    "section": "Deciding existence",
+    "label": "Decidir a existência",
+    "section": "Decidindo a existência",
     "subgoals": [
-      "combine continuity with coercivity",
-      "use compactness on a bounded set",
-      "separate infimum from minimum"
+      "combinar continuidade com coercividade",
+      "usar compacidade em um conjunto limitado",
+      "separar ínfimo de mínimo"
     ]
   },
   {
-    "label": "Bound a minimizing sequence",
-    "section": "Bounding a minimizing sequence",
+    "label": "Limitar uma sequência minimizante",
+    "section": "Limitando uma sequência minimizante",
     "subgoals": [
-      "compute the level radius",
-      "place the minimizer inside a ball",
-      "turn an infinite search into a bounded one"
+      "calcular o raio do nível",
+      "colocar o minimizador dentro de uma bola",
+      "transformar uma busca infinita em uma busca limitada"
     ]
   }
 ]

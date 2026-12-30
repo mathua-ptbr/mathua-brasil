@@ -1,29 +1,29 @@
 [
   {
-    "label": "Work by constant and angled forces",
-    "section": "Work by constant and angled forces",
+    "label": "Trabalho de forças constantes e inclinadas",
+    "section": "Trabalho de forças constantes e inclinadas",
     "subgoals": [
-      "Evaluate W = F Delta r cos theta with signed dot product for constant forces",
-      "Identify zero-work forces perpendicular to displacement such as normal and centripetal forces",
-      "Sum individual works from multiple forces acting over a common displacement"
+      "Calcular W = F Delta r cos theta com produto escalar com sinal para forças constantes",
+      "Identificar forças que realizam trabalho nulo, perpendiculares ao deslocamento, como a normal e a força centrípeta",
+      "Somar os trabalhos individuais de várias forças que atuam sobre um deslocamento comum"
     ]
   },
   {
-    "label": "Work done by variable forces and springs",
-    "section": "Work done by variable forces and springs",
+    "label": "Trabalho realizado por forças variáveis e molas",
+    "section": "Trabalho realizado por forças variáveis e molas",
     "subgoals": [
-      "Integrate a position-dependent force F(x) to compute mechanical work over an interval",
-      "Compute spring work W_s = -1/2 k (x_2^2 - x_1^2) for stretching or compressing a Hookean spring",
-      "Distinguish work done by a spring from work done by an external agent stretching the spring"
+      "Integrar uma força dependente da posição F(x) para calcular o trabalho mecânico em um intervalo",
+      "Calcular o trabalho da mola W_s = -1/2 k (x_2^2 - x_1^2) ao esticar ou comprimir uma mola hookeana",
+      "Distinguir o trabalho realizado por uma mola do trabalho realizado por um agente externo ao esticar a mola"
     ]
   },
   {
-    "label": "Work-energy theorem for net speed change",
-    "section": "Work-energy theorem for net speed change",
+    "label": "Teorema trabalho-energia para variação da velocidade resultante",
+    "section": "Teorema do trabalho e da energia para a variação da velocidade resultante",
     "subgoals": [
-      "Apply W_net = Delta K to find final speed from initial speed, mass and net work",
-      "Solve for stopping distance or unknown resistive force using kinetic energy change",
-      "Verify dimensional consistency between joules, newton-meters and kg m^2/s^2"
+      "Aplicar W_net = Delta K para encontrar a velocidade final a partir da velocidade inicial, da massa e do trabalho resultante",
+      "Determinar a distância de parada ou uma força resistiva desconhecida usando a variação da energia cinética",
+      "Verificar a consistência dimensional entre joules, newton-metros e kg m^2/s^2"
     ]
   }
 ]

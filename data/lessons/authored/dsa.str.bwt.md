@@ -1,45 +1,45 @@
-# Burrows-Wheeler transform and LF-mapping
+# Transformada de Burrows-Wheeler e mapeamento LF
 
-Collecting the characters preceding each sorted suffix clusters identical contexts for compression while remaining reversibly invertible via LF-mapping. This lesson develops Burrows-Wheeler transform and LF-mapping by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Coletar os caracteres que precedem cada sufixo ordenado agrupa contextos idênticos para compressão, permanecendo reversivelmente invertível por meio do mapeamento LF. Esta aula desenvolve a transformada de Burrows-Wheeler e o mapeamento LF fixando as definições, com foco nas equações que regem o processo e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Burrows-Wheeler transform and LF-mapping: definitions and notation
+## Transformada de Burrows-Wheeler e mapeamento LF: definições e notação
 
-Collecting the characters preceding each sorted suffix clusters identical contexts for compression while remaining reversibly invertible via LF-mapping. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Coletar os caracteres que precedem cada sufixo ordenado agrupa contextos idênticos para compressão, permanecendo reversivelmente invertível por meio do mapeamento LF. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Burrows-Wheeler transform and LF-mapping: core result
+## Transformada de Burrows-Wheeler e mapeamento LF: resultado central
 
-The central claim for Burrows-Wheeler transform and LF-mapping is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Collecting the characters preceding each sorted suffix clusters identical contexts for compression while remaining reversibly invertible via LF-mapping. The derivation below records the structural reason this works.
+A afirmação central para a transformada de Burrows-Wheeler e o mapeamento LF é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Coletar os caracteres que precedem cada sufixo ordenado agrupa contextos idênticos para compressão, permanecendo reversivelmente invertível por meio do mapeamento LF. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Burrows-Wheeler transform and LF-mapping: worked patterns
+## Transformada de Burrows-Wheeler e mapeamento LF: padrões resolvidos
 
-Practice for Burrows-Wheeler transform and LF-mapping varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para a transformada de Burrows-Wheeler e o mapeamento LF varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Burrows-Wheeler transform and LF-mapping: Collecting the characters preceding each sorted suffix clusters identical contexts for compression while remaining reversibly invertible via LF-mapping.
+Transformada de Burrows-Wheeler e mapeamento LF: coletar os caracteres que precedem cada sufixo ordenado agrupa contextos idênticos para compressão, permanecendo reversivelmente invertível por meio do mapeamento LF.
 
-## Theorem
+## Teorema
 
-Under the definitions of Burrows-Wheeler transform and LF-mapping, every finite instance satisfies the characterization summarized here: Collecting the characters preceding each sorted suffix clusters identical contexts for compression while remaining reversibly invertible via LF-mapping.
+Sob as definições da transformada de Burrows-Wheeler e do mapeamento LF, toda instância finita satisfaz a caracterização aqui resumida: coletar os caracteres que precedem cada sufixo ordenado agrupa contextos idênticos para compressão, permanecendo reversivelmente invertível por meio do mapeamento LF.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite model for Burrows-Wheeler transform and LF-mapping orders 7 distinct labeled items in a row. How many orderings are possible?
+Um modelo finito para a transformada de Burrows-Wheeler e o mapeamento LF ordena 7 itens rotulados distintos em uma fila. Quantas ordenações são possíveis?
 
-The answer is **5040**. The number of orderings is 7 factorial, which equals 5040.
+A resposta é **5040**. O número de ordenações é 7 fatorial, que é igual a 5040.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Burrows-Wheeler transform and LF-mapping drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais da transformada de Burrows-Wheeler e do mapeamento LF remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Burrows-Wheeler transform and LF-mapping is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum na transformada de Burrows-Wheeler e no mapeamento LF é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Suffix arrays and prefix-doubling construction. It provides the foundation for FM-index and backward compressed string search.
+Esta aula se baseia em Vetores de sufixos e construção por duplicação de prefixos. Ela fornece a base para o índice FM e a busca em cadeias comprimidas de trás para frente.

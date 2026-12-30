@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Gauss expansion",
-    "section": "The Gauss expansion",
+    "label": "A expansão de Gauss",
+    "section": "A expansão de Gauss",
     "subgoals": [
-      "Write the ratio expansion",
-      "Identify the coefficient of 1/n",
-      "Apply the Gauss threshold"
+      "Escrever a expansão da razão",
+      "Identificar o coeficiente de 1/n",
+      "Aplicar o critério de Gauss"
     ]
   },
   {
-    "label": "Gamma ratios",
-    "section": "Gamma ratios",
+    "label": "Razões de gama",
+    "section": "Razões de funções gama",
     "subgoals": [
-      "Form the gamma ratio",
-      "Simplify the shift factors",
-      "Read the difference of the shifts"
+      "Formar a razão de gama",
+      "Simplificar os fatores de deslocamento",
+      "Ler a diferença dos deslocamentos"
     ]
   },
   {
-    "label": "Rational terms",
-    "section": "Rational terms",
+    "label": "Termos racionais",
+    "section": "Termos racionais",
     "subgoals": [
-      "Compare the degrees",
-      "Expand the logarithmic ratio",
-      "Read the degree difference"
+      "Comparar os graus",
+      "Expandir a razão logarítmica",
+      "Ler a diferença de graus"
     ]
   }
 ]

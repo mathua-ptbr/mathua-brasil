@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expected aggregate claims from frequency and severity",
-    "section": "Expected aggregate claims from frequency and severity",
+    "label": "Sinistros agregados esperados a partir da frequência e da severidade",
+    "section": "Sinistros agregados esperados a partir da frequência e severidade",
     "subgoals": [
-      "Compute expected aggregate loss $n\\lambda\\theta$ for Poisson frequency and exponential severity",
-      "Scale expected loss with portfolio size $n$ and mean severity $\\theta$",
-      "Explain why independence lets expectations multiply"
+      "Calcular a perda agregada esperada $n\\lambda\\theta$ para frequência de Poisson e severidade exponencial",
+      "Escalar a perda esperada com o tamanho da carteira $n$ e a severidade média $\\theta$",
+      "Explicar por que a independência permite multiplicar as esperanças"
     ]
   },
   {
-    "label": "Variance of aggregate claims for Poisson frequency",
-    "section": "Variance of aggregate claims for Poisson frequency",
+    "label": "Variância dos sinistros agregados para frequência de Poisson",
+    "section": "Variância dos sinistros agregados para frequência de Poisson",
     "subgoals": [
-      "Apply the law of total variance to obtain $2n\\lambda\\theta^2$",
-      "Separate fixed-count severity variance from frequency variance",
-      "Identify when infinite second moments invalidate the variance formula"
+      "Aplicar a lei da variância total para obter $2n\\lambda\\theta^2$",
+      "Separar a variância da severidade com contagem fixa da variância da frequência",
+      "Identificar quando segundos momentos infinitos invalidam a fórmula da variância"
     ]
   },
   {
-    "label": "Expected aggregate excess over a deductible",
-    "section": "Expected aggregate excess over a deductible",
+    "label": "Excesso agregado esperado acima de uma franquia",
+    "section": "Excesso agregado esperado sobre uma franquia",
     "subgoals": [
-      "Derive $\\mathrm{E}[(X-d)_+]=\\theta e^{-d/\\theta}$ for exponential severity",
-      "Compute expected aggregate payment with a deductible",
-      "Compare the deductible reduction with the naive $\\theta-d$ calculation"
+      "Deduzir $\\mathrm{E}[(X-d)_+]=\\theta e^{-d/\\theta}$ para severidade exponencial",
+      "Calcular o pagamento agregado esperado com uma franquia",
+      "Comparar a redução pela franquia com o cálculo ingênuo $\\theta-d$"
     ]
   }
 ]

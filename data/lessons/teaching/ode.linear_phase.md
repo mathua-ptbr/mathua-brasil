@@ -1,25 +1,25 @@
-# Linear Systems and Phase Portraits
+# Sistemas Lineares e Retratos de Fase
 
-**Linear system:** $x' = Ax$ with $A$ a constant 2-by-2 matrix. The eigenvalues of $A$ classify the equilibrium at the origin, read them, and the whole portrait follows.
+**Sistema linear:** $x' = Ax$ com $A$ uma matriz 2 por 2 constante. Os autovalores de $A$ classificam o equilíbrio na origem: leia-os, e todo o retrato de fase decorre disso.
 
-## Worked: a saddle from diag(2, -3)
+## Resolvido: uma sela a partir de diag(2, -3)
 
-Take $A$ with eigenvalues 2 and $-3$:
-1. Opposite signs: one direction grows, one shrinks, saddle.
-2. Along the $-3$ direction trajectories approach the origin; along the 2 direction they depart.
-3. Off-axis starts ride hyperbolic curves that hug the shrinking axis inbound and swing out along the growing axis.
+Tome $A$ com autovalores 2 e $-3$:
+1. Sinais opostos: uma direção cresce, outra encolhe, sela.
+2. Ao longo da direção $-3$ as trajetórias se aproximam da origem; ao longo da direção 2 elas se afastam.
+3. Partidas fora dos eixos percorrem curvas hiperbólicas que se aproximam do eixo que encolhe na chegada e se abrem ao longo do eixo que cresce na saída.
 
-So a saddle is unstable: almost every start eventually leaves along the growing direction.
+Logo, uma sela é instável: quase toda partida acaba saindo ao longo da direção que cresce.
 
-## Worked: a node and a spiral
+## Resolvido: um nó e uma espiral
 
-Take eigenvalues $-1, -2$:
-1. Both real and negative: every direction shrinks, a stable node, all trajectories sink to the origin.
-2. Now take $0.5 \pm 2i$: the imaginary part means rotation, the positive real part 0.5 means growth.
-3. So that pair is an unstable spiral, circles winding outward.
+Tome os autovalores $-1, -2$:
+1. Ambos reais e negativos: toda direção encolhe, um nó estável, todas as trajetórias afundam em direção à origem.
+2. Agora tome $0.5 \pm 2i$: a parte imaginária significa rotação, a parte real positiva 0,5 significa crescimento.
+3. Então esse par é uma espiral instável, círculos que se enrolam para fora.
 
-So the recipe is: real pair, check signs (node vs saddle); complex pair, check the real part (spiral in, out, or centre when it is zero).
+Logo, a receita é: par real, verifique os sinais (nó versus sela); par complexo, verifique a parte real (espiral para dentro, para fora, ou centro quando ela é zero).
 
-## Eigenvalues decide the portrait
+## Os autovalores decidem o retrato de fase
 
-Both negative: stable node. Both positive: unstable node. Split signs: saddle. Complex $\alpha \pm i\beta$: spiral, stable exactly when $\alpha < 0$, centre when $\alpha = 0$. A zero eigenvalue gives a whole line of equilibria instead of an isolated point.
+Ambos negativos: nó estável. Ambos positivos: nó instável. Sinais opostos: sela. Complexos $\alpha \pm i\beta$: espiral, estável exatamente quando $\alpha < 0$, centro quando $\alpha = 0$. Um autovalor nulo dá uma reta inteira de equilíbrios em vez de um ponto isolado.

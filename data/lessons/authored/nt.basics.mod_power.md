@@ -1,17 +1,17 @@
-# Modular exponentiation
+# Exponenciação modular
 
-Modular exponentiation computes a power without ever forming the full integer. The method is repeated squaring, and it is the arithmetic behind every public-key cryptosystem in this domain.
+A exponenciação modular calcula uma potência sem nunca formar o número inteiro completo. O método é a quadratura repetida, e é a aritmética por trás de todo criptossistema de chave pública neste domínio.
 
-## Repeated squaring
+## Quadratura repetida
 
-Write the exponent in binary and square the base at each step. A one bit multiplies the running result by the current square, while a zero bit only advances to the next square. Every intermediate value is reduced modulo the modulus, so the numbers stay small.
+Escreva o expoente em binário e eleve a base ao quadrado a cada passo. Um bit igual a um multiplica o resultado corrente pelo quadrado atual, enquanto um bit igual a zero apenas avança para o próximo quadrado. Todo valor intermediário é reduzido módulo o módulo, de modo que os números permanecem pequenos.
 
-## Reducing the exponent
+## Reduzindo o expoente
 
-When the base is coprime to the modulus, Euler's theorem lets the exponent be reduced modulo phi of the modulus. The reduced exponent gives the same residue and keeps the repeated-squaring loop short. The modulus and the base are unchanged by the reduction.
+Quando a base é coprima em relação ao módulo, o teorema de Euler permite reduzir o expoente módulo phi do módulo. O expoente reduzido fornece o mesmo resto e mantém curto o laço de quadratura repetida. O módulo e a base não são alterados pela redução.
 
-## Multiplying residues
+## Multiplicando restos
 
-A product of two powers is the power of the sum of the exponents. Reduce each power first, multiply the residues and reduce once more. This is the move that turns a long product into a short sequence of modular multiplications.
+Um produto de duas potências é a potência da soma dos expoentes. Reduza cada potência primeiro, multiplique os restos e reduza mais uma vez. Este é o movimento que transforma um produto longo em uma sequência curta de multiplicações modulares.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

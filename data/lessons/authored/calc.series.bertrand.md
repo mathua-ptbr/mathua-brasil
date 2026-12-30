@@ -1,29 +1,29 @@
-# Bertrand's test
+# Teste de Bertrand
 
-Bertrand's test refines Raabe's test at the boundary where the Raabe limit equals 1. It measures the next logarithmic correction to the ratio of consecutive terms.
+O teste de Bertrand refina o teste de Raabe na fronteira em que o limite de Raabe é igual a 1. Ele mede a próxima correção logarítmica à razão entre termos consecutivos.
 
-## The Bertrand limit
+## O limite de Bertrand
 
-For a series of positive terms define
+Para uma série de termos positivos, defina
 \[
 L=\lim_{n\to\infty}\ln n\left[n\left(1-\frac{a_{n+1}}{a_n}\right)-1\right].
 \]
-If \(L>1\) the series converges. If \(L<1\) it diverges. The test is designed for terms that shrink like \(1/n\) up to a slowly varying factor, which is where Raabe's test is silent.
+Se \(L>1\), a série converge. Se \(L<1\), ela diverge. O teste foi concebido para termos que decrescem como \(1/n\) a menos de um fator de variação lenta, que é exatamente onde o teste de Raabe nada diz.
 
-The logarithmic factor turns a correction of size \(1/\ln n\) into a finite number. Without that factor the correction would vanish in the limit and carry no information.
+O fator logarítmico transforma uma correção de tamanho \(1/\ln n\) em um número finito. Sem esse fator, a correção se anularia no limite e não carregaria informação alguma.
 
-## Logarithmic corrections
+## Correções logarítmicas
 
-Take \(a_n=1/(n(\ln n)^p)\) with \(n\ge2\). Expanding the ratio gives
+Tome \(a_n=1/(n(\ln n)^p)\) com \(n\ge2\). Expandindo a razão, obtém-se
 \[
 \frac{a_{n+1}}{a_n}=1-\frac1n+\frac{p}{n\ln n}+O\left(\frac{1}{n^2}\right).
 \]
-After multiplying by \(n\) and subtracting 1, the remaining term is \(p/\ln n\). Multiplication by \(\ln n\) leaves \(p\), so \(L=p\).
+Depois de multiplicar por \(n\) e subtrair 1, o termo restante é \(p/\ln n\). A multiplicação por \(\ln n\) deixa \(p\), logo \(L=p\).
 
-This agrees with the known rule for the logarithmic p-series. The test converges for \(p>1\) and diverges for \(p\le1\).
+Isso concorda com a regra conhecida para a p-série logarítmica. O teste converge para \(p>1\) e diverge para \(p\le1\).
 
-## A constant factor
+## Um fator constante
 
-A constant multiplier in the term cancels from the ratio. If \(a_n=c/(n(\ln n)^p)\), the same expansion gives \(L=p\). The constant changes the size of every term and the value of the series, but it cannot change convergence.
+Um multiplicador constante no termo se cancela na razão. Se \(a_n=c/(n(\ln n)^p)\), a mesma expansão fornece \(L=p\). A constante altera o tamanho de cada termo e o valor da série, mas não pode alterar a convergência.
 
-When the logarithm appears in the numerator instead, the sign reverses. For \(a_n=(\ln n)^p/n\) the limit is \(-p\), which is below 1 for every positive \(p\) and correctly reports divergence.
+Quando o logaritmo aparece no numerador, em vez disso, o sinal se inverte. Para \(a_n=(\ln n)^p/n\), o limite é \(-p\), que é menor que 1 para todo \(p\) positivo e relata corretamente a divergência.

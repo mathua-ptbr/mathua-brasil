@@ -1,49 +1,49 @@
 [
   {
-    "label": "Ordering a DAG",
-    "section": "Ordering a DAG",
+    "label": "Ordenação de um DAG",
+    "section": "Ordenando um DAG",
     "subgoals": [
-      "Find a vertex with in-degree zero",
-      "Remove it and repeat",
-      "Fail exactly when a cycle remains"
+      "Encontrar um vértice com grau de entrada zero",
+      "Removê-lo e repetir",
+      "Falhar exatamente quando resta um ciclo"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "Remove a source, then repeat",
-      "caption": "A topological order puts every directed edge before its target. The algorithm repeatedly removes a vertex with in-degree zero. A cycle leaves no such vertex, so the order cannot exist.",
+      "title": "Remova uma fonte e repita",
+      "caption": "Uma ordenação topológica coloca toda aresta direcionada antes de seu destino. O algoritmo remove repetidamente um vértice com grau de entrada zero. Um ciclo não deixa nenhum vértice assim, então a ordem não pode existir.",
       "params": {
         "algorithm": "topological",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "Which vertex can start a topological order of this DAG?",
+        "question": "Qual vértice pode iniciar uma ordenação topológica deste DAG?",
         "options": [
-          "A vertex with in-degree zero",
-          "A vertex with out-degree zero",
-          "Any vertex with the largest label"
+          "Um vértice com grau de entrada zero",
+          "Um vértice com grau de saída zero",
+          "Qualquer vértice com o maior rótulo"
         ],
         "answer": 0,
-        "explain": "A source has in-degree zero and no prerequisite. Removing it may expose another source, and the process repeats."
+        "explain": "Uma fonte tem grau de entrada zero e nenhum pré-requisito. Removê-la pode revelar outra fonte, e o processo se repete."
       }
     }
   },
   {
-    "label": "Worked: Kahn's algorithm",
-    "section": "Worked: Kahn's algorithm",
+    "label": "Resolvido: algoritmo de Kahn",
+    "section": "Resolvido: algoritmo de Kahn",
     "subgoals": [
-      "Seed the ready set with in-degree zero",
-      "Delete a vertex and update in-degrees",
-      "Detect a cycle when the ready set empties early"
+      "Iniciar o conjunto de prontos com grau de entrada zero",
+      "Remover um vértice e atualizar os graus de entrada",
+      "Detectar um ciclo quando o conjunto de prontos esvazia cedo"
     ]
   },
   {
-    "label": "Uniqueness and choice",
-    "section": "Uniqueness and choice",
+    "label": "Unicidade e escolha",
+    "section": "Unicidade e escolha",
     "subgoals": [
-      "Choose any in-degree-zero vertex",
-      "Produce different valid orders",
-      "Recognise uniqueness by a Hamiltonian path"
+      "Escolher qualquer vértice com grau de entrada zero",
+      "Produzir ordens válidas diferentes",
+      "Reconhecer a unicidade por um caminho hamiltoniano"
     ]
   }
 ]

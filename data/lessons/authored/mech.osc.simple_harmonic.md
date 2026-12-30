@@ -1,43 +1,43 @@
-# Simple harmonic oscillator dynamics
+# Dinâmica do oscilador harmônico simples
 
-From a quartz wristwatch crystal vibrating thousands of times per second to a pendulum ticking in a clock tower or a molecule stretching its chemical bond, almost every physical system gently nudged from a stable equilibrium executes simple harmonic motion (SHM). Whenever a restoring force grows linearly with displacement, the resulting oscillation is purely sinusoidal with a period that is completely independent of amplitude—a property called isochronism that forms the foundation of timekeeping, acoustics and quantum mechanics.
+De um cristal de relógio de quartzo vibrando milhares de vezes por segundo a um pêndulo que marca as horas em uma torre de relógio ou uma molécula esticando sua ligação química, quase todo sistema físico levemente deslocado de um equilíbrio estável executa movimento harmônico simples (MHS). Sempre que uma força restauradora cresce linearmente com o deslocamento, a oscilação resultante é puramente senoidal com um período completamente independente da amplitude — uma propriedade chamada isocronismo que forma a base da medição do tempo, da acústica e da mecânica quântica.
 
-## Definition
+## Definição
 
-Consider a mass $m > 0$ ($\text{kg}$) displaced by $x(t)$ ($\text{m}$, $+x$ rightward from equilibrium $x = 0$) under linear restoring force $F = -kx$, where spring constant $k > 0$ has SI unit $\text{N/m} = \text{kg/s}^2$ and dimension $[M][T]^{-2}$. Angular frequency is $\omega = \sqrt{k/m}$ ($\text{rad/s}$), period is $T = 2\pi/\omega$ ($\text{s}$), frequency is $f = 1/T = \omega/(2\pi)$ ($\text{Hz}$), amplitude is $A \ge 0$ ($\text{m}$) and initial phase is $\phi$ (radians).
+Considere uma massa $m > 0$ ($\text{kg}$) deslocada por $x(t)$ ($\text{m}$, $+x$ para a direita a partir do equilíbrio $x = 0$) sob força restauradora linear $F = -kx$, em que a constante elástica $k > 0$ tem unidade SI $\text{N/m} = \text{kg/s}^2$ e dimensão $[M][T]^{-2}$. A frequência angular é $\omega = \sqrt{k/m}$ ($\text{rad/s}$), o período é $T = 2\pi/\omega$ ($\text{s}$), a frequência é $f = 1/T = \omega/(2\pi)$ ($\text{Hz}$), a amplitude é $A \ge 0$ ($\text{m}$) e a fase inicial é $\phi$ (radianos).
 
-## Sinusoidal trajectory and phase kinematics
+## Trajetória senoidal e cinemática de fase
 
-The general solution of $\ddot{x} + \omega^2 x = 0$ is $x(t) = A\cos(\omega t + \phi)$, giving velocity $v(t) = -\omega A\sin(\omega t + \phi)$ and acceleration $a(t) = -\omega^2 A\cos(\omega t + \phi) = -\omega^2 x(t)$. Maximum speed $v_{\max} = \omega A$ occurs at $x = 0$, while maximum acceleration $a_{\max} = \omega^2 A$ occurs at the turning points $x = \pm A$.
+A solução geral de $\ddot{x} + \omega^2 x = 0$ é $x(t) = A\cos(\omega t + \phi)$, o que fornece a velocidade $v(t) = -\omega A\sin(\omega t + \phi)$ e a aceleração $a(t) = -\omega^2 A\cos(\omega t + \phi) = -\omega^2 x(t)$. A velocidade máxima $v_{\max} = \omega A$ ocorre em $x = 0$, enquanto a aceleração máxima $a_{\max} = \omega^2 A$ ocorre nos pontos de retorno $x = \pm A$.
 
-## Energy exchange and phase-space ellipses
+## Troca de energia e elipses no espaço de fase
 
-Mechanical energy stays constant at $E = \frac{1}{2}m v^2 + \frac{1}{2}k x^2 = \frac{1}{2}k A^2 = \frac{1}{2}m v_{\max}^2$. Solving for speed at arbitrary displacement gives $v(x) = \pm\omega\sqrt{A^2 - x^2}$. Plotting $v$ against $x$ traces a closed ellipse, and averaged over one full cycle, $\langle K \rangle = \langle U \rangle = E/2$.
+A energia mecânica permanece constante em $E = \frac{1}{2}m v^2 + \frac{1}{2}k x^2 = \frac{1}{2}k A^2 = \frac{1}{2}m v_{\max}^2$. Resolvendo para a velocidade em um deslocamento arbitrário, obtém-se $v(x) = \pm\omega\sqrt{A^2 - x^2}$. Traçando $v$ em função de $x$, obtém-se uma elipse fechada e, em média ao longo de um ciclo completo, $\langle K \rangle = \langle U \rangle = E/2$.
 
-## Pendula and compound harmonic systems
+## Pêndulos e sistemas harmônicos compostos
 
-For small angles ($|\theta| \ll 1\text{ rad}$), $\sin\theta \approx \theta$ turns a simple pendulum of length $\ell$ into SHM with $\omega = \sqrt{g/\ell}$ (independent of mass) and turns a physical pendulum of inertia $I$ and pivot-to-CM distance $d$ into SHM with $\omega = \sqrt{mgd/I}$.
+Para ângulos pequenos ($|\theta| \ll 1\text{ rad}$), $\sin\theta \approx \theta$ transforma um pêndulo simples de comprimento $\ell$ em MHS com $\omega = \sqrt{g/\ell}$ (independente da massa) e transforma um pêndulo físico de inércia $I$ e distância do pivô ao centro de massa $d$ em MHS com $\omega = \sqrt{mgd/I}$.
 
-## Derivation
+## Dedução
 
-Newton's second law $m\ddot{x} = -kx$ gives $\ddot{x} + \omega^2 x = 0$ with $\omega^2 = k/m$. Trying $x(t) = e^{\lambda t}$ yields $\lambda^2 + \omega^2 = 0 \implies \lambda = \pm i\omega$. Real linear combinations give $x(t) = C_1\cos(\omega t) + C_2\sin(\omega t) = A\cos(\omega t + \phi)$, where $A = \sqrt{x_0^2 + (v_0/\omega)^2}$ from initial data $(x_0, v_0)$. Multiplying $\ddot{x} + \omega^2 x = 0$ by $m\dot{x}$ gives $\frac{d}{dt}(\frac{1}{2}m\dot{x}^2 + \frac{1}{2}kx^2) = 0$.
+A segunda lei de Newton $m\ddot{x} = -kx$ fornece $\ddot{x} + \omega^2 x = 0$ com $\omega^2 = k/m$. Tentando $x(t) = e^{\lambda t}$, obtém-se $\lambda^2 + \omega^2 = 0 \implies \lambda = \pm i\omega$. Combinações lineares reais fornecem $x(t) = C_1\cos(\omega t) + C_2\sin(\omega t) = A\cos(\omega t + \phi)$, em que $A = \sqrt{x_0^2 + (v_0/\omega)^2}$ a partir dos dados iniciais $(x_0, v_0)$. Multiplicando $\ddot{x} + \omega^2 x = 0$ por $m\dot{x}$, obtém-se $\frac{d}{dt}(\frac{1}{2}m\dot{x}^2 + \frac{1}{2}kx^2) = 0$.
 
-## Worked example
+## Exemplo resolvido
 
-A block of mass $m = 2\text{ kg}$ on a frictionless table connects to a spring of stiffness $k = 50\text{ N/m}$. At $t = 0$ it is at $x_0 = 0.3\text{ m}$ with velocity $v_0 = 2\text{ m/s}$. Find $\omega$, amplitude $A$, total energy $E$ and maximum speed $v_{\max}$.
+Um bloco de massa $m = 2\text{ kg}$ sobre uma mesa sem atrito está conectado a uma mola de rigidez $k = 50\text{ N/m}$. Em $t = 0$, ele está em $x_0 = 0,3\text{ m}$ com velocidade $v_0 = 2\text{ m/s}$. Determine $\omega$, a amplitude $A$, a energia total $E$ e a velocidade máxima $v_{\max}$.
 
-Compute $\omega = \sqrt{k/m} = \sqrt{50/2} = 5\text{ rad/s}$. Find amplitude:
-$$A = \sqrt{x_0^2 + (v_0/\omega)^2} = \sqrt{0.3^2 + (2/5)^2} = \sqrt{0.09 + 0.16} = \sqrt{0.25} = 0.5\text{ m}.$$
-Total energy is $E = \frac{1}{2}k A^2 = \frac{1}{2}(50)(0.25) = 6.25\text{ J}$ (check: $\frac{1}{2}(2)(4) + \frac{1}{2}(50)(0.09) = 4 + 2.25 = 6.25\text{ J}$). Maximum speed is $v_{\max} = \omega A = 5(0.5) = 2.5\text{ m/s}$. Dimensional check: $\sqrt{(\text{N/m})/\text{kg}} = \text{s}^{-1}$.
+Calcule $\omega = \sqrt{k/m} = \sqrt{50/2} = 5\text{ rad/s}$. Encontre a amplitude:
+$$A = \sqrt{x_0^2 + (v_0/\omega)^2} = \sqrt{0,3^2 + (2/5)^2} = \sqrt{0,09 + 0,16} = \sqrt{0,25} = 0,5\text{ m}.$$
+A energia total é $E = \frac{1}{2}k A^2 = \frac{1}{2}(50)(0,25) = 6,25\text{ J}$ (verificação: $\frac{1}{2}(2)(4) + \frac{1}{2}(50)(0,09) = 4 + 2,25 = 6,25\text{ J}$). A velocidade máxima é $v_{\max} = \omega A = 5(0,5) = 2,5\text{ m/s}$. Verificação dimensional: $\sqrt{(\text{N/m})/\text{kg}} = \text{s}^{-1}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $k \to 0$, $\omega \to 0$ and the block drifts freely. For a hanging vertical spring, gravity shifts equilibrium by $y_{\text{eq}} = mg/k$ without altering $\omega = \sqrt{k/m}$. SHM breaks down at large spring stretches (anharmonicity or plastic yield) and for large pendulum swings where $\sin\theta < \theta$ lengthens the period by $1 + \theta_0^2/16$.
+Quando $k \to 0$, $\omega \to 0$ e o bloco se desloca livremente. Para uma mola vertical suspensa, a gravidade desloca o equilíbrio em $y_{\text{eq}} = mg/k$ sem alterar $\omega = \sqrt{k/m}$. O MHS deixa de valer para grandes alongamentos da mola (anarmonicidade ou deformação plástica) e para grandes oscilações do pêndulo, em que $\sin\theta < \theta$ aumenta o período em $1 + \theta_0^2/16$.
 
-### Common mistake
+### Erro comum
 
-Students frequently assume a larger amplitude produces a longer oscillation period in a spring-mass oscillator. In linear SHM, doubling $A$ doubles both the path length and the peak speed $v_{\max} = \omega A$, leaving $T = 2\pi\sqrt{m/k}$ completely unchanged.
+Os estudantes frequentemente supõem que uma amplitude maior produz um período de oscilação mais longo em um oscilador massa-mola. No MHS linear, dobrar $A$ dobra tanto o comprimento do percurso quanto a velocidade de pico $v_{\max} = \omega A$, deixando $T = 2\pi\sqrt{m/k}$ completamente inalterado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Equilibria and potential-energy stability and Homogeneous second-order ODEs. It prepares Damped harmonic oscillators, Coupled oscillators and normal modes and Quantum harmonic oscillator analytic eigenfunctions.
+Esta aula se baseia em Equilíbrios e estabilidade da energia potencial e em EDOs homogêneas de segunda ordem. Ela prepara para Osciladores harmônicos amortecidos, Osciladores acoplados e modos normais e Autofunções analíticas do oscilador harmônico quântico.

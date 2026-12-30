@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assignment maps and term denotation",
-    "section": "Assignment maps and term denotation",
+    "label": "Atribuições e denotação de termos",
+    "section": "Aplicações de atribuição e denotação de termos",
     "subgoals": [
-      "Evaluate compound first-order terms recursively in a finite arithmetic or modular structure under a given assignment",
-      "Count restricted variable assignments for a formula with k free variables over a finite domain of size d",
-      "Distinguish constant interpretations fixed by a structure from variable values supplied by an assignment"
+      "Calcular o valor de termos de primeira ordem compostos recursivamente em uma estrutura aritmética finita ou modular sob uma atribuição dada",
+      "Contar atribuições restritas de variáveis para uma fórmula com k variáveis livres sobre um domínio finito de tamanho d",
+      "Distinguir interpretações de constantes fixadas por uma estrutura dos valores de variáveis fornecidos por uma atribuição"
     ]
   },
   {
-    "label": "Single-variable updates and quantifier semantics",
-    "section": "Single-variable updates and quantifier semantics",
+    "label": "Atualizações de uma variável e semântica dos quantificadores",
+    "section": "Atualizações de uma única variável e semântica dos quantificadores",
     "subgoals": [
-      "Compute the output of sequential assignment updates s[x -> a][y -> b] for both distinct and colliding variables",
-      "Count how many assignments agree with a fixed assignment outside a specified subset of variables",
-      "Explain how shadowing occurs when an inner quantifier rebinds a variable name"
+      "Calcular o resultado de atualizações sequenciais de atribuição s[x -> a][y -> b] para variáveis distintas e coincidentes",
+      "Contar quantas atribuições coincidem com uma atribuição fixada fora de um subconjunto especificado de variáveis",
+      "Explicar como ocorre o sombreamento quando um quantificador interno religa um nome de variável"
     ]
   },
   {
-    "label": "Coincidence on free variables and term substitution",
-    "section": "Coincidence on free variables and term substitution",
+    "label": "Coincidência em variáveis livres e substituição de termos",
+    "section": "Coincidência nas variáveis livres e substituição de termos",
     "subgoals": [
-      "Verify the Term Substitution Lemma by comparing direct syntactic substitution against assignment update",
-      "Count equivalence classes of assignments that agree on the free variables of a given term or formula",
-      "Apply the Coincidence Lemma to ignore irrelevant variable coordinates during evaluation"
+      "Verificar o Lema da Substituição de Termos comparando a substituição sintática direta com a atualização de atribuição",
+      "Contar classes de equivalência de atribuições que coincidem nas variáveis livres de um termo ou fórmula dado",
+      "Aplicar o Lema da Coincidência para ignorar coordenadas de variáveis irrelevantes durante a avaliação"
     ]
   }
 ]

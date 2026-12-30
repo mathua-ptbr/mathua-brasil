@@ -1,29 +1,29 @@
 [
   {
-    "label": "The greedy invariant",
-    "section": "The greedy invariant",
+    "label": "O invariante do algoritmo guloso",
+    "section": "O invariante guloso",
     "subgoals": [
-      "Extract the minimum tentative distance",
-      "Settle a vertex only once",
-      "Relax the outgoing edges"
+      "Extrair a distância tentativa mínima",
+      "Fixar um vértice apenas uma vez",
+      "Relaxar as arestas de saída"
     ]
   },
   {
-    "label": "Correctness assumptions",
-    "section": "Correctness assumptions",
+    "label": "Hipóteses de correção",
+    "section": "Hipóteses de correção",
     "subgoals": [
-      "Identify nonnegative weights as necessary",
-      "Test connectivity for necessity",
-      "Reject distinct weights as irrelevant"
+      "Identificar pesos não negativos como necessários",
+      "Testar a conectividade quanto à necessidade",
+      "Rejeitar pesos distintos como irrelevantes"
     ]
   },
   {
-    "label": "Priority queues and negative edges",
-    "section": "Priority queues and negative edges",
+    "label": "Filas de prioridades e arestas negativas",
+    "section": "Filas de prioridades e arestas negativas",
     "subgoals": [
-      "Cost a binary-heap implementation",
-      "Cost an array implementation",
-      "Use Bellman-Ford when weights are negative"
+      "Estimar o custo de uma implementação com heap binário",
+      "Estimar o custo de uma implementação com vetor",
+      "Usar Bellman-Ford quando os pesos forem negativos"
     ]
   }
 ]

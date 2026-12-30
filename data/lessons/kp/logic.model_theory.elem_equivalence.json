@@ -1,29 +1,29 @@
 [
   {
-    "label": "Complete theories and elementary equivalence",
-    "section": "Complete theories and elementary equivalence",
+    "label": "Teorias completas e equivalência elementar",
+    "section": "Teorias completas e equivalência elementar",
     "subgoals": [
-      "Verify that elementary equivalence partitions structures by their complete first-order theories",
-      "Check whether a specific first-order sentence distinguishes two given relational or ordered structures",
-      "Contrast isomorphism with elementary equivalence on infinite structures of different cardinalities"
+      "Verificar que a equivalência elementar particiona as estruturas por suas teorias de primeira ordem completas",
+      "Verificar se uma sentença de primeira ordem específica distingue duas estruturas relacionais ou ordenadas dadas",
+      "Contrastar isomorfismo com equivalência elementar em estruturas infinitas de cardinalidades diferentes"
     ]
   },
   {
-    "label": "Finite structures: isomorphism equals elementary equivalence",
-    "section": "Finite structures: isomorphism equals elementary equivalence",
+    "label": "Estruturas finitas: isomorfismo é igual à equivalência elementar",
+    "section": "Estruturas finitas: isomorfismo equivale à equivalência elementar",
     "subgoals": [
-      "Count the atomic conjuncts needed in the complete character sentence of a finite relational structure",
-      "Explain why finite structures that are elementarily equivalent must be isomorphic",
-      "Count non-isomorphic structures versus labeled structures on a small finite universe"
+      "Contar os conjuntos atômicos necessários na sentença característica completa de uma estrutura relacional finita",
+      "Explicar por que estruturas finitas elementarmente equivalentes devem ser isomorfas",
+      "Contar estruturas não isomorfas versus estruturas rotuladas em um universo finito pequeno"
     ]
   },
   {
-    "label": "Quantifier rank and Ehrenfeucht-Fraisse equivalence",
-    "section": "Quantifier rank and Ehrenfeucht-Fraisse equivalence",
+    "label": "Posto de quantificadores e equivalência de Ehrenfeucht-Fraïssé",
+    "section": "Posto de quantificadores e equivalência de Ehrenfeucht-Fraïssé",
     "subgoals": [
-      "Compute the exact quantifier rank of a compound first-order formula from its syntax tree",
-      "Apply the 2^k - 1 threshold to decide whether two finite linear orders are k-elementarily equivalent",
-      "Relate agreement on rank-k sentences to winning strategies in k-round Ehrenfeucht-Fraisse games"
+      "Calcular o posto exato de quantificadores de uma fórmula de primeira ordem composta a partir de sua árvore sintática",
+      "Aplicar o limiar 2^k - 1 para decidir se duas ordens lineares finitas são k-elementarmente equivalentes",
+      "Relacionar a concordância em sentenças de posto k com estratégias vencedoras em jogos de Ehrenfeucht-Fraïssé de k rodadas"
     ]
   }
 ]

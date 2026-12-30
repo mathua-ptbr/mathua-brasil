@@ -1,19 +1,19 @@
-# The exponent of a prime in a factorial
+# O expoente de um primo em um fatorial
 
-## Powers of the prime in the factorial
+## Potências do primo no fatorial
 
-A factorial multiplies every number up to n, and each of them may contain several copies of a prime. The exponent of that prime in the whole product is the total number of copies across all the factors.
+Um fatorial multiplica todos os números até n, e cada um deles pode conter várias cópias de um primo. O expoente desse primo no produto todo é o número total de cópias em todos os fatores.
 
-So the question is a counting one, and the count can be taken by powers rather than by factoring each number.
+Portanto, a questão é de contagem, e a contagem pode ser feita por potências em vez de fatorar cada número.
 
-## Counting with floors
+## Contando com partes inteiras
 
-The multiples of the prime up to n each contribute one copy, giving the floor of n divided by the prime. Multiples of its square contribute a second copy, multiples of its cube a third, and so on until the power exceeds n.
+Os múltiplos do primo até n contribuem cada um com uma cópia, dando a parte inteira de n dividido pelo primo. Os múltiplos do seu quadrado contribuem com uma segunda cópia, os múltiplos do seu cubo com uma terceira, e assim por diante até que a potência ultrapasse n.
 
-Adding those floors gives the exponent, and the sum terminates because the powers eventually pass n.
+Somando essas partes inteiras, obtém-se o expoente, e a soma termina porque as potências acabam ultrapassando n.
 
-## Why each power is counted once
+## Por que cada potência é contada uma vez
 
-A number divisible by the cube of the prime is counted at the first power, at the square and at the cube, which is exactly the three copies it contains. Counting by powers instead of by numbers is what makes the method short.
+Um número divisível pelo cubo do primo é contado na primeira potência, no quadrado e no cubo, o que corresponde exatamente às três cópias que ele contém. Contar por potências em vez de por números é o que torna o método curto.
 
-That is Legendre's formula, and it is the standard way to get the exponent of a prime in a factorial without any factorisation at all.
+Essa é a fórmula de Legendre, e é a maneira padrão de obter o expoente de um primo em um fatorial sem nenhuma fatoração.

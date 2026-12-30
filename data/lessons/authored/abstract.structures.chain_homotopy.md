@@ -1,21 +1,21 @@
-# Chain homotopies
+# Homotopias de cadeia
 
-A chain homotopy witnesses that two chain maps induce the same map on homology. It is the chain-level version of a homotopy.
+Uma homotopia de cadeia atesta que dois mapas de cadeia induzem o mesmo mapa na homologia. É a versão, no nível das cadeias, de uma homotopia.
 
-## Definition
+## Definição
 
-A homotopy \(s\) satisfies \(f-g=\partial s+s\partial\), so the two maps agree after passing to homology.
+Uma homotopia \(s\) satisfaz \(f-g=\partial s+s\partial\), de modo que os dois mapas coincidem após passar à homologia.
 
-## Boundary
+## Fronteira
 
-The boundary operator squares to zero, which is what makes homology well defined.
+O operador de fronteira ao quadrado é zero, e é isso que torna a homologia bem definida.
 
-## Components
+## Componentes
 
-A homotopy on a complex of length n has one component per degree.
+Uma homotopia em um complexo de comprimento n tem uma componente por grau.
 
-To check your understanding, write the relation, apply twice and index the degrees.
+Para verificar seu entendimento, escreva a relação, aplique duas vezes e indexe os graus.
 
-Chain homotopy is the correct notion of sameness for chain maps.
+A homotopia de cadeia é a noção correta de igualdade para mapas de cadeia.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

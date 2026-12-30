@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parameterisation",
-    "section": "The parameterisation",
+    "label": "Parametrização",
+    "section": "A parametrização",
     "subgoals": [
-      "Discretise the control",
-      "Integrate forward",
-      "Recover the state trajectory"
+      "Discretizar o controle",
+      "Integrar para frente",
+      "Recuperar a trajetória de estado"
     ]
   },
   {
-    "label": "Sensitivity",
-    "section": "The sensitivity",
+    "label": "Sensibilidade",
+    "section": "A sensibilidade",
     "subgoals": [
-      "Propagate derivatives",
-      "Use an adjoint pass",
-      "Pay once per horizon"
+      "Propagar as derivadas",
+      "Usar uma passagem adjunta",
+      "Pagar uma vez por horizonte"
     ]
   },
   {
-    "label": "The weakness",
-    "section": "The weakness",
+    "label": "A fraqueza",
+    "section": "A fraqueza",
     "subgoals": [
-      "Amplify early changes",
-      "Struggle with unstable dynamics",
-      "See long-horizon conditioning"
+      "Amplificar mudanças iniciais",
+      "Ter dificuldade com dinâmicas instáveis",
+      "Ver o condicionamento de horizonte longo"
     ]
   }
 ]

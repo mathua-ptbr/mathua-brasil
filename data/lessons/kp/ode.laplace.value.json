@@ -1,29 +1,29 @@
 [
   {
-    "label": "The transform of a power",
-    "section": "The transform of a power",
+    "label": "A transformada de uma potência",
+    "section": "A transformada de uma potência",
     "subgoals": [
-      "State the transform",
-      "Substitute a value",
-      "Note the convergence condition"
+      "Enunciar a transformada",
+      "Substituir um valor",
+      "Observar a condição de convergência"
     ]
   },
   {
-    "label": "Evaluating at a point",
-    "section": "Evaluating at a point",
+    "label": "Calcular o valor em um ponto",
+    "section": "Calculando em um ponto",
     "subgoals": [
-      "Choose the value one",
-      "See the answer become the factorial",
-      "Keep the transform variable in view"
+      "Escolher o valor um",
+      "Ver a resposta se tornar o fatorial",
+      "Manter a variável da transformada em vista"
     ]
   },
   {
-    "label": "Why the factorial appears",
-    "section": "Why the factorial appears",
+    "label": "Por que o fatorial aparece",
+    "section": "Por que o fatorial aparece",
     "subgoals": [
-      "Integrate by parts repeatedly",
-      "Bring the exponent down",
-      "Connect it to the derivative rule"
+      "Integrar por partes repetidamente",
+      "Trazer o expoente para baixo",
+      "Conectar isso à regra da derivada"
     ]
   }
 ]

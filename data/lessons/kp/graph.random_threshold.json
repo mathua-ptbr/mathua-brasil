@@ -1,29 +1,29 @@
 [
   {
-    "label": "The model G(n,p)",
-    "section": "The model G(n,p)",
+    "label": "O modelo G(n,p)",
+    "section": "O modelo G(n,p)",
     "subgoals": [
-      "Draw each edge independently",
-      "Average the binomial edge count",
-      "Jump at a threshold"
+      "Sortear cada aresta de forma independente",
+      "Calcular a média do número binomial de arestas",
+      "Saltar em um limiar"
     ]
   },
   {
-    "label": "Worked: the giant component",
-    "section": "Worked: the giant component",
+    "label": "Resolvido: a componente gigante",
+    "section": "Resolvido: a componente gigante",
     "subgoals": [
-      "Set p equal to c over n",
-      "Below c equal to 1 keep components logarithmic",
-      "Above c equal to 1 find a linear giant"
+      "Igualar p a c sobre n",
+      "Abaixo de c igual a 1, manter as componentes logarítmicas",
+      "Acima de c igual a 1, encontrar uma gigante linear"
     ]
   },
   {
-    "label": "Connectivity and isolated vertices",
-    "section": "Connectivity and isolated vertices",
+    "label": "Conectividade e vértices isolados",
+    "section": "Conexidade e vértices isolados",
     "subgoals": [
-      "Order connectivity after the giant threshold",
-      "Track the expected isolated vertices",
-      "Read the threshold (log n)/n"
+      "Ordenar a conectividade após o limiar da gigante",
+      "Acompanhar os vértices isolados esperados",
+      "Ler o limiar (log n)/n"
     ]
   }
 ]

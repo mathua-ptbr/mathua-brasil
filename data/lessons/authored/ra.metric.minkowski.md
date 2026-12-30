@@ -1,19 +1,19 @@
-# Minkowski's inequality
+# Desigualdade de Minkowski
 
-Minkowski's inequality is the triangle inequality for Lp norms. It says the norm of a sum is at most the sum of the norms.
+A desigualdade de Minkowski é a desigualdade triangular para normas Lp. Ela diz que a norma de uma soma é no máximo a soma das normas.
 
-## The triangle inequality
+## A desigualdade triangular
 
-For two vectors, the norm of their sum is at most the sum of their norms. On Euclidean space this is the ordinary triangle inequality. The inequality is what makes Lp a normed space.
+Para dois vetores, a norma da soma é no máximo a soma das normas. No espaço euclidiano, esta é a desigualdade triangular usual. A desigualdade é o que faz de Lp um espaço normado.
 
-## Norm of a sum
+## Norma de uma soma
 
-Add the vectors componentwise and then compute the norm. The result is bounded by the two separate norms. The finite examples check the bound directly.
+Some os vetores componente a componente e então calcule a norma. O resultado é limitado pelas duas normas separadas. Os exemplos finitos verificam o limite diretamente.
 
-## Equality case
+## Caso de igualdade
 
-Equality holds when the vectors are nonnegative scalar multiples of one another. The proportionality constant is the scalar. This is the equality condition in the triangle inequality.
+A igualdade vale quando os vetores são múltiplos escalares não negativos um do outro. A constante de proporcionalidade é o escalar. Esta é a condição de igualdade na desigualdade triangular.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

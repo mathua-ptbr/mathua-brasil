@@ -1,29 +1,29 @@
 [
   {
-    "label": "Iteration Matrices",
-    "section": "Iteration Matrices",
+    "label": "Matrizes de iteração",
+    "section": "Matrizes de Iteração",
     "subgoals": [
-      "Explain the idea behind iteration matrices.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das matrizes de iteração.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Spectral Radius",
-    "section": "Spectral Radius",
+    "label": "Raio espectral",
+    "section": "Raio Espectral",
     "subgoals": [
-      "Explain the idea behind spectral radius.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás do raio espectral.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Practical Tests",
-    "section": "Practical Tests",
+    "label": "Testes práticos",
+    "section": "Testes Práticos",
     "subgoals": [
-      "Explain the idea behind practical tests.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás dos testes práticos.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

@@ -1,37 +1,37 @@
-# Genetic toggle switch and transcriptional bistability
+# Interruptor genético do tipo toggle e bistabilidade transcricional
 
-A genetic toggle switch consists of two genes that repress each other. Each gene produces a repressor of the other promoter, and each protein degrades linearly. For strong enough cooperativity and production, the symmetric state where both proteins are equal becomes unstable and two stable asymmetric states appear, giving a memory device that can settle into either high-low state.
+Um interruptor genético do tipo toggle consiste em dois genes que se reprimem mutuamente. Cada gene produz um repressor do promotor do outro, e cada proteína se degrada linearmente. Para cooperatividade e produção suficientemente fortes, o estado simétrico em que ambas as proteínas são iguais torna-se instável e dois estados assimétricos estáveis aparecem, dando um dispositivo de memória que pode se estabilizar em qualquer um dos estados alto-baixo.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $m_1(t),m_2(t)\ge 0$ be concentrations of two repressor proteins. Each gene is transcribed at rate $\alpha/(1+(m_j/K)^n)$ where $\alpha>0$ is maximal production, $K>0$ is the repression threshold, $n>0$ is the Hill coefficient and $j$ is the opposite gene. Both proteins degrade at the same first-order rate $\delta>0$, so $dm_1/dt=\frac{\alpha}{1+(m_2/K)^n}-\delta m_1$ and $dm_2/dt=\frac{\alpha}{1+(m_1/K)^n}-\delta m_2$. Transcription and translation are lumped into a single production rate, degradation is linear and no delays, noise or activator binding are included.
+Sejam $m_1(t),m_2(t)\ge 0$ as concentrações de duas proteínas repressoras. Cada gene é transcrito à taxa $\alpha/(1+(m_j/K)^n)$ em que $\alpha>0$ é a produção máxima, $K>0$ é o limiar de repressão, $n>0$ é o coeficiente de Hill e $j$ é o gene oposto. Ambas as proteínas se degradam à mesma taxa de primeira ordem $\delta>0$, de modo que $dm_1/dt=\frac{\alpha}{1+(m_2/K)^n}-\delta m_1$ e $dm_2/dt=\frac{\alpha}{1+(m_1/K)^n}-\delta m_2$. A transcrição e a tradução são agrupadas em uma única taxa de produção, a degradação é linear e não são incluídos atrasos, ruído nem ligação de ativadores.
 
-## Genetic toggle switch equations
+## Equações do interruptor genético do tipo toggle
 
-The toggle switch equations are $\dot m_1=\frac{\alpha}{1+(m_2/K)^n}-\delta m_1$ and $\dot m_2=\frac{\alpha}{1+(m_1/K)^n}-\delta m_2$. The nullcline of $m_1$ is $m_1=f(m_2)=\frac{\alpha/\delta}{1+(m_2/K)^n}$, a decreasing sigmoidal curve. The nullcline of $m_2$ is the mirror image $m_2=f(m_1)$. Steady states are intersections of the two nullclines. The symmetric state $m_1=m_2=m^*$ always satisfies $m^*=\frac{\alpha/\delta}{1+(m^*/K)^n}$. Define dimensionless $x=m^*/K$ and $A=\frac{\alpha}{\delta K}$. Then the symmetric fixed point satisfies $x(1+x^n)=A$. Because the left side is strictly increasing in $x\ge 0$, there is a unique symmetric fixed point for every $A>0$.
+As equações do interruptor do tipo toggle são $\dot m_1=\frac{\alpha}{1+(m_2/K)^n}-\delta m_1$ e $\dot m_2=\frac{\alpha}{1+(m_1/K)^n}-\delta m_2$. A nulclina de $m_1$ é $m_1=f(m_2)=\frac{\alpha/\delta}{1+(m_2/K)^n}$, uma curva sigmoide decrescente. A nulclina de $m_2$ é a imagem espelhada $m_2=f(m_1)$. Os estados estacionários são as interseções das duas nulclinas. O estado simétrico $m_1=m_2=m^*$ sempre satisfaz $m^*=\frac{\alpha/\delta}{1+(m^*/K)^n}$. Defina as variáveis adimensionais $x=m^*/K$ e $A=\frac{\alpha}{\delta K}$. Então o ponto fixo simétrico satisfaz $x(1+x^n)=A$. Como o lado esquerdo é estritamente crescente em $x\ge 0$, existe um único ponto fixo simétrico para todo $A>0$.
 
-## Symmetric steady states and stability
+## Estados estacionários simétricos e estabilidade
 
-Linearize around the symmetric fixed point $m_1=m_2=m^*$. The Jacobian is $\begin{pmatrix}-\delta&f'(m^*)\\f'(m^*)&-\delta\end{pmatrix}$ where $f'(m^*)<0$. The eigenvalues are $-\delta+f'(m^*)$ and $-\delta-f'(m^*)$; the second is always negative because $f'<0$. The symmetric state is stable if $-\delta+f'(m^*)<0$, that is $|f'(m^*)|<\delta$, and unstable if $|f'(m^*)|>\delta$. Differentiating $f$ using $\alpha/\delta=m^*(1+x^n)$ gives $|f'(m^*)|=\delta\frac{n x^n}{1+x^n}$. Therefore the symmetric state is unstable exactly when $\frac{n x^n}{1+x^n}>1$. The derivative magnitude is the magnitude of the nullcline slope in protein concentration units.
+Linearize em torno do ponto fixo simétrico $m_1=m_2=m^*$. O jacobiano é $\begin{pmatrix}-\delta&f'(m^*)\\f'(m^*)&-\delta\end{pmatrix}$ em que $f'(m^*)<0$. Os autovalores são $-\delta+f'(m^*)$ e $-\delta-f'(m^*)$; o segundo é sempre negativo porque $f'<0$. O estado simétrico é estável se $-\delta+f'(m^*)<0$, isto é, $|f'(m^*)|<\delta$, e instável se $|f'(m^*)|>\delta$. Derivando $f$ usando $\alpha/\delta=m^*(1+x^n)$ obtém-se $|f'(m^*)|=\delta\frac{n x^n}{1+x^n}$. Portanto, o estado simétrico é instável exatamente quando $\frac{n x^n}{1+x^n}>1$. O módulo da derivada é o módulo da inclinação da nulclina em unidades de concentração de proteína.
 
-## Derivation
+## Dedução
 
-### Bistability threshold
+### Limiar de bistabilidade
 
-The onset of bistability occurs when the symmetric fixed point loses stability at $\frac{n x^n}{1+x^n}=1$. Solving gives $(n-1)x^n=1$ and $x_*=(1/(n-1))^{1/n}$ for $n>1$. Substituting into $A=x(1+x^n)$ gives the critical dimensionless production $A_c=\frac{n}{n-1}\left(\frac{1}{n-1}\right)^{1/n}$. For $n=2$ this simplifies to $A_c=2\cdot 1^{1/2}=2$. Since $A=\alpha/(\delta K)$, the critical production is $\alpha_c=A_c\delta K$. For $A<A_c$ the symmetric state is stable and there is one stable equilibrium. For $A>A_c$ the symmetric state is unstable and two asymmetric stable states appear, corresponding to gene 1 high and gene 2 low or the reverse. Larger Hill cooperativity $n$ lowers $A_c$ slightly and makes switching sharper.
+O início da bistabilidade ocorre quando o ponto fixo simétrico perde a estabilidade em $\frac{n x^n}{1+x^n}=1$. Resolvendo, obtém-se $(n-1)x^n=1$ e $x_*=(1/(n-1))^{1/n}$ para $n>1$. Substituindo em $A=x(1+x^n)$ obtém-se a produção adimensional crítica $A_c=\frac{n}{n-1}\left(\frac{1}{n-1}\right)^{1/n}$. Para $n=2$ isso se simplifica para $A_c=2\cdot 1^{1/2}=2$. Como $A=\alpha/(\delta K)$, a produção crítica é $\alpha_c=A_c\delta K$. Para $A<A_c$ o estado simétrico é estável e há um equilíbrio estável. Para $A>A_c$ o estado simétrico é instável e dois estados assimétricos estáveis aparecem, correspondendo ao gene 1 alto e gene 2 baixo ou o inverso. Uma cooperatividade de Hill $n$ maior diminui ligeiramente $A_c$ e torna a comutação mais abrupta.
 
-## Worked example
+## Exemplo resolvido
 
-Take $\delta=1$ per hour, $K=50$ and $n=2$. The critical dimensionless production is $A_c=2$, so the critical production rate is $\alpha_c=2\cdot 1\cdot 50=100$ per hour. If $\alpha=200>100$ the symmetric state is unstable and the toggle is bistable. At the symmetric state for $\alpha=200$, solving $x(1+x^2)=200/(1\cdot 50)=4$ gives $x\approx 1.3797$ (since $1.3797(1+1.9036)\approx 4.006$), so $m^*=Kx\approx 69.0$. The slope magnitude at this state is $2x^2/(1+x^2)=2(1.9036)/(2.9036)\approx 1.311>1$, confirming instability of the symmetric state. Production at $x=1$ is $\frac{200}{1+1}=100$ per hour.
+Tome $\delta=1$ por hora, $K=50$ e $n=2$. A produção adimensional crítica é $A_c=2$, então a taxa de produção crítica é $\alpha_c=2\cdot 1\cdot 50=100$ por hora. Se $\alpha=200>100$ o estado simétrico é instável e o toggle é bistável. No estado simétrico para $\alpha=200$, resolver $x(1+x^2)=200/(1\cdot 50)=4$ dá $x\approx 1{,}3797$ (pois $1{,}3797(1+1{,}9036)\approx 4{,}006$), logo $m^*=Kx\approx 69{,}0$. O módulo da inclinação nesse estado é $2x^2/(1+x^2)=2(1{,}9036)/(2{,}9036)\approx 1{,}311>1$, confirmando a instabilidade do estado simétrico. A produção em $x=1$ é $\frac{200}{1+1}=100$ por hora.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The simple toggle ignores mRNA dynamics, which add delay and can cause oscillations rather than stable bistability. It also assumes identical genes and equal degradation rates; asymmetric production or degradation shifts the threshold and can eliminate one of the two stable states. Noise near the unstable symmetric state can switch the system between states, so deterministic bistability does not imply permanent memory in a small cell. For $n=1$ there is no positive threshold because $n/(n-1)$ diverges; a non-cooperative mutual repressor system cannot produce bistability in this model. Finally, the threshold formula depends on lumping transcription and translation into one rate; separating them changes the effective Hill coefficient and timing.
+O toggle simples ignora a dinâmica do mRNA, que adiciona atraso e pode causar oscilações em vez de bistabilidade estável. Ele também supõe genes idênticos e taxas de degradação iguais; produção ou degradação assimétricas deslocam o limiar e podem eliminar um dos dois estados estáveis. O ruído próximo ao estado simétrico instável pode alternar o sistema entre os estados, de modo que a bistabilidade determinística não implica memória permanente em uma célula pequena. Para $n=1$ não há limiar positivo porque $n/(n-1)$ diverge; um sistema de repressão mútua não cooperativa não pode produzir bistabilidade neste modelo. Por fim, a fórmula do limiar depende de agrupar transcrição e tradução em uma única taxa; separá-las altera o coeficiente de Hill efetivo e a escala de tempo.
 
-### Common mistake
+### Erro comum
 
-Students often assume any mutual repression gives bistability. For $n=1$ or small $A$ the symmetric state remains stable and there is only one steady state. Another mistake is to evaluate the derivative of the production function without the factor $1/K$ or to compare $|f'|$ against $\alpha$ instead of the degradation rate $\delta$, which have different units. Finally, they may call the symmetric state unstable whenever $A>0$; the threshold is $A>A_c$.
+Os estudantes frequentemente supõem que qualquer repressão mútua produz bistabilidade. Para $n=1$ ou $A$ pequeno, o estado simétrico permanece estável e há apenas um estado estacionário. Outro erro é calcular a derivada da função de produção sem o fator $1/K$ ou comparar $|f'|$ com $\alpha$ em vez da taxa de degradação $\delta$, que têm unidades diferentes. Por fim, podem chamar o estado simétrico de instável sempre que $A>0$; o limiar é $A>A_c$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Hill cooperativity and one-dimensional stability. It leads to the repressilator, synthetic gene circuits and cell-fate bistability.
+Esta aula se baseia na cooperatividade de Hill e na estabilidade unidimensional. Ela leva ao repressilator, aos circuitos genéticos sintéticos e à bistabilidade de destino celular.

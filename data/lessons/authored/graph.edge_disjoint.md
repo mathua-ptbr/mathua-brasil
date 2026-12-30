@@ -1,21 +1,21 @@
-# Edge-disjoint paths
+# Caminhos arestas-disjuntos
 
-Menger's theorem in its edge form equates the maximum number of edge-disjoint paths with the minimum size of an edge cut.
+O teorema de Menger em sua forma de arestas iguala o número máximo de caminhos arestas-disjuntos ao tamanho mínimo de um corte de arestas.
 
-## The edge form
+## A forma de arestas
 
-The maximum number of pairwise edge-disjoint paths from \(s\) to \(t\) equals the minimum number of edges whose removal separates \(s\) from \(t\). The value is the edge connectivity between the two vertices.
+O número máximo de caminhos dois a dois arestas-disjuntos de \(s\) a \(t\) é igual ao número mínimo de arestas cuja remoção separa \(s\) de \(t\). Esse valor é a conectividade de arestas entre os dois vértices.
 
-## Global connectivity
+## Conectividade global
 
-The edge connectivity of a connected graph is the minimum number of edges whose removal disconnects it. It is bounded above by the minimum degree, and a complete graph on \(n\) vertices attains \(n-1\).
+A conectividade de arestas de um grafo conexo é o número mínimo de arestas cuja remoção o desconecta. Ela é limitada superiormente pelo grau mínimo, e um grafo completo com \(n\) vértices atinge \(n-1\).
 
-## Small values
+## Valores pequenos
 
-A path has edge connectivity one, a cycle has two, and a tree has one because every edge is a bridge. These values are also the numbers of edge-disjoint paths between suitable endpoint pairs.
+Um caminho tem conectividade de arestas um, um ciclo tem dois, e uma árvore tem um porque toda aresta é uma ponte. Esses valores também são os números de caminhos arestas-disjuntos entre pares de extremidades adequados.
 
-To check your understanding, pack edge-disjoint paths, bound by the minimum degree and check a path.
+Para verificar sua compreensão, empacote caminhos arestas-disjuntos, limite pelo grau mínimo e verifique um caminho.
 
-Paths that share no edge and edges whose removal separates two vertices are dual quantities.
+Caminhos que não compartilham nenhuma aresta e arestas cuja remoção separa dois vértices são quantidades duais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

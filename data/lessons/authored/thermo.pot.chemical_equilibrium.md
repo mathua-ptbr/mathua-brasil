@@ -1,53 +1,53 @@
-# Law of mass action in chemical thermodynamics
+# Lei da ação das massas na termodinâmica química
 
-When reacting gases or solutes reach chemical equilibrium at constant temperature and pressure, reactants do not vanish completely: instead, forward and reverse conversions balance at a composition that minimizes total Gibbs free energy. Minimizing $G$ with respect to the extent of reaction produces the **law of mass action**, fixing a single temperature-dependent equilibrium constant $K(T)$ that controls product yields across chemistry, combustion and astrophysics.
+Quando gases ou solutos reagentes atingem o equilíbrio químico a temperatura e pressão constantes, os reagentes não desaparecem completamente: em vez disso, as conversões direta e inversa se equilibram em uma composição que minimiza a energia livre de Gibbs total. Minimizar $G$ em relação ao grau de avanço da reação produz a **lei da ação das massas**, fixando uma única constante de equilíbrio $K(T)$ dependente da temperatura que controla os rendimentos de produtos em química, combustão e astrofísica.
 
-## Reaction Gibbs energy and equilibrium constant K
+## Energia de Gibbs de reação e constante de equilíbrio K
 
-For a chemical reaction $\sum_i \nu_i A_i = 0$ (with $\nu_i > 0$ for products and $\nu_i < 0$ for reactants), the reaction Gibbs energy is $\Delta_r G = \sum_i \nu_i \mu_i = \Delta_r G^0 + RT \ln Q$, where $Q = \prod_i (P_i / P^0)^{\nu_i}$ is the reaction quotient. At equilibrium ($\Delta_r G = 0$, $Q = K$),
+Para uma reação química $\sum_i \nu_i A_i = 0$ (com $\nu_i > 0$ para produtos e $\nu_i < 0$ para reagentes), a energia de Gibbs de reação é $\Delta_r G = \sum_i \nu_i \mu_i = \Delta_r G^0 + RT \ln Q$, onde $Q = \prod_i (P_i / P^0)^{\nu_i}$ é o quociente de reação. No equilíbrio ($\Delta_r G = 0$, $Q = K$),
 $$\Delta_r G^0 = -RT \ln K, \qquad K = \exp\!\left(-\frac{\Delta_r G^0}{RT}\right).$$
-When $Q < K$, $\Delta_r G < 0$ and the reaction proceeds forward; when $Q > K$, it proceeds in reverse.
+Quando $Q < K$, $\Delta_r G < 0$ e a reação avança no sentido direto; quando $Q > K$, ela avança no sentido inverso.
 
-## Law of mass action for gas-phase partial pressures
+## Lei da ação das massas para pressões parciais na fase gasosa
 
-For an ideal gas mixture at equilibrium, the pressure equilibrium constant $K_p$ satisfies the **law of mass action**:
+Para uma mistura de gases ideais em equilíbrio, a constante de equilíbrio em pressões $K_p$ satisfaz a **lei da ação das massas**:
 $$K_p(T) = \prod_i \left(\frac{P_i}{P^0}\right)^{\nu_i}.$$
-If total pressure changes at fixed $T$, partial pressures $P_i = x_i P$ shift according to Le Chatelier's principle whenever $\Delta \nu = \sum_i \nu_i \neq 0$.
+Se a pressão total varia com $T$ fixo, as pressões parciais $P_i = x_i P$ se deslocam de acordo com o princípio de Le Chatelier sempre que $\Delta \nu = \sum_i \nu_i \neq 0$.
 
-## Van 't Hoff temperature dependence of K
+## Dependência de K com a temperatura pela equação de van 't Hoff
 
-Differentiating $\ln K = -\Delta_r G^0/(RT) = -\Delta_r H^0/(RT) + \Delta_r S^0/R$ with respect to $T$ yields the **van 't Hoff equation**:
+Derivando $\ln K = -\Delta_r G^0/(RT) = -\Delta_r H^0/(RT) + \Delta_r S^0/R$ em relação a $T$, obtém-se a **equação de van 't Hoff**:
 $$\frac{d(\ln K)}{dT} = \frac{\Delta_r H^0}{R T^2} \implies \ln\!\left(\frac{K_2}{K_1}\right) = -\frac{\Delta_r H^0}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right).$$
-Raising $T$ increases $K$ for endothermic reactions ($\Delta_r H^0 > 0$) and decreases $K$ for exothermic reactions ($\Delta_r H^0 < 0$).
+Aumentar $T$ aumenta $K$ para reações endotérmicas ($\Delta_r H^0 > 0$) e diminui $K$ para reações exotérmicas ($\Delta_r H^0 < 0$).
 
-## Definition
+## Definição
 
-The **extent of reaction** $\xi$ ($\text{mol}$) tracks composition changes via $dn_i = \nu_i\,d\xi$. **Standard reaction Gibbs energy** $\Delta_r G^0 = \sum_i \nu_i \mu_i^0(T)$ and **standard reaction enthalpy** $\Delta_r H^0$ have SI units $\text{J/mol}$, while the **thermodynamic equilibrium constant** $K$ and reaction quotient $Q$ are strictly dimensionless (referenced to standard pressure $P^0 = 10^5\text{ Pa}$).
+O **grau de avanço da reação** $\xi$ ($\text{mol}$) acompanha as variações de composição por meio de $dn_i = \nu_i\,d\xi$. A **energia de Gibbs padrão de reação** $\Delta_r G^0 = \sum_i \nu_i \mu_i^0(T)$ e a **entalpia padrão de reação** $\Delta_r H^0$ têm unidades SI $\text{J/mol}$, enquanto a **constante de equilíbrio termodinâmica** $K$ e o quociente de reação $Q$ são estritamente adimensionais (referenciados à pressão padrão $P^0 = 10^5\text{ Pa}$).
 
-## Derivation
+## Dedução
 
-At fixed $T$ and $P$, the total Gibbs differential for a reacting mixture is $dG = \sum_i \mu_i\,dn_i = \left(\sum_i \nu_i \mu_i\right) d\xi$. Equilibrium requires $(\partial G/\partial \xi)_{T,P} = \sum_i \nu_i \mu_i = 0$. Substituting the ideal-gas chemical potential $\mu_i = \mu_i^0(T) + RT \ln(P_i / P^0)$ yields
+Com $T$ e $P$ fixos, o diferencial total de Gibbs para uma mistura reagente é $dG = \sum_i \mu_i\,dn_i = \left(\sum_i \nu_i \mu_i\right) d\xi$. O equilíbrio exige $(\partial G/\partial \xi)_{T,P} = \sum_i \nu_i \mu_i = 0$. Substituindo o potencial químico do gás ideal $\mu_i = \mu_i^0(T) + RT \ln(P_i / P^0)$, obtém-se
 $$\sum_i \nu_i \mu_i^0(T) + RT \sum_i \nu_i \ln\!\left(\frac{P_i}{P^0}\right) = 0 \implies \Delta_r G^0 + RT \ln\prod_i \left(\frac{P_i}{P^0}\right)^{\nu_i} = 0.$$
-Exponentiating gives $\prod_i (P_i/P^0)^{\nu_i} = \exp(-\Delta_r G^0/(RT)) \equiv K(T)$. Applying the Gibbs-Helmholtz identity $\partial(\Delta_r G^0/T)/\partial T = -\Delta_r H^0/T^2$ immediately produces $d(\ln K)/dT = \Delta_r H^0/(RT^2)$.
+Exponenciando, resulta $\prod_i (P_i/P^0)^{\nu_i} = \exp(-\Delta_r G^0/(RT)) \equiv K(T)$. Aplicando a identidade de Gibbs-Helmholtz $\partial(\Delta_r G^0/T)/\partial T = -\Delta_r H^0/T^2$, obtém-se imediatamente $d(\ln K)/dT = \Delta_r H^0/(RT^2)$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the gas dissociation $A_2(g) \rightleftharpoons 2A(g)$ with $K_p = 4.0$ at $T = 500\text{ K}$ (referenced to $P^0 = 1.0\text{ bar}$). Find $\Delta_r G^0$, and find the equilibrium partial pressure $P_A$ if $P_{A_2} = 0.25\text{ bar}$.
+Considere a dissociação gasosa $A_2(g) \rightleftharpoons 2A(g)$ com $K_p = 4.0$ a $T = 500\text{ K}$ (referenciada a $P^0 = 1.0\text{ bar}$). Determine $\Delta_r G^0$ e encontre a pressão parcial de equilíbrio $P_A$ se $P_{A_2} = 0.25\text{ bar}$.
 
-Using $R = 8.314\text{ J/(mol}\cdot\text{K)}$ and $\ln 4 \approx 1.3863$:
+Usando $R = 8.314\text{ J/(mol}\cdot\text{K)}$ e $\ln 4 \approx 1.3863$:
 $$\Delta_r G^0 = -RT\ln K_p = -(8.314)(500)(1.3863) = -5763\text{ J/mol} = -5.76\text{ kJ/mol}.$$
-By the law of mass action, $K_p = (P_A/P^0)^2 / (P_{A_2}/P^0)$:
+Pela lei da ação das massas, $K_p = (P_A/P^0)^2 / (P_{A_2}/P^0)$:
 $$\left(\frac{P_A}{P^0}\right)^2 = K_p \left(\frac{P_{A_2}}{P^0}\right) = 4.0 \times 0.25 = 1.00 \implies P_A = 1.00\text{ bar}.$$
-Dimensional check: $P_i/P^0$ is dimensionless, matching dimensionless $K_p$ and $RT$ yields $\text{J/mol}$ for $\Delta_r G^0$.
+Verificação dimensional: $P_i/P^0$ é adimensional, compatível com $K_p$ adimensional, e $RT$ fornece $\text{J/mol}$ para $\Delta_r G^0$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $\Delta_r G^0 \ll -RT$, $K \gg 1$ and equilibrium lies overwhelmingly toward products; when $\Delta_r G^0 \gg +RT$, $K \ll 1$ and almost no product forms. When $\Delta \nu = 0$ (equal moles of gas on both sides, as in $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$), changing total pressure leaves equilibrium mole fractions invariant. For high-pressure real gases or concentrated ionic solutions, partial pressures must be replaced by fugacities or activities to account for intermolecular interactions.
+Quando $\Delta_r G^0 \ll -RT$, $K \gg 1$ e o equilíbrio está fortemente deslocado para os produtos; quando $\Delta_r G^0 \gg +RT$, $K \ll 1$ e quase nenhum produto se forma. Quando $\Delta \nu = 0$ (mesmo número de mols de gás em ambos os lados, como em $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$), variar a pressão total deixa as frações molares de equilíbrio invariantes. Para gases reais a altas pressões ou soluções iônicas concentradas, as pressões parciais devem ser substituídas por fugacidades ou atividades para levar em conta as interações intermoleculares.
 
-### Common mistake
+### Erro comum
 
-Thinking that $\Delta_r G^0 = 0$ at chemical equilibrium confuses the *standard* reaction Gibbs energy $\Delta_r G^0$ with the *actual* reaction Gibbs energy $\Delta_r G$. At equilibrium $\Delta_r G = 0$, whereas $\Delta_r G^0 = -RT \ln K$ is nonzero whenever $K \neq 1$.
+Pensar que $\Delta_r G^0 = 0$ no equilíbrio químico confunde a energia de Gibbs de reação *padrão* $\Delta_r G^0$ com a energia de Gibbs de reação *efetiva* $\Delta_r G$. No equilíbrio, $\Delta_r G = 0$, enquanto $\Delta_r G^0 = -RT \ln K$ é não nulo sempre que $K \neq 1$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Chemical potential and diffusive equilibrium.
+Esta aula se baseia em Potencial químico e equilíbrio difusivo.

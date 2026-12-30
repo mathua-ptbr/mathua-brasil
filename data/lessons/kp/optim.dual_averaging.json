@@ -1,29 +1,29 @@
 [
   {
-    "label": "Running average",
-    "section": "The running average",
+    "label": "Média móvel",
+    "section": "A média acumulada",
     "subgoals": [
-      "Accumulate gradients in the dual",
-      "Map the sum back",
-      "Depend on the whole history"
+      "Acumular gradientes no dual",
+      "Mapear a soma de volta",
+      "Depender de todo o histórico"
     ]
   },
   {
-    "label": "Lazy versus greedy",
-    "section": "Lazy versus greedy",
+    "label": "Preguiçoso versus guloso",
+    "section": "Preguiçoso versus guloso",
     "subgoals": [
-      "Contrast with mirror descent",
-      "Smooth the iterates",
-      "Delay the move"
+      "Contrastar com a descida espelhada",
+      "Suavizar as iteradas",
+      "Atrasar o movimento"
     ]
   },
   {
-    "label": "Regulariser view",
-    "section": "The regulariser view",
+    "label": "Visão por regularizador",
+    "section": "A visão do regularizador",
     "subgoals": [
-      "Read the accumulator as a penalty",
-      "Pull toward the dual origin",
-      "Recover proximal forms"
+      "Ler o acumulador como uma penalidade",
+      "Puxar em direção à origem do dual",
+      "Recuperar formas proximais"
     ]
   }
 ]

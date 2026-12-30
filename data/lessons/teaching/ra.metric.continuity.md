@@ -1,15 +1,15 @@
-# Continuity in Metric Spaces
+# Continuidade em Espaços Métricos
 
-**Continuity:** a map between metric spaces is continuous when it preserves the way points approach each other, equivalently when the preimage of every open set is open.
+**Continuidade:** uma aplicação entre espaços métricos é contínua quando preserva a maneira como os pontos se aproximam uns dos outros, equivalentemente quando a pré-imagem de todo conjunto aberto é aberta.
 
-## The epsilon-delta and open-set forms
+## As formas épsilon-delta e por conjuntos abertos
 
-A map between metric spaces is continuous at a point when, for every positive epsilon, there is a positive delta such that any point within delta of the given point is mapped within epsilon of the image. Continuity on the whole space means continuity at every point. The same condition is equivalent to the preimage of every open set being open, which is the form that carries over to general topological spaces and that makes continuity a purely topological notion, independent of the particular distance functions chosen.
+Uma aplicação entre espaços métricos é contínua em um ponto quando, para todo épsilon positivo, existe um delta positivo tal que qualquer ponto a uma distância menor que delta do ponto dado é levado a uma distância menor que épsilon da imagem. Continuidade em todo o espaço significa continuidade em cada ponto. A mesma condição é equivalente a que a pré-imagem de todo conjunto aberto seja aberta, que é a forma que se estende a espaços topológicos gerais e que faz da continuidade uma noção puramente topológica, independente das funções distância particulares escolhidas.
 
-## Equivalences and composition
+## Equivalências e composição
 
-A map is continuous exactly when it carries convergent sequences to convergent sequences with the expected limits, and exactly when the preimage of every closed set is closed. Compositions of continuous maps are continuous, and the identity is continuous, so continuity behaves as a structure-preserving notion. Uniform continuity, which fixes one delta for the whole space, is stronger; continuity plus compactness of the domain gives it, which is the Heine-Cantor theorem in metric form.
+Uma aplicação é contínua exatamente quando leva sequências convergentes em sequências convergentes com os limites esperados, e exatamente quando a pré-imagem de todo conjunto fechado é fechada. Composições de aplicações contínuas são contínuas, e a identidade é contínua, de modo que a continuidade se comporta como uma noção que preserva estrutura. A continuidade uniforme, que fixa um único delta para todo o espaço, é mais forte; continuidade mais compacidade do domínio a garante, o que é o teorema de Heine-Cantor na forma métrica.
 
-## Homeomorphisms
+## Homeomorfismos
 
-A continuous bijection whose inverse is also continuous is a homeomorphism, and it identifies the two spaces as topologically the same: every property defined from open sets, such as compactness and connectedness, is preserved in both directions. Continuity alone, without continuity of the inverse, does not suffice, because a continuous bijection can still collapse a discrete structure. Homeomorphism is the correct notion of sameness for metric spaces when the distances themselves are not part of the question.
+Uma bijeção contínua cuja inversa também é contínua é um homeomorfismo, e ela identifica os dois espaços como topologicamente iguais: toda propriedade definida a partir de conjuntos abertos, como compacidade e conexidade, é preservada em ambas as direções. A continuidade sozinha, sem a continuidade da inversa, não basta, porque uma bijeção contínua ainda pode colapsar uma estrutura discreta. O homeomorfismo é a noção correta de igualdade para espaços métricos quando as próprias distâncias não fazem parte da questão.

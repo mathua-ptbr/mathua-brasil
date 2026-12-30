@@ -1,29 +1,29 @@
 [
   {
-    "label": "The defining property",
-    "section": "The defining property",
+    "label": "A propriedade que a define",
+    "section": "A propriedade que a define",
     "subgoals": [
-      "Write the singular equation",
-      "Impose the zero boundary value",
-      "Integrate the kernel against the source"
+      "Escrever a equação singular",
+      "Impor o valor nulo na fronteira",
+      "Integrar o núcleo contra a fonte"
     ]
   },
   {
-    "label": "The fundamental solution",
-    "section": "The fundamental solution",
+    "label": "A solução fundamental",
+    "section": "A solução fundamental",
     "subgoals": [
-      "Recall the plane kernel",
-      "Recall the space kernel",
-      "Fix the constant by flux"
+      "Recordar o núcleo no plano",
+      "Recordar o núcleo no espaço",
+      "Fixar a constante pelo fluxo"
     ]
   },
   {
-    "label": "A Green function on a disk",
-    "section": "A Green function on a disk",
+    "label": "Uma função de Green em um disco",
+    "section": "Uma função de Green em um disco",
     "subgoals": [
-      "Subtract the harmonic correction",
-      "Evaluate the kernel at a radius",
-      "Compare with the known solution"
+      "Subtrair a correção harmônica",
+      "Calcular o valor do núcleo em um raio",
+      "Comparar com a solução conhecida"
     ]
   }
 ]

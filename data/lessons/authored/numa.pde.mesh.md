@@ -1,21 +1,21 @@
-# Mesh refinement
+# Refinamento de malha
 
-Mesh refinement reduces the cell size where accuracy is needed. For a smooth solution the error falls at a rate set by the polynomial degree and the norm used.
+O refinamento de malha reduz o tamanho da célula onde a precisão é necessária. Para uma solução suave, o erro cai a uma taxa determinada pelo grau do polinômio e pela norma utilizada.
 
-## h and p
+## h e p
 
-h-refinement subdivides cells and keeps the degree fixed. p-refinement raises the degree on fixed cells; both reduce error, with different sparsity consequences.
+O refinamento h subdivide as células e mantém o grau fixo. O refinamento p aumenta o grau em células fixas; ambos reduzem o erro, com consequências diferentes de esparsidade.
 
-## Error rate
+## Taxa de erro
 
-For piecewise linear elements in the energy norm the error is \(O(h)\). In the \(L^{2}\) norm it is \(O(h^{2})\).
+Para elementos lineares por partes na norma de energia, o erro é \(O(h)\). Na norma \(L^{2}\), é \(O(h^{2})\).
 
-## Adaptivity
+## Adaptatividade
 
-An error estimator marks cells with the largest local error. Refining only those cells reaches a target accuracy with far fewer unknowns than uniform refinement.
+Um estimador de erro marca as células com o maior erro local. Refinar apenas essas células atinge uma precisão desejada com muito menos incógnitas do que o refinamento uniforme.
 
-To check your understanding, subdivide the cells, halve the cell size and estimate the local error.
+Para verificar seu entendimento, subdivida as células, reduza o tamanho da célula pela metade e estime o erro local.
 
-Refinement is a choice between smaller cells, higher degree and better placement.
+O refinamento é uma escolha entre células menores, grau mais alto e melhor posicionamento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test for a zero gap",
-    "section": "Testing a zero gap",
+    "label": "Testar se a folga é nula",
+    "section": "Testando uma folga nula",
     "subgoals": [
-      "compute both optima",
-      "compare the values",
-      "treat a small gap cautiously"
+      "calcular os dois ótimos",
+      "comparar os valores",
+      "tratar uma folga pequena com cautela"
     ]
   },
   {
-    "label": "Verify a primal-dual pair",
-    "section": "Finding a primal-dual pair",
+    "label": "Verificar um par primal-dual",
+    "section": "Encontrando um par primal-dual",
     "subgoals": [
-      "check both feasibilities",
-      "check the gap",
-      "use complementary slackness"
+      "verificar as duas viabilidades",
+      "verificar a folga",
+      "usar a folga complementar"
     ]
   },
   {
-    "label": "Decide applicability",
-    "section": "Deciding applicability",
+    "label": "Decidir a aplicabilidade",
+    "section": "Decidindo a aplicabilidade",
     "subgoals": [
-      "use linear programming as the guaranteed case",
-      "check a constraint qualification",
-      "find a counterexample without one"
+      "usar a programação linear como o caso garantido",
+      "verificar uma qualificação de restrição",
+      "encontrar um contraexemplo sem ela"
     ]
   }
 ]

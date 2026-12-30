@@ -1,29 +1,29 @@
 [
   {
-    "label": "The certificate",
-    "section": "The certificate",
+    "label": "O certificado",
+    "section": "O certificado",
     "subgoals": [
-      "Exhibit a primitive root",
-      "Factor p minus one",
-      "Attach subcertificates"
+      "Exibir uma raiz primitiva",
+      "Fatorar p menos um",
+      "Anexar subcertificados"
     ]
   },
   {
-    "label": "The verification",
-    "section": "The verification",
+    "label": "A verificação",
+    "section": "A verificação",
     "subgoals": [
-      "Check the order",
-      "Test each prime factor",
-      "Recurse to the base"
+      "Verificar a ordem",
+      "Testar cada fator primo",
+      "Recorrer até a base"
     ]
   },
   {
-    "label": "The size",
-    "section": "The size",
+    "label": "O tamanho",
+    "section": "O tamanho",
     "subgoals": [
-      "Count factors",
-      "Follow the chain",
-      "Compare smooth and rough"
+      "Contar os fatores",
+      "Seguir a cadeia",
+      "Comparar suave e áspero"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Yoneda embedding and representable presheaves",
-    "section": "The Yoneda embedding and representable presheaves",
+    "label": "O mergulho de Yoneda e pré-feixes representáveis",
+    "section": "O mergulho de Yoneda e os pré-feixes representáveis",
     "subgoals": [
-      "State the definition and hypotheses in the yoneda embedding and representable presheaves",
-      "Compute the finite count or construction in the yoneda embedding and representable presheaves",
-      "Test a boundary case or counterexample for the yoneda embedding and representable presheaves"
+      "Enunciar a definição e as hipóteses no mergulho de Yoneda e pré-feixes representáveis",
+      "Calcular a contagem finita ou a construção no mergulho de Yoneda e pré-feixes representáveis",
+      "Testar um caso limite ou contraexemplo para o mergulho de Yoneda e pré-feixes representáveis"
     ]
   },
   {
-    "label": "Fully faithful embedding and natural transformations",
-    "section": "Fully faithful embedding and natural transformations",
+    "label": "Mergulho plenamente fiel e transformações naturais",
+    "section": "Mergulho plenamente fiel e transformações naturais",
     "subgoals": [
-      "State the definition and hypotheses in fully faithful embedding and natural transformations",
-      "Compute the finite count or construction in fully faithful embedding and natural transformations",
-      "Test a boundary case or counterexample for fully faithful embedding and natural transformations"
+      "Enunciar a definição e as hipóteses no mergulho plenamente fiel e transformações naturais",
+      "Calcular a contagem finita ou a construção no mergulho plenamente fiel e transformações naturais",
+      "Testar um caso limite ou contraexemplo para o mergulho plenamente fiel e transformações naturais"
     ]
   },
   {
-    "label": "Representable presheaves up to isomorphism",
-    "section": "Representable presheaves up to isomorphism",
+    "label": "Pré-feixes representáveis a menos de isomorfismo",
+    "section": "Pré-feixes representáveis a menos de isomorfismo",
     "subgoals": [
-      "State the definition and hypotheses in representable presheaves up to isomorphism",
-      "Compute the finite count or construction in representable presheaves up to isomorphism",
-      "Test a boundary case or counterexample for representable presheaves up to isomorphism"
+      "Enunciar a definição e as hipóteses em pré-feixes representáveis a menos de isomorfismo",
+      "Calcular a contagem finita ou a construção em pré-feixes representáveis a menos de isomorfismo",
+      "Testar um caso limite ou contraexemplo para pré-feixes representáveis a menos de isomorfismo"
     ]
   }
 ]

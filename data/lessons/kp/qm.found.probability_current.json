@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quantum continuity equation",
-    "section": "Quantum continuity equation",
+    "label": "Equação da continuidade quântica",
+    "section": "Equação da continuidade quântica",
     "subgoals": [
-      "Apply dP/dt = J(a) - J(b) to compute the rate of probability accumulation inside a finite spatial interval",
-      "Use dJ/dx = 0 in stationary states to equate probability current across potential boundaries",
-      "Check dimensional units of 1D probability current (s^-1) and 3D probability current density (m^-2 s^-1)"
+      "Aplicar dP/dt = J(a) - J(b) para calcular a taxa de acúmulo de probabilidade dentro de um intervalo espacial finito",
+      "Usar dJ/dx = 0 em estados estacionários para igualar a corrente de probabilidade através de fronteiras de potencial",
+      "Verificar as unidades dimensionais da corrente de probabilidade unidimensional (s^-1) e da densidade de corrente de probabilidade tridimensional (m^-2 s^-1)"
     ]
   },
   {
-    "label": "Probability current for plane waves and superpositions",
-    "section": "Probability current for plane waves and superpositions",
+    "label": "Corrente de probabilidade para ondas planas e superposições",
+    "section": "Corrente de probabilidade para ondas planas e superposições",
     "subgoals": [
-      "Compute J = (hbar k / m) |A|^2 for a single traveling plane wave A e^(ikx)",
-      "Calculate net probability current J = (hbar k / m)(|A|^2 - |B|^2) for counter-propagating plane waves",
-      "Compute reflection coefficient R = |J_refl| / J_inc from incident and reflected wave amplitudes"
+      "Calcular J = (hbar k / m) |A|^2 para uma única onda plana progressiva A e^(ikx)",
+      "Calcular a corrente de probabilidade líquida J = (hbar k / m)(|A|^2 - |B|^2) para ondas planas contrapropagantes",
+      "Calcular o coeficiente de reflexão R = |J_refl| / J_inc a partir das amplitudes das ondas incidente e refletida"
     ]
   },
   {
-    "label": "Phase gradients and standing-wave zero current",
-    "section": "Phase gradients and standing-wave zero current",
+    "label": "Gradientes de fase e corrente nula de onda estacionária",
+    "section": "Gradientes de fase e corrente nula de ondas estacionárias",
     "subgoals": [
-      "Evaluate J = (rho / m) dS/dx from polar wavefunction amplitude R(x) and phase S(x)/hbar",
-      "Verify that any real-valued wavefunction or pure standing wave carries zero probability current",
-      "Compute nonzero tunneling current from complex combinations of decaying and growing evanescent waves"
+      "Calcular J = (rho / m) dS/dx a partir da amplitude da função de onda polar R(x) e da fase S(x)/hbar",
+      "Verificar que qualquer função de onda de valor real ou onda estacionária pura transporta corrente de probabilidade nula",
+      "Calcular a corrente de tunelamento não nula a partir de combinações complexas de ondas evanescentes decrescentes e crescentes"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The intervention",
-    "section": "The intervention",
+    "label": "A intervenção",
+    "section": "A intervenção",
     "subgoals": [
-      "Cut the incoming edges",
-      "Read the new graph",
-      "Name the distribution"
+      "Cortar as arestas de entrada",
+      "Ler o novo grafo",
+      "Nomear a distribuição"
     ]
   },
   {
-    "label": "The rules",
-    "section": "The rules",
+    "label": "As regras",
+    "section": "As regras",
     "subgoals": [
-      "Apply rule one",
-      "Apply rule two",
-      "Check the separation"
+      "Aplicar a regra um",
+      "Aplicar a regra dois",
+      "Verificar a separação"
     ]
   },
   {
-    "label": "Identifiability",
-    "section": "Identifiability",
+    "label": "Identificabilidade",
+    "section": "Identificabilidade",
     "subgoals": [
-      "Reduce to observables",
-      "Check every step",
-      "Declare non-identifiability"
+      "Reduzir a observáveis",
+      "Verificar cada passo",
+      "Declarar a não identificabilidade"
     ]
   }
 ]

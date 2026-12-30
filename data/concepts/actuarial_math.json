@@ -1,7 +1,7 @@
 [
   {
     "id": "act.surv.future_lifetime",
-    "label": "Future lifetime random variable and survival probabilities",
+    "label": "Variável aleatória de tempo de vida futuro e probabilidades de sobrevivência",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "act.surv.force_mortality",
-    "label": "Force of mortality and hazard integration",
+    "label": "Força de mortalidade e integração da taxa de risco",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -39,7 +39,7 @@
   },
   {
     "id": "act.surv.curtate_lifetime",
-    "label": "Curtate future lifetime and life expectancy",
+    "label": "Tempo de vida futuro discreto e esperança de vida",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -56,7 +56,7 @@
   },
   {
     "id": "act.surv.life_tables",
-    "label": "Life tables and radix survivorship counts",
+    "label": "Tábuas de mortalidade e contagens de sobrevivência pela raiz",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "act.surv.fractional_udd",
-    "label": "Uniform distribution of deaths fractional-age assumption",
+    "label": "Hipótese de distribuição uniforme das mortes em idades fracionárias",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -90,7 +90,7 @@
   },
   {
     "id": "act.surv.constant_force",
-    "label": "Constant force and Balducci fractional-age assumptions",
+    "label": "Hipóteses de força constante e de Balducci em idades fracionárias",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -109,7 +109,7 @@
   },
   {
     "id": "act.surv.gompertz_makeham",
-    "label": "Gompertz and Makeham mortality laws",
+    "label": "Leis de mortalidade de Gompertz e Makeham",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "act.surv.select_ultimate",
-    "label": "Select-and-ultimate mortality tables",
+    "label": "Tábuas de mortalidade seletas e finais",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -143,7 +143,7 @@
   },
   {
     "id": "act.surv.central_death_rate",
-    "label": "Central death rate and exposure estimation",
+    "label": "Taxa central de mortalidade e estimação por exposição",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -162,7 +162,7 @@
   },
   {
     "id": "act.surv.de_moivre_weibull",
-    "label": "De Moivre and Weibull survival models",
+    "label": "Modelos de sobrevivência de De Moivre e de Weibull",
     "domain": "actuarial_math",
     "subdomain": "act.survival",
     "grading_type": "numeric",
@@ -181,7 +181,7 @@
   },
   {
     "id": "act.lc.whole_life_ins",
-    "label": "Whole-life insurance present value",
+    "label": "Valor presente do seguro de vida inteira",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -200,7 +200,7 @@
   },
   {
     "id": "act.lc.term_endowment",
-    "label": "Term, pure endowment and endowment insurances",
+    "label": "Seguros temporário, dotal puro e dotal",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "act.lc.ins_variance",
-    "label": "Variance of insurance present value and rule of moments",
+    "label": "Variância do valor presente do seguro e regra dos momentos",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -236,7 +236,7 @@
   },
   {
     "id": "act.lc.life_annuities_due",
-    "label": "Life annuities-due and annuities-immediate",
+    "label": "Rendas vitalícias antecipadas e postecipadas",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -253,7 +253,7 @@
   },
   {
     "id": "act.lc.annuity_insurance_rel",
-    "label": "Annuity-insurance identity and continuous annuities",
+    "label": "Identidade entre renda e seguro e rendas contínuas",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -270,7 +270,7 @@
   },
   {
     "id": "act.lc.mthly_payments",
-    "label": "Monthly and m-thly payable annuities and Woolhouse",
+    "label": "Rendas pagáveis mensalmente e m-ésimos e aproximação de Woolhouse",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -289,7 +289,7 @@
   },
   {
     "id": "act.lc.varying_benefits",
-    "label": "Increasing and decreasing insurances and annuities",
+    "label": "Seguros e rendas crescentes e decrescentes",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -306,7 +306,7 @@
   },
   {
     "id": "act.lc.joint_life",
-    "label": "Joint-life and last-survivor statuses",
+    "label": "Status de vidas conjuntas e de último sobrevivente",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -325,7 +325,7 @@
   },
   {
     "id": "act.lc.reversionary_contingent",
-    "label": "Reversionary annuities and contingent insurances",
+    "label": "Rendas reversivas e seguros contingentes",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -342,7 +342,7 @@
   },
   {
     "id": "act.lc.multiple_decrement",
-    "label": "Multiple-decrement models and associated single decrements",
+    "label": "Modelos de múltiplos decretos e decretos únicos associados",
     "domain": "actuarial_math",
     "subdomain": "act.life_contingencies",
     "grading_type": "numeric",
@@ -361,7 +361,7 @@
   },
   {
     "id": "act.pr.equivalence_principle",
-    "label": "Equivalence principle and net level premiums",
+    "label": "Princípio da equivalência e prêmios puros nivelados",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -378,7 +378,7 @@
   },
   {
     "id": "act.pr.loss_at_issue",
-    "label": "Future loss-at-issue random variable",
+    "label": "Variável aleatória de perda futura na emissão",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -397,7 +397,7 @@
   },
   {
     "id": "act.pr.gross_premiums",
-    "label": "Gross premiums, expenses and profit loading",
+    "label": "Prêmios comerciais, despesas e carregamento de lucro",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -414,7 +414,7 @@
   },
   {
     "id": "act.pr.prospective_reserves",
-    "label": "Prospective policy values and net premium reserves",
+    "label": "Reservas prospectivas e reservas de prêmio puro",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -431,7 +431,7 @@
   },
   {
     "id": "act.pr.retrospective_reserves",
-    "label": "Retrospective reserves and equivalence equality",
+    "label": "Reservas retrospectivas e igualdade de equivalência",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -448,7 +448,7 @@
   },
   {
     "id": "act.pr.recursion_reserves",
-    "label": "Recursive reserve relations and net amount at risk",
+    "label": "Relações recursivas de reservas e montante líquido em risco",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -465,7 +465,7 @@
   },
   {
     "id": "act.pr.thiele_de",
-    "label": "Thiele's differential equation for continuous reserves",
+    "label": "Equação diferencial de Thiele para reservas contínuas",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -484,7 +484,7 @@
   },
   {
     "id": "act.pr.hattendorff",
-    "label": "Hattendorff's theorem and annual loss orthogonality",
+    "label": "Teorema de Hattendorff e ortogonalidade das perdas anuais",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -503,7 +503,7 @@
   },
   {
     "id": "act.pr.markov_multistate",
-    "label": "Markov multi-state insurance models",
+    "label": "Modelos de seguro multiestado de Markov",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -522,7 +522,7 @@
   },
   {
     "id": "act.pr.profit_testing",
-    "label": "Cash-flow profit testing and asset shares",
+    "label": "Teste de lucro por fluxo de caixa e cotas de ativos",
     "domain": "actuarial_math",
     "subdomain": "act.premiums_reserves",
     "grading_type": "numeric",
@@ -541,7 +541,7 @@
   },
   {
     "id": "act.loss.frequency_severity",
-    "label": "Claim frequency and severity distributions",
+    "label": "Distribuições de frequência e severidade de sinistros",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -560,7 +560,7 @@
   },
   {
     "id": "act.loss.individual_risk",
-    "label": "Individual risk model for fixed portfolios",
+    "label": "Modelo de risco individual para carteiras fixas",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -579,7 +579,7 @@
   },
   {
     "id": "act.loss.collective_risk",
-    "label": "Collective risk model and compound distributions",
+    "label": "Modelo de risco coletivo e distribuições compostas",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -598,7 +598,7 @@
   },
   {
     "id": "act.loss.compound_poisson",
-    "label": "Compound Poisson additivity and thinning",
+    "label": "Aditividade e afinamento da Poisson composta",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -615,7 +615,7 @@
   },
   {
     "id": "act.loss.compound_negbin",
-    "label": "Poisson-gamma mixing and compound negative binomial",
+    "label": "Mistura Poisson-gama e binomial negativa composta",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -632,7 +632,7 @@
   },
   {
     "id": "act.loss.panjer_recursion",
-    "label": "Ab0 class and Panjer recursion for aggregate claims",
+    "label": "Classe Ab0 e recursão de Panjer para sinistros agregados",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -649,7 +649,7 @@
   },
   {
     "id": "act.loss.deductibles",
-    "label": "Ordinary and franchise deductibles and loss elimination",
+    "label": "Franquias ordinárias e de franquia e eliminação de perdas",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -666,7 +666,7 @@
   },
   {
     "id": "act.loss.policy_limits",
-    "label": "Policy limits, coinsurance and limited expected value",
+    "label": "Limites de cobertura, cosseguro e valor esperado limitado",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -683,7 +683,7 @@
   },
   {
     "id": "act.loss.reinsurance_xl",
-    "label": "Quota-share and excess-of-loss reinsurance",
+    "label": "Resseguro proporcional e de excesso de danos",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -702,7 +702,7 @@
   },
   {
     "id": "act.loss.stop_loss",
-    "label": "Aggregate stop-loss reinsurance and heavy tails",
+    "label": "Resseguro de excesso de sinistralidade agregada e caudas pesadas",
     "domain": "actuarial_math",
     "subdomain": "act.loss_models",
     "grading_type": "numeric",
@@ -721,7 +721,7 @@
   },
   {
     "id": "act.cr.limited_fluctuation",
-    "label": "Limited fluctuation classical credibility",
+    "label": "Credibilidade clássica de flutuação limitada",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -740,7 +740,7 @@
   },
   {
     "id": "act.cr.bayesian_credibility",
-    "label": "Exact Bayesian credibility and conjugate priors",
+    "label": "Credibilidade bayesiana exata e distribuições a priori conjugadas",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -759,7 +759,7 @@
   },
   {
     "id": "act.cr.buhlmann",
-    "label": "Buhlmann linear empirical Bayes credibility",
+    "label": "Credibilidade linear empírica de Buhlmann",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -778,7 +778,7 @@
   },
   {
     "id": "act.cr.buhlmann_straub",
-    "label": "Buhlmann-Straub exposure-weighted credibility",
+    "label": "Credibilidade de Buhlmann-Straub ponderada por exposição",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -795,7 +795,7 @@
   },
   {
     "id": "act.cr.cramer_lundberg",
-    "label": "Cramer-Lundberg classical surplus process",
+    "label": "Processo de superávit clássico de Cramer-Lundberg",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -814,7 +814,7 @@
   },
   {
     "id": "act.cr.adjustment_coeff",
-    "label": "Net profit condition and Lundberg adjustment coefficient",
+    "label": "Condição de lucro líquido e coeficiente de ajustamento de Lundberg",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -831,7 +831,7 @@
   },
   {
     "id": "act.cr.lundberg_ruin",
-    "label": "Lundberg inequality and exact exponential ruin",
+    "label": "Desigualdade de Lundberg e ruína exponencial exata",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -848,7 +848,7 @@
   },
   {
     "id": "act.cr.var",
-    "label": "Value-at-Risk quantile capital measure",
+    "label": "Medida de capital quantílica Valor em Risco (VaR)",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -865,7 +865,7 @@
   },
   {
     "id": "act.cr.tvar_es",
-    "label": "Tail Value-at-Risk and expected shortfall",
+    "label": "Valor em Risco da cauda e perda esperada",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",
@@ -882,7 +882,7 @@
   },
   {
     "id": "act.cr.coherent_risk",
-    "label": "Artzner axioms and coherent risk measures",
+    "label": "Axiomas de Artzner e medidas de risco coerentes",
     "domain": "actuarial_math",
     "subdomain": "act.credibility_ruin",
     "grading_type": "numeric",

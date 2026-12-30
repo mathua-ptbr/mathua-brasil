@@ -1,29 +1,29 @@
 [
   {
-    "label": "Behavior of a sequence",
-    "section": "Behavior of a sequence",
+    "label": "Comportamento de uma sequência",
+    "section": "Comportamento de uma sequência",
     "subgoals": [
-      "Test a_n to L via |a_n-L| < eps",
-      "Sort converge vs diverge vs oscillate",
-      "Preview 1/n to 0 vs 2^n to inf"
+      "Testar a_n para L via |a_n-L| < eps",
+      "Classificar convergir vs divergir vs oscilar",
+      "Prévia 1/n para 0 vs 2^n para inf"
     ]
   },
   {
-    "label": "Convergent sequence",
-    "section": "Convergent sequence",
+    "label": "Sequência convergente",
+    "section": "Sequência convergente",
     "subgoals": [
-      "Fix eps and solve N from |a_n-L| < eps",
-      "Exhibit N = 1/eps for 1/n",
-      "Confirm tails stay in the strip"
+      "Fixar eps e resolver N a partir de |a_n-L| < eps",
+      "Exibir N = 1/eps para 1/n",
+      "Confirmar que a cauda permanece na faixa"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Evaluate lim (n+1)/n = 1",
-      "Split numerator and denominator by n",
-      "Confirm limit 1"
+      "Calcular lim (n+1)/n = 1",
+      "Dividir numerador e denominador por n",
+      "Confirmar o limite 1"
     ]
   }
 ]

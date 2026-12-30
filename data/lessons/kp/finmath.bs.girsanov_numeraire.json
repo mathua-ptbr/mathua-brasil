@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of Girsanov density and measure",
-    "section": "Girsanov theorem and change of numeraire: definition and assumptions",
+    "label": "Definições de densidade de Girsanov e medida",
+    "section": "Teorema de Girsanov e mudança de numéraire: definição e hipóteses",
     "subgoals": [
-      "Write the Radon-Nikodym density and the shifted Brownian motion under Girsanov's theorem",
-      "State the market price of risk for a stock with drift mu, volatility sigma and rate r",
-      "Identify the equivalence and integrability assumptions on the market price of risk process"
+      "Escrever a densidade de Radon-Nikodym e o movimento browniano deslocado sob o teorema de Girsanov",
+      "Enunciar o preço de mercado do risco para uma ação com deriva mu, volatilidade sigma e taxa r",
+      "Identificar as hipóteses de equivalência e integrabilidade sobre o processo de preço de mercado do risco"
     ]
   },
   {
-    "label": "Drift change derivation and numeraires",
-    "section": "Girsanov theorem and change of numeraire: derivation and core formulas",
+    "label": "Derivação da mudança de deriva e numerários",
+    "section": "Teorema de Girsanov e mudança de numéraire: dedução e fórmulas centrais",
     "subgoals": [
-      "Substitute the shifted Brownian motion into the stock SDE and choose lambda to make the drift equal r",
-      "Explain why the discounted stock price is a martingale under the risk-neutral measure",
-      "Describe how changing numeraire to a bond or foreign currency alters drifts while preserving volatility"
+      "Substituir o movimento browniano deslocado na EDE da ação e escolher lambda para tornar a deriva igual a r",
+      "Explicar por que o preço descontado da ação é um martingal sob a medida neutra ao risco",
+      "Descrever como a mudança de numerário para um título ou moeda estrangeira altera as derivas preservando a volatilidade"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Girsanov theorem and change of numeraire: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Teorema de Girsanov e mudança de numéraire: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the market price of risk and a Radon-Nikodym density sample value",
-      "Compute risk-neutral expected stock price with a continuous dividend yield",
-      "Show that the physical measure with lambda equal to zero is not risk-neutral"
+      "Calcular o preço de mercado do risco e um valor amostral da densidade de Radon-Nikodym",
+      "Calcular o preço esperado da ação sob a medida neutra ao risco com um rendimento de dividendos contínuo",
+      "Mostrar que a medida física com lambda igual a zero não é neutra ao risco"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three requirements",
-    "section": "The three requirements",
+    "label": "Os três requisitos",
+    "section": "Os três requisitos",
     "subgoals": [
-      "State the three Hadamard requirements",
-      "Identify which requirement a counterexample violates",
-      "Decide whether a problem is well posed"
+      "Enunciar os três requisitos de Hadamard",
+      "Identificar qual requisito um contraexemplo viola",
+      "Decidir se um problema é bem posto"
     ]
   },
   {
-    "label": "Failure by data",
-    "section": "Failure by data",
+    "label": "Falha pelos dados",
+    "section": "Falha pelos dados",
     "subgoals": [
-      "State the data for the Cauchy problem",
-      "Compare two nearby data sets",
-      "Carry out the amplification estimate"
+      "Enunciar os dados do problema de Cauchy",
+      "Comparar dois conjuntos de dados próximos",
+      "Realizar a estimativa de amplificação"
     ]
   },
   {
-    "label": "Why the definition matters",
-    "section": "Why the definition matters",
+    "label": "Por que a definição importa",
+    "section": "Por que a definição importa",
     "subgoals": [
-      "Relate conditioning to discretisation",
-      "Identify the regularisation step",
-      "Choose the stable formulation"
+      "Relacionar condicionamento e discretização",
+      "Identificar a etapa de regularização",
+      "Escolher a formulação estável"
     ]
   }
 ]

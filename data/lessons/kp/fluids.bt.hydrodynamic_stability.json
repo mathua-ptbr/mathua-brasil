@@ -1,29 +1,29 @@
 [
   {
-    "label": "Normal-mode growth and decay",
-    "section": "Normal-mode growth and decay",
+    "label": "Crescimento e decaimento em modos normais",
+    "section": "Crescimento e decaimento de modo normal",
     "subgoals": [
-      "Compute disturbance amplitude under exponential normal-mode growth",
-      "Classify modes as unstable, neutral or stable from growth rate sign",
-      "State the small-amplitude limitation of linear stability theory"
+      "Calcular a amplitude da perturbação sob crescimento exponencial em modo normal",
+      "Classificar modos como instáveis, neutros ou estáveis a partir do sinal da taxa de crescimento",
+      "Enunciar a limitação de pequena amplitude da teoria de estabilidade linear"
     ]
   },
   {
-    "label": "Temporal growth rate from complex phase speed",
-    "section": "Temporal growth rate from complex phase speed",
+    "label": "Taxa de crescimento temporal a partir da velocidade de fase complexa",
+    "section": "Taxa de crescimento temporal a partir da velocidade de fase complexa",
     "subgoals": [
-      "Relate complex phase speed and wavenumber to temporal frequency and growth rate",
-      "Compute temporal growth rate k times imaginary phase speed",
-      "Distinguish temporal growth from spatial growth in instability analysis"
+      "Relacionar a velocidade de fase complexa e o número de onda à frequência temporal e à taxa de crescimento",
+      "Calcular a taxa de crescimento temporal k vezes a parte imaginária da velocidade de fase",
+      "Distinguir crescimento temporal de crescimento espacial na análise de instabilidade"
     ]
   },
   {
-    "label": "Rayleigh inflection-point criterion",
-    "section": "Rayleigh inflection-point criterion",
+    "label": "Critério do ponto de inflexão de Rayleigh",
+    "section": "Critério do ponto de inflexão de Rayleigh",
     "subgoals": [
-      "State Rayleigh's inflection-point necessary condition for inviscid instability",
-      "Locate inflection points of a cubic shear profile",
-      "Distinguish necessary from sufficient conditions in instability criteria"
+      "Enunciar a condição necessária de Rayleigh do ponto de inflexão para instabilidade invíscida",
+      "Localizar os pontos de inflexão de um perfil de cisalhamento cúbico",
+      "Distinguir condições necessárias de condições suficientes em critérios de instabilidade"
     ]
   }
 ]

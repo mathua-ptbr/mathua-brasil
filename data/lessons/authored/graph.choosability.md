@@ -1,21 +1,21 @@
-# Choosability
+# Escolhabilidade
 
-Choosability asks for the smallest list size that guarantees a choice of distinct colours from arbitrary lists.
+A escolhabilidade pergunta qual é o menor tamanho de lista que garante uma escolha de cores distintas a partir de listas arbitrárias.
 
-## The definition
+## A definição
 
-A graph is \(k\)-choosable when every assignment of lists of size \(k\) admits a proper colouring that picks one colour from each list. The choosability \(\mathrm{ch}(G)\) is the least such \(k\).
+Um grafo é \(k\)-escolhível quando toda atribuição de listas de tamanho \(k\) admite uma coloração própria que escolhe uma cor de cada lista. A escolhabilidade \(\mathrm{ch}(G)\) é o menor \(k\) com essa propriedade.
 
-## Relation to chromatic number
+## Relação com o número cromático
 
-Every graph satisfies \(\chi(G)\le\mathrm{ch}(G)\), because a common list of size \(\chi(G)\) reduces to ordinary colouring. Equality can fail, and the smallest failures are complete bipartite graphs.
+Todo grafo satisfaz \(\chi(G)\le\mathrm{ch}(G)\), pois uma lista comum de tamanho \(\chi(G)\) se reduz à coloração usual. A igualdade pode falhar, e as menores falhas são os grafos bipartidos completos.
 
-## Basic values
+## Valores básicos
 
-A path is 2-choosable, an even cycle is 2-choosable and an odd cycle is 3-choosable. The complete graph \(K_n\) has choosability \(n\), since all lists can be identical.
+Um caminho é 2-escolhível, um ciclo par é 2-escolhível e um ciclo ímpar é 3-escolhível. O grafo completo \(K_n\) tem escolhabilidade \(n\), pois todas as listas podem ser idênticas.
 
-To check your understanding, assign a list to each vertex, use identical lists and colour a path from lists.
+Para verificar seu entendimento, atribua uma lista a cada vértice, use listas idênticas e colore um caminho a partir das listas.
 
-Lists are harder than a shared palette, and the gap between the two numbers is real.
+Listas são mais difíceis do que uma paleta compartilhada, e a diferença entre os dois números é real.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

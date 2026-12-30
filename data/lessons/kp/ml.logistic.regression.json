@@ -1,48 +1,48 @@
 [
   {
-    "label": "A linear score turned into a probability",
-    "section": "A linear score turned into a probability",
+    "label": "Um escore linear transformado em probabilidade",
+    "section": "Um escore linear transformado em probabilidade",
     "subgoals": [
-      "Apply the sigmoid to w*x + b",
-      "Minimise cross-entropy",
-      "Keep predictions inside the unit interval"
+      "Aplicar a sigmoide a w*x + b",
+      "Minimizar a entropia cruzada",
+      "Manter as previsões dentro do intervalo unitário"
     ],
     "visual": {
       "type": "ml.fit",
-      "title": "A score becomes a probability",
-      "caption": "The sigmoid maps the linear score 2x + b into the interval from zero to one. The marked point is the probability at x = 1.",
+      "title": "Um escore se torna uma probabilidade",
+      "caption": "A sigmoide mapeia o escore linear 2x + b no intervalo de zero a um. O ponto marcado é a probabilidade em x = 1.",
       "params": {
         "mode": "logistic",
         "threshold": 0
       },
       "predict": {
-        "question": "What is the logistic probability at x = 1 when the score is 2x?",
+        "question": "Qual é a probabilidade logística em x = 1 quando o escore é 2x?",
         "options": [
-          "Exactly 1",
-          "About 0.88",
-          "Exactly 0.5"
+          "Exatamente 1",
+          "Aproximadamente 0,88",
+          "Exatamente 0,5"
         ],
         "answer": 1,
-        "explain": "The score is 2, and the sigmoid of 2 is about 0.88, inside the unit interval."
+        "explain": "O escore é 2, e a sigmoide de 2 é aproximadamente 0,88, dentro do intervalo unitário."
       }
     }
   },
   {
-    "label": "Worked: classifying at the 0.5 threshold",
-    "section": "Worked: classifying at the 0.5 threshold",
+    "label": "Resolvido: classificar no limiar de 0,5",
+    "section": "Resolvido: classificar no limiar de 0,5",
     "subgoals": [
-      "Compare the score with zero",
-      "Read sigma(2) as above one half",
-      "Read sigma(-2) as below one half"
+      "Comparar o escore com zero",
+      "Ler sigma(2) como acima de um meio",
+      "Ler sigma(-2) como abaixo de um meio"
     ]
   },
   {
-    "label": "Why the boundary stays linear",
-    "section": "Why the boundary stays linear",
+    "label": "Por que a fronteira permanece linear",
+    "section": "Por que a fronteira permanece linear",
     "subgoals": [
-      "Set the probability equal to one half",
-      "Solve w*x + b = 0",
-      "Name the resulting hyperplane"
+      "Igualar a probabilidade a um meio",
+      "Resolver w*x + b = 0",
+      "Nomear o hiperplano resultante"
     ]
   }
 ]

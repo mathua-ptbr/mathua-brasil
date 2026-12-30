@@ -1,21 +1,21 @@
-# Resolvent kernels
+# Núcleos resolventes
 
-The resolvent kernel sums the Neumann series of an integral operator. It turns a Fredholm equation into an explicit formula whenever the series converges.
+O núcleo resolvente soma a série de Neumann de um operador integral. Ele transforma uma equação de Fredholm em uma fórmula explícita sempre que a série converge.
 
-## The geometric case
+## O caso geométrico
 
-For the kernel \(\lambda K(x,t)\) with a constant \(\lambda=1/n\), the resolvent factor is \(n/(n-1)\). The series converges because \(|\lambda|\) is below one.
+Para o núcleo \(\lambda K(x,t)\) com uma constante \(\lambda=1/n\), o fator resolvente é \(n/(n-1)\). A série converge porque \(|\lambda|\) é menor que um.
 
-## The series
+## A série
 
-Truncating the Neumann series after \(N\) terms gives the \(N\)-th approximation. Each term adds one more application of the integral operator.
+Truncar a série de Neumann após \(N\) termos fornece a \(N\)-ésima aproximação. Cada termo acrescenta mais uma aplicação do operador integral.
 
-## The determinant
+## O determinante
 
-The Fredholm determinant is \(1-\lambda\) in the constant case, so its numerator is \(n-1\) when \(\lambda=1/n\). A zero determinant marks a value where the resolvent fails to exist.
+O determinante de Fredholm é \(1-\lambda\) no caso constante, então seu numerador é \(n-1\) quando \(\lambda=1/n\). Um determinante nulo marca um valor em que o resolvente deixa de existir.
 
-To check your understanding, set the constant kernel, choose a truncation and evaluate one minus lambda.
+Para verificar seu entendimento, defina o núcleo constante, escolha um truncamento e calcule um menos lambda.
 
-The resolvent is the closed form of the Neumann series.
+O resolvente é a forma fechada da série de Neumann.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

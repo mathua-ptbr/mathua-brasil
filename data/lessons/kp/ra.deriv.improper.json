@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two kinds of improperness",
-    "section": "Two kinds of improperness",
+    "label": "Dois tipos de impropriedade",
+    "section": "Dois tipos de impropriedade",
     "subgoals": [
-      "Replace the unbounded end by a parameter",
-      "Integrate up to it",
-      "Take the limit and test finiteness"
+      "Substituir a extremidade ilimitada por um parâmetro",
+      "Integrar até ela",
+      "Tomar o limite e testar a finitude"
     ]
   },
   {
-    "label": "Power functions and the p-test",
-    "section": "Power functions and the p-test",
+    "label": "Funções potência e o teste p",
+    "section": "Funções potência e o teste p",
     "subgoals": [
-      "Integrate the reciprocal power",
-      "Check the exponent against one",
-      "Read convergence and the value"
+      "Integrar a potência recíproca",
+      "Comparar o expoente com um",
+      "Ler a convergência e o valor"
     ]
   },
   {
-    "label": "Comparison and absolute convergence",
-    "section": "Comparison and absolute convergence",
+    "label": "Comparação e convergência absoluta",
+    "section": "Comparação e convergência absoluta",
     "subgoals": [
-      "Bound by a known convergent integral",
-      "Transfer convergence term by term",
-      "Test the absolute value for cancellation"
+      "Limitar por uma integral convergente conhecida",
+      "Transferir a convergência termo a termo",
+      "Testar o valor absoluto para cancelamento"
     ]
   }
 ]

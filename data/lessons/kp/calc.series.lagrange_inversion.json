@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inversion formula",
-    "section": "The inversion formula",
+    "label": "A fórmula de inversão",
+    "section": "A fórmula de inversão",
     "subgoals": [
-      "Identify the function phi",
-      "Expand phi to the n-th power",
-      "Divide by n"
+      "Identificar a função phi",
+      "Expandir phi à n-ésima potência",
+      "Dividir por n"
     ]
   },
   {
-    "label": "The exponential case",
-    "section": "The exponential case",
+    "label": "O caso exponencial",
+    "section": "O caso exponencial",
     "subgoals": [
-      "Set phi to the exponential",
-      "Read the exponential coefficient",
-      "Write the tree function coefficient"
+      "Definir phi como a exponencial",
+      "Ler o coeficiente exponencial",
+      "Escrever o coeficiente da função árvore"
     ]
   },
   {
-    "label": "Catalan coefficients",
-    "section": "Catalan coefficients",
+    "label": "Coeficientes de Catalan",
+    "section": "Coeficientes de Catalan",
     "subgoals": [
-      "Identify the Catalan generating function",
-      "Apply the binomial formula",
-      "Evaluate small Catalan numbers"
+      "Identificar a função geradora de Catalan",
+      "Aplicar a fórmula binomial",
+      "Calcular os pequenos números de Catalan"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Oscillation
+# Oscilação
 
-**Oscillation:** the spread between the supremum and the infimum of a function on a set; a function is continuous at a point exactly when its oscillation on shrinking neighbourhoods tends to zero.
+**Oscilação:** a diferença entre o supremo e o ínfimo de uma função em um conjunto; uma função é contínua em um ponto exatamente quando sua oscilação em vizinhanças que se encolhem tende a zero.
 
-## Measuring spread on a set
+## Medindo a dispersão em um conjunto
 
-The oscillation of a function on a set is the supremum of the function there minus its infimum there, so it measures how far apart the values get rather than how large they are. A constant function has oscillation zero on every set. A function that climbs from below zero to above one has oscillation at least one. This is a single number attached to a set, and it turns the question of continuity, which is about values being close at nearby points, into a question about a number that shrinks.
+A oscilação de uma função em um conjunto é o supremo da função ali menos o seu ínfimo ali, de modo que mede o quão distantes os valores ficam entre si, e não o quão grandes eles são. Uma função constante tem oscilação zero em todo conjunto. Uma função que sobe de abaixo de zero até acima de um tem oscilação de pelo menos um. Esse é um único número associado a um conjunto, e ele transforma a questão da continuidade, que trata de valores próximos em pontos próximos, em uma questão sobre um número que diminui.
 
-## Continuity through oscillation
+## Continuidade por meio da oscilação
 
-A function is continuous at a point exactly when its oscillation on the intervals shrinking to that point tends to zero. Continuity says the values near the point stay close to the value at the point, and the oscillation of such a neighbourhood is bounded by twice the allowed error, so it can be made as small as wanted. Conversely, if the oscillation tends to zero then the values are forced close to the value at the point. Discontinuity is therefore a positive oscillation that survives every shrinking, which makes the notion quantitative rather than merely negative.
+Uma função é contínua em um ponto exatamente quando sua oscilação nos intervalos que se encolhem em direção a esse ponto tende a zero. A continuidade diz que os valores próximos ao ponto permanecem próximos do valor no ponto, e a oscilação de tal vizinhança é limitada pelo dobro do erro permitido, de modo que pode ser tornada tão pequena quanto se queira. Reciprocamente, se a oscilação tende a zero, então os valores são forçados a ficar próximos do valor no ponto. A descontinuidade é, portanto, uma oscilação positiva que sobrevive a todo encolhimento, o que torna a noção quantitativa em vez de meramente negativa.
 
-## The oscillating example
+## O exemplo oscilante
 
-The function that takes the sine of one over its input, with any value at zero, has oscillation two on every interval containing zero, because the sine visits values arbitrarily close to both one and minus one near zero however small the interval. So the oscillation does not tend to zero and the function is discontinuous there, whatever value is assigned at the point. This is the standard witness that a function can be bounded and yet fail continuity, and the oscillation is the number that says so. Monotone functions behave oppositely: their oscillation on a small interval is exactly the jump across it.
+A função que toma o seno de um sobre sua entrada, com qualquer valor em zero, tem oscilação dois em todo intervalo que contém zero, porque o seno visita valores arbitrariamente próximos tanto de um quanto de menos um perto de zero, por menor que seja o intervalo. Assim, a oscilação não tende a zero e a função é descontínua ali, qualquer que seja o valor atribuído no ponto. Esse é o testemunho padrão de que uma função pode ser limitada e ainda assim falhar em ser contínua, e a oscilação é o número que o atesta. As funções monótonas comportam-se de modo oposto: sua oscilação em um intervalo pequeno é exatamente o salto através dele.

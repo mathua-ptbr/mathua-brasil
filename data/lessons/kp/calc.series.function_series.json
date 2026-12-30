@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pointwise vs uniform convergence",
-    "section": "Pointwise vs Uniform Convergence",
+    "label": "Convergência pontual versus uniforme",
+    "section": "Convergência pontual vs. uniforme",
     "subgoals": [
-      "Test convergence at a fixed x first",
-      "Explain why the x-n example jumps at 1",
-      "State the continuity preservation for uniform limits"
+      "Testar a convergência em um x fixo primeiro",
+      "Explicar por que o exemplo de x elevado a n salta em 1",
+      "Enunciar a preservação da continuidade para limites uniformes"
     ]
   },
   {
-    "label": "The Weierstrass M-test",
-    "section": "The Weierstrass M-Test",
+    "label": "O teste M de Weierstrass",
+    "section": "O teste M de Weierstrass",
     "subgoals": [
-      "Bound each term by a convergent constant series",
-      "Certify sine-over-n-squared uniform on R",
-      "Conclude continuity of the sum without computing it"
+      "Limitar cada termo por uma série constante convergente",
+      "Certificar que seno sobre n ao quadrado é uniforme em R",
+      "Concluir a continuidade da soma sem calculá-la"
     ]
   },
   {
-    "label": "Calculus of uniform limits",
-    "section": "Calculus of Uniform Limits",
+    "label": "Cálculo de limites uniformes",
+    "section": "Cálculo de limites uniformes",
     "subgoals": [
-      "Integrate a uniformly convergent series term by term",
-      "State the extra hypothesis for differentiation",
-      "Explain the Fourier failure at the jump"
+      "Integrar uma série uniformemente convergente termo a termo",
+      "Enunciar a hipótese adicional para a derivação",
+      "Explicar a falha de Fourier no salto"
     ]
   }
 ]

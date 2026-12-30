@@ -1,19 +1,19 @@
-# Menger's Theorem
+# Teorema de Menger
 
-**Menger's theorem:** For non-adjacent vertices $u$ and $v$ in a graph, the maximum number of internally vertex-disjoint $u$-$v$ paths equals the minimum number of vertices whose deletion separates $u$ from $v$. The edge version replaces paths by edge-disjoint paths and vertex cuts by edge cuts.
+**Teorema de Menger:** Para vértices não adjacentes $u$ e $v$ em um grafo, o número máximo de caminhos $u$-$v$ internamente disjuntos em vértices é igual ao número mínimo de vértices cuja remoção separa $u$ de $v$. A versão para arestas substitui caminhos por caminhos disjuntos em arestas e cortes de vértices por cortes de arestas.
 
-## Disjoint paths and cuts
+## Caminhos disjuntos e cortes
 
-The theorem is a min-max duality. A family of disjoint paths is a packing of routes, and a separating set is a cover of all routes. No packing can be larger than any cover, and Menger says the two optima are equal. This is the same shape as König's theorem for matchings and the max-flow min-cut theorem.
+O teorema é uma dualidade de mínimo e máximo. Uma família de caminhos disjuntos é um empacotamento de rotas, e um conjunto separador é uma cobertura de todas as rotas. Nenhum empacotamento pode ser maior que qualquer cobertura, e Menger afirma que os dois ótimos são iguais. Esta é a mesma forma do teorema de König para emparelhamentos e do teorema do fluxo máximo-corte mínimo.
 
-## Worked: a small separation
+## Exemplo resolvido: uma pequena separação
 
-1. Take two triangles sharing a single vertex $x$.
-2. Any path from a vertex in the first triangle to a vertex in the second passes through $x$.
-3. So the minimum separating set has size 1, and there is exactly one internally disjoint path between such a pair.
+1. Tome dois triângulos que compartilham um único vértice $x$.
+2. Qualquer caminho de um vértice do primeiro triângulo até um vértice do segundo passa por $x$.
+3. Logo, o conjunto separador mínimo tem tamanho 1, e existe exatamente um caminho internamente disjunto entre tal par.
 
-The equality holds: the packing and the cut both have size 1.
+A igualdade vale: o empacotamento e o corte têm ambos tamanho 1.
 
-## Packing and covering
+## Empacotamento e cobertura
 
-Menger implies the connectivity chain $\kappa(G) \le \lambda(G) \le \delta(G)$ and characterizes $k$-connected graphs as those with $k$ internally disjoint paths between every pair of vertices. The theorem is the combinatorial prototype of the max-flow min-cut theorem, which is its weighted, directed generalization.
+Menger implica a cadeia de conectividade $\kappa(G) \le \lambda(G) \le \delta(G)$ e caracteriza grafos $k$-conexos como aqueles com $k$ caminhos internamente disjuntos entre cada par de vértices. O teorema é o protótipo combinatório do teorema do fluxo máximo-corte mínimo, que é a sua generalização ponderada e direcionada.

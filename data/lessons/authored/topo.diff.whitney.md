@@ -1,21 +1,21 @@
-# The Whitney embedding theorem
+# O teorema de imersão de Whitney
 
-Every smooth \(n\)-manifold embeds in Euclidean space of dimension \(2n\). The bound is sharp for projective spaces and gives the standard way to treat abstract manifolds as subsets of a Euclidean space.
+Toda variedade diferenciável \(n\)-dimensional se imerge no espaço euclidiano de dimensão \(2n\). O limite é ótimo para espaços projetivos e fornece a maneira padrão de tratar variedades abstratas como subconjuntos de um espaço euclidiano.
 
-## The embedding dimension
+## A dimensão de imersão
 
-A smooth compact \(n\)-manifold embeds in \(\mathbb{R}^{2n}\). The dimension \(2n\) is the Whitney strong embedding bound.
+Uma variedade diferenciável compacta \(n\)-dimensional se imerge em \(\mathbb{R}^{2n}\). A dimensão \(2n\) é o limite forte de imersão de Whitney.
 
-## Immersions
+## Imersões
 
-An immersion only needs \(\mathbb{R}^{2n-1}\). The weaker bound allows crossings but keeps the derivative injective at every point.
+Uma imersão precisa apenas de \(\mathbb{R}^{2n-1}\). O limite mais fraco permite cruzamentos, mas mantém a derivada injetora em cada ponto.
 
-## Codimension
+## Codimensão
 
-The codimension of the Whitney embedding is \(n\). A surface therefore embeds in four-space, and a curve in the plane.
+A codimensão da imersão de Whitney é \(n\). Uma superfície, portanto, se imerge no espaço de quatro dimensões, e uma curva no plano.
 
-To check your understanding, double the manifold dimension, subtract one from twice the dimension and read the codimension.
+Para verificar sua compreensão, dobre a dimensão da variedade, subtraia um do dobro da dimensão e leia a codimensão.
 
-Whitney doubles the dimension once and for all.
+Whitney dobra a dimensão de uma vez por todas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

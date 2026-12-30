@@ -1,29 +1,29 @@
 [
   {
-    "label": "The existence and uniqueness theorem",
-    "section": "The existence and uniqueness theorem",
+    "label": "O teorema de existência e unicidade",
+    "section": "O teorema de existência e unicidade",
     "subgoals": [
-      "State the hypotheses on f and its y-partial",
-      "Explain the role of a rectangle around the initial point",
-      "State what the theorem guarantees"
+      "Enunciar as hipóteses sobre f e sua derivada parcial em y",
+      "Explicar o papel de um retângulo em torno do ponto inicial",
+      "Enunciar o que o teorema garante"
     ]
   },
   {
-    "label": "Checking continuity",
-    "section": "Checking continuity",
+    "label": "Verificando a continuidade",
+    "section": "Verificando a continuidade",
     "subgoals": [
-      "Test continuity of the right-hand side",
-      "Test continuity of the partial derivative",
-      "Locate points where either test fails"
+      "Testar a continuidade do lado direito",
+      "Testar a continuidade da derivada parcial",
+      "Localizar pontos em que qualquer um dos testes falha"
     ]
   },
   {
-    "label": "When the theorem does not apply",
-    "section": "When the theorem does not apply",
+    "label": "Quando o teorema não se aplica",
+    "section": "Quando o teorema não se aplica",
     "subgoals": [
-      "Distinguish failure of hypotheses from failure of existence",
-      "Recognise a square-root right-hand side",
-      "Explain why a solution may still exist"
+      "Distinguir a falha das hipóteses da falha da existência",
+      "Reconhecer um lado direito com raiz quadrada",
+      "Explicar por que uma solução ainda pode existir"
     ]
   }
 ]

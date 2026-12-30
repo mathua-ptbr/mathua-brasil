@@ -1,19 +1,19 @@
-# Optimization: cylinder dimensions
+# Otimização: dimensões do cilindro
 
-A cylinder optimization problem usually fixes the volume or the surface area. The constraint reduces the problem to one variable.
+Um problema de otimização com cilindro geralmente fixa o volume ou a área da superfície. A restrição reduz o problema a uma variável.
 
-## Cylinder volume
+## Volume do cilindro
 
-The volume is pi r squared h. Fixing the volume expresses h in terms of r. The surface area or another quantity then becomes a function of r alone.
+O volume é pi r ao quadrado vezes h. Fixar o volume expressa h em termos de r. A área da superfície ou outra grandeza torna-se então uma função apenas de r.
 
-## The constraint
+## A restrição
 
-Substitute the constraint into the objective before differentiating. The resulting function has one variable. The feasible interval is determined by the physical dimensions.
+Substitua a restrição no objetivo antes de derivar. A função resultante tem uma variável. O intervalo viável é determinado pelas dimensões físicas.
 
-## The optimal dimensions
+## As dimensões ótimas
 
-Differentiate and set the derivative to zero. For a fixed volume and minimal surface area, the height equals twice the radius. The second derivative confirms the minimum.
+Derive e iguale a derivada a zero. Para um volume fixo e área da superfície mínima, a altura é igual ao dobro do raio. A segunda derivada confirma o mínimo.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

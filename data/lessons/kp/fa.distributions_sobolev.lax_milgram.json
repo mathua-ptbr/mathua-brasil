@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coercive bilinear forms and the theorem",
-    "section": "Coercive bilinear forms and the theorem",
+    "label": "Formas bilineares coercivas e o teorema",
+    "section": "Formas bilineares coercivas e o teorema",
     "subgoals": [
-      "State the boundedness and coercivity hypotheses for Lax-Milgram",
-      "Prove uniqueness and the stability estimate from coercivity",
-      "Outline the Riesz representation proof of existence"
+      "Enunciar as hipóteses de limitação e coercividade para Lax-Milgram",
+      "Provar a unicidade e a estimativa de estabilidade a partir da coercividade",
+      "Esboçar a prova de existência via representação de Riesz"
     ]
   },
   {
-    "label": "Energy identity and the symmetric variational case",
-    "section": "Energy identity and the symmetric variational case",
+    "label": "Identidade de energia e o caso variacional simétrico",
+    "section": "Identidade de energia e o caso variacional simétrico",
     "subgoals": [
-      "Derive the energy identity B(u,u)=f(u)",
-      "Minimize the symmetric energy functional and prove coercivity implies uniqueness",
-      "Compute the energy B(u,u) for a scalar coercive form"
+      "Deduzir a identidade de energia B(u,u)=f(u)",
+      "Minimizar o funcional de energia simétrico e provar que a coercividade implica unicidade",
+      "Calcular a energia B(u,u) para uma forma coerciva escalar"
     ]
   },
   {
-    "label": "Finite-dimensional diagonal systems",
-    "section": "Finite-dimensional diagonal systems",
+    "label": "Sistemas diagonais de dimensão finita",
+    "section": "Sistemas diagonais em dimensão finita",
     "subgoals": [
-      "Solve the Lax-Milgram equation for a diagonal positive definite matrix",
-      "Check coercivity and boundedness constants from eigenvalues",
-      "Contrast a symmetric form with a nonsymmetric coercive form"
+      "Resolver a equação de Lax-Milgram para uma matriz diagonal definida positiva",
+      "Verificar as constantes de coercividade e limitação a partir dos autovalores",
+      "Contrastar uma forma simétrica com uma forma coerciva não simétrica"
     ]
   }
 ]

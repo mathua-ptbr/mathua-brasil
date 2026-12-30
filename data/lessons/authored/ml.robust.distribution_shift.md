@@ -1,21 +1,21 @@
-# Distribution shift
+# Deslocamento de distribuição
 
-Distribution shift is a change between the training distribution and the deployment distribution. A model that fits the training law can fail when that law moves.
+O deslocamento de distribuição é uma mudança entre a distribuição de treino e a distribuição de implantação. Um modelo que se ajusta à lei de treino pode falhar quando essa lei se desloca.
 
-## Covariate shift
+## Deslocamento de covariáveis
 
-The conditional distribution of the label given the input stays fixed while the input distribution changes. Reweighting by the density ratio corrects for it.
+A distribuição condicional do rótulo dado a entrada permanece fixa enquanto a distribuição da entrada muda. A reponderação pela razão de densidades corrige isso.
 
-## Label shift
+## Deslocamento de rótulos
 
-The class prior changes while the class-conditional input distribution stays fixed. The correction adjusts the predicted priors.
+A probabilidade a priori das classes muda enquanto a distribuição condicional da entrada dada a classe permanece fixa. A correção ajusta as probabilidades a priori previstas.
 
-## The measurement
+## A medida
 
-Total variation distance bounds how much any event's probability can change. A distance of zero means the distributions agree.
+A distância de variação total limita o quanto a probabilidade de qualquer evento pode mudar. Uma distância igual a zero significa que as distribuições coincidem.
 
-To check your understanding, fix the conditional, fix the class conditionals and compute the distance.
+Para verificar seu entendimento, fixe a condicional, fixe as condicionais de classe e calcule a distância.
 
-Shift names which part of the joint distribution moved.
+O deslocamento nomeia qual parte da distribuição conjunta se moveu.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Keep the subgroup action",
-      "Forget the rest",
-      "Check the axioms"
+      "Manter a ação do subgrupo",
+      "Esquecer o restante",
+      "Verificar os axiomas"
     ]
   },
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Compare dimensions",
-      "Check the identity",
-      "Confirm preservation"
+      "Comparar as dimensões",
+      "Verificar a identidade",
+      "Confirmar a preservação"
     ]
   },
   {
-    "label": "Index",
-    "section": "Index",
+    "label": "Índice",
+    "section": "Índice",
     "subgoals": [
-      "Count cosets",
-      "Compute the index",
-      "Use it for induction"
+      "Contar as classes laterais",
+      "Calcular o índice",
+      "Usá-lo para a indução"
     ]
   }
 ]

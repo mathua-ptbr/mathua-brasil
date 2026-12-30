@@ -1,29 +1,29 @@
 [
   {
-    "label": "Zero frequency",
-    "section": "Zero frequency",
+    "label": "Frequência zero",
+    "section": "Frequência zero",
     "subgoals": [
-      "Write the governing relation for multivariable fourier transform",
-      "Substitute the given values in the zero frequency step",
-      "Simplify and state the zero frequency result"
+      "Escrever a relação que rege a transformada de Fourier de várias variáveis",
+      "Substituir os valores dados na etapa de frequência zero",
+      "Simplificar e indicar o resultado da frequência zero"
     ]
   },
   {
-    "label": "An alternating coefficient",
-    "section": "An alternating coefficient",
+    "label": "Um coeficiente alternado",
+    "section": "Um coeficiente alternado",
     "subgoals": [
-      "Write the governing relation for multivariable fourier transform",
-      "Substitute the given values in the an alternating coefficient step",
-      "Simplify and state the an alternating coefficient result"
+      "Escrever a relação que rege a transformada de Fourier de várias variáveis",
+      "Substituir os valores dados na etapa de um coeficiente alternado",
+      "Simplificar e indicar o resultado de um coeficiente alternado"
     ]
   },
   {
-    "label": "The inverse transform",
-    "section": "The inverse transform",
+    "label": "A transformada inversa",
+    "section": "A transformada inversa",
     "subgoals": [
-      "Write the governing relation for multivariable fourier transform",
-      "Substitute the given values in the the inverse transform step",
-      "Simplify and state the the inverse transform result"
+      "Escrever a relação que rege a transformada de Fourier de várias variáveis",
+      "Substituir os valores dados na etapa da transformada inversa",
+      "Simplificar e indicar o resultado da transformada inversa"
     ]
   }
 ]

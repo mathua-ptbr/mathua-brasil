@@ -1,18 +1,18 @@
-# The Euler-Maclaurin formula
+# A fórmula de Euler-Maclaurin
 
-The Euler-Maclaurin formula relates a sum to an integral plus correction terms. It is the basis of many numerical integration rules.
+A fórmula de Euler-Maclaurin relaciona uma soma a uma integral mais termos de correção. Ela é a base de muitas regras de integração numérica.
 
-## The formula
+## A fórmula
 
-The sum from one to n of f of k equals the integral from one to n plus half the endpoint terms plus Bernoulli corrections. The first correction is the difference of endpoint derivatives. Later terms involve higher derivatives.
+A soma de um até n de f de k é igual à integral de um até n mais metade dos termos dos extremos mais as correções de Bernoulli. A primeira correção é a diferença das derivadas nos extremos. Os termos seguintes envolvem derivadas de ordem superior.
 
-## Correction term
+## Termo de correção
 
-For a linear function, the integral and the sum differ by a simple endpoint term. The correction is not zero in general. The formula becomes exact when the higher derivatives vanish.
+Para uma função linear, a integral e a soma diferem por um termo simples nos extremos. A correção não é zero em geral. A fórmula torna-se exata quando as derivadas de ordem superior se anulam.
 
-## Sum versus integral
+## Soma versus integral
 
-The integral is the leading approximation. The correction accounts for the discrete sampling. The error term is controlled by the next derivative.
+A integral é a aproximação principal. A correção leva em conta a amostragem discreta. O termo de erro é controlado pela derivada seguinte.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

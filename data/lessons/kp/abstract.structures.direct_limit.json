@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take the disjoint union",
-      "Identify compatible elements",
-      "Form the limit"
+      "Tomar a união disjunta",
+      "Identificar os elementos compatíveis",
+      "Formar o limite"
     ]
   },
   {
-    "label": "Universal property",
-    "section": "Universal property",
+    "label": "Propriedade universal",
+    "section": "Propriedade universal",
     "subgoals": [
-      "Draw the cone",
-      "Factor the map",
-      "Check uniqueness"
+      "Desenhar o cone",
+      "Fatorar a aplicação",
+      "Verificar a unicidade"
     ]
   },
   {
-    "label": "Stages",
-    "section": "Stages",
+    "label": "Etapas",
+    "section": "Etapas",
     "subgoals": [
-      "Index the stages",
-      "Count the modules",
-      "Pass to the limit"
+      "Indexar as etapas",
+      "Contar os módulos",
+      "Passar ao limite"
     ]
   }
 ]

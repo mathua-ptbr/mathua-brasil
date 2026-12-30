@@ -1,21 +1,21 @@
-# Sumsets
+# Conjuntos soma
 
-The sumset of two sets is the set of all pairwise sums. Its size measures additive structure, and small sumsets signal arithmetic progressions.
+O conjunto soma de dois conjuntos é o conjunto de todas as somas dois a dois. Seu tamanho mede a estrutura aditiva, e conjuntos soma pequenos sinalizam progressões aritméticas.
 
-## The definition
+## A definição
 
-The sumset A plus B contains every a plus b with a in A and b in B. Counting it is the basic problem of additive combinatorics.
+O conjunto soma A mais B contém todo a mais b com a em A e b em B. Contá-lo é o problema básico da combinatória aditiva.
 
-## Intervals
+## Intervalos
 
-For two intervals of integers, the sumset is an interval whose size is the sum of the sizes minus one. Overlap accounts for the missing one.
+Para dois intervalos de números inteiros, o conjunto soma é um intervalo cujo tamanho é a soma dos tamanhos menos um. A sobreposição explica o um que falta.
 
-## Doubling
+## Duplicação
 
-The ratio of the size of A plus A to the size of A is the doubling constant. A small doubling constant forces A to resemble a progression.
+A razão entre o tamanho de A mais A e o tamanho de A é a constante de duplicação. Uma constante de duplicação pequena força A a se parecer com uma progressão.
 
-To check your understanding, form all sums, add the lengths and double the set.
+Para verificar sua compreensão, forme todas as somas, some os comprimentos e dobre o conjunto.
 
-Sumsets measure how much a set spreads under addition, and the doubling constant is the standard measure of that spread.
+Os conjuntos soma medem o quanto um conjunto se espalha sob adição, e a constante de duplicação é a medida padrão desse espalhamento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

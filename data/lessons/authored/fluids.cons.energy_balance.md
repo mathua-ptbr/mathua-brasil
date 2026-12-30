@@ -1,50 +1,50 @@
-# Continuum internal energy and viscous dissipation
+# Energia interna do contínuo e dissipação viscosa
 
-The first law of thermodynamics applied to a material volume gives the continuum energy equation. Mechanical work by stress, heat conduction and internal energy change are balanced locally, and the irreversible part of the stress work converts kinetic energy into internal energy at the viscous dissipation rate. For Newtonian fluids, dissipation is proportional to viscosity and the square of velocity gradients, and it raises temperature whenever heat cannot escape.
+A primeira lei da termodinâmica aplicada a um volume material fornece a equação de energia do contínuo. O trabalho mecânico realizado pelas tensões, a condução de calor e a variação da energia interna se equilibram localmente, e a parte irreversível do trabalho das tensões converte energia cinética em energia interna à taxa de dissipação viscosa. Para fluidos newtonianos, a dissipação é proporcional à viscosidade e ao quadrado dos gradientes de velocidade, e eleva a temperatura sempre que o calor não pode escapar.
 
-## Internal energy balance with heat and work
+## Balanço de energia interna com calor e trabalho
 
-For a continuum the local internal energy equation is
+Para um contínuo, a equação local da energia interna é
 $$\rho\frac{De}{Dt} = \boldsymbol{\sigma}:\nabla\mathbf{u} - \nabla\cdot\mathbf{q} + \rho r,$$
-where $e$ is specific internal energy, $\mathbf{q}$ heat flux and $r$ body heating per mass. The stress power splits into reversible pressure work and irreversible viscous dissipation $\Phi = \boldsymbol{\tau}:\nabla\mathbf{u}$. For incompressible simple shear with velocity gradient $\partial u/\partial y = \dot\gamma$, $\Phi = \mu\dot\gamma^2$. With viscosity $500\text{ mPa s}$ and shear rate $100\text{ s}^{-1}$, $\Phi = 0.5(100)^2 = 5000\text{ W/m}^3$. The units are energy per volume per time.
+onde $e$ é a energia interna específica, $\mathbf{q}$ o fluxo de calor e $r$ o aquecimento volumétrico por unidade de massa. A potência das tensões se divide em trabalho reversível da pressão e dissipação viscosa irreversível $\Phi = \boldsymbol{\tau}:\nabla\mathbf{u}$. Para cisalhamento simples incompressível com gradiente de velocidade $\partial u/\partial y = \dot\gamma$, $\Phi = \mu\dot\gamma^2$. Com viscosidade $500\text{ mPa s}$ e taxa de cisalhamento $100\text{ s}^{-1}$, $\Phi = 0,5(100)^2 = 5000\text{ W/m}^3$. As unidades são energia por volume por tempo.
 
-## Hydraulic power and pump efficiency
+## Potência hidráulica e rendimento da bomba
 
-For steady incompressible flow through a pump that raises pressure head by $H$, the useful hydraulic power is $P_{\mathrm{hyd}} = \rho g Q H$. The shaft power input is larger when pump efficiency $\eta < 1$, so $P_{\mathrm{shaft}} = \rho g Q H/\eta$. With water density $1000\text{ kg/m}^3$, $Q = 20\text{ L/s} = 0.020\text{ m}^3/\text{s}$, $H = 10\text{ m}$ and $\eta = 0.80$,
-$$P_{\mathrm{shaft}} = \frac{1000 \times 9.81 \times 0.020 \times 10}{0.80} = 2452.5\text{ W}.$$
-The remaining $490.5\text{ W}$ is lost to irreversibility and heating in the pump and motor.
+Para escoamento incompressível em regime permanente através de uma bomba que eleva a altura de pressão em $H$, a potência hidráulica útil é $P_{\mathrm{hyd}} = \rho g Q H$. A potência de eixo fornecida é maior quando o rendimento da bomba $\eta < 1$, de modo que $P_{\mathrm{shaft}} = \rho g Q H/\eta$. Com densidade da água $1000\text{ kg/m}^3$, $Q = 20\text{ L/s} = 0,020\text{ m}^3/\text{s}$, $H = 10\text{ m}$ e $\eta = 0,80$,
+$$P_{\mathrm{shaft}} = \frac{1000 \times 9,81 \times 0,020 \times 10}{0,80} = 2452,5\text{ W}.$$
+Os $490,5\text{ W}$ restantes se perdem por irreversibilidade e aquecimento na bomba e no motor.
 
-## Viscous dissipation in pipe flow
+## Dissipação viscosa em escoamento em tubo
 
-In fully developed laminar flow through a circular pipe of radius $R$ driven by pressure gradient $G = -dp/dx$, the Hagen-Poiseuille flow rate is $Q = \pi R^4 G/(8\mu)$. Multiplying pressure drop per length by flow rate gives dissipation per unit length:
+Em escoamento laminar plenamente desenvolvido através de um tubo circular de raio $R$ impulsionado por um gradiente de pressão $G = -dp/dx$, a vazão de Hagen-Poiseuille é $Q = \pi R^4 G/(8\mu)$. Multiplicando a queda de pressão por unidade de comprimento pela vazão, obtém-se a dissipação por unidade de comprimento:
 $$\mathcal{D}' = QG = \frac{\pi R^4 G^2}{8\mu}.$$
-For a pipe of radius $50\text{ mm}$, pressure gradient $1000\text{ Pa/m}$ and viscosity $1\text{ mPa s}$, the dissipation rate per unit length is $\pi(0.05)^4(1000)^2/(8\times10^{-3}) = 2.45\times10^4\text{ W/m}$. In laminar flow the dissipation grows with the fourth power of radius and the square of pressure gradient.
+Para um tubo de raio $50\text{ mm}$, gradiente de pressão $1000\text{ Pa/m}$ e viscosidade $1\text{ mPa s}$, a taxa de dissipação por unidade de comprimento é $\pi(0,05)^4(1000)^2/(8\times10^{-3}) = 2,45\times10^4\text{ W/m}$. No escoamento laminar, a dissipação cresce com a quarta potência do raio e com o quadrado do gradiente de pressão.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Let $e$ be specific internal energy, $\mathbf{u}$ velocity, $\boldsymbol{\sigma}$ Cauchy stress, $\mathbf{q}$ heat flux and $r$ specific body heating. Conservation of total energy for a material volume gives $\rho D(e + \frac{1}{2}|\mathbf{u}|^2)/Dt = \nabla\cdot(\boldsymbol{\sigma}\mathbf{u}) - \nabla\cdot\mathbf{q} + \rho\mathbf{b}\cdot\mathbf{u} + \rho r$. Dotting Cauchy momentum with $\mathbf{u}$ and subtracting produces the mechanical energy balance $\rho D(\frac{1}{2}|\mathbf{u}|^2)/Dt = \mathbf{u}\cdot(\nabla\cdot\boldsymbol{\sigma}) + \rho\mathbf{b}\cdot\mathbf{u}$. The difference is the internal energy equation $\rho De/Dt = \boldsymbol{\sigma}:\nabla\mathbf{u} - \nabla\cdot\mathbf{q} + \rho r$. Decomposing $\boldsymbol{\sigma} = -p\mathbf{I} + \boldsymbol{\tau}$ gives $\boldsymbol{\sigma}:\nabla\mathbf{u} = -p\nabla\cdot\mathbf{u} + \boldsymbol{\tau}:\nabla\mathbf{u}$. For an incompressible Newtonian fluid $\boldsymbol{\tau} = 2\mu\mathbf{D}$ and $\boldsymbol{\tau}:\nabla\mathbf{u} = 2\mu\mathbf{D}:\mathbf{D} = \Phi \ge 0$, the viscous dissipation function.
+Sejam $e$ a energia interna específica, $\mathbf{u}$ a velocidade, $\boldsymbol{\sigma}$ a tensão de Cauchy, $\mathbf{q}$ o fluxo de calor e $r$ o aquecimento específico por unidade de massa. A conservação da energia total para um volume material fornece $\rho D(e + \frac{1}{2}|\mathbf{u}|^2)/Dt = \nabla\cdot(\boldsymbol{\sigma}\mathbf{u}) - \nabla\cdot\mathbf{q} + \rho\mathbf{b}\cdot\mathbf{u} + \rho r$. Tomando o produto escalar do momento de Cauchy com $\mathbf{u}$ e subtraindo, obtém-se o balanço de energia mecânica $\rho D(\frac{1}{2}|\mathbf{u}|^2)/Dt = \mathbf{u}\cdot(\nabla\cdot\boldsymbol{\sigma}) + \rho\mathbf{b}\cdot\mathbf{u}$. A diferença é a equação da energia interna $\rho De/Dt = \boldsymbol{\sigma}:\nabla\mathbf{u} - \nabla\cdot\mathbf{q} + \rho r$. Decompondo $\boldsymbol{\sigma} = -p\mathbf{I} + \boldsymbol{\tau}$, obtém-se $\boldsymbol{\sigma}:\nabla\mathbf{u} = -p\nabla\cdot\mathbf{u} + \boldsymbol{\tau}:\nabla\mathbf{u}$. Para um fluido newtoniano incompressível, $\boldsymbol{\tau} = 2\mu\mathbf{D}$ e $\boldsymbol{\tau}:\nabla\mathbf{u} = 2\mu\mathbf{D}:\mathbf{D} = \Phi \ge 0$, a função de dissipação viscosa.
 
-## Derivation
+## Dedução
 
-Take the dot product of Cauchy momentum with velocity and integrate over a material volume. The kinetic energy theorem identifies the work of surface traction and body forces as the rate of change of kinetic energy plus viscous loss. Subtract this mechanical balance from total energy conservation to isolate internal energy. The stress power $\boldsymbol{\sigma}:\nabla\mathbf{u} = \sigma_{ij}\partial_j u_i$ expand into pressure part $-p\partial_i u_i$ and deviatoric part $\tau_{ij}\partial_j u_i$. For symmetric $\boldsymbol{\tau} = 2\mu\mathbf{D}$ and antisymmetric velocity gradient part $\mathbf{\Omega}$, the contraction $\mathbf{D}:\mathbf{\Omega} = 0$, so $\boldsymbol{\tau}:\nabla\mathbf{u} = 2\mu\mathbf{D}:\mathbf{D}$. In simple shear $D_{xy} = \dot\gamma/2$, hence $2\mu(D_{ij}D_{ij}) = 2\mu(2(\dot\gamma/2)^2) = \mu\dot\gamma^2$. For pipe flow, $Q = \pi R^4 G/(8\mu)$ follows from integrating the parabolic velocity profile; multiplying by the pressure force per length $G$ gives the dissipation per unit length $QG$, and substitution yields $\pi R^4 G^2/(8\mu)$.
+Tome o produto escalar do momento de Cauchy com a velocidade e integre sobre um volume material. O teorema da energia cinética identifica o trabalho da tração superficial e das forças de corpo como a taxa de variação da energia cinética mais a perda viscosa. Subtraia esse balanço mecânico da conservação da energia total para isolar a energia interna. A potência das tensões $\boldsymbol{\sigma}:\nabla\mathbf{u} = \sigma_{ij}\partial_j u_i$ se expande na parte de pressão $-p\partial_i u_i$ e na parte deviatórica $\tau_{ij}\partial_j u_i$. Para $\boldsymbol{\tau} = 2\mu\mathbf{D}$ simétrico e a parte antissimétrica do gradiente de velocidade $\mathbf{\Omega}$, a contração $\mathbf{D}:\mathbf{\Omega} = 0$, logo $\boldsymbol{\tau}:\nabla\mathbf{u} = 2\mu\mathbf{D}:\mathbf{D}$. Em cisalhamento simples, $D_{xy} = \dot\gamma/2$, portanto $2\mu(D_{ij}D_{ij}) = 2\mu(2(\dot\gamma/2)^2) = \mu\dot\gamma^2$. Para escoamento em tubo, $Q = \pi R^4 G/(8\mu)$ decorre da integração do perfil parabólico de velocidade; multiplicando pela força de pressão por unidade de comprimento $G$, obtém-se a dissipação por unidade de comprimento $QG$, e a substituição fornece $\pi R^4 G^2/(8\mu)$.
 
-## Worked example
+## Exemplo resolvido
 
-Water flows through a pump at $20\text{ L/s}$, density $1000\text{ kg/m}^3$, against a $10\text{ m}$ head with $80\%$ efficiency. Find shaft power, plus shear dissipation for $\mu = 500\text{ mPa s}$ at $\dot\gamma = 100\text{ s}^{-1}$ and pipe dissipation for $R = 50\text{ mm}$, $G = 1000\text{ Pa/m}$, $\mu = 1\text{ mPa s}$.
-1. Shaft power: $P = \rho g Q H/\eta = (1000)(9.81)(0.020)(10)/0.80 = 2452.5\text{ W}$.
-2. Shear dissipation: $\Phi = \mu\dot\gamma^2 = 0.5(100)^2 = 5000\text{ W/m}^3$.
-3. Pipe flow rate: $Q = \pi(0.05)^4(1000)/(8\times10^{-3}) = 0.0245\text{ m}^3/\text{s}$.
-4. Pipe dissipation per length: $QG = 0.0245 \times 1000 = 24.5\text{ kW/m}$.
-The pump result includes density because the power is mass flow times gravitational head; missing density would give a value in litres per second times head under different units.
+Água escoa através de uma bomba a $20\text{ L/s}$, densidade $1000\text{ kg/m}^3$, contra uma altura de $10\text{ m}$ com rendimento de $80\%$. Determine a potência de eixo, além da dissipação por cisalhamento para $\mu = 500\text{ mPa s}$ a $\dot\gamma = 100\text{ s}^{-1}$ e a dissipação no tubo para $R = 50\text{ mm}$, $G = 1000\text{ Pa/m}$, $\mu = 1\text{ mPa s}$.
+1. Potência de eixo: $P = \rho g Q H/\eta = (1000)(9,81)(0,020)(10)/0,80 = 2452,5\text{ W}$.
+2. Dissipação por cisalhamento: $\Phi = \mu\dot\gamma^2 = 0,5(100)^2 = 5000\text{ W/m}^3$.
+3. Vazão no tubo: $Q = \pi(0,05)^4(1000)/(8\times10^{-3}) = 0,0245\text{ m}^3/\text{s}$.
+4. Dissipação no tubo por comprimento: $QG = 0,0245 \times 1000 = 24,5\text{ kW/m}$.
+O resultado da bomba inclui a densidade porque a potência é a vazão mássica vezes a altura gravitacional; omitir a densidade daria um valor em litros por segundo vezes altura sob unidades diferentes.
 
-## Counterexample
+## Contraexemplo
 
-A student claims that viscous dissipation can be negative in a flow with strong shear because some velocity gradients are negative. For any admissible Newtonian fluid the dissipation function is $\Phi = 2\mu D_{ij}D_{ij} \ge 0$, a sum of squares divided by positive viscosity; negative gradients enter squared. Another counterexample to momentum-only reasoning is adiabatic compression of an ideal gas: mechanical work raises internal energy even with no heat transfer, so the energy equation cannot be replaced by a temperature-only balance without the pressure work term.
+Um estudante afirma que a dissipação viscosa pode ser negativa em um escoamento com cisalhamento intenso porque alguns gradientes de velocidade são negativos. Para qualquer fluido newtoniano admissível, a função de dissipação é $\Phi = 2\mu D_{ij}D_{ij} \ge 0$, uma soma de quadrados dividida por viscosidade positiva; gradientes negativos entram ao quadrado. Outro contraexemplo ao raciocínio apenas com o momento é a compressão adiabática de um gás ideal: o trabalho mecânico eleva a energia interna mesmo sem transferência de calor, de modo que a equação de energia não pode ser substituída por um balanço apenas de temperatura sem o termo de trabalho da pressão.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to identify total mechanical energy as conserved in viscous flow; viscosity converts mechanical energy to internal energy, so mechanical energy decreases while total energy is conserved. Another error is to omit density from pump power or to use gauge pressure as an absolute thermodynamic pressure in the internal energy equation. When computing dissipation, dropping the factor of two in $2\mu\mathbf{D}:\mathbf{D}$ gives half the correct heating rate.
+Um erro comum é identificar a energia mecânica total como conservada em escoamento viscoso; a viscosidade converte energia mecânica em energia interna, de modo que a energia mecânica diminui enquanto a energia total se conserva. Outro erro é omitir a densidade na potência da bomba ou usar a pressão manométrica como pressão termodinâmica absoluta na equação da energia interna. Ao calcular a dissipação, omitir o fator dois em $2\mu\mathbf{D}:\mathbf{D}$ fornece metade da taxa de aquecimento correta.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cauchy momentum equation and The first law of thermodynamics. It provides the foundation for the Navier-Stokes equations, thermal transport in fluids and the energy equation of compressible gas dynamics.
+Esta aula se baseia na equação do momento de Cauchy e na primeira lei da termodinâmica. Ela fornece a base para as equações de Navier-Stokes, o transporte térmico em fluidos e a equação de energia da dinâmica de gases compressíveis.

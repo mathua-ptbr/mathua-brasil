@@ -1,29 +1,29 @@
 [
   {
-    "label": "The defining series",
-    "section": "The defining series",
+    "label": "A série que a define",
+    "section": "A série que a define",
     "subgoals": [
-      "Write the zeta series",
-      "Sum the first few terms",
-      "Compare the partial sum with the limit"
+      "Escrever a série zeta",
+      "Somar os primeiros termos",
+      "Comparar a soma parcial com o limite"
     ]
   },
   {
-    "label": "Convergence for s greater than one",
-    "section": "Convergence for s greater than one",
+    "label": "Convergência para s maior que um",
+    "section": "Convergência para s maior que um",
     "subgoals": [
-      "Apply the integral test to the p-series",
-      "Bound the tail by an integral",
-      "Identify the case that fails"
+      "Aplicar o teste da integral à p-série",
+      "Limitar a cauda por uma integral",
+      "Identificar o caso que falha"
     ]
   },
   {
-    "label": "Special values",
-    "section": "Special values",
+    "label": "Valores especiais",
+    "section": "Valores especiais",
     "subgoals": [
-      "Quote the even special values",
-      "Evaluate a value numerically",
-      "Explain the case at one"
+      "Enunciar os valores especiais pares",
+      "Calcular um valor numericamente",
+      "Explicar o caso em um"
     ]
   }
 ]

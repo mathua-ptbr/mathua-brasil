@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of the HJM framework",
-    "section": "Heath-Jarrow-Morton forward-rate framework: definition and assumptions",
+    "label": "Definições do arcabouço HJM",
+    "section": "Arcabouço de taxas a termo de Heath-Jarrow-Morton: definição e hipóteses",
     "subgoals": [
-      "Write the HJM forward-rate SDE with initial forward curve and volatility function",
-      "State the no-arbitrage drift condition relating drift to the volatility integral",
-      "Define zero-coupon bond price and its volatility from the forward curve and volatility"
+      "Escrever a EDE da taxa a termo de HJM com curva a termo inicial e função de volatilidade",
+      "Enunciar a condição de drift sem arbitragem relacionando o drift à integral da volatilidade",
+      "Definir o preço do título de cupom zero e sua volatilidade a partir da curva a termo e da volatilidade"
     ]
   },
   {
-    "label": "No-arbitrage drift derivation",
-    "section": "Heath-Jarrow-Morton forward-rate framework: derivation and core formulas",
+    "label": "Dedução do drift sem arbitragem",
+    "section": "Arcabouço de taxas a termo de Heath-Jarrow-Morton: dedução e fórmulas centrais",
     "subgoals": [
-      "Express the bond price dynamics in terms of the integrated forward-rate volatility",
-      "Match Ito differentials of the bond price and forward curve to derive the HJM drift condition",
-      "Explain why an independent choice of drift creates an arbitrage portfolio across maturities"
+      "Expressar a dinâmica do preço do título em termos da volatilidade integrada da taxa a termo",
+      "Igualar os diferenciais de Ito do preço do título e da curva a termo para deduzir a condição de drift de HJM",
+      "Explicar por que uma escolha independente de drift cria uma carteira de arbitragem entre vencimentos"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Heath-Jarrow-Morton forward-rate framework: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Arcabouço de taxas a termo de Heath-Jarrow-Morton: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the HJM drift and bond volatility for constant forward-rate volatility",
-      "Compute the drift for linear volatility sigma(t,T) = a(T-t) at a given horizon",
-      "Check the zero-volatility deterministic limit and the short-maturity vanishing of the drift"
+      "Calcular o drift de HJM e a volatilidade do título para volatilidade da taxa a termo constante",
+      "Calcular o drift para volatilidade linear sigma(t,T) = a(T-t) em um horizonte dado",
+      "Verificar o limite determinístico de volatilidade nula e o anulamento do drift para vencimento curto"
     ]
   }
 ]

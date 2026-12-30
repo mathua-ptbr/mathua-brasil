@@ -1,21 +1,21 @@
-# Catalan's conjecture
+# Conjectura de Catalan
 
-Catalan's conjecture says that eight and nine are the only consecutive perfect powers. Mihailescu proved it, so the equation has exactly one solution above one.
+A conjectura de Catalan diz que oito e nove são as únicas potências perfeitas consecutivas. Mihailescu a provou, portanto a equação tem exatamente uma solução acima de um.
 
-## The statement
+## O enunciado
 
-The only solution of a to the m minus b to the n equals one, with all bases and exponents greater than one, is three squared minus two cubed.
+A única solução de a elevado a m menos b elevado a n igual a um, com todas as bases e expoentes maiores que um, é três ao quadrado menos dois ao cubo.
 
-## The small case
+## O caso pequeno
 
-The solution is eight and nine. The difference is one, and both numbers are perfect powers with exponents two and three.
+A solução é oito e nove. A diferença é um, e ambos os números são potências perfeitas com expoentes dois e três.
 
-## Why it is hard
+## Por que é difícil
 
-The equation mixes two different exponent structures. Deep methods from algebraic number theory are needed even though the solution is tiny.
+A equação mistura duas estruturas de expoentes diferentes. Métodos profundos da teoria algébrica dos números são necessários mesmo que a solução seja minúscula.
 
-To check your understanding, name the equation, compute two cubed and compare exponent structures.
+Para verificar sua compreensão, nomeie a equação, calcule dois ao cubo e compare as estruturas dos expoentes.
 
-Catalan's conjecture is a statement about an exceptional coincidence, and the proof shows the coincidence cannot repeat.
+A conjectura de Catalan é um enunciado sobre uma coincidência excepcional, e a prova mostra que a coincidência não pode se repetir.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

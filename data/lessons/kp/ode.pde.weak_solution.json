@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test functions",
-    "section": "Test functions",
+    "label": "Funções teste",
+    "section": "Funções teste",
     "subgoals": [
-      "Choose a compactly supported test function",
-      "Multiply the equation",
-      "Integrate over the domain"
+      "Escolher uma função teste de suporte compacto",
+      "Multiplicar a equação",
+      "Integrar sobre o domínio"
     ]
   },
   {
-    "label": "Integration by parts",
-    "section": "Integration by parts",
+    "label": "Integração por partes",
+    "section": "Integração por partes",
     "subgoals": [
-      "Transfer each derivative",
-      "Track the signs",
-      "Drop the vanishing boundary terms"
+      "Transferir cada derivada",
+      "Acompanhar os sinais",
+      "Descartar os termos de fronteira que se anulam"
     ]
   },
   {
-    "label": "Existence",
-    "section": "Existence",
+    "label": "Existência",
+    "section": "Existência",
     "subgoals": [
-      "Build the Galerkin subspace",
-      "Apply the coercivity estimate",
-      "Recover a classical solution"
+      "Construir o subespaço de Galerkin",
+      "Aplicar a estimativa de coercividade",
+      "Recuperar uma solução clássica"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hardy-Weinberg assumptions and genotype frequencies",
-    "section": "Hardy-Weinberg assumptions and genotype frequencies",
+    "label": "Pressupostos de Hardy-Weinberg e frequências genotípicas",
+    "section": "Hipóteses de Hardy-Weinberg e frequências genotípicas",
     "subgoals": [
-      "Write p^2, 2pq and q^2 genotype frequencies and verify they sum to one",
-      "Show that random mating with p+q=1 leaves allele frequency unchanged",
-      "List the five assumptions required for Hardy-Weinberg equilibrium"
+      "Escrever as frequências genotípicas p^2, 2pq e q^2 e verificar que somam um",
+      "Mostrar que o acasalamento aleatório com p+q=1 mantém a frequência alélica inalterada",
+      "Listar os cinco pressupostos necessários para o equilíbrio de Hardy-Weinberg"
     ]
   },
   {
-    "label": "Allele frequency from genotype counts",
-    "section": "Allele frequency from genotype counts",
+    "label": "Frequência alélica a partir das contagens genotípicas",
+    "section": "Frequência alélica a partir das contagens genotípicas",
     "subgoals": [
-      "Compute p=(2 nAA + nAa)/(2N) from genotype counts",
-      "Compute q=(2 naa + nAa)/(2N) and verify p+q=1",
-      "Explain why heterozygotes contribute one copy of each allele"
+      "Calcular p=(2 nAA + nAa)/(2N) a partir das contagens genotípicas",
+      "Calcular q=(2 naa + nAa)/(2N) e verificar que p+q=1",
+      "Explicar por que os heterozigotos contribuem com uma cópia de cada alelo"
     ]
   },
   {
-    "label": "Expected genotype counts",
-    "section": "Expected genotype counts",
+    "label": "Contagens genotípicas esperadas",
+    "section": "Contagens genotípicas esperadas",
     "subgoals": [
-      "Compute expected AA count Np^2 and heterozygote percentage 2p(1-p)",
-      "Show heterozygosity is maximized at p=0.5",
-      "Explain why expected heterozygosity vanishes near allele fixation"
+      "Calcular a contagem esperada de AA, Np^2, e a porcentagem de heterozigotos, 2p(1-p)",
+      "Mostrar que a heterozigosidade é máxima em p=0,5",
+      "Explicar por que a heterozigosidade esperada se anula perto da fixação alélica"
     ]
   }
 ]

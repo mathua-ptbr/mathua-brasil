@@ -1,29 +1,29 @@
 [
   {
-    "label": "Velocity potential and Laplace equation",
-    "section": "Velocity potential and Laplace equation",
+    "label": "Potencial de velocidades e equação de Laplace",
+    "section": "Potencial de velocidade e equação de Laplace",
     "subgoals": [
-      "Define velocity potential and derive Laplace's equation from incompressibility",
-      "Compute velocity components from a planar harmonic potential",
-      "Verify irrotationality and harmonicity of a potential field"
+      "Definir o potencial de velocidades e deduzir a equação de Laplace a partir da incompressibilidade",
+      "Calcular as componentes da velocidade a partir de um potencial harmônico plano",
+      "Verificar a irrotacionalidade e a harmonicidade de um campo de potencial"
     ]
   },
   {
-    "label": "Superposition of uniform flow and a point source",
-    "section": "Superposition of uniform flow and a point source",
+    "label": "Superposição de escoamento uniforme e uma fonte pontual",
+    "section": "Superposição de escoamento uniforme e uma fonte pontual",
     "subgoals": [
-      "Write velocity potentials for uniform flow and a point source",
-      "Superpose potentials and evaluate a velocity component at a point",
-      "Explain the physical meaning of source strength m"
+      "Escrever os potenciais de velocidades para o escoamento uniforme e para uma fonte pontual",
+      "Superpor os potenciais e calcular uma componente da velocidade em um ponto",
+      "Explicar o significado físico da intensidade da fonte m"
     ]
   },
   {
-    "label": "Flow past a circular cylinder",
-    "section": "Flow past a circular cylinder",
+    "label": "Escoamento em torno de um cilindro circular",
+    "section": "Escoamento em torno de um cilindro circular",
     "subgoals": [
-      "Use radial and tangential components for potential flow past a cylinder",
-      "Check the no-penetration condition at the cylinder surface",
-      "Explain why ideal potential flow predicts zero drag"
+      "Usar as componentes radial e tangencial para o escoamento potencial em torno de um cilindro",
+      "Verificar a condição de não penetração na superfície do cilindro",
+      "Explicar por que o escoamento potencial ideal prevê arrasto nulo"
     ]
   }
 ]

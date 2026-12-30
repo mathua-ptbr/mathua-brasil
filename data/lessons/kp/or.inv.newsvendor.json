@@ -1,29 +1,29 @@
 [
   {
-    "label": "Newsvendor costs and critical fractile",
-    "section": "Definition and notation",
+    "label": "Custos do jornaleiro e fractil crítico",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define underage cost, overage cost, price, cost and salvage value",
-      "Write expected newsvendor profit and the critical fractile",
-      "State the continuous quantile and discrete smallest-Q optimality conditions"
+      "Definir custo de falta, custo de excesso, preço, custo e valor de recuperação",
+      "Escrever o lucro esperado do jornaleiro e o fractil crítico",
+      "Enunciar as condições de otimalidade do quantil contínuo e do menor Q discreto"
     ]
   },
   {
-    "label": "Marginal analysis derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução por análise marginal",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the expected marginal profit of ordering one additional unit",
-      "Show the optimality threshold from cumulative demand probabilities",
-      "Derive expected leftover units for discrete uniform demand"
+      "Deduzir o lucro marginal esperado de pedir uma unidade adicional",
+      "Mostrar o limiar de otimalidade a partir das probabilidades acumuladas de demanda",
+      "Deduzir as unidades remanescentes esperadas para demanda uniforme discreta"
     ]
   },
   {
-    "label": "Newsvendor quantity and overage calculation",
-    "section": "Algorithm and worked example",
+    "label": "Quantidade do jornaleiro e cálculo do excesso",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute the critical fractile from price, cost and salvage",
-      "Find the optimal order quantity for discrete uniform demand by rounding the fractile quantity upward",
-      "Calculate expected overage cost for a given order quantity and uniform demand range"
+      "Calcular o fractil crítico a partir do preço, custo e valor de recuperação",
+      "Encontrar a quantidade ótima de pedido para demanda uniforme discreta arredondando a quantidade do fractil para cima",
+      "Calcular o custo de excesso esperado para uma dada quantidade de pedido e intervalo de demanda uniforme"
     ]
   }
 ]

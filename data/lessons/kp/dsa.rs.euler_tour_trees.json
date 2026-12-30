@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Euler tour flattening and subtree range queries: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Achatação por passeio de Euler e consultas de intervalo em subárvores: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Euler tour flattening and subtree range queries",
-      "Identify the variables, constraints and hypotheses in Euler tour flattening and subtree range queries",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para o achatamento por passeio de Euler e consultas de subárvore por intervalo",
+      "Identificar as variáveis, restrições e hipóteses no achatamento por passeio de Euler e nas consultas de subárvore por intervalo",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Euler tour flattening and subtree range queries: core result",
+    "label": "Resultado central",
+    "section": "Achatação por passeio de Euler e consultas de intervalo em subárvores: resultado central",
     "subgoals": [
-      "Explain the central statement for Euler tour flattening and subtree range queries in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para o achatamento por passeio de Euler e consultas de subárvore por intervalo em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Euler tour flattening and subtree range queries: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Achatação por passeio de Euler e consultas de intervalo em subárvores: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Euler tour flattening and subtree range queries",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para o achatamento por passeio de Euler e consultas de subárvore por intervalo",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

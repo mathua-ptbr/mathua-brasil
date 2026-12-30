@@ -1,29 +1,29 @@
 [
   {
-    "label": "Air-standard Otto cycle thermal efficiency",
-    "section": "Air-standard Otto cycle thermal efficiency",
+    "label": "Eficiência térmica do ciclo Otto com ar padrão",
+    "section": "Rendimento térmico do ciclo de Otto padrão a ar",
     "subgoals": [
-      "Compute Otto cycle efficiency eta_Otto = 1 - r^(1 - gamma) from compression ratio r",
-      "Track temperatures across the two isentropic and two isochoric legs",
-      "Calculate net work output from heat addition Q_in and Otto efficiency"
+      "Calcular a eficiência do ciclo Otto eta_Otto = 1 - r^(1 - gamma) a partir da razão de compressão r",
+      "Acompanhar as temperaturas ao longo das duas etapas isentrópicas e das duas etapas isocóricas",
+      "Calcular o trabalho líquido a partir do calor fornecido Q_in e da eficiência de Otto"
     ]
   },
   {
-    "label": "Brayton cycle efficiency from pressure ratio",
-    "section": "Brayton cycle efficiency from pressure ratio",
+    "label": "Eficiência do ciclo Brayton a partir da razão de pressões",
+    "section": "Rendimento do ciclo de Brayton a partir da razão de pressão",
     "subgoals": [
-      "Compute Brayton efficiency eta_Brayton = 1 - r_p^((1 - gamma)/gamma) from pressure ratio r_p",
-      "Analyze gas-turbine cycles built from two isentropic and two isobaric processes",
-      "Compare compressor work and turbine work using the back-work ratio"
+      "Calcular a eficiência de Brayton eta_Brayton = 1 - r_p^((1 - gamma)/gamma) a partir da razão de pressões r_p",
+      "Analisar ciclos de turbina a gás construídos com dois processos isentrópicos e dois isobáricos",
+      "Comparar o trabalho do compressor e o trabalho da turbina usando a razão de trabalho de retorno"
     ]
   },
   {
-    "label": "Diesel cycle cutoff ratio and work output",
-    "section": "Diesel cycle cutoff ratio and work output",
+    "label": "Razão de corte e trabalho do ciclo Diesel",
+    "section": "Razão de corte e trabalho do ciclo de Diesel",
     "subgoals": [
-      "Evaluate Diesel cycle efficiency in terms of compression ratio r and cutoff ratio r_c",
-      "Distinguish constant-pressure combustion in the Diesel cycle from constant-volume Otto combustion",
-      "Compare Otto and Diesel efficiencies at identical compression ratios"
+      "Calcular a eficiência do ciclo Diesel em termos da razão de compressão r e da razão de corte r_c",
+      "Distinguir a combustão a pressão constante no ciclo Diesel da combustão a volume constante no ciclo Otto",
+      "Comparar as eficiências de Otto e Diesel em razões de compressão idênticas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Union by size",
-    "section": "Union by size",
+    "label": "União por tamanho",
+    "section": "União por tamanho",
     "subgoals": [
-      "State the governing relation for disjoint-set union",
-      "Identify the quantities in the union by size step",
-      "Carry out the union by size computation"
+      "Enunciar a relação que rege a união e busca de conjuntos disjuntos",
+      "Identificar as grandezas na etapa de união por tamanho",
+      "Realizar o cálculo da união por tamanho"
     ]
   },
   {
-    "label": "Roots",
-    "section": "Roots",
+    "label": "Raízes",
+    "section": "Raízes",
     "subgoals": [
-      "State the governing relation for disjoint-set union",
-      "Identify the quantities in the roots step",
-      "Carry out the roots computation"
+      "Enunciar a relação que rege a união e busca de conjuntos disjuntos",
+      "Identificar as grandezas na etapa das raízes",
+      "Realizar o cálculo das raízes"
     ]
   },
   {
-    "label": "Component size",
-    "section": "Component size",
+    "label": "Tamanho da componente",
+    "section": "Tamanho da componente",
     "subgoals": [
-      "State the governing relation for disjoint-set union",
-      "Identify the quantities in the component size step",
-      "Carry out the component size computation"
+      "Enunciar a relação que rege a união e busca de conjuntos disjuntos",
+      "Identificar as grandezas na etapa do tamanho da componente",
+      "Realizar o cálculo do tamanho da componente"
     ]
   }
 ]

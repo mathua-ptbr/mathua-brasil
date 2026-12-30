@@ -1,13 +1,13 @@
-# Gaussian Integers
+# Inteiros Gaussianos
 
-## The Gaussian Integers
+## Os Inteiros Gaussianos
 
-The Gaussian integers are the complex numbers a plus b i with integer a and b. They form a ring under ordinary addition and multiplication, and they behave in many ways like the ordinary integers. The four units are one, minus one, i and minus i, and every nonzero Gaussian integer has a factorisation into Gaussian primes.
+Os inteiros gaussianos são os números complexos a mais b i com a e b inteiros. Eles formam um anel sob a adição e a multiplicação usuais, e se comportam de muitas maneiras como os inteiros comuns. As quatro unidades são um, menos um, i e menos i, e todo inteiro gaussiano não nulo tem uma fatoração em primos gaussianos.
 
-## Norm and Units
+## Norma e Unidades
 
-The norm of a plus b i is a squared plus b squared, an ordinary nonnegative integer. The norm is multiplicative, so the norm of a product is the product of the norms. That identity converts questions about Gaussian factors into questions about sums of two squares in the ordinary integers.
+A norma de a mais b i é a ao quadrado mais b ao quadrado, um inteiro comum não negativo. A norma é multiplicativa, então a norma de um produto é o produto das normas. Essa identidade converte questões sobre fatores gaussianos em questões sobre somas de dois quadrados nos inteiros comuns.
 
-## Arithmetic in the Plane
+## Aritmética no Plano
 
-Arithmetic in the plane is therefore both algebraic and geometric. Multiplying by i rotates a point by ninety degrees, and multiplying by a general Gaussian integer scales and rotates the plane. The norm measures squared distance from the origin, which is why the ring connects factorization with lattice geometry and with the two-squares theorem.
+A aritmética no plano é, portanto, tanto algébrica quanto geométrica. Multiplicar por i gira um ponto em noventa graus, e multiplicar por um inteiro gaussiano geral escala e gira o plano. A norma mede a distância ao quadrado da origem, e é por isso que o anel conecta a fatoração com a geometria de reticulados e com o teorema dos dois quadrados.

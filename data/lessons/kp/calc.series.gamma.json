@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition and the recurrence",
-    "section": "The definition and the recurrence",
+    "label": "A definição e a recorrência",
+    "section": "A definição e a recorrência",
     "subgoals": [
-      "Integrate by parts once",
-      "Find the shift recurrence",
-      "Get the factorial at the integers"
+      "Integrar por partes uma vez",
+      "Encontrar a recorrência de deslocamento",
+      "Obter o fatorial nos inteiros"
     ]
   },
   {
-    "label": "Extending past the integers",
-    "section": "Extending past the integers",
+    "label": "Estendendo além dos inteiros",
+    "section": "Estendendo além dos inteiros",
     "subgoals": [
-      "Run the recurrence backwards",
-      "Evaluate at one half",
-      "Use the reflection and duplication formulas"
+      "Aplicar a recorrência no sentido inverso",
+      "Calcular em um meio",
+      "Usar as fórmulas de reflexão e duplicação"
     ]
   },
   {
-    "label": "Why it appears",
-    "section": "Why it appears",
+    "label": "Por que ela aparece",
+    "section": "Por que ela aparece",
     "subgoals": [
-      "Express the beta function as gamma values",
-      "Use it in the volume of a ball",
-      "Extend binomial coefficients to real tops"
+      "Expressar a função beta em termos de valores da gama",
+      "Usá-la no volume de uma bola",
+      "Estender os coeficientes binomiais para expoentes reais"
     ]
   }
 ]

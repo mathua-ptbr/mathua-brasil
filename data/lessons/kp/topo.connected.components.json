@@ -1,29 +1,29 @@
 [
   {
-    "label": "Components as Equivalence Classes",
-    "section": "Components as Equivalence Classes",
+    "label": "Componentes como Classes de Equivalência",
+    "section": "Componentes como classes de equivalência",
     "subgoals": [
-      "Explain components as equivalence classes.",
-      "Use connected components in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar componentes como classes de equivalência.",
+      "Usar componentes conexas em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Counting Components",
-    "section": "Counting Components",
+    "label": "Contagem de Componentes",
+    "section": "Contando componentes",
     "subgoals": [
-      "Explain counting components.",
-      "Use connected components in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a contagem de componentes.",
+      "Usar componentes conexas em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Components and Continuity",
-    "section": "Components and Continuity",
+    "label": "Componentes e Continuidade",
+    "section": "Componentes e continuidade",
     "subgoals": [
-      "Explain components and continuity.",
-      "Use connected components in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar componentes e continuidade.",
+      "Usar componentes conexas em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   }
 ]

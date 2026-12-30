@@ -1,19 +1,19 @@
-# Big-M formulations
+# Formulações Big-M
 
-A big-M formulation switches a constraint on or off with a binary variable. The constant M must be large enough to make the constraint vacuous when the switch is off and as small as possible for the relaxation.
+Uma formulação big-M liga ou desliga uma restrição com uma variável binária. A constante M deve ser grande o suficiente para tornar a restrição vazia quando o interruptor está desligado e o menor possível para o relaxamento.
 
-## The mechanism
+## O mecanismo
 
-The constraint is written with an extra term equal to M times the binary. When the binary is zero the constraint binds, and when it is one the right-hand side is pushed beyond any feasible value.
+A restrição é escrita com um termo extra igual a M vezes a binária. Quando a binária é zero, a restrição é ativa, e quando é um, o lado direito é empurrado além de qualquer valor viável.
 
-## The choice of M
+## A escolha de M
 
-A valid M comes from a bound on the constraint activity, which needs a separate analysis. An arbitrarily large M keeps the model correct but makes the relaxation weak and invites numerical trouble.
+Um M válido vem de uma cota sobre a atividade da restrição, o que exige uma análise separada. Um M arbitrariamente grande mantém o modelo correto, mas enfraquece o relaxamento e convida a problemas numéricos.
 
-## Tightening
+## Apertando as cotas
 
-Per-constraint bounds, indicator constraints and perspective reformulations all reduce the effective M. The reformulation is often the difference between a model that solves and one that does not.
+Cotas por restrição, restrições indicadoras e reformulações em perspectiva reduzem o M efetivo. A reformulação costuma ser a diferença entre um modelo que resolve e um que não resolve.
 
-To check your understanding, add a binary switch, derive an activity bound and use per-row bounds.
+Para verificar seu entendimento, adicione um interruptor binário, deduza uma cota de atividade e use cotas por linha.
 
-Big-M is a modelling convenience whose entire quality lies in the tightness of the constant.
+Big-M é uma conveniência de modelagem cuja qualidade reside inteiramente no quão apertada é a constante.

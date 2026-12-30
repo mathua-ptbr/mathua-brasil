@@ -1,41 +1,41 @@
-# Weakly symmetric channels and uniform capacity
+# Canais fracamente simétricos e capacidade uniforme
 
-Many channels of practical interest have rows that are permutations of each other and equal column sums. For these weakly symmetric channels the capacity optimization collapses to evaluating one row entropy because uniform input is optimal.
+Muitos canais de interesse prático têm linhas que são permutações umas das outras e somas de colunas iguais. Para esses canais fracamente simétricos, a otimização da capacidade se reduz ao cálculo da entropia de uma linha, porque a entrada uniforme é ótima.
 
-## Weakly symmetric channel definition
+## Definição de canal fracamente simétrico
 
-A discrete memoryless channel with transition matrix $W(y\mid x)$ is weakly symmetric when every row of $W$ is a permutation of every other row and all column sums $\sum_x W(y\mid x)$ are equal. A symmetric channel is the special case where columns are also permutations of each other. These symmetry conditions are hypotheses: they must be verified before applying the short capacity formula. A channel with identical rows $(1,0)$ has rows that are permutations of each other but column sums 2 and 0 are unequal, so it is not weakly symmetric.
+Um canal discreto sem memória com matriz de transição $W(y\mid x)$ é fracamente simétrico quando cada linha de $W$ é uma permutação de qualquer outra linha e todas as somas de colunas $\sum_x W(y\mid x)$ são iguais. Um canal simétrico é o caso especial em que as colunas também são permutações umas das outras. Essas condições de simetria são hipóteses: elas devem ser verificadas antes de aplicar a fórmula curta da capacidade. Um canal com linhas idênticas $(1,0)$ tem linhas que são permutações umas das outras, mas as somas de colunas 2 e 0 são desiguais, portanto não é fracamente simétrico.
 
-## Uniform input capacity formula
+## Fórmula da capacidade com entrada uniforme
 
-For a weakly symmetric channel with $m=|\mathcal Y|$ outputs and equal row entropy $H_{\mathrm{row}}=H(W(\cdot\mid x))$, uniform input over the input alphabet produces a uniform output distribution because equal column sums distribute total mass evenly. Therefore
+Para um canal fracamente simétrico com $m=|\mathcal Y|$ saídas e entropia de linha igual $H_{\mathrm{row}}=H(W(\cdot\mid x))$, a entrada uniforme sobre o alfabeto de entrada produz uma distribuição de saída uniforme, porque somas de colunas iguais distribuem a massa total de maneira uniforme. Portanto
 $$C=\log_2 m-H_{\mathrm{row}}.$$
-The upper bound holds for every input because $H(Y)\le\log_2 m$ and $H(Y\mid X)=\sum_x p(x)H(\text{row}_x)=H_{\mathrm{row}}$ is independent of $p(x)$. Uniform input attains both bounds simultaneously, so it is optimal.
+O limite superior vale para toda entrada, porque $H(Y)\le\log_2 m$ e $H(Y\mid X)=\sum_x p(x)H(\text{row}_x)=H_{\mathrm{row}}$ é independente de $p(x)$. A entrada uniforme atinge ambos os limites simultaneamente, logo é ótima.
 
-## Row entropy and capacity examples
+## Entropia de linha e exemplos de capacidade
 
-For a ternary row that is a permutation of $(1/2,1/4,1/4)$ the row entropy is 1 bit and the capacity is $\log_2 3-1=0.584963$ bits per use. For a binary symmetric channel with crossover $\epsilon$ the row entropy is $h_2(\epsilon)$ and capacity is $1-h_2(\epsilon)$. For a noiseless channel on $m$ symbols the row is deterministic with row entropy zero and capacity $\log_2 m$ bits per use, which is the maximum possible.
+Para uma linha ternária que é uma permutação de $(1/2,1/4,1/4)$, a entropia de linha é 1 bit e a capacidade é $\log_2 3-1=0,584963$ bits por uso. Para um canal binário simétrico com probabilidade de cruzamento $\epsilon$, a entropia de linha é $h_2(\epsilon)$ e a capacidade é $1-h_2(\epsilon)$. Para um canal sem ruído sobre $m$ símbolos, a linha é determinística com entropia de linha zero e capacidade $\log_2 m$ bits por uso, que é o máximo possível.
 
-## Derivation
+## Dedução
 
-When every row of $W$ is a permutation of every other row, they share the same row entropy $H_{\mathrm{row}}$, so $H(Y\mid X)=\sum_x p(x)H_{\mathrm{row}}=H_{\mathrm{row}}$ for every input law. When all column sums are equal, uniform input produces $r(y)=\frac1{|\mathcal X|}\sum_x W(y\mid x)$, which is uniform over the $m$ outputs, so $H(Y)=\log_2 m$. Therefore
+Quando cada linha de $W$ é uma permutação de qualquer outra linha, elas compartilham a mesma entropia de linha $H_{\mathrm{row}}$, então $H(Y\mid X)=\sum_x p(x)H_{\mathrm{row}}=H_{\mathrm{row}}$ para toda lei de entrada. Quando todas as somas de colunas são iguais, a entrada uniforme produz $r(y)=\frac1{|\mathcal X|}\sum_x W(y\mid x)$, que é uniforme sobre as $m$ saídas, logo $H(Y)=\log_2 m$. Portanto
 $$I(X;Y)=H(Y)-H(Y\mid X)\le\log_2 m-H_{\mathrm{row}},$$
-with equality for uniform input, and $C=\log_2 m-H_{\mathrm{row}}$.
+com igualdade para entrada uniforme, e $C=\log_2 m-H_{\mathrm{row}}$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a weakly symmetric ternary channel whose rows are cyclic permutations of $(1/2,1/4,1/4)$. Each row has entropy
-$$H_{\mathrm{row}}=-\tfrac12\log_2\tfrac12-2\cdot\tfrac14\log_2\tfrac14=0.5+0.5=1\text{ bit}.$$
-The channel is weakly symmetric because every row is a permutation of the others and the column sums are equal. Capacity is $\log_2 3-1=1.584963-1=0.584963$ bits per use. For a binary symmetric channel with crossover $1/4$ the row entropy is $h_2(1/4)=0.811278$ bits and capacity is $1-0.811278=0.188722$ bits per use.
+Considere um canal ternário fracamente simétrico cujas linhas são permutações cíclicas de $(1/2,1/4,1/4)$. Cada linha tem entropia
+$$H_{\mathrm{row}}=-\tfrac12\log_2\tfrac12-2\cdot\tfrac14\log_2\tfrac14=0,5+0,5=1\text{ bit}.$$
+O canal é fracamente simétrico porque cada linha é uma permutação das outras e as somas de colunas são iguais. A capacidade é $\log_2 3-1=1,584963-1=0,584963$ bits por uso. Para um canal binário simétrico com probabilidade de cruzamento $1/4$, a entropia de linha é $h_2(1/4)=0,811278$ bits e a capacidade é $1-0,811278=0,188722$ bits por uso.
 
-## Counterexample
+## Contraexemplo
 
-The channel with both rows equal to $(1,0)$ has rows that are permutations of each other, yet its column sums are 2 and 0 and its capacity is 0 because the output is always 0 regardless of input. Applying the row-entropy formula blindly would give $\log_2 2-0=1$ bit, which is false. The equal-column-sum hypothesis is what forces the uniform output under uniform input.
+O canal com ambas as linhas iguais a $(1,0)$ tem linhas que são permutações umas das outras, mas suas somas de colunas são 2 e 0 e sua capacidade é 0, porque a saída é sempre 0 independentemente da entrada. Aplicar a fórmula da entropia de linha cegamente daria $\log_2 2-0=1$ bit, o que é falso. A hipótese de somas de colunas iguais é o que força a saída uniforme sob entrada uniforme.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to apply $C=\log_2|\mathcal Y|-H_{\mathrm{row}}$ to any matrix whose rows look similar without checking the column-sum condition. Another error is to use the output alphabet size of one row only when some columns are never reachable; column sums equal and positive are needed for the full output alphabet to be active.
+Um erro comum é aplicar $C=\log_2|\mathcal Y|-H_{\mathrm{row}}$ a qualquer matriz cujas linhas pareçam semelhantes sem verificar a condição das somas de colunas. Outro erro é usar o tamanho do alfabeto de saída de apenas uma linha quando algumas colunas nunca são alcançáveis; somas de colunas iguais e positivas são necessárias para que todo o alfabeto de saída esteja ativo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on channel capacity and DMC matrices and supports capacity calculations for binary symmetric channels and Gaussian analogies.
+Esta aula se baseia em capacidade de canal e matrizes de canais discretos sem memória e dá suporte a cálculos de capacidade para canais binários simétricos e analogias gaussianas.

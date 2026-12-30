@@ -1,15 +1,15 @@
-# Riemann-Stieltjes integrals
+# Integrais de Riemann-Stieltjes
 
-## Riemann-Stieltjes sums
+## Somas de Riemann-Stieltjes
 
-A Riemann-Stieltjes sum replaces the width \(\Delta x\) by an increment \(\Delta\alpha\), so it reads \(\sum f(t_i)(\alpha(x_i) - \alpha(x_{i-1}))\). Taking \(\alpha(x) = x\) returns the ordinary Riemann sum. Taking \(\alpha(x) = 2x\) doubles every sum, so the integral doubles as well.
+Uma soma de Riemann-Stieltjes substitui a largura \(\Delta x\) por um incremento \(\Delta\alpha\), de modo que ela se escreve \(\sum f(t_i)(\alpha(x_i) - \alpha(x_{i-1}))\). Tomar \(\alpha(x) = x\) retorna a soma de Riemann comum. Tomar \(\alpha(x) = 2x\) dobra cada soma, então a integral também dobra.
 
-## Step integrators
+## Integradores em degraus
 
-A step integrator concentrates the whole integral at its jumps. If \(\alpha\) jumps by 2 at \(x = 1\) and by 3 at \(x = 2\), then the integral of \(f\) is \(2f(1) + 3f(2)\). With \(f(x) = x^2\) the value is \(2 \cdot 1 + 3 \cdot 4 = 14\).
+Um integrador em degraus concentra toda a integral em seus saltos. Se \(\alpha\) salta em 2 em \(x = 1\) e em 3 em \(x = 2\), então a integral de \(f\) é \(2f(1) + 3f(2)\). Com \(f(x) = x^2\) o valor é \(2 \cdot 1 + 3 \cdot 4 = 14\).
 
-## Summing the jumps
+## Somando os saltos
 
-Summing the jumps of a staircase is the standard example. On the interval from 0 to 3 with \(\alpha(x) = \lfloor x \rfloor\) the only jumps inside are at 1 and 2, each of size 1. For \(f(x) = x\) the integral is \(f(1) + f(2) = 3\). A jump at an endpoint contributes nothing to the open interval.
+Somar os saltos de uma escada é o exemplo padrão. No intervalo de 0 a 3 com \(\alpha(x) = \lfloor x \rfloor\) os únicos saltos no interior são em 1 e 2, cada um de tamanho 1. Para \(f(x) = x\) a integral é \(f(1) + f(2) = 3\). Um salto em um extremo não contribui para o intervalo aberto.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

@@ -1,21 +1,21 @@
-# Gradient noise
+# Ruído no gradiente
 
-The gradient noise in stochastic descent comes from sampling and is usually assumed bounded or sub-Gaussian.
+O ruído no gradiente em descida estocástica vem da amostragem e é geralmente assumido limitado ou subgaussiano.
 
-## Variance
+## Variância
 
-The variance of a one-sample estimate is the variance of the per-sample gradient. A batch divides it by the batch size.
+A variância de uma estimativa de uma amostra é a variância do gradiente por amostra. Um lote a divide pelo tamanho do lote.
 
-## Bias
+## Viés
 
-Sampling must be uniform or otherwise unbiased. A biased sampler turns the method into descent on a different objective.
+A amostragem deve ser uniforme ou, de outro modo, não enviesada. Um amostrador enviesado transforma o método em descida sobre um objetivo diferente.
 
-## Heavy tails
+## Caudas pesadas
 
-Bounded variance is weaker than a sub-Gaussian assumption. Heavy-tailed noise needs clipping or robust averaging for the same guarantees.
+Variância limitada é mais fraca que uma suposição subgaussiana. Ruído de caudas pesadas exige truncamento ou média robusta para as mesmas garantias.
 
-To check your understanding, compute a batch variance, compute an expectation and clip an outlier.
+Para verificar sua compreensão, calcule a variância de um lote, calcule uma esperança e trunque um valor atípico.
 
-Noise is a modelling assumption, and the guarantee depends on which one holds.
+O ruído é uma suposição de modelagem, e a garantia depende de qual delas vale.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

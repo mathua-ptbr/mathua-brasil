@@ -1,29 +1,29 @@
 [
   {
-    "label": "The boundary operator",
-    "section": "The boundary operator",
+    "label": "O operador de fronteira",
+    "section": "O operador fronteira",
     "subgoals": [
-      "Lower the dimension by one",
-      "Induce the orientation",
-      "Note that the boundary of a boundary is empty"
+      "Reduzir a dimensão em uma unidade",
+      "Induzir a orientação",
+      "Observar que a fronteira da fronteira é vazia"
     ]
   },
   {
-    "label": "The general statement",
-    "section": "The general statement",
+    "label": "O enunciado geral",
+    "section": "O enunciado geral",
     "subgoals": [
-      "Integrate the derivative inside",
-      "Integrate the form on the boundary",
-      "Recover the classical theorems"
+      "Integrar a derivada no interior",
+      "Integrar a forma na fronteira",
+      "Recuperar os teoremas clássicos"
     ]
   },
   {
-    "label": "A worked boundary integral",
-    "section": "A worked boundary integral",
+    "label": "Uma integral de fronteira resolvida",
+    "section": "Uma integral de fronteira resolvida",
     "subgoals": [
-      "Differentiate the one-form",
-      "Integrate over the square",
-      "Sum the contributing edges"
+      "Derivar a 1-forma",
+      "Integrar sobre o quadrado",
+      "Somar as arestas que contribuem"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The Euler product
+# O produto de Euler
 
-The Euler product factors a Dirichlet series over the primes. It is the bridge between additive questions about integers and multiplicative questions about prime factors.
+O produto de Euler fatora uma série de Dirichlet sobre os primos. É a ponte entre questões aditivas sobre os inteiros e questões multiplicativas sobre os fatores primos.
 
-## The identity
+## A identidade
 
-The zeta function equals the product over primes of one minus p^{-s} inverted. Expanding each geometric factor recovers unique factorisation into primes.
+A função zeta é igual ao produto sobre os primos de um menos p^{-s} invertido. Expandir cada fator geométrico recupera a fatoração única em primos.
 
-## Truncation
+## O truncamento
 
-Cutting the product at a prime bound leaves only integers whose prime factors are all below the bound. The number of such exponents up to a cap is a product of binomial counts.
+Cortar o produto em um limite de primos deixa apenas os inteiros cujos fatores primos estão todos abaixo do limite. O número de tais expoentes até um teto é um produto de contagens binomiais.
 
-## The reciprocal
+## O inverso
 
-Inverting the product flips the sign of each local factor. The coefficients become the Möbius function, which records the parity of distinct prime factors.
+Inverter o produto troca o sinal de cada fator local. Os coeficientes tornam-se a função de Möbius, que registra a paridade dos fatores primos distintos.
 
-To check your understanding, expand one prime factor, bound the primes and invert the local factor.
+Para verificar sua compreensão, expanda um fator primo, limite os primos e inverta o fator local.
 
-Every Euler product is a statement about unique factorisation, and truncating it restricts attention to smooth integers.
+Todo produto de Euler é uma afirmação sobre a fatoração única, e truncá-lo restringe a atenção aos inteiros suaves.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

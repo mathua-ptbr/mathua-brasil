@@ -1,21 +1,21 @@
-# Column generation
+# Geração de colunas
 
-Column generation solves a program with too many columns to write down. A restricted master carries a few columns and a pricing problem finds the next useful one.
+A geração de colunas resolve um programa com colunas demais para serem escritas. Um mestre restrito carrega algumas colunas e um problema de precificação encontra a próxima coluna útil.
 
-## Too many columns
+## Colunas demais
 
-The full program has one variable for every member of a huge set. Most of those variables are zero at the optimum, so only a few need to exist.
+O programa completo tem uma variável para cada membro de um conjunto enorme. A maioria dessas variáveis é zero no ótimo, então apenas algumas precisam existir.
 
-## The pricing problem
+## O problema de precificação
 
-The dual of the restricted master supplies prices. Pricing looks for the column with the most negative reduced cost under those prices.
+O dual do mestre restrito fornece os preços. A precificação procura a coluna com o custo reduzido mais negativo sob esses preços.
 
-## The restricted master
+## O mestre restrito
 
-The master holds the columns found so far and is solved to optimality each round. It grows by one column per improving price until none is negative.
+O mestre contém as colunas encontradas até agora e é resolvido até a otimalidade a cada rodada. Ele cresce em uma coluna por preço que melhora, até que nenhum seja negativo.
 
-To check your understanding, take the column's cost, compare the reduced costs and count the columns added.
+Para verificar seu entendimento, pegue o custo da coluna, compare os custos reduzidos e conte as colunas adicionadas.
 
-Pricing is where the structure of the application enters. A fast pricing oracle is what makes the method practical.
+A precificação é onde a estrutura da aplicação entra. Um oráculo de precificação rápido é o que torna o método prático.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

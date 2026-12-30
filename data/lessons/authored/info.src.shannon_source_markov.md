@@ -1,45 +1,45 @@
-# Block source coding for Markov sources
+# Codificação de fonte em blocos para fontes de Markov
 
-For a stationary ergodic Markov source the entropy rate replaces the single-symbol entropy as the asymptotic compression limit. Block entropy is exactly additive for first-order chains after accounting for the stationary marginal and conditional entropy.
+Para uma fonte de Markov estacionária e ergódica, a taxa de entropia substitui a entropia de um único símbolo como limite assintótico de compressão. A entropia de bloco é exatamente aditiva para cadeias de primeira ordem depois de contabilizar a marginal estacionária e a entropia condicional.
 
-## Block entropy and rate of Markov sources
+## Entropia de bloco e taxa de fontes de Markov
 
-Let $\{X_n\}$ be a first-order stationary Markov chain with transition matrix $P$ and stationary distribution $\pi$. Its entropy rate is the conditional entropy of the next symbol given the current state:
+Seja $\{X_n\}$ uma cadeia de Markov estacionária de primeira ordem com matriz de transição $P$ e distribuição estacionária $\pi$. Sua taxa de entropia é a entropia condicional do próximo símbolo dado o estado atual:
 $$H(\mathcal X)=H(X_2\mid X_1)=\sum_{i,j}\pi_i P_{ij}\log_2\frac1{P_{ij}}=\sum_i \pi_i H(P_{i\cdot}).$$
-By the chain rule and stationarity the block entropy equals
+Pela regra da cadeia e pela estacionariedade, a entropia de bloco é igual a
 $$H(X_1,\dots,X_n)=H(X_1)+(n-1)H(\mathcal X).$$
-The first-symbol entropy is $H(\pi)$ while every subsequent conditional term equals the rate.
+A entropia do primeiro símbolo é $H(\pi)$, enquanto cada termo condicional subsequente é igual à taxa.
 
-## Typical blocks and achievability
+## Blocos típicos e atingibilidade
 
-The Shannon-McMillan-Breiman theorem for stationary ergodic Markov sources states that $-\frac1n\log_2 p(X_1,\dots,X_n)\to H(\mathcal X)$ in probability. Thus about $2^{nH(\mathcal X)}$ typical blocks carry almost all probability for large $n$. Block coding across many symbols achieves expected length per symbol arbitrarily close to $H(\mathcal X)$, while any uniquely decodable code must be at least $H(\mathcal X)-\epsilon$ per symbol for large $n$.
+O teorema de Shannon-McMillan-Breiman para fontes de Markov estacionárias e ergódicas afirma que $-\frac1n\log_2 p(X_1,\dots,X_n)\to H(\mathcal X)$ em probabilidade. Assim, cerca de $2^{nH(\mathcal X)}$ blocos típicos concentram quase toda a probabilidade para $n$ grande. A codificação em blocos ao longo de muitos símbolos atinge um comprimento esperado por símbolo arbitrariamente próximo de $H(\mathcal X)$, enquanto qualquer código unicamente decodificável deve ter pelo menos $H(\mathcal X)-\epsilon$ por símbolo para $n$ grande.
 
-## Conditional entropy from transition tables
+## Entropia condicional a partir de tabelas de transição
 
-From empirical pair counts $n_{ij}$ out of total $N$ observations the plug-in stationary estimate has row sums $n_{i\cdot}$ and joint entropy
+A partir das contagens empíricas de pares $n_{ij}$ em um total de $N$ observações, a estimativa plug-in estacionária tem somas de linha $n_{i\cdot}$ e entropia conjunta
 $$\hat H(X_1,X_2)=\log_2 N-\frac1N\sum_{i,j}n_{ij}\log_2 n_{ij}.$$
-The marginal entropy is $\hat H(X_1)=\log_2 N-\frac1N\sum_i n_{i\cdot}\log_2 n_{i\cdot}$, and the conditional entropy estimate is their difference $\hat H(X_2\mid X_1)=\hat H(X_1,X_2)-\hat H(X_1)$. This is the empirical rate used to design a block code for the observed chain.
+A entropia marginal é $\hat H(X_1)=\log_2 N-\frac1N\sum_i n_{i\cdot}\log_2 n_{i\cdot}$, e a estimativa da entropia condicional é a diferença entre elas, $\hat H(X_2\mid X_1)=\hat H(X_1,X_2)-\hat H(X_1)$. Essa é a taxa empírica usada para projetar um código em blocos para a cadeia observada.
 
-## Derivation
+## Dedução
 
-For a stationary first-order Markov chain the chain rule gives $H(X_1,\dots,X_n)=H(X_1)+\sum_{i=2}^n H(X_i\mid X_1,\dots,X_{i-1})$. The Markov property reduces each conditional term to $H(X_i\mid X_{i-1})$, and stationarity makes every term equal to $H(X_2\mid X_1)$. Thus
+Para uma cadeia de Markov estacionária de primeira ordem, a regra da cadeia fornece $H(X_1,\dots,X_n)=H(X_1)+\sum_{i=2}^n H(X_i\mid X_1,\dots,X_{i-1})$. A propriedade de Markov reduz cada termo condicional a $H(X_i\mid X_{i-1})$, e a estacionariedade faz com que todo termo seja igual a $H(X_2\mid X_1)$. Assim,
 $$H(X_1,\dots,X_n)=H(\pi)+(n-1)H(X_2\mid X_1).$$
-Dividing by $n$ and letting $n\to\infty$ gives the entropy rate $H(X_2\mid X_1)=\sum_i\pi_i H(P_{i\cdot})$, which is the asymptotic compression limit per symbol.
+Dividindo por $n$ e fazendo $n\to\infty$, obtém-se a taxa de entropia $H(X_2\mid X_1)=\sum_i\pi_i H(P_{i\cdot})$, que é o limite assintótico de compressão por símbolo.
 
-## Worked example
+## Exemplo resolvido
 
-Take a stationary binary Markov source that flips with probability $a=1/4$ from state 0 and with probability $b=1/2$ from state 1. Stationarity gives $\pi_0=b/(a+b)=2/3$ and $\pi_1=1/3$. Its entropy rate is
-$$H(\mathcal X)=\tfrac23 h_2(1/4)+\tfrac13 h_2(1/2)=\tfrac23(0.811278)+\tfrac13(1)=0.874185\text{ bits per symbol}.$$
-The first-symbol entropy is $H(\pi)=h_2(1/3)=0.918296$ bits, so a block of $n=10$ symbols has entropy $0.918296+9(0.874185)=8.785961$ bits. For a transition table with counts 4,2,1,1 out of 8 the joint entropy is 1.75 bits, the marginal entropy is $h_2(1/4)=0.811278$ bits and the conditional entropy is 0.938722 bits.
+Considere uma fonte de Markov binária estacionária que troca de estado com probabilidade $a=1/4$ a partir do estado 0 e com probabilidade $b=1/2$ a partir do estado 1. A estacionariedade fornece $\pi_0=b/(a+b)=2/3$ e $\pi_1=1/3$. Sua taxa de entropia é
+$$H(\mathcal X)=\tfrac23 h_2(1/4)+\tfrac13 h_2(1/2)=\tfrac23(0,811278)+\tfrac13(1)=0,874185\text{ bits por símbolo}.$$
+A entropia do primeiro símbolo é $H(\pi)=h_2(1/3)=0,918296$ bits, então um bloco de $n=10$ símbolos tem entropia $0,918296+9(0,874185)=8,785961$ bits. Para uma tabela de transição com contagens 4, 2, 1, 1 em um total de 8, a entropia conjunta é 1,75 bits, a entropia marginal é $h_2(1/4)=0,811278$ bits e a entropia condicional é 0,938722 bits.
 
-## Counterexample
+## Contraexemplo
 
-Stationarity matters. Consider a mixture process that selects either the all-zero sequence or the all-one sequence with probability $1/2$ each. The marginal of every single symbol is uniform with entropy 1 bit, yet the conditional entropy rate is zero because the next symbol is determined by the past. This process is not ergodic and no stationary transition matrix with positive mixing captures it; quoting $H(X_1)=1$ bit per symbol as the compression rate overstates the rate by one full bit.
+A estacionariedade importa. Considere um processo de mistura que seleciona ou a sequência de todos os zeros ou a sequência de todos os uns com probabilidade $1/2$ cada. A marginal de cada símbolo individual é uniforme, com entropia 1 bit, mas a taxa de entropia condicional é zero, pois o próximo símbolo é determinado pelo passado. Esse processo não é ergódico e nenhuma matriz de transição estacionária com mistura positiva o captura; citar $H(X_1)=1$ bit por símbolo como taxa de compressão superestima a taxa em um bit inteiro.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to use the uniform average of transition-row entropies instead of the stationary-weighted average, which is wrong whenever the chain is asymmetric. Another error is to treat the block entropy as $n H(X_1)$ for a dependent Markov source, ignoring the difference between marginal entropy and entropy rate.
+Um erro comum é usar a média uniforme das entropias das linhas de transição em vez da média ponderada pela distribuição estacionária, o que é incorreto sempre que a cadeia é assimétrica. Outro erro é tratar a entropia de bloco como $n H(X_1)$ para uma fonte de Markov dependente, ignorando a diferença entre entropia marginal e taxa de entropia.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on entropy rate, chain rules and Shannon source coding and connects to AEP and channel coding for correlated sources.
+Esta aula se baseia em taxa de entropia, regras da cadeia e codificação de fonte de Shannon e se conecta à AEP e à codificação de canal para fontes correlacionadas.

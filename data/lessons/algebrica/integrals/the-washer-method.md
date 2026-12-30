@@ -1,54 +1,54 @@
-> Content sourced from [Algebrica](https://algebrica.org/the-washer-method/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/the-washer-method/), CC BY-NC 4.0
 
-## Plane regions separated from the axis of revolution
+## Regiões planas separadas do eixo de revolução
 
-The washer method is used to compute the volume of a solid of revolution that contains a cavity. Before introducing the procedure and formulas, however, we need to make a preliminary observation.
+O método dos anéis é usado para calcular o volume de um sólido de revolução que contém uma cavidade. Antes de apresentar o procedimento e as fórmulas, porém, precisamos fazer uma observação preliminar.
 
-If you have had the patience to make it this far, you will agree that integrals are not merely analytical tools devised to make students' lives difficult. Their geometric usefulness is clear and far from negligible. We must also admit that the types of integrals considered so far are less daunting than the beginning of this section suggested. This does not make them inherently friendly objects. It means only that the topics covered so far have treated us with a certain courtesy, one that, as we shall see, will quickly wear thin as we move on.
+Se você teve a paciência de chegar até aqui, há de concordar que as integrais não são meramente ferramentas analíticas criadas para dificultar a vida dos estudantes. Sua utilidade geométrica é clara e longe de ser desprezível. Também devemos admitir que os tipos de integrais considerados até agora são menos assustadores do que o início desta seção sugeria. Isso não os torna objetos intrinsecamente amigáveis. Significa apenas que os tópicos abordados até aqui nos trataram com certa cortesia, a qual, como veremos, rapidamente se esgotará à medida que avançarmos.
 
-When we introduced definite integrals, we learned that they measure the signed area between a curve \(\gamma\) and the \(x\)-axis. Regions above the \(x\)-axis contribute positively, whereas regions below it contribute negatively.
+Quando introduzimos as integrais definidas, aprendemos que elas medem a área com sinal entre uma curva \(\gamma\) e o eixo \(x\). Regiões acima do eixo \(x\) contribuem positivamente, enquanto regiões abaixo dele contribuem negativamente.
 
-As the discussion continued, we saw that integrals can also be used to compute volumes, especially those of solids obtained by rotating a plane region \(R\) about the \(x\)-axis. One way to determine such a volume is the disc method. In its most compact form, the method expresses the volume as the following definite integral:
+À medida que a discussão prosseguiu, vimos que as integrais também podem ser usadas para calcular volumes, especialmente os de sólidos obtidos ao girar uma região plana \(R\) em torno do eixo \(x\). Uma maneira de determinar esse volume é o método dos discos. Em sua forma mais compacta, o método expressa o volume como a seguinte integral definida:
 
 \[V = \int_a^b \pi \big(f(x)\big)^2 \ dx\]
 
-Notice that rotating the plane region about the \(x\)-axis produces a solid with no cavity. Its volume is therefore relatively straightforward to compute.
+Observe que girar a região plana em torno do eixo \(x\) produz um sólido sem cavidade. Seu volume é, portanto, relativamente simples de calcular.
 
 
 ![IMG. 1](/diagrams/algebrica/the-disk-method-1.svg)
 
-The figure shows the graph of a single function \(f(x).\) Together with the \(x\)-axis, it bounds a region \(R\) lying entirely above the axis.
+A figura mostra o gráfico de uma única função \(f(x).\) Juntamente com o eixo \(x\), ela delimita uma região \(R\) situada inteiramente acima do eixo.
 
-How would the situation change if another curve \(g(x)\) lay between the \(x\)-axis and the graph of \(f(x)?\) Suppose that \(f\) and \(g\) are continuous on \([a,b],\) and that \(0 \lt g(x) \lt f(x)\) for every \(x\) in this interval.
+Como a situação mudaria se outra curva \(g(x)\) estivesse entre o eixo \(x\) e o gráfico de \(f(x)?\) Suponha que \(f\) e \(g\) sejam contínuas em \([a,b],\) e que \(0 \lt g(x) \lt f(x)\) para todo \(x\) nesse intervalo.
 
 ![IMG. 2](/diagrams/algebrica/the-washer-method-1.svg)
 
 
-In this case too, the two curves enclose a plane region \(R\) similar to the one shown in the first figure. One difference is immediately apparent. Since \(g(x)>0,\) the region \(R\) is separated from the \(x\)-axis. Rotating it about that same axis therefore produces a hollow solid whose outer profile is determined by \(f(x)\) and whose inner profile is determined by \(g(x).\)
+Nesse caso também as duas curvas delimitam uma região plana \(R\) semelhante à mostrada na primeira figura. Uma diferença é imediatamente evidente. Como \(g(x)>0,\) a região \(R\) está separada do eixo \(x\). Girá-la em torno desse mesmo eixo produz, portanto, um sólido oco cujo perfil externo é determinado por \(f(x)\) e cujo perfil interno é determinado por \(g(x).\)
 
 
 ![IMG. 3](/diagrams/algebrica/the-washer-method-2.svg)
 
 
-At each point \(x_0,\) a plane perpendicular to the \(x\)-axis cuts \(S\) in an annulus bounded by two concentric circles. The outer circle has radius \(f(x_0),\) and the inner circle has radius \(g(x_0).\)
+Em cada ponto \(x_0,\) um plano perpendicular ao eixo \(x\) corta \(S\) em um anel delimitado por duas circunferências concêntricas. A circunferência externa tem raio \(f(x_0),\) e a circunferência interna tem raio \(g(x_0).\)
 
-The area of an annulus is the difference between the areas of the discs with radii \(f(x)\) and \(g(x).\) Therefore:
+A área de um anel é a diferença entre as áreas dos discos de raios \(f(x)\) e \(g(x).\) Portanto:
 
 \[A(x) = \pi(f(x))^2 - \pi(g(x))^2 = \pi\left[(f(x))^2 - (g(x))^2\right]\]
 
 ![IMG. 4](/diagrams/algebrica/the-washer-method-3.svg)
 
-Keep in mind that the difference is taken between the squares of the two radii, not between the radii themselves, because we are subtracting areas.
+Tenha em mente que a diferença é tomada entre os quadrados dos dois raios, e não entre os próprios raios, porque estamos subtraindo áreas.
 
-## Determining the volume
+## Determinação do volume
 
-We now come to the heart of the volume computation. First, we divide the interval \([a,b]\) into \(n\) equal subintervals of width \(\Delta x = (b-a)/n,\) using the partition points:
+Chegamos agora ao cerne do cálculo do volume. Primeiro, dividimos o intervalo \([a,b]\) em \(n\) subintervalos iguais de largura \(\Delta x = (b-a)/n,\) usando os pontos de partição:
 
 \[a = x_0 < x_1 < \cdots < x_n = b\]
 
-We can denote a typical subinterval by \([x_{k-1}, x_k]\) and choose a point \(x_k^{*}\) inside it, at which to measure the two radii.
+Podemos denotar um subintervalo típico por \([x_{k-1}, x_k]\) e escolher um ponto \(x_k^{*}\) dentro dele, no qual medir os dois raios.
 
-When \(\Delta x\) is small, the portion of \(S\) over \([x_{k-1},x_k]\) differs little from an elementary solid. More precisely, it can be approximated by a cylinder of radius \(f(x_k^{*})\) from which a smaller inner cylinder of radius \(g(x_k^{*})\) has been removed. Both cylinders have height \(\Delta x.\) It is easy to see that the volume of this washer is simply the difference between the volumes of the two cylinders:
+Quando \(\Delta x\) é pequeno, a porção de \(S\) sobre \([x_{k-1},x_k]\) difere pouco de um sólido elementar. Mais precisamente, ela pode ser aproximada por um cilindro de raio \(f(x_k^{*})\) do qual foi removido um cilindro interno menor de raio \(g(x_k^{*}).\) Ambos os cilindros têm altura \(\Delta x.\) É fácil ver que o volume desse anel é simplesmente a diferença entre os volumes dos dois cilindros:
 
 \[
 \begin{align}
@@ -57,62 +57,62 @@ When \(\Delta x\) is small, the portion of \(S\) over \([x_{k-1},x_k]\) differs 
 \end{align}
 \]
 
-Summing the contributions of all the portions obtained from the individual subintervals gives an approximation of the volume of \(S\):
+Somando as contribuições de todas as porções obtidas a partir dos subintervalos individuais, obtemos uma aproximação do volume de \(S\):
 
 \[V \approx \sum_{k=1}^{n} \pi\left[(f(x_k^{*}))^2 - (g(x_k^{*}))^2\right]\Delta x\]
 
-The right-hand side is a Riemann sum of the function \(\pi(f^2 - g^2).\) Since \(f\) and \(g\) are continuous on \([a,b],\) their difference \(f^2 - g^2\) is continuous as well. Therefore the integrand is Riemann integrable and the sum converges to the definite integral as \(\Delta x \to 0.\)
+O lado direito é uma soma de Riemann da função \(\pi(f^2 - g^2).\) Como \(f\) e \(g\) são contínuas em \([a,b],\) sua diferença \(f^2 - g^2\) também é contínua. Portanto o integrando é integrável à Riemann e a soma converge para a integral definida quando \(\Delta x \to 0.\)
 
-As \(n\) increases the individual portions become thinner and approximate the profile of the solid better. In this case the volume of \(S\) is:
+À medida que \(n\) aumenta, as porções individuais tornam-se mais finas e aproximam melhor o perfil do sólido. Nesse caso o volume de \(S\) é:
 
 \[V = \pi\int_a^b \left[f^2(x) - g^2(x)\right] \ dx\]
 
 
-By the linearity of the integral we can also write:
+Pela linearidade da integral, também podemos escrever:
 
 \[V = \pi \left[\int_a^b f^2(x) \ dx - \int_a^b g^2(x) \ dx\right]\]
 
-As in the preceding construction, the term involving \(f(x)^2\) gives the volume of the solid generated by the graph of \(f,\) whereas the term involving \(g(x)^2\) gives the volume of the cavity.
+Como na construção anterior, o termo envolvendo \(f(x)^2\) fornece o volume do sólido gerado pelo gráfico de \(f,\) enquanto o termo envolvendo \(g(x)^2\) fornece o volume da cavidade.
 
-When \(g\) is zero the annulus degenerates into a full disc and the formula reduces to that of the disc method, which is a limiting case of the washer method.
+Quando \(g\) é nula, o anel degenera em um disco cheio e a fórmula se reduz à do método dos discos, que é um caso limite do método dos anéis.
 
 - - -
 
-This construction does not require the axis of revolution to be a coordinate axis. The formula contains only the two radii of the annulus, so their lengths need only be measured from the actual axis of revolution rather than, for example, from the \(x\)-axis. In the simple case of rotation about a horizontal line \(y = c\) with \(c \leq g(x) \leq f(x),\) the outer radius of the annulus is \(f(x) - c\) and the inner radius is \(g(x) - c.\) The volume can therefore be written as:
+Essa construção não exige que o eixo de revolução seja um eixo coordenado. A fórmula contém apenas os dois raios do anel, de modo que seus comprimentos precisam ser medidos apenas a partir do eixo de revolução real, e não, por exemplo, a partir do eixo \(x\). No caso simples de rotação em torno de uma reta horizontal \(y = c\) com \(c \leq g(x) \leq f(x),\) o raio externo do anel é \(f(x) - c\) e o raio interno é \(g(x) - c.\) O volume pode, portanto, ser escrito como:
 
 \[V = \pi\int_a^b \left[(f(x)-c)^2 - (g(x)-c)^2\right] \ dx\]
 
-When instead the axis lies above \(f\) and \(g\), that is \(g(x) \leq f(x) \leq c,\) the distances are measured in the opposite direction and the two radii become \(c - g(x)\) and \(c - f(x).\) In this case it is as if \(f\) and \(g\) were interchanged, so that \(g\) gives the outer radius and \(f\) the inner one. The volume must therefore be rewritten as in the following formula:
+Quando, em vez disso, o eixo está acima de \(f\) e \(g\), isto é, \(g(x) \leq f(x) \leq c,\) as distâncias são medidas na direção oposta e os dois raios tornam-se \(c - g(x)\) e \(c - f(x).\) Nesse caso é como se \(f\) e \(g\) estivessem trocadas, de modo que \(g\) fornece o raio externo e \(f\) o interno. O volume deve, portanto, ser reescrito como na fórmula a seguir:
 
 \[V = \pi\int_a^b \left[(c-g(x))^2 - (c-f(x))^2\right] \ dx\]
 
-When the rotation takes place about the \(y\)-axis, the roles of the two variables are exchanged and the region must be described in the form \(0 \leq q(y) \leq x \leq p(y)\) for \(y \in [a,b].\) In this case the volume is determined by:
+Quando a rotação ocorre em torno do eixo \(y\), os papéis das duas variáveis se invertem e a região deve ser descrita na forma \(0 \leq q(y) \leq x \leq p(y)\) para \(y \in [a,b].\) Nesse caso o volume é determinado por:
 
 \[V = \pi\int_a^b \left[(p(y))^2 - (q(y))^2\right] \ dy\]
 
-For a generic vertical line \(x = c,\) the radii must instead be measured from that line. If \(c \leq q(y) \leq p(y),\) the volume is:
+Para uma reta vertical genérica \(x = c,\) os raios devem, em vez disso, ser medidos a partir dessa reta. Se \(c \leq q(y) \leq p(y),\) o volume é:
 
 \[V = \pi\int_a^b \left[(p(y)-c)^2 - (q(y)-c)^2\right] \ dy\]
 
-If instead \(q(y) \leq p(y) \leq c,\) the outer radius is \(c-q(y)\) and the inner one is \(c-p(y),\) so the volume is:
+Se, em vez disso, \(q(y) \leq p(y) \leq c,\) o raio externo é \(c-q(y)\) e o interno é \(c-p(y),\) de modo que o volume é:
 
 \[V = \pi\int_a^b \left[(c-q(y))^2 - (c-p(y))^2\right] \ dy\]
 
-The underlying principle is much the same as for rotation about the \(x\)-axis. Although these procedures may now seem almost mechanical, you should remain alert to avoid simple errors when solving exercises. It is quite possible to choose the correct method and still make a mistake in the details, and in an examination even a small lapse can prove fatal.
+O princípio subjacente é muito semelhante ao da rotação em torno do eixo \(x\). Embora esses procedimentos possam agora parecer quase mecânicos, você deve permanecer atento para evitar erros simples ao resolver exercícios. É perfeitamente possível escolher o método correto e ainda assim cometer um erro nos detalhes, e em uma prova até mesmo um pequeno deslize pode ser fatal.
 
-## Example 1
+## Exemplo 1
 
-We now work through a few typical examples, computing the volume of the solid generated by rotating the region between the line \(y = x\) and the parabola \(y = x^2\) about the \(x\)-axis.
+Vamos agora resolver alguns exemplos típicos, calculando o volume do sólido gerado ao girar a região entre a reta \(y = x\) e a parábola \(y = x^2\) em torno do eixo \(x\).
 
-The two curves meet when \(x = x^2,\) that is at \(x = 0\) and \(x = 1,\) and on the interval \([0,1]\) we have \(x^2 \leq x.\) Thus \(f(x)=x\) gives the outer radius, while \(g(x)=x^2\) gives the inner radius.
+As duas curvas se encontram quando \(x = x^2,\) isto é, em \(x = 0\) e \(x = 1,\) e no intervalo \([0,1]\) temos \(x^2 \leq x.\) Assim, \(f(x)=x\) fornece o raio externo, enquanto \(g(x)=x^2\) fornece o raio interno.
 
 ![Img. 3](/diagrams/algebrica/the-washer-method-4.svg)
 
-Using the formula for the annulus we obtain
+Usando a fórmula do anel, obtemos
 
 \[V = \pi\int_0^1 \left[x^2 - (x^2)^2\right] \ dx = \pi\int_0^1 \left(x^2 - x^4\right) \ dx\]
 
-As noted above, linearity allows us to split the integral into two terms and evaluate them separately. The resulting calculation is straightforward, and its steps are shown below.
+Como observado acima, a linearidade nos permite separar a integral em dois termos e calculá-los separadamente. O cálculo resultante é direto, e seus passos são mostrados a seguir.
 
 \[
 \begin{align}
@@ -123,23 +123,23 @@ V &= \pi\left[\frac{x^3}{3} - \frac{x^5}{5}\right]_0^1 \\[6pt]
 \end{align}
 \]
 
-The solid generated by rotating the region between \(y = x\) and \(y = x^2\) about the \(x\)-axis therefore has volume exactly \(2\pi/15.\)
+O sólido gerado ao girar a região entre \(y = x\) e \(y = x^2\) em torno do eixo \(x\) tem, portanto, volume exatamente \(2\pi/15.\)
 
-## Example 2
+## Exemplo 2
 
-We now consider the same region as in the previous example, but we rotate it about the line \(y = -1.\) This rotation obviously produces a solid different from the one obtained in Example 1, with a cavity that now runs through its whole length. Note that the two curves lie above the line \(y = -1,\) so the distances are measured upwards. The outer radius is therefore given by the distance between the axis and the farther curve, that is the line \(y = x\):
+Vamos agora considerar a mesma região do exemplo anterior, mas girá-la em torno da reta \(y = -1.\) Essa rotação obviamente produz um sólido diferente do obtido no Exemplo 1, com uma cavidade que agora atravessa todo o seu comprimento. Observe que as duas curvas estão acima da reta \(y = -1,\) de modo que as distâncias são medidas para cima. O raio externo é, portanto, dado pela distância entre o eixo e a curva mais distante, isto é, a reta \(y = x\):
 
 \[f(x) - c = x - (-1) = x+1\]
 
-Applying the same procedure to the parabola gives the inner radius:
+Aplicando o mesmo procedimento à parábola, obtemos o raio interno:
 
 \[g(x) - c = x^2 - (-1) = x^2+1\]
 
-The volume is computed by substituting the two radii into the formula:
+O volume é calculado substituindo os dois raios na fórmula:
 
 \[V = \pi\int_0^1 \left[(x+1)^2 - (x^2+1)^2\right] \ dx\]
 
-Expanding the squares gives, without difficulty, a fourth-degree polynomial inside the integral sign:
+Expandindo os quadrados, obtemos, sem dificuldade, um polinômio de quarto grau dentro do sinal de integral:
 
 \[
 \begin{align}
@@ -148,7 +148,7 @@ Expanding the squares gives, without difficulty, a fourth-degree polynomial insi
 \end{align}
 \]
 
-This is always good news, since the integral of a polynomial is the simplest kind of integral you can encounter. Do not get too used to such cases, however. In practice, you will almost always meet far less accommodating integrals, which are unlikely to make you smile. For our present purposes, we can enjoy our good fortune while it lasts and obtain:
+Isso é sempre uma boa notícia, já que a integral de um polinômio é o tipo mais simples de integral que você pode encontrar. Não se acostume demais com esses casos, porém. Na prática, você quase sempre encontrará integrais bem menos amigáveis, que dificilmente o farão sorrir. Para nossos propósitos atuais, podemos aproveitar nossa boa sorte enquanto ela dura e obter:
 
 \[
 \begin{align}
@@ -160,24 +160,24 @@ V &= \pi\int_0^1 \left(-x^4 - x^2 + 2x\right) \ dx \\[6pt]
 \end{align}
 \]
 
-Notice a point that is interesting and not entirely obvious. The volume \(7\pi/15\) is greater than the volume \(2\pi/15\) found in Example 1. How can this happen if the same curves define the region in both cases? The reason lies in elementary geometry, and it is perfectly natural not to see it at once. Mathematics can make a simple fact look complicated until we examine it more closely. Moving the region farther from the axis makes each point trace a circle of larger radius and therefore produces a larger volume.
+Observe um ponto interessante e não totalmente óbvio. O volume \(7\pi/15\) é maior que o volume \(2\pi/15\) encontrado no Exemplo 1. Como isso pode acontecer se as mesmas curvas definem a região nos dois casos? A razão está na geometria elementar, e é perfeitamente natural não perceber isso de imediato. A matemática pode fazer um fato simples parecer complicado até que o examinemos mais de perto. Afastar a região do eixo faz com que cada ponto trace uma circunferência de raio maior e, portanto, produza um volume maior.
 
 
-## Example 3
+## Exemplo 3
 
-We finish with one standard example. Consider a sphere of radius \(R\) from which a ring is formed by drilling a cylindrical hole of radius \(a\) along a diameter, with \(0<a<R.\) We shall compute the volume of the remaining solid.
+Terminamos com um exemplo clássico. Considere uma esfera de raio \(R\) da qual se forma um anel ao perfurar um furo cilíndrico de raio \(a\) ao longo de um diâmetro, com \(0<a<R.\) Vamos calcular o volume do sólido restante.
 
-Our sphere is the solid generated by rotating a semicircle \(y = \sqrt{R^2-x^2},\) while the hole is generated by rotating the horizontal line \(y = a.\) As in the previous cases, the remaining solid is therefore generated by the region between the two curves, with outer radius \(f(x) = \sqrt{R^2-x^2}\) and inner radius \(g(x) = a.\)
+Nossa esfera é o sólido gerado ao girar um semicírculo \(y = \sqrt{R^2-x^2},\) enquanto o furo é gerado ao girar a reta horizontal \(y = a.\) Como nos casos anteriores, o sólido restante é, portanto, gerado pela região entre as duas curvas, com raio externo \(f(x) = \sqrt{R^2-x^2}\) e raio interno \(g(x) = a.\)
 
-The limits of integration are the abscissas at which the two curves meet, so in our case \(x = \pm\sqrt{R^2-a^2}\). We set \(c = \sqrt{R^2-a^2},\) and obtain:
+Os limites de integração são as abscissas nas quais as duas curvas se encontram, então no nosso caso \(x = \pm\sqrt{R^2-a^2}\). Definimos \(c = \sqrt{R^2-a^2},\) e obtemos:
 
 \[V = \pi\int_{-c}^{c} \left[(R^2-x^2) - a^2\right] \ dx\]
 
-Since \(R^2 - a^2 = c^2,\) we can rewrite everything in terms of \(c\):
+Como \(R^2 - a^2 = c^2,\) podemos reescrever tudo em termos de \(c\):
 
 \[V = \pi\int_{-c}^{c} \left(c^2 - x^2\right) \ dx\]
 
-By a fortunate coincidence the function inside the integral sign is even (symmetric with respect to the \(y\)-axis), so the integral over the interval \([-c,c]\) is exactly twice the integral over \([0,c]\) and is easily computed as:
+Por uma feliz coincidência, a função dentro do sinal de integral é par (simétrica em relação ao eixo \(y\)), de modo que a integral no intervalo \([-c,c]\) é exatamente o dobro da integral em \([0,c]\) e é facilmente calculada como:
 
 \[
 \begin{align}
@@ -188,22 +188,22 @@ V &= 2\pi\int_{0}^{c} \left(c^2 - x^2\right) \ dx \\[6pt]
 \end{align}
 \]
 
-When we substitute the original value for \(c,\) the resulting volume is:
+Quando substituímos o valor original de \(c,\) o volume resultante é:
 
 \[V = \frac{4\pi}{3}\left(R^2-a^2\right)^{3/2}\]
 
-The result can also be rewritten in terms of the height \(h\) of the remaining ring, that is the distance between the two circles bounding the openings of the hole. Since \(h = 2c,\) substituting \(c = h/2\) gives:
+O resultado também pode ser reescrito em termos da altura \(h\) do anel restante, isto é, a distância entre as duas circunferências que delimitam as aberturas do furo. Como \(h = 2c,\) substituindo \(c = h/2\) obtemos:
 
 \[V = \frac{4\pi}{3}\left(\frac{h}{2}\right)^3 = \frac{\pi h^3}{6}\]
 
-As can be seen, the volume of the ring depends only on its height, and not on the radius of the original sphere, so two rings of the same height have the same volume even if they are obtained from spheres of very different size.
+Como se pode ver, o volume do anel depende apenas de sua altura, e não do raio da esfera original, de modo que dois anéis de mesma altura têm o mesmo volume, mesmo que sejam obtidos de esferas de tamanhos muito diferentes.
 
-## Some final considerations
+## Algumas considerações finais
 
-So far, our treatment has considered only the condition \(g(x) \leq f(x),\) which must hold throughout \([a,b].\) In applications, however, less accommodating situations can arise. If the two curves intersect at \(x=c,\) divide the interval into \([a,c]\) and \([c,b]\) and write a separate integral over each subinterval, following the same principle used for finding areas.
+Até aqui, nosso tratamento considerou apenas a condição \(g(x) \leq f(x),\) que deve valer em todo o \([a,b].\) Nas aplicações, porém, podem surgir situações menos amigáveis. Se as duas curvas se intersectam em \(x=c,\) divida o intervalo em \([a,c]\) e \([c,b]\) e escreva uma integral separada sobre cada subintervalo, seguindo o mesmo princípio usado para determinar áreas.
 
-The choice of method for determining the volume of a solid of revolution depends mainly on the position of the axis relative to the region and on the variable used to describe the region. When the axis of revolution forms part of the boundary, the rotation produces a solid with no central cavity, so the disc method applies.
+A escolha do método para determinar o volume de um sólido de revolução depende principalmente da posição do eixo em relação à região e da variável usada para descrever a região. Quando o eixo de revolução faz parte da fronteira, a rotação produz um sólido sem cavidade central, de modo que se aplica o método dos discos.
 
-When a region naturally described in terms of \(x\) is rotated about a vertical axis, or a region naturally described in terms of \(y\) is rotated about a horizontal axis, the washer method requires the boundary curves to be rewritten in terms of the other variable.
+Quando uma região naturalmente descrita em termos de \(x\) é girada em torno de um eixo vertical, ou uma região naturalmente descrita em termos de \(y\) é girada em torno de um eixo horizontal, o método dos anéis exige que as curvas de fronteira sejam reescritas em termos da outra variável.
 
-Finally, when the cross sections perpendicular to the axis are not annuli, the washer formula does not apply. In that case, one must use the general cross-section method, which requires only the area \(A(x)\) of each section.
+Por fim, quando as seções transversais perpendiculares ao eixo não são anéis, a fórmula dos anéis não se aplica. Nesse caso, deve-se usar o método geral das seções transversais, que requer apenas a área \(A(x)\) de cada seção.

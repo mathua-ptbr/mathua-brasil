@@ -1,50 +1,50 @@
-# Continuous-review (Q, R) policies and safety stock
+# Políticas de revisão contínua (Q, R) e estoque de segurança
 
-A continuous-review $(Q,R)$ policy monitors inventory position after every demand transaction. When inventory position drops to the reorder point $R$, the system places an order for a fixed quantity $Q$. The reorder point must cover expected demand during the lead time plus safety stock that buffers random demand fluctuations, while $Q$ controls cycle stock and order frequency.
+Uma política de revisão contínua $(Q,R)$ monitora a posição de estoque após cada transação de demanda. Quando a posição de estoque cai até o ponto de pedido $R$, o sistema faz um pedido de quantidade fixa $Q$. O ponto de pedido deve cobrir a demanda esperada durante o lead time mais o estoque de segurança que amortece as flutuações aleatórias da demanda, enquanto $Q$ controla o estoque de ciclo e a frequência dos pedidos.
 
-## Definition and notation
+## Definição e notação
 
-Under a continuous-review $(Q,R)$ policy, an order of fixed size $Q$ is triggered whenever inventory position reaches or falls below reorder point $R$. Let mean demand be $d$ per period, per-period demand standard deviation be $\sigma$, lead time be $L$ periods and safety factor be $z \ge 0$. Safety stock is
+Sob uma política de revisão contínua $(Q,R)$, um pedido de tamanho fixo $Q$ é disparado sempre que a posição de estoque atinge ou cai abaixo do ponto de pedido $R$. Seja a demanda média $d$ por período, o desvio padrão da demanda por período $\sigma$, o lead time $L$ períodos e o fator de segurança $z \ge 0$. O estoque de segurança é
 $$SS = z \sigma \sqrt{L},$$
-the reorder point is
+o ponto de pedido é
 $$R = dL + z\sigma\sqrt{L},$$
-and average inventory, including cycle stock and safety stock, is
+e o estoque médio, incluindo estoque de ciclo e estoque de segurança, é
 $$I_{\text{avg}} = \frac{Q}{2} + z\sigma\sqrt{L}.$$
-The safety factor $z$ corresponds to a cycle service level $\Pr(D_L \le R) = \Phi(z)$ when lead-time demand $D_L$ is approximately normal.
+O fator de segurança $z$ corresponde a um nível de serviço de ciclo $\Pr(D_L \le R) = \Phi(z)$ quando a demanda durante o lead time $D_L$ é aproximadamente normal.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The model assumes continuous monitoring of inventory position, deterministic lead time, independent identically distributed demand across periods with finite standard deviation, no capacity constraint on order size and no quantity discounts in the basic version. Lead-time demand has mean $dL$ and variance $\sigma^2 L$ because variances of $L$ independent periods add. Its standard deviation is therefore $\sigma\sqrt{L}$. If demand is normally distributed per period, the sum of $L$ periods is normal with those parameters.
+O modelo assume monitoramento contínuo da posição de estoque, lead time determinístico, demanda independente e identicamente distribuída entre os períodos com desvio padrão finito, ausência de restrição de capacidade no tamanho do pedido e ausência de descontos por quantidade na versão básica. A demanda durante o lead time tem média $dL$ e variância $\sigma^2 L$, pois as variâncias de $L$ períodos independentes se somam. Seu desvio padrão é, portanto, $\sigma\sqrt{L}$. Se a demanda é normalmente distribuída por período, a soma de $L$ períodos é normal com esses parâmetros.
 
-Setting $R = dL + z\sigma\sqrt{L}$ makes the standardized lead-time demand threshold $z = (R - dL)/(\sigma\sqrt{L})$. The probability that demand during lead time does not exceed $R$ equals $\Phi(z)$, so choosing $z$ implements a target cycle service level. Safety stock $SS = R - dL = z\sigma\sqrt{L}$ is the buffer above expected lead-time demand.
+Definir $R = dL + z\sigma\sqrt{L}$ faz com que o limiar padronizado da demanda durante o lead time seja $z = (R - dL)/(\sigma\sqrt{L})$. A probabilidade de que a demanda durante o lead time não exceda $R$ é igual a $\Phi(z)$, de modo que escolher $z$ implementa um nível de serviço de ciclo desejado. O estoque de segurança $SS = R - dL = z\sigma\sqrt{L}$ é a folga acima da demanda esperada durante o lead time.
 
-Average inventory equals $Q/2$ cycle stock plus safety stock because inventory position cycles between $R$ and $R+Q$, with on-hand stock declining at rate $d$ and replenishment restoring it. Safety stock is held as a floor that is consumed only when lead-time demand exceeds its mean. The order quantity $Q$ can be approximated by EOQ when demand and costs are deterministic enough, but $Q$ and $R$ play different roles: $Q$ balances ordering and holding cost, while $R$ determines service level.
+O estoque médio é igual ao estoque de ciclo $Q/2$ mais o estoque de segurança, pois a posição de estoque oscila entre $R$ e $R+Q$, com o estoque disponível diminuindo à taxa $d$ e o reabastecimento o restaurando. O estoque de segurança é mantido como um piso que só é consumido quando a demanda durante o lead time excede sua média. A quantidade do pedido $Q$ pode ser aproximada pelo LEC (EOQ) quando a demanda e os custos são suficientemente determinísticos, mas $Q$ e $R$ desempenham papéis diferentes: $Q$ equilibra o custo de pedido e o custo de manutenção, enquanto $R$ determina o nível de serviço.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-At every demand event, update on-hand inventory and pipeline, compute inventory position and check whether it is at or below $R$. If so, order $Q$ units. To set parameters, estimate $d$, $\sigma$ and $L$, choose $z$ from the target service level, compute safety stock $z\sigma\sqrt{L}$ and reorder point $dL + z\sigma\sqrt{L}$ and separately choose $Q$ from cost balancing or a prescribed lot size.
+A cada evento de demanda, atualize o estoque disponível e o estoque em trânsito, calcule a posição de estoque e verifique se ela está em ou abaixo de $R$. Se estiver, faça um pedido de $Q$ unidades. Para definir os parâmetros, estime $d$, $\sigma$ e $L$, escolha $z$ a partir do nível de serviço desejado, calcule o estoque de segurança $z\sigma\sqrt{L}$ e o ponto de pedido $dL + z\sigma\sqrt{L}$ e escolha separadamente $Q$ a partir do equilíbrio de custos ou de um lote prescrito.
 
-Worked example. A continuous-review system has safety factor $z = 2$, per-period demand standard deviation $\sigma = 9$ and lead time $L = 4$ periods. Safety stock is
-$$SS = 2 \times 9 \times \sqrt{4} = 2 \times 9 \times 2 = 36 \text{ units}.$$
-If mean demand is $d = 50$ units per period, the reorder point is
-$$R = 50 \times 4 + 36 = 200 + 36 = 236 \text{ units}.$$
-If the order quantity is $Q = 400$ units, average inventory is
+Exemplo resolvido. Um sistema de revisão contínua tem fator de segurança $z = 2$, desvio padrão da demanda por período $\sigma = 9$ e lead time $L = 4$ períodos. O estoque de segurança é
+$$SS = 2 \times 9 \times \sqrt{4} = 2 \times 9 \times 2 = 36 \text{ unidades}.$$
+Se a demanda média é $d = 50$ unidades por período, o ponto de pedido é
+$$R = 50 \times 4 + 36 = 200 + 36 = 236 \text{ unidades}.$$
+Se a quantidade do pedido é $Q = 400$ unidades, o estoque médio é
 <!-- verify: unit suffix and subscripted average-inventory symbol confuse the parser; manual arithmetic gives 236 units -->
-$$I_{\text{avg}} = \frac{400}{2} + 36 = 236 \text{ units}.$$
-The coincidence with the numerical reorder point is incidental to these numbers; $R$ and average inventory are distinct quantities.
+$$I_{\text{avg}} = \frac{400}{2} + 36 = 236 \text{ unidades}.$$
+A coincidência com o valor numérico do ponto de pedido é incidental para esses números; $R$ e o estoque médio são grandezas distintas.
 
-## Counterexample
+## Contraexemplo
 
-Using the formula without the square root of lead time underestimates safety stock when lead time is long. With $\sigma = 9$, $L = 4$ and $z = 2$, correct safety stock is 36, while using $z\sigma = 18$ ignores the accumulation of variance across four periods and doubles the stockout risk relative to the stated service level.
+Usar a fórmula sem a raiz quadrada do lead time subestima o estoque de segurança quando o lead time é longo. Com $\sigma = 9$, $L = 4$ e $z = 2$, o estoque de segurança correto é 36, enquanto usar $z\sigma = 18$ ignora a acumulação de variância ao longo de quatro períodos e dobra o risco de falta de estoque em relação ao nível de serviço declarado.
 
-A second failure occurs when lead times are random or correlated with demand. If supplier lead time itself has large variance, lead-time demand variance includes both demand variability over the realized lead time and variability of the lead time itself. Simply using $\sigma\sqrt{L}$ with deterministic $L$ understates risk. Similarly, if consecutive demand periods are positively correlated, the variance of the sum over $L$ periods exceeds $L\sigma^2$, so the independence assumption fails.
+Uma segunda falha ocorre quando os lead times são aleatórios ou correlacionados com a demanda. Se o próprio lead time do fornecedor tem grande variância, a variância da demanda durante o lead time inclui tanto a variabilidade da demanda ao longo do lead time realizado quanto a variabilidade do próprio lead time. Simplesmente usar $\sigma\sqrt{L}$ com $L$ determinístico subestima o risco. De modo semelhante, se períodos consecutivos de demanda são positivamente correlacionados, a variância da soma ao longo de $L$ períodos excede $L\sigma^2$, de modo que a hipótese de independência falha.
 
-## Common mistakes
+## Erros comuns
 
-Students often mix time units, using a daily demand standard deviation with an annual lead time or vice versa. Convert both to the same period before applying $\sigma\sqrt{L}$. Another common error places $z\sigma\sqrt{L}$ in $R$ but forgets it in average inventory, reporting only $Q/2$.
+Os estudantes frequentemente misturam unidades de tempo, usando um desvio padrão de demanda diária com um lead time anual ou vice-versa. Converta ambos para o mesmo período antes de aplicar $\sigma\sqrt{L}$. Outro erro comum coloca $z\sigma\sqrt{L}$ em $R$, mas esquece de incluí-lo no estoque médio, reportando apenas $Q/2$.
 
-A frequent conceptual error confuses cycle service level with fill rate. Cycle service level controls the probability of no stockout per replenishment cycle, while fill rate measures the long-run fraction of demand met immediately; the two are linked through expected shortage but are not identical. Finally, forgetting that $R$ includes lead-time demand rather than being only safety stock systematically triggers orders too early or too late.
+Um erro conceitual frequente confunde nível de serviço de ciclo com taxa de atendimento. O nível de serviço de ciclo controla a probabilidade de não haver falta de estoque por ciclo de reabastecimento, enquanto a taxa de atendimento mede a fração de longo prazo da demanda atendida imediatamente; as duas estão ligadas pela falta esperada, mas não são idênticas. Por fim, esquecer que $R$ inclui a demanda durante o lead time, em vez de ser apenas o estoque de segurança, dispara pedidos sistematicamente cedo ou tarde demais.
 
-## Related concepts
+## Conceitos relacionados
 
-Continuous-review $(Q,R)$ policies combine EOQ order quantities with newsvendor-inspired service levels and safety stock. The square-root safety-stock formula is the basis of inventory risk pooling across sites and appears inside multi-echelon and discrete-event inventory simulations.
+Políticas de revisão contínua $(Q,R)$ combinam quantidades de pedido do LEC (EOQ) com níveis de serviço inspirados no modelo do jornaleiro e estoque de segurança. A fórmula do estoque de segurança com raiz quadrada é a base do compartilhamento de risco de estoque entre locais e aparece em simulações de estoque multi-echelon e de eventos discretos.

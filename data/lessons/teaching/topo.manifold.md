@@ -1,33 +1,33 @@
-# Topological Manifolds
+# Variedades Topológicas
 
-**Topological manifold:** A Hausdorff, second-countable space that is locally Euclidean: every point has a neighbourhood homeomorphic to $\mathbb{R}^n$. The dimension $n$ is a topological invariant.
+**Variedade topológica:** Um espaço de Hausdorff, segundo-enumerável e localmente euclidiano: todo ponto tem uma vizinhança homeomorfa a $\mathbb{R}^n$. A dimensão $n$ é um invariante topológico.
 
-## Worked: the circle as a 1-manifold
+## Resolvido: a circunferência como 1-variedade
 
-Cover $S^1$ by Euclidean neighbourhoods:
+Cubra $S^1$ com vizinhanças euclidianas:
 
-1. Remove the point 1: the remaining arc maps homeomorphically to $\mathbb{R}$ by stereographic projection.
-2. Rotate: removing any other point gives a second chart covering the missing point 1.
-3. Every point lies in some chart, so $S^1$ is locally Euclidean of dimension 1.
+1. Remova o ponto 1: o arco restante é aplicado homeomorficamente em $\mathbb{R}$ por projeção estereográfica.
+2. Gire: remover qualquer outro ponto fornece uma segunda carta que cobre o ponto 1 que faltava.
+3. Todo ponto está em alguma carta, logo $S^1$ é localmente euclidiana de dimensão 1.
 
-So the circle is a compact 1-manifold: locally an interval, globally a loop.
+Assim, a circunferência é uma 1-variedade compacta: localmente um intervalo, globalmente um laço.
 
-## Worked: the sphere as a 2-manifold
+## Resolvido: a esfera como 2-variedade
 
-Chart $S^2$ the same way:
+Cubra $S^2$ da mesma forma:
 
-1. Remove the north pole: stereographic projection gives a homeomorphism with the plane $\mathbb{R}^2$.
-2. Remove the south pole for a second chart covering the north pole.
-3. Both charts are Euclidean patches, so $S^2$ is locally $\mathbb{R}^2$.
+1. Remova o polo norte: a projeção estereográfica fornece um homeomorfismo com o plano $\mathbb{R}^2$.
+2. Remova o polo sul para obter uma segunda carta que cobre o polo norte.
+3. Ambas as cartas são pedaços euclidianos, logo $S^2$ é localmente $\mathbb{R}^2$.
 
-So the sphere is a compact 2-manifold, and the torus $T^2=S^1\times S^1$ is another: products of manifolds are manifolds.
+Assim, a esfera é uma 2-variedade compacta, e o toro $T^2=S^1\times S^1$ é outra: produtos de variedades são variedades.
 
-## When local Euclideanness fails
+## Quando a euclidianidade local falha
 
-Test the cross (two lines meeting at the origin) in the plane:
+Teste a cruz (duas retas que se encontram na origem) no plano:
 
-1. Delete the crossing point: the remainder has four components.
-2. Deleting any point of $\mathbb{R}$ leaves at most two components.
-3. No neighbourhood of the crossing is homeomorphic to $\mathbb{R}$, so the cross is not a 1-manifold.
+1. Apague o ponto de cruzamento: o restante tem quatro componentes.
+2. Apagar qualquer ponto de $\mathbb{R}$ deixa no máximo duas componentes.
+3. Nenhuma vizinhança do cruzamento é homeomorfa a $\mathbb{R}$, logo a cruz não é uma 1-variedade.
 
-So branch points obstruct manifolds: locally Euclidean means no junctions allowed.
+Assim, pontos de ramificação impedem que o espaço seja uma variedade: ser localmente euclidiano significa que não são permitidas junções.

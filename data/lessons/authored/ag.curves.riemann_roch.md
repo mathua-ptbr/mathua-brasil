@@ -1,37 +1,37 @@
-# Riemann-Roch theorem
+# Teorema de Riemann-Roch
 
-Riemann-Roch is the central dimension formula for linear systems on a smooth projective curve. It relates the dimension of the space of functions with prescribed poles to the degree of the divisor, the genus of the curve and a correction term from the canonical divisor. On familiar curves such as the projective line and elliptic curves it evaluates explicitly and predicts the dimension of spaces of polynomial and elliptic functions.
+Riemann-Roch é a fórmula de dimensão central para sistemas lineares em uma curva projetiva lisa. Ela relaciona a dimensão do espaço de funções com polos prescritos ao grau do divisor, ao gênero da curva e a um termo de correção proveniente do divisor canônico. Em curvas familiares, como a reta projetiva e as curvas elípticas, ela se calcula explicitamente e prevê a dimensão de espaços de funções polinomiais e elípticas.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $C$ be a smooth projective curve over an algebraically closed field $k$ of genus $g$, and let $D$ be a divisor on $C$ of degree $d$. Recall
+Seja $C$ uma curva projetiva lisa sobre um corpo algebricamente fechado $k$ de gênero $g$, e seja $D$ um divisor sobre $C$ de grau $d$. Recorde que
 $$L(D)=\{f\in k(C)^\times:\operatorname{div}(f)+D\ge0\}\cup\{0\},\qquad l(D)=\dim_k L(D).$$
-Let $K_C$ be a canonical divisor of $C$, whose degree is $2g-2$.
+Seja $K_C$ um divisor canônico de $C$, cujo grau é $2g-2$.
 
-**Definition.** The Riemann-Roch space $L(D)$ consists of rational functions whose zeros and poles satisfy the bound imposed by $D$: every pole of $f$ must be cancelled by the coefficient of $D$. The index of speciality of $D$ is $i(D)=l(K_C-D)$.
+**Definição.** O espaço de Riemann-Roch $L(D)$ consiste nas funções racionais cujos zeros e polos satisfazem a restrição imposta por $D$: todo polo de $f$ deve ser cancelado pelo coeficiente de $D$. O índice de especialidade de $D$ é $i(D)=l(K_C-D)$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem (Riemann-Roch).** Let $C$ be a smooth projective curve of genus $g$ over an algebraically closed field and let $D$ be a divisor of degree $d$ on $C$. Then
+**Teorema (Riemann-Roch).** Seja $C$ uma curva projetiva lisa de gênero $g$ sobre um corpo algebricamente fechado e seja $D$ um divisor de grau $d$ sobre $C$. Então
 $$l(D)-l(K_C-D)=d-g+1.$$
-In particular:
-1. If $d>2g-2$ then $l(K_C-D)=0$ and $l(D)=d-g+1$.
-2. For genus zero, $l(D)=d+1$ for every effective divisor $D\ge0$.
-3. For genus one and $d>0$, $l(D)=d$; the canonical divisor has degree zero and is linearly equivalent to zero.
-4. For $D=K_C$, $l(K_C)=g$ and $l(0)=1$, and Riemann-Roch reads $g-1=\deg K_C-g+1=2g-2-g+1=g-1$.
+Em particular:
+1. Se $d>2g-2$, então $l(K_C-D)=0$ e $l(D)=d-g+1$.
+2. Para gênero zero, $l(D)=d+1$ para todo divisor efetivo $D\ge0$.
+3. Para gênero um e $d>0$, $l(D)=d$; o divisor canônico tem grau zero e é linearmente equivalente a zero.
+4. Para $D=K_C$, $l(K_C)=g$ e $l(0)=1$, e Riemann-Roch se escreve $g-1=\deg K_C-g+1=2g-2-g+1=g-1$.
 
-**Proof sketch.** The proof uses sheaf cohomology of the line bundle $\mathcal{O}_C(D)$. The short exact sequence of skyscraper sheaves at the support of $D$ relates $H^0(\mathcal{O}_C(D))$ to $L(D)$ and gives the Euler characteristic formula $\chi(\mathcal{O}_C(D))=\deg D+\chi(\mathcal{O}_C)=\deg D+1-g$. Serre duality states $H^1(C,\mathcal{O}_C(D))\cong H^0(C,\mathcal{O}_C(K_C-D))^\vee$, so $h^1(\mathcal{O}(D))=l(K_C-D)$. Substituting into $\chi=h^0-h^1$ yields $l(D)-l(K_C-D)=d-g+1$. When $d>2g-2$, the divisor $K_C-D$ has negative degree, so it has no nonzero sections because a nonzero section would give an effective divisor of negative degree. This derivation separates the linear-algebra Euler characteristic from the Serre duality correction.
+**Esboço da demonstração.** A demonstração usa a cohomologia de feixes do fibrado de retas $\mathcal{O}_C(D)$. A sequência exata curta de feixes arranha-céu no suporte de $D$ relaciona $H^0(\mathcal{O}_C(D))$ a $L(D)$ e fornece a fórmula da característica de Euler $\chi(\mathcal{O}_C(D))=\deg D+\chi(\mathcal{O}_C)=\deg D+1-g$. A dualidade de Serre afirma que $H^1(C,\mathcal{O}_C(D))\cong H^0(C,\mathcal{O}_C(K_C-D))^\vee$, logo $h^1(\mathcal{O}(D))=l(K_C-D)$. Substituindo em $\chi=h^0-h^1$, obtém-se $l(D)-l(K_C-D)=d-g+1$. Quando $d>2g-2$, o divisor $K_C-D$ tem grau negativo, portanto não possui seções não nulas, pois uma seção não nula daria um divisor efetivo de grau negativo. Essa dedução separa a característica de Euler, de natureza linear, da correção dada pela dualidade de Serre.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** On the projective line $C=\mathbb{P}^1_k$ the genus is $g=0$ and a canonical divisor has degree $-2$. Take a point $P=\infty$ and the divisor $D=d[\infty]$ of degree $d\ge0$. Then $K_C-D$ has degree $-2-d<0$, so $l(K_C-D)=0$ and Riemann-Roch gives
+**Exemplo resolvido.** Sobre a reta projetiva $C=\mathbb{P}^1_k$ o gênero é $g=0$ e um divisor canônico tem grau $-2$. Tome um ponto $P=\infty$ e o divisor $D=d[\infty]$ de grau $d\ge0$. Então $K_C-D$ tem grau $-2-d<0$, logo $l(K_C-D)=0$ e Riemann-Roch fornece
 $$l(D)=d-0+1=d+1.$$
-For $d=3$ this says $l(3[\infty])=4$, with basis $1,t,t^2,t^3$ where $t$ is the affine coordinate. The complete linear system $|3[\infty]|$ is therefore $\mathbb{P}^3_k$.
+Para $d=3$, isso diz que $l(3[\infty])=4$, com base $1,t,t^2,t^3$, em que $t$ é a coordenada afim. O sistema linear completo $|3[\infty]|$ é, portanto, $\mathbb{P}^3_k$.
 
-**Counterexample.** For small degree the $l(K_C-D)$ term cannot be dropped. On a smooth curve of genus $g=2$ take $D=0$, with $d=0$. Then $d-g+1=-1$, while $l(0)=1$ and $l(K_C)=g=2$, so $1-2=-1$ holds. If one tried to set $l(D)=d-g+1$ directly, one would obtain the impossible value $-1$ for the dimension of a vector space. The correction term $l(K_C-D)$ is essential in the range $d\le2g-2$.
+**Contraexemplo.** Para grau pequeno, o termo $l(K_C-D)$ não pode ser descartado. Em uma curva lisa de gênero $g=2$, tome $D=0$, com $d=0$. Então $d-g+1=-1$, enquanto $l(0)=1$ e $l(K_C)=g=2$, de modo que $1-2=-1$ se verifica. Se alguém tentasse impor diretamente $l(D)=d-g+1$, obteria o valor impossível $-1$ para a dimensão de um espaço vetorial. O termo de correção $l(K_C-D)$ é essencial no intervalo $d\le2g-2$.
 
-**Common mistake.** Students sometimes apply $l(D)=d-g+1$ to all divisors and all genera. The equality holds only when $D$ has degree at least $2g-1$, or when one already knows that $l(K-D)=0$. For small divisors, canonical sections contribute via Serre duality, and on genus zero every divisor with negative degree has $l=0$ while the formula would give a wrong positive value.
+**Erro comum.** Os estudantes às vezes aplicam $l(D)=d-g+1$ a todos os divisores e a todos os gêneros. A igualdade vale apenas quando $D$ tem grau pelo menos $2g-1$, ou quando já se sabe que $l(K-D)=0$. Para divisores pequenos, as seções canônicas contribuem via dualidade de Serre, e no gênero zero todo divisor de grau negativo tem $l=0$, enquanto a fórmula daria um valor positivo incorreto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on divisors, line bundles and genus. It is the main tool for constructing maps to projective space, classifying curves and proving Serre duality in sheaf cohomology.
+Esta aula se apoia em divisores, fibrados de retas e gênero. Ela é a principal ferramenta para construir aplicações ao espaço projetivo, classificar curvas e demonstrar a dualidade de Serre em cohomologia de feixes.

@@ -1,25 +1,25 @@
-# Batch Normalization
+# Normalização em Lote
 
-**Batch norm:** For a mini-batch with mean $\mu$ and variance $\sigma^2$, replace each activation $x$ by $\hat{x} = (x-\mu)/\sqrt{\sigma^2+\epsilon}$, then apply learnable scale and shift $y = \gamma\hat{x} + \beta$. Normalize first, restore capacity after.
+**Normalização em lote (batch norm):** Para um minilote com média $\mu$ e variância $\sigma^2$, substitua cada ativação $x$ por $\hat{x} = (x-\mu)/\sqrt{\sigma^2+\epsilon}$ e, em seguida, aplique escala e deslocamento aprendíveis $y = \gamma\hat{x} + \beta$. Normalize primeiro, restaure a capacidade depois.
 
-## Worked: normalizing one batch
+## Resolvido: normalizando um lote
 
-Take a layer input batch $[1, 3, 5]$ with $\gamma = 1$, $\beta = 0$:
-1. Mean: $\mu = (1+3+5)/3 = 3$.
-2. Variance: $((1-3)^2 + 0 + (5-3)^2)/3 = 8/3 \approx 2.67$.
-3. Standardize: $\hat{x} = ([1, 3, 5]-3)/\sqrt{2.67} \approx [-1.22, 0, 1.22]$, mean 0, variance 1.
+Considere um lote de entrada de uma camada $[1, 3, 5]$ com $\gamma = 1$, $\beta = 0$:
+1. Média: $\mu = (1+3+5)/3 = 3$.
+2. Variância: $((1-3)^2 + 0 + (5-3)^2)/3 = 8/3 \approx 2,67$.
+3. Padronize: $\hat{x} = ([1, 3, 5]-3)/\sqrt{2.67} \approx [-1,22; 0; 1,22]$, média 0, variância 1.
 
-So each layer sees stable inputs regardless of how earlier weights drift: mean 0 and variance 1, by construction, every batch.
+Assim, cada camada recebe entradas estáveis, independentemente de como os pesos anteriores se desviam: média 0 e variância 1, por construção, em todo lote.
 
-## Worked: test time without batches
+## Resolvido: tempo de teste sem lotes
 
-Take inference on a single example, where batch statistics do not exist:
-1. During training, track running averages of $\mu$ and $\sigma^2$ across batches.
-2. At test time, normalize with those frozen running averages, never the test batch.
-3. Keep the learned $\gamma, \beta$: the layer still scales and shifts, just with population statistics.
+Considere a inferência em um único exemplo, em que as estatísticas do lote não existem:
+1. Durante o treinamento, acompanhe as médias móveis de $\mu$ e $\sigma^2$ ao longo dos lotes.
+2. No momento do teste, normalize com essas médias móveis congeladas, nunca com o lote de teste.
+3. Mantenha os $\gamma, \beta$ aprendidos: a camada ainda escala e desloca, apenas com estatísticas populacionais.
 
-So batch norm behaves differently in train and test modes: batch statistics while training, running averages at inference, using test-batch statistics leaks information across examples.
+Assim, a normalização em lote se comporta de maneira diferente nos modos de treino e teste: estatísticas do lote durante o treinamento, médias móveis na inferência; usar estatísticas do lote de teste vaza informação entre os exemplos.
 
-## When normalization stabilizes
+## Quando a normalização estabiliza
 
-Standardized inputs tolerate higher learning rates and tame internal covariate shift: gradients neither explode on huge activations nor vanish on tiny ones. The $\gamma, \beta$ pair guarantees no loss of expressiveness, with $\gamma = \sigma$ and $\beta = \mu$ the layer recovers the identity.
+Entradas padronizadas toleram taxas de aprendizado mais altas e domam a mudança de covariáveis interna: os gradientes nem explodem em ativações enormes nem desaparecem em ativações minúsculas. O par $\gamma, \beta$ garante que não haja perda de expressividade; com $\gamma = \sigma$ e $\beta = \mu$, a camada recupera a identidade.

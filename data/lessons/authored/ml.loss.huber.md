@@ -1,21 +1,21 @@
-# Huber loss
+# Perda de Huber
 
-## Below the threshold
+## Abaixo do limiar
 
-For a residual within the threshold delta, Huber loss is one half of the squared residual. This is the same as squared error near zero, so small errors are smoothed.
+Para um resíduo dentro do limiar delta, a perda de Huber é metade do resíduo ao quadrado. Isso é o mesmo que o erro quadrático próximo de zero, de modo que erros pequenos são suavizados.
 
-The threshold controls the switch. A larger delta keeps more residuals in the quadratic region.
+O limiar controla a troca. Um delta maior mantém mais resíduos na região quadrática.
 
-## Above the threshold
+## Acima do limiar
 
-For a residual beyond the threshold, Huber loss becomes linear. The loss is delta times the absolute residual minus half of delta. The linear growth reduces the influence of large outliers.
+Para um resíduo além do limiar, a perda de Huber torna-se linear. A perda é delta vezes o resíduo absoluto menos metade de delta. O crescimento linear reduz a influência de grandes valores atípicos.
 
-The two pieces meet with matching values and slopes at the threshold. This makes the loss differentiable there.
+As duas partes se encontram com valores e inclinações coincidentes no limiar. Isso torna a perda diferenciável nesse ponto.
 
-## Comparing losses
+## Comparando as perdas
 
-Squared error grows quadratically and is sensitive to outliers. Absolute error grows linearly and is robust but less smooth near zero. Huber loss combines the quadratic behaviour near zero with the linear behaviour far away.
+O erro quadrático cresce quadraticamente e é sensível a valores atípicos. O erro absoluto cresce linearmente e é robusto, mas menos suave próximo de zero. A perda de Huber combina o comportamento quadrático próximo de zero com o comportamento linear longe dele.
 
-The difference between squared error and Huber loss is largest for large residuals. For small residuals the two losses are identical.
+A diferença entre o erro quadrático e a perda de Huber é maior para resíduos grandes. Para resíduos pequenos, as duas perdas são idênticas.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

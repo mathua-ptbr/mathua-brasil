@@ -1,17 +1,17 @@
-# Subgradients
+# Subgradientes
 
-A subgradient generalizes the derivative to a convex function that has a corner. At a differentiable point the subgradient is the gradient, and at a corner it is any slope of a line that stays below the graph. The set of all such slopes is the subdifferential, and it is what a nonsmooth method actually uses.
+Um subgradiente generaliza a derivada para uma função convexa que tem um bico. Em um ponto diferenciável, o subgradiente é o gradiente, e em um bico é qualquer inclinação de uma reta que fica abaixo do gráfico. O conjunto de todas essas inclinações é o subdiferencial, e é o que um método não suave realmente utiliza.
 
-## Testing a subgradient
+## Testando um subgradiente
 
-A vector is a subgradient at a point when the linear function through that point with that slope never exceeds the function anywhere. For the absolute value at zero, every slope between minus one and one passes the test, so the subdifferential is an interval. Testing a claimed slope means checking the global inequality, not just the local left and right derivatives.
+Um vetor é um subgradiente em um ponto quando a função linear que passa por esse ponto com essa inclinação nunca excede a função em nenhum lugar. Para o valor absoluto em zero, toda inclinação entre menos um e um passa no teste, então o subdiferencial é um intervalo. Testar uma inclinação candidata significa verificar a desigualdade global, não apenas as derivadas laterais à esquerda e à direita localmente.
 
-## The subdifferential of an absolute value
+## O subdiferencial de um valor absoluto
 
-For the absolute value, the subdifferential is a single number away from zero, equal to the sign, and the interval from minus one to one at zero. For a weighted absolute value the interval scales by the weight. For a sum of absolute values, the subdifferential is the sum of the intervals, which is again an interval whose endpoints are the sums of the endpoints.
+Para o valor absoluto, o subdiferencial é um único número longe de zero, igual ao sinal, e o intervalo de menos um a um em zero. Para um valor absoluto ponderado, o intervalo é escalado pelo peso. Para uma soma de valores absolutos, o subdiferencial é a soma dos intervalos, que é novamente um intervalo cujos extremos são as somas dos extremos.
 
-## Supporting lines
+## Retas de suporte
 
-A subgradient defines a supporting line that touches the graph at the point and lies below it everywhere. The line is the first-order model a nonsmooth method trusts, and a step is taken along its slope. At a corner the choice of slope inside the subdifferential determines the direction, which is why the method can stall or zigzag when the choice is arbitrary.
+Um subgradiente define uma reta de suporte que toca o gráfico no ponto e fica abaixo dele em todos os lugares. A reta é o modelo de primeira ordem em que um método não suave confia, e um passo é dado ao longo de sua inclinação. Em um bico, a escolha da inclinação dentro do subdiferencial determina a direção, e é por isso que o método pode estagnar ou ziguezaguear quando a escolha é arbitrária.
 
-Nonsmooth objectives are common once absolute values, maximums or hinge losses appear. The subgradient is the smallest object that still supports a descent argument, and the subdifferential describes the ambiguity at a corner.
+Objetivos não suaves são comuns assim que aparecem valores absolutos, máximos ou perdas hinge. O subgradiente é o menor objeto que ainda sustenta um argumento de descida, e o subdiferencial descreve a ambiguidade em um bico.

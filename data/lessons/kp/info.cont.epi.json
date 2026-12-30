@@ -1,29 +1,29 @@
 [
   {
-    "label": "Entropy power and Gaussian extremality",
-    "section": "Entropy power and Gaussian extremality",
+    "label": "Potência de entropia e extremalidade gaussiana",
+    "section": "Potência de entropia e extremalidade gaussiana",
     "subgoals": [
-      "State the definition and hypotheses for Entropy power and Gaussian extremality",
-      "Work through the derivation or bound in Entropy power and Gaussian extremality",
-      "Apply Entropy power and Gaussian extremality to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Potência de entropia e extremalidade gaussiana",
+      "Desenvolver a dedução ou a cota em Potência de entropia e extremalidade gaussiana",
+      "Aplicar Potência de entropia e extremalidade gaussiana a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Statement and proof sketch of the EPI",
-    "section": "Statement and proof sketch of the EPI",
+    "label": "Enunciado e esboço da prova da EPI",
+    "section": "Enunciado e esboço da prova da EPI",
     "subgoals": [
-      "State the definition and hypotheses for Statement and proof sketch of the EPI",
-      "Work through the derivation or bound in Statement and proof sketch of the EPI",
-      "Apply Statement and proof sketch of the EPI to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Enunciado e esboço da prova da EPI",
+      "Desenvolver a dedução ou a cota em Enunciado e esboço da prova da EPI",
+      "Aplicar Enunciado e esboço da prova da EPI a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Applications to additive noise channels",
-    "section": "Applications to additive noise channels",
+    "label": "Aplicações a canais de ruído aditivo",
+    "section": "Aplicações a canais com ruído aditivo",
     "subgoals": [
-      "State the definition and hypotheses for Applications to additive noise channels",
-      "Work through the derivation or bound in Applications to additive noise channels",
-      "Apply Applications to additive noise channels to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Aplicações a canais de ruído aditivo",
+      "Desenvolver a dedução ou a cota em Aplicações a canais de ruído aditivo",
+      "Aplicar Aplicações a canais de ruído aditivo a um exemplo finito concreto"
     ]
   }
 ]

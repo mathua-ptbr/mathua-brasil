@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radial acceleration and centripetal coupling",
-    "section": "Radial acceleration and centripetal coupling",
+    "label": "Aceleração radial e acoplamento centrípeto",
+    "section": "Aceleração radial e acoplamento centrípeto",
     "subgoals": [
-      "Compute radial acceleration a_r = r-double-dot minus r theta-dot squared with correct sign",
-      "Distinguish radial coordinate acceleration r-double-dot from total radial acceleration a_r",
-      "Interpret negative radial acceleration when centripetal coupling dominates outward radial acceleration"
+      "Calcular a aceleração radial a_r = r com dois pontos menos r teta ponto ao quadrado com o sinal correto",
+      "Distinguir a aceleração da coordenada radial r com dois pontos da aceleração radial total a_r",
+      "Interpretar a aceleração radial negativa quando o acoplamento centrípeto domina a aceleração radial para fora"
     ]
   },
   {
-    "label": "Transverse acceleration and the Coriolis term",
-    "section": "Transverse acceleration and the Coriolis term",
+    "label": "Aceleração transversal e o termo de Coriolis",
+    "section": "Aceleração transversal e o termo de Coriolis",
     "subgoals": [
-      "Calculate transverse acceleration a_theta = r theta-double-dot plus 2 r-dot theta-dot",
-      "Identify both physical contributions to the factor of 2 in the 2 r-dot theta-dot term",
-      "Relate zero transverse acceleration to constancy of r squared theta-dot"
+      "Calcular a aceleração transversal a_theta = r teta com dois pontos mais 2 r ponto teta ponto",
+      "Identificar ambas as contribuições físicas para o fator 2 no termo 2 r ponto teta ponto",
+      "Relacionar aceleração transversal nula com a constância de r ao quadrado teta ponto"
     ]
   },
   {
-    "label": "Cylindrical acceleration magnitude and special motions",
-    "section": "Cylindrical acceleration magnitude and special motions",
+    "label": "Módulo da aceleração em coordenadas cilíndricas e movimentos especiais",
+    "section": "Módulo da aceleração cilíndrica e movimentos especiais",
     "subgoals": [
-      "Combine radial, transverse and axial components to find total acceleration magnitude",
-      "Evaluate cylindrical acceleration at a specific time from functions r(t), theta(t) and z(t)",
-      "Reduce cylindrical acceleration to circular and purely radial limiting cases"
+      "Combinar as componentes radial, transversal e axial para encontrar o módulo da aceleração total",
+      "Calcular a aceleração em coordenadas cilíndricas em um instante específico a partir das funções r(t), teta(t) e z(t)",
+      "Reduzir a aceleração em coordenadas cilíndricas aos casos limites de movimento circular e puramente radial"
     ]
   }
 ]

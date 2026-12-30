@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parameter-free versus parametrically definable subsets",
-    "section": "Parameter-free versus parametrically definable subsets",
+    "label": "Subconjuntos definíveis sem parâmetros versus com parâmetros",
+    "section": "Subconjuntos definíveis sem parâmetros versus parametricamente definíveis",
     "subgoals": [
-      "Distinguish parameter-free definable sets from parametrically definable sets over a given parameter subset A",
-      "Verify Boolean algebra and projection closure of the family of definable subsets Def(M, A)",
-      "Compute the size of definable subsets in concrete modular, graph or ordered structures"
+      "Distinguir conjuntos definíveis sem parâmetros de conjuntos definíveis com parâmetros sobre um dado subconjunto de parâmetros A",
+      "Verificar a álgebra de Boole e o fechamento por projeção da família de subconjuntos definíveis Def(M, A)",
+      "Calcular o tamanho de subconjuntos definíveis em estruturas modulares, de grafos ou ordenadas concretas"
     ]
   },
   {
-    "label": "Automorphism invariance test for undefinability",
-    "section": "Automorphism invariance test for undefinability",
+    "label": "Teste de invariância por automorfismo para não definibilidade",
+    "section": "Teste de invariância por automorfismo para não definibilidade",
     "subgoals": [
-      "Exhibit an automorphism fixing A pointwise that moves a tuple out of X to prove X is not A-definable",
-      "Distinguish definable closure dcl(A) from algebraic closure acl(A) using finite orbits",
-      "Explain why trivial automorphism groups on infinite structures do not make all subsets definable"
+      "Exibir um automorfismo que fixa A ponto a ponto e move uma tupla para fora de X para provar que X não é A-definível",
+      "Distinguir o fecho definível dcl(A) do fecho algébrico acl(A) usando órbitas finitas",
+      "Explicar por que grupos de automorfismos triviais em estruturas infinitas não tornam todos os subconjuntos definíveis"
     ]
   },
   {
-    "label": "Definable sets on finite models and orbit algebras",
-    "section": "Definable sets on finite models and orbit algebras",
+    "label": "Conjuntos definíveis em modelos finitos e álgebras de órbitas",
+    "section": "Conjuntos definíveis em modelos finitos e álgebras de órbitas",
     "subgoals": [
-      "Count orbits of Aut(M) on M^n for finite cycles, complete graphs or disjoint unions",
-      "Compute the exact count 2^r of parameter-free definable n-ary relations from the orbit count r",
-      "Contrast the 2^r parameter-free definable sets with the 2^(d^n) parametrically definable sets on a finite domain"
+      "Contar órbitas de Aut(M) em M^n para ciclos finitos, grafos completos ou uniões disjuntas",
+      "Calcular a contagem exata 2^r de relações n-árias definíveis sem parâmetros a partir da contagem de órbitas r",
+      "Contrastar os 2^r conjuntos definíveis sem parâmetros com os 2^(d^n) conjuntos definíveis com parâmetros em um domínio finito"
     ]
   }
 ]

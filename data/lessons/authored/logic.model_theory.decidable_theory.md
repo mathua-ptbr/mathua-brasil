@@ -1,49 +1,49 @@
-# Decidable and complete theories
+# Teorias decidíveis e completas
 
-A central dream of twentieth-century logic—Hilbert's *Entscheidungsproblem*—was to build an algorithm deciding whether any given mathematical statement follows from a list of axioms. While Church and Turing proved first-order validity undecidable in general, many rich mathematical theories are **decidable**: an algorithm halts on every sentence $\sigma$ and correctly reports whether $T \models \sigma$. Completeness and recursive axiomatizability interact remarkably here: whenever a theory is both recursively enumerable and complete, completeness alone turns semi-decidability of proofs into a total decision procedure.
+Um sonho central da lógica do século XX — o *Entscheidungsproblem* de Hilbert — era construir um algoritmo que decidisse se qualquer afirmação matemática dada decorre de uma lista de axiomas. Embora Church e Turing tenham provado que a validade de primeira ordem é indecidível em geral, muitas teorias matemáticas ricas são **decidíveis**: um algoritmo para em toda sentença $\sigma$ e informa corretamente se $T \models \sigma$. A completude e a axiomatizabilidade recursiva interagem de modo notável aqui: sempre que uma teoria é simultaneamente recursivamente enumerável e completa, a completude por si só transforma a semidecidibilidade das provas em um procedimento de decisão total.
 
-## Completeness, recursive axiomatizability and decidability
+## Completude, axiomatizabilidade recursiva e decidibilidade
 
-Let $T$ be a consistent first-order theory in a computable signature $\mathcal{L}$.
-- $T$ is **complete** if for every $\mathcal{L}$-sentence $\sigma$, either $T \models \sigma$ or $T \models \neg\sigma$.
-- $T$ is **recursively (computably) axiomatizable** if there exists a computable set of sentences $\Sigma$ having the same consequences as $T$ (equivalently, the set of theorems $\mathrm{Cn}(T) = \{\sigma : T \vdash \sigma\}$ is recursively enumerable).
-- $T$ is **decidable** if $\mathrm{Cn}(T)$ is a computable (recursive) set of sentences: a halting algorithm decides membership $\sigma \in \mathrm{Cn}(T)$.
+Seja $T$ uma teoria de primeira ordem consistente em uma assinatura computável $\mathcal{L}$.
+- $T$ é **completa** se, para toda $\mathcal{L}$-sentença $\sigma$, ou $T \models \sigma$ ou $T \models \neg\sigma$.
+- $T$ é **recursivamente (computavelmente) axiomatizável** se existe um conjunto computável de sentenças $\Sigma$ com as mesmas consequências que $T$ (equivalentemente, o conjunto de teoremas $\mathrm{Cn}(T) = \{\sigma : T \vdash \sigma\}$ é recursivamente enumerável).
+- $T$ é **decidível** se $\mathrm{Cn}(T)$ é um conjunto computável (recursivo) de sentenças: um algoritmo que para decide a pertinência $\sigma \in \mathrm{Cn}(T)$.
 
-## Complete recursively axiomatizable theories are decidable
+## Teorias completas recursivamente axiomatizáveis são decidíveis
 
-Godel's Completeness Theorem implies that for any recursively axiomatizable theory $T$, the theorem set $\mathrm{Cn}(T)$ is recursively enumerable: one systematically enumerates all finite derivations from $\Sigma$ and outputs their conclusions. If $T$ is also **complete**, then for every sentence $\sigma$, *either* $\sigma$ *or* $\neg\sigma$ eventually appears in that enumeration! Running the proof enumerator until the first occurrence of $\sigma$ or $\neg\sigma$ is guaranteed to halt, yielding a decision algorithm. Combining this with the Los-Vaught test immediately proves decidability of DLO, $\mathrm{ACF}_p$ and $\mathrm{ACF}_0$.
+O Teorema da Completude de Gödel implica que, para qualquer teoria recursivamente axiomatizável $T$, o conjunto de teoremas $\mathrm{Cn}(T)$ é recursivamente enumerável: enumeram-se sistematicamente todas as derivações finitas a partir de $\Sigma$ e produzem-se suas conclusões. Se $T$ é também **completa**, então, para toda sentença $\sigma$, *ou* $\sigma$ *ou* $\neg\sigma$ acaba aparecendo nessa enumeração! Executar o enumerador de provas até a primeira ocorrência de $\sigma$ ou $\neg\sigma$ tem parada garantida, o que fornece um algoritmo de decisão. Combinar isso com o teste de Łoś-Vaught prova imediatamente a decidibilidade de DLO, $\mathrm{ACF}_p$ e $\mathrm{ACF}_0$.
 
-## Effective quantifier elimination and finite completion counts
+## Eliminação efetiva de quantificadores e contagens finitas de completamentos
 
-Even without completeness, **effective quantifier elimination** decides a theory $T$ whenever atomic sentences are decidable: compute the quantifier-free equivalent $\psi$ of a sentence $\sigma$ and evaluate $\psi$ directly. For example, Presburger arithmetic $\mathrm{Th}(\mathbb{Z}, 0, 1, +, <)$ and Tarski's real closed fields $\mathrm{RCF}$ are decidable via effective QE. When a theory $T$ is *incomplete* with $k$ independent axiom choices (yielding $2^k$ consistent complete extensions), adding a finite number of deciding sentences can pass from an incomplete theory to each of its complete decidable completions.
+Mesmo sem completude, a **eliminação efetiva de quantificadores** decide uma teoria $T$ sempre que as sentenças atômicas são decidíveis: calcula-se o equivalente livre de quantificadores $\psi$ de uma sentença $\sigma$ e avalia-se $\psi$ diretamente. Por exemplo, a aritmética de Presburger $\mathrm{Th}(\mathbb{Z}, 0, 1, +, <)$ e os corpos reais fechados de Tarski $\mathrm{RCF}$ são decidíveis via QE efetiva. Quando uma teoria $T$ é *incompleta* com $k$ escolhas independentes de axiomas (produzindo $2^k$ extensões completas consistentes), acrescentar um número finito de sentenças decisoras pode levar de uma teoria incompleta a cada um de seus completamentos completos decidíveis.
 
-## Definition
+## Definição
 
-Let $T$ be a theory in a computable first-order language $\mathcal{L}$ (fixed under a standard Godel numbering of formulas).
-1. $T$ is **recursively axiomatizable** iff there exists a computable set $\Sigma \subseteq \mathrm{Sent}(\mathcal{L})$ such that $\mathrm{Cn}(T) = \mathrm{Cn}(\Sigma)$.
-2. $T$ is **decidable** iff $\mathrm{Cn}(T)$ is a computable set; otherwise $T$ is **undecidable**.
-3. $T$ is **essentially undecidable** iff every consistent extension $T' \supseteq T$ in the same language is undecidable.
+Seja $T$ uma teoria em uma linguagem de primeira ordem computável $\mathcal{L}$ (fixada sob uma numeração de Gödel padrão das fórmulas).
+1. $T$ é **recursivamente axiomatizável** se, e somente se, existe um conjunto computável $\Sigma \subseteq \mathrm{Sent}(\mathcal{L})$ tal que $\mathrm{Cn}(T) = \mathrm{Cn}(\Sigma)$.
+2. $T$ é **decidível** se, e somente se, $\mathrm{Cn}(T)$ é um conjunto computável; caso contrário, $T$ é **indecidível**.
+3. $T$ é **essencialmente indecidível** se, e somente se, toda extensão consistente $T' \supseteq T$ na mesma linguagem é indecidível.
 
-## Theorem
+## Teorema
 
-**Decidability of Complete Recursively Axiomatizable Theories.** If a consistent first-order theory $T$ in a computable language is both recursively axiomatizable and complete, then $T$ is decidable.
+**Decidibilidade das teorias completas recursivamente axiomatizáveis.** Se uma teoria de primeira ordem consistente $T$ em uma linguagem computável é simultaneamente recursivamente axiomatizável e completa, então $T$ é decidível.
 
-## Proof
+## Demonstração
 
-Let $\Sigma$ be a computable axiom set with $\mathrm{Cn}(\Sigma) = \mathrm{Cn}(T)$. Since $\mathcal{L}$ is computable and the rules of first-order deduction are mechanically checkable, the predicate $\mathrm{Proof}_\Sigma(d, \varphi)$ ("$d$ encodes a valid first-order derivation of $\varphi$ from premises in $\Sigma$") is computable. Given any input $\mathcal{L}$-sentence $\sigma$, run the following algorithm: search through integers $d = 0, 1, 2, \dots$ in order; if $\mathrm{Proof}_\Sigma(d, \sigma)$ holds, halt and output YES; if $\mathrm{Proof}_\Sigma(d, \neg\sigma)$ holds, halt and output NO. Because $T$ is complete, either $T \models \sigma$ or $T \models \neg\sigma$. By Godel's Completeness Theorem, either $\Sigma \vdash \sigma$ or $\Sigma \vdash \neg\sigma$, so some $d \in \mathbb{N}$ witnesses one of the two predicates and the search always terminates. Because $T$ is consistent, $\sigma$ and $\neg\sigma$ cannot both be provable, so the output is uniquely YES iff $\sigma \in \mathrm{Cn}(T)$. Hence $\mathrm{Cn}(T)$ is computable.
+Seja $\Sigma$ um conjunto de axiomas computável com $\mathrm{Cn}(\Sigma) = \mathrm{Cn}(T)$. Como $\mathcal{L}$ é computável e as regras de dedução de primeira ordem são mecanicamente verificáveis, o predicado $\mathrm{Proof}_\Sigma(d, \varphi)$ ("$d$ codifica uma derivação válida de primeira ordem de $\varphi$ a partir de premissas em $\Sigma$") é computável. Dada qualquer $\mathcal{L}$-sentença de entrada $\sigma$, execute o seguinte algoritmo: percorra os inteiros $d = 0, 1, 2, \dots$ em ordem; se $\mathrm{Proof}_\Sigma(d, \sigma)$ vale, pare e produza SIM; se $\mathrm{Proof}_\Sigma(d, \neg\sigma)$ vale, pare e produza NÃO. Como $T$ é completa, ou $T \models \sigma$ ou $T \models \neg\sigma$. Pelo Teorema da Completude de Gödel, ou $\Sigma \vdash \sigma$ ou $\Sigma \vdash \neg\sigma$, de modo que algum $d \in \mathbb{N}$ testemunha um dos dois predicados e a busca sempre termina. Como $T$ é consistente, $\sigma$ e $\neg\sigma$ não podem ser ambas demonstráveis, então a saída é unicamente SIM se, e somente se, $\sigma \in \mathrm{Cn}(T)$. Logo, $\mathrm{Cn}(T)$ é computável.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the theory $\mathrm{ACF}$ of all algebraically closed fields (with characteristic unspecified) versus $\mathrm{ACF}_p$ (characteristic $p$ fixed). Each $\mathrm{ACF}_p$ ($p = 0$ or prime) is recursively axiomatizable (field axioms, monic polynomial roots and characteristic axioms) and $\aleph_1$-categorical with no finite models, hence complete by Los-Vaught and therefore **decidable**! What about $\mathrm{ACF}$ itself? It is incomplete (the sentence $1 + 1 = 0$ is independent), yet it is still decidable: by Lefschetz's transfer principle, a sentence holds in $\mathrm{ACF}_0$ iff it holds in $\mathrm{ACF}_p$ for all sufficiently large primes $p$, and checking $\mathrm{ACF}_0$ plus the finitely many excluded primes decides $\mathrm{ACF}$. On a finite theory with $k = 4$ mutually independent sentences $\alpha_1, \dots, \alpha_4$, specifying a truth value for each yields $2^4 = 16$ distinct complete extensions.
+Considere a teoria $\mathrm{ACF}$ de todos os corpos algebricamente fechados (com característica não especificada) em contraste com $\mathrm{ACF}_p$ (característica $p$ fixada). Cada $\mathrm{ACF}_p$ ($p = 0$ ou primo) é recursivamente axiomatizável (axiomas de corpo, raízes de polinômios mônicos e axiomas de característica) e $\aleph_1$-categórica sem modelos finitos, logo completa pelo teste de Łoś-Vaught e, portanto, **decidível**! E quanto ao próprio $\mathrm{ACF}$? Ele é incompleto (a sentença $1 + 1 = 0$ é independente), mas ainda assim é decidível: pelo princípio de transferência de Lefschetz, uma sentença vale em $\mathrm{ACF}_0$ se, e somente se, vale em $\mathrm{ACF}_p$ para todos os primos $p$ suficientemente grandes, e verificar $\mathrm{ACF}_0$ mais os finitos primos excluídos decide $\mathrm{ACF}$. Em uma teoria finita com $k = 4$ sentenças mutuamente independentes $\alpha_1, \dots, \alpha_4$, especificar um valor de verdade para cada uma produz $2^4 = 16$ extensões completas distintas.
 
-## Counterexample
+## Contraexemplo
 
-Completeness *without* recursive axiomatizability does not imply decidability. True arithmetic $T = \mathrm{Th}(\mathbb{N}, 0, S, +, \cdot)$ is trivially **complete** (every arithmetic sentence is either true or false in the standard model $\mathbb{N}$). Yet by Tarski's Undefinability Theorem (and Godel's First Incompleteness Theorem), $\mathrm{Th}(\mathbb{N})$ is not even recursively enumerable, let alone decidable. Dropping completeness also breaks the theorem: Robinson arithmetic $Q$ and Peano arithmetic $\mathrm{PA}$ are recursively axiomatizable (indeed $Q$ is finitely axiomatized), yet both are undecidable.
+Completude *sem* axiomatizabilidade recursiva não implica decidibilidade. A aritmética verdadeira $T = \mathrm{Th}(\mathbb{N}, 0, S, +, \cdot)$ é trivialmente **completa** (toda sentença aritmética é verdadeira ou falsa no modelo padrão $\mathbb{N}$). No entanto, pelo Teorema da Indefinibilidade de Tarski (e pelo Primeiro Teorema da Incompletude de Gödel), $\mathrm{Th}(\mathbb{N})$ não é sequer recursivamente enumerável, muito menos decidível. Abandonar a completude também quebra o teorema: a aritmética de Robinson $Q$ e a aritmética de Peano $\mathrm{PA}$ são recursivamente axiomatizáveis (de fato, $Q$ é finitamente axiomatizada), mas ambas são indecidíveis.
 
-### Common mistake
+### Erro comum
 
-Students often claim that "every decidable theory must be complete." That is false: the theory of all algebraically closed fields $\mathrm{ACF}$ and the theory of Boolean algebras are both *incomplete* yet *decidable* (for instance via effective quantifier elimination or finite invariants). Completeness plus recursive axiomatizability is a sufficient condition for decidability, not a necessary one.
+Estudantes frequentemente afirmam que "toda teoria decidível deve ser completa". Isso é falso: a teoria de todos os corpos algebricamente fechados $\mathrm{ACF}$ e a teoria das álgebras booleanas são ambas *incompletas* e, ainda assim, *decidíveis* (por exemplo, via eliminação efetiva de quantificadores ou invariantes finitos). Completude mais axiomatizabilidade recursiva é uma condição suficiente para a decidibilidade, não necessária.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Godel completeness theorem and Decidable and undecidable languages.
+Esta aula se baseia no teorema da completude de Gödel e em Linguagens decidíveis e indecidíveis.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Open sets",
-    "section": "Open sets",
+    "label": "Conjuntos abertos",
+    "section": "Conjuntos abertos",
     "subgoals": [
-      "Give every point a ball inside the set",
-      "Recognise a ball as open",
-      "Close under arbitrary unions and finite intersections"
+      "Dar a cada ponto uma bola contida no conjunto",
+      "Reconhecer uma bola como aberta",
+      "Fechar sob uniões arbitrárias e interseções finitas"
     ]
   },
   {
-    "label": "Closed sets",
-    "section": "Closed sets",
+    "label": "Conjuntos fechados",
+    "section": "Conjuntos fechados",
     "subgoals": [
-      "Complement an open set",
-      "Equalise closed with containing limit points",
-      "Dualise the union and intersection laws"
+      "Complementar um conjunto aberto",
+      "Igualar fechado a conter seus pontos de acumulação",
+      "Dualizar as leis de união e interseção"
     ]
   },
   {
-    "label": "Relative and absolute",
-    "section": "Relative and absolute",
+    "label": "Relativo e absoluto",
+    "section": "Relativo e absoluto",
     "subgoals": [
-      "Restrict the metric to a subset",
-      "Intersect the ambient open sets",
-      "Read openness relative to the subspace"
+      "Restringir a métrica a um subconjunto",
+      "Interseccionar os abertos do espaço ambiente",
+      "Ler a abertura em relação ao subespaço"
     ]
   }
 ]

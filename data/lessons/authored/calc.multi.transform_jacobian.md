@@ -1,19 +1,19 @@
-# The Jacobian of a linear change of variables
+# O jacobiano de uma mudança de variáveis linear
 
-## The determinant
+## O determinante
 
-A linear change of variables \(x = au + bv\), \(y = cu + dv\) has a constant matrix of partials, and its determinant
+Uma mudança de variáveis linear \(x = au + bv\), \(y = cu + dv\) tem uma matriz de derivadas parciais constante, e seu determinante
 
 \[\frac{\partial(x,y)}{\partial(u,v)} = ad - bc\]
 
-is the factor by which the transformation multiplies every area. For \(x = 2u + 3v\), \(y = u + 4v\) the determinant is \(8 - 3 = 5\).
+é o fator pelo qual a transformação multiplica cada área. Para \(x = 2u + 3v\), \(y = u + 4v\), o determinante é \(8 - 3 = 5\).
 
-## Area scaling
+## Escala de área
 
-A unit square in the \((u,v)\) plane maps to a parallelogram whose area is the absolute value of the determinant. That is why an integral changes by exactly this factor: \(dx\,dy = \left|ad - bc\right| du\,dv\).
+Um quadrado unitário no plano \((u,v)\) é levado a um paralelogramo cuja área é o valor absoluto do determinante. É por isso que uma integral muda exatamente por esse fator: \(dx\,dy = \left|ad - bc\right| du\,dv\).
 
-A determinant of zero collapses the plane onto a line, and the change of variables is then not invertible, which is the algebraic statement that a whole dimension of information has been lost.
+Um determinante nulo colapsa o plano sobre uma reta, e a mudança de variáveis deixa de ser invertível, o que é a afirmação algébrica de que toda uma dimensão de informação foi perdida.
 
-## Composition
+## Composição
 
-Composing two changes of variables multiplies their Jacobians, because the matrices multiply and the determinant is multiplicative. That property is what lets a change be broken into two simpler ones, which is how polar coordinates are often applied after a translation.
+Compor duas mudanças de variáveis multiplica seus jacobianos, porque as matrizes se multiplicam e o determinante é multiplicativo. Essa propriedade é o que permite decompor uma mudança em duas mais simples, que é como as coordenadas polares costumam ser aplicadas após uma translação.

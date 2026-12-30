@@ -1,26 +1,25 @@
-# Classification of surfaces
+# Classificação das superfícies
 
-## Orientable Surfaces
+## Superfícies orientáveis
 
-A closed orientable surface is determined up to homeomorphism by its genus. The sphere has genus zero, the torus has genus one, and the connected sum of g tori has genus g. The Euler characteristic is 2 minus 2g.
+Uma superfície fechada orientável é determinada, a menos de homeomorfismo, pelo seu gênero. A esfera tem gênero zero, o toro tem gênero um, e a soma conexa de g toros tem gênero g. A característica de Euler é 2 menos 2g.
 
-The genus counts handles. Adding a handle lowers the Euler characteristic by two. The sphere has characteristic two, the torus zero, and the genus-two surface minus two. This arithmetic is the quickest way to identify a surface from a triangulation.
+O gênero conta as alças. Acrescentar uma alça diminui a característica de Euler em duas unidades. A esfera tem característica dois, o toro zero, e a superfície de gênero dois menos dois. Essa aritmética é a maneira mais rápida de identificar uma superfície a partir de uma triangulação.
 
-Orientability is automatic for these surfaces. Every closed orientable surface embeds in three-dimensional space, and the inside and outside can be distinguished globally. That is why the genus alone is a complete invariant.
+A orientabilidade é automática para essas superfícies. Toda superfície fechada orientável se imerge no espaço tridimensional, e o interior e o exterior podem ser distinguidos globalmente. É por isso que o gênero sozinho é um invariante completo.
 
-## Nonorientable Surfaces
+## Superfícies não orientáveis
 
-A closed nonorientable surface is determined by its nonorientable genus, the number of crosscaps. The projective plane has one crosscap, the Klein bottle has two, and the connected sum of k projective planes has k. The Euler characteristic is 2 minus k.
+Uma superfície fechada não orientável é determinada pelo seu gênero não orientável, o número de crosscaps. O plano projetivo tem um crosscap, a garrafa de Klein tem dois, e a soma conexa de k planos projetivos tem k. A característica de Euler é 2 menos k.
 
-The Möbius band is the basic nonorientable surface with boundary. Gluing a disk to its boundary gives the projective plane. Gluing two Möbius bands along their boundaries gives the Klein bottle.
+A faixa de Möbius é a superfície não orientável básica com bordo. Colar um disco ao seu bordo dá o plano projetivo. Colar duas faixas de Möbius ao longo de seus bordos dá a garrafa de Klein.
 
-Nonorientable surfaces cannot be embedded in three-dimensional space without self-intersection. They can be immersed, and the standard pictures of the projective plane and the Klein bottle show the necessary crossings.
+As superfícies não orientáveis não podem ser imersas no espaço tridimensional sem autointerseção. Elas podem ser imersas, e as figuras padrão do plano projetivo e da garrafa de Klein mostram os cruzamentos necessários.
 
-## The Classification Theorem
+## O teorema de classificação
 
-Every closed connected surface is homeomorphic either to a sphere with g handles or to a sphere with k crosscaps. The two families are disjoint because orientability is a homeomorphism invariant. This is the classification theorem for surfaces.
+Toda superfície fechada e conexa é homeomorfa ou a uma esfera com g alças ou a uma esfera com k crosscaps. As duas famílias são disjuntas porque a orientabilidade é um invariante de homeomorfismo. Este é o teorema de classificação das superfícies.
 
-The theorem is proved by cutting the surface into polygons and simplifying the polygon word. The normal form of the word contains either commutators, which give handles, or squares, which give crosscaps.
+O teorema é provado cortando a superfície em polígonos e simplificando a palavra do polígono. A forma normal da palavra contém ou comutadores, que dão alças, ou quadrados, que dão crosscaps.
 
-The theorem is a model for classification results in higher dimensions. It is also a warning: in dimension four and above no such simple classification exists, because finitely presented groups can be realised as fundamental groups of closed four-manifolds.
-
+O teorema é um modelo para resultados de classificação em dimensões superiores. É também um alerta: em dimensão quatro e acima não existe classificação tão simples, porque grupos finitamente apresentáveis podem ser realizados como grupos fundamentais de variedades fechadas de dimensão quatro.

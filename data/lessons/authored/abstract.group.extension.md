@@ -1,19 +1,19 @@
-# Group extensions
+# Extensões de grupos
 
-Group extensions studies a group extension describes how a normal subgroup and its quotient fit together. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Extensões de grupos estuda como uma extensão de grupo descreve o modo como um subgrupo normal e seu quociente se encaixam. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Order of an extension
+## Ordem de uma extensão
 
-Order of an extension starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A ordem de uma extensão parte dos objetos que a definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## The quotient
+## O quociente
 
-The quotient carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O quociente realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The splitting condition
+## A condição de cisão
 
-The splitting condition interprets the result and checks it against the definition. Compare with a second example and state what the answer means in group extensions.
+A condição de cisão interpreta o resultado e o confronta com a definição. Compare com um segundo exemplo e diga o que a resposta significa em extensões de grupos.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

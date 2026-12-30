@@ -1,21 +1,21 @@
-# Quadratic convergence
+# Convergência quadrática
 
-An iteration converges quadratically when the error at the next step is proportional to the square of the current error. The number of correct digits doubles each step.
+Uma iteração converge quadraticamente quando o erro no passo seguinte é proporcional ao quadrado do erro atual. O número de dígitos corretos dobra a cada passo.
 
-## The definition
+## A definição
 
-\(e_{k+1}\le Ce_k^{2}\) near the limit. The constant \(C\) depends on the second derivative and on the conditioning of the Jacobian.
+\(e_{k+1}\le Ce_k^{2}\) próximo do limite. A constante \(C\) depende da segunda derivada e do condicionamento do jacobiano.
 
-## Digit count
+## Contagem de dígitos
 
-If the error starts at \(10^{-1}\) and \(C\) is about one, the sequence is \(10^{-1},10^{-2},10^{-4},10^{-8}\), so six steps reach machine precision.
+Se o erro começa em \(10^{-1}\) e \(C\) é aproximadamente um, a sequência é \(10^{-1},10^{-2},10^{-4},10^{-8}\), de modo que seis passos atingem a precisão de máquina.
 
-## Failure modes
+## Modos de falha
 
-A multiple root drops the order to linear. An inaccurate Jacobian also destroys the quadratic term and leaves superlinear convergence at best.
+Uma raiz múltipla reduz a ordem para linear. Um jacobiano impreciso também destrói o termo quadrático e deixa, no melhor caso, convergência superlinear.
 
-To check your understanding, write the error bound, double the digits and recognise a multiple root.
+Para verificar sua compreensão, escreva a cota de erro, dobre os dígitos e reconheça uma raiz múltipla.
 
-Doubling digits per step is the signature of a correct Newton iteration.
+Dobrar os dígitos a cada passo é a assinatura de uma iteração de Newton correta.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Turning a root into a fixed point",
-    "section": "Turning a root into a fixed point",
+    "label": "Transformar uma raiz em ponto fixo",
+    "section": "Transformando uma raiz em um ponto fixo",
     "subgoals": [
-      "Rearrange the equation to x equals g of x",
-      "Iterate from a starting guess",
-      "Recognise the fixed point as the limit"
+      "Reorganizar a equação na forma x igual a g de x",
+      "Iterar a partir de um palpite inicial",
+      "Reconhecer o ponto fixo como o limite"
     ]
   },
   {
-    "label": "Worked: a geometric iteration",
-    "section": "Worked: a geometric iteration",
+    "label": "Resolvido: uma iteração geométrica",
+    "section": "Resolvido: uma iteração geométrica",
     "subgoals": [
-      "Substitute the previous iterate",
-      "Compute two or three steps",
-      "Watch the distance to the limit shrink"
+      "Substituir a iterada anterior",
+      "Calcular dois ou três passos",
+      "Observar a distância ao limite diminuir"
     ]
   },
   {
-    "label": "The contraction condition",
-    "section": "The contraction condition",
+    "label": "A condição de contração",
+    "section": "A condição de contração",
     "subgoals": [
-      "Measure the slope near the fixed point",
-      "Predict convergence when it is below one",
-      "Choose a rearrangement with a small slope"
+      "Medir a inclinação perto do ponto fixo",
+      "Prever convergência quando ela é menor que um",
+      "Escolher uma reorganização com inclinação pequena"
     ]
   }
 ]

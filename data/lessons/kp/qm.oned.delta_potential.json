@@ -1,29 +1,29 @@
 [
   {
-    "label": "Derivative discontinuity across a delta spike",
-    "section": "Derivative discontinuity across a delta spike",
+    "label": "Descontinuidade da derivada em um pico delta",
+    "section": "Descontinuidade da derivada através de um pico delta",
     "subgoals": [
-      "Compute the first-derivative jump psi'(0+) - psi'(0-) = (2 m lambda / hbar^2) psi(0) at a delta potential",
-      "Check SI and eV-nm units of delta-potential strength alpha (energy times length)",
-      "Relate delta strength alpha to the narrow-deep finite well limit alpha = V_0 * w"
+      "Calcular o salto da primeira derivada psi'(0+) - psi'(0-) = (2 m lambda / hbar^2) psi(0) em um potencial delta",
+      "Verificar as unidades SI e eV-nm da intensidade do potencial delta alpha (energia vezes comprimento)",
+      "Relacionar a intensidade delta alpha ao limite de poço finito estreito e profundo alpha = V_0 * w"
     ]
   },
   {
-    "label": "Unique bound state of the attractive delta well",
-    "section": "Unique bound state of the attractive delta well",
+    "label": "Estado ligado único do poço delta atrativo",
+    "section": "Estado ligado único do poço delta atrativo",
     "subgoals": [
-      "Calculate bound-state decay constant kappa = m alpha / hbar^2 and binding energy E_b = -m alpha^2 / (2 hbar^2)",
-      "Compute interval detection probabilities P(|x| <= a) = 1 - exp(-2 kappa a) from psi(x) = sqrt(kappa) exp(-kappa|x|)",
-      "Evaluate expectation value <x^2> = 1/(2 kappa^2) and uncertainty product sigma_x * sigma_p = hbar / sqrt(2)"
+      "Calcular a constante de decaimento do estado ligado kappa = m alpha / hbar^2 e a energia de ligação E_b = -m alpha^2 / (2 hbar^2)",
+      "Calcular as probabilidades de detecção em um intervalo P(|x| <= a) = 1 - exp(-2 kappa a) a partir de psi(x) = sqrt(kappa) exp(-kappa|x|)",
+      "Calcular o valor esperado <x^2> = 1/(2 kappa^2) e o produto de incertezas sigma_x * sigma_p = hbar / sqrt(2)"
     ]
   },
   {
-    "label": "Scattering reflection and transmission",
-    "section": "Scattering reflection and transmission",
+    "label": "Reflexão e transmissão no espalhamento",
+    "section": "Reflexão e transmissão no espalhamento",
     "subgoals": [
-      "Compute transmission T = E / (E + |E_b|) and reflection R = |E_b| / (E + |E_b|) for delta wells and barriers",
-      "Find the incident energy E where transmission reaches a specified fraction such as T = 1/2",
-      "Verify that attractive (-alpha) and repulsive (+alpha) delta potentials yield identical T and R"
+      "Calcular a transmissão T = E / (E + |E_b|) e a reflexão R = |E_b| / (E + |E_b|) para poços e barreiras delta",
+      "Encontrar a energia incidente E em que a transmissão atinge uma fração especificada, como T = 1/2",
+      "Verificar que potenciais delta atrativos (-alpha) e repulsivos (+alpha) produzem T e R idênticos"
     ]
   }
 ]

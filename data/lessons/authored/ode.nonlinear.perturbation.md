@@ -1,17 +1,17 @@
-# Perturbation methods
+# Métodos de perturbação
 
-Perturbation methods expand a solution in a small parameter. The leading term solves a simpler problem and later terms correct it.
+Os métodos de perturbação expandem uma solução em um parâmetro pequeno. O termo dominante resolve um problema mais simples e os termos seguintes o corrigem.
 
-## Find the leading term
+## Encontre o termo dominante
 
-Set the small parameter to zero and solve the reduced problem. This gives the zeroth-order approximation. It is the base around which the correction is built.
+Iguale o parâmetro pequeno a zero e resolva o problema reduzido. Isso fornece a aproximação de ordem zero. É a base em torno da qual a correção é construída.
 
-## Compute the first correction
+## Calcule a primeira correção
 
-Substitute the expansion into the equation and collect the first power of the parameter. Solve the resulting linear problem for the first correction. The correction is often a polynomial or a simple exponential.
+Substitua a expansão na equação e agrupe a primeira potência do parâmetro. Resolva o problema linear resultante para a primeira correção. A correção costuma ser um polinômio ou uma exponencial simples.
 
-## Check the validity range
+## Verifique o intervalo de validade
 
-The expansion is useful only while the correction is smaller than the leading term. A secular term that grows without bound signals a breakdown. Rescaling the variable can extend the range.
+A expansão é útil apenas enquanto a correção for menor que o termo dominante. Um termo secular que cresce sem limite sinaliza uma quebra da validade. Reescalar a variável pode estender o intervalo.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

@@ -1,68 +1,68 @@
-## Symmetries of a regular polygon
+## Simetrias de um polígono regular
 
-A regular polygon has congruent sides and congruent interior angles. Fix an integer $n \geq 3$ and let $P_n$ be the regular $n$-gon whose vertices lie on the unit circle:
+Um polígono regular tem lados congruentes e ângulos internos congruentes. Fixe um inteiro $n \geq 3$ e seja $P_n$ o $n$-gono regular cujos vértices estão sobre a circunferência unitária:
 
 $$v_k = \left( \cos\frac{2\pi k}{n}, \ \sin\frac{2\pi k}{n} \right) \qquad k = 0, 1, \ldots, n - 1$$
 
-A symmetry of $P_n$ is an isometry of the plane that maps $P_n$ onto itself, where an isometry is a bijection preserving distances. The composite of two symmetries is a symmetry, composition of maps is associative, the identity map is a symmetry, and the inverse of a symmetry is again a symmetry. The symmetries of $P_n$ are therefore a group under composition, the dihedral group of the $n$-gon, written $D_n.$
+Uma simetria de $P_n$ é uma isometria do plano que leva $P_n$ em si mesmo, onde uma isometria é uma bijeção que preserva distâncias. A composta de duas simetrias é uma simetria, a composição de aplicações é associativa, a aplicação identidade é uma simetria e a inversa de uma simetria é novamente uma simetria. As simetrias de $P_n$ formam, portanto, um grupo sob composição, o grupo diedral do $n$-gono, escrito $D_n.$
 
-Every symmetry fixes the centre of the polygon. A vertex is a point of $P_n$ that is not interior to any segment contained in $P_n,$ and an isometry preserves this property, so a symmetry permutes the $n$ vertices. Every Euclidean isometry is affine and therefore preserves arithmetic means. The centre is the arithmetic mean of the vertices, so a symmetry fixes the origin. An affine map that fixes the origin is linear.
+Toda simetria fixa o centro do polígono. Um vértice é um ponto de $P_n$ que não é interior a nenhum segmento contido em $P_n,$ e uma isometria preserva essa propriedade, de modo que uma simetria permuta os $n$ vértices. Toda isometria euclidiana é afim e, portanto, preserva médias aritméticas. O centro é a média aritmética dos vértices, logo uma simetria fixa a origem. Uma aplicação afim que fixa a origem é linear.
 
-The group has at most $2n$ elements. The vectors $v_0$ and $v_1$ are linearly independent, because the angle between them satisfies $0 < 2\pi/n < \pi$ for $n \geq 3,$ so they are a basis of the plane and a linear map is determined by their images. A symmetry preserves the distance between vertices, so the image of the adjacent pair $v_0, v_1$ is again an adjacent pair. The image of $v_0$ has $n$ possible values, and once it is fixed the image of $v_1$ has two, one for each vertex adjacent to it.
+O grupo tem no máximo $2n$ elementos. Os vetores $v_0$ e $v_1$ são linearmente independentes, pois o ângulo entre eles satisfaz $0 < 2\pi/n < \pi$ para $n \geq 3,$ de modo que formam uma base do plano e uma aplicação linear fica determinada por suas imagens. Uma simetria preserva a distância entre vértices, logo a imagem do par adjacente $v_0, v_1$ é novamente um par adjacente. A imagem de $v_0$ tem $n$ valores possíveis e, uma vez fixada, a imagem de $v_1$ tem dois, um para cada vértice adjacente a ela.
 
-All $2n$ possibilities occur. Let $r$ be the rotation about the origin through the angle $2\pi/n$ and let $s$ be the reflection in the $x$-axis. The rotation $r^k$ sends $v_j$ to $v_{j+k},$ with indices read modulo $n,$ and $s$ sends $v_j$ to $v_{-j},$ so both maps are symmetries. The $n$ rotations $e, r, \ldots, r^{n-1}$ are distinct, and so are the $n$ maps $s, rs, \ldots, r^{n-1}s.$ Rotations preserve orientation while the maps in the second list reverse it, so the two lists share no element:
+Todas as $2n$ possibilidades ocorrem. Seja $r$ a rotação em torno da origem pelo ângulo $2\pi/n$ e seja $s$ a reflexão no eixo $x.$ A rotação $r^k$ envia $v_j$ em $v_{j+k},$ com os índices lidos módulo $n,$ e $s$ envia $v_j$ em $v_{-j},$ de modo que ambas as aplicações são simetrias. As $n$ rotações $e, r, \ldots, r^{n-1}$ são distintas, e também o são as $n$ aplicações $s, rs, \ldots, r^{n-1}s.$ As rotações preservam a orientação, enquanto as aplicações da segunda lista a invertem, logo as duas listas não têm elemento em comum:
 
 $$D_n = \{\ e, r, \ldots, r^{n-1}, s, rs, \ldots, r^{n-1}s \ \} \qquad |D_n| = 2n$$
 
-> The subscript convention is not uniform. Here $D_n$ is the symmetry group of the $n$-gon, a group of order $2n,$ so the subscript counts the sides of the polygon, just as the subscript of $S_n$ counts the permuted symbols. Several texts write $D_{2n}$ for the same group, with the subscript equal to the order.
+> A convenção de índice não é uniforme. Aqui $D_n$ é o grupo de simetrias do $n$-gono, um grupo de ordem $2n,$ de modo que o índice conta os lados do polígono, assim como o índice de $S_n$ conta os símbolos permutados. Vários textos escrevem $D_{2n}$ para o mesmo grupo, com o índice igual à ordem.
 
-## Generators and defining relations
+## Geradores e relações definidoras
 
-Identify the point $(x, y)$ with the complex number $x + iy,$ and write $\zeta = e^{2\pi i/n}$ in exponential form for the primitive $n$-th root of unity. Multiplication by $\zeta$ is the rotation through $2\pi/n,$ and conjugation is the reflection in the real axis:
+Identifique o ponto $(x, y)$ com o número complexo $x + iy,$ e escreva $\zeta = e^{2\pi i/n}$ na forma exponencial para a raiz $n$-ésima primitiva da unidade. A multiplicação por $\zeta$ é a rotação por $2\pi/n,$ e a conjugação é a reflexão no eixo real:
 
 $$r(z) = \zeta z \qquad s(z) = \overline{z}$$
 
-The vertices are the powers $\zeta^k,$ and each generator permutes them. Two relations are immediate. Since $\zeta^n = 1,$ we have $r^n = e,$ and conjugating twice returns $z,$ so $s^2 = e.$ The third relation involves both generators:
+Os vértices são as potências $\zeta^k,$ e cada gerador os permuta. Duas relações são imediatas. Como $\zeta^n = 1,$ temos $r^n = e,$ e conjugar duas vezes devolve $z,$ logo $s^2 = e.$ A terceira relação envolve ambos os geradores:
 
 $$s(r(s(z))) = \overline{\zeta\overline{z}} = \overline{\zeta}z = \zeta^{-1}z$$
 
-Hence $srs = r^{-1},$ and since $s = s^{-1}$ this can be written $sr = r^{-1}s.$ Moving a rotation across a reflection inverts it. Repeated use of the relation gives $sr^k = r^{-k}s$ for every integer $k.$
+Portanto $srs = r^{-1},$ e como $s = s^{-1}$ isso pode ser escrito $sr = r^{-1}s.$ Mover uma rotação através de uma reflexão a inverte. O uso repetido da relação dá $sr^k = r^{-k}s$ para todo inteiro $k.$
 
-The relation reduces every product to the normal form $r^a s^i$ with $0 \leq a < n$ and $i \in \{\ 0, 1 \ \}.$ For two elements in this form:
+A relação reduz todo produto à forma normal $r^a s^i$ com $0 \leq a < n$ e $i \in \{\ 0, 1 \ \}.$ Para dois elementos nessa forma:
 
 $$(r^a s^i)(r^b s^j) = r^{a + (-1)^i b}s^{i+j}$$
 
-The exponent of $r$ is read modulo $n$ and the exponent of $s$ modulo 2. The $2n$ expressions $r^a s^i$ are pairwise distinct and are precisely the elements of $D_n,$ so this rule computes every product in the group. Taking $i = j = 0$ recovers multiplication in the rotation subgroup, and taking $i = j = 1$ shows that the product of two reflections is a rotation.
+O expoente de $r$ é lido módulo $n$ e o expoente de $s$ módulo 2. As $2n$ expressões $r^a s^i$ são duas a duas distintas e são precisamente os elementos de $D_n,$ de modo que essa regra calcula todo produto no grupo. Tomando $i = j = 0$ recupera-se a multiplicação no subgrupo das rotações, e tomando $i = j = 1$ mostra-se que o produto de duas reflexões é uma rotação.
 
-Each of the $n$ elements $r^ks$ has order 2, since:
+Cada um dos $n$ elementos $r^ks$ tem ordem 2, pois:
 
 $$(r^ks)(r^ks) = r^k(sr^k)s = r^kr^{-k}ss = e$$
 
-A group generated by two elements subject to $r^n = s^2 = e$ and $srs = r^{-1}$ has at most $2n$ elements, by the normal form above, and $D_n$ has exactly $2n.$ These relations are therefore a presentation:
+Um grupo gerado por dois elementos sujeitos a $r^n = s^2 = e$ e $srs = r^{-1}$ tem no máximo $2n$ elementos, pela forma normal acima, e $D_n$ tem exatamente $2n.$ Essas relações são, portanto, uma apresentação:
 
 $$D_n = \langle\ r, s \mid r^n = s^2 = e, \ srs = r^{-1}\ \rangle$$
 
-For $n = 6,$ the Cayley graph for the generating set $\{\ r, s \ \}$ has one vertex for each element of $D_6.$ A solid arrow from $g$ to $gr$ records right multiplication by $r,$ while a dashed edge joins $g$ to $gs.$
+Para $n = 6,$ o grafo de Cayley para o conjunto gerador $\{\ r, s \ \}$ tem um vértice para cada elemento de $D_6.$ Uma seta sólida de $g$ a $gr$ registra a multiplicação à direita por $r,$ enquanto uma aresta tracejada liga $g$ a $gs.$
 
 ![](/diagrams/algebrica/dihedral-groups-1.svg)
 
-The outer cycle contains the rotations $e, r, \ldots, r^5,$ while the inner cycle contains the reflections $s, rs, \ldots, r^5s.$ The solid arrows run in opposite directions on the two cycles because $(r^ks)r = r^{k-1}s.$ Each dashed edge joins $r^k$ to $r^ks,$ and traversing it twice returns to the initial vertex, as $s^2 = e.$
+O ciclo externo contém as rotações $e, r, \ldots, r^5,$ enquanto o ciclo interno contém as reflexões $s, rs, \ldots, r^5s.$ As setas sólidas correm em sentidos opostos nos dois ciclos porque $(r^ks)r = r^{k-1}s.$ Cada aresta tracejada liga $r^k$ a $r^ks,$ e percorrê-la duas vezes retorna ao vértice inicial, pois $s^2 = e.$
 
 - - -
 
-A second presentation uses two reflections. Put $t = rs,$ which is a reflection, and compute $st = s(rs) = (sr)s = r^{-1}ss = r^{-1}.$ The subgroup $\langle s, t \rangle$ contains $r^{-1},$ hence contains $r$ and all of $D_n.$ In terms of these generators the relations read:
+Uma segunda apresentação usa duas reflexões. Ponha $t = rs,$ que é uma reflexão, e calcule $st = s(rs) = (sr)s = r^{-1}ss = r^{-1}.$ O subgrupo $\langle s, t \rangle$ contém $r^{-1},$ logo contém $r$ e todo o $D_n.$ Em termos desses geradores as relações ficam:
 
 $$s^2 = t^2 = (st)^n = e$$
 
-Thus $D_n$ is generated by two elements of order 2 whose product has order $n.$ This is the Coxeter presentation of rank 2, with two reflections as generators. Geometrically, the axes of $s$ and $t$ meet at the angle $\pi/n,$ and the composite of two reflections is the rotation through twice the angle between their axes.
+Assim $D_n$ é gerado por dois elementos de ordem 2 cujo produto tem ordem $n.$ Esta é a apresentação de Coxeter de posto 2, com duas reflexões como geradores. Geometricamente, os eixos de $s$ e $t$ se encontram no ângulo $\pi/n,$ e a composta de duas reflexões é a rotação pelo dobro do ângulo entre seus eixos.
 
-## Matrix realisation
+## Realização matricial
 
-Symmetries of the polygon are linear maps, so each has a matrix in the standard basis. With $\theta = 2\pi/n,$ the generators correspond to:
+As simetrias do polígono são aplicações lineares, logo cada uma tem uma matriz na base padrão. Com $\theta = 2\pi/n,$ os geradores correspondem a:
 
 $$R = \begin{pmatrix} \cos\theta & -\sin\theta \\[6pt] \sin\theta & \cos\theta \end{pmatrix} \qquad J = \begin{pmatrix} 1 & 0 \\[6pt] 0 & -1 \end{pmatrix}$$
 
-The addition formulas for sine and cosine show that $R^k$ is the rotation through $k\theta.$ Hence $R^n = I,$ while $J^2 = I$ follows directly from the matrix. For the third relation, compute the product in two steps:
+As fórmulas de adição para seno e cosseno mostram que $R^k$ é a rotação por $k\theta.$ Logo $R^n = I,$ enquanto $J^2 = I$ segue diretamente da matriz. Para a terceira relação, calcule o produto em duas etapas:
 
 $$
 \begin{align}
@@ -72,102 +72,102 @@ JRJ &= \begin{pmatrix} \cos\theta & \sin\theta \\[6pt] -\sin\theta & \cos\theta 
 \end{align}
 $$
 
-The matrices $R^kJ^l$ with $0 \leq k \leq n-1$ and $0 \leq l \leq 1$ form a group of order $2n$ that satisfies the defining relations of $D_n.$ Hence this matrix group is isomorphic to $D_n.$ Both $R$ and $J$ are orthogonal, so it is a subgroup of the orthogonal group $\mathrm{O}(2),$ the group of real $2 \times 2$ matrices $A$ with $A^{\mathrm{T}}A = I.$
+As matrizes $R^kJ^l$ com $0 \leq k \leq n-1$ e $0 \leq l \leq 1$ formam um grupo de ordem $2n$ que satisfaz as relações definidoras de $D_n.$ Logo esse grupo de matrizes é isomorfo a $D_n.$ Tanto $R$ quanto $J$ são ortogonais, de modo que é um subgrupo do grupo ortogonal $\mathrm{O}(2),$ o grupo das matrizes reais $2 \times 2$ $A$ com $A^{\mathrm{T}}A = I.$
 
-The determinant separates the two kinds of element. A rotation has determinant 1 and a reflection has determinant $-1,$ as $\det R = \cos^2\theta + \sin^2\theta = 1$ and $\det J = -1.$ Restricted to $D_n,$ the determinant is a homomorphism onto the multiplicative group $\{\ 1, -1 \ \},$ and its kernel is the set of rotations:
+O determinante separa os dois tipos de elemento. Uma rotação tem determinante 1 e uma reflexão tem determinante $-1,$ pois $\det R = \cos^2\theta + \sin^2\theta = 1$ e $\det J = -1.$ Restrito a $D_n,$ o determinante é um homomorfismo sobre o grupo multiplicativo $\{\ 1, -1 \ \},$ e seu núcleo é o conjunto das rotações:
 
 $$\langle r \rangle = \{\ e, r, \ldots, r^{n-1} \ \} \cong \mathbb{Z}/n\mathbb{Z}$$
 
-The rotation subgroup is cyclic of order $n$ and has index 2, so it is a normal subgroup, and the reflections form its single nontrivial coset. In the symmetric group, the sign homomorphism similarly has an index-2 kernel, the alternating group.
+O subgrupo das rotações é cíclico de ordem $n$ e tem índice 2, logo é um subgrupo normal, e as reflexões formam sua única classe lateral não trivial. No grupo simétrico, o homomorfismo de sinal tem, de modo análogo, um núcleo de índice 2, o grupo alternado.
 
-The matrix of a reflection has trace 0 and determinant $-1,$ so its characteristic polynomial is $\lambda^2 - 1$ and its eigenvalues are 1 and $-1.$ The eigenspace for 1 is the axis of the reflection, and the eigenspace for $-1$ is the line perpendicular to it.
+A matriz de uma reflexão tem traço 0 e determinante $-1,$ logo seu polinômio característico é $\lambda^2 - 1$ e seus autovalores são 1 e $-1.$ O autoespaço para 1 é o eixo da reflexão, e o autoespaço para $-1$ é a reta perpendicular a ele.
 
-> The two subgroups $\langle r \rangle$ and $\langle s \rangle$ intersect in the identity, their orders multiply to $2n,$ and the first is normal. The group is therefore an internal semidirect product of $\langle r \rangle$ by $\langle s \rangle,$ written $D_n \cong \mathbb{Z}/n\mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z},$ where the nonidentity element of the second factor acts on the first by inversion.
+> Os dois subgrupos $\langle r \rangle$ e $\langle s \rangle$ se intersectam na identidade, suas ordens se multiplicam para dar $2n,$ e o primeiro é normal. O grupo é, portanto, um produto semidireto interno de $\langle r \rangle$ por $\langle s \rangle,$ escrito $D_n \cong \mathbb{Z}/n\mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z},$ onde o elemento não identidade do segundo fator age sobre o primeiro por inversão.
 
-## The axes of the reflections
+## Os eixos das reflexões
 
-Each reflection in $D_n$ has a line of fixed points through the centre, and the complex form of the map gives the angle of that line. The reflection in the line through the origin making the angle $\varphi$ with the $x$-axis is the map $z \mapsto e^{2i\varphi}\overline{z}.$ To check this, note that $e^{i\varphi}$ is fixed, since $e^{2i\varphi}\overline{e^{i\varphi}} = e^{i\varphi},$ while the perpendicular direction $ie^{i\varphi}$ is sent to its opposite, since $e^{2i\varphi}\overline{ie^{i\varphi}} = -ie^{i\varphi}.$ A map fixing one direction and reversing the perpendicular one is the reflection in the fixed line.
+Cada reflexão em $D_n$ tem uma reta de pontos fixos passando pelo centro, e a forma complexa da aplicação fornece o ângulo dessa reta. A reflexão na reta que passa pela origem e faz o ângulo $\varphi$ com o eixo $x$ é a aplicação $z \mapsto e^{2i\varphi}\overline{z}.$ Para verificar isso, note que $e^{i\varphi}$ é fixo, pois $e^{2i\varphi}\overline{e^{i\varphi}} = e^{i\varphi},$ enquanto a direção perpendicular $ie^{i\varphi}$ é enviada em sua oposta, pois $e^{2i\varphi}\overline{ie^{i\varphi}} = -ie^{i\varphi}.$ Uma aplicação que fixa uma direção e inverte a perpendicular é a reflexão na reta fixa.
 
-For the reflection $r^ks,$ the complex formula is $r^ks(z) = \zeta^k\overline{z} = e^{2\pi ik/n}\overline{z},$ so its axis makes the angle:
+Para a reflexão $r^ks,$ a fórmula complexa é $r^ks(z) = \zeta^k\overline{z} = e^{2\pi ik/n}\overline{z},$ logo seu eixo faz o ângulo:
 
 $$\varphi_k = \frac{\pi k}{n} \qquad k = 0, 1, \ldots, n-1$$
 
-A line is determined by its angle modulo $\pi,$ and the $n$ values $\varphi_k$ are distinct modulo $\pi,$ so the $n$ reflections have $n$ distinct axes. The vertex $v_j$ lies in the direction $2\pi j/n,$ and the midpoint of the edge joining $v_j$ to $v_{j+1}$ lies in the direction $\pi(2j+1)/n,$ halfway between the two vertices. The ray of direction $\varphi_k = \pi k/n$ points at a vertex when $k$ is even and at an edge midpoint when $k$ is odd. Each axis has two opposite rays, of directions $\varphi_k$ and $\varphi_{k+n},$ and the parity of $n$ decides what they meet:
+Uma reta fica determinada por seu ângulo módulo $\pi,$ e os $n$ valores $\varphi_k$ são distintos módulo $\pi,$ de modo que as $n$ reflexões têm $n$ eixos distintos. O vértice $v_j$ está na direção $2\pi j/n,$ e o ponto médio da aresta que liga $v_j$ a $v_{j+1}$ está na direção $\pi(2j+1)/n,$ a meio caminho entre os dois vértices. O raio de direção $\varphi_k = \pi k/n$ aponta para um vértice quando $k$ é par e para o ponto médio de uma aresta quando $k$ é ímpar. Cada eixo tem dois raios opostos, de direções $\varphi_k$ e $\varphi_{k+n},$ e a paridade de $n$ decide o que eles encontram:
 
-+ For odd $n,$ the integers $k$ and $k+n$ have opposite parities. Every axis meets a vertex on one side and the midpoint of the opposite edge on the other, which gives $n$ axes of a single kind.
-+ For even $n$ and even $k,$ both rays point at vertices, and the axis joins the opposite vertices $v_{k/2}$ and $v_{k/2 + n/2}.$
-+ For even $n$ and odd $k,$ both rays point at edge midpoints, and the axis joins the midpoints of two opposite edges.
++ Para $n$ ímpar, os inteiros $k$ e $k+n$ têm paridades opostas. Todo eixo encontra um vértice de um lado e o ponto médio da aresta oposta do outro, o que dá $n$ eixos de um único tipo.
++ Para $n$ par e $k$ par, ambos os raios apontam para vértices, e o eixo liga os vértices opostos $v_{k/2}$ e $v_{k/2 + n/2}.$
++ Para $n$ par e $k$ ímpar, ambos os raios apontam para pontos médios de arestas, e o eixo liga os pontos médios de duas arestas opostas.
 
-For even $n$ the axes split into two families of $n/2$ each, one through pairs of opposite vertices and one through pairs of opposite edge midpoints, while for odd $n$ they form a single family. The equilateral triangle has three axes of that single kind, and the square has two diagonals together with two axes through opposite edges. This parity distinction also determines the conjugacy classes of the reflections.
+Para $n$ par os eixos se dividem em duas famílias de $n/2$ cada, uma passando por pares de vértices opostos e outra por pares de pontos médios de arestas opostas, enquanto para $n$ ímpar eles formam uma única família. O triângulo equilátero tem três eixos desse único tipo, e o quadrado tem duas diagonais juntamente com dois eixos passando por arestas opostas. Essa distinção de paridade também determina as classes de conjugação das reflexões.
 
-> Treating the polygon as a thin plate free to move in space replaces each reflection by a rotation. The rotation through $\pi$ about an axis lying in the plane of the plate sends $(x, y, z)$ to the reflection of $(x, y)$ in that axis with $z$ replaced by $-z,$ so on the plate itself it acts as the reflection while exchanging the two faces. The rotational symmetries of the plate consist of the $n$ rotations about the perpendicular axis and these $n$ half-turns about axes in the plane. Restriction to the plane is an isomorphism from this group onto $D_n.$
+> Tratar o polígono como uma placa fina livre para se mover no espaço substitui cada reflexão por uma rotação. A rotação por $\pi$ em torno de um eixo contido no plano da placa envia $(x, y, z)$ na reflexão de $(x, y)$ nesse eixo com $z$ trocado por $-z,$ de modo que, na própria placa, ela age como a reflexão enquanto troca as duas faces. As simetrias rotacionais da placa consistem nas $n$ rotações em torno do eixo perpendicular e nessas $n$ meias-voltas em torno de eixos no plano. A restrição ao plano é um isomorfismo desse grupo sobre $D_n.$
 
-## Element orders and the centre
+## Ordens dos elementos e o centro
 
-The rotation $r^k$ generates the same subgroup as $r^{\gcd(n,k)},$ so it has order $n/\gcd(n,k),$ and it generates the whole rotation subgroup exactly when $\gcd(n,k) = 1.$ Every reflection has order 2. The elements of order 2 are the $n$ reflections together with the half-turn $r^{n/2}$ when $n$ is even, so their number is $n$ for odd $n$ and $n+1$ for even $n.$
+A rotação $r^k$ gera o mesmo subgrupo que $r^{\gcd(n,k)},$ logo tem ordem $n/\gcd(n,k),$ e gera todo o subgrupo das rotações exatamente quando $\gcd(n,k) = 1.$ Toda reflexão tem ordem 2. Os elementos de ordem 2 são as $n$ reflexões juntamente com a meia-volta $r^{n/2}$ quando $n$ é par, de modo que seu número é $n$ para $n$ ímpar e $n+1$ para $n$ par.
 
-The centre contains at most one element besides the identity. A rotation $r^k$ commutes with $s$ only if $r^k = sr^ks^{-1} = r^{-k},$ which requires $r^{2k} = e,$ that is $n \mid 2k.$ For $0 \leq k < n$ this leaves $k = 0$ and, when $n$ is even, $k = n/2.$ A reflection $r^ks$ is never central for $n \geq 3,$ because conjugating it by $r$ gives:
+O centro contém no máximo um elemento além da identidade. Uma rotação $r^k$ comuta com $s$ somente se $r^k = sr^ks^{-1} = r^{-k},$ o que exige $r^{2k} = e,$ isto é, $n \mid 2k.$ Para $0 \leq k < n$ isso deixa $k = 0$ e, quando $n$ é par, $k = n/2.$ Uma reflexão $r^ks$ nunca é central para $n \geq 3,$ pois conjugá-la por $r$ dá:
 
 $$r(r^ks)r^{-1} = r^{k+1}(sr^{-1}) = r^{k+1}rs = r^{k+2}s$$
 
-and $r^{k+2}s \neq r^ks$ since $r^2 \neq e$ for $n \geq 3.$ Therefore:
+e $r^{k+2}s \neq r^ks$ já que $r^2 \neq e$ para $n \geq 3.$ Portanto:
 
-$$Z(D_n) = \begin{cases} \{\ e \ \} & n \ \text{odd} \\[6pt] \{\ e, r^{n/2} \ \} & n \ \text{even} \end{cases}$$
+$$Z(D_n) = \begin{cases} \{\ e \ \} & n \ \text{ímpar} \\[6pt] \{\ e, r^{n/2} \ \} & n \ \text{par} \end{cases}$$
 
-The centre is a proper subgroup in both cases, so $D_n$ is non-abelian for every $n \geq 3.$ For even $n$ the central half-turn $r^{n/2}$ is the map $z \mapsto -z,$ which sends every point of the polygon to the antipodal point.
+O centro é um subgrupo próprio em ambos os casos, logo $D_n$ é não abeliano para todo $n \geq 3.$ Para $n$ par a meia-volta central $r^{n/2}$ é a aplicação $z \mapsto -z,$ que envia todo ponto do polígono ao ponto antípoda.
 
 - - -
 
-The presentation makes sense for $n = 1$ and $n = 2.$ With $n = 1$ the rotation is trivial and $D_1 = \{\ e, s \ \} \cong \mathbb{Z}/2\mathbb{Z},$ the group of a figure with a single axis of symmetry. With $n = 2$ the relation $r^{-1} = r$ makes the group abelian, and $D_2 = \{\ e, r, s, rs \ \}$ has three elements of order 2. It is therefore the Klein four-group, realised by the symmetries of a rectangle with unequal sides: the identity, the half-turn about the centre, and the reflections in the two axes through the midpoints of opposite sides. These two degenerate cases are the only abelian dihedral groups.
+A apresentação faz sentido para $n = 1$ e $n = 2.$ Com $n = 1$ a rotação é trivial e $D_1 = \{\ e, s \ \} \cong \mathbb{Z}/2\mathbb{Z},$ o grupo de uma figura com um único eixo de simetria. Com $n = 2$ a relação $r^{-1} = r$ torna o grupo abeliano, e $D_2 = \{\ e, r, s, rs \ \}$ tem três elementos de ordem 2. É, portanto, o grupo de Klein, realizado pelas simetrias de um retângulo de lados desiguais: a identidade, a meia-volta em torno do centro e as reflexões nos dois eixos que passam pelos pontos médios de lados opostos. Esses dois casos degenerados são os únicos grupos diedrais abelianos.
 
-## Subgroups
+## Subgrupos
 
-Every subgroup of $D_n$ is either contained in the rotation subgroup or contains a reflection. If $H$ consists of rotations, then it is a subgroup of the cyclic group $\langle r \rangle$ of order $n.$ Subgroups of a cyclic group of order $n$ correspond to the divisors of $n,$ so $H = \langle r^d \rangle$ for exactly one divisor $d$ of $n,$ and this subgroup has order $n/d.$ The number of such subgroups is the number of divisors of $n,$ written $\tau(n).$
+Todo subgrupo de $D_n$ ou está contido no subgrupo das rotações ou contém uma reflexão. Se $H$ consiste em rotações, então é um subgrupo do grupo cíclico $\langle r \rangle$ de ordem $n.$ Os subgrupos de um grupo cíclico de ordem $n$ correspondem aos divisores de $n,$ logo $H = \langle r^d \rangle$ para exatamente um divisor $d$ de $n,$ e esse subgrupo tem ordem $n/d.$ O número de tais subgrupos é o número de divisores de $n,$ escrito $\tau(n).$
 
-Suppose instead that $H$ contains a reflection. The intersection $H \cap \langle r \rangle$ is a subgroup of $\langle r \rangle,$ hence equal to $\langle r^d \rangle$ for a divisor $d$ of $n.$ If $r^is$ and $r^js$ both belong to $H,$ then their product $r^is r^js = r^{i-j}$ lies in $H \cap \langle r \rangle,$ so $i \equiv j \pmod{d}.$ Conversely, multiplying $r^is$ by the elements of $\langle r^d \rangle$ produces every reflection whose exponent is congruent to $i$ modulo $d.$ Consequently:
+Suponha, em vez disso, que $H$ contenha uma reflexão. A interseção $H \cap \langle r \rangle$ é um subgrupo de $\langle r \rangle,$ logo igual a $\langle r^d \rangle$ para um divisor $d$ de $n.$ Se $r^is$ e $r^js$ pertencem ambos a $H,$ então seu produto $r^is r^js = r^{i-j}$ está em $H \cap \langle r \rangle,$ logo $i \equiv j \pmod{d}.$ Reciprocamente, multiplicar $r^is$ pelos elementos de $\langle r^d \rangle$ produz toda reflexão cujo expoente é congruente a $i$ módulo $d.$ Consequentemente:
 
 $$H = \langle r^d \rangle \cup \langle r^d \rangle r^is = \langle\ r^d, r^is\ \rangle$$
 
-The generators satisfy the dihedral relations with $n/d$ in place of $n,$ so $H$ has order $2n/d$ and is isomorphic to $D_{n/d}.$ For each divisor $d$ the exponent $i$ ranges over the $d$ residues modulo $d,$ so the count for this type is $\sigma(n),$ the sum of the divisors of $n.$ With the rotation subgroups, $D_n$ has $\tau(n) + \sigma(n)$ subgroups.
+Os geradores satisfazem as relações diedrais com $n/d$ no lugar de $n,$ logo $H$ tem ordem $2n/d$ e é isomorfo a $D_{n/d}.$ Para cada divisor $d$ o expoente $i$ percorre os $d$ resíduos módulo $d,$ de modo que a contagem para esse tipo é $\sigma(n),$ a soma dos divisores de $n.$ Juntamente com os subgrupos de rotações, $D_n$ tem $\tau(n) + \sigma(n)$ subgrupos.
 
-Every rotation subgroup $\langle r^d \rangle$ is normal, since conjugation by $r$ fixes each of its elements and conjugation by $s$ inverts them. For a subgroup containing reflections, conjugating $r^is$ by $r$ gives $r^{i+2}s,$ which lies in $\langle r^d, r^is \rangle$ only when $d$ divides 2. Thus $D_n$ itself and, for even $n,$ the two subgroups $\langle r^2, s \rangle$ and $\langle r^2, rs \rangle$ of index 2 are the only normal subgroups containing a reflection. For odd $n$ the normal subgroups are exactly the rotation subgroups and the whole group.
+Todo subgrupo de rotações $\langle r^d \rangle$ é normal, pois a conjugação por $r$ fixa cada um de seus elementos e a conjugação por $s$ os inverte. Para um subgrupo que contém reflexões, conjugar $r^is$ por $r$ dá $r^{i+2}s,$ que está em $\langle r^d, r^is \rangle$ somente quando $d$ divide 2. Assim, o próprio $D_n$ e, para $n$ par, os dois subgrupos $\langle r^2, s \rangle$ e $\langle r^2, rs \rangle$ de índice 2 são os únicos subgrupos normais que contêm uma reflexão. Para $n$ ímpar os subgrupos normais são exatamente os subgrupos de rotações e o grupo todo.
 
-Both types occur in the hexagon. Here $n = 6,$ with $\tau(6) = 4$ and $\sigma(6) = 12,$ so $D_6$ has 16 subgroups. The subgroup $\langle r^2, s \rangle$ has order 6 and is isomorphic to $D_3,$ the symmetry group of the equilateral triangle formed by alternate vertices of the hexagon. The subgroup $\langle r^3, s \rangle$ has order 4 and is isomorphic to $D_2,$ the symmetry group of a rectangle inscribed in the hexagon. For the square the count is $\tau(4) + \sigma(4) = 3 + 7 = 10.$
+Ambos os tipos ocorrem no hexágono. Aqui $n = 6,$ com $\tau(6) = 4$ e $\sigma(6) = 12,$ logo $D_6$ tem 16 subgrupos. O subgrupo $\langle r^2, s \rangle$ tem ordem 6 e é isomorfo a $D_3,$ o grupo de simetrias do triângulo equilátero formado pelos vértices alternados do hexágono. O subgrupo $\langle r^3, s \rangle$ tem ordem 4 e é isomorfo a $D_2,$ o grupo de simetrias de um retângulo inscrito no hexágono. Para o quadrado a contagem é $\tau(4) + \sigma(4) = 3 + 7 = 10.$
 
-## Conjugacy classes
+## Classes de conjugação
 
-The rotation subgroup is abelian, so conjugating a rotation by another rotation leaves it fixed, while conjugating it by a reflection inverts it:
+O subgrupo das rotações é abeliano, logo conjugar uma rotação por outra rotação a deixa fixa, enquanto conjugá-la por uma reflexão a inverte:
 
 $$(r^js)r^k(r^js)^{-1} = r^j(sr^ks)r^{-j} = r^jr^{-k}r^{-j} = r^{-k}$$
 
-The conjugacy class of $r^k$ is therefore $\{\ r^k, r^{-k} \ \},$ which has two elements unless $r^k = r^{-k}.$ The exceptions are $k = 0$ and, for even $n,$ $k = n/2,$ the two central elements.
+A classe de conjugação de $r^k$ é, portanto, $\{\ r^k, r^{-k} \ \},$ que tem dois elementos a menos que $r^k = r^{-k}.$ As exceções são $k = 0$ e, para $n$ par, $k = n/2,$ os dois elementos centrais.
 
-For reflections, conjugation by $r$ raises the exponent by 2, as computed above, and conjugation by $r^js$ replaces the exponent $k$ with $2j - k$:
+Para as reflexões, a conjugação por $r$ aumenta o expoente em 2, como calculado acima, e a conjugação por $r^js$ troca o expoente $k$ por $2j - k$:
 
 $$(r^js)(r^ks)(r^js)^{-1} = r^jsr^k(ss)r^{-j} = r^jsr^{k-j} = r^{2j-k}s$$
 
-When $n$ is odd, 2 generates the additive group of residues modulo $n,$ so repeated conjugation by $r$ reaches every exponent and all $n$ reflections are conjugate. When $n$ is even, both $k+2$ and $2j-k$ have the same parity as $k,$ so the reflections split into two classes of $n/2$ elements each. These two classes are the two geometric families found earlier, the reflections in axes through opposite vertices and the reflections in axes through opposite edge midpoints. No symmetry of the polygon carries one family to the other.
+Quando $n$ é ímpar, 2 gera o grupo aditivo dos resíduos módulo $n,$ logo a conjugação repetida por $r$ alcança todo expoente e todas as $n$ reflexões são conjugadas. Quando $n$ é par, tanto $k+2$ quanto $2j-k$ têm a mesma paridade que $k,$ de modo que as reflexões se dividem em duas classes de $n/2$ elementos cada. Essas duas classes são as duas famílias geométricas encontradas antes, as reflexões em eixos que passam por vértices opostos e as reflexões em eixos que passam pelos pontos médios de arestas opostas. Nenhuma simetria do polígono leva uma família na outra.
 
-The number of classes is $1 + (n-1)/2 + 1 = (n+3)/2$ for odd $n,$ where the three terms count the identity, the pairs of inverse rotations, and the reflections. For even $n$ it is $2 + (n/2 - 1) + 2 = n/2 + 3,$ where the terms count the two central elements, the pairs of inverse rotations, and the two classes of reflections. The triangle has 3 classes and the square has 5.
+O número de classes é $1 + (n-1)/2 + 1 = (n+3)/2$ para $n$ ímpar, onde os três termos contam a identidade, os pares de rotações inversas e as reflexões. Para $n$ par é $2 + (n/2 - 1) + 2 = n/2 + 3,$ onde os termos contam os dois elementos centrais, os pares de rotações inversas e as duas classes de reflexões. O triângulo tem 3 classes e o quadrado tem 5.
 
-## Dihedral groups inside the symmetric group
+## Grupos diedrais dentro do grupo simétrico
 
-Label the vertices of $P_n$ with $1, 2, \ldots, n$ in cyclic order. Each symmetry permutes the labels, and composing symmetries composes the corresponding permutations, so the labelling gives a homomorphism from $D_n$ to the symmetric group $S_n.$ The map is injective, because a symmetry fixing every vertex fixes two linearly independent vectors and is the identity linear map. The image is a subgroup of $S_n$ of order $2n$ generated by the $n$-cycle coming from $r$ and the involution coming from $s$:
+Rotule os vértices de $P_n$ com $1, 2, \ldots, n$ em ordem cíclica. Cada simetria permuta os rótulos, e compor simetrias compõe as permutações correspondentes, de modo que a rotulagem dá um homomorfismo de $D_n$ em $S_n.$ A aplicação é injetora, pois uma simetria que fixa todo vértice fixa dois vetores linearmente independentes e é a aplicação linear identidade. A imagem é um subgrupo de $S_n$ de ordem $2n$ gerado pelo $n$-ciclo proveniente de $r$ e pela involução proveniente de $s$:
 
 $$r \mapsto (1\ 2\ \cdots\ n) \qquad s \mapsto (2\ n)(3\ n-1) \cdots$$
 
-The second permutation fixes the label 1 and reverses the cyclic order of the others, which is the effect of the reflection in the axis through $v_0.$
+A segunda permutação fixa o rótulo 1 e inverte a ordem cíclica dos demais, que é o efeito da reflexão no eixo que passa por $v_0.$
 
-For $n = 3$ the image has order $6 = 3!,$ so it is all of $S_3$ and $D_3 \cong S_3.$ Every permutation of three vertices is realised by a symmetry of the equilateral triangle, with the two 3-cycles as the nontrivial rotations and the three transpositions as the reflections. For $n = 4$ the image has order 8 and index 3 in $S_4,$ generated by $(1\ 2\ 3\ 4)$ and $(2\ 4).$ Since 8 is the largest power of 2 dividing 24, this copy of $D_4$ is a Sylow 2-subgroup of $S_4.$ For $n \geq 4$ the factorial satisfies $2n < n!,$ so the embedding is proper and most permutations of the vertices do not preserve adjacency.
+Para $n = 3$ a imagem tem ordem $6 = 3!,$ logo é todo o $S_3$ e $D_3 \cong S_3.$ Toda permutação de três vértices é realizada por uma simetria do triângulo equilátero, com os dois 3-ciclos como as rotações não triviais e as três transposições como as reflexões. Para $n = 4$ a imagem tem ordem 8 e índice 3 em $S_4,$ gerada por $(1\ 2\ 3\ 4)$ e $(2\ 4).$ Como 8 é a maior potência de 2 que divide 24, essa cópia de $D_4$ é um 2-subgrupo de Sylow de $S_4.$ Para $n \geq 4$ o fatorial satisfaz $2n < n!,$ logo a imersão é própria e a maioria das permutações dos vértices não preserva a adjacência.
 
-> Cayley's theorem embeds a group of order $m$ into $S_m,$ which would place $D_n$ inside $S_{2n}.$ The action on the vertices embeds $D_n$ into $S_n$ instead. Other geometric sets give further homomorphisms. The action on the $n$ edges is again injective, because a symmetry fixing every edge fixes every edge midpoint, while for even $n$ the action on the $n/2$ diagonals through the centre has the half-turn $r^{n/2}$ in its kernel. The page on homomorphisms works out both actions for the square.
+> O teorema de Cayley imerge um grupo de ordem $m$ em $S_m,$ o que colocaria $D_n$ dentro de $S_{2n}.$ A ação sobre os vértices imerge $D_n$ em $S_n.$ Outros conjuntos geométricos fornecem mais homomorfismos. A ação sobre as $n$ arestas é novamente injetora, pois uma simetria que fixa toda aresta fixa todo ponto médio de aresta, enquanto para $n$ par a ação sobre as $n/2$ diagonais que passam pelo centro tem a meia-volta $r^{n/2}$ em seu núcleo. A página sobre homomorfismos desenvolve ambas as ações para o quadrado.
 
-## The disk and the finite symmetry groups of the plane
+## O disco e os grupos finitos de simetria do plano
 
-The closed disk of radius 1 has the same two families of symmetries, with a rotation for every angle. Every rotation $r_t$ about the centre through an angle $t$ is a symmetry, and $r_tr_u = r_{t+u},$ so the rotations are a subgroup isomorphic to the additive group of real numbers modulo $2\pi.$ Every reflection in a line through the centre is also a symmetry. In complex notation the two families are $r_t(z) = e^{it}z$ and $z \mapsto e^{2i\varphi}\overline{z}.$ For $s(z) = \overline{z},$ direct calculation gives $sr_ts = r_{-t}.$ The symmetry group of the disk is the union of the rotation subgroup and its coset, which is the orthogonal group $\mathrm{O}(2),$ with the rotation subgroup $\mathrm{SO}(2)$ normal of index 2.
+O disco fechado de raio 1 tem as mesmas duas famílias de simetrias, com uma rotação para cada ângulo. Toda rotação $r_t$ em torno do centro por um ângulo $t$ é uma simetria, e $r_tr_u = r_{t+u},$ logo as rotações formam um subgrupo isomorfo ao grupo aditivo dos números reais módulo $2\pi.$ Toda reflexão em uma reta que passa pelo centro também é uma simetria. Em notação complexa as duas famílias são $r_t(z) = e^{it}z$ e $z \mapsto e^{2i\varphi}\overline{z}.$ Para $s(z) = \overline{z},$ o cálculo direto dá $sr_ts = r_{-t}.$ O grupo de simetrias do disco é a união do subgrupo das rotações com sua classe lateral, que é o grupo ortogonal $\mathrm{O}(2),$ com o subgrupo das rotações $\mathrm{SO}(2)$ normal de índice 2.
 
-Each $D_n$ sits inside $\mathrm{O}(2)$ as the subgroup generated by $r_{2\pi/n}$ and $s.$ Conversely, every finite subgroup of $\mathrm{O}(2)$ is cyclic or dihedral. Let $G$ be such a subgroup and let $G_0 = G \cap \mathrm{SO}(2)$ be its rotations. Suppose first that $G_0$ is nontrivial and let $t$ be the smallest positive angle occurring in it. For any angle $u$ of $G_0,$ division with remainder gives $u = qt + v$ with $0 \leq v < t,$ and $r_v = r_ur_t^{-q}$ belongs to $G_0,$ which forces $v = 0$ by minimality of $t.$ Thus every angle of $G_0$ is a multiple of $t.$ Applying the same argument to $2\pi$ gives $2\pi = mt$ for a positive integer $m,$ so $t = 2\pi/m$ and $G_0$ is cyclic of order $m.$ The trivial case $G_0 = \{\ e \ \}$ is cyclic of order 1. If $G$ contains no reflection, then $G = G_0$ is cyclic. Otherwise the reflections of $G$ form a single coset of $G_0,$ which therefore has index 2, and $G$ is generated by $r_{2\pi/m}$ together with one reflection, hence isomorphic to $D_m.$
+Cada $D_n$ está dentro de $\mathrm{O}(2)$ como o subgrupo gerado por $r_{2\pi/n}$ e $s.$ Reciprocamente, todo subgrupo finito de $\mathrm{O}(2)$ é cíclico ou diedral. Seja $G$ um tal subgrupo e seja $G_0 = G \cap \mathrm{SO}(2)$ o seu subgrupo de rotações. Suponha primeiro que $G_0$ seja não trivial e seja $t$ o menor ângulo positivo que ocorre nele. Para qualquer ângulo $u$ de $G_0,$ a divisão com resto dá $u = qt + v$ com $0 \leq v < t,$ e $r_v = r_ur_t^{-q}$ pertence a $G_0,$ o que força $v = 0$ pela minimalidade de $t.$ Assim todo ângulo de $G_0$ é múltiplo de $t.$ Aplicando o mesmo argumento a $2\pi$ obtém-se $2\pi = mt$ para um inteiro positivo $m,$ logo $t = 2\pi/m$ e $G_0$ é cíclico de ordem $m.$ O caso trivial $G_0 = \{\ e \ \}$ é cíclico de ordem 1. Se $G$ não contém reflexão, então $G = G_0$ é cíclico. Caso contrário, as reflexões de $G$ formam uma única classe lateral de $G_0,$ que tem, portanto, índice 2, e $G$ é gerado por $r_{2\pi/m}$ juntamente com uma reflexão, logo é isomorfo a $D_m.$
 
-A figure whose symmetry group is cyclic of order $n$ has the $n$ rotations and no reflection, as happens for a pinwheel with $n$ identical blades all curved in the same sense. Its mirror image cannot be brought into coincidence with it by any rotation. If the rotations of a figure form a cyclic group of order $n$ and the figure has one reflection, composing that reflection with the rotations produces $n$ reflections, and its symmetry group is $D_n.$
+Uma figura cujo grupo de simetrias é cíclico de ordem $n$ tem as $n$ rotações e nenhuma reflexão, como acontece com um cata-vento de $n$ pás idênticas todas curvadas no mesmo sentido. Sua imagem no espelho não pode ser levada a coincidir com ela por nenhuma rotação. Se as rotações de uma figura formam um grupo cíclico de ordem $n$ e a figura tem uma reflexão, compor essa reflexão com as rotações produz $n$ reflexões, e seu grupo de simetrias é $D_n.$
 
-> The symmetry group of the disk contains every $D_n,$ but it is uncountable and is not itself called a dihedral group. The name infinite dihedral group, written $D_\infty,$ is reserved for the group presented by $s^2 = e$ and $srs = r^{-1}$ with $r$ of infinite order. It is realised by the isometries of the real line that map the set of integers onto itself, generated by the reflections $x \mapsto -x$ and $x \mapsto 1-x,$ whose composite is the translation $x \mapsto x+1.$
+> O grupo de simetrias do disco contém todo $D_n,$ mas é não enumerável e não é ele próprio chamado de grupo diedral. O nome grupo diedral infinito, escrito $D_\infty,$ é reservado ao grupo apresentado por $s^2 = e$ e $srs = r^{-1}$ com $r$ de ordem infinita. Ele é realizado pelas isometrias da reta real que levam o conjunto dos inteiros em si mesmo, geradas pelas reflexões $x \mapsto -x$ e $x \mapsto 1-x,$ cuja composta é a translação $x \mapsto x+1.$

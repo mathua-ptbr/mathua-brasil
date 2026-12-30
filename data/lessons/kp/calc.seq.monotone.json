@@ -1,67 +1,67 @@
 [
   {
-    "label": "Monotone shape",
+    "label": "Forma monótona",
     "section": "",
     "subgoals": [
-      "Check a_{n+1} >= a_n termwise",
-      "Test 1-1/n for increase",
-      "Flag n as unbounded increase"
+      "Verificar termo a termo se \\(a_{n+1} \\ge a_n\\)",
+      "Testar se \\(1-1/n\\) é crescente",
+      "Identificar \\(n\\) como crescimento ilimitado"
     ],
     "slice": {
-      "rule": "A sequence is monotone increasing when $a_{n+1} \\ge a_n$ for every $n$, and monotone decreasing when the inequality reverses. Check it termwise rather than by eye: compare consecutive terms.",
+      "rule": "Uma sequência é monótona crescente quando \\(a_{n+1} \\ge a_n\\) para todo \\(n\\), e monótona decrescente quando a desigualdade se inverte. Verifique termo a termo, e não a olho: compare termos consecutivos.",
       "examples": [
         {
-          "item": "$a_n = 1 - \\tfrac1n$",
-          "says": "$a_{n+1} - a_n = \\tfrac1{n(n+1)} > 0$ — increasing"
+          "item": "\\(a_n = 1 - \\tfrac1n\\)",
+          "says": "\\(a_{n+1} - a_n = \\tfrac1{n(n+1)} > 0\\) — crescente"
         },
         {
-          "item": "$a_n = (-1)^n$",
-          "says": "alternates — not monotone"
+          "item": "\\(a_n = (-1)^n\\)",
+          "says": "alterna — não é monótona"
         }
       ]
     }
   },
   {
-    "label": "Monotone convergence theorem",
+    "label": "Teorema da convergência monótona",
     "section": "",
     "subgoals": [
-      "Pair monotonicity with an upper bound",
-      "Conclude 1-1/n converges to 1",
-      "Reject n for missing an upper bound"
+      "Combinar monotonicidade com uma cota superior",
+      "Concluir que \\(1-1/n\\) converge para 1",
+      "Rejeitar \\(n\\) por não ter cota superior"
     ],
     "slice": {
-      "rule": "A sequence that is monotone and bounded above converges; its limit is the least upper bound of its terms. Both halves are needed. $1-\\tfrac1n$ is increasing but unbounded, so it has no limit; $\\left(1+\\tfrac1n\\right)^n$ is increasing and bounded by 3, so it converges.",
+      "rule": "Uma sequência monótona e limitada superiormente converge; seu limite é a menor cota superior de seus termos. As duas condições são necessárias. \\(1-\\tfrac1n\\) é crescente, mas ilimitada, então não tem limite; \\(\\left(1+\\tfrac1n\\right)^n\\) é crescente e limitada por 3, então converge.",
       "examples": [
         {
-          "item": "$1-\\tfrac1n$",
-          "says": "increasing, unbounded — does not converge"
+          "item": "\\(1-\\tfrac1n\\)",
+          "says": "crescente, ilimitada — não converge"
         },
         {
-          "item": "$\\left(1+\\tfrac1n\\right)^n$",
-          "says": "increasing, bounded by 3 — converges to $e$"
+          "item": "\\(\\left(1+\\tfrac1n\\right)^n\\)",
+          "says": "crescente, limitada por 3 — converge para \\(e\\)"
         }
       ],
-      "note": "Monotone alone is not enough, which is exactly what the first example shows."
+      "note": "Ser monótona sozinha não basta, e é exatamente isso que o primeiro exemplo mostra."
     }
   },
   {
-    "label": "Non-monotone convergence",
+    "label": "Convergência não monótona",
     "section": "",
     "subgoals": [
-      "Exhibit (-1)^n/n oscillating",
-      "Squeeze it to 0 anyway",
-      "File monotone as sufficient, not necessary"
+      "Exibir \\((-1)^n/n\\) oscilando",
+      "Aplicar o teorema do confronto para levá-la a 0",
+      "Registrar que a monotonicidade é suficiente, mas não necessária"
     ],
     "slice": {
-      "rule": "Monotonicity is sufficient for convergence, not necessary. $b_n = \\dfrac{(-1)^n}{n}$ oscillates wildly in sign, yet $|b_n| \\le 1$ and the squeeze theorem drives it to 0.",
+      "rule": "A monotonicidade é suficiente para a convergência, mas não necessária. \\(b_n = \\dfrac{(-1)^n}{n}\\) oscila em sinal, mas \\(|b_n| \\le 1\\) e o teorema do confronto a leva a 0.",
       "examples": [
         {
-          "item": "$b_n = \\dfrac{(-1)^n}{n}$",
-          "says": "oscillates, converges to $0$"
+          "item": "\\(b_n = \\dfrac{(-1)^n}{n}\\)",
+          "says": "oscila, converge para \\(0\\)"
         },
         {
-          "item": "$b_n = (-1)^n$",
-          "says": "oscillates, does not converge"
+          "item": "\\(b_n = (-1)^n\\)",
+          "says": "oscila, não converge"
         }
       ]
     }

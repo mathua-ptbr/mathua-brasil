@@ -1,51 +1,51 @@
-# Balanced collections and the Bondareva-Shapley theorem
+# Coleções balanceadas e o teorema de Bondareva-Shapley
 
-The Bondareva-Shapley theorem characterizes when a cooperative game has a nonempty core through balanced collections of coalitions. A balanced collection assigns nonnegative weights to coalitions so that every player is covered exactly once. The theorem connects core nonemptiness to a family of linear inequalities, making the core amenable to linear programming duality.
+O teorema de Bondareva-Shapley caracteriza quando um jogo cooperativo tem núcleo não vazio por meio de coleções balanceadas de coalizões. Uma coleção balanceada atribui pesos não negativos às coalizões de modo que cada jogador seja coberto exatamente uma vez. O teorema conecta a não vacuidade do núcleo a uma família de desigualdades lineares, tornando o núcleo tratável pela dualidade da programação linear.
 
-## Balanced collections and weighted sums
+## Coleções balanceadas e somas ponderadas
 
-A collection $\mathcal{B}$ of coalitions with weights $w_S\ge0$ is balanced if for every player $i$,
+Uma coleção $\mathcal{B}$ de coalizões com pesos $w_S\ge0$ é balanceada se, para cada jogador $i$,
 $$\sum_{S\ni i}w_S=1.$$
-The Bondareva-Shapley core condition requires $\sum_{S\in\mathcal{B}}w_Sv(S)\le v(N)$ for every balanced collection. For the collection assigning weight $1/2$ to each of the three pairs in a three-player game with pair value $p$, the weighted sum is
+A condição de núcleo de Bondareva-Shapley exige $\sum_{S\in\mathcal{B}}w_Sv(S)\le v(N)$ para toda coleção balanceada. Para a coleção que atribui peso $1/2$ a cada um dos três pares em um jogo de três jogadores com valor de par $p$, a soma ponderada é
 $$\tfrac12 p+\tfrac12 p+\tfrac12 p=\frac{3p}{2}.$$
-For example with $p=20$ the weighted sum is 30.
+Por exemplo, com $p=20$, a soma ponderada é 30.
 
-## Core surplus and the balanced inequality
+## Excedente do núcleo e a desigualdade balanceada
 
-For the three-pair balanced collection and grand value $V$, the Bondareva-Shapley inequality reads $3p/2\le V$. The surplus
+Para a coleção balanceada dos três pares e valor da grande coalizão $V$, a desigualdade de Bondareva-Shapley se escreve $3p/2\le V$. O excedente
 $$V-\frac{3p}{2}$$
-measures how much slack the grand coalition has above the balanced weighted sum. For example with $p=40$ and $V=80$, the weighted pair sum is 60, leaving surplus 20. A nonnegative surplus means this particular balanced inequality does not obstruct the existence of a core allocation.
+mede quanto de folga a grande coalizão tem acima da soma ponderada balanceada. Por exemplo, com $p=40$ e $V=80$, a soma ponderada dos pares é 60, deixando excedente 20. Um excedente não negativo significa que essa desigualdade balanceada em particular não obstrui a existência de uma alocação no núcleo.
 
-## Shortfall and minimum grand value
+## Déficit e valor mínimo da grande coalizão
 
-If the balanced inequality fails, the shortfall is
+Se a desigualdade balanceada falha, o déficit é
 $$\max\left(0,\ \frac{3p}{2}-V\right).$$
-This is the smallest increase in the grand-coalition value needed to make the three-pair balanced inequality hold. For example with $p=50$ and $V=60$, the weighted pair sum is $75>60$, so the shortfall is $75-60=15$; raising $V$ to 75 restores the inequality. When $V$ is already at least $3p/2$, the shortfall is zero.
+Este é o menor aumento no valor da grande coalizão necessário para que a desigualdade balanceada dos três pares valha. Por exemplo, com $p=50$ e $V=60$, a soma ponderada dos pares é $75>60$, então o déficit é $75-60=15$; elevar $V$ até 75 restaura a desigualdade. Quando $V$ já é pelo menos $3p/2$, o déficit é zero.
 
-## Definition
+## Definição
 
-A collection $\mathcal{B}\subseteq2^N\setminus\{\varnothing\}$ with weights $w_S\ge0$ for $S\in\mathcal{B}$ is balanced if $\sum_{S\ni i}w_S=1$ for every player $i\in N$. A game $v$ has a nonempty core if and only if for every balanced collection,
+Uma coleção $\mathcal{B}\subseteq2^N\setminus\{\varnothing\}$ com pesos $w_S\ge0$ para $S\in\mathcal{B}$ é balanceada se $\sum_{S\ni i}w_S=1$ para cada jogador $i\in N$. Um jogo $v$ tem núcleo não vazio se e somente se, para toda coleção balanceada,
 $$\sum_{S\in\mathcal{B}}w_Sv(S)\le v(N).$$
-This is the Bondareva-Shapley theorem, which follows from the minimax theorem or linear programming duality applied to the core constraints.
+Este é o teorema de Bondareva-Shapley, que decorre do teorema minimax ou da dualidade da programação linear aplicada às restrições do núcleo.
 
-## Derivation
+## Dedução
 
-The core requires $x(N)=v(N)$ and $x(S)\ge v(S)$ for all $S$. Multiply each coalition inequality by $w_S\ge0$ and sum. The left side becomes
+O núcleo exige $x(N)=v(N)$ e $x(S)\ge v(S)$ para todo $S$. Multiplique cada desigualdade de coalizão por $w_S\ge0$ e some. O lado esquerdo se torna
 $$\sum_{S}w_S x(S)=\sum_{i\in N}x_i\sum_{S\ni i}w_S=\sum_{i\in N}x_ix_i=x(N)=v(N)$$
-by balance, so necessity of $\sum_Sw_Sv(S)\le v(N)$ is immediate. Sufficiency follows from the dual of the linear program that minimizes $x(N)-v(N)$ subject to coalition constraints; a balanced collection with a violated inequality provides a dual certificate of infeasibility, while absence of any violation produces a feasible core allocation. For the three-pair collection, each player lies in two pairs of weight $1/2$, so balance holds and the weighted sum is $3p/2$.
+pelo balanceamento, de modo que a necessidade de $\sum_Sw_Sv(S)\le v(N)$ é imediata. A suficiência decorre do dual do problema de programação linear que minimiza $x(N)-v(N)$ sujeito às restrições de coalizão; uma coleção balanceada com uma desigualdade violada fornece um certificado dual de inviabilidade, enquanto a ausência de qualquer violação produz uma alocação viável no núcleo. Para a coleção dos três pares, cada jogador pertence a dois pares de peso $1/2$, então o balanceamento vale e a soma ponderada é $3p/2$.
 
-## Worked example
+## Exemplo resolvido
 
-In a symmetric three-player game, every pair has value $p=30$ and the grand coalition has value $V=50$. The balanced collection with weight $1/2$ on each pair has weighted sum $(3/2)(30)=45\le50$, so this inequality passes. A second balanced collection with weight 1 on the grand coalition gives $V\le V$, which always holds. Since $V=50\ge45$, the obvious balanced obstruction is absent and the core contains allocations such as the equal split $(50/3,50/3,50/3)$ provided other coalition values satisfy their constraints.
+Em um jogo simétrico de três jogadores, cada par tem valor $p=30$ e a grande coalizão tem valor $V=50$. A coleção balanceada com peso $1/2$ em cada par tem soma ponderada $(3/2)(30)=45\le50$, então essa desigualdade é satisfeita. Uma segunda coleção balanceada com peso 1 na grande coalizão dá $V\le V$, o que sempre vale. Como $V=50\ge45$, a obstrução balanceada óbvia está ausente e o núcleo contém alocações como a divisão igualitária $(50/3,50/3,50/3)$, desde que os demais valores de coalizão satisfaçam suas restrições.
 
-## Counterexample
+## Contraexemplo
 
-If $V=40$ with pair value $p=30$, the weighted sum is $45>40$ and the balanced inequality fails. Writing $x(N)=40$, if every pair required at least 30, summing all three pair inequalities would give $2x(N)=80\ge90$, a contradiction. Hence no core allocation exists. This witness shows how a balanced collection can certify core emptiness without enumerating all payoff vectors.
+Se $V=40$ com valor de par $p=30$, a soma ponderada é $45>40$ e a desigualdade balanceada falha. Escrevendo $x(N)=40$, se cada par exigisse pelo menos 30, somar as três desigualdades dos pares daria $2x(N)=80\ge90$, uma contradição. Logo, não existe alocação no núcleo. Essa testemunha mostra como uma coleção balanceada pode certificar a vacuidade do núcleo sem enumerar todos os vetores de pagamento.
 
-### Common mistake
+### Erro comum
 
-Students sometimes confuse balanced collection weights with a probability distribution over coalitions or require weights to sum to one across coalitions. Balance is a condition on each player's total weight, and for the three-pair collection the weights sum to $3/2$ even though every player's coverage is exactly one.
+Os estudantes às vezes confundem os pesos de uma coleção balanceada com uma distribuição de probabilidade sobre as coalizões, ou exigem que os pesos somem um ao longo das coalizões. O balanceamento é uma condição sobre o peso total de cada jogador, e para a coleção dos três pares os pesos somam $3/2$ mesmo que a cobertura de cada jogador seja exatamente um.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Imputations and the core of a coalitional game and Strong duality.
+Esta aula se apoia em Imputações e o núcleo de um jogo coalicional e Dualidade forte.

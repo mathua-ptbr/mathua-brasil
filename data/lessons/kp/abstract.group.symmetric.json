@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cycle notation compresses permutations",
-    "section": "Cycle notation",
+    "label": "A notação de ciclos compacta as permutações",
+    "section": "Notação de ciclos",
     "subgoals": [
-      "Follow one element until the cycle closes",
-      "Drop fixed points from the notation",
-      "Decompose rho into (1 3)(2 5)"
+      "Siga um elemento até o ciclo fechar",
+      "Omita os pontos fixos da notação",
+      "Decomponha rho em (1 3)(2 5)"
     ]
   },
   {
-    "label": "Order from cycle lengths",
-    "section": "Order of a permutation",
+    "label": "Ordem a partir dos comprimentos dos ciclos",
+    "section": "Ordem de uma permutação",
     "subgoals": [
-      "Read each cycle length",
-      "Take the least common multiple",
-      "Beat single-cycle lengths with mixed types"
+      "Leia o comprimento de cada ciclo",
+      "Tome o mínimo múltiplo comum",
+      "Supere comprimentos de ciclo único com tipos mistos"
     ]
   },
   {
-    "label": "Sign via transposition count",
-    "section": "Transpositions and the sign homomorphism",
+    "label": "Sinal pela contagem de transposições",
+    "section": "Transposições e o homomorfismo sinal",
     "subgoals": [
-      "Expand a k-cycle into k-1 transpositions",
-      "Take parity mod 2",
-      "Flip parity against cycle length"
+      "Expanda um k-ciclo em k-1 transposições",
+      "Tome a paridade módulo 2",
+      "Inverta a paridade em relação ao comprimento do ciclo"
     ]
   }
 ]

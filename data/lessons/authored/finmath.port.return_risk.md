@@ -1,35 +1,35 @@
-# Expected return, variance and covariance of portfolios
+# Retorno esperado, variância e covariância de carteiras
 
-A portfolio combines assets into a single random return. Its expected return is the weighted average of asset expected returns, while its variance depends on individual variances and on the covariances between assets. Covariance is the channel through which diversification reduces risk below a simple weighted average of volatilities.
+Uma carteira combina ativos em um único retorno aleatório. Seu retorno esperado é a média ponderada dos retornos esperados dos ativos, enquanto sua variância depende das variâncias individuais e das covariâncias entre os ativos. A covariância é o canal pelo qual a diversificação reduz o risco abaixo de uma simples média ponderada das volatilidades.
 
-## Portfolio return and risk: definition and assumptions
+## Retorno e risco da carteira: definição e hipóteses
 
-Let $n\ge 1$ assets have expected returns $\mu_i$ and weights $w_i$ satisfying $\sum_{i=1}^{n}w_i=1$. The portfolio return is $R_p=\sum_i w_i R_i$, so its expected return is
+Sejam $n\ge 1$ ativos com retornos esperados $\mu_i$ e pesos $w_i$ satisfazendo $\sum_{i=1}^{n}w_i=1$. O retorno da carteira é $R_p=\sum_i w_i R_i$, de modo que seu retorno esperado é
 $$E[R_p]=\sum_{i=1}^{n}w_i\mu_i.$$
-For two assets with standard deviations $\sigma_1,\sigma_2>0$ and correlation $\rho\in[-1,1]$, covariance is $\operatorname{Cov}(R_1,R_2)=\rho\sigma_1\sigma_2$ and portfolio variance is
+Para dois ativos com desvios padrão $\sigma_1,\sigma_2>0$ e correlação $\rho\in[-1,1]$, a covariância é $\operatorname{Cov}(R_1,R_2)=\rho\sigma_1\sigma_2$ e a variância da carteira é
 $$\sigma_p^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho\sigma_1\sigma_2.$$
-More generally $\sigma_p^2=w^\top\Sigma w$ where $\Sigma$ is the covariance matrix. The formulas require finite second moments and constant weights over the measurement period. At $\rho=1$ the portfolio volatility is the weighted average $w_1\sigma_1+w_2\sigma_2$; at $\rho=-1$ it can vanish for the right weights; at $\rho=0$ the cross term disappears.
+De modo mais geral, $\sigma_p^2=w^\top\Sigma w$, em que $\Sigma$ é a matriz de covariância. As fórmulas exigem segundos momentos finitos e pesos constantes ao longo do período de medição. Em $\rho=1$, a volatilidade da carteira é a média ponderada $w_1\sigma_1+w_2\sigma_2$; em $\rho=-1$, ela pode se anular para os pesos adequados; em $\rho=0$, o termo cruzado desaparece.
 
-## Portfolio return and risk: derivation and core formulas
+## Retorno e risco da carteira: dedução e fórmulas centrais
 
-Expectation is linear, so $E[\sum w_iR_i]=\sum w_iE[R_i]$ with no independence assumption. For variance, write $R_p-E[R_p]=\sum_i w_i(R_i-\mu_i)$ and square it:
+A esperança é linear, logo $E[\sum w_iR_i]=\sum w_iE[R_i]$ sem nenhuma hipótese de independência. Para a variância, escreva $R_p-E[R_p]=\sum_i w_i(R_i-\mu_i)$ e eleve ao quadrado:
 $$\operatorname{Var}(R_p)=\sum_i\sum_j w_iw_j\operatorname{Cov}(R_i,R_j).$$
-Collecting diagonal terms $w_i^2\sigma_i^2$ and twice each off-diagonal covariance gives the two-asset formula. The factor of two appears because both $(1,2)$ and $(2,1)$ terms contribute $w_1w_2\operatorname{Cov}(R_1,R_2)$. Covariance scales as $\operatorname{Cov}(R_1,R_2)=\rho\sigma_1\sigma_2$, which makes correlation the unitless ingredient that determines how much the cross term offsets individual variances.
+Agrupando os termos diagonais $w_i^2\sigma_i^2$ e duas vezes cada covariância fora da diagonal, obtém-se a fórmula para dois ativos. O fator dois aparece porque tanto o termo $(1,2)$ quanto o $(2,1)$ contribuem com $w_1w_2\operatorname{Cov}(R_1,R_2)$. A covariância escala como $\operatorname{Cov}(R_1,R_2)=\rho\sigma_1\sigma_2$, o que faz da correlação o ingrediente adimensional que determina quanto o termo cruzado compensa as variâncias individuais.
 
-## Portfolio return and risk: worked example and boundary cases
+## Retorno e risco da carteira: exemplo resolvido e casos-limite
 
-Let asset 1 have expected return 8 percent and volatility 20 percent, and asset 2 have expected return 4 percent and volatility 10 percent, with correlation 25 percent. With 60 percent in asset 1 and 40 percent in asset 2,
-$$E[R_p]=0.6(8)+0.4(4)=6.40\text{ percent}.$$
-In decimal units, $\sigma_p^2=0.36(0.04)+0.16(0.01)+2(0.6)(0.4)(0.25)(0.2)(0.1)=0.02$, so $\sigma_p=\sqrt{0.02}=13.56$ percent. The covariance in percentage-squared units is $\rho\sigma_1\sigma_2=0.25\times 20\times 10=50.00$ percent squared. If correlation were 100 percent instead, the cross term would rise and portfolio volatility would equal $0.6(20)+0.4(10)=16$ percent, the weighted average of volatilities.
+Suponha que o ativo 1 tenha retorno esperado de 8 por cento e volatilidade de 20 por cento, e que o ativo 2 tenha retorno esperado de 4 por cento e volatilidade de 10 por cento, com correlação de 25 por cento. Com 60 por cento no ativo 1 e 40 por cento no ativo 2,
+$$E[R_p]=0,6(8)+0,4(4)=6,40\text{ por cento}.$$
+Em unidades decimais, $\sigma_p^2=0,36(0,04)+0,16(0,01)+2(0,6)(0,4)(0,25)(0,2)(0,1)=0,02$, logo $\sigma_p=\sqrt{0,02}=13,56$ por cento. A covariância em unidades de porcento ao quadrado é $\rho\sigma_1\sigma_2=0,25\times 20\times 10=50,00$ por cento ao quadrado. Se a correlação fosse 100 por cento, o termo cruzado aumentaria e a volatilidade da carteira seria igual a $0,6(20)+0,4(10)=16$ por cento, a média ponderada das volatilidades.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that adding a second asset always makes a portfolio safer than its safest asset is false when correlation is high. Take weights 50 percent each, volatilities 20 percent and 30 percent and correlation 100 percent. Portfolio volatility is $0.5(20)+0.5(30)=25$ percent, which is higher than the 20 percent volatility of asset 1 alone. The two-asset variance formula applies with $\rho=1$ and confirms that diversification lowers risk relative to the weighted average, not necessarily below every individual component.
+A afirmação de que acrescentar um segundo ativo sempre torna uma carteira mais segura do que seu ativo mais seguro é falsa quando a correlação é alta. Tome pesos de 50 por cento cada, volatilidades de 20 por cento e 30 por cento e correlação de 100 por cento. A volatilidade da carteira é $0,5(20)+0,5(30)=25$ por cento, que é maior do que a volatilidade de 20 por cento do ativo 1 isolado. A fórmula da variância para dois ativos se aplica com $\rho=1$ e confirma que a diversificação reduz o risco em relação à média ponderada, mas não necessariamente abaixo de cada componente individual.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compute portfolio variance as $w_1^2\sigma_1^2+w_2^2\sigma_2^2$ while ignoring the covariance term, which is correct only when correlation is zero. Another error is to use correlation directly in place of covariance in the variance formula, or to forget the factor of two on the cross term. Weights must also be kept in decimal form rather than percentages when squaring variance.
+Um erro comum é calcular a variância da carteira como $w_1^2\sigma_1^2+w_2^2\sigma_2^2$ ignorando o termo de covariância, o que só é correto quando a correlação é zero. Outro erro é usar a correlação diretamente no lugar da covariância na fórmula da variância, ou esquecer o fator dois no termo cruzado. Os pesos também devem ser mantidos na forma decimal, e não em porcentagem, ao elevar a variância ao quadrado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on univariate variance and covariance and on matrix multiplication for quadratic forms. It leads to Markowitz mean-variance optimization, the efficient frontier, the capital asset pricing model and risk-parity risk decomposition.
+Esta aula se apoia na variância e na covariância univariadas e na multiplicação de matrizes para formas quadráticas. Ela conduz à otimização de média-variância de Markowitz, à fronteira eficiente, ao modelo de precificação de ativos de capital e à decomposição de risco por paridade de risco.

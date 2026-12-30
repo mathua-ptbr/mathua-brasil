@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two tangent vectors",
-    "section": "The two tangent vectors",
+    "label": "Os dois vetores tangentes",
+    "section": "Os dois vetores tangentes",
     "subgoals": [
-      "Hold each parameter fixed",
-      "Take the two velocity vectors",
-      "Span the tangent plane"
+      "Mantenha cada parâmetro fixo",
+      "Tome os dois vetores velocidade",
+      "Gere o plano tangente"
     ]
   },
   {
-    "label": "The area element and integration",
-    "section": "The area element and integration",
+    "label": "O elemento de área e a integração",
+    "section": "O elemento de área e a integração",
     "subgoals": [
-      "Integrate the cross product length",
-      "Factor it out when the tangents are constant",
-      "Keep the normal for the flux"
+      "Integre o comprimento do produto vetorial",
+      "Coloque-o em evidência quando as tangentes forem constantes",
+      "Mantenha o vetor normal para o fluxo"
     ]
   },
   {
-    "label": "Choosing a parametrisation",
-    "section": "Choosing a parametrisation",
+    "label": "Escolhendo uma parametrização",
+    "section": "Escolhendo uma parametrização",
     "subgoals": [
-      "Specialise to a graph of a function",
-      "Parametrise by angles when symmetric",
-      "Prefer orthogonal parameters"
+      "Especialize para o gráfico de uma função",
+      "Parametrize por ângulos quando houver simetria",
+      "Prefira parâmetros ortogonais"
     ]
   }
 ]

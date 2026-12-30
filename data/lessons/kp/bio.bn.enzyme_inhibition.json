@@ -1,29 +1,29 @@
 [
   {
-    "label": "Competitive inhibition",
-    "section": "Competitive inhibition",
+    "label": "Inibição competitiva",
+    "section": "Inibição competitiva",
     "subgoals": [
-      "Derive competitive velocity with apparent Km=Km(1+I/Ki)",
-      "Show Vmax is unchanged at saturating substrate",
-      "Explain why a higher substrate concentration relieves competitive inhibition"
+      "Deduzir a velocidade competitiva com Km aparente = Km(1+I/Ki)",
+      "Mostrar que Vmax permanece inalterada com substrato saturante",
+      "Explicar por que uma concentração maior de substrato alivia a inibição competitiva"
     ]
   },
   {
-    "label": "Noncompetitive inhibition",
-    "section": "Noncompetitive inhibition",
+    "label": "Inibição não competitiva",
+    "section": "Inibição não competitiva",
     "subgoals": [
-      "Derive pure noncompetitive velocity with Vmax reduced by 1+I/Ki",
-      "Show Km is unchanged by noncompetitive inhibition",
-      "Explain why raising substrate does not restore Vmax"
+      "Deduzir a velocidade não competitiva pura com Vmax reduzida por 1+I/Ki",
+      "Mostrar que Km permanece inalterada pela inibição não competitiva",
+      "Explicar por que aumentar o substrato não restaura Vmax"
     ]
   },
   {
-    "label": "Apparent kinetic constants",
-    "section": "Apparent kinetic constants",
+    "label": "Constantes cinéticas aparentes",
+    "section": "Constantes cinéticas aparentes",
     "subgoals": [
-      "Write K_m^app and V_max^app for competitive and noncompetitive inhibition",
-      "Distinguish mechanisms from whether high substrate restores Vmax",
-      "Identify mixed inhibition as unequal binding constants for E and ES"
+      "Escrever K_m^ap e V_max^ap para inibição competitiva e não competitiva",
+      "Distinguir os mecanismos a partir de se o substrato em alta concentração restaura Vmax",
+      "Identificar a inibição mista como constantes de ligação desiguais para E e ES"
     ]
   }
 ]

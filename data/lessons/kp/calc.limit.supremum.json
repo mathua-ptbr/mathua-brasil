@@ -1,29 +1,29 @@
 [
   {
-    "label": "The completeness axiom",
-    "section": "The completeness axiom",
+    "label": "O axioma da completude",
+    "section": "O axioma da completude",
     "subgoals": [
-      "Invoke least-upper-bound for bounded-above sets",
-      "Separate bounded vs unbounded",
-      "Preview sup(0,1) = 1"
+      "Invocar o menor limitante superior para conjuntos limitados superiormente",
+      "Separar limitado de ilimitado",
+      "Prévia de sup(0,1) = 1"
     ]
   },
   {
-    "label": "Upper and lower bounds",
-    "section": "Upper and lower bounds",
+    "label": "Limitantes superiores e inferiores",
+    "section": "Cotas superiores e inferiores",
     "subgoals": [
-      "Exhibit M bounding all x in S",
-      "Test 1 as bound for (0,1)",
-      "Find least such M"
+      "Exibir M que limita todos os x em S",
+      "Testar 1 como limitante para (0,1)",
+      "Encontrar o menor M desse tipo"
     ]
   },
   {
-    "label": "Supremum",
-    "section": "Supremum",
+    "label": "Supremo",
+    "section": "Supremo",
     "subgoals": [
-      "Show 1 bounds (0,1) above",
-      "Beat any smaller candidate with x = (m+1)/2",
-      "Conclude sup = 1 outside set"
+      "Mostrar que 1 limita (0,1) superiormente",
+      "Superar qualquer candidato menor com x = (m+1)/2",
+      "Concluir que sup = 1 fora do conjunto"
     ]
   }
 ]

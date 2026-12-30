@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Subtract the crosscap number from two",
-      "Check the Klein bottle",
-      "Check the projective plane"
+      "Subtrair o número de crosscaps de dois",
+      "Verificar a garrafa de Klein",
+      "Verificar o plano projetivo"
     ]
   },
   {
-    "label": "Recovering the number",
-    "section": "Recovering the number",
+    "label": "Recuperando o número",
+    "section": "Recuperando o número",
     "subgoals": [
-      "Solve for the crosscap number",
-      "Handle a negative Euler characteristic",
-      "Distinguish sphere from projective plane"
+      "Resolver para o número de crosscaps",
+      "Lidar com uma característica de Euler negativa",
+      "Distinguir a esfera do plano projetivo"
     ]
   },
   {
-    "label": "Sums and boundaries",
-    "section": "Sums and boundaries",
+    "label": "Somas e fronteiras",
+    "section": "Somas e fronteiras",
     "subgoals": [
-      "Add crosscap numbers",
-      "Adjust for one boundary circle",
-      "Compare with orientable genus"
+      "Somar números de crosscaps",
+      "Ajustar para um círculo de fronteira",
+      "Comparar com o gênero orientável"
     ]
   }
 ]

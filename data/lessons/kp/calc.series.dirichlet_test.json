@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two hypotheses",
-    "section": "The two hypotheses",
+    "label": "As duas hipóteses",
+    "section": "As duas hipóteses",
     "subgoals": [
-      "Bound the partial sums of one factor",
-      "Shrink the other monotonically to zero",
-      "Combine them for convergence"
+      "Limitar as somas parciais de um fator",
+      "Fazer o outro fator decrescer monotonicamente até zero",
+      "Combiná-los para obter a convergência"
     ]
   },
   {
-    "label": "The sine example",
-    "section": "The sine example",
+    "label": "O exemplo do seno",
+    "section": "O exemplo do seno",
     "subgoals": [
-      "Sum sines by a half-angle identity",
-      "Bound the partial sums",
-      "Settle a case no other test reaches"
+      "Somar senos por uma identidade do arco metade",
+      "Limitar as somas parciais",
+      "Resolver um caso que nenhum outro teste alcança"
     ]
   },
   {
-    "label": "Abel's test and the family",
-    "section": "Abel's test and the family",
+    "label": "O teste de Abel e a família",
+    "section": "O teste de Abel e a família",
     "subgoals": [
-      "Subtract the positive limit",
-      "Reduce Abel's test to Dirichlet's",
-      "Pick the test by the limit of the shrinking factor"
+      "Subtrair o limite positivo",
+      "Reduzir o teste de Abel ao de Dirichlet",
+      "Escolher o teste pelo limite do fator que decresce"
     ]
   }
 ]

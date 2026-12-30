@@ -1,29 +1,29 @@
 [
   {
-    "label": "Variance of loss over two years by Hattendorff",
-    "section": "Variance of loss over two years by Hattendorff",
+    "label": "Variância da perda ao longo de dois anos por Hattendorff",
+    "section": "Variância da perda ao longo de dois anos por Hattendorff",
     "subgoals": [
-      "Write the year-$k$ conditional loss variance $v^2q(1-q)(B-V)^2$",
-      "Sum two annual variance terms with survival and discount factors",
-      "Explain why the Bernoulli variance includes $q(1-q)$"
+      "Escrever a variância da perda condicional do ano $k$ $v^2q(1-q)(B-V)^2$",
+      "Somar dois termos de variância anual com fatores de sobrevivência e de desconto",
+      "Explicar por que a variância de Bernoulli inclui $q(1-q)$"
     ]
   },
   {
-    "label": "Orthogonality and total variance of annual losses",
-    "section": "Orthogonality and total variance of annual losses",
+    "label": "Ortogonalidade e variância total das perdas anuais",
+    "section": "Ortogonalidade e variância total das perdas anuais",
     "subgoals": [
-      "Apply Hattendorff orthogonality to add annual variances",
-      "Compute the variance of a sum from component variances",
-      "State why cross-year covariances vanish under net premium reserves"
+      "Aplicar a ortogonalidade de Hattendorff para somar as variâncias anuais",
+      "Calcular a variância de uma soma a partir das variâncias das parcelas",
+      "Justificar por que as covariâncias entre anos se anulam sob reservas de prêmio puro"
     ]
   },
   {
-    "label": "Conditional one-year loss variance",
-    "section": "Conditional one-year loss variance",
+    "label": "Variância da perda condicional de um ano",
+    "section": "Variância condicional da perda de um ano",
     "subgoals": [
-      "Evaluate a one-year conditional loss variance for given $B,V,q,i$",
-      "Distinguish end-of-year reserve $V_{k+1}$ from starting reserve",
-      "Identify when nonzero conditional means break orthogonality"
+      "Calcular a variância da perda condicional de um ano para $B,V,q,i$ dados",
+      "Distinguir a reserva no fim do ano $V_{k+1}$ da reserva inicial",
+      "Identificar quando médias condicionais não nulas quebram a ortogonalidade"
     ]
   }
 ]

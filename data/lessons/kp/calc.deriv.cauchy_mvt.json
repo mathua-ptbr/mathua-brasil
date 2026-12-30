@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Contrast Cauchy form with single-function Lagrange",
-      "Name the g'(x) != 0 hypothesis",
-      "Preview the (f(b)-f(a))/(g(b)-g(a)) ratio"
+      "Contrastar a forma de Cauchy com a de Lagrange de uma única função",
+      "Nomear a hipótese g'(x) != 0",
+      "Antecipar a razão (f(b)-f(a))/(g(b)-g(a))"
     ]
   },
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Check f,g continuous on [a,b] and differentiable inside",
-      "Locate c with f'(c)/g'(c) equal to the secant ratio",
-      "Recover Lagrange by setting g(x) = x"
+      "Verificar que f e g são contínuas em [a,b] e deriváveis no interior",
+      "Localizar c com f'(c)/g'(c) igual à razão secante",
+      "Recuperar Lagrange tomando g(x) = x"
     ]
   },
   {
-    "label": "Proof of Cauchy’s theorem",
-    "section": "Proof of Cauchy’s theorem",
+    "label": "Prova do teorema de Cauchy",
+    "section": "Demonstração do teorema de Cauchy",
     "subgoals": [
-      "Build h(x) = f(x) - k*g(x) with k the ratio",
-      "Force h(a) = h(b) then invoke Rolle",
-      "Solve h'(c) = 0 for the Cauchy quotient"
+      "Construir h(x) = f(x) - k*g(x) com k sendo a razão",
+      "Forçar h(a) = h(b) e então invocar Rolle",
+      "Resolver h'(c) = 0 para o quociente de Cauchy"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting operations",
-    "section": "Counting operations",
+    "label": "Contagem de operações",
+    "section": "Contagem de operações",
     "subgoals": [
-      "Count a single loop",
-      "Count a triangular pair loop",
-      "Count a loop whose counter doubles"
+      "Contar um único laço",
+      "Contar um laço triangular de pares",
+      "Contar um laço cujo contador dobra"
     ]
   },
   {
-    "label": "Asymptotic classes",
-    "section": "Asymptotic classes",
+    "label": "Classes assintóticas",
+    "section": "Classes assintóticas",
     "subgoals": [
-      "Identify the dominant term",
-      "Distinguish O, Omega and Theta",
-      "Read the exponent of a polynomial"
+      "Identificar o termo dominante",
+      "Distinguir O, Ômega e Teta",
+      "Ler o expoente de um polinômio"
     ]
   },
   {
-    "label": "Worst, average and amortized",
-    "section": "Worst, average and amortized",
+    "label": "Pior caso, caso médio e amortizado",
+    "section": "Pior caso, caso médio e amortizado",
     "subgoals": [
-      "Name the input set a worst case quantifies over",
-      "State when an average needs a distribution",
-      "Sum a doubling sequence into an amortized cost"
+      "Nomear o conjunto de entradas sobre o qual um pior caso quantifica",
+      "Indicar quando um caso médio precisa de uma distribuição",
+      "Somar uma sequência que dobra em um custo amortizado"
     ]
   }
 ]

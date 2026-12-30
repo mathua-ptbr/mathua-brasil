@@ -1,19 +1,19 @@
-# The cutting stock problem
+# O problema de corte de estoque
 
-The cutting stock problem cuts rolls of fixed length into ordered pieces while using as few rolls as possible. Each cutting pattern is a column, and the pattern set is far too large to list.
+O problema de corte de estoque corta rolos de comprimento fixo em peças encomendadas, usando a menor quantidade possível de rolos. Cada padrão de corte é uma coluna, e o conjunto de padrões é grande demais para ser listado.
 
-## The pattern model
+## O modelo de padrões
 
-A variable counts how many rolls are cut with a given pattern. The demand constraints require enough pieces of each length, and the objective counts rolls.
+Uma variável conta quantos rolos são cortados com um determinado padrão. As restrições de demanda exigem peças suficientes de cada comprimento, e a função objetivo conta os rolos.
 
-## Column generation
+## Geração de colunas
 
-The linear relaxation is solved over a small subset of patterns. The reduced cost of a missing pattern is a knapsack problem, and a negative reduced cost means the pattern should be added.
+A relaxação linear é resolvida sobre um pequeno subconjunto de padrões. O custo reduzido de um padrão ausente é um problema da mochila, e um custo reduzido negativo significa que o padrão deve ser adicionado.
 
-## The integer step
+## A etapa inteira
 
-The linear solution is usually fractional, and a branch-and-price step restores integrality. Rounding the pattern counts first is a fast heuristic, but it can miss the optimum by a wide margin.
+A solução linear costuma ser fracionária, e uma etapa de branch-and-price restaura a integralidade. Arredondar primeiro as contagens dos padrões é uma heurística rápida, mas pode se afastar bastante do ótimo.
 
-To check your understanding, count rolls per pattern, solve a restricted master and notice fractional counts.
+Para verificar seu entendimento, conte os rolos por padrão, resolva um problema mestre restrito e observe as contagens fracionárias.
 
-Cutting stock is the textbook column generation problem: the master is easy, the pricing problem is a knapsack, and integrality is the remaining work.
+O corte de estoque é o problema clássico de geração de colunas: o problema mestre é fácil, o problema de precificação é uma mochila, e a integralidade é o trabalho restante.

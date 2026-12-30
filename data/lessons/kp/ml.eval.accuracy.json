@@ -1,29 +1,29 @@
 [
   {
-    "label": "The fraction correct",
-    "section": "The fraction correct",
+    "label": "A fração de acertos",
+    "section": "A fração correta",
     "subgoals": [
-      "Write the formula",
-      "Compute an accuracy",
-      "Note the first metric to compute"
+      "Escrever a fórmula",
+      "Calcular uma acurácia",
+      "Observar a primeira métrica a calcular"
     ]
   },
   {
-    "label": "What accuracy hides",
-    "section": "What accuracy hides",
+    "label": "O que a acurácia esconde",
+    "section": "O que a acurácia esconde",
     "subgoals": [
-      "Name the equal-cost assumption",
-      "Give the rare-class failure",
-      "Explain the unbalanced case"
+      "Nomear a suposição de custo igual",
+      "Apresentar a falha na classe rara",
+      "Explicar o caso desbalanceado"
     ]
   },
   {
-    "label": "When accuracy is the wrong metric",
-    "section": "When accuracy is the wrong metric",
+    "label": "Quando a acurácia é a métrica errada",
+    "section": "Quando a acurácia é a métrica errada",
     "subgoals": [
-      "State when it is right",
-      "Point to precision and recall",
-      "Choose the trade deliberately"
+      "Indicar quando ela é adequada",
+      "Apontar para precisão e revocação",
+      "Escolher o compromisso de forma deliberada"
     ]
   }
 ]

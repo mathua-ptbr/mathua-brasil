@@ -1,21 +1,21 @@
 # Baby-step giant-step
 
-Baby-step giant-step solves a discrete logarithm by trading memory for time. It meets in the middle at the square root of the group order.
+O método baby-step giant-step resolve um logaritmo discreto trocando memória por tempo. Ele se encontra no meio, na raiz quadrada da ordem do grupo.
 
-## The split
+## A divisão
 
-Write the unknown exponent as i m plus j, where m is the ceiling of the square root of the order. The equation separates the two unknowns.
+Escreva o expoente desconhecido como i m mais j, em que m é o teto da raiz quadrada da ordem. A equação separa as duas incógnitas.
 
-## The tables
+## As tabelas
 
-The baby steps store small powers in a table. The giant steps multiply by the inverse of the generator raised to m and look for a match.
+Os baby steps armazenam pequenas potências em uma tabela. Os giant steps multiplicam pelo inverso do gerador elevado a m e procuram uma correspondência.
 
-## The cost
+## O custo
 
-Both the time and the memory are proportional to the square root of the order. That square root is the benchmark every discrete logarithm method is measured against.
+Tanto o tempo quanto a memória são proporcionais à raiz quadrada da ordem. Essa raiz quadrada é a referência pela qual todo método de logaritmo discreto é medido.
 
-To check your understanding, take the square root, build baby steps and count time.
+Para verificar seu entendimento, calcule a raiz quadrada, construa os baby steps e conte o tempo.
 
-Baby-step giant-step is a meet-in-the-middle search, and the square root in its name is the number of entries on each side.
+O baby-step giant-step é uma busca de encontro no meio, e a raiz quadrada em seu nome é o número de entradas de cada lado.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

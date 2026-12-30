@@ -1,19 +1,19 @@
-# Gini Impurity
+# Impureza de Gini
 
-**Gini impurity:** For a node with class probabilities $p_i$, the Gini impurity is $1 - \sum p_i^2$. It is the probability that two examples drawn at random from the node have different classes, so 0 means pure and larger values mean more mixed.
+**Impureza de Gini:** Para um nó com probabilidades de classe $p_i$, a impureza de Gini é $1 - \sum p_i^2$. É a probabilidade de que dois exemplos sorteados aleatoriamente do nó tenham classes diferentes, então 0 significa puro e valores maiores significam mais misturado.
 
-## Measuring how mixed a node is
+## Medindo o quão misturado um nó está
 
-For two classes with proportions $p$ and $1-p$, the impurity is $2p(1-p)$, which is largest at $p = 0.5$. A split is chosen to reduce the weighted impurity of the children, and the reduction is the information the split buys.
+Para duas classes com proporções $p$ e $1-p$, a impureza é $2p(1-p)$, que é máxima em $p = 0,5$. Uma divisão é escolhida para reduzir a impureza ponderada dos filhos, e a redução é a informação que a divisão proporciona.
 
-## Worked: Gini for 3 and 1
+## Resolvido: Gini para 3 e 1
 
-1. A node holds 3 examples of one class and 1 of another.
-2. The proportions are $3/4$ and $1/4$.
-3. The impurity is $1 - (9/16 + 1/16) = 6/16 = 0.375$.
+1. Um nó contém 3 exemplos de uma classe e 1 de outra.
+2. As proporções são $3/4$ e $1/4$.
+3. A impureza é $1 - (9/16 + 1/16) = 6/16 = 0,375$.
 
-A pure node of 4 examples of one class has impurity $1 - 1 = 0$, the best possible value.
+Um nó puro de 4 exemplos de uma classe tem impureza $1 - 1 = 0$, o melhor valor possível.
 
-## Choosing the split that lowers impurity
+## Escolhendo a divisão que reduz a impureza
 
-For each candidate split, compute the impurity of the left and right children, weight each by its share of the examples, and subtract from the parent's impurity. The split with the largest decrease wins. Gini and entropy usually choose similar splits; Gini avoids logarithms and is the default in many tree implementations.
+Para cada divisão candidata, calcule a impureza dos filhos esquerdo e direito, pondere cada um pela sua parcela dos exemplos e subtraia da impureza do nó pai. A divisão com a maior redução vence. Gini e entropia geralmente escolhem divisões semelhantes; Gini evita logaritmos e é o padrão em muitas implementações de árvores.

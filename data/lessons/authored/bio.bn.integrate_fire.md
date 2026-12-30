@@ -1,37 +1,37 @@
-# Leaky integrate-and-fire neurons and firing rate
+# Neurônios integradores com vazamento e taxa de disparo
 
-The leaky integrate-and-fire model idealizes a neuron as a leaky capacitor that integrates input current until membrane potential reaches a threshold, then resets. It ignores the detailed shape of an action potential but predicts firing rate as a function of constant input, membrane time constant and threshold. The model is widely used in computational neuroscience because it is analytically tractable and captures integrate-and-fire behavior.
+O modelo integrador com vazamento idealiza um neurônio como um capacitor com vazamento que integra a corrente de entrada até que o potencial de membrana atinja um limiar, e então reinicia. Ele ignora a forma detalhada de um potencial de ação, mas prevê a taxa de disparo em função da entrada constante, da constante de tempo da membrana e do limiar. O modelo é amplamente utilizado em neurociência computacional porque é analiticamente tratável e captura o comportamento de integração e disparo.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $V(t)$ be membrane potential relative to rest and $V_{rest}=0$. The subthreshold dynamics are $\tau\frac{dV}{dt}=-V+RI$ where $\tau>0$ is membrane time constant, $R$ input resistance and $I$ input current. Define drive $V_{in}=RI$. When $V$ reaches threshold $V_{th}>0$ the neuron emits a spike and $V$ resets to 0, optionally after an absolute refractory period $t_{ref}\ge 0$ during which it cannot spike. With constant $I$ and $V_{in}>V_{th}$ firing is periodic; with $V_{in}\le V_{th}$ the neuron never reaches threshold. No adaptation, synaptic noise or action-potential waveform is included.
+Seja $V(t)$ o potencial de membrana em relação ao repouso e $V_{rest}=0$. A dinâmica sublimiar é $\tau\frac{dV}{dt}=-V+RI$ onde $\tau>0$ é a constante de tempo da membrana, $R$ a resistência de entrada e $I$ a corrente de entrada. Defina o estímulo $V_{in}=RI$. Quando $V$ atinge o limiar $V_{th}>0$ o neurônio emite um disparo e $V$ reinicia em 0, opcionalmente após um período refratário absoluto $t_{ref}\ge 0$ durante o qual não pode disparar. Com $I$ constante e $V_{in}>V_{th}$ o disparo é periódico; com $V_{in}\le V_{th}$ o neurônio nunca atinge o limiar. Nenhuma adaptação, ruído sináptico ou forma de onda do potencial de ação é incluída.
 
-## Leaky integrate-and-fire equation
+## Equação do integrador com vazamento
 
-The membrane equation is $\tau\frac{dV}{dt}=-(V-V_{rest})+RI$. Setting $V_{rest}=0$ gives $\tau\frac{dV}{dt}=-V+V_{in}$ where $V_{in}=RI$. This is a first-order linear ODE with relaxation time $\tau$. If $V(0)=0$ and $V_{in}$ is constant, the solution is $V(t)=V_{in}(1-e^{-t/\tau})$. The voltage approaches $V_{in}$ asymptotically, so a spike occurs only if $V_{in}>V_{th}$. The membrane acts as a low-pass filter: rapid current fluctuations are smoothed over timescale $\tau$. The input resistance converts current in amperes or nanoamperes into a voltage drive $V_{in}$ in mV.
+A equação da membrana é $\tau\frac{dV}{dt}=-(V-V_{rest})+RI$. Fazendo $V_{rest}=0$ obtém-se $\tau\frac{dV}{dt}=-V+V_{in}$ onde $V_{in}=RI$. Esta é uma EDO linear de primeira ordem com tempo de relaxação $\tau$. Se $V(0)=0$ e $V_{in}$ é constante, a solução é $V(t)=V_{in}(1-e^{-t/\tau})$. A tensão se aproxima de $V_{in}$ assintoticamente, de modo que um disparo só ocorre se $V_{in}>V_{th}$. A membrana atua como um filtro passa-baixa: flutuações rápidas de corrente são suavizadas na escala de tempo $\tau$. A resistência de entrada converte corrente em ampères ou nanoampères em um estímulo de tensão $V_{in}$ em mV.
 
-## Derivation
+## Dedução
 
-### Membrane charging and threshold crossing
+### Carregamento da membrana e cruzamento do limiar
 
-At constant drive $V_{in}>V_{th}$ the time to first reach threshold from $V(0)=0$ solves $V_{th}=V_{in}(1-e^{-T/\tau})$. Rearranging gives $e^{-T/\tau}=1-\frac{V_{th}}{V_{in}}=\frac{V_{in}-V_{th}}{V_{in}}$, hence $T=\tau\ln\frac{V_{in}}{V_{in}-V_{th}}$. As $V_{in}$ approaches $V_{th}$ from above the logarithmic argument grows without bound and the interspike interval diverges. For large $V_{in}\gg V_{th}$ the logarithm is approximately $V_{th}/V_{in}$ so $T\approx \tau V_{th}/V_{in}$ and firing rate grows linearly with drive. During charging, the voltage after time $t$ is $V(t)=V_{in}(1-e^{-t/\tau})$, which is useful for subthreshold transient responses.
+Com estímulo constante $V_{in}>V_{th}$ o tempo para atingir o limiar pela primeira vez a partir de $V(0)=0$ resolve $V_{th}=V_{in}(1-e^{-T/\tau})$. Reorganizando obtém-se $e^{-T/\tau}=1-\frac{V_{th}}{V_{in}}=\frac{V_{in}-V_{th}}{V_{in}}$, logo $T=\tau\ln\frac{V_{in}}{V_{in}-V_{th}}$. À medida que $V_{in}$ se aproxima de $V_{th}$ por cima, o argumento do logaritmo cresce sem limite e o intervalo entre disparos diverge. Para $V_{in}\gg V_{th}$ grande, o logaritmo é aproximadamente $V_{th}/V_{in}$, então $T\approx \tau V_{th}/V_{in}$ e a taxa de disparo cresce linearmente com o estímulo. Durante o carregamento, a tensão após o tempo $t$ é $V(t)=V_{in}(1-e^{-t/\tau})$, o que é útil para respostas transientes sublimiares.
 
-## Firing rate and refractory period
+## Taxa de disparo e período refratário
 
-Without a refractory period the periodic firing rate is $f=1/T=\frac{1}{\tau\ln(V_{in}/(V_{in}-V_{th}))}$. With an absolute refractory period $t_{ref}$ after each reset, each cycle lasts $T+t_{ref}$ and $f=\frac{1}{T+t_{ref}}=\frac{1}{\tau\ln(V_{in}/(V_{in}-V_{th}))+t_{ref}}$. In Hz the rate is $1000/(T+t_{ref})$ when times are in milliseconds. The refractory period caps the maximum firing rate at $1/t_{ref}$ as $V_{in}\to\infty$ because $T\to 0$. Without $t_{ref}$ the model predicts unbounded firing rate for arbitrarily large input, which is one reason a refractory period is added.
+Sem período refratário a taxa de disparo periódica é $f=1/T=\frac{1}{\tau\ln(V_{in}/(V_{in}-V_{th}))}$. Com um período refratário absoluto $t_{ref}$ após cada reinício, cada ciclo dura $T+t_{ref}$ e $f=\frac{1}{T+t_{ref}}=\frac{1}{\tau\ln(V_{in}/(V_{in}-V_{th}))+t_{ref}}$. Em Hz a taxa é $1000/(T+t_{ref})$ quando os tempos estão em milissegundos. O período refratário limita a taxa máxima de disparo a $1/t_{ref}$ quando $V_{in}\to\infty$ porque $T\to 0$. Sem $t_{ref}$ o modelo prevê taxa de disparo ilimitada para entrada arbitrariamente grande, o que é uma das razões pelas quais um período refratário é adicionado.
 
-## Worked example
+## Exemplo resolvido
 
-Take $\tau=20$ ms, $V_{in}=30$ mV and $V_{th}=10$ mV. The threshold crossing time is $T=20\ln\frac{30}{30-10}=20\ln(1.5)\approx 20\cdot 0.4055=8.11$ ms. Without refractory period the rate is $1000/8.11\approx 123.3$ Hz. With an absolute refractory period of $t_{ref}=2$ ms the cycle is $8.11+2=10.11$ ms and the rate is $1000/10.11\approx 98.9$ Hz. If the drive is only $V_{in}=8$ mV below threshold 10 mV, the neuron never fires because the steady voltage $V(\infty)=8$ mV stays below threshold.
+Tome $\tau=20$ ms, $V_{in}=30$ mV e $V_{th}=10$ mV. O tempo de cruzamento do limiar é $T=20\ln\frac{30}{30-10}=20\ln(1.5)\approx 20\cdot 0.4055=8.11$ ms. Sem período refratário a taxa é $1000/8.11\approx 123.3$ Hz. Com um período refratário absoluto de $t_{ref}=2$ ms o ciclo é $8.11+2=10.11$ ms e a taxa é $1000/10.11\approx 98.9$ Hz. Se o estímulo for apenas $V_{in}=8$ mV abaixo do limiar de 10 mV, o neurônio nunca dispara porque a tensão estacionária $V(\infty)=8$ mV permanece abaixo do limiar.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The integrate-and-fire model does not generate an action potential waveform and cannot describe spike initiation mechanisms, sodium inactivation or afterhyperpolarization. It assumes the membrane is a single isopotential compartment and that input current is constant or slow relative to $\tau$. For oscillatory or noisy input the simple constant-drive firing rate formula does not apply. The threshold $V_{th}$ is imposed rather than arising from channel dynamics, so the model cannot predict how threshold changes with channel density. Finally, resetting instantaneously to rest ignores residual inactivation; a refractory period only crudely compensates.
+O modelo integrador com vazamento não gera uma forma de onda de potencial de ação e não pode descrever mecanismos de iniciação do disparo, inativação de sódio ou pós-hiperpolarização. Ele supõe que a membrana é um único compartimento isopotencial e que a corrente de entrada é constante ou lenta em relação a $\tau$. Para entrada oscilatória ou ruidosa a fórmula simples de taxa de disparo com estímulo constante não se aplica. O limiar $V_{th}$ é imposto em vez de surgir da dinâmica dos canais, de modo que o modelo não pode prever como o limiar muda com a densidade de canais. Por fim, reiniciar instantaneamente ao repouso ignora a inativação residual; um período refratário apenas compensa de forma grosseira.
 
-### Common mistake
+### Erro comum
 
-Students often forget to convert milliseconds to seconds when reporting rate in Hz; $1000/(T+t_{ref})$ is needed if $T$ and $t_{ref}$ are in ms. Another error is to use $V_{in}-V_{th}$ instead of $V_{th}$ in the denominator or to write $T=\tau\ln(V_{in}/V_{th})$ which is off near threshold. They may also think any positive input eventually causes firing; because of leak, firing requires $V_{in}>V_{th}$.
+Os estudantes frequentemente esquecem de converter milissegundos em segundos ao reportar a taxa em Hz; $1000/(T+t_{ref})$ é necessário se $T$ e $t_{ref}$ estão em ms. Outro erro é usar $V_{in}-V_{th}$ em vez de $V_{th}$ no denominador ou escrever $T=\tau\ln(V_{in}/V_{th})$, o que é impreciso próximo ao limiar. Eles também podem pensar que qualquer entrada positiva eventualmente causa disparo; por causa do vazamento, o disparo exige $V_{in}>V_{th}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on FitzHugh-Nagumo excitability and first-order linear ODEs. It leads to population rate models, synaptic integration and neural coding.
+Esta aula se baseia na excitabilidade de FitzHugh-Nagumo e em EDOs lineares de primeira ordem. Ela leva a modelos de taxa populacional, integração sináptica e codificação neural.

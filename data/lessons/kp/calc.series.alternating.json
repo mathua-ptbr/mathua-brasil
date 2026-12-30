@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is Leibniz’s criterion used for",
-    "section": "What is Leibniz’s criterion used for",
+    "label": "Para que serve o critério de Leibniz",
+    "section": "Para que serve o critério de Leibniz",
     "subgoals": [
-      "Check b_n decreasing to 0",
-      "Conclude sum (-1)^n b_n converges",
-      "Test sum (-1)^n/n converges"
+      "Verificar que b_n decresce até 0",
+      "Concluir que a soma de (-1)^n b_n converge",
+      "Testar que a soma de (-1)^n/n converge"
     ]
   },
   {
-    "label": "Proof",
-    "section": "Proof",
+    "label": "Demonstração",
+    "section": "Demonstração",
     "subgoals": [
-      "Bound partial sums in nested intervals",
-      "Shrink interval widths b_n to 0",
-      "Trap the sum in the limit interval"
+      "Limitar as somas parciais em intervalos encaixados",
+      "Reduzir as larguras dos intervalos b_n até 0",
+      "Aprisionar a soma no intervalo limite"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Check 1/n decreasing to 0",
-      "Sum first 5 terms of sum (-1)^n/n",
-      "Estimate sum approx -0.69 within 1/6"
+      "Verificar que 1/n decresce até 0",
+      "Somar os 5 primeiros termos de (-1)^n/n",
+      "Estimar a soma em aproximadamente -0,69 com erro menor que 1/6"
     ]
   }
 ]

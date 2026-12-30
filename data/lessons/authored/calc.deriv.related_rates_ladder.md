@@ -1,27 +1,27 @@
-# Related rates: sliding ladder
+# Taxas relacionadas: escada deslizante
 
-A sliding ladder links the horizontal and vertical distances through the Pythagorean theorem. Differentiating that relation connects the rates.
+Uma escada deslizante relaciona as distâncias horizontal e vertical por meio do teorema de Pitágoras. Derivar essa relação conecta as taxas.
 
-## The geometric relation
+## A relação geométrica
 
-For a ladder of length \(L\), \(x^2+y^2=L^2\). The length is constant, so its derivative is zero.
+Para uma escada de comprimento \(L\), \(x^2+y^2=L^2\). O comprimento é constante, então sua derivada é zero.
 
-Differentiating gives \(2x\,dx/dt+2y\,dy/dt=0\).
+Derivando, obtém-se \(2x\,dx/dt+2y\,dy/dt=0\).
 
-The relation holds at every instant, which is why differentiating it produces a relation between the rates.
+A relação vale em cada instante, e é por isso que derivá-la produz uma relação entre as taxas.
 
-## Solving for a rate
+## Resolvendo para uma taxa
 
-Substitute the current position and the known rate. Solve for the unknown rate.
+Substitua a posição atual e a taxa conhecida. Resolva para a taxa desconhecida.
 
-Choose a Pythagorean triple so the arithmetic is exact. The signs tell whether a distance is increasing or decreasing.
+Escolha um terno pitagórico para que a aritmética seja exata. Os sinais indicam se uma distância está aumentando ou diminuindo.
 
-A rate is instantaneous, so use the position at that instant, not an average position.
+Uma taxa é instantânea, então use a posição naquele instante, não uma posição média.
 
-## Direction and speed
+## Direção e velocidade
 
-As the top descends, the base moves away from the wall. The speeds are related by the ratio of the two distances.
+À medida que o topo desce, a base se afasta da parede. As velocidades estão relacionadas pela razão entre as duas distâncias.
 
-A common error is to forget that the top’s rate is negative when it moves downward.
+Um erro comum é esquecer que a taxa do topo é negativa quando ele se move para baixo.
 
-The base moves faster when the ladder is nearly vertical, because the ratio \(y/x\) is large.
+A base se move mais rápido quando a escada está quase vertical, porque a razão \(y/x\) é grande.

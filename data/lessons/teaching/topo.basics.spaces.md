@@ -1,26 +1,25 @@
-# Topological spaces
+# Espaços topológicos
 
-## What a Topology Is
+## O que é uma topologia
 
-A topology is a chosen family of subsets declared open. It must contain the empty set and the whole space, and it must be closed under arbitrary unions and finite intersections. Those three requirements are the whole definition, and every later construction in topology respects them.
+Uma topologia é uma família escolhida de subconjuntos declarados abertos. Ela deve conter o conjunto vazio e o espaço todo, e deve ser fechada sob uniões arbitrárias e interseções finitas. Esses três requisitos constituem toda a definição, e toda construção posterior em topologia os respeita.
 
-The definition is deliberately sparse. It does not mention distance, angles or order, so the same set can carry many different topologies. A coarser topology has fewer open sets and makes continuity easier to achieve; a finer topology has more open sets and makes it easier to separate points.
+A definição é deliberadamente enxuta. Ela não menciona distância, ângulos ou ordem, de modo que o mesmo conjunto pode carregar muitas topologias diferentes. Uma topologia mais grosseira tem menos conjuntos abertos e torna a continuidade mais fácil de obter; uma topologia mais fina tem mais conjuntos abertos e torna mais fácil separar pontos.
 
-Comparison with a metric space is useful. Every metric space carries its metric topology, whose open sets are unions of open balls, but a topological space need not come from any metric. This generality is what lets the same arguments apply to function spaces, quotient spaces and algebraic varieties.
+A comparação com um espaço métrico é útil. Todo espaço métrico carrega sua topologia métrica, cujos conjuntos abertos são uniões de bolas abertas, mas um espaço topológico não precisa vir de nenhuma métrica. Essa generalidade é o que permite que os mesmos argumentos se apliquem a espaços de funções, espaços quocientes e variedades algébricas.
 
-## Comparing Topologies
+## Comparando topologias
 
-Two topologies on the same set are compared by inclusion. If every set open in one topology is open in the other, the first is coarser and the second is finer. The discrete topology is the finest possible and the indiscrete topology is the coarsest possible.
+Duas topologias sobre o mesmo conjunto são comparadas por inclusão. Se todo conjunto aberto em uma topologia é aberto na outra, a primeira é mais grosseira e a segunda é mais fina. A topologia discreta é a mais fina possível e a topologia indiscreta é a mais grosseira possível.
 
-Comparison matters because topological properties are not uniform across coarseness. Compactness and connectedness become easier to satisfy in a coarse topology, while the Hausdorff property and separation become easier in a fine one. Continuity from a fixed domain is easier into a coarse codomain and harder into a fine one.
+A comparação importa porque as propriedades topológicas não são uniformes em relação à grosseria. Compacidade e conexidade tornam-se mais fáceis de satisfazer em uma topologia grosseira, enquanto a propriedade de Hausdorff e a separação tornam-se mais fáceis em uma topologia fina. A continuidade a partir de um domínio fixado é mais fácil em um contradomínio grosseiro e mais difícil em um fino.
 
-When a problem asks for the coarsest topology satisfying a condition, the answer is usually a generated topology. One starts with a subbasis, closes under finite intersections, then closes under arbitrary unions. The resulting family is the smallest topology containing the original collection, and it is unique.
+Quando um problema pede a topologia mais grosseira que satisfaz uma condição, a resposta costuma ser uma topologia gerada. Começa-se com uma sub-base, fecha-se sob interseções finitas e, em seguida, fecha-se sob uniões arbitrárias. A família resultante é a menor topologia que contém a coleção original, e ela é única.
 
-## Open Sets in Practice
+## Conjuntos abertos na prática
 
-On a finite set, a topology can be written out completely. The discrete topology on n points has 2 to the n open sets, the indiscrete topology has two, and many intermediate examples exist. Counting open sets is therefore a concrete way to compare topologies.
+Em um conjunto finito, uma topologia pode ser escrita por completo. A topologia discreta sobre n pontos tem 2 elevado a n conjuntos abertos, a topologia indiscreta tem dois, e existem muitos exemplos intermediários. Contar conjuntos abertos é, portanto, uma maneira concreta de comparar topologias.
 
-The particular point topology fixes a point p and declares a set open when it is empty or contains p. The excluded point topology declares a set open when it is the whole space or omits p. Both are legitimate topologies and both are useful as small counterexamples.
+A topologia do ponto particular fixa um ponto p e declara um conjunto aberto quando ele é vazio ou contém p. A topologia do ponto excluído declara um conjunto aberto quando ele é o espaço todo ou omite p. Ambas são topologias legítimas e ambas são úteis como pequenos contraexemplos.
 
-Most arguments in point-set topology use only membership in open sets. To prove that a set is open, exhibit it as a union of basis elements or as a preimage of an open set under a continuous map. To prove that it is not open, find a point with no open neighbourhood contained in the set.
-
+A maioria dos argumentos em topologia geral usa apenas a pertinência a conjuntos abertos. Para provar que um conjunto é aberto, exiba-o como uma união de elementos de uma base ou como a pré-imagem de um conjunto aberto sob uma aplicação contínua. Para provar que ele não é aberto, encontre um ponto sem vizinhança aberta contida no conjunto.

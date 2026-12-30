@@ -1,29 +1,29 @@
 [
   {
-    "label": "Essential surjectivity up to isomorphism",
-    "section": "Essential surjectivity up to isomorphism",
+    "label": "Sobrejetividade essencial a menos de isomorfismo",
+    "section": "Sobrejetividade essencial a menos de isomorfismo",
     "subgoals": [
-      "State the definition and hypotheses in essential surjectivity up to isomorphism",
-      "Compute the finite count or construction in essential surjectivity up to isomorphism",
-      "Test a boundary case or counterexample for essential surjectivity up to isomorphism"
+      "Enunciar a definição e as hipóteses em sobrejetividade essencial a menos de isomorfismo",
+      "Calcular a contagem finita ou a construção em sobrejetividade essencial a menos de isomorfismo",
+      "Testar um caso limite ou contraexemplo para sobrejetividade essencial a menos de isomorfismo"
     ]
   },
   {
-    "label": "Equivalences of discrete categories",
-    "section": "Equivalences of discrete categories",
+    "label": "Equivalências de categorias discretas",
+    "section": "Equivalências de categorias discretas",
     "subgoals": [
-      "State the definition and hypotheses in equivalences of discrete categories",
-      "Compute the finite count or construction in equivalences of discrete categories",
-      "Test a boundary case or counterexample for equivalences of discrete categories"
+      "Enunciar a definição e as hipóteses em equivalências de categorias discretas",
+      "Calcular a contagem finita ou a construção em equivalências de categorias discretas",
+      "Testar um caso limite ou contraexemplo para equivalências de categorias discretas"
     ]
   },
   {
-    "label": "Essentially surjective functors into groupoids",
-    "section": "Essentially surjective functors into groupoids",
+    "label": "Funtores essencialmente sobrejetores em grupoides",
+    "section": "Funtores essencialmente sobrejetores em grupoides",
     "subgoals": [
-      "State the definition and hypotheses in essentially surjective functors into groupoids",
-      "Compute the finite count or construction in essentially surjective functors into groupoids",
-      "Test a boundary case or counterexample for essentially surjective functors into groupoids"
+      "Enunciar a definição e as hipóteses em funtores essencialmente sobrejetores em grupoides",
+      "Calcular a contagem finita ou a construção em funtores essencialmente sobrejetores em grupoides",
+      "Testar um caso limite ou contraexemplo para funtores essencialmente sobrejetores em grupoides"
     ]
   }
 ]

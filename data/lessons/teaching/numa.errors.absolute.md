@@ -1,15 +1,15 @@
-# Absolute and Relative Error
+# Erro absoluto e relativo
 
-**Error:** the absolute error is the size of the difference between an approximation and the true value, and the relative error divides it by the size of the true value.
+**Erro:** o erro absoluto é o tamanho da diferença entre uma aproximação e o valor verdadeiro, e o erro relativo o divide pelo tamanho do valor verdadeiro.
 
-## Two measures of error
+## Duas medidas de erro
 
-The absolute error is $|\hat{x} - x|$, the plain distance between the approximation and the truth. The relative error is that distance divided by $|x|$, the true value, which removes the units and makes the number comparable across scales. A kilometre of absolute error is huge when measuring a computer chip and small when measuring a planet, so the relative error is usually the one that matters.
+O erro absoluto é $|\hat{x} - x|$, a distância simples entre a aproximação e a verdade. O erro relativo é essa distância dividida por $|x|$, o valor verdadeiro, o que remove as unidades e torna o número comparável entre escalas. Um quilômetro de erro absoluto é enorme ao medir um chip de computador e pequeno ao medir um planeta, então o erro relativo costuma ser o que importa.
 
-## Worked: a rounded measurement
+## Resolvido: uma medida arredondada
 
-A quantity with true value one thousand is approximated by nine hundred ninety nine. The absolute error is one, and the relative error is one divided by a thousand, which is 0.001. Approximating five hundred by five hundred and five gives an absolute error of five and a relative error of five over five hundred, which is 0.01, ten times larger than the first.
+Uma grandeza com valor verdadeiro mil é aproximada por novecentos e noventa e nove. O erro absoluto é um, e o erro relativo é um dividido por mil, que é 0,001. Aproximar quinhentos por quinhentos e cinco dá um erro absoluto de cinco e um erro relativo de cinco sobre quinhentos, que é 0,01, dez vezes maior que o primeiro.
 
-## Why relative error is the default
+## Por que o erro relativo é o padrão
 
-Rounding to a fixed number of significant digits keeps the relative error bounded and lets the absolute error grow with the size of the number. Numerical analysis therefore measures accuracy in relative terms almost everywhere. An algorithm is judged good when its relative error stays close to the unit roundoff, not when its absolute error is small in some fixed unit.
+Arredondar para um número fixo de algarismos significativos mantém o erro relativo limitado e permite que o erro absoluto cresça com o tamanho do número. A análise numérica, portanto, mede a precisão em termos relativos em quase todos os casos. Um algoritmo é considerado bom quando seu erro relativo permanece próximo do épsilon de máquina, e não quando seu erro absoluto é pequeno em alguma unidade fixa.

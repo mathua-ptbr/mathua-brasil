@@ -1,46 +1,46 @@
-# Monte Carlo option pricing and variance reduction
+# Precificação de opções por Monte Carlo e redução de variância
 
-Monte Carlo pricing estimates a derivative value by simulating risk-neutral paths, averaging discounted payoffs and quantifying sampling error. Because convergence is slow at rate one over the square root of the number of paths, variance-reduction techniques such as antithetic variates and control variates are used to lower standard error for a fixed simulation budget.
+A precificação por Monte Carlo estima o valor de um derivativo simulando trajetórias sob a medida neutra ao risco, calculando a média dos pagamentos descontados e quantificando o erro amostral. Como a convergência é lenta, à taxa de um sobre a raiz quadrada do número de trajetórias, técnicas de redução de variância, como variáveis antitéticas e variáveis de controle, são usadas para diminuir o erro padrão com um orçamento de simulação fixo.
 
-## Monte Carlo option pricing and variance reduction: definition and assumptions
+## Precificação de opções por Monte Carlo e redução de variância: definição e hipóteses
 
-Let $Y_i$ for $i=1,\dots,n$ be independent identically distributed discounted payoff samples from a risk-neutral simulation. The Monte Carlo estimator is
+Sejam $Y_i$, para $i=1,\dots,n$, amostras independentes e identicamente distribuídas do pagamento descontado de uma simulação sob a medida neutra ao risco. O estimador de Monte Carlo é
 $$\hat V_n=\frac{1}{n}\sum_{i=1}^{n}Y_i.$$
-It is unbiased for the true price $V=E[Y]$ with finite variance $\sigma_Y^2$, and its standard error is
+Ele é não viesado para o preço verdadeiro $V=E[Y]$, com variância finita $\sigma_Y^2$, e seu erro padrão é
 $$SE(\hat V_n)=\frac{s_Y}{\sqrt{n}},$$
-where $s_Y$ is the sample standard deviation of the simulated payoffs. By the central limit theorem an approximate 95 percent confidence interval is $\hat V_n\pm 1.96\,SE(\hat V_n)$ for large $n$. Antithetic variates pair each simulated normal $Z_i$ with $-Z_i$ to produce payoffs $Y_i(Z_i)$ and $Y_i(-Z_i)$ whose average has variance
+em que $s_Y$ é o desvio padrão amostral dos pagamentos simulados. Pelo teorema central do limite, um intervalo de confiança aproximado de 95 por cento é $\hat V_n\pm 1.96\,SE(\hat V_n)$ para $n$ grande. As variáveis antitéticas emparelham cada normal simulada $Z_i$ com $-Z_i$, produzindo pagamentos $Y_i(Z_i)$ e $Y_i(-Z_i)$ cuja média tem variância
 $$\operatorname{Var}\left(\frac{Y(Z)+Y(-Z)}{2}\right)=\frac{\sigma_Y^2+\sigma_{Y}^2}{4}+\frac{2\operatorname{Cov}(Y(Z),Y(-Z))}{4}
 =\frac{\sigma_Y^2}{2}(1+\rho_{\text{anti}}),$$
-where $\rho_{\text{anti}}$ is the correlation between paired payoffs; for negatively correlated pairs this is less than the variance $\sigma_Y^2/2$ of two independent draws, and if $\rho_{\text{anti}}=-1$ the pair average has zero variance. A control variate $X$ with known expectation $\mu_X$ defines
+em que $\rho_{\text{anti}}$ é a correlação entre pagamentos emparelhados; para pares negativamente correlacionados, isso é menor que a variância $\sigma_Y^2/2$ de duas extrações independentes, e se $\rho_{\text{anti}}=-1$ a média do par tem variância nula. Uma variável de controle $X$ com esperança conhecida $\mu_X$ define
 $$Y^*=Y-\beta(X-\mu_X),$$
-which remains unbiased for any constant $\beta$. The variance $\operatorname{Var}(Y)-\beta\operatorname{Cov}(Y,X)+\beta^2\operatorname{Var}(X)$ is minimized at
+que permanece não viesada para qualquer constante $\beta$. A variância $\operatorname{Var}(Y)-\beta\operatorname{Cov}(Y,X)+\beta^2\operatorname{Var}(X)$ é minimizada em
 $$\beta^*=\frac{\operatorname{Cov}(Y,X)}{\operatorname{Var}(X)}.$$
-The formulas assume correct simulation under the risk-neutral measure, independent samples with finite variance and negligible time-discretization bias. When the payoff is nonlinear, antithetic correlation is generally between minus one and one so variance is reduced but not eliminated; when simulating continuous-time processes with Euler or other discretization, there is also a deterministic discretization bias that increases as the time step grows and is distinct from Monte Carlo standard error.
+As fórmulas pressupõem simulação correta sob a medida neutra ao risco, amostras independentes com variância finita e viés de discretização temporal desprezível. Quando o pagamento é não linear, a correlação antitética fica em geral entre menos um e um, de modo que a variância é reduzida, mas não eliminada; ao simular processos em tempo contínuo com Euler ou outra discretização, há também um viés determinístico de discretização que aumenta conforme o passo de tempo cresce e que é distinto do erro padrão de Monte Carlo.
 
-## Monte Carlo option pricing and variance reduction: derivation and core formulas
+## Precificação de opções por Monte Carlo e redução de variância: dedução e fórmulas centrais
 
-Unbiasedness follows from linearity of expectation: $E[\hat V_n]=\frac{1}{n}\sum E[Y_i]=E[Y]=V$. For independent samples, $\operatorname{Var}(\hat V_n)=\frac{1}{n^2}\sum_{i=1}^n\operatorname{Var}(Y_i)=\sigma_Y^2/n$, so taking square roots gives the standard error formula; the sample standard deviation $s_Y$ estimates $\sigma_Y$. The central limit theorem justifies normal confidence intervals asymptotically. For antithetic variates, define $Z$ and $-Z$ as standard normal inputs to a path simulation. Each has the same variance $\sigma_Y^2$, and by symmetry under the normal distribution the pair average is unbiased. The variance of the pair average is $\frac{1}{4}[\operatorname{Var}(Y(Z))+\operatorname{Var}(Y(-Z))+2\operatorname{Cov}(Y(Z),Y(-Z))]=\frac{1}{2}\sigma_Y^2(1+\rho_{\text{anti}})$. For a linear payoff in $Z$, $Y(Z)=a+bZ$ and $Y(-Z)=a-bZ$ are perfectly negatively correlated with $\rho=-1$, so the average is constant $a$ and variance vanishes; a nonlinear payoff has residual correlation above minus one. For the control variate, write $\operatorname{Var}(Y-\beta(X-\mu_X))=\operatorname{Var}(Y)-2\beta\operatorname{Cov}(Y,X)+\beta^2\operatorname{Var}(X)$. Differentiating with respect to $\beta$ gives $-2\operatorname{Cov}(Y,X)+2\beta\operatorname{Var}(X)=0$, so $\beta^*=\operatorname{Cov}(Y,X)/\operatorname{Var}(X)$, and the second derivative $2\operatorname{Var}(X)>0$ confirms a minimum. In practice $\beta$ is estimated from pilot simulations or analytic moments; a zero correlation gives $\beta^*=0$ and no variance reduction.
+A ausência de viés decorre da linearidade da esperança: $E[\hat V_n]=\frac{1}{n}\sum E[Y_i]=E[Y]=V$. Para amostras independentes, $\operatorname{Var}(\hat V_n)=\frac{1}{n^2}\sum_{i=1}^n\operatorname{Var}(Y_i)=\sigma_Y^2/n$, de modo que extrair a raiz quadrada fornece a fórmula do erro padrão; o desvio padrão amostral $s_Y$ estima $\sigma_Y$. O teorema central do limite justifica intervalos de confiança normais assintoticamente. Para variáveis antitéticas, defina $Z$ e $-Z$ como entradas normais padrão de uma simulação de trajetória. Cada uma tem a mesma variância $\sigma_Y^2$ e, por simetria sob a distribuição normal, a média do par é não viesada. A variância da média do par é $\frac{1}{4}[\operatorname{Var}(Y(Z))+\operatorname{Var}(Y(-Z))+2\operatorname{Cov}(Y(Z),Y(-Z))]=\frac{1}{2}\sigma_Y^2(1+\rho_{\text{anti}})$. Para um pagamento linear em $Z$, $Y(Z)=a+bZ$ e $Y(-Z)=a-bZ$ são perfeitamente negativamente correlacionados com $\rho=-1$, de modo que a média é constante $a$ e a variância se anula; um pagamento não linear tem correlação residual acima de menos um. Para a variável de controle, escreva $\operatorname{Var}(Y-\beta(X-\mu_X))=\operatorname{Var}(Y)-2\beta\operatorname{Cov}(Y,X)+\beta^2\operatorname{Var}(X)$. Derivando em relação a $\beta$, obtém-se $-2\operatorname{Cov}(Y,X)+2\beta\operatorname{Var}(X)=0$, logo $\beta^*=\operatorname{Cov}(Y,X)/\operatorname{Var}(X)$, e a segunda derivada $2\operatorname{Var}(X)>0$ confirma um mínimo. Na prática, $\beta$ é estimado a partir de simulações piloto ou de momentos analíticos; correlação nula dá $\beta^*=0$ e nenhuma redução de variância.
 
-## Monte Carlo option pricing and variance reduction: worked example and boundary cases
+## Precificação de opções por Monte Carlo e redução de variância: exemplo resolvido e casos-limite
 
-Suppose a Monte Carlo option price estimator uses $n=10{,}000$ independent paths and has sample standard deviation $s=5$ dollars. The standard error is
-$$SE=\frac{5}{\sqrt{10{,}000}}=\frac{5}{100}=0.05\text{ dollars}.$$
-An approximate 95 percent confidence interval has half-width $1.96\times 0.05\approx 0.098$ dollars. Looking at antithetic variates, if a single-sample estimator has variance 100 and antithetic pairing produces correlation $-0.50$ between paired payoffs, the variance of the average of one pair is
-$$\frac{100}{2}(1-0.50)=25.00,$$
-compared with variance 50 for two independent draws; the pair average has standard deviation 5 rather than 7.07. With a control variate whose covariance with the payoff is 60 and whose own variance is 100, the optimal coefficient is
-$$\beta^*=\frac{60}{100}=0.60.$$
-At the boundary of zero correlation $\rho_{\text{anti}}=0$, antithetic pairs have variance $\sigma_Y^2/2$, the same as two independent draws; for a perfectly negatively correlated linear payoff $\rho_{\text{anti}}=-1$ the pair average has zero variance. At the boundary $n=1$ the standard error equals the payoff standard deviation itself.
+Suponha que um estimador de preço de opção por Monte Carlo use $n=10.000$ trajetórias independentes e tenha desvio padrão amostral $s=5$ dólares. O erro padrão é
+$$SE=\frac{5}{\sqrt{10.000}}=\frac{5}{100}=0,05\text{ dólares}.$$
+Um intervalo de confiança aproximado de 95 por cento tem semi-largura $1.96\times 0,05\approx 0,098$ dólares. Quanto às variáveis antitéticas, se um estimador de amostra única tem variância 100 e o emparelhamento antitético produz correlação $-0,50$ entre pagamentos emparelhados, a variância da média de um par é
+$$\frac{100}{2}(1-0,50)=25,00,$$
+comparada com variância 50 para duas extrações independentes; a média do par tem desvio padrão 5 em vez de 7,07. Com uma variável de controle cuja covariância com o pagamento é 60 e cuja própria variância é 100, o coeficiente ótimo é
+$$\beta^*=\frac{60}{100}=0,60.$$
+No caso-limite de correlação nula $\rho_{\text{anti}}=0$, os pares antitéticos têm variância $\sigma_Y^2/2$, a mesma de duas extrações independentes; para um pagamento linear perfeitamente negativamente correlacionado $\rho_{\text{anti}}=-1$, a média do par tem variância nula. No caso-limite $n=1$, o erro padrão é igual ao próprio desvio padrão do pagamento.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that doubling the number of simulated paths halves the standard error is false. Standard error scales as $1/\sqrt{n}$; with $s=5$ dollars and $n=10{,}000$ paths the standard error is 0.05 dollars, while doubling to $n=20{,}000$ paths gives
-$$SE=\frac{5}{\sqrt{20{,}000}}\approx 0.04\text{ dollars},$$
-not 0.025 dollars. To halve the standard error from 0.05 to 0.025 dollars requires quadrupling the paths to $40{,}000$, because $(1/2)^2=1/4$ in the variance. The calculation satisfies independent sampling with finite variance and shows the slow square-root convergence rate that motivates variance reduction.
+A afirmação de que dobrar o número de trajetórias simuladas reduz o erro padrão pela metade é falsa. O erro padrão escala como $1/\sqrt{n}$; com $s=5$ dólares e $n=10.000$ trajetórias, o erro padrão é 0,05 dólares, enquanto dobrar para $n=20.000$ trajetórias dá
+$$SE=\frac{5}{\sqrt{20.000}}\approx 0,04\text{ dólares},$$
+e não 0,025 dólares. Para reduzir o erro padrão pela metade, de 0,05 para 0,025 dólares, é preciso quadruplicar as trajetórias para $40.000$, pois $(1/2)^2=1/4$ na variância. O cálculo satisfaz a amostragem independente com variância finita e mostra a lenta taxa de convergência em raiz quadrada que motiva a redução de variância.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to report the standard deviation of simulated payoffs as the standard error, forgetting to divide by $\sqrt{n}$, or to build confidence intervals with the wrong multiplier or too few samples for the central limit approximation. Another error is to assume antithetic variates always reduce variance; if the payoff is not monotone or the pairing induces positive correlation, variance can increase, so the negative correlation must be checked. Control variates require knowing the control's expectation exactly and estimating $\beta$ without bias, and combining variance reduction with time-stepping requires separating discretization bias from statistical error. In a risk-neutral simulation, using the physical drift instead of the risk-free or risk-neutral drift produces a biased price regardless of how many paths are simulated.
+Um erro comum é reportar o desvio padrão dos pagamentos simulados como erro padrão, esquecendo de dividir por $\sqrt{n}$, ou construir intervalos de confiança com o multiplicador errado ou com amostras insuficientes para a aproximação pelo teorema central do limite. Outro erro é supor que as variáveis antitéticas sempre reduzem a variância; se o pagamento não é monótono ou se o emparelhamento induz correlação positiva, a variância pode aumentar, de modo que a correlação negativa deve ser verificada. As variáveis de controle exigem conhecer exatamente a esperança da variável de controle e estimar $\beta$ sem viés, e combinar redução de variância com passos de tempo exige separar o viés de discretização do erro estatístico. Em uma simulação sob a medida neutra ao risco, usar o drift físico em vez do drift livre de risco ou neutro ao risco produz um preço viesado, independentemente de quantas trajetórias sejam simuladas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the Feynman-Kac risk-neutral expectation, geometric Brownian motion simulation and antithetic variance-reduction methods. It leads to stochastic-volatility and local-volatility Monte Carlo pricing, quasi-Monte Carlo and multilevel methods, and the confidence-interval and error-analysis practices used to validate numerical derivative prices.
+Esta aula se apoia na esperança neutra ao risco de Feynman-Kac, na simulação do movimento browniano geométrico e em métodos antitéticos de redução de variância. Ela conduz à precificação por Monte Carlo com volatilidade estocástica e volatilidade local, a métodos quasi-Monte Carlo e multinível, e às práticas de intervalo de confiança e análise de erro usadas para validar preços numéricos de derivativos.

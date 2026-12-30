@@ -1,29 +1,29 @@
 [
   {
-    "label": "Translation invariance and scaling",
-    "section": "Translation invariance and scaling",
+    "label": "Invariância por translação e homogeneidade",
+    "section": "Invariância por translação e escalonamento",
     "subgoals": [
-      "Apply translation invariance and positive homogeneity to compute $\\rho(aX+c)$",
-      "Interpret deterministic shifts and scaling in capital terms",
-      "Check affine behavior for $a=1$ and $a=0$"
+      "Aplicar a invariância por translação e a homogeneidade positiva para calcular $\\rho(aX+c)$",
+      "Interpretar deslocamentos determinísticos e escalonamento em termos de capital",
+      "Verificar o comportamento afim para $a=1$ e $a=0$"
     ]
   },
   {
-    "label": "Subadditivity and diversification benefit",
-    "section": "Subadditivity and diversification benefit",
+    "label": "Subaditividade e benefício da diversificação",
+    "section": "Subaditividade e benefício de diversificação",
     "subgoals": [
-      "Compute the diversification benefit $\\rho(X)+\\rho(Y)-\\rho(X+Y)$",
-      "Verify subadditivity and interpret positive benefit",
-      "Use independence of two default risks to show VaR can fail subadditivity"
+      "Calcular o benefício da diversificação $\\rho(X)+\\rho(Y)-\\rho(X+Y)$",
+      "Verificar a subaditividade e interpretar o benefício positivo",
+      "Usar a independência de dois riscos de inadimplência para mostrar que o VaR pode falhar na subaditividade"
     ]
   },
   {
-    "label": "Convex combinations of coherent risk measures",
-    "section": "Convex combinations of coherent risk measures",
+    "label": "Combinações convexas de medidas de risco coerentes",
+    "section": "Combinações convexas de medidas de risco coerentes",
     "subgoals": [
-      "Compute a convex combination $w\\rho_1+(1-w)\\rho_2$",
-      "Verify that the weights are nonnegative and sum to one",
-      "Explain why convex combinations preserve all four coherence axioms"
+      "Calcular uma combinação convexa $w\\rho_1+(1-w)\\rho_2$",
+      "Verificar que os pesos são não negativos e somam um",
+      "Explicar por que as combinações convexas preservam todos os quatro axiomas de coerência"
     ]
   }
 ]

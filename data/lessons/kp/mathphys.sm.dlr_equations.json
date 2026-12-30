@@ -1,29 +1,29 @@
 [
   {
-    "label": "Consistency of Gibbs specifications and the DLR condition",
-    "section": "Consistency of Gibbs specifications and the DLR condition",
+    "label": "Consistência das especificações de Gibbs e a condição DLR",
+    "section": "Consistência das especificações de Gibbs e a condição DLR",
     "subgoals": [
-      "Compute single-site conditional probabilities and expectations gamma_{0}(sigma_0 | eta) = tanh(beta J sum eta_y)",
-      "Verify the specification consistency identity gamma_Lambda gamma_Delta = gamma_Lambda for nested boxes",
-      "Check the DLR equilibrium identity <sigma_0> = <tanh(beta J sum sigma_y)> on concrete states"
+      "Calcular probabilidades condicionais de sítio único e esperanças gamma_{0}(sigma_0 | eta) = tanh(beta J sum eta_y)",
+      "Verificar a identidade de consistência da especificação gamma_Lambda gamma_Delta = gamma_Lambda para caixas aninhadas",
+      "Verificar a identidade de equilíbrio DLR <sigma_0> = <tanh(beta J sum sigma_y)> em estados concretos"
     ]
   },
   {
-    "label": "Existence by compactness and convex structure of G(gamma)",
-    "section": "Existence by compactness and convex structure of G(gamma)",
+    "label": "Existência por compacidade e estrutura convexa de G(gamma)",
+    "section": "Existência por compacidade e estrutura convexa de G(gamma)",
     "subgoals": [
-      "Use compactness of S^(Z^d) and quasilocality to extract infinite-volume DLR limit points",
-      "Distinguish extremal pure phases from non-extremal convex mixtures using long-range correlations",
-      "Identify why non-compact spin spaces in d <= 2 can lack tight subsequences and fail DLR existence"
+      "Usar a compacidade de S^(Z^d) e a quasilocalidade para extrair pontos limite DLR de volume infinito",
+      "Distinguir fases puras extremas de misturas convexas não extremas usando correlações de longo alcance",
+      "Identificar por que espaços de spin não compactos em d <= 2 podem carecer de subsequências tight e falhar na existência DLR"
     ]
   },
   {
-    "label": "Phase coexistence as non-uniqueness of DLR states",
-    "section": "Phase coexistence as non-uniqueness of DLR states",
+    "label": "Coexistência de fases como não unicidade dos estados DLR",
+    "section": "Coexistência de fases como não unicidade dos estados DLR",
     "subgoals": [
-      "Compute magnetization and connected correlation of a convex combination alpha mu^+ + (1 - alpha) mu^-",
-      "Characterize first-order phase transitions by non-uniqueness |G(gamma)| > 1 under boundary variation",
-      "Count extremal Gibbs states at low temperature for Ising and q-state Potts models"
+      "Calcular a magnetização e a correlação conectada de uma combinação convexa alpha mu^+ + (1 - alpha) mu^-",
+      "Caracterizar transições de fase de primeira ordem pela não unicidade |G(gamma)| > 1 sob variação de contorno",
+      "Contar estados de Gibbs extremos a baixa temperatura para os modelos de Ising e de Potts com q estados"
     ]
   }
 ]

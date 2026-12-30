@@ -1,29 +1,29 @@
 [
   {
-    "label": "The finite subcover property",
-    "section": "The finite subcover property",
+    "label": "A propriedade da subcobertura finita",
+    "section": "A propriedade da subcobertura finita",
     "subgoals": [
-      "Take an arbitrary open cover",
-      "Select finitely many members",
-      "Require them alone to cover"
+      "Tomar uma cobertura aberta arbitrária",
+      "Selecionar finitos membros",
+      "Exigir que apenas eles cubram"
     ]
   },
   {
-    "label": "Compact and sequentially compact",
-    "section": "Compact and sequentially compact",
+    "label": "Compacto e sequencialmente compacto",
+    "section": "Compacto e sequencialmente compacto",
     "subgoals": [
-      "Extract a convergent subsequence",
-      "Show a missing subcover contradicts it",
-      "Identify the two properties"
+      "Extrair uma subsequência convergente",
+      "Mostrar que uma subcobertura ausente contradiz isso",
+      "Identificar as duas propriedades"
     ]
   },
   {
-    "label": "Continuity and closed bounded",
-    "section": "Continuity and closed bounded",
+    "label": "Continuidade e fechado limitado",
+    "section": "Continuidade e fechado limitado",
     "subgoals": [
-      "Push the compact set through the function",
-      "Identify closed bounded sets on the line",
-      "Keep the converse as a theorem of Euclidean space"
+      "Levar o conjunto compacto pela função",
+      "Identificar conjuntos fechados e limitados na reta",
+      "Manter a recíproca como teorema do espaço euclidiano"
     ]
   }
 ]

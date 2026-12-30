@@ -1,45 +1,45 @@
-# Convex hull: Graham scan and Andrew's monotone chain
+# Envoltória convexa: varredura de Graham e cadeia monótona de Andrew
 
-Sorting points by angle or x-coordinate and popping non-left turns builds the 2D convex hull in O(n log n) time, matching the sorting lower bound. This lesson develops Convex hull: Graham scan and Andrew's monotone chain by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Ordenar pontos por ângulo ou coordenada x e remover as curvas que não são à esquerda constrói a envoltória convexa 2D em tempo O(n log n), correspondendo ao limite inferior da ordenação. Esta lição desenvolve Envoltória convexa: varredura de Graham e cadeia monótona de Andrew fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Convex hull: Graham scan and Andrew's monotone chain: definitions and notation
+## Envoltória convexa: varredura de Graham e cadeia monótona de Andrew: definições e notação
 
-Sorting points by angle or x-coordinate and popping non-left turns builds the 2D convex hull in O(n log n) time, matching the sorting lower bound. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Ordenar pontos por ângulo ou coordenada x e remover as curvas que não são à esquerda constrói a envoltória convexa 2D em tempo O(n log n), correspondendo ao limite inferior da ordenação. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Convex hull: Graham scan and Andrew's monotone chain: core result
+## Envoltória convexa: varredura de Graham e cadeia monótona de Andrew: resultado central
 
-The central claim for Convex hull: Graham scan and Andrew's monotone chain is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Sorting points by angle or x-coordinate and popping non-left turns builds the 2D convex hull in O(n log n) time, matching the sorting lower bound. The derivation below records the structural reason this works.
+A afirmação central para Envoltória convexa: varredura de Graham e cadeia monótona de Andrew é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Ordenar pontos por ângulo ou coordenada x e remover as curvas que não são à esquerda constrói a envoltória convexa 2D em tempo O(n log n), correspondendo ao limite inferior da ordenação. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Convex hull: Graham scan and Andrew's monotone chain: worked patterns
+## Envoltória convexa: varredura de Graham e cadeia monótona de Andrew: padrões resolvidos
 
-Practice for Convex hull: Graham scan and Andrew's monotone chain varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para Envoltória convexa: varredura de Graham e cadeia monótona de Andrew varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Convex hull: Graham scan and Andrew's monotone chain: Sorting points by angle or x-coordinate and popping non-left turns builds the 2D convex hull in O(n log n) time, matching the sorting lower bound.
+Envoltória convexa: varredura de Graham e cadeia monótona de Andrew: ordenar pontos por ângulo ou coordenada x e remover as curvas que não são à esquerda constrói a envoltória convexa 2D em tempo O(n log n), correspondendo ao limite inferior da ordenação.
 
-## Theorem
+## Teorema
 
-Under the definitions of Convex hull: Graham scan and Andrew's monotone chain, every finite instance satisfies the characterization summarized here: Sorting points by angle or x-coordinate and popping non-left turns builds the 2D convex hull in O(n log n) time, matching the sorting lower bound.
+Sob as definições de Envoltória convexa: varredura de Graham e cadeia monótona de Andrew, toda instância finita satisfaz a caracterização aqui resumida: ordenar pontos por ângulo ou coordenada x e remover as curvas que não são à esquerda constrói a envoltória convexa 2D em tempo O(n log n), correspondendo ao limite inferior da ordenação.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A model for Convex hull: Graham scan and Andrew's monotone chain has 20 degrees of freedom and 3 independent constraints are imposed. How many remain?
+Um modelo para Envoltória convexa: varredura de Graham e cadeia monótona de Andrew tem 20 graus de liberdade e 3 restrições independentes são impostas. Quantos permanecem?
 
-The answer is **17**. Each independent constraint removes one degree of freedom, so 20 minus 3 = 17 remains.
+A resposta é **17**. Cada restrição independente remove um grau de liberdade, então 20 menos 3 = 17 permanecem.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Convex hull: Graham scan and Andrew's monotone chain drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Envoltória convexa: varredura de Graham e cadeia monótona de Andrew abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Convex hull: Graham scan and Andrew's monotone chain is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Envoltória convexa: varredura de Graham e cadeia monótona de Andrew é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cross-product orientation and segment intersection and Merge sort: merging, stability and recurrence. It provides the foundation for Rotating calipers: diameter and minimum bounding box, Half-plane intersection and linear programming in 2D and Voronoi diagrams, Delaunay triangulations and duality.
+Esta lição se apoia em Orientação pelo produto vetorial e interseção de segmentos e em Merge sort: intercalação, estabilidade e recorrência. Ela fornece a base para Paquímetros rotativos: diâmetro e caixa delimitadora mínima, Interseção de semiplanos e programação linear em 2D e Diagramas de Voronoi, triangulações de Delaunay e dualidade.

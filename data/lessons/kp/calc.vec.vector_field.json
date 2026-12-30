@@ -1,46 +1,46 @@
 [
   {
-    "label": "A Vector at Every Point",
-    "section": "A Vector at Every Point",
+    "label": "Um vetor em cada ponto",
+    "section": "Um Vetor em Cada Ponto",
     "subgoals": [
-      "Explain a vector at every point",
-      "Apply a vector at every point in a worked problem"
+      "Explicar um vetor em cada ponto",
+      "Aplicar um vetor em cada ponto em um problema resolvido"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "An arrow at every point",
-      "caption": "The arrows are not a trajectory. Each one is the vector the field assigns to that point, and the streamlines are the curves that follow them. The loop is the path the integrals use.",
+      "title": "Uma seta em cada ponto",
+      "caption": "As setas não são uma trajetória. Cada uma é o vetor que o campo associa àquele ponto, e as linhas de corrente são as curvas que as seguem. O laço é o caminho usado pelas integrais.",
       "params": {
         "preset": "source",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "What does one arrow in this figure represent?",
+        "question": "O que uma seta nesta figura representa?",
         "options": [
-          "The value of a scalar function at that point",
-          "The vector assigned to that point",
-          "The path a particle has already travelled"
+          "O valor de uma função escalar naquele ponto",
+          "O vetor associado àquele ponto",
+          "O caminho que uma partícula já percorreu"
         ],
         "answer": 1,
-        "explain": "A vector field assigns a vector to each point. The arrow is that vector, so it shows direction and relative size, not a history of motion."
+        "explain": "Um campo vetorial associa um vetor a cada ponto. A seta é esse vetor, então ela mostra direção e tamanho relativo, não um histórico de movimento."
       }
     }
   },
   {
-    "label": "Divergence and Curl",
-    "section": "Divergence and Curl",
+    "label": "Divergente e rotacional",
+    "section": "Divergente e Rotacional",
     "subgoals": [
-      "Explain divergence and curl",
-      "Apply divergence and curl in a worked problem"
+      "Explicar divergente e rotacional",
+      "Aplicar divergente e rotacional em um problema resolvido"
     ]
   },
   {
-    "label": "Evaluating a Field",
-    "section": "Evaluating a Field",
+    "label": "Calcular o valor de um campo",
+    "section": "Calculando um Campo",
     "subgoals": [
-      "Explain evaluating a field",
-      "Apply evaluating a field in a worked problem"
+      "Explicar como calcular o valor de um campo",
+      "Aplicar o cálculo do valor de um campo em um problema resolvido"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inverse of exponentiation",
-    "section": "The inverse of exponentiation",
+    "label": "O inverso da exponenciação",
+    "section": "O inverso da exponenciação",
     "subgoals": [
-      "List the powers of the primitive root",
-      "Match the target residue",
-      "Read the exponent"
+      "Listar as potências da raiz primitiva",
+      "Encontrar o resíduo alvo",
+      "Ler o expoente"
     ]
   },
   {
-    "label": "Worked: a logarithm modulo 11",
-    "section": "Worked: a logarithm modulo 11",
+    "label": "Resolvido: um logaritmo módulo 11",
+    "section": "Resolvido: um logaritmo módulo 11",
     "subgoals": [
-      "Enumerate 2^1 through 2^10",
-      "Find 9 at exponent 6",
-      "Read x = 6"
+      "Enumerar 2^1 até 2^10",
+      "Encontrar 9 no expoente 6",
+      "Ler x = 6"
     ]
   },
   {
-    "label": "Hardness and cryptography",
-    "section": "Hardness and cryptography",
+    "label": "Dificuldade e criptografia",
+    "section": "Dificuldade e criptografia",
     "subgoals": [
-      "Compare exponentiation with its inverse",
-      "Note the exponential naive attack",
-      "Choose a prime with a large factor in p - 1"
+      "Comparar a exponenciação com seu inverso",
+      "Observar o ataque ingênuo exponencial",
+      "Escolher um primo com um fator grande em p - 1"
     ]
   }
 ]

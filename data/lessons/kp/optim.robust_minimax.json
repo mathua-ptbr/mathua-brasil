@@ -1,29 +1,29 @@
 [
   {
-    "label": "Uncertainty set",
-    "section": "The uncertainty set",
+    "label": "Conjunto de incerteza",
+    "section": "O conjunto de incerteza",
     "subgoals": [
-      "Choose box, ball or polytope",
-      "Trade guarantee against average",
-      "State the set explicitly"
+      "Escolher caixa, bola ou politopo",
+      "Trocar garantia por média",
+      "Declarar o conjunto explicitamente"
     ]
   },
   {
-    "label": "Tractability",
-    "section": "Tractability",
+    "label": "Tratabilidade",
+    "section": "Tratabilidade",
     "subgoals": [
-      "Keep the inner maximum closed form",
-      "Preserve linear or conic structure",
-      "Reject an intractable loss"
+      "Manter o máximo interno em forma fechada",
+      "Preservar a estrutura linear ou cônica",
+      "Rejeitar uma perda intratável"
     ]
   },
   {
-    "label": "Conservatism",
-    "section": "Conservatism",
+    "label": "Conservadorismo",
+    "section": "Conservadorismo",
     "subgoals": [
-      "Locate the worst-case corner",
-      "Temper the set",
-      "Penalise deviation from nominal"
+      "Localizar o vértice de pior caso",
+      "Suavizar o conjunto",
+      "Penalizar o desvio em relação ao nominal"
     ]
   }
 ]

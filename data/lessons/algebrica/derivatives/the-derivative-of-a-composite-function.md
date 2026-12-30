@@ -1,129 +1,129 @@
-> Content sourced from [Algebrica](https://algebrica.org/the-derivative-of-a-composite-function/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/the-derivative-of-a-composite-function/), CC BY-NC 4.0
 
-## The chain rule
+## A regra da cadeia
 
-Let \( g \) be differentiable at \( x \), and let \( f \) be differentiable at \( z = g(x) \). Then the composite function \( y = f(g(x)) \) is differentiable at \( x \), and its [derivative](<../derivative/>) is the product of the derivative of \( f \) evaluated at \( g(x) \) and the derivative of \( g \) at \( x \):
+Seja \( g \) diferenciável em \( x \), e seja \( f \) diferenciável em \( z = g(x) \). Então a função composta \( y = f(g(x)) \) é diferenciável em \( x \), e sua [derivada](<../derivative/>) é o produto da derivada de \( f \) calculada em \( g(x) \) pela derivada de \( g \) em \( x \):
 
 \[D[f(g(x))] = f'(g(x)) \cdot g'(x) \]
 
-This result is known as the chain rule. It states that to differentiate a composite function, one multiplies the derivative of the outer function, evaluated at the inner function, by the derivative of the inner function.
+Esse resultado é conhecido como regra da cadeia. Ele afirma que, para derivar uma função composta, multiplica-se a derivada da função externa, calculada na função interna, pela derivada da função interna.
 
-In Leibniz notation, if \( y = f(u) \) and \( u = g(x) \), the chain rule takes the form:
+Na notação de Leibniz, se \( y = f(u) \) e \( u = g(x) \), a regra da cadeia assume a forma:
 
 \[\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx} \]
 
-## Proof
+## Demonstração
 
-To prove that \(D[f(g(x))] = f'(g(x)) \cdot g'(x)\) we calculate the following [limit](<../limits/>):
+Para provar que \(D[f(g(x))] = f'(g(x)) \cdot g'(x)\), calculamos o seguinte [limite](<../limits/>):
 
 \[D[f(g(x))] = \lim_{h \to 0} \frac{f(g(x + h))-f(g(x))}{h} \]
 
 
-Let \( z = g(x) \), then \( g(x+h)-g(x) = \Delta z. \) This implies that \( g(x+h) = g(x) + \Delta z. \) The limit becomes:
+Seja \( z = g(x) \), então \( g(x+h)-g(x) = \Delta z. \) Isso implica que \( g(x+h) = g(x) + \Delta z. \) O limite se torna:
 
 \[D[f(g(x))] = \lim_{h \to 0} \frac{f(z+\Delta z)-f(z)}{h} \]
 
 
-Multiplying both the numerator and the denominator by \( \Delta z \), we get:
+Multiplicando tanto o numerador quanto o denominador por \( \Delta z \), obtemos:
 
 \[\begin{aligned} D[f(g(x))] &= \lim_{h \to 0} \frac{f(z + \Delta z)-f(z)}{\Delta z} \cdot \frac{\Delta z}{h} \\\\[0.5em] &= \lim_{h \to 0} \frac{f(z + \Delta z)-f(z)}{\Delta z} \cdot \frac{g(x + h)-g(x)}{h} \\\\[0.8em] &= f'(z) \cdot g'(x)\\\\[1em] &= f'(g(x)) \cdot g'(x) \end{aligned} \]
 
-This argument assumes \( \Delta z \neq 0 \) for \( h \) sufficiently small. A complete proof handles the case \( \Delta z = 0 \) separately via an auxiliary function; the conclusion is the same.
+Esse argumento pressupõe \( \Delta z \neq 0 \) para \( h \) suficientemente pequeno. Uma demonstração completa trata o caso \( \Delta z = 0 \) separadamente por meio de uma função auxiliar; a conclusão é a mesma.
 
 
-In the case of powers of a function, the rule generalizes as follows:
+No caso de potências de uma função, a regra se generaliza da seguinte forma:
 
 \[D[f(x)^a] = a[f(x)]^{a-1}f'(x) \]
 
-## Example 1
+## Exemplo 1
 
-Let’s compute the derivative of the following composite function:
+Vamos calcular a derivada da seguinte função composta:
 
 \[y = f(g(x)) = \sin(3x^2 + 2x) \]
 
-In this case, we have:
+Nesse caso, temos:
 
-  * The inner function \( g(x) = 3x^2 + 2x \)
-  * The outer function \( f(t) = \sin(t) \), where \( t = g(x) = 3x^2 + 2x \)
+  * A função interna \( g(x) = 3x^2 + 2x \)
+  * A função externa \( f(t) = \sin(t) \), em que \( t = g(x) = 3x^2 + 2x \)
 
 
-The outer function is \( f(t) = \sin(t) \). Its derivative is:
+A função externa é \( f(t) = \sin(t) \). Sua derivada é:
 
 \[f'(t) = \cos(t) \]
 
-Substituting \( t = g(x) \):
+Substituindo \( t = g(x) \):
 
 \[f'(g(x)) = \cos(3x^2 + 2x) \]
 
 
-The inner function is \( g(x) = 3x^2 + 2x \). Its derivative is:
+A função interna é \( g(x) = 3x^2 + 2x \). Sua derivada é:
 
 \[g'(x) = 6x + 2 \]
 
-Applying the chain rule we obtain:
+Aplicando a regra da cadeia, obtemos:
 
 \[D[f(g(x))] = f'(g(x)) \cdot g'(x) \]
 
-The result is:
+O resultado é:
 
 \[(6x + 2)\cos(3x^2 + 2x)\]
 
-###### Explore the case of [composite power functions](<derivative-of-composite-power-functions/>), specifically the calculation of the derivative of functions of the type: \[D[f(x)^{g(x)}] \]
+###### Explore o caso das [funções potência compostas](<derivative-of-composite-power-functions/>), especificamente o cálculo da derivada de funções do tipo: \[D[f(x)^{g(x)}] \]
 
-## Extension to multiple compositions
+## Extensão para múltiplas composições
 
-The chain rule can be extended to compositions involving three or more functions. For example, given \( y = f(g(h(x))) \), the derivative is:
+A regra da cadeia pode ser estendida para composições envolvendo três ou mais funções. Por exemplo, dada \( y = f(g(h(x))) \), a derivada é:
 
 \[D[f(g(h(x)))] = f'(g(h(x))) \cdot g'(h(x)) \cdot h'(x) \]
 
-Each factor represents the derivative of a function in the composition, evaluated at the composition of all subsequent functions. This pattern generalises to any finite number of nested functions. For \( y = f_1(f_2(\cdots f_n(x)\cdots)) \), the derivative is given by the product:
+Cada fator representa a derivada de uma função na composição, calculada na composição de todas as funções subsequentes. Esse padrão se generaliza para qualquer número finito de funções aninhadas. Para \( y = f_1(f_2(\cdots f_n(x)\cdots)) \), a derivada é dada pelo produto:
 
 \[f_1'(f_2(\cdots f_n(x)\cdots)) \cdot f_2'(f_3(\cdots f_n(x)\cdots)) \cdots f_{n-1}'(f_n(x)) \cdot f_n'(x) \]
 
-In practical applications, differentiation proceeds from the outermost function inward, with each derivative computed in sequence and the results multiplied together.
+Em aplicações práticas, a derivação procede da função mais externa para dentro, com cada derivada calculada em sequência e os resultados multiplicados entre si.
 
 
-As an example, consider \( y = \sin(e^{3x}) \). The composition involves three functions:
+Como exemplo, considere \( y = \sin(e^{3x}) \). A composição envolve três funções:
 
 \[\begin{align} h(x) &= 3x \\\\[6pt] g(t) &= e^t \\\\[6pt] f(s) &= \sin(s) \end{align} \]
 
-Applying the chain rule from the outside inward we obtain:
+Aplicando a regra da cadeia de fora para dentro, obtemos:
 
 \[\begin{align} D[\sin(e^{3x})] &= \cos(e^{3x}) \cdot e^{3x} \cdot 3 \\\\[6pt] &= 3e^{3x}\cos(e^{3x}) \end{align} \]
 
-## Example 2
+## Exemplo 2
 
-Consider the following function:
+Considere a seguinte função:
 
 \[y = \ln\left(e^{x^2} + 1\right) \]
 
-The composition involves three functions:
+A composição envolve três funções:
 
 \[\begin{align} h(x) &= x^2 \\\\[6pt] g(t) &= e^t + 1 \\\\[6pt] f(s) &= \ln(s) \end{align} \]
 
 
-The derivative of the outer function \( f(s) = \ln(s) \) is \( f'(s) = \frac{1}{s} \), evaluated at \( s = g(h(x)) = e^{x^2} + 1 \):
+A derivada da função externa \( f(s) = \ln(s) \) é \( f'(s) = \frac{1}{s} \), calculada em \( s = g(h(x)) = e^{x^2} + 1 \):
 
 \[f'(g(h(x))) = \frac{1}{e^{x^2} + 1} \]
 
-The derivative of the middle function \( g(t) = e^t + 1 \) is \( g'(t) = e^t \), evaluated at \( t = h(x) = x^2 \):
+A derivada da função intermediária \( g(t) = e^t + 1 \) é \( g'(t) = e^t \), calculada em \( t = h(x) = x^2 \):
 
 \[g'(h(x)) = e^{x^2} \]
 
-The derivative of the inner function \( h(x) = x^2 \) is:
+A derivada da função interna \( h(x) = x^2 \) é:
 
 \[h'(x) = 2x \]
 
 
-Applying the chain rule from the outside inward:
+Aplicando a regra da cadeia de fora para dentro:
 
 \[\begin{align} D\left[\ln\left(e^{x^2} + 1\right)\right] &= \frac{1}{e^{x^2} + 1} \cdot e^{x^2} \cdot 2x \\\\[6pt] &= \frac{2x e^{x^2}}{e^{x^2} + 1} \end{align} \]
 
-The result is:
+O resultado é:
 
 \[\frac{2x e^{x^2}}{e^{x^2} + 1}\]
 
-## Selected references
+## Referências selecionadas
 
   * **Harvard University, O. Knill**. [Chain Rule](https://people.math.harvard.edu/~knill/teaching/math1a2020/handouts/lecture10.pdf)
   * **MIT OpenCourseWare, G. Strang**. [Derivatives by the Chain Rule](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_ch04.pdf)

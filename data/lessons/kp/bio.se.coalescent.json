@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kingman coalescent and pair coalescence",
-    "section": "Kingman coalescent and pair coalescence",
+    "label": "Coalescente de Kingman e coalescência de pares",
+    "section": "Coalescente de Kingman e coalescência de pares",
     "subgoals": [
-      "Derive the pair coalescence probability 1/(2N) per generation",
-      "Compute the total rate C(k,2)/(2N) for k lineages",
-      "Find the mean waiting time T_k=4N/[k(k-1)] from k to k-1 lineages"
+      "Deduzir a probabilidade de coalescência de pares 1/(2N) por geração",
+      "Calcular a taxa total C(k,2)/(2N) para k linhagens",
+      "Encontrar o tempo médio de espera T_k=4N/[k(k-1)] de k para k-1 linhagens"
     ]
   },
   {
-    "label": "Expected time to most recent common ancestor",
-    "section": "Expected time to most recent common ancestor",
+    "label": "Tempo esperado até o ancestral comum mais recente",
+    "section": "Tempo esperado até o ancestral comum mais recente",
     "subgoals": [
-      "Sum exponential waiting times from k=2 to k=n for TMRCA",
-      "Use telescoping partial fractions to obtain 4N(1-1/n)",
-      "Explain why TMRCA approaches a finite limit as sample size grows"
+      "Somar os tempos de espera exponenciais de k=2 até k=n para o TMRCA",
+      "Usar frações parciais telescópicas para obter 4N(1-1/n)",
+      "Explicar por que o TMRCA se aproxima de um limite finito à medida que o tamanho da amostra cresce"
     ]
   },
   {
-    "label": "Total branch length and diversity",
-    "section": "Total branch length and diversity",
+    "label": "Comprimento total dos ramos e diversidade",
+    "section": "Comprimento total dos ramos e diversidade",
     "subgoals": [
-      "Weight each coalescent interval by the number of lineages k",
-      "Sum 4N/(k-1) to obtain total branch length 4N H_(n-1)",
-      "Connect total branch length to expected neutral diversity"
+      "Ponderar cada intervalo de coalescência pelo número de linhagens k",
+      "Somar 4N/(k-1) para obter o comprimento total dos ramos 4N H_(n-1)",
+      "Relacionar o comprimento total dos ramos à diversidade neutra esperada"
     ]
   }
 ]

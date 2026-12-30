@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inner ascent",
-    "section": "The inner ascent",
+    "label": "Subida interna",
+    "section": "O passo interno de subida",
     "subgoals": [
-      "Compute the gradient",
-      "Move to the worst nearby point",
-      "Evaluate there"
+      "Calcular o gradiente",
+      "Mover para o pior ponto próximo",
+      "Calcular o valor nesse ponto"
     ]
   },
   {
-    "label": "Outer step",
-    "section": "The outer step",
+    "label": "Passo externo",
+    "section": "O passo externo",
     "subgoals": [
-      "Use the perturbed gradient",
-      "Discard the perturbed point",
-      "Pay one extra gradient"
+      "Usar o gradiente perturbado",
+      "Descartar o ponto perturbado",
+      "Pagar um gradiente extra"
     ]
   },
   {
-    "label": "Why sharpness matters",
-    "section": "Why sharpness matters",
+    "label": "Por que a nitidez importa",
+    "section": "Por que a nitidez importa",
     "subgoals": [
-      "Prefer a flat minimum",
-      "Tolerate distribution shift",
-      "Separate the effect from regularisation"
+      "Preferir um mínimo plano",
+      "Tolerar mudança de distribuição",
+      "Separar o efeito da regularização"
     ]
   }
 ]

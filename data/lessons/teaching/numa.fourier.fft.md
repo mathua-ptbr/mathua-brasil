@@ -1,25 +1,25 @@
-# The Fast Fourier Transform
+# A Transformada Rápida de Fourier
 
-## Roots of Unity
+## Raízes da Unidade
 
-The discrete Fourier transform evaluates a polynomial at the complex roots of unity. Those roots have special symmetry: squaring a root gives another root of half the order.
+A transformada discreta de Fourier calcula o valor de um polinômio nas raízes complexas da unidade. Essas raízes têm uma simetria especial: elevar uma raiz ao quadrado resulta em outra raiz de ordem metade.
 
-The symmetry allows a transform of length n to be split into two transforms of length n/2. One handles the even-indexed samples and the other handles the odd-indexed samples.
+A simetria permite que uma transformada de comprimento n seja dividida em duas transformadas de comprimento n/2. Uma trata das amostras de índice par e a outra trata das amostras de índice ímpar.
 
-The split is repeated recursively until the transforms have length one. At that point the transform is just the sample itself, and the results are combined on the way back up.
+A divisão é repetida recursivamente até que as transformadas tenham comprimento um. Nesse ponto, a transformada é apenas a própria amostra, e os resultados são combinados no caminho de volta.
 
-## Divide and Conquer
+## Dividir e Conquistar
 
-The combining step multiplies the odd transform by a twiddle factor and then adds or subtracts the two halves. This is the butterfly operation.
+A etapa de combinação multiplica a transformada ímpar por um fator de rotação e então soma ou subtrai as duas metades. Esta é a operação borboleta.
 
-Each stage of the recursion performs n/2 butterflies. The total number of stages is the base-two logarithm of n, so the work is n log n instead of n squared.
+Cada estágio da recursão realiza n/2 borboletas. O número total de estágios é o logaritmo na base dois de n, de modo que o trabalho é n log n em vez de n ao quadrado.
 
-The transform is inverted by reversing the sign of the exponent and dividing by n. The same butterfly structure serves both directions.
+A transformada é invertida trocando-se o sinal do expoente e dividindo-se por n. A mesma estrutura de borboleta serve para ambas as direções.
 
-## Counting Operations
+## Contagem de Operações
 
-A direct transform of length n needs about n squared complex multiplications. The fast transform reduces that to about n log base two of n multiplications plus a similar number of additions.
+Uma transformada direta de comprimento n precisa de cerca de n ao quadrado multiplicações complexas. A transformada rápida reduz isso para cerca de n log na base dois de n multiplicações, mais um número semelhante de adições.
 
-For a length of one thousand twenty-four the saving is roughly a factor of one hundred. This is why the fast transform made spectral methods and digital signal processing practical.
+Para um comprimento de mil e vinte e quatro, a economia é de aproximadamente um fator de cem. É por isso que a transformada rápida tornou práticos os métodos espectrais e o processamento digital de sinais.
 
-The transform is usually implemented iteratively with a bit-reversal permutation at the start. The iterative form avoids recursion overhead and uses the same small butterfly routine at every stage.
+A transformada é geralmente implementada de forma iterativa, com uma permutação de inversão de bits no início. A forma iterativa evita a sobrecarga da recursão e usa a mesma pequena rotina de borboleta em cada estágio.

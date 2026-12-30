@@ -1,19 +1,19 @@
-# Lyapunov exponents
+# Expoentes de Lyapunov
 
-A Lyapunov exponent measures the exponential rate at which nearby trajectories separate. The largest exponent decides whether a trajectory is stable, neutral, or chaotic.
+Um expoente de Lyapunov mede a taxa exponencial com que trajetórias próximas se separam. O maior expoente decide se uma trajetória é estável, neutra ou caótica.
 
-## Definition
+## Definição
 
-The exponent is the limit of the logarithm of the separation divided by time. A positive value means the separation grows exponentially, a zero value means it grows subexponentially, and a negative value means it shrinks.
+O expoente é o limite do logaritmo da separação dividido pelo tempo. Um valor positivo significa que a separação cresce exponencialmente, um valor nulo significa que ela cresce subexponencialmente e um valor negativo significa que ela diminui.
 
-## The largest exponent
+## O maior expoente
 
-For most initial conditions the separation aligns with the direction of fastest growth, so a single number summarises the local instability. A positive largest exponent is the standard numerical signature of chaos.
+Para a maioria das condições iniciais, a separação se alinha com a direção de crescimento mais rápido, de modo que um único número resume a instabilidade local. Um maior expoente positivo é a assinatura numérica padrão do caos.
 
-## The spectrum
+## O espectro
 
-An n-dimensional system has n exponents, obtained from the growth rates of a basis of perturbations. Their sum is the average divergence of the field, which measures how fast volumes expand or contract.
+Um sistema n-dimensional tem n expoentes, obtidos a partir das taxas de crescimento de uma base de perturbações. A soma deles é o divergente médio do campo, que mede a rapidez com que os volumes se expandem ou se contraem.
 
-To check your understanding, write the separation ratio, compare growth rates and count the exponents.
+Para verificar sua compreensão, escreva a razão de separação, compare as taxas de crescimento e conte os expoentes.
 
-The exponent converts a qualitative question about sensitivity into a number that can be estimated from a single long trajectory.
+O expoente converte uma pergunta qualitativa sobre sensibilidade em um número que pode ser estimado a partir de uma única trajetória longa.

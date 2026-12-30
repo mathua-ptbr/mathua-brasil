@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Direction of the Normal",
-    "section": "The Direction of the Normal",
+    "label": "A Direção da Normal",
+    "section": "A Direção da Normal",
     "subgoals": [
-      "Explain the direction of the normal",
-      "Apply the direction of the normal in a worked problem"
+      "Explicar a direção da normal",
+      "Aplicar a direção da normal em um problema resolvido"
     ]
   },
   {
-    "label": "Parametric Equations",
-    "section": "Parametric Equations",
+    "label": "Equações Paramétricas",
+    "section": "Equações Paramétricas",
     "subgoals": [
-      "Explain parametric equations",
-      "Apply parametric equations in a worked problem"
+      "Explicar equações paramétricas",
+      "Aplicar equações paramétricas em um problema resolvido"
     ]
   },
   {
-    "label": "Points Along the Line",
-    "section": "Points Along the Line",
+    "label": "Pontos ao Longo da Reta",
+    "section": "Pontos ao Longo da Reta",
     "subgoals": [
-      "Explain points along the line",
-      "Apply points along the line in a worked problem"
+      "Explicar pontos ao longo da reta",
+      "Aplicar pontos ao longo da reta em um problema resolvido"
     ]
   }
 ]

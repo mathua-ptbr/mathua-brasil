@@ -1,29 +1,29 @@
 [
   {
-    "label": "Huber value",
-    "section": "Quadratic near zero",
+    "label": "Valor de Huber",
+    "section": "Quadrática perto de zero",
     "subgoals": [
-      "Compute the residual",
-      "Compare with the threshold",
-      "Report the loss"
+      "Calcular o resíduo",
+      "Comparar com o limiar",
+      "Informar a perda"
     ]
   },
   {
-    "label": "Huber slope",
-    "section": "Linear in the tail",
+    "label": "Inclinação de Huber",
+    "section": "Linear na cauda",
     "subgoals": [
-      "Check the residual size",
-      "Choose the quadratic or linear branch",
-      "Report the derivative"
+      "Verificar o tamanho do resíduo",
+      "Escolher o ramo quadrático ou linear",
+      "Informar a derivada"
     ]
   },
   {
-    "label": "Threshold choice",
-    "section": "The transition point",
+    "label": "Escolha do limiar",
+    "section": "O ponto de transição",
     "subgoals": [
-      "Set the threshold",
-      "Compare with the residual scale",
-      "Report the fraction inside"
+      "Definir o limiar",
+      "Comparar com a escala do resíduo",
+      "Informar a fração dentro do limiar"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "A cota",
+    "section": "O limitante",
     "subgoals": [
-      "Evaluate the dual objective",
-      "Check dual feasibility",
-      "Compare with a primal value"
+      "Calcular o valor da função objetivo dual",
+      "Verificar a viabilidade dual",
+      "Comparar com um valor primal"
     ]
   },
   {
-    "label": "The gap",
-    "section": "The gap",
+    "label": "A folga",
+    "section": "A folga",
     "subgoals": [
-      "Compute the gap",
-      "Decide optimality",
-      "Report the bound"
+      "Calcular a folga",
+      "Decidir a otimalidade",
+      "Reportar a cota"
     ]
   },
   {
-    "label": "Certificates in practice",
-    "section": "Certificates in practice",
+    "label": "Certificados na prática",
+    "section": "Certificados na prática",
     "subgoals": [
-      "Test a certificate",
-      "Interpret a small violation",
-      "Reject a false proof"
+      "Testar um certificado",
+      "Interpretar uma pequena violação",
+      "Rejeitar uma prova falsa"
     ]
   }
 ]

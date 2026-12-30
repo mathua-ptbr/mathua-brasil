@@ -1,19 +1,19 @@
-# Twin primes
+# Primos gêmeos
 
-Twin primes are pairs of primes that differ by 2. Their distribution is one of the oldest open problems in number theory.
+Primos gêmeos são pares de primos que diferem em 2. Sua distribuição é um dos problemas abertos mais antigos da teoria dos números.
 
-## Twin pairs
+## Pares gêmeos
 
-A twin-prime pair has the form p and p plus 2, with both numbers prime. The first pairs are 3 and 5, 5 and 7, 11 and 13 and 17 and 19. The gap between the primes is always 2.
+Um par de primos gêmeos tem a forma p e p mais 2, com ambos os números primos. Os primeiros pares são 3 e 5, 5 e 7, 11 e 13 e 17 e 19. A diferença entre os primos é sempre 2.
 
-## Searching upward
+## Buscando para cima
 
-To find the first pair above a bound, test successive candidates p and p plus 2. The first p that makes both prime is the answer. The search is finite but the bound should stay small enough to check by hand.
+Para encontrar o primeiro par acima de um limite, teste candidatos sucessivos p e p mais 2. O primeiro p que torna ambos primos é a resposta. A busca é finita, mas o limite deve permanecer pequeno o suficiente para ser verificado à mão.
 
-## Testing a candidate
+## Testando um candidato
 
-A single number is the smaller member of a twin pair exactly when both it and the number two larger are prime. Primality of both numbers is the whole test. A prime gap larger than 2 rules the candidate out.
+Um único número é o menor membro de um par de primos gêmeos exatamente quando tanto ele quanto o número dois unidades maior são primos. A primalidade de ambos os números é todo o teste. Uma diferença entre primos maior que 2 elimina o candidato.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

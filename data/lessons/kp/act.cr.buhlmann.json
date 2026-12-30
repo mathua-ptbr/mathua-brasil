@@ -1,29 +1,29 @@
 [
   {
-    "label": "Buhlmann credibility factor",
-    "section": "Buhlmann credibility factor",
+    "label": "Fator de credibilidade de Bühlmann",
+    "section": "Fator de credibilidade de Buhlmann",
     "subgoals": [
-      "Compute $Z=n/(n+k)$ and interpret the weight on observed experience",
-      "Compare credibility factors for different $n$ and $k$",
-      "Check that $Z$ lies between zero and one for positive parameters"
+      "Calcular $Z=n/(n+k)$ e interpretar o peso sobre a experiência observada",
+      "Comparar fatores de credibilidade para diferentes $n$ e $k$",
+      "Verificar que $Z$ está entre zero e um para parâmetros positivos"
     ]
   },
   {
-    "label": "Buhlmann credibility premium",
-    "section": "Buhlmann credibility premium",
+    "label": "Prêmio de credibilidade de Bühlmann",
+    "section": "Prêmio de credibilidade de Buhlmann",
     "subgoals": [
-      "Form the credibility premium $Z\\bar X+(1-Z)\\mu$",
-      "Compute a premium from $n,k,$ observed mean and collective mean",
-      "Explain how the estimate moves between collective and observed means"
+      "Formar o prêmio de credibilidade $Z\\bar X+(1-Z)\\mu$",
+      "Calcular um prêmio a partir de $n,k,$ média observada e média coletiva",
+      "Explicar como a estimativa se move entre a média coletiva e a observada"
     ]
   },
   {
-    "label": "Structural parameters EPV and VHM",
-    "section": "Structural parameters EPV and VHM",
+    "label": "Parâmetros estruturais EPV e VHM",
+    "section": "Parâmetros estruturais EPV e VHM",
     "subgoals": [
-      "Compute $k=\\mathrm{EPV}/\\mathrm{VHM}$ from structural variance components",
-      "Relate large EPV or small VHM to slow credibility emergence",
-      "Identify the boundary case $\\mathrm{VHM}=0$"
+      "Calcular $k=\\mathrm{EPV}/\\mathrm{VHM}$ a partir dos componentes estruturais de variância",
+      "Relacionar EPV grande ou VHM pequeno à emergência lenta da credibilidade",
+      "Identificar o caso limite $\\mathrm{VHM}=0$"
     ]
   }
 ]

@@ -1,21 +1,21 @@
 # ADMM
 
-The alternating direction method of multipliers splits a problem into two blocks and alternates between them with a dual update.
+O método dos multiplicadores de direções alternadas divide um problema em dois blocos e alterna entre eles com uma atualização dual.
 
-## The split
+## A divisão
 
-A new variable copies the first block and an equality constraint ties the two. The split makes each block easy on its own.
+Uma nova variável copia o primeiro bloco e uma restrição de igualdade liga os dois. A divisão torna cada bloco fácil isoladamente.
 
-## The steps
+## Os passos
 
-One step minimises over the first block, one over the second, and one updates the dual variable. The second step often has a closed form.
+Um passo minimiza sobre o primeiro bloco, um sobre o segundo, e um atualiza a variável dual. O segundo passo frequentemente tem forma fechada.
 
-## The penalty
+## A penalidade
 
-A quadratic penalty keeps the two blocks close. A large penalty enforces agreement quickly and can slow the first block, so the choice is a trade-off.
+Uma penalidade quadrática mantém os dois blocos próximos. Uma penalidade grande impõe a concordância rapidamente e pode desacelerar o primeiro bloco, então a escolha é um compromisso.
 
-To check your understanding, write the copy constraint, minimise one block and choose a penalty.
+Para verificar seu entendimento, escreva a restrição de cópia, minimize um bloco e escolha uma penalidade.
 
-ADMM is the augmented Lagrangian with the minimisation split into easy pieces.
+O ADMM é o lagrangiano aumentado com a minimização dividida em partes fáceis.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a convergir, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

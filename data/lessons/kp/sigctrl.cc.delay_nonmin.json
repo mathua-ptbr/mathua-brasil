@@ -1,29 +1,29 @@
 [
   {
-    "label": "Delay phase lag",
-    "section": "Delay phase lag",
+    "label": "Atraso de fase por atraso de transporte",
+    "section": "Atraso de fase",
     "subgoals": [
-      "Compute minus 360 f Td degrees for a pure delay",
-      "Convert milliseconds to seconds consistently",
-      "Explain why delay phase grows unboundedly with frequency"
+      "Calcular menos 360 f Td graus para um atraso puro",
+      "Converter milissegundos para segundos de forma consistente",
+      "Explicar por que a fase do atraso cresce ilimitadamente com a frequência"
     ]
   },
   {
-    "label": "Phase margin loss and delay margin",
-    "section": "Phase margin loss and delay margin",
+    "label": "Perda de margem de fase e margem de atraso",
+    "section": "Perda de margem de fase e margem de atraso",
     "subgoals": [
-      "Subtract delay phase lag from an undelayed phase margin",
-      "Relate delay margin to phase margin in radians over crossover frequency",
-      "Interpret a negative remaining phase margin as instability risk"
+      "Subtrair o atraso de fase do atraso da margem de fase sem atraso",
+      "Relacionar a margem de atraso à margem de fase em radianos sobre a frequência de cruzamento",
+      "Interpretar uma margem de fase remanescente negativa como risco de instabilidade"
     ]
   },
   {
-    "label": "Right-half-plane zero phase lag",
-    "section": "Right-half-plane zero phase lag",
+    "label": "Atraso de fase de zero no semiplano direito",
+    "section": "Atraso de fase de zero no semiplano direito",
     "subgoals": [
-      "Evaluate minus arctangent(omega/z) for a right-half-plane zero",
-      "Compare magnitude and phase of right- and left-half-plane zeros",
-      "Connect a right-half-plane zero to inverse response and bandwidth limits"
+      "Calcular menos arco-tangente(omega/z) para um zero no semiplano direito",
+      "Comparar módulo e fase de zeros nos semiplanos direito e esquerdo",
+      "Conectar um zero no semiplano direito à resposta inversa e aos limites de largura de banda"
     ]
   }
 ]

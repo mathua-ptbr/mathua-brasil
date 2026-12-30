@@ -1,43 +1,43 @@
-# Deformation gradient and Jacobian volume change
+# Gradiente de deformação e variação de volume pelo jacobiano
 
-A material body deforms so that nearby points move relative to one another. The deformation gradient $\mathbf{F} = \partial\mathbf{x}/\partial\mathbf{X}$ records the local linear map from reference vectors to current vectors. Its determinant is the Jacobian $J$, which gives the local volume ratio and must stay positive for an admissible deformation. Stretch and the Cauchy-Green tensor follow directly from $\mathbf{F}$.
+Um corpo material se deforma de modo que pontos próximos se movem uns em relação aos outros. O gradiente de deformação $\mathbf{F} = \partial\mathbf{x}/\partial\mathbf{X}$ registra a aplicação linear local que leva vetores de referência a vetores atuais. Seu determinante é o jacobiano $J$, que fornece a razão de volume local e deve permanecer positivo para uma deformação admissível. O alongamento e o tensor de Cauchy-Green decorrem diretamente de $\mathbf{F}$.
 
-## Material line stretch under a deformation gradient
+## Alongamento de uma linha material sob um gradiente de deformação
 
-An infinitesimal material line $d\mathbf{X}$ becomes $d\mathbf{x} = \mathbf{F}\,d\mathbf{X}$. For a unit initial direction $\mathbf{n}$, the stretch is $\lambda = |\mathbf{F}\mathbf{n}|$. With $\mathbf{F} = [[2, 0.5], [0, 1.5]]$ and a direction at $30^\circ$ to the x axis, $\mathbf{F}\mathbf{n}$ has components $2\cos 30^\circ + 0.5\sin 30^\circ$ and $1.5\sin 30^\circ$, giving a stretch of 2.119. Stretch is a ratio of lengths and is dimensionless and positive.
+Uma linha material infinitesimal $d\mathbf{X}$ torna-se $d\mathbf{x} = \mathbf{F}\,d\mathbf{X}$. Para uma direção inicial unitária $\mathbf{n}$, o alongamento é $\lambda = |\mathbf{F}\mathbf{n}|$. Com $\mathbf{F} = [[2, 0.5], [0, 1.5]]$ e uma direção a $30^\circ$ do eixo x, $\mathbf{F}\mathbf{n}$ tem componentes $2\cos 30^\circ + 0.5\sin 30^\circ$ e $1.5\sin 30^\circ$, resultando em um alongamento de 2,119. O alongamento é uma razão de comprimentos, portanto é adimensional e positivo.
 
-## Jacobian determinant and volume ratio
+## Determinante jacobiano e razão de volume
 
-In two dimensions the Jacobian determinant of $\mathbf{F} = [[a, b], [c, d]]$ is $J = ad - bc$; in three dimensions it is the triple product determinant. A reference area $dA_0$ maps to $dA = J\,dA_0$, and in three dimensions $dV = J\,dV_0$. For $\mathbf{F} = [[2, 0.3], [0.4, 1.5]]$, $J = 2(1.5) - 0.3(0.4) = 2.88$, so local area or volume expands by 2.88. Material admissibility requires $J > 0$; an isochoric (volume-preserving) motion has $J = 1$ everywhere.
+Em duas dimensões, o determinante jacobiano de $\mathbf{F} = [[a, b], [c, d]]$ é $J = ad - bc$; em três dimensões, é o determinante do produto triplo. Uma área de referência $dA_0$ é levada a $dA = J\,dA_0$ e, em três dimensões, $dV = J\,dV_0$. Para $\mathbf{F} = [[2, 0.3], [0.4, 1.5]]$, $J = 2(1.5) - 0.3(0.4) = 2.88$, de modo que a área ou o volume local se expande por 2,88. A admissibilidade material exige $J > 0$; um movimento isocórico (que preserva volume) tem $J = 1$ em todos os pontos.
 
-## Cauchy-Green tensor and finite strain
+## Tensor de Cauchy-Green e deformação finita
 
-The right Cauchy-Green tensor $\mathbf{C} = \mathbf{F}^T\mathbf{F}$ removes rigid rotations from the deformation and encodes squared stretches. For $\mathbf{F} = [[2, 0.5], [0.25, 1.5]]$, the off-diagonal entry is $C_{12} = ab + cd = 2(0.5) + 0.25(1.5) = 1.375$. Principal stretches are square roots of eigenvalues of $\mathbf{C}$, and $J = \sqrt{\det\mathbf{C}}$. Rigid rotation $\mathbf{F} = \mathbf{R}$ gives $\mathbf{C} = \mathbf{I}$, confirming that C measures deformation rather than orientation.
+O tensor de Cauchy-Green à direita $\mathbf{C} = \mathbf{F}^T\mathbf{F}$ remove rotações rígidas da deformação e codifica os alongamentos ao quadrado. Para $\mathbf{F} = [[2, 0.5], [0.25, 1.5]]$, a entrada fora da diagonal é $C_{12} = ab + cd = 2(0.5) + 0.25(1.5) = 1.375$. Os alongamentos principais são as raízes quadradas dos autovalores de $\mathbf{C}$, e $J = \sqrt{\det\mathbf{C}}$. Uma rotação rígida $\mathbf{F} = \mathbf{R}$ fornece $\mathbf{C} = \mathbf{I}$, confirmando que C mede a deformação e não a orientação.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Let $\mathbf{x}(\mathbf{X},t)$ be a smooth motion from reference position $\mathbf{X}$ to current position $\mathbf{x}$. The deformation gradient is $F_{iJ} = \partial x_i/\partial X_J$ with $J = \det\mathbf{F} > 0$ required for orientation preservation. A material line $d\mathbf{X}$ maps to $d\mathbf{x} = \mathbf{F}d\mathbf{X}$. Material area vectors transform by Nanson's formula $d\mathbf{a} = J\mathbf{F}^{-T}d\mathbf{A}$ and volume elements by $dV = J\,dV_0$. Polar decomposition $\mathbf{F} = \mathbf{R}\mathbf{U}$ splits a deformation into a rotation $\mathbf{R}$ and a symmetric stretch tensor $\mathbf{U}$; the right Cauchy-Green tensor $\mathbf{C} = \mathbf{F}^T\mathbf{F} = \mathbf{U}^2$ is invariant under left multiplication by a rotation.
+Seja $\mathbf{x}(\mathbf{X},t)$ um movimento suave da posição de referência $\mathbf{X}$ para a posição atual $\mathbf{x}$. O gradiente de deformação é $F_{iJ} = \partial x_i/\partial X_J$ com $J = \det\mathbf{F} > 0$ exigido para a preservação da orientação. Uma linha material $d\mathbf{X}$ é levada a $d\mathbf{x} = \mathbf{F}d\mathbf{X}$. Os vetores de área material se transformam pela fórmula de Nanson $d\mathbf{a} = J\mathbf{F}^{-T}d\mathbf{A}$ e os elementos de volume por $dV = J\,dV_0$. A decomposição polar $\mathbf{F} = \mathbf{R}\mathbf{U}$ separa uma deformação em uma rotação $\mathbf{R}$ e um tensor de alongamento simétrico $\mathbf{U}$; o tensor de Cauchy-Green à direita $\mathbf{C} = \mathbf{F}^T\mathbf{F} = \mathbf{U}^2$ é invariante sob multiplicação à esquerda por uma rotação.
 
-## Derivation
+## Dedução
 
-Expand $\mathbf{x}(\mathbf{X}+d\mathbf{X}) - \mathbf{x}(\mathbf{X})$ to first order in $d\mathbf{X}$. The linear term is $\mathbf{F}d\mathbf{X}$ and higher order terms vanish in the local limit. The area of a deformed parallelogram spanned by $\mathbf{F}e_1$ and $\mathbf{F}e_2$ is $|\det\mathbf{F}|$ times the reference area, which proves the Jacobian volume relation in two dimensions and generalises to the Euler-Jacobi formula in three dimensions. Computing $\mathbf{F}^T\mathbf{F}$ componentwise gives $C_{ij} = \sum_k F_{ki}F_{kj}$, so the off-diagonal $C_{12}$ sums the products of column one and column two of $\mathbf{F}$. For a rotation $\mathbf{R}^T\mathbf{R} = \mathbf{I}$ and $\det\mathbf{R} = 1$, so both stretch and volume change disappear.
+Expanda $\mathbf{x}(\mathbf{X}+d\mathbf{X}) - \mathbf{x}(\mathbf{X})$ até a primeira ordem em $d\mathbf{X}$. O termo linear é $\mathbf{F}d\mathbf{X}$ e os termos de ordem superior se anulam no limite local. A área de um paralelogramo deformado gerado por $\mathbf{F}e_1$ e $\mathbf{F}e_2$ é $|\det\mathbf{F}|$ vezes a área de referência, o que prova a relação de volume pelo jacobiano em duas dimensões e se generaliza para a fórmula de Euler-Jacobi em três dimensões. Calcular $\mathbf{F}^T\mathbf{F}$ componente a componente fornece $C_{ij} = \sum_k F_{ki}F_{kj}$, de modo que a entrada fora da diagonal $C_{12}$ soma os produtos da primeira e da segunda colunas de $\mathbf{F}$. Para uma rotação, $\mathbf{R}^T\mathbf{R} = \mathbf{I}$ e $\det\mathbf{R} = 1$, de modo que tanto o alongamento quanto a variação de volume desaparecem.
 
-## Worked example
+## Exemplo resolvido
 
-A planar deformation has $\mathbf{F} = [[2, 0.3], [0.4, 1.5]]$. Find the image of the material line $d\mathbf{X} = (1, 0)^T$, the volume ratio $J$ and $C_{12}$ for the companion matrix $\mathbf{F}' = [[2, 0.5], [0.25, 1.5]]$.
-1. Line image: $\mathbf{F}(1,0)^T = (2, 0.4)^T$, so the stretch is $\sqrt{4 + 0.16} = 2.04$.
-2. Jacobian: $J = (2)(1.5) - (0.3)(0.4) = 3 - 0.12 = 2.88$, so local volume grows by a factor 2.88.
-3. For $\mathbf{F}'$, $C_{12} = (2)(0.5) + (0.25)(1.5) = 1.375$.
-All results are dimensionless; $J > 0$ confirms that the deformation does not fold material over itself.
+Uma deformação plana tem $\mathbf{F} = [[2, 0.3], [0.4, 1.5]]$. Encontre a imagem da linha material $d\mathbf{X} = (1, 0)^T$, a razão de volume $J$ e $C_{12}$ para a matriz companheira $\mathbf{F}' = [[2, 0.5], [0.25, 1.5]]$.
+1. Imagem da linha: $\mathbf{F}(1,0)^T = (2, 0.4)^T$, de modo que o alongamento é $\sqrt{4 + 0.16} = 2.04$.
+2. Jacobiano: $J = (2)(1.5) - (0.3)(0.4) = 3 - 0.12 = 2.88$, de modo que o volume local cresce por um fator 2,88.
+3. Para $\mathbf{F}'$, $C_{12} = (2)(0.5) + (0.25)(1.5) = 1.375$.
+Todos os resultados são adimensionais; $J > 0$ confirma que a deformação não dobra o material sobre si mesmo.
 
-## Counterexample
+## Contraexemplo
 
-A pure shear map $x = X + \gamma Y$, $y = Y$ has $\mathbf{F} = [[1, \gamma], [0, 1]]$ and $J = 1$ for every $\gamma$. Someone who argues that any shear must change area is refuted by this deformation: the area is preserved while line stretches and angles change. Conversely, $\mathbf{F} = [[1, 0], [0, -1]]$ has $J = -1$ and is not a physically admissible orientation-preserving motion because it reflects the material.
+Uma aplicação de cisalhamento puro $x = X + \gamma Y$, $y = Y$ tem $\mathbf{F} = [[1, \gamma], [0, 1]]$ e $J = 1$ para todo $\gamma$. Quem argumenta que qualquer cisalhamento deve alterar a área é refutado por essa deformação: a área é preservada enquanto os alongamentos de linha e os ângulos mudam. Por outro lado, $\mathbf{F} = [[1, 0], [0, -1]]$ tem $J = -1$ e não é um movimento fisicamente admissível que preserva a orientação, pois reflete o material.
 
-## Common mistake
+## Erro comum
 
-A frequent mistake is to identify the deformation gradient with the strain tensor. $\mathbf{F}$ includes rigid rotation, while strain measures such as the Green-Lagrange tensor $\mathbf{E} = (\mathbf{F}^T\mathbf{F} - \mathbf{I})/2$ vanish for a pure rotation. Another error is computing stretch as the diagonal entries of $\mathbf{F}$ without projecting the full matrix onto the material direction.
+Um erro frequente é identificar o gradiente de deformação com o tensor de deformação. $\mathbf{F}$ inclui rotação rígida, enquanto medidas de deformação como o tensor de Green-Lagrange $\mathbf{E} = (\mathbf{F}^T\mathbf{F} - \mathbf{I})/2$ se anulam para uma rotação pura. Outro erro é calcular o alongamento como as entradas diagonais de $\mathbf{F}$ sem projetar a matriz completa sobre a direção material.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Lagrangian and Eulerian flow descriptions and The Jacobian matrix and change of variables. It provides the foundation for finite and infinitesimal strain tensors and for the rate-of-strain tensor.
+Esta aula se apoia nas descrições lagrangiana e euleriana do escoamento e em A matriz jacobiana e mudança de variáveis. Ela fornece a base para os tensores de deformação finita e infinitesimal e para o tensor taxa de deformação.

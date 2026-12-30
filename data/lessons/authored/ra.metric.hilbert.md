@@ -1,19 +1,19 @@
-# Hilbert spaces
+# Espaços de Hilbert
 
-A Hilbert space is a complete inner-product space. The inner product supplies angles, orthogonality and Parseval's identity.
+Um espaço de Hilbert é um espaço com produto interno completo. O produto interno fornece ângulos, ortogonalidade e a identidade de Parseval.
 
-## Inner product
+## Produto interno
 
-The inner product of two vectors is the sum of the products of corresponding components. It is symmetric and linear in each argument. Its square is bounded by the product of the squared norms.
+O produto interno de dois vetores é a soma dos produtos das componentes correspondentes. Ele é simétrico e linear em cada argumento. Seu quadrado é limitado pelo produto das normas ao quadrado.
 
-## Orthogonality
+## Ortogonalidade
 
-Two vectors are orthogonal when their inner product is zero. Orthogonal vectors satisfy the Pythagorean identity. A basis of orthogonal vectors simplifies every computation.
+Dois vetores são ortogonais quando seu produto interno é zero. Vetores ortogonais satisfazem a identidade de Pitágoras. Uma base de vetores ortogonais simplifica todos os cálculos.
 
-## Finite Parseval
+## Parseval finita
 
-For an orthonormal basis, the squared norm of a vector is the sum of the squares of its coordinates. This is Parseval's identity in finite dimensions. The identity is the Pythagorean theorem for the basis.
+Para uma base ortonormal, a norma ao quadrado de um vetor é a soma dos quadrados de suas coordenadas. Esta é a identidade de Parseval em dimensão finita. A identidade é o teorema de Pitágoras para a base.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

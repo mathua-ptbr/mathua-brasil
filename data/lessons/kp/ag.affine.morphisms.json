@@ -1,29 +1,29 @@
 [
   {
-    "label": "Polynomial maps and induced pullback",
-    "section": "Definitions and hypotheses",
+    "label": "Aplicações polinomiais e pullback induzido",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write a polynomial map by its coordinate polynomials and check containment in the target",
-      "Define dominant morphism and degree of a curve map",
-      "Compute the induced pullback on coordinate rings"
+      "Escrever uma aplicação polinomial por seus polinômios coordenados e verificar a pertinência no contradomínio",
+      "Definir morfismo dominante e grau de uma aplicação de curva",
+      "Calcular o pullback induzido nos anéis de coordenadas"
     ]
   },
   {
-    "label": "Contravariant equivalence of algebras and varieties",
-    "section": "Theorem and proof",
+    "label": "Equivalência contravariante entre álgebras e variedades",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Recover a morphism from images of coordinate generators",
-      "Prove functoriality reverses composition",
-      "Show extension degrees multiply under composition"
+      "Recuperar um morfismo a partir das imagens dos geradores das coordenadas",
+      "Provar que a funtorialidade inverte a composição",
+      "Mostrar que os graus de extensão se multiplicam sob composição"
     ]
   },
   {
-    "label": "Cusp morphism and Frobenius counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Morfismo da cúspide e contraexemplo de Frobenius",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Analyze t maps to (t^2,t^3) and show k[t^2,t^3] differs from k[t]",
-      "Test the Frobenius map over F_p for bijectivity and non-isomorphism",
-      "Explain why y divided by x is not a regular inverse on the cusp"
+      "Analisar t mapeando em (t^2,t^3) e mostrar que k[t^2,t^3] difere de k[t]",
+      "Testar a aplicação de Frobenius sobre F_p quanto à bijetividade e ao não isomorfismo",
+      "Explicar por que y dividido por x não é um inverso regular na cúspide"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Single shooting
+# Tiro único
 
-Single shooting treats the control sequence as the only decision variable and simulates the dynamics to obtain the state. The optimisation therefore lives in a low-dimensional space but sees a nonlinear map.
+O tiro único trata a sequência de controle como a única variável de decisão e simula a dinâmica para obter o estado. A otimização, portanto, vive em um espaço de baixa dimensão, mas enxerga um mapa não linear.
 
-## The parameterisation
+## A parametrização
 
-The control is discretised into a fixed number of parameters. For any parameter vector the dynamics are integrated forward, which produces the entire state trajectory and the cost.
+O controle é discretizado em um número fixo de parâmetros. Para qualquer vetor de parâmetros, a dinâmica é integrada para frente, o que produz toda a trajetória de estados e o custo.
 
-## The sensitivity
+## A sensibilidade
 
-The gradient of the cost with respect to the controls is computed by propagating derivatives through the integrator, either by finite differences or by an adjoint pass. The adjoint costs one backward integration regardless of the number of controls.
+O gradiente do custo em relação aos controles é calculado propagando as derivadas pelo integrador, seja por diferenças finitas, seja por uma passagem adjunta. O adjunto custa uma integração para trás, independentemente do número de controles.
 
-## The weakness
+## A fraqueza
 
-A small change in an early control can move a late state a long way, so the problem is badly conditioned and sensitive. That is why shooting struggles with unstable dynamics and long horizons.
+Uma pequena mudança em um controle inicial pode deslocar muito um estado tardio, de modo que o problema é mal condicionado e sensível. É por isso que o tiro único tem dificuldade com dinâmicas instáveis e horizontes longos.
 
-To check your understanding, discretise the control, propagate derivatives and amplify early changes.
+Para verificar seu entendimento, discretize o controle, propague as derivadas e amplifique as mudanças iniciais.
 
-Shooting is simple to state and hard to condition, and the conditioning is a property of the dynamics rather than of the solver.
+O tiro único é simples de enunciar e difícil de condicionar, e o condicionamento é uma propriedade da dinâmica, e não do solucionador.

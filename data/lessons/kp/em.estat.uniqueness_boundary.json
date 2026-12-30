@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mean-value property of harmonic potentials",
-    "section": "Mean-value property of harmonic potentials",
+    "label": "Propriedade do valor médio de potenciais harmônicos",
+    "section": "Propriedade do valor médio de potenciais harmônicos",
     "subgoals": [
-      "Evaluate the center potential of a charge-free sphere or circle from its boundary average",
-      "Identify why strict local maxima or minima cannot occur inside a harmonic region",
-      "Verify harmonic boundary averages on symmetric discrete or polynomial potentials"
+      "Calcular o potencial no centro de uma esfera ou círculo sem cargas a partir da média na fronteira",
+      "Identificar por que máximos ou mínimos locais estritos não podem ocorrer dentro de uma região harmônica",
+      "Verificar médias harmônicas na fronteira em potenciais polinomiais ou discretos simétricos"
     ]
   },
   {
-    "label": "Dirichlet potential inside a conducting cavity with fixed boundary",
-    "section": "Dirichlet potential inside a conducting cavity with fixed boundary",
+    "label": "Potencial de Dirichlet dentro de uma cavidade condutora com fronteira fixa",
+    "section": "Potencial de Dirichlet no interior de uma cavidade condutora com contorno fixo",
     "subgoals": [
-      "Match a trial harmonic solution to Dirichlet potentials on concentric boundaries",
-      "Invoke the first uniqueness theorem to conclude the matched potential is exact",
-      "Deduce constant potential inside an empty closed conducting cavity"
+      "Ajustar uma solução harmônica tentativa a potenciais de Dirichlet em fronteiras concêntricas",
+      "Invocar o primeiro teorema de unicidade para concluir que o potencial ajustado é exato",
+      "Deduzir potencial constante dentro de uma cavidade condutora fechada e vazia"
     ]
   },
   {
-    "label": "Neumann flux consistency and scaling with total conductor charge",
-    "section": "Neumann flux consistency and scaling with total conductor charge",
+    "label": "Consistência do fluxo de Neumann e escala com a carga total do condutor",
+    "section": "Consistência do fluxo de Neumann e escala com a carga total do condutor",
     "subgoals": [
-      "Relate the closed-surface integral of normal potential derivative to enclosed charge",
-      "Verify uniqueness of the electric field when total conductor charges are fixed",
-      "Explain why Neumann boundary conditions fix potential only up to an additive constant"
+      "Relacionar a integral de superfície fechada da derivada normal do potencial à carga envolvida",
+      "Verificar a unicidade do campo elétrico quando as cargas totais do condutor são fixadas",
+      "Explicar por que as condições de contorno de Neumann fixam o potencial apenas a menos de uma constante aditiva"
     ]
   }
 ]

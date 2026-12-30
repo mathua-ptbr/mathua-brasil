@@ -1,17 +1,17 @@
-# Class Imbalance
+# Desbalanceamento de Classes
 
-**Class imbalance:** The classes occur at very different frequencies, so a model can score well by always predicting the majority. Accuracy hides this; precision, recall and the confusion matrix expose it.
+**Desbalanceamento de classes:** As classes ocorrem com frequências muito diferentes, então um modelo pode obter uma boa pontuação prevendo sempre a classe majoritária. A acurácia esconde isso; precisão, revocação e a matriz de confusão expõem o problema.
 
-## Why accuracy hides the minority
+## Por que a acurácia esconde a minoria
 
-With 990 negatives and 10 positives, always predicting negative is 99 percent accurate and catches none of the positives. The error that matters is concentrated in the 10 cases the average ignores, so a single number cannot describe the classifier.
+Com 990 negativos e 10 positivos, prever sempre negativo tem 99 por cento de acurácia e não captura nenhum dos positivos. O erro que importa está concentrado nos 10 casos que a média ignora, então um único número não consegue descrever o classificador.
 
-## Worked: a 99 percent majority classifier
+## Resolvido: um classificador com 99 por cento de classe majoritária
 
-1. The always-negative model is right on 990 cases and wrong on 10.
-2. Accuracy is $990/1000 = 0.99$.
-3. Recall on the positive class is $0/10 = 0$, and precision is undefined because the model never predicts positive.
+1. O modelo que sempre prevê negativo acerta em 990 casos e erra em 10.
+2. A acurácia é $990/1000 = 0,99$.
+3. A revocação na classe positiva é $0/10 = 0$, e a precisão é indefinida porque o modelo nunca prevê positivo.
 
-## Resampling and class weights
+## Reamostragem e pesos de classe
 
-Oversampling the minority, undersampling the majority, or weighting the loss by inverse class frequency all change what the model optimises. Resampling changes the data and can overfit duplicated minority points; class weights keep the data and change the cost. Either way, evaluate on the original distribution, not the resampled one.
+Sobreamostrar a minoria, subamostrar a maioria ou ponderar a perda pela frequência inversa das classes — todas essas abordagens mudam o que o modelo otimiza. A reamostragem altera os dados e pode causar sobreajuste nos pontos duplicados da minoria; os pesos de classe mantêm os dados e mudam o custo. De qualquer forma, avalie na distribuição original, não na reamostrada.

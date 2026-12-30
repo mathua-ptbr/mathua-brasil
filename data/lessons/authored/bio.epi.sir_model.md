@@ -1,37 +1,37 @@
-# Kermack-McKendrick SIR epidemic model
+# Modelo epidêmico SIR de Kermack-McKendrick
 
-The SIR model partitions a closed population into susceptible, infectious and recovered classes. Infection moves individuals from susceptible to infectious at a rate proportional to contacts between the two classes, and recovery moves them to a permanent immune class. The model explains epidemic threshold behavior, the peak of an outbreak and why an epidemic can end before everyone is infected.
+O modelo SIR divide uma população fechada em classes de suscetíveis, infecciosos e recuperados. A infecção move os indivíduos de suscetível para infeccioso a uma taxa proporcional aos contatos entre as duas classes, e a recuperação os move para uma classe imune permanente. O modelo explica o comportamento de limiar epidêmico, o pico de um surto e por que uma epidemia pode terminar antes que todos estejam infectados.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $S(t)$, $I(t)$ and $R(t)$ be nonnegative numbers of susceptible, infectious and recovered individuals in a closed population of constant size $N=S+I+R$. Parameters are transmission coefficient $\beta>0$ and recovery rate $\gamma>0$. The equations are $\dot S=-\beta SI/N$, $\dot I=\beta SI/N-\gamma I$ and $\dot R=\gamma I$. Contacts are homogeneous, recovery is exponential with mean $1/\gamma$, and infection confers permanent immunity. No births, deaths, latency or waning immunity occur.
+Sejam $S(t)$, $I(t)$ e $R(t)$ números não negativos de indivíduos suscetíveis, infecciosos e recuperados em uma população fechada de tamanho constante $N=S+I+R$. Os parâmetros são o coeficiente de transmissão $\beta>0$ e a taxa de recuperação $\gamma>0$. As equações são $\dot S=-\beta SI/N$, $\dot I=\beta SI/N-\gamma I$ e $\dot R=\gamma I$. Os contatos são homogêneos, a recuperação é exponencial com média $1/\gamma$, e a infecção confere imunidade permanente. Não ocorrem nascimentos, mortes, latência nem perda de imunidade.
 
-## Derivation
+## Dedução
 
-### Kermack-McKendrick SIR equations
+### Equações SIR de Kermack-McKendrick
 
-The SIR system is $\frac{dS}{dt}=-\frac{\beta SI}{N}$, $\frac{dI}{dt}=\frac{\beta SI}{N}-\gamma I$ and $\frac{dR}{dt}=\gamma I$. The mass-action incidence term $\beta SI/N$ counts new infections per unit time: each infectious individual makes $\beta/N$ effective contacts per time and a fraction $S/N$ of them are with susceptibles. Summing the three equations gives $\frac{d}{dt}(S+I+R)=0$, so $N$ is conserved. The recovered equation is decoupled once $I$ is known because $R(t)=N-S(t)-I(t)$. The state space is the simplex $S,I,R\ge 0$ with $S+I+R=N$.
+O sistema SIR é $\frac{dS}{dt}=-\frac{\beta SI}{N}$, $\frac{dI}{dt}=\frac{\beta SI}{N}-\gamma I$ e $\frac{dR}{dt}=\gamma I$. O termo de incidência de ação de massa $\beta SI/N$ conta as novas infecções por unidade de tempo: cada indivíduo infeccioso faz $\beta/N$ contatos efetivos por unidade de tempo e uma fração $S/N$ deles é com suscetíveis. Somando as três equações, obtém-se $\frac{d}{dt}(S+I+R)=0$, logo $N$ se conserva. A equação dos recuperados fica desacoplada uma vez conhecido $I$, pois $R(t)=N-S(t)-I(t)$. O espaço de estados é o simplex $S,I,R\ge 0$ com $S+I+R=N$.
 
-## Incidence, recovery and infected balance
+## Incidência, recuperação e balanço dos infecciosos
 
-The infected class gains $\beta SI/N$ each time unit and loses $\gamma I$. Thus $dI/dt=I(\beta S/N-\gamma)$. When $\beta S/N>\gamma$ infections grow; when $\beta S/N<\gamma$ they decline. The recovery outflow is $\gamma I$, and at early times when almost all individuals are susceptible the per-capita recovery hazard is constant $\gamma$. If $I=0$ then $dI/dt=0$ and no epidemic can start from a purely susceptible and recovered population. The total number ever infected is $R(\infty)$, not necessarily $N$, because susceptibles can remain after transmission stops.
+A classe dos infecciosos ganha $\beta SI/N$ a cada unidade de tempo e perde $\gamma I$. Assim, $dI/dt=I(\beta S/N-\gamma)$. Quando $\beta S/N>\gamma$, as infecções crescem; quando $\beta S/N<\gamma$, elas diminuem. O fluxo de saída por recuperação é $\gamma I$, e nos instantes iniciais, quando quase todos os indivíduos são suscetíveis, o risco de recuperação per capita é constante e igual a $\gamma$. Se $I=0$, então $dI/dt=0$ e nenhuma epidemia pode começar a partir de uma população puramente suscetível e recuperada. O número total de indivíduos que já foram infectados é $R(\infty)$, não necessariamente $N$, pois podem restar suscetíveis depois que a transmissão cessa.
 
-## Epidemic peak and threshold susceptibility
+## Pico epidêmico e suscetibilidade de limiar
 
-At the peak of the infected curve $dI/dt=0$ with $I>0$, so $\beta S/N=\gamma$ and the susceptible fraction is $S/N=\gamma/\beta=1/R_0$ where $R_0=\beta/\gamma$. Before the peak $S/N>1/R_0$ and $I$ rises; after the peak susceptible depletion reduces $S/N$ below the threshold and $I$ falls. Even without vital dynamics the epidemic stops with $S(\infty)>0$ because transmission becomes subcritical before susceptibles are exhausted. The condition $R_0>1$ is necessary for an initially growing outbreak.
+No pico da curva dos infecciosos, $dI/dt=0$ com $I>0$, logo $\beta S/N=\gamma$ e a fração de suscetíveis é $S/N=\gamma/\beta=1/R_0$, em que $R_0=\beta/\gamma$. Antes do pico, $S/N>1/R_0$ e $I$ cresce; depois do pico, o esgotamento dos suscetíveis reduz $S/N$ abaixo do limiar e $I$ decresce. Mesmo sem dinâmica vital, a epidemia termina com $S(\infty)>0$, pois a transmissão se torna subcrítica antes que os suscetíveis se esgotem. A condição $R_0>1$ é necessária para um surto inicialmente crescente.
 
-## Worked example
+## Exemplo resolvido
 
-Take $N=1000$, $S=800$, $I=50$, $R=150$, $\beta=0.6$ per day and $\gamma=0.2$ per day. Daily incidence is $\beta SI/N=0.6\cdot 800\cdot 50/1000=24$ new infections per day and recovery is $\gamma I=0.2\cdot 50=10$ individuals per day, so $dI/dt=24-10=14$ infectious individuals per day. The peak occurs when $S/N=\gamma/\beta=0.2/0.6=1/3$, so $S=333.33$ susceptibles remain at peak. The basic reproduction number is $R_0=\beta/\gamma=0.6/0.2=3$.
+Tome $N=1000$, $S=800$, $I=50$, $R=150$, $\beta=0.6$ por dia e $\gamma=0.2$ por dia. A incidência diária é $\beta SI/N=0.6\cdot 800\cdot 50/1000=24$ novas infecções por dia e a recuperação é $\gamma I=0.2\cdot 50=10$ indivíduos por dia, logo $dI/dt=24-10=14$ indivíduos infecciosos por dia. O pico ocorre quando $S/N=\gamma/\beta=0.2/0.6=1/3$, então restam $S=333.33$ suscetíveis no pico. O número básico de reprodução é $R_0=\beta/\gamma=0.6/0.2=3$.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The basic SIR model assumes homogeneous mixing; in a contact network a single well-connected superspreader can cause an outbreak even when the mean-field estimate is subcritical. It also assumes exponentially distributed infectious periods. If the infectious period is nearly fixed the epidemic may behave differently and the simple threshold $R_0>1$ still governs initial growth but the shape changes. The model ignores births and deaths, so it applies to a single outbreak over a short time. Finally, the peak condition $S/N=1/R_0$ requires $I>0$; if no infected individual is present the infected class stays zero for all time.
+O modelo SIR básico supõe mistura homogênea; em uma rede de contatos, um único superespalhador bem conectado pode causar um surto mesmo quando a estimativa de campo médio é subcrítica. Ele também supõe períodos infecciosos com distribuição exponencial. Se o período infeccioso for quase fixo, a epidemia pode se comportar de modo diferente, e o limiar simples $R_0>1$ ainda governa o crescimento inicial, mas a forma muda. O modelo ignora nascimentos e mortes, então se aplica a um único surto em um curto intervalo de tempo. Por fim, a condição de pico $S/N=1/R_0$ exige $I>0$; se nenhum indivíduo infeccioso estiver presente, a classe dos infecciosos permanece nula para todo o tempo.
 
-### Common mistake
+### Erro comum
 
-Students often set $S/N=1/R_0$ at the end of the epidemic; that condition describes the peak of $I$, not the end. Another mistake is to use the total population $N$ instead of the current susceptible fraction in the incidence rate, or to forget that $\beta$ has units of inverse time only when multiplied by $I$. Finally, they may think all $N$ individuals eventually become infected, but in SIR an epidemic stops with positive $S(\infty)$ unless $R_0\to\infty$ or infectivity is modified.
+Os estudantes frequentemente impõem $S/N=1/R_0$ no fim da epidemia; essa condição descreve o pico de $I$, não o fim. Outro erro é usar a população total $N$ em vez da fração atual de suscetíveis na taxa de incidência, ou esquecer que $\beta$ tem unidades de tempo inverso apenas quando multiplicado por $I$. Por fim, podem pensar que todos os $N$ indivíduos acabam se infectando, mas no SIR uma epidemia termina com $S(\infty)$ positivo, a menos que $R_0\to\infty$ ou que a infectividade seja modificada.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on mass-action kinetics and two-dimensional dynamical systems. It underpins $R_0$, final-size relations, vaccination thresholds and SEIR extensions.
+Esta aula se apoia em cinética de ação de massa e em sistemas dinâmicos bidimensionais. Ela fundamenta $R_0$, relações de tamanho final, limiares de vacinação e extensões SEIR.

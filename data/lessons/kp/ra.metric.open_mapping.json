@@ -1,29 +1,29 @@
 [
   {
-    "label": "Open maps",
-    "section": "Open maps",
+    "label": "Aplicações abertas",
+    "section": "Aplicações abertas",
     "subgoals": [
-      "Take an open set",
-      "Apply the operator",
-      "Check the image is open"
+      "Tomar um conjunto aberto",
+      "Aplicar o operador",
+      "Verificar que a imagem é aberta"
     ]
   },
   {
-    "label": "Surjective operators",
-    "section": "Surjective operators",
+    "label": "Operadores sobrejetores",
+    "section": "Operadores sobrejetores",
     "subgoals": [
-      "Use completeness of both spaces",
-      "Apply the Baire category theorem",
-      "Cover the target by images of balls"
+      "Usar a completude de ambos os espaços",
+      "Aplicar o teorema da categoria de Baire",
+      "Cobrir o contradomínio com imagens de bolas"
     ]
   },
   {
-    "label": "Bounded inverses",
-    "section": "Bounded inverses",
+    "label": "Inversas limitadas",
+    "section": "Inversas limitadas",
     "subgoals": [
-      "Assume the operator is bijective",
-      "Show the inverse is bounded",
-      "Compute the inverse norm"
+      "Supor que o operador é bijetor",
+      "Mostrar que a inversa é limitada",
+      "Calcular a norma da inversa"
     ]
   }
 ]

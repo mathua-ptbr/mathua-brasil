@@ -1,15 +1,15 @@
-# Adaptive Quadrature
+# Quadratura Adaptativa
 
-**Adaptive quadrature:** refine the mesh only where the estimated error is large, spending effort where the integrand is hard and none where it is easy.
+**Quadratura adaptativa:** refine a malha apenas onde o erro estimado é grande, concentrando esforço onde o integrando é difícil e nenhum onde ele é fácil.
 
-## Spending effort where it is needed
+## Concentrando esforço onde ele é necessário
 
-A uniform mesh overestimates the work needed on smooth stretches and underestimates it near sharp features. An adaptive routine estimates the local error on each subinterval and splits only the ones that exceed their share of the tolerance. The result is accuracy near the difficult features without wasting samples on the flat parts.
+Uma malha uniforme superestima o trabalho necessário em trechos suaves e o subestima próximo a características acentuadas. Uma rotina adaptativa estima o erro local em cada subintervalo e divide apenas aqueles que excedem sua parcela da tolerância. O resultado é precisão próximo às características difíceis sem desperdiçar amostras nas partes planas.
 
-## Worked: a local error estimate
+## Resolvido: uma estimativa de erro local
 
-A common estimate compares two rules of different orders on the same subinterval, such as Simpson and the trapezoid rule. Their difference is a practical bound on the error of the cheaper one. If that difference is small the subinterval is accepted; if it is large the subinterval is split and the two halves are tested in turn.
+Uma estimativa comum compara duas regras de ordens diferentes no mesmo subintervalo, como a de Simpson e a do trapézio. A diferença entre elas é um limitante prático para o erro da mais simples. Se essa diferença for pequena, o subintervalo é aceito; se for grande, o subintervalo é dividido e as duas metades são testadas por sua vez.
 
-## Why it pays off
+## Por que compensa
 
-Adaptive routines are the standard tool for integrands with localised peaks, endpoint singularities or other features that a uniform mesh would smear. They deliver a requested tolerance with far fewer evaluations than a uniform rule on the same problem. Their cost is the bookkeeping and recursion, which is why simple problems still use a fixed composite rule.
+Rotinas adaptativas são a ferramenta padrão para integrandos com picos localizados, singularidades nos extremos ou outras características que uma malha uniforme suavizaria. Elas atingem uma tolerância solicitada com muito menos avaliações do que uma regra uniforme no mesmo problema. Seu custo está na contabilidade e na recursão, razão pela qual problemas simples ainda usam uma regra composta fixa.

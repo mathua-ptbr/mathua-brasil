@@ -1,19 +1,19 @@
-# Robust linear programs
+# Programas lineares robustos
 
-A robust linear program protects a constraint against every coefficient inside an uncertainty set. A norm ball turns that infinite family into one cone constraint.
+Um programa linear robusto protege uma restrição contra todo coeficiente dentro de um conjunto de incerteza. Uma bola de norma transforma essa família infinita em uma única restrição de cone.
 
-## Uncertainty as a norm ball
+## Incerteza como uma bola de norma
 
-The coefficient vector is allowed to move by at most a radius in some norm. The constraint must hold at the worst point of that ball, not at its centre.
+O vetor de coeficientes pode variar no máximo por um raio em alguma norma. A restrição deve valer no pior ponto dessa bola, e não no seu centro.
 
-## The worst case
+## O pior caso
 
-For a ball in the dual norm the worst shift of the left side is the radius times the norm of the variable. The worst case therefore depends on the variable only through its norm.
+Para uma bola na norma dual, o pior deslocamento do lado esquerdo é o raio vezes a norma da variável. O pior caso, portanto, depende da variável apenas por meio de sua norma.
 
-## The robust counterpart
+## A contraparte robusta
 
-Moving the worst case to the left of the bound gives one second-order cone constraint. The radius sets its right-hand side and the norm sets its tail.
+Mover o pior caso para a esquerda do limite dá uma única restrição de cone de segunda ordem. O raio define seu lado direito e a norma define sua cauda.
 
-To check your understanding, compute the norm of the variable, subtract the nominal value from the bound and evaluate the worst case.
+Para verificar seu entendimento, calcule a norma da variável, subtraia o valor nominal do limite e avalie o pior caso.
 
-The robust counterpart is conservative on purpose. It holds for every coefficient in the ball, so it can be tighter than the nominal model at the centre.
+A contraparte robusta é conservadora de propósito. Ela vale para todo coeficiente na bola, então pode ser mais restritiva do que o modelo nominal no centro.

@@ -1,19 +1,19 @@
-# Holder's inequality
+# Desigualdade de Hölder
 
-Holder's inequality bounds the integral of a product by the product of Lp and Lq norms. The exponents p and q are conjugate.
+A desigualdade de Hölder limita a integral de um produto pelo produto das normas Lp e Lq. Os expoentes p e q são conjugados.
 
-## The inequality
+## A desigualdade
 
-For conjugate exponents, the absolute value of the inner product is at most the product of the norms. For p equal to q equal to 2, it reduces to Cauchy-Schwarz. The dot product is the finite model.
+Para expoentes conjugados, o valor absoluto do produto interno é no máximo o produto das normas. Para p igual a q igual a 2, ela se reduz a Cauchy-Schwarz. O produto escalar é o modelo finito.
 
-## The equality case
+## O caso de igualdade
 
-Equality holds when one vector is a scalar multiple of the other. The scalar is the proportionality constant. This characterizes the extremal case.
+A igualdade vale quando um vetor é um múltiplo escalar do outro. O escalar é a constante de proporcionalidade. Isso caracteriza o caso extremal.
 
-## Conjugate exponents
+## Expoentes conjugados
 
-The exponents satisfy one over p plus one over q equals one. For p equal to 2, q is also 2. The finite examples keep the calculations exact.
+Os expoentes satisfazem um sobre p mais um sobre q igual a um. Para p igual a 2, q também é 2. Os exemplos finitos mantêm os cálculos exatos.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

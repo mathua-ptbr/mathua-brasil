@@ -1,39 +1,39 @@
-# Time delays and right-half-plane zero limitations
+# Atrasos de tempo e limitações de zeros no semiplano direito
 
-Time delays and right-half-plane zeros are nonminimum-phase effects: they add phase lag that cannot be removed by ordinary magnitude shaping. A pure delay leaves magnitude unchanged while accumulating phase proportional to frequency. Right-half-plane zeros, including Padé approximations of delays, cause inverse initial response and limit achievable bandwidth.
+Atrasos de tempo e zeros no semiplano direito são efeitos de fase não mínima: eles adicionam atraso de fase que não pode ser removido por modelagem comum de magnitude. Um atraso puro deixa a magnitude inalterada enquanto acumula fase proporcional à frequência. Zeros no semiplano direito, incluindo aproximações de Padé de atrasos, causam resposta inicial inversa e limitam a largura de banda alcançável.
 
-## Definition
+## Definição
 
-A pure time delay of $T_d>0$ has transfer function $e^{-sT_d}$ and magnitude one at every frequency. At frequency $f$ or angular frequency $\omega=2\pi f$, its phase is $-2\pi fT_d$ radians or $-360^\circ fT_d$ degrees. A first-order Padé approximation is $e^{-sT_d}\approx\frac{1-sT_d/2}{1+sT_d/2}$, which introduces a right-half-plane zero at $s=2/T_d$ and a left-half-plane pole at $s=-2/T_d$. A real right-half-plane zero factor $(1-s/z)$ with $z>0$ has magnitude $\sqrt{1+(\omega/z)^2}$ like a left-half-plane zero but contributes phase $-\arctan(\omega/z)$ rather than $+\arctan(\omega/z)$.
+Um atraso de tempo puro de $T_d>0$ tem função de transferência $e^{-sT_d}$ e magnitude um em todas as frequências. Na frequência $f$ ou frequência angular $\omega=2\pi f$, sua fase é $-2\pi fT_d$ radianos ou $-360^\circ fT_d$ graus. Uma aproximação de Padé de primeira ordem é $e^{-sT_d}\approx\frac{1-sT_d/2}{1+sT_d/2}$, que introduz um zero no semiplano direito em $s=2/T_d$ e um polo no semiplano esquerdo em $s=-2/T_d$. Um fator de zero real no semiplano direito $(1-s/z)$ com $z>0$ tem magnitude $\sqrt{1+(\omega/z)^2}$ como um zero no semiplano esquerdo, mas contribui com fase $-\arctan(\omega/z)$ em vez de $+\arctan(\omega/z)$.
 
-## Delay phase lag
+## Atraso de fase
 
-The Fourier transform time-shift property multiplies the spectrum by $e^{-j\omega T_d}$, so a pure delay adds phase lag $-360^\circ f T_d$ when $T_d$ is in the same time unit as the inverse of $f$. For $T_d=20$ ms and $f=25$ Hz, the lag is $360\times25\times0.020=180^\circ$. Unlike a rational pole, the delay phase keeps decreasing linearly without bound as frequency rises.
+A propriedade de deslocamento temporal da transformada de Fourier multiplica o espectro por $e^{-j\omega T_d}$, de modo que um atraso puro adiciona atraso de fase $-360^\circ f T_d$ quando $T_d$ está na mesma unidade de tempo que o inverso de $f$. Para $T_d=20$ ms e $f=25$ Hz, o atraso é $360\times25\times0,020=180^\circ$. Diferentemente de um polo racional, a fase do atraso continua diminuindo linearmente sem limite à medida que a frequência aumenta.
 
-## Phase margin loss and delay margin
+## Perda de margem de fase e margem de atraso
 
-If an undelayed loop has phase margin $\mathrm{PM}_0$ degrees at gain crossover frequency $f$ in hertz, adding a delay $T_d$ reduces the margin by $360^\circ f T_d$ degrees. The remaining phase margin is $\mathrm{PM}_0-360^\circ fT_d$. The delay at which the remaining margin reaches zero is the delay margin $\tau_{\max}=\mathrm{PM}_{0,\mathrm{rad}}/\omega_{gc}$. A negative remaining margin indicates that the delayed loop has already crossed the stability boundary near that crossover.
+Se um laço sem atraso tem margem de fase $\mathrm{PM}_0$ graus na frequência de cruzamento de ganho $f$ em hertz, adicionar um atraso $T_d$ reduz a margem em $360^\circ f T_d$ graus. A margem de fase restante é $\mathrm{PM}_0-360^\circ fT_d$. O atraso no qual a margem restante chega a zero é a margem de atraso $\tau_{\max}=\mathrm{PM}_{0,\mathrm{rad}}/\omega_{gc}$. Uma margem restante negativa indica que o laço com atraso já cruzou a fronteira de estabilidade próximo àquele cruzamento.
 
-## Right-half-plane zero phase lag
+## Atraso de fase de zero no semiplano direito
 
-Evaluate the factor $1-s/z$ at $s=j\omega$ to get $1-j\omega/z$, whose phase is $-\arctan(\omega/z)$. At $\omega=z$ the phase is $-45^\circ$ and as frequency grows it approaches $-90^\circ$. In the time domain a right-half-plane zero causes an initial output response in the direction opposite to the final steady change when a step is applied, a phenomenon called inverse response. This undershoot cannot be removed by feedback without sacrificing speed or requiring large control effort.
+Calcule o fator $1-s/z$ em $s=j\omega$ para obter $1-j\omega/z$, cuja fase é $-\arctan(\omega/z)$. Em $\omega=z$ a fase é $-45^\circ$ e, à medida que a frequência cresce, aproxima-se de $-90^\circ$. No domínio do tempo, um zero no semiplano direito causa uma resposta inicial de saída na direção oposta à variação final em regime permanente quando um degrau é aplicado, fenômeno chamado de resposta inversa. Esse undershoot não pode ser removido por realimentação sem sacrificar velocidade ou exigir grande esforço de controle.
 
-## Derivation
+## Dedução
 
-The time-shift property follows by substituting $t'=t-T_d$ in the Fourier integral: $\int x(t-T_d)e^{-j\omega t}\,dt=e^{-j\omega T_d}X(\omega)$. The exponential has modulus one and phase $-\omega T_d$, giving the degree formula after converting $\omega=2\pi f$ and multiplying by $180/\pi$. Expanding $e^{-sT_d}$ and matching the first-order rational form yields the Padé numerator $1-sT_d/2$, whose zero at $2/T_d>0$ lies in the right half-plane. For the zero factor, $|1-j\omega/z|=\sqrt{1+(\omega/z)^2}$ and its argument is the negative arctangent.
+A propriedade de deslocamento temporal segue substituindo $t'=t-T_d$ na integral de Fourier: $\int x(t-T_d)e^{-j\omega t}\,dt=e^{-j\omega T_d}X(\omega)$. A exponencial tem módulo um e fase $-\omega T_d$, fornecendo a fórmula em graus após converter $\omega=2\pi f$ e multiplicar por $180/\pi$. Expandir $e^{-sT_d}$ e igualar à forma racional de primeira ordem produz o numerador de Padé $1-sT_d/2$, cujo zero em $2/T_d>0$ está no semiplano direito. Para o fator de zero, $|1-j\omega/z|=\sqrt{1+(\omega/z)^2}$ e seu argumento é o arco-tangente negativo.
 
-## Worked example
+## Exemplo resolvido
 
-A delay $T_d=20$ ms at frequency 25 Hz gives phase $-360\times25\times0.020=-180.00^\circ$. If an undelayed loop has phase margin $50^\circ$ at 10 Hz and a 5 ms delay is added, the lag is $360\times10\times0.005=18^\circ$, leaving $50-18=32.00^\circ$ of phase margin. A right-half-plane zero with $z=4$ at $\omega=3$ rad/s has phase $-\arctan(3/4)\approx-36.87^\circ$.
+Um atraso $T_d=20$ ms na frequência 25 Hz dá fase $-360\times25\times0,020=-180,00^\circ$. Se um laço sem atraso tem margem de fase $50^\circ$ em 10 Hz e um atraso de 5 ms é adicionado, o atraso de fase é $360\times10\times0,005=18^\circ$, deixando $50-18=32,00^\circ$ de margem de fase. Um zero no semiplano direito com $z=4$ em $\omega=3$ rad/s tem fase $-\arctan(3/4)\approx-36,87^\circ$.
 
-## Counterexample
+## Contraexemplo
 
-A first-order rational approximation $1/(1+sT_d)$ is sometimes used for a delay because it matches the magnitude rolloff near low frequency. However its phase tends to $-90^\circ$ as frequency grows while the true delay phase tends to negative infinity. At high enough frequency or high enough loop gain, the true delayed loop accumulates an extra $-180^\circ$ of phase that the first-order rational model never predicts, so the model can declare a loop stable when the real delayed loop is unstable.
+Uma aproximação racional de primeira ordem $1/(1+sT_d)$ é às vezes usada para um atraso porque corresponde à queda de magnitude em baixa frequência. No entanto, sua fase tende a $-90^\circ$ à medida que a frequência cresce, enquanto a fase do atraso verdadeiro tende a menos infinito. Em frequência suficientemente alta ou ganho de laço suficientemente alto, o laço com atraso verdadeiro acumula $-180^\circ$ extras de fase que o modelo racional de primeira ordem nunca prevê, de modo que o modelo pode declarar um laço estável quando o laço real com atraso é instável.
 
-### Common mistake
+### Erro comum
 
-The usual errors are to forget converting milliseconds to seconds in $360 f T_d$ and to think a time delay changes magnitude or can be canceled by a left-half-plane zero. Another common mistake is to treat a right-half-plane zero as if it contributed phase lead; its magnitude matches a left-half-plane zero but its phase is negative, so it consumes rather than adds phase margin. Finally, inverse response cannot be eliminated by simply increasing gain without checking bandwidth limitations.
+Os erros usuais são esquecer de converter milissegundos para segundos em $360 f T_d$ e pensar que um atraso de tempo altera a magnitude ou pode ser cancelado por um zero no semiplano esquerdo. Outro erro comum é tratar um zero no semiplano direito como se contribuísse com avanço de fase; sua magnitude corresponde à de um zero no semiplano esquerdo, mas sua fase é negativa, de modo que ele consome em vez de adicionar margem de fase. Por fim, a resposta inversa não pode ser eliminada simplesmente aumentando o ganho sem verificar as limitações de largura de banda.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Gain margin, phase margin and robustness and Minimum-phase and all-pass systems. It prepares PID control architecture and tuning tradeoffs and Kalman-Bucy filtering, LQG and H-infinity robustness.
+Esta aula se baseia em Margem de ganho, margem de fase e robustez e Sistemas de fase mínima e passa-tudo. Ela prepara para Arquitetura de controle PID e compromissos de sintonia e Filtragem de Kalman-Bucy, LQG e robustez H-infinito.

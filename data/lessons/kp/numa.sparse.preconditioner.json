@@ -1,29 +1,29 @@
 [
   {
-    "label": "Left and right",
-    "section": "Left and right",
+    "label": "Esquerda e direita",
+    "section": "À esquerda e à direita",
     "subgoals": [
-      "Choose the side",
-      "Preserve symmetry",
-      "Apply the inverse"
+      "Escolher o lado",
+      "Preservar a simetria",
+      "Aplicar a inversa"
     ]
   },
   {
     "label": "Jacobi",
     "section": "Jacobi",
     "subgoals": [
-      "Read the diagonal",
-      "Scale the residual",
-      "Count the cost"
+      "Ler a diagonal",
+      "Escalar o resíduo",
+      "Contar o custo"
     ]
   },
   {
-    "label": "Quality measure",
-    "section": "Quality measure",
+    "label": "Medida de qualidade",
+    "section": "Medida de qualidade",
     "subgoals": [
-      "Form the preconditioned matrix",
-      "Relate condition to steps",
-      "Compare preconditioners"
+      "Formar a matriz pré-condicionada",
+      "Relacionar o condicionamento ao número de passos",
+      "Comparar pré-condicionadores"
     ]
   }
 ]

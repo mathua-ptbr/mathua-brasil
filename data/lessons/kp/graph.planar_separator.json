@@ -1,29 +1,29 @@
 [
   {
-    "label": "The separator theorem",
-    "section": "The separator theorem",
+    "label": "O teorema do separador",
+    "section": "O teorema do separador",
     "subgoals": [
-      "State the separator size",
-      "Bound the remaining components",
-      "Apply the theorem"
+      "Enunciar o tamanho do separador",
+      "Limitar as componentes restantes",
+      "Aplicar o teorema"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Divide and recurse",
-      "Count the overhead",
-      "Relate to treewidth"
+      "Dividir e recorrer",
+      "Contar o custo adicional",
+      "Relacionar com a largura de árvore"
     ]
   },
   {
-    "label": "Grids",
-    "section": "Grids",
+    "label": "Grades",
+    "section": "Grades",
     "subgoals": [
-      "Separate a grid",
-      "Compare with the bound",
-      "Check the path case"
+      "Separar uma grade",
+      "Comparar com a cota",
+      "Verificar o caso do caminho"
     ]
   }
 ]

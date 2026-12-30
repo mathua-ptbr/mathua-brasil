@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cocones from a diagram",
-    "section": "Cocones from a diagram",
+    "label": "Cocones a partir de um diagrama",
+    "section": "Cocones a partir de um diagrama",
     "subgoals": [
-      "State the definition and hypotheses in cocones from a diagram",
-      "Compute the finite count or construction in cocones from a diagram",
-      "Test a boundary case or counterexample for cocones from a diagram"
+      "Enunciar a definição e as hipóteses em cocones a partir de um diagrama",
+      "Calcular a contagem finita ou a construção em cocones a partir de um diagrama",
+      "Testar um caso limite ou contraexemplo para cocones a partir de um diagrama"
     ]
   },
   {
-    "label": "Colimits of spans and pushouts",
-    "section": "Colimits of spans and pushouts",
+    "label": "Colimites de spans e pushouts",
+    "section": "Colimites de spans e pushouts",
     "subgoals": [
-      "State the definition and hypotheses in colimits of spans and pushouts",
-      "Compute the finite count or construction in colimits of spans and pushouts",
-      "Test a boundary case or counterexample for colimits of spans and pushouts"
+      "Enunciar a definição e as hipóteses em colimites de spans e pushouts",
+      "Calcular a contagem finita ou a construção em colimites de spans e pushouts",
+      "Testar um caso limite ou contraexemplo para colimites de spans e pushouts"
     ]
   },
   {
-    "label": "Colimits of discrete diagrams",
-    "section": "Colimits of discrete diagrams",
+    "label": "Colimites de diagramas discretos",
+    "section": "Colimites de diagramas discretos",
     "subgoals": [
-      "State the definition and hypotheses in colimits of discrete diagrams",
-      "Compute the finite count or construction in colimits of discrete diagrams",
-      "Test a boundary case or counterexample for colimits of discrete diagrams"
+      "Enunciar a definição e as hipóteses em colimites de diagramas discretos",
+      "Calcular a contagem finita ou a construção em colimites de diagramas discretos",
+      "Testar um caso limite ou contraexemplo para colimites de diagramas discretos"
     ]
   }
 ]

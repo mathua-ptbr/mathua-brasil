@@ -1,54 +1,54 @@
-# Gibbs free energy and constant-T-P equilibrium
+# Energia livre de Gibbs e equilíbrio a T e P constantes
 
-Benchtop chemistry, atmospheric phase transitions and biological metabolism all take place open to constant temperature $T$ and constant ambient pressure $P$. Under these constraints, volume adjusts freely against the atmosphere, so spontaneous change minimizes the **Gibbs free energy** $G = H - TS$. Its decrease equals the maximum useful *non-expansion* work — such as electrical work from a battery — that a constant-$T$, constant-$P$ system can deliver.
+A química de bancada, as transições de fase atmosféricas e o metabolismo biológico ocorrem todos abertos a temperatura $T$ constante e pressão ambiente $P$ constante. Sob essas restrições, o volume se ajusta livremente contra a atmosfera, de modo que a mudança espontânea minimiza a **energia livre de Gibbs** $G = H - TS$. Sua diminuição é igual ao máximo trabalho útil *de não expansão* — como o trabalho elétrico de uma bateria — que um sistema a $T$ e $P$ constantes pode fornecer.
 
-## Gibbs free energy G = H - TS
+## Energia livre de Gibbs G = H - TS
 
-Performing a Legendre transform on Helmholtz free energy $F(T, V, N)$ to trade volume $V$ for pressure $P$ defines the Gibbs free energy:
+Aplicar uma transformada de Legendre à energia livre de Helmholtz $F(T, V, N)$ para trocar o volume $V$ pela pressão $P$ define a energia livre de Gibbs:
 $$G = F + PV = U + PV - TS = H - TS.$$
-At constant temperature $T$ and constant pressure $P$, a finite change satisfies
+A temperatura $T$ constante e pressão $P$ constante, uma variação finita satisfaz
 $$\Delta G = \Delta H - T\Delta S.$$
 
-## Spontaneity criterion at constant T and P
+## Critério de espontaneidade a T e P constantes
 
-With no non-expansion work, any spontaneous process at fixed $T$ and $P$ obeys $\Delta G \le 0$, reaching equilibrium when $\Delta G = 0$. When $\Delta H$ and $\Delta S$ share the same sign, spontaneity switches direction at the equilibrium crossover temperature
+Sem trabalho de não expansão, qualquer processo espontâneo a $T$ e $P$ fixos obedece $\Delta G \le 0$, atingindo o equilíbrio quando $\Delta G = 0$. Quando $\Delta H$ e $\Delta S$ têm o mesmo sinal, a espontaneidade muda de sentido na temperatura de cruzamento de equilíbrio
 $$T_{\text{eq}} = \frac{\Delta H}{\Delta S}.$$
 
-## Non-expansion work and pressure dependence of G
+## Trabalho de não expansão e dependência de G com a pressão
 
-The fundamental differential of $G(T, P, N)$ is
+A diferencial fundamental de $G(T, P, N)$ é
 $$dG = -S\,dT + V\,dP + \mu\,dN,$$
-giving $S = -(\partial G/\partial T)_{P,N}$, $V = (\partial G/\partial P)_{T,N}$ and $\mu = (\partial G/\partial N)_{T,P}$. At constant $T$ and $P$, the maximum non-$P\,dV$ work is $W_{\text{other},\max} = -\Delta G$. At constant $T$ and $N$, integrating $dG = V\,dP$ gives $\Delta G = V\Delta P$ for incompressible liquids/solids and $\Delta G = nRT \ln(P_2/P_1)$ for an ideal gas.
+o que dá $S = -(\partial G/\partial T)_{P,N}$, $V = (\partial G/\partial P)_{T,N}$ e $\mu = (\partial G/\partial N)_{T,P}$. A $T$ e $P$ constantes, o máximo trabalho de não $P\,dV$ é $W_{\text{other},\max} = -\Delta G$. A $T$ e $N$ constantes, integrar $dG = V\,dP$ dá $\Delta G = V\Delta P$ para líquidos/sólidos incompressíveis e $\Delta G = nRT \ln(P_2/P_1)$ para um gás ideal.
 
-## Definition
+## Definição
 
-**Gibbs free energy** $G = U + PV - TS = H - TS$ is an extensive state function with SI unit joule ($\text{J}$; dimension $\text{M L}^2\text{T}^{-2}$) and natural variables $(T, P, N)$. The work sign convention separates total work into expansion work $P\Delta V$ and useful other work $W_{\text{other}}$ via $\Delta U = Q - P\Delta V - W_{\text{other}}$.
+A **energia livre de Gibbs** $G = U + PV - TS = H - TS$ é uma função de estado extensiva com unidade SI joule ($\text{J}$; dimensão $\text{M L}^2\text{T}^{-2}$) e variáveis naturais $(T, P, N)$. A convenção de sinal do trabalho separa o trabalho total em trabalho de expansão $P\Delta V$ e trabalho útil de outra natureza $W_{\text{other}}$ por meio de $\Delta U = Q - P\Delta V - W_{\text{other}}$.
 
-## Derivation
+## Dedução
 
-Consider a closed system in thermal and mechanical contact with a bath at fixed $(T, P)$. Total work is $W = P\Delta V + W_{\text{other}}$, so the first law gives $Q = \Delta U + P\Delta V + W_{\text{other}} = \Delta H + W_{\text{other}}$. By the second law, $\Delta S_{\text{tot}} = \Delta S - Q/T \ge 0$, so $Q \le T\Delta S$. Substituting $Q$ yields
+Considere um sistema fechado em contato térmico e mecânico com um reservatório a $(T, P)$ fixos. O trabalho total é $W = P\Delta V + W_{\text{other}}$, então a primeira lei dá $Q = \Delta U + P\Delta V + W_{\text{other}} = \Delta H + W_{\text{other}}$. Pela segunda lei, $\Delta S_{\text{tot}} = \Delta S - Q/T \ge 0$, logo $Q \le T\Delta S$. Substituindo $Q$, obtém-se
 $$\Delta H + W_{\text{other}} \le T\Delta S \implies W_{\text{other}} \le -(\Delta H - T\Delta S) = -\Delta G.$$
-If $W_{\text{other}} = 0$, then $\Delta G \le 0$. Differentiating $G = F + PV$ and substituting $dF = -S\,dT - P\,dV + \mu\,dN$ cancels $-P\,dV + P\,dV$, leaving $dG = -S\,dT + V\,dP + \mu\,dN$.
+Se $W_{\text{other}} = 0$, então $\Delta G \le 0$. Derivando $G = F + PV$ e substituindo $dF = -S\,dT - P\,dV + \mu\,dN$, os termos $-P\,dV + P\,dV$ se cancelam, restando $dG = -S\,dT + V\,dP + \mu\,dN$.
 
-## Worked example
+## Exemplo resolvido
 
-A chemical reaction at $P = 100\text{ kPa}$ has $\Delta H = +48.0\text{ kJ}$ and $\Delta S = +120\text{ J/K}$ (assumed constant over temperature). Find the equilibrium crossover temperature $T_{\text{eq}}$ and compute $\Delta G$ at $T = 500\text{ K}$.
+Uma reação química a $P = 100\text{ kPa}$ tem $\Delta H = +48,0\text{ kJ}$ e $\Delta S = +120\text{ J/K}$ (supostos constantes ao longo da temperatura). Encontre a temperatura de cruzamento de equilíbrio $T_{\text{eq}}$ e calcule $\Delta G$ a $T = 500\text{ K}$.
 
-Setting $\Delta G = \Delta H - T_{\text{eq}}\Delta S = 0$ gives
+Impondo $\Delta G = \Delta H - T_{\text{eq}}\Delta S = 0$, obtém-se
 $$T_{\text{eq}} = \frac{\Delta H}{\Delta S} = \frac{48\,000\text{ J}}{120\text{ J/K}} = 400\text{ K}.$$
-At $T = 500\text{ K} > T_{\text{eq}}$:
+A $T = 500\text{ K} > T_{\text{eq}}$:
 <!-- verify: unit-bearing terms and the kJ conversion are dropped by the parser; manual arithmetic gives -12000 J = -12.0 kJ -->
-$$\Delta G = 48\,000\text{ J} - (500\text{ K})(120\text{ J/K}) = 48\,000 - 60\,000 = -12\,000\text{ J} = -12.0\text{ kJ}.$$
-Dimensional check: $\text{J}/(\text{J/K}) = \text{K}$, and $\Delta G < 0$ confirms the endothermic reaction is spontaneous above $400\text{ K}$.
+$$\Delta G = 48\,000\text{ J} - (500\text{ K})(120\text{ J/K}) = 48\,000 - 60\,000 = -12\,000\text{ J} = -12,0\text{ kJ}.$$
+Verificação dimensional: $\text{J}/(\text{J/K}) = \text{K}$, e $\Delta G < 0$ confirma que a reação endotérmica é espontânea acima de $400\text{ K}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In the low-temperature limit $T \to 0$, $\Delta G \to \Delta H$, so exothermic processes ($\Delta H < 0$) are favored. In the high-temperature limit $T \to \infty$, $-T\Delta S$ dominates, favoring entropy-increasing processes ($\Delta S > 0$). Remember that $\Delta G < 0$ predicts thermodynamic favorability, not reaction speed: diamond has higher $G$ than graphite at room conditions yet does not convert rapidly because of a large kinetic activation barrier.
+No limite de baixa temperatura $T \to 0$, $\Delta G \to \Delta H$, de modo que processos exotérmicos ($\Delta H < 0$) são favorecidos. No limite de alta temperatura $T \to \infty$, o termo $-T\Delta S$ domina, favorecendo processos que aumentam a entropia ($\Delta S > 0$). Lembre-se de que $\Delta G < 0$ prevê favorabilidade termodinâmica, não velocidade de reação: o diamante tem $G$ maior que o grafite em condições ambientes, mas não se converte rapidamente por causa de uma grande barreira cinética de ativação.
 
-### Common mistake
+### Erro comum
 
-Forgetting to convert $\Delta H$ from kilojoules to joules (or $\Delta S$ from $\text{J/K}$ to $\text{kJ/K}$) before evaluating $\Delta G = \Delta H - T\Delta S$ produces a factor-of-1000 error in $T_{\text{eq}}$ and the wrong sign of $\Delta G$. Always unify energy units first.
+Esquecer de converter $\Delta H$ de quilojoules para joules (ou $\Delta S$ de $\text{J/K}$ para $\text{kJ/K}$) antes de calcular $\Delta G = \Delta H - T\Delta S$ produz um erro de fator 1000 em $T_{\text{eq}}$ e o sinal errado de $\Delta G$. Sempre unifique as unidades de energia primeiro.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Helmholtz free energy and constant-T equilibrium and Enthalpy and Joule-Thomson throttling. It directly supports Maxwell thermodynamic relations and Chemical potential and diffusive equilibrium.
+Esta aula se apoia em Energia livre de Helmholtz e equilíbrio a T constante e em Entalpia e estrangulamento de Joule-Thomson. Ela dá suporte direto a Relações termodinâmicas de Maxwell e a Potencial químico e equilíbrio difusivo.

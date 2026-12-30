@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nonzeros",
-    "section": "Nonzeros",
+    "label": "Elementos não nulos",
+    "section": "Não nulos",
     "subgoals": [
-      "Count nonzeros",
-      "Compute density",
-      "Compare with dense storage"
+      "Contar elementos não nulos",
+      "Calcular a densidade",
+      "Comparar com o armazenamento denso"
     ]
   },
   {
-    "label": "Storage",
-    "section": "Storage",
+    "label": "Armazenamento",
+    "section": "Armazenamento",
     "subgoals": [
-      "Size coordinate storage",
-      "Size compressed storage",
-      "Choose a format"
+      "Dimensionar o armazenamento por coordenadas",
+      "Dimensionar o armazenamento comprimido",
+      "Escolher um formato"
     ]
   },
   {
-    "label": "Work",
-    "section": "Work",
+    "label": "Trabalho",
+    "section": "Trabalho",
     "subgoals": [
-      "Cost a product",
-      "Count touches",
-      "Predict the runtime"
+      "Custear um produto",
+      "Contar os acessos",
+      "Prever o tempo de execução"
     ]
   }
 ]

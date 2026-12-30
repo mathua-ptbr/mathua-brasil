@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed operators and graph norms",
-    "section": "Closed operators and graph norms",
+    "label": "Operadores fechados e normas de gráfico",
+    "section": "Operadores fechados e normas de gráfico",
     "subgoals": [
-      "Define closed operators by closedness of the graph",
-      "Compute graph norms from Pythagorean norm components",
-      "Show that bounded everywhere-defined operators are closed"
+      "Definir operadores fechados pela fechadura do gráfico",
+      "Calcular normas de gráfico a partir de componentes pitagóricas da norma",
+      "Mostrar que operadores limitados definidos em todo o espaço são fechados"
     ]
   },
   {
-    "label": "Multiplication operators and unboundedness",
-    "section": "Multiplication operators and unboundedness",
+    "label": "Operadores de multiplicação e ilimitação",
+    "section": "Operadores de multiplicação e não limitação",
     "subgoals": [
-      "Describe domains of multiplication operators on L2",
-      "Compute the norm of multiplication by a linear function",
-      "Identify when a multiplication operator is self-adjoint"
+      "Descrever domínios de operadores de multiplicação em L2",
+      "Calcular a norma da multiplicação por uma função linear",
+      "Identificar quando um operador de multiplicação é autoadjunto"
     ]
   },
   {
-    "label": "Adjoints, deficiency indices and extensions",
-    "section": "Adjoints, deficiency indices and extensions",
+    "label": "Adjuntos, índices de deficiência e extensões",
+    "section": "Adjuntos, índices de deficiência e extensões",
     "subgoals": [
-      "Define the adjoint of a densely defined operator",
-      "Relate symmetry to T subset T*",
-      "Compute deficiency sums for direct sums of differential operators"
+      "Definir o adjunto de um operador densamente definido",
+      "Relacionar simetria a T subconjunto T*",
+      "Calcular somas de deficiência para somas diretas de operadores diferenciais"
     ]
   }
 ]

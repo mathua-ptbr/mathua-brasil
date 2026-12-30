@@ -1,20 +1,20 @@
-# Metric spaces
+# Espaços métricos
 
-To talk about *closeness* in full generality, mathematicians strip the idea of distance down to its essential properties.
+Para falar de *proximidade* com total generalidade, os matemáticos reduzem a ideia de distância às suas propriedades essenciais.
 
-## Definition and Axioms
+## Definição e axiomas
 
-A **metric space** is a set \(X\) together with a function \(d: X \times X \to \mathbb{R}\), called the **metric**, that assigns a distance \(d(x,y)\) to every pair of points and satisfies four rules for all \(x, y, z \in X\):
+Um **espaço métrico** é um conjunto \(X\) junto com uma função \(d: X \times X \to \mathbb{R}\), chamada de **métrica**, que associa uma distância \(d(x,y)\) a cada par de pontos e satisfaz quatro regras para todos \(x, y, z \in X\):
 
-1. **Non-negativity:** \(d(x,y) \ge 0\).
-2. **Identity:** \(d(x,y) = 0\) if and only if \(x = y\).
-3. **Symmetry:** \(d(x,y) = d(y,x)\).
-4. **Triangle inequality:** \(d(x,z) \le d(x,y) + d(y,z)\).
+1. **Não negatividade:** \(d(x,y) \ge 0\).
+2. **Identidade:** \(d(x,y) = 0\) se e somente se \(x = y\).
+3. **Simetria:** \(d(x,y) = d(y,x)\).
+4. **Desigualdade triangular:** \(d(x,z) \le d(x,y) + d(y,z)\).
 
-## Examples
+## Exemplos
 
-The real line with ordinary distance \(d(x,y)=|x-y|\) is a metric space, and so is the plane with Euclidean distance. But the definition is deliberately flexible: the same set can carry many different metrics (discrete metric, taxicab metric), and the points need not be numbers at all, strings, functions, or images can live in a metric space whenever distances behave sensibly.
+A reta real com a distância usual \(d(x,y)=|x-y|\) é um espaço métrico, e o plano com a distância euclidiana também é. Mas a definição é deliberadamente flexível: o mesmo conjunto pode carregar muitas métricas diferentes (métrica discreta, métrica do táxi), e os pontos não precisam ser números de forma alguma; cadeias de caracteres, funções ou imagens podem habitar um espaço métrico sempre que as distâncias se comportem de maneira sensata.
 
-## Why Metrics Matter
+## Por que as métricas importam
 
-Every statement you will meet about limits, open sets, or continuity in this domain is phrased purely in terms of the metric, which is why these three axioms power so much of analysis and topology.
+Toda afirmação que você encontrará sobre limites, conjuntos abertos ou continuidade neste domínio é formulada puramente em termos da métrica, e é por isso que esses três axiomas sustentam tanto da análise e da topologia.

@@ -1,60 +1,60 @@
-# Plane electromagnetic waves and polarization
+# Ondas eletromagnéticas planas e polarização
 
-Monochromatic plane waves are the elementary building blocks of classical optics and radio engineering: any localized electromagnetic beam or pulse can be decomposed into a superposition of plane waves by Fourier analysis. Because electromagnetic waves in free space are transverse, the electric field vector $\mathbf{E}$ has two independent oscillation directions in the plane perpendicular to the propagation wavevector $\mathbf{k}$. The geometric curve traced by the tip of $\mathbf{E}$ at a fixed point in space defines the wave's **polarization**—linear, circular or elliptical. Controlling polarization underlies LCD displays, glare-reducing sunglasses, satellite antennas and optical isolators.
+Ondas planas monocromáticas são os blocos de construção elementares da óptica clássica e da engenharia de rádio: qualquer feixe ou pulso eletromagnético localizado pode ser decomposto em uma superposição de ondas planas por análise de Fourier. Como as ondas eletromagnéticas no espaço livre são transversais, o vetor campo elétrico $\mathbf{E}$ tem duas direções de oscilação independentes no plano perpendicular ao vetor de onda de propagação $\mathbf{k}$. A curva geométrica traçada pela ponta de $\mathbf{E}$ em um ponto fixo do espaço define a **polarização** da onda — linear, circular ou elíptica. O controle da polarização está na base de telas LCD, óculos que reduzem o ofuscamento, antenas de satélite e isoladores ópticos.
 
-## Transverse wave phase, wavenumber and propagation direction
+## Fase da onda transversal, número de onda e direção de propagação
 
-A monochromatic plane wave with angular frequency $\omega$ and wavevector $\mathbf{k} = k\hat{\mathbf{k}}$ has electric and magnetic fields
+Uma onda plana monocromática com frequência angular $\omega$ e vetor de onda $\mathbf{k} = k\hat{\mathbf{k}}$ tem campos elétrico e magnético
 $$\mathbf{E}(\mathbf{r}, t) = \operatorname{Re}\bigl(\tilde{\mathbf{E}}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}\bigr), \qquad \mathbf{B}(\mathbf{r}, t) = \frac{1}{c}\,\hat{\mathbf{k}} \times \mathbf{E}(\mathbf{r}, t).$$
-Surfaces of constant phase $\mathbf{k}\cdot\mathbf{r} - \omega t = \text{const}$ are infinite planes moving along $+\hat{\mathbf{k}}$ at phase speed $v_p = \omega/k = c$. Reversing the sign in the phase to $\mathbf{k}\cdot\mathbf{r} + \omega t$ reverses propagation to $-\hat{\mathbf{k}}$.
+As superfícies de fase constante $\mathbf{k}\cdot\mathbf{r} - \omega t = \text{const}$ são planos infinitos que se deslocam ao longo de $+\hat{\mathbf{k}}$ com velocidade de fase $v_p = \omega/k = c$. Inverter o sinal na fase para $\mathbf{k}\cdot\mathbf{r} + \omega t$ inverte a propagação para $-\hat{\mathbf{k}}$.
 
-## Malus's law for linearly polarized transmission
+## Lei de Malus para transmissão de luz linearmente polarizada
 
-When linearly polarized light of intensity $I_0$ passes through an ideal linear polarizer whose transmission axis makes angle $\theta$ with the incident electric field, only the parallel field component $E_0\cos\theta$ survives. Since intensity scales as $E^2$, transmitted intensity obeys **Malus's law**:
+Quando luz linearmente polarizada de intensidade $I_0$ atravessa um polarizador linear ideal cujo eixo de transmissão forma ângulo $\theta$ com o campo elétrico incidente, apenas a componente paralela do campo $E_0\cos\theta$ sobrevive. Como a intensidade é proporcional a $E^2$, a intensidade transmitida obedece à **lei de Malus**:
 $$I = I_0 \cos^2\theta.$$
-Passing *unpolarized* light through an ideal polarizer averages $\langle\cos^2\theta\rangle = \frac{1}{2}$, transmitting $I_1 = \frac{1}{2}I_{\text{unpol}}$ regardless of the polarizer orientation.
+Ao atravessar um polarizador ideal, a luz *não polarizada* tem média $\langle\cos^2\theta\rangle = \frac{1}{2}$, transmitindo $I_1 = \frac{1}{2}I_{\text{não pol}}$, independentemente da orientação do polarizador.
 
-## Superposition of orthogonal linear modes into elliptical or circular polarization
+## Superposição de modos lineares ortogonais em polarização elíptica ou circular
 
-Any transverse wave traveling along $+\hat{\mathbf{z}}$ decomposes into two orthogonal linear components:
+Qualquer onda transversal que se propague ao longo de $+\hat{\mathbf{z}}$ se decompõe em duas componentes lineares ortogonais:
 $$\mathbf{E}(z, t) = E_{0x}\cos(kz - \omega t)\,\hat{\mathbf{x}} + E_{0y}\cos(kz - \omega t + \delta)\,\hat{\mathbf{y}}.$$
-- If $\delta = 0$ or $\pi$, the wave is **linearly polarized** with resultant amplitude $E_{\text{tot}} = \sqrt{E_{0x}^2 + E_{0y}^2}$ and intensity $I = I_x + I_y$.
-- If $E_{0x} = E_{0y} = E_0$ and $\delta = \pm \pi/2$, the tip of $\mathbf{E}$ traces a circle of constant magnitude $|\mathbf{E}| = E_0$ (**circular polarization**), with total average intensity $I = E_0^2 / Z_0$ (twice a single linear component of amplitude $E_0$).
+- Se $\delta = 0$ ou $\pi$, a onda é **linearmente polarizada** com amplitude resultante $E_{\text{tot}} = \sqrt{E_{0x}^2 + E_{0y}^2}$ e intensidade $I = I_x + I_y$.
+- Se $E_{0x} = E_{0y} = E_0$ e $\delta = \pm \pi/2$, a ponta de $\mathbf{E}$ traça uma circunferência de módulo constante $|\mathbf{E}| = E_0$ (**polarização circular**), com intensidade média total $I = E_0^2 / Z_0$ (o dobro de uma única componente linear de amplitude $E_0$).
 
-## Definition
+## Definição
 
-The wavevector $\mathbf{k}$ points in the propagation direction with magnitude $k = 2\pi/\lambda$ (SI unit $\text{rad/m}$, dimension $\text{L}^{-1}$). Relative phase $\delta$ between orthogonal polarization components is measured in radians (dimensionless). Transmitted irradiance $I$ has SI unit $\text{W/m}^2$. Convention: polarization is always defined by the orientation of the **electric** field vector $\mathbf{E}$ (not $\mathbf{B}$); right/left circular handedness specifies the rotation sense of $\mathbf{E}$ in a fixed transverse plane.
+O vetor de onda $\mathbf{k}$ aponta na direção de propagação com módulo $k = 2\pi/\lambda$ (unidade SI $\text{rad/m}$, dimensão $\text{L}^{-1}$). A fase relativa $\delta$ entre componentes de polarização ortogonais é medida em radianos (adimensional). A irradiância transmitida $I$ tem unidade SI $\text{W/m}^2$. Convenção: a polarização é sempre definida pela orientação do vetor campo **elétrico** $\mathbf{E}$ (não de $\mathbf{B}$); a quiralidade circular à direita/esquerda especifica o sentido de rotação de $\mathbf{E}$ em um plano transversal fixo.
 
-## Derivation
+## Dedução
 
-Substitute the complex plane-wave ansatz $\mathbf{E} = \tilde{\mathbf{E}}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ and $\mathbf{B} = \tilde{\mathbf{B}}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ into Maxwell's vacuum equations, which replaces $\nabla \to i\mathbf{k}$ and $\partial/\partial t \to -i\omega$:
+Substitua a proposta de onda plana complexa $\mathbf{E} = \tilde{\mathbf{E}}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ e $\mathbf{B} = \tilde{\mathbf{B}}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ nas equações de Maxwell no vácuo, o que substitui $\nabla \to i\mathbf{k}$ e $\partial/\partial t \to -i\omega$:
 1. $\nabla\cdot\mathbf{E} = 0 \implies i\mathbf{k}\cdot\tilde{\mathbf{E}}_0 = 0 \implies \tilde{\mathbf{E}}_0 \perp \mathbf{k}$.
 2. $\nabla\cdot\mathbf{B} = 0 \implies i\mathbf{k}\cdot\tilde{\mathbf{B}}_0 = 0 \implies \tilde{\mathbf{B}}_0 \perp \mathbf{k}$.
 3. $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t \implies i\mathbf{k}\times\tilde{\mathbf{E}}_0 = i\omega\tilde{\mathbf{B}}_0 \implies \tilde{\mathbf{B}}_0 = \frac{1}{\omega}\mathbf{k}\times\tilde{\mathbf{E}}_0 = \frac{1}{c}\hat{\mathbf{k}}\times\tilde{\mathbf{E}}_0$.
-Passing a linearly polarized field $\mathbf{E}_0$ through a polarizer with unit transmission axis $\hat{\mathbf{u}}$ projects $\mathbf{E}_t = (\mathbf{E}_0\cdot\hat{\mathbf{u}})\hat{\mathbf{u}}$, so $I_t / I_0 = |\mathbf{E}_t|^2 / |\mathbf{E}_0|^2 = \cos^2\theta$ (Malus's law).
+Ao atravessar um polarizador com eixo de transmissão unitário $\hat{\mathbf{u}}$, um campo linearmente polarizado $\mathbf{E}_0$ é projetado em $\mathbf{E}_t = (\mathbf{E}_0\cdot\hat{\mathbf{u}})\hat{\mathbf{u}}$, de modo que $I_t / I_0 = |\mathbf{E}_t|^2 / |\mathbf{E}_0|^2 = \cos^2\theta$ (lei de Malus).
 
-## Worked example
+## Exemplo resolvido
 
-Unpolarized light of intensity $I_0 = 80\text{ W/m}^2$ passes sequentially through three ideal linear polarizers: the first is vertical ($0^\circ$), the second is oriented at $30^\circ$ from vertical and the third is horizontal ($90^\circ$, making $60^\circ$ with the second). Find the transmitted intensity after each polarizer.
+Luz não polarizada de intensidade $I_0 = 80\text{ W/m}^2$ atravessa sequencialmente três polarizadores lineares ideais: o primeiro é vertical ($0^\circ$), o segundo está orientado a $30^\circ$ da vertical e o terceiro é horizontal ($90^\circ$, formando $60^\circ$ com o segundo). Determine a intensidade transmitida após cada polarizador.
 
-1. After polarizer 1 (unpolarized light loses half):
+1. Após o polarizador 1 (a luz não polarizada perde metade):
 <!-- verify: subscripted intensities I_0 and I_1 collapse to one symbol in the scalar parser; manual arithmetic gives 40 W/m^2 -->
 $$I_1 = \frac{1}{2} I_0 = \frac{1}{2}(80\text{ W/m}^2) = 40\text{ W/m}^2.$$
-2. After polarizer 2 ($\theta_{12} = 30^\circ$, $\cos^2 30^\circ = 3/4 = 0.75$):
-$$I_2 = I_1 \cos^2 30^\circ = 40(0.75) = 30\text{ W/m}^2.$$
-3. After polarizer 3 ($\theta_{23} = 90^\circ - 30^\circ = 60^\circ$, $\cos^2 60^\circ = 1/4 = 0.25$):
-$$I_3 = I_2 \cos^2 60^\circ = 30(0.25) = 7.5\text{ W/m}^2.$$
-Unit check: $\cos^2\theta$ is dimensionless, so $I_3$ stays in $\text{W/m}^2$. Without polarizer 2, crossed polarizers 1 and 3 would transmit $0\text{ W/m}^2$; inserting the $30^\circ$ sheet rotates the polarization state and lets $7.5\text{ W/m}^2$ through.
+2. Após o polarizador 2 ($\theta_{12} = 30^\circ$, $\cos^2 30^\circ = 3/4 = 0,75$):
+$$I_2 = I_1 \cos^2 30^\circ = 40(0,75) = 30\text{ W/m}^2.$$
+3. Após o polarizador 3 ($\theta_{23} = 90^\circ - 30^\circ = 60^\circ$, $\cos^2 60^\circ = 1/4 = 0,25$):
+$$I_3 = I_2 \cos^2 60^\circ = 30(0,25) = 7,5\text{ W/m}^2.$$
+Verificação de unidades: $\cos^2\theta$ é adimensional, então $I_3$ permanece em $\text{W/m}^2$. Sem o polarizador 2, os polarizadores cruzados 1 e 3 transmitiriam $0\text{ W/m}^2$; inserir a lâmina a $30^\circ$ gira o estado de polarização e deixa passar $7,5\text{ W/m}^2$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Infinite-energy idealization:** A true infinite plane wave carries infinite total power across an infinite cross section; real laser beams approximate plane waves locally over widths much larger than $\lambda$ and distances shorter than their Rayleigh range.
-- **Waveguide and plasma exceptions:** Inside hollow metallic waveguides or ionized plasmas, electromagnetic modes acquire longitudinal field components ($E_z$ or $B_z \neq 0$) and are no longer strictly TEM plane waves.
+- **Idealização de energia infinita:** uma onda plana verdadeiramente infinita carrega potência total infinita através de uma seção transversal infinita; feixes de laser reais aproximam ondas planas localmente em larguras muito maiores que $\lambda$ e distâncias menores que seu alcance de Rayleigh.
+- **Exceções em guias de onda e plasmas:** dentro de guias de onda metálicos ocos ou plasmas ionizados, os modos eletromagnéticos adquirem componentes longitudinais de campo ($E_z$ ou $B_z \neq 0$) e deixam de ser estritamente ondas planas TEM.
 
-### Common mistake
+### Erro comum
 
-Using $\cos\theta$ instead of $\cos^2\theta$ in Malus's law (confusing field amplitude attenuation with intensity attenuation), or measuring the third polarizer's angle from the *first* polarizer instead of the *preceding* polarizer's transmission axis.
+Usar $\cos\theta$ em vez de $\cos^2\theta$ na lei de Malus (confundir a atenuação da amplitude do campo com a atenuação da intensidade), ou medir o ângulo do terceiro polarizador em relação ao *primeiro* polarizador em vez do eixo de transmissão do polarizador *precedente*.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Electromagnetic wave equation in vacuum and Exponential form of complex numbers (Euler's formula). It provides the foundation for Reflection, refraction and Fresnel equations, Electromagnetic waves in conductors and skin depth and Coherence and Young's double-slit interference.
+Esta aula se apoia em Equação da onda eletromagnética no vácuo e Forma exponencial dos números complexos (fórmula de Euler). Ela fornece a base para Reflexão, refração e equações de Fresnel, Ondas eletromagnéticas em condutores e profundidade pelicular e Coerência e interferência de Young em fenda dupla.

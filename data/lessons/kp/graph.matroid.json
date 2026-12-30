@@ -1,29 +1,29 @@
 [
   {
-    "label": "Independence and Rank",
-    "section": "Independence and Rank",
+    "label": "Independência e Posto",
+    "section": "Independência e Posto",
     "subgoals": [
-      "Explain independence and rank",
-      "Apply independence and rank to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar independência e posto",
+      "Aplicar independência e posto a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Bases and Circuits",
-    "section": "Bases and Circuits",
+    "label": "Bases e Circuitos",
+    "section": "Bases e Circuitos",
     "subgoals": [
-      "Explain bases and circuits",
-      "Apply bases and circuits to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar bases e circuitos",
+      "Aplicar bases e circuitos a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "The Graphic Matroid",
-    "section": "The Graphic Matroid",
+    "label": "O Matroide Gráfico",
+    "section": "O Matroide Gráfico",
     "subgoals": [
-      "Explain the graphic matroid",
-      "Apply the graphic matroid to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar o matroide gráfico",
+      "Aplicar o matroide gráfico a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   }
 ]

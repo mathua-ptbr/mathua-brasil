@@ -1,39 +1,39 @@
-# Holomorphic functional calculus
+# Cálculo funcional holomorfo
 
-Holomorphic functional calculus extends polynomials and power series to holomorphic functions of a Banach-algebra element. It builds $f(a)$ from the resolvent by a Cauchy integral and respects the spectrum, products and sums.
+O cálculo funcional holomorfo estende polinômios e séries de potências a funções holomorfas de um elemento de uma álgebra de Banach. Ele constrói $f(a)$ a partir da resolvente por meio de uma integral de Cauchy e respeita o espectro, produtos e somas.
 
-## Holomorphic functional calculus via the resolvent
+## Cálculo funcional holomorfo via a resolvente
 
-Let $\mathbb{A}$ be a unital complex Banach algebra and let $a\in\mathbb{A}$ with nonempty compact spectrum $\sigma(a)$. Let $U\subseteq\mathbb{C}$ be an open set containing $\sigma(a)$ and let $f:U\to\mathbb{C}$ be holomorphic. Choose finitely many bounded regions with positively oriented smooth boundaries $\Gamma_1,\dots,\Gamma_m$ contained in $U\setminus\sigma(a)$ such that their interiors cover $\sigma(a)$.
+Seja $\mathbb{A}$ uma álgebra de Banach complexa com unidade e seja $a\in\mathbb{A}$ com espectro compacto não vazio $\sigma(a)$. Seja $U\subseteq\mathbb{C}$ um conjunto aberto que contém $\sigma(a)$ e seja $f:U\to\mathbb{C}$ holomorfa. Escolha finitas regiões limitadas com fronteiras suaves orientadas positivamente $\Gamma_1,\dots,\Gamma_m$ contidas em $U\setminus\sigma(a)$ tais que seus interiores cubram $\sigma(a)$.
 
-## Theorem
+## Teorema
 
-Define $f(a)=\frac{1}{2\pi i}\sum_j\int_{\Gamma_j}f(z)(z1-a)^{-1}\,dz$. The integral is a Riemann integral of a continuous Banach-algebra-valued function on a compact contour and converges in norm.
+Defina $f(a)=\frac{1}{2\pi i}\sum_j\int_{\Gamma_j}f(z)(z1-a)^{-1}\,dz$. A integral é uma integral de Riemann de uma função contínua com valores na álgebra de Banach sobre um contorno compacto e converge em norma.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof of well-definedness:** the resolvent identity and Cauchy's theorem show that deforming the contours inside $U\setminus\sigma(a)$ does not change the integral. The map $f\mapsto f(a)$ is an algebra homomorphism, agrees with polynomial calculus on polynomials and sends the constant 1 to 1. The spectral mapping theorem follows: $\sigma(f(a))=f(\sigma(a))$.
+**Demonstração da boa definição:** a identidade da resolvente e o teorema de Cauchy mostram que deformar os contornos dentro de $U\setminus\sigma(a)$ não altera a integral. A aplicação $f\mapsto f(a)$ é um homomorfismo de álgebras, coincide com o cálculo polinomial em polinômios e envia a constante 1 em 1. Segue o teorema do mapeamento espectral: $\sigma(f(a))=f(\sigma(a))$.
 
-## Worked example
+## Exemplo resolvido
 
-For example on a diagonal operator with eigenvalues $a$ and $b$ the function $f(z)=z^2$ gives $f(A)$ with eigenvalues $a^2$ and $b^2$, so $\operatorname{tr}(A^2)=a^2+b^2$. With $a=-2$ and $b=-4$ the trace is $4+16=20$.
+Por exemplo, em um operador diagonal com autovalores $a$ e $b$, a função $f(z)=z^2$ fornece $f(A)$ com autovalores $a^2$ e $b^2$, de modo que $\operatorname{tr}(A^2)=a^2+b^2$. Com $a=-2$ e $b=-4$, o traço é $4+16=20$.
 
-## Jordan blocks and derivatives
+## Blocos de Jordan e derivadas
 
-If $J=\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix}=\lambda I+N$ with $N^2=0$ and $f$ is holomorphic on a neighborhood of $\lambda$, then $f(J)=f(\lambda)I+f'(\lambda)N$, so the $(1,2)$ entry of $f(J)$ is $f'(\lambda)$. **Proof sketch:** the Taylor series of $f$ at $\lambda$ converges uniformly on a small circle around $\lambda$ and $N$ is nilpotent. Therefore $f(\lambda I+N)=\sum_{n\ge0}\frac{f^{(n)}(\lambda)}{n!}N^n=f(\lambda)I+f'(\lambda)N$ because $N^2=0$. For $f(z)=z^k$ with $k\ge2$ this gives the $(1,2)$ entry $k\lambda^{k-1}$. With $\lambda=-3$ and $k=3$ the entry is $3(-3)^2=27$; with $\lambda=-2$ and $k=5$ it is $5(-2)^4=80$. For a Jordan block of size $m$ one keeps derivatives up to order $m-1$; truncating at the first derivative would be wrong for a larger block. Holomorphy near $\lambda$ is required so that the derivatives exist and the Taylor series converges on a neighborhood of $\lambda$.
+Se $J=\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix}=\lambda I+N$ com $N^2=0$ e $f$ é holomorfa em uma vizinhança de $\lambda$, então $f(J)=f(\lambda)I+f'(\lambda)N$, de modo que a entrada $(1,2)$ de $f(J)$ é $f'(\lambda)$. **Esboço da demonstração:** a série de Taylor de $f$ em $\lambda$ converge uniformemente em um pequeno círculo em torno de $\lambda$ e $N$ é nilpotente. Portanto, $f(\lambda I+N)=\sum_{n\ge0}\frac{f^{(n)}(\lambda)}{n!}N^n=f(\lambda)I+f'(\lambda)N$ porque $N^2=0$. Para $f(z)=z^k$ com $k\ge2$, isso fornece a entrada $(1,2)$ igual a $k\lambda^{k-1}$. Com $\lambda=-3$ e $k=3$, a entrada é $3(-3)^2=27$; com $\lambda=-2$ e $k=5$, é $5(-2)^4=80$. Para um bloco de Jordan de tamanho $m$, conservam-se as derivadas até a ordem $m-1$; truncar na primeira derivada estaria errado para um bloco maior. A holomorfia perto de $\lambda$ é necessária para que as derivadas existam e a série de Taylor convirja em uma vizinhança de $\lambda$.
 
-## Rational functions and resolvent evaluation
+## Funções racionais e avaliação da resolvente
 
-A rational function with denominator nonzero on the spectrum is the basic holomorphic functional calculus example. If $f(z)=1/(z-c)$ with $c\notin\sigma(a)$, then $f(a)=(a-c1)^{-1}$, which is the negative of the resolvent at $c$. For a scalar or diagonal eigenvalue $\lambda=a$ with $c=a-d$ and $d\ne0$, the value is $f(a)=1/d$. With $\lambda=-12$ and $d=100$ the value is $1/100=0.01$; more generally the value depends only on the gap $d=a-c$. This matches the Cauchy integral formula: a contour enclosing $\lambda$ but not $c$ gives residue 1 and value $1/(\lambda-c)$. The same principle computes inverse powers: if $a$ is invertible, $f(z)=1/z$ is holomorphic on a neighborhood of $\sigma(a)$ and $f(a)=a^{-1}$. The formula is valid for every holomorphic $f$ on a neighborhood of the spectrum, not only for polynomials.
+Uma função racional com denominador não nulo no espectro é o exemplo básico de cálculo funcional holomorfo. Se $f(z)=1/(z-c)$ com $c\notin\sigma(a)$, então $f(a)=(a-c1)^{-1}$, que é o negativo da resolvente em $c$. Para um autovalor escalar ou diagonal $\lambda=a$ com $c=a-d$ e $d\ne0$, o valor é $f(a)=1/d$. Com $\lambda=-12$ e $d=100$, o valor é $1/100=0,01$; mais geralmente, o valor depende apenas da diferença $d=a-c$. Isso está de acordo com a fórmula integral de Cauchy: um contorno que envolve $\lambda$ mas não $c$ fornece resíduo 1 e valor $1/(\lambda-c)$. O mesmo princípio calcula potências inversas: se $a$ é invertível, $f(z)=1/z$ é holomorfa em uma vizinhança de $\sigma(a)$ e $f(a)=a^{-1}$. A fórmula é válida para toda $f$ holomorfa em uma vizinhança do espectro, não apenas para polinômios.
 
-## Counterexample
+## Contraexemplo
 
-Let $f(z)=1/z$. On the spectrum $\sigma(a)=\{0\}$ the function $f$ has a pole at 0 and is not holomorphic on any open neighborhood of the spectrum. Taking $a=0$ or the nilpotent $J=\begin{pmatrix}0&1\\0&0\end{pmatrix}$, there is no element $f(a)$ obtained from the Cauchy integral because the resolvent $(z1-a)^{-1}$ has a pole inside every contour enclosing 0. This shows why the hypothesis that $f$ is holomorphic on an open neighborhood of $\sigma(a)$ cannot be weakened to defining $f$ on the spectrum alone.
+Seja $f(z)=1/z$. No espectro $\sigma(a)=\{0\}$, a função $f$ tem um polo em 0 e não é holomorfa em nenhuma vizinhança aberta do espectro. Tomando $a=0$ ou o nilpotente $J=\begin{pmatrix}0&1\\0&0\end{pmatrix}$, não existe elemento $f(a)$ obtido a partir da integral de Cauchy porque a resolvente $(z1-a)^{-1}$ tem um polo dentro de todo contorno que envolve 0. Isso mostra por que a hipótese de que $f$ é holomorfa em uma vizinhança aberta de $\sigma(a)$ não pode ser enfraquecida para definir $f$ apenas no espectro.
 
-### Common mistake
+### Erro comum
 
-Applying a function entrywise to a non-diagonal Jordan block and forgetting the derivative term, or defining $f(a)$ for a function that is continuous but not holomorphic near the spectrum. On a Jordan block the off-diagonal entry is $f'(\lambda)$, not $f(\lambda)$ or zero; continuity alone does not give a holomorphic functional calculus.
+Aplicar uma função entrada por entrada a um bloco de Jordan não diagonal e esquecer o termo da derivada, ou definir $f(a)$ para uma função que é contínua mas não holomorfa perto do espectro. Em um bloco de Jordan, a entrada fora da diagonal é $f'(\lambda)$, não $f(\lambda)$ nem zero; a continuidade sozinha não fornece um cálculo funcional holomorfo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Spectrum of an element, Resolvent set and resolvent and complex analytic function theory. It prepares the spectral theorem for normal operators and Stone's theorem.
+Esta aula se baseia em Espectro de um elemento, Conjunto resolvente e resolvente e teoria de funções analíticas complexas. Ela prepara o teorema espectral para operadores normais e o teorema de Stone.

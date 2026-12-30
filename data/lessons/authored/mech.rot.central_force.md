@@ -1,50 +1,50 @@
-# Central-force reduction and effective potential
+# Redução de força central e potencial efetivo
 
-Two stars orbiting each other in three-dimensional space start with six coupled coordinates, yet central-force reduction collapses the entire problem to a single one-dimensional radial equation! First, transforming to center-of-mass and relative coordinates turns the two-body problem into one effective particle of reduced mass $\mu$ orbiting a fixed center. Next, conservation of angular momentum confines motion to a plane and folds the azimuthal kinetic energy into a repulsive centrifugal barrier $L^2/(2\mu r^2)$, creating an effective 1D potential $U_{\text{eff}}(r)$ that exposes circular radii, apsides and orbital stability at a glance.
+Duas estrelas orbitando uma à outra no espaço tridimensional começam com seis coordenadas acopladas, mas a redução de força central colapsa todo o problema em uma única equação radial unidimensional! Primeiro, a transformação para coordenadas de centro de massa e relativas converte o problema de dois corpos em uma partícula efetiva de massa reduzida $\mu$ orbitando um centro fixo. Em seguida, a conservação do momento angular confina o movimento a um plano e incorpora a energia cinética azimutal a uma barreira centrífuga repulsiva $L^2/(2\mu r^2)$, criando um potencial unidimensional efetivo $U_{\text{eff}}(r)$ que revela raios circulares, ápsides e estabilidade orbital de imediato.
 
-## Definition
+## Definição
 
-Two bodies of masses $m_1, m_2 > 0$ ($\text{kg}$) interacting via a central potential $U(r)$ ($\text{J}$) depending only on separation $r = \|\mathbf{r}_1 - \mathbf{r}_2\|$ ($\text{m}$) reduce to one particle of reduced mass $\mu = \frac{m_1 m_2}{m_1 + m_2}$ ($\text{kg}$) moving in a fixed plane with polar coordinates $(r, \theta)$. Conserved angular momentum is $L = \mu r^2 \dot{\theta}$ ($\text{kg}\cdot\text{m}^2/\text{s}$). Total relative energy ($\text{J}$) is
+Dois corpos de massas $m_1, m_2 > 0$ ($\text{kg}$) interagindo por meio de um potencial central $U(r)$ ($\text{J}$) que depende apenas da separação $r = \|\mathbf{r}_1 - \mathbf{r}_2\|$ ($\text{m}$) reduzem-se a uma partícula de massa reduzida $\mu = \frac{m_1 m_2}{m_1 + m_2}$ ($\text{kg}$) movendo-se em um plano fixo com coordenadas polares $(r, \theta)$. O momento angular conservado é $L = \mu r^2 \dot{\theta}$ ($\text{kg}\cdot\text{m}^2/\text{s}$). A energia relativa total ($\text{J}$) é
 $$E = \frac{1}{2}\mu\dot{r}^2 + U_{\text{eff}}(r), \qquad U_{\text{eff}}(r) = U(r) + \frac{L^2}{2\mu r^2}.$$
 
-## Two-body reduced mass and planar confinement
+## Massa reduzida de dois corpos e confinamento planar
 
-Because the mutual force $\mathbf{F}_{12} = -U'(r)\hat{\mathbf{r}}$ lies along $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, the relative torque vanishes ($\mathbf{r} \times \mathbf{F}_{12} = \mathbf{0}$), conserving $\mathbf{L} = \mu\mathbf{r}\times\dot{\mathbf{r}}$. Since $\mathbf{r}\cdot\mathbf{L} = 0$ at all times, the relative trajectory stays permanently in the plane perpendicular to $\mathbf{L}$.
+Como a força mútua $\mathbf{F}_{12} = -U'(r)\hat{\mathbf{r}}$ está ao longo de $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, o torque relativo se anula ($\mathbf{r} \times \mathbf{F}_{12} = \mathbf{0}$), conservando $\mathbf{L} = \mu\mathbf{r}\times\dot{\mathbf{r}}$. Como $\mathbf{r}\cdot\mathbf{L} = 0$ em todos os instantes, a trajetória relativa permanece permanentemente no plano perpendicular a $\mathbf{L}$.
 
-## Effective potential and circular orbit radii
+## Potencial efetivo e raios de órbitas circulares
 
-Equilibria of the 1D radial equation $\mu\ddot{r} = -U_{\text{eff}}'(r)$ correspond to circular orbits of constant radius $r_0$ where
+Os equilíbrios da equação radial unidimensional $\mu\ddot{r} = -U_{\text{eff}}'(r)$ correspondem a órbitas circulares de raio constante $r_0$ onde
 $$U_{\text{eff}}'(r_0) = U'(r_0) - \frac{L^2}{\mu r_0^3} = 0 \iff F(r_0) = -\frac{L^2}{\mu r_0^3} = -\frac{\mu v^2}{r_0}.$$
-For gravity $U(r) = -k/r$ ($k = G m_1 m_2$), this fixes $r_0 = L^2/(\mu k)$ and $U_{\text{eff}}(r_0) = -\mu k^2/(2L^2)$. Turning points $r_{\min}$ (periapsis) and $r_{\max}$ (apoapsis) satisfy $U_{\text{eff}}(r) = E$.
+Para a gravidade $U(r) = -k/r$ ($k = G m_1 m_2$), isso fixa $r_0 = L^2/(\mu k)$ e $U_{\text{eff}}(r_0) = -\mu k^2/(2L^2)$. Os pontos de retorno $r_{\min}$ (periapsis) e $r_{\max}$ (apoapsis) satisfazem $U_{\text{eff}}(r) = E$.
 
-## Radial stability of circular orbits and Bertrand's test
+## Estabilidade radial de órbitas circulares e o teste de Bertrand
 
-A circular orbit at $r_0$ is radially stable if and only if $U_{\text{eff}}''(r_0) > 0$. For a power-law attractive force $F(r) = -C r^n$, checking $U_{\text{eff}}''(r_0) > 0$ proves circular orbits are stable if and only if $n > -3$ (so inverse-square $n = -2$ and Hookean $n = +1$ are stable, while inverse-cube $n = -3$ is marginal and inverse-fourth $n = -4$ is unstable). Small radial perturbations around a stable circular orbit oscillate at epicyclic frequency $\omega_r = \sqrt{U_{\text{eff}}''(r_0)/\mu}$.
+Uma órbita circular em $r_0$ é radialmente estável se e somente se $U_{\text{eff}}''(r_0) > 0$. Para uma força atrativa de lei de potência $F(r) = -C r^n$, verificar $U_{\text{eff}}''(r_0) > 0$ prova que as órbitas circulares são estáveis se e somente se $n > -3$ (assim, o inverso do quadrado $n = -2$ e a força de Hooke $n = +1$ são estáveis, enquanto o inverso do cubo $n = -3$ é marginal e o inverso da quarta potência $n = -4$ é instável). Pequenas perturbações radiais em torno de uma órbita circular estável oscilam com frequência epicíclica $\omega_r = \sqrt{U_{\text{eff}}''(r_0)/\mu}$.
 
-## Derivation
+## Dedução
 
-Write the relative kinetic energy in polar coordinates: $K = \frac{1}{2}\mu(\dot{r}^2 + r^2\dot{\theta}^2)$. Eliminate $\dot{\theta} = L/(\mu r^2)$ using constant angular momentum $L$:
+Escreva a energia cinética relativa em coordenadas polares: $K = \frac{1}{2}\mu(\dot{r}^2 + r^2\dot{\theta}^2)$. Elimine $\dot{\theta} = L/(\mu r^2)$ usando o momento angular constante $L$:
 $$K = \frac{1}{2}\mu\dot{r}^2 + \frac{1}{2}\mu r^2\left(\frac{L}{\mu r^2}\right)^2 = \frac{1}{2}\mu\dot{r}^2 + \frac{L^2}{2\mu r^2}.$$
-Adding $U(r)$ yields $E = \frac{1}{2}\mu\dot{r}^2 + U_{\text{eff}}(r)$. Differentiating with respect to time gives $\mu\ddot{r} = -U_{\text{eff}}'(r) = F(r) + L^2/(\mu r^3)$. Differentiating again at $r_0$ where $L^2/(\mu r_0^3) = -F(r_0)$ yields
+Somando $U(r)$ obtém-se $E = \frac{1}{2}\mu\dot{r}^2 + U_{\text{eff}}(r)$. Derivando em relação ao tempo obtém-se $\mu\ddot{r} = -U_{\text{eff}}'(r) = F(r) + L^2/(\mu r^3)$. Derivando novamente em $r_0$, onde $L^2/(\mu r_0^3) = -F(r_0)$, obtém-se
 $$U_{\text{eff}}''(r_0) = -F'(r_0) + \frac{3L^2}{\mu r_0^4} = -F'(r_0) - \frac{3F(r_0)}{r_0}.$$
-For $F(r) = -C r^n$ ($C > 0$), $U_{\text{eff}}''(r_0) = C(n + 3)r_0^{n-1} > 0 \iff n > -3$.
+Para $F(r) = -C r^n$ ($C > 0$), $U_{\text{eff}}''(r_0) = C(n + 3)r_0^{n-1} > 0 \iff n > -3$.
 
-## Worked example
+## Exemplo resolvido
 
-A particle of mass $\mu = 2\text{ kg}$ moves in an attractive inverse-square potential $U(r) = -16/r$ (joules, $r$ in meters, so $k = 16\text{ J}\cdot\text{m}$) with angular momentum $L = 8\text{ kg}\cdot\text{m}^2/\text{s}$. Find the circular orbit radius $r_0$, the minimum effective potential $U_{\text{eff}}(r_0)$ and the radial oscillation frequency $\omega_r$ around $r_0$.
+Uma partícula de massa $\mu = 2\text{ kg}$ move-se em um potencial atrativo de inverso do quadrado $U(r) = -16/r$ (joules, $r$ em metros, logo $k = 16\text{ J}\cdot\text{m}$) com momento angular $L = 8\text{ kg}\cdot\text{m}^2/\text{s}$. Encontre o raio da órbita circular $r_0$, o potencial efetivo mínimo $U_{\text{eff}}(r_0)$ e a frequência de oscilação radial $\omega_r$ em torno de $r_0$.
 
-Write $U_{\text{eff}}(r) = -16/r + 64/(4r^2) = -16/r + 16/r^2$. Set $U_{\text{eff}}'(r) = 16/r^2 - 32/r^3 = 0 \implies r_0 = 2\text{ m}$. At $r_0 = 2\text{ m}$, $U_{\text{eff}}(2) = -16/2 + 16/4 = -8 + 4 = -4\text{ J}$. Compute the second derivative: $U_{\text{eff}}''(r) = -32/r^3 + 96/r^4$, so $U_{\text{eff}}''(2) = -32/8 + 96/16 = -4 + 6 = 2\text{ N/m} > 0$ (stable). Thus
+Escreva $U_{\text{eff}}(r) = -16/r + 64/(4r^2) = -16/r + 16/r^2$. Faça $U_{\text{eff}}'(r) = 16/r^2 - 32/r^3 = 0 \implies r_0 = 2\text{ m}$. Em $r_0 = 2\text{ m}$, $U_{\text{eff}}(2) = -16/2 + 16/4 = -8 + 4 = -4\text{ J}$. Calcule a segunda derivada: $U_{\text{eff}}''(r) = -32/r^3 + 96/r^4$, logo $U_{\text{eff}}''(2) = -32/8 + 96/16 = -4 + 6 = 2\text{ N/m} > 0$ (estável). Assim,
 $$\omega_r = \sqrt{\frac{U_{\text{eff}}''(2)}{\mu}} = \sqrt{\frac{2\text{ N/m}}{2\text{ kg}}} = 1\text{ rad/s},$$
-which equals the orbital angular speed $\dot{\theta} = L/(\mu r_0^2) = 8/(2\cdot 4) = 1\text{ rad/s}$ (explaining why Kepler orbits close cleanly!).
+que é igual à velocidade angular orbital $\dot{\theta} = L/(\mu r_0^2) = 8/(2\cdot 4) = 1\text{ rad/s}$ (o que explica por que as órbitas de Kepler se fecham perfeitamente!).
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $m_2 \to \infty$, $\mu = m_1 m_2/(m_1 + m_2) \to m_1$, recovering the fixed-center one-body limit. When $L = 0$, the centrifugal barrier vanishes and the particle plunges straight into the origin. When $L > 0$, the $L^2/(2\mu r^2)$ barrier prevents the particle from ever reaching $r = 0$ in any potential less singular than $-1/r^2$. Central-force reduction assumes strictly isolated pairwise forces; a third gravitating body breaks exact integrability.
+Quando $m_2 \to \infty$, $\mu = m_1 m_2/(m_1 + m_2) \to m_1$, recuperando o limite de um corpo com centro fixo. Quando $L = 0$, a barreira centrífuga se anula e a partícula mergulha diretamente na origem. Quando $L > 0$, a barreira $L^2/(2\mu r^2)$ impede que a partícula alcance $r = 0$ em qualquer potencial menos singular que $-1/r^2$. A redução de força central pressupõe forças de par estritamente isoladas; um terceiro corpo gravitante quebra a integrabilidade exata.
 
-### Common mistake
+### Erro comum
 
-Students frequently confuse the centrifugal potential term $+L^2/(2\mu r^2)$ with a negative sign or mistake reduced mass $\mu$ for the average mass $(m_1 + m_2)/2$. Notice $\mu$ is always strictly smaller than the lighter of the two masses ($\mu < \min(m_1, m_2)$) and equals $m/2$ for two equal masses.
+Os estudantes frequentemente confundem o termo do potencial centrífugo $+L^2/(2\mu r^2)$ com um sinal negativo ou confundem a massa reduzida $\mu$ com a massa média $(m_1 + m_2)/2$. Observe que $\mu$ é sempre estritamente menor que a mais leve das duas massas ($\mu < \min(m_1, m_2)$) e é igual a $m/2$ para duas massas iguais.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Newtonian gravitation and Gauss's law for gravity and Torque and angular momentum of a particle. It leads directly to Kepler's laws and orbital mechanics and Radial Schrodinger equation in central potentials.
+Esta aula baseia-se em Gravitação newtoniana e lei de Gauss para a gravidade e Torque e momento angular de uma partícula. Ela leva diretamente às Leis de Kepler e mecânica orbital e à Equação de Schrödinger radial em potenciais centrais.

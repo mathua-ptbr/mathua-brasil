@@ -1,25 +1,25 @@
-# Lagrange's Theorem
+# Teorema de Lagrange
 
-**Lagrange's theorem:** For finite $G$ and subgroup $H$, $|H|$ divides $|G|$. The cosets of $H$ partition $G$ into equal pieces of size $|H|$, so the index $[G:H] = |G|/|H|$ counts them.
+**Teorema de Lagrange:** Para $G$ finito e subgrupo $H$, $|H|$ divide $|G|$. As classes laterais de $H$ particionam $G$ em partes iguais de tamanho $|H|$, então o índice $[G:H] = |G|/|H|$ as conta.
 
-## Worked: cosets of {0, 3} in Z_6
+## Resolvido: classes laterais de {0, 3} em Z_6
 
-Partition $Z_6$ by the subgroup $\{0, 3\}$:
-1. Coset $0 + H = \{0, 3\}$; coset $1 + H = \{1, 4\}$; coset $2 + H = \{2, 5\}$.
-2. Three cosets, each of size 2, covering all 6 elements with no overlap.
-3. So $[Z_6 : H] = 3$ and $2 \cdot 3 = 6$: the subgroup order divides the group order.
+Particione $Z_6$ pelo subgrupo $\{0, 3\}$:
+1. Classe lateral $0 + H = \{0, 3\}$; classe lateral $1 + H = \{1, 4\}$; classe lateral $2 + H = \{2, 5\}$.
+2. Três classes laterais, cada uma de tamanho 2, cobrindo todos os 6 elementos sem sobreposição.
+3. Logo $[Z_6 : H] = 3$ e $2 \cdot 3 = 6$: a ordem do subgrupo divide a ordem do grupo.
 
-So cosets tile the group evenly, divisibility is just counting tiles.
+Assim, as classes laterais ladrilham o grupo de maneira uniforme, e a divisibilidade é apenas uma contagem de ladrilhos.
 
-## Worked: no subgroup of order 4 in a group of order 6
+## Resolvido: nenhum subgrupo de ordem 4 em um grupo de ordem 6
 
-Suppose $|G| = 6$ with $H \le G$ of order 4:
-1. Lagrange forces $|H|$ to divide 6; 4 does not divide 6.
-2. The cosets would need to tile 6 elements with pieces of size 4, impossible without overlap.
-3. So no such $H$ exists, in any group of order 6.
+Suponha $|G| = 6$ com $H \le G$ de ordem 4:
+1. Lagrange força $|H|$ a dividir 6; 4 não divide 6.
+2. As classes laterais precisariam ladrilhar 6 elementos com partes de tamanho 4, impossível sem sobreposição.
+3. Logo tal $H$ não existe, em nenhum grupo de ordem 6.
 
-So Lagrange rules subgroups out by arithmetic alone, before any structural analysis.
+Assim, Lagrange descarta subgrupos apenas pela aritmética, antes de qualquer análise estrutural.
 
-## Converse fails
+## A recíproca falha
 
-Divisibility is necessary, not sufficient: $A_4$ has order 12 but no subgroup of order 6, even though 6 divides 12. Lagrange constrains; it does not construct.
+A divisibilidade é necessária, não suficiente: $A_4$ tem ordem 12 mas nenhum subgrupo de ordem 6, ainda que 6 divida 12. Lagrange restringe; não constrói.

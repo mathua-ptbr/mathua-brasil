@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adjoint action on traceless Hermitian matrices",
-    "section": "Adjoint action on traceless Hermitian matrices",
+    "label": "Ação adjunta sobre matrizes hermitianas sem traço",
+    "section": "Ação adjunta sobre matrizes hermitianas de traço nulo",
     "subgoals": [
-      "Compute the SO(3) rotation matrix Phi(U) induced by SU(2) conjugation on x dot sigma",
-      "Verify that ker(Phi) = {I, -I} and relate rotation angle theta to the SU(2) half-angle theta/2",
-      "Compute the trace of an SU(2) rotation matrix 2 cos(theta/2) and match it to SO(3) trace 1 + 2 cos(theta)"
+      "Calcular a matriz de rotação SO(3) Phi(U) induzida pela conjugação SU(2) sobre x dot sigma",
+      "Verificar que ker(Phi) = {I, -I} e relacionar o ângulo de rotação theta ao meio-ângulo theta/2 de SU(2)",
+      "Calcular o traço de uma matriz de rotação SU(2) 2 cos(theta/2) e igualá-lo ao traço SO(3) 1 + 2 cos(theta)"
     ]
   },
   {
-    "label": "Irreducible representations of SU(2) and Casimir eigenvalues",
-    "section": "Irreducible representations of SU(2) and Casimir eigenvalues",
+    "label": "Representações irredutíveis de SU(2) e autovalores de Casimir",
+    "section": "Representações irredutíveis de SU(2) e autovalores de Casimir",
     "subgoals": [
-      "Compute the dimension 2j + 1 and Casimir eigenvalue j(j+1) for integer and half-integer spin j",
-      "Decompose tensor products D^(j1) tensor D^(j2) via the Clebsch-Gordan series and verify dimension totals",
-      "Evaluate J_3 ladder operator matrix elements sqrt(j(j+1) - m(m +/- 1))"
+      "Calcular a dimensão 2j + 1 e o autovalor de Casimir j(j+1) para spin j inteiro e semi-inteiro",
+      "Decompor produtos tensoriais D^(j1) tensor D^(j2) pela série de Clebsch-Gordan e verificar os totais de dimensão",
+      "Calcular os elementos de matriz do operador escada J_3 sqrt(j(j+1) - m(m +/- 1))"
     ]
   },
   {
-    "label": "Single-valued tensor versus double-valued spinor representations",
-    "section": "Single-valued tensor versus double-valued spinor representations",
+    "label": "Representações tensoriais unívocas versus representações espinoriais bivalentes",
+    "section": "Representações tensoriais unívocas versus representações espinoriais bivalentes",
     "subgoals": [
-      "Determine the phase (-1)^(2j) picked up by a spin-j state under a 2pi rotation",
-      "Distinguish integer-spin SO(3) representations from projective half-integer SU(2) spinor representations",
-      "Explain why pi_1(SO(3)) = Z_2 forbids any continuous global section from SO(3) to SU(2)"
+      "Determinar a fase (-1)^(2j) adquirida por um estado de spin j sob uma rotação de 2pi",
+      "Distinguir representações SO(3) de spin inteiro das representações espinoriais projetivas SU(2) de spin semi-inteiro",
+      "Explicar por que pi_1(SO(3)) = Z_2 impede qualquer seção global contínua de SO(3) para SU(2)"
     ]
   }
 ]

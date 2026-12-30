@@ -1,29 +1,29 @@
 [
   {
-    "label": "Strain energy density in uniaxial stress",
-    "section": "Strain energy density in uniaxial stress",
+    "label": "Densidade de energia de deformação em tensão uniaxial",
+    "section": "Densidade de energia de deformação em tensão uniaxial",
     "subgoals": [
-      "Compute uniaxial elastic strain energy density from stress and Young's modulus",
-      "Explain the one-half factor from linear loading work",
-      "Convert between J/m\u00b3 and kJ/m\u00b3"
+      "Calcular a densidade de energia de deformação elástica uniaxial a partir da tensão e do módulo de Young",
+      "Explicar o fator um meio proveniente do trabalho de carregamento linear",
+      "Converter entre J/m³ e kJ/m³"
     ]
   },
   {
-    "label": "Axial strain energy and Castigliano's theorem",
-    "section": "Axial strain energy and Castigliano's theorem",
+    "label": "Energia de deformação axial e teorema de Castigliano",
+    "section": "Energia de deformação axial e o teorema de Castigliano",
     "subgoals": [
-      "Compute axial strain energy in a uniform bar from force, length, modulus and area",
-      "Apply Castigliano's theorem to recover axial extension",
-      "Check units of strain energy as joules"
+      "Calcular a energia de deformação axial em uma barra uniforme a partir da força, comprimento, módulo e área",
+      "Aplicar o teorema de Castigliano para recuperar o alongamento axial",
+      "Verificar as unidades da energia de deformação em joules"
     ]
   },
   {
-    "label": "Maxwell-Betti reciprocity and cross flexibility",
-    "section": "Maxwell-Betti reciprocity and cross flexibility",
+    "label": "Reciprocidade de Maxwell-Betti e flexibilidade cruzada",
+    "section": "Reciprocidade de Maxwell-Betti e flexibilidade cruzada",
     "subgoals": [
-      "State Maxwell-Betti reciprocity for linear elastic bodies",
-      "Compute cantilever cross deflection at an interior point from a tip load",
-      "Use reciprocity to relate cross flexibility coefficients"
+      "Enunciar a reciprocidade de Maxwell-Betti para corpos elásticos lineares",
+      "Calcular a deflexão cruzada de uma viga em balanço em um ponto interior a partir de uma carga na extremidade",
+      "Usar a reciprocidade para relacionar coeficientes de flexibilidade cruzada"
     ]
   }
 ]

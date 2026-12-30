@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Fenwick trees (binary indexed trees): definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores de Fenwick (árvores binárias indexadas): definições e notação",
     "subgoals": [
-      "State the definitions and notation for Fenwick trees (binary indexed trees)",
-      "Identify the variables, constraints and hypotheses in Fenwick trees (binary indexed trees)",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores de Fenwick (árvores binárias indexadas)",
+      "Identificar as variáveis, restrições e hipóteses em árvores de Fenwick (árvores binárias indexadas)",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Fenwick trees (binary indexed trees): core result",
+    "label": "Resultado central",
+    "section": "Árvores de Fenwick (árvores binárias indexadas): resultado central",
     "subgoals": [
-      "Explain the central statement for Fenwick trees (binary indexed trees) in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores de Fenwick (árvores binárias indexadas) em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Fenwick trees (binary indexed trees): worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores de Fenwick (árvores binárias indexadas): padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Fenwick trees (binary indexed trees)",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores de Fenwick (árvores binárias indexadas)",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

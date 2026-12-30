@@ -1,63 +1,63 @@
 [
   {
-    "label": "Differentiability implies continuity",
+    "label": "Diferenciabilidade implica continuidade",
     "section": "",
     "subgoals": [
-      "State the theorem precisely",
-      "Follow the limit-factor proof idea",
-      "Apply: differentiable at a, continuous at a"
+      "Enunciar o teorema com precisão",
+      "Acompanhar a ideia da prova por fatoração do limite",
+      "Aplicar: diferenciável em a, contínua em a"
     ],
     "slice": {
-      "rule": "If $f$ is differentiable at $a$, it is continuous there. The idea behind the proof is that $\\frac{f(a+h)-f(a)}{h} = \\frac{f(a+h)-f(a)}{h-a}\\cdot 1$ splits into a difference quotient, which stays finite because the derivative exists, times a factor that tends to 1. A finite quantity times something tending to 1 tends to a finite number, and that limit is $f(a+h)-f(a) \\to 0$.",
+      "rule": "Se $f$ é diferenciável em $a$, então é contínua nesse ponto. A ideia por trás da prova é que $\\frac{f(a+h)-f(a)}{h} = \\frac{f(a+h)-f(a)}{h-a}\\cdot 1$ se decompõe em um quociente de diferenças, que permanece finito porque a derivada existe, multiplicado por um fator que tende a 1. Uma quantidade finita multiplicada por algo que tende a 1 tende a um número finito, e esse limite é $f(a+h)-f(a) \\to 0$.",
       "examples": [
         {
-          "item": "$f(x) = x^2$ at $a = 3$",
-          "says": "differentiable, hence continuous"
+          "item": "$f(x) = x^2$ em $a = 3$",
+          "says": "diferenciável, portanto contínua"
         },
         {
-          "item": "$f(x) = |x|$ at $a = 0$",
-          "says": "continuous but not differentiable — the converse fails here"
+          "item": "$f(x) = |x|$ em $a = 0$",
+          "says": "contínua, mas não diferenciável — a recíproca falha aqui"
         }
       ]
     }
   },
   {
-    "label": "Counterexamples: corners and cusps",
+    "label": "Contraexemplos: bicos e cúspides",
     "section": "",
     "subgoals": [
-      "Show |x| is continuous at 0",
-      "Show |x| has no derivative at 0",
-      "Conclude the converse is false"
+      "Mostrar que |x| é contínua em 0",
+      "Mostrar que |x| não tem derivada em 0",
+      "Concluir que a recíproca é falsa"
     ],
     "slice": {
-      "rule": "Continuity does not imply differentiability. A corner, a cusp and a vertical tangent all leave the function continuous while destroying the limit of the difference quotient, because the left and right slopes disagree. $f(x)=|x|$ at 0 is the standard example: it is continuous, and the one-sided slopes are $-1$ and $1$.",
+      "rule": "Continuidade não implica diferenciabilidade. Um bico, uma cúspide e uma tangente vertical deixam a função contínua enquanto destroem o limite do quociente de diferenças, porque as inclinações à esquerda e à direita não coincidem. $f(x)=|x|$ em 0 é o exemplo padrão: é contínua, e as inclinações laterais são $-1$ e $1$.",
       "examples": [
         {
-          "item": "$|x|$ at $a=0$",
-          "says": "corner — continuous, no derivative"
+          "item": "$|x|$ em $a=0$",
+          "says": "bico — contínua, sem derivada"
         },
         {
-          "item": "$\\sqrt{x}$ at $a=0$",
-          "says": "vertical tangent — derivative is infinite, so no finite derivative"
+          "item": "$\\sqrt{x}$ em $a=0$",
+          "says": "tangente vertical — a derivada é infinita, logo não há derivada finita"
         },
         {
-          "item": "$x^2$ at $a=0$",
-          "says": "smooth — differentiable and continuous"
+          "item": "$x^2$ em $a=0$",
+          "says": "suave — diferenciável e contínua"
         }
       ],
-      "note": "Undefined and discontinuous are different failures. A corner is defined and continuous; the problem is only the slope."
+      "note": "Indefinida e descontínua são falhas diferentes. Um bico é definido e contínuo; o problema é apenas a inclinação."
     }
   },
   {
-    "label": "Checking differentiability",
+    "label": "Verificando a diferenciabilidade",
     "section": "",
     "subgoals": [
-      "Test corners, cusps, vertical tangents",
-      "Distinguish undefined from discontinuous",
-      "Confirm differentiability is strictly stronger"
+      "Testar bicos, cúspides e tangentes verticais",
+      "Distinguir indefinida de descontínua",
+      "Confirmar que a diferenciabilidade é estritamente mais forte"
     ],
     "slice": {
-      "rule": "To test differentiability at a point, compute the difference quotient limit from each side separately. If both exist and agree, the function is differentiable there. If they disagree you have a corner or a cusp; if either side has no limit you do not even have continuity to start from."
+      "rule": "Para testar a diferenciabilidade em um ponto, calcule o limite do quociente de diferenças de cada lado separadamente. Se ambos existem e coincidem, a função é diferenciável nesse ponto. Se não coincidem, você tem um bico ou uma cúspide; se algum dos lados não tem limite, você nem sequer tem continuidade para começar."
     }
   }
 ]

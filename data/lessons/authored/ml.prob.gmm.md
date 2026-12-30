@@ -1,21 +1,21 @@
-# Gaussian mixture models
+# Modelos de mistura gaussiana
 
-A Gaussian mixture writes the density as a weighted sum of Gaussian components. Each component owns a mean and a covariance, and the weights form a probability vector.
+Uma mistura gaussiana escreve a densidade como uma soma ponderada de componentes gaussianas. Cada componente possui uma média e uma covariância, e os pesos formam um vetor de probabilidades.
 
-## Parameter count
+## Contagem de parâmetros
 
-A mixture of \(K\) full-covariance components in \(d\) dimensions has \(K(2d+1)\) parameters before the weights. The weights add \(K-1\) free values.
+Uma mistura de \(K\) componentes com covariância completa em \(d\) dimensões tem \(K(2d+1)\) parâmetros antes dos pesos. Os pesos acrescentam \(K-1\) valores livres.
 
-## Responsibilities
+## Responsabilidades
 
-The responsibility of a component is its posterior probability given a point. Responsibilities over all components sum to one for each point.
+A responsabilidade de um componente é sua probabilidade a posteriori dado um ponto. As responsabilidades sobre todos os componentes somam um para cada ponto.
 
-## The EM update
+## A atualização do EM
 
-The M step sets each mean to the responsibility-weighted average. The covariance uses the same weights around that mean.
+O passo M define cada média como a média ponderada pelas responsabilidades. A covariância usa os mesmos pesos em torno dessa média.
 
-To check your understanding, count means and covariances, compute a responsibility and weight the mean.
+Para verificar seu entendimento, conte médias e covariâncias, calcule uma responsabilidade e pondere a média.
 
-A mixture models a multimodal density with local Gaussian pieces.
+Uma mistura modela uma densidade multimodal com peças gaussianas locais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

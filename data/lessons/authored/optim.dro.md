@@ -1,19 +1,19 @@
-# Distributionally robust optimisation
+# Otimização robusta em relação à distribuição
 
-Distributionally robust optimisation minimises the expected loss against a set of distributions around an empirical one. The adversary chooses a distribution rather than a point, which captures ambiguity in the sample.
+A otimização robusta em relação à distribuição minimiza a perda esperada contra um conjunto de distribuições em torno de uma distribuição empírica. O adversário escolhe uma distribuição em vez de um ponto, o que captura a ambiguidade na amostra.
 
-## The ambiguity set
+## O conjunto de ambiguidade
 
-The set is defined by a divergence, a moment condition or a Wasserstein ball around the empirical measure. Its radius controls how much the adversary can move probability mass.
+O conjunto é definido por uma divergência, uma condição de momento ou uma bola de Wasserstein em torno da medida empírica. Seu raio controla o quanto o adversário pode deslocar massa de probabilidade.
 
-## The dual form
+## A forma dual
 
-For a divergence ball the inner maximisation has a closed dual, and the worst-case risk becomes a regularised empirical risk. The regulariser penalises large losses rather than large parameters.
+Para uma bola de divergência, a maximização interna tem uma dual fechada, e o risco no pior caso se torna um risco empírico regularizado. O regularizador penaliza perdas grandes em vez de parâmetros grandes.
 
-## The interpretation
+## A interpretação
 
-The method sits between empirical risk minimisation and robust optimisation: it is less pessimistic than a worst-case point model and more conservative than the sample average.
+O método fica entre a minimização do risco empírico e a otimização robusta: é menos pessimista do que um modelo de pior caso pontual e mais conservador do que a média amostral.
 
-To check your understanding, choose a divergence ball, derive the closed dual and place it between ERM and robust.
+Para verificar sua compreensão, escolha uma bola de divergência, derive a dual fechada e posicione-a entre a minimização do risco empírico e a abordagem robusta.
 
-A distributionally robust objective is empirical risk with an adversarial reweighting, and the ambiguity radius is the dial between average and worst case.
+Um objetivo robusto em relação à distribuição é o risco empírico com uma reponderação adversarial, e o raio de ambiguidade é o botão entre a média e o pior caso.

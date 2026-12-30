@@ -1,29 +1,29 @@
 [
   {
-    "label": "Changing the limits",
-    "section": "Changing the limits",
+    "label": "Mudando os limites",
+    "section": "Mudando os limites",
     "subgoals": [
-      "Express the limits in the new variable",
-      "Do it as the substitution is made",
-      "Avoid substituting back"
+      "Expressar os limites na nova variável",
+      "Fazer isso à medida que a substituição é feita",
+      "Evitar substituir de volta"
     ]
   },
   {
-    "label": "Why the factor has to be there",
-    "section": "Why the factor has to be there",
+    "label": "Por que o fator precisa estar lá",
+    "section": "Por que o fator precisa estar lá",
     "subgoals": [
-      "State the chain rule backwards",
-      "Look for the derivative as a factor",
-      "Decide when to use another method"
+      "Enunciar a regra da cadeia ao contrário",
+      "Procurar a derivada como fator",
+      "Decidir quando usar outro método"
     ]
   },
   {
-    "label": "Checking by differentiating",
-    "section": "Checking by differentiating",
+    "label": "Conferindo por derivação",
+    "section": "Verificando por derivação",
     "subgoals": [
-      "Differentiate the antiderivative",
-      "Separate the two error kinds",
-      "Cost the check"
+      "Derivar a primitiva",
+      "Separar os dois tipos de erro",
+      "Avaliar o custo da conferência"
     ]
   }
 ]

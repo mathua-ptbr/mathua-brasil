@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stackelberg leadership with quantity competition",
-    "section": "Stackelberg leadership with quantity competition",
+    "label": "Liderança de Stackelberg com competição por quantidade",
+    "section": "Liderança de Stackelberg com concorrência por quantidade",
     "subgoals": [
-      "Derive the follower's quantity best response",
-      "Solve the leader's commitment problem",
-      "Compare Stackelberg quantities with simultaneous Cournot play"
+      "Deduzir a melhor resposta de quantidade do seguidor",
+      "Resolver o problema de compromisso do líder",
+      "Comparar as quantidades de Stackelberg com o jogo de Cournot simultâneo"
     ]
   },
   {
-    "label": "Credible threats and payoff comparisons",
-    "section": "Credible threats and payoff comparisons",
+    "label": "Ameaças críveis e comparações de pagamentos",
+    "section": "Ameaças críveis e comparações de pagamentos",
     "subgoals": [
-      "Test credibility by comparing continuation payoffs",
-      "Compute the payoff advantage of fighting over accommodating",
-      "Explain why announced threats do not bind without commitment"
+      "Testar a credibilidade comparando os pagamentos de continuação",
+      "Calcular a vantagem de pagamento de lutar em vez de acomodar",
+      "Explicar por que ameaças anunciadas não vinculam sem compromisso"
     ]
   },
   {
-    "label": "Entry deterrence and commitment cost",
-    "section": "Entry deterrence and commitment cost",
+    "label": "Dissuasão de entrada e custo de compromisso",
+    "section": "Dissuasão de entrada e custo de compromisso",
     "subgoals": [
-      "Compute the net gain from a deterrence commitment",
-      "Decide whether entry deterrence is profitable",
-      "Identify when a commitment cost outweighs monopoly profit"
+      "Calcular o ganho líquido de um compromisso de dissuasão",
+      "Decidir se a dissuasão de entrada é lucrativa",
+      "Identificar quando um custo de compromisso supera o lucro de monopólio"
     ]
   }
 ]

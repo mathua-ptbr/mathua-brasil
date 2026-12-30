@@ -1,21 +1,21 @@
-# Voting classifiers
+# Classificadores por votação
 
-## Votes
+## Votos
 
-A voting classifier combines the labels predicted by several models. In hard voting each model contributes one vote. The label with the most votes wins.
+Um classificador por votação combina os rótulos previstos por vários modelos. Na votação rígida, cada modelo contribui com um voto. O rótulo com o maior número de votos vence.
 
-The vote count is not the same as a probability. A model that predicts a label contributes one vote regardless of its confidence.
+A contagem de votos não é o mesmo que uma probabilidade. Um modelo que prevê um rótulo contribui com um voto, independentemente de sua confiança.
 
-## Majority
+## Maioria
 
-A majority requires more than half of the votes. With five voters, three votes are a majority. With an even number of voters, a tie is possible.
+Uma maioria exige mais da metade dos votos. Com cinco votantes, três votos são maioria. Com um número par de votantes, é possível haver empate.
 
-The winning margin is the difference between the winning and losing vote counts. A larger margin means the ensemble is less divided.
+A margem de vitória é a diferença entre as contagens de votos vencedora e perdedora. Uma margem maior significa que o conjunto está menos dividido.
 
-## Ties
+## Empates
 
-A tie has no strict majority. The tie rule decides the output, for example by choosing the smallest label or by using a fallback model. The rule must be fixed before evaluation.
+Um empate não tem maioria estrita. A regra de desempate decide a saída, por exemplo, escolhendo o menor rótulo ou usando um modelo de reserva. A regra deve ser fixada antes da avaliação.
 
-Report the tie rule with the result. A tie broken arbitrarily makes the ensemble difficult to reproduce.
+Informe a regra de desempate junto com o resultado. Um empate desfeito de forma arbitrária torna o conjunto difícil de reproduzir.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reafirmar a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

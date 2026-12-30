@@ -1,29 +1,29 @@
 [
   {
-    "label": "Division with a smaller remainder",
-    "section": "Division with a smaller remainder",
+    "label": "Divisão com resto menor",
+    "section": "Divisão com resto menor",
     "subgoals": [
-      "Write a = qb + r",
-      "Bound r by N(b)",
-      "Iterate until the remainder is zero"
+      "Escrever a = qb + r",
+      "Limitar r por N(b)",
+      "Iterar até que o resto seja zero"
     ]
   },
   {
-    "label": "Worked: the integers and F[x]",
-    "section": "Worked: the integers and F[x]",
+    "label": "Exemplo resolvido: os inteiros e F[x]",
+    "section": "Resolvido: os inteiros e F[x]",
     "subgoals": [
-      "Divide 17 by 5 with remainder 2",
-      "Divide x^3 + 1 by x + 1 exactly",
-      "Read the gcd off the one-generator ideal"
+      "Dividir 17 por 5 com resto 2",
+      "Dividir x^3 + 1 por x + 1 exatamente",
+      "Ler o MDC a partir do ideal gerado por um único elemento"
     ]
   },
   {
-    "label": "Euclidean implies PID implies UFD",
-    "section": "Euclidean implies PID implies UFD",
+    "label": "Euclidiano implica DIP implica DFU",
+    "section": "Euclidiano implica DIP implica DFU",
     "subgoals": [
-      "Choose a least-N element of an ideal",
-      "Show division forces a zero remainder",
-      "Use irreducible is prime in a PID"
+      "Escolher um elemento de menor N de um ideal",
+      "Mostrar que a divisão força resto zero",
+      "Usar que irredutível é primo em um DIP"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Homogenization formula and dehomogenization",
-    "section": "Definitions and hypotheses",
+    "label": "Fórmula de homogeneização e desomogeneização",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Homogenize an affine polynomial to its total degree with powers of x_0",
-      "Dehomogenize a homogeneous polynomial on the chart x_0=1",
-      "Verify round-trip recovery of the affine polynomial"
+      "Homogeneizar um polinômio afim para seu grau total com potências de x_0",
+      "Desomogeneizar um polinômio homogêneo na carta x_0=1",
+      "Verificar a recuperação do polinômio afim por ida e volta"
     ]
   },
   {
-    "label": "Projective closure via homogenized ideal and saturation",
-    "section": "Theorem and proof",
+    "label": "Fecho projetivo via ideal homogeneizado e saturação",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Describe the projective closure of an affine variety",
-      "Explain why saturation removes extra components at infinity",
-      "Compare affine solutions with chart solutions at x_0=1"
+      "Descrever o fecho projetivo de uma variedade afim",
+      "Explicar por que a saturação remove componentes extras no infinito",
+      "Comparar soluções afins com soluções da carta em x_0=1"
     ]
   },
   {
-    "label": "Parabola closure and hyperbola points at infinity",
-    "section": "Worked example and failure modes",
+    "label": "Fecho da parábola e pontos no infinito da hipérbole",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the homogenization of x^2 minus y and its point at infinity",
-      "Find the two infinity points of xy minus z^2",
-      "Correct a homogenization that dropped powers of x_0"
+      "Calcular a homogeneização de x^2 menos y e seu ponto no infinito",
+      "Encontrar os dois pontos no infinito de xy menos z^2",
+      "Corrigir uma homogeneização que omitiu potências de x_0"
     ]
   }
 ]

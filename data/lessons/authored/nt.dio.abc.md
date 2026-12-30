@@ -1,21 +1,21 @@
-# The abc conjecture
+# A conjectura abc
 
-The abc conjecture bounds a sum by the product of the distinct primes dividing its parts. It is a deep statement about how multiplication and addition interact.
+A conjectura abc limita uma soma pelo produto dos primos distintos que dividem suas partes. É uma afirmação profunda sobre como a multiplicação e a adição interagem.
 
-## The radical
+## O radical
 
-The radical of an integer is the product of its distinct prime factors. It forgets multiplicity, so it is usually much smaller than the integer.
+O radical de um número inteiro é o produto de seus fatores primos distintos. Ele ignora a multiplicidade, então costuma ser bem menor que o número inteiro.
 
-## The quality
+## A qualidade
 
-The quality of a triple a plus b equals c compares the logarithm of c with the logarithm of the radical of the product. Values above one are exceptional.
+A qualidade de um terno a mais b igual a c compara o logaritmo de c com o logaritmo do radical do produto. Valores acima de um são excepcionais.
 
-## Consequences
+## Consequências
 
-The conjecture would imply finiteness results for many Diophantine equations. It would also give a new proof of Fermat's last theorem for large exponents.
+A conjectura implicaria resultados de finitude para muitas equações diofantinas. Também daria uma nova prova do último teorema de Fermat para expoentes grandes.
 
-To check your understanding, factor each part, take logarithms and state a consequence.
+Para verificar sua compreensão, fatore cada parte, tome logaritmos e enuncie uma consequência.
 
-The abc conjecture says that a sum of coprime numbers rarely has more multiplicative structure than its parts, and the radical measures that structure.
+A conjectura abc diz que uma soma de números coprimos raramente tem mais estrutura multiplicativa do que suas partes, e o radical mede essa estrutura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -3,27 +3,27 @@
     "label": "Layout",
     "section": "Layout",
     "subgoals": [
-      "Group values by column",
-      "Read the column pointers",
-      "Locate one column"
+      "Agrupar valores por coluna",
+      "Ler os ponteiros de coluna",
+      "Localizar uma coluna"
     ]
   },
   {
-    "label": "Choosing a format",
-    "section": "Choosing a format",
+    "label": "Escolha de um formato",
+    "section": "Escolha de um formato",
     "subgoals": [
-      "Match format to kernel",
-      "Convert in one pass",
-      "Avoid repeated conversion"
+      "Adequar o formato ao kernel",
+      "Converter em uma única passagem",
+      "Evitar conversão repetida"
     ]
   },
   {
-    "label": "Storage",
-    "section": "Storage",
+    "label": "Armazenamento",
+    "section": "Armazenamento",
     "subgoals": [
-      "Count the stored numbers",
-      "Compare with the row format",
-      "Explain the difference"
+      "Contar os números armazenados",
+      "Comparar com o formato por linhas",
+      "Explicar a diferença"
     ]
   }
 ]

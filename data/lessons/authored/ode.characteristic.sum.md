@@ -1,19 +1,19 @@
-# The roots of the characteristic equation
+# As raízes da equação característica
 
-## From the equation to the polynomial
+## Da equação ao polinômio
 
-Replacing each derivative in a constant-coefficient equation by a power of an unknown turns the equation into a polynomial. That polynomial is the characteristic equation, and its roots decide the solutions.
+Substituir cada derivada em uma equação de coeficientes constantes por uma potência de uma incógnita transforma a equação em um polinômio. Esse polinômio é a equação característica, e suas raízes determinam as soluções.
 
-The substitution works because an exponential differentiates into a multiple of itself, so powers of the unknown stand in for derivatives.
+A substituição funciona porque uma exponencial se diferencia em um múltiplo de si mesma, de modo que potências da incógnita ocupam o lugar das derivadas.
 
-## The coefficients as sums and products
+## Os coeficientes como somas e produtos
 
-For a quadratic characteristic equation the two roots sum to the negation of the linear coefficient over the leading one, and they multiply to the constant over the leading one. So the coefficients carry the answers without the roots being found.
+Para uma equação característica quadrática, as duas raízes somam o oposto do coeficiente linear dividido pelo coeficiente principal, e seu produto é o termo constante dividido pelo coeficiente principal. Assim, os coeficientes carregam as respostas sem que as raízes precisem ser encontradas.
 
-That is why a question can ask about the sum or the product of the roots, and why the discriminant alone tells whether the solutions oscillate.
+É por isso que uma questão pode perguntar sobre a soma ou o produto das raízes, e por que apenas o discriminante já indica se as soluções oscilam.
 
-## Why the sum matters
+## Por que a soma importa
 
-The sum decides the sign of the real parts when the roots are complex, and therefore whether solutions grow or decay. The product decides whether the roots differ in sign, which decides the shape of the solution.
+A soma determina o sinal das partes reais quando as raízes são complexas e, portanto, se as soluções crescem ou decaem. O produto determina se as raízes têm sinais opostos, o que define a forma da solução.
 
-Reading the coefficients for those two facts is faster than solving, and it is what a stability question is really asking.
+Ler os coeficientes para obter esses dois fatos é mais rápido do que resolver a equação, e é exatamente o que uma questão sobre estabilidade está pedindo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite storage, infinite numbers",
-    "section": "Finite storage, infinite numbers",
+    "label": "Armazenamento finito, números infinitos",
+    "section": "Armazenamento finito, números infinitos",
     "subgoals": [
-      "Represent a number as sign, significand and exponent",
-      "Round to the nearest representable value",
-      "Bound the relative error by half epsilon"
+      "Representar um número como sinal, significando e expoente",
+      "Arredondar para o valor representável mais próximo",
+      "Limitar o erro relativo por meio épsilon"
     ]
   },
   {
-    "label": "Worked: a number that will not terminate",
-    "section": "Worked: a number that will not terminate",
+    "label": "Resolvido: um número que não termina",
+    "section": "Resolvido: um número que não termina",
     "subgoals": [
-      "Write the value in binary",
-      "Round it to the nearest double",
-      "Observe the small mismatch in a sum"
+      "Escrever o valor em binário",
+      "Arredondá-lo para o double mais próximo",
+      "Observar a pequena discrepância em uma soma"
     ]
   },
   {
-    "label": "Rounding is not associative",
-    "section": "Rounding is not associative",
+    "label": "O arredondamento não é associativo",
+    "section": "O arredondamento não é associativo",
     "subgoals": [
-      "Round each partial result",
-      "Regroup a sum and compare",
-      "See a small term disappear beside a large one"
+      "Arredondar cada resultado parcial",
+      "Reagrupar uma soma e comparar",
+      "Ver um termo pequeno desaparecer ao lado de um grande"
     ]
   }
 ]

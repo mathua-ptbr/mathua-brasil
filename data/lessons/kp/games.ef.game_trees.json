@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nodes, branches and terminal histories",
-    "section": "Nodes, branches and terminal histories",
+    "label": "Nós, ramos e histórias terminais",
+    "section": "Nós, ramos e histórias terminais",
     "subgoals": [
-      "Count terminal histories in a regular game tree",
-      "Distinguish decision nodes from terminal nodes",
-      "Identify root-to-leaf paths as complete histories"
+      "Contar histórias terminais em uma árvore de jogo regular",
+      "Distinguir nós de decisão de nós terminais",
+      "Identificar caminhos da raiz até a folha como histórias completas"
     ]
   },
   {
-    "label": "Information sets and player strategies",
-    "section": "Information sets and player strategies",
+    "label": "Conjuntos de informação e estratégias dos jogadores",
+    "section": "Conjuntos de informação e estratégias dos jogadores",
     "subgoals": [
-      "Count pure strategies from the number of information sets and actions",
-      "Define a pure strategy as a complete contingent plan",
-      "Explain why unreached information sets still require prescribed actions"
+      "Contar estratégias puras a partir do número de conjuntos de informação e ações",
+      "Definir uma estratégia pura como um plano contingente completo",
+      "Explicar por que conjuntos de informação não alcançados ainda exigem ações prescritas"
     ]
   },
   {
-    "label": "Tree size and edge counts",
-    "section": "Tree size and edge counts",
+    "label": "Tamanho da árvore e contagem de arestas",
+    "section": "Tamanho da árvore e contagem de arestas",
     "subgoals": [
-      "Count edges or nodes of a full game tree",
-      "Use the geometric sum for regular tree structure",
-      "Relate depth and branching to the number of subgames"
+      "Contar arestas ou nós de uma árvore de jogo completa",
+      "Usar a soma geométrica para a estrutura de árvore regular",
+      "Relacionar profundidade e ramificação ao número de subjogos"
     ]
   }
 ]

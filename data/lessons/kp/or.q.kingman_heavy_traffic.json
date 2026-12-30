@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kingman parameters and approximation formula",
-    "section": "Definition and notation",
+    "label": "Parâmetros de Kingman e fórmula de aproximação",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define arrival and service rates, traffic intensity and squared coefficients of variation",
-      "Write Kingman's waiting-time and queue-length approximations",
-      "Identify the M/M/1 special case where both squared coefficients equal one"
+      "Definir taxas de chegada e de atendimento, intensidade de tráfego e coeficientes de variação ao quadrado",
+      "Escrever as aproximações de Kingman para o tempo de espera e o comprimento da fila",
+      "Identificar o caso especial M/M/1 em que ambos os coeficientes de variação ao quadrado são iguais a um"
     ]
   },
   {
-    "label": "Variability decomposition and heavy traffic",
-    "section": "Assumptions and derivation",
+    "label": "Decomposição da variabilidade e tráfego intenso",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Relate Kingman's formula to Pollaczek-Khinchine and symmetrize arrival and service variability",
-      "Explain the heavy-traffic scaling factor rho/(1-rho) as utilization approaches one",
-      "State when autocorrelation of arrivals or service breaks the approximation"
+      "Relacionar a fórmula de Kingman à de Pollaczek-Khinchine e simetrizar a variabilidade de chegada e de atendimento",
+      "Explicar o fator de escala de tráfego intenso rho/(1-rho) à medida que a utilização se aproxima de um",
+      "Indicar quando a autocorrelação das chegadas ou do atendimento invalida a aproximação"
     ]
   },
   {
-    "label": "Kingman approximation calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos com a aproximação de Kingman",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute waiting time in minutes from rates and squared coefficients of variation",
-      "Derive mean queue length from waiting time through Little's law",
-      "Evaluate the heavy-traffic formula at utilization 0.9 from service time and variability"
+      "Calcular o tempo de espera em minutos a partir das taxas e dos coeficientes de variação ao quadrado",
+      "Deduzir o comprimento médio da fila a partir do tempo de espera por meio da lei de Little",
+      "Avaliar a fórmula de tráfego intenso com utilização 0,9 a partir do tempo de atendimento e da variabilidade"
     ]
   }
 ]

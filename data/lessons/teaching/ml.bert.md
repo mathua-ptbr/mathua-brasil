@@ -1,25 +1,25 @@
-# BERT and Pretraining
+# BERT e pré-treinamento
 
-**BERT:** A bidirectional transformer encoder pretrained with masked language modeling (MLM) plus next-sentence prediction (NSP), then fine-tuned per task. Base has 12 layers, large has 24; RoBERTa later dropped NSP.
+**BERT:** um codificador transformer bidirecional pré-treinado com modelagem de linguagem mascarada (MLM) mais predição de próxima sentença (NSP), e depois ajustado finamente por tarefa. A versão base tem 12 camadas, a large tem 24; o RoBERTa posteriormente removeu a NSP.
 
-## Worked: masking one batch
+## Resolvido: mascarando um lote
 
-Take 100 tokens with the standard 15 percent mask rate:
-1. Choose $0.15\cdot 100 = 15$ tokens to mask.
-2. Of the 15, roughly 12 become [MASK], 2 become random tokens, 1 stays unchanged, the mix stops the model gaming the mask token.
-3. The loss predicts only those 15 originals: bidirectional context (both sides) informs every prediction.
+Tome 100 tokens com a taxa padrão de máscara de 15 por cento:
+1. Escolha $0.15\cdot 100 = 15$ tokens para mascarar.
+2. Dos 15, aproximadamente 12 se tornam [MASK], 2 se tornam tokens aleatórios, 1 permanece inalterado; a mistura impede que o modelo "trapaceie" com o token de máscara.
+3. A perda prevê apenas aqueles 15 originais: o contexto bidirecional (ambos os lados) informa cada previsão.
 
-So MLM turns raw text into supervision: hide tokens, predict them from full surroundings, no labels needed.
+Assim, a MLM transforma texto bruto em supervisão: esconda tokens, preveja-os a partir do entorno completo, sem necessidade de rótulos.
 
-## Worked: pretrain then fine-tune
+## Resolvido: pré-treinar e depois ajustar finamente
 
-Take BERT base pretrained on Wikipedia and BookCorpus:
-1. Pretraining learns general language: syntax, facts, word relations, expensive, done once.
-2. Fine-tuning on SQuAD swaps in one question-answering head and trains all weights a few more epochs, cheap, per task.
-3. The same base adapts to classification, NER, or entailment by changing only the head and the data.
+Tome o BERT base pré-treinado na Wikipédia e no BookCorpus:
+1. O pré-treinamento aprende linguagem geral: sintaxe, fatos, relações entre palavras; é caro, feito uma única vez.
+2. O ajuste fino no SQuAD troca por uma cabeça de perguntas e respostas e treina todos os pesos por mais algumas épocas; é barato, por tarefa.
+3. A mesma base se adapta a classificação, NER ou inferência textual mudando apenas a cabeça e os dados.
 
-So pretraining amortizes language knowledge across tasks: one big unsupervised run, many small supervised adaptations.
+Assim, o pré-treinamento amortiza o conhecimento linguístico entre tarefas: uma grande execução não supervisionada, muitas pequenas adaptações supervisionadas.
 
-## When NSP goes away
+## Quando a NSP desaparece
 
-Ablations showed NSP barely helped: RoBERTa removed it, trained longer on more data with dynamic masking, and scored higher. Pretrain with MLM at scale; treat auxiliary objectives as guilty until proven useful.
+Ablações mostraram que a NSP quase não ajudava: o RoBERTa a removeu, treinou por mais tempo com mais dados e mascaramento dinâmico, e obteve pontuações mais altas. Pré-treine com MLM em escala; trate objetivos auxiliares como culpados até que se prove o contrário.

@@ -1,21 +1,21 @@
-# The Kunneth formula
+# A fórmula de Künneth
 
-The Künneth formula computes the homology of a product from the homology of the factors. Over a field the answer is a direct sum of tensor products indexed by degree.
+A fórmula de Künneth calcula a homologia de um produto a partir da homologia dos fatores. Sobre um corpo, a resposta é uma soma direta de produtos tensoriais indexados pelo grau.
 
-## Products of spheres
+## Produtos de esferas
 
-The homology of \(S^m \times S^n\) has one generator in degrees zero, \(m\), \(n\) and \(m+n\), with repeats when \(m = n\). The total Betti sum is four for \(m \ne n\).
+A homologia de \(S^m \times S^n\) tem um gerador nos graus zero, \(m\), \(n\) e \(m+n\), com repetições quando \(m = n\). A soma total de Betti é quatro para \(m \ne n\).
 
-## Tori
+## Toros
 
-The \(k\)-th Betti number of the \(n\)-torus is \(\binom{n}{k}\). For \(n = 2\) the numbers are one, two and one.
+O \(k\)-ésimo número de Betti do \(n\)-toro é \(\binom{n}{k}\). Para \(n = 2\) os números são um, dois e um.
 
-## Total Betti number
+## Número total de Betti
 
-Summing the binomial coefficients gives \(2^n\) for the \(n\)-torus. The total Betti number therefore doubles with each added circle.
+Somando os coeficientes binomiais obtém-se \(2^n\) para o \(n\)-toro. O número total de Betti, portanto, dobra a cada círculo acrescentado.
 
-To check your understanding, list the degrees, read the binomial coefficient and sum the binomial coefficients.
+Para verificar sua compreensão, liste os graus, leia o coeficiente binomial e some os coeficientes binomiais.
 
-Künneth converts products of spaces into sums of tensor products.
+Künneth converte produtos de espaços em somas de produtos tensoriais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

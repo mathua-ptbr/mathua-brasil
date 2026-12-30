@@ -1,29 +1,29 @@
 [
   {
-    "label": "Center-of-mass equation of motion",
-    "section": "Center-of-mass equation of motion",
+    "label": "Equação de movimento do centro de massa",
+    "section": "Equação de movimento do centro de massa",
     "subgoals": [
-      "Compute center-of-mass acceleration A_cm = F_ext / M from external forces on multiple particles",
-      "Verify that pairwise internal spring or contact forces cancel out of the system acceleration equation",
-      "Calculate the net external force acting on an accelerating multi-block or Atwood system from A_cm"
+      "Calcular a aceleração do centro de massa A_cm = F_ext / M a partir das forças externas sobre múltiplas partículas",
+      "Verificar que forças internas de mola ou de contato, aos pares, se cancelam na equação de aceleração do sistema",
+      "Calcular a força externa resultante que atua sobre um sistema de vários blocos ou de Atwood em aceleração a partir de A_cm"
     ]
   },
   {
-    "label": "Fragmentation and midpoint trajectory tracking",
-    "section": "Fragmentation and midpoint trajectory tracking",
+    "label": "Fragmentação e acompanhamento da trajetória do ponto médio",
+    "section": "Fragmentação e rastreamento da trajetória do ponto médio",
     "subgoals": [
-      "Predict the landing position of a projectile fragment from the unexploded center-of-mass range",
-      "Compute the final position of one particle in an isolated pair given the other particle's motion",
-      "Check equal flight-time assumptions before applying landing-point center-of-mass balance"
+      "Prever a posição de queda de um fragmento de projétil a partir do alcance do centro de massa antes da explosão",
+      "Calcular a posição final de uma partícula em um par isolado dada a trajetória da outra partícula",
+      "Verificar a hipótese de tempos de voo iguais antes de aplicar o equilíbrio do centro de massa no ponto de queda"
     ]
   },
   {
-    "label": "Koenig's kinetic energy decomposition",
-    "section": "Koenig's kinetic energy decomposition",
+    "label": "Decomposição da energia cinética de Koenig",
+    "section": "Decomposição da energia cinética de Koenig",
     "subgoals": [
-      "Split total kinetic energy into center-of-mass translational energy K_cm and relative energy K_rel",
-      "Compute relative kinetic energy of a two-body system using reduced mass and relative speed",
-      "Contrast invariance of K_cm under internal forces with changes in K_rel during explosions or collisions"
+      "Separar a energia cinética total em energia de translação do centro de massa K_cm e energia relativa K_rel",
+      "Calcular a energia cinética relativa de um sistema de dois corpos usando a massa reduzida e a velocidade relativa",
+      "Contrastar a invariância de K_cm sob forças internas com as variações de K_rel durante explosões ou colisões"
     ]
   }
 ]

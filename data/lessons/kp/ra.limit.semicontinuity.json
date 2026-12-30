@@ -1,29 +1,29 @@
 [
   {
-    "label": "Upper and lower",
-    "section": "Upper and lower",
+    "label": "Superior e inferior",
+    "section": "Superior e inferior",
     "subgoals": [
-      "Define lower semicontinuity",
-      "Define upper semicontinuity",
-      "Relate both to continuity"
+      "Definir semicontinuidade inferior",
+      "Definir semicontinuidade superior",
+      "Relacionar ambas com a continuidade"
     ]
   },
   {
-    "label": "Extreme values",
-    "section": "Extreme values",
+    "label": "Valores extremos",
+    "section": "Valores extremos",
     "subgoals": [
-      "State the extreme value theorem for lsc functions",
-      "Minimise a lower semicontinuous function",
-      "Take a supremum of continuous functions"
+      "Enunciar o teorema do valor extremo para funções semicontínuas inferiores",
+      "Minimizar uma função semicontínua inferior",
+      "Tomar o supremo de funções contínuas"
     ]
   },
   {
-    "label": "Level sets",
-    "section": "Level sets",
+    "label": "Conjuntos de nível",
+    "section": "Conjuntos de nível",
     "subgoals": [
-      "Describe a superlevel set of an lsc function",
-      "Show the set is closed",
-      "Use level sets to test semicontinuity"
+      "Descrever um conjunto de supernível de uma função semicontínua inferior",
+      "Mostrar que o conjunto é fechado",
+      "Usar conjuntos de nível para testar a semicontinuidade"
     ]
   }
 ]

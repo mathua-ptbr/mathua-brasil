@@ -1,19 +1,19 @@
-# Vector fields and flows
+# Campos vetoriais e fluxos
 
-An autonomous system is a vector field, and its solutions are the curves that follow the field. The flow map collects the position at time t into a single map.
+Um sistema autônomo é um campo vetorial, e suas soluções são as curvas que seguem o campo. A aplicação de fluxo reúne a posição no instante t em uma única aplicação.
 
-## The field
+## O campo
 
-The right-hand side assigns a velocity to every point of the phase space. A solution is a curve whose tangent at each point equals that velocity, so the field is drawn as a set of arrows.
+O lado direito atribui uma velocidade a cada ponto do espaço de fases. Uma solução é uma curva cuja tangente em cada ponto é igual a essa velocidade, de modo que o campo é desenhado como um conjunto de setas.
 
-## The flow
+## O fluxo
 
-The flow maps an initial point to its position after time t. It satisfies the group property that waiting s then t equals waiting s plus t, and it exists for all time when the field grows at most linearly.
+O fluxo leva um ponto inicial à sua posição após o tempo t. Ele satisfaz a propriedade de grupo de que esperar s e depois t equivale a esperar s mais t, e existe para todo tempo quando o campo cresce no máximo linearmente.
 
-## Orbits
+## Órbitas
 
-The orbit is the image of one trajectory, with the time parameter forgotten. Distinct orbits cannot cross, because a crossing point would have two different velocities unless the field vanishes there.
+A órbita é a imagem de uma trajetória, com o parâmetro de tempo esquecido. Órbitas distintas não podem se cruzar, porque um ponto de cruzamento teria duas velocidades diferentes, a menos que o campo se anule ali.
 
-To check your understanding, read the velocity at a point, write the flow map and trace one trajectory.
+Para verificar sua compreensão, leia a velocidade em um ponto, escreva a aplicação de fluxo e trace uma trajetória.
 
-The flow is the object that turns a differential equation into a dynamical system, and every later concept is a property of that map.
+O fluxo é o objeto que transforma uma equação diferencial em um sistema dinâmico, e todo conceito posterior é uma propriedade dessa aplicação.

@@ -1,21 +1,21 @@
-# Skein relations
+# Relações de skein
 
-A skein relation computes an invariant by comparing three diagrams that differ at one crossing. The Alexander, Jones and HOMFLY polynomials each satisfy their own relation.
+Uma relação de skein calcula um invariante comparando três diagramas que diferem em um cruzamento. Os polinômios de Alexander, Jones e HOMFLY satisfazem cada um a sua própria relação.
 
-## The three diagrams
+## Os três diagramas
 
-A skein relation involves three links: a positive crossing, a negative crossing and the smoothed diagram. Each relation therefore has three terms.
+Uma relação de skein envolve três enlaces: um cruzamento positivo, um cruzamento negativo e o diagrama suavizado. Cada relação, portanto, tem três termos.
 
-## The normalization
+## A normalização
 
-The unknot is assigned the value one. Every computation starts from the unknot and applies the relation one crossing at a time.
+Ao nó trivial é atribuído o valor um. Todo cálculo parte do nó trivial e aplica a relação um cruzamento por vez.
 
-## The crossing count
+## A contagem de cruzamentos
 
-A diagram with \(n\) crossings needs \(n\) applications of the relation. Each application reduces the crossing number by one in two of the three diagrams.
+Um diagrama com \(n\) cruzamentos precisa de \(n\) aplicações da relação. Cada aplicação reduz o número de cruzamentos em um em dois dos três diagramas.
 
-To check your understanding, count the diagrams, assign the unknot value and count the applications.
+Para verificar seu entendimento, conte os diagramas, atribua o valor do nó trivial e conte as aplicações.
 
-Skein relations turn a diagram into a recurrence.
+As relações de skein transformam um diagrama em uma recorrência.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cross-product torque and lever arm",
-    "section": "Cross-product torque and lever arm",
+    "label": "Torque por produto vetorial e braço de alavanca",
+    "section": "Torque por produto vetorial e braço de alavanca",
     "subgoals": [
-      "Compute planar torque tau_z = x F_y - y F_x or r F sin phi with right-hand sign",
-      "Identify zero torque when the line of action of a force passes through the pivot",
-      "Calculate required force magnitude from a target torque and perpendicular lever arm"
+      "Calcular o torque plano tau_z = x F_y - y F_x ou r F sin phi com sinal pela regra da mão direita",
+      "Identificar torque nulo quando a linha de ação de uma força passa pelo ponto de apoio",
+      "Calcular o módulo da força necessária a partir de um torque alvo e do braço de alavanca perpendicular"
     ]
   },
   {
-    "label": "Particle angular momentum and impact parameter",
-    "section": "Particle angular momentum and impact parameter",
+    "label": "Momento angular de partícula e parâmetro de impacto",
+    "section": "Momento angular de uma partícula e parâmetro de impacto",
     "subgoals": [
-      "Evaluate L_z = m(x v_y - y v_x) for a particle in Cartesian coordinates",
-      "Compute angular momentum magnitude L = m b v from mass, speed and impact parameter b",
-      "Relate polar angular momentum m r^2 theta-dot to areal sweep rate"
+      "Calcular L_z = m(x v_y - y v_x) para uma partícula em coordenadas cartesianas",
+      "Calcular o módulo do momento angular L = m b v a partir da massa, da velocidade e do parâmetro de impacto b",
+      "Relacionar o momento angular em coordenadas polares m r^2 theta-ponto à taxa de varredura de área"
     ]
   },
   {
-    "label": "Rotational second law and angular momentum conservation",
-    "section": "Rotational second law and angular momentum conservation",
+    "label": "Segunda lei da rotação e conservação do momento angular",
+    "section": "Segunda lei rotacional e conservação do momento angular",
     "subgoals": [
-      "Apply tau = dL/dt to compute angular momentum change over a time interval",
-      "Use conservation of L = m r v_perp for a particle pulled inward on a frictionless table",
-      "Predict kinetic energy increase when radial tension shortens the orbit radius at fixed L"
+      "Aplicar tau = dL/dt para calcular a variação do momento angular em um intervalo de tempo",
+      "Usar a conservação de L = m r v_perp para uma partícula puxada para dentro sobre uma mesa sem atrito",
+      "Prever o aumento da energia cinética quando a tração radial encurta o raio da órbita com L constante"
     ]
   }
 ]

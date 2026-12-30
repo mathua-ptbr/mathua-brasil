@@ -1,19 +1,19 @@
-# Stable matching
+# Emparelhamento estável
 
-Stable matching pairs two equal-sized groups using preference lists. The Gale-Shapley algorithm lets one side propose and produces a stable matching.
+O emparelhamento estável forma pares entre dois grupos de mesmo tamanho usando listas de preferências. O algoritmo de Gale-Shapley permite que um lado faça propostas e produz um emparelhamento estável.
 
-## Proposals
+## Propostas
 
-Each proposer approaches partners in preference order. A free partner accepts. A partner who is already matched compares the new proposal with the current match and keeps the preferred one.
+Cada proponente aborda os parceiros na ordem de preferência. Um parceiro livre aceita. Um parceiro que já está emparelhado compara a nova proposta com o par atual e mantém o preferido.
 
-## The stable matching
+## O emparelhamento estável
 
-The algorithm ends with a perfect matching. No unmatched pair would both prefer each other to their current partners. That is the definition of stability.
+O algoritmo termina com um emparelhamento perfeito. Nenhum par não emparelhado preferiria ambos um ao outro em vez de seus parceiros atuais. Essa é a definição de estabilidade.
 
-## Counting proposals
+## Contagem de propostas
 
-Every approach is a proposal, including the ones that are rejected. The total count measures the work done by the algorithm. It depends on the preference lists, not only on the number of participants.
+Toda abordagem é uma proposta, incluindo as que são rejeitadas. A contagem total mede o trabalho realizado pelo algoritmo. Ela depende das listas de preferências, não apenas do número de participantes.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de passar para a próxima questão.

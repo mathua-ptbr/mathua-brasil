@@ -1,29 +1,29 @@
 [
   {
-    "label": "Forests",
-    "section": "Forests",
+    "label": "Florestas",
+    "section": "Florestas",
     "subgoals": [
-      "Identify the given information for forests.",
-      "Apply the relationship in forests.",
-      "Check the result against the original arboricity problem."
+      "Identificar as informações dadas para florestas.",
+      "Aplicar a relação em florestas.",
+      "Verificar o resultado em relação ao problema original de arboricidade."
     ]
   },
   {
-    "label": "The edge bound",
-    "section": "The edge bound",
+    "label": "O limite de arestas",
+    "section": "O limite de arestas",
     "subgoals": [
-      "Identify the given information for the edge bound.",
-      "Apply the relationship in the edge bound.",
-      "Check the result against the original arboricity problem."
+      "Identificar as informações dadas para o limite de arestas.",
+      "Aplicar a relação no limite de arestas.",
+      "Verificar o resultado em relação ao problema original de arboricidade."
     ]
   },
   {
-    "label": "Complete graphs",
-    "section": "Complete graphs",
+    "label": "Grafos completos",
+    "section": "Grafos completos",
     "subgoals": [
-      "Identify the given information for complete graphs.",
-      "Apply the relationship in complete graphs.",
-      "Check the result against the original arboricity problem."
+      "Identificar as informações dadas para grafos completos.",
+      "Aplicar a relação em grafos completos.",
+      "Verificar o resultado em relação ao problema original de arboricidade."
     ]
   }
 ]

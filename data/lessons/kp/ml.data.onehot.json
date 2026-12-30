@@ -1,29 +1,29 @@
 [
   {
-    "label": "One column per category",
-    "section": "One column per category",
+    "label": "Uma coluna por categoria",
+    "section": "Uma coluna por categoria",
     "subgoals": [
-      "Create one column per category",
-      "Place a single 1 in the observed column",
-      "Avoid implying an order"
+      "Criar uma coluna por categoria",
+      "Colocar um único 1 na coluna observada",
+      "Evitar sugerir uma ordem"
     ]
   },
   {
-    "label": "Worked: encoding three categories",
-    "section": "Worked: encoding three categories",
+    "label": "Resolvido: codificando três categorias",
+    "section": "Exemplo resolvido: codificando três categorias",
     "subgoals": [
-      "Write [1,0,0] for red",
-      "Write [0,1,0] for green",
-      "Write [0,0,1] for blue"
+      "Escrever [1,0,0] para vermelho",
+      "Escrever [0,1,0] para verde",
+      "Escrever [0,0,1] para azul"
     ]
   },
   {
-    "label": "The dummy-variable trap",
-    "section": "The dummy-variable trap",
+    "label": "A armadilha das variáveis dummy",
+    "section": "A armadilha das variáveis dummy",
     "subgoals": [
-      "Sum the one-hot columns",
-      "Spot the collinearity with the intercept",
-      "Drop one column as the reference"
+      "Somar as colunas one-hot",
+      "Identificar a colinearidade com o intercepto",
+      "Remover uma coluna como referência"
     ]
   }
 ]

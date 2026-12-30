@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sifting and sampled integrals",
-    "section": "Sifting and sampled integrals",
+    "label": "Filtragem e integrais amostradas",
+    "section": "Amostragem e integrais amostradas",
     "subgoals": [
-      "Evaluate a polynomial integral against a shifted Dirac impulse",
-      "Apply the scaling rule delta(at-b) = delta(t-b/a)/|a| with a nonzero a",
-      "Recognize when a test function is not defined at the impulse location"
+      "Calcular uma integral polinomial contra um impulso de Dirac deslocado",
+      "Aplicar a regra de escala delta(at-b) = delta(t-b/a)/|a| com a diferente de zero",
+      "Reconhecer quando uma função de teste não está definida no ponto do impulso"
     ]
   },
   {
-    "label": "Steps, impulses and integration",
-    "section": "Steps, impulses and integration",
+    "label": "Degraus, impulsos e integração",
+    "section": "Degraus, impulsos e integração",
     "subgoals": [
-      "Integrate a sum of a step and an impulse up to a specified endpoint",
-      "Convert between step and impulse through distributional differentiation",
-      "Accumulate a discrete block plus impulse at a late sample index"
+      "Integrar uma soma de um degrau e um impulso até um ponto final especificado",
+      "Converter entre degrau e impulso por meio da diferenciação no sentido das distribuições",
+      "Acumular um bloco discreto mais impulso em um índice de amostra tardio"
     ]
   },
   {
-    "label": "Causality and initial-value conventions",
-    "section": "Causality and initial-value conventions",
+    "label": "Causalidade e convenções de valor inicial",
+    "section": "Causalidade e convenções de valor inicial",
     "subgoals": [
-      "State why support of u(t) and delta(t) lies on nonnegative time",
-      "Distinguish pointwise value at t=0 from distributional integrals",
-      "Test causality from the support of an impulse response"
+      "Explicar por que o suporte de u(t) e delta(t) está no tempo não negativo",
+      "Distinguir o valor pontual em t=0 das integrais no sentido das distribuições",
+      "Testar a causalidade a partir do suporte de uma resposta ao impulso"
     ]
   }
 ]

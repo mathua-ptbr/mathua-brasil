@@ -1,39 +1,39 @@
-# Trace-class operators
+# Operadores de classe traço
 
-Trace-class operators are the operators with summable singular values. They form a Schatten ideal, carry an absolutely convergent basis-independent trace and are the dual of the compact operators on a Hilbert space.
+Operadores de classe traço são os operadores com valores singulares somáveis. Eles formam um ideal de Schatten, carregam um traço absolutamente convergente e independente da base e são o dual dos operadores compactos em um espaço de Hilbert.
 
-## Trace class operators and trace norm
+## Operadores de classe traço e norma traço
 
-Let $H$ be a separable Hilbert space and let $T\in B(H)$ have singular values $s_n(T)$. Then $T$ is **trace class** when $\|T\|_1=\sum_{n=1}^{\infty}s_n(T)<\infty$. The quantity $\|T\|_1$ is the trace norm. Every trace-class operator is compact and is the product of two Hilbert-Schmidt operators; conversely a product of two Hilbert-Schmidt operators is trace class. If $(e_n)$ is any orthonormal basis then $\operatorname{tr}(T)=\sum_n\langle Te_n,e_n\rangle$ converges absolutely and is independent of the basis, with $|\operatorname{tr}(T)|\le\|T\|_1$. For a diagonal trace-class operator with eigenvalues $a=3$, $b=5$ and $c=7$ the trace is $3+5+7=15$. The trace is linear, cyclic when the products are trace class and satisfies $\operatorname{tr}(T^*)=\overline{\operatorname{tr}(T)}$. The dual of the compact operators $K(H)$ is isometrically isomorphic to the trace-class operators under $S\mapsto\operatorname{tr}(ST)$.
+Seja $H$ um espaço de Hilbert separável e seja $T\in B(H)$ com valores singulares $s_n(T)$. Então $T$ é **de classe traço** quando $\|T\|_1=\sum_{n=1}^{\infty}s_n(T)<\infty$. A quantidade $\|T\|_1$ é a norma traço. Todo operador de classe traço é compacto e é o produto de dois operadores de Hilbert-Schmidt; reciprocamente, um produto de dois operadores de Hilbert-Schmidt é de classe traço. Se $(e_n)$ é uma base ortonormal qualquer, então $\operatorname{tr}(T)=\sum_n\langle Te_n,e_n\rangle$ converge absolutamente e é independente da base, com $|\operatorname{tr}(T)|\le\|T\|_1$. Para um operador de classe traço diagonal com autovalores $a=3$, $b=5$ e $c=7$, o traço é $3+5+7=15$. O traço é linear, cíclico quando os produtos são de classe traço e satisfaz $\operatorname{tr}(T^*)=\overline{\operatorname{tr}(T)}$. O dual dos operadores compactos $K(H)$ é isometricamente isomorfo aos operadores de classe traço por meio de $S\mapsto\operatorname{tr}(ST)$.
 
-## Geometric trace norm and the Schatten ideal
+## Norma traço geométrica e o ideal de Schatten
 
-A trace-class diagonal operator with singular values $a,a/k,a/k^2,\ldots$ has trace norm the geometric series $a\sum_{n=0}^{\infty}k^{-n}=a/(1-1/k)=ak/(k-1)$ for $a>0$ and integer $k>1$. With $a=36$ and $k=4$ this is $36\cdot4/3=48$.
+Um operador diagonal de classe traço com valores singulares $a,a/k,a/k^2,\ldots$ tem norma traço dada pela série geométrica $a\sum_{n=0}^{\infty}k^{-n}=a/(1-1/k)=ak/(k-1)$ para $a>0$ e $k>1$ inteiro. Com $a=36$ e $k=4$, isso é $36\cdot4/3=48$.
 
-## Theorem
+## Teorema
 
-The trace norm is an ideal norm: if $S$ is bounded and $T$ is trace class then $\|ST\|_1\le\|S\|\|T\|_1$ and $\|TS\|_1\le\|T\|_1\|S\|$.
+A norma traço é uma norma de ideal: se $S$ é limitado e $T$ é de classe traço, então $\|ST\|_1\le\|S\|\|T\|_1$ e $\|TS\|_1\le\|T\|_1\|S\|$.
 
-### Proof sketch
+### Esboço da prova
 
-**Proof sketch:** use the dual characterization $\|T\|_1=\sup\{|\operatorname{tr}(AT)|:\|A\|\le1\}$; then $|\operatorname{tr}(AST)|\le\|SA\|\|T\|_1\le\|S\|\|T\|_1$. The trace norm is complete and satisfies the triangle inequality, so the trace-class operators form a Banach space in which finite-rank operators are dense.
+**Esboço da prova:** use a caracterização dual $\|T\|_1=\sup\{|\operatorname{tr}(AT)|:\|A\|\le1\}$; então $|\operatorname{tr}(AST)|\le\|SA\|\|T\|_1\le\|S\|\|T\|_1$. A norma traço é completa e satisfaz a desigualdade triangular, de modo que os operadores de classe traço formam um espaço de Banach no qual os operadores de posto finito são densos.
 
-## Rank-one traces and finite-dimensional checks
+## Traços de posto um e verificações em dimensão finita
 
-For $u,v\in H$ the rank-one operator $T(x)=\langle x,u\rangle v$ has a single nonzero singular value $\|u\|\|v\|$, so it is trace class with trace $\operatorname{tr}(T)=\langle v,u\rangle$.
+Para $u,v\in H$, o operador de posto um $T(x)=\langle x,u\rangle v$ tem um único valor singular não nulo $\|u\|\|v\|$, logo é de classe traço com traço $\operatorname{tr}(T)=\langle v,u\rangle$.
 
-## Worked example
+## Exemplo resolvido
 
-For $u=(3,-2)$ and $v=(4,5)$ the trace is $3\cdot4+(-2)\cdot5=12-10=2$. In finite dimensions the trace of a matrix is the sum of its diagonal entries and equals the sum of its eigenvalues counted with algebraic multiplicity. For a self-adjoint trace-class operator the trace norm equals $\sum|\lambda_n|$, while for a general trace-class operator it equals the sum of singular values, which are the eigenvalues of $|T|=\sqrt{T^*T}$. The trace of a commutator $[A,B]=AB-BA$ is zero whenever $AB$ and $BA$ are trace class, because cyclicity gives equal traces.
+Para $u=(3,-2)$ e $v=(4,5)$, o traço é $3\cdot4+(-2)\cdot5=12-10=2$. Em dimensão finita, o traço de uma matriz é a soma de suas entradas diagonais e é igual à soma de seus autovalores contados com multiplicidade algébrica. Para um operador de classe traço autoadjunto, a norma traço é igual a $\sum|\lambda_n|$, enquanto para um operador de classe traço geral ela é igual à soma dos valores singulares, que são os autovalores de $|T|=\sqrt{T^*T}$. O traço de um comutador $[A,B]=AB-BA$ é zero sempre que $AB$ e $BA$ são de classe traço, porque a ciclicidade fornece traços iguais.
 
-## Counterexample
+## Contraexemplo
 
-The diagonal operator $T=\operatorname{diag}(1/n)$ on $\ell^2$ is Hilbert-Schmidt because $\sum_n1/n^2=\pi^2/6<\infty$. Its trace norm is $\sum_n1/n=\infty$, so it is not trace class. Thus the inclusion $S_1(H)\subseteq S_2(H)$ is strict in infinite dimensions; summability of squares is weaker than summability of the singular values themselves. The trace of $T$ is not given by an absolutely convergent series in any orthonormal basis, so the basis-independent trace formula cannot be applied to it.
+O operador diagonal $T=\operatorname{diag}(1/n)$ em $\ell^2$ é de Hilbert-Schmidt porque $\sum_n1/n^2=\pi^2/6<\infty$. Sua norma traço é $\sum_n1/n=\infty$, logo não é de classe traço. Assim, a inclusão $S_1(H)\subseteq S_2(H)$ é estrita em dimensão infinita; a somabilidade dos quadrados é mais fraca do que a somabilidade dos próprios valores singulares. O traço de $T$ não é dado por uma série absolutamente convergente em nenhuma base ortonormal, de modo que a fórmula do traço independente da base não pode ser aplicada a ele.
 
-### Common mistake
+### Erro comum
 
-Assuming every Hilbert-Schmidt operator is trace class, or that every compact operator has a finite trace. The hierarchy in infinite dimensions is $S_1\subseteq S_2\subseteq K$, with strict inclusions. Also do not apply the cyclic property of trace to products that are not trace class without justification.
+Supor que todo operador de Hilbert-Schmidt é de classe traço, ou que todo operador compacto tem traço finito. A hierarquia em dimensão infinita é $S_1\subseteq S_2\subseteq K$, com inclusões estritas. Além disso, não aplique a propriedade cíclica do traço a produtos que não são de classe traço sem justificativa.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Hilbert-Schmidt operators and Schatten ideals. It prepares Schatten classes, the trace formula for integral operators and Fredholm determinants.
+Esta aula se apoia em operadores de Hilbert-Schmidt e ideais de Schatten. Ela prepara as classes de Schatten, a fórmula do traço para operadores integrais e os determinantes de Fredholm.

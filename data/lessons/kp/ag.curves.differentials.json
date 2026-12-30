@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rational differentials, orders and canonical divisors",
-    "section": "Definitions and hypotheses",
+    "label": "Diferenciais racionais, ordens e divisores canônicos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write a rational differential locally as f(t) dt",
-      "Define order and divisor of a differential",
-      "Define holomorphic differentials as those with nonnegative orders everywhere"
+      "Escrever um diferencial racional localmente como f(t) dt",
+      "Definir ordem e divisor de um diferencial",
+      "Definir diferenciais holomorfos como aqueles com ordens não negativas em todos os pontos"
     ]
   },
   {
-    "label": "Canonical degree, holomorphic dimension and residue theorem",
-    "section": "Theorem and proof",
+    "label": "Grau canônico, dimensão holomorfa e teorema dos resíduos",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove canonical divisor degree equals 2g minus 2",
-      "Identify holomorphic differential space with H^0 of canonical sheaf of dimension g",
-      "Express Riemann-Roch using canonical divisor"
+      "Provar que o grau do divisor canônico é igual a 2g menos 2",
+      "Identificar o espaço dos diferenciais holomorfos com H^0 do feixe canônico de dimensão g",
+      "Expressar Riemann-Roch usando o divisor canônico"
     ]
   },
   {
-    "label": "dt on P1 pole order and nonholomorphic polynomial differential",
-    "section": "Worked example and failure modes",
+    "label": "Ordem do polo de dt em P1 e diferencial polinomial não holomorfo",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the divisor of dt on P^1 as minus two times infinity",
-      "Invert the local coordinate at infinity to verify the pole order",
-      "Show t dt has a pole of order three at infinity"
+      "Calcular o divisor de dt em P^1 como menos duas vezes o infinito",
+      "Inverter a coordenada local no infinito para verificar a ordem do polo",
+      "Mostrar que t dt tem um polo de ordem três no infinito"
     ]
   }
 ]

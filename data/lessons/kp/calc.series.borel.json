@@ -1,29 +1,29 @@
 [
   {
-    "label": "Borel transform",
-    "section": "Borel transform",
+    "label": "Transformada de Borel",
+    "section": "Transformada de Borel",
     "subgoals": [
-      "State the relation used in borel transform",
-      "Identify the quantities in the borel transform step",
-      "Carry out the borel transform computation"
+      "Enunciar a relação usada na transformada de Borel",
+      "Identificar as grandezas na etapa da transformada de Borel",
+      "Realizar o cálculo da transformada de Borel"
     ]
   },
   {
-    "label": "Summability",
-    "section": "Summability",
+    "label": "Somatibilidade",
+    "section": "Somabilidade",
     "subgoals": [
-      "State the relation used in summability",
-      "Identify the quantities in the summability step",
-      "Carry out the summability computation"
+      "Enunciar a relação usada na somatibilidade",
+      "Identificar as grandezas na etapa da somatibilidade",
+      "Realizar o cálculo da somatibilidade"
     ]
   },
   {
-    "label": "Coefficients",
-    "section": "Coefficients",
+    "label": "Coeficientes",
+    "section": "Coeficientes",
     "subgoals": [
-      "State the relation used in coefficients",
-      "Identify the quantities in the coefficients step",
-      "Carry out the coefficients computation"
+      "Enunciar a relação usada nos coeficientes",
+      "Identificar as grandezas na etapa dos coeficientes",
+      "Realizar o cálculo dos coeficientes"
     ]
   }
 ]

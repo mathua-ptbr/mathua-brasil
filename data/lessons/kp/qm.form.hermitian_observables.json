@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hermiticity, real eigenvalues and orthogonal eigenstates",
-    "section": "Hermiticity, real eigenvalues and orthogonal eigenstates",
+    "label": "Hermiticidade, autovalores reais e autoestados ortogonais",
+    "section": "Hermiticidade, autovalores reais e autoestados ortogonais",
     "subgoals": [
-      "Verify Hermiticity A = A^dagger for complex matrices and check real diagonal and conjugate off-diagonal entries",
-      "Compute real eigenvalues and orthonormal eigenvectors of 2x2 and 3x3 Hermitian observables",
-      "Symmetrize non-commuting operator products into Hermitian combinations (1/2)(AB + BA)"
+      "Verificar a hermiticidade A = A^dagger para matrizes complexas e conferir entradas diagonais reais e entradas fora da diagonal conjugadas",
+      "Calcular autovalores reais e autovetores ortonormais de observáveis hermitianos 2x2 e 3x3",
+      "Simetrizar produtos de operadores que não comutam em combinações hermitianas (1/2)(AB + BA)"
     ]
   },
   {
-    "label": "Spectral decomposition and measurement statistics",
-    "section": "Spectral decomposition and measurement statistics",
+    "label": "Decomposição espectral e estatísticas de medição",
+    "section": "Decomposição espectral e estatística de medição",
     "subgoals": [
-      "Compute outcome probabilities P(a_n) = |<a_n|psi>|^2 from normalized eigenvectors of a Hermitian observable",
-      "Evaluate expectation value <A> = <psi|A|psi> and standard deviation sqrt(<A^2> - <A>^2)",
-      "Reconstruct a Hermitian matrix from its eigenvalues and orthogonal eigenprojectors sum a_n |a_n><a_n|"
+      "Calcular as probabilidades dos resultados P(a_n) = |<a_n|psi>|^2 a partir dos autovetores normalizados de um observável hermitiano",
+      "Calcular o valor esperado <A> = <psi|A|psi> e o desvio padrão sqrt(<A^2> - <A>^2)",
+      "Reconstruir uma matriz hermitiana a partir de seus autovalores e autoprojetores ortogonais soma a_n |a_n><a_n|"
     ]
   },
   {
-    "label": "Post-measurement projection and repeated measurements",
-    "section": "Post-measurement projection and repeated measurements",
+    "label": "Projeção pós-medição e medições repetidas",
+    "section": "Projeção pós-medição e medições repetidas",
     "subgoals": [
-      "Compute the normalized post-measurement state P_n|psi> / sqrt(<psi|P_n|psi>) for degenerate or nondegenerate outcomes",
-      "Calculate conditional probabilities in sequential measurements of two different observables",
-      "Verify zero variance delta A = 0 when a state lies inside a single eigenspace of A"
+      "Calcular o estado pós-medição normalizado P_n|psi> / sqrt(<psi|P_n|psi>) para resultados degenerados ou não degenerados",
+      "Calcular probabilidades condicionais em medições sequenciais de dois observáveis diferentes",
+      "Verificar variância nula delta A = 0 quando um estado está contido em um único autoespaço de A"
     ]
   }
 ]

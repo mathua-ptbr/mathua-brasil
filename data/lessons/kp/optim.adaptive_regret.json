@@ -1,29 +1,29 @@
 [
   {
-    "label": "Regret definition",
-    "section": "The regret definition",
+    "label": "Definição de arrependimento",
+    "section": "A definição de arrependimento",
     "subgoals": [
-      "Sum the loss difference",
-      "Compare with the best fixed point",
-      "Ask for sublinear growth"
+      "Somar a diferença de perda",
+      "Comparar com o melhor ponto fixo",
+      "Exigir crescimento sublinear"
     ]
   },
   {
-    "label": "Adaptive bound",
-    "section": "The adaptive bound",
+    "label": "Cota adaptativa",
+    "section": "A cota adaptativa",
     "subgoals": [
-      "Use accumulated squares",
-      "Use the step count",
-      "Weight uneven coordinates"
+      "Usar os quadrados acumulados",
+      "Usar a contagem de passos",
+      "Ponderar coordenadas desiguais"
     ]
   },
   {
-    "label": "Reading the bound",
-    "section": "Reading the bound",
+    "label": "Interpretação da cota",
+    "section": "Interpretando a cota",
     "subgoals": [
-      "Explain scale tolerance",
-      "Accept log factors",
-      "Depend on the comparator"
+      "Explicar a tolerância de escala",
+      "Aceitar fatores logarítmicos",
+      "Depender do comparador"
     ]
   }
 ]

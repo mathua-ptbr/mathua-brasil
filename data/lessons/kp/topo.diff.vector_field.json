@@ -1,29 +1,29 @@
 [
   {
-    "label": "The vanishing condition",
-    "section": "The vanishing condition",
+    "label": "A condição de anulamento",
+    "section": "A condição de anulamento",
     "subgoals": [
-      "Read the Euler characteristic",
-      "Check the torus",
-      "Check the sphere"
+      "Ler a característica de Euler",
+      "Verificar o toro",
+      "Verificar a esfera"
     ]
   },
   {
-    "label": "Index sum",
-    "section": "Index sum",
+    "label": "Soma dos índices",
+    "section": "Soma dos índices",
     "subgoals": [
-      "Sum the indices",
-      "Use the Euler characteristic",
-      "Check the torus"
+      "Somar os índices",
+      "Usar a característica de Euler",
+      "Verificar o toro"
     ]
   },
   {
-    "label": "The sphere",
-    "section": "The sphere",
+    "label": "A esfera",
+    "section": "A esfera",
     "subgoals": [
-      "Count the minimum zeros",
-      "Recall the index sum",
-      "Compare with the torus"
+      "Contar os zeros mínimos",
+      "Recordar a soma dos índices",
+      "Comparar com o toro"
     ]
   }
 ]

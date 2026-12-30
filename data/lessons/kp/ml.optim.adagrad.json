@@ -1,29 +1,29 @@
 [
   {
-    "label": "Accumulating squared gradients",
-    "section": "Accumulating squared gradients",
+    "label": "Acumulando gradientes ao quadrado",
+    "section": "Acumulando gradientes ao quadrado",
     "subgoals": [
-      "Square each gradient before adding it.",
-      "Keep a running sum of the squares.",
-      "Use the square root of the sum in the denominator."
+      "Eleve cada gradiente ao quadrado antes de somá-lo.",
+      "Mantenha uma soma corrente dos quadrados.",
+      "Use a raiz quadrada da soma no denominador."
     ]
   },
   {
-    "label": "The first update",
-    "section": "The first update",
+    "label": "A primeira atualização",
+    "section": "A primeira atualização",
     "subgoals": [
-      "Compute G_1 from the first gradient.",
-      "Divide the gradient by sqrt(G_1).",
-      "Multiply by the learning rate and subtract from the parameter."
+      "Calcule G_1 a partir do primeiro gradiente.",
+      "Divida o gradiente por sqrt(G_1).",
+      "Multiplique pela taxa de aprendizado e subtraia do parâmetro."
     ]
   },
   {
-    "label": "Later updates and diminishing steps",
-    "section": "Later updates and diminishing steps",
+    "label": "Atualizações posteriores e passos decrescentes",
+    "section": "Atualizações posteriores e passos decrescentes",
     "subgoals": [
-      "Update the accumulator with the new squared gradient.",
-      "Use the new square root in the denominator.",
-      "Compare the second step with the first."
+      "Atualize o acumulador com o novo gradiente ao quadrado.",
+      "Use a nova raiz quadrada no denominador.",
+      "Compare o segundo passo com o primeiro."
     ]
   }
 ]

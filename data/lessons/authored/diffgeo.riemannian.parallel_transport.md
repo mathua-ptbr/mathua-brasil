@@ -1,33 +1,33 @@
-# Parallel transport
+# Transporte paralelo
 
-Parallel transport moves fiber vectors along a curve while keeping the covariant derivative zero. Metric compatibility preserves inner products, and holonomy measures the failure of transport to be path-independent.
+O transporte paralelo move vetores da fibra ao longo de uma curva mantendo a derivada covariante nula. A compatibilidade com a métrica preserva os produtos internos, e a holonomia mede a falha do transporte em ser independente do caminho.
 
-## Definition
+## Definição
 
-Let $\gamma:[a,b]\to M$ be a piecewise smooth curve in a Riemannian manifold and let $V$ be a vector field along $\gamma$. Then $V$ is parallel along $\gamma$ if $\nabla_{\gamma'}V=0$. In a local frame the components satisfy
+Seja $\gamma:[a,b]\to M$ uma curva suave por partes em uma variedade riemanniana e seja $V$ um campo vetorial ao longo de $\gamma$. Então $V$ é paralelo ao longo de $\gamma$ se $\nabla_{\gamma'}V=0$. Em um referencial local, as componentes satisfazem
 $$\frac{dV^k}{dt}+\sum_{i,j}\Gamma^k_{ij}\gamma'^iV^j=0.$$
-Parallel transport from $\gamma(a)$ to $\gamma(b)$ is the resulting linear map $P_\gamma:T_{\gamma(a)}M\to T_{\gamma(b)}M$. If $\gamma$ is a loop based at $p$, the composition around the loop is the holonomy transformation at $p$.
+O transporte paralelo de $\gamma(a)$ até $\gamma(b)$ é a aplicação linear resultante $P_\gamma:T_{\gamma(a)}M\to T_{\gamma(b)}M$. Se $\gamma$ é um laço com base em $p$, a composição ao longo do laço é a transformação de holonomia em $p$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** For every piecewise smooth curve $\gamma$ and initial vector $V(a)$, there is a unique parallel vector field along $\gamma$. Parallel transport is a linear isometry between tangent spaces: if $V$ and $W$ are parallel then $g(V,W)$ is constant along $\gamma$. On a simply connected manifold, parallel transport is path-independent exactly when the curvature tensor vanishes.
+**Teorema.** Para toda curva suave por partes $\gamma$ e vetor inicial $V(a)$, existe um único campo vetorial paralelo ao longo de $\gamma$. O transporte paralelo é uma isometria linear entre espaços tangentes: se $V$ e $W$ são paralelos, então $g(V,W)$ é constante ao longo de $\gamma$. Em uma variedade simplesmente conexa, o transporte paralelo é independente do caminho exatamente quando o tensor de curvatura se anula.
 
-**Proof sketch.** In a local trivialization the parallel condition is a linear first-order ODE for the components $V^k$. Existence and uniqueness follow from the standard linear ODE theorem on each smooth piece; continuity at corners gives a unique transported vector. For metric compatibility,
+**Esboço da demonstração.** Em uma trivialização local, a condição de paralelismo é uma EDO linear de primeira ordem para as componentes $V^k$. A existência e a unicidade decorrem do teorema padrão de EDOs lineares em cada trecho suave; a continuidade nos vértices fornece um único vetor transportado. Pela compatibilidade com a métrica,
 $$\frac d{dt}g(V,W)=g(\nabla_{\gamma'}V,W)+g(V,\nabla_{\gamma'}W)=0$$
-when both are parallel, so inner products and lengths are preserved. For a small coordinate loop, the holonomy is the integral of the curvature tensor to leading order; vanishing curvature makes the connection locally flat and the transport path-independent on simply connected domains. Conversely a nonzero curvature component produces nonzero holonomy around a sufficiently small loop.
+quando ambos são paralelos, de modo que os produtos internos e os comprimentos são preservados. Para um pequeno laço em coordenadas, a holonomia é, em primeira ordem, a integral do tensor de curvatura; curvatura nula torna a conexão localmente plana e o transporte independente do caminho em domínios simplesmente conexos. Reciprocamente, uma componente não nula da curvatura produz holonomia não nula em torno de um laço suficientemente pequeno.
 
-## Worked example
+## Exemplo resolvido
 
-On the unit sphere $S^2$, parallel transport around a geodesic triangle with interior angles $90^\circ$, $90^\circ$ and $90^\circ$ rotates a tangent vector by the spherical excess $90^\circ+90^\circ+90^\circ-180^\circ=90^\circ=\pi/2$ radians. Around a latitude circle of colatitude $\theta$, the holonomy rotation is $2\pi(1-\cos\theta)$; at $\theta=\pi/3$ this is $2\pi(1-1/2)=\pi$ radians.
+Na esfera unitária $S^2$, o transporte paralelo ao longo de um triângulo geodésico com ângulos internos $90^\circ$, $90^\circ$ e $90^\circ$ gira um vetor tangente pelo excesso esférico $90^\circ+90^\circ+90^\circ-180^\circ=90^\circ=\pi/2$ radianos. Ao longo de um paralelo de colatitude $\theta$, a rotação de holonomia é $2\pi(1-\cos\theta)$; em $\theta=\pi/3$ isso vale $2\pi(1-1/2)=\pi$ radianos.
 
-## Counterexample
+## Contraexemplo
 
-In the Euclidean plane parallel transport around any closed loop is the identity. On the unit sphere transport around the octant triangle rotates a tangent vector by $90^\circ$, so transport from north pole to equator depends on the path taken. A flat connection on a non-simply-connected base can still have nontrivial holonomy along noncontractible loops.
+No plano euclidiano, o transporte paralelo ao longo de qualquer laço fechado é a identidade. Na esfera unitária, o transporte ao longo do triângulo do octante gira um vetor tangente em $90^\circ$, de modo que o transporte do polo norte até o equador depende do caminho escolhido. Uma conexão plana sobre uma base que não é simplesmente conexa ainda pode ter holonomia não trivial ao longo de laços não contrátil.
 
-## Common misconceptions
+## Erros comuns
 
-Parallel transport does not keep a vector pointing in the same ambient direction in $\mathbb R^3$; it rotates the vector so that it stays tangent and has zero covariant derivative. Also, zero curvature gives path independence only on simply connected domains, not on every manifold loop.
+O transporte paralelo não mantém um vetor apontando na mesma direção ambiente em $\mathbb R^3$; ele gira o vetor de modo que permaneça tangente e tenha derivada covariante nula. Além disso, curvatura nula garante independência do caminho apenas em domínios simplesmente conexos, e não em todo laço da variedade.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the Levi-Civita connection. It leads to geodesics, holonomy of connections and the Ambrose-Singer theorem.
+Baseia-se na conexão de Levi-Civita. Conduz às geodésicas, à holonomia de conexões e ao teorema de Ambrose-Singer.

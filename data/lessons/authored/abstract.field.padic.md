@@ -1,21 +1,21 @@
-# The p-adic numbers
+# Os números p-ádicos
 
-The p-adic numbers complete the rationals with respect to the p-adic valuation. Their expansions run in powers of p.
+Os números p-ádicos completam os racionais em relação à valoração p-ádica. Suas expansões se desenvolvem em potências de p.
 
-## Valuation
+## Valoração
 
-The valuation of \(p^k\) is \(k\), and the valuation of a unit is zero.
+A valoração de \(p^k\) é \(k\), e a valoração de uma unidade é zero.
 
-## Expansions
+## Expansões
 
-A p-adic integer has a base-p expansion with digits from zero to p-1.
+Um inteiro p-ádico tem uma expansão na base p com dígitos de zero a p-1.
 
-## Residue field
+## Corpo de resíduos
 
-Reducing modulo p gives the residue field with p elements.
+Reduzir módulo p dá o corpo de resíduos com p elementos.
 
-To check your understanding, factor out p, write base p and reduce modulo p.
+Para verificar seu entendimento, coloque p em evidência, escreva na base p e reduza módulo p.
 
-The p-adic numbers are the completion that records divisibility by p.
+Os números p-ádicos são o completamento que registra a divisibilidade por p.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

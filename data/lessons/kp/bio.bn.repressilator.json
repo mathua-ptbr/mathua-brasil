@@ -1,29 +1,29 @@
 [
   {
-    "label": "Repressilator ring and Hill repression",
-    "section": "Repressilator ring and Hill repression",
+    "label": "Anel do repressilador e repressão de Hill",
+    "section": "O anel do repressilador e a repressão de Hill",
     "subgoals": [
-      "Write the three-gene ring production and degradation terms",
-      "Compute production rate alpha/(1+(m/K)^n) at a given repressor level",
-      "Evaluate the Hill slope magnitude alpha n/(4K) at m=K"
+      "Escrever os termos de produção e degradação do anel de três genes",
+      "Calcular a taxa de produção alpha/(1+(m/K)^n) para um dado nível de repressor",
+      "Avaliar a magnitude da inclinação de Hill alpha n/(4K) em m=K"
     ]
   },
   {
-    "label": "Delay-induced oscillations",
-    "section": "Delay-induced oscillations",
+    "label": "Oscilações induzidas por atraso",
+    "section": "Oscilações induzidas por atraso",
     "subgoals": [
-      "Derive the characteristic equation lambda+delta+g exp(-lambda tau)=0",
-      "Set lambda=i omega and solve for omega=sqrt(g^2-delta^2)",
-      "Compute the Hopf delay threshold tau_c from the phase condition"
+      "Deduzir a equação característica lambda+delta+g exp(-lambda tau)=0",
+      "Fazer lambda=i omega e resolver para omega=sqrt(g^2-delta^2)",
+      "Calcular o limiar de atraso de Hopf tau_c a partir da condição de fase"
     ]
   },
   {
-    "label": "Slope at half-repression",
-    "section": "Slope at half-repression",
+    "label": "Inclinação na meia-repressão",
+    "section": "Inclinação na meia repressão",
     "subgoals": [
-      "Differentiate alpha/(1+(m/K)^n) and evaluate at m=K",
-      "Show the slope is alpha n/(4K)",
-      "Relate the slope magnitude to the loop gain of the repressed promoter"
+      "Derivar alpha/(1+(m/K)^n) e calcular em m=K",
+      "Mostrar que a inclinação é alpha n/(4K)",
+      "Relacionar a magnitude da inclinação ao ganho de malha do promotor reprimido"
     ]
   }
 ]

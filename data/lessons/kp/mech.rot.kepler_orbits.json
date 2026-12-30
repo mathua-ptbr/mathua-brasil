@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kepler's three laws and orbital periods",
-    "section": "Kepler's three laws and orbital periods",
+    "label": "As três leis de Kepler e os períodos orbitais",
+    "section": "As três leis de Kepler e os períodos orbitais",
     "subgoals": [
-      "Scale orbital periods using Kepler's third law T_2 / T_1 = (a_2 / a_1)^(3/2)",
-      "Compute semi-major axis a = (r_p + r_a)/2 and eccentricity (r_a - r_p)/(r_a + r_p)",
-      "Apply r_p v_p = r_a v_a from Kepler's second law to relate apsidal speeds"
+      "Escalar períodos orbitais usando a terceira lei de Kepler T_2 / T_1 = (a_2 / a_1)^(3/2)",
+      "Calcular o semieixo maior a = (r_p + r_a)/2 e a excentricidade (r_a - r_p)/(r_a + r_p)",
+      "Aplicar r_p v_p = r_a v_a da segunda lei de Kepler para relacionar as velocidades nos apses"
     ]
   },
   {
-    "label": "Vis-viva equation and orbital energy",
-    "section": "Vis-viva equation and orbital energy",
+    "label": "Equação vis-viva e energia orbital",
+    "section": "Equação vis-viva e energia orbital",
     "subgoals": [
-      "Compute orbital speed v = sqrt(mu_G (2/r - 1/a)) at any radius on an elliptical or circular orbit",
-      "Calculate specific orbital energy E/m = -mu_G/(2a) and classify bound versus unbound orbits",
-      "Verify the virial relation K = -E and U = 2E for circular orbits"
+      "Calcular a velocidade orbital v = sqrt(mu_G (2/r - 1/a)) em qualquer raio de uma órbita elíptica ou circular",
+      "Calcular a energia orbital específica E/m = -mu_G/(2a) e classificar órbitas ligadas versus não ligadas",
+      "Verificar a relação do virial K = -E e U = 2E para órbitas circulares"
     ]
   },
   {
-    "label": "Apsidal speeds and Hohmann orbital transfers",
-    "section": "Apsidal speeds and Hohmann orbital transfers",
+    "label": "Velocidades nos apses e transferências orbitais de Hohmann",
+    "section": "Velocidades nos apsides e transferências orbitais de Hohmann",
     "subgoals": [
-      "Compute transfer semi-major axis a_t = (r_1 + r_2)/2 and transfer half-period for a Hohmann orbit",
-      "Calculate the delta-v burn needed to enter or circularize a Hohmann transfer ellipse",
-      "Predict speed ratio v_p / v_a = (1 + e)/(1 - e) from orbital eccentricity"
+      "Calcular o semieixo maior da transferência a_t = (r_1 + r_2)/2 e o meio período de transferência para uma órbita de Hohmann",
+      "Calcular a variação de velocidade (delta-v) necessária para entrar ou circularizar uma elipse de transferência de Hohmann",
+      "Prever a razão de velocidades v_p / v_a = (1 + e)/(1 - e) a partir da excentricidade orbital"
     ]
   }
 ]

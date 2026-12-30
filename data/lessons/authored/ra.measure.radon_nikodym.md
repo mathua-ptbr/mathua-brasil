@@ -1,17 +1,17 @@
-# The Radon-Nikodym theorem
+# O teorema de Radon-Nikodym
 
-The Radon-Nikodym theorem gives a density for one measure with respect to another. It is the measure-theoretic form of a derivative.
+O teorema de Radon-Nikodym fornece uma densidade de uma medida em relação a outra. É a forma, na teoria da medida, de uma derivada.
 
-## Absolute continuity
+## Continuidade absoluta
 
-A measure \(\nu\) is absolutely continuous with respect to \(\mu\) when \(\mu(A) = 0\) implies \(\nu(A) = 0\), written \(\nu \ll \mu\). If \(\nu\) is given by a density \(f\), then \(\nu(A) = \int_A f \, d\mu\), and the implication is immediate.
+Uma medida \(\nu\) é absolutamente contínua em relação a \(\mu\) quando \(\mu(A) = 0\) implica \(\nu(A) = 0\), escrito \(\nu \ll \mu\). Se \(\nu\) é dada por uma densidade \(f\), então \(\nu(A) = \int_A f \, d\mu\), e a implicação é imediata.
 
-## The density
+## A densidade
 
-Under absolute continuity and sigma-finiteness, a density exists. Take \(\nu([a,b]) = \int_a^b 3t^2\,dt\) on \([0,1]\). The density is \(f(t) = 3t^2\), and \(\nu([0,1]) = 1\). The density is unique up to agreement almost everywhere, so \(f\) and \(f + 1_{\{0\}}\) give the same measure.
+Sob continuidade absoluta e sigma-finiteness, uma densidade existe. Tome \(\nu([a,b]) = \int_a^b 3t^2\,dt\) em \([0,1]\). A densidade é \(f(t) = 3t^2\), e \(\nu([0,1]) = 1\). A densidade é única a menos de igualdade em quase todo ponto, de modo que \(f\) e \(f + 1_{\{0\}}\) dão a mesma medida.
 
-## Conditional expectation
+## Esperança condicional
 
-Conditional expectation is a Radon-Nikodym derivative. For a uniform variable on \([0,1]\) and the partition into \([0,1/2)\) and \([1/2,1]\), the conditional expectation is \(1/4\) on the first atom and \(3/4\) on the second. Each value is the average of the variable over its atom.
+A esperança condicional é uma derivada de Radon-Nikodym. Para uma variável uniforme em \([0,1]\) e a partição em \([0,1/2)\) e \([1/2,1]\), a esperança condicional é \(1/4\) no primeiro átomo e \(3/4\) no segundo. Cada valor é a média da variável sobre seu átomo.
 
-The theorem names the density that absolute continuity promises, and conditional expectation is its most used instance.
+O teorema nomeia a densidade que a continuidade absoluta promete, e a esperança condicional é sua instância mais usada.

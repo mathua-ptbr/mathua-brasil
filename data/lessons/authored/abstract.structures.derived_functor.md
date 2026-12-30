@@ -1,21 +1,21 @@
-# Derived functors
+# Funtores derivados
 
-Derived functors measure the failure of a functor to be exact. Ext and Tor are the standard examples.
+Os funtores derivados medem a falha de um funtor em ser exato. Ext e Tor são os exemplos padrão.
 
-## Construction
+## Construção
 
-Take a projective resolution, apply the functor and take homology of the resulting complex.
+Tome uma resolução projetiva, aplique o funtor e calcule a homologia do complexo resultante.
 
-## Vanishing
+## Anulamento
 
-The n-th derived functor vanishes beyond the projective dimension of the module.
+O n-ésimo funtor derivado se anula além da dimensão projetiva do módulo.
 
-## Length
+## Comprimento
 
-A resolution of length n produces n+1 derived functors, indexed from zero.
+Uma resolução de comprimento n produz n+1 funtores derivados, indexados a partir de zero.
 
-To check your understanding, resolve the module, find the dimension and count the terms.
+Para verificar sua compreensão, resolva o módulo, encontre a dimensão e conte os termos.
 
-Derived functors turn a non-exact functor into a sequence.
+Os funtores derivados transformam um funtor não exato em uma sequência.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

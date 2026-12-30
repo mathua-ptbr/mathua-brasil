@@ -1,29 +1,29 @@
 [
   {
-    "label": "The integral definition",
-    "section": "The integral definition",
+    "label": "A definição por integral",
+    "section": "A definição por integral",
     "subgoals": [
-      "Write the integrand",
-      "Check both ends converge",
-      "Evaluate at a positive integer"
+      "Escrever o integrando",
+      "Verificar que ambos os extremos convergem",
+      "Calcular em um número inteiro positivo"
     ]
   },
   {
-    "label": "The functional equation",
-    "section": "The functional equation",
+    "label": "A equação funcional",
+    "section": "A equação funcional",
     "subgoals": [
-      "Integrate by parts",
-      "Drop the boundary terms",
-      "Continue past the origin"
+      "Integrar por partes",
+      "Descartar os termos de fronteira",
+      "Continuar além da origem"
     ]
   },
   {
-    "label": "Values at half-integers",
-    "section": "Values at half-integers",
+    "label": "Valores em semi-inteiros",
+    "section": "Valores em semi-inteiros",
     "subgoals": [
-      "Start from one half",
-      "Multiply by the half-integer",
-      "State the general pattern"
+      "Começar por um meio",
+      "Multiplicar pelo semi-inteiro",
+      "Enunciar o padrão geral"
     ]
   }
 ]

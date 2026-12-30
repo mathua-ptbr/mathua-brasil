@@ -1,39 +1,39 @@
-# Sobolev embedding theorem
+# Teorema de imersão de Sobolev
 
-Sobolev embedding theorems compare Sobolev regularity with integrability and continuity. For $p<n$ a Sobolev space embeds into a Lebesgue space with Sobolev conjugate exponent, while for $p>n$ it embeds into Holder continuous functions.
+Os teoremas de imersão de Sobolev comparam a regularidade de Sobolev com a integrabilidade e a continuidade. Para $p<n$, um espaço de Sobolev se imerge em um espaço de Lebesgue com expoente conjugado de Sobolev, enquanto para $p>n$ ele se imerge em funções Hölder-contínuas.
 
-## Lebesgue-Sobolev embedding and the conjugate exponent
+## Imersão de Lebesgue-Sobolev e o expoente conjugado
 
-Let $1\le p<n$ and let $k$ be a positive integer with $kp<n$.
+Seja $1\le p<n$ e seja $k$ um inteiro positivo com $kp<n$.
 
-## Theorem
+## Teorema
 
-The Sobolev embedding theorem states that $W^{k,p}(\mathbb{R}^n)$ embeds continuously into $L^{p^*}(\mathbb{R}^n)$, where $1/p^*=1/p-k/n$, that is $p^*=np/(n-kp)$. There is a constant $C=C(n,k,p)$ such that $\|u\|_{p^*}\le C\|u\|_{W^{k,p}}$ for every $u\in W^{k,p}$. The same statement holds on a bounded domain with the extension property, such as a bounded Lipschitz domain.
+O teorema de imersão de Sobolev afirma que $W^{k,p}(\mathbb{R}^n)$ se imerge continuamente em $L^{p^*}(\mathbb{R}^n)$, onde $1/p^*=1/p-k/n$, isto é, $p^*=np/(n-kp)$. Existe uma constante $C=C(n,k,p)$ tal que $\|u\|_{p^*}\le C\|u\|_{W^{k,p}}$ para todo $u\in W^{k,p}$. O mesmo enunciado vale em um domínio limitado com a propriedade de extensão, como um domínio lipschitziano limitado.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** for $k=1$ the Gagliardo-Nirenberg-Sobolev inequality bounds $\|u\|_{p^*}$ by $\|\nabla u\|_p$ for compactly supported smooth $u$; the estimate follows by representing $u$ as an integral of its derivatives along coordinate directions and applying Holder and Minkowski repeatedly. Iterating the $k=1$ estimate gives the order-$k$ version.
+**Esboço da demonstração:** para $k=1$, a desigualdade de Gagliardo-Nirenberg-Sobolev limita $\|u\|_{p^*}$ por $\|\nabla u\|_p$ para $u$ suave de suporte compacto; a estimativa segue ao representar $u$ como integral de suas derivadas ao longo das direções coordenadas e aplicar Hölder e Minkowski repetidamente. Iterar a estimativa para $k=1$ fornece a versão de ordem $k$.
 
-## Worked example
+## Exemplo resolvido
 
-For $n=9$, $k=1$ and $p=3$ the exponent is $p^*=9\cdot3/(9-1\cdot3)=27/6=4.50$.
+Para $n=9$, $k=1$ e $p=3$, o expoente é $p^*=9\cdot3/(9-1\cdot3)=27/6=4,50$.
 
-## Morrey embedding for supercritical p
+## Imersão de Morrey para p supercrítico
 
-When $p>n$ and $k=1$ the Sobolev space $W^{1,p}(\mathbb{R}^n)$ embeds into the space of Holder continuous functions $C^{0,\alpha}$ with exponent $\alpha=1-n/p$, in the sense that every $u\in W^{1,p}$ has a continuous representative satisfying $|u(x)-u(y)|\le C|x-y|^{\alpha}\|\nabla u\|_p$ for all $x,y$. More generally $W^{k,p}$ embeds into $C^{m,\alpha}$ when $m<k-n/p$ and $\alpha\le k-n/p-m$ with the endpoint convention. **Proof sketch:** the Morrey inequality bounds the oscillation of $u$ on balls by $\|\nabla u\|_p$ times a power of the radius; averaging over balls centered at $x$ and $y$ gives the Holder estimate. With $n=9$ and $p=13$ we get $\alpha=1-9/13=4/13=0.3076\ldots$, which rounds to 0.31. The condition $p>n$ is sharp: for $p\le n$ a Sobolev function need not be continuous or bounded.
+Quando $p>n$ e $k=1$, o espaço de Sobolev $W^{1,p}(\mathbb{R}^n)$ se imerge no espaço das funções Hölder-contínuas $C^{0,\alpha}$ com expoente $\alpha=1-n/p$, no sentido de que toda $u\in W^{1,p}$ possui um representante contínuo satisfazendo $|u(x)-u(y)|\le C|x-y|^{\alpha}\|\nabla u\|_p$ para todos $x,y$. Mais geralmente, $W^{k,p}$ se imerge em $C^{m,\alpha}$ quando $m<k-n/p$ e $\alpha\le k-n/p-m$, com a convenção de extremidade. **Esboço da demonstração:** a desigualdade de Morrey limita a oscilação de $u$ em bolas por $\|\nabla u\|_p$ vezes uma potência do raio; tomar a média sobre bolas centradas em $x$ e $y$ fornece a estimativa de Hölder. Com $n=9$ e $p=13$, obtemos $\alpha=1-9/13=4/13=0,3076\ldots$, que arredonda para 0,31. A condição $p>n$ é ótima: para $p\le n$, uma função de Sobolev não precisa ser contínua nem limitada.
 
-## Critical exponent and borderline integrability
+## Expoente crítico e integrabilidade de fronteira
 
-The value $p^*=np/(n-p)$ (or $np/(n-kp)$ for order $k$) is called the Sobolev conjugate. It is the exponent forced by scaling invariance: the rescaling $u_\varepsilon(x)=\varepsilon^{-(n-p)/p}\varphi(x/\varepsilon)$ keeps the $L^{p^*}$ norm and the $L^p$ norm of the gradient invariant. For $q<p^*$ bounded domains embed by Holder from $L^{p^*}$; for $q>p^*$ singularities such as $|x|^{-\alpha}$ in a ball belong to $W^{1,p}$ but not to $L^q$ when $q>p^*$. The critical threshold for the order-$k$ formula is $p=n/k$, where $kp=n$ and the conjugate formula has denominator zero; this endpoint requires Orlicz or BMO refinements rather than a single Lebesgue exponent. For $n=15$ and $k=3$ the critical threshold is $p=n/k=15/3=5$.
+O valor $p^*=np/(n-p)$ (ou $np/(n-kp)$ para ordem $k$) é chamado de conjugado de Sobolev. É o expoente forçado pela invariância de escala: a reescala $u_\varepsilon(x)=\varepsilon^{-(n-p)/p}\varphi(x/\varepsilon)$ mantém invariantes a norma $L^{p^*}$ e a norma $L^p$ do gradiente. Para $q<p^*$, domínios limitados se imergem por Hölder a partir de $L^{p^*}$; para $q>p^*$, singularidades como $|x|^{-\alpha}$ em uma bola pertencem a $W^{1,p}$ mas não a $L^q$ quando $q>p^*$. O limiar crítico para a fórmula de ordem $k$ é $p=n/k$, onde $kp=n$ e a fórmula do conjugado tem denominador zero; esse caso extremo exige refinamentos de Orlicz ou BMO em vez de um único expoente de Lebesgue. Para $n=15$ e $k=3$, o limiar crítico é $p=n/k=15/3=5$.
 
-## Counterexample
+## Contraexemplo
 
-Let $B$ be the unit ball in $\mathbb{R}^3$ and consider $u(x)=|x|^{-1/4}$ on $B$. Since $|\nabla u(x)|=(1/4)|x|^{-5/4}$, near 0 we have $|u|^2=|x|^{-1/2}$ and $|\nabla u|^2=(1/16)|x|^{-5/2}$. In polar coordinates the volume element is $r^2\,dr\,d\sigma$, so $\int_0^1 r^{2-1/2}\,dr$ converges while $\int_0^1 r^{2-5/2}\,dr=\int_0^1r^{-1/2}\,dr$ also converges. Hence $u\in H^1(B)=W^{1,2}(B)$ but $u$ is unbounded near 0 and has no continuous representative. This shows that Sobolev regularity does not imply continuity when $p\le n$.
+Seja $B$ a bola unitária em $\mathbb{R}^3$ e considere $u(x)=|x|^{-1/4}$ em $B$. Como $|\nabla u(x)|=(1/4)|x|^{-5/4}$, perto de 0 temos $|u|^2=|x|^{-1/2}$ e $|\nabla u|^2=(1/16)|x|^{-5/2}$. Em coordenadas polares, o elemento de volume é $r^2\,dr\,d\sigma$, então $\int_0^1 r^{2-1/2}\,dr$ converge, enquanto $\int_0^1 r^{2-5/2}\,dr=\int_0^1r^{-1/2}\,dr$ também converge. Logo, $u\in H^1(B)=W^{1,2}(B)$, mas $u$ é ilimitada perto de 0 e não possui representante contínuo. Isso mostra que a regularidade de Sobolev não implica continuidade quando $p\le n$.
 
-### Common mistake
+### Erro comum
 
-Applying the Morrey continuity embedding when $p\le n$, or claiming that $W^{1,p}$ functions are always continuous or bounded. Continuity requires the supercritical condition $p>n$ (with a corresponding condition $k-n/p>0$ for higher order), and even then one gets a Holder continuous representative rather than classical differentiability beyond the Sobolev order.
+Aplicar a imersão de continuidade de Morrey quando $p\le n$, ou afirmar que funções de $W^{1,p}$ são sempre contínuas ou limitadas. A continuidade exige a condição supercrítica $p>n$ (com a condição correspondente $k-n/p>0$ para ordem superior) e, mesmo assim, obtém-se um representante Hölder-contínuo, e não diferenciabilidade clássica além da ordem de Sobolev.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Sobolev spaces on domains and Holder inequalities. It prepares Rellich-Kondrachov theorem, elliptic regularity and the calculus of variations.
+Esta aula se apoia em espaços de Sobolev em domínios e desigualdades de Hölder. Ela prepara o teorema de Rellich-Kondrachov, a regularidade elíptica e o cálculo variacional.

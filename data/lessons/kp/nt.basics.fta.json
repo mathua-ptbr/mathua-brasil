@@ -1,26 +1,26 @@
 [
   {
-    "label": "Prime Factorisation",
-    "section": "Prime Factorisation",
+    "label": "Fatoração em primos",
+    "section": "Fatoração em Primos",
     "subgoals": [
-      "Factor a number into primes",
-      "Apply prime factorisation to a concrete example"
+      "Fatorar um número em primos",
+      "Aplicar a fatoração em primos a um exemplo concreto"
     ]
   },
   {
-    "label": "Uniqueness",
-    "section": "Uniqueness",
+    "label": "Unicidade",
+    "section": "Unicidade",
     "subgoals": [
-      "Argue uniqueness from the prime factorisation",
-      "Apply uniqueness to a concrete example"
+      "Argumentar a unicidade a partir da fatoração em primos",
+      "Aplicar a unicidade a um exemplo concreto"
     ]
   },
   {
-    "label": "Counting Factors",
-    "section": "Counting Factors",
+    "label": "Contagem de divisores",
+    "section": "Contagem de Divisores",
     "subgoals": [
-      "Count divisors from the exponents",
-      "Apply counting factors to a concrete example"
+      "Contar divisores a partir dos expoentes",
+      "Aplicar a contagem de divisores a um exemplo concreto"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "de Broglie wavelength and momentum",
-    "section": "de Broglie wavelength and momentum",
+    "label": "Comprimento de onda e momento de de Broglie",
+    "section": "Comprimento de onda e momento de de Broglie",
     "subgoals": [
-      "Compute de Broglie wavelength lambda = h/p = h/(mv) and wavenumber k = p/hbar for massive particles",
-      "Compare de Broglie wavelengths of different particles sharing equal kinetic energy or equal speed",
-      "Compute particle kinetic energy and momentum from a measured matter-wave wavelength"
+      "Calcular o comprimento de onda de de Broglie lambda = h/p = h/(mv) e o número de onda k = p/hbar para partículas massivas",
+      "Comparar comprimentos de onda de de Broglie de partículas diferentes que compartilham a mesma energia cinética ou a mesma velocidade",
+      "Calcular a energia cinética e o momento da partícula a partir de um comprimento de onda de matéria medido"
     ]
   },
   {
-    "label": "Accelerating voltage and electron wavelength",
-    "section": "Accelerating voltage and electron wavelength",
+    "label": "Tensão de aceleração e comprimento de onda do elétron",
+    "section": "Tensão de aceleração e comprimento de onda do elétron",
     "subgoals": [
-      "Calculate electron de Broglie wavelength lambda = h/sqrt(2 m_e e V) from accelerating potential V",
-      "Determine required accelerating voltage to achieve a target electron-microscope resolution wavelength",
-      "Check nonrelativistic validity by comparing eV against electron rest energy 511 keV"
+      "Calcular o comprimento de onda de de Broglie do elétron lambda = h/sqrt(2 m_e e V) a partir do potencial de aceleração V",
+      "Determinar a tensão de aceleração necessária para atingir um comprimento de onda alvo de resolução de um microscópio eletrônico",
+      "Verificar a validade não relativística comparando eV com a energia de repouso do elétron, 511 keV"
     ]
   },
   {
-    "label": "Bragg crystal diffraction of matter waves",
-    "section": "Bragg crystal diffraction of matter waves",
+    "label": "Difração de Bragg em cristais de ondas de matéria",
+    "section": "Difração de Bragg em cristais de ondas de matéria",
     "subgoals": [
-      "Apply Bragg's law 2 d sin(theta) = n lambda to electron or neutron crystal diffraction peaks",
-      "Compute crystal plane spacing d or grazing angle theta from accelerating voltage and diffraction order",
-      "Determine the highest diffraction order observable for a given interplanar spacing and particle wavelength"
+      "Aplicar a lei de Bragg 2 d sin(theta) = n lambda a picos de difração de elétrons ou nêutrons em cristais",
+      "Calcular o espaçamento entre planos cristalinos d ou o ângulo rasante theta a partir da tensão de aceleração e da ordem de difração",
+      "Determinar a ordem de difração mais alta observável para um dado espaçamento interplanar e comprimento de onda da partícula"
     ]
   }
 ]

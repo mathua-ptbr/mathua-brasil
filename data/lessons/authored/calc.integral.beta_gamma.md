@@ -1,15 +1,15 @@
-# The beta-gamma relation
+# A relação beta-gama
 
-## The beta integral
+## A integral beta
 
-The beta integral is \(B(p,q) = \int_0^1 t^{p-1}(1-t)^{q-1} dt\), defined for positive \(p\) and \(q\). At \(p = 2\) and \(q = 3\) the integrand is \(t(1-t)^2 = t - 2t^2 + t^3\), whose integral is \(1/2 - 2/3 + 1/4 = 1/12\). The integral converges because both endpoints stay integrable.
+A integral beta é \(B(p,q) = \int_0^1 t^{p-1}(1-t)^{q-1} dt\), definida para \(p\) e \(q\) positivos. Em \(p = 2\) e \(q = 3\), o integrando é \(t(1-t)^2 = t - 2t^2 + t^3\), cuja integral é \(1/2 - 2/3 + 1/4 = 1/12\). A integral converge porque ambos os extremos permanecem integráveis.
 
-## The gamma relation
+## A relação gama
 
-The gamma relation is \(B(p,q) = \Gamma(p)\Gamma(q)/\Gamma(p+q)\). At \(p = 2\) and \(q = 3\) this reads \(1 \cdot 2/24 = 1/12\), matching the direct integral. The relation converts a two-parameter integral into factorials when the arguments are integers. It also turns a product of gamma values into a single beta value, which is why a table of one function serves the other.
+A relação gama é \(B(p,q) = \Gamma(p)\Gamma(q)/\Gamma(p+q)\). Em \(p = 2\) e \(q = 3\), isso resulta em \(1 \cdot 2/24 = 1/12\), coincidindo com a integral direta. A relação converte uma integral de dois parâmetros em fatoriais quando os argumentos são inteiros. Ela também transforma um produto de valores gama em um único valor beta, e é por isso que uma tabela de uma função serve para a outra.
 
-## A worked value
+## Um valor calculado
 
-A worked value: \(B(1/2,1/2) = \Gamma(1/2)^2/\Gamma(1)\). Since \(\Gamma(1/2) = \sqrt{\pi}\) and \(\Gamma(1) = 1\), the value is \(\pi \approx 3.1416\). The direct integral \(\int_0^1 t^{-1/2}(1-t)^{-1/2} dt\) is improper at both ends and still equals \(\pi\). The substitution \(t = \sin^2\theta\) reduces it to the integral of 2 over the first quadrant, which is \(\pi\).
+Um valor calculado: \(B(1/2,1/2) = \Gamma(1/2)^2/\Gamma(1)\). Como \(\Gamma(1/2) = \sqrt{\pi}\) e \(\Gamma(1) = 1\), o valor é \(\pi \approx 3,1416\). A integral direta \(\int_0^1 t^{-1/2}(1-t)^{-1/2} dt\) é imprópria em ambos os extremos e ainda assim é igual a \(\pi\). A substituição \(t = \sin^2\theta\) reduz essa integral à integral de 2 sobre o primeiro quadrante, que é \(\pi\).
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "MinHash sketches and Jaccard similarity: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Esboços MinHash e similaridade de Jaccard: definições e notação",
     "subgoals": [
-      "State the definitions and notation for MinHash sketches and Jaccard similarity",
-      "Identify the variables, constraints and hypotheses in MinHash sketches and Jaccard similarity",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para esboços MinHash e similaridade de Jaccard",
+      "Identificar as variáveis, restrições e hipóteses em esboços MinHash e similaridade de Jaccard",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "MinHash sketches and Jaccard similarity: core result",
+    "label": "Resultado central",
+    "section": "Esboços MinHash e similaridade de Jaccard: resultado central",
     "subgoals": [
-      "Explain the central statement for MinHash sketches and Jaccard similarity in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para esboços MinHash e similaridade de Jaccard em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "MinHash sketches and Jaccard similarity: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Esboços MinHash e similaridade de Jaccard: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for MinHash sketches and Jaccard similarity",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para esboços MinHash e similaridade de Jaccard",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

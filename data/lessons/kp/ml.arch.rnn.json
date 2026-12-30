@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: unrolling three steps",
-    "section": "Worked: unrolling three steps",
+    "label": "Resolvido: desdobrando três passos",
+    "section": "Resolvido: desenrolando três passos",
     "subgoals": [
-      "Seed the initial hidden state",
-      "Reuse the same weights each step",
-      "Carry memory through the state"
+      "Inicializar o estado oculto inicial",
+      "Reutilizar os mesmos pesos a cada passo",
+      "Carregar a memória através do estado"
     ]
   },
   {
-    "label": "Worked: gradients vanish",
-    "section": "Worked: gradients vanish",
+    "label": "Resolvido: os gradientes desaparecem",
+    "section": "Resolvido: os gradientes se desvanecem",
     "subgoals": [
-      "Multiply Jacobians step by step",
-      "Watch the product decay exponentially",
-      "Link distance to forgotten influence"
+      "Multiplicar os jacobianos passo a passo",
+      "Observar o produto decair exponencialmente",
+      "Relacionar a distância à influência esquecida"
     ]
   },
   {
-    "label": "When gates are needed",
-    "section": "When gates are needed",
+    "label": "Quando os portões são necessários",
+    "section": "Quando os portões são necessários",
     "subgoals": [
-      "Route gradients through gated cells",
-      "Choose LSTM or GRU for long range",
-      "Keep plain recurrence for short histories"
+      "Direcionar os gradientes através de células com portões",
+      "Escolher LSTM ou GRU para longo alcance",
+      "Manter a recorrência simples para históricos curtos"
     ]
   }
 ]

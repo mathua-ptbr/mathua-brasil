@@ -1,29 +1,29 @@
 [
   {
-    "label": "The circle",
-    "section": "The circle",
+    "label": "A circunferência",
+    "section": "A circunferência",
     "subgoals": [
-      "Read the exponent",
-      "Count preimages",
-      "Decide the sign"
+      "Ler o expoente",
+      "Contar as pré-imagens",
+      "Decidir o sinal"
     ]
   },
   {
-    "label": "The antipodal map",
-    "section": "The antipodal map",
+    "label": "A aplicação antípoda",
+    "section": "A aplicação antípoda",
     "subgoals": [
-      "Compute the exponent",
-      "Check the circle",
-      "Check the two-sphere"
+      "Calcular o expoente",
+      "Verificar a circunferência",
+      "Verificar a esfera bidimensional"
     ]
   },
   {
-    "label": "Constant maps",
-    "section": "Constant maps",
+    "label": "Aplicações constantes",
+    "section": "Aplicações constantes",
     "subgoals": [
-      "Count the preimages",
-      "Compare with the identity",
-      "Recognise a degree-zero map"
+      "Contar as pré-imagens",
+      "Comparar com a identidade",
+      "Reconhecer uma aplicação de grau zero"
     ]
   }
 ]

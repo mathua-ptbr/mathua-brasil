@@ -1,46 +1,46 @@
-# Life annuities-due and annuities-immediate
+# Anuidades vitalícias antecipadas e anuidades postecipadas
 
-A life annuity converts a lump sum into a stream of payments contingent on survival. Payments at the start of each year define an annuity-due, while payments at the end of each year define an annuity-immediate. The actuarial present value of both is a discounted survival sum; the only difference between them is the timing of the first payment, which makes the immediate annuity exactly one payment smaller than the annuity-due.
+Uma anuidade vitalícia converte um montante único em um fluxo de pagamentos condicionado à sobrevivência. Pagamentos no início de cada ano definem uma anuidade antecipada, enquanto pagamentos no final de cada ano definem uma anuidade postecipada. O valor presente atuarial de ambas é uma soma de sobrevivência descontada; a única diferença entre elas é o momento do primeiro pagamento, o que faz com que a anuidade postecipada seja exatamente um pagamento menor que a anuidade antecipada.
 
-## Whole-life annuity-due present value
+## Valor presente da anuidade vitalícia antecipada
 
-A whole-life annuity-due on a life aged $x$ pays one unit at times $0,1,2,\dots$ as long as the life survives to each payment date. Its present value is $Y=\sum_{k=0}^{K_x}v^k$ and its actuarial present value is $\ddot a_x=\mathrm{E}[Y]=\sum_{k=0}^\infty v^k\,{}_k p_x$. Under constant annual survival $p$ this is $\sum_{k=0}^\infty(pv)^k=1/(1-pv)$ for $0\le p<1$ and $i>-1$. For $p=0.9$ and $i=0.05$, $pv=6/7$ and $\ddot a_x=7$. The annuity-due includes a payment at issue, so even if death occurs in the first year the policyholder has received one payment.
+Uma anuidade vitalícia antecipada sobre uma vida com idade $x$ paga uma unidade nos instantes $0,1,2,\dots$ desde que a vida sobreviva a cada data de pagamento. Seu valor presente é $Y=\sum_{k=0}^{K_x}v^k$ e seu valor presente atuarial é $\ddot a_x=\mathrm{E}[Y]=\sum_{k=0}^\infty v^k\,{}_k p_x$. Sob sobrevivência anual constante $p$, isto é $\sum_{k=0}^\infty(pv)^k=1/(1-pv)$ para $0\le p<1$ e $i>-1$. Para $p=0,9$ e $i=0,05$, $pv=6/7$ e $\ddot a_x=7$. A anuidade antecipada inclui um pagamento na emissão, de modo que mesmo que a morte ocorra no primeiro ano o segurado já recebeu um pagamento.
 
-## Annuity-immediate from annuity-due
+## Anuidade postecipada a partir da antecipada
 
-A whole-life annuity-immediate pays one unit at times $1,2,3,\dots$ while the life survives. Its present value is $\sum_{k=1}^{K_x}v^k$, so its actuarial present value is $a_x=\ddot a_x-1$ because the only difference from the annuity-due is the certain payment at time zero. Under constant survival $a_x=pv/(1-pv)$. With $p=0.9$, $i=0.05$, $a_x=6$. Equivalently $a_x=v({}_1 p_x)(1+\ddot a_{x+1})$; at constant survival this becomes $vp(1/(1-pv))=pv/(1-pv)$.
+Uma anuidade vitalícia postecipada paga uma unidade nos instantes $1,2,3,\dots$ enquanto a vida sobreviver. Seu valor presente é $\sum_{k=1}^{K_x}v^k$, logo seu valor presente atuarial é $a_x=\ddot a_x-1$ porque a única diferença em relação à anuidade antecipada é o pagamento certo no instante zero. Sob sobrevivência constante, $a_x=pv/(1-pv)$. Com $p=0,9$, $i=0,05$, $a_x=6$. Equivalentemente, $a_x=v({}_1 p_x)(1+\ddot a_{x+1})$; sob sobrevivência constante isto se torna $vp(1/(1-pv))=pv/(1-pv)$.
 
-## Temporary life annuity-due
+## Anuidade vitalícia temporária antecipada
 
-A temporary life annuity-due of term $n$ pays one unit at times $0,1,\dots,n-1$ while the life survives, giving $\ddot a_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^k{}_k p_x$. Under constant survival this is $(1-(pv)^n)/(1-pv)$. For $p=0.9$, $i=0.05$, $n=10$, $(pv)^{10}=(6/7)^{10}=0.214058$ and $\ddot a_{x:\overline{10}|}=7(1-0.214058)=5.501592$. As $n\to\infty$ the temporary annuity approaches the whole-life annuity-due, and as $n=1$ it pays only the issue payment of one.
+Uma anuidade vitalícia temporária antecipada de prazo $n$ paga uma unidade nos instantes $0,1,\dots,n-1$ enquanto a vida sobreviver, dando $\ddot a_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^k{}_k p_x$. Sob sobrevivência constante, isto é $(1-(pv)^n)/(1-pv)$. Para $p=0,9$, $i=0,05$, $n=10$, $(pv)^{10}=(6/7)^{10}=0,214058$ e $\ddot a_{x:\overline{10}|}=7(1-0,214058)=5,501592$. Quando $n\to\infty$, a anuidade temporária se aproxima da anuidade vitalícia antecipada, e quando $n=1$ ela paga apenas o pagamento de emissão de uma unidade.
 
-## Definition and notation
+## Definição e notação
 
-For a life aged $x$ and annual effective interest rate $i>-1$ with $v=1/(1+i)$, the whole-life annuity-due actuarial present value is $\ddot a_x=\sum_{k=0}^\infty v^k{}_k p_x$, the whole-life annuity-immediate is $a_x=\sum_{k=1}^\infty v^k{}_k p_x$, and the $n$-year temporary annuity-due is $\ddot a_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^k{}_k p_x$. For $n\ge1$ the temporary sum is finite whenever $v$ and the survival probabilities are well defined, while infinite sums require convergence.
+Para uma vida com idade $x$ e taxa de juros efetiva anual $i>-1$ com $v=1/(1+i)$, o valor presente atuarial da anuidade vitalícia antecipada é $\ddot a_x=\sum_{k=0}^\infty v^k{}_k p_x$, o da anuidade vitalícia postecipada é $a_x=\sum_{k=1}^\infty v^k{}_k p_x$, e o da anuidade temporária antecipada de $n$ anos é $\ddot a_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^k{}_k p_x$. Para $n\ge1$, a soma temporária é finita sempre que $v$ e as probabilidades de sobrevivência estão bem definidas, enquanto as somas infinitas exigem convergência.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Payment amounts are level and equal to one unit, with payments only while the annuitant is alive at the payment date.
-- Annuity-due payments occur at times $0,1,\dots$ and annuity-immediate payments occur at times $1,2,\dots$ with no payment at issue.
-- The annual effective interest rate is constant and known, and survival probabilities are conditional on being alive at each payment date.
-- The closed form $1/(1-pv)$ requires constant annual survival $p$ with $0\le p<1$ and $i>-1$; at $p=1$ and $i=0$ the series diverges.
+- Os valores dos pagamentos são nivelados e iguais a uma unidade, com pagamentos apenas enquanto o anuente estiver vivo na data de pagamento.
+- Os pagamentos da anuidade antecipada ocorrem nos instantes $0,1,\dots$ e os da anuidade postecipada ocorrem nos instantes $1,2,\dots$ sem pagamento na emissão.
+- A taxa de juros efetiva anual é constante e conhecida, e as probabilidades de sobrevivência são condicionais a estar vivo em cada data de pagamento.
+- A forma fechada $1/(1-pv)$ exige sobrevivência anual constante $p$ com $0\le p<1$ e $i>-1$; em $p=1$ e $i=0$ a série diverge.
 
-## Derivation
+## Dedução
 
-For the annuity-due, condition on the number of survival payments: payment at time $k$ occurs with probability ${}_k p_x$ and has present value $v^k$, so linearity of expectation gives $\ddot a_x=\sum_{k\ge0}v^k{}_k p_x$. Under constant survival ${}_k p_x=p^k$, and the geometric series sums to $1/(1-pv)$. The annuity-immediate omits the time-zero payment, so $a_x=\sum_{k\ge1}v^k{}_k p_x=\ddot a_x-1=pv/(1-pv)$. The temporary annuity-due truncates the same sum at $n$ payments, giving the finite geometric sum $(1-(pv)^n)/(1-pv)$.
+Para a anuidade antecipada, condicione ao número de pagamentos por sobrevivência: o pagamento no instante $k$ ocorre com probabilidade ${}_k p_x$ e tem valor presente $v^k$, então a linearidade da esperança dá $\ddot a_x=\sum_{k\ge0}v^k{}_k p_x$. Sob sobrevivência constante, ${}_k p_x=p^k$, e a série geométrica soma $1/(1-pv)$. A anuidade postecipada omite o pagamento no instante zero, logo $a_x=\sum_{k\ge1}v^k{}_k p_x=\ddot a_x-1=pv/(1-pv)$. A anuidade temporária antecipada trunca a mesma soma em $n$ pagamentos, dando a soma geométrica finita $(1-(pv)^n)/(1-pv)$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $p=0.9$ and $i=0.05$, so $v=20/21=0.952381$ and $pv=6/7=0.857143$. The whole-life annuity-due is $\ddot a_x=1/(1-6/7)=7.0$, and the whole-life annuity-immediate is $a_x=7-1=6.0$. For a ten-year temporary annuity-due, $(6/7)^{10}=0.214058$, so $\ddot a_{x:\overline{10}|}=7(1-0.214058)=5.501592$. As a check, the difference between the ten-year and infinite annuity-due is $7-5.501592=1.498408=7(0.214058)$, the discounted value of payments after year ten.
+Seja $p=0,9$ e $i=0,05$, de modo que $v=20/21=0,952381$ e $pv=6/7=0,857143$. A anuidade vitalícia antecipada é $\ddot a_x=1/(1-6/7)=7,0$, e a anuidade vitalícia postecipada é $a_x=7-1=6,0$. Para uma anuidade temporária antecipada de dez anos, $(6/7)^{10}=0,214058$, logo $\ddot a_{x:\overline{10}|}=7(1-0,214058)=5,501592$. Como verificação, a diferença entre a anuidade antecipada de dez anos e a infinita é $7-5,501592=1,498408=7(0,214058)$, o valor descontado dos pagamentos após o décimo ano.
 
-## Counterexample
+## Contraexemplo
 
-The relation $a_x=\ddot a_x-1$ assumes both annuities have the same mortality and interest assumptions and differ only in the timing of the first payment. If an annuity-immediate has a longer guaranteed payment period or a different indexation, subtracting one is invalid. Another failure is using $1/(1-pv)$ when $p=1$ and $i=0$: then $v=1$ and $pv=1$, so the geometric series diverges and the actuarial present value is infinite. Even with $p<1$, if the interest rate is negative enough that $pv\ge1$ the sum can diverge or change sign, so the condition $pv<1$ must be checked.
+A relação $a_x=\ddot a_x-1$ pressupõe que ambas as anuidades têm as mesmas hipóteses de mortalidade e juros e diferem apenas no momento do primeiro pagamento. Se uma anuidade postecipada tiver um período de pagamento garantido mais longo ou uma indexação diferente, subtrair um é inválido. Outra falha é usar $1/(1-pv)$ quando $p=1$ e $i=0$: então $v=1$ e $pv=1$, de modo que a série geométrica diverge e o valor presente atuarial é infinito. Mesmo com $p<1$, se a taxa de juros for negativa o suficiente para que $pv\ge1$, a soma pode divergir ou mudar de sinal, então a condição $pv<1$ deve ser verificada.
 
-## Common mistake
+## Erro comum
 
-A common error is to write the annuity-immediate as $\ddot a_x-1$ but then discount it again by $v$, or to forget that $a_x$ is not simply $v\ddot a_x$. Under constant survival $v\ddot a_x=vp/(1-pv)=a_x$, so both happen to agree there, but for general mortality $v\ddot a_x=v\sum_{k\ge0}v^k{}_k p_x=\sum_{k\ge0}v^{k+1}{}_k p_x$, whereas $a_x=\sum_{k\ge1}v^k{}_k p_x$; the coefficients differ at time $k$ by survival from issue to $k$ versus paying at $k$ and including mortality between times. The correct relation for general mortality is $a_x=\ddot a_x-1$.
+Um erro comum é escrever a anuidade postecipada como $\ddot a_x-1$ mas depois descontá-la novamente por $v$, ou esquecer que $a_x$ não é simplesmente $v\ddot a_x$. Sob sobrevivência constante, $v\ddot a_x=vp/(1-pv)=a_x$, então ambas coincidem nesse caso, mas para mortalidade geral $v\ddot a_x=v\sum_{k\ge0}v^k{}_k p_x=\sum_{k\ge0}v^{k+1}{}_k p_x$, enquanto $a_x=\sum_{k\ge1}v^k{}_k p_x$; os coeficientes diferem no instante $k$ pela sobrevivência da emissão até $k$ versus pagar em $k$ e incluir a mortalidade entre os instantes. A relação correta para mortalidade geral é $a_x=\ddot a_x-1$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Whole-life insurance present value. It provides the foundation for Annuity-insurance identity and continuous annuities and Increasing and decreasing insurances and annuities.
+Esta aula se baseia em Valor presente do seguro de vida inteira. Ela fornece a base para Identidade anuidade-seguro e anuidades contínuas e Seguros e anuidades crescentes e decrescentes.

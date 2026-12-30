@@ -1,21 +1,21 @@
-# Additive bases
+# Bases aditivas
 
-An additive basis of order h represents every positive integer as a sum of h elements of the set. Waring's problem is the statement that powers form such a basis.
+Uma base aditiva de ordem h representa todo número inteiro positivo como uma soma de h elementos do conjunto. O problema de Waring é a afirmação de que as potências formam uma base desse tipo.
 
-## The order
+## A ordem
 
-The order of a basis is the smallest h for which every integer is a sum of h elements. Squares have order four by Lagrange's theorem.
+A ordem de uma base é o menor h para o qual todo inteiro é uma soma de h elementos. Os quadrados têm ordem quatro pelo teorema de Lagrange.
 
-## Counting elements
+## Contagem de elementos
 
-A basis of order h cannot be too sparse. Counting the possible sums of h elements bounds the size of the set below the h-th root of the target.
+Uma base de ordem h não pode ser esparsa demais. Contar as somas possíveis de h elementos limita o tamanho do conjunto por baixo da raiz h-ésima do alvo.
 
-## Examples
+## Exemplos
 
-Cubes have order nine, and the general power case is Waring's problem. The positive integers themselves form a basis of order one.
+Os cubos têm ordem nove, e o caso geral das potências é o problema de Waring. Os próprios números inteiros positivos formam uma base de ordem um.
 
-To check your understanding, define the order, count sums and name the cube order.
+Para verificar sua compreensão, defina a ordem, conte as somas e nomeie a ordem dos cubos.
 
-Additive bases are sets that cover all integers by repeated sums, and the order is the number of repetitions required.
+Bases aditivas são conjuntos que cobrem todos os inteiros por meio de somas repetidas, e a ordem é o número de repetições necessárias.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

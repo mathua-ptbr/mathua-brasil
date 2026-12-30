@@ -1,7 +1,7 @@
 [
   {
     "id": "ag.affine.variety",
-    "label": "Affine algebraic sets",
+    "label": "Conjuntos algébricos afins",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "ag.affine.zariski",
-    "label": "Zariski topology on affine space",
+    "label": "Topologia de Zariski no espaço afim",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "ag.affine.coordinate_ring",
-    "label": "Coordinate rings of affine varieties",
+    "label": "Anéis de coordenadas de variedades afins",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -56,7 +56,7 @@
   },
   {
     "id": "ag.affine.nullstellensatz",
-    "label": "Hilbert Nullstellensatz",
+    "label": "Nullstellensatz de Hilbert",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "ag.affine.irreducible",
-    "label": "Irreducible varieties and components",
+    "label": "Variedades irredutíveis e componentes",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -92,7 +92,7 @@
   },
   {
     "id": "ag.affine.morphisms",
-    "label": "Polynomial maps and morphisms",
+    "label": "Aplicações polinomiais e morfismos",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -111,7 +111,7 @@
   },
   {
     "id": "ag.affine.hypersurface",
-    "label": "Affine hypersurfaces",
+    "label": "Hipersuperfícies afins",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -128,7 +128,7 @@
   },
   {
     "id": "ag.affine.linear_variety",
-    "label": "Linear varieties and affine subspaces",
+    "label": "Variedades lineares e subespaços afins",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -145,7 +145,7 @@
   },
   {
     "id": "ag.affine.vanishing_ideal",
-    "label": "Vanishing ideals and ideal-variety correspondence",
+    "label": "Ideais de anulamento e correspondência ideal-variedade",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -162,7 +162,7 @@
   },
   {
     "id": "ag.affine.groebner_geometry",
-    "label": "Groebner bases and normal forms",
+    "label": "Bases de Groebner e formas normais",
     "domain": "algebraic_geometry",
     "subdomain": "ag.affine",
     "grading_type": "numeric",
@@ -181,7 +181,7 @@
   },
   {
     "id": "ag.projective.space",
-    "label": "Projective space",
+    "label": "Espaço projetivo",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -200,7 +200,7 @@
   },
   {
     "id": "ag.projective.charts",
-    "label": "Affine charts of projective space",
+    "label": "Cartas afins do espaço projetivo",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "ag.projective.projective_subspaces",
-    "label": "Projective subspaces and incidence",
+    "label": "Subespaços projetivos e incidência",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -234,7 +234,7 @@
   },
   {
     "id": "ag.projective.homogeneous_ideal",
-    "label": "Homogeneous ideals and graded coordinate rings",
+    "label": "Ideais homogêneos e anéis de coordenadas graduados",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -253,7 +253,7 @@
   },
   {
     "id": "ag.projective.projective_variety",
-    "label": "Projective varieties",
+    "label": "Variedades projetivas",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -270,7 +270,7 @@
   },
   {
     "id": "ag.projective.homogenization",
-    "label": "Homogenization and dehomogenization",
+    "label": "Homogeneização e desomogeneização",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -287,7 +287,7 @@
   },
   {
     "id": "ag.projective.bezout",
-    "label": "Bezout theorem",
+    "label": "Teorema de Bézout",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -304,7 +304,7 @@
   },
   {
     "id": "ag.projective.segre",
-    "label": "Segre embeddings",
+    "label": "Mergulhos de Segre",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -323,7 +323,7 @@
   },
   {
     "id": "ag.projective.veronese",
-    "label": "Veronese embeddings",
+    "label": "Mergulhos de Veronese",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -342,7 +342,7 @@
   },
   {
     "id": "ag.projective.quadrics",
-    "label": "Conics and quadrics",
+    "label": "Cônicas e quádricas",
     "domain": "algebraic_geometry",
     "subdomain": "ag.projective",
     "grading_type": "numeric",
@@ -361,7 +361,7 @@
   },
   {
     "id": "ag.local_geometry.function_field",
-    "label": "Function fields of varieties",
+    "label": "Corpos de funções de variedades",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -380,7 +380,7 @@
   },
   {
     "id": "ag.local_geometry.rational_map",
-    "label": "Rational maps and birational equivalence",
+    "label": "Aplicações racionais e equivalência birracional",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -397,7 +397,7 @@
   },
   {
     "id": "ag.local_geometry.blowup",
-    "label": "Blowing up and exceptional divisors",
+    "label": "Explosão e divisores excepcionais",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -416,7 +416,7 @@
   },
   {
     "id": "ag.local_geometry.dimension",
-    "label": "Dimension of varieties",
+    "label": "Dimensão de variedades",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -433,7 +433,7 @@
   },
   {
     "id": "ag.local_geometry.tangent_space",
-    "label": "Zariski tangent space",
+    "label": "Espaço tangente de Zariski",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -452,7 +452,7 @@
   },
   {
     "id": "ag.local_geometry.smooth",
-    "label": "Smooth and singular points",
+    "label": "Pontos lisos e singulares",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -469,7 +469,7 @@
   },
   {
     "id": "ag.local_geometry.local_ring",
-    "label": "Local rings of varieties",
+    "label": "Anéis locais de variedades",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -488,7 +488,7 @@
   },
   {
     "id": "ag.local_geometry.multiplicity",
-    "label": "Intersection multiplicity",
+    "label": "Multiplicidade de interseção",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -505,7 +505,7 @@
   },
   {
     "id": "ag.local_geometry.normalization",
-    "label": "Normalization of curves and varieties",
+    "label": "Normalização de curvas e variedades",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -524,7 +524,7 @@
   },
   {
     "id": "ag.local_geometry.singular_locus",
-    "label": "Singular locus and Jacobian ideal",
+    "label": "Lugar singular e ideal jacobiano",
     "domain": "algebraic_geometry",
     "subdomain": "ag.local_geometry",
     "grading_type": "numeric",
@@ -543,7 +543,7 @@
   },
   {
     "id": "ag.curves.curve",
-    "label": "Algebraic curves",
+    "label": "Curvas algébricas",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -562,7 +562,7 @@
   },
   {
     "id": "ag.curves.valuations",
-    "label": "Valuations and local rings on curves",
+    "label": "Valorações e anéis locais em curvas",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -581,7 +581,7 @@
   },
   {
     "id": "ag.curves.weil_divisor",
-    "label": "Weil divisors",
+    "label": "Divisores de Weil",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -598,7 +598,7 @@
   },
   {
     "id": "ag.curves.cartier_divisor",
-    "label": "Cartier divisors and line bundles",
+    "label": "Divisores de Cartier e fibrados de retas",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -617,7 +617,7 @@
   },
   {
     "id": "ag.curves.linear_equivalence",
-    "label": "Linear equivalence and divisor class groups",
+    "label": "Equivalência linear e grupos de classes de divisores",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -634,7 +634,7 @@
   },
   {
     "id": "ag.curves.genus",
-    "label": "Genus of a curve",
+    "label": "Gênero de uma curva",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -653,7 +653,7 @@
   },
   {
     "id": "ag.curves.riemann_roch",
-    "label": "Riemann-Roch theorem",
+    "label": "Teorema de Riemann-Roch",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -672,7 +672,7 @@
   },
   {
     "id": "ag.curves.elliptic",
-    "label": "Elliptic curves as group varieties",
+    "label": "Curvas elípticas como variedades de grupo",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -691,7 +691,7 @@
   },
   {
     "id": "ag.curves.differentials",
-    "label": "Canonical divisors and differentials",
+    "label": "Divisores canônicos e diferenciais",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -708,7 +708,7 @@
   },
   {
     "id": "ag.curves.singular_curve",
-    "label": "Singular curves and geometric genus",
+    "label": "Curvas singulares e gênero geométrico",
     "domain": "algebraic_geometry",
     "subdomain": "ag.curves",
     "grading_type": "numeric",
@@ -727,7 +727,7 @@
   },
   {
     "id": "ag.sheaves_schemes.presheaf",
-    "label": "Presheaves on topological spaces",
+    "label": "Pré-feixes em espaços topológicos",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -746,7 +746,7 @@
   },
   {
     "id": "ag.sheaves_schemes.sheaf",
-    "label": "Sheaves and gluing",
+    "label": "Feixes e colagem",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -763,7 +763,7 @@
   },
   {
     "id": "ag.sheaves_schemes.stalks",
-    "label": "Stalks and germs",
+    "label": "Talos e germes",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -780,7 +780,7 @@
   },
   {
     "id": "ag.sheaves_schemes.sheafification",
-    "label": "Sheafification",
+    "label": "Feixificação",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -797,7 +797,7 @@
   },
   {
     "id": "ag.sheaves_schemes.ringed_space",
-    "label": "Ringed spaces",
+    "label": "Espaços anelados",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -816,7 +816,7 @@
   },
   {
     "id": "ag.sheaves_schemes.spec",
-    "label": "Spectrum of a ring",
+    "label": "Espectro de um anel",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -835,7 +835,7 @@
   },
   {
     "id": "ag.sheaves_schemes.scheme",
-    "label": "Schemes and affine schemes",
+    "label": "Esquemas e esquemas afins",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -854,7 +854,7 @@
   },
   {
     "id": "ag.sheaves_schemes.fiber_product",
-    "label": "Fiber products of schemes",
+    "label": "Produtos fibrados de esquemas",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -873,7 +873,7 @@
   },
   {
     "id": "ag.sheaves_schemes.coherent_sheaves",
-    "label": "Coherent sheaves",
+    "label": "Feixes coerentes",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",
@@ -892,7 +892,7 @@
   },
   {
     "id": "ag.sheaves_schemes.sheaf_cohomology",
-    "label": "Sheaf cohomology",
+    "label": "Cohomologia de feixes",
     "domain": "algebraic_geometry",
     "subdomain": "ag.sheaves_schemes",
     "grading_type": "numeric",

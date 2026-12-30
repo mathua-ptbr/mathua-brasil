@@ -1,26 +1,26 @@
 [
   {
-    "label": "Continuity at a Point",
-    "section": "Continuity at a Point",
+    "label": "Continuidade em um Ponto",
+    "section": "Continuidade em um Ponto",
     "subgoals": [
-      "Explain continuity at a point",
-      "Apply continuity at a point in a worked problem"
+      "Explicar continuidade em um ponto",
+      "Aplicar continuidade em um ponto em um problema resolvido"
     ]
   },
   {
-    "label": "Paths and Limits",
-    "section": "Paths and Limits",
+    "label": "Caminhos e Limites",
+    "section": "Caminhos e Limites",
     "subgoals": [
-      "Explain paths and limits",
-      "Apply paths and limits in a worked problem"
+      "Explicar caminhos e limites",
+      "Aplicar caminhos e limites em um problema resolvido"
     ]
   },
   {
-    "label": "Continuous Functions",
-    "section": "Continuous Functions",
+    "label": "Funções Contínuas",
+    "section": "Funções Contínuas",
     "subgoals": [
-      "Explain continuous functions",
-      "Apply continuous functions in a worked problem"
+      "Explicar funções contínuas",
+      "Aplicar funções contínuas em um problema resolvido"
     ]
   }
 ]

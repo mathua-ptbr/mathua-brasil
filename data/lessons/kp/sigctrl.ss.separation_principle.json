@@ -1,29 +1,29 @@
 [
   {
-    "label": "Combined spectrum is a union",
-    "section": "Combined spectrum is a union",
+    "label": "O espectro combinado é uma união",
+    "section": "O espectro combinado é uma união",
     "subgoals": [
-      "Write the block upper triangular form in coordinates x and e",
-      "Compute combined eigenvalue sum from controller and observer poles",
-      "Explain why characteristic polynomial factors into controller and observer parts"
+      "Escrever a forma triangular superior em blocos nas coordenadas x e e",
+      "Calcular a soma combinada dos autovalores a partir dos polos do controlador e do observador",
+      "Explicar por que o polinômio característico se fatora nas partes do controlador e do observador"
     ]
   },
   {
-    "label": "Minimum decay margin",
-    "section": "Minimum decay margin",
+    "label": "Margem mínima de decaimento",
+    "section": "Margem mínima de decaimento",
     "subgoals": [
-      "Take minimum decay rate among controller and observer poles",
-      "Explain why observer poles are often placed faster than controller poles",
-      "Relate decay margin to asymptotic settling rate"
+      "Tomar a taxa mínima de decaimento entre os polos do controlador e do observador",
+      "Explicar por que os polos do observador costumam ser posicionados mais rápidos que os polos do controlador",
+      "Relacionar a margem de decaimento à taxa de acomodação assintótica"
     ]
   },
   {
-    "label": "Characteristic polynomial constant term",
-    "section": "Characteristic polynomial constant term",
+    "label": "Termo constante do polinômio característico",
+    "section": "Termo constante do polinômio característico",
     "subgoals": [
-      "Expand (s+p1)(s+p2)(s+q1)(s+q2) for combined closed loop",
-      "Compute constant term as product of pole magnitudes",
-      "Recognize a zero constant term as a pole at the origin"
+      "Expandir (s+p1)(s+p2)(s+q1)(s+q2) para a malha fechada combinada",
+      "Calcular o termo constante como o produto dos módulos dos polos",
+      "Reconhecer um termo constante nulo como um polo na origem"
     ]
   }
 ]

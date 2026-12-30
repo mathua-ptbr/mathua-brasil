@@ -1,29 +1,29 @@
 [
   {
-    "label": "A linear term plus a power",
-    "section": "A linear term plus a power",
+    "label": "Um termo linear mais uma potência",
+    "section": "Um termo linear mais uma potência",
     "subgoals": [
-      "Rewrite as y' + P y = Q y^n",
-      "Rule out n = 0 and n = 1",
-      "Divide by y^n"
+      "Reescrever como y' + P y = Q y^n",
+      "Excluir n = 0 e n = 1",
+      "Dividir por y^n"
     ]
   },
   {
-    "label": "Worked: y' + y = y^2",
-    "section": "Worked: y' + y = y^2",
+    "label": "Resolvido: y' + y = y^2",
+    "section": "Resolvido: y' + y = y^2",
     "subgoals": [
-      "Set v = 1/y",
-      "Compute v' - v = -1",
-      "Solve and substitute back"
+      "Definir v = 1/y",
+      "Calcular v' - v = -1",
+      "Resolver e substituir de volta"
     ]
   },
   {
-    "label": "Choosing the substitution",
-    "section": "Choosing the substitution",
+    "label": "Escolhendo a substituição",
+    "section": "Escolhendo a substituição",
     "subgoals": [
-      "Use v = y^(1-n)",
-      "Check the transformed equation is linear",
-      "Watch for division by zero"
+      "Usar v = y^(1-n)",
+      "Verificar que a equação transformada é linear",
+      "Atenção à divisão por zero"
     ]
   }
 ]

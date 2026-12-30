@@ -1,32 +1,32 @@
-# Segre embeddings
+# Mergulhos de Segre
 
-The Segre embedding places a product of two projective spaces inside a single projective space by multiplying homogeneous coordinates. It converts a product variety into a projective variety whose coordinate ring is the tensor product of the two graded coordinate rings. The image is cut out by quadratic binomial equations expressing that a matrix of products has rank one, so the Segre map provides both a geometric and a coordinate-algebra description of products.
+O mergulho de Segre coloca um produto de dois espaços projetivos dentro de um único espaço projetivo multiplicando coordenadas homogêneas. Ele converte uma variedade produto em uma variedade projetiva cujo anel de coordenadas é o produto tensorial dos dois anéis de coordenadas graduados. A imagem é recortada por equações binomiais quadráticas que expressam que uma matriz de produtos tem posto um, de modo que a aplicação de Segre fornece tanto uma descrição geométrica quanto uma descrição em álgebra de coordenadas dos produtos.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be a field and consider $\mathbb{P}^m_k\times\mathbb{P}^n_k$. Give the product the topology and structure inherited from the two projective factors. Define the Segre map on representatives by
+Seja $k$ um corpo e considere $\mathbb{P}^m_k\times\mathbb{P}^n_k$. Dê ao produto a topologia e a estrutura herdadas dos dois fatores projetivos. Defina a aplicação de Segre sobre representantes por
 $$\sigma:\mathbb{P}^m_k\times\mathbb{P}^n_k\longrightarrow \mathbb{P}^{(m+1)(n+1)-1}_k,\qquad ([x_0:\dots:x_m],[y_0:\dots:y_n])\longmapsto [x_i y_j]_{0\le i\le m,\,0\le j\le n}.$$
 
-**Definition.** Multiplying all $x_i$ by $\lambda\in k^\times$ or all $y_j$ by $\mu\in k^\times$ multiplies every product $x_i y_j$ by $\lambda\mu$, so the projective class is unchanged. The target coordinates are indexed by the $(m+1)(n+1)$ products $z_{ij}=x_i y_j$. The image is the Segre variety $\Sigma_{m,n}$.
+**Definição.** Multiplicar todos os $x_i$ por $\lambda\in k^\times$ ou todos os $y_j$ por $\mu\in k^\times$ multiplica cada produto $x_i y_j$ por $\lambda\mu$, de modo que a classe projetiva não se altera. As coordenadas do contradomínio são indexadas pelos $(m+1)(n+1)$ produtos $z_{ij}=x_i y_j$. A imagem é a variedade de Segre $\Sigma_{m,n}$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The Segre map $\sigma$ is a closed embedding of varieties. Its image is the set of projective points whose matrix $(z_{ij})$ has rank at most one, equivalently it is cut out by all $2\times2$ minors $z_{ij}z_{kl}-z_{il}z_{kj}=0$. The dimension of $\Sigma_{m,n}$ is $m+n$, and its degree with respect to the Segre line bundle is the binomial coefficient $\binom{m+n}{m}$.
+**Teorema.** A aplicação de Segre $\sigma$ é um mergulho fechado de variedades. Sua imagem é o conjunto dos pontos projetivos cuja matriz $(z_{ij})$ tem posto no máximo um, equivalentemente é recortada por todos os menores $2\times2$ $z_{ij}z_{kl}-z_{il}z_{kj}=0$. A dimensão de $\Sigma_{m,n}$ é $m+n$, e seu grau em relação ao fibrado de retas de Segre é o coeficiente binomial $\binom{m+n}{m}$.
 
-**Proof sketch.** Injectivity follows because a nonzero rank-one matrix $z_{ij}=x_iy_j$ determines the projective vector $x$ up to scale from any nonzero row or column and then determines $y$. Conversely if a nonzero matrix $Z=(z_{ij})$ has rank one, choose an entry $z_{i_0j_0}\neq0$. Define $x_i=z_{ij_0}$ and $y_j=z_{i_0j}/z_{i_0j_0}$; the vanishing of all $2\times2$ minors gives $z_{ij}z_{i_0j_0}=z_{ij_0}z_{i_0j}$, hence $z_{ij}=x_i y_j$ and the matrix is recovered. The minors vanish identically on products and represent the inverse morphism on the open chart where a chosen product does not vanish. The dimension is additive because the Segre map is an embedding of the product, whose dimension is $m+n$. This derivation identifies the image with rank-one matrices and shows why the equations are quadrics.
+**Esboço da demonstração.** A injetividade decorre do fato de que uma matriz não nula de posto um $z_{ij}=x_iy_j$ determina o vetor projetivo $x$ a menos de escala a partir de qualquer linha ou coluna não nula e, em seguida, determina $y$. Reciprocamente, se uma matriz não nula $Z=(z_{ij})$ tem posto um, escolha uma entrada $z_{i_0j_0}\neq0$. Defina $x_i=z_{ij_0}$ e $y_j=z_{i_0j}/z_{i_0j_0}$; o anulamento de todos os menores $2\times2$ fornece $z_{ij}z_{i_0j_0}=z_{ij_0}z_{i_0j}$, logo $z_{ij}=x_i y_j$ e a matriz é recuperada. Os menores se anulam identicamente sobre os produtos e representam o morfismo inverso na carta aberta em que um produto escolhido não se anula. A dimensão é aditiva porque a aplicação de Segre é um mergulho do produto, cuja dimensão é $m+n$. Essa dedução identifica a imagem com as matrizes de posto um e mostra por que as equações são quádricas.
 
-The closedness follows because the minors define a projective closed set and the chartwise inversion gives a regular inverse map, so the product is isomorphic to its image.
+A condição de fechamento decorre do fato de que os menores definem um conjunto projetivo fechado e a inversão carta a carta fornece uma aplicação inversa regular, de modo que o produto é isomorfo à sua imagem.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** For $m=n=1$ the Segre map sends $([x_0:x_1],[y_0:y_1])$ to $[x_0y_0:x_0y_1:x_1y_0:x_1y_1]\in\mathbb{P}^3_k$. Its image satisfies the single $2\times2$ minor equation
+**Exemplo resolvido.** Para $m=n=1$ a aplicação de Segre envia $([x_0:x_1],[y_0:y_1])$ em $[x_0y_0:x_0y_1:x_1y_0:x_1y_1]\in\mathbb{P}^3_k$. Sua imagem satisfaz a única equação de menor $2\times2$
 $$z_{00}z_{11}-z_{01}z_{10}=0,$$
-a smooth quadric surface in $\mathbb{P}^3_k$. Over $\mathbb{F}_2$ the product $\mathbb{P}^1(\mathbb{F}_2)\times\mathbb{P}^1(\mathbb{F}_2)$ has $3\cdot3=9$ points, and the quadric has 9 points, matching the embedding.
+uma superfície quádrica lisa em $\mathbb{P}^3_k$. Sobre $\mathbb{F}_2$ o produto $\mathbb{P}^1(\mathbb{F}_2)\times\mathbb{P}^1(\mathbb{F}_2)$ tem $3\cdot3=9$ pontos, e a quádrica tem 9 pontos, coincidindo com o mergulho.
 
-**Counterexample.** The Segre image is not all of the target projective space. The point $[1:0:0:1]$ lies outside the quadric because the $2\times2$ determinant is $1\cdot1-0=1\neq0$. Its matrix has rank two and cannot be written as a product of two coordinate vectors. Hence the Segre embedding is a proper closed subvariety of the target rather than a surjection.
+**Contraexemplo.** A imagem de Segre não é todo o espaço projetivo do contradomínio. O ponto $[1:0:0:1]$ está fora da quádrica porque o determinante $2\times2$ é $1\cdot1-0=1\neq0$. Sua matriz tem posto dois e não pode ser escrita como produto de dois vetores de coordenadas. Portanto, o mergulho de Segre é uma subvariedade fechada própria do contradomínio, e não uma sobrejeção.
 
-**Common mistake.** A student may think the target of the Segre embedding has dimension $(m+1)(n+1)-1$ and conclude that the product has that same dimension. The ambient projective space has that dimension, while the image has dimension $m+n$. For $\mathbb{P}^1\times\mathbb{P}^1$ the target is $\mathbb{P}^3$ dimension three, but the Segre quadric has dimension two.
+**Erro comum.** Um estudante pode pensar que o contradomínio do mergulho de Segre tem dimensão $(m+1)(n+1)-1$ e concluir que o produto tem essa mesma dimensão. O espaço projetivo ambiente tem essa dimensão, enquanto a imagem tem dimensão $m+n$. Para $\mathbb{P}^1\times\mathbb{P}^1$ o contradomínio é $\mathbb{P}^3$, de dimensão três, mas a quádrica de Segre tem dimensão dois.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on projective space, homogeneous coordinate rings and products of varieties. It prepares tensor products of graded rings, multigraded geometry and the Veronese and quadric constructions.
+Esta aula se apoia em espaço projetivo, anéis de coordenadas homogêneas e produtos de variedades. Ela prepara para produtos tensoriais de anéis graduados, geometria multigraduada e as construções de Veronese e de quádricas.

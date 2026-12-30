@@ -1,41 +1,41 @@
-# Equivalence of categories
+# Equivalência de categorias
 
-An equivalence of categories identifies two categories that have the same objects and morphisms up to coherent isomorphism. Unlike an isomorphism of categories, it does not require strict inverse functors, only quasi-inverses with natural isomorphisms. This lesson defines equivalences, relates them to fully faithful essentially surjective functors, counts equivalences of discrete categories and groupoids and studies quasi-inverse pairs.
+Uma equivalência de categorias identifica duas categorias que têm os mesmos objetos e morfismos a menos de isomorfismo coerente. Diferentemente de um isomorfismo de categorias, ela não exige funtores inversos estritos, apenas quasi-inversos com isomorfismos naturais. Esta aula define equivalências, relaciona-as a funtores plenamente fiéis e essencialmente sobrejetores, conta equivalências de categorias discretas e grupoides e estuda pares de quasi-inversos.
 
-## Definition and notation
+## Definição e notação
 
-An **equivalence of categories** is a functor $F:\mathcal{C}\to\mathcal{D}$ for which there exists a functor $G:\mathcal{D}\to\mathcal{C}$ and natural isomorphisms $\eta:1_{\mathcal{C}}\Rightarrow G\circ F$ and $\varepsilon:F\circ G\Rightarrow 1_{\mathcal{D}}$. The functor $G$ is a **quasi-inverse** of $F$. An equivalence is stricter than an isomorphism of categories because $GF$ and $FG$ need only be naturally isomorphic to identities, not equal.
+Uma **equivalência de categorias** é um funtor $F:\mathcal{C}\to\mathcal{D}$ para o qual existe um funtor $G:\mathcal{D}\to\mathcal{C}$ e isomorfismos naturais $\eta:1_{\mathcal{C}}\Rightarrow G\circ F$ e $\varepsilon:F\circ G\Rightarrow 1_{\mathcal{D}}$. O funtor $G$ é um **quasi-inverso** de $F$. Uma equivalência é mais estrita do que um isomorfismo de categorias porque $GF$ e $FG$ precisam apenas ser naturalmente isomorfos às identidades, não iguais.
 
-## Equivalence of categories as fully faithful essentially surjective
+## Equivalência de categorias como plenamente fiel e essencialmente sobrejetora
 
-A functor is an equivalence if and only if it is fully faithful and essentially surjective. For discrete categories, a functor is fully faithful exactly when it is injective on objects and essentially surjective exactly when it is surjective on objects. Hence an equivalence between discrete categories is exactly a bijection on objects, so it exists only when the numbers of objects agree and then there are $n!$ equivalences.
+Um funtor é uma equivalência se e somente se é plenamente fiel e essencialmente sobrejetor. Para categorias discretas, um funtor é plenamente fiel exatamente quando é injetor sobre os objetos e essencialmente sobrejetor exatamente quando é sobrejetor sobre os objetos. Portanto, uma equivalência entre categorias discretas é exatamente uma bijeção sobre os objetos, de modo que ela existe apenas quando os números de objetos coincidem e, nesse caso, há $n!$ equivalências.
 
-## Quasi-inverses and unit counit
+## Quasi-inversos e unidade counidade
 
-Given an equivalence $F$ between discrete categories on $n$ objects and $n$ objects, a quasi-inverse $G$ must be a functor whose composite with $F$ is naturally isomorphic to the identity. Since the categories are discrete, natural isomorphisms are identities, so $G\circ F=1$ and $F\circ G=1$ strictly. Thus $G$ is the inverse bijection of $F$. Each of the $n!$ bijections yields exactly one ordered pair $(F,G)$, so there are $n!$ quasi-inverse pairs.
+Dada uma equivalência $F$ entre categorias discretas sobre $n$ objetos e $n$ objetos, um quasi-inverso $G$ deve ser um funtor cujo composto com $F$ é naturalmente isomorfo à identidade. Como as categorias são discretas, os isomorfismos naturais são identidades, logo $G\circ F=1$ e $F\circ G=1$ estritamente. Assim, $G$ é a bijeção inversa de $F$. Cada uma das $n!$ bijeções produz exatamente um par ordenado $(F,G)$, de modo que há $n!$ pares de quasi-inversos.
 
-## Equivalences of groupoids and skeletons
+## Equivalências de grupoides e esqueletos
 
-A skeleton of a groupoid has one object per connected component and automorphism group equal to the automorphism group of any object in that component. If a groupoid has $c$ connected components and each component has a one-object skeleton with $k$ automorphisms, the skeleton has $c$ objects and no morphisms between distinct objects, so it has $ck$ morphisms in total. The original groupoid is equivalent to this skeleton.
+Um esqueleto de um grupoide tem um objeto por componente conexa e grupo de automorfismos igual ao grupo de automorfismos de qualquer objeto naquela componente. Se um grupoide tem $c$ componentes conexas e cada componente tem um esqueleto de um único objeto com $k$ automorfismos, o esqueleto tem $c$ objetos e nenhum morfismo entre objetos distintos, logo tem $ck$ morfismos no total. O grupoide original é equivalente a esse esqueleto.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Equivalence of categories is an equivalence relation on small categories and a functor is an equivalence exactly when it is fully faithful and essentially surjective.
+**Proposição.** A equivalência de categorias é uma relação de equivalência sobre categorias pequenas e um funtor é uma equivalência exatamente quando é plenamente fiel e essencialmente sobrejetor.
 
-- Proof. Reflexivity is witnessed by the identity functor and the identity natural transformations. Symmetry follows by reversing the roles of $F$ and its quasi-inverse $G$ and transitivity follows by composing quasi-inverses in reverse order and composing the natural isomorphisms. For the characterization, an equivalence gives bijections on hom-sets via conjugation with the natural isomorphisms, proving full faithfulness and essential surjectivity follows because every object is isomorphic to its image under $F\circ G$. The converse constructs a quasi-inverse by choosing for each target object an isomorphic image and using full faithfulness to define it on morphisms.
+- Prova. A reflexividade é testemunhada pelo funtor identidade e pelas transformações naturais identidade. A simetria segue invertendo os papéis de $F$ e de seu quasi-inverso $G$, e a transitividade segue compondo quasi-inversos em ordem inversa e compondo os isomorfismos naturais. Para a caracterização, uma equivalência fornece bijeções sobre os conjuntos de hom-morfismos por meio da conjugação com os isomorfismos naturais, provando a plenitude e a fidelidade, e a sobrejetividade essencial segue porque todo objeto é isomorfo à sua imagem sob $F\circ G$. A recíproca constrói um quasi-inverso escolhendo para cada objeto do contradomínio uma imagem isomorfa e usando a plenitude e a fidelidade para defini-lo sobre os morfismos.
 
-## Worked example
+## Exemplo resolvido
 
-For discrete categories on 3 objects, there are $3!=6$ equivalences from the category to itself and 6 quasi-inverse pairs. Between discrete categories on 3 and 4 objects there are 0 equivalences. A groupoid with 3 connected components and 2 automorphisms per object in each component has a skeleton with 3 objects and $3\cdot2=6$ morphisms.
+Para categorias discretas sobre 3 objetos, há $3!=6$ equivalências da categoria nela mesma e 6 pares de quasi-inversos. Entre categorias discretas sobre 3 e 4 objetos há 0 equivalências. Um grupoide com 3 componentes conexas e 2 automorfismos por objeto em cada componente tem um esqueleto com 3 objetos e $3\cdot2=6$ morfismos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A functor between discrete categories that is merely surjective on objects need not be an equivalence: a map from a 4-element set onto a 2-element set is not injective, so it is not fully faithful. Conversely a functor that is injective on objects but misses one object is not essentially surjective. Both conditions are needed.
+Um funtor entre categorias discretas que é apenas sobrejetor sobre os objetos não precisa ser uma equivalência: uma aplicação de um conjunto de 4 elementos sobre um conjunto de 2 elementos não é injetora, logo não é plenamente fiel. Reciprocamente, um funtor que é injetor sobre os objetos mas deixa de fora um objeto não é essencialmente sobrejetor. Ambas as condições são necessárias.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to assume that an equivalence of categories requires an isomorphism of categories with strict inverse functors. Many natural equivalences are not strict isomorphisms. For example, the category of finite-dimensional vector spaces over a field is equivalent to its opposite via the dual-space functor, witnessed by the natural isomorphisms $X\cong X^{**}$ and $V\cong V^{**}$; these are not identity functors, yet they give an equivalence of categories.
+Um erro comum é supor que uma equivalência de categorias exige um isomorfismo de categorias com funtores inversos estritos. Muitas equivalências naturais não são isomorfismos estritos. Por exemplo, a categoria dos espaços vetoriais de dimensão finita sobre um corpo é equivalente à sua oposta por meio do funtor espaço dual, testemunhada pelos isomorfismos naturais $X\cong X^{**}$ e $V\cong V^{**}$; esses não são funtores identidade, mas ainda assim fornecem uma equivalência de categorias.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on fully faithful and essentially surjective functors. It leads to skeletons, adjoint equivalences and the categorical view of classifying objects up to equivalence.
+Esta aula se apoia em funtores plenamente fiéis e essencialmente sobrejetores. Ela conduz a esqueletos, equivalências adjuntas e à visão categórica de classificar objetos a menos de equivalência.

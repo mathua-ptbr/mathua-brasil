@@ -1,29 +1,29 @@
 [
   {
-    "label": "One-parameter unitary groups and their generators",
-    "section": "One-parameter unitary groups and their generators",
+    "label": "Grupos unitários de um parâmetro e seus geradores",
+    "section": "Grupos unitários de um parâmetro e seus geradores",
     "subgoals": [
-      "Define a strongly continuous one-parameter unitary group",
-      "State Stone's theorem with the generator convention U(t)=e^{itA}",
-      "Verify the domain of the infinitesimal generator"
+      "Definir um grupo unitário de um parâmetro fortemente contínuo",
+      "Enunciar o teorema de Stone com a convenção de gerador U(t)=e^{itA}",
+      "Verificar o domínio do gerador infinitesimal"
     ]
   },
   {
-    "label": "Displacement bounds and spectral phases",
-    "section": "Displacement bounds and spectral phases",
+    "label": "Cotas de deslocamento e fases espectrais",
+    "section": "Limites de deslocamento e fases espectrais",
     "subgoals": [
-      "Prove the displacement bound ||U(t)x-x|| <= |t| ||Ax||",
-      "Derive spectral phase images under U(t)",
-      "Add eigenvalues of commuting generators on a common eigenvector"
+      "Provar a cota de deslocamento ||U(t)x-x|| <= |t| ||Ax||",
+      "Deduzir as imagens das fases espectrais sob U(t)",
+      "Somar autovalores de geradores que comutam em um autovetor comum"
     ]
   },
   {
-    "label": "Generator norms and spectral representation",
-    "section": "Generator norms and spectral representation",
+    "label": "Normas de geradores e representação espectral",
+    "section": "Normas do gerador e representação espectral",
     "subgoals": [
-      "Compute the norm of a bounded generator from its spectrum",
-      "Explain how an unbounded generator can generate bounded unitaries",
-      "Identify the generator of the translation group"
+      "Calcular a norma de um gerador limitado a partir de seu espectro",
+      "Explicar como um gerador ilimitado pode gerar unitários limitados",
+      "Identificar o gerador do grupo de translações"
     ]
   }
 ]

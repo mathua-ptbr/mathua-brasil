@@ -1,15 +1,15 @@
-# Stability of an Algorithm
+# Estabilidade de um Algoritmo
 
-**Backward stability:** an algorithm is backward stable when the answer it returns is the exact answer to a nearby problem whose data differ from the given data by a small relative amount.
+**Estabilidade reversa:** um algoritmo é reversamente estável quando a resposta que ele retorna é a resposta exata de um problema próximo, cujos dados diferem dos dados fornecidos por uma pequena quantidade relativa.
 
-## Pushing the error back into the data
+## Empurrando o erro de volta para os dados
 
-Instead of asking how far the computed answer is from the true one, backward stability asks which nearby problem the answer solves exactly. If that problem is within a tiny relative perturbation of the original, the algorithm did the best a finite-precision method can do. The distance between the answer and the truth is then governed by the condition number.
+Em vez de perguntar quão distante a resposta calculada está da verdadeira, a estabilidade reversa pergunta qual problema próximo a resposta resolve exatamente. Se esse problema estiver dentro de uma pequena perturbação relativa do original, o algoritmo fez o melhor que um método de precisão finita pode fazer. A distância entre a resposta e a verdade é então governada pelo número de condição.
 
-## Worked: an accumulation of roundoff
+## Resolvido: uma acumulação de arredondamento
 
-Summing numbers in a different order gives slightly different answers, but each computed partial sum is the exact sum of a slightly perturbed list of the same numbers. The algorithm is backward stable; the variation between orders reflects the condition of the summation, which is mild when the terms have one sign and worse when they cancel.
+Somar números em uma ordem diferente dá respostas ligeiramente diferentes, mas cada soma parcial calculada é a soma exata de uma lista ligeiramente perturbada dos mesmos números. O algoritmo é reversamente estável; a variação entre as ordens reflete a condição da soma, que é amena quando os termos têm um único sinal e pior quando eles se cancelam.
 
-## Why it is the right standard
+## Por que é o padrão correto
 
-Backward stability separates the part of the error an algorithm controls from the part the problem imposes. A backward-stable method on a well-conditioned problem has a relative error near machine epsilon, which is the best possible. On an ill-conditioned problem even a backward-stable method is inaccurate, and the blame lies with the problem.
+A estabilidade reversa separa a parte do erro que um algoritmo controla da parte que o problema impõe. Um método reversamente estável aplicado a um problema bem condicionado tem erro relativo próximo do épsilon de máquina, que é o melhor possível. Em um problema mal condicionado, mesmo um método reversamente estável é impreciso, e a culpa recai sobre o problema.

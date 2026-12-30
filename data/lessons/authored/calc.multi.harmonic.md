@@ -1,17 +1,17 @@
-# Harmonic functions
+# Funções harmônicas
 
-A harmonic function has zero Laplacian. Harmonic functions satisfy the mean value property and the maximum principle and are the steady states of the heat equation.
+Uma função harmônica tem laplaciano nulo. As funções harmônicas satisfazem a propriedade do valor médio e o princípio do máximo e são os estados estacionários da equação do calor.
 
-## The Laplacian test
+## O teste do laplaciano
 
-The Laplacian is the sum of the pure second partial derivatives. For a quadratic with coefficients a, b and c, it is twice their sum. The function is harmonic exactly when that sum is zero.
+O laplaciano é a soma das derivadas parciais segundas puras. Para uma função quadrática com coeficientes a, b e c, ele é o dobro da soma deles. A função é harmônica exatamente quando essa soma é zero.
 
-## Choosing a coefficient
+## Escolhendo um coeficiente
 
-In two dimensions, a x squared plus b y squared is harmonic when b equals negative a. In three dimensions the third coefficient is the negative sum of the other two. The condition is linear in the coefficients.
+Em duas dimensões, a x ao quadrado mais b y ao quadrado é harmônica quando b é igual a menos a. Em três dimensões, o terceiro coeficiente é o oposto da soma dos outros dois. A condição é linear nos coeficientes.
 
-## Sums of harmonic functions
+## Somas de funções harmônicas
 
-The Laplacian is linear, so the sum of two harmonic functions is harmonic. A constant multiple of a harmonic function is harmonic. These two facts generate a large family of examples.
+O laplaciano é linear, então a soma de duas funções harmônicas é harmônica. Um múltiplo constante de uma função harmônica é harmônico. Esses dois fatos geram uma grande família de exemplos.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

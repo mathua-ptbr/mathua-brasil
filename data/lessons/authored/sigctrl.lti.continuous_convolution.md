@@ -1,39 +1,39 @@
-# Continuous-time convolution integrals
+# Integrais de convolução em tempo contínuo
 
-Continuous-time convolution integrates an input against a reversed and shifted system impulse response. It is the continuous counterpart of the discrete convolution sum and the basis for LTI frequency-domain analysis. Piecewise support checks matter because the integration limits move with the output time.
+A convolução em tempo contínuo integra uma entrada contra uma resposta ao impulso do sistema invertida e deslocada. É a contraparte contínua da soma de convolução discreta e a base para a análise de sistemas LIT no domínio da frequência. As verificações de suporte por partes são importantes porque os limites de integração se deslocam com o tempo de saída.
 
-## Definition
+## Definição
 
-For continuous-time signals $x$ and $h$, the convolution integral is $y(t)=(x*h)(t)=\int_{-\infty}^{\infty}x(\tau)h(t-\tau)\,d\tau$, defined when the integral converges absolutely for the $t$ of interest. If both signals are causal, the lower limit becomes zero and the upper limit is $t$. For absolutely integrable signals the operation is commutative and associative. A causal system has impulse response supported on $t\ge0$.
+Para sinais em tempo contínuo $x$ e $h$, a integral de convolução é $y(t)=(x*h)(t)=\int_{-\infty}^{\infty}x(\tau)h(t-\tau)\,d\tau$, definida quando a integral converge absolutamente para o $t$ de interesse. Se ambos os sinais são causais, o limite inferior se torna zero e o limite superior é $t$. Para sinais absolutamente integráveis, a operação é comutativa e associativa. Um sistema causal tem resposta ao impulso com suporte em $t\ge0$.
 
-## Convolution of rectangular pulses
+## Convolução de pulsos retangulares
 
-Let $x(t)=A$ on $[0,L]$ and $h(t)=B$ on $[0,K]$, both zero outside. For a fixed output time $t$, the integrand is nonzero when $0\le\tau\le L$ and $0\le t-\tau\le K$. The overlap interval is $[\max(0,t-K),\min(L,t)]$ and its length multiplies $AB$. The result rises linearly, reaches a plateau of height $AB\min(L,K)$ and then falls linearly back to zero.
+Seja $x(t)=A$ em $[0,L]$ e $h(t)=B$ em $[0,K]$, ambos nulos fora desses intervalos. Para um tempo de saída fixo $t$, o integrando é não nulo quando $0\le\tau\le L$ e $0\le t-\tau\le K$. O intervalo de sobreposição é $[\max(0,t-K),\min(L,t)]$ e seu comprimento multiplica $AB$. O resultado cresce linearmente, atinge um patamar de altura $AB\min(L,K)$ e depois decresce linearmente de volta a zero.
 
-## Convolution with an exponential and a step
+## Convolução com uma exponencial e um degrau
 
-For $x(t)=Ae^{-at}u(t)$ with $a>0$ and $h(t)=Bu(t)$, causality limits the integral to $0\le\tau\le t$ for $t\ge0$. The result is $y(t)=AB\int_0^t e^{-a\tau}\,d\tau=AB(1-e^{-at})/a$ for $t\ge0$, and zero for $t<0$. As $t\to\infty$ this approaches the finite value $AB/a$.
+Para $x(t)=Ae^{-at}u(t)$ com $a>0$ e $h(t)=Bu(t)$, a causalidade limita a integral a $0\le\tau\le t$ para $t\ge0$. O resultado é $y(t)=AB\int_0^t e^{-a\tau}\,d\tau=AB(1-e^{-at})/a$ para $t\ge0$, e zero para $t<0$. Quando $t\to\infty$, isso se aproxima do valor finito $AB/a$.
 
-## Two exponential kernels and distinct rates
+## Dois núcleos exponenciais e taxas distintas
 
-For $x(t)=Ae^{-at}u(t)$ and $h(t)=Be^{-bt}u(t)$ with $a\neq b$, the causal integral evaluates to $y(t)=AB(e^{-at}-e^{-bt})/(b-a)$ for $t\ge0$. The denominator is the difference of the two decay rates. When $b\to a$, this expression takes the repeated-pole limit $ABte^{-at}$ rather than diverging.
+Para $x(t)=Ae^{-at}u(t)$ e $h(t)=Be^{-bt}u(t)$ com $a\neq b$, a integral causal resulta em $y(t)=AB(e^{-at}-e^{-bt})/(b-a)$ para $t\ge0$. O denominador é a diferença das duas taxas de decaimento. Quando $b\to a$, essa expressão assume o limite de polo repetido $ABte^{-at}$ em vez de divergir.
 
-## Derivation
+## Dedução
 
-Convolution replaces the input by a continuous sum of shifted impulses; the response to an impulse at $\tau$ is $h(t-\tau)$, weighted by $x(\tau)\,d\tau$. For two causal functions the integration range reduces to $[0,t]$. For distinct exponentials, factor out the slower exponential and integrate the remaining exponential over $[0,t]$, then combine the two resulting terms over the common denominator $b-a$. For rectangles, writing the support inequalities for $\tau$ directly gives the moving overlap length.
+A convolução substitui a entrada por uma soma contínua de impulsos deslocados; a resposta a um impulso em $\tau$ é $h(t-\tau)$, ponderada por $x(\tau)\,d\tau$. Para duas funções causais, o intervalo de integração se reduz a $[0,t]$. Para exponenciais distintas, coloque em evidência a exponencial mais lenta e integre a exponencial restante em $[0,t]$, depois combine os dois termos resultantes sobre o denominador comum $b-a$. Para retângulos, escrever diretamente as desigualdades de suporte para $\tau$ fornece o comprimento de sobreposição móvel.
 
-## Worked example
+## Exemplo resolvido
 
-Let $x(t)=2$ on $[0,4]$ and $h(t)=3$ on $[0,2]$. At $t=5$, the overlap requires $\tau\in[0,4]$ and $5-\tau\in[0,2]$, so $\tau\in[3,4]$. The length is one, hence $y(5)=2\times3\times1=6$. For $x(t)=4e^{-2t}u(t)$ and $h(t)=5u(t)$, at $t=3$ the integral is $20(1-e^{-6})/2=10(1-e^{-6})\approx9.98$. For $x(t)=6e^{-t}u(t)$ and $h(t)=4e^{-3t}u(t)$ at $t=2$, $y(2)=24(e^{-2}-e^{-6})/(3-1)=12(e^{-2}-e^{-6})\approx1.59$.
+Seja $x(t)=2$ em $[0,4]$ e $h(t)=3$ em $[0,2]$. Em $t=5$, a sobreposição exige $\tau\in[0,4]$ e $5-\tau\in[0,2]$, logo $\tau\in[3,4]$. O comprimento é um, portanto $y(5)=2\times3\times1=6$. Para $x(t)=4e^{-2t}u(t)$ e $h(t)=5u(t)$, em $t=3$ a integral é $20(1-e^{-6})/2=10(1-e^{-6})\approx9,98$. Para $x(t)=6e^{-t}u(t)$ e $h(t)=4e^{-3t}u(t)$ em $t=2$, $y(2)=24(e^{-2}-e^{-6})/(3-1)=12(e^{-2}-e^{-6})\approx1,59$.
 
-## Counterexample
+## Contraexemplo
 
-Applying the distinct-rate formula to equal rates $a=b$ would divide by $b-a=0$. For $x(t)=e^{-t}u(t)$ and $h(t)=e^{-t}u(t)$ the true convolution is $\int_0^t e^{-\tau}e^{-(t-\tau)}\,d\tau=te^{-t}$, which is finite for every $t\ge0$ and contains the polynomial factor $t$. The singular formula is invalid in this case.
+Aplicar a fórmula de taxas distintas a taxas iguais $a=b$ dividiria por $b-a=0$. Para $x(t)=e^{-t}u(t)$ e $h(t)=e^{-t}u(t)$, a convolução verdadeira é $\int_0^t e^{-\tau}e^{-(t-\tau)}\,d\tau=te^{-t}$, que é finita para todo $t\ge0$ e contém o fator polinomial $t$. A fórmula singular é inválida nesse caso.
 
-### Common mistake
+### Erro comum
 
-Learners often forget that the integration limits depend on $t$, or drop the causal support condition and integrate over all real $\tau$. For a causal convolution the upper limit is $t$, not infinity, and for $t<0$ the output is zero. Another error is reversing the sign in $t-\tau$ and integrating from $t$ to zero without correcting limits.
+Os estudantes frequentemente esquecem que os limites de integração dependem de $t$, ou abandonam a condição de suporte causal e integram sobre todo $\tau$ real. Para uma convolução causal, o limite superior é $t$, não infinito, e para $t<0$ a saída é zero. Outro erro é inverter o sinal em $t-\tau$ e integrar de $t$ até zero sem corrigir os limites.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Discrete-time convolution sums and Definite integrals and area. It prepares Complex exponentials as LTI eigenfunctions and Continuous-time Fourier transform and duality.
+Esta aula se baseia em Somas de convolução em tempo discreto e Integrais definidas e área. Ela prepara para Exponenciais complexas como autofunções de sistemas LIT e Transformada de Fourier em tempo contínuo e dualidade.

@@ -1,19 +1,19 @@
-# Nearest-neighbour distance
+# Distância ao vizinho mais próximo
 
-## Measuring to the neighbours
+## Medindo até os vizinhos
 
-A nearest-neighbour classifier stores the training points and, for a new query, finds the ones closest to it. The label is then decided by those neighbours, so the distance computation is the whole of the method.
+Um classificador de vizinho mais próximo armazena os pontos de treino e, para uma nova consulta, encontra os que estão mais próximos dela. O rótulo é então decidido por esses vizinhos, de modo que o cálculo da distância é o método inteiro.
 
-The distance is the ordinary Euclidean one, and comparing squared distances is enough because squaring does not change which is smallest.
+A distância é a euclidiana comum, e comparar distâncias ao quadrado é suficiente porque elevar ao quadrado não altera qual delas é a menor.
 
-## Squared distances
+## Distâncias ao quadrado
 
-Squared distance keeps the arithmetic in whole numbers and avoids a square root per point, which matters when there are many points to compare. The nearest point is the same either way, so the square root is a cost with nothing to buy.
+A distância ao quadrado mantém a aritmética em números inteiros e evita uma raiz quadrada por ponto, o que importa quando há muitos pontos a comparar. O ponto mais próximo é o mesmo de qualquer forma, então a raiz quadrada é um custo sem nada em troca.
 
-For the point \((1, 2)\), the squared distance is 5, and a training point at \((4, 6)\) is at squared distance 25, so the first is nearer.
+Para o ponto \((1, 2)\), a distância ao quadrado é 5, e um ponto de treino em \((4, 6)\) está a uma distância ao quadrado de 25, então o primeiro está mais próximo.
 
-## Choosing k
+## Escolhendo k
 
-Using one neighbour makes the decision depend on a single training point, which is noisy. Using several and taking a vote is smoother, and the number to use is a parameter chosen by validation rather than by a formula.
+Usar um vizinho faz a decisão depender de um único ponto de treino, o que é ruidoso. Usar vários e fazer uma votação é mais suave, e o número a usar é um parâmetro escolhido por validação, e não por uma fórmula.
 
-The method needs no training at all, which is its virtue and its cost: the work moves entirely to prediction time, and every query is compared with every stored point.
+O método não precisa de treinamento algum, o que é sua virtude e seu custo: o trabalho se desloca inteiramente para o momento da predição, e cada consulta é comparada com todos os pontos armazenados.

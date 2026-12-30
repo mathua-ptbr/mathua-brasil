@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linear equivalence and divisor class group",
-    "section": "Definitions and hypotheses",
+    "label": "Equivalência linear e grupo de classes de divisores",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define D linearly equivalent to D prime via a principal divisor",
-      "Define Cl(C) and its degree-zero Picard group",
-      "Relate linear systems |D| to projectivized L(D)"
+      "Definir D linearmente equivalente a D linha via um divisor principal",
+      "Definir Cl(C) e seu grupo de Picard de grau zero",
+      "Relacionar sistemas lineares |D| a L(D) projetivizado"
     ]
   },
   {
-    "label": "Complete linear systems as projective spaces",
-    "section": "Theorem and proof",
+    "label": "Sistemas lineares completos como espaços projetivos",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Show |D| is a projective space of dimension l(D) minus one",
-      "Analyze divisors of negative and zero degree",
-      "Prove all effective degree d divisors on P^1 are equivalent"
+      "Mostrar que |D| é um espaço projetivo de dimensão l(D) menos um",
+      "Analisar divisores de grau negativo e grau zero",
+      "Provar que todos os divisores efetivos de grau d em P^1 são equivalentes"
     ]
   },
   {
-    "label": "Quintessential P1 equivalence and elliptic non-equivalence",
-    "section": "Worked example and failure modes",
+    "label": "Equivalência essencial em P1 e não equivalência em curvas elípticas",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the divisor of t as [0] minus [infinity]",
-      "Show |2[infinity]| is a projective plane",
-      "Argue that distinct degree-one divisors on an elliptic curve are inequivalent"
+      "Calcular o divisor de t como [0] menos [infinito]",
+      "Mostrar que |2[infinito]| é um plano projetivo",
+      "Argumentar que divisores distintos de grau um em uma curva elíptica são não equivalentes"
     ]
   }
 ]

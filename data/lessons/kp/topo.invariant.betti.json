@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting independent holes",
-    "section": "Counting independent holes",
+    "label": "Contando buracos independentes",
+    "section": "Contando buracos independentes",
     "subgoals": [
-      "Count connected components for b0",
-      "Count independent loops for b1",
-      "Ignore loops that bound a disk"
+      "Contar as componentes conexas para b0",
+      "Contar os laços independentes para b1",
+      "Ignorar os laços que delimitam um disco"
     ]
   },
   {
-    "label": "Worked: the torus and the sphere",
-    "section": "Worked: the torus and the sphere",
+    "label": "Resolvido: o toro e a esfera",
+    "section": "Resolvido: o toro e a esfera",
     "subgoals": [
-      "Read b1 = 1 for the circle",
-      "Read b1 = 2 and b2 = 1 for the torus",
-      "Read b1 = 0 and b2 = 1 for the sphere"
+      "Ler b1 = 1 para a circunferência",
+      "Ler b1 = 2 e b2 = 1 para o toro",
+      "Ler b1 = 0 e b2 = 1 para a esfera"
     ]
   },
   {
-    "label": "Betti numbers and Euler characteristic",
-    "section": "Betti numbers and Euler characteristic",
+    "label": "Números de Betti e característica de Euler",
+    "section": "Números de Betti e característica de Euler",
     "subgoals": [
-      "Sum the alternating Betti numbers",
-      "Recover chi = 0 for the torus",
-      "Recover chi = 2 for the sphere"
+      "Somar os números de Betti alternados",
+      "Recuperar chi = 0 para o toro",
+      "Recuperar chi = 2 para a esfera"
     ]
   }
 ]

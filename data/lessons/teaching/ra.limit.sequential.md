@@ -1,15 +1,15 @@
-# The Sequential Criterion
+# O Critério Sequencial
 
-**Sequential criterion:** a function has limit L at a point exactly when, for every sequence approaching that point but never equal to it, the corresponding sequence of function values approaches L.
+**Critério sequencial:** uma função tem limite L em um ponto exatamente quando, para toda sequência que se aproxima desse ponto mas nunca é igual a ele, a sequência correspondente de valores da função se aproxima de L.
 
-## Reduction to sequences
+## Redução a sequências
 
-The sequential criterion converts a statement about a limit at a point into a statement about limits of sequences. It says the limit of the function is L exactly when every sequence of inputs approaching the point, with no term equal to the point, produces a sequence of outputs approaching L. This lets every theorem about limits of sequences be transferred to limits of functions, and it is the standard way to prove that a candidate is not the limit.
+O critério sequencial converte uma afirmação sobre o limite em um ponto em uma afirmação sobre limites de sequências. Ele diz que o limite da função é L exatamente quando toda sequência de entradas que se aproxima do ponto, sem nenhum termo igual ao ponto, produz uma sequência de saídas que se aproxima de L. Isso permite que todo teorema sobre limites de sequências seja transferido para limites de funções, e é a maneira padrão de provar que um candidato não é o limite.
 
-## Proving a limit fails
+## Provar que um limite não existe
 
-The contrapositive is the workhorse for showing a limit does not exist. Exhibit one sequence approaching the point whose outputs do not approach the candidate, or two sequences approaching the point whose output sequences have different limits. For instance, a function that equals minus one on one side of a point and one on the other has sequences approaching from the two sides with different output limits, so the two-sided limit does not exist even though each one-sided limit does.
+A contrapositiva é a ferramenta principal para mostrar que um limite não existe. Exiba uma sequência que se aproxima do ponto cujas saídas não se aproximam do candidato, ou duas sequências que se aproximam do ponto cujas sequências de saídas têm limites diferentes. Por exemplo, uma função que é igual a menos um de um lado de um ponto e a um do outro lado tem sequências que se aproximam pelos dois lados com limites de saída diferentes, de modo que o limite bilateral não existe, ainda que cada limite lateral exista.
 
-## Continuity at a point
+## Continuidade em um ponto
 
-The same criterion describes continuity: a function is continuous at a point when the limit there equals the value of the function at the point, and by the sequential criterion this happens exactly when every sequence approaching the point is mapped to a sequence approaching the value. So continuity is the statement that the function commutes with the passage to the limit along sequences. This sequential view of continuity is often easier to apply than the epsilon-delta definition and is used to prove the algebra of continuity.
+O mesmo critério descreve a continuidade: uma função é contínua em um ponto quando o limite nesse ponto é igual ao valor da função no ponto e, pelo critério sequencial, isso acontece exatamente quando toda sequência que se aproxima do ponto é levada a uma sequência que se aproxima do valor. Assim, a continuidade é a afirmação de que a função comuta com a passagem ao limite ao longo de sequências. Essa visão sequencial da continuidade costuma ser mais fácil de aplicar do que a definição épsilon-delta e é usada para provar a álgebra da continuidade.

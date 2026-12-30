@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trees",
-    "section": "Trees",
+    "label": "Árvores",
+    "section": "Árvores",
     "subgoals": [
-      "Read the thinness constant",
-      "Check a tripod",
-      "Compare with the plane"
+      "Ler a constante de finura",
+      "Verificar um tripé",
+      "Comparar com o plano"
     ]
   },
   {
-    "label": "Hyperbolic space",
-    "section": "Hyperbolic space",
+    "label": "Espaço hiperbólico",
+    "section": "Espaço hiperbólico",
     "subgoals": [
-      "Subtract one from the dimension",
-      "Check the hyperbolic plane",
-      "Check three dimensions"
+      "Subtrair um da dimensão",
+      "Verificar o plano hiperbólico",
+      "Verificar três dimensões"
     ]
   },
   {
-    "label": "Growth",
-    "section": "Growth",
+    "label": "Crescimento",
+    "section": "Crescimento",
     "subgoals": [
-      "Recognise exponential growth",
-      "Compare with abelian groups",
-      "Check a free group"
+      "Reconhecer o crescimento exponencial",
+      "Comparar com grupos abelianos",
+      "Verificar um grupo livre"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local heuristics",
-    "section": "Local heuristics",
+    "label": "Heurísticas locais",
+    "section": "Heurísticas locais",
     "subgoals": [
-      "Pick the minimum degree",
-      "Reduce the bandwidth",
-      "Compare the two aims"
+      "Escolher o grau mínimo",
+      "Reduzir a largura de banda",
+      "Comparar os dois objetivos"
     ]
   },
   {
-    "label": "Nested dissection",
-    "section": "Nested dissection",
+    "label": "Dissecação aninhada",
+    "section": "Dissecação aninhada",
     "subgoals": [
-      "Find a separator",
-      "Recurse on the parts",
-      "Order the separator last"
+      "Encontrar um separador",
+      "Recursar sobre as partes",
+      "Ordenar o separador por último"
     ]
   },
   {
     "label": "Trade-offs",
-    "section": "Trade-offs",
+    "section": "Compromissos",
     "subgoals": [
-      "Recognise the hard problem",
-      "Measure the symbolic fill",
-      "Choose a heuristic"
+      "Reconhecer o problema difícil",
+      "Medir o preenchimento simbólico",
+      "Escolher uma heurística"
     ]
   }
 ]

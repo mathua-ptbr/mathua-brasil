@@ -1,27 +1,27 @@
-# Solvability by radicals
+# Solubilidade por radicais
 
-## Radical Expressions
+## Expressões com radicais
 
-A polynomial is solvable by radicals when its roots can be built from the coefficients using field operations and root extraction.
+Um polinômio é solúvel por radicais quando suas raízes podem ser construídas a partir dos coeficientes usando as operações de corpo e a extração de raízes.
 
-Galois theory turns this into a property of the Galois group.
+A teoria de Galois transforma isso em uma propriedade do grupo de Galois.
 
-The group must be solvable for such a formula to exist.
+O grupo precisa ser solúvel para que tal fórmula exista.
 
-## The Quintic
+## A quíntica
 
-The general polynomial of degree n has Galois group the symmetric group on n symbols.
+O polinômio geral de grau n tem como grupo de Galois o grupo simétrico sobre n símbolos.
 
-The symmetric group is solvable up to degree four and not solvable from degree five.
+O grupo simétrico é solúvel até o grau quatro e não é solúvel a partir do grau cinco.
 
-That failure is why there is no general radical formula for the quintic.
+Essa falha é a razão pela qual não existe uma fórmula geral por radicais para a quíntica.
 
-## Degree Is Not the Whole Story
+## O grau não é toda a história
 
-Special polynomials of high degree can still be solvable.
+Polinômios especiais de grau elevado ainda podem ser solúveis.
 
-The criterion depends on the particular Galois group.
+O critério depende do grupo de Galois particular.
 
-A common question asks for the largest degree covered by the general formula.
+Uma pergunta comum pede o maior grau coberto pela fórmula geral.
 
-Solvability depends on the Galois group rather than on the degree alone. Compute or identify the group first, then test solvability. A group with a composition series of abelian factors is solvable while a simple nonabelian factor blocks a radical formula.
+A solubilidade depende do grupo de Galois, e não apenas do grau. Calcule ou identifique o grupo primeiro e, em seguida, teste a solubilidade. Um grupo com uma série de composição de fatores abelianos é solúvel, enquanto um fator simples não abeliano impede uma fórmula por radicais.

@@ -1,19 +1,19 @@
-# The Adadelta method
+# O método Adadelta
 
-Adadelta removes the need for a global learning rate. It divides the step by a running root-mean-square of past gradients and multiplies by a running root-mean-square of past steps.
+O Adadelta elimina a necessidade de uma taxa de aprendizado global. Ele divide o passo pela raiz da média dos quadrados dos gradientes passados e multiplica pela raiz da média dos quadrados dos passos passados.
 
-## Running averages
+## Médias móveis
 
-Two decayed averages are kept, one for squared gradients and one for squared updates. The decay controls the memory, with a value near one meaning a long memory.
+Duas médias com decaimento são mantidas, uma para os gradientes ao quadrado e outra para as atualizações ao quadrado. O decaimento controla a memória, com um valor próximo de um significando uma memória longa.
 
-## The step
+## O passo
 
-The step is the ratio of the step average to the gradient average, both under a square root and with a small constant for stability. The ratio has units of parameter change, so the result does not need a separate learning rate.
+O passo é a razão entre a média dos passos e a média dos gradientes, ambas sob uma raiz quadrada e com uma pequena constante para estabilidade. A razão tem unidades de variação do parâmetro, então o resultado não precisa de uma taxa de aprendizado separada.
 
-## Behaviour
+## Comportamento
 
-Early in training both averages are small and the step is cautious. Once the gradient average stabilises, the ratio reflects the curvature seen so far, which adapts the step per coordinate.
+No início do treinamento, ambas as médias são pequenas e o passo é cauteloso. Uma vez que a média dos gradientes se estabiliza, a razão reflete a curvatura observada até então, o que adapta o passo por coordenada.
 
-To check your understanding, track squared gradients, take the root ratio and start cautiously.
+Para verificar seu entendimento, acompanhe os gradientes ao quadrado, tome a razão das raízes e comece com cautela.
 
-Adadelta is the natural end point of the idea that the update itself can supply the scale that a learning rate would otherwise set.
+O Adadelta é o ponto final natural da ideia de que a própria atualização pode fornecer a escala que uma taxa de aprendizado definiria de outra forma.

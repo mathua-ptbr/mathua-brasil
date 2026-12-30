@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetry and constant group delay",
-    "section": "Symmetry and constant group delay",
+    "label": "Simetria e atraso de grupo constante",
+    "section": "Simetria e atraso de grupo constante",
     "subgoals": [
-      "Recall the constant group delay of a symmetric length-L FIR",
-      "Distinguish odd-length integer delay from even-length half-sample delay",
-      "Verify symmetry of a given tap sequence"
+      "Recordar o atraso de grupo constante de um FIR simétrico de comprimento L",
+      "Distinguir atraso inteiro de comprimento ímpar do atraso de meio intervalo de comprimento par",
+      "Verificar a simetria de uma sequência de coeficientes dada"
     ]
   },
   {
-    "label": "Low-pass sinc center tap",
-    "section": "Low-pass sinc center tap",
+    "label": "Coeficiente central do sinc passa-baixa",
+    "section": "Coeficiente central do sinc passa-baixa",
     "subgoals": [
-      "Compute center tap as twice the normalized cutoff frequency",
-      "State the definition of normalized cycles-per-sample cutoff",
-      "Explain how truncation preserves the center tap value"
+      "Calcular o coeficiente central como o dobro da frequência de corte normalizada",
+      "Enunciar a definição de frequência de corte normalizada em ciclos por amostra",
+      "Explicar como o truncamento preserva o valor do coeficiente central"
     ]
   },
   {
-    "label": "Moving-average frequency nulls",
-    "section": "Moving-average frequency nulls",
+    "label": "Nulos de frequência da média móvel",
+    "section": "Nulos de frequência da média móvel",
     "subgoals": [
-      "Locate the first positive null at fs divided by L",
-      "Explain the effect of averaging length on passband width",
-      "Relate equal tap weights to a Dirichlet-kernel response"
+      "Localizar o primeiro nulo positivo em fs dividido por L",
+      "Explicar o efeito do comprimento da média sobre a largura da faixa de passagem",
+      "Relacionar coeficientes iguais a uma resposta de núcleo de Dirichlet"
     ]
   }
 ]

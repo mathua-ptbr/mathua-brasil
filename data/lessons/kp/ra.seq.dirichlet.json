@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial summation",
-    "section": "Partial summation",
+    "label": "Soma parcial",
+    "section": "Soma por partes",
     "subgoals": [
-      "Write the summation by parts identity",
-      "Group the terms by partial sums",
-      "Bound the grouped sum"
+      "Escrever a identidade de soma por partes",
+      "Agrupar os termos por somas parciais",
+      "Limitar a soma agrupada"
     ]
   },
   {
-    "label": "Bounded partial sums",
-    "section": "Bounded partial sums",
+    "label": "Somas parciais limitadas",
+    "section": "Somas parciais limitadas",
     "subgoals": [
-      "Bound the partial sums of the first factor",
-      "Check the second factor decreases to zero",
-      "Apply Dirichlet's test"
+      "Limitar as somas parciais do primeiro fator",
+      "Verificar que o segundo fator decresce para zero",
+      "Aplicar o teste de Dirichlet"
     ]
   },
   {
-    "label": "Conditional examples",
-    "section": "Conditional examples",
+    "label": "Exemplos condicionais",
+    "section": "Exemplos condicionais",
     "subgoals": [
-      "Test the alternating harmonic series",
-      "Choose a monotone factor",
-      "Show the bounded factor is essential"
+      "Testar a série harmônica alternada",
+      "Escolher um fator monótono",
+      "Mostrar que o fator limitado é essencial"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Zero Divisors and Cancellation
+# Divisores de zero e cancelamento
 
-**Zero divisor:** In a ring, a nonzero element $a$ is a zero divisor if some nonzero $b$ satisfies $ab = 0$ or $ba = 0$. The definition excludes 0 itself: the point is that a nonzero element is annihilated.
+**Divisor de zero:** Em um anel, um elemento não nulo $a$ é um divisor de zero se algum $b$ não nulo satisfaz $ab = 0$ ou $ba = 0$. A definição exclui o próprio 0: o ponto é que um elemento não nulo é anulado.
 
-## When a product of nonzero elements is zero
+## Quando um produto de elementos não nulos é zero
 
-In the integers a product of nonzero numbers is never zero, but that property is special. In $Z_n$ the product $ab$ is zero mod $n$ whenever $n$ divides the ordinary product, even when neither $a$ nor $b$ is zero mod $n$. That happens exactly when $a$ and $b$ share a factor with $n$ between them.
+Nos inteiros, um produto de números não nulos nunca é zero, mas essa propriedade é especial. Em $Z_n$, o produto $ab$ é zero módulo $n$ sempre que $n$ divide o produto comum, mesmo quando nem $a$ nem $b$ é zero módulo $n$. Isso acontece exatamente quando $a$ e $b$ compartilham, entre si, um fator com $n$.
 
-## Worked: zero divisors in Z_4 and Z_6
+## Resolvido: divisores de zero em Z_4 e Z_6
 
-1. In $Z_4$, $2 \cdot 2 = 4 = 0$, so 2 is a zero divisor. The elements 1 and 3 are units, so 2 is the only nonzero zero divisor.
-2. In $Z_6$, $2 \cdot 3 = 6 = 0$, so both 2 and 3 are zero divisors, and so is 4.
-3. In a field such as $Z_7$ no such product exists, because every nonzero element has an inverse.
+1. Em $Z_4$, $2 \cdot 2 = 4 = 0$, então 2 é um divisor de zero. Os elementos 1 e 3 são unidades, logo 2 é o único divisor de zero não nulo.
+2. Em $Z_6$, $2 \cdot 3 = 6 = 0$, então tanto 2 quanto 3 são divisores de zero, e 4 também é.
+3. Em um corpo como $Z_7$, tal produto não existe, porque todo elemento não nulo tem um inverso.
 
-## No zero divisors means cancellation
+## Sem divisores de zero, há cancelamento
 
-The cancellation law, $ab = ac$ with $a \neq 0$ implies $b = c$, holds precisely when there are no zero divisors. Subtract to get $a(b - c) = 0$; either $b - c = 0$ or $a$ annihilates a nonzero element. So a ring where cancellation is valid is exactly a ring with no zero divisors, which is why integral domains are the settings where familiar arithmetic is legal.
+A lei do cancelamento, $ab = ac$ com $a \neq 0$ implica $b = c$, vale precisamente quando não há divisores de zero. Subtraia para obter $a(b - c) = 0$; ou $b - c = 0$, ou $a$ anula um elemento não nulo. Assim, um anel em que o cancelamento é válido é exatamente um anel sem divisores de zero, e é por isso que os domínios de integridade são os contextos em que a aritmética familiar é legítima.

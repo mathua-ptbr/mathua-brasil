@@ -1,21 +1,21 @@
-# The subgradient method
+# O método do subgradiente
 
-A subgradient method replaces the gradient with any subgradient. The step must shrink over time because a subgradient is not a descent direction.
+Um método do subgradiente substitui o gradiente por qualquer subgradiente. O passo deve diminuir ao longo do tempo porque um subgradiente não é uma direção de descida.
 
-## The step rule
+## A regra do passo
 
-The update moves against a chosen subgradient scaled by the step. Unlike gradient descent, the new point can have a larger objective value.
+A atualização se move contra um subgradiente escolhido, escalonado pelo passo. Diferentemente da descida do gradiente, o novo ponto pode ter um valor da função objetivo maior.
 
-## Diminishing steps
+## Passos decrescentes
 
-A summable step sequence with a divergent sum of squares guarantees convergence. A constant step converges only to a neighbourhood of the optimum.
+Uma sequência de passos somável com soma dos quadrados divergente garante convergência. Um passo constante converge apenas para uma vizinhança do ótimo.
 
-## The convergence rate
+## A taxa de convergência
 
-The best objective after k steps is within a constant over the square root of k. The rate is slower than smooth gradient descent, which is the cost of the weaker assumption.
+O melhor valor da função objetivo após k passos está dentro de uma constante sobre a raiz quadrada de k. A taxa é mais lenta do que a descida do gradiente suave, o que é o custo da hipótese mais fraca.
 
-To check your understanding, choose the step rule, pick a subgradient and take the square root of the iteration count.
+Para verificar sua compreensão, escolha a regra do passo, escolha um subgradiente e calcule a raiz quadrada do número de iterações.
 
-The method is robust and cheap, one subgradient per iteration. It is the fallback when no smooth structure is available.
+O método é robusto e barato, um subgradiente por iteração. É o recurso quando nenhuma estrutura suave está disponível.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

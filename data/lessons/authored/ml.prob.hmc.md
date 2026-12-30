@@ -1,21 +1,21 @@
-# Hamiltonian Monte Carlo
+# Monte Carlo Hamiltoniano
 
-Hamiltonian Monte Carlo augments the target with a momentum variable and simulates Hamiltonian dynamics. Gradients steer the proposal along level sets, so proposals are far less random than a random walk.
+O Monte Carlo Hamiltoniano amplia o alvo com uma variável de momento e simula a dinâmica hamiltoniana. Os gradientes conduzem a proposta ao longo de conjuntos de nível, de modo que as propostas são muito menos aleatórias do que em uma caminhada aleatória.
 
-## Leapfrog steps
+## Passos do leapfrog
 
-Each leapfrog step evaluates the gradient once. A trajectory of \(L\) steps therefore costs \(L\) gradient evaluations.
+Cada passo do leapfrog calcula o gradiente uma vez. Uma trajetória de \(L\) passos custa, portanto, \(L\) cálculos de gradiente.
 
-## The acceptance ratio
+## A razão de aceitação
 
-The Metropolis correction compares the initial and final Hamiltonian. Energy conservation makes that ratio close to one for a stable step size.
+A correção de Metropolis compara a hamiltoniana inicial e a final. A conservação de energia faz com que essa razão fique próxima de um para um tamanho de passo estável.
 
-## Step size and trajectory length
+## Tamanho do passo e comprimento da trajetória
 
-A small step size reduces discretisation error but needs more steps. The no-U-turn criterion chooses the trajectory length adaptively.
+Um tamanho de passo pequeno reduz o erro de discretização, mas exige mais passos. O critério de ausência de meia-volta escolhe o comprimento da trajetória de forma adaptativa.
 
-To check your understanding, count the gradient calls, compare energies and balance step size.
+Para verificar sua compreensão, conte as chamadas ao gradiente, compare as energias e equilibre o tamanho do passo.
 
-Hamiltonian dynamics turns gradient information into distant, well-accepted proposals.
+A dinâmica hamiltoniana transforma a informação do gradiente em propostas distantes e bem aceitas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

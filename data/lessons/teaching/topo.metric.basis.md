@@ -1,19 +1,19 @@
-# Bases and Subbases
+# Bases e sub-bases
 
-**Basis:** A basis for a topology is a family of open sets such that every open set is a union of members of the family, and for any point in the intersection of two basis elements there is a basis element containing the point and staying inside the intersection.
+**Base:** Uma base para uma topologia é uma família de conjuntos abertos tal que todo conjunto aberto é uma união de membros da família, e para qualquer ponto na interseção de dois elementos da base existe um elemento da base que contém o ponto e permanece dentro da interseção.
 
-## Generating a topology from smaller pieces
+## Gerando uma topologia a partir de peças menores
 
-A basis is a set of building blocks: the topology is all unions of those blocks. The second condition makes intersections behave, which is what ensures the unions are closed under finite intersection. In a metric space the open balls form a basis, and the topology they generate is the metric topology.
+Uma base é um conjunto de blocos de construção: a topologia é formada por todas as uniões desses blocos. A segunda condição faz com que as interseções se comportem bem, o que garante que as uniões sejam fechadas sob interseção finita. Em um espaço métrico, as bolas abertas formam uma base, e a topologia que elas geram é a topologia métrica.
 
-## Worked: open intervals generate the line
+## Resolvido: intervalos abertos geram a reta
 
-1. Take the family of all open intervals $(a, b)$ in $\mathbb{R}$.
-2. Any open set is a union of open intervals around its points, so it is a union of basis elements.
-3. Given a point in $(a,b) \cap (c,d)$, the intersection is itself an open interval containing the point, so the basis condition holds.
+1. Tome a família de todos os intervalos abertos $(a, b)$ em $\mathbb{R}$.
+2. Qualquer conjunto aberto é uma união de intervalos abertos em torno de seus pontos, logo é uma união de elementos da base.
+3. Dado um ponto em $(a,b) \cap (c,d)$, a interseção é ela própria um intervalo aberto que contém o ponto, então a condição de base é satisfeita.
 
-A subbasis is weaker: it is any family whose finite intersections form a basis. The open rays $(-\infty, b)$ and $(a, \infty)$ form a subbasis for the usual topology on $\mathbb{R}$, because their intersections are the open intervals.
+Uma sub-base é mais fraca: é qualquer família cujas interseções finitas formam uma base. As semirretas abertas $(-\infty, b)$ e $(a, \infty)$ formam uma sub-base para a topologia usual em $\mathbb{R}$, porque suas interseções são os intervalos abertos.
 
-## Basis versus subbasis
+## Base versus sub-base
 
-A basis is closed under the operation of taking a smaller basis element inside an intersection; a subbasis need not be. Starting from a subbasis, take all finite intersections to get a basis, then all unions to get the topology. Starting from a basis, only the unions are needed.
+Uma base é fechada sob a operação de tomar um elemento da base menor dentro de uma interseção; uma sub-base não precisa ser. Partindo de uma sub-base, tome todas as interseções finitas para obter uma base, depois todas as uniões para obter a topologia. Partindo de uma base, apenas as uniões são necessárias.

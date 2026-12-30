@@ -1,29 +1,29 @@
 [
   {
-    "label": "Average and instantaneous rates",
-    "section": "Average and instantaneous rates",
+    "label": "Taxas média e instantânea",
+    "section": "Taxas média e instantânea",
     "subgoals": [
-      "Compute the average rate over the interval",
-      "Assert the instantaneous rate equals it",
-      "Attach it to a physical quantity"
+      "Calcular a taxa média no intervalo",
+      "Afirmar que a taxa instantânea é igual a ela",
+      "Associá-la a uma grandeza física"
     ]
   },
   {
-    "label": "Why the equality must occur",
-    "section": "Why the equality must occur",
+    "label": "Por que a igualdade deve ocorrer",
+    "section": "Por que a igualdade deve ocorrer",
     "subgoals": [
-      "Assume the rate stays above the average",
-      "Get more change than the average allows",
-      "Cross to equality"
+      "Supor que a taxa permanece acima da média",
+      "Obter mais variação do que a média permite",
+      "Chegar à igualdade"
     ]
   },
   {
-    "label": "Consequences for estimates",
-    "section": "Consequences for estimates",
+    "label": "Consequências para estimativas",
+    "section": "Consequências para estimativas",
     "subgoals": [
-      "Bound a change by the largest slope",
-      "Get the linear-approximation error",
-      "Force constants from a zero derivative"
+      "Limitar uma variação pela maior inclinação",
+      "Obter o erro da aproximação linear",
+      "Forçar constantes a partir de uma derivada nula"
     ]
   }
 ]

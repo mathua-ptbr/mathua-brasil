@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assemble the blocks",
-    "section": "Assembling the matrix",
+    "label": "Montar os blocos",
+    "section": "Montando a matriz",
     "subgoals": [
-      "place the Lagrangian Hessian",
-      "place the Jacobian and transpose",
-      "match the right-hand side signs"
+      "posicionar a matriz hessiana da lagrangiana",
+      "posicionar o jacobiano e a transposta",
+      "ajustar os sinais do lado direito"
     ]
   },
   {
-    "label": "Test nonsingularity",
-    "section": "Testing nonsingularity",
+    "label": "Testar a não singularidade",
+    "section": "Testando a não singularidade",
     "subgoals": [
-      "check Jacobian row rank",
-      "check curvature on the null space",
-      "explain multiplier uniqueness"
+      "verificar o posto das linhas do jacobiano",
+      "verificar a curvatura no espaço nulo",
+      "explicar a unicidade dos multiplicadores"
     ]
   },
   {
-    "label": "Solve the system",
-    "section": "Solving a small system",
+    "label": "Resolver o sistema",
+    "section": "Resolvendo um sistema pequeno",
     "subgoals": [
-      "eliminate the step",
-      "form the reduced multiplier system",
-      "back-substitute"
+      "eliminar o passo",
+      "formar o sistema reduzido dos multiplicadores",
+      "substituir de volta"
     ]
   }
 ]

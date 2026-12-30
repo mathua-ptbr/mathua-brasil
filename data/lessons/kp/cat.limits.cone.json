@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cones over a diagram",
-    "section": "Cones over a diagram",
+    "label": "Cones sobre um diagrama",
+    "section": "Cones sobre um diagrama",
     "subgoals": [
-      "State the definition and hypotheses in cones over a diagram",
-      "Compute the finite count or construction in cones over a diagram",
-      "Test a boundary case or counterexample for cones over a diagram"
+      "Enunciar a definição e as hipóteses em cones sobre um diagrama",
+      "Calcular a contagem finita ou a construção em cones sobre um diagrama",
+      "Testar um caso limite ou contraexemplo para cones sobre um diagrama"
     ]
   },
   {
-    "label": "Cones over cospans",
-    "section": "Cones over cospans",
+    "label": "Cones sobre cospans",
+    "section": "Cones sobre cospans",
     "subgoals": [
-      "State the definition and hypotheses in cones over cospans",
-      "Compute the finite count or construction in cones over cospans",
-      "Test a boundary case or counterexample for cones over cospans"
+      "Enunciar a definição e as hipóteses em cones sobre cospans",
+      "Calcular a contagem finita ou a construção em cones sobre cospans",
+      "Testar um caso limite ou contraexemplo para cones sobre cospans"
     ]
   },
   {
-    "label": "Limits of discrete diagrams",
-    "section": "Limits of discrete diagrams",
+    "label": "Limites de diagramas discretos",
+    "section": "Limites de diagramas discretos",
     "subgoals": [
-      "State the definition and hypotheses in limits of discrete diagrams",
-      "Compute the finite count or construction in limits of discrete diagrams",
-      "Test a boundary case or counterexample for limits of discrete diagrams"
+      "Enunciar a definição e as hipóteses em limites de diagramas discretos",
+      "Calcular a contagem finita ou a construção em limites de diagramas discretos",
+      "Testar um caso limite ou contraexemplo para limites de diagramas discretos"
     ]
   }
 ]

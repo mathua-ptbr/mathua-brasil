@@ -1,44 +1,44 @@
-# Infinite square well and quantized energies
+# Poço quadrado infinito e energias quantizadas
 
-The infinite square well—a particle trapped between two impenetrable walls separated by width $L$—is the simplest exactly solvable bound-state model in quantum mechanics. It captures the core physics of delocalized $\pi$-electrons in conjugated molecules and carriers in semiconductor quantum wells. Imposing $\psi(0) = \psi(L) = 0$ quantizes de Broglie standing waves into discrete energy levels $E_n = n^2\pi^2\hbar^2/(2 m L^2)$, exhibiting zero-point energy, quadratic level spacing, alternating parity and complete orthonormal eigenstates.
+O poço quadrado infinito — uma partícula presa entre duas paredes impenetráveis separadas por uma largura $L$ — é o modelo de estado ligado exatamente solúvel mais simples da mecânica quântica. Ele captura a física central dos elétrons $\pi$ deslocalizados em moléculas conjugadas e dos portadores em poços quânticos semicondutores. Impor $\psi(0) = \psi(L) = 0$ quantiza as ondas estacionárias de de Broglie em níveis de energia discretos $E_n = n^2\pi^2\hbar^2/(2 m L^2)$, exibindo energia de ponto zero, espaçamento quadrático entre níveis, paridade alternada e autoestados ortonormais completos.
 
-## Quantized energies and transition spectra
+## Energias quantizadas e espectros de transição
 
-Inside $0 < x < L$ ($V = 0$), standing-wave quantization $k_n L = n\pi$ ($n = 1, 2, 3, \dots$) gives $E_n = n^2 E_1$ with $E_1 = \pi^2\hbar^2/(2mL^2) = h^2/(8mL^2) > 0$. Adjacent spacing grows linearly as $E_{n+1} - E_n = (2n + 1)E_1$ while a transition $n_i \to n_f$ emits photon energy $\Delta E = (n_i^2 - n_f^2)E_1$.
+Dentro de $0 < x < L$ ($V = 0$), a quantização de onda estacionária $k_n L = n\pi$ ($n = 1, 2, 3, \dots$) fornece $E_n = n^2 E_1$ com $E_1 = \pi^2\hbar^2/(2mL^2) = h^2/(8mL^2) > 0$. O espaçamento entre níveis adjacentes cresce linearmente como $E_{n+1} - E_n = (2n + 1)E_1$, enquanto uma transição $n_i \to n_f$ emite energia de fóton $\Delta E = (n_i^2 - n_f^2)E_1$.
 
-## Normalized eigenfunctions, nodes and parity
+## Autofunções normalizadas, nós e paridade
 
-Normalized eigenstates on $[0, L]$ are $\psi_n(x) = \sqrt{2/L}\sin(n\pi x/L)$. State $\psi_n$ has $n - 1$ interior nodes at $x = jL/n$ ($j = 1, \dots, n - 1$) and $n$ antinodes; about the midpoint $L/2$, odd $n$ has even parity and even $n$ has odd parity.
+Os autoestados normalizados em $[0, L]$ são $\psi_n(x) = \sqrt{2/L}\sin(n\pi x/L)$. O estado $\psi_n$ tem $n - 1$ nós internos em $x = jL/n$ ($j = 1, \dots, n - 1$) e $n$ antinós; em relação ao ponto médio $L/2$, $n$ ímpar tem paridade par e $n$ par tem paridade ímpar.
 
-## Expectation values and interval probabilities
+## Valores esperados e probabilidades de intervalo
 
-By symmetry, every eigenstate satisfies $\langle x\rangle = L/2$ and $\langle p\rangle = 0$, with $\langle p^2\rangle = (n\pi\hbar/L)^2$ and $\langle x^2\rangle = L^2[\frac{1}{3} - \frac{1}{2n^2\pi^2}]$. Integrating $(2/L)\sin^2(n\pi x/L)$ yields exact interval probabilities such as $P(0 \le x \le L/2) = 1/2$ for all $n$.
+Por simetria, todo autoestado satisfaz $\langle x\rangle = L/2$ e $\langle p\rangle = 0$, com $\langle p^2\rangle = (n\pi\hbar/L)^2$ e $\langle x^2\rangle = L^2[\frac{1}{3} - \frac{1}{2n^2\pi^2}]$. Integrar $(2/L)\sin^2(n\pi x/L)$ fornece probabilidades de intervalo exatas, como $P(0 \le x \le L/2) = 1/2$ para todo $n$.
 
-## Definition
+## Definição
 
-Define $V(x) = 0$ for $0 < x < L$ ($L > 0$, unit $\mathrm{m}$) and $V(x) = +\infty$ otherwise. For mass $m > 0$ ($\mathrm{kg}$) and Dirichlet ends $\psi(0) = \psi(L) = 0$, eigenvalues ($n \in \mathbb{Z}^+$, $\mathrm{J}$ or $\mathrm{eV}$) and eigenfunctions ($\mathrm{m^{-1/2}}$) are
+Defina $V(x) = 0$ para $0 < x < L$ ($L > 0$, unidade $\mathrm{m}$) e $V(x) = +\infty$ caso contrário. Para massa $m > 0$ ($\mathrm{kg}$) e extremidades de Dirichlet $\psi(0) = \psi(L) = 0$, os autovalores ($n \in \mathbb{Z}^+$, $\mathrm{J}$ ou $\mathrm{eV}$) e as autofunções ($\mathrm{m^{-1/2}}$) são
 $$E_n = \frac{n^2 \pi^2 \hbar^2}{2 m L^2} = n^2 E_1, \qquad \psi_n(x) = \sqrt{\frac{2}{L}}\sin\!\left(\frac{n\pi x}{L}\right) \quad (0 \le x \le L).$$
 
-## Derivation
+## Dedução
 
-Inside $(0, L)$, $\psi'' + k^2\psi = 0$ ($k = \sqrt{2mE}/\hbar > 0$) has general solution $\psi(x) = A\sin(kx) + B\cos(kx)$. Continuity with $\psi = 0$ outside forces $B = 0$ at $x = 0$ and $A\sin(kL) = 0$ at $x = L$. Nontrivial solutions require $kL = n\pi$ ($n = 1, 2, \dots$), yielding $E_n = \hbar^2 k_n^2/(2m) = n^2\pi^2\hbar^2/(2mL^2)$. Normalizing $|A|^2\int_0^L\sin^2(n\pi x/L)\,\mathrm{d}x = |A|^2(L/2) = 1$ gives $A = \sqrt{2/L}$.
+Dentro de $(0, L)$, $\psi'' + k^2\psi = 0$ ($k = \sqrt{2mE}/\hbar > 0$) tem solução geral $\psi(x) = A\sin(kx) + B\cos(kx)$. A continuidade com $\psi = 0$ fora força $B = 0$ em $x = 0$ e $A\sin(kL) = 0$ em $x = L$. Soluções não triviais exigem $kL = n\pi$ ($n = 1, 2, \dots$), fornecendo $E_n = \hbar^2 k_n^2/(2m) = n^2\pi^2\hbar^2/(2mL^2)$. Normalizar $|A|^2\int_0^L\sin^2(n\pi x/L)\,\mathrm{d}x = |A|^2(L/2) = 1$ fornece $A = \sqrt{2/L}$.
 
-## Worked example
+## Exemplo resolvido
 
-An electron in a 1D infinite well ($L = 1.00\,\mathrm{nm}$) has $E_1 = 0.376\,\mathrm{eV}$. Find $E_3$, the $3 \to 1$ photon energy and ground-state $P(0 \le x \le L/4)$.
+Um elétron em um poço infinito unidimensional ($L = 1,00\,\mathrm{nm}$) tem $E_1 = 0,376\,\mathrm{eV}$. Encontre $E_3$, a energia do fóton na transição $3 \to 1$ e $P(0 \le x \le L/4)$ no estado fundamental.
 
-1. Energy $E_3 = 9(0.376) = 3.384\,\mathrm{eV}$; transition $\Delta E = (9 - 1)(0.376) = 3.008\,\mathrm{eV}$. Unit check: dimensionless $n^2$ times $\mathrm{eV}$ gives $\mathrm{eV}$.
-2. Ground-state interval probability:
-$$P\left(0 \le x \le \frac{L}{4}\right) = \frac{2}{L}\int_0^{L/4}\sin^2\!\left(\frac{\pi x}{L}\right)\mathrm{d}x = \frac{1}{4} - \frac{1}{2\pi} \approx 0.0908.$$
+1. Energia $E_3 = 9(0,376) = 3,384\,\mathrm{eV}$; transição $\Delta E = (9 - 1)(0,376) = 3,008\,\mathrm{eV}$. Verificação de unidades: $n^2$ adimensional vezes $\mathrm{eV}$ dá $\mathrm{eV}$.
+2. Probabilidade de intervalo no estado fundamental:
+$$P\left(0 \le x \le \frac{L}{4}\right) = \frac{2}{L}\int_0^{L/4}\sin^2\!\left(\frac{\pi x}{L}\right)\mathrm{d}x = \frac{1}{4} - \frac{1}{2\pi} \approx 0,0908.$$
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $n \to \infty$ (correspondence principle), $\langle x^2\rangle = L^2(\frac{1}{3} - \frac{1}{2n^2\pi^2}) \to L^2/3$ matches a uniform classical density $1/L$ while $\Delta E/E_n \approx 2/n \to 0$. As $L \to \infty$, $E_1 \to 0$ recovers the free continuum. Real finite-barrier quantum wells leak exponentially into the walls and support only finitely many bound states.
+Quando $n \to \infty$ (princípio da correspondência), $\langle x^2\rangle = L^2(\frac{1}{3} - \frac{1}{2n^2\pi^2}) \to L^2/3$ coincide com uma densidade clássica uniforme $1/L$, enquanto $\Delta E/E_n \approx 2/n \to 0$. Quando $L \to \infty$, $E_1 \to 0$ recupera o contínuo livre. Poços quânticos reais com barreira finita vazam exponencialmente para as paredes e suportam apenas um número finito de estados ligados.
 
-### Common mistake
+### Erro comum
 
-Students often index the ground state as $n = 0$ (which gives $\psi \equiv 0$) or assume uniform probability so $P(0 \le x \le L/4) = 0.25$. Because $\psi_1$ peaks at $L/2$ and vanishes at the walls, the outer quarter holds only $9.1\%$ of the probability.
+Os estudantes frequentemente indexam o estado fundamental como $n = 0$ (o que dá $\psi \equiv 0$) ou assumem probabilidade uniforme, de modo que $P(0 \le x \le L/4) = 0,25$. Como $\psi_1$ tem pico em $L/2$ e se anula nas paredes, o quarto externo contém apenas $9,1\%$ da probabilidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Stationary states and the time-independent Schrodinger equation and Standing waves and boundary harmonics. It leads directly to Finite square well and bound-state parity and Quantum harmonic oscillator analytic eigenfunctions.
+Esta aula se baseia em Estados estacionários e a equação de Schrödinger independente do tempo e em Ondas estacionárias e harmônicos de contorno. Ela leva diretamente a Poço quadrado finito e paridade de estados ligados e a Autofunções analíticas do oscilador harmônico quântico.

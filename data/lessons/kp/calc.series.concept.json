@@ -1,48 +1,48 @@
 [
   {
-    "label": "What is a series",
+    "label": "O que é uma série",
     "section": "O que é uma série",
     "subgoals": [
-      "Form partial sums S_N = sum_1^N a_n",
-      "Take N to inf for the sum",
-      "Compute sum (1/2)^n = 1 via S_N"
+      "Formar as somas parciais S_N = soma_1^N a_n",
+      "Tomar N tendendo ao infinito para a soma",
+      "Calcular soma (1/2)^n = 1 via S_N"
     ],
     "visual": {
       "type": "calc.seriessum",
-      "title": "Partial sums are the series",
-      "caption": "The bars are the terms and the curve is the running sum. A series is not its terms: it is the limit that curve approaches, if it approaches one.",
+      "title": "As somas parciais são a série",
+      "caption": "As barras são os termos e a curva é a soma acumulada. Uma série não é os seus termos: é o limite que essa curva se aproxima, se ela se aproximar de algum.",
       "params": {
         "kind": "geometric",
         "terms": 8
       },
       "predict": {
-        "question": "A series is defined as:",
+        "question": "Uma série é definida como:",
         "options": [
-          "The last term",
-          "The sum of finitely many terms",
-          "The limit of its partial sums"
+          "O último termo",
+          "A soma de finitos termos",
+          "O limite de suas somas parciais"
         ],
         "answer": 2,
-        "explain": "The series is the limit of S_N as N grows. The lower curve in the figure is exactly the sequence of partial sums."
+        "explain": "A série é o limite de S_N quando N cresce. A curva inferior na figura é exatamente a sequência das somas parciais."
       }
     }
   },
   {
-    "label": "Nature of a series",
+    "label": "Natureza de uma série",
     "section": "Natureza de uma série",
     "subgoals": [
-      "Sort converge vs diverge",
-      "Test sum 1/n vs sum 1/n^2 split",
-      "Preview harmonic divergence"
+      "Classificar convergir vs divergir",
+      "Testar a separação entre soma 1/n e soma 1/n^2",
+      "Pré-visualizar a divergência harmônica"
     ]
   },
   {
-    "label": "Necessary condition for convergence",
+    "label": "Condição necessária para convergência",
     "section": "Condição necessária para a convergência",
     "subgoals": [
-      "Take a_n to 0 as gate check",
-      "Reject sum (-1)^n via a_n not to 0",
-      "Note passing gate proves nothing"
+      "Tomar a_n tendendo a 0 como verificação de entrada",
+      "Rejeitar soma (-1)^n via a_n não tendendo a 0",
+      "Observar que passar na verificação não prova nada"
     ]
   }
 ]

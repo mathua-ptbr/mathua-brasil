@@ -1,27 +1,27 @@
-# Inverse power iteration
+# Iteração inversa de potência
 
-Inverse power iteration applies the power method to the inverse of a shifted matrix. It converges to the eigenvalue closest to the shift.
+A iteração inversa de potência aplica o método das potências à inversa de uma matriz deslocada. Ela converge para o autovalor mais próximo do deslocamento.
 
-## The shift
+## O deslocamento
 
-The method computes with \((A-\sigma I)^{-1}\). Its dominant eigenvalue corresponds to the eigenvalue of \(A\) closest to \(\sigma\).
+O método calcula com \((A-\sigma I)^{-1}\). Seu autovalor dominante corresponde ao autovalor de \(A\) mais próximo de \(\sigma\).
 
-With shift zero, it finds the eigenvalue of smallest magnitude. A good shift can target a chosen eigenvalue.
+Com deslocamento zero, ele encontra o autovalor de menor módulo. Um bom deslocamento pode mirar um autovalor escolhido.
 
-If the shift equals an eigenvalue exactly, the shifted matrix is singular and the iteration needs a modified step.
+Se o deslocamento for igual a um autovalor exatamente, a matriz deslocada é singular e a iteração precisa de um passo modificado.
 
-## Convergence
+## Convergência
 
-The convergence rate depends on how much closer the target eigenvalue is to the shift than the next nearest one.
+A taxa de convergência depende de quanto o autovalor alvo está mais próximo do deslocamento do que o próximo mais próximo.
 
-If two eigenvalues are equally close to the shift, convergence can be slow. The shift must avoid that tie.
+Se dois autovalores estiverem igualmente próximos do deslocamento, a convergência pode ser lenta. O deslocamento deve evitar esse empate.
 
-A shift very close to the target makes the first factor large and the convergence fast.
+Um deslocamento muito próximo do alvo torna o primeiro fator grande e a convergência rápida.
 
-## The power method connection
+## A conexão com o método das potências
 
-The power method on \(A\) converges to the eigenvalue of largest magnitude. Inverse power reverses the ordering through the inverse.
+O método das potências sobre \(A\) converge para o autovalor de maior módulo. A iteração inversa de potência inverte a ordenação por meio da inversa.
 
-The two methods are the same iteration applied to different matrices. Both need a starting vector with a component in the target direction.
+Os dois métodos são a mesma iteração aplicada a matrizes diferentes. Ambos precisam de um vetor inicial com componente na direção do alvo.
 
-In practice each inverse-power step solves a linear system rather than forming an inverse.
+Na prática, cada passo da iteração inversa de potência resolve um sistema linear em vez de formar uma inversa.

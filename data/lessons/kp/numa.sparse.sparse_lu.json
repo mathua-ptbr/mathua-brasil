@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two phases",
-    "section": "Two phases",
+    "label": "Duas fases",
+    "section": "Duas fases",
     "subgoals": [
-      "Build the elimination tree",
-      "Predict the pattern",
-      "Compute the values"
+      "Construir a árvore de eliminação",
+      "Prever o padrão",
+      "Calcular os valores"
     ]
   },
   {
-    "label": "Pivoting",
-    "section": "Pivoting",
+    "label": "Pivoteamento",
+    "section": "Pivoteamento",
     "subgoals": [
-      "Bound the multipliers",
-      "Limit the reordering",
-      "Balance stability and sparsity"
+      "Limitar os multiplicadores",
+      "Restringir o reordenamento",
+      "Equilibrar estabilidade e esparsidade"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the factor nonzeros",
-      "Use the band width",
-      "Compare with dense LU"
+      "Contar os não zeros do fator",
+      "Usar a largura de banda",
+      "Comparar com a decomposição LU densa"
     ]
   }
 ]

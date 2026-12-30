@@ -1,29 +1,29 @@
 [
   {
-    "label": "Economic reading",
-    "section": "The economic reading",
+    "label": "Leitura econômica",
+    "section": "A leitura econômica",
     "subgoals": [
-      "Read a marginal cost",
-      "Locate expensive states",
-      "Compare across times"
+      "Ler um custo marginal",
+      "Localizar estados caros",
+      "Comparar ao longo do tempo"
     ]
   },
   {
-    "label": "Backward equation",
-    "section": "The backward equation",
+    "label": "Equação retroativa",
+    "section": "A equação retrógrada",
     "subgoals": [
-      "Differentiate the Hamiltonian",
-      "Start from terminal cost",
-      "Integrate to the start"
+      "Derivar a hamiltoniana",
+      "Partir do custo terminal",
+      "Integrar até o início"
     ]
   },
   {
-    "label": "Jump conditions",
-    "section": "The jump conditions",
+    "label": "Condições de salto",
+    "section": "As condições de salto",
     "subgoals": [
-      "Detect an active state constraint",
-      "Add the multiplier jump",
-      "Preserve optimality"
+      "Detectar uma restrição de estado ativa",
+      "Adicionar o salto do multiplicador",
+      "Preservar a otimalidade"
     ]
   }
 ]

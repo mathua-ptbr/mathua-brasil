@@ -1,17 +1,17 @@
-# The Hessian matrix
+# A matriz hessiana
 
-The Hessian collects every second partial derivative into a symmetric matrix. Its diagonal holds the curvature along each coordinate and its off-diagonal entries hold the mixed curvature. Almost every second-order claim about a multivariate objective is a statement about this matrix rather than about its entries one at a time.
+A matriz hessiana reúne todas as derivadas parciais de segunda ordem em uma matriz simétrica. Sua diagonal contém a curvatura ao longo de cada coordenada e suas entradas fora da diagonal contêm a curvatura mista. Quase toda afirmação de segunda ordem sobre um objetivo multivariado é uma afirmação sobre essa matriz, e não sobre suas entradas uma a uma.
 
-## Building the matrix
+## Construindo a matriz
 
-Differentiate once with respect to each variable to get the gradient, then differentiate each gradient component with respect to each variable. The entry in row i and column j is the derivative with respect to variable i and then variable j. Symmetry follows from the equality of mixed partials when the second derivatives are continuous, so only the upper triangle needs computing.
+Derive uma vez em relação a cada variável para obter o gradiente e, em seguida, derive cada componente do gradiente em relação a cada variável. A entrada na linha i e coluna j é a derivada em relação à variável i e depois à variável j. A simetria decorre da igualdade das derivadas parciais mistas quando as derivadas de segunda ordem são contínuas, de modo que só é preciso calcular o triângulo superior.
 
-## Evaluating at a point
+## Calculando em um ponto
 
-The entries are functions, and the Hessian at a point is the numeric matrix obtained by substituting the point into each entry. Two points of the same function can have Hessians of different definiteness, which is why a curvature claim always names a point. Evaluating first and inspecting afterwards keeps the algebra separate from the classification.
+As entradas são funções, e a matriz hessiana em um ponto é a matriz numérica obtida substituindo o ponto em cada entrada. Dois pontos da mesma função podem ter matrizes hessianas com definição de sinal diferente, e é por isso que uma afirmação sobre curvatura sempre nomeia um ponto. Calcular primeiro e inspecionar depois mantém a álgebra separada da classificação.
 
-## Testing positive definiteness
+## Testando a definição positiva
 
-A symmetric matrix is positive definite when every eigenvalue is positive, equivalently when every leading principal minor is positive. In two variables the determinant and the top-left entry suffice. Positive semidefiniteness allows zero eigenvalues and requires checking all principal minors, not just the leading ones. The test is what turns a Hessian into a conclusion about convexity or a minimum.
+Uma matriz simétrica é positiva definida quando todos os autovalores são positivos, equivalentemente quando todos os menores principais líderes são positivos. Em duas variáveis, o determinante e a entrada superior esquerda bastam. A definição positiva semidefinida permite autovalores nulos e exige verificar todos os menores principais, não apenas os líderes. Esse teste é o que transforma uma matriz hessiana em uma conclusão sobre convexidade ou sobre um mínimo.
 
-The Hessian is the object that second-order methods read, assemble and approximate. A correct build plus a definiteness test answers most questions about curvature in a single pass.
+A matriz hessiana é o objeto que os métodos de segunda ordem leem, montam e aproximam. Uma construção correta somada a um teste de definição de sinal responde à maioria das perguntas sobre curvatura em uma única passagem.

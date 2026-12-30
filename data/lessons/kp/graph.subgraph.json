@@ -1,29 +1,29 @@
 [
   {
-    "label": "Keeping vertices or edges",
-    "section": "Keeping vertices or edges",
+    "label": "Manter vértices ou arestas",
+    "section": "Mantendo vértices ou arestas",
     "subgoals": [
-      "Delete vertices with incident edges",
-      "Delete edges only for spanning",
-      "Keep all edges inside S for induced"
+      "Excluir vértices com as arestas incidentes",
+      "Excluir apenas arestas para gerar um subgrafo gerador",
+      "Manter todas as arestas dentro de S para o subgrafo induzido"
     ]
   },
   {
-    "label": "Worked: induced versus spanning",
-    "section": "Worked: induced versus spanning",
+    "label": "Resolvido: induzido versus gerador",
+    "section": "Resolvido: induzido versus gerador",
     "subgoals": [
-      "Start from C_4",
-      "Keep two opposite edges for spanning",
-      "Induce on three vertices for P_3"
+      "Partir de C_4",
+      "Manter duas arestas opostas para o subgrafo gerador",
+      "Induzir em três vértices para obter P_3"
     ]
   },
   {
-    "label": "Deletion and containment",
-    "section": "Deletion and containment",
+    "label": "Exclusão e contenção",
+    "section": "Exclusão e contenção",
     "subgoals": [
-      "Write G - v and G - e",
-      "Define a proper subgraph",
-      "Connect deletion to cuts"
+      "Escrever G - v e G - e",
+      "Definir um subgrafo próprio",
+      "Relacionar a exclusão com cortes"
     ]
   }
 ]

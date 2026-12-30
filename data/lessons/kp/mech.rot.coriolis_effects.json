@@ -1,29 +1,29 @@
 [
   {
-    "label": "Horizontal Coriolis deflection and Rossby scale",
-    "section": "Horizontal Coriolis deflection and Rossby scale",
+    "label": "Desvio horizontal de Coriolis e escala de Rossby",
+    "section": "Desvio horizontal de Coriolis e escala de Rossby",
     "subgoals": [
-      "Compute the Coriolis parameter f = 2 Omega sin lambda and horizontal acceleration a_Cor = f v",
-      "Calculate lateral deflection Delta s = Omega v_0 t^2 sin lambda of a projectile over flight time t",
-      "Determine rightward (Northern) versus leftward (Southern) deflection direction from latitude sign"
+      "Calcular o parâmetro de Coriolis f = 2 Omega sin lambda e a aceleração horizontal a_Cor = f v",
+      "Calcular o desvio lateral Delta s = Omega v_0 t^2 sin lambda de um projétil ao longo do tempo de voo t",
+      "Determinar a direção do desvio para a direita (hemisfério Norte) versus para a esquerda (hemisfério Sul) a partir do sinal da latitude"
     ]
   },
   {
-    "label": "Eastward deflection of a freely falling body",
-    "section": "Eastward deflection of a freely falling body",
+    "label": "Desvio para leste de um corpo em queda livre",
+    "section": "Desvio para o leste de um corpo em queda livre",
     "subgoals": [
-      "Compute eastward drop deflection Delta x = (1/3) Omega g t^3 cos lambda from fall time or height",
-      "Verify that eastward deflection peaks at the equator and vanishes at the poles",
-      "Perform dimensional checks on O(Omega) deflection formulas"
+      "Calcular o desvio para leste na queda Delta x = (1/3) Omega g t^3 cos lambda a partir do tempo de queda ou da altura",
+      "Verificar que o desvio para leste é máximo no equador e se anula nos polos",
+      "Realizar verificações dimensionais nas fórmulas de desvio de ordem O(Omega)"
     ]
   },
   {
-    "label": "Foucault pendulum precession rate",
-    "section": "Foucault pendulum precession rate",
+    "label": "Taxa de precessão do pêndulo de Foucault",
+    "section": "Taxa de precessão do pêndulo de Foucault",
     "subgoals": [
-      "Compute Foucault precession rate omega_F = Omega sin lambda and full precession period T_F",
-      "Calculate the angle through which a Foucault pendulum plane turns over a given number of hours",
-      "Distinguish pole, mid-latitude and equatorial limits of Foucault precession"
+      "Calcular a taxa de precessão de Foucault omega_F = Omega sin lambda e o período completo de precessão T_F",
+      "Calcular o ângulo pelo qual o plano de oscilação de um pêndulo de Foucault gira ao longo de um dado número de horas",
+      "Distinguir os limites polar, de latitude média e equatorial da precessão de Foucault"
     ]
   }
 ]

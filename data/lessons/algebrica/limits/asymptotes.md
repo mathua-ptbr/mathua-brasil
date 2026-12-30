@@ -1,129 +1,129 @@
-> Content sourced from [Algebrica](https://algebrica.org/asymptotes/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/asymptotes/), CC BY-NC 4.0
 
-## Horizontal asymptotes
+## Assíntotas horizontais
 
-Asymptotes are a fundamental concept in mathematical analysis. They are [lines](<../lines>) that a [function](<../functions>) approaches indefinitely without ever reaching, which helps to characterise the function’s behaviour, particularly near infinity or at points of discontinuity. Asymptotes play a fundamental role in the [analysis of functions](<../analyzing-the-graphs-of-functions/>), as their definition inherently relies on the concept of [limits](<../limits/>).
+As assíntotas são um conceito fundamental na análise matemática. São [retas](<../lines>) às quais uma [função](<../functions>) se aproxima indefinidamente sem nunca alcançá-las, o que ajuda a caracterizar o comportamento da função, particularmente próximo ao infinito ou em pontos de descontinuidade. As assíntotas desempenham um papel fundamental na [análise de funções](<../analyzing-the-graphs-of-functions/>), pois sua definição depende intrinsecamente do conceito de [limites](<../limits/>).
 
-###### In general terms, an asymptote describes the limiting behaviour of a function through a straight line.
+###### Em termos gerais, uma assíntota descreve o comportamento limite de uma função por meio de uma reta.
 
 
-Consider a real-valued function \( y = f(x) \) defined on an interval \( [a, +\infty[ \), \( ]-\infty, b] \), or on \( \mathbb{R} \). The line with equation \( y = L \) is defined as a **horizontal asymptote** of ( f ) if:
+Considere uma função real \( y = f(x) \) definida em um intervalo \( [a, +\infty[ \), \( ]-\infty, b] \), ou em \( \mathbb{R} \). A reta de equação \( y = L \) é definida como uma **assíntota horizontal** de \( f \) se:
 
-\[\lim_{x \to +\infty} f(x) = L \quad \text{or} \quad \lim_{x \to -\infty} f(x) = L \]
+\[\lim_{x \to +\infty} f(x) = L \quad \text{ou} \quad \lim_{x \to -\infty} f(x) = L \]
 
-In other words, the function approaches the horizontal line \( y = L \) as \( x \) tends to positive or negative infinity. Let us consider, for example, the function:
+Em outras palavras, a função se aproxima da reta horizontal \( y = L \) à medida que \( x \) tende ao infinito positivo ou negativo. Consideremos, por exemplo, a função:
 
 \[y = \frac{x + 1}{x} \]
 
 ![](/diagrams/algebrica/asymptotes-1.png)
 
-By computing the limit as \( x \to \pm\infty \), we obtain:
+Calculando o limite quando \( x \to \pm\infty \), obtemos:
 
 \[\lim_{x \to \pm\infty} \frac{x + 1}{x} = \lim_{x \to \pm\infty} \left(1 + \frac{1}{x}\right) = 1 \]
 
-Therefore, the function has a horizontal asymptote along the line \( y = 1 \). As we can see from the graph of the function, both branches get closer and closer to the line \( y = 1 \) as \( x \) tends to positive or negative infinity. This behavior confirms that \( y = 1 \) is a horizontal asymptote.
+Portanto, a função tem uma assíntota horizontal ao longo da reta \( y = 1 \). Como podemos ver no gráfico da função, ambos os ramos se aproximam cada vez mais da reta \( y = 1 \) à medida que \( x \) tende ao infinito positivo ou negativo. Esse comportamento confirma que \( y = 1 \) é uma assíntota horizontal.
 
-## Vertical asymptotes
+## Assíntotas verticais
 
-Let \( y = f(x) \) be a real-valued function defined on an interval \( [a, b] \setminus {x_0} \), where \( x_0 \in [a, b] \). We say that the line with equation \( x = x_0 \) is a **vertical asymptote** of \( f \) if:
+Seja \( y = f(x) \) uma função real definida em um intervalo \( [a, b] \setminus {x_0} \), onde \( x_0 \in [a, b] \). Dizemos que a reta de equação \( x = x_0 \) é uma **assíntota vertical** de \( f \) se:
 
-\[\lim_{x \to x_0^-} f(x) = \pm\infty \quad \text{or} \quad \lim_{x \to x_0^+} f(x) = \pm\infty \]
+\[\lim_{x \to x_0^-} f(x) = \pm\infty \quad \text{ou} \quad \lim_{x \to x_0^+} f(x) = \pm\infty \]
 
-In other words, the function diverges as \( x \) approaches \( x_0 \) from the left or the right, getting arbitrarily large in [absolute value](<../absolute-value>). Let us consider, for example, the function:
+Em outras palavras, a função diverge à medida que \( x \) se aproxima de \( x_0 \) pela esquerda ou pela direita, tornando-se arbitrariamente grande em [valor absoluto](<../absolute-value>). Consideremos, por exemplo, a função:
 
 \[y = \frac{1}{x - 1}\]
 
 ![](/diagrams/algebrica/asymptotes-2.png)
 
-We observe that the [rational function](<../rational-functions>) is undefined at \( x = 1 \), since the denominator becomes zero. To analyze the behavior of \( f(x) \) near \( x = 1 \), we compute the one-sided limits:
+Observamos que a [função racional](<../rational-functions>) não está definida em \( x = 1 \), pois o denominador se anula. Para analisar o comportamento de \( f(x) \) próximo de \( x = 1 \), calculamos os limites laterais:
 
 \[\lim_{x \to 1^-} \frac{1}{x - 1} = -\infty \quad \lim_{x \to 1^+} \frac{1}{x - 1} = +\infty \]
 
-This means that the function diverges to \( -\infty \) when approaching 1 from the left, and to \( +\infty \) when approaching from the right. Therefore, the line \( x = 1 \) is a vertical asymptote of the function.
+Isso significa que a função diverge para \( -\infty \) ao se aproximar de 1 pela esquerda, e para \( +\infty \) ao se aproximar pela direita. Portanto, a reta \( x = 1 \) é uma assíntota vertical da função.
 
-###### [Rational functions](<../rational-functions>) often have vertical asymptotes at points where the denominator is zero, and the function is undefined. These points correspond to non-removable discontinuities, which are typical of this type of function.
+###### As [funções racionais](<../rational-functions>) frequentemente têm assíntotas verticais em pontos onde o denominador se anula e a função não está definida. Esses pontos correspondem a descontinuidades não removíveis, que são típicas desse tipo de função.
 
-## Oblique asymptotes
+## Assíntotas oblíquas
 
-Let \( y = f(x) \) be a real-valued function defined on the half-line \( ] -\infty, a] \) or \( [a, +\infty[ \). We say that the line with equation \( y = px + q \) is an **oblique asymptote** of \( f \) if the following condition holds:
+Seja \( y = f(x) \) uma função real definida na semirreta \( ] -\infty, a] \) ou \( [a, +\infty[ \). Dizemos que a reta de equação \( y = px + q \) é uma **assíntota oblíqua** de \( f \) se a seguinte condição for satisfeita:
 
 \[\begin{align} \lim_{x \to -\infty} \left[f(x) - (px + q)\right] &= 0 \\\\[0.5em] \lim_{x \to +\infty} \left[f(x) - (px + q)\right] &= 0 \end{align} \]
 
-In other words, the difference between the function and the line \( y = px + q \) tends to zero as \( x \) tends to infinity or negative infinity. This means that the function behaves more and more like the line \( y = px + q \) for large values of \( x \).
+Em outras palavras, a diferença entre a função e a reta \( y = px + q \) tende a zero à medida que \( x \) tende ao infinito ou ao infinito negativo. Isso significa que a função se comporta cada vez mais como a reta \( y = px + q \) para valores grandes de \( x \).
 
 
-The equation of the oblique asymptote \( y = px + q \) for a function \( f(x) \) can be determined by computing two specific limits. The slope \( p \) of the asymptote is found by evaluating the following limit:
+A equação da assíntota oblíqua \( y = px + q \) para uma função \( f(x) \) pode ser determinada calculando dois limites específicos. O coeficiente angular \( p \) da assíntota é obtido avaliando o seguinte limite:
 
 \[p = \lim_{x \to \pm\infty} \frac{f(x)}{x} \]
 
-Once the slope is known, we find the vertical offset \( q \) by computing:
+Uma vez conhecido o coeficiente angular, encontramos o deslocamento vertical \( q \) calculando:
 
 \[q = \lim_{x \to \pm\infty} \left[f(x) - px\right] \]
 
-If both limits exist and are finite, the line \( y = px + q \) is the oblique asymptote of the function.
+Se ambos os limites existem e são finitos, a reta \( y = px + q \) é a assíntota oblíqua da função.
 
 
-Let us consider the function:
+Consideremos a função:
 
 \[f(x) = \frac{x^2 + 1}{x} \]
 
 ![](/diagrams/algebrica/asymptotes-3-1.png)
 
-To determine whether this function has an oblique asymptote as \( x \to \pm\infty \), we begin by analyzing its behavior for large values of \( x \). We start by computing the limit:
+Para determinar se essa função tem uma assíntota oblíqua quando \( x \to \pm\infty \), começamos analisando seu comportamento para valores grandes de \( x \). Iniciamos calculando o limite:
 
 \[\frac{f(x)}{x} = \frac{x^2 + 1}{x^2} = 1 + \frac{1}{x^2} \]
 
-As \( x \to \pm\infty \), the term \( \dfrac{1}{x^2} \) tends to zero, so:
+À medida que \( x \to \pm\infty \), o termo \( \dfrac{1}{x^2} \) tende a zero, então:
 
 \[\lim_{x \to \pm\infty} \frac{f(x)}{x} = 1 \]
 
-This tells us that the slope of the asymptote is \( p = 1 \). Next, we compute the limit of the difference between the function and the linear term \( px \), to find the vertical offset:
+Isso nos diz que o coeficiente angular da assíntota é \( p = 1 \). Em seguida, calculamos o limite da diferença entre a função e o termo linear \( px \), para encontrar o deslocamento vertical:
 
 \[f(x) - x = \frac{x^2 + 1}{x} - x = \frac{x^2 + 1 - x^2}{x} = \frac{1}{x} \]
 
-And again, since \( \frac{1}{x} \to 0 \) as \( x \to \pm\infty \), we find:
+E novamente, como \( \frac{1}{x} \to 0 \) quando \( x \to \pm\infty \), obtemos:
 
 \[\lim_{x \to \pm\infty} [f(x) - x] = 0 \]
 
-Therefore, the function has an oblique asymptote with equation:
+Portanto, a função tem uma assíntota oblíqua de equação:
 
 \[y = x \]
 
-###### In this example, the oblique asymptote passes through the origin, resulting in \( q = 0 \), which represents a degenerate case. Generally, the vertical offset \( q \) does not need to be zero.
+###### Neste exemplo, a assíntota oblíqua passa pela origem, resultando em \( q = 0 \), o que representa um caso degenerado. Em geral, o deslocamento vertical \( q \) não precisa ser zero.
 
-## Example 1
+## Exemplo 1
 
-Consider the following function as an additional example, which extends the discussion beyond the degenerate case presented previously:
+Considere a seguinte função como exemplo adicional, que estende a discussão além do caso degenerado apresentado anteriormente:
 
 \[f(x) = \frac{2x^2 - x + 3}{2x} \]
 
-To determine the oblique asymptote, first compute the slope \( p \):
+Para determinar a assíntota oblíqua, primeiro calcule o coeficiente angular \( p \):
 
 \[\begin{align} p &= \lim_{x \to \pm\infty} \frac{f(x)}{x} \\\\[6pt] &= \lim_{x \to \pm\infty} \frac{2x^2 - x + 3}{2x^2} \\\\[6pt] &= 1 \end{align} \]
 
-Next, evaluate the vertical offset \( q \):
+Em seguida, calcule o deslocamento vertical \( q \):
 
 \[\begin{align} q &= \lim_{x \to \pm\infty} \bigl(f(x) - x\bigr) \\\\[6pt] &= \lim_{x \to \pm\infty} \frac{2x^2 - x + 3 - 2x^2}{2x} \\\\[6pt] &= \lim_{x \to \pm\infty} \frac{-x + 3}{2x} \\\\[6pt] &= -\frac{1}{2} \end{align} \]
 
-Therefore, the equation of the oblique asymptote is given by:
+Portanto, a equação da assíntota oblíqua é dada por:
 
 \[y = x - \frac{1}{2} \]
 
-## Summary
+## Resumo
 
 |   
 ---|---  
 Horizontal| \[\lim_{x \to \pm\infty} f(x) = L \]  
 Vertical| \[\lim_{x \to x_0^\pm} f(x) = \pm\infty \]  
-Oblique| \[\lim_{x \to \pm\infty} [f(x) - (px+q)] = 0 \]  
+Oblíqua| \[\lim_{x \to \pm\infty} [f(x) - (px+q)] = 0 \]  
   
-## Key properties of asymptotes
+## Propriedades fundamentais das assíntotas
 
-Asymptotes come in different forms and follow specific rules that are worth keeping in mind. Some of these properties are immediately intuitive, while others become clear only after working through a few examples. The following points summarize the most important facts about asymptotes and how they relate to a function’s behavior.
+As assíntotas assumem diferentes formas e seguem regras específicas que vale a pena ter em mente. Algumas dessas propriedades são imediatamente intuitivas, enquanto outras se tornam claras apenas após trabalhar com alguns exemplos. Os pontos a seguir resumem os fatos mais importantes sobre as assíntotas e como elas se relacionam com o comportamento de uma função.
 
-  * Not all functions possess asymptotes.
-  * With respect to horizontal asymptotes, several configurations are possible: a function may have none, it may approach the same horizontal line as \( x \to +\infty \) and \( x \to -\infty \), or it may approach two different horizontal lines in the two directions.
-  * Different types of asymptotes can also occur together. A function may simultaneously exhibit horizontal, vertical, and oblique asymptotes, depending on its behaviour near discontinuities and as the variable tends to infinity.
-  * Vertical asymptotes typically occur at points where the function is undefined as a result of division by zero. These asymptotes correspond to non-removable discontinuities.
-  * Horizontal asymptotes characterise the end behaviour of a function as it approaches a constant value when \( x \) becomes very large or very small.
-  * Oblique asymptotes occur when the degree of the numerator exceeds that of the denominator by exactly one, causing the function to approach a slanted line as \( x \) approaches infinity.
+  * Nem todas as funções possuem assíntotas.
+  * Com relação às assíntotas horizontais, várias configurações são possíveis: uma função pode não ter nenhuma, pode se aproximar da mesma reta horizontal quando \( x \to +\infty \) e \( x \to -\infty \), ou pode se aproximar de duas retas horizontais diferentes nas duas direções.
+  * Diferentes tipos de assíntotas também podem ocorrer simultaneamente. Uma função pode exibir ao mesmo tempo assíntotas horizontais, verticais e oblíquas, dependendo de seu comportamento próximo às descontinuidades e quando a variável tende ao infinito.
+  * As assíntotas verticais geralmente ocorrem em pontos onde a função não está definida em decorrência de uma divisão por zero. Essas assíntotas correspondem a descontinuidades não removíveis.
+  * As assíntotas horizontais caracterizam o comportamento no infinito de uma função à medida que ela se aproxima de um valor constante quando \( x \) se torna muito grande ou muito pequeno.
+  * As assíntotas oblíquas ocorrem quando o grau do numerador excede o do denominador em exatamente uma unidade, fazendo com que a função se aproxime de uma reta inclinada à medida que \( x \) tende ao infinito.

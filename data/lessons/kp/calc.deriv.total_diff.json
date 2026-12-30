@@ -1,29 +1,29 @@
 [
   {
-    "label": "Total differential formula",
-    "section": "Differentiability and the total differential",
+    "label": "Fórmula da diferencial total",
+    "section": "Diferenciabilidade e diferencial total",
     "subgoals": [
-      "Write dz = fx dx + fy dy",
-      "Link each term to a partial",
-      "Check z = x^2 y term by term"
+      "Escrever dz = fx dx + fy dy",
+      "Relacionar cada termo a uma derivada parcial",
+      "Verificar z = x^2 y termo a termo"
     ]
   },
   {
-    "label": "Worked total differentials",
-    "section": "Example 1",
+    "label": "Diferenciais totais resolvidas",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Assemble dz = y dx + x dy for z = xy",
-      "Confirm each coefficient matches a partial",
-      "Evaluate dz at (1,2)"
+      "Montar dz = y dx + x dy para z = xy",
+      "Confirmar que cada coeficiente corresponde a uma derivada parcial",
+      "Calcular dz em (1,2)"
     ]
   },
   {
-    "label": "Partial derivatives refresher",
-    "section": "Definition",
+    "label": "Revisão de derivadas parciais",
+    "section": "Definição",
     "subgoals": [
-      "Hold y constant to read fx",
-      "Compute first-order partials",
-      "Feed them into dz"
+      "Manter y constante para obter fx",
+      "Calcular as derivadas parciais de primeira ordem",
+      "Substituí-las em dz"
     ]
   }
 ]

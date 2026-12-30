@@ -1,29 +1,29 @@
 [
   {
-    "label": "Components and naturality squares",
-    "section": "Components and naturality squares",
+    "label": "Componentes e quadrados de naturalidade",
+    "section": "Componentes e quadrados de naturalidade",
     "subgoals": [
-      "State the definition and hypotheses in components and naturality squares",
-      "Compute the finite count or construction in components and naturality squares",
-      "Test a boundary case or counterexample for components and naturality squares"
+      "Enunciar a definição e as hipóteses em componentes e quadrados de naturalidade",
+      "Calcular a contagem finita ou a construção em componentes e quadrados de naturalidade",
+      "Testar um caso limite ou contraexemplo para componentes e quadrados de naturalidade"
     ]
   },
   {
-    "label": "Natural transformations from constant functors",
-    "section": "Natural transformations from constant functors",
+    "label": "Transformações naturais a partir de funtores constantes",
+    "section": "Transformações naturais a partir de funtores constantes",
     "subgoals": [
-      "State the definition and hypotheses in natural transformations from constant functors",
-      "Compute the finite count or construction in natural transformations from constant functors",
-      "Test a boundary case or counterexample for natural transformations from constant functors"
+      "Enunciar a definição e as hipóteses em transformações naturais a partir de funtores constantes",
+      "Calcular a contagem finita ou a construção em transformações naturais a partir de funtores constantes",
+      "Testar um caso limite ou contraexemplo para transformações naturais a partir de funtores constantes"
     ]
   },
   {
-    "label": "Natural transformations on discrete categories with chain targets",
-    "section": "Natural transformations on discrete categories with chain targets",
+    "label": "Transformações naturais em categorias discretas com alvos em cadeia",
+    "section": "Transformações naturais em categorias discretas com destinos em cadeia",
     "subgoals": [
-      "State the definition and hypotheses in natural transformations on discrete categories with chain targets",
-      "Compute the finite count or construction in natural transformations on discrete categories with chain targets",
-      "Test a boundary case or counterexample for natural transformations on discrete categories with chain targets"
+      "Enunciar a definição e as hipóteses em transformações naturais em categorias discretas com alvos em cadeia",
+      "Calcular a contagem finita ou a construção em transformações naturais em categorias discretas com alvos em cadeia",
+      "Testar um caso limite ou contraexemplo para transformações naturais em categorias discretas com alvos em cadeia"
     ]
   }
 ]

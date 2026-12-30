@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nested multiplication",
-    "section": "Nested multiplication",
+    "label": "Multiplicação encaixada",
+    "section": "Multiplicação encaixada",
     "subgoals": [
-      "Nest the powers of x",
-      "Start from the leading coefficient",
-      "Multiply and add at each step"
+      "Encaixar as potências de x",
+      "Começar pelo coeficiente líder",
+      "Multiplicar e somar a cada passo"
     ]
   },
   {
-    "label": "Worked: a small evaluation",
-    "section": "Worked: a small evaluation",
+    "label": "Resolvido: uma avaliação pequena",
+    "section": "Resolvido: uma avaliação simples",
     "subgoals": [
-      "Write the coefficients in order",
-      "Carry the running value through the nesting",
-      "Read the final value"
+      "Escrever os coeficientes em ordem",
+      "Levar o valor corrente ao longo do encaixe",
+      "Ler o valor final"
     ]
   },
   {
-    "label": "From evaluation to roots",
-    "section": "From evaluation to roots",
+    "label": "Da avaliação às raízes",
+    "section": "Da avaliação às raízes",
     "subgoals": [
-      "Divide out a known root",
-      "Get the derivative from the same scheme",
-      "Feed both into Newton's step"
+      "Dividir por uma raiz conhecida",
+      "Obter a derivada a partir do mesmo esquema",
+      "Usar ambos no passo de Newton"
     ]
   }
 ]

@@ -1,43 +1,43 @@
-# Fisher information and de Bruijn's identity
+# Informação de Fisher e a identidade de de Bruijn
 
-Fisher information measures the sensitivity of a density to a small location shift. De Bruijn's identity relates its expectation along a Gaussian smoothing flow to the derivative of differential entropy, linking estimation theory to information theory.
+A informação de Fisher mede a sensibilidade de uma densidade a um pequeno deslocamento de localização. A identidade de de Bruijn relaciona sua esperança ao longo de um fluxo de suavização gaussiana com a derivada da entropia diferencial, ligando a teoria da estimação à teoria da informação.
 
-## Fisher information for location and scale
+## Informação de Fisher para localização e escala
 
-For a family of densities $f(x-\theta)$ indexed by a location parameter $\theta$ and satisfying standard regularity conditions, the Fisher information for location is
+Para uma família de densidades $f(x-\theta)$ indexada por um parâmetro de localização $\theta$ e satisfazendo condições de regularidade padrão, a informação de Fisher para localização é
 $$J(X)=\int_{\mathbb R}\frac{(f'(x))^2}{f(x)}\,dx=\mathbb E\left[\left(\frac{\partial}{\partial x}\log f(X)\right)^2\right].$$
-For a Gaussian $N(\mu,\sigma^2)$ direct differentiation of $\log f$ gives $J=1/\sigma^2$. For a Laplace density with scale $b$ the score is $-\mathrm{sign}(x)/b$ away from zero and $J=1/b^2$. Fisher information is translation invariant, scales as $J(aX)=J(X)/a^2$ and is generally not determined by the variance alone.
+Para uma gaussiana $N(\mu,\sigma^2)$, a diferenciação direta de $\log f$ fornece $J=1/\sigma^2$. Para uma densidade de Laplace com escala $b$, o escore é $-\mathrm{sign}(x)/b$ longe de zero e $J=1/b^2$. A informação de Fisher é invariante por translação, escala como $J(aX)=J(X)/a^2$ e, em geral, não é determinada apenas pela variância.
 
-## de Bruijn's identity
+## A identidade de de Bruijn
 
-Let $Z$ be a standard Gaussian variable independent of $X$ and let $X_t=X+\sqrt t\,Z$ for $t>0$. In natural logarithms the entropy $h(X_t)$ is differentiable in $t$ and de Bruijn's identity states
+Seja $Z$ uma variável gaussiana padrão independente de $X$ e seja $X_t=X+\sqrt t\,Z$ para $t>0$. Em logaritmos naturais, a entropia $h(X_t)$ é diferenciável em $t$ e a identidade de de Bruijn afirma que
 $$\frac{d}{dt}h(X_t)=\frac12 J(X_t).$$
-For a Gaussian $X$ with variance $v$, $X_t$ is Gaussian with variance $v+t$, so $h(X_t)=\tfrac12\ln(2\pi e(v+t))$ and the derivative is $\frac{1}{2(v+t)}$, matching $\frac12 J(X_t)=\frac{1}{2(v+t)}$. In bits the entropy derivative is divided by $\ln 2$. Equivalently the entropy power $N(X_t)$ satisfies $\frac{d}{dt}N(X_t)=N(X_t)J(X_t)$ in the Gaussian-flow parametrization.
+Para uma gaussiana $X$ com variância $v$, $X_t$ é gaussiana com variância $v+t$, de modo que $h(X_t)=\tfrac12\ln(2\pi e(v+t))$ e a derivada é $\frac{1}{2(v+t)}$, coincidindo com $\frac12 J(X_t)=\frac{1}{2(v+t)}$. Em bits, a derivada da entropia é dividida por $\ln 2$. Equivalentemente, a potência de entropia $N(X_t)$ satisfaz $\frac{d}{dt}N(X_t)=N(X_t)J(X_t)$ na parametrização do fluxo gaussiano.
 
-## Relation to entropy power and score variance
+## Relação com a potência de entropia e a variância do escore
 
-The identity shows that adding small Gaussian noise increases entropy at a rate equal to half the Fisher information, which is the score variance. Combining it with the Fisher information inequality under convolution yields the entropy power inequality. For estimating a location parameter from one observation the Cramér-Rao bound states that any unbiased estimator has variance at least $1/J(X)$, with equality for exponential families and Gaussian location models. This connects Fisher information to statistical efficiency as well as to differential entropy.
+A identidade mostra que adicionar um pequeno ruído gaussiano aumenta a entropia a uma taxa igual à metade da informação de Fisher, que é a variância do escore. Combinando-a com a desigualdade da informação de Fisher sob convolução, obtém-se a desigualdade da potência de entropia. Para estimar um parâmetro de localização a partir de uma observação, o limite de Cramér-Rao afirma que qualquer estimador não viesado tem variância de pelo menos $1/J(X)$, com igualdade para famílias exponenciais e modelos gaussianos de localização. Isso conecta a informação de Fisher tanto à eficiência estatística quanto à entropia diferencial.
 
-## Derivation
+## Dedução
 
-Differentiate $h(X_t)=-\int f_t\log f_t\,dx$ for the Gaussian flow $X_t=X+\sqrt t Z$ using the heat equation $\partial_t f_t=\tfrac12 f_t''$. Integration by parts gives
+Diferencie $h(X_t)=-\int f_t\log f_t\,dx$ para o fluxo gaussiano $X_t=X+\sqrt t Z$ usando a equação do calor $\partial_t f_t=\tfrac12 f_t''$. A integração por partes fornece
 $$\frac{d}{dt}h(X_t)=-\frac12\int f_t''\log f_t\,dx=\frac12\int\frac{(f_t')^2}{f_t}\,dx=\frac12 J(X_t)$$
-in natural logarithms. For a Gaussian of variance $v$, $h(X_t)=\tfrac12\ln(2\pi e(v+t))$ has derivative $1/(2(v+t))$, matching $\tfrac12 J(X_t)$.
+em logaritmos naturais. Para uma gaussiana de variância $v$, $h(X_t)=\tfrac12\ln(2\pi e(v+t))$ tem derivada $1/(2(v+t))$, coincidindo com $\tfrac12 J(X_t)$.
 
-## Worked example
+## Exemplo resolvido
 
-Take a Gaussian variable with variance $v=4$ and add independent Gaussian noise of variance $t=5$. The smoothed variable $X_t$ has variance $4+5=9$, so its Fisher information is $J(X_t)=1/9\approx 0.111111$. By de Bruijn's identity the derivative of its differential entropy in nats is
-$$\frac{d}{dt}h(X_t)=\frac12 J(X_t)=\frac12\cdot\frac19=\frac1{18}\approx 0.055556\text{ nats per unit variance}.$$
-For a Laplace variable with scale $b=3$ the Fisher information is $J=1/b^2=1/9$, the same numerical value as the Gaussian of variance 9, illustrating that Fisher information can coincide across families. The corresponding Cramér-Rao variance lower bound for location estimation is $1/J=9$.
+Tome uma variável gaussiana com variância $v=4$ e adicione ruído gaussiano independente de variância $t=5$. A variável suavizada $X_t$ tem variância $4+5=9$, de modo que sua informação de Fisher é $J(X_t)=1/9\approx 0,111111$. Pela identidade de de Bruijn, a derivada de sua entropia diferencial em nats é
+$$\frac{d}{dt}h(X_t)=\frac12 J(X_t)=\frac12\cdot\frac19=\frac1{18}\approx 0,055556\text{ nats por unidade de variância}.$$
+Para uma variável de Laplace com escala $b=3$, a informação de Fisher é $J=1/b^2=1/9$, o mesmo valor numérico da gaussiana de variância 9, ilustrando que a informação de Fisher pode coincidir entre famílias distintas. O correspondente limite inferior de Cramér-Rao para a variância na estimação de localização é $1/J=9$.
 
-## Counterexample
+## Contraexemplo
 
-Fisher information is not a function of variance alone. Compare a Gaussian with variance 4 and a Laplace variable with the same variance 4. The Gaussian has $J=1/4=0.25$. The Laplace variance is $2b^2$, so matching variance 4 requires $b=\sqrt2$ and gives $J=1/b^2=1/2$. The Laplace has twice the Fisher information of the Gaussian at the same variance, so an estimator of location for the Laplace family can achieve a lower Cramér-Rao variance bound than for the Gaussian family.
+A informação de Fisher não é uma função apenas da variância. Compare uma gaussiana com variância 4 e uma variável de Laplace com a mesma variância 4. A gaussiana tem $J=1/4=0,25$. A variância da Laplace é $2b^2$, de modo que igualar a variância 4 exige $b=\sqrt2$ e fornece $J=1/b^2=1/2$. A Laplace tem o dobro da informação de Fisher da gaussiana na mesma variância, então um estimador de localização para a família de Laplace pode atingir um limite inferior de Cramér-Rao menor do que para a família gaussiana.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compute the entropy derivative in bits without dividing by $\ln 2$, or to apply de Bruijn's identity with $J$ evaluated at the original $X$ instead of the smoothed $X_t$. Another error is to assume $J(X)=1/\mathrm{Var}(X)$ for every distribution; that identity is special to the Gaussian family.
+Um erro comum é calcular a derivada da entropia em bits sem dividir por $\ln 2$, ou aplicar a identidade de de Bruijn com $J$ avaliada no $X$ original em vez do $X_t$ suavizado. Outro erro é supor que $J(X)=1/\mathrm{Var}(X)$ para toda distribuição; essa identidade é específica da família gaussiana.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on differential entropy and the entropy power inequality and connects to the Cramér-Rao bound and maximum-entropy estimation.
+Esta aula se baseia na entropia diferencial e na desigualdade da potência de entropia e se conecta ao limite de Cramér-Rao e à estimação por máxima entropia.

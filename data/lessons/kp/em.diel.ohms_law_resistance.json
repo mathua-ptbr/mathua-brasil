@@ -1,29 +1,29 @@
 [
   {
-    "label": "Wire resistance from resistivity and geometry",
-    "section": "Wire resistance from resistivity and geometry",
+    "label": "Resistência de um fio a partir da resistividade e da geometria",
+    "section": "Resistência de um fio a partir da resistividade e da geometria",
     "subgoals": [
-      "Compute electrical resistance R = rho_e L / A in SI units",
-      "Predict how stretching or resizing a wire changes its resistance",
-      "Convert between resistivity rho_e and electrical conductivity sigma"
+      "Calcular a resistência elétrica R = rho_e L / A em unidades do SI",
+      "Prever como esticar ou redimensionar um fio altera sua resistência",
+      "Converter entre resistividade rho_e e condutividade elétrica sigma"
     ]
   },
   {
-    "label": "Microscopic and macroscopic Ohm's law",
-    "section": "Microscopic and macroscopic Ohm's law",
+    "label": "Lei de Ohm microscópica e macroscópica",
+    "section": "Lei de Ohm microscópica e macroscópica",
     "subgoals": [
-      "Relate local current density J and electric field E through J = sigma E",
-      "Compute current, voltage or resistance from macroscopic Ohm's law V = I R",
-      "Identify regimes where materials deviate from linear ohmic behavior"
+      "Relacionar a densidade de corrente local J e o campo elétrico E por meio de J = sigma E",
+      "Calcular corrente, tensão ou resistência a partir da lei de Ohm macroscópica V = I R",
+      "Identificar regimes em que os materiais se desviam do comportamento ôhmico linear"
     ]
   },
   {
-    "label": "Joule heating power and dissipated energy",
-    "section": "Joule heating power and dissipated energy",
+    "label": "Potência do efeito Joule e energia dissipada",
+    "section": "Potência do efeito Joule e energia dissipada",
     "subgoals": [
-      "Compute resistive power dissipation using I^2 R, V^2 / R or I V",
-      "Evaluate local Joule heating density J dot E in W/m^3",
-      "Calculate total thermal energy dissipated over a fixed time interval"
+      "Calcular a potência dissipada por efeito resistivo usando I^2 R, V^2 / R ou I V",
+      "Avaliar a densidade local de aquecimento Joule J dot E em W/m^3",
+      "Calcular a energia térmica total dissipada em um intervalo de tempo fixo"
     ]
   }
 ]

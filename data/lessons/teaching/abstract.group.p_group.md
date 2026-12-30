@@ -1,21 +1,21 @@
-# p-Groups
+# p-Grupos
 
-**p-group:** A finite group is a p-group if its order is a power of a prime $p$. These are the groups a finite group is assembled from: by Sylow, every finite group has subgroups of prime-power order.
+**p-grupo:** Um grupo finito é um p-grupo se sua ordem é uma potência de um primo $p$. Esses são os grupos a partir dos quais um grupo finito é montado: pelos teoremas de Sylow, todo grupo finito tem subgrupos de ordem potência de primo.
 
-## Groups whose order is a power of a prime
+## Grupos cuja ordem é uma potência de um primo
 
-If $|G| = p^k$ with $k \ge 1$, every element has order a power of $p$, and Cauchy's theorem forbids an element of order $q \ne p$. The order of a p-group is therefore a power of one prime, and no other prime divides it.
+Se $|G| = p^k$ com $k \ge 1$, todo elemento tem ordem uma potência de $p$, e o teorema de Cauchy proíbe um elemento de ordem $q \ne p$. A ordem de um p-grupo é, portanto, uma potência de um único primo, e nenhum outro primo a divide.
 
-## The center cannot be trivial
+## O centro não pode ser trivial
 
-The class equation $|G| = |Z(G)| + \sum [G:C_G(x)]$ writes the order as the center plus the sizes of the noncentral conjugacy classes. Each of those sizes is a power of $p$ larger than 1, hence divisible by $p$, and $|G|$ is divisible by $p$, so $|Z(G)|$ is divisible by $p$. A nontrivial p-group therefore has a nontrivial center.
+A equação de classe $|G| = |Z(G)| + \sum [G:C_G(x)]$ escreve a ordem como o centro mais os tamanhos das classes de conjugação não centrais. Cada um desses tamanhos é uma potência de $p$ maior que 1, logo divisível por $p$, e $|G|$ é divisível por $p$, então $|Z(G)|$ é divisível por $p$. Um p-grupo não trivial tem, portanto, um centro não trivial.
 
-## Worked: centers of Q_8 and D_4
+## Resolvido: centros de Q_8 e D_4
 
-Both groups have order $8 = 2^3$.
+Ambos os grupos têm ordem $8 = 2^3$.
 
-1. In the quaternion group $Q_8$ the center is $\{1, -1\}$, of order 2.
-2. In $D_4$ the center is $\{e, r^2\}$, also of order 2.
-3. Both orders are divisible by 2, and 2 is the least possible value.
+1. No grupo dos quaternions $Q_8$ o centro é $\{1, -1\}$, de ordem 2.
+2. Em $D_4$ o centro é $\{e, r^2\}$, também de ordem 2.
+3. Ambas as ordens são divisíveis por 2, e 2 é o menor valor possível.
 
-The least possible center order for a group of order $p^k$, once $k$ is at least 3, is $p$, and the upper unitriangular matrices over $F_p$ of order $p^3$ realize it.
+A menor ordem possível do centro para um grupo de ordem $p^k$, uma vez que $k$ seja pelo menos 3, é $p$, e as matrizes triangulares superiores unitárias sobre $F_p$ de ordem $p^3$ a realizam.

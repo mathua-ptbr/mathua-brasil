@@ -1,29 +1,29 @@
 [
   {
-    "label": "The public key",
-    "section": "The public key",
+    "label": "A chave pública",
+    "section": "A chave pública",
     "subgoals": [
-      "Choose a generator",
-      "Raise to the private key",
-      "Publish the triple"
+      "Escolher um gerador",
+      "Elevar à chave privada",
+      "Publicar a tripla"
     ]
   },
   {
-    "label": "The ciphertext",
-    "section": "The ciphertext",
+    "label": "O texto cifrado",
+    "section": "O texto cifrado",
     "subgoals": [
-      "Draw an ephemeral exponent",
-      "Form the shared secret",
-      "Mask the message"
+      "Sortear um expoente efêmero",
+      "Formar o segredo compartilhado",
+      "Mascarar a mensagem"
     ]
   },
   {
-    "label": "Decryption",
-    "section": "Decryption",
+    "label": "Descriptografia",
+    "section": "A descriptografia",
     "subgoals": [
-      "Raise the first part",
-      "Divide out the secret",
-      "Recover the message"
+      "Elevar a primeira parte",
+      "Dividir pelo segredo",
+      "Recuperar a mensagem"
     ]
   }
 ]

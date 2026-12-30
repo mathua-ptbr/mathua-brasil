@@ -1,31 +1,31 @@
-# Blowing up and exceptional divisors
+# Explosões e divisores excepcionais
 
-Blowing up replaces a point or a subvariety by the space of directions pointing toward it, creating an exceptional divisor that records limiting tangent information. It is the basic modification used to resolve indeterminacy of rational maps and to separate branches of singular curves. Away from the center the blowup is an isomorphism, while over the center the new exceptional locus has positive codimension one geometry.
+A explosão substitui um ponto ou uma subvariedade pelo espaço de direções que apontam para ele, criando um divisor excepcional que registra a informação tangente limite. É a modificação básica usada para resolver a indeterminação de aplicações racionais e para separar ramos de curvas singulares. Longe do centro a explosão é um isomorfismo, enquanto sobre o centro o novo lugar excepcional tem geometria de codimensão um positiva.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be a field and consider affine $n$-space $\mathbb{A}^n_k$ with coordinates $x_1,\dots,x_n$. The blowup of $\mathbb{A}^n_k$ at the origin is the closure in $\mathbb{A}^n_k\times\mathbb{P}^{n-1}_k$ of the graph of the rational map
+Seja $k$ um corpo e considere o espaço afim $n$-dimensional $\mathbb{A}^n_k$ com coordenadas $x_1,\dots,x_n$. A explosão de $\mathbb{A}^n_k$ na origem é o fecho em $\mathbb{A}^n_k\times\mathbb{P}^{n-1}_k$ do gráfico da aplicação racional
 $$\pi_1:\mathbb{A}^n_k\dashrightarrow\mathbb{P}^{n-1}_k,\qquad (x_1,\dots,x_n)\mapsto[x_1:\dots:x_n].$$
-It is described by the equations $x_i y_j-x_j y_i=0$ for all $i,j$, where $y_1,\dots,y_n$ are homogeneous coordinates on $\mathbb{P}^{n-1}_k$.
+Ela é descrita pelas equações $x_i y_j-x_j y_i=0$ para todos $i,j$, onde $y_1,\dots,y_n$ são coordenadas homogêneas em $\mathbb{P}^{n-1}_k$.
 
-**Definition.** The blowup is covered by $n$ standard affine charts $U_i$ where $y_i\neq0$. In $U_i$ one sets $u_j=x_j/x_i$ for $j\neq i$, so the chart is isomorphic to $\mathbb{A}^n_k$ with coordinates $x_i,u_j$. The exceptional divisor is the inverse image of the origin, $E=\{x_i=0\text{ in every chart}\}$, and is isomorphic to $\mathbb{P}^{n-1}_k$. The morphism $\pi:\operatorname{Bl}_0\mathbb{A}^n_k\to\mathbb{A}^n_k$ is the projection $(x,y)\mapsto x$.
+**Definição.** A explosão é coberta por $n$ cartas afins padrão $U_i$ onde $y_i\neq0$. Em $U_i$ define-se $u_j=x_j/x_i$ para $j\neq i$, de modo que a carta é isomorfa a $\mathbb{A}^n_k$ com coordenadas $x_i,u_j$. O divisor excepcional é a imagem inversa da origem, $E=\{x_i=0\text{ em toda carta}\}$, e é isomorfo a $\mathbb{P}^{n-1}_k$. O morfismo $\pi:\operatorname{Bl}_0\mathbb{A}^n_k\to\mathbb{A}^n_k$ é a projeção $(x,y)\mapsto x$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Blowing up the origin in $\mathbb{A}^n_k$ produces a smooth variety $\operatorname{Bl}_0\mathbb{A}^n_k$ covered by $n$ affine charts, and the projection $\pi$ is an isomorphism over $\mathbb{A}^n_k\setminus\{0\}$. The exceptional divisor $E\cong\mathbb{P}^{n-1}_k$ is a smooth divisor with normal bundle $\mathcal{O}_{\mathbb{P}^{n-1}}(-1)$ when defined as the tautological line bundle, and the restriction of $\pi$ to $E$ is the constant map to the origin. For an irreducible curve $C\subset\mathbb{A}^n_k$ through the origin of multiplicity $m$, the strict transform $\widetilde{C}$ meets $E$ in points counting the distinct tangent directions with total intersection number $m$.
+**Teorema.** Explodir a origem em $\mathbb{A}^n_k$ produz uma variedade lisa $\operatorname{Bl}_0\mathbb{A}^n_k$ coberta por $n$ cartas afins, e a projeção $\pi$ é um isomorfismo sobre $\mathbb{A}^n_k\setminus\{0\}$. O divisor excepcional $E\cong\mathbb{P}^{n-1}_k$ é um divisor liso com fibrado normal $\mathcal{O}_{\mathbb{P}^{n-1}}(-1)$ quando definido como o fibrado de retas tautológico, e a restrição de $\pi$ a $E$ é a aplicação constante na origem. Para uma curva irredutível $C\subset\mathbb{A}^n_k$ que passa pela origem com multiplicidade $m$, a transformada estrita $\widetilde{C}$ encontra $E$ em pontos que contam as direções tangentes distintas, com número de interseção total $m$.
 
-**Proof sketch.** On the chart $U_i$ the equations $x_j=x_i u_j$ and $y_j/y_i=u_j$ solve the incidence equations and identify the chart with polynomial coordinates $x_i,u_j$. This proves smoothness and the affine chart cover. If $x\neq0$ then $[x]\in\mathbb{P}^{n-1}$ is uniquely determined, so $\pi$ is an isomorphism outside the origin. Over $x=0$ the equations impose no constraint on $y$, so the fiber is all of $\mathbb{P}^{n-1}$, which is $E$. For a curve parameterized by $t\mapsto x(t)$ with leading terms $t^{\alpha} v$ and order $\alpha$, the direction map $[x(t)]$ tends to $[v]$, and the strict transform coordinates $x_i$ vanish to the multiplicity order. This derivation explains how the exceptional fiber stores the tangent cone of the center.
+**Esboço da demonstração.** Na carta $U_i$ as equações $x_j=x_i u_j$ e $y_j/y_i=u_j$ resolvem as equações de incidência e identificam a carta com coordenadas polinomiais $x_i,u_j$. Isso prova a lisura e a cobertura por cartas afins. Se $x\neq0$, então $[x]\in\mathbb{P}^{n-1}$ é determinado de forma única, logo $\pi$ é um isomorfismo fora da origem. Sobre $x=0$ as equações não impõem restrição alguma a $y$, então a fibra é todo o $\mathbb{P}^{n-1}$, que é $E$. Para uma curva parametrizada por $t\mapsto x(t)$ com termos dominantes $t^{\alpha} v$ e ordem $\alpha$, a aplicação de direções $[x(t)]$ tende a $[v]$, e as coordenadas da transformada estrita $x_i$ se anulam na ordem da multiplicidade. Essa derivação explica como a fibra excepcional armazena o cone tangente do centro.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Blow up the cusp $C=V(y^2-x^3)$ at the origin in $\mathbb{A}^2_k$. In the chart $U_x$ with $y=xv$ the total transform of the equation is
+**Exemplo resolvido.** Exploda a cúspide $C=V(y^2-x^3)$ na origem em $\mathbb{A}^2_k$. Na carta $U_x$ com $y=xv$ a transformada total da equação é
 $$x^2v^2-x^3=x^2(v^2-x)=0.$$
-The exceptional divisor $x=0$ appears with multiplicity two, and the strict transform is $v^2-x=0$, which is smooth. The strict transform meets $E=\{x=0\}$ where $v^2=0$, a single point with multiplicity two. Thus one blowup resolves the cusp singularity and replaces the singular point by a unique point on the exceptional curve.
+O divisor excepcional $x=0$ aparece com multiplicidade dois, e a transformada estrita é $v^2-x=0$, que é lisa. A transformada estrita encontra $E=\{x=0\}$ onde $v^2=0$, um único ponto com multiplicidade dois. Assim, uma explosão resolve a singularidade da cúspide e substitui o ponto singular por um único ponto na curva excepcional.
 
-**Counterexample.** The blowup of $\mathbb{A}^2_k$ at the origin is not isomorphic to $\mathbb{A}^2_k$. Its fiber over the origin is the projective line $E\cong\mathbb{P}^1_k$ containing infinitely many points over an infinite field, whereas a morphism that is an isomorphism over the origin would have a single preimage point. Also the blowup is not affine, since $E$ is a complete curve inside it. Thus a birational modification can change the variety substantially at the center.
+**Contraexemplo.** A explosão de $\mathbb{A}^2_k$ na origem não é isomorfa a $\mathbb{A}^2_k$. Sua fibra sobre a origem é a reta projetiva $E\cong\mathbb{P}^1_k$ contendo infinitos pontos sobre um corpo infinito, enquanto um morfismo que fosse um isomorfismo sobre a origem teria um único ponto na pré-imagem. Além disso, a explosão não é afim, pois $E$ é uma curva completa dentro dela. Assim, uma modificação birracional pode alterar substancialmente a variedade no centro.
 
-**Common mistake.** A frequent misconception is that the exceptional divisor of the blowup at a point is a point or that the blowup simply deletes the singular point. In dimension two the exceptional divisor is a projective line, and in general dimension $n$ it is projective $(n-1)$-space. After blowing up, the singular point is replaced by an entire projective space of directions, while the strict transform retains the limiting behavior of branches.
+**Erro comum.** Um equívoco frequente é pensar que o divisor excepcional da explosão em um ponto é um ponto ou que a explosão simplesmente apaga o ponto singular. Em dimensão dois o divisor excepcional é uma reta projetiva, e em dimensão geral $n$ é o espaço projetivo $(n-1)$-dimensional. Após a explosão, o ponto singular é substituído por todo um espaço projetivo de direções, enquanto a transformada estrita preserva o comportamento limite dos ramos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on rational maps, affine varieties and projective spaces. It supports resolution of singularities, intersection multiplicities and birational geometry of surfaces.
+Esta aula se apoia em aplicações racionais, variedades afins e espaços projetivos. Ela dá suporte à resolução de singularidades, às multiplicidades de interseção e à geometria birracional de superfícies.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The linear flow",
-    "section": "The linear flow",
+    "label": "O fluxo linear",
+    "section": "O fluxo linear",
     "subgoals": [
-      "Exponentiate the rate",
-      "Compute the multiplier",
-      "Check the decay case"
+      "Exponenciar a taxa",
+      "Calcular o multiplicador",
+      "Verificar o caso de decaimento"
     ]
   },
   {
-    "label": "Fixed points",
-    "section": "Fixed points",
+    "label": "Pontos fixos",
+    "section": "Pontos fixos",
     "subgoals": [
-      "Solve for the zeros",
-      "Count the solutions",
-      "Check a quadratic field"
+      "Resolver para os zeros",
+      "Contar as soluções",
+      "Verificar um campo quadrático"
     ]
   },
   {
-    "label": "Divergence",
-    "section": "Divergence",
+    "label": "Divergente",
+    "section": "Divergente",
     "subgoals": [
-      "Add the partial derivatives",
-      "Check a linear field",
-      "Interpret the sign"
+      "Somar as derivadas parciais",
+      "Verificar um campo linear",
+      "Interpretar o sinal"
     ]
   }
 ]

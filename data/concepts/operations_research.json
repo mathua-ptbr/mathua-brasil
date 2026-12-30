@@ -1,7 +1,7 @@
 [
   {
     "id": "or.net.min_cost_flow",
-    "label": "Minimum-cost network flow and total unimodularity",
+    "label": "Fluxo de custo mínimo em redes e unimodularidade total",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "or.net.network_simplex",
-    "label": "Spanning-tree bases and network simplex",
+    "label": "Bases de árvore geradora e simplex de rede",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -39,7 +39,7 @@
   },
   {
     "id": "or.net.transportation_assign",
-    "label": "Transportation and assignment problems",
+    "label": "Problemas de transporte e designação",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "or.net.multicommodity",
-    "label": "Multi-commodity flow and LP relaxations",
+    "label": "Fluxo multicommodity e relaxações de PL",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -77,7 +77,7 @@
   },
   {
     "id": "or.net.cpm_scheduling",
-    "label": "Critical path method and activity slack",
+    "label": "Método do caminho crítico e folga de atividades",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -94,7 +94,7 @@
   },
   {
     "id": "or.net.pert_uncertainty",
-    "label": "PERT stochastic project scheduling",
+    "label": "Programação estocástica de projetos PERT",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -113,7 +113,7 @@
   },
   {
     "id": "or.net.time_cost_crashing",
-    "label": "Project crashing and time-cost tradeoffs",
+    "label": "Compressão de projetos e tradeoffs tempo-custo",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -132,7 +132,7 @@
   },
   {
     "id": "or.net.facility_location",
-    "label": "Uncapacitated and capacitated facility location",
+    "label": "Localização de instalações com e sem capacidade",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -151,7 +151,7 @@
   },
   {
     "id": "or.net.tsp_vrp",
-    "label": "Traveling salesman and vehicle routing formulations",
+    "label": "Formulações do caixeiro viajante e de roteamento de veículos",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -170,7 +170,7 @@
   },
   {
     "id": "or.net.steiner_network_design",
-    "label": "Fixed-charge network design and cut inequalities",
+    "label": "Projeto de redes com custo fixo e desigualdades de corte",
     "domain": "operations_research",
     "subdomain": "or.network_flows",
     "grading_type": "numeric",
@@ -189,7 +189,7 @@
   },
   {
     "id": "or.inv.eoq",
-    "label": "Economic order quantity and square-root law",
+    "label": "Lote econômico de compra e lei da raiz quadrada",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -206,7 +206,7 @@
   },
   {
     "id": "or.inv.eoq_discounts",
-    "label": "Production lot size and quantity discounts",
+    "label": "Tamanho de lote de produção e descontos por quantidade",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -223,7 +223,7 @@
   },
   {
     "id": "or.inv.wagner_whitin",
-    "label": "Dynamic lot sizing and Wagner-Whitin property",
+    "label": "Dimensionamento dinâmico de lotes e propriedade de Wagner-Whitin",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -242,7 +242,7 @@
   },
   {
     "id": "or.inv.newsvendor",
-    "label": "Single-period newsvendor model and critical fractile",
+    "label": "Modelo do jornaleiro de período único e fractil crítico",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -261,7 +261,7 @@
   },
   {
     "id": "or.inv.base_stock",
-    "label": "Periodic-review base-stock policies",
+    "label": "Políticas de estoque-base com revisão periódica",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -278,7 +278,7 @@
   },
   {
     "id": "or.inv.s_s_policy",
-    "label": "Fixed ordering costs and (s, S) inventory policies",
+    "label": "Custos fixos de pedido e políticas de estoque (s, S)",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -297,7 +297,7 @@
   },
   {
     "id": "or.inv.qr_safety_stock",
-    "label": "Continuous-review (Q, R) policies and safety stock",
+    "label": "Políticas (Q, R) com revisão contínua e estoque de segurança",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -316,7 +316,7 @@
   },
   {
     "id": "or.inv.risk_pooling",
-    "label": "Inventory risk pooling and square-root consolidation",
+    "label": "Pooling de risco de estoque e consolidação pela raiz quadrada",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -335,7 +335,7 @@
   },
   {
     "id": "or.inv.multi_echelon",
-    "label": "Multi-echelon serial supply chains and Clark-Scarf",
+    "label": "Cadeias de suprimentos seriais multinível e Clark-Scarf",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -352,7 +352,7 @@
   },
   {
     "id": "or.inv.bullwhip",
-    "label": "Information distortion and the bullwhip effect",
+    "label": "Distorção de informação e efeito chicote",
     "domain": "operations_research",
     "subdomain": "or.inventory_supply",
     "grading_type": "numeric",
@@ -369,7 +369,7 @@
   },
   {
     "id": "or.q.kendall_little",
-    "label": "Kendall notation and Little's law",
+    "label": "Notação de Kendall e lei de Little",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -388,7 +388,7 @@
   },
   {
     "id": "or.q.mm1",
-    "label": "M/M/1 birth-death queue and stability",
+    "label": "Fila M/M/1 de nascimento e morte e estabilidade",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -407,7 +407,7 @@
   },
   {
     "id": "or.q.mmc",
-    "label": "Multi-server M/M/c queues and Erlang C formula",
+    "label": "Filas M/M/c com múltiplos servidores e fórmula Erlang C",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -424,7 +424,7 @@
   },
   {
     "id": "or.q.finite_erlang_b",
-    "label": "Finite-buffer M/M/c/K and Erlang B loss systems",
+    "label": "M/M/c/K com buffer finito e sistemas de perda Erlang B",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -441,7 +441,7 @@
   },
   {
     "id": "or.q.mg1_pk",
-    "label": "M/G/1 queue and Pollaczek-Khinchine formula",
+    "label": "Fila M/G/1 e fórmula de Pollaczek-Khinchine",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -460,7 +460,7 @@
   },
   {
     "id": "or.q.priority_queues",
-    "label": "Nonpreemptive priority queues and c-mu rule",
+    "label": "Filas com prioridade não preemptiva e regra c-mu",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -477,7 +477,7 @@
   },
   {
     "id": "or.q.burke_tandem",
-    "label": "Burke's theorem and tandem exponential queues",
+    "label": "Teorema de Burke e filas exponenciais em tandem",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -494,7 +494,7 @@
   },
   {
     "id": "or.q.jackson_open",
-    "label": "Open Jackson queueing networks",
+    "label": "Redes de filas de Jackson abertas",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -513,7 +513,7 @@
   },
   {
     "id": "or.q.closed_gordon_newell",
-    "label": "Closed queueing networks and mean-value analysis",
+    "label": "Redes de filas fechadas e análise de valor médio",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -530,7 +530,7 @@
   },
   {
     "id": "or.q.kingman_heavy_traffic",
-    "label": "G/G/1 Kingman approximation and heavy traffic",
+    "label": "Aproximação de Kingman para G/G/1 e tráfego intenso",
     "domain": "operations_research",
     "subdomain": "or.queueing",
     "grading_type": "numeric",
@@ -547,7 +547,7 @@
   },
   {
     "id": "or.mdp.finite_dp",
-    "label": "Finite-horizon dynamic programming and Bellman recursion",
+    "label": "Programação dinâmica de horizonte finito e recursão de Bellman",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -566,7 +566,7 @@
   },
   {
     "id": "or.mdp.discounted_mdp",
-    "label": "Infinite-horizon discounted Markov decision processes",
+    "label": "Processos de decisão de Markov com desconto e horizonte infinito",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -583,7 +583,7 @@
   },
   {
     "id": "or.mdp.value_iteration",
-    "label": "Value iteration and contraction error bounds",
+    "label": "Iteração de valor e cotas de erro por contração",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -600,7 +600,7 @@
   },
   {
     "id": "or.mdp.policy_iteration",
-    "label": "Policy evaluation and Howard policy iteration",
+    "label": "Avaliação de política e iteração de política de Howard",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -619,7 +619,7 @@
   },
   {
     "id": "or.mdp.lp_mdp",
-    "label": "Linear programming formulation of discounted MDPs",
+    "label": "Formulação de programação linear de MDPs com desconto",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -638,7 +638,7 @@
   },
   {
     "id": "or.mdp.average_reward",
-    "label": "Average-reward MDPs and relative value iteration",
+    "label": "MDPs com recompensa média e iteração de valor relativa",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -657,7 +657,7 @@
   },
   {
     "id": "or.mdp.optimal_stopping",
-    "label": "Optimal stopping and the secretary problem",
+    "label": "Parada ótima e o problema da secretária",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -676,7 +676,7 @@
   },
   {
     "id": "or.mdp.multi_armed_bandits",
-    "label": "Multi-armed bandits and regret lower bounds",
+    "label": "Bandidos multiarmados e cotas inferiores de arrependimento",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -695,7 +695,7 @@
   },
   {
     "id": "or.mdp.gittins_ucb",
-    "label": "Gittins index and upper confidence bound algorithms",
+    "label": "Índice de Gittins e algoritmos de limite superior de confiança",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -712,7 +712,7 @@
   },
   {
     "id": "or.mdp.approximate_dp",
-    "label": "Approximate dynamic programming and curse of dimensionality",
+    "label": "Programação dinâmica aproximada e maldição da dimensionalidade",
     "domain": "operations_research",
     "subdomain": "or.mdp_dp",
     "grading_type": "numeric",
@@ -729,7 +729,7 @@
   },
   {
     "id": "or.rel.coherent_systems",
-    "label": "Coherent reliability systems and structure functions",
+    "label": "Sistemas de confiabilidade coerentes e funções de estrutura",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -748,7 +748,7 @@
   },
   {
     "id": "or.rel.k_out_of_n",
-    "label": "Series, parallel and k-out-of-n system reliability",
+    "label": "Confiabilidade de sistemas em série, paralelo e k-de-n",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -767,7 +767,7 @@
   },
   {
     "id": "or.rel.birnbaum_importance",
-    "label": "Birnbaum importance and fault-tree analysis",
+    "label": "Importância de Birnbaum e análise de árvore de falhas",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -784,7 +784,7 @@
   },
   {
     "id": "or.rel.renewal_reward",
-    "label": "Renewal-reward theorem and age replacement",
+    "label": "Teorema da recompensa de renovação e substituição por idade",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -803,7 +803,7 @@
   },
   {
     "id": "or.rel.block_maintenance",
-    "label": "Block replacement and inspection policies",
+    "label": "Substituição em bloco e políticas de inspeção",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -820,7 +820,7 @@
   },
   {
     "id": "or.rel.des_architecture",
-    "label": "Discrete-event simulation and event-calendar scheduling",
+    "label": "Simulação de eventos discretos e agendamento por calendário de eventos",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -839,7 +839,7 @@
   },
   {
     "id": "or.rel.inverse_transform",
-    "label": "Inverse-transform and acceptance-rejection sampling",
+    "label": "Amostragem por transformação inversa e aceitação-rejeição",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -856,7 +856,7 @@
   },
   {
     "id": "or.rel.crn_antithetic",
-    "label": "Common random numbers and antithetic variates",
+    "label": "Números aleatórios comuns e variáveis antitéticas",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -875,7 +875,7 @@
   },
   {
     "id": "or.rel.control_stratified",
-    "label": "Control variates and stratified simulation sampling",
+    "label": "Variáveis de controle e amostragem estratificada em simulação",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",
@@ -894,7 +894,7 @@
   },
   {
     "id": "or.rel.steady_state_sim",
-    "label": "Warm-up bias, batch means and output confidence intervals",
+    "label": "Viés de aquecimento, médias em lotes e intervalos de confiança de saída",
     "domain": "operations_research",
     "subdomain": "or.reliability_sim",
     "grading_type": "numeric",

@@ -1,19 +1,19 @@
-# Regular perturbation
+# Perturbação regular
 
-A regular perturbation expands the solution in powers of a small parameter when the parameter multiplies a term that does not vanish at leading order. Each order solves the same type of problem with a known right-hand side.
+Uma perturbação regular expande a solução em potências de um parâmetro pequeno quando o parâmetro multiplica um termo que não se anula na ordem dominante. Cada ordem resolve o mesmo tipo de problema com um lado direito conhecido.
 
-## The expansion
+## A expansão
 
-Write the solution as a leading term plus the parameter times a correction plus higher orders. Substituting into the equation and collecting powers of the parameter produces one problem per order.
+Escreva a solução como um termo dominante mais o parâmetro vezes uma correção mais ordens superiores. Substituir na equação e agrupar as potências do parâmetro produz um problema por ordem.
 
-## Order by order
+## Ordem por ordem
 
-The leading problem is the unperturbed equation. Each correction solves a linear problem driven by the previously computed terms, so the expansion is a sequence of linear solves.
+O problema dominante é a equação não perturbada. Cada correção resolve um problema linear determinado pelos termos calculados anteriormente, de modo que a expansão é uma sequência de resoluções lineares.
 
-## Validity
+## Validade
 
-The expansion is regular when the corrections stay smaller than the leading term across the whole domain. Near a point where the leading term vanishes the ordering can fail, which is the first warning of a singular limit.
+A expansão é regular quando as correções permanecem menores que o termo dominante em todo o domínio. Próximo de um ponto em que o termo dominante se anula, a ordenação pode falhar, o que é o primeiro indício de um limite singular.
 
-To check your understanding, write the series, solve the leading problem and compare correction to leading term.
+Para verificar sua compreensão, escreva a série, resolva o problema dominante e compare a correção com o termo dominante.
 
-Regular perturbation is ordinary Taylor expansion in a parameter, and its failure is more informative than its success.
+A perturbação regular é a expansão de Taylor comum em um parâmetro, e seu fracasso é mais informativo do que seu sucesso.

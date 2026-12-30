@@ -1,21 +1,21 @@
-# Complete coloring
+# Coloração completa
 
-A complete colouring is proper and every pair of colour classes is joined by an edge.
+Uma coloração completa é própria e todo par de classes de cores é ligado por uma aresta.
 
-## The definition
+## A definição
 
-A proper colouring is complete when each pair of colour classes has at least one edge between them. Complete colourings are the colourings counted by the achromatic number.
+Uma coloração própria é completa quando cada par de classes de cores tem pelo menos uma aresta entre elas. As colorações completas são as colorações contadas pelo número acromático.
 
-## Edge requirement
+## Exigência de arestas
 
-With \(k\) classes the colouring needs at least \(\binom{k}{2}\) edges, one for each pair. A graph with \(m\) edges therefore satisfies \(\binom{\psi(G)}{2}\le m\).
+Com \(k\) classes, a coloração precisa de pelo menos \(\binom{k}{2}\) arestas, uma para cada par. Um grafo com \(m\) arestas, portanto, satisfaz \(\binom{\psi(G)}{2}\le m\).
 
-## Refinement
+## Refinamento
 
-Every colouring can be refined to a complete one by splitting classes that have no edge between them. Refinement never decreases the number of colours, so a maximum complete colouring is also a maximal proper colouring.
+Toda coloração pode ser refinada para uma completa, dividindo classes que não têm aresta entre si. O refinamento nunca diminui o número de cores, então uma coloração completa máxima também é uma coloração própria maximal.
 
-To check your understanding, colour properly, count the class pairs and split a disconnected pair.
+Para verificar seu entendimento, colora de forma própria, conte os pares de classes e divida um par desconexo.
 
-Completeness is a condition on pairs of classes, and it caps the number of colours by the edge count.
+A completude é uma condição sobre pares de classes, e ela limita o número de cores pela contagem de arestas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

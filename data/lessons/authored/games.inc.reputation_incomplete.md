@@ -1,45 +1,45 @@
-# Reputation building under incomplete information
+# Construção de reputação sob informação incompleta
 
-Reputation models explain why a firm or player may sacrifice short-run payoff to preserve a tough or capable image when opponents are uncertain about its type. Incomplete information creates a small probability of a committed type, and normal types may mimic that type to influence future beliefs. Reputation can deter entry, sustain cooperation or secure better contract terms until finite-horizon unraveling limits its value.
+Modelos de reputação explicam por que uma empresa ou jogador pode sacrificar o pagamento de curto prazo para preservar uma imagem de firmeza ou competência quando os oponentes têm incerteza sobre seu tipo. A informação incompleta cria uma pequena probabilidade de um tipo comprometido, e os tipos normais podem imitar esse tipo para influenciar crenças futuras. A reputação pode dissuadir a entrada, sustentar a cooperação ou garantir melhores termos contratuais até que o desenrolar em horizonte finito limite seu valor.
 
-## Reputation survival across periods
+## Sobrevivência da reputação ao longo dos períodos
 
-If a reputation is preserved independently each period with probability $q$ percent and there are initially $C$ chains, the expected number still preserving the reputation after $n$ periods is
+Se uma reputação é preservada de forma independente a cada período com probabilidade de $q$ por cento e há inicialmente $C$ cadeias, o número esperado que ainda preserva a reputação após $n$ períodos é
 $$C\left(\frac{q}{100}\right)^n.$$
-For example with $C=4000$, $q=80$ and $n=2$, the expected number is $4000(0.8)^2=2560$. When $q$ is fixed and periods are independent, survival decays geometrically and the marginal effect of another period shrinks proportionally.
+Por exemplo, com $C=4000$, $q=80$ e $n=2$, o número esperado é $4000(0,8)^2=2560$. Quando $q$ é fixo e os períodos são independentes, a sobrevivência decai geometricamente e o efeito marginal de mais um período diminui proporcionalmente.
 
-## Mimicry gains across early periods
+## Ganhos de imitação nos primeiros períodos
 
-A normal type may mimic a tough type for several early periods to earn a deterrence payoff instead of the payoff from being perceived as soft. If mimicry earns $d$ per period instead of $e$ for $k$ periods, the total gain is
+Um tipo normal pode imitar um tipo firme por vários períodos iniciais para obter um pagamento de dissuasão em vez do pagamento por ser percebido como brando. Se a imitação rende $d$ por período em vez de $e$ por $k$ períodos, o ganho total é
 $$k(d-e).$$
-For example with $k=4$, $d=35$ and $e=20$, the total gain is $4(15)=60$. The normal type trades this gain against the risk of revealing its type or against future obligations that mimicry may create.
+Por exemplo, com $k=4$, $d=35$ e $e=20$, o ganho total é $4(15)=60$. O tipo normal troca esse ganho pelo risco de revelar seu tipo ou por obrigações futuras que a imitação pode criar.
 
-## Expected value of reputation investment
+## Valor esperado do investimento em reputação
 
-If investing in reputation costs $C$ and yields a deterrence benefit $B$ with probability $q$ percent, the expected net value is
-$$E[\text{net}]=\frac{q}{100}B-C.$$
-For example with $q=40$, $B=500$ and $C=150$, the expected net value is $0.4(500)-150=50$, so the investment pays. If the cost rises to 250, the net value becomes $-50$ and the firm should not invest. Reputation is valuable when the probability-weighted benefit exceeds the cost.
+Se investir em reputação custa $C$ e gera um benefício de dissuasão $B$ com probabilidade de $q$ por cento, o valor líquido esperado é
+$$E[\text{líquido}]=\frac{q}{100}B-C.$$
+Por exemplo, com $q=40$, $B=500$ e $C=150$, o valor líquido esperado é $0,4(500)-150=50$, então o investimento compensa. Se o custo sobe para 250, o valor líquido passa a ser $-50$ e a empresa não deve investir. A reputação é valiosa quando o benefício ponderado pela probabilidade supera o custo.
 
-## Definition
+## Definição
 
-A reputation game with incomplete information has a long-lived player who may be a commitment type that always plays a tough action or a normal type that maximizes discounted payoff, with a small prior probability of the commitment type. Short-lived opponents observe past actions and form beliefs about the type. A reputation strategy for the normal type specifies actions at each history, and beliefs are updated by Bayes' rule. In finite-horizon chain-store games, backwards induction implies that the normal type eventually mimics the tough type until the last period.
+Um jogo de reputação com informação incompleta tem um jogador de vida longa que pode ser um tipo comprometido, que sempre joga uma ação firme, ou um tipo normal, que maximiza o pagamento descontado, com uma pequena probabilidade a priori do tipo comprometido. Oponentes de vida curta observam ações passadas e formam crenças sobre o tipo. Uma estratégia de reputação para o tipo normal especifica ações em cada história, e as crenças são atualizadas pela regra de Bayes. Em jogos de loja em cadeia com horizonte finito, a indução retroativa implica que o tipo normal acaba imitando o tipo firme até o último período.
 
-## Derivation
+## Dedução
 
-Suppose a normal-type incumbent faces a short-lived entrant each period. If the incumbent accommodates, it reveals itself as normal and earns the accommodation payoff $e$ in all remaining periods. If it fights in early periods, entrants update toward the tough type and stay out, giving the incumbent deterrence payoff $d>e$. Over $k$ early periods the cumulative mimicry gain is $k(d-e)$ before the final-period unraveling forces accommodation. For reputation investment with probabilistic success $q/100$, expected net value is linear in $q$ and the investment threshold is $B q/100\ge C$.
+Suponha que um incumbente do tipo normal enfrente um entrante de vida curta a cada período. Se o incumbente acomoda, revela-se como normal e obtém o pagamento de acomodação $e$ em todos os períodos restantes. Se luta nos primeiros períodos, os entrantes atualizam suas crenças na direção do tipo firme e ficam de fora, dando ao incumbente o pagamento de dissuasão $d>e$. Ao longo de $k$ períodos iniciais, o ganho acumulado de imitação é $k(d-e)$ antes que o desenrolar do período final force a acomodação. Para o investimento em reputação com sucesso probabilístico $q/100$, o valor líquido esperado é linear em $q$ e o limiar de investimento é $B q/100\ge C$.
 
-## Worked example
+## Exemplo resolvido
 
-A chain store operates for $T=3$ periods against successive entrants. A normal incumbent earns 30 per period when entrants stay out and 12 per period when they enter. By mimicking a tough type in the first 2 periods it keeps entrants out and gains $2(30-12)=36$ relative to accommodating immediately. If building that reputation requires a commitment cost $C=25$, the net gain is $36-25=11$, so reputation building is worthwhile. In a longer horizon the gain scales with the number of early periods while the final period still unravels.
+Uma loja em cadeia opera por $T=3$ períodos contra entrantes sucessivos. Um incumbente normal ganha 30 por período quando os entrantes ficam de fora e 12 por período quando eles entram. Ao imitar um tipo firme nos 2 primeiros períodos, mantém os entrantes de fora e ganha $2(30-12)=36$ em relação a acomodar imediatamente. Se construir essa reputação exige um custo de compromisso $C=25$, o ganho líquido é $36-25=11$, então vale a pena construir a reputação. Em um horizonte mais longo, o ganho escala com o número de períodos iniciais, enquanto o período final ainda se desenrola.
 
-## Counterexample
+## Contraexemplo
 
-Reputation has no value in the final period if opponents know the game ends and the commitment type has measure zero by then. Backward induction on the last period makes the normal type accommodate, which destroys the signal value of toughness in the penultimate period, and in a purely finite game without persistent commitment types the unraveling can eliminate reputation completely. Reputation also fails to deter if entrants are sufficiently patient and can test the firm repeatedly.
+A reputação não tem valor no período final se os oponentes sabem que o jogo termina e o tipo comprometido tem medida zero nesse momento. A indução retroativa no último período faz o tipo normal acomodar, o que destrói o valor de sinal da firmeza no penúltimo período, e em um jogo puramente finito sem tipos comprometidos persistentes o desenrolar pode eliminar a reputação completamente. A reputação também falha em dissuadir se os entrantes são suficientemente pacientes e podem testar a empresa repetidamente.
 
-### Common mistake
+### Erro comum
 
-Students sometimes count deterrence benefit in every period including those after the type is revealed, or ignore the cost of mimicry. Separate the periods in which reputation changes beliefs from periods after revelation, and compare the expected benefit with the explicit investment cost.
+Os estudantes às vezes contam o benefício de dissuasão em todos os períodos, inclusive aqueles após o tipo ser revelado, ou ignoram o custo da imitação. Separe os períodos em que a reputação altera crenças dos períodos após a revelação, e compare o benefício esperado com o custo explícito do investimento.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Perfect Bayesian equilibrium and belief updating and Finitely repeated games and unraveling.
+Esta aula se baseia em Equilíbrio bayesiano perfeito e atualização de crenças e Jogos repetidos finitamente e desenrolar.

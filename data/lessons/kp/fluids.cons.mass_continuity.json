@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continuity in one-dimensional steady flow",
-    "section": "Continuity in one-dimensional steady flow",
+    "label": "Continuidade em escoamento unidimensional permanente",
+    "section": "Continuidade em escoamento unidimensional permanente",
     "subgoals": [
-      "Apply A1 v1 = A2 v2 to a contracting or expanding pipe",
-      "Compute outlet speed from diameter ratio and inlet speed",
-      "State the steady uniform-profile assumptions behind the one-dimensional relation"
+      "Aplicar A1 v1 = A2 v2 a um tubo em contração ou expansão",
+      "Calcular a velocidade de saída a partir da razão de diâmetros e da velocidade de entrada",
+      "Enunciar as hipóteses de perfil uniforme permanente por trás da relação unidimensional"
     ]
   },
   {
-    "label": "Continuity equation in differential form",
-    "section": "Continuity equation in differential form",
+    "label": "Equação da continuidade na forma diferencial",
+    "section": "Equação da continuidade na forma diferencial",
     "subgoals": [
-      "Write the differential continuity equation for compressible and incompressible flow",
-      "Compute the divergence of a three-dimensional velocity field",
-      "Interpret positive divergence as volumetric expansion rate"
+      "Escrever a equação da continuidade diferencial para escoamento compressível e incompressível",
+      "Calcular o divergente de um campo de velocidades tridimensional",
+      "Interpretar divergente positivo como taxa de expansão volumétrica"
     ]
   },
   {
-    "label": "Unsteady continuity and density change",
-    "section": "Unsteady continuity and density change",
+    "label": "Continuidade não permanente e variação de densidade",
+    "section": "Continuidade não permanente e variação de densidade",
     "subgoals": [
-      "Apply integral mass conservation to a well-mixed tank of fixed volume",
-      "Compute the rate of density change from inlet and outlet mass flow rates",
-      "Explain the uniform density and rigid volume assumptions"
+      "Aplicar a conservação integral de massa a um tanque de volume fixo bem misturado",
+      "Calcular a taxa de variação da densidade a partir das vazões mássicas de entrada e saída",
+      "Explicar as hipóteses de densidade uniforme e volume rígido"
     ]
   }
 ]

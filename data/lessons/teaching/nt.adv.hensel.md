@@ -1,13 +1,13 @@
-# Hensel's Lemma
+# Lema de Hensel
 
-## Lifting a Root
+## Elevando uma Raiz
 
-Hensel's lemma lifts a solution of a polynomial congruence modulo a prime to a solution modulo higher powers of that prime. The derivative at the known root controls the lifting. When the derivative is nonzero modulo the prime, the lift is unique at each stage and the root survives to every power.
+O lema de Hensel eleva uma solução de uma congruência polinomial módulo um primo a uma solução módulo potências mais altas desse primo. A derivada na raiz conhecida controla a elevação. Quando a derivada é não nula módulo o primo, a elevação é única em cada etapa e a raiz sobrevive a todas as potências.
 
-## The Correction Step
+## O Passo de Correção
 
-The correction step is a linear congruence. If r solves f of x congruent to zero modulo p, write the lifted root as r plus p t. Expanding f and dividing by p gives a congruence for t modulo p, and the coefficient is the derivative f prime of r. Solving that linear congruence produces the next digit of the lifted root.
+O passo de correção é uma congruência linear. Se \(r\) resolve \(f(x) \equiv 0 \pmod{p}\), escreva a raiz elevada como \(r + p t\). Expandindo \(f\) e dividindo por \(p\), obtém-se uma congruência para \(t\) módulo \(p\), e o coeficiente é a derivada \(f'(r)\). Resolver essa congruência linear produz o próximo dígito da raiz elevada.
 
-## When Lifting Fails
+## Quando a Elevação Falha
 
-Lifting can fail when the derivative vanishes modulo the prime. A repeated root may split, persist or disappear as the modulus grows, and the simple correction formula no longer determines a unique lift. Recognising this case matters in algorithms that solve polynomial congruences and in the factorisation of polynomials over the p-adic numbers.
+A elevação pode falhar quando a derivada se anula módulo o primo. Uma raiz repetida pode se dividir, persistir ou desaparecer à medida que o módulo cresce, e a fórmula simples de correção deixa de determinar uma elevação única. Reconhecer esse caso é importante em algoritmos que resolvem congruências polinomiais e na fatoração de polinômios sobre os números \(p\)-ádicos.

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Left Multiplication",
-    "section": "Left Multiplication",
+    "label": "Multiplicação à Esquerda",
+    "section": "Multiplicação à Esquerda",
     "subgoals": [
-      "Let a group act on itself by left multiplication.",
-      "The action is faithful because only the identity fixes every element."
+      "Faça um grupo agir sobre si mesmo por multiplicação à esquerda.",
+      "A ação é fiel porque apenas a identidade fixa todos os elementos."
     ]
   },
   {
-    "label": "The Symmetric Group",
-    "section": "The Symmetric Group",
+    "label": "O Grupo Simétrico",
+    "section": "O Grupo Simétrico",
     "subgoals": [
-      "If the group has n elements, the permutations act on n symbols.",
-      "The image is therefore a subgroup of the symmetric group on n symbols."
+      "Se o grupo tem n elementos, as permutações agem sobre n símbolos.",
+      "A imagem é, portanto, um subgrupo do grupo simétrico sobre n símbolos."
     ]
   },
   {
-    "label": "What the Theorem Says",
-    "section": "What the Theorem Says",
+    "label": "O que o Teorema Afirma",
+    "section": "O que o Teorema Afirma",
     "subgoals": [
-      "Cayley's theorem gives an embedding, not a classification.",
-      "It shows that permutation groups are universal examples of groups."
+      "O teorema de Cayley fornece um mergulho, não uma classificação.",
+      "Ele mostra que os grupos de permutações são exemplos universais de grupos."
     ]
   }
 ]

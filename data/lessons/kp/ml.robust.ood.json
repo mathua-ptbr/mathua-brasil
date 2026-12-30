@@ -1,29 +1,29 @@
 [
   {
-    "label": "The score",
-    "section": "The score",
+    "label": "A pontuação",
+    "section": "A pontuação",
     "subgoals": [
-      "Pick a score",
-      "Rank the inputs",
-      "Read the tail"
+      "Escolher uma pontuação",
+      "Ordenar as entradas",
+      "Ler a cauda"
     ]
   },
   {
-    "label": "The threshold",
-    "section": "The threshold",
+    "label": "O limiar",
+    "section": "O limiar",
     "subgoals": [
-      "Move the threshold",
-      "Trade the two rates",
-      "Choose an operating point"
+      "Mover o limiar",
+      "Trocar as duas taxas",
+      "Escolher um ponto de operação"
     ]
   },
   {
-    "label": "The evaluation",
-    "section": "The evaluation",
+    "label": "A avaliação",
+    "section": "A avaliação",
     "subgoals": [
-      "Compute AUROC",
-      "Ignore the base rate",
-      "Compare scores"
+      "Calcular a AUROC",
+      "Ignorar a taxa base",
+      "Comparar pontuações"
     ]
   }
 ]

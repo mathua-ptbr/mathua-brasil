@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pratt certificates",
-    "section": "Pratt certificates",
+    "label": "Certificados de Pratt",
+    "section": "Certificados de Pratt",
     "subgoals": [
-      "Exhibit a primitive root",
-      "Factor p minus one",
-      "Recurse on factors"
+      "Exibir uma raiz primitiva",
+      "Fatorar p menos um",
+      "Recorrer sobre os fatores"
     ]
   },
   {
-    "label": "Certificate size",
-    "section": "Certificate size",
+    "label": "Tamanho do certificado",
+    "section": "Tamanho do certificado",
     "subgoals": [
-      "Count prime factors",
-      "Count multiplicity",
-      "Compare smooth and rough cases"
+      "Contar fatores primos",
+      "Contar a multiplicidade",
+      "Comparar os casos suave e áspero"
     ]
   },
   {
-    "label": "Verification",
-    "section": "Verification",
+    "label": "Verificação",
+    "section": "Verificação",
     "subgoals": [
-      "Check the order",
-      "Verify a factor",
-      "Bound the work"
+      "Verificar a ordem",
+      "Verificar um fator",
+      "Limitar o trabalho"
     ]
   }
 ]

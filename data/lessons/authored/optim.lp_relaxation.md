@@ -1,17 +1,17 @@
-# LP relaxation
+# Relaxação de PL
 
-The LP relaxation drops the integrality restriction and solves the remaining linear program. Its optimal value bounds the integer optimum, providing a lower bound for a minimization and an upper bound for a maximization. The gap between the two measures how much the integer restriction costs.
+A relaxação de PL abandona a restrição de integralidade e resolve o programa linear restante. Seu valor ótimo limita o ótimo inteiro, fornecendo uma cota inferior para um problema de minimização e uma cota superior para um de maximização. A diferença entre as duas medidas indica quanto custa a restrição de integralidade.
 
-## Solving a relaxation
+## Resolvendo uma relaxação
 
-Remove the integer domains, keep the linear constraints and solve the resulting linear program. If the optimal solution happens to be integral, it is also optimal for the integer problem. Otherwise it supplies a bound and a starting point for branching.
+Remova os domínios inteiros, mantenha as restrições lineares e resolva o programa linear resultante. Se a solução ótima for inteira, ela também é ótima para o problema inteiro. Caso contrário, ela fornece uma cota e um ponto de partida para o ramificação.
 
-## Comparing bounds
+## Comparando cotas
 
-For a minimization, the relaxation value is at most the integer value. The difference is the integrality gap for that instance. Comparing the relaxation of two formulations of the same problem shows which one is tighter, and the tighter one prunes more in a branch-and-bound search.
+Para uma minimização, o valor da relaxação é no máximo o valor inteiro. A diferença é a lacuna de integralidade para aquela instância. Comparar a relaxação de duas formulações do mesmo problema mostra qual delas é mais justa, e a mais justa poda mais em uma busca de branch-and-bound.
 
-## Testing an integrality gap
+## Testando uma lacuna de integralidade
 
-Compute the relaxation value and an integer feasible value. The gap is their difference, and a zero gap certifies that the integer solution is optimal. A positive gap says only that the integer solution may be improvable, not that it is.
+Calcule o valor da relaxação e um valor inteiro viável. A lacuna é a diferença entre eles, e uma lacuna nula certifica que a solução inteira é ótima. Uma lacuna positiva diz apenas que a solução inteira pode ser melhorada, não que ela é.
 
-The relaxation is the main source of bounds in discrete optimization. Every branch-and-bound node, every rounding argument and every integrality gap claim starts from it.
+A relaxação é a principal fonte de cotas em otimização discreta. Todo nó de branch-and-bound, todo argumento de arredondamento e toda afirmação sobre lacuna de integralidade parte dela.

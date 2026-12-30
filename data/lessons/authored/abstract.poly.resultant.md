@@ -1,19 +1,19 @@
-# Resultants
+# Resultantes
 
-Resultants studies the resultant detects a common root of two polynomials without solving them. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O estudo das resultantes mostra que a resultante detecta uma raiz comum de dois polinômios sem resolvê-los. A aula separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## The resultant of two linear polynomials
+## A resultante de dois polinômios lineares
 
-The resultant of two linear polynomials starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A resultante de dois polinômios lineares parte dos objetos que a definem. Identifique o que é dado, enunciar a relação que a governa e verificar as hipóteses antes de substituir números.
 
-## Common roots
+## Raízes comuns
 
-Common roots carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Raízes comuns realiza o cálculo. Trabalhe com dados explícitos e pequenos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The product formula
+## A fórmula do produto
 
-The product formula interprets the result and checks it against the definition. Compare with a second example and state what the answer means in resultants.
+A fórmula do produto interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e diga o que a resposta significa em resultantes.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

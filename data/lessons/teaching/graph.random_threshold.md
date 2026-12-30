@@ -1,15 +1,15 @@
-# Random Graph Thresholds
+# Limiares em Grafos Aleatórios
 
-**Random graph G(n,p):** The Erdős–Rényi model $G(n,p)$ has $n$ labelled vertices, and each of the $\binom{n}{2}$ possible edges is present independently with probability $p$.
+**Grafo aleatório G(n,p):** O modelo de Erdős–Rényi $G(n,p)$ tem $n$ vértices rotulados, e cada uma das $\binom{n}{2}$ arestas possíveis está presente de forma independente com probabilidade $p$.
 
-## The model G(n,p)
+## O modelo G(n,p)
 
-In $G(n,p)$ the edge count is a binomial random variable with $\binom{n}{2}$ trials and success probability $p$, so on average there are $p \binom{n}{2}$ edges. The degree of a vertex is binomial with $n-1$ trials. A property is called monotone when adding edges cannot destroy it, and a threshold is a value of $p$ around which the probability of the property jumps from near zero to near one for large $n$.
+Em $G(n,p)$ o número de arestas é uma variável aleatória binomial com $\binom{n}{2}$ tentativas e probabilidade de sucesso $p$, então em média há $p \binom{n}{2}$ arestas. O grau de um vértice é binomial com $n-1$ tentativas. Uma propriedade é chamada monótona quando adicionar arestas não pode destruí-la, e um limiar é um valor de $p$ em torno do qual a probabilidade da propriedade salta de perto de zero para perto de um para $n$ grande.
 
-## Worked: the giant component
+## Resolvido: a componente gigante
 
-At $p = c/n$ the behaviour depends on the constant $c$. When $c < 1$ every component has size $O(\log n)$, and when $c > 1$ a unique component of size linear in $n$ appears and coexists with small components. This phase transition at $c = 1$ is the Erdős–Rényi threshold for a giant component, and it is the sharpest early result about $G(n,p)$.
+Em $p = c/n$ o comportamento depende da constante $c$. Quando $c < 1$ toda componente tem tamanho $O(\log n)$, e quando $c > 1$ surge uma componente única de tamanho linear em $n$ que coexiste com componentes pequenas. Essa transição de fase em $c = 1$ é o limiar de Erdős–Rényi para uma componente gigante, e é o resultado inicial mais preciso sobre $G(n,p)$.
 
-## Connectivity and isolated vertices
+## Conexidade e vértices isolados
 
-The threshold for $G(n,p)$ to be connected is $p = (\log n)/n$, later than the giant-component threshold. The reason is the last small obstruction: isolated vertices. Just below $(\log n)/n$ the expected number of isolated vertices is still large, so the graph is disconnected with high probability, and just above it the graph becomes connected. Many thresholds are explained by the disappearance of a specific small forbidden configuration.
+O limiar para $G(n,p)$ ser conexo é $p = (\log n)/n$, posterior ao limiar da componente gigante. A razão é o último pequeno obstáculo: vértices isolados. Logo abaixo de $(\log n)/n$ o número esperado de vértices isolados ainda é grande, então o grafo é desconexo com alta probabilidade, e logo acima dele o grafo se torna conexo. Muitos limiares são explicados pelo desaparecimento de uma configuração proibida pequena e específica.

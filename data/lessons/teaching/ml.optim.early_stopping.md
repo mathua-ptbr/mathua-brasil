@@ -1,19 +1,19 @@
-# Early stopping
+# Parada antecipada
 
-## Validation monitoring
+## Monitoramento da validação
 
-Early stopping monitors a validation metric during training and ends the run when the metric has not improved for a fixed number of epochs. That number is the patience.
+A parada antecipada monitora uma métrica de validação durante o treinamento e encerra a execução quando a métrica não melhora por um número fixo de épocas. Esse número é a paciência.
 
-If the best validation epoch is b and the patience is p, training stops at epoch b plus p. The final model is usually the checkpoint from epoch b rather than the last epoch.
+Se a melhor época de validação é b e a paciência é p, o treinamento para na época b mais p. O modelo final costuma ser o checkpoint da época b, e não o da última época.
 
-## Why it works
+## Por que funciona
 
-Training error usually keeps falling while validation error eventually rises, which is the signature of overfitting. Stopping near the minimum of the validation curve keeps the model before that turn.
+O erro de treinamento geralmente continua caindo enquanto o erro de validação acaba subindo, o que é a assinatura do sobreajuste (overfitting). Parar próximo do mínimo da curva de validação mantém o modelo antes dessa inversão.
 
-Early stopping acts as a form of regularisation because it limits how far the parameters can move from their initial values. It is cheap because it needs no change to the training objective.
+A parada antecipada atua como uma forma de regularização, pois limita o quanto os parâmetros podem se afastar de seus valores iniciais. É barata porque não exige nenhuma mudança no objetivo de treinamento.
 
-## Bookkeeping
+## Contabilidade
 
-If training is allowed to run to a fixed budget of T epochs, stopping at epoch b plus p saves T minus b minus p epochs compared with using the whole budget.
+Se o treinamento pode rodar até um orçamento fixo de T épocas, parar na época b mais p economiza T menos b menos p épocas em comparação com usar o orçamento inteiro.
 
-The best checkpoint is restored after stopping. Resuming from that point with a lower learning rate is a common alternative to a single stopping decision.
+O melhor checkpoint é restaurado após a parada. Retomar a partir desse ponto com uma taxa de aprendizado menor é uma alternativa comum a uma única decisão de parada.

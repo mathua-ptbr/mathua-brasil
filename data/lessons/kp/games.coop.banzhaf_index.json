@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pivotal coalitions and raw Banzhaf counts",
-    "section": "Pivotal coalitions and raw Banzhaf counts",
+    "label": "Coalizões decisivas e contagens brutas de Banzhaf",
+    "section": "Coalizões decisivas e contagens brutas de Banzhaf",
     "subgoals": [
-      "Identify pivotal coalitions in a small weighted voting game",
-      "Apply the quota-crossing inequality to count pivotal coalitions",
-      "Explain why weights alone do not determine power"
+      "Identificar coalizões decisivas em um pequeno jogo de votação ponderada",
+      "Aplicar a desigualdade de ultrapassagem da cota para contar coalizões decisivas",
+      "Explicar por que os pesos sozinhos não determinam o poder"
     ]
   },
   {
-    "label": "Total pivotal counts and normalization",
-    "section": "Total pivotal counts and normalization",
+    "label": "Contagens decisivas totais e normalização",
+    "section": "Contagens decisivas totais e normalização",
     "subgoals": [
-      "Compute total raw Banzhaf counts across players",
-      "Normalize a raw count by the total pivotal count",
-      "Compare normalized indices across players"
+      "Calcular as contagens brutas totais de Banzhaf entre os jogadores",
+      "Normalizar uma contagem bruta pela contagem decisiva total",
+      "Comparar os índices normalizados entre os jogadores"
     ]
   },
   {
-    "label": "Banzhaf power percentages",
-    "section": "Banzhaf power percentages",
+    "label": "Porcentagens de poder de Banzhaf",
+    "section": "Porcentagens de poder de Banzhaf",
     "subgoals": [
-      "Convert raw Banzhaf counts to percentage power indices",
-      "Check that normalized indices sum to one",
-      "Round a normalized index under a stated convention"
+      "Converter contagens brutas de Banzhaf em índices percentuais de poder",
+      "Verificar que os índices normalizados somam um",
+      "Arredondar um índice normalizado segundo uma convenção estabelecida"
     ]
   }
 ]

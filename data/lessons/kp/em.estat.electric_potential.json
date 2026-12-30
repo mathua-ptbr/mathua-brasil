@@ -1,29 +1,29 @@
 [
   {
-    "label": "Potential of point charges and superposition",
-    "section": "Potential of point charges and superposition",
+    "label": "Potencial de cargas puntiformes e superposição",
+    "section": "Potencial de cargas puntiformes e superposição",
     "subgoals": [
-      "Compute scalar electric potential of a point charge with reference at infinity",
-      "Superpose signed point-charge potentials algebraically at a target point",
-      "Verify that potential vanishes where positive and negative q/r terms cancel"
+      "Calcular o potencial elétrico escalar de uma carga puntiforme com referência no infinito",
+      "Superpor algebricamente os potenciais de cargas puntiformes com sinal em um ponto alvo",
+      "Verificar que o potencial se anula onde os termos positivos e negativos de q/r se cancelam"
     ]
   },
   {
-    "label": "Work done moving a charge across a potential difference",
-    "section": "Work done moving a charge across a potential difference",
+    "label": "Trabalho realizado ao mover uma carga através de uma diferença de potencial",
+    "section": "Trabalho realizado ao mover uma carga através de uma diferença de potencial",
     "subgoals": [
-      "Calculate external work q delta-V to move a charge between two potentials",
-      "Distinguish the sign of field work from external-agent work",
-      "Relate potential drop to kinetic energy gained by an unconstrained charge"
+      "Calcular o trabalho externo q delta-V para mover uma carga entre dois potenciais",
+      "Distinguir o sinal do trabalho do campo do trabalho do agente externo",
+      "Relacionar a queda de potencial à energia cinética adquirida por uma carga livre"
     ]
   },
   {
-    "label": "Recovering the electric field from potential gradients",
-    "section": "Recovering the electric field from potential gradients",
+    "label": "Recuperando o campo elétrico a partir de gradientes de potencial",
+    "section": "Recuperando o campo elétrico a partir do gradiente do potencial",
     "subgoals": [
-      "Differentiate a multivariable potential to obtain electric field components via E = -grad V",
-      "Determine uniform electric field magnitude from plate voltage and separation",
-      "Interpret field direction as pointing toward lower electric potential"
+      "Derivar um potencial de várias variáveis para obter as componentes do campo elétrico via E = -grad V",
+      "Determinar o módulo do campo elétrico uniforme a partir da tensão e da separação entre placas",
+      "Interpretar a direção do campo como apontando para o potencial elétrico menor"
     ]
   }
 ]

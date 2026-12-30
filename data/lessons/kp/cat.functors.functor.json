@@ -1,29 +1,29 @@
 [
   {
-    "label": "Functoriality and discrete categories",
-    "section": "Functoriality and discrete categories",
+    "label": "Funcionalidade e categorias discretas",
+    "section": "Functorialidade e categorias discretas",
     "subgoals": [
-      "State the definition and hypotheses in functoriality and discrete categories",
-      "Compute the finite count or construction in functoriality and discrete categories",
-      "Test a boundary case or counterexample for functoriality and discrete categories"
+      "Enunciar a definição e as hipóteses em funcionalidade e categorias discretas",
+      "Calcular a contagem finita ou a construção em funcionalidade e categorias discretas",
+      "Testar um caso limite ou contraexemplo para funcionalidade e categorias discretas"
     ]
   },
   {
-    "label": "Functors between thin categories",
-    "section": "Functors between thin categories",
+    "label": "Funtores entre categorias finas",
+    "section": "Funtores entre categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in functors between thin categories",
-      "Compute the finite count or construction in functors between thin categories",
-      "Test a boundary case or counterexample for functors between thin categories"
+      "Enunciar a definição e as hipóteses em funtores entre categorias finas",
+      "Calcular a contagem finita ou a construção em funtores entre categorias finas",
+      "Testar um caso limite ou contraexemplo para funtores entre categorias finas"
     ]
   },
   {
-    "label": "Functors between one-object categories",
-    "section": "Functors between one-object categories",
+    "label": "Funtores entre categorias com um único objeto",
+    "section": "Funtores entre categorias com um único objeto",
     "subgoals": [
-      "State the definition and hypotheses in functors between one-object categories",
-      "Compute the finite count or construction in functors between one-object categories",
-      "Test a boundary case or counterexample for functors between one-object categories"
+      "Enunciar a definição e as hipóteses em funtores entre categorias com um único objeto",
+      "Calcular a contagem finita ou a construção em funtores entre categorias com um único objeto",
+      "Testar um caso limite ou contraexemplo para funtores entre categorias com um único objeto"
     ]
   }
 ]

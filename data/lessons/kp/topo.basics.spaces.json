@@ -1,29 +1,29 @@
 [
   {
-    "label": "What a Topology Is",
-    "section": "What a Topology Is",
+    "label": "O que é uma topologia",
+    "section": "O que é uma topologia",
     "subgoals": [
-      "Explain what a topology is.",
-      "Use topological spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar o que é uma topologia.",
+      "Usar espaços topológicos em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Comparing Topologies",
-    "section": "Comparing Topologies",
+    "label": "Comparando topologias",
+    "section": "Comparando topologias",
     "subgoals": [
-      "Explain comparing topologies.",
-      "Use topological spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a comparação de topologias.",
+      "Usar espaços topológicos em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Open Sets in Practice",
-    "section": "Open Sets in Practice",
+    "label": "Conjuntos abertos na prática",
+    "section": "Conjuntos abertos na prática",
     "subgoals": [
-      "Explain open sets in practice.",
-      "Use topological spaces in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar conjuntos abertos na prática.",
+      "Usar espaços topológicos em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   }
 ]

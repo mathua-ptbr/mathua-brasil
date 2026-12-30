@@ -1,17 +1,17 @@
-# Delay differential equations
+# Equações diferenciais com retardo
 
-A delay differential equation uses a past value of the solution. The history on the delay interval must be prescribed.
+Uma equação diferencial com retardo usa um valor passado da solução. O histórico no intervalo de retardo deve ser prescrito.
 
-## Evaluate the history function
+## Calcular o valor da função histórico
 
-Before the initial time the solution is given by a history function. The delay equation reads that past value. The history is part of the data, not an initial condition at one point.
+Antes do instante inicial, a solução é dada por uma função histórico. A equação com retardo lê esse valor passado. O histórico faz parte dos dados, não é uma condição inicial em um único ponto.
 
-## Advance one delay step
+## Avançar um passo de retardo
 
-On the first interval the delayed term is known from the history. The equation becomes an ordinary differential equation on that interval. Its endpoint supplies the history for the next interval.
+No primeiro intervalo, o termo com retardo é conhecido a partir do histórico. A equação se torna uma equação diferencial ordinária nesse intervalo. Seu ponto final fornece o histórico para o próximo intervalo.
 
-## Find the characteristic roots
+## Encontrar as raízes características
 
-Substitute an exponential into the linear delay equation. The characteristic equation contains an exponential of minus lambda times the delay. It usually has infinitely many roots.
+Substitua uma exponencial na equação linear com retardo. A equação característica contém uma exponencial de menos lambda vezes o retardo. Ela geralmente tem infinitas raízes.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

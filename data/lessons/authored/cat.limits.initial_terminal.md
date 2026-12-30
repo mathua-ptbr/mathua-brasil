@@ -1,41 +1,41 @@
-# Initial and terminal objects
+# Objetos inicial e terminal
 
-An initial object has exactly one morphism to every object, while a terminal object has exactly one morphism from every object. These are the empty limit and empty colimit and they anchor universal constructions such as products and coproducts. This lesson defines initial and terminal objects, counts morphisms from and into them and discusses uniqueness up to isomorphism versus actual nonuniqueness.
+Um objeto inicial tem exatamente um morfismo para cada objeto, enquanto um objeto terminal tem exatamente um morfismo vindo de cada objeto. Estes são o limite vazio e o colimite vazio e ancoram construções universais como produtos e coprodutos. Esta aula define objetos inicial e terminal, conta morfismos de e para eles e discute unicidade a menos de isomorfismo versus não unicidade efetiva.
 
-## Definition and notation
+## Definição e notação
 
-In a category $\mathcal{C}$, an object 0 is **initial** if for every object $x$ there is exactly one morphism $0\to x$. An object 1 is **terminal** if for every object $x$ there is exactly one morphism $x\to 1$. An object that is both initial and terminal is called a **zero object**. Initial and terminal objects are dual notions under passage to the opposite category.
+Em uma categoria $\mathcal{C}$, um objeto 0 é **inicial** se, para todo objeto $x$, existe exatamente um morfismo $0\to x$. Um objeto 1 é **terminal** se, para todo objeto $x$, existe exatamente um morfismo $x\to 1$. Um objeto que é simultaneamente inicial e terminal é chamado de **objeto zero**. Objetos inicial e terminal são noções duais sob passagem à categoria oposta.
 
-## Initial and terminal objects
+## Objetos inicial e terminal
 
-In the thin category of a product partial order on chains of $a$ and $b$ elements, the bottom element is initial and the top element is terminal. Since the category is thin, there is exactly one morphism from the initial object to each of the $ab$ objects, so there are $ab$ morphisms out of the initial object in total. Likewise there are $ab$ morphisms into the terminal object in total.
+Na categoria fina de uma ordem parcial produto sobre cadeias de $a$ e $b$ elementos, o elemento mínimo é inicial e o elemento máximo é terminal. Como a categoria é fina, existe exatamente um morfismo do objeto inicial para cada um dos $ab$ objetos, de modo que há $ab$ morfismos saindo do objeto inicial no total. Analogamente, há $ab$ morfismos entrando no objeto terminal no total.
 
-## Morphisms out of an initial object
+## Morfismos saindo de um objeto inicial
 
-The defining property quantifies over all objects: for each object $x$ the hom-set from the initial object is a singleton. In a thin category this is automatic for the bottom element because comparability holds in one direction and thinness limits the hom-set to one element. In a general category the existence of the unique morphism is a genuine universal property and need not follow from thinness.
+A propriedade que define quantifica sobre todos os objetos: para cada objeto $x$, o conjunto de morfismos a partir do objeto inicial é um singleton. Em uma categoria fina, isso é automático para o elemento mínimo, pois a comparabilidade vale em uma direção e a finura limita o conjunto de morfismos a um elemento. Em uma categoria geral, a existência do morfismo único é uma propriedade universal genuína e não precisa decorrer da finura.
 
-## Uniqueness and nonuniqueness of initial objects
+## Unicidade e não unicidade de objetos iniciais
 
-Any two initial objects are isomorphic and the isomorphism between them is unique, but a category can have many initial objects that are all isomorphic to one another. The indiscrete category on $n$ objects has exactly one morphism between every ordered pair of objects. Every object has a unique morphism to every other object, so every one of the $n$ objects is initial and also terminal.
+Quaisquer dois objetos iniciais são isomorfos e o isomorfismo entre eles é único, mas uma categoria pode ter muitos objetos iniciais que são todos isomorfos entre si. A categoria indiscreta sobre $n$ objetos tem exatamente um morfismo entre cada par ordenado de objetos. Todo objeto tem um morfismo único para todo outro objeto, de modo que cada um dos $n$ objetos é inicial e também terminal.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** If 0 and $0'$ are both initial objects, then there is a unique isomorphism $0\to0'$. Dually, any two terminal objects are uniquely isomorphic.
+**Proposição.** Se 0 e $0'$ são ambos objetos iniciais, então existe um isomorfismo único $0\to0'$. Dualmente, quaisquer dois objetos terminais são unicamente isomorfos.
 
-- Proof. By initiality of 0 there is a unique morphism $f:0\to0'$ and by initiality of $0'$ there is a unique morphism $g:0'\to0$. The composite $g\circ f:0\to0$ is an endomorphism of 0. By initiality of 0 the only morphism from 0 to itself is the identity $1_0$, so $g\circ f=1_0$. Similarly $f\circ g=1_{0'}$, so $f$ and $g$ are inverse isomorphisms. Uniqueness follows because any isomorphism between initial objects is in particular a morphism between them and such a morphism is unique. The terminal case is dual.
+- Prova. Pela inicialidade de 0, existe um morfismo único $f:0\to0'$ e, pela inicialidade de $0'$, existe um morfismo único $g:0'\to0$. A composta $g\circ f:0\to0$ é um endomorfismo de 0. Pela inicialidade de 0, o único morfismo de 0 para si mesmo é a identidade $1_0$, logo $g\circ f=1_0$. De modo análogo, $f\circ g=1_{0'}$, de modo que $f$ e $g$ são isomorfismos inversos. A unicidade decorre do fato de que qualquer isomorfismo entre objetos iniciais é, em particular, um morfismo entre eles, e tal morfismo é único. O caso terminal é dual.
 
-## Worked example
+## Exemplo resolvido
 
-In the product of a 3-element chain and a 4-element chain viewed as a thin category, there are $3\cdot4=12$ objects. The bottom element is initial, with 12 morphisms out of it in total. The top element is terminal, with 12 morphisms into it in total. In the indiscrete category on 5 objects, all 5 objects are initial and all 5 are terminal.
+No produto de uma cadeia de 3 elementos e uma cadeia de 4 elementos vistas como uma categoria fina, há $3\cdot4=12$ objetos. O elemento mínimo é inicial, com 12 morfismos saindo dele no total. O elemento máximo é terminal, com 12 morfismos entrando nele no total. Na categoria indiscreta sobre 5 objetos, todos os 5 objetos são iniciais e todos os 5 são terminais.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The category of sets has the empty set as initial object and any singleton as terminal object. The empty set is not terminal because for a nonempty set $X$ there is no function from $X$ to the empty set. A singleton is not initial because there is no function from a singleton to the empty set; consequently the category of sets has no zero object.
+A categoria dos conjuntos tem o conjunto vazio como objeto inicial e qualquer singleton como objeto terminal. O conjunto vazio não é terminal porque, para um conjunto não vazio $X$, não existe função de $X$ para o conjunto vazio. Um singleton não é inicial porque não existe função de um singleton para o conjunto vazio; consequentemente, a categoria dos conjuntos não tem objeto zero.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to assume that an initial object must be unique as an object. Initial objects are unique only up to unique isomorphism; in the indiscrete category on $n>1$ objects all objects are initial. Also the phrase 'the initial object' can hide the fact that the unique isomorphism class is what is unique.
+Um erro comum é supor que um objeto inicial deve ser único como objeto. Objetos iniciais são únicos apenas a menos de isomorfismo único; na categoria indiscreta sobre $n>1$ objetos, todos os objetos são iniciais. Além disso, a expressão "o objeto inicial" pode ocultar o fato de que a classe de isomorfismo única é o que é único.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on universal properties and opposite categories. It leads to products and coproducts, zero objects in additive categories and the empty limit and colimit.
+Esta aula se baseia em propriedades universais e categorias opostas. Ela conduz a produtos e coprodutos, objetos zero em categorias aditivas e o limite e o colimite vazios.

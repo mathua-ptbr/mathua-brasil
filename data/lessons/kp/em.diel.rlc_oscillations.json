@@ -1,29 +1,29 @@
 [
   {
-    "label": "Undamped LC natural angular frequency and period",
-    "section": "Undamped LC natural angular frequency and period",
+    "label": "Frequência angular natural e período de um circuito LC sem amortecimento",
+    "section": "Frequência angular natural e período do LC sem amortecimento",
     "subgoals": [
-      "Compute natural angular frequency omega_0 = 1/sqrt(L C) and linear frequency f_0",
-      "Relate peak capacitor energy to peak inductor current in an ideal LC oscillator",
-      "Check SI units verifying that sqrt(L C) has dimension of time"
+      "Calcular a frequência angular natural omega_0 = 1/sqrt(L C) e a frequência linear f_0",
+      "Relacionar a energia máxima no capacitor à corrente máxima no indutor em um oscilador LC ideal",
+      "Verificar as unidades do SI confirmando que sqrt(L C) tem dimensão de tempo"
     ]
   },
   {
-    "label": "Critical resistance and damping ratio in series RLC",
-    "section": "Critical resistance and damping ratio in series RLC",
+    "label": "Resistência crítica e fator de amortecimento em um RLC série",
+    "section": "Resistência crítica e fator de amortecimento no RLC em série",
     "subgoals": [
-      "Calculate critical resistance R_c = 2 sqrt(L/C) and damping rate gamma = R/(2L)",
-      "Classify a series RLC circuit as underdamped, critically damped or overdamped",
-      "Compute the quality factor Q = omega_0 / (2 gamma)"
+      "Calcular a resistência crítica R_c = 2 sqrt(L/C) e a taxa de amortecimento gamma = R/(2L)",
+      "Classificar um circuito RLC série como subamortecido, criticamente amortecido ou superamortecido",
+      "Calcular o fator de qualidade Q = omega_0 / (2 gamma)"
     ]
   },
   {
-    "label": "Underdamped RLC oscillation frequency",
-    "section": "Underdamped RLC oscillation frequency",
+    "label": "Frequência de oscilação de um RLC subamortecido",
+    "section": "Frequência de oscilação do RLC subamortecido",
     "subgoals": [
-      "Evaluate damped angular frequency omega_d = sqrt(omega_0^2 - gamma^2)",
-      "Describe the exponentially decaying sinusoidal envelope of underdamped charge",
-      "Verify that omega_d approaches omega_0 as resistance approaches zero"
+      "Calcular a frequência angular amortecida omega_d = sqrt(omega_0^2 - gamma^2)",
+      "Descrever a envoltória senoidal que decai exponencialmente da carga em um circuito subamortecido",
+      "Verificar que omega_d tende a omega_0 quando a resistência tende a zero"
     ]
   }
 ]

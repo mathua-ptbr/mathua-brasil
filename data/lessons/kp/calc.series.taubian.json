@@ -1,29 +1,29 @@
 [
   {
-    "label": "Tauberian implication",
-    "section": "Tauberian implication",
+    "label": "Implicação tauberiana",
+    "section": "Implicação tauberiana",
     "subgoals": [
-      "State the relation used in tauberian implication",
-      "Identify the quantities in the tauberian implication step",
-      "Carry out the tauberian implication computation"
+      "Enunciar a relação usada na implicação tauberiana",
+      "Identificar as grandezas na etapa da implicação tauberiana",
+      "Executar o cálculo da implicação tauberiana"
     ]
   },
   {
-    "label": "The condition",
-    "section": "The condition",
+    "label": "A condição",
+    "section": "A condição",
     "subgoals": [
-      "State the relation used in the condition",
-      "Identify the quantities in the the condition step",
-      "Carry out the the condition computation"
+      "Enunciar a relação usada na condição",
+      "Identificar as grandezas na etapa da condição",
+      "Executar o cálculo da condição"
     ]
   },
   {
-    "label": "A counterexample",
-    "section": "A counterexample",
+    "label": "Um contraexemplo",
+    "section": "Um contraexemplo",
     "subgoals": [
-      "State the relation used in a counterexample",
-      "Identify the quantities in the a counterexample step",
-      "Carry out the a counterexample computation"
+      "Enunciar a relação usada em um contraexemplo",
+      "Identificar as grandezas na etapa do contraexemplo",
+      "Executar o cálculo do contraexemplo"
     ]
   }
 ]

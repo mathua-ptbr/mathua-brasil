@@ -1,45 +1,45 @@
-# Bloom filters and false-positive tradeoffs
+# Filtros de Bloom e compromissos de falsos positivos
 
-Setting k hash bits per key in an m-bit array tests set membership with zero false negatives and tunable false-positive probability. This lesson develops Bloom filters and false-positive tradeoffs by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Definir k bits de hash por chave em um vetor de m bits testa a pertinência a um conjunto com zero falsos negativos e probabilidade de falso positivo ajustável. Esta aula desenvolve os filtros de Bloom e os compromissos de falsos positivos fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Bloom filters and false-positive tradeoffs: definitions and notation
+## Filtros de Bloom e compromissos de falsos positivos: definições e notação
 
-Setting k hash bits per key in an m-bit array tests set membership with zero false negatives and tunable false-positive probability. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Definir k bits de hash por chave em um vetor de m bits testa a pertinência a um conjunto com zero falsos negativos e probabilidade de falso positivo ajustável. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Bloom filters and false-positive tradeoffs: core result
+## Filtros de Bloom e compromissos de falsos positivos: resultado central
 
-The central claim for Bloom filters and false-positive tradeoffs is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Setting k hash bits per key in an m-bit array tests set membership with zero false negatives and tunable false-positive probability. The derivation below records the structural reason this works.
+A afirmação central sobre os filtros de Bloom e os compromissos de falsos positivos é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Definir k bits de hash por chave em um vetor de m bits testa a pertinência a um conjunto com zero falsos negativos e probabilidade de falso positivo ajustável. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Bloom filters and false-positive tradeoffs: worked patterns
+## Filtros de Bloom e compromissos de falsos positivos: padrões resolvidos
 
-Practice for Bloom filters and false-positive tradeoffs varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de filtros de Bloom e compromissos de falsos positivos varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Bloom filters and false-positive tradeoffs: Setting k hash bits per key in an m-bit array tests set membership with zero false negatives and tunable false-positive probability.
+Filtros de Bloom e compromissos de falsos positivos: definir k bits de hash por chave em um vetor de m bits testa a pertinência a um conjunto com zero falsos negativos e probabilidade de falso positivo ajustável.
 
-## Theorem
+## Teorema
 
-Under the definitions of Bloom filters and false-positive tradeoffs, every finite instance satisfies the characterization summarized here: Setting k hash bits per key in an m-bit array tests set membership with zero false negatives and tunable false-positive probability.
+Sob as definições de filtros de Bloom e compromissos de falsos positivos, toda instância finita satisfaz a caracterização aqui resumida: definir k bits de hash por chave em um vetor de m bits testa a pertinência a um conjunto com zero falsos negativos e probabilidade de falso positivo ajustável.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite encoding for Bloom filters and false-positive tradeoffs uses words of length 5 over an alphabet of 5 symbols. How many words are possible?
+Uma codificação finita para filtros de Bloom e compromissos de falsos positivos usa palavras de comprimento 5 sobre um alfabeto de 5 símbolos. Quantas palavras são possíveis?
 
-The answer is **3125**. Each of the 5 positions has 5 choices, giving 5 to the 5 = 3125 words.
+A resposta é **3125**. Cada uma das 5 posições tem 5 escolhas, o que dá 5 elevado a 5 = 3125 palavras.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Bloom filters and false-positive tradeoffs drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de filtros de Bloom e compromissos de falsos positivos abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Bloom filters and false-positive tradeoffs is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em filtros de Bloom e compromissos de falsos positivos é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Universal hash families and collision bounds. It provides the foundation for Counting Bloom and cuckoo membership filters.
+Esta aula se apoia em Famílias de hash universais e limites de colisão. Ela fornece a base para Filtros de Bloom com contagem e filtros de pertinência cuckoo.

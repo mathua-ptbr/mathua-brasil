@@ -1,46 +1,46 @@
-# Hattendorff's theorem and annual loss orthogonality
+# Teorema de Hattendorff e ortogonalidade das perdas anuais
 
-Hattendorff's theorem states that the annual allocated loss random variables of a life insurance policy are pairwise uncorrelated when reserves and premiums are set on a net premium basis. Consequently the variance of the total loss at issue equals the sum of the annual loss variances, with no covariance terms. The theorem simplifies reserve variability, risk-based capital and multi-year loss analysis.
+O teorema de Hattendorff afirma que as variáveis aleatórias de perda alocada anual de um seguro de vida são duas a duas não correlacionadas quando as reservas e os prêmios são estabelecidos com base no prêmio puro (líquido). Consequentemente, a variância da perda total na emissão é igual à soma das variâncias das perdas anuais, sem termos de covariância. O teorema simplifica a análise da variabilidade das reservas, do capital baseado em risco e da perda em múltiplos anos.
 
-## Variance of loss over two years by Hattendorff
+## Variância da perda ao longo de dois anos por Hattendorff
 
-Partition the total loss at issue into one-year components. For a policy in force at duration $k$, the annual loss is $D_k=(B-V_{k+1})(q_{x+k}-I_k)$, where $I_k$ indicates death during year $k$. Conditional on survival to $k$, $D_k$ has mean zero and variance $q_{x+k}(1-q_{x+k})(B-V_{k+1})^2$. For a two-year term policy with face $B$, death probabilities $q_0,q_1$, reserves $V_1$ after year one and $V_2=0$ after year two, Hattendorff gives $\operatorname{Var}(L_0)=v^2q_0(1-q_0)(B-V_1)^2+v^4p_0q_1(1-q_1)B^2$ with $p_0=1-q_0$.
+Divida a perda total na emissão em componentes de um ano. Para uma apólice em vigor na duração $k$, a perda anual é $D_k=(B-V_{k+1})(q_{x+k}-I_k)$, em que $I_k$ indica o óbito durante o ano $k$. Condicionada à sobrevivência até $k$, $D_k$ tem média zero e variância $q_{x+k}(1-q_{x+k})(B-V_{k+1})^2$. Para uma apólice temporária de dois anos com capital segurado $B$, probabilidades de morte $q_0,q_1$, reservas $V_1$ após o primeiro ano e $V_2=0$ após o segundo ano, Hattendorff fornece $\operatorname{Var}(L_0)=v^2q_0(1-q_0)(B-V_1)^2+v^4p_0q_1(1-q_1)B^2$ com $p_0=1-q_0$.
 
-## Orthogonality and total variance of annual losses
+## Ortogonalidade e variância total das perdas anuais
 
-Hattendorff orthogonality says the annual allocated losses are pairwise uncorrelated, so the variance of their sum is the sum of their variances. If three annual loss components have variances $1{,}200.50$, 800.25 and 400.10, the total variance is $1{,}200.50+800.25+400.10=2{,}400.85$, with no cross-year covariance terms. In the two-year example with $B=100{,}000$, $q_0=0.05$, $q_1=0.06$, $V_1=1{,}000$ and $i=0.05$, the first-year term is $v^2(0.05)(0.95)(99{,}000)^2=422{,}265{,}306$ and the second-year term is $v^4(0.95)(0.06)(0.94)(100{,}000)^2=440{,}803{,}986$, summing to $863{,}069{,}292$.
+A ortogonalidade de Hattendorff diz que as perdas alocadas anuais são duas a duas não correlacionadas, de modo que a variância de sua soma é a soma de suas variâncias. Se três componentes de perda anual têm variâncias $1{,}200.50$, 800,25 e 400,10, a variância total é $1{,}200.50+800.25+400.10=2{,}400.85$, sem termos de covariância entre anos. No exemplo de dois anos com $B=100{,}000$, $q_0=0.05$, $q_1=0.06$, $V_1=1{,}000$ e $i=0.05$, o termo do primeiro ano é $v^2(0.05)(0.95)(99{,}000)^2=422{,}265{,}306$ e o termo do segundo ano é $v^4(0.95)(0.06)(0.94)(100{,}000)^2=440{,}803{,}986$, somando $863{,}069{,}292$.
 
-## Conditional one-year loss variance
+## Variância condicional da perda de um ano
 
-Conditional on being alive at the start of a policy year, the annual loss variance is $v^2q(1-q)(B-V)^2$, where $B$ is the face amount, $V$ is the reserve held at the end of the year, $q$ is the one-year death probability and $i$ is the interest rate. With $B=100{,}000$, $V=2{,}000$, $q=0.02$ and $i=0.05$, $v=20/21$ and the variance is $(20/21)^2(0.02)(0.98)(98{,}000)^2=170{,}737{,}778$. Notice it is the end-of-year reserve $V$, not the starting reserve, that determines the net amount at risk during the year. Hattendorff uses these conditional variances additively across years when they are discounted to issue and weighted by survival probabilities.
+Condicionada a estar vivo no início de um ano de apólice, a variância da perda anual é $v^2q(1-q)(B-V)^2$, em que $B$ é o capital segurado, $V$ é a reserva mantida ao final do ano, $q$ é a probabilidade de morte em um ano e $i$ é a taxa de juros. Com $B=100{,}000$, $V=2{,}000$, $q=0.02$ e $i=0.05$, $v=20/21$ e a variância é $(20/21)^2(0.02)(0.98)(98{,}000)^2=170{,}737{,}778$. Observe que é a reserva ao final do ano $V$, e não a reserva inicial, que determina o valor líquido em risco durante o ano. Hattendorff usa essas variâncias condicionais de forma aditiva ao longo dos anos quando elas são descontadas para a emissão e ponderadas pelas probabilidades de sobrevivência.
 
-## Definition and notation
+## Definição e notação
 
-Hattendorff's theorem states that under net premium reserves and the associated net premium, the annual allocated loss random variables $\Lambda_k$ (discounted to issue) satisfy $\operatorname{Cov}(\Lambda_j,\Lambda_k)=0$ for $j\ne k$. Therefore $\operatorname{Var}(L_0)=\sum_k\operatorname{Var}(\Lambda_k)$. For a two-year term policy the formula is $\operatorname{Var}(L_0)=v^2q_0(1-q_0)(B-V_1)^2+v^4p_0q_1(1-q_1)B^2$. For one policy year the conditional variance is $v^2q(1-q)(B-V)^2$. The theorem requires the reserve recursion to hold with net premiums and $\mathrm{E}[\Lambda_k]=0$.
+O teorema de Hattendorff afirma que, sob reservas de prêmio puro (líquido) e o prêmio puro associado, as variáveis aleatórias de perda alocada anual $\Lambda_k$ (descontadas para a emissão) satisfazem $\operatorname{Cov}(\Lambda_j,\Lambda_k)=0$ para $j\ne k$. Portanto, $\operatorname{Var}(L_0)=\sum_k\operatorname{Var}(\Lambda_k)$. Para uma apólice temporária de dois anos, a fórmula é $\operatorname{Var}(L_0)=v^2q_0(1-q_0)(B-V_1)^2+v^4p_0q_1(1-q_1)B^2$. Para um ano de apólice, a variância condicional é $v^2q(1-q)(B-V)^2$. O teorema exige que a recursão da reserva seja válida com prêmios puros e $\mathrm{E}[\Lambda_k]=0$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Reserves and premiums satisfy the net premium recursion with the same mortality and interest assumptions used to define the annual losses.
-- The annual loss for year $k$ is defined conditional on survival to the start of that year and uses the reserve at the following duration.
-- Mortality is a binary death indicator with probability $q_{x+k}$ in each policy year, conditional on survival to the year start.
-- Benefit $B$ and reserve $V_{k+1}$ are fixed for the year, so the only randomness in the year's loss is whether death occurs.
+- As reservas e os prêmios satisfazem a recursão do prêmio puro com as mesmas hipóteses de mortalidade e juros usadas para definir as perdas anuais.
+- A perda anual do ano $k$ é definida condicionalmente à sobrevivência até o início desse ano e usa a reserva na duração seguinte.
+- A mortalidade é um indicador binário de óbito com probabilidade $q_{x+k}$ em cada ano de apólice, condicionada à sobrevivência até o início do ano.
+- O benefício $B$ e a reserva $V_{k+1}$ são fixos para o ano, de modo que a única aleatoriedade na perda do ano é a ocorrência ou não do óbito.
 
-## Derivation
+## Dedução
 
-Condition on survival to duration $k$ and let $I_k$ be the indicator of death during year $k$, so $\mathrm{E}[I_k\mid\text{alive at }k]=q_{x+k}$ and $\operatorname{Var}(I_k\mid\text{alive at }k)=q_{x+k}(1-q_{x+k})$. The year-$k$ loss is $D_k=v(B-V_{k+1})(I_k-q_{x+k})$ measured in time-$k$ values, with mean zero conditional on being alive. For $j<k$, the tower property gives $\mathrm{E}[D_jD_k]=\mathrm{E}[D_j\mathrm{E}[D_k\mid\text{information at }k]]=0$ because $\mathrm{E}[D_k\mid\text{alive at }k]=0$, and the same argument gives zero covariance. Discounting to issue multiplies $D_k$ by $v^k$ and survival to $k$ has probability ${}_k p_x$, producing the factor $v^{2(k+1)}{}_kp_x q_{x+k}(1-q_{x+k})(B-V_{k+1})^2$. Summing over $k$ and using the pairwise zero covariance gives the total variance.
+Condicione à sobrevivência até a duração $k$ e seja $I_k$ o indicador de óbito durante o ano $k$, de modo que $\mathrm{E}[I_k\mid\text{vivo em }k]=q_{x+k}$ e $\operatorname{Var}(I_k\mid\text{vivo em }k)=q_{x+k}(1-q_{x+k})$. A perda do ano $k$ é $D_k=v(B-V_{k+1})(I_k-q_{x+k})$ medida em valores no tempo $k$, com média zero condicionada a estar vivo. Para $j<k$, a propriedade da torre fornece $\mathrm{E}[D_jD_k]=\mathrm{E}[D_j\mathrm{E}[D_k\mid\text{informação em }k]]=0$ porque $\mathrm{E}[D_k\mid\text{vivo em }k]=0$, e o mesmo argumento fornece covariância nula. O desconto para a emissão multiplica $D_k$ por $v^k$ e a sobrevivência até $k$ tem probabilidade ${}_k p_x$, produzindo o fator $v^{2(k+1)}{}_kp_x q_{x+k}(1-q_{x+k})(B-V_{k+1})^2$. Somando em $k$ e usando a covariância nula dois a dois, obtém-se a variância total.
 
-## Worked example
+## Exemplo resolvido
 
-Take a two-year term policy with $B=100{,}000$, $q_0=0.05$, $q_1=0.06$, $V_1=1{,}000$, $V_2=0$ and $i=0.05$, so $v=20/21=0.952381$. The first-year variance term is $v^2(0.05)(0.95)(99{,}000)^2=0.907029(0.0475)(9{,}801{,}000{,}000)=422{,}265{,}306$. The second-year term is $v^4(0.95)(0.06)(0.94)(100{,}000)^2=0.822702(0.05358)(10^{10})=440{,}803{,}986$. Their sum is approximately $863{,}069{,}292$. For the one-year example with $q=0.02$, $B=100{,}000$ and $V=2{,}000$, $v^2(0.02)(0.98)(98{,}000)^2=170{,}737{,}778$, and adding three uncorrelated annual variances $1{,}200.50+800.25+400.10$ gives $2{,}400.85$.
+Considere uma apólice temporária de dois anos com $B=100{,}000$, $q_0=0.05$, $q_1=0.06$, $V_1=1{,}000$, $V_2=0$ e $i=0.05$, de modo que $v=20/21=0.952381$. O termo de variância do primeiro ano é $v^2(0.05)(0.95)(99{,}000)^2=0.907029(0.0475)(9{,}801{,}000{,}000)=422{,}265{,}306$. O termo do segundo ano é $v^4(0.95)(0.06)(0.94)(100{,}000)^2=0.822702(0.05358)(10^{10})=440{,}803{,}986$. A soma deles é aproximadamente $863{,}069{,}292$. Para o exemplo de um ano com $q=0.02$, $B=100{,}000$ e $V=2{,}000$, $v^2(0.02)(0.98)(98{,}000)^2=170{,}737{,}778$, e somando três variâncias anuais não correlacionadas $1{,}200.50+800.25+400.10$ obtém-se $2{,}400.85$.
 
-## Counterexample
+## Contraexemplo
 
-Hattendorff's orthogonality depends critically on the reserve recursion and the net premium. If reserves are not set so that the conditional expected annual loss is zero, the mean of $D_k$ conditional on survival is nonzero and cross-year covariances appear. For example, suppose a reserve $V_1$ is chosen arbitrarily rather than from the recursion; then the year-one loss has nonzero conditional mean, and its product with the year-two loss no longer vanishes under the tower property. Similarly, if the policy has lapses that depend on past investment returns, the annual losses are conditionally correlated through the shared economic environment and the simple sum-of-variances formula fails.
+A ortogonalidade de Hattendorff depende criticamente da recursão da reserva e do prêmio puro. Se as reservas não forem estabelecidas de modo que a perda anual esperada condicional seja zero, a média de $D_k$ condicionada à sobrevivência é não nula e surgem covariâncias entre anos. Por exemplo, suponha que uma reserva $V_1$ seja escolhida arbitrariamente em vez de pela recursão; então a perda do primeiro ano tem média condicional não nula, e seu produto com a perda do segundo ano deixa de se anular pela propriedade da torre. De modo semelhante, se a apólice tiver cancelamentos que dependam dos retornos passados de investimento, as perdas anuais ficam condicionalmente correlacionadas pelo ambiente econômico compartilhado e a fórmula simples da soma das variâncias falha.
 
-## Common mistake
+## Erro comum
 
-A common error is to add standard deviations rather than variances, or to include cross terms from actuarial present values that are already discounted inconsistently. Another mistake is to forget the survival factor ${}_k p_x$ and discount power $v^{2(k+1)}$ in multi-year formulas; for year two, the variance must be multiplied by the probability of surviving year one and by the square of the two-year discount factor. Learners also often compute $(B-V)^2$ using the reserve at the start of the year instead of $V_{k+1}$ at the end; the net amount at risk over the year depends on the reserve held at the end.
+Um erro comum é somar desvios padrão em vez de variâncias, ou incluir termos cruzados de valores atuais atuariais que já estão descontados de forma inconsistente. Outro erro é esquecer o fator de sobrevivência ${}_k p_x$ e a potência de desconto $v^{2(k+1)}$ nas fórmulas de múltiplos anos; para o segundo ano, a variância deve ser multiplicada pela probabilidade de sobreviver ao primeiro ano e pelo quadrado do fator de desconto de dois anos. Os estudantes também costumam calcular $(B-V)^2$ usando a reserva no início do ano em vez de $V_{k+1}$ no final; o valor líquido em risco ao longo do ano depende da reserva mantida ao final.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Recursive reserve relations and net amount at risk and Variance and covariance of random variables. It supports later risk aggregation and capital applications in the domain.
+Esta aula se baseia em Relações recursivas de reservas e valor líquido em risco e em Variância e covariância de variáveis aleatórias. Ela dá suporte a aplicações posteriores de agregação de risco e capital no domínio.

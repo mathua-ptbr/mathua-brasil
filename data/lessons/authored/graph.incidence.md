@@ -1,21 +1,21 @@
-# The incidence matrix
+# A matriz de incidência
 
-The incidence matrix records which vertex meets which edge, and its Gram matrix recovers the Laplacian.
+A matriz de incidência registra qual vértice encontra qual aresta, e sua matriz de Gram recupera o laplaciano.
 
-## The matrix
+## A matriz
 
-For a graph with \(n\) vertices and \(m\) edges, the incidence matrix \(B\) has size \(n\times m\). An entry is one when the vertex is an endpoint of the edge and zero otherwise.
+Para um grafo com \(n\) vértices e \(m\) arestas, a matriz de incidência \(B\) tem tamanho \(n\times m\). Uma entrada é um quando o vértice é uma extremidade da aresta e zero caso contrário.
 
-## The Gram matrix
+## A matriz de Gram
 
-The product \(BB^{T}\) equals \(D+A\), where \(D\) is the degree matrix and \(A\) the adjacency matrix. This identity is the reason the Laplacian \(D-A\) has a signed incidence version.
+O produto \(BB^{T}\) é igual a \(D+A\), onde \(D\) é a matriz de graus e \(A\) a matriz de adjacência. Essa identidade é a razão pela qual o laplaciano \(D-A\) tem uma versão de incidência com sinais.
 
-## Rank and components
+## Posto e componentes
 
-For a connected graph the incidence matrix has rank \(n-1\) over the reals. In general the rank is \(n-c\), where \(c\) is the number of connected components, and the null space records component indicators.
+Para um grafo conexo, a matriz de incidência tem posto \(n-1\) sobre os reais. Em geral, o posto é \(n-c\), onde \(c\) é o número de componentes conexas, e o espaço nulo registra os indicadores de componente.
 
-To check your understanding, size the matrix, multiply the incidence matrix and count the components.
+Para verificar sua compreensão, dimensione a matriz, multiplique a matriz de incidência e conte as componentes.
 
-Incidence ties edges to vertices, and multiplying by its transpose rebuilds the degree and adjacency data.
+A incidência liga arestas a vértices, e multiplicar pela sua transposta reconstrói os dados de grau e adjacência.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

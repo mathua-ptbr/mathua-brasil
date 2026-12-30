@@ -1,7 +1,7 @@
 [
   {
     "id": "em.estat.coulomb_law",
-    "label": "Coulomb's law and superposition of point charges",
+    "label": "Lei de Coulomb e superposição de cargas puntiformes",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "em.estat.electric_field",
-    "label": "Electric field and field lines",
+    "label": "Campo elétrico e linhas de campo",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -39,7 +39,7 @@
   },
   {
     "id": "em.estat.gauss_law",
-    "label": "Gauss's law for electric flux",
+    "label": "Lei de Gauss para o fluxo elétrico",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "em.estat.electric_potential",
-    "label": "Electric potential and conservative electrostatic fields",
+    "label": "Potencial elétrico e campos eletrostáticos conservativos",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -78,7 +78,7 @@
   },
   {
     "id": "em.estat.poisson_laplace",
-    "label": "Poisson and Laplace equations in electrostatics",
+    "label": "Equações de Poisson e de Laplace na eletrostática",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -98,7 +98,7 @@
   },
   {
     "id": "em.estat.energy_electrostatic",
-    "label": "Electrostatic potential energy and field energy density",
+    "label": "Energia potencial eletrostática e densidade de energia do campo",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -117,7 +117,7 @@
   },
   {
     "id": "em.estat.conductors_shielding",
-    "label": "Electrostatic equilibrium in conductors and shielding",
+    "label": "Equilíbrio eletrostático em condutores e blindagem",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -136,7 +136,7 @@
   },
   {
     "id": "em.estat.uniqueness_boundary",
-    "label": "Uniqueness theorems for electrostatic potentials",
+    "label": "Teoremas de unicidade para potenciais eletrostáticos",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -155,7 +155,7 @@
   },
   {
     "id": "em.estat.method_of_images",
-    "label": "Method of images in electrostatics",
+    "label": "Método das imagens na eletrostática",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -174,7 +174,7 @@
   },
   {
     "id": "em.estat.multipole_expansion",
-    "label": "Multipole expansion and electric dipoles",
+    "label": "Expansão multipolar e dipolos elétricos",
     "domain": "electromagnetism",
     "subdomain": "em.electrostatics",
     "grading_type": "numeric",
@@ -193,7 +193,7 @@
   },
   {
     "id": "em.diel.capacitance",
-    "label": "Capacitance and capacitor networks",
+    "label": "Capacitância e associação de capacitores",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -212,7 +212,7 @@
   },
   {
     "id": "em.diel.polarization_bound",
-    "label": "Dielectric polarization and bound charges",
+    "label": "Polarização de dielétricos e cargas de polarização",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -231,7 +231,7 @@
   },
   {
     "id": "em.diel.displacement_field",
-    "label": "Electric displacement D and linear dielectrics",
+    "label": "Deslocamento elétrico D e dielétricos lineares",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -250,7 +250,7 @@
   },
   {
     "id": "em.diel.boundary_conditions",
-    "label": "Electrostatic boundary conditions across dielectrics",
+    "label": "Condições de contorno eletrostáticas entre dielétricos",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -269,7 +269,7 @@
   },
   {
     "id": "em.diel.current_continuity",
-    "label": "Electric current density and charge continuity",
+    "label": "Densidade de corrente elétrica e continuidade da carga",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -288,7 +288,7 @@
   },
   {
     "id": "em.diel.ohms_law_resistance",
-    "label": "Ohm's law, resistivity and Joule heating",
+    "label": "Lei de Ohm, resistividade e efeito Joule",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -307,7 +307,7 @@
   },
   {
     "id": "em.diel.kirchhoff_laws",
-    "label": "Kirchhoff's junction and loop rules",
+    "label": "Leis dos nós e das malhas de Kirchhoff",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -326,7 +326,7 @@
   },
   {
     "id": "em.diel.rc_transients",
-    "label": "RC charging and discharging transients",
+    "label": "Transientes de carga e descarga em circuitos RC",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -346,7 +346,7 @@
   },
   {
     "id": "em.diel.rlc_oscillations",
-    "label": "RLC transient response and damping",
+    "label": "Resposta transitória e amortecimento em circuitos RLC",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -365,7 +365,7 @@
   },
   {
     "id": "em.diel.ac_impedance",
-    "label": "Phasors and AC complex impedance",
+    "label": "Fasores e impedância complexa em corrente alternada",
     "domain": "electromagnetism",
     "subdomain": "em.dielectrics_circuits",
     "grading_type": "numeric",
@@ -384,7 +384,7 @@
   },
   {
     "id": "em.mag.lorentz_force",
-    "label": "Magnetic Lorentz force and cyclotron motion",
+    "label": "Força de Lorentz magnética e movimento ciclotrônico",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -403,7 +403,7 @@
   },
   {
     "id": "em.mag.force_on_currents",
-    "label": "Magnetic force and torque on current loops",
+    "label": "Força e torque magnéticos sobre espiras de corrente",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -422,7 +422,7 @@
   },
   {
     "id": "em.mag.biot_savart",
-    "label": "Biot-Savart law for steady currents",
+    "label": "Lei de Biot-Savart para correntes estacionárias",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -441,7 +441,7 @@
   },
   {
     "id": "em.mag.ampere_law",
-    "label": "Ampere's circuital law and magnetostatic curl",
+    "label": "Lei de Ampère e rotacional magnetostático",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -461,7 +461,7 @@
   },
   {
     "id": "em.mag.vector_potential",
-    "label": "Magnetic vector potential and Coulomb gauge",
+    "label": "Potencial vetor magnético e gauge de Coulomb",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -480,7 +480,7 @@
   },
   {
     "id": "em.mag.magnetic_dipoles",
-    "label": "Magnetic dipole moments and far fields",
+    "label": "Momentos de dipolo magnético e campos distantes",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -499,7 +499,7 @@
   },
   {
     "id": "em.mag.magnetization_bound",
-    "label": "Magnetization and bound currents",
+    "label": "Magnetização e correntes de magnetização",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -518,7 +518,7 @@
   },
   {
     "id": "em.mag.auxiliary_field_h",
-    "label": "Auxiliary magnetic field H and linear media",
+    "label": "Campo magnético auxiliar H e meios lineares",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -537,7 +537,7 @@
   },
   {
     "id": "em.mag.magnetic_boundary",
-    "label": "Magnetostatic boundary conditions across media",
+    "label": "Condições de contorno magnetostáticas entre meios",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -554,7 +554,7 @@
   },
   {
     "id": "em.mag.ferromagnetism",
-    "label": "Paramagnetism, diamagnetism and ferromagnetism",
+    "label": "Paramagnetismo, diamagnetismo e ferromagnetismo",
     "domain": "electromagnetism",
     "subdomain": "em.magnetostatics",
     "grading_type": "numeric",
@@ -571,7 +571,7 @@
   },
   {
     "id": "em.edyn.faraday_law",
-    "label": "Faraday's law of electromagnetic induction",
+    "label": "Lei de Faraday da indução eletromagnética",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -590,7 +590,7 @@
   },
   {
     "id": "em.edyn.lenz_motional",
-    "label": "Lenz's law and motional EMF",
+    "label": "Lei de Lenz e força eletromotriz de movimento",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -609,7 +609,7 @@
   },
   {
     "id": "em.edyn.self_inductance",
-    "label": "Self-inductance and magnetic field energy",
+    "label": "Autoindutância e energia do campo magnético",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -628,7 +628,7 @@
   },
   {
     "id": "em.edyn.mutual_inductance",
-    "label": "Mutual inductance and coupled transformers",
+    "label": "Indutância mútua e transformadores acoplados",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -647,7 +647,7 @@
   },
   {
     "id": "em.edyn.displacement_current",
-    "label": "Maxwell's displacement current",
+    "label": "Corrente de deslocamento de Maxwell",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -666,7 +666,7 @@
   },
   {
     "id": "em.edyn.maxwell_differential",
-    "label": "Maxwell equations in differential form",
+    "label": "Equações de Maxwell na forma diferencial",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -686,7 +686,7 @@
   },
   {
     "id": "em.edyn.maxwell_integral",
-    "label": "Maxwell equations in integral form and media",
+    "label": "Equações de Maxwell na forma integral e em meios materiais",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -706,7 +706,7 @@
   },
   {
     "id": "em.edyn.poynting_theorem",
-    "label": "Poynting vector and electromagnetic energy balance",
+    "label": "Vetor de Poynting e balanço de energia eletromagnética",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -726,7 +726,7 @@
   },
   {
     "id": "em.edyn.em_momentum",
-    "label": "Electromagnetic momentum and Maxwell stress tensor",
+    "label": "Momento eletromagnético e tensor de tensões de Maxwell",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -745,7 +745,7 @@
   },
   {
     "id": "em.edyn.gauge_potentials",
-    "label": "Electrodynamic potentials and Lorenz gauge",
+    "label": "Potenciais eletrodinâmicos e gauge de Lorenz",
     "domain": "electromagnetism",
     "subdomain": "em.electrodynamics",
     "grading_type": "numeric",
@@ -764,7 +764,7 @@
   },
   {
     "id": "em.wave.wave_equation",
-    "label": "Electromagnetic wave equation in vacuum",
+    "label": "Equação de onda eletromagnética no vácuo",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -783,7 +783,7 @@
   },
   {
     "id": "em.wave.plane_polarization",
-    "label": "Plane electromagnetic waves and polarization",
+    "label": "Ondas eletromagnéticas planas e polarização",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -802,7 +802,7 @@
   },
   {
     "id": "em.wave.fresnel_reflection",
-    "label": "Reflection, refraction and Fresnel equations",
+    "label": "Reflexão, refração e equações de Fresnel",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -822,7 +822,7 @@
   },
   {
     "id": "em.wave.conductors_skin",
-    "label": "Electromagnetic waves in conductors and skin depth",
+    "label": "Ondas eletromagnéticas em condutores e profundidade pelicular",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -841,7 +841,7 @@
   },
   {
     "id": "em.wave.waveguides",
-    "label": "Rectangular waveguides and cutoff frequencies",
+    "label": "Guias de onda retangulares e frequências de corte",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -860,7 +860,7 @@
   },
   {
     "id": "em.wave.resonant_cavities",
-    "label": "Electromagnetic resonant cavities and quality factor",
+    "label": "Cavidades ressonantes eletromagnéticas e fator de qualidade",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -879,7 +879,7 @@
   },
   {
     "id": "em.wave.retarded_potentials",
-    "label": "Retarded potentials and causal propagation",
+    "label": "Potenciais retardados e propagação causal",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -898,7 +898,7 @@
   },
   {
     "id": "em.wave.dipole_radiation",
-    "label": "Electric dipole radiation and Larmor formula",
+    "label": "Radiação de dipolo elétrico e fórmula de Larmor",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -917,7 +917,7 @@
   },
   {
     "id": "em.wave.field_tensor",
-    "label": "Relativistic electromagnetic field tensor",
+    "label": "Tensor relativístico do campo eletromagnético",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",
@@ -936,7 +936,7 @@
   },
   {
     "id": "em.wave.covariant_maxwell",
-    "label": "Covariant Maxwell equations and field invariants",
+    "label": "Equações de Maxwell covariantes e invariantes do campo",
     "domain": "electromagnetism",
     "subdomain": "em.waves_relativity",
     "grading_type": "numeric",

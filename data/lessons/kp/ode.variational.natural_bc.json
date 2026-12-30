@@ -1,29 +1,29 @@
 [
   {
-    "label": "Free endpoint",
-    "section": "Free endpoint",
+    "label": "Extremidade livre",
+    "section": "Extremidade livre",
     "subgoals": [
-      "Relax the endpoint constraint",
-      "Keep the boundary term",
-      "Require it to vanish"
+      "Relaxar a restrição na extremidade",
+      "Manter o termo de fronteira",
+      "Exigir que ele se anule"
     ]
   },
   {
-    "label": "Natural condition",
-    "section": "Natural condition",
+    "label": "Condição natural",
+    "section": "Condição natural",
     "subgoals": [
-      "Evaluate the slope derivative",
-      "Set it to zero",
-      "Interpret the condition"
+      "Calcular a derivada da inclinação",
+      "Igualá-la a zero",
+      "Interpretar a condição"
     ]
   },
   {
-    "label": "Mixed problems",
-    "section": "Mixed problems",
+    "label": "Problemas mistos",
+    "section": "Problemas mistos",
     "subgoals": [
-      "Count the constants",
-      "Assign essential and natural conditions",
-      "Solve for the constants"
+      "Contar as constantes",
+      "Atribuir condições essenciais e naturais",
+      "Resolver para as constantes"
     ]
   }
 ]

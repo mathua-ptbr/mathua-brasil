@@ -1,29 +1,29 @@
 [
   {
-    "label": "Balance factors",
-    "section": "Balance factors",
+    "label": "Fatores de balanceamento",
+    "section": "Fatores de balanceamento",
     "subgoals": [
-      "Compute left height minus right height",
-      "Locate the first violated node",
-      "Choose a single or double rotation"
+      "Calcular a altura da esquerda menos a altura da direita",
+      "Localizar o primeiro nó que viola a condição",
+      "Escolher uma rotação simples ou dupla"
     ]
   },
   {
-    "label": "Height bounds",
-    "section": "Height bounds",
+    "label": "Limites de altura",
+    "section": "Limites de altura",
     "subgoals": [
-      "Write the minimum-node recurrence",
-      "Solve it up to a constant",
-      "Relate minimum nodes to height"
+      "Escrever a recorrência do número mínimo de nós",
+      "Resolvê-la a menos de uma constante",
+      "Relacionar o número mínimo de nós com a altura"
     ]
   },
   {
-    "label": "Rotations and red-black trees",
-    "section": "Rotations and red-black trees",
+    "label": "Rotações e árvores rubro-negras",
+    "section": "Rotações e árvores rubro-negras",
     "subgoals": [
-      "Preserve inorder order under rotation",
-      "State the red-black height bound",
-      "Compare AVL and red-black trade-offs"
+      "Preservar a ordem em percurso simétrico sob rotação",
+      "Enunciar o limite de altura das árvores rubro-negras",
+      "Comparar os compromissos entre AVL e rubro-negra"
     ]
   }
 ]

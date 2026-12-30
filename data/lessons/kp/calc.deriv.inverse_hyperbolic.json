@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inverting the hyperbolic functions",
-    "section": "Inverting the hyperbolic functions",
+    "label": "Invertendo as funções hiperbólicas",
+    "section": "Invertendo as funções hiperbólicas",
     "subgoals": [
-      "Write the input as the hyperbolic function of the output",
-      "Invert with the reciprocal rule",
-      "Use the hyperbolic identity to simplify"
+      "Escrever a entrada como a função hiperbólica da saída",
+      "Inverter com a regra do inverso",
+      "Usar a identidade hiperbólica para simplificar"
     ]
   },
   {
-    "label": "The three rules",
-    "section": "The three rules",
+    "label": "As três regras",
+    "section": "As três regras",
     "subgoals": [
-      "Remember the arsinh rule with a plus",
-      "Use the arcosh rule beyond one",
-      "Keep artanh inside minus one to one"
+      "Lembrar da regra do arco-seno hiperbólico com um mais",
+      "Usar a regra do arco-cosseno hiperbólico além de um",
+      "Manter o arco-tangente hiperbólico entre menos um e um"
     ]
   },
   {
-    "label": "Recognising them in integrals",
-    "section": "Recognising them in integrals",
+    "label": "Reconhecendo-as em integrais",
+    "section": "Reconhecendo-as em integrais",
     "subgoals": [
-      "Reverse each rule as an integral",
-      "Spot the quadratic patterns",
-      "Prefer the hyperbolic form to a substitution"
+      "Reverter cada regra como uma integral",
+      "Identificar os padrões quadráticos",
+      "Preferir a forma hiperbólica a uma substituição"
     ]
   }
 ]

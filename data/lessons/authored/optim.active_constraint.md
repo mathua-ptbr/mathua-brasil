@@ -1,17 +1,17 @@
-# Active and inactive constraints
+# Restrições ativas e inativas
 
-An inequality constraint is active when it holds with equality and inactive when it holds with slack. At an optimum only active constraints can have positive multipliers, and inactive ones can be ignored locally. Identifying the active set reduces a constrained problem to an equality-constrained one.
+Uma restrição de desigualdade é ativa quando vale com igualdade e inativa quando vale com folga. Em um ótimo, apenas restrições ativas podem ter multiplicadores positivos, e as inativas podem ser ignoradas localmente. Identificar o conjunto ativo reduz um problema com restrições a um problema com restrições de igualdade.
 
-## Identifying active constraints
+## Identificando restrições ativas
 
-Evaluate each constraint at the point and compare its left side with its bound. Equality means active, a strict inequality means inactive. The comparison must use the same tolerance as the solver, because a value a hair below the bound is effectively active numerically.
+Calcule o valor de cada restrição no ponto e compare seu lado esquerdo com seu limite. Igualdade significa ativa; uma desigualdade estrita significa inativa. A comparação deve usar a mesma tolerância do solucionador, pois um valor um fio de cabelo abaixo do limite é efetivamente ativo numericamente.
 
-## Testing a candidate
+## Testando um candidato
 
-At a candidate, check which constraints are active, then solve the equality-constrained stationarity system for those. The multipliers of the inactive constraints are zero by complementary slackness. A positive multiplier on an inactive constraint disqualifies the candidate.
+Em um candidato, verifique quais restrições estão ativas e, em seguida, resolva o sistema de estacionariedade com restrições de igualdade para essas. Os multiplicadores das restrições inativas são zero pela folga complementar. Um multiplicador positivo em uma restrição inativa desqualifica o candidato.
 
-## Counting active inequalities
+## Contando desigualdades ativas
 
-Count the constraints that hold with equality at the point. In two variables, two independent active constraints pin a vertex, one leaves an edge, and none leaves an interior point. The count is a quick check that the geometry matches the algebra.
+Conte as restrições que valem com igualdade no ponto. Em duas variáveis, duas restrições ativas independentes fixam um vértice, uma deixa uma aresta e nenhuma deixa um ponto interior. A contagem é uma verificação rápida de que a geometria corresponde à álgebra.
 
-The active set is the local equality structure of a constrained problem. Finding it correctly is most of the work in solving an inequality-constrained model by hand.
+O conjunto ativo é a estrutura de igualdade local de um problema com restrições. Encontrá-lo corretamente é a maior parte do trabalho ao resolver à mão um modelo com restrições de desigualdade.

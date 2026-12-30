@@ -1,33 +1,33 @@
-# Polynomial maps and morphisms
+# Aplicações polinomiais e morfismos
 
-A morphism between affine varieties is a map whose coordinate functions are regular polynomial functions. These maps compose and include isomorphisms between varieties, and they turn the category of affine varieties into the opposite of the category of finitely generated reduced algebras. This contravariance is practical: to prove two varieties are not isomorphic it often suffices to compare their coordinate rings.
+Um morfismo entre variedades afins é uma aplicação cujas funções coordenadas são funções polinomiais regulares. Essas aplicações se compõem e incluem isomorfismos entre variedades, e transformam a categoria das variedades afins no oposto da categoria das álgebras reduzidas finitamente geradas. Essa contravariância é prática: para provar que duas variedades não são isomorfas, muitas vezes basta comparar seus anéis de coordenadas.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X\subset\mathbb{A}^n_k$ and $Y\subset\mathbb{A}^m_k$ be affine algebraic sets. A polynomial map $F:X\to Y$ is a map of the form
+Sejam $X\subset\mathbb{A}^n_k$ e $Y\subset\mathbb{A}^m_k$ conjuntos algébricos afins. Uma aplicação polinomial $F:X\to Y$ é uma aplicação da forma
 $$F(P)=(f_1(P),\dots,f_m(P))$$
-where $f_1,\dots,f_m\in k[x_1,\dots,x_n]$ and $F(X)\subset Y$. A morphism of affine varieties is such a polynomial map. It is an isomorphism if there exists a polynomial map $G:Y\to X$ with $G\circ F=\operatorname{id}_X$ and $F\circ G=\operatorname{id}_Y$.
+onde $f_1,\dots,f_m\in k[x_1,\dots,x_n]$ e $F(X)\subset Y$. Um morfismo de variedades afins é uma tal aplicação polinomial. Ele é um isomorfismo se existe uma aplicação polinomial $G:Y\to X$ com $G\circ F=\operatorname{id}_X$ e $F\circ G=\operatorname{id}_Y$.
 
-**Definition.** A dominant morphism $F:X\to Y$ is one whose image is Zariski dense in $Y$. For affine varieties over a field, dominance is equivalent to injectivity of $F^*:k[Y]\to k[X]$. The degree of a dominant morphism between integral affine curves is the field extension degree $[k(X):F^*k(Y)]$.
+**Definição.** Um morfismo dominante $F:X\to Y$ é aquele cuja imagem é densa na topologia de Zariski em $Y$. Para variedades afins sobre um corpo, a dominância é equivalente à injetividade de $F^*:k[Y]\to k[X]$. O grau de um morfismo dominante entre curvas afins integrais é o grau da extensão de corpos $[k(X):F^*k(Y)]$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The contravariant functor $X\mapsto k[X]$ gives an anti-equivalence between affine varieties over $k$ and finitely generated reduced $k$-algebras. Every morphism $F:X\to Y$ induces a $k$-algebra homomorphism
+**Teorema.** O funtor contravariante $X\mapsto k[X]$ estabelece uma anti-equivalência entre as variedades afins sobre $k$ e as $k$-álgebras reduzidas finitamente geradas. Todo morfismo $F:X\to Y$ induz um homomorfismo de $k$-álgebras
 $$F^*:k[Y]\to k[X],\qquad \bar{g}\mapsto \bar{g}\circ F,$$
-and every $k$-algebra homomorphism $\varphi:k[Y]\to k[X]$ arises from a unique morphism $F:X\to Y$.
+e todo homomorfismo de $k$-álgebras $\varphi:k[Y]\to k[X]$ provém de um único morfismo $F:X\to Y$.
 
-**Proof sketch.** Choose generators of $k[Y]$ represented by polynomial functions $g_1,\dots,g_m$. Given $\varphi$ set $f_i=\varphi(\bar{g}_i)\in k[X]$, lift each $f_i$ to a polynomial $\tilde{f}_i\in k[x_1,\dots,x_n]$ and define $F(P)=(\tilde{f}_1(P),\dots,\tilde{f}_m(P))$. The quotient relations of $Y$ hold on $F(P)$ because $\varphi$ respects the defining ideal, so $F(X)\subset Y$. Uniqueness follows because two morphisms with the same pullback agree on all coordinate functions and hence on all points. Composition of morphisms corresponds to reversed composition of algebra maps, which is exactly contravariance. This derivation reduces geometric isomorphism questions to algebra presentations.
+**Esboço da demonstração.** Escolha geradores de $k[Y]$ representados por funções polinomiais $g_1,\dots,g_m$. Dado $\varphi$, defina $f_i=\varphi(\bar{g}_i)\in k[X]$, levante cada $f_i$ a um polinômio $\tilde{f}_i\in k[x_1,\dots,x_n]$ e defina $F(P)=(\tilde{f}_1(P),\dots,\tilde{f}_m(P))$. As relações de quociente de $Y$ valem em $F(P)$ porque $\varphi$ respeita o ideal que define $Y$, logo $F(X)\subset Y$. A unicidade segue porque dois morfismos com o mesmo pullback coincidem em todas as funções coordenadas e, portanto, em todos os pontos. A composição de morfismos corresponde à composição invertida das aplicações de álgebras, o que é exatamente a contravariância. Essa derivação reduz questões geométricas de isomorfismo a apresentações algébricas.
 
-The degree of a morphism is multiplicative under composition of dominant maps because field extension degrees multiply in towers.
+O grau de um morfismo é multiplicativo sob composição de aplicações dominantes porque os graus de extensões de corpos se multiplicam em torres.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Define $F:\mathbb{A}^1_k\to\mathbb{A}^2_k$ by $F(t)=(t^2,t^3)$. Its image lies in the cusp $C=V(y^2-x^3)$ because $t^6-t^6=0$. The induced map $F^*:k[C]\to k[t]$ sends $\bar{x}\mapsto t^2$ and $\bar{y}\mapsto t^3$. The subalgebra $k[t^2,t^3]$ is strictly smaller than $k[t]$ because $t$ is not a polynomial in $t^2$ and $t^3$. Hence $F$ is not an isomorphism onto its image even though it is bijective away from the singular origin.
+**Exemplo resolvido.** Defina $F:\mathbb{A}^1_k\to\mathbb{A}^2_k$ por $F(t)=(t^2,t^3)$. Sua imagem está contida na cúspide $C=V(y^2-x^3)$ porque $t^6-t^6=0$. A aplicação induzida $F^*:k[C]\to k[t]$ envia $\bar{x}\mapsto t^2$ e $\bar{y}\mapsto t^3$. A subálgebra $k[t^2,t^3]$ é estritamente menor que $k[t]$ porque $t$ não é um polinômio em $t^2$ e $t^3$. Logo, $F$ não é um isomorfismo sobre sua imagem, ainda que seja bijetora fora da origem singular.
 
-**Counterexample.** Over $\mathbb{F}_p$ the Frobenius morphism $Fr:\mathbb{A}^1\to\mathbb{A}^1$ defined by $t\mapsto t^p$ is bijective on the $p$ points of the affine line. It is not an isomorphism because $Fr^*:k[t]\to k[t]$ sends $t\mapsto t^p$ and is not surjective: $t$ is not a polynomial in $t^p$. Bijectivity on points therefore does not imply an isomorphism of varieties.
+**Contraexemplo.** Sobre $\mathbb{F}_p$, o morfismo de Frobenius $Fr:\mathbb{A}^1\to\mathbb{A}^1$ definido por $t\mapsto t^p$ é bijetor nos $p$ pontos da reta afim. Ele não é um isomorfismo porque $Fr^*:k[t]\to k[t]$ envia $t\mapsto t^p$ e não é sobrejetor: $t$ não é um polinômio em $t^p$. A bijetividade nos pontos, portanto, não implica um isomorfismo de variedades.
 
-**Common mistake.** A student may try to invert $F(t)=(t^2,t^3)$ by writing $t=y/x$ and treating $y/x$ as a regular function on the cusp. The quotient $y/x$ is only a rational function and has a pole or indeterminate value at the origin. Regularity requires the inverse to come from a polynomial in the coordinate ring $k[t^2,t^3]$, which no element provides.
+**Erro comum.** Um estudante pode tentar inverter $F(t)=(t^2,t^3)$ escrevendo $t=y/x$ e tratando $y/x$ como uma função regular na cúspide. O quociente $y/x$ é apenas uma função racional e tem um polo ou valor indeterminado na origem. A regularidade exige que a inversa provenha de um polinômio no anel de coordenadas $k[t^2,t^3]$, o que nenhum elemento fornece.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on coordinate rings and category basics. It connects to rational maps and birational equivalence, blowups and the study of singular curves.
+Esta aula se apoia em anéis de coordenadas e nos fundamentos de categorias. Ela se conecta a aplicações racionais e equivalência birracional, explosões (blow-ups) e ao estudo de curvas singulares.

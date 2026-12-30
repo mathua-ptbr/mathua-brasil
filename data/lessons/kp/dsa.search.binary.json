@@ -1,29 +1,29 @@
 [
   {
-    "label": "The halving argument",
-    "section": "The halving argument",
+    "label": "O argumento da divisão pela metade",
+    "section": "O argumento da divisão pela metade",
     "subgoals": [
-      "Compare with the middle",
-      "Discard one half",
-      "Bound the number of halvings"
+      "Comparar com o elemento do meio",
+      "Descartar uma metade",
+      "Limitar o número de divisões pela metade"
     ]
   },
   {
-    "label": "The bound invariant",
-    "section": "The bound invariant",
+    "label": "O invariante dos limites",
+    "section": "O invariante dos limites",
     "subgoals": [
-      "State the closed-interval invariant",
-      "Preserve it when a bound moves",
-      "Read absence from lo greater than hi"
+      "Enunciar o invariante do intervalo fechado",
+      "Preservá-lo quando um limite se desloca",
+      "Concluir a ausência a partir de lo maior que hi"
     ]
   },
   {
-    "label": "Lower bound and duplicates",
-    "section": "Lower bound and duplicates",
+    "label": "Limite inferior e elementos duplicados",
+    "section": "Limite inferior e duplicatas",
     "subgoals": [
-      "Continue left after a match",
-      "Name the first-occurrence boundary",
-      "Find an insertion point when absent"
+      "Continuar para a esquerda após uma correspondência",
+      "Nomear a fronteira da primeira ocorrência",
+      "Encontrar um ponto de inserção quando o elemento está ausente"
     ]
   }
 ]

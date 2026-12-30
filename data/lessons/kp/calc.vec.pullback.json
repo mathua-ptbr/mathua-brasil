@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pullback of one-forms",
-    "section": "Pullback of one-forms",
+    "label": "Pullback de 1-formas",
+    "section": "Pullback de 1-formas",
     "subgoals": [
-      "Write the governing relation for pullback of a differential form",
-      "Substitute the given values in the pullback of one-forms step",
-      "Simplify and state the pullback of one-forms result"
+      "Escrever a relação que rege o pullback de uma forma diferencial",
+      "Substituir os valores dados na etapa de pullback de 1-formas",
+      "Simplificar e enunciar o resultado do pullback de 1-formas"
     ]
   },
   {
-    "label": "Pullback of two-forms",
-    "section": "Pullback of two-forms",
+    "label": "Pullback de 2-formas",
+    "section": "Pullback de 2-formas",
     "subgoals": [
-      "Write the governing relation for pullback of a differential form",
-      "Substitute the given values in the pullback of two-forms step",
-      "Simplify and state the pullback of two-forms result"
+      "Escrever a relação que rege o pullback de uma forma diferencial",
+      "Substituir os valores dados na etapa de pullback de 2-formas",
+      "Simplificar e enunciar o resultado do pullback de 2-formas"
     ]
   },
   {
-    "label": "The Jacobian factor",
-    "section": "The Jacobian factor",
+    "label": "O fator jacobiano",
+    "section": "O fator jacobiano",
     "subgoals": [
-      "Write the governing relation for pullback of a differential form",
-      "Substitute the given values in the the jacobian factor step",
-      "Simplify and state the the jacobian factor result"
+      "Escrever a relação que rege o pullback de uma forma diferencial",
+      "Substituir os valores dados na etapa do fator jacobiano",
+      "Simplificar e enunciar o resultado do fator jacobiano"
     ]
   }
 ]

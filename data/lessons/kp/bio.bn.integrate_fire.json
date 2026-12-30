@@ -1,29 +1,29 @@
 [
   {
-    "label": "Leaky integrate-and-fire equation",
-    "section": "Leaky integrate-and-fire equation",
+    "label": "Equação integra-e-dispara com vazamento",
+    "section": "Equação do integrador com vazamento",
     "subgoals": [
-      "Write tau dV/dt = -V + R I for the leaky integrator",
-      "Solve V(t)=V_in(1-exp(-t/tau)) for constant drive from rest",
-      "State the condition V_in>V_th required to reach threshold"
+      "Escrever tau dV/dt = -V + R I para o integrador com vazamento",
+      "Resolver V(t)=V_in(1-exp(-t/tau)) para estímulo constante a partir do repouso",
+      "Enunciar a condição V_in>V_th necessária para atingir o limiar"
     ]
   },
   {
-    "label": "Membrane charging and threshold crossing",
-    "section": "Membrane charging and threshold crossing",
+    "label": "Carga da membrana e cruzamento do limiar",
+    "section": "Carregamento da membrana e cruzamento do limiar",
     "subgoals": [
-      "Solve V(t)=V_th for the threshold crossing time T=tau ln(Vin/(Vin-Vth))",
-      "Explain why T diverges as Vin approaches Vth",
-      "Compute subthreshold voltage after elapsed time t"
+      "Resolver V(t)=V_th para o instante de cruzamento do limiar T=tau ln(Vin/(Vin-Vth))",
+      "Explicar por que T diverge quando Vin se aproxima de Vth",
+      "Calcular a tensão sublimiar após o tempo decorrido t"
     ]
   },
   {
-    "label": "Firing rate and refractory period",
-    "section": "Firing rate and refractory period",
+    "label": "Taxa de disparo e período refratário",
+    "section": "Taxa de disparo e período refratário",
     "subgoals": [
-      "Convert interspike interval to firing rate with and without refractory period",
-      "Show the maximum rate is 1/t_ref when t_ref>0",
-      "Compute firing rate in Hz from millisecond times"
+      "Converter o intervalo entre disparos em taxa de disparo com e sem período refratário",
+      "Mostrar que a taxa máxima é 1/t_ref quando t_ref>0",
+      "Calcular a taxa de disparo em Hz a partir de tempos em milissegundos"
     ]
   }
 ]

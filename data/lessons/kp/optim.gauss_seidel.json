@@ -1,29 +1,29 @@
 [
   {
-    "label": "Updated value",
-    "section": "Sequential updates",
+    "label": "Valor atualizado",
+    "section": "Atualizações sequenciais",
     "subgoals": [
-      "Use the newest values from the current sweep",
-      "Apply the row update",
-      "Report the value"
+      "Usar os valores mais recentes da varredura atual",
+      "Aplicar a atualização da linha",
+      "Informar o valor"
     ]
   },
   {
-    "label": "Sweep count",
-    "section": "The triangular split",
+    "label": "Contagem de varreduras",
+    "section": "A decomposição triangular",
     "subgoals": [
-      "Apply sweeps until the residual is small",
-      "Count the sweeps",
-      "Report the count"
+      "Aplicar varreduras até que o resíduo seja pequeno",
+      "Contar as varreduras",
+      "Informar a contagem"
     ]
   },
   {
-    "label": "Method ratio",
-    "section": "Comparing with Jacobi",
+    "label": "Razão entre os métodos",
+    "section": "Comparação com Jacobi",
     "subgoals": [
-      "Count the Jacobi sweeps",
-      "Count the Gauss-Seidel sweeps",
-      "Report the ratio"
+      "Contar as varreduras de Jacobi",
+      "Contar as varreduras de Gauss-Seidel",
+      "Informar a razão"
     ]
   }
 ]

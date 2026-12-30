@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bezout theorem and intersection multiplicity",
-    "section": "Definitions and hypotheses",
+    "label": "Teorema de Bézout e multiplicidade de interseção",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define local intersection multiplicity as a quotient ring length",
-      "State Bezout's theorem with the no-common-component hypothesis",
-      "Explain why a transverse intersection has multiplicity one"
+      "Definir a multiplicidade de interseção local como o comprimento de um anel quociente",
+      "Enunciar o teorema de Bézout com a hipótese de ausência de componente comum",
+      "Explicar por que uma interseção transversal tem multiplicidade um"
     ]
   },
   {
-    "label": "Resultant proof and degree product count",
-    "section": "Theorem and proof",
+    "label": "Prova pelo resultante e contagem do produto dos graus",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Choose a generic line at infinity to dehomogenize the curves",
-      "Use the resultant to count projective roots with multiplicity",
-      "Show the resultant is nonzero when no common factor exists"
+      "Escolher uma reta no infinito genérica para desomogeneizar as curvas",
+      "Usar o resultante para contar as raízes projetivas com multiplicidade",
+      "Mostrar que o resultante é não nulo quando não existe fator comum"
     ]
   },
   {
-    "label": "Line-conic intersection and affine lines at infinity",
-    "section": "Worked example and failure modes",
+    "label": "Interseção de reta e cônica e retas afins no infinito",
+    "section": "Exemplo resolvido e casos de falha",
     "subgoals": [
-      "Compute the two intersections of a line with a smooth conic",
-      "Explain why parallel affine lines meet once at infinity",
-      "Give an example where distinct intersection points number fewer than m n"
+      "Calcular as duas interseções de uma reta com uma cônica lisa",
+      "Explicar por que retas afins paralelas se encontram uma vez no infinito",
+      "Dar um exemplo em que o número de pontos de interseção distintos é menor que m n"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parallel-plate capacitance and stored charge",
-    "section": "Parallel-plate capacitance and stored charge",
+    "label": "Capacitância de placas paralelas e carga armazenada",
+    "section": "Capacitância de placas paralelas e carga armazenada",
     "subgoals": [
-      "Calculate parallel-plate capacitance from area, plate separation and dielectric constant",
-      "Compute stored charge Q = C delta-V on capacitor plates",
-      "Analyze how plate separation and dielectric insertion alter capacitance"
+      "Calcular a capacitância de placas paralelas a partir da área, da separação entre as placas e da constante dielétrica",
+      "Calcular a carga armazenada Q = C delta-V nas placas do capacitor",
+      "Analisar como a separação entre as placas e a inserção de dielétrico alteram a capacitância"
     ]
   },
   {
-    "label": "Equivalent capacitance in series and parallel networks",
-    "section": "Equivalent capacitance in series and parallel networks",
+    "label": "Capacitância equivalente em associações em série e em paralelo",
+    "section": "Capacitância equivalente em associações em série e em paralelo",
     "subgoals": [
-      "Combine parallel capacitors by direct summation and series capacitors by reciprocal summation",
-      "Reduce mixed series-parallel capacitor networks step by step",
-      "Determine voltage division across series capacitors carrying equal charge"
+      "Combinar capacitores em paralelo por soma direta e capacitores em série por soma dos inversos",
+      "Reduzir associações mistas de capacitores em série e paralelo passo a passo",
+      "Determinar a divisão de tensão entre capacitores em série que transportam carga igual"
     ]
   },
   {
-    "label": "Stored electrostatic energy in a capacitor",
-    "section": "Stored electrostatic energy in a capacitor",
+    "label": "Energia eletrostática armazenada em um capacitor",
+    "section": "Energia eletrostática armazenada em um capacitor",
     "subgoals": [
-      "Compute electrostatic energy stored in a capacitor using (1/2)CV^2 or Q^2/(2C)",
-      "Distinguish constant-voltage from constant-charge energy changes during dielectric insertion",
-      "Verify SI joule dimensions from farads and volts squared"
+      "Calcular a energia eletrostática armazenada em um capacitor usando (1/2)CV^2 ou Q^2/(2C)",
+      "Distinguir variações de energia a tensão constante de variações a carga constante durante a inserção de dielétrico",
+      "Verificar as dimensões do joule no SI a partir de farads e volts ao quadrado"
     ]
   }
 ]

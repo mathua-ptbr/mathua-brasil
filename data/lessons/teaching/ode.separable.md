@@ -1,35 +1,35 @@
-# Separable Differential Equations
+# Equações Diferenciais Separáveis
 
-A first-order differential equation is **separable** if it can be written as:
+Uma equação diferencial de primeira ordem é **separável** se puder ser escrita como:
 
 $$\frac{dy}{dx} = f(x)g(y)$$
 
-where the right side factors into a product of a function of $x$ and a function of $y$.
+em que o lado direito se fatora em um produto de uma função de $x$ por uma função de $y$.
 
-## Solution Method
+## Método de Resolução
 
-1. Separate variables: $\frac{1}{g(y)} dy = f(x) dx$
-2. Integrate both sides: $\int \frac{1}{g(y)} dy = \int f(x) dx$
-3. Solve for $y$ if possible.
+1. Separe as variáveis: $\frac{1}{g(y)} dy = f(x) dx$
+2. Integre ambos os lados: $\int \frac{1}{g(y)} dy = \int f(x) dx$
+3. Resolva para $y$, se possível.
 
-**Example 1:** Solve $\frac{dy}{dx} = 2xy$.
+**Exemplo 1:** Resolva $\frac{dy}{dx} = 2xy$.
 
-Separate: $\frac{1}{y} dy = 2x dx$
-Integrate: $\int \frac{1}{y} dy = \int 2x dx$
+Separe: $\frac{1}{y} dy = 2x dx$
+Integre: $\int \frac{1}{y} dy = \int 2x dx$
 $$\ln|y| = x^2 + C$$
-$$y = \pm e^{x^2 + C} = Ae^{x^2}$$ where $A = \pm e^C$.
+$$y = \pm e^{x^2 + C} = Ae^{x^2}$$ em que $A = \pm e^C$.
 
-**Example 2:** Solve the initial value problem $\frac{dy}{dx} = y^2$, $y(0) = 1$.
+**Exemplo 2:** Resolva o problema de valor inicial $\frac{dy}{dx} = y^2$, $y(0) = 1$.
 
-Separate: $\frac{1}{y^2} dy = dx$
-Integrate: $\int y^{-2} dy = \int dx$
+Separe: $\frac{1}{y^2} dy = dx$
+Integre: $\int y^{-2} dy = \int dx$
 $$-y^{-1} = x + C$$
 $$y = -\frac{1}{x + C}$$
-Use $y(0) = 1$: $1 = -\frac{1}{C}$, so $C = -1$.
+Use $y(0) = 1$: $1 = -\frac{1}{C}$, logo $C = -1$.
 $$y = -\frac{1}{x - 1} = \frac{1}{1 - x}$$
 
-**Example 3:** Solve $\frac{dy}{dx} = 3x^2 e^{-y}$.
+**Exemplo 3:** Resolva $\frac{dy}{dx} = 3x^2 e^{-y}$.
 
-Separate: $e^y dy = 3x^2 dx$
-Integrate: $e^y = x^3 + C$
+Separe: $e^y dy = 3x^2 dx$
+Integre: $e^y = x^3 + C$
 $$y = \ln(x^3 + C)$$

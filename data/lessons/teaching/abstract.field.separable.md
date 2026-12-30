@@ -1,27 +1,27 @@
-# Separable extensions
+# Extensões separáveis
 
-## Repeated Roots
+## Raízes repetidas
 
-A polynomial is separable when it has no repeated root in an algebraic closure.
+Um polinômio é separável quando não tem raiz repetida em um fecho algébrico.
 
-Equivalently, it is coprime with its formal derivative.
+De forma equivalente, ele é coprimo com sua derivada formal.
 
-A field extension is separable when every element has a separable minimal polynomial.
+Uma extensão de corpos é separável quando todo elemento tem polinômio minimal separável.
 
-## Characteristic Zero and Characteristic p
+## Característica zero e característica p
 
-Over a field of characteristic zero every irreducible polynomial is separable.
+Sobre um corpo de característica zero, todo polinômio irredutível é separável.
 
-In characteristic p the derivative of x to the p minus a is zero.
+Em característica p, a derivada de x elevado a p menos a é zero.
 
-That vanishing derivative produces a purely inseparable extension.
+Essa derivada nula produz uma extensão puramente inseparável.
 
-## Finite Fields
+## Corpos finitos
 
-Every finite extension of a finite field is separable because the Frobenius map is bijective.
+Toda extensão finita de um corpo finito é separável, porque a aplicação de Frobenius é bijetora.
 
-The derivative test remains the quickest computational check.
+O teste da derivada continua sendo a verificação computacional mais rápida.
 
-Typical questions ask for a derivative degree or for the number of distinct roots.
+Perguntas típicas pedem o grau da derivada ou o número de raízes distintas.
 
-The derivative is the fastest separability test. If the derivative shares a nonconstant factor with the polynomial, a repeated root exists. In characteristic zero this cannot happen for an irreducible polynomial, so the interesting cases are all in positive characteristic.
+A derivada é o teste de separabilidade mais rápido. Se a derivada compartilha um fator não constante com o polinômio, existe uma raiz repetida. Em característica zero isso não pode acontecer para um polinômio irredutível, então os casos interessantes estão todos em característica positiva.

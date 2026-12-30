@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take crossed maps",
-      "Quotient by principal maps",
-      "Identify fixed points"
+      "Tomar aplicações cruzadas",
+      "Quocientar pelas aplicações principais",
+      "Identificar os pontos fixos"
     ]
   },
   {
-    "label": "Vanishing",
-    "section": "Vanishing",
+    "label": "Anulamento",
+    "section": "Anulamento",
     "subgoals": [
-      "Use the resolution",
-      "Apply the cyclic action",
-      "Find the order"
+      "Usar a resolução",
+      "Aplicar a ação cíclica",
+      "Encontrar a ordem"
     ]
   },
   {
-    "label": "Free groups",
-    "section": "Free groups",
+    "label": "Grupos livres",
+    "section": "Grupos livres",
     "subgoals": [
-      "Count generators",
-      "Compute the rank",
-      "Compare with the abelianization"
+      "Contar os geradores",
+      "Calcular o posto",
+      "Comparar com a abelianização"
     ]
   }
 ]

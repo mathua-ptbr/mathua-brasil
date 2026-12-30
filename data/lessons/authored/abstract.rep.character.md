@@ -1,19 +1,19 @@
-# Characters of group representations
+# Caracteres de representações de grupos
 
-Characters of group representations studies a character records the trace of every group element in a representation. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Caracteres de representações de grupos estuda um caractere que registra o traço de cada elemento do grupo em uma representação. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Character at the identity
+## Caractere na identidade
 
-Character at the identity starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Caractere na identidade parte dos objetos definidores. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Direct sums
+## Somas diretas
 
-Direct sums carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Somas diretas realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Orthogonality
+## Ortogonalidade
 
-Orthogonality interprets the result and checks it against the definition. Compare with a second example and state what the answer means in characters of group representations.
+Ortogonalidade interpreta o resultado e o confronta com a definição. Compare com um segundo exemplo e enuncie o que a resposta significa em caracteres de representações de grupos.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

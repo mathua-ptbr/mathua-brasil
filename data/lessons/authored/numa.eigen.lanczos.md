@@ -1,21 +1,21 @@
-# The Lanczos iteration
+# A iteração de Lanczos
 
-The Lanczos iteration builds a tridiagonal matrix from a symmetric operator with a three-term recurrence. Each step needs one matrix-vector product and keeps only the last two basis vectors.
+A iteração de Lanczos constrói uma matriz tridiagonal a partir de um operador simétrico com uma recorrência de três termos. Cada passo precisa de um produto matriz-vetor e mantém apenas os dois últimos vetores da base.
 
-## The recurrence
+## A recorrência
 
-\(\beta_j q_{j+1}=Aq_j-\alpha_j q_j-\beta_{j-1}q_{j-1}\). Orthogonality is inherited from symmetry rather than enforced by reorthogonalisation.
+\(\beta_j q_{j+1}=Aq_j-\alpha_j q_j-\beta_{j-1}q_{j-1}\). A ortogonalidade é herdada da simetria, em vez de ser imposta por reortogonalização.
 
-## The projected problem
+## O problema projetado
 
-After \(k\) steps the eigenvalues of the \(k\times k\) tridiagonal matrix estimate the extreme eigenvalues of \(A\). The estimates improve as \(k\) grows.
+Após \(k\) passos, os autovalores da matriz tridiagonal \(k\times k\) estimam os autovalores extremos de \(A\). As estimativas melhoram à medida que \(k\) cresce.
 
-## Cost
+## Custo
 
-The method costs \(k\) matrix-vector products and stores three vectors. That is why it suits very large sparse problems where a factorisation is impossible.
+O método custa \(k\) produtos matriz-vetor e armazena três vetores. É por isso que ele se adequa a problemas esparsos muito grandes, nos quais uma fatoração é impossível.
 
-To check your understanding, write the three-term recurrence, form the tridiagonal matrix and count matrix-vector products.
+Para verificar seu entendimento, escreva a recorrência de três termos, forme a matriz tridiagonal e conte os produtos matriz-vetor.
 
-Lanczos trades a full factorisation for a sequence of cheap projections.
+Lanczos troca uma fatoração completa por uma sequência de projeções baratas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

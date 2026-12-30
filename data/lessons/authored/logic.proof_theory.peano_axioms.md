@@ -1,62 +1,62 @@
-# Peano axioms
+# Axiomas de Peano
 
-The Peano axioms give a first-order characterization of the natural numbers with zero, successor and addition and multiplication. In modern mathematical logic they are usually presented in a second-order formulation or as the first-order theory PA whose induction principle is an axiom schema, one induction axiom for each formula of the language. The distinction matters: second-order Peano arithmetic is categorical and pins down the standard model up to isomorphism, while first-order PA has nonstandard models by compactness and cannot prove its own consistency.
+Os axiomas de Peano fornecem uma caracterização de primeira ordem dos números naturais com zero, sucessor e adição e multiplicação. Na lógica matemática moderna, eles são geralmente apresentados em uma formulação de segunda ordem ou como a teoria de primeira ordem PA, cujo princípio de indução é um esquema de axiomas, um axioma de indução para cada fórmula da linguagem. A distinção é importante: a aritmética de Peano de segunda ordem é categórica e fixa o modelo padrão a menos de isomorfismo, enquanto a PA de primeira ordem tem modelos não padrão por compacidade e não pode provar sua própria consistência.
 
-## The axioms and the induction schema
+## Os axiomas e o esquema de indução
 
-The signature of first-order arithmetic is $\sigma_{\mathrm{PA}} = \{0, S, +, \cdot\}$ with constant 0, unary successor $S$ and binary operations $+$ and $\cdot$. The basic axioms are:
-1. $\forall x\;(S(x) \neq 0)$ (zero is not a successor).
-2. $\forall x\,\forall y\;(S(x) = S(y) \to x = y)$ (successor is injective).
+A assinatura da aritmética de primeira ordem é $\sigma_{\mathrm{PA}} = \{0, S, +, \cdot\}$ com a constante 0, o sucessor unário $S$ e as operações binárias $+$ e $\cdot$. Os axiomas básicos são:
+1. $\forall x\;(S(x) \neq 0)$ (zero não é um sucessor).
+2. $\forall x\,\forall y\;(S(x) = S(y) \to x = y)$ (o sucessor é injetor).
 3. $\forall x\;(x + 0 = x)$.
 4. $\forall x\,\forall y\;(x + S(y) = S(x + y))$.
 5. $\forall x\;(x \cdot 0 = 0)$.
 6. $\forall x\,\forall y\;(x \cdot S(y) = x \cdot y + x)$.
-Some presentations include the order axioms defining $x \le y$ as $\exists z\,(x + z = y)$, and the induction schema is
+Algumas apresentações incluem os axiomas de ordem que definem $x \le y$ como $\exists z\,(x + z = y)$, e o esquema de indução é
 $$[\varphi(0) \land \forall x\,(\varphi(x) \to \varphi(S(x)))] \to \forall x\,\varphi(x)$$
-for every formula $\varphi(x)$ of the language, with parameters allowed. In a finite fragment the schema is not a single universal statement; each choice of $\varphi$ contributes one axiom.
+para toda fórmula $\varphi(x)$ da linguagem, com parâmetros permitidos. Em um fragmento finito, o esquema não é um único enunciado universal; cada escolha de $\varphi$ contribui com um axioma.
 
-The numerals are defined recursively by $\overline{0} = 0$ and $\overline{n+1} = S(\overline{n})$. The Peano axioms prove $\overline{m} + \overline{n} = \overline{m+n}$ and $\overline{m} \cdot \overline{n} = \overline{m \cdot n}$ by induction on $n$, and the first two axioms imply $\overline{m} = \overline{n}$ only when $m = n$. Thus the map $n \mapsto \overline{n}$ embeds the metatheoretic natural numbers into every model of PA as an initial segment, though a nonstandard model has additional elements not denoted by any numeral.
+Os numerais são definidos recursivamente por $\overline{0} = 0$ e $\overline{n+1} = S(\overline{n})$. Os axiomas de Peano provam $\overline{m} + \overline{n} = \overline{m+n}$ e $\overline{m} \cdot \overline{n} = \overline{m \cdot n}$ por indução sobre $n$, e os dois primeiros axiomas implicam $\overline{m} = \overline{n}$ somente quando $m = n$. Assim, a aplicação $n \mapsto \overline{n}$ mergulha os números naturais metateóricos em todo modelo de PA como um segmento inicial, embora um modelo não padrão tenha elementos adicionais não denotados por nenhum numeral.
 
-## Standard and nonstandard models
+## Modelos padrão e não padrão
 
-An $\mathcal{L}_{\mathrm{PA}}$-structure $\mathcal{M}$ satisfying PA is called a **model of arithmetic**. In the standard model $\mathbb{N} = (\mathbb{N}, 0, S, +, \cdot)$ induction holds for all subsets, hence for all definable sets, and every element is a numeral. A **nonstandard model** of PA contains an element $c$ that is larger than every numeral $\overline{n}$; the **order type** of the standard system segment followed by nonstandard elements is $\mathbb{N} + \mathbb{Z} \cdot q$ for a dense linear order of copies of $\mathbb{Z}$ with endpoints omitted. Such models exist by the compactness theorem: add a fresh constant $c$ and the sentences $c > \overline{n}$ for every numeral $n$; every finite subset is satisfied in $\mathbb{N}$, so the whole set has a model, and that model cannot satisfy $c = \overline{n}$ for any standard $n$.
+Uma $\mathcal{L}_{\mathrm{PA}}$-estrutura $\mathcal{M}$ que satisfaz PA é chamada de **modelo da aritmética**. No modelo padrão $\mathbb{N} = (\mathbb{N}, 0, S, +, \cdot)$, a indução vale para todos os subconjuntos, logo para todos os conjuntos definíveis, e todo elemento é um numeral. Um **modelo não padrão** de PA contém um elemento $c$ que é maior que todo numeral $\overline{n}$; o **tipo de ordem** do segmento do sistema padrão seguido de elementos não padrão é $\mathbb{N} + \mathbb{Z} \cdot q$ para uma ordem linear densa de cópias de $\mathbb{Z}$ com extremos omitidos. Tais modelos existem pelo teorema da compacidade: adicione uma constante nova $c$ e as sentenças $c > \overline{n}$ para todo numeral $n$; todo subconjunto finito é satisfeito em $\mathbb{N}$, então o conjunto todo tem um modelo, e esse modelo não pode satisfazer $c = \overline{n}$ para nenhum $n$ padrão.
 
-Induction in a nonstandard model applies only to sets definable by a first-order formula with parameters from the model. A subset $X$ of the domain that contains 0 and is closed under $S$ need not contain all elements unless $X$ is definable; this is why the schema does not collapse nonstandard models. The **overspill lemma** shows that if a definable set contains arbitrarily large standard numerals, then it contains a nonstandard element.
+A indução em um modelo não padrão se aplica apenas a conjuntos definíveis por uma fórmula de primeira ordem com parâmetros do modelo. Um subconjunto $X$ do domínio que contém 0 e é fechado sob $S$ não precisa conter todos os elementos, a menos que $X$ seja definível; é por isso que o esquema não colapsa os modelos não padrão. O **lema de transbordamento** (overspill) mostra que, se um conjunto definível contém numerais padrão arbitrariamente grandes, então ele contém um elemento não padrão.
 
-## Recursive arithmetic and finite verification
+## Aritmética recursiva e verificação finita
 
-The recursive definitions of addition and multiplication make PA a natural setting for primitive recursive computation. In the standard model one verifies $\overline{3} + \overline{4} = \overline{7}$ by four applications of the successor recursion, and $\overline{3} \cdot \overline{4} = \overline{12}$ by distributing four copies of 3. In a finite inspection of an induction argument that holds at 0 and is preserved by successor, the property holds at every numeral $\overline{0}, \overline{1}, \dots, \overline{N}$, which is $N + 1$ instances. Because induction is a schema rather than one axiom, a finite proof uses only finitely many induction instances; this finiteness is what allows Gödel numbering to represent the proof relation inside PA.
+As definições recursivas de adição e multiplicação fazem de PA um ambiente natural para a computação primitiva recursiva. No modelo padrão, verifica-se $\overline{3} + \overline{4} = \overline{7}$ por quatro aplicações da recursão do sucessor, e $\overline{3} \cdot \overline{4} = \overline{12}$ distribuindo quatro cópias de 3. Em uma inspeção finita de um argumento de indução que vale em 0 e é preservado pelo sucessor, a propriedade vale em todo numeral $\overline{0}, \overline{1}, \dots, \overline{N}$, o que dá $N + 1$ instâncias. Como a indução é um esquema e não um único axioma, uma prova finita usa apenas finitas instâncias de indução; essa finitude é o que permite à numeração de Gödel representar a relação de prova dentro de PA.
 
-## Definition
+## Definição
 
-Let $\mathcal{L}_{\mathrm{PA}} = \{0, S, +, \cdot\}$. The **Peano axioms** are the basic axioms (1)-(6) above together with, for every formula $\varphi(x, \bar{p})$ in $\mathcal{L}_{\mathrm{PA}}$, the induction axiom
+Seja $\mathcal{L}_{\mathrm{PA}} = \{0, S, +, \cdot\}$. Os **axiomas de Peano** são os axiomas básicos (1)-(6) acima juntamente com, para toda fórmula $\varphi(x, \bar{p})$ em $\mathcal{L}_{\mathrm{PA}}$, o axioma de indução
 $$\bigl(\varphi(0, \bar{p}) \land \forall x\,(\varphi(x, \bar{p}) \to \varphi(S(x), \bar{p}))\bigr) \to \forall x\,\varphi(x, \bar{p}).$$
-The first-order theory $\mathrm{PA}$ is the set of all sentences in the language that are logical consequences of this axiom set. An **$\omega$-nonstandard model** is a model of PA that is not isomorphic to the standard model $\mathbb{N}$.
+A teoria de primeira ordem $\mathrm{PA}$ é o conjunto de todas as sentenças da linguagem que são consequências lógicas desse conjunto de axiomas. Um **modelo $\omega$-não padrão** é um modelo de PA que não é isomorfo ao modelo padrão $\mathbb{N}$.
 
-## Theorem
+## Teorema
 
-**Categoricity of second-order arithmetic and non-standard models of first-order PA.** (a) Every model of the second-order Peano axioms with the full induction axiom $\forall X\subseteq M\,(0 \in X \land \forall x\,(x \in X \to S(x) \in X) \to X = M)$ is isomorphic to $\mathbb{N}$. (b) Every consistent recursively axiomatized extension $T$ of first-order PA has a countable nonstandard model, and no first-order theory with an infinite model is categorical in all infinite cardinalities.
+**Categoricidade da aritmética de segunda ordem e modelos não padrão da PA de primeira ordem.** (a) Todo modelo dos axiomas de Peano de segunda ordem com o axioma de indução pleno $\forall X\subseteq M\,(0 \in X \land \forall x\,(x \in X \to S(x) \in X) \to X = M)$ é isomorfo a $\mathbb{N}$. (b) Toda extensão $T$ consistente e recursivamente axiomatizada da PA de primeira ordem tem um modelo não padrão enumerável, e nenhuma teoria de primeira ordem com um modelo infinito é categórica em todas as cardinalidades infinitas.
 
-## Proof
+## Prova
 
-For (a), let $\mathcal{M}$ satisfy the second-order Peano axioms. Define the standard copy $N \subseteq M$ as the intersection of all subsets $X \subseteq M$ containing $0^{\mathcal{M}}$ and closed under $S^{\mathcal{M}}$, which is a set because second-order induction quantifies over all subsets. Then $N$ satisfies induction and contains no element other than the interpretations of numerals: if $c \in M \setminus N$, the set $N$ is nonempty, contains 0 and is closed under $S$, yet $N \neq M$, contradicting full induction. The recursion theorem gives an isomorphism $n \mapsto 0^{\mathcal{M}}$ followed by $n$ applications of $S^{\mathcal{M}}$, and injectivity plus the absence of other elements makes it bijective.
+Para (a), seja $\mathcal{M}$ satisfazendo os axiomas de Peano de segunda ordem. Defina a cópia padrão $N \subseteq M$ como a interseção de todos os subconjuntos $X \subseteq M$ que contêm $0^{\mathcal{M}}$ e são fechados sob $S^{\mathcal{M}}$, que é um conjunto porque a indução de segunda ordem quantifica sobre todos os subconjuntos. Então $N$ satisfaz a indução e não contém nenhum elemento além das interpretações dos numerais: se $c \in M \setminus N$, o conjunto $N$ é não vazio, contém 0 e é fechado sob $S$, mas $N \neq M$, contradizendo a indução plena. O teorema da recursão dá um isomorfismo $n \mapsto 0^{\mathcal{M}}$ seguido de $n$ aplicações de $S^{\mathcal{M}}$, e a injetividade mais a ausência de outros elementos o torna bijetivo.
 
-For (b), let $c$ be a new constant and let $T' = T \cup \{c > \overline{n} : n \in \mathbb{N}\}$. Every finite subset $F \subseteq T'$ mentions only finitely many numerals, so choosing $c$ to be a numeral larger than all of them satisfies $F$ in the standard model $\mathbb{N}$. By compactness $T'$ has a model $\mathcal{M}$; the element $c^{\mathcal{M}}$ is not a numeral because $c > \overline{n}$ for every standard $n$, so $\mathcal{M}$ is nonstandard. Applying downward Löwenheim-Skolem gives a countable such model. The final statement follows because for any infinite cardinal $\kappa \ge \aleph_0$, compactness with $\kappa$ fresh constants and distinctness axioms produces models of cardinality at least $\kappa$, so no first-order theory can have a unique model in every infinite cardinal.
+Para (b), seja $c$ uma constante nova e seja $T' = T \cup \{c > \overline{n} : n \in \mathbb{N}\}$. Todo subconjunto finito $F \subseteq T'$ menciona apenas finitos numerais, então escolher $c$ como um numeral maior que todos eles satisfaz $F$ no modelo padrão $\mathbb{N}$. Por compacidade, $T'$ tem um modelo $\mathcal{M}$; o elemento $c^{\mathcal{M}}$ não é um numeral porque $c > \overline{n}$ para todo $n$ padrão, logo $\mathcal{M}$ é não padrão. Aplicando Löwenheim-Skolem descendente obtém-se um tal modelo enumerável. O enunciado final segue porque, para qualquer cardinal infinito $\kappa \ge \aleph_0$, a compacidade com $\kappa$ constantes novas e axiomas de distinção produz modelos de cardinalidade pelo menos $\kappa$, então nenhuma teoria de primeira ordem pode ter um modelo único em toda cardinalidade infinita.
 
-## Worked example
+## Exemplo resolvido
 
-Verify in PA that $2 + 3 = 5$ using the recursion axioms. Write $\overline{0} = 0$, $\overline{1} = S(0)$, $\overline{2} = S(S(0))$, $\overline{3} = S(S(S(0)))$ and $\overline{5} = S^5(0)$. By axiom (4), $x + S(y) = S(x + y)$. Then
+Verifique em PA que $2 + 3 = 5$ usando os axiomas de recursão. Escreva $\overline{0} = 0$, $\overline{1} = S(0)$, $\overline{2} = S(S(0))$, $\overline{3} = S(S(S(0)))$ e $\overline{5} = S^5(0)$. Pelo axioma (4), $x + S(y) = S(x + y)$. Então
 $$\overline{2} + \overline{3} = \overline{2} + S(\overline{2}) = S(\overline{2} + \overline{2}) = S^2(\overline{2} + \overline{1}) = S^3(\overline{2} + \overline{0}) = S^3(\overline{2}) = \overline{5}.$$
-Each step uses one instance of (3) or (4), and the final numerical value is $2 + 3 = 5$. For a schema counting check, suppose a finite fragment has $p = 4$ predicate symbols and $q = 6$ formulas used to instantiate induction, with 5 basic axioms; adding one induction axiom for each of the $p \cdot q = 24$ predicate-formula pairs gives $5 + 24 = 29$ axioms in total. In the standard model the property "is among the first $N$ natural numbers" holds at 0 and under successor only up to $N$, which shows why the induction hypothesis must quantify over all $x$ rather than over a bounded range.
+Cada passo usa uma instância de (3) ou (4), e o valor numérico final é $2 + 3 = 5$. Para uma verificação de contagem do esquema, suponha que um fragmento finito tenha $p = 4$ símbolos de predicado e $q = 6$ fórmulas usadas para instanciar a indução, com 5 axiomas básicos; adicionando um axioma de indução para cada um dos $p \cdot q = 24$ pares predicado-fórmula, obtém-se $5 + 24 = 29$ axiomas no total. No modelo padrão, a propriedade "está entre os primeiros $N$ números naturais" vale em 0 e sob o sucessor apenas até $N$, o que mostra por que a hipótese de indução deve quantificar sobre todos os $x$ em vez de sobre um intervalo limitado.
 
-## Counterexample
+## Contraexemplo
 
-The first-order schema does not imply the second-order induction principle. Let $\mathcal{L}_{\mathrm{PA}}$ be the arithmetic language and add a fresh constant $c$; consider a model with domain $\mathbb{N} \cup \{c\}$ where $c$ behaves like a nonstandard successor chain element above all numerals and all operations are extended recursively. The subset $X = \mathbb{N}$ contains 0 and is closed under the model's successor, yet $X \neq M$ because $c \notin X$. This does not violate the first-order induction schema because $X$ is not definable by any first-order formula of PA; indeed every formula true of a numeral is also true of $c$ in a suitable elementary extension. Thus the failure of induction for $X$ is consistent with every first-order induction instance.
+O esquema de primeira ordem não implica o princípio de indução de segunda ordem. Seja $\mathcal{L}_{\mathrm{PA}}$ a linguagem da aritmética e adicione uma constante nova $c$; considere um modelo com domínio $\mathbb{N} \cup \{c\}$ em que $c$ se comporta como um elemento de cadeia de sucessores não padrão acima de todos os numerais e todas as operações são estendidas recursivamente. O subconjunto $X = \mathbb{N}$ contém 0 e é fechado sob o sucessor do modelo, mas $X \neq M$ porque $c \notin X$. Isso não viola o esquema de indução de primeira ordem porque $X$ não é definível por nenhuma fórmula de primeira ordem de PA; de fato, toda fórmula verdadeira para um numeral também é verdadeira para $c$ em uma extensão elementar adequada. Assim, a falha da indução para $X$ é consistente com toda instância de indução de primeira ordem.
 
-### Common mistake
+### Erro comum
 
-Students often say that PA is categorical because the induction axiom determines the natural numbers. Only the second-order formulation with the full induction axiom over all subsets is categorical. In first-order PA, induction is restricted to definable subsets, and compactness produces nonstandard models containing elements larger than every numeral. Confusing the two formulations leads to false claims such as "PA proves all true arithmetic sentences" or "every model of PA is the standard model."
+Os estudantes costumam dizer que PA é categórica porque o axioma de indução determina os números naturais. Apenas a formulação de segunda ordem com o axioma de indução pleno sobre todos os subconjuntos é categórica. Na PA de primeira ordem, a indução é restrita a subconjuntos definíveis, e a compacidade produz modelos não padrão contendo elementos maiores que todo numeral. Confundir as duas formulações leva a afirmações falsas como "PA prova todas as sentenças aritméticas verdadeiras" ou "todo modelo de PA é o modelo padrão".
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Proof by induction. It provides the foundation for Representability of recursive functions and Gödel's incompleteness theorems.
+Esta aula se baseia em Prova por indução. Ela fornece a base para Representabilidade de funções recursivas e os teoremas da incompletude de Gödel.

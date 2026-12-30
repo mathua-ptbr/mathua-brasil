@@ -1,29 +1,29 @@
 [
   {
-    "label": "Value of a state",
-    "section": "Value of a state",
+    "label": "Valor de um estado",
+    "section": "Valor de um estado",
     "subgoals": [
-      "Explain the main idea of value of a state",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal do valor de um estado",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Optimality",
-    "section": "Optimality",
+    "label": "Otimização",
+    "section": "Otimalidade",
     "subgoals": [
-      "Explain the main idea of optimality",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da otimização",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "State-action values",
-    "section": "State-action values",
+    "label": "Valores de estado-ação",
+    "section": "Valores de estado-ação",
     "subgoals": [
-      "Explain the main idea of state-action values",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal dos valores de estado-ação",
+      "Aplicá-los a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

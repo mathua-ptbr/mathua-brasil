@@ -1,183 +1,183 @@
-> Content sourced from [Algebrica](https://algebrica.org/numerical-integration/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/numerical-integration/), CC BY-NC 4.0
 
-## Integrals without elementary antiderivatives
+## Integrais sem primitivas elementares
 
-1.The [Fundamental Theorem of Calculus](<../fundamental-theorem-of-calculus/>) gives a way for evaluating a [definite integral](<../definite-integrals/>). If an antiderivative exists, the value of the integral becomes the difference between the interval endpoints. However, many integrands do not have a primitive expressible by elementary [functions](<../functions>) and method such as [substitution](<../integration-by-substitution/>), [integration by parts](<../integration-by-parts/>), and [Weierstrass substitution](<../the-weierstrass-substitution/>) often cannot yield a closed form.
+1.O [Teorema Fundamental do Cálculo](<../fundamental-theorem-of-calculus/>) fornece uma maneira de calcular uma [integral definida](<../definite-integrals/>). Se existe uma primitiva, o valor da integral torna-se a diferença entre os extremos do intervalo. No entanto, muitos integrandos não possuem uma primitiva expressável por [funções](<../functions>) elementares, e métodos como a [substituição](<../integration-by-substitution/>), a [integração por partes](<../integration-by-parts/>) e a [substituição de Weierstrass](<../the-weierstrass-substitution/>) frequentemente não conseguem produzir uma forma fechada.
 
-2.A typical example is provided by the following integral, which appears in the theory of the [normal distribution](<../normal-distribution>) and whose integrand has no antiderivative within the elementary functions:
+2.Um exemplo típico é fornecido pela integral a seguir, que aparece na teoria da [distribuição normal](<../normal-distribution>) e cujo integrando não possui primitiva dentro das funções elementares:
 
 $$\int_0^1 e^{-x^2}\\\\\,dx$$
 
-3.The same difficulty occurs with integrals containing $\sin(x)/x$, with elliptic integrals, and with a wide class of expressions involving combinations of algebraic and transcendental terms.
+3.A mesma dificuldade ocorre com integrais que contêm $\sin(x)/x$, com integrais elípticas e com uma ampla classe de expressões envolvendo combinações de termos algébricos e transcendentes.
 
-4.The numerical evaluation of such integrals follows a different conceptual route. Instead of looking for an exact symbolic expression, one builds an approximation whose accuracy can be controlled and improved as needed. The branch of analysis that studies these procedures is called numerical integration, the latter term being a remembrance of the geometric origin of the integral as the area of a planar region.
+4.A avaliação numérica de tais integrais segue um caminho conceitual diferente. Em vez de procurar uma expressão simbólica exata, constrói-se uma aproximação cuja precisão pode ser controlada e melhorada conforme necessário. O ramo da análise que estuda esses procedimentos é chamado de integração numérica, sendo este último termo uma lembrança da origem geométrica da integral como a área de uma região plana.
 
 > 5.
 > 
-> Numerical methods become indispensable when the analytical route is unavailable or prohibitively expensive but when a primitive exists and is reasonably accessible, the exact evaluation through the Fundamental Theorem of Calculus remains the method of choice.
+> Os métodos numéricos tornam-se indispensáveis quando o caminho analítico é indisponível ou proibitivamente caro, mas quando existe uma primitiva e ela é razoavelmente acessível, a avaliação exata por meio do Teorema Fundamental do Cálculo continua sendo o método de escolha.
 
-## General principle of a quadrature formula
+## Princípio geral de uma fórmula de quadratura
 
-6.Numerical integration rests on the same construction that defines the [Riemann integral](<../riemann-integrability-criteria/>): the interval of integration is partitioned into a finite number of subintervals, the integrand is replaced on each subinterval by a simpler function whose integral is known exactly, and the total area is approximated by summing the contributions of the individual pieces. The quality of the approximation is determined by two factors: the width of the subintervals and the order of accuracy of the local rule.
+6.A integração numérica repousa sobre a mesma construção que define a [integral de Riemann](<../riemann-integrability-criteria/>): o intervalo de integração é particionado em um número finito de subintervalos, o integrando é substituído em cada subintervalo por uma função mais simples cuja integral é conhecida exatamente, e a área total é aproximada somando as contribuições das peças individuais. A qualidade da aproximação é determinada por dois fatores: a largura dos subintervalos e a ordem de precisão da regra local.
 
-![The interval [a, b] has been divided into 6 subintervals of width h , whose sum provides a lower approximation of the area of the curvilinear trapezoid.](/diagrams/algebrica/numerical-integration-1.svg)
+![O intervalo [a, b] foi dividido em 6 subintervalos de largura h , cuja soma fornece uma aproximação inferior da área do trapézio curvilíneo.](/diagrams/algebrica/numerical-integration-1.svg)
 
-7.Consider a uniform partition of the interval $[a,b]$:
+7.Considere uma partição uniforme do intervalo $[a,b]$:
 
 $$ a = x_0 < x_1 < \cdots < x_n = b \quad x_k = a + k h $$
 
-8.with constant step size:
+8.com passo constante:
 
 $$ h = \frac{b-a}{n} $$
 
-9.A quadrature formula approximates the integral by a finite linear combination of values of the integrand at the nodes of the partition:
+9.Uma fórmula de quadratura aproxima a integral por uma combinação linear finita de valores do integrando nos nós da partição:
 
-$$ F_1 = \int_a^b f(x)\\\\\,dx \approx \sum_{k=0}^{n} w_k\\\\\,f(x_k) $$
+$$ F_1 = \int_a^b f(x)\\\\\,dx \approx \sum_{k=0}^{n} w_k\\\\,f(x_k) $$
 
-10.The coefficients $w_k$ are called weights, and their choice determines the specific method. The simplest schemes arise by interpolating the integrand on each subinterval, or on each group of consecutive subintervals, by a low-degree polynomial, and then integrating that polynomial exactly. The degree of the interpolating polynomial determines both the form of the resulting formula and its order of accuracy.
+10.Os coeficientes $w_k$ são chamados de pesos, e sua escolha determina o método específico. Os esquemas mais simples surgem ao interpolar o integrando em cada subintervalo, ou em cada grupo de subintervalos consecutivos, por um polinômio de baixo grau, e então integrar esse polinômio exatamente. O grau do polinômio interpolador determina tanto a forma da fórmula resultante quanto sua ordem de precisão.
 
-11.**Definition 1.** A quadrature rule is said to have degree of exactness $m$ if it integrates exactly every polynomial of degree at most $m$.
+11.**Definição 1.** Diz-se que uma regra de quadratura tem grau de exatidão $m$ se integra exatamente todo polinômio de grau no máximo $m$.
 
 > 12.
 > 
-> This notion provides a useful theoretical measure of the precision of a method, and it is the starting point for the construction of more refined formulas such as the Gauss quadrature rules.
+> Essa noção fornece uma medida teórica útil da precisão de um método, e é o ponto de partida para a construção de fórmulas mais refinadas, como as regras de quadratura de Gauss.
 
-## The rectangle and midpoint rules
+## As regras do retângulo e do ponto médio
 
-13.The most elementary quadrature rule approximates the integrand on each subinterval by a constant. Depending on whether one chooses the value of the integrand at the left endpoint, the right endpoint, or the midpoint, three variants of the rectangle rule are obtained. The left and right versions reproduce the Riemann sums already encountered in the construction of the definite integral. The midpoint version deserves particular attention because of its superior accuracy and the symmetry of its construction. Introducing the midpoints of the subintervals:
+13.A regra de quadratura mais elementar aproxima o integrando em cada subintervalo por uma constante. Dependendo de se escolher o valor do integrando no extremo esquerdo, no extremo direito ou no ponto médio, obtêm-se três variantes da regra do retângulo. As versões à esquerda e à direita reproduzem as somas de Riemann já encontradas na construção da integral definida. A versão do ponto médio merece atenção especial por sua precisão superior e pela simetria de sua construção. Introduzindo os pontos médios dos subintervalos:
 
 $$ \bar{x}_k = \frac{x_{k-1} + x_k}{2} $$
 
-14.the midpoint rule on a single subinterval reads:
+14.a regra do ponto médio em um único subintervalo é:
 
-$$ \int_{x_{k-1}}^{x_k} f(x)\\\\\,dx \approx h\\\\\,f(\bar{x}_k) $$
+$$ \int_{x_{k-1}}^{x_k} f(x)\\\\\,dx \approx h\\\\,f(\bar{x}_k) $$
 
-15.Summing the local contributions over all subintervals, one obtains the composite midpoint formula:
+15.Somando as contribuições locais sobre todos os subintervalos, obtém-se a fórmula do ponto médio composta:
 
 $$ F_2 = \int_a^b f(x)\\\\\,dx \approx h \sum_{k=1}^{n} f(\bar{x}_k) $$
 
-16.**Theorem 1.** When the integrand is of class $C^2$ on $[a,b]$, the error committed by the formula $F_2$ satisfies the bound:
+16.**Teorema 1.** Quando o integrando é de classe $C^2$ em $[a,b]$, o erro cometido pela fórmula $F_2$ satisfaz a cota:
 
 $$ \left| \int_a^b f(x)\\\\\,dx - h\sum_{k=1}^{n} f(\bar{x}_k) \right| \le \frac{(b-a)\\\\\,h^2}{24} \max_{x \in [a,b]} |f''(x)| $$
 
-17.The error therefore decreases as $h^2$ and halving $h$ reduces the bound by a factor of 4. This is already a clear improvement over the left and right rectangle rules, whose error scales linearly with $h$ and which therefore converge much more slowly to the exact value of the integral.
+17.O erro, portanto, decresce como $h^2$, e reduzir $h$ pela metade reduz a cota por um fator de 4. Isso já é uma melhoria clara em relação às regras do retângulo à esquerda e à direita, cujo erro escala linearmente com $h$ e que, portanto, convergem muito mais lentamente para o valor exato da integral.
 
 > 18.
 > 
-> The midpoint rule integrates exactly every polynomial of degree at most one. The geometric reason is that the area of a rectangle whose base coincides with the subinterval and whose height equals the value of an affine function at the midpoint is exactly the integral of the affine function over the subinterval. This degree of exactness is the source of the second-order convergence.
+> A regra do ponto médio integra exatamente todo polinômio de grau no máximo um. A razão geométrica é que a área de um retângulo cuja base coincide com o subintervalo e cuja altura é igual ao valor de uma função afim no ponto médio é exatamente a integral da função afim sobre o subintervalo. Esse grau de exatidão é a origem da convergência de segunda ordem.
 
-## The trapezoidal rule
+## A regra do trapézio
 
-19.A more accurate approximation is obtained by replacing the integrand on each subinterval not by a constant but by an affine function, namely the segment joining the two graph points $(x_{k-1}, f(x_{k-1}))$ and $(x_k, f(x_k))$. The region underneath this segment is a trapezoid, and its area equals the average of the two ordinates multiplied by the base.
+19.Uma aproximação mais precisa é obtida substituindo o integrando em cada subintervalo não por uma constante, mas por uma função afim, ou seja, o segmento que une os dois pontos do gráfico $(x_{k-1}, f(x_{k-1}))$ e $(x_k, f(x_k))$. A região sob esse segmento é um trapézio, e sua área é igual à média das duas ordenadas multiplicada pela base.
 
-![Each subinterval generates a trapezoid: h is the base, while f(x ₖ₋ ₁) and f(x ₖ ) are the two heights used to approximate the area under the curve.](/diagrams/algebrica/numerical-integration-2.svg)
+![Cada subintervalo gera um trapézio: h é a base, enquanto f(x ₖ₋ ₁) e f(x ₖ ) são as duas alturas usadas para aproximar a área sob a curva.](/diagrams/algebrica/numerical-integration-2.svg)
 
-20.The local formula reads:
+20.A fórmula local é:
 
 $$ \int_{x_{k-1}}^{x_k} f(x)\\\\\,dx \approx \frac{h}{2}\bigl[f(x_{k-1}) + f(x_k)\bigr] $$
 
-21.Summing over all subintervals and observing that each internal node belongs to two adjacent subintervals, and therefore appears with multiplicity two in the global sum, one obtains the composite trapezoidal formula:
+21.Somando sobre todos os subintervalos e observando que cada nó interno pertence a dois subintervalos adjacentes e, portanto, aparece com multiplicidade dois na soma global, obtém-se a fórmula do trapézio composta:
 
 $$ F_3 = \int_a^b f(x)\\\\\,dx \approx \frac{h}{2}\Bigl[f(a) + f(b) + 2 \sum_{k=1}^{n-1} f(x_k)\Bigr] $$
 
-22.**Theorem 2.** If the integrand is of class $C^2$ on $[a,b]$, the error of the composite trapezoidal formula admits the bound:
+22.**Teorema 2.** Se o integrando é de classe $C^2$ em $[a,b]$, o erro da fórmula do trapézio composta admite a cota:
 
 $$ \left| \int_a^b f(x)\\\\\,dx - \frac{h}{2}\Bigl[f(a) + f(b) + 2 \sum_{k=1}^{n-1} f(x_k)\Bigr] \right| \le \frac{(b-a)\\\,h^2}{12} \max_{x \in [a,b]} |f''(x)| $$
 
-23.The decay is again of order $h^2$, and the asymptotic behaviour coincides with that of the midpoint rule. The constant appearing in the trapezoidal bound is, however, twice as large as that for the midpoint rule, so the two methods are comparable in convergence order, but the midpoint rule is slightly more accurate in the leading constant.
+23.O decaimento é novamente de ordem $h^2$, e o comportamento assintótico coincide com o da regra do ponto médio. A constante que aparece na cota do trapézio é, no entanto, duas vezes maior que a da regra do ponto médio, de modo que os dois métodos são comparáveis em ordem de convergência, mas a regra do ponto médio é ligeiramente mais precisa na constante dominante.
 
 > 24.
 > 
-> The trapezoidal and midpoint rules share the same degree of exactness, namely one. The reason why the trapezoidal formula carries a larger error constant lies in the fact that it samples the integrand only at the endpoints of each subinterval, where the error of polynomial interpolation tends to be larger, while the midpoint rule samples at the centre, where this error is naturally smaller. This observation already suggests that not all sampling strategies are equally efficient, an idea that lies at the heart of the Gauss quadrature rules.
+> As regras do trapézio e do ponto médio compartilham o mesmo grau de exatidão, a saber, um. A razão pela qual a fórmula do trapézio carrega uma constante de erro maior está no fato de que ela amostra o integrando apenas nos extremos de cada subintervalo, onde o erro da interpolação polinomial tende a ser maior, enquanto a regra do ponto médio amostra no centro, onde esse erro é naturalmente menor. Essa observação já sugere que nem todas as estratégias de amostragem são igualmente eficientes, uma ideia que está no cerne das regras de quadratura de Gauss.
 
-## Simpson's rule
+## A regra de Simpson
 
-25.A substantial gain in accuracy is achieved by approximating the integrand on a pair of consecutive subintervals by a polynomial of degree two, rather than by a piecewise affine function. The construction proceeds as follows. Consider three consecutive equally spaced nodes $x_{k-1}, x_k, x_{k+1}$, and let $P(x)$ denote the unique polynomial of degree at most two passing through the three points $(x_{k-1}, f(x_{k-1}))$, $(x_k, f(x_k))$, $(x_{k+1}, f(x_{k+1}))$. The integral of this polynomial over the pair of subintervals can be computed in closed form, for instance by integrating the Lagrange representation of $P(x)$, and the result reads:
+25.Um ganho substancial de precisão é obtido aproximando o integrando em um par de subintervalos consecutivos por um polinômio de grau dois, em vez de por uma função afim por partes. A construção procede da seguinte forma. Considere três nós consecutivos igualmente espaçados $x_{k-1}, x_k, x_{k+1}$, e seja $P(x)$ o único polinômio de grau no máximo dois que passa pelos três pontos $(x_{k-1}, f(x_{k-1}))$, $(x_k, f(x_k))$, $(x_{k+1}, f(x_{k+1}))$. A integral desse polinômio sobre o par de subintervalos pode ser calculada em forma fechada, por exemplo integrando a representação de Lagrange de $P(x)$, e o resultado é:
 
 $$ \int_{x_{k-1}}^{x_{k+1}} P(x)\\\\\,dx = \frac{h}{3}\bigl[f(x_{k-1}) + 4 f(x_k) + f(x_{k+1})\bigr] $$
 
-26.Substituting this expression in place of the exact integral one obtains Simpson's formula on a single pair of subintervals. For the composite version, the number of subdivisions $n$ must be even, so that the whole interval can be covered by $n/2$ non-overlapping consecutive pairs. Grouping the nodes accordingly, one arrives at the composite Simpson formula:
+26.Substituindo essa expressão no lugar da integral exata, obtém-se a fórmula de Simpson em um único par de subintervalos. Para a versão composta, o número de subdivisões $n$ deve ser par, de modo que todo o intervalo possa ser coberto por $n/2$ pares consecutivos que não se sobrepõem. Agrupando os nós adequadamente, chega-se à fórmula de Simpson composta:
 
 $$ F_4 = \int_a^b f(x)\\\\\,dx \approx \frac{h}{3}\Bigl[f(a) + f(b) + 4 \sum_{k \text{ odd}} f(x_k) + 2 \sum_{k \text{ even}} f(x_k)\Bigr] $$
 
-27.where the odd-indexed sum extends over $k = 1, 3, \dots, n-1$ and the even-indexed sum extends over the interior even nodes $k = 2, 4, \dots, n-2$. When the integrand is of class $C^4$ on $[a,b]$, the error of the composite Simpson formula satisfies:
+27.onde a soma dos índices ímpares se estende sobre $k = 1, 3, \dots, n-1$ e a soma dos índices pares se estende sobre os nós pares internos $k = 2, 4, \dots, n-2$. Quando o integrando é de classe $C^4$ em $[a,b]$, o erro da fórmula de Simpson composta satisfaz:
 
 $$ \left| \int_a^b f(x)\\\\\,dx - S_n \right| \le \frac{(b-a)\\\,h^4}{180} \max_{x \in [a,b]} |f^{(4)}(x)| $$
 
-28.where $S_n$ stands for the right-hand side of formula $F_4$. The error now decreases as the fourth power of the step size, and halving $h$ reduces the bound by a factor of sixteen. This represents a dramatic improvement over the second-order behaviour of the trapezoidal and midpoint rules, and it explains why Simpson's formula has historically occupied a central role in numerical quadrature.
+28.onde $S_n$ representa o lado direito da fórmula $F_4$. O erro agora decresce como a quarta potência do passo, e reduzir $h$ pela metade reduz a cota por um fator de dezesseis. Isso representa uma melhoria dramática em relação ao comportamento de segunda ordem das regras do trapézio e do ponto médio, e explica por que a fórmula de Simpson ocupou historicamente um papel central na quadratura numérica.
 
 > 29.
 > 
-> Although Simpson's rule is built by interpolating a [polynomial](<../polynomials>) of degree two, an additional cancellation of symmetric terms in the error expansion makes the rule exact on polynomials of degree three as well. The degree of exactness is therefore three, not two, and the gain of two orders of accuracy with respect to the trapezoidal rule is the manifestation of this fortunate phenomenon.
+> Embora a regra de Simpson seja construída interpolando um [polinômio](<../polynomials>) de grau dois, um cancelamento adicional de termos simétricos na expansão do erro faz com que a regra seja exata também em polinômios de grau três. O grau de exatidão é, portanto, três, e não dois, e o ganho de duas ordens de precisão em relação à regra do trapézio é a manifestação desse fenômeno afortunado.
 
-## Comparison and order of convergence
+## Comparação e ordem de convergência
 
-30.The three formulas just discussed belong to the family of Newton-Cotes rules of low order, characterised by the use of equally spaced nodes and by the integration of a polynomial interpolant of fixed degree. The order of convergence summarises in a single number the rate at which the error decreases as the number of subdivisions grows. The following table collects the relevant information.
+30.As três fórmulas discutidas até aqui pertencem à família das regras de Newton-Cotes de ordem baixa, caracterizadas pelo uso de nós igualmente espaçados e pela integração de um interpolador polinomial de grau fixo. A ordem de convergência resume em um único número a taxa com que o erro decresce à medida que o número de subdivisões cresce. A tabela a seguir reúne as informações relevantes.
 
-Rule| Degree of exactness| Global error  
+Regra| Grau de exatidão| Erro global  
 ---|---|---  
-Midpoint| 1| $O(h^2)$  
-Trapezoidal| 1| $O(h^2)$  
+Ponto médio| 1| $O(h^2)$  
+Trapézio| 1| $O(h^2)$  
 Simpson| 3| $O(h^4)$  
   
-31.The qualitative consequence is striking. To divide the error by a factor of one hundred it is sufficient to roughly triple the number of subdivisions when using Simpson's method, while the trapezoidal rule would require multiplying that number by ten. Since the cost of a quadrature method is dominated by the number of evaluations of the integrand, and since each evaluation can be expensive in real applications, the practical advantage of Simpson's rule is considerable.
+31.A consequência qualitativa é impressionante. Para dividir o erro por um fator de cem, basta aproximadamente triplicar o número de subdivisões ao usar o método de Simpson, enquanto a regra do trapézio exigiria multiplicar esse número por dez. Como o custo de um método de quadratura é dominado pelo número de avaliações do integrando, e como cada avaliação pode ser cara em aplicações reais, a vantagem prática da regra de Simpson é considerável.
 
 > 32.
 > 
-> The qualitative difference between second-order and fourth-order convergence is decisive in any setting where high precision is required from a limited budget of function evaluations. This is why Simpson's rule, and the higher-order Newton-Cotes formulas obtained by analogous constructions, occupy a privileged position among elementary quadrature methods.
+> A diferença qualitativa entre convergência de segunda e de quarta ordem é decisiva em qualquer contexto em que se exija alta precisão com um orçamento limitado de avaliações da função. É por isso que a regra de Simpson, e as fórmulas de Newton-Cotes de ordem superior obtidas por construções análogas, ocupam uma posição privilegiada entre os métodos elementares de quadratura.
 
-## Example 1
+## Exemplo 1
 
-33.We illustrate the use of the trapezoidal and Simpson rules on the integral:
+33.Ilustramos o uso das regras do trapézio e de Simpson na integral:
 
 $$ \int_0^1 e^{-x^2}\\\\\,dx $$
 
-34.The integrand is the kernel of the Gauss error function and admits no antiderivative expressible in elementary form, so the integral cannot be evaluated by the [Fundamental Theorem of Calculus](<../fundamental-theorem-of-calculus/>) in any direct way. The reference value, obtained with arbitrary precision, is approximately 0.7468241328, and it provides a yardstick against which our approximations can be tested.
+34.O integrando é o núcleo da função erro de Gauss e não admite primitiva expressável em forma elementar, de modo que a integral não pode ser calculada pelo [Teorema Fundamental do Cálculo](<../fundamental-theorem-of-calculus/>) de nenhuma maneira direta. O valor de referência, obtido com precisão arbitrária, é aproximadamente 0,7468241328, e fornece um parâmetro de comparação com o qual nossas aproximações podem ser testadas.
 
-35.We choose $n = 4$ subintervals of equal width $h = 1/4$. The nodes of the partition and the corresponding values of the integrand are listed in the following table.
+35.Escolhemos $n = 4$ subintervalos de largura igual $h = 1/4$. Os nós da partição e os valores correspondentes do integrando estão listados na tabela a seguir.
 
 k| $x_k$| $f(x_k) = e^{-x_k^2}$  
 ---|---|---  
-0| 0.00| 1.000000  
-1| 0.25| 0.939413  
-2| 0.50| 0.778801  
-3| 0.75| 0.569783  
-4| 1.00| 0.367879  
+0| 0,00| 1,000000  
+1| 0,25| 0,939413  
+2| 0,50| 0,778801  
+3| 0,75| 0,569783  
+4| 1,00| 0,367879  
   
-36.Applying the composite trapezoidal formula $(3)$, the endpoint values contribute with weight one and the three interior values contribute with weight two. A direct substitution gives:
+36.Aplicando a fórmula do trapézio composta $(3)$, os valores dos extremos contribuem com peso um e os três valores internos contribuem com peso dois. Uma substituição direta fornece:
 
 $$ \begin{align} T_4 &= \frac{0.25}{2} \, \Bigl[1.000000 + 0.367879 + 2(0.939413 + 0.778801 + 0.569783)\Bigr] \\\\\\\\[0pt] &= 0.125 \, (1.367879 + 4.575994) \\\\\\\\[3pt] &= 0.742984 \end{align} $$
 
-37.The discrepancy with the reference value is approximately $3.84 \times 10^{-3}$, which is consistent with the second-order error bound that governs the trapezoidal rule.
+37.A discrepância em relação ao valor de referência é aproximadamente $3,84 \times 10^{-3}$, o que é consistente com a cota de erro de segunda ordem que governa a regra do trapézio.
 
-38.Applying the composite Simpson formula $(4)$, the odd-indexed nodes $x_1$ and $x_3$ contribute with weight four and the even-indexed interior node $x_2$ contributes with weight two. A direct substitution gives:
+38.Aplicando a fórmula de Simpson composta $(4)$, os nós de índice ímpar $x_1$ e $x_3$ contribuem com peso quatro e o nó interno de índice par $x_2$ contribui com peso dois. Uma substituição direta fornece:
 
 $$\begin{align} S_4 &= \frac{0.25}{3} \, \Bigl[1.000000 + 0.367879 + 4(0.939413 + 0.569783) + 2(0.778801)\Bigr]\\\\\\\\[0pt] &= \frac{1}{12} \, (1.367879 + 6.036784 + 1.557602) \\\\\\\\[3pt] &= 0.746855 \end{align}$$
 
-39.The discrepancy with the reference value is now approximately $3.1 \times 10^{-5}$, more than two orders of magnitude smaller than the trapezoidal error obtained with the same number of nodes. The comparison confirms, in a concrete setting, the theoretical prediction that Simpson's rule produces results of much higher quality than the trapezoidal rule at the same computational cost.
+39.A discrepância em relação ao valor de referência é agora aproximadamente $3,1 \times 10^{-5}$, mais de duas ordens de magnitude menor que o erro do trapézio obtido com o mesmo número de nós. A comparação confirma, em um contexto concreto, a previsão teórica de que a regra de Simpson produz resultados de qualidade muito superior à regra do trapézio com o mesmo custo computacional.
 
-## Beyond Newton-Cotes
+## Além de Newton-Cotes
 
-40.The methods presented above are the simplest representatives of a much larger landscape of quadrature techniques. The Newton-Cotes family can be extended to higher-degree interpolants, although the resulting formulas develop oscillatory weights and lose stability beyond degree seven or so, and are therefore rarely used in practice. A more powerful idea is to abandon the assumption of equally spaced nodes and to choose both the nodes and the weights so as to maximise the degree of exactness for a fixed number of evaluations.
+40.Os métodos apresentados acima são os representantes mais simples de um panorama muito maior de técnicas de quadratura. A família de Newton-Cotes pode ser estendida a interpoladores de grau mais alto, embora as fórmulas resultantes desenvolvam pesos oscilatórios e percam estabilidade além do grau sete ou aproximadamente isso, sendo, portanto, raramente usadas na prática. Uma ideia mais poderosa é abandonar a suposição de nós igualmente espaçados e escolher tanto os nós quanto os pesos de modo a maximizar o grau de exatidão para um número fixo de avaliações.
 
-41.The result is the family of Gauss quadrature rules, in which $n$ nodes are sufficient to integrate exactly every polynomial of degree at most $2n - 1$. Closely related are the adaptive methods, which subdivide the interval of integration more finely in the regions where the integrand varies rapidly and more coarsely where it is well behaved, and the Romberg method, which combines several trapezoidal estimates with different step sizes to extract a much more accurate value through Richardson extrapolation.
+41.O resultado é a família das regras de quadratura de Gauss, na qual $n$ nós são suficientes para integrar exatamente todo polinômio de grau no máximo $2n - 1$. Estreitamente relacionadas estão os métodos adaptativos, que subdividem o intervalo de integração mais finamente nas regiões onde o integrando varia rapidamente e mais grosseiramente onde ele é bem comportado, e o método de Romberg, que combina várias estimativas trapezoidais com passos diferentes para extrair um valor muito mais preciso por meio da extrapolação de Richardson.
 
-42.Numerical quadrature also requires care when applied to [improper integrals](<../improper-integrals/>), to integrands with rapidly oscillating behaviour, or to functions that approach a singularity within or at the boundary of the interval. In all these cases, the elementary rules introduced in this lecture lose accuracy and must be modified, either by a preliminary analytical transformation that removes the singularity or by specialised methods tailored to the specific situation.
+42.A quadratura numérica também exige cuidado quando aplicada a [integrais impróprias](<../improper-integrals/>), a integrandos com comportamento rapidamente oscilatório, ou a funções que se aproximam de uma singularidade dentro ou na fronteira do intervalo. Em todos esses casos, as regras elementares introduzidas nesta aula perdem precisão e devem ser modificadas, seja por uma transformação analítica preliminar que remova a singularidade, seja por métodos especializados adaptados à situação específica.
 
-43.The framework outlined here, nonetheless, contains the essential conceptual ingredients on which the more advanced techniques are built, and it is the natural starting point for any deeper study of numerical analysis.
+43.O arcabouço aqui delineado, no entanto, contém os ingredientes conceituais essenciais sobre os quais as técnicas mais avançadas são construídas, e é o ponto de partida natural para qualquer estudo mais aprofundado de análise numérica.
 
-Technique
+Técnica
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Advanced
+Avançado
 
 1
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Definite Integrals](https://algebrica.org/definite-integrals/), are required as prerequisites for this entry.
+Os conceitos a seguir, [Integrais Definidas](https://algebrica.org/definite-integrals/), são exigidos como pré-requisitos para este verbete.

@@ -1,25 +1,25 @@
-# Successive Over-Relaxation
+# Sobrerrelaxação Sucessiva
 
-## Relaxation
+## Relaxação
 
-Successive over-relaxation updates each component using a weighted combination of the old value and the Gauss-Seidel value. The weight is called the relaxation parameter and is usually written omega.
+A sobrerrelaxação sucessiva atualiza cada componente usando uma combinação ponderada do valor antigo e do valor de Gauss-Seidel. O peso é chamado de parâmetro de relaxação e costuma ser escrito como ômega.
 
-When omega equals one the method is exactly Gauss-Seidel. Values above one extrapolate in the direction of the update, while values below one damp the step.
+Quando ômega é igual a um, o método é exatamente o de Gauss-Seidel. Valores acima de um extrapolam na direção da atualização, enquanto valores abaixo de um amorteecem o passo.
 
-The point of extrapolation is speed. A well-chosen omega can cut the number of iterations substantially, especially for the large sparse systems that arise from discretized differential equations.
+O objetivo da extrapolação é a velocidade. Um ômega bem escolhido pode reduzir substancialmente o número de iterações, especialmente para os grandes sistemas esparsos que surgem de equações diferenciais discretizadas.
 
-## Choosing Omega
+## Escolha de Ômega
 
-For a tridiagonal matrix there is a classical formula for the optimal parameter. It depends only on the spectral radius of the Jacobi iteration matrix.
+Para uma matriz tridiagonal existe uma fórmula clássica para o parâmetro ótimo. Ela depende apenas do raio espectral da matriz de iteração de Jacobi.
 
-The formula gives a value between one and two when the Jacobi radius is below one. As the radius approaches one, the optimal omega approaches two and the gain over Gauss-Seidel grows.
+A fórmula fornece um valor entre um e dois quando o raio de Jacobi é menor que um. À medida que o raio se aproxima de um, o ômega ótimo se aproxima de dois e o ganho em relação a Gauss-Seidel aumenta.
 
-In practice the spectral radius is not known exactly. It is estimated during the iteration, or a small set of candidate values is tried and the fastest is kept.
+Na prática, o raio espectral não é conhecido exatamente. Ele é estimado durante a iteração, ou um pequeno conjunto de valores candidatos é testado e o mais rápido é mantido.
 
-## Convergence
+## Convergência
 
-The method converges for symmetric positive definite matrices whenever omega lies strictly between zero and two. Outside that interval the iteration generally diverges, even for very well-conditioned problems.
+O método converge para matrizes simétricas positivas definidas sempre que ômega está estritamente entre zero e dois. Fora desse intervalo, a iteração geralmente diverge, mesmo para problemas muito bem condicionados.
 
-The convergence rate is governed by the spectral radius of the iteration matrix. Minimizing that radius is exactly what the optimal parameter does.
+A taxa de convergência é governada pelo raio espectral da matriz de iteração. Minimizar esse raio é exatamente o que o parâmetro ótimo faz.
 
-Over-relaxation is cheap to add to an existing Gauss-Seidel code. It requires no extra matrix storage and only a few extra multiplications per component.
+A sobrerrelaxação é barata de adicionar a um código de Gauss-Seidel existente. Ela não exige armazenamento extra de matriz e requer apenas algumas multiplicações adicionais por componente.

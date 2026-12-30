@@ -1,21 +1,21 @@
-# Fermat's last theorem
+# Último teorema de Fermat
 
-Fermat's last theorem says that no positive cube or higher power is a sum of two like powers. The exponent two is the sole exception.
+O último teorema de Fermat diz que nenhum cubo positivo ou potência maior é a soma de duas potências iguais. O expoente dois é a única exceção.
 
-## The statement
+## O enunciado
 
-For every integer n greater than two, the equation x to the n plus y to the n equals z to the n has no solution in positive integers.
+Para todo inteiro n maior que dois, a equação x elevado a n mais y elevado a n é igual a z elevado a n não tem solução em números inteiros positivos.
 
-## The exponent two
+## O expoente dois
 
-Pythagorean triples solve the equation when n equals two. Every primitive triple comes from a pair of coprime integers of opposite parity.
+Os ternos pitagóricos resolvem a equação quando n é igual a dois. Todo terno primitivo vem de um par de números inteiros coprimos de paridades opostas.
 
-## The proof
+## A demonstração
 
-Wiles proved the theorem through the modularity of elliptic curves. The proof is hundreds of pages and uses almost none of elementary number theory.
+Wiles provou o teorema por meio da modularidade das curvas elípticas. A demonstração tem centenas de páginas e não usa quase nada da teoria elementar dos números.
 
-To check your understanding, fix an exponent above two, generate a triple and name modularity.
+Para verificar sua compreensão, fixe um expoente maior que dois, gere um terno e nomeie a modularidade.
 
-Fermat's last theorem is the statement that the Pythagorean equation is special to exponent two, and the proof shows why that exponent is alone.
+O último teorema de Fermat é o enunciado de que a equação pitagórica é especial para o expoente dois, e a demonstração mostra por que esse expoente é o único.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The distortion constants",
-    "section": "The distortion constants",
+    "label": "As constantes de distorção",
+    "section": "As constantes de distorção",
     "subgoals": [
-      "Count the constants",
-      "Read the multiplicative bound",
-      "Read the additive bound"
+      "Contar as constantes",
+      "Ler o limitante multiplicativo",
+      "Ler o limitante aditivo"
     ]
   },
   {
-    "label": "Abelian dimensions",
-    "section": "Abelian dimensions",
+    "label": "Dimensões abelianas",
+    "section": "Dimensões abelianas",
     "subgoals": [
-      "Compare the dimensions",
-      "Check the line and plane",
-      "Use growth degree"
+      "Comparar as dimensões",
+      "Verificar a reta e o plano",
+      "Usar o grau de crescimento"
     ]
   },
   {
-    "label": "Comparing metrics",
-    "section": "Comparing metrics",
+    "label": "Comparando métricas",
+    "section": "Comparando métricas",
     "subgoals": [
-      "Bound the ratio",
-      "Check the line",
-      "Check the plane"
+      "Limitar a razão",
+      "Verificar a reta",
+      "Verificar o plano"
     ]
   }
 ]

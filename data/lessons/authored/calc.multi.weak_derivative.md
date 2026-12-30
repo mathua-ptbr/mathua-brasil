@@ -1,27 +1,27 @@
-# Weak derivatives
+# Derivadas fracas
 
-A weak derivative moves the derivative onto a test function.
+Uma derivada fraca transfere a derivada para uma função teste.
 
-## The integration by parts definition
+## A definição por integração por partes
 
-A function \(v\) is the weak derivative of \(u\) when the integral of \(u\) against a test derivative equals minus the integral of \(v\) against the test function.
+Uma função \(v\) é a derivada fraca de \(u\) quando a integral de \(u\) contra uma derivada teste é igual a menos a integral de \(v\) contra a função teste.
 
-The test functions are smooth and vanish near the boundary, so no boundary term appears. Every classical derivative is also a weak derivative. The identity must hold for every test function.
+As funções teste são suaves e se anulam perto da fronteira, de modo que nenhum termo de fronteira aparece. Toda derivada clássica também é uma derivada fraca. A identidade deve valer para toda função teste.
 
-For \(u(x)=x^{2}\) and the test \(\phi=x(1-x)\) both sides equal \(-1/6\).
+Para \(u(x)=x^{2}\) e a função teste \(\phi=x(1-x)\), ambos os lados são iguais a \(-1/6\).
 
-## An example with a corner
+## Um exemplo com um canto
 
-Take \(u(x)=|x|\) on the interval from -1 to 1, which has no derivative at 0.
+Tome \(u(x)=|x|\) no intervalo de -1 a 1, que não tem derivada em 0.
 
-The weak derivative exists and equals -1 on the left half and 1 on the right half, because the corner cancels the boundary terms. Its square integrates to 2.
+A derivada fraca existe e é igual a -1 na metade esquerda e 1 na metade direita, porque o canto cancela os termos de fronteira. Seu quadrado integra para 2.
 
-The norm in \(H^{1}\) is the square root of \(2/3+2\), about 1.633.
+A norma em \(H^{1}\) é a raiz quadrada de \(2/3+2\), aproximadamente 1,633.
 
-## Sobolev regularity
+## Regularidade de Sobolev
 
-Each weak derivative in \(L^{2}\) raises the Sobolev order by one.
+Cada derivada fraca em \(L^{2}\) eleva a ordem de Sobolev em uma unidade.
 
-The function \(|x|\) is in \(H^{1}\) but not in \(H^{2}\), since its derivative jumps. A function with a continuous derivative, such as \(x^{2}\), is in \(H^{2}\) with second weak derivative 2.
+A função \(|x|\) está em \(H^{1}\), mas não em \(H^{2}\), pois sua derivada dá um salto. Uma função com derivada contínua, como \(x^{2}\), está em \(H^{2}\) com segunda derivada fraca igual a 2.
 
-The jump is what stops the ascent at a single point.
+O salto é o que impede a subida em um único ponto.

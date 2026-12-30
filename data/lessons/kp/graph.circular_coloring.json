@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Place the vertices on a circle",
-      "Enforce the circular gap",
-      "Minimise the ratio"
+      "Colocar os vértices sobre um círculo",
+      "Impor o afastamento circular",
+      "Minimizar a razão"
     ]
   },
   {
-    "label": "Chromatic interpolation",
-    "section": "Chromatic interpolation",
+    "label": "Interpolação cromática",
+    "section": "Interpolação cromática",
     "subgoals": [
-      "Compare with the chromatic number",
-      "See the half-open interval",
-      "Identify integer cases"
+      "Comparar com o número cromático",
+      "Observar o intervalo semiaberto",
+      "Identificar os casos inteiros"
     ]
   },
   {
-    "label": "Cycles",
-    "section": "Cycles",
+    "label": "Ciclos",
+    "section": "Ciclos",
     "subgoals": [
-      "Handle an even cycle",
-      "Compute the five-cycle",
-      "Compute the seven-cycle"
+      "Tratar um ciclo par",
+      "Calcular o ciclo de cinco vértices",
+      "Calcular o ciclo de sete vértices"
     ]
   }
 ]

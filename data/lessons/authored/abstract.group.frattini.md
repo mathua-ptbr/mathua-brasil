@@ -1,21 +1,21 @@
-# The Frattini subgroup
+# O subgrupo de Frattini
 
-The Frattini subgroup is the intersection of all maximal subgroups. Its elements are the non-generators, which no minimal generating set can contain.
+O subgrupo de Frattini é a interseção de todos os subgrupos maximais. Seus elementos são os não geradores, que nenhum conjunto gerador minimal pode conter.
 
-## Definition
+## Definição
 
-\(\Phi(G)\) is normal, and for a finite \(p\)-group it equals \(G^p[G,G]\).
+\(\Phi(G)\) é normal e, para um \(p\)-grupo finito, é igual a \(G^p[G,G]\).
 
-## Non-generators
+## Não geradores
 
-A set generates \(G\) together with a Frattini element exactly when it generates \(G\) without it.
+Um conjunto gera \(G\) junto com um elemento de Frattini exatamente quando gera \(G\) sem ele.
 
-## Quotient
+## Quociente
 
-For a cyclic group of order \(p^k\), the quotient by \(\Phi(G)\) has order \(p\).
+Para um grupo cíclico de ordem \(p^k\), o quociente por \(\Phi(G)\) tem ordem \(p\).
 
-To check your understanding, intersect maximals, remove one element and compute the order.
+Para verificar sua compreensão, intersecte os maximais, remova um elemento e calcule a ordem.
 
-The Frattini subgroup controls minimal generating sets.
+O subgrupo de Frattini controla os conjuntos geradores minimais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

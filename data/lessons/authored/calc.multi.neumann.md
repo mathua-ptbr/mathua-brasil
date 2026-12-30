@@ -1,19 +1,19 @@
-# The Neumann problem
+# O problema de Neumann
 
-The Neumann problem prescribes the normal derivative on the boundary. A solution exists only when the boundary flux is compatible with the sources.
+O problema de Neumann prescreve a derivada normal na fronteira. Uma solução existe apenas quando o fluxo na fronteira é compatível com as fontes.
 
-## Normal derivative
+## Derivada normal
 
-The normal derivative is the rate of change across the boundary. On an interval it reduces to the derivative at the endpoints. The sign depends on the chosen outward normal.
+A derivada normal é a taxa de variação através da fronteira. Em um intervalo, ela se reduz à derivada nos extremos. O sinal depende da normal exterior escolhida.
 
-## Compatibility integral
+## Integral de compatibilidade
 
-The divergence theorem turns the boundary flux into the integral of the Laplacian. For a harmonic function the total flux must be zero. In one dimension the two endpoint derivatives must be opposites.
+O teorema da divergência transforma o fluxo na fronteira na integral do laplaciano. Para uma função harmônica, o fluxo total deve ser zero. Em uma dimensão, as duas derivadas nos extremos devem ser opostas.
 
-## Constant shift
+## Deslocamento constante
 
-If a function solves the Neumann problem, adding a constant gives another solution. The boundary derivative is unchanged. The solution is unique only up to that constant.
+Se uma função resolve o problema de Neumann, somar uma constante fornece outra solução. A derivada na fronteira permanece inalterada. A solução é única apenas a menos dessa constante.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira interpreta o resultado no contexto. A prática pede uma família de cada seção, de modo que os três passos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

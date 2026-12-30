@@ -1,29 +1,29 @@
 [
   {
-    "label": "Term-by-term integration",
-    "section": "Term-by-term integration",
+    "label": "Integração termo a termo",
+    "section": "Integração termo a termo",
     "subgoals": [
-      "Integrate one term",
-      "Divide by the new exponent",
-      "Read the requested coefficient"
+      "Integrar um termo",
+      "Dividir pelo novo expoente",
+      "Ler o coeficiente pedido"
     ]
   },
   {
-    "label": "The logarithmic series",
-    "section": "The logarithmic series",
+    "label": "A série logarítmica",
+    "section": "A série logarítmica",
     "subgoals": [
-      "Integrate the geometric series",
-      "Identify the logarithm",
-      "Read the coefficient of x^m"
+      "Integrar a série geométrica",
+      "Identificar o logaritmo",
+      "Ler o coeficiente de x^m"
     ]
   },
   {
-    "label": "The inverse hyperbolic series",
-    "section": "The inverse hyperbolic series",
+    "label": "A série hiperbólica inversa",
+    "section": "As séries das funções hiperbólicas inversas",
     "subgoals": [
-      "Integrate the even geometric series",
-      "Recognise the inverse hyperbolic function",
-      "Read the odd coefficient"
+      "Integrar a série geométrica par",
+      "Reconhecer a função hiperbólica inversa",
+      "Ler o coeficiente ímpar"
     ]
   }
 ]

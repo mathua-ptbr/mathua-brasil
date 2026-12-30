@@ -1,15 +1,15 @@
-# Bracketing versus Open Methods
+# Métodos de bracketing versus métodos abertos
 
-**Bracketing versus open methods:** bracketing methods keep a sign change and are guaranteed to converge, while open methods use one or two guesses and can converge faster but may diverge.
+**Métodos de bracketing versus métodos abertos:** os métodos de bracketing mantêm uma mudança de sinal e têm convergência garantida, enquanto os métodos abertos usam um ou dois chutes iniciais e podem convergir mais rápido, mas podem divergir.
 
-## The two families
+## As duas famílias
 
-A bracketing method needs two points where the function has opposite signs, which guarantees a root between them by continuity, and it never loses that guarantee. An open method needs only starting guesses and follows a formula, so it can move anywhere. The bracket is a promise; the open method is a gamble that usually pays.
+Um método de bracketing precisa de dois pontos onde a função tem sinais opostos, o que garante uma raiz entre eles por continuidade, e ele nunca perde essa garantia. Um método aberto precisa apenas de chutes iniciais e segue uma fórmula, de modo que pode se mover para qualquer lugar. O bracketing é uma promessa; o método aberto é uma aposta que geralmente compensa.
 
-## Worked: a failure of the open method
+## Resolvido: uma falha do método aberto
 
-Newton's method fails when the derivative at a guess is zero, because the step becomes infinite. It can also jump far from the root when the tangent line is nearly horizontal. A bracketing method applied to the same problem would simply keep halving a valid interval and would still arrive, more slowly but surely.
+O método de Newton falha quando a derivada em um chute é zero, porque o passo se torna infinito. Ele também pode saltar para longe da raiz quando a reta tangente é quase horizontal. Um método de bracketing aplicado ao mesmo problema simplesmente continuaria dividindo pela metade um intervalo válido e ainda chegaria ao resultado, mais lentamente, mas com certeza.
 
-## Choosing a method
+## Escolhendo um método
 
-In practice one often starts with a bracket to locate a root roughly and then switches to an open method to polish it quickly. The bracket supplies the guarantee and the starting guess; the open method supplies the speed. Hybrid methods formalise this by falling back to bisection whenever a Newton or secant step would leave the bracket.
+Na prática, muitas vezes começa-se com um bracketing para localizar uma raiz de forma aproximada e depois se passa para um método aberto para refiná-la rapidamente. O bracketing fornece a garantia e o chute inicial; o método aberto fornece a velocidade. Os métodos híbridos formalizam isso recorrendo à bissecção sempre que um passo de Newton ou da secante sairia do bracketing.

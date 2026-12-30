@@ -1,49 +1,49 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Read an accumulation function",
-      "Use a dummy variable",
-      "Explain the effect of the starting point"
+      "Ler uma função de acumulação",
+      "Usar uma variável muda",
+      "Explicar o efeito do ponto inicial"
     ],
     "visual": {
       "type": "calc.accumulation",
-      "title": "Area that grows with x",
-      "caption": "The shaded area depends on where the right end sits. The lower curve is that area plotted against x, so the starting point shifts the whole curve without changing its shape.",
+      "title": "Área que cresce com x",
+      "caption": "A área sombreada depende de onde está a extremidade direita. A curva inferior é essa área em função de x, de modo que o ponto inicial desloca toda a curva sem alterar sua forma.",
       "params": {
         "fn": "square",
         "a": 0.5,
         "x": 2
       },
       "predict": {
-        "question": "The accumulation function A(x) = ∫ₐˣ f has derivative:",
+        "question": "A função de acumulação A(x) = ∫ₐˣ f tem derivada:",
         "options": [
-          "F(x), the antiderivative",
+          "F(x), a primitiva",
           "0",
-          "f(x), the integrand"
+          "f(x), o integrando"
         ],
         "answer": 2,
-        "explain": "A′(x) = f(x). The rate at which area accumulates equals the height of the curve at the right end."
+        "explain": "A′(x) = f(x). A taxa com que a área se acumula é igual à altura da curva na extremidade direita."
       }
     }
   },
   {
-    "label": "The derivative",
-    "section": "The derivative",
+    "label": "A derivada",
+    "section": "A derivada",
     "subgoals": [
-      "Apply the Fundamental Theorem",
-      "Differentiate an accumulation function",
-      "Evaluate at a point"
+      "Aplicar o Teorema Fundamental",
+      "Derivar uma função de acumulação",
+      "Calcular o valor em um ponto"
     ]
   },
   {
-    "label": "Solving for an endpoint",
-    "section": "Solving for an endpoint",
+    "label": "Resolver para uma extremidade",
+    "section": "Resolvendo para um extremo",
     "subgoals": [
-      "Compute the antiderivative",
-      "Solve for the endpoint",
-      "Check the domain"
+      "Calcular a primitiva",
+      "Resolver para a extremidade",
+      "Verificar o domínio"
     ]
   }
 ]

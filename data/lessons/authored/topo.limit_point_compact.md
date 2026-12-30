@@ -1,19 +1,19 @@
-# Limit point compactness
+# Compacidade por pontos de acumulação
 
-Limit point compactness studies limit point compactness asks every infinite subset to have an accumulation point. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+A compacidade por pontos de acumulação estuda a compacidade por pontos de acumulação e exige que todo subconjunto infinito tenha um ponto de acumulação. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Finite sets
+## Conjuntos finitos
 
-Finite sets starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Conjuntos finitos parte dos objetos que definem o conceito. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir os números.
 
-## Interval compactness
+## Compacidade de intervalos
 
-Interval compactness carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Compacidade de intervalos realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Equivalence in metric spaces
+## Equivalência em espaços métricos
 
-Equivalence in metric spaces interprets the result and checks it against the definition. Compare with a second example and state what the answer means in limit point compactness.
+Equivalência em espaços métricos interpreta o resultado e o confronta com a definição. Compare com um segundo exemplo e diga o que a resposta significa em compacidade por pontos de acumulação.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

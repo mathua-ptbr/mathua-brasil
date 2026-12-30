@@ -1,29 +1,29 @@
 [
   {
-    "label": "Penalty view",
-    "section": "The penalty view",
+    "label": "Visão de penalidade",
+    "section": "A visão de penalidade",
     "subgoals": [
-      "Add a squared norm",
-      "Get a proportional term",
-      "Depend on scaling"
+      "Adicionar uma norma ao quadrado",
+      "Obter um termo proporcional",
+      "Depender da escala"
     ]
   },
   {
-    "label": "Projection view",
-    "section": "The projection view",
+    "label": "Visão de projeção",
+    "section": "A visão de projeção",
     "subgoals": [
-      "Shrink by a factor",
-      "Ignore the gradient",
-      "Move towards the origin"
+      "Encolher por um fator",
+      "Ignorar o gradiente",
+      "Mover em direção à origem"
     ]
   },
   {
-    "label": "Choosing the strength",
-    "section": "Choosing the strength",
+    "label": "Escolha da intensidade",
+    "section": "Escolhendo a intensidade",
     "subgoals": [
-      "Set a time scale",
-      "Stay slower than learning",
-      "Finish within the run"
+      "Definir uma escala de tempo",
+      "Permanecer mais lento que o aprendizado",
+      "Terminar dentro da execução"
     ]
   }
 ]

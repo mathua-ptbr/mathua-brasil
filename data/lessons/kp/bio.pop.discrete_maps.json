@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ricker map and density-dependent survival",
-    "section": "Ricker map and density-dependent survival",
+    "label": "Mapa de Ricker e sobrevivência dependente da densidade",
+    "section": "Mapa de Ricker e sobrevivência dependente da densidade",
     "subgoals": [
-      "Evaluate one Ricker generation from N, r and K",
-      "Show that K is a fixed point of the Ricker map",
-      "Explain how large r creates overcompensation"
+      "Calcular uma geração do mapa de Ricker a partir de N, r e K",
+      "Mostrar que K é um ponto fixo do mapa de Ricker",
+      "Explicar como um r grande gera sobrecompensação"
     ]
   },
   {
-    "label": "Beverton-Holt map and compensation",
-    "section": "Beverton-Holt map and compensation",
+    "label": "Mapa de Beverton-Holt e compensação",
+    "section": "Mapa de Beverton-Holt e compensação",
     "subgoals": [
-      "Evaluate one Beverton-Holt step and verify F(K)=K",
-      "Differentiate the map to show stability of K for all R>1",
-      "Compare compensation in Beverton-Holt with overcompensation in Ricker"
+      "Calcular um passo do mapa de Beverton-Holt e verificar que F(K)=K",
+      "Derivar o mapa para mostrar a estabilidade de K para todo R>1",
+      "Comparar a compensação em Beverton-Holt com a sobrecompensação em Ricker"
     ]
   },
   {
-    "label": "Fixed points and multipliers of discrete maps",
-    "section": "Fixed points and multipliers of discrete maps",
+    "label": "Pontos fixos e multiplicadores de mapas discretos",
+    "section": "Pontos fixos e multiplicadores de mapas discretos",
     "subgoals": [
-      "Use the multiplier F'(N*) to test local stability of a fixed point",
-      "Derive F'(K)=1-r for the Ricker map",
-      "Determine the parameter range where the Ricker fixed point is stable"
+      "Usar o multiplicador F'(N*) para testar a estabilidade local de um ponto fixo",
+      "Deduzir F'(K)=1-r para o mapa de Ricker",
+      "Determinar o intervalo de parâmetros em que o ponto fixo de Ricker é estável"
     ]
   }
 ]

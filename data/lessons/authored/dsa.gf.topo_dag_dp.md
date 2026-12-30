@@ -1,45 +1,45 @@
-# Topological sorting and DAG dynamic programming
+# Ordenação topológica e programação dinâmica em DAGs
 
-Kahn's queue or DFS postorder orders a DAG linearly so longest paths, path counts and critical schedules compute in O(V + E). This lesson develops Topological sorting and DAG dynamic programming by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+A fila de Kahn ou a pós-ordem da DFS ordena um DAG linearmente, de modo que caminhos mais longos, contagens de caminhos e cronogramas críticos são calculados em O(V + E). Esta aula desenvolve a ordenação topológica e a programação dinâmica em DAGs fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Topological sorting and DAG dynamic programming: definitions and notation
+## Ordenação topológica e programação dinâmica em DAGs: definições e notação
 
-Kahn's queue or DFS postorder orders a DAG linearly so longest paths, path counts and critical schedules compute in O(V + E). The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A fila de Kahn ou a pós-ordem da DFS ordena um DAG linearmente, de modo que caminhos mais longos, contagens de caminhos e cronogramas críticos são calculados em O(V + E). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Topological sorting and DAG dynamic programming: core result
+## Ordenação topológica e programação dinâmica em DAGs: resultado central
 
-The central claim for Topological sorting and DAG dynamic programming is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Kahn's queue or DFS postorder orders a DAG linearly so longest paths, path counts and critical schedules compute in O(V + E). The derivation below records the structural reason this works.
+A afirmação central sobre a ordenação topológica e a programação dinâmica em DAGs é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. A fila de Kahn ou a pós-ordem da DFS ordena um DAG linearmente, de modo que caminhos mais longos, contagens de caminhos e cronogramas críticos são calculados em O(V + E). A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Topological sorting and DAG dynamic programming: worked patterns
+## Ordenação topológica e programação dinâmica em DAGs: padrões resolvidos
 
-Practice for Topological sorting and DAG dynamic programming varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática em ordenação topológica e programação dinâmica em DAGs varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Topological sorting and DAG dynamic programming: Kahn's queue or DFS postorder orders a DAG linearly so longest paths, path counts and critical schedules compute in O(V + E).
+Ordenação topológica e programação dinâmica em DAGs: a fila de Kahn ou a pós-ordem da DFS ordena um DAG linearmente, de modo que caminhos mais longos, contagens de caminhos e cronogramas críticos são calculados em O(V + E).
 
-## Theorem
+## Teorema
 
-Under the definitions of Topological sorting and DAG dynamic programming, every finite instance satisfies the characterization summarized here: Kahn's queue or DFS postorder orders a DAG linearly so longest paths, path counts and critical schedules compute in O(V + E).
+Sob as definições de ordenação topológica e programação dinâmica em DAGs, toda instância finita satisfaz a caracterização aqui resumida: a fila de Kahn ou a pós-ordem da DFS ordena um DAG linearmente, de modo que caminhos mais longos, contagens de caminhos e cronogramas críticos são calculados em O(V + E).
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-Two disjoint parts of a model for Topological sorting and DAG dynamic programming have sizes 13 and 13. What is the size of their union?
+Duas partes disjuntas de um modelo para ordenação topológica e programação dinâmica em DAGs têm tamanhos 13 e 13. Qual é o tamanho da união delas?
 
-The answer is **26**. Disjointness makes the union size 13 plus 13 = 26.
+A resposta é **26**. A disjunção faz com que o tamanho da união seja 13 mais 13 = 26.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Topological sorting and DAG dynamic programming drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais da ordenação topológica e programação dinâmica em DAGs remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Topological sorting and DAG dynamic programming is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em ordenação topológica e programação dinâmica em DAGs é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Breadth-first and depth-first traversal and Topological sort.
+Esta aula se baseia em Percurso em largura e em profundidade e em Ordenação topológica.

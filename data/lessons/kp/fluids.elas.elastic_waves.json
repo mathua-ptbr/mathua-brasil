@@ -1,29 +1,29 @@
 [
   {
-    "label": "Longitudinal P-wave speed",
-    "section": "Longitudinal P-wave speed",
+    "label": "Velocidade da onda P longitudinal",
+    "section": "Velocidade da onda P longitudinal",
     "subgoals": [
-      "Compute longitudinal P-wave speed from Lame parameters and density",
-      "Identify lambda + 2 mu as the P-wave modulus",
-      "Compare P-wave speed in solids and fluids"
+      "Calcular a velocidade da onda P longitudinal a partir dos parâmetros de Lamé e da densidade",
+      "Identificar lambda + 2 mu como o módulo da onda P",
+      "Comparar a velocidade da onda P em sólidos e fluidos"
     ]
   },
   {
-    "label": "Transverse S-wave speed",
-    "section": "Transverse S-wave speed",
+    "label": "Velocidade da onda S transversal",
+    "section": "Velocidade da onda S transversal",
     "subgoals": [
-      "Compute shear S-wave speed from shear modulus and density",
-      "Explain why fluids with zero shear modulus have no shear waves",
-      "Use the ratio of P-wave to S-wave speed to estimate Poisson's ratio"
+      "Calcular a velocidade da onda S de cisalhamento a partir do módulo de cisalhamento e da densidade",
+      "Explicar por que fluidos com módulo de cisalhamento nulo não têm ondas de cisalhamento",
+      "Usar a razão entre a velocidade da onda P e da onda S para estimar o coeficiente de Poisson"
     ]
   },
   {
-    "label": "Wave arrival time and P-wave modulus",
-    "section": "Wave arrival time and P-wave modulus",
+    "label": "Tempo de chegada da onda e módulo da onda P",
+    "section": "Tempo de chegada da onda e módulo da onda P",
     "subgoals": [
-      "Convert Young's modulus and Poisson's ratio to P-wave speed",
-      "Compute seismic travel time from distance and wave speed",
-      "Explain why P-waves arrive before S-waves"
+      "Converter o módulo de Young e o coeficiente de Poisson em velocidade da onda P",
+      "Calcular o tempo de percurso sísmico a partir da distância e da velocidade da onda",
+      "Explicar por que as ondas P chegam antes das ondas S"
     ]
   }
 ]

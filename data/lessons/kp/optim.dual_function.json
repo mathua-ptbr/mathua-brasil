@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the dual function",
-    "section": "Evaluating the dual function",
+    "label": "Calcular a função dual",
+    "section": "Calculando a função dual",
     "subgoals": [
-      "build the Lagrangian",
-      "fix the multipliers",
-      "minimize over the primal variables"
+      "construir a lagrangiana",
+      "fixar os multiplicadores",
+      "minimizar em relação às variáveis primais"
     ]
   },
   {
-    "label": "Handle the inner minimization",
-    "section": "Minimizing over a primal variable",
+    "label": "Tratar a minimização interna",
+    "section": "Minimizando sobre uma variável primal",
     "subgoals": [
-      "find the stationary point",
-      "substitute back",
-      "detect unboundedness"
+      "encontrar o ponto estacionário",
+      "substituir de volta",
+      "detectar ilimitação"
     ]
   },
   {
-    "label": "Obtain a bound",
-    "section": "Finding a dual bound",
+    "label": "Obter uma cota",
+    "section": "Encontrando uma cota dual",
     "subgoals": [
-      "evaluate several multipliers",
-      "keep the largest value",
-      "compare with the primal optimum"
+      "calcular a função para vários multiplicadores",
+      "manter o maior valor",
+      "comparar com o ótimo primal"
     ]
   }
 ]

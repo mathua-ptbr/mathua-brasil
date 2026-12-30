@@ -1,21 +1,21 @@
-# Rademacher complexity
+# Complexidade de Rademacher
 
-Rademacher complexity measures how well a class correlates with random signs on a sample. It gives a data-dependent generalisation bound.
+A complexidade de Rademacher mede quão bem uma classe se correlaciona com sinais aleatórios em uma amostra. Ela fornece um limite de generalização dependente dos dados.
 
-## The definition
+## A definição
 
-Average the largest correlation between the class and random sign vectors. The expectation is over both the sample and the signs.
+Faça a média da maior correlação entre a classe e vetores de sinais aleatórios. A esperança é tomada tanto sobre a amostra quanto sobre os sinais.
 
-## The bound
+## O limite
 
-Generalisation error is at most empirical error plus twice the complexity plus a confidence term. The confidence term shrinks like \(1/\sqrt{n}\).
+O erro de generalização é, no máximo, o erro empírico mais duas vezes a complexidade mais um termo de confiança. O termo de confiança diminui como \(1/\sqrt{n}\).
 
-## The sign vectors
+## Os vetores de sinais
 
-With \(n\) points there are \(2^n\) sign vectors. The empirical estimate samples them instead of enumerating.
+Com \(n\) pontos, há \(2^n\) vetores de sinais. A estimativa empírica os amostra em vez de enumerá-los.
 
-To check your understanding, draw the signs, add the complexity and count the vectors.
+Para verificar sua compreensão, desenhe os sinais, some a complexidade e conte os vetores.
 
-Rademacher complexity asks whether the class can fit noise.
+A complexidade de Rademacher pergunta se a classe consegue ajustar ruído.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

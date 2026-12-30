@@ -1,21 +1,21 @@
-# Compressed sparse column storage
+# Armazenamento esparso comprimido por colunas
 
-Compressed sparse column storage mirrors the row format with the roles exchanged. It makes column access contiguous, which suits the column-oriented kernels of sparse factorisation.
+O armazenamento esparso comprimido por colunas espelha o formato por linhas com os papéis trocados. Ele torna o acesso às colunas contíguo, o que se adequa aos núcleos orientados por colunas da fatoração esparsa.
 
 ## Layout
 
-Values and row indices are grouped by column, and a pointer array of length n+1 marks where each column begins.
+Os valores e os índices de linha são agrupados por coluna, e um vetor de ponteiros de comprimento n+1 marca onde cada coluna começa.
 
-## Choosing a format
+## Escolha de um formato
 
-The row format suits row-wise products and triangular solves; the column format suits column updates and factorisation. Converting costs one pass over the nonzeros.
+O formato por linhas se adequa a produtos linha a linha e a resoluções triangulares; o formato por colunas se adequa a atualizações de colunas e à fatoração. A conversão custa uma passagem pelos elementos não nulos.
 
-## Storage
+## Armazenamento
 
-The count is again \(2\,\mathrm{nnz}+n+1\), so the formats differ in access pattern rather than in size.
+A contagem é novamente \(2\,\mathrm{nnz}+n+1\), de modo que os formatos diferem no padrão de acesso, e não no tamanho.
 
-To check your understanding, group values by column, match format to kernel and count the stored numbers.
+Para verificar sua compreensão, agrupe os valores por coluna, associe o formato ao núcleo e conte os números armazenados.
 
-The two compressed formats hold the same numbers in a different order.
+Os dois formatos comprimidos guardam os mesmos números em uma ordem diferente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, e não uma aproximação.

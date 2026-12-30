@@ -1,19 +1,19 @@
-# Jacobian-free Newton-Krylov
+# Newton-Krylov sem Jacobiano
 
-A Newton step needs the action of the Jacobian on a vector, not the Jacobian itself. A Krylov method needs only that action, and a finite difference of the residual supplies it without forming the matrix.
+Um passo de Newton precisa da ação do jacobiano sobre um vetor, não do jacobiano em si. Um método de Krylov precisa apenas dessa ação, e uma diferença finita do resíduo a fornece sem formar a matriz.
 
-## The product
+## O produto
 
-The Jacobian-vector product is approximated by a directional difference of the residual. The step in that difference is small and scaled to the iterate, and no matrix is ever stored.
+O produto jacobiano-vetor é aproximado por uma diferença direcional do resíduo. O passo nessa diferença é pequeno e escalado em relação ao iterado, e nenhuma matriz é armazenada.
 
-## The forcing term
+## O termo de forçamento
 
-The Krylov solve is run to a tolerance that tightens as the outer iteration converges. An inexact Newton step is sufficient near the solution, and the forcing term prevents oversolving far from it.
+A resolução de Krylov é executada até uma tolerância que se aperta à medida que a iteração externa converge. Um passo de Newton inexato é suficiente perto da solução, e o termo de forçamento evita a resolução excessiva longe dela.
 
-## Preconditioning
+## Pré-condicionamento
 
-Without a preconditioner the Krylov iteration may stall. A cheap approximate inverse is built from a simplified Jacobian, and its quality decides whether the method is practical.
+Sem um pré-condicionador, a iteração de Krylov pode estagnar. Uma inversa aproximada barata é construída a partir de um jacobiano simplificado, e sua qualidade decide se o método é prático.
 
-To check your understanding, difference the residual, tighten with convergence and build a cheap inverse.
+Para verificar seu entendimento, faça a diferença do resíduo, aperte com a convergência e construa uma inversa barata.
 
-Jacobian-free Newton-Krylov replaces a factorisation with a sequence of residual evaluations, and a preconditioner is what keeps the sequence short.
+O Newton-Krylov sem Jacobiano substitui uma fatoração por uma sequência de avaliações do resíduo, e um pré-condicionador é o que mantém a sequência curta.

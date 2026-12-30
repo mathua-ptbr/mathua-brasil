@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Check continuity plus closed bounded [a,b]",
-      "Conclude max and min attained",
-      "Test x^3-3x on [-2,2]"
+      "Verificar continuidade e intervalo fechado e limitado [a,b]",
+      "Concluir que o máximo e o mínimo são atingidos",
+      "Testar x^3-3x em [-2,2]"
     ]
   },
   {
-    "label": "Why closed and bounded matters",
-    "section": "Why closed and bounded matters",
+    "label": "Por que ser fechado e limitado importa",
+    "section": "Por que fechado e limitado importa",
     "subgoals": [
-      "Drop closed: (0,1] counterexample",
-      "Drop bounded: [0,inf) counterexample",
-      "Drop continuity: step-function counterexample"
+      "Remover o fechado: contraexemplo (0,1]",
+      "Remover o limitado: contraexemplo [0,inf)",
+      "Remover a continuidade: contraexemplo com função degrau"
     ]
   },
   {
-    "label": "The range of a continuous function",
-    "section": "The range of a continuous function",
+    "label": "A imagem de uma função contínua",
+    "section": "A imagem de uma função contínua",
     "subgoals": [
-      "Image f([a,b]) is compact interval",
-      "Read off [m,M] as the range",
-      "Confirm sin on [0,2 pi] spans [-1,1]"
+      "A imagem f([a,b]) é um intervalo compacto",
+      "Identificar [m,M] como a imagem",
+      "Confirmar que sen em [0,2 pi] percorre [-1,1]"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Extreme points and the Krein-Milman theorem",
-    "section": "Extreme points and the Krein-Milman theorem",
+    "label": "Pontos extremos e o teorema de Krein-Milman",
+    "section": "Pontos extremos e o teorema de Krein-Milman",
     "subgoals": [
-      "Define an extreme point by the midpoint condition",
-      "State the Krein-Milman theorem with every topological hypothesis",
-      "Outline the Zorn and separation proof of the theorem"
+      "Definir um ponto extremo pela condição do ponto médio",
+      "Enunciar o teorema de Krein-Milman com todas as hipóteses topológicas",
+      "Esboçar a demonstração do teorema por Zorn e separação"
     ]
   },
   {
-    "label": "Closed convex hulls of extreme points",
-    "section": "Closed convex hulls of extreme points",
+    "label": "Fechos convexos de pontos extremos",
+    "section": "Envoltórias convexas fechadas de pontos extremos",
     "subgoals": [
-      "Distinguish closed convex hull from algebraic convex hull",
-      "Count extreme points of l1 balls and scaled simplices",
-      "Represent a point on a segment by its barycentric weight"
+      "Distinguir o fecho convexo do envoltório convexo algébrico",
+      "Contar os pontos extremos de bolas de l1 e de simplices escalonados",
+      "Representar um ponto sobre um segmento por seu peso baricêntrico"
     ]
   },
   {
-    "label": "Extreme points of l1 balls, simplices and segments",
-    "section": "Extreme points of l1 balls, simplices and segments",
+    "label": "Pontos extremos de bolas de l1, simplices e segmentos",
+    "section": "Pontos extremos de bolas de l1, simplexos e segmentos",
     "subgoals": [
-      "Compute a convex combination on a segment from its weight",
-      "List the vertices of a scaled standard simplex",
-      "Explain why positive scaling preserves the number of extreme points"
+      "Calcular uma combinação convexa sobre um segmento a partir de seu peso",
+      "Listar os vértices de um simplexo padrão escalonado",
+      "Explicar por que a escala positiva preserva o número de pontos extremos"
     ]
   }
 ]

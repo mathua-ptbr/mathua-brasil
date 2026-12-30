@@ -1,19 +1,19 @@
-# Step-size control
+# Controle do tamanho do passo
 
-A stiff solver chooses its step from an error estimate and a stability constraint at the same time. The controller rejects a step whose estimated error exceeds the tolerance and grows the step only while the estimate stays small.
+Um solucionador para equações rígidas escolhe seu passo a partir de uma estimativa de erro e de uma restrição de estabilidade ao mesmo tempo. O controlador rejeita um passo cujo erro estimado excede a tolerância e aumenta o passo apenas enquanto a estimativa permanece pequena.
 
-## The error estimate
+## A estimativa de erro
 
-An embedded pair computes two approximations of different order from the same stages. Their difference estimates the local error, and the estimate is compared with the tolerance after scaling by the solution size.
+Um par embutido calcula duas aproximações de ordens diferentes a partir dos mesmos estágios. A diferença entre elas estima o erro local, e a estimativa é comparada com a tolerância após ser escalonada pelo tamanho da solução.
 
-## The controller
+## O controlador
 
-The new step is the old step times a power of the ratio of tolerance to error. A safety factor keeps the controller from oscillating, and lower and upper bounds prevent a collapse or an enormous jump.
+O novo passo é o passo antigo multiplicado por uma potência da razão entre a tolerância e o erro. Um fator de segurança impede que o controlador oscile, e limites inferior e superior evitam um colapso ou um salto enorme.
 
-## Stability ceiling
+## Teto de estabilidade
 
-An explicit method also has a maximum stable step set by the fastest mode. A stiff solver removes that ceiling by being stable on the whole left half-plane, so the accuracy estimate alone controls the step.
+Um método explícito também tem um passo máximo estável determinado pelo modo mais rápido. Um solucionador para equações rígidas remove esse teto por ser estável em todo o semiplano esquerdo, de modo que apenas a estimativa de precisão controla o passo.
 
-To check your understanding, compare the embedded pair, apply the power law and identify the fast mode.
+Para verificar sua compreensão, compare o par embutido, aplique a lei de potência e identifique o modo rápido.
 
-Step control is what makes a stiff solver efficient, because the step follows the slow solution rather than the fast transient.
+O controle do passo é o que torna um solucionador para equações rígidas eficiente, porque o passo acompanha a solução lenta em vez do transitório rápido.

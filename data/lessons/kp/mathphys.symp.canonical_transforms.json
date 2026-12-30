@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symplectic Jacobian condition and Sp(2n, R)",
-    "section": "Symplectic Jacobian condition and Sp(2n, R)",
+    "label": "Condição jacobiana simplética e Sp(2n, R)",
+    "section": "Condição jacobiana simplética e Sp(2n, R)",
     "subgoals": [
-      "Test whether a linear phase-space transformation satisfies S^T J S = J",
-      "Compute the dimension of the symplectic group Sp(2n, R) and compare it with SL(2n, R)",
-      "Solve for unknown entries of a symplectic matrix from preservation of omega"
+      "Testar se uma transformação linear do espaço de fase satisfaz S^T J S = J",
+      "Calcular a dimensão do grupo simplético Sp(2n, R) e compará-la com SL(2n, R)",
+      "Resolver entradas desconhecidas de uma matriz simplética a partir da preservação de omega"
     ]
   },
   {
-    "label": "Preservation of Poisson brackets and Hamilton's equations",
-    "section": "Preservation of Poisson brackets and Hamilton's equations",
+    "label": "Preservação dos colchetes de Poisson e das equações de Hamilton",
+    "section": "Preservação dos colchetes de Poisson e das equações de Hamilton",
     "subgoals": [
-      "Verify the fundamental Poisson brackets {Q^i, P_j} = delta^i_j for a candidate coordinate change",
-      "Transform a Hamiltonian under a canonical transformation and verify the new equations of motion",
-      "Identify why determinant one fails to imply canonicity for two or more degrees of freedom"
+      "Verificar os colchetes de Poisson fundamentais {Q^i, P_j} = delta^i_j para uma candidata a mudança de coordenadas",
+      "Transformar uma hamiltoniana sob uma transformação canônica e verificar as novas equações de movimento",
+      "Identificar por que determinante igual a um não implica canonicidade para dois ou mais graus de liberdade"
     ]
   },
   {
-    "label": "Generating functions of the four classical types",
-    "section": "Generating functions of the four classical types",
+    "label": "Funções geradoras dos quatro tipos clássicos",
+    "section": "Funções geradoras dos quatro tipos clássicos",
     "subgoals": [
-      "Derive the explicit canonical map (q, p) -> (Q, P) from a type-1 or type-2 generating function",
-      "Check the nondegeneracy of the mixed Hessian determinant of a generating function",
-      "Evaluate transformed coordinates and momenta from a parameterized generating function"
+      "Deduzir a aplicação canônica explícita (q, p) -> (Q, P) a partir de uma função geradora do tipo 1 ou do tipo 2",
+      "Verificar a não degenerescência do determinante hessiano misto de uma função geradora",
+      "Calcular coordenadas e momentos transformados a partir de uma função geradora parametrizada"
     ]
   }
 ]

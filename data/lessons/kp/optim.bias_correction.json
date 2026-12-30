@@ -1,29 +1,29 @@
 [
   {
-    "label": "Size of the bias",
-    "section": "The size of the bias",
+    "label": "Tamanho do viés",
+    "section": "O tamanho do viés",
     "subgoals": [
-      "Compute the missing weight",
-      "See it decay with k",
-      "Expect the largest early"
+      "Calcular o peso que falta",
+      "Ver o decaimento com k",
+      "Esperar o maior no início"
     ]
   },
   {
-    "label": "The correction",
-    "section": "The correction",
+    "label": "A correção",
+    "section": "A correção",
     "subgoals": [
-      "Divide by one minus decay to k",
-      "Correct both moments",
-      "Restore the scale"
+      "Dividir por um menos o decaimento elevado a k",
+      "Corrigir ambos os momentos",
+      "Restaurar a escala"
     ]
   },
   {
-    "label": "Effect on steps",
-    "section": "The effect on steps",
+    "label": "Efeito nos passos",
+    "section": "O efeito sobre os passos",
     "subgoals": [
-      "Avoid tiny early steps",
-      "Scale the denominator",
-      "Help short runs"
+      "Evitar passos iniciais minúsculos",
+      "Ajustar a escala do denominador",
+      "Ajudar execuções curtas"
     ]
   }
 ]

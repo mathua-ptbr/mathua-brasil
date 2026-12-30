@@ -1,17 +1,17 @@
-# Power-Series Solutions
+# Soluções em séries de potências
 
-**Power-series solution:** Assume $y = \sum a_n x^n$ (or a series about another point), substitute into the ODE, and match coefficients of each power. The result is a recurrence for the $a_n$, which determines the solution from its initial values.
+**Solução em série de potências:** Suponha $y = \sum a_n x^n$ (ou uma série em torno de outro ponto), substitua na EDO e iguale os coeficientes de cada potência. O resultado é uma recorrência para os $a_n$, que determina a solução a partir de seus valores iniciais.
 
-## Coefficients from the recurrence
+## Coeficientes a partir da recorrência
 
-Differentiating the series shifts the index, so each term of the ODE becomes a series. Setting the coefficient of $x^n$ to zero for every $n$ gives the recurrence. For a first-order equation the recurrence is one step; for a second-order equation it links $a_{n+2}$ to earlier coefficients.
+Derivar a série desloca o índice, de modo que cada termo da EDO se torna uma série. Igualar o coeficiente de $x^n$ a zero para todo $n$ fornece a recorrência. Para uma equação de primeira ordem a recorrência é um passo; para uma equação de segunda ordem ela liga $a_{n+2}$ aos coeficientes anteriores.
 
-## Worked: exponential and cosine
+## Resolvido: exponencial e cosseno
 
-1. For $y' = 2y$ with $y(0) = 1$, the solution is $e^{2x} = \sum (2x)^n/n!$, so $a_2 = 4/2 = 2$.
-2. For $y'' + y = 0$ with $y(0)=1$ and $y'(0)=0$, the solution is $\cos x = 1 - x^2/2 + \cdots$, so $a_2 = -1/2$.
-3. For $y'' - y = 0$ with the same data, the solution is $\cosh x = 1 + x^2/2 + \cdots$, so $a_2 = 1/2$.
+1. Para $y' = 2y$ com $y(0) = 1$, a solução é $e^{2x} = \sum (2x)^n/n!$, logo $a_2 = 4/2 = 2$.
+2. Para $y'' + y = 0$ com $y(0)=1$ e $y'(0)=0$, a solução é $\cos x = 1 - x^2/2 + \cdots$, logo $a_2 = -1/2$.
+3. Para $y'' - y = 0$ com os mesmos dados, a solução é $\cosh x = 1 + x^2/2 + \cdots$, logo $a_2 = 1/2$.
 
-## Radius and singular points
+## Raio e pontos singulares
 
-A power series solves the equation on an interval where the coefficient of $y''$ does not vanish and the other coefficients are analytic; a point where the leading coefficient vanishes is singular. At a regular singular point the Frobenius method allows a series with a fractional or shifted power. The radius of convergence is limited by the nearest singular point in the complex plane.
+Uma série de potências resolve a equação em um intervalo onde o coeficiente de $y''$ não se anula e os demais coeficientes são analíticos; um ponto onde o coeficiente líder se anula é singular. Em um ponto singular regular, o método de Frobenius permite uma série com potência fracionária ou deslocada. O raio de convergência é limitado pelo ponto singular mais próximo no plano complexo.

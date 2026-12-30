@@ -1,29 +1,29 @@
 [
   {
-    "label": "What a subsequence is",
-    "section": "What a subsequence is",
+    "label": "O que é uma subsequência",
+    "section": "O que é uma subsequência",
     "subgoals": [
-      "Define a subsequence by its index set",
-      "List the terms of a simple subsequence",
-      "Compare the subsequence with the original"
+      "Definir uma subsequência pelo seu conjunto de índices",
+      "Listar os termos de uma subsequência simples",
+      "Comparar a subsequência com a sequência original"
     ]
   },
   {
     "label": "Bolzano-Weierstrass",
     "section": "Bolzano-Weierstrass",
     "subgoals": [
-      "State the Bolzano-Weierstrass theorem",
-      "Verify that a sequence is bounded",
-      "Exhibit a convergent subsequence"
+      "Enunciar o teorema de Bolzano-Weierstrass",
+      "Verificar que uma sequência é limitada",
+      "Exibir uma subsequência convergente"
     ]
   },
   {
-    "label": "Subsequential limits",
-    "section": "Subsequential limits",
+    "label": "Limites subseqüenciais",
+    "section": "Limites subseqüenciais",
     "subgoals": [
-      "Define a subsequential limit",
-      "Find every subsequential limit of an example",
-      "Read off the limit superior and inferior"
+      "Definir um limite subseqüencial",
+      "Encontrar todos os limites subseqüenciais de um exemplo",
+      "Identificar o limite superior e o limite inferior"
     ]
   }
 ]

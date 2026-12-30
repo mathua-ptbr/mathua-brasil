@@ -1,25 +1,25 @@
-# Bifurcations in Nonlinear ODEs
+# Bifurcações em EDOs Não Lineares
 
-**Bifurcation:** a qualitative change in the phase portrait as a parameter $\mu$ crosses a critical value, the number or stability of equilibria changes. The picture above the threshold is not a continuation of the picture below it.
+**Bifurcação:** uma mudança qualitativa no retrato de fase quando um parâmetro $\mu$ cruza um valor crítico, alterando o número ou a estabilidade dos equilíbrios. O quadro acima do limiar não é uma continuação do quadro abaixo dele.
 
-## Worked: saddle-node creation
+## Resolvido: criação sela-nó
 
-Take $x' = \mu - x^2$ with $\mu = 4$:
-1. Set $4 - x^2 = 0$, so equilibria sit at $x = 2$ and $x = -2$.
-2. Between the roots $x' > 0$ (flow moves right); outside them $x' < 0$ (flow moves left). So $x = 2$ attracts from the left only, and $x = -2$ repels to the right only.
-3. Drop to $\mu = -1$: then $x' = -1 - x^2 < 0$ everywhere, so there are no equilibria at all.
+Tome $x' = \mu - x^2$ com $\mu = 4$:
+1. Faça $4 - x^2 = 0$, então os equilíbrios ficam em $x = 2$ e $x = -2$.
+2. Entre as raízes $x' > 0$ (o fluxo se move para a direita); fora delas $x' < 0$ (o fluxo se move para a esquerda). Assim, $x = 2$ atrai apenas pela esquerda, e $x = -2$ repele apenas para a direita.
+3. Baixe para $\mu = -1$: então $x' = -1 - x^2 < 0$ em toda parte, de modo que não há equilíbrio algum.
 
-So the saddle-node at $\mu = 0$ creates two equilibria out of none as $\mu$ turns positive.
+Portanto, a sela-nó em $\mu = 0$ cria dois equilíbrios a partir de nenhum, à medida que $\mu$ se torna positivo.
 
-## Worked: pitchfork branches
+## Resolvido: ramos de forquilha
 
-Take $x' = \mu x - x^3$ with $\mu = 1$:
-1. Factor $x(1 - x^2) = 0$: equilibria at $x = 0$, $x = 1$, and $x = -1$.
-2. For large positive $x$ the cubic term wins and $x' < 0$; checking the sign on each interval gives $x = 0$ unstable, while $x = 1$ and $x = -1$ are stable.
-3. Drop to $\mu = -1$: then $x' = -x - x^3$ has the sign of $-x$ everywhere, so only $x = 0$ remains, and it is stable.
+Tome $x' = \mu x - x^3$ com $\mu = 1$:
+1. Fatore $x(1 - x^2) = 0$: equilíbrios em $x = 0$, $x = 1$ e $x = -1$.
+2. Para $x$ positivo grande o termo cúbico domina e $x' < 0$; verificando o sinal em cada intervalo, obtém-se $x = 0$ instável, enquanto $x = 1$ e $x = -1$ são estáveis.
+3. Baixe para $\mu = -1$: então $x' = -x - x^3$ tem o sinal de $-x$ em toda parte, de modo que apenas $x = 0$ permanece, e ele é estável.
 
-So the pitchfork at $\mu = 0$ splits one stable equilibrium into an unstable one plus two stable branches at $\pm\sqrt{\mu}$, the normal form of symmetry breaking.
+Portanto, a forquilha em $\mu = 0$ divide um equilíbrio estável em um instável mais dois ramos estáveis em $\pm\sqrt{\mu}$, a forma normal da quebra de simetria.
 
-## When the portrait changes
+## Quando o retrato muda
 
-Saddle-node creates or destroys pairs, transcritical ($x' = \mu x - x^2$) swaps stability between two equilibria that cross, pitchfork splits one into three, and Hopf births a limit cycle when a complex pair crosses the imaginary axis. In every case the test is the same: count equilibria and read flow signs on each side of the threshold.
+A sela-nó cria ou destrói pares, a transcrítica ($x' = \mu x - x^2$) troca a estabilidade entre dois equilíbrios que se cruzam, a forquilha divide um em três, e a de Hopf faz nascer um ciclo limite quando um par complexo cruza o eixo imaginário. Em todos os casos o teste é o mesmo: contar os equilíbrios e ler os sinais do fluxo em cada lado do limiar.

@@ -1,19 +1,19 @@
-# Dominant balance
+# Balanço dominante
 
-Dominant balance chooses the scaling of a boundary layer or a singular solution by requiring at least two terms of the equation to be the same size. The exponents come from a small algebraic system rather than from guessing.
+O balanço dominante escolhe a escala de uma camada limite ou de uma solução singular exigindo que pelo menos dois termos da equação tenham o mesmo tamanho. Os expoentes vêm de um pequeno sistema algébrico, e não de tentativa e erro.
 
-## The scaling ansatz
+## A hipótese de escala
 
-The independent and dependent variables are scaled by powers of the parameter. Substituting the ansatz multiplies each term by a different power, and the powers are read off from the exponents.
+As variáveis independente e dependente são escaladas por potências do parâmetro. Substituir a hipótese multiplica cada termo por uma potência diferente, e as potências são lidas a partir dos expoentes.
 
-## Balancing exponents
+## Balanço dos expoentes
 
-Setting the exponents of two terms equal gives a linear equation for the scaling exponents. A second balance may be needed when three terms compete, and the consistent solution is the one that leaves no term larger.
+Igualar os expoentes de dois termos fornece uma equação linear para os expoentes de escala. Um segundo balanço pode ser necessário quando três termos competem, e a solução consistente é a que não deixa nenhum termo maior.
 
-## Consistency
+## Consistência
 
-After the exponents are chosen, every remaining term must be no larger than the balanced pair. A term that is larger means the balance was wrong and another pair must be selected.
+Depois de escolhidos os expoentes, todo termo restante não pode ser maior que o par equilibrado. Um termo maior significa que o balanço estava errado e outro par deve ser selecionado.
 
-To check your understanding, scale both variables, equate two exponents and compare the remaining terms.
+Para verificar seu entendimento, escale ambas as variáveis, iguale dois expoentes e compare os termos restantes.
 
-Dominant balance is the general method behind boundary-layer and singular-solution scaling, and it is entirely algebra.
+O balanço dominante é o método geral por trás da escala de camadas limite e de soluções singulares, e é inteiramente álgebra.

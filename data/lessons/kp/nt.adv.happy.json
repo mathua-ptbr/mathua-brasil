@@ -1,29 +1,29 @@
 [
   {
-    "label": "The digit-square map",
-    "section": "The digit-square map",
+    "label": "O mapa do quadrado dos dígitos",
+    "section": "A aplicação do quadrado dos dígitos",
     "subgoals": [
-      "State the governing relation for happy numbers",
-      "Identify the quantities in the the digit-square map step",
-      "Carry out the the digit-square map computation"
+      "Enunciar a relação que rege os números felizes",
+      "Identificar as quantidades na etapa do mapa do quadrado dos dígitos",
+      "Executar o cálculo do mapa do quadrado dos dígitos"
     ]
   },
   {
-    "label": "The happiness test",
-    "section": "The happiness test",
+    "label": "O teste de felicidade",
+    "section": "O teste de felicidade",
     "subgoals": [
-      "State the governing relation for happy numbers",
-      "Identify the quantities in the happy numbers step",
-      "Carry out the happy numbers computation"
+      "Enunciar a relação que rege os números felizes",
+      "Identificar as quantidades na etapa dos números felizes",
+      "Executar o cálculo dos números felizes"
     ]
   },
   {
-    "label": "Searching forward",
-    "section": "Searching forward",
+    "label": "Busca para frente",
+    "section": "Buscando para frente",
     "subgoals": [
-      "State the governing relation for happy numbers",
-      "Identify the quantities in the searching forward step",
-      "Carry out the searching forward computation"
+      "Enunciar a relação que rege os números felizes",
+      "Identificar as quantidades na etapa da busca para frente",
+      "Executar o cálculo da busca para frente"
     ]
   }
 ]

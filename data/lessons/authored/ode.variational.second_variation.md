@@ -1,19 +1,19 @@
-# The second variation
+# A segunda variação
 
-The second variation decides whether a stationary curve is a minimum, a maximum or a saddle. Its sign is governed by a Sturm-Liouville problem, and a conjugate point marks where the extremal stops being minimal.
+A segunda variação decide se uma curva estacionária é um mínimo, um máximo ou uma sela. Seu sinal é governado por um problema de Sturm-Liouville, e um ponto conjugado marca onde o extremal deixa de ser minimal.
 
-## The quadratic form
+## A forma quadrática
 
-Differentiating the functional twice gives a quadratic form in the perturbation. The coefficient of the squared slope is the second derivative of the Lagrangian with respect to the slope.
+Derivar o funcional duas vezes fornece uma forma quadrática na perturbação. O coeficiente da inclinação ao quadrado é a segunda derivada da lagrangiana em relação à inclinação.
 
-## Legendre condition
+## Condição de Legendre
 
-A minimum requires that coefficient to be positive at every point. A negative value means a perturbation that lowers the functional, so the stationary curve cannot be a minimum.
+Um mínimo exige que esse coeficiente seja positivo em todos os pontos. Um valor negativo significa uma perturbação que diminui o funcional, de modo que a curva estacionária não pode ser um mínimo.
 
-## Conjugate points
+## Pontos conjugados
 
-The sign of the second variation is decided by a Jacobi equation. If a non-trivial solution vanishes at an interior point before the endpoint, that point is conjugate and the extremal is not a local minimum.
+O sinal da segunda variação é decidido por uma equação de Jacobi. Se uma solução não trivial se anula em um ponto interior antes do ponto final, esse ponto é conjugado e o extremal não é um mínimo local.
 
-To check your understanding, differentiate the functional twice, evaluate the slope coefficient and write the Jacobi equation.
+Para verificar sua compreensão, derive o funcional duas vezes, calcule o coeficiente da inclinação e escreva a equação de Jacobi.
 
-Stationarity is necessary but not sufficient, and the second variation is the test that separates a minimum from a saddle.
+A estacionariedade é necessária, mas não suficiente, e a segunda variação é o teste que separa um mínimo de uma sela.

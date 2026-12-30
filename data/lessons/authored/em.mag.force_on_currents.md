@@ -1,56 +1,56 @@
-# Magnetic force and torque on current loops
+# Força magnética e torque sobre espiras de corrente
 
-Electric current in a metallic wire consists of countless mobile charge carriers drifting together through the lattice. When the wire sits in a magnetic field, the Lorentz force on each moving carrier transfers via collisions to the conductor as a whole, producing a macroscopic magnetic force on the wire. While a closed current loop in a uniform magnetic field experiences zero net translational force, opposite sides of the loop are pushed in opposite directions, creating a net magnetic torque. This torque is the working principle of electric motors, galvanometers and magnetic compass needles.
+A corrente elétrica em um fio metálico consiste em incontáveis portadores de carga móveis que se deslocam juntos através da rede cristalina. Quando o fio está imerso em um campo magnético, a força de Lorentz sobre cada portador em movimento é transferida, por meio de colisões, ao condutor como um todo, produzindo uma força magnética macroscópica sobre o fio. Embora uma espira de corrente fechada em um campo magnético uniforme experimente força translacional resultante nula, lados opostos da espira são empurrados em direções opostas, criando um torque magnético resultante. Esse torque é o princípio de funcionamento de motores elétricos, galvanômetros e agulhas de bússola magnética.
 
-## Magnetic force on a straight current-carrying wire
+## Força magnética sobre um fio retilíneo percorrido por corrente
 
-A straight rigid wire segment of displacement vector $\mathbf{L}$ (directed along the conventional current $I$) immersed in a uniform magnetic field $\mathbf{B}$ experiences the Laplace magnetic force
+Um segmento de fio rígido e retilíneo com vetor deslocamento $\mathbf{L}$ (orientado ao longo da corrente convencional $I$) imerso em um campo magnético uniforme $\mathbf{B}$ experimenta a força magnética de Laplace
 $$\mathbf{F} = I (\mathbf{L} \times \mathbf{B}), \qquad F = I L B \sin\theta,$$
-where $\theta$ is the angle between $\mathbf{L}$ and $\mathbf{B}$. For a curved wire in a nonuniform field, integrate $d\mathbf{F} = I\,d\mathbf{l} \times \mathbf{B}$ along the path.
+em que $\theta$ é o ângulo entre $\mathbf{L}$ e $\mathbf{B}$. Para um fio curvo em um campo não uniforme, integre $d\mathbf{F} = I\,d\mathbf{l} \times \mathbf{B}$ ao longo da trajetória.
 
-## Magnetic dipole moment and torque on a current loop
+## Momento de dipolo magnético e torque sobre uma espira de corrente
 
-A planar coil of $N$ turns, area $A$ and current $I$ has magnetic dipole moment $\boldsymbol{\mu} = N I A \hat{\mathbf{n}}$, where the area unit normal $\hat{\mathbf{n}}$ is given by curling the right-hand fingers along the current direction. In a uniform magnetic field $\mathbf{B}$, the loop feels a twisting torque
+Uma bobina plana de $N$ espiras, área $A$ e corrente $I$ tem momento de dipolo magnético $\boldsymbol{\mu} = N I A \hat{\mathbf{n}}$, em que o vetor unitário normal à área $\hat{\mathbf{n}}$ é dado ao curvar os dedos da mão direita ao longo do sentido da corrente. Em um campo magnético uniforme $\mathbf{B}$, a espira sofre um torque de torção
 $$\boldsymbol{\tau} = \boldsymbol{\mu} \times \mathbf{B}, \qquad \tau = N I A B \sin\theta,$$
-where $\theta$ is the angle between the loop normal $\hat{\mathbf{n}}$ and $\mathbf{B}$. Torque vanishes when the loop normal aligns with $\mathbf{B}$ ($\theta = 0^\circ$) and peaks when the plane of the loop is parallel to $\mathbf{B}$ ($\theta = 90^\circ$).
+em que $\theta$ é o ângulo entre a normal à espira $\hat{\mathbf{n}}$ e $\mathbf{B}$. O torque se anula quando a normal à espira se alinha com $\mathbf{B}$ ($\theta = 0^\circ$) e é máximo quando o plano da espira é paralelo a $\mathbf{B}$ ($\theta = 90^\circ$).
 
-## Force per unit length between parallel current-carrying wires
+## Força por unidade de comprimento entre fios paralelos percorridos por corrente
 
-Two long, straight parallel wires separated by distance $d$ carrying steady currents $I_1$ and $I_2$ exert equal and opposite magnetic forces per unit length:
+Dois fios longos, retilíneos e paralelos, separados por uma distância $d$ e percorridos por correntes estacionárias $I_1$ e $I_2$, exercem forças magnéticas iguais e opostas por unidade de comprimento:
 $$\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi d}, \qquad \mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}.$$
-Parallel currents flowing in the same direction **attract** each other; antiparallel currents flowing in opposite directions **repel**.
+Correntes paralelas que fluem no mesmo sentido se **atraem**; correntes antiparalelas que fluem em sentidos opostos se **repelem**.
 
-## Definition
+## Definição
 
-The magnetic force element on steady current $I$ along path element $d\mathbf{l}$ is $d\mathbf{F} = I\,d\mathbf{l}\times\mathbf{B}$ (SI unit $\text{N}$). The magnetic dipole moment $\boldsymbol{\mu} = N I \mathbf{A}$ has SI unit $\text{A}\cdot\text{m}^2 = \text{J/T}$ (dimension $\text{I}\cdot\text{L}^2$). Magnetic torque $\boldsymbol{\tau} = \boldsymbol{\mu}\times\mathbf{B}$ has unit $\text{N}\cdot\text{m}$ ($\text{M}\cdot\text{L}^2\cdot\text{T}^{-2}$). Orientation convention: $\hat{\mathbf{n}}$ obeys the right-hand circulation rule with respect to conventional current $I$.
+O elemento de força magnética sobre uma corrente estacionária $I$ ao longo do elemento de trajetória $d\mathbf{l}$ é $d\mathbf{F} = I\,d\mathbf{l}\times\mathbf{B}$ (unidade SI $\text{N}$). O momento de dipolo magnético $\boldsymbol{\mu} = N I \mathbf{A}$ tem unidade SI $\text{A}\cdot\text{m}^2 = \text{J/T}$ (dimensão $\text{I}\cdot\text{L}^2$). O torque magnético $\boldsymbol{\tau} = \boldsymbol{\mu}\times\mathbf{B}$ tem unidade $\text{N}\cdot\text{m}$ ($\text{M}\cdot\text{L}^2\cdot\text{T}^{-2}$). Convenção de orientação: $\hat{\mathbf{n}}$ obedece à regra da circulação da mão direita em relação à corrente convencional $I$.
 
-## Derivation
+## Dedução
 
-Consider a straight wire of cross-sectional area $A_w$ and length $L$ containing mobile carrier density $n$ with charge $q$ and drift velocity $\mathbf{v}_d$ along $\hat{\mathbf{L}}$. The number of carriers inside is $N_c = n A_w L$, and each feels magnetic force $q(\mathbf{v}_d \times \mathbf{B})$. Summing over all carriers gives
+Considere um fio retilíneo de área de seção transversal $A_w$ e comprimento $L$ contendo portadores móveis com densidade $n$, carga $q$ e velocidade de deriva $\mathbf{v}_d$ ao longo de $\hat{\mathbf{L}}$. O número de portadores no interior é $N_c = n A_w L$, e cada um sofre força magnética $q(\mathbf{v}_d \times \mathbf{B})$. Somando sobre todos os portadores, obtém-se
 $$\mathbf{F} = (n A_w L)\,q(\mathbf{v}_d \times \mathbf{B}) = (n q v_d A_w)(\mathbf{L}\times\mathbf{B}) = I(\mathbf{L}\times\mathbf{B}).$$
-Now place a rectangular loop of width $a$ and height $b$ carrying current $I$ in uniform $\mathbf{B}$ with loop normal $\hat{\mathbf{n}}$ at angle $\theta$ from $\mathbf{B}$. The two vertical sides of length $b$ experience equal and opposite forces $F = I b B$ separated by lever arm $a\sin\theta$, producing torque magnitude $\tau = (I b B)(a\sin\theta) = I(ab)B\sin\theta = I A B\sin\theta$. Multiplying by $N$ tightly wound turns yields $\boldsymbol{\tau} = N I \mathbf{A}\times\mathbf{B} = \boldsymbol{\mu}\times\mathbf{B}$.
+Agora coloque uma espira retangular de largura $a$ e altura $b$ percorrida por corrente $I$ em um campo $\mathbf{B}$ uniforme, com a normal à espira $\hat{\mathbf{n}}$ formando um ângulo $\theta$ com $\mathbf{B}$. Os dois lados verticais de comprimento $b$ sofrem forças iguais e opostas $F = I b B$ separadas por um braço de alavanca $a\sin\theta$, produzindo um torque de módulo $\tau = (I b B)(a\sin\theta) = I(ab)B\sin\theta = I A B\sin\theta$. Multiplicando por $N$ espiras firmemente enroladas, obtém-se $\boldsymbol{\tau} = N I \mathbf{A}\times\mathbf{B} = \boldsymbol{\mu}\times\mathbf{B}$.
 
-## Worked example
+## Exemplo resolvido
 
-A rectangular coil of $N = 20$ turns, width $a = 0.15\text{ m}$ and height $b = 0.20\text{ m}$ carries $I = 4.0\text{ A}$ in a uniform magnetic field $B = 0.35\text{ T}$. The normal to the coil makes angle $\theta = 30^\circ$ with $\mathbf{B}$. Find the magnetic dipole moment $\mu$ and torque magnitude $\tau$.
+Uma bobina retangular de $N = 20$ espiras, largura $a = 0,15\text{ m}$ e altura $b = 0,20\text{ m}$ é percorrida por $I = 4,0\text{ A}$ em um campo magnético uniforme $B = 0,35\text{ T}$. A normal à bobina forma um ângulo $\theta = 30^\circ$ com $\mathbf{B}$. Determine o momento de dipolo magnético $\mu$ e o módulo do torque $\tau$.
 
-1. Loop area: $A = ab = (0.15\text{ m})(0.20\text{ m}) = 0.030\text{ m}^2$.
-2. Magnetic dipole moment:
-$$\mu = N I A = (20)(4.0\text{ A})(0.030\text{ m}^2) = 2.40\text{ A}\cdot\text{m}^2.$$
-3. Magnetic torque magnitude:
-$$\tau = \mu B \sin 30^\circ = (2.40\text{ A}\cdot\text{m}^2)(0.35\text{ T})(0.5) = 0.42\text{ N}\cdot\text{m}.$$
-Unit check: $(\text{A}\cdot\text{m}^2)(\text{N}/(\text{A}\cdot\text{m})) = \text{N}\cdot\text{m}$.
+1. Área da espira: $A = ab = (0,15\text{ m})(0,20\text{ m}) = 0,030\text{ m}^2$.
+2. Momento de dipolo magnético:
+$$\mu = N I A = (20)(4,0\text{ A})(0,030\text{ m}^2) = 2,40\text{ A}\cdot\text{m}^2.$$
+3. Módulo do torque magnético:
+$$\tau = \mu B \sin 30^\circ = (2,40\text{ A}\cdot\text{m}^2)(0,35\text{ T})(0,5) = 0,42\text{ N}\cdot\text{m}.$$
+Verificação de unidades: $(\text{A}\cdot\text{m}^2)(\text{N}/(\text{A}\cdot\text{m})) = \text{N}\cdot\text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Arbitrary closed loop in uniform $\mathbf{B}$:** Because $\mathbf{F}_{\text{net}} = I\left(\oint d\mathbf{l}\right)\times\mathbf{B} = \mathbf{0}$, any closed planar or nonplanar current loop feels zero net force in a uniform magnetic field (only torque).
-- **Nonuniform field limit:** If $\mathbf{B}$ has a spatial gradient, the loop also experiences a net translational force $\mathbf{F} = \nabla(\boldsymbol{\mu}\cdot\mathbf{B})$—the principle behind the Stern-Gerlach experiment.
-- **Finite-wire parallel force:** $F/L = \mu_0 I_1 I_2/(2\pi d)$ requires wire length $L \gg d$ so end effects are negligible.
+- **Espira fechada arbitrária em $\mathbf{B}$ uniforme:** Como $\mathbf{F}_{\text{net}} = I\left(\oint d\mathbf{l}\right)\times\mathbf{B} = \mathbf{0}$, qualquer espira de corrente fechada, plana ou não plana, sofre força resultante nula em um campo magnético uniforme (apenas torque).
+- **Limite de campo não uniforme:** Se $\mathbf{B}$ tem um gradiente espacial, a espira também sofre uma força translacional resultante $\mathbf{F} = \nabla(\boldsymbol{\mu}\cdot\mathbf{B})$ — o princípio por trás do experimento de Stern-Gerlach.
+- **Força entre fios paralelos finitos:** $F/L = \mu_0 I_1 I_2/(2\pi d)$ exige comprimento de fio $L \gg d$ para que os efeitos de extremidade sejam desprezíveis.
 
-### Common mistake
+### Erro comum
 
-Using the angle between the *plane* of the loop and $\mathbf{B}$ in $\tau = N I A B \sin\theta$ instead of the angle between the *area normal* $\hat{\mathbf{n}}$ and $\mathbf{B}$ (when the loop plane is parallel to $\mathbf{B}$, $\theta = 90^\circ$ and torque is maximum, not zero!).
+Usar o ângulo entre o *plano* da espira e $\mathbf{B}$ em $\tau = N I A B \sin\theta$ em vez do ângulo entre a *normal à área* $\hat{\mathbf{n}}$ e $\mathbf{B}$ (quando o plano da espira é paralelo a $\mathbf{B}$, $\theta = 90^\circ$ e o torque é máximo, não nulo!).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Magnetic Lorentz force and cyclotron motion and Torque and angular momentum of a particle. It underlies electric motor design, galvanometers and magnetic dipole mechanics.
+Esta aula se baseia em Força magnética de Lorentz e movimento ciclotrônico e em Torque e momento angular de uma partícula. Ela fundamenta o projeto de motores elétricos, galvanômetros e a mecânica de dipolos magnéticos.

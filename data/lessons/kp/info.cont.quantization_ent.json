@@ -1,29 +1,29 @@
 [
   {
-    "label": "Uniform quantization and the differential entropy limit",
-    "section": "Uniform quantization and the differential entropy limit",
+    "label": "Quantização uniforme e o limite da entropia diferencial",
+    "section": "Quantização uniforme e o limite da entropia diferencial",
     "subgoals": [
-      "State the definition and hypotheses for Uniform quantization and the differential entropy limit",
-      "Work through the derivation or bound in Uniform quantization and the differential entropy limit",
-      "Apply Uniform quantization and the differential entropy limit to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da quantização uniforme e do limite da entropia diferencial",
+      "Desenvolver a dedução ou a cota da quantização uniforme e do limite da entropia diferencial",
+      "Aplicar a quantização uniforme e o limite da entropia diferencial a um caso finito concreto"
     ]
   },
   {
-    "label": "Quantizer error and step size",
-    "section": "Quantizer error and step size",
+    "label": "Erro do quantizador e tamanho do passo",
+    "section": "Erro do quantizador e tamanho do passo",
     "subgoals": [
-      "State the definition and hypotheses for Quantizer error and step size",
-      "Work through the derivation or bound in Quantizer error and step size",
-      "Apply Quantizer error and step size to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do erro do quantizador e do tamanho do passo",
+      "Desenvolver a dedução ou a cota do erro do quantizador e do tamanho do passo",
+      "Aplicar o erro do quantizador e o tamanho do passo a um caso finito concreto"
     ]
   },
   {
-    "label": "Rate and resolution of scalar quantizers",
-    "section": "Rate and resolution of scalar quantizers",
+    "label": "Taxa e resolução de quantizadores escalares",
+    "section": "Taxa e resolução de quantizadores escalares",
     "subgoals": [
-      "State the definition and hypotheses for Rate and resolution of scalar quantizers",
-      "Work through the derivation or bound in Rate and resolution of scalar quantizers",
-      "Apply Rate and resolution of scalar quantizers to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da taxa e resolução de quantizadores escalares",
+      "Desenvolver a dedução ou a cota da taxa e resolução de quantizadores escalares",
+      "Aplicar a taxa e resolução de quantizadores escalares a um caso finito concreto"
     ]
   }
 ]

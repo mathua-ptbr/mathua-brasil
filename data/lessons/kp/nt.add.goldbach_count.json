@@ -1,29 +1,29 @@
 [
   {
-    "label": "The count",
-    "section": "The count",
+    "label": "A contagem",
+    "section": "A contagem",
     "subgoals": [
-      "List prime pairs",
-      "Remove order",
-      "Count the pairs"
+      "Listar os pares de primos",
+      "Remover a ordem",
+      "Contar os pares"
     ]
   },
   {
-    "label": "Small values",
-    "section": "Small values",
+    "label": "Valores pequenos",
+    "section": "Valores pequenos",
     "subgoals": [
-      "Test a small even",
-      "Test the next",
-      "Compare the counts"
+      "Testar um par pequeno",
+      "Testar o próximo",
+      "Comparar as contagens"
     ]
   },
   {
-    "label": "The asymptotic",
-    "section": "The asymptotic",
+    "label": "A assintótica",
+    "section": "A assintótica",
     "subgoals": [
-      "Name the method",
-      "Write the series",
-      "Explain the gap"
+      "Nomear o método",
+      "Escrever a série",
+      "Explicar a lacuna"
     ]
   }
 ]

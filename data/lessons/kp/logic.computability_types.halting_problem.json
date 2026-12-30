@@ -1,29 +1,29 @@
 [
   {
-    "label": "The halting set and the diagonal argument",
-    "section": "The halting set and the diagonal argument",
+    "label": "O conjunto da parada e o argumento diagonal",
+    "section": "O conjunto da parada e o argumento diagonal",
     "subgoals": [
-      "Define the halting set K from an effective enumeration of Turing machines",
-      "Construct the diagonal machine D that contradicts an assumed halting decider H",
-      "Check both cases of D on its own index to derive a contradiction"
+      "Definir o conjunto da parada K a partir de uma enumeração efetiva de máquinas de Turing",
+      "Construir a máquina diagonal D que contradiz um suposto decisor de parada H",
+      "Verificar ambos os casos de D sobre seu próprio índice para derivar uma contradição"
     ]
   },
   {
-    "label": "Reduction and undecidability of related problems",
-    "section": "Reduction and undecidability of related problems",
+    "label": "Redução e indecidibilidade de problemas relacionados",
+    "section": "Redução e indecidibilidade de problemas relacionados",
     "subgoals": [
-      "Build a many-one reduction from the halting problem to uniform halting, emptiness or equivalence",
-      "Verify that the reduction map is total computable and preserves yes and no answers",
-      "Prove K is r.e.-complete by mapping any r.e. set to halting instances"
+      "Construir uma redução muitos-para-um do problema da parada para parada uniforme, vacuidade ou equivalência",
+      "Verificar que o mapa de redução é totalmente computável e preserva respostas sim e não",
+      "Provar que K é r.e.-completo mapeando qualquer conjunto r.e. para instâncias de parada"
     ]
   },
   {
-    "label": "The recursion theorem and self-reference",
-    "section": "The recursion theorem and self-reference",
+    "label": "O teorema da recursão e a autorreferência",
+    "section": "O teorema da recursão e a autorreferência",
     "subgoals": [
-      "State Kleene's recursion theorem and apply it to a program that needs its own index",
-      "Use the recursion theorem to give a short contradiction proof of halting undecidability",
-      "Explain the diagonal cases in a program-input table and why finite bounded tables cannot decide halting"
+      "Enunciar o teorema da recursão de Kleene e aplicá-lo a um programa que precisa de seu próprio índice",
+      "Usar o teorema da recursão para dar uma prova curta por contradição da indecidibilidade da parada",
+      "Explicar os casos diagonais em uma tabela programa-entrada e por que tabelas limitadas finitas não podem decidir a parada"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Acceptance",
-    "section": "Acceptance",
+    "label": "Aceitação",
+    "section": "Aceitação",
     "subgoals": [
-      "Form the target ratio",
-      "Cancel a symmetric proposal",
-      "Cap the probability at one"
+      "Formar a razão alvo",
+      "Cancelar uma proposta simétrica",
+      "Limitar a probabilidade a um"
     ]
   },
   {
-    "label": "Detailed balance",
-    "section": "Detailed balance",
+    "label": "Balanço detalhado",
+    "section": "Balanço detalhado",
     "subgoals": [
-      "State detailed balance",
-      "Avoid the normalising constant",
-      "Show stationarity"
+      "Enunciar o balanço detalhado",
+      "Evitar a constante de normalização",
+      "Mostrar a estacionariedade"
     ]
   },
   {
-    "label": "Tuning",
-    "section": "Tuning",
+    "label": "Ajuste",
+    "section": "Ajuste",
     "subgoals": [
-      "Diagnose slow mixing",
-      "Diagnose rejection",
-      "Target the acceptance rate"
+      "Diagnosticar mistura lenta",
+      "Diagnosticar rejeição",
+      "Mirar a taxa de aceitação"
     ]
   }
 ]

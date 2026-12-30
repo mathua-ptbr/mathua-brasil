@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partition",
-    "section": "Partition",
+    "label": "Partição",
+    "section": "Partição",
     "subgoals": [
-      "Identify the data for partition",
-      "Apply the split graphs relation",
-      "State the resulting integer for partition"
+      "Identificar os dados para partição",
+      "Aplicar a relação dos grafos divididos",
+      "Indicar o número inteiro resultante para partição"
     ]
   },
   {
-    "label": "Degree sequence",
-    "section": "Degree sequence",
+    "label": "Sequência de graus",
+    "section": "Sequência de graus",
     "subgoals": [
-      "Identify the data for degree sequence",
-      "Apply the split graphs relation",
-      "State the resulting integer for degree sequence"
+      "Identificar os dados para sequência de graus",
+      "Aplicar a relação dos grafos divididos",
+      "Indicar o número inteiro resultante para sequência de graus"
     ]
   },
   {
-    "label": "Forbidden induced subgraph",
-    "section": "Forbidden induced subgraph",
+    "label": "Subgrafo induzido proibido",
+    "section": "Subgrafo induzido proibido",
     "subgoals": [
-      "Identify the data for forbidden induced subgraph",
-      "Apply the split graphs relation",
-      "State the resulting integer for forbidden induced subgraph"
+      "Identificar os dados para subgrafo induzido proibido",
+      "Aplicar a relação dos grafos divididos",
+      "Indicar o número inteiro resultante para subgrafo induzido proibido"
     ]
   }
 ]

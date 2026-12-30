@@ -1,29 +1,29 @@
 [
   {
-    "label": "The reduction",
-    "section": "The reduction",
+    "label": "A redução",
+    "section": "A redução",
     "subgoals": [
-      "Factor the order",
-      "Solve each component",
-      "Combine residues"
+      "Fatorar a ordem",
+      "Resolver cada componente",
+      "Combinar os resíduos"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Find the largest factor",
-      "Compare with the order",
-      "Explain smoothness"
+      "Encontrar o maior fator",
+      "Comparar com a ordem",
+      "Explicar a suavidade"
     ]
   },
   {
-    "label": "The defence",
-    "section": "The defence",
+    "label": "A defesa",
+    "section": "A defesa",
     "subgoals": [
-      "Choose a large prime factor",
-      "Reject smooth orders",
-      "Justify the size"
+      "Escolher um fator primo grande",
+      "Rejeitar ordens suaves",
+      "Justificar o tamanho"
     ]
   }
 ]

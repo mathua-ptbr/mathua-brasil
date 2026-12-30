@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exponential autocorrelation and PSD",
-    "section": "Exponential autocorrelation and PSD",
+    "label": "Autocorrelação exponencial e densidade espectral de potência",
+    "section": "Autocorrelação exponencial e DEP",
     "subgoals": [
-      "Transform Ae^{-a|tau|} to its Lorentzian PSD",
-      "Evaluate the PSD at zero frequency from amplitude and decay rate",
-      "Check that integrated PSD equals R(0)"
+      "Transformar Ae^{-a|tau|} em sua densidade espectral de potência lorentziana",
+      "Calcular a densidade espectral de potência na frequência zero a partir da amplitude e da taxa de decaimento",
+      "Verificar que a integral da densidade espectral de potência é igual a R(0)"
     ]
   },
   {
-    "label": "Flat PSD and band-limited power",
-    "section": "Flat PSD and band-limited power",
+    "label": "Densidade espectral de potência plana e potência em banda limitada",
+    "section": "DEP plana e potência limitada em banda",
     "subgoals": [
-      "Integrate a constant two-sided PSD over a symmetric band",
-      "Compute N0 times bandwidth for a two-sided white noise model",
-      "Explain why ideal white noise requires finite bandwidth for finite power"
+      "Integrar uma densidade espectral de potência bilateral constante em uma banda simétrica",
+      "Calcular N0 vezes a largura de banda para um modelo de ruído branco bilateral",
+      "Explicar por que o ruído branco ideal exige largura de banda finita para potência finita"
     ]
   },
   {
-    "label": "Random-phase sinusoid autocorrelation",
-    "section": "Random-phase sinusoid autocorrelation",
+    "label": "Autocorrelação de senoide com fase aleatória",
+    "section": "Autocorrelação de senoide de fase aleatória",
     "subgoals": [
-      "Evaluate the autocorrelation of a uniform-phase sinusoid",
-      "Compute mean-square power as amplitude squared over two",
-      "Add independent sinusoid powers at distinct frequencies"
+      "Calcular a autocorrelação de uma senoide com fase uniforme",
+      "Calcular a potência média quadrática como amplitude ao quadrado dividida por dois",
+      "Somar as potências de senoides independentes em frequências distintas"
     ]
   }
 ]

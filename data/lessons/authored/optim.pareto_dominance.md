@@ -1,21 +1,21 @@
-# Pareto dominance
+# Dominância de Pareto
 
-Pareto dominance compares two feasible points without choosing a trade-off. It is the partial order that multiobjective optimisation works with.
+A dominância de Pareto compara dois pontos viáveis sem escolher uma relação de compromisso. É a ordem parcial com a qual a otimização multiobjetivo trabalha.
 
-## The definition
+## A definição
 
-One point dominates another when no objective is worse and at least one objective is strictly better. A dominated point can be discarded without any preference between objectives.
+Um ponto domina outro quando nenhum objetivo é pior e pelo menos um objetivo é estritamente melhor. Um ponto dominado pode ser descartado sem qualquer preferência entre os objetivos.
 
-## Weak dominance
+## Dominância fraca
 
-Weak dominance allows every objective to be equal. Strict dominance requires an improvement somewhere, which is the form used to define a front.
+A dominância fraca permite que todos os objetivos sejam iguais. A dominância estrita exige uma melhoria em algum lugar, que é a forma usada para definir uma fronteira.
 
-## A test on two points
+## Um teste sobre dois pontos
 
-Compare the vectors coordinatewise and count the wins and losses. A loss anywhere rules out dominance, and a tie everywhere rules out strict dominance.
+Compare os vetores coordenada a coordenada e conte as vitórias e as derrotas. Uma derrota em qualquer coordenada elimina a dominância, e um empate em todas elimina a dominância estrita.
 
-To check your understanding, compare two objective vectors, distinguish weak from strict and count winning coordinates.
+Para verificar seu entendimento, compare dois vetores de objetivos, distinga a dominância fraca da estrita e conte as coordenadas vencedoras.
 
-Dominance is the only comparison that needs no weights and no units.
+A dominância é a única comparação que não precisa de pesos nem de unidades.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

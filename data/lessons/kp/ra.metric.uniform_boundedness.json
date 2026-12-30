@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pointwise bounds",
-    "section": "Pointwise bounds",
+    "label": "Cotas pontuais",
+    "section": "Cotas pontuais",
     "subgoals": [
-      "Fix a point",
-      "Bound every operator at that point",
-      "Take the supremum over the family"
+      "Fixar um ponto",
+      "Limitar cada operador nesse ponto",
+      "Tomar o supremo sobre a família"
     ]
   },
   {
-    "label": "The Baire argument",
-    "section": "The Baire argument",
+    "label": "O argumento de Baire",
+    "section": "O argumento de Baire",
     "subgoals": [
-      "Use a complete metric space",
-      "Apply Baire's theorem",
-      "Find a ball of uniform boundedness"
+      "Usar um espaço métrico completo",
+      "Aplicar o teorema de Baire",
+      "Encontrar uma bola de limitação uniforme"
     ]
   },
   {
-    "label": "Families of operators",
-    "section": "Families of operators",
+    "label": "Famílias de operadores",
+    "section": "Famílias de operadores",
     "subgoals": [
-      "Bound the operator norms",
-      "Give a pointwise bounded family",
-      "Show uniform boundedness follows"
+      "Limitar as normas dos operadores",
+      "Dar uma família limitada pontualmente",
+      "Mostrar que a limitação uniforme decorre"
     ]
   }
 ]

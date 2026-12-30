@@ -1,7 +1,7 @@
 [
   {
     "id": "mech.kin.position_velocity",
-    "label": "Position, displacement and velocity in mechanics",
+    "label": "Posição, deslocamento e velocidade em mecânica",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "mech.kin.acceleration_1d",
-    "label": "Acceleration and constant-acceleration kinematics",
+    "label": "Aceleração e cinemática com aceleração constante",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -39,7 +39,7 @@
   },
   {
     "id": "mech.kin.projectile_motion",
-    "label": "Projectile motion in uniform gravity",
+    "label": "Lançamento oblíquo em gravidade uniforme",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -58,7 +58,7 @@
   },
   {
     "id": "mech.kin.circular_motion",
-    "label": "Uniform and nonuniform circular motion",
+    "label": "Movimento circular uniforme e não uniforme",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -77,7 +77,7 @@
   },
   {
     "id": "mech.kin.polar_velocity",
-    "label": "Velocity in polar and cylindrical coordinates",
+    "label": "Velocidade em coordenadas polares e cilíndricas",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -96,7 +96,7 @@
   },
   {
     "id": "mech.kin.polar_acceleration",
-    "label": "Acceleration in polar and cylindrical coordinates",
+    "label": "Aceleração em coordenadas polares e cilíndricas",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -115,7 +115,7 @@
   },
   {
     "id": "mech.kin.relative_velocity",
-    "label": "Galilean relative velocity and frames",
+    "label": "Velocidade relativa galileana e referenciais",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -134,7 +134,7 @@
   },
   {
     "id": "mech.kin.intrinsic_coords",
-    "label": "Tangential and normal acceleration components",
+    "label": "Componentes tangencial e normal da aceleração",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -153,7 +153,7 @@
   },
   {
     "id": "mech.kin.dimensional_analysis",
-    "label": "Dimensional analysis and physical scaling",
+    "label": "Análise dimensional e escalonamento físico",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -172,7 +172,7 @@
   },
   {
     "id": "mech.kin.kinematic_constraints",
-    "label": "Kinematic constraints and degrees of freedom",
+    "label": "Vínculos cinemáticos e graus de liberdade",
     "domain": "classical_mechanics",
     "subdomain": "mech.kinematics",
     "grading_type": "numeric",
@@ -191,7 +191,7 @@
   },
   {
     "id": "mech.newt.first_law",
-    "label": "Inertia and Newton's first law",
+    "label": "Inércia e primeira lei de Newton",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -208,7 +208,7 @@
   },
   {
     "id": "mech.newt.second_law",
-    "label": "Newton's second law and equation of motion",
+    "label": "Segunda lei de Newton e equação do movimento",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -228,7 +228,7 @@
   },
   {
     "id": "mech.newt.third_law",
-    "label": "Action-reaction pairs and Newton's third law",
+    "label": "Pares ação-reação e terceira lei de Newton",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -245,7 +245,7 @@
   },
   {
     "id": "mech.newt.free_body",
-    "label": "Free-body diagrams and force decomposition",
+    "label": "Diagramas de corpo livre e decomposição de forças",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -264,7 +264,7 @@
   },
   {
     "id": "mech.newt.static_kinetic_friction",
-    "label": "Static and kinetic dry friction",
+    "label": "Atrito seco estático e cinético",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -281,7 +281,7 @@
   },
   {
     "id": "mech.newt.fluid_drag",
-    "label": "Linear and quadratic fluid drag",
+    "label": "Arrasto fluido linear e quadrático",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -300,7 +300,7 @@
   },
   {
     "id": "mech.newt.constrained_pulleys",
-    "label": "Atwood machines and constrained dynamics",
+    "label": "Máquinas de Atwood e dinâmica com vínculos",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -319,7 +319,7 @@
   },
   {
     "id": "mech.newt.center_of_mass",
-    "label": "Center of mass of particle systems",
+    "label": "Centro de massa de sistemas de partículas",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -338,7 +338,7 @@
   },
   {
     "id": "mech.newt.particle_systems",
-    "label": "Internal forces and many-particle dynamics",
+    "label": "Forças internas e dinâmica de muitas partículas",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -355,7 +355,7 @@
   },
   {
     "id": "mech.newt.equilibrium_statics",
-    "label": "Static equilibrium of rigid assemblies",
+    "label": "Equilíbrio estático de conjuntos rígidos",
     "domain": "classical_mechanics",
     "subdomain": "mech.newtonian",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "mech.cons.work_energy",
-    "label": "Mechanical work and the work-energy theorem",
+    "label": "Trabalho mecânico e teorema trabalho-energia",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -393,7 +393,7 @@
   },
   {
     "id": "mech.cons.power_efficiency",
-    "label": "Mechanical power and energy transfer rate",
+    "label": "Potência mecânica e taxa de transferência de energia",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -410,7 +410,7 @@
   },
   {
     "id": "mech.cons.conservative_forces",
-    "label": "Conservative forces and potential energy",
+    "label": "Forças conservativas e energia potencial",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -430,7 +430,7 @@
   },
   {
     "id": "mech.cons.energy_conservation",
-    "label": "Conservation of mechanical energy and turning points",
+    "label": "Conservação da energia mecânica e pontos de retorno",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -447,7 +447,7 @@
   },
   {
     "id": "mech.cons.stability_equilibria",
-    "label": "Equilibria and potential-energy stability",
+    "label": "Equilíbrios e estabilidade pela energia potencial",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -466,7 +466,7 @@
   },
   {
     "id": "mech.cons.linear_momentum",
-    "label": "Linear momentum and impulse",
+    "label": "Momento linear e impulso",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -485,7 +485,7 @@
   },
   {
     "id": "mech.cons.elastic_collisions",
-    "label": "Elastic collisions in one and two dimensions",
+    "label": "Colisões elásticas em uma e duas dimensões",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -504,7 +504,7 @@
   },
   {
     "id": "mech.cons.inelastic_collisions",
-    "label": "Inelastic collisions and restitution",
+    "label": "Colisões inelásticas e coeficiente de restituição",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -521,7 +521,7 @@
   },
   {
     "id": "mech.cons.cm_frame_collisions",
-    "label": "Center-of-mass frame collision analysis",
+    "label": "Análise de colisões no referencial do centro de massa",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -540,7 +540,7 @@
   },
   {
     "id": "mech.cons.rocket_equation",
-    "label": "Variable-mass systems and the Tsiolkovsky rocket equation",
+    "label": "Sistemas de massa variável e equação do foguete de Tsiolkovsky",
     "domain": "classical_mechanics",
     "subdomain": "mech.conservation",
     "grading_type": "numeric",
@@ -559,7 +559,7 @@
   },
   {
     "id": "mech.rot.torque_angmom",
-    "label": "Torque and angular momentum of a particle",
+    "label": "Torque e momento angular de uma partícula",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -578,7 +578,7 @@
   },
   {
     "id": "mech.rot.moment_of_inertia",
-    "label": "Moment of inertia and parallel-axis theorem",
+    "label": "Momento de inércia e teorema dos eixos paralelos",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -597,7 +597,7 @@
   },
   {
     "id": "mech.rot.rolling_motion",
-    "label": "Rigid-body rotation and rolling without slipping",
+    "label": "Rotação de corpo rígido e rolamento sem deslizamento",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -616,7 +616,7 @@
   },
   {
     "id": "mech.rot.inertia_tensor",
-    "label": "Inertia tensor and principal axes",
+    "label": "Tensor de inércia e eixos principais",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -635,7 +635,7 @@
   },
   {
     "id": "mech.rot.euler_equations",
-    "label": "Euler equations for rigid-body dynamics",
+    "label": "Equações de Euler para a dinâmica do corpo rígido",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -654,7 +654,7 @@
   },
   {
     "id": "mech.rot.noninertial_frames",
-    "label": "Rotating reference frames and fictitious forces",
+    "label": "Referenciais rotativos e forças fictícias",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -673,7 +673,7 @@
   },
   {
     "id": "mech.rot.coriolis_effects",
-    "label": "Coriolis deflection and Foucault motion",
+    "label": "Desvio de Coriolis e movimento de Foucault",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -690,7 +690,7 @@
   },
   {
     "id": "mech.rot.newton_gravitation",
-    "label": "Newtonian gravitation and Gauss's law for gravity",
+    "label": "Gravitação newtoniana e lei de Gauss para a gravidade",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -709,7 +709,7 @@
   },
   {
     "id": "mech.rot.central_force",
-    "label": "Central-force reduction and effective potential",
+    "label": "Redução de força central e potencial efetivo",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -728,7 +728,7 @@
   },
   {
     "id": "mech.rot.kepler_orbits",
-    "label": "Kepler's laws and orbital mechanics",
+    "label": "Leis de Kepler e mecânica orbital",
     "domain": "classical_mechanics",
     "subdomain": "mech.rotation_gravity",
     "grading_type": "numeric",
@@ -745,7 +745,7 @@
   },
   {
     "id": "mech.osc.simple_harmonic",
-    "label": "Simple harmonic oscillator dynamics",
+    "label": "Dinâmica do oscilador harmônico simples",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -764,7 +764,7 @@
   },
   {
     "id": "mech.osc.damped_oscillator",
-    "label": "Damped harmonic oscillators",
+    "label": "Osciladores harmônicos amortecidos",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -783,7 +783,7 @@
   },
   {
     "id": "mech.osc.driven_resonance",
-    "label": "Driven oscillators and resonance",
+    "label": "Osciladores forçados e ressonância",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -802,7 +802,7 @@
   },
   {
     "id": "mech.osc.coupled_normal_modes",
-    "label": "Coupled oscillators and normal modes",
+    "label": "Osciladores acoplados e modos normais",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -821,7 +821,7 @@
   },
   {
     "id": "mech.osc.generalized_coords",
-    "label": "Generalized coordinates and virtual work",
+    "label": "Coordenadas generalizadas e trabalho virtual",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -840,7 +840,7 @@
   },
   {
     "id": "mech.osc.lagrangian_mechanics",
-    "label": "Lagrangian mechanics for physical systems",
+    "label": "Mecânica lagrangiana para sistemas físicos",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -859,7 +859,7 @@
   },
   {
     "id": "mech.osc.symmetries_cyclic",
-    "label": "Cyclic coordinates and physical conservation laws",
+    "label": "Coordenadas cíclicas e leis de conservação físicas",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -878,7 +878,7 @@
   },
   {
     "id": "mech.osc.hamiltonian_phase_space",
-    "label": "Hamiltonian dynamics and phase space",
+    "label": "Dinâmica hamiltoniana e espaço de fase",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -897,7 +897,7 @@
   },
   {
     "id": "mech.osc.lorentz_kinematics",
-    "label": "Special relativity and Lorentz transformations",
+    "label": "Relatividade especial e transformações de Lorentz",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",
@@ -916,7 +916,7 @@
   },
   {
     "id": "mech.osc.four_momentum",
-    "label": "Relativistic energy and four-momentum",
+    "label": "Energia relativística e quadrimomento",
     "domain": "classical_mechanics",
     "subdomain": "mech.oscillations_analytical",
     "grading_type": "numeric",

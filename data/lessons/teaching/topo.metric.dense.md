@@ -1,19 +1,19 @@
-# Dense Sets and Separability
+# Conjuntos Densos e Separáveis
 
-**Dense set:** A subset $D$ of a space $X$ is dense when its closure is all of $X$, equivalently when every nonempty open set meets $D$. A space is separable when it has a countable dense subset.
+**Conjunto denso:** Um subconjunto $D$ de um espaço $X$ é denso quando seu fecho é todo o $X$, equivalentemente quando todo conjunto aberto não vazio intersecta $D$. Um espaço é separável quando possui um subconjunto denso enumerável.
 
-## Meeting every open set
+## Intersectando todo conjunto aberto
 
-Density is a covering condition: no open set can avoid $D$ entirely. It does not require $D$ to contain its limit points, so a dense set can be open, closed, or neither. The rationals are dense in the reals, and so are the irrationals: each meets every interval.
+A densidade é uma condição de cobertura: nenhum conjunto aberto pode evitar $D$ inteiramente. Não se exige que $D$ contenha seus pontos de acumulação, de modo que um conjunto denso pode ser aberto, fechado, ou nenhum dos dois. Os racionais são densos nos reais, e os irracionais também: cada um deles intersecta todo intervalo.
 
-## Worked: the rationals are dense
+## Resolvido: os racionais são densos
 
-1. Take any open interval $(a, b)$ with $a < b$.
-2. Between any two reals there is a rational, so choose $q$ in $(a, b)$.
-3. Thus every nonempty open interval meets $\mathbb{Q}$, which is exactly density.
+1. Tome qualquer intervalo aberto $(a, b)$ com $a < b$.
+2. Entre quaisquer dois reais existe um racional, então escolha $q$ em $(a, b)$.
+3. Assim, todo intervalo aberto não vazio intersecta $\mathbb{Q}$, o que é exatamente a densidade.
 
-The same argument shows that $\mathbb{Q}$ is countable, so $\mathbb{R}$ is separable. A countable dense subset is a small skeleton that still touches every open region.
+O mesmo argumento mostra que $\mathbb{Q}$ é enumerável, logo $\mathbb{R}$ é separável. Um subconjunto denso enumerável é um esqueleto pequeno que ainda assim toca toda região aberta.
 
-## Separable spaces
+## Espaços separáveis
 
-Separability is a countability axiom: it rules out spaces too large to be approximated by a countable set. $\mathbb{R}^n$ is separable because the points with rational coordinates are countable and dense. An uncountable discrete space is not separable, since the only dense subset is the whole space.
+A separabilidade é um axioma de enumerabilidade: ela exclui espaços grandes demais para serem aproximados por um conjunto enumerável. $\mathbb{R}^n$ é separável porque os pontos com coordenadas racionais são enumeráveis e densos. Um espaço discreto não enumerável não é separável, pois o único subconjunto denso é o espaço inteiro.

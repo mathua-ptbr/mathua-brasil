@@ -1,29 +1,29 @@
 [
   {
-    "label": "Groupoids and invertibility",
-    "section": "Groupoids and invertibility",
+    "label": "Grupoides e invertibilidade",
+    "section": "Grupoides e invertibilidade",
     "subgoals": [
-      "Define the objects and morphisms involved in groupoids and invertibility",
-      "Apply the stated property in groupoids and invertibility to a finite configuration",
-      "Check a boundary case or counterexample for groupoids and invertibility"
+      "Definir os objetos e morfismos envolvidos em grupoides e invertibilidade",
+      "Aplicar a propriedade enunciada em grupoides e invertibilidade a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para grupoides e invertibilidade"
     ]
   },
   {
-    "label": "Inverse pairs in finite groupoids",
-    "section": "Inverse pairs in finite groupoids",
+    "label": "Pares inversos em grupoides finitos",
+    "section": "Pares inversos em grupoides finitos",
     "subgoals": [
-      "Define the objects and morphisms involved in inverse pairs in finite groupoids",
-      "Apply the stated property in inverse pairs in finite groupoids to a finite configuration",
-      "Check a boundary case or counterexample for inverse pairs in finite groupoids"
+      "Definir os objetos e morfismos envolvidos em pares inversos em grupoides finitos",
+      "Aplicar a propriedade enunciada em pares inversos em grupoides finitos a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para pares inversos em grupoides finitos"
     ]
   },
   {
-    "label": "Connected groupoids and automorphism groups",
-    "section": "Connected groupoids and automorphism groups",
+    "label": "Grupoides conexos e grupos de automorfismos",
+    "section": "Grupoides conexos e grupos de automorfismos",
     "subgoals": [
-      "Define the objects and morphisms involved in connected groupoids and automorphism groups",
-      "Apply the stated property in connected groupoids and automorphism groups to a finite configuration",
-      "Check a boundary case or counterexample for connected groupoids and automorphism groups"
+      "Definir os objetos e morfismos envolvidos em grupoides conexos e grupos de automorfismos",
+      "Aplicar a propriedade enunciada em grupoides conexos e grupos de automorfismos a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para grupoides conexos e grupos de automorfismos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cofactors and trees",
-    "section": "Cofactors and trees",
+    "label": "Cofatores e árvores",
+    "section": "Cofatores e árvores",
     "subgoals": [
-      "Delete one row and column",
-      "Take the determinant",
-      "Read off the tree count"
+      "Eliminar uma linha e uma coluna",
+      "Calcular o determinante",
+      "Ler a contagem de árvores"
     ]
   },
   {
-    "label": "Worked: K_4",
-    "section": "Worked: K_4",
+    "label": "Resolvido: K_4",
+    "section": "Exemplo resolvido: K_4",
     "subgoals": [
-      "Write 4I - J for $K_4$",
-      "Take the 3 by 3 cofactor",
-      "Compare with 4^2"
+      "Escrever 4I - J para $K_4$",
+      "Calcular o cofator 3 por 3",
+      "Comparar com 4^2"
     ]
   },
   {
-    "label": "Cayley's formula and examples",
-    "section": "Cayley's formula and examples",
+    "label": "Fórmula de Cayley e exemplos",
+    "section": "A fórmula de Cayley e exemplos",
     "subgoals": [
-      "Apply Cayley's n to the power n - 2",
-      "Count one tree per removed cycle edge",
-      "Use a to the b - 1 times b to the a - 1"
+      "Aplicar Cayley n elevado a n - 2",
+      "Contar uma árvore por aresta de ciclo removida",
+      "Usar a elevado a b - 1 vezes b elevado a a - 1"
     ]
   }
 ]

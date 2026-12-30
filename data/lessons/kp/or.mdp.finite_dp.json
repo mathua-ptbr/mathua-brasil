@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite-horizon Bellman definitions",
-    "section": "Definition and notation",
+    "label": "Definições de Bellman para horizonte finito",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define state, action, horizon, transition probability and reward for a finite-horizon MDP",
-      "Write the backward Bellman recursion and terminal value V0",
-      "Identify the argmax action policy induced by a value function"
+      "Definir estado, ação, horizonte, probabilidade de transição e recompensa para um MDP de horizonte finito",
+      "Escrever a recursão de Bellman retroativa e o valor terminal V0",
+      "Identificar a política de ação argmax induzida por uma função de valor"
     ]
   },
   {
-    "label": "Backward induction derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução por indução retroativa",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove the Bellman recursion by induction on remaining stages",
-      "Derive the value of a two-action choice with deterministic continuation values",
-      "Derive the discounted finite geometric reward sum formula"
+      "Provar a recursão de Bellman por indução sobre os estágios restantes",
+      "Deduzir o valor de uma escolha entre duas ações com valores de continuação determinísticos",
+      "Deduzir a fórmula da soma geométrica finita de recompensas descontadas"
     ]
   },
   {
-    "label": "Bellman backup calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de atualização de Bellman",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute the optimal value from two immediate reward and continuation value pairs",
-      "Evaluate a probabilistic Bellman backup using transition probabilities",
-      "Compute a finite-horizon discounted constant-reward sum"
+      "Calcular o valor ótimo a partir de dois pares de recompensa imediata e valor de continuação",
+      "Calcular uma atualização de Bellman probabilística usando probabilidades de transição",
+      "Calcular uma soma de recompensa constante descontada em horizonte finito"
     ]
   }
 ]

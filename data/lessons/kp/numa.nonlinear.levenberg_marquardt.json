@@ -1,29 +1,29 @@
 [
   {
-    "label": "The system",
-    "section": "The system",
+    "label": "O sistema",
+    "section": "O sistema",
     "subgoals": [
-      "Add the damping term",
-      "Solve the shifted system",
-      "Take the limits of lambda"
+      "Adicionar o termo de amortecimento",
+      "Resolver o sistema deslocado",
+      "Tomar os limites de lambda"
     ]
   },
   {
-    "label": "Damping update",
-    "section": "Damping update",
+    "label": "Atualização do amortecimento",
+    "section": "Atualização do amortecimento",
     "subgoals": [
-      "Reduce after success",
-      "Increase after failure",
-      "Adapt to linearity"
+      "Reduzir após sucesso",
+      "Aumentar após falha",
+      "Adaptar à linearidade"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Factor once per lambda",
-      "Count the trial solves",
-      "Compare with Gauss-Newton"
+      "Fatorar uma vez por lambda",
+      "Contar as resoluções de teste",
+      "Comparar com Gauss-Newton"
     ]
   }
 ]

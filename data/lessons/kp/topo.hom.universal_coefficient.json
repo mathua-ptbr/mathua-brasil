@@ -1,29 +1,29 @@
 [
   {
-    "label": "The circle",
-    "section": "The circle",
+    "label": "A circunferência",
+    "section": "O círculo",
     "subgoals": [
-      "Read the rank",
-      "Check the Ext term",
-      "Compare with homology"
+      "Ler o posto",
+      "Verificar o termo Ext",
+      "Comparar com a homologia"
     ]
   },
   {
-    "label": "The Ext term",
-    "section": "The Ext term",
+    "label": "O termo Ext",
+    "section": "O termo Ext",
     "subgoals": [
-      "Decide whether homology is free",
-      "Set the correction to zero",
-      "Compare ranks"
+      "Decidir se a homologia é livre",
+      "Definir a correção como zero",
+      "Comparar os postos"
     ]
   },
   {
-    "label": "Projective space",
-    "section": "Projective space",
+    "label": "Espaço projetivo",
+    "section": "Espaço projetivo",
     "subgoals": [
-      "Read the torsion order",
-      "Identify the Ext contribution",
-      "Compare with the circle"
+      "Ler a ordem da torção",
+      "Identificar a contribuição do Ext",
+      "Comparar com a circunferência"
     ]
   }
 ]

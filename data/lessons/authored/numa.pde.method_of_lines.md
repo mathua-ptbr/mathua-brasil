@@ -1,21 +1,21 @@
-# The method of lines
+# O método das linhas
 
-The method of lines discretises space first and leaves time continuous. The partial differential equation becomes a system of ordinary differential equations that any ODE solver can advance.
+O método das linhas discretiza primeiro o espaço e deixa o tempo contínuo. A equação diferencial parcial torna-se um sistema de equações diferenciais ordinárias que qualquer solucionador de EDOs pode avançar.
 
-## Semi-discrete system
+## Sistema semidiscreto
 
-Each interior node contributes one equation for its unknown. With n interior nodes the system has n components and a banded Jacobian.
+Cada nó interior contribui com uma equação para sua incógnita. Com n nós interiores, o sistema tem n componentes e uma matriz jacobiana em banda.
 
-## Stiffness
+## Rigidez
 
-Diffusion discretisation produces eigenvalues spread over a wide range, so the system is stiff. Explicit solvers then need very small steps.
+A discretização da difusão produz autovalores espalhados por uma ampla faixa, de modo que o sistema é rígido. Solucionadores explícitos então precisam de passos muito pequenos.
 
-## Choice of solver
+## Escolha do solucionador
 
-Implicit solvers handle the stiffness but need a linear solve per step. The spatial and temporal errors must be balanced.
+Solucionadores implícitos lidam com a rigidez, mas precisam de uma resolução de sistema linear por passo. Os erros espacial e temporal devem ser equilibrados.
 
-To check your understanding, discretise space, inspect the eigenvalues and balance both errors.
+Para verificar sua compreensão, discretize o espaço, inspecione os autovalores e equilibre ambos os erros.
 
-The method of lines turns a PDE into a stiff ODE system with structure.
+O método das linhas transforma uma EDP em um sistema de EDOs rígido com estrutura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

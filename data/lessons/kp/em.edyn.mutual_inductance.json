@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mutual inductance and induced secondary EMF",
-    "section": "Mutual inductance and induced secondary EMF",
+    "label": "Indutância mútua e fem induzida no secundário",
+    "section": "Indutância mútua e fem induzida no secundário",
     "subgoals": [
-      "Compute mutual inductance M = k sqrt(L_1 L_2) from self-inductances and coupling coefficient",
-      "Evaluate induced secondary EMF E_2 = -M dI_1/dt for a ramping primary current",
-      "Apply Neumann reciprocity M_12 = M_21 and energy-positivity bound k <= 1"
+      "Calcular a indutância mútua M = k sqrt(L_1 L_2) a partir das autoindutâncias e do coeficiente de acoplamento",
+      "Calcular a fem induzida no secundário E_2 = -M dI_1/dt para uma corrente primária variando linearmente",
+      "Aplicar a reciprocidade de Neumann M_12 = M_21 e o limite de positividade da energia k <= 1"
     ]
   },
   {
-    "label": "Ideal transformer voltage and current ratios",
-    "section": "Ideal transformer voltage and current ratios",
+    "label": "Razões de tensão e corrente do transformador ideal",
+    "section": "Razões de tensão e corrente do transformador ideal",
     "subgoals": [
-      "Calculate secondary voltage V_2 = (N_2/N_1) V_1 for step-up and step-down transformers",
-      "Compute primary and secondary currents using ideal power conservation V_1 I_1 = V_2 I_2",
-      "Explain why transformers require time-varying AC and cannot transform steady DC"
+      "Calcular a tensão no secundário V_2 = (N_2/N_1) V_1 para transformadores elevadores e abaixadores",
+      "Calcular as correntes primária e secundária usando a conservação de potência ideal V_1 I_1 = V_2 I_2",
+      "Explicar por que transformadores exigem corrente alternada variável no tempo e não podem transformar corrente contínua constante"
     ]
   },
   {
-    "label": "Impedance reflection across an ideal transformer",
-    "section": "Impedance reflection across an ideal transformer",
+    "label": "Reflexão de impedância em um transformador ideal",
+    "section": "Reflexão de impedância através de um transformador ideal",
     "subgoals": [
-      "Compute reflected primary input impedance Z_in = (N_1/N_2)^2 Z_L",
-      "Select a turns ratio to match a load impedance to a source impedance",
-      "Verify reflected impedance directly from primary voltage-to-current ratio"
+      "Calcular a impedância de entrada refletida no primário Z_in = (N_1/N_2)^2 Z_L",
+      "Escolher uma razão de espiras para casar uma impedância de carga com uma impedância de fonte",
+      "Verificar a impedância refletida diretamente a partir da razão tensão-corrente no primário"
     ]
   }
 ]

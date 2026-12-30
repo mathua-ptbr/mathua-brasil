@@ -1,19 +1,19 @@
-# Zero-sum games
+# Jogos de soma zero
 
-In a zero-sum game one player's gain is the other's loss. A mixed strategy is a probability vector, the payoff is bilinear in the two strategies, and the equilibrium is a saddle point of that bilinear form.
+Em um jogo de soma zero, o ganho de um jogador é a perda do outro. Uma estratégia mista é um vetor de probabilidades, o pagamento é bilinear nas duas estratégias e o equilíbrio é um ponto de sela dessa forma bilinear.
 
-## The payoff matrix
+## A matriz de pagamento
 
-The row player chooses a distribution over rows and the column player a distribution over columns. The expected payoff is the bilinear product of the two distributions with the payoff matrix. A pure strategy is the special case where one coordinate is one.
+O jogador das linhas escolhe uma distribuição sobre as linhas e o jogador das colunas uma distribuição sobre as colunas. O pagamento esperado é o produto bilinear das duas distribuições com a matriz de pagamento. Uma estratégia pura é o caso especial em que uma coordenada é igual a um.
 
-## The linear program
+## O problema de programação linear
 
-Computing an equilibrium is a linear program: maximise a scalar value subject to the payoff against every pure column being at least that value. The dual program is the column player's problem, and strong duality makes the two values equal.
+Calcular um equilíbrio é um problema de programação linear: maximizar um valor escalar sujeito a que o pagamento contra cada coluna pura seja pelo menos esse valor. O problema dual é o problema do jogador das colunas, e a dualidade forte faz com que os dois valores sejam iguais.
 
-## Randomisation as a guarantee
+## A randomização como garantia
 
-A mixed strategy bounds the opponent's payoff regardless of what the opponent does. That guarantee is the reason randomisation appears in security and in repeated play, where a predictable pure choice is exploitable.
+Uma estratégia mista limita o pagamento do oponente independentemente do que o oponente faça. Essa garantia é a razão pela qual a randomização aparece em segurança e em jogos repetidos, nos quais uma escolha pura previsível é explorável.
 
-To check your understanding, write the bilinear expectation, maximise the floor value and bound the opponent payoff.
+Para verificar sua compreensão, escreva a esperança bilinear, maximize o valor mínimo e limite o pagamento do oponente.
 
-A zero-sum game is a linear program in disguise, and the equilibrium value is a guarantee against any opposing strategy.
+Um jogo de soma zero é um problema de programação linear disfarçado, e o valor de equilíbrio é uma garantia contra qualquer estratégia adversária.

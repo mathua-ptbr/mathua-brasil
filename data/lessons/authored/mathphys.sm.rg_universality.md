@@ -1,70 +1,70 @@
-# RG fixed points, scaling dimensions and universality
+# Pontos fixos do RG, dimensões de escala e universalidade
 
-One of the deepest discoveries of twentieth-century physics is **universality**: liquid-vapor critical points, uniaxial ferromagnets and binary alloy transitions share the exact same critical exponents ($\alpha, \beta, \gamma, \delta, \nu, \eta$) despite completely different microscopic atoms and interactions. Wilson's renormalization group explains universality geometrically: linearizing the smooth RG transformation $\mathcal{R}_b$ around an unstable critical fixed point $K^{*}$ splits coupling space into a tiny number of **relevant** unstable directions ($y_i > 0$, typically temperature and magnetic field) and infinitely many **irrelevant** stable directions ($y_i < 0$) that decay to zero under coarse graining! All microscopic models in the basin of attraction of the same fixed point share identical critical exponents, determined solely by the eigenvalues $b^{y_i}$ of the linearized RG Jacobian $D\mathcal{R}_b(K^{*})$.
+Uma das descobertas mais profundas da física do século XX é a **universalidade**: pontos críticos líquido-vapor, ferromagnetos uniaxiais e transições em ligas binárias compartilham exatamente os mesmos expoentes críticos ($\alpha, \beta, \gamma, \delta, \nu, \eta$), apesar de átomos e interações microscópicas completamente diferentes. O grupo de renormalização de Wilson explica a universalidade geometricamente: linearizar a transformação suave do RG $\mathcal{R}_b$ em torno de um ponto fixo crítico instável $K^{*}$ divide o espaço de acoplamentos em um número minúsculo de direções instáveis **relevantes** ($y_i > 0$, tipicamente temperatura e campo magnético) e infinitas direções estáveis **irrelevantes** ($y_i < 0$) que decaem a zero sob o coarse graining! Todos os modelos microscópicos na bacia de atração do mesmo ponto fixo compartilham expoentes críticos idênticos, determinados unicamente pelos autovalores $b^{y_i}$ do jacobiano linearizado do RG $D\mathcal{R}_b(K^{*})$.
 
-## Linearized RG flow, eigenvalues and scaling dimensions
+## Fluxo linearizado do RG, autovalores e dimensões de escala
 
-Near a critical fixed point $K^{*} = \mathcal{R}_b(K^{*})$ in coupling space, write $K = K^{*} + \delta K$ and linearize: $\delta K' = M_b\,\delta K + O(\|\delta K\|^2)$, where $M_b = D\mathcal{R}_b(K^{*})$. Because composing two RG rescalings obeys the semigroup law $M_{b_1 b_2} = M_{b_1} M_{b_2}$, the eigenvalues of $M_b$ take the power-law form $\lambda_i = b^{y_i}$, defining the **RG scaling exponents** $y_i = \frac{\ln \lambda_i}{\ln b}$ (scaling fields $u_i$ obey $u_i' = b^{y_i} u_i$). Eigenvectors classify into three types:
-- **Relevant** ($y_i > 0$, $\lambda_i > 1$): perturbations grow under coarse graining and must be tuned to zero to reach criticality (e.g. reduced temperature $t$ with $y_t > 0$ and magnetic field $h$ with $y_h > 0$).
-- **Irrelevant** ($y_i < 0$, $|\lambda_i| < 1$): perturbations shrink away under coarse graining, explaining why microscopic lattice details do not alter critical exponents!
-- **Marginal** ($y_i = 0$, $\lambda_i = 1$): higher-order nonlinear terms decide stability and produce logarithmic corrections.
+Próximo a um ponto fixo crítico $K^{*} = \mathcal{R}_b(K^{*})$ no espaço de acoplamentos, escreva $K = K^{*} + \delta K$ e linearize: $\delta K' = M_b\,\delta K + O(\|\delta K\|^2)$, onde $M_b = D\mathcal{R}_b(K^{*})$. Como a composição de duas reescalas do RG obedece à lei de semigrupo $M_{b_1 b_2} = M_{b_1} M_{b_2}$, os autovalores de $M_b$ assumem a forma de lei de potência $\lambda_i = b^{y_i}$, definindo os **expoentes de escala do RG** $y_i = \frac{\ln \lambda_i}{\ln b}$ (os campos de escala $u_i$ obedecem $u_i' = b^{y_i} u_i$). Os autovetores classificam-se em três tipos:
+- **Relevantes** ($y_i > 0$, $\lambda_i > 1$): as perturbações crescem sob o coarse graining e devem ser ajustadas a zero para atingir a criticalidade (por exemplo, temperatura reduzida $t$ com $y_t > 0$ e campo magnético $h$ com $y_h > 0$).
+- **Irrelevantes** ($y_i < 0$, $|\lambda_i| < 1$): as perturbações encolhem sob o coarse graining, explicando por que detalhes microscópicos da rede não alteram os expoentes críticos!
+- **Marginais** ($y_i = 0$, $\lambda_i = 1$): termos não lineares de ordem superior decidem a estabilidade e produzem correções logarítmicas.
 
-## Deriving critical exponents from y_t and y_h
+## Deduzindo os expoentes críticos a partir de y_t e y_h
 
-At a standard Ising-like fixed point with two relevant scaling fields — thermal $t$ (exponent $y_t > 0$) and magnetic $h$ (exponent $y_h > 0$) — the singular part of the free energy density obeys the homogeneous scaling relation $f_s(t, h) = b^{-d} f_s(b^{y_t} t,\, b^{y_h} h)$, while the correlation length obeys $\xi(t, 0) = b\,\xi(b^{y_t} t, 0)$. Choosing the scale factor $b = |t|^{-1/y_t}$ immediately locks EVERY critical exponent in terms of $(d, y_t, y_h)$:
+Em um ponto fixo padrão do tipo Ising com dois campos de escala relevantes — térmico $t$ (expoente $y_t > 0$) e magnético $h$ (expoente $y_h > 0$) — a parte singular da densidade de energia livre obedece à relação de escala homogênea $f_s(t, h) = b^{-d} f_s(b^{y_t} t,\, b^{y_h} h)$, enquanto o comprimento de correlação obedece $\xi(t, 0) = b\,\xi(b^{y_t} t, 0)$. Escolhendo o fator de escala $b = |t|^{-1/y_t}$, TODOS os expoentes críticos ficam imediatamente determinados em termos de $(d, y_t, y_h)$:
 $$\nu = \frac{1}{y_t}, \qquad \alpha = 2 - \frac{d}{y_t}, \qquad \beta = \frac{d - y_h}{y_t}, \qquad \gamma = \frac{2y_h - d}{y_t}, \qquad \delta = \frac{y_h}{d - y_h}, \qquad \eta = 2 + d - 2y_h.$$
 
-## Hyperscaling relations and universality classes
+## Relações de hiperscaling e classes de universalidade
 
-Because six critical exponents $(\alpha, \beta, \gamma, \delta, \nu, \eta)$ are all determined by just TWO numbers $(y_t, y_h)$ (plus spatial dimension $d$), they obey four exact **scaling and hyperscaling identities** across every model in the universality class:
+Como seis expoentes críticos $(\alpha, \beta, \gamma, \delta, \nu, \eta)$ são todos determinados por apenas DOIS números $(y_t, y_h)$ (mais a dimensão espacial $d$), eles obedecem a quatro identidades exatas de **escala e hiperscaling** em todos os modelos da classe de universalidade:
 - **Rushbrooke**: $\alpha + 2\beta + \gamma = 2$;
 - **Widom**: $\gamma = \beta(\delta - 1)$;
 - **Fisher**: $\gamma = \nu(2 - \eta)$;
-- **Josephson (hyperscaling)**: $2 - \alpha = d\nu$ (valid below the upper critical dimension $d \le d_u = 4$ for Ising).
+- **Josephson (hiperscaling)**: $2 - \alpha = d\nu$ (válida abaixo da dimensão crítica superior $d \le d_u = 4$ para Ising).
 
-## Definition
+## Definição
 
-Let $K^{*}$ be a fixed point of an RG map $\mathcal{R}_b$ ($b > 1$) in spatial dimension $d$, with linearized Jacobian $M_b = D\mathcal{R}_b(K^{*})$ having eigenvalues $\lambda_i = b^{y_i}$. The exponent $y_i = \frac{\ln|\lambda_i|}{\ln b}$ is the **RG eigenvalue** (scaling dimension of coupling $u_i$); the **operator scaling dimension** of the conjugate local field $\mathcal{O}_i$ is $\Delta_i = d - y_i$. A coupling is **relevant** if $y_i > 0$ ($\Delta_i < d$), **marginal** if $y_i = 0$ ($\Delta_i = d$) and **irrelevant** if $y_i < 0$ ($\Delta_i > d$).
+Seja $K^{*}$ um ponto fixo de um mapa do RG $\mathcal{R}_b$ ($b > 1$) na dimensão espacial $d$, com jacobiano linearizado $M_b = D\mathcal{R}_b(K^{*})$ tendo autovalores $\lambda_i = b^{y_i}$. O expoente $y_i = \frac{\ln|\lambda_i|}{\ln b}$ é o **autovalor do RG** (dimensão de escala do acoplamento $u_i$); a **dimensão de escala do operador** do campo local conjugado $\mathcal{O}_i$ é $\Delta_i = d - y_i$. Um acoplamento é **relevante** se $y_i > 0$ ($\Delta_i < d$), **marginal** se $y_i = 0$ ($\Delta_i = d$) e **irrelevante** se $y_i < 0$ ($\Delta_i > d$).
 
-## Theorem
+## Teorema
 
-**RG Scaling Laws Theorem.** Suppose the singular free-energy density $f_s(t, h)$ and correlation length $\xi(t, 0)$ satisfy the RG homogeneity relations
+**Teorema das Leis de Escala do RG.** Suponha que a densidade singular de energia livre $f_s(t, h)$ e o comprimento de correlação $\xi(t, 0)$ satisfaçam as relações de homogeneidade do RG
 $$f_s(t, h) = b^{-d} f_s(b^{y_t} t,\, b^{y_h} h), \qquad \xi(t, 0) = b\,\xi(b^{y_t} t, 0)$$
-for all $b > 0$ with $y_t > 0$ and $d/2 < y_h < d$, and that $f_s(\pm 1, 0)$, $\partial_h f_s(-1, 0)$, $\partial_h^2 f_s(1, 0)$, $f_s(0, 1)$ and $\xi(1, 0)$ are finite and nonzero. Then the critical exponents ($C \sim |t|^{-\alpha}$, $m \sim (-t)^{\beta}$, $\chi \sim |t|^{-\gamma}$, $m(0, h) \sim |h|^{1/\delta}$, $\xi \sim |t|^{-\nu}$) satisfy:
+para todo $b > 0$ com $y_t > 0$ e $d/2 < y_h < d$, e que $f_s(\pm 1, 0)$, $\partial_h f_s(-1, 0)$, $\partial_h^2 f_s(1, 0)$, $f_s(0, 1)$ e $\xi(1, 0)$ sejam finitos e não nulos. Então os expoentes críticos ($C \sim |t|^{-\alpha}$, $m \sim (-t)^{\beta}$, $\chi \sim |t|^{-\gamma}$, $m(0, h) \sim |h|^{1/\delta}$, $\xi \sim |t|^{-\nu}$) satisfazem:
 $$\nu = \frac{1}{y_t}, \quad \alpha = 2 - \frac{d}{y_t}, \quad \beta = \frac{d - y_h}{y_t}, \quad \gamma = \frac{2y_h - d}{y_t}, \quad \delta = \frac{y_h}{d - y_h},$$
-and automatically obey Rushbrooke ($\alpha + 2\beta + \gamma = 2$), Widom ($\gamma = \beta(\delta - 1)$) and Josephson ($2 - \alpha = d\nu$).
+e obedecem automaticamente a Rushbrooke ($\alpha + 2\beta + \gamma = 2$), Widom ($\gamma = \beta(\delta - 1)$) e Josephson ($2 - \alpha = d\nu$).
 
-## Proof
+## Demonstração
 
-Set $h = 0$ and choose $b = |t|^{-1/y_t}$ so $b^{y_t}|t| = 1$. Substituting into $\xi(t, 0) = b\,\xi(b^{y_t}t, 0)$ gives $\xi(t, 0) = |t|^{-1/y_t}\xi(\operatorname{sgn}(t), 0)$, immediately proving $\nu = 1/y_t$. Substituting the same $b = |t|^{-1/y_t}$ into $f_s(t, 0) = b^{-d} f_s(b^{y_t}t, 0)$ gives $f_s(t, 0) = |t|^{d/y_t} f_s(\operatorname{sgn}(t), 0)$. Differentiating twice with respect to $t$ yields the specific heat $C \sim \partial_t^2 f_s \sim |t|^{d/y_t - 2}$, giving $-\alpha = d/y_t - 2$, i.e. $\alpha = 2 - d/y_t = 2 - d\nu$ (Josephson hyperscaling!).
+Faça $h = 0$ e escolha $b = |t|^{-1/y_t}$ de modo que $b^{y_t}|t| = 1$. Substituindo em $\xi(t, 0) = b\,\xi(b^{y_t}t, 0)$ obtém-se $\xi(t, 0) = |t|^{-1/y_t}\xi(\operatorname{sgn}(t), 0)$, provando imediatamente $\nu = 1/y_t$. Substituindo o mesmo $b = |t|^{-1/y_t}$ em $f_s(t, 0) = b^{-d} f_s(b^{y_t}t, 0)$ obtém-se $f_s(t, 0) = |t|^{d/y_t} f_s(\operatorname{sgn}(t), 0)$. Derivando duas vezes em relação a $t$ obtém-se o calor específico $C \sim \partial_t^2 f_s \sim |t|^{d/y_t - 2}$, o que dá $-\alpha = d/y_t - 2$, isto é, $\alpha = 2 - d/y_t = 2 - d\nu$ (hiperscaling de Josephson!).
 
-Next differentiate $f_s(t, h) = b^{-d} f_s(b^{y_t}t, b^{y_h}h)$ once and twice with respect to $h$, then set $h = 0$:
+Em seguida, derive $f_s(t, h) = b^{-d} f_s(b^{y_t}t, b^{y_h}h)$ uma e duas vezes em relação a $h$, e então faça $h = 0$:
 $$m(t, 0) = -\frac{\partial f_s}{\partial h}(t, 0) = -b^{y_h - d} \partial_2 f_s(b^{y_t} t, 0), \qquad \chi(t, 0) = -\frac{\partial^2 f_s}{\partial h^2}(t, 0) = -b^{2y_h - d} \partial_2^2 f_s(b^{y_t} t, 0).$$
-Choosing $b = |t|^{-1/y_t}$ gives $m \sim (-t)^{(d - y_h)/y_t}$ (so $\beta = (d - y_h)/y_t$) and $\chi \sim |t|^{-(2y_h - d)/y_t}$ (so $\gamma = (2y_h - d)/y_t$). At criticality $t = 0$, choose $b = |h|^{-1/y_h}$ in $m(0, h) = -b^{y_h - d}\partial_2 f_s(0, b^{y_h}h)$ to obtain $m(0, h) \sim |h|^{(d - y_h)/y_h}$, proving $1/\delta = (d - y_h)/y_h$, i.e. $\delta = y_h/(d - y_h)$.
+Escolhendo $b = |t|^{-1/y_t}$ obtém-se $m \sim (-t)^{(d - y_h)/y_t}$ (logo $\beta = (d - y_h)/y_t$) e $\chi \sim |t|^{-(2y_h - d)/y_t}$ (logo $\gamma = (2y_h - d)/y_t$). Na criticalidade $t = 0$, escolha $b = |h|^{-1/y_h}$ em $m(0, h) = -b^{y_h - d}\partial_2 f_s(0, b^{y_h}h)$ para obter $m(0, h) \sim |h|^{(d - y_h)/y_h}$, provando $1/\delta = (d - y_h)/y_h$, isto é, $\delta = y_h/(d - y_h)$.
 
-Finally, verify Rushbrooke and Widom directly by algebra:
+Por fim, verifique Rushbrooke e Widom diretamente por álgebra:
 $$\alpha + 2\beta + \gamma = \left(2 - \frac{d}{y_t}\right) + \frac{2d - 2y_h}{y_t} + \frac{2y_h - d}{y_t} = 2,$$
 $$\beta(\delta - 1) = \frac{d - y_h}{y_t}\left(\frac{y_h}{d - y_h} - 1\right) = \frac{2y_h - d}{y_t} = \gamma.$$
 
-## Worked example
+## Exemplo resolvido
 
-Consider the exact 2D Ising universality class ($d = 2$), whose exact Onsager/CFT RG eigenvalues are $y_t = 1$ and $y_h = 15/8 = 1.875$. Compute all six critical exponents:
+Considere a classe de universalidade exata do Ising 2D ($d = 2$), cujos autovalores exatos do RG de Onsager/CFT são $y_t = 1$ e $y_h = 15/8 = 1{,}875$. Calcule todos os seis expoentes críticos:
 - $\nu = 1/y_t = 1$;
-- $\alpha = 2 - 2/1 = 0$ (logarithmic specific heat divergence);
-- $\beta = (2 - 15/8)/1 = 1/8 = 0.125$;
-- $\gamma = (30/8 - 2)/1 = 14/8 = 7/4 = 1.75$;
+- $\alpha = 2 - 2/1 = 0$ (divergência logarítmica do calor específico);
+- $\beta = (2 - 15/8)/1 = 1/8 = 0{,}125$;
+- $\gamma = (30/8 - 2)/1 = 14/8 = 7/4 = 1{,}75$;
 - $\delta = (15/8)/(1/8) = 15$;
-- $\eta = 2 + 2 - 30/8 = 2/8 = 1/4 = 0.25$.
-Check every scaling identity: Rushbrooke $0 + 2(0.125) + 1.75 = 2$, Widom $0.125(15 - 1) = 1.75 = \gamma$, Fisher $1(2 - 0.25) = 1.75 = \gamma$ and Josephson $2 - 0 = 2(1)$.
+- $\eta = 2 + 2 - 30/8 = 2/8 = 1/4 = 0{,}25$.
+Verifique cada identidade de escala: Rushbrooke $0 + 2(0{,}125) + 1{,}75 = 2$, Widom $0{,}125(15 - 1) = 1{,}75 = \gamma$, Fisher $1(2 - 0{,}25) = 1{,}75 = \gamma$ e Josephson $2 - 0 = 2(1)$.
 
-## Counterexample
+## Contraexemplo
 
-The **Josephson hyperscaling law** $2 - \alpha = d\nu$ **breaks above the upper critical dimension** $d > d_u = 4$ for the $\phi^4$ Ising universality class! For $d = 5$, mean-field (Gaussian fixed point) exponents become exact: $\alpha = 0$, $\beta = 1/2$, $\gamma = 1$, $\delta = 3$, $\nu = 1/2$ and $\eta = 0$. Checking Josephson gives $2 - \alpha = 2 \neq 5(1/2) = 2.5 = d\nu$! Why did the theorem's hypothesis fail? Because the quartic coupling $u$ is a **dangerously irrelevant variable** ($y_u = 4 - d < 0$): even though $u \to 0$ under RG, $f_s(t, h, u) \sim u^{-1}$ is singular at $u = 0$, violating the assumption that $f_s(\pm 1, 0, u)$ remains finite and nonzero at the Gaussian fixed point $u^* = 0$!
+A **lei de hiperscaling de Josephson** $2 - \alpha = d\nu$ **falha acima da dimensão crítica superior** $d > d_u = 4$ para a classe de universalidade do Ising $\phi^4$! Para $d = 5$, os expoentes de campo médio (ponto fixo gaussiano) tornam-se exatos: $\alpha = 0$, $\beta = 1/2$, $\gamma = 1$, $\delta = 3$, $\nu = 1/2$ e $\eta = 0$. Verificando Josephson obtém-se $2 - \alpha = 2 \neq 5(1/2) = 2{,}5 = d\nu$! Por que a hipótese do teorema falhou? Porque o acoplamento quártico $u$ é uma **variável perigosamente irrelevante** ($y_u = 4 - d < 0$): embora $u \to 0$ sob o RG, $f_s(t, h, u) \sim u^{-1}$ é singular em $u = 0$, violando a hipótese de que $f_s(\pm 1, 0, u)$ permanece finita e não nula no ponto fixo gaussiano $u^* = 0$!
 
-### Common mistake
+### Erro comum
 
-Students often plug $d > 4$ mean-field exponents into $2 - \alpha = d\nu$ and conclude that the RG framework fails above four dimensions, or confuse the coupling scaling exponent $y_i$ with the operator dimension $\Delta_i = d - y_i$. Always check whether $y_i > 0$ (equivalent to $\Delta_i < d$) for relevance; remember that Rushbrooke, Widom and Fisher still hold for ALL $d > 4$ ($0 + 2(1/2) + 1 = 2$) even when dangerously irrelevant variables violate hyperscaling.
+Os estudantes frequentemente substituem os expoentes de campo médio para $d > 4$ em $2 - \alpha = d\nu$ e concluem que o formalismo do RG falha acima de quatro dimensões, ou confundem o expoente de escala do acoplamento $y_i$ com a dimensão do operador $\Delta_i = d - y_i$. Verifique sempre se $y_i > 0$ (equivalente a $\Delta_i < d$) para a relevância; lembre-se de que Rushbrooke, Widom e Fisher ainda valem para TODO $d > 4$ ($0 + 2(1/2) + 1 = 2$) mesmo quando variáveis perigosamente irrelevantes violam o hiperscaling.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Real-space renormalization group and coarse graining. It connects critical phenomena in statistical mechanics directly to conformal field theory and asymptotic freedom in quantum field theory.
+Esta aula baseia-se no grupo de renormalização no espaço real e no coarse graining. Ela conecta fenômenos críticos em mecânica estatística diretamente à teoria de campos conformes e à liberdade assintótica em teoria quântica de campos.

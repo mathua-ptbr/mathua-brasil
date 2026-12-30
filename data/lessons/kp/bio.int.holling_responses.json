@@ -1,29 +1,29 @@
 [
   {
-    "label": "Holling Type I linear response",
-    "section": "Holling Type I linear response",
+    "label": "Resposta linear de Holling do tipo I",
+    "section": "Resposta linear de Holling do Tipo I",
     "subgoals": [
-      "Evaluate Type I consumption aR from attack rate and prey density",
-      "Sketch the straight-line response through the origin",
-      "State when a linear response is a reasonable local approximation"
+      "Calcular o consumo do tipo I aR a partir da taxa de ataque e da densidade de presas",
+      "Esboçar a resposta em linha reta passando pela origem",
+      "Indicar quando uma resposta linear é uma aproximação local razoável"
     ]
   },
   {
-    "label": "Holling Type II saturating response",
-    "section": "Holling Type II saturating response",
+    "label": "Resposta saturante de Holling do tipo II",
+    "section": "Resposta saturante de Holling do Tipo II",
     "subgoals": [
-      "Derive Type II feeding rate from search and handling times",
-      "Compute the asymptotic ceiling 1/h and half-saturation density 1/(ah)",
-      "Explain why saturation weakens predation at high prey density"
+      "Deduzir a taxa de alimentação do tipo II a partir dos tempos de busca e de manuseio",
+      "Calcular o teto assintótico 1/h e a densidade de meia saturação 1/(ah)",
+      "Explicar por que a saturação enfraquece a predação em alta densidade de presas"
     ]
   },
   {
-    "label": "Holling Type III sigmoidal response",
-    "section": "Holling Type III sigmoidal response",
+    "label": "Resposta sigmoide de Holling do tipo III",
+    "section": "Resposta sigmoide de Holling do Tipo III",
     "subgoals": [
-      "Evaluate Type III feeding rate aR^2/(1+ahR^2)",
-      "Find the half-saturation density 1/sqrt(ah)",
-      "Explain why a sigmoidal response can stabilize low prey densities"
+      "Calcular a taxa de alimentação do tipo III aR^2/(1+ahR^2)",
+      "Encontrar a densidade de meia saturação 1/sqrt(ah)",
+      "Explicar por que uma resposta sigmoide pode estabilizar baixas densidades de presas"
     ]
   }
 ]

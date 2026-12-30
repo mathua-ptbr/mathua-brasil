@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: finite products",
-    "section": "Worked: finite products",
+    "label": "Resolvido: produtos finitos",
+    "section": "Resolvido: produtos finitos",
     "subgoals": [
-      "Pick opens in each factor",
-      "Form the rectangle product",
-      "Project back to open factors"
+      "Escolher abertos em cada fator",
+      "Formar o produto retangular",
+      "Projetar de volta aos fatores abertos"
     ]
   },
   {
-    "label": "Worked: infinite products vs the box",
-    "section": "Worked: infinite products vs the box",
+    "label": "Resolvido: produtos infinitos versus a caixa",
+    "section": "Resolvido: produtos infinitos vs a caixa",
     "subgoals": [
-      "Constrain finitely many coordinates",
-      "Build a box open around zero",
-      "Show no product open fits inside"
+      "Restringir finitas coordenadas",
+      "Construir uma caixa aberta em torno de zero",
+      "Mostrar que nenhum aberto do produto cabe dentro"
     ]
   },
   {
-    "label": "Worked: projections are continuous",
-    "section": "Worked: projections are continuous",
+    "label": "Resolvido: as projeções são contínuas",
+    "section": "Resolvido: as projeções são contínuas",
     "subgoals": [
-      "Take an open set in one factor",
-      "Pull it back to a single-constraint product",
-      "Read off continuity of the projection"
+      "Tomar um conjunto aberto em um fator",
+      "Puxá-lo de volta a um produto com uma única restrição",
+      "Concluir a continuidade da projeção"
     ]
   }
 ]

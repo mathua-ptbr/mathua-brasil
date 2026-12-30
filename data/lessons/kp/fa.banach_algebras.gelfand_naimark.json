@@ -1,29 +1,29 @@
 [
   {
-    "label": "Commutative Gelfand-Naimark theorem",
-    "section": "Commutative Gelfand-Naimark theorem",
+    "label": "Teorema de Gelfand-Naimark comutativo",
+    "section": "Teorema de Gelfand-Naimark comutativo",
     "subgoals": [
-      "State the commutative Gelfand-Naimark theorem with all hypotheses",
-      "Show that the Gelfand transform preserves the involution",
-      "Identify the character space of C(X) as X"
+      "Enunciar o teorema de Gelfand-Naimark comutativo com todas as hipóteses",
+      "Mostrar que a transformada de Gelfand preserva a involução",
+      "Identificar o espaço de caracteres de C(X) como X"
     ]
   },
   {
-    "label": "Norm from character values and spectral radius",
-    "section": "Norm from character values and spectral radius",
+    "label": "Norma a partir dos valores dos caracteres e raio espectral",
+    "section": "Norma a partir dos valores dos caracteres e raio espectral",
     "subgoals": [
-      "Prove the norm formula from character values in a commutative C-star algebra",
-      "Check the norm of a coordinate element in C^n",
-      "Distinguish this isometry from the contractive general Banach-algebra Gelfand transform"
+      "Provar a fórmula da norma a partir dos valores dos caracteres em uma C-álgebra estrela comutativa",
+      "Verificar a norma de um elemento de coordenada em C^n",
+      "Distinguir essa isometria da transformada de Gelfand contrativa geral de álgebra de Banach"
     ]
   },
   {
-    "label": "Maximal ideals and finite-dimensional quotients",
-    "section": "Maximal ideals and finite-dimensional quotients",
+    "label": "Ideais maximais e quocientes de dimensão finita",
+    "section": "Ideais maximais e quocientes de dimensão finita",
     "subgoals": [
-      "Compute codimension and dimension of evaluation maximal ideals in C^n",
-      "Describe the noncommutative faithful Hilbert-space representation statement",
-      "Explain why M_2(C) is not isomorphic to any C(X)"
+      "Calcular a codimensão e a dimensão dos ideais maximais de avaliação em C^n",
+      "Descrever o enunciado da representação fiel em espaço de Hilbert no caso não comutativo",
+      "Explicar por que M_2(C) não é isomorfa a nenhum C(X)"
     ]
   }
 ]

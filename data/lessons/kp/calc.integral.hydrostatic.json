@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pressure grows with depth",
-    "section": "Pressure grows with depth",
+    "label": "A pressão cresce com a profundidade",
+    "section": "A pressão cresce com a profundidade",
     "subgoals": [
-      "Write pressure rho g y",
-      "Form the strip force rho g y w dy",
-      "Integrate over the depth"
+      "Escrever a pressão rho g y",
+      "Formar a força da faixa rho g y w dy",
+      "Integrar ao longo da profundidade"
     ]
   },
   {
-    "label": "Worked: a rectangular plate",
-    "section": "Worked: a rectangular plate",
+    "label": "Resolvido: uma placa retangular",
+    "section": "Exemplo resolvido: uma placa retangular",
     "subgoals": [
-      "Integrate y from 0 to 3",
-      "Multiply by width 2 and rho g 10",
-      "Shift the depth interval for 80"
+      "Integrar y de 0 a 3",
+      "Multiplicar pela largura 2 e por rho g 10",
+      "Deslocar o intervalo de profundidade para 80"
     ]
   },
   {
-    "label": "Why the integral appears",
-    "section": "Why the integral appears",
+    "label": "Por que a integral aparece",
+    "section": "Por que a integral aparece",
     "subgoals": [
-      "Reject a single average pressure",
-      "Weight each strip by depth",
-      "Vary the width for other shapes"
+      "Rejeitar uma única pressão média",
+      "Ponderar cada faixa pela profundidade",
+      "Variar a largura para outras formas"
     ]
   }
 ]

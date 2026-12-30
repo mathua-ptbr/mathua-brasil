@@ -1,18 +1,18 @@
-# Continuity of composite functions
+# Continuidade de funções compostas
 
-A composition of continuous functions is continuous wherever the inner function lands in the domain of the outer function.
+Uma composição de funções contínuas é contínua onde quer que a função interna caia no domínio da função externa.
 
-## Composition of continuous functions
+## Composição de funções contínuas
 
-If g is continuous at a and f is continuous at g of a, then f of g is continuous at a. The limit of the composition is the composition of the limits. The inner value must lie in the outer domain.
+Se g é contínua em a e f é contínua em g de a, então f de g é contínua em a. O limite da composição é a composição dos limites. O valor interno deve estar no domínio da função externa.
 
-## The limit
+## O limite
 
-Compute the inner limit first. If the inner limit is in the domain of the outer function, substitute it. A discontinuity in the outer function can break the conclusion.
+Calcule primeiro o limite interno. Se o limite interno estiver no domínio da função externa, substitua-o. Uma descontinuidade na função externa pode invalidar a conclusão.
 
-## Domain conditions
+## Condições de domínio
 
-The composition is undefined when the inner value is outside the outer domain. Continuity cannot repair an undefined value. State the domain before applying the theorem.
+A composição é indefinida quando o valor interno está fora do domínio da função externa. A continuidade não pode reparar um valor indefinido. Enuncie o domínio antes de aplicar o teorema.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

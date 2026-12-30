@@ -1,19 +1,19 @@
-# Noether's theorem
+# Teorema de Noether
 
-Noether's theorem pairs every continuous symmetry of a Lagrangian with a conserved quantity. A translation gives momentum, a rotation gives angular momentum and a time shift gives energy.
+O teorema de Noether associa cada simetria contínua de uma lagrangiana a uma quantidade conservada. Uma translação dá o momento, uma rotação dá o momento angular e um deslocamento temporal dá a energia.
 
-## A one-parameter symmetry
+## Uma simetria de um parâmetro
 
-A symmetry is a one-parameter family of transformations of the dependent and independent variables that leaves the action unchanged. The Lagrangian may change by a total derivative, which does not affect the equations of motion.
+Uma simetria é uma família de transformações de um parâmetro das variáveis dependentes e independentes que deixa a ação inalterada. A lagrangiana pode variar por uma derivada total, o que não afeta as equações de movimento.
 
-## The conserved current
+## A corrente conservada
 
-The variation of the Lagrangian under the symmetry is integrated by parts. The Euler-Lagrange equation removes the bulk term, and the surviving boundary expression is constant along every solution.
+A variação da lagrangiana sob a simetria é integrada por partes. A equação de Euler-Lagrange elimina o termo de volume, e a expressão de fronteira que resta é constante ao longo de cada solução.
 
-## Examples
+## Exemplos
 
-Invariance under a spatial translation gives conservation of momentum. Invariance under a time translation gives conservation of energy, and invariance under a rotation gives conservation of angular momentum.
+A invariância sob uma translação espacial dá a conservação do momento. A invariância sob um deslocamento temporal dá a conservação da energia, e a invariância sob uma rotação dá a conservação do momento angular.
 
-To check your understanding, write the transformation, vary the Lagrangian and match a translation to momentum.
+Para verificar sua compreensão, escreva a transformação, varie a lagrangiana e associe uma translação ao momento.
 
-Noether's theorem is the reason conservation laws exist at all, and it converts a symmetry check into a conserved quantity without solving the equation.
+O teorema de Noether é a razão pela qual as leis de conservação existem, e ele converte uma verificação de simetria em uma quantidade conservada sem resolver a equação.

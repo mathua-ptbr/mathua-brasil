@@ -1,21 +1,21 @@
-# Continued fraction factorisation
+# Fatoração por frações continuadas
 
-The continued fraction of the square root of n produces convergents whose squares are small modulo n. Smooth convergents combine into a factor.
+A fração continuada da raiz quadrada de n produz convergentes cujos quadrados são pequenos módulo n. Convergentes suaves se combinam em um fator.
 
-## The expansion
+## A expansão
 
-The continued fraction of the square root of n is periodic. Its convergents give rational approximations whose error is small.
+A fração continuada da raiz quadrada de n é periódica. Seus convergentes fornecem aproximações racionais cujo erro é pequeno.
 
-## The congruence
+## A congruência
 
-Each convergent p over q satisfies p squared minus n q squared equals a small integer. That integer is a candidate smooth value.
+Cada convergente p sobre q satisfaz p ao quadrado menos n q ao quadrado igual a um número inteiro pequeno. Esse número inteiro é um valor suave candidato.
 
-## Combining relations
+## Combinando relações
 
-Smooth values are collected until their exponent vectors have a dependency modulo two. The dependency yields a congruence of squares and a factor.
+Os valores suaves são coletados até que seus vetores de expoentes tenham uma dependência módulo dois. A dependência produz uma congruência de quadrados e um fator.
 
-To check your understanding, expand the root, square the numerator and collect smooth values.
+Para verificar sua compreensão, expanda a raiz, eleve o numerador ao quadrado e colete os valores suaves.
 
-Continued fraction factorisation is the quadratic sieve's ancestor, and the periodicity of the expansion supplies the relations.
+A fatoração por frações continuadas é a ancestral do crivo quadrático, e a periodicidade da expansão fornece as relações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

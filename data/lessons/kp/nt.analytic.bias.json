@@ -1,29 +1,29 @@
 [
   {
-    "label": "The observation",
-    "section": "The observation",
+    "label": "A observação",
+    "section": "A observação",
     "subgoals": [
-      "Compare two classes",
-      "Count primes to a bound",
-      "Note the small margin"
+      "Comparar duas classes",
+      "Contar primos até um limite",
+      "Observar a pequena margem"
     ]
   },
   {
-    "label": "The logarithmic density",
-    "section": "The logarithmic density",
+    "label": "A densidade logarítmica",
+    "section": "A densidade logarítmica",
     "subgoals": [
-      "Distinguish density from limit",
-      "State the measure",
-      "Explain the reversal"
+      "Distinguir densidade de limite",
+      "Enunciar a medida",
+      "Explicar a inversão"
     ]
   },
   {
-    "label": "Counting a range",
-    "section": "Counting a range",
+    "label": "Contando um intervalo",
+    "section": "Contando um intervalo",
     "subgoals": [
-      "Sieve a finite range",
-      "Split by residue",
-      "Compare the counts"
+      "Crivar um intervalo finito",
+      "Separar por resíduo",
+      "Comparar as contagens"
     ]
   }
 ]

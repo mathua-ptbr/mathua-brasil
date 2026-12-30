@@ -1,29 +1,29 @@
 [
   {
-    "label": "Good-conductor skin depth from frequency and conductivity",
-    "section": "Good-conductor skin depth from frequency and conductivity",
+    "label": "Profundidade pelicular de um bom condutor a partir da frequência e da condutividade",
+    "section": "Profundidade pelicular de bom condutor a partir da frequência e da condutividade",
     "subgoals": [
-      "Compute skin depth delta = sqrt(2/(omega mu sigma)) = 1/sqrt(pi f mu sigma)",
-      "Predict inverse-square-root scaling of skin depth with frequency and conductivity",
-      "Check SI unit cancellation verifying meters for skin depth"
+      "Calcular a profundidade pelicular delta = sqrt(2/(omega mu sigma)) = 1/sqrt(pi f mu sigma)",
+      "Prever a variação da profundidade pelicular com a raiz quadrada inversa da frequência e da condutividade",
+      "Verificar o cancelamento de unidades no SI confirmando metros para a profundidade pelicular"
     ]
   },
   {
-    "label": "Exponential field and power attenuation into a conductor",
-    "section": "Exponential field and power attenuation into a conductor",
+    "label": "Atenuação exponencial do campo e da potência ao penetrar em um condutor",
+    "section": "Atenuação exponencial do campo e da potência no interior de um condutor",
     "subgoals": [
-      "Evaluate field decay E(z) = E_0 exp(-z/delta) inside a flat conductor",
-      "Evaluate intensity attenuation I(z) = I_0 exp(-2z/delta) across metallic shields",
-      "Solve for minimum shield thickness required to achieve a target attenuation factor"
+      "Calcular o decaimento do campo E(z) = E_0 exp(-z/delta) no interior de um condutor plano",
+      "Calcular a atenuação da intensidade I(z) = I_0 exp(-2z/delta) em blindagens metálicas",
+      "Determinar a espessura mínima de blindagem necessária para atingir um fator de atenuação desejado"
     ]
   },
   {
-    "label": "Conductor crossover frequency and phase velocity",
-    "section": "Conductor crossover frequency and phase velocity",
+    "label": "Frequência de transição e velocidade de fase em um condutor",
+    "section": "Frequência de transição do condutor e velocidade de fase",
     "subgoals": [
-      "Calculate the crossover frequency f_c = sigma / (2 pi epsilon) separating dielectric and metallic regimes",
-      "Compute slowed phase velocity v_p = omega delta and wavelength 2 pi delta inside a metal",
-      "Explain the 45-degree phase lag of B behind E inside a good ohmic conductor"
+      "Calcular a frequência de transição f_c = sigma / (2 pi epsilon) que separa os regimes dielétrico e metálico",
+      "Calcular a velocidade de fase reduzida v_p = omega delta e o comprimento de onda 2 pi delta no interior de um metal",
+      "Explicar a defasagem de 45 graus de B em relação a E no interior de um bom condutor ôhmico"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solve a small instance",
-    "section": "Solving a small instance",
+    "label": "Resolver uma instância pequena",
+    "section": "Resolvendo uma instância pequena",
     "subgoals": [
-      "enumerate fitting subsets",
-      "compare total values",
-      "respect the capacity"
+      "enumerar os subconjuntos que cabem",
+      "comparar os valores totais",
+      "respeitar a capacidade"
     ]
   },
   {
-    "label": "Read a DP table",
-    "section": "Reading a DP table",
+    "label": "Ler uma tabela de programação dinâmica",
+    "section": "Lendo uma tabela de programação dinâmica",
     "subgoals": [
-      "identify rows and capacity columns",
-      "apply skip-or-take recurrence",
-      "read the final entry"
+      "identificar as linhas e as colunas de capacidade",
+      "aplicar a recorrência de pular ou pegar",
+      "ler a entrada final"
     ]
   },
   {
-    "label": "Test the fractional bound",
-    "section": "Testing a fractional bound",
+    "label": "Testar o limitante fracionário",
+    "section": "Testando um limitante fracionário",
     "subgoals": [
-      "sort by value per weight",
-      "fill greedily with one fraction",
-      "compare with the integer optimum"
+      "ordenar por valor por peso",
+      "preencher de forma gulosa com uma fração",
+      "comparar com o ótimo inteiro"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite rectangular sum",
-    "section": "Finite rectangular sum",
+    "label": "Soma retangular finita",
+    "section": "Soma retangular finita",
     "subgoals": [
-      "Write the governing relation for double series",
-      "Substitute the given values in the finite rectangular sum step",
-      "Simplify and state the finite rectangular sum result"
+      "Escrever a relação que rege as séries duplas",
+      "Substituir os valores dados na etapa de soma retangular finita",
+      "Simplificar e indicar o resultado da soma retangular finita"
     ]
   },
   {
-    "label": "Convergence by rows",
-    "section": "Convergence by rows",
+    "label": "Convergência por linhas",
+    "section": "Convergência por linhas",
     "subgoals": [
-      "Write the governing relation for double series",
-      "Substitute the given values in the convergence by rows step",
-      "Simplify and state the convergence by rows result"
+      "Escrever a relação que rege as séries duplas",
+      "Substituir os valores dados na etapa de convergência por linhas",
+      "Simplificar e indicar o resultado da convergência por linhas"
     ]
   },
   {
-    "label": "Absolute convergence",
-    "section": "Absolute convergence",
+    "label": "Convergência absoluta",
+    "section": "Convergência absoluta",
     "subgoals": [
-      "Write the governing relation for double series",
-      "Substitute the given values in the absolute convergence step",
-      "Simplify and state the absolute convergence result"
+      "Escrever a relação que rege as séries duplas",
+      "Substituir os valores dados na etapa de convergência absoluta",
+      "Simplificar e indicar o resultado da convergência absoluta"
     ]
   }
 ]

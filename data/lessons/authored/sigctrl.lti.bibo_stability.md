@@ -1,39 +1,39 @@
-# BIBO stability and absolute summability
+# Estabilidade BIBO e somabilidade absoluta
 
-Bounded-input bounded-output stability asks whether every bounded input yields a bounded output. For LTI systems the answer is completely characterized by integrability or summability of the impulse response. The resulting finite gain bound is the $L^1$ or absolute-sum norm of the impulse response.
+A estabilidade entrada limitada-saída limitada pergunta se toda entrada limitada produz uma saída limitada. Para sistemas LIT, a resposta é completamente caracterizada pela integrabilidade ou somabilidade da resposta ao impulso. O limite de ganho finito resultante é a norma $L^1$ ou de soma absoluta da resposta ao impulso.
 
-## Definition
+## Definição
 
-An LTI system is BIBO stable when there exists $M<\infty$ such that $|x(t)|\le M$ for all $t$ implies $|y(t)|\le M_y<\infty$ for all $t$. For a continuous-time LTI system with impulse response $h$, BIBO stability is equivalent to $\int_{-\infty}^{\infty}|h(t)|\,dt<\infty$. For a discrete-time LTI system it is equivalent to $\sum_{n=-\infty}^{\infty}|h[n]|<\infty$. The output bound is $|y(t)|\le M\int|h|$ or $|y[n]|\le M\sum|h|$, and the integral or sum is called the BIBO gain bound.
+Um sistema LIT é BIBO estável quando existe $M<\infty$ tal que $|x(t)|\le M$ para todo $t$ implica $|y(t)|\le M_y<\infty$ para todo $t$. Para um sistema LIT de tempo contínuo com resposta ao impulso $h$, a estabilidade BIBO é equivalente a $\int_{-\infty}^{\infty}|h(t)|\,dt<\infty$. Para um sistema LIT de tempo discreto, é equivalente a $\sum_{n=-\infty}^{\infty}|h[n]|<\infty$. O limite da saída é $|y(t)|\le M\int|h|$ ou $|y[n]|\le M\sum|h|$, e a integral ou soma é chamada de limite de ganho BIBO.
 
-## Absolute integrability for continuous systems
+## Integrabilidade absoluta para sistemas contínuos
 
-For a causal exponential $h(t)=Ae^{-at}u(t)$ with $a>0$, the absolute integral is $\int_0^{\infty}Ae^{-at}\,dt=A/a$. This finite value bounds the amplitude of the response to any bounded input. If $a=0$ the integral diverges and the causal system accumulates a constant input into an unbounded ramp.
+Para uma exponencial causal $h(t)=Ae^{-at}u(t)$ com $a>0$, a integral absoluta é $\int_0^{\infty}Ae^{-at}\,dt=A/a$. Esse valor finito limita a amplitude da resposta a qualquer entrada limitada. Se $a=0$, a integral diverge e o sistema causal acumula uma entrada constante em uma rampa ilimitada.
 
-## Absolute summability for geometric responses
+## Somabilidade absoluta para respostas geométricas
 
-For $h[n]=Ar^nu[n]$ with $0<r<1$, the absolute sum is $A/(1-r)$. For a two-sided geometric sequence $h[n]=Ar^{|n|}$, the absolute sum includes both tails and equals $A(1+r)/(1-r)$. These formulas agree with the continuous-time $L^1$ test applied to a sampled exponential only when the discrete ratio lies strictly between zero and one.
+Para $h[n]=Ar^nu[n]$ com $0<r<1$, a soma absoluta é $A/(1-r)$. Para uma sequência geométrica bilateral $h[n]=Ar^{|n|}$, a soma absoluta inclui ambas as caudas e é igual a $A(1+r)/(1-r)$. Essas fórmulas concordam com o teste $L^1$ de tempo contínuo aplicado a uma exponencial amostrada somente quando a razão discreta está estritamente entre zero e um.
 
-## Relating poles to bounded-input gain
+## Relacionando polos ao ganho de entrada limitada
 
-For a causal rational continuous-time system, BIBO stability requires every pole to lie strictly in the left half-plane; for a causal rational discrete system, every pole must lie strictly inside the unit circle. A pole on the imaginary axis or unit circle produces a nondecaying impulse-response component whose absolute integral or sum diverges. The pole condition is equivalent to the absolute integrability or summability test for causal systems.
+Para um sistema racional causal de tempo contínuo, a estabilidade BIBO exige que todo polo esteja estritamente no semiplano esquerdo; para um sistema racional causal discreto, todo polo deve estar estritamente dentro do círculo unitário. Um polo no eixo imaginário ou no círculo unitário produz uma componente da resposta ao impulso que não decai e cuja integral ou soma absoluta diverge. A condição de polo é equivalente ao teste de integrabilidade ou somabilidade absoluta para sistemas causais.
 
-## Derivation
+## Dedução
 
-For a bounded input $|x(t)|\le M$, the convolution inequality gives $|y(t)|\le M\int|h(\tau)|\,d\tau$, so absolute integrability is sufficient. For necessity, choose the bounded input $x(t)=\operatorname{sgn}(h(-t))$ on a large interval beyond the desired output time; then $y(0)$ accumulates $\int|h|$, which becomes unbounded if the integral diverges. The discrete argument is identical with a sum. For a causal geometric sequence, summing $A\sum r^n$ gives $A/(1-r)$ when $r<1$.
+Para uma entrada limitada $|x(t)|\le M$, a desigualdade de convolução fornece $|y(t)|\le M\int|h(\tau)|\,d\tau$, logo a integrabilidade absoluta é suficiente. Para a necessidade, escolha a entrada limitada $x(t)=\operatorname{sgn}(h(-t))$ em um intervalo grande além do instante de saída desejado; então $y(0)$ acumula $\int|h|$, que se torna ilimitado se a integral divergir. O argumento discreto é idêntico com uma soma. Para uma sequência geométrica causal, somar $A\sum r^n$ fornece $A/(1-r)$ quando $r<1$.
 
-## Worked example
+## Exemplo resolvido
 
-For $h(t)=6e^{-3t}u(t)$, the $L^1$ norm is $6/3=2.00$, so a unit-amplitude sinusoidal input can produce at most magnitude two in the worst phase. For $h[n]=8(0.75)^nu[n]$, the absolute sum is $8/(1-0.75)=32$. For $h[n]=4(0.8)^{|n|}$, the absolute sum is $4(1+0.8)/(1-0.8)=4(1.8)/0.2=36$. All three systems are BIBO stable.
+Para $h(t)=6e^{-3t}u(t)$, a norma $L^1$ é $6/3=2,00$, logo uma entrada senoidal de amplitude unitária pode produzir no máximo magnitude dois na pior fase. Para $h[n]=8(0,75)^nu[n]$, a soma absoluta é $8/(1-0,75)=32$. Para $h[n]=4(0,8)^{|n|}$, a soma absoluta é $4(1+0,8)/(1-0,8)=4(1,8)/0,2=36$. Os três sistemas são BIBO estáveis.
 
-## Counterexample
+## Contraexemplo
 
-The causal impulse response $h(t)=u(t-1)$ is bounded pointwise because it equals one after $t=1$. Nevertheless its absolute integral is infinite, and a unit step input produces the unbounded ramp $y(t)=\max(0,t-1)$. Boundedness of $h$ alone does not imply BIBO stability; absolute integrability is the correct criterion.
+A resposta ao impulso causal $h(t)=u(t-1)$ é limitada pontualmente porque é igual a um após $t=1$. Ainda assim, sua integral absoluta é infinita, e uma entrada degrau unitário produz a rampa ilimitada $y(t)=\max(0,t-1)$. A limitação de $h$ por si só não implica estabilidade BIBO; a integrabilidade absoluta é o critério correto.
 
-### Common mistake
+### Erro comum
 
-A common error is to test only whether the impulse response stays finite as $t\to\infty$ or to check only one side of a two-sided sequence. Another mistake is to declare a discrete system stable at $|r|=1$; at $r=1$ the impulse response is constant and the absolute sum diverges. Always evaluate the sign-stripped integral or sum over the full support.
+Um erro comum é testar apenas se a resposta ao impulso permanece finita quando $t\to\infty$ ou verificar apenas um lado de uma sequência bilateral. Outro erro é declarar um sistema discreto estável em $|r|=1$; em $r=1$ a resposta ao impulso é constante e a soma absoluta diverge. Avalie sempre a integral ou soma sem os sinais ao longo de todo o suporte.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Causality and impulse-response support and Positive-term series convergence. It prepares Bilateral Laplace transform and regions of convergence and Z-transform and discrete regions of convergence.
+Esta aula se baseia em Causalidade e suporte da resposta ao impulso e Convergência de séries de termos positivos. Ela prepara para Transformada de Laplace bilateral e regiões de convergência e Transformada Z e regiões de convergência discretas.

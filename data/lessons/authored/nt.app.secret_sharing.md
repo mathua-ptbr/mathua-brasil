@@ -1,21 +1,21 @@
-# Shamir secret sharing
+# Compartilhamento de segredo de Shamir
 
-Secret sharing splits a secret into shares so that any threshold of them reconstructs it. Shamir's scheme uses polynomial interpolation modulo a prime.
+O compartilhamento de segredo divide um segredo em partes, de modo que qualquer limiar delas o reconstrua. O esquema de Shamir usa interpolação polinomial módulo um primo.
 
-## The polynomial
+## O polinômio
 
-A random polynomial of degree one less than the threshold hides the secret in its constant term. Fewer than threshold shares leave every constant term possible.
+Um polinômio aleatório de grau uma unidade menor que o limiar esconde o segredo em seu termo constante. Menos partes que o limiar deixam todo termo constante possível.
 
-## Interpolation
+## Interpolação
 
-Any threshold shares determine the polynomial uniquely. Lagrange interpolation evaluates it at zero without recovering the other coefficients.
+Quaisquer partes em número igual ao limiar determinam o polinômio de forma única. A interpolação de Lagrange o calcula em zero sem recuperar os demais coeficientes.
 
-## The prime
+## O primo
 
-All arithmetic happens modulo a prime larger than the secret and the share indices. Inverses exist because every nonzero residue is a unit.
+Toda a aritmética ocorre módulo um primo maior que o segredo e que os índices das partes. Os inversos existem porque todo resíduo não nulo é uma unidade.
 
-To check your understanding, choose the degree, take threshold shares and pick a large prime.
+Para verificar sua compreensão, escolha o grau, tome partes em número igual ao limiar e escolha um primo grande.
 
-Shamir sharing is interpolation in disguise, and the threshold is exactly the number of points that pins down a polynomial.
+O compartilhamento de Shamir é interpolação disfarçada, e o limiar é exatamente o número de pontos que determina um polinômio.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Winding and Degree",
-    "section": "Winding and Degree",
+    "label": "Número de enrolamento e grau",
+    "section": "Número de voltas e grau",
     "subgoals": [
-      "Explain winding and degree.",
-      "Use degree of a map in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar número de enrolamento e grau.",
+      "Usar o grau de uma aplicação em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Properties of Degree",
-    "section": "Properties of Degree",
+    "label": "Propriedades do grau",
+    "section": "Propriedades do grau",
     "subgoals": [
-      "Explain properties of degree.",
-      "Use degree of a map in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar as propriedades do grau.",
+      "Usar o grau de uma aplicação em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Computing Examples",
-    "section": "Computing Examples",
+    "label": "Exemplos de cálculo",
+    "section": "Exemplos de cálculo",
     "subgoals": [
-      "Explain computing examples.",
-      "Use degree of a map in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar exemplos de cálculo.",
+      "Usar o grau de uma aplicação em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   }
 ]

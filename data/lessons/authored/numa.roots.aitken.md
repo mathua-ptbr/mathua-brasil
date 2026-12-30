@@ -1,27 +1,27 @@
-# Aitken acceleration
+# Aceleração de Aitken
 
-Aitken acceleration estimates the limit of a slowly converging sequence from three consecutive terms. It removes the dominant geometric error.
+A aceleração de Aitken estima o limite de uma sequência de convergência lenta a partir de três termos consecutivos. Ela remove o erro geométrico dominante.
 
-## The delta-squared correction
+## A correção do delta ao quadrado
 
-For three iterates, the correction uses \(\Delta x_n=x_{n+1}-x_n\) and \(\Delta^2x_n=x_{n+2}-2x_{n+1}+x_n\).
+Para três iterados, a correção usa \(\Delta x_n=x_{n+1}-x_n\) e \(\Delta^2x_n=x_{n+2}-2x_{n+1}+x_n\).
 
-The accelerated estimate is \(x_n-(\Delta x_n)^2/\Delta^2x_n\). It extrapolates the geometric tail to its limit.
+A estimativa acelerada é \(x_n-(\Delta x_n)^2/\Delta^2x_n\). Ela extrapola a cauda geométrica até o seu limite.
 
-The denominator can be small, so compute the differences before dividing.
+O denominador pode ser pequeno, então calcule as diferenças antes de dividir.
 
-## Why it works for geometric error
+## Por que funciona para erro geométrico
 
-If the error shrinks by a constant factor each step, the iterates have the form \(L+Cr^n\). Aitken acceleration recovers \(L\) exactly.
+Se o erro diminui por um fator constante a cada passo, os iterados têm a forma \(L+Cr^n\). A aceleração de Aitken recupera \(L\) exatamente.
 
-A ratio close to 1 means slow convergence. The correction can then remove most of the remaining error in one step.
+Uma razão próxima de 1 indica convergência lenta. A correção pode então remover a maior parte do erro restante em um único passo.
 
-A ratio near 0 means the sequence is already fast, so acceleration helps less.
+Uma razão próxima de 0 indica que a sequência já é rápida, então a aceleração ajuda menos.
 
-## When it helps
+## Quando ela ajuda
 
-Aitken acceleration is useful for linearly convergent fixed-point iteration. It can be applied repeatedly to the accelerated sequence.
+A aceleração de Aitken é útil para iteração de ponto fixo com convergência linear. Ela pode ser aplicada repetidamente à sequência acelerada.
 
-It can amplify noise when differences are tiny or when the error is not geometric. Check the sequence before trusting the estimate.
+Ela pode amplificar ruído quando as diferenças são muito pequenas ou quando o erro não é geométrico. Verifique a sequência antes de confiar na estimativa.
 
-If the acceleration produces a value far outside the range of the iterates, suspect a near-zero denominator.
+Se a aceleração produzir um valor muito fora do intervalo dos iterados, suspeite de um denominador próximo de zero.

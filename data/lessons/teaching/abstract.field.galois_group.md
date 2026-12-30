@@ -1,25 +1,25 @@
-# Galois Groups of Polynomials
+# Grupos de Galois de Polinômios
 
-**Galois group of a polynomial:** The Galois group of its splitting field over the base field: permutations of the roots preserving all algebraic relations. It encodes exactly how much symmetry the roots carry.
+**Grupo de Galois de um polinômio:** O grupo de Galois de seu corpo de decomposição sobre o corpo base: permutações das raízes que preservam todas as relações algébricas. Ele codifica exatamente quanta simetria as raízes carregam.
 
-## Worked: x^2 - 2 gives Z_2
+## Resolvido: x^2 - 2 dá Z_2
 
-Find $\mathrm{Gal}$ of $x^2 - 2$ over $\mathbb Q$:
-1. Splitting field is $\mathbb Q(\sqrt2)$, degree 2.
-2. Automorphisms are fixed by the image of $\sqrt2$: $\sqrt2 \mapsto \pm\sqrt2$, two choices.
-3. So the Galois group has order 2: $Z_2$.
+Encontre $\mathrm{Gal}$ de $x^2 - 2$ sobre $\mathbb Q$:
+1. O corpo de decomposição é $\mathbb Q(\sqrt2)$, grau 2.
+2. Os automorfismos ficam determinados pela imagem de $\sqrt2$: $\sqrt2 \mapsto \pm\sqrt2$, duas escolhas.
+3. Logo o grupo de Galois tem ordem 2: $Z_2$.
 
-So for a single quadratic, the Galois group just flips the root sign.
+Assim, para uma única quadrática, o grupo de Galois apenas troca o sinal da raiz.
 
-## Worked: x^3 - 2 gives S_3
+## Resolvido: x^3 - 2 dá S_3
 
-Find the Galois group of $x^3 - 2$ over $\mathbb Q$:
-1. Roots: $\sqrt[3]{2}$, $\omega\sqrt[3]{2}$, $\omega^2\sqrt[3]{2}$, adjoining one real root misses the complex pair.
-2. The splitting field needs $\sqrt[3]{2}$ and $\omega$: degree $3 \cdot 2 = 6$.
-3. The group permutes 3 roots faithfully with both a transposition (complex conjugation) and a 3-cycle present: $S_3$, order 6.
+Encontre o grupo de Galois de $x^3 - 2$ sobre $\mathbb Q$:
+1. Raízes: $\sqrt[3]{2}$, $\omega\sqrt[3]{2}$, $\omega^2\sqrt[3]{2}$; adjuntar uma raiz real deixa de fora o par complexo.
+2. O corpo de decomposição precisa de $\sqrt[3]{2}$ e $\omega$: grau $3 \cdot 2 = 6$.
+3. O grupo permuta 3 raízes fielmente, com uma transposição (conjugação complexa) e um 3-ciclo presentes: $S_3$, ordem 6.
 
-So degree 6 plus a transposition plus a 3-cycle forces the full symmetric group.
+Assim, grau 6 mais uma transposição mais um 3-ciclo força o grupo simétrico completo.
 
-## Discriminants detect A_n
+## Discriminantes detectam A_n
 
-Square discriminant puts the Galois group inside $A_n$: parity of root permutations becomes visible in the coefficients. Generic quintics land on $S_5$, the source of unsolvability.
+Discriminante quadrado coloca o grupo de Galois dentro de $A_n$: a paridade das permutações das raízes torna-se visível nos coeficientes. Quínticas genéricas caem em $S_5$, a origem da insolubilidade.

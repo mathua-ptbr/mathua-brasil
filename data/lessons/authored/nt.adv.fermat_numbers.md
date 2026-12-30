@@ -1,19 +1,19 @@
-# Fermat numbers
+# Números de Fermat
 
-Fermat numbers have the form 2 to the 2 to the n plus 1. Fermat conjectured that all of them are prime, and the fifth one is the first counterexample.
+Os números de Fermat têm a forma 2 elevado a 2 elevado a n, mais 1. Fermat conjecturou que todos eles são primos, e o quinto é o primeiro contraexemplo.
 
-## The Fermat sequence
+## A sequência de Fermat
 
-The nth Fermat number is 2 to the power 2 to the n, plus 1. The first values are 3, 5, 17, 257 and 65537. They satisfy the recurrence that each one is the product of all earlier ones plus 2.
+O n-ésimo número de Fermat é 2 elevado a 2 elevado a n, mais 1. Os primeiros valores são 3, 5, 17, 257 e 65537. Eles satisfazem a recorrência de que cada um é o produto de todos os anteriores mais 2.
 
-## Primality
+## Primalidade
 
-The first five Fermat numbers are prime. F5 equals 4294967297 and factors as 641 times 6700417. A primality test must therefore run beyond the small cases.
+Os cinco primeiros números de Fermat são primos. F5 é igual a 4294967297 e se fatora como 641 vezes 6700417. Um teste de primalidade deve, portanto, ir além dos casos pequenos.
 
-## Modular residues
+## Resíduos modulares
 
-A Fermat number modulo m is computed by repeated squaring of 2. The exponent is itself a power of 2, so the calculation is short. Residues are used to test the known factors of F5.
+Um número de Fermat módulo m é calculado por quadrados sucessivos de 2. O expoente é ele próprio uma potência de 2, então o cálculo é curto. Os resíduos são usados para testar os fatores conhecidos de F5.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

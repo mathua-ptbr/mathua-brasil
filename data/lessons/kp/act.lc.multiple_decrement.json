@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiple decrement probability under constant forces",
-    "section": "Multiple decrement probability under constant forces",
+    "label": "Probabilidade de decremento múltiplo sob forças constantes",
+    "section": "Probabilidade de múltiplos decretos sob forças constantes",
     "subgoals": [
-      "Convert associated single decrements to constant forces $\\mu_i=-\\ln(1-q'_i)$",
-      "Compute total survival $e^{-(\\mu_d+\\mu_w)}$ and multiple-decrement death probability",
-      "Explain why the multiple-decrement probability is below the associated probability for death"
+      "Converter decrementos únicos associados em forças constantes $\\mu_i=-\\ln(1-q'_i)$",
+      "Calcular a sobrevivência total $e^{-(\\mu_d+\\mu_w)}$ e a probabilidade de morte por decremento múltiplo",
+      "Explicar por que a probabilidade de decremento múltiplo é menor que a probabilidade associada de morte"
     ]
   },
   {
-    "label": "Associated single decrement from multiple decrements",
-    "section": "Associated single decrement from multiple decrements",
+    "label": "Decremento único associado a partir de decrementos múltiplos",
+    "section": "Decreto único associado a partir de múltiplos decretos",
     "subgoals": [
-      "Recover $q'_d=1-p^{q_d/q}$ from a multiple-decrement table",
-      "Evaluate the associated probability for a stated pair of cause probabilities",
-      "Verify that the associated probability increases when other decrements are removed"
+      "Recuperar $q'_d=1-p^{q_d/q}$ de uma tabela de decremento múltiplo",
+      "Calcular a probabilidade associada para um par declarado de probabilidades de causa",
+      "Verificar que a probabilidade associada aumenta quando outros decrementos são removidos"
     ]
   },
   {
-    "label": "One-year term insurance net premium in multiple decrement model",
-    "section": "One-year term insurance net premium in multiple decrement model",
+    "label": "Prêmio líquido de seguro temporário de um ano no modelo de decremento múltiplo",
+    "section": "Prêmio líquido de seguro temporário de um ano no modelo de múltiplos decretos",
     "subgoals": [
-      "Use the multiple-decrement death probability in a one-year term premium",
-      "Compare a premium based on $q_d^{(\\tau)}$ with one based on $q'_d$",
-      "Check that the term premium discounts the multiple-decrement claim probability by $v$"
+      "Usar a probabilidade de morte por decremento múltiplo em um prêmio de seguro temporário de um ano",
+      "Comparar um prêmio baseado em $q_d^{(\\tau)}$ com um baseado em $q'_d$",
+      "Verificar que o prêmio do seguro temporário desconta a probabilidade de sinistro por decremento múltiplo por $v$"
     ]
   }
 ]

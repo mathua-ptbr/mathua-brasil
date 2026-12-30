@@ -1,21 +1,21 @@
-# Momentum
+# Momento
 
-Momentum accumulates past steps in a velocity, which damps oscillation across a narrow valley and accelerates along it.
+O momento acumula passos anteriores em uma velocidade, o que amortece a oscilação ao longo de um vale estreito e acelera ao longo dele.
 
-## The recursion
+## A recursão
 
-The velocity is the decay factor times the old velocity minus the step times the gradient, and the point moves by the velocity. The decay factor sets how long memory lasts.
+A velocidade é o fator de decaimento vezes a velocidade antiga menos o passo vezes o gradiente, e o ponto se desloca pela velocidade. O fator de decaimento define por quanto tempo a memória dura.
 
-## The effective step
+## O passo efetivo
 
-Along a consistent direction the velocity settles at the step times the gradient divided by one minus the decay. A decay near one multiplies the step by a large factor.
+Ao longo de uma direção consistente, a velocidade se estabiliza no passo vezes o gradiente dividido por um menos o decaimento. Um decaimento próximo de um multiplica o passo por um fator grande.
 
-## Oscillation
+## Oscilação
 
-Across a direction where the gradient alternates, the accumulated terms cancel. That cancellation is why momentum tolerates larger steps.
+Ao longo de uma direção em que o gradiente alterna, os termos acumulados se cancelam. Esse cancelamento é o motivo pelo qual o momento tolera passos maiores.
 
-To check your understanding, update the velocity, compute the steady factor and cancel alternating terms.
+Para verificar seu entendimento, atualize a velocidade, calcule o fator de estabilização e cancele os termos alternados.
 
-Momentum is an exponential average of gradients, used as the step direction.
+O momento é uma média exponencial dos gradientes, usada como direção do passo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

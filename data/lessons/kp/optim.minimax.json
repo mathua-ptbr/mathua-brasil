@@ -1,29 +1,29 @@
 [
   {
-    "label": "Outer and inner problem",
-    "section": "The outer and inner problem",
+    "label": "Problema externo e interno",
+    "section": "O problema externo e o interno",
     "subgoals": [
-      "Fix the first block",
-      "Maximise over the second",
-      "Minimise the resulting value"
+      "Fixar o primeiro bloco",
+      "Maximizar sobre o segundo",
+      "Minimizar o valor resultante"
     ]
   },
   {
-    "label": "Commuting orders",
-    "section": "When the orders commute",
+    "label": "Comutação das ordens",
+    "section": "Quando as ordens comutam",
     "subgoals": [
-      "State the one-sided inequality",
-      "Name the convex-concave condition",
-      "Separate saddle from minimax"
+      "Enunciar a desigualdade unilateral",
+      "Nomear a condição convexo-côncava",
+      "Separar ponto de sela de minimax"
     ]
   },
   {
-    "label": "Why it appears",
-    "section": "Why the formulation appears",
+    "label": "Por que aparece",
+    "section": "Por que a formulação aparece",
     "subgoals": [
-      "Model adversarial uncertainty",
-      "Name robust design",
-      "Read the value as a guarantee"
+      "Modelar incerteza adversarial",
+      "Nomear projeto robusto",
+      "Ler o valor como garantia"
     ]
   }
 ]

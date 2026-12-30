@@ -1,41 +1,41 @@
-# Categorical products
+# Produtos categóricos
 
-A product of a family of objects is the universal object equipped with projections to each factor such that every cone factors uniquely through it. In sets it is the Cartesian product, in thin categories it is the meet and in categories of algebraic structures it is often the underlying product with componentwise operations. This lesson defines products, counts them in sets and thin categories and proves their universal property.
+Um produto de uma família de objetos é o objeto universal equipado com projeções para cada fator, de modo que todo cone se fatora de maneira única através dele. Em conjuntos, é o produto cartesiano; em categorias finas, é o ínfimo; e em categorias de estruturas algébricas, costuma ser o produto subjacente com operações componente a componente. Esta lição define produtos, conta-os em conjuntos e em categorias finas e demonstra sua propriedade universal.
 
-## Definition and notation
+## Definição e notação
 
-Let $\{A_i\}_{i\in I}$ be a family of objects in a category $\mathcal{C}$. A **product** is an object $P$ together with morphisms $\pi_i:P\to A_i$ such that for every object $X$ and every family of morphisms $g_i:X\to A_i$ there is a unique morphism $g:X\to P$ with $\pi_i\circ g=g_i$ for all $i$. The maps $\pi_i$ are the **projections**.
+Seja $\{A_i\}_{i\in I}$ uma família de objetos em uma categoria $\mathcal{C}$. Um **produto** é um objeto $P$ junto com morfismos $\pi_i:P\to A_i$ tais que, para todo objeto $X$ e toda família de morfismos $g_i:X\to A_i$, existe um único morfismo $g:X\to P$ com $\pi_i\circ g=g_i$ para todo $i$. Os mapas $\pi_i$ são as **projeções**.
 
-## Universal property and finite products
+## Propriedade universal e produtos finitos
 
-In the category of sets the product of $n$ sets each of cardinality $k$ is the Cartesian product of $n$-tuples, having $k^n$ elements. The projections recover each coordinate. The universal property states that a family of maps from a set $X$ into the factors is the same thing as a single map from $X$ into the product.
+Na categoria dos conjuntos, o produto de $n$ conjuntos, cada um de cardinalidade $k$, é o produto cartesiano das $n$-uplas, tendo $k^n$ elementos. As projeções recuperam cada coordenada. A propriedade universal afirma que uma família de mapas de um conjunto $X$ nos fatores é a mesma coisa que um único mapa de $X$ no produto.
 
-## Morphisms into a product
+## Morfismos em um produto
 
-By the universal property, a morphism from a set $X$ of cardinality $a$ into a product of $n$ sets each of cardinality $k$ corresponds to an $n$-tuple of morphisms $X\to A_i$. There are $k^a$ maps from $X$ to each factor, so the number of maps into the product is $(k^a)^n=k^{an}$. Equivalently the product has $k^n$ elements and a map from $X$ chooses one element for each of the $a$ points, also giving $(k^n)^a=k^{an}$.
+Pela propriedade universal, um morfismo de um conjunto $X$ de cardinalidade $a$ em um produto de $n$ conjuntos, cada um de cardinalidade $k$, corresponde a uma $n$-upla de morfismos $X\to A_i$. Há $k^a$ mapas de $X$ para cada fator, logo o número de mapas no produto é $(k^a)^n=k^{an}$. Equivalentemente, o produto tem $k^n$ elementos e um mapa de $X$ escolhe um elemento para cada um dos $a$ pontos, dando também $(k^n)^a=k^{an}$.
 
-## Products in thin categories
+## Produtos em categorias finas
 
-In a thin category at most one morphism exists between any two objects, so a product of two objects is simply their greatest lower bound or meet. In a chain with $n$ objects the meet is the minimum and the number of ordered pairs $(x,y)$ with minimum equal to the $c$-th object is $(n-c+1)^2-(n-c)^2=2(n-c)+1$. In a product of chains of $a$ and $b$ elements the meets are coordinatewise, so the count for the bottom element is $(2a-1)(2b-1)$.
+Em uma categoria fina, existe no máximo um morfismo entre dois objetos quaisquer, de modo que o produto de dois objetos é simplesmente seu ínfimo (ou encontro). Em uma cadeia com $n$ objetos, o ínfimo é o mínimo, e o número de pares ordenados $(x,y)$ cujo mínimo é o $c$-ésimo objeto é $(n-c+1)^2-(n-c)^2=2(n-c)+1$. No produto de cadeias de $a$ e $b$ elementos, os ínfimos são coordenada a coordenada, então a contagem para o elemento mínimo é $(2a-1)(2b-1)$.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** Products are unique up to unique isomorphism and a morphism into a product is determined by its projections.
+**Teorema.** Produtos são únicos a menos de isomorfismo único, e um morfismo em um produto é determinado por suas projeções.
 
-- Proof. Suppose $(P,\pi_i)$ and $(P',\pi'_i)$ are both products. Applying the universal property of $P$ to the cone $(P',\pi'_i)$ gives a unique $u:P'\to P$ with $\pi_i\circ u=\pi'_i$. Applying the property of $P'$ to $(P,\pi_i)$ gives a unique $v:P\to P'$ with $\pi'_i\circ v=\pi_i$. Then $\pi_i\circ(u\circ v)=\pi'_i\circ v=\pi_i$ and uniqueness of the factorization of $(P,\pi_i)$ through $P$ gives $u\circ v=1_P$. Symmetrically $v\circ u=1_{P'}$, so $u$ is an isomorphism. If $f,g:X\to P$ satisfy $\pi_i\circ f=\pi_i\circ g$ for all $i$, then $f$ and $g$ are two factorizations of the same cone, so $f=g$.
+- Prova. Suponha que $(P,\pi_i)$ e $(P',\pi'_i)$ sejam ambos produtos. Aplicando a propriedade universal de $P$ ao cone $(P',\pi'_i)$, obtém-se um único $u:P'\to P$ com $\pi_i\circ u=\pi'_i$. Aplicando a propriedade de $P'$ a $(P,\pi_i)$, obtém-se um único $v:P\to P'$ com $\pi'_i\circ v=\pi_i$. Então $\pi_i\circ(u\circ v)=\pi'_i\circ v=\pi_i$, e a unicidade da fatoração de $(P,\pi_i)$ através de $P$ dá $u\circ v=1_P$. Simetricamente, $v\circ u=1_{P'}$, logo $u$ é um isomorfismo. Se $f,g:X\to P$ satisfazem $\pi_i\circ f=\pi_i\circ g$ para todo $i$, então $f$ e $g$ são duas fatorações do mesmo cone, logo $f=g$.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$, a product of 3 sets each of size 4 has $4^3=64$ elements. The number of functions from a 2-element set into this product is $(4^3)^2=4^6=4096$. In a thin category from the product of a 3-element chain and a 4-element chain, the number of ordered pairs of objects whose categorical product is the bottom element is $(2\cdot3-1)(2\cdot4-1)=5\cdot7=35$.
+Em $\mathbf{Set}$, um produto de 3 conjuntos, cada um de tamanho 4, tem $4^3=64$ elementos. O número de funções de um conjunto de 2 elementos nesse produto é $(4^3)^2=4^6=4096$. Em uma categoria fina, a partir do produto de uma cadeia de 3 elementos e uma cadeia de 4 elementos, o número de pares ordenados de objetos cujo produto categórico é o elemento mínimo é $(2\cdot3-1)(2\cdot4-1)=5\cdot7=35$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The product in the category of groups is the direct product with componentwise multiplication, not the free product. The free product has the universal property of a coproduct, not a product. Confusing the two is a common source of error because both underlying constructions look like tuples or words in the underlying sets.
+O produto na categoria dos grupos é o produto direto com multiplicação componente a componente, não o produto livre. O produto livre tem a propriedade universal de um coproduto, não de um produto. Confundir os dois é uma fonte comum de erro, pois ambas as construções subjacentes se parecem com uplas ou palavras nos conjuntos subjacentes.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to count a product of $n$ sets of size $k$ as $nk$ elements, which is the cardinality of the coproduct. A product is a choice of one element from each factor for a single element, giving $k^n$; a coproduct is a choice of one summand and one element in it, giving $nk$. Always match the formula to the projections universal property.
+Um erro comum é contar um produto de $n$ conjuntos de tamanho $k$ como $nk$ elementos, que é a cardinalidade do coproduto. Um produto é a escolha de um elemento de cada fator para um único elemento, dando $k^n$; um coproduto é a escolha de uma parcela e de um elemento nela, dando $nk$. Sempre relacione a fórmula à propriedade universal das projeções.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on universal properties and initial and terminal objects. It leads to coproducts, pullbacks, limits of diagrams and preservation of limits by functors.
+Esta lição se apoia em propriedades universais e em objetos inicial e terminal. Ela conduz a coprodutos, pullbacks, limites de diagramas e preservação de limites por funtores.

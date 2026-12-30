@@ -1,29 +1,29 @@
 [
   {
-    "label": "The axioms",
-    "section": "The axioms",
+    "label": "Os axiomas",
+    "section": "Os axiomas",
     "subgoals": [
-      "Require nonnegativity and symmetry",
-      "Vanish only on equal points",
-      "Impose the triangle inequality"
+      "Exigir não negatividade e simetria",
+      "Anular-se apenas em pontos iguais",
+      "Impor a desigualdade triangular"
     ]
   },
   {
-    "label": "The examples",
-    "section": "The examples",
+    "label": "Os exemplos",
+    "section": "Os exemplos",
     "subgoals": [
-      "Read the line as a metric space",
-      "Place discrete metrics on any set",
-      "Measure functions by their sup distance"
+      "Ler a reta como espaço métrico",
+      "Colocar métricas discretas em qualquer conjunto",
+      "Medir funções pela sua distância do supremo"
     ]
   },
   {
-    "label": "Balls and the topology",
-    "section": "Balls and the topology",
+    "label": "Bolas e a topologia",
+    "section": "Bolas e a topologia",
     "subgoals": [
-      "Define the open ball",
-      "Generate open sets from balls",
-      "Equate metrics by their open sets"
+      "Definir a bola aberta",
+      "Gerar conjuntos abertos a partir de bolas",
+      "Equiparar métricas pelos seus conjuntos abertos"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The first kind",
-    "section": "The first kind",
+    "label": "O primeiro tipo",
+    "section": "A primeira espécie",
     "subgoals": [
-      "Write the defining integral",
-      "Sum the coefficient series",
-      "Round the numerical value"
+      "Escrever a integral que define",
+      "Somar a série de coeficientes",
+      "Arredondar o valor numérico"
     ]
   },
   {
-    "label": "The second kind",
-    "section": "The second kind",
+    "label": "O segundo tipo",
+    "section": "A segunda espécie",
     "subgoals": [
-      "Write the defining integral",
-      "Sum the signed coefficient series",
-      "Round the numerical value"
+      "Escrever a integral que define",
+      "Somar a série de coeficientes com sinais",
+      "Arredondar o valor numérico"
     ]
   },
   {
-    "label": "The arithmetic-geometric mean",
-    "section": "The arithmetic-geometric mean",
+    "label": "A média aritmético-geométrica",
+    "section": "A média aritmético-geométrica",
     "subgoals": [
-      "Iterate the mean",
-      "Identify the common limit",
-      "Apply the AGM formula for K"
+      "Iterar a média",
+      "Identificar o limite comum",
+      "Aplicar a fórmula da MAG para K"
     ]
   }
 ]

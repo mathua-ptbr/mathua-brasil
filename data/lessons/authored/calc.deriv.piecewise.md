@@ -1,27 +1,27 @@
-# Derivatives of piecewise functions
+# Derivadas de funções definidas por partes
 
-A piecewise function can have a derivative on each piece, but differentiability at the join requires more than matching slopes.
+Uma função definida por partes pode ter derivada em cada parte, mas a diferenciabilidade no ponto de junção exige mais do que apenas coeficientes angulares iguais.
 
-## One-sided derivatives
+## Derivadas laterais
 
-Differentiate each branch separately. The left-hand derivative at the join uses the left branch, and the right-hand derivative uses the right branch.
+Derive cada ramo separadamente. A derivada à esquerda no ponto de junção usa o ramo esquerdo, e a derivada à direita usa o ramo direito.
 
-A corner appears when the one-sided derivatives differ. The function is continuous there but not differentiable.
+Um bico (ponto anguloso) aparece quando as derivadas laterais são diferentes. A função é contínua nesse ponto, mas não é diferenciável.
 
-A jump can occur even when the slopes are equal, so check the values separately.
+Um salto pode ocorrer mesmo quando os coeficientes angulares são iguais, então verifique os valores separadamente.
 
-## Differentiability at the join
+## Diferenciabilidade no ponto de junção
 
-Differentiability requires continuity first. The two branch values at the join must agree.
+A diferenciabilidade exige primeiro a continuidade. Os dois valores dos ramos no ponto de junção devem coincidir.
 
-Then the two one-sided derivatives must also agree. Matching slopes alone is not enough if the graph has a jump.
+Em seguida, as duas derivadas laterais também devem coincidir. Coeficientes angulares iguais por si só não bastam se o gráfico apresenta um salto.
 
-Both conditions are local to the join, so the rest of each branch can be differentiated normally.
+Ambas as condições são locais ao ponto de junção, então o restante de cada ramo pode ser derivado normalmente.
 
-## Choosing a parameter
+## Escolha de um parâmetro
 
-A parameter in one branch can be chosen to make the slopes match. Solve the derivative equality at the join.
+Um parâmetro em um dos ramos pode ser escolhido para igualar os coeficientes angulares. Resolva a igualdade das derivadas no ponto de junção.
 
-After finding the parameter, verify continuity as well. A slope match without a value match still fails.
+Depois de encontrar o parâmetro, verifique também a continuidade. Uma igualdade de coeficientes angulares sem igualdade de valores ainda falha.
 
-Two parameters may be needed when both the value and the slope are free.
+Dois parâmetros podem ser necessários quando tanto o valor quanto o coeficiente angular são livres.

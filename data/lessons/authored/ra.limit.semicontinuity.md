@@ -1,17 +1,17 @@
-# Semicontinuity
+# Semicontinuidade
 
-Semicontinuity relaxes continuity to one side. An upper semicontinuous function can jump down but not up.
+A semicontinuidade relaxa a continuidade para um lado. Uma função semicontínua superiormente pode dar um salto para baixo, mas não para cima.
 
-## Upper and lower
+## Superior e inferior
 
-A function is upper semicontinuous at \(x\) when \(\limsup_{y \to x} f(y) \le f(x)\). The indicator of \(\{0\}\) is upper semicontinuous, since it equals 1 at the origin and 0 elsewhere. Lower semicontinuity reverses the inequality. The indicator of an open set is lower semicontinuous, because its set of ones is open.
+Uma função é semicontínua superiormente em \(x\) quando \(\limsup_{y \to x} f(y) \le f(x)\). A indicadora de \(\{0\}\) é semicontínua superiormente, pois é igual a 1 na origem e 0 nos demais pontos. A semicontinuidade inferior inverte a desigualdade. A indicadora de um conjunto aberto é semicontínua inferiormente, porque seu conjunto de pontos iguais a 1 é aberto.
 
-## Extreme values
+## Valores extremos
 
-An upper semicontinuous function on a compact set attains its maximum. The function \(-t^2\) on \([-1,1]\) is upper semicontinuous and peaks at 0 with value 0. It need not attain a minimum, which is why the two one-sided notions are not the same.
+Uma função semicontínua superiormente em um conjunto compacto atinge seu máximo. A função \(-t^2\) em \([-1,1]\) é semicontínua superiormente e atinge seu pico em 0 com valor 0. Ela não precisa atingir um mínimo, e é por isso que as duas noções unilaterais não são a mesma.
 
-## Level sets
+## Conjuntos de nível
 
-The superlevel set \(\{x : f(x) \ge a\}\) is closed when \(f\) is upper semicontinuous. For \(f(t) = -t^2\) and \(a = -1\) the set is \([-1,1]\), closed as promised. For a lower semicontinuous \(f\) the sublevel sets \(\{f \le a\}\) are closed instead, and the two families of closed sets determine the function.
+O conjunto de supernível \(\{x : f(x) \ge a\}\) é fechado quando \(f\) é semicontínua superiormente. Para \(f(t) = -t^2\) e \(a = -1\) o conjunto é \([-1,1]\), fechado como prometido. Para uma \(f\) semicontínua inferiormente, os conjuntos de subnível \(\{f \le a\}\) é que são fechados, e as duas famílias de conjuntos fechados determinam a função.
 
-Semicontinuity keeps the half of continuity that extremal arguments need, and the level sets record it.
+A semicontinuidade conserva a metade da continuidade de que os argumentos de extremos precisam, e os conjuntos de nível a registram.

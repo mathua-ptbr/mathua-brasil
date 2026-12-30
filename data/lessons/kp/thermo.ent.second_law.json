@@ -1,29 +1,29 @@
 [
   {
-    "label": "Heat engine energy balance and thermal efficiency",
-    "section": "Heat engine energy balance and thermal efficiency",
+    "label": "Balanço de energia e rendimento térmico de uma máquina térmica",
+    "section": "Balanço de energia de uma máquina térmica e rendimento térmico",
     "subgoals": [
-      "Relate hot heat intake Q_H, rejected heat Q_C and net work W = Q_H - Q_C",
-      "Compute thermal efficiency eta = W / Q_H = 1 - Q_C / Q_H",
-      "Solve for rejected heat or input heat given efficiency and mechanical work output"
+      "Relacionar o calor recebido da fonte quente Q_H, o calor rejeitado Q_C e o trabalho líquido W = Q_H - Q_C",
+      "Calcular o rendimento térmico eta = W / Q_H = 1 - Q_C / Q_H",
+      "Determinar o calor rejeitado ou o calor fornecido a partir do rendimento e do trabalho mecânico produzido"
     ]
   },
   {
-    "label": "Kelvin-Planck and Clausius impossibility bounds",
-    "section": "Kelvin-Planck and Clausius impossibility bounds",
+    "label": "Limites de impossibilidade de Kelvin-Planck e Clausius",
+    "section": "Limites de impossibilidade de Kelvin-Planck e Clausius",
     "subgoals": [
-      "Apply the Kelvin-Planck statement to rule out cyclic engines with Q_C = 0",
-      "Apply the Clausius statement to rule out spontaneous cold-to-hot heat transfer",
-      "Establish logical equivalence between Kelvin-Planck and Clausius violations"
+      "Aplicar o enunciado de Kelvin-Planck para descartar máquinas cíclicas com Q_C = 0",
+      "Aplicar o enunciado de Clausius para descartar transferência espontânea de calor do frio para o quente",
+      "Estabelecer a equivalência lógica entre as violações de Kelvin-Planck e de Clausius"
     ]
   },
   {
-    "label": "Spontaneous heat flow and entropy sign",
-    "section": "Spontaneous heat flow and entropy sign",
+    "label": "Fluxo espontâneo de calor e sinal da entropia",
+    "section": "Fluxo espontâneo de calor e sinal da entropia",
     "subgoals": [
-      "Compute net reservoir entropy change Delta S = Q(1/T_C - 1/T_H) for direct heat flow",
-      "Verify that natural processes require non-negative total entropy change",
-      "Classify proposed heat engines as impossible, reversible or irreversible"
+      "Calcular a variação líquida de entropia dos reservatórios Delta S = Q(1/T_C - 1/T_H) para o fluxo direto de calor",
+      "Verificar que processos naturais exigem variação total de entropia não negativa",
+      "Classificar máquinas térmicas propostas como impossíveis, reversíveis ou irreversíveis"
     ]
   }
 ]

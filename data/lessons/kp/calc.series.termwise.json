@@ -1,26 +1,26 @@
 [
   {
-    "label": "Differentiating a power series",
-    "section": "Differentiating a power series",
+    "label": "Derivação de uma série de potências",
+    "section": "Diferenciando uma série de potências",
     "subgoals": [
-      "Differentiate a power series term by term",
-      "Read a coefficient from the derivative"
+      "Derivar uma série de potências termo a termo",
+      "Ler um coeficiente a partir da derivada"
     ]
   },
   {
-    "label": "Integrating a power series",
-    "section": "Integrating a power series",
+    "label": "Integração de uma série de potências",
+    "section": "Integrando uma série de potências",
     "subgoals": [
-      "Integrate a power series term by term",
-      "Use an initial condition to fix the constant"
+      "Integrar uma série de potências termo a termo",
+      "Usar uma condição inicial para determinar a constante"
     ]
   },
   {
-    "label": "When termwise operations are valid",
-    "section": "When termwise operations are valid",
+    "label": "Quando as operações termo a termo são válidas",
+    "section": "Quando as operações termo a termo são válidas",
     "subgoals": [
-      "State the validity condition",
-      "Check endpoints separately"
+      "Enunciar a condição de validade",
+      "Verificar os extremos separadamente"
     ]
   }
 ]

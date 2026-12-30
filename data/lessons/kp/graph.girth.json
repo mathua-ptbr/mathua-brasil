@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Shortest Cycle",
-    "section": "The Shortest Cycle",
+    "label": "O Ciclo Mais Curto",
+    "section": "O Ciclo Mais Curto",
     "subgoals": [
-      "Explain the shortest cycle",
-      "Apply the shortest cycle to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar o ciclo mais curto",
+      "Aplicar o ciclo mais curto a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Girth of Common Families",
-    "section": "Girth of Common Families",
+    "label": "Cintura de Famílias Comuns",
+    "section": "Cintura de Famílias Comuns",
     "subgoals": [
-      "Explain girth of common families",
-      "Apply girth of common families to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a cintura de famílias comuns",
+      "Aplicar a cintura de famílias comuns a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Bipartite Graphs",
-    "section": "Bipartite Graphs",
+    "label": "Grafos Bipartidos",
+    "section": "Grafos Bipartidos",
     "subgoals": [
-      "Explain bipartite graphs",
-      "Apply bipartite graphs to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar grafos bipartidos",
+      "Aplicar grafos bipartidos a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   }
 ]

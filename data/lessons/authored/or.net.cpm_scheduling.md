@@ -1,49 +1,49 @@
-# Critical path method and activity slack
+# Método do caminho crítico e folga das atividades
 
-Critical path method schedules a project made of precedence-constrained activities by computing earliest and latest event times on a directed acyclic activity network. The longest path from project start to finish determines the minimum possible makespan. Activities on that critical path have zero total slack, while other activities carry float that measures how long they can be delayed without delaying the project.
+O método do caminho crítico programa um projeto composto por atividades com restrições de precedência, calculando os tempos mais cedo e mais tarde dos eventos em uma rede de atividades dirigida acíclica. O caminho mais longo do início ao fim do projeto determina a duração mínima possível. As atividades nesse caminho crítico têm folga total nula, enquanto as demais atividades carregam uma folga que mede quanto podem ser atrasadas sem atrasar o projeto.
 
-## Definition and notation
+## Definição e notação
 
-A project network is a directed acyclic graph $G = (V, A)$ whose nodes represent events and whose arcs represent activities. Each activity $a \in A$ has a deterministic duration $d_a \ge 0$. Precedence constraints require that an activity cannot start until all predecessor activities finish. For each activity define earliest start $ES_a$, earliest finish $EF_a = ES_a + d_a$, latest finish $LF_a$, latest start $LS_a = LF_a - d_a$ and total slack
-$$\text{slack}_a = LS_a - ES_a = LF_a - EF_a.$$
-The project completion time $T$ is the length of the longest directed path from source event to sink event.
+Uma rede de projeto é um grafo dirigido acíclico $G = (V, A)$ cujos nós representam eventos e cujos arcos representam atividades. Cada atividade $a \in A$ tem duração determinística $d_a \ge 0$. As restrições de precedência exigem que uma atividade não possa começar até que todas as atividades predecessoras terminem. Para cada atividade, defina o início mais cedo $ES_a$, o término mais cedo $EF_a = ES_a + d_a$, o término mais tarde $LF_a$, o início mais tarde $LS_a = LF_a - d_a$ e a folga total
+$$\text{folga}_a = LS_a - ES_a = LF_a - EF_a.$$
+O tempo de conclusão do projeto $T$ é o comprimento do caminho dirigido mais longo do evento de origem ao evento de destino.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-CPM assumes deterministic activity durations known in advance, precedence relations forming a DAG with no cycles, unlimited resources and no resource leveling. If the graph contains a cycle, no finite schedule satisfies all precedences. A path may have many activities or few activities; duration determines criticality, not activity count.
+O CPM assume durações determinísticas das atividades conhecidas de antemão, relações de precedência formando um grafo dirigido acíclico sem ciclos, recursos ilimitados e sem nivelamento de recursos. Se o grafo contém um ciclo, nenhum cronograma finito satisfaz todas as precedências. Um caminho pode ter muitas atividades ou poucas atividades; a duração determina a criticidade, não a quantidade de atividades.
 
-The forward pass propagates earliest times in topological order:
+A passagem direta propaga os tempos mais cedo em ordem topológica:
 $$ES_a = \max_{p \in \operatorname{Pred}(a)} EF_p, \qquad EF_a = ES_a + d_a,$$
-with $ES_a = 0$ for activities with no predecessors. The project duration is $T = \max_{a \in A} EF_a$. The backward pass sets $LF_a = T$ for terminal activities and otherwise
+com $ES_a = 0$ para atividades sem predecessoras. A duração do projeto é $T = \max_{a \in A} EF_a$. A passagem inversa define $LF_a = T$ para as atividades terminais e, caso contrário,
 $$LF_a = \min_{s \in \operatorname{Succ}(a)} LS_s.$$
-These recurrences are valid because every predecessor must finish before an activity can start and every successor must start after the activity finishes.
+Essas recorrências são válidas porque toda predecessora deve terminar antes que uma atividade possa começar e toda sucessora deve começar depois que a atividade termina.
 
-By induction along any path, the forward pass computes the earliest possible time of every event and the backward pass computes the latest time that keeps the project at $T$. An activity lies on a critical path exactly when total slack is zero. The critical path length equals the project duration because the forward recurrence is the max-plus dynamic programming recurrence for longest path in a DAG.
+Por indução ao longo de qualquer caminho, a passagem direta calcula o tempo mais cedo possível de cada evento e a passagem inversa calcula o tempo mais tarde que mantém o projeto em $T$. Uma atividade está em um caminho crítico exatamente quando a folga total é nula. O comprimento do caminho crítico é igual à duração do projeto porque a recorrência direta é a recorrência de programação dinâmica max-plus para o caminho mais longo em um grafo dirigido acíclico.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-The algorithm has three stages. First topologically sort the activity DAG. Second perform the forward pass to compute $ES$ and $EF$ and the project duration $T$. Third perform the backward pass to compute $LF$ and $LS$, then evaluate slack $LF - EF$ and mark zero-slack activities as critical.
+O algoritmo tem três etapas. Primeiro, ordenar topologicamente o grafo dirigido acíclico das atividades. Segundo, realizar a passagem direta para calcular $ES$ e $EF$ e a duração do projeto $T$. Terceiro, realizar a passagem inversa para calcular $LF$ e $LS$, depois avaliar a folga $LF - EF$ e marcar as atividades de folga nula como críticas.
 
-Worked example. A project has two parallel paths from start to finish. The first path contains activities of durations 3 and 5, while the second path is a single activity of duration 6. The path lengths are
+Exemplo resolvido. Um projeto tem dois caminhos paralelos do início ao fim. O primeiro caminho contém atividades de durações 3 e 5, enquanto o segundo caminho é uma única atividade de duração 6. Os comprimentos dos caminhos são
 $$3 + 5 = 8, \qquad 6.$$
-The project duration is therefore $\max(8,6) = 8$ and the single activity has slack $8 - 6 = 2$.
+A duração do projeto é, portanto, $\max(8,6) = 8$ e a atividade única tem folga $8 - 6 = 2$.
 
-For a single activity with earliest start 2, duration 4 and latest finish 11, its earliest finish is $2 + 4 = 6$, so its total slack is
-$$\text{slack} = LF - EF = 11 - 6 = 5.$$
-Equivalently $LF - d - ES = 11 - 4 - 2 = 5$.
+Para uma única atividade com início mais cedo 2, duração 4 e término mais tarde 11, seu término mais cedo é $2 + 4 = 6$, então sua folga total é
+$$\text{folga} = LF - EF = 11 - 6 = 5.$$
+Equivalentemente, $LF - d - ES = 11 - 4 - 2 = 5$.
 
-## Counterexample
+## Contraexemplo
 
-If the precedence graph contains a directed cycle, the forward recurrence never reaches a well-defined ordering. For example, activity A must follow B and B must follow A, so each has earliest start at least the other's finish plus positive duration; the inequalities are inconsistent and no feasible schedule exists.
+Se o grafo de precedências contém um ciclo dirigido, a recorrência direta nunca alcança uma ordenação bem definida. Por exemplo, a atividade A deve seguir B e B deve seguir A, então cada uma tem início mais cedo pelo menos igual ao término da outra mais uma duração positiva; as desigualdades são inconsistentes e não existe cronograma viável.
 
-A second counterexample is treating the path with the most activities as critical. A path with five activities of duration 1 each has length 5, while a single activity of duration 9 has length 9 and determines the project duration. Counting activities rather than summing durations misidentifies the critical path.
+Um segundo contraexemplo é tratar o caminho com o maior número de atividades como crítico. Um caminho com cinco atividades de duração 1 cada tem comprimento 5, enquanto uma única atividade de duração 9 tem comprimento 9 e determina a duração do projeto. Contar atividades em vez de somar durações identifica incorretamente o caminho crítico.
 
-## Common mistakes
+## Erros comuns
 
-Students often compute slack as $LS - LF$ instead of $LS - ES$ or $LF - EF$, mixing start and finish times. Another common error uses the earliest start of a successor as the latest finish of its predecessor without taking the minimum over all successors. Backward pass values must propagate backward through every successor, so a predecessor waits for the earliest latest start among successors.
+Os estudantes frequentemente calculam a folga como $LS - LF$ em vez de $LS - ES$ ou $LF - EF$, misturando tempos de início e de término. Outro erro comum usa o início mais cedo de uma sucessora como o término mais tarde de sua predecessora sem tomar o mínimo sobre todas as sucessoras. Os valores da passagem inversa devem se propagar para trás por todas as sucessoras, de modo que uma predecessora aguarda o menor início mais tarde entre as sucessoras.
 
-A further mistake assumes the critical path is unique. Ties in path durations produce multiple critical paths and crashing one critical activity may expose another path as critical.
+Um erro adicional é supor que o caminho crítico é único. Empates nas durações dos caminhos produzem múltiplos caminhos críticos e comprimir uma atividade crítica pode revelar outro caminho como crítico.
 
-## Related concepts
+## Conceitos relacionados
 
-CPM is a longest-path dynamic program on a DAG and builds on topological ordering and DAG path calculations. It is extended by PERT stochastic durations and by time-cost crashing once durations become tradeable decisions and it underlies project scheduling with resource constraints.
+O CPM é um programa dinâmico de caminho mais longo em um grafo dirigido acíclico e baseia-se na ordenação topológica e nos cálculos de caminhos em grafos dirigidos acíclicos. Ele é estendido pelo PERT com durações estocásticas e pela compressão de tempo-custo quando as durações se tornam decisões negociáveis, e fundamenta o agendamento de projetos com restrições de recursos.

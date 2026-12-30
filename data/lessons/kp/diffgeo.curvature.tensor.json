@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Curvature tensor on a manifold using the curvature endomorphism, symmetries and independent components",
-      "Identify the ambient space, dimension and edge conditions in the curvature endomorphism, symmetries and independent components",
-      "Distinguish the intrinsic notion in Curvature tensor on a manifold from a coordinate description"
+      "Enunciar a definição do tensor de curvatura em uma variedade usando o endomorfismo de curvatura, as simetrias e as componentes independentes",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno no endomorfismo de curvatura, nas simetrias e nas componentes independentes",
+      "Distinguir a noção intrínseca no tensor de curvatura em uma variedade de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Curvature tensor on a manifold with every hypothesis on the curvature endomorphism, symmetries and independent components",
-      "Reconstruct the proof step for the curvature endomorphism, symmetries and independent components in Curvature tensor on a manifold",
-      "Locate where each hypothesis on the curvature endomorphism, symmetries and independent components is used in the proof"
+      "Enunciar o teorema para o tensor de curvatura em uma variedade com todas as hipóteses sobre o endomorfismo de curvatura, as simetrias e as componentes independentes",
+      "Reconstruir o passo da demonstração para o endomorfismo de curvatura, as simetrias e as componentes independentes no tensor de curvatura em uma variedade",
+      "Localizar onde cada hipótese sobre o endomorfismo de curvatura, as simetrias e as componentes independentes é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Curvature tensor on a manifold step by step",
-      "Test a limiting case or counterexample for the curvature endomorphism, symmetries and independent components",
-      "Correct the misconception about the curvature endomorphism, symmetries and independent components with explicit conditions"
+      "Realizar o cálculo resolvido para o tensor de curvatura em uma variedade passo a passo",
+      "Testar um caso limite ou contraexemplo para o endomorfismo de curvatura, as simetrias e as componentes independentes",
+      "Corrigir a concepção equivocada sobre o endomorfismo de curvatura, as simetrias e as componentes independentes com condições explícitas"
     ]
   }
 ]

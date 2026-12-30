@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coordinate ring construction and reducedness",
-    "section": "Definitions and hypotheses",
+    "label": "Construção do anel de coordenadas e reduzibilidade",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the vanishing ideal I(A) and the zero set V(J)",
-      "Verify the two Galois inequalities for V and I",
-      "State the ideal-variety bijection over an algebraically closed field"
+      "Definir o ideal de anulamento I(A) e o conjunto de zeros V(J)",
+      "Verificar as duas desigualdades de Galois para V e I",
+      "Enunciar a bijeção ideal-variedade sobre um corpo algebricamente fechado"
     ]
   },
   {
-    "label": "Contraction between vanishing sets and radical ideals",
-    "section": "Theorem and proof",
+    "label": "Contração entre conjuntos de anulamento e ideais radicais",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Show I(V(J)) equals the radical of J using the Nullstellensatz",
-      "Match prime ideals with irreducible algebraic sets",
-      "Translate finite unions into ideal intersections"
+      "Mostrar que I(V(J)) é igual ao radical de J usando o Nullstellensatz",
+      "Associar ideais primos a conjuntos algébricos irredutíveis",
+      "Traduzir uniões finitas em interseções de ideais"
     ]
   },
   {
-    "label": "Point set computation and radical counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Cálculo de conjuntos de pontos e contraexemplo com radicais",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the vanishing ideal of two points in A^1",
-      "Identify the maximal ideal of the origin in C[x,y]",
-      "Compare ideals (x) and (x^2) to see why radicals are required"
+      "Calcular o ideal de anulamento de dois pontos em A^1",
+      "Identificar o ideal maximal da origem em C[x,y]",
+      "Comparar os ideais (x) e (x^2) para ver por que os radicais são necessários"
     ]
   }
 ]

@@ -1,55 +1,55 @@
-# Trotter product formula and Feynman path integrals
+# Fórmula do produto de Trotter e integrais de caminho de Feynman
 
-When a Hamiltonian splits into noncommuting kinetic and potential parts $H = T + V$, the exponential fails to factorize: $e^{-it(T+V)} \neq e^{-itT}e^{-itV}$. Yet over an infinitesimal time slice $\Delta t = t/n$, the Baker-Campbell-Hausdorff error is $O((\Delta t)^2)$, so repeating $n$ alternating slices accumulates only $O(n(\Delta t)^2) = O(t^2/n) \to 0$. The Trotter product formula makes this splitting rigorous for unbounded self-adjoint operators and, when written out as an $n$-fold position integral, directly produces Feynman's time-sliced path integral weighted by the classical action $e^{iS/\hbar}$.
+Quando um hamiltoniano se decompõe em partes cinética e potencial que não comutam $H = T + V$, a exponencial não se fatora: $e^{-it(T+V)} \neq e^{-itT}e^{-itV}$. No entanto, ao longo de uma fatia de tempo infinitesimal $\Delta t = t/n$, o erro de Baker-Campbell-Hausdorff é $O((\Delta t)^2)$, de modo que repetir $n$ fatias alternadas acumula apenas $O(n(\Delta t)^2) = O(t^2/n) \to 0$. A fórmula do produto de Trotter torna essa decomposição rigorosa para operadores autoadjuntos ilimitados e, quando escrita como uma integral de posição $n$-upla, produz diretamente a integral de caminho de Feynman fatiada no tempo, ponderada pela ação clássica $e^{iS/\hbar}$.
 
-## Operator splitting and the Lie-Trotter theorem
+## Decomposição de operadores e o teorema de Lie-Trotter
 
-For finite-dimensional matrices $A$ and $B$, Sophus Lie proved $\lim_{n \to \infty}(e^{A/n}e^{B/n})^n = e^{A+B}$ because $e^{A/n}e^{B/n} = e^{(A+B)/n + \frac{1}{2n^2}[A, B] + O(n^{-3})}$. Hale Trotter (1959) extended this to unbounded self-adjoint operators: if $A$ and $B$ are self-adjoint and $A + B$ is essentially self-adjoint on $\mathcal{D}(A) \cap \mathcal{D}(B)$, then $(e^{-itA/n}e^{-itB/n})^n \to e^{-it\overline{(A+B)}}$ strongly for all $t \in \mathbb{R}$; similarly for contraction semigroups $(e^{-\beta A/n}e^{-\beta B/n})^n \to e^{-\beta(A+B)}$ when $A, B \ge 0$. Symmetric Strang splitting $e^{-i\Delta t B/2}e^{-i\Delta t A}e^{-i\Delta t B/2}$ cancels the $O((\Delta t)^2)$ commutator error, improving the global error from $O(t^2/n)$ to $O(t^3/n^2)$.
+Para matrizes de dimensão finita $A$ e $B$, Sophus Lie provou que $\lim_{n \to \infty}(e^{A/n}e^{B/n})^n = e^{A+B}$, pois $e^{A/n}e^{B/n} = e^{(A+B)/n + \frac{1}{2n^2}[A, B] + O(n^{-3})}$. Hale Trotter (1959) estendeu esse resultado a operadores autoadjuntos ilimitados: se $A$ e $B$ são autoadjuntos e $A + B$ é essencialmente autoadjunto em $\mathcal{D}(A) \cap \mathcal{D}(B)$, então $(e^{-itA/n}e^{-itB/n})^n \to e^{-it\overline{(A+B)}}$ fortemente para todo $t \in \mathbb{R}$; de modo análogo, para semigrupos de contração $(e^{-\beta A/n}e^{-\beta B/n})^n \to e^{-\beta(A+B)}$ quando $A, B \ge 0$. A decomposição simétrica de Strang $e^{-i\Delta t B/2}e^{-i\Delta t A}e^{-i\Delta t B/2}$ cancela o erro de comutador $O((\Delta t)^2)$, melhorando o erro global de $O(t^2/n)$ para $O(t^3/n^2)$.
 
-## From time slicing to the Feynman action functional
+## Do fatiamento temporal ao funcional de ação de Feynman
 
-Apply the Trotter formula to $H = H_0 + V$ on $L^2(\mathbb{R})$ with $H_0 = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2}$ and slice $\Delta t = t/n$. The free propagator kernel is $K_0(x, y; \Delta t) = \sqrt{\frac{m}{2\pi i\hbar\Delta t}}\exp\!\left(\frac{im(x-y)^2}{2\hbar\Delta t}\right)$. Inserting $n-1$ resolutions of the identity into $(e^{-i\Delta t H_0/\hbar}e^{-i\Delta t V/\hbar})^n\psi(x_n)$ yields
+Aplique a fórmula de Trotter a $H = H_0 + V$ em $L^2(\mathbb{R})$ com $H_0 = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2}$ e fatia $\Delta t = t/n$. O núcleo do propagador livre é $K_0(x, y; \Delta t) = \sqrt{\frac{m}{2\pi i\hbar\Delta t}}\exp\!\left(\frac{im(x-y)^2}{2\hbar\Delta t}\right)$. Inserindo $n-1$ resoluções da identidade em $(e^{-i\Delta t H_0/\hbar}e^{-i\Delta t V/\hbar})^n\psi(x_n)$, obtém-se
 $$\psi_n(x_n, t) = \left(\frac{m}{2\pi i\hbar\Delta t}\right)^{n/2}\int_{\mathbb{R}^n} \exp\!\left(\frac{i}{\hbar}\sum_{j=1}^{n}\Delta t\left[\frac{m}{2}\left(\frac{x_j - x_{j-1}}{\Delta t}\right)^2 - V(x_{j-1})\right]\right)\psi(x_0)\,dx_0\cdots dx_{n-1}.$$
-The Riemann sum in the exponent is precisely the discretized classical action $S_n = \sum_{j=1}^n \Delta t\,L(x_j, \dot{x}_j)$, converging formally to $S[x] = \int_0^t \left(\frac{1}{2}m\dot{x}^2 - V(x)\right)ds$.
+A soma de Riemann no expoente é precisamente a ação clássica discretizada $S_n = \sum_{j=1}^n \Delta t\,L(x_j, \dot{x}_j)$, convergindo formalmente para $S[x] = \int_0^t \left(\frac{1}{2}m\dot{x}^2 - V(x)\right)ds$.
 
-## Stationary phase and the classical limit hbar -> 0
+## Fase estacionária e o limite clássico hbar -> 0
 
-Unlike the Euclidean Wiener integral, Cameron's theorem (1960) proves there is **no countably additive complex measure** on path space reproducing the real-time Feynman kernel. Instead, the time-sliced limit must be interpreted via Trotter products, analytic continuation from Euclidean time or Fresnel oscillatory integrals. As $\hbar \to 0$, rapid oscillations of $e^{iS[x]/\hbar}$ cancel destructively except near paths where the first variation $\delta S[x] = 0$, recovering the Euler-Lagrange equations of classical mechanics.
+Diferentemente da integral de Wiener euclidiana, o teorema de Cameron (1960) prova que **não existe medida complexa enumeravelmente aditiva** no espaço de caminhos que reproduza o núcleo de Feynman em tempo real. Em vez disso, o limite fatiado no tempo deve ser interpretado por meio de produtos de Trotter, continuação analítica a partir do tempo euclidiano ou integrais oscilatórias de Fresnel. Quando $\hbar \to 0$, as oscilações rápidas de $e^{iS[x]/\hbar}$ cancelam-se destrutivamente, exceto próximo de caminhos em que a primeira variação $\delta S[x] = 0$, recuperando as equações de Euler-Lagrange da mecânica clássica.
 
-## Definition
+## Definição
 
-Let $A$ and $B$ be self-adjoint operators on $\mathcal{H}$ such that $A + B$ is essentially self-adjoint on $\mathcal{D}(A) \cap \mathcal{D}(B)$ with closure $C = \overline{A + B}$. The **$n$-slice Lie-Trotter product** at time $t \in \mathbb{R}$ is $U_n(t) = (e^{-itA/n}e^{-itB/n})^n$. For a one-dimensional particle of mass $m$ in potential $V$, the **time-sliced classical action** along waypoints $(x_0, x_1, \dots, x_n)$ with step $\Delta t = t/n$ is
+Sejam $A$ e $B$ operadores autoadjuntos em $\mathcal{H}$ tais que $A + B$ é essencialmente autoadjunto em $\mathcal{D}(A) \cap \mathcal{D}(B)$, com fecho $C = \overline{A + B}$. O **produto de Lie-Trotter com $n$ fatias** no tempo $t \in \mathbb{R}$ é $U_n(t) = (e^{-itA/n}e^{-itB/n})^n$. Para uma partícula unidimensional de massa $m$ em potencial $V$, a **ação clássica fatiada no tempo** ao longo dos pontos $(x_0, x_1, \dots, x_n)$ com passo $\Delta t = t/n$ é
 $$S_n(x_0, \dots, x_n) = \sum_{j=1}^{n} \Delta t\left[\frac{m}{2}\left(\frac{x_j - x_{j-1}}{\Delta t}\right)^2 - V(x_{j-1})\right].$$
 
-## Theorem
+## Teorema
 
-**Trotter Product Formula.** Let $A$ and $B$ be self-adjoint operators on $\mathcal{H}$ such that $A + B$ is essentially self-adjoint on $\mathcal{D}(A) \cap \mathcal{D}(B)$, and let $C = \overline{A + B}$. Then for every $\psi \in \mathcal{H}$ and every $t \in \mathbb{R}$,
-$$\lim_{n \to \infty} \bigl(e^{-itA/n}e^{-itB/n}\bigr)^n \psi = e^{-itC}\psi \qquad \text{in }\mathcal{H}.$$
+**Fórmula do produto de Trotter.** Sejam $A$ e $B$ operadores autoadjuntos em $\mathcal{H}$ tais que $A + B$ é essencialmente autoadjunto em $\mathcal{D}(A) \cap \mathcal{D}(B)$, e seja $C = \overline{A + B}$. Então, para todo $\psi \in \mathcal{H}$ e todo $t \in \mathbb{R}$,
+$$\lim_{n \to \infty} \bigl(e^{-itA/n}e^{-itB/n}\bigr)^n \psi = e^{-itC}\psi \qquad \text{em }\mathcal{H}.$$
 
-## Proof
+## Demonstração
 
-Write $V(s) = e^{-isA}e^{-isB}$ and $U(s) = e^{-isC}$ for $s \in \mathbb{R}$; both are unitary operators. For any $\psi \in \mathcal{H}$, telescoping the difference $V(t/n)^n\psi - U(t/n)^n\psi$ gives
+Escreva $V(s) = e^{-isA}e^{-isB}$ e $U(s) = e^{-isC}$ para $s \in \mathbb{R}$; ambos são operadores unitários. Para qualquer $\psi \in \mathcal{H}$, telescopando a diferença $V(t/n)^n\psi - U(t/n)^n\psi$, obtém-se
 $$V(t/n)^n\psi - U(t/n)^n\psi = \sum_{k=0}^{n-1} V(t/n)^k \bigl(V(t/n) - U(t/n)\bigr) U(t/n)^{n-1-k}\psi.$$
-Taking norms and using unitarity of $V(t/n)$ yields
+Tomando normas e usando a unitariedade de $V(t/n)$, resulta
 $$\bigl\|V(t/n)^n\psi - U(t)\psi\bigr\| \le n \sup_{0 \le r \le t} \left\|\frac{V(t/n) - U(t/n)}{t/n} U(r)\psi\right\| \cdot \frac{|t|}{n} = |t| \sup_{0 \le r \le t} \left\|\frac{V(s) - U(s)}{s} U(r)\psi\right\|_{s = t/n}.$$
-Now check the strong derivative at $s = 0$ on $\mathcal{D}_0 = \mathcal{D}(A) \cap \mathcal{D}(B)$. For any $\phi \in \mathcal{D}_0$,
+Verifique agora a derivada forte em $s = 0$ sobre $\mathcal{D}_0 = \mathcal{D}(A) \cap \mathcal{D}(B)$. Para qualquer $\phi \in \mathcal{D}_0$,
 $$\frac{V(s)\phi - \phi}{s} = e^{-isA}\frac{e^{-isB}\phi - \phi}{s} + \frac{e^{-isA}\phi - \phi}{s} \xrightarrow{s \to 0} -iB\phi - iA\phi = -iC\phi = \lim_{s \to 0}\frac{U(s)\phi - \phi}{s}.$$
-Hence $\lim_{s \to 0} \frac{V(s) - U(s)}{s}\phi = 0$ for every $\phi \in \mathcal{D}_0$. Because $\mathcal{D}_0$ is a core for $C$, the resolvent $(C + iI)^{-1}$ maps the dense subspace $(C + iI)\mathcal{D}_0$ onto $\mathcal{D}_0$. Applying the uniform boundedness principle (via Chernoff's lemma on the family $s^{-1}(V(s) - I)$ against $(C + iI)^{-1}$) extends $\lim_{s \to 0} \|s^{-1}(V(s) - U(s))U(r)\psi\| = 0$ uniformly over compact $r \in [0, t]$ for all $\psi$ in the dense set $\mathcal{D}(C)$ (and by unitarity of $V(t/n)^n$ and $U(t)$, to all $\psi \in \mathcal{H}$).
+Logo, $\lim_{s \to 0} \frac{V(s) - U(s)}{s}\phi = 0$ para todo $\phi \in \mathcal{D}_0$. Como $\mathcal{D}_0$ é um núcleo essencial para $C$, a resolvente $(C + iI)^{-1}$ aplica o subespaço denso $(C + iI)\mathcal{D}_0$ sobre $\mathcal{D}_0$. Aplicando o princípio da limitação uniforme (via lema de Chernoff sobre a família $s^{-1}(V(s) - I)$ contra $(C + iI)^{-1}$), estende-se $\lim_{s \to 0} \|s^{-1}(V(s) - U(s))U(r)\psi\| = 0$ uniformemente sobre $r$ em compactos de $[0, t]$ para todo $\psi$ no conjunto denso $\mathcal{D}(C)$ (e, pela unitariedade de $V(t/n)^n$ e $U(t)$, para todo $\psi \in \mathcal{H}$).
 
-## Worked example
+## Exemplo resolvido
 
-Consider a free particle of mass $m = 2$ moving from $x_0 = 0$ to $x_2 = 6$ in total time $t = 2$ with $n = 2$ slices ($\Delta t = 1$) along a piecewise-linear path through $x_1 = 2$ in a constant potential $V(x) = 3$. The sliced velocities are $v_1 = (2 - 0)/1 = 2$ and $v_2 = (6 - 2)/1 = 4$. The time-sliced classical action is
+Considere uma partícula livre de massa $m = 2$ movendo-se de $x_0 = 0$ até $x_2 = 6$ em tempo total $t = 2$ com $n = 2$ fatias ($\Delta t = 1$) ao longo de um caminho linear por partes passando por $x_1 = 2$ em um potencial constante $V(x) = 3$. As velocidades fatiadas são $v_1 = (2 - 0)/1 = 2$ e $v_2 = (6 - 2)/1 = 4$. A ação clássica fatiada no tempo é
 $$S_2 = \Delta t\left(\frac{1}{2}m v_1^2 - V\right) + \Delta t\left(\frac{1}{2}m v_2^2 - V\right) = 1\cdot(4 - 3) + 1\cdot(16 - 3) = 1 + 13 = 14.$$
-Compare with the stationary classical path $x_{\mathrm{cl}}(s) = 3s$ passing through $x_1 = 3$ ($v_1 = v_2 = 3$): its action is $S_{\mathrm{cl}} = 1\cdot(9 - 3) + 1\cdot(9 - 3) = 12 < 14$, illustrating Hamilton's least-action principle. For $2 \times 2$ Pauli matrices $A = \sigma_x$ and $B = \sigma_z$, the commutator norm is $\|[A, B]\| = \|2i\sigma_y\| = 2$, controlling the $O(t^2/n)$ Trotter splitting error.
+Compare com o caminho clássico estacionário $x_{\mathrm{cl}}(s) = 3s$ passando por $x_1 = 3$ ($v_1 = v_2 = 3$): sua ação é $S_{\mathrm{cl}} = 1\cdot(9 - 3) + 1\cdot(9 - 3) = 12 < 14$, ilustrando o princípio da mínima ação de Hamilton. Para as matrizes de Pauli $2 \times 2$, $A = \sigma_x$ e $B = \sigma_z$, a norma do comutador é $\|[A, B]\| = \|2i\sigma_y\| = 2$, controlando o erro de decomposição de Trotter $O(t^2/n)$.
 
-## Counterexample
+## Contraexemplo
 
-Essential self-adjointness of $A + B$ on $\mathcal{D}(A) \cap \mathcal{D}(B)$ is indispensable. If $A$ and $B$ are self-adjoint yet $\mathcal{D}(A) \cap \mathcal{D}(B) = \{0\}$, $A + B$ is not even densely defined. More subtly, take two self-adjoint operators $A, B \ge 0$ whose algebraic sum on $\mathcal{D}(A) \cap \mathcal{D}(B)$ is symmetric yet has nonzero deficiency indices (not essentially self-adjoint): then $(e^{-\beta A/n}e^{-\beta B/n})^n$ still converges to the **form sum** $e^{-\beta(A \dot{+} B)}$ (Kato's theorem), whereas the unitary Trotter product $(e^{-itA/n}e^{-itB/n})^n$ can fail to converge to a chosen operator extension or fail to distinguish among inequivalent self-adjoint extensions!
+A autoadjunção essencial de $A + B$ em $\mathcal{D}(A) \cap \mathcal{D}(B)$ é indispensável. Se $A$ e $B$ são autoadjuntos, mas $\mathcal{D}(A) \cap \mathcal{D}(B) = \{0\}$, então $A + B$ nem sequer está densamente definido. De modo mais sutil, tome dois operadores autoadjuntos $A, B \ge 0$ cuja soma algébrica em $\mathcal{D}(A) \cap \mathcal{D}(B)$ é simétrica, mas tem índices de deficiência não nulos (não é essencialmente autoadjunta): então $(e^{-\beta A/n}e^{-\beta B/n})^n$ ainda converge para a **soma de forma** $e^{-\beta(A \dot{+} B)}$ (teorema de Kato), enquanto o produto de Trotter unitário $(e^{-itA/n}e^{-itB/n})^n$ pode deixar de convergir para uma extensão escolhida do operador ou deixar de distinguir entre extensões autoadjuntas não equivalentes!
 
-### Common mistake
+### Erro comum
 
-Students often assert that the Feynman path integral is defined by an actual complex probability measure $\mu_F$ on $C([0, t], \mathbb{R})$ analogous to Wiener measure. Cameron's theorem proves that no countably additive complex measure of finite total variation exists for $\exp(\frac{im}{2\hbar}\int \dot{x}^2\,ds)\mathcal{D}x$ because the Fresnel density $(2\pi i\Delta t)^{-1/2}$ has total $L^1$ norm $\infty$ (and even for Gaussian-regularized complex variance $\sigma^2 = \epsilon + i$, the $n$-slice total variation blows up like $(1 + \epsilon^{-2})^{n/4} \to \infty$).
+Estudantes frequentemente afirmam que a integral de caminho de Feynman é definida por uma medida de probabilidade complexa $\mu_F$ em $C([0, t], \mathbb{R})$ análoga à medida de Wiener. O teorema de Cameron prova que não existe medida complexa enumeravelmente aditiva de variação total finita para $\exp(\frac{im}{2\hbar}\int \dot{x}^2\,ds)\mathcal{D}x$, pois a densidade de Fresnel $(2\pi i\Delta t)^{-1/2}$ tem norma $L^1$ total $\infty$ (e mesmo para variância complexa regularizada gaussiana $\sigma^2 = \epsilon + i$, a variação total com $n$ fatias diverge como $(1 + \epsilon^{-2})^{n/4} \to \infty$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Wiener measure and the Feynman-Kac formula. It bridges quantum mechanics with Euclidean quantum field theory and Hamiltonian simulation algorithms.
+Esta lição baseia-se na medida de Wiener e na fórmula de Feynman-Kac. Ela faz a ponte entre a mecânica quântica e a teoria quântica de campos euclidiana e os algoritmos de simulação hamiltoniana.

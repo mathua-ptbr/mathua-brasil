@@ -1,29 +1,29 @@
 [
   {
-    "label": "Global basis",
-    "section": "Global basis",
+    "label": "Base global",
+    "section": "Base global",
     "subgoals": [
-      "Choose Fourier modes",
-      "Choose Chebyshev polynomials",
-      "Transform to coefficients"
+      "Escolher modos de Fourier",
+      "Escolher polinômios de Chebyshev",
+      "Transformar em coeficientes"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "State exponential decay",
-      "Recognise Gibbs behaviour",
-      "Relate smoothness to rate"
+      "Enunciar o decaimento exponencial",
+      "Reconhecer o comportamento de Gibbs",
+      "Relacionar a suavidade à taxa"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Use the FFT",
-      "Differentiate diagonally",
-      "Avoid forming the operator"
+      "Usar a FFT",
+      "Derivar diagonalmente",
+      "Evitar formar o operador"
     ]
   }
 ]

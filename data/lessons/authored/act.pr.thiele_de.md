@@ -1,46 +1,46 @@
-# Thiele's differential equation for continuous reserves
+# Equação diferencial de Thiele para reservas contínuas
 
-Thiele's differential equation describes how a continuous-time policy reserve evolves between policy anniversaries. It balances the growth of the reserve at the force of interest, premium income and the release of reserve upon death against the payment of the death benefit. Thiele's equation underlies continuous reserve calculations and generalizes to multi-state Markov models.
+A equação diferencial de Thiele descreve como uma reserva de apólice em tempo contínuo evolui entre aniversários da apólice. Ela equilibra o crescimento da reserva à força de juros, a receita de prêmios e a liberação da reserva por morte contra o pagamento do capital segurado por morte. A equação de Thiele fundamenta os cálculos de reservas contínuas e se generaliza para modelos de Markov com múltiplos estados.
 
-## Thiele derivative at a policy duration
+## Derivada de Thiele em uma duração de apólice
 
-For a continuous whole-life policy with reserve $V(t)$ at duration $t$, force of interest $\delta$, premium rate $P$, force of mortality $\mu_{x+t}$ and death benefit $B$, Thiele's differential equation is $\frac{dV}{dt}=\delta V(t)+P-\mu_{x+t}(B-V(t))$. The term $\delta V$ is investment income on the reserve, $P$ is premium income, and $-\mu(B-V)$ is the expected net cost of mortality after recognizing that the reserve is released on death. At a given duration with $V=2{,}000$, $\delta=0.05$, $P=600$, $\mu=0.02$ and $B=100{,}000$, the derivative is $0.05(2{,}000)+600-0.02(98{,}000)=100+600-1{,}960=-1{,}260$ per year.
+Para uma apólice de vida inteira contínua com reserva $V(t)$ na duração $t$, força de juros $\delta$, taxa de prêmio $P$, força de mortalidade $\mu_{x+t}$ e capital segurado por morte $B$, a equação diferencial de Thiele é $\frac{dV}{dt}=\delta V(t)+P-\mu_{x+t}(B-V(t))$. O termo $\delta V$ é a receita de investimento sobre a reserva, $P$ é a receita de prêmios, e $-\mu(B-V)$ é o custo líquido esperado de mortalidade após reconhecer que a reserva é liberada por morte. Em uma duração dada com $V=2{,}000$, $\delta=0.05$, $P=600$, $\mu=0.02$ e $B=100{,}000$, a derivada é $0.05(2{,}000)+600-0.02(98{,}000)=100+600-1{,}960=-1{,}260$ por ano.
 
-## Equilibrium reserve of Thiele equation
+## Reserva de equilíbrio da equação de Thiele
 
-Setting $dV/dt=0$ gives the equilibrium reserve $V^*=(\mu B-P)/(\mu+\delta)$. At this level, investment income plus premium exactly offset the net amount at risk mortality charge. With $\mu=0.02$, $B=100{,}000$, $P=1{,}800$ and $\delta=0.05$, $V^*=(2{,}000-1{,}800)/0.07=2{,}857.14$. If $P$ is higher than the net premium $\mu B$, the equilibrium reserve is negative, meaning the policy is overfunded relative to its risk; if $P$ is lower, the equilibrium is positive and a starting reserve below it grows toward it.
+Igualando $dV/dt=0$ obtém-se a reserva de equilíbrio $V^*=(\mu B-P)/(\mu+\delta)$. Nesse nível, a receita de investimento mais o prêmio compensam exatamente o encargo de mortalidade sobre o montante líquido em risco. Com $\mu=0.02$, $B=100{,}000$, $P=1{,}800$ e $\delta=0.05$, $V^*=(2{,}000-1{,}800)/0.07=2{,}857.14$. Se $P$ for maior que o prêmio líquido $\mu B$, a reserva de equilíbrio é negativa, significando que a apólice está sobrefinanciada em relação ao seu risco; se $P$ for menor, o equilíbrio é positivo e uma reserva inicial abaixo dele cresce em direção a ele.
 
-## Thiele solution over time under constant forces
+## Solução de Thiele ao longo do tempo sob forças constantes
 
-Under constant $\mu$, $\delta$ and $P$, Thiele's equation is linear with constant coefficients and its solution is $V(t)=V^*+(V(0)-V^*)e^{(\mu+\delta)t}$, where $V^*=(\mu B-P)/(\mu+\delta)$. With $V(0)=0$, $B=100{,}000$, $P=2{,}200$, $\mu=0.02$ and $\delta=0.05$, $V^*=(2{,}000-2{,}200)/0.07=-2{,}857.14$; at $t=5$, $V(5)=-2{,}857.14+(0+2{,}857.14)e^{0.35}=-2{,}857.14+2{,}857.14(1.419068)=1{,}197.34$. The solution separates the particular equilibrium reserve from the homogeneous exponential deviation, whose growth rate is $\mu+\delta$.
+Sob $\mu$, $\delta$ e $P$ constantes, a equação de Thiele é linear com coeficientes constantes e sua solução é $V(t)=V^*+(V(0)-V^*)e^{(\mu+\delta)t}$, onde $V^*=(\mu B-P)/(\mu+\delta)$. Com $V(0)=0$, $B=100{,}000$, $P=2{,}200$, $\mu=0.02$ e $\delta=0.05$, $V^*=(2{,}000-2{,}200)/0.07=-2{,}857.14$; em $t=5$, $V(5)=-2{,}857.14+(0+2{,}857.14)e^{0.35}=-2{,}857.14+2{,}857.14(1.419068)=1{,}197.34$. A solução separa a reserva de equilíbrio particular do desvio exponencial homogêneo, cuja taxa de crescimento é $\mu+\delta$.
 
-## Definition and notation
+## Definição e notação
 
-Thiele's differential equation for a continuous whole-life policy with reserve $V(t)$, force of interest $\delta$, continuous premium rate $P$, force of mortality $\mu_{x+t}$ and death benefit $B$ is $V'(t)=\delta V(t)+P-\mu_{x+t}(B-V(t))$. The equilibrium reserve for constant forces is $V^*=(\mu B-P)/(\mu+\delta)$, and under constant forces with initial reserve $V(0)=V_0$ the solution is $V(t)=V^*+(V_0-V^*)e^{(\mu+\delta)t}$. The equation requires finite $\delta$ and $\mu$ and a well-defined death benefit and premium rate at each duration.
+A equação diferencial de Thiele para uma apólice de vida inteira contínua com reserva $V(t)$, força de juros $\delta$, taxa de prêmio contínua $P$, força de mortalidade $\mu_{x+t}$ e capital segurado por morte $B$ é $V'(t)=\delta V(t)+P-\mu_{x+t}(B-V(t))$. A reserva de equilíbrio para forças constantes é $V^*=(\mu B-P)/(\mu+\delta)$, e sob forças constantes com reserva inicial $V(0)=V_0$ a solução é $V(t)=V^*+(V_0-V^*)e^{(\mu+\delta)t}$. A equação exige $\delta$ e $\mu$ finitos e um capital segurado por morte e uma taxa de prêmio bem definidos em cada duração.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The policy benefit $B$ is paid immediately at the moment of death in a continuous-time model, and premiums are paid continuously at rate $P$ while alive.
-- Interest is credited continuously at constant force $\delta$, and mortality follows force $\mu_{x+t}$ conditional on survival.
-- Reserves are net premium reserves without expenses, lapses or taxes unless those are added as explicit terms in the differential equation.
-- The constant-force solution assumes $\mu$ and $\delta$ are constant over the time interval and $P$ and $B$ do not change.
+- O benefício da apólice $B$ é pago imediatamente no momento da morte em um modelo de tempo contínuo, e os prêmios são pagos continuamente à taxa $P$ enquanto o segurado estiver vivo.
+- Os juros são creditados continuamente à força constante $\delta$, e a mortalidade segue a força $\mu_{x+t}$ condicionada à sobrevivência.
+- As reservas são reservas de prêmio líquido sem despesas, cancelamentos ou impostos, a menos que estes sejam adicionados como termos explícitos na equação diferencial.
+- A solução de forças constantes assume que $\mu$ e $\delta$ são constantes ao longo do intervalo de tempo e que $P$ e $B$ não mudam.
 
-## Derivation
+## Dedução
 
-Consider a short interval $[t,t+dt]$. The reserve grows by investment income $\delta V\,dt$ and premium income $P\,dt$. During the interval, with probability approximately $\mu_{x+t}\,dt$ the policyholder dies; the insurer pays $B$ and releases the reserve $V$, for a net outflow $B-V$. With probability $1-\mu\,dt$ the policy remains in force and the reserve continues. Equating the change in reserve to the expected net cash flow gives $dV=(\delta V+P)dt-\mu(B-V)dt$. Dividing by $dt$ yields Thiele's equation. When $\mu$, $\delta$, $P$ and $B$ are constant, rewrite the equation as $V'=(\mu+\delta)V-(\mu B-P)$; the particular solution is the constant $V^*=(\mu B-P)/(\mu+\delta)$, and the homogeneous solution adds a constant times $e^{(\mu+\delta)t}$. Matching $V(0)=V_0$ gives the stated solution.
+Considere um intervalo curto $[t,t+dt]$. A reserva cresce pela receita de investimento $\delta V\,dt$ e pela receita de prêmios $P\,dt$. Durante o intervalo, com probabilidade aproximadamente $\mu_{x+t}\,dt$ o segurado morre; a seguradora paga $B$ e libera a reserva $V$, resultando em uma saída líquida $B-V$. Com probabilidade $1-\mu\,dt$ a apólice permanece em vigor e a reserva continua. Igualando a variação da reserva ao fluxo de caixa líquido esperado obtém-se $dV=(\delta V+P)dt-\mu(B-V)dt$. Dividindo por $dt$ obtém-se a equação de Thiele. Quando $\mu$, $\delta$, $P$ e $B$ são constantes, reescreva a equação como $V'=(\mu+\delta)V-(\mu B-P)$; a solução particular é a constante $V^*=(\mu B-P)/(\mu+\delta)$, e a solução homogênea adiciona uma constante vezes $e^{(\mu+\delta)t}$. Ajustando $V(0)=V_0$ obtém-se a solução apresentada.
 
-## Worked example
+## Exemplo resolvido
 
-Consider $V=2{,}000$, $\delta=0.05$, $P=600$, $\mu=0.02$ and $B=100{,}000$. Thiele's derivative is $V'=0.05(2{,}000)+600-0.02(100{,}000-2{,}000)=100+600-1{,}960=-1{,}260$ per year. For the equilibrium with $\mu=0.02$, $B=100{,}000$, $P=1{,}800$ and $\delta=0.05$, $V^*=(2{,}000-1{,}800)/(0.02+0.05)=2{,}857.14$. For the solution with $V(0)=0$, $P=2{,}200$, $\mu=0.02$, $\delta=0.05$ and $t=5$, $V^*=(2{,}000-2{,}200)/0.07=-2{,}857.14$ and $V(5)=-2{,}857.14+(0+2{,}857.14)e^{0.35}=1{,}197.34$. Differentiating $V(t)$ gives $V'(t)=0.07(V(t)+2{,}857.14)$, which matches $\delta V+P-\mu(B-V)$.
+Considere $V=2{,}000$, $\delta=0.05$, $P=600$, $\mu=0.02$ e $B=100{,}000$. A derivada de Thiele é $V'=0.05(2{,}000)+600-0.02(100{,}000-2{,}000)=100+600-1{,}960=-1{,}260$ por ano. Para o equilíbrio com $\mu=0.02$, $B=100{,}000$, $P=1{,}800$ e $\delta=0.05$, $V^*=(2{,}000-1{,}800)/(0.02+0.05)=2{,}857.14$. Para a solução com $V(0)=0$, $P=2{,}200$, $\mu=0.02$, $\delta=0.05$ e $t=5$, $V^*=(2{,}000-2{,}200)/0.07=-2{,}857.14$ e $V(5)=-2{,}857.14+(0+2{,}857.14)e^{0.35}=1{,}197.34$. Derivando $V(t)$ obtém-se $V'(t)=0.07(V(t)+2{,}857.14)$, o que confere com $\delta V+P-\mu(B-V)$.
 
-## Counterexample
+## Contraexemplo
 
-Thiele's equation as stated assumes a single alive state and a death benefit paid immediately. If the benefit is paid at the end of the year rather than continuously, the term $\mu(B-V)$ is replaced by a discrete recursion and the differential equation does not apply directly. If there are lapses, the equation must add a surrender term $-\lambda(S-V)$ where $S$ is the surrender value; omitting it overstates reserve growth because lapsing policies remove liabilities and release reserves. Another failure is setting $\mu+\delta=0$ in the exponential solution and dividing by zero in $V^*$; at $\mu=-\delta$ the homogeneous solution is constant or linear depending on the forcing, and the constant-force formula must be replaced by the limiting linear solution.
+A equação de Thiele conforme enunciada assume um único estado vivo e um capital segurado por morte pago imediatamente. Se o benefício for pago no final do ano em vez de continuamente, o termo $\mu(B-V)$ é substituído por uma recursão discreta e a equação diferencial não se aplica diretamente. Se houver cancelamentos, a equação deve adicionar um termo de resgate $-\lambda(S-V)$ onde $S$ é o valor de resgate; omiti-lo superestima o crescimento da reserva porque apólices canceladas removem passivos e liberam reservas. Outra falha é fazer $\mu+\delta=0$ na solução exponencial e dividir por zero em $V^*$; em $\mu=-\delta$ a solução homogênea é constante ou linear dependendo do termo forçante, e a fórmula de forças constantes deve ser substituída pela solução linear limite.
 
-## Common mistake
+## Erro comum
 
-A common error is to write the mortality term as $-\mu B$ instead of $-\mu(B-V)$. The reserve is released on death, so only the excess of the benefit over the reserve is a net cost; using $-\mu B$ overstates the drag on the reserve. Another mistake is to treat the continuous premium rate $P$ as a discrete annual premium without adjusting for timing, or to use the discrete recursion with continuous forces without taking the limit. In the constant-force solution, sign errors between $P-\mu B$ and $\mu B-P$ reverse whether the reserve grows or decays away from equilibrium.
+Um erro comum é escrever o termo de mortalidade como $-\mu B$ em vez de $-\mu(B-V)$. A reserva é liberada por morte, então apenas o excesso do benefício sobre a reserva é um custo líquido; usar $-\mu B$ superestima o arrasto sobre a reserva. Outro erro é tratar a taxa de prêmio contínua $P$ como um prêmio anual discreto sem ajustar o momento, ou usar a recursão discreta com forças contínuas sem tomar o limite. Na solução de forças constantes, erros de sinal entre $P-\mu B$ e $\mu B-P$ invertem se a reserva cresce ou decai afastando-se do equilíbrio.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Recursive reserve relations and net amount at risk and First-order linear ODEs. It provides the foundation for Markov multi-state insurance models.
+Esta aula se baseia em Relações recursivas de reservas e montante líquido em risco e em EDOs lineares de primeira ordem. Ela fornece a base para modelos de seguro de Markov com múltiplos estados.

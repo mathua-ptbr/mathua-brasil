@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exact rectangular barrier transmission (E < V_0)",
-    "section": "Exact rectangular barrier transmission ($E < V_0$)",
+    "label": "Transmissão exata por barreira retangular (E < V_0)",
+    "section": "Transmissão exata por barreira retangular ($E < V_0$)",
     "subgoals": [
-      "Compute decay parameter kappa = sqrt(2m(V_0 - E))/hbar and dimensionless barrier opacity kappa * a",
-      "Evaluate exact tunneling probability T = [1 + (V_0^2 / (4 E (V_0 - E))) sinh^2(kappa a)]^-1",
-      "Compute barrier transmission at the exact threshold energy E = V_0 using T = [1 + m V_0 a^2 / (2 hbar^2)]^-1"
+      "Calcular o parâmetro de decaimento kappa = sqrt(2m(V_0 - E))/hbar e a opacidade adimensional da barreira kappa * a",
+      "Calcular a probabilidade exata de tunelamento T = [1 + (V_0^2 / (4 E (V_0 - E))) sinh^2(kappa a)]^-1",
+      "Calcular a transmissão pela barreira na energia de limiar exata E = V_0 usando T = [1 + m V_0 a^2 / (2 hbar^2)]^-1"
     ]
   },
   {
-    "label": "Thick-barrier exponential tunneling approximation",
-    "section": "Thick-barrier exponential tunneling approximation",
+    "label": "Aproximação exponencial de tunelamento para barreira espessa",
+    "section": "Aproximação exponencial de tunelamento para barreira espessa",
     "subgoals": [
-      "Evaluate thick-barrier tunneling T = [16 E(V_0 - E)/V_0^2] exp(-2 kappa a) for kappa*a >> 1",
-      "Compute the tunneling current ratio when barrier thickness a or particle mass m changes",
-      "Compare exact hyperbolic-sine transmission against the exponential thick-barrier approximation"
+      "Calcular o tunelamento em barreira espessa T = [16 E(V_0 - E)/V_0^2] exp(-2 kappa a) para kappa*a >> 1",
+      "Calcular a razão da corrente de tunelamento quando a espessura da barreira a ou a massa da partícula m varia",
+      "Comparar a transmissão exata com seno hiperbólico com a aproximação exponencial de barreira espessa"
     ]
   },
   {
-    "label": "Above-barrier transmission resonances (E > V_0)",
-    "section": "Above-barrier transmission resonances ($E > V_0$)",
+    "label": "Ressonâncias de transmissão acima da barreira (E > V_0)",
+    "section": "Ressonâncias de transmissão acima da barreira ($E > V_0$)",
     "subgoals": [
-      "Compute above-barrier transmission T = [1 + (V_0^2 / (4 E (E - V_0))) sin^2(k_2 a)]^-1",
-      "Find resonant energies E_n = V_0 + n^2 pi^2 hbar^2 / (2 m a^2) where T = 1",
-      "Calculate minimum above-barrier transmission at half-integer wavelengths k_2 a = (n + 1/2) pi"
+      "Calcular a transmissão acima da barreira T = [1 + (V_0^2 / (4 E (E - V_0))) sin^2(k_2 a)]^-1",
+      "Encontrar as energias de ressonância E_n = V_0 + n^2 pi^2 hbar^2 / (2 m a^2) em que T = 1",
+      "Calcular a transmissão mínima acima da barreira em meios comprimentos de onda k_2 a = (n + 1/2) pi"
     ]
   }
 ]

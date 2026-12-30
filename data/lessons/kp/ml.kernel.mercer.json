@@ -1,29 +1,29 @@
 [
   {
-    "label": "The integral operator",
-    "section": "The integral operator",
+    "label": "O operador integral",
+    "section": "O operador integral",
     "subgoals": [
-      "Define the operator",
-      "Check the sign of eigenvalues",
-      "Read the eigenfunctions"
+      "Definir o operador",
+      "Verificar o sinal dos autovalores",
+      "Ler as autofunções"
     ]
   },
   {
-    "label": "The expansion",
-    "section": "The expansion",
+    "label": "A expansão",
+    "section": "A expansão",
     "subgoals": [
-      "Write the sum",
-      "Truncate the series",
-      "Interpret the weights"
+      "Escrever a soma",
+      "Truncar a série",
+      "Interpretar os pesos"
     ]
   },
   {
-    "label": "The consequence",
-    "section": "The consequence",
+    "label": "A consequência",
+    "section": "A consequência",
     "subgoals": [
-      "State the inner product",
-      "Justify the trick",
-      "Name the space"
+      "Enunciar o produto interno",
+      "Justificar o artifício",
+      "Nomear o espaço"
     ]
   }
 ]

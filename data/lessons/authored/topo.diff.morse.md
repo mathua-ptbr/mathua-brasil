@@ -1,21 +1,21 @@
-# Morse inequalities
+# Desigualdades de Morse
 
-The Morse inequalities compare the counts of critical points with the Betti numbers. They force every Morse function to have at least as many critical points as the total homology.
+As desigualdades de Morse comparam as contagens de pontos críticos com os números de Betti. Elas forçam toda função de Morse a ter pelo menos tantos pontos críticos quanto o total da homologia.
 
-## The weak inequality
+## A desigualdade fraca
 
-For each index \(k\), the count \(m_k\) is at least the Betti number \(b_k\). A Morse function on the torus needs at least one critical point in indices zero, one and two.
+Para cada índice \(k\), a contagem \(m_k\) é pelo menos o número de Betti \(b_k\). Uma função de Morse no toro precisa de pelo menos um ponto crítico nos índices zero, um e dois.
 
-## The alternating sum
+## A soma alternada
 
-The alternating sum of the critical point counts equals the Euler characteristic. On a surface of genus \(g\), the sum \(m_0 - m_1 + m_2\) equals \(2 - 2g\).
+A soma alternada das contagens de pontos críticos é igual à característica de Euler. Numa superfície de gênero \(g\), a soma \(m_0 - m_1 + m_2\) é igual a \(2 - 2g\).
 
-## Total critical points
+## Total de pontos críticos
 
-Summing the weak inequalities gives at least \(\sum b_k\) critical points. The two-sphere needs at least two, and the torus at least four.
+Somando as desigualdades fracas, obtém-se pelo menos \(\sum b_k\) pontos críticos. A esfera bidimensional precisa de pelo menos dois, e o toro de pelo menos quatro.
 
-To check your understanding, compare counts with Betti numbers, compute the alternating sum and add the Betti numbers.
+Para verificar seu entendimento, compare as contagens com os números de Betti, calcule a soma alternada e some os números de Betti.
 
-Critical points cannot be fewer than the homology requires.
+Os pontos críticos não podem ser menos do que a homologia exige.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

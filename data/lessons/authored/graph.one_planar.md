@@ -1,21 +1,21 @@
-# 1-planar graphs
+# Grafos 1-planares
 
-A 1-planar graph can be drawn with at most one crossing on every edge, which buys a larger edge budget than planarity.
+Um grafo 1-planar pode ser desenhado com no máximo um cruzamento em cada aresta, o que garante um orçamento de arestas maior do que a planaridade.
 
-## The definition
+## A definição
 
-A graph is 1-planar when it has a drawing in which every edge is crossed at most once. Planar graphs are the 1-planar graphs with no crossings.
+Um grafo é 1-planar quando possui um desenho no qual cada aresta é cruzada no máximo uma vez. Os grafos planares são os grafos 1-planares sem cruzamentos.
 
-## The edge bound
+## O limite de arestas
 
-A simple 1-planar graph on \(n\ge 3\) vertices has at most \(4n-8\) edges. Every crossing pairs two edges, and the resulting planarisation has a vertex of degree four at each crossing.
+Um grafo 1-planar simples com \(n\ge 3\) vértices tem no máximo \(4n-8\) arestas. Cada cruzamento emparelha duas arestas, e a planarização resultante tem um vértice de grau quatro em cada cruzamento.
 
-## Examples
+## Exemplos
 
-The complete graph \(K_6\) is 1-planar with 15 edges, below the bound 16 for six vertices. The complete graph \(K_7\) has 21 edges and exceeds \(4\cdot 7-8=20\), so it is not 1-planar.
+O grafo completo \(K_6\) é 1-planar com 15 arestas, abaixo do limite 16 para seis vértices. O grafo completo \(K_7\) tem 21 arestas e excede \(4\cdot 7-8=20\), portanto não é 1-planar.
 
-To check your understanding, draw the graph, planarise the crossings and check \(K_6\).
+Para verificar seu entendimento, desenhe o grafo, planarize os cruzamentos e confira \(K_6\).
 
-One crossing per edge is a modest allowance that still leaves a linear edge bound.
+Um cruzamento por aresta é uma concessão modesta que ainda deixa um limite linear de arestas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

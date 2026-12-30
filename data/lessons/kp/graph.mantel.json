@@ -1,29 +1,29 @@
 [
   {
-    "label": "Triangle-free graphs",
-    "section": "Triangle-free graphs",
+    "label": "Grafos sem triângulos",
+    "section": "Grafos sem triângulos",
     "subgoals": [
-      "Exclude a K_3",
-      "Observe bipartite implies triangle-free",
-      "Remember C_5 is triangle-free but not bipartite"
+      "Excluir um K_3",
+      "Observar que ser bipartido implica não ter triângulos",
+      "Lembrar que C_5 não tem triângulos, mas não é bipartido"
     ]
   },
   {
-    "label": "Worked: five vertices",
-    "section": "Worked: five vertices",
+    "label": "Resolvido: cinco vértices",
+    "section": "Resolvido: cinco vértices",
     "subgoals": [
-      "Compute floor of n squared over four",
-      "Choose parts 2 and 3",
-      "Count 6 edges in K_{2,3}"
+      "Calcular o piso de n ao quadrado sobre quatro",
+      "Escolher as partes 2 e 3",
+      "Contar 6 arestas em K_{2,3}"
     ]
   },
   {
-    "label": "The extremal example and a proof sketch",
-    "section": "The extremal example and a proof sketch",
+    "label": "O exemplo extremal e um esboço de prova",
+    "section": "O exemplo extremal e um esboço de prova",
     "subgoals": [
-      "Make the parts as equal as possible",
-      "Note neighbours of a vertex are independent",
-      "Sum the degree bound"
+      "Fazer as partes o mais iguais possível",
+      "Observar que os vizinhos de um vértice são independentes",
+      "Somar a cota do grau"
     ]
   }
 ]

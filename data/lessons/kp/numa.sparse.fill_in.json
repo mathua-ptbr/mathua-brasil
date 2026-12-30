@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where it comes from",
-    "section": "Where it comes from",
+    "label": "De onde vem",
+    "section": "De onde ele vem",
     "subgoals": [
-      "Eliminate a pivot",
-      "Couple the neighbours",
-      "Predict the new entries"
+      "Eliminar um pivô",
+      "Acoplar os vizinhos",
+      "Prever as novas entradas"
     ]
   },
   {
-    "label": "Counting it",
-    "section": "Counting it",
+    "label": "Contando",
+    "section": "Contando-o",
     "subgoals": [
-      "Count the factor entries",
-      "Subtract the original count",
-      "Compare two orders"
+      "Contar as entradas do fator",
+      "Subtrair a contagem original",
+      "Comparar duas ordens"
     ]
   },
   {
-    "label": "Control",
-    "section": "Control",
+    "label": "Controle",
+    "section": "Controle",
     "subgoals": [
-      "Predict fill symbolically",
-      "Choose an ordering",
-      "Measure the symbolic cost"
+      "Prever o preenchimento simbolicamente",
+      "Escolher uma ordenação",
+      "Medir o custo simbólico"
     ]
   }
 ]

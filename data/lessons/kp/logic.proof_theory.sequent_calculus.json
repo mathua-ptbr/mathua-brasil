@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sequents, structural rules and initial axioms",
-    "section": "Sequents, structural rules and initial axioms",
+    "label": "Sequentes, regras estruturais e axiomas iniciais",
+    "section": "Sequentes, regras estruturais e axiomas iniciais",
     "subgoals": [
-      "Read a sequent as a multiset of left assumptions and right conclusions and identify its initial axioms",
-      "Apply weakening, contraction, exchange and cut to a given sequent derivation",
-      "Determine which side of the turnstile each formula occurrence occupies in a rule instance"
+      "Ler um sequente como um multiconjunto de hipóteses à esquerda e conclusões à direita e identificar seus axiomas iniciais",
+      "Aplicar enfraquecimento, contração, troca e corte a uma dada derivação de sequente",
+      "Determinar qual lado do símbolo de inferência cada ocorrência de fórmula ocupa em uma instância de regra"
     ]
   },
   {
-    "label": "Left and right introduction rules",
-    "section": "Left and right introduction rules",
+    "label": "Regras de introdução à esquerda e à direita",
+    "section": "Regras de introdução à esquerda e à direita",
     "subgoals": [
-      "Apply the matching left and right introduction rules for conjunction, disjunction, implication and negation",
-      "Verify the eigenvariable side condition for universal right and existential left rules",
-      "Recognize the principal formula of an inference and its context on both sides"
+      "Aplicar as regras de introdução correspondentes à esquerda e à direita para conjunção, disjunção, implicação e negação",
+      "Verificar a condição lateral da variável própria para as regras de introdução à direita do universal e à esquerda do existencial",
+      "Reconhecer a fórmula principal de uma inferência e seu contexto em ambos os lados"
     ]
   },
   {
-    "label": "Proof trees, heights and cut-free derivations",
-    "section": "Proof trees, heights and cut-free derivations",
+    "label": "Árvores de prova, alturas e derivações sem corte",
+    "section": "Árvores de prova, alturas e derivações sem corte",
     "subgoals": [
-      "Count leaves, internal nodes and sequents of a complete binary proof tree from its height",
-      "Identify the subformula property that holds for a cut-free derivation",
-      "Test whether a given derivation uses cut and how the cut formula would be eliminated"
+      "Contar folhas, nós internos e sequentes de uma árvore de prova binária completa a partir de sua altura",
+      "Identificar a propriedade da subfórmula que vale para uma derivação sem corte",
+      "Testar se uma dada derivação usa corte e como a fórmula de corte seria eliminada"
     ]
   }
 ]

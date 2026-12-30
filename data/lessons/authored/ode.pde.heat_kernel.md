@@ -1,19 +1,19 @@
-# The heat kernel
+# O núcleo do calor
 
-The heat kernel is the response of the heat equation to a point source. Every solution on the whole line is a weighted average of its initial data against that kernel.
+O núcleo do calor é a resposta da equação do calor a uma fonte pontual. Toda solução em toda a reta é uma média ponderada de seus dados iniciais em relação a esse núcleo.
 
-## The Gaussian kernel
+## O núcleo gaussiano
 
-The kernel is a normal density whose variance grows in proportion to time. It integrates to one for every positive time, so the total heat is conserved while the profile spreads.
+O núcleo é uma densidade normal cuja variância cresce em proporção ao tempo. Ele integra a um para todo tempo positivo, de modo que o calor total é conservado enquanto o perfil se espalha.
 
-## Convolution
+## Convolução
 
-The solution is the convolution of the initial data with the kernel. Each point of the initial profile contributes an independent Gaussian that widens as time advances.
+A solução é a convolução dos dados iniciais com o núcleo. Cada ponto do perfil inicial contribui com uma gaussiana independente que se alarga à medida que o tempo avança.
 
-## Scaling
+## Escala
 
-The width grows as the square root of time and the height falls as its reciprocal. The product of height and width stays constant, which is the statement that mass is preserved.
+A largura cresce como a raiz quadrada do tempo e a altura cai como o seu inverso. O produto da altura pela largura permanece constante, o que expressa a conservação da massa.
 
-To check your understanding, write the kernel at a given time, form the convolution integral and track the width in time.
+Para verificar sua compreensão, escreva o núcleo em um dado instante, monte a integral de convolução e acompanhe a largura ao longo do tempo.
 
-The kernel makes the smoothing property explicit, because a convolution with a Gaussian averages the data over a neighbourhood that grows with time.
+O núcleo torna explícita a propriedade de suavização, pois uma convolução com uma gaussiana calcula a média dos dados em uma vizinhança que cresce com o tempo.

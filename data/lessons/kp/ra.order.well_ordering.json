@@ -1,29 +1,29 @@
 [
   {
-    "label": "Well-orders",
-    "section": "Well-orders",
+    "label": "Boa ordenação",
+    "section": "Boas ordens",
     "subgoals": [
-      "Check every nonempty subset has a least element",
-      "Compare a well-order with a linear order",
-      "Give the natural numbers as an example"
+      "Verificar que todo subconjunto não vazio tem um elemento mínimo",
+      "Comparar uma boa ordenação com uma ordem linear",
+      "Dar os números naturais como exemplo"
     ]
   },
   {
-    "label": "From choice to well-order",
-    "section": "From choice to well-order",
+    "label": "Da escolha à boa ordenação",
+    "section": "Da escolha à boa ordem",
     "subgoals": [
-      "State the axiom of choice",
-      "Choose one element from each set",
-      "Build the initial segment"
+      "Enunciar o axioma da escolha",
+      "Escolher um elemento de cada conjunto",
+      "Construir o segmento inicial"
     ]
   },
   {
-    "label": "Transfinite recursion",
-    "section": "Transfinite recursion",
+    "label": "Recursão transfinita",
+    "section": "Recursão transfinita",
     "subgoals": [
-      "Define a recursion on ordinals",
-      "Check the successor step",
-      "Check the limit step"
+      "Definir uma recursão sobre ordinais",
+      "Verificar o passo sucessor",
+      "Verificar o passo limite"
     ]
   }
 ]

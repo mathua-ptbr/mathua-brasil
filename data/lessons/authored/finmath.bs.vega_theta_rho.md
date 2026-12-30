@@ -1,39 +1,39 @@
-# Option Greeks: Vega, Theta and Rho
+# Gregas de Opções: Vega, Theta e Rho
 
-Vega, theta and rho measure option price sensitivity to volatility, calendar time and the risk-free rate. Together with delta and gamma they form the local risk profile of an option. Vega is largest for at-the-money long-dated options, theta captures time decay and rho measures interest-rate sensitivity.
+Vega, theta e rho medem a sensibilidade do preço da opção à volatilidade, ao tempo de calendário e à taxa livre de risco. Juntamente com delta e gama, elas formam o perfil de risco local de uma opção. Vega é maior para opções de longo prazo no dinheiro (at-the-money), theta captura a deterioração temporal e rho mede a sensibilidade à taxa de juros.
 
-## Option vega, theta and rho: definition and assumptions
+## Vega, theta e rho de opções: definição e hipóteses
 
-For a European option priced by the Black-Scholes formula with $d_1,d_2$ as before, the remaining first-order Greeks are
+Para uma opção europeia precificada pela fórmula de Black-Scholes com $d_1,d_2$ como antes, as gregas de primeira ordem restantes são
 $$\nu=\frac{\partial V}{\partial \sigma}=S\phi(d_1)\sqrt{T},\qquad
 \Theta=\frac{\partial V}{\partial t},\qquad
 \rho=\frac{\partial V}{\partial r}.$$
-With $t$ measured as calendar time and $T$ as time to expiry, $V$ declines as $T$ shrinks, so the call theta is
+Com $t$ medido como tempo de calendário e $T$ como tempo até o vencimento, $V$ decresce à medida que $T$ diminui, de modo que o theta da opção de compra é
 $$\Theta_{\text{call}}=-\frac{S\phi(d_1)\sigma}{2\sqrt{T}}-rKe^{-rT}N(d_2),$$
-and the put theta is $-\frac{S\phi(d_1)\sigma}{2\sqrt{T}}+rKe^{-rT}N(-d_2)$. The call rho is
+e o theta da opção de venda é $-\frac{S\phi(d_1)\sigma}{2\sqrt{T}}+rKe^{-rT}N(-d_2)$. O rho da opção de compra é
 $$\rho_{\text{call}}=KTe^{-rT}N(d_2),$$
-while the put rho is $-KTe^{-rT}N(-d_2)$. Vega is positive and identical for calls and puts with the same strike and expiry. Its units are dollars per unit of decimal volatility; a one percentage point volatility move changes the price by about $\nu/100$. Theta is usually quoted per year and often divided by 365 or 252 for daily decay, while rho is quoted per unit change in the decimal rate. The formulas assume the Black-Scholes model with constant volatility and rate, European exercise and no dividends. At $T\to 0$, vega tends to zero for fixed moneyness away from the strike while theta can become very large in magnitude near the strike; deep in or out of the money many Greeks approach zero.
+enquanto o rho da opção de venda é $-KTe^{-rT}N(-d_2)$. Vega é positiva e idêntica para opções de compra e de venda com o mesmo preço de exercício e vencimento. Suas unidades são reais por unidade de volatilidade decimal; uma variação de um ponto percentual na volatilidade altera o preço em aproximadamente $\nu/100$. Theta é geralmente cotado por ano e frequentemente dividido por 365 ou 252 para a deterioração diária, enquanto rho é cotado por unidade de variação na taxa decimal. As fórmulas assumem o modelo de Black-Scholes com volatilidade e taxa constantes, exercício europeu e sem dividendos. Quando $T\to 0$, vega tende a zero para uma moneyness fixa afastada do preço de exercício, enquanto theta pode tornar-se muito grande em magnitude próximo ao preço de exercício; bem dentro ou fora do dinheiro, muitas gregas se aproximam de zero.
 
-## Option vega, theta and rho: derivation and core formulas
+## Vega, theta e rho de opções: dedução e fórmulas centrais
 
-Differentiate the call formula $C=SN(d_1)-Ke^{-rT}N(d_2)$ with respect to $\sigma$. Both $d_1$ and $d_2$ depend on $\sigma$ with derivatives $\partial d_1/\partial\sigma=\sqrt{T}-d_2/\sigma$ and $\partial d_2/\partial\sigma=\partial d_1/\partial\sigma-\sqrt{T}$. Using $\partial C/\partial d_1=S\phi(d_1)\frac{\partial d_1}{\partial\sigma}$ and $\partial C/\partial d_2=-Ke^{-rT}\phi(d_2)\frac{\partial d_2}{\partial\sigma}$, the identity $S\phi(d_1)=Ke^{-rT}\phi(d_2)$ cancels all terms except $S\phi(d_1)\sqrt{T}$, giving $\nu=S\phi(d_1)\sqrt{T}$. Differentiating with respect to $r$ gives the two terms in $Ke^{-rT}N(d_2)$: the derivative of $N(d_2)$ with respect to $r$ combines with the derivative of $d_1,d_2$ and cancels against the $S$-term by the same identity, leaving $\rho=KTe^{-rT}N(d_2)$. For theta, note that $\partial C/\partial t=-\partial C/\partial T$. Differentiating the call price with respect to $T$ and simplifying using the same identity yields $\Theta_{\text{call}}=-\frac{S\phi(d_1)\sigma}{2\sqrt{T}}-rKe^{-rT}N(d_2)$, with the first term from the time decay of the stock-volatility density and the second from discounting the strike. Put Greeks follow from put-call parity or direct differentiation.
+Derive a fórmula da opção de compra $C=SN(d_1)-Ke^{-rT}N(d_2)$ em relação a $\sigma$. Tanto $d_1$ quanto $d_2$ dependem de $\sigma$ com derivadas $\partial d_1/\partial\sigma=\sqrt{T}-d_2/\sigma$ e $\partial d_2/\partial\sigma=\partial d_1/\partial\sigma-\sqrt{T}$. Usando $\partial C/\partial d_1=S\phi(d_1)\frac{\partial d_1}{\partial\sigma}$ e $\partial C/\partial d_2=-Ke^{-rT}\phi(d_2)\frac{\partial d_2}{\partial\sigma}$, a identidade $S\phi(d_1)=Ke^{-rT}\phi(d_2)$ cancela todos os termos exceto $S\phi(d_1)\sqrt{T}$, resultando em $\nu=S\phi(d_1)\sqrt{T}$. Derivando em relação a $r$ obtêm-se os dois termos em $Ke^{-rT}N(d_2)$: a derivada de $N(d_2)$ em relação a $r$ combina-se com a derivada de $d_1,d_2$ e cancela-se com o termo em $S$ pela mesma identidade, restando $\rho=KTe^{-rT}N(d_2)$. Para theta, observe que $\partial C/\partial t=-\partial C/\partial T$. Derivando o preço da opção de compra em relação a $T$ e simplificando com a mesma identidade, obtém-se $\Theta_{\text{call}}=-\frac{S\phi(d_1)\sigma}{2\sqrt{T}}-rKe^{-rT}N(d_2)$, com o primeiro termo proveniente da deterioração temporal da densidade de volatilidade da ação e o segundo do desconto do preço de exercício. As gregas da opção de venda decorrem da paridade put-call ou de derivação direta.
 
-## Option vega, theta and rho: worked example and boundary cases
+## Vega, theta e rho de opções: exemplo resolvido e casos-limite
 
-Using the at-the-money data $S=100$, $K=100$, $r=5$ percent, $\sigma=20$ percent, $T=1$, we have $d_1=0.35$, $d_2=0.15$, $\phi(0.35)\approx 0.3752$, $N(d_2)\approx 0.5596$. Then
-$$\nu=100(0.3752)\sqrt{1}=37.52\text{ dollars per unit volatility},$$
-$$\Theta_{\text{call}}=-\frac{100(0.3752)(0.20)}{2}-0.05(100)e^{-0.05}(0.5596)=-6.41\text{ dollars per year},$$
-$$\rho_{\text{call}}=(100)(1)e^{-0.05}(0.5596)=53.23\text{ dollars per unit rate}.$$
-The annual theta corresponds to about $-0.02$ dollars per calendar day. If volatility rises by one percentage point from 20 percent to 21 percent, the call price increases by approximately $37.52/100=0.38$ dollars. At the boundary of zero time to expiry, vega vanishes for fixed $d_1$ away from a discontinuous payoff; at $\sigma=0$ the probabilistic terms collapse to deterministic intrinsic values and theta from the volatility term vanishes.
+Usando os dados no dinheiro $S=100$, $K=100$, $r=5$ por cento, $\sigma=20$ por cento, $T=1$, temos $d_1=0,35$, $d_2=0,15$, $\phi(0,35)\approx 0,3752$, $N(d_2)\approx 0,5596$. Então
+$$\nu=100(0,3752)\sqrt{1}=37,52\text{ reais por unidade de volatilidade},$$
+$$\Theta_{\text{call}}=-\frac{100(0,3752)(0,20)}{2}-0,05(100)e^{-0,05}(0,5596)=-6,41\text{ reais por ano},$$
+$$\rho_{\text{call}}=(100)(1)e^{-0,05}(0,5596)=53,23\text{ reais por unidade de taxa}.$$
+O theta anual corresponde a aproximadamente $-0,02$ reais por dia de calendário. Se a volatilidade subir um ponto percentual, de 20 por cento para 21 por cento, o preço da opção de compra aumenta em aproximadamente $37,52/100=0,38$ reais. No limite de tempo zero até o vencimento, vega se anula para $d_1$ fixo afastado de um payoff descontínuo; em $\sigma=0$ os termos probabilísticos colapsam para valores intrínsecos determinísticos e o theta proveniente do termo de volatilidade se anula.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that vega is negative for a long put is false. A European put and call with the same strike and expiry have the same vega $S\phi(d_1)\sqrt{T}>0$ because increasing volatility raises the value of both the upside and downside optionality. In the worked data both have vega 37.52 dollars per unit volatility. A short option position reverses the sign to negative vega, but a long put does not. The counterexample satisfies the Black-Scholes European hypotheses and isolates the sign distinction between long and short positions rather than between calls and puts.
+A afirmação de que vega é negativa para uma opção de venda comprada é falsa. Uma opção de venda e uma opção de compra europeias com o mesmo preço de exercício e vencimento têm o mesmo vega $S\phi(d_1)\sqrt{T}>0$, porque o aumento da volatilidade eleva o valor tanto da opcionalidade de alta quanto de baixa. Nos dados do exemplo, ambas têm vega de 37,52 reais por unidade de volatilidade. Uma posição vendida em opção inverte o sinal para vega negativa, mas uma opção de venda comprada não. O contraexemplo satisfaz as hipóteses europeias de Black-Scholes e isola a distinção de sinal entre posições compradas e vendidas, e não entre opções de compra e de venda.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to quote theta per day using a calendar convention different from the one used to annualize volatility or to fail to divide vega by one hundred when reporting sensitivity to a one percentage point volatility move. Another error is to assign a negative rho to a call or a positive rho to a put; call rho is positive because higher rates lower the discounted strike, while put rho is negative. Greeks also assume constant volatility and rate, so in a market with a volatility smile, vega itself changes with strike and expiry and a single Black-Scholes vega understates the full volatility exposure.
+Um erro comum é cotar theta por dia usando uma convenção de calendário diferente da usada para anualizar a volatilidade, ou deixar de dividir vega por cem ao reportar a sensibilidade a uma variação de um ponto percentual na volatilidade. Outro erro é atribuir rho negativo a uma opção de compra ou rho positivo a uma opção de venda; o rho da opção de compra é positivo porque taxas mais altas reduzem o valor descontado do preço de exercício, enquanto o rho da opção de venda é negativo. As gregas também assumem volatilidade e taxa constantes, de modo que, em um mercado com sorriso de volatilidade, o próprio vega muda com o preço de exercício e o vencimento, e um único vega de Black-Scholes subestima a exposição total à volatilidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the Black-Scholes closed-form formula and the delta and gamma Greeks. It leads to delta-gamma-vega hedging, implied volatility calculations, theta-gamma relations in the Black-Scholes PDE and risk management of option portfolios across volatility and rate scenarios.
+Esta aula baseia-se na fórmula fechada de Black-Scholes e nas gregas delta e gama. Ela conduz ao hedge delta-gama-vega, aos cálculos de volatilidade implícita, às relações theta-gama na EDP de Black-Scholes e à gestão de risco de carteiras de opções em cenários de volatilidade e taxa.

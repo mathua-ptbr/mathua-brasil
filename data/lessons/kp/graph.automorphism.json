@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetries of a Graph",
-    "section": "Symmetries of a Graph",
+    "label": "Simetrias de um grafo",
+    "section": "Simetrias de um Grafo",
     "subgoals": [
-      "Explain symmetries of a graph",
-      "Apply symmetries of a graph to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar simetrias de um grafo",
+      "Aplicar simetrias de um grafo a um grafo concreto",
+      "Verificar o resultado com as definições"
     ]
   },
   {
-    "label": "Counting Automorphisms",
-    "section": "Counting Automorphisms",
+    "label": "Contagem de automorfismos",
+    "section": "Contagem de Automorfismos",
     "subgoals": [
-      "Explain counting automorphisms",
-      "Apply counting automorphisms to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a contagem de automorfismos",
+      "Aplicar a contagem de automorfismos a um grafo concreto",
+      "Verificar o resultado com as definições"
     ]
   },
   {
-    "label": "Automorphism Groups",
-    "section": "Automorphism Groups",
+    "label": "Grupos de automorfismos",
+    "section": "Grupos de Automorfismos",
     "subgoals": [
-      "Explain automorphism groups",
-      "Apply automorphism groups to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar grupos de automorfismos",
+      "Aplicar grupos de automorfismos a um grafo concreto",
+      "Verificar o resultado com as definições"
     ]
   }
 ]

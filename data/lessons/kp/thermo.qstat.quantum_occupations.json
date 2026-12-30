@@ -1,29 +1,29 @@
 [
   {
-    "label": "Single-orbital grand partition function for fermions and bosons",
-    "section": "Single-orbital grand partition function for fermions and bosons",
+    "label": "Função de partição grande de um único orbital para férmions e bósons",
+    "section": "Função de partição grande de orbital único para férmions e bósons",
     "subgoals": [
-      "Evaluate fermionic orbital Xi_F = 1 + exp(-beta(epsilon - mu)) for n in {0, 1}",
-      "Evaluate bosonic orbital Xi_B = 1 / (1 - exp(-beta(epsilon - mu))) for n = 0, 1, 2, ...",
-      "Factor the full many-body grand partition function over independent single-particle orbitals"
+      "Calcular o orbital fermiônico Xi_F = 1 + exp(-beta(epsilon - mu)) para n em {0, 1}",
+      "Calcular o orbital bosônico Xi_B = 1 / (1 - exp(-beta(epsilon - mu))) para n = 0, 1, 2, ...",
+      "Fatorar a função de partição grande de muitos corpos sobre orbitais de partícula única independentes"
     ]
   },
   {
-    "label": "Fermi-Dirac and Bose-Einstein mean occupation numbers",
-    "section": "Fermi-Dirac and Bose-Einstein mean occupation numbers",
+    "label": "Números médios de ocupação de Fermi-Dirac e Bose-Einstein",
+    "section": "Números médios de ocupação de Fermi-Dirac e Bose-Einstein",
     "subgoals": [
-      "Compute <n> = 1 / (exp(beta(epsilon - mu)) + 1) for fermions and 1 / (exp(beta(epsilon - mu)) - 1) for bosons",
-      "Contrast occupation bounds 0 <= <n_F> <= 1 against unbounded <n_B> >= 0",
-      "Verify the geometric-series convergence condition mu < epsilon_0 for bosons"
+      "Calcular <n> = 1 / (exp(beta(epsilon - mu)) + 1) para férmions e 1 / (exp(beta(epsilon - mu)) - 1) para bósons",
+      "Contrastar os limites de ocupação 0 <= <n_F> <= 1 com <n_B> >= 0 ilimitado",
+      "Verificar a condição de convergência da série geométrica mu < epsilon_0 para bósons"
     ]
   },
   {
-    "label": "Classical Maxwell-Boltzmann limit and fugacity criterion",
-    "section": "Classical Maxwell-Boltzmann limit and fugacity criterion",
+    "label": "Limite clássico de Maxwell-Boltzmann e critério de fugacidade",
+    "section": "Limite clássico de Maxwell-Boltzmann e critério da fugacidade",
     "subgoals": [
-      "Take the dilute limit exp(beta(epsilon - mu)) >> 1 where both distributions merge into exp(-beta(epsilon - mu))",
-      "Calculate fractional quantum deviation between FD, BE and MB occupations at given beta(epsilon - mu)",
-      "Identify fugacity z = exp(beta mu) << 1 as the classical validity regime"
+      "Tomar o limite diluído exp(beta(epsilon - mu)) >> 1, no qual ambas as distribuições se fundem em exp(-beta(epsilon - mu))",
+      "Calcular o desvio quântico fracionário entre as ocupações FD, BE e MB para um dado beta(epsilon - mu)",
+      "Identificar a fugacidade z = exp(beta mu) << 1 como o regime de validade clássica"
     ]
   }
 ]

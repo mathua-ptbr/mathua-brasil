@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: intervals are path-connected",
-    "section": "Worked: intervals are path-connected",
+    "label": "Resolvido: intervalos são conexos por caminhos",
+    "section": "Resolvido: intervalos são conexos por caminhos",
     "subgoals": [
-      "Write the straight-line segment",
-      "Check it stays in the interval",
-      "Evaluate at both endpoints"
+      "Escrever o segmento de reta",
+      "Verificar que ele permanece no intervalo",
+      "Calcular nos dois extremos"
     ]
   },
   {
-    "label": "Worked: the punctured plane stays path-connected",
-    "section": "Worked: the punctured plane stays path-connected",
+    "label": "Resolvido: o plano perfurado permanece conexo por caminhos",
+    "section": "Resolvido: o plano perfurado permanece conexo por caminhos",
     "subgoals": [
-      "Try the straight segment first",
-      "Detour around the origin if blocked",
-      "Concatenate into one path"
+      "Tentar primeiro o segmento de reta",
+      "Desviar ao redor da origem se estiver bloqueado",
+      "Concatenar em um único caminho"
     ]
   },
   {
-    "label": "When connected does not imply path-connected",
-    "section": "When connected does not imply path-connected",
+    "label": "Quando conexo não implica conexo por caminhos",
+    "section": "Quando conexo não implica conexo por caminhos",
     "subgoals": [
-      "Exhibit the limit segment",
-      "Rule out paths by oscillation",
-      "Conclude connected but not path-connected"
+      "Exibir o segmento limite",
+      "Descartar caminhos por oscilação",
+      "Concluir conexo, mas não conexo por caminhos"
     ]
   }
 ]

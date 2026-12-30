@@ -1,21 +1,21 @@
-# Factorisation algorithms
+# Algoritmos de fatoração
 
-Integer factorisation has no known efficient classical algorithm. Practical methods exploit smooth numbers, cycles and algebraic relations.
+A fatoração de inteiros não tem algoritmo clássico eficiente conhecido. Os métodos práticos exploram números suaves, ciclos e relações algébricas.
 
-## Trial division
+## Divisão por tentativa
 
-Dividing by every prime up to the square root always works. Its cost grows exponentially in the number of digits, so it is only a first step.
+Dividir por todos os primos até a raiz quadrada sempre funciona. Seu custo cresce exponencialmente com o número de dígitos, então é apenas um primeiro passo.
 
-## Fermat's method
+## Método de Fermat
 
-Writing n as a difference of squares reveals a factor. The method is fast when the two factors are close, and slow when they are far apart.
+Escrever n como uma diferença de quadrados revela um fator. O método é rápido quando os dois fatores estão próximos e lento quando estão distantes.
 
-## Modern methods
+## Métodos modernos
 
-The quadratic sieve and the number field sieve collect congruences of squares. Their complexity is subexponential, which is why key sizes keep growing.
+O crivo quadrático e o crivo do corpo de números coletam congruências de quadrados. Sua complexidade é subexponencial, e é por isso que os tamanhos de chave continuam crescendo.
 
-To check your understanding, divide by small primes, take the ceiling root and collect congruences.
+Para verificar sua compreensão, divida por primos pequenos, tome a raiz arredondada para cima e colete congruências.
 
-Factorisation algorithms are searches for structure, and each one is fast on a different shape of input.
+Os algoritmos de fatoração são buscas por estrutura, e cada um é rápido em um formato diferente de entrada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

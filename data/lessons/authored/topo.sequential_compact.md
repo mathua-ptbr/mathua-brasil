@@ -1,17 +1,17 @@
-# Sequential compactness
+# Compacidade sequencial
 
-A space is sequentially compact when every sequence has a convergent subsequence. In metric spaces this is equivalent to compactness.
+Um espaço é sequencialmente compacto quando toda sequência tem uma subsequência convergente. Em espaços métricos, isso é equivalente à compacidade.
 
-## Subsequences
+## Subsequências
 
-A subsequence chooses infinitely many terms of a sequence while keeping their order. A space is sequentially compact when every sequence has a subsequence that converges inside the space. A sequence that cycles through finitely many values has one subsequential limit per value.
+Uma subsequência escolhe infinitos termos de uma sequência mantendo sua ordem. Um espaço é sequencialmente compacto quando toda sequência tem uma subsequência que converge dentro do espaço. Uma sequência que percorre ciclicamente um número finito de valores tem um limite de subsequência por valor.
 
-## Metric spaces
+## Espaços métricos
 
-For metric spaces, sequential compactness is equivalent to compactness. A closed bounded interval of real numbers is therefore sequentially compact. An open interval is not, because a sequence can approach a missing endpoint.
+Para espaços métricos, a compacidade sequencial é equivalente à compacidade. Um intervalo fechado e limitado de números reais é, portanto, sequencialmente compacto. Um intervalo aberto não é, porque uma sequência pode se aproximar de um extremo ausente.
 
-## Counterexamples
+## Contraexemplos
 
-The open interval from zero to one is bounded but not closed, and the sequence one over n has no subsequence converging inside it. This shows why both closedness and boundedness matter in the Heine-Borel theorem.
+O intervalo aberto de zero a um é limitado, mas não é fechado, e a sequência um sobre n não tem subsequência que convirja dentro dele. Isso mostra por que tanto a condição de fechado quanto a de limitado importam no teorema de Heine-Borel.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.

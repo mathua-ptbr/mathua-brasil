@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pieces joined smoothly",
-    "section": "Pieces joined smoothly",
+    "label": "Peças unidas suavemente",
+    "section": "Partes unidas suavemente",
     "subgoals": [
-      "Fit a cubic on each interval",
-      "Match values at the knots",
-      "Match the first two derivatives across them"
+      "Ajustar um polinômio cúbico em cada intervalo",
+      "Igualar os valores nos nós",
+      "Igualar as duas primeiras derivadas entre eles"
     ]
   },
   {
-    "label": "Worked: the boundary conditions",
-    "section": "Worked: the boundary conditions",
+    "label": "Resolvido: as condições de contorno",
+    "section": "Resolvido: as condições de contorno",
     "subgoals": [
-      "Count the unknowns and the matching equations",
-      "Apply the two boundary conditions",
-      "Obtain a unique spline"
+      "Contar as incógnitas e as equações de igualdade",
+      "Aplicar as duas condições de contorno",
+      "Obter um spline único"
     ]
   },
   {
-    "label": "Why splines beat one polynomial",
-    "section": "Why splines beat one polynomial",
+    "label": "Por que os splines superam um único polinômio",
+    "section": "Por que as splines superam um único polinômio",
     "subgoals": [
-      "Compare the oscillation of a single polynomial",
-      "Bound the error by the knot spacing",
-      "Use splines as the default"
+      "Comparar a oscilação de um único polinômio",
+      "Limitar o erro pelo espaçamento entre os nós",
+      "Usar splines como padrão"
     ]
   }
 ]

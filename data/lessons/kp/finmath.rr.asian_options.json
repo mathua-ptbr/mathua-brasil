@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of Asian averages and payoffs",
-    "section": "Asian arithmetic and geometric average options: definition and assumptions",
+    "label": "Definições de médias e payoffs asiáticos",
+    "section": "Opções asiáticas de média aritmética e geométrica: definição e hipóteses",
     "subgoals": [
-      "Define arithmetic and geometric averages over n observation dates and their fixed-strike call payoffs",
-      "State the risk-neutral geometric Brownian motion and equal-weight observation assumptions",
-      "Identify the n = 1 vanilla boundary and the all-equal observation boundary"
+      "Definir as médias aritmética e geométrica em n datas de observação e seus payoffs de opção de compra com preço de exercício fixo",
+      "Enunciar o movimento browniano geométrico sob medida neutra ao risco e as hipóteses de observações com pesos iguais",
+      "Identificar o caso limite vanilla n = 1 e o caso limite de todas as observações iguais"
     ]
   },
   {
-    "label": "Log-average distribution and variance derivation",
-    "section": "Asian arithmetic and geometric average options: derivation and core formulas",
+    "label": "Distribuição do logaritmo da média e dedução da variância",
+    "section": "Opções asiáticas de média aritmética e geométrica: dedução e fórmulas centrais",
     "subgoals": [
-      "Express the log geometric average as a linear combination of independent Brownian increments",
-      "Derive the variance factor (n+1)(2n+1)/(6n^2) for equally spaced discrete observations",
-      "Explain why the arithmetic average is not lognormal and why AM-GM bounds its payoff"
+      "Expressar o logaritmo da média geométrica como combinação linear de incrementos brownianos independentes",
+      "Deduzir o fator de variância (n+1)(2n+1)/(6n^2) para observações discretas igualmente espaçadas",
+      "Explicar por que a média aritmética não é lognormal e por que a desigualdade AM-GM limita seu payoff"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Asian arithmetic and geometric average options: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos limites",
+    "section": "Opções asiáticas de média aritmética e geométrica: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute arithmetic and geometric averages for a four-observation price path",
-      "Compute the standard deviation of the average log price for n four observations and take the continuous limit",
-      "Compare arithmetic and geometric Asian call payoffs at a strike between the two averages"
+      "Calcular as médias aritmética e geométrica para uma trajetória de preços com quatro observações",
+      "Calcular o desvio padrão do logaritmo do preço médio para n igual a quatro observações e tomar o limite contínuo",
+      "Comparar os payoffs de opções de compra asiáticas aritmética e geométrica em um preço de exercício entre as duas médias"
     ]
   }
 ]

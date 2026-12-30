@@ -1,17 +1,17 @@
-# Cluster points and subsequential limits
+# Pontos de acumulação e limites de subsequências
 
-A cluster point of a sequence is a value that a subsequence approaches. The set of cluster points records every possible limit of a convergent subsequence.
+Um ponto de acumulação de uma sequência é um valor para o qual uma subsequência se aproxima. O conjunto dos pontos de acumulação registra todo limite possível de uma subsequência convergente.
 
-## Cluster points
+## Pontos de acumulação
 
-A real number L is a cluster point when some subsequence converges to L. The sequence need not converge to L, and L need not appear as a term. A constant sequence has one cluster point, while a sequence that cycles through k distinct values has exactly k.
+Um número real L é um ponto de acumulação quando alguma subsequência converge para L. A sequência não precisa convergir para L, e L não precisa aparecer como termo. Uma sequência constante tem um ponto de acumulação, enquanto uma sequência que percorre ciclicamente k valores distintos tem exatamente k.
 
-## Two subsequences
+## Duas subsequências
 
-If the even terms approach A and the odd terms approach B, both A and B are cluster points. A sequence with more than one cluster point cannot converge. The largest and smallest cluster points are the limit superior and limit inferior.
+Se os termos pares se aproximam de A e os termos ímpares se aproximam de B, tanto A quanto B são pontos de acumulação. Uma sequência com mais de um ponto de acumulação não pode convergir. O maior e o menor ponto de acumulação são o limite superior e o limite inferior.
 
-## Alternating sequences
+## Sequências alternadas
 
-The sequence C plus (-1)^n D alternates between C plus D and C minus D. Both values are cluster points. The smaller one is C minus D when D is positive. The oscillation has size 2D and never disappears.
+A sequência C mais (-1)^n D alterna entre C mais D e C menos D. Ambos os valores são pontos de acumulação. O menor deles é C menos D quando D é positivo. A oscilação tem tamanho 2D e nunca desaparece.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

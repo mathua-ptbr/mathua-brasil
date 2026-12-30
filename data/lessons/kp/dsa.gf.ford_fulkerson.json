@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Residual networks and Ford-Fulkerson max flow: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Redes residuais e fluxo máximo de Ford-Fulkerson: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Residual networks and Ford-Fulkerson max flow",
-      "Identify the variables, constraints and hypotheses in Residual networks and Ford-Fulkerson max flow",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para redes residuais e fluxo máximo de Ford-Fulkerson",
+      "Identificar as variáveis, restrições e hipóteses em redes residuais e fluxo máximo de Ford-Fulkerson",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Residual networks and Ford-Fulkerson max flow: core result",
+    "label": "Resultado central",
+    "section": "Redes residuais e fluxo máximo de Ford-Fulkerson: resultado central",
     "subgoals": [
-      "Explain the central statement for Residual networks and Ford-Fulkerson max flow in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para redes residuais e fluxo máximo de Ford-Fulkerson em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Residual networks and Ford-Fulkerson max flow: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Redes residuais e fluxo máximo de Ford-Fulkerson: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Residual networks and Ford-Fulkerson max flow",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para redes residuais e fluxo máximo de Ford-Fulkerson",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

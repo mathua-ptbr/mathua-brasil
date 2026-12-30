@@ -1,21 +1,21 @@
-# Taylor Remainder and Error Bounds
+# Resto de Taylor e cotas de erro
 
-A Taylor polynomial approximates a function near a point. The remainder measures what the polynomial leaves out, and an error bound says how large that remainder can be.
+Um polinômio de Taylor aproxima uma função perto de um ponto. O resto mede o que o polinômio deixa de fora, e uma cota de erro diz quão grande esse resto pode ser.
 
-## The remainder term
+## O termo do resto
 
-Write \(f(x)=P_n(x)+R_n(x)\), where \(P_n\) is the Taylor polynomial of degree \(n\) at \(a\). The remainder \(R_n(x)\) is the exact difference between the function and the polynomial. It is not the same as the next term of the series, although the next term often gives a useful estimate.
+Escreva \(f(x)=P_n(x)+R_n(x)\), em que \(P_n\) é o polinômio de Taylor de grau \(n\) em \(a\). O resto \(R_n(x)\) é a diferença exata entre a função e o polinômio. Ele não é o mesmo que o próximo termo da série, embora o próximo termo muitas vezes forneça uma estimativa útil.
 
-For \(f(x)=e^x\) at \(a=0\), the degree-two polynomial is \(1+x+x^2/2\). At \(x=1\) it gives 2.5 while \(e\) is about 2.718, so the remainder is about 0.218.
+Para \(f(x)=e^x\) em \(a=0\), o polinômio de grau dois é \(1+x+x^2/2\). Em \(x=1\) ele dá 2,5, enquanto \(e\) é aproximadamente 2,718, então o resto é aproximadamente 0,218.
 
-## Bounding the remainder
+## Limitando o resto
 
-The Lagrange form says that for some point \(c\) between \(a\) and \(x\), \(R_n(x)=f^{(n+1)}(c)(x-a)^{n+1}/(n+1)!\). If \(|f^{(n+1)}|\le M\) on the interval, then \(|R_n(x)|\le M|x-a|^{n+1}/(n+1)!\).
+A forma de Lagrange diz que, para algum ponto \(c\) entre \(a\) e \(x\), \(R_n(x)=f^{(n+1)}(c)(x-a)^{n+1}/(n+1)!\). Se \(|f^{(n+1)}|\le M\) no intervalo, então \(|R_n(x)|\le M|x-a|^{n+1}/(n+1)!\).
 
-For \(e^x\) on \([0,1]\), the derivative is always \(e^x\), so \(M=e\). The degree-four bound at \(x=1\) is \(e/5!\), about 0.0227. A larger interval or a lower degree gives a weaker bound.
+Para \(e^x\) em \([0,1]\), a derivada é sempre \(e^x\), então \(M=e\). A cota de grau quatro em \(x=1\) é \(e/5!\), aproximadamente 0,0227. Um intervalo maior ou um grau menor dá uma cota mais fraca.
 
-## Choosing enough terms
+## Escolhendo termos suficientes
 
-To guarantee an error below a tolerance, choose \(n\) so the bound is smaller than the tolerance. For \(e^x\) on \([0,1]\), the bound is \(e/(n+1)!\). At \(n=5\) it is about 0.0038, and at \(n=6\) it is about 0.00054.
+Para garantir um erro abaixo de uma tolerância, escolha \(n\) de modo que a cota seja menor que a tolerância. Para \(e^x\) em \([0,1]\), a cota é \(e/(n+1)!\). Em \(n=5\) ela é aproximadamente 0,0038, e em \(n=6\) é aproximadamente 0,00054.
 
-For an alternating series that satisfies the Leibniz conditions, the remainder is bounded by the first omitted term. That test is often sharper than a general Taylor bound, but it applies only when the series alternates and its terms decrease to zero.
+Para uma série alternada que satisfaz as condições de Leibniz, o resto é limitado pelo primeiro termo omitido. Esse teste costuma ser mais preciso que uma cota geral de Taylor, mas só se aplica quando a série é alternada e seus termos decrescem até zero.

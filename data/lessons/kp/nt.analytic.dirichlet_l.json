@@ -1,29 +1,29 @@
 [
   {
-    "label": "Characters",
-    "section": "Characters",
+    "label": "Caracteres",
+    "section": "Caracteres",
     "subgoals": [
-      "Count the characters",
-      "Identify the principal one",
-      "Test periodicity"
+      "Contar os caracteres",
+      "Identificar o principal",
+      "Testar a periodicidade"
     ]
   },
   {
-    "label": "The principal character",
-    "section": "The principal character",
+    "label": "O caractere principal",
+    "section": "O caráter principal",
     "subgoals": [
-      "Compare with zeta",
-      "List the missing primes",
-      "Count distinct factors"
+      "Comparar com a zeta",
+      "Listar os primos ausentes",
+      "Contar fatores distintos"
     ]
   },
   {
-    "label": "Nonvanishing at one",
-    "section": "Nonvanishing at one",
+    "label": "Não anulamento em um",
+    "section": "Não anulamento em um",
     "subgoals": [
-      "State the theorem",
-      "Connect to progressions",
-      "Explain the role of the twist"
+      "Enunciar o teorema",
+      "Conectar com progressões",
+      "Explicar o papel da torção"
     ]
   }
 ]

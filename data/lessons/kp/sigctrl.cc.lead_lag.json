@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maximum phase lead and center frequency",
-    "section": "Maximum phase lead and center frequency",
+    "label": "Máximo avanço de fase e frequência central",
+    "section": "Avanço de fase máximo e frequência central",
     "subgoals": [
-      "Compute arcsin((p-z)/(p+z)) in degrees for a lead network",
-      "Find the center frequency sqrt(zp)",
-      "Explain the 90 degree upper limit of a single lead section"
+      "Calcular arcsin((p-z)/(p+z)) em graus para uma rede de avanço",
+      "Encontrar a frequência central sqrt(zp)",
+      "Explicar o limite superior de 90 graus de uma única seção de avanço"
     ]
   },
   {
-    "label": "Lead compensation in the loop",
-    "section": "Lead compensation in the loop",
+    "label": "Compensação por avanço na malha",
+    "section": "Compensação de avanço no laço",
     "subgoals": [
-      "Describe how lead shifts crossover and raises phase margin",
-      "State the low- and high-frequency gain limits of a lead network",
-      "Identify high-frequency noise amplification as a lead tradeoff"
+      "Descrever como o avanço desloca a frequência de cruzamento e aumenta a margem de fase",
+      "Enunciar os limites de ganho em baixa e alta frequência de uma rede de avanço",
+      "Identificar a amplificação de ruído em alta frequência como uma desvantagem do avanço"
     ]
   },
   {
-    "label": "Lag compensator low-frequency gain",
-    "section": "Lag compensator low-frequency gain",
+    "label": "Ganho em baixa frequência do compensador por atraso",
+    "section": "Ganho em baixa frequência do compensador de atraso",
     "subgoals": [
-      "Evaluate 20 log10(z/p) for a lag network with p less than z",
-      "Locate the pole closer to the origin than the zero",
-      "Explain why lag phase penalty belongs below crossover"
+      "Calcular 20 log10(z/p) para uma rede de atraso com p menor que z",
+      "Localizar o polo mais próximo da origem do que o zero",
+      "Explicar por que a penalidade de fase do atraso deve ficar abaixo da frequência de cruzamento"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The generating function",
-    "section": "The generating function",
+    "label": "A função geradora",
+    "section": "A função geradora",
     "subgoals": [
-      "Write the generating function",
-      "Expand both factors near zero",
-      "State the radius of convergence"
+      "Escrever a função geradora",
+      "Expandir ambos os fatores próximos de zero",
+      "Enunciar o raio de convergência"
     ]
   },
   {
-    "label": "The first Bernoulli numbers",
-    "section": "The first Bernoulli numbers",
+    "label": "Os primeiros números de Bernoulli",
+    "section": "Os primeiros números de Bernoulli",
     "subgoals": [
-      "List the first Bernoulli numbers",
-      "Recover one from the expansion",
-      "Check it against the recurrence"
+      "Listar os primeiros números de Bernoulli",
+      "Recuperar um deles a partir da expansão",
+      "Conferi-lo com a recorrência"
     ]
   },
   {
-    "label": "Odd terms vanish",
-    "section": "Odd terms vanish",
+    "label": "Os termos ímpares se anulam",
+    "section": "Os termos ímpares se anulam",
     "subgoals": [
-      "State which odd terms vanish",
-      "Use the evenness of the hyperbolic cotangent",
-      "Confirm with the recurrence at n equal to three"
+      "Enunciar quais termos ímpares se anulam",
+      "Usar a paridade da cotangente hiperbólica",
+      "Confirmar com a recorrência para n igual a três"
     ]
   }
 ]

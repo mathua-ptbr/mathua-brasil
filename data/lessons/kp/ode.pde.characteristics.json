@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: riding the transport equation",
-    "section": "Worked: riding the transport equation",
+    "label": "Resolvido: acompanhando a equação de transporte",
+    "section": "Resolvido: percorrendo a equação de transporte",
     "subgoals": [
-      "Write dx/dt = 2 for the characteristics",
-      "Hold u constant along x - 2t",
-      "Evaluate u(5, 1) from the shifted data"
+      "Escrever dx/dt = 2 para as características",
+      "Manter u constante ao longo de x - 2t",
+      "Calcular u(5, 1) a partir dos dados deslocados"
     ]
   },
   {
-    "label": "Worked: reading char ODEs",
-    "section": "Worked: reading char ODEs",
+    "label": "Resolvido: lendo as EDOs das características",
+    "section": "Resolvido: lendo as EDOs das características",
     "subgoals": [
-      "Form dx/a = dy/b for the curves",
-      "Write u = f(x - 3y) from constancy",
-      "Verify by differentiating back"
+      "Formar dx/a = dy/b para as curvas",
+      "Escrever u = f(x - 3y) a partir da constância",
+      "Verificar derivando de volta"
     ]
   },
   {
-    "label": "When characteristics cross",
-    "section": "When characteristics cross",
+    "label": "Quando as características se cruzam",
+    "section": "Quando as características se cruzam",
     "subgoals": [
-      "Explain the multi-valued shock mechanism",
-      "Identify quasi-linear feedback as the cause",
-      "Contrast with linear transport"
+      "Explicar o mecanismo de choque multivalorado",
+      "Identificar a realimentação quase linear como a causa",
+      "Contrastar com o transporte linear"
     ]
   }
 ]

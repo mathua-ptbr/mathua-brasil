@@ -1,29 +1,29 @@
 [
   {
-    "label": "Loss-system and finite-buffer definitions",
-    "section": "Definition and notation",
+    "label": "Definições de sistema com perdas e buffer finito",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define offered load, capacity K, blocking probability and effective throughput",
-      "Write Erlang B formula for an M/M/c/c loss system",
-      "Write the M/M/1/K blocking probability formula including the rho equals one case"
+      "Definir carga oferecida, capacidade K, probabilidade de bloqueio e vazão efetiva",
+      "Escrever a fórmula de Erlang B para um sistema com perdas M/M/c/c",
+      "Escrever a fórmula da probabilidade de bloqueio do M/M/1/K, incluindo o caso em que rho é igual a um"
     ]
   },
   {
-    "label": "Birth-death truncation derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução por truncamento do processo de nascimento e morte",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive Erlang B by normalizing a finite birth-death chain with K=c",
-      "Derive M/M/1/K blocking probability from a truncated geometric sum",
-      "Relate effective throughput to arrival rate and blocking probability"
+      "Deduzir Erlang B normalizando uma cadeia de nascimento e morte finita com K=c",
+      "Deduzir a probabilidade de bloqueio do M/M/1/K a partir de uma soma geométrica truncada",
+      "Relacionar a vazão efetiva com a taxa de chegada e a probabilidade de bloqueio"
     ]
   },
   {
-    "label": "Blocking and throughput calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de bloqueio e vazão",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute Erlang B from offered load and server count",
-      "Compute finite-buffer blocking probability for M/M/1/K",
-      "Calculate effective throughput from arrival rate and blocking probability"
+      "Calcular Erlang B a partir da carga oferecida e do número de servidores",
+      "Calcular a probabilidade de bloqueio com buffer finito para M/M/1/K",
+      "Calcular a vazão efetiva a partir da taxa de chegada e da probabilidade de bloqueio"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three perpendicular unit vectors",
-    "section": "Three perpendicular unit vectors",
+    "label": "Três vetores unitários perpendiculares",
+    "section": "Três vetores unitários perpendiculares",
     "subgoals": [
-      "Normalise r' for T",
-      "Differentiate T for N",
-      "Cross T with N for B"
+      "Normalizar r' para obter T",
+      "Derivar T para obter N",
+      "Fazer o produto vetorial de T com N para obter B"
     ]
   },
   {
-    "label": "Worked: the frame of a circle",
-    "section": "Worked: the frame of a circle",
+    "label": "Resolvido: o triedro de um círculo",
+    "section": "Resolvido: o referencial de uma circunferência",
     "subgoals": [
-      "Compute T = (-sin t, cos t, 0)",
-      "Compute N = (-cos t, -sin t, 0)",
-      "Cross for B = (0,0,1)"
+      "Calcular T = (-sin t, cos t, 0)",
+      "Calcular N = (-cos t, -sin t, 0)",
+      "Fazer o produto vetorial para obter B = (0,0,1)"
     ]
   },
   {
-    "label": "Why the binormal matters",
-    "section": "Why the binormal matters",
+    "label": "Por que a binormal importa",
+    "section": "Por que o binormal importa",
     "subgoals": [
-      "Read B as the osculating normal",
-      "Watch B turn with torsion",
-      "State the tuple order (Bx, By, Bz)"
+      "Interpretar B como a normal osculadora",
+      "Observar B girar com a torção",
+      "Enunciar a ordem da tupla (Bx, By, Bz)"
     ]
   }
 ]

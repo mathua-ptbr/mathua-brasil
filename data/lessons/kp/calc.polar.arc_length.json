@@ -1,29 +1,29 @@
 [
   {
-    "label": "The polar arc element",
-    "section": "The polar arc element",
+    "label": "O elemento de arco em coordenadas polares",
+    "section": "O elemento de arco em coordenadas polares",
     "subgoals": [
-      "Write ds = sqrt(r^2 + r'^2) dtheta",
-      "Use perpendicular radial and angular parts",
-      "Integrate between the given angles"
+      "Escrever ds = sqrt(r^2 + r'^2) dtheta",
+      "Usar as componentes radial e angular perpendiculares",
+      "Integrar entre os ângulos dados"
     ]
   },
   {
-    "label": "Worked: a secant curve and a cardioid",
-    "section": "Worked: a secant curve and a cardioid",
+    "label": "Resolvido: uma curva secante e uma cardioide",
+    "section": "Resolvido: uma curva secante e uma cardioide",
     "subgoals": [
-      "Simplify the sec integrand to sec^2",
-      "Integrate tan from 0 to pi/4",
-      "Double the half-cardioid for 8"
+      "Simplificar o integrando com sec para sec^2",
+      "Integrar tan de 0 a pi/4",
+      "Dobrar a metade da cardioide para obter 8"
     ]
   },
   {
-    "label": "When the integral is elementary",
-    "section": "When the integral is elementary",
+    "label": "Quando a integral é elementar",
+    "section": "Quando a integral é elementar",
     "subgoals": [
-      "Look for a trigonometric identity",
-      "Use symmetry to halve the work",
-      "Fall back to numerical integration"
+      "Procurar uma identidade trigonométrica",
+      "Usar a simetria para reduzir o trabalho pela metade",
+      "Recorrer à integração numérica"
     ]
   }
 ]

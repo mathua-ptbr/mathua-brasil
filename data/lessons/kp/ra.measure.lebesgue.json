@@ -1,29 +1,29 @@
 [
   {
-    "label": "Measure of an interval",
-    "section": "Measure of an interval",
+    "label": "Medida de um intervalo",
+    "section": "Medida de um intervalo",
     "subgoals": [
-      "Write the governing relation for lebesgue measure",
-      "Substitute the given values in the measure of an interval step",
-      "Simplify and state the measure of an interval result"
+      "Escrever a relação que rege a medida de Lebesgue",
+      "Substituir os valores dados na etapa de medida de um intervalo",
+      "Simplificar e indicar o resultado da medida de um intervalo"
     ]
   },
   {
-    "label": "Disjoint unions",
-    "section": "Disjoint unions",
+    "label": "Uniões disjuntas",
+    "section": "Uniões disjuntas",
     "subgoals": [
-      "Write the governing relation for lebesgue measure",
-      "Substitute the given values in the disjoint unions step",
-      "Simplify and state the disjoint unions result"
+      "Escrever a relação que rege a medida de Lebesgue",
+      "Substituir os valores dados na etapa de uniões disjuntas",
+      "Simplificar e indicar o resultado de uniões disjuntas"
     ]
   },
   {
-    "label": "Overlapping intervals",
-    "section": "Overlapping intervals",
+    "label": "Intervalos sobrepostos",
+    "section": "Intervalos sobrepostos",
     "subgoals": [
-      "Write the governing relation for lebesgue measure",
-      "Substitute the given values in the overlapping intervals step",
-      "Simplify and state the overlapping intervals result"
+      "Escrever a relação que rege a medida de Lebesgue",
+      "Substituir os valores dados na etapa de intervalos sobrepostos",
+      "Simplificar e indicar o resultado de intervalos sobrepostos"
     ]
   }
 ]

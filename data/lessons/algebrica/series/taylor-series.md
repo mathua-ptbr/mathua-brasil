@@ -1,217 +1,217 @@
-> Content sourced from [Algebrica](https://algebrica.org/taylor-series/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/taylor-series/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-The idea behind a Taylor series is to replace a function with an infinite [polynomial](<../polynomials/>) whose coefficients are entirely determined by the local behaviour of the function at a single point. This perspective reduces the study of a wide class of [functions](<../functions/>) to the algebraic manipulation of [power series](<../power-series/>) and at the same time it provides a constructive way to approximate values that would otherwise be inaccessible by elementary means.
+A ideia por trás de uma série de Taylor é substituir uma função por um [polinômio](<../polynomials/>) infinito cujos coeficientes são inteiramente determinados pelo comportamento local da função em um único ponto. Essa perspectiva reduz o estudo de uma ampla classe de [funções](<../functions/>) à manipulação algébrica de [séries de potências](<../power-series/>) e, ao mesmo tempo, fornece uma maneira construtiva de aproximar valores que, de outro modo, seriam inacessíveis por meios elementares.
 
-Throughout this page we shall assume familiarity with the notion of [derivative](<../derivatives/>) of arbitrary order and with the basic theory of power series, in particular with the notion of radius of convergence.
+Ao longo desta página, assumiremos familiaridade com a noção de [derivada](<../derivatives/>) de ordem arbitrária e com a teoria básica das séries de potências, em particular com a noção de raio de convergência.
 
-## Analytic functions and the motivating problem
+## Funções analíticas e o problema motivador
 
-Let \(f\) be a real function defined on an open interval containing the point \(a\). The question we want to address is whether it is possible to represent \(f\) on a neighbourhood of \(a\) by means of an expression of the form:
+Seja \(f\) uma função real definida em um intervalo aberto que contém o ponto \(a\). A questão que queremos abordar é se é possível representar \(f\) em uma vizinhança de \(a\) por meio de uma expressão da forma:
 
 \[f(x) = \sum_{n=0}^{\infty} c_n (x-a)^n \]
 
-The coefficients \(c_n\) are [real numbers](<../real-numbers/>) and the series converges in some [interval](<../intervals/>) centred at \(a\). When such a representation exists with positive radius of convergence, the function is said to be analytic at \(a\).
+Os coeficientes \(c_n\) são [números reais](<../real-numbers/>) e a série converge em algum [intervalo](<../intervals/>) centrado em \(a\). Quando tal representação existe com raio de convergência positivo, diz-se que a função é analítica em \(a\).
 
 
-The class of analytic functions is nevertheless extremely rich and includes essentially every elementary function on its [domain](<../determining-the-domain-of-a-function/>): polynomials, [exponentials](<../exponential-function/>), [logarithms](<../logarithmic-function/>) on the positive half-line, trigonometric and hyperbolic functions, [rational functions](<../rational-functions/>) away from their poles, and roots away from branch points. The functions that fail to be analytic at a given point are those that exhibit a singular behaviour there, such as a vertical tangent, an infinite value, or some form of irregular oscillation.
+A classe das funções analíticas é, no entanto, extremamente rica e inclui essencialmente toda função elementar em seu [domínio](<../determining-the-domain-of-a-function/>): polinômios, [exponenciais](<../exponential-function/>), [logaritmos](<../logarithmic-function/>) na semirreta positiva, funções trigonométricas e hiperbólicas, [funções racionais](<../rational-functions/>) longe de seus polos e raízes longe de pontos de ramificação. As funções que deixam de ser analíticas em um dado ponto são aquelas que exibem um comportamento singular ali, como uma tangente vertical, um valor infinito ou alguma forma de oscilação irregular.
 
-## Determination of the coefficients
+## Determinação dos coeficientes
 
-The main observation is that, if a representation of the form written above exists, then the coefficients \(c_n\) are determined by \(f\) and its derivatives at \(a\). To see this, recall that within the radius of convergence a power series can be differentiated term by term, and the resulting series has the same radius of convergence as the original one. Setting \(x = a\) in the original series leaves only the term with \(n = 0\), so we obtain:
+A observação principal é que, se existe uma representação da forma escrita acima, então os coeficientes \(c_n\) são determinados por \(f\) e suas derivadas em \(a\). Para ver isso, lembre-se de que, dentro do raio de convergência, uma série de potências pode ser diferenciada termo a termo, e a série resultante tem o mesmo raio de convergência que a original. Fazendo \(x = a\) na série original, resta apenas o termo com \(n = 0\), de modo que obtemos:
 
 \[c_0 = f(a) \]
 
-Differentiating once and then evaluating at \(a\) again eliminates all term except for the one corresponding to \(n = 1\), yielding:
+Diferenciando uma vez e avaliando novamente em \(a\), eliminam-se todos os termos, exceto o correspondente a \(n = 1\), o que resulta em:
 
 \[c_1 = f'(a) \]
 
-Differentiating twice produces a factor \(2 \cdot 1\) in front of \(c_2\), so that:
+Diferenciando duas vezes, surge um fator \(2 \cdot 1\) na frente de \(c_2\), de modo que:
 
 \[c_2 = \frac{f''(a)}{2!} \]
 
-Iterating this procedure, the \(N\)-th derivative of the series evaluated at \(a\) yields a single non-vanishing term, which carries the [factorial](<../factorial/>) \(N!\) and the coefficient \(c_N\). The general formula is therefore:
+Iterando esse procedimento, a \(N\)-ésima derivada da série avaliada em \(a\) produz um único termo não nulo, que carrega o [fatorial](<../factorial/>) \(N!\) e o coeficiente \(c_N\). A fórmula geral é, portanto:
 
 \[c_n = \frac{f^{(n)}(a)}{n!} \]
 
-This computation, which is essentially algebraic once term-by-term differentiation has been justified, is the content of the following statement.
+Esse cálculo, que é essencialmente algébrico uma vez justificada a diferenciação termo a termo, é o conteúdo do enunciado a seguir.
 
-## The Taylor series theorem
+## O teorema da série de Taylor
 
-Let \(f\) be analytic at \(a\), so that there exist coefficients \(c_n\) and a positive radius \(R\) for which, for \(|x-a| < R\) holds:
+Seja \(f\) analítica em \(a\), de modo que existam coeficientes \(c_n\) e um raio positivo \(R\) para os quais, para \(|x-a| < R\), vale:
 
 \[f(x) = \sum_{n=0}^{\infty} c_n (x-a)^n \]
 
-Then the coefficients are given by:
+Então os coeficientes são dados por:
 
 \[c_n = \frac{f^{(n)}(a)}{n!} \qquad n = 0, 1, 2, \dots \]
 
-The representation takes the explicit form:
+A representação assume a forma explícita:
 
 \[f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!} (x-a)^n \]
 
-This expression is called the Taylor series of \(f\) centred at \(a\). When the centre is chosen at the origin (when \(a = 0\)), the series is referred to as the Maclaurin series of \(f\).
+Essa expressão é chamada de série de Taylor de \(f\) centrada em \(a\). Quando o centro é escolhido na origem (quando \(a = 0\)), a série é chamada de série de Maclaurin de \(f\).
 
-> A common source of confusion concerns the meaning of the symbols \(f^{(n)}(a)\). These are real numbers, obtained by computing the \(n\)-th derivative as a function of \(x\) and then evaluating at the centre \(a\). They are not functions of \(x\) and the variable \(x\) appears only through the factors \((x-a)^n\).
+> Uma fonte comum de confusão diz respeito ao significado dos símbolos \(f^{(n)}(a)\). Esses são números reais, obtidos calculando a \(n\)-ésima derivada como função de \(x\) e, em seguida, avaliando no centro \(a\). Eles não são funções de \(x\), e a variável \(x\) aparece apenas por meio dos fatores \((x-a)^n\).
 
-## Taylor polynomials and the formula with remainder
+## Polinômios de Taylor e a fórmula com resto
 
-In practice the infinite series cannot be summed exactly and one truncates it after a finite number of terms. The following polynomial is called the Taylor polynomial of \(f\) of order \(N\) centred at \(a\):
+Na prática, a série infinita não pode ser somada exatamente, e trunca-se após um número finito de termos. O polinômio a seguir é chamado de polinômio de Taylor de \(f\) de ordem \(N\) centrado em \(a\):
 
 \[T_N(x) = \sum_{n=0}^{N} \frac{f^{(n)}(a)}{n!} (x-a)^n \]
 
-The first non-trivial case, corresponding to \(N = 1\), recovers the linear approximation:
+O primeiro caso não trivial, correspondente a \(N = 1\), recupera a aproximação linear:
 
 \[T_1(x) = f(a) + f'(a)(x-a) \]
 
-whose graph is the tangent line to \(f\) at \(a\). Higher-order Taylor polynomials provide successively better local approximations, in the sense that they share with \(f\) an increasing number of [derivatives](<../derivatives/>) at the centre. The discrepancy between the function and its \(N\)-th Taylor polynomial is called the remainder of order \(N\) and is denoted as:
+cujo gráfico é a reta tangente a \(f\) em \(a\). Polinômios de Taylor de ordem superior fornecem aproximações locais sucessivamente melhores, no sentido de que compartilham com \(f\) um número crescente de [derivadas](<../derivatives/>) no centro. A discrepância entre a função e seu polinômio de Taylor de ordem \(N\) é chamada de resto de ordem \(N\) e é denotada por:
 
 \[R_N(x) = f(x) - T_N(x) \]
 
-If \(f\) is of class \(C^{N+1}\) on an interval containing both \(a\) and \(x\), then there exists a point \(\xi\) strictly between \(a\) and \(x\) such that:
+Se \(f\) é de classe \(C^{N+1}\) em um intervalo que contém tanto \(a\) quanto \(x\), então existe um ponto \(\xi\) estritamente entre \(a\) e \(x\) tal que:
 
 \[R_N(x) = \frac{f^{(N+1)}(\xi)}{(N+1)!} (x-a)^{N+1} \]
 
-Saying that the Taylor series of \(f\) converges to \(f\) on an interval is therefore equivalent to saying that \(R_N(x) \to 0\) as \(N \to \infty\) for every \(x\) in that interval.
+Dizer que a série de Taylor de \(f\) converge para \(f\) em um intervalo é, portanto, equivalente a dizer que \(R_N(x) \to 0\) quando \(N \to \infty\) para todo \(x\) nesse intervalo.
 
-> The mere existence of all derivatives of \(f\) at \(a\) is sufficient to write down the Taylor series formally, but it does not guarantee that the series converges to \(f\). The convergence must be checked separately, and this is precisely the role of the remainder.
+> A mera existência de todas as derivadas de \(f\) em \(a\) é suficiente para escrever formalmente a série de Taylor, mas não garante que a série convirja para \(f\). A convergência deve ser verificada separadamente, e esse é precisamente o papel do resto.
 
-## Maclaurin series of the exponential function
+## Série de Maclaurin da função exponencial
 
-Consider the function \(f(x) = e^x\), which satisfies the elementary differential identity \(f'(x) = f(x)\). Every derivative of \(f\) coincides with \(f\) itself and evaluating at the origin, for every \(n \geq 0\), yields:
+Considere a função \(f(x) = e^x\), que satisfaz a identidade diferencial elementar \(f'(x) = f(x)\). Toda derivada de \(f\) coincide com a própria \(f\) e, avaliando na origem, para todo \(n \geq 0\), obtemos:
 
 \[f^{(n)}(0) = e^0 = 1 \]
 
-The Maclaurin coefficients are therefore \(c_n = 1/n!\), and the resulting series is:
+Os coeficientes de Maclaurin são, portanto, \(c_n = 1/n!\), e a série resultante é:
 
 \[e^x = \sum_{n=0}^{\infty} \frac{x^n}{n!} = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots \]
 
-To establish convergence for every real \(x\) it suffices to apply the ratio test to the absolute values of the terms:
+Para estabelecer a convergência para todo \(x\) real, basta aplicar o teste da razão aos valores absolutos dos termos:
 
 \[\lim_{n \to \infty} \left| \frac{x^{n+1}/(n+1)!}{x^n/n!} \right| = \lim_{n \to \infty} \frac{|x|}{n+1} = 0 \]
 
-Since the limit is zero regardless of \(x\), the series converges absolutely on the whole real line, and one can verify through the Lagrange remainder that its sum is precisely \(e^x\).
+Como o limite é zero independentemente de \(x\), a série converge absolutamente em toda a reta real, e pode-se verificar, por meio do resto de Lagrange, que sua soma é precisamente \(e^x\).
 
-## Maclaurin series of sine and cosine
+## Série de Maclaurin do seno e do cosseno
 
-The functions [sine](<../sine-function/>) and [cosine](<../cosine-function/>) are perhaps the most instructive example because their derivatives cycle through a period of length four. For \(f(x) = \sin x\) we have:
+As funções [seno](<../sine-function/>) e [cosseno](<../cosine-function/>) são talvez o exemplo mais instrutivo, porque suas derivadas se repetem em um ciclo de comprimento quatro. Para \(f(x) = \sin x\), temos:
 
 \[\begin{aligned} f(x) &= \sin x \\\\[6pt] f'(x) &= \cos x \\\\[6pt] f''(x) &= -\sin x \\\\[6pt] f^{\prime''}(x) &= -\cos x \end{aligned} \]
 
-From the fourth derivative onwards the pattern repeats. Evaluating at the origin we obtain the following sequence:
+A partir da quarta derivada, o padrão se repete. Avaliando na origem, obtemos a seguinte sequência:
 
 \[0, 1, 0, -1, 0, 1, 0, -1, \dots\]
 
-So that all even-indexed coefficients vanish and the odd-indexed ones alternate in sign. Substituting into the general formula gives:
+De modo que todos os coeficientes de índice par se anulam e os de índice ímpar alternam em sinal. Substituindo na fórmula geral, obtemos:
 
 \[\sin x = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n+1}}{(2n+1)!} = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots \]
 
-An analogous computation, starting from \(f(x) = \cos x\), yields:
+Um cálculo análogo, partindo de \(f(x) = \cos x\), fornece:
 
 \[\cos x = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n}}{(2n)!} = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \cdots \]
 
-The ratio test, applied as in the case of the exponential, shows that both series converge for every real \(x\). Note that the same series interpreted with [complex arguments](<../complex-numbers-introduction/>) are the foundation of Euler’s identity \(e^{ix} = \cos x + i \sin x\), but this connection lies beyond the scope of the present discussion.
+O teste da razão, aplicado como no caso da exponencial, mostra que ambas as séries convergem para todo \(x\) real. Observe que as mesmas séries, interpretadas com [argumentos complexos](<../complex-numbers-introduction/>), são a base da identidade de Euler \(e^{ix} = \cos x + i \sin x\), mas essa conexão está além do escopo da presente discussão.
 
-> The fact that the Maclaurin series of \(\sin x\) contains only odd powers, and that of \(\cos x\) only even powers, is a manifestation of the [parity](<../even-and-odd-functions/>) of these functions: \(\sin\) is odd and \(\cos\) is even.
+> O fato de que a série de Maclaurin de \(\sin x\) contém apenas potências ímpares, e a de \(\cos x\) apenas potências pares, é uma manifestação da [paridade](<../even-and-odd-functions/>) dessas funções: \(\sin\) é ímpar e \(\cos\) é par.
 
-## Maclaurin series of the logarithm
+## Série de Maclaurin do logaritmo
 
-The [logarithmic function](<../logarithmic-function/>) presents an additional subtlety, because \(\ln x\) is not defined at the origin. To obtain a Maclaurin series we therefore consider the shifted function \(f(x) = \ln(1+x)\), which is well defined and infinitely differentiable on the interval \((-1, +\infty)\). Computing successive derivatives we find:
+A [função logarítmica](<../logarithmic-function/>) apresenta uma sutileza adicional, porque \(\ln x\) não está definida na origem. Para obter uma série de Maclaurin, consideramos, portanto, a função deslocada \(f(x) = \ln(1+x)\), que está bem definida e é infinitamente diferenciável no intervalo \((-1, +\infty)\). Calculando as derivadas sucessivas, encontramos:
 
-\[f^{(n)}(x) = (-1)^{n-1} \frac{(n-1)!}{(1+x)^n} \qquad \text{for } n \geq 1 \]
+\[f^{(n)}(x) = (-1)^{n-1} \frac{(n-1)!}{(1+x)^n} \qquad \text{para } n \geq 1 \]
 
-Evaluating at the origin yields \(f^{(n)}(0) = (-1)^{n-1} (n-1)!\). The corresponding coefficients are \(c_n = (-1)^{n-1}/n\), and the Maclaurin series reads:
+Avaliando na origem, obtemos \(f^{(n)}(0) = (-1)^{n-1} (n-1)!\). Os coeficientes correspondentes são \(c_n = (-1)^{n-1}/n\), e a série de Maclaurin é:
 
 \[\ln(1+x) = \sum_{n=1}^{\infty} (-1)^{n-1} \frac{x^n}{n} = x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \cdots \]
 
-The ratio test shows that the radius of convergence is exactly equal to 1, and a more delicate analysis at the boundary establishes convergence at \(x = 1\), with the celebrated identity:
+O teste da razão mostra que o raio de convergência é exatamente igual a 1, e uma análise mais delicada na fronteira estabelece a convergência em \(x = 1\), com a célebre identidade:
 
 \[\ln 2 = 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots\]
 
-## The binomial series
+## A série binomial
 
-A further fundamental example is provided by the function \(f(x) = (1+x)^{\alpha}\), where \(\alpha\) is an arbitrary real exponent. When \(\alpha\) is a non-negative [integer](<../integers/>) the function is a polynomial and the Maclaurin series reduces to the binomial expansion of Newton. For a general real exponent the situation is more interesting, since the series is infinite and its convergence depends on the magnitude of \(x\). Successive differentiation gives:
+Um outro exemplo fundamental é fornecido pela função \(f(x) = (1+x)^{\alpha}\), em que \(\alpha\) é um expoente real arbitrário. Quando \(\alpha\) é um [inteiro](<../integers/>) não negativo, a função é um polinômio e a série de Maclaurin se reduz à expansão binomial de Newton. Para um expoente real geral, a situação é mais interessante, pois a série é infinita e sua convergência depende do módulo de \(x\). A diferenciação sucessiva fornece:
 
 \[f^{(n)}(x) = \alpha (\alpha - 1) \cdots (\alpha - n + 1) (1+x)^{\alpha - n} \]
 
-Evaluation at the origin yields the generalised [binomial coefficients](<../binomial-coefficient/>):
+A avaliação na origem fornece os [coeficientes binomiais](<../binomial-coefficient/>) generalizados:
 
 \[\binom{\alpha}{n} = \frac{\alpha (\alpha - 1) \cdots (\alpha - n + 1)}{n!} \]
 
-The Maclaurin series therefore takes the form:
+A série de Maclaurin assume, portanto, a forma:
 
 \[(1+x)^{\alpha} = \sum_{n=0}^{\infty} \binom{\alpha}{n} x^n \]
 
-> Note that one can show that it converges to \((1+x)^{\alpha}\) on the open interval \(|x| < 1\).
+> Observe que se pode mostrar que ela converge para \((1+x)^{\alpha}\) no intervalo aberto \(|x| < 1\).
 
-## Example
+## Exemplo
 
-To appreciate the practical strength of the method we compute an approximation of \(\sin(10^{\circ})\). Trigonometric arguments must first be expressed in radians, so we write
+Para apreciar a força prática do método, calculamos uma aproximação de \(\sin(10^{\circ})\). Argumentos trigonométricos devem primeiro ser expressos em radianos, então escrevemos
 
 \[10^{\circ} = \frac{\pi}{180} \cdot 10 = \frac{\pi}{18} \]
 
-The value \(\pi/18\) is approximately 0.1745, which is small enough to expect rapid convergence of the Maclaurin series. Truncating after the cubic term we obtain:
+O valor \(\pi/18\) é aproximadamente 0,1745, que é pequeno o suficiente para se esperar convergência rápida da série de Maclaurin. Truncando após o termo cúbico, obtemos:
 
-\[\sin!\left(\tfrac{\pi}{18}\right) \approx \frac{\pi}{18} - \frac{1}{3!} \left(\frac{\pi}{18}\right)^3 \]
+\[\sin\!\left(\tfrac{\pi}{18}\right) \approx \frac{\pi}{18} - \frac{1}{3!} \left(\frac{\pi}{18}\right)^3 \]
 
-Substituting a sufficiently accurate value of \(\pi\) and performing the arithmetic, the Taylor polynomial of order three already yields \(\sin(10^{\circ}) \approx 0.173648\), in agreement with the true value to five decimal places.
+Substituindo um valor suficientemente preciso de \(\pi\) e realizando a aritmética, o polinômio de Taylor de ordem três já fornece \(\sin(10^{\circ}) \approx 0,173648\), em concordância com o valor verdadeiro até a quinta casa decimal.
 
-## Choice of the centre
+## Escolha do centro
 
-An essential aspect of the method concerns the choice of the centre \(a\) of the expansion. The choice is constrained by three requirements that must be balanced against one another:
+Um aspecto essencial do método diz respeito à escolha do centro \(a\) da expansão. A escolha é restringida por três requisitos que devem ser equilibrados entre si:
 
-  * the function must be analytic at \(a.\)
-  * the value \(f(a)\) and the derivatives \(f^{(n)}(a)\) must be computable in closed form.
-  * the distance \(|x - a|\) must be small enough to fall within the radius of convergence and to ensure rapid decay of the terms.
+  * a função deve ser analítica em \(a.\)
+  * o valor \(f(a)\) e as derivadas \(f^{(n)}(a)\) devem ser calculáveis em forma fechada.
+  * a distância \(|x - a|\) deve ser pequena o suficiente para estar dentro do raio de convergência e garantir o decaimento rápido dos termos.
 
 
-To illustrate this point, suppose we wish to compute \(\sqrt{2}\) by means of the Taylor series of \(f(x) = \sqrt{x}\). The candidate \(a = 0\) is excluded, because \(\sqrt{x}\) is not analytic at the origin: a series in non-negative powers of \(x\) would force the function to be defined for negative arguments, which is impossible.
+Para ilustrar esse ponto, suponha que desejamos calcular \(\sqrt{2}\) por meio da série de Taylor de \(f(x) = \sqrt{x}\). O candidato \(a = 0\) é excluído, porque \(\sqrt{x}\) não é analítica na origem: uma série em potências não negativas de \(x\) forçaria a função a estar definida para argumentos negativos, o que é impossível.
 
-The choice \(a = 1\) gives convergent derivatives, but the distance \(|2 - 1| = 1\) coincides with the radius of convergence and the series converges extremely slowly. The choice \(a = 2\) is circular, since computing \(f(2)\) is exactly the problem we wish to solve. A compromise is \(a = 9/4\), because \(\sqrt{9/4} = 3/2\) is rational, the distance \(|2 - 9/4| = 1/4\) is small, and the derivatives can be evaluated explicitly. With this choice the partial sums of the Taylor series converge to \(\sqrt{2}\) at a satisfactory rate, and a few terms suffice to obtain five-digit accuracy.
+A escolha \(a = 1\) fornece derivadas convergentes, mas a distância \(|2 - 1| = 1\) coincide com o raio de convergência e a série converge extremamente devagar. A escolha \(a = 2\) é circular, pois calcular \(f(2)\) é exatamente o problema que desejamos resolver. Um compromisso é \(a = 9/4\), porque \(\sqrt{9/4} = 3/2\) é racional, a distância \(|2 - 9/4| = 1/4\) é pequena e as derivadas podem ser avaliadas explicitamente. Com essa escolha, as somas parciais da série de Taylor convergem para \(\sqrt{2}\) a uma taxa satisfatória, e alguns termos bastam para obter precisão de cinco dígitos.
 
-The result of this construction is that \(\sqrt{2} \approx 1.41421\), already attained by the Taylor polynomial of order four centred at \(9/4\).
+O resultado dessa construção é que \(\sqrt{2} \approx 1,41421\), já alcançado pelo polinômio de Taylor de ordem quatro centrado em \(9/4\).
 
-## Smooth functions that are not analytic
+## Funções suaves que não são analíticas
 
-It is natural to wonder whether infinite differentiability alone is enough to guarantee that a function coincides with the sum of its Taylor series. The answer is negative, and the standard counterexample is the function:
+É natural se perguntar se a diferenciabilidade infinita, por si só, é suficiente para garantir que uma função coincida com a soma de sua série de Taylor. A resposta é negativa, e o contraexemplo padrão é a função:
 
-\[f(x) = \begin{cases} e^{-1/x^2} & \text{if } x \neq 0 \\\\[6pt] 0 & \text{if } x = 0\end{cases} \]
+\[f(x) = \begin{cases} e^{-1/x^2} & \text{se } x \neq 0 \\\\[6pt] 0 & \text{se } x = 0\end{cases} \]
 
-A direct computation, based on the fact that exponentials decay faster than any polynomial growth, shows that all derivatives of \(f\) at the origin are equal to zero. Consequently the Maclaurin series of \(f\) is identically zero,
+Um cálculo direto, baseado no fato de que as exponenciais decaem mais rápido do que qualquer crescimento polinomial, mostra que todas as derivadas de \(f\) na origem são iguais a zero. Consequentemente, a série de Maclaurin de \(f\) é identicamente nula,
 
 \[\sum_{n=0}^{\infty} \frac{f^{(n)}(0)}{n!} x^n = 0 \]
 
-Yet the function itself takes strictly positive values for every \(x \neq 0\). The Taylor series exists, converges everywhere, but does not represent the function except at the single point \(x = 0\). This phenomenon clarifies once more that analyticity is a stronger property than \(C^{\infty}\) regularity, and that the Lagrange remainder cannot be ignored.
+No entanto, a própria função assume valores estritamente positivos para todo \(x \neq 0\). A série de Taylor existe, converge em toda parte, mas não representa a função, exceto no único ponto \(x = 0\). Esse fenômeno esclarece mais uma vez que a analiticidade é uma propriedade mais forte do que a regularidade \(C^{\infty}\), e que o resto de Lagrange não pode ser ignorado.
 
-## Applications
+## Aplicações
 
-The range of applications of Taylor series extends far beyond the numerical evaluation of functions. Three classes of problems deserve to be mentioned at least briefly.
+O alcance das aplicações das séries de Taylor vai muito além da avaliação numérica de funções. Três classes de problemas merecem ser mencionadas, ao menos brevemente.
 
-The first concerns the computation of [limits of indeterminate form](<../indeterminate-forms/>). Replacing each factor of an expression by a Taylor polynomial of suitable order often reveals the dominant behaviour and resolves indeterminacies of type \(0/0\) without recourse to repeated applications of de l’Hôpital’s rule. For instance, the well-known limit \(\lim_{x \to 0} (\sin x)/x = 1\) follows immediately from the Maclaurin series of the sine, since \((\sin x)/x = 1 - x^2/6 + O(x^4)\) tends to 1 as \(x \to 0\).
+A primeira diz respeito ao cálculo de [limites de formas indeterminadas](<../indeterminate-forms/>). Substituir cada fator de uma expressão por um polinômio de Taylor de ordem adequada frequentemente revela o comportamento dominante e resolve indeterminações do tipo \(0/0\) sem recorrer a aplicações repetidas da regra de l'Hôpital. Por exemplo, o conhecido limite \(\lim_{x \to 0} (\sin x)/x = 1\) decorre imediatamente da série de Maclaurin do seno, pois \((\sin x)/x = 1 - x^2/6 + O(x^4)\) tende a 1 quando \(x \to 0\).
 
-The second class concerns the integration of functions whose antiderivatives cannot be expressed in elementary terms. The following [integrals](<../integrals/>) have no representation in closed form:
+A segunda classe diz respeito à integração de funções cujas primitivas não podem ser expressas em termos elementares. As seguintes [integrais](<../integrals/>) não têm representação em forma fechada:
 
-\[\int e^{-x^2}\, dx \qquad \text{and} \qquad \int \frac{\sin x}{x}\, dx \]
+\[\int e^{-x^2}\, dx \qquad \text{e} \qquad \int \frac{\sin x}{x}\, dx \]
 
-Their integrands admit Maclaurin series that can be integrated term by term, producing series representations of the antiderivatives that are perfectly suited for numerical evaluation.
+Seus integrandos admitem séries de Maclaurin que podem ser integradas termo a termo, produzindo representações em série das primitivas que são perfeitamente adequadas para avaliação numérica.
 
-The third class concerns the resolution of differential equations by series methods. Seeking a solution in the form of a power series and substituting into the equation produces a recurrence relation for the coefficients, which in many cases can be solved explicitly. Several special functions of mathematical physics, including the Bessel and Legendre functions, are most naturally defined in this way.
+A terceira classe diz respeito à resolução de equações diferenciais por métodos de séries. Buscar uma solução na forma de uma série de potências e substituir na equação produz uma relação de recorrência para os coeficientes, que em muitos casos pode ser resolvida explicitamente. Várias funções especiais da física matemática, incluindo as funções de Bessel e de Legendre, são mais naturalmente definidas dessa maneira.
 
-> We close with a remark of a more conceptual nature. The Taylor series construction shows that the entire global behaviour of an analytic function is encoded in the sequence of its derivatives at a single point. This rigidity is one of the defining features of the analytic category and has no counterpart among smooth functions, where local data and global behaviour are to a large extent independent. The same rigidity reappears, in an even more striking form, in the theory of holomorphic functions of a complex variable, where it leads to the principle of analytic continuation and to the celebrated identity theorem. The real-variable Taylor series presented here is the elementary face of a phenomenon that pervades large portions of modern analysis.
+> Encerramos com uma observação de natureza mais conceitual. A construção da série de Taylor mostra que todo o comportamento global de uma função analítica está codificado na sequência de suas derivadas em um único ponto. Essa rigidez é uma das características definidoras da categoria analítica e não tem contrapartida entre as funções suaves, em que os dados locais e o comportamento global são, em grande medida, independentes. A mesma rigidez reaparece, de forma ainda mais marcante, na teoria das funções holomorfas de uma variável complexa, em que conduz ao princípio da continuação analítica e ao célebre teorema da identidade. A série de Taylor de variável real apresentada aqui é a face elementar de um fenômeno que permeia grandes porções da análise moderna.
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, em que cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Expert
+Especialista
 
 3
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Derivatives](https://algebrica.org/derivatives/), [Limits](https://algebrica.org/limits/), [Power Series](https://algebrica.org/power-series/), are required as prerequisites for this entry.
+Os seguintes conceitos, [Derivadas](https://algebrica.org/derivatives/), [Limites](https://algebrica.org/limits/), [Séries de potências](https://algebrica.org/power-series/), são exigidos como pré-requisitos para este verbete.

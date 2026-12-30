@@ -1,21 +1,21 @@
-# Integral closure
+# Fecho integral
 
-The integral closure of a domain consists of the elements satisfying a monic polynomial over it. Integrally closed domains are normal.
+O fecho integral de um domínio consiste nos elementos que satisfazem um polinômio mônico sobre ele. Domínios integralmente fechados são normais.
 
-## Definition
+## Definição
 
-An element is integral when it is a root of a monic polynomial with coefficients in the base ring.
+Um elemento é integral quando é raiz de um polinômio mônico com coeficientes no anel base.
 
-## Normal domains
+## Domínios normais
 
-A domain is normal when it equals its integral closure in its fraction field.
+Um domínio é normal quando é igual ao seu fecho integral em seu corpo de frações.
 
-## Quadratic orders
+## Ordens quadráticas
 
-The ring of integers of a quadratic field has rank two over the integers.
+O anel de inteiros de um corpo quadrático tem posto dois sobre os inteiros.
 
-To check your understanding, write a monic polynomial, pass to fractions and choose a basis.
+Para verificar seu entendimento, escreva um polinômio mônico, passe para frações e escolha uma base.
 
-Integral closure repairs missing algebraic integers.
+O fecho integral corrige inteiros algébricos ausentes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

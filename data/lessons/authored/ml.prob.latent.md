@@ -1,21 +1,21 @@
-# Latent variable models
+# Modelos de variáveis latentes
 
-A latent variable model explains observations through unobserved factors. Marginalising those factors couples the data and makes the likelihood intractable in most interesting cases.
+Um modelo de variáveis latentes explica as observações por meio de fatores não observados. Marginalizar esses fatores acopla os dados e torna a verossimilhança intratável na maioria dos casos interessantes.
 
-## The marginal likelihood
+## A verossimilhança marginal
 
-The likelihood integrates the joint over the latent variables. The integral has no closed form once the model is nonlinear.
+A verossimilhança integra a conjunta sobre as variáveis latentes. A integral não tem forma fechada quando o modelo é não linear.
 
-## Parameter counting
+## Contagem de parâmetros
 
-A model with latent dimension \(d\) and observation dimension \(m\) has a parameter count that grows with both. That count sets the capacity of the model.
+Um modelo com dimensão latente \(d\) e dimensão de observação \(m\) tem uma contagem de parâmetros que cresce com ambas. Essa contagem define a capacidade do modelo.
 
-## Inference
+## Inferência
 
-Expectation-maximisation or variational inference fills the gap left by the intractable integral. Both alternate between inferring the latents and updating the parameters.
+A maximização da esperança ou a inferência variacional preenche a lacuna deixada pela integral intratável. Ambas alternam entre inferir as variáveis latentes e atualizar os parâmetros.
 
-To check your understanding, write the integral, count the parameters and run an E step.
+Para verificar sua compreensão, escreva a integral, conte os parâmetros e execute um passo E.
 
-Latent variables buy structure at the price of an integral.
+As variáveis latentes compram estrutura ao preço de uma integral.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,27 +1,27 @@
-# Trigonometric limits
+# Limites trigonométricos
 
-This lesson develops trigonometric limits through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve os limites trigonométricos por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## The fundamental sine limit
+## O limite fundamental do seno
 
-The limit of sine of x divided by x as x approaches zero is one. The angle must be measured in radians for this limit to hold.
+O limite de seno de x dividido por x quando x tende a zero é um. O ângulo deve ser medido em radianos para que esse limite seja válido.
 
-The result follows from comparing the areas of a triangle, a sector and a larger triangle. It is the foundation for the derivatives of the trigonometric functions.
+O resultado decorre da comparação entre as áreas de um triângulo, um setor circular e um triângulo maior. É a base para as derivadas das funções trigonométricas.
 
-A common error is to use degrees. In degrees the limit is pi divided by one hundred eighty, so always convert before applying the rule.
+Um erro comum é usar graus. Em graus, o limite é pi dividido por cento e oitenta, então sempre converta antes de aplicar a regra.
 
-## Scaling the argument
+## Escalando o argumento
 
-If the argument is k times x, the limit of sine of k x divided by x is k. The factor appears because the argument and the denominator must be matched.
+Se o argumento é k vezes x, o limite de seno de k x dividido por x é k. O fator aparece porque o argumento e o denominador devem ser compatibilizados.
 
-For a ratio of two scaled sines, the limit is the ratio of the two scale factors. The constants must be nonzero for the division to make sense.
+Para uma razão entre dois senos escalados, o limite é a razão entre os dois fatores de escala. As constantes devem ser diferentes de zero para que a divisão faça sentido.
 
-Multiply and divide by the missing factor rather than guessing. The algebraic step makes the cancellation visible.
+Multiplique e divida pelo fator que falta em vez de adivinhar. O passo algébrico torna o cancelamento visível.
 
-## Related trigonometric limits
+## Limites trigonométricos relacionados
 
-The limit of one minus cosine of x divided by x squared is one half. The limit of tangent of x divided by x is one.
+O limite de um menos cosseno de x dividido por x ao quadrado é um meio. O limite de tangente de x dividido por x é um.
 
-These follow from the fundamental sine limit and the Pythagorean identity. They are used when differentiating sine, cosine and tangent from the definition.
+Esses resultados decorrem do limite fundamental do seno e da identidade fundamental. Eles são usados ao diferenciar seno, cosseno e tangente a partir da definição.
 
-Combine the limits with the limit laws. A product or quotient of trigonometric expressions can often be reduced to known pieces.
+Combine os limites com as leis dos limites. Um produto ou quociente de expressões trigonométricas pode muitas vezes ser reduzido a partes conhecidas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Clustering toward the ends",
-    "section": "Clustering toward the ends",
+    "label": "Concentração nas extremidades",
+    "section": "Agrupamento em direção às extremidades",
     "subgoals": [
-      "Note where equally spaced nodes are sparse",
-      "Apply the cosine spacing rule",
-      "Cluster the nodes at the ends"
+      "Observe onde os nós igualmente espaçados são escassos",
+      "Aplique a regra de espaçamento pelo cosseno",
+      "Concentre os nós nas extremidades"
     ]
   },
   {
-    "label": "Worked: a bounded error",
-    "section": "Worked: a bounded error",
+    "label": "Resolvido: um erro limitado",
+    "section": "Resolvido: um erro limitado",
     "subgoals": [
-      "Minimise the maximum of the node product",
-      "Recognise the minimax polynomial",
-      "Get a bounded error"
+      "Minimize o máximo do produto dos nós",
+      "Reconheça o polinômio minimax",
+      "Obtenha um erro limitado"
     ]
   },
   {
-    "label": "From theory to practice",
-    "section": "From theory to practice",
+    "label": "Da teoria à prática",
+    "section": "Da teoria à prática",
     "subgoals": [
-      "Place sample points with the cosine rule",
-      "Reuse them for quadrature",
-      "Approximate smooth functions accurately"
+      "Posicione os pontos de amostragem com a regra do cosseno",
+      "Reutilize-os para quadratura",
+      "Aproxime funções suaves com precisão"
     ]
   }
 ]

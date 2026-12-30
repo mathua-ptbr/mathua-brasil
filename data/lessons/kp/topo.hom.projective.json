@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Check the parity of the dimension",
-      "Compute the projective plane",
-      "Compute three dimensions"
+      "Verificar a paridade da dimensão",
+      "Calcular o plano projetivo",
+      "Calcular três dimensões"
     ]
   },
   {
-    "label": "The first homology",
-    "section": "The first homology",
+    "label": "A primeira homologia",
+    "section": "A primeira homologia",
     "subgoals": [
-      "Read the torsion order",
-      "Check the projective plane",
-      "Check four dimensions"
+      "Ler a ordem de torção",
+      "Verificar o plano projetivo",
+      "Verificar quatro dimensões"
     ]
   },
   {
-    "label": "Modulo two coefficients",
-    "section": "Modulo two coefficients",
+    "label": "Coeficientes módulo dois",
+    "section": "Coeficientes módulo dois",
     "subgoals": [
-      "Count the degrees",
-      "Add one",
-      "Check the projective plane"
+      "Contar os graus",
+      "Somar um",
+      "Verificar o plano projetivo"
     ]
   }
 ]

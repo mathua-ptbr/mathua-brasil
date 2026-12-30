@@ -1,29 +1,29 @@
 [
   {
-    "label": "The line through the middle",
-    "section": "The line through the middle",
+    "label": "A reta que passa pelo meio",
+    "section": "A reta que passa pelo meio",
     "subgoals": [
-      "Describe least squares",
-      "Minimise the squared distances",
-      "See why a formula exists"
+      "Descrever mínimos quadrados",
+      "Minimizar as distâncias ao quadrado",
+      "Entender por que existe uma fórmula"
     ]
   },
   {
-    "label": "The formulas",
-    "section": "The formulas",
+    "label": "As fórmulas",
+    "section": "As fórmulas",
     "subgoals": [
-      "Write the slope formula",
-      "Use the point of averages",
-      "Check the fit through the mean"
+      "Escrever a fórmula do coeficiente angular",
+      "Usar o ponto das médias",
+      "Verificar o ajuste pela média"
     ]
   },
   {
-    "label": "Why squared",
-    "section": "Why squared",
+    "label": "Por que ao quadrado",
+    "section": "Por que ao quadrado",
     "subgoals": [
-      "Explain why squares are used",
-      "Name the outlier weakness",
-      "Contrast with absolute error"
+      "Explicar por que se usam quadrados",
+      "Nomear a fragilidade diante de valores atípicos",
+      "Contrastar com o erro absoluto"
     ]
   }
 ]

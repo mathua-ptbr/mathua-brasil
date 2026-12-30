@@ -1,29 +1,29 @@
 [
   {
-    "label": "The denominator",
-    "section": "The denominator",
+    "label": "O denominador",
+    "section": "O denominador",
     "subgoals": [
-      "Average squared gradients",
-      "Take the root",
-      "Scale each coordinate"
+      "Média dos quadrados dos gradientes",
+      "Extrair a raiz",
+      "Escalar cada coordenada"
     ]
   },
   {
-    "label": "The decay",
-    "section": "The decay",
+    "label": "O decaimento",
+    "section": "O decaimento",
     "subgoals": [
-      "Choose a long memory",
-      "React to spikes",
-      "Smooth the denominator"
+      "Escolher uma memória longa",
+      "Reagir a picos",
+      "Suavizar o denominador"
     ]
   },
   {
-    "label": "Comparison with Adagrad",
-    "section": "Comparison with Adagrad",
+    "label": "Comparação com o Adagrad",
+    "section": "Comparação com o Adagrad",
     "subgoals": [
-      "Forget old squares",
-      "Avoid a vanishing step",
-      "Keep scaling per coordinate"
+      "Esquecer quadrados antigos",
+      "Evitar um passo que tende a zero",
+      "Manter o escalonamento por coordenada"
     ]
   }
 ]

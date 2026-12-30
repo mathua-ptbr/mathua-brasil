@@ -1,29 +1,29 @@
 [
   {
-    "label": "Average power and energy over time",
-    "section": "Average power and energy over time",
+    "label": "Potência média e energia ao longo do tempo",
+    "section": "Potência média e energia ao longo do tempo",
     "subgoals": [
-      "Compute average power P_avg = W / Delta t from mechanical work and elapsed duration",
-      "Calculate final speed of a body accelerated from rest by constant power over time t",
-      "Convert between energy in joules, power in watts and duration in seconds"
+      "Calcular a potência média P_avg = W / Delta t a partir do trabalho mecânico e do intervalo de tempo decorrido",
+      "Calcular a velocidade final de um corpo acelerado a partir do repouso por potência constante ao longo do tempo t",
+      "Converter entre energia em joules, potência em watts e duração em segundos"
     ]
   },
   {
-    "label": "Instantaneous power as force times velocity",
-    "section": "Instantaneous power as force times velocity",
+    "label": "Potência instantânea como força vezes velocidade",
+    "section": "Potência instantânea como força vezes velocidade",
     "subgoals": [
-      "Evaluate instantaneous power P = F dot v for steady lifting, towing or hill climbing",
-      "Calculate cubic power scaling P = c v^3 for steady cruising against quadratic drag",
-      "Determine required traction force F = P / v at a specified operating speed"
+      "Calcular a potência instantânea P = F dot v para elevação, reboque ou subida de rampa em regime constante",
+      "Calcular a escala cúbica de potência P = c v^3 para cruzeiro constante contra arrasto quadrático",
+      "Determinar a força de tração necessária F = P / v em uma velocidade de operação especificada"
     ]
   },
   {
-    "label": "Mechanical efficiency and parasitic losses",
-    "section": "Mechanical efficiency and parasitic losses",
+    "label": "Eficiência mecânica e perdas parasitas",
+    "section": "Eficiência mecânica e perdas parasitas",
     "subgoals": [
-      "Compute input power P_in = P_out / eta or output power from efficiency ratio eta",
-      "Calculate dissipated loss power P_loss = P_in - P_out across a mechanical drive",
-      "Verify that physical efficiency always satisfies 0 <= eta <= 1"
+      "Calcular a potência de entrada P_in = P_out / eta ou a potência de saída a partir da razão de eficiência eta",
+      "Calcular a potência de perda dissipada P_loss = P_in - P_out em um acionamento mecânico",
+      "Verificar que a eficiência física sempre satisfaz 0 <= eta <= 1"
     ]
   }
 ]

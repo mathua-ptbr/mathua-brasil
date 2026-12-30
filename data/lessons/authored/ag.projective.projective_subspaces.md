@@ -1,33 +1,33 @@
-# Projective subspaces and incidence
+# Subespaços projetivos e incidência
 
-Projective subspaces are the images of linear subspaces of the ambient vector space. Their dimension is one less than the vector-space dimension, a shift that causes intersection invariants to behave differently from affine linear algebra. Incidence between projective subspaces is governed by dimension counting, and over finite fields projective subspaces provide exact point counts and concrete checks of incidence inequalities.
+Subespaços projetivos são as imagens de subespaços lineares do espaço vetorial ambiente. Sua dimensão é uma unidade menor que a dimensão do espaço vetorial, um deslocamento que faz com que os invariantes de interseção se comportem de maneira diferente da álgebra linear afim. A incidência entre subespaços projetivos é regida pela contagem de dimensões e, sobre corpos finitos, os subespaços projetivos fornecem contagens exatas de pontos e verificações concretas das desigualdades de incidência.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be a field and let $W\subset k^{n+1}$ be a nonzero linear subspace of dimension $r+1$. The projective subspace associated with $W$ is
+Seja $k$ um corpo e seja $W\subset k^{n+1}$ um subespaço linear não nulo de dimensão $r+1$. O subespaço projetivo associado a $W$ é
 $$\mathbb{P}(W)=\{[x]:x\in W\setminus\{0\}\}\subset\mathbb{P}^n_k,$$
-and it has projective dimension $r$. Equivalently a projective subspace is the common zero locus in $\mathbb{P}^n_k$ of a finite list of homogeneous linear forms of rank $n-r$.
+e tem dimensão projetiva $r$. Equivalentemente, um subespaço projetivo é o lugar geométrico dos zeros comuns em $\mathbb{P}^n_k$ de uma lista finita de formas lineares homogêneas de posto $n-r$.
 
-**Definition.** The codimension of $\mathbb{P}(W)$ in $\mathbb{P}^n_k$ is $n-r$. The hyperplane is the case $r=n-1$. Two projective subspaces are incident when their intersection is nonempty. A point $[x]$ lies in $\mathbb{P}(W)$ precisely when the homogeneous vector $x$ lies in $W$.
+**Definição.** A codimensão de $\mathbb{P}(W)$ em $\mathbb{P}^n_k$ é $n-r$. O hiperplano é o caso $r=n-1$. Dois subespaços projetivos são incidentes quando sua interseção é não vazia. Um ponto $[x]$ pertence a $\mathbb{P}(W)$ precisamente quando o vetor homogêneo $x$ pertence a $W$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $L_1=\mathbb{P}(W_1)$ and $L_2=\mathbb{P}(W_2)$ be projective subspaces of $\mathbb{P}^n_k$ with dimensions $r$ and $s$. If their intersection is nonempty then
+**Teorema.** Sejam $L_1=\mathbb{P}(W_1)$ e $L_2=\mathbb{P}(W_2)$ subespaços projetivos de $\mathbb{P}^n_k$ com dimensões $r$ e $s$. Se sua interseção é não vazia, então
 $$\dim(L_1\cap L_2)\ge r+s-n.$$
-In particular any two projective lines in $\mathbb{P}^2_k$ meet, while in $\mathbb{P}^3_k$ lines may be disjoint. Over $\mathbb{F}_q$ a projective subspace of dimension $r$ has $(q^{r+1}-1)/(q-1)=1+q+\dots+q^r$ points.
+Em particular, quaisquer duas retas projetivas em $\mathbb{P}^2_k$ se encontram, enquanto em $\mathbb{P}^3_k$ as retas podem ser disjuntas. Sobre $\mathbb{F}_q$, um subespaço projetivo de dimensão $r$ tem $(q^{r+1}-1)/(q-1)=1+q+\dots+q^r$ pontos.
 
-**Proof sketch.** The intersection $\mathbb{P}(W_1)\cap\mathbb{P}(W_2)=\mathbb{P}(W_1\cap W_2)$ when $W_1\cap W_2\neq\{0\}$. By the dimension formula for vector subspaces,
+**Esboço da demonstração.** A interseção $\mathbb{P}(W_1)\cap\mathbb{P}(W_2)=\mathbb{P}(W_1\cap W_2)$ quando $W_1\cap W_2\neq\{0\}$. Pela fórmula da dimensão para subespaços vetoriais,
 $$\dim(W_1\cap W_2)=\dim W_1+\dim W_2-\dim(W_1+W_2)\ge (r+1)+(s+1)-(n+1)=r+s+1-n.$$
-Subtracting one for projectivization gives $\dim\mathbb{P}(W_1\cap W_2)\ge r+s-n$. When $r=s=1$ and $n=2$ the lower bound is 0, so the intersection cannot be empty. The finite-field point count repeats the vector-space count from projective space inside dimension $r$. This derivation shows the extra plus one that distinguishes projective incidence from affine incidence of vector subspaces.
+Subtraindo um pela projetivização, obtém-se $\dim\mathbb{P}(W_1\cap W_2)\ge r+s-n$. Quando $r=s=1$ e $n=2$, o limite inferior é 0, de modo que a interseção não pode ser vazia. A contagem de pontos sobre corpos finitos repete a contagem do espaço vetorial a partir do espaço projetivo dentro da dimensão $r$. Essa derivação mostra o "mais um" extra que distingue a incidência projetiva da incidência afim de subespaços vetoriais.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** In $\mathbb{P}^2_k$ the two lines $L_1=V(x_0)$ and $L_2=V(x_1)$ are defined by homogeneous linear equations of rank one each. Their intersection requires $x_0=x_1=0$, so it is the single point $[0:0:1]$ of dimension 0. Over $\mathbb{F}_3$ the line $L_1=V(x_0)$ has projective dimension 1, hence $(3^2-1)/(3-1)=4$ points, namely $[0:1:0],[0:0:1],[0:1:1],[0:1:2]$.
+**Exemplo resolvido.** Em $\mathbb{P}^2_k$, as duas retas $L_1=V(x_0)$ e $L_2=V(x_1)$ são definidas por equações lineares homogêneas de posto um cada. Sua interseção exige $x_0=x_1=0$, logo é o único ponto $[0:0:1]$ de dimensão 0. Sobre $\mathbb{F}_3$, a reta $L_1=V(x_0)$ tem dimensão projetiva 1, portanto $(3^2-1)/(3-1)=4$ pontos, a saber, $[0:1:0],[0:0:1],[0:1:1],[0:1:2]$.
 
-**Counterexample.** The claim that any two projective subspaces of positive dimension meet fails in $\mathbb{P}^3_k$. Let $L_1=V(x_0,x_1)$ and $L_2=V(x_2,x_3)$. A point in the intersection would have all four coordinates zero, which is not a projective point, so $L_1\cap L_2=\emptyset$. Here the dimension inequality gives $1+1-3=-1$, which permits emptiness and does not require a point.
+**Contraexemplo.** A afirmação de que quaisquer dois subespaços projetivos de dimensão positiva se encontram falha em $\mathbb{P}^3_k$. Sejam $L_1=V(x_0,x_1)$ e $L_2=V(x_2,x_3)$. Um ponto na interseção teria todas as quatro coordenadas nulas, o que não é um ponto projetivo, logo $L_1\cap L_2=\emptyset$. Aqui a desigualdade de dimensão fornece $1+1-3=-1$, o que permite o vazio e não exige um ponto.
 
-**Common mistake.** A student may count the equations cutting out a projective subspace without the dimension shift and conclude that $r$ independent homogeneous linear forms cut out dimension $n-r+1$. In fact $n+1$ homogeneous variables, $r$ independent linear conditions leave vector dimension $n+1-r$ and projective dimension $n-r$. For a single hyperplane in $\mathbb{P}^2$ the answer is $2-1=1$, a projective line, not dimension two.
+**Erro comum.** Um estudante pode contar as equações que definem um subespaço projetivo sem o deslocamento de dimensão e concluir que $r$ formas lineares homogêneas independentes definem a dimensão $n-r+1$. De fato, $n+1$ variáveis homogêneas com $r$ condições lineares independentes deixam dimensão vetorial $n+1-r$ e dimensão projetiva $n-r$. Para um único hiperplano em $\mathbb{P}^2$, a resposta é $2-1=1$, uma reta projetiva, e não dimensão dois.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on projective space and linear varieties. It leads to Bezout incidence, linear systems and the geometry of hyperplane sections of projective varieties.
+Esta aula se baseia em espaço projetivo e variedades lineares. Ela conduz à incidência de Bézout, aos sistemas lineares e à geometria das seções hiperplanas de variedades projetivas.

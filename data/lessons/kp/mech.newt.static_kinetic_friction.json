@@ -1,29 +1,29 @@
 [
   {
-    "label": "Static friction threshold and slip onset",
-    "section": "Static friction threshold and slip onset",
+    "label": "Limiar de atrito estático e início do deslizamento",
+    "section": "Limiar do atrito estático e início do escorregamento",
     "subgoals": [
-      "Compute maximum static friction f_{s,max} = mu_s N and compare it against the applied tangential force",
-      "Determine actual static friction force when a body remains at rest below the slip threshold",
-      "Calculate the critical tilt angle tan theta_c = mu_s at which an object begins sliding down a ramp"
+      "Calcular o atrito estático máximo f_{s,max} = mu_s N e compará-lo com a força tangencial aplicada",
+      "Determinar a força de atrito estático real quando um corpo permanece em repouso abaixo do limiar de deslizamento",
+      "Calcular o ângulo crítico de inclinação tan theta_c = mu_s no qual um objeto começa a deslizar por uma rampa"
     ]
   },
   {
-    "label": "Kinetic friction and sliding acceleration",
-    "section": "Kinetic friction and sliding acceleration",
+    "label": "Atrito cinético e aceleração de deslizamento",
+    "section": "Atrito cinético e aceleração de deslizamento",
     "subgoals": [
-      "Compute kinetic friction f_k = mu_k N including cases where an angled force or incline alters N",
-      "Calculate sliding acceleration along a rough horizontal floor or inclined plane",
-      "Determine the applied force required to slide a crate at constant velocity against kinetic friction"
+      "Calcular o atrito cinético f_k = mu_k N, incluindo casos em que uma força inclinada ou uma rampa altera N",
+      "Calcular a aceleração de deslizamento ao longo de um piso horizontal rugoso ou de um plano inclinado",
+      "Determinar a força aplicada necessária para deslizar um caixote com velocidade constante contra o atrito cinético"
     ]
   },
   {
-    "label": "Braking distance and two-block traction",
-    "section": "Braking distance and two-block traction",
+    "label": "Distância de frenagem e tração de dois blocos",
+    "section": "Distância de frenagem e tração de dois blocos",
     "subgoals": [
-      "Compute stopping distance d = v_0 squared divided by (2 mu_k g) for a skidding object",
-      "Find the maximum non-slip acceleration and pull force for two stacked blocks",
-      "Check direction reversal and rest conditions once kinetic friction brings a sliding body to a halt"
+      "Calcular a distância de parada d = v_0 ao quadrado dividido por (2 mu_k g) para um objeto que derrapa",
+      "Encontrar a aceleração máxima sem deslizamento e a força de tração para dois blocos empilhados",
+      "Verificar a inversão de sentido e as condições de repouso quando o atrito cinético faz um corpo em deslizamento parar"
     ]
   }
 ]

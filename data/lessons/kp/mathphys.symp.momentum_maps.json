@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symplectic actions and infinitesimal generators",
-    "section": "Symplectic actions and infinitesimal generators",
+    "label": "Ações simpléticas e geradores infinitesimais",
+    "section": "Ações simpléticas e geradores infinitesimais",
     "subgoals": [
-      "Compute the fundamental vector field xi_M for a Lie group action on phase space",
-      "Evaluate the cotangent-lift momentum map <mu(q,p), xi> = <p, xi_Q(q)>",
-      "Check whether a symplectic action admits a global momentum map via exactness of iota_{xi_M} omega"
+      "Calcular o campo vetorial fundamental xi_M para uma ação de grupo de Lie no espaço de fase",
+      "Calcular o mapa momento do levantamento cotangente <mu(q,p), xi> = <p, xi_Q(q)>",
+      "Verificar se uma ação simplética admite um mapa momento global por meio da exatidão de iota_{xi_M} omega"
     ]
   },
   {
-    "label": "Equivariance and comomentum Lie algebra homomorphisms",
-    "section": "Equivariance and comomentum Lie algebra homomorphisms",
+    "label": "Equivariância e homomorfismos de álgebra de Lie do comomento",
+    "section": "Equivariância e homomorfismos de álgebra de Lie do comomento",
     "subgoals": [
-      "Verify equivariance of a momentum map via Poisson brackets {mu^xi, mu^eta} = mu^[xi, eta]",
-      "Compute the Lie algebra 2-cocycle measuring failure of equivariance for phase-space translations",
-      "Determine the momentum map for U(1) rotations on C^n as a quadratic form"
+      "Verificar a equivariância de um mapa momento por meio dos colchetes de Poisson {mu^xi, mu^eta} = mu^[xi, eta]",
+      "Calcular o 2-cociclo da álgebra de Lie que mede a falha de equivariância para translações no espaço de fase",
+      "Determinar o mapa momento para rotações U(1) em C^n como uma forma quadrática"
     ]
   },
   {
-    "label": "Symplectic Noether theorem and cotangent lifts",
-    "section": "Symplectic Noether theorem and cotangent lifts",
+    "label": "Teorema de Noether simplético e levantamentos cotangentes",
+    "section": "Teorema de Noether simplético e levantamentos cotangentes",
     "subgoals": [
-      "Compute angular momentum and oscillator U(1) momentum map values at concrete phase-space points",
-      "Verify invariance of a Hamiltonian under a symmetry generator to deduce momentum conservation",
-      "Identify the dimension of the momentum map target g* for classical symmetry groups"
+      "Calcular os valores do mapa momento do momento angular e do oscilador U(1) em pontos concretos do espaço de fase",
+      "Verificar a invariância de uma hamiltoniana sob um gerador de simetria para deduzir a conservação do momento",
+      "Identificar a dimensão do contradomínio g* do mapa momento para grupos de simetria clássicos"
     ]
   }
 ]

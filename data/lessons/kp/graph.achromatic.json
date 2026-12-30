@@ -1,29 +1,29 @@
 [
   {
-    "label": "Complete colourings",
-    "section": "Complete colourings",
+    "label": "Colorações completas",
+    "section": "Colorações completas",
     "subgoals": [
-      "Colour properly",
-      "Check every colour pair",
-      "Maximise the count"
+      "Colorir de forma própria",
+      "Verificar cada par de cores",
+      "Maximizar a contagem"
     ]
   },
   {
-    "label": "The edge requirement",
-    "section": "The edge requirement",
+    "label": "A exigência de arestas",
+    "section": "O requisito de arestas",
     "subgoals": [
-      "Count the colour pairs",
-      "Require one edge per pair",
-      "Bound the colours by edges"
+      "Contar os pares de cores",
+      "Exigir uma aresta por par",
+      "Limitar as cores pelas arestas"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Colour a complete graph",
-      "Colour a path",
-      "Colour a star"
+      "Colorir um grafo completo",
+      "Colorir um caminho",
+      "Colorir uma estrela"
     ]
   }
 ]

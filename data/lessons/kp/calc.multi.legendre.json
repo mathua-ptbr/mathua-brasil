@@ -1,29 +1,29 @@
 [
   {
-    "label": "The generating function",
-    "section": "The generating function",
+    "label": "A função geradora",
+    "section": "A função geradora",
     "subgoals": [
-      "Write the generator",
-      "Expand in powers of t",
-      "Read off the first polynomials"
+      "Escrever o gerador",
+      "Expandir em potências de t",
+      "Identificar os primeiros polinômios"
     ]
   },
   {
-    "label": "The recurrence relation",
-    "section": "The recurrence relation",
+    "label": "A relação de recorrência",
+    "section": "A relação de recorrência",
     "subgoals": [
-      "Apply the recurrence at n = 1",
-      "Compare with the closed form",
-      "Evaluate at a chosen point"
+      "Aplicar a recorrência em n = 1",
+      "Comparar com a forma fechada",
+      "Calcular o valor em um ponto escolhido"
     ]
   },
   {
-    "label": "Orthogonality",
-    "section": "Orthogonality",
+    "label": "Ortogonalidade",
+    "section": "Ortogonalidade",
     "subgoals": [
-      "State the integral relation",
-      "Use parity to vanish",
-      "Compute the norm of the second polynomial"
+      "Enunciar a relação integral",
+      "Usar a paridade para anular",
+      "Calcular a norma do segundo polinômio"
     ]
   }
 ]

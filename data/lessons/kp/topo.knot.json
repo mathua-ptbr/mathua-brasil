@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the trefoil is knotted",
-    "section": "Worked: the trefoil is knotted",
+    "label": "Resolvido: o trevo é um nó",
+    "section": "Resolvido: o trevo é um nó de fato",
     "subgoals": [
-      "Count crossings in the diagram",
-      "Invoke crossing-number invariance",
-      "Compare against the unknot"
+      "Contar os cruzamentos no diagrama",
+      "Invocar a invariância do número de cruzamentos",
+      "Comparar com o nó trivial"
     ]
   },
   {
-    "label": "Worked: the knot group",
-    "section": "Worked: the knot group",
+    "label": "Resolvido: o grupo do nó",
+    "section": "Resolvido: o grupo do nó",
     "subgoals": [
-      "Retract the unknot complement to a torus",
-      "Present the trefoil complement group",
-      "Compare abelian against nonabelian"
+      "Retrair o complemento do nó trivial a um toro",
+      "Apresentar o grupo do complemento do trevo",
+      "Comparar abeliano com não abeliano"
     ]
   },
   {
-    "label": "Worked: polynomials distinguish",
-    "section": "Worked: polynomials distinguish",
+    "label": "Resolvido: polinômios distinguem",
+    "section": "Resolvido: polinômios distinguem",
     "subgoals": [
-      "Label the knots 3_1 and 4_1",
-      "Compare their Jones polynomials",
-      "Close with the Gordon-Luecke theorem"
+      "Rotular os nós 3_1 e 4_1",
+      "Comparar seus polinômios de Jones",
+      "Concluir com o teorema de Gordon-Luecke"
     ]
   }
 ]

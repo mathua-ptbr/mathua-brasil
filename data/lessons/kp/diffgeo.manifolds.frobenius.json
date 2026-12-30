@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Frobenius theorem and distributions using involutive distributions and integral leaves",
-      "Identify the ambient space, dimension and edge conditions in involutive distributions and integral leaves",
-      "Distinguish the intrinsic notion in Frobenius theorem and distributions from a coordinate description"
+      "Enunciar a definição do teorema de Frobenius e das distribuições usando distribuições involutivas e folhas integrais",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em distribuições involutivas e folhas integrais",
+      "Distinguir a noção intrínseca no teorema de Frobenius e nas distribuições de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Frobenius theorem and distributions with every hypothesis on involutive distributions and integral leaves",
-      "Reconstruct the proof step for involutive distributions and integral leaves in Frobenius theorem and distributions",
-      "Locate where each hypothesis on involutive distributions and integral leaves is used in the proof"
+      "Enunciar o teorema para o teorema de Frobenius e as distribuições com todas as hipóteses sobre distribuições involutivas e folhas integrais",
+      "Reconstruir o passo da demonstração para distribuições involutivas e folhas integrais no teorema de Frobenius e nas distribuições",
+      "Localizar onde cada hipótese sobre distribuições involutivas e folhas integrais é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Frobenius theorem and distributions step by step",
-      "Test a limiting case or counterexample for involutive distributions and integral leaves",
-      "Correct the misconception about involutive distributions and integral leaves with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para o teorema de Frobenius e as distribuições passo a passo",
+      "Testar um caso limite ou contraexemplo para distribuições involutivas e folhas integrais",
+      "Corrigir o equívoco sobre distribuições involutivas e folhas integrais com condições explícitas"
     ]
   }
 ]

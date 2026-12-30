@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and kernel-cokernel formula",
-    "section": "Definition and kernel-cokernel formula",
+    "label": "Definição e fórmula núcleo-conúcleo",
+    "section": "Definição e fórmula núcleo-conúcleo",
     "subgoals": [
-      "Define the Fredholm index as dim ker minus dim coker",
-      "Compute the index from kernel and cokernel dimensions",
-      "Show the finite-dimensional index is dim V minus dim W"
+      "Definir o índice de Fredholm como dim ker menos dim coker",
+      "Calcular o índice a partir das dimensões do núcleo e do conúcleo",
+      "Mostrar que o índice em dimensão finita é dim V menos dim W"
     ]
   },
   {
-    "label": "Additivity and invariance",
-    "section": "Additivity and invariance",
+    "label": "Aditividade e invariância",
+    "section": "Aditividade e invariância",
     "subgoals": [
-      "Prove additivity of index under composition",
-      "Use an exact sequence to telescope kernel and cokernel dimensions",
-      "Show index invariance under compact perturbations"
+      "Provar a aditividade do índice sob composição",
+      "Usar uma sequência exata para telescopar as dimensões do núcleo e do conúcleo",
+      "Mostrar a invariância do índice sob perturbações compactas"
     ]
   },
   {
-    "label": "Cokernel dimension from the index",
-    "section": "Cokernel dimension from the index",
+    "label": "Dimensão do conúcleo a partir do índice",
+    "section": "Dimensão do conúcleo a partir do índice",
     "subgoals": [
-      "Solve for cokernel dimension from kernel dimension and index",
-      "Use index(T*)=-index(T)",
-      "Distinguish compact perturbations from arbitrary bounded perturbations"
+      "Determinar a dimensão do conúcleo a partir da dimensão do núcleo e do índice",
+      "Usar índice(T*)=-índice(T)",
+      "Distinguir perturbações compactas de perturbações limitadas arbitrárias"
     ]
   }
 ]

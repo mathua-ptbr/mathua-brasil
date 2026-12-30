@@ -1,21 +1,21 @@
-# The Seifert genus
+# O gênero de Seifert
 
-The Seifert genus is the smallest genus of an orientable surface whose boundary is the knot. It is a knot invariant and a lower bound for the unknotting number.
+O gênero de Seifert é o menor gênero de uma superfície orientável cujo bordo é o nó. É um invariante de nó e uma cota inferior para o número de desenodamento.
 
-## Torus knots
+## Nós toroidais
 
-The torus knot \(T(p,q)\) has Seifert genus \((p-1)(q-1)/2\). The trefoil, which is \(T(2,3)\), has genus one.
+O nó toroidal \(T(p,q)\) tem gênero de Seifert \((p-1)(q-1)/2\). O trevo, que é \(T(2,3)\), tem gênero um.
 
-## Connected sums
+## Somas conexas
 
-Seifert genus is additive under connected sum. The sum of two trefoils has genus two.
+O gênero de Seifert é aditivo sob soma conexa. A soma de dois trevos tem gênero dois.
 
-## The unknot
+## O nó trivial
 
-The unknot bounds a disc and therefore has genus zero. A knot of genus zero is the unknot.
+O nó trivial delimita um disco e, portanto, tem gênero zero. Um nó de gênero zero é o nó trivial.
 
-To check your understanding, multiply the shifted parameters, add the genera and read the genus.
+Para verificar sua compreensão, multiplique os parâmetros deslocados, some os gêneros e leia o gênero.
 
-Genus measures the simplest orientable surface a knot bounds.
+O gênero mede a superfície orientável mais simples que um nó delimita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,15 +1,15 @@
-# Counting Paths in a DAG
+# Contando caminhos em um DAG
 
-**Counting paths in a DAG:** Process the vertices in topological order and, for each vertex, set its path count to the sum of the path counts of its predecessors. The count at the target is the number of directed paths from the source.
+**Contando caminhos em um DAG:** Processe os vértices em ordem topológica e, para cada vértice, defina sua contagem de caminhos como a soma das contagens de caminhos de seus antecessores. A contagem no destino é o número de caminhos direcionados da origem.
 
-## Dynamic programming on a DAG
+## Programação dinâmica em um DAG
 
-Set the source count to one and every other count to zero. In topological order, each edge $u \to v$ adds the count at $u$ to the count at $v$, so a vertex's count becomes the number of directed paths from the source to it. Because every predecessor appears earlier, a vertex is finished before any successor reads it, and the whole computation takes time linear in the vertices plus the edges.
+Defina a contagem da origem como um e todas as demais contagens como zero. Em ordem topológica, cada aresta $u \to v$ soma a contagem em $u$ à contagem em $v$, de modo que a contagem de um vértice se torna o número de caminhos direcionados da origem até ele. Como todo antecessor aparece antes, um vértice é finalizado antes que qualquer sucessor o leia, e toda a computação leva tempo linear no número de vértices mais o número de arestas.
 
-## Worked: a diamond
+## Exemplo resolvido: um losango
 
-Consider the DAG with vertices 0, 1, 2, 3 and edges $0 \to 1$, $0 \to 2$, $1 \to 3$, $2 \to 3$. The order 0, 1, 2, 3 is topological. The counts begin at 1, 0, 0, 0. Processing 0 gives counts 1, 1, 1, 0, and processing 1 and 2 gives the count at 3 the value $1 + 1 = 2$. The two paths are $0 \to 1 \to 3$ and $0 \to 2 \to 3$, so the answer 2 is correct.
+Considere o DAG com vértices 0, 1, 2, 3 e arestas $0 \to 1$, $0 \to 2$, $1 \to 3$, $2 \to 3$. A ordem 0, 1, 2, 3 é topológica. As contagens começam em 1, 0, 0, 0. Processar 0 resulta nas contagens 1, 1, 1, 0, e processar 1 e 2 atribui à contagem em 3 o valor $1 + 1 = 2$. Os dois caminhos são $0 \to 1 \to 3$ e $0 \to 2 \to 3$, portanto a resposta 2 está correta.
 
-## Why acyclicity matters
+## Por que a aciclicidade importa
 
-A directed cycle would make the path count infinite, because a path could loop around the cycle any number of times before reaching the target, so the problem is only well posed on a DAG. Acyclicity is also what makes the topological order possible: it guarantees that each vertex is processed once, after all its predecessors. For an undirected graph the same counting problem is #P-complete, so the directed acyclic case is the tractable one.
+Um ciclo direcionado tornaria a contagem de caminhos infinita, pois um caminho poderia dar voltas ao redor do ciclo qualquer número de vezes antes de alcançar o destino, de modo que o problema só está bem formulado em um DAG. A aciclicidade também é o que torna possível a ordem topológica: ela garante que cada vértice seja processado uma única vez, depois de todos os seus antecessores. Para um grafo não direcionado, o mesmo problema de contagem é #P-completo, portanto o caso direcionado acíclico é o tratável.

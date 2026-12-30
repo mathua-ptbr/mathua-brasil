@@ -1,31 +1,31 @@
-# Dimension of varieties
+# Dimensão de variedades
 
-Dimension is a local and global invariant measuring the number of independent parameters on a variety. Algebraically it is the Krull dimension of the coordinate ring, equivalently the transcendence degree of the function field, literally the maximum length of a chain of prime ideals. For a variety cut out by independent equations the expected dimension is ambient dimension minus codimension, but nonindependent equations can leave larger components.
+A dimensão é um invariante local e global que mede o número de parâmetros independentes em uma variedade. Algebricamente, é a dimensão de Krull do anel de coordenadas, equivalentemente o grau de transcendência do corpo de funções, literalmente o comprimento máximo de uma cadeia de ideais primos. Para uma variedade definida por equações independentes, a dimensão esperada é a dimensão do espaço ambiente menos a codimensão, mas equações não independentes podem deixar componentes maiores.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X$ be a nonempty affine algebraic set over a field $k$. The Krull dimension of a ring $R$ is the supremum of lengths $d$ of chains of prime ideals $\mathfrak{p}_0\subsetneq\mathfrak{p}_1\subsetneq\dots\subsetneq\mathfrak{p}_d$. The dimension of $X$ is
+Seja $X$ um conjunto algébrico afim não vazio sobre um corpo $k$. A dimensão de Krull de um anel $R$ é o supremo dos comprimentos $d$ de cadeias de ideais primos $\mathfrak{p}_0\subsetneq\mathfrak{p}_1\subsetneq\dots\subsetneq\mathfrak{p}_d$. A dimensão de $X$ é
 $$\dim X=\dim k[X],$$
-and for an irreducible variety over $k$ this equals $\operatorname{trdeg}_k k(X)$.
+e para uma variedade irredutível sobre $k$ isso é igual a $\operatorname{trdeg}_k k(X)$.
 
-**Definition.** The codimension of an irreducible closed subset $Y\subset X$ is $\operatorname{codim}(Y,X)=\dim X-\dim Y$. For a closed point $P\in X$ the local dimension $\dim\mathcal{O}_{X,P}$ is the Krull dimension of the local ring at $P$, and for a variety of finite type over a field this local dimension equals $\dim X$ at every closed point.
+**Definição.** A codimensão de um subconjunto fechado irredutível $Y\subset X$ é $\operatorname{codim}(Y,X)=\dim X-\dim Y$. Para um ponto fechado $P\in X$, a dimensão local $\dim\mathcal{O}_{X,P}$ é a dimensão de Krull do anel local em $P$, e para uma variedade de tipo finito sobre um corpo essa dimensão local é igual a $\dim X$ em todo ponto fechado.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $X\subset\mathbb{A}^n_k$ be an affine algebraic set with irreducible components $X_1,\dots,X_r$. Then $\dim X=\max_i\dim X_i$. If $X$ is cut out by $r$ equations $f_1,\dots,f_r$ that form a regular sequence, then every irreducible component of $X$ has dimension $n-r$. In particular every hypersurface $V(f)$ has all components of dimension $n-1$, while the union of two planes and a line in $\mathbb{A}^3$ has dimension two rather than a smaller expected value.
+**Teorema.** Seja $X\subset\mathbb{A}^n_k$ um conjunto algébrico afim com componentes irredutíveis $X_1,\dots,X_r$. Então $\dim X=\max_i\dim X_i$. Se $X$ é definido por $r$ equações $f_1,\dots,f_r$ que formam uma sequência regular, então toda componente irredutível de $X$ tem dimensão $n-r$. Em particular, toda hipersuperfície $V(f)$ tem todas as componentes de dimensão $n-1$, enquanto a união de dois planos e uma reta em $\mathbb{A}^3$ tem dimensão dois, em vez de um valor esperado menor.
 
-**Proof sketch.** Minimal prime ideals of $k[X]$ correspond to irreducible components, and a chain of primes can be refined to a maximal chain ending at a minimal prime; the maximum length is achieved at some minimal prime, which gives the max formula. For the complete intersection statement, the principal ideal theorem shows each successive quotient by nonzero nonzerodivisor $f_i$ lowers Krull dimension by exactly one when $f_i$ avoids the minimal primes of the previous quotient. Hence $\dim k[x_1,\dots,x_n]/(f_1,\dots,f_r)=n-r$. This derivation shows that the naive equation-count formula requires the regular-sequence hypothesis.
+**Esboço da demonstração.** Os ideais primos minimais de $k[X]$ correspondem às componentes irredutíveis, e uma cadeia de primos pode ser refinada até uma cadeia maximal terminando em um primo minimal; o comprimento máximo é atingido em algum primo minimal, o que fornece a fórmula do máximo. Para o enunciado de interseção completa, o teorema do ideal principal mostra que cada quociente sucessivo por um divisor de zero não nulo $f_i$ diminui a dimensão de Krull em exatamente uma unidade quando $f_i$ evita os primos minimais do quociente anterior. Logo $\dim k[x_1,\dots,x_n]/(f_1,\dots,f_r)=n-r$. Essa dedução mostra que a fórmula ingênua de contagem de equações exige a hipótese de sequência regular.
 
-Noether normalization provides an alternative proof of the dimension formula for affine varieties over a field: there is a finite surjective morphism $X\to\mathbb{A}^d_k$ where $d=\dim X$, and finite morphisms preserve dimension.
+A normalização de Noether fornece uma demonstração alternativa da fórmula da dimensão para variedades afins sobre um corpo: existe um morfismo finito e sobrejetor $X\to\mathbb{A}^d_k$, onde $d=\dim X$, e morfismos finitos preservam a dimensão.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Consider $X=V(xy,xz)\subset\mathbb{A}^3_k$. The equation $x(y,z)=(0,0)$ gives two irreducible components: the plane $V(x)$ of dimension two and the line $V(y,z)$ of dimension one. Hence $\dim X=\max(2,1)=2$. The two defining equations are not a regular sequence because $x$ divides both, and subtracting two from three would give the incorrect value one.
+**Exemplo resolvido.** Considere $X=V(xy,xz)\subset\mathbb{A}^3_k$. A equação $x(y,z)=(0,0)$ fornece duas componentes irredutíveis: o plano $V(x)$ de dimensão dois e a reta $V(y,z)$ de dimensão um. Portanto, $\dim X=\max(2,1)=2$. As duas equações que definem o conjunto não formam uma sequência regular porque $x$ divide ambas, e subtrair dois de três daria o valor incorreto um.
 
-**Counterexample.** Two equations in $\mathbb{A}^3$ need not cut out a one-dimensional variety. For $X=V(xy,xz)$ above, the dimension is two, larger than $3-2=1$, precisely because the equations share the factor $x$. Thus the codimension can be strictly smaller than the number of generators. Similarly the empty set has dimension minus infinity and requires separate conventions in dimension formulas.
+**Contraexemplo.** Duas equações em $\mathbb{A}^3$ não precisam definir uma variedade unidimensional. Para $X=V(xy,xz)$ acima, a dimensão é dois, maior que $3-2=1$, precisamente porque as equações compartilham o fator $x$. Assim, a codimensão pode ser estritamente menor que o número de geradores. De modo semelhante, o conjunto vazio tem dimensão menos infinito e exige convenções separadas nas fórmulas de dimensão.
 
-**Common mistake.** A student may add or average dimensions of components, or assume that every variety defined by $r$ equations has dimension $n-r$. Dimension of a union is the maximum over its components, not a sum: the union of two axes in the plane has dimension one, not zero, and the union of the plane and line above has dimension two. Always decompose into irreducible components or verify a regular sequence before applying $n-r$.
+**Erro comum.** Um estudante pode somar ou tirar a média das dimensões das componentes, ou supor que toda variedade definida por $r$ equações tem dimensão $n-r$. A dimensão de uma união é o máximo sobre suas componentes, não uma soma: a união de dois eixos no plano tem dimensão um, não zero, e a união do plano e da reta acima tem dimensão dois. Sempre decomponha em componentes irredutíveis ou verifique uma sequência regular antes de aplicar $n-r$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on function fields and irreducible varieties. It underpins tangent spaces, smoothness, intersection multiplicity and the dimension theorem for projective varieties.
+Esta aula se apoia em corpos de funções e variedades irredutíveis. Ela fundamenta espaços tangentes, suavidade, multiplicidade de interseção e o teorema da dimensão para variedades projetivas.

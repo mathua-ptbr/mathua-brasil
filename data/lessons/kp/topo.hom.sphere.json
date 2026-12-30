@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two generators",
-    "section": "The two generators",
+    "label": "Os dois geradores",
+    "section": "Os dois geradores",
     "subgoals": [
-      "Count the nonzero groups",
-      "Read the total Betti number",
-      "Check the circle"
+      "Contar os grupos não nulos",
+      "Ler o número de Betti total",
+      "Verificar a circunferência"
     ]
   },
   {
-    "label": "Vanishing degrees",
-    "section": "Vanishing degrees",
+    "label": "Graus que se anulam",
+    "section": "Graus que se anulam",
     "subgoals": [
-      "Count the interior degrees",
-      "Check the two-sphere",
-      "Check the three-sphere"
+      "Contar os graus interiores",
+      "Verificar a esfera bidimensional",
+      "Verificar a esfera tridimensional"
     ]
   },
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Evaluate one plus the sign",
-      "Check the circle",
-      "Check the two-sphere"
+      "Calcular um mais o sinal",
+      "Verificar a circunferência",
+      "Verificar a esfera bidimensional"
     ]
   }
 ]

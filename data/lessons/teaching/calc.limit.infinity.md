@@ -1,327 +1,327 @@
-> Content sourced from [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) by Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) por Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
 
-## 4.6 Limits at Infinity and Asymptotes
+## 4.6 Limites no infinito e assíntotas
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-- 4.6.1 Calculate the limit of a function as $x$ increases or decreases without bound.
-- 4.6.2 Recognize a horizontal asymptote on the graph of a function.
-- 4.6.3 Estimate the end behavior of a function as $x$ increases or decreases without bound.
-- 4.6.4 Recognize an oblique asymptote on the graph of a function.
-- 4.6.5 Analyze a function and its derivatives to draw its graph.
+- 4.6.1 Calcular o limite de uma função quando $x$ aumenta ou diminui sem limite.
+- 4.6.2 Reconhecer uma assíntota horizontal no gráfico de uma função.
+- 4.6.3 Estimar o comportamento no infinito de uma função quando $x$ aumenta ou diminui sem limite.
+- 4.6.4 Reconhecer uma assíntota oblíqua no gráfico de uma função.
+- 4.6.5 Analisar uma função e suas derivadas para traçar seu gráfico.
 
-We have shown how to use the first and second derivatives of a function to describe the shape of a graph. To graph a function $f$ defined on an unbounded domain, we also need to know the behavior of $f$ as $x\rightarrow\text{\pm}\infty.$ In this section, we define limits at infinity and show how these limits affect the graph of a function. At the end of this section, we outline a strategy for graphing an arbitrary function $f.$
+Mostramos como usar a primeira e a segunda derivadas de uma função para descrever a forma de um gráfico. Para traçar o gráfico de uma função $f$ definida em um domínio ilimitado, também precisamos conhecer o comportamento de $f$ quando $x\rightarrow\text{\pm}\infty.$ Nesta seção, definimos limites no infinito e mostramos como esses limites afetam o gráfico de uma função. Ao final desta seção, apresentamos uma estratégia para traçar o gráfico de uma função arbitrária $f.$
 
-### Limits at Infinity
+### Limites no infinito
 
-We begin by examining what it means for a function to have a finite limit at infinity. Then we study the idea of a function with an infinite limit at infinity. Back in Introduction to Functions and Graphs, we looked at vertical asymptotes; in this section we deal with horizontal and oblique asymptotes.
+Começamos examinando o que significa uma função ter um limite finito no infinito. Em seguida, estudamos a ideia de uma função com limite infinito no infinito. Na Introdução a Funções e Gráficos, vimos assíntotas verticais; nesta seção, tratamos de assíntotas horizontais e oblíquas.
 
-#### Limits at Infinity and Horizontal Asymptotes
+#### Limites no infinito e assíntotas horizontais
 
-Recall that $\underset{x\rightarrow a}{\text{lim}}f(x) = L$ means $f(x)$ becomes arbitrarily close to $L$ as long as $x$ is sufficiently close to $a.$ We can extend this idea to limits at infinity. For example, consider the function $f(x) = 2 + \frac{1}{x}.$ As can be seen graphically in Figure 4.40 and numerically in Table 4.2, as the values of $x$ get larger, the values of $f(x)$ approach 2. We say the limit as $x$ approaches $\infty$ of $f(x)$ is 2 and write $\underset{x\rightarrow\infty}{\text{lim}}f(x) = 2.$ Similarly, for $x < 0,$ as the values $|x|$ get larger, the values of $f(x)$ approaches 2. We say the limit as $x$ approaches $\text{-}\infty$ of $f(x)$ is 2 and write $\underset{x\rightarrow - \infty}{\text{lim}}f(x) = 2.$
+Lembre-se de que $\underset{x\rightarrow a}{\text{lim}}f(x) = L$ significa que $f(x)$ se aproxima arbitrariamente de $L$ desde que $x$ esteja suficientemente próximo de $a.$ Podemos estender essa ideia para limites no infinito. Por exemplo, considere a função $f(x) = 2 + \frac{1}{x}.$ Como pode ser visto graficamente na Figura 4.40 e numericamente na Tabela 4.2, à medida que os valores de $x$ aumentam, os valores de $f(x)$ se aproximam de 2. Dizemos que o limite quando $x$ tende a $\infty$ de $f(x)$ é 2 e escrevemos $\underset{x\rightarrow\infty}{\text{lim}}f(x) = 2.$ De modo semelhante, para $x < 0,$ à medida que os valores de $|x|$ aumentam, os valores de $f(x)$ se aproximam de 2. Dizemos que o limite quando $x$ tende a $\text{-}\infty$ de $f(x)$ é 2 e escrevemos $\underset{x\rightarrow - \infty}{\text{lim}}f(x) = 2.$
 
-![The function approaches the asymptote y = 2 as x approaches ±∞.](/diagrams/calculus/horizontal-asymptote.svg)
+![A função se aproxima da assíntota y = 2 quando x tende a ±∞.](/diagrams/calculus/horizontal-asymptote.svg)
 
-*Figure 4.40 The function approaches the asymptote $y = 2$ as $x$ approaches $\text{\pm}\infty.$*
+*Figura 4.40 A função se aproxima da assíntota $y = 2$ quando $x$ tende a $\text{\pm}\infty.$*
 
 |                         |         |          |           |             |
 |-------------------------|---------|----------|-----------|-------------|
-| **$x$**               | 10  | 100  | 1,000 | 10,000  |
-| **$2 + \frac{1}{x}$** | 2.1 | 2.01 | 2.001 | 2.0001  |
-| **$x$**               | $-10$ | $-100$ | $-1000$ | $-10,000$ |
-| **$2 + \frac{1}{x}$** | 1.9 | 1.99 | 1.999 | 1.9999  |
+| **$x$**               | 10  | 100  | 1.000 | 10.000  |
+| **$2 + \frac{1}{x}$** | 2,1 | 2,01 | 2,001 | 2,0001  |
+| **$x$**               | $-10$ | $-100$ | $-1000$ | $-10.000$ |
+| **$2 + \frac{1}{x}$** | 1,9 | 1,99 | 1,999 | 1,9999  |
 
-Table 4.2 Values of a function $f$ as $x\rightarrow\text{\pm}\infty$
+Tabela 4.2 Valores de uma função $f$ quando $x\rightarrow\text{\pm}\infty$
 
-More generally, for any function $f,$ we say the limit as $x\rightarrow\infty$ of $f(x)$ is $L$ if $f(x)$ becomes arbitrarily close to $L$ as long as $x$ is sufficiently large. In that case, we write $\underset{x\rightarrow\infty}{\text{lim}}f(x) = L.$ Similarly, we say the limit as $x\rightarrow\text{-}\infty$ of $f(x)$ is $L$ if $f(x)$ becomes arbitrarily close to $L$ as long as $x < 0$ and $|x|$ is sufficiently large. In that case, we write $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = L.$ We now look at the definition of a function having a limit at infinity.
+De modo mais geral, para qualquer função $f,$ dizemos que o limite quando $x\rightarrow\infty$ de $f(x)$ é $L$ se $f(x)$ se aproxima arbitrariamente de $L$ desde que $x$ seja suficientemente grande. Nesse caso, escrevemos $\underset{x\rightarrow\infty}{\text{lim}}f(x) = L.$ De modo semelhante, dizemos que o limite quando $x\rightarrow\text{-}\infty$ de $f(x)$ é $L$ se $f(x)$ se aproxima arbitrariamente de $L$ desde que $x < 0$ e $|x|$ seja suficientemente grande. Nesse caso, escrevemos $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = L.$ Agora vejamos a definição de uma função que tem limite no infinito.
 
-### Definition
+### Definição
 
-(Informal) If the values of $f(x)$ become arbitrarily close to $L$ as $x$ becomes sufficiently large, we say the function $f$ has a limit at infinity and write
+(Informal) Se os valores de $f(x)$ se aproximam arbitrariamente de $L$ à medida que $x$ se torna suficientemente grande, dizemos que a função $f$ tem um limite no infinito e escrevemos
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}f(x) = L.
 $$
 
-If the values of $f(x)$ becomes arbitrarily close to $L$ for $x < 0$ as $|x|$ becomes sufficiently large, we say that the function $f$ has a limit at negative infinity and write
+Se os valores de $f(x)$ se aproximam arbitrariamente de $L$ para $x < 0$ à medida que $|x|$ se torna suficientemente grande, dizemos que a função $f$ tem um limite no infinito negativo e escrevemos
 
 $$
 \underset{x\rightarrow{–\infty}}{\text{lim}}f(x) = L.
 $$
 
-If the values $f(x)$ are getting arbitrarily close to some finite value $L$ as $x\rightarrow\infty$ or $x\rightarrow\text{-}\infty,$ the graph of $f$ approaches the line $y = L.$ In that case, the line $y = L$ is a horizontal asymptote of $f$ (Figure 4.41). For example, for the function $f(x) = \frac{1}{x},$ since $\underset{x\rightarrow\infty}{\text{lim}}f(x) = 0,$ the line $y = 0$ is a horizontal asymptote of $f(x) = \frac{1}{x}.$
+Se os valores $f(x)$ se aproximam arbitrariamente de algum valor finito $L$ quando $x\rightarrow\infty$ ou $x\rightarrow\text{-}\infty,$ o gráfico de $f$ se aproxima da reta $y = L.$ Nesse caso, a reta $y = L$ é uma assíntota horizontal de $f$ (Figura 4.41). Por exemplo, para a função $f(x) = \frac{1}{x},$ como $\underset{x\rightarrow\infty}{\text{lim}}f(x) = 0,$ a reta $y = 0$ é uma assíntota horizontal de $f(x) = \frac{1}{x}.$
 
-### Definition
+### Definição
 
-If $\underset{x\rightarrow\infty}{\text{lim}}f(x) = L$ or $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = L,$ we say the line $y = L$ is a horizontal asymptote of $f.$
+Se $\underset{x\rightarrow\infty}{\text{lim}}f(x) = L$ ou $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = L,$ dizemos que a reta $y = L$ é uma assíntota horizontal de $f.$
 
-![(a) As x → ∞, the values of f are getting arbitrarily close to L. The line y = L is a horizontal asymptote of f. (b) As x → -∞, the values of f are getting arbitrarily close to M. The line y = M is a horizontal asymptote of f.](/diagrams/calculus/4.41.png)
+![(a) Quando x → ∞, os valores de f se aproximam arbitrariamente de L. A reta y = L é uma assíntota horizontal de f. (b) Quando x → -∞, os valores de f se aproximam arbitrariamente de M. A reta y = M é uma assíntota horizontal de f.](/diagrams/calculus/4.41.png)
 
-*Figure 4.41 (a) As $x\rightarrow\infty,$ the values of $f$ are getting arbitrarily close to $L.$ The line $y = L$ is a horizontal asymptote of $f.$ (b) As $x\rightarrow\text{-}\infty,$ the values of $f$ are getting arbitrarily close to $M.$ The line $y = M$ is a horizontal asymptote of $f.$*
+*Figura 4.41 (a) Quando $x\rightarrow\infty,$ os valores de $f$ se aproximam arbitrariamente de $L.$ A reta $y = L$ é uma assíntota horizontal de $f.$ (b) Quando $x\rightarrow\text{-}\infty,$ os valores de $f$ se aproximam arbitrariamente de $M.$ A reta $y = M$ é uma assíntota horizontal de $f.$*
 
-A function cannot cross a vertical asymptote because the graph must approach infinity (or $\text{-}\infty)$ from at least one direction as $x$ approaches the vertical asymptote. However, a function may cross a horizontal asymptote. In fact, a function may cross a horizontal asymptote an unlimited number of times. For example, the function ${f(x) = \frac{\left( {\text{cos} x} \right)}{x}} + 1$ shown in Figure 4.42 intersects the horizontal asymptote $y = 1$ an infinite number of times as it oscillates around the asymptote with ever-decreasing amplitude.
+Uma função não pode cruzar uma assíntota vertical porque o gráfico deve tender ao infinito (ou a $\text{-}\infty)$ a partir de pelo menos uma direção quando $x$ se aproxima da assíntota vertical. No entanto, uma função pode cruzar uma assíntota horizontal. De fato, uma função pode cruzar uma assíntota horizontal um número ilimitado de vezes. Por exemplo, a função ${f(x) = \frac{\left( {\text{cos} x} \right)}{x}} + 1$ mostrada na Figura 4.42 intersecta a assíntota horizontal $y = 1$ um número infinito de vezes, pois oscila em torno da assíntota com amplitude cada vez menor.
 
-![The graph of f(x) = (cos x)/x + 1 crosses its horizontal asymptote y = 1 an infinite number of times.](/diagrams/calculus/crossing-asymptote.svg)
+![O gráfico de f(x) = (cos x)/x + 1 cruza sua assíntota horizontal y = 1 um número infinito de vezes.](/diagrams/calculus/crossing-asymptote.svg)
 
-*Figure 4.42 The graph of $f(x) = \left( {\text{cos} x} \right)\text{/}x + 1$ crosses its horizontal asymptote $y = 1$ an infinite number of times.*
+*Figura 4.42 O gráfico de $f(x) = \left( {\text{cos} x} \right)\text{/}x + 1$ cruza sua assíntota horizontal $y = 1$ um número infinito de vezes.*
 
-The algebraic limit laws and squeeze theorem we introduced in Introduction to Limits also apply to limits at infinity. We illustrate how to use these laws to compute several limits at infinity.
+As leis algébricas dos limites e o teorema do confronto que apresentamos na Introdução aos Limites também se aplicam a limites no infinito. Ilustramos como usar essas leis para calcular vários limites no infinito.
 
-### Example 4.21
+### Exemplo 4.21
 
-#### Computing Limits at Infinity
+#### Cálculo de limites no infinito
 
-For each of the following functions $f,$ evaluate $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x).$ Determine the horizontal asymptote(s) for $f.$
+Para cada uma das funções $f$ a seguir, calcule $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x).$ Determine a(s) assíntota(s) horizontal(is) de $f.$
 
 1.  $f(x) = 5 - \frac{2}{x^{2}}$
 2.  $f(x) = \frac{\text{sin} x}{x}$
 3.  $f(x) = \text{tan}^{-1}(x)$
 
-#### Solution
+#### Solução
 
-1.  Using the algebraic limit laws, we have $\underset{x\rightarrow\infty}{\text{lim}}\left( {5 - \frac{2}{x^{2}}} \right) = \underset{x\rightarrow\infty}{\text{lim}}5 - 2\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right).\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right) = 5 - 2 \cdot 0 = 5.$  
-    Similarly, $\underset{x\rightarrow - \infty}{\text{lim}}f(x) = 5.$ Therefore, $f(x) = 5 - \frac{2}{x^{2}}$ has a horizontal asymptote of $y = 5$ and $f$ approaches this horizontal asymptote as $x\rightarrow\text{\pm}\infty$ as shown in the following graph.  
+1.  Usando as leis algébricas dos limites, temos $\underset{x\rightarrow\infty}{\text{lim}}\left( {5 - \frac{2}{x^{2}}} \right) = \underset{x\rightarrow\infty}{\text{lim}}5 - 2\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right).\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right) = 5 - 2 \cdot 0 = 5.$  
+    De modo semelhante, $\underset{x\rightarrow - \infty}{\text{lim}}f(x) = 5.$ Portanto, $f(x) = 5 - \frac{2}{x^{2}}$ tem uma assíntota horizontal $y = 5$ e $f$ se aproxima dessa assíntota horizontal quando $x\rightarrow\text{\pm}\infty,$ como mostra o gráfico a seguir.  
 
-    ![This function approaches a horizontal asymptote as x → ±∞.](/diagrams/calculus/4.43.png)
+    ![Esta função se aproxima de uma assíntota horizontal quando x → ±∞.](/diagrams/calculus/4.43.png)
 
-    *Figure 4.43 This function approaches a horizontal asymptote as $x\rightarrow\text{\pm}\infty.$*
+    *Figura 4.43 Esta função se aproxima de uma assíntota horizontal quando $x\rightarrow\text{\pm}\infty.$*
 
-2.  Since $-1 \leq \text{sin} x \leq 1$ for all $x,$ we have  
+2.  Como $-1 \leq \text{sin} x \leq 1$ para todo $x,$ temos  
     ``` math
     \frac{-1}{x} \leq \frac{\text{sin} x}{x} \leq \frac{1}{x}
     ```
       
-    for all $x \neq 0.$ Also, since  
+    para todo $x \neq 0.$ Além disso, como  
     ``` math
     \underset{x\rightarrow\infty}{\text{lim}}\frac{-1}{x} = 0 = \underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x},
     ```
       
-    we can apply the squeeze theorem to conclude that  
+    podemos aplicar o teorema do confronto para concluir que  
     ``` math
     \underset{x\rightarrow\infty}{\text{lim}}\frac{\text{sin} x}{x} = 0.
     ```
       
-    Similarly,  
+    De modo semelhante,  
     ``` math
     \underset{x\rightarrow\text{−}\infty}{\text{lim}}\frac{\text{sin} x}{x} = 0.
     ```
       
-    Thus, $f(x) = \frac{\text{sin} x}{x}$ has a horizontal asymptote of $y = 0$ and $f(x)$ approaches this horizontal asymptote as $x\rightarrow\text{\pm}\infty$ as shown in the following graph.  
+    Assim, $f(x) = \frac{\text{sin} x}{x}$ tem uma assíntota horizontal $y = 0$ e $f(x)$ se aproxima dessa assíntota horizontal quando $x\rightarrow\text{\pm}\infty,$ como mostra o gráfico a seguir.  
 
-    ![This function crosses its horizontal asymptote multiple times.](/diagrams/calculus/4.44.png)
+    ![Esta função cruza sua assíntota horizontal várias vezes.](/diagrams/calculus/4.44.png)
 
-    *Figure 4.44 This function crosses its horizontal asymptote multiple times.*
+    *Figura 4.44 Esta função cruza sua assíntota horizontal várias vezes.*
 
-3.  To evaluate $\underset{x\rightarrow\infty}{\text{lim}}\text{tan}^{-1}(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\text{tan}^{-1}(x),$ we first consider the graph of $y = \text{tan}(x)$ over the interval $\left( {\text{-}\pi\text{/}2,\pi\text{/}2} \right)$ as shown in the following graph.  
+3.  Para calcular $\underset{x\rightarrow\infty}{\text{lim}}\text{tan}^{-1}(x)$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\text{tan}^{-1}(x),$ primeiro consideramos o gráfico de $y = \text{tan}(x)$ no intervalo $\left( {\text{-}\pi\text{/}2,\pi\text{/}2} \right),$ como mostra o gráfico a seguir.  
 
-    ![The graph of tan x has vertical asymptotes at x = ±π/2](/diagrams/calculus/tangent-asymptotes.svg)
+    ![O gráfico de tan x tem assíntotas verticais em x = ±π/2](/diagrams/calculus/tangent-asymptotes.svg)
 
-    *Figure 4.45 The graph of $\text{tan} x$ has vertical asymptotes at $x = \text{\pm}\frac{\pi}{2}$*
+    *Figura 4.45 O gráfico de $\text{tan} x$ tem assíntotas verticais em $x = \text{\pm}\frac{\pi}{2}$*
 
-Since
+Como
 
 $$
 \underset{x\rightarrow{(\pi\text{/}2)}^{-}}{\text{lim}}\text{tan} x = \infty,
 $$
 
-it follows that
+segue que
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}\text{tan}^{-1}(x) = \frac{\pi}{2}.
 $$
 
-Similarly, since
+De modo semelhante, como
 
 $$
 \underset{x\rightarrow{({–\pi}\text{/}2)}^{+}}{\text{lim}}\text{tan} x = \text{−}\infty,
 $$
 
-it follows that
+segue que
 
 $$
 \underset{x\rightarrow\text{−}\infty}{\text{lim}}\text{tan}^{-1}(x) = - \frac{\pi}{2}.
 $$
 
-As a result, $y = \frac{\pi}{2}$ and $y = - \frac{\pi}{2}$ are horizontal asymptotes of $f(x) = \text{tan}^{-1}(x)$ as shown in the following graph.
+Como resultado, $y = \frac{\pi}{2}$ e $y = - \frac{\pi}{2}$ são assíntotas horizontais de $f(x) = \text{tan}^{-1}(x),$ como mostra o gráfico a seguir.
 
-![This function has two horizontal asymptotes.](/diagrams/calculus/4.46.png)
+![Esta função tem duas assíntotas horizontais.](/diagrams/calculus/4.46.png)
 
-*Figure 4.46 This function has two horizontal asymptotes.*
+*Figura 4.46 Esta função tem duas assíntotas horizontais.*
 
-### Checkpoint 4.20
+### Ponto de verificação 4.20
 
-Evaluate $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\left( {3 + \frac{4}{x}} \right)$ and $\underset{x\rightarrow\infty}{\text{lim}}\left( {3 + \frac{4}{x}} \right).$ Determine the horizontal asymptotes of $f(x) = 3 + \frac{4}{x},$ if any.
+Calcule $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\left( {3 + \frac{4}{x}} \right)$ e $\underset{x\rightarrow\infty}{\text{lim}}\left( {3 + \frac{4}{x}} \right).$ Determine as assíntotas horizontais de $f(x) = 3 + \frac{4}{x},$ se houver.
 
-#### Infinite Limits at Infinity
+#### Limites infinitos no infinito
 
-Sometimes the values of a function $f$ become arbitrarily large as $x\rightarrow\infty$ (or as $x\rightarrow\text{-}\infty).$ In this case, we write $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty$ (or $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \infty).$ On the other hand, if the values of $f$ are negative but become arbitrarily large in magnitude as $x\rightarrow\infty$ (or as $x\rightarrow\text{-}\infty),$ we write $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \text{-}\infty$ (or $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty).$
+Às vezes, os valores de uma função $f$ se tornam arbitrariamente grandes quando $x\rightarrow\infty$ (ou quando $x\rightarrow\text{-}\infty).$ Nesse caso, escrevemos $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty$ (ou $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \infty).$ Por outro lado, se os valores de $f$ são negativos, mas se tornam arbitrariamente grandes em módulo quando $x\rightarrow\infty$ (ou quando $x\rightarrow\text{-}\infty),$ escrevemos $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \text{-}\infty$ (ou $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty).$
 
-For example, consider the function $f(x) = x^{3}.$ As seen in Table 4.3 and Figure 4.47, as $x\rightarrow\infty$ the values $f(x)$ become arbitrarily large. Therefore, $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$ On the other hand, as $x\rightarrow\text{-}\infty,$ the values of $f(x) = x^{3}$ are negative but become arbitrarily large in magnitude. Consequently, $\underset{x\rightarrow\text{-}\infty}{\text{lim}}x^{3} = \text{-}\infty.$
+Por exemplo, considere a função $f(x) = x^{3}.$ Como visto na Tabela 4.3 e na Figura 4.47, quando $x\rightarrow\infty$ os valores $f(x)$ se tornam arbitrariamente grandes. Portanto, $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$ Por outro lado, quando $x\rightarrow\text{-}\infty,$ os valores de $f(x) = x^{3}$ são negativos, mas se tornam arbitrariamente grandes em módulo. Consequentemente, $\underset{x\rightarrow\text{-}\infty}{\text{lim}}x^{3} = \text{-}\infty.$
 
 |  |  |  |  |  |  |
 |----|----|----|----|----|----|
 | **$x$** | 10 | 20 | 50 | 100 | 1000 |
-| **$x^{3}$** | 1000 | 8000 | 125,000 | 1,000,000 | 1,000,000,000 |
+| **$x^{3}$** | 1000 | 8000 | 125.000 | 1.000.000 | 1.000.000.000 |
 | **$x$** | $-10$ | $-20$ | $-50$ | $-100$ | $-1000$ |
-| **$x^{3}$** | $-1000$ | $-8000$ | $-125,000$ | $-1,000,000$ | $-1,000,000,000$ |
+| **$x^{3}$** | $-1000$ | $-8000$ | $-125.000$ | $-1.000.000$ | $-1.000.000.000$ |
 
-Table 4.3 Values of a power function as $x\rightarrow\text{\pm}\infty$
+Tabela 4.3 Valores de uma função potência quando $x\rightarrow\text{\pm}\infty$
 
-![For this function, the functional values approach infinity as x → ±∞.](/diagrams/calculus/4.47.png)
+![Para esta função, os valores funcionais tendem ao infinito quando x → ±∞.](/diagrams/calculus/4.47.png)
 
-*Figure 4.47 For this function, the functional values approach infinity as $x\rightarrow\text{\pm}\infty.$*
+*Figura 4.47 Para esta função, os valores funcionais tendem ao infinito quando $x\rightarrow\text{\pm}\infty.$*
 
-### Definition
+### Definição
 
-(Informal) We say a function $f$ has an infinite limit at infinity and write
+(Informal) Dizemos que uma função $f$ tem um limite infinito no infinito e escrevemos
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty.
 $$
 
-if $f(x)$ becomes arbitrarily large for $x$ sufficiently large. We say a function has a negative infinite limit at infinity and write
+se $f(x)$ se torna arbitrariamente grande para $x$ suficientemente grande. Dizemos que uma função tem um limite infinito negativo no infinito e escrevemos
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}f(x) = \text{−}\infty.
 $$
 
-if $f(x) < 0$ and $\left| {f(x)} \right|$ becomes arbitrarily large for $x$ sufficiently large. Similarly, we can define infinite limits as $x\rightarrow\text{-}\infty.$
+se $f(x) < 0$ e $\left| {f(x)} \right|$ se torna arbitrariamente grande para $x$ suficientemente grande. De modo semelhante, podemos definir limites infinitos quando $x\rightarrow\text{-}\infty.$
 
-#### Formal Definitions
+#### Definições formais
 
-Earlier, we used the terms *arbitrarily close*, *arbitrarily large*, and *sufficiently large* to define limits at infinity informally. Although these terms provide accurate descriptions of limits at infinity, they are not precise mathematically. Here are more formal definitions of limits at infinity. We then look at how to use these definitions to prove results involving limits at infinity.
+Anteriormente, usamos os termos *arbitrariamente próximo*, *arbitrariamente grande* e *suficientemente grande* para definir limites no infinito de modo informal. Embora esses termos forneçam descrições precisas de limites no infinito, eles não são matematicamente precisos. Aqui estão definições mais formais de limites no infinito. Em seguida, veremos como usar essas definições para provar resultados envolvendo limites no infinito.
 
-### Definition
+### Definição
 
-(Formal) We say a function $f$ has a limit at infinity, if there exists a real number $L$ such that for all $\varepsilon > 0,$ there exists $N > 0$ such that
+(Formal) Dizemos que uma função $f$ tem um limite no infinito se existe um número real $L$ tal que, para todo $\varepsilon > 0,$ existe $N > 0$ tal que
 
 $$
 \left| {f(x) - L} \right| < \varepsilon
 $$
 
-for all $x > N.$ In that case, we write
+para todo $x > N.$ Nesse caso, escrevemos
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}f(x) = L
 $$
 
-(see Figure 4.48).
+(veja a Figura 4.48).
 
-We say a function $f$ has a limit at negative infinity if there exists a real number $L$ such that for all $\varepsilon > 0,$ there exists $N < 0$ such that
+Dizemos que uma função $f$ tem um limite no infinito negativo se existe um número real $L$ tal que, para todo $\varepsilon > 0,$ existe $N < 0$ tal que
 
 $$
 \left| {f(x) - L} \right| < \varepsilon
 $$
 
-for all $x < N.$ In that case, we write
+para todo $x < N.$ Nesse caso, escrevemos
 
 $$
 \underset{x\rightarrow\text{−}\infty}{\text{lim}}f(x) = L.
 $$
 
-![For a function with a limit at infinity, for all x > N, | f(x) - L | < ε.](/diagrams/calculus/4.48.png)
+![Para uma função com limite no infinito, para todo x > N, | f(x) - L | < ε.](/diagrams/calculus/4.48.png)
 
-*Figure 4.48 For a function with a limit at infinity, for all $x > N,$ $\left| {f(x) - L} \right| < \varepsilon.$*
+*Figura 4.48 Para uma função com limite no infinito, para todo $x > N,$ $\left| {f(x) - L} \right| < \varepsilon.$*
 
-Earlier in this section, we used graphical evidence in Figure 4.40 and numerical evidence in Table 4.2 to conclude that $\underset{x\rightarrow\infty}{\text{lim}}\left( 2 + \frac{1}{x} \right) = 2.$ Here we use the formal definition of limit at infinity to prove this result rigorously.
+Anteriormente nesta seção, usamos evidências gráficas na Figura 4.40 e evidências numéricas na Tabela 4.2 para concluir que $\underset{x\rightarrow\infty}{\text{lim}}\left( 2 + \frac{1}{x} \right) = 2.$ Aqui usamos a definição formal de limite no infinito para provar esse resultado rigorosamente.
 
-### Example 4.22
+### Exemplo 4.22
 
-#### A Finite Limit at Infinity Example
+#### Um exemplo de limite finito no infinito
 
-Use the formal definition of limit at infinity to prove that $\underset{x\rightarrow\infty}{\text{lim}}\left( 2 + \frac{1}{x} \right) = 2.$
+Use a definição formal de limite no infinito para provar que $\underset{x\rightarrow\infty}{\text{lim}}\left( 2 + \frac{1}{x} \right) = 2.$
 
-#### Solution
+#### Solução
 
-Let $\varepsilon > 0.$ Let $N = \frac{1}{\varepsilon}.$ Therefore, for all $x > N,$ we have
+Seja $\varepsilon > 0.$ Seja $N = \frac{1}{\varepsilon}.$ Portanto, para todo $x > N,$ temos
 
 $$
 {\left| {2 + \frac{1}{x} - 2} \right| = \left| \frac{1}{x} \right| = \frac{1}{x} < \frac{1}{N} = \varepsilon}\text{.}
 $$
 
-### Checkpoint 4.21
+### Ponto de verificação 4.21
 
-Use the formal definition of limit at infinity to prove that $\underset{x\rightarrow\infty}{\text{lim}}\left( 3 - \frac{1}{x^{2}} \right) = 3.$
+Use a definição formal de limite no infinito para provar que $\underset{x\rightarrow\infty}{\text{lim}}\left( 3 - \frac{1}{x^{2}} \right) = 3.$
 
-We now turn our attention to a more precise definition for an infinite limit at infinity.
+Agora voltamos nossa atenção para uma definição mais precisa de limite infinito no infinito.
 
-### Definition
+### Definição
 
-(Formal) We say a function $f$ has an infinite limit at infinity and write
+(Formal) Dizemos que uma função $f$ tem um limite infinito no infinito e escrevemos
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty
 $$
 
-if for all $M > 0,$ there exists an $N > 0$ such that
+se, para todo $M > 0,$ existe um $N > 0$ tal que
 
 $$
 f(x) > M
 $$
 
-for all $x > N$ (see Figure 4.49).
+para todo $x > N$ (veja a Figura 4.49).
 
-We say a function has a negative infinite limit at infinity and write
+Dizemos que uma função tem um limite infinito negativo no infinito e escrevemos
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}f(x) = \text{−}\infty
 $$
 
-if for all $M < 0,$ there exists an $N > 0$ such that
+se, para todo $M < 0,$ existe um $N > 0$ tal que
 
 $$
 f(x) < M
 $$
 
-for all $x > N.$
+para todo $x > N.$
 
-Similarly we can define limits as $x\rightarrow\text{-}\infty.$
+De modo semelhante, podemos definir limites quando $x\rightarrow\text{-}\infty.$
 
-![For a function with an infinite limit at infinity, for all x > N, f(x) > M.](/diagrams/calculus/4.49.png)
+![Para uma função com limite infinito no infinito, para todo x > N, f(x) > M.](/diagrams/calculus/4.49.png)
 
-*Figure 4.49 For a function with an infinite limit at infinity, for all $x > N,$ $f(x) > M.$*
+*Figura 4.49 Para uma função com limite infinito no infinito, para todo $x > N,$ $f(x) > M.$*
 
-Earlier, we used graphical evidence (Figure 4.47) and numerical evidence (Table 4.3) to conclude that $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$ Here we use the formal definition of infinite limit at infinity to prove that result.
+Anteriormente, usamos evidências gráficas (Figura 4.47) e evidências numéricas (Tabela 4.3) para concluir que $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$ Aqui usamos a definição formal de limite infinito no infinito para provar esse resultado.
 
-### Example 4.23
+### Exemplo 4.23
 
-#### An Infinite Limit at Infinity
+#### Um limite infinito no infinito
 
-Use the formal definition of infinite limit at infinity to prove that $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$
+Use a definição formal de limite infinito no infinito para provar que $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$
 
-#### Solution
+#### Solução
 
-Let $M > 0.$ Let $N = \sqrt[3]{M}.$ Then, for all $x > N,$ we have
+Seja $M > 0.$ Seja $N = \sqrt[3]{M}.$ Então, para todo $x > N,$ temos
 
 $$
 x^{3} > N^{3} = \left( \sqrt[3]{M} \right)^{3} = M.
 $$
 
-Therefore, $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$
+Portanto, $\underset{x\rightarrow\infty}{\text{lim}}x^{3} = \infty.$
 
-### Checkpoint 4.22
+### Ponto de verificação 4.22
 
-Use the formal definition of infinite limit at infinity to prove that $\underset{x\rightarrow\infty}{\text{lim}}3x^{2} = \infty.$
+Use a definição formal de limite infinito no infinito para provar que $\underset{x\rightarrow\infty}{\text{lim}}3x^{2} = \infty.$
 
-### End Behavior
+### Comportamento no infinito
 
-The behavior of a function as $x\rightarrow\text{\pm}\infty$ is called the function’s end behavior. At each of the function’s ends, the function could exhibit one of the following types of behavior:
+O comportamento de uma função quando $x\rightarrow\text{\pm}\infty$ é chamado de comportamento no infinito da função. Em cada uma das extremidades da função, ela pode exibir um dos seguintes tipos de comportamento:
 
-1.  The function $f(x)$ approaches a horizontal asymptote $y = L.$
-2.  The function $f(x)\rightarrow\infty$ or $f(x)\rightarrow\text{-}\infty.$
-3.  The function does not approach a finite limit, nor does it approach $\infty$ or $\text{-}\infty.$ In this case, the function may have some oscillatory behavior.
+1.  A função $f(x)$ se aproxima de uma assíntota horizontal $y = L.$
+2.  A função $f(x)\rightarrow\infty$ ou $f(x)\rightarrow\text{-}\infty.$
+3.  A função não se aproxima de um limite finito, nem se aproxima de $\infty$ ou $\text{-}\infty.$ Nesse caso, a função pode ter algum comportamento oscilatório.
 
-Let’s consider several classes of functions here and look at the different types of end behaviors for these functions.
+Vamos considerar várias classes de funções aqui e observar os diferentes tipos de comportamento no infinito para essas funções.
 
-#### End Behavior for Polynomial Functions
+#### Comportamento no infinito de funções polinomiais
 
-Consider the power function $f(x) = x^{n}$ where $n$ is a positive integer. From Figure 4.50 and Figure 4.51, we see that
+Considere a função potência $f(x) = x^{n},$ em que $n$ é um inteiro positivo. Da Figura 4.50 e da Figura 4.51, vemos que
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}x^{n} = \infty;n = 1,2,3\text{,…}
 $$
 
-and
+e
 
 $$
 \underset{x\rightarrow\text{−}\infty}{\text{lim}}x^{n} = \left\{ {\begin{array}{l}
@@ -330,98 +330,98 @@ $$
 \end{array}.} \right.
 $$
 
-![For power functions with an even exponent of n, lim(x → ∞) x^n = ∞ = lim(x → -∞) x^n.](/diagrams/calculus/power-even.svg)
+![Para funções potência com expoente par n, lim(x → ∞) x^n = ∞ = lim(x → -∞) x^n.](/diagrams/calculus/power-even.svg)
 
-*Figure 4.50 For power functions with an even exponent of $n,$ $\underset{x\rightarrow\infty}{\text{lim}}x^{n} = \infty = \underset{x\rightarrow\text{-}\infty}{\text{lim}}x^{n}.$*
+*Figura 4.50 Para funções potência com expoente par $n,$ $\underset{x\rightarrow\infty}{\text{lim}}x^{n} = \infty = \underset{x\rightarrow\text{-}\infty}{\text{lim}}x^{n}.$*
 
-![For power functions with an odd exponent of n, lim(x → ∞) x^n = ∞ and lim(x → -∞) x^n = -∞.](/diagrams/calculus/power-odd.svg)
+![Para funções potência com expoente ímpar n, lim(x → ∞) x^n = ∞ e lim(x → -∞) x^n = -∞.](/diagrams/calculus/power-odd.svg)
 
-*Figure 4.51 For power functions with an odd exponent of $n,$ $\underset{x\rightarrow\infty}{\text{lim}}x^{n} = \infty$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}x^{n} = \text{-}\infty.$*
+*Figura 4.51 Para funções potência com expoente ímpar $n,$ $\underset{x\rightarrow\infty}{\text{lim}}x^{n} = \infty$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}x^{n} = \text{-}\infty.$*
 
-Using these facts, it is not difficult to evaluate $\underset{x\rightarrow\infty}{\text{lim}}cx^{n}$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}cx^{n},$ where $c$ is any constant and $n$ is a positive integer. If $c > 0,$ the graph of $y = cx^{n}$ is a vertical stretch or compression of $y = x^{n},$ and therefore
-
-$$
-\underset{x\rightarrow\infty}{\text{lim}}cx^{n} = \underset{x\rightarrow\infty}{\text{lim}}x^{n}\ \text{and}\ \underset{x\rightarrow\text{−}\infty}{\text{lim}}cx^{n} = \underset{x\rightarrow\text{−}\infty}{\text{lim}}x^{n}\ \text{if}\ c > 0.
-$$
-
-If $c < 0,$ the graph of $y = cx^{n}$ is a vertical stretch or compression combined with a reflection about the $x$-axis, and therefore
+Usando esses fatos, não é difícil calcular $\underset{x\rightarrow\infty}{\text{lim}}cx^{n}$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}cx^{n},$ em que $c$ é uma constante qualquer e $n$ é um inteiro positivo. Se $c > 0,$ o gráfico de $y = cx^{n}$ é uma dilatação ou compressão vertical de $y = x^{n},$ e, portanto,
 
 $$
-\underset{x\rightarrow\infty}{\text{lim}}cx^{n} = \text{−}\underset{x\rightarrow\infty}{\text{lim}}x^{n}\ \text{and}\ \underset{x\rightarrow\text{−}\infty}{\text{lim}}cx^{n} = \text{−}\underset{x\rightarrow\text{−}\infty}{\text{lim}}x^{n}\ \text{if}\ c < 0.
+\underset{x\rightarrow\infty}{\text{lim}}cx^{n} = \underset{x\rightarrow\infty}{\text{lim}}x^{n}\ \text{e}\ \underset{x\rightarrow\text{−}\infty}{\text{lim}}cx^{n} = \underset{x\rightarrow\text{−}\infty}{\text{lim}}x^{n}\ \text{se}\ c > 0.
 $$
 
-If $c = 0,y = cx^{n} = 0,$ in which case $\underset{x\rightarrow\infty}{\text{lim}}cx^{n} = 0 = \underset{x\rightarrow\text{-}\infty}{\text{lim}}cx^{n}.$
+Se $c < 0,$ o gráfico de $y = cx^{n}$ é uma dilatação ou compressão vertical combinada com uma reflexão em relação ao eixo $x,$ e, portanto,
 
-### Example 4.24
+$$
+\underset{x\rightarrow\infty}{\text{lim}}cx^{n} = \text{−}\underset{x\rightarrow\infty}{\text{lim}}x^{n}\ \text{e}\ \underset{x\rightarrow\text{−}\infty}{\text{lim}}cx^{n} = \text{−}\underset{x\rightarrow\text{−}\infty}{\text{lim}}x^{n}\ \text{se}\ c < 0.
+$$
 
-#### Limits at Infinity for Power Functions
+Se $c = 0,y = cx^{n} = 0,$ e nesse caso $\underset{x\rightarrow\infty}{\text{lim}}cx^{n} = 0 = \underset{x\rightarrow\text{-}\infty}{\text{lim}}cx^{n}.$
 
-For each function $f,$ evaluate $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x).$
+### Exemplo 4.24
+
+#### Limites no infinito de funções potência
+
+Para cada função $f,$ calcule $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x).$
 
 1.  $f(x) = -5x^{3}$
 2.  $f(x) = 2x^{4}$
 
-#### Solution
+#### Solução
 
-1.  Since the coefficient of $x^{3}$ is $-5,$ the graph of $f(x) = -5x^{3}$ involves a vertical stretch and reflection of the graph of $y = x^{3}$ about the $x$-axis. Therefore, $\underset{x\rightarrow\infty}{\text{lim}}\left( {-5x^{3}} \right) = \text{-}\infty$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\left( {-5x^{3}} \right) = \infty.$
-2.  Since the coefficient of $x^{4}$ is 2, the graph of $f(x) = 2x^{4}$ is a vertical stretch of the graph of $y = x^{4}.$ Therefore, $\underset{x\rightarrow\infty}{\text{lim}}2x^{4} = \infty$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}2x^{4} = \infty.$
+1.  Como o coeficiente de $x^{3}$ é $-5,$ o gráfico de $f(x) = -5x^{3}$ envolve uma dilatação vertical e uma reflexão do gráfico de $y = x^{3}$ em relação ao eixo $x.$ Portanto, $\underset{x\rightarrow\infty}{\text{lim}}\left( {-5x^{3}} \right) = \text{-}\infty$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\left( {-5x^{3}} \right) = \infty.$
+2.  Como o coeficiente de $x^{4}$ é 2, o gráfico de $f(x) = 2x^{4}$ é uma dilatação vertical do gráfico de $y = x^{4}.$ Portanto, $\underset{x\rightarrow\infty}{\text{lim}}2x^{4} = \infty$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}2x^{4} = \infty.$
 
-### Checkpoint 4.23
+### Ponto de verificação 4.23
 
-Let $f(x) = -3x^{4}.$ Find $\underset{x\rightarrow\infty}{\text{lim}}f(x).$
+Seja $f(x) = -3x^{4}.$ Encontre $\underset{x\rightarrow\infty}{\text{lim}}f(x).$
 
-We now look at how the limits at infinity for power functions can be used to determine $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}f(x)$ for any polynomial function $f.$ Consider a polynomial function
+Agora veremos como os limites no infinito de funções potência podem ser usados para determinar $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}f(x)$ para qualquer função polinomial $f.$ Considere uma função polinomial
 
 $$
 f(x) = a_{n}x^{n} + a_{n - 1}x^{n - 1} + \text{…} + a_{1}x + a_{0}
 $$
 
-of degree $n \geq 1$ so that $a_{n} \neq 0.$ Factoring, we see that
+de grau $n \geq 1,$ de modo que $a_{n} \neq 0.$ Colocando em evidência, vemos que
 
 $$
 f(x) = a_{n}x^{n}\left( {1 + \frac{a_{n - 1}}{a_{n}}\ \frac{1}{x} + \text{…} + \frac{a_{1}}{a_{n}}\ \frac{1}{x^{n - 1}} + \frac{a_{0}}{a_{n}}}\frac{1}{x^{n}} \right).
 $$
 
-As $x\rightarrow\text{\pm}\infty,$ all the terms inside the parentheses approach zero except the first term. We conclude that
+Quando $x\rightarrow\text{\pm}\infty,$ todos os termos dentro dos parênteses tendem a zero, exceto o primeiro termo. Concluímos que
 
 $$
 \underset{x\rightarrow\text{±}\infty}{\text{lim}}f(x) = \underset{x\rightarrow\text{±}\infty}{\text{lim}}a_{n}x^{n}.
 $$
 
-For example, the function $f(x) = 5x^{3} - 3x^{2} + 4$ behaves like $g(x) = 5x^{3}$ as $x\rightarrow\text{\pm}\infty$ as shown in Figure 4.52 and Table 4.4.
+Por exemplo, a função $f(x) = 5x^{3} - 3x^{2} + 4$ se comporta como $g(x) = 5x^{3}$ quando $x\rightarrow\text{\pm}\infty,$ como mostram a Figura 4.52 e a Tabela 4.4.
 
-![The end behavior of a polynomial is determined by the behavior of the term with the largest exponent.](/diagrams/calculus/polynomial-leading-term.svg)
+![O comportamento no infinito de um polinômio é determinado pelo comportamento do termo de maior expoente.](/diagrams/calculus/polynomial-leading-term.svg)
 
-*Figure 4.52 The end behavior of a polynomial is determined by the behavior of the term with the largest exponent.*
+*Figura 4.52 O comportamento no infinito de um polinômio é determinado pelo comportamento do termo de maior expoente.*
 
 |  |  |  |  |
 |----|----|----|----|
 | **$x$** | 10 | 100 | 1000 |
-| **$f(x) = 5x^{3} - 3x^{2} + 4$** | 4704 | 4,970,004 | 4,997,000,004 |
-| **$g(x) = 5x^{3}$** | 5000 | 5,000,000 | 5,000,000,000 |
+| **$f(x) = 5x^{3} - 3x^{2} + 4$** | 4704 | 4.970.004 | 4.997.000.004 |
+| **$g(x) = 5x^{3}$** | 5000 | 5.000.000 | 5.000.000.000 |
 | **$x$** | $-10$ | $-100$ | $-1000$ |
-| **$f(x) = 5x^{3} - 3x^{2} + 4$** | $-5296$ | $-5,029,996$ | $-5,002,999,996$ |
-| **$g(x) = 5x^{3}$** | $-5000$ | $-5,000,000$ | $-5,000,000,000$ |
+| **$f(x) = 5x^{3} - 3x^{2} + 4$** | $-5296$ | $-5.029.996$ | $-5.002.999.996$ |
+| **$g(x) = 5x^{3}$** | $-5000$ | $-5.000.000$ | $-5.000.000.000$ |
 
-Table 4.4 A polynomial’s end behavior is determined by the term with the largest exponent.
+Tabela 4.4 O comportamento no infinito de um polinômio é determinado pelo termo de maior expoente.
 
-#### End Behavior for Algebraic Functions
+#### Comportamento no infinito de funções algébricas
 
-The end behavior for rational functions and functions involving radicals is a little more complicated than for polynomials. In Example 4.25, we show that the limits at infinity of a rational function $f(x) = \frac{p(x)}{q(x)}$ depend on the relationship between the degree of the numerator and the degree of the denominator. To evaluate the limits at infinity for a rational function, we divide the numerator and denominator by the highest power of $x$ appearing in the denominator. This determines which term in the overall expression dominates the behavior of the function at large values of $x.$
+O comportamento no infinito de funções racionais e de funções que envolvem radicais é um pouco mais complicado do que o de polinômios. No Exemplo 4.25, mostramos que os limites no infinito de uma função racional $f(x) = \frac{p(x)}{q(x)}$ dependem da relação entre o grau do numerador e o grau do denominador. Para calcular os limites no infinito de uma função racional, dividimos o numerador e o denominador pela maior potência de $x$ que aparece no denominador. Isso determina qual termo da expressão geral domina o comportamento da função para valores grandes de $x.$
 
-### Example 4.25
+### Exemplo 4.25
 
-#### Determining End Behavior for Rational Functions
+#### Determinação do comportamento no infinito de funções racionais
 
-For each of the following functions, determine the limits as $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty.$ Then, use this information to describe the end behavior of the function.
+Para cada uma das funções a seguir, determine os limites quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty.$ Em seguida, use essas informações para descrever o comportamento no infinito da função.
 
-1.  $f(x) = \frac{3x - 1}{2x + 5}$ (*Note:* The degree of the numerator and the denominator are the same.)
-2.  $f(x) = \frac{3x^{2} + 2x}{4x^{3} - 5x + 7}$ (*Note:* The degree of numerator is less than the degree of the denominator.)
-3.  $f(x) = \frac{3x^{2} + 4x}{x + 2}$ (*Note:* The degree of numerator is greater than the degree of the denominator.)
+1.  $f(x) = \frac{3x - 1}{2x + 5}$ (*Observação:* O grau do numerador e o grau do denominador são iguais.)
+2.  $f(x) = \frac{3x^{2} + 2x}{4x^{3} - 5x + 7}$ (*Observação:* O grau do numerador é menor que o grau do denominador.)
+3.  $f(x) = \frac{3x^{2} + 4x}{x + 2}$ (*Observação:* O grau do numerador é maior que o grau do denominador.)
 
-#### Solution
+#### Solução
 
-1.  The highest power of $x$ in the denominator is $x.$ Therefore, dividing the numerator and denominator by $x$ and applying the algebraic limit laws, we see that  
+1.  A maior potência de $x$ no denominador é $x.$ Portanto, dividindo o numerador e o denominador por $x$ e aplicando as leis algébricas dos limites, vemos que  
     ``` math
     \begin{array}{cl}
     {\underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x - 1}{2x + 5}} & {= \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3 - 1\text{/}x}{2 + 5\text{/}x}} \\
@@ -431,89 +431,89 @@ For each of the following functions, determine the limits as $x\rightarrow\infty
     \end{array}
     ```
       
-    Since $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}f(x) = \frac{3}{2},$ we know that $y = \frac{3}{2}$ is a horizontal asymptote for this function as shown in the following graph.  
+    Como $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}f(x) = \frac{3}{2},$ sabemos que $y = \frac{3}{2}$ é uma assíntota horizontal para essa função, como mostra o gráfico a seguir.  
 
-    ![The graph of this rational function approaches a horizontal asymptote as x → ±∞.](/diagrams/calculus/linear-over-linear.svg)
+    ![O gráfico desta função racional se aproxima de uma assíntota horizontal quando x → ±∞.](/diagrams/calculus/linear-over-linear.svg)
 
-    *Figure 4.53 The graph of this rational function approaches a horizontal asymptote as $x\rightarrow\text{\pm}\infty.$*
+    *Figura 4.53 O gráfico desta função racional se aproxima de uma assíntota horizontal quando $x\rightarrow\text{\pm}\infty.$*
 
-2.  Since the largest power of $x$ appearing in the denominator is $x^{3},$ divide the numerator and denominator by $x^{3}.$ After doing so and applying algebraic limit laws, we obtain  
+2.  Como a maior potência de $x$ que aparece no denominador é $x^{3},$ divida o numerador e o denominador por $x^{3}.$ Depois de fazer isso e aplicar as leis algébricas dos limites, obtemos  
     ``` math
     \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x^{2} + 2x}{4x^{3} - 5x + 7} = \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3\text{/}x + 2\text{/}x^{2}}{4 - 5\text{/}x^{2} + 7\text{/}x^{3}} = \frac{3(0) + 2(0)}{4 - 5(0) + 7(0)} = 0.
     ```
       
-    Therefore $f$ has a horizontal asymptote of $y = 0$ as shown in the following graph.  
+    Portanto, $f$ tem uma assíntota horizontal $y = 0,$ como mostra o gráfico a seguir.  
 
-    ![The graph of this rational function approaches the horizontal asymptote y = 0 as x → ±∞.](/diagrams/calculus/quadratic-over-cubic.svg)
+    ![O gráfico desta função racional se aproxima da assíntota horizontal y = 0 quando x → ±∞.](/diagrams/calculus/quadratic-over-cubic.svg)
 
-    *Figure 4.54 The graph of this rational function approaches the horizontal asymptote $y = 0$ as $x\rightarrow\text{\pm}\infty.$*
+    *Figura 4.54 O gráfico desta função racional se aproxima da assíntota horizontal $y = 0$ quando $x\rightarrow\text{\pm}\infty.$*
 
-3.  Dividing the numerator and denominator by $x,$ we have  
+3.  Dividindo o numerador e o denominador por $x,$ temos  
     ``` math
     \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x^{2} + 4x}{x + 2} = \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x + 4}{1 + 2\text{/}x}.
     ```
       
-    As $x\rightarrow\text{\pm}\infty,$ the denominator approaches 1. As $x\rightarrow\infty,$ the numerator approaches $+ \infty.$ As $x\rightarrow\text{-}\infty,$ the numerator approaches $\text{-}\infty.$ Therefore $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty,$ whereas $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty$ as shown in the following figure.  
+    Quando $x\rightarrow\text{\pm}\infty,$ o denominador tende a 1. Quando $x\rightarrow\infty,$ o numerador tende a $+ \infty.$ Quando $x\rightarrow\text{-}\infty,$ o numerador tende a $\text{-}\infty.$ Portanto, $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty,$ enquanto $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty,$ como mostra a figura a seguir.  
 
-    ![As x → ∞, the values f(x) → ∞. As x → -∞, the values f(x) → -∞.](/diagrams/calculus/4.55.png)
+    ![Quando x → ∞, os valores f(x) → ∞. Quando x → -∞, os valores f(x) → -∞.](/diagrams/calculus/4.55.png)
 
-    *Figure 4.55 As $x\rightarrow\infty,$ the values $f(x)\rightarrow\infty.$ As $x\rightarrow\text{-}\infty,$ the values $f(x)\rightarrow\text{-}\infty.$*
+    *Figura 4.55 Quando $x\rightarrow\infty,$ os valores $f(x)\rightarrow\infty.$ Quando $x\rightarrow\text{-}\infty,$ os valores $f(x)\rightarrow\text{-}\infty.$*
 
-### Checkpoint 4.24
+### Ponto de verificação 4.24
 
-Evaluate $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}\frac{3x^{2} + 2x - 1}{5x^{2} - 4x + 7}$ and use these limits to determine the end behavior of $f(x) = \frac{3x^{2} + 2x - 1}{5x^{2} - 4x + 7}.$
+Calcule $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}\frac{3x^{2} + 2x - 1}{5x^{2} - 4x + 7}$ e use esses limites para determinar o comportamento no infinito de $f(x) = \frac{3x^{2} + 2x - 1}{5x^{2} - 4x + 7}.$
 
-Before proceeding, consider the graph of $f(x) = \frac{\left( {3x^{2} + 4x} \right)}{\left( {x + 2} \right)}$ shown in Figure 4.56. As $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty,$ the graph of $f$ appears almost linear. Although $f$ is certainly not a linear function, we now investigate why the graph of $f$ seems to be approaching a linear function. First, using long division of polynomials, we can write
+Antes de prosseguir, considere o gráfico de $f(x) = \frac{\left( {3x^{2} + 4x} \right)}{\left( {x + 2} \right)}$ mostrado na Figura 4.56. Quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty,$ o gráfico de $f$ parece quase linear. Embora $f$ certamente não seja uma função linear, agora investigamos por que o gráfico de $f$ parece se aproximar de uma função linear. Primeiro, usando a divisão longa de polinômios, podemos escrever
 
 $$
 f(x) = \frac{3x^{2} + 4x}{x + 2} = 3x - 2 + \frac{4}{x + 2}.
 $$
 
-Since $\frac{4}{\left( {x + 2} \right)}\rightarrow 0$ as $x\rightarrow\text{\pm}\infty,$ we conclude that
+Como $\frac{4}{\left( {x + 2} \right)}\rightarrow 0$ quando $x\rightarrow\text{\pm}\infty,$ concluímos que
 
 $$
 \underset{x\rightarrow\text{±}\infty}{\text{lim}}\left( {f(x) - \left( {3x - 2} \right)} \right) = \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{4}{x + 2} = 0.
 $$
 
-Therefore, the graph of $f$ approaches the line $y = 3x - 2$ as $x\rightarrow\text{\pm}\infty.$ This line is known as an oblique asymptote for $f$ (Figure 4.56).
+Portanto, o gráfico de $f$ se aproxima da reta $y = 3x - 2$ quando $x\rightarrow\text{\pm}\infty.$ Essa reta é conhecida como uma assíntota oblíqua de $f$ (Figura 4.56).
 
-![The graph of the rational function f(x) = (3x^2 + 4x)/(x + 2) approaches the oblique asymptote y = 3x - 2 as x → ±∞.](/diagrams/calculus/quadratic-over-linear.svg)
+![O gráfico da função racional f(x) = (3x^2 + 4x)/(x + 2) se aproxima da assíntota oblíqua y = 3x - 2 quando x → ±∞.](/diagrams/calculus/quadratic-over-linear.svg)
 
-*Figure 4.56 The graph of the rational function $f(x) = \left( {3x^{2} + 4x} \right)\text{/}\left( {x + 2} \right)$ approaches the oblique asymptote $y = 3x - 2\ \text{as}\ x\rightarrow\text{\pm}\infty.$*
+*Figura 4.56 O gráfico da função racional $f(x) = \left( {3x^{2} + 4x} \right)\text{/}\left( {x + 2} \right)$ se aproxima da assíntota oblíqua $y = 3x - 2\ \text{quando}\ x\rightarrow\text{\pm}\infty.$*
 
-We can summarize the results of Example 4.25 to make the following conclusion regarding end behavior for rational functions. Consider a rational function
+Podemos resumir os resultados do Exemplo 4.25 para chegar à seguinte conclusão sobre o comportamento no infinito de funções racionais. Considere uma função racional
 
 $$
 f(x) = \frac{p(x)}{q(x)} = \frac{a_{n}x^{n} + a_{n - 1}x^{n - 1} + \text{…} + a_{1}x + a_{0}}{b_{m}x^{m} + b_{m - 1}x^{m - 1} + \text{…} + b_{1}x + b_{0}},
 $$
 
-where $a_{n} \neq 0\ \text{and}\ b_{m} \neq 0.$
+em que $a_{n} \neq 0\ \text{e}\ b_{m} \neq 0.$
 
-1.  If the degree of the numerator is the same as the degree of the denominator $\left( {n = m} \right),$ then $f$ has a horizontal asymptote of $y = a_{n}\text{/}b_{m}$ as $x\rightarrow\text{\pm}\infty.$
-2.  If the degree of the numerator is less than the degree of the denominator $\left( {n < m} \right),$ then $f$ has a horizontal asymptote of $y = 0$ as $x\rightarrow\text{\pm}\infty.$
-3.  If the degree of the numerator is greater than the degree of the denominator $\left( {n > m} \right),$ then $f$ does not have a horizontal asymptote. The limits at infinity are either positive or negative infinity, depending on the signs of the leading terms. In addition, using long division, the function can be rewritten as  
+1.  Se o grau do numerador for igual ao grau do denominador $\left( {n = m} \right),$ então $f$ tem uma assíntota horizontal $y = a_{n}\text{/}b_{m}$ quando $x\rightarrow\text{\pm}\infty.$
+2.  Se o grau do numerador for menor que o grau do denominador $\left( {n < m} \right),$ então $f$ tem uma assíntota horizontal $y = 0$ quando $x\rightarrow\text{\pm}\infty.$
+3.  Se o grau do numerador for maior que o grau do denominador $\left( {n > m} \right),$ então $f$ não tem assíntota horizontal. Os limites no infinito são mais infinito ou menos infinito, dependendo dos sinais dos termos dominantes. Além disso, usando a divisão longa, a função pode ser reescrita como  
     ``` math
     f(x) = \frac{p(x)}{q(x)} = g(x) + \frac{r(x)}{q(x)},
     ```
       
-    where the degree of $r(x)$ is less than the degree of $q(x).$ As a result, $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}r(x)\text{/}q(x) = 0.$ Therefore, the values of $\left\lbrack {f(x) - g(x)} \right\rbrack$ approach zero as $x\rightarrow\text{\pm}\infty.$ If the degree of $p(x)$ is exactly one more than the degree of $q(x)$ $\left( {n = m + 1} \right),$ the function $g(x)$ is a linear function. In this case, we call $g(x)$ an oblique asymptote.  
-    Now let’s consider the end behavior for functions involving a radical.
+    em que o grau de $r(x)$ é menor que o grau de $q(x).$ Como resultado, $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}r(x)\text{/}q(x) = 0.$ Portanto, os valores de $\left\lbrack {f(x) - g(x)} \right\rbrack$ tendem a zero quando $x\rightarrow\text{\pm}\infty.$ Se o grau de $p(x)$ for exatamente um a mais que o grau de $q(x)$ $\left( {n = m + 1} \right),$ a função $g(x)$ é uma função linear. Nesse caso, chamamos $g(x)$ de assíntota oblíqua.  
+    Agora vamos considerar o comportamento no infinito de funções que envolvem um radical.
 
-### Example 4.26
+### Exemplo 4.26
 
-#### Determining End Behavior for a Function Involving a Radical
+#### Determinação do comportamento no infinito de uma função que envolve um radical
 
-Find the limits as $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty$ for $f(x) = \frac{3x - 2}{\sqrt{4x^{2} + 5}}$ and describe the end behavior of $f.$
+Encontre os limites quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty$ para $f(x) = \frac{3x - 2}{\sqrt{4x^{2} + 5}}$ e descreva o comportamento no infinito de $f.$
 
-#### Solution
+#### Solução
 
-Let’s use the same strategy as we did for rational functions: divide the numerator and denominator by a power of $x.$ To determine the appropriate power of $x,$ consider the expression $\sqrt{4x^{2} + 5}$ in the denominator. Since
+Vamos usar a mesma estratégia que usamos para funções racionais: dividir o numerador e o denominador por uma potência de $x.$ Para determinar a potência adequada de $x,$ considere a expressão $\sqrt{4x^{2} + 5}$ no denominador. Como
 
 $$
 \sqrt{4x^{2} + 5} \approx \sqrt{4x^{2}} = 2|x|
 $$
 
-for large values of $x$ in effect $x$ appears just to the first power in the denominator. Therefore, we divide the numerator and denominator by $|x|.$ Then, using the fact that $|x| = x$ for $x > 0,$ $|x| = \text{-}x$ for $x < 0,$ and $|x| = \sqrt{x^{2}}$ for all $x,$ we calculate the limits as follows:
+para valores grandes de $x,$ na prática $x$ aparece apenas elevado à primeira potência no denominador. Portanto, dividimos o numerador e o denominador por $|x|.$ Então, usando o fato de que $|x| = x$ para $x > 0,$ $|x| = \text{-}x$ para $x < 0,$ e $|x| = \sqrt{x^{2}}$ para todo $x,$ calculamos os limites da seguinte forma:
 
 $$
 \begin{array}{cll}
@@ -526,63 +526,63 @@ $$
 \end{array}
 $$
 
-Therefore, $f(x)$ approaches the horizontal asymptote $y = \frac{3}{2}$ as $x\rightarrow\infty$ and the horizontal asymptote $y = - \frac{3}{2}$ as $x\rightarrow\text{-}\infty$ as shown in the following graph.
+Portanto, $f(x)$ se aproxima da assíntota horizontal $y = \frac{3}{2}$ quando $x\rightarrow\infty$ e da assíntota horizontal $y = - \frac{3}{2}$ quando $x\rightarrow\text{-}\infty,$ como mostra o gráfico a seguir.
 
-![This function has two horizontal asymptotes and it crosses one of the asymptotes.](/diagrams/calculus/4.57.png)
+![Esta função tem duas assíntotas horizontais e cruza uma delas.](/diagrams/calculus/4.57.png)
 
-*Figure 4.57 This function has two horizontal asymptotes and it crosses one of the asymptotes.*
+*Figura 4.57 Esta função tem duas assíntotas horizontais e cruza uma delas.*
 
-### Checkpoint 4.25
+### Ponto de verificação 4.25
 
-Evaluate $\underset{x\rightarrow\infty}{\text{lim}}\frac{\sqrt{3x^{2} + 4}}{x + 6}.$
+Calcule $\underset{x\rightarrow\infty}{\text{lim}}\frac{\sqrt{3x^{2} + 4}}{x + 6}.$
 
-#### Determining End Behavior for Transcendental Functions
+#### Determinação do comportamento no infinito de funções transcendentes
 
-The six basic trigonometric functions are periodic and do not approach a finite limit as $x\rightarrow\text{\pm}\infty.$ For example, $\text{sin} x$ oscillates between $1\ \text{and}\ -1$ (Figure 4.58). The tangent function, $\text{tan}(x)$, has an infinite number of vertical asymptotes as $x\rightarrow\text{\pm}\infty;$ therefore, it does not approach a finite limit nor does it approach $\text{\pm}\infty$ as $x\rightarrow\text{\pm}\infty$ as shown in Figure 4.59.
+As seis funções trigonométricas básicas são periódicas e não se aproximam de um limite finito quando $x\rightarrow\text{\pm}\infty.$ Por exemplo, $\text{sin} x$ oscila entre $1\ \text{e}\ -1$ (Figura 4.58). A função tangente, $\text{tan}(x)$, tem um número infinito de assíntotas verticais quando $x\rightarrow\text{\pm}\infty;$ portanto, não se aproxima de um limite finito nem se aproxima de $\text{\pm}\infty$ quando $x\rightarrow\text{\pm}\infty,$ como mostra a Figura 4.59.
 
-![The function f(x) = sin x oscillates between 1 and -1 as x → ±∞](/diagrams/calculus/sine-wave.svg)
+![A função f(x) = sin x oscila entre 1 e -1 quando x → ±∞](/diagrams/calculus/sine-wave.svg)
 
-*Figure 4.58 The function $f(x) = \text{sin} x$ oscillates between $1\ \text{and}\ -1$ as $x\rightarrow\text{\pm}\infty$*
+*Figura 4.58 A função $f(x) = \text{sin} x$ oscila entre $1\ \text{e}\ -1$ quando $x\rightarrow\text{\pm}\infty$*
 
-![The function f(x) = tan x does not approach a limit and does not approach ±∞ as x → ±∞](/diagrams/calculus/tangent-periodic.svg)
+![A função f(x) = tan x não se aproxima de um limite e não se aproxima de ±∞ quando x → ±∞](/diagrams/calculus/tangent-periodic.svg)
 
-*Figure 4.59 The function $f(x) = \text{tan} x$ does not approach a limit and does not approach $\text{\pm}\infty$ as $x\rightarrow\text{\pm}\infty$*
+*Figura 4.59 A função $f(x) = \text{tan} x$ não se aproxima de um limite e não se aproxima de $\text{\pm}\infty$ quando $x\rightarrow\text{\pm}\infty$*
 
-Recall that for any base $b > 0,b \neq 1,$ the function $y = b^{x}$ is an exponential function with domain $\left( {\text{-}\infty,\infty} \right)$ and range $\left( {0,\infty} \right).$ If $b > 1,y = b^{x}$ is increasing over $`\left( {\text{-}\infty,\infty} \right).$ If $0 < b < 1,$ $y = b^{x}$ is decreasing over $\left( {\text{-}\infty,\infty} \right).$ For the natural exponential function $f(x) = e^{x},$ $e \approx 2.718 > 1.$ Therefore, $f(x) = e^{x}$ is increasing on $`\left( {\text{-}\infty,\infty} \right)$ and the range is $`\left( {0,\infty} \right).$ The exponential function $f(x) = e^{x}$ approaches $\infty$ as $x\rightarrow\infty$ and approaches 0 as $x\rightarrow\text{-}\infty$ as shown in Table 4.5 and Figure 4.60.
+Lembre-se de que, para qualquer base $b > 0,b \neq 1,$ a função $y = b^{x}$ é uma função exponencial com domínio $\left( {\text{-}\infty,\infty} \right)$ e imagem $\left( {0,\infty} \right).$ Se $b > 1,y = b^{x}$ é crescente em $`\left( {\text{-}\infty,\infty} \right).$ Se $0 < b < 1,$ $y = b^{x}$ é decrescente em $\left( {\text{-}\infty,\infty} \right).$ Para a função exponencial natural $f(x) = e^{x},$ $e \approx 2,718 > 1.$ Portanto, $f(x) = e^{x}$ é crescente em $`\left( {\text{-}\infty,\infty} \right)$ e a imagem é $`\left( {0,\infty} \right).$ A função exponencial $f(x) = e^{x}$ tende a $\infty$ quando $x\rightarrow\infty$ e tende a 0 quando $x\rightarrow\text{-}\infty,$ como mostram a Tabela 4.5 e a Figura 4.60.
 
 |               |             |           |       |           |             |
 |---------------|-------------|-----------|-------|-----------|-------------|
 | **$x$**     | $-5$      | $-2$    | 0 | 2     | 5       |
-| **$e^{x}$** | 0.00674 | 0.135 | 1 | 7.389 | 148.413 |
+| **$e^{x}$** | 0,00674 | 0,135 | 1 | 7,389 | 148,413 |
 
-Table 4.5 End behavior of the natural exponential function
+Tabela 4.5 Comportamento no infinito da função exponencial natural
 
-![The exponential function approaches zero as x → -∞ and approaches ∞ as x → ∞.](/diagrams/calculus/4.60.png)
+![A função exponencial tende a zero quando x → -∞ e tende a ∞ quando x → ∞.](/diagrams/calculus/4.60.png)
 
-*Figure 4.60 The exponential function approaches zero as $x\rightarrow\text{-}\infty$ and approaches $\infty$ as $x\rightarrow\infty.$*
+*Figura 4.60 A função exponencial tende a zero quando $x\rightarrow\text{-}\infty$ e tende a $\infty$ quando $x\rightarrow\infty.$*
 
-Recall that the natural logarithm function $f(x) = \text{ln}(x)$ is the inverse of the natural exponential function $y = e^{x}.$ Therefore, the domain of $f(x) = \text{ln}(x)$ is $\left( {0,\infty} \right)$ and the range is $\left( {\text{-}\infty,\infty} \right).$ The graph of $f(x) = \text{ln}(x)$ is the reflection of the graph of $y = e^{x}$ about the line $y = x.$ Therefore, $\text{ln}(x)\rightarrow\text{-}\infty$ as $x\rightarrow 0^{+}$ and $\text{ln}(x)\rightarrow\infty$ as $x\rightarrow\infty$ as shown in Figure 4.61 and Table 4.6.
+Lembre-se de que a função logarítmica natural $f(x) = \text{ln}(x)$ é a inversa da função exponencial natural $y = e^{x}.$ Portanto, o domínio de $f(x) = \text{ln}(x)$ é $\left( {0,\infty} \right)$ e a imagem é $\left( {\text{-}\infty,\infty} \right).$ O gráfico de $f(x) = \text{ln}(x)$ é a reflexão do gráfico de $y = e^{x}$ em relação à reta $y = x.$ Portanto, $\text{ln}(x)\rightarrow\text{-}\infty$ quando $x\rightarrow 0^{+}$ e $\text{ln}(x)\rightarrow\infty$ quando $x\rightarrow\infty,$ como mostram a Figura 4.61 e a Tabela 4.6.
 
 |                      |            |            |       |           |           |
 |----------------------|------------|------------|-------|-----------|-----------|
-| **$x$**            | 0.01   | 0.1    | 1 | 10    | 100   |
-| **$\text{ln}(x)$** | $-4.605$ | $-2.303$ | 0 | 2.303 | 4.605 |
+| **$x$**            | 0,01   | 0,1    | 1 | 10    | 100   |
+| **$\text{ln}(x)$** | $-4,605$ | $-2,303$ | 0 | 2,303 | 4,605 |
 
-Table 4.6 End behavior of the natural logarithm function
+Tabela 4.6 Comportamento no infinito da função logarítmica natural
 
-![The natural logarithm function approaches ∞ as x → ∞.](/diagrams/calculus/4.61.png)
+![A função logarítmica natural tende a ∞ quando x → ∞.](/diagrams/calculus/4.61.png)
 
-*Figure 4.61 The natural logarithm function approaches $\infty$ as $x\rightarrow\infty.$*
+*Figura 4.61 A função logarítmica natural tende a $\infty$ quando $x\rightarrow\infty.$*
 
-### Example 4.27
+### Exemplo 4.27
 
-#### Determining End Behavior for a Transcendental Function
+#### Determinação do comportamento no infinito de uma função transcendente
 
-Find the limits as $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty$ for $f(x) = \frac{\left( {2 + 3e^{x}} \right)}{\left( {7 - 5e^{x}} \right)}$ and describe the end behavior of $f.$
+Encontre os limites quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty$ para $f(x) = \frac{\left( {2 + 3e^{x}} \right)}{\left( {7 - 5e^{x}} \right)}$ e descreva o comportamento no infinito de $f.$
 
-#### Solution
+#### Solução
 
-To find the limit as $x\rightarrow\infty,$ divide the numerator and denominator by $e^{x}\text{:}$
+Para encontrar o limite quando $x\rightarrow\infty,$ divida o numerador e o denominador por $e^{x}\text{:}$
 
 $$
 \begin{array}{cl}
@@ -591,151 +591,151 @@ $$
 \end{array}
 $$
 
-As shown in Figure 4.60, $e^{x}\rightarrow\infty$ as $x\rightarrow\infty.$ Therefore,
+Como mostra a Figura 4.60, $e^{x}\rightarrow\infty$ quando $x\rightarrow\infty.$ Portanto,
 
 $$
 \underset{x\rightarrow\infty}{\text{lim}}\frac{2}{e^{x}} = 0 = \underset{x\rightarrow\infty}{\text{lim}}\frac{7}{e^{x}}.
 $$
 
-We conclude that $\underset{x\rightarrow\infty}{\text{lim}}f(x) = - \frac{3}{5},$ and the graph of $f$ approaches the horizontal asymptote $y = - \frac{3}{5}$ as $x\rightarrow\infty.$ To find the limit as $x\rightarrow\text{-}\infty,$ use the fact that $e^{x}\rightarrow 0$ as $x\rightarrow\text{-}\infty$ to conclude that $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \frac{2}{7},$ and therefore the graph of approaches the horizontal asymptote $y = \frac{2}{7}$ as $x\rightarrow\text{-}\infty.$
+Concluímos que $\underset{x\rightarrow\infty}{\text{lim}}f(x) = - \frac{3}{5},$ e o gráfico de $f$ se aproxima da assíntota horizontal $y = - \frac{3}{5}$ quando $x\rightarrow\infty.$ Para encontrar o limite quando $x\rightarrow\text{-}\infty,$ use o fato de que $e^{x}\rightarrow 0$ quando $x\rightarrow\text{-}\infty$ para concluir que $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \frac{2}{7},$ e, portanto, o gráfico se aproxima da assíntota horizontal $y = \frac{2}{7}$ quando $x\rightarrow\text{-}\infty.$
 
-### Checkpoint 4.26
+### Ponto de verificação 4.26
 
-Find the limits as $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty$ for $f(x) = \frac{\left( {3e^{x} - 4} \right)}{\left( {5e^{x} + 2} \right)}.$
+Encontre os limites quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty$ para $f(x) = \frac{\left( {3e^{x} - 4} \right)}{\left( {5e^{x} + 2} \right)}.$
 
-### Guidelines for Drawing the Graph of a Function
+### Diretrizes para traçar o gráfico de uma função
 
-We now have enough analytical tools to draw graphs of a wide variety of algebraic and transcendental functions. Before showing how to graph specific functions, let’s look at a general strategy to use when graphing any function.
+Agora temos ferramentas analíticas suficientes para traçar gráficos de uma grande variedade de funções algébricas e transcendentes. Antes de mostrar como traçar gráficos de funções específicas, vejamos uma estratégia geral a ser usada ao traçar o gráfico de qualquer função.
 
-### Problem-Solving Strategy
+### Estratégia de resolução de problemas
 
-#### Drawing the Graph of a Function
+#### Traçando o gráfico de uma função
 
-Given a function $f,$ use the following steps to sketch a graph of $f\text{:}$
+Dada uma função $f,$ use os passos a seguir para esboçar o gráfico de $f\text{:}$
 
-1.  Determine the domain of the function.
-2.  Locate the $x$- and $y$-intercepts.
-3.  Evaluate $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x)$ to determine the end behavior. If either of these limits is a finite number $L,$ then $y = L$ is a horizontal asymptote. If either of these limits is $\infty$ or $\text{-}\infty,$ determine whether $f$ has an oblique asymptote. If $f$ is a rational function such that $f(x) = \frac{p(x)}{q(x)},$ where the degree of the numerator is greater than the degree of the denominator, then $f$ can be written as  
+1.  Determine o domínio da função.
+2.  Localize as interseções com os eixos $x$ e $y.$
+3.  Calcule $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ e $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x)$ para determinar o comportamento no infinito. Se um desses limites for um número finito $L,$ então $y = L$ é uma assíntota horizontal. Se um desses limites for $\infty$ ou $\text{-}\infty,$ determine se $f$ tem uma assíntota oblíqua. Se $f$ for uma função racional tal que $f(x) = \frac{p(x)}{q(x)},$ em que o grau do numerador é maior que o grau do denominador, então $f$ pode ser escrita como  
     ``` math
     f(x) = \frac{p(x)}{q(x)} = g(x) + \frac{r(x)}{q(x)},
     ```
       
-    where the degree of $r(x)$ is less than the degree of $q(x).$ The values of $f(x)$ approach the values of $g(x)$ as $x\rightarrow\text{\pm}\infty.$ If $g(x)$ is a linear function, it is known as an *oblique asymptote*.
-4.  Determine whether $f$ has any vertical asymptotes.
-5.  Calculate $f'.$ Find all critical points and determine the intervals where $f$ is increasing and where $f$ is decreasing. Determine whether $f$ has any local extrema.
-6.  Calculate $f^{''}.$ Determine the intervals where $f$ is concave up and where $f$ is concave down. Use this information to determine whether $f$ has any inflection points. The second derivative can also be used as an alternate means to determine or verify that $f$ has a local extremum at a critical point.
+    em que o grau de $r(x)$ é menor que o grau de $q(x).$ Os valores de $f(x)$ se aproximam dos valores de $g(x)$ quando $x\rightarrow\text{\pm}\infty.$ Se $g(x)$ for uma função linear, ela é conhecida como *assíntota oblíqua*.
+4.  Determine se $f$ tem alguma assíntota vertical.
+5.  Calcule $f'.$ Encontre todos os pontos críticos e determine os intervalos em que $f$ é crescente e em que $f$ é decrescente. Determine se $f$ tem algum extremo local.
+6.  Calcule $f^{''}.$ Determine os intervalos em que $f$ tem concavidade para cima e em que $f$ tem concavidade para baixo. Use essas informações para determinar se $f$ tem algum ponto de inflexão. A segunda derivada também pode ser usada como um meio alternativo para determinar ou verificar que $f$ tem um extremo local em um ponto crítico.
 
-Now let’s use this strategy to graph several different functions. We start by graphing a polynomial function.
+Agora vamos usar essa estratégia para traçar o gráfico de várias funções diferentes. Começamos traçando o gráfico de uma função polinomial.
 
-### Example 4.28
+### Exemplo 4.28
 
-#### Sketching a Graph of a Polynomial
+#### Esboçando o gráfico de um polinômio
 
-Sketch a graph of $f(x) = \left( {x - 1} \right)^{2}\left( {x + 2} \right).$
+Esboce o gráfico de $f(x) = \left( {x - 1} \right)^{2}\left( {x + 2} \right).$
 
-#### Solution
+#### Solução
 
-Step 1. Since $f$ is a polynomial, the domain is the set of all real numbers.
+Passo 1. Como $f$ é um polinômio, o domínio é o conjunto de todos os números reais.
 
-Step 2. When $x = 0,f(x) = 2.$ Therefore, the $y$-intercept is $\left( {0,2} \right).$ To find the $x$-intercepts, we need to solve the equation $\left( {x - 1} \right)^{2}\left( {x + 2} \right) = 0,$ gives us the $x$-intercepts $\left( {1,0} \right)$ and $\left( {-2,0} \right)$
+Passo 2. Quando $x = 0,f(x) = 2.$ Portanto, a interseção com o eixo $y$ é $\left( {0,2} \right).$ Para encontrar as interseções com o eixo $x,$ precisamos resolver a equação $\left( {x - 1} \right)^{2}\left( {x + 2} \right) = 0,$ o que nos dá as interseções com o eixo $x$ $\left( {1,0} \right)$ e $\left( {-2,0} \right)$
 
-Step 3. We need to evaluate the end behavior of $f.$ As $x\rightarrow\infty,$ $\left( {x - 1} \right)^{2}\rightarrow\infty$ and $\left( {x + 2} \right)\rightarrow\infty.$ Therefore, $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty.$ As $x\rightarrow\text{-}\infty,$ $\left( {x - 1} \right)^{2}\rightarrow\infty$ and $\left( {x + 2} \right)\rightarrow\text{-}\infty.$ Therefore, $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty.$ To get even more information about the end behavior of $f,$ we can multiply the factors of $f.$ When doing so, we see that
+Passo 3. Precisamos calcular o comportamento no infinito de $f.$ Quando $x\rightarrow\infty,$ $\left( {x - 1} \right)^{2}\rightarrow\infty$ e $\left( {x + 2} \right)\rightarrow\infty.$ Portanto, $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty.$ Quando $x\rightarrow\text{-}\infty,$ $\left( {x - 1} \right)^{2}\rightarrow\infty$ e $\left( {x + 2} \right)\rightarrow\text{-}\infty.$ Portanto, $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty.$ Para obter ainda mais informações sobre o comportamento no infinito de $f,$ podemos multiplicar os fatores de $f.$ Ao fazer isso, vemos que
 
 $$
 f(x) = \left( {x - 1} \right)^{2}\left( {x + 2} \right) = x^{3} - 3x + 2.
 $$
 
-Since the leading term of $f$ is $x^{3},$ we conclude that $f$ behaves like $y = x^{3}$ as $x\rightarrow\text{\pm}\infty.$
+Como o termo dominante de $f$ é $x^{3},$ concluímos que $f$ se comporta como $y = x^{3}$ quando $x\rightarrow\text{\pm}\infty.$
 
-Step 4. Since $f$ is a polynomial function, it does not have any vertical asymptotes.
+Passo 4. Como $f$ é uma função polinomial, ela não tem assíntotas verticais.
 
-Step 5. The first derivative of $f$ is
+Passo 5. A primeira derivada de $f$ é
 
 $$
 f'(x) = 3x^{2} - 3.
 $$
 
-Therefore, $f$ has two critical points: $x = 1,-1.$ Divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the three smaller intervals: $\left( {\text{-}\infty,-1} \right),$ $\left( {-1,1} \right),$ and $\left( {1,\infty} \right).$ Then, choose test points $x = -2,$ $x = 0,$ and $x = 2$ from these intervals and evaluate the sign of $f'(x)$ at each of these test points, as shown in the following table.
+Portanto, $f$ tem dois pontos críticos: $x = 1,-1.$ Divida o intervalo $\left( {\text{-}\infty,\infty} \right)$ em três intervalos menores: $\left( {\text{-}\infty,-1} \right),$ $\left( {-1,1} \right),$ e $\left( {1,\infty} \right).$ Em seguida, escolha pontos de teste $x = -2,$ $x = 0,$ e $x = 2$ nesses intervalos e calcule o sinal de $f'(x)$ em cada um desses pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of Derivative $f'(x) = 3x^{2} - 3 = 3\left( {x - 1} \right)\left( {x + 1} \right)$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal da derivada $f'(x) = 3x^{2} - 3 = 3\left( {x - 1} \right)\left( {x + 1} \right)$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,-1} \right)$ | $x = -2$ | $\left( \text{+} \right)\left( \text{-} \right)\left( \text{-} \right) = +$ | $f$ is increasing. |
-| $\left( {-1,1} \right)$ | $x = 0$ | $\left( \text{+} \right)\left( \text{-} \right)\left( \text{+} \right) = \text{-}$ | $f$ is decreasing. |
-| $\left( {1,\infty} \right)$ | $x = 2$ | $\left( \text{+} \right)\left( \text{+} \right)\left( \text{+} \right) = +$ | $f$ is increasing. |
+| $\left( {\text{-}\infty,-1} \right)$ | $x = -2$ | $\left( \text{+} \right)\left( \text{-} \right)\left( \text{-} \right) = +$ | $f$ é crescente. |
+| $\left( {-1,1} \right)$ | $x = 0$ | $\left( \text{+} \right)\left( \text{-} \right)\left( \text{+} \right) = \text{-}$ | $f$ é decrescente. |
+| $\left( {1,\infty} \right)$ | $x = 2$ | $\left( \text{+} \right)\left( \text{+} \right)\left( \text{+} \right) = +$ | $f$ é crescente. |
 
-From the table, we see that $f$ has a local maximum at $x = -1$ and a local minimum at $x = 1.$ Evaluating $f(x)$ at those two points, we find that the local maximum value is $f(-1) = 4$ and the local minimum value is $f(1) = 0.$
+Da tabela, vemos que $f$ tem um máximo local em $x = -1$ e um mínimo local em $x = 1.$ Calculando $f(x)$ nesses dois pontos, descobrimos que o valor máximo local é $f(-1) = 4$ e o valor mínimo local é $f(1) = 0.$
 
-Step 6. The second derivative of $f$ is
+Passo 6. A segunda derivada de $f$ é
 
 $$
 f^{''}(x) = 6x.
 $$
 
-The second derivative is zero at $x = 0.$ Therefore, to determine the concavity of $f,$ divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the smaller intervals $\left( {\text{-}\infty,0} \right)$ and $\left( {0,\infty} \right),$ and choose test points $x = -1$ and $x = 1$ to determine the concavity of $f$ on each of these smaller intervals as shown in the following table.
+A segunda derivada é zero em $x = 0.$ Portanto, para determinar a concavidade de $f,$ divida o intervalo $\left( {\text{-}\infty,\infty} \right)$ nos intervalos menores $\left( {\text{-}\infty,0} \right)$ e $\left( {0,\infty} \right),$ e escolha pontos de teste $x = -1$ e $x = 1$ para determinar a concavidade de $f$ em cada um desses intervalos menores, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f^{''}(x) = 6x$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f^{''}(x) = 6x$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,0} \right)$ | $x = -1$ | $-$ | $f$ is concave down. |
-| $\left( {0,\infty} \right)$ | $x = 1$ | $+$ | $f$ is concave up. |
+| $\left( {\text{-}\infty,0} \right)$ | $x = -1$ | $-$ | $f$ tem concavidade para baixo. |
+| $\left( {0,\infty} \right)$ | $x = 1$ | $+$ | $f$ tem concavidade para cima. |
 
-We note that the information in the preceding table confirms the fact, found in step 5, that $f$ has a local maximum at $x = -1$ and a local minimum at $x = 1.$ In addition, the information found in step 5, namely, $f$ has a local maximum at $x = -1$ and a local minimum at $x = 1,$ and $f'(x) = 0$ at those points, combined with the fact that $f^{''}$ changes sign only at $x = 0$ confirms the results found in step 6 on the concavity of $f.$
+Observamos que as informações da tabela anterior confirmam o fato, encontrado no passo 5, de que $f$ tem um máximo local em $x = -1$ e um mínimo local em $x = 1.$ Além disso, as informações encontradas no passo 5, ou seja, que $f$ tem um máximo local em $x = -1$ e um mínimo local em $x = 1,$ e que $f'(x) = 0$ nesses pontos, combinadas com o fato de que $f^{''}$ muda de sinal apenas em $x = 0,$ confirmam os resultados encontrados no passo 6 sobre a concavidade de $f.$
 
-Combining this information, we arrive at the graph of $f(x) = \left( {x - 1} \right)^{2}\left( {x + 2} \right)$ shown in the following graph.
+Combinando essas informações, chegamos ao gráfico de $f(x) = \left( {x - 1} \right)^{2}\left( {x + 2} \right)$ mostrado no gráfico a seguir.
 
-### Checkpoint 4.27
+### Ponto de verificação 4.27
 
-Sketch a graph of $f(x) = \left( {x - 1} \right)^{3}\left( {x + 2} \right).$
+Esboce o gráfico de $f(x) = \left( {x - 1} \right)^{3}\left( {x + 2} \right).$
 
-### Example 4.29
+### Exemplo 4.29
 
-#### Sketching a Rational Function
+#### Esboçando o gráfico de uma função racional
 
-Sketch the graph of ${f(x) = \frac{x^{2}}{\left( {1 - x^{2}} \right)}}\text{.}$
+Esboce o gráfico de ${f(x) = \frac{x^{2}}{\left( {1 - x^{2}} \right)}}\text{.}$
 
-#### Solution
+#### Solução
 
-Step 1. The function $f$ is defined as long as the denominator is not zero. Therefore, the domain is the set of all real numbers $x$ except $x = \text{\pm}1.$
+Passo 1. A função $f$ está definida desde que o denominador não seja zero. Portanto, o domínio é o conjunto de todos os números reais $x,$ exceto $x = \text{\pm}1.$
 
-Step 2. Find the intercepts. If $x = 0,$ then $f(x) = 0,$ so 0 is an intercept. If $y = 0,$ then $\frac{x^{2}}{\left( {1 - x^{2}} \right)} = 0,$ which implies $x = 0.$ Therefore, $\left( {0,0} \right)$ is the only intercept.
+Passo 2. Encontre as interseções. Se $x = 0,$ então $f(x) = 0,$ logo 0 é uma interseção. Se $y = 0,$ então $\frac{x^{2}}{\left( {1 - x^{2}} \right)} = 0,$ o que implica $x = 0.$ Portanto, $\left( {0,0} \right)$ é a única interseção.
 
-Step 3. Evaluate the limits at infinity. Since $f$ is a rational function, divide the numerator and denominator by the highest power in the denominator: $x^{2}.$ We obtain
+Passo 3. Calcule os limites no infinito. Como $f$ é uma função racional, divida o numerador e o denominador pela maior potência no denominador: $x^{2}.$ Obtemos
 
 $$
 \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{1}{\frac{1}{x^{2}} - 1} = -1.
 $$
 
-Therefore, $f$ has a horizontal asymptote of $y = -1$ as $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty.$
+Portanto, $f$ tem uma assíntota horizontal $y = -1$ quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty.$
 
-Step 4. To determine whether $f$ has any vertical asymptotes, first check to see whether the denominator has any zeroes. We find the denominator is zero when $x = \text{\pm}1.$ To determine whether the lines $x = 1$ or $x = -1$ are vertical asymptotes of $f,$ evaluate $\underset{x\rightarrow 1}{\text{lim}}f(x)$ and $\underset{x\rightarrow\text{-}1}{\text{lim}}f(x).$ By looking at each one-sided limit as $x\rightarrow 1,$ we see that
-
-$$
-\underset{x\rightarrow 1^{+}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \text{−}\infty\ \text{and}\ \underset{x\rightarrow 1^{-}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \infty.
-$$
-
-In addition, by looking at each one-sided limit as $x\rightarrow\text{-}1,$ we find that
+Passo 4. Para determinar se $f$ tem alguma assíntota vertical, primeiro verifique se o denominador tem algum zero. Descobrimos que o denominador é zero quando $x = \text{\pm}1.$ Para determinar se as retas $x = 1$ ou $x = -1$ são assíntotas verticais de $f,$ calcule $\underset{x\rightarrow 1}{\text{lim}}f(x)$ e $\underset{x\rightarrow\text{-}1}{\text{lim}}f(x).$ Observando cada limite lateral quando $x\rightarrow 1,$ vemos que
 
 $$
-\underset{x\rightarrow\text{−}1^{+}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \infty\ \text{and}\ \underset{x\rightarrow\text{−}1^{-}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \text{−}\infty.
+\underset{x\rightarrow 1^{+}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \text{−}\infty\ \text{e}\ \underset{x\rightarrow 1^{-}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \infty.
 $$
 
-Step 5. Calculate the first derivative:
+Além disso, observando cada limite lateral quando $x\rightarrow\text{-}1,$ descobrimos que
+
+$$
+\underset{x\rightarrow\text{−}1^{+}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \infty\ \text{e}\ \underset{x\rightarrow\text{−}1^{-}}{\text{lim}}\frac{x^{2}}{1 - x^{2}} = \text{−}\infty.
+$$
+
+Passo 5. Calcule a primeira derivada:
 
 $$
 f'(x) = \frac{\left( {1 - x^{2}} \right)\left( {2x} \right) - x^{2}\left( {-2x} \right)}{\left( {1 - x^{2}} \right)^{2}} = \frac{2x}{\left( {1 - x^{2}} \right)^{2}}.
 $$
 
-Critical points occur at points $x$ where $f'(x) = 0$ or $f'(x)$ is undefined. We see that $f'(x) = 0$ when $x = 0.$ The derivative $f'$ is not undefined at any point in the domain of $f.$ However, $x = \text{\pm}1$ are not in the domain of $f.$ Therefore, to determine where $f$ is increasing and where $f$ is decreasing, divide the interval $\left( {\text{-}\infty,\infty} \right)$ into four smaller intervals: $\left( {\text{-}\infty,-1} \right),$ $\left( {-1,0} \right),$ $\left( {0,1} \right),$ and $\left( {1,\infty} \right),$ and choose a test point in each interval to determine the sign of $f'(x)$ in each of these intervals. The values $x = -2,$ $x = - \frac{1}{2},$ $x = \frac{1}{2},$ and $x = 2$ are good choices for test points as shown in the following table.
+Os pontos críticos ocorrem em pontos $x$ em que $f'(x) = 0$ ou $f'(x)$ é indefinida. Vemos que $f'(x) = 0$ quando $x = 0.$ A derivada $f'$ não é indefinida em nenhum ponto do domínio de $f.$ No entanto, $x = \text{\pm}1$ não estão no domínio de $f.$ Portanto, para determinar onde $f$ é crescente e onde $f$ é decrescente, divida o intervalo $\left( {\text{-}\infty,\infty} \right)$ em quatro intervalos menores: $\left( {\text{-}\infty,-1} \right),$ $\left( {-1,0} \right),$ $\left( {0,1} \right),$ e $\left( {1,\infty} \right),$ e escolha um ponto de teste em cada intervalo para determinar o sinal de $f'(x)$ em cada um desses intervalos. Os valores $x = -2,$ $x = - \frac{1}{2},$ $x = \frac{1}{2},$ e $x = 2$ são boas escolhas para pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f'(x) = \frac{2x}{\left( {1 - x^{2}} \right)^{2}}$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f'(x) = \frac{2x}{\left( {1 - x^{2}} \right)^{2}}$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,-1} \right)$ | $x = -2$ | $\text{-}\text{/} + = \text{-}$ | $f$ is decreasing. |
-| $\left( {-1,0} \right)$ | $x = -1\text{/}2$ | $\text{-}\text{/} + = \text{-}$ | $f$ is decreasing. |
-| $\left( {0,1} \right)$ | $x = 1\text{/}2$ | $+ \text{/} + = +$ | $f$ is increasing. |
-| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} + = +$ | $f$ is increasing. |
+| $\left( {\text{-}\infty,-1} \right)$ | $x = -2$ | $\text{-}\text{/} + = \text{-}$ | $f$ é decrescente. |
+| $\left( {-1,0} \right)$ | $x = -1\text{/}2$ | $\text{-}\text{/} + = \text{-}$ | $f$ é decrescente. |
+| $\left( {0,1} \right)$ | $x = 1\text{/}2$ | $+ \text{/} + = +$ | $f$ é crescente. |
+| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} + = +$ | $f$ é crescente. |
 
-From this analysis, we conclude that $f$ has a local minimum at $x = 0$ but no local maximum.
+A partir dessa análise, concluímos que $f$ tem um mínimo local em $x = 0,$ mas nenhum máximo local.
 
-Step 6. Calculate the second derivative:
+Passo 6. Calcule a segunda derivada:
 
 $$
 \begin{matrix}
@@ -746,66 +746,66 @@ $$
 \end{matrix}
 $$
 
-To determine the intervals where $f$ is concave up and where $f$ is concave down, we first need to find all points $x$ where $f^{''}(x) = 0$ or $f^{''}(x)$ is undefined. Since the numerator $6x^{2} + 2 \neq 0$ for any $x,$ $f^{''}(x)$ is never zero. Furthermore, $f^{''}$ is not undefined for any $x$ in the domain of $f.$ However, as discussed earlier, $x = \text{\pm}1$ are not in the domain of $f.$ Therefore, to determine the concavity of $f,$ we divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the three smaller intervals $\left( {\text{-}\infty,-1} \right),$ $\left( {-1,-1} \right),$ and $\left( {1,\infty} \right),$ and choose a test point in each of these intervals to evaluate the sign of $f^{''}(x).$ in each of these intervals. The values $x = -2,$ $x = 0,$ and $x = 2$ are possible test points as shown in the following table.
+Para determinar os intervalos em que $f$ tem concavidade para cima e em que $f$ tem concavidade para baixo, primeiro precisamos encontrar todos os pontos $x$ em que $f^{''}(x) = 0$ ou $f^{''}(x)$ é indefinida. Como o numerador $6x^{2} + 2 \neq 0$ para qualquer $x,$ $f^{''}(x)$ nunca é zero. Além disso, $f^{''}$ não é indefinida para nenhum $x$ no domínio de $f.$ No entanto, como discutido anteriormente, $x = \text{\pm}1$ não estão no domínio de $f.$ Portanto, para determinar a concavidade de $f,$ dividimos o intervalo $\left( {\text{-}\infty,\infty} \right)$ nos três intervalos menores $\left( {\text{-}\infty,-1} \right),$ $\left( {-1,-1} \right),$ e $\left( {1,\infty} \right),$ e escolhemos um ponto de teste em cada um desses intervalos para calcular o sinal de $f^{''}(x)$ em cada um desses intervalos. Os valores $x = -2,$ $x = 0,$ e $x = 2$ são possíveis pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f^{''}(x) = \frac{6x^{2} + 2}{\left( {1 - x^{2}} \right)^{3}}$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f^{''}(x) = \frac{6x^{2} + 2}{\left( {1 - x^{2}} \right)^{3}}$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,-1} \right)$ | $x = -2$ | $+ \text{/} - = \text{-}$ | $f$ is concave down. |
-| $\left( {-1,-1} \right)$ | $x = 0$ | $+ \text{/} + = +$ | $f$ is concave up. |
-| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} - = \text{-}$ | $f$ is concave down. |
+| $\left( {\text{-}\infty,-1} \right)$ | $x = -2$ | $+ \text{/} - = \text{-}$ | $f$ tem concavidade para baixo. |
+| $\left( {-1,-1} \right)$ | $x = 0$ | $+ \text{/} + = +$ | $f$ tem concavidade para cima. |
+| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} - = \text{-}$ | $f$ tem concavidade para baixo. |
 
-Combining all this information, we arrive at the graph of $f$ shown below. Note that, although $f$ changes concavity at $x = -1$ and $x = 1,$ there are no inflection points at either of these places because $f$ is not continuous at $x = -1$ or $x = 1.$
+Combinando todas essas informações, chegamos ao gráfico de $f$ mostrado a seguir. Observe que, embora $f$ mude de concavidade em $x = -1$ e $x = 1,$ não há pontos de inflexão em nenhum desses lugares, porque $f$ não é contínua em $x = -1$ ou $x = 1.$
 
-### Checkpoint 4.28
+### Ponto de verificação 4.28
 
-Sketch a graph of $f(x) = \frac{\left( {3x + 5} \right)}{\left( {8 + 4x} \right)}.$
+Esboce o gráfico de $f(x) = \frac{\left( {3x + 5} \right)}{\left( {8 + 4x} \right)}.$
 
-### Example 4.30
+### Exemplo 4.30
 
-#### Sketching a Rational Function with an Oblique Asymptote
+#### Esboçando o gráfico de uma função racional com uma assíntota oblíqua
 
-Sketch the graph of $f(x) = \frac{x^{2}}{\left( {x - 1} \right)}$
+Esboce o gráfico de $f(x) = \frac{x^{2}}{\left( {x - 1} \right)}$
 
-#### Solution
+#### Solução
 
-Step 1. The domain of $f$ is the set of all real numbers $x$ except $x = 1.$
+Passo 1. O domínio de $f$ é o conjunto de todos os números reais $x,$ exceto $x = 1.$
 
-Step 2. Find the intercepts. We can see that when $x = 0,$ $f(x) = 0,$ so $\left( {0,0} \right)$ is the only intercept.
+Passo 2. Encontre as interseções. Podemos ver que, quando $x = 0,$ $f(x) = 0,$ logo $\left( {0,0} \right)$ é a única interseção.
 
-Step 3. Evaluate the limits at infinity. Since the degree of the numerator is one more than the degree of the denominator, $f$ must have an oblique asymptote. To find the oblique asymptote, use long division of polynomials to write
+Passo 3. Calcule os limites no infinito. Como o grau do numerador é um a mais que o grau do denominador, $f$ deve ter uma assíntota oblíqua. Para encontrar a assíntota oblíqua, use a divisão longa de polinômios para escrever
 
 $$
 f(x) = \frac{x^{2}}{x - 1} = x + 1 + \frac{1}{x - 1}.
 $$
 
-Since $1\text{/}\left( {x - 1} \right)\rightarrow 0$ as $x\rightarrow\text{\pm}\infty,$ $f(x)$ approaches the line $y = x + 1$ as $x\rightarrow\text{\pm}\infty.$ The line $y = x + 1$ is an oblique asymptote for $f.$
+Como $1\text{/}\left( {x - 1} \right)\rightarrow 0$ quando $x\rightarrow\text{\pm}\infty,$ $f(x)$ se aproxima da reta $y = x + 1$ quando $x\rightarrow\text{\pm}\infty.$ A reta $y = x + 1$ é uma assíntota oblíqua de $f.$
 
-Step 4. To check for vertical asymptotes, look at where the denominator is zero. Here the denominator is zero at $x = 1.$ Looking at both one-sided limits as $x\rightarrow 1,$ we find
+Passo 4. Para verificar assíntotas verticais, observe onde o denominador é zero. Aqui o denominador é zero em $x = 1.$ Observando ambos os limites laterais quando $x\rightarrow 1,$ encontramos
 
 $$
-\underset{x\rightarrow 1^{+}}{\text{lim}}\frac{x^{2}}{x - 1} = \infty\ \text{and}\ \underset{x\rightarrow 1^{-}}{\text{lim}}\frac{x^{2}}{x - 1} = \text{−}\infty.
+\underset{x\rightarrow 1^{+}}{\text{lim}}\frac{x^{2}}{x - 1} = \infty\ \text{e}\ \underset{x\rightarrow 1^{-}}{\text{lim}}\frac{x^{2}}{x - 1} = \text{−}\infty.
 $$
 
-Therefore, $x = 1$ is a vertical asymptote, and we have determined the behavior of $f$ as $x$ approaches 1 from the right and the left.
+Portanto, $x = 1$ é uma assíntota vertical, e determinamos o comportamento de $f$ quando $x$ se aproxima de 1 pela direita e pela esquerda.
 
-Step 5. Calculate the first derivative:
+Passo 5. Calcule a primeira derivada:
 
 $$
 f'(x) = \frac{\left( {x - 1} \right)\left( {2x} \right) - x^{2}(1)}{\left( {x - 1} \right)^{2}} = \frac{x^{2} - 2x}{\left( {x - 1} \right)^{2}}.
 $$
 
-We have $f'(x) = 0$ when $x^{2} - 2x = x\left( {x - 2} \right) = 0.$ Therefore, $x = 0$ and $x = 2$ are critical points. Since $f$ is undefined at $x = 1,$ we need to divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the smaller intervals $\left( {\text{-}\infty,0} \right),$ $\left( {0,1} \right),$ $\left( {1,2} \right),$ and $\left( {2,\infty} \right),$ and choose a test point from each interval to evaluate the sign of $f'(x)$ in each of these smaller intervals. For example, let $x = -1,$ $x = \frac{1}{2},$ $x = \frac{3}{2},$ and $x = 3$ be the test points as shown in the following table.
+Temos $f'(x) = 0$ quando $x^{2} - 2x = x\left( {x - 2} \right) = 0.$ Portanto, $x = 0$ e $x = 2$ são pontos críticos. Como $f$ é indefinida em $x = 1,$ precisamos dividir o intervalo $\left( {\text{-}\infty,\infty} \right)$ nos intervalos menores $\left( {\text{-}\infty,0} \right),$ $\left( {0,1} \right),$ $\left( {1,2} \right),$ e $\left( {2,\infty} \right),$ e escolher um ponto de teste de cada intervalo para calcular o sinal de $f'(x)$ em cada um desses intervalos menores. Por exemplo, sejam $x = -1,$ $x = \frac{1}{2},$ $x = \frac{3}{2},$ e $x = 3$ os pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f'(x) = \frac{x^{2} - 2x}{\left( {x - 1} \right)^{2}} = \frac{x\left( {x - 2} \right)}{\left( {x - 1} \right)^{2}}$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f'(x) = \frac{x^{2} - 2x}{\left( {x - 1} \right)^{2}} = \frac{x\left( {x - 2} \right)}{\left( {x - 1} \right)^{2}}$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,0} \right)$ | $x = -1$ | $\left( \text{-} \right)\left( \text{-} \right)\text{/} + = +$ | $f$ is increasing. |
-| $\left( {0,1} \right)$ | $x = 1\text{/}2$ | $\left( \text{+} \right)\left( \text{-} \right)\text{/} + = \text{-}$ | $f$ is decreasing. |
-| $\left( {1,2} \right)$ | $x = 3\text{/}2$ | $\left( \text{+} \right)\left( \text{-} \right)\text{/} + = \text{-}$ | $f$ is decreasing. |
-| $\left( {2,\infty} \right)$ | $x = 3$ | $\left( \text{+} \right)\left( \text{+} \right)\text{/} + = +$ | $f$ is increasing. |
+| $\left( {\text{-}\infty,0} \right)$ | $x = -1$ | $\left( \text{-} \right)\left( \text{-} \right)\text{/} + = +$ | $f$ é crescente. |
+| $\left( {0,1} \right)$ | $x = 1\text{/}2$ | $\left( \text{+} \right)\left( \text{-} \right)\text{/} + = \text{-}$ | $f$ é decrescente. |
+| $\left( {1,2} \right)$ | $x = 3\text{/}2$ | $\left( \text{+} \right)\left( \text{-} \right)\text{/} + = \text{-}$ | $f$ é decrescente. |
+| $\left( {2,\infty} \right)$ | $x = 3$ | $\left( \text{+} \right)\left( \text{+} \right)\text{/} + = +$ | $f$ é crescente. |
 
-From this table, we see that $f$ has a local maximum at $x = 0$ and a local minimum at $x = 2.$ The value of $f$ at the local maximum is $f(0) = 0$ and the value of $f$ at the local minimum is $f(2) = 4.$ Therefore, $\left( {0,0} \right)$ and $\left( {2,4} \right)$ are important points on the graph.
+A partir dessa tabela, vemos que $f$ tem um máximo local em $x = 0$ e um mínimo local em $x = 2.$ O valor de $f$ no máximo local é $f(0) = 0$ e o valor de $f$ no mínimo local é $f(2) = 4.$ Portanto, $\left( {0,0} \right)$ e $\left( {2,4} \right)$ são pontos importantes no gráfico.
 
-Step 6. Calculate the second derivative:
+Passo 6. Calcule a segunda derivada:
 
 $$
 \begin{array}{cl}
@@ -817,71 +817,71 @@ $$
 \end{array}
 $$
 
-We see that $f^{''}(x)$ is never zero or undefined for $x$ in the domain of $f.$ Since $f$ is undefined at $x = 1,$ to check concavity we just divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the two smaller intervals $\left( {\text{-}\infty,1} \right)$ and $\left( {1,\infty} \right),$ and choose a test point from each interval to evaluate the sign of $f^{''}(x)$ in each of these intervals. The values $x = 0$ and $x = 2$ are possible test points as shown in the following table.
+Vemos que $f^{''}(x)$ nunca é zero nem indefinida para $x$ no domínio de $f.$ Como $f$ é indefinida em $x = 1,$ para verificar a concavidade basta dividir o intervalo $\left( {\text{-}\infty,\infty} \right)$ nos dois intervalos menores $\left( {\text{-}\infty,1} \right)$ e $\left( {1,\infty} \right),$ e escolher um ponto de teste de cada intervalo para calcular o sinal de $f^{''}(x)$ em cada um desses intervalos. Os valores $x = 0$ e $x = 2$ são possíveis pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f^{''}(x) = \frac{2}{\left( {x - 1} \right)^{3}}$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f^{''}(x) = \frac{2}{\left( {x - 1} \right)^{3}}$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,1} \right)$ | $x = 0$ | $+ \text{/} - = \text{-}$ | $f$ is concave down. |
-| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} + = +$ | $f$ is concave up. |
+| $\left( {\text{-}\infty,1} \right)$ | $x = 0$ | $+ \text{/} - = \text{-}$ | $f$ tem concavidade para baixo. |
+| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} + = +$ | $f$ tem concavidade para cima. |
 
-From the information gathered, we arrive at the following graph for $f.$
+A partir das informações reunidas, chegamos ao seguinte gráfico para $f.$
 
-### Checkpoint 4.29
+### Ponto de verificação 4.29
 
-Find the oblique asymptote for $f(x) = \frac{\left( {3x^{3} - 2x + 1} \right)}{\left( {2x^{2} - 4} \right)}.$
+Encontre a assíntota oblíqua de $f(x) = \frac{\left( {3x^{3} - 2x + 1} \right)}{\left( {2x^{2} - 4} \right)}.$
 
-### Example 4.31
+### Exemplo 4.31
 
-#### Sketching the Graph of a Function with a Cusp
+#### Esboçando o gráfico de uma função com uma cúspide
 
-Sketch a graph of $f(x) = \left( {x - 1} \right)^{2\text{/}3}.$
+Esboce o gráfico de $f(x) = \left( {x - 1} \right)^{2\text{/}3}.$
 
-#### Solution
+#### Solução
 
-Step 1. Since the cube-root function is defined for all real numbers $x$ and $\left( {x - 1} \right)^{2\text{/}3} = \left( \sqrt[3]{x - 1} \right)^{2},$ the domain of $f$ is all real numbers.
+Passo 1. Como a função raiz cúbica está definida para todos os números reais $x$ e $\left( {x - 1} \right)^{2\text{/}3} = \left( \sqrt[3]{x - 1} \right)^{2},$ o domínio de $f$ é o conjunto de todos os números reais.
 
-Step 2: To find the $y$-intercept, evaluate $f(0).$ Since $f(0) = 1,$ the $y$-intercept is $\left( {0,1} \right).$ To find the $x$-intercept, solve $\left( {x - 1} \right)^{2\text{/}3} = 0.$ The solution of this equation is $x = 1,$ so the $x$-intercept is $\left( {1,0} \right).$
+Passo 2: Para encontrar a interseção com o eixo $y,$ calcule $f(0).$ Como $f(0) = 1,$ a interseção com o eixo $y$ é $\left( {0,1} \right).$ Para encontrar a interseção com o eixo $x,$ resolva $\left( {x - 1} \right)^{2\text{/}3} = 0.$ A solução dessa equação é $x = 1,$ logo a interseção com o eixo $x$ é $\left( {1,0} \right).$
 
-Step 3: Since $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}\left( {x - 1} \right)^{2\text{/}3} = \infty,$ the function continues to grow without bound as $x\rightarrow\infty$ and $x\rightarrow\text{-}\infty.$
+Passo 3: Como $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}\left( {x - 1} \right)^{2\text{/}3} = \infty,$ a função continua crescendo sem limite quando $x\rightarrow\infty$ e $x\rightarrow\text{-}\infty.$
 
-Step 4: The function has no vertical asymptotes.
+Passo 4: A função não tem assíntotas verticais.
 
-Step 5: To determine where $f$ is increasing or decreasing, calculate $f'.$ We find
+Passo 5: Para determinar onde $f$ é crescente ou decrescente, calcule $f'.$ Encontramos
 
 $$
 f'(x) = \frac{2}{3}\left( {x - 1} \right)^{-1\text{/}3} = \frac{2}{3\left( {x - 1} \right)^{1\text{/}3}}.
 $$
 
-This function is not zero anywhere, but it is undefined when $x = 1.$ Therefore, the only critical point is $x = 1.$ Divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the smaller intervals $\left( {\text{-}\infty,1} \right)$ and $\left( {1,\infty} \right),$ and choose test points in each of these intervals to determine the sign of $f'(x)$ in each of these smaller intervals. Let $x = 0$ and $x = 2$ be the test points as shown in the following table.
+Essa função não é zero em nenhum ponto, mas é indefinida quando $x = 1.$ Portanto, o único ponto crítico é $x = 1.$ Divida o intervalo $\left( {\text{-}\infty,\infty} \right)$ nos intervalos menores $\left( {\text{-}\infty,1} \right)$ e $\left( {1,\infty} \right),$ e escolha pontos de teste em cada um desses intervalos para determinar o sinal de $f'(x)$ em cada um desses intervalos menores. Sejam $x = 0$ e $x = 2$ os pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f'(x) = \frac{2}{3\left( {x - 1} \right)^{1\text{/}3}}$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f'(x) = \frac{2}{3\left( {x - 1} \right)^{1\text{/}3}}$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,1} \right)$ | $x = 0$ | $+ \text{/} - = \text{-}$ | $f$ is decreasing. |
-| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} + = +$ | $f$ is increasing. |
+| $\left( {\text{-}\infty,1} \right)$ | $x = 0$ | $+ \text{/} - = \text{-}$ | $f$ é decrescente. |
+| $\left( {1,\infty} \right)$ | $x = 2$ | $+ \text{/} + = +$ | $f$ é crescente. |
 
-We conclude that $f$ has a local minimum at $x = 1.$ Evaluating $f$ at $x = 1,$ we find that the value of $f$ at the local minimum is zero. Note that $f'(1)$ is undefined, so to determine the behavior of the function at this critical point, we need to examine $\underset{x\rightarrow 1}{\text{lim}}f'(x).$ Looking at the one-sided limits, we have
+Concluímos que $f$ tem um mínimo local em $x = 1.$ Calculando $f$ em $x = 1,$ descobrimos que o valor de $f$ no mínimo local é zero. Observe que $f'(1)$ é indefinida, então, para determinar o comportamento da função nesse ponto crítico, precisamos examinar $\underset{x\rightarrow 1}{\text{lim}}f'(x).$ Observando os limites laterais, temos
 
 $$
-\underset{x\rightarrow 1^{+}}{\text{lim}}\frac{2}{3\left( {x - 1} \right)^{1\text{/}3}} = \infty\ \text{and}\ \underset{x\rightarrow 1^{-}}{\text{lim}}\frac{2}{3\left( {x - 1} \right)^{1\text{/}3}} = \text{−}\infty.
+\underset{x\rightarrow 1^{+}}{\text{lim}}\frac{2}{3\left( {x - 1} \right)^{1\text{/}3}} = \infty\ \text{e}\ \underset{x\rightarrow 1^{-}}{\text{lim}}\frac{2}{3\left( {x - 1} \right)^{1\text{/}3}} = \text{−}\infty.
 $$
 
-Therefore, $f$ has a cusp at $x = 1.$
+Portanto, $f$ tem uma cúspide em $x = 1.$
 
-Step 6: To determine concavity, we calculate the second derivative of $f\text{:}$
+Passo 6: Para determinar a concavidade, calculamos a segunda derivada de $f\text{:}$
 
 $$
 f^{''}(x) = - \frac{2}{9}\left( {x - 1} \right)^{-4\text{/}3} = \frac{-2}{9\left( {x - 1} \right)^{4\text{/}3}}.
 $$
 
-We find that $f^{''}(x)$ is defined for all $x,$ but is undefined when $x = 1.$ Therefore, divide the interval $\left( {\text{-}\infty,\infty} \right)$ into the smaller intervals $\left( {\text{-}\infty,1} \right)$ and $\left( {1,\infty} \right),$ and choose test points to evaluate the sign of $f^{''}(x)$ in each of these intervals. As we did earlier, let $x = 0$ and $x = 2$ be test points as shown in the following table.
+Descobrimos que $f^{''}(x)$ está definida para todo $x,$ mas é indefinida quando $x = 1.$ Portanto, divida o intervalo $\left( {\text{-}\infty,\infty} \right)$ nos intervalos menores $\left( {\text{-}\infty,1} \right)$ e $\left( {1,\infty} \right),$ e escolha pontos de teste para calcular o sinal de $f^{''}(x)$ em cada um desses intervalos. Como fizemos anteriormente, sejam $x = 0$ e $x = 2$ os pontos de teste, como mostra a tabela a seguir.
 
-| Interval | Test Point | Sign of $f^{''}(x) = \frac{-2}{9\left( {x - 1} \right)^{4\text{/}3}}$ | Conclusion |
+| Intervalo | Ponto de teste | Sinal de $f^{''}(x) = \frac{-2}{9\left( {x - 1} \right)^{4\text{/}3}}$ | Conclusão |
 |----|----|----|----|
-| $\left( {\text{-}\infty,1} \right)$ | $x = 0$ | $\text{-}\text{/} + = \text{-}$ | $f$ is concave down. |
-| $\left( {1,\infty} \right)$ | $x = 2$ | $\text{-}\text{/} + = \text{-}$ | $f$ is concave down. |
+| $\left( {\text{-}\infty,1} \right)$ | $x = 0$ | $\text{-}\text{/} + = \text{-}$ | $f$ tem concavidade para baixo. |
+| $\left( {1,\infty} \right)$ | $x = 2$ | $\text{-}\text{/} + = \text{-}$ | $f$ tem concavidade para baixo. |
 
-From this table, we conclude that $f$ is concave down everywhere. Combining all of this information, we arrive at the following graph for $f.$
+A partir dessa tabela, concluímos que $f$ tem concavidade para baixo em todos os pontos. Combinando todas essas informações, chegamos ao seguinte gráfico para $f.$
 
-### Checkpoint 4.30
+### Ponto de verificação 4.30
 
-Consider the function $f(x) = 5 - x^{2\text{/}3}.$ Determine the point on the graph where a cusp is located. Determine the end behavior of $f.$
+Considere a função $f(x) = 5 - x^{2\text{/}3}.$ Determine o ponto do gráfico em que se localiza uma cúspide. Determine o comportamento no infinito de $f.$

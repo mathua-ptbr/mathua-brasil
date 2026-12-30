@@ -1,21 +1,21 @@
-# Exact functors
+# Funtores exatos
 
-An exact functor preserves short exact sequences. Left exact functors preserve kernels and right exact functors preserve cokernels.
+Um funtor exato preserva sequências exatas curtas. Funtores exatos à esquerda preservam núcleos e funtores exatos à direita preservam conúcleos.
 
-## Definition
+## Definição
 
-A functor is exact when it sends every short exact sequence to a short exact sequence.
+Um funtor é exato quando envia toda sequência exata curta a uma sequência exata curta.
 
-## One-sided
+## Unilateral
 
-A left exact functor preserves the kernel sequence, and a right exact functor preserves the cokernel sequence.
+Um funtor exato à esquerda preserva a sequência do núcleo, e um funtor exato à direita preserva a sequência do conúcleo.
 
-## Terms
+## Termos
 
-A sequence with n terms stays a sequence with n terms under an exact functor.
+Uma sequência com n termos permanece uma sequência com n termos sob um funtor exato.
 
-To check your understanding, apply the functor, keep the kernel and count the terms.
+Para verificar seu entendimento, aplique o funtor, mantenha o núcleo e conte os termos.
 
-Exactness is preservation of the shape of short exact sequences.
+Exatidão é a preservação da forma das sequências exatas curtas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

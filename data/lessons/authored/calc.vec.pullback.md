@@ -1,17 +1,17 @@
-# Pullback of a differential form
+# Pullback de uma forma diferencial
 
-A pullback transports a differential form through a map. It substitutes the map into the form and applies the chain rule to the differentials.
+O pullback transporta uma forma diferencial através de uma aplicação. Ele substitui a aplicação na forma e aplica a regra da cadeia às diferenciais.
 
-## Pullback of one-forms
+## Pullback de 1-formas
 
-For a map phi, the pullback phi star of dx is the differential of the x-component of phi. If x is a times u, then phi star dx is a du. The coefficient is the corresponding partial derivative.
+Para uma aplicação phi, o pullback phi estrela de dx é a diferencial da componente x de phi. Se x é a vezes u, então phi estrela dx é a du. O coeficiente é a derivada parcial correspondente.
 
-## Pullback of two-forms
+## Pullback de 2-formas
 
-A two-form pulls back by wedging the pulled-back one-forms. For the linear map (u,v) to (a u,b v), dx wedge dy becomes a b du wedge dv. The determinant of the linear map is the coefficient.
+Uma 2-forma faz pullback pelo produto wedge das 1-formas puxadas. Para a aplicação linear (u,v) em (a u,b v), dx wedge dy torna-se a b du wedge dv. O determinante da aplicação linear é o coeficiente.
 
-## The Jacobian factor
+## O fator jacobiano
 
-The pullback of a top-degree form contains the Jacobian determinant. That determinant is exactly the factor by which the map scales oriented area. A negative determinant reverses orientation.
+O pullback de uma forma de grau máximo contém o determinante jacobiano. Esse determinante é exatamente o fator pelo qual a aplicação escala a área orientada. Um determinante negativo inverte a orientação.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

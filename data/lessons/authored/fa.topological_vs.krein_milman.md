@@ -1,39 +1,39 @@
-# Krein-Milman theorem
+# Teorema de Krein-Milman
 
-The Krein-Milman theorem says that a compact convex set in a Hausdorff locally convex space is the closed convex hull of its extreme points. It lets one reduce optimization over a large convex set to optimization over its extreme points and is the structural reason simplex and ball examples have finite vertex descriptions.
+O teorema de Krein-Milman afirma que um conjunto convexo compacto em um espaço localmente convexo de Hausdorff é a envoltória convexa fechada de seus pontos extremos. Ele permite reduzir a otimização sobre um conjunto convexo grande à otimização sobre seus pontos extremos e é a razão estrutural pela qual os exemplos do simplex e da bola têm descrições finitas de vértices.
 
-## Extreme points and the Krein-Milman theorem
+## Pontos extremos e o teorema de Krein-Milman
 
-A point $x$ of a convex set $K$ is **extreme** when $x=ty+(1-t)z$ with $y,z\in K$ and $0<t<1$ forces $y=z=x$. Let $K$ be a nonempty compact convex subset of a Hausdorff locally convex topological vector space $X$.
+Um ponto $x$ de um conjunto convexo $K$ é **extremo** quando $x=ty+(1-t)z$ com $y,z\in K$ e $0<t<1$ força $y=z=x$. Seja $K$ um subconjunto convexo compacto não vazio de um espaço vetorial topológico localmente convexo de Hausdorff $X$.
 
-## Theorem
+## Teorema
 
-Then $K$ equals the closed convex hull of its extreme point set $\operatorname{ext}(K)$: $K=\overline{\operatorname{conv}}(\operatorname{ext}(K))$. In particular $\operatorname{ext}(K)\ne\varnothing$. The compactness, convexity, nonemptiness and local convex Hausdorff hypotheses are all used.
+Então $K$ é igual à envoltória convexa fechada de seu conjunto de pontos extremos $\operatorname{ext}(K)$: $K=\overline{\operatorname{conv}}(\operatorname{ext}(K))$. Em particular, $\operatorname{ext}(K)\ne\varnothing$. As hipóteses de compacidade, convexidade, não vacuidade e de espaço localmente convexo de Hausdorff são todas utilizadas.
 
-### Proof sketch
+### Esboço da demonstração
 
-The proof uses Zorn's lemma on the family of compact convex subsets of $K$ ordered by reverse inclusion and a separation argument to show a minimal element is a singleton, which must be an extreme point.
+A demonstração usa o lema de Zorn sobre a família de subconjuntos convexos compactos de $K$ ordenada pela inclusão reversa e um argumento de separação para mostrar que um elemento minimal é um conjunto unitário, o qual deve ser um ponto extremo.
 
-## Closed convex hulls of extreme points
+## Envoltórias convexas fechadas de pontos extremos
 
-The equality in Krein-Milman is a closed convex hull statement: every $x\in K$ is a weak or norm limit of finite convex combinations of extreme points when the space is locally convex. One cannot replace the closed convex hull by the algebraic convex hull in infinite dimensions. In finite dimensions Caratheodory reduces the number of points needed to at most $\dim X+1$, while in infinite dimensions a point can require an infinite limiting process even when the set is compact.
+A igualdade no teorema de Krein-Milman é um enunciado sobre a envoltória convexa fechada: todo $x\in K$ é limite fraco ou na norma de combinações convexas finitas de pontos extremos quando o espaço é localmente convexo. Não se pode substituir a envoltória convexa fechada pela envoltória convexa algébrica em dimensão infinita. Em dimensão finita, Carathéodory reduz o número de pontos necessários a no máximo $\dim X+1$, enquanto em dimensão infinita um ponto pode exigir um processo de limite infinito mesmo quando o conjunto é compacto.
 
-## Worked example
+## Exemplo resolvido
 
-For the unit ball of $\ell^1_n$ the extreme points are precisely the coordinate vectors $\pm e_i$, and there are $2n$ of them: for $n=16$ there are 32, and for a ball of positive radius $r$ the extreme points are $\pm r e_i$ with the same count. The closed convex hull of these $2n$ points is the cross-polytope $\{|x_1|+\cdots+|x_n|\le r\}$.
+Para a bola unitária de $\ell^1_n$, os pontos extremos são precisamente os vetores coordenados $\pm e_i$, e há $2n$ deles: para $n=16$ há 32, e para uma bola de raio positivo $r$ os pontos extremos são $\pm r e_i$ com a mesma contagem. A envoltória convexa fechada desses $2n$ pontos é o politopo cruzado $\{|x_1|+\cdots+|x_n|\le r\}$.
 
-## Extreme points of l1 balls, simplices and segments
+## Pontos extremos de bolas de l1, simplexos e segmentos
 
-For the scaled standard simplex $S=\{x\in\mathbb{R}^n:x_i\ge0,\ \sum x_i\le r\}$ with $r>0$, the extreme points are 0 and $r e_1,\dots,r e_n$, giving $n+1$ vertices; for $n=35$ and $r=4$ there are 36 extreme points. On a segment between two points $P=(nA,0)$ and $Q=(0,nB)$ the extreme points are the two endpoints. A convex combination with barycentric weight $k/n$ on $P$ and $(n-k)/n$ on $Q$ is the point $(kA,(n-k)B)$. For $n=5$, $k=2$, $A=3$ and $B=4$ the point is $(6,12)$ and the sum of its coordinates is $6+12=18$. Every such point lies in the closed convex hull of the two endpoints, as the theorem predicts.
+Para o simplexo padrão escalonado $S=\{x\in\mathbb{R}^n:x_i\ge0,\ \sum x_i\le r\}$ com $r>0$, os pontos extremos são 0 e $r e_1,\dots,r e_n$, o que dá $n+1$ vértices; para $n=35$ e $r=4$ há 36 pontos extremos. Em um segmento entre dois pontos $P=(nA,0)$ e $Q=(0,nB)$, os pontos extremos são os dois extremos. Uma combinação convexa com peso baricêntrico $k/n$ em $P$ e $(n-k)/n$ em $Q$ é o ponto $(kA,(n-k)B)$. Para $n=5$, $k=2$, $A=3$ e $B=4$, o ponto é $(6,12)$ e a soma de suas coordenadas é $6+12=18$. Todo ponto desse tipo pertence à envoltória convexa fechada dos dois extremos, como o teorema prevê.
 
-## Counterexample
+## Contraexemplo
 
-The open interval $K=(0,1)$ in $\mathbb{R}$ is convex and nonempty but not compact, and it has no extreme points at all: for any $x\in(0,1)$ choose $t\in(0,1)$ small enough that $x-t$ and $x+t$ remain in $(0,1)$, then $x$ is the midpoint of those two distinct points. This shows why compactness or closedness cannot be dropped from Krein-Milman. The closed interval $[0,1]$ restores compactness and its extreme points are 0 and 1.
+O intervalo aberto $K=(0,1)$ em $\mathbb{R}$ é convexo e não vazio, mas não é compacto, e não possui nenhum ponto extremo: para qualquer $x\in(0,1)$, escolha $t\in(0,1)$ suficientemente pequeno para que $x-t$ e $x+t$ permaneçam em $(0,1)$; então $x$ é o ponto médio desses dois pontos distintos. Isso mostra por que a compacidade ou a condição de fechado não podem ser dispensadas no teorema de Krein-Milman. O intervalo fechado $[0,1]$ restaura a compacidade e seus pontos extremos são 0 e 1.
 
-### Common mistake
+### Erro comum
 
-Assuming that Krein-Milman gives every point of an infinite-dimensional compact convex set as a finite convex combination of extreme points, or forgetting to check that the set is compact and convex. The theorem gives the closed convex hull, and in infinite dimensions the closure is essential.
+Supor que o teorema de Krein-Milman fornece todo ponto de um conjunto convexo compacto de dimensão infinita como combinação convexa finita de pontos extremos, ou esquecer de verificar que o conjunto é compacto e convexo. O teorema fornece a envoltória convexa fechada e, em dimensão infinita, o fecho é essencial.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Banach-Alaoglu and the basic theory of topological spaces. It prepares Extreme points and faces, Choquet theory and optimization over compact convex sets.
+Esta aula se apoia no teorema de Banach-Alaoglu e na teoria básica dos espaços topológicos. Ela prepara o terreno para Pontos extremos e faces, teoria de Choquet e otimização sobre conjuntos convexos compactos.

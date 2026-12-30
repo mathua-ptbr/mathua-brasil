@@ -1,37 +1,37 @@
-# Levins metapopulation patch dynamics
+# Dinâmica de manchas de metapopulação de Levins
 
-In a fragmented landscape a species occupies some patches and leaves others empty. The Levins model treats the fraction of occupied patches as one state variable: empty patches are colonized at a rate proportional to occupancy and empty space while occupied patches go extinct at a constant per-patch rate. The model predicts a positive equilibrium occupancy when colonization exceeds extinction and regional extinction otherwise.
+Em uma paisagem fragmentada, uma espécie ocupa algumas manchas e deixa outras vazias. O modelo de Levins trata a fração de manchas ocupadas como uma única variável de estado: manchas vazias são colonizadas a uma taxa proporcional à ocupação e ao espaço vazio, enquanto manchas ocupadas se extinguem a uma taxa constante por mancha. O modelo prevê uma ocupação de equilíbrio positiva quando a colonização supera a extinção e extinção regional caso contrário.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $p(t)\in[0,1]$ be the fraction of habitat patches occupied at time $t$. Let $c>0$ be the colonization rate parameter and $e>0$ the extinction rate per occupied patch. The Levins equation is $\frac{dp}{dt}=cp(1-p)-ep$. Patches are identical and well mixed through dispersal, extinctions are independent and there is no rescue effect or explicit patch area. The state space is the closed interval $[0,1]$.
+Seja $p(t)\in[0,1]$ a fração de manchas de habitat ocupadas no tempo $t$. Seja $c>0$ o parâmetro de taxa de colonização e $e>0$ a taxa de extinção por mancha ocupada. A equação de Levins é $\frac{dp}{dt}=cp(1-p)-ep$. As manchas são idênticas e bem misturadas pela dispersão, as extinções são independentes e não há efeito de resgate nem área explícita de mancha. O espaço de estados é o intervalo fechado $[0,1]$.
 
-## Derivation
+## Dedução
 
-### Levins metapopulation equation
+### Equação de metapopulação de Levins
 
-The equation $\frac{dp}{dt}=cp(1-p)-ep$ balances colonization $cp(1-p)$ against extinction $ep$. Colonization requires both an occupied source patch (factor $p$) and an empty target patch (factor $1-p$). Extinction is proportional to occupied patches (factor $p$). Rewriting $\frac{dp}{dt}=p[c(1-p)-e]$ shows that $p=0$ is always an equilibrium and for $c>e$ there is a second equilibrium $p^*=1-e/c$. The per-patch turnover rate in the occupied fraction is $e$ while the maximum colonization rate per unit occupied patch occurs at small $p$. At $p=0$ the derivative is $c-e$, so the empty state is unstable exactly when $c>e$.
+A equação $\frac{dp}{dt}=cp(1-p)-ep$ equilibra a colonização $cp(1-p)$ contra a extinção $ep$. A colonização exige tanto uma mancha-fonte ocupada (fator $p$) quanto uma mancha-alvo vazia (fator $1-p$). A extinção é proporcional às manchas ocupadas (fator $p$). Reescrever $\frac{dp}{dt}=p[c(1-p)-e]$ mostra que $p=0$ é sempre um equilíbrio e, para $c>e$, há um segundo equilíbrio $p^*=1-e/c$. A taxa de renovação por mancha na fração ocupada é $e$, enquanto a taxa máxima de colonização por unidade de mancha ocupada ocorre para $p$ pequeno. Em $p=0$ a derivada é $c-e$, então o estado vazio é instável exatamente quando $c>e$.
 
-## Equilibrium patch occupancy
+## Ocupação de manchas no equilíbrio
 
-For $c>e$ the nonzero equilibrium is $p^*=1-\frac{e}{c}=\frac{c-e}{c}$. The empty fraction at equilibrium is $1-p^*=\frac{e}{c}$. Stability follows from $f'(p)=c(1-2p)-e$ evaluated at $p^*$: $f'(p^*)=c(1-2+2e/c)-e=-c+2e-e=-(c-e)<0$, so $p^*$ is locally stable. At $p=0$ the derivative is $c-e>0$, so empty habitat is unstable. If $c\le e$ the only biologically valid equilibrium in $[0,1]$ is $p=0$ and it is globally attracting on $[0,1]$ because $dp/dt=p[c(1-p)-e]\le p(c-e)\le 0$. Increasing colonization rate raises occupancy toward one; increasing extinction lowers it.
+Para $c>e$ o equilíbrio não nulo é $p^*=1-\frac{e}{c}=\frac{c-e}{c}$. A fração vazia no equilíbrio é $1-p^*=\frac{e}{c}$. A estabilidade decorre de $f'(p)=c(1-2p)-e$ avaliada em $p^*$: $f'(p^*)=c(1-2+2e/c)-e=-c+2e-e=-(c-e)<0$, então $p^*$ é localmente estável. Em $p=0$ a derivada é $c-e>0$, então o habitat vazio é instável. Se $c\le e$, o único equilíbrio biologicamente válido em $[0,1]$ é $p=0$ e ele é globalmente atrator em $[0,1]$ porque $dp/dt=p[c(1-p)-e]\le p(c-e)\le 0$. Aumentar a taxa de colonização eleva a ocupação em direção a um; aumentar a extinção a reduz.
 
-## Persistence threshold and turnover
+## Limiar de persistência e renovação
 
-The threshold $c=e$ is a transcritical bifurcation where the nonzero equilibrium collides with zero and disappears into the extinction state. At equilibrium the number of colonizations per unit time equals the number of extinctions: $cp^*(1-p^*)=ep^*$. Each occupied patch has mean lifetime $1/e$ and each empty patch is colonized at rate $cp^*$. The net rate of change at an arbitrary occupancy $p$ is $dp/dt=(c-e)p-cp^2$, a logistic form with carrying occupancy $1-e/c$ and effective low-density growth rate $c-e$. A useful conservation interpretation is that the metapopulation persists as a dynamic turnover even though every individual patch may eventually go extinct.
+O limiar $c=e$ é uma bifurcação transcrítica em que o equilíbrio não nulo colide com o zero e desaparece no estado de extinção. No equilíbrio, o número de colonizações por unidade de tempo é igual ao número de extinções: $cp^*(1-p^*)=ep^*$. Cada mancha ocupada tem tempo de vida médio $1/e$ e cada mancha vazia é colonizada à taxa $cp^*$. A taxa líquida de variação em uma ocupação arbitrária $p$ é $dp/dt=(c-e)p-cp^2$, uma forma logística com ocupação de suporte $1-e/c$ e taxa efetiva de crescimento a baixa densidade $c-e$. Uma interpretação útil para a conservação é que a metapopulação persiste como uma renovação dinâmica, ainda que cada mancha individual possa eventualmente se extinguir.
 
-## Worked example
+## Exemplo resolvido
 
-Take $c=0.6$ per year and $e=0.2$ per year. Then $p^*=1-0.2/0.6=2/3\approx 0.6667$, so about 66.67 percent of patches are occupied and 33.33 percent are empty. At $p=0.4$ the rate is $dp/dt=0.6\cdot 0.4\cdot 0.6-0.2\cdot 0.4=0.144-0.08=0.064$ per year, so occupancy increases toward $2/3$. If habitat management reduces $c$ to 0.15 while $e=0.2$, then $c<e$ and occupancy declines to zero because $dp/dt\le 0$ for all $p\in[0,1]$.
+Tome $c=0.6$ por ano e $e=0.2$ por ano. Então $p^*=1-0.2/0.6=2/3\approx 0.6667$, de modo que cerca de 66,67 por cento das manchas estão ocupadas e 33,33 por cento estão vazias. Em $p=0.4$ a taxa é $dp/dt=0.6\cdot 0.4\cdot 0.6-0.2\cdot 0.4=0.144-0.08=0.064$ por ano, então a ocupação aumenta em direção a $2/3$. Se o manejo do habitat reduz $c$ para 0,15 enquanto $e=0.2$, então $c<e$ e a ocupação decresce até zero porque $dp/dt\le 0$ para todo $p\in[0,1]$.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The Levins model assumes an infinite number of identical patches, so it cannot describe extinction when only a few patches exist; a finite-patch stochastic model is needed there. It also ignores the rescue effect, spatial correlation and patch area heterogeneity. Setting $p^*=1-e/c$ with $c<e$ gives a negative fraction, which is not a biological equilibrium. Finally, the model ignores the Allee effect in colonization: at very low occupancy, a threshold below which colonization fails can produce an extinction threshold even when $c>e$ in the linear model.
+O modelo de Levins supõe um número infinito de manchas idênticas, então não consegue descrever a extinção quando existem apenas algumas manchas; nesse caso é necessário um modelo estocástico de manchas finitas. Ele também ignora o efeito de resgate, a correlação espacial e a heterogeneidade da área das manchas. Definir $p^*=1-e/c$ com $c<e$ fornece uma fração negativa, que não é um equilíbrio biológico. Por fim, o modelo ignora o efeito Allee na colonização: em ocupação muito baixa, um limiar abaixo do qual a colonização falha pode produzir um limiar de extinção mesmo quando $c>e$ no modelo linear.
 
-### Common mistake
+### Erro comum
 
-Students often interpret $p^*$ as the probability that a specific patch is occupied forever rather than a snapshot fraction in a turnover equilibrium. In the deterministic model a particular patch identity is not tracked; only the ensemble fraction is. Another error is to call $c$ the number of patches colonized per year; $c$ has units per time and is multiplied by $p(1-p)$. Finally, they may think $c=e$ gives $p=1/2$, but that follows only from a particular form; here $c=e$ gives $p^*=0$.
+Os estudantes frequentemente interpretam $p^*$ como a probabilidade de que uma mancha específica esteja ocupada para sempre, em vez de uma fração instantânea em um equilíbrio de renovação. No modelo determinístico, a identidade de uma mancha particular não é rastreada; apenas a fração do conjunto é. Outro erro é chamar $c$ de número de manchas colonizadas por ano; $c$ tem unidades por tempo e é multiplicado por $p(1-p)$. Por fim, podem pensar que $c=e$ dá $p=1/2$, mas isso decorre apenas de uma forma particular; aqui $c=e$ dá $p^*=0$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on logistic-type quadratic dynamics. It leads to habitat destruction, extinction debt and spatial metapopulation extensions.
+Esta aula se baseia em dinâmicas quadráticas do tipo logístico. Ela leva à destruição de habitat, à dívida de extinção e a extensões espaciais de metapopulação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Embedding surfaces",
-    "section": "Embedding surfaces",
+    "label": "Superfícies de imersão",
+    "section": "Superfícies de imersão",
     "subgoals": [
-      "Draw the graph without crossings",
-      "Add one handle per obstruction",
-      "Read the genus from the surface"
+      "Desenhar o grafo sem cruzamentos",
+      "Adicionar uma alça por obstrução",
+      "Ler o gênero a partir da superfície"
     ]
   },
   {
-    "label": "Worked: K_5 on the torus",
-    "section": "Worked: K_5 on the torus",
+    "label": "Resolvido: K_5 no toro",
+    "section": "Resolvido: K_5 no toro",
     "subgoals": [
-      "Check $K_5$ is nonplanar",
-      "Use Euler's formula with g equal to one",
-      "Solve for five faces"
+      "Verificar que $K_5$ é não planar",
+      "Usar a fórmula de Euler com g igual a um",
+      "Resolver para cinco faces"
     ]
   },
   {
-    "label": "Genus formulas",
-    "section": "Genus formulas",
+    "label": "Fórmulas de gênero",
+    "section": "Fórmulas de gênero",
     "subgoals": [
-      "Apply the complete-graph formula",
-      "Apply the bipartite formula",
-      "Use the surface edge bound"
+      "Aplicar a fórmula do grafo completo",
+      "Aplicar a fórmula do grafo bipartido",
+      "Usar o limite de arestas da superfície"
     ]
   }
 ]

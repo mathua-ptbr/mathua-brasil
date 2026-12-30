@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boundary orientation",
-    "section": "Boundary orientation",
+    "label": "Orientação da fronteira",
+    "section": "Orientação da fronteira",
     "subgoals": [
-      "Write the governing relation for generalized stokes' theorem",
-      "Substitute the given values in the boundary orientation step",
-      "Simplify and state the boundary orientation result"
+      "Escrever a relação que rege o teorema de Stokes generalizado",
+      "Substituir os valores dados na etapa de orientação da fronteira",
+      "Simplificar e enunciar o resultado da orientação da fronteira"
     ]
   },
   {
-    "label": "Evaluating on a square",
-    "section": "Evaluating on a square",
+    "label": "Cálculo em um quadrado",
+    "section": "Cálculo em um quadrado",
     "subgoals": [
-      "Write the governing relation for generalized stokes' theorem",
-      "Substitute the given values in the evaluating on a square step",
-      "Simplify and state the evaluating on a square result"
+      "Escrever a relação que rege o teorema de Stokes generalizado",
+      "Substituir os valores dados na etapa de cálculo em um quadrado",
+      "Simplificar e enunciar o resultado do cálculo em um quadrado"
     ]
   },
   {
-    "label": "Why it generalizes",
-    "section": "Why it generalizes",
+    "label": "Por que ele generaliza",
+    "section": "Por que ele generaliza",
     "subgoals": [
-      "Write the governing relation for generalized stokes' theorem",
-      "Substitute the given values in the why it generalizes step",
-      "Simplify and state the why it generalizes result"
+      "Escrever a relação que rege o teorema de Stokes generalizado",
+      "Substituir os valores dados na etapa de por que ele generaliza",
+      "Simplificar e enunciar o resultado de por que ele generaliza"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inner product",
-    "section": "Inner product",
+    "label": "Produto interno",
+    "section": "Produto interno",
     "subgoals": [
-      "Average over the group",
-      "Pair the characters",
-      "Read zero or one"
+      "Média sobre o grupo",
+      "Parear os caracteres",
+      "Ler zero ou um"
     ]
   },
   {
-    "label": "Sum of squares",
-    "section": "Sum of squares",
+    "label": "Soma dos quadrados",
+    "section": "Soma dos quadrados",
     "subgoals": [
-      "Square the degrees",
-      "Add them",
-      "Compare with the order"
+      "Elevar os graus ao quadrado",
+      "Somá-los",
+      "Comparar com a ordem"
     ]
   },
   {
-    "label": "Class count",
-    "section": "Class count",
+    "label": "Contagem de classes",
+    "section": "Contagem de classes",
     "subgoals": [
-      "Count classes",
-      "Count characters",
-      "Match the two"
+      "Contar as classes",
+      "Contar os caracteres",
+      "Fazer os dois coincidirem"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Graph thickness
+# Espessura de grafos
 
-## Planar layers
+## Camadas planares
 
-The thickness of a graph is the smallest number of planar subgraphs whose union is the whole graph. Each layer must be planar, and every edge belongs to one layer.
+A espessura de um grafo é o menor número de subgrafos planares cuja união é o grafo inteiro. Cada camada deve ser planar, e toda aresta pertence a uma camada.
 
-Thickness measures how far a graph is from being planar. A planar graph has thickness one.
+A espessura mede o quão distante um grafo está de ser planar. Um grafo planar tem espessura um.
 
-## The edge bound
+## O limite de arestas
 
-A planar graph with n at least 3 has at most 3n - 6 edges. Dividing the edge count of the graph by this bound and rounding up gives a lower bound on thickness.
+Um grafo planar com n pelo menos 3 tem no máximo 3n - 6 arestas. Dividir a contagem de arestas do grafo por esse limite e arredondar para cima fornece um limite inferior para a espessura.
 
-The bound is not always exact, but it is a reliable first estimate. Complete graphs often meet it or come close.
+O limite nem sempre é exato, mas é uma primeira estimativa confiável. Grafos completos frequentemente o atingem ou chegam perto dele.
 
-## Complete graphs
+## Grafos completos
 
-The thickness of K_n grows slowly. Small complete graphs have thickness two, and larger ones need three or more planar layers.
+A espessura de K_n cresce lentamente. Grafos completos pequenos têm espessura dois, e os maiores precisam de três ou mais camadas planares.
 
-Check a proposed layer decomposition by verifying that each layer is planar and that the layers together contain every edge exactly once.
+Verifique uma proposta de decomposição em camadas conferindo que cada camada é planar e que as camadas juntas contêm toda aresta exatamente uma vez.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Graded ring ideals and projective zero sets",
-    "section": "Definitions and hypotheses",
+    "label": "Ideais de anéis graduados e conjuntos de zeros projetivos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define homogeneous ideal and the graded decomposition of S",
-      "Form V_h(I) as common homogeneous zeros in projective space",
-      "Read the degree d Hilbert function from S over I"
+      "Definir ideal homogêneo e a decomposição graduada de S",
+      "Formar V_h(I) como os zeros homogêneos comuns no espaço projetivo",
+      "Ler a função de Hilbert de grau d a partir de S sobre I"
     ]
   },
   {
-    "label": "Homogeneous Nullstellensatz and saturation",
-    "section": "Theorem and proof",
+    "label": "Nullstellensatz homogêneo e saturação",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Relate V_h(I) to the affine cone V(I)",
-      "Apply the affine Nullstellensatz to obtain power membership",
-      "Explain why saturation and the irrelevant ideal are needed"
+      "Relacionar V_h(I) ao cone afim V(I)",
+      "Aplicar o Nullstellensatz afim para obter pertinência a uma potência",
+      "Explicar por que a saturação e o ideal irrelevante são necessários"
     ]
   },
   {
-    "label": "Point Hilbert function and irrelevant ideal counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Função de Hilbert de um ponto e contraexemplo com o ideal irrelevante",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the Hilbert function of the point V_h(x_0) in P^1",
-      "Show (x_0,x_1) has empty projective zero set",
-      "Reject nonhomogeneous x_0 minus 1 as a projective defining equation"
+      "Calcular a função de Hilbert do ponto V_h(x_0) em P^1",
+      "Mostrar que (x_0,x_1) tem conjunto de zeros projetivos vazio",
+      "Rejeitar x_0 menos 1 não homogêneo como equação definidora projetiva"
     ]
   }
 ]

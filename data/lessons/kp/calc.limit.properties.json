@@ -1,29 +1,29 @@
 [
   {
-    "label": "Understanding limits in calculus",
-    "section": "Understanding limits in calculus",
+    "label": "Compreendendo limites no cálculo",
+    "section": "Compreendendo os limites no cálculo",
     "subgoals": [
-      "Split limits across +, -, x, /",
-      "Flag 0/0 as needs-work shape",
-      "Evaluate lim(x^2+1) at 2 as 5"
+      "Separar limites em +, -, x, /",
+      "Marcar 0/0 como forma que precisa de trabalho",
+      "Calcular lim(x^2+1) em 2 como 5"
     ]
   },
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the eps-d implication",
-      "Test lim 3x = 6 at x = 2 with d = eps/3",
-      "Require all paths agree"
+      "Escrever a implicação épsilon-delta",
+      "Testar lim 3x = 6 em x = 2 com delta = épsilon/3",
+      "Exigir que todos os caminhos concordem"
     ]
   },
   {
-    "label": "Asymptotes and infinite limits",
-    "section": "Asymptotes and infinite limits",
+    "label": "Assíntotas e limites infinitos",
+    "section": "Assíntotas e limites infinitos",
     "subgoals": [
-      "Take x to +-inf for end behavior",
-      "Take x to a+- for poles",
-      "Confirm 1/x^2 to inf at 0"
+      "Tomar x tendendo a +-inf para comportamento no infinito",
+      "Tomar x tendendo a a+- para polos",
+      "Confirmar 1/x^2 tendendo a inf em 0"
     ]
   }
 ]

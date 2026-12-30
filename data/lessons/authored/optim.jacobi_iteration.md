@@ -1,21 +1,21 @@
-# Jacobi iteration
+# Iteração de Jacobi
 
-Jacobi iteration updates every block from the previous iterate. The updates are independent, so the method parallelises across blocks.
+A iteração de Jacobi atualiza cada bloco a partir da iteração anterior. As atualizações são independentes, então o método se paraleliza entre os blocos.
 
-## Simultaneous updates
+## Atualizações simultâneas
 
-Each block is solved using the values from the end of the previous sweep. No block sees a value produced during the current sweep.
+Cada bloco é resolvido usando os valores do final da varredura anterior. Nenhum bloco enxerga um valor produzido durante a varredura atual.
 
-## The iteration matrix
+## A matriz de iteração
 
-A linear system splits into a diagonal part and the rest. The iteration matrix is the inverse of the diagonal times the remainder.
+Um sistema linear se decompõe em uma parte diagonal e o restante. A matriz de iteração é o inverso da diagonal multiplicado pelo restante.
 
-## Spectral radius
+## Raio espectral
 
-The method converges exactly when the spectral radius of the iteration matrix is below one. Diagonal dominance is a cheap sufficient condition.
+O método converge exatamente quando o raio espectral da matriz de iteração é menor que um. A dominância diagonal é uma condição suficiente barata.
 
-To check your understanding, sum the off-diagonal magnitudes in a row, apply one sweep and read the previous iterate.
+Para verificar seu entendimento, some as magnitudes fora da diagonal em uma linha, aplique uma varredura e leia a iteração anterior.
 
-The price of independence is slower convergence than a sequential sweep. The gain is that every block can run at once.
+O preço da independência é uma convergência mais lenta do que uma varredura sequencial. O ganho é que cada bloco pode ser executado ao mesmo tempo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

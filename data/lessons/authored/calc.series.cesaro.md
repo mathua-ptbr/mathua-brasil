@@ -1,19 +1,19 @@
-# Cesaro summability
+# Soma de Cesàro
 
-Cesaro summability assigns a limit to some series that do not converge in the ordinary sense. It averages the partial sums instead of taking their limit directly.
+A soma de Cesàro atribui um limite a algumas séries que não convergem no sentido usual. Ela faz a média das somas parciais em vez de tomar diretamente o seu limite.
 
-## The Cesaro mean
+## A média de Cesàro
 
-The nth Cesaro mean is the average of the first n partial sums. A series is Cesaro summable when these averages converge. Ordinary convergence implies Cesaro convergence with the same sum.
+A n-ésima média de Cesàro é a média das n primeiras somas parciais. Uma série é somável por Cesàro quando essas médias convergem. A convergência usual implica a convergência de Cesàro com a mesma soma.
 
-## Convergence tests
+## Testes de convergência
 
-A series that converges ordinarily is Cesaro summable. A series that oscillates symmetrically can be Cesaro summable even when its partial sums have no limit. The converse fails in general.
+Uma série que converge usualmente é somável por Cesàro. Uma série que oscila simetricamente pode ser somável por Cesàro mesmo quando as suas somas parciais não têm limite. A recíproca falha em geral.
 
-## The Cesaro sum
+## A soma de Cesàro
 
-The Cesaro sum is the limit of the averages of the partial sums. For a convergent series it equals the ordinary sum. For a symmetric oscillating series it can be a finite value such as zero.
+A soma de Cesàro é o limite das médias das somas parciais. Para uma série convergente, ela é igual à soma usual. Para uma série oscilante simétrica, pode ser um valor finito, como zero.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, efetuar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.
 
-A complete answer states the governing relation, substitutes the given values and reports the result with the correct sign and units.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e informa o resultado com o sinal e as unidades corretos.

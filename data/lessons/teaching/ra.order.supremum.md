@@ -1,15 +1,15 @@
-# Supremum and Infimum
+# Supremo e ínfimo
 
-**Supremum:** the least upper bound of a set, the smallest number that no element of the set exceeds; the infimum is the greatest lower bound, defined by the matching dual condition.
+**Supremo:** a menor cota superior de um conjunto, o menor número que nenhum elemento do conjunto ultrapassa; o ínfimo é a maior cota inferior, definido pela condição dual correspondente.
 
-## The least upper bound
+## A menor cota superior
 
-An upper bound of a set is any number that every element of the set is at most. A set with an upper bound is bounded above, and among its upper bounds there may be a smallest one. That smallest upper bound is the supremum, also called the least upper bound. The infimum or greatest lower bound is the mirror image with the inequalities reversed. Neither need belong to the set, and this is exactly what separates them from the maximum and the minimum.
+Uma cota superior de um conjunto é qualquer número tal que todo elemento do conjunto é no máximo igual a ele. Um conjunto que possui uma cota superior é limitado superiormente e, entre suas cotas superiores, pode haver uma menor. Essa menor cota superior é o supremo, também chamado de menor cota superior. O ínfimo, ou maior cota inferior, é a imagem espelhada com as desigualdades invertidas. Nenhum dos dois precisa pertencer ao conjunto, e é exatamente isso que os distingue do máximo e do mínimo.
 
-## Worked: a half-open interval
+## Resolvido: um intervalo semiaberto
 
-The half-open interval of all numbers x with nought less than x and x at most one is bounded above by one. No number smaller than one is an upper bound, because elements of the interval come arbitrarily close to one from below. So the supremum is one, and because one belongs to the interval it is also the maximum. The infimum is nought, but nought does not belong to the interval, so the set has no minimum. The supremum and the maximum differ precisely when the least upper bound is left out.
+O intervalo semiaberto de todos os números x com zero menor que x e x no máximo igual a um é limitado superiormente por um. Nenhum número menor que um é cota superior, porque os elementos do intervalo se aproximam arbitrariamente de um por baixo. Logo, o supremo é um e, como um pertence ao intervalo, ele também é o máximo. O ínfimo é zero, mas zero não pertence ao intervalo, então o conjunto não tem mínimo. O supremo e o máximo diferem precisamente quando a menor cota superior fica de fora.
 
-## Supremum versus maximum
+## Supremo versus máximo
 
-A maximum is an element of the set that is at least every other element, so it must be in the set. The supremum may lie outside. For the open interval of numbers strictly between nought and one the supremum is still one, but the set has no maximum because one is excluded. A set can have a supremum and no maximum, but it can never have a maximum without the maximum being the supremum. When the set is unbounded above it has no real upper bound at all, which the extended line later absorbs with one symbol.
+Um máximo é um elemento do conjunto que é pelo menos igual a todos os outros elementos, portanto precisa estar no conjunto. O supremo pode estar fora dele. Para o intervalo aberto dos números estritamente entre zero e um, o supremo ainda é um, mas o conjunto não tem máximo, porque um está excluído. Um conjunto pode ter supremo e não ter máximo, mas nunca pode ter máximo sem que o máximo seja o supremo. Quando o conjunto é ilimitado superiormente, ele não tem nenhuma cota superior real, o que a reta estendida mais adiante absorve com um único símbolo.

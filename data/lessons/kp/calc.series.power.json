@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radius of convergence",
-    "section": "Radius of Convergence",
+    "label": "Raio de convergência",
+    "section": "Raio de convergência",
     "subgoals": [
-      "Write a power series centered at a",
-      "Compute R via the ratio of coefficients",
-      "Test both endpoints separately"
+      "Escrever uma série de potências centrada em a",
+      "Calcular R pela razão dos coeficientes",
+      "Testar os dois extremos separadamente"
     ]
   },
   {
-    "label": "Differentiating term by term",
-    "section": "Differentiating Term by Term",
+    "label": "Derivação termo a termo",
+    "section": "Diferenciação termo a termo",
     "subgoals": [
-      "Differentiate a power series term by term",
-      "Confirm the radius is preserved",
-      "Flag endpoint behavior that can change"
+      "Derivar uma série de potências termo a termo",
+      "Confirmar que o raio é preservado",
+      "Sinalizar o comportamento nos extremos que pode mudar"
     ]
   },
   {
-    "label": "Taylor series connection",
-    "section": "Taylor Series Connection",
+    "label": "Conexão com a série de Taylor",
+    "section": "Conexão com a série de Taylor",
     "subgoals": [
-      "Recover coefficients from derivatives at the center",
-      "Explain why every power series is a Taylor series",
-      "State why smooth need not equal its Taylor series"
+      "Recuperar os coeficientes a partir das derivadas no centro",
+      "Explicar por que toda série de potências é uma série de Taylor",
+      "Justificar por que uma função suave não precisa ser igual à sua série de Taylor"
     ]
   }
 ]

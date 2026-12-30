@@ -1,29 +1,29 @@
 [
   {
-    "label": "Free-current Ampere law for the auxiliary field H",
-    "section": "Free-current Ampere law for the auxiliary field H",
+    "label": "Lei de Ampère para a corrente livre aplicada ao campo auxiliar H",
+    "section": "Lei de Ampère para correntes livres aplicada ao campo auxiliar H",
     "subgoals": [
-      "Apply Ampere's law for H using only enclosed free current",
-      "Compute H inside an ideal solenoid or toroid independent of core permeability",
-      "Verify SI units of A/m for H"
+      "Aplicar a lei de Ampère para H usando apenas a corrente livre enlaçada",
+      "Calcular H no interior de um solenoide ideal ou toroide independentemente da permeabilidade do núcleo",
+      "Verificar as unidades SI de A/m para H"
     ]
   },
   {
-    "label": "Magnetic field B and relative permeability in linear media",
-    "section": "Magnetic field B and relative permeability in linear media",
+    "label": "Campo magnético B e permeabilidade relativa em meios lineares",
+    "section": "Campo magnético B e permeabilidade relativa em meios lineares",
     "subgoals": [
-      "Convert between magnetic susceptibility chi_m, relative permeability mu_r and absolute permeability mu",
-      "Compute B = mu_0 mu_r H inside a linear isotropic magnetic core",
-      "Distinguish diamagnetic (mu_r < 1), paramagnetic (mu_r > 1) and ferromagnetic (mu_r >> 1) responses"
+      "Converter entre suscetibilidade magnética chi_m, permeabilidade relativa mu_r e permeabilidade absoluta mu",
+      "Calcular B = mu_0 mu_r H no interior de um núcleo magnético linear e isotrópico",
+      "Distinguir respostas diamagnética (mu_r < 1), paramagnética (mu_r > 1) e ferromagnética (mu_r >> 1)"
     ]
   },
   {
-    "label": "Induced magnetization from magnetic susceptibility",
-    "section": "Induced magnetization from magnetic susceptibility",
+    "label": "Magnetização induzida a partir da suscetibilidade magnética",
+    "section": "Magnetização induzida a partir da suscetibilidade magnética",
     "subgoals": [
-      "Evaluate induced magnetization M = chi_m H = (mu_r - 1) H",
-      "Decompose total B into its free-field mu_0 H and material mu_0 M parts",
-      "Explain why div H = -div M makes H nonzero inside finite permanent magnets"
+      "Calcular a magnetização induzida M = chi_m H = (mu_r - 1) H",
+      "Decompor o B total em suas partes de campo livre mu_0 H e de material mu_0 M",
+      "Explicar por que div H = -div M torna H não nulo no interior de ímãs permanentes finitos"
     ]
   }
 ]

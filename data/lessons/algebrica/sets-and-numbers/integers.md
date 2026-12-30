@@ -1,122 +1,122 @@
-# Integers
+# Números inteiros
 
 
-## Definition
+## Definição
 
-Among the different types of numbers, the integers emerge when we extend the natural numbers to include the additive opposites of every positive quantity. In this enlarged system we find all whole quantities, both positive and negative, together with zero. The set is denoted by \(\mathbb{Z}\). Symbolically we write:
+Entre os diferentes tipos de números, os inteiros surgem quando estendemos os números naturais para incluir os opostos aditivos de toda quantidade positiva. Nesse sistema ampliado encontramos todas as quantidades inteiras, tanto positivas quanto negativas, juntamente com o zero. O conjunto é denotado por \(\mathbb{Z}\). Simbolicamente escrevemos:
 \[
 \mathbb{Z} = \{\ldots,-3,-2,-1,0,1,2,3,\ldots\}
 \]
 
-![Integers extend the natural numbers by including negative counterparts, forming a symmetric set around zero.](/diagrams/algebrica/integers-1.svg)
+![Os inteiros estendem os números naturais ao incluir seus opostos negativos, formando um conjunto simétrico em torno do zero.](/diagrams/algebrica/integers-1.svg)
 
-an infinite collection of evenly spaced points along the number line.
-![The distance between any two consecutive integers is always 1, and there are no other integers between them.](/diagrams/algebrica/integers-2.svg)
+uma coleção infinita de pontos igualmente espaçados ao longo da reta numérica.
+![A distância entre quaisquer dois inteiros consecutivos é sempre 1, e não há outros inteiros entre eles.](/diagrams/algebrica/integers-2.svg)
 
 
-A rigorous construction models each integer as a class of ordered pairs of natural numbers. Take pairs \((a,b)\) with \(a,b \in \mathbb{N}\) and say that two pairs belong to the same class whenever:
+Uma construção rigorosa modela cada inteiro como uma classe de pares ordenados de números naturais. Tomemos pares \((a,b)\) com \(a,b \in \mathbb{N}\) e digamos que dois pares pertencem à mesma classe sempre que:
 \[
 (a,b) \sim (c,d) \quad \longleftrightarrow \quad a + d = b + c
 \]
 
-The pair \((a,b)\) represents the net difference between \(a\) and \(b\):  
-- Pairs with equal components form the class corresponding to 0.
-- Pairs where the first component dominates form the positive integers.  
-- Pairs where the second dominates form the negative ones.
+O par \((a,b)\) representa a diferença líquida entre \(a\) e \(b\):  
+- Pares com componentes iguais formam a classe correspondente a 0.
+- Pares em que o primeiro componente predomina formam os inteiros positivos.  
+- Pares em que o segundo predomina formam os negativos.
 
-For example, consider the pair of natural numbers \((2,5).\) In the construction that builds the integers from ordered pairs, this element represents the net amount obtained by comparing its two components. Since the second entry is larger than the first, the pair corresponds to a negative integer:
+Por exemplo, considere o par de números naturais \((2,5).\) Na construção que edifica os inteiros a partir de pares ordenados, esse elemento representa a quantidade líquida obtida ao comparar seus dois componentes. Como a segunda entrada é maior que a primeira, o par corresponde a um inteiro negativo:
 \[
 2 - 5 = -3
 \]
 
-This interpretation is justified by the fact that two pairs represent the same integer exactly when they fall into the same equivalence class, which occurs whenever:
+Essa interpretação se justifica pelo fato de que dois pares representam o mesmo inteiro exatamente quando pertencem à mesma classe de equivalência, o que ocorre sempre que:
 \[
 (a,b) \sim (c,d) \quad \longleftrightarrow \quad a + d = b + c
 \]
 
-For instance, the pair \((4,7)\) lies in the same class as \((2,5)\), because:
+Por exemplo, o par \((4,7)\) pertence à mesma classe que \((2,5)\), pois:
 \[
-4 + 5 = 9 \qquad \text{and} \qquad 7 + 2 = 9
+4 + 5 = 9 \qquad \text{e} \qquad 7 + 2 = 9
 \]
 
-Although the components differ, both pairs encode the same overall difference, the integer \(-3.\)
+Embora os componentes sejam diferentes, ambos os pares codificam a mesma diferença global, o inteiro \(-3.\)
 
-## The Integers as an algebraic ring
+## Os inteiros como anel algébrico
 
-When we say that the integers form a ring, we mean that the set \(\mathbb{Z}\) comes equipped with two operations, addition and multiplication, that interact in a structured and predictable way. This structure ensures that arithmetic with integers behaves consistently, no matter how large or small the numbers involved may be.
+Quando dizemos que os inteiros formam um anel, queremos dizer que o conjunto \(\mathbb{Z}\) vem equipado com duas operações, adição e multiplicação, que interagem de maneira estruturada e previsível. Essa estrutura garante que a aritmética com inteiros se comporte de forma consistente, independentemente de quão grandes ou pequenos sejam os números envolvidos.
 
-The ring axioms for \((\mathbb{Z}, +, \cdot)\) are the following. For all \(a, b, c \in \mathbb{Z}\):
+Os axiomas de anel para \((\mathbb{Z}, +, \cdot)\) são os seguintes. Para todos \(a, b, c \in \mathbb{Z}\):
 
-+ Closure: the sum and product of any two integers are again integers: \(a + b \in \mathbb{Z}\) and \(ab \in \mathbb{Z}.\)
-+ Associativity: both operations are associative: \(a + (b+c) = (a+b) + c\) and \(a(bc) = (ab)c.\)
-+ Identity elements: there exist neutral elements for both operations: \(a + 0 = a\) and \(a \cdot 1 = a.\)
-+ Additive inverses: every integer has an opposite: \(a + (-a) = 0.\)
-+ Commutativity of addition: the order of summands does not affect the result: \(a + b = b + a.\)
-+ Distributivity: multiplication distributes over addition: \(a(b+c) = ab + ac.\)
++ Fechamento: a soma e o produto de quaisquer dois inteiros são novamente inteiros: \(a + b \in \mathbb{Z}\) e \(ab \in \mathbb{Z}.\)
++ Associatividade: ambas as operações são associativas: \(a + (b+c) = (a+b) + c\) e \(a(bc) = (ab)c.\)
++ Elementos neutros: existem elementos neutros para ambas as operações: \(a + 0 = a\) e \(a \cdot 1 = a.\)
++ Inversos aditivos: todo inteiro tem um oposto: \(a + (-a) = 0.\)
++ Comutatividade da adição: a ordem das parcelas não afeta o resultado: \(a + b = b + a.\)
++ Distributividade: a multiplicação distribui sobre a adição: \(a(b+c) = ab + ac.\)
 
-Multiplication in \(\mathbb{Z}\) is also commutative, that is, \(ab = ba\) for all \(a, b \in \mathbb{Z}\), which makes \((\mathbb{Z}, +, \cdot)\) a commutative ring. Note that integers do not possess multiplicative inverses in general: the only integers \(a\) for which \(a^{-1} \in \mathbb{Z}\) are \(a = 1\) and \(a = -1\), which is why \(\mathbb{Z}\) is a ring but not a field.
+A multiplicação em \(\mathbb{Z}\) também é comutativa, isto é, \(ab = ba\) para todos \(a, b \in \mathbb{Z}\), o que faz de \((\mathbb{Z}, +, \cdot)\) um anel comutativo. Observe que os inteiros não possuem inversos multiplicativos em geral: os únicos inteiros \(a\) para os quais \(a^{-1} \in \mathbb{Z}\) são \(a = 1\) e \(a = -1\), razão pela qual \(\mathbb{Z}\) é um anel, mas não um corpo.
 
-> A field extends the ring structure by requiring that every non-zero element also has a multiplicative inverse. The rational numbers \(\mathbb{Q}\) and the real numbers \(\mathbb{R}\) are standard examples; the integers are not, since \(2^{-1} \notin \mathbb{Z}\).
+> Um corpo estende a estrutura de anel ao exigir que todo elemento não nulo também tenha um inverso multiplicativo. Os números racionais \(\mathbb{Q}\) e os números reais \(\mathbb{R}\) são exemplos padrão; os inteiros não o são, pois \(2^{-1} \notin \mathbb{Z}\).
 
-## Fundamental properties of the integers
+## Propriedades fundamentais dos inteiros
 
-Compatibility with equality: whenever two integers satisfy \(a = b\), any operation applied to both sides preserves that equality. In particular:
+Compatibilidade com a igualdade: sempre que dois inteiros satisfazem \(a = b\), qualquer operação aplicada a ambos os lados preserva essa igualdade. Em particular:
 \[a + c = b + c \]
 \[ac = bc\]
 
 
-Commutative laws: the order of the operands does not affect the result:
+Leis comutativas: a ordem dos operandos não afeta o resultado:
 \[a\ + b = b + a \]
 \[ab = ba\]
 
 
-Associative laws: grouping the terms does not change the outcome:
+Leis associativas: agrupar os termos não altera o resultado:
 \[a + (b + c) = (a + b) + c \]
 \[a(bc) = (ab)c \]
 
 
-Distributive law: multiplication distributes over addition:
+Lei distributiva: a multiplicação distribui sobre a adição:
    \[
    a(b + c) = ab + ac
    \]
 
 
-The integers also include neutral elements for the two operations: adding zero leaves any integer unchanged, and multiplying by one preserves its value:
+Os inteiros também incluem elementos neutros para as duas operações: somar zero deixa qualquer inteiro inalterado, e multiplicar por um preserva seu valor:
 \[
 a + 0 = a \qquad a \cdot 1 = a
 \]
 
-## Integers in base 10
+## Inteiros na base 10
 
-Integers are typically written using the decimal system, that is, base 10. Each digit in a number carries a positional weight determined by a corresponding power of ten. By combining these weighted digits, we can reconstruct the entire value of the integer. Consider for example the number 235. Using the positional principle, we can express the number as a sum of powers of ten:
+Os inteiros costumam ser escritos usando o sistema decimal, isto é, a base 10. Cada dígito em um número carrega um peso posicional determinado por uma potência de dez correspondente. Combinando esses dígitos ponderados, podemos reconstruir o valor completo do inteiro. Considere, por exemplo, o número 235. Usando o princípio posicional, podemos expressar o número como uma soma de potências de dez:
 \[
 235 = 2 \times 10^{2} + 3 \times 10^{1} + 5 \times 10^{0}
 \]
 
-This decomposition shows exactly how each digit contributes to the final value. The following table summarises the structure of the number:
+Essa decomposição mostra exatamente como cada dígito contribui para o valor final. A tabela a seguir resume a estrutura do número:
 
-| Digit | Place value | Contribution |
+| Dígito | Valor posicional | Contribuição |
 |-------|-------------|--------------|
-| 2     | \(10^{2}\) (hundreds) | \(2 \times 10^{2} = 200\) |
-| 3     | \(10^{1}\) (tens)     | \(3 \times 10^{1} = 30\)  |
-| 5     | \(10^{0}\) (units)    | \(5 \times 10^{0} = 5\)   |
+| 2     | \(10^{2}\) (centenas) | \(2 \times 10^{2} = 200\) |
+| 3     | \(10^{1}\) (dezenas)     | \(3 \times 10^{1} = 30\)  |
+| 5     | \(10^{0}\) (unidades)    | \(5 \times 10^{0} = 5\)   |
 
-Adding these contributions together recovers the integer:
+Somando essas contribuições, recuperamos o inteiro:
 \[
 235 = 200 + 30 + 5
 \]
 
-> The same mechanism applies to any integer written in decimal notation. Each digit acts as a coefficient multiplying a specific power of ten, and the integer itself is obtained by summing all these positional contributions.
+> O mesmo mecanismo se aplica a qualquer inteiro escrito em notação decimal. Cada dígito atua como um coeficiente que multiplica uma potência de dez específica, e o próprio inteiro é obtido somando todas essas contribuições posicionais.
 
-## The binary system
+## O sistema binário
 
-Although integers are commonly written in base 10, other numeral systems are equally valid and sometimes more convenient. An especially important alternative is base 2, or the binary system, which uses only the digits 0 and 1. This representation is fundamental in computer science and digital electronics, where information is stored and processed using two-state devices. In base 2, each position corresponds to a power of two rather than a power of ten. Any integer can be rewritten in binary by expanding it as a sum of weighted powers of two. For example, consider the integer:
+Embora os inteiros sejam comumente escritos na base 10, outros sistemas de numeração são igualmente válidos e, às vezes, mais convenientes. Uma alternativa especialmente importante é a base 2, ou sistema binário, que usa apenas os dígitos 0 e 1. Essa representação é fundamental na ciência da computação e na eletrônica digital, em que a informação é armazenada e processada por meio de dispositivos de dois estados. Na base 2, cada posição corresponde a uma potência de dois, e não a uma potência de dez. Qualquer inteiro pode ser reescrito em binário expandindo-o como uma soma de potências de dois ponderadas. Por exemplo, considere o inteiro:
 \[
 53
 \]
-To convert it to binary, we repeatedly divide by 2 and record the remainders. Reading the remainders from bottom to top yields the binary expansion.
+Para convertê-lo em binário, dividimos repetidamente por 2 e registramos os restos. Lendo os restos de baixo para cima, obtemos a expansão binária.
 
-| Division by 2 | Quotient | Remainder |
+| Divisão por 2 | Quociente | Resto |
 |--------------:|:--------:|:---------:|
 | \(53 \div 2\) | 26       | 1         |
 | \(26 \div 2\) | 13       | 0         |
@@ -125,9 +125,9 @@ To convert it to binary, we repeatedly divide by 2 and record the remainders. Re
 | \(3 \div 2\)  | 1        | 1         |
 | \(1 \div 2\)  | 0        | 1         |
 
-Reading the remainders upward gives the binary representation \(53 = 110101.\) We can check the conversion by expanding the binary digits in powers of two:
+Lendo os restos de baixo para cima, obtemos a representação binária \(53 = 110101.\) Podemos verificar a conversão expandindo os dígitos binários em potências de dois:
 
-| Binary digit | Power of two      | Contribution              |
+| Dígito binário | Potência de dois      | Contribuição              |
 |--------------|-------------------|---------------------------|
 | 1            | \(2^{5}\)         | \(1 \times 2^{5} = 32\)   |
 | 1            | \(2^{4}\)         | \(1 \times 2^{4} = 16\)   |
@@ -137,24 +137,24 @@ Reading the remainders upward gives the binary representation \(53 = 110101.\) W
 | 1            | \(2^{0}\)         | \(1 \times 2^{0} = 1\)    |
 
 
-The sum of the contributions confirms the conversion:
+A soma das contribuições confirma a conversão:
 \[
 32 + 16 + 0 + 4 + 0 + 1 = 53
 \]
 
-## The modulo operator
+## O operador módulo
 
-Modular arithmetic describes how integers behave when we are interested only in their remainders after division by a fixed integer \(n\). Within \(\mathbb{Z}\), two integers are said to be equivalent modulo \(n\) when they differ by a multiple of \(n\). For example, in arithmetic modulo 12, the integers 14 and 2 represent the same residue class because \(14 - 2 = 12\). Addition and multiplication are carried out as usual, but the final result is replaced by its remainder upon division by \(n\). For example:
+A aritmética modular descreve como os inteiros se comportam quando estamos interessados apenas em seus restos após a divisão por um inteiro fixo \(n\). Dentro de \(\mathbb{Z}\), dois inteiros são ditos equivalentes módulo \(n\) quando diferem por um múltiplo de \(n\). Por exemplo, na aritmética módulo 12, os inteiros 14 e 2 representam a mesma classe residual porque \(14 - 2 = 12\). A adição e a multiplicação são realizadas como de costume, mas o resultado final é substituído por seu resto na divisão por \(n\). Por exemplo:
 
 \[7 + 9 \equiv 4 \pmod{12}\]
 \[ 5 \times 7 \equiv 11 \pmod{12}\]
 
-> In the case of \(5 \times 7\), the product is \(35 = 24 + 11\); since 24 is a multiple of 12, the value of the product modulo 12 is the remainder 11.
+> No caso de \(5 \times 7\), o produto é \(35 = 24 + 11\); como 24 é múltiplo de 12, o valor do produto módulo 12 é o resto 11.
 
 
-This kind of arithmetic is widely used beyond pure mathematics. In computer science, the modulo operator is essential for extracting remainders, generating cyclic patterns, and keeping values within a bounded range. A familiar example involves the months of the year: adding \(n\) months is naturally handled modulo 12, since month counts wrap around after December.
+Esse tipo de aritmética é amplamente utilizado além da matemática pura. Na ciência da computação, o operador módulo é essencial para extrair restos, gerar padrões cíclicos e manter valores dentro de um intervalo limitado. Um exemplo familiar envolve os meses do ano: somar \(n\) meses é naturalmente tratado módulo 12, pois a contagem de meses dá a volta após dezembro.
 
-In many programming languages, including Java, the modulo operator is written as `%`. The following example computes the month occurring three months after October:
+Em muitas linguagens de programação, incluindo Java, o operador módulo é escrito como `%`. O exemplo a seguir calcula o mês que ocorre três meses após outubro:
 
 ````
 int month = 10; // October
@@ -164,17 +164,17 @@ System.out.println(result);  // Output: 1  (January)
 // Instead, 13 is reduced to its remainder when divided by 12, which is 1.
 ````
 
-## Integers and the role of induction
+## Os inteiros e o papel da indução
 
-In mathematics, several structural properties of the integers depend on the recursive nature of the natural numbers. The naturals form the foundation from which the integers are constructed, and many statements about \( \mathbb{Z} \) can be traced back to properties first established on \( \mathbb{N} \). The mechanism that allows these stepwise constructions and proofs is the Principle of Mathematical Induction.
+Em matemática, várias propriedades estruturais dos inteiros dependem da natureza recursiva dos números naturais. Os naturais formam a base a partir da qual os inteiros são construídos, e muitas afirmações sobre \( \mathbb{Z} \) podem ser remontadas a propriedades estabelecidas primeiramente em \( \mathbb{N} \). O mecanismo que permite essas construções e demonstrações passo a passo é o Princípio da Indução Matemática.
 
-Starting from the formal definition of an inductive set, let us consider a set \( A \subseteq \mathbb{N} \) defined by a property \( p(n) \), such that \(A = \lbrace n \in \mathbb{N} \mid p(n) \rbrace\). Suppose the following conditions hold:
+Partindo da definição formal de conjunto indutivo, consideremos um conjunto \( A \subseteq \mathbb{N} \) definido por uma propriedade \( p(n) \), tal que \(A = \lbrace n \in \mathbb{N} \mid p(n) \rbrace\). Suponha que as seguintes condições valham:
 
-+ \( p(0) \) is true, that is, \( 0 \in A. \)
-+ \( p(n) \rightarrow p(n+1) \\,\forall \\ n \in \mathbb{N}.\) If \( n \in A \), then \( n+1 \in A.\)
++ \( p(0) \) é verdadeira, isto é, \( 0 \in A. \)
++ \( p(n) \rightarrow p(n+1) \\,\forall \\ n \in \mathbb{N}.\) Se \( n \in A \), então \( n+1 \in A.\)
 
-Thus, \( p(n) \) is true for every \( n \in \mathbb{N}.\) A concrete illustration shows how this carries over to the integers. Consider the claim that the sum of the first \( n \) positive integers equals:
+Assim, \( p(n) \) é verdadeira para todo \( n \in \mathbb{N}.\) Uma ilustração concreta mostra como isso se estende aos inteiros. Considere a afirmação de que a soma dos primeiros \( n \) inteiros positivos é igual a:
 
 \[ \frac{n(n+1)}{2} \]
 
-The base case \( n = 1 \) is immediate: both sides equal 1. For the inductive step, assuming the identity holds for some \( n \), one adds \( n+1 \) to both sides and verifies that the result matches the formula evaluated at \( n+1 \). Since the natural numbers embed into \( \mathbb{Z} \) as the non-negative integers, this identity holds in \(\mathbb{Z}\) as well, and the same method extends to any statement about \(\mathbb{Z}\) that can be reduced to a property of \(\mathbb{N}\) through the construction of the integers from ordered pairs of naturals.
+O caso base \( n = 1 \) é imediato: ambos os lados valem 1. Para o passo indutivo, supondo que a identidade valha para algum \( n \), soma-se \( n+1 \) a ambos os lados e verifica-se que o resultado coincide com a fórmula calculada em \( n+1 \). Como os números naturais se imergem em \( \mathbb{Z} \) como os inteiros não negativos, essa identidade também vale em \(\mathbb{Z}\), e o mesmo método se estende a qualquer afirmação sobre \(\mathbb{Z}\) que possa ser reduzida a uma propriedade de \(\mathbb{N}\) por meio da construção dos inteiros a partir de pares ordenados de naturais.

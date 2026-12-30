@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mechanism",
-    "section": "The mechanism",
+    "label": "Mecanismo",
+    "section": "O mecanismo",
     "subgoals": [
-      "Add a binary switch",
-      "Multiply by M",
-      "Disable the constraint"
+      "Adicionar uma variável binária de ativação",
+      "Multiplicar por M",
+      "Desativar a restrição"
     ]
   },
   {
-    "label": "Choice of M",
-    "section": "The choice of M",
+    "label": "Escolha de M",
+    "section": "A escolha de M",
     "subgoals": [
-      "Derive an activity bound",
-      "Avoid an arbitrary constant",
-      "Watch conditioning"
+      "Deduzir um limitante de atividade",
+      "Evitar uma constante arbitrária",
+      "Observar o condicionamento"
     ]
   },
   {
-    "label": "Tightening",
-    "section": "Tightening",
+    "label": "Aperto do limitante",
+    "section": "Apertando as cotas",
     "subgoals": [
-      "Use per-row bounds",
-      "Try indicator constraints",
-      "Compare perspective forms"
+      "Usar limitantes por linha",
+      "Tentar restrições com indicadores",
+      "Comparar formas em perspectiva"
     ]
   }
 ]

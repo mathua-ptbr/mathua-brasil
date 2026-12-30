@@ -1,19 +1,19 @@
-# Facility location
+# Localização de instalações
 
-Facility location chooses which facilities to open and which open facility serves each customer. Opening costs are fixed, assignment costs are linear, and every customer must be served.
+A localização de instalações escolhe quais instalações abrir e qual instalação aberta atende cada cliente. Os custos de abertura são fixos, os custos de atribuição são lineares e todo cliente deve ser atendido.
 
-## The formulation
+## A formulação
 
-A binary variable opens a facility and a continuous variable assigns demand. The linking constraint forbids assignment to a closed facility, which is the only place the two variable types interact.
+Uma variável binária abre uma instalação e uma variável contínua atribui a demanda. A restrição de ligação proíbe a atribuição a uma instalação fechada, que é o único ponto em que os dois tipos de variável interagem.
 
-## The strength of the relaxation
+## A força da relaxação
 
-The basic relaxation is weak because a customer can split demand across many facilities. Adding a constraint that each customer is assigned at least once, even though the demand is already covered, tightens the bound considerably.
+A relaxação básica é fraca porque um cliente pode dividir a demanda entre várias instalações. Acrescentar uma restrição de que cada cliente seja atribuído ao menos uma vez, ainda que a demanda já esteja coberta, aperta consideravelmente o limitante.
 
-## The uncapacitated case
+## O caso sem capacidade
 
-Without capacity the problem is still NP-hard, but the LP relaxation often comes close to the integer optimum. That is why it is a standard benchmark for cut strength.
+Sem capacidade, o problema continua sendo NP-difícil, mas a relaxação linear frequentemente chega perto do ótimo inteiro. É por isso que ela é um referencial padrão para a força dos cortes.
 
-To check your understanding, open facilities with binaries, allow split demand and keep the problem NP-hard.
+Para verificar sua compreensão, abra instalações com variáveis binárias, permita a divisão da demanda e mantenha o problema NP-difícil.
 
-Facility location is a fixed-charge model whose relaxation is weak until the assignment constraints are reinforced.
+A localização de instalações é um modelo de custo fixo cuja relaxação é fraca até que as restrições de atribuição sejam reforçadas.

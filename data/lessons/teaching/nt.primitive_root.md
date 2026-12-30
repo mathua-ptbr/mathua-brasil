@@ -1,30 +1,30 @@
-# Primitive Roots
+# Raízes primitivas
 
-**Primitive root:** For prime \(p\), a base \(g\) is primitive when its order is \(p - 1\): its powers \(g^0\) through \(g^{p-2}\) cover every nonzero residue mod \(p\). Every prime has \(\varphi(p-1)\) of them.
+**Raiz primitiva:** Para um primo \(p\), a base \(g\) é primitiva quando sua ordem é \(p - 1\): suas potências \(g^0\) até \(g^{p-2}\) cobrem todos os resíduos não nulos módulo \(p\). Todo primo tem \(\varphi(p-1)\) delas.
 
-## Worked: 2 is primitive mod 5
+## Resolvido: 2 é primitiva módulo 5
 
-List the powers of 2 mod 5:
-1. \(2^0 = 1\), \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 3\) mod 5.
-2. The set 1, 2, 4, 3 is all four nonzero residues.
-3. So the order is 4, which equals \(5 - 1\): base 2 is primitive mod 5.
+Liste as potências de 2 módulo 5:
+1. \(2^0 = 1\), \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 3\) módulo 5.
+2. O conjunto 1, 2, 4, 3 é formado pelos quatro resíduos não nulos.
+3. Logo a ordem é 4, que é igual a \(5 - 1\): a base 2 é primitiva módulo 5.
 
-So one orbit covers the whole group: that is what primitive means.
+Assim, uma única órbita cobre todo o grupo: é isso que significa ser primitiva.
 
-## Worked: 2 is not primitive mod 7
+## Resolvido: 2 não é primitiva módulo 7
 
-Same base, new modulus:
-1. Powers: \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 1\) mod 7, then the cycle repeats.
-2. The orbit 2, 4, 1 has 3 elements, not 6.
-3. Since 3 differs from \(7 - 1 = 6\), base 2 is not primitive mod 7.
+Mesma base, novo módulo:
+1. Potências: \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 1\) módulo 7, e então o ciclo se repete.
+2. A órbita 2, 4, 1 tem 3 elementos, não 6.
+3. Como 3 é diferente de \(7 - 1 = 6\), a base 2 não é primitiva módulo 7.
 
-So primitivity depends on the modulus, not the base alone: 2 works mod 5 and fails mod 7.
+Portanto, a primitividade depende do módulo, e não apenas da base: 2 funciona módulo 5 e falha módulo 7.
 
-## Worked: counting them mod 7
+## Resolvido: contando-as módulo 7
 
-The primitive roots mod 7 are exactly the elements of order 6:
-1. Test \(g = 3\): powers run 3, 2, 6, 4, 5, 1, all six distinct, so the order is 6.
-2. Test \(g = 5\): powers run 5, 4, 6, 2, 3, 1, all six distinct, so the order is 6.
-3. Count check: \(\varphi(7-1) = \varphi(6) = 2\), matching the pair 3, 5.
+As raízes primitivas módulo 7 são exatamente os elementos de ordem 6:
+1. Teste \(g = 3\): as potências são 3, 2, 6, 4, 5, 1, todas as seis distintas, logo a ordem é 6.
+2. Teste \(g = 5\): as potências são 5, 4, 6, 2, 3, 1, todas as seis distintas, logo a ordem é 6.
+3. Verificação da contagem: \(\varphi(7-1) = \varphi(6) = 2\), coincidindo com o par 3, 5.
 
-So the count \(\varphi(p-1)\) predicts and listing confirms: exactly 2 primitive roots mod 7.
+Assim, a contagem \(\varphi(p-1)\) prevê e a listagem confirma: exatamente 2 raízes primitivas módulo 7.

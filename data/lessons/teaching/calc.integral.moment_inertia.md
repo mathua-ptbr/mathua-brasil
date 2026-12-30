@@ -1,18 +1,18 @@
-# Moment of Inertia
+# Momento de inércia
 
-**Moment of inertia:** The resistance of a mass distribution to angular acceleration about an axis, $I = \int r^2\,dm$, where $r$ is the perpendicular distance from the axis. For discrete masses, $I = \sum m_i r_i^2$.
+**Momento de inércia:** A resistência de uma distribuição de massa à aceleração angular em torno de um eixo, $I = \int r^2\,dm$, em que $r$ é a distância perpendicular ao eixo. Para massas discretas, $I = \sum m_i r_i^2$.
 
-## Resistance to rotation
+## Resistência à rotação
 
-The farther the mass sits from the axis, the larger its moment of inertia: the same mass at twice the distance contributes four times as much. This is why a hollow cylinder is harder to spin up than a solid one of the same mass.
+Quanto mais distante a massa estiver do eixo, maior será seu momento de inércia: a mesma massa ao dobro da distância contribui com quatro vezes mais. É por isso que um cilindro oco é mais difícil de girar do que um cilindro maciço de mesma massa.
 
-## Worked: a rod, a disk and point masses
+## Resolvido: uma barra, um disco e massas pontuais
 
-1. A uniform rod of mass 12 and length 2 about its centre has $I = ML^2/12 = 4$.
-2. The same rod about one end has $I = ML^2/3$, four times larger.
-3. A uniform disk of mass 4 and radius 2 about its central axis has $I = \frac12 MR^2 = 8$.
-4. Point masses 2 and 3 at distances 1 and 2 from an axis give $I = 2(1)^2 + 3(2)^2 = 14$.
+1. Uma barra uniforme de massa 12 e comprimento 2 em torno de seu centro tem $I = ML^2/12 = 4$.
+2. A mesma barra em torno de uma das extremidades tem $I = ML^2/3$, quatro vezes maior.
+3. Um disco uniforme de massa 4 e raio 2 em torno de seu eixo central tem $I = \frac12 MR^2 = 8$.
+4. Massas pontuais 2 e 3 a distâncias 1 e 2 de um eixo dão $I = 2(1)^2 + 3(2)^2 = 14$.
 
-## Choosing the axis
+## Escolha do eixo
 
-The moment of inertia depends on the axis, so the axis must be stated with the problem. The parallel-axis theorem moves a known moment from the centroid to a parallel axis: $I = I_{cm} + Md^2$. For a rod, that relation turns $ML^2/12$ about the centre into $ML^2/3$ about an end.
+O momento de inércia depende do eixo, portanto o eixo deve ser indicado junto com o problema. O teorema dos eixos paralelos transporta um momento conhecido do centroide para um eixo paralelo: $I = I_{cm} + Md^2$. Para uma barra, essa relação transforma $ML^2/12$ em torno do centro em $ML^2/3$ em torno de uma extremidade.

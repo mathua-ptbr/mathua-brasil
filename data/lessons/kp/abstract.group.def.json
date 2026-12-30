@@ -1,48 +1,48 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Test closure of a.b inside G",
-      "Check (a.b).c equals a.(b.c)",
-      "Solve a.x = e for each inverse"
+      "Testar o fechamento de a.b dentro de G",
+      "Verificar se (a.b).c é igual a a.(b.c)",
+      "Resolver a.x = e para cada inverso"
     ],
     "visual": {
       "type": "abstract.group",
-      "title": "The table is the group",
-      "caption": "Closure, identity and inverses are visible as entries in the operation table. The table for Z4 uses addition modulo four.",
+      "title": "A tabela é o grupo",
+      "caption": "Fechamento, elemento neutro e inversos são visíveis como entradas na tabela de operação. A tabela para Z4 usa adição módulo quatro.",
       "params": {
         "group": "z4",
         "element": 1
       },
       "predict": {
-        "question": "In Z4, what is 3 + 2 modulo 4?",
+        "question": "Em Z4, quanto é 3 + 2 módulo 4?",
         "options": [
           "1",
           "2",
           "5"
         ],
         "answer": 0,
-        "explain": "3 + 2 = 5, and 5 modulo 4 is 1."
+        "explain": "3 + 2 = 5, e 5 módulo 4 é 1."
       }
     }
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Cancel a common factor from both sides",
-      "Identify the unique identity e",
-      "Invert each element back to e"
+      "Cancelar um fator comum de ambos os lados",
+      "Identificar o elemento neutro único e",
+      "Inverter cada elemento de volta a e"
     ]
   },
   {
-    "label": "Algebraic hierarchy",
-    "section": "Algebraic hierarchy",
+    "label": "Hierarquia algébrica",
+    "section": "Hierarquia algébrica",
     "subgoals": [
-      "Drop commutativity to step from abelian to group",
-      "Add a second operation to reach a ring",
-      "Restrict nonzero elements under multiplication to find the field"
+      "Remover a comutatividade para passar de grupo abeliano a grupo",
+      "Adicionar uma segunda operação para chegar a um anel",
+      "Restringir os elementos não nulos sob multiplicação para encontrar o corpo"
     ]
   }
 ]

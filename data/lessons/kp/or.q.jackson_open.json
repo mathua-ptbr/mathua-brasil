@@ -1,29 +1,29 @@
 [
   {
-    "label": "Open Jackson network traffic equations",
-    "section": "Definition and notation",
+    "label": "Equações de tráfego da rede de Jackson aberta",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define external arrival rates, routing probabilities and total node arrival rates",
-      "Write the traffic balance equations lambda_i = r_i + sum lambda_j p_ji",
-      "State stability and product-form stationary distribution assumptions"
+      "Definir taxas de chegada externas, probabilidades de roteamento e taxas de chegada totais nos nós",
+      "Escrever as equações de balanço de tráfego lambda_i = r_i + soma lambda_j p_ji",
+      "Enunciar as hipóteses de estabilidade e de distribuição estacionária de forma produto"
     ]
   },
   {
-    "label": "Product-form derivation and node marginals",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da forma produto e marginais dos nós",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Solve the linear traffic equations when routing matrix spectral radius is below one",
-      "Explain why each node marginal is an isolated M/M/c distribution",
-      "Derive joint empty probability as a product of one minus node utilizations"
+      "Resolver as equações lineares de tráfego quando o raio espectral da matriz de roteamento é menor que um",
+      "Explicar por que a marginal de cada nó é uma distribuição M/M/c isolada",
+      "Deduzir a probabilidade conjunta de sistema vazio como o produto de um menos as utilizações dos nós"
     ]
   },
   {
-    "label": "Jackson traffic and utilization calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de tráfego e utilização de Jackson",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute downstream arrival rate from external arrivals and a routing percentage",
-      "Calculate node utilization from solved traffic and service rate",
-      "Compute two-node empty-system probability from node utilizations"
+      "Calcular a taxa de chegada a jusante a partir das chegadas externas e de uma porcentagem de roteamento",
+      "Calcular a utilização de um nó a partir do tráfego resolvido e da taxa de atendimento",
+      "Calcular a probabilidade de sistema vazio de dois nós a partir das utilizações dos nós"
     ]
   }
 ]

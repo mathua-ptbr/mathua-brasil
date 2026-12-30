@@ -1,29 +1,29 @@
 [
   {
-    "label": "Instantaneous and average acceleration",
-    "section": "Instantaneous and average acceleration",
+    "label": "Aceleração instantânea e média",
+    "section": "Aceleração instantânea e média",
     "subgoals": [
-      "Compute average acceleration from initial velocity, final velocity and elapsed time",
-      "Differentiate a polynomial position or velocity function to obtain instantaneous acceleration",
-      "Determine whether a particle speeds up or slows down by comparing the signs of v and a"
+      "Calcular a aceleração média a partir da velocidade inicial, da velocidade final e do tempo decorrido",
+      "Derivar uma função polinomial de posição ou de velocidade para obter a aceleração instantânea",
+      "Determinar se uma partícula acelera ou desacelera comparando os sinais de v e a"
     ]
   },
   {
-    "label": "Constant-acceleration kinematic equations",
-    "section": "Constant-acceleration kinematic equations",
+    "label": "Equações cinemáticas de aceleração constante",
+    "section": "Equações da cinemática com aceleração constante",
     "subgoals": [
-      "Calculate final velocity from initial velocity, constant acceleration and time",
-      "Evaluate displacement using initial velocity, constant acceleration and elapsed time",
-      "Solve for travel time when displacement and acceleration are specified"
+      "Calcular a velocidade final a partir da velocidade inicial, da aceleração constante e do tempo",
+      "Calcular o deslocamento usando a velocidade inicial, a aceleração constante e o tempo decorrido",
+      "Determinar o tempo de percurso quando o deslocamento e a aceleração são dados"
     ]
   },
   {
-    "label": "Time-independent velocity-displacement relation",
-    "section": "Time-independent velocity-displacement relation",
+    "label": "Relação velocidade-deslocamento independente do tempo",
+    "section": "Relação velocidade-deslocamento independente do tempo",
     "subgoals": [
-      "Apply v squared equals v_0 squared plus 2a Delta x to compute stopping distance or launch speed",
-      "Find constant acceleration directly from initial speed, final speed and displacement",
-      "Cross-check time-independent results against the time-explicit position formula"
+      "Aplicar v ao quadrado igual a v_0 ao quadrado mais 2a Delta x para calcular a distância de parada ou a velocidade de lançamento",
+      "Encontrar a aceleração constante diretamente a partir da velocidade inicial, da velocidade final e do deslocamento",
+      "Conferir os resultados independentes do tempo com a fórmula da posição explícita no tempo"
     ]
   }
 ]

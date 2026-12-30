@@ -1,29 +1,29 @@
 [
   {
-    "label": "What are indeterminate forms?",
-    "section": "What are indeterminate forms?",
+    "label": "O que são formas indeterminadas?",
+    "section": "O que são formas indeterminadas?",
     "subgoals": [
-      "Flag 0/0, inf/inf, 0*inf, inf-inf shapes",
-      "Route 0/0 to factor-or-L'Hopital",
-      "Preview (x^2-1)/(x-1) to 2"
+      "Identificar as formas 0/0, inf/inf, 0*inf, inf-inf",
+      "Encaminhar 0/0 para fatorar ou L'Hôpital",
+      "Pré-visualizar (x^2-1)/(x-1) tendendo a 2"
     ]
   },
   {
-    "label": "The form \\\\( \\frac{0}{0} \\\\)",
-    "section": "The form \\\\( \\frac{0}{0} \\\\)",
+    "label": "A forma \\\\( \\frac{0}{0} \\\\)",
+    "section": "A forma \\( \\frac{0}{0} \\)",
     "subgoals": [
-      "Factor and cancel the zero factor",
-      "Evaluate the reduced form at the point",
-      "Check (x^2-4)/(x-2) to 4"
+      "Fatorar e cancelar o fator que zera",
+      "Calcular o valor da forma reduzida no ponto",
+      "Verificar (x^2-4)/(x-2) tendendo a 4"
     ]
   },
   {
-    "label": "The form \\\\( \\dfrac{\\infty}{\\infty} \\\\)",
-    "section": "The form \\\\( \\dfrac{\\infty}{\\infty} \\\\)",
+    "label": "A forma \\\\( \\dfrac{\\infty}{\\infty} \\\\)",
+    "section": "A forma \\( \\dfrac{\\infty}{\\infty} \\)",
     "subgoals": [
-      "Divide top and bottom by top power",
-      "Read the leading-coefficient ratio",
-      "Evaluate (3x^2+1)/(2x^2-x) to 3/2"
+      "Dividir numerador e denominador pela maior potência do numerador",
+      "Ler a razão dos coeficientes principais",
+      "Calcular (3x^2+1)/(2x^2-x) tendendo a 3/2"
     ]
   }
 ]

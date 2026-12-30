@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: derivatives become factors",
-    "section": "Worked: derivatives become factors",
+    "label": "Resolvido: derivadas se tornam fatores",
+    "section": "Resolvido: derivadas viram fatores",
     "subgoals": [
-      "Write F(y') as the integral of y' e^{-iwt}",
-      "Integrate by parts to pull out iw",
-      "Apply twice for F(y'') = -w^2 Y"
+      "Escrever F(y') como a integral de y' e^{-iwt}",
+      "Integrar por partes para extrair iw",
+      "Aplicar duas vezes para F(y'') = -w^2 Y"
     ]
   },
   {
-    "label": "Worked: an ODE turned into division",
-    "section": "Worked: an ODE turned into division",
+    "label": "Resolvido: uma EDO transformada em divisão",
+    "section": "Resolvido: uma EDO transformada em divisão",
     "subgoals": [
-      "Transform y'' + 4y = f to (-w^2+4)Y = F",
-      "Divide to isolate Y",
-      "Invert to recover y(t)"
+      "Transformar y'' + 4y = f em (-w^2+4)Y = F",
+      "Dividir para isolar Y",
+      "Inverter para recuperar y(t)"
     ]
   },
   {
-    "label": "Convolution and inversion",
-    "section": "Convolution and inversion",
+    "label": "Convolução e inversão",
+    "section": "Convolução e inversão",
     "subgoals": [
-      "State F(f*g) = F(f)F(g)",
-      "Read the impulse response 1/(1-w^2)",
-      "Summarize transform-divide-invert"
+      "Enunciar F(f*g) = F(f)F(g)",
+      "Identificar a resposta ao impulso 1/(1-w^2)",
+      "Resumir transformar-dividir-inverter"
     ]
   }
 ]

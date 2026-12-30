@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one Bellman update",
-    "section": "Worked: one Bellman update",
+    "label": "Resolvido: uma atualização de Bellman",
+    "section": "Exemplo resolvido: uma atualização de Bellman",
     "subgoals": [
-      "Add reward to discounted best future",
-      "Subtract the current estimate",
-      "Step Q toward the target"
+      "Somar a recompensa ao melhor valor futuro descontado",
+      "Subtrair a estimativa atual",
+      "Aproximar Q do alvo"
     ]
   },
   {
-    "label": "Worked: reading the greedy policy",
-    "section": "Worked: reading the greedy policy",
+    "label": "Resolvido: lendo a política gulosa",
+    "section": "Exemplo resolvido: lendo a política gulosa",
     "subgoals": [
-      "Take argmax over action values",
-      "Explore epsilon-greedy while learning greedy",
-      "Converge the policy with the values"
+      "Tomar o argmax sobre os valores das ações",
+      "Explorar com epsilon-guloso enquanto se aprende a política gulosa",
+      "Convergir a política junto com os valores"
     ]
   },
   {
-    "label": "When the max bites back",
-    "section": "When the max bites back",
+    "label": "Quando o máximo se volta contra você",
+    "section": "Quando o max se volta contra você",
     "subgoals": [
-      "Trace optimistic noise through max",
-      "Split selection from evaluation",
-      "Reach for Double Q-learning"
+      "Rastrear o ruído otimista através do máximo",
+      "Separar a seleção da avaliação",
+      "Recorrer ao Double Q-learning"
     ]
   }
 ]

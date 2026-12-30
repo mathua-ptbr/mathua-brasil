@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trace class operators and trace norm",
-    "section": "Trace class operators and trace norm",
+    "label": "Operadores de classe traço e norma traço",
+    "section": "Operadores de classe traço e norma traço",
     "subgoals": [
-      "Define trace class by summability of singular values",
-      "Prove the trace formula is basis independent",
-      "Show the trace is bounded by the trace norm"
+      "Definir classe traço pela somabilidade dos valores singulares",
+      "Provar que a fórmula do traço independe da base",
+      "Mostrar que o traço é limitado pela norma traço"
     ]
   },
   {
-    "label": "Geometric trace norm and the Schatten ideal",
-    "section": "Geometric trace norm and the Schatten ideal",
+    "label": "Norma traço geométrica e o ideal de Schatten",
+    "section": "Norma traço geométrica e o ideal de Schatten",
     "subgoals": [
-      "Compute the trace norm of a geometric singular value sequence",
-      "Prove the trace-class ideal inequality",
-      "Show finite-rank operators are dense in trace norm"
+      "Calcular a norma traço de uma sequência geométrica de valores singulares",
+      "Provar a desigualdade do ideal de classe traço",
+      "Mostrar que os operadores de posto finito são densos na norma traço"
     ]
   },
   {
-    "label": "Rank-one traces and finite-dimensional checks",
-    "section": "Rank-one traces and finite-dimensional checks",
+    "label": "Traços de posto um e verificações em dimensão finita",
+    "section": "Traços de posto um e verificações em dimensão finita",
     "subgoals": [
-      "Compute the trace of a rank-one operator from the inner product",
-      "Evaluate the trace of a diagonal trace-class operator",
-      "Distinguish Hilbert-Schmidt from trace-class diagonal operators"
+      "Calcular o traço de um operador de posto um a partir do produto interno",
+      "Calcular o traço de um operador de classe traço diagonal",
+      "Distinguir operadores diagonais de Hilbert-Schmidt dos de classe traço"
     ]
   }
 ]

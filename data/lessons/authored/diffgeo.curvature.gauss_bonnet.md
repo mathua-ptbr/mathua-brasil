@@ -1,35 +1,35 @@
-# Gauss-Bonnet theorem
+# Teorema de Gauss-Bonnet
 
-The Gauss-Bonnet theorem links the integral of Gaussian curvature to the topology of a compact oriented surface. Boundary terms encode geodesic curvature and corner angles.
+O teorema de Gauss-Bonnet relaciona a integral da curvatura gaussiana com a topologia de uma superfície compacta orientada. Os termos de fronteira codificam a curvatura geodésica e os ângulos dos vértices.
 
-## Definition
+## Definição
 
-Let $S$ be a compact connected oriented smooth surface with smooth boundary $\partial S$ (possibly empty). Let $K$ be its Gaussian curvature and $k_g$ the geodesic curvature of the boundary measured with respect to the induced orientation. The Euler characteristic is
+Seja $S$ uma superfície suave compacta, conexa e orientada, com fronteira suave $\partial S$ (possivelmente vazia). Seja $K$ sua curvatura gaussiana e $k_g$ a curvatura geodésica da fronteira medida em relação à orientação induzida. A característica de Euler é
 $$\chi(S)=2-2g-b$$
-for a surface of genus $g$ with $b$ boundary components. The boundary is geodesic if $k_g=0$ along it.
+para uma superfície de gênero $g$ com $b$ componentes de fronteira. A fronteira é geodésica se $k_g=0$ ao longo dela.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Gauss-Bonnet theorem: for a compact oriented surface with smooth boundary,
+**Teorema.** Teorema de Gauss-Bonnet: para uma superfície compacta orientada com fronteira suave,
 $$\int_S K\,dA+\oint_{\partial S}k_g\,ds=2\pi\chi(S).$$
-For a closed oriented surface ($b=0$) this becomes $\int_S K\,dA=4\pi(1-g)$. If the boundary consists of geodesic segments with exterior turning angles $\theta_i$, the boundary integral is replaced by the sum of turning angles. The theorem is independent of the Riemannian metric on a closed surface and depends only on topology.
+Para uma superfície fechada orientada ($b=0$), isso se torna $\int_S K\,dA=4\pi(1-g)$. Se a fronteira é formada por segmentos geodésicos com ângulos externos de giro $\theta_i$, a integral de fronteira é substituída pela soma dos ângulos de giro. O teorema é independente da métrica riemanniana em uma superfície fechada e depende apenas da topologia.
 
-**Proof sketch.** Triangulate $S$ by small geodesic triangles and apply the local Gauss-Bonnet formula on each triangle: the curvature integral plus boundary geodesic curvature integral equals the sum of interior angles minus $\pi$ plus corner terms. Summing over all triangles, the geodesic curvature along interior edges cancels because edges are traversed in opposite directions, and the angle contributions at each interior vertex sum to $2\pi$. If there are $V$ vertices, $E$ edges and $F$ faces, the result is $2\pi(V-E+F)=2\pi\chi(S)$ for a closed triangulation. With boundary, boundary edges and vertices leave exactly the boundary geodesic curvature and turning angle terms. Since every compact surface admits such a triangulation, the formula holds globally. Independence of the metric for closed surfaces follows because the left side is always $2\pi\chi(S)$.
+**Esboço da demonstração.** Triangule $S$ por pequenos triângulos geodésicos e aplique a fórmula local de Gauss-Bonnet em cada triângulo: a integral da curvatura mais a integral da curvatura geodésica de fronteira é igual à soma dos ângulos internos menos $\pi$ mais os termos dos vértices. Somando sobre todos os triângulos, a curvatura geodésica ao longo das arestas interiores se cancela porque as arestas são percorridas em sentidos opostos, e as contribuições dos ângulos em cada vértice interior somam $2\pi$. Se há $V$ vértices, $E$ arestas e $F$ faces, o resultado é $2\pi(V-E+F)=2\pi\chi(S)$ para uma triangulação fechada. Com fronteira, as arestas e os vértices de fronteira deixam exatamente os termos de curvatura geodésica de fronteira e de ângulo de giro. Como toda superfície compacta admite tal triangulação, a fórmula vale globalmente. A independência da métrica para superfícies fechadas decorre do fato de que o lado esquerdo é sempre $2\pi\chi(S)$.
 
-## Worked example
+## Exemplo resolvido
 
-For the sphere $S^2$ of radius 2, Gaussian curvature is $K=1/4$ and area is $4\pi R^2=16\pi$, so
+Para a esfera $S^2$ de raio 2, a curvatura gaussiana é $K=1/4$ e a área é $4\pi R^2=16\pi$, logo
 $$\int_{S^2}K\,dA=\frac14\cdot16\pi=4\pi=2\pi\chi(S^2)=2\pi\cdot2.$$
-For a closed orientable surface of genus $g=1$ (a torus), $\chi=2-2=0$ and the total curvature integral must vanish. A geodesic triangle on the unit sphere with three right angles has angle excess $\pi/2$ and area $\pi/2$, matching $\int K\,dA=\pi/2$.
+Para uma superfície fechada orientável de gênero $g=1$ (um toro), $\chi=2-2=0$ e a integral da curvatura total deve se anular. Um triângulo geodésico na esfera unitária com três ângulos retos tem excesso angular $\pi/2$ e área $\pi/2$, o que corresponde a $\int K\,dA=\pi/2$.
 
-## Counterexample
+## Contraexemplo
 
-Let $S$ be a spherical cap on the unit sphere bounded by a latitude circle at colatitude $\theta$. Its curvature integral is $2\pi(1-\cos\theta)$ and its geodesic boundary curvature integral is $2\pi\cos\theta$, so the sum is $2\pi$. If one omits the boundary term and applies $\int K\,dA=2\pi\chi$ to this disk, one falsely concludes $2\pi(1-\cos\theta)=2\pi$, which fails for every $\theta\ne0$. The boundary term is essential whenever $\partial S\ne\varnothing$.
+Seja $S$ uma calota esférica na esfera unitária limitada por um círculo de latitude na colatitude $\theta$. Sua integral de curvatura é $2\pi(1-\cos\theta)$ e sua integral de curvatura geodésica de fronteira é $2\pi\cos\theta$, de modo que a soma é $2\pi$. Se alguém omite o termo de fronteira e aplica $\int K\,dA=2\pi\chi$ a esse disco, conclui falsamente que $2\pi(1-\cos\theta)=2\pi$, o que falha para todo $\theta\ne0$. O termo de fronteira é essencial sempre que $\partial S\ne\varnothing$.
 
-## Common misconceptions
+## Erros comuns
 
-Gauss-Bonnet is not only a theorem about closed surfaces; for a surface with boundary the geodesic curvature of the boundary must be included. Also, the integral of $K$ on a closed oriented surface is topological, but this does not say $K$ is constant or zero; a torus can have regions of positive and negative curvature whose integral cancels.
+Gauss-Bonnet não é apenas um teorema sobre superfícies fechadas; para uma superfície com fronteira, a curvatura geodésica da fronteira deve ser incluída. Além disso, a integral de $K$ em uma superfície fechada orientada é topológica, mas isso não diz que $K$ é constante ou nula; um toro pode ter regiões de curvatura positiva e negativa cuja integral se cancela.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on sectional curvature, Green's theorem and the degree of the Gauss map. It leads to the Euler class and higher-dimensional Gauss-Bonnet-Chern formulas.
+Baseia-se na curvatura seccional, no teorema de Green e no grau da aplicação de Gauss. Conduz à classe de Euler e às fórmulas de Gauss-Bonnet-Chern em dimensões superiores.

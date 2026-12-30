@@ -1,45 +1,45 @@
 [
   {
-    "label": "Differential of a function",
+    "label": "Diferencial de uma função",
     "section": "",
     "subgoals": [
-      "Form dy = f'(x)dx from the derivative",
-      "Set dx = Δx for the independent variable",
-      "Compute dy = 2x·dx for y = x^2"
+      "Obter dy = f'(x)dx a partir da derivada",
+      "Fazer dx = Δx para a variável independente",
+      "Calcular dy = 2x·dx para y = x^2"
     ],
     "slice": {
-      "rule": "For $y = f(x)$, the differential is $dy = f'(x)\\,dx$. It is the change you would get by moving along the tangent line rather than along the curve. Setting $dx = \\Delta x$ and then comparing $dy$ against the true $\\Delta y$ measures how far the curve departs from its tangent.",
+      "rule": "Para $y = f(x)$, o diferencial é $dy = f'(x)\\,dx$. É a variação que se obteria ao percorrer a reta tangente em vez da curva. Fazer $dx = \\Delta x$ e depois comparar $dy$ com o verdadeiro $\\Delta y$ mede o quanto a curva se afasta de sua tangente.",
       "examples": [
         {
-          "item": "$y = x^2$ at $x = 3$ with $dx = 0.1$",
-          "says": "$dy = 2x\\,dx = 0.6$, against a true change of $3.1^2 - 3^2 = 0.61$"
+          "item": "$y = x^2$ em $x = 3$ com $dx = 0,1$",
+          "says": "$dy = 2x\\,dx = 0,6$, contra uma variação verdadeira de $3,1^2 - 3^2 = 0,61$"
         }
       ],
-      "note": "The two agree to the first order and part company beyond it, because the error term is second order in $dx$."
+      "note": "Os dois coincidem até a primeira ordem e se separam além disso, pois o termo de erro é de segunda ordem em $dx$."
     }
   },
   {
-    "label": "Approximating change with dy",
+    "label": "Aproximar a variação com dy",
     "section": "",
     "subgoals": [
-      "Replace Δy by dy for small dx",
-      "Evaluate dy at x = 3 with dx = 0.1",
-      "Compare against the true (3.1)^2 - 9"
+      "Substituir Δy por dy para dx pequeno",
+      "Calcular dy em x = 3 com dx = 0,1",
+      "Comparar com o valor verdadeiro (3,1)^2 - 9"
     ],
     "slice": {
-      "rule": "For small $dx$, replace $\\Delta y$ by $dy$. The approximation gets better as $dx$ shrinks, so it is a tool for nearby points rather than a general rule. At $x=3$ for $y=x^2$ with $dx=0.1$, $dy = 0.6$ against an exact $0.61$ — close, and the gap is the curvature."
+      "rule": "Para $dx$ pequeno, substitua $\\Delta y$ por $dy$. A aproximação melhora à medida que $dx$ diminui, de modo que é uma ferramenta para pontos próximos e não uma regra geral. Em $x=3$ para $y=x^2$ com $dx=0,1$, $dy = 0,6$ contra um valor exato de $0,61$ — próximo, e a diferença é a curvatura."
     }
   },
   {
-    "label": "Tangent-line meaning",
+    "label": "Significado na reta tangente",
     "section": "",
     "subgoals": [
-      "Read dy as rise along the tangent line",
-      "Identify slope f'(x) with tan(alpha)",
-      "Recover f'(x) = dy/dx as a ratio"
+      "Ler dy como a subida ao longo da reta tangente",
+      "Identificar o coeficiente angular f'(x) com tan(alpha)",
+      "Recuperar f'(x) = dy/dx como uma razão"
     ],
     "slice": {
-      "rule": "Read $dy$ as the rise along the tangent line: its slope is $f'(x)$, which is the tangent of the angle the tangent line makes with the horizontal. Writing that slope as $\\frac{dy}{dx}$ recovers the derivative as a ratio, though $dy$ and $dx$ here are tied by the tangent, not free variables."
+      "rule": "Leia $dy$ como a subida ao longo da reta tangente: seu coeficiente angular é $f'(x)$, que é a tangente do ângulo que a reta tangente forma com a horizontal. Escrever esse coeficiente angular como $\\frac{dy}{dx}$ recupera a derivada como uma razão, embora $dy$ e $dx$ aqui estejam ligados pela tangente, e não sejam variáveis livres."
     }
   }
 ]

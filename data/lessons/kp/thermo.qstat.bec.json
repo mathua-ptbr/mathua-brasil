@@ -1,29 +1,29 @@
 [
   {
-    "label": "Critical BEC transition temperature T_c and density scaling",
-    "section": "Critical BEC transition temperature T_c and density scaling",
+    "label": "Temperatura crítica de transição T_c do CBE e escala com a densidade",
+    "section": "Temperatura crítica da transição de CBE T_c e escala com a densidade",
     "subgoals": [
-      "Evaluate T_c = (2 pi hbar^2 / (m k_B)) (n / zeta(3/2))^(2/3) from n lambda_T^3 = 2.612",
-      "Scale critical temperature T_c proportional to n^(2/3) / m across density or mass changes",
-      "Compare T_c to the Fermi temperature T_F at identical density and mass"
+      "Calcular T_c = (2 pi hbar^2 / (m k_B)) (n / zeta(3/2))^(2/3) a partir de n lambda_T^3 = 2,612",
+      "Escalar a temperatura crítica T_c proporcional a n^(2/3) / m em variações de densidade ou massa",
+      "Comparar T_c com a temperatura de Fermi T_F em densidade e massa idênticas"
     ]
   },
   {
-    "label": "Condensate fraction N_0 / N below T_c",
-    "section": "Condensate fraction N_0 / N below T_c",
+    "label": "Fração condensada N_0 / N abaixo de T_c",
+    "section": "Fração condensada N_0 / N abaixo de T_c",
     "subgoals": [
-      "Calculate condensate fraction N_0 / N = 1 - (T / T_c)^(3/2) for 0 <= T <= T_c",
-      "Compute thermal excited fraction N_exc / N = (T / T_c)^(3/2) below T_c",
-      "Find the temperature T required to reach a target condensate fraction"
+      "Calcular a fração condensada N_0 / N = 1 - (T / T_c)^(3/2) para 0 <= T <= T_c",
+      "Calcular a fração térmica excitada N_exc / N = (T / T_c)^(3/2) abaixo de T_c",
+      "Encontrar a temperatura T necessária para atingir uma fração condensada alvo"
     ]
   },
   {
-    "label": "Excited-state thermal depletion and pressure below T_c",
-    "section": "Excited-state thermal depletion and pressure below T_c",
+    "label": "Depleção térmica dos estados excitados e pressão abaixo de T_c",
+    "section": "Depleção térmica dos estados excitados e pressão abaixo de T_c",
     "subgoals": [
-      "Show that ground-state bosons contribute zero momentum and zero pressure",
-      "Scale ideal Bose gas pressure P proportional to T^(5/2) independent of volume below T_c",
-      "Scale internal energy U proportional to V T^(5/2) and heat capacity C_V proportional to T^(3/2) below T_c"
+      "Mostrar que os bósons no estado fundamental contribuem com momento nulo e pressão nula",
+      "Escalar a pressão P do gás de Bose ideal proporcional a T^(5/2), independente do volume, abaixo de T_c",
+      "Escalar a energia interna U proporcional a V T^(5/2) e a capacidade térmica C_V proporcional a T^(3/2) abaixo de T_c"
     ]
   }
 ]

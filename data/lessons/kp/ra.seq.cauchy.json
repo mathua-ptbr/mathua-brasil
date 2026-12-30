@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Fix epsilon",
-      "Compare two later terms directly",
-      "Apply the triangle inequality"
+      "Fixar épsilon",
+      "Comparar dois termos posteriores diretamente",
+      "Aplicar a desigualdade triangular"
     ]
   },
   {
-    "label": "Cauchy and convergent",
-    "section": "Cauchy and convergent",
+    "label": "Cauchy e convergente",
+    "section": "Cauchy e convergente",
     "subgoals": [
-      "Show Cauchy implies bounded",
-      "Use a convergent subsequence",
-      "Pull the tail to the subsequence limit"
+      "Mostrar que Cauchy implica limitada",
+      "Usar uma subsequência convergente",
+      "Puxar a cauda para o limite da subsequência"
     ]
   },
   {
-    "label": "Worked: the rationals are incomplete",
-    "section": "Worked: the rationals are incomplete",
+    "label": "Resolvido: os racionais são incompletos",
+    "section": "Resolvido: os racionais são incompletos",
     "subgoals": [
-      "Form the truncated expansions",
-      "Show the terms are eventually close",
-      "Show no rational limit exists"
+      "Formar as expansões truncadas",
+      "Mostrar que os termos ficam eventualmente próximos",
+      "Mostrar que não existe limite racional"
     ]
   }
 ]

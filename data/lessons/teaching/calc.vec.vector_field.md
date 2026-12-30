@@ -1,19 +1,19 @@
-# Vector Fields
+# Campos Vetoriais
 
-## A Vector at Every Point
+## Um Vetor em Cada Ponto
 
-A vector field assigns a vector to each point of a region. In two dimensions it can be written \(\mathbf F(x,y)=\langle P(x,y),Q(x,y)\rangle\), and in three dimensions it has a third component \(R(x,y,z)\). The components are ordinary functions, so a field can be evaluated at a point by substituting the coordinates into each component.
+Um campo vetorial associa um vetor a cada ponto de uma região. Em duas dimensões, ele pode ser escrito como \(\mathbf F(x,y)=\langle P(x,y),Q(x,y)\rangle\), e em três dimensões ele tem uma terceira componente \(R(x,y,z)\). As componentes são funções comuns, então um campo pode ser calculado em um ponto substituindo as coordenadas em cada componente.
 
-A vector field can be visualised by drawing short arrows at many points. The arrows show direction and relative magnitude, but they do not show the absolute magnitude unless a scale is given. Fields that point away from a source, circulate around an axis, or stay parallel are the basic patterns to recognise.
+Um campo vetorial pode ser visualizado desenhando setas curtas em muitos pontos. As setas mostram a direção e a magnitude relativa, mas não mostram a magnitude absoluta, a menos que uma escala seja dada. Campos que apontam para longe de uma fonte, circulam em torno de um eixo ou permanecem paralelos são os padrões básicos a reconhecer.
 
-## Divergence and Curl
+## Divergente e Rotacional
 
-Divergence measures the local expansion of a field. In three dimensions it is the sum \(P_x+Q_y+R_z\) of the partial derivatives of the components. A positive divergence means the field spreads out, while negative divergence means it converges. For a linear field such as \(\langle ax,by,cz\rangle\), the divergence is the constant \(a+b+c\).
+O divergente mede a expansão local de um campo. Em três dimensões, é a soma \(P_x+Q_y+R_z\) das derivadas parciais das componentes. Um divergente positivo significa que o campo se espalha, enquanto um divergente negativo significa que ele converge. Para um campo linear como \(\langle ax,by,cz\rangle\), o divergente é a constante \(a+b+c\).
 
-Curl measures local rotation. It is the vector of differences of partial derivatives, and for \(\mathbf F=\langle ay,bz,cx\rangle\) it equals \(\langle -b,-c,-a\rangle\). A field with zero curl is called irrotational. Divergence and curl are independent pieces of information: a field can expand without rotating, rotate without expanding, or do both.
+O rotacional mede a rotação local. É o vetor das diferenças das derivadas parciais e, para \(\mathbf F=\langle ay,bz,cx\rangle\), é igual a \(\langle -b,-c,-a\rangle\). Um campo com rotacional nulo é chamado de irrotacional. O divergente e o rotacional são informações independentes: um campo pode se expandir sem girar, girar sem se expandir, ou fazer ambos.
 
-## Evaluating a Field
+## Calculando um Campo
 
-To evaluate a field, substitute the point into every component. For \(\mathbf F=\langle ay,bz,cx\rangle\) at \((x_0,y_0,z_0)\), the first component is \(ay_0\), the second is \(bz_0\) and the third is \(cx_0\). The result is a single vector, not a scalar, so keep the three components separate in the answer.
+Para calcular um campo, substitua o ponto em cada componente. Para \(\mathbf F=\langle ay,bz,cx\rangle\) em \((x_0,y_0,z_0)\), a primeira componente é \(ay_0\), a segunda é \(bz_0\) e a terceira é \(cx_0\). O resultado é um único vetor, não um escalar, então mantenha as três componentes separadas na resposta.
 
-The same field can be used to ask for a component, a magnitude or a directional derivative. Read the question carefully: a component is one number, a magnitude is a square root, and a divergence or curl is a different combination of derivatives. Checking which operation is requested is the main defence against answering the wrong question.
+O mesmo campo pode ser usado para pedir uma componente, uma magnitude ou uma derivada direcional. Leia a questão com atenção: uma componente é um número, uma magnitude é uma raiz quadrada, e um divergente ou rotacional é uma combinação diferente de derivadas. Verificar qual operação é solicitada é a principal defesa contra responder à pergunta errada.

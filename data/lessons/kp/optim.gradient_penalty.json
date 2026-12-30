@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two uses",
-    "section": "The two uses",
+    "label": "Dois usos",
+    "section": "Os dois usos",
     "subgoals": [
-      "Smooth a discriminator",
-      "Enforce a Lipschitz bound",
-      "Avoid a hard projection"
+      "Suavizar um discriminador",
+      "Impor um limite de Lipschitz",
+      "Evitar uma projeção rígida"
     ]
   },
   {
-    "label": "Discretisation",
-    "section": "The discretisation",
+    "label": "Discretização",
+    "section": "A discretização",
     "subgoals": [
-      "Sample points",
-      "Interpolate between distributions",
-      "Accept estimate variance"
+      "Amostrar pontos",
+      "Interpolar entre distribuições",
+      "Aceitar a variância da estimativa"
     ]
   },
   {
-    "label": "The weight",
-    "section": "The weight",
+    "label": "O peso",
+    "section": "O peso",
     "subgoals": [
-      "Trade constraint against objective",
-      "Avoid a violated constraint",
-      "Avoid a flattened model"
+      "Equilibrar restrição e objetivo",
+      "Evitar uma restrição violada",
+      "Evitar um modelo achatado"
     ]
   }
 ]

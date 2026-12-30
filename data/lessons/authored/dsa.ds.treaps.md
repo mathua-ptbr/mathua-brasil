@@ -1,45 +1,45 @@
-# Randomized treaps and split-merge operations
+# Treaps aleatórios e operações de divisão e junção
 
-Treaps assign random heap priorities to BST keys so tree shape matches a random insertion order and supports clean O(log n) expected split and merge. This lesson develops Randomized treaps and split-merge operations by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Os treaps atribuem prioridades de heap aleatórias às chaves de uma ABB, de modo que a forma da árvore corresponde a uma ordem de inserção aleatória e sustenta operações limpas de divisão e junção com complexidade esperada O(log n). Esta aula desenvolve os treaps aleatórios e as operações de divisão e junção fixando as definições, com foco nas equações que regem o comportamento e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Randomized treaps and split-merge operations: definitions and notation
+## Treaps aleatórios e operações de divisão e junção: definições e notação
 
-Treaps assign random heap priorities to BST keys so tree shape matches a random insertion order and supports clean O(log n) expected split and merge. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Os treaps atribuem prioridades de heap aleatórias às chaves de uma ABB, de modo que a forma da árvore corresponde a uma ordem de inserção aleatória e sustenta operações limpas de divisão e junção com complexidade esperada O(log n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Randomized treaps and split-merge operations: core result
+## Treaps aleatórios e operações de divisão e junção: resultado central
 
-The central claim for Randomized treaps and split-merge operations is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Treaps assign random heap priorities to BST keys so tree shape matches a random insertion order and supports clean O(log n) expected split and merge. The derivation below records the structural reason this works.
+A afirmação central sobre treaps aleatórios e operações de divisão e junção é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Os treaps atribuem prioridades de heap aleatórias às chaves de uma ABB, de modo que a forma da árvore corresponde a uma ordem de inserção aleatória e sustenta operações limpas de divisão e junção com complexidade esperada O(log n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Randomized treaps and split-merge operations: worked patterns
+## Treaps aleatórios e operações de divisão e junção: padrões resolvidos
 
-Practice for Randomized treaps and split-merge operations varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de treaps aleatórios e operações de divisão e junção varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e em seguida pede a quantidade resultante. Resolva primeiro o exemplo concreto e depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Randomized treaps and split-merge operations: Treaps assign random heap priorities to BST keys so tree shape matches a random insertion order and supports clean O(log n) expected split and merge.
+Treaps aleatórios e operações de divisão e junção: os treaps atribuem prioridades de heap aleatórias às chaves de uma ABB, de modo que a forma da árvore corresponde a uma ordem de inserção aleatória e sustenta operações limpas de divisão e junção com complexidade esperada O(log n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Randomized treaps and split-merge operations, every finite instance satisfies the characterization summarized here: Treaps assign random heap priorities to BST keys so tree shape matches a random insertion order and supports clean O(log n) expected split and merge.
+Sob as definições de treaps aleatórios e operações de divisão e junção, toda instância finita satisfaz a caracterização aqui resumida: os treaps atribuem prioridades de heap aleatórias às chaves de uma ABB, de modo que a forma da árvore corresponde a uma ordem de inserção aleatória e sustenta operações limpas de divisão e junção com complexidade esperada O(log n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite model for Randomized treaps and split-merge operations orders 7 distinct labeled items in a row. How many orderings are possible?
+Um modelo finito para treaps aleatórios e operações de divisão e junção ordena 7 itens rotulados distintos em uma fila. Quantas ordenações são possíveis?
 
-The answer is **5040**. The number of orderings is 7 factorial, which equals 5040.
+A resposta é **5040**. O número de ordenações é 7 fatorial, que é igual a 5040.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Randomized treaps and split-merge operations drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de treaps aleatórios e operações de divisão e junção remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Randomized treaps and split-merge operations is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em treaps aleatórios e operações de divisão e junção é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Binary search trees and Heaps, heapsort and priority queues.
+Esta aula se apoia em Árvores binárias de busca e heaps, heapsort e filas de prioridades.

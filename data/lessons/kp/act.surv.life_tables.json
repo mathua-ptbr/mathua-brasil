@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radix, deaths and one-year mortality probability",
-    "section": "Radix, deaths and one-year mortality probability",
+    "label": "Radix, mortes e probabilidade de mortalidade em um ano",
+    "section": "Raiz, mortes e probabilidade de mortalidade em um ano",
     "subgoals": [
-      "Compute $q_x=d_x/l_x$ and $l_{x+1}=l_x-d_x$ from a radix",
-      "Show that changing the radix leaves all probabilities invariant",
-      "Distinguish $d_x$ counts from $q_x$ probabilities"
+      "Calcular $q_x=d_x/l_x$ e $l_{x+1}=l_x-d_x$ a partir de uma raiz",
+      "Mostrar que alterar a raiz deixa todas as probabilidades invariantes",
+      "Distinguir as contagens $d_x$ das probabilidades $q_x$"
     ]
   },
   {
-    "label": "Deferred deaths and temporary survivorship",
-    "section": "Deferred deaths and temporary survivorship",
+    "label": "Mortes diferidas e sobrevivência temporária",
+    "section": "Mortes diferidas e sobrevivência temporária",
     "subgoals": [
-      "Form multi-year survival $l_{x+t}/l_x$ from table counts",
-      "Compute a deferred probability $(l_{x+t}-l_{x+t+u})/l_x$",
-      "Relate expected deaths in an age band to a difference of $l$ entries"
+      "Formar a sobrevivência de vários anos $l_{x+t}/l_x$ a partir das contagens da tábua",
+      "Calcular uma probabilidade diferida $(l_{x+t}-l_{x+t+u})/l_x$",
+      "Relacionar as mortes esperadas em uma faixa de idade a uma diferença de entradas $l$"
     ]
   },
   {
-    "label": "Central death rate from life table exposure",
-    "section": "Central death rate from life table exposure",
+    "label": "Taxa central de mortalidade a partir da exposição da tábua de mortalidade",
+    "section": "Taxa central de mortalidade a partir da exposição da tábua de mortalidade",
     "subgoals": [
-      "Derive the UDD exposure $L_x=l_x-d_x/2$ and central rate $m_x=d_x/L_x$",
-      "Convert between $m_x$ and $q_x$ using $q=2m/(2+m)$",
-      "Identify when UDD exposure misstates the central rate"
+      "Deduzir a exposição UDD $L_x=l_x-d_x/2$ e a taxa central $m_x=d_x/L_x$",
+      "Converter entre $m_x$ e $q_x$ usando $q=2m/(2+m)$",
+      "Identificar quando a exposição UDD distorce a taxa central"
     ]
   }
 ]

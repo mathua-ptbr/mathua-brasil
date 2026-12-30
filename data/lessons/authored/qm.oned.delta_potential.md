@@ -1,45 +1,45 @@
-# Delta-function well and barrier potentials
+# Poços e barreiras de potencial delta de Dirac
 
-A Dirac delta potential $V(x) = \lambda\delta(x)$ (attractive well for $\lambda = -\alpha < 0$; repulsive barrier for $\lambda = +\alpha > 0$) models any short-range interaction whose width is far smaller than the particle's de Broglie wavelength. Because $V = 0$ everywhere away from $x = 0$, the TISE reduces to free-particle segments joined by one slope-jump condition, yielding an exact unique bound state, exact scattering transmission across all energies and the analytically solvable Kronig-Penney crystal band model.
+Um potencial delta de Dirac $V(x) = \lambda\delta(x)$ (poço atrativo para $\lambda = -\alpha < 0$; barreira repulsiva para $\lambda = +\alpha > 0$) modela qualquer interação de curto alcance cuja largura é muito menor que o comprimento de onda de de Broglie da partícula. Como $V = 0$ em todos os pontos afastados de $x = 0$, a equação de Schrödinger independente do tempo (ESIT) se reduz a segmentos de partícula livre unidos por uma única condição de salto de inclinação, produzindo um estado ligado único exato, transmissão de espalhamento exata em todas as energias e o modelo de bandas cristalinas de Kronig-Penney, solúvel analiticamente.
 
-## Derivative discontinuity across a delta spike
+## Descontinuidade da derivada através de um pico delta
 
-Integrating the TISE across $[-\epsilon, +\epsilon]$ as $\epsilon \to 0^+$ leaves $\psi$ continuous at $x = 0$ while imposing a sharp kink $\psi'(0^+) - \psi'(0^-) = (2m\lambda/\hbar^2)\psi(0)$.
+Integrando a ESIT em $[-\epsilon, +\epsilon]$ quando $\epsilon \to 0^+$, $\psi$ permanece contínua em $x = 0$, enquanto se impõe uma quebra acentuada $\psi'(0^+) - \psi'(0^-) = (2m\lambda/\hbar^2)\psi(0)$.
 
-## Unique bound state of the attractive delta well
+## Estado ligado único do poço delta atrativo
 
-For $V(x) = -\alpha\delta(x)$ ($\alpha > 0$), normalizable decay $\psi(x) = \sqrt{\kappa}\,e^{-\kappa|x|}$ obeys $-2\kappa = -2m\alpha/\hbar^2$, fixing $\kappa = m\alpha/\hbar^2$ uniquely and giving exactly ONE bound state at $E_b = -m\alpha^2/(2\hbar^2)$ for any $\alpha > 0$.
+Para $V(x) = -\alpha\delta(x)$ ($\alpha > 0$), o decaimento normalizável $\psi(x) = \sqrt{\kappa}\,e^{-\kappa|x|}$ obedece a $-2\kappa = -2m\alpha/\hbar^2$, fixando $\kappa = m\alpha/\hbar^2$ de forma única e fornecendo exatamente UM estado ligado em $E_b = -m\alpha^2/(2\hbar^2)$ para qualquer $\alpha > 0$.
 
-## Scattering reflection and transmission
+## Reflexão e transmissão no espalhamento
 
-For $E = \hbar^2 k^2/(2m) > 0$, matching $\psi$ and the slope jump gives $T = [1 + m\alpha^2/(2\hbar^2 E)]^{-1} = E/(E + |E_b|)$ and $R = |E_b|/(E + |E_b|)$. Because only $\alpha^2$ enters, attractive wells and repulsive barriers of equal strength $|\alpha|$ transmit identically.
+Para $E = \hbar^2 k^2/(2m) > 0$, igualando $\psi$ e o salto de inclinação, obtém-se $T = [1 + m\alpha^2/(2\hbar^2 E)]^{-1} = E/(E + |E_b|)$ e $R = |E_b|/(E + |E_b|)$. Como apenas $\alpha^2$ aparece, poços atrativos e barreiras repulsivas de mesma intensidade $|\alpha|$ transmitem de forma idêntica.
 
-## Definition
+## Definição
 
-For $V(x) = \lambda\delta(x)$ with strength $\lambda = \pm\alpha$ (unit $\mathrm{J\cdot m}$ or $\mathrm{eV\cdot nm}$, dimension $M L^3 T^{-2}$),
+Para $V(x) = \lambda\delta(x)$ com intensidade $\lambda = \pm\alpha$ (unidade $\mathrm{J\cdot m}$ ou $\mathrm{eV\cdot nm}$, dimensão $M L^3 T^{-2}$),
 $$\psi(0^+) = \psi(0^-), \qquad \psi'(0^+) - \psi'(0^-) = \frac{2 m \lambda}{\hbar^2}\psi(0).$$
-For $\lambda = -\alpha < 0$, the unique bound state has $\kappa = m\alpha/\hbar^2$ ($\mathrm{m^{-1}}$), $\psi(x) = \sqrt{\kappa}\,e^{-\kappa|x|}$ and $E_b = -m\alpha^2/(2\hbar^2)$. For $E > 0$ and either sign of $\lambda = \pm\alpha$:
+Para $\lambda = -\alpha < 0$, o estado ligado único tem $\kappa = m\alpha/\hbar^2$ ($\mathrm{m^{-1}}$), $\psi(x) = \sqrt{\kappa}\,e^{-\kappa|x|}$ e $E_b = -m\alpha^2/(2\hbar^2)$. Para $E > 0$ e qualquer sinal de $\lambda = \pm\alpha$:
 $$T = \frac{E}{E + |E_b|}, \qquad R = \frac{|E_b|}{E + |E_b|}.$$
 
-## Derivation
+## Dedução
 
-Integrate $-\frac{\hbar^2}{2m}\psi'' + \lambda\delta(x)\psi = E\psi$ from $-\epsilon$ to $+\epsilon$ and take $\epsilon \to 0^+$: since $\int_{-\epsilon}^\epsilon E\psi\,\mathrm{d}x \to 0$, we obtain $\psi'(0^+) - \psi'(0^-) = (2m\lambda/\hbar^2)\psi(0)$. For $\psi = A e^{-\kappa|x|}$ with $\lambda = -\alpha$, $-\kappa A - \kappa A = -(2m\alpha/\hbar^2)A \implies \kappa = m\alpha/\hbar^2$, $E_b = -\hbar^2\kappa^2/(2m) = -m\alpha^2/(2\hbar^2)$ and normalization $|A|^2/\kappa = 1$ gives $A = \sqrt{\kappa}$. For scattering ($e^{ikx} + re^{-ikx}$ left, $t e^{ikx}$ right), $1 + r = t$ and $ik(t - 1 + r) = (2m\lambda/\hbar^2)t$ solve to $t = [1 + i m\lambda/(\hbar^2 k)]^{-1}$, giving $T = |t|^2 = E/(E + |E_b|)$.
+Integre $-\frac{\hbar^2}{2m}\psi'' + \lambda\delta(x)\psi = E\psi$ de $-\epsilon$ a $+\epsilon$ e tome $\epsilon \to 0^+$: como $\int_{-\epsilon}^\epsilon E\psi\,\mathrm{d}x \to 0$, obtemos $\psi'(0^+) - \psi'(0^-) = (2m\lambda/\hbar^2)\psi(0)$. Para $\psi = A e^{-\kappa|x|}$ com $\lambda = -\alpha$, $-\kappa A - \kappa A = -(2m\alpha/\hbar^2)A \implies \kappa = m\alpha/\hbar^2$, $E_b = -\hbar^2\kappa^2/(2m) = -m\alpha^2/(2\hbar^2)$ e a normalização $|A|^2/\kappa = 1$ fornece $A = \sqrt{\kappa}$. Para o espalhamento ($e^{ikx} + re^{-ikx}$ à esquerda, $t e^{ikx}$ à direita), $1 + r = t$ e $ik(t - 1 + r) = (2m\lambda/\hbar^2)t$ resultam em $t = [1 + i m\lambda/(\hbar^2 k)]^{-1}$, dando $T = |t|^2 = E/(E + |E_b|)$.
 
-## Worked example
+## Exemplo resolvido
 
-An attractive delta well has $|E_b| = 4.0\,\mathrm{eV}$ and $\kappa = 5.0\,\mathrm{nm^{-1}}$. Find bound-state $P(|x| \le 0.20\,\mathrm{nm})$ plus scattering $T$ and $R$ at $E = 12.0\,\mathrm{eV}$.
+Um poço delta atrativo tem $|E_b| = 4.0\,\mathrm{eV}$ e $\kappa = 5.0\,\mathrm{nm^{-1}}$. Encontre $P(|x| \le 0.20\,\mathrm{nm})$ do estado ligado, além de $T$ e $R$ no espalhamento em $E = 12.0\,\mathrm{eV}$.
 
-1. Bound interval ($\kappa a = 1.0$): $P(|x| \le 0.20\,\mathrm{nm}) = 2\kappa\int_0^a e^{-2\kappa x}\,\mathrm{d}x = 1 - e^{-2} \approx 0.8647$.
-2. Scattering: $T = 12.0/(12.0 + 4.0) = 0.75$ and $R = 1 - T = 0.25$. Unit check: $\mathrm{eV}/\mathrm{eV}$ is dimensionless and $R + T = 1$.
+1. Intervalo ligado ($\kappa a = 1.0$): $P(|x| \le 0.20\,\mathrm{nm}) = 2\kappa\int_0^a e^{-2\kappa x}\,\mathrm{d}x = 1 - e^{-2} \approx 0.8647$.
+2. Espalhamento: $T = 12.0/(12.0 + 4.0) = 0.75$ e $R = 1 - T = 0.25$. Verificação de unidades: $\mathrm{eV}/\mathrm{eV}$ é adimensional e $R + T = 1$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For $E \gg |E_b|$, $T \to 1$ and $R \to 0$; as $E \to 0^+$, $T \to 0$ and $R \to 1$ even for an attractive well. Taking a finite well of width $w \to 0$ and depth $V_0 \to \infty$ at fixed area $w V_0 = \alpha$ reproduces the delta well exactly whenever $k w \ll 1$.
+Para $E \gg |E_b|$, $T \to 1$ e $R \to 0$; quando $E \to 0^+$, $T \to 0$ e $R \to 1$, mesmo para um poço atrativo. Tomando um poço finito de largura $w \to 0$ e profundidade $V_0 \to \infty$ com área fixa $w V_0 = \alpha$, reproduz-se exatamente o poço delta sempre que $k w \ll 1$.
 
-### Common mistake
+### Erro comum
 
-Students frequently impose continuous $\psi'(0)$ (forcing $\psi \equiv 0$) or assume an attractive delta well transmits $100\%$ for all $E > 0$. In quantum scattering, an attractive delta well reflects $R = |E_b|/(E + |E_b|)$ identically to a repulsive barrier of equal $|\alpha|$.
+Os estudantes frequentemente impõem $\psi'(0)$ contínua (forçando $\psi \equiv 0$) ou supõem que um poço delta atrativo transmite $100\%$ para todo $E > 0$. No espalhamento quântico, um poço delta atrativo reflete $R = |E_b|/(E + |E_b|)$ de forma idêntica a uma barreira repulsiva de mesmo $|\alpha|$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Finite square well and bound-state parity and Probability current and local conservation.
+Esta aula se baseia em Poço quadrado finito e paridade do estado ligado e Corrente de probabilidade e conservação local.

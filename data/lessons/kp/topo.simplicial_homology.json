@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting simplices",
-    "section": "Counting simplices",
+    "label": "Contagem de simplexos",
+    "section": "Contagem de simplexos",
     "subgoals": [
-      "State the relation behind simplicial homology",
-      "Identify the data in counting simplices",
-      "Carry out the counting simplices step"
+      "Enunciar a relação por trás da homologia simplicial",
+      "Identificar os dados na contagem de simplexos",
+      "Executar a etapa de contagem de simplexos"
     ]
   },
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "State the relation behind simplicial homology",
-      "Identify the data in euler characteristic",
-      "Carry out the euler characteristic step"
+      "Enunciar a relação por trás da homologia simplicial",
+      "Identificar os dados na característica de Euler",
+      "Executar a etapa da característica de Euler"
     ]
   },
   {
-    "label": "Vertices",
-    "section": "Vertices",
+    "label": "Vértices",
+    "section": "Vértices",
     "subgoals": [
-      "State the relation behind simplicial homology",
-      "Identify the data in vertices",
-      "Carry out the vertices step"
+      "Enunciar a relação por trás da homologia simplicial",
+      "Identificar os dados nos vértices",
+      "Executar a etapa dos vértices"
     ]
   }
 ]

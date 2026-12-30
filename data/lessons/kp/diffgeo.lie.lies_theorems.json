@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Lie's three theorems using integration of Lie algebras and the correspondence with simply connected groups",
-      "Identify the ambient space, dimension and edge conditions in integration of Lie algebras and the correspondence with simply connected groups",
-      "Distinguish the intrinsic notion in Lie's three theorems from a coordinate description"
+      "Enunciar a definição dos três teoremas de Lie usando a integração de álgebras de Lie e a correspondência com grupos simplesmente conexos",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno na integração de álgebras de Lie e na correspondência com grupos simplesmente conexos",
+      "Distinguir a noção intrínseca nos três teoremas de Lie de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Lie's three theorems with every hypothesis on integration of Lie algebras and the correspondence with simply connected groups",
-      "Reconstruct the proof step for integration of Lie algebras and the correspondence with simply connected groups in Lie's three theorems",
-      "Locate where each hypothesis on integration of Lie algebras and the correspondence with simply connected groups is used in the proof"
+      "Enunciar o teorema dos três teoremas de Lie com todas as hipóteses sobre a integração de álgebras de Lie e a correspondência com grupos simplesmente conexos",
+      "Reconstruir o passo da demonstração para a integração de álgebras de Lie e a correspondência com grupos simplesmente conexos nos três teoremas de Lie",
+      "Localizar onde cada hipótese sobre a integração de álgebras de Lie e a correspondência com grupos simplesmente conexos é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Lie's three theorems step by step",
-      "Test a limiting case or counterexample for integration of Lie algebras and the correspondence with simply connected groups",
-      "Correct the misconception about integration of Lie algebras and the correspondence with simply connected groups with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para os três teoremas de Lie passo a passo",
+      "Testar um caso limite ou contraexemplo para a integração de álgebras de Lie e a correspondência com grupos simplesmente conexos",
+      "Corrigir a concepção equivocada sobre a integração de álgebras de Lie e a correspondência com grupos simplesmente conexos com condições explícitas"
     ]
   }
 ]

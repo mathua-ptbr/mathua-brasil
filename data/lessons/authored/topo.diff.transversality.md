@@ -1,21 +1,21 @@
-# Transversality
+# Transversalidade
 
-Two submanifolds are transverse when their tangent spaces span the ambient tangent space at every intersection point. The intersection is then a submanifold of predictable dimension.
+Dois subvariedades são transversais quando seus espaços tangentes geram o espaço tangente ambiente em cada ponto de interseção. A interseção é, então, uma subvariedade de dimensão previsível.
 
-## Dimension of the intersection
+## Dimensão da interseção
 
-For transverse submanifolds \(A\) and \(B\) of an \(n\)-manifold, \(\dim(A \cap B) = \dim A + \dim B - n\). Two curves in a surface meet in points when the sum equals the surface dimension.
+Para subvariedades transversais \(A\) e \(B\) de uma variedade de dimensão \(n\), \(\dim(A \cap B) = \dim A + \dim B - n\). Duas curvas em uma superfície se encontram em pontos quando a soma é igual à dimensão da superfície.
 
-## Codimension adds
+## A codimensão se soma
 
-The codimension of a transverse intersection is the sum of the codimensions. A codimension-one hypersurface meeting a curve transversely gives isolated points.
+A codimensão de uma interseção transversal é a soma das codimensões. Uma hipersuperfície de codimensão um que encontra uma curva transversalmente dá pontos isolados.
 
-## Generic position
+## Posição genérica
 
-A small perturbation makes any pair of submanifolds transverse. When the expected dimension is negative, the generic intersection is empty.
+Uma pequena perturbação torna qualquer par de subvariedades transversal. Quando a dimensão esperada é negativa, a interseção genérica é vazia.
 
-To check your understanding, add the dimensions, add the codimensions and perturb into transverse position.
+Para verificar sua compreensão, some as dimensões, some as codimensões e perturbe até a posição transversal.
 
-Transversality is the dimension count that makes intersections predictable.
+A transversalidade é a contagem de dimensões que torna as interseções previsíveis.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

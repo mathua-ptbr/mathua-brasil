@@ -1,29 +1,29 @@
 [
   {
-    "label": "A determinant that tests independence",
-    "section": "A determinant that tests independence",
+    "label": "Um determinante que testa a independência",
+    "section": "Um determinante que testa a independência",
     "subgoals": [
-      "Define the Wronskian",
-      "See it as a determinant",
-      "Say what non-zero means"
+      "Definir o wronskiano",
+      "Vê-lo como um determinante",
+      "Dizer o que significa ser diferente de zero"
     ]
   },
   {
-    "label": "The two powers case",
-    "section": "The two powers case",
+    "label": "O caso das duas potências",
+    "section": "O caso das duas potências",
     "subgoals": [
-      "Compute one by hand",
-      "See the collapse to one term",
-      "Say why the algebra cancels"
+      "Calcular um à mão",
+      "Ver o colapso para um único termo",
+      "Dizer por que a álgebra se cancela"
     ]
   },
   {
-    "label": "A non-zero value",
-    "section": "A non-zero value",
+    "label": "Um valor diferente de zero",
+    "section": "Um valor não nulo",
     "subgoals": [
-      "Evaluate at a point",
-      "State the all-or-nothing property",
-      "Note it is a property of linear equations"
+      "Calcular o valor em um ponto",
+      "Enunciar a propriedade de tudo ou nada",
+      "Observar que é uma propriedade das equações lineares"
     ]
   }
 ]

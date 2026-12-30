@@ -1,15 +1,15 @@
-# Turán's Theorem
+# Teorema de Turán
 
-**Turán's theorem:** Among all graphs on $n$ vertices that contain no $K_{r+1}$, the maximum number of edges is attained by the complete balanced $r$-partite graph $T_r(n)$.
+**Teorema de Turán:** Entre todos os grafos com $n$ vértices que não contêm $K_{r+1}$, o número máximo de arestas é atingido pelo grafo $r$-partido completo e balanceado $T_r(n)$.
 
-## The Turán graph
+## O grafo de Turán
 
-The Turán graph $T_r(n)$ has its $n$ vertices split into $r$ parts that are as equal as possible, with every pair in different parts joined. It contains no $K_{r+1}$, because a clique can use at most one vertex from each part. Its edge count is $\lfloor (1 - 1/r) n^2 / 2 \rfloor$. When $r = 2$ this is Mantel's theorem: the triangle-free extremal graph is the balanced complete bipartite graph.
+O grafo de Turán $T_r(n)$ tem seus $n$ vértices divididos em $r$ partes tão iguais quanto possível, com cada par em partes diferentes conectado. Ele não contém $K_{r+1}$, porque uma clique pode usar no máximo um vértice de cada parte. Sua contagem de arestas é $\lfloor (1 - 1/r) n^2 / 2 \rfloor$. Quando $r = 2$, este é o teorema de Mantel: o grafo extremal livre de triângulos é o grafo bipartido completo e balanceado.
 
-## Worked: K_4-free on six vertices
+## Resolvido: livre de K_4 em seis vértices
 
-Take $r = 3$ and $n = 6$. The three parts each have size two, and every pair in different parts is joined, giving $3 \cdot (2 \cdot 2) = 12$ edges. The graph has no $K_4$, because four mutually adjacent vertices would need four different parts and only three exist. The bound formula agrees: $\lfloor (1 - 1/3) \cdot 36 / 2 \rfloor = \lfloor 12 \rfloor = 12$.
+Tome $r = 3$ e $n = 6$. As três partes têm, cada uma, tamanho dois, e cada par em partes diferentes está conectado, dando $3 \cdot (2 \cdot 2) = 12$ arestas. O grafo não contém $K_4$, porque quatro vértices mutuamente adjacentes precisariam de quatro partes diferentes e só existem três. A fórmula do limite confirma: $\lfloor (1 - 1/3) \cdot 36 / 2 \rfloor = \lfloor 12 \rfloor = 12$.
 
-## The general bound and beyond
+## O limite geral e além
 
-Turán's theorem is the first extremal result: it says that forbidding one small subgraph caps the edge count and identifies the extremal graph. The formula $\lfloor (1 - 1/r) n^2 / 2 \rfloor$ grows quadratically in $n$ for fixed $r$. Forbidding a non-bipartite graph gives a similar quadratic cap, while forbidding a bipartite graph allows far more edges, a contrast made precise by the Erdős-Stone theorem.
+O teorema de Turán é o primeiro resultado extremal: ele diz que proibir um pequeno subgrafo limita a contagem de arestas e identifica o grafo extremal. A fórmula $\lfloor (1 - 1/r) n^2 / 2 \rfloor$ cresce quadraticamente em $n$ para $r$ fixo. Proibir um grafo não bipartido dá um limite quadrático semelhante, enquanto proibir um grafo bipartido permite muito mais arestas, um contraste tornado preciso pelo teorema de Erdős-Stone.

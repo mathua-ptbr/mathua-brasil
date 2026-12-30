@@ -1,17 +1,17 @@
-# Laplace transforms of periodic functions
+# Transformadas de Laplace de funções periódicas
 
-A periodic function has a Laplace transform determined by one period. The transform is a geometric series of shifted copies.
+Uma função periódica tem transformada de Laplace determinada por um período. A transformada é uma série geométrica de cópias deslocadas.
 
-## Compute a periodic transform
+## Calcular a transformada de uma função periódica
 
-Integrate the function over one period and divide by one minus the exponential of minus s times the period. The numerator is the transform of the first period. The denominator sums the repeated periods.
+Integre a função ao longo de um período e divida por um menos a exponencial de menos s vezes o período. O numerador é a transformada do primeiro período. O denominador soma os períodos repetidos.
 
-## Identify the period
+## Identificar o período
 
-The period is the smallest positive T with f of t plus T equal to f of t. Read it from the graph or the formula. The transform formula uses that T, not the frequency alone.
+O período é o menor T positivo tal que f de t mais T seja igual a f de t. Leia-o no gráfico ou na fórmula. A fórmula da transformada usa esse T, não apenas a frequência.
 
-## Invert the periodic response
+## Inverter a resposta periódica
 
-The inverse transform is a sum of shifted copies of the single-period response. The geometric series can be inverted term by term. The result is periodic with the same period.
+A transformada inversa é uma soma de cópias deslocadas da resposta de um único período. A série geométrica pode ser invertida termo a termo. O resultado é periódico com o mesmo período.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

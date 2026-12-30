@@ -1,21 +1,21 @@
-# Arboricity
+# Arboricidade
 
-## Forests
+## Florestas
 
-A forest is an acyclic graph. The arboricity of a graph is the smallest number of forests needed to cover all of its edges. Every graph has an arboricity.
+Uma floresta é um grafo acíclico. A arboricidade de um grafo é o menor número de florestas necessárias para cobrir todas as suas arestas. Todo grafo tem uma arboricidade.
 
-A forest on n vertices has at most n - 1 edges. This edge bound is the key to estimating arboricity.
+Uma floresta com n vértices tem no máximo n - 1 arestas. Esse limite de arestas é a chave para estimar a arboricidade.
 
-## The edge bound
+## O limite de arestas
 
-For any subgraph with n vertices and m edges, the arboricity is at least the ceiling of m divided by n - 1. The maximum of this bound over all subgraphs is the exact arboricity by the Nash-Williams theorem.
+Para qualquer subgrafo com n vértices e m arestas, a arboricidade é pelo menos o teto de m dividido por n - 1. O máximo desse limite sobre todos os subgrafos é a arboricidade exata, pelo teorema de Nash-Williams.
 
-Use the whole graph as one subgraph to get a quick lower bound. Dense subgraphs can raise the bound.
+Use o grafo inteiro como um subgrafo para obter um limite inferior rápido. Subgrafos densos podem elevar o limite.
 
-## Complete graphs
+## Grafos completos
 
-The complete graph K_n has arboricity equal to the ceiling of n/2. This follows from its edge count and the forest edge bound, and the bound is attainable.
+O grafo completo K_n tem arboricidade igual ao teto de n/2. Isso decorre da sua contagem de arestas e do limite de arestas de uma floresta, e o limite é atingível.
 
-A forest decomposition partitions the edges, not the vertices. The same vertex can appear in several forests.
+Uma decomposição em florestas particiona as arestas, não os vértices. O mesmo vértice pode aparecer em várias florestas.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

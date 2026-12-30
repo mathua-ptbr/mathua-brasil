@@ -1,19 +1,19 @@
-# Mirror descent
+# Descida espelhada
 
-Projected gradient measures distance with the Euclidean norm. Mirror descent measures it with a divergence chosen for the feasible set, so a probability simplex or a positive cone is handled in its own geometry.
+O gradiente projetado mede distância com a norma euclidiana. A descida espelhada a mede com uma divergência escolhida para o conjunto viável, de modo que um simplex de probabilidade ou um cone positivo é tratado em sua própria geometria.
 
-## The mirror map
+## A aplicação espelho
 
-The method maps the iterate to a dual space, takes a gradient step there, and maps back. The map is chosen so that the divergence between successive iterates is cheap and so that the feasible set becomes simple in the dual space.
+O método mapeia o iterado para um espaço dual, dá um passo de gradiente lá e mapeia de volta. A aplicação é escolhida de modo que a divergência entre iterados sucessivos seja barata e que o conjunto viável se torne simples no espaço dual.
 
-## The regret bound
+## A cota de arrependimento
 
-For a simplex the entropy divergence gives a regret that grows with the logarithm of the dimension rather than the dimension itself. That gap is the reason mirror descent appears in online learning and in experts problems.
+Para um simplex, a divergência de entropia fornece um arrependimento que cresce com o logaritmo da dimensão, e não com a dimensão em si. Essa diferença é a razão pela qual a descida espelhada aparece no aprendizado online e em problemas de especialistas.
 
-## The trade
+## O trade-off
 
-The right divergence can make a problem tractable and a wrong one makes every step an implicit subproblem. The divergence is part of the model, not an implementation detail.
+A divergência correta pode tornar um problema tratável, e uma errada faz de cada passo um subproblema implícito. A divergência é parte do modelo, não um detalhe de implementação.
 
-To check your understanding, map to the dual space, use entropy on a simplex and match divergence to the set.
+Para verificar seu entendimento, mapeie para o espaço dual, use entropia em um simplex e combine a divergência com o conjunto.
 
-Mirror descent is gradient descent in the geometry that fits the constraint set, and the choice of divergence is where the method earns its advantage.
+A descida espelhada é a descida do gradiente na geometria que se ajusta ao conjunto de restrições, e a escolha da divergência é onde o método obtém sua vantagem.

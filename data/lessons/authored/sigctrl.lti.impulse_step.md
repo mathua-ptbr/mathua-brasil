@@ -1,39 +1,39 @@
-# Unit impulse, unit step and sifting property
+# Impulso unitário, degrau unitário e propriedade de amostragem
 
-The unit impulse and unit step are the two elementary distributions that encode switching and sampling in signal processing. The impulse has unit area concentrated at a point and acts on a test function by sampling its value. The step switches on at a given time and integrates to a ramp, which connects derivative and convolution formulas.
+O impulso unitário e o degrau unitário são as duas distribuições elementares que codificam a comutação e a amostragem no processamento de sinais. O impulso tem área unitária concentrada em um ponto e atua sobre uma função de teste amostrando seu valor. O degrau é ativado em um dado instante e integra-se a uma rampa, o que conecta as fórmulas de derivada e de convolução.
 
-## Definition
+## Definição
 
-The continuous unit step is $u(t)=0$ for $t<0$ and $u(t)=1$ for $t>0$, with the value at $t=0$ fixed by convention or left unspecified. The Dirac impulse $\delta(t)$ is defined by $\int_{-\infty}^{\infty}\phi(t)\delta(t)\,dt=\phi(0)$ for every continuous test function $\phi$ at the origin and by support at $t=0$. Shifted impulses obey $\int\phi(t)\delta(t-t_0)\,dt=\phi(t_0)$ and $\int\phi(t)\delta(at-t_0)\,dt=\phi(t_0/a)/|a|$ for $a\neq0$. The discrete unit impulse is $\delta[n]=1$ at $n=0$ and zero elsewhere, and the discrete unit step is $u[n]=1$ for $n\ge0$ and zero for $n<0$.
+O degrau unitário contínuo é $u(t)=0$ para $t<0$ e $u(t)=1$ para $t>0$, com o valor em $t=0$ fixado por convenção ou deixado indefinido. O impulso de Dirac $\delta(t)$ é definido por $\int_{-\infty}^{\infty}\phi(t)\delta(t)\,dt=\phi(0)$ para toda função de teste $\phi$ contínua na origem e por ter suporte em $t=0$. Impulsos deslocados obedecem a $\int\phi(t)\delta(t-t_0)\,dt=\phi(t_0)$ e $\int\phi(t)\delta(at-t_0)\,dt=\phi(t_0/a)/|a|$ para $a\neq0$. O impulso unitário discreto é $\delta[n]=1$ em $n=0$ e zero nos demais pontos, e o degrau unitário discreto é $u[n]=1$ para $n\ge0$ e zero para $n<0$.
 
-## Sifting and sampled integrals
+## Amostragem e integrais amostradas
 
-The sifting property turns an integral against $\delta(t-t_0)$ into evaluation of the test function at $t=t_0$. For a polynomial such as $p(t)=at^2+bt+c$, the integral over all time is simply $p(t_0)$. For a scaled argument $\delta(at-t_0)$, first rewrite it as $\delta(t-t_0/a)/|a|$ and then evaluate at $t_0/a$ with the extra factor $1/|a|$.
+A propriedade de amostragem transforma uma integral contra $\delta(t-t_0)$ na avaliação da função de teste em $t=t_0$. Para um polinômio como $p(t)=at^2+bt+c$, a integral ao longo de todo o tempo é simplesmente $p(t_0)$. Para um argumento escalonado $\delta(at-t_0)$, primeiro reescreva-o como $\delta(t-t_0/a)/|a|$ e depois calcule o valor em $t_0/a$ com o fator extra $1/|a|$.
 
-## Steps, impulses and integration
+## Degraus, impulsos e integração
 
-In the distributional sense the derivative of $u(t)$ is $\delta(t)$, and $\int_{-\infty}^{T}\delta(t-t_0)\,dt=u(T-t_0)$ for $t_0\neq T$. A signal composed of a step of height $A$ and an impulse of weight $B$ at $t_0$ integrates to $AT+B$ at any endpoint $T>t_0$. In discrete time, accumulating a block of height $A$ of length $M$ plus an impulse of weight $B$ gives $AM+B$ once the upper limit reaches the whole support.
+No sentido das distribuições, a derivada de $u(t)$ é $\delta(t)$, e $\int_{-\infty}^{T}\delta(t-t_0)\,dt=u(T-t_0)$ para $t_0\neq T$. Um sinal composto por um degrau de altura $A$ e um impulso de peso $B$ em $t_0$ integra-se a $AT+B$ em qualquer extremo $T>t_0$. No tempo discreto, acumular um bloco de altura $A$ de comprimento $M$ mais um impulso de peso $B$ resulta em $AM+B$ assim que o limite superior alcança todo o suporte.
 
-## Causality and initial-value conventions
+## Causalidade e convenções de valor inicial
 
-The step and impulse are causal distributions because their support lies on $t\ge0$ or $n\ge0$. Different textbooks assign different values to $u(0)$, and the value at a single point does not change any integral. The practical test for a causal impulse response is that it vanishes for negative time, not that it has a particular value at the origin.
+O degrau e o impulso são distribuições causais porque seu suporte está em $t\ge0$ ou $n\ge0$. Diferentes livros didáticos atribuem valores distintos a $u(0)$, e o valor em um único ponto não altera nenhuma integral. O teste prático para uma resposta ao impulso causal é que ela se anula para tempos negativos, e não que tenha um valor particular na origem.
 
-## Derivation
+## Dedução
 
-Approximate $\delta(t)$ by narrow rectangular pulses of height $1/\epsilon$ and width $\epsilon$ centered at zero. Integrating a continuous function $\phi(t)$ against this pulse gives the average of $\phi$ over an interval of width $\epsilon$, which tends to $\phi(0)$ as $\epsilon\to0^+$. A change of variable $u=at$ in $\int\phi(t)\delta(at-t_0)\,dt$ produces the Jacobian factor $1/|a|$ and places the sample at $t=t_0/a$. Integrating $\delta(t-t_0)$ from $-\infty$ to $T$ accumulates zero until the impulse enters the interval and then one unit thereafter, which is the shifted unit step.
+Aproxime $\delta(t)$ por pulsos retangulares estreitos de altura $1/\epsilon$ e largura $\epsilon$ centrados em zero. Integrar uma função contínua $\phi(t)$ contra esse pulso fornece a média de $\phi$ em um intervalo de largura $\epsilon$, que tende a $\phi(0)$ quando $\epsilon\to0^+$. Uma mudança de variável $u=at$ em $\int\phi(t)\delta(at-t_0)\,dt$ produz o fator jacobiano $1/|a|$ e coloca a amostra em $t=t_0/a$. Integrar $\delta(t-t_0)$ de $-\infty$ a $T$ acumula zero até que o impulso entre no intervalo e, em seguida, uma unidade a partir daí, o que é o degrau unitário deslocado.
 
-## Worked example
+## Exemplo resolvido
 
-Evaluate $\int_{-\infty}^{\infty}(3t^2-2t+1)\delta(t-4)\,dt$. Sifting samples the polynomial at $t=4$, giving $3(16)-2(4)+1=48-8+1=41$. Next, for $x(t)=4u(t)+5\delta(t-2)$, integrate from $-\infty$ to 7: the step contributes $4\times7=28$ and the impulse contributes 5, so the total is 33. In discrete time, $x[k]=2$ on $0\le k\le4$ plus $3\delta[k-2]$ has accumulated sum $2\times5+3=13$ at any upper index at least four.
+Calcule $\int_{-\infty}^{\infty}(3t^2-2t+1)\delta(t-4)\,dt$. A amostragem avalia o polinômio em $t=4$, resultando em $3(16)-2(4)+1=48-8+1=41$. Em seguida, para $x(t)=4u(t)+5\delta(t-2)$, integre de $-\infty$ a 7: o degrau contribui com $4\times7=28$ e o impulso contribui com 5, de modo que o total é 33. No tempo discreto, $x[k]=2$ em $0\le k\le4$ mais $3\delta[k-2]$ tem soma acumulada $2\times5+3=13$ em qualquer índice superior pelo menos igual a quatro.
 
-## Counterexample
+## Contraexemplo
 
-A tempting claim is $\int f(t)\delta(2t-4)\,dt=f(4)$. The scaled impulse satisfies $\delta(2t-4)=\delta(t-2)/2$, so the integral equals $f(2)/2$. For $f(t)=t^2$ the true value is 2 while the naive evaluation at $t=4$ gives 16, showing that ignoring the scale factor is invalid.
+Uma afirmação tentadora é $\int f(t)\delta(2t-4)\,dt=f(4)$. O impulso escalonado satisfaz $\delta(2t-4)=\delta(t-2)/2$, então a integral é igual a $f(2)/2$. Para $f(t)=t^2$ o valor verdadeiro é 2, enquanto a avaliação ingênua em $t=4$ dá 16, mostrando que ignorar o fator de escala é inválido.
 
-### Common mistake
+### Erro comum
 
-The most common error is dropping the $1/|a|$ factor when the impulse argument is scaled, or flipping the sign of the impulse weight when moving it across an integral. Another error is treating $\delta(t)$ as an ordinary function with value infinity at zero instead of using its sampling property.
+O erro mais comum é omitir o fator $1/|a|$ quando o argumento do impulso está escalonado, ou inverter o sinal do peso do impulso ao movê-lo através de uma integral. Outro erro é tratar $\delta(t)$ como uma função comum com valor infinito em zero, em vez de usar sua propriedade de amostragem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Continuous and discrete signals, energy and power. It prepares Linearity, time invariance and memory and Continuous-time convolution integrals.
+Esta aula se apoia em Sinais contínuos e discretos, energia e potência. Ela prepara Linearidade, invariância no tempo e memória e Integrais de convolução em tempo contínuo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degrees on the diagonal",
-    "section": "Degrees on the diagonal",
+    "label": "Graus na diagonal",
+    "section": "Graus na diagonal",
     "subgoals": [
-      "Place the degrees on the diagonal",
-      "Put -1 on each edge entry",
-      "Verify the row sums are zero"
+      "Colocar os graus na diagonal",
+      "Colocar -1 em cada entrada de aresta",
+      "Verificar que as somas das linhas são zero"
     ]
   },
   {
-    "label": "Worked: zero eigenvalues",
-    "section": "Worked: zero eigenvalues",
+    "label": "Resolvido: autovalores nulos",
+    "section": "Resolvido: autovalores nulos",
     "subgoals": [
-      "Build the kernel from component indicators",
-      "Count the connected components",
-      "Match the multiplicity to the count"
+      "Construir o núcleo a partir dos indicadores de componentes",
+      "Contar as componentes conexas",
+      "Relacionar a multiplicidade com a contagem"
     ]
   },
   {
-    "label": "Using the Laplacian",
-    "section": "Using the Laplacian",
+    "label": "Usando a laplaciana",
+    "section": "Usando a laplaciana",
     "subgoals": [
-      "Read a spanning-tree count from a cofactor",
-      "Order the Laplacian eigenvalues",
-      "Use the second one as connectivity"
+      "Obter uma contagem de árvores geradoras a partir de um cofator",
+      "Ordenar os autovalores da laplaciana",
+      "Usar o segundo deles como conectividade"
     ]
   }
 ]

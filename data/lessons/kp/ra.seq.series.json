@@ -1,48 +1,48 @@
 [
   {
-    "label": "Partial sums",
-    "section": "Partial sums",
+    "label": "Somas parciais",
+    "section": "Somas parciais",
     "subgoals": [
-      "Define the partial sums",
-      "Form their sequence",
-      "Recognise the sum as their limit"
+      "Definir as somas parciais",
+      "Formar sua sequência",
+      "Reconhecer a soma como seu limite"
     ],
     "visual": {
       "type": "analysis.lab",
-      "title": "Partial sums approach the limit",
-      "caption": "The partial sums add one term at a time. Their sequence is plotted in green and its limit is the sum of the series.",
+      "title": "As somas parciais se aproximam do limite",
+      "caption": "As somas parciais adicionam um termo de cada vez. Sua sequência é representada em verde e seu limite é a soma da série.",
       "params": {
         "mode": "series",
         "sequence": "reciprocal"
       },
       "predict": {
-        "question": "What happens to the partial sums of 1/n?",
+        "question": "O que acontece com as somas parciais de 1/n?",
         "options": [
-          "They converge to 1",
-          "They grow without bound",
-          "They alternate"
+          "Elas convergem para 1",
+          "Elas crescem sem limite",
+          "Elas alternam"
         ],
         "answer": 1,
-        "explain": "The harmonic series diverges, so its partial sums grow without bound even though the terms tend to zero."
+        "explain": "A série harmônica diverge, então suas somas parciais crescem sem limite, mesmo que os termos tendam a zero."
       }
     }
   },
   {
-    "label": "Worked: the geometric series",
-    "section": "Worked: the geometric series",
+    "label": "Resolvido: a série geométrica",
+    "section": "Resolvido: a série geométrica",
     "subgoals": [
-      "Subtract the shifted partial sum",
-      "Isolate the remainder",
-      "Send the remainder to zero"
+      "Subtrair a soma parcial deslocada",
+      "Isolar o resto",
+      "Fazer o resto tender a zero"
     ]
   },
   {
-    "label": "The divergence test",
-    "section": "The divergence test",
+    "label": "O teste da divergência",
+    "section": "O teste da divergência",
     "subgoals": [
-      "Express the term as a difference of partial sums",
-      "Use convergence of the partial sums",
-      "Recall the harmonic counterexample"
+      "Expressar o termo como diferença de somas parciais",
+      "Usar a convergência das somas parciais",
+      "Lembrar o contraexemplo harmônico"
     ]
   }
 ]

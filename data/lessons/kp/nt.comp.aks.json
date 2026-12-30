@@ -1,29 +1,29 @@
 [
   {
-    "label": "The identity",
-    "section": "The identity",
+    "label": "A identidade",
+    "section": "A identidade",
     "subgoals": [
-      "Raise the polynomial",
-      "Reduce modulo n",
-      "Check a range of shifts"
+      "Elevar o polinômio",
+      "Reduzir módulo n",
+      "Verificar uma faixa de deslocamentos"
     ]
   },
   {
-    "label": "The modulus",
-    "section": "The modulus",
+    "label": "O módulo",
+    "section": "O módulo",
     "subgoals": [
-      "Choose r",
-      "Reduce the degree",
-      "Bound the checks"
+      "Escolher r",
+      "Reduzir o grau",
+      "Limitar as verificações"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "State the exponent",
-      "Compare with Miller-Rabin",
-      "Explain the tradeoff"
+      "Enunciar o expoente",
+      "Comparar com Miller-Rabin",
+      "Explicar o compromisso"
     ]
   }
 ]

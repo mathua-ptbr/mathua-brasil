@@ -1,29 +1,29 @@
 [
   {
-    "label": "Oscillation at a point",
-    "section": "Oscillation at a point",
+    "label": "Oscilação em um ponto",
+    "section": "Oscilação em um ponto",
     "subgoals": [
-      "Take the infimum over neighbourhoods",
-      "Compare the two one-sided limits",
-      "Compute the oscillation of a jump"
+      "Tomar o ínfimo sobre as vizinhanças",
+      "Comparar os dois limites laterais",
+      "Calcular a oscilação de um salto"
     ]
   },
   {
-    "label": "Discontinuities as oscillation",
-    "section": "Discontinuities as oscillation",
+    "label": "Descontinuidades como oscilação",
+    "section": "Descontinuidades como oscilação",
     "subgoals": [
-      "State the oscillation criterion",
-      "Classify a removable discontinuity",
-      "Classify a jump discontinuity"
+      "Enunciar o critério de oscilação",
+      "Classificar uma descontinuidade removível",
+      "Classificar uma descontinuidade de salto"
     ]
   },
   {
-    "label": "Oscillation and integrability",
-    "section": "Oscillation and integrability",
+    "label": "Oscilação e integrabilidade",
+    "section": "Oscilação e integrabilidade",
     "subgoals": [
-      "Bound the oscillation on a partition",
-      "Relate oscillation to Riemann sums",
-      "Show continuity at almost every point"
+      "Limitar a oscilação em uma partição",
+      "Relacionar a oscilação às somas de Riemann",
+      "Mostrar a continuidade em quase todo ponto"
     ]
   }
 ]

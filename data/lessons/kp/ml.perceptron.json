@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one forward computation",
-    "section": "Worked: one forward computation",
+    "label": "Resolvido: uma computação direta",
+    "section": "Resolvido: uma computação direta",
     "subgoals": [
-      "Form the dot product of weights and inputs",
-      "Add the bias to shift the boundary",
-      "Apply the step activation"
+      "Formar o produto escalar dos pesos e das entradas",
+      "Somar o viés para deslocar a fronteira",
+      "Aplicar a ativação degrau"
     ]
   },
   {
-    "label": "Worked: why XOR needs more",
-    "section": "Worked: why XOR needs more",
+    "label": "Resolvido: por que o XOR precisa de mais",
+    "section": "Resolvido: por que o XOR precisa de mais",
     "subgoals": [
-      "Separate AND with one line",
-      "Show no line separates XOR",
-      "Stack perceptrons into a hidden layer"
+      "Separar o AND com uma reta",
+      "Mostrar que nenhuma reta separa o XOR",
+      "Empilhar perceptrons em uma camada oculta"
     ]
   },
   {
-    "label": "When the step is not enough",
-    "section": "When the step is not enough",
+    "label": "Quando o degrau não é suficiente",
+    "section": "Quando o degrau não é suficiente",
     "subgoals": [
-      "Spot the zero gradient of the step",
-      "Swap in sigmoid or ReLU",
-      "Keep the weighted-sum front end"
+      "Identificar o gradiente nulo do degrau",
+      "Trocar por sigmoide ou ReLU",
+      "Manter a soma ponderada na entrada"
     ]
   }
 ]

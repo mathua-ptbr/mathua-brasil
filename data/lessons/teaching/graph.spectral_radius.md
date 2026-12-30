@@ -1,15 +1,15 @@
-# The Spectral Radius
+# O raio espectral
 
-**Spectral radius:** The spectral radius of a graph is the largest absolute value of an eigenvalue of its adjacency matrix. For a connected graph this is the largest eigenvalue itself.
+**Raio espectral:** O raio espectral de um grafo é o maior valor absoluto de um autovalor de sua matriz de adjacência. Para um grafo conexo, este é o próprio maior autovalor.
 
-## The largest eigenvalue
+## O maior autovalor
 
-The spectral radius $\rho$ is at least the average degree and at most the maximum degree, by the Perron-Frobenius theorem for nonnegative matrices. When the graph is connected, the eigenvector for $\rho$ can be chosen with all entries positive, and $\rho$ is a simple eigenvalue. The spectral radius therefore measures the long-run growth of walks: the number of walks of length $k$ grows like $\rho^k$.
+O raio espectral $\rho$ é pelo menos o grau médio e no máximo o grau máximo, pelo teorema de Perron-Frobenius para matrizes não negativas. Quando o grafo é conexo, o autovetor associado a $\rho$ pode ser escolhido com todas as entradas positivas, e $\rho$ é um autovalor simples. O raio espectral, portanto, mede o crescimento de longo prazo dos passeios: o número de passeios de comprimento $k$ cresce como $\rho^k$.
 
-## Worked: regular graphs
+## Resolvido: grafos regulares
 
-A $d$-regular graph has the all-ones vector as an eigenvector with eigenvalue $d$, and every other eigenvalue is at most $d$ in absolute value, so the spectral radius is exactly $d$. This settles many families at once: $K_n$ is $(n-1)$-regular with spectral radius $n - 1$, every cycle $C_n$ is 2-regular with spectral radius two, and the Petersen graph is 3-regular with spectral radius three. The complete bipartite graph $K_{4,4}$ is 4-regular, so its spectral radius is four.
+Um grafo $d$-regular tem o vetor de todos os uns como autovetor com autovalor $d$, e todo outro autovalor tem valor absoluto no máximo $d$, de modo que o raio espectral é exatamente $d$. Isso resolve muitas famílias de uma só vez: $K_n$ é $(n-1)$-regular com raio espectral $n - 1$, todo ciclo $C_n$ é 2-regular com raio espectral dois, e o grafo de Petersen é 3-regular com raio espectral três. O grafo bipartido completo $K_{4,4}$ é 4-regular, então seu raio espectral é quatro.
 
-## Perron-Frobenius and bounds
+## Perron-Frobenius e cotas
 
-Equality in $\rho \ge$ average degree holds precisely for a regular component, and $\rho = $ maximum degree holds precisely when the component with the maximum degree is regular. The spectral radius controls mixing and expansion: a small gap between $\rho$ and the second eigenvalue means a well-mixed graph, and this is the adjacency-matrix counterpart of the Laplacian's algebraic connectivity.
+A igualdade em $\rho \ge$ grau médio vale precisamente para uma componente regular, e $\rho = $ grau máximo vale precisamente quando a componente com o grau máximo é regular. O raio espectral controla a mistura e a expansão: uma diferença pequena entre $\rho$ e o segundo autovalor significa um grafo bem misturado, e este é o análogo, para a matriz de adjacência, da conectividade algébrica do laplaciano.

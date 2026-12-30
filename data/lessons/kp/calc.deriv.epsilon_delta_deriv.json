@@ -1,29 +1,29 @@
 [
   {
-    "label": "The precise statement",
-    "section": "The precise statement",
+    "label": "O enunciado preciso",
+    "section": "A afirmação precisa",
     "subgoals": [
-      "Fix a tolerance for the quotient",
-      "Find the distance that achieves it",
-      "Exclude the point itself"
+      "Fixar uma tolerância para o quociente",
+      "Encontrar a distância que a satisfaz",
+      "Excluir o próprio ponto"
     ]
   },
   {
-    "label": "What differentiability gives",
-    "section": "What differentiability gives",
+    "label": "O que a diferenciabilidade fornece",
+    "section": "O que a diferenciabilidade fornece",
     "subgoals": [
-      "Write the change as slope times step plus error",
-      "Send the step to zero for continuity",
-      "Keep corner cases as counterexamples"
+      "Escrever a variação como inclinação vezes passo mais erro",
+      "Fazer o passo tender a zero para obter a continuidade",
+      "Manter os casos de bico como contraexemplos"
     ]
   },
   {
-    "label": "One-sided and two-sided limits",
-    "section": "One-sided and two-sided limits",
+    "label": "Limites laterais e bilaterais",
+    "section": "Limites laterais e bilaterais",
     "subgoals": [
-      "Think of a corner with two slopes",
-      "See the two-sided limit disagree",
-      "Rule out the derivative"
+      "Pensar em um bico com duas inclinações",
+      "Ver que o limite bilateral não coincide",
+      "Descartar a existência da derivada"
     ]
   }
 ]

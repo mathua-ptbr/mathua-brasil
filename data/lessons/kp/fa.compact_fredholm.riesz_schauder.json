@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fredholm alternative and spectrum of compact operators",
-    "section": "Fredholm alternative and spectrum of compact operators",
+    "label": "Alternativa de Fredholm e espectro de operadores compactos",
+    "section": "Alternativa de Fredholm e espectro de operadores compactos",
     "subgoals": [
-      "State the Fredholm alternative for I-K with K compact",
-      "Prove finite multiplicity of nonzero eigenvalues using compactness",
-      "Compute kernel and cokernel dimensions for I-K"
+      "Enunciar a alternativa de Fredholm para I-K com K compacto",
+      "Provar a multiplicidade finita dos autovalores não nulos usando a compacidade",
+      "Calcular as dimensões do núcleo e do conúcleo de I-K"
     ]
   },
   {
-    "label": "Resolvent gaps and isolated eigenvalues",
-    "section": "Resolvent gaps and isolated eigenvalues",
+    "label": "Lacunas do resolvente e autovalores isolados",
+    "section": "Lacunas do resolvente e autovalores isolados",
     "subgoals": [
-      "Locate the nearest nonzero eigenvalue to 1/d for diag(1/n)",
-      "Compute the resolvent gap reciprocal d(d+1)",
-      "Explain why zero is the only accumulation point"
+      "Localizar o autovalor não nulo mais próximo de 1/d para diag(1/n)",
+      "Calcular o recíproco da lacuna do resolvente d(d+1)",
+      "Explicar por que zero é o único ponto de acumulação"
     ]
   },
   {
-    "label": "Multiplicity sums and eigenvalue counting",
-    "section": "Multiplicity sums and eigenvalue counting",
+    "label": "Somas de multiplicidades e contagem de autovalores",
+    "section": "Somas de multiplicidades e contagem de autovalores",
     "subgoals": [
-      "Count multiplicities of eigenvalues above a threshold",
-      "Sum an arithmetic series of multiplicities",
-      "Check consistency of the counting with compactness"
+      "Contar as multiplicidades dos autovalores acima de um limiar",
+      "Somar uma série aritmética de multiplicidades",
+      "Verificar a consistência da contagem com a compacidade"
     ]
   }
 ]

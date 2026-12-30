@@ -1,19 +1,19 @@
-# The Legendre transform
+# A transformada de Legendre
 
-The Legendre transform replaces a function of a rate by a function of its conjugate slope. In mechanics it turns the Lagrangian into the Hamiltonian and exchanges velocities for momenta.
+A transformada de Legendre substitui uma função de uma taxa por uma função de sua inclinação conjugada. Na mecânica, ela transforma a lagrangiana na hamiltoniana e troca velocidades por momentos.
 
-## Definition
+## Definição
 
-The conjugate variable is the derivative of the original function. The transform is the product of the conjugate variable and the original argument minus the original function, evaluated at the argument that produces that conjugate.
+A variável conjugada é a derivada da função original. A transformada é o produto da variável conjugada pelo argumento original menos a função original, calculada no argumento que produz essa conjugada.
 
-## Involutivity
+## Involutividade
 
-Applying the transform twice returns the original function when it is convex. The transform is therefore an involution on convex functions, which is why the Lagrangian and Hamiltonian pictures are equivalent rather than one being more fundamental.
+Aplicar a transformada duas vezes retorna a função original quando ela é convexa. A transformada é, portanto, uma involução sobre funções convexas, e é por isso que as descrições lagrangiana e hamiltoniana são equivalentes, em vez de uma ser mais fundamental que a outra.
 
-## Mechanics
+## Mecânica
 
-The momentum is the derivative of the Lagrangian with respect to velocity. The Hamiltonian is momentum times velocity minus the Lagrangian, and the velocity is eliminated in favour of the momentum.
+O momento é a derivada da lagrangiana em relação à velocidade. A hamiltoniana é o momento vezes a velocidade menos a lagrangiana, e a velocidade é eliminada em favor do momento.
 
-To check your understanding, compute the conjugate variable, apply the transform again and identify the momentum.
+Para verificar sua compreensão, calcule a variável conjugada, aplique a transformada novamente e identifique o momento.
 
-The transform is the reason a mechanical system can be described by second-order equations in position or by first-order equations in phase space.
+A transformada é a razão pela qual um sistema mecânico pode ser descrito por equações de segunda ordem na posição ou por equações de primeira ordem no espaço de fase.

@@ -1,17 +1,17 @@
-# Linear programming standard form
+# Forma padrão de programação linear
 
-Standard form writes a linear program with a minimizing objective, equality constraints and non-negative variables. Any linear program can be rewritten this way by adding slack variables, splitting free variables and flipping the sign of a maximizing objective. The rewrite is mechanical, and it is what lets one solver accept every model.
+A forma padrão escreve um programa linear com objetivo de minimização, restrições de igualdade e variáveis não negativas. Qualquer programa linear pode ser reescrito dessa forma adicionando variáveis de folga, dividindo variáveis livres e invertendo o sinal de um objetivo de maximização. A reescrita é mecânica, e é o que permite que um único solver aceite todos os modelos.
 
-## Converting a model
+## Convertendo um modelo
 
-Turn a maximizing objective into a minimizing one by negating its coefficients. Turn an inequality into an equality by adding a slack variable with the right sign. Replace a free variable with the difference of two non-negative variables. Each move changes the matrix and keeps the set of attainable objective values the same.
+Transforme um objetivo de maximização em um de minimização negando seus coeficientes. Transforme uma inequação em uma igualdade adicionando uma variável de folga com o sinal correto. Substitua uma variável livre pela diferença de duas variáveis não negativas. Cada movimento altera a matriz e mantém o mesmo conjunto de valores atingíveis para o objetivo.
 
-## Reading the matrix
+## Lendo a matriz
 
-The constraint matrix has one row per equality and one column per variable, including slacks. The right-hand side is non-negative in standard form. The objective row lists the costs of every column. Reading the matrix back into a model is a check that the conversion preserved the meaning.
+A matriz de restrições tem uma linha por igualdade e uma coluna por variável, incluindo as folgas. O lado direito é não negativo na forma padrão. A linha do objetivo lista os custos de cada coluna. Ler a matriz de volta para um modelo é uma verificação de que a conversão preservou o significado.
 
-## Counting basic variables
+## Contando variáveis básicas
 
-A basic solution sets enough variables to zero that the remaining square system can be solved. The number of basic variables equals the number of equality constraints, and the number of non-basic variables is the total number of columns minus that number. This count is what makes the simplex method finite: there are finitely many bases.
+Uma solução básica zera variáveis suficientes para que o sistema quadrado restante possa ser resolvido. O número de variáveis básicas é igual ao número de restrições de igualdade, e o número de variáveis não básicas é o total de colunas menos esse número. Essa contagem é o que torna o método simplex finito: há um número finito de bases.
 
-Standard form is the interface between a model and a solver. Converting correctly is a prerequisite for every duality and simplex statement that follows.
+A forma padrão é a interface entre um modelo e um solver. Converter corretamente é pré-requisito para toda afirmação de dualidade e de simplex que se segue.

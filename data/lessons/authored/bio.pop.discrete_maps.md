@@ -1,37 +1,37 @@
-# Discrete-time Ricker and Beverton-Holt models
+# Modelos de Ricker e Beverton-Holt em tempo discreto
 
-Many populations reproduce in non-overlapping generations, so abundance is updated by a difference equation rather than a differential equation. The Ricker map allows overcompensation at high density and the Beverton-Holt map produces monotone compensation toward carrying capacity. Both have positive fixed points whose local stability is controlled by a derivative or multiplier.
+Muitas populações se reproduzem em gerações não sobrepostas, de modo que a abundância é atualizada por uma equação de diferenças em vez de uma equação diferencial. O mapa de Ricker permite sobrecompensação em alta densidade e o mapa de Beverton-Holt produz compensação monótona em direção à capacidade de suporte. Ambos têm pontos fixos positivos cuja estabilidade local é controlada por uma derivada ou multiplicador.
 
-## Model assumptions
+## Hipóteses do modelo
 
-A discrete map has the form $N_{t+1}=F(N_t)$ with $N_t \ge 0$ and $t$ an integer generation. The Ricker map is $N_{t+1}=N_t e^{r(1-N_t/K)}$ with $r>0$ and $K>0$. The Beverton-Holt map is $N_{t+1}=\frac{RN_t}{1+(R-1)N_t/K}$ with $R>1$ and $K>0$. Populations are closed, all individuals reproduce at the same discrete census and parameters are constant.
+Um mapa discreto tem a forma $N_{t+1}=F(N_t)$ com $N_t \ge 0$ e $t$ uma geração inteira. O mapa de Ricker é $N_{t+1}=N_t e^{r(1-N_t/K)}$ com $r>0$ e $K>0$. O mapa de Beverton-Holt é $N_{t+1}=\frac{RN_t}{1+(R-1)N_t/K}$ com $R>1$ e $K>0$. As populações são fechadas, todos os indivíduos se reproduzem no mesmo censo discreto e os parâmetros são constantes.
 
-## Derivation
+## Dedução
 
-### Ricker map and density-dependent survival
+### Mapa de Ricker e sobrevivência dependente da densidade
 
-In the Ricker map $F(N)=N e^{r(1-N/K)}$. At low density $F(N)/N\approx e^r>1$, so the population grows; at $N=K$ the factor $e^{r(1-1)}=1$ gives $F(K)=K$. Unlike the continuous logistic equation, the map is not monotone in $N$ for all $r$: differentiating $F'(N)=e^{r(1-N/K)}(1-rN/K)$ shows $F'$ becomes negative when $N>K/r$, so large densities can crash the next generation. This overcompensation is biologically plausible when a huge cohort depletes food for survivors.
+No mapa de Ricker $F(N)=N e^{r(1-N/K)}$. Em baixa densidade $F(N)/N\approx e^r>1$, então a população cresce; em $N=K$ o fator $e^{r(1-1)}=1$ dá $F(K)=K$. Diferentemente da equação logística contínua, o mapa não é monótono em $N$ para todo $r$: derivando $F'(N)=e^{r(1-N/K)}(1-rN/K)$ mostra que $F'$ se torna negativa quando $N>K/r$, de modo que densidades grandes podem derrubar a próxima geração. Essa sobrecompensação é biologicamente plausível quando uma coorte enorme esgota o alimento dos sobreviventes.
 
-## Beverton-Holt map and compensation
+## Mapa de Beverton-Holt e compensação
 
-The Beverton-Holt map $F(N)=\frac{RN}{1+(R-1)N/K}$ has fixed point $K$ because $F(K)=\frac{RK}{1+R-1}=K$. Its derivative is $F'(N)=\frac{R}{[1+(R-1)N/K]^2}$. At $N=0$ the derivative is $R>1$ and at $N=K$ it is $F'(K)=\frac{R}{R^2}=\frac{1}{R}\in(0,1)$. Thus $K$ is locally stable for every $R>1$ and the map is increasing, so there are no cycles or chaos. The low-density multiplication factor is $R$ while the asymptotic ceiling is $K$. Compared with Ricker, Beverton-Holt assumes scramble competition without overcompensatory crashes.
+O mapa de Beverton-Holt $F(N)=\frac{RN}{1+(R-1)N/K}$ tem ponto fixo $K$ porque $F(K)=\frac{RK}{1+R-1}=K$. Sua derivada é $F'(N)=\frac{R}{[1+(R-1)N/K]^2}$. Em $N=0$ a derivada é $R>1$ e em $N=K$ é $F'(K)=\frac{R}{R^2}=\frac{1}{R}\in(0,1)$. Assim, $K$ é localmente estável para todo $R>1$ e o mapa é crescente, de modo que não há ciclos nem caos. O fator de multiplicação em baixa densidade é $R$, enquanto o teto assintótico é $K$. Em comparação com Ricker, Beverton-Holt supõe competição por scramble sem colapsos sobrecompensatórios.
 
-## Fixed points and multipliers of discrete maps
+## Pontos fixos e multiplicadores de mapas discretos
 
-For a one-dimensional map $N_{t+1}=F(N_t)$ a fixed point $N^*$ satisfies $F(N^*)=N^*$. If $N_t=N^*+\epsilon_t$ with small $\epsilon_t$, Taylor expansion gives $\epsilon_{t+1}=F'(N^*)\epsilon_t+O(\epsilon_t^2)$. The multiplier $\mu=F'(N^*)$ controls local stability: $|\mu|<1$ attracts nearby orbits and $|\mu|>1$ repels them. For Ricker at $N^*=K$, $F'(K)=1-r$. Therefore $K$ is locally stable when $|1-r|<1$, that is $0<r<2$, neutral at $r=2$ and unstable for $r>2$. This is why Ricker can produce oscillations and chaos whereas Beverton-Holt stays stable.
+Para um mapa unidimensional $N_{t+1}=F(N_t)$ um ponto fixo $N^*$ satisfaz $F(N^*)=N^*$. Se $N_t=N^*+\epsilon_t$ com $\epsilon_t$ pequeno, a expansão de Taylor dá $\epsilon_{t+1}=F'(N^*)\epsilon_t+O(\epsilon_t^2)$. O multiplicador $\mu=F'(N^*)$ controla a estabilidade local: $|\mu|<1$ atrai órbitas próximas e $|\mu|>1$ as repele. Para Ricker em $N^*=K$, $F'(K)=1-r$. Portanto $K$ é localmente estável quando $|1-r|<1$, isto é $0<r<2$, neutro em $r=2$ e instável para $r>2$. É por isso que Ricker pode produzir oscilações e caos, enquanto Beverton-Holt permanece estável.
 
-## Worked example
+## Exemplo resolvido
 
-For the Beverton-Holt map with $R=4$, $K=500$ and $N_0=100$, the next generation is $N_1=\frac{4\cdot 100}{1+3\cdot 100/500}=\frac{400}{1.6}=250$. The next is $N_2=\frac{4\cdot 250}{1+3\cdot 250/500}=\frac{1000}{2.5}=400$, approaching $K=500$. For the Ricker map with $r=1$, $K=500$ and $N_0=100$, $N_1=100 e^{1(1-0.2)}=100e^{0.8}\approx 222.55$. Its fixed-point multiplier is $1-r=0$, so local perturbations around $K$ vanish in one linear step.
+Para o mapa de Beverton-Holt com $R=4$, $K=500$ e $N_0=100$, a próxima geração é $N_1=\frac{4\cdot 100}{1+3\cdot 100/500}=\frac{400}{1.6}=250$. A seguinte é $N_2=\frac{4\cdot 250}{1+3\cdot 250/500}=\frac{1000}{2.5}=400$, aproximando-se de $K=500$. Para o mapa de Ricker com $r=1$, $K=500$ e $N_0=100$, $N_1=100 e^{1(1-0.2)}=100e^{0.8}\approx 222.55$. Seu multiplicador no ponto fixo é $1-r=0$, de modo que perturbações locais em torno de $K$ desaparecem em um passo linear.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-A common false claim is that every positive discrete population map converges to its fixed point. For Ricker with $r=3$ the multiplier at $K$ is $1-3=-2$, whose magnitude exceeds one, so $K$ is unstable and the orbit can enter a two-cycle or chaos. Another misuse is to apply the continuous logistic formula to Ricker data: the maps have different underlying mechanisms. Finally, computing the multiplier as $F(N)/N$ instead of $F'(N)$ gives the per-capita growth factor, not the local stability derivative.
+Uma afirmação falsa comum é que todo mapa populacional discreto positivo converge para seu ponto fixo. Para Ricker com $r=3$ o multiplicador em $K$ é $1-3=-2$, cujo módulo excede um, então $K$ é instável e a órbita pode entrar em um dois-ciclo ou caos. Outro uso indevido é aplicar a fórmula logística contínua a dados de Ricker: os mapas têm mecanismos subjacentes diferentes. Por fim, calcular o multiplicador como $F(N)/N$ em vez de $F'(N)$ fornece o fator de crescimento per capita, não a derivada de estabilidade local.
 
-### Common mistake
+### Erro comum
 
-Students often evaluate stability at the nonzero fixed point using the biological carrying capacity $K$ but forget to differentiate the exponential factor correctly, stating the Ricker multiplier as $e^r$ or $1+r$. The correct value is $F'(K)=1-r$. Another error is to call Beverton-Holt unstable for large $R$; its multiplier at $K$ is $1/R$, which is always between zero and one.
+Os estudantes frequentemente calculam a estabilidade no ponto fixo não nulo usando a capacidade de suporte biológica $K$, mas esquecem de derivar corretamente o fator exponencial, declarando o multiplicador de Ricker como $e^r$ ou $1+r$. O valor correto é $F'(K)=1-r$. Outro erro é chamar Beverton-Holt de instável para $R$ grande; seu multiplicador em $K$ é $1/R$, que está sempre entre zero e um.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on logistic growth and discrete recurrences. It leads to period doubling, chaos and cobweb stability analysis.
+Esta aula se baseia em crescimento logístico e recorrências discretas. Ela leva à duplicação de período, ao caos e à análise de estabilidade por teia de aranha.

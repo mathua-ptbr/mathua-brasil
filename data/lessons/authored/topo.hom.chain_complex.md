@@ -1,21 +1,21 @@
-# Chain complexes
+# Complexos de cadeia
 
-A chain complex is a sequence of abelian groups with boundary maps whose composition is zero. The failure of exactness at each group is measured by homology.
+Um complexo de cadeia é uma sequência de grupos abelianos com aplicações de bordo cuja composição é zero. A falha de exatidão em cada grupo é medida pela homologia.
 
-## The boundary condition
+## A condição de bordo
 
-The maps satisfy \(d_{k} \circ d_{k+1} = 0\), so every boundary is a cycle. A complex with groups in degrees zero to \(n\) has \(n\) boundary maps.
+As aplicações satisfazem \(d_{k} \circ d_{k+1} = 0\), de modo que todo bordo é um ciclo. Um complexo com grupos em graus de zero a \(n\) tem \(n\) aplicações de bordo.
 
-## Euler characteristic
+## Característica de Euler
 
-The alternating sum of the ranks of the chain groups equals the alternating sum of the Betti numbers. This is the Euler-Poincaré identity for a finite complex.
+A soma alternada dos postos dos grupos de cadeia é igual à soma alternada dos números de Betti. Esta é a identidade de Euler-Poincaré para um complexo finito.
 
-## Cycles and boundaries
+## Ciclos e bordos
 
-The \(k\)-th homology group is the quotient of \(k\)-cycles by \(k\)-boundaries. Its rank is the \(k\)-th Betti number.
+O \(k\)-ésimo grupo de homologia é o quociente dos \(k\)-ciclos pelos \(k\)-bordos. Seu posto é o \(k\)-ésimo número de Betti.
 
-To check your understanding, count the boundary maps, alternate the ranks and quotient cycles by boundaries.
+Para verificar sua compreensão, conte as aplicações de bordo, alterne os postos e faça o quociente dos ciclos pelos bordos.
 
-A chain complex packages the data that homology measures.
+Um complexo de cadeia organiza os dados que a homologia mede.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

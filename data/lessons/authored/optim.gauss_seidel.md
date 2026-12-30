@@ -1,21 +1,21 @@
-# Gauss-Seidel iteration
+# Iteração de Gauss-Seidel
 
-Gauss-Seidel uses each new value as soon as it is computed. The sequential order usually halves the iteration count of Jacobi.
+O método de Gauss-Seidel usa cada novo valor assim que ele é calculado. A ordem sequencial geralmente reduz pela metade o número de iterações do método de Jacobi.
 
-## Sequential updates
+## Atualizações sequenciais
 
-The first block uses the previous sweep, the second uses the new first block, and so on. Information travels through the sweep.
+O primeiro bloco usa a varredura anterior, o segundo usa o novo primeiro bloco, e assim por diante. A informação percorre toda a varredura.
 
-## The triangular split
+## A decomposição triangular
 
-The splitting keeps the lower triangle on the left and the strict upper triangle on the right. The iteration matrix is the inverse of the lower triangle times the upper one.
+A decomposição mantém o triângulo inferior à esquerda e o triângulo superior estrito à direita. A matriz de iteração é o inverso do triângulo inferior multiplicado pelo superior.
 
-## Comparing with Jacobi
+## Comparação com Jacobi
 
-Both methods converge for the same diagonally dominant systems. Gauss-Seidel typically needs fewer sweeps but cannot be parallelised across blocks.
+Ambos os métodos convergem para os mesmos sistemas diagonalmente dominantes. O método de Gauss-Seidel normalmente precisa de menos varreduras, mas não pode ser paralelizado entre blocos.
 
-To check your understanding, use the newest values from the current sweep, apply sweeps until the residual is small and count the Jacobi sweeps.
+Para verificar sua compreensão, use os valores mais recentes da varredura atual, aplique varreduras até que o resíduo seja pequeno e conte as varreduras de Jacobi.
 
-The order of the sweep is part of the algorithm. Reordering the blocks changes the iterates even though the fixed point is the same.
+A ordem da varredura faz parte do algoritmo. Reordenar os blocos altera os iterados, ainda que o ponto fixo seja o mesmo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo se recusar a estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

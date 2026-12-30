@@ -1,29 +1,29 @@
-> Content sourced from [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) by Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) de Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
 
-## 5.4 Integration Formulas and the Net Change Theorem
+## 5.4 Fórmulas de integração e o teorema da variação líquida
 
-### Learning Objectives
+### Objetivos de aprendizagem
 
-- 5.4.1 Apply the basic integration formulas.
-- 5.4.2 Explain the significance of the net change theorem.
-- 5.4.3 Use the net change theorem to solve applied problems.
-- 5.4.4 Apply the integrals of odd and even functions.
+- 5.4.1 Aplicar as fórmulas básicas de integração.
+- 5.4.2 Explicar o significado do teorema da variação líquida.
+- 5.4.3 Usar o teorema da variação líquida para resolver problemas aplicados.
+- 5.4.4 Aplicar as integrais de funções ímpares e pares.
 
-In this section, we use some basic integration formulas studied previously to solve some key applied problems. It is important to note that these formulas are presented in terms of *indefinite* integrals. Although definite and indefinite integrals are closely related, there are some key differences to keep in mind. A definite integral is either a number (when the limits of integration are constants) or a single function (when one or both of the limits of integration are variables). An indefinite integral represents a family of functions, all of which differ by a constant. As you become more familiar with integration, you will get a feel for when to use definite integrals and when to use indefinite integrals. You will naturally select the correct approach for a given problem without thinking too much about it. However, until these concepts are cemented in your mind, think carefully about whether you need a definite integral or an indefinite integral and make sure you are using the proper notation based on your choice.
+Nesta seção, usamos algumas fórmulas básicas de integração estudadas anteriormente para resolver alguns problemas aplicados importantes. É importante observar que essas fórmulas são apresentadas em termos de integrais *indefinidas*. Embora as integrais definidas e indefinidas estejam intimamente relacionadas, há algumas diferenças fundamentais a ter em mente. Uma integral definida é um número (quando os limites de integração são constantes) ou uma única função (quando um ou ambos os limites de integração são variáveis). Uma integral indefinida representa uma família de funções, todas diferindo por uma constante. À medida que você se familiarizar mais com a integração, você vai desenvolver uma intuição sobre quando usar integrais definidas e quando usar integrais indefinidas. Você naturalmente escolherá a abordagem correta para um dado problema sem pensar muito nisso. No entanto, até que esses conceitos estejam solidificados em sua mente, pense com cuidado sobre se você precisa de uma integral definida ou de uma integral indefinida e certifique-se de estar usando a notação adequada com base na sua escolha.
 
-### Basic Integration Formulas
+### Fórmulas básicas de integração
 
-Recall the integration formulas given in the table in Antiderivatives and the rule on properties of definite integrals. Let’s look at a few examples of how to apply these rules.
+Lembre-se das fórmulas de integração apresentadas na tabela em Primitivas e da regra sobre propriedades das integrais definidas. Vejamos alguns exemplos de como aplicar essas regras.
 
-### Example 5.23
+### Exemplo 5.23
 
-#### Integrating a Function Using the Power Rule
+#### Integrando uma função usando a regra da potência
 
-Use the power rule to integrate the function ${\int_{1}^{4}{\sqrt{t}\left( {1 + t} \right)dt}}.$
+Use a regra da potência para integrar a função ${\int_{1}^{4}{\sqrt{t}\left( {1 + t} \right)dt}}.$
 
-#### Solution
+#### Solução
 
-The first step is to rewrite the function and simplify it so we can apply the power rule:
+O primeiro passo é reescrever a função e simplificá-la para que possamos aplicar a regra da potência:
 
 $$
 \begin{array}{cl}
@@ -33,7 +33,7 @@ $$
 \end{array}
 $$
 
-Now apply the power rule:
+Agora aplique a regra da potência:
 
 $$
 \begin{array}{cl}
@@ -43,43 +43,43 @@ $$
 \end{array}
 $$
 
-### Checkpoint 5.21
+### Ponto de verificação 5.21
 
-Find the definite integral of $f(x) = x^{2} - 3x$ over the interval $\left\lbrack {1,3} \right\rbrack.$
+Encontre a integral definida de $f(x) = x^{2} - 3x$ no intervalo $\left\lbrack {1,3} \right\rbrack.$
 
-### The Net Change Theorem
+### O teorema da variação líquida
 
-The net change theorem considers the integral of a *rate of change*. It says that when a quantity changes, the new value equals the initial value plus the integral of the rate of change of that quantity. The formula can be expressed in two ways. The second is more familiar; it is simply the definite integral.
+O teorema da variação líquida considera a integral de uma *taxa de variação*. Ele afirma que, quando uma quantidade varia, o novo valor é igual ao valor inicial mais a integral da taxa de variação dessa quantidade. A fórmula pode ser expressa de duas maneiras. A segunda é mais familiar; é simplesmente a integral definida.
 
-### Theorem 5.6
+### Teorema 5.6
 
-#### Net Change Theorem
+#### Teorema da variação líquida
 
-The new value of a changing quantity equals the initial value plus the integral of the rate of change:
+O novo valor de uma quantidade que varia é igual ao valor inicial mais a integral da taxa de variação:
 
 $$
 \begin{matrix}
  \\
  \\
 {F(b) = F(a) + {\int_{a}^{b}{F'(x)dx}}} \\
-\text{or} \\
+\text{ou} \\
 {{\int_{a}^{b}{F'(x)dx = F(b) - F(a)}}.}
 \end{matrix}
 $$
 
 (5.18)
 
-Subtracting $F(a)$ from both sides of the first equation yields the second equation. Since they are equivalent formulas, which one we use depends on the application.
+Subtraindo $F(a)$ de ambos os lados da primeira equação, obtemos a segunda equação. Como são fórmulas equivalentes, qual delas usamos depende da aplicação.
 
-The significance of the net change theorem lies in the results. Net change can be applied to area, distance, and volume, to name only a few applications. Net change accounts for negative quantities automatically without having to write more than one integral. To illustrate, let’s apply the net change theorem to a velocity function in which the result is displacement.
+O significado do teorema da variação líquida está nos resultados. A variação líquida pode ser aplicada a área, distância e volume, para citar apenas algumas aplicações. A variação líquida considera automaticamente as quantidades negativas, sem precisar escrever mais de uma integral. Para ilustrar, vamos aplicar o teorema da variação líquida a uma função velocidade em que o resultado é o deslocamento.
 
-We looked at a simple example of this in The Definite Integral. Suppose a car is moving due north (the positive direction) at 40 mph between 2 p.m. and 4 p.m., then the car moves south at 30 mph between 4 p.m. and 5 p.m. We can graph this motion as shown in Figure 5.32.
+Vimos um exemplo simples disso em A integral definida. Suponha que um carro se mova para o norte (a direção positiva) a 40 mph entre 14h e 16h, e então o carro se mova para o sul a 30 mph entre 16h e 17h. Podemos representar graficamente esse movimento como mostra a Figura 5.32.
 
-![The graph shows speed versus time for the given motion of a car.](/diagrams/calculus/speed-time-areas.svg)
+![O gráfico mostra a velocidade em função do tempo para o movimento dado de um carro.](/diagrams/calculus/speed-time-areas.svg)
 
-*Figure 5.32 The graph shows speed versus time for the given motion of a car.*
+*Figura 5.32 O gráfico mostra a velocidade em função do tempo para o movimento dado de um carro.*
 
-Just as we did before, we can use definite integrals to calculate the net displacement as well as the total distance traveled. The net displacement is given by
+Assim como fizemos antes, podemos usar integrais definidas para calcular o deslocamento líquido, bem como a distância total percorrida. O deslocamento líquido é dado por
 
 $$
 \begin{array}{cl}
@@ -89,7 +89,7 @@ $$
 \end{array}
 $$
 
-Thus, at 5 p.m. the car is 50 mi north of its starting position. The total distance traveled is given by
+Assim, às 17h o carro está 50 mi ao norte de sua posição inicial. A distância total percorrida é dada por
 
 $$
 \begin{array}{cl}
@@ -101,19 +101,19 @@ $$
 \end{array}
 $$
 
-Therefore, between 2 p.m. and 5 p.m., the car traveled a total of 110 mi.
+Portanto, entre 14h e 17h, o carro percorreu um total de 110 mi.
 
-To summarize, net displacement may include both positive and negative values. In other words, the velocity function accounts for both forward distance and backward distance. To find net displacement, integrate the velocity function over the interval. Total distance traveled, on the other hand, is always positive. To find the total distance traveled by an object, regardless of direction, we need to integrate the absolute value of the velocity function.
+Em resumo, o deslocamento líquido pode incluir valores positivos e negativos. Em outras palavras, a função velocidade considera tanto a distância para frente quanto a distância para trás. Para encontrar o deslocamento líquido, integre a função velocidade no intervalo. A distância total percorrida, por outro lado, é sempre positiva. Para encontrar a distância total percorrida por um objeto, independentemente da direção, precisamos integrar o valor absoluto da função velocidade.
 
-### Example 5.24
+### Exemplo 5.24
 
-#### Finding Net Displacement
+#### Encontrando o deslocamento líquido
 
-Given a velocity function $v(t) = 3t - 5$ (in meters per second) for a particle in motion from time $t = 0$ to time $t = 3,$ find the net displacement of the particle.
+Dada uma função velocidade $v(t) = 3t - 5$ (em metros por segundo) para uma partícula em movimento do tempo $t = 0$ ao tempo $t = 3,$ encontre o deslocamento líquido da partícula.
 
-#### Solution
+#### Solução
 
-Applying the net change theorem, we have
+Aplicando o teorema da variação líquida, temos
 
 $$
 \begin{array}{ll}
@@ -126,23 +126,23 @@ $$
 \end{array}
 $$
 
-The net displacement is $- \frac{3}{2}$ m (Figure 5.33).
+O deslocamento líquido é $- \frac{3}{2}$ m (Figura 5.33).
 
-![The graph shows velocity versus time for a particle moving with a linear velocity function.](/diagrams/calculus/linear-velocity-areas.svg)
+![O gráfico mostra a velocidade em função do tempo para uma partícula que se move com uma função velocidade linear.](/diagrams/calculus/linear-velocity-areas.svg)
 
-*Figure 5.33 The graph shows velocity versus time for a particle moving with a linear velocity function.*
+*Figura 5.33 O gráfico mostra a velocidade em função do tempo para uma partícula que se move com uma função velocidade linear.*
 
-### Example 5.25
+### Exemplo 5.25
 
-#### Finding the Total Distance Traveled
+#### Encontrando a distância total percorrida
 
-Use Example 5.24 to find the total distance traveled by a particle according to the velocity function $v(t) = 3t - 5$ m/sec over a time interval $\left\lbrack {0,3} \right\rbrack.$
+Use o Exemplo 5.24 para encontrar a distância total percorrida por uma partícula de acordo com a função velocidade $v(t) = 3t - 5$ m/s no intervalo de tempo $\left\lbrack {0,3} \right\rbrack.$
 
-#### Solution
+#### Solução
 
-The total distance traveled includes both the positive and the negative values. Therefore, we must integrate the absolute value of the velocity function to find the total distance traveled.
+A distância total percorrida inclui tanto os valores positivos quanto os negativos. Portanto, devemos integrar o valor absoluto da função velocidade para encontrar a distância total percorrida.
 
-To continue with the example, use two integrals to find the total distance. First, find the *t*-intercept of the function, since that is where the division of the interval occurs. Set the equation equal to zero and solve for *t*. Thus,
+Para continuar com o exemplo, use duas integrais para encontrar a distância total. Primeiro, encontre a interseção com o eixo *t* da função, pois é aí que ocorre a divisão do intervalo. Iguale a equação a zero e resolva para *t*. Assim,
 
 $$
 \begin{array}{cll}
@@ -152,7 +152,7 @@ t & = & {\frac{5}{3}.}
 \end{array}
 $$
 
-The two subintervals are $\left\lbrack {0,\frac{5}{3}} \right\rbrack$ and $\left\lbrack {\frac{5}{3},3} \right\rbrack.$ To find the total distance traveled, integrate the absolute value of the function. Since the function is negative over the interval $\left\lbrack {0,\frac{5}{3}} \right\rbrack,$ we have $\left| {v(t)} \right| = \text{-}v(t)$ over that interval. Over $\left\lbrack {\frac{5}{3},3} \right\rbrack,$ the function is positive, so $\left| {v(t)} \right| = v(t).$ Thus, we have
+Os dois subintervalos são $\left\lbrack {0,\frac{5}{3}} \right\rbrack$ e $\left\lbrack {\frac{5}{3},3} \right\rbrack.$ Para encontrar a distância total percorrida, integre o valor absoluto da função. Como a função é negativa no intervalo $\left\lbrack {0,\frac{5}{3}} \right\rbrack,$ temos $\left| {v(t)} \right| = \text{-}v(t)$ nesse intervalo. Em $\left\lbrack {\frac{5}{3},3} \right\rbrack,$ a função é positiva, então $\left| {v(t)} \right| = v(t).$ Assim, temos
 
 $$
 \begin{array}{cl}
@@ -168,58 +168,58 @@ $$
 \end{array}
 $$
 
-So, the total distance traveled is $\frac{41}{6}$ m.
+Assim, a distância total percorrida é $\frac{41}{6}$ m.
 
-### Checkpoint 5.22
+### Ponto de verificação 5.22
 
-Find the net displacement and total distance traveled in meters given the velocity function $f(t) = \frac{1}{2}e^{t} - 2$ over the interval $\left\lbrack {0,2} \right\rbrack.$
+Encontre o deslocamento líquido e a distância total percorrida em metros, dada a função velocidade $f(t) = \frac{1}{2}e^{t} - 2$ no intervalo $\left\lbrack {0,2} \right\rbrack.$
 
-### Applying the Net Change Theorem
+### Aplicando o teorema da variação líquida
 
-The net change theorem can be applied to the flow and consumption of fluids, as shown in Example 5.26.
+O teorema da variação líquida pode ser aplicado ao fluxo e ao consumo de fluidos, como mostra o Exemplo 5.26.
 
-### Example 5.26
+### Exemplo 5.26
 
-#### How Many Gallons of Gasoline Are Consumed?
+#### Quantos galões de gasolina são consumidos?
 
-If the motor on a motorboat is started at $t = 0$ and the boat consumes gasoline at the rate of $5 - 0.1t^{3}$ gal/hr, how much gasoline is used in the first 2 hours?
+Se o motor de um barco a motor é ligado em $t = 0$ e o barco consome gasolina à taxa de $5 - 0,1t^{3}$ gal/h, quanta gasolina é usada nas primeiras 2 horas?
 
-#### Solution
+#### Solução
 
-Express the problem as a definite integral, integrate, and evaluate using the Fundamental Theorem of Calculus. The limits of integration are the endpoints of the interval $\left\lbrack {0,2} \right\rbrack.$ We have
+Expresse o problema como uma integral definida, integre e calcule usando o Teorema Fundamental do Cálculo. Os limites de integração são os extremos do intervalo $\left\lbrack {0,2} \right\rbrack.$ Temos
 
 $$
-\int_{0}^{2}\left( 5 - 0.1t^{3} \right)dt = \left( 5t–0.1\frac{t^{4}}{4} \right)\left. \middle| {}_{2} \right._{0} = \left\lbrack 5(2)–0.1\frac{(2)^{4}}{4} \right\rbrack –0 = 10–0.4 = 9.6
+\int_{0}^{2}\left( 5 - 0,1t^{3} \right)dt = \left( 5t–0,1\frac{t^{4}}{4} \right)\left. \middle| {}_{2} \right._{0} = \left\lbrack 5(2)–0,1\frac{(2)^{4}}{4} \right\rbrack –0 = 10–0,4 = 9,6
 $$
 
-Thus, the motorboat uses 9.6 gal of gas in 2 hours.
+Assim, o barco a motor usa 9,6 gal de gasolina em 2 horas.
 
-### Example 5.27
+### Exemplo 5.27
 
-#### Chapter Opener: Iceboats
+#### Abertura do capítulo: barcos a vela de gelo
 
-![An image of an iceboat in action.](/diagrams/calculus/5.34.png)
+![Uma imagem de um barco a vela de gelo em ação.](/diagrams/calculus/5.34.png)
 
-*Figure 5.34 (credit: modification of work by Carter Brown, Flickr)*
+*Figura 5.34 (crédito: modificação do trabalho de Carter Brown, Flickr)*
 
-As we saw at the beginning of the chapter, top iceboat racers (Figure 5.1) can attain speeds of up to five times the wind speed. Andrew is an intermediate iceboater, though, so he attains speeds equal to only twice the wind speed. Suppose Andrew takes his iceboat out one morning when a light 5-mph breeze has been blowing all morning. As Andrew gets his iceboat set up, though, the wind begins to pick up. During his first half hour of iceboating, the wind speed increases according to the function $v(t) = 20t + 5.$ For the second half hour of Andrew’s outing, the wind remains steady at 15 mph. In other words, the wind speed is given by
+Como vimos no início do capítulo, os melhores velejadores de barcos a vela de gelo (Figura 5.1) podem atingir velocidades de até cinco vezes a velocidade do vento. Andrew é um velejador intermediário, porém, então ele atinge velocidades iguais a apenas o dobro da velocidade do vento. Suponha que Andrew leve seu barco a vela de gelo para fora uma manhã, quando uma brisa leve de 5 mph vem soprando a manhã toda. Enquanto Andrew prepara seu barco a vela de gelo, porém, o vento começa a aumentar. Durante sua primeira meia hora de velejo, a velocidade do vento aumenta de acordo com a função $v(t) = 20t + 5.$ Na segunda meia hora do passeio de Andrew, o vento permanece constante a 15 mph. Em outras palavras, a velocidade do vento é dada por
 
 $$
 v(t) = \left\{ \begin{array}{lll}
-{20t + 5} & \text{for} & {0 \leq t \leq \frac{1}{2}} \\
-15 & \text{for} & {\frac{1}{2} \leq t \leq 1.}
+{20t + 5} & \text{para} & {0 \leq t \leq \frac{1}{2}} \\
+15 & \text{para} & {\frac{1}{2} \leq t \leq 1.}
 \end{array} \right.
 $$
 
-Recalling that Andrew’s iceboat travels at twice the wind speed, and assuming he moves in a straight line away from his starting point, how far is Andrew from his starting point after 1 hour?
+Lembrando que o barco a vela de gelo de Andrew viaja ao dobro da velocidade do vento, e supondo que ele se mova em linha reta afastando-se de seu ponto de partida, a que distância Andrew está de seu ponto de partida após 1 hora?
 
-#### Solution
+#### Solução
 
-To figure out how far Andrew has traveled, we need to integrate his velocity, which is twice the wind speed. Then
+Para descobrir o quão longe Andrew viajou, precisamos integrar sua velocidade, que é o dobro da velocidade do vento. Então
 
-Distance $= {\int_{0}^{1}{2v(t)dt}}.$
+Distância $= {\int_{0}^{1}{2v(t)dt}}.$
 
-Substituting the expressions we were given for $v(t),$ we get
+Substituindo as expressões que nos foram dadas para $v(t),$ obtemos
 
 $$
 \begin{array}{cl}
@@ -232,50 +232,50 @@ $$
 \end{array}
 $$
 
-Andrew is 25 mi from his starting point after 1 hour.
+Andrew está 25 mi de seu ponto de partida após 1 hora.
 
-### Checkpoint 5.23
+### Ponto de verificação 5.23
 
-Suppose that, instead of remaining steady during the second half hour of Andrew’s outing, the wind starts to die down according to the function $v(t) = -10t + 20.$ In other words, the wind speed is given by
+Suponha que, em vez de permanecer constante durante a segunda meia hora do passeio de Andrew, o vento comece a diminuir de acordo com a função $v(t) = -10t + 20.$ Em outras palavras, a velocidade do vento é dada por
 
 $$
 v(t) = \left\{ \begin{array}{lll}
-{20t + 5} & \text{for} & {0 \leq t \leq \frac{1}{2}} \\
-{- 10t + 15} & \text{for} & {\frac{1}{2} \leq t \leq 1.}
+{20t + 5} & \text{para} & {0 \leq t \leq \frac{1}{2}} \\
+{- 10t + 15} & \text{para} & {\frac{1}{2} \leq t \leq 1.}
 \end{array} \right.
 $$
 
-Under these conditions, how far from his starting point is Andrew after 1 hour?
+Nessas condições, a que distância de seu ponto de partida está Andrew após 1 hora?
 
-### Integrating Even and Odd Functions
+### Integrando funções pares e ímpares
 
-We saw in Functions and Graphs that an even function is a function in which $f\left( {\text{-}x} \right) = f(x)$ for all *x* in the domain, that is, the graph of the curve is unchanged when *x* is replaced with −*x*. The graphs of even functions are symmetric about the *y*-axis. An odd function is one in which $f\left( {\text{-}x} \right) = \text{-}f(x)$ for all *x* in the domain, and the graph of the function is symmetric about the origin.
+Vimos em Funções e gráficos que uma função par é uma função na qual $f\left( {\text{-}x} \right) = f(x)$ para todo *x* no domínio, ou seja, o gráfico da curva não se altera quando *x* é substituído por −*x*. Os gráficos de funções pares são simétricos em relação ao eixo *y*. Uma função ímpar é aquela na qual $f\left( {\text{-}x} \right) = \text{-}f(x)$ para todo *x* no domínio, e o gráfico da função é simétrico em relação à origem.
 
-Integrals of even functions, when the limits of integration are from −*a* to *a*, involve two equal areas, because they are symmetric about the *y*-axis. Integrals of odd functions, when the limits of integration are similarly $\left\lbrack {\text{-}a,a} \right\rbrack,$ evaluate to zero because the areas above and below the *x*-axis are equal.
+As integrais de funções pares, quando os limites de integração vão de −*a* a *a*, envolvem duas áreas iguais, porque são simétricas em relação ao eixo *y*. As integrais de funções ímpares, quando os limites de integração são igualmente $\left\lbrack {\text{-}a,a} \right\rbrack,$ resultam em zero porque as áreas acima e abaixo do eixo *x* são iguais.
 
-### Rule: Integrals of Even and Odd Functions
+### Regra: integrais de funções pares e ímpares
 
-For continuous even functions such that $f\left( {\text{-}x} \right) = f(x),$
+Para funções pares contínuas tais que $f\left( {\text{-}x} \right) = f(x),$
 
 $$
 {\int_{\text{−}a}^{a}{f(x)dx = 2{\int_{0}^{a}{f(x)dx}}}}.
 $$
 
-For continuous odd functions such that $f\left( {\text{-}x} \right) = \text{-}f(x),$
+Para funções ímpares contínuas tais que $f\left( {\text{-}x} \right) = \text{-}f(x),$
 
 $$
 {\int_{\text{−}a}^{a}{f(x)dx = 0}}.
 $$
 
-### Example 5.28
+### Exemplo 5.28
 
-#### Integrating an Even Function
+#### Integrando uma função par
 
-Integrate the even function $\int_{-2}^{2}{\left( {3x^{8} - 2} \right)dx}$ and verify that the integration formula for even functions holds.
+Integre a função par $\int_{-2}^{2}{\left( {3x^{8} - 2} \right)dx}$ e verifique que a fórmula de integração para funções pares é válida.
 
-#### Solution
+#### Solução
 
-The symmetry appears in the graphs in Figure 5.35. Graph (a) shows the region below the curve and above the *x*-axis. We have to zoom in to this graph by a huge amount to see the region. Graph (b) shows the region above the curve and below the *x*-axis. The signed area of this region is negative. Both views illustrate the symmetry about the *y*-axis of an even function. We have
+A simetria aparece nos gráficos da Figura 5.35. O gráfico (a) mostra a região abaixo da curva e acima do eixo *x*. Temos que ampliar muito esse gráfico para ver a região. O gráfico (b) mostra a região acima da curva e abaixo do eixo *x*. A área com sinal dessa região é negativa. Ambas as visualizações ilustram a simetria em relação ao eixo *y* de uma função par. Temos
 
 $$
 \begin{array}{ll}
@@ -288,7 +288,7 @@ $$
 \end{array}
 $$
 
-To verify the integration formula for even functions, we can calculate the integral from 0 to 2 and double it, then check to make sure we get the same answer.
+Para verificar a fórmula de integração para funções pares, podemos calcular a integral de 0 a 2 e dobrá-la, depois conferir se obtemos a mesma resposta.
 
 $$
 \begin{array}{ll}
@@ -299,21 +299,21 @@ $$
 \end{array}
 $$
 
-Since $2 \cdot \frac{500}{3} = \frac{1000}{3},$ we have verified the formula for even functions in this particular example.
+Como $2 \cdot \frac{500}{3} = \frac{1000}{3},$ verificamos a fórmula para funções pares nesse exemplo específico.
 
-![Graph (a) shows the positive area between the curve and the *x*-axis, whereas graph (b) shows the negative area between the curve and the *x*-axis. Both views show the symmetry about the *y*-axis.](/diagrams/calculus/power-positive-negative.svg)
+![O gráfico (a) mostra a área positiva entre a curva e o eixo *x*, enquanto o gráfico (b) mostra a área negativa entre a curva e o eixo *x*. Ambas as visualizações mostram a simetria em relação ao eixo *y*.](/diagrams/calculus/power-positive-negative.svg)
 
-*Figure 5.35 Graph (a) shows the positive area between the curve and the *x*-axis, whereas graph (b) shows the negative area between the curve and the *x*-axis. Both views show the symmetry about the *y*-axis.*
+*Figura 5.35 O gráfico (a) mostra a área positiva entre a curva e o eixo *x*, enquanto o gráfico (b) mostra a área negativa entre a curva e o eixo *x*. Ambas as visualizações mostram a simetria em relação ao eixo *y*.*
 
-### Example 5.29
+### Exemplo 5.29
 
-#### Integrating an Odd Function
+#### Integrando uma função ímpar
 
-Evaluate the definite integral of the odd function $-5\text{sin} x$ over the interval $\left\lbrack {\text{-}\pi,\pi} \right\rbrack.$
+Calcule a integral definida da função ímpar $-5\text{sin} x$ no intervalo $\left\lbrack {\text{-}\pi,\pi} \right\rbrack.$
 
-#### Solution
+#### Solução
 
-The graph is shown in Figure 5.36. We can see the symmetry about the origin by the positive area above the *x*-axis over $\left\lbrack {\text{-}\pi,0} \right\rbrack,$ and the negative area below the *x*-axis over $\left\lbrack {0,\pi} \right\rbrack.$ We have
+O gráfico é mostrado na Figura 5.36. Podemos ver a simetria em relação à origem pela área positiva acima do eixo *x* em $\left\lbrack {\text{-}\pi,0} \right\rbrack,$ e pela área negativa abaixo do eixo *x* em $\left\lbrack {0,\pi} \right\rbrack.$ Temos
 
 $$
 \begin{array}{ll}
@@ -327,10 +327,10 @@ $$
 \end{array}
 $$
 
-![The graph shows areas between a curve and the *x*-axis for an odd function.](/diagrams/calculus/odd-function-areas.svg)
+![O gráfico mostra áreas entre uma curva e o eixo *x* para uma função ímpar.](/diagrams/calculus/odd-function-areas.svg)
 
-*Figure 5.36 The graph shows areas between a curve and the *x*-axis for an odd function.*
+*Figura 5.36 O gráfico mostra áreas entre uma curva e o eixo *x* para uma função ímpar.*
 
-### Checkpoint 5.24
+### Ponto de verificação 5.24
 
-Integrate the function ${\int_{-2}^{2}{x^{4}dx}}.$
+Integre a função ${\int_{-2}^{2}{x^{4}dx}}.$

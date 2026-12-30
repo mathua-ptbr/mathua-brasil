@@ -1,49 +1,49 @@
 [
   {
-    "label": "Finding a potential",
-    "section": "Finding a potential",
+    "label": "Encontrando um potencial",
+    "section": "Encontrando um potencial",
     "subgoals": [
-      "Write the governing relation for vector potentials",
-      "Substitute the given values in the finding a potential step",
-      "Simplify and state the finding a potential result"
+      "Escrever a relação que rege os potenciais vetoriais",
+      "Substituir os valores dados na etapa de encontrar um potencial",
+      "Simplificar e enunciar o resultado de encontrar um potencial"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "A field with no divergence",
-      "caption": "The saddle field has zero divergence, so it is a pure curl of something. The streamlines close around the saddle rather than piling up, which is what allows a vector potential.",
+      "title": "Um campo sem divergente",
+      "caption": "O campo de sela tem divergente nulo, então é o rotacional puro de algo. As linhas de corrente se fecham ao redor da sela em vez de se acumularem, o que é o que permite um potencial vetorial.",
       "params": {
         "preset": "saddle",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "A vector potential A for a field F satisfies:",
+        "question": "Um potencial vetorial A para um campo F satisfaz:",
         "options": [
-          "F = curl A",
+          "F = rot A",
           "F = grad A",
-          "div A = 0 alone"
+          "div A = 0 apenas"
         ],
         "answer": 0,
-        "explain": "A vector potential is defined by F = curl A. This is possible exactly when div F = 0, and here div F = 1 − 1 = 0."
+        "explain": "Um potencial vetorial é definido por F = rot A. Isso é possível exatamente quando div F = 0, e aqui div F = 1 − 1 = 0."
       }
     }
   },
   {
-    "label": "Verifying the curl",
-    "section": "Verifying the curl",
+    "label": "Verificando o rotacional",
+    "section": "Verificando o rotacional",
     "subgoals": [
-      "Write the governing relation for vector potentials",
-      "Substitute the given values in the verifying the curl step",
-      "Simplify and state the verifying the curl result"
+      "Escrever a relação que rege os potenciais vetoriais",
+      "Substituir os valores dados na etapa de verificar o rotacional",
+      "Simplificar e enunciar o resultado de verificar o rotacional"
     ]
   },
   {
-    "label": "Gauge freedom",
-    "section": "Gauge freedom",
+    "label": "Liberdade de gauge",
+    "section": "Liberdade de gauge",
     "subgoals": [
-      "Write the governing relation for vector potentials",
-      "Substitute the given values in the gauge freedom step",
-      "Simplify and state the gauge freedom result"
+      "Escrever a relação que rege os potenciais vetoriais",
+      "Substituir os valores dados na etapa de liberdade de gauge",
+      "Simplificar e enunciar o resultado de liberdade de gauge"
     ]
   }
 ]

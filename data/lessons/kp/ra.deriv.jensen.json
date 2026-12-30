@@ -1,29 +1,29 @@
 [
   {
-    "label": "The finite form",
-    "section": "The finite form",
+    "label": "A forma finita",
+    "section": "A forma finita",
     "subgoals": [
-      "Write the weighted sum",
-      "Apply convexity",
-      "Compare both sides"
+      "Escrever a soma ponderada",
+      "Aplicar a convexidade",
+      "Comparar ambos os lados"
     ]
   },
   {
-    "label": "Weights and expectations",
-    "section": "Weights and expectations",
+    "label": "Pesos e esperanças",
+    "section": "Pesos e esperanças",
     "subgoals": [
-      "Normalise the weights",
-      "Interpret the weights as a distribution",
-      "Apply the inequality to an expectation"
+      "Normalizar os pesos",
+      "Interpretar os pesos como uma distribuição",
+      "Aplicar a desigualdade a uma esperança"
     ]
   },
   {
-    "label": "Equality cases",
-    "section": "Equality cases",
+    "label": "Casos de igualdade",
+    "section": "Casos de igualdade",
     "subgoals": [
-      "State when equality holds",
-      "Check a linear function",
-      "Check equal arguments"
+      "Enunciar quando a igualdade vale",
+      "Verificar uma função linear",
+      "Verificar argumentos iguais"
     ]
   }
 ]

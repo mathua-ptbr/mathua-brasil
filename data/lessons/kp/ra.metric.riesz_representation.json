@@ -1,29 +1,29 @@
 [
   {
-    "label": "Representing a functional",
-    "section": "Representing a functional",
+    "label": "Representação de um funcional",
+    "section": "Representando um funcional",
     "subgoals": [
-      "Write the governing relation for the riesz representation theorem",
-      "Substitute the given values in the representing a functional step",
-      "Simplify and state the representing a functional result"
+      "Escrever a relação que rege o teorema da representação de Riesz",
+      "Substituir os valores dados na etapa de representação de um funcional",
+      "Simplificar e enunciar o resultado da representação de um funcional"
     ]
   },
   {
-    "label": "The inner-product form",
-    "section": "The inner-product form",
+    "label": "A forma do produto interno",
+    "section": "A forma do produto interno",
     "subgoals": [
-      "Write the governing relation for the riesz representation theorem",
-      "Substitute the given values in the the inner-product form step",
-      "Simplify and state the the inner-product form result"
+      "Escrever a relação que rege o teorema da representação de Riesz",
+      "Substituir os valores dados na etapa da forma do produto interno",
+      "Simplificar e enunciar o resultado da forma do produto interno"
     ]
   },
   {
-    "label": "Norm of the representative",
-    "section": "Norm of the representative",
+    "label": "Norma do representante",
+    "section": "Norma do representante",
     "subgoals": [
-      "Write the governing relation for the riesz representation theorem",
-      "Substitute the given values in the norm of the representative step",
-      "Simplify and state the norm of the representative result"
+      "Escrever a relação que rege o teorema da representação de Riesz",
+      "Substituir os valores dados na etapa da norma do representante",
+      "Simplificar e enunciar o resultado da norma do representante"
     ]
   }
 ]

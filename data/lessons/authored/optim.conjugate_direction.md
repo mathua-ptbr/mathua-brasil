@@ -1,17 +1,17 @@
-# Conjugate directions
+# Direções conjugadas
 
-Two directions are conjugate with respect to a matrix when their inner product weighted by the matrix is zero. For a quadratic, moving exactly along each of a set of conjugate directions reaches the minimizer in at most as many steps as there are variables. The construction turns a coupled problem into independent one-dimensional minimizations.
+Duas direções são conjugadas em relação a uma matriz quando seu produto interno ponderado pela matriz é zero. Para uma forma quadrática, avançar exatamente ao longo de cada uma de um conjunto de direções conjugadas atinge o minimizador em, no máximo, tantos passos quantas forem as variáveis. A construção transforma um problema acoplado em minimizações unidimensionais independentes.
 
-## Testing conjugacy
+## Testando a conjugação
 
-Multiply one direction by the matrix, take the inner product with the other and check that the result is zero. For a diagonal matrix, conjugate directions are the coordinate axes. For a general matrix, they are skewed. The test is one matrix-vector product and one inner product, which makes it easy to verify a proposed set.
+Multiplique uma direção pela matriz, calcule o produto interno com a outra e verifique que o resultado é zero. Para uma matriz diagonal, as direções conjugadas são os eixos coordenados. Para uma matriz geral, elas são enviesadas. O teste consiste em um produto matriz-vetor e um produto interno, o que torna fácil verificar um conjunto proposto.
 
-## Building a conjugate direction
+## Construindo uma direção conjugada
 
-Given a direction and the gradient at the new point, a combination of the two can be made conjugate to the previous direction by choosing one scalar. The scalar is the ratio of the new gradient's matrix-weighted inner product to the previous direction's. Repeating this builds a full set without ever factorizing the matrix.
+Dada uma direção e o gradiente no novo ponto, uma combinação das duas pode ser tornada conjugada à direção anterior escolhendo-se um escalar. O escalar é a razão entre o produto interno ponderado pela matriz do novo gradiente e o da direção anterior. Repetir isso constrói um conjunto completo sem nunca fatorar a matriz.
 
-## Counting exact steps
+## Contando os passos exatos
 
-For a quadratic in n variables, n conjugate directions suffice to reach the exact minimizer, because the error is expressed in a basis that the method eliminates one component at a time. In exact arithmetic the count is n, and rounding makes it slightly more in practice. This finite termination is the property gradient descent lacks.
+Para uma forma quadrática em n variáveis, n direções conjugadas bastam para atingir o minimizador exato, porque o erro é expresso em uma base cujas componentes o método elimina uma a uma. Em aritmética exata, a contagem é n, e o arredondamento a torna ligeiramente maior na prática. Essa terminação finita é a propriedade que falta à descida do gradiente.
 
-Conjugate directions are the idea behind conjugate gradient methods. They show how a quadratic can be solved in a finite number of cheap steps when the directions are chosen well.
+As direções conjugadas são a ideia por trás dos métodos de gradiente conjugado. Elas mostram como uma forma quadrática pode ser resolvida em um número finito de passos baratos quando as direções são bem escolhidas.

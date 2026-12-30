@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fundamental commutation relations and compatibility",
-    "section": "Fundamental commutation relations and compatibility",
+    "label": "Relações de comutação fundamentais e compatibilidade",
+    "section": "Relações de comutação fundamentais e compatibilidade",
     "subgoals": [
-      "Evaluate cyclic commutators [L_x, L_y] = i hbar L_z and confirm [L^2, L_i] = 0",
-      "Compute angular-momentum uncertainty lower bound sigma_{L_x} sigma_{L_y} >= (hbar/2)|<L_z>|",
-      "Determine eigenvalues and expectation values of L^2 and L_z for linear combinations of |l, m> kets"
+      "Calcular os comutadores cíclicos [L_x, L_y] = i hbar L_z e confirmar [L^2, L_i] = 0",
+      "Calcular o limite inferior da incerteza do momento angular sigma_{L_x} sigma_{L_y} >= (hbar/2)|<L_z>|",
+      "Determinar autovalores e valores esperados de L^2 e L_z para combinações lineares dos kets |l, m>"
     ]
   },
   {
-    "label": "Ladder operators and quantized spectrum",
-    "section": "Ladder operators and quantized spectrum",
+    "label": "Operadores escada e espectro quantizado",
+    "section": "Operadores escada e espectro quantizado",
     "subgoals": [
-      "Compute L^2 eigenvalue l(l + 1) hbar^2, L_z eigenvalue m hbar and manifold degeneracy 2l + 1",
-      "Evaluate ladder coefficients sqrt(l(l + 1) - m(m +/- 1)) hbar for L_+ and L_- actions",
-      "Calculate rotational rigid-rotor energy levels E_l = l(l + 1) hbar^2 / (2 I) and transition spacings"
+      "Calcular o autovalor de L^2, l(l + 1) hbar^2, o autovalor de L_z, m hbar, e a degenerescência da variedade 2l + 1",
+      "Calcular os coeficientes escada sqrt(l(l + 1) - m(m +/- 1)) hbar para as ações de L_+ e L_-",
+      "Calcular os níveis de energia do rotor rígido rotacional E_l = l(l + 1) hbar^2 / (2 I) e os espaçamentos de transição"
     ]
   },
   {
-    "label": "Vector-cone geometry and transverse fluctuations",
-    "section": "Vector-cone geometry and transverse fluctuations",
+    "label": "Geometria do cone vetorial e flutuações transversais",
+    "section": "Geometria do cone vetorial e flutuações transversais",
     "subgoals": [
-      "Compute transverse squared expectation values <L_x^2> = <L_y^2> = (1/2)[l(l + 1) - m^2] hbar^2",
-      "Calculate minimum polar cone angle arccos(m / sqrt(l(l + 1))) between L and the z-axis",
-      "Evaluate <L_x> and <L_y> for superpositions mixing adjacent m states (delta m = +/- 1)"
+      "Calcular os valores esperados quadráticos transversais <L_x^2> = <L_y^2> = (1/2)[l(l + 1) - m^2] hbar^2",
+      "Calcular o ângulo mínimo do cone polar arccos(m / sqrt(l(l + 1))) entre L e o eixo z",
+      "Calcular <L_x> e <L_y> para superposições que misturam estados m adjacentes (delta m = +/- 1)"
     ]
   }
 ]

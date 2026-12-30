@@ -1,41 +1,41 @@
-# Risk-neutral probability and martingale pricing
+# Probabilidade neutra ao risco e precificação por martingal
 
-Risk-neutral pricing discounts expected payoffs under a probability measure chosen so that every traded price divided by the numeraire is a martingale. This measure is not a forecast of real-world probabilities; it is a no-arbitrage pricing device that exists when there is no arbitrage and is unique when the market is complete.
+A precificação neutra ao risco desconta os pagamentos esperados sob uma medida de probabilidade escolhida de modo que todo preço negociado dividido pelo numerário seja um martingal. Essa medida não é uma previsão das probabilidades do mundo real; é um instrumento de precificação sem arbitragem que existe quando não há arbitragem e é única quando o mercado é completo.
 
-## Risk-neutral probability and martingale pricing: definition and assumptions
+## Probabilidade neutra ao risco e precificação por martingal: definição e hipóteses
 
-Let $\mathbb{P}$ be the physical probability measure and $\mathbb{Q}$ a risk-neutral probability measure equivalent to $\mathbb{P}$ on the same state space. In a discrete one-period model with risk-free gross return $1+r>0$, $\mathbb{Q}$ satisfies the martingale condition
+Seja $\mathbb{P}$ a medida de probabilidade física e $\mathbb{Q}$ uma medida de probabilidade neutra ao risco equivalente a $\mathbb{P}$ no mesmo espaço de estados. Em um modelo discreto de um período com retorno bruto livre de risco $1+r>0$, $\mathbb{Q}$ satisfaz a condição de martingal
 $$\frac{S_0}{1}=\mathbb{E}^{\mathbb{Q}}\left[\frac{S_1}{1+r}\right],$$
-or equivalently $\mathbb{E}^{\mathbb{Q}}[S_1]=S_0(1+r)$. More generally, the price at time zero of any claim with payoff $V_T$ is
+ou, equivalentemente, $\mathbb{E}^{\mathbb{Q}}[S_1]=S_0(1+r)$. De modo mais geral, o preço no instante zero de qualquer direito com pagamento $V_T$ é
 $$V_0=\frac{1}{(1+r)^T}\mathbb{E}^{\mathbb{Q}}[V_T].$$
-For a digital claim paying one dollar only in the up state, the price is $q_{\uparrow}/(1+r)$, where $q_{\uparrow}=\mathbb{Q}(\text{up})$. The measure assigns positive probability to every reachable state because it is equivalent to the physical measure and state prices are strictly positive. In a complete two-state market with stock states $S_u>S_0(1+r)>S_d$, the probability is uniquely
+Para um direito digital que paga um real apenas no estado de alta, o preço é $q_{\uparrow}/(1+r)$, em que $q_{\uparrow}=\mathbb{Q}(\text{alta})$. A medida atribui probabilidade positiva a todo estado alcançável porque é equivalente à medida física e os preços de estado são estritamente positivos. Em um mercado completo de dois estados com estados da ação $S_u>S_0(1+r)>S_d$, a probabilidade é univocamente
 $$q_{\uparrow}=\frac{S_0(1+r)-S_d}{S_u-S_d}.$$
-In an incomplete market many equivalent risk-neutral measures may exist and none is selected by no-arbitrage alone. The formulas assume frictionless markets, no arbitrage, constant known risk-free rate and self-financing strategies.
+Em um mercado incompleto podem existir muitas medidas neutras ao risco equivalentes, e nenhuma delas é selecionada apenas pela ausência de arbitragem. As fórmulas pressupõem mercados sem fricções, ausência de arbitragem, taxa livre de risco constante e conhecida e estratégias autofinanciadas.
 
-## Risk-neutral probability and martingale pricing: derivation and core formulas
+## Probabilidade neutra ao risco e precificação por martingal: dedução e fórmulas centrais
 
-The martingale condition for the stock gives one linear equation in the unknown up probability $q$: $qS_u+(1-q)S_d=S_0(1+r)$. Solving yields $q=(S_0(1+r)-S_d)/(S_u-S_d)$. A general claim can be replicated in the complete two-state market by $\Delta$ shares and a bond position, and its cost was shown to equal $[qV_u+(1-q)V_d]/(1+r)$, which is exactly the $\mathbb{Q}$-expectation of the discounted payoff. The no-arbitrage argument extends this pricing rule to all claims: if the market price differed from the $\mathbb{Q}$-expectation, trading against the replicating portfolio would produce a riskless profit. For a digital paying one unit in the up state and zero in the down state, $\mathbb{E}^{\mathbb{Q}}[V_1]=q\cdot 1+(1-q)\cdot 0=q$, so discounting gives $q/(1+r)$. Changing the numeraire rescales prices but preserves the martingale property under the corresponding equivalent measure.
+A condição de martingal para a ação fornece uma equação linear na probabilidade de alta desconhecida $q$: $qS_u+(1-q)S_d=S_0(1+r)$. Resolvendo, obtém-se $q=(S_0(1+r)-S_d)/(S_u-S_d)$. Um direito geral pode ser replicado no mercado completo de dois estados por $\Delta$ ações e uma posição em título de renda fixa, e mostrou-se que seu custo é igual a $[qV_u+(1-q)V_d]/(1+r)$, que é exatamente a $\mathbb{Q}$-esperança do pagamento descontado. O argumento de ausência de arbitragem estende essa regra de precificação a todos os direitos: se o preço de mercado diferisse da $\mathbb{Q}$-esperança, negociar contra a carteira replicante produziria um lucro sem risco. Para um direito digital que paga uma unidade no estado de alta e zero no estado de baixa, $\mathbb{E}^{\mathbb{Q}}[V_1]=q\cdot 1+(1-q)\cdot 0=q$, de modo que o desconto fornece $q/(1+r)$. A mudança de numerário reescala os preços, mas preserva a propriedade de martingal sob a medida equivalente correspondente.
 
-## Risk-neutral probability and martingale pricing: worked example and boundary cases
+## Probabilidade neutra ao risco e precificação por martingal: exemplo resolvido e casos-limite
 
-Take a stock at $S_0=100$ with one-step up price 120, down price 90 and risk-free rate 5 percent. The risk-neutral probability is
-$$q=\frac{100(1.05)-90}{120-90}=\frac{15}{30}=0.5.$$
-A call with strike 100 has payoffs 20 and 0, so its risk-neutral price is
-$$C_0=\frac{0.5(20)+0.5(0)}{1.05}=9.52\text{ dollars}.$$
-A digital claim paying one dollar in the up state costs $0.5/1.05=0.4762$ dollars. As a consistency check, the risk-neutral expected stock price is
-$$\mathbb{E}^{\mathbb{Q}}[S_1]=0.5(120)+0.5(90)=105.00\text{ dollars}=100(1.05),$$
-so the discounted stock price is a martingale. At the boundary where the stock price is certain, $S_u=S_d$, the market is degenerate; when $S_d<S_0(1+r)<S_u$, the risk-neutral probability lies strictly between zero and one.
+Considere uma ação com $S_0=100$, preço de alta em um passo igual a 120, preço de baixa igual a 90 e taxa livre de risco de 5 por cento. A probabilidade neutra ao risco é
+$$q=\frac{100(1,05)-90}{120-90}=\frac{15}{30}=0,5.$$
+Uma opção de compra com preço de exercício 100 tem pagamentos 20 e 0, logo seu preço neutro ao risco é
+$$C_0=\frac{0,5(20)+0,5(0)}{1,05}=9,52\text{ reais}.$$
+Um direito digital que paga um real no estado de alta custa $0,5/1,05=0,4762$ reais. Como verificação de consistência, o preço esperado da ação sob a medida neutra ao risco é
+$$\mathbb{E}^{\mathbb{Q}}[S_1]=0,5(120)+0,5(90)=105,00\text{ reais}=100(1,05),$$
+de modo que o preço descontado da ação é um martingal. No caso-limite em que o preço da ação é certo, $S_u=S_d$, o mercado é degenerado; quando $S_d<S_0(1+r)<S_u$, a probabilidade neutra ao risco está estritamente entre zero e um.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that risk-neutral probabilities are the true probabilities of future stock moves is false. Suppose the physical up probability is 0.7 while the risk-neutral up probability is 0.5. The physical expected stock price is
-$$\mathbb{E}^{\mathbb{P}}[S_1]=0.7(120)+0.3(90)=111.00\text{ dollars},$$
-which corresponds to a 11 percent physical expected return rather than the 5 percent risk-free rate. Risk-neutral pricing replaces $\mathbb{P}$ by $\mathbb{Q}$ and discounts at the risk-free rate, so the two measures answer different questions and both are consistent with the same stock states.
+A afirmação de que as probabilidades neutras ao risco são as verdadeiras probabilidades dos movimentos futuros da ação é falsa. Suponha que a probabilidade física de alta seja 0,7, enquanto a probabilidade neutra ao risco de alta seja 0,5. O preço esperado físico da ação é
+$$\mathbb{E}^{\mathbb{P}}[S_1]=0,7(120)+0,3(90)=111,00\text{ reais},$$
+o que corresponde a um retorno esperado físico de 11 por cento, em vez da taxa livre de risco de 5 por cento. A precificação neutra ao risco substitui $\mathbb{P}$ por $\mathbb{Q}$ e desconta à taxa livre de risco, de modo que as duas medidas respondem a perguntas diferentes e ambas são consistentes com os mesmos estados da ação.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to discount a claim using the physical expected return of the underlying instead of the risk-free rate, or to treat the risk-neutral probability as a forecast that can be compared directly with historical frequencies. Another error is to assume that a risk-neutral measure is always unique: uniqueness requires market completeness, as stated by the second fundamental theorem. Finally, in a multi-period setting the risk-neutral probability must be applied period by period with the correct compounding convention, not once to the final payoff with an arbitrary exponent.
+Um erro comum é descontar um direito usando o retorno esperado físico do ativo subjacente em vez da taxa livre de risco, ou tratar a probabilidade neutra ao risco como uma previsão que pode ser comparada diretamente com frequências históricas. Outro erro é supor que uma medida neutra ao risco é sempre única: a unicidade exige completude do mercado, conforme o segundo teorema fundamental. Por fim, em um cenário de múltiplos períodos, a probabilidade neutra ao risco deve ser aplicada período a período com a convenção de capitalização correta, e não uma única vez ao pagamento final com um expoente arbitrário.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the one-step binomial replication and no-arbitrage arguments. It connects to the fundamental theorems of asset pricing, multi-step binomial trees, Girsanov's theorem for changing measures and the risk-neutral expectation representation of Black-Scholes prices.
+Esta aula se baseia na replicação binomial de um passo e nos argumentos de ausência de arbitragem. Ela se conecta aos teoremas fundamentais da precificação de ativos, às árvores binomiais de múltiplos passos, ao teorema de Girsanov para mudança de medidas e à representação de preços de Black-Scholes como esperança neutra ao risco.

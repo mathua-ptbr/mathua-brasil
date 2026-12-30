@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Embed the field",
-      "Track a conjugate",
-      "Check membership"
+      "Imersão do corpo",
+      "Acompanhar um conjugado",
+      "Verificar pertinência"
     ]
   },
   {
-    "label": "Splitting fields",
-    "section": "Splitting fields",
+    "label": "Corpos de decomposição",
+    "section": "Corpos de decomposição",
     "subgoals": [
-      "Factor the polynomial",
-      "Adjoin the roots",
-      "Identify the field"
+      "Fatorar o polinômio",
+      "Adjuntar as raízes",
+      "Identificar o corpo"
     ]
   },
   {
-    "label": "Roots of unity",
-    "section": "Roots of unity",
+    "label": "Raízes da unidade",
+    "section": "Raízes da unidade",
     "subgoals": [
-      "Count primitive roots",
-      "Compute the totient",
-      "Read the degree"
+      "Contar as raízes primitivas",
+      "Calcular a função totiente",
+      "Ler o grau"
     ]
   }
 ]

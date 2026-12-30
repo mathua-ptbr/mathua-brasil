@@ -1,29 +1,29 @@
 [
   {
-    "label": "Forward differences",
-    "section": "Forward differences",
+    "label": "Diferenças progressivas",
+    "section": "Diferenças finitas progressivas",
     "subgoals": [
-      "Compute the first difference",
-      "Iterate the difference",
-      "Divide by the correct power of two"
+      "Calcular a primeira diferença",
+      "Iterar a diferença",
+      "Dividir pela potência de dois correta"
     ]
   },
   {
-    "label": "Geometric terms",
-    "section": "Geometric terms",
+    "label": "Termos geométricos",
+    "section": "Termos geométricos",
     "subgoals": [
-      "Compute the differences of r^n",
-      "Form the transformed ratio",
-      "Sum the transformed series"
+      "Calcular as diferenças de r^n",
+      "Formar a razão transformada",
+      "Somar a série transformada"
     ]
   },
   {
-    "label": "The harmonic series",
-    "section": "The harmonic series",
+    "label": "A série harmônica",
+    "section": "A série harmônica",
     "subgoals": [
-      "Compute the differences of 1/(n+1)",
-      "Write the transformed coefficient",
-      "Identify the resulting sum"
+      "Calcular as diferenças de 1/(n+1)",
+      "Escrever o coeficiente transformado",
+      "Identificar a soma resultante"
     ]
   }
 ]

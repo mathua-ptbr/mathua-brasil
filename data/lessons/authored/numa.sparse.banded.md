@@ -1,21 +1,21 @@
-# Banded storage
+# Armazenamento em faixa
 
-A banded matrix has all nonzeros within a fixed distance of the diagonal. Storing only that band turns an n-by-n array into a rectangle of width p+q+1.
+Uma matriz em faixa tem todos os elementos não nulos dentro de uma distância fixa da diagonal. Armazenar apenas essa faixa transforma um arranjo n por n em um retângulo de largura p+q+1.
 
-## The band
+## A faixa
 
-Lower bandwidth p and upper bandwidth q bound the offsets that can be nonzero. The band holds at most (p+q+1)n entries.
+A largura de faixa inferior p e a largura de faixa superior q limitam os deslocamentos que podem ser não nulos. A faixa contém no máximo (p+q+1)n entradas.
 
-## Elimination
+## Eliminação
 
-LU without pivoting preserves the band, so the factors fit in the same rectangle. Pivoting inside the band keeps it; pivoting outside destroys it.
+A decomposição LU sem pivoteamento preserva a faixa, de modo que os fatores cabem no mesmo retângulo. O pivoteamento dentro da faixa a mantém; o pivoteamento fora a destrói.
 
-## Cost
+## Custo
 
-Banded elimination costs O(n p squared) when p and q are comparable. That is linear in n for a fixed band.
+A eliminação em faixa custa O(n p ao quadrado) quando p e q são comparáveis. Isso é linear em n para uma faixa fixa.
 
-To check your understanding, read the bandwidths, preserve the band and count the elimination work.
+Para verificar sua compreensão, leia as larguras de faixa, preserve a faixa e conte o trabalho de eliminação.
 
-The band is a promise that the matrix makes and pivoting can break.
+A faixa é uma promessa que a matriz faz e que o pivoteamento pode quebrar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

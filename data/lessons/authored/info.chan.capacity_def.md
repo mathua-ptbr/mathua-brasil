@@ -1,39 +1,39 @@
-# Information channel capacity optimization
+# Otimização da capacidade de um canal de informação
 
-The capacity of a channel is the maximum mutual information that can be transferred per use, optimized over all input distributions. It is a single number attached to the channel that governs the asymptotic rate of reliable communication.
+A capacidade de um canal é a informação mútua máxima que pode ser transferida por uso, otimizada sobre todas as distribuições de entrada. É um único número associado ao canal que governa a taxa assintótica de comunicação confiável.
 
-## Capacity as a supremum of mutual information
+## Capacidade como supremo da informação mútua
 
-For a discrete memoryless channel $W(y\mid x)$ the information capacity in bits per use is
+Para um canal discreto sem memória $W(y\mid x)$, a capacidade de informação em bits por uso é
 $$C=\max_{p_X} I(X;Y)=\max_{p_X}\sum_{x,y}p_X(x)W(y\mid x)\log_2\frac{W(y\mid x)}{r(y)},$$
-where $r(y)=\sum_x p_X(x)W(y\mid x)$. The maximum is over probability distributions $p_X$ on the finite input alphabet. For every fixed $p_X$ the value $I(X;Y)$ is computed from the induced output marginal and the conditional law $W$. Capacity depends only on the channel matrix and not on the prior data.
+onde $r(y)=\sum_x p_X(x)W(y\mid x)$. O máximo é tomado sobre as distribuições de probabilidade $p_X$ no alfabeto de entrada finito. Para cada $p_X$ fixada, o valor $I(X;Y)$ é calculado a partir da marginal de saída induzida e da lei condicional $W$. A capacidade depende apenas da matriz do canal e não dos dados a priori.
 
-## Optimization over input distributions
+## Otimização sobre as distribuições de entrada
 
-The functional $p_X\mapsto I(p_X,W)$ is concave in $p_X$ because mutual information is concave in the input distribution for a fixed channel. Since the simplex of input distributions is compact and the functional continuous, the maximum exists and can be found by concave optimization. Standard upper bounds are $C\le\log_2|\mathcal X|$ and $C\le\log_2|\mathcal Y|$, because $I(X;Y)\le H(X)\le\log_2|\mathcal X|$ and $I(X;Y)\le H(Y)\le\log_2|\mathcal Y|$. Weakly symmetric channels have a closed-form optimum with uniform input.
+O funcional $p_X\mapsto I(p_X,W)$ é côncavo em $p_X$, pois a informação mútua é côncava na distribuição de entrada para um canal fixo. Como o simplex das distribuições de entrada é compacto e o funcional é contínuo, o máximo existe e pode ser encontrado por otimização côncava. As cotas superiores padrão são $C\le\log_2|\mathcal X|$ e $C\le\log_2|\mathcal Y|$, pois $I(X;Y)\le H(X)\le\log_2|\mathcal X|$ e $I(X;Y)\le H(Y)\le\log_2|\mathcal Y|$. Canais fracamente simétricos têm ótimo em forma fechada com entrada uniforme.
 
-## Upper bounds and operational interpretation
+## Cotas superiores e interpretação operacional
 
-Operationally, a block code of rate $R=(\log_2 M)/n$ bits per use is achievable when $R<C$: for every $\epsilon>0$ there exists for large $n$ a code with $M\ge 2^{n(C-\epsilon)}$ messages and block error probability at most $\epsilon$. Conversely if $R>C$ the error probability cannot tend to zero. Capacity therefore separates rates at which reliable communication is possible from rates at which it is impossible, without specifying the code construction.
+Operacionalmente, um código de bloco de taxa $R=(\log_2 M)/n$ bits por uso é atingível quando $R<C$: para todo $\epsilon>0$ existe, para $n$ grande, um código com $M\ge 2^{n(C-\epsilon)}$ mensagens e probabilidade de erro de bloco no máximo $\epsilon$. Reciprocamente, se $R>C$, a probabilidade de erro não pode tender a zero. A capacidade, portanto, separa as taxas nas quais a comunicação confiável é possível das taxas nas quais ela é impossível, sem especificar a construção do código.
 
-## Theorem
+## Teorema
 
-For a discrete memoryless channel $W(y\mid x)$, the information capacity $C=\max_{p_X}I(X;Y)$ equals the supremum of rates $R=(\log_2 M)/n$ for which block codes exist with vanishing error probability. Rates below $C$ are achievable by random coding and rates above $C$ are excluded by the Fano converse. Mutual information is concave in $p_X$ and the simplex is compact, so the maximum exists, and $I(X;Y)\le H(X)\le\log_2|\mathcal X|$ together with $I(X;Y)\le H(Y)\le\log_2|\mathcal Y|$ gives the two elementary upper bounds.
+Para um canal discreto sem memória $W(y\mid x)$, a capacidade de informação $C=\max_{p_X}I(X;Y)$ é igual ao supremo das taxas $R=(\log_2 M)/n$ para as quais existem códigos de bloco com probabilidade de erro tendendo a zero. Taxas abaixo de $C$ são atingíveis por codificação aleatória e taxas acima de $C$ são excluídas pela recíproca de Fano. A informação mútua é côncava em $p_X$ e o simplex é compacto, logo o máximo existe, e $I(X;Y)\le H(X)\le\log_2|\mathcal X|$ juntamente com $I(X;Y)\le H(Y)\le\log_2|\mathcal Y|$ fornece as duas cotas superiores elementares.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the binary channel $W(1\mid 0)=1/8$ and $W(1\mid 1)=3/4$ with uniform input. The output one-probability is
+Considere o canal binário $W(1\mid 0)=1/8$ e $W(1\mid 1)=3/4$ com entrada uniforme. A probabilidade de saída igual a um é
 $$r(1)=\tfrac12\cdot\tfrac18+\tfrac12\cdot\tfrac34=\tfrac1{16}+\tfrac{6}{16}=\tfrac{7}{16}.$$
-The output entropy is $H(Y)=h_2(7/16)=0.988699$ bits. The conditional output entropy is $H(Y\mid X)=\tfrac12 h_2(1/8)+\tfrac12 h_2(3/4)=0.5(0.543564+0.811278)=0.677421$ bits. Hence at uniform input $I(X;Y)=0.988699-0.677421=0.311278$ bits. This is a lower bound on the capacity, which equals 0.311278 bits if optimization confirms uniform input is optimal for this channel.
+A entropia de saída é $H(Y)=h_2(7/16)=0.988699$ bits. A entropia condicional de saída é $H(Y\mid X)=\tfrac12 h_2(1/8)+\tfrac12 h_2(3/4)=0.5(0.543564+0.811278)=0.677421$ bits. Logo, com entrada uniforme, $I(X;Y)=0.988699-0.677421=0.311278$ bits. Esta é uma cota inferior para a capacidade, que é igual a 0.311278 bits se a otimização confirmar que a entrada uniforme é ótima para este canal.
 
-## Counterexample
+## Contraexemplo
 
-Capacity is not the mutual information at an arbitrary input distribution. For a BSC with crossover $1/4$ the capacity is $1-h_2(1/4)=0.188722$ bits, attained by uniform input. If the input is skewed with $p(1)=0.9$ then the output is skewed too and direct computation gives $I\approx 0.070013$ bits, much smaller than the capacity. Maximizing requires searching over input distributions rather than fixing one convenient choice.
+A capacidade não é a informação mútua em uma distribuição de entrada arbitrária. Para um BSC com probabilidade de cruzamento $1/4$, a capacidade é $1-h_2(1/4)=0.188722$ bits, atingida com entrada uniforme. Se a entrada for enviesada com $p(1)=0.9$, então a saída também é enviesada e o cálculo direto fornece $I\approx 0.070013$ bits, muito menor que a capacidade. Maximizar exige buscar sobre as distribuições de entrada em vez de fixar uma escolha conveniente.
 
-### Common mistake
+### Erro comum
 
-A frequent error is to maximize $H(Y)$ alone while ignoring $H(Y\mid X)$, or to assume uniform input is always optimal. Another misconception is that capacity depends on the source distribution; it is a property of the channel transition law alone while the actual rate for a given input distribution is the mutual information $I(p_X,W)$.
+Um erro frequente é maximizar apenas $H(Y)$ ignorando $H(Y\mid X)$, ou supor que a entrada uniforme é sempre ótima. Outro equívoco é acreditar que a capacidade depende da distribuição da fonte; ela é uma propriedade apenas da lei de transição do canal, enquanto a taxa efetiva para uma dada distribuição de entrada é a informação mútua $I(p_X,W)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on DMC transition matrices and BSC/BEC examples and leads to symmetric channels, coding achievability and the coding converse.
+Esta aula se apoia em matrizes de transição de DMC e em exemplos de BSC/BEC e conduz a canais simétricos, à atingibilidade da codificação e à recíproca da codificação.

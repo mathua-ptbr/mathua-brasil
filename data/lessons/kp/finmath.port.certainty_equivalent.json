@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of certainty equivalent and risk premium",
-    "section": "Certainty equivalents and portfolio choice: definition and assumptions",
+    "label": "Definições de equivalente de certeza e prêmio de risco",
+    "section": "Equivalentes de certeza e escolha de carteira: definição e hipóteses",
     "subgoals": [
-      "Define certainty equivalent as the certain wealth giving the same expected utility as a gamble",
-      "Define risk premium as expected value minus certainty equivalent and state its sign for concave utility",
-      "Write the log and mean-variance certainty-equivalent formulas with their domain conditions"
+      "Definir equivalente de certeza como a riqueza certa que gera a mesma utilidade esperada de um jogo de azar",
+      "Definir prêmio de risco como o valor esperado menos o equivalente de certeza e indicar seu sinal para utilidade côncava",
+      "Escrever as fórmulas do equivalente de certeza para o logaritmo e para média-variância com suas condições de domínio"
     ]
   },
   {
-    "label": "Inversion and Jensen derivation",
-    "section": "Certainty equivalents and portfolio choice: derivation and core formulas",
+    "label": "Inversão e dedução por Jensen",
+    "section": "Equivalentes de certeza e escolha de carteira: dedução e fórmulas principais",
     "subgoals": [
-      "Invert expected log utility to derive the geometric-mean certainty equivalent for two outcomes",
-      "Read the mean-variance certainty equivalent directly from the quadratic utility expression",
-      "Use Jensen's inequality to prove certainty equivalent lies below expected value for risk-averse utility"
+      "Inverter a utilidade logarítmica esperada para deduzir o equivalente de certeza da média geométrica para dois resultados",
+      "Ler o equivalente de certeza de média-variância diretamente da expressão da utilidade quadrática",
+      "Usar a desigualdade de Jensen para provar que o equivalente de certeza fica abaixo do valor esperado para utilidade avessa ao risco"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Certainty equivalents and portfolio choice: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Equivalentes de certeza e escolha de carteira: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute log certainty equivalent and risk premium for a two-outcome gamble",
-      "Compute mean-variance certainty equivalent with volatility converted to decimal units",
-      "Compare a certain payoff with a higher-mean gamble whose certainty equivalent is lower"
+      "Calcular o equivalente de certeza logarítmico e o prêmio de risco para um jogo de azar com dois resultados",
+      "Calcular o equivalente de certeza de média-variância com a volatilidade convertida para unidades decimais",
+      "Comparar um pagamento certo com um jogo de azar de média maior cujo equivalente de certeza é menor"
     ]
   }
 ]

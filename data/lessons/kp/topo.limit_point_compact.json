@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite sets",
-    "section": "Finite sets",
+    "label": "Conjuntos finitos",
+    "section": "Conjuntos finitos",
     "subgoals": [
-      "State the relation behind limit point compactness",
-      "Identify the data in finite sets",
-      "Carry out the finite sets step"
+      "Enunciar a relação por trás da compacidade por pontos de acumulação",
+      "Identificar os dados em conjuntos finitos",
+      "Executar a etapa de conjuntos finitos"
     ]
   },
   {
-    "label": "Interval compactness",
-    "section": "Interval compactness",
+    "label": "Compacidade de intervalos",
+    "section": "Compacidade de intervalos",
     "subgoals": [
-      "State the relation behind limit point compactness",
-      "Identify the data in interval compactness",
-      "Carry out the interval compactness step"
+      "Enunciar a relação por trás da compacidade por pontos de acumulação",
+      "Identificar os dados na compacidade de intervalos",
+      "Executar a etapa de compacidade de intervalos"
     ]
   },
   {
-    "label": "Equivalence in metric spaces",
-    "section": "Equivalence in metric spaces",
+    "label": "Equivalência em espaços métricos",
+    "section": "Equivalência em espaços métricos",
     "subgoals": [
-      "State the relation behind limit point compactness",
-      "Identify the data in equivalence in metric spaces",
-      "Carry out the equivalence in metric spaces step"
+      "Enunciar a relação por trás da compacidade por pontos de acumulação",
+      "Identificar os dados na equivalência em espaços métricos",
+      "Executar a etapa de equivalência em espaços métricos"
     ]
   }
 ]

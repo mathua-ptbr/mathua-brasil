@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fiber dimension",
-    "section": "Fiber dimension",
+    "label": "Dimensão da fibra",
+    "section": "Dimensão da fibra",
     "subgoals": [
-      "State the relation behind fibrations",
-      "Identify the data in fiber dimension",
-      "Carry out the fiber dimension step"
+      "Enunciar a relação por trás das fibrações",
+      "Identificar os dados na dimensão da fibra",
+      "Executar a etapa da dimensão da fibra"
     ]
   },
   {
-    "label": "Total dimension",
-    "section": "Total dimension",
+    "label": "Dimensão total",
+    "section": "Dimensão total",
     "subgoals": [
-      "State the relation behind fibrations",
-      "Identify the data in total dimension",
-      "Carry out the total dimension step"
+      "Enunciar a relação por trás das fibrações",
+      "Identificar os dados na dimensão total",
+      "Executar a etapa da dimensão total"
     ]
   },
   {
-    "label": "The base",
-    "section": "The base",
+    "label": "A base",
+    "section": "A base",
     "subgoals": [
-      "State the relation behind fibrations",
-      "Identify the data in the base",
-      "Carry out the the base step"
+      "Enunciar a relação por trás das fibrações",
+      "Identificar os dados na base",
+      "Executar a etapa da base"
     ]
   }
 ]

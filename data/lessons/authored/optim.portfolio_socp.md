@@ -1,19 +1,19 @@
-# Portfolio selection as a cone program
+# Seleção de carteiras como um programa de cone
 
-A portfolio problem trades expected return against a risk measured by a norm. When the risk is a standard deviation the model is a second-order cone program.
+Um problema de carteira equilibra o retorno esperado com um risco medido por uma norma. Quando o risco é um desvio padrão, o modelo é um programa de cone de segunda ordem.
 
-## Risk as a norm
+## Risco como uma norma
 
-The covariance matrix supplies a square root, and the risk of a weight vector is the norm of its transformed version. Fixing a risk budget therefore fixes a norm bound.
+A matriz de covariância fornece uma raiz quadrada, e o risco de um vetor de pesos é a norma de sua versão transformada. Fixar um orçamento de risco, portanto, fixa um limite de norma.
 
-## The return constraint
+## A restrição de retorno
 
-The expected return is a linear function of the weights. Requiring a minimum return adds one linear row to the same cone program.
+O retorno esperado é uma função linear dos pesos. Exigir um retorno mínimo acrescenta uma linha linear ao mesmo programa de cone.
 
-## The efficient frontier
+## A fronteira eficiente
 
-Sweeping the risk budget traces the frontier. Each point on it is the best return available at that risk, which is what makes the curve useful.
+Percorrer o orçamento de risco traça a fronteira. Cada ponto sobre ela é o melhor retorno disponível naquele risco, o que torna a curva útil.
 
-To check your understanding, multiply the weights by the covariance square root, multiply the weights by expected returns and compare risk at equal return.
+Para verificar seu entendimento, multiplique os pesos pela raiz quadrada da covariância, multiplique os pesos pelos retornos esperados e compare o risco com retorno igual.
 
-The weights must sum to one, so the model carries an equality row as well as the cone. The frontier starts at the minimum-risk portfolio and rises from there.
+Os pesos devem somar um, então o modelo carrega uma linha de igualdade, além do cone. A fronteira começa na carteira de risco mínimo e sobe a partir daí.

@@ -1,17 +1,17 @@
-# The limit inferior of a sequence
+# O limite inferior de uma sequência
 
-The limit inferior is the smallest value that a subsequence can approach. It is the mirror image of the limit superior.
+O limite inferior é o menor valor que uma subsequência pode aproximar. É a imagem espelhada do limite superior.
 
-## Subsequential limits
+## Limites de subsequências
 
-The limit inferior is the infimum of all subsequential limits. Every convergent subsequence contributes one candidate. The smallest candidate is the limit inferior. For a convergent sequence it agrees with the ordinary limit. Equivalently, it is the limit of the tail infima: \(\liminf a_n = \sup_{n\ge1}\inf_{k\ge n} a_k\). Each tail infimum can only increase, and its limit is the smallest value the sequence approaches infinitely often.
+O limite inferior é o ínfimo de todos os limites de subsequências. Cada subsequência convergente contribui com um candidato. O menor candidato é o limite inferior. Para uma sequência convergente, ele coincide com o limite usual. De forma equivalente, é o limite dos ínfimos das caudas: \(\liminf a_n = \sup_{n\ge1}\inf_{k\ge n} a_k\). Cada ínfimo de cauda só pode aumentar, e seu limite é o menor valor que a sequência aproxima infinitas vezes.
 
-## The smallest cluster point
+## O menor ponto de acumulação
 
-For a sequence with even constant A and odd constant B, the limit inferior is the smaller of A and B. A shift by C adds C to that value. The comparison between the two subsequences is unchanged.
+Para uma sequência com constante par A e constante ímpar B, o limite inferior é o menor entre A e B. Um deslocamento por C soma C a esse valor. A comparação entre as duas subsequências permanece inalterada.
 
-## Convergent sequences and shifts
+## Sequências convergentes e deslocamentos
 
-A convergent sequence has equal limit superior and limit inferior. If the sequence is shifted, both limits shift by the same amount. The difference between the two is a measure of oscillation, and a shift does not change that difference.
+Uma sequência convergente tem limite superior e limite inferior iguais. Se a sequência for deslocada, ambos os limites se deslocam pela mesma quantidade. A diferença entre os dois é uma medida de oscilação, e um deslocamento não altera essa diferença.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

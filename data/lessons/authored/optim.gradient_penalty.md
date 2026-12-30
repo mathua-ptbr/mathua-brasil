@@ -1,19 +1,19 @@
-# Gradient penalties
+# Penalidades de gradiente
 
-A gradient penalty adds the norm of a gradient to the objective. The penalty discourages a steep or unstable response and can enforce a constraint on the derivative without a hard projection.
+Uma penalidade de gradiente adiciona a norma de um gradiente ao objetivo. A penalidade desencoraja uma resposta íngreme ou instável e pode impor uma restrição sobre a derivada sem uma projeção rígida.
 
-## The two uses
+## Os dois usos
 
-In generative models the penalty keeps the discriminator smooth so its gradient carries signal. In constrained optimisation the penalty is a soft way to enforce a Lipschitz condition on a learned map.
+Em modelos generativos, a penalidade mantém o discriminador suave para que seu gradiente carregue sinal. Em otimização com restrições, a penalidade é uma forma suave de impor uma condição de Lipschitz sobre um mapa aprendido.
 
-## The discretisation
+## A discretização
 
-The gradient norm is evaluated at sampled points, often interpolated between real and generated data. The penalty is therefore a Monte Carlo estimate and has its own variance.
+A norma do gradiente é calculada em pontos amostrados, muitas vezes interpolados entre dados reais e gerados. A penalidade é, portanto, uma estimativa de Monte Carlo e tem sua própria variância.
 
-## The weight
+## O peso
 
-The penalty weight trades constraint satisfaction against the original objective. Too small a weight leaves the constraint violated, and too large a weight flattens the model.
+O peso da penalidade equilibra a satisfação da restrição contra o objetivo original. Um peso muito pequeno deixa a restrição violada, e um peso muito grande achata o modelo.
 
-To check your understanding, smooth a discriminator, sample points and trade constraint against objective.
+Para verificar seu entendimento, suavize um discriminador, amostre pontos e equilibre a restrição contra o objetivo.
 
-A gradient penalty is a soft Lipschitz constraint, and its weight is the only lever between fidelity and smoothness.
+Uma penalidade de gradiente é uma restrição de Lipschitz suave, e seu peso é a única alavanca entre fidelidade e suavidade.

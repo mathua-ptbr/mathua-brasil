@@ -1,38 +1,38 @@
-# Lie algebras and Lie bracket
+# Álgebras de Lie e colchete de Lie
 
-A Lie algebra is a vector space with a bracket that measures noncommutativity. The Jacobi identity replaces associativity, and matrix commutators provide the main examples.
+Uma álgebra de Lie é um espaço vetorial com um colchete que mede a não comutatividade. A identidade de Jacobi substitui a associatividade, e os comutadores de matrizes fornecem os principais exemplos.
 
-## Definition
+## Definição
 
-A Lie algebra over a field $\mathbb F$ (here $\mathbb F=\mathbb R$ or $\mathbb C$) is a vector space $\mathfrak g$ with a bilinear map $[\cdot,\cdot]:\mathfrak g\times\mathfrak g\to\mathfrak g$ such that
-$$[X,X]=0\quad\text{and}\quad[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0$$
-for all $X,Y,Z\in\mathfrak g$. Alternation implies $[X,Y]=-[Y,X]$ in characteristic not two. A Lie subalgebra is a subspace closed under the bracket; an ideal is a subspace $I$ with $[X,Y]\in I$ for $X\in\mathfrak g$ and $Y\in I$; the center is $\{X:[X,Y]=0\text{ for all }Y\}$. The derived algebra is $[\mathfrak g,\mathfrak g]=\operatorname{span}\{[X,Y]\}$. Matrix groups have Lie algebras
+Uma álgebra de Lie sobre um corpo $\mathbb F$ (aqui $\mathbb F=\mathbb R$ ou $\mathbb C$) é um espaço vetorial $\mathfrak g$ com uma aplicação bilinear $[\cdot,\cdot]:\mathfrak g\times\mathfrak g\to\mathfrak g$ tal que
+$$[X,X]=0\quad\text{e}\quad[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0$$
+para todos $X,Y,Z\in\mathfrak g$. A alternância implica $[X,Y]=-[Y,X]$ em característica diferente de dois. Uma subálgebra de Lie é um subespaço fechado em relação ao colchete; um ideal é um subespaço $I$ com $[X,Y]\in I$ para $X\in\mathfrak g$ e $Y\in I$; o centro é $\{X:[X,Y]=0\text{ para todo }Y\}$. A álgebra derivada é $[\mathfrak g,\mathfrak g]=\operatorname{span}\{[X,Y]\}$. Grupos de matrizes têm álgebras de Lie
 $$\mathfrak{gl}(n,\mathbb R)=M_n(\mathbb R),\quad \mathfrak{sl}(n,\mathbb R)=\{X:\operatorname{tr}X=0\},$$
 $$\mathfrak{so}(n)=\{X:X^T=-X\},\quad \mathfrak{su}(n)=\{X:X^*=-X,\ \operatorname{tr}X=0\},$$
-with the commutator bracket $[X,Y]=XY-YX$. The Heisenberg Lie algebra of dimension $2k+1$ has basis $X_i,Y_i,Z$ with $[X_i,Y_i]=Z$ and all other brackets zero.
+com o colchete de comutador $[X,Y]=XY-YX$. A álgebra de Lie de Heisenberg de dimensão $2k+1$ tem base $X_i,Y_i,Z$ com $[X_i,Y_i]=Z$ e todos os demais colchetes nulos.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Each matrix group example above is a Lie algebra with its matrix commutator. Their dimensions are $\dim\mathfrak{so}(n)=n(n-1)/2$, $\dim\mathfrak{su}(n)=n^2-1$, $\dim\mathfrak{sl}(n,\mathbb R)=n^2-1$ and the Heisenberg algebra has dimension $2k+1$. For every $X$, the adjoint map $\operatorname{ad}_X(Y)=[X,Y]$ is a derivation of the Lie bracket, $\operatorname{ad}_X([Y,Z])=[\operatorname{ad}_XY,Z]+[Y,\operatorname{ad}_XZ]$. A Lie algebra is abelian if and only if its bracket vanishes identically; then its center is the whole algebra.
+**Teorema.** Cada exemplo de grupo de matrizes acima é uma álgebra de Lie com seu comutador de matrizes. Suas dimensões são $\dim\mathfrak{so}(n)=n(n-1)/2$, $\dim\mathfrak{su}(n)=n^2-1$, $\dim\mathfrak{sl}(n,\mathbb R)=n^2-1$ e a álgebra de Heisenberg tem dimensão $2k+1$. Para todo $X$, a aplicação adjunta $\operatorname{ad}_X(Y)=[X,Y]$ é uma derivação do colchete de Lie, $\operatorname{ad}_X([Y,Z])=[\operatorname{ad}_XY,Z]+[Y,\operatorname{ad}_XZ]$. Uma álgebra de Lie é abeliana se e somente se seu colchete é identicamente nulo; nesse caso, seu centro é toda a álgebra.
 
-**Proof sketch.** Skew-symmetric matrices satisfy $\operatorname{tr}([X,Y])=0$ in any associative algebra, and the commutator preserves the conditions $X^T=-X$ or $X^*=-X$: for skew matrices, $[X,Y]^T=(XY-YX)^T=Y^TX^T-X^TY^T=Y(-X)-(-X)Y=-XY+YX=-[X,Y]$. The trace condition for $\mathfrak{sl}$ and $\mathfrak{su}$ is preserved because $\operatorname{tr}(XY-YX)=0$. The dimension of $\mathfrak{so}(n)$ is the number of strict upper-triangular entries, $n(n-1)/2$; for $\mathfrak{su}(n)$ a skew-Hermitian matrix has $n^2$ real parameters and the trace condition removes one, giving $n^2-1$. The Heisenberg basis has $k$ pairs plus $Z$, giving $2k+1$, and any bracket of two generators gives a central multiple of $Z$. The derivation property of $\operatorname{ad}_X$ is exactly the Jacobi identity rewritten. The Jacobi identity also follows from the associative algebra identity for commutators via the Leibniz rule.
+**Esboço da demonstração.** Matrizes antissimétricas satisfazem $\operatorname{tr}([X,Y])=0$ em qualquer álgebra associativa, e o comutador preserva as condições $X^T=-X$ ou $X^*=-X$: para matrizes antissimétricas, $[X,Y]^T=(XY-YX)^T=Y^TX^T-X^TY^T=Y(-X)-(-X)Y=-XY+YX=-[X,Y]$. A condição sobre o traço para $\mathfrak{sl}$ e $\mathfrak{su}$ é preservada porque $\operatorname{tr}(XY-YX)=0$. A dimensão de $\mathfrak{so}(n)$ é o número de entradas estritamente acima da diagonal, $n(n-1)/2$; para $\mathfrak{su}(n)$, uma matriz anti-hermitiana tem $n^2$ parâmetros reais e a condição sobre o traço remove um, dando $n^2-1$. A base de Heisenberg tem $k$ pares mais $Z$, dando $2k+1$, e qualquer colchete de dois geradores dá um múltiplo central de $Z$. A propriedade de derivação de $\operatorname{ad}_X$ é exatamente a identidade de Jacobi reescrita. A identidade de Jacobi também decorre da identidade da álgebra associativa para comutadores por meio da regra de Leibniz.
 
-## Worked example
+## Exemplo resolvido
 
-For $n=3$, the Lie algebra $\mathfrak{so}(3)$ has dimension $3\cdot2/2=3$ and consists of skew-symmetric $3\times3$ matrices. With basis
+Para $n=3$, a álgebra de Lie $\mathfrak{so}(3)$ tem dimensão $3\cdot2/2=3$ e consiste em matrizes antissimétricas $3\times3$. Com base
 $$E_1=\begin{pmatrix}0&0&0\\0&0&-1\\0&1&0\end{pmatrix},\quad E_2=\begin{pmatrix}0&0&1\\0&0&0\\-1&0&0\end{pmatrix},\quad E_3=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&0\end{pmatrix},$$
-one computes $[E_1,E_2]=E_3$ and cyclic permutations. In a Lie algebra where $[X,[Y,Z]]=3W$ and $[Y,[Z,X]]=5W$, the Jacobi identity forces $[Z,[X,Y]]=-8W$, so the scalar coefficient is $-8$. For the Heisenberg algebra with $k=2$, the dimension is $2\cdot2+1=5$.
+calcula-se $[E_1,E_2]=E_3$ e as permutações cíclicas. Em uma álgebra de Lie em que $[X,[Y,Z]]=3W$ e $[Y,[Z,X]]=5W$, a identidade de Jacobi força $[Z,[X,Y]]=-8W$, de modo que o coeficiente escalar é $-8$. Para a álgebra de Heisenberg com $k=2$, a dimensão é $2\cdot2+1=5$.
 
-## Counterexample
+## Contraexemplo
 
-Define a bilinear alternating bracket on $\mathbb R^3$ with basis $e_1,e_2,e_3$ by $[e_1,e_2]=e_1$, $[e_2,e_3]=e_2$ and $[e_3,e_1]=e_3$. The Jacobi identity on $e_1,e_2,e_3$ gives
+Defina um colchete bilinear alternado em $\mathbb R^3$ com base $e_1,e_2,e_3$ por $[e_1,e_2]=e_1$, $[e_2,e_3]=e_2$ e $[e_3,e_1]=e_3$. A identidade de Jacobi em $e_1,e_2,e_3$ dá
 $$[e_1,[e_2,e_3]]+[e_2,[e_3,e_1]]+[e_3,[e_1,e_2]]=[e_1,e_2]+[e_2,e_3]+[e_3,e_1]=e_1+e_2+e_3\ne0.$$
-Thus this alternating bracket is not a Lie bracket; alternation alone is insufficient.
+Assim, esse colchete alternado não é um colchete de Lie; a alternância por si só é insuficiente.
 
-## Common misconceptions
+## Erros comuns
 
-A Lie bracket is neither associative nor commutative; it is alternating and satisfies the Jacobi identity. Also, the matrix commutator is not zero merely because the matrices are nonzero, and a Lie algebra over a field of characteristic two requires separate treatment of alternation and skew-symmetry.
+Um colchete de Lie não é associativo nem comutativo; ele é alternado e satisfaz a identidade de Jacobi. Além disso, o comutador de matrizes não é nulo apenas porque as matrizes são não nulas, e uma álgebra de Lie sobre um corpo de característica dois exige tratamento separado da alternância e da antissimetria.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on matrix Lie groups and group definitions. It leads to the adjoint representation, the Killing form, root systems and Lie's theorems.
+Baseia-se em grupos de Lie de matrizes e definições de grupos. Conduz à representação adjunta, à forma de Killing, a sistemas de raízes e aos teoremas de Lie.

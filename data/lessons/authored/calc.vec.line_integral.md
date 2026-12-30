@@ -1,19 +1,19 @@
-# Line integrals
+# Integrais de linha
 
-## Integrating along a path
+## Integrando ao longo de um caminho
 
-A line integral adds up a quantity along a curve rather than across an interval. Writing the path as \(x(t), y(t)\) over \(a \le t \le b\), the integral of a field \((P, Q)\) is
+Uma integral de linha soma uma quantidade ao longo de uma curva, em vez de ao longo de um intervalo. Escrevendo o caminho como \(x(t), y(t)\) com \(a \le t \le b\), a integral de um campo \((P, Q)\) é
 
 \[\int_C P\,dx + Q\,dy = \int_a^b \left(P\,\frac{dx}{dt} + Q\,\frac{dy}{dt}\right) dt.\]
 
-The path's direction matters: reversing the parameter interval changes the sign.
+A direção do caminho importa: inverter o intervalo do parâmetro muda o sinal.
 
-## Gradient fields
+## Campos gradiente
 
-When \((P, Q)\) is the gradient of a function \(f\), the integral is \(f\) evaluated at the endpoint minus its value at the start. For \((x, y)\), which is the gradient of \((x^2 + y^2)/2\), the integral from the origin to \((4, 6)\) is \((16 + 36)/2 = 26\).
+Quando \((P, Q)\) é o gradiente de uma função \(f\), a integral é \(f\) calculada no ponto final menos o seu valor no ponto inicial. Para \((x, y)\), que é o gradiente de \((x^2 + y^2)/2\), a integral da origem até \((4, 6)\) é \((16 + 36)/2 = 26\).
 
-The path never enters the calculation, which is the whole content of the fundamental theorem for line integrals.
+O caminho nunca entra no cálculo, o que é todo o conteúdo do teorema fundamental para integrais de linha.
 
-## Path independence
+## Independência do caminho
 
-A field is a gradient exactly when it is path independent, and by Clairaut that happens when \(\partial P/\partial y = \partial Q/\partial x\). When the test fails, a closed loop can return a non-zero value, and that number is what a curl measures.
+Um campo é um gradiente exatamente quando é independente do caminho e, por Clairaut, isso acontece quando \(\partial P/\partial y = \partial Q/\partial x\). Quando o teste falha, um laço fechado pode retornar um valor não nulo, e esse número é o que o rotacional mede.

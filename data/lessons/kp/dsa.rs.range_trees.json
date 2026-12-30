@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Orthogonal range trees and fractional cascading: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores de intervalo ortogonais e cascata fracionária: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Orthogonal range trees and fractional cascading",
-      "Identify the variables, constraints and hypotheses in Orthogonal range trees and fractional cascading",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores de intervalo ortogonais e cascata fracionária",
+      "Identificar as variáveis, restrições e hipóteses em árvores de intervalo ortogonais e cascata fracionária",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Orthogonal range trees and fractional cascading: core result",
+    "label": "Resultado central",
+    "section": "Árvores de intervalo ortogonais e cascata fracionária: resultado central",
     "subgoals": [
-      "Explain the central statement for Orthogonal range trees and fractional cascading in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores de intervalo ortogonais e cascata fracionária em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Orthogonal range trees and fractional cascading: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores de intervalo ortogonais e cascata fracionária: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Orthogonal range trees and fractional cascading",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores de intervalo ortogonais e cascata fracionária",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

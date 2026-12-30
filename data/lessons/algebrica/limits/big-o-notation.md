@@ -1,158 +1,158 @@
-> Content sourced from [Algebrica](https://algebrica.org/big-o-notation/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/big-o-notation/), CC BY-NC 4.0
 
-## What is Big O notation
+## O que é a notação Big O
 
-The symbol \( O(x) \), commonly known as big O of \( x \), is part of the Landau symbol family. It represents the concept of [asymptotic](<../asymptotes/>) upper bounds, signifying that a [function](<../functions>) does not grow faster than another function as the input approaches a specified [limit](<../limits>). Formally, it indicates that the ratio of the two functions remains bounded as the input approaches the limit.
+O símbolo \( O(x) \), comumente conhecido como big O de \( x \), faz parte da família dos símbolos de Landau. Ele representa o conceito de cotas superiores [assintóticas](<../asymptotes/>), indicando que uma [função](<../functions>) não cresce mais rápido que outra função quando a entrada se aproxima de um [limite](<../limits>) especificado. Formalmente, ele indica que a razão entre as duas funções permanece limitada quando a entrada se aproxima do limite.
 
-Let \(f(x)\) and \(g(x)\) be two functions defined on a set \(A\), and let \(x_0\) be a limit point for \(A\). If there exist positive constants \(M\) and \(\delta\) such that for all \(x\) in a neighborhood of \(x_0\) (excluding \(x_0\) itself), \(|f(x)| \leq M|g(x)|\), then we say that \(f(x)\) is big O of \(g(x)\) as \(x\) approaches \(x_0\). In symbols:
+Sejam \(f(x)\) e \(g(x)\) duas funções definidas em um conjunto \(A\), e seja \(x_0\) um ponto de acumulação de \(A\). Se existirem constantes positivas \(M\) e \(\delta\) tais que, para todo \(x\) em uma vizinhança de \(x_0\) (excluindo o próprio \(x_0\)), tenhamos \(|f(x)| \leq M|g(x)|\), então dizemos que \(f(x)\) é big O de \(g(x)\) quando \(x\) se aproxima de \(x_0\). Em símbolos:
 
 \[\exists \, M > 0, \, \delta > 0 : |x - x_0| < \delta \rightarrow |f(x)| \leq M|g(x)| \quad \rightarrow \quad f(x) = O_{x_0}(g(x))\]
 
-This notation indicates that \(f(x)\) grows asymptotically no faster than \(g(x)\) near \(x_0\). To illustrate this definition, let \( f(x) = 3x^2 + 2x + 1 \) and \( g(x) = x^2 \). The graph displays \( f(x) \) together with \( 6x^2 = M \cdot g(x) \), which serves as the asymptotic upper bound.
+Essa notação indica que \(f(x)\) cresce assintoticamente não mais rápido que \(g(x)\) nas proximidades de \(x_0\). Para ilustrar essa definição, sejam \( f(x) = 3x^2 + 2x + 1 \) e \( g(x) = x^2 \). O gráfico exibe \( f(x) \) juntamente com \( 6x^2 = M \cdot g(x) \), que serve como a cota superior assintótica.
 
 ![](/diagrams/algebrica/big-o-notation-1.png)
 
-For all \( x \geq 1 \), the curve \( f(x) \) remains entirely below \( 6x^2 \). Although both curves exhibit the same growth rate, \( f(x) \) does not exceed its bound. This relationship represents the geometric interpretation of \( f(x) = O(x^2) \).
+Para todo \( x \geq 1 \), a curva \( f(x) \) permanece inteiramente abaixo de \( 6x^2 \). Embora ambas as curvas apresentem a mesma taxa de crescimento, \( f(x) \) não ultrapassa sua cota. Essa relação representa a interpretação geométrica de \( f(x) = O(x^2) \).
 
-## Example
+## Exemplo
 
-To make the concept clearer, let us consider a simple example. Consider the function \(f(x) = 3x^2 + 2x + 1\) as \(x \to \infty\). We want to show that \(f(x) = O(x^2)\).
+Para tornar o conceito mais claro, consideremos um exemplo simples. Considere a função \(f(x) = 3x^2 + 2x + 1\) quando \(x \to \infty\). Queremos mostrar que \(f(x) = O(x^2)\).
 
-For large values of \(x\), we can analyze:
+Para valores grandes de \(x\), podemos analisar:
 
 \[\frac{3x^2 + 2x + 1}{x^2} = 3 + \frac{2}{x} + \frac{1}{x^2}\]
 
-As \(x \to \infty\), this ratio approaches 3. More precisely, for \(x \geq 1\):
+Quando \(x \to \infty\), essa razão se aproxima de 3. Mais precisamente, para \(x \geq 1\):
 
 \[\frac{3x^2 + 2x + 1}{x^2} = 3 + \frac{2}{x} + \frac{1}{x^2} \leq 3 + 2 + 1 = 6\]
 
-Therefore, we can choose \(M = 6\) and conclude:
+Portanto, podemos escolher \(M = 6\) e concluir:
 
-\[3x^2 + 2x + 1 = O(x^2) \quad \text{as} \quad x \to \infty\]
+\[3x^2 + 2x + 1 = O(x^2) \quad \text{quando} \quad x \to \infty\]
 
-Let’s explore why this is the case. If we compare \(f(x) = 3x^2 + 2x + 1\) and \(g(x) = x^2\) as \(x\) approaches infinity, we observe that \(f(x)\) grows at most as fast as a constant multiple of \(x^2\).
+Vamos explorar por que isso acontece. Se compararmos \(f(x) = 3x^2 + 2x + 1\) e \(g(x) = x^2\) quando \(x\) tende ao infinito, observamos que \(f(x)\) cresce no máximo tão rápido quanto um múltiplo constante de \(x^2\).
 
-Here are a few examples:
+Aqui estão alguns exemplos:
 
-  * If \(x = 10\), then \(f(x) = 300 + 20 + 1 = 321\) and \(6x^2 = 600\).
-  * If \(x = 100\), then \(f(x) = 30000 + 200 + 1 = 30201\) and \(6x^2 = 60000\).
-  * If \(x = 1000\), then \(f(x) = 3000000 + 2000 + 1 = 3002001\) and \(6x^2 = 6000000\).
+  * Se \(x = 10\), então \(f(x) = 300 + 20 + 1 = 321\) e \(6x^2 = 600\).
+  * Se \(x = 100\), então \(f(x) = 30000 + 200 + 1 = 30201\) e \(6x^2 = 60000\).
+  * Se \(x = 1000\), então \(f(x) = 3000000 + 2000 + 1 = 3002001\) e \(6x^2 = 6000000\).
 
 
-As these examples show, \(f(x)\) is always bounded above by \(6x^2\) for \(x \geq 1\). This is the key idea behind the big O notation: it captures the fact that one function grows at most as fast as another (up to a constant factor) as the input approaches a particular value.
+Como esses exemplos mostram, \(f(x)\) é sempre limitada superiormente por \(6x^2\) para \(x \geq 1\). Essa é a ideia central por trás da notação big O: ela captura o fato de que uma função cresce no máximo tão rápido quanto outra (a menos de um fator constante) quando a entrada se aproxima de um determinado valor.
 
-## The meaning of \( O(1) \)
+## O significado de \( O(1) \)
 
-The symbol \(O(1)\) represents the class of functions that remain bounded as \(x\) approaches a specific point \(x_0\). In other words, a function \(f(x)\) is said to belong to \(O(1)\) when it remains bounded compared to a constant as \(x \to x_0\). Formally, we write \(f(x) = O(1)\) as \(x \to x_0\) if and only if:
+O símbolo \(O(1)\) representa a classe das funções que permanecem limitadas quando \(x\) se aproxima de um ponto específico \(x_0\). Em outras palavras, dizemos que uma função \(f(x)\) pertence a \(O(1)\) quando ela permanece limitada em relação a uma constante quando \(x \to x_0\). Formalmente, escrevemos \(f(x) = O(1)\) quando \(x \to x_0\) se, e somente se:
 
 \[\exists M > 0, \delta > 0 : |x - x_0| < \delta \Rightarrow |f(x)| \leq M\]
 
-The set of all functions that belong to \(O(1)\) can be described as follows:
+O conjunto de todas as funções que pertencem a \(O(1)\) pode ser descrito da seguinte forma:
 
-\[O_{x_0}(1) = \left\lbrace f : B(x_0, \delta) \setminus {x_0} \to \mathbb{R} ,\Big|, \exists M > 0 : |f(x)| \leq M \text{ for } x \text{ near } x_0 \right\rbrace \]
+\[O_{x_0}(1) = \left\lbrace f : B(x_0, \delta) \setminus {x_0} \to \mathbb{R} ,\Big|, \exists M > 0 : |f(x)| \leq M \text{ para } x \text{ próximo de } x_0 \right\rbrace \]
 
-In practice, this expression is used to describe the concept of \(O(1)\) by specifying that:
+Na prática, essa expressão é usada para descrever o conceito de \(O(1)\) especificando que:
 
-  * The functions considered must be defined on a neighborhood of \(x_0\), excluding the point \(x_0\) itself.
-  * The function must remain bounded as \(x\) approaches \(x_0\).
-  * The notation \(O(1)\) represents the set of all functions that are bounded compared to a constant, specifically to 1.
-  * The symbol \(B(x_0, \delta)\) denotes an open neighborhood of \(x_0\) with radius \(\delta\), where the function is defined.
+  * As funções consideradas devem estar definidas em uma vizinhança de \(x_0\), excluindo o próprio ponto \(x_0\).
+  * A função deve permanecer limitada quando \(x\) se aproxima de \(x_0\).
+  * A notação \(O(1)\) representa o conjunto de todas as funções que são limitadas em relação a uma constante, especificamente a 1.
+  * O símbolo \(B(x_0, \delta)\) denota uma vizinhança aberta de \(x_0\) com raio \(\delta\), onde a função está definida.
 
 
-## Example 1
+## Exemplo 1
 
-Let us consider the function:
+Consideremos a função:
 
-\[f(x) = \frac{\sin(x)}{x} \quad \text{as} \quad x \to 0\]
+\[f(x) = \frac{\sin(x)}{x} \quad \text{quando} \quad x \to 0\]
 
-Using the Taylor expansion of \(\sin(x)\) near zero, as \(x \to 0\), we have:
+Usando a expansão de Taylor de \(\sin(x)\) próximo de zero, quando \(x \to 0\), temos:
 
 \[\sin(x) = x - \frac{x^3}{6} + O(x^5) \]
 
-Dividing both sides by \(x\), as \(x \to 0\), we get:
+Dividindo ambos os lados por \(x\), quando \(x \to 0\), obtemos:
 
 \[\frac{\sin(x)}{x} = 1 - \frac{x^2}{6} + O(x^4) \]
 
-Now observe that the term \(\dfrac{x^2}{6}\) and the remainder \(O(x^4)\) both remain bounded as \(x \to 0\). Therefore, as \(x \to 0\) we can write:
+Agora observe que o termo \(\dfrac{x^2}{6}\) e o resto \(O(x^4)\) permanecem ambos limitados quando \(x \to 0\). Portanto, quando \(x \to 0\) podemos escrever:
 
 \[\frac{\sin(x)}{x} = O(1)\]
 
-This expression shows that the function remains bounded near \(x = 0\), even though the function has a removable singularity at that point
+Essa expressão mostra que a função permanece limitada nas proximidades de \(x = 0\), embora a função tenha uma singularidade removível nesse ponto
 
-## Example 2
+## Exemplo 2
 
-Big O notation frequently arises in the context of Taylor expansions to characterise the remainder term. For example, consider the Taylor expansion of \( \cos(x) \) near zero:
+A notação big O surge frequentemente no contexto das expansões de Taylor para caracterizar o termo do resto. Por exemplo, considere a expansão de Taylor de \( \cos(x) \) próximo de zero:
 
 \[\cos(x) = 1 - \frac{x^2}{2} + \frac{x^4}{24} - \cdots \]
 
-Truncating the series after the second term yields a remainder that is bounded by a constant multiple of \( x^4 \) for \( x \) near zero. Therefore, it can be expressed as:
+Truncando a série após o segundo termo, obtém-se um resto que é limitado por um múltiplo constante de \( x^4 \) para \( x \) próximo de zero. Portanto, ele pode ser expresso como:
 
-\[\cos(x) = 1 - \frac{x^2}{2} + O(x^4) \quad \text{as} \quad x \to 0 \]
+\[\cos(x) = 1 - \frac{x^2}{2} + O(x^4) \quad \text{quando} \quad x \to 0 \]
 
-This means there exists a constant \( M > 0 \) such that:
+Isso significa que existe uma constante \( M > 0 \) tal que:
 
 \[\left| \cos(x) - 1 + \frac{x^2}{2} \right| \leq M x^4 \]
 
-for all \( x \) in a neighborhood of zero. Since the next term in the series is \( x^4/24 \), it follows that \( M = 1/24 \) is sufficient for sufficiently small \( x \). This application of big O notation is common in analysis: instead of retaining the entire infinite series, only the terms of interest are kept, and all higher-order contributions are incorporated into a single remainder term \( O(x^n) \).
+para todo \( x \) em uma vizinhança de zero. Como o próximo termo da série é \( x^4/24 \), segue que \( M = 1/24 \) é suficiente para \( x \) suficientemente pequeno. Essa aplicação da notação big O é comum em análise: em vez de reter toda a série infinita, mantêm-se apenas os termos de interesse, e todas as contribuições de ordem superior são incorporadas em um único termo de resto \( O(x^n) \).
 
-## Properties
+## Propriedades
 
-One fundamental property of the big O notation is that, by definition, if \(g(x) = O(f(x))\) as \(x \to x_0\), then the ratio of the two functions remains bounded. In formal terms:
+Uma propriedade fundamental da notação big O é que, por definição, se \(g(x) = O(f(x))\) quando \(x \to x_0\), então a razão entre as duas funções permanece limitada. Em termos formais:
 
 \[\limsup_{x \to x_0} \left|\frac{O(f(x))}{f(x)}\right| < \infty\]
 
 
-Multiplying a function by a nonzero constant does not change its asymptotic behavior in big O notation. For any constant \(c \neq 0\) and function \(g(x)\), as \(x \to x_0\), we have:
+Multiplicar uma função por uma constante não nula não altera seu comportamento assintótico na notação big O. Para qualquer constante \(c \neq 0\) e função \(g(x)\), quando \(x \to x_0\), temos:
 
 \[O(c \cdot g(x)) = O(g(x))\] \[c \cdot O(g(x)) = O(g(x))\]
 
-##### This shows that big O notation absorbs constant factors: scaling by a nonzero constant factor does not affect the asymptotic upper bound near \(x_0\).
+##### Isso mostra que a notação big O absorve fatores constantes: multiplicar por um fator constante não nulo não afeta a cota superior assintótica nas proximidades de \(x_0\).
 
 
-Big O terms also behave predictably under addition. The sum of two big O terms of the same function remains a big O term of that function. Formally as \(x \to x_0\):
+Os termos big O também se comportam de maneira previsível sob adição. A soma de dois termos big O da mesma função permanece um termo big O dessa função. Formalmente, quando \(x \to x_0\):
 
 \[O(f(x)) + O(f(x)) = O(f(x))\]
 
-##### This means that adding two functions that are each asymptotically bounded by \(f(x)\) results in a sum that is still asymptotically bounded by \(f(x)\) (possibly with a larger constant).
+##### Isso significa que somar duas funções, cada uma assintoticamente limitada por \(f(x)\), resulta em uma soma que ainda é assintoticamente limitada por \(f(x)\) (possivelmente com uma constante maior).
 
 
-When multiplying a big O term by a function, the result is a new big O term where the asymptotic behavior scales accordingly. Specifically, for functions \(f(x)\) and \(g(x)\), as (x \to x_0):
+Ao multiplicar um termo big O por uma função, o resultado é um novo termo big O em que o comportamento assintótico se ajusta de acordo. Especificamente, para funções \(f(x)\) e \(g(x)\), quando (x \to x_0):
 
 \[f(x) , O(g(x)) = O(f(x)g(x))\]
 
-For example, if \(g(x) = x\) and \(O(g(x)) = O(x)\), then multiplying by \(f(x) = x^2\) gives:
+Por exemplo, se \(g(x) = x\) e \(O(g(x)) = O(x)\), então multiplicando por \(f(x) = x^2\) obtemos:
 
 \[x^2 \cdot O(x) = O(x^3)\]
 
 
-Another important property of the big O notation involves powers of functions. If a function \(f(x)\) is asymptotically bounded by \(g(x)\) as \(x \to x_0\), then raising both functions to the same positive power preserves the big O relationship. Formally, for \(a > 0\), if \(f(x) = O(g(x)\) as \(x \to x_0\), then:
+Outra propriedade importante da notação big O envolve potências de funções. Se uma função \(f(x)\) é assintoticamente limitada por \(g(x)\) quando \(x \to x_0\), então elevar ambas as funções à mesma potência positiva preserva a relação big O. Formalmente, para \(a > 0\), se \(f(x) = O(g(x)\) quando \(x \to x_0\), então:
 
 \[[f(x)]^a = O([g(x)]^a)\]
 
-This property shows that the asymptotic upper bound scales consistently under positive powers: if \(f(x)\) is bounded by a multiple of \(g(x)\), then \([f(x)]^a\) is also bounded by a multiple of \([g(x)]^a\) as \(x \to x_0\). For example, if \(f(x) = O(x)\) as \(x \to \infty\), then as \(x \to \infty\) we have:
+Essa propriedade mostra que a cota superior assintótica se ajusta de forma consistente sob potências positivas: se \(f(x)\) é limitada por um múltiplo de \(g(x)\), então \([f(x)]^a\) também é limitada por um múltiplo de \([g(x)]^a\) quando \(x \to x_0\). Por exemplo, se \(f(x) = O(x)\) quando \(x \to \infty\), então quando \(x \to \infty\) temos:
 
 \[[f(x)]^2 = O(x^2)\]
 
 
-Big O notation demonstrates the property of transitivity. Specifically, if \( f(x) = O(g(x)) \) and \( g(x) = O(h(x)) \) as \( x \to x_0 \), then:
+A notação big O demonstra a propriedade de transitividade. Especificamente, se \( f(x) = O(g(x)) \) e \( g(x) = O(h(x)) \) quando \( x \to x_0 \), então:
 
-\[f(x) = O(h(x)) \quad \text{as} \quad x \to x_0 \]
+\[f(x) = O(h(x)) \quad \text{quando} \quad x \to x_0 \]
 
-The proof is straightforward. By assumption, there exist positive constants \( M_1 \) and \( M_2 \), as well as a neighborhood of \( x_0 \), such that \( |f(x)| \leq M_1|g(x)| \) and \( |g(x)| \leq M_2|h(x)| \) both hold.
+A demonstração é direta. Por hipótese, existem constantes positivas \( M_1 \) e \( M_2 \), bem como uma vizinhança de \( x_0 \), tais que \( |f(x)| \leq M_1|g(x)| \) e \( |g(x)| \leq M_2|h(x)| \) valem simultaneamente.
 
-Combining these inequalities gives \( |f(x)| \leq M_1 M_2 |h(x)| \), so \( f(x) = O(h(x)) \) with constant \( M = M_1 M_2 \). For example, \( x^3 = O(x^4) \) and \( x^4 = O(x^5) \) as \( x \to \infty \), so by transitivity, \( x^3 = O(x^5) \) as \( x \to \infty \).
+Combinando essas desigualdades, obtemos \( |f(x)| \leq M_1 M_2 |h(x)| \), logo \( f(x) = O(h(x)) \) com constante \( M = M_1 M_2 \). Por exemplo, \( x^3 = O(x^4) \) e \( x^4 = O(x^5) \) quando \( x \to \infty \), então, por transitividade, \( x^3 = O(x^5) \) quando \( x \to \infty \).
 
-##### Transitivity enables chaining of asymptotic bounds: if \( f \) is bounded by \( g \) and \( g \) is bounded by \( h \), then \( f \) is also bounded by \( h \).
+##### A transitividade permite encadear cotas assintóticas: se \( f \) é limitada por \( g \) e \( g \) é limitada por \( h \), então \( f \) também é limitada por \( h \).
 
-## Relationship with little-o notation
+## Relação com a notação little-o
 
-It’s important to note the relationship between big O and [little-o notation](<../little-o-notation/>).
+É importante observar a relação entre a notação big O e a [notação little-o](<../little-o-notation/>).
 
-  * If \(f(x) = o(g(x))\), then \(f(x) = O(g(x))\): little-o implies big O.
-  * The converse is not necessarily true: \(f(x) = O(g(x))\) does not imply \(f(x) = o(g(x))\) For example, \(f(x) = x\) and \(g(x) = x\) satisfy \(f(x) = O(g(x))\) but not \(f(x) = o(g(x))\) as \(x \to \infty\), since \(\lim_{x \to \infty} \frac{x}{x} = 1 \neq 0.\)
+  * Se \(f(x) = o(g(x))\), então \(f(x) = O(g(x))\): little-o implica big O.
+  * A recíproca não é necessariamente verdadeira: \(f(x) = O(g(x))\) não implica \(f(x) = o(g(x))\). Por exemplo, \(f(x) = x\) e \(g(x) = x\) satisfazem \(f(x) = O(g(x))\), mas não \(f(x) = o(g(x))\) quando \(x \to \infty\), pois \(\lim_{x \to \infty} \frac{x}{x} = 1 \neq 0.\)
 
 
-## Selected references
+## Referências selecionadas
 
   * **MIT**. [Big O Notation](https://web.mit.edu/16.070/www/lecture/big_o.pdf)
 

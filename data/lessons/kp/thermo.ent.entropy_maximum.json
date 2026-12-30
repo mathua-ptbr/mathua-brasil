@@ -1,29 +1,29 @@
 [
   {
-    "label": "Thermal equilibrium from maximum total entropy",
-    "section": "Thermal equilibrium from maximum total entropy",
+    "label": "Equilíbrio térmico a partir da entropia total máxima",
+    "section": "Equilíbrio térmico a partir do máximo de entropia total",
     "subgoals": [
-      "Maximize S_tot = S_1(U_1) + S_2(U_tot - U_1) over internal energy partition U_1",
-      "Derive equality of temperatures 1/T_1 = 1/T_2 as the stationary condition",
-      "Predict equilibrium energy split between two isolated subsystems"
+      "Maximizar S_tot = S_1(U_1) + S_2(U_tot - U_1) em relação à partição de energia interna U_1",
+      "Deduzir a igualdade de temperaturas 1/T_1 = 1/T_2 como a condição estacionária",
+      "Prever a divisão de energia de equilíbrio entre dois subsistemas isolados"
     ]
   },
   {
-    "label": "Mechanical equilibrium from entropy maximization",
-    "section": "Mechanical equilibrium from entropy maximization",
+    "label": "Equilíbrio mecânico a partir da maximização da entropia",
+    "section": "Equilíbrio mecânico a partir da maximização da entropia",
     "subgoals": [
-      "Maximize S_tot over movable piston volume V_1 subject to V_1 + V_2 = V_tot",
-      "Derive pressure equality P_1 = P_2 together with thermal equilibrium T_1 = T_2",
-      "Solve for the equilibrium partition volume of two ideal gases sharing a diathermal piston"
+      "Maximizar S_tot em relação ao volume V_1 de um pistão móvel sujeito a V_1 + V_2 = V_tot",
+      "Deduzir a igualdade de pressões P_1 = P_2 juntamente com o equilíbrio térmico T_1 = T_2",
+      "Determinar o volume de partição de equilíbrio de dois gases ideais que compartilham um pistão diatérmico"
     ]
   },
   {
-    "label": "Concavity of entropy and stability bounds",
-    "section": "Concavity of entropy and stability bounds",
+    "label": "Concavidade da entropia e limites de estabilidade",
+    "section": "Concavidade da entropia e limites de estabilidade",
     "subgoals": [
-      "Check the second-derivative condition d^2 S / dU^2 <= 0 for thermodynamic stability",
-      "Show that stability implies positive heat capacity C_V >= 0 and positive kappa_T >= 0",
-      "Relate maximum entropy at fixed U to minimum internal energy at fixed S"
+      "Verificar a condição de segunda derivada d^2 S / dU^2 <= 0 para a estabilidade termodinâmica",
+      "Mostrar que a estabilidade implica capacidade térmica positiva C_V >= 0 e compressibilidade positiva kappa_T >= 0",
+      "Relacionar a entropia máxima com U fixo à energia interna mínima com S fixo"
     ]
   }
 ]

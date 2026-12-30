@@ -1,17 +1,17 @@
-# The integrality gap
+# A lacuna de integralidade
 
-The integrality gap is the ratio or difference between the integer optimum and the LP relaxation optimum for a problem family. It measures how much the linear relaxation loses by ignoring integrality. A small gap justifies a rounding heuristic, and a large one warns that branching will be expensive.
+A lacuna de integralidade é a razão ou a diferença entre o ótimo inteiro e o ótimo da relaxação linear (PL) para uma família de problemas. Ela mede quanto a relaxação linear perde ao ignorar a integralidade. Uma lacuna pequena justifica uma heurística de arredondamento, e uma lacuna grande alerta que o ramo-e-limite (branch and bound) será caro.
 
-## Computing a gap
+## Calculando uma lacuna
 
-Solve the relaxation and the integer problem, or bound the integer value, then compare. For a minimization the gap is the integer value minus the relaxation value, and its ratio is often reported. Both forms are useful, and the report must say which one it uses.
+Resolva a relaxação e o problema inteiro, ou limite o valor inteiro, e então compare. Para um problema de minimização, a lacuna é o valor inteiro menos o valor da relaxação, e sua razão é frequentemente reportada. Ambas as formas são úteis, e o relatório deve indicar qual delas utiliza.
 
-## Comparing two formulations
+## Comparando duas formulações
 
-Two formulations of the same integer problem can have different relaxation values. The one with the higher relaxation value for a minimization is tighter and generally better for branch and bound. Comparing them requires the same objective sense and the same feasible integer set.
+Duas formulações do mesmo problema inteiro podem ter valores de relaxação diferentes. Aquela com o maior valor de relaxação, para um problema de minimização, é mais justa (tighter) e geralmente melhor para o ramo-e-limite. Compará-las exige o mesmo sentido de objetivo e o mesmo conjunto viável de soluções inteiras.
 
-## Testing a rounding bound
+## Testando um limite de arredondamento
 
-If rounding a relaxed solution increases the objective by at most a known amount, that amount bounds the gap for every instance of the family. A constant-factor rounding argument gives a multiplicative gap. The bound is a statement about the algorithm, not about a single instance.
+Se arredondar uma solução relaxada aumenta o objetivo em no máximo uma quantidade conhecida, essa quantidade limita a lacuna para toda instância da família. Um argumento de arredondamento com fator constante fornece uma lacuna multiplicativa. O limite é uma afirmação sobre o algoritmo, não sobre uma única instância.
 
-The gap connects a continuous relaxation to a discrete answer. It is the number that decides whether rounding is good enough or branching is unavoidable.
+A lacuna conecta uma relaxação contínua a uma resposta discreta. É o número que decide se o arredondamento é suficientemente bom ou se o ramo-e-limite é inevitável.

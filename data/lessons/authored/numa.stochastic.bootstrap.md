@@ -1,21 +1,21 @@
-# The bootstrap
+# O bootstrap
 
-The bootstrap estimates sampling variability by resampling the observed data. It replaces an analytic standard error with the spread of many resampled statistics.
+O bootstrap estima a variabilidade amostral reamostrando os dados observados. Ele substitui um erro padrão analítico pela dispersão de muitas estatísticas reamostradas.
 
-## The procedure
+## O procedimento
 
-Draw B samples of size n with replacement from the data, compute the statistic on each and use the spread of the replicates. The original sample stands in for the population.
+Extraia B amostras de tamanho n com reposição a partir dos dados, calcule a estatística em cada uma e use a dispersão das réplicas. A amostra original faz o papel da população.
 
-## Standard error
+## Erro padrão
 
-The bootstrap standard error is the standard deviation of the replicates. It converges to the usual estimate as B grows.
+O erro padrão do bootstrap é o desvio padrão das réplicas. Ele converge para a estimativa usual à medida que B cresce.
 
-## Limits
+## Limites
 
-The method fails for extreme order statistics and for dependent data without a suitable resampling scheme. A block bootstrap preserves dependence.
+O método falha para estatísticas de ordem extremas e para dados dependentes sem um esquema de reamostragem adequado. Um bootstrap em blocos preserva a dependência.
 
-To check your understanding, resample with replacement, take the replicate spread and recognise an order statistic.
+Para verificar sua compreensão, reamostre com reposição, tome a dispersão das réplicas e reconheça uma estatística de ordem.
 
-The bootstrap treats the sample as a stand-in population and resamples it.
+O bootstrap trata a amostra como uma população substituta e a reamostra.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Relative-velocity reversal in 1D elastic impacts",
-    "section": "Relative-velocity reversal in 1D elastic impacts",
+    "label": "Inversão da velocidade relativa em colisões elásticas unidimensionais",
+    "section": "Inversão da velocidade relativa em impactos elásticos unidimensionais",
     "subgoals": [
-      "Apply v_{1i} + v_{1f} = v_{2i} + v_{2f} alongside momentum conservation to find final speeds",
-      "Verify both momentum conservation and kinetic energy conservation on candidate outgoing velocities",
-      "Use relative velocity reversal to check whether a collision is elastic or inelastic"
+      "Aplicar v_{1i} + v_{1f} = v_{2i} + v_{2f} junto com a conservação do momento para encontrar as velocidades finais",
+      "Verificar a conservação do momento e a conservação da energia cinética nas velocidades de saída candidatas",
+      "Usar a inversão da velocidade relativa para verificar se uma colisão é elástica ou inelástica"
     ]
   },
   {
-    "label": "Closed-form 1D final velocities and mass limits",
-    "section": "Closed-form 1D final velocities and mass limits",
+    "label": "Velocidades finais unidimensionais em forma fechada e limites de massa",
+    "section": "Velocidades finais unidimensionais em forma fechada e limites de massa",
     "subgoals": [
-      "Compute v_{1f} and v_{2f} from the closed-form 1D elastic mass-ratio formulas",
-      "Calculate the fractional kinetic energy transferred to a stationary target of mass m_2",
-      "Predict bounce-back versus follow-through direction from the sign of m_1 minus m_2"
+      "Calcular v_{1f} e v_{2f} a partir das fórmulas de forma fechada da razão de massas em colisões elásticas unidimensionais",
+      "Calcular a fração de energia cinética transferida para um alvo estacionário de massa m_2",
+      "Prever o ricochete versus a continuação do movimento a partir do sinal de m_1 menos m_2"
     ]
   },
   {
-    "label": "Two-dimensional glancing elastic collisions",
-    "section": "Two-dimensional glancing elastic collisions",
+    "label": "Colisões elásticas bidimensionais rasantes",
+    "section": "Colisões elásticas oblíquas em duas dimensões",
     "subgoals": [
-      "Use v_{1i}^2 = v_{1f}^2 + v_{2f}^2 for equal-mass 2D elastic collisions with a stationary target",
-      "Determine the outgoing speed of one sphere given the incident speed and the other outgoing speed",
-      "Verify the 90-degree orthogonality of outgoing velocities for equal-mass glancing collisions"
+      "Usar v_{1i}^2 = v_{1f}^2 + v_{2f}^2 para colisões elásticas bidimensionais de massas iguais com um alvo estacionário",
+      "Determinar a velocidade de saída de uma esfera dadas a velocidade incidente e a outra velocidade de saída",
+      "Verificar a ortogonalidade de 90 graus das velocidades de saída para colisões rasantes de massas iguais"
     ]
   }
 ]

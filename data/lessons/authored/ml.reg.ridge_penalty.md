@@ -1,25 +1,25 @@
-# The ridge penalty
+# A penalidade ridge
 
-## The L2 term
+## O termo L2
 
-Ridge regression adds a penalty to the loss:
+A regressão ridge adiciona uma penalidade à perda:
 
 \[
 \lambda\sum_i w_i^2.
 \]
 
-The penalty grows with the square of each weight, so the training step is pulled toward smaller weights, and the strength \(\lambda\) decides how much. A weight of 3 and 4 with \(\lambda = 2\) contributes \(2(9 + 16) = 50\) to the loss.
+A penalidade cresce com o quadrado de cada peso, então o passo de treinamento é puxado para pesos menores, e a intensidade \(\lambda\) decide o quanto. Um peso de 3 e 4 com \(\lambda = 2\) contribui com \(2(9 + 16) = 50\) para a perda.
 
-The penalty is added to the loss being minimised, so it competes with fitting the data rather than replacing it.
+A penalidade é adicionada à perda que está sendo minimizada, então ela compete com o ajuste aos dados em vez de substituí-lo.
 
-## Why shrink the weights
+## Por que encolher os pesos
 
-Large weights make a model sensitive: a small change in an input moves the output a long way. Shrinking them trades a little training accuracy for a model that generalises, which is the same trade the whole of regularisation is about.
+Pesos grandes tornam um modelo sensível: uma pequena mudança em uma entrada desloca a saída por um longo caminho. Encolhê-los troca um pouco de acurácia de treinamento por um modelo que generaliza, que é a mesma troca sobre a qual toda a regularização trata.
 
-Ridge never sets a weight exactly to zero, because the penalty's slope near zero is small. That is the difference from lasso, whose absolute-value penalty has a corner at zero and therefore selects features by dropping them.
+O ridge nunca define um peso exatamente como zero, porque a inclinação da penalidade perto de zero é pequena. Essa é a diferença em relação ao lasso, cuja penalidade de valor absoluto tem um canto em zero e, portanto, seleciona características ao descartá-las.
 
-## Ridge against lasso
+## Ridge contra lasso
 
-For correlated inputs, ridge tends to share the weight between them while lasso picks one and drops the other. Which is better depends on whether the question is how much each feature contributes or which features matter at all.
+Para entradas correlacionadas, o ridge tende a compartilhar o peso entre elas, enquanto o lasso escolhe uma e descarta a outra. Qual é melhor depende de se a questão é quanto cada característica contribui ou quais características importam de fato.
 
-Both are one line added to the loss, and both are worth trying before anything more complicated.
+Ambos são uma linha adicionada à perda, e ambos valem a pena ser testados antes de qualquer coisa mais complicada.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Absolute integrability for continuous systems",
-    "section": "Absolute integrability for continuous systems",
+    "label": "Integrabilidade absoluta para sistemas contínuos",
+    "section": "Integrabilidade absoluta para sistemas contínuos",
     "subgoals": [
-      "Compute the L1 norm of a causal exponential impulse response",
-      "Use the L1 bound to limit output amplitude for bounded inputs",
-      "Recognize divergence when the decay rate reaches zero"
+      "Calcular a norma L1 de uma resposta ao impulso exponencial causal",
+      "Usar a cota L1 para limitar a amplitude da saída para entradas limitadas",
+      "Reconhecer a divergência quando a taxa de decaimento chega a zero"
     ]
   },
   {
-    "label": "Absolute summability for geometric responses",
-    "section": "Absolute summability for geometric responses",
+    "label": "Somabilidade absoluta para respostas geométricas",
+    "section": "Somabilidade absoluta para respostas geométricas",
     "subgoals": [
-      "Sum the absolute values of a causal geometric impulse response",
-      "Include both tails for a two-sided geometric sequence",
-      "Relate the sum formula to the condition r<1"
+      "Somar os valores absolutos de uma resposta ao impulso geométrica causal",
+      "Incluir ambas as caudas para uma sequência geométrica bilateral",
+      "Relacionar a fórmula da soma à condição r<1"
     ]
   },
   {
-    "label": "Relating poles to bounded-input gain",
-    "section": "Relating poles to bounded-input gain",
+    "label": "Relacionar polos ao ganho para entradas limitadas",
+    "section": "Relacionando polos ao ganho de entrada limitada",
     "subgoals": [
-      "Match left-half-plane poles to continuous-time BIBO stability",
-      "Match unit-circle interior poles to discrete-time BIBO stability",
-      "Distinguish bounded impulse response from absolutely integrable impulse response"
+      "Associar polos no semiplano esquerdo à estabilidade BIBO em tempo contínuo",
+      "Associar polos no interior do círculo unitário à estabilidade BIBO em tempo discreto",
+      "Distinguir resposta ao impulso limitada de resposta ao impulso absolutamente integrável"
     ]
   }
 ]

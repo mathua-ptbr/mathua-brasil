@@ -1,49 +1,49 @@
 [
   {
-    "label": "Test a candidate point",
-    "section": "Testing a point",
+    "label": "Testar um ponto candidato",
+    "section": "Testando um ponto",
     "subgoals": [
-      "substitute into every constraint",
-      "include bounds as constraints",
-      "report the first violation with values"
+      "substituir em todas as restrições",
+      "incluir as limitações como restrições",
+      "indicar a primeira violação com os valores"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "Test every constraint",
-      "caption": "A candidate is feasible only when every constraint value is nonnegative. The shaded polygon is the intersection of the stated half-planes.",
+      "title": "Testar todas as restrições",
+      "caption": "Um candidato é viável somente quando o valor de toda restrição é não negativo. O polígono sombreado é a interseção dos semiplanos indicados.",
       "params": {
         "mode": "feasible",
         "candidateX": 1,
         "candidateY": 1
       },
       "predict": {
-        "question": "Does the point (1, 1) satisfy x + 2y at most 4 and 2x + y at most 5?",
+        "question": "O ponto (1, 1) satisfaz x + 2y no máximo 4 e 2x + y no máximo 5?",
         "options": [
-          "Yes, both hold",
-          "No, the first fails",
-          "No, the second fails"
+          "Sim, ambas valem",
+          "Não, a primeira falha",
+          "Não, a segunda falha"
         ],
         "answer": 0,
-        "explain": "x + 2y = 3 at most 4 and 2x + y = 3 at most 5, so the point is feasible."
+        "explain": "x + 2y = 3 no máximo 4 e 2x + y = 3 no máximo 5, então o ponto é viável."
       }
     }
   },
   {
-    "label": "Compute the feasible interval",
-    "section": "Finding the feasible interval",
+    "label": "Calcular o intervalo viável",
+    "section": "Encontrando o intervalo viável",
     "subgoals": [
-      "solve each inequality for the variable",
-      "intersect the lower bounds and upper bounds",
-      "compare the final bounds"
+      "resolver cada inequação para a variável",
+      "intersectar as cotas inferiores e as cotas superiores",
+      "comparar as cotas finais"
     ]
   },
   {
-    "label": "Detect an empty set",
-    "section": "Deciding emptiness",
+    "label": "Detectar um conjunto vazio",
+    "section": "Decidindo a vacuidade",
     "subgoals": [
-      "spot contradictory parallel constraints",
-      "check whether two half-planes intersect",
-      "distinguish emptiness from solver failure"
+      "identificar restrições paralelas contraditórias",
+      "verificar se dois semiplanos se intersectam",
+      "distinguir o vazio de uma falha do solucionador"
     ]
   }
 ]

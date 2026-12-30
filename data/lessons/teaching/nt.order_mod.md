@@ -1,30 +1,30 @@
-# Order Modulo n
+# Ordem Módulo n
 
-**Order:** For \(a\) coprime to \(m\), the order \(\operatorname{ord}_m(a)\) is the smallest \(k\) above 0 with \(a^k = 1\) mod \(m\). It always divides \(\varphi(m)\), and \(p - 1\) when \(m = p\) is prime.
+**Ordem:** Para \(a\) coprimo com \(m\), a ordem \(\operatorname{ord}_m(a)\) é o menor \(k\) maior que 0 tal que \(a^k = 1\) mod \(m\). Ela sempre divide \(\varphi(m)\), e \(p - 1\) quando \(m = p\) é primo.
 
-## Worked: order of 2 mod 7
+## Resolvido: ordem de 2 módulo 7
 
-Raise 2 until 1 appears mod 7:
-1. \(2^1 = 2\) and \(2^2 = 4\).
-2. \(2^3 = 8 = 1\) mod 7, and no smaller positive exponent works.
-3. So the order is 3, which divides \(\varphi(7) = 6\).
+Eleve 2 até que 1 apareça módulo 7:
+1. \(2^1 = 2\) e \(2^2 = 4\).
+2. \(2^3 = 8 = 1\) mod 7, e nenhum expoente positivo menor funciona.
+3. Logo a ordem é 3, que divide \(\varphi(7) = 6\).
 
-So the powers cycle 2, 4, 1 with period 3: the order is the cycle length.
+Assim, as potências se repetem em ciclo 2, 4, 1 com período 3: a ordem é o comprimento do ciclo.
 
-## Worked: order of 3 mod 7
+## Resolvido: ordem de 3 módulo 7
 
-Same modulus, new base:
+Mesmo módulo, nova base:
 1. \(3^1 = 3\), \(3^2 = 9 = 2\) mod 7, \(3^3 = 6\) mod 7.
-2. Continue: \(3^4 = 4\), \(3^5 = 5\), \(3^6 = 1\) mod 7, the first return to 1.
-3. So the order is 6, the full \(\varphi(7)\): base 3 generates everything.
+2. Continue: \(3^4 = 4\), \(3^5 = 5\), \(3^6 = 1\) mod 7, o primeiro retorno a 1.
+3. Logo a ordem é 6, o \(\varphi(7)\) completo: a base 3 gera tudo.
 
-So 3 is a primitive root mod 7 while 2 is not: order measures how much of the group one element sees.
+Assim, 3 é uma raiz primitiva módulo 7, enquanto 2 não é: a ordem mede quanto do grupo um elemento enxerga.
 
-## Worked: testing divisors of phi
+## Resolvido: testando divisores de phi
 
-For \(a = 2\), \(m = 9\): \(\varphi(9) = 6\), so the order divides 6; test its divisors 1, 2, 3, 6:
-1. \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 8\): none is 1 mod 9.
-2. \(2^6 = 64 = 1\) mod 9, since 63 is a multiple of 9.
-3. So the order is 6 with no smaller candidate surviving.
+Para \(a = 2\), \(m = 9\): \(\varphi(9) = 6\), então a ordem divide 6; teste seus divisores 1, 2, 3, 6:
+1. \(2^1 = 2\), \(2^2 = 4\), \(2^3 = 8\): nenhum é 1 mod 9.
+2. \(2^6 = 64 = 1\) mod 9, já que 63 é múltiplo de 9.
+3. Logo a ordem é 6, sem nenhum candidato menor sobrevivendo.
 
-So only divisors of \(\varphi(m)\) need testing: the order is the first divisor that returns 1.
+Assim, apenas os divisores de \(\varphi(m)\) precisam ser testados: a ordem é o primeiro divisor que retorna 1.

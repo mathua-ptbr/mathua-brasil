@@ -1,44 +1,44 @@
-# Spherical harmonics and angular wavefunctions
+# Harmônicos esféricos e funções de onda angulares
 
-Representing angular-momentum eigenstates $|\ell, m\rangle$ on the unit sphere $S^2$ produces the spherical harmonics $Y_\ell^m(\theta, \phi) = \langle\theta, \phi|\ell, m\rangle$. They govern the angular geometry of atomic $s, p, d, f$ orbitals, diatomic rotational spectra and multipole radiation patterns. Each $Y_\ell^m$ factorizes into an associated Legendre function of $\cos\theta$ times azimuthal phase $e^{im\phi}$, carrying definite spatial parity $(-1)^\ell$ and exact orthonormality over solid angle $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$.
+Representar os autoestados de momento angular $|\ell, m\rangle$ sobre a esfera unitária $S^2$ produz os harmônicos esféricos $Y_\ell^m(\theta, \phi) = \langle\theta, \phi|\ell, m\rangle$. Eles governam a geometria angular dos orbitais atômicos $s, p, d, f$, dos espectros rotacionais de moléculas diatômicas e dos padrões de radiação multipolar. Cada $Y_\ell^m$ se fatora em uma função de Legendre associada de $\cos\theta$ multiplicada pela fase azimutal $e^{im\phi}$, carregando paridade espacial definida $(-1)^\ell$ e ortonormalidade exata sobre o ângulo sólido $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$.
 
-## Angular differential operators and azimuthal quantization
+## Operadores diferenciais angulares e quantização azimutal
 
-In spherical coordinates, $\hat{L}_z = -i\hbar\,\partial/\partial\phi$ gives $\Phi_m(\phi) = (2\pi)^{-1/2}e^{im\phi}$. Single-valuedness $\Phi(\phi + 2\pi) = \Phi(\phi)$ demands $e^{i2\pi m} = 1$, quantizing $m$ strictly to integers.
+Em coordenadas esféricas, $\hat{L}_z = -i\hbar\,\partial/\partial\phi$ fornece $\Phi_m(\phi) = (2\pi)^{-1/2}e^{im\phi}$. A univocidade $\Phi(\phi + 2\pi) = \Phi(\phi)$ exige $e^{i2\pi m} = 1$, quantizando $m$ estritamente em números inteiros.
 
-## Associated Legendre structure, parity and angular nodes
+## Estrutura das funções de Legendre associadas, paridade e nós angulares
 
-Separating $Y_\ell^m(\theta, \phi) = \Theta_\ell^m(\theta)\Phi_m(\phi)$ yields associated Legendre functions $P_\ell^{|m|}(\cos\theta)$. Under inversion ($\theta \to \pi - \theta$, $\phi \to \phi + \pi$), $Y_\ell^m$ has parity $(-1)^\ell$ and $\ell$ total angular nodal surfaces ($|m|$ azimuthal planes in real orbitals plus $\ell - |m|$ polar cones).
+Separando $Y_\ell^m(\theta, \phi) = \Theta_\ell^m(\theta)\Phi_m(\phi)$ obtêm-se as funções de Legendre associadas $P_\ell^{|m|}(\cos\theta)$. Sob inversão ($\theta \to \pi - \theta$, $\phi \to \phi + \pi$), $Y_\ell^m$ tem paridade $(-1)^\ell$ e $\ell$ superfícies nodais angulares totais ($|m|$ planos azimutais nos orbitais reais mais $\ell - |m|$ cones polares).
 
-## Orthonormality and angular probability distributions
+## Ortonormalidade e distribuições de probabilidade angulares
 
-Spherical harmonics satisfy $\int_{S^2} Y_{\ell'}^{m'*} Y_\ell^m\,\mathrm{d}\Omega = \delta_{\ell\ell'}\delta_{mm'}$. Because $|e^{im\phi}|^2 = 1$, every pure $|\ell, m\rangle$ eigenstate has an axisymmetric probability density $|Y_\ell^m(\theta, \phi)|^2$ independent of $\phi$.
+Os harmônicos esféricos satisfazem $\int_{S^2} Y_{\ell'}^{m'*} Y_\ell^m\,\mathrm{d}\Omega = \delta_{\ell\ell'}\delta_{mm'}$. Como $|e^{im\phi}|^2 = 1$, todo autoestado puro $|\ell, m\rangle$ tem densidade de probabilidade axisimétrica $|Y_\ell^m(\theta, \phi)|^2$ independente de $\phi$.
 
-## Definition
+## Definição
 
-With polar $\theta \in [0, \pi]$, azimuth $\phi \in [0, 2\pi)$ and $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$ (dimensionless $\mathrm{sr}$), Condon-Shortley spherical harmonics ($\mathrm{sr^{-1/2}}$) obey
+Com polar $\theta \in [0, \pi]$, azimute $\phi \in [0, 2\pi)$ e $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$ ($\mathrm{sr}$ adimensional), os harmônicos esféricos de Condon-Shortley ($\mathrm{sr^{-1/2}}$) obedecem
 $$\hat{L}^2 Y_\ell^m = \ell(\ell + 1)\hbar^2 Y_\ell^m, \qquad \hat{L}_z Y_\ell^m = m\hbar Y_\ell^m, \qquad Y_\ell^m(\pi - \theta, \phi + \pi) = (-1)^\ell Y_\ell^m(\theta, \phi),$$
-with $Y_0^0 = \frac{1}{\sqrt{4\pi}}$, $Y_1^0 = \sqrt{\frac{3}{4\pi}}\cos\theta$ and $Y_1^{\pm 1} = \mp\sqrt{\frac{3}{8\pi}}\sin\theta\,e^{\pm i\phi}$.
+com $Y_0^0 = \frac{1}{\sqrt{4\pi}}$, $Y_1^0 = \sqrt{\frac{3}{4\pi}}\cos\theta$ e $Y_1^{\pm 1} = \mp\sqrt{\frac{3}{8\pi}}\sin\theta\,e^{\pm i\phi}$.
 
-## Derivation
+## Dedução
 
-At $m = \ell$, $\hat{L}_+ Y_\ell^\ell = 0$ gives $f'(\theta) - \ell\cot\theta\,f(\theta) = 0 \implies Y_\ell^\ell \propto \sin^\ell\theta\,e^{i\ell\phi}$. Repeatedly applying $\hat{L}_-$ builds all lower $m$. Under inversion, $\cos(\pi - \theta) = -\cos\theta$ adds $(-1)^{\ell - |m|}$ and $e^{im(\phi + \pi)}$ adds $(-1)^m$, yielding overall parity $(-1)^\ell$.
+Em $m = \ell$, $\hat{L}_+ Y_\ell^\ell = 0$ fornece $f'(\theta) - \ell\cot\theta\,f(\theta) = 0 \implies Y_\ell^\ell \propto \sin^\ell\theta\,e^{i\ell\phi}$. Aplicando repetidamente $\hat{L}_-$ constroem-se todos os $m$ inferiores. Sob inversão, $\cos(\pi - \theta) = -\cos\theta$ acrescenta $(-1)^{\ell - |m|}$ e $e^{im(\phi + \pi)}$ acrescenta $(-1)^m$, resultando na paridade global $(-1)^\ell$.
 
-## Worked example
+## Exemplo resolvido
 
-For $\psi = \frac{3}{5}Y_1^0 + \frac{4}{5}Y_1^1$, find $\langle L^2\rangle/\hbar^2$, $\langle L_z\rangle/\hbar$, parity and polar-cap $P(0 \le \theta \le \pi/3)$ for $Y_1^0$.
+Para $\psi = \frac{3}{5}Y_1^0 + \frac{4}{5}Y_1^1$, determine $\langle L^2\rangle/\hbar^2$, $\langle L_z\rangle/\hbar$, a paridade e a calota polar $P(0 \le \theta \le \pi/3)$ para $Y_1^0$.
 
-1. Both terms have $\ell = 1$, giving $\langle L^2\rangle = 2\hbar^2$, odd parity $-1$ and $\langle L_z\rangle = (16/25)\hbar = 0.64\hbar$.
-2. For $Y_1^0 = \sqrt{3/(4\pi)}\cos\theta$: $P(0 \le \theta \le \pi/3) = \frac{3}{2}\int_0^{\pi/3}\cos^2\theta\sin\theta\,\mathrm{d}\theta = \frac{1}{2}(1 - \frac{1}{8}) = 0.4375$.
+1. Ambos os termos têm $\ell = 1$, fornecendo $\langle L^2\rangle = 2\hbar^2$, paridade ímpar $-1$ e $\langle L_z\rangle = (16/25)\hbar = 0,64\hbar$.
+2. Para $Y_1^0 = \sqrt{3/(4\pi)}\cos\theta$: $P(0 \le \theta \le \pi/3) = \frac{3}{2}\int_0^{\pi/3}\cos^2\theta\sin\theta\,\mathrm{d}\theta = \frac{1}{2}(1 - \frac{1}{8}) = 0,4375$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For $\ell = 0$, $Y_0^0 = 1/\sqrt{4\pi}$ is isotropic. For $\ell \gg 1$ with $m = \pm\ell$, $|Y_\ell^\ell|^2 \propto \sin^{2\ell}\theta$ sharpens into an equatorial ring matching a classical $xy$-plane orbit. External fields break spherical symmetry and mix $\ell$ or lift $m$-degeneracy.
+Para $\ell = 0$, $Y_0^0 = 1/\sqrt{4\pi}$ é isotrópico. Para $\ell \gg 1$ com $m = \pm\ell$, $|Y_\ell^\ell|^2 \propto \sin^{2\ell}\theta$ se estreita em um anel equatorial que corresponde a uma órbita clássica no plano $xy$. Campos externos quebram a simetria esférica e misturam $\ell$ ou removem a degenerescência em $m$.
 
-### Common mistake
+### Erro comum
 
-Students frequently omit the spherical Jacobian $\sin\theta$ from $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$ during integration. Real orbitals such as $p_x \propto Y_1^{-1} - Y_1^1$ are superpositions of $m = \pm 1$ rather than $\hat{L}_z$ eigenstates.
+Os estudantes frequentemente omitem o jacobiano esférico $\sin\theta$ de $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$ durante a integração. Orbitais reais como $p_x \propto Y_1^{-1} - Y_1^1$ são superposições de $m = \pm 1$ em vez de autoestados de $\hat{L}_z$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Orbital angular momentum algebra and Spherical harmonics. It leads directly to Radial Schrodinger equation in central potentials.
+Esta aula se baseia em Álgebra do momento angular orbital e Harmônicos esféricos. Ela leva diretamente à Equação de Schrödinger radial em potenciais centrais.

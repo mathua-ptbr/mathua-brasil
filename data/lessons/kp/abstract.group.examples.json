@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Test integers under addition for closure",
-      "Check nonzero reals under multiplication",
-      "Verify invertible matrices under multiplication"
+      "Testar os inteiros sob adição quanto ao fechamento",
+      "Verificar os reais não nulos sob multiplicação",
+      "Verificar as matrizes invertíveis sob multiplicação"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Compute a.a^-1 to reach e",
-      "Iterate powers to find the order of an element",
-      "Separate abelian examples from nonabelian ones"
+      "Calcular a.a^-1 para chegar a e",
+      "Iterar potências para encontrar a ordem de um elemento",
+      "Separar os exemplos abelianos dos não abelianos"
     ]
   },
   {
-    "label": "Algebraic hierarchy",
-    "section": "Algebraic hierarchy",
+    "label": "Hierarquia algébrica",
+    "section": "Hierarquia algébrica",
     "subgoals": [
-      "Climb from monoid to group by adjoining inverses",
-      "Climb from group to ring with a second operation",
-      "Locate each example in the hierarchy"
+      "Subir de monóide para grupo acrescentando os inversos",
+      "Subir de grupo para anel com uma segunda operação",
+      "Localizar cada exemplo na hierarquia"
     ]
   }
 ]

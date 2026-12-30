@@ -1,29 +1,29 @@
 [
   {
-    "label": "Binary symmetric channel capacity",
-    "section": "Binary symmetric channel capacity",
+    "label": "Capacidade do canal binário simétrico",
+    "section": "Capacidade do canal binário simétrico",
     "subgoals": [
-      "State the definition and hypotheses for Binary symmetric channel capacity",
-      "Work through the derivation or bound in Binary symmetric channel capacity",
-      "Apply Binary symmetric channel capacity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da capacidade do canal binário simétrico",
+      "Desenvolver a dedução ou o limitante da capacidade do canal binário simétrico",
+      "Aplicar a capacidade do canal binário simétrico a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Binary erasure channel capacity",
-    "section": "Binary erasure channel capacity",
+    "label": "Capacidade do canal binário com apagamento",
+    "section": "Capacidade do canal binário com apagamento",
     "subgoals": [
-      "State the definition and hypotheses for Binary erasure channel capacity",
-      "Work through the derivation or bound in Binary erasure channel capacity",
-      "Apply Binary erasure channel capacity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da capacidade do canal binário com apagamento",
+      "Desenvolver a dedução ou o limitante da capacidade do canal binário com apagamento",
+      "Aplicar a capacidade do canal binário com apagamento a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Comparing erasure and error channels",
-    "section": "Comparing erasure and error channels",
+    "label": "Comparação entre canais com apagamento e canais com erro",
+    "section": "Comparando canais de apagamento e de erro",
     "subgoals": [
-      "State the definition and hypotheses for Comparing erasure and error channels",
-      "Work through the derivation or bound in Comparing erasure and error channels",
-      "Apply Comparing erasure and error channels to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da comparação entre canais com apagamento e canais com erro",
+      "Desenvolver a dedução ou o limitante da comparação entre canais com apagamento e canais com erro",
+      "Aplicar a comparação entre canais com apagamento e canais com erro a um exemplo finito concreto"
     ]
   }
 ]

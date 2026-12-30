@@ -1,29 +1,29 @@
 [
   {
-    "label": "From sequence to series",
-    "section": "From sequence to series",
+    "label": "Da sequência à série",
+    "section": "Da sequência à série",
     "subgoals": [
-      "Define the ordinary generating function",
-      "Write the series for a given sequence",
-      "Identify its closed form"
+      "Definir a função geradora ordinária",
+      "Escrever a série para uma sequência dada",
+      "Identificar sua forma fechada"
     ]
   },
   {
-    "label": "Extracting a coefficient",
-    "section": "Extracting a coefficient",
+    "label": "Extraindo um coeficiente",
+    "section": "Extraindo um coeficiente",
     "subgoals": [
-      "Differentiate to extract a coefficient",
-      "Divide by n factorial",
-      "Check a term of a known series"
+      "Derivar para extrair um coeficiente",
+      "Dividir por n fatorial",
+      "Verificar um termo de uma série conhecida"
     ]
   },
   {
-    "label": "The geometric generating function",
-    "section": "The geometric generating function",
+    "label": "A função geradora geométrica",
+    "section": "A função geradora geométrica",
     "subgoals": [
-      "State the geometric series",
-      "Differentiate it to get a weighted series",
-      "Evaluate both at one half"
+      "Enunciar a série geométrica",
+      "Derivá-la para obter uma série ponderada",
+      "Calcular ambas em um meio"
     ]
   }
 ]

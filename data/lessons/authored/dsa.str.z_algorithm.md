@@ -1,45 +1,45 @@
-# Z-array and linear-time pattern search
+# Z-array e busca de padrões em tempo linear
 
-Maintaining the rightmost Z-box computes the longest common prefix with the whole string at every index in O(n) total comparisons. This lesson develops Z-array and linear-time pattern search by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Manter a Z-box mais à direita calcula o prefixo comum mais longo com a string inteira em cada índice em O(n) comparações totais. Esta aula desenvolve o Z-array e a busca de padrões em tempo linear fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Z-array and linear-time pattern search: definitions and notation
+## Z-array e busca de padrões em tempo linear: definições e notação
 
-Maintaining the rightmost Z-box computes the longest common prefix with the whole string at every index in O(n) total comparisons. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Manter a Z-box mais à direita calcula o prefixo comum mais longo com a string inteira em cada índice em O(n) comparações totais. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Z-array and linear-time pattern search: core result
+## Z-array e busca de padrões em tempo linear: resultado central
 
-The central claim for Z-array and linear-time pattern search is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Maintaining the rightmost Z-box computes the longest common prefix with the whole string at every index in O(n) total comparisons. The derivation below records the structural reason this works.
+A afirmação central para o Z-array e a busca de padrões em tempo linear é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Manter a Z-box mais à direita calcula o prefixo comum mais longo com a string inteira em cada índice em O(n) comparações totais. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Z-array and linear-time pattern search: worked patterns
+## Z-array e busca de padrões em tempo linear: padrões resolvidos
 
-Practice for Z-array and linear-time pattern search varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para o Z-array e a busca de padrões em tempo linear varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Z-array and linear-time pattern search: Maintaining the rightmost Z-box computes the longest common prefix with the whole string at every index in O(n) total comparisons.
+Z-array e busca de padrões em tempo linear: manter a Z-box mais à direita calcula o prefixo comum mais longo com a string inteira em cada índice em O(n) comparações totais.
 
-## Theorem
+## Teorema
 
-Under the definitions of Z-array and linear-time pattern search, every finite instance satisfies the characterization summarized here: Maintaining the rightmost Z-box computes the longest common prefix with the whole string at every index in O(n) total comparisons.
+Sob as definições de Z-array e busca de padrões em tempo linear, toda instância finita satisfaz a caracterização aqui resumida: manter a Z-box mais à direita calcula o prefixo comum mais longo com a string inteira em cada índice em O(n) comparações totais.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A quantitative rule for Z-array and linear-time pattern search has value 7 times a parameter plus 10. What is the value when the parameter equals 13?
+Uma regra quantitativa para o Z-array e a busca de padrões em tempo linear tem valor 7 vezes um parâmetro mais 10. Qual é o valor quando o parâmetro é igual a 13?
 
-The answer is **101**. Substitute the parameter value 13: 7 times 13 plus 10 = 101.
+A resposta é **101**. Substitua o valor do parâmetro 13: 7 vezes 13 mais 10 = 101.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Z-array and linear-time pattern search drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do Z-array e da busca de padrões em tempo linear descarta uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Z-array and linear-time pattern search is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum no Z-array e na busca de padrões em tempo linear é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Prefix function and Knuth-Morris-Pratt matching. It provides the foundation for Manacher's linear-time palindromic substrings.
+Esta aula se baseia na função prefixo e no casamento de cadeias de Knuth-Morris-Pratt. Ela fornece a base para a busca de substrings palindrômicas em tempo linear de Manacher.

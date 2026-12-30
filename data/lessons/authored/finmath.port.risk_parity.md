@@ -1,37 +1,37 @@
-# Diversification, marginal risk contribution and risk parity
+# Diversificação, contribuição marginal de risco e paridade de risco
 
-Risk parity allocates capital so that each asset contributes an equal share of total portfolio risk rather than an equal share of capital. The construction uses marginal risk contributions from the Euler decomposition of portfolio volatility and is closely related to the diversification ratio, which measures how much risk reduction comes from imperfect correlation.
+A paridade de risco aloca capital de modo que cada ativo contribua com uma parcela igual do risco total da carteira, em vez de uma parcela igual do capital. A construção usa as contribuições marginais de risco da decomposição de Euler da volatilidade da carteira e está intimamente relacionada ao índice de diversificação, que mede quanta redução de risco vem da correlação imperfeita.
 
-## Risk parity and risk contributions: definition and assumptions
+## Paridade de risco e contribuições de risco: definição e hipóteses
 
-Let $w$ be a vector of long-only weights with $w_i\ge 0$ and $\sum_i w_i=1$, and let $\Sigma$ be a positive-definite covariance matrix with portfolio volatility $\sigma_p=\sqrt{w^\top\Sigma w}>0$. The marginal risk contribution of asset $i$ to volatility is
+Seja $w$ um vetor de pesos apenas comprados (long-only) com $w_i\ge 0$ e $\sum_i w_i=1$, e seja $\Sigma$ uma matriz de covariância positiva definida com volatilidade da carteira $\sigma_p=\sqrt{w^\top\Sigma w}>0$. A contribuição marginal de risco do ativo $i$ para a volatilidade é
 $$MRC_i=\frac{\partial\sigma_p}{\partial w_i}=\frac{(\Sigma w)_i}{\sigma_p},$$
-and its total risk contribution is $RC_i=w_iMRC_i=w_i(\Sigma w)_i/\sigma_p$. Euler's homogeneous-function theorem gives $\sum_i RC_i=\sigma_p$. The percentage contribution to variance is
+e sua contribuição total de risco é $RC_i=w_iMRC_i=w_i(\Sigma w)_i/\sigma_p$. O teorema de Euler para funções homogêneas fornece $\sum_i RC_i=\sigma_p$. A contribuição percentual para a variância é
 $$RC_i^{(\%)}=\frac{w_i(\Sigma w)_i}{w^\top\Sigma w}\times 100,$$
-and the percentage contributions sum to one hundred across assets. Risk parity requires $RC_i=RC_j$ for all pairs, equivalently $w_i(\Sigma w)_i=w_j(\Sigma w)_j$. For two uncorrelated assets this reduces to $w_1\sigma_1=w_2\sigma_2$, giving $w_1=\sigma_2/(\sigma_1+\sigma_2)$. The diversification ratio is
+e as contribuições percentuais somam cem entre os ativos. A paridade de risco exige $RC_i=RC_j$ para todos os pares, equivalentemente $w_i(\Sigma w)_i=w_j(\Sigma w)_j$. Para dois ativos não correlacionados, isso se reduz a $w_1\sigma_1=w_2\sigma_2$, resultando em $w_1=\sigma_2/(\sigma_1+\sigma_2)$. O índice de diversificação é
 $$DR=\frac{\sum_i w_i\sigma_i}{\sigma_p}\ge 1,$$
-with equality when all assets are perfectly correlated or when only one asset is held. The formulas assume finite variances, positive volatility and no short sales when weights are constrained; risk parity equalizes risk, not expected return.
+com igualdade quando todos os ativos são perfeitamente correlacionados ou quando apenas um ativo é mantido. As fórmulas pressupõem variâncias finitas, volatilidade positiva e ausência de vendas a descoberto quando os pesos são restritos; a paridade de risco iguala o risco, não o retorno esperado.
 
-## Risk parity and risk contributions: derivation and core formulas
+## Paridade de risco e contribuições de risco: dedução e fórmulas centrais
 
-Portfolio volatility $\sigma_p(w)=\sqrt{w^\top\Sigma w}$ is homogeneous of degree one in $w$: $\sigma_p(tw)=t\sigma_p(w)$ for $t>0$. Differentiating with respect to $t$ at $t=1$ yields Euler's identity $\sum_i w_i\partial\sigma_p/\partial w_i=\sigma_p$. Computing the partial derivative gives $\partial\sigma_p/\partial w_i=(\Sigma w)_i/\sigma_p$, so $w_i(\Sigma w)_i/\sigma_p$ sums to $\sigma_p$. Squaring and normalizing by $\sigma_p^2$ gives variance shares that sum to one hundred percent. For two uncorrelated assets, $\Sigma$ is diagonal, so $w_1^2\sigma_1^2=w_2^2\sigma_2^2$ at equal risk contributions; taking positive square roots gives $w_1\sigma_1=w_2\sigma_2$ and with $w_1+w_2=1$ yields the closed form. The diversification ratio satisfies $DR\ge 1$ because the covariance matrix of unit-weight exposures has nonnegative cross terms bounded by $\sigma_i\sigma_j$, and equality holds at correlation one throughout.
+A volatilidade da carteira $\sigma_p(w)=\sqrt{w^\top\Sigma w}$ é homogênea de grau um em $w$: $\sigma_p(tw)=t\sigma_p(w)$ para $t>0$. Derivando em relação a $t$ em $t=1$, obtém-se a identidade de Euler $\sum_i w_i\partial\sigma_p/\partial w_i=\sigma_p$. Calculando a derivada parcial, obtém-se $\partial\sigma_p/\partial w_i=(\Sigma w)_i/\sigma_p$, de modo que $w_i(\Sigma w)_i/\sigma_p$ soma $\sigma_p$. Elevando ao quadrado e normalizando por $\sigma_p^2$, obtêm-se as parcelas de variância que somam cem por cento. Para dois ativos não correlacionados, $\Sigma$ é diagonal, então $w_1^2\sigma_1^2=w_2^2\sigma_2^2$ em contribuições de risco iguais; tomando as raízes quadradas positivas, obtém-se $w_1\sigma_1=w_2\sigma_2$ e, com $w_1+w_2=1$, chega-se à forma fechada. O índice de diversificação satisfaz $DR\ge 1$ porque a matriz de covariância das exposições de peso unitário tem termos cruzados não negativos limitados por $\sigma_i\sigma_j$, e a igualdade vale quando a correlação é um em todos os pares.
 
-## Risk parity and risk contributions: worked example and boundary cases
+## Paridade de risco e contribuições de risco: exemplo resolvido e casos-limite
 
-Take two uncorrelated assets with volatilities 20 percent and 10 percent. Equal risk contributions require
-$$w_1=\frac{\sigma_2}{\sigma_1+\sigma_2}=\frac{10}{20+10}=0.3333,$$
-so the weights are 33.33 percent and 66.67 percent. Portfolio volatility is
-$$\sigma_p=\sqrt{(0.3333\times 20)^2+(0.6667\times 10)^2}=9.43\text{ percent},$$
-and each asset contributes exactly 50 percent of variance. The weighted average volatility is $0.3333(20)+0.6667(10)=13.33$ percent, so the diversification ratio is $13.33/9.43=1.41$, which exceeds one because correlation is below one. At the boundary where both volatilities are equal and correlation is zero, risk parity reduces to equal weights of 50 percent; with a single asset the diversification ratio is exactly one.
+Considere dois ativos não correlacionados com volatilidades de 20 por cento e 10 por cento. Contribuições de risco iguais exigem
+$$w_1=\frac{\sigma_2}{\sigma_1+\sigma_2}=\frac{10}{20+10}=0,3333,$$
+de modo que os pesos são 33,33 por cento e 66,67 por cento. A volatilidade da carteira é
+$$\sigma_p=\sqrt{(0,3333\times 20)^2+(0,6667\times 10)^2}=9,43\text{ por cento},$$
+e cada ativo contribui exatamente com 50 por cento da variância. A volatilidade média ponderada é $0,3333(20)+0,6667(10)=13,33$ por cento, então o índice de diversificação é $13,33/9,43=1,41$, que excede um porque a correlação é menor que um. No caso-limite em que ambas as volatilidades são iguais e a correlação é zero, a paridade de risco se reduz a pesos iguais de 50 por cento; com um único ativo, o índice de diversificação é exatamente um.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that risk parity always maximizes the Sharpe ratio is false. Consider two uncorrelated assets with equal volatility 20 percent, expected returns 12 percent and 4 percent, and risk-free rate 2 percent. Risk parity assigns 50 percent to each, giving expected return 8 percent, volatility $\sqrt{0.5^2 20^2+0.5^2 20^2}\approx 14.14$ percent and Sharpe ratio $(8-2)/14.14\approx 0.42$. The tangency portfolio puts roughly 83.3 percent in the higher-return asset and 16.7 percent in the lower-return asset, giving expected return about 10.67 percent, volatility about 16.97 percent and Sharpe ratio about 0.51. Both portfolios are long-only and use the same covariance matrix, so equal risk does not imply maximum reward per unit of total risk.
+A afirmação de que a paridade de risco sempre maximiza o índice de Sharpe é falsa. Considere dois ativos não correlacionados com volatilidade igual de 20 por cento, retornos esperados de 12 por cento e 4 por cento, e taxa livre de risco de 2 por cento. A paridade de risco atribui 50 por cento a cada um, resultando em retorno esperado de 8 por cento, volatilidade $\sqrt{0,5^2 20^2+0,5^2 20^2}\approx 14,14$ por cento e índice de Sharpe $(8-2)/14,14\approx 0,42$. A carteira tangente coloca aproximadamente 83,3 por cento no ativo de maior retorno e 16,7 por cento no ativo de menor retorno, resultando em retorno esperado de cerca de 10,67 por cento, volatilidade de cerca de 16,97 por cento e índice de Sharpe de cerca de 0,51. Ambas as carteiras são apenas compradas e usam a mesma matriz de covariância, de modo que risco igual não implica recompensa máxima por unidade de risco total.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to assume equal weights equal risk parity when volatilities differ; equal weights equalize capital, not risk contributions. Another error is to compute marginal risk contribution from asset variance alone and ignore covariance terms, which is valid only when all correlations are zero. In the variance-share formula the weights must be kept as fractions and the covariance matrix must be positive definite; if an asset has zero volatility or the portfolio volatility is zero, the risk contributions are undefined rather than zero.
+Um erro comum é supor que pesos iguais equivalem à paridade de risco quando as volatilidades diferem; pesos iguais igualam o capital, não as contribuições de risco. Outro erro é calcular a contribuição marginal de risco apenas a partir da variância do ativo e ignorar os termos de covariância, o que só é válido quando todas as correlações são zero. Na fórmula da parcela de variância, os pesos devem ser mantidos como frações e a matriz de covariância deve ser positiva definida; se um ativo tiver volatilidade zero ou a volatilidade da carteira for zero, as contribuições de risco ficam indefinidas, e não iguais a zero.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on portfolio variance and covariance and on the Euler decomposition of homogeneous risk measures. It connects to diversification measures, risk-budgeting portfolio construction and the contrast between risk-parity portfolios and mean-variance tangency portfolios.
+Esta aula se baseia na variância e covariância de carteiras e na decomposição de Euler de medidas de risco homogêneas. Ela se conecta a medidas de diversificação, à construção de carteiras por orçamento de risco e ao contraste entre carteiras de paridade de risco e carteiras tangentes de média-variância.

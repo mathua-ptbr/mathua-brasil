@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the relation",
-      "Apply the boundary",
-      "Pass to homology"
+      "Escrever a relação",
+      "Aplicar o bordo",
+      "Passar para a homologia"
     ]
   },
   {
-    "label": "Boundary",
-    "section": "Boundary",
+    "label": "Bordo",
+    "section": "Fronteira",
     "subgoals": [
-      "Apply twice",
-      "Check the square",
-      "Identify cycles"
+      "Aplicar duas vezes",
+      "Verificar o quadrado",
+      "Identificar os ciclos"
     ]
   },
   {
-    "label": "Components",
-    "section": "Components",
+    "label": "Componentes",
+    "section": "Componentes",
     "subgoals": [
-      "Index the degrees",
-      "Count the maps",
-      "Check the ends"
+      "Indexar os graus",
+      "Contar as aplicações",
+      "Verificar as extremidades"
     ]
   }
 ]

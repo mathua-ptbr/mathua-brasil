@@ -1,33 +1,33 @@
-# Gauss's test
+# Teste de Gauss
 
-Gauss's test reads the coefficient of \(1/n\) in the ratio of consecutive terms. It is a systematic way to handle terms built from gamma functions and rational factors.
+O teste de Gauss lê o coeficiente de \(1/n\) na razão entre termos consecutivos. É uma forma sistemática de lidar com termos construídos a partir de funções gama e fatores racionais.
 
-## The Gauss expansion
+## A expansão de Gauss
 
-Suppose the terms are positive and the ratio has the form
+Suponha que os termos sejam positivos e que a razão tenha a forma
 \[
 \frac{a_n}{a_{n+1}}=1+\frac{h}{n}+\frac{B(n)}{n^r},
 \]
-where \(r>1\) and \(B(n)\) stays bounded. If \(h>1\) the series converges. If \(h\le1\) it diverges. The remainder is small enough that the single number \(h\) decides the question.
+em que \(r>1\) e \(B(n)\) permanece limitada. Se \(h>1\), a série converge. Se \(h\le1\), ela diverge. O resto é pequeno o suficiente para que o único número \(h\) decida a questão.
 
-The test is a refined ratio test. A ratio that tends to 1 too slowly for the ratio test is still described by the size of its first correction.
+O teste é um teste da razão refinado. Uma razão que tende a 1 lentamente demais para o teste da razão ainda é descrita pelo tamanho de sua primeira correção.
 
-## Gamma ratios
+## Razões de funções gama
 
-For \(a_n=\Gamma(n+\alpha)/\Gamma(n+\beta)\),
+Para \(a_n=\Gamma(n+\alpha)/\Gamma(n+\beta)\),
 \[
 \frac{a_n}{a_{n+1}}=\frac{n+\beta}{n+\alpha}=1+\frac{\beta-\alpha}{n+\alpha}.
 \]
-Expanding the denominator gives \(1+(\beta-\alpha)/n+O(1/n^2)\). Hence \(h=\beta-\alpha\).
+Expandindo o denominador, obtém-se \(1+(\beta-\alpha)/n+O(1/n^2)\). Logo, \(h=\beta-\alpha\).
 
-The gamma functions need not be evaluated. Only their shift parameters matter, and the difference of those parameters is the coefficient the test asks for.
+Não é necessário calcular as funções gama. Apenas seus parâmetros de deslocamento importam, e a diferença desses parâmetros é o coeficiente que o teste pede.
 
-## Rational terms
+## Termos racionais
 
-A rational expression with denominator degree larger than numerator degree also fits the expansion. For
+Uma expressão racional com grau do denominador maior que o grau do numerador também se encaixa na expansão. Para
 \[
 a_n=\frac{n+\alpha}{(n+1)^d},
 \]
-the numerator contributes \(-1/n\) to the logarithm of the ratio and the denominator contributes \(d/n\). The coefficient of \(1/n\) is therefore \(d-1\).
+o numerador contribui com \(-1/n\) para o logaritmo da razão e o denominador contribui com \(d/n\). O coeficiente de \(1/n\) é, portanto, \(d-1\).
 
-This family shows why the test is stated with a general remainder. The remainder is smaller than \(1/n\), so it cannot change \(h\) even when the rational expression has several factors.
+Essa família mostra por que o teste é enunciado com um resto geral. O resto é menor que \(1/n\), de modo que não pode alterar \(h\) mesmo quando a expressão racional tem vários fatores.

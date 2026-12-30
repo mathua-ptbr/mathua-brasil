@@ -1,15 +1,15 @@
-# Equivalent Metrics
+# Métricas equivalentes
 
-**Equivalent metrics:** two metrics on the same set that generate the same open sets, hence the same convergent sequences and continuous functions, though possibly different Cauchy sequences.
+**Métricas equivalentes:** duas métricas no mesmo conjunto que geram os mesmos conjuntos abertos, portanto as mesmas sequências convergentes e funções contínuas, embora possivelmente sequências de Cauchy diferentes.
 
-## Topological equivalence
+## Equivalência topológica
 
-Two metrics on the same set are topologically equivalent when they generate the same collection of open sets. Because the open sets determine the neighbourhoods, the convergent sequences, the continuous functions, the closure and the compactness, topologically equivalent metrics agree on all of these. On a finite-dimensional space many different formulas for the distance are topologically equivalent, which is why the choice between them is a matter of convenience. The notion of sameness here is topological, not metric.
+Duas métricas no mesmo conjunto são topologicamente equivalentes quando geram a mesma coleção de conjuntos abertos. Como os conjuntos abertos determinam as vizinhanças, as sequências convergentes, as funções contínuas, o fecho e a compacidade, métricas topologicamente equivalentes coincidem em todos esses aspectos. Em um espaço de dimensão finita, muitas fórmulas diferentes para a distância são topologicamente equivalentes, e é por isso que a escolha entre elas é uma questão de conveniência. A noção de igualdade aqui é topológica, não métrica.
 
-## Bounded and unbounded metrics
+## Métricas limitadas e ilimitadas
 
-Replacing a metric by a bounded version, such as the metric divided by one plus itself, gives a topologically equivalent metric whose distances are all below one. Boundedness is therefore not a topological property: it can be created or destroyed without changing the open sets. What changes is the notion of Cauchy sequence, since a sequence can be Cauchy for one metric and not for the other, so the bounded replacement may fail to be complete even when the original is. Completeness, unlike openness, is a metric property, not a topological one.
+Substituir uma métrica por uma versão limitada, como a métrica dividida por um mais ela mesma, fornece uma métrica topologicamente equivalente cujas distâncias são todas menores que um. A limitação, portanto, não é uma propriedade topológica: ela pode ser criada ou destruída sem alterar os conjuntos abertos. O que muda é a noção de sequência de Cauchy, pois uma sequência pode ser de Cauchy para uma métrica e não para a outra, de modo que a substituição limitada pode deixar de ser completa mesmo quando a original é. A completude, ao contrário da abertura, é uma propriedade métrica, não topológica.
 
-## Lipschitz and uniform equivalence
+## Equivalência de Lipschitz e uniforme
 
-Stronger than topological equivalence is Lipschitz equivalence, in which each metric is bounded by a constant multiple of the other. Lipschitz equivalence preserves not only the open sets but also the Cauchy sequences and completeness, because it controls the two distances uniformly. Between it and topological equivalence sits uniform equivalence, where the identity is uniformly continuous in both directions. The sequence of progressively weaker notions measures how much structure each metric carries beyond the bare topology.
+Mais forte que a equivalência topológica é a equivalência de Lipschitz, na qual cada métrica é limitada por um múltiplo constante da outra. A equivalência de Lipschitz preserva não apenas os conjuntos abertos, mas também as sequências de Cauchy e a completude, porque controla as duas distâncias uniformemente. Entre ela e a equivalência topológica situa-se a equivalência uniforme, na qual a identidade é uniformemente contínua em ambas as direções. A sequência de noções progressivamente mais fracas mede quanta estrutura cada métrica carrega além da topologia pura.

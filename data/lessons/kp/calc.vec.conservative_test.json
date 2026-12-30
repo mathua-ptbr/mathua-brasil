@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cross-partial test",
-    "section": "The cross-partial test",
+    "label": "O teste das derivadas parciais cruzadas",
+    "section": "O teste das derivadas parciais cruzadas",
     "subgoals": [
-      "State the test",
-      "Apply it to a linear field",
-      "Conclude when no potential exists"
+      "Enunciar o teste",
+      "Aplicá-lo a um campo linear",
+      "Concluir quando não existe potencial"
     ]
   },
   {
-    "label": "Finding the potential",
-    "section": "Finding the potential",
+    "label": "Encontrar o potencial",
+    "section": "Encontrando o potencial",
     "subgoals": [
-      "Integrate one component",
-      "Match the other to find the unknown function",
-      "Add the constant"
+      "Integrar uma componente",
+      "Igualar a outra para encontrar a função desconhecida",
+      "Adicionar a constante"
     ]
   },
   {
-    "label": "When the test is not enough",
-    "section": "When the test is not enough",
+    "label": "Quando o teste não é suficiente",
+    "section": "Quando o teste não é suficiente",
     "subgoals": [
-      "Name the region the test needs",
-      "Use the punctured-plane field",
-      "Explain where the failure lives"
+      "Nomear a região que o teste exige",
+      "Usar o campo do plano perfurado",
+      "Explicar onde reside a falha"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# The Uncountability of the Reals
+# A não enumerabilidade dos reais
 
-**Uncountable:** a set that cannot be listed as a sequence; the reals are uncountable, so no enumeration can contain every real number.
+**Não enumerável:** um conjunto que não pode ser listado como uma sequência; os reais são não enumeráveis, então nenhuma enumeração pode conter todos os números reais.
 
-## Cantor's diagonal argument
+## O argumento diagonal de Cantor
 
-Suppose, for contradiction, that the real numbers could be listed. Write each listed number as an infinite decimal and look at the diagonal: the first digit of the first number, the second digit of the second, and so on. Build a new decimal whose nth digit differs from the nth diagonal digit, choosing digits other than nought and nine so the number has a unique expansion. The new number differs from the nth listed number in its nth digit, for every n, so it is missing from the list. No listing can be complete.
+Suponha, por contradição, que os números reais pudessem ser listados. Escreva cada número listado como um decimal infinito e observe a diagonal: o primeiro dígito do primeiro número, o segundo dígito do segundo, e assim por diante. Construa um novo decimal cujo n-ésimo dígito difere do n-ésimo dígito da diagonal, escolhendo dígitos diferentes de zero e de nove para que o número tenha uma expansão única. O novo número difere do n-ésimo número listado em seu n-ésimo dígito, para todo n, então ele está ausente da lista. Nenhuma listagem pode ser completa.
 
-## Consequences
+## Consequências
 
-Uncountability immediately separates the reals from the rationals and the integers, both of which are countable. Every set that contains an interval of reals is uncountable, because a copy of the interval sits inside it. The transcendental numbers are uncountable, since the algebraic numbers are countable and removing a countable set from an uncountable one leaves an uncountable remainder. So almost every real number is transcendental, even though individual transcendence is hard to prove.
+A não enumerabilidade separa imediatamente os reais dos racionais e dos inteiros, ambos enumeráveis. Todo conjunto que contém um intervalo de reais é não enumerável, porque uma cópia do intervalo está contida nele. Os números transcendentes são não enumeráveis, já que os números algébricos são enumeráveis e remover um conjunto enumerável de um não enumerável deixa um resto não enumerável. Assim, quase todo número real é transcendente, ainda que a transcendência individual seja difícil de provar.
 
-## A contrast with measure
+## Um contraste com medida
 
-Cardinality and length measure are different ideas, and the reals show it. Any countable set has measure zero, because its points can be covered by intervals of arbitrarily small total length. Yet the interval from nought to one has length one while containing uncountably many more points than any countable set. A set can be small in cardinality and large in measure, or the reverse; the diagonal argument is about counting, not about length.
+Cardinalidade e medida de comprimento são ideias diferentes, e os reais mostram isso. Qualquer conjunto enumerável tem medida zero, porque seus pontos podem ser cobertos por intervalos de comprimento total arbitrariamente pequeno. No entanto, o intervalo de zero a um tem comprimento um, ao mesmo tempo que contém não enumeravelmente mais pontos do que qualquer conjunto enumerável. Um conjunto pode ser pequeno em cardinalidade e grande em medida, ou o contrário; o argumento diagonal trata de contagem, não de comprimento.

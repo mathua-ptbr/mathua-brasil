@@ -1,17 +1,17 @@
-# Convex functions
+# Funções convexas
 
-A convex function lies below every chord joining two of its points. The condition is local in form yet global in consequence.
+Uma função convexa fica abaixo de toda corda que une dois de seus pontos. A condição é local na forma, mas global na consequência.
 
-## The chord condition
+## A condição da corda
 
-For \(x < y\) and \(0 < \lambda < 1\), convexity says \(f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda) f(y)\). For \(f(t) = t^2\) with \(x = 0\) and \(y = 2\) at the midpoint, the left side is 1 and the right side is 2. The parabola sits under its chord.
+Para \(x < y\) e \(0 < \lambda < 1\), a convexidade diz que \(f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda) f(y)\). Para \(f(t) = t^2\) com \(x = 0\) e \(y = 2\) no ponto médio, o lado esquerdo é 1 e o lado direito é 2. A parábola fica abaixo de sua corda.
 
-## Derivatives and monotonicity
+## Derivadas e monotonicidade
 
-A differentiable convex function has an increasing derivative. For \(t^2\) the derivative \(2t\) increases everywhere. The tangent at any point lies below the graph, so \(f(y) \ge f(x) + f'(x)(y-x)\). At \(x = 1\) this reads \(y^2 \ge 1 + 2(y-1)\), which is \((y-1)^2 \ge 0\).
+Uma função convexa diferenciável tem derivada crescente. Para \(t^2\), a derivada \(2t\) cresce em toda parte. A reta tangente em qualquer ponto fica abaixo do gráfico, logo \(f(y) \ge f(x) + f'(x)(y-x)\). Em \(x = 1\), isso se lê \(y^2 \ge 1 + 2(y-1)\), que é \((y-1)^2 \ge 0\).
 
-## Jensen's inequality
+## Desigualdade de Jensen
 
-Averaging the chord condition gives \(f\) of a weighted mean at most the weighted mean of the values. With weights \(1/4\) and \(3/4\) on 1 and 3, the mean is 2.5, and \(6.25 \le 7\). The inequality is the working form of convexity in probability and in optimization.
+Fazendo a média da condição da corda, obtém-se que \(f\) de uma média ponderada é no máximo a média ponderada dos valores. Com pesos \(1/4\) e \(3/4\) sobre 1 e 3, a média é 2,5, e \(6,25 \le 7\). A desigualdade é a forma prática da convexidade em probabilidade e em otimização.
 
-Convexity is a comparison between a function and its chords, and that comparison yields both monotone derivatives and Jensen's inequality.
+A convexidade é uma comparação entre uma função e suas cordas, e essa comparação produz tanto derivadas monótonas quanto a desigualdade de Jensen.

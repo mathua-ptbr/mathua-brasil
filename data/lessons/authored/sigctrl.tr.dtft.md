@@ -1,39 +1,39 @@
-# Discrete-time Fourier transform and spectral periodicity
+# Transformada de Fourier de tempo discreto e periodicidade espectral
 
-The discrete-time Fourier transform evaluates a sequence on the unit circle and produces a spectrum that is continuous in frequency and periodic with period $2\pi$. Periodicity is the spectral signature of sampling in time. Finite sequences, geometric sequences and delayed impulses provide the basic building blocks for DTFT calculations.
+A transformada de Fourier de tempo discreto calcula o valor de uma sequência sobre a circunferência unitária e produz um espectro contínuo em frequência e periódico com período $2\pi$. A periodicidade é a assinatura espectral da amostragem no tempo. Sequências finitas, sequências geométricas e impulsos atrasados fornecem os blocos de construção básicos para os cálculos da DTFT.
 
-## Definition
+## Definição
 
-For an absolutely summable sequence $x[n]$, the discrete-time Fourier transform is $X(e^{j\Omega})=\sum_{n=-\infty}^{\infty}x[n]e^{-j\Omega n}$ with normalized angular frequency $\Omega$ in radians per sample. Because $e^{-j(\Omega+2\pi)n}=e^{-j\Omega n}$ for every integer $n$, the transform satisfies $X(e^{j(\Omega+2\pi)})=X(e^{j\Omega})$. The inverse transform integrates over one period, $x[n]=\frac{1}{2\pi}\int_{-\pi}^{\pi}X(e^{j\Omega})e^{j\Omega n}\,d\Omega$.
+Para uma sequência absolutamente somável $x[n]$, a transformada de Fourier de tempo discreto é $X(e^{j\Omega})=\sum_{n=-\infty}^{\infty}x[n]e^{-j\Omega n}$, com frequência angular normalizada $\Omega$ em radianos por amostra. Como $e^{-j(\Omega+2\pi)n}=e^{-j\Omega n}$ para todo inteiro $n$, a transformada satisfaz $X(e^{j(\Omega+2\pi)})=X(e^{j\Omega})$. A transformada inversa integra ao longo de um período, $x[n]=\frac{1}{2\pi}\int_{-\pi}^{\pi}X(e^{j\Omega})e^{j\Omega n}\,d\Omega$.
 
-## Periodicity and finite sequences
+## Periodicidade e sequências finitas
 
-A finite sequence supported on $0\le n\le L-1$ has DTFT $X(e^{j\Omega})=\sum_{n=0}^{L-1}x[n]e^{-j\Omega n}$. At $\Omega=0$ every exponential factor equals one, so $X(e^{j0})$ is the sum of the samples. If the sequence equals a constant $A$ on that interval, the sum is $AL$. Evaluating at an equivalent frequency such as $5\pi/2$ first reduces the angle modulo $2\pi$ to $\pi/2$.
+Uma sequência finita com suporte em $0\le n\le L-1$ tem DTFT $X(e^{j\Omega})=\sum_{n=0}^{L-1}x[n]e^{-j\Omega n}$. Em $\Omega=0$, todo fator exponencial é igual a um, logo $X(e^{j0})$ é a soma das amostras. Se a sequência for igual a uma constante $A$ nesse intervalo, a soma é $AL$. Calcular em uma frequência equivalente, como $5\pi/2$, primeiro reduz o ângulo módulo $2\pi$ para $\pi/2$.
 
-## Geometric sequences on the unit circle
+## Sequências geométricas na circunferência unitária
 
-The causal geometric sequence $x[n]=Ar^nu[n]$ with $|r|<1$ has transform $X(e^{j\Omega})=A/(1-re^{-j\Omega})$. At $\Omega=\pi$ the factor $e^{-j\pi n}=(-1)^n$, so the series becomes the alternating geometric sum $A/(1+r)$. The magnitude at $\Omega=\pi$ is therefore smaller than the DC value $A/(1-r)$.
+A sequência geométrica causal $x[n]=Ar^nu[n]$ com $|r|<1$ tem transformada $X(e^{j\Omega})=A/(1-re^{-j\Omega})$. Em $\Omega=\pi$, o fator $e^{-j\pi n}=(-1)^n$, então a série se torna a soma geométrica alternada $A/(1+r)$. O módulo em $\Omega=\pi$ é, portanto, menor que o valor em corrente contínua $A/(1-r)$.
 
-## Delay phase and quadrature superposition
+## Fase de atraso e superposição em quadratura
 
-A delay of one sample multiplies the DTFT by $e^{-j\Omega}$. For $x[n]=A\delta[n-1]+B\delta[n-2]$, the transform is $Ae^{-j\Omega}+Be^{-j2\Omega}$. At $\Omega=\pi/2$ the terms become $-jA-B$, whose magnitude is $\sqrt{A^2+B^2}$. Delays change phase and combine samples in quadrature without changing the magnitude scaling of each sample.
+Um atraso de uma amostra multiplica a DTFT por $e^{-j\Omega}$. Para $x[n]=A\delta[n-1]+B\delta[n-2]$, a transformada é $Ae^{-j\Omega}+Be^{-j2\Omega}$. Em $\Omega=\pi/2$, os termos se tornam $-jA-B$, cujo módulo é $\sqrt{A^2+B^2}$. Os atrasos alteram a fase e combinam as amostras em quadratura sem alterar a escala de módulo de cada amostra.
 
-## Derivation
+## Dedução
 
-Periodicity follows directly by substituting $\Omega+2\pi$ into the defining sum and using $e^{-j2\pi n}=1$ for integer $n$. For the geometric sequence, factor the sum as $\sum_{n=0}^{\infty}A(re^{-j\Omega})^n$; convergence requires $|re^{-j\Omega}|=|r|<1$, and the ratio-series formula gives $A/(1-re^{-j\Omega})$. Substituting $\Omega=\pi$ gives $e^{-j\pi}=-1$ and the denominator $1+r$. Substituting $\Omega=\pi/2$ into the two-impulse sum gives $e^{-j\pi/2}=-j$ and $e^{-j\pi}=-1$.
+A periodicidade decorre diretamente ao substituir $\Omega+2\pi$ na soma que define a transformada e usar $e^{-j2\pi n}=1$ para $n$ inteiro. Para a sequência geométrica, fatore a soma como $\sum_{n=0}^{\infty}A(re^{-j\Omega})^n$; a convergência exige $|re^{-j\Omega}|=|r|<1$, e a fórmula da série geométrica fornece $A/(1-re^{-j\Omega})$. Substituindo $\Omega=\pi$, obtém-se $e^{-j\pi}=-1$ e o denominador $1+r$. Substituindo $\Omega=\pi/2$ na soma dos dois impulsos, obtém-se $e^{-j\pi/2}=-j$ e $e^{-j\pi}=-1$.
 
-## Worked example
+## Exemplo resolvido
 
-For a sequence equal to 4 on $0\le n\le5$ and zero elsewhere, $X(e^{j0})=4\times6=24$. For $x[n]=8(0.6)^nu[n]$, the DTFT value at $\Omega=\pi$ is $8/(1+0.6)=5.00$. For $x[n]=3\delta[n-1]+4\delta[n-2]$, periodic reduction maps $5\pi/2$ to $\pi/2$, so $X=-4-3j$ and $|X|=\sqrt{16+9}=5.00$.
+Para uma sequência igual a 4 em $0\le n\le5$ e zero fora desse intervalo, $X(e^{j0})=4\times6=24$. Para $x[n]=8(0.6)^nu[n]$, o valor da DTFT em $\Omega=\pi$ é $8/(1+0.6)=5.00$. Para $x[n]=3\delta[n-1]+4\delta[n-2]$, a redução periódica leva $5\pi/2$ a $\pi/2$, então $X=-4-3j$ e $|X|=\sqrt{16+9}=5.00$.
 
-## Counterexample
+## Contraexemplo
 
-The unit step $x[n]=u[n]$ is not absolutely summable, so the geometric formula $1/(1-e^{-j\Omega})$ is not an ordinary finite DTFT: at $\Omega=0$ the series diverges and its distributional transform contains a periodic impulse train. Treating the formula as a continuous spectrum at $\Omega=0$ misses the infinite DC mass.
+O degrau unitário $x[n]=u[n]$ não é absolutamente somável, então a fórmula geométrica $1/(1-e^{-j\Omega})$ não é uma DTFT finita comum: em $\Omega=0$, a série diverge e sua transformada no sentido das distribuições contém um trem de impulsos periódico. Tratar a fórmula como um espectro contínuo em $\Omega=0$ ignora a massa infinita em corrente contínua.
 
-### Common mistake
+### Erro comum
 
-A very common mistake is to treat the DTFT as aperiodic and to compute a new value at $5\pi/2$ from scratch instead of reducing modulo $2\pi$. Another error is to apply continuous-time frequency scaling directly: in discrete time the independent variable is normalized angle $\Omega$, and frequency $f$ enters as $\Omega=2\pi f/f_s$. Also remember that $|X(e^{j\Omega})|$ is periodic even when the sequence is not symmetric.
+Um erro muito comum é tratar a DTFT como aperiódica e calcular um novo valor em $5\pi/2$ do zero, em vez de reduzir módulo $2\pi$. Outro erro é aplicar diretamente a escala de frequência do tempo contínuo: no tempo discreto, a variável independente é o ângulo normalizado $\Omega$, e a frequência $f$ entra como $\Omega=2\pi f/f_s$. Lembre-se também de que $|X(e^{j\Omega})|$ é periódico mesmo quando a sequência não é simétrica.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Continuous-time Fourier transform and duality. It prepares Discrete Fourier transform and circular convolution, Z-transform and discrete regions of convergence and Short-time Fourier transform and time-frequency resolution.
+Esta aula se baseia em Transformada de Fourier de tempo contínuo e dualidade. Ela prepara Transformada de Fourier discreta e convolução circular, Transformada Z e regiões de convergência discretas e Transformada de Fourier de tempo curto e resolução tempo-frequência.

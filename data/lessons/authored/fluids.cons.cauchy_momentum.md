@@ -1,50 +1,50 @@
-# Cauchy momentum equation
+# Equação do momento de Cauchy
 
-Newton's second law applied to a material volume of continuum yields the Cauchy momentum equation, which balances inertia against surface traction and body force. Written in differential form, it states that mass times acceleration equals the divergence of stress plus body force per volume. It is the common parent of the Euler equations for inviscid flow, the Navier-Stokes equations for Newtonian fluids and the Navier-Cauchy equations of elasticity.
+A segunda lei de Newton aplicada a um volume material de um contínuo resulta na equação do momento de Cauchy, que equilibra a inércia com a tração superficial e a força de corpo. Escrita na forma diferencial, ela afirma que massa vezes aceleração é igual ao divergente do tensor de tensões mais a força de corpo por volume. É a origem comum das equações de Euler para escoamento invíscido, das equações de Navier-Stokes para fluidos newtonianos e das equações de Navier-Cauchy da elasticidade.
 
-## Material form of Cauchy momentum
+## Forma material do momento de Cauchy
 
-For a continuum of density $\rho$, the Cauchy momentum equation reads
+Para um contínuo de densidade $\rho$, a equação do momento de Cauchy é
 $$\rho\frac{D\mathbf{u}}{Dt} = \nabla\cdot\boldsymbol{\sigma} + \rho\mathbf{b}.$$
-In one dimension with $\sigma_{xx} = -p$ and a body acceleration along x, this becomes $\rho a = -dp/dx + \rho b_x$. With water-like density $1000\text{ kg/m}^3$, body acceleration $9.81\text{ m/s}^2$ and pressure gradient $5000\text{ Pa/m}$ aiding motion? Taking $b = 9.81\text{ m/s}^2$ and $dp/dx = 5000\text{ Pa/m}$ opposing motion gives $a = 9.81 - 5.00 = 4.81\text{ m/s}^2$. The same equation holds for any constitutive stress by retaining the full divergence $\nabla\cdot\boldsymbol{\sigma}$.
+Em uma dimensão, com $\sigma_{xx} = -p$ e uma aceleração de corpo ao longo de x, isso se torna $\rho a = -dp/dx + \rho b_x$. Com densidade semelhante à da água $1000\text{ kg/m}^3$, aceleração de corpo $9,81\text{ m/s}^2$ e gradiente de pressão $5000\text{ Pa/m}$ favorecendo o movimento? Tomando $b = 9,81\text{ m/s}^2$ e $dp/dx = 5000\text{ Pa/m}$ opondo-se ao movimento, obtém-se $a = 9,81 - 5,00 = 4,81\text{ m/s}^2$. A mesma equação vale para qualquer tensão constitutiva, mantendo o divergente completo $\nabla\cdot\boldsymbol{\sigma}$.
 
-## Control-volume momentum balance
+## Balanço de momento em volume de controle
 
-Integrating Cauchy momentum over a control volume gives the momentum theorem: net force on the fluid equals the net outflow of momentum minus the net inflow plus accumulation. For steady incompressible flow through a nozzle with $\rho = 1000\text{ kg/m}^3$, $Q = 50\text{ L/s}$, inlet speed $2\text{ m/s}$ and outlet speed $6\text{ m/s}$, the axial force on the fluid is
-$$F = \dot m(v_2 - v_1) = 1000(0.050)(6 - 2) = 200\text{ N}.$$
-By Newton's third law the fluid exerts $200\text{ N}$ on the nozzle in the direction opposite to the acceleration. This control-volume form needs only inlet and outlet states, not the internal pressure distribution.
+Integrando a equação do momento de Cauchy sobre um volume de controle, obtém-se o teorema do momento: a força resultante sobre o fluido é igual ao fluxo líquido de momento que sai menos o que entra, mais a acumulação. Para escoamento permanente incompressível através de um bocal com $\rho = 1000\text{ kg/m}^3$, $Q = 50\text{ L/s}$, velocidade de entrada $2\text{ m/s}$ e velocidade de saída $6\text{ m/s}$, a força axial sobre o fluido é
+$$F = \dot m(v_2 - v_1) = 1000(0,050)(6 - 2) = 200\text{ N}.$$
+Pela terceira lei de Newton, o fluido exerce $200\text{ N}$ sobre o bocal na direção oposta à da aceleração. Essa forma em volume de controle precisa apenas dos estados de entrada e saída, e não da distribuição interna de pressão.
 
-## Pressure-gradient acceleration in a conduit
+## Aceleração por gradiente de pressão em um conduto
 
-In a horizontal conduit with negligible viscous and body forces, Cauchy momentum reduces to $\rho a = -dp/dx$. For a pressure drop $\Delta p = 100\text{ kPa}$ over a length $L = 10\text{ m}$ and density $\rho = 1000\text{ kg/m}^3$, the acceleration is
-$$a = \frac{\Delta p}{\rho L} = \frac{100\times10^3}{1000\times 10} = 10.0\text{ m/s}^2.$$
-The sign is positive in the direction of decreasing pressure. In a real viscous pipe a wall shear force opposes this pressure force, so the actual acceleration is lower and vanishes in fully developed flow where pressure drop balances wall shear.
+Em um conduto horizontal com forças viscosas e de corpo desprezíveis, a equação do momento de Cauchy se reduz a $\rho a = -dp/dx$. Para uma queda de pressão $\Delta p = 100\text{ kPa}$ ao longo de um comprimento $L = 10\text{ m}$ e densidade $\rho = 1000\text{ kg/m}^3$, a aceleração é
+$$a = \frac{\Delta p}{\rho L} = \frac{100\times10^3}{1000\times 10} = 10,0\text{ m/s}^2.$$
+O sinal é positivo na direção de pressão decrescente. Em um tubo viscoso real, uma força de cisalhamento na parede se opõe a essa força de pressão, de modo que a aceleração efetiva é menor e se anula no escoamento completamente desenvolvido, em que a queda de pressão equilibra o cisalhamento na parede.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-Let $V(t)$ be a material volume with boundary $\partial V(t)$ and outward normal $\mathbf{n}$. Conservation of linear momentum in integral form is $d/dt\int_V \rho\mathbf{u}\,dV = \int_{\partial V}\boldsymbol{\sigma}\mathbf{n}\,dA + \int_V\rho\mathbf{b}\,dV$, where $\boldsymbol{\sigma}$ is the Cauchy stress tensor and $\mathbf{b}$ body force per mass. Applying the Reynolds transport theorem to the left side and the divergence theorem to the surface traction gives $\int_V[\partial_t(\rho\mathbf{u}) + \nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u})]\,dV = \int_V[\nabla\cdot\boldsymbol{\sigma} + \rho\mathbf{b}]\,dV$. Expanding the flux term and using mass continuity reduces the local equation to $\rho D\mathbf{u}/Dt = \nabla\cdot\boldsymbol{\sigma} + \rho\mathbf{b}$. In components $\rho(\partial_t u_i + u_j\partial_j u_i) = \partial_j\sigma_{ij} + \rho b_i$.
+Seja $V(t)$ um volume material com fronteira $\partial V(t)$ e normal externa $\mathbf{n}$. A conservação do momento linear na forma integral é $d/dt\int_V \rho\mathbf{u}\,dV = \int_{\partial V}\boldsymbol{\sigma}\mathbf{n}\,dA + \int_V\rho\mathbf{b}\,dV$, em que $\boldsymbol{\sigma}$ é o tensor de tensões de Cauchy e $\mathbf{b}$ é a força de corpo por unidade de massa. Aplicando o teorema do transporte de Reynolds ao lado esquerdo e o teorema da divergência à tração superficial, obtém-se $\int_V[\partial_t(\rho\mathbf{u}) + \nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u})]\,dV = \int_V[\nabla\cdot\boldsymbol{\sigma} + \rho\mathbf{b}]\,dV$. Expandindo o termo de fluxo e usando a continuidade de massa, a equação local se reduz a $\rho D\mathbf{u}/Dt = \nabla\cdot\boldsymbol{\sigma} + \rho\mathbf{b}$. Em componentes, $\rho(\partial_t u_i + u_j\partial_j u_i) = \partial_j\sigma_{ij} + \rho b_i$.
 
-## Derivation
+## Dedução
 
-Start with the material volume balance and use Reynolds transport to move the left derivative inside a fixed control volume. The momentum flux term $\nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u}) = \mathbf{u}\nabla\cdot(\rho\mathbf{u}) + \rho(\mathbf{u}\cdot\nabla)\mathbf{u}$. The continuity equation makes the first part equal to $-\mathbf{u}\partial_t\rho$, so the sum with $\partial_t(\rho\mathbf{u})$ is $\rho(\partial_t\mathbf{u} + (\mathbf{u}\cdot\nabla)\mathbf{u}) = \rho D\mathbf{u}/Dt$. On the right, the traction integral becomes $\int\nabla\cdot\boldsymbol{\sigma}\,dV$ componentwise via $\partial_j\sigma_{ij}$. Dividing by the arbitrary volume gives the differential Cauchy momentum equation. When stress is isotropic pressure $\sigma_{ij} = -p\delta_{ij}$, its divergence is $-\nabla p$. For steady control-volume flow, integrating over a streamtube gives $\sum \dot m_{\mathrm{out}}\mathbf{u}_{\mathrm{out}} - \sum \dot m_{\mathrm{in}}\mathbf{u}_{\mathrm{in}} = \mathbf{F}$.
+Comece com o balanço no volume material e use o transporte de Reynolds para levar a derivada do lado esquerdo para dentro de um volume de controle fixo. O termo de fluxo de momento é $\nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u}) = \mathbf{u}\nabla\cdot(\rho\mathbf{u}) + \rho(\mathbf{u}\cdot\nabla)\mathbf{u}$. A equação da continuidade faz a primeira parte ser igual a $-\mathbf{u}\partial_t\rho$, de modo que a soma com $\partial_t(\rho\mathbf{u})$ resulta em $\rho(\partial_t\mathbf{u} + (\mathbf{u}\cdot\nabla)\mathbf{u}) = \rho D\mathbf{u}/Dt$. À direita, a integral da tração se torna $\int\nabla\cdot\boldsymbol{\sigma}\,dV$ componente a componente, via $\partial_j\sigma_{ij}$. Dividindo pelo volume arbitrário, obtém-se a equação diferencial do momento de Cauchy. Quando a tensão é a pressão isotrópica $\sigma_{ij} = -p\delta_{ij}$, seu divergente é $-\nabla p$. Para escoamento permanente em volume de controle, integrando ao longo de um tubo de corrente, obtém-se $\sum \dot m_{\mathrm{out}}\mathbf{u}_{\mathrm{out}} - \sum \dot m_{\mathrm{in}}\mathbf{u}_{\mathrm{in}} = \mathbf{F}$.
 
-## Worked example
+## Exemplo resolvido
 
-Water of density $1000\text{ kg/m}^3$ flows steadily at $50\text{ L/s}$ through a nozzle that accelerates it from $2\text{ m/s}$ to $6\text{ m/s}$. Find the force on the fluid and on the nozzle. Then find acceleration in a horizontal pipe with a $100\text{ kPa}$ pressure drop over $10\text{ m}$.
-1. Mass flow: $\dot m = \rho Q = 1000(0.050) = 50\text{ kg/s}$.
-2. Momentum change: $\dot m(v_2 - v_1) = 50(6 - 2) = 200\text{ N}$ on the fluid in the flow direction.
-3. Reaction: the fluid pushes the nozzle with $200\text{ N}$ opposite to flow.
-4. Pressure acceleration: $a = \Delta p/(\rho L) = (100\times10^3)/(1000 \times 10) = 10.0\text{ m/s}^2$.
-The nozzle result assumes steady incompressible flow with negligible external body force.
+Água de densidade $1000\text{ kg/m}^3$ escoa em regime permanente a $50\text{ L/s}$ através de um bocal que a acelera de $2\text{ m/s}$ para $6\text{ m/s}$. Determine a força sobre o fluido e sobre o bocal. Em seguida, determine a aceleração em um tubo horizontal com uma queda de pressão de $100\text{ kPa}$ ao longo de $10\text{ m}$.
+1. Vazão mássica: $\dot m = \rho Q = 1000(0,050) = 50\text{ kg/s}$.
+2. Variação de momento: $\dot m(v_2 - v_1) = 50(6 - 2) = 200\text{ N}$ sobre o fluido na direção do escoamento.
+3. Reação: o fluido empurra o bocal com $200\text{ N}$ no sentido oposto ao do escoamento.
+4. Aceleração por pressão: $a = \Delta p/(\rho L) = (100\times10^3)/(1000 \times 10) = 10,0\text{ m/s}^2$.
+O resultado do bocal pressupõe escoamento permanente incompressível com força de corpo externa desprezível.
 
-## Counterexample
+## Contraexemplo
 
-A student computes the force on a pipe bend by multiplying the pressure drop by the pipe cross-sectional area and ignoring momentum flux. For a symmetric $180^\circ$ bend the pressure term alone misses the large momentum change $\dot m(v_{\mathrm{out}} - v_{\mathrm{in}})$ in the axial direction, and the pressure force on the bend has two symmetric components that add to the reaction. Both pressure and momentum flux must be included. A second counterexample is using $F = ma$ with mass inside the control volume for steady flow; the fluid mass inside is constant, yet the force is nonzero because momentum flows across the boundary.
+Um estudante calcula a força sobre uma curva de tubulação multiplicando a queda de pressão pela área da seção transversal do tubo e ignorando o fluxo de momento. Para uma curva simétrica de $180^\circ$, o termo de pressão sozinho deixa de fora a grande variação de momento $\dot m(v_{\mathrm{out}} - v_{\mathrm{in}})$ na direção axial, e a força de pressão sobre a curva tem duas componentes simétricas que se somam à reação. Tanto a pressão quanto o fluxo de momento devem ser incluídos. Um segundo contraexemplo é usar $F = ma$ com a massa dentro do volume de controle para escoamento permanente; a massa de fluido no interior é constante, mas a força é não nula porque o momento flui através da fronteira.
 
-## Common mistake
+## Erro comum
 
-Forgetting the sign convention of body force and pressure gradient is the most common error: $-\nabla p$ points from high to low pressure while gravity points downward. In control-volume problems, using volumetric flow instead of mass flow omits density, and forgetting that the force calculated on the fluid is opposite to the force on the solid boundary reverses the answer.
+Esquecer a convenção de sinais da força de corpo e do gradiente de pressão é o erro mais comum: $-\nabla p$ aponta da pressão alta para a baixa, enquanto a gravidade aponta para baixo. Em problemas de volume de controle, usar vazão volumétrica em vez de vazão mássica omite a densidade, e esquecer que a força calculada sobre o fluido é oposta à força sobre a fronteira sólida inverte a resposta.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cauchy stress tensor and Linear momentum and conservation. It provides the foundation for the Euler equations, the Navier-Stokes equations and the Navier-Cauchy equations of elastodynamics.
+Esta aula se apoia no tensor de tensões de Cauchy e em Momento linear e conservação. Ela fornece a base para as equações de Euler, as equações de Navier-Stokes e as equações de Navier-Cauchy da elastodinâmica.

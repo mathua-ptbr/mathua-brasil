@@ -1,29 +1,29 @@
 [
   {
-    "label": "Forward difference",
-    "section": "Forward difference",
+    "label": "Diferença avançada",
+    "section": "Diferença avançada",
     "subgoals": [
-      "Apply a forward difference",
-      "Identify the truncation term",
-      "Balance truncation and roundoff"
+      "Aplicar uma diferença avançada",
+      "Identificar o termo de truncamento",
+      "Equilibrar truncamento e arredondamento"
     ]
   },
   {
-    "label": "Central difference",
-    "section": "Central difference",
+    "label": "Diferença central",
+    "section": "Diferença central",
     "subgoals": [
-      "Apply a central difference",
-      "Explain the cancellation",
-      "Compare with the forward difference"
+      "Aplicar uma diferença central",
+      "Explicar o cancelamento",
+      "Comparar com a diferença avançada"
     ]
   },
   {
-    "label": "Second differences",
-    "section": "Second differences",
+    "label": "Segundas diferenças",
+    "section": "Segundas diferenças",
     "subgoals": [
-      "Compute a second difference",
-      "Approximate a second derivative",
-      "Scale by h squared"
+      "Calcular uma segunda diferença",
+      "Aproximar uma segunda derivada",
+      "Escalar por h ao quadrado"
     ]
   }
 ]

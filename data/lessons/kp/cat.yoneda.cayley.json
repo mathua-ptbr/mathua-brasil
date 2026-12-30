@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cayley embedding by Yoneda",
-    "section": "Cayley embedding by Yoneda",
+    "label": "Imersão de Cayley via Yoneda",
+    "section": "Imersão de Cayley por Yoneda",
     "subgoals": [
-      "State the definition and hypotheses in cayley embedding by yoneda",
-      "Compute the finite count or construction in cayley embedding by yoneda",
-      "Test a boundary case or counterexample for cayley embedding by yoneda"
+      "Enunciar a definição e as hipóteses em imersão de Cayley via Yoneda",
+      "Calcular a contagem finita ou a construção em imersão de Cayley via Yoneda",
+      "Testar um caso limite ou contraexemplo para imersão de Cayley via Yoneda"
     ]
   },
   {
-    "label": "Image and nonidentity elements",
-    "section": "Image and nonidentity elements",
+    "label": "Imagem e elementos não identidade",
+    "section": "Imagem e elementos não identidade",
     "subgoals": [
-      "State the definition and hypotheses in image and nonidentity elements",
-      "Compute the finite count or construction in image and nonidentity elements",
-      "Test a boundary case or counterexample for image and nonidentity elements"
+      "Enunciar a definição e as hipóteses em imagem e elementos não identidade",
+      "Calcular a contagem finita ou a construção em imagem e elementos não identidade",
+      "Testar um caso limite ou contraexemplo para imagem e elementos não identidade"
     ]
   },
   {
-    "label": "Cosets of the Cayley image",
-    "section": "Cosets of the Cayley image",
+    "label": "Classes laterais da imagem de Cayley",
+    "section": "Classes laterais da imagem de Cayley",
     "subgoals": [
-      "State the definition and hypotheses in cosets of the cayley image",
-      "Compute the finite count or construction in cosets of the cayley image",
-      "Test a boundary case or counterexample for cosets of the cayley image"
+      "Enunciar a definição e as hipóteses em classes laterais da imagem de Cayley",
+      "Calcular a contagem finita ou a construção em classes laterais da imagem de Cayley",
+      "Testar um caso limite ou contraexemplo para classes laterais da imagem de Cayley"
     ]
   }
 ]

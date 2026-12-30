@@ -1,19 +1,19 @@
-# Robust minimax design
+# Projeto minimax robusto
 
-Robust design replaces a point estimate of the data with a set of plausible values. The design is chosen to minimise the worst loss over that set, which turns a single optimisation into a minimax problem over the uncertainty.
+O projeto robusto substitui uma estimativa pontual dos dados por um conjunto de valores plausíveis. O projeto é escolhido para minimizar a pior perda sobre esse conjunto, o que transforma uma única otimização em um problema minimax sobre a incerteza.
 
-## The uncertainty set
+## O conjunto de incerteza
 
-The set encodes what the modeller is willing to assume: a box, a ball or a polytope. A larger set buys a stronger guarantee and a worse average performance, and that trade is the main design decision.
+O conjunto codifica o que o modelador está disposto a assumir: uma caixa, uma bola ou um politopo. Um conjunto maior compra uma garantia mais forte e um desempenho médio pior, e essa troca é a principal decisão de projeto.
 
-## Tractability
+## Tratabilidade
 
-A linear loss over a box or a ball keeps the worst case computable in closed form, and the resulting problem stays linear or conic. An arbitrary nonlinear loss over a general set usually makes the inner maximum intractable.
+Uma perda linear sobre uma caixa ou uma bola mantém o pior caso computável em forma fechada, e o problema resultante permanece linear ou cônico. Uma perda não linear arbitrária sobre um conjunto geral costuma tornar o máximo interno intratável.
 
-## Conservatism
+## Conservadorismo
 
-The worst case is often attained at a corner the data will never produce. Tempering the set, or penalising the deviation from the nominal solution, is how practitioners avoid a design that is safe and useless.
+O pior caso muitas vezes é atingido em um vértice que os dados nunca produzirão. Suavizar o conjunto, ou penalizar o desvio da solução nominal, é como os praticantes evitam um projeto que é seguro e inútil.
 
-To check your understanding, choose box, ball or polytope, keep the inner maximum closed form and locate the worst-case corner.
+Para verificar sua compreensão, escolha caixa, bola ou politopo, mantenha o máximo interno em forma fechada e localize o vértice do pior caso.
 
-A robust minimax design is only as meaningful as its uncertainty set, so the set deserves more scrutiny than the solver.
+Um projeto minimax robusto é tão significativo quanto seu conjunto de incerteza, então o conjunto merece mais escrutínio do que o solucionador.

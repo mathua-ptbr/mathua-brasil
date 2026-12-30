@@ -1,29 +1,29 @@
 [
   {
-    "label": "Characters and the Gelfand transform",
-    "section": "Characters and the Gelfand transform",
+    "label": "Caracteres e a transformada de Gelfand",
+    "section": "Caracteres e a transformada de Gelfand",
     "subgoals": [
-      "Define a character and prove it is unital with norm one",
-      "Construct the Gelfand transform into continuous functions on the character space",
-      "Evaluate the Gelfand transform on C^n at coordinate characters"
+      "Definir um caráter e provar que ele é unitário com norma um",
+      "Construir a transformada de Gelfand em funções contínuas sobre o espaço de caracteres",
+      "Calcular a transformada de Gelfand em C^n nos caracteres de coordenadas"
     ]
   },
   {
-    "label": "Gelfand transform norm and spectral radius",
-    "section": "Gelfand transform norm and spectral radius",
+    "label": "Norma da transformada de Gelfand e raio espectral",
+    "section": "Norma da transformada de Gelfand e raio espectral",
     "subgoals": [
-      "Prove that character values lie in the spectrum",
-      "Use maximal ideals and Gelfand-Mazur to prove the norm formula",
-      "Compute the Gelfand transform norm from coordinate values"
+      "Provar que os valores dos caracteres pertencem ao espectro",
+      "Usar ideais maximais e Gelfand-Mazur para provar a fórmula da norma",
+      "Calcular a norma da transformada de Gelfand a partir dos valores das coordenadas"
     ]
   },
   {
-    "label": "Radical and finite-dimensional examples",
-    "section": "Radical and finite-dimensional examples",
+    "label": "Radical e exemplos de dimensão finita",
+    "section": "Radical e exemplos de dimensão finita",
     "subgoals": [
-      "Compute the radical of C[x]/(x^n)",
-      "Find all characters of a truncated polynomial algebra",
-      "Test why a noncommutative matrix algebra has no characters"
+      "Calcular o radical de C[x]/(x^n)",
+      "Encontrar todos os caracteres de uma álgebra de polinômios truncada",
+      "Testar por que uma álgebra de matrizes não comutativa não tem caracteres"
     ]
   }
 ]

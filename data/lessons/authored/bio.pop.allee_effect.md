@@ -1,37 +1,37 @@
-# Allee effect and extinction thresholds
+# Efeito Allee e limiares de extinção
 
-At very low density, individuals may struggle to find mates or cooperators, so per-capita growth declines instead of reaching its maximum. A strong Allee effect creates an unstable threshold below which the population falls to extinction; a weak Allee effect slows growth at low density without producing a positive extinction threshold. These ideas explain why small introduced populations may fail and why recovery from overharvesting can be slow.
+Em densidades muito baixas, os indivíduos podem ter dificuldade para encontrar parceiros ou cooperadores, de modo que o crescimento per capita diminui em vez de atingir seu máximo. Um efeito Allee forte cria um limiar instável abaixo do qual a população decai até a extinção; um efeito Allee fraco retarda o crescimento em baixa densidade sem produzir um limiar positivo de extinção. Essas ideias explicam por que pequenas populações introduzidas podem fracassar e por que a recuperação após a sobre-exploração pode ser lenta.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Consider a single-species continuous model $dN/dt = g(N)$ with $N \ge 0$. A strong Allee effect means $g(N)<0$ for $0<N<A$, $g(A)=0$ at a threshold $A>0$, $g(N)>0$ for $A<N<K$ and $g(K)=0$ at carrying capacity $K>A$. A weak Allee effect has $g(N)>0$ for all small $N>0$ but $g(N)/N$ increasing initially. No migration, age structure or stochastic extinction is included.
+Considere um modelo contínuo de uma única espécie $dN/dt = g(N)$ com $N \ge 0$. Um efeito Allee forte significa $g(N)<0$ para $0<N<A$, $g(A)=0$ em um limiar $A>0$, $g(N)>0$ para $A<N<K$ e $g(K)=0$ na capacidade de suporte $K>A$. Um efeito Allee fraco tem $g(N)>0$ para todo $N>0$ pequeno, mas $g(N)/N$ aumentando inicialmente. Não se incluem migração, estrutura etária nem extinção estocástica.
 
-## Strong Allee growth model
+## Modelo de crescimento com efeito Allee forte
 
-A standard strong Allee model is $\frac{dN}{dt}=rN\left(\frac{N}{A}-1\right)\left(1-\frac{N}{K}\right)$ with $0<A<K$ and $r>0$. Its equilibria are $N=0$, $N=A$ and $N=K$. For $0<N<A$ the factor $N/A-1$ is negative while $1-N/K$ is positive, so growth is negative. For $A<N<K$ both factors are positive and growth is positive. Above $K$ overcompensation makes growth negative. The threshold $A$ is an unstable equilibrium that separates the basin of extinction from the basin of persistence.
+Um modelo padrão de efeito Allee forte é $\frac{dN}{dt}=rN\left(\frac{N}{A}-1\right)\left(1-\frac{N}{K}\right)$ com $0<A<K$ e $r>0$. Seus equilíbrios são $N=0$, $N=A$ e $N=K$. Para $0<N<A$ o fator $N/A-1$ é negativo enquanto $1-N/K$ é positivo, então o crescimento é negativo. Para $A<N<K$ ambos os fatores são positivos e o crescimento é positivo. Acima de $K$ a sobrecompensação torna o crescimento negativo. O limiar $A$ é um equilíbrio instável que separa a bacia de extinção da bacia de persistência.
 
-## Extinction threshold and basins of attraction
+## Limiar de extinção e bacias de atração
 
-Linearizing $g(N)=rN(N/A-1)(1-N/K)$ at an equilibrium shows stability. At $N=0$ the small-$N$ expansion is $g(N)\approx -rN$, so 0 is locally stable. At $N=A$ the derivative is $g'(A)=rA(A/A-1)(-1/K)+rA(1/A)(1-A/K)=r(1-A/K)>0$, so $A$ is unstable. At $N=K$ the derivative is $g'(K)=rK(K/A-1)(-1/K)=-r(K/A-1)<0$, so $K$ is locally stable. Thus initial populations below $A$ decay to 0 even if $K$ is large, while initial populations above $A$ grow toward $K$. A small perturbation that pushes $N$ across $A$ changes the long-term fate.
+Linearizar $g(N)=rN(N/A-1)(1-N/K)$ em um equilíbrio revela a estabilidade. Em $N=0$ a expansão para $N$ pequeno é $g(N)\approx -rN$, então 0 é localmente estável. Em $N=A$ a derivada é $g'(A)=rA(A/A-1)(-1/K)+rA(1/A)(1-A/K)=r(1-A/K)>0$, então $A$ é instável. Em $N=K$ a derivada é $g'(K)=rK(K/A-1)(-1/K)=-r(K/A-1)<0$, então $K$ é localmente estável. Assim, populações iniciais abaixo de $A$ decaem para 0 mesmo que $K$ seja grande, enquanto populações iniciais acima de $A$ crescem em direção a $K$. Uma pequena perturbação que empurra $N$ através de $A$ muda o destino de longo prazo.
 
-## Derivation
+## Dedução
 
-### Maximum growth density and weak Allee effect
+### Densidade de crescimento máximo e efeito Allee fraco
 
-For the strong Allee model, total growth is not largest at $K/2$ when $A>0$. Differentiating $h(N)=N(N/A-1)(1-N/K)$ gives $h'(N)=0$ equivalent to $3N^2-2(A+K)N+AK=0$. The larger root is $N_*=\frac{A+K+\sqrt{A^2-AK+K^2}}{3}$, which lies between $A$ and $K$ and is the density of maximum absolute growth. As $A\to 0$ this root approaches $2K/3$ for the cubic form with factor $(N/A-1)$ replaced by the limiting linear factor, while for the standard logistic limit without the extra $N$ factor the peak is $K/2$. A weak Allee model such as $dN/dt=rN(1-N/K)\frac{N+B}{B}$ with $B>0$ has positive growth for all $N>0$ but a per-capita rate that increases with $N$ at low density, slowing recovery without an extinction threshold.
+Para o modelo de efeito Allee forte, o crescimento total não é máximo em $K/2$ quando $A>0$. Derivando $h(N)=N(N/A-1)(1-N/K)$ obtém-se $h'(N)=0$ equivalente a $3N^2-2(A+K)N+AK=0$. A raiz maior é $N_*=\frac{A+K+\sqrt{A^2-AK+K^2}}{3}$, que está entre $A$ e $K$ e é a densidade de crescimento absoluto máximo. Quando $A\to 0$ essa raiz se aproxima de $2K/3$ para a forma cúbica com o fator $(N/A-1)$ substituído pelo fator linear limite, enquanto para o limite logístico padrão sem o fator $N$ extra o pico é $K/2$. Um modelo de efeito Allee fraco como $dN/dt=rN(1-N/K)\frac{N+B}{B}$ com $B>0$ tem crescimento positivo para todo $N>0$, mas uma taxa per capita que aumenta com $N$ em baixa densidade, retardando a recuperação sem um limiar de extinção.
 
-## Worked example
+## Exemplo resolvido
 
-Take $r=0.2$ per day, $A=50$ and $K=500$. At $N=25$ the model gives $dN/dt=0.2\cdot 25\cdot(25/50-1)\cdot(1-25/500)=0.2\cdot 25\cdot(-0.5)\cdot(0.95)=-2.375$ individuals per day, so the population declines. At $N=200$ the rate is $0.2\cdot 200\cdot(4-1)\cdot(1-0.4)=0.2\cdot 200\cdot 3\cdot 0.6=72$ individuals per day, so it grows toward $K$. For the maximum growth density, $A=50$ and $K=500$ give discriminant $A^2-AK+K^2=2500-25000+250000=227500$, so $N_*=(550+\sqrt{227500})/3\approx(550+476.96)/3\approx 342.32$, which is above $A$ and below $K$.
+Tome $r=0.2$ por dia, $A=50$ e $K=500$. Em $N=25$ o modelo dá $dN/dt=0.2\cdot 25\cdot(25/50-1)\cdot(1-25/500)=0.2\cdot 25\cdot(-0.5)\cdot(0.95)=-2.375$ indivíduos por dia, então a população decai. Em $N=200$ a taxa é $0.2\cdot 200\cdot(4-1)\cdot(1-0.4)=0.2\cdot 200\cdot 3\cdot 0.6=72$ indivíduos por dia, então ela cresce em direção a $K$. Para a densidade de crescimento máximo, $A=50$ e $K=500$ dão discriminante $A^2-AK+K^2=2500-25000+250000=227500$, então $N_*=(550+\sqrt{227500})/3\approx(550+476.96)/3\approx 342.32$, que está acima de $A$ e abaixo de $K$.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-A common invalid move is to apply the logistic formula to a strong Allee model and claim the population always reaches $K$. At $N=10$ in the example above the population declines despite $K=500$. Another misuse is to treat the Allee threshold as a stable refuge; it is unstable, so remaining exactly at $A$ is mathematically possible only with exact initial condition and no noise. Finally, a weak Allee effect has no positive unstable equilibrium, so citing an extinction threshold for a model whose per-capita growth remains positive near zero is incorrect.
+Um erro comum e inválido é aplicar a fórmula logística a um modelo de efeito Allee forte e afirmar que a população sempre atinge $K$. Em $N=10$ no exemplo acima a população decai apesar de $K=500$. Outro uso indevido é tratar o limiar de Allee como um refúgio estável; ele é instável, então permanecer exatamente em $A$ é matematicamente possível apenas com condição inicial exata e sem ruído. Por fim, um efeito Allee fraco não tem equilíbrio instável positivo, então citar um limiar de extinção para um modelo cuja taxa de crescimento per capita permanece positiva perto de zero é incorreto.
 
-### Common mistake
+### Erro comum
 
-Students often confuse the Allee threshold $A$ with the carrying capacity $K$ or reverse their stability: $K$ attracts nearby populations while $A$ repels them. When computing $dN/dt$ they also forget the extra factor $N$ in $rN(N/A-1)(1-N/K)$ and evaluate only the per-capita rate. Finally, they assume that the maximum growth density is always $K/2$; with a strong Allee effect the cubic shifts the peak upward toward $K$.
+Os estudantes frequentemente confundem o limiar de Allee $A$ com a capacidade de suporte $K$ ou invertem suas estabilidades: $K$ atrai populações próximas enquanto $A$ as repele. Ao calcular $dN/dt$ eles também esquecem o fator $N$ extra em $rN(N/A-1)(1-N/K)$ e avaliam apenas a taxa per capita. Por fim, supõem que a densidade de crescimento máximo é sempre $K/2$; com um efeito Allee forte o cúbico desloca o pico para cima, em direção a $K$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on logistic growth and carrying capacity. It prepares for harvesting collapse, spruce budworm outbreaks and obligate mutualism dynamics.
+Esta aula se apoia em crescimento logístico e capacidade de suporte. Ela prepara para o colapso por colheita, surtos de lagarta-do-broto-da-espruce e dinâmica de mutualismo obrigatório.

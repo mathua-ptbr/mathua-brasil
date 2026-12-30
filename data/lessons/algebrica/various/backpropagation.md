@@ -1,36 +1,38 @@
-> Content sourced from [Algebrica](https://algebrica.org/backpropagation/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/backpropagation/), CC BY-NC 4.0
 
-# Backpropagation
+# Retropropagação
 
-Training a neural network means choosing weights that minimize a loss, and the
-gradient of the loss with respect to every weight is needed for each update.
-**Backpropagation** computes all of these gradients in one backward sweep by
-reusing intermediate results, it is the chain rule, memoized across the
-network's computation graph.
+Treinar uma rede neural significa escolher pesos que minimizem uma perda, e o
+gradiente da perda em relação a cada peso é necessário para cada atualização.
+A **retropropagação** calcula todos esses gradientes em uma única varredura
+para trás, reutilizando resultados intermediários: é a regra da cadeia,
+memoizada ao longo do grafo de computação da rede.
 
-## Forward Pass and Loss
+## Passagem Direta e Perda
 
-Fix the weights and run the network forward: each layer applies its weights,
-adds biases, and passes the result through an activation, producing a
-prediction \(\hat{y}\). A **loss** \(\ell(\hat{y}, y)\) scores the prediction
-against the target, mean squared error for regression, cross-entropy for
-classification. The forward pass caches every intermediate value, because the
-backward pass will need them.
+Fixe os pesos e execute a rede para frente: cada camada aplica seus pesos,
+adiciona os vieses e passa o resultado por uma ativação, produzindo uma
+previsão \(\hat{y}\). Uma **perda** \(\ell(\hat{y}, y)\) avalia a previsão
+em relação ao alvo, erro quadrático médio para regressão, entropia cruzada para
+classificação. A passagem direta armazena em cache cada valor intermediário,
+porque a passagem para trás vai precisar deles.
 
-## Backward Sweep
+## Varredura para Trás
 
-Starting from \(d\ell\), walk the graph in reverse. At each node, multiply the
-incoming gradient by the node's local Jacobian and pass the result to its
-predecessors. A weight matrix \(W\) with input \(h\) and output \(o = Wh\)
-receives gradient \(dW = (do) h^T\) and passes \(W^T (do)\) backward. One sweep
-yields every \(dW\) at cost proportional to a single forward evaluation, 
-versus one full evaluation per weight for naive finite differences.
+Partindo de \(d\ell\), percorra o grafo no sentido inverso. Em cada nó,
+multiplique o gradiente que chega pelo jacobiano local do nó e passe o
+resultado aos seus predecessores. Uma matriz de pesos \(W\) com entrada \(h\)
+e saída \(o = Wh\) recebe o gradiente \(dW = (do) h^T\) e passa
+\(W^T (do)\) para trás. Uma única varredura produz cada \(dW\) a um custo
+proporcional a uma única avaliação direta, em vez de uma avaliação completa
+por peso nas diferenças finitas ingênuas.
 
-## Gradient Descent Update
+## Atualização por Descida do Gradiente
 
-With gradients in hand, each weight steps downhill:
-\(W \leftarrow W - \eta \, dW\) for learning rate \(\eta\). Repeating
-forward-backward-update over minibatches is **stochastic gradient descent**.
-Too large an \(\eta\) diverges; too small crawls. Momentum and adaptive
-variants (Adam) smooth the trajectory, but every one of them consumes the
-gradients backpropagation supplies.
+Com os gradientes em mãos, cada peso dá um passo ladeira abaixo:
+\(W \leftarrow W - \eta \, dW\) para a taxa de aprendizado \(\eta\). Repetir
+passagem direta, passagem para trás e atualização sobre minilotes é a **descida
+do gradiente estocástica**. Um \(\eta\) grande demais diverge; pequeno demais
+avança lentamente. Momento e variantes adaptativas (Adam) suavizam a
+trajetória, mas todas elas consomem os gradientes que a retropropagação
+fornece.

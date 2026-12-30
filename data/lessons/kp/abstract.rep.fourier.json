@@ -1,29 +1,29 @@
 [
   {
-    "label": "Expansion",
-    "section": "Expansion",
+    "label": "Expansão",
+    "section": "Expansão",
     "subgoals": [
-      "Choose coefficients",
-      "Combine matrix entries",
-      "Recover the function"
+      "Escolher os coeficientes",
+      "Combinar as entradas da matriz",
+      "Recuperar a função"
     ]
   },
   {
-    "label": "Abelian case",
-    "section": "Abelian case",
+    "label": "Caso abeliano",
+    "section": "Caso abeliano",
     "subgoals": [
-      "Count characters",
-      "Build the transform",
-      "Check invertibility"
+      "Contar os caracteres",
+      "Construir a transformada",
+      "Verificar a invertibilidade"
     ]
   },
   {
-    "label": "Inversion",
-    "section": "Inversion",
+    "label": "Inversão",
+    "section": "Inversão",
     "subgoals": [
-      "Average the coefficients",
-      "Apply the dual",
-      "Recover the values"
+      "Calcular a média dos coeficientes",
+      "Aplicar o dual",
+      "Recuperar os valores"
     ]
   }
 ]

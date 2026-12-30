@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of the Merton balance-sheet model",
-    "section": "Structural credit risk and Merton's default model: definition and assumptions",
+    "label": "Definições do modelo de balanço patrimonial de Merton",
+    "section": "Risco de crédito estrutural e modelo de inadimplência de Merton: definição e hipóteses",
     "subgoals": [
-      "Define firm asset value, zero-coupon debt face value and maturity in the Merton model",
-      "Explain why equity is a call on assets and risky debt is a riskless bond minus a put",
-      "State the GBM, single-debt, maturity-default and no-bankruptcy-cost assumptions"
+      "Definir o valor dos ativos da empresa, o valor de face da dívida de cupom zero e o vencimento no modelo de Merton",
+      "Explicar por que o patrimônio líquido é uma opção de compra sobre os ativos e a dívida arriscada é um título livre de risco menos uma opção de venda",
+      "Enunciar as hipóteses de movimento browniano geométrico (MBG), dívida única, inadimplência no vencimento e ausência de custos de falência"
     ]
   },
   {
-    "label": "Option-pricing derivation and default probability",
-    "section": "Structural credit risk and Merton's default model: derivation and core formulas",
+    "label": "Dedução pela precificação de opções e probabilidade de inadimplência",
+    "section": "Risco de crédito estrutural e modelo de inadimplência de Merton: dedução e fórmulas centrais",
     "subgoals": [
-      "Match the equity terminal payoff to a European call and apply the Black-Scholes formula",
-      "Derive the risk-neutral default probability N(-d2) from the lognormal asset distribution",
-      "Write the distance-to-default formula using the physical expected asset return and compare it with the risk-neutral probability"
+      "Associar o pagamento terminal do patrimônio líquido a uma opção de compra europeia e aplicar a fórmula de Black-Scholes",
+      "Deduzir a probabilidade de inadimplência neutra ao risco N(-d2) a partir da distribuição lognormal dos ativos",
+      "Escrever a fórmula da distância até a inadimplência usando o retorno esperado físico dos ativos e compará-la com a probabilidade neutra ao risco"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Structural credit risk and Merton's default model: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Risco de crédito estrutural e modelo de inadimplência de Merton: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute Merton equity value and risk-neutral default probability from firm asset value and debt",
-      "Compute distance to default under a physical asset drift and compare default measures",
-      "Check the low-leverage and high-leverage boundary limits of equity and default probability"
+      "Calcular o valor do patrimônio líquido de Merton e a probabilidade de inadimplência neutra ao risco a partir do valor dos ativos da empresa e da dívida",
+      "Calcular a distância até a inadimplência sob um drift físico dos ativos e comparar as medidas de inadimplência",
+      "Verificar os limites de baixa e alta alavancagem do patrimônio líquido e da probabilidade de inadimplência"
     ]
   }
 ]

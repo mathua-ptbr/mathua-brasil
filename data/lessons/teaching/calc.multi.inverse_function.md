@@ -1,15 +1,15 @@
-# The Inverse Function Theorem
+# O Teorema da Função Inversa
 
-**Inverse function theorem:** a map with a nonzero Jacobian determinant at a point is invertible on a neighbourhood of it, and the inverse is differentiable with the inverse Jacobian.
+**Teorema da função inversa:** uma aplicação com determinante jacobiano não nulo em um ponto é invertível em uma vizinhança desse ponto, e a inversa é diferenciável com jacobiano igual à inversa do jacobiano.
 
-## The determinant condition
+## A condição do determinante
 
-A map from the plane to itself is locally invertible near a point exactly when its Jacobian determinant is not zero there. The determinant measures the local area magnification of the map: if it is nonzero the map neither collapses a direction nor folds distinct directions together near the point, so it can be undone. The partial derivatives written as a matrix are the linear approximation of the map, and the determinant being nonzero is the condition that this approximation is invertible.
+Uma aplicação do plano nele mesmo é localmente invertível perto de um ponto exatamente quando seu determinante jacobiano não é zero nesse ponto. O determinante mede a ampliação local de área da aplicação: se ele é não nulo, a aplicação não colapsa uma direção nem dobra direções distintas uma sobre a outra perto do ponto, de modo que pode ser desfeita. As derivadas parciais escritas como uma matriz são a aproximação linear da aplicação, e o determinante ser não nulo é a condição de que essa aproximação seja invertível.
 
-## The inverse and its derivative
+## A inversa e sua derivada
 
-The theorem says not only that a local inverse exists but also that it is differentiable, with Jacobian the matrix inverse of the original Jacobian at the corresponding point. This is the matrix version of the one-variable rule that the derivative of the inverse is the reciprocal of the derivative. The inverse matrix is computed by the usual adjugate formula divided by the determinant, so the inverse map's linear approximation is immediate once the original Jacobian is known.
+O teorema afirma não apenas que existe uma inversa local, mas também que ela é diferenciável, com jacobiano igual à matriz inversa do jacobiano original no ponto correspondente. Esta é a versão matricial da regra de uma variável segundo a qual a derivada da inversa é o inverso da derivada. A matriz inversa é calculada pela fórmula usual da adjunta dividida pelo determinante, de modo que a aproximação linear da aplicação inversa é imediata uma vez conhecido o jacobiano original.
 
-## The polar map and friends
+## A aplicação polar e companhia
 
-The map from polar to Cartesian coordinates has Jacobian determinant equal to the radius, so it is locally invertible away from the origin, where the determinant vanishes and the angle loses meaning. The same computation gives the area element of a polar integral, which is the absolute value of that determinant. The complex squaring map and change-of-variables formulas for multiple integrals are further instances, and each one is the determinant condition doing the work.
+A aplicação das coordenadas polares para as cartesianas tem determinante jacobiano igual ao raio, de modo que é localmente invertível longe da origem, onde o determinante se anula e o ângulo perde significado. O mesmo cálculo fornece o elemento de área de uma integral em coordenadas polares, que é o valor absoluto desse determinante. A aplicação de elevar ao quadrado no plano complexo e as fórmulas de mudança de variáveis para integrais múltiplas são outros exemplos, e em cada um deles é a condição do determinante que faz o trabalho.

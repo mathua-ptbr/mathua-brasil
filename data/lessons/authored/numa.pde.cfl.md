@@ -1,21 +1,21 @@
-# The CFL condition
+# A condição CFL
 
-The Courant-Friedrichs-Lewy condition says a numerical domain of dependence must contain the physical one. For advection it caps the time step at one cell crossing.
+A condição de Courant-Friedrichs-Lewy diz que um domínio de dependência numérico deve conter o físico. Para a advecção, ela limita o passo de tempo a uma travessia de célula.
 
-## The number
+## O número
 
-With speed \(c\), spacing \(\Delta x\) and step \(\Delta t\), the Courant number is \(C=c\Delta t/\Delta x\). Explicit advection requires \(C\le 1\).
+Com velocidade \(c\), espaçamento \(\Delta x\) e passo \(\Delta t\), o número de Courant é \(C=c\Delta t/\Delta x\). A advecção explícita exige \(C\le 1\).
 
-## What it means
+## O que significa
 
-A signal may travel at most one cell per step. A larger step lets information outrun the stencil, and the scheme becomes unstable.
+Um sinal pode percorrer no máximo uma célula por passo. Um passo maior deixa a informação ultrapassar o estêncil, e o esquema torna-se instável.
 
-## Refinement
+## Refinamento
 
-Halving the spacing halves the admissible time step, so the work per unit of simulated time doubles in one dimension. In two dimensions the constraint is stricter still.
+Reduzir o espaçamento à metade reduz à metade o passo de tempo admissível, de modo que o trabalho por unidade de tempo simulado dobra em uma dimensão. Em duas dimensões, a restrição é ainda mais severa.
 
-To check your understanding, compute the Courant number, compare domains of dependence and halve the spacing.
+Para verificar seu entendimento, calcule o número de Courant, compare os domínios de dependência e reduza o espaçamento à metade.
 
-The Courant number compares how far information travels with how far the stencil reaches.
+O número de Courant compara até onde a informação viaja com até onde o estêncil alcança.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Inverse Ackermann analysis of disjoint-set union: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Análise do inverso de Ackermann para união e busca de conjuntos disjuntos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Inverse Ackermann analysis of disjoint-set union",
-      "Identify the variables, constraints and hypotheses in Inverse Ackermann analysis of disjoint-set union",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para a análise do inverso de Ackermann da união e busca de conjuntos disjuntos",
+      "Identificar as variáveis, restrições e hipóteses na análise do inverso de Ackermann da união e busca de conjuntos disjuntos",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Inverse Ackermann analysis of disjoint-set union: core result",
+    "label": "Resultado central",
+    "section": "Análise do inverso de Ackermann para união e busca de conjuntos disjuntos: resultado central",
     "subgoals": [
-      "Explain the central statement for Inverse Ackermann analysis of disjoint-set union in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para a análise do inverso de Ackermann da união e busca de conjuntos disjuntos em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Inverse Ackermann analysis of disjoint-set union: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Análise do inverso de Ackermann para união e busca de conjuntos disjuntos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Inverse Ackermann analysis of disjoint-set union",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para a análise do inverso de Ackermann da união e busca de conjuntos disjuntos",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

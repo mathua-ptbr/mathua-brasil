@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continuous exponential law and doubling time",
-    "section": "Continuous exponential law and doubling time",
+    "label": "Lei exponencial contínua e tempo de duplicação",
+    "section": "Lei exponencial contínua e tempo de duplicação",
     "subgoals": [
-      "Write N(t)=N0 exp(rt) from the rate equation and identify the sign of r",
-      "Solve exp(r t_d)=2 for the doubling time and show N0 cancels",
-      "Compute N(t) from N0, r and t with correct units"
+      "Escrever N(t)=N0 exp(rt) a partir da equação da taxa e identificar o sinal de r",
+      "Resolver exp(r t_d)=2 para o tempo de duplicação e mostrar que N0 se cancela",
+      "Calcular N(t) a partir de N0, r e t com as unidades corretas"
     ]
   },
   {
-    "label": "Discrete geometric growth",
-    "section": "Discrete geometric growth",
+    "label": "Crescimento geométrico discreto",
+    "section": "Crescimento geométrico discreto",
     "subgoals": [
-      "Iterate N_{t+1} = lambda N_t to obtain N_t = N0 lambda^t",
-      "Relate the finite factor lambda to the continuous rate through r=ln lambda",
-      "Distinguish geometric growth from constant absolute increments"
+      "Iterar N_{t+1} = lambda N_t para obter N_t = N0 lambda^t",
+      "Relacionar o fator finito lambda à taxa contínua por meio de r=ln lambda",
+      "Distinguir crescimento geométrico de incrementos absolutos constantes"
     ]
   },
   {
-    "label": "Net growth rate and half-life",
-    "section": "Net growth rate and half-life",
+    "label": "Taxa de crescimento líquida e meia-vida",
+    "section": "Taxa líquida de crescimento e meia-vida",
     "subgoals": [
-      "Compute half-life from a negative per-capita rate",
-      "Convert between percentage growth per unit time and the decimal rate r",
-      "Check that doubling time is halved when r is doubled"
+      "Calcular a meia-vida a partir de uma taxa per capita negativa",
+      "Converter entre porcentagem de crescimento por unidade de tempo e a taxa decimal r",
+      "Verificar que o tempo de duplicação é reduzido à metade quando r é dobrado"
     ]
   }
 ]

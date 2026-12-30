@@ -1,29 +1,29 @@
 [
   {
-    "label": "The maximum-margin idea",
-    "section": "The maximum-margin idea",
+    "label": "A ideia da margem máxima",
+    "section": "A ideia da margem máxima",
     "subgoals": [
-      "Explain the main idea of the maximum-margin idea",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da margem máxima",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Computing the margin",
-    "section": "Computing the margin",
+    "label": "Cálculo da margem",
+    "section": "Cálculo da margem",
     "subgoals": [
-      "Explain the main idea of computing the margin",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal do cálculo da margem",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Support vectors and slack",
-    "section": "Support vectors and slack",
+    "label": "Vetores de suporte e folga",
+    "section": "Vetores de suporte e folga",
     "subgoals": [
-      "Explain the main idea of support vectors and slack",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal dos vetores de suporte e da folga",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symmetric well parity and evanescent tails",
-    "section": "Symmetric well parity and evanescent tails",
+    "label": "Paridade do poço simétrico e caudas evanescentes",
+    "section": "Paridade do poço simétrico e caudas evanescentes",
     "subgoals": [
-      "Compute evanescent decay constant kappa = sqrt(-2mE)/hbar and 1/e penetration depth 1/kappa outside a finite well",
-      "Use parity symmetry V(-x) = V(x) to assign alternating even and odd wavefunctions to bound states",
-      "Verify that every finite-well energy lies strictly below the corresponding infinite-well level"
+      "Calcular a constante de decaimento evanescente kappa = sqrt(-2mE)/hbar e a profundidade de penetração 1/e, 1/kappa, fora de um poço finito",
+      "Usar a simetria de paridade V(-x) = V(x) para atribuir funções de onda pares e ímpares alternadas aos estados ligados",
+      "Verificar que toda energia de poço finito está estritamente abaixo do nível correspondente do poço infinito"
     ]
   },
   {
-    "label": "Transcendental quantization conditions",
-    "section": "Transcendental quantization conditions",
+    "label": "Condições de quantização transcendentais",
+    "section": "Condições de quantização transcendentes",
     "subgoals": [
-      "Evaluate dimensionless well parameter z_0 = a sqrt(2 m V_0) / hbar from half-width a and depth V_0",
-      "Compute bound-state energy E = -V_0 (1 - z^2 / z_0^2) and kappa*a = sqrt(z_0^2 - z^2) from a root z",
-      "Check even tan(z) = kappa*a / z and odd -cot(z) = kappa*a / z matching conditions numerically"
+      "Calcular o parâmetro adimensional do poço z_0 = a sqrt(2 m V_0) / hbar a partir da meia-largura a e da profundidade V_0",
+      "Calcular a energia do estado ligado E = -V_0 (1 - z^2 / z_0^2) e kappa*a = sqrt(z_0^2 - z^2) a partir de uma raiz z",
+      "Verificar numericamente as condições de correspondência par tan(z) = kappa*a / z e ímpar -cot(z) = kappa*a / z"
     ]
   },
   {
-    "label": "Bound-state counting and threshold depths",
-    "section": "Bound-state counting and threshold depths",
+    "label": "Contagem de estados ligados e profundidades limiar",
+    "section": "Contagem de estados ligados e profundidades limiar",
     "subgoals": [
-      "Determine total number of bound states N = ceil(2 z_0 / pi) from well strength parameter z_0",
-      "Compute the minimum well depth V_0 required to bind a target number of even and odd states",
-      "Separate the bound-state count into even-parity and odd-parity eigenstates"
+      "Determinar o número total de estados ligados N = ceil(2 z_0 / pi) a partir do parâmetro de intensidade do poço z_0",
+      "Calcular a profundidade mínima do poço V_0 necessária para ligar um número alvo de estados pares e ímpares",
+      "Separar a contagem de estados ligados em autoestados de paridade par e ímpar"
     ]
   }
 ]

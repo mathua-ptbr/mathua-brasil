@@ -1,21 +1,21 @@
-# Ends of groups
+# Fins de grupos
 
-The number of ends counts the unbounded components left after removing a large compact set. The line has two ends, the plane has one, and a tree has infinitely many.
+O número de fins conta as componentes ilimitadas que restam após remover um conjunto compacto grande. A reta tem dois fins, o plano tem um, e uma árvore tem infinitos.
 
-## The line
+## A reta
 
-The Cayley graph of \(\mathbb{Z}\) is a line. Removing a long interval leaves two unbounded rays, so the group has two ends.
+O grafo de Cayley de \(\mathbb{Z}\) é uma reta. Remover um intervalo longo deixa dois raios ilimitados, então o grupo tem dois fins.
 
-## Higher dimensions
+## Dimensões superiores
 
-For \(n \ge 2\), the Cayley graph of \(\mathbb{Z}^n\) has one end. Removing a large ball leaves the outside connected, because there is room to walk around it.
+Para \(n \ge 2\), o grafo de Cayley de \(\mathbb{Z}^n\) tem um fim. Remover uma bola grande deixa o exterior conexo, porque há espaço para contorná-la.
 
-## Free groups
+## Grupos livres
 
-A free group of rank at least two has infinitely many ends. Its Cayley graph is a tree whose complement of a ball has many unbounded branches.
+Um grupo livre de posto pelo menos dois tem infinitos fins. Seu grafo de Cayley é uma árvore cujo complemento de uma bola tem muitos ramos ilimitados.
 
-To check your understanding, count the rays, read the end count and recognise the tree.
+Para verificar sua compreensão, conte os raios, leia a contagem de fins e reconheça a árvore.
 
-The number of ends separates the line from every higher-dimensional lattice.
+O número de fins separa a reta de toda rede de dimensão superior.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

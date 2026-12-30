@@ -1,17 +1,17 @@
-# The Miller-Rabin Test
+# O Teste de Miller-Rabin
 
-**Miller-Rabin test:** Write $n-1 = 2^s d$ with $d$ odd. For a base $a$, compute $a^d \bmod n$; if it is 1 or $-1$, the base passes; otherwise square repeatedly up to $s-1$ times, and the base passes if a $-1$ appears. If no $-1$ appears, $a$ is a witness that $n$ is composite.
+**Teste de Miller-Rabin:** Escreva $n-1 = 2^s d$ com $d$ ímpar. Para uma base $a$, calcule $a^d \bmod n$; se o resultado for 1 ou $-1$, a base passa; caso contrário, eleve ao quadrado repetidamente até $s-1$ vezes, e a base passa se um $-1$ aparecer. Se nenhum $-1$ aparecer, $a$ é uma testemunha de que $n$ é composto.
 
-## Strong probable primes
+## Primos prováveis fortes
 
-A number that passes for a base is a strong probable prime to that base. Every prime passes for every base coprime to it; a composite that passes is a strong pseudoprime. The test strengthens Fermat's congruence by examining the square roots of 1 that appear on the way to $a^{n-1}$.
+Um número que passa para uma base é um primo provável forte para aquela base. Todo primo passa para toda base coprima a ele; um composto que passa é um pseudoprimo forte. O teste fortalece a congruência de Fermat ao examinar as raízes quadradas de 1 que aparecem no caminho até $a^{n-1}$.
 
-## Worked: a base that exposes 9
+## Resolvido: uma base que expõe o 9
 
-1. Take $n = 9$, so $n-1 = 8 = 2^3 \cdot 1$, with $s = 3$ and $d = 1$.
-2. For base $a = 2$, $2^1 = 2$, then $2^2 = 4$, then $2^4 = 7 \pmod 9$; no $-1$ appears.
-3. So 2 is a witness and 9 is composite.
+1. Tome $n = 9$, então $n-1 = 8 = 2^3 \cdot 1$, com $s = 3$ e $d = 1$.
+2. Para a base $a = 2$, $2^1 = 2$, depois $2^2 = 4$, depois $2^4 = 7 \pmod 9$; nenhum $-1$ aparece.
+3. Logo, 2 é uma testemunha e 9 é composto.
 
-## Error control and witnesses
+## Controle de erro e testemunhas
 
-A single passing base is not proof. For a composite $n$, at most one quarter of the bases are liars, so $k$ independent random bases leave a false-positive probability at most $4^{-k}$. Deterministic variants use a fixed small set of bases that is sufficient up to a stated bound. Carmichael numbers defeat Fermat's test but not Miller-Rabin.
+Uma única base que passa não é prova. Para um composto $n$, no máximo um quarto das bases são mentirosas, então $k$ bases aleatórias independentes deixam uma probabilidade de falso positivo de no máximo $4^{-k}$. Variantes determinísticas usam um conjunto fixo pequeno de bases que é suficiente até um limite estabelecido. Os números de Carmichael derrotam o teste de Fermat, mas não o de Miller-Rabin.

@@ -1,58 +1,58 @@
-# Electric dipole radiation and Larmor formula
+# Radiação de dipolo elétrico e fórmula de Larmor
 
-Stationary charges produce static Coulomb fields decaying as $1/r^2$, and uniformly moving charges carry fields along with them without shedding energy to infinity. Only **accelerating** charges—such as electrons oscillating up and down a radio antenna—detach self-sustaining $1/r$ electromagnetic waves whose Poynting flux falls off as $1/r^2$, carrying finite nonzero power permanently across arbitrarily large spheres! The simplest radiating system is an oscillating electric dipole, whose $\omega^4$ frequency scaling explains why shorter blue wavelengths scatter vastly more strongly than red light in Earth's atmosphere (Rayleigh scattering). For a single non-relativistic accelerating charge, the exact same mechanism gives the **Larmor power formula**.
+Cargas estacionárias produzem campos de Coulomb estáticos que decaem como $1/r^2$, e cargas em movimento uniforme carregam os campos consigo sem dissipar energia para o infinito. Apenas cargas **aceleradas** — como elétrons oscilando ao longo de uma antena de rádio — destacam ondas eletromagnéticas auto-sustentáveis de $1/r$ cujo fluxo de Poynting decai como $1/r^2$, transportando potência finita não nula permanentemente através de esferas arbitrariamente grandes! O sistema radiante mais simples é um dipolo elétrico oscilante, cuja escala de frequência $\omega^4$ explica por que comprimentos de onda azuis mais curtos espalham-se muito mais fortemente do que a luz vermelha na atmosfera terrestre (espalhamento de Rayleigh). Para uma única carga acelerada não relativística, o mesmo mecanismo exato fornece a **fórmula de potência de Larmor**.
 
-## Oscillating electric dipole radiated power and fourth-power frequency law
+## Potência radiada por dipolo elétrico oscilante e lei da quarta potência da frequência
 
-An ideal electric dipole oscillating harmonically along the $z$-axis with moment $p(t) = p_0\cos(\omega t)$ emits total time-averaged electromagnetic power across a distant sphere:
+Um dipolo elétrico ideal oscilando harmonicamente ao longo do eixo $z$ com momento $p(t) = p_0\cos(\omega t)$ emite potência eletromagnética média no tempo total através de uma esfera distante:
 $$\langle P \rangle = \frac{\mu_0 p_0^2 \omega^4}{12\pi c} = \frac{p_0^2 \omega^4}{12\pi \varepsilon_0 c^3}.$$
-Notice the dramatic fourth-power frequency scaling ($\langle P \rangle \propto \omega^4$): doubling oscillation frequency at fixed dipole amplitude multiplies radiated power by 16.
+Observe a dramática escala da quarta potência da frequência ($\langle P \rangle \propto \omega^4$): dobrar a frequência de oscilação com amplitude de dipolo fixa multiplica a potência radiada por 16.
 
-## Angular radiation pattern and radiation resistance of a short dipole
+## Padrão angular de radiação e resistência de radiação de um dipolo curto
 
-In the far radiation zone ($r \gg \lambda \gg d$), the electric and magnetic fields are transverse, in phase and decay as $1/r$ with a toroidal $\sin\theta$ angular profile:
+Na zona de radiação distante ($r \gg \lambda \gg d$), os campos elétrico e magnético são transversais, em fase e decaem como $1/r$ com um perfil angular toroidal $\sin\theta$:
 $$\langle S(r, \theta) \rangle = \frac{\mu_0 p_0^2 \omega^4}{32\pi^2 c}\,\frac{\sin^2\theta}{r^2}.$$
-Intensity peaks along the equatorial plane ($\theta = 90^\circ$) and vanishes along the dipole axis ($\theta = 0^\circ, 180^\circ$). For a short center-fed wire antenna of length $d \ll \lambda$ carrying uniform peak current $I_0 = \omega p_0/d$, setting $\langle P \rangle = \frac{1}{2} I_0^2 R_{\text{rad}}$ defines the **radiation resistance**
+A intensidade atinge o pico ao longo do plano equatorial ($\theta = 90^\circ$) e se anula ao longo do eixo do dipolo ($\theta = 0^\circ, 180^\circ$). Para uma antena de fio curta alimentada no centro de comprimento $d \ll \lambda$ transportando corrente de pico uniforme $I_0 = \omega p_0/d$, definir $\langle P \rangle = \frac{1}{2} I_0^2 R_{\text{rad}}$ define a **resistência de radiação**
 $$R_{\text{rad}} = \frac{\mu_0 c}{6\pi}\left(\frac{2\pi d}{\lambda}\right)^2 = \frac{2\pi Z_0}{3}\left(\frac{d}{\lambda}\right)^2 \approx 789.6\left(\frac{d}{\lambda}\right)^2\,\Omega \approx 80\pi^2\left(\frac{d}{\lambda}\right)^2\,\Omega.$$
 
-## Larmor power radiated by a non-relativistic accelerating charge
+## Potência de Larmor radiada por uma carga acelerada não relativística
 
-For a single point charge $q$ moving at non-relativistic speed ($v \ll c$) with instantaneous acceleration magnitude $a$, replacing $\ddot{p} = q a$ yields the instantaneous **Larmor radiation formula**:
+Para uma única carga puntual $q$ movendo-se a velocidade não relativística ($v \ll c$) com magnitude de aceleração instantânea $a$, substituir $\ddot{p} = q a$ fornece a **fórmula de radiação de Larmor** instantânea:
 $$P_{\text{Larmor}} = \frac{\mu_0 q^2 a^2}{6\pi c} = \frac{q^2 a^2}{6\pi \varepsilon_0 c^3}.$$
-Radiated power scales quadratically with both charge and acceleration, independent of the acceleration direction.
+A potência radiada escala quadraticamente tanto com a carga quanto com a aceleração, independentemente da direção da aceleração.
 
-## Definition
+## Definição
 
-Dipole moment amplitude $p_0 = q_0 d$ has SI unit $\text{C}\cdot\text{m}$, angular frequency $\omega = 2\pi f$ has unit $\text{rad/s}$, polar angle $\theta$ is measured from the dipole oscillation axis $\hat{\mathbf{z}}$, radiated power $P$ has unit watt ($\text{W}$), radiation resistance $R_{\text{rad}}$ has unit ohm ($\Omega$) and charge acceleration $a$ has unit $\text{m/s}^2$. Free-space impedance is $Z_0 = \mu_0 c \approx 376.73\,\Omega \approx 120\pi\,\Omega$.
+A amplitude do momento de dipolo $p_0 = q_0 d$ tem unidade SI $\text{C}\cdot\text{m}$, a frequência angular $\omega = 2\pi f$ tem unidade $\text{rad/s}$, o ângulo polar $\theta$ é medido a partir do eixo de oscilação do dipolo $\hat{\mathbf{z}}$, a potência radiada $P$ tem unidade watt ($\text{W}$), a resistência de radiação $R_{\text{rad}}$ tem unidade ohm ($\Omega$) e a aceleração da carga $a$ tem unidade $\text{m/s}^2$. A impedância do espaço livre é $Z_0 = \mu_0 c \approx 376.73\,\Omega \approx 120\pi\,\Omega$.
 
-## Derivation
+## Dedução
 
-For an oscillating dipole $\mathbf{p}(t) = p_0\cos(\omega t)\hat{\mathbf{z}}$ of length $d \ll \lambda$ observed at $r \gg \lambda$, the retarded vector potential is $\mathbf{A}(\mathbf{r}, t) = \frac{\mu_0}{4\pi r}\dot{\mathbf{p}}(t - r/c) = -\frac{\mu_0 p_0\omega}{4\pi r}\sin(\omega(t - r/c))\hat{\mathbf{z}}$. Taking $\mathbf{B} = \nabla\times\mathbf{A}$ and retaining only the $1/r$ radiation term (from differentiating $t_r = t - r/c$) yields
+Para um dipolo oscilante $\mathbf{p}(t) = p_0\cos(\omega t)\hat{\mathbf{z}}$ de comprimento $d \ll \lambda$ observado em $r \gg \lambda$, o potencial vetor retardado é $\mathbf{A}(\mathbf{r}, t) = \frac{\mu_0}{4\pi r}\dot{\mathbf{p}}(t - r/c) = -\frac{\mu_0 p_0\omega}{4\pi r}\sin(\omega(t - r/c))\hat{\mathbf{z}}$. Tomando $\mathbf{B} = \nabla\times\mathbf{A}$ e retendo apenas o termo de radiação $1/r$ (proveniente da diferenciação de $t_r = t - r/c$) obtém-se
 $$\mathbf{B}_{\text{rad}} = -\frac{\mu_0 p_0 \omega^2}{4\pi c}\frac{\sin\theta}{r}\cos\bigl(\omega(t - r/c)\bigr)\hat{\boldsymbol{\phi}}, \qquad \mathbf{E}_{\text{rad}} = c\,\mathbf{B}_{\text{rad}}\times\hat{\mathbf{r}} = c B_{\text{rad}}\hat{\boldsymbol{\theta}}.$$
-Computing the time-averaged Poynting vector $\langle\mathbf{S}\rangle = \frac{1}{2\mu_0} E_0 B_0\hat{\mathbf{r}} = \frac{\mu_0 p_0^2 \omega^4}{32\pi^2 c}\frac{\sin^2\theta}{r^2}\hat{\mathbf{r}}$ and integrating over a sphere of radius $r$ using $\int_0^\pi \sin^3\theta\,d\theta = \frac{4}{3}$ and $\int_0^{2\pi} d\phi = 2\pi$ gives
+Calculando o vetor de Poynting médio no tempo $\langle\mathbf{S}\rangle = \frac{1}{2\mu_0} E_0 B_0\hat{\mathbf{r}} = \frac{\mu_0 p_0^2 \omega^4}{32\pi^2 c}\frac{\sin^2\theta}{r^2}\hat{\mathbf{r}}$ e integrando sobre uma esfera de raio $r$ usando $\int_0^\pi \sin^3\theta\,d\theta = \frac{4}{3}$ e $\int_0^{2\pi} d\phi = 2\pi$ obtém-se
 $$\langle P \rangle = \frac{\mu_0 p_0^2 \omega^4}{32\pi^2 c}\left(\frac{8\pi}{3}\right) = \frac{\mu_0 p_0^2 \omega^4}{12\pi c}.$$
-Substituting time-averaged $\langle \ddot{p}^2 \rangle = \frac{1}{2} p_0^2 \omega^4 \implies \langle P \rangle = \frac{\mu_0}{6\pi c}\langle \ddot{p}^2 \rangle$ recovers Larmor's formula for $\ddot{p} = q a$.
+Substituindo $\langle \ddot{p}^2 \rangle = \frac{1}{2} p_0^2 \omega^4 \implies \langle P \rangle = \frac{\mu_0}{6\pi c}\langle \ddot{p}^2 \rangle$ recupera-se a fórmula de Larmor para $\ddot{p} = q a$.
 
-## Worked example
+## Exemplo resolvido
 
-A short Hertzian dipole antenna of length $d = 0.25\text{ m}$ transmits at wavelength $\lambda = 5.0\text{ m}$ ($f = 60\text{ MHz}$) with peak uniform current $I_0 = 2.0\text{ A}$. Compute its radiation resistance $R_{\text{rad}}$ (using $Z_0 = 120\pi\,\Omega$, so $R_{\text{rad}} = 80\pi^2(d/\lambda)^2$) and its time-averaged radiated power $\langle P \rangle$.
+Uma antena de dipolo hertziano curta de comprimento $d = 0,25\text{ m}$ transmite em comprimento de onda $\lambda = 5,0\text{ m}$ ($f = 60\text{ MHz}$) com corrente de pico uniforme $I_0 = 2,0\text{ A}$. Calcule sua resistência de radiação $R_{\text{rad}}$ (usando $Z_0 = 120\pi\,\Omega$, então $R_{\text{rad}} = 80\pi^2(d/\lambda)^2$) e sua potência radiada média no tempo $\langle P \rangle$.
 
-1. Ratio $d/\lambda = 0.25 / 5.0 = 0.050$, so $(d/\lambda)^2 = 0.0025$.
-2. Radiation resistance:
-$$R_{\text{rad}} = 80\pi^2 (0.0025) = 0.20\pi^2 \approx 1.974\,\Omega.$$
-3. Time-averaged radiated power:
-$$\langle P \rangle = \frac{1}{2} I_0^2 R_{\text{rad}} = \frac{1}{2}(2.0\text{ A})^2 (1.974\,\Omega) \approx 3.95\text{ W}.$$
-Unit check: $Z_0$ has unit $\Omega$ and $(d/\lambda)^2$ is dimensionless, so $R_{\text{rad}}$ is in $\Omega$ and $\frac{1}{2}I_0^2 R_{\text{rad}}$ is in $\text{W}$.
+1. Razão $d/\lambda = 0,25 / 5,0 = 0,050$, então $(d/\lambda)^2 = 0,0025$.
+2. Resistência de radiação:
+$$R_{\text{rad}} = 80\pi^2 (0,0025) = 0,20\pi^2 \approx 1,974\,\Omega.$$
+3. Potência radiada média no tempo:
+$$\langle P \rangle = \frac{1}{2} I_0^2 R_{\text{rad}} = \frac{1}{2}(2,0\text{ A})^2 (1,974\,\Omega) \approx 3,95\text{ W}.$$
+Verificação de unidades: $Z_0$ tem unidade $\Omega$ e $(d/\lambda)^2$ é adimensional, então $R_{\text{rad}}$ está em $\Omega$ e $\frac{1}{2}I_0^2 R_{\text{rad}}$ está em $\text{W}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Near-field static zone ($r \ll \lambda$):** In the near zone, $1/r^3$ electrostatic dipole fields and $1/r^2$ induction fields dominate over the $1/r$ radiation field, storing reactive oscillating energy locally rather than radiating it.
-- **Relativistic limit ($v \to c$):** When particle velocity approaches $c$, Larmor's formula generalizes to the **Lienard formula**, multiplying radiated power by $\gamma^4$ (for transverse synchrotron acceleration) or $\gamma^6$ (for longitudinal acceleration) and beaming radiation forward into a narrow cone of half-angle $\sim 1/\gamma$.
+- **Zona estática de campo próximo ($r \ll \lambda$):** Na zona próxima, os campos eletrostáticos de dipolo $1/r^3$ e os campos de indução $1/r^2$ dominam sobre o campo de radiação $1/r$, armazenando energia reativa oscilante localmente em vez de radiá-la.
+- **Limite relativístico ($v \to c$):** Quando a velocidade da partícula se aproxima de $c$, a fórmula de Larmor generaliza-se para a **fórmula de Lienard**, multiplicando a potência radiada por $\gamma^4$ (para aceleração transversa de sincrotron) ou $\gamma^6$ (para aceleração longitudinal) e direcionando a radiação para frente em um cone estreito de meio ângulo $\sim 1/\gamma$.
 
-### Common mistake
+### Erro comum
 
-Assuming an electric dipole radiates strongest along its oscillation axis ($\theta = 0^\circ$ is actually a complete *null* where $\sin^2\theta = 0$, because a charge oscillating directly along the line of sight exhibits zero transverse acceleration!). Another pitfall is forgetting that $R_{\text{rad}} \approx 80\pi^2(d/\lambda)^2$ applies to uniform current along a short Hertzian dipole ($d \ll \lambda$), whereas a triangular-current short dipole has one-quarter that resistance ($20\pi^2(d/\lambda)^2$).
+Supor que um dipolo elétrico irradia mais fortemente ao longo de seu eixo de oscilação ($\theta = 0^\circ$ é na verdade um *nulo* completo onde $\sin^2\theta = 0$, porque uma carga oscilando diretamente ao longo da linha de visada exibe aceleração transversa nula!). Outra armadilha é esquecer que $R_{\text{rad}} \approx 80\pi^2(d/\lambda)^2$ aplica-se a corrente uniforme ao longo de um dipolo hertziano curto ($d \ll \lambda$), enquanto um dipolo curto com corrente triangular tem um quarto dessa resistência ($20\pi^2(d/\lambda)^2$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Retarded potentials and causal propagation and Poynting vector and electromagnetic energy balance. It underlies antenna design, Rayleigh sky scattering and synchrotron radiation physics.
+Esta lição baseia-se em Potenciais retardados e propagação causal e Vetor de Poynting e balanço de energia eletromagnética. Ela fundamenta o projeto de antenas, o espalhamento de Rayleigh no céu e a física da radiação de sincrotron.

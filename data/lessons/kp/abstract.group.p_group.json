@@ -1,29 +1,29 @@
 [
   {
-    "label": "Groups whose order is a power of a prime",
-    "section": "Groups whose order is a power of a prime",
+    "label": "Grupos cuja ordem é uma potência de um primo",
+    "section": "Grupos cuja ordem é uma potência de um primo",
     "subgoals": [
-      "Read the single prime off the order",
-      "Use Cauchy to forbid other prime orders",
-      "Treat the trivial case"
+      "Ler o único primo a partir da ordem",
+      "Usar Cauchy para proibir ordens de outros primos",
+      "Tratar o caso trivial"
     ]
   },
   {
-    "label": "The center cannot be trivial",
-    "section": "The center cannot be trivial",
+    "label": "O centro não pode ser trivial",
+    "section": "O centro não pode ser trivial",
     "subgoals": [
-      "Apply the class equation",
-      "See each noncentral class size divisible by p",
-      "Conclude p divides |Z(G)|"
+      "Aplicar a equação de classe",
+      "Ver que cada classe não central tem tamanho divisível por p",
+      "Concluir que p divide |Z(G)|"
     ]
   },
   {
-    "label": "Worked: centers of Q_8 and D_4",
-    "section": "Worked: centers of Q_8 and D_4",
+    "label": "Resolvido: centros de Q_8 e D_4",
+    "section": "Resolvido: centros de Q_8 e D_4",
     "subgoals": [
-      "Find the center of Q_8 as the scalars",
-      "Find the center of D_4 as e and r^2",
-      "Compare both orders to the least value p"
+      "Encontrar o centro de Q_8 como os escalares",
+      "Encontrar o centro de D_4 como e e r^2",
+      "Comparar ambas as ordens com o menor valor p"
     ]
   }
 ]

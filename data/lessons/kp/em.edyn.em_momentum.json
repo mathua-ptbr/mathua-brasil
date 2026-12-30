@@ -1,29 +1,29 @@
 [
   {
-    "label": "Electromagnetic momentum density and radiation flux",
-    "section": "Electromagnetic momentum density and radiation flux",
+    "label": "Densidade de momento eletromagnético e fluxo de radiação",
+    "section": "Densidade de momento eletromagnético e fluxo de radiação",
     "subgoals": [
-      "Compute electromagnetic momentum density g = S/c^2 = epsilon_0 (E x B)",
-      "Verify SI units connecting W/m^2 and (m/s)^2 to N s/m^3",
-      "Explain why field momentum is required to preserve Newton's third law in electrodynamics"
+      "Calcular a densidade de momento eletromagnético g = S/c^2 = epsilon_0 (E x B)",
+      "Verificar as unidades do SI que conectam W/m^2 e (m/s)^2 a N s/m^3",
+      "Explicar por que o momento do campo é necessário para preservar a terceira lei de Newton na eletrodinâmica"
     ]
   },
   {
-    "label": "Radiation pressure on absorbing and reflecting surfaces",
-    "section": "Radiation pressure on absorbing and reflecting surfaces",
+    "label": "Pressão de radiação em superfícies absorvedoras e refletoras",
+    "section": "Pressão de radiação em superfícies absorvedoras e refletoras",
     "subgoals": [
-      "Calculate normal radiation pressure I/c for absorption and 2I/c for reflection",
-      "Compute total radiation force F = (1 + R)(P_beam / c) for partial reflectance R",
-      "Account for the cos^2(theta) scaling at oblique incidence on a mirror"
+      "Calcular a pressão de radiação normal I/c para absorção e 2I/c para reflexão",
+      "Calcular a força de radiação total F = (1 + R)(P_beam / c) para refletância parcial R",
+      "Considerar o fator cos^2(theta) na incidência oblíqua sobre um espelho"
     ]
   },
   {
-    "label": "Normal electromagnetic stress tensor pressure on a surface",
-    "section": "Normal electromagnetic stress tensor pressure on a surface",
+    "label": "Pressão normal do tensor de tensões eletromagnético sobre uma superfície",
+    "section": "Pressão normal do tensor de tensões eletromagnético sobre uma superfície",
     "subgoals": [
-      "Evaluate electrostatic outward surface tension (1/2) epsilon_0 E^2 from T_zz",
-      "Compute magnetic pressure B^2 / (2 mu_0) pushing perpendicular to magnetic field lines",
-      "Apply the Maxwell stress tensor integral to find net electromagnetic force on a volume"
+      "Calcular a tensão superficial eletrostática externa (1/2) epsilon_0 E^2 a partir de T_zz",
+      "Calcular a pressão magnética B^2 / (2 mu_0) que empurra perpendicularmente às linhas de campo magnético",
+      "Aplicar a integral do tensor de tensões de Maxwell para encontrar a força eletromagnética resultante sobre um volume"
     ]
   }
 ]

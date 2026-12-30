@@ -1,19 +1,19 @@
-# Primitive Pythagorean triples
+# Ternos pitagóricos primitivos
 
-## Euclid's formula
+## Fórmula de Euclides
 
-Whole-number solutions of the Pythagorean equation can be produced from two integers: the triple is the difference of their squares, twice their product, and the sum of their squares. Every primitive triple arises this way from exactly one pair.
+Soluções em números inteiros da equação de Pitágoras podem ser produzidas a partir de dois números inteiros: o terno é a diferença de seus quadrados, o dobro de seu produto e a soma de seus quadrados. Todo terno primitivo surge dessa forma a partir de exatamente um par.
 
-So generating triples is choosing a pair and evaluating three expressions, with no search over the numbers involved.
+Assim, gerar ternos é escolher um par e calcular três expressões, sem busca alguma pelos números envolvidos.
 
-## Why coprime and opposite parity
+## Por que coprimos e paridades opostas
 
-The conditions on the pair are what make the triple primitive rather than a multiple of a smaller one. If the two share a factor, all three entries share it; if they have the same parity, the entries are all even.
+As condições sobre o par são o que torna o terno primitivo, em vez de um múltiplo de um menor. Se os dois tiverem um fator em comum, as três entradas o terão; se tiverem a mesma paridade, as entradas serão todas pares.
 
-Both conditions are therefore about dividing out a common factor, and dropping either produces a triple that is a scaled copy of a smaller one.
+Ambas as condições, portanto, dizem respeito a dividir por um fator comum, e abandonar qualquer uma delas produz um terno que é uma cópia ampliada de um menor.
 
-## Checking a triple
+## Verificando um terno
 
-A triple is verified by squaring and adding, which is one line. A primitive triple can also be recognised by the fact that its hypotenuse is odd and exactly one leg is even, and that the three entries have no common factor.
+Um terno é verificado elevando ao quadrado e somando, o que é uma linha. Um terno primitivo também pode ser reconhecido pelo fato de sua hipotenusa ser ímpar e exatamente um cateto ser par, e de as três entradas não terem fator comum.
 
-Those checks are worth running because a formula with two conditions is easy to apply with one of them missed.
+Vale a pena fazer essas verificações porque uma fórmula com duas condições é fácil de aplicar esquecendo uma delas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The coefficients as projections",
-    "section": "The coefficients as projections",
+    "label": "Os coeficientes como projeções",
+    "section": "Os coeficientes como projeções",
     "subgoals": [
-      "Multiply by a basis function",
-      "Integrate over the period",
-      "Divide by the basis norm"
+      "Multiplicar por uma função da base",
+      "Integrar ao longo do período",
+      "Dividir pela norma da função da base"
     ]
   },
   {
-    "label": "Even and odd functions",
-    "section": "Even and odd functions",
+    "label": "Funções pares e ímpares",
+    "section": "Funções pares e ímpares",
     "subgoals": [
-      "Check the parity first",
-      "Drop the vanishing family",
-      "Keep only the surviving coefficients"
+      "Verificar primeiro a paridade",
+      "Descartar a família que se anula",
+      "Manter apenas os coeficientes que sobrevivem"
     ]
   },
   {
-    "label": "Convergence and the series",
-    "section": "Convergence and the series",
+    "label": "Convergência e a série",
+    "section": "Convergência e a série",
     "subgoals": [
-      "Expect convergence pointwise and in square mean",
-      "Average at a jump",
-      "Recover energy by Parseval"
+      "Esperar convergência pontual e em média quadrática",
+      "Fazer a média no salto",
+      "Recuperar a energia pela identidade de Parseval"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Canonical partition function Z and Helmholtz free energy",
-    "section": "Canonical partition function Z and Helmholtz free energy",
+    "label": "Função de partição canônica Z e energia livre de Helmholtz",
+    "section": "Função de partição canônica Z e energia livre de Helmholtz",
     "subgoals": [
-      "Evaluate Z = sum g_i exp(-beta E_i) for discrete quantum systems and oscillators",
-      "Compute Helmholtz free energy F = -k_B T ln Z from the partition function",
-      "Observe how shifting all energies by constant E_0 shifts F by E_0 without altering probabilities"
+      "Calcular Z = soma g_i exp(-beta E_i) para sistemas quânticos discretos e osciladores",
+      "Calcular a energia livre de Helmholtz F = -k_B T ln Z a partir da função de partição",
+      "Observar como deslocar todas as energias por uma constante E_0 desloca F por E_0 sem alterar as probabilidades"
     ]
   },
   {
-    "label": "Mean energy and entropy from ln Z derivatives",
-    "section": "Mean energy and entropy from ln Z derivatives",
+    "label": "Energia média e entropia a partir das derivadas de ln Z",
+    "section": "Energia média e entropia a partir das derivadas de ln Z",
     "subgoals": [
-      "Compute internal energy U = -d(ln Z)/d(beta) = k_B T^2 (d ln Z / dT)_V",
-      "Extract entropy S = -(dF/dT)_V = k_B ln Z + U/T and pressure P = k_B T (d ln Z / dV)_T",
-      "Evaluate closed-form U for a quantum harmonic oscillator Z = 1 / (2 sinh(beta hbar omega / 2))"
+      "Calcular a energia interna U = -d(ln Z)/d(beta) = k_B T^2 (d ln Z / dT)_V",
+      "Obter a entropia S = -(dF/dT)_V = k_B ln Z + U/T e a pressão P = k_B T (d ln Z / dV)_T",
+      "Calcular U em forma fechada para um oscilador harmônico quântico Z = 1 / (2 sinh(beta hbar omega / 2))"
     ]
   },
   {
-    "label": "Factorization of Z for independent subsystems",
-    "section": "Factorization of Z for independent subsystems",
+    "label": "Fatoração de Z para subsistemas independentes",
+    "section": "Fatoração de Z para subsistemas independentes",
     "subgoals": [
-      "Factor Z_tot = Z_1 Z_2 ... Z_N for N distinguishable non-interacting particles",
-      "Include the 1/N! Gibbs factor for N indistinguishable particles in dilute classical states",
-      "Deduce additivity of F, U and S directly from ln(Z_A Z_B) = ln Z_A + ln Z_B"
+      "Fatorar Z_tot = Z_1 Z_2 ... Z_N para N partículas distinguíveis que não interagem",
+      "Incluir o fator de Gibbs 1/N! para N partículas indistinguíveis em estados clássicos diluídos",
+      "Deduzir a aditividade de F, U e S diretamente de ln(Z_A Z_B) = ln Z_A + ln Z_B"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitioning the spectrum via Weyl sequences",
-    "section": "Partitioning the spectrum via Weyl sequences",
+    "label": "Particionando o espectro por meio de sequências de Weyl",
+    "section": "Particionando o espectro por meio de sequências de Weyl",
     "subgoals": [
-      "Distinguish discrete eigenvalues from essential spectrum using singular Weyl sequences",
-      "Compute degeneracies and energy levels of discrete bound states below the essential threshold",
-      "Identify why infinite-multiplicity eigenvalues such as Landau levels lie in sigma_ess"
+      "Distinguir autovalores discretos do espectro essencial usando sequências de Weyl singulares",
+      "Calcular degenerescências e níveis de energia de estados ligados discretos abaixo do limiar essencial",
+      "Identificar por que autovalores de multiplicidade infinita, como os níveis de Landau, estão em sigma_ess"
     ]
   },
   {
-    "label": "Weyl's theorem and relatively compact potentials",
-    "section": "Weyl's theorem and relatively compact potentials",
+    "label": "Teorema de Weyl e potenciais relativamente compactos",
+    "section": "O teorema de Weyl e potenciais relativamente compactos",
     "subgoals": [
-      "Determine the essential spectrum threshold inf sigma_ess(-Delta + V) for decaying and shifted potentials",
-      "Verify relative compactness of L^2 + L^infinity_0 potentials relative to the Laplacian",
-      "Predict accumulation of hydrogenic eigenvalues at the bottom of the essential spectrum"
+      "Determinar o limiar do espectro essencial inf sigma_ess(-Delta + V) para potenciais decrescentes e deslocados",
+      "Verificar a compacidade relativa de potenciais em L^2 + L^infinity_0 em relação ao laplaciano",
+      "Prever o acúmulo de autovalores hidrogenoides na base do espectro essencial"
     ]
   },
   {
-    "label": "Confining potentials and purely discrete spectrum",
-    "section": "Confining potentials and purely discrete spectrum",
+    "label": "Potenciais confinantes e espectro puramente discreto",
+    "section": "Potenciais confinantes e espectro puramente discreto",
     "subgoals": [
-      "Compute discrete energy eigenvalues and multiplicities for multidimensional harmonic oscillators",
-      "Determine when a confining potential yields compact resolvent and empty essential spectrum",
-      "Count the number of bound states below a given energy cutoff using Weyl asymptotics"
+      "Calcular autovalores de energia discretos e multiplicidades para osciladores harmônicos multidimensionais",
+      "Determinar quando um potencial confinante produz resolvente compacto e espectro essencial vazio",
+      "Contar o número de estados ligados abaixo de um dado corte de energia usando a assintótica de Weyl"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Quadratic residues
+# Resíduos quadráticos
 
-## Squaring pairs the residues
+## Elevar ao quadrado emparelha os resíduos
 
-Squaring the non-zero residues modulo a prime sends a residue and its negative to the same square. So the squares come in from pairs of residues, and the number of distinct squares is the number of those pairs.
+Elevar ao quadrado os resíduos não nulos módulo um primo envia um resíduo e o seu oposto ao mesmo quadrado. Assim, os quadrados vêm de pares de resíduos, e o número de quadrados distintos é o número desses pares.
 
-That pairing is the reason the set of quadratic residues is exactly half of the non-zero residues.
+Esse emparelhamento é a razão pela qual o conjunto dos resíduos quadráticos é exatamente a metade dos resíduos não nulos.
 
-## Why exactly half
+## Por que exatamente a metade
 
-The residues split into pairs, one pair for each distinct square, and no square is shared between two pairs because a difference of squares factors. So the count of squares is the count of residues divided by two, which for a prime is one less than the prime over two.
+Os resíduos se dividem em pares, um par para cada quadrado distinto, e nenhum quadrado é compartilhado entre dois pares porque uma diferença de quadrados se fatora. Assim, a contagem de quadrados é a contagem de resíduos dividida por dois, o que, para um primo, é um a menos que o primo sobre dois.
 
-For a composite modulus the argument fails in places, which is why the theory is stated for primes.
+Para um módulo composto o argumento falha em alguns pontos, e é por isso que a teoria é enunciada para primos.
 
-## The Legendre symbol
+## O símbolo de Legendre
 
-Whether a particular residue is a square is recorded by the Legendre symbol, which is one, minus one or zero. The symbol is the local question and the count is the global one, and the two are related by the fact that half the symbols are one.
+Se um determinado resíduo é um quadrado é registrado pelo símbolo de Legendre, que é um, menos um ou zero. O símbolo é a questão local e a contagem é a global, e as duas se relacionam pelo fato de que metade dos símbolos é um.
 
-That is why the symbol is multiplicative and why Gauss's lemma can compute it without enumerating the squares.
+É por isso que o símbolo é multiplicativo e por que o lema de Gauss pode calculá-lo sem enumerar os quadrados.

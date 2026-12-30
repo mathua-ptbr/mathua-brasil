@@ -1,19 +1,19 @@
-# Hall's marriage theorem
+# Teorema do casamento de Hall
 
-Hall's theorem characterises when a bipartite graph has a matching that covers one whole side.
+O teorema de Hall caracteriza quando um grafo bipartido tem um emparelhamento que cobre um lado inteiro.
 
-## The condition
+## A condição
 
-A bipartite graph with sides \(A\) and \(B\) has a matching covering \(A\) exactly when every subset \(S\subseteq A\) has at least \(|S|\) neighbours in \(B\). The condition is necessary because a matching sends distinct vertices to distinct neighbours.
+Um grafo bipartido com lados \(A\) e \(B\) tem um emparelhamento que cobre \(A\) exatamente quando todo subconjunto \(S\subseteq A\) tem pelo menos \(|S|\) vizinhos em \(B\). A condição é necessária porque um emparelhamento leva vértices distintos a vizinhos distintos.
 
-## Deficiency
+## Deficiência
 
-When the condition fails, the largest matching leaves \(|A|-\max_S(|S|-|N(S)|)\) vertices of \(A\) unmatched. The deficit is the worst shortfall of neighbourhoods.
+Quando a condição falha, o maior emparelhamento deixa \(|A|-\max_S(|S|-|N(S)|)\) vértices de \(A\) sem emparelhar. A deficiência é a pior insuficiência de vizinhanças.
 
-## Regular bipartite graphs
+## Grafos bipartidos regulares
 
-A \(k\)-regular bipartite graph with equal sides satisfies Hall's condition for every \(k\ge 1\), so it has a perfect matching. Repeating the argument after removing a perfect matching decomposes the edges into \(k\) perfect matchings.
+Um grafo bipartido \(k\)-regular com lados iguais satisfaz a condição de Hall para todo \(k\ge 1\), logo tem um emparelhamento perfeito. Repetindo o argumento após remover um emparelhamento perfeito, decompõe-se as arestas em \(k\) emparelhamentos perfeitos.
 
-To check your understanding, pick a subset of one side, find the worst subset and verify Hall on a regular graph.
+Para verificar sua compreensão, escolha um subconjunto de um dos lados, encontre o pior subconjunto e verifique Hall em um grafo regular.
 
-A matching covering one side exists exactly when no subset of that side is short of neighbours.
+Um emparelhamento que cobre um lado existe exatamente quando nenhum subconjunto desse lado tem falta de vizinhos.

@@ -1,15 +1,15 @@
-# Compactness
+# Compacidade
 
-**Compact:** a metric space in which every open cover has a finite subcover; compactness upgrades local information to global, and on the line it means closed and bounded.
+**Compacto:** um espaço métrico no qual toda cobertura aberta possui uma subcobertura finita; a compacidade eleva a informação local a global e, na reta, significa fechado e limitado.
 
-## The finite subcover property
+## A propriedade da subcobertura finita
 
-A collection of open sets covers a space when every point lies in at least one of them. The space is compact when every such cover, however large or irregular, contains finitely many members that already cover the whole space. The definition is abstract but exactly right: it is the property that lets a local statement at each point be combined into a global one, because the finitely many members of the subcover can be handled one at a time. The empty set is compact, and the closed bounded intervals of the line are the model examples.
+Uma coleção de conjuntos abertos cobre um espaço quando todo ponto pertence a pelo menos um deles. O espaço é compacto quando toda cobertura desse tipo, por maior ou mais irregular que seja, contém uma quantidade finita de membros que já cobrem todo o espaço. A definição é abstrata, mas exatamente adequada: é a propriedade que permite combinar uma afirmação local em cada ponto numa afirmação global, porque os finitos membros da subcobertura podem ser tratados um a um. O conjunto vazio é compacto, e os intervalos fechados e limitados da reta são os exemplos-modelo.
 
-## Compact and sequentially compact
+## Compacto e sequencialmente compacto
 
-In a metric space, compactness is equivalent to sequential compactness: every sequence has a subsequence converging to a point of the space. The proof that compactness gives a subsequence uses the finite subcover to show a sequence cannot keep a positive distance from every point, and the converse assembles a finite subcover from the failure of sequential compactness. This equivalence is what makes compactness usable, because a convergent subsequence is usually easier to produce than a finite subcover, by the Bolzano-Weierstrass theorem on the line.
+Em um espaço métrico, a compacidade é equivalente à compacidade sequencial: toda sequência possui uma subsequência que converge para um ponto do espaço. A prova de que a compacidade fornece uma subsequência usa a subcobertura finita para mostrar que uma sequência não pode manter uma distância positiva de todos os pontos, e a recíproca monta uma subcobertura finita a partir do fracasso da compacidade sequencial. Essa equivalência é o que torna a compacidade utilizável, porque uma subsequência convergente costuma ser mais fácil de produzir do que uma subcobertura finita, pelo teorema de Bolzano-Weierstrass na reta.
 
-## Continuity and closed bounded
+## Continuidade e fechado limitado
 
-A continuous real-valued function on a compact space is bounded and attains its maximum and minimum, because the continuous image of a compact space is compact and a compact subset of the line is closed and bounded. On the line the Heine-Borel theorem identifies the compact sets as exactly the closed bounded ones, so the extreme value theorem of the calculus is the statement that a closed bounded interval is compact. In a general metric space compact sets are always closed and bounded, but the converse can fail without the extra structure of Euclidean space.
+Uma função contínua a valores reais em um espaço compacto é limitada e atinge seu máximo e seu mínimo, porque a imagem contínua de um espaço compacto é compacta e um subconjunto compacto da reta é fechado e limitado. Na reta, o teorema de Heine-Borel identifica os conjuntos compactos como exatamente os fechados e limitados, de modo que o teorema do valor extremo do cálculo é a afirmação de que um intervalo fechado e limitado é compacto. Em um espaço métrico geral, os conjuntos compactos são sempre fechados e limitados, mas a recíproca pode falhar sem a estrutura adicional do espaço euclidiano.

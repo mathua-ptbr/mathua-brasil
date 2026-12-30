@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inner attack",
-    "section": "The inner attack",
+    "label": "Ataque interno",
+    "section": "O ataque interno",
     "subgoals": [
-      "Allow a small ball",
-      "Take projected ascent steps",
-      "Strength against time"
+      "Permitir uma pequena bola",
+      "Dar passos de subida projetada",
+      "Resistência ao longo do tempo"
     ]
   },
   {
-    "label": "Outer objective",
-    "section": "The outer objective",
+    "label": "Objetivo externo",
+    "section": "O objetivo externo",
     "subgoals": [
-      "Train at the perturbed input",
-      "Widen the margin",
-      "Rebuild the boundary"
+      "Treinar na entrada perturbada",
+      "Ampliar a margem",
+      "Reconstruir a fronteira"
     ]
   },
   {
-    "label": "The trade",
-    "section": "The trade",
+    "label": "O trade-off",
+    "section": "O trade-off",
     "subgoals": [
-      "Measure clean accuracy",
-      "Measure robust accuracy",
-      "Choose the budget"
+      "Medir a acurácia limpa",
+      "Medir a acurácia robusta",
+      "Escolher o orçamento"
     ]
   }
 ]

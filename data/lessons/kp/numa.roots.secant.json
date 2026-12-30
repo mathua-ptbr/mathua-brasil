@@ -1,29 +1,29 @@
 [
   {
-    "label": "A derivative-free Newton",
-    "section": "A derivative-free Newton",
+    "label": "Um Newton sem derivada",
+    "section": "Um Newton sem derivada",
     "subgoals": [
-      "Take two recent points",
-      "Form the slope of their secant line",
-      "Use it in place of the derivative"
+      "Tomar dois pontos recentes",
+      "Formar o coeficiente angular da reta secante por eles",
+      "Usá-lo no lugar da derivada"
     ]
   },
   {
-    "label": "Worked: one secant step",
-    "section": "Worked: one secant step",
+    "label": "Resolvido: um passo do método da secante",
+    "section": "Resolvido: um passo da secante",
     "subgoals": [
-      "Evaluate the function at both guesses",
-      "Form the secant slope",
-      "Apply the update"
+      "Calcular o valor da função nos dois chutes",
+      "Formar o coeficiente angular da secante",
+      "Aplicar a atualização"
     ]
   },
   {
-    "label": "Order and robustness",
-    "section": "Order and robustness",
+    "label": "Ordem e robustez",
+    "section": "Ordem e robustez",
     "subgoals": [
-      "State the order of convergence",
-      "Note the absence of a bracket",
-      "Use it as a cheap fallback"
+      "Enunciar a ordem de convergência",
+      "Observar a ausência de um intervalo que contenha a raiz",
+      "Usá-lo como alternativa barata"
     ]
   }
 ]

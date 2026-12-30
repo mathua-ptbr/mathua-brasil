@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and no-arbitrage relation",
-    "section": "Implied forward rates and no-arbitrage: definition and assumptions",
+    "label": "Definições e relação de não arbitragem",
+    "section": "Taxas a termo implícitas e ausência de arbitragem: definição e hipóteses",
     "subgoals": [
-      "Define the forward rate for an interval [t1,t2] from two spot rates",
-      "State the no-arbitrage replication equality equating spot and rolled-over growth",
-      "Identify the domain t2 > t1 and the flat-curve special case"
+      "Definir a taxa a termo para um intervalo [t1,t2] a partir de duas taxas à vista",
+      "Enunciar a igualdade de replicação sem arbitragem que iguala o crescimento à vista e o crescimento com rolagem",
+      "Identificar o domínio t2 > t1 e o caso especial da curva plana"
     ]
   },
   {
-    "label": "Replication derivation and forward price",
-    "section": "Implied forward rates and no-arbitrage: derivation and core formulas",
+    "label": "Derivação por replicação e preço a termo",
+    "section": "Taxas a termo implícitas e ausência de arbitragem: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the forward-rate formula by equating terminal wealth of the two investment strategies",
-      "Solve for the forward price of a zero-coupon bond delivered at t1 and maturing at t2",
-      "Reduce the general forward formula to the one-year forward case when t2-t1 equals one"
+      "Deduzir a fórmula da taxa a termo igualando a riqueza final das duas estratégias de investimento",
+      "Resolver para o preço a termo de um título de cupom zero entregue em t1 e com vencimento em t2",
+      "Reduzir a fórmula geral a termo ao caso de um ano quando t2-t1 é igual a um"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Implied forward rates and no-arbitrage: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Taxas a termo implícitas e ausência de arbitragem: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute a one-year forward rate from two annual spot rates and interpret the slope",
-      "Compute the corresponding forward zero-coupon price and check a flat-curve boundary",
-      "Show that averaging the two spot rates leaves an arbitrage profit"
+      "Calcular uma taxa a termo de um ano a partir de duas taxas à vista anuais e interpretar a inclinação",
+      "Calcular o preço a termo correspondente de um título de cupom zero e verificar uma fronteira de curva plana",
+      "Mostrar que fazer a média das duas taxas à vista deixa um lucro de arbitragem"
     ]
   }
 ]

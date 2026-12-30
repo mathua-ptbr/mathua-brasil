@@ -1,29 +1,29 @@
 [
   {
-    "label": "The convex rate",
-    "section": "The convex rate",
+    "label": "A taxa convexa",
+    "section": "A taxa convexa",
     "subgoals": [
-      "Read the inverse accuracy",
-      "Include the condition number",
-      "Compare two targets"
+      "Ler a precisão inversa",
+      "Incluir o número de condição",
+      "Comparar dois alvos"
     ]
   },
   {
-    "label": "The batch trade",
-    "section": "The batch trade",
+    "label": "A troca por lote",
+    "section": "A troca por lote",
     "subgoals": [
-      "Multiply steps by batch",
-      "Hold the sample budget",
-      "Choose a batch"
+      "Multiplicar os passos pelo lote",
+      "Manter o orçamento de amostras",
+      "Escolher um lote"
     ]
   },
   {
-    "label": "The nonconvex rate",
-    "section": "The nonconvex rate",
+    "label": "A taxa não convexa",
+    "section": "A taxa não convexa",
     "subgoals": [
-      "Square the accuracy",
-      "Compare rates",
-      "Predict the cost"
+      "Elevar a precisão ao quadrado",
+      "Comparar as taxas",
+      "Prever o custo"
     ]
   }
 ]

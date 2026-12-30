@@ -1,15 +1,15 @@
-# Error Bounds for Quadrature
+# Limites de erro para quadratura
 
-**Quadrature error:** the difference between a rule's estimate and the true integral, governed by the width of the pieces and the size of the relevant derivative.
+**Erro de quadratura:** a diferença entre a estimativa de uma regra e a integral verdadeira, governada pela largura das partes e pelo tamanho da derivada relevante.
 
-## Where the error comes from
+## De onde vem o erro
 
-A quadrature rule is exact for polynomials up to some degree, and its error is the first term it cannot capture. For the trapezoid rule that is the second derivative times the cube of the width, and for Simpson's rule the fourth derivative times the fourth power of the width. The derivative tells you how curved the integrand is, and the width tells you how well the rule follows it.
+Uma regra de quadratura é exata para polinômios até certo grau, e seu erro é o primeiro termo que ela não consegue capturar. Para a regra do trapézio, esse termo é a segunda derivada vezes o cubo da largura; para a regra de Simpson, é a quarta derivada vezes a quarta potência da largura. A derivada indica o quanto o integrando é curvo, e a largura indica o quão bem a regra o acompanha.
 
-## Worked: halving the width
+## Exemplo resolvido: reduzir a largura à metade
 
-The composite trapezoid error is proportional to the square of the width, so halving every subinterval reduces the error by a factor of four. The composite Simpson error is proportional to the fourth power of the width, so halving it divides the error by sixteen. These ratios are the quickest way to check that a computation is behaving as its theory predicts.
+O erro do trapézio composto é proporcional ao quadrado da largura, de modo que reduzir cada subintervalo à metade diminui o erro por um fator de quatro. O erro de Simpson composto é proporcional à quarta potência da largura, de modo que reduzi-la à metade divide o erro por dezesseis. Essas razões são a maneira mais rápida de verificar se um cálculo se comporta como sua teoria prevê.
 
-## Using the bounds in practice
+## Usando os limites na prática
 
-The bounds need a bound on a derivative, which is often the hard part. When the derivative is unknown one compares two estimates at different widths and uses their difference as a practical error estimate. This is the idea behind Romberg integration and behind every adaptive routine.
+Os limites exigem uma cota para uma derivada, o que muitas vezes é a parte difícil. Quando a derivada é desconhecida, comparam-se duas estimativas com larguras diferentes e usa-se a diferença entre elas como estimativa prática do erro. Essa é a ideia por trás da integração de Romberg e de toda rotina adaptativa.

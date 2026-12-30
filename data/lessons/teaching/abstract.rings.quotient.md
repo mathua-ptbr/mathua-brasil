@@ -1,25 +1,25 @@
-# Quotient Rings
+# Anéis Quocientes
 
-**Quotient ring:** For an ideal $I \subseteq R$, the cosets $R/I$ form a ring under $(a+I) + (b+I) = (a+b)+I$ and similarly for multiplication. The ideal absorbs exactly the ambiguity representatives introduce.
+**Anel quociente:** Para um ideal $I \subseteq R$, as classes laterais $R/I$ formam um anel sob $(a+I) + (b+I) = (a+b)+I$ e de forma análoga para a multiplicação. O ideal absorve exatamente a ambiguidade que os representantes introduzem.
 
-## Worked: Z/6Z has six elements
+## Resolvido: Z/6Z tem seis elementos
 
-List the cosets of $6\mathbb Z$:
-1. $0 + 6\mathbb Z, 1 + 6\mathbb Z, \dots, 5 + 6\mathbb Z$: six distinct cosets.
-2. $6 + 6\mathbb Z = 0 + 6\mathbb Z$: the seventh wraps back.
-3. So $Z/6Z = \{0, 1, 2, 3, 4, 5\}$ with mod-6 arithmetic, nothing more.
+Liste as classes laterais de $6\mathbb Z$:
+1. $0 + 6\mathbb Z, 1 + 6\mathbb Z, \dots, 5 + 6\mathbb Z$: seis classes laterais distintas.
+2. $6 + 6\mathbb Z = 0 + 6\mathbb Z$: a sétima retorna ao início.
+3. Logo $Z/6Z = \{0, 1, 2, 3, 4, 5\}$ com aritmética módulo 6, nada mais.
 
-So quotienting the integers by $n\mathbb Z$ just builds clock arithmetic.
+Assim, quocientar os inteiros por $n\mathbb Z$ apenas constrói a aritmética do relógio.
 
-## Worked: 2Z/4Z has two elements
+## Resolvido: 2Z/4Z tem dois elementos
 
-Quotient even integers by multiples of 4:
-1. Cosets: $2\mathbb Z$ itself (evens congruent to 0 mod 4) and $2 + 4\mathbb Z$ (evens congruent to 2 mod 4).
-2. Two cosets, and doubling the non-identity one returns: $2 + 2 = 4 \in 4\mathbb Z$.
-3. So $2\mathbb Z/4\mathbb Z \cong Z_2$: even the quotient of a non-unital ring by an ideal behaves.
+Quociente os inteiros pares pelos múltiplos de 4:
+1. Classes laterais: o próprio $2\mathbb Z$ (pares congruentes a 0 módulo 4) e $2 + 4\mathbb Z$ (pares congruentes a 2 módulo 4).
+2. Duas classes laterais, e dobrar a que não é a identidade retorna: $2 + 2 = 4 \in 4\mathbb Z$.
+3. Logo $2\mathbb Z/4\mathbb Z \cong Z_2$: até o quociente de um anel sem unidade por um ideal se comporta bem.
 
-So coset counting works uniformly, count the pieces, read off the structure.
+Assim, a contagem de classes laterais funciona de modo uniforme: conte as partes e leia a estrutura.
 
-## Ideals control quotients
+## Os ideais controlam os quocientes
 
-Bigger ideal means fewer cosets: $Z/2Z$ has 2 elements where $Z/6Z$ has 6. The ideal is the dial setting the quotient's size.
+Ideal maior significa menos classes laterais: $Z/2Z$ tem 2 elementos, enquanto $Z/6Z$ tem 6. O ideal é o botão que ajusta o tamanho do quociente.

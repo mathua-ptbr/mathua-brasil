@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cantor's diagonal argument",
-    "section": "Cantor's diagonal argument",
+    "label": "Argumento diagonal de Cantor",
+    "section": "O argumento diagonal de Cantor",
     "subgoals": [
-      "Assume a complete list exists",
-      "Change the nth digit of the nth entry",
-      "Avoid the ambiguous expansions"
+      "Suponha que exista uma lista completa",
+      "Altere o n-ésimo dígito da n-ésima entrada",
+      "Evite as expansões ambíguas"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Show every interval is uncountable",
-      "Remove the countable algebraic numbers",
-      "Conclude the remainder is uncountable"
+      "Mostre que todo intervalo é não enumerável",
+      "Remova os números algébricos enumeráveis",
+      "Conclua que o restante é não enumerável"
     ]
   },
   {
-    "label": "A contrast with measure",
-    "section": "A contrast with measure",
+    "label": "Um contraste com medida",
+    "section": "Um contraste com medida",
     "subgoals": [
-      "Cover a countable set by small intervals",
-      "Compare its measure with the interval",
-      "Keep the two notions apart"
+      "Cubra um conjunto enumerável com intervalos pequenos",
+      "Compare sua medida com a do intervalo",
+      "Mantenha as duas noções separadas"
     ]
   }
 ]

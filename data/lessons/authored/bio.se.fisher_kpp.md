@@ -1,37 +1,37 @@
-# Fisher-KPP reaction-diffusion traveling waves
+# Ondas viajantes de reação-difusão de Fisher-KPP
 
-The Fisher-KPP equation combines logistic population growth with random spatial diffusion. It describes how a species spreads into empty habitat as a traveling front moving at a constant speed. The minimal speed is determined by the linear growth rate near zero density and the diffusion coefficient, and the front leaves logistic growth behind it.
+A equação de Fisher-KPP combina o crescimento logístico populacional com a difusão espacial aleatória. Ela descreve como uma espécie se espalha para um habitat vazio como uma frente viajante que se move a uma velocidade constante. A velocidade mínima é determinada pela taxa de crescimento linear próximo à densidade zero e pelo coeficiente de difusão, e a frente deixa o crescimento logístico atrás de si.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $u(x,t)\in[0,1]$ be the normalized population density at position $x\in\mathbb{R}$ and time $t\ge 0$. Diffusion has coefficient $D>0$ with units length squared per time. Local logistic growth has intrinsic rate $r>0$ with units inverse time and carrying capacity normalized to one. The Fisher-KPP equation is $\frac{\partial u}{\partial t}=D\frac{\partial^2 u}{\partial x^2}+r u(1-u)$. Space is one-dimensional and homogeneous, diffusion is Fickian and the population is well mixed locally with no advection or Allee effect.
+Seja $u(x,t)\in[0,1]$ a densidade populacional normalizada na posição $x\in\mathbb{R}$ e no tempo $t\ge 0$. A difusão tem coeficiente $D>0$ com unidades de comprimento ao quadrado por tempo. O crescimento logístico local tem taxa intrínseca $r>0$ com unidades de inverso do tempo e capacidade de suporte normalizada em um. A equação de Fisher-KPP é $\frac{\partial u}{\partial t}=D\frac{\partial^2 u}{\partial x^2}+r u(1-u)$. O espaço é unidimensional e homogêneo, a difusão é fickiana e a população está bem misturada localmente, sem advecção nem efeito Allee.
 
-## Fisher-KPP reaction-diffusion equation
+## Equação de reação-difusão de Fisher-KPP
 
-The equation is $u_t=D u_{xx}+r u(1-u)$. The reaction term $r u(1-u)$ is positive for $0<u<1$ and negative for $u>1$, so $u=0$ and $u=1$ are spatially uniform equilibria. Linearizing around the empty state $u=0$ gives $u_t\approx D u_{xx}+r u$, which has positive growth modes at long wavelength in an unbounded domain. The density $u=0$ is unstable and $u=1$ is stable to local perturbations. A traveling wave is a solution of the form $u(x,t)=U(z)$ with $z=x-ct$ moving at constant speed $c>0$ into unoccupied habitat on the right. Substituting gives $-cU'=D U''+rU(1-U)$, or $D U''+cU'+rU(1-U)=0$ with boundary conditions $U(-\infty)=1$ and $U(+\infty)=0$.
+A equação é $u_t=D u_{xx}+r u(1-u)$. O termo de reação $r u(1-u)$ é positivo para $0<u<1$ e negativo para $u>1$, de modo que $u=0$ e $u=1$ são equilíbrios espacialmente uniformes. Linearizando em torno do estado vazio $u=0$, obtém-se $u_t\approx D u_{xx}+r u$, que tem modos de crescimento positivos em comprimentos de onda longos em um domínio ilimitado. A densidade $u=0$ é instável e $u=1$ é estável a perturbações locais. Uma onda viajante é uma solução da forma $u(x,t)=U(z)$ com $z=x-ct$ movendo-se a velocidade constante $c>0$ em direção ao habitat desocupado à direita. Substituindo, obtém-se $-cU'=D U''+rU(1-U)$, ou $D U''+cU'+rU(1-U)=0$ com condições de contorno $U(-\infty)=1$ e $U(+\infty)=0$.
 
-## Derivation
+## Dedução
 
-### Traveling waves and minimal speed
+### Ondas viajantes e velocidade mínima
 
-Linearize the traveling-wave ODE near the leading edge $U=0$. Dropping the nonlinear term gives $D U''+cU'+rU=0$. Looking for exponential modes $U(z)=e^{-\lambda z}$ with $\lambda>0$ for decay as $z\to\infty$ gives $D\lambda^2-c\lambda+r=0$. Real positive roots require the discriminant $c^2-4Dr\ge 0$, so $c\ge 2\sqrt{Dr}$. The sharp threshold $c^*=2\sqrt{Dr}$ is the minimal wave speed: for $c\ge c^*$ monotone traveling waves exist, and for a compactly supported positive initial condition the asymptotic spreading speed equals $c^*$. At $c=c^*$ the double root is $\lambda=r/c^*=\sqrt{r/D}$, so the leading edge decays like $e^{-\sqrt{r/D}\,z}$. Faster growth or stronger diffusion increases the speed, with $c^*$ scaling as the square root of the product $Dr$.
+Linearize a EDO da onda viajante próximo à borda dianteira $U=0$. Desprezando o termo não linear, obtém-se $D U''+cU'+rU=0$. Buscando modos exponenciais $U(z)=e^{-\lambda z}$ com $\lambda>0$ para decaimento quando $z\to\infty$, obtém-se $D\lambda^2-c\lambda+r=0$. Raízes reais positivas exigem que o discriminante satisfaça $c^2-4Dr\ge 0$, logo $c\ge 2\sqrt{Dr}$. O limiar exato $c^*=2\sqrt{Dr}$ é a velocidade mínima da onda: para $c\ge c^*$ existem ondas viajantes monótonas, e para uma condição inicial positiva de suporte compacto a velocidade assintótica de espalhamento é igual a $c^*$. Em $c=c^*$ a raiz dupla é $\lambda=r/c^*=\sqrt{r/D}$, de modo que a borda dianteira decai como $e^{-\sqrt{r/D}\,z}$. Crescimento mais rápido ou difusão mais forte aumentam a velocidade, com $c^*$ escalando como a raiz quadrada do produto $Dr$.
 
-## Diffusion-reaction length scale
+## Escala de comprimento de difusão-reação
 
-The balance between diffusion and growth defines a characteristic length $\ell=\sqrt{D/r}$ and time $\tau=1/r$, so that the dimensionless rescaling $x=\ell\xi$ and $t=\tau s$ converts the Fisher-KPP equation into $u_s=u_{\xi\xi}+u(1-u)$. In these units the minimal wave speed is 2 in dimensionless coordinates, corresponding to $c^*=2\ell/\tau=2\sqrt{Dr}$ in dimensional units. The front width is of order $\ell=\sqrt{D/r}$: stronger diffusion widens the transition region while faster growth sharpens it. After time $t$ the front has approximately advanced a distance $x(t)=c^* t=2\sqrt{Dr}\,t$ once the asymptotic wave has formed.
+O equilíbrio entre difusão e crescimento define um comprimento característico $\ell=\sqrt{D/r}$ e um tempo $\tau=1/r$, de modo que a reescala adimensional $x=\ell\xi$ e $t=\tau s$ converte a equação de Fisher-KPP em $u_s=u_{\xi\xi}+u(1-u)$. Nessas unidades, a velocidade mínima da onda é 2 em coordenadas adimensionais, correspondendo a $c^*=2\ell/\tau=2\sqrt{Dr}$ em unidades dimensionais. A largura da frente é da ordem de $\ell=\sqrt{D/r}$: difusão mais forte alarga a região de transição, enquanto crescimento mais rápido a torna mais estreita. Após um tempo $t$, a frente avançou aproximadamente uma distância $x(t)=c^* t=2\sqrt{Dr}\,t$ uma vez que a onda assintótica se formou.
 
-## Worked example
+## Exemplo resolvido
 
-Take $D=2$ mm$^2$/day and $r=0.5$ per day. The minimal wave speed is $c^*=2\sqrt{2\cdot 0.5}=2\sqrt{1}=2$ mm/day. The characteristic length is $\ell=\sqrt{D/r}=\sqrt{2/0.5}=\sqrt{4}=2$ mm. After $t=10$ days the asymptotic front has advanced about $x=c^* t=2\cdot 10=20$ mm. If $D$ is quadrupled to 8 mm$^2$/day while $r$ stays 0.5 per day, the new speed is $2\sqrt{8\cdot 0.5}=2\sqrt{4}=4$ mm/day, doubling the speed because $c^*$ scales with $\sqrt{D}$.
+Tome $D=2$ mm$^2$/dia e $r=0{,}5$ por dia. A velocidade mínima da onda é $c^*=2\sqrt{2\cdot 0{,}5}=2\sqrt{1}=2$ mm/dia. O comprimento característico é $\ell=\sqrt{D/r}=\sqrt{2/0{,}5}=\sqrt{4}=2$ mm. Após $t=10$ dias, a frente assintótica avançou cerca de $x=c^* t=2\cdot 10=20$ mm. Se $D$ for quadruplicado para 8 mm$^2$/dia enquanto $r$ permanece $0{,}5$ por dia, a nova velocidade é $2\sqrt{8\cdot 0{,}5}=2\sqrt{4}=4$ mm/dia, dobrando a velocidade porque $c^*$ escala com $\sqrt{D}$.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The minimal speed formula assumes a pulled front driven by the linear growth term near zero density, logistic growth with $r>0$ independent of density and one-dimensional homogeneous diffusion. For a pushed front, such as when growth has an Allee effect, the speed depends on the full nonlinear reaction term and can be slower or faster than $2\sqrt{Dr}$. In two or three dimensions the front geometry changes and curvature affects propagation. Long-range dispersal, heterogeneous habitat or climate drift breaks the simple constant-speed wave. Finally, a compactly supported initial condition on the whole line approaches $c^*$ asymptotically; a finite patch in a bounded domain may fill the available space before a traveling wave develops.
+A fórmula da velocidade mínima pressupõe uma frente puxada, impulsionada pelo termo de crescimento linear próximo à densidade zero, crescimento logístico com $r>0$ independente da densidade e difusão homogênea unidimensional. Para uma frente empurrada, como quando o crescimento tem um efeito Allee, a velocidade depende do termo de reação não linear completo e pode ser menor ou maior que $2\sqrt{Dr}$. Em duas ou três dimensões, a geometria da frente muda e a curvatura afeta a propagação. Dispersão de longo alcance, habitat heterogêneo ou deriva climática quebram a onda simples de velocidade constante. Por fim, uma condição inicial de suporte compacto em toda a reta se aproxima de $c^*$ assintoticamente; um fragmento finito em um domínio limitado pode preencher o espaço disponível antes que uma onda viajante se desenvolva.
 
-### Common mistake
+### Erro comum
 
-Students often use $c^*=\sqrt{Dr}$ instead of $2\sqrt{Dr}$, losing a factor of two from the discriminant of the characteristic equation. Another mistake is to conclude that faster growth always increases the front speed linearly; because the speed depends on $\sqrt{r}$, quadrupling $r$ only doubles $c^*$. Finally, they may think diffusion alone spreads the population at a speed that grows with time; in Fisher-KPP the front moves at constant asymptotic speed after an initial transient.
+Os estudantes frequentemente usam $c^*=\sqrt{Dr}$ em vez de $2\sqrt{Dr}$, perdendo um fator de dois proveniente do discriminante da equação característica. Outro erro é concluir que um crescimento mais rápido sempre aumenta a velocidade da frente linearmente; como a velocidade depende de $\sqrt{r}$, quadruplicar $r$ apenas dobra $c^*$. Por fim, podem pensar que a difusão sozinha espalha a população a uma velocidade que cresce com o tempo; em Fisher-KPP a frente se move a uma velocidade assintótica constante após um transiente inicial.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the logistic equation and the heat equation. It leads to chemotaxis, Turing patterns and spatial spreading in ecology and epidemiology.
+Esta aula se apoia na equação logística e na equação do calor. Ela conduz à quimiotaxia, aos padrões de Turing e ao espalhamento espacial em ecologia e epidemiologia.

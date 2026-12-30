@@ -1,66 +1,66 @@
-# Natural deduction
+# Dedução natural
 
-Natural deduction models mathematical reasoning as a disciplined bookkeeping of assumptions: a proof is a finite tree whose leaves are assumptions and whose internal nodes apply introduction or elimination rules for each logical connective and quantifier. Unlike Hilbert-style axiom systems, natural deduction has no axiom schemas beyond reflexivity of equality; every formula is introduced from assumptions and discharged by the matching rule. Gentzen designed the system so that each connective is characterized directly by what counts as a proof of it, making proof construction mirror informal mathematical argument.
+A dedução natural modela o raciocínio matemático como uma contabilidade disciplinada de hipóteses: uma prova é uma árvore finita cujas folhas são hipóteses e cujos nós internos aplicam regras de introdução ou eliminação para cada conectivo lógico e quantificador. Diferentemente dos sistemas axiomáticos no estilo de Hilbert, a dedução natural não tem esquemas de axiomas além da reflexividade da igualdade; toda fórmula é introduzida a partir de hipóteses e descarregada pela regra correspondente. Gentzen projetou o sistema de modo que cada conectivo seja caracterizado diretamente pelo que conta como uma prova dele, fazendo com que a construção de provas espelhe o argumento matemático informal.
 
-## Assumptions, open contexts and discharge
+## Hipóteses, contextos abertos e descarga
 
-A **derivation** in natural deduction is a finite rooted tree of formula occurrences (judgements $\Gamma \vdash \varphi$ when contexts are recorded). Each leaf is either an assumption $\varphi$ or an instance of a rule with no premises such as equality introduction $t = t$. An assumption may be **discharged** (closed) by an application of a rule such as implication introduction, negation introduction or existential elimination. At any node the **open assumptions** are those leaf occurrences that have not yet been discharged along the path to the root; a derivation of $\varphi$ is **closed** when no assumption remains open.
+Uma **derivação** em dedução natural é uma árvore enraizada finita de ocorrências de fórmulas (juízos $\Gamma \vdash \varphi$ quando os contextos são registrados). Cada folha é ou uma hipótese $\varphi$ ou uma instância de uma regra sem premissas, como a introdução da igualdade $t = t$. Uma hipótese pode ser **descarregada** (fechada) por uma aplicação de uma regra como a introdução da implicação, a introdução da negação ou a eliminação do existencial. Em qualquer nó, as **hipóteses abertas** são aquelas ocorrências de folhas que ainda não foram descarregadas ao longo do caminho até a raiz; uma derivação de $\varphi$ é **fechada** quando nenhuma hipótese permanece aberta.
 
-In sequent-style notation, $\Gamma \vdash \varphi$ means that $\varphi$ is derivable from the multiset or set $\Gamma$ of open assumptions, with the structural rule of **weakening** adding unused assumptions and **contraction** identifying repeated uses. The rule of **implication introduction** discharges one occurrence of the antecedent:
+Na notação de sequentes, $\Gamma \vdash \varphi$ significa que $\varphi$ é derivável do multiconjunto ou conjunto $\Gamma$ de hipóteses abertas, com a regra estrutural de **enfraquecimento** adicionando hipóteses não utilizadas e a **contração** identificando usos repetidos. A regra de **introdução da implicação** descarrega uma ocorrência do antecedente:
 $$\frac{\Gamma, \varphi \vdash \psi}{\Gamma \vdash \varphi \to \psi}\;(\to I), \qquad \frac{\Gamma \vdash \varphi \to \psi \quad \Gamma \vdash \varphi}{\Gamma \vdash \psi}\;(\to E).$$
-Conjunction has pair-style rules $(\land I)$ from $\varphi$ and $\psi$ and $(\land E_1)$, $(\land E_2)$ projecting each conjunct. Disjunction has introduction rules from either disjunct and the **case-split** elimination rule: from $\varphi \lor \psi$, a derivation of $\chi$ from $\varphi$ and a derivation of $\chi$ from $\psi$, conclude $\chi$. Negation is usually defined as $\varphi \to \bot$, with explosion $\bot \vdash \chi$ or explicit negation rules; classical logic adds double-negation elimination or the law of excluded middle.
+A conjunção tem regras no estilo de par $(\land I)$ a partir de $\varphi$ e $\psi$ e $(\land E_1)$, $(\land E_2)$ projetando cada conjuntivo. A disjunção tem regras de introdução a partir de qualquer um dos disjuntos e a regra de eliminação por **separação de casos**: de $\varphi \lor \psi$, uma derivação de $\chi$ a partir de $\varphi$ e uma derivação de $\chi$ a partir de $\psi$, conclui-se $\chi$. A negação é geralmente definida como $\varphi \to \bot$, com a explosão $\bot \vdash \chi$ ou regras explícitas de negação; a lógica clássica acrescenta a eliminação da dupla negação ou a lei do terceiro excluído.
 
-## Normalization and the subformula property
+## Normalização e a propriedade da subfórmula
 
-A **maximal formula** in a derivation is a formula occurrence that is both the conclusion of an introduction rule and the major premise of the corresponding elimination rule, such as an implication introduced by $(\to I)$ and immediately used by $(\to E)$, or a conjunction introduced by $(\land I)$ and immediately projected by $(\land E_i)$. A derivation is **normal** if it contains no maximal formula. The normalization theorem states that every derivation in intuitionistic natural deduction can be transformed into a normal derivation of the same conclusion from a subset of the same open assumptions.
+Uma **fórmula maximal** em uma derivação é uma ocorrência de fórmula que é simultaneamente a conclusão de uma regra de introdução e a premissa principal da regra de eliminação correspondente, como uma implicação introduzida por $(\to I)$ e imediatamente usada por $(\to E)$, ou uma conjunção introduzida por $(\land I)$ e imediatamente projetada por $(\land E_i)$. Uma derivação é **normal** se não contém nenhuma fórmula maximal. O teorema da normalização afirma que toda derivação em dedução natural intuicionista pode ser transformada em uma derivação normal da mesma conclusão a partir de um subconjunto das mesmas hipóteses abertas.
 
-The proof proceeds by induction on the rank of the derivation or by a terminating rewriting relation on derivations. The key reduction for implication is the $\beta$-step
+A prova procede por indução sobre o posto da derivação ou por uma relação de reescrita que termina sobre derivações. A redução fundamental para a implicação é o passo $\beta$
 $$\frac{\frac{\mathcal{D}_1}{\varphi \to \psi}\;\frac{\mathcal{D}_0}{\varphi}}{\psi} \;\rightsquigarrow\; \mathcal{D}_1[\mathcal{D}_0/\varphi],$$
-where every discharged assumption $\varphi$ in $\mathcal{D}_1$ is replaced by the derivation $\mathcal{D}_0$. Commuting conversions push an elimination rule past a case-split or existential elimination so that the major premise is eventually in canonical form. Termination is measured by a lexicographic pair of the maximum complexity of a cut formula and the number of maximal formulas; the normal form has the **subformula property**: every formula in it is a subformula of the conclusion or of an open assumption.
+em que toda hipótese descarregada $\varphi$ em $\mathcal{D}_1$ é substituída pela derivação $\mathcal{D}_0$. As conversões de comutação empurram uma regra de eliminação para além de uma separação de casos ou de uma eliminação do existencial, de modo que a premissa principal acaba por estar em forma canônica. A terminação é medida por um par lexicográfico formado pela complexidade máxima de uma fórmula de corte e pelo número de fórmulas maximais; a forma normal tem a **propriedade da subfórmula**: toda fórmula nela é uma subfórmula da conclusão ou de uma hipótese aberta.
 
-## Worked example and quantifier rules
+## Exemplo resolvido e regras dos quantificadores
 
-Consider the intuitionistic proof of $\varphi \to (\psi \to \varphi)$. Start with assumption $\varphi$ and assumption $\psi$, apply $(\to I)$ to discharge $\psi$ and obtain $\psi \to \varphi$, then apply $(\to I)$ to discharge $\varphi$ and obtain $\varphi \to (\psi \to \varphi)$. The derivation is already normal because no elimination rule follows an introduction. Its two assumptions are discharged in reverse order, illustrating the stack discipline: each $(\to I)$ must discharge a leaf assumption still open at that point.
+Considere a prova intuicionista de $\varphi \to (\psi \to \varphi)$. Comece com a hipótese $\varphi$ e a hipótese $\psi$, aplique $(\to I)$ para descarregar $\psi$ e obter $\psi \to \varphi$, depois aplique $(\to I)$ para descarregar $\varphi$ e obter $\varphi \to (\psi \to \varphi)$. A derivação já é normal porque nenhuma regra de eliminação segue uma introdução. Suas duas hipóteses são descarregadas em ordem inversa, ilustrando a disciplina de pilha: cada $(\to I)$ deve descarregar uma hipótese de folha ainda aberta naquele ponto.
 
-For the quantifiers, **universal introduction** requires that the eigenvariable $a$ is not free in any open assumption:
+Para os quantificadores, a **introdução do universal** exige que a variável própria $a$ não seja livre em nenhuma hipótese aberta:
 $$\frac{\Gamma \vdash \varphi(a)}{\Gamma \vdash \forall x\,\varphi(x)}\;(\forall I), \quad a \notin \mathrm{FV}(\Gamma),$$
-and universal elimination substitutes an arbitrary term $t$ free for $x$: from $\forall x\,\varphi(x)$ infer $\varphi(t)$. Existential introduction goes from $\varphi(t)$ to $\exists x\,\varphi(x)$, while existential elimination has the eigenvariable condition $a \notin \mathrm{FV}(\Gamma)$ and $a \notin \mathrm{FV}(\chi)$:
+e a eliminação do universal substitui um termo arbitrário $t$ livre para $x$: de $\forall x\,\varphi(x)$ infere-se $\varphi(t)$. A introdução do existencial vai de $\varphi(t)$ para $\exists x\,\varphi(x)$, enquanto a eliminação do existencial tem a condição de variável própria $a \notin \mathrm{FV}(\Gamma)$ e $a \notin \mathrm{FV}(\chi)$:
 $$\frac{\Gamma \vdash \exists x\,\varphi(x) \quad \Gamma, \varphi(a) \vdash \chi}{\Gamma \vdash \chi}\;(\exists E).$$
 
-## Definition
+## Definição
 
-Let $\mathcal{L}$ be a first-order language. A **natural deduction derivation** of $\varphi$ from a set $\Gamma$ of formulas is a finite tree whose root is labelled $\varphi$, whose leaves are labelled either by elements of $\Gamma$ or by instances of $t = t$, and such that every non-leaf node is obtained from its immediate predecessors by one of the introduction or elimination rules for $\to, \land, \lor, \bot, \forall, \exists$. A derivation is **closed** if every assumption leaf is discharged; then $\vdash \varphi$ is derivable. A **normal** derivation has no occurrence that is both the conclusion of an introduction rule and the major premise of the corresponding elimination rule.
+Seja $\mathcal{L}$ uma linguagem de primeira ordem. Uma **derivação por dedução natural** de $\varphi$ a partir de um conjunto $\Gamma$ de fórmulas é uma árvore finita cuja raiz é rotulada por $\varphi$, cujas folhas são rotuladas ou por elementos de $\Gamma$ ou por instâncias de $t = t$, e tal que todo nó que não é folha é obtido de seus predecessores imediatos por uma das regras de introdução ou eliminação para $\to, \land, \lor, \bot, \forall, \exists$. Uma derivação é **fechada** se toda folha de hipótese é descarregada; então $\vdash \varphi$ é derivável. Uma derivação **normal** não tem nenhuma ocorrência que seja simultaneamente a conclusão de uma regra de introdução e a premissa principal da regra de eliminação correspondente.
 
-## Theorem
+## Teorema
 
-**Soundness, normalization and the subformula property.** For every first-order structure $\mathcal{M}$ and formula $\varphi$, if $\vdash \varphi$ is derivable in classical natural deduction then $\mathcal{M} \models \varphi$, so the system is sound. For intuitionistic natural deduction, every derivation $\Gamma \vdash \varphi$ reduces to a normal derivation $\Gamma' \vdash \varphi$ with $\Gamma' \subseteq \Gamma$, and every formula occurring in a normal derivation is a subformula of $\varphi$ or of a formula in $\Gamma'$. Consequently intuitionistic natural deduction is consistent: $\vdash \bot$ has no closed normal derivation because $\bot$ has no introduction rule.
+**Correção, normalização e a propriedade da subfórmula.** Para toda estrutura de primeira ordem $\mathcal{M}$ e fórmula $\varphi$, se $\vdash \varphi$ é derivável em dedução natural clássica, então $\mathcal{M} \models \varphi$, de modo que o sistema é correto. Para a dedução natural intuicionista, toda derivação $\Gamma \vdash \varphi$ reduz-se a uma derivação normal $\Gamma' \vdash \varphi$ com $\Gamma' \subseteq \Gamma$, e toda fórmula que ocorre em uma derivação normal é uma subfórmula de $\varphi$ ou de uma fórmula em $\Gamma'$. Consequentemente, a dedução natural intuicionista é consistente: $\vdash \bot$ não tem derivação normal fechada porque $\bot$ não tem regra de introdução.
 
-## Proof
+## Prova
 
-Soundness is proved by induction over the height of the derivation. For $(\to I)$, assume $\mathcal{M} \models \Gamma$ and $\mathcal{M} \models \varphi$; the induction hypothesis applied to the subtree $\Gamma, \varphi \vdash \psi$ gives $\mathcal{M} \models \psi$, hence $\mathcal{M} \models \varphi \to \psi$. For $(\forall I)$, the eigenvariable condition $a \notin \mathrm{FV}(\Gamma)$ means that the induction hypothesis applies to every choice of an element $m \in M$ for $a$, so $\mathcal{M} \models \forall x\,\varphi(x)$. The remaining rules are checked the same way; the existential elimination uses the fact that $\mathcal{M} \models \exists x\,\varphi(x)$ supplies a witness $m$ to which the subderivation with $a \mapsto m$ applies.
+A correção é provada por indução sobre a altura da derivação. Para $(\to I)$, suponha $\mathcal{M} \models \Gamma$ e $\mathcal{M} \models \varphi$; a hipótese de indução aplicada à subárvore $\Gamma, \varphi \vdash \psi$ dá $\mathcal{M} \models \psi$, logo $\mathcal{M} \models \varphi \to \psi$. Para $(\forall I)$, a condição de variável própria $a \notin \mathrm{FV}(\Gamma)$ significa que a hipótese de indução se aplica a toda escolha de um elemento $m \in M$ para $a$, de modo que $\mathcal{M} \models \forall x\,\varphi(x)$. As demais regras são verificadas do mesmo modo; a eliminação do existencial usa o fato de que $\mathcal{M} \models \exists x\,\varphi(x)$ fornece uma testemunha $m$ à qual se aplica a subderivação com $a \mapsto m$.
 
-For normalization, define the **cut rank** of a derivation as the maximum size of a maximal formula and let $N$ be the number of maximal formulas. A direct $\beta$-reduction replaces a maximal formula of size $r$ by derivations of strictly smaller cut rank, possibly increasing $N$ but decreasing the multiset of cut ranks in the standard Dershowitz-Manna ordering. Commuting conversions for $\lor$ and $\exists$ move the elimination above the case-split without increasing cut rank and strictly decrease $N$ at the same cut rank. Since sizes are finite and positive, the multiset order is well-founded, so reduction terminates in a normal derivation.
+Para a normalização, defina o **posto de corte** de uma derivação como o tamanho máximo de uma fórmula maximal e seja $N$ o número de fórmulas maximais. Uma $\beta$-redução direta substitui uma fórmula maximal de tamanho $r$ por derivações de posto de corte estritamente menor, possivelmente aumentando $N$, mas diminuindo o multiconjunto de postos de corte na ordenação padrão de Dershowitz-Manna. As conversões de comutação para $\lor$ e $\exists$ movem a eliminação para acima da separação de casos sem aumentar o posto de corte e diminuem estritamente $N$ no mesmo posto de corte. Como os tamanhos são finitos e positivos, a ordem de multiconjuntos é bem fundamentada, de modo que a redução termina em uma derivação normal.
 
-## Worked example
+## Exemplo resolvido
 
-Apply the rules to derive $\vdash ((\varphi \to \psi) \land (\psi \to \chi)) \to (\varphi \to \chi)$.
-1. Assume $(\varphi \to \psi) \land (\psi \to \chi)$.
-2. Apply $(\land E_1)$ to obtain $\varphi \to \psi$ and $(\land E_2)$ to obtain $\psi \to \chi$.
-3. Assume $\varphi$ and apply $(\to E)$ with $\varphi \to \psi$ to obtain $\psi$.
-4. Apply $(\to E)$ with $\psi \to \chi$ to obtain $\chi$.
-5. Apply $(\to I)$ discharging $\varphi$ to obtain $\varphi \to \chi$.
-6. Apply $(\to I)$ discharging the conjunction to obtain the stated formula.
+Aplique as regras para derivar $\vdash ((\varphi \to \psi) \land (\psi \to \chi)) \to (\varphi \to \chi)$.
+1. Suponha $(\varphi \to \psi) \land (\psi \to \chi)$.
+2. Aplique $(\land E_1)$ para obter $\varphi \to \psi$ e $(\land E_2)$ para obter $\psi \to \chi$.
+3. Suponha $\varphi$ e aplique $(\to E)$ com $\varphi \to \psi$ para obter $\psi$.
+4. Aplique $(\to E)$ com $\psi \to \chi$ para obter $\chi$.
+5. Aplique $(\to I)$ descarregando $\varphi$ para obter $\varphi \to \chi$.
+6. Aplique $(\to I)$ descarregando a conjunção para obter a fórmula enunciada.
 
-As a numerical check of tree bookkeeping, a full binary proof tree with 12 assumption leaves and 11 internal rule nodes has $12 + 11 = 23$ nodes in total, and if 7 of the leaves are discharged by $(\to I)$ then 5 assumptions remain open. Each internal node in a binary tree has exactly two children, so the count satisfies $L = I + 1$; thus $L = 12$ forces $I = 11$ and total nodes $2L - 1 = 23$.
+Como verificação numérica da contabilidade da árvore, uma árvore de prova binária completa com 12 folhas de hipótese e 11 nós internos de regra tem $12 + 11 = 23$ nós no total, e se 7 das folhas são descarregadas por $(\to I)$, então 5 hipóteses permanecem abertas. Cada nó interno em uma árvore binária tem exatamente dois filhos, de modo que a contagem satisfaz $L = I + 1$; assim, $L = 12$ força $I = 11$ e total de nós $2L - 1 = 23$.
 
-## Counterexample
+## Contraexemplo
 
-Dropping the eigenvariable condition on $(\forall I)$ makes the system unsound. From the assumption $P(a)$ one could apply $(\forall I)$ illegally to conclude $\forall x\,P(x)$ while $a$ is free in the open assumption. In the one-element structure $M = \{0\}$ with $P^{\mathcal{M}} = \emptyset$, the valuation with $a^{\mathcal{M}} = 0$ satisfies the assumption $P(a)$ but falsifies $\forall x\,P(x)$. The eigenvariable condition $a \notin \mathrm{FV}(\Gamma)$ is therefore necessary, not a mere convenience.
+Abandonar a condição de variável própria em $(\forall I)$ torna o sistema incorreto. A partir da hipótese $P(a)$ poder-se-ia aplicar $(\forall I)$ ilegalmente para concluir $\forall x\,P(x)$ enquanto $a$ é livre na hipótese aberta. Na estrutura de um único elemento $M = \{0\}$ com $P^{\mathcal{M}} = \emptyset$, a valoração com $a^{\mathcal{M}} = 0$ satisfaz a hipótese $P(a)$, mas falsifica $\forall x\,P(x)$. A condição de variável própria $a \notin \mathrm{FV}(\Gamma)$ é, portanto, necessária, e não uma mera conveniência.
 
-### Common mistake
+### Erro comum
 
-A frequent student error is discharging an assumption that was never actually used, or discharging two occurrences with one $(\to I)$ when only one is open. Each $(\to I)$ discharges exactly one open assumption occurrence of the antecedent; in natural deduction as a tree, the cancelled leaf must lie in the subderivation above that inference and must not be cancelled twice. In sequent notation the same discipline is recorded by removing exactly one copy of $\varphi$ from the context $\Gamma, \varphi$.
+Um erro frequente dos estudantes é descarregar uma hipótese que nunca foi de fato usada, ou descarregar duas ocorrências com um único $(\to I)$ quando apenas uma está aberta. Cada $(\to I)$ descarrega exatamente uma ocorrência de hipótese aberta do antecedente; na dedução natural como árvore, a folha cancelada deve estar na subderivação acima dessa inferência e não pode ser cancelada duas vezes. Na notação de sequentes, a mesma disciplina é registrada removendo exatamente uma cópia de $\varphi$ do contexto $\Gamma, \varphi$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Proof by cases. It provides the foundation for Sequent calculus and the Curry-Howard correspondence.
+Esta lição baseia-se em Prova por casos. Ela fornece a base para o Cálculo de sequentes e a correspondência de Curry-Howard.

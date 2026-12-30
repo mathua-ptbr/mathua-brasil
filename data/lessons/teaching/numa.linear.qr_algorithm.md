@@ -1,25 +1,25 @@
-# The QR Algorithm
+# O Algoritmo QR
 
-## The Basic Iteration
+## A Iteração Básica
 
-The QR algorithm repeatedly factors a matrix into an orthogonal factor and an upper triangular factor. It then multiplies the factors in the reverse order.
+O algoritmo QR fatora repetidamente uma matriz em um fator ortogonal e um fator triangular superior. Em seguida, multiplica os fatores na ordem inversa.
 
-Each step preserves eigenvalues because the new matrix is orthogonally similar to the old one. Under mild conditions the off-diagonal entries shrink and the matrix approaches triangular form.
+Cada passo preserva os autovalores porque a nova matriz é ortogonalmente semelhante à antiga. Sob condições brandas, as entradas fora da diagonal diminuem e a matriz se aproxima da forma triangular.
 
-The diagonal entries of the limiting triangular matrix are the eigenvalues. For a symmetric matrix the limit is diagonal, and the orthogonal factors accumulate the eigenvectors.
+As entradas da diagonal da matriz triangular limite são os autovalores. Para uma matriz simétrica, o limite é diagonal, e os fatores ortogonais acumulam os autovetores.
 
-## Shifts
+## Deslocamentos
 
-A shift subtracts a scalar from the diagonal before the factorization and adds it back afterwards. A good shift greatly accelerates the disappearance of the subdiagonal entries.
+Um deslocamento subtrai um escalar da diagonal antes da fatoração e o adiciona de volta depois. Um bom deslocamento acelera bastante o desaparecimento das entradas subdiagonais.
 
-The Rayleigh quotient shift uses the bottom-right entry. The Wilkinson shift chooses the eigenvalue of the trailing two by two block that is closer to that entry.
+O deslocamento de Rayleigh usa a entrada do canto inferior direito. O deslocamento de Wilkinson escolhe o autovalor do bloco dois por dois final que está mais próximo dessa entrada.
 
-Deflation is applied once a subdiagonal entry becomes negligible. The problem then splits into smaller blocks, and the work shrinks at every stage.
+A deflação é aplicada assim que uma entrada subdiagonal se torna desprezível. O problema então se divide em blocos menores, e o trabalho diminui a cada etapa.
 
-## Reading Eigenvalues
+## Leitura dos Autovalores
 
-For an upper triangular matrix the eigenvalues are simply the diagonal entries. The QR algorithm drives a general matrix toward that form through orthogonal similarity.
+Para uma matriz triangular superior, os autovalores são simplesmente as entradas da diagonal. O algoritmo QR conduz uma matriz geral em direção a essa forma por meio de semelhança ortogonal.
 
-A real matrix may have complex eigenvalues, which appear as two by two blocks in the real Schur form. Those blocks are solved as quadratics rather than forced to become diagonal.
+Uma matriz real pode ter autovalores complexos, que aparecem como blocos dois por dois na forma de Schur real. Esses blocos são resolvidos como equações do 2º grau em vez de serem forçados a se tornar diagonais.
 
-The algorithm is the standard dense eigensolver because it is backward stable and its cost is cubic in the matrix size. The preliminary reduction to Hessenberg form makes each QR step much cheaper.
+O algoritmo é o solucionador de autovalores denso padrão porque é estável reversamente e seu custo é cúbico no tamanho da matriz. A redução preliminar à forma de Hessenberg torna cada passo QR muito mais barato.

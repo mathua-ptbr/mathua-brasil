@@ -1,29 +1,29 @@
 [
   {
-    "label": "Preflow and labels",
-    "section": "Preflow and labels",
+    "label": "Pré-fluxo e rótulos",
+    "section": "Pré-fluxo e rótulos",
     "subgoals": [
-      "Saturate the source edges",
-      "Label the vertices",
-      "Accept temporary excess"
+      "Saturar as arestas da fonte",
+      "Rotular os vértices",
+      "Aceitar o excesso temporário"
     ]
   },
   {
-    "label": "Push and relabel",
-    "section": "Push and relabel",
+    "label": "Empurrar e rotular novamente",
+    "section": "Push e relabel",
     "subgoals": [
-      "Push downhill",
-      "Relabel when stuck",
-      "Return excess to the source"
+      "Empurrar ladeira abaixo",
+      "Rotular novamente quando travar",
+      "Devolver o excesso à fonte"
     ]
   },
   {
-    "label": "The complexity",
-    "section": "The complexity",
+    "label": "A complexidade",
+    "section": "A complexidade",
     "subgoals": [
-      "Bound the relabels",
-      "Multiply by edge scans",
-      "Name the practical heuristics"
+      "Limitar os rerrotulamentos",
+      "Multiplicar pelas varreduras de arestas",
+      "Nomear as heurísticas práticas"
     ]
   }
 ]

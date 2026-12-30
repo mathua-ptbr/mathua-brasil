@@ -1,45 +1,45 @@
-# Balanced search trees
+# Árvores de busca balanceadas
 
-Objective: enforce a height bound so that search, insertion and deletion stay logarithmic in the worst case, and distinguish the structural invariants that different balanced trees use. This concept repairs the worst case that ordinary binary search trees leave open.
+Objetivo: impor um limite de altura para que busca, inserção e remoção permaneçam logarítmicas no pior caso, e distinguir os invariantes estruturais que diferentes árvores balanceadas utilizam. Este conceito corrige o pior caso que as árvores binárias de busca comuns deixam em aberto.
 
-## Balance factors
+## Fatores de balanceamento
 
-An AVL tree stores, for each node, the difference between the heights of its left and right subtrees. The AVL invariant is that every balance factor is \(-1\), 0 or 1. After an insertion, only the nodes on the path to the root can change height, so the repair walks that path and applies a rotation at the first violation. A rotation is a local pointer change that preserves the inorder order of keys.
+Uma árvore AVL armazena, para cada nó, a diferença entre as alturas de suas subárvores esquerda e direita. O invariante da AVL é que todo fator de balanceamento é \(-1\), 0 ou 1. Após uma inserção, apenas os nós no caminho até a raiz podem mudar de altura, então o reparo percorre esse caminho e aplica uma rotação na primeira violação. Uma rotação é uma mudança local de ponteiros que preserva a ordem em percurso (in-order) das chaves.
 
-## Height bounds
+## Limites de altura
 
-Let \(N(h)\) be the minimum number of nodes in an AVL tree of height \(h\). The two subtrees of the root must themselves be AVL trees, and at least one has height \(h-1\) while the other has height at least \(h-2\). Therefore \(N(h) = N(h-1) + N(h-2) + 1\) with \(N(0)=1\) and \(N(1)=2\). This recurrence grows like \(\varphi^h\), so \(h = O(\log n)\). A red-black tree takes a different route: colour nodes red or black, require equal black height on every root-to-leaf path and forbid a red node with a red child. Those rules imply that the longest path is at most twice the shortest, so the height is at most \(2\log_2(n+1)\).
+Seja \(N(h)\) o número mínimo de nós em uma árvore AVL de altura \(h\). As duas subárvores da raiz devem ser, elas mesmas, árvores AVL, e pelo menos uma tem altura \(h-1\) enquanto a outra tem altura pelo menos \(h-2\). Portanto \(N(h) = N(h-1) + N(h-2) + 1\) com \(N(0)=1\) e \(N(1)=2\). Essa recorrência cresce como \(\varphi^h\), logo \(h = O(\log n)\). Uma árvore rubro-negra segue um caminho diferente: colore os nós de vermelho ou preto, exige a mesma altura de preto em todo caminho da raiz até a folha e proíbe um nó vermelho com filho vermelho. Essas regras implicam que o caminho mais longo tem no máximo o dobro do mais curto, então a altura é no máximo \(2\log_2(n+1)\).
 
-## Rotations and red-black trees
+## Rotações e árvores rubro-negras
 
-A single rotation fixes an outside imbalance and a double rotation fixes an inside imbalance. Both take constant time and change only a constant number of pointers, so insertion remains \(O(\log n)\) overall. Red-black trees allow more imbalance than AVL trees but need fewer rotations on insertion, which is why many standard libraries prefer them. Both structures give worst-case logarithmic operations; neither gives average-case \(O(\log n)\) as a separate claim, because the worst-case bound already covers every input.
+Uma rotação simples corrige um desequilíbrio externo e uma rotação dupla corrige um desequilíbrio interno. Ambas levam tempo constante e alteram apenas um número constante de ponteiros, então a inserção permanece \(O(\log n)\) no total. As árvores rubro-negras permitem mais desequilíbrio do que as árvores AVL, mas precisam de menos rotações na inserção, e é por isso que muitas bibliotecas padrão as preferem. Ambas as estruturas oferecem operações logarítmicas no pior caso; nenhuma delas oferece \(O(\log n)\) no caso médio como afirmação separada, porque o limite do pior caso já cobre todas as entradas.
 
-The learner should be able to compute a balance factor, use the minimum-node recurrence and explain why a structural invariant implies a height bound.
+O estudante deve ser capaz de calcular um fator de balanceamento, usar a recorrência do número mínimo de nós e explicar por que um invariante estrutural implica um limite de altura.
 
-## Definition
+## Definição
 
-A height-balanced binary search tree keeps the heights of the two subtrees of every node within a fixed difference. In an AVL tree the balance factor, the height of the right subtree minus the height of the left, is always \(-1\), 0 or 1, and a rotation restores that condition after an insertion or deletion.
+Uma árvore binária de busca balanceada em altura mantém as alturas das duas subárvores de cada nó dentro de uma diferença fixa. Em uma árvore AVL, o fator de balanceamento, a altura da subárvore direita menos a altura da subárvore esquerda, é sempre \(-1\), 0 ou 1, e uma rotação restaura essa condição após uma inserção ou remoção.
 
-## Worked example
+## Exemplo resolvido
 
-Insert 1, 2 and 3 into an empty AVL tree. After 1 and 2 the root 1 has a right child 2 and balance factor \(-1\). Inserting 3 makes 2 the right child of 1 with its own right child 3, so the balance factor of 1 becomes \(-2\). A left rotation at 1 makes 2 the root, with 1 as its left child and 3 as its right child. Every node now has balance factor 0 and the height is 2.
+Insira 1, 2 e 3 em uma árvore AVL vazia. Após 1 e 2, a raiz 1 tem filho direito 2 e fator de balanceamento \(-1\). Inserir 3 faz de 2 o filho direito de 1 com seu próprio filho direito 3, então o fator de balanceamento de 1 passa a ser \(-2\). Uma rotação à esquerda em 1 faz de 2 a raiz, com 1 como filho esquerdo e 3 como filho direito. Agora todo nó tem fator de balanceamento 0 e a altura é 2.
 
-## Derivation
+## Dedução
 
-Let \(N(h)\) be the smallest number of nodes in an AVL tree of height \(h\). To reach height \(h\) with as few nodes as possible, one subtree has height \(h-1\) and the other has height \(h-2\), the smallest heights that still differ by at most one. Including the root,
+Seja \(N(h)\) o menor número de nós em uma árvore AVL de altura \(h\). Para atingir a altura \(h\) com o menor número possível de nós, uma subárvore tem altura \(h-1\) e a outra tem altura \(h-2\), as menores alturas que ainda diferem em no máximo um. Incluindo a raiz,
 
 \[
 N(h) = N(h-1) + N(h-2) + 1, \qquad N(0) = 1, \; N(1) = 2.
 \]
 
-The sequence runs 1, 2, 4, 7, 12, 20. It grows like the Fibonacci numbers: \(N(h) = F_{h+3} - 1\). Since \(F_k\) grows like \(\varphi^k / \sqrt{5}\), a tree with \(n\) nodes has height at most about \(\log_\varphi n\), which is \(1.44 \log_2 n\). A search therefore touches \(O(\log n)\) nodes.
+A sequência é 1, 2, 4, 7, 12, 20. Ela cresce como os números de Fibonacci: \(N(h) = F_{h+3} - 1\). Como \(F_k\) cresce como \(\varphi^k / \sqrt{5}\), uma árvore com \(n\) nós tem altura no máximo cerca de \(\log_\varphi n\), que é \(1.44 \log_2 n\). Uma busca, portanto, percorre \(O(\log n)\) nós.
 
-Each insertion performs at most two rotations to restore the balance, and each rotation is constant work, so insertion and deletion are \(O(\log n)\) once the height is found.
+Cada inserção realiza no máximo duas rotações para restaurar o balanceamento, e cada rotação é trabalho constante, então inserção e remoção são \(O(\log n)\) uma vez encontrada a altura.
 
-### Common mistake
+### Erro comum
 
-Balancing does not make the tree sorted by insertion order; it preserves the search-tree order and only changes the shape. An in-order traversal of the rotated tree is still 1, 2, 3, which is the check that the rotation did not corrupt the ordering.
+O balanceamento não torna a árvore ordenada pela ordem de inserção; ele preserva a ordem da árvore de busca e apenas altera a forma. Um percurso em ordem (in-order) da árvore rotacionada continua sendo 1, 2, 3, o que é a verificação de que a rotação não corrompeu a ordenação.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Binary search trees and Recurrences and divide-and-conquer analysis and applies them to Balanced search trees.
+Esta aula se baseia em Árvores binárias de busca e em Recorrências e análise por divisão e conquista e os aplica a Árvores de busca balanceadas.

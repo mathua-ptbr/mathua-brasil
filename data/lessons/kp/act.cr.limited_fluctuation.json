@@ -1,29 +1,29 @@
 [
   {
-    "label": "Full credibility exposure standard",
-    "section": "Full credibility exposure standard",
+    "label": "Padrão de exposição para credibilidade total",
+    "section": "Padrão de exposição para credibilidade plena",
     "subgoals": [
-      "Derive $n_F=(z/k)^2\\mathrm{cv}^2$ from the normal tolerance condition",
-      "Compute full credibility exposure for given $\\mathrm{cv},k,z$",
-      "Choose the correct two-sided normal quantile for a confidence level"
+      "Deduzir $n_F=(z/k)^2\\mathrm{cv}^2$ a partir da condição de tolerância normal",
+      "Calcular a exposição para credibilidade total dados $\\mathrm{cv},k,z$",
+      "Escolher o quantil normal bilateral correto para um nível de confiança"
     ]
   },
   {
-    "label": "Square-root partial credibility factor",
-    "section": "Square-root partial credibility factor",
+    "label": "Fator de credibilidade parcial com raiz quadrada",
+    "section": "Fator de credibilidade parcial de raiz quadrada",
     "subgoals": [
-      "Compute partial credibility $Z=\\sqrt{n/n_F}$ for $n<n_F$",
-      "Explain why the square root appears in partial credibility",
-      "Check that $Z$ lies between zero and one"
+      "Calcular a credibilidade parcial $Z=\\sqrt{n/n_F}$ para $n<n_F$",
+      "Explicar por que a raiz quadrada aparece na credibilidade parcial",
+      "Verificar que $Z$ está entre zero e um"
     ]
   },
   {
-    "label": "Credibility-weighted claim estimate",
-    "section": "Credibility-weighted claim estimate",
+    "label": "Estimativa de sinistros ponderada pela credibilidade",
+    "section": "Estimativa de sinistro ponderada pela credibilidade",
     "subgoals": [
-      "Form the credibility-weighted estimate $Z\\bar X+(1-Z)\\mu_0$",
-      "Compute a weighted estimate from $Z$, observed mean and prior mean",
-      "Explain how increasing $n$ shifts weight from prior to experience"
+      "Formar a estimativa ponderada pela credibilidade $Z\\bar X+(1-Z)\\mu_0$",
+      "Calcular uma estimativa ponderada a partir de $Z$, da média observada e da média a priori",
+      "Explicar como o aumento de $n$ desloca o peso da priori para a experiência"
     ]
   }
 ]

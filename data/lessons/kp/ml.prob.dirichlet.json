@@ -1,29 +1,29 @@
 [
   {
-    "label": "The parameter vector",
-    "section": "The parameter vector",
+    "label": "O vetor de parâmetros",
+    "section": "O vetor de parâmetros",
     "subgoals": [
-      "Count the parameters",
-      "Sum the concentration",
-      "Read a component"
+      "Contar os parâmetros",
+      "Somar a concentração",
+      "Ler uma componente"
     ]
   },
   {
-    "label": "The mean",
-    "section": "The mean",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Compute the mean",
-      "Check the sum",
-      "Interpret concentration"
+      "Calcular a média",
+      "Verificar a soma",
+      "Interpretar a concentração"
     ]
   },
   {
-    "label": "Conjugacy",
-    "section": "Conjugacy",
+    "label": "Conjugação",
+    "section": "Conjugação",
     "subgoals": [
-      "Add the counts",
-      "Keep the family",
-      "Update the concentration"
+      "Somar as contagens",
+      "Manter a família",
+      "Atualizar a concentração"
     ]
   }
 ]

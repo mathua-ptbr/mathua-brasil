@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convexity and averages",
-    "section": "Convexity and averages",
+    "label": "Convexidade e médias",
+    "section": "Convexidade e médias",
     "subgoals": [
-      "State convexity through a chord",
-      "Test a quadratic at its midpoint",
-      "Compare the two sides"
+      "Enunciar a convexidade por meio de uma corda",
+      "Testar uma função quadrática em seu ponto médio",
+      "Comparar os dois lados"
     ]
   },
   {
-    "label": "The integral form",
-    "section": "The integral form",
+    "label": "A forma integral",
+    "section": "A forma integral",
     "subgoals": [
-      "Write the integral form",
-      "Compute the mean of the variable",
-      "Compare the function of the mean with the mean of the function"
+      "Escrever a forma integral",
+      "Calcular a média da variável",
+      "Comparar a função da média com a média da função"
     ]
   },
   {
-    "label": "The gap for a square",
-    "section": "The gap for a square",
+    "label": "A diferença para um quadrado",
+    "section": "A diferença para um quadrado",
     "subgoals": [
-      "Read the gap as a variance",
-      "Compute it for a uniform interval",
-      "Say when the gap vanishes"
+      "Interpretar a diferença como uma variância",
+      "Calculá-la para um intervalo uniforme",
+      "Dizer quando a diferença se anula"
     ]
   }
 ]

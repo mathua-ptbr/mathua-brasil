@@ -1,21 +1,21 @@
-# Brent's method
+# Método de Brent
 
-Brent's method finds a root inside a bracket by combining three ideas: bisection for safety, the secant method for speed, and inverse quadratic interpolation for a better guess. It keeps the guarantee of bisection while often converging much faster.
+O método de Brent encontra uma raiz dentro de um intervalo que contém a raiz combinando três ideias: a bissecção pela segurança, o método da secante pela velocidade e a interpolação quadrática inversa para obter uma estimativa melhor. Ele mantém a garantia da bissecção enquanto costuma convergir muito mais rápido.
 
-## A bracket is a promise
+## Um intervalo que contém a raiz é uma promessa
 
-A bracket is an interval whose endpoints give function values of opposite sign. By the intermediate value theorem, a continuous function has at least one root inside. Every step of Brent's method keeps a valid bracket, so the root cannot be lost.
+Um intervalo que contém a raiz é um intervalo cujos extremos fornecem valores da função com sinais opostos. Pelo teorema do valor intermediário, uma função contínua tem pelo menos uma raiz em seu interior. Cada passo do método de Brent mantém um intervalo válido que contém a raiz, de modo que a raiz não pode ser perdida.
 
-Bisection halves the bracket each time. After \(n\) steps the width is the original width divided by \(2^n\). That is slow but certain, and it is the fallback whenever the faster step looks unreliable.
+A bissecção divide o intervalo pela metade a cada vez. Após \(n\) passos, a largura é a largura original dividida por \(2^n\). Isso é lento, mas certo, e é o recurso de reserva sempre que o passo mais rápido parece pouco confiável.
 
-## Interpolation when it is safe
+## Interpolação quando é seguro
 
-The secant method draws a line through two points and uses its intercept as the next guess. Inverse quadratic interpolation fits a quadratic through three points and solves it for \(x\) as a function of \(y\). When the points are well placed, these steps jump close to the root.
+O método da secante traça uma reta por dois pontos e usa sua interseção com o eixo como próxima estimativa. A interpolação quadrática inversa ajusta uma parábola por três pontos e a resolve para \(x\) em função de \(y\). Quando os pontos estão bem posicionados, esses passos saltam para perto da raiz.
 
-The danger is an extrapolated point outside the bracket or too close to an endpoint. Brent's method checks the proposed point and rejects it if it would break the bracket or fail to shrink the interval enough. Safety is checked before speed is used.
+O perigo é um ponto extrapolado fora do intervalo que contém a raiz ou muito próximo de um extremo. O método de Brent verifica o ponto proposto e o rejeita se ele quebrar o intervalo ou não reduzir o intervalo o suficiente. A segurança é verificada antes de se usar a velocidade.
 
-## The bisection fallback
+## O recurso de reserva da bissecção
 
-When interpolation is rejected, the method takes a bisection step. That step is slower, but it guarantees progress. The alternation between fast interpolation and safe bisection is why Brent's method is a default choice in numerical libraries.
+Quando a interpolação é rejeitada, o método dá um passo de bissecção. Esse passo é mais lento, mas garante progresso. A alternância entre interpolação rápida e bissecção segura é o motivo pelo qual o método de Brent é uma escolha padrão em bibliotecas numéricas.
 
-The worst case is linear convergence, order one, because the fallback only halves the interval. The typical case is superlinear, often close to the secant method. The guarantee is what matters: the bracket shrinks every step and the root is never abandoned.
+O pior caso é a convergência linear, de ordem um, porque o recurso de reserva apenas divide o intervalo pela metade. O caso típico é superlinear, muitas vezes próximo ao do método da secante. A garantia é o que importa: o intervalo que contém a raiz encolhe a cada passo e a raiz nunca é abandonada.

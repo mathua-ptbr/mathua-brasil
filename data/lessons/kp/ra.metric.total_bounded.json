@@ -1,29 +1,29 @@
 [
   {
-    "label": "Balls of radius epsilon",
-    "section": "Balls of radius epsilon",
+    "label": "Bolas de raio épsilon",
+    "section": "Bolas de raio épsilon",
     "subgoals": [
-      "Explain the main idea of balls of radius epsilon.",
-      "Apply the result in balls of radius epsilon to a concrete example.",
-      "Recognise a common mistake involving balls of radius epsilon."
+      "Explicar a ideia principal das bolas de raio épsilon.",
+      "Aplicar o resultado das bolas de raio épsilon a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo bolas de raio épsilon."
     ]
   },
   {
-    "label": "Total boundedness and compactness",
-    "section": "Total boundedness and compactness",
+    "label": "Limitação total e compacidade",
+    "section": "Limitação total e compacidade",
     "subgoals": [
-      "Explain the main idea of total boundedness and compactness.",
-      "Apply the result in total boundedness and compactness to a concrete example.",
-      "Recognise a common mistake involving total boundedness and compactness."
+      "Explicar a ideia principal da limitação total e da compacidade.",
+      "Aplicar o resultado da limitação total e da compacidade a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo limitação total e compacidade."
     ]
   },
   {
-    "label": "Finite nets",
-    "section": "Finite nets",
+    "label": "Redes finitas",
+    "section": "Redes finitas",
     "subgoals": [
-      "Explain the main idea of finite nets.",
-      "Apply the result in finite nets to a concrete example.",
-      "Recognise a common mistake involving finite nets."
+      "Explicar a ideia principal das redes finitas.",
+      "Aplicar o resultado das redes finitas a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo redes finitas."
     ]
   }
 ]

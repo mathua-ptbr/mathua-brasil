@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Count from 0 along equally spaced points",
-      "Extend left to negatives only via Z",
-      "Separate discrete N from dense Q and R"
+      "Contar a partir de 0 ao longo de pontos igualmente espaçados",
+      "Estender à esquerda para os negativos apenas via Z",
+      "Separar o discreto N do denso Q e R"
     ]
   },
   {
-    "label": "The Peano axioms",
-    "section": "The Peano axioms",
+    "label": "Os axiomas de Peano",
+    "section": "Os axiomas de Peano",
     "subgoals": [
-      "Seed with 0 via axiom P1",
-      "Close under successor S(n) via P2",
-      "Force minimality through the induction axiom P5"
+      "Iniciar com 0 pelo axioma P1",
+      "Fechar sob o sucessor S(n) por P2",
+      "Forçar a minimalidade pelo axioma da indução P5"
     ]
   },
   {
-    "label": "Set-theoretic construction",
-    "section": "Set-theoretic construction",
+    "label": "Construção conjuntista",
+    "section": "Construção conjuntista",
     "subgoals": [
-      "Identify 0 with the empty set",
-      "Build S(n) = n u {n} for 1 = {0}, 2 = {0, 1}",
-      "Test the von Neumann model against P1-P5"
+      "Identificar 0 com o conjunto vazio",
+      "Construir S(n) = n u {n} para 1 = {0}, 2 = {0, 1}",
+      "Testar o modelo de von Neumann contra P1-P5"
     ]
   }
 ]

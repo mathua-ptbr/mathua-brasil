@@ -1,29 +1,29 @@
 [
   {
-    "label": "Latent assignments",
-    "section": "Latent assignments",
+    "label": "Atribuições latentes",
+    "section": "Atribuições latentes",
     "subgoals": [
-      "Explain the main idea of latent assignments",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal das atribuições latentes",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "The maximization step",
-    "section": "The maximization step",
+    "label": "O passo de maximização",
+    "section": "O passo de maximização",
     "subgoals": [
-      "Explain the main idea of the maximization step",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal do passo de maximização",
+      "Aplicá-lo a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Counting parameters",
-    "section": "Counting parameters",
+    "label": "Contagem de parâmetros",
+    "section": "Contagem de parâmetros",
     "subgoals": [
-      "Explain the main idea of counting parameters",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da contagem de parâmetros",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

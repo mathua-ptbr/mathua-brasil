@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Killing form and semisimple Lie algebras using the trace form of the adjoint representation and Cartan's criterion",
-      "Identify the ambient space, dimension and edge conditions in the trace form of the adjoint representation and Cartan's criterion",
-      "Distinguish the intrinsic notion in Killing form and semisimple Lie algebras from a coordinate description"
+      "Enunciar a definição de forma de Killing e de álgebras de Lie semissimples usando a forma traço da representação adjunta e o critério de Cartan",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno na forma traço da representação adjunta e no critério de Cartan",
+      "Distinguir a noção intrínseca em forma de Killing e álgebras de Lie semissimples de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Killing form and semisimple Lie algebras with every hypothesis on the trace form of the adjoint representation and Cartan's criterion",
-      "Reconstruct the proof step for the trace form of the adjoint representation and Cartan's criterion in Killing form and semisimple Lie algebras",
-      "Locate where each hypothesis on the trace form of the adjoint representation and Cartan's criterion is used in the proof"
+      "Enunciar o teorema para forma de Killing e álgebras de Lie semissimples com todas as hipóteses sobre a forma traço da representação adjunta e o critério de Cartan",
+      "Reconstruir o passo da demonstração para a forma traço da representação adjunta e o critério de Cartan em forma de Killing e álgebras de Lie semissimples",
+      "Localizar onde cada hipótese sobre a forma traço da representação adjunta e o critério de Cartan é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Killing form and semisimple Lie algebras step by step",
-      "Test a limiting case or counterexample for the trace form of the adjoint representation and Cartan's criterion",
-      "Correct the misconception about the trace form of the adjoint representation and Cartan's criterion with explicit conditions"
+      "Realizar o cálculo resolvido para forma de Killing e álgebras de Lie semissimples passo a passo",
+      "Testar um caso limite ou contraexemplo para a forma traço da representação adjunta e o critério de Cartan",
+      "Corrigir o equívoco sobre a forma traço da representação adjunta e o critério de Cartan com condições explícitas"
     ]
   }
 ]

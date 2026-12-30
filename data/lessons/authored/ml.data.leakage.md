@@ -1,19 +1,19 @@
-# Data leakage
+# Vazamento de dados
 
-Data leakage studies data leakage lets information from the test set influence training and inflates estimates of performance. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Os estudos de vazamento de dados mostram que o vazamento de dados permite que informações do conjunto de teste influenciem o treinamento e inflem as estimativas de desempenho. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Leakage
+## Vazamento
 
-Leakage starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O vazamento parte dos objetos que o definem. Identifique o que é dado, enuncie a relação que o rege e verifique as hipóteses antes de substituir números.
 
-## Contaminated features
+## Atributos contaminados
 
-Contaminated features carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Os atributos contaminados realizam o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Train-test separation
+## Separação entre treino e teste
 
-Train-test separation interprets the result and checks it against the definition. Compare with a second example and state what the answer means in data leakage.
+A separação entre treino e teste interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e enuncie o que a resposta significa em vazamento de dados.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The product",
-    "section": "The product",
+    "label": "O produto",
+    "section": "O produto",
     "subgoals": [
-      "Difference the residual",
-      "Scale the step",
-      "Avoid forming the matrix"
+      "Diferenciar o resíduo",
+      "Escalar o passo",
+      "Evitar formar a matriz"
     ]
   },
   {
-    "label": "The forcing term",
-    "section": "The forcing term",
+    "label": "O termo forçante",
+    "section": "O termo de forçamento",
     "subgoals": [
-      "Tighten with convergence",
-      "Allow inexact steps",
-      "Avoid oversolving"
+      "Apertar com a convergência",
+      "Permitir passos inexatos",
+      "Evitar resolver em excesso"
     ]
   },
   {
-    "label": "Preconditioning",
-    "section": "Preconditioning",
+    "label": "Pré-condicionamento",
+    "section": "Pré-condicionamento",
     "subgoals": [
-      "Build a cheap inverse",
-      "Accelerate the Krylov solve",
-      "Watch for stalling"
+      "Construir um inverso barato",
+      "Acelerar a resolução de Krylov",
+      "Ficar atento a estagnação"
     ]
   }
 ]

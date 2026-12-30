@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Differentiate a negative power",
-      "Read the coefficient",
-      "Raise the exponent"
+      "Derivar uma potência negativa",
+      "Ler o coeficiente",
+      "Elevar o expoente"
     ]
   },
   {
-    "label": "At a point",
-    "section": "At a point",
+    "label": "Em um ponto",
+    "section": "Em um ponto",
     "subgoals": [
-      "Evaluate the denominator",
-      "Square the point",
-      "Fix the sign"
+      "Calcular o denominador",
+      "Elevar o ponto ao quadrado",
+      "Corrigir o sinal"
     ]
   },
   {
-    "label": "The quotient link",
-    "section": "The quotient link",
+    "label": "A ligação com o quociente",
+    "section": "A ligação com o quociente",
     "subgoals": [
-      "Apply the quotient rule",
-      "Keep the numerator negative",
-      "Square the denominator"
+      "Aplicar a regra do quociente",
+      "Manter o numerador negativo",
+      "Elevar o denominador ao quadrado"
     ]
   }
 ]

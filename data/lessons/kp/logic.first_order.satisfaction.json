@@ -1,29 +1,29 @@
 [
   {
-    "label": "Recursive Tarski clauses for atomic and Boolean formulas",
-    "section": "Recursive Tarski clauses for atomic and Boolean formulas",
+    "label": "Cláusulas recursivas de Tarski para fórmulas atômicas e booleanas",
+    "section": "Cláusulas recursivas de Tarski para fórmulas atômicas e booleanas",
     "subgoals": [
-      "Evaluate atomic equality and relation formulas in a finite structure under a specified assignment",
-      "Count satisfying assignments for Boolean combinations of atomic formulas over a finite domain",
-      "Verify that Tarski recursion is well-defined using unique readability of formulas"
+      "Calcular o valor de fórmulas atômicas de igualdade e de relação em uma estrutura finita sob uma atribuição especificada",
+      "Contar as atribuições que satisfazem combinações booleanas de fórmulas atômicas sobre um domínio finito",
+      "Verificar que a recursão de Tarski está bem definida usando a leitura única das fórmulas"
     ]
   },
   {
-    "label": "Quantifier clauses and truth of sentences",
-    "section": "Quantifier clauses and truth of sentences",
+    "label": "Cláusulas dos quantificadores e verdade de sentenças",
+    "section": "Cláusulas dos quantificadores e verdade de sentenças",
     "subgoals": [
-      "Determine the truth value of a first-order sentence in a finite graph, order or modular structure",
-      "Apply the Coincidence Theorem to prove that sentence truth does not depend on the ambient assignment",
-      "Distinguish universal validity of an open formula from truth of a closed sentence"
+      "Determinar o valor-verdade de uma sentença de primeira ordem em um grafo finito, em uma ordem ou em uma estrutura modular",
+      "Aplicar o Teorema da Coincidência para provar que a verdade de uma sentença não depende da atribuição ambiente",
+      "Distinguir a validade universal de uma fórmula aberta da verdade de uma sentença fechada"
     ]
   },
   {
-    "label": "Satisfaction sets and quantifier alternation on finite models",
-    "section": "Satisfaction sets and quantifier alternation on finite models",
+    "label": "Conjuntos de satisfação e alternância de quantificadores em modelos finitos",
+    "section": "Conjuntos de satisfação e alternância de quantificadores em modelos finitos",
     "subgoals": [
-      "Compute the cardinality of the satisfaction set of a relational or arithmetic formula in a finite model",
-      "Contrast the witness dependence of forall-exists sentences against exists-forall sentences",
-      "Apply the Formula Substitution Theorem while verifying the free-for side condition"
+      "Calcular a cardinalidade do conjunto de satisfação de uma fórmula relacional ou aritmética em um modelo finito",
+      "Contrastar a dependência da testemunha em sentenças para-todo-existe com sentenças existe-para-todo",
+      "Aplicar o Teorema da Substituição de Fórmulas ao verificar a condição lateral de livre para"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partitions and variation",
-    "section": "Partitions and variation",
+    "label": "Partições e variação",
+    "section": "Partições e variação",
     "subgoals": [
-      "Explain the main idea of partitions and variation.",
-      "Apply the result in partitions and variation to a concrete example.",
-      "Recognise a common mistake involving partitions and variation."
+      "Explicar a ideia principal de partições e variação.",
+      "Aplicar o resultado de partições e variação a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo partições e variação."
     ]
   },
   {
-    "label": "Monotone functions",
-    "section": "Monotone functions",
+    "label": "Funções monótonas",
+    "section": "Funções monótonas",
     "subgoals": [
-      "Explain the main idea of monotone functions.",
-      "Apply the result in monotone functions to a concrete example.",
-      "Recognise a common mistake involving monotone functions."
+      "Explicar a ideia principal de funções monótonas.",
+      "Aplicar o resultado de funções monótonas a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo funções monótonas."
     ]
   },
   {
-    "label": "Algebra of variation",
-    "section": "Algebra of variation",
+    "label": "Álgebra da variação",
+    "section": "Álgebra da variação",
     "subgoals": [
-      "Explain the main idea of algebra of variation.",
-      "Apply the result in algebra of variation to a concrete example.",
-      "Recognise a common mistake involving algebra of variation."
+      "Explicar a ideia principal da álgebra da variação.",
+      "Aplicar o resultado da álgebra da variação a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo a álgebra da variação."
     ]
   }
 ]

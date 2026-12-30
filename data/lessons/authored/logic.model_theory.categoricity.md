@@ -1,49 +1,49 @@
-# Categoricity in cardinalities
+# Categoricidade em cardinalidades
 
-By the Lowenheim-Skolem theorem, no first-order theory with an infinite model can have a unique model up to isomorphism across all cardinalities. The sharpest structural uniqueness first-order logic can achieve is **$\kappa$-categoricity**: having a unique model of cardinality $\kappa$ up to isomorphism. Categoricity tightly governs completeness (via the Los-Vaught test) and exhibits one of the deepest miracles of modern model theory—Morley's Categoricity Theorem, which shows that categoricity in a single uncountable cardinal forces categoricity in *every* uncountable cardinal.
+Pelo teorema de Löwenheim-Skolem, nenhuma teoria de primeira ordem com um modelo infinito pode ter um modelo único a menos de isomorfismo em todas as cardinalidades. A unicidade estrutural mais forte que a lógica de primeira ordem pode alcançar é a **$\kappa$-categoricidade**: ter um modelo único de cardinalidade $\kappa$ a menos de isomorfismo. A categoricidade governa rigidamente a completude (por meio do teste de Łoś-Vaught) e exibe um dos milagres mais profundos da teoria dos modelos moderna — o Teorema da Categoricidade de Morley, que mostra que a categoricidade em uma única cardinalidade não enumerável força a categoricidade em *toda* cardinalidade não enumerável.
 
-## kappa-categoricity and the Los-Vaught completeness test
+## Categoricidade em kappa e o teste de completude de Łoś-Vaught
 
-A theory $T$ is **$\kappa$-categorical** (for a cardinal $\kappa$) if all models of $T$ of cardinality $\kappa$ are isomorphic to one another. The **Los-Vaught test** turns categoricity into a completeness criterion: if $T$ is a theory in a countable language with no finite models and $T$ is $\kappa$-categorical for some infinite cardinal $\kappa$, then $T$ is **complete**. Intuitively, if some sentence $\sigma$ were independent of $T$, both $T \cup \{\sigma\}$ and $T \cup \{\neg\sigma\}$ would have infinite models, hence models of size $\kappa$ by Lowenheim-Skolem, contradicting $\kappa$-categoricity.
+Uma teoria $T$ é **$\kappa$-categórica** (para uma cardinalidade $\kappa$) se todos os modelos de $T$ de cardinalidade $\kappa$ são isomorfos entre si. O **teste de Łoś-Vaught** transforma a categoricidade em um critério de completude: se $T$ é uma teoria em uma linguagem enumerável sem modelos finitos e $T$ é $\kappa$-categórica para alguma cardinalidade infinita $\kappa$, então $T$ é **completa**. Intuitivamente, se alguma sentença $\sigma$ fosse independente de $T$, tanto $T \cup \{\sigma\}$ quanto $T \cup \{\neg\sigma\}$ teriam modelos infinitos, logo modelos de tamanho $\kappa$ por Löwenheim-Skolem, contradizendo a $\kappa$-categoricidade.
 
-## Countable categoricity and Ryll-Nardzewski's theorem
+## Categoricidade enumerável e o teorema de Ryll-Nardzewski
 
-A theory $T$ in a countable language is **$\aleph_0$-categorical** (countably categorical) when all its countable models are isomorphic. Examples include DLO (by Cantor's back-and-forth theorem), the theory of an infinite set with equality only, and the theory of infinite vector spaces over a finite field $\mathbb{F}_q$. The **Ryll-Nardzewski theorem** characterizes $\aleph_0$-categoricity completely: a complete theory $T$ with infinite models is $\aleph_0$-categorical iff for every $n \ge 1$, the number of $n$-types $|S_n(T)|$ is finite (equivalently, there are only finitely many inequivalent formulas in $n$ free variables modulo $T$).
+Uma teoria $T$ em uma linguagem enumerável é **$\aleph_0$-categórica** (categórica enumerável) quando todos os seus modelos enumeráveis são isomorfos. Exemplos incluem a DLO (pelo teorema de ida e volta de Cantor), a teoria de um conjunto infinito apenas com igualdade e a teoria de espaços vetoriais infinitos sobre um corpo finito $\mathbb{F}_q$. O **teorema de Ryll-Nardzewski** caracteriza completamente a $\aleph_0$-categoricidade: uma teoria completa $T$ com modelos infinitos é $\aleph_0$-categórica se, e somente se, para todo $n \ge 1$, o número de $n$-tipos $|S_n(T)|$ é finito (equivalentemente, há apenas finitas fórmulas não equivalentes em $n$ variáveis livres módulo $T$).
 
-## Uncountable categoricity and Morley's theorem
+## Categoricidade não enumerável e o teorema de Morley
 
-Uncountable categoricity behaves very differently from $\aleph_0$-categoricity. The theory $\mathrm{ACF}_0$ of algebraically closed fields of characteristic 0 is *not* $\aleph_0$-categorical (its countable models are classified by transcendence degree $0, 1, 2, \dots, \aleph_0$, giving $\aleph_0$ non-isomorphic countable models), yet it is **$\kappa$-categorical for every uncountable $\kappa$** because any uncountable model has transcendence degree $\kappa$. Michael Morley proved in 1965 that this dichotomy is universal: for any countable complete theory $T$, if $T$ is $\kappa$-categorical for *some* uncountable cardinal $\kappa$, then $T$ is $\lambda$-categorical for *every* uncountable cardinal $\lambda$.
+A categoricidade não enumerável comporta-se de modo muito diferente da $\aleph_0$-categoricidade. A teoria $\mathrm{ACF}_0$ dos corpos algebricamente fechados de característica 0 *não* é $\aleph_0$-categórica (seus modelos enumeráveis são classificados pelo grau de transcendência $0, 1, 2, \dots, \aleph_0$, dando $\aleph_0$ modelos enumeráveis não isomorfos), mas é **$\kappa$-categórica para toda $\kappa$ não enumerável** porque qualquer modelo não enumerável tem grau de transcendência $\kappa$. Michael Morley provou em 1965 que essa dicotomia é universal: para qualquer teoria completa enumerável $T$, se $T$ é $\kappa$-categórica para *alguma* cardinalidade não enumerável $\kappa$, então $T$ é $\lambda$-categórica para *toda* cardinalidade não enumerável $\lambda$.
 
-## Definition
+## Definição
 
-Let $T$ be a first-order theory in a language $\mathcal{L}$ and let $\kappa$ be a cardinal.
-1. $T$ is **$\kappa$-categorical** iff $T$ has a model of cardinality $\kappa$ and whenever $\mathcal{M}, \mathcal{N} \models T$ satisfy $|M| = |N| = \kappa$, we have $\mathcal{M} \cong \mathcal{N}$.
-2. The **spectrum function** $I(T, \kappa)$ is the number of isomorphism types of models of $T$ of cardinality $\kappa$; thus $T$ is $\kappa$-categorical iff $I(T, \kappa) = 1$.
+Seja $T$ uma teoria de primeira ordem em uma linguagem $\mathcal{L}$ e seja $\kappa$ uma cardinalidade.
+1. $T$ é **$\kappa$-categórica** se, e somente se, $T$ tem um modelo de cardinalidade $\kappa$ e, sempre que $\mathcal{M}, \mathcal{N} \models T$ satisfazem $|M| = |N| = \kappa$, temos $\mathcal{M} \cong \mathcal{N}$.
+2. A **função espectro** $I(T, \kappa)$ é o número de tipos de isomorfismo de modelos de $T$ de cardinalidade $\kappa$; assim, $T$ é $\kappa$-categórica se, e somente se, $I(T, \kappa) = 1$.
 
-## Theorem
+## Teorema
 
-**Los-Vaught Test.** Let $\mathcal{L}$ be a first-order language and $T$ a satisfiable $\mathcal{L}$-theory with no finite models. If $T$ is $\kappa$-categorical for some infinite cardinal $\kappa \ge |\mathcal{L}|$, then $T$ is complete.
+**Teste de Łoś-Vaught.** Seja $\mathcal{L}$ uma linguagem de primeira ordem e $T$ uma $\mathcal{L}$-teoria satisfatível sem modelos finitos. Se $T$ é $\kappa$-categórica para alguma cardinalidade infinita $\kappa \ge |\mathcal{L}|$, então $T$ é completa.
 
-## Proof
+## Demonstração
 
-Suppose for contradiction that $T$ is not complete. Then there exists an $\mathcal{L}$-sentence $\sigma$ such that neither $T \models \sigma$ nor $T \models \neg\sigma$. Hence both $T_1 = T \cup \{\sigma\}$ and $T_2 = T \cup \{\neg\sigma\}$ are satisfiable; pick models $\mathcal{M}_1 \models T_1$ and $\mathcal{M}_2 \models T_2$. Because $T$ has no finite models, both $\mathcal{M}_1$ and $\mathcal{M}_2$ are infinite. Applying either the Downward or Upward Lowenheim-Skolem theorem (using $\kappa \ge |\mathcal{L}| + \aleph_0$) to each structure yields $\mathcal{N}_1 \equiv \mathcal{M}_1$ and $\mathcal{N}_2 \equiv \mathcal{M}_2$ with $|N_1| = |N_2| = \kappa$. Since $\mathcal{N}_1, \mathcal{N}_2 \models T$ both have cardinality $\kappa$, $\kappa$-categoricity gives $\mathcal{N}_1 \cong \mathcal{N}_2$, hence $\mathcal{N}_1 \equiv \mathcal{N}_2$. Yet $\mathcal{N}_1 \models \sigma$ while $\mathcal{N}_2 \models \neg\sigma$, a contradiction. Therefore $T$ is complete.
+Suponha, por contradição, que $T$ não é completa. Então existe uma $\mathcal{L}$-sentença $\sigma$ tal que nem $T \models \sigma$ nem $T \models \neg\sigma$. Logo, tanto $T_1 = T \cup \{\sigma\}$ quanto $T_2 = T \cup \{\neg\sigma\}$ são satisfatíveis; escolha modelos $\mathcal{M}_1 \models T_1$ e $\mathcal{M}_2 \models T_2$. Como $T$ não tem modelos finitos, tanto $\mathcal{M}_1$ quanto $\mathcal{M}_2$ são infinitos. Aplicando o teorema de Löwenheim-Skolem descendente ou ascendente (usando $\kappa \ge |\mathcal{L}| + \aleph_0$) a cada estrutura, obtemos $\mathcal{N}_1 \equiv \mathcal{M}_1$ e $\mathcal{N}_2 \equiv \mathcal{M}_2$ com $|N_1| = |N_2| = \kappa$. Como $\mathcal{N}_1, \mathcal{N}_2 \models T$ têm ambos cardinalidade $\kappa$, a $\kappa$-categoricidade dá $\mathcal{N}_1 \cong \mathcal{N}_2$, logo $\mathcal{N}_1 \equiv \mathcal{N}_2$. No entanto, $\mathcal{N}_1 \models \sigma$ enquanto $\mathcal{N}_2 \models \neg\sigma$, uma contradição. Portanto, $T$ é completa.
 
-## Worked example
+## Exemplo resolvido
 
-Analyze the four categoricity patterns of countable complete theories and compute finite $n$-type counts under Ryll-Nardzewski.
-1. **Infinite pure set** ($\mathcal{L} = \emptyset$): categorical in $\aleph_0$ and all uncountable $\kappa$. Two $n$-tuples have the same type iff they share the same equality partition, so $|S_n(T)| = B_n$, the $n$-th Bell number (for $n = 3$, $B_3 = 5$: all equal, three 2+1 splits and all distinct).
-2. **DLO** ($\mathcal{L} = \{<\}$): $\aleph_0$-categorical ($I(\mathrm{DLO}, \aleph_0) = 1$) but not $\aleph_1$-categorical ($I(\mathrm{DLO}, 2^{\aleph_0}) = 2^{2^{\aleph_0}}$). On $n$ variables, a complete $n$-type specifies an ordered partition (weak ordering), giving $F_n$ ordered Bell numbers ($F_2 = 3$: $x_1 < x_2$, $x_1 = x_2$, $x_2 < x_1$; $F_3 = 13$).
-3. **$\mathrm{ACF}_0$**: not $\aleph_0$-categorical ($I(\mathrm{ACF}_0, \aleph_0) = \aleph_0$), but $\kappa$-categorical for every uncountable $\kappa$.
-4. **$\mathrm{Th}(\mathbb{Z}, S)$** with successor only: not $\aleph_0$-categorical (counted by number of $\mathbb{Z}$-chains: $1, 2, \dots, \aleph_0$), yet $\kappa$-categorical for every uncountable $\kappa$ (every model of size $\kappa > \aleph_0$ is a union of $\kappa$ disjoint $\mathbb{Z}$-chains).
+Analise os quatro padrões de categoricidade de teorias completas enumeráveis e calcule contagens finitas de $n$-tipos sob Ryll-Nardzewski.
+1. **Conjunto puro infinito** ($\mathcal{L} = \emptyset$): categórica em $\aleph_0$ e em toda $\kappa$ não enumerável. Duas $n$-uplas têm o mesmo tipo se, e somente se, compartilham a mesma partição de igualdade, então $|S_n(T)| = B_n$, o $n$-ésimo número de Bell (para $n = 3$, $B_3 = 5$: todos iguais, três divisões 2+1 e todos distintos).
+2. **DLO** ($\mathcal{L} = \{<\}$): $\aleph_0$-categórica ($I(\mathrm{DLO}, \aleph_0) = 1$), mas não $\aleph_1$-categórica ($I(\mathrm{DLO}, 2^{\aleph_0}) = 2^{2^{\aleph_0}}$). Em $n$ variáveis, um $n$-tipo completo especifica uma partição ordenada (ordem fraca), dando $F_n$ números de Bell ordenados ($F_2 = 3$: $x_1 < x_2$, $x_1 = x_2$, $x_2 < x_1$; $F_3 = 13$).
+3. **$\mathrm{ACF}_0$**: não $\aleph_0$-categórica ($I(\mathrm{ACF}_0, \aleph_0) = \aleph_0$), mas $\kappa$-categórica para toda $\kappa$ não enumerável.
+4. **$\mathrm{Th}(\mathbb{Z}, S)$** apenas com sucessor: não $\aleph_0$-categórica (contada pelo número de $\mathbb{Z}$-cadeias: $1, 2, \dots, \aleph_0$), mas $\kappa$-categórica para toda $\kappa$ não enumerável (todo modelo de tamanho $\kappa > \aleph_0$ é uma união de $\kappa$ $\mathbb{Z}$-cadeias disjuntas).
 
-## Counterexample
+## Contraexemplo
 
-The **"no finite models"** hypothesis in the Los-Vaught test is indispensable. Let $T$ be the theory of an equivalence relation in which every class has size 2, or even simpler, the empty theory $T = \emptyset$ in the empty language $\mathcal{L} = \emptyset$ with equality only. Every two models of $T$ of cardinality $\aleph_0$ are isomorphic (any bijection is an isomorphism), so $T$ is $\aleph_0$-categorical (and $\kappa$-categorical for every $\kappa$). Yet $T$ is *not* complete, because it has finite models of size 1, 2, 3 and so on—so $\exists x\,\exists y\,(x \neq y)$ is independent of $T$.
+A hipótese **"sem modelos finitos"** no teste de Łoś-Vaught é indispensável. Seja $T$ a teoria de uma relação de equivalência na qual toda classe tem tamanho 2, ou ainda mais simplesmente, a teoria vazia $T = \emptyset$ na linguagem vazia $\mathcal{L} = \emptyset$ apenas com igualdade. Quaisquer dois modelos de $T$ de cardinalidade $\aleph_0$ são isomorfos (qualquer bijeção é um isomorfismo), então $T$ é $\aleph_0$-categórica (e $\kappa$-categórica para toda $\kappa$). No entanto, $T$ *não* é completa, porque tem modelos finitos de tamanho 1, 2, 3 e assim por diante — logo $\exists x\,\exists y\,(x \neq y)$ é independente de $T$.
 
-### Common mistake
+### Erro comum
 
-Students often guess that $\aleph_0$-categoricity implies uncountable categoricity (or vice versa). In fact all four combinations occur: pure sets (both), DLO ($\aleph_0$ only), $\mathrm{ACF}_0$ (uncountable only) and $\mathrm{Th}(\mathbb{Z}, +, <)$ (neither).
+Os estudantes frequentemente supõem que a $\aleph_0$-categoricidade implica a categoricidade não enumerável (ou vice-versa). De fato, todas as quatro combinações ocorrem: conjuntos puros (ambas), DLO (apenas $\aleph_0$), $\mathrm{ACF}_0$ (apenas não enumerável) e $\mathrm{Th}(\mathbb{Z}, +, <)$ (nenhuma).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Elementary equivalence and Countable and uncountable sets.
+Esta lição baseia-se em Equivalência elementar e Conjuntos enumeráveis e não enumeráveis.

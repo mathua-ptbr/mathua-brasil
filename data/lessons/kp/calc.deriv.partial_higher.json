@@ -1,29 +1,29 @@
 [
   {
-    "label": "Second partials",
-    "section": "Higher-order partial derivatives",
+    "label": "Derivadas parciais de segunda ordem",
+    "section": "Derivadas parciais de ordem superior",
     "subgoals": [
-      "Differentiate fx again for fxx",
-      "Differentiate fy again for fyy",
-      "Check x^3 y^2 both ways"
+      "Derivar fx novamente para obter fxx",
+      "Derivar fy novamente para obter fyy",
+      "Verificar x^3 y^2 pelos dois caminhos"
     ]
   },
   {
-    "label": "Mixed partials",
-    "section": "Higher-order partial derivatives",
+    "label": "Derivadas parciais mistas",
+    "section": "Derivadas parciais de ordem superior",
     "subgoals": [
-      "Cross-differentiate for fxy",
-      "Mind the order of variables",
-      "Check x^2 y gives 2x"
+      "Derivar cruzado para obter fxy",
+      "Atentar à ordem das variáveis",
+      "Verificar que x^2 y dá 2x"
     ]
   },
   {
-    "label": "Worked higher partials",
-    "section": "Example 1",
+    "label": "Derivadas parciais de ordem superior resolvidas",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Compute every second partial of the worked example",
-      "Cross-check fxy against fyx",
-      "Confirm sin(x)cos(y) signs"
+      "Calcular todas as derivadas parciais de segunda ordem do exemplo resolvido",
+      "Conferir fxy com fyx",
+      "Confirmar os sinais de sin(x)cos(y)"
     ]
   }
 ]

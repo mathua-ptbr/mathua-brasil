@@ -1,25 +1,25 @@
-# Abel's test
+# Teste de Abel
 
-Abel's test multiplies a convergent series by a bounded monotone factor. The product still converges, which lets a difficult factor be separated from the series that carries the cancellation.
+O teste de Abel multiplica uma série convergente por um fator limitado e monótono. O produto ainda converge, o que permite separar um fator difícil da série que carrega o cancelamento.
 
-## The Abel test
+## O teste de Abel
 
-Let \(\sum a_n\) converge and let \(b_n\) be bounded and monotone. Then
+Seja \(\sum a_n\) convergente e seja \(b_n\) limitada e monótona. Então
 \[
 \sum a_n b_n
 \]
-converges. The factor \(b_n\) may have a nonzero limit, so the test is not limited to factors that tend to zero.
+converge. O fator \(b_n\) pode ter limite não nulo, de modo que o teste não se limita a fatores que tendem a zero.
 
-The proof uses summation by parts. The partial sums of \(\sum a_n\) are bounded because the series converges, and the monotone factor has bounded variation. The boundary terms and the remaining sum both stay controlled.
+A demonstração usa soma por partes. As somas parciais de \(\sum a_n\) são limitadas porque a série converge, e o fator monótono tem variação limitada. Os termos de fronteira e a soma restante permanecem controlados.
 
-## Bounded monotone factors
+## Fatores limitados e monótonos
 
-A factor such as \(1/n\) or \(e^{-n}\) decreases to zero. A factor such as \(1+1/n\) decreases to 1, while \(3-1/n\) increases to 3. All of them are bounded and monotone, so all of them satisfy the hypothesis.
+Um fator como \(1/n\) ou \(e^{-n}\) decresce até zero. Um fator como \(1+1/n\) decresce até 1, enquanto \(3-1/n\) cresce até 3. Todos eles são limitados e monótonos, logo todos satisfazem a hipótese.
 
-What matters is not the limit of \(b_n\) but the two properties. An unbounded factor such as \(n\) fails the hypothesis even when it is monotone. An oscillating factor such as \((-1)^n\) is bounded but not monotone.
+O que importa não é o limite de \(b_n\), mas as duas propriedades. Um fator ilimitado como \(n\) falha na hipótese mesmo sendo monótono. Um fator oscilante como \((-1)^n\) é limitado, mas não é monótono.
 
-## Checking the hypothesis
+## Verificando a hipótese
 
-To apply the test, check the two conditions separately. First decide whether the factor stays inside a finite interval. Then decide whether it moves in one direction. A factor that passes both tests can be attached to any convergent series.
+Para aplicar o teste, verifique as duas condições separadamente. Primeiro decida se o fator permanece dentro de um intervalo finito. Depois decida se ele se move em uma única direção. Um fator que passa nos dois testes pode ser associado a qualquer série convergente.
 
-A factor that fails either condition needs a different argument. Abel's test is a sufficient condition, so a failure does not prove divergence. It only means this test cannot decide the question.
+Um fator que falha em qualquer das condições precisa de um argumento diferente. O teste de Abel é uma condição suficiente, de modo que uma falha não prova divergência. Significa apenas que este teste não consegue decidir a questão.

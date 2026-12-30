@@ -1,21 +1,21 @@
-# Discrete valuation rings
+# Anéis de valoração discreta
 
-A discrete valuation ring is a local principal ideal domain with a valuation taking integer values. It has exactly one nonzero prime ideal.
+Um anel de valoração discreta é um domínio de ideais principais local com uma valoração que assume valores inteiros. Ele tem exatamente um ideal primo não nulo.
 
-## Valuation
+## Valoração
 
-The valuation sends a uniformiser to one and measures the order of vanishing.
+A valoração envia um uniformizante a um e mede a ordem de anulamento.
 
-## Ideals
+## Ideais
 
-Every nonzero ideal is a power of the maximal ideal, so the ring is a principal ideal domain.
+Todo ideal não nulo é uma potência do ideal maximal, logo o anel é um domínio de ideais principais.
 
-## Residue field
+## Corpo residual
 
-The residue field is the quotient by the maximal ideal and can be any finite field.
+O corpo residual é o quociente pelo ideal maximal e pode ser qualquer corpo finito.
 
-To check your understanding, pick a uniformiser, list the powers and take the quotient.
+Para verificar sua compreensão, escolha um uniformizante, liste as potências e tome o quociente.
 
-A discrete valuation ring is the simplest local principal ideal domain.
+Um anel de valoração discreta é o domínio de ideais principais local mais simples.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

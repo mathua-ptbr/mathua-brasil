@@ -1,29 +1,29 @@
 [
   {
-    "label": "Asymptotic expansion",
-    "section": "Asymptotic expansion",
+    "label": "Expansão assintótica",
+    "section": "Expansão assintótica",
     "subgoals": [
-      "State the relation used in asymptotic expansion",
-      "Identify the quantities in the asymptotic expansion step",
-      "Carry out the asymptotic expansion computation"
+      "Enunciar a relação usada na expansão assintótica",
+      "Identificar as quantidades na etapa de expansão assintótica",
+      "Realizar o cálculo da expansão assintótica"
     ]
   },
   {
-    "label": "Leading term",
-    "section": "Leading term",
+    "label": "Termo dominante",
+    "section": "Termo dominante",
     "subgoals": [
-      "State the relation used in leading term",
-      "Identify the quantities in the leading term step",
-      "Carry out the leading term computation"
+      "Enunciar a relação usada no termo dominante",
+      "Identificar as quantidades na etapa do termo dominante",
+      "Realizar o cálculo do termo dominante"
     ]
   },
   {
-    "label": "Error order",
-    "section": "Error order",
+    "label": "Ordem do erro",
+    "section": "Ordem do erro",
     "subgoals": [
-      "State the relation used in error order",
-      "Identify the quantities in the error order step",
-      "Carry out the error order computation"
+      "Enunciar a relação usada na ordem do erro",
+      "Identificar as quantidades na etapa da ordem do erro",
+      "Realizar o cálculo da ordem do erro"
     ]
   }
 ]

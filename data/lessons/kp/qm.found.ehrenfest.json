@@ -1,29 +1,29 @@
 [
   {
-    "label": "Position and momentum expectation values",
-    "section": "Position and momentum expectation values",
+    "label": "Valores esperados de posição e momento",
+    "section": "Valores esperados de posição e momento",
     "subgoals": [
-      "Compute <x>, <x^2> and variance sigma_x^2 from a normalized wavefunction probability density",
-      "Evaluate <p> and <p^2> using the differential operator -i hbar d/dx and integration by parts",
-      "Identify symmetry conditions under which <x> = 0 or <p> = 0 immediately"
+      "Calcular <x>, <x^2> e a variância sigma_x^2 a partir de uma densidade de probabilidade de função de onda normalizada",
+      "Calcular <p> e <p^2> usando o operador diferencial -i hbar d/dx e integração por partes",
+      "Identificar condições de simetria sob as quais <x> = 0 ou <p> = 0 imediatamente"
     ]
   },
   {
-    "label": "Ehrenfest's equations of motion",
-    "section": "Ehrenfest's equations of motion",
+    "label": "Equações de movimento de Ehrenfest",
+    "section": "Equações de movimento de Ehrenfest",
     "subgoals": [
-      "Apply d<x>/dt = <p>/m and d<p>/dt = -<dV/dx> to track wave-packet centroids in uniform or harmonic fields",
-      "Compute the anharmonic correction (1/2) sigma_x^2 V'''(<x>) showing when <F(x)> differs from F(<x>)",
-      "Calculate instantaneous acceleration of <x> for a given potential and position distribution"
+      "Aplicar d<x>/dt = <p>/m e d<p>/dt = -<dV/dx> para acompanhar os centroides de pacotes de onda em campos uniformes ou harmônicos",
+      "Calcular a correção anarmônica (1/2) sigma_x^2 V'''(<x>) mostrando quando <F(x)> difere de F(<x>)",
+      "Calcular a aceleração instantânea de <x> para um dado potencial e distribuição de posição"
     ]
   },
   {
-    "label": "Virial theorem and stationary averages",
-    "section": "Virial theorem and stationary averages",
+    "label": "Teorema do virial e médias estacionárias",
+    "section": "Teorema do virial e médias estacionárias",
     "subgoals": [
-      "Apply the quantum virial theorem 2<T> = <x dV/dx> to power-law potentials V(x) = c x^k",
-      "Split total stationary energy E into <T> and <V> for harmonic, quartic and Coulomb potentials",
-      "Verify that d<A>/dt = 0 for any time-independent observable in a stationary eigenstate"
+      "Aplicar o teorema do virial quântico 2<T> = <x dV/dx> a potenciais de lei de potência V(x) = c x^k",
+      "Dividir a energia estacionária total E em <T> e <V> para potenciais harmônico, quártico e de Coulomb",
+      "Verificar que d<A>/dt = 0 para qualquer observável independente do tempo em um autoestado estacionário"
     ]
   }
 ]

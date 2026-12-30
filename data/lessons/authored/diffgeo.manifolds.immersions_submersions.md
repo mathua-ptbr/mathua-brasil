@@ -1,31 +1,31 @@
-# Immersions and submersions
+# Imersões e submersões
 
-Immersions and submersions are constant-rank smooth maps. The constant rank theorem straightens an immersion into an inclusion and a submersion into a projection.
+Imersões e submersões são aplicações suaves de posto constante. O teorema do posto constante endireita uma imersão em uma inclusão e uma submersão em uma projeção.
 
-## Definition
+## Definição
 
-A smooth map $f:M^m\to N^n$ is an immersion if $df_p$ is injective for every $p\in M$, which forces $m\le n$. It is a submersion if $df_p$ is surjective for every $p\in M$, which forces $m\ge n$. A value $c\in N$ is regular if every $p\in f^{-1}(c)$ satisfies surjectivity of $df_p$. An embedding is an injective immersion that is a homeomorphism onto its image with the subspace topology.
+Uma aplicação suave $f:M^m\to N^n$ é uma imersão se $df_p$ é injetora para todo $p\in M$, o que força $m\le n$. É uma submersão se $df_p$ é sobrejetora para todo $p\in M$, o que força $m\ge n$. Um valor $c\in N$ é regular se todo $p\in f^{-1}(c)$ satisfaz a sobrejetividade de $df_p$. Um mergulho é uma imersão injetora que é um homeomorfismo sobre sua imagem com a topologia induzida.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** If $f$ has constant rank $r$ near $p$, there are charts in which
+**Teorema.** Se $f$ tem posto constante $r$ próximo de $p$, existem cartas nas quais
 $$f(x_1,\dots,x_m)=(x_1,\dots,x_r,0,\dots,0).$$
-Hence an immersion is locally an embedding and a submersion is locally a projection. If $c$ is a regular value of $f:M^m\to N^n$, then $f^{-1}(c)$ is an embedded submanifold of dimension $m-n$ with tangent space $\ker df_p$.
+Portanto, uma imersão é localmente um mergulho e uma submersão é localmente uma projeção. Se $c$ é um valor regular de $f:M^m\to N^n$, então $f^{-1}(c)$ é uma subvariedade mergulhada de dimensão $m-n$ com espaço tangente $\ker df_p$.
 
-**Proof sketch.** Rearrange coordinates so an $r\times r$ minor of $df_p$ is invertible and apply the inverse function theorem to straighten the first $r$ coordinate functions. The remaining $m-r$ variables are killed. For a regular value translate $c$ to 0; the last $n$ coordinates form a submersion onto $\mathbb R^n$, so its fibers are coordinate slices of dimension $m-n$. Curves in the fiber have zero derivative in the normal directions, giving the tangent space.
+**Esboço da demonstração.** Reorganize as coordenadas de modo que um menor $r\times r$ de $df_p$ seja invertível e aplique o teorema da função inversa para endireitar as primeiras $r$ funções coordenadas. As $m-r$ variáveis restantes são anuladas. Para um valor regular, translade $c$ para 0; as últimas $n$ coordenadas formam uma submersão sobre $\mathbb R^n$, de modo que suas fibras são fatias coordenadas de dimensão $m-n$. Curvas na fibra têm derivada nula nas direções normais, o que fornece o espaço tangente.
 
-## Worked example
+## Exemplo resolvido
 
-Let $F:\mathbb R^3\to\mathbb R$ be $F(x,y,z)=x^2+y^2+z^2$. Its differential at $p=(x,y,z)$ is the row $(2x,2y,2z)$, which is nonzero whenever $F(p)=1$. Thus 1 is a regular value and $S^2=F^{-1}(1)$ is an embedded submanifold of dimension $3-1=2$. At $p=(1,0,0)$ the tangent space is the plane $v_x=0$.
+Seja $F:\mathbb R^3\to\mathbb R$ dada por $F(x,y,z)=x^2+y^2+z^2$. Sua diferencial em $p=(x,y,z)$ é a linha $(2x,2y,2z)$, que é não nula sempre que $F(p)=1$. Assim, 1 é um valor regular e $S^2=F^{-1}(1)$ é uma subvariedade mergulhada de dimensão $3-1=2$. Em $p=(1,0,0)$ o espaço tangente é o plano $v_x=0$.
 
-## Counterexample
+## Contraexemplo
 
-The curve $\gamma(t)=(t^2,t^3)$ has $\gamma'(0)=(0,0)$, so it is not an immersion at $t=0$. The figure-eight curve $\beta(t)=(\sin2t,\sin t)$ is an immersion everywhere but $\beta(0)=\beta(\pi)=(0,0)$, so it is not an embedding. Immersion alone does not force injectivity.
+A curva $\gamma(t)=(t^2,t^3)$ tem $\gamma'(0)=(0,0)$, logo não é uma imersão em $t=0$. A curva em forma de oito $\beta(t)=(\sin2t,\sin t)$ é uma imersão em todos os pontos, mas $\beta(0)=\beta(\pi)=(0,0)$, logo não é um mergulho. A imersão por si só não força a injetividade.
 
-## Common misconceptions
+## Erros comuns
 
-An immersion need not be an embedding because self-intersections can occur. Also, not every level set is a submanifold: for $F(x,y)=x^2-y^2$ the value 0 is critical at $(0,0)$ and $F^{-1}(0)$ is two crossing lines.
+Uma imersão não precisa ser um mergulho, pois podem ocorrer autointerseções. Além disso, nem todo conjunto de nível é uma subvariedade: para $F(x,y)=x^2-y^2$ o valor 0 é crítico em $(0,0)$ e $F^{-1}(0)$ são duas retas que se cruzam.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on tangent maps and the inverse function theorem, with transversality as a related prerequisite. It leads to embedded submanifolds and the second fundamental form.
+Baseia-se em aplicações tangentes e no teorema da função inversa, com a transversalidade como pré-requisito relacionado. Conduz a subvariedades mergulhadas e à segunda forma fundamental.

@@ -1,17 +1,17 @@
-# Egorov's theorem
+# Teorema de Egorov
 
-Egorov's theorem turns almost everywhere convergence into uniform convergence after a small set is discarded. It requires a finite measure space.
+O teorema de Egorov transforma convergência quase em toda parte em convergência uniforme depois que um conjunto pequeno é descartado. Ele exige um espaço de medida finita.
 
-## Almost uniform convergence
+## Convergência quase uniforme
 
-On a finite measure space, if \(f_n \to f\) almost everywhere then for every \(\varepsilon > 0\) there is a measurable set \(A\) with \(\mu(A) < \varepsilon\) such that \(f_n \to f\) uniformly on the complement. The convergence is called almost uniform.
+Em um espaço de medida finita, se \(f_n \to f\) quase em toda parte, então para todo \(\varepsilon > 0\) existe um conjunto mensurável \(A\) com \(\mu(A) < \varepsilon\) tal que \(f_n \to f\) uniformemente no complementar. A convergência é chamada quase uniforme.
 
-## The exceptional set
+## O conjunto excepcional
 
-The set \(A\) collects the points where convergence is slow. On \([0,1]\) the functions \(t^n\) converge to 0 pointwise but not uniformly. Take \(A = (0.99, 1]\), of measure 0.01. On the complement the supremum of \(t^n\) is \(0.99^n\), which falls below 0.01 once \(n > 458\).
+O conjunto \(A\) reúne os pontos onde a convergência é lenta. Em \([0,1]\), as funções \(t^n\) convergem para 0 ponto a ponto, mas não uniformemente. Tome \(A = (0,99; 1]\), de medida 0,01. No complementar, o supremo de \(t^n\) é \(0,99^n\), que fica abaixo de 0,01 quando \(n > 458\).
 
-## Finite measure
+## Medida finita
 
-Finiteness is essential. On the line the functions \(1_{[n, n+1]}\) converge to 0 pointwise, yet any set on which the convergence is uniform must miss almost all of each far interval. Its complement then has infinite measure, and no small exceptional set exists.
+A finitude é essencial. Na reta, as funções \(1_{[n, n+1]}\) convergem para 0 ponto a ponto, mas qualquer conjunto no qual a convergência seja uniforme deve deixar de fora quase todo o intervalo distante. Seu complementar tem, então, medida infinita, e não existe conjunto excepcional pequeno.
 
-Egorov's theorem says pointwise convergence is uniform once a small set is removed, and finite measure is the price of that removal.
+O teorema de Egorov diz que a convergência ponto a ponto é uniforme depois que um conjunto pequeno é removido, e a medida finita é o preço dessa remoção.

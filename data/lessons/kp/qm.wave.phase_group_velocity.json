@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dispersion relations across physical media",
-    "section": "Dispersion relations across physical media",
+    "label": "Relações de dispersão em meios físicos",
+    "section": "Relações de dispersão em diferentes meios físicos",
     "subgoals": [
-      "Evaluate angular frequency w(k) for power-law, waveguide and matter-wave dispersion relations",
-      "Distinguish nondispersive media (w linear in k) from dispersive media using d^2 w/dk^2",
-      "Determine cutoff frequency or wavenumber bounds for waveguide and plasma dispersion laws"
+      "Calcular a frequência angular w(k) para relações de dispersão de lei de potência, guia de onda e onda de matéria",
+      "Distinguir meios não dispersivos (w linear em k) de meios dispersivos usando d^2 w/dk^2",
+      "Determinar a frequência de corte ou os limites de número de onda para leis de dispersão de guia de onda e de plasma"
     ]
   },
   {
-    "label": "Phase velocity versus group velocity",
-    "section": "Phase velocity versus group velocity",
+    "label": "Velocidade de fase versus velocidade de grupo",
+    "section": "Velocidade de fase versus velocidade de grupo",
     "subgoals": [
-      "Compute phase velocity v_p = w/k and group velocity v_g = dw/dk from a given dispersion relation",
-      "Evaluate the ratio v_g / v_p for power-law dispersion relations w = alpha k^p",
-      "Verify the waveguide and Klein-Gordon identity v_p * v_g = c^2"
+      "Calcular a velocidade de fase v_p = w/k e a velocidade de grupo v_g = dw/dk a partir de uma relação de dispersão dada",
+      "Calcular a razão v_g / v_p para relações de dispersão de lei de potência w = alpha k^p",
+      "Verificar a identidade v_p * v_g = c^2 para guia de onda e Klein-Gordon"
     ]
   },
   {
-    "label": "Optical dispersion and refractive index",
-    "section": "Optical dispersion and refractive index",
+    "label": "Dispersão óptica e índice de refração",
+    "section": "Dispersão óptica e índice de refração",
     "subgoals": [
-      "Calculate group refractive index n_g = n + w dn/dw or n - lambda dn/dlambda",
-      "Compute optical pulse group velocity v_g = c / n_g and pulse transit time in a dispersive medium",
-      "Classify normal versus anomalous dispersion from the sign of dn/dw and compare v_g with v_p"
+      "Calcular o índice de refração de grupo n_g = n + w dn/dw ou n - lambda dn/dlambda",
+      "Calcular a velocidade de grupo de um pulso óptico v_g = c / n_g e o tempo de trânsito do pulso em um meio dispersivo",
+      "Classificar dispersão normal versus anômala a partir do sinal de dn/dw e comparar v_g com v_p"
     ]
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Taylor series centred at zero",
-    "section": "Taylor series centred at zero",
+    "label": "Série de Taylor centrada em zero",
+    "section": "Séries de Taylor centradas em zero",
     "subgoals": [
-      "A Maclaurin series is a Taylor series with centre zero.",
-      "Write the coefficients as derivatives at zero divided by factorials."
+      "Uma série de Maclaurin é uma série de Taylor com centro em zero.",
+      "Escreva os coeficientes como derivadas em zero divididas por fatoriais."
     ]
   },
   {
-    "label": "Standard Maclaurin series",
-    "section": "Standard Maclaurin series",
+    "label": "Séries de Maclaurin usuais",
+    "section": "Séries de Maclaurin usuais",
     "subgoals": [
-      "The exponential function expands with reciprocal factorial coefficients.",
-      "Sine and cosine alternate signs and use odd or even powers."
+      "A função exponencial se expande com coeficientes de fatorial inverso.",
+      "Seno e cosseno alternam sinais e usam potências ímpares ou pares."
     ]
   },
   {
-    "label": "Building new series",
-    "section": "Building new series",
+    "label": "Construindo novas séries",
+    "section": "Construindo novas séries",
     "subgoals": [
-      "Substitute a multiple of x into a known series.",
-      "Integrate or differentiate a series term by term inside its radius."
+      "Substitua um múltiplo de x em uma série conhecida.",
+      "Integre ou derive uma série termo a termo dentro de seu raio."
     ]
   }
 ]

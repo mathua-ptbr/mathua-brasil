@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one REINFORCE step",
-    "section": "Worked: one REINFORCE step",
+    "label": "Resolvido: um passo do REINFORCE",
+    "section": "Resolvido: um passo de REINFORCE",
     "subgoals": [
-      "Weight the score gradient by return",
-      "Scale by the learning rate",
-      "Raise the good action's probability"
+      "Ponderar o gradiente do escore pelo retorno",
+      "Escalar pela taxa de aprendizado",
+      "Aumentar a probabilidade da boa ação"
     ]
   },
   {
-    "label": "Worked: subtracting a baseline",
-    "section": "Worked: subtracting a baseline",
+    "label": "Resolvido: subtraindo uma linha de base",
+    "section": "Resolvido: subtraindo uma linha de base",
     "subgoals": [
-      "Compute advantage as Q minus V",
-      "Push above-average up, below down",
-      "Cut variance without adding bias"
+      "Calcular a vantagem como Q menos V",
+      "Empurrar acima da média para cima, abaixo para baixo",
+      "Reduzir a variância sem adicionar viés"
     ]
   },
   {
-    "label": "When gradients need structure",
-    "section": "When gradients need structure",
+    "label": "Quando os gradientes precisam de estrutura",
+    "section": "Quando os gradientes precisam de estrutura",
     "subgoals": [
-      "Learn the baseline with a critic",
-      "Clip updates to stay on-policy",
-      "Bonus entropy to keep exploring"
+      "Aprender a linha de base com um crítico",
+      "Limitar as atualizações para permanecer on-policy",
+      "Bonificar a entropia para continuar explorando"
     ]
   }
 ]

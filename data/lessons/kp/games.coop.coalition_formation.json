@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coalition payoffs and per-member values",
-    "section": "Coalition payoffs and per-member values",
+    "label": "Pagamentos de coalizões e valores por membro",
+    "section": "Pagamentos de coalizão e valores por membro",
     "subgoals": [
-      "Compute per-member payoff from a coalition value function",
-      "Divide quadratic coalition value equally among members",
-      "Compare per-member payoffs across coalition sizes"
+      "Calcular o pagamento por membro a partir de uma função de valor de coalizão",
+      "Dividir igualmente entre os membros o valor quadrático de uma coalizão",
+      "Comparar os pagamentos por membro entre coalizões de tamanhos diferentes"
     ]
   },
   {
-    "label": "Individual deviation incentives",
-    "section": "Individual deviation incentives",
+    "label": "Incentivos à deserção individual",
+    "section": "Incentivos de desvio individual",
     "subgoals": [
-      "Compute payoff gain from leaving a coalition",
-      "Compare coalition payoffs with singleton payoff",
-      "Explain how congestion costs affect coalition stability"
+      "Calcular o ganho de pagamento ao sair de uma coalizão",
+      "Comparar os pagamentos da coalizão com o pagamento individual",
+      "Explicar como os custos de congestionamento afetam a estabilidade da coalizão"
     ]
   },
   {
-    "label": "Coalition structure counts",
-    "section": "Coalition structure counts",
+    "label": "Contagem de estruturas de coalizão",
+    "section": "Contagens de estruturas de coalizão",
     "subgoals": [
-      "Count equal-size coalitions in a partition",
-      "Check whether a coalition size divides the player count",
-      "Describe a coalition structure as a partition of players"
+      "Contar coalizões de mesmo tamanho em uma partição",
+      "Verificar se o tamanho de uma coalizão divide o número de jogadores",
+      "Descrever uma estrutura de coalizão como uma partição dos jogadores"
     ]
   }
 ]

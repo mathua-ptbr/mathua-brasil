@@ -1,15 +1,15 @@
-# Ramsey Numbers
+# Números de Ramsey
 
-**Ramsey number:** $R(a,b)$ is the least $n$ such that every red-blue coloring of the edges of $K_n$ contains a red $K_a$ or a blue $K_b$. By symmetry $R(a,b) = R(b,a)$.
+**Número de Ramsey:** $R(a,b)$ é o menor $n$ tal que toda coloração em vermelho e azul das arestas de $K_n$ contém um $K_a$ vermelho ou um $K_b$ azul. Por simetria, $R(a,b) = R(b,a)$.
 
-## Two colours
+## Duas cores
 
-Colour every edge of a complete graph red or blue, with no restriction on the pattern. Ramsey's theorem guarantees that for large enough $n$ a large monochromatic clique must appear, no matter how the coloring is chosen. The number $R(a,b)$ is the exact threshold, and it is finite for every pair $a, b$. The definition counts a red $K_a$ and a blue $K_b$, so the two arguments trade roles under swapping the colours.
+Colorimos cada aresta de um grafo completo de vermelho ou azul, sem restrição quanto ao padrão. O teorema de Ramsey garante que, para $n$ suficientemente grande, um grande clique monocromático deve aparecer, independentemente de como a coloração é escolhida. O número $R(a,b)$ é o limiar exato, e é finito para todo par $a, b$. A definição conta um $K_a$ vermelho e um $K_b$ azul, de modo que os dois argumentos trocam de papel ao se trocarem as cores.
 
-## Worked: R(3,3) equals 6
+## Resolvido: R(3,3) é igual a 6
 
-Five vertices are not enough: colour the edges of a 5-cycle red and its complement, another 5-cycle, blue, and there is no monochromatic triangle. Six vertices are enough. Pick any vertex; it has five incident edges, so at least three share a colour, say red, to neighbours $u, v, w$. If any pair among $u, v, w$ is joined by a red edge, that edge with the centre forms a red triangle. Otherwise all three pairs are blue, forming a blue triangle. So $R(3,3) = 6$.
+Cinco vértices não bastam: colorimos as arestas de um ciclo de 5 vértices de vermelho e o seu complemento, outro ciclo de 5 vértices, de azul, e não há triângulo monocromático. Seis vértices bastam. Escolha qualquer vértice; ele tem cinco arestas incidentes, então ao menos três compartilham uma cor, digamos vermelho, para os vizinhos $u, v, w$. Se algum par entre $u, v, w$ estiver ligado por uma aresta vermelha, essa aresta com o centro forma um triângulo vermelho. Caso contrário, todos os três pares são azuis, formando um triângulo azul. Logo, $R(3,3) = 6$.
 
-## Known values and growth
+## Valores conhecidos e crescimento
 
-Small values are known exactly: $R(2,k) = k$, $R(3,4) = 9$, $R(3,5) = 14$ and $R(4,4) = 18$. The diagonal growth is not settled: the best known bounds leave a large gap between a power of two and the exponential upper bound. Finding $R(5,5)$ is a famous open problem, and the known lower bounds come from explicit colorings while the upper bounds come from counting arguments.
+Os valores pequenos são conhecidos exatamente: $R(2,k) = k$, $R(3,4) = 9$, $R(3,5) = 14$ e $R(4,4) = 18$. O crescimento na diagonal não está resolvido: as melhores cotas conhecidas deixam uma grande lacuna entre uma potência de dois e a cota superior exponencial. Determinar $R(5,5)$ é um famoso problema em aberto, e as cotas inferiores conhecidas vêm de colorações explícitas, enquanto as cotas superiores vêm de argumentos de contagem.

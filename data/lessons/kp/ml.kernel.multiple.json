@@ -1,29 +1,29 @@
 [
   {
-    "label": "The combination",
-    "section": "The combination",
+    "label": "A combinação",
+    "section": "A combinação",
     "subgoals": [
-      "Weight the sum",
-      "Constrain the weights",
-      "Check positivity"
+      "Ponderar a soma",
+      "Restringir os pesos",
+      "Verificar a positividade"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Count the Gram matrices",
-      "Count the entries",
-      "Share the factorisation"
+      "Contar as matrizes de Gram",
+      "Contar as entradas",
+      "Compartilhar a fatoração"
     ]
   },
   {
-    "label": "The purpose",
-    "section": "The purpose",
+    "label": "O propósito",
+    "section": "O propósito",
     "subgoals": [
-      "Compare kernel views",
-      "Learn the weights",
-      "Validate the combination"
+      "Comparar as visões de kernel",
+      "Aprender os pesos",
+      "Validar a combinação"
     ]
   }
 ]

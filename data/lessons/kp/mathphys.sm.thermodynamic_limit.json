@@ -1,29 +1,29 @@
 [
   {
-    "label": "Surface-to-volume control and van Hove convergence",
-    "section": "Surface-to-volume control and van Hove convergence",
+    "label": "Controle superfície-volume e convergência de van Hove",
+    "section": "Controle superfície-volume e convergência de van Hove",
     "subgoals": [
-      "Compute the edge boundary size 2d L^(d-1) and surface-to-volume ratio 2d/L for d-dimensional cubes",
-      "Bound the pressure shift |psi^+ - psi^free| between boundary conditions using |partial Lambda| / |Lambda|",
-      "Identify why non-amenable graphs such as Cayley trees violate the van Hove condition"
+      "Calcular o tamanho da fronteira de arestas 2d L^(d-1) e a razão superfície-volume 2d/L para cubos d-dimensionais",
+      "Limitar o deslocamento de pressão |psi^+ - psi^free| entre condições de contorno usando |partial Lambda| / |Lambda|",
+      "Identificar por que grafos não amenáveis, como árvores de Cayley, violam a condição de van Hove"
     ]
   },
   {
-    "label": "Subadditivity along cubes and Fekete's lemma",
-    "section": "Subadditivity along cubes and Fekete's lemma",
+    "label": "Subaditividade ao longo de cubos e lema de Fekete",
+    "section": "Subaditividade ao longo de cubos e lema de Fekete",
     "subgoals": [
-      "Estimate the interface bond energy error when tiling a large cube B_N by smaller sub-cubes B_L",
-      "Apply approximate superadditivity to prove convergence of (1/|B_L|) ln Z_{B_L}",
-      "Determine decay exponents alpha > d needed for summable long-range pair interactions to stay extensive"
+      "Estimar o erro de energia de ligação de interface ao ladrilhar um cubo grande B_N por subcubos menores B_L",
+      "Aplicar superaditividade aproximada para provar a convergência de (1/|B_L|) ln Z_{B_L}",
+      "Determinar os expoentes de decaimento alpha > d necessários para que interações de pares de longo alcance somáveis permaneçam extensivas"
     ]
   },
   {
-    "label": "Convexity, boundary independence and thermodynamic stability",
-    "section": "Convexity, boundary independence and thermodynamic stability",
+    "label": "Convexidade, independência de fronteira e estabilidade termodinâmica",
+    "section": "Convexidade, independência da fronteira e estabilidade termodinâmica",
     "subgoals": [
-      "Use Holder's inequality to prove convexity of finite-volume and infinite-volume pressure psi(beta, h)",
-      "Reconcile boundary independence of free energy with boundary dependence of pure Gibbs states below T_c",
-      "Compute exact thermodynamic bounds on energy per site and pressure per site for the d-dimensional Ising model"
+      "Usar a desigualdade de Hölder para provar a convexidade da pressão de volume finito e de volume infinito psi(beta, h)",
+      "Conciliar a independência de fronteira da energia livre com a dependência de fronteira dos estados de Gibbs puros abaixo de T_c",
+      "Calcular limites termodinâmicos exatos para a energia por sítio e a pressão por sítio para o modelo de Ising d-dimensional"
     ]
   }
 ]

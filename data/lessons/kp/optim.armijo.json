@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test sufficient decrease",
-    "section": "Testing sufficient decrease",
+    "label": "Testar a diminuição suficiente",
+    "section": "Testando a diminuição suficiente",
     "subgoals": [
-      "compute the predicted decrease",
-      "evaluate the trial point",
-      "compare with the required fraction"
+      "calcular a diminuição prevista",
+      "avaliar o ponto de teste",
+      "comparar com a fração exigida"
     ]
   },
   {
-    "label": "Backtrack a step",
-    "section": "Choosing a backtracking step",
+    "label": "Retroceder um passo",
+    "section": "Escolhendo um passo de retrocesso",
     "subgoals": [
-      "shrink by a fixed factor",
-      "re-evaluate until the test passes",
-      "keep the accepted size"
+      "reduzir por um fator fixo",
+      "reavaliar até o teste passar",
+      "manter o tamanho aceito"
     ]
   },
   {
-    "label": "Compare trial steps",
-    "section": "Comparing two trial steps",
+    "label": "Comparar passos de teste",
+    "section": "Comparando dois passos de teste",
     "subgoals": [
-      "prefer the largest passing size",
-      "reject sizes that fail",
-      "relate progress to predicted decrease"
+      "preferir o maior tamanho que passa",
+      "rejeitar tamanhos que falham",
+      "relacionar o progresso à diminuição prevista"
     ]
   }
 ]

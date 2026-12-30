@@ -1,29 +1,29 @@
 [
   {
-    "label": "Chemical potential of an ideal gas",
-    "section": "Chemical potential of an ideal gas",
+    "label": "Potencial químico de um gás ideal",
+    "section": "Potencial químico de um gás ideal",
     "subgoals": [
-      "Evaluate mu(T, P) = mu^0(T) + R T ln(P / P^0) for an ideal gas",
-      "Express chemical potential in terms of number density n_num = N/V at fixed T",
-      "Calculate chemical potential shifts Delta mu = R T ln(P_2 / P_1) under compression"
+      "Calcular mu(T, P) = mu^0(T) + R T ln(P / P^0) para um gás ideal",
+      "Expressar o potencial químico em termos da densidade numérica n_num = N/V a T fixo",
+      "Calcular variações do potencial químico Delta mu = R T ln(P_2 / P_1) sob compressão"
     ]
   },
   {
-    "label": "Diffusive equilibrium and particle flow direction",
-    "section": "Diffusive equilibrium and particle flow direction",
+    "label": "Equilíbrio difusivo e direção do fluxo de partículas",
+    "section": "Equilíbrio difusivo e direção do fluxo de partículas",
     "subgoals": [
-      "Show that particles flow spontaneously from higher chemical potential to lower chemical potential",
-      "Establish diffusive equilibrium mu_1 = mu_2 when T_1 = T_2 across a permeable membrane",
-      "Compute the entropy production Delta S = -(mu_1 - mu_2) Delta N / T during particle transfer"
+      "Mostrar que as partículas fluem espontaneamente do potencial químico mais alto para o mais baixo",
+      "Estabelecer o equilíbrio difusivo mu_1 = mu_2 quando T_1 = T_2 através de uma membrana permeável",
+      "Calcular a produção de entropia Delta S = -(mu_1 - mu_2) Delta N / T durante a transferência de partículas"
     ]
   },
   {
-    "label": "Barometric and external-field equilibrium",
-    "section": "Barometric and external-field equilibrium",
+    "label": "Equilíbrio barométrico e em campo externo",
+    "section": "Equilíbrio barométrico e em campo externo",
     "subgoals": [
-      "Set total electrochemical or gravitational potential mu_int(r) + U_ext(r) = const",
-      "Derive the barometric pressure formula P(z) = P_0 exp(-m g z / (k_B T))",
-      "Compute equilibrium concentration ratios across an external potential difference"
+      "Impor o potencial eletroquímico ou gravitacional total mu_int(r) + U_ext(r) = const",
+      "Deduzir a fórmula barométrica da pressão P(z) = P_0 exp(-m g z / (k_B T))",
+      "Calcular razões de concentração de equilíbrio através de uma diferença de potencial externa"
     ]
   }
 ]

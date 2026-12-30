@@ -1,29 +1,29 @@
 [
   {
-    "label": "Force magnitude between two point charges",
-    "section": "Force magnitude between two point charges",
+    "label": "Módulo da força entre duas cargas puntiformes",
+    "section": "Módulo da força entre duas cargas puntiformes",
     "subgoals": [
-      "Compute pairwise Coulomb force magnitude from charges and separation in SI units",
-      "Predict force scaling when separation or charge magnitude changes",
-      "Determine attraction or repulsion from charge signs along the joining line"
+      "Calcular o módulo da força de Coulomb entre pares de cargas a partir das cargas e da separação em unidades do SI",
+      "Prever como a força varia quando a separação ou o módulo das cargas muda",
+      "Determinar atração ou repulsão a partir dos sinais das cargas ao longo da linha que as une"
     ]
   },
   {
-    "label": "Collinear superposition and net force",
-    "section": "Collinear superposition and net force",
+    "label": "Superposição colinear e força resultante",
+    "section": "Superposição colinear e força resultante",
     "subgoals": [
-      "Assign signed one-dimensional force components along a chosen coordinate axis",
-      "Sum pairwise forces from multiple collinear charges on a test charge",
-      "Locate the electrostatic equilibrium position between two fixed charges"
+      "Atribuir componentes unidimensionais com sinal às forças ao longo de um eixo coordenado escolhido",
+      "Somar as forças de pares de várias cargas colineares sobre uma carga de prova",
+      "Localizar a posição de equilíbrio eletrostático entre duas cargas fixas"
     ]
   },
   {
-    "label": "Two-dimensional vector superposition",
-    "section": "Two-dimensional vector superposition",
+    "label": "Superposição vetorial bidimensional",
+    "section": "Superposição vetorial bidimensional",
     "subgoals": [
-      "Resolve pairwise Coulomb forces into orthogonal Cartesian components",
-      "Combine perpendicular force components using the Pythagorean theorem",
-      "Verify force direction and SI newton dimensions on the resultant vector"
+      "Decompor as forças de Coulomb entre pares em componentes cartesianas ortogonais",
+      "Combinar componentes perpendiculares de força usando o teorema de Pitágoras",
+      "Verificar a direção da força e as dimensões em newtons do SI no vetor resultante"
     ]
   }
 ]

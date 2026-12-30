@@ -1,29 +1,29 @@
 [
   {
-    "label": "The mapping cylinder",
-    "section": "The mapping cylinder",
+    "label": "O cilindro de aplicação",
+    "section": "O cilindro de aplicação",
     "subgoals": [
-      "State the relation behind cofibrations",
-      "Identify the data in the mapping cylinder",
-      "Carry out the the mapping cylinder step"
+      "Enunciar a relação por trás das cofibrações",
+      "Identificar os dados no cilindro de aplicação",
+      "Executar a etapa do cilindro de aplicação"
     ]
   },
   {
-    "label": "Homotopy extension",
-    "section": "Homotopy extension",
+    "label": "Extensão de homotopia",
+    "section": "Extensão de homotopia",
     "subgoals": [
-      "State the relation behind cofibrations",
-      "Identify the data in homotopy extension",
-      "Carry out the homotopy extension step"
+      "Enunciar a relação por trás das cofibrações",
+      "Identificar os dados na extensão de homotopia",
+      "Executar a etapa da extensão de homotopia"
     ]
   },
   {
     "label": "Pushouts",
     "section": "Pushouts",
     "subgoals": [
-      "State the relation behind cofibrations",
-      "Identify the data in pushouts",
-      "Carry out the pushouts step"
+      "Enunciar a relação por trás das cofibrações",
+      "Identificar os dados nos pushouts",
+      "Executar a etapa dos pushouts"
     ]
   }
 ]

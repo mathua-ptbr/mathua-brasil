@@ -1,29 +1,29 @@
 [
   {
-    "label": "Indifference principle for two-by-two games",
-    "section": "Indifference principle for two-by-two games",
+    "label": "Princípio da indiferença para jogos dois por dois",
+    "section": "Princípio da indiferença para jogos dois por dois",
     "subgoals": [
-      "Derive the mixing probability that equalizes the opponent's column payoffs",
-      "Solve the indifference equation in percentage form",
-      "Check that the computed probability lies between zero and one"
+      "Deduzir a probabilidade de mistura que iguala os pagamentos das colunas do oponente",
+      "Resolver a equação de indiferença na forma percentual",
+      "Verificar que a probabilidade calculada está entre zero e um"
     ]
   },
   {
-    "label": "Support enumeration for two-by-two games",
-    "section": "Support enumeration for two-by-two games",
+    "label": "Enumeração de suportes para jogos dois por dois",
+    "section": "Enumeração de suportes para jogos dois por dois",
     "subgoals": [
-      "Count nonempty support pairs for given strategy-set sizes",
-      "List the support pairs of a two-by-two game",
-      "Explain how support enumeration tests candidates systematically"
+      "Contar pares de suportes não vazios para tamanhos dados de conjuntos de estratégias",
+      "Listar os pares de suportes de um jogo dois por dois",
+      "Explicar como a enumeração de suportes testa candidatos sistematicamente"
     ]
   },
   {
-    "label": "Indifference payoff and value of a two-by-two game",
-    "section": "Indifference payoff and value of a two-by-two game",
+    "label": "Pagamento de indiferença e valor de um jogo dois por dois",
+    "section": "Pagamento de indiferença e valor de um jogo dois por dois",
     "subgoals": [
-      "Evaluate a two-by-two zero-sum game value from its determinant formula",
-      "Check nondegeneracy via the denominator",
-      "Interpret the equilibrium mixtures obtained from solving indifference"
+      "Calcular o valor de um jogo de soma zero dois por dois a partir de sua fórmula do determinante",
+      "Verificar a não degeneração por meio do denominador",
+      "Interpretar as misturas de equilíbrio obtidas ao resolver a indiferença"
     ]
   }
 ]

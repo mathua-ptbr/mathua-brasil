@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Gaussian kernel",
-    "section": "The Gaussian kernel",
+    "label": "O núcleo gaussiano",
+    "section": "O núcleo gaussiano",
     "subgoals": [
-      "Write the kernel at a given time",
-      "Check that it integrates to one",
-      "Identify its variance"
+      "Escrever o núcleo em um instante dado",
+      "Verificar que sua integral é igual a um",
+      "Identificar sua variância"
     ]
   },
   {
-    "label": "Convolution",
-    "section": "Convolution",
+    "label": "Convolução",
+    "section": "Convolução",
     "subgoals": [
-      "Form the convolution integral",
-      "Substitute the kernel",
-      "Read the solution at a point"
+      "Montar a integral de convolução",
+      "Substituir o núcleo",
+      "Ler a solução em um ponto"
     ]
   },
   {
-    "label": "Scaling",
-    "section": "Scaling",
+    "label": "Escalonamento",
+    "section": "Escala",
     "subgoals": [
-      "Track the width in time",
-      "Track the height in time",
-      "Check that the product is constant"
+      "Acompanhar a largura ao longo do tempo",
+      "Acompanhar a altura ao longo do tempo",
+      "Verificar que o produto é constante"
     ]
   }
 ]

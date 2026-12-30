@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scalar LQR and Riccati solution",
-    "section": "Scalar LQR and Riccati solution",
+    "label": "LQR escalar e solução de Riccati",
+    "section": "Solução escalar do LQR e de Riccati",
     "subgoals": [
-      "Write and solve the scalar algebraic Riccati equation for P",
-      "Select the positive stabilizing root of the quadratic",
-      "Interpret effects of state weight q and control weight r"
+      "Escrever e resolver a equação algébrica de Riccati escalar para P",
+      "Selecionar a raiz positiva estabilizante da equação quadrática",
+      "Interpretar os efeitos do peso de estado q e do peso de controle r"
     ]
   },
   {
-    "label": "Kalman-Bucy steady-state variance",
-    "section": "Kalman-Bucy steady-state variance",
+    "label": "Variância em regime permanente de Kalman-Bucy",
+    "section": "Variância de regime permanente do filtro de Kalman-Bucy",
     "subgoals": [
-      "Solve AP + PA^T - PC^T R^{-1} CP + Q = 0 in scalar form",
-      "Use the dual substitution b to c in the Riccati formula",
-      "Relate measurement noise r to Kalman gain and variance"
+      "Resolver AP + PA^T - PC^T R^{-1} CP + Q = 0 na forma escalar",
+      "Usar a substituição dual de b por c na fórmula de Riccati",
+      "Relacionar o ruído de medição r ao ganho de Kalman e à variância"
     ]
   },
   {
-    "label": "H-infinity norm and small-gain robustness",
-    "section": "H-infinity norm and small-gain robustness",
+    "label": "Norma H-infinito e robustez de pequeno ganho",
+    "section": "Norma H-infinito e robustez pelo pequeno ganho",
     "subgoals": [
-      "Define H-infinity norm as supremum of maximum singular value over frequency",
-      "Apply small-gain bound 1/Ms to multiplicative uncertainty",
-      "Compare worst-case H-infinity design with expected-cost LQG design"
+      "Definir a norma H-infinito como o supremo do valor singular máximo em função da frequência",
+      "Aplicar a cota de pequeno ganho 1/Ms à incerteza multiplicativa",
+      "Comparar o projeto H-infinito de pior caso com o projeto LQG de custo esperado"
     ]
   }
 ]

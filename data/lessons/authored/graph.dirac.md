@@ -1,21 +1,21 @@
-# Dirac's theorem
+# Teorema de Dirac
 
-Dirac's theorem turns a minimum-degree condition into a Hamiltonian cycle. Half the vertices is enough, and the bound is tight.
+O teorema de Dirac transforma uma condição de grau mínimo em um ciclo hamiltoniano. Metade dos vértices é suficiente, e a cota é justa.
 
-## The threshold
+## O limiar
 
-If a graph on \(n\ge 3\) vertices has minimum degree at least \(n/2\), it has a Hamiltonian cycle. The ceiling form \(\lceil n/2\rceil\) is the useful integer statement.
+Se um grafo com \(n\ge 3\) vértices tem grau mínimo pelo menos \(n/2\), então ele possui um ciclo hamiltoniano. A forma com teto \(\lceil n/2\rceil\) é o enunciado inteiro útil.
 
-## The edge count
+## A contagem de arestas
 
-Minimum degree \(\lceil n/2\rceil\) forces at least \(n\lceil n/2\rceil/2\) edges. For even \(n\) that is \(n^2/4\), the same order as the Turán bound for triangles.
+O grau mínimo \(\lceil n/2\rceil\) força pelo menos \(n\lceil n/2\rceil/2\) arestas. Para \(n\) par, isso é \(n^2/4\), a mesma ordem da cota de Turán para triângulos.
 
-## Tightness
+## Justeza
 
-Two disjoint cliques of size \(n/2\) have minimum degree \(n/2-1\) and no Hamiltonian cycle. Dirac's bound cannot be lowered, and a complete graph meets it with room to spare.
+Dois cliques disjuntos de tamanho \(n/2\) têm grau mínimo \(n/2-1\) e nenhum ciclo hamiltoniano. A cota de Dirac não pode ser reduzida, e um grafo completo a satisfaz com folga.
 
-To check your understanding, state the minimum degree, multiply degree by order and build the two-clique example.
+Para verificar sua compreensão, indique o grau mínimo, multiplique o grau pela ordem e construa o exemplo dos dois cliques.
 
-A dense enough graph cannot avoid a cycle through every vertex, and two cliques show the density is necessary.
+Um grafo suficientemente denso não pode evitar um ciclo que passa por todos os vértices, e dois cliques mostram que essa densidade é necessária.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

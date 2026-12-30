@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Compare two objective vectors",
-      "Decide dominance",
-      "Discard a dominated point"
+      "Comparar dois vetores de objetivos",
+      "Decidir a dominância",
+      "Descartar um ponto dominado"
     ]
   },
   {
-    "label": "Weak dominance",
-    "section": "Weak dominance",
+    "label": "Dominância fraca",
+    "section": "Dominância fraca",
     "subgoals": [
-      "Distinguish weak from strict",
-      "Handle equal vectors",
-      "Apply the definition"
+      "Distinguir fraca de estrita",
+      "Tratar vetores iguais",
+      "Aplicar a definição"
     ]
   },
   {
-    "label": "A test on two points",
-    "section": "A test on two points",
+    "label": "Um teste com dois pontos",
+    "section": "Um teste sobre dois pontos",
     "subgoals": [
-      "Count winning coordinates",
-      "Count losing coordinates",
-      "Reach a verdict"
+      "Contar as coordenadas vencedoras",
+      "Contar as coordenadas perdedoras",
+      "Chegar a um veredito"
     ]
   }
 ]

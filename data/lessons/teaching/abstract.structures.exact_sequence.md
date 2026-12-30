@@ -1,25 +1,25 @@
-# Exact Sequences
+# Sequências Exatas
 
-**Exact sequence:** A chain $\cdots \to A \to B \to C \to \cdots$ with image equals kernel at every step: everything arriving continues, nothing extra. Short exact $0 \to A \to B \to C \to 0$ says $A$ injects, $C$ is the cokernel, and $|B| = |A|\cdot|C|$ for finite groups.
+**Sequência exata:** Uma cadeia $\cdots \to A \to B \to C \to \cdots$ em que a imagem é igual ao núcleo em cada passo: tudo o que chega continua, nada a mais. A sequência exata curta $0 \to A \to B \to C \to 0$ diz que $A$ é injetada, $C$ é o conúcleo, e $|B| = |A|\cdot|C|$ para grupos finitos.
 
-## Worked: 0 → Z --2→ Z → Z/2 → 0
+## Resolvido: 0 → Z --2→ Z → Z/2 → 0
 
-Verify exactness at each joint:
-1. At the first $\mathbb Z$: kernel of $\times 2$ is 0, matching the image of $0 \to \mathbb Z$.
-2. At the second $\mathbb Z$: image of $\times 2$ is $2\mathbb Z$; kernel of the projection is the evens $2\mathbb Z$. Match.
-3. At $\mathbb Z/2$: the projection is onto, kernel of $\mathbb Z/2 \to 0$ is everything. Match.
+Verifique a exatidão em cada junção:
+1. No primeiro $\mathbb Z$: o núcleo de $\times 2$ é 0, coincidindo com a imagem de $0 \to \mathbb Z$.
+2. No segundo $\mathbb Z$: a imagem de $\times 2$ é $2\mathbb Z$; o núcleo da projeção é o conjunto dos pares $2\mathbb Z$. Coincidem.
+3. Em $\mathbb Z/2$: a projeção é sobrejetora, o núcleo de $\mathbb Z/2 \to 0$ é tudo. Coincidem.
 
-So exactness is three local checks: kernels equal incoming images, joint by joint.
+Assim, a exatidão é composta de três verificações locais: núcleos iguais às imagens que chegam, junção por junção.
 
-## Worked: orders multiply
+## Resolvido: as ordens se multiplicam
 
-For $0 \to A \to B \to C \to 0$ with $|A| = 2$, $|C| = 3$:
-1. $A$ injects: 2 distinct elements land in $B$.
-2. $C \cong B/\mathrm{im}(A)$: each coset has $|A| = 2$ elements, with $|C| = 3$ cosets.
-3. So $|B| = 2 \cdot 3 = 6$: the middle order is forced by the ends.
+Para $0 \to A \to B \to C \to 0$ com $|A| = 2$, $|C| = 3$:
+1. $A$ é injetada: 2 elementos distintos chegam a $B$.
+2. $C \cong B/\mathrm{im}(A)$: cada classe lateral tem $|A| = 2$ elementos, com $|C| = 3$ classes laterais.
+3. Logo $|B| = 2 \cdot 3 = 6$: a ordem do termo do meio é forçada pelas extremidades.
 
-So short exact sequences turn $B$ into $|A|$ copies of $C$, counting does the rest.
+Assim, sequências exatas curtas transformam $B$ em $|A|$ cópias de $C$, e a contagem faz o resto.
 
-## Splitting
+## Cisão
 
-If the sequence splits, $B \cong A \oplus C$: the extension is trivial. Non-split extensions (like $Z_4$ over $0 \to Z_2 \to Z_4 \to Z_2 \to 0$) are where the theory bites.
+Se a sequência cinde, $B \cong A \oplus C$: a extensão é trivial. Extensões que não cindem (como $Z_4$ sobre $0 \to Z_2 \to Z_4 \to Z_2 \to 0$) são onde a teoria mostra sua força.

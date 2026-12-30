@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cylinder volume",
-    "section": "Cylinder volume",
+    "label": "Volume do cilindro",
+    "section": "Volume do cilindro",
     "subgoals": [
-      "State the relation used in cylinder volume",
-      "Identify the quantities in the cylinder volume step",
-      "Carry out the cylinder volume computation"
+      "Enunciar a relação usada no volume do cilindro",
+      "Identificar as grandezas na etapa do volume do cilindro",
+      "Realizar o cálculo do volume do cilindro"
     ]
   },
   {
-    "label": "The constraint",
-    "section": "The constraint",
+    "label": "A restrição",
+    "section": "A restrição",
     "subgoals": [
-      "State the relation used in the constraint",
-      "Identify the quantities in the the constraint step",
-      "Carry out the the constraint computation"
+      "Enunciar a relação usada na restrição",
+      "Identificar as grandezas na etapa da restrição",
+      "Realizar o cálculo da restrição"
     ]
   },
   {
-    "label": "The optimal dimensions",
-    "section": "The optimal dimensions",
+    "label": "As dimensões ótimas",
+    "section": "As dimensões ótimas",
     "subgoals": [
-      "State the relation used in the optimal dimensions",
-      "Identify the quantities in the the optimal dimensions step",
-      "Carry out the the optimal dimensions computation"
+      "Enunciar a relação usada nas dimensões ótimas",
+      "Identificar as grandezas na etapa das dimensões ótimas",
+      "Realizar o cálculo das dimensões ótimas"
     ]
   }
 ]

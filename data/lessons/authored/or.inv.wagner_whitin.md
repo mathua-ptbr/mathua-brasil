@@ -1,50 +1,50 @@
-# Dynamic lot sizing and the Wagner-Whitin property
+# Dimensionamento dinâmico de lotes e a propriedade de Wagner-Whitin
 
-Dynamic lot sizing plans production or orders over a finite horizon with time-varying known demand. Each period with an order incurs a fixed setup cost and units produced early to satisfy later demand incur holding cost. The Wagner-Whitin dynamic program finds the minimum-cost schedule by exploiting the zero-inventory-ordering property, which says that an optimal plan never carries inventory into a period where a new order is placed.
+O dimensionamento dinâmico de lotes planeja a produção ou os pedidos ao longo de um horizonte finito com demanda conhecida e variável no tempo. Cada período com um pedido incorre em um custo fixo de preparação, e as unidades produzidas antecipadamente para atender à demanda posterior incorrem em custo de armazenagem. O programa dinâmico de Wagner-Whitin encontra o cronograma de custo mínimo explorando a propriedade de ordenação com estoque zero, que afirma que um plano ótimo nunca carrega estoque para um período em que um novo pedido é feito.
 
-## Definition and notation
+## Definição e notação
 
-Let periods $t = 1, \dots, T$ have known demands $d_t \ge 0$. Setup cost is $K$ per period with positive production, holding cost is $h$ per unit per period and no backlogging is allowed. Let $x_t$ be production in period $t$ and $I_t$ ending inventory, with $I_0 = I_T = 0$ and balance $I_t = I_{t-1} + x_t - d_t$. Period $t$ incurs setup cost $K$ if $x_t > 0$ and holding cost $h I_t$.
+Sejam os períodos $t = 1, \dots, T$ com demandas conhecidas $d_t \ge 0$. O custo de preparação é $K$ por período com produção positiva, o custo de armazenagem é $h$ por unidade por período e não é permitido atraso (backlogging). Seja $x_t$ a produção no período $t$ e $I_t$ o estoque final, com $I_0 = I_T = 0$ e o balanço $I_t = I_{t-1} + x_t - d_t$. O período $t$ incorre em custo de preparação $K$ se $x_t > 0$ e em custo de armazenagem $h I_t$.
 
-The Wagner-Whitin recurrence computes the minimum cost $C(t)$ to satisfy demands in periods $1,\dots,t$:
+A recorrência de Wagner-Whitin calcula o custo mínimo $C(t)$ para atender às demandas nos períodos $1,\dots,t$:
 $$C(0) = 0, \qquad C(t) = \min_{1 \le j \le t} \left\{ C(j-1) + K + h \sum_{i=j+1}^{t} (i-j) d_i \right\}.$$
-Here $j$ is the most recent order period covering demand through $t$ and the sum charges holding cost for each unit of demand $d_i$ held from period $j$ to period $i$.
+Aqui $j$ é o período de pedido mais recente que cobre a demanda até $t$, e o somatório cobra o custo de armazenagem para cada unidade de demanda $d_i$ mantida do período $j$ até o período $i$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The model assumes deterministic known demands, constant setup and holding costs across periods, no capacity limits, no backlogging and linear holding cost proportional to units and time held. Demand and costs are nonnegative.
+O modelo assume demandas determinísticas conhecidas, custos de preparação e de armazenagem constantes ao longo dos períodos, ausência de limites de capacidade, ausência de atraso e custo de armazenagem linear proporcional às unidades e ao tempo de armazenagem. A demanda e os custos são não negativos.
 
-The zero-inventory-ordering property follows from an exchange argument. Suppose an order occurs in period $t$ while ending inventory $I_{t-1} > 0$ from an earlier order. Those units were produced earlier and carried into period $t$, so their production can be shifted later to period $t$ without increasing setup cost if period $t$ already has an order and it strictly reduces or preserves holding cost. Shifting continues until incoming inventory at an order period is zero. Thus there exists an optimal plan that orders only when inventory reaches zero.
+A propriedade de ordenação com estoque zero decorre de um argumento de troca. Suponha que ocorra um pedido no período $t$ enquanto o estoque final $I_{t-1} > 0$ proveniente de um pedido anterior. Essas unidades foram produzidas antes e carregadas até o período $t$, de modo que sua produção pode ser deslocada para mais tarde, para o período $t$, sem aumentar o custo de preparação se o período $t$ já tem um pedido, e reduz ou preserva estritamente o custo de armazenagem. O deslocamento continua até que o estoque de entrada em um período de pedido seja zero. Assim, existe um plano ótimo que faz pedidos apenas quando o estoque chega a zero.
 
-With zero-inventory ordering, each order covers a consecutive block of demand until the next order. If the block starts at period $j$ and ends at period $t$, setup cost is $K$ and demand in period $i$ is held for $i-j$ periods at cost $h(i-j)d_i$. Taking the minimum over possible block starts $j$ gives the recurrence. Because the residual problem for periods $j,\dots,t$ is independent of earlier periods once period $j-1$ ends with zero inventory, optimal substructure holds and the dynamic program returns the global optimum.
+Com a ordenação com estoque zero, cada pedido cobre um bloco consecutivo de demanda até o próximo pedido. Se o bloco começa no período $j$ e termina no período $t$, o custo de preparação é $K$ e a demanda no período $i$ é mantida por $i-j$ períodos ao custo $h(i-j)d_i$. Tomar o mínimo sobre os possíveis inícios de bloco $j$ fornece a recorrência. Como o problema residual para os períodos $j,\dots,t$ é independente dos períodos anteriores uma vez que o período $j-1$ termina com estoque zero, vale a subestrutura ótima e o programa dinâmico retorna o ótimo global.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Compute $C(0)=0$, then for $t = 1, \dots, T$ evaluate every candidate last order period $j \in \{1,\dots,t\}$, compute the block cost $K + h\sum_{i=j+1}^{t}(i-j)d_i$, add $C(j-1)$ and store the minimum along with the minimizing $j$ for backtracking. Complexity is $O(T^2)$ time and $O(T)$ memory. Backtracking from $T$ recovers order periods.
+Calcule $C(0)=0$ e, para $t = 1, \dots, T$, avalie cada candidato a último período de pedido $j \in \{1,\dots,t\}$, calcule o custo do bloco $K + h\sum_{i=j+1}^{t}(i-j)d_i$, some $C(j-1)$ e armazene o mínimo junto com o $j$ minimizante para a reconstrução da solução. A complexidade é $O(T^2)$ em tempo e $O(T)$ em memória. A reconstrução a partir de $T$ recupera os períodos de pedido.
 
-Worked example. Consider three periods with demands $d_1 = 10$, $d_2 = 8$, $d_3 = 6$, setup cost $K = 100$ and holding cost $h = 2$ per unit per period. The four possible zero-inventory order schedules including period 1 are:
+Exemplo resolvido. Considere três períodos com demandas $d_1 = 10$, $d_2 = 8$, $d_3 = 6$, custo de preparação $K = 100$ e custo de armazenagem $h = 2$ por unidade por período. Os quatro cronogramas possíveis de ordenação com estoque zero incluindo o período 1 são:
 
-- Order every period: $3 \times 100 = 300$.
-- Order periods 1 and 2, with period 2 covering $d_2$ and $d_3$: setup 200 plus holding $2 \times 6 = 12$, total 212.
-- Order periods 1 and 3, with period 1 covering $d_1$ and $d_2$: setup 200 plus holding $2 \times 8 = 16$, total 216.
-- Order only period 1, covering all demand: setup 100 plus holding $2 \times 8 + 2 \times 2 \times 6 = 16 + 24 = 40$, total 140.
+- Pedido em todos os períodos: $3 \times 100 = 300$.
+- Pedido nos períodos 1 e 2, com o período 2 cobrindo $d_2$ e $d_3$: preparação 200 mais armazenagem $2 \times 6 = 12$, total 212.
+- Pedido nos períodos 1 e 3, com o período 1 cobrindo $d_1$ e $d_2$: preparação 200 mais armazenagem $2 \times 8 = 16$, total 216.
+- Pedido apenas no período 1, cobrindo toda a demanda: preparação 100 mais armazenagem $2 \times 8 + 2 \times 2 \times 6 = 16 + 24 = 40$, total 140.
 
-The minimum is 140, so the optimal plan produces all demand in period 1.
+O mínimo é 140, então o plano ótimo produz toda a demanda no período 1.
 
-A single order covering periods 1 and 2 with setup $K$ and holding $h$ costs $K + h d_2$. For $K = 100$, $h = 2$ and $d_2 = 8$, that plan costs $100 + 16 = 116$.
+Um único pedido cobrindo os períodos 1 e 2 com preparação $K$ e armazenagem $h$ custa $K + h d_2$. Para $K = 100$, $h = 2$ e $d_2 = 8$, esse plano custa $100 + 16 = 116$.
 
-## Counterexample
+## Contraexemplo
 
-A lot-for-lot policy that orders exactly each period's demand is feasible and avoids holding cost, but it is not generally optimal when setup costs are large. In the worked example lot-for-lot costs 300 while ordering everything in period 1 costs 140. Conversely, always ordering everything in period 1 is not always optimal either when holding cost is large relative to setup cost or when early demand is small; the dynamic program is needed to compare blocks.
+Uma política lote a lote, que pede exatamente a demanda de cada período, é viável e evita o custo de armazenagem, mas não é geralmente ótima quando os custos de preparação são grandes. No exemplo resolvido, a política lote a lote custa 300, enquanto pedir tudo no período 1 custa 140. Por outro lado, pedir sempre tudo no período 1 também não é sempre ótimo quando o custo de armazenagem é grande em relação ao custo de preparação ou quando a demanda inicial é pequena; o programa dinâmico é necessário para comparar os blocos.
 
-A schedule that orders in period $t$ while carrying positive inventory violates the zero-inventory-ordering property. It can still be feasible, but an exchange can shift the earlier excess production to period $t$ and reduce holding cost without extra setup, so such a schedule is dominated.
+Um cronograma que faz um pedido no período $t$ enquanto carrega estoque positivo viola a propriedade de ordenação com estoque zero. Ele ainda pode ser viável, mas uma troca pode deslocar o excesso de produção anterior para o período $t$ e reduzir o custo de armazenagem sem preparação extra, de modo que tal cronograma é dominado.
 
-## Common mistakes
+## Erros comuns
 
-Students often evaluate holding cost as $h$ times total block demand once rather than weighting each period's demand by the number of periods it is held. Demand used in period $i$ is held $i-j$ periods, so the multiplier $(i-j)$ belongs inside the sum.
+Os estudantes frequentemente calculam o custo de armazenagem como $h$ vezes a demanda total do bloco uma única vez, em vez de ponderar a demanda de cada período pelo número de períodos em que ela é mantida. A demanda usada no período $i$ é mantida por $i-j$ períodos, então o multiplicador $(i-j)$ pertence ao interior do somatório.
 
-Another mistake treats the Wagner-Whitin property as an assumption that every optimal plan has no inventory in any period. The property says inventory is zero at an order period, not that inventory is always zero. Students also forget the $C(j-1)$ residual cost and compare only the last block, missing interactions with earlier setup decisions.
+Outro erro trata a propriedade de Wagner-Whitin como a hipótese de que todo plano ótimo tem estoque zero em qualquer período. A propriedade diz que o estoque é zero em um período de pedido, não que o estoque é sempre zero. Os estudantes também esquecem o custo residual $C(j-1)$ e comparam apenas o último bloco, perdendo as interações com decisões de preparação anteriores.
 
-## Related concepts
+## Conceitos relacionados
 
-Wagner-Whitin dynamic lot sizing builds on dynamic programming and EOQ cost logic. The zero-inventory-ordering property connects to $(s,S)$ policies under stochastic demand, while capacity-constrained or backlogging lot-sizing extensions require richer state variables.
+O dimensionamento dinâmico de lotes de Wagner-Whitin baseia-se em programação dinâmica e na lógica de custos do lote econômico (EOQ). A propriedade de ordenação com estoque zero conecta-se às políticas $(s,S)$ sob demanda estocástica, enquanto extensões de dimensionamento de lotes com restrições de capacidade ou com atraso exigem variáveis de estado mais ricas.

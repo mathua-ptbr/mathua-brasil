@@ -1,41 +1,41 @@
-# Kan extensions
+# Extensões de Kan
 
-Kan extensions generalize limits, colimits, adjoints and restriction of scalars by extending a functor along another functor. The left Kan extension is defined by a universal natural transformation and computed as a colimit over a comma category; the right Kan extension is its dual and computed as a limit. This lesson defines Kan extensions, computes them along the functor from a discrete category to the terminal category and counts natural transformations in examples.
+As extensões de Kan generalizam limites, colimites, adjuntos e restrição de escalares ao estender um funtor ao longo de outro funtor. A extensão de Kan à esquerda é definida por uma transformação natural universal e calculada como um colimite sobre uma categoria vírgula; a extensão de Kan à direita é sua dual e calculada como um limite. Esta aula define extensões de Kan, calcula-as ao longo do funtor da categoria discreta para a categoria terminal e conta transformações naturais em exemplos.
 
-## Definition and notation
+## Definição e notação
 
-Let $K:\mathcal{C}\to\mathcal{D}$ and $F:\mathcal{C}\to\mathcal{E}$ be functors. A **left Kan extension** of $F$ along $K$ is a functor $L:\mathcal{D}\to\mathcal{E}$ with a natural transformation $\eta:F\Rightarrow L\circ K$ universal among such pairs: for every $G:\mathcal{D}\to\mathcal{E}$ and natural transformation $\alpha:F\Rightarrow G\circ K$ there is a unique natural transformation $\beta:L\Rightarrow G$ with $\beta_K\circ\eta=\alpha$. The **right Kan extension** is the dual notion with $\varepsilon:R\circ K\Rightarrow F$.
+Sejam $K:\mathcal{C}\to\mathcal{D}$ e $F:\mathcal{C}\to\mathcal{E}$ funtores. Uma **extensão de Kan à esquerda** de $F$ ao longo de $K$ é um funtor $L:\mathcal{D}\to\mathcal{E}$ com uma transformação natural $\eta:F\Rightarrow L\circ K$ universal entre tais pares: para todo $G:\mathcal{D}\to\mathcal{E}$ e transformação natural $\alpha:F\Rightarrow G\circ K$ existe uma única transformação natural $\beta:L\Rightarrow G$ com $\beta_K\circ\eta=\alpha$. A **extensão de Kan à direita** é a noção dual com $\varepsilon:R\circ K\Rightarrow F$.
 
-## Left Kan extension as colimit
+## Extensão de Kan à esquerda como colimite
 
-Let $K:D_n\to\mathbf{1}$ be the unique functor from the discrete category on $n$ objects to the terminal category and let $F:D_n\to\mathbf{Set}$ assign a $k$-element set to each object. The left Kan extension of $F$ along $K$ evaluated at the unique object is the colimit of $F$, which is the coproduct of $n$ copies of a $k$-element set. Hence it has $nk$ elements.
+Seja $K:D_n\to\mathbf{1}$ o único funtor da categoria discreta sobre $n$ objetos para a categoria terminal e seja $F:D_n\to\mathbf{Set}$ associando um conjunto de $k$ elementos a cada objeto. A extensão de Kan à esquerda de $F$ ao longo de $K$ avaliada no único objeto é o colimite de $F$, que é o coproduto de $n$ cópias de um conjunto de $k$ elementos. Logo, tem $nk$ elementos.
 
-## Right Kan extension as limit
+## Extensão de Kan à direita como limite
 
-With the same $K$ and $F$, the right Kan extension of $F$ along $K$ at the unique object is the limit of $F$, namely the product of $n$ copies of a $k$-element set. It has $k^n$ elements. For $n=3$ and $k=2$, the right Kan extension has $2^3=8$ elements while the left Kan extension has 6 elements.
+Com o mesmo $K$ e $F$, a extensão de Kan à direita de $F$ ao longo de $K$ no único objeto é o limite de $F$, ou seja, o produto de $n$ cópias de um conjunto de $k$ elementos. Tem $k^n$ elementos. Para $n=3$ e $k=2$, a extensão de Kan à direita tem $2^3=8$ elementos, enquanto a extensão de Kan à esquerda tem 6 elementos.
 
-## Kan extensions and natural transformations
+## Extensões de Kan e transformações naturais
 
-Kan extensions can be characterized by natural isomorphisms of functor categories: $\operatorname{Nat}(LF,G)\cong\operatorname{Nat}(F,G\circ K)$ for left Kan extensions. Counting natural transformations on discrete categories illustrates the adjunction. If $F:D_n\to\mathbf{Set}$ assigns a $k$-element set to each object and $G$ is constant with value an $m$-element set, then a natural transformation $F\Rightarrow G$ is an independent function from a $k$-element set to an $m$-element set at each of the $n$ objects, giving $(m^k)^n=m^{kn}$ transformations.
+As extensões de Kan podem ser caracterizadas por isomorfismos naturais de categorias de funtores: $\operatorname{Nat}(LF,G)\cong\operatorname{Nat}(F,G\circ K)$ para extensões de Kan à esquerda. Contar transformações naturais em categorias discretas ilustra a adjunção. Se $F:D_n\to\mathbf{Set}$ associa um conjunto de $k$ elementos a cada objeto e $G$ é constante com valor um conjunto de $m$ elementos, então uma transformação natural $F\Rightarrow G$ é uma função independente de um conjunto de $k$ elementos para um conjunto de $m$ elementos em cada um dos $n$ objetos, dando $(m^k)^n=m^{kn}$ transformações.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Left Kan extensions along functors into the terminal category are colimits and right Kan extensions along such functors are limits; both are unique up to unique isomorphism.
+**Proposição.** Extensões de Kan à esquerda ao longo de funtores para a categoria terminal são colimites e extensões de Kan à direita ao longo de tais funtores são limites; ambas são únicas a menos de isomorfismo único.
 
-- Proof. Let $K:\mathcal{C}\to\mathbf{1}$. A left Kan extension of $F:\mathcal{C}\to\mathcal{E}$ along $K$ is a functor $L:\mathbf{1}\to\mathcal{E}$, equivalently an object $L(*)$ of $\mathcal{E}$, together with a natural transformation $\eta:F\Rightarrow L\circ K$, which is a cocone from $F$ to $L(*)$. Universality says that for every object $E$ and cocone $\alpha:F\Rightarrow E$ there is a unique morphism $L(*)\to E$ compatible with $\eta$ and $\alpha$. This is precisely the universal property of a colimit. The right Kan statement is identical with cones and limits. Uniqueness of Kan extensions follows from the uniqueness of universal objects or directly by the standard two-extension argument.
+- Prova. Seja $K:\mathcal{C}\to\mathbf{1}$. Uma extensão de Kan à esquerda de $F:\mathcal{C}\to\mathcal{E}$ ao longo de $K$ é um funtor $L:\mathbf{1}\to\mathcal{E}$, equivalentemente um objeto $L(*)$ de $\mathcal{E}$, juntamente com uma transformação natural $\eta:F\Rightarrow L\circ K$, que é um cocone de $F$ para $L(*)$. A universalidade diz que para todo objeto $E$ e cocone $\alpha:F\Rightarrow E$ existe um único morfismo $L(*)\to E$ compatível com $\eta$ e $\alpha$. Esta é precisamente a propriedade universal de um colimite. A afirmação para a extensão à direita é idêntica com cones e limites. A unicidade das extensões de Kan segue da unicidade dos objetos universais ou diretamente pelo argumento padrão das duas extensões.
 
-## Worked example
+## Exemplo resolvido
 
-Let $D$ be discrete on 4 objects and $F:D\to\mathbf{Set}$ assign a 3-element set to each object. The left Kan extension along $D\to\mathbf{1}$ has $4\cdot3=12$ elements at the unique object and the right Kan extension has $3^4=81$ elements. If $G$ is constant with a 2-element set, the number of natural transformations $F\Rightarrow G$ is $(2^3)^4=8^4=4096$, which also counts maps from $F$ to $G$ and matches the universal property of the left Kan extension applied to $G$.
+Seja $D$ discreta sobre 4 objetos e $F:D\to\mathbf{Set}$ associando um conjunto de 3 elementos a cada objeto. A extensão de Kan à esquerda ao longo de $D\to\mathbf{1}$ tem $4\cdot3=12$ elementos no único objeto e a extensão de Kan à direita tem $3^4=81$ elementos. Se $G$ é constante com um conjunto de 2 elementos, o número de transformações naturais $F\Rightarrow G$ é $(2^3)^4=8^4=4096$, que também conta as aplicações de $F$ para $G$ e coincide com a propriedade universal da extensão de Kan à esquerda aplicada a $G$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Kan extensions do not always exist for arbitrary functors between large categories; existence requires certain colimits or limits to exist in the target, such as cocompleteness for left Kan extensions along small functors. Even in complete categories, the pointwise formula involves comma categories and may produce large objects if the index category is large, so set-theoretic care is needed.
+As extensões de Kan nem sempre existem para funtores arbitrários entre categorias grandes; a existência exige que certos colimites ou limites existam no alvo, como a cocompletude para extensões de Kan à esquerda ao longo de funtores pequenos. Mesmo em categorias completas, a fórmula pontual envolve categorias vírgula e pode produzir objetos grandes se a categoria índice for grande, de modo que é preciso cuidado com questões de teoria dos conjuntos.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse left Kan extension with restriction along $K$. Restriction sends a functor on $\mathcal{D}$ to its composite with $K$, going in the opposite direction to extension. Kan extension is left or right adjoint to restriction, not the same operation; keeping the direction of the natural transformation in the universal property distinguishes left from right.
+Um erro comum é confundir a extensão de Kan à esquerda com a restrição ao longo de $K$. A restrição envia um funtor sobre $\mathcal{D}$ para sua composição com $K$, indo na direção oposta à da extensão. A extensão de Kan é adjunta à esquerda ou à direita da restrição, não a mesma operação; manter a direção da transformação natural na propriedade universal distingue a extensão à esquerda da à direita.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on adjunctions, limits and colimits. It leads to density theorems, derived functors, sheafification and the construction of free categories and monads.
+Esta aula se baseia em adjunções, limites e colimites. Ela conduz aos teoremas de densidade, funtores derivados, feixificação e à construção de categorias livres e mônadas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two ways to be wrong",
-    "section": "Two ways to be wrong",
+    "label": "Duas maneiras de errar",
+    "section": "Duas maneiras de errar",
     "subgoals": [
-      "Define forward error as distance to the true answer",
-      "Define backward error as perturbation of the data",
-      "Separate approximation error from input error"
+      "Definir erro direto como a distância até a resposta verdadeira",
+      "Definir erro reverso como perturbação dos dados",
+      "Separar erro de aproximação de erro de entrada"
     ]
   },
   {
-    "label": "Residuals and backward error",
-    "section": "Residuals and backward error",
+    "label": "Resíduos e erro reverso",
+    "section": "Resíduos e erro reverso",
     "subgoals": [
-      "Compute a residual at the computed point",
-      "Interpret a small residual as a nearby exact problem",
-      "See why residual differs from forward error"
+      "Calcular um resíduo no ponto computado",
+      "Interpretar um resíduo pequeno como um problema exato próximo",
+      "Entender por que o resíduo difere do erro direto"
     ]
   },
   {
-    "label": "Turning backward into forward",
-    "section": "Turning backward into forward",
+    "label": "Convertendo o erro reverso em erro direto",
+    "section": "Convertendo erro reverso em erro direto",
     "subgoals": [
-      "Divide the residual by the derivative",
-      "Recognise an ill-conditioned root",
-      "Report both measures"
+      "Dividir o resíduo pela derivada",
+      "Reconhecer uma raiz mal condicionada",
+      "Reportar ambas as medidas"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# Set cover harmonic approximation and PTAS knapsack
+# Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila
 
-Greedy maximum-coverage achieves an H_n approximation for set cover, while rounding item values yields a fully polynomial-time approximation scheme for knapsack. This lesson develops Set cover harmonic approximation and PTAS knapsack by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+A cobertura máxima gulosa atinge uma aproximação \(H_n\) para a cobertura de conjuntos, enquanto o arredondamento dos valores dos itens produz um esquema de aproximação em tempo polinomial completo para o problema da mochila. Esta aula desenvolve a aproximação harmônica para cobertura de conjuntos e o PTAS para o problema da mochila fixando as definições, concentrando-se nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Set cover harmonic approximation and PTAS knapsack: definitions and notation
+## Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: definições e notação
 
-Greedy maximum-coverage achieves an H_n approximation for set cover, while rounding item values yields a fully polynomial-time approximation scheme for knapsack. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A cobertura máxima gulosa atinge uma aproximação \(H_n\) para a cobertura de conjuntos, enquanto o arredondamento dos valores dos itens produz um esquema de aproximação em tempo polinomial completo para o problema da mochila. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui \(x\) denota um estado ou variável típico e \(n\) denota uma contagem ou parâmetro finito.
 
-## Set cover harmonic approximation and PTAS knapsack: core result
+## Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: resultado central
 
-The central claim for Set cover harmonic approximation and PTAS knapsack is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Greedy maximum-coverage achieves an H_n approximation for set cover, while rounding item values yields a fully polynomial-time approximation scheme for knapsack. The derivation below records the structural reason this works.
+A afirmação central sobre a aproximação harmônica para cobertura de conjuntos e o PTAS para o problema da mochila é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. A cobertura máxima gulosa atinge uma aproximação \(H_n\) para a cobertura de conjuntos, enquanto o arredondamento dos valores dos itens produz um esquema de aproximação em tempo polinomial completo para o problema da mochila. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Set cover harmonic approximation and PTAS knapsack: worked patterns
+## Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: padrões resolvidos
 
-Practice for Set cover harmonic approximation and PTAS knapsack varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática da aproximação harmônica para cobertura de conjuntos e do PTAS para o problema da mochila varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Set cover harmonic approximation and PTAS knapsack: Greedy maximum-coverage achieves an H_n approximation for set cover, while rounding item values yields a fully polynomial-time approximation scheme for knapsack.
+Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: a cobertura máxima gulosa atinge uma aproximação \(H_n\) para a cobertura de conjuntos, enquanto o arredondamento dos valores dos itens produz um esquema de aproximação em tempo polinomial completo para o problema da mochila.
 
-## Theorem
+## Teorema
 
-Under the definitions of Set cover harmonic approximation and PTAS knapsack, every finite instance satisfies the characterization summarized here: Greedy maximum-coverage achieves an H_n approximation for set cover, while rounding item values yields a fully polynomial-time approximation scheme for knapsack.
+Sob as definições da aproximação harmônica para cobertura de conjuntos e do PTAS para o problema da mochila, toda instância finita satisfaz a caracterização aqui resumida: a cobertura máxima gulosa atinge uma aproximação \(H_n\) para a cobertura de conjuntos, enquanto o arredondamento dos valores dos itens produz um esquema de aproximação em tempo polinomial completo para o problema da mochila.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite sum associated with Set cover harmonic approximation and PTAS knapsack adds the integers from 1 through 25. What is the total?
+Uma soma finita associada à aproximação harmônica para cobertura de conjuntos e ao PTAS para o problema da mochila soma os inteiros de 1 a 25. Qual é o total?
 
-The answer is **325**. The arithmetic sum formula gives 25 times 25 plus 1 divided by 2 = 325.
+A resposta é **325**. A fórmula da soma aritmética dá 25 vezes 25 mais 1 dividido por 2 = 325.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Set cover harmonic approximation and PTAS knapsack drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais da aproximação harmônica para cobertura de conjuntos e do PTAS para o problema da mochila remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Set cover harmonic approximation and PTAS knapsack is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum na aproximação harmônica para cobertura de conjuntos e no PTAS para o problema da mochila é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Approximation ratios: vertex cover and metric TSP and The knapsack problem.
+Esta aula se baseia em Razões de aproximação: cobertura de vértices e TSP métrico e no problema da mochila.

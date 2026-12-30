@@ -1,27 +1,27 @@
-# Gauss-Jordan elimination
+# Eliminação de Gauss-Jordan
 
-Gauss-Jordan elimination reduces an augmented matrix to reduced row echelon form, so the solution is read directly from the last column.
+A eliminação de Gauss-Jordan reduz uma matriz aumentada à forma escalonada reduzida por linhas, de modo que a solução é lida diretamente da última coluna.
 
-## The augmented matrix
+## A matriz aumentada
 
-Write each equation as a row, with the constants in an extra column. Row operations preserve the solution set.
+Escreva cada equação como uma linha, com as constantes em uma coluna extra. As operações elementares sobre linhas preservam o conjunto solução.
 
-The goal is a pivot of 1 in each variable column and zeros elsewhere in that column.
+O objetivo é obter um pivô igual a 1 em cada coluna de variável e zeros nas demais entradas dessa coluna.
 
-A row swap is a valid operation and may be needed to bring a nonzero entry into the pivot position.
+A troca de linhas é uma operação válida e pode ser necessária para trazer uma entrada não nula à posição do pivô.
 
-## Elimination and back substitution
+## Eliminação e substituição regressiva
 
-Gauss-Jordan elimination removes variables both above and below each pivot. The result needs no separate back substitution.
+A eliminação de Gauss-Jordan elimina variáveis tanto acima quanto abaixo de cada pivô. O resultado não exige uma substituição regressiva separada.
 
-The determinant is the product of the pivots before normalization, with a sign change for each row swap.
+O determinante é o produto dos pivôs antes da normalização, com uma mudança de sinal para cada troca de linhas.
 
-The extra work above the pivots is what distinguishes Gauss-Jordan from ordinary Gaussian elimination.
+O trabalho extra acima dos pivôs é o que distingue a eliminação de Gauss-Jordan da eliminação de Gauss comum.
 
-## Singular systems
+## Sistemas singulares
 
-A zero pivot with a nonzero constant in its row means the system is inconsistent. A zero row of zeros means infinitely many solutions.
+Um pivô nulo com uma constante não nula em sua linha significa que o sistema é inconsistente. Uma linha nula de zeros significa infinitas soluções.
 
-The coefficient determinant is zero exactly when the system does not have a unique solution.
+O determinante dos coeficientes é zero exatamente quando o sistema não tem solução única.
 
-A nearly zero pivot can cause instability even when the matrix is not exactly singular.
+Um pivô próximo de zero pode causar instabilidade mesmo quando a matriz não é exatamente singular.

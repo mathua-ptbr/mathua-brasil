@@ -1,17 +1,17 @@
-# The duality gap
+# A lacuna de dualidade
 
-The duality gap is the difference between a primal objective value and a dual objective value at a feasible pair. It is always non-negative and it bounds the suboptimality of both. A small gap is the standard stopping certificate in convex optimization.
+A lacuna de dualidade é a diferença entre um valor da função objetivo primal e um valor da função objetivo dual em um par viável. Ela é sempre não negativa e limita a subotimalidade de ambos. Uma lacuna pequena é o certificado de parada padrão em otimização convexa.
 
-## Computing a gap
+## Calculando uma lacuna
 
-Evaluate the primal objective at a feasible point and the dual function at a dual-feasible multiplier vector, then subtract. Absolute values are unnecessary because the sign is guaranteed. The result is a number in objective units, which makes it directly comparable with a tolerance.
+Calcule o valor da função objetivo primal em um ponto viável e a função dual em um vetor de multiplicadores dual-viável, depois subtraia. Valores absolutos são desnecessários porque o sinal é garantido. O resultado é um número em unidades da função objetivo, o que o torna diretamente comparável com uma tolerância.
 
-## Testing a stopping rule
+## Testando uma regra de parada
 
-Stop when the gap falls below a tolerance. The gap bounds how much better the true optimum can be than the current primal point, so the tolerance has a clear meaning. A relative tolerance divides the gap by the objective magnitude and is safer across scales.
+Pare quando a lacuna ficar abaixo de uma tolerância. A lacuna limita o quanto o ótimo verdadeiro pode ser melhor que o ponto primal atual, então a tolerância tem um significado claro. Uma tolerância relativa divide a lacuna pela magnitude da função objetivo e é mais segura entre escalas.
 
-## Comparing two pairs
+## Comparando dois pares
 
-Two feasible pairs can be ranked by their gaps, and the smaller gap certifies a better bound. The primal values and dual values each improve in their own direction, so the comparison should report both. A pair with a smaller gap but a worse primal value is still a better certificate, not a better solution.
+Dois pares viáveis podem ser ordenados por suas lacunas, e a lacuna menor certifica um limite melhor. Os valores primais e os valores duais melhoram cada um em sua própria direção, então a comparação deve reportar ambos. Um par com lacuna menor, mas valor primal pior, ainda é um certificado melhor, não uma solução melhor.
 
-The gap is the number that makes a solver's stopping rule meaningful. It converts an abstract convergence claim into a bound on how far the answer can be from optimal.
+A lacuna é o número que torna significativa a regra de parada de um solucionador. Ela converte uma afirmação abstrata de convergência em um limite de quão longe a resposta pode estar do ótimo.

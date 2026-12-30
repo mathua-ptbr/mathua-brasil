@@ -1,41 +1,41 @@
-# The Yoneda lemma
+# O lema de Yoneda
 
-The Yoneda lemma is the foundational computation of category theory: natural transformations out of a representable functor are determined by a single element of the target functor at the representing object. It turns questions about natural transformations into questions about sets and elements. This lesson states both covariant and contravariant forms, proves the bijection and applies it to representable functors and hom-sets.
+O lema de Yoneda é o cálculo fundamental da teoria das categorias: transformações naturais a partir de um funtor representável são determinadas por um único elemento do funtor alvo no objeto que representa. Ele transforma perguntas sobre transformações naturais em perguntas sobre conjuntos e elementos. Esta aula enuncia as formas covariante e contravariante, demonstra a bijeção e a aplica a funtores representáveis e hom-conjuntos.
 
-## Definition and notation
+## Definição e notação
 
-**Yoneda lemma.** Let $\mathcal{C}$ be a locally small category, let $F:\mathcal{C}\to\mathbf{Set}$ be a functor and let $A$ be an object of $\mathcal{C}$. There is a natural bijection $$\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)$$ sending a natural transformation $\alpha$ to $\alpha_A(1_A)$ and an element $u\in F(A)$ to the natural transformation with components $\alpha_X(f)=F(f)(u)$.
+**Lema de Yoneda.** Seja $\mathcal{C}$ uma categoria localmente pequena, seja $F:\mathcal{C}\to\mathbf{Set}$ um funtor e seja $A$ um objeto de $\mathcal{C}$. Existe uma bijeção natural $$\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)$$ que envia uma transformação natural $\alpha$ a $\alpha_A(1_A)$ e um elemento $u\in F(A)$ à transformação natural com componentes $\alpha_X(f)=F(f)(u)$.
 
-## The Yoneda bijection
+## A bijeção de Yoneda
 
-The two maps are inverse. If $u\in F(A)$ produces $\alpha$, then $\alpha_A(1_A)=F(1_A)(u)=u$. If $\alpha$ is a natural transformation and $u=\alpha_A(1_A)$, then for $f:A\to X$ naturality of $\alpha$ on $f$ gives $\alpha_X(f)=\alpha_X(f\circ1_A)=F(f)\circ\alpha_A(1_A)=F(f)(u)$. Thus the data of a natural transformation is exactly one element of $F(A)$. In particular, for $F(X)=X^k$ on sets and an $n$-element set $A$, the number of natural transformations is $n^k$.
+Os dois mapas são inversos. Se $u\in F(A)$ produz $\alpha$, então $\alpha_A(1_A)=F(1_A)(u)=u$. Se $\alpha$ é uma transformação natural e $u=\alpha_A(1_A)$, então, para $f:A\to X$, a naturalidade de $\alpha$ em $f$ dá $\alpha_X(f)=\alpha_X(f\circ1_A)=F(f)\circ\alpha_A(1_A)=F(f)(u)$. Assim, os dados de uma transformação natural são exatamente um elemento de $F(A)$. Em particular, para $F(X)=X^k$ em conjuntos e um conjunto $A$ com $n$ elementos, o número de transformações naturais é $n^k$.
 
-## Contravariant Yoneda for presheaves
+## Yoneda contravariante para pré-feixes
 
-For a presheaf $F:\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$ there is an analogous bijection $\operatorname{Nat}(\operatorname{Hom}(-,A),F)\cong F(A)$. For example, let $F(X)$ be the set of $m$-tuples of subsets of $X$; this is contravariant because a function $X\to Y$ pulls subsets back. For an $n$-element set $A$, $\mathcal{P}(A)$ has $2^n$ subsets, so $F(A)$ has $(2^n)^m=2^{nm}$ elements and there are $2^{nm}$ natural transformations from $\operatorname{Hom}(-,A)$ to $F$.
+Para um pré-feixe $F:\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$ há uma bijeção análoga $\operatorname{Nat}(\operatorname{Hom}(-,A),F)\cong F(A)$. Por exemplo, seja $F(X)$ o conjunto das $m$-uplas de subconjuntos de $X$; isto é contravariante porque uma função $X\to Y$ puxa subconjuntos para trás. Para um conjunto $A$ com $n$ elementos, $\mathcal{P}(A)$ tem $2^n$ subconjuntos, logo $F(A)$ tem $(2^n)^m=2^{nm}$ elementos e há $2^{nm}$ transformações naturais de $\operatorname{Hom}(-,A)$ para $F$.
 
-## Natural transformations between representables
+## Transformações naturais entre representáveis
 
-Taking $F=\operatorname{Hom}(B,-)$ gives $\operatorname{Nat}(\operatorname{Hom}(A,-),\operatorname{Hom}(B,-))\cong\operatorname{Hom}(B,A)$. Natural transformations therefore correspond to functions from $B$ to $A$. With $|A|=a$ and $|B|=b$ in finite sets, there are $a^b$ such transformations. This is Yoneda's explanation of the full faithfulness of the Yoneda embedding.
+Tomando $F=\operatorname{Hom}(B,-)$ obtém-se $\operatorname{Nat}(\operatorname{Hom}(A,-),\operatorname{Hom}(B,-))\cong\operatorname{Hom}(B,A)$. As transformações naturais correspondem, portanto, a funções de $B$ para $A$. Com $|A|=a$ e $|B|=b$ em conjuntos finitos, há $a^b$ tais transformações. Esta é a explicação de Yoneda para a plena fidelidade do mergulho de Yoneda.
 
-## Theorem and proof sketch
+## Teorema e esboço de demonstração
 
-**Theorem (proof of the Yoneda lemma).** For every functor $F:\mathcal{C}\to\mathbf{Set}$ and object $A$, evaluation at the identity gives a bijection $\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)$, natural in $A$ and $F$.
+**Teorema (demonstração do lema de Yoneda).** Para todo funtor $F:\mathcal{C}\to\mathbf{Set}$ e objeto $A$, a avaliação na identidade dá uma bijeção $\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)$, natural em $A$ e $F$.
 
-- Proof. Define $\Phi(\alpha)=\alpha_A(1_A)$ and $\Psi(u)=\alpha^{(u)}$ where $\alpha^{(u)}_X(f)=F(f)(u)$. For $u\in F(A)$, $\Phi(\Psi(u))=F(1_A)(u)=u$. For a natural transformation $\alpha$ and any $f:A\to X$, naturality says $\alpha_X(f)=\alpha_X(f\circ1_A)=F(f)(\alpha_A(1_A))=F(f)(\Phi(\alpha))$, so $\alpha=\Psi(\Phi(\alpha))$. Hence $\Phi$ and $\Psi$ are inverse bijections. Naturality in $A$ and $F$ follows directly from the formula $\alpha_X(f)=F(f)(u)$ and is checked by composing with morphisms and natural transformations.
+- Demonstração. Defina $\Phi(\alpha)=\alpha_A(1_A)$ e $\Psi(u)=\alpha^{(u)}$, onde $\alpha^{(u)}_X(f)=F(f)(u)$. Para $u\in F(A)$, $\Phi(\Psi(u))=F(1_A)(u)=u$. Para uma transformação natural $\alpha$ e qualquer $f:A\to X$, a naturalidade diz que $\alpha_X(f)=\alpha_X(f\circ1_A)=F(f)(\alpha_A(1_A))=F(f)(\Phi(\alpha))$, logo $\alpha=\Psi(\Phi(\alpha))$. Portanto, $\Phi$ e $\Psi$ são bijeções inversas. A naturalidade em $A$ e $F$ segue diretamente da fórmula $\alpha_X(f)=F(f)(u)$ e é verificada compondo com morfismos e transformações naturais.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$ let $F(X)=X^2$ and let $A$ have 5 elements. Then $F(A)$ has $5^2=25$ elements, so there are 25 natural transformations from $\operatorname{Hom}(A,-)$ to $F$. For the presheaf of 2-tuples of subsets, with $A$ a 3-element set, $F(A)$ has $(2^3)^2=64$ elements, so there are 64 natural transformations from $\operatorname{Hom}(-,A)$ to $F$. Natural transformations from $\operatorname{Hom}(A,-)$ to $\operatorname{Hom}(B,-)$ number $4^3=64$ when $|A|=4$ and $|B|=3$.
+Em $\mathbf{Set}$, seja $F(X)=X^2$ e seja $A$ um conjunto com 5 elementos. Então $F(A)$ tem $5^2=25$ elementos, logo há 25 transformações naturais de $\operatorname{Hom}(A,-)$ para $F$. Para o pré-feixe das 2-uplas de subconjuntos, com $A$ um conjunto de 3 elementos, $F(A)$ tem $(2^3)^2=64$ elementos, logo há 64 transformações naturais de $\operatorname{Hom}(-,A)$ para $F$. As transformações naturais de $\operatorname{Hom}(A,-)$ para $\operatorname{Hom}(B,-)$ são em número de $4^3=64$ quando $|A|=4$ e $|B|=3$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The Yoneda bijection requires a covariant functor for the covariant hom and a contravariant functor for the contravariant hom. Trying to apply the covariant formula to $\operatorname{Hom}(-,A)$ gives the wrong variance and an incorrect count. Also the lemma computes natural transformations into any functor $F$, not only natural isomorphisms; those require an additional universal element condition.
+A bijeção de Yoneda exige um funtor covariante para o hom covariante e um funtor contravariante para o hom contravariante. Tentar aplicar a fórmula covariante a $\operatorname{Hom}(-,A)$ dá a variância errada e uma contagem incorreta. Além disso, o lema calcula transformações naturais para qualquer funtor $F$, não apenas isomorfismos naturais; estes exigem uma condição adicional de elemento universal.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse the two sides and think the number of natural transformations is the cardinality of $F$ at the domain of a component. The correct set is $F(A)$ where $A$ is the fixed argument representing the hom functor. For $\operatorname{Hom}(A,-)$ the count is $|F(A)|$, not $|F(X)|$ for another object $X$.
+Um erro comum é confundir os dois lados e pensar que o número de transformações naturais é a cardinalidade de $F$ no domínio de uma componente. O conjunto correto é $F(A)$, onde $A$ é o argumento fixo que representa o funtor hom. Para $\operatorname{Hom}(A,-)$ a contagem é $|F(A)|$, e não $|F(X)|$ para outro objeto $X$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on representable functors and natural transformations. It leads to the Yoneda embedding, universal elements, adjunctions and the fully faithful embedding of any category into presheaves.
+Esta aula se apoia em funtores representáveis e transformações naturais. Ela leva ao mergulho de Yoneda, aos elementos universais, às adjunções e ao mergulho plenamente fiel de qualquer categoria em pré-feixes.

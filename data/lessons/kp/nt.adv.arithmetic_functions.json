@@ -1,26 +1,26 @@
 [
   {
-    "label": "Divisor Functions",
-    "section": "Divisor Functions",
+    "label": "Funções divisoras",
+    "section": "Funções Divisoras",
     "subgoals": [
-      "Evaluate a divisor function from a prime factorisation",
-      "Apply divisor functions to a concrete example"
+      "Calcular uma função divisora a partir de uma fatoração em primos",
+      "Aplicar funções divisoras a um exemplo concreto"
     ]
   },
   {
-    "label": "Dirichlet Convolution",
-    "section": "Dirichlet Convolution",
+    "label": "Convolução de Dirichlet",
+    "section": "Convolução de Dirichlet",
     "subgoals": [
-      "Compute a Dirichlet convolution term",
-      "Apply dirichlet convolution to a concrete example"
+      "Calcular um termo da convolução de Dirichlet",
+      "Aplicar a convolução de Dirichlet a um exemplo concreto"
     ]
   },
   {
-    "label": "Multiplicative Functions",
-    "section": "Multiplicative Functions",
+    "label": "Funções multiplicativas",
+    "section": "Funções Multiplicativas",
     "subgoals": [
-      "Test multiplicativity on coprime inputs",
-      "Apply multiplicative functions to a concrete example"
+      "Testar a multiplicatividade em entradas coprimas",
+      "Aplicar funções multiplicativas a um exemplo concreto"
     ]
   }
 ]

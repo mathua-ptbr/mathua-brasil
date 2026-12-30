@@ -1,41 +1,41 @@
-# Unit and counit of an adjunction
+# Unidade e counidade de uma adjunção
 
-Every adjunction has a unit natural transformation from the identity to the composite right-left and a counit from the left-right composite to the identity. These transformations satisfy two triangle identities and allow one to define the adjunction without mentioning hom-sets. This lesson defines unit and counit, computes their targets for the product-exponential adjunction and explains how triangle identities work on discrete categories.
+Toda adjunção tem uma transformação natural unidade da identidade para o composto direita-esquerda e uma counidade do composto esquerda-direita para a identidade. Essas transformações satisfazem duas identidades triangulares e permitem definir a adjunção sem mencionar hom-conjuntos. Esta aula define unidade e counidade, calcula seus alvos para a adjunção produto-exponencial e explica como as identidades triangulares funcionam em categorias discretas.
 
-## Definition and notation
+## Definição e notação
 
-For an adjunction $F\dashv G$ with $F:\mathcal{C}\to\mathcal{D}$ and $G:\mathcal{D}\to\mathcal{C}$, the **unit** is a natural transformation $\eta:1_{\mathcal{C}}\Rightarrow G\circ F$ and the **counit** is a natural transformation $\varepsilon:F\circ G\Rightarrow 1_{\mathcal{D}}$. They satisfy the triangle identities $\varepsilon_{F(x)}\circ F(\eta_x)=1_{F(x)}$ and $G(\varepsilon_y)\circ\eta_{G(y)}=1_{G(y)}$ for all objects $x,y$.
+Para uma adjunção $F\dashv G$ com $F:\mathcal{C}\to\mathcal{D}$ e $G:\mathcal{D}\to\mathcal{C}$, a **unidade** é uma transformação natural $\eta:1_{\mathcal{C}}\Rightarrow G\circ F$ e a **counidade** é uma transformação natural $\varepsilon:F\circ G\Rightarrow 1_{\mathcal{D}}$. Elas satisfazem as identidades triangulares $\varepsilon_{F(x)}\circ F(\eta_x)=1_{F(x)}$ e $G(\varepsilon_y)\circ\eta_{G(y)}=1_{G(y)}$ para todos os objetos $x,y$.
 
-## The unit natural transformation
+## A transformação natural unidade
 
-For the adjunction $F(X)=A\times X$ and $G(Y)=Y^A$ on sets, $G(F(X))=(A\times X)^A$ is the set of functions from $A$ to $A\times X$. If $A$ has $a$ elements and $X$ has $x$ elements, then $A\times X$ has $ax$ elements and the target of the unit component has $(ax)^a$ elements. The component $\eta_X:X\to(A\times X)^A$ sends $x$ to the function $a\mapsto(a,x)$.
+Para a adjunção $F(X)=A\times X$ e $G(Y)=Y^A$ em conjuntos, $G(F(X))=(A\times X)^A$ é o conjunto das funções de $A$ em $A\times X$. Se $A$ tem $a$ elementos e $X$ tem $x$ elementos, então $A\times X$ tem $ax$ elementos e o alvo da componente da unidade tem $(ax)^a$ elementos. A componente $\eta_X:X\to(A\times X)^A$ envia $x$ à função $a\mapsto(a,x)$.
 
-## The counit natural transformation
+## A transformação natural counidade
 
-The counit component at $Y$ has source $F(G(Y))=A\times Y^A$ and target $Y$. If $A$ has $a$ elements and $Y$ has $y$ elements, then $Y^A$ has $y^a$ elements and the source of the counit has $a\cdot y^a$ elements. The component $\varepsilon_Y:A\times Y^A\to Y$ is evaluation, sending $(a,f)$ to $f(a)$.
+A componente da counidade em $Y$ tem fonte $F(G(Y))=A\times Y^A$ e alvo $Y$. Se $A$ tem $a$ elementos e $Y$ tem $y$ elementos, então $Y^A$ tem $y^a$ elementos e a fonte da counidade tem $a\cdot y^a$ elementos. A componente $\varepsilon_Y:A\times Y^A\to Y$ é a avaliação, enviando $(a,f)$ a $f(a)$.
 
-## Triangle identities and discrete adjunctions
+## Identidades triangulares e adjunções discretas
 
-The triangle identities express that applying $F$ to the unit and then the counit recovers the identity on $F(x)$ and that the dual composite recovers the identity on $G(y)$. Between discrete categories on $n$ and $m$ objects, an adjunction is determined by a bijection on objects and its inverse. The unit and counit components are then all identities and the triangle identities hold automatically. Hence there are $n!$ adjoint functor pairs when $n=m$ and none otherwise.
+As identidades triangulares expressam que aplicar $F$ à unidade e em seguida a counidade recupera a identidade em $F(x)$ e que o composto dual recupera a identidade em $G(y)$. Entre categorias discretas com $n$ e $m$ objetos, uma adjunção é determinada por uma bijeção sobre os objetos e sua inversa. As componentes da unidade e da counidade são então todas identidades e as identidades triangulares valem automaticamente. Portanto, há $n!$ pares de funtores adjuntos quando $n=m$ e nenhum caso contrário.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Given an adjunction via natural bijections $\varphi_{x,y}:\operatorname{Hom}(F(x),y)\to\operatorname{Hom}(x,G(y))$, defining $\eta_x=\varphi_{x,F(x)}(1_{F(x)})$ and $\varepsilon_y=\varphi_{G(y),y}^{-1}(1_{G(y)})$ yields natural transformations satisfying the triangle identities. Conversely unit and counit satisfying the triangle identities determine the adjunction bijection $f\mapsto G(f)\circ\eta_x$ with inverse $g\mapsto \varepsilon_y\circ F(g)$.
+**Proposição.** Dada uma adjunção por meio de bijeções naturais $\varphi_{x,y}:\operatorname{Hom}(F(x),y)\to\operatorname{Hom}(x,G(y))$, definir $\eta_x=\varphi_{x,F(x)}(1_{F(x)})$ e $\varepsilon_y=\varphi_{G(y),y}^{-1}(1_{G(y)})$ produz transformações naturais que satisfazem as identidades triangulares. Reciprocamente, unidade e counidade que satisfazem as identidades triangulares determinam a bijeção da adjunção $f\mapsto G(f)\circ\eta_x$ com inversa $g\mapsto \varepsilon_y\circ F(g)$.
 
-- Proof. Naturality of $\eta$ follows from naturality of $\varphi$ applied to the identity family on $F(x)$ and naturality of $\varepsilon$ follows from the inverse natural bijection. For the first triangle, $\varepsilon_{F(x)}\circ F(\eta_x)$ corresponds under $\varphi$ to $\varphi(\varepsilon_{F(x)}\circ F(\eta_x))=\varphi(\varepsilon_{F(x)})\circ\eta_x=1_{G(F(x))}\circ\eta_x=\eta_x$, which is the image of $1_{F(x)}$, so the composite is $1_{F(x)}$. The second triangle is dual. Conversely, given $\eta,\varepsilon$, the maps $f\mapsto G(f)\circ\eta_x$ and $g\mapsto\varepsilon_y\circ F(g)$ are inverse by the triangle identities and natural in $x,y$.
+- Prova. A naturalidade de $\eta$ segue da naturalidade de $\varphi$ aplicada à família identidade em $F(x)$ e a naturalidade de $\varepsilon$ segue da bijeção natural inversa. Para o primeiro triângulo, $\varepsilon_{F(x)}\circ F(\eta_x)$ corresponde sob $\varphi$ a $\varphi(\varepsilon_{F(x)}\circ F(\eta_x))=\varphi(\varepsilon_{F(x)})\circ\eta_x=1_{G(F(x))}\circ\eta_x=\eta_x$, que é a imagem de $1_{F(x)}$, logo o composto é $1_{F(x)}$. O segundo triângulo é dual. Reciprocamente, dadas $\eta,\varepsilon$, as aplicações $f\mapsto G(f)\circ\eta_x$ e $g\mapsto\varepsilon_y\circ F(g)$ são inversas pelas identidades triangulares e naturais em $x,y$.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$ with $|A|=2$, $|X|=3$ and $|Y|=4$, the target of the unit component has $(2\cdot3)^2=6^2=36$ elements. The source of the counit component has $2\cdot4^2=2\cdot16=32$ elements. Between discrete categories on 4 objects, there are $4!=24$ adjoint functor pairs, each with identity unit and counit.
+Em $\mathbf{Set}$ com $|A|=2$, $|X|=3$ e $|Y|=4$, o alvo da componente da unidade tem $(2\cdot3)^2=6^2=36$ elementos. A fonte da componente da counidade tem $2\cdot4^2=2\cdot16=32$ elementos. Entre categorias discretas com 4 objetos, há $4!=24$ pares de funtores adjuntos, cada um com unidade e counidade identidade.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The unit of an adjunction is not always an isomorphism. For the free-forgetful adjunction between sets and vector spaces over a field, the unit $X\to U(F(X))$ is the inclusion of a basis and is injective but not surjective when $X$ is nonempty, since the zero vector and linear combinations are not basis elements. Only when the adjunction is an equivalence are both unit and counit natural isomorphisms.
+A unidade de uma adjunção nem sempre é um isomorfismo. Para a adjunção livre-esquecimento entre conjuntos e espaços vetoriais sobre um corpo, a unidade $X\to U(F(X))$ é a inclusão de uma base e é injetora, mas não sobrejetora quando $X$ é não vazio, pois o vetor nulo e as combinações lineares não são elementos da base. Somente quando a adjunção é uma equivalência é que tanto a unidade quanto a counidade são isomorfismos naturais.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse the direction of the unit and counit. The unit goes from the identity on $\mathcal{C}$ to $G\circ F$, while the counit goes from $F\circ G$ to the identity on $\mathcal{D}$. Writing $\eta:F\circ G\Rightarrow1$ reverses the adjunction and generally describes an adjunction in the opposite direction.
+Um erro comum é confundir a direção da unidade e da counidade. A unidade vai da identidade em $\mathcal{C}$ para $G\circ F$, enquanto a counidade vai de $F\circ G$ para a identidade em $\mathcal{D}$. Escrever $\eta:F\circ G\Rightarrow1$ inverte a adjunção e geralmente descreve uma adjunção na direção oposta.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on adjoint functors and natural transformations. It leads to monads, the hom-set definition of adjunction, triangle diagrams and adjoint equivalences.
+Esta aula se baseia em funtores adjuntos e transformações naturais. Ela leva a mônadas, à definição de adjunção por hom-conjuntos, a diagramas triangulares e a equivalências adjuntas.

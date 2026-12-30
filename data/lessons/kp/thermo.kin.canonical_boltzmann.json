@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boltzmann factor and relative state probabilities",
-    "section": "Boltzmann factor and relative state probabilities",
+    "label": "Fator de Boltzmann e probabilidades relativas de estados",
+    "section": "Fator de Boltzmann e probabilidades relativas de estados",
     "subgoals": [
-      "Compute probability ratios P_2 / P_1 = exp(-(E_2 - E_1) / (k_B T)) between microstates",
-      "Use inverse temperature beta = 1/(k_B T) cleanly in both joules and electronvolts",
-      "Determine the temperature required to achieve a target excited-to-ground ratio"
+      "Calcular razões de probabilidade P_2 / P_1 = exp(-(E_2 - E_1) / (k_B T)) entre microestados",
+      "Usar a temperatura inversa beta = 1/(k_B T) de forma clara tanto em joules quanto em elétrons-volt",
+      "Determinar a temperatura necessária para atingir uma razão alvo entre excitado e fundamental"
     ]
   },
   {
-    "label": "Two-level system thermal populations and Schottky energy",
-    "section": "Two-level system thermal populations and Schottky energy",
+    "label": "Populações térmicas de sistema de dois níveis e energia de Schottky",
+    "section": "Populações térmicas de um sistema de dois níveis e energia de Schottky",
     "subgoals": [
-      "Calculate ground and excited occupation probabilities for a two-level system of gap Delta",
-      "Compute mean energy <E> = Delta / (exp(beta Delta) + 1) for energies 0 and Delta",
-      "Evaluate the symmetric spin-1/2 energy <E> = -epsilon tanh(beta epsilon)"
+      "Calcular as probabilidades de ocupação do fundamental e do excitado para um sistema de dois níveis com gap Delta",
+      "Calcular a energia média <E> = Delta / (exp(beta Delta) + 1) para energias 0 e Delta",
+      "Calcular a energia simétrica de spin 1/2 <E> = -epsilon tanh(beta epsilon)"
     ]
   },
   {
-    "label": "Degenerate energy level occupation ratios",
-    "section": "Degenerate energy level occupation ratios",
+    "label": "Razões de ocupação de níveis de energia degenerados",
+    "section": "Razões de ocupação de níveis de energia degenerados",
     "subgoals": [
-      "Include level degeneracies g_i in P(E_i) proportional to g_i exp(-beta E_i)",
-      "Compare population ratios N_2 / N_1 = (g_2 / g_1) exp(-(E_2 - E_1)/(k_B T))",
-      "Explain when high degeneracy causes an excited level to outpopulate a lower level"
+      "Incluir as degenerescências de nível g_i em P(E_i) proporcionais a g_i exp(-beta E_i)",
+      "Comparar razões de população N_2 / N_1 = (g_2 / g_1) exp(-(E_2 - E_1)/(k_B T))",
+      "Explicar quando uma alta degenerescência faz um nível excitado ter população maior que um nível inferior"
     ]
   }
 ]

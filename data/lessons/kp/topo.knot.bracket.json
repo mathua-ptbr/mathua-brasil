@@ -1,29 +1,29 @@
 [
   {
-    "label": "States",
-    "section": "States",
+    "label": "Estados",
+    "section": "Estados",
     "subgoals": [
-      "Raise two to the crossings",
-      "Check the trefoil",
-      "Check the figure-eight"
+      "Elevar dois ao número de cruzamentos",
+      "Verificar o trevo",
+      "Verificar o nó em oito"
     ]
   },
   {
-    "label": "The loop count",
-    "section": "The loop count",
+    "label": "A contagem de laços",
+    "section": "A contagem de laços",
     "subgoals": [
-      "Count the loops",
-      "Weight by the smoothing difference",
-      "Check a single crossing"
+      "Contar os laços",
+      "Ponderar pela diferença de suavização",
+      "Verificar um único cruzamento"
     ]
   },
   {
-    "label": "The unknot",
-    "section": "The unknot",
+    "label": "O nó trivial",
+    "section": "O nó trivial",
     "subgoals": [
-      "Read the normalisation",
-      "Apply the writhe correction",
-      "Compare with the unknot"
+      "Ler a normalização",
+      "Aplicar a correção de torção (writhe)",
+      "Comparar com o nó trivial"
     ]
   }
 ]

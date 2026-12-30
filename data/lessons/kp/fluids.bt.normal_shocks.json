@@ -1,29 +1,29 @@
 [
   {
-    "label": "Downstream Mach number across a normal shock",
-    "section": "Downstream Mach number across a normal shock",
+    "label": "Número de Mach a jusante através de uma onda de choque normal",
+    "section": "Número de Mach a jusante através de um choque normal",
     "subgoals": [
-      "Apply the normal shock relation for downstream Mach number",
-      "Verify that a finite normal shock always leaves subsonic downstream flow",
-      "Evaluate the strong-shock limit of downstream Mach number"
+      "Aplicar a relação de choque normal para o número de Mach a jusante",
+      "Verificar que uma onda de choque normal finita sempre deixa o escoamento a jusante subsônico",
+      "Calcular o limite de choque forte do número de Mach a jusante"
     ]
   },
   {
-    "label": "Rankine-Hugoniot pressure ratio",
-    "section": "Rankine-Hugoniot pressure ratio",
+    "label": "Razão de pressões de Rankine-Hugoniot",
+    "section": "Razão de pressão de Rankine-Hugoniot",
     "subgoals": [
-      "Compute downstream static pressure from upstream pressure and Mach number",
-      "Use the normal shock pressure and density jump formulas",
-      "Explain the limiting density compression for strong shocks"
+      "Calcular a pressão estática a jusante a partir da pressão a montante e do número de Mach",
+      "Usar as fórmulas de salto de pressão e densidade da onda de choque normal",
+      "Explicar a compressão limite de densidade para choques fortes"
     ]
   },
   {
-    "label": "Normal shock entropy rise",
-    "section": "Normal shock entropy rise",
+    "label": "Aumento de entropia na onda de choque normal",
+    "section": "Aumento de entropia no choque normal",
     "subgoals": [
-      "Compute entropy rise across a normal shock from pressure and density ratios",
-      "Use cp and R consistently in J/(kg K)",
-      "Use the second law to rule out expansion shocks"
+      "Calcular o aumento de entropia através de uma onda de choque normal a partir das razões de pressão e densidade",
+      "Usar cp e R de forma consistente em J/(kg K)",
+      "Usar a segunda lei para descartar choques de expansão"
     ]
   }
 ]

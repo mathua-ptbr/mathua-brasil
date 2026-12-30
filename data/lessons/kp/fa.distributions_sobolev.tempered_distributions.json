@@ -1,29 +1,29 @@
 [
   {
-    "label": "Schwartz space and tempered distributions",
-    "section": "Schwartz space and tempered distributions",
+    "label": "Espaço de Schwartz e distribuições temperadas",
+    "section": "Espaço de Schwartz e distribuições temperadas",
     "subgoals": [
-      "Define Schwartz space by all weighted derivative seminorms",
-      "State the continuity estimate for a tempered distribution",
-      "Identify examples of tempered distributions including delta and polynomials"
+      "Definir o espaço de Schwartz por todas as seminormas ponderadas de derivadas",
+      "Enunciar a estimativa de continuidade para uma distribuição temperada",
+      "Identificar exemplos de distribuições temperadas, incluindo o delta e os polinômios"
     ]
   },
   {
-    "label": "Operations on tempered distributions",
-    "section": "Operations on tempered distributions",
+    "label": "Operações sobre distribuições temperadas",
+    "section": "Operações sobre distribuições temperadas",
     "subgoals": [
-      "Differentiate a tempered distribution by transferring derivatives",
-      "Multiply a tempered distribution by a polynomial",
-      "Explain why multiplication by general smooth functions may not preserve temperateness"
+      "Derivar uma distribuição temperada transferindo derivadas",
+      "Multiplicar uma distribuição temperada por um polinômio",
+      "Explicar por que a multiplicação por funções suaves gerais pode não preservar a temperança"
     ]
   },
   {
-    "label": "Order of a tempered distribution",
-    "section": "Order of a tempered distribution",
+    "label": "Ordem de uma distribuição temperada",
+    "section": "Ordem de uma distribuição temperada",
     "subgoals": [
-      "Define the order of a tempered distribution",
-      "Compute scaling degrees of delta derivatives",
-      "Bound the order of a sum by the maximum of the summand orders"
+      "Definir a ordem de uma distribuição temperada",
+      "Calcular os graus de escala das derivadas do delta",
+      "Limitar a ordem de uma soma pelo máximo das ordens das parcelas"
     ]
   }
 ]

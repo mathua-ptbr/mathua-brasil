@@ -1,29 +1,29 @@
 [
   {
-    "label": "The discriminant of a second-order equation",
-    "section": "The discriminant of a second-order equation",
+    "label": "O discriminante de uma equação de segunda ordem",
+    "section": "O discriminante de uma equação de segunda ordem",
     "subgoals": [
-      "Name the three coefficients",
-      "Write the discriminant",
-      "Say only the sign matters"
+      "Nomear os três coeficientes",
+      "Escrever o discriminante",
+      "Dizer que apenas o sinal importa"
     ]
   },
   {
-    "label": "The three types",
-    "section": "The three types",
+    "label": "Os três tipos",
+    "section": "Os três tipos",
     "subgoals": [
-      "Name hyperbolic, parabolic and elliptic",
-      "Give each type's character",
-      "Say which data each needs"
+      "Nomear hiperbólica, parabólica e elíptica",
+      "Dar o caráter de cada tipo",
+      "Dizer de quais dados cada uma precisa"
     ]
   },
   {
-    "label": "Comparing with the classical equations",
-    "section": "Comparing with the classical equations",
+    "label": "Comparando com as equações clássicas",
+    "section": "Comparando com as equações clássicas",
     "subgoals": [
-      "Place the wave equation",
-      "Place the heat equation",
-      "Place Laplace's equation"
+      "Posicionar a equação da onda",
+      "Posicionar a equação do calor",
+      "Posicionar a equação de Laplace"
     ]
   }
 ]

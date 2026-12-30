@@ -1,53 +1,53 @@
-# Clausius-Clapeyron coexistence slope
+# Inclinação da coexistência de Clausius-Clapeyron
 
-Raise the pressure on boiling water inside a pressure cooker and its boiling point climbs; squeeze ice under high pressure and its melting point drops slightly. The **Clapeyron equation** explains both effects quantitatively from one principle: moving along a phase-coexistence curve must keep the chemical potentials of both phases equal. Combining that exact slope with the ideal-gas approximation for vapor produces the **Clausius-Clapeyron equation**, governing exponential vapor pressure curves across physics, chemistry and meteorology.
+Aumente a pressão sobre a água em ebulição dentro de uma panela de pressão e seu ponto de ebulição sobe; comprima o gelo sob alta pressão e seu ponto de fusão cai ligeiramente. A **equação de Clapeyron** explica ambos os efeitos quantitativamente a partir de um único princípio: mover-se ao longo de uma curva de coexistência de fases deve manter iguais os potenciais químicos de ambas as fases. Combinar essa inclinação exata com a aproximação de gás ideal para o vapor produz a **equação de Clausius-Clapeyron**, que governa curvas exponenciais de pressão de vapor em física, química e meteorologia.
 
-## Coexistence slope dP/dT from latent heat and volume jump
+## Inclinação de coexistência dP/dT a partir do calor latente e do salto de volume
 
-Along any first-order phase boundary between phases 1 and 2 at temperature $T$ with molar (or specific) latent heat $L = T(s_2 - s_1) = \Delta h > 0$ and volume jump $\Delta v = v_2 - v_1$, the coexistence curve $P(T)$ has exact slope
+Ao longo de qualquer fronteira de fase de primeira ordem entre as fases 1 e 2 à temperatura $T$ com calor latente molar (ou específico) $L = T(s_2 - s_1) = \Delta h > 0$ e salto de volume $\Delta v = v_2 - v_1$, a curva de coexistência $P(T)$ tem inclinação exata
 $$\frac{dP}{dT} = \frac{\Delta s}{\Delta v} = \frac{L}{T\,\Delta v}.$$
-When $\Delta v > 0$ (most melting and all vaporization transitions), $dP/dT > 0$; when $\Delta v < 0$ (as when ice melts into denser liquid water), $dP/dT < 0$.
+Quando $\Delta v > 0$ (na maioria das fusões e em todas as transições de vaporização), $dP/dT > 0$; quando $\Delta v < 0$ (como quando o gelo se funde em água líquida mais densa), $dP/dT < 0$.
 
-## Integrated vapor pressure curve for ideal vapor
+## Curva integrada de pressão de vapor para vapor ideal
 
-For liquid-vapor or solid-vapor coexistence far below the critical point, $v_{\text{gas}} \gg v_{\text{cond}}$ so $\Delta v \approx v_{\text{gas}} = RT/P$. Substituting into the Clapeyron equation gives
+Para a coexistência líquido-vapor ou sólido-vapor muito abaixo do ponto crítico, $v_{\text{gás}} \gg v_{\text{cond}}$ de modo que $\Delta v \approx v_{\text{gás}} = RT/P$. Substituindo na equação de Clapeyron, obtém-se
 $$\frac{d(\ln P)}{dT} = \frac{L_m}{R T^2}.$$
-Assuming constant molar latent heat $L_m$ integrates to the **Clausius-Clapeyron relation**:
+Assumindo calor latente molar constante $L_m$, a integração resulta na **relação de Clausius-Clapeyron**:
 $$\ln\!\left(\frac{P_2}{P_1}\right) = -\frac{L_m}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right).$$
 
-## Pressure shift of melting and boiling points
+## Deslocamento do ponto de fusão e de ebulição com a pressão
 
-For solid-liquid transitions where $\Delta v$ is small and nearly constant, inverting the Clapeyron slope yields the linear melting-point shift under pressure change $\Delta P$:
+Para transições sólido-líquido em que $\Delta v$ é pequeno e praticamente constante, inverter a inclinação de Clapeyron fornece o deslocamento linear do ponto de fusão sob variação de pressão $\Delta P$:
 $$\Delta T_m \approx \frac{T_m\,\Delta v}{L}\,\Delta P.$$
 
-## Definition
+## Definição
 
-The **Clapeyron equation** is $dP/dT = L/(T\Delta v)$, where $dP/dT$ has SI units $\text{Pa/K}$, molar latent heat $L_m = \Delta h$ has units $\text{J/mol}$ (or specific latent heat $\ell$ in $\text{J/kg}$), $T$ is in $\text{K}$ and $\Delta v$ has matching units $\text{m}^3/\text{mol}$ (or $\text{m}^3/\text{kg}$).
+A **equação de Clapeyron** é $dP/dT = L/(T\Delta v)$, em que $dP/dT$ tem unidades SI $\text{Pa/K}$, o calor latente molar $L_m = \Delta h$ tem unidades $\text{J/mol}$ (ou calor latente específico $\ell$ em $\text{J/kg}$), $T$ está em $\text{K}$ e $\Delta v$ tem unidades correspondentes $\text{m}^3/\text{mol}$ (ou $\text{m}^3/\text{kg}$).
 
-## Derivation
+## Dedução
 
-Along the coexistence curve between phases $\alpha$ and $\beta$, $\mu^{\alpha}(T, P) = \mu^{\beta}(T, P)$ at $(T, P)$ and also at $(T + dT, P + dP)$. Therefore $d\mu^{\alpha} = d\mu^{\beta}$. By the single-component Gibbs-Duhem relation $d\mu = -s\,dT + v\,dP$, equating differentials gives
+Ao longo da curva de coexistência entre as fases $\alpha$ e $\beta$, $\mu^{\alpha}(T, P) = \mu^{\beta}(T, P)$ em $(T, P)$ e também em $(T + dT, P + dP)$. Portanto $d\mu^{\alpha} = d\mu^{\beta}$. Pela relação de Gibbs-Duhem para um componente $d\mu = -s\,dT + v\,dP$, igualando os diferenciais obtém-se
 $$-s^{\alpha}\,dT + v^{\alpha}\,dP = -s^{\beta}\,dT + v^{\beta}\,dP \implies (v^{\beta} - v^{\alpha})\,dP = (s^{\beta} - s^{\alpha})\,dT.$$
-Solving for $dP/dT$ and substituting $s^{\beta} - s^{\alpha} = L/T$ yields $dP/dT = L/(T\Delta v)$. Setting $\Delta v \approx RT/P$ for an ideal vapor gives $(1/P)\,dP/dT = L_m/(RT^2)$, which integrates directly to $\ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)$.
+Resolvendo para $dP/dT$ e substituindo $s^{\beta} - s^{\alpha} = L/T$, obtém-se $dP/dT = L/(T\Delta v)$. Fazendo $\Delta v \approx RT/P$ para um vapor ideal, obtém-se $(1/P)\,dP/dT = L_m/(RT^2)$, que integra diretamente para $\ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)$.
 
-## Worked example
+## Exemplo resolvido
 
-At $T_m = 273\text{ K}$, ice melts with specific latent heat $\ell = 3.34 \times 10^5\text{ J/kg}$ and specific volume change $\Delta v = v_{\text{liq}} - v_{\text{ice}} = -9.1 \times 10^{-5}\text{ m}^3/\text{kg}$. Find $dP/dT$ and the melting-point shift when pressure increases by $\Delta P = 1.0 \times 10^7\text{ Pa}$ ($10\text{ MPa}$).
+A $T_m = 273\text{ K}$, o gelo se funde com calor latente específico $\ell = 3,34 \times 10^5\text{ J/kg}$ e variação de volume específico $\Delta v = v_{\text{líq}} - v_{\text{gelo}} = -9,1 \times 10^{-5}\text{ m}^3/\text{kg}$. Encontre $dP/dT$ e o deslocamento do ponto de fusão quando a pressão aumenta em $\Delta P = 1,0 \times 10^7\text{ Pa}$ ($10\text{ MPa}$).
 
-Evaluate the exact Clapeyron slope:
-$$\frac{dP}{dT} = \frac{\ell}{T_m\,\Delta v} = \frac{3.34 \times 10^5\text{ J/kg}}{(273\text{ K})(-9.1 \times 10^{-5}\text{ m}^3/\text{kg})} = -1.34 \times 10^7\text{ Pa/K}.$$
-Thus a $10\text{ MPa}$ pressure increase shifts the melting temperature by
-$$\Delta T_m \approx \frac{\Delta P}{dP/dT} = \frac{1.0 \times 10^7\text{ Pa}}{-1.34 \times 10^7\text{ Pa/K}} = -0.74\text{ K}.$$
-Dimensional check: $(\text{J/kg})/[(\text{K})(\text{m}^3/\text{kg})] = \text{J}/(\text{K}\cdot\text{m}^3) = \text{Pa/K}$.
+Calcule a inclinação exata de Clapeyron:
+$$\frac{dP}{dT} = \frac{\ell}{T_m\,\Delta v} = \frac{3,34 \times 10^5\text{ J/kg}}{(273\text{ K})(-9,1 \times 10^{-5}\text{ m}^3/\text{kg})} = -1,34 \times 10^7\text{ Pa/K}.$$
+Assim, um aumento de pressão de $10\text{ MPa}$ desloca a temperatura de fusão em
+$$\Delta T_m \approx \frac{\Delta P}{dP/dT} = \frac{1,0 \times 10^7\text{ Pa}}{-1,34 \times 10^7\text{ Pa/K}} = -0,74\text{ K}.$$
+Verificação dimensional: $(\text{J/kg})/[(\text{K})(\text{m}^3/\text{kg})] = \text{J}/(\text{K}\cdot\text{m}^3) = \text{Pa/K}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $T \to 0\text{ K}$, the third law forces $\Delta s \to 0$ while $\Delta v$ stays finite, so $dP/dT \to 0$: every coexistence curve approaches $T = 0$ horizontally (observed dramatically in liquid helium). Near the liquid-vapor critical point $T \to T_c$, both $L \to 0$ and $\Delta v \to 0$ while their ratio stays finite, but the ideal-vapor Clausius-Clapeyron approximation fails badly there because $v_L \approx v_V$ and the gas is highly non-ideal.
+Quando $T \to 0\text{ K}$, a terceira lei força $\Delta s \to 0$ enquanto $\Delta v$ permanece finito, de modo que $dP/dT \to 0$: toda curva de coexistência se aproxima de $T = 0$ horizontalmente (observado de forma dramática no hélio líquido). Próximo do ponto crítico líquido-vapor $T \to T_c$, tanto $L \to 0$ quanto $\Delta v \to 0$ enquanto sua razão permanece finita, mas a aproximação de Clausius-Clapeyron para vapor ideal falha gravemente ali porque $v_L \approx v_V$ e o gás é altamente não ideal.
 
-### Common mistake
+### Erro comum
 
-Using the integrated Clausius-Clapeyron formula $\ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)$ for *solid-liquid melting* fails completely because neither phase is an ideal gas and $v_{\text{liq}}$ is not negligible compared to $v_{\text{solid}}$. Use the exact Clapeyron slope $L/(T\Delta v)$ for melting.
+Usar a fórmula integrada de Clausius-Clapeyron $\ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)$ para a *fusão sólido-líquido* falha completamente porque nenhuma das fases é um gás ideal e $v_{\text{líq}}$ não é desprezível em comparação com $v_{\text{sólido}}$. Use a inclinação exata de Clapeyron $L/(T\Delta v)$ para a fusão.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Phase coexistence and Gibbs phase rule and Enthalpy and Joule-Thomson throttling. It leads directly to Phase diagrams, critical points and Maxwell construction.
+Esta aula se baseia em Coexistência de fases e regra das fases de Gibbs e Entalpia e estrangulamento de Joule-Thomson. Ela leva diretamente a Diagramas de fase, pontos críticos e construção de Maxwell.

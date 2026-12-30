@@ -1,46 +1,46 @@
-# Poisson-gamma mixing and compound negative binomial
+# Mistura Poisson-gama e binomial negativa composta
 
-The compound negative binomial model arises when Poisson claim frequency is mixed with a gamma-distributed random rate. The resulting negative binomial frequency has variance greater than its mean, capturing overdispersion relative to Poisson. Mixing Poisson with gamma is the conjugate Bayesian mechanism behind the negative binomial distribution, and it extends naturally to aggregate loss moments and zero-claim probabilities.
+O modelo binomial negativo composto surge quando a frequência de sinistros de Poisson é misturada com uma taxa aleatória com distribuição gama. A frequência binomial negativa resultante tem variância maior que sua média, capturando a sobredispersão em relação à Poisson. Misturar Poisson com gama é o mecanismo bayesiano conjugado por trás da distribuição binomial negativa, e ele se estende naturalmente aos momentos de perda agregada e às probabilidades de zero sinistros.
 
-## Variance of Poisson-gamma mixed frequency
+## Variância da frequência mista Poisson-gama
 
-Let $\Lambda$ follow a gamma distribution with shape $\alpha>0$ and scale $\theta>0$, so $\mathrm{E}[\Lambda]=\alpha\theta$ and $\operatorname{Var}(\Lambda)=\alpha\theta^2$. Conditional on $\Lambda=\lambda$, claim count $N$ is Poisson with mean $\lambda$. By the law of total expectation, $\mathrm{E}[N]=\mathrm{E}[\Lambda]=\alpha\theta$. By the law of total variance, $\operatorname{Var}(N)=\mathrm{E}[\Lambda]+\operatorname{Var}(\Lambda)=\alpha\theta+\alpha\theta^2=\alpha\theta(1+\theta)$. With $\alpha=5$ and $\theta=0.4$, mean is 2 and variance is $5(0.4)(1.4)=2.8$, exceeding the mean by 0.8.
+Seja $\Lambda$ com distribuição gama de forma $\alpha>0$ e escala $\theta>0$, de modo que $\mathrm{E}[\Lambda]=\alpha\theta$ e $\operatorname{Var}(\Lambda)=\alpha\theta^2$. Condicional a $\Lambda=\lambda$, o número de sinistros $N$ é Poisson com média $\lambda$. Pela lei da esperança total, $\mathrm{E}[N]=\mathrm{E}[\Lambda]=\alpha\theta$. Pela lei da variância total, $\operatorname{Var}(N)=\mathrm{E}[\Lambda]+\operatorname{Var}(\Lambda)=\alpha\theta+\alpha\theta^2=\alpha\theta(1+\theta)$. Com $\alpha=5$ e $\theta=0,4$, a média é 2 e a variância é $5(0,4)(1,4)=2,8$, excedendo a média em 0,8.
 
-## Aggregate variance under compound negative binomial frequency
+## Variância agregada sob frequência binomial negativa composta
 
-For aggregate loss $S=\sum_{i=1}^N X_i$ with independent severity mean $\mu$ and variance $\sigma^2$, the law of total variance uses frequency mean $m=\alpha\theta$ and frequency variance $v=\alpha\theta(1+\theta)$: $\operatorname{Var}(S)=m\sigma^2+v\mu^2=\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2$. With $\alpha=5$, $\theta=0.4$, $\mu=1{,}000$ and $\sigma=500$, this is $2(250{,}000)+2.8(1{,}000{,}000)=500{,}000+2{,}800{,}000=3{,}300{,}000$. The extra frequency variance term compared with compound Poisson is $\alpha\theta^2\mu^2$.
+Para a perda agregada $S=\sum_{i=1}^N X_i$ com severidade independente de média $\mu$ e variância $\sigma^2$, a lei da variância total usa a média da frequência $m=\alpha\theta$ e a variância da frequência $v=\alpha\theta(1+\theta)$: $\operatorname{Var}(S)=m\sigma^2+v\mu^2=\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2$. Com $\alpha=5$, $\theta=0,4$, $\mu=1.000$ e $\sigma=500$, isso é $2(250.000)+2,8(1.000.000)=500.000+2.800.000=3.300.000$. O termo extra de variância da frequência em comparação com a Poisson composta é $\alpha\theta^2\mu^2$.
 
-## Zero-claim probability under Poisson-gamma mixing
+## Probabilidade de zero sinistros sob mistura Poisson-gama
 
-Zero-claim probabilities follow from averaging the Poisson zero probability over the gamma mixing distribution: $\Pr(N=0)=\mathrm{E}[e^{-\Lambda}]=(1+\theta)^{-\alpha}$ using the gamma Laplace transform. With $\alpha=3$ and $\theta=0.5$, $\Pr(N=0)=1.5^{-3}=1/3.375=0.296296$. This probability is generally larger than the Poisson value $e^{-\alpha\theta}=e^{-1.5}=0.223130$ because gamma mixing places probability on small rates of $\Lambda$, producing more zero-claim periods as well as more high-claim periods.
+As probabilidades de zero sinistros decorrem de calcular a média da probabilidade de zero da Poisson sobre a distribuição de mistura gama: $\Pr(N=0)=\mathrm{E}[e^{-\Lambda}]=(1+\theta)^{-\alpha}$ usando a transformada de Laplace da gama. Com $\alpha=3$ e $\theta=0,5$, $\Pr(N=0)=1,5^{-3}=1/3,375=0,296296$. Essa probabilidade é geralmente maior que o valor de Poisson $e^{-\alpha\theta}=e^{-1,5}=0,223130$ porque a mistura gama coloca probabilidade em taxas pequenas de $\Lambda$, produzindo mais períodos de zero sinistros, bem como mais períodos de muitos sinistros.
 
-## Definition and notation
+## Definição e notação
 
-In the Poisson-gamma mixture, $\Lambda\sim\text{Gamma}(\alpha,\text{scale }\theta)$ with mean $\alpha\theta$ and variance $\alpha\theta^2$, and $N\mid\Lambda\sim\text{Poisson}(\Lambda)$. Then $N$ has negative binomial distribution with $\mathrm{E}[N]=\alpha\theta$ and $\operatorname{Var}(N)=\alpha\theta(1+\theta)$, and $\Pr(N=0)=(1+\theta)^{-\alpha}$. For aggregate loss $S=\sum_{i=1}^N X_i$ with independent severity mean $\mu$ and variance $\sigma^2$, $\mathrm{E}[S]=\alpha\theta\mu$ and $\operatorname{Var}(S)=\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2$. The parameters must satisfy $\alpha>0$ and $\theta>0$; the scale parameterization fixes the variance formulas above.
+Na mistura Poisson-gama, $\Lambda\sim\text{Gamma}(\alpha,\text{escala }\theta)$ com média $\alpha\theta$ e variância $\alpha\theta^2$, e $N\mid\Lambda\sim\text{Poisson}(\Lambda)$. Então $N$ tem distribuição binomial negativa com $\mathrm{E}[N]=\alpha\theta$ e $\operatorname{Var}(N)=\alpha\theta(1+\theta)$, e $\Pr(N=0)=(1+\theta)^{-\alpha}$. Para a perda agregada $S=\sum_{i=1}^N X_i$ com severidade independente de média $\mu$ e variância $\sigma^2$, $\mathrm{E}[S]=\alpha\theta\mu$ e $\operatorname{Var}(S)=\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2$. Os parâmetros devem satisfazer $\alpha>0$ e $\theta>0$; a parametrização por escala fixa as fórmulas de variância acima.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The mixing variable $\Lambda$ follows a gamma distribution with positive shape $\alpha$ and scale $\theta$, and conditional on $\Lambda$ the claim count is Poisson with mean $\Lambda$.
-- Given the claim count, individual severities are i.i.d. and independent of the count, with finite first and second moments when variance is computed.
-- The gamma mixing distribution is the conjugate prior for a Poisson rate, which makes the negative binomial marginal distribution exact.
-- Zero-claim probability equals $(1+\theta)^{-\alpha}$ under the scale parameterization; a rate parameterization changes $\theta$ to its reciprocal and must be handled consistently.
+- A variável de mistura $\Lambda$ segue uma distribuição gama com forma positiva $\alpha$ e escala $\theta$, e condicional a $\Lambda$ o número de sinistros é Poisson com média $\Lambda$.
+- Dado o número de sinistros, as severidades individuais são i.i.d. e independentes da contagem, com primeiro e segundo momentos finitos quando a variância é calculada.
+- A distribuição de mistura gama é a priori conjugada para uma taxa de Poisson, o que torna exata a distribuição marginal binomial negativa.
+- A probabilidade de zero sinistros é igual a $(1+\theta)^{-\alpha}$ sob a parametrização por escala; uma parametrização por taxa troca $\theta$ por seu inverso e deve ser tratada de forma consistente.
 
-## Derivation
+## Dedução
 
-Condition on $\Lambda$. E[N]=E[E[N|\Lambda]]=E[\Lambda]=\alpha\theta$. The law of total variance gives Var(N)=E[Var(N|\Lambda)]+Var(E[N|\Lambda])=E[\Lambda]+\operatorname{Var}(\Lambda)=\alpha\theta+\alpha\theta^2$. For S, condition on both N and severity: E[S]=E[N]\mu=\alpha\theta\mu$, and Var(S)=E[N]\sigma^2+\operatorname{Var}(N)\mu^2=\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2$. For the zero probability, $\Pr(N=0\mid\Lambda)=e^{-\Lambda}$, so integrating against the Gamma density gives $\int_0^\infty e^{-\lambda}\lambda^{\alpha-1}e^{-\lambda/\theta}/(\Gamma(\alpha)\theta^\alpha)\,d\lambda=(1+\theta)^{-\alpha}$ by recognizing the normalizing constant of a Gamma($\alpha$, scale $\theta/(1+\theta)$) density.
+Condicione em $\Lambda$. E[N]=E[E[N|\Lambda]]=E[\Lambda]=\alpha\theta$. A lei da variância total dá Var(N)=E[Var(N|\Lambda)]+Var(E[N|\Lambda])=E[\Lambda]+\operatorname{Var}(\Lambda)=\alpha\theta+\alpha\theta^2$. Para S, condicione tanto em N quanto na severidade: E[S]=E[N]\mu=\alpha\theta\mu$, e Var(S)=E[N]\sigma^2+\operatorname{Var}(N)\mu^2=\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2$. Para a probabilidade de zero, $\Pr(N=0\mid\Lambda)=e^{-\Lambda}$, então integrar contra a densidade gama dá $\int_0^\infty e^{-\lambda}\lambda^{\alpha-1}e^{-\lambda/\theta}/(\Gamma(\alpha)\theta^\alpha)\,d\lambda=(1+\theta)^{-\alpha}$ ao reconhecer a constante de normalização de uma densidade Gamma($\alpha$, escala $\theta/(1+\theta)$).
 
-## Worked example
+## Exemplo resolvido
 
-Take gamma shape $\alpha=5$, scale $\theta=0.4$, severity mean $\mu=1{,}000$ and severity variance $\sigma^2=250{,}000$. The frequency mean is $\alpha\theta=5(0.4)=2$ and frequency variance is $\alpha\theta(1+\theta)=2(1.4)=2.8$. Aggregate mean is $2(1{,}000)=2{,}000$. Aggregate variance is $\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2=2(250{,}000)+2.8(1{,}000{,}000)=500{,}000+2{,}800{,}000=3{,}300{,}000$. For the zero-claim probability with $\alpha=3$ and $\theta=0.5$, $(1+0.5)^{-3}=1.5^{-3}=0.296296$, compared with the Poisson value $e^{-1.5}=0.223130$ at the same mean 1.5.
+Tome forma gama $\alpha=5$, escala $\theta=0,4$, média da severidade $\mu=1.000$ e variância da severidade $\sigma^2=250.000$. A média da frequência é $\alpha\theta=5(0,4)=2$ e a variância da frequência é $\alpha\theta(1+\theta)=2(1,4)=2,8$. A média agregada é $2(1.000)=2.000$. A variância agregada é $\alpha\theta\sigma^2+\alpha\theta(1+\theta)\mu^2=2(250.000)+2,8(1.000.000)=500.000+2.800.000=3.300.000$. Para a probabilidade de zero sinistros com $\alpha=3$ e $\theta=0,5$, $(1+0,5)^{-3}=1,5^{-3}=0,296296$, comparada com o valor de Poisson $e^{-1,5}=0,223130$ na mesma média 1,5.
 
-## Counterexample
+## Contraexemplo
 
-If the mixing distribution is not gamma, the negative binomial formulas for mean, variance and zero probability do not hold. For example, if $\Lambda$ is lognormal with the same mean and variance as a gamma, the marginal count is not negative binomial and its zero probability is not $(1+\theta)^{-\alpha}$. Another failure is to use the rate and scale parameterizations interchangeably. If a gamma has rate $\beta=1/\theta$, then the variance is $\alpha/\beta^2$, and the variance formula becomes $\alpha\theta(1+\theta)$ only when $\theta$ is the scale; substituting rate for scale gives the wrong overdispersion. Finally, the formulas require a finite gamma mixing variance; using a heavy-tailed mixing distribution can make count variance infinite.
+Se a distribuição de mistura não for gama, as fórmulas da binomial negativa para média, variância e probabilidade de zero não valem. Por exemplo, se $\Lambda$ for lognormal com a mesma média e variância de uma gama, a contagem marginal não é binomial negativa e sua probabilidade de zero não é $(1+\theta)^{-\alpha}$. Outra falha é usar as parametrizações por taxa e por escala de forma intercambiável. Se uma gama tem taxa $\beta=1/\theta$, então a variância é $\alpha/\beta^2$, e a fórmula da variância se torna $\alpha\theta(1+\theta)$ apenas quando $\theta$ é a escala; substituir taxa por escala dá a sobredispersão errada. Por fim, as fórmulas exigem variância de mistura gama finita; usar uma distribuição de mistura de cauda pesada pode tornar a variância da contagem infinita.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to apply the compound Poisson variance $\lambda\mathrm{E}[X^2]$ to negative binomial frequency. That omits the frequency variance excess term $\operatorname{Var}(N)-\mathrm{E}[N]=\alpha\theta^2$, which contributes $\alpha\theta^2\mu^2$ to aggregate variance. Another error is to treat the negative binomial as a sum of independent Poisson variables with a fixed rate; the extra variance comes precisely from the random rate. Learners also confuse the zero probability $(1+\theta)^{-\alpha}$ with the Poisson $e^{-\alpha\theta}$ or use $e^{-\alpha\theta}$ for the negative binomial.
+Um erro comum é aplicar a variância da Poisson composta $\lambda\mathrm{E}[X^2]$ à frequência binomial negativa. Isso omite o termo de excesso de variância da frequência $\operatorname{Var}(N)-\mathrm{E}[N]=\alpha\theta^2$, que contribui com $\alpha\theta^2\mu^2$ para a variância agregada. Outro erro é tratar a binomial negativa como uma soma de variáveis de Poisson independentes com taxa fixa; a variância extra vem precisamente da taxa aleatória. Os estudantes também confundem a probabilidade de zero $(1+\theta)^{-\alpha}$ com a de Poisson $e^{-\alpha\theta}$ ou usam $e^{-\alpha\theta}$ para a binomial negativa.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Compound Poisson additivity and thinning. It provides the foundation for Ab0 class and Panjer recursion for aggregate claims.
+Esta aula se baseia em Aditividade e afinamento da Poisson composta. Ela fornece a base para a classe Ab0 e a recursão de Panjer para sinistros agregados.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition on a basis",
-    "section": "The definition on a basis",
+    "label": "A definição em uma base",
+    "section": "A definição em uma base",
     "subgoals": [
-      "Take the complementary basis form",
-      "Fix the sign by orientation",
-      "Apply the star twice"
+      "Tomar a forma da base complementar",
+      "Fixar o sinal pela orientação",
+      "Aplicar o estrela duas vezes"
     ]
   },
   {
-    "label": "The star in three dimensions",
-    "section": "The star in three dimensions",
+    "label": "O estrela em três dimensões",
+    "section": "A estrela em três dimensões",
     "subgoals": [
-      "Send a one-form to a two-form",
-      "Use cyclic symmetry",
-      "Convert a vector field"
+      "Levar uma 1-forma a uma 2-forma",
+      "Usar a simetria cíclica",
+      "Converter um campo vetorial"
     ]
   },
   {
-    "label": "The codifferential",
-    "section": "The codifferential",
+    "label": "O codiferencial",
+    "section": "A codiferencial",
     "subgoals": [
-      "Combine the star with the derivative",
-      "Identify minus the divergence",
-      "Split the Laplacian"
+      "Combinar o estrela com a derivada",
+      "Identificar menos o divergente",
+      "Decompor o laplaciano"
     ]
   }
 ]

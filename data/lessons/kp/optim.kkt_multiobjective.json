@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stationarity",
-    "section": "Stationarity",
+    "label": "Estacionariedade",
+    "section": "Estacionariedade",
     "subgoals": [
-      "Form a gradient combination",
-      "Test for zero",
-      "Check nonnegativity"
+      "Formar uma combinação de gradientes",
+      "Testar se é nula",
+      "Verificar a não negatividade"
     ]
   },
   {
-    "label": "The multiplier cone",
-    "section": "The multiplier cone",
+    "label": "O cone dos multiplicadores",
+    "section": "O cone dos multiplicadores",
     "subgoals": [
-      "Test cone membership",
-      "Find a supporting weight",
-      "Reject a point"
+      "Testar a pertinência ao cone",
+      "Encontrar um peso de suporte",
+      "Rejeitar um ponto"
     ]
   },
   {
-    "label": "Weighted stationarity",
-    "section": "Weighted stationarity",
+    "label": "Estacionariedade ponderada",
+    "section": "Estacionariedade ponderada",
     "subgoals": [
-      "Normalise the weights",
-      "Relate to a weighted sum",
-      "Read trade-offs"
+      "Normalizar os pesos",
+      "Relacionar com uma soma ponderada",
+      "Interpretar os trade-offs"
     ]
   }
 ]

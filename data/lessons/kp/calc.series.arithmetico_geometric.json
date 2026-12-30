@@ -1,29 +1,29 @@
 [
   {
-    "label": "The standard form",
-    "section": "The standard form",
+    "label": "A forma padrão",
+    "section": "A forma padrão",
     "subgoals": [
-      "Write the standard form",
-      "Identify a, d and r",
-      "Sum the first few terms"
+      "Escrever a forma padrão",
+      "Identificar a, d e r",
+      "Somar os primeiros termos"
     ]
   },
   {
-    "label": "The summation formula",
-    "section": "The summation formula",
+    "label": "A fórmula da soma",
+    "section": "A fórmula da soma",
     "subgoals": [
-      "State the summation formula",
-      "Evaluate its two parts",
-      "Compare with a partial sum"
+      "Enunciar a fórmula da soma",
+      "Calcular suas duas partes",
+      "Comparar com uma soma parcial"
     ]
   },
   {
-    "label": "A worked total",
-    "section": "A worked total",
+    "label": "Um total resolvido",
+    "section": "Um total resolvido",
     "subgoals": [
-      "Recognise a weighted series",
-      "Apply the formula at one half",
-      "Check against partial sums"
+      "Reconhecer uma série ponderada",
+      "Aplicar a fórmula em um meio",
+      "Conferir com somas parciais"
     ]
   }
 ]

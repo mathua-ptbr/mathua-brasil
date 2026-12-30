@@ -1,19 +1,19 @@
-# Stochastic variance-reduced gradients
+# Gradientes estocásticos com variância reduzida
 
-Full gradients are accurate and expensive. A sample gradient is cheap and noisy. SVRG keeps a snapshot of the parameters and a snapshot gradient, then corrects each sample gradient against the snapshot.
+Gradientes completos são precisos e caros. Um gradiente amostral é barato e ruidoso. O SVRG mantém um instantâneo dos parâmetros e um gradiente instantâneo e, em seguida, corrige cada gradiente amostral em relação ao instantâneo.
 
-## The snapshot correction
+## A correção pelo instantâneo
 
-At a snapshot point the method computes one full gradient. A later sample gradient is corrected by subtracting the snapshot gradient of the same sample and adding the full snapshot gradient. The correction leaves the expected value unchanged and removes most of the noise near the snapshot.
+Em um ponto de instantâneo, o método calcula um gradiente completo. Um gradiente amostral posterior é corrigido subtraindo-se o gradiente instantâneo da mesma amostra e somando-se o gradiente completo do instantâneo. A correção deixa o valor esperado inalterado e remove a maior parte do ruído próximo ao instantâneo.
 
-## The inner loop
+## O laço interno
 
-Each inner step draws one sample, forms the corrected gradient and takes a gradient step. The snapshot is refreshed after a fixed number of inner steps, usually once per pass over the data. The refresh cost is one full gradient for every pass.
+Cada passo interno sorteia uma amostra, forma o gradiente corrigido e dá um passo de gradiente. O instantâneo é atualizado após um número fixo de passos internos, geralmente uma vez por passagem sobre os dados. O custo de atualização é de um gradiente completo por passagem.
 
-## The variance argument
+## O argumento da variância
 
-The corrected gradient is unbiased because the two snapshot terms cancel in expectation. Its variance shrinks as the iterate approaches the snapshot, so the method behaves like a full gradient method near the solution while paying a sample cost per step.
+O gradiente corrigido é não viesado porque os dois termos do instantâneo se cancelam em esperança. Sua variância diminui à medida que a iterada se aproxima do instantâneo, de modo que o método se comporta como um método de gradiente completo perto da solução, pagando um custo amostral por passo.
 
-To check your understanding, subtract the sample snapshot gradient, draw one sample and cancel in expectation.
+Para verificar seu entendimento, subtraia o gradiente instantâneo da amostra, sorteie uma amostra e cancele em esperança.
 
-A variance-reduced method buys a lower noise floor with memory for two vectors and one periodic full pass, which is a good trade when the sample count is large.
+Um método com variância reduzida troca um piso de ruído mais baixo por memória para dois vetores e uma passagem completa periódica, o que é uma boa troca quando o número de amostras é grande.

@@ -1,21 +1,21 @@
-# Universal hashing
+# Hashing universal
 
-Universal hashing chooses a hash function at random from a family with a proven collision bound. Randomness replaces the adversary's knowledge of the function.
+O hashing universal escolhe uma função de hash ao acaso de uma família com um limite de colisão demonstrado. A aleatoriedade substitui o conhecimento que o adversário tem da função.
 
-## The family
+## A família
 
-For a prime p and a table size m, the functions a x plus b modulo p, then modulo m, form a universal family when a is nonzero.
+Para um primo p e um tamanho de tabela m, as funções a x mais b módulo p, e então módulo m, formam uma família universal quando a é diferente de zero.
 
-## Collision probability
+## Probabilidade de colisão
 
-For any two distinct keys, the probability that a random member of the family collides is at most one over m. That bound is what makes the expected chain length constant.
+Para quaisquer duas chaves distintas, a probabilidade de que um membro aleatório da família colida é no máximo um sobre m. Esse limite é o que torna o comprimento esperado da cadeia constante.
 
-## Choosing parameters
+## Escolha dos parâmetros
 
-The prime must exceed every key, and the pair of parameters ranges over p times p minus one choices. Sampling uniformly from that set is the whole implementation.
+O primo deve ser maior que todas as chaves, e o par de parâmetros varia sobre p vezes p menos um escolhas. Amostrar uniformemente desse conjunto é toda a implementação.
 
-To check your understanding, choose a prime, fix two keys and bound the keys.
+Para verificar sua compreensão, escolha um primo, fixe duas chaves e limite as chaves.
 
-Universal hashing makes worst-case behaviour improbable rather than impossible, and the collision bound is its only promise.
+O hashing universal torna o comportamento no pior caso improvável em vez de impossível, e o limite de colisão é sua única promessa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

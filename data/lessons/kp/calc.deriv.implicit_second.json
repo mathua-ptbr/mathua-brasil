@@ -1,29 +1,29 @@
 [
   {
-    "label": "Implicit differentiation",
-    "section": "Implicit Differentiation",
+    "label": "Derivação implícita",
+    "section": "Derivação implícita",
     "subgoals": [
-      "Differentiate both sides term by term",
-      "Attach y' to every y-term",
-      "Check x^2+y^2 = 25 gives -x/y"
+      "Derive ambos os lados termo a termo",
+      "Anexe y' a cada termo com y",
+      "Verifique que x^2+y^2 = 25 fornece -x/y"
     ]
   },
   {
-    "label": "Implicit strategy",
-    "section": "Problem-Solving Strategy",
+    "label": "Estratégia implícita",
+    "section": "Estratégia de resolução de problemas",
     "subgoals": [
-      "Find dy/dx before touching second order",
-      "Plan the second differentiation",
-      "Collect y'' terms last"
+      "Encontre dy/dx antes de lidar com a segunda ordem",
+      "Planeje a segunda derivação",
+      "Colete os termos com y'' por último"
     ]
   },
   {
-    "label": "Second implicit derivative",
-    "section": "Using Implicit Differentiation and the Product Rule",
+    "label": "Segunda derivada implícita",
+    "section": "Usando a derivação implícita e a regra do produto",
     "subgoals": [
-      "Differentiate y' = -x/y implicitly",
-      "Substitute y' back in",
-      "Check the circle gives -25/y^3"
+      "Derive y' = -x/y implicitamente",
+      "Substitua y' de volta",
+      "Verifique que a circunferência fornece -25/y^3"
     ]
   }
 ]

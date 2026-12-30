@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linear systems and affine subspace dimension",
-    "section": "Definitions and hypotheses",
+    "label": "Sistemas lineares e dimensão de subespaço afim",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write a linear system as an affine algebraic set",
-      "Define direction space, rank and codimension",
-      "Distinguish consistency from inconsistency of Ax=b"
+      "Escrever um sistema linear como um conjunto algébrico afim",
+      "Definir espaço de direção, posto e codimensão",
+      "Distinguir consistência de inconsistência de Ax=b"
     ]
   },
   {
-    "label": "Rank-nullity proof and finite-field count",
-    "section": "Theorem and proof",
+    "label": "Prova do teorema do posto e da nulidade e contagem em corpo finito",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove solution set equals x_0 plus kernel of A",
-      "Derive dimension n minus rank via rank-nullity",
-      "Count points over F_q as q raised to dimension"
+      "Provar que o conjunto solução é igual a x_0 mais o núcleo de A",
+      "Deduzir a dimensão n menos o posto via teorema do posto e da nulidade",
+      "Contar os pontos sobre F_q como q elevado à dimensão"
     ]
   },
   {
-    "label": "Finite-field solution count and dependent equations",
-    "section": "Worked example and failure modes",
+    "label": "Contagem de soluções em corpo finito e equações dependentes",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Solve a two-equation system over F_3 and list its points",
-      "Show an inconsistent pair has empty zero set",
-      "Recompute dimension for dependent equations using rank"
+      "Resolver um sistema de duas equações sobre F_3 e listar seus pontos",
+      "Mostrar que um par inconsistente tem conjunto solução vazio",
+      "Recalcular a dimensão para equações dependentes usando o posto"
     ]
   }
 ]

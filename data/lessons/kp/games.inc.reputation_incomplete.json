@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reputation survival across periods",
-    "section": "Reputation survival across periods",
+    "label": "Sobrevivência da reputação ao longo dos períodos",
+    "section": "Sobrevivência da reputação ao longo dos períodos",
     "subgoals": [
-      "Compute expected reputation survival over several periods",
-      "Apply independence to multiply survival probabilities",
-      "Interpret period-by-period reputation decay"
+      "Calcular a sobrevivência esperada da reputação ao longo de vários períodos",
+      "Aplicar a independência para multiplicar as probabilidades de sobrevivência",
+      "Interpretar a deterioração da reputação período a período"
     ]
   },
   {
-    "label": "Mimicry gains across early periods",
-    "section": "Mimicry gains across early periods",
+    "label": "Ganhos de mimetismo nos primeiros períodos",
+    "section": "Ganhos de imitação nos primeiros períodos",
     "subgoals": [
-      "Compute total gain from multi-period mimicry",
-      "Compare deterrence and entry payoffs per period",
-      "Explain the trade-off between short-run mimicry gain and future consequences"
+      "Calcular o ganho total do mimetismo em vários períodos",
+      "Comparar os pagamentos de dissuasão e de entrada por período",
+      "Explicar o trade-off entre o ganho de mimetismo de curto prazo e as consequências futuras"
     ]
   },
   {
-    "label": "Expected value of reputation investment",
-    "section": "Expected value of reputation investment",
+    "label": "Valor esperado do investimento em reputação",
+    "section": "Valor esperado do investimento em reputação",
     "subgoals": [
-      "Compute the expected net value of reputation-building investment",
-      "Decide whether reputation investment is profitable",
-      "Relate benefit probability to expected deterrence payoff"
+      "Calcular o valor líquido esperado do investimento na construção de reputação",
+      "Decidir se o investimento em reputação é lucrativo",
+      "Relacionar a probabilidade de benefício ao pagamento esperado de dissuasão"
     ]
   }
 ]

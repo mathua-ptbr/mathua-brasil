@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pushouts as gluings",
-    "section": "Pushouts as gluings",
+    "label": "Pushouts como colagens",
+    "section": "Pushouts como colagens",
     "subgoals": [
-      "State the definition and hypotheses in pushouts as gluings",
-      "Compute the finite count or construction in pushouts as gluings",
-      "Test a boundary case or counterexample for pushouts as gluings"
+      "Enunciar a definição e as hipóteses em pushouts como colagens",
+      "Calcular a contagem finita ou a construção em pushouts como colagens",
+      "Testar um caso limite ou contraexemplo para pushouts como colagens"
     ]
   },
   {
-    "label": "Pushouts in thin categories",
-    "section": "Pushouts in thin categories",
+    "label": "Pushouts em categorias finas",
+    "section": "Pushouts em categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in pushouts in thin categories",
-      "Compute the finite count or construction in pushouts in thin categories",
-      "Test a boundary case or counterexample for pushouts in thin categories"
+      "Enunciar a definição e as hipóteses em pushouts em categorias finas",
+      "Calcular a contagem finita ou a construção em pushouts em categorias finas",
+      "Testar um caso limite ou contraexemplo para pushouts em categorias finas"
     ]
   },
   {
-    "label": "Pushouts of surjections and injections",
-    "section": "Pushouts of surjections and injections",
+    "label": "Pushouts de sobrejeções e injeções",
+    "section": "Pushouts de sobrejeções e injeções",
     "subgoals": [
-      "State the definition and hypotheses in pushouts of surjections and injections",
-      "Compute the finite count or construction in pushouts of surjections and injections",
-      "Test a boundary case or counterexample for pushouts of surjections and injections"
+      "Enunciar a definição e as hipóteses em pushouts de sobrejeções e injeções",
+      "Calcular a contagem finita ou a construção em pushouts de sobrejeções e injeções",
+      "Testar um caso limite ou contraexemplo para pushouts de sobrejeções e injeções"
     ]
   }
 ]

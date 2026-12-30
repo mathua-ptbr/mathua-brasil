@@ -1,17 +1,17 @@
-# Bessel functions
+# Funções de Bessel
 
-Bessel functions solve the Bessel equation and appear in cylindrical boundary-value problems.
+As funções de Bessel resolvem a equação de Bessel e aparecem em problemas de contorno cilíndricos.
 
-## Identify the Bessel order
+## Identifique a ordem de Bessel
 
-The order is the parameter nu in the Bessel equation. It controls the behaviour near the origin and the recurrence. Integer and half-integer orders have especially simple forms.
+A ordem é o parâmetro nu na equação de Bessel. Ela controla o comportamento próximo à origem e a recorrência. Ordens inteiras e semi-inteiras têm formas especialmente simples.
 
-## Use the recurrence
+## Use a recorrência
 
-The recurrence relates J sub nu plus 1, J sub nu and J sub nu minus 1. It lets a value at one order be computed from neighbouring orders. The recurrence is the discrete analogue of a derivative identity.
+A recorrência relaciona J sub nu mais 1, J sub nu e J sub nu menos 1. Ela permite que um valor em uma ordem seja calculado a partir das ordens vizinhas. A recorrência é o análogo discreto de uma identidade de derivada.
 
-## Evaluate a Bessel value
+## Calcule um valor de Bessel
 
-Use the series or the recurrence at a chosen point. The value at zero is one for order zero and zero for positive order. The answer is a number, not a closed elementary function.
+Use a série ou a recorrência em um ponto escolhido. O valor em zero é um para ordem zero e zero para ordem positiva. A resposta é um número, não uma função elementar fechada.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Onde houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de prática pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

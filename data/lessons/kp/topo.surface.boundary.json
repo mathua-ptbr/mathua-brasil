@@ -1,29 +1,29 @@
 [
   {
-    "label": "The relation",
-    "section": "The relation",
+    "label": "A relação",
+    "section": "A relação",
     "subgoals": [
-      "Subtract twice the genus",
-      "Subtract the boundary circles",
-      "Check the closed case"
+      "Subtrair o dobro do gênero",
+      "Subtrair os círculos de fronteira",
+      "Verificar o caso fechado"
     ]
   },
   {
-    "label": "Recovering the boundary",
-    "section": "Recovering the boundary",
+    "label": "Recuperando a fronteira",
+    "section": "Recuperando o bordo",
     "subgoals": [
-      "Solve for the boundary count",
-      "Check the annulus",
-      "Check a genus-two example"
+      "Resolver para a contagem de fronteiras",
+      "Verificar o anel",
+      "Verificar um exemplo de gênero dois"
     ]
   },
   {
-    "label": "Small examples",
-    "section": "Small examples",
+    "label": "Exemplos pequenos",
+    "section": "Exemplos pequenos",
     "subgoals": [
-      "Compute the disc",
-      "Compute the annulus",
-      "Compute the pair of pants"
+      "Calcular o disco",
+      "Calcular o anel",
+      "Calcular o par de calças"
     ]
   }
 ]

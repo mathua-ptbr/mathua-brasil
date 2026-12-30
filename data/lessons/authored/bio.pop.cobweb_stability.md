@@ -1,37 +1,37 @@
-# Cobweb diagrams and multiplier stability for maps
+# Diagramas de teia e estabilidade pelo multiplicador para mapas
 
-A cobweb diagram visualizes iterations of a one-dimensional map by alternating vertical steps to the graph and horizontal steps to the diagonal. Near a fixed point the geometry of the cobweb is controlled by the slope of the map, called the multiplier. This lesson connects the visual staircase or spiral to the analytic stability condition $|F'(N^*)|<1$ and shows how deviations decay or grow.
+Um diagrama de teia visualiza iterações de um mapa unidimensional alternando passos verticais até o gráfico e passos horizontais até a diagonal. Perto de um ponto fixo, a geometria da teia é controlada pela inclinação do mapa, chamada de multiplicador. Esta aula conecta a escada ou espiral visual à condição analítica de estabilidade $|F'(N^*)|<1$ e mostra como os desvios decaem ou crescem.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Consider a smooth map $x_{t+1}=F(x_t)$ on an interval with a fixed point $x^*=F(x^*)$. Near $x^*$ let $\mu=F'(x^*)$ be the multiplier. The linear approximation is $x_t-x^*\approx \mu^t(x_0-x^*)$. Cobwebs use the graph $y=F(x)$ and the diagonal $y=x$; a fixed point is an intersection of the two. The analysis is local unless stated otherwise and assumes $F$ is differentiable near $x^*$.
+Considere um mapa suave $x_{t+1}=F(x_t)$ em um intervalo com um ponto fixo $x^*=F(x^*)$. Perto de $x^*$, seja $\mu=F'(x^*)$ o multiplicador. A aproximação linear é $x_t-x^*\approx \mu^t(x_0-x^*)$. As teias usam o gráfico $y=F(x)$ e a diagonal $y=x$; um ponto fixo é uma interseção dos dois. A análise é local, salvo indicação em contrário, e supõe que $F$ é diferenciável perto de $x^*$.
 
-## Cobweb construction and diagonal step
+## Construção da teia e passo pela diagonal
 
-Starting from $x_0$ on the horizontal axis, move vertically to $(x_0,F(x_0))$, then horizontally to the diagonal at $(F(x_0),F(x_0))$. Repeating gives a staircase or spiral whose successive horizontal coordinates are $x_1=F(x_0)$, $x_2=F(x_1)$ and so on. The signed vertical distance from the diagonal is $F(x_t)-x_t$. If this distance is positive the orbit moves right; if negative it moves left. The diagonal is not an approximation; it is the exact device that carries the output $F(x_t)$ back to the next input. A fixed point appears wherever the graph crosses the diagonal, and the slope of the graph there determines whether the cobweb is attracted to or repelled from the crossing.
+Partindo de $x_0$ no eixo horizontal, mova verticalmente até $(x_0,F(x_0))$ e, em seguida, horizontalmente até a diagonal em $(F(x_0),F(x_0))$. Repetindo, obtém-se uma escada ou espiral cujas coordenadas horizontais sucessivas são $x_1=F(x_0)$, $x_2=F(x_1)$ e assim por diante. A distância vertical com sinal até a diagonal é $F(x_t)-x_t$. Se essa distância for positiva, a órbita se move para a direita; se negativa, move-se para a esquerda. A diagonal não é uma aproximação; é o dispositivo exato que leva a saída $F(x_t)$ de volta à próxima entrada. Um ponto fixo aparece onde quer que o gráfico cruze a diagonal, e a inclinação do gráfico nesse ponto determina se a teia é atraída ou repelida pelo cruzamento.
 
-## Derivation
+## Dedução
 
-### Multiplier criterion for local stability
+### Critério do multiplicador para estabilidade local
 
-Let $x_t=x^*+\epsilon_t$ with $|\epsilon_0|$ small. Taylor expansion gives $\epsilon_{t+1}=F(x^*+\epsilon_t)-F(x^*)\approx \mu\epsilon_t+O(\epsilon_t^2)$ where $\mu=F'(x^*)$. Iterating gives $\epsilon_t\approx \mu^t\epsilon_0$. Therefore $|\epsilon_t|\to 0$ if $|\mu|<1$, the fixed point is locally asymptotically stable. If $|\mu|>1$ the deviation grows exponentially and the fixed point is unstable. If $|\mu|=1$ linearization is inconclusive and nonlinear terms decide. For the logistic map $F(x)=rx(1-x)$ the nonzero fixed point has $\mu=2-r$, so the cobweb spirals inward for $1<r<3$, becomes neutral at $r=3$ and spirals outward for $r>3$. In a linear contraction with multiplier $a\in(0,1)$ the deviation after $n$ steps is $a^n$ of the initial deviation.
+Seja $x_t=x^*+\epsilon_t$ com $|\epsilon_0|$ pequeno. A expansão de Taylor dá $\epsilon_{t+1}=F(x^*+\epsilon_t)-F(x^*)\approx \mu\epsilon_t+O(\epsilon_t^2)$ onde $\mu=F'(x^*)$. Iterando, obtém-se $\epsilon_t\approx \mu^t\epsilon_0$. Portanto, $|\epsilon_t|\to 0$ se $|\mu|<1$, e o ponto fixo é localmente assintoticamente estável. Se $|\mu|>1$, o desvio cresce exponencialmente e o ponto fixo é instável. Se $|\mu|=1$, a linearização é inconclusiva e os termos não lineares decidem. Para o mapa logístico $F(x)=rx(1-x)$, o ponto fixo não nulo tem $\mu=2-r$, de modo que a teia espirala para dentro para $1<r<3$, torna-se neutra em $r=3$ e espirala para fora para $r>3$. Em uma contração linear com multiplicador $a\in(0,1)$, o desvio após $n$ passos é $a^n$ do desvio inicial.
 
-## Convergence and nonconvergent orbits
+## Convergência e órbitas não convergentes
 
-For a contraction with $0<a<1$ the cobweb approaches the fixed point monotonically from one side. For a negative multiplier with $-1<\mu<0$ the orbit alternates sides and spirals inward. When $|\mu|>1$ the orbit moves away and a nonlinear map may settle onto a cycle or a chaotic attractor instead of the fixed point. The convergence factor after $n$ steps is $|\mu|^n$, so the half-life of a deviation is $\ln(1/2)/\ln|\mu|$ when $0<|\mu|<1$. A useful diagnostic is to plot $|F(x_t)-x_t|$ against $t$: geometric decay indicates linear stability while nonmonotone or sustained oscillations indicate a cycle or nonlinear behavior.
+Para uma contração com $0<a<1$, a teia se aproxima do ponto fixo monotonicamente por um lado. Para um multiplicador negativo com $-1<\mu<0$, a órbita alterna de lado e espirala para dentro. Quando $|\mu|>1$, a órbita se afasta e um mapa não linear pode se acomodar em um ciclo ou em um atrator caótico em vez do ponto fixo. O fator de convergência após $n$ passos é $|\mu|^n$, de modo que a meia-vida de um desvio é $\ln(1/2)/\ln|\mu|$ quando $0<|\mu|<1$. Um diagnóstico útil é traçar $|F(x_t)-x_t|$ em função de $t$: decaimento geométrico indica estabilidade linear, enquanto oscilações não monotônicas ou sustentadas indicam um ciclo ou comportamento não linear.
 
-## Worked example
+## Exemplo resolvido
 
-Take the logistic map with $r=2.5$. The nonzero fixed point is $x^*=1-1/2.5=0.6$ and the multiplier is $\mu=2-2.5=-0.5$. Starting from $x_0=0.4$, the first step gives $x_1=2.5(0.4)(0.6)=0.6$, already at the fixed point. Starting from $x_0=0.2$, $x_1=2.5(0.2)(0.8)=0.4$ and $x_2=2.5(0.4)(0.6)=0.6$. The deviation from 0.6 went from $-0.4$ to $-0.2$, a factor of 0.5 per step matching $|\mu|=0.5$. For a linear map with multiplier 0.8, after 10 steps only $0.8^{10}\approx 0.1074$ of the initial deviation remains.
+Tome o mapa logístico com $r=2.5$. O ponto fixo não nulo é $x^*=1-1/2.5=0.6$ e o multiplicador é $\mu=2-2.5=-0.5$. Partindo de $x_0=0.4$, o primeiro passo dá $x_1=2.5(0.4)(0.6)=0.6$, já no ponto fixo. Partindo de $x_0=0.2$, $x_1=2.5(0.2)(0.8)=0.4$ e $x_2=2.5(0.4)(0.6)=0.6$. O desvio em relação a 0.6 passou de $-0.4$ para $-0.2$, um fator de 0.5 por passo, compatível com $|\mu|=0.5$. Para um mapa linear com multiplicador 0.8, após 10 passos resta apenas $0.8^{10}\approx 0.1074$ do desvio inicial.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-A common error is to evaluate the multiplier at the origin instead of the nonzero fixed point. For the logistic map at $x=0$ the multiplier is $r$, so $x=0$ is unstable for $r>1$ even though a cobweb started near zero can initially move right. Another mistake is to call a cobweb that spirals outward divergent when it may settle on a stable two-cycle. Finally, when $|\mu|=1$ one cannot conclude stability from the slope alone: the map $F(x)=x-x^3$ has multiplier one at zero yet is locally attracting, while $F(x)=x+x^3$ has multiplier one and is repelling.
+Um erro comum é calcular o multiplicador na origem em vez de no ponto fixo não nulo. Para o mapa logístico em $x=0$, o multiplicador é $r$, de modo que $x=0$ é instável para $r>1$, ainda que uma teia iniciada perto de zero possa inicialmente se mover para a direita. Outro erro é chamar de divergente uma teia que espirala para fora quando ela pode se acomodar em um dois-ciclo estável. Por fim, quando $|\mu|=1$, não se pode concluir a estabilidade apenas pela inclinação: o mapa $F(x)=x-x^3$ tem multiplicador um em zero, mas é localmente atrator, enquanto $F(x)=x+x^3$ tem multiplicador um e é repulsor.
 
-### Common mistake
+### Erro comum
 
-Students often think a negative multiplier means instability. A multiplier of $-0.5$ has magnitude below one and produces damped alternation, which is stable. They also confuse the vertical distance from the curve to the diagonal with the error from the fixed point; the diagonal distance is $F(x)-x$, which vanishes at every fixed point but its sign alone does not give the multiplier.
+Os estudantes frequentemente pensam que um multiplicador negativo significa instabilidade. Um multiplicador de $-0.5$ tem módulo menor que um e produz alternância amortecida, que é estável. Eles também confundem a distância vertical da curva até a diagonal com o erro em relação ao ponto fixo; a distância até a diagonal é $F(x)-x$, que se anula em todo ponto fixo, mas seu sinal sozinho não fornece o multiplicador.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on discrete maps and derivatives. It connects to fixed-point stability, period doubling and the logistic map.
+Esta aula se apoia em mapas discretos e derivadas. Ela se conecta à estabilidade de pontos fixos, à duplicação de período e ao mapa logístico.

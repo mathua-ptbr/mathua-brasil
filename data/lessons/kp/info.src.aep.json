@@ -1,29 +1,29 @@
 [
   {
-    "label": "Typical sequences and the AEP",
-    "section": "Typical sequences and the AEP",
+    "label": "Sequências típicas e a AEP",
+    "section": "Sequências típicas e a AEP",
     "subgoals": [
-      "State the definition and hypotheses for Typical sequences and the AEP",
-      "Work through the derivation or bound in Typical sequences and the AEP",
-      "Apply Typical sequences and the AEP to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Sequências típicas e a AEP",
+      "Desenvolver a dedução ou o limitante em Sequências típicas e a AEP",
+      "Aplicar Sequências típicas e a AEP a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Self-information and typical set size",
-    "section": "Self-information and typical set size",
+    "label": "Autoinformação e tamanho do conjunto típico",
+    "section": "Autoinformação e tamanho do conjunto típico",
     "subgoals": [
-      "State the definition and hypotheses for Self-information and typical set size",
-      "Work through the derivation or bound in Self-information and typical set size",
-      "Apply Self-information and typical set size to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Autoinformação e tamanho do conjunto típico",
+      "Desenvolver a dedução ou o limitante em Autoinformação e tamanho do conjunto típico",
+      "Aplicar Autoinformação e tamanho do conjunto típico a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Empirical entropy and finite-length estimates",
-    "section": "Empirical entropy and finite-length estimates",
+    "label": "Entropia empírica e estimativas de comprimento finito",
+    "section": "Entropia empírica e estimativas de comprimento finito",
     "subgoals": [
-      "State the definition and hypotheses for Empirical entropy and finite-length estimates",
-      "Work through the derivation or bound in Empirical entropy and finite-length estimates",
-      "Apply Empirical entropy and finite-length estimates to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Entropia empírica e estimativas de comprimento finito",
+      "Desenvolver a dedução ou o limitante em Entropia empírica e estimativas de comprimento finito",
+      "Aplicar Entropia empírica e estimativas de comprimento finito a um exemplo finito concreto"
     ]
   }
 ]

@@ -1,39 +1,39 @@
-# Poles, zeros and geometric frequency response
+# Polos, zeros e resposta em frequência geométrica
 
-A rational transfer function is built from pole and zero factors whose distances to a test frequency determine magnitude geometrically. Each pole pulls the magnitude down with inverse distance while each zero pushes it up with direct distance. This geometric interpretation connects pole-zero locations to filters and control designs.
+Uma função de transferência racional é construída a partir de fatores de polos e zeros cujas distâncias a uma frequência de teste determinam o módulo geometricamente. Cada polo puxa o módulo para baixo com a distância inversa, enquanto cada zero o empurra para cima com a distância direta. Essa interpretação geométrica conecta as posições dos polos e zeros a filtros e projetos de controle.
 
-## Definition
+## Definição
 
-Write a rational transfer function in factored form $H(s)=K\frac{\prod_{i}(s-z_i)}{\prod_{j}(s-p_j)}$ for continuous time or $H(z)=K\frac{\prod_{i}(1-z_i z^{-1})}{\prod_{j}(1-p_j z^{-1})}$ for discrete time. The magnitude on the imaginary axis $s=j\omega$ is $|H(j\omega)|=|K|\frac{\prod_i|j\omega-z_i|}{\prod_j|j\omega-p_j|}$. On the unit circle $z=e^{j\Omega}$ the discrete magnitude is $|K|\frac{\prod_i|e^{j\Omega}-z_i|}{\prod_j|e^{j\Omega}-p_j|}$ for factors written in positive powers of $z$. Poles must lie in the stable region for a causal stable system; zeros may lie anywhere.
+Escreva uma função de transferência racional na forma fatorada $H(s)=K\frac{\prod_{i}(s-z_i)}{\prod_{j}(s-p_j)}$ para tempo contínuo ou $H(z)=K\frac{\prod_{i}(1-z_i z^{-1})}{\prod_{j}(1-p_j z^{-1})}$ para tempo discreto. O módulo no eixo imaginário $s=j\omega$ é $|H(j\omega)|=|K|\frac{\prod_i|j\omega-z_i|}{\prod_j|j\omega-p_j|}$. No círculo unitário $z=e^{j\Omega}$, o módulo discreto é $|K|\frac{\prod_i|e^{j\Omega}-z_i|}{\prod_j|e^{j\Omega}-p_j|}$ para fatores escritos em potências positivas de $z$. Os polos devem estar na região de estabilidade para um sistema causal estável; os zeros podem estar em qualquer lugar.
 
-## Geometric distance to real poles and zeros
+## Distância geométrica a polos e zeros reais
 
-For a first-order low-pass $H(s)=K/(s+p)$ with $p>0$, the distance from $j\omega$ to the pole at $-p$ is $\sqrt{p^2+\omega^2}$. Hence $|H(j\omega)|=K/\sqrt{p^2+\omega^2}$. At zero frequency the gain is $K/p$; at the corner frequency $\omega=p$ it is $K/(p\sqrt2)$, which is 3 dB below the DC gain.
+Para um passa-baixas de primeira ordem $H(s)=K/(s+p)$ com $p>0$, a distância de $j\omega$ ao polo em $-p$ é $\sqrt{p^2+\omega^2}$. Portanto, $|H(j\omega)|=K/\sqrt{p^2+\omega^2}$. Na frequência zero, o ganho é $K/p$; na frequência de canto $\omega=p$, é $K/(p\sqrt2)$, que está 3 dB abaixo do ganho em corrente contínua.
 
-## Lead network magnitude from zero and pole distances
+## Módulo de uma rede de avanço a partir das distâncias ao zero e ao polo
 
-For a lead network $H(s)=K(s+z)/(s+p)$ with positive real $z,p$, the magnitude is $K\sqrt{z^2+\omega^2}/\sqrt{p^2+\omega^2}$. The numerator distance grows with frequency and boosts high frequencies while the denominator distance eventually rolls them off. If $z<p$ the network provides phase lead over the frequency band between the two corners while the high-frequency gain approaches $K$.
+Para uma rede de avanço $H(s)=K(s+z)/(s+p)$ com $z,p$ reais positivos, o módulo é $K\sqrt{z^2+\omega^2}/\sqrt{p^2+\omega^2}$. A distância do numerador cresce com a frequência e reforça as altas frequências, enquanto a distância do denominador acaba por atenuá-las. Se $z<p$, a rede fornece avanço de fase na faixa de frequências entre os dois cantos, enquanto o ganho em alta frequência se aproxima de $K$.
 
-## Discrete-time magnitude on the unit circle
+## Módulo em tempo discreto no círculo unitário
 
-For $H(z)=K/(1-rz^{-1})$ with real pole $r$ inside the unit circle, the magnitude is $|K|/|1-re^{-j\Omega}|$. At $\Omega=\pi$ the point $z=-1$ has distance $1+r$ from the pole, so the magnitude is $K/(1+r)$. At $\Omega=0$ the distance is $1-r$, giving a larger magnitude $K/(1-r)$ when $0<r<1$.
+Para $H(z)=K/(1-rz^{-1})$ com polo real $r$ dentro do círculo unitário, o módulo é $|K|/|1-re^{-j\Omega}|$. Em $\Omega=\pi$, o ponto $z=-1$ está a uma distância $1+r$ do polo, então o módulo é $K/(1+r)$. Em $\Omega=0$, a distância é $1-r$, o que dá um módulo maior $K/(1-r)$ quando $0<r<1$.
 
-## Derivation
+## Dedução
 
-Factor $H(j\omega)$ into its complex numerator and denominator factors. The modulus of a product or quotient is the product or quotient of moduli. For a real pole at $-p$, $|j\omega+p|=\sqrt{p^2+\omega^2}$, and for a real zero at $-z$, $|j\omega+z|=\sqrt{z^2+\omega^2}$. In discrete time write $z=e^{j\Omega}$ and use $|1-re^{-j\Omega}|^2=1-2r\cos\Omega+r^2$, which equals $(1+r)^2$ at $\Omega=\pi$ and $(1-r)^2$ at $\Omega=0$.
+Fatore $H(j\omega)$ em seus fatores complexos de numerador e denominador. O módulo de um produto ou quociente é o produto ou quociente dos módulos. Para um polo real em $-p$, $|j\omega+p|=\sqrt{p^2+\omega^2}$, e para um zero real em $-z$, $|j\omega+z|=\sqrt{z^2+\omega^2}$. Em tempo discreto, escreva $z=e^{j\Omega}$ e use $|1-re^{-j\Omega}|^2=1-2r\cos\Omega+r^2$, que é igual a $(1+r)^2$ em $\Omega=\pi$ e a $(1-r)^2$ em $\Omega=0$.
 
-## Worked example
+## Exemplo resolvido
 
-For $H(s)=10/(s+3)$ at $\omega=4$, the magnitude is $10/\sqrt{9+16}=10/5=2.00$. For $H(s)=6(s+2)/(s+5)$ at $\omega=3$, $|H(j3)|=6\sqrt{4+9}/\sqrt{25+9}=6\sqrt{13}/\sqrt{34}\approx6(3.6056)/5.8310\approx3.71$. For $H(z)=12/(1-0.5z^{-1})$ at $\Omega=\pi$, the magnitude is $12/(1+0.5)=8.00$.
+Para $H(s)=10/(s+3)$ em $\omega=4$, o módulo é $10/\sqrt{9+16}=10/5=2,00$. Para $H(s)=6(s+2)/(s+5)$ em $\omega=3$, $|H(j3)|=6\sqrt{4+9}/\sqrt{25+9}=6\sqrt{13}/\sqrt{34}\approx6(3,6056)/5,8310\approx3,71$. Para $H(z)=12/(1-0,5z^{-1})$ em $\Omega=\pi$, o módulo é $12/(1+0,5)=8,00$.
 
-## Counterexample
+## Contraexemplo
 
-It is wrong to replace the modulus $|p+j\omega|$ by the real sum $p+\omega$. For $H(s)=5/(s+4)$ at $\omega=3$, the true magnitude is $5/\sqrt{16+9}=5/5=1.00$, whereas the erroneous real sum gives $5/7\approx0.71$. Geometry in the complex plane requires the Euclidean distance from the test point to the pole or zero, not addition of coordinates.
+É errado substituir o módulo $|p+j\omega|$ pela soma real $p+\omega$. Para $H(s)=5/(s+4)$ em $\omega=3$, o módulo verdadeiro é $5/\sqrt{16+9}=5/5=1,00$, enquanto a soma real errônea dá $5/7\approx0,71$. A geometria no plano complexo exige a distância euclidiana do ponto de teste ao polo ou zero, e não a soma das coordenadas.
 
-### Common mistake
+### Erro comum
 
-A common error is to treat a pole at $s=-p$ as if it were at $+p$, placing the corner at the wrong frequency, or to forget the square root in the geometric distance. In discrete time, mixing positive and negative powers of $z$ can replace $1-rz^{-1}$ by $z-r$ and shift the magnitude by $|z|=1$, which happens to preserve magnitude on the unit circle but changes signs in phase and DC checks if used inconsistently.
+Um erro comum é tratar um polo em $s=-p$ como se estivesse em $+p$, colocando o canto na frequência errada, ou esquecer a raiz quadrada na distância geométrica. Em tempo discreto, misturar potências positivas e negativas de $z$ pode substituir $1-rz^{-1}$ por $z-r$ e deslocar o módulo por $|z|=1$, o que por acaso preserva o módulo no círculo unitário, mas altera os sinais nas verificações de fase e de corrente contínua se usado de forma inconsistente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Bilateral Laplace transform and regions of convergence and Z-transform and discrete regions of convergence. It prepares Minimum-phase and all-pass systems, Evans root-locus rules and asymptotes and Bode magnitude and phase asymptotes.
+Esta aula se apoia em Transformada de Laplace bilateral e regiões de convergência e Transformada Z e regiões de convergência discretas. Ela prepara Sistemas de fase mínima e passa-tudo, Regras e assíntotas do lugar das raízes de Evans e Assíntotas de módulo e fase de Bode.

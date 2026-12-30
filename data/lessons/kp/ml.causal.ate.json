@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Average the treated outcomes",
-      "Average the controls",
-      "Subtract"
+      "Calcular a média dos resultados dos tratados",
+      "Calcular a média dos controles",
+      "Subtrair"
     ]
   },
   {
-    "label": "The ATT",
-    "section": "The ATT",
+    "label": "O ATT",
+    "section": "O ATT",
     "subgoals": [
-      "Restrict to the treated",
-      "Compare with the ATE",
-      "Notice heterogeneity"
+      "Restringir aos tratados",
+      "Comparar com o ATE",
+      "Observar a heterogeneidade"
     ]
   },
   {
-    "label": "Estimation",
-    "section": "Estimation",
+    "label": "Estimação",
+    "section": "Estimação",
     "subgoals": [
-      "Randomise",
-      "Adjust observational data",
-      "Compare the means"
+      "Randomizar",
+      "Ajustar dados observacionais",
+      "Comparar as médias"
     ]
   }
 ]

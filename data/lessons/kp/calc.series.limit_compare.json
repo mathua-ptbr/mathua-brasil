@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked limit comparison",
-    "section": "Example",
+    "label": "Limite por comparação resolvido",
+    "section": "Exemplo",
     "subgoals": [
-      "Form the ratio a(n)/b(n)",
-      "Take the limit against 1/n²",
-      "Conclude same behavior"
+      "Formar a razão a(n)/b(n)",
+      "Calcular o limite em relação a 1/n²",
+      "Concluir mesmo comportamento"
     ]
   },
   {
-    "label": "Comparison test refresher",
-    "section": "Comparison test",
+    "label": "Revisão do teste da comparação",
+    "section": "Teste da comparação",
     "subgoals": [
-      "Recall direct domination",
-      "See limits as asymptotic domination",
-      "Require finite positive limit"
+      "Recordar a dominação direta",
+      "Ver limites como dominação assintótica",
+      "Exigir limite finito e positivo"
     ]
   },
   {
-    "label": "Benchmark choice",
-    "section": "What is a series with positive terms?",
+    "label": "Escolha da série de referência",
+    "section": "O que é uma série de termos positivos?",
     "subgoals": [
-      "Match leading behavior to p-series",
-      "Check 1/(n²-n) against 1/n²",
-      "Confirm limit 1 forces convergence"
+      "Associar o comportamento dominante à p-série",
+      "Comparar 1/(n²-n) com 1/n²",
+      "Confirmar que o limite 1 força a convergência"
     ]
   }
 ]

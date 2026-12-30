@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one ECE computation",
-    "section": "Worked: one ECE computation",
+    "label": "Resolvido: um cálculo de ECE",
+    "section": "Resolvido: um cálculo de ECE",
     "subgoals": [
-      "Weight each bin by its share",
-      "Multiply share by the gap",
-      "Sum into expected calibration error"
+      "Ponderar cada faixa pela sua proporção",
+      "Multiplicar a proporção pela diferença",
+      "Somar para obter o erro de calibração esperado"
     ]
   },
   {
-    "label": "Worked: overconfident by twenty points",
-    "section": "Worked: overconfident by twenty points",
+    "label": "Resolvido: excesso de confiança de vinte pontos",
+    "section": "Resolvido: excesso de confiança de vinte pontos",
     "subgoals": [
-      "Subtract accuracy from confidence",
-      "Convert the gap into ECE",
-      "Close it with temperature scaling"
+      "Subtrair a acurácia da confiança",
+      "Converter a diferença em ECE",
+      "Corrigi-la com escalonamento de temperatura"
     ]
   },
   {
-    "label": "When calibration misleads",
-    "section": "When calibration misleads",
+    "label": "Quando a calibração engana",
+    "section": "Quando a calibração engana",
     "subgoals": [
-      "Calibrate a useless base-rate model",
-      "Separate trust from discrimination",
-      "Report ECE beside accuracy and AUC"
+      "Calibrar um modelo inútil baseado na taxa-base",
+      "Separar confiança de discriminação",
+      "Relatar o ECE ao lado da acurácia e da AUC"
     ]
   }
 ]

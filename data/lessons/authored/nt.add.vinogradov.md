@@ -1,21 +1,21 @@
-# Vinogradov's theorem
+# Teorema de Vinogradov
 
-Vinogradov proved that every sufficiently large odd integer is a sum of three primes. It is the odd case of Goldbach's conjecture, settled asymptotically.
+Vinogradov provou que todo número inteiro ímpar suficientemente grande é a soma de três primos. É o caso ímpar da conjectura de Goldbach, resolvido assintoticamente.
 
-## The statement
+## O enunciado
 
-There is a bound beyond which every odd integer is a sum of three primes. The bound is effective but enormous in the original proof.
+Existe um limite a partir do qual todo número inteiro ímpar é a soma de três primos. O limite é efetivo, mas enorme na prova original.
 
-## The method
+## O método
 
-The proof uses the circle method. Major arcs give the main term, and minor arcs are bounded by exponential sum estimates.
+A prova usa o método do círculo. Os arcos maiores fornecem o termo principal, e os arcos menores são limitados por estimativas de somas exponenciais.
 
-## Small cases
+## Casos pequenos
 
-The theorem says nothing below its bound. Small odd integers are checked directly, and seven is the first odd integer above five.
+O teorema não diz nada abaixo de seu limite. Os números inteiros ímpares pequenos são verificados diretamente, e sete é o primeiro número inteiro ímpar acima de cinco.
 
-To check your understanding, state the parity, split major and minor arcs and find the first odd case.
+Para verificar sua compreensão, indique a paridade, separe os arcos maiores e menores e encontre o primeiro caso ímpar.
 
-Vinogradov's theorem is Goldbach for odd numbers in the large, and the circle method is the engine that proves it.
+O teorema de Vinogradov é Goldbach para números ímpares no caso geral, e o método do círculo é o motor que o demonstra.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

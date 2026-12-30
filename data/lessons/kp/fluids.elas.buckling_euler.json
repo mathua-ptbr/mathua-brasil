@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pinned-pinned Euler critical load",
-    "section": "Pinned-pinned Euler critical load",
+    "label": "Carga crítica de Euler para coluna biarticulada",
+    "section": "Carga crítica de Euler para colunas biarticuladas",
     "subgoals": [
-      "Compute the Euler critical buckling load for a pinned-pinned column",
-      "Convert second moment of area from cm^4 to m^4 in the buckling formula",
-      "Explain the inverse-square dependence on column length"
+      "Calcular a carga crítica de flambagem de Euler para uma coluna biarticulada",
+      "Converter o segundo momento de área de cm^4 para m^4 na fórmula de flambagem",
+      "Explicar a dependência com o inverso do quadrado do comprimento da coluna"
     ]
   },
   {
-    "label": "Effective length and end conditions",
-    "section": "Effective length and end conditions",
+    "label": "Comprimento efetivo e condições de contorno",
+    "section": "Comprimento efetivo e condições de contorno",
     "subgoals": [
-      "Apply effective length factor K for standard column end conditions",
-      "Compute critical load for fixed-free and fixed-fixed columns",
-      "Explain how rotational restraint raises buckling load"
+      "Aplicar o fator de comprimento efetivo K para condições de contorno padrão de colunas",
+      "Calcular a carga crítica para colunas engastada-livre e engastada-engastada",
+      "Explicar como a restrição rotacional aumenta a carga de flambagem"
     ]
   },
   {
-    "label": "Slenderness ratio and critical stress",
-    "section": "Slenderness ratio and critical stress",
+    "label": "Índice de esbeltez e tensão crítica",
+    "section": "Índice de esbeltez e tensão crítica",
     "subgoals": [
-      "Compute radius of gyration and slenderness ratio of a solid circular column",
-      "Calculate Euler critical stress from E, radius of gyration and length",
-      "Identify when elastic buckling gives way to material yielding"
+      "Calcular o raio de giração e o índice de esbeltez de uma coluna circular maciça",
+      "Calcular a tensão crítica de Euler a partir de E, do raio de giração e do comprimento",
+      "Identificar quando a flambagem elástica dá lugar ao escoamento do material"
     ]
   }
 ]

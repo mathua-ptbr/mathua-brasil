@@ -1,29 +1,29 @@
-# Irreducible varieties and components
+# Variedades irredutíveis e componentes
 
-Irreducible varieties are the building blocks of affine algebraic geometry, analogous to prime factors in arithmetic. A closed set is irreducible when it cannot be split into two smaller proper closed pieces, and a general variety decomposes uniquely into finitely many irreducible components. Algebraically this is the primary decomposition of the vanishing ideal, so geometry and ideal factorization mirror each other exactly over an algebraically closed field.
+Variedades irredutíveis são os blocos de construção da geometria algébrica afim, análogas aos fatores primos na aritmética. Um conjunto fechado é irredutível quando não pode ser dividido em duas partes fechadas próprias menores, e uma variedade geral se decompõe de forma única em um número finito de componentes irredutíveis. Algebricamente, isso é a decomposição primária do ideal de anulamento, de modo que a geometria e a fatoração de ideais se espelham exatamente sobre um corpo algebricamente fechado.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-A nonempty topological space $X$ is irreducible when $X\neq F_1\cup F_2$ for any proper closed subsets $F_1,F_2\subsetneq X$. Equivalently every nonempty open subset is dense in $X$, and any two nonempty open subsets meet.
+Um espaço topológico não vazio $X$ é irredutível quando $X\neq F_1\cup F_2$ para quaisquer subconjuntos fechados próprios $F_1,F_2\subsetneq X$. Equivalentemente, todo subconjunto aberto não vazio é denso em $X$, e quaisquer dois subconjuntos abertos não vazios se intersectam.
 
-**Definition.** An affine variety is an irreducible affine algebraic set $X\subset\mathbb{A}^n_k$ with the induced Zariski topology. $X$ is irreducible precisely when its coordinate ring $k[X]$ is a domain. An irreducible component of an affine algebraic set $Y$ is a maximal irreducible closed subset $Y_i\subset Y$.
+**Definição.** Uma variedade afim é um conjunto algébrico afim irredutível $X\subset\mathbb{A}^n_k$ com a topologia de Zariski induzida. $X$ é irredutível precisamente quando seu anel de coordenadas $k[X]$ é um domínio de integridade. Uma componente irredutível de um conjunto algébrico afim $Y$ é um subconjunto fechado irredutível maximal $Y_i\subset Y$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** For a nonempty affine algebraic set $X\subset\mathbb{A}^n_k$, the following are equivalent: $X$ is irreducible, $I(X)$ is a prime ideal and $k[X]$ is an integral domain. Moreover $X$ is a finite union of irreducible closed subsets $X=X_1\cup\dots\cup X_r$, unique up to reordering after deleting repetitions, and these are exactly its irreducible components.
+**Teorema.** Para um conjunto algébrico afim não vazio $X\subset\mathbb{A}^n_k$, as seguintes afirmações são equivalentes: $X$ é irredutível, $I(X)$ é um ideal primo e $k[X]$ é um domínio de integridade. Além disso, $X$ é uma união finita de subconjuntos fechados irredutíveis $X=X_1\cup\dots\cup X_r$, única a menos de reordenação após eliminar repetições, e estes são exatamente suas componentes irredutíveis.
 
-**Proof sketch.** Suppose $X=F_1\cup F_2$ with proper closed subsets and choose $f_i\in I(F_i)\setminus I(X)$. Then $f_1f_2$ vanishes on both $F_i$ so $f_1f_2\in I(X)$, while neither $f_i$ lies in $I(X)$. Hence $I(X)$ is not prime. Conversely if $I(X)$ is not prime, pick $fg\in I(X)$ with $f,g\notin I(X)$. Then $X=V(I(X))\subset V(f)\cup V(g)$ and each intersection with $X$ is proper, so $X$ is reducible. For existence and uniqueness of components one uses the ascending chain condition in the Noetherian ring $k[x_1,\dots,x_n]$, which rules out infinite descending chains of closed sets; minimal primes of $I(X)$ supply the components. This derivation turns geometric decomposability into multiplication of functions.
+**Esboço da demonstração.** Suponha que $X=F_1\cup F_2$ com subconjuntos fechados próprios e escolha $f_i\in I(F_i)\setminus I(X)$. Então $f_1f_2$ se anula em ambos os $F_i$, logo $f_1f_2\in I(X)$, enquanto nenhum dos $f_i$ pertence a $I(X)$. Portanto $I(X)$ não é primo. Reciprocamente, se $I(X)$ não é primo, tome $fg\in I(X)$ com $f,g\notin I(X)$. Então $X=V(I(X))\subset V(f)\cup V(g)$ e cada interseção com $X$ é própria, logo $X$ é redutível. Para a existência e unicidade das componentes, usa-se a condição de cadeia ascendente no anel noetheriano $k[x_1,\dots,x_n]$, que exclui cadeias descendentes infinitas de conjuntos fechados; os primos minimais de $I(X)$ fornecem as componentes. Essa derivação transforma a decomponibilidade geométrica em multiplicação de funções.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Over an algebraically closed field $k$ consider $X=V(x^2-1)\subset\mathbb{A}^1_k$ with characteristic not equal to 2. The polynomial factors as $(x-1)(x+1)$, so
+**Exemplo resolvido.** Sobre um corpo algebricamente fechado $k$, considere $X=V(x^2-1)\subset\mathbb{A}^1_k$ com característica diferente de 2. O polinômio se fatora como $(x-1)(x+1)$, logo
 $$X=V(x-1)\cup V(x+1)=\{1\}\cup\{-1\}.$$
-Each singleton is closed and irreducible, and neither contains the other, so $X$ has two irreducible components and $I(X)=(x^2-1)=(x-1)\cap(x+1)$. The coordinate ring $k[x]/(x^2-1)\cong k\times k$ is not a domain.
+Cada conjunto unitário é fechado e irredutível, e nenhum contém o outro, então $X$ tem duas componentes irredutíveis e $I(X)=(x^2-1)=(x-1)\cap(x+1)$. O anel de coordenadas $k[x]/(x^2-1)\cong k\times k$ não é um domínio de integridade.
 
-**Counterexample.** Connectedness does not imply irreducibility. Over an algebraically closed field the set $V(xy)\subset\mathbb{A}^2_k$ is the union of the two coordinate axes $V(x)$ and $V(y)$, which intersect at $(0,0)$. Thus $V(xy)$ is connected yet reducible, with two irreducible components meeting at one point.
+**Contraexemplo.** Conexidade não implica irredutibilidade. Sobre um corpo algebricamente fechado, o conjunto $V(xy)\subset\mathbb{A}^2_k$ é a união dos dois eixos coordenados $V(x)$ e $V(y)$, que se intersectam em $(0,0)$. Assim, $V(xy)$ é conexo, porém redutível, com duas componentes irredutíveis que se encontram em um único ponto.
 
-**Common mistake.** A student may check whether a polynomial is irreducible by looking only at its degree or at whether it has a root in the base field. Over an algebraically closed field every positive-degree univariate polynomial factors, but in two variables $y^2-x^3$ has no linear factor yet defines an irreducible curve. One must test primality of the ideal, for instance by proving the quotient is a domain.
+**Erro comum.** Um estudante pode verificar se um polinômio é irredutível observando apenas seu grau ou se ele tem raiz no corpo base. Sobre um corpo algebricamente fechado, todo polinômio de grau positivo em uma variável se fatora, mas em duas variáveis $y^2-x^3$ não tem fator linear e ainda assim define uma curva irredutível. Deve-se testar a primalidade do ideal, por exemplo provando que o quociente é um domínio de integridade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on coordinate rings and prime ideals. It leads to dimension theory, primary decomposition, normalization and singular loci of curves and surfaces.
+Esta aula se baseia em anéis de coordenadas e ideais primos. Ela conduz à teoria da dimensão, à decomposição primária, à normalização e aos lugares singulares de curvas e superfícies.

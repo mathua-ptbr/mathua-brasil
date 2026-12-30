@@ -1,8 +1,8 @@
 [
   {
     "id": "math-for-ml",
-    "name": "Mathematics for Machine Learning",
-    "description": "Calculus, linear algebra, and probability/statistics foundations for ML, with prerequisites pulled in automatically.",
+    "name": "Matemática para Aprendizado de Máquina",
+    "description": "Fundamentos de cálculo, álgebra linear e probabilidade/estatística para aprendizado de máquina, com os pré-requisitos incluídos automaticamente.",
     "courses": [
       "calc1",
       "linalg",
@@ -11,8 +11,8 @@
   },
   {
     "id": "calculus",
-    "name": "Calculus",
-    "description": "Single and multivariable calculus path (Calculus I + II).",
+    "name": "Cálculo",
+    "description": "Trilha de cálculo de uma e várias variáveis (Cálculo I + II).",
     "courses": [
       "calc1",
       "calc2"

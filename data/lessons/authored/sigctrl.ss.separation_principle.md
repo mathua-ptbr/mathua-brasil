@@ -1,39 +1,39 @@
-# Output feedback and the separation principle
+# Realimentação de saída e o princípio da separação
 
-The separation principle states that for a linear controllable and observable plant, a state-feedback controller and a state observer can be designed independently and then combined without changing either set of eigenvalues. Output feedback using the estimated state therefore has closed-loop spectrum equal to the union of controller and observer eigenvalues. This result underpins LQG control and justifies modular control design.
+O princípio da separação afirma que, para uma planta linear controlável e observável, um controlador por realimentação de estados e um observador de estados podem ser projetados de forma independente e depois combinados sem alterar nenhum dos dois conjuntos de autovalores. A realimentação de saída usando o estado estimado tem, portanto, espectro de malha fechada igual à união dos autovalores do controlador e do observador. Esse resultado sustenta o controle LQG e justifica o projeto modular de controladores.
 
-## Definition
+## Definição
 
-Consider a plant $\dot{x}=Ax+Bu$, $y=Cx$ with state-feedback law $u=-K\hat{x}+r$ and full-order observer $\dot{\hat{x}}=A\hat{x}+Bu+L(y-C\hat{x})$. Let $e=x-\hat{x}$ be the estimation error. In coordinates $(x,e)$ the combined closed-loop dynamics are block diagonal with blocks $A-BK$ and $A-LC$: $\dot{x}=(A-BK)x+BKe+Br$ and $\dot{e}=(A-LC)e$. Hence the combined characteristic polynomial is $\det(sI-(A-BK))\det(sI-(A-LC))$ and the combined eigenvalues are the union of the controller eigenvalues and the observer eigenvalues. The separation principle requires the plant to be controllable for arbitrary state-feedback placement and observable for arbitrary observer placement.
+Considere uma planta $\dot{x}=Ax+Bu$, $y=Cx$ com lei de realimentação de estados $u=-K\hat{x}+r$ e observador de ordem completa $\dot{\hat{x}}=A\hat{x}+Bu+L(y-C\hat{x})$. Seja $e=x-\hat{x}$ o erro de estimação. Nas coordenadas $(x,e)$, a dinâmica combinada de malha fechada é bloco diagonal com blocos $A-BK$ e $A-LC$: $\dot{x}=(A-BK)x+BKe+Br$ e $\dot{e}=(A-LC)e$. Logo, o polinômio característico combinado é $\det(sI-(A-BK))\det(sI-(A-LC))$ e os autovalores combinados são a união dos autovalores do controlador com os autovalores do observador. O princípio da separação exige que a planta seja controlável para a alocação arbitrária de polos por realimentação de estados e observável para a alocação arbitrária de polos do observador.
 
-## Combined spectrum is a union
+## O espectro combinado é uma união
 
-Because the $(x,e)$ system matrix is block upper triangular with diagonal blocks $A-BK$ and $A-LC$, its determinant factors as the product of the two block determinants. Therefore controller poles and observer poles add without interaction: placing controller eigenvalues at $-2$ and $-5$ and observer eigenvalues at $-8$ and $-10$ yields four closed-loop eigenvalues at those four locations. The sum of all eigenvalues equals the sum of controller poles plus observer poles.
+Como a matriz do sistema $(x,e)$ é bloco triangular superior com blocos diagonais $A-BK$ e $A-LC$, seu determinante fatora-se como o produto dos determinantes dos dois blocos. Portanto, os polos do controlador e os polos do observador somam-se sem interação: alocar autovalores do controlador em $-2$ e $-5$ e autovalores do observador em $-8$ e $-10$ produz quatro autovalores de malha fechada nessas quatro posições. A soma de todos os autovalores é igual à soma dos polos do controlador mais os polos do observador.
 
-## Minimum decay margin
+## Margem mínima de decaimento
 
-The asymptotic settling rate of the combined output-feedback system is limited by the slowest eigenvalue among the union of controller and observer spectra. Its distance from the imaginary axis is the minimum of the decay rates of all poles. To make the observer dynamics negligible relative to the state-feedback response, designers usually place observer poles several times faster than the dominant controller poles, which increases the minimum decay rate but raises noise sensitivity.
+A taxa de acomodação assintótica do sistema combinado de realimentação de saída é limitada pelo autovalor mais lento entre a união dos espectros do controlador e do observador. Sua distância ao eixo imaginário é o mínimo das taxas de decaimento de todos os polos. Para tornar a dinâmica do observador desprezível em relação à resposta da realimentação de estados, os projetistas costumam alocar os polos do observador várias vezes mais rápidos que os polos dominantes do controlador, o que aumenta a taxa mínima de decaimento, mas eleva a sensibilidade ao ruído.
 
-## Characteristic polynomial constant term
+## Termo constante do polinômio característico
 
-For a fourth-order combined system with controller poles at $-p_1,-p_2$ and observer poles at $-q_1,-q_2$, the combined characteristic polynomial is $(s+p_1)(s+p_2)(s+q_1)(s+q_2)$. Its constant term is $p_1p_2q_1q_2$, the product of the pole magnitudes, and its coefficients follow from expanding the product. If any pole is zero the constant term vanishes, signalling a closed-loop mode at the origin.
+Para um sistema combinado de quarta ordem com polos do controlador em $-p_1,-p_2$ e polos do observador em $-q_1,-q_2$, o polinômio característico combinado é $(s+p_1)(s+p_2)(s+q_1)(s+q_2)$. Seu termo constante é $p_1p_2q_1q_2$, o produto dos módulos dos polos, e seus coeficientes decorrem da expansão do produto. Se algum polo for zero, o termo constante se anula, sinalizando um modo de malha fechada na origem.
 
-## Derivation
+## Dedução
 
-Write the observer in error form: $\dot{\hat{x}}=A\hat{x}-BK\hat{x}+L(Cx-C\hat{x})+Br$. Substituting $x=\hat{x}+e$ and $\dot{x}=Ax-BK\hat{x}+Br$ yields $\dot{x}=(A-BK)x+BKe+Br$, while subtracting gives $\dot{e}=(A-BK-BKe? )$ carefully: $\dot{e}=\dot{x}-\dot{\hat{x}}=Ax-BKx+L C e? $ Using $\dot{\hat{x}}=A\hat{x}+Bu+L(y-C\hat{x})=A\hat{x}-BK\hat{x}+L C e+Br$ and $\dot{x}=Ax-BK\hat{x}+Br$ gives $\dot{e}=A(x-\hat{x})-L C e=(A-LC)e$. In block matrix form the system matrix is $\begin{pmatrix}A-BK&BK\\0&A-LC\end{pmatrix}$, which is block upper triangular, so its characteristic polynomial is the product of the diagonal block characteristic polynomials.
+Escreva o observador na forma de erro: $\dot{\hat{x}}=A\hat{x}-BK\hat{x}+L(Cx-C\hat{x})+Br$. Substituindo $x=\hat{x}+e$ e $\dot{x}=Ax-BK\hat{x}+Br$ obtém-se $\dot{x}=(A-BK)x+BKe+Br$, enquanto a subtração fornece $\dot{e}=(A-BK-BKe? )$ com cuidado: $\dot{e}=\dot{x}-\dot{\hat{x}}=Ax-BKx+L C e? $ Usando $\dot{\hat{x}}=A\hat{x}+Bu+L(y-C\hat{x})=A\hat{x}-BK\hat{x}+L C e+Br$ e $\dot{x}=Ax-BK\hat{x}+Br$ obtém-se $\dot{e}=A(x-\hat{x})-L C e=(A-LC)e$. Na forma de matriz em blocos, a matriz do sistema é $\begin{pmatrix}A-BK&BK\\0&A-LC\end{pmatrix}$, que é bloco triangular superior, de modo que seu polinômio característico é o produto dos polinômios característicos dos blocos diagonais.
 
-## Worked example
+## Exemplo resolvido
 
-If state feedback places poles at $-2$ and $-5$ and an observer places estimation-error poles at $-8$ and $-10$, the combined closed-loop spectrum is $\{-2,-5,-8,-10\}$. The sum of all four eigenvalues is $-2-5-8-10=-25$. The minimum decay rate is 2 per second, and the constant term of the combined characteristic polynomial is $2\times5\times8\times10=800$.
+Se a realimentação de estados aloca polos em $-2$ e $-5$ e um observador aloca polos do erro de estimação em $-8$ e $-10$, o espectro combinado de malha fechada é $\{-2,-5,-8,-10\}$. A soma dos quatro autovalores é $-2-5-8-10=-25$. A taxa mínima de decaimento é 2 por segundo, e o termo constante do polinômio característico combinado é $2\times5\times8\times10=800$.
 
-## Counterexample
+## Contraexemplo
 
-The separation principle is often taken to guarantee performance even with nonlinear actuator saturation. If the error starts large, the observer estimate can demand a control action beyond actuator limits; while the estimator dynamics are separated in the linear unsaturated model, saturation couples the controller and observer states and can cause large peaking and windup. The block diagonal derivation relies on the linear equation $u=-K\hat{x}$ being applied without clipping, so the clean separation can fail in the physical saturated system.
+O princípio da separação é frequentemente tomado como garantia de desempenho mesmo com saturação não linear do atuador. Se o erro começa grande, a estimativa do observador pode exigir uma ação de controle além dos limites do atuador; embora a dinâmica do estimador seja separada no modelo linear sem saturação, a saturação acopla os estados do controlador e do observador e pode causar picos elevados e windup. A dedução em blocos diagonais baseia-se na equação linear $u=-K\hat{x}$ sendo aplicada sem limitação, de modo que a separação limpa pode falhar no sistema físico saturado.
 
-### Common mistake
+### Erro comum
 
-A frequent mistake is to think that observer poles change the state-feedback gain $K$ or that controller design changes observer dynamics $A-LC$; in the linear separation design both are independent. Another error is to forget the controllability and observability prerequisites: if an uncontrollable unstable mode exists, neither $K$ nor $L$ can stabilize it through output feedback. Finally do not confuse the separation of spectra with robustness to model error and unmodeled dynamics.
+Um erro frequente é pensar que os polos do observador alteram o ganho de realimentação de estados $K$ ou que o projeto do controlador altera a dinâmica do observador $A-LC$; no projeto por separação linear, ambos são independentes. Outro erro é esquecer os pré-requisitos de controlabilidade e observabilidade: se existir um modo instável não controlável, nem $K$ nem $L$ podem estabilizá-lo por realimentação de saída. Por fim, não confunda a separação dos espectros com robustez a erros de modelo e dinâmicas não modeladas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on State feedback and Ackermann pole placement and Luenberger state observers and estimation error. It prepares Kalman-Bucy filtering, LQG and H-infinity robustness.
+Esta aula baseia-se em Realimentação de estados e alocação de polos de Ackermann e Observadores de estados de Luenberger e erro de estimação. Ela prepara para filtragem de Kalman-Bucy, LQG e robustez H-infinito.

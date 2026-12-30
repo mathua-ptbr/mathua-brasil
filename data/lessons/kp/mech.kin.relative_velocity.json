@@ -1,29 +1,29 @@
 [
   {
-    "label": "Galilean coordinate and velocity transformations",
-    "section": "Galilean coordinate and velocity transformations",
+    "label": "Transformações galileanas de coordenadas e velocidade",
+    "section": "Transformações galileanas de coordenadas e velocidade",
     "subgoals": [
-      "Transform position and velocity between inertial frames moving at constant relative velocity",
-      "Compute one-dimensional relative velocity v_{A/B} = v_A minus v_B with consistent sign conventions",
-      "Determine closing speed and intercept time for two particles moving along a line"
+      "Transformar posição e velocidade entre referenciais inerciais que se movem com velocidade relativa constante",
+      "Calcular a velocidade relativa unidimensional v_{A/B} = v_A menos v_B com convenções de sinal consistentes",
+      "Determinar a velocidade de aproximação e o tempo de interceptação para duas partículas que se movem ao longo de uma reta"
     ]
   },
   {
-    "label": "Two-dimensional crossings and vector navigation",
-    "section": "Two-dimensional crossings and vector navigation",
+    "label": "Travessias bidimensionais e navegação vetorial",
+    "section": "Travessias bidimensionais e navegação vetorial",
     "subgoals": [
-      "Add craft-relative-to-medium and medium-relative-to-ground velocity vectors in two dimensions",
-      "Solve for perpendicular crossing speed and travel time across a river or crosswind",
-      "Determine downstream drift when heading directly perpendicular to a current"
+      "Somar vetores de velocidade do veículo em relação ao meio e do meio em relação ao solo em duas dimensões",
+      "Determinar a velocidade de travessia perpendicular e o tempo de viagem ao atravessar um rio ou enfrentar um vento cruzado",
+      "Determinar o desvio rio abaixo ao apontar diretamente perpendicular a uma correnteza"
     ]
   },
   {
-    "label": "Invariance of acceleration across inertial frames",
-    "section": "Invariance of acceleration across inertial frames",
+    "label": "Invariância da aceleração entre referenciais inerciais",
+    "section": "Invariância da aceleração entre referenciais inerciais",
     "subgoals": [
-      "Verify that constant frame velocity drops out when differentiating velocity to obtain acceleration",
-      "Distinguish inertial relative frames from accelerating frames where a' differs from a",
-      "Compute observed acceleration of a particle from an accelerating observer's frame"
+      "Verificar que a velocidade constante do referencial desaparece ao derivar a velocidade para obter a aceleração",
+      "Distinguir referenciais relativos inerciais de referenciais acelerados em que a' difere de a",
+      "Calcular a aceleração observada de uma partícula a partir do referencial de um observador acelerado"
     ]
   }
 ]

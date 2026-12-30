@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial isomorphisms and the forth-and-back extension properties",
-    "section": "Partial isomorphisms and the forth-and-back extension properties",
+    "label": "Isomorfismos parciais e as propriedades de extensão ida e volta",
+    "section": "Isomorfismos parciais e as propriedades de extensão de ida e volta",
     "subgoals": [
-      "Count finite order-preserving or relation-preserving partial isomorphisms between finite relational structures",
-      "Verify both the Forth and Back extension conditions for a family of finite partial isomorphisms",
-      "Identify structural axioms such as density or lack of endpoints that fail when Back breaks"
+      "Contar isomorfismos parciais finitos que preservam ordem ou relações entre estruturas relacionais finitas",
+      "Verificar ambas as condições de extensão Ida e Volta para uma família de isomorfismos parciais finitos",
+      "Identificar axiomas estruturais como densidade ou ausência de extremos que falham quando a condição Volta quebra"
     ]
   },
   {
-    "label": "Cantor's isomorphism theorem for countable structures",
-    "section": "Cantor's isomorphism theorem for countable structures",
+    "label": "Teorema do isomorfismo de Cantor para estruturas enumeráveis",
+    "section": "Teorema do isomorfismo de Cantor para estruturas enumeráveis",
     "subgoals": [
-      "Trace the alternating even-odd enumeration steps extending a partial isomorphism to a total bijection",
-      "Determine how many open intervals or gaps a k-element partial order isomorphism creates",
-      "Explain why uncountable models can share a full back-and-forth system without being isomorphic"
+      "Acompanhar os passos alternados de enumeração par-ímpar que estendem um isomorfismo parcial a uma bijeção total",
+      "Determinar quantos intervalos abertos ou lacunas um isomorfismo parcial de ordem com k elementos cria",
+      "Explicar por que modelos não enumeráveis podem compartilhar um sistema completo de ida e volta sem serem isomorfos"
     ]
   },
   {
-    "label": "Ehrenfeucht-Fraisse games and elementary equivalence",
-    "section": "Ehrenfeucht-Fraisse games and elementary equivalence",
+    "label": "Jogos de Ehrenfeucht-Fraïssé e equivalência elementar",
+    "section": "Jogos de Ehrenfeucht-Fraisse e equivalência elementar",
     "subgoals": [
-      "Compute the minimum number of Ehrenfeucht-Fraisse rounds Spoiler needs to separate two finite linear orders or graphs",
-      "Connect Duplicator winning strategies in k-round games to agreement on rank-k sentences",
-      "Count game-tree positions or partial isomorphism extensions across finite rounds"
+      "Calcular o número mínimo de rodadas de Ehrenfeucht-Fraïssé que o Desafiante precisa para separar duas ordens lineares finitas ou dois grafos finitos",
+      "Conectar estratégias vencedoras do Duplicador em jogos de k rodadas à concordância sobre sentenças de posto k",
+      "Contar posições na árvore do jogo ou extensões de isomorfismos parciais ao longo de rodadas finitas"
     ]
   }
 ]

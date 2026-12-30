@@ -1,29 +1,29 @@
 [
   {
-    "label": "Increasing whole-life insurance present value",
-    "section": "Increasing whole-life insurance present value",
+    "label": "Valor presente do seguro de vida inteira crescente",
+    "section": "Valor presente do seguro de vida inteira crescente",
     "subgoals": [
-      "Differentiate the geometric series to evaluate $\\sum(k+1)r^k$",
-      "Compute $(IA)_x=qv/(1-pv)^2$ for specified $p$ and $i$",
-      "Explain why the increasing insurance is not the average benefit times level insurance"
+      "Derivar a série geométrica para calcular $\\sum(k+1)r^k$",
+      "Calcular $(IA)_x=qv/(1-pv)^2$ para $p$ e $i$ dados",
+      "Explicar por que o seguro crescente não é o benefício médio multiplicado pelo seguro nivelado"
     ]
   },
   {
-    "label": "Increasing life annuity-due present value",
-    "section": "Increasing life annuity-due present value",
+    "label": "Valor presente da renda vitalícia antecipada crescente",
+    "section": "Valor presente da renda vitalícia antecipada crescente",
     "subgoals": [
-      "Evaluate $(I\\ddot a)_x=1/(1-pv)^2$ for an increasing annuity-due",
-      "Compare the increasing annuity-due and increasing insurance values",
-      "Check the constant-survival ratio $(I\\ddot a)_x/(IA)_x=1/(qv)$"
+      "Calcular $(I\\ddot a)_x=1/(1-pv)^2$ para uma renda antecipada crescente",
+      "Comparar os valores da renda crescente antecipada e do seguro crescente",
+      "Verificar a razão de sobrevivência constante $(I\\ddot a)_x/(IA)_x=1/(qv)$"
     ]
   },
   {
-    "label": "Decreasing term insurance present value",
-    "section": "Decreasing term insurance present value",
+    "label": "Valor presente do seguro temporário decrescente",
+    "section": "Valor presente do seguro temporário decrescente",
     "subgoals": [
-      "Derive the finite arithmetic-geometric sum for decreasing term insurance",
-      "Evaluate $(DA)^1_{x:\\overline{n}|}$ for given $n,p,i$",
-      "Identify the error of omitting the $qv$ factor in the decreasing term formula"
+      "Deduzir a soma aritmético-geométrica finita para o seguro temporário decrescente",
+      "Calcular $(DA)^1_{x:\\overline{n}|}$ para $n,p,i$ dados",
+      "Identificar o erro de omitir o fator $qv$ na fórmula do seguro temporário decrescente"
     ]
   }
 ]

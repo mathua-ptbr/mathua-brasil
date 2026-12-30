@@ -1,37 +1,37 @@
-# Extreme points and faces
+# Pontos extremos e faces
 
-Extreme points are the building blocks of convex sets and faces are the supporting pieces through them. In polytopes and products these notions become combinatorial, and counting faces, edges and vertices is a concrete way to test whether a point is extreme.
+Pontos extremos são os blocos de construção dos conjuntos convexos, e as faces são as peças de sustentação através deles. Em politopos e produtos, essas noções tornam-se combinatórias, e contar faces, arestas e vértices é uma forma concreta de testar se um ponto é extremo.
 
-## Extreme points and faces of convex sets
+## Pontos extremos e faces de conjuntos convexos
 
-Let $K$ be a convex subset of a real vector space. A point $x\in K$ is extreme when $x=ty+(1-t)z$ with $y,z\in K$ and $0<t<1$ implies $y=z=x$. A subset $F\subseteq K$ is a **face** when for all $y,z\in K$ and all $0<t<1$, the condition $ty+(1-t)z\in F$ implies $y,z\in F$. Every extreme point is a zero-dimensional face, and the empty set and $K$ itself are faces by convention. A face $F$ is **proper** when $F\ne K$. An exposing hyperplane $H=\{x:f(x)=\alpha\}$ with $f\le\alpha$ on $K$ defines a face $F=K\cap H$; in finite-dimensional polytopes every face is exposed, while in general locally convex spaces faces need not be exposed. The condition defining a face quantifies over all $y,z\in K$ and all interior convex weights, so checking only one direction is insufficient.
+Seja $K$ um subconjunto convexo de um espaço vetorial real. Um ponto $x\in K$ é extremo quando $x=ty+(1-t)z$ com $y,z\in K$ e $0<t<1$ implica $y=z=x$. Um subconjunto $F\subseteq K$ é uma **face** quando, para todos $y,z\in K$ e todo $0<t<1$, a condição $ty+(1-t)z\in F$ implica $y,z\in F$. Todo ponto extremo é uma face de dimensão zero, e o conjunto vazio e o próprio $K$ são faces por convenção. Uma face $F$ é **própria** quando $F\ne K$. Um hiperplano exposto $H=\{x:f(x)=\alpha\}$ com $f\le\alpha$ em $K$ define uma face $F=K\cap H$; em politopos de dimensão finita toda face é exposta, enquanto em espaços localmente convexos gerais as faces não precisam ser expostas. A condição que define uma face quantifica sobre todos os $y,z\in K$ e todos os pesos convexos interiores, de modo que verificar apenas uma direção é insuficiente.
 
-## Faces of polytopes and incidence counts
+## Faces de politopos e contagens de incidência
 
-The $n$-dimensional cube $[0,a]^n$ has $2^n$ vertices and every vertex has $n$ incident edges, so its number of edges is $n2^{n-1}$. For $n=3$ and $a=1$ this gives $3\cdot4=12$ edges; for $n=8$ and $a=4$ it gives $8\cdot128=1024$. A face obtained by fixing $k$ of the $n$ coordinates to chosen boundary values leaves $n-k$ free coordinates, so its dimension is $n-k$; for $n=14$ and $k=7$ the face has dimension 7. These formulas follow by counting coordinates: a vertex fixes all $n$ coordinates, an edge leaves one free coordinate, and a $d$-dimensional face fixes $n-d$ coordinates. The side length $a>0$ affects metric quantities such as edge length, not the combinatorics of faces.
+O cubo $n$-dimensional $[0,a]^n$ tem $2^n$ vértices e cada vértice tem $n$ arestas incidentes, logo seu número de arestas é $n2^{n-1}$. Para $n=3$ e $a=1$ isso dá $3\cdot4=12$ arestas; para $n=8$ e $a=4$ dá $8\cdot128=1024$. Uma face obtida fixando $k$ das $n$ coordenadas em valores de fronteira escolhidos deixa $n-k$ coordenadas livres, então sua dimensão é $n-k$; para $n=14$ e $k=7$ a face tem dimensão 7. Essas fórmulas decorrem da contagem de coordenadas: um vértice fixa todas as $n$ coordenadas, uma aresta deixa uma coordenada livre, e uma face $d$-dimensional fixa $n-d$ coordenadas. O comprimento do lado $a>0$ afeta grandezas métricas como o comprimento da aresta, não a combinatória das faces.
 
-## Theorem
+## Teorema
 
-If $K\subseteq V$ and $L\subseteq W$ are compact convex sets, then $\operatorname{ext}(K\times L)=\operatorname{ext}(K)\times\operatorname{ext}(L)$.
+Se $K\subseteq V$ e $L\subseteq W$ são conjuntos convexos compactos, então $\operatorname{ext}(K\times L)=\operatorname{ext}(K)\times\operatorname{ext}(L)$.
 
-## Products of convex sets and their vertices
+## Produtos de conjuntos convexos e seus vértices
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** if $(x,y)$ is written as a nontrivial convex combination of two points in $K\times L$, then both coordinates are convex combinations in $K$ and $L$. If one coordinate is not extreme, the corresponding coordinate of $(x,y)$ has a nontrivial splitting, and if both coordinates are extreme the two convex combinations must be constant. Thus the extreme points of a product are exactly the pairs of extreme points.
+**Esboço da demonstração:** se $(x,y)$ é escrito como combinação convexa não trivial de dois pontos em $K\times L$, então ambas as coordenadas são combinações convexas em $K$ e $L$. Se uma coordenada não é extrema, a coordenada correspondente de $(x,y)$ tem uma decomposição não trivial, e se ambas as coordenadas são extremas as duas combinações convexas devem ser constantes. Assim, os pontos extremos de um produto são exatamente os pares de pontos extremos.
 
-## Worked example
+## Exemplo resolvido
 
-For the product of the $\ell^1$ unit ball in $\mathbb{R}^m$, which has $2m$ extreme points, with the interval $[0,a]$, which has 2 endpoints, the product has $4m$ extreme points. For $m=12$ and $a=5$ this gives 48 extreme points.
+Para o produto da bola unitária $\ell^1$ em $\mathbb{R}^m$, que tem $2m$ pontos extremos, com o intervalo $[0,a]$, que tem 2 extremidades, o produto tem $4m$ pontos extremos. Para $m=12$ e $a=5$ isso dá 48 pontos extremos.
 
-## Counterexample
+## Contraexemplo
 
-In the square $K=[-1,1]^2$ the point $(1/2,0)$ lies on the bottom edge and on the boundary of $K$, yet it is not extreme. Indeed $(1/2,0)=\tfrac12(0,0)+\tfrac12(1,0)$ is a nontrivial convex combination of two distinct points of $K$. This refutes the claim that every boundary point of a convex set is extreme. Only the four corners $(\pm1,\pm1)$ are extreme.
+No quadrado $K=[-1,1]^2$ o ponto $(1/2,0)$ está sobre a aresta inferior e na fronteira de $K$, mas não é extremo. Com efeito, $(1/2,0)=\tfrac12(0,0)+\tfrac12(1,0)$ é uma combinação convexa não trivial de dois pontos distintos de $K$. Isso refuta a afirmação de que todo ponto de fronteira de um conjunto convexo é extremo. Apenas os quatro cantos $(\pm1,\pm1)$ são extremos.
 
-### Common mistake
+### Erro comum
 
-Equating boundary points with extreme points, or defining a face by only requiring that its own points split inside $F$ instead of requiring all splitting points in $K$ to lie in $F$. The quantifier over $y,z\in K$ is essential and excludes midpoints of edges and interior points.
+Igualar pontos de fronteira a pontos extremos, ou definir uma face exigindo apenas que seus próprios pontos se decomponham dentro de $F$, em vez de exigir que todos os pontos de decomposição em $K$ estejam em $F$. O quantificador sobre $y,z\in K$ é essencial e exclui pontos médios de arestas e pontos interiores.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Krein-Milman and convex hulls. It prepares simplex methods, linear programming and the geometry of convex compact sets in locally convex spaces.
+Esta aula baseia-se em Krein-Milman e envoltórias convexas. Ela prepara os métodos simplex, a programação linear e a geometria de conjuntos convexos compactos em espaços localmente convexos.

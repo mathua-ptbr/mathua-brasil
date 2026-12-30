@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Read convex as cup-up, concave as cup-down",
-      "Link f''>0 to convex and f''<0 to concave",
-      "Preview x^2 convex vs -x^2 concave"
+      "Ler convexa como concavidade para cima e côncava como concavidade para baixo",
+      "Relacionar f''>0 a convexa e f''<0 a côncava",
+      "Pré-visualizar x^2 convexa versus -x^2 côncava"
     ]
   },
   {
-    "label": "Convexity",
-    "section": "Convexity",
+    "label": "Convexidade",
+    "section": "Convexidade",
     "subgoals": [
-      "Compute f'' and test f''>0 on the interval",
-      "Check x^2 gives f'' = 2 > 0",
-      "Confirm chords lie above the graph"
+      "Calcular f'' e testar f''>0 no intervalo",
+      "Verificar que x^2 dá f'' = 2 > 0",
+      "Confirmar que as cordas ficam acima do gráfico"
     ]
   },
   {
-    "label": "Concavity",
-    "section": "Concavity",
+    "label": "Concavidade",
+    "section": "Concavidade",
     "subgoals": [
-      "Compute f'' and test f''<0 on the interval",
-      "Check -x^3 on x > 0 gives f''<0",
-      "Confirm chords lie below the graph"
+      "Calcular f'' e testar f''<0 no intervalo",
+      "Verificar que -x^3 em x > 0 dá f''<0",
+      "Confirmar que as cordas ficam abaixo do gráfico"
     ]
   }
 ]

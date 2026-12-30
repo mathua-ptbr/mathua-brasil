@@ -1,29 +1,29 @@
 [
   {
-    "label": "How many steps fit",
-    "section": "How many steps fit",
+    "label": "Quantos passos cabem",
+    "section": "Quantos passos cabem",
     "subgoals": [
-      "Divide the width by the step",
-      "Say it needs no equation",
-      "Land exactly on the far end"
+      "Divida a largura pelo passo",
+      "Diga que não precisa de equação",
+      "Chegue exatamente na extremidade final"
     ]
   },
   {
-    "label": "Why the step size divides the interval",
-    "section": "Why the step size divides the interval",
+    "label": "Por que o tamanho do passo divide o intervalo",
+    "section": "Por que o tamanho do passo divide o intervalo",
     "subgoals": [
-      "Describe a partial step",
-      "Choose the step to suit the interval",
-      "Say where the step size comes from"
+      "Descreva um passo parcial",
+      "Escolha o passo adequado ao intervalo",
+      "Diga de onde vem o tamanho do passo"
     ]
   },
   {
-    "label": "The cost of a smaller step",
-    "section": "The cost of a smaller step",
+    "label": "O custo de um passo menor",
+    "section": "O custo de um passo menor",
     "subgoals": [
-      "Halve the step, double the count",
-      "Connect the cost to evaluations",
-      "Compare with the error's size"
+      "Reduza o passo à metade, dobre a contagem",
+      "Relacione o custo às avaliações",
+      "Compare com o tamanho do erro"
     ]
   }
 ]

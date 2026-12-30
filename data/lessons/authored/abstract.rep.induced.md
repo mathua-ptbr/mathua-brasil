@@ -1,17 +1,17 @@
-# Induced representations
+# Representações induzidas
 
-Induced representations studies an induced representation lifts a representation from a subgroup to the whole group. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O estudo das representações induzidas examina como uma representação induzida eleva uma representação de um subgrupo para o grupo todo. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Degree of an induced representation
+## Grau de uma representação induzida
 
-Degree of an induced representation starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O grau de uma representação induzida parte dos objetos que a definem. Identifique o que é dado, enuncie a relação que a governa e verifique as hipóteses antes de substituir números.
 
-## Character at the identity
+## Caráter na identidade
 
-Character at the identity carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O caráter na identidade realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Frobenius reciprocity
+## Reciprocidade de Frobenius
 
-Frobenius reciprocity interprets the result and checks it against the definition. Compare with a second example and state what the answer means in induced representations.
+A reciprocidade de Frobenius interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e diga o que a resposta significa em representações induzidas.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

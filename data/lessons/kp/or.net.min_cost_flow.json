@@ -1,29 +1,29 @@
 [
   {
-    "label": "Flow definitions and total unimodularity",
-    "section": "Definition and notation",
+    "label": "Definições de fluxo e unimodularidade total",
+    "section": "Definição e notação",
     "subgoals": [
-      "Write the node-arc incidence matrix and flow conservation constraints for a directed network",
-      "State the conditions on supplies and capacities that make the LP relaxation integral",
-      "Identify the objective, bounds and sign convention for supplies and demands"
+      "Escrever a matriz de incidência nó-arco e as restrições de conservação de fluxo para uma rede direcionada",
+      "Enunciar as condições sobre ofertas e capacidades que tornam a relaxação linear inteira",
+      "Identificar a função objetivo, os limites e a convenção de sinal para ofertas e demandas"
     ]
   },
   {
-    "label": "Integrality proof and optimality conditions",
-    "section": "Assumptions and derivation",
+    "label": "Prova de integralidade e condições de otimalidade",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove total unimodularity of the node-arc incidence matrix by induction on submatrices",
-      "Derive integral basic feasible solutions from Cramer's rule and integer right-hand sides",
-      "Explain why negative residual cycles characterize nonoptimal flows and how potentials certify optimality"
+      "Provar a unimodularidade total da matriz de incidência nó-arco por indução sobre submatrizes",
+      "Deduzir soluções básicas viáveis inteiras a partir da regra de Cramer e de lados direitos inteiros",
+      "Explicar por que ciclos residuais negativos caracterizam fluxos não ótimos e como os potenciais certificam a otimalidade"
     ]
   },
   {
-    "label": "Cycle canceling and parallel-arc example",
-    "section": "Algorithm and worked example",
+    "label": "Cancelamento de ciclos e exemplo com arcos paralelos",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Construct the residual network with forward and backward residual capacities",
-      "Compute the minimum cost of sending flow across two parallel arcs by filling cheaper capacity first",
-      "Check capacity bounds and flow conservation on the resulting routing"
+      "Construir a rede residual com capacidades residuais diretas e reversas",
+      "Calcular o custo mínimo de enviar fluxo por dois arcos paralelos preenchendo primeiro a capacidade mais barata",
+      "Verificar os limites de capacidade e a conservação de fluxo no roteamento resultante"
     ]
   }
 ]

@@ -1,29 +1,29 @@
-# Lagrange inversion
+# Inversão de Lagrange
 
-Lagrange inversion extracts the coefficients of an inverse function without solving for the function explicitly. It is the standard tool for counting problems stated by an implicit equation.
+A inversão de Lagrange extrai os coeficientes de uma função inversa sem resolver explicitamente para a função. É a ferramenta padrão para problemas de contagem enunciados por uma equação implícita.
 
-## The inversion formula
+## A fórmula de inversão
 
-Suppose \(w=z\phi(w)\) and \(\phi(0)\ne0\). The coefficient of \(z^n\) in the solution \(w(z)\) is
+Suponha que \(w=z\phi(w)\) e \(\phi(0)\ne0\). O coeficiente de \(z^n\) na solução \(w(z)\) é
 \[
 [z^n]w(z)=\frac1n[t^{n-1}]\phi(t)^n.
 \]
-Only one coefficient of one power of \(\phi\) is needed. For small \(n\) the binomial theorem finishes the calculation.
+É necessário apenas um coeficiente de uma potência de \(\phi\). Para \(n\) pequeno, o teorema binomial conclui o cálculo.
 
-The formula is valid for \(n\ge1\). The constant term is zero because \(w(0)=0\). Each application therefore starts by expanding \(\phi(t)^n\) and reading the term one degree below \(n\).
+A fórmula é válida para \(n\ge1\). O termo constante é zero porque \(w(0)=0\). Cada aplicação, portanto, começa expandindo \(\phi(t)^n\) e lendo o termo um grau abaixo de \(n\).
 
-## The exponential case
+## O caso exponencial
 
-Take \(w=z e^w\), so \(\phi(t)=e^t\). Then \(\phi(t)^n=e^{nt}\), and the coefficient of \(t^{n-1}\) is \(n^{n-1}/(n-1)!\). Dividing by \(n\) gives
+Tome \(w=z e^w\), de modo que \(\phi(t)=e^t\). Então \(\phi(t)^n=e^{nt}\), e o coeficiente de \(t^{n-1}\) é \(n^{n-1}/(n-1)!\). Dividindo por \(n\), obtém-se
 \[
 [z^n]w=\frac{n^{n-1}}{n!}.
 \]
-These are the coefficients of the tree function. For \(n=1\) the coefficient is 1 and for \(n=2\) it is 1. For \(n=3\) it is \(3/2\).
+Esses são os coeficientes da função árvore. Para \(n=1\), o coeficiente é 1 e, para \(n=2\), é 1. Para \(n=3\), é \(3/2\).
 
-## Catalan coefficients
+## Coeficientes de Catalan
 
-Take \(w=z/(1-w)\), which is equivalent to \(w=z(1+w+\cdots)\). The solution is the generating function of the Catalan numbers. The inversion formula with \(\phi(t)=1/(1-t)\) gives
+Tome \(w=z/(1-w)\), que é equivalente a \(w=z(1+w+\cdots)\). A solução é a função geradora dos números de Catalan. A fórmula de inversão com \(\phi(t)=1/(1-t)\) fornece
 \[
 [z^n]w=\frac{1}{n+1}\binom{2n}{n}.
 \]
-The first values are 1, 1, 2, 5, 14 and 42. They count binary trees, balanced parentheses and many other structures. The coefficient is always an integer even though the formula contains a division.
+Os primeiros valores são 1, 1, 2, 5, 14 e 42. Eles contam árvores binárias, parênteses balanceados e muitas outras estruturas. O coeficiente é sempre um número inteiro, embora a fórmula contenha uma divisão.

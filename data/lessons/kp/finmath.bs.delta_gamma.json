@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of delta and gamma",
-    "section": "Option delta and gamma: definition and assumptions",
+    "label": "Definições de delta e gama",
+    "section": "Delta e gama de opções: definição e hipóteses",
     "subgoals": [
-      "Define delta and gamma as first and second partial derivatives of option value with respect to stock price",
-      "Write the Black-Scholes call and put delta formulas using N(d1)",
-      "Write the gamma formula using the standard normal density and state the European no-dividend assumptions"
+      "Definir delta e gama como derivadas parciais de primeira e segunda ordem do valor da opção em relação ao preço da ação",
+      "Escrever as fórmulas de delta da call e da put de Black-Scholes usando N(d1)",
+      "Escrever a fórmula de gama usando a densidade normal padrão e enunciar as hipóteses europeias sem dividendos"
     ]
   },
   {
-    "label": "Differentiation derivation",
-    "section": "Option delta and gamma: derivation and core formulas",
+    "label": "Derivação por diferenciação",
+    "section": "Delta e gama de opções: dedução e fórmulas centrais",
     "subgoals": [
-      "Differentiate the call formula with respect to S using the relation between d1 and d2 derivatives",
-      "Use the identity S phi(d1) equals K e^{-rT} phi(d2) to cancel the terms that yield N(d1)",
-      "Derive gamma by differentiating delta and show it is identical for calls and puts"
+      "Diferenciar a fórmula da call em relação a S usando a relação entre as derivadas de d1 e d2",
+      "Usar a identidade S phi(d1) igual a K e^{-rT} phi(d2) para cancelar os termos que resultam em N(d1)",
+      "Derivar gama diferenciando delta e mostrar que é idêntica para calls e puts"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Option delta and gamma: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Delta e gama de opções: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute call and put delta and gamma for an at-the-money one-year option",
-      "Verify the call-minus-put delta relation and interpret gamma as change in delta",
-      "Check deep in-the-money, deep out-of-the-money and near-expiry gamma limits"
+      "Calcular delta e gama da call e da put para uma opção de um ano no dinheiro",
+      "Verificar a relação delta da call menos delta da put e interpretar gama como variação de delta",
+      "Verificar os limites de gama para opções muito dentro do dinheiro, muito fora do dinheiro e próximas do vencimento"
     ]
   }
 ]

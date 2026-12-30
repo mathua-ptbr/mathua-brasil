@@ -1,50 +1,50 @@
-# Bose-Einstein statistics and chemical potential bounds
+# Estatística de Bose-Einstein e limites do potencial químico
 
-Unlike fermions, indistinguishable bosons prefer to crowd into the same quantum state. That statistical attraction shows up directly in the minus sign of the **Bose-Einstein distribution** $n_{\text{BE}}(\varepsilon) = [e^{\beta(\varepsilon - \mu)} - 1]^{-1}$. Keeping every orbital occupancy non-negative forces an ironclad upper bound on chemical potential: $\mu$ can never exceed the lowest single-particle energy $\varepsilon_0$. When a gas of conserved bosons cools until $\mu$ pins tightly against $\varepsilon_0$, excited states saturate and macroscopic condensation begins.
+Diferentemente dos férmions, os bósons indistinguíveis preferem se aglomerar no mesmo estado quântico. Essa atração estatística aparece diretamente no sinal de menos da **distribuição de Bose-Einstein** $n_{\text{BE}}(\varepsilon) = [e^{\beta(\varepsilon - \mu)} - 1]^{-1}$. Manter toda ocupação orbital não negativa impõe um limite superior inabalável ao potencial químico: $\mu$ nunca pode exceder a menor energia de partícula única $\varepsilon_0$. Quando um gás de bósons conservados esfria até que $\mu$ se prenda firmemente contra $\varepsilon_0$, os estados excitados saturam e começa a condensação macroscópica.
 
-## Bose-Einstein occupation and chemical potential bound
+## Ocupação de Bose-Einstein e limite do potencial químico
 
-For non-interacting bosons with ground-state energy $\varepsilon_0 = 0$ and fugacity $z = e^{\beta\mu}$, the mean occupation of orbital energy $\varepsilon \ge 0$ is
+Para bósons não interagentes com energia do estado fundamental $\varepsilon_0 = 0$ e fugacidade $z = e^{\beta\mu}$, a ocupação média do orbital de energia $\varepsilon \ge 0$ é
 $$n_{\text{BE}}(\varepsilon) = \frac{1}{e^{\beta(\varepsilon - \mu)} - 1} = \frac{1}{z^{-1} e^{\beta\varepsilon} - 1}, \qquad \mu < 0 \iff 0 < z < 1.$$
-For the ground state ($\varepsilon = 0$), $N_0 = \frac{z}{1 - z}$, which inverts cleanly to $z = \frac{N_0}{N_0 + 1}$ and $\mu = -k_B T \ln(1 + 1/N_0) \approx -k_B T / N_0$ when $N_0 \gg 1$.
+Para o estado fundamental ($\varepsilon = 0$), $N_0 = \frac{z}{1 - z}$, que se inverte de forma limpa para $z = \frac{N_0}{N_0 + 1}$ e $\mu = -k_B T \ln(1 + 1/N_0) \approx -k_B T / N_0$ quando $N_0 \gg 1$.
 
-## Low-energy enhancement and thermal phonon-like modes
+## Amplificação de baixa energia e modos térmicos tipo fônon
 
-When $\beta(\varepsilon - \mu) \ll 1$, expanding $e^x - 1 \approx x$ gives $n_{\text{BE}}(\varepsilon) \approx \frac{k_B T}{\varepsilon - \mu} \gg 1$. For non-conserved bosons such as photons or phonons, particle number adjusts freely to minimize Helmholtz free energy, fixing $\mu = 0$ identically and yielding the **Planck distribution** $n(\omega) = [e^{\hbar\omega/(k_B T)} - 1]^{-1}$.
+Quando $\beta(\varepsilon - \mu) \ll 1$, expandir $e^x - 1 \approx x$ dá $n_{\text{BE}}(\varepsilon) \approx \frac{k_B T}{\varepsilon - \mu} \gg 1$. Para bósons não conservados, como fótons ou fônons, o número de partículas se ajusta livremente para minimizar a energia livre de Helmholtz, fixando $\mu = 0$ identicamente e produzindo a **distribuição de Planck** $n(\omega) = [e^{\hbar\omega/(k_B T)} - 1]^{-1}$.
 
-## Quantum degeneracy threshold n lambda_T^3
+## Limiar de degenerescência quântica n lambda_T^3
 
-Integrating $g(\varepsilon) n_{\text{BE}}(\varepsilon)$ over all excited states in 3D ($g_s = 1$) gives
+Integrar $g(\varepsilon) n_{\text{BE}}(\varepsilon)$ sobre todos os estados excitados em 3D ($g_s = 1$) dá
 $$n_{\text{exc}}\,\lambda_T^3 = g_{3/2}(z) = \sum_{k=1}^\infty \frac{z^k}{k^{3/2}}, \qquad g_{3/2}(1) = \zeta(3/2) \approx 2.612.$$
-For $n\lambda_T^3 \ll 1$, $z \approx n\lambda_T^3 \ll 1$ and the gas is classical; once $n\lambda_T^3$ reaches 2.612, excited states saturate.
+Para $n\lambda_T^3 \ll 1$, $z \approx n\lambda_T^3 \ll 1$ e o gás é clássico; uma vez que $n\lambda_T^3$ atinge 2,612, os estados excitados saturam.
 
-## Definition
+## Definição
 
-**Bose-Einstein occupation** $n_{\text{BE}}(\varepsilon) \ge 0$, **fugacity** $z = e^{\beta\mu} \in (0, 1]$ and **phase-space density** $n\lambda_T^3$ are dimensionless; chemical potential $\mu \le \varepsilon_0$ has SI unit $\text{J}$.
+A **ocupação de Bose-Einstein** $n_{\text{BE}}(\varepsilon) \ge 0$, a **fugacidade** $z = e^{\beta\mu} \in (0, 1]$ e a **densidade no espaço de fases** $n\lambda_T^3$ são adimensionais; o potencial químico $\mu \le \varepsilon_0$ tem unidade SI $\text{J}$.
 
-## Derivation
+## Dedução
 
-In the grand canonical ensemble, the single-orbital sum $\Xi_s = \sum_{n=0}^\infty e^{-n\beta(\varepsilon_s - \mu)}$ converges if and only if $e^{-\beta(\varepsilon_s - \mu)} < 1$, which enforces $\mu < \varepsilon_s$ for every orbital, hence $\mu < \varepsilon_0$. Differentiating $\ln \Xi_s = -\ln[1 - e^{-\beta(\varepsilon_s - \mu)}]$ with respect to $\beta\mu$ yields $n_{\text{BE}}(\varepsilon_s) = [e^{\beta(\varepsilon_s - \mu)} - 1]^{-1}$. Replacing $\sum_{s \neq 0}$ by $\int_0^\infty g(\varepsilon) n_{\text{BE}}(\varepsilon)\,d\varepsilon$ with $g(\varepsilon) = \frac{V}{4\pi^2}(2m/\hbar^2)^{3/2}\varepsilon^{1/2}$ and substituting $x = \beta\varepsilon$ gives
+No ensemble grande canônico, a soma de orbital único $\Xi_s = \sum_{n=0}^\infty e^{-n\beta(\varepsilon_s - \mu)}$ converge se e somente se $e^{-\beta(\varepsilon_s - \mu)} < 1$, o que impõe $\mu < \varepsilon_s$ para todo orbital, logo $\mu < \varepsilon_0$. Derivar $\ln \Xi_s = -\ln[1 - e^{-\beta(\varepsilon_s - \mu)}]$ em relação a $\beta\mu$ fornece $n_{\text{BE}}(\varepsilon_s) = [e^{\beta(\varepsilon_s - \mu)} - 1]^{-1}$. Substituir $\sum_{s \neq 0}$ por $\int_0^\infty g(\varepsilon) n_{\text{BE}}(\varepsilon)\,d\varepsilon$ com $g(\varepsilon) = \frac{V}{4\pi^2}(2m/\hbar^2)^{3/2}\varepsilon^{1/2}$ e trocar $x = \beta\varepsilon$ dá
 $$n_{\text{exc}} = \frac{2}{\sqrt{\pi}\lambda_T^3}\int_0^\infty \frac{x^{1/2}\,dx}{z^{-1}e^x - 1} = \frac{1}{\lambda_T^3}g_{3/2}(z).$$
 
-## Worked example
+## Exemplo resolvido
 
-First, a bosonic mode with $\mu = 0$ (phonon or photon) has $\beta \varepsilon = \ln 3$. Find its mean occupation $n_{\text{BE}}$. Second, if a Bose gas has ground-state occupancy $N_0 = 999$, find its fugacity $z$ and the ratio $-\mu / (k_B T)$.
+Primeiro, um modo bosônico com $\mu = 0$ (fônon ou fóton) tem $\beta \varepsilon = \ln 3$. Encontre sua ocupação média $n_{\text{BE}}$. Segundo, se um gás de Bose tem ocupação do estado fundamental $N_0 = 999$, encontre sua fugacidade $z$ e a razão $-\mu / (k_B T)$.
 
-For the $\mu = 0$ mode:
-$$n_{\text{BE}} = \frac{1}{e^{\ln 3} - 1} = \frac{1}{3 - 1} = 0.50.$$
-For the ground state with $N_0 = 999$:
-$$z = \frac{N_0}{N_0 + 1} = \frac{999}{1000} = 0.999, \qquad -\frac{\mu}{k_B T} = -\ln(0.999) \approx 0.00100.$$
-Dimensional check: $n_{\text{BE}}$, $z$ and $-\mu/(k_B T)$ are dimensionless and $\mu < 0$ respects the bosonic bound.
+Para o modo com $\mu = 0$:
+$$n_{\text{BE}} = \frac{1}{e^{\ln 3} - 1} = \frac{1}{3 - 1} = 0,50.$$
+Para o estado fundamental com $N_0 = 999$:
+$$z = \frac{N_0}{N_0 + 1} = \frac{999}{1000} = 0,999, \qquad -\frac{\mu}{k_B T} = -\ln(0,999) \approx 0,00100.$$
+Verificação dimensional: $n_{\text{BE}}$, $z$ e $-\mu/(k_B T)$ são adimensionais e $\mu < 0$ respeita o limite bosônico.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $z \to 0$ ($T \to \infty$ or $n \to 0$), $g_{3/2}(z) \approx z$, recovering $z = n\lambda_T^3$ and the classical ideal gas. As $z \to 1^-$ in 3D, $g_{3/2}(z)$ stays finite at 2.612, whereas in 1D and 2D the integral diverges as $z \to 1^-$, so an ideal uniform Bose gas exhibits no finite-temperature BEC in 1D or 2D.
+Quando $z \to 0$ ($T \to \infty$ ou $n \to 0$), $g_{3/2}(z) \approx z$, recuperando $z = n\lambda_T^3$ e o gás ideal clássico. Quando $z \to 1^-$ em 3D, $g_{3/2}(z)$ permanece finito em 2,612, enquanto em 1D e 2D a integral diverge quando $z \to 1^-$, de modo que um gás de Bose ideal uniforme não exibe condensação de Bose-Einstein a temperatura finita em 1D ou 2D.
 
-### Common mistake
+### Erro comum
 
-Setting $\mu = 0$ for *conserved* massive bosons (like rubidium or helium-4 atoms) at all temperatures confuses them with photons. Massive bosons have $\mu < 0$ above $T_c$ and approach $\mu \to 0^-$ only at and below $T_c$.
+Definir $\mu = 0$ para bósons massivos *conservados* (como átomos de rubídio ou hélio-4) em todas as temperaturas os confunde com fótons. Bósons massivos têm $\mu < 0$ acima de $T_c$ e se aproximam de $\mu \to 0^-$ apenas em $T_c$ e abaixo dele.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Indistinguishable bosons and fermions in grand canonical ensembles. It leads directly to Bose-Einstein condensation and Photon gas and Planck blackbody radiation.
+Esta aula se baseia em Bósons e férmions indistinguíveis em ensembles grande canônicos. Ela leva diretamente à condensação de Bose-Einstein e ao gás de fótons e radiação de corpo negro de Planck.

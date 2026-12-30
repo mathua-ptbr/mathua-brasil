@@ -1,29 +1,29 @@
 [
   {
-    "label": "The estimate",
-    "section": "The estimate",
+    "label": "A estimativa",
+    "section": "A estimativa",
     "subgoals": [
-      "Perturb one point",
-      "Apply the inverse Hessian",
-      "Read the parameter change"
+      "Perturbar um ponto",
+      "Aplicar a Hessiana inversa",
+      "Ler a mudança no parâmetro"
     ]
   },
   {
-    "label": "The linear solve",
-    "section": "The linear solve",
+    "label": "A resolução linear",
+    "section": "A resolução do sistema linear",
     "subgoals": [
-      "Use conjugate gradient",
-      "Reuse one factorisation",
-      "Avoid forming the inverse"
+      "Usar o gradiente conjugado",
+      "Reutilizar uma fatoração",
+      "Evitar formar a inversa"
     ]
   },
   {
-    "label": "The caveats",
-    "section": "The caveats",
+    "label": "As ressalvas",
+    "section": "As ressalvas",
     "subgoals": [
-      "Require differentiability",
-      "Require a small perturbation",
-      "Check the active set"
+      "Exigir diferenciabilidade",
+      "Exigir uma pequena perturbação",
+      "Verificar o conjunto ativo"
     ]
   }
 ]

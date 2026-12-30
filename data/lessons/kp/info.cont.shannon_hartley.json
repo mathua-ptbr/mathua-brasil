@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bandlimited waveform channel and sampling",
-    "section": "Bandlimited waveform channel and sampling",
+    "label": "Canal de forma de onda limitada em banda e amostragem",
+    "section": "Canal de forma de onda de banda limitada e amostragem",
     "subgoals": [
-      "State the definition and hypotheses for Bandlimited waveform channel and sampling",
-      "Work through the derivation or bound in Bandlimited waveform channel and sampling",
-      "Apply Bandlimited waveform channel and sampling to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Canal de forma de onda limitada em banda e amostragem",
+      "Desenvolver a dedução ou o limitante em Canal de forma de onda limitada em banda e amostragem",
+      "Aplicar Canal de forma de onda limitada em banda e amostragem a um caso finito concreto"
     ]
   },
   {
-    "label": "Derivation of the Shannon-Hartley formula",
-    "section": "Derivation of the Shannon-Hartley formula",
+    "label": "Dedução da fórmula de Shannon-Hartley",
+    "section": "Dedução da fórmula de Shannon-Hartley",
     "subgoals": [
-      "State the definition and hypotheses for Derivation of the Shannon-Hartley formula",
-      "Work through the derivation or bound in Derivation of the Shannon-Hartley formula",
-      "Apply Derivation of the Shannon-Hartley formula to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Dedução da fórmula de Shannon-Hartley",
+      "Desenvolver a dedução ou o limitante em Dedução da fórmula de Shannon-Hartley",
+      "Aplicar Dedução da fórmula de Shannon-Hartley a um caso finito concreto"
     ]
   },
   {
-    "label": "Bandwidth, power and required rate",
-    "section": "Bandwidth, power and required rate",
+    "label": "Largura de banda, potência e taxa necessária",
+    "section": "Largura de banda, potência e taxa necessária",
     "subgoals": [
-      "State the definition and hypotheses for Bandwidth, power and required rate",
-      "Work through the derivation or bound in Bandwidth, power and required rate",
-      "Apply Bandwidth, power and required rate to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Largura de banda, potência e taxa necessária",
+      "Desenvolver a dedução ou o limitante em Largura de banda, potência e taxa necessária",
+      "Aplicar Largura de banda, potência e taxa necessária a um caso finito concreto"
     ]
   }
 ]

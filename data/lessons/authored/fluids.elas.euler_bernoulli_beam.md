@@ -1,50 +1,50 @@
-# Euler-Bernoulli beam bending
+# Flexão de vigas de Euler-Bernoulli
 
-A slender beam resists transverse loads mainly through bending stiffness $EI$, the product of Young's modulus and second moment of area. Euler-Bernoulli beam theory assumes plane cross-sections remain plane and perpendicular to the deformed neutral axis, neglects shear deformation and is valid when length is much larger than depth. Integrating the moment-curvature relation along the beam with boundary conditions gives deflection, slope and internal stress for common loading cases.
+Uma viga esbelta resiste a cargas transversais principalmente por meio da rigidez à flexão $EI$, o produto do módulo de Young pelo segundo momento de área. A teoria de vigas de Euler-Bernoulli assume que seções transversais planas permanecem planas e perpendiculares ao eixo neutro deformado, despreza a deformação por cisalhamento e é válida quando o comprimento é muito maior que a altura. Integrar a relação momento-curvatura ao longo da viga com as condições de contorno fornece a deflexão, a inclinação e a tensão interna para casos de carregamento comuns.
 
-## Cantilever deflection under a tip load
+## Deflexão de viga em balanço sob carga na extremidade
 
-For a cantilever beam of length $L$ with a point load $P$ at the free end and flexural rigidity $EI$, the tip deflection is
+Para uma viga em balanço de comprimento $L$ com uma carga concentrada $P$ na extremidade livre e rigidez à flexão $EI$, a deflexão na extremidade é
 $$\delta = \frac{PL^3}{3EI}.$$
-With $P = 100\text{ N}$, $L = 2.0\text{ m}$, $E = 200\text{ GPa}$ and $I = 100\text{ cm}^4 = 100\times10^{-8}\text{ m}^4 = 1.00\times10^{-6}\text{ m}^4$, $EI = 2.00\times10^5\text{ N m}^2$. Then $\delta = 100(8)/[3(2.00\times10^5)] = 1.33\times10^{-3}\text{ m} = 1.33\text{ mm}$. Deflection scales with length cubed, so small length changes strongly affect stiff structures.
+Com $P = 100\text{ N}$, $L = 2,0\text{ m}$, $E = 200\text{ GPa}$ e $I = 100\text{ cm}^4 = 100\times10^{-8}\text{ m}^4 = 1,00\times10^{-6}\text{ m}^4$, $EI = 2,00\times10^5\text{ N m}^2$. Então $\delta = 100(8)/[3(2,00\times10^5)] = 1,33\times10^{-3}\text{ m} = 1,33\text{ mm}$. A deflexão escala com o cubo do comprimento, de modo que pequenas variações de comprimento afetam fortemente estruturas rígidas.
 
-## Bending stress in a simply supported beam
+## Tensão de flexão em uma viga simplesmente apoiada
 
-A simply supported beam of length $L$ under uniform load $w$ has maximum bending moment $M_{\max} = wL^2/8$ at midspan. For a rectangular cross-section of width $b$ and depth $h$, the second moment is $I = bh^3/12$ and extreme-fiber distance is $c = h/2$, so
+Uma viga simplesmente apoiada de comprimento $L$ sob carga uniforme $w$ tem momento fletor máximo $M_{\max} = wL^2/8$ no meio do vão. Para uma seção transversal retangular de largura $b$ e altura $h$, o segundo momento é $I = bh^3/12$ e a distância à fibra extrema é $c = h/2$, logo
 $$\sigma_{\max} = \frac{M_{\max}c}{I} = \frac{6M_{\max}}{bh^2}.$$
-With $w = 1000\text{ N/m}$, $L = 4\text{ m}$, $b = 100\text{ mm}$ and $h = 200\text{ mm}$, $M_{\max} = 2000\text{ N m}$, and $\sigma_{\max} = 6(2000)/[(0.1)(0.2)^2] = 3.00\text{ MPa}$. The extreme fibers carry equal tensile and compressive stresses of this magnitude.
+Com $w = 1000\text{ N/m}$, $L = 4\text{ m}$, $b = 100\text{ mm}$ e $h = 200\text{ mm}$, $M_{\max} = 2000\text{ N m}$, e $\sigma_{\max} = 6(2000)/[(0,1)(0,2)^2] = 3,00\text{ MPa}$. As fibras extremas suportam tensões de tração e compressão iguais a esse valor.
 
-## Cantilever deflection under uniform load
+## Deflexão de viga em balanço sob carga uniforme
 
-For a cantilever beam of length $L$ carrying a uniform load $w$ per unit length, double integration of $EI\,d^2v/dx^2 = M(x) = -w(L-x)^2/2$ with clamped-free boundary conditions gives the free-end deflection
+Para uma viga em balanço de comprimento $L$ suportando uma carga uniforme $w$ por unidade de comprimento, a dupla integração de $EI\,d^2v/dx^2 = M(x) = -w(L-x)^2/2$ com condições de contorno de extremidade engastada e livre fornece a deflexão na extremidade livre
 $$\delta = \frac{wL^4}{8EI}.$$
-With $w = 1000\text{ N/m}$, $L = 2.0\text{ m}$, $E = 200\text{ GPa}$ and $I = 100\text{ cm}^4 = 1.00\times10^{-6}\text{ m}^4$, $\delta = 1000(16)/[8(2.00\times10^5)] = 0.010\text{ m} = 10.0\text{ mm}$. The maximum bending moment occurs at the fixed end and equals $wL^2/2 = 2000\text{ N m}$, twice the peak moment of a simply supported beam with the same span and load.
+Com $w = 1000\text{ N/m}$, $L = 2,0\text{ m}$, $E = 200\text{ GPa}$ e $I = 100\text{ cm}^4 = 1,00\times10^{-6}\text{ m}^4$, $\delta = 1000(16)/[8(2,00\times10^5)] = 0,010\text{ m} = 10,0\text{ mm}$. O momento fletor máximo ocorre na extremidade engastada e é igual a $wL^2/2 = 2000\text{ N m}$, o dobro do momento de pico de uma viga simplesmente apoiada com o mesmo vão e carga.
 
-## Definitions and governing equations
+## Definições e equações governantes
 
-The Euler-Bernoulli beam equation relates transverse deflection $v(x)$ to the distributed load $q(x)$, bending moment $M(x)$ and shear force $V(x)$ through $EI\,d^2v/dx^2 = M(x)$, $dM/dx = V(x)$, $dV/dx = -q(x)$ and therefore $EI\,d^4v/dx^4 = q(x)$ for constant $EI$. The bending strain at distance $y$ from the neutral axis is $\varepsilon_{xx} = -y\,d^2v/dx^2 = -yM/(EI)$. For a linear elastic material $\sigma_{xx} = E\varepsilon_{xx} = -My/I$. Cross-sections remain plane and normal to the neutral axis, and transverse shear deformation is neglected, which restricts validity to slender beams with span-to-depth ratio above about ten and small slopes compared with unity. Boundary conditions are essential: a clamped end has $v = 0$ and $dv/dx = 0$, a pinned end has $v = 0$ and $M = 0$, and a free end has $M = 0$ and $V = 0$. The second moment of area about the bending axis is $I = \int y^2\,dA$; for a rectangle of width $b$ and height $h$ it is $bh^3/12$. Units require $E$ in Pa, $I$ in m^4 and $L$ in m so $EI$ has units N m² and $PL^3/(EI)$ has units m.
+A equação de viga de Euler-Bernoulli relaciona a deflexão transversal $v(x)$ à carga distribuída $q(x)$, ao momento fletor $M(x)$ e à força cortante $V(x)$ por meio de $EI\,d^2v/dx^2 = M(x)$, $dM/dx = V(x)$, $dV/dx = -q(x)$ e, portanto, $EI\,d^4v/dx^4 = q(x)$ para $EI$ constante. A deformação por flexão a uma distância $y$ do eixo neutro é $\varepsilon_{xx} = -y\,d^2v/dx^2 = -yM/(EI)$. Para um material elástico linear $\sigma_{xx} = E\varepsilon_{xx} = -My/I$. As seções transversais permanecem planas e normais ao eixo neutro, e a deformação por cisalhamento transversal é desprezada, o que restringe a validade a vigas esbeltas com razão vão-altura acima de cerca de dez e inclinações pequenas em comparação com a unidade. As condições de contorno são essenciais: uma extremidade engastada tem $v = 0$ e $dv/dx = 0$, uma extremidade apoiada tem $v = 0$ e $M = 0$, e uma extremidade livre tem $M = 0$ e $V = 0$. O segundo momento de área em relação ao eixo de flexão é $I = \int y^2\,dA$; para um retângulo de largura $b$ e altura $h$ é $bh^3/12$. As unidades exigem $E$ em Pa, $I$ em m^4 e $L$ em m, de modo que $EI$ tem unidades N m² e $PL^3/(EI)$ tem unidades m.
 
-## Derivation
+## Dedução
 
-For a cantilever with a free-end point load, the bending moment at position $x$ measured from the fixed end is $M(x) = -P(L-x)$. Integrating $EI\,v'' = M$ once gives $EI\,v' = -P(Lx - x^2/2) + C_1$; the clamped condition $v'(0) = 0$ yields $C_1 = 0$. Integrating again gives $EI\,v = -P(Lx^2/2 - x^3/6) + C_2$; the clamped condition $v(0) = 0$ yields $C_2 = 0$. Evaluating at $x = L$ gives $v(L) = -P(L^3/2 - L^3/6)/(EI) = -PL^3/(3EI)$, with magnitude $PL^3/(3EI)$. For a uniform load, $M(x) = -w(L-x)^2/2$; two integrations with clamped conditions give $v(x) = -w(x^4 - 4Lx^3 + 6L^2x^2)/(24EI)$? At $x = L$ this simplifies to $-wL^4/(8EI)$. In both cases the extreme stress follows from $\sigma = Mc/I$ with $c = h/2$ for a symmetric section, and substituting $I = bh^3/12$ gives $\sigma = 6M/(bh^2)$.
+Para uma viga em balanço com carga concentrada na extremidade livre, o momento fletor na posição $x$ medida a partir da extremidade engastada é $M(x) = -P(L-x)$. Integrando $EI\,v'' = M$ uma vez obtém-se $EI\,v' = -P(Lx - x^2/2) + C_1$; a condição de engastamento $v'(0) = 0$ fornece $C_1 = 0$. Integrando novamente obtém-se $EI\,v = -P(Lx^2/2 - x^3/6) + C_2$; a condição de engastamento $v(0) = 0$ fornece $C_2 = 0$. Calculando em $x = L$ obtém-se $v(L) = -P(L^3/2 - L^3/6)/(EI) = -PL^3/(3EI)$, com módulo $PL^3/(3EI)$. Para uma carga uniforme, $M(x) = -w(L-x)^2/2$; duas integrações com as condições de engastamento fornecem $v(x) = -w(x^4 - 4Lx^3 + 6L^2x^2)/(24EI)$? Em $x = L$ isso se simplifica para $-wL^4/(8EI)$. Em ambos os casos a tensão extrema decorre de $\sigma = Mc/I$ com $c = h/2$ para uma seção simétrica, e substituindo $I = bh^3/12$ obtém-se $\sigma = 6M/(bh^2)$.
 
-## Worked example
+## Exemplo resolvido
 
-A steel cantilever has $E = 200\text{ GPa}$, $I = 100\text{ cm}^4$, length $2\text{ m}$ and a free-end load of $100\text{ N}$. Find its tip deflection, then find the maximum bending stress in a simply supported beam of span $4\text{ m}$, uniform load $1000\text{ N/m}$, width $100\text{ mm}$ and depth $200\text{ mm}$. Also find the cantilever tip deflection under $1000\text{ N/m}$ uniform load.
-1. Flexural rigidity: $I = 100\times10^{-8} = 1.00\times10^{-6}\text{ m}^4$, so $EI = 200\times10^9 \times 1.00\times10^{-6} = 2.00\times10^5\text{ N m}^2$.
-2. Point-load deflection: $\delta = PL^3/(3EI) = 100(8)/(3\times2.00\times10^5) = 1.33\text{ mm}$.
-3. Simply supported moment: $M = wL^2/8 = 1000(16)/8 = 2000\text{ N m}$.
-4. Bending stress: $\sigma = 6M/(bh^2) = 12000/[(0.1)(0.2)^2] = 3.00\text{ MPa}$.
-5. Uniform-load cantilever deflection: $\delta = wL^4/(8EI) = 1000(16)/(8\times2.00\times10^5) = 10.0\text{ mm}$.
+Uma viga em balanço de aço tem $E = 200\text{ GPa}$, $I = 100\text{ cm}^4$, comprimento $2\text{ m}$ e uma carga na extremidade livre de $100\text{ N}$. Determine sua deflexão na extremidade e, em seguida, determine a tensão de flexão máxima em uma viga simplesmente apoiada de vão $4\text{ m}$, carga uniforme $1000\text{ N/m}$, largura $100\text{ mm}$ e altura $200\text{ mm}$. Determine também a deflexão na extremidade da viga em balanço sob carga uniforme de $1000\text{ N/m}$.
+1. Rigidez à flexão: $I = 100\times10^{-8} = 1,00\times10^{-6}\text{ m}^4$, logo $EI = 200\times10^9 \times 1,00\times10^{-6} = 2,00\times10^5\text{ N m}^2$.
+2. Deflexão sob carga concentrada: $\delta = PL^3/(3EI) = 100(8)/(3\times2,00\times10^5) = 1,33\text{ mm}$.
+3. Momento em viga simplesmente apoiada: $M = wL^2/8 = 1000(16)/8 = 2000\text{ N m}$.
+4. Tensão de flexão: $\sigma = 6M/(bh^2) = 12000/[(0,1)(0,2)^2] = 3,00\text{ MPa}$.
+5. Deflexão da viga em balanço sob carga uniforme: $\delta = wL^4/(8EI) = 1000(16)/(8\times2,00\times10^5) = 10,0\text{ mm}$.
 
-## Counterexample
+## Contraexemplo
 
-A short deep beam with span-to-depth ratio below three loaded in shear is predicted by Euler-Bernoulli theory to deflect mainly by bending, but measured deflection is significantly larger because transverse shear deformation is no longer negligible. The Euler-Bernoulli theory omits the shear term $V/(\kappa GA)$ and therefore underestimates deflection in deep beams. Similarly, large deflections beyond small-slope assumptions require nonlinear beam theory; Euler-Bernoulli linear theory cannot capture membrane stretching or the nonlinear load-deflection curve of a highly flexible cantilever.
+Uma viga curta e alta com razão vão-altura abaixo de três, carregada por cisalhamento, é prevista pela teoria de Euler-Bernoulli como defletindo principalmente por flexão, mas a deflexão medida é significativamente maior porque a deformação por cisalhamento transversal deixa de ser desprezível. A teoria de Euler-Bernoulli omite o termo de cisalhamento $V/(\kappa GA)$ e, portanto, subestima a deflexão em vigas altas. De modo semelhante, deflexões grandes além das hipóteses de inclinação pequena exigem teoria não linear de vigas; a teoria linear de Euler-Bernoulli não consegue capturar o estiramento de membrana nem a curva não linear de carga-deflexão de uma viga em balanço altamente flexível.
 
-## Common mistake
+## Erro comum
 
-Using the diameter or radius where the second moment of area belongs is a common error; for beams one needs $I = bh^3/12$, not area $A$ or polar moment. Forgetting to convert $\text{cm}^4$ to $\text{m}^4$ with the factor $10^{-8}$ makes deflections wrong by a factor of one hundred million. In bending stress, using the full depth $h$ instead of half-depth $c = h/2$ doubles the stress, and using the wrong exponent of $h$ in $6M/(bh^2)$ ignores the cube in $I$ that cancels one power of $h$ against $c$.
+Usar o diâmetro ou o raio no lugar do segundo momento de área é um erro comum; para vigas é preciso $I = bh^3/12$, não a área $A$ nem o momento polar. Esquecer de converter $\text{cm}^4$ para $\text{m}^4$ com o fator $10^{-8}$ torna as deflexões erradas por um fator de cem milhões. Na tensão de flexão, usar a altura total $h$ em vez da meia-altura $c = h/2$ dobra a tensão, e usar o expoente errado de $h$ em $6M/(bh^2)$ ignora o cubo em $I$ que cancela uma potência de $h$ contra $c$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Lame parameters, Young's modulus and Poisson's ratio and Boundary-value problems for ordinary differential equations. It provides the foundation for Euler column buckling, beam vibrations and structural mechanics applications of elasticity.
+Esta aula baseia-se nos parâmetros de Lamé, no módulo de Young e no coeficiente de Poisson e em problemas de valor de contorno para equações diferenciais ordinárias. Ela fornece a base para a flambagem de colunas de Euler, vibrações de vigas e aplicações de mecânica estrutural da elasticidade.

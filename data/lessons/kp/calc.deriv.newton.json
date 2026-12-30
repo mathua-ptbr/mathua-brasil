@@ -1,29 +1,29 @@
 [
   {
-    "label": "Newton iteration formula",
-    "section": "Newton's method",
+    "label": "Fórmula de iteração de Newton",
+    "section": "Método de Newton",
     "subgoals": [
-      "State x(n+1) = x(n) - f/f'",
-      "See each step as a tangent-line root",
-      "Require f'(x(n)) nonzero"
+      "Enunciar x(n+1) = x(n) - f/f'",
+      "Ver cada passo como raiz da reta tangente",
+      "Exigir f'(x(n)) diferente de zero"
     ]
   },
   {
-    "label": "Worked Newton steps",
-    "section": "Newton's method",
+    "label": "Passos de Newton resolvidos",
+    "section": "Método de Newton",
     "subgoals": [
-      "Step x^2-2 from x(0) = 1 to 1.5",
-      "Step again to approx 1.4167",
-      "Watch digits double per step"
+      "Passo de x^2-2 de x(0) = 1 para 1,5",
+      "Passo novamente para aproximadamente 1,4167",
+      "Observar os dígitos dobrarem a cada passo"
     ]
   },
   {
-    "label": "Newton failure modes",
-    "section": "Newton's method",
+    "label": "Modos de falha do método de Newton",
+    "section": "Método de Newton",
     "subgoals": [
-      "Spot zero-derivative iterates",
-      "Avoid guesses far from roots",
-      "Detect cycling behavior"
+      "Identificar iteradas com derivada nula",
+      "Evitar chutes distantes das raízes",
+      "Detectar comportamento cíclico"
     ]
   }
 ]

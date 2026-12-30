@@ -1,16 +1,16 @@
 [
   {
-    "label": "Reading a slope field",
-    "section": "Reading a slope field",
+    "label": "Lendo um campo de direções",
+    "section": "Leitura de um campo de direções",
     "subgoals": [
-      "Evaluate the right-hand side at a grid point",
-      "Read a segment as a local slope",
-      "Sketch a solution curve through a point"
+      "Calcular o lado direito em um ponto da malha",
+      "Interpretar um segmento como uma inclinação local",
+      "Esboçar uma curva solução passando por um ponto"
     ],
     "visual": {
       "type": "ode.slopefield",
-      "title": "The field is the equation",
-      "caption": "Every short segment has slope f(x, y), so the field is the differential equation itself. The blue curve is integrated from the green starting point in both directions. Move the start, or change the method and step, to see the solution follow the local slopes.",
+      "title": "O campo é a equação",
+      "caption": "Cada segmento curto tem inclinação f(x, y), então o campo é a própria equação diferencial. A curva azul é integrada a partir do ponto inicial verde em ambas as direções. Mova o ponto inicial, ou altere o método e o passo, para ver a solução seguir as inclinações locais.",
       "params": {
         "field": "exponential",
         "x0": 0,
@@ -19,33 +19,33 @@
         "method": "rk4"
       },
       "predict": {
-        "question": "For y′ = y, what does the solution through (0, 1) do as x increases?",
+        "question": "Para y′ = y, o que a solução que passa por (0, 1) faz quando x aumenta?",
         "options": [
-          "It stays at 1",
-          "It grows",
-          "It decays"
+          "Permanece em 1",
+          "Cresce",
+          "Decresce"
         ],
         "answer": 1,
-        "explain": "The slope at a point is the value of y there. At (0, 1) the slope is 1, and the solution y = eˣ grows as x increases."
+        "explain": "A inclinação em um ponto é o valor de y nesse ponto. Em (0, 1) a inclinação é 1, e a solução y = eˣ cresce quando x aumenta."
       }
     }
   },
   {
-    "label": "Equilibrium solutions",
-    "section": "Equilibrium solutions",
+    "label": "Soluções de equilíbrio",
+    "section": "Soluções de equilíbrio",
     "subgoals": [
-      "Set the right-hand side equal to zero",
-      "Identify constant solutions",
-      "Classify a constant solution by nearby slopes"
+      "Igualar o lado direito a zero",
+      "Identificar soluções constantes",
+      "Classificar uma solução constante pelas inclinações próximas"
     ]
   },
   {
-    "label": "Concavity from the differential equation",
-    "section": "Concavity from the differential equation",
+    "label": "Concavidade a partir da equação diferencial",
+    "section": "Concavidade a partir da equação diferencial",
     "subgoals": [
-      "Differentiate both sides with respect to x",
-      "Use the chain rule for the y dependence",
-      "Decide whether a solution curve bends upward or downward"
+      "Derivar ambos os lados em relação a x",
+      "Usar a regra da cadeia para a dependência em y",
+      "Decidir se uma curva solução se curva para cima ou para baixo"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: modes of y'' + λy = 0",
-    "section": "Worked: modes of y'' + λy = 0",
+    "label": "Resolvido: modos de y'' + λy = 0",
+    "section": "Resolvido: modos de y'' + λy = 0",
     "subgoals": [
-      "Write the cosine-sine general solution",
-      "Kill the cosine with y(0) = 0",
-      "Quantize l_n = n^2 from y(pi) = 0"
+      "Escrever a solução geral em cosseno e seno",
+      "Anular o cosseno com y(0) = 0",
+      "Quantizar l_n = n^2 a partir de y(pi) = 0"
     ]
   },
   {
-    "label": "Worked: orthogonality of sin x and sin 2x",
-    "section": "Worked: orthogonality of sin x and sin 2x",
+    "label": "Resolvido: ortogonalidade de sen x e sen 2x",
+    "section": "Resolvido: ortogonalidade de sen x e sen 2x",
     "subgoals": [
-      "Convert the product to cosines",
-      "Integrate over [0, pi] to zero",
-      "Read projection like a Fourier series"
+      "Converter o produto em cossenos",
+      "Integrar em [0, pi] para obter zero",
+      "Interpretar a projeção como uma série de Fourier"
     ]
   },
   {
-    "label": "Self-adjoint spectrum",
-    "section": "Self-adjoint spectrum",
+    "label": "Espectro autoadjunto",
+    "section": "Espectro autoadjunto",
     "subgoals": [
-      "Claim real eigenvalues from self-adjointness",
-      "Order the discrete ladder l_1 < l_2 < ...",
-      "Place Legendre as the classic member"
+      "Afirmar autovalores reais a partir da autoadjunção",
+      "Ordenar a escada discreta l_1 < l_2 < ...",
+      "Colocar Legendre como o membro clássico"
     ]
   }
 ]

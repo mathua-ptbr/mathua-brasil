@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions",
-    "section": "Definitions",
+    "label": "Definições",
+    "section": "Definições",
     "subgoals": [
-      "Write the normalizer",
-      "Compare with the centralizer",
-      "Check containment"
+      "Escrever o normalizador",
+      "Comparar com o centralizador",
+      "Verificar a contenção"
     ]
   },
   {
-    "label": "Class size",
-    "section": "Class size",
+    "label": "Tamanho da classe",
+    "section": "Tamanho da classe",
     "subgoals": [
-      "Use orbit-stabilizer",
-      "Compute the index",
-      "Recover the class"
+      "Usar órbita-estabilizador",
+      "Calcular o índice",
+      "Recuperar a classe"
     ]
   },
   {
-    "label": "Centres",
-    "section": "Centres",
+    "label": "Centros",
+    "section": "Centros",
     "subgoals": [
-      "Intersect centralizers",
-      "Count central elements",
-      "Check the dihedral case"
+      "Interseção de centralizadores",
+      "Contar elementos centrais",
+      "Verificar o caso diedral"
     ]
   }
 ]

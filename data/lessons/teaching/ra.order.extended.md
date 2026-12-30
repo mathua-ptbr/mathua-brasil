@@ -1,15 +1,15 @@
-# The Extended Real Line
+# A Reta Real Estendida
 
-**Extended real line:** the real numbers together with two extra symbols, plus and minus infinity, ordered so that every real lies between them and every set has a supremum and an infimum.
+**Reta real estendida:** os números reais juntamente com dois símbolos extras, mais e menos infinito, ordenados de modo que todo real esteja entre eles e todo conjunto tenha um supremo e um ínfimo.
 
-## Adjoining two symbols
+## Adjuntando dois símbolos
 
-The extended real line adds plus infinity and minus infinity to the reals. The order is extended so that minus infinity is below every real and plus infinity is above every real. The arithmetic is only partly extended: adding a real to plus infinity gives plus infinity, and multiplying plus infinity by a positive real keeps the sign, but expressions such as plus infinity minus plus infinity and zero times infinity are left undefined. The two symbols are order objects first and algebraic objects second.
+A reta real estendida acrescenta mais infinito e menos infinito aos reais. A ordem é estendida de modo que menos infinito esteja abaixo de todo real e mais infinito esteja acima de todo real. A aritmética é apenas parcialmente estendida: somar um real a mais infinito dá mais infinito, e multiplicar mais infinito por um real positivo conserva o sinal, mas expressões como mais infinito menos mais infinito e zero vezes infinito ficam indefinidas. Os dois símbolos são, antes de tudo, objetos de ordem e, em segundo lugar, objetos algébricos.
 
-## Order completeness
+## Completude da ordem
 
-In the extended line every subset has a supremum and an infimum. A set that is bounded above has its ordinary real supremum; a set that is unbounded above has plus infinity as its supremum, and an unbounded-below set has minus infinity. The empty set is given supremum minus infinity and infimum plus infinity by convention. This convention is what lets theorems about suprema be stated without a separate unbounded case, at the price of allowing an infinite value.
+Na reta estendida, todo subconjunto tem um supremo e um ínfimo. Um conjunto limitado superiormente tem seu supremo real comum; um conjunto ilimitado superiormente tem mais infinito como seu supremo, e um conjunto ilimitado inferiormente tem menos infinito. Ao conjunto vazio são atribuídos, por convenção, supremo menos infinito e ínfimo mais infinito. Essa convenção é o que permite enunciar teoremas sobre supremos sem um caso separado para conjuntos ilimitados, ao custo de admitir um valor infinito.
 
-## Where it is used
+## Onde é utilizada
 
-Limits of sequences are often written in the extended line: a sequence increasing without bound is said to converge to plus infinity, and the convention lets the limit notation cover divergence to an endpoint. Measures of sets are values in the extended nonnegative line, so an unbounded set may have infinite measure. In each case the extended symbol is a convenience that replaces a case distinction with a single extended equation, and the undefined combinations mark the places where that convenience stops.
+Os limites de sequências são frequentemente escritos na reta estendida: diz-se que uma sequência que cresce sem limite converge para mais infinito, e a convenção permite que a notação de limite abranja a divergência para um extremo. As medidas de conjuntos são valores na reta não negativa estendida, de modo que um conjunto ilimitado pode ter medida infinita. Em cada caso, o símbolo estendido é uma conveniência que substitui uma distinção de casos por uma única equação estendida, e as combinações indefinidas marcam os pontos em que essa conveniência deixa de valer.

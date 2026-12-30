@@ -1,19 +1,19 @@
-# Dirichlet series
+# Séries de Dirichlet
 
-A Dirichlet series is a sum of coefficients divided by powers of n. Its convergence is controlled by an abscissa rather than a radius.
+Uma série de Dirichlet é uma soma de coeficientes divididos por potências de n. Sua convergência é controlada por uma abscissa, e não por um raio.
 
-## Coefficients and exponents
+## Coeficientes e expoentes
 
-A Dirichlet series has the form sum a_n over n to the s. The coefficients a_n and the complex exponent s both matter. A constant coefficient gives the Riemann zeta series.
+Uma série de Dirichlet tem a forma soma de a_n sobre n elevado a s. Tanto os coeficientes a_n quanto o expoente complexo s importam. Um coeficiente constante dá a série da função zeta de Riemann.
 
-## The abscissa of convergence
+## A abscissa de convergência
 
-The set of s where the series converges is a half-plane. Its boundary is the abscissa of convergence. The series may converge conditionally on the boundary itself.
+O conjunto dos s em que a série converge é um semiplano. Sua fronteira é a abscissa de convergência. A série pode convergir condicionalmente na própria fronteira.
 
-## Values at a point
+## Valores em um ponto
 
-Substitute a real or complex s to obtain a numerical series. Convergence at that point follows from the abscissa. The value is the sum of the resulting numerical series.
+Substitua um s real ou complexo para obter uma série numérica. A convergência nesse ponto decorre da abscissa. O valor é a soma da série numérica resultante.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.
 
-A complete answer states the governing relation, substitutes the given values and reports the result with the correct sign and units.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e informa o resultado com o sinal e as unidades corretos.

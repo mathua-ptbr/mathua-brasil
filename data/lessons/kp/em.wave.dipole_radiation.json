@@ -1,29 +1,29 @@
 [
   {
-    "label": "Oscillating electric dipole radiated power and fourth-power frequency law",
-    "section": "Oscillating electric dipole radiated power and fourth-power frequency law",
+    "label": "Potência irradiada por um dipolo elétrico oscilante e lei da quarta potência da frequência",
+    "section": "Potência radiada por dipolo elétrico oscilante e lei da quarta potência da frequência",
     "subgoals": [
-      "Compute average radiated power <P> = mu_0 p_0^2 omega^4 / (12 pi c)",
-      "Apply fourth-power frequency scaling to compare radiation across wavelengths",
-      "Verify SI watt dimensions from dipole moment, frequency and vacuum constants"
+      "Calcular a potência média irradiada <P> = mu_0 p_0^2 omega^4 / (12 pi c)",
+      "Aplicar a escala da quarta potência da frequência para comparar a radiação entre comprimentos de onda",
+      "Verificar as dimensões de watt no SI a partir do momento de dipolo, da frequência e das constantes do vácuo"
     ]
   },
   {
-    "label": "Angular radiation pattern and radiation resistance of a short dipole",
-    "section": "Angular radiation pattern and radiation resistance of a short dipole",
+    "label": "Padrão angular de radiação e resistência de radiação de um dipolo curto",
+    "section": "Padrão angular de radiação e resistência de radiação de um dipolo curto",
     "subgoals": [
-      "Evaluate the sin^2(theta) directional intensity distribution of dipole radiation",
-      "Compute short-dipole radiation resistance R_rad = 80 pi^2 (d / lambda)^2",
-      "Calculate radiated power (1/2) I_0^2 R_rad from peak antenna current"
+      "Calcular a distribuição direcional de intensidade sin^2(theta) da radiação de dipolo",
+      "Calcular a resistência de radiação de um dipolo curto R_rad = 80 pi^2 (d / lambda)^2",
+      "Calcular a potência irradiada (1/2) I_0^2 R_rad a partir da corrente de pico da antena"
     ]
   },
   {
-    "label": "Larmor power radiated by a non-relativistic accelerating charge",
-    "section": "Larmor power radiated by a non-relativistic accelerating charge",
+    "label": "Potência de Larmor irradiada por uma carga acelerada não relativística",
+    "section": "Potência de Larmor radiada por uma carga acelerada não relativística",
     "subgoals": [
-      "Compute instantaneous Larmor power P = mu_0 q^2 a^2 / (6 pi c)",
-      "Determine how radiated power scales with charge and acceleration magnitude",
-      "Identify the non-relativistic validity regime v << c versus relativistic beaming"
+      "Calcular a potência instantânea de Larmor P = mu_0 q^2 a^2 / (6 pi c)",
+      "Determinar como a potência irradiada escala com a carga e a magnitude da aceleração",
+      "Identificar o regime de validade não relativístico v << c em contraste com o feixe relativístico"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The extrapolation",
-    "section": "The extrapolation",
+    "label": "A extrapolação",
+    "section": "A extrapolação",
     "subgoals": [
-      "Double the current gradient",
-      "Subtract the previous gradient",
-      "Approximate the trial gradient"
+      "Dobrar o gradiente atual",
+      "Subtrair o gradiente anterior",
+      "Aproximar o gradiente de teste"
     ]
   },
   {
-    "label": "Convergence conditions",
-    "section": "Convergence conditions",
+    "label": "Condições de convergência",
+    "section": "Condições de convergência",
     "subgoals": [
-      "Assume monotonicity",
-      "Bound the step",
-      "Read last-iterate and average guarantees"
+      "Supor monotonicidade",
+      "Limitar o passo",
+      "Ler as garantias da última iteração e da média"
     ]
   },
   {
-    "label": "Where it is used",
-    "section": "Where it is used",
+    "label": "Onde é usado",
+    "section": "Onde é usado",
     "subgoals": [
-      "Name adversarial training",
-      "Name primal-dual imaging",
-      "Justify by cheap gradients"
+      "Citar treinamento adversarial",
+      "Citar imageamento primal-dual",
+      "Justificar por gradientes baratos"
     ]
   }
 ]

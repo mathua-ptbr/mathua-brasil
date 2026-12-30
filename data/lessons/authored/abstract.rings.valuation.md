@@ -1,19 +1,19 @@
-# Valuation rings
+# Anéis de valoração
 
-Valuation rings studies a valuation measures the order of vanishing of an element at a prime. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Anéis de valoração estudam uma valoração que mede a ordem de anulamento de um elemento em um primo. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## The valuation of a power
+## A valoração de uma potência
 
-The valuation of a power starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A valoração de uma potência parte dos objetos que a definem. Identifique o que é dado, enuncie a relação que a governa e verifique as hipóteses antes de substituir números.
 
-## Additivity
+## Aditividade
 
-Additivity carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A aditividade realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The valuation ring
+## O anel de valoração
 
-The valuation ring interprets the result and checks it against the definition. Compare with a second example and state what the answer means in valuation rings.
+O anel de valoração interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e enuncie o que a resposta significa em anéis de valoração.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

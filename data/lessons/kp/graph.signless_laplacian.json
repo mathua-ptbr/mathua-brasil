@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Add the adjacency",
-      "Check positive semidefiniteness",
-      "Read the row sums"
+      "Somar a adjacência",
+      "Verificar a semidefinição positiva",
+      "Ler as somas das linhas"
     ]
   },
   {
-    "label": "The spectrum",
-    "section": "The spectrum",
+    "label": "O espectro",
+    "section": "O espectro",
     "subgoals": [
-      "Sum the eigenvalues",
-      "Locate the zero eigenvalue",
-      "Identify the bipartite case"
+      "Somar os autovalores",
+      "Localizar o autovalor nulo",
+      "Identificar o caso bipartido"
     ]
   },
   {
-    "label": "Comparison",
-    "section": "Comparison",
+    "label": "Comparação",
+    "section": "Comparação",
     "subgoals": [
-      "Write both Laplacians",
-      "Apply a diagonal sign change",
-      "Compare the spectra"
+      "Escrever ambas as laplacianas",
+      "Aplicar uma mudança de sinal diagonal",
+      "Comparar os espectros"
     ]
   }
 ]

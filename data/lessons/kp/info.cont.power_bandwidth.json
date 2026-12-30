@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bandwidth expansion and Eb/N0",
-    "section": "Bandwidth expansion and Eb/N0",
+    "label": "Expansão de largura de banda e Eb/N0",
+    "section": "Expansão de largura de banda e Eb/N0",
     "subgoals": [
-      "State the definition and hypotheses for Bandwidth expansion and Eb/N0",
-      "Work through the derivation or bound in Bandwidth expansion and Eb/N0",
-      "Apply Bandwidth expansion and Eb/N0 to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Expansão de largura de banda e Eb/N0",
+      "Desenvolver a dedução ou o limite em Expansão de largura de banda e Eb/N0",
+      "Aplicar Expansão de largura de banda e Eb/N0 a um exemplo finito concreto"
     ]
   },
   {
-    "label": "The infinite-bandwidth Shannon limit",
-    "section": "The infinite-bandwidth Shannon limit",
+    "label": "O limite de Shannon para largura de banda infinita",
+    "section": "O limite de Shannon com largura de banda infinita",
     "subgoals": [
-      "State the definition and hypotheses for The infinite-bandwidth Shannon limit",
-      "Work through the derivation or bound in The infinite-bandwidth Shannon limit",
-      "Apply The infinite-bandwidth Shannon limit to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de O limite de Shannon para largura de banda infinita",
+      "Desenvolver a dedução ou o limite em O limite de Shannon para largura de banda infinita",
+      "Aplicar O limite de Shannon para largura de banda infinita a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Energy efficiency versus spectral efficiency",
-    "section": "Energy efficiency versus spectral efficiency",
+    "label": "Eficiência energética versus eficiência espectral",
+    "section": "Eficiência energética versus eficiência espectral",
     "subgoals": [
-      "State the definition and hypotheses for Energy efficiency versus spectral efficiency",
-      "Work through the derivation or bound in Energy efficiency versus spectral efficiency",
-      "Apply Energy efficiency versus spectral efficiency to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Eficiência energética versus eficiência espectral",
+      "Desenvolver a dedução ou o limite em Eficiência energética versus eficiência espectral",
+      "Aplicar Eficiência energética versus eficiência espectral a um exemplo finito concreto"
     ]
   }
 ]

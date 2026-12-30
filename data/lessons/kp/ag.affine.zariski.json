@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed sets, principal opens and Zariski closure",
-    "section": "Definitions and hypotheses",
+    "label": "Conjuntos fechados, abertos principais e fecho de Zariski",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Express D(f) as the complement of V(f) and identify basis opens",
-      "Compute the closure of a subset from its vanishing ideal",
-      "Recognize closed points as maximal evaluation ideals"
+      "Expressar D(f) como o complemento de V(f) e identificar abertos básicos",
+      "Calcular o fecho de um subconjunto a partir de seu ideal de anulamento",
+      "Reconhecer pontos fechados como ideais maximais de avaliação"
     ]
   },
   {
-    "label": "Cofinite topology and irreducible affine line",
-    "section": "Theorem and proof",
+    "label": "Topologia cofinita e reta afim irredutível",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove the cofinite classification of closed sets on A^1 over an algebraically closed field",
-      "Show two nonempty opens intersect to rule out Hausdorff separation",
-      "Explain why x^q minus x vanishes everywhere yet is nonzero"
+      "Provar a classificação cofinita dos conjuntos fechados em A^1 sobre um corpo algebricamente fechado",
+      "Mostrar que dois abertos não vazios se intersectam para descartar a separação de Hausdorff",
+      "Explicar por que x^q menos x se anula em todos os pontos, mas é não nulo"
     ]
   },
   {
-    "label": "Finite-field closed subsets and polynomial-function gap",
-    "section": "Worked example and failure modes",
+    "label": "Subconjuntos fechados em corpos finitos e a lacuna das funções polinomiais",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Count all closed subsets of A^1 over F_5",
-      "Find roots of x^2 minus 1 in F_5 and count the remaining open points",
-      "Distinguish pointwise vanishing from membership in the zero ideal"
+      "Contar todos os subconjuntos fechados de A^1 sobre F_5",
+      "Encontrar as raízes de x^2 menos 1 em F_5 e contar os pontos abertos restantes",
+      "Distinguir o anulamento ponto a ponto da pertinência ao ideal nulo"
     ]
   }
 ]

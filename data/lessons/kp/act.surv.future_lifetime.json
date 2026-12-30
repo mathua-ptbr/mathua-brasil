@@ -1,29 +1,29 @@
 [
   {
-    "label": "Survival function and t-year survival probability",
-    "section": "Survival function and t-year survival probability",
+    "label": "Função de sobrevivência e probabilidade de sobrevivência por t anos",
+    "section": "Função de sobrevivência e probabilidade de sobrevivência por t anos",
     "subgoals": [
-      "Express ${}_t p_x$ as the ratio $S(x+t)/S(x)$ with $S(x)>0$",
-      "Compute a De Moivre conditional survival probability from age and limiting age",
-      "Distinguish unconditional $S(x+t)$ from conditional survival"
+      "Expressar ${}_t p_x$ como a razão $S(x+t)/S(x)$ com $S(x)>0$",
+      "Calcular uma probabilidade de sobrevivência condicional de De Moivre a partir da idade e da idade limite",
+      "Distinguir $S(x+t)$ incondicional da sobrevivência condicional"
     ]
   },
   {
-    "label": "Deferred survival and failure probability",
-    "section": "Deferred survival and failure probability",
+    "label": "Probabilidade de sobrevivência diferida e de falha",
+    "section": "Sobrevivência diferida e probabilidade de falha",
     "subgoals": [
-      "Derive ${}_{t|u}q_x$ as a difference of conditional survival probabilities",
-      "Evaluate a deferred failure probability under a power survival law",
-      "Check that the deferred, early and surviving events sum to one"
+      "Deduzir ${}_{t|u}q_x$ como uma diferença de probabilidades de sobrevivência condicionais",
+      "Calcular uma probabilidade de falha diferida sob uma lei de sobrevivência de potência",
+      "Verificar que os eventos diferido, precoce e de sobrevivência somam um"
     ]
   },
   {
-    "label": "Complete life expectancy and survival moments",
-    "section": "Complete life expectancy and survival moments",
+    "label": "Esperança de vida completa e momentos de sobrevivência",
+    "section": "Expectativa de vida completa e momentos de sobrevivência",
     "subgoals": [
-      "Integrate ${}_t p_x$ to compute $e_x$ for a power survival law",
-      "Relate the power exponent to the location of mortality near the limiting age",
-      "Recover the De Moivre mean at exponent one"
+      "Integrar ${}_t p_x$ para calcular $e_x$ para uma lei de sobrevivência de potência",
+      "Relacionar o expoente da potência à localização da mortalidade próxima à idade limite",
+      "Recuperar a média de De Moivre no expoente um"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Polynomial decay",
-    "section": "Polynomial decay",
+    "label": "Decaimento polinomial",
+    "section": "Decaimento polinomial",
     "subgoals": [
-      "Evaluate a polynomial step",
-      "Compare exponents",
-      "Reach a target step"
+      "Calcular um passo polinomial",
+      "Comparar expoentes",
+      "Alcançar um passo alvo"
     ]
   },
   {
-    "label": "Staircase decay",
-    "section": "Staircase decay",
+    "label": "Decaimento em degraus",
+    "section": "Decaimento em escada",
     "subgoals": [
-      "Apply a milestone factor",
-      "Count milestones",
-      "Find the current step"
+      "Aplicar um fator de marco",
+      "Contar marcos",
+      "Encontrar o passo atual"
     ]
   },
   {
-    "label": "Warmup",
-    "section": "Warmup",
+    "label": "Aquecimento",
+    "section": "Aquecimento",
     "subgoals": [
-      "Ramp the step",
-      "Choose the warmup length",
-      "Hand over to decay"
+      "Aumentar gradualmente o passo",
+      "Escolher a duração do aquecimento",
+      "Passar para o decaimento"
     ]
   }
 ]

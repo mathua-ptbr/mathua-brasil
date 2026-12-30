@@ -1,29 +1,29 @@
 [
   {
-    "label": "Markov chains and the data-processing inequality",
-    "section": "Markov chains and the data-processing inequality",
+    "label": "Cadeias de Markov e a desigualdade de processamento de dados",
+    "section": "Cadeias de Markov e a desigualdade de processamento de dados",
     "subgoals": [
-      "State the definition and hypotheses for Markov chains and the data-processing inequality",
-      "Work through the derivation or bound in Markov chains and the data-processing inequality",
-      "Apply Markov chains and the data-processing inequality to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para cadeias de Markov e a desigualdade de processamento de dados",
+      "Desenvolver a dedução ou o limitante em cadeias de Markov e a desigualdade de processamento de dados",
+      "Aplicar cadeias de Markov e a desigualdade de processamento de dados a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Contraction of relative entropy and mutual information",
-    "section": "Contraction of relative entropy and mutual information",
+    "label": "Contração da entropia relativa e da informação mútua",
+    "section": "Contração da entropia relativa e da informação mútua",
     "subgoals": [
-      "State the definition and hypotheses for Contraction of relative entropy and mutual information",
-      "Work through the derivation or bound in Contraction of relative entropy and mutual information",
-      "Apply Contraction of relative entropy and mutual information to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a contração da entropia relativa e da informação mútua",
+      "Desenvolver a dedução ou o limitante na contração da entropia relativa e da informação mútua",
+      "Aplicar a contração da entropia relativa e da informação mútua a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Cascaded channels and equality conditions",
-    "section": "Cascaded channels and equality conditions",
+    "label": "Canais em cascata e condições de igualdade",
+    "section": "Canais em cascata e condições de igualdade",
     "subgoals": [
-      "State the definition and hypotheses for Cascaded channels and equality conditions",
-      "Work through the derivation or bound in Cascaded channels and equality conditions",
-      "Apply Cascaded channels and equality conditions to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para canais em cascata e condições de igualdade",
+      "Desenvolver a dedução ou o limitante em canais em cascata e condições de igualdade",
+      "Aplicar canais em cascata e condições de igualdade a um exemplo finito concreto"
     ]
   }
 ]

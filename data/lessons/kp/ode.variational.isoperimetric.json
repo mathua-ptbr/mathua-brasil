@@ -1,29 +1,29 @@
 [
   {
-    "label": "The constrained problem",
-    "section": "The constrained problem",
+    "label": "O problema com restrição",
+    "section": "O problema com restrição",
     "subgoals": [
-      "Write the objective",
-      "Write the constraint integral",
-      "Describe the admissible set"
+      "Escrever a função objetivo",
+      "Escrever a integral da restrição",
+      "Descrever o conjunto admissível"
     ]
   },
   {
-    "label": "The multiplier",
-    "section": "The multiplier",
+    "label": "O multiplicador",
+    "section": "O multiplicador",
     "subgoals": [
-      "Form the combined integrand",
-      "Write the Euler-Lagrange equation",
-      "Solve for the multiplier"
+      "Formar o integrando combinado",
+      "Escrever a equação de Euler-Lagrange",
+      "Resolver para o multiplicador"
     ]
   },
   {
-    "label": "The classical example",
-    "section": "The classical example",
+    "label": "O exemplo clássico",
+    "section": "O exemplo clássico",
     "subgoals": [
-      "Set up area and perimeter",
-      "Recognise constant curvature",
-      "Identify the circle"
+      "Montar área e perímetro",
+      "Reconhecer curvatura constante",
+      "Identificar a circunferência"
     ]
   }
 ]

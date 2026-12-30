@@ -1,17 +1,17 @@
-# The Euler-Lagrange equation
+# A equação de Euler-Lagrange
 
-The Euler-Lagrange equation is the stationary condition for a functional. It turns an optimisation over curves into a differential equation.
+A equação de Euler-Lagrange é a condição de estacionariedade para um funcional. Ela transforma uma otimização sobre curvas em uma equação diferencial.
 
-## Functional derivative
+## Derivada funcional
 
-The first variation of an integral with Lagrangian L produces the Euler-Lagrange equation. For L equal to half y prime squared plus a y, the equation is y double prime equals a. The coefficient a is the derivative of the potential term.
+A primeira variação de uma integral com lagrangiana L produz a equação de Euler-Lagrange. Para L igual a meio y linha ao quadrado mais a y, a equação é y duas linhas iguais a a. O coeficiente a é a derivada do termo de potencial.
 
-## Solving the equation
+## Resolvendo a equação
 
-For a constant right-hand side, integrate twice. The initial conditions determine the two constants. A zero slope and zero value at the origin give a pure quadratic.
+Para um lado direito constante, integre duas vezes. As condições iniciais determinam as duas constantes. Uma inclinação nula e um valor nulo na origem dão uma parábola pura.
 
-## Straight-line check
+## Verificação da reta
 
-For L equal to half y prime squared, the Euler-Lagrange equation is y double prime equals zero. Every straight line solves it. The straight line is the shortest path in the plane.
+Para L igual a meio y linha ao quadrado, a equação de Euler-Lagrange é y duas linhas iguais a zero. Toda reta a resolve. A reta é o caminho mais curto no plano.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

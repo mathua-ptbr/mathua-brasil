@@ -1,43 +1,43 @@
-# Position, displacement and velocity in mechanics
+# Posição, deslocamento e velocidade na mecânica
 
-Tracking how an object moves through space begins by anchoring a coordinate origin and measuring where the object sits at each instant of time. Position locates a particle relative to that chosen reference point, displacement captures the directed straight-line change between two positions and velocity quantifies how rapidly position changes in magnitude and direction. These kinematic quantities describe motion purely geometrically without yet invoking forces or mass and they remain exact throughout classical mechanics provided the object is well approximated as a point particle moving far below the speed of light.
+Acompanhar como um objeto se move pelo espaço começa por fixar uma origem de coordenadas e medir onde o objeto se encontra em cada instante de tempo. A posição localiza uma partícula em relação a esse ponto de referência escolhido, o deslocamento captura a variação retilínea orientada entre duas posições e a velocidade quantifica quão rapidamente a posição muda em módulo e direção. Essas grandezas cinemáticas descrevem o movimento puramente de forma geométrica, sem ainda invocar forças ou massa, e permanecem exatas em toda a mecânica clássica desde que o objeto seja bem aproximado por uma partícula pontual movendo-se muito abaixo da velocidade da luz.
 
-## Definition
+## Definição
 
-Let $\mathbf{r}(t) = x(t)\hat{\mathbf{i}} + y(t)\hat{\mathbf{j}} + z(t)\hat{\mathbf{k}}$ denote the position vector of a particle at time $t$ in a fixed Cartesian inertial frame with origin $O$. Position has dimension $[L]$ and SI unit meter ($\text{m}$), while time $t$ has dimension $[T]$ and SI unit second ($\text{s}$). Over an interval $[t_1, t_2]$ with $\Delta t = t_2 - t_1 > 0$, the displacement vector is $\Delta \mathbf{r} = \mathbf{r}(t_2) - \mathbf{r}(t_1)$ in meters. The average velocity is $\mathbf{v}_{\text{avg}} = \Delta \mathbf{r} / \Delta t$ and the instantaneous velocity is the time derivative $\mathbf{v}(t) = d\mathbf{r}/dt$, both with dimension $[L][T]^{-1}$ and SI unit $\text{m/s}$. Along a single axis, positive $x$ points in the chosen reference direction, so negative $v_x$ indicates motion toward decreasing $x$.
+Seja $\mathbf{r}(t) = x(t)\hat{\mathbf{i}} + y(t)\hat{\mathbf{j}} + z(t)\hat{\mathbf{k}}$ o vetor posição de uma partícula no instante $t$ em um referencial cartesiano inercial fixo com origem $O$. A posição tem dimensão $[L]$ e unidade SI metro ($\text{m}$), enquanto o tempo $t$ tem dimensão $[T]$ e unidade SI segundo ($\text{s}$). Em um intervalo $[t_1, t_2]$ com $\Delta t = t_2 - t_1 > 0$, o vetor deslocamento é $\Delta \mathbf{r} = \mathbf{r}(t_2) - \mathbf{r}(t_1)$ em metros. A velocidade média é $\mathbf{v}_{\text{méd}} = \Delta \mathbf{r} / \Delta t$ e a velocidade instantânea é a derivada temporal $\mathbf{v}(t) = d\mathbf{r}/dt$, ambas com dimensão $[L][T]^{-1}$ e unidade SI $\text{m/s}$. Ao longo de um único eixo, o sentido positivo de $x$ aponta na direção de referência escolhida, de modo que $v_x$ negativo indica movimento no sentido de $x$ decrescente.
 
-## Position vectors and path displacement
+## Vetores posição e deslocamento ao longo da trajetória
 
-A particle can travel a long curved path yet finish with a small or zero displacement because displacement depends only on the initial and final coordinates. Distance traveled is a nonnegative scalar equal to the arc length $\int_{t_1}^{t_2} \|\mathbf{v}(t)\|\,dt$, whereas displacement $\Delta\mathbf{r}$ is a vector that can vanish whenever the particle returns to its starting location. Shifting the coordinate origin by a constant vector $\mathbf{r}_0$ changes $\mathbf{r}(t)$ to $\mathbf{r}(t) - \mathbf{r}_0$ while leaving every displacement $\Delta\mathbf{r}$ strictly invariant.
+Uma partícula pode percorrer uma longa trajetória curva e ainda assim terminar com deslocamento pequeno ou nulo, porque o deslocamento depende apenas das coordenadas inicial e final. A distância percorrida é um escalar não negativo igual ao comprimento de arco $\int_{t_1}^{t_2} \|\mathbf{v}(t)\|\,dt$, enquanto o deslocamento $\Delta\mathbf{r}$ é um vetor que pode se anular sempre que a partícula retorna à sua posição inicial. Deslocar a origem das coordenadas por um vetor constante $\mathbf{r}_0$ transforma $\mathbf{r}(t)$ em $\mathbf{r}(t) - \mathbf{r}_0$, deixando todo deslocamento $\Delta\mathbf{r}$ estritamente invariante.
 
-## Average and instantaneous velocity
+## Velocidade média e instantânea
 
-Average velocity gives the constant velocity that would produce the same net displacement over $\Delta t$. Shrinking $\Delta t$ toward zero focuses on the particle's immediate motion at instant $t$, yielding the tangent vector $\mathbf{v}(t) = \dot{x}\hat{\mathbf{i}} + \dot{y}\hat{\mathbf{j}} + \dot{z}\hat{\mathbf{k}}$. Speed is the scalar magnitude $v(t) = \|\mathbf{v}(t)\| = \sqrt{v_x^2 + v_y^2 + v_z^2} \ge 0$. Average speed equals total distance divided by $\Delta t$, which exceeds $\|\mathbf{v}_{\text{avg}}\|$ whenever the velocity direction changes during the interval.
+A velocidade média fornece a velocidade constante que produziria o mesmo deslocamento líquido ao longo de $\Delta t$. Reduzir $\Delta t$ tendendo a zero concentra-se no movimento imediato da partícula no instante $t$, produzindo o vetor tangente $\mathbf{v}(t) = \dot{x}\hat{\mathbf{i}} + \dot{y}\hat{\mathbf{j}} + \dot{z}\hat{\mathbf{k}}$. A rapidez é o módulo escalar $v(t) = \|\mathbf{v}(t)\| = \sqrt{v_x^2 + v_y^2 + v_z^2} \ge 0$. A rapidez média é igual à distância total dividida por $\Delta t$, que excede $\|\mathbf{v}_{\text{méd}}\|$ sempre que a direção da velocidade muda durante o intervalo.
 
-## Integrating velocity to recover displacement
+## Integrando a velocidade para recuperar o deslocamento
 
-Because velocity is the time derivative of position, the fundamental theorem of calculus reconstructs net displacement from a known velocity history:
+Como a velocidade é a derivada temporal da posição, o teorema fundamental do cálculo reconstrói o deslocamento líquido a partir de um histórico de velocidade conhecido:
 $$\mathbf{r}(t_2) - \mathbf{r}(t_1) = \int_{t_1}^{t_2} \mathbf{v}(t)\,dt.$$
-In one dimension, the signed area between the $v_x(t)$ curve and the time axis equals $\Delta x$, with regions below the axis contributing negative displacement.
+Em uma dimensão, a área orientada entre a curva $v_x(t)$ e o eixo do tempo é igual a $\Delta x$, com regiões abaixo do eixo contribuindo com deslocamento negativo.
 
-## Derivation
+## Dedução
 
-Consider a particle at position $\mathbf{r}(t)$ at time $t$ and at $\mathbf{r}(t + \Delta t)$ a brief interval $\Delta t$ later. Forming the difference quotient $\Delta\mathbf{r}/\Delta t$ yields a vector parallel to the secant chord connecting the two points on the trajectory. Expanding each Cartesian component in a Taylor series gives $x(t + \Delta t) = x(t) + \dot{x}(t)\Delta t + O(\Delta t^2)$, and likewise for $y$ and $z$. Subtracting $\mathbf{r}(t)$, dividing by $\Delta t$ and taking $\Delta t \to 0$ eliminates all higher-order terms and leaves $\mathbf{v}(t) = \dot{x}\hat{\mathbf{i}} + \dot{y}\hat{\mathbf{j}} + \dot{z}\hat{\mathbf{k}}$, which is tangent to the path at $\mathbf{r}(t)$.
+Considere uma partícula na posição $\mathbf{r}(t)$ no instante $t$ e em $\mathbf{r}(t + \Delta t)$ um breve intervalo $\Delta t$ depois. Formar o quociente de diferenças $\Delta\mathbf{r}/\Delta t$ produz um vetor paralelo à corda secante que liga os dois pontos da trajetória. Expandir cada componente cartesiana em série de Taylor fornece $x(t + \Delta t) = x(t) + \dot{x}(t)\Delta t + O(\Delta t^2)$, e analogamente para $y$ e $z$. Subtrair $\mathbf{r}(t)$, dividir por $\Delta t$ e tomar $\Delta t \to 0$ elimina todos os termos de ordem superior e deixa $\mathbf{v}(t) = \dot{x}\hat{\mathbf{i}} + \dot{y}\hat{\mathbf{j}} + \dot{z}\hat{\mathbf{k}}$, que é tangente à trajetória em $\mathbf{r}(t)$.
 
-## Worked example
+## Exemplo resolvido
 
-A robotic cart moves along a straight horizontal track (positive $x$ to the right) with position $x(t) = 3t^2 - 4t + 5$, where $x$ is in meters and $t$ is in seconds. Find the cart's displacement from $t_1 = 1\text{ s}$ to $t_2 = 4\text{ s}$, its average velocity on that interval and its instantaneous velocity at $t = 4\text{ s}$.
+Um carrinho robótico se move ao longo de um trilho horizontal retilíneo ($x$ positivo para a direita) com posição $x(t) = 3t^2 - 4t + 5$, em que $x$ está em metros e $t$ em segundos. Determine o deslocamento do carrinho de $t_1 = 1\text{ s}$ a $t_2 = 4\text{ s}$, sua velocidade média nesse intervalo e sua velocidade instantânea em $t = 4\text{ s}$.
 
-Evaluate the endpoints: $x(1) = 3(1)^2 - 4(1) + 5 = 4\text{ m}$ and $x(4) = 3(4)^2 - 4(4) + 5 = 48 - 16 + 5 = 37\text{ m}$. The displacement is $\Delta x = 37 - 4 = 33\text{ m}$. Over $\Delta t = 4 - 1 = 3\text{ s}$, the average velocity is $v_{\text{avg}} = 33\text{ m} / 3\text{ s} = 11\text{ m/s}$. Differentiating term by term gives $v_x(t) = dx/dt = 6t - 4$, where the coefficient 6 has units $\text{m/s}^2$ and $-4$ has units $\text{m/s}$. At $t = 4\text{ s}$, $v_x(4) = 6(4) - 4 = 20\text{ m/s}$. Dimensional check: $(\text{m/s}^2)(\text{s}) = \text{m/s}$.
+Calcule os extremos: $x(1) = 3(1)^2 - 4(1) + 5 = 4\text{ m}$ e $x(4) = 3(4)^2 - 4(4) + 5 = 48 - 16 + 5 = 37\text{ m}$. O deslocamento é $\Delta x = 37 - 4 = 33\text{ m}$. Em $\Delta t = 4 - 1 = 3\text{ s}$, a velocidade média é $v_{\text{méd}} = 33\text{ m} / 3\text{ s} = 11\text{ m/s}$. Derivando termo a termo, obtém-se $v_x(t) = dx/dt = 6t - 4$, em que o coeficiente 6 tem unidades $\text{m/s}^2$ e $-4$ tem unidades $\text{m/s}$. Em $t = 4\text{ s}$, $v_x(4) = 6(4) - 4 = 20\text{ m/s}$. Verificação dimensional: $(\text{m/s}^2)(\text{s}) = \text{m/s}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When velocity is constant ($\mathbf{v}(t) = \mathbf{v}_0$), the integral reduces to $\Delta\mathbf{r} = \mathbf{v}_0\Delta t$ and instantaneous velocity equals average velocity on every interval. As $\Delta t \to 0$ on any smooth trajectory, the secant chord approaches the tangent and $\mathbf{v}_{\text{avg}} \to \mathbf{v}(t)$. The point-particle description breaks down if the body's finite size or rotation affects the measured location and the classical trajectory assumption breaks down at atomic scales where quantum uncertainty prevents assigning exact simultaneous position and momentum.
+Quando a velocidade é constante ($\mathbf{v}(t) = \mathbf{v}_0$), a integral se reduz a $\Delta\mathbf{r} = \mathbf{v}_0\Delta t$ e a velocidade instantânea é igual à velocidade média em todo intervalo. À medida que $\Delta t \to 0$ em qualquer trajetória suave, a corda secante se aproxima da tangente e $\mathbf{v}_{\text{méd}} \to \mathbf{v}(t)$. A descrição por partícula pontual deixa de valer se o tamanho finito ou a rotação do corpo afetar a posição medida, e a hipótese de trajetória clássica deixa de valer em escalas atômicas, em que a incerteza quântica impede atribuir simultaneamente posição e momento exatos.
 
-### Common mistake
+### Erro comum
 
-Students frequently equate average speed with the magnitude of average velocity. On a round trip of $100\text{ m}$ out and $100\text{ m}$ back in $20\text{ s}$, the average velocity is $0\text{ m/s}$ because $\Delta x = 0$, whereas the average speed is $200 / 20 = 10\text{ m/s}$. Always check whether the direction reverses before taking an average.
+Estudantes frequentemente igualam a rapidez média ao módulo da velocidade média. Em um percurso de ida e volta de $100\text{ m}$ na ida e $100\text{ m}$ na volta em $20\text{ s}$, a velocidade média é $0\text{ m/s}$ porque $\Delta x = 0$, enquanto a rapidez média é $200 / 20 = 10\text{ m/s}$. Sempre verifique se a direção se inverte antes de calcular uma média.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Derivative as slope of tangent line and Vectors: magnitude and direction. It supports Acceleration and constant-acceleration kinematics, Uniform and nonuniform circular motion, Galilean relative velocity and frames and Lagrangian and Eulerian flow descriptions.
+Esta aula se apoia em Derivada como coeficiente angular da reta tangente e Vetores: módulo e direção. Ela dá suporte a Aceleração e cinemática com aceleração constante, Movimento circular uniforme e não uniforme, Velocidade relativa e referenciais de Galileu e Descrições de escoamento lagrangiana e euleriana.

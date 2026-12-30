@@ -1,29 +1,29 @@
-# Metric completeness of Riemannian manifolds
+# Completude métrica de variedades riemannianas
 
-Metric completeness means that every Cauchy sequence converges in the manifold. It is a global property and is equivalent to geodesic completeness for connected Riemannian manifolds by Hopf-Rinow.
+A completude métrica significa que toda sequência de Cauchy converge na variedade. É uma propriedade global e é equivalente à completude geodésica para variedades riemannianas conexas pelo teorema de Hopf-Rinow.
 
-## Definition
+## Definição
 
-A Riemannian manifold $(M,g)$ is metrically complete if every Cauchy sequence in the metric space $(M,d_g)$ converges to a point of $M$. It is geodesically complete if every geodesic can be extended to a geodesic defined for all $t\in\mathbb R$. A closed subset of a complete metric space is complete; a compact Riemannian manifold is complete because every metric space that is compact is complete. The open unit ball and the punctured plane with their Euclidean metrics are incomplete models.
+Uma variedade riemanniana $(M,g)$ é metricamente completa se toda sequência de Cauchy no espaço métrico $(M,d_g)$ converge para um ponto de $M$. Ela é geodesicamente completa se toda geodésica pode ser estendida a uma geodésica definida para todo $t\in\mathbb R$. Um subconjunto fechado de um espaço métrico completo é completo; uma variedade riemanniana compacta é completa porque todo espaço métrico compacto é completo. A bola unitária aberta e o plano perfurado com suas métricas euclidianas são modelos incompletos.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** For a connected Riemannian manifold $(M,g)$, metric completeness is equivalent to geodesic completeness: every Cauchy sequence with respect to $d_g$ converges if and only if every maximal geodesic extends to all real times. This equivalence is the core of the Hopf-Rinow theorem. Closed bounded subsets are compact in complete Riemannian manifolds.
+**Teorema.** Para uma variedade riemanniana conexa $(M,g)$, a completude métrica é equivalente à completude geodésica: toda sequência de Cauchy com respeito a $d_g$ converge se e somente se toda geodésica maximal se estende para todos os tempos reais. Essa equivalência é o núcleo do teorema de Hopf-Rinow. Subconjuntos fechados e limitados são compactos em variedades riemannianas completas.
 
-**Proof sketch.** If geodesics are complete, then every tangent vector $v\in T_pM$ yields a geodesic defined through time one, so $\exp_p$ is defined on all of $T_pM$. For any Cauchy sequence, use the exponential map and local compactness of closed balls in $T_pM$ to extract a convergent subsequence along minimizing geodesic directions; local Euclidean estimates show the limit lies in $M$. Conversely, if a maximal geodesic stops at finite time without reaching the boundary of the manifold, its parameter values form a Cauchy sequence whose limit would be a point where local existence extends the geodesic, a contradiction. Hence completeness forces geodesic extension. The closed bounded compactness statement follows by covering the manifold with finitely many coordinate balls and using local compactness and normal coordinates.
+**Esboço da demonstração.** Se as geodésicas são completas, então todo vetor tangente $v\in T_pM$ produz uma geodésica definida até o tempo um, de modo que $\exp_p$ está definida em todo $T_pM$. Para qualquer sequência de Cauchy, use a aplicação exponencial e a compacidade local das bolas fechadas em $T_pM$ para extrair uma subsequência convergente ao longo de direções de geodésicas minimizantes; estimativas euclidianas locais mostram que o limite está em $M$. Reciprocamente, se uma geodésica maximal para em tempo finito sem atingir a fronteira da variedade, seus valores de parâmetro formam uma sequência de Cauchy cujo limite seria um ponto onde a existência local estende a geodésica, uma contradição. Logo, a completude força a extensão geodésica. O enunciado de compacidade de fechados limitados segue cobrindo a variedade com um número finito de bolas coordenadas e usando compacidade local e coordenadas normais.
 
-## Worked example
+## Exemplo resolvido
 
-On a round sphere of radius $R$ completeness follows from compactness, and every geodesic extends indefinitely. A full great circle has length $2\pi R$, so at $R=3$ the period is $6\pi$. In the punctured Euclidean plane $\mathbb R^2\setminus\{0\}$, the sequence $(1/n,0)$ is Cauchy because its pairwise distances tend to zero, but it has no limit in the punctured plane, so the space is incomplete. The radial geodesic at distance 2 from the origin cannot reach the missing origin even though its remaining radial length would be 2.
+Em uma esfera redonda de raio $R$, a completude decorre da compacidade, e toda geodésica se estende indefinidamente. Um círculo máximo completo tem comprimento $2\pi R$, então em $R=3$ o período é $6\pi$. No plano euclidiano perfurado $\mathbb R^2\setminus\{0\}$, a sequência $(1/n,0)$ é de Cauchy porque suas distâncias dois a dois tendem a zero, mas não tem limite no plano perfurado, então o espaço é incompleto. A geodésica radial a distância 2 da origem não pode atingir a origem ausente, ainda que seu comprimento radial restante fosse 2.
 
-## Counterexample
+## Contraexemplo
 
-The open interval $(0,1)$ with the usual metric is bounded and every geodesic of the form $\gamma(t)=t$ stays inside only for limited time, while the sequence $1/n$ is Cauchy with limit 0 outside the space. Thus boundedness does not imply completeness. The punctured plane also shows that completeness can fail from removing a single point.
+O intervalo aberto $(0,1)$ com a métrica usual é limitado e toda geodésica da forma $\gamma(t)=t$ permanece dentro dele apenas por tempo limitado, enquanto a sequência $1/n$ é de Cauchy com limite 0 fora do espaço. Assim, limitação não implica completude. O plano perfurado também mostra que a completude pode falhar ao se remover um único ponto.
 
-## Common misconceptions
+## Equívocos comuns
 
-Bounded metric spaces need not be complete; compactness, not boundedness, gives completeness. A closed subset of a complete metric space is complete, but an open subset usually is not. Also, geodesic completeness is a statement about all real parameter times, not just about local existence.
+Espaços métricos limitados não precisam ser completos; a compacidade, e não a limitação, garante a completude. Um subconjunto fechado de um espaço métrico completo é completo, mas um subconjunto aberto geralmente não é. Além disso, a completude geodésica é uma afirmação sobre todos os tempos de parâmetro reais, não apenas sobre a existência local.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on length and distance plus metric completeness. It leads to the Hopf-Rinow theorem and comparison theorems.
+Baseia-se em comprimento e distância, além de completude métrica. Conduz ao teorema de Hopf-Rinow e aos teoremas de comparação.

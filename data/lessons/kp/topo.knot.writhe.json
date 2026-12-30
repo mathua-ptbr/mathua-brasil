@@ -1,29 +1,29 @@
 [
   {
-    "label": "Signed count",
-    "section": "Signed count",
+    "label": "Contagem com sinal",
+    "section": "Contagem com sinal",
     "subgoals": [
-      "Add the signs",
-      "Count positive crossings",
-      "Count negative crossings"
+      "Somar os sinais",
+      "Contar os cruzamentos positivos",
+      "Contar os cruzamentos negativos"
     ]
   },
   {
-    "label": "The trefoil",
-    "section": "The trefoil",
+    "label": "O trevo",
+    "section": "O trevo",
     "subgoals": [
-      "Count the positive crossings",
-      "Check the mirror image",
-      "Compare with the figure-eight"
+      "Contar os cruzamentos positivos",
+      "Verificar a imagem especular",
+      "Comparar com o nó em oito"
     ]
   },
   {
-    "label": "The range",
-    "section": "The range",
+    "label": "O intervalo",
+    "section": "O intervalo",
     "subgoals": [
-      "Count the possible values",
-      "Check three crossings",
-      "Check five crossings"
+      "Contar os valores possíveis",
+      "Verificar três cruzamentos",
+      "Verificar cinco cruzamentos"
     ]
   }
 ]

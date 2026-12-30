@@ -1,29 +1,29 @@
 [
   {
-    "label": "The residuals",
-    "section": "The residuals",
+    "label": "Os resíduos",
+    "section": "Os resíduos",
     "subgoals": [
-      "Evaluate the complementarity residual",
-      "Relate a residual to mu",
-      "Identify the active constraint"
+      "Calcular o resíduo de complementaridade",
+      "Relacionar um resíduo a mu",
+      "Identificar a restrição ativa"
     ]
   },
   {
-    "label": "The Newton system",
-    "section": "The Newton system",
+    "label": "O sistema de Newton",
+    "section": "O sistema de Newton",
     "subgoals": [
-      "Count the unknowns",
-      "Assemble the diagonal block",
-      "Solve the linear system"
+      "Contar as incógnitas",
+      "Montar o bloco diagonal",
+      "Resolver o sistema linear"
     ]
   },
   {
-    "label": "The step length",
-    "section": "The step length",
+    "label": "O comprimento do passo",
+    "section": "O comprimento do passo",
     "subgoals": [
-      "Respect positivity",
-      "Take a fraction of the step",
-      "Check the new products"
+      "Respeitar a positividade",
+      "Dar uma fração do passo",
+      "Verificar os novos produtos"
     ]
   }
 ]

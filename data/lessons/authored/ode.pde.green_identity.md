@@ -1,19 +1,19 @@
-# Green's identities for the Laplacian
+# Identidades de Green para o laplaciano
 
-Green's identities are integration by parts for the Laplacian. They move a derivative from one factor to the other and produce the boundary terms that carry flux.
+As identidades de Green são a integração por partes para o laplaciano. Elas transferem uma derivada de um fator para o outro e produzem os termos de fronteira que carregam o fluxo.
 
-## The divergence theorem
+## O teorema da divergência
 
-The identities all follow from the divergence theorem applied to a vector field built from the two functions. The boundary integral is the flux of that field through the normal.
+As identidades decorrem todas do teorema da divergência aplicado a um campo vetorial construído a partir das duas funções. A integral de fronteira é o fluxo desse campo através da normal.
 
-## The first identity
+## A primeira identidade
 
-The first identity relates the integral of one function times the Laplacian of another to the integral of the gradients and a boundary flux. It is the weak form used to define a harmonic function.
+A primeira identidade relaciona a integral de uma função multiplicada pelo laplaciano de outra com a integral dos gradientes e um fluxo de fronteira. É a forma fraca usada para definir uma função harmônica.
 
-## The second identity
+## A segunda identidade
 
-The second identity is the antisymmetric difference of the first identity applied in both orders. The Laplacian terms stay and the boundary terms carry the normal derivatives, which is why it produces the jump conditions across a surface.
+A segunda identidade é a diferença antissimétrica da primeira identidade aplicada nas duas ordens. Os termos com o laplaciano permanecem e os termos de fronteira carregam as derivadas normais, e é por isso que ela produz as condições de salto através de uma superfície.
 
-To check your understanding, build the vector field, integrate one Laplacian by parts and subtract the two orderings.
+Para verificar seu entendimento, construa o campo vetorial, integre um laplaciano por partes e subtraia as duas ordenações.
 
-The identities are the reason a boundary-value problem can be rewritten as an integral equation, and every Green's function construction begins with them.
+As identidades são a razão pela qual um problema de valor de contorno pode ser reescrito como uma equação integral, e toda construção de função de Green começa com elas.

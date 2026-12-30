@@ -1,17 +1,17 @@
-# The closed graph theorem
+# O teorema do gráfico fechado
 
-The closed graph theorem gives continuity from a closedness condition on the graph. It applies to operators between Banach spaces.
+O teorema do gráfico fechado fornece a continuidade a partir de uma condição de fechamento do gráfico. Ele se aplica a operadores entre espaços de Banach.
 
-## Closed graphs
+## Gráficos fechados
 
-The graph of \(T\) is the set of pairs \((x, Tx)\). It is closed when \(x_n \to x\) and \(T x_n \to y\) together force \(y = Tx\). For a bounded operator the graph is closed, since continuity gives \(T x_n \to Tx\).
+O gráfico de \(T\) é o conjunto dos pares \((x, Tx)\). Ele é fechado quando \(x_n \to x\) e \(T x_n \to y\) juntos forçam \(y = Tx\). Para um operador limitado o gráfico é fechado, pois a continuidade dá \(T x_n \to Tx\).
 
-## Continuity from closedness
+## Continuidade a partir do fechamento
 
-If \(X\) and \(Y\) are Banach and the graph of a linear \(T\) is closed, then \(T\) is bounded. The graph is a Banach space under the norm \(\|x\| + \|Tx\|\), and the projection onto \(X\) is a bounded bijection. The open mapping theorem then bounds the other projection.
+Se \(X\) e \(Y\) são de Banach e o gráfico de um \(T\) linear é fechado, então \(T\) é limitado. O gráfico é um espaço de Banach sob a norma \(\|x\| + \|Tx\|\), e a projeção sobre \(X\) é uma bijeção limitada. O teorema da aplicação aberta então limita a outra projeção.
 
-## Applications
+## Aplicações
 
-Differentiation on \(C^1[0,1]\) with the supremum norm has a closed graph and is unbounded, since \(\|D f_n\|/\|f_n\| = n\) for \(f_n(t) = \sin(nt)/n\). The space \(C^1\) with the supremum norm is not complete, so the theorem does not apply. That failure is exactly the point of the example.
+A diferenciação em \(C^1[0,1]\) com a norma do supremo tem gráfico fechado e é ilimitada, pois \(\|D f_n\|/\|f_n\| = n\) para \(f_n(t) = \sin(nt)/n\). O espaço \(C^1\) com a norma do supremo não é completo, então o teorema não se aplica. Essa falha é exatamente o ponto do exemplo.
 
-Closedness is cheap to check and continuity is expensive, and completeness is what makes the exchange legal.
+Verificar o fechamento é barato e verificar a continuidade é caro, e a completude é o que torna a troca legítima.

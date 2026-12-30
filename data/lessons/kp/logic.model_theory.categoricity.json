@@ -1,29 +1,29 @@
 [
   {
-    "label": "kappa-categoricity and the Los-Vaught completeness test",
-    "section": "kappa-categoricity and the Los-Vaught completeness test",
+    "label": "κ-categoricidade e o teste de completude de Łoś-Vaught",
+    "section": "Categoricidade em kappa e o teste de completude de Łoś-Vaught",
     "subgoals": [
-      "Apply the Los-Vaught test to prove completeness of an infinite-model theory from categoricity in one cardinal",
-      "Check why admitting finite models invalidates the Los-Vaught completeness conclusion",
-      "Classify canonical theories into the four combinations of countable and uncountable categoricity"
+      "Aplicar o teste de Łoś-Vaught para provar a completude de uma teoria com modelos infinitos a partir da categoricidade em um cardinal",
+      "Verificar por que admitir modelos finitos invalida a conclusão de completude de Łoś-Vaught",
+      "Classificar teorias canônicas nas quatro combinações de categoricidade enumerável e não enumerável"
     ]
   },
   {
-    "label": "Countable categoricity and Ryll-Nardzewski's theorem",
-    "section": "Countable categoricity and Ryll-Nardzewski's theorem",
+    "label": "Categoricidade enumerável e o teorema de Ryll-Nardzewski",
+    "section": "Categoricidade enumerável e o teorema de Ryll-Nardzewski",
     "subgoals": [
-      "Count complete n-types of pure equality (Bell numbers) or DLO (ordered Bell numbers) to verify finiteness",
-      "Compute vector-space sizes and orbit counts over a finite field F_q to explain countable categoricity",
-      "Relate finite type spaces S_n(T) to finite automorphism orbits in countable models"
+      "Contar n-tipos completos da igualdade pura (números de Bell) ou da DLO (números de Bell ordenados) para verificar a finitude",
+      "Calcular tamanhos de espaços vetoriais e contagens de órbitas sobre um corpo finito F_q para explicar a categoricidade enumerável",
+      "Relacionar os espaços de tipos finitos S_n(T) com as órbitas finitas de automorfismos em modelos enumeráveis"
     ]
   },
   {
-    "label": "Uncountable categoricity and Morley's theorem",
-    "section": "Uncountable categoricity and Morley's theorem",
+    "label": "Categoricidade não enumerável e o teorema de Morley",
+    "section": "Categoricidade não enumerável e o teorema de Morley",
     "subgoals": [
-      "Count non-isomorphic countable models of ACF_0 or (Z, S) up to a bounded dimension or component count",
-      "Apply Morley's Categoricity Theorem to transfer categoricity across all uncountable cardinals",
-      "Explain why transcendence degree or component cardinality determines isomorphism type in uncountable models"
+      "Contar modelos enumeráveis não isomorfos de ACF_0 ou (Z, S) a menos de uma dimensão limitada ou contagem de componentes",
+      "Aplicar o Teorema da Categoricidade de Morley para transferir a categoricidade entre todos os cardinais não enumeráveis",
+      "Explicar por que o grau de transcendência ou a cardinalidade das componentes determina o tipo de isomorfismo em modelos não enumeráveis"
     ]
   }
 ]

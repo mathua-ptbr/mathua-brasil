@@ -1,29 +1,29 @@
 [
   {
-    "label": "Residual value",
-    "section": "What a certificate proves",
+    "label": "Valor residual",
+    "section": "O que um certificado prova",
     "subgoals": [
-      "Form the stationarity expression",
-      "Substitute the candidate",
-      "Report the residual"
+      "Formar a expressão de estacionariedade",
+      "Substituir o candidato",
+      "Reportar o resíduo"
     ]
   },
   {
-    "label": "Sign test",
-    "section": "The residual test",
+    "label": "Teste de sinal",
+    "section": "O teste do resíduo",
     "subgoals": [
-      "Check every multiplier",
-      "Compare with the required sign",
-      "Decide whether dual feasibility holds"
+      "Verificar cada multiplicador",
+      "Comparar com o sinal exigido",
+      "Decidir se a viabilidade dual é válida"
     ]
   },
   {
-    "label": "Certificate decision",
-    "section": "Reading a failure",
+    "label": "Decisão do certificado",
+    "section": "Lendo uma falha",
     "subgoals": [
-      "Compare the primal and dual values",
-      "Check the residual",
-      "Decide whether optimality is proved"
+      "Comparar os valores primal e dual",
+      "Verificar o resíduo",
+      "Decidir se a otimalidade está provada"
     ]
   }
 ]

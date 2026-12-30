@@ -1,41 +1,41 @@
-# Free-forgetful adjunctions
+# Adjunções livres-esquecidas
 
-Free constructions are left adjoints to forgetful functors and the adjunction says that a map out of a free object is the same as a choice of images for its generators. The free vector space functor from sets to vector spaces over a finite field gives a completely finite example with explicit cardinalities. This lesson defines free-forgetful adjunctions, counts linear maps out of free vector spaces and verifies the adjunction bijection on finite sets.
+Construções livres são adjuntas à esquerda de funtores esquecidos, e a adjunção diz que uma aplicação saindo de um objeto livre é o mesmo que uma escolha de imagens para seus geradores. O funtor espaço vetorial livre de conjuntos para espaços vetoriais sobre um corpo finito fornece um exemplo completamente finito com cardinalidades explícitas. Esta aula define adjunções livres-esquecidas, conta aplicações lineares saindo de espaços vetoriais livres e verifica a bijeção da adjunção em conjuntos finitos.
 
-## Definition and notation
+## Definição e notação
 
-Let $F:S\mapsto F(S)$ be the functor sending a set $S$ to the vector space with basis $S$ over a field $k$ and let $U$ be the forgetful functor from vector spaces to sets. The **free-forgetful adjunction** $F\dashv U$ is witnessed by the natural bijection $$\operatorname{Hom}_{\mathrm{Vect}}(F(S),V)\cong\operatorname{Hom}_{\mathbf{Set}}(S,U(V)),$$ sending a linear map to its restriction to the basis elements and a function to its unique linear extension.
+Seja $F:S\mapsto F(S)$ o funtor que envia um conjunto $S$ ao espaço vetorial com base $S$ sobre um corpo $k$, e seja $U$ o funtor esquecido de espaços vetoriais para conjuntos. A **adjunção livre-esquecida** $F\dashv U$ é testemunhada pela bijeção natural $$\operatorname{Hom}_{\mathrm{Vect}}(F(S),V)\cong\operatorname{Hom}_{\mathbf{Set}}(S,U(V)),$$ que envia uma aplicação linear à sua restrição aos elementos da base e uma função à sua única extensão linear.
 
-## Free vector spaces and forgetful functor
+## Espaços vetoriais livres e funtor esquecido
 
-If the field has $q$ elements and $S$ has $n$ elements, the free vector space $F(S)$ has dimension $n$ over $k$, hence has $q^n$ elements. For example over $\mathbb{F}_2$ on a 3-element set, the free vector space has $2^3=8$ elements, including the zero vector. The unit of the adjunction is the inclusion $S\to U(F(S))$ sending each element to itself as a basis vector.
+Se o corpo tem $q$ elementos e $S$ tem $n$ elementos, o espaço vetorial livre $F(S)$ tem dimensão $n$ sobre $k$, logo tem $q^n$ elementos. Por exemplo, sobre $\mathbb{F}_2$ em um conjunto de 3 elementos, o espaço vetorial livre tem $2^3=8$ elementos, incluindo o vetor nulo. A unidade da adjunção é a inclusão $S\to U(F(S))$ que envia cada elemento a si mesmo como vetor da base.
 
-## Linear maps from a free vector space
+## Aplicações lineares a partir de um espaço vetorial livre
 
-A linear map from $F(S)$ to a vector space $V$ is determined by its values on the basis $S$ and conversely any assignment $S\to V$ extends uniquely to a linear map. If $\dim V=m$ over $\mathbb{F}_q$, then $|V|=q^m$, so there are $(q^m)^n=q^{mn}$ linear maps $F(S)\to V$. The adjunction bijection converts this count into the number of arbitrary functions from the $n$-element set $S$ to the $q^m$-element underlying set of $V$, which is also $(q^m)^n$.
+Uma aplicação linear de $F(S)$ para um espaço vetorial $V$ é determinada por seus valores na base $S$ e, reciprocamente, qualquer atribuição $S\to V$ se estende de modo único a uma aplicação linear. Se $\dim V=m$ sobre $\mathbb{F}_q$, então $|V|=q^m$, de modo que há $(q^m)^n=q^{mn}$ aplicações lineares $F(S)\to V$. A bijeção da adjunção converte essa contagem no número de funções arbitrárias do conjunto $S$ de $n$ elementos para o conjunto subjacente de $V$ com $q^m$ elementos, que também é $(q^m)^n$.
 
-## Nonzero elements and the unit
+## Elementos não nulos e a unidade
 
-The image of the unit $\eta_S:S\to F(S)$ consists of the $n$ basis vectors, which are nonzero. The whole free vector space has $q^n$ elements, so it has $q^n-1$ nonzero elements. The extra nonzero elements outside the image of the unit are linear combinations of basis vectors. Over $\mathbb{F}_2$ on a 2-element set, the free space has 4 elements and 3 nonzero elements, while the unit image has only the 2 basis vectors.
+A imagem da unidade $\eta_S:S\to F(S)$ consiste nos $n$ vetores da base, que são não nulos. Todo o espaço vetorial livre tem $q^n$ elementos, logo tem $q^n-1$ elementos não nulos. Os elementos não nulos adicionais fora da imagem da unidade são combinações lineares dos vetores da base. Sobre $\mathbb{F}_2$ em um conjunto de 2 elementos, o espaço livre tem 4 elementos e 3 elementos não nulos, enquanto a imagem da unidade tem apenas os 2 vetores da base.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** The free vector space functor $F$ is left adjoint to the forgetful functor $U$ and the unit $\eta_S:S\to U(F(S))$ is the canonical inclusion of a basis.
+**Teorema.** O funtor espaço vetorial livre $F$ é adjunto à esquerda do funtor esquecido $U$, e a unidade $\eta_S:S\to U(F(S))$ é a inclusão canônica de uma base.
 
-- Proof. For any finite set $S$ and vector space $V$, map a linear transformation $T:F(S)\to V$ to its restriction $T\circ\eta_S\in\operatorname{Hom}_{\mathbf{Set}}(S,U(V))$. Given a function $f:S\to U(V)$, there is a unique linear extension $\widetilde{f}:F(S)\to V$ defined on finite linear combinations by $\widetilde{f}(\sum c_s s)=\sum c_s f(s)$. Uniqueness follows because the basis elements span $F(S)$ and linearity makes $\widetilde{f}$ well-defined. The two constructions are inverse, proving the bijection; naturality in $S$ and $V$ is immediate from the definitions of precomposition and postcomposition.
+- Prova. Para qualquer conjunto finito $S$ e espaço vetorial $V$, associe a uma transformação linear $T:F(S)\to V$ a sua restrição $T\circ\eta_S\in\operatorname{Hom}_{\mathbf{Set}}(S,U(V))$. Dada uma função $f:S\to U(V)$, existe uma única extensão linear $\widetilde{f}:F(S)\to V$ definida em combinações lineares finitas por $\widetilde{f}(\sum c_s s)=\sum c_s f(s)$. A unicidade decorre do fato de que os elementos da base geram $F(S)$ e a linearidade torna $\widetilde{f}$ bem definida. As duas construções são inversas, provando a bijeção; a naturalidade em $S$ e $V$ é imediata das definições de pré-composição e pós-composição.
 
-## Worked example
+## Exemplo resolvido
 
-Over $\mathbb{F}_3$, let $S$ have 2 elements and let $V$ have dimension 2. Then $|V|=3^2=9$ and there are $9^2=81$ linear maps from the 2-dimensional free vector space to $V$. The free vector space on $S$ has $3^2=9$ elements and 8 nonzero elements. The image of the unit contains the 2 basis vectors.
+Sobre $\mathbb{F}_3$, seja $S$ com 2 elementos e seja $V$ com dimensão 2. Então $|V|=3^2=9$ e há $9^2=81$ aplicações lineares do espaço vetorial livre de dimensão 2 para $V$. O espaço vetorial livre sobre $S$ tem $3^2=9$ elementos e 8 elementos não nulos. A imagem da unidade contém os 2 vetores da base.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A forgetful functor need not have a left adjoint in every category. For example the forgetful functor from fields to sets fails to have a left adjoint because there is no free field on an arbitrary set of generators: adding two generators in a field is required to be invertible and field axioms involve inverses for all nonzero elements, which cannot be freely generated without equations that destroy freeness.
+Um funtor esquecido não precisa ter adjunto à esquerda em toda categoria. Por exemplo, o funtor esquecido de corpos para conjuntos não tem adjunto à esquerda porque não existe corpo livre sobre um conjunto arbitrário de geradores: a soma de dois geradores em um corpo precisa ser invertível, e os axiomas de corpo envolvem inversos para todos os elementos não nulos, o que não pode ser gerado livremente sem equações que destroem a liberdade.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to count linear maps out of a free vector space by arbitrary functions on the vector space rather than on the basis. A linear map is determined by its values on a basis, giving $|V|^n$ maps; arbitrary functions on the whole $q^n$-element space would number $|V|^{q^n}$, which is much larger. The adjunction uses the generating set $S$, not the entire free vector space.
+Um erro comum é contar aplicações lineares saindo de um espaço vetorial livre por funções arbitrárias sobre o espaço vetorial, em vez de sobre a base. Uma aplicação linear é determinada por seus valores em uma base, dando $|V|^n$ aplicações; funções arbitrárias sobre todo o espaço de $q^n$ elementos totalizariam $|V|^{q^n}$, que é muito maior. A adjunção usa o conjunto gerador $S$, não todo o espaço vetorial livre.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on adjoint functors and concrete categories. It leads to free groups, free modules, free algebras, monads from adjunctions and universal algebra.
+Esta aula se apoia em funtores adjuntos e categorias concretas. Ela conduz a grupos livres, módulos livres, álgebras livres, mônadas provenientes de adjunções e álgebra universal.

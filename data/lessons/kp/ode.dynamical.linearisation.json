@@ -1,16 +1,16 @@
 [
   {
-    "label": "The Jacobian",
-    "section": "The Jacobian",
+    "label": "O jacobiano",
+    "section": "A matriz jacobiana",
     "subgoals": [
-      "Differentiate both components",
-      "Evaluate at the fixed point",
-      "Write the linear system"
+      "Derivar ambas as componentes",
+      "Calcular no ponto fixo",
+      "Escrever o sistema linear"
     ],
     "visual": {
       "type": "ode.phase",
-      "title": "A spiral from a complex eigenvalue",
-      "caption": "Near a fixed point the Jacobian gives a linear system. A negative real part with a nonzero imaginary part produces a stable spiral, and the trajectories rotate inward.",
+      "title": "Uma espiral a partir de um autovalor complexo",
+      "caption": "Perto de um ponto fixo, o jacobiano fornece um sistema linear. Uma parte real negativa com uma parte imaginária não nula produz uma espiral estável, e as trajetórias giram para dentro.",
       "params": {
         "mode": "plane",
         "lineModel": "logistic",
@@ -18,33 +18,33 @@
         "showTrajectories": true
       },
       "predict": {
-        "question": "A linearisation has eigenvalues minus 0.5 plus or minus i. What is the local picture?",
+        "question": "Uma linearização tem autovalores menos 0,5 mais ou menos i. Qual é o quadro local?",
         "options": [
-          "A stable spiral",
-          "An unstable saddle",
-          "A neutral centre"
+          "Uma espiral estável",
+          "Uma sela instável",
+          "Um centro neutro"
         ],
         "answer": 0,
-        "explain": "The real part is negative, so trajectories decay, and the imaginary part makes them rotate. The fixed point is a stable spiral."
+        "explain": "A parte real é negativa, então as trajetórias decaem, e a parte imaginária faz com que girem. O ponto fixo é uma espiral estável."
       }
     }
   },
   {
-    "label": "Trace and determinant",
-    "section": "Trace and determinant",
+    "label": "Traço e determinante",
+    "section": "Traço e determinante",
     "subgoals": [
-      "Compute the trace",
-      "Compute the determinant",
-      "Classify the portrait"
+      "Calcular o traço",
+      "Calcular o determinante",
+      "Classificar o retrato de fase"
     ]
   },
   {
-    "label": "When the approximation is valid",
-    "section": "When the approximation is valid",
+    "label": "Quando a aproximação é válida",
+    "section": "Quando a aproximação é válida",
     "subgoals": [
-      "Compute the eigenvalues",
-      "Check the real parts",
-      "Decide hyperbolicity"
+      "Calcular os autovalores",
+      "Verificar as partes reais",
+      "Decidir a hiperbolicidade"
     ]
   }
 ]

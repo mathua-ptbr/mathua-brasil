@@ -1,19 +1,19 @@
-# Circular coloring
+# Coloração circular
 
-Circular colouring replaces the discrete palette by a circle of circumference \(k\), with adjacent vertices required to be far apart.
+A coloração circular substitui a paleta discreta por um círculo de circunferência \(k\), com vértices adjacentes exigidos a uma distância mínima entre si.
 
-## The definition
+## A definição
 
-A \((k,d)\)-colouring maps the vertices to points of a circle of circumference \(k\) so that adjacent vertices are at circular distance at least \(d\). The circular chromatic number \(\chi_c(G)\) is the infimum of \(k/d\) over such colourings.
+Uma coloração \((k,d)\) mapeia os vértices para pontos de um círculo de circunferência \(k\), de modo que vértices adjacentes estejam a uma distância circular de pelo menos \(d\). O número cromático circular \(\chi_c(G)\) é o ínfimo de \(k/d\) sobre tais colorações.
 
-## Chromatic interpolation
+## Interpolação cromática
 
-Every graph satisfies \(\chi(G)-1<\chi_c(G)\le\chi(G)\). The circular chromatic number therefore refines the ordinary one, and integer values occur exactly when the two agree.
+Todo grafo satisfaz \(\chi(G)-1<\chi_c(G)\le\chi(G)\). O número cromático circular, portanto, refina o número cromático comum, e valores inteiros ocorrem exatamente quando os dois coincidem.
 
-## Cycles
+## Ciclos
 
-An even cycle has \(\chi_c=2\). An odd cycle \(C_{2k+1}\) has \(\chi_c=2+1/k\), so \(C_5\) has \(5/2\) and \(C_7\) has \(7/3\). These are the standard examples of non-integer circular chromatic numbers.
+Um ciclo par tem \(\chi_c=2\). Um ciclo ímpar \(C_{2k+1}\) tem \(\chi_c=2+1/k\), de modo que \(C_5\) tem \(5/2\) e \(C_7\) tem \(7/3\). Esses são os exemplos padrão de números cromáticos circulares não inteiros.
 
-To check your understanding, place the vertices on a circle, compare with the chromatic number and handle an even cycle.
+Para verificar sua compreensão, posicione os vértices sobre um círculo, compare com o número cromático e trate de um ciclo par.
 
-A circle with a minimum gap interpolates between the integer chromatic numbers.
+Um círculo com uma distância mínima interpola entre os números cromáticos inteiros.

@@ -1,37 +1,37 @@
-# Presheaves on topological spaces
+# Pré-feixes em espaços topológicos
 
-A presheaf is a contravariant functor from the open sets of a topological space to sets, abelian groups or rings. It assigns local data to each open set and restriction maps that turn data on a larger open set into data on a smaller one. Every sheaf is a presheaf satisfying a gluing axiom, but a presheaf can fail to glue sharply, so examples of presheaves that are not sheaves clarify exactly what the sheaf condition adds.
+Um pré-feixe é um funtor contravariante dos abertos de um espaço topológico para conjuntos, grupos abelianos ou anéis. Ele associa dados locais a cada aberto e aplicações de restrição que transformam dados em um aberto maior em dados em um aberto menor. Todo feixe é um pré-feixe que satisfaz um axioma de colagem, mas um pré-feixe pode falhar em colar de forma precisa, de modo que exemplos de pré-feixes que não são feixes esclarecem exatamente o que a condição de feixe acrescenta.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X$ be a topological space and let $\mathcal{C}$ be a category such as sets, abelian groups or rings. With the category of opens $\operatorname{Open}(X)$ where morphisms are inclusions, a presheaf $\mathcal{F}$ on $X$ with values in $\mathcal{C}$ is a contravariant functor
+Seja $X$ um espaço topológico e seja $\mathcal{C}$ uma categoria como conjuntos, grupos abelianos ou anéis. Com a categoria dos abertos $\operatorname{Open}(X)$ em que os morfismos são inclusões, um pré-feixe $\mathcal{F}$ sobre $X$ com valores em $\mathcal{C}$ é um funtor contravariante
 $$\mathcal{F}:\operatorname{Open}(X)^{\mathrm{op}}\to\mathcal{C}.$$
-Thus for every open $U\subset X$ one has an object $\mathcal{F}(U)$ of sections, and for $V\subset U$ a restriction map
+Assim, para cada aberto $U\subset X$ tem-se um objeto $\mathcal{F}(U)$ de seções, e para $V\subset U$ uma aplicação de restrição
 $$\operatorname{res}_{U,V}:\mathcal{F}(U)\to\mathcal{F}(V)$$
-satisfying $\operatorname{res}_{U,U}=\operatorname{id}$ and $\operatorname{res}_{U,W}=\operatorname{res}_{V,W}\circ\operatorname{res}_{U,V}$ whenever $W\subset V\subset U$.
+satisfazendo $\operatorname{res}_{U,U}=\operatorname{id}$ e $\operatorname{res}_{U,W}=\operatorname{res}_{V,W}\circ\operatorname{res}_{U,V}$ sempre que $W\subset V\subset U$.
 
-**Definition.** A morphism of presheaves $\varphi:\mathcal{F}\to\mathcal{G}$ is a natural transformation: a family of maps $\varphi_U:\mathcal{F}(U)\to\mathcal{G}(U)$ commuting with all restriction maps. If $\mathcal{F}$ is a presheaf of rings then each $\mathcal{F}(U)$ is a ring and each restriction map is a ring homomorphism. The presheaf is called separated if two sections agreeing on a cover are equal, and a sheaf if in addition compatible sections glue uniquely.
+**Definição.** Um morfismo de pré-feixes $\varphi:\mathcal{F}\to\mathcal{G}$ é uma transformação natural: uma família de aplicações $\varphi_U:\mathcal{F}(U)\to\mathcal{G}(U)$ que comuta com todas as aplicações de restrição. Se $\mathcal{F}$ é um pré-feixe de anéis, então cada $\mathcal{F}(U)$ é um anel e cada aplicação de restrição é um homomorfismo de anéis. O pré-feixe é chamado separado se duas seções que coincidem em uma cobertura são iguais, e um feixe se, além disso, seções compatíveis colam de forma única.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $X$ be a topological space and let $\{U_i\}_{i\in I}$ be an open cover of an open set $U\subset X$. A presheaf $\mathcal{F}$ of sets is a sheaf if and only if for every such cover the map
+**Teorema.** Seja $X$ um espaço topológico e seja $\{U_i\}_{i\in I}$ uma cobertura aberta de um aberto $U\subset X$. Um pré-feixe $\mathcal{F}$ de conjuntos é um feixe se, e somente se, para toda cobertura desse tipo a aplicação
 $$\mathcal{F}(U)\longrightarrow \prod_{i\in I}\mathcal{F}(U_i)\underset{\prod_{i,j}\mathcal{F}(U_i\cap U_j)}{\rightrightarrows}$$
-sending $s\mapsto(s|_{U_i})$ is an equalizer: two families $(s_i)$ agree on all overlaps $U_i\cap U_j$ precisely when they come from a unique $s\in\mathcal{F}(U)$.
+que envia $s\mapsto(s|_{U_i})$ é um equalizador: duas famílias $(s_i)$ coincidem em todas as interseções $U_i\cap U_j$ precisamente quando provêm de um único $s\in\mathcal{F}(U)$.
 
-**Proof sketch.** The equalizer condition is exactly the pair of sheaf axioms. Injectivity of the displayed map is locality: if $s,t\in\mathcal{F}(U)$ have the same restriction to every $U_i$, then $s=t$. The image condition is gluing: a compatible family $(s_i)$ has at most one global section, and existence of a global section is exactly the requirement that every compatible family arise from some $s\in\mathcal{F}(U)$. The compatibility on pairwise overlaps is sufficient because equality of restrictions is a point-local assertion once the cover glues; in a category without products one phrases the same condition via fibre products. This derivation explains why sheaves are presheaves whose sections on a union are determined locally and completely.
+**Esboço da demonstração.** A condição de equalizador é exatamente o par de axiomas de feixe. A injetividade da aplicação exibida é a localidade: se $s,t\in\mathcal{F}(U)$ têm a mesma restrição a todo $U_i$, então $s=t$. A condição sobre a imagem é a colagem: uma família compatível $(s_i)$ tem no máximo uma seção global, e a existência de uma seção global é exatamente a exigência de que toda família compatível provenha de algum $s\in\mathcal{F}(U)$. A compatibilidade nas interseções dois a dois é suficiente porque a igualdade de restrições é uma afirmação local em cada ponto uma vez que a cobertura cola; em uma categoria sem produtos, formula-se a mesma condição por meio de produtos fibrados. Essa derivação explica por que os feixes são pré-feixes cujas seções em uma união são determinadas local e completamente.
 
-Every sheaf is a presheaf by forgetting the gluing axiom. The converse fails for constant presheaves on disconnected spaces and for bounded functions under ordinary restriction.
+Todo feixe é um pré-feixe ao se esquecer o axioma de colagem. A recíproca falha para pré-feixes constantes em espaços desconexos e para funções limitadas sob a restrição usual.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Let $X=\{p,q\}$ be a two-point discrete space with opens $\emptyset,\{p\},\{q\},\{p,q\}$. Define a presheaf of rings $\mathcal{F}$ by
+**Exemplo resolvido.** Seja $X=\{p,q\}$ um espaço discreto de dois pontos com abertos $\emptyset,\{p\},\{q\},\{p,q\}$. Defina um pré-feixe de anéis $\mathcal{F}$ por
 $$\mathcal{F}(\emptyset)=0,\qquad \mathcal{F}(\{p\})=\mathcal{F}(\{q\})=k,\qquad \mathcal{F}(X)=k\times k,$$
-with restriction maps projections to the two coordinates and zero maps to empty. The functorial identities are immediate from associativity of projections. For the cover $X=\{p\}\cup\{q\}$ the sheaf condition holds because a compatible pair is just an arbitrary pair in $k\times k$, matching $\mathcal{F}(X)$. Thus $\mathcal{F}$ is actually a sheaf on the discrete space.
+com aplicações de restrição dadas pelas projeções nas duas coordenadas e aplicações nulas para o vazio. As identidades funtoriais decorrem imediatamente da associatividade das projeções. Para a cobertura $X=\{p\}\cup\{q\}$, a condição de feixe vale porque um par compatível é simplesmente um par arbitrário em $k\times k$, coincidindo com $\mathcal{F}(X)$. Assim, $\mathcal{F}$ é de fato um feixe sobre o espaço discreto.
 
-**Counterexample.** The constant presheaf with $\mathcal{F}(U)=k$ for every nonempty open $U$ and all restriction maps the identity is a presheaf but not a sheaf on the two-point discrete space. The sections $1\in\mathcal{F}(\{p\})$ and $0\in\mathcal{F}(\{q\})$ are compatible because their restrictions to $\{p\}\cap\{q\}=\emptyset$ are equal. Yet $\mathcal{F}(X)=k$ has no element that restricts to both 1 at $p$ and 0 at $q$, so gluing fails.
+**Contraexemplo.** O pré-feixe constante com $\mathcal{F}(U)=k$ para todo aberto não vazio $U$ e todas as aplicações de restrição iguais à identidade é um pré-feixe, mas não é um feixe sobre o espaço discreto de dois pontos. As seções $1\in\mathcal{F}(\{p\})$ e $0\in\mathcal{F}(\{q\})$ são compatíveis porque suas restrições a $\{p\}\cap\{q\}=\emptyset$ são iguais. No entanto, $\mathcal{F}(X)=k$ não tem elemento que se restrinja simultaneamente a 1 em $p$ e a 0 em $q$, de modo que a colagem falha.
 
-**Common mistake.** Students often say that a presheaf is just a sheaf without mentioning gluing, or that any family of local sections glues. The constant presheaf example shows that compatibility on overlaps is necessary and that the value on a union must be large enough to contain all pairs of local sections. In general the sheafification is needed before gluing works globally.
+**Erro comum.** Os estudantes frequentemente dizem que um pré-feixe é apenas um feixe sem mencionar a colagem, ou que qualquer família de seções locais cola. O exemplo do pré-feixe constante mostra que a compatibilidade nas interseções é necessária e que o valor em uma união deve ser grande o suficiente para conter todos os pares de seções locais. Em geral, a feixificação é necessária antes que a colagem funcione globalmente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on contravariant functors and open sets. It leads to sheaves, stalks, sheafification, ringed spaces and schemes built from sheaves of rings.
+Esta aula se apoia em funtores contravariantes e abertos. Ela conduz a feixes, talos, feixificação, espaços anelados e esquemas construídos a partir de feixes de anéis.

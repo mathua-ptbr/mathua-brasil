@@ -1,15 +1,15 @@
-# Uniform Convergence
+# Convergência Uniforme
 
-**Uniform convergence:** a mode of convergence of functions in which one index controls the whole domain at once, so the approximation error is bounded simultaneously everywhere.
+**Convergência uniforme:** um modo de convergência de funções no qual um único índice controla todo o domínio de uma só vez, de modo que o erro de aproximação é limitado simultaneamente em todos os pontos.
 
-## One index for the whole domain
+## Um índice para todo o domínio
 
-A sequence of functions converges uniformly on a set when, for every positive epsilon, there is an index beyond which every function in the sequence is within epsilon of the limit at every point of the set at once. The one index serves the whole domain, which is what the word uniform names. Pointwise convergence allows the index to depend on the point as well as on epsilon, and the two notions can differ: the sequence of powers of the input converges to zero at every point strictly inside the unit interval, yet not uniformly there, because the index needed near one grows without bound.
+Uma sequência de funções converge uniformemente em um conjunto quando, para todo épsilon positivo, existe um índice a partir do qual toda função da sequência está a menos de épsilon do limite em todos os pontos do conjunto ao mesmo tempo. O único índice serve para todo o domínio, e é isso que a palavra uniforme nomeia. A convergência pontual permite que o índice dependa do ponto, além de épsilon, e as duas noções podem diferir: a sequência das potências da entrada converge para zero em todo ponto estritamente dentro do intervalo unitário, mas não uniformemente ali, porque o índice necessário perto de um cresce sem limite.
 
-## The sup norm criterion
+## O critério da norma do supremo
 
-Uniform convergence is equivalent to the supremum of the distance between the n-th function and the limit tending to zero as n grows. Reading the definition through the supremum turns a statement about every point into a statement about a single number, and it makes the difference from pointwise convergence visible: pointwise convergence only bounds the error at each point separately. The criterion is the practical test, because the supremum of the error can often be computed directly.
+A convergência uniforme é equivalente a que o supremo da distância entre a n-ésima função e o limite tenda a zero à medida que n cresce. Ler a definição por meio do supremo transforma uma afirmação sobre cada ponto em uma afirmação sobre um único número, e torna visível a diferença em relação à convergência pontual: a convergência pontual apenas limita o erro em cada ponto separadamente. O critério é o teste prático, porque o supremo do erro frequentemente pode ser calculado diretamente.
 
-## What uniformity buys
+## O que a uniformidade garante
 
-Uniform convergence is strong enough to preserve continuity, boundedness and the value of an integral. The uniform limit of continuous functions is continuous, and the limit of the integrals is the integral of the limit on a bounded interval. Pointwise convergence preserves none of these, which is why the twentieth century recast large parts of analysis in terms of uniform and stronger modes of convergence. Uniform convergence of a series is the hypothesis under which a series of functions can be integrated term by term.
+A convergência uniforme é forte o suficiente para preservar a continuidade, a limitação e o valor de uma integral. O limite uniforme de funções contínuas é contínuo, e o limite das integrais é a integral do limite em um intervalo limitado. A convergência pontual não preserva nenhuma dessas propriedades, e é por isso que o século XX reformulou grandes partes da análise em termos de modos de convergência uniformes e mais fortes. A convergência uniforme de uma série é a hipótese sob a qual uma série de funções pode ser integrada termo a termo.

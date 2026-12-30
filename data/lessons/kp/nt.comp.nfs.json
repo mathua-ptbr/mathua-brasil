@@ -1,29 +1,29 @@
 [
   {
-    "label": "The idea",
-    "section": "The idea",
+    "label": "A ideia",
+    "section": "A ideia",
     "subgoals": [
-      "Choose two polynomials",
-      "Share a root modulo n",
-      "Collect smooth pairs"
+      "Escolher dois polinômios",
+      "Compartilhar uma raiz módulo n",
+      "Coletar pares suaves"
     ]
   },
   {
-    "label": "The complexity",
-    "section": "The complexity",
+    "label": "A complexidade",
+    "section": "A complexidade",
     "subgoals": [
-      "State the exponent",
-      "Take the cube root",
-      "Name the constant"
+      "Enunciar o expoente",
+      "Extrair a raiz cúbica",
+      "Nomear a constante"
     ]
   },
   {
-    "label": "The record",
-    "section": "The record",
+    "label": "O recorde",
+    "section": "O recorde",
     "subgoals": [
-      "Name a record",
-      "Compare with RSA sizes",
-      "Explain the growth"
+      "Nomear um recorde",
+      "Comparar com tamanhos de RSA",
+      "Explicar o crescimento"
     ]
   }
 ]

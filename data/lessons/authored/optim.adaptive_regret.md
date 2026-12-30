@@ -1,19 +1,19 @@
-# Regret bounds for adaptive methods
+# Cotas de arrependimento para métodos adaptativos
 
-An adaptive method can be analysed by regret against the best fixed comparator. The bound separates the cost of the gradient scale from the cost of the number of steps.
+Um método adaptativo pode ser analisado por meio do arrependimento em relação ao melhor comparador fixo. A cota separa o custo da escala do gradiente do custo do número de passos.
 
-## The regret definition
+## A definição de arrependimento
 
-Regret is the accumulated loss of the method minus the loss of the best fixed point in hindsight. A sublinear bound means the average regret vanishes, so the method approaches the best comparator.
+O arrependimento é a perda acumulada do método menos a perda do melhor ponto fixo em retrospecto. Uma cota sublinear significa que o arrependimento médio tende a zero, de modo que o método se aproxima do melhor comparador.
 
-## The adaptive bound
+## A cota adaptativa
 
-The bound depends on the square root of the accumulated squared gradients and on the square root of the number of steps. Coordinates with a large history contribute more, which is why the method suits uneven scales.
+A cota depende da raiz quadrada dos gradientes quadrados acumulados e da raiz quadrada do número de passos. Coordenadas com um histórico grande contribuem mais, e é por isso que o método se adequa a escalas desiguais.
 
-## Reading the bound
+## Interpretando a cota
 
-A bound that grows with the gradient scale explains why adaptive methods tolerate poorly scaled data. It also shows the limit: the price is logarithmic factors and a dependence on the comparator norm.
+Uma cota que cresce com a escala do gradiente explica por que os métodos adaptativos toleram dados mal escalonados. Ela também mostra o limite: o preço são fatores logarítmicos e uma dependência da norma do comparador.
 
-To check your understanding, sum the loss difference, use accumulated squares and explain scale tolerance.
+Para verificar sua compreensão, some a diferença de perdas, use os quadrados acumulados e explique a tolerância à escala.
 
-Regret is the right lens for online and stochastic optimisation because it compares against the best fixed choice rather than against a solution the method never sees.
+O arrependimento é a lente adequada para a otimização online e estocástica porque compara com a melhor escolha fixa, e não com uma solução que o método nunca vê.

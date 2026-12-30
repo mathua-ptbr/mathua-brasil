@@ -1,27 +1,27 @@
-# Total distance from velocity
+# Distância total a partir da velocidade
 
-Distance travelled is the integral of speed, not velocity. A sign change in velocity splits the motion into separate pieces.
+A distância percorrida é a integral do módulo da velocidade, não da velocidade. Uma mudança de sinal na velocidade divide o movimento em partes separadas.
 
-## Sign and direction
+## Sinal e direção
 
-Velocity is positive when the particle moves forward and negative when it moves backward. Speed is \(|v(t)|\).
+A velocidade é positiva quando a partícula se move para frente e negativa quando se move para trás. O módulo da velocidade é \(|v(t)|\).
 
-A zero of velocity is a turning point. The particle stops instantaneously and reverses direction.
+Um zero da velocidade é um ponto de retorno. A partícula para instantaneamente e inverte a direção.
 
-Displacement uses velocity, while distance uses speed.
+O deslocamento usa a velocidade, enquanto a distância usa o módulo da velocidade.
 
-## Splitting the integral
+## Dividindo a integral
 
-Integrate the absolute value of velocity. Equivalently, split the interval at each zero and integrate the velocity with the correct sign.
+Integre o valor absoluto da velocidade. De forma equivalente, divida o intervalo em cada zero e integre a velocidade com o sinal correto.
 
-Integrating velocity without splitting gives displacement, which can be smaller than the distance travelled.
+Integrar a velocidade sem dividir fornece o deslocamento, que pode ser menor que a distância percorrida.
 
-A particle that moves forward and back can have zero displacement and positive distance.
+Uma partícula que se move para frente e para trás pode ter deslocamento nulo e distância positiva.
 
-## Computing the total
+## Calculando o total
 
-For \(v(t)=t-a\) on \([0,b]\), the distance is the sum of the two areas. The first piece is \(a^2/2\) and the second is \((b-a)^2/2\).
+Para \(v(t)=t-a\) em \([0,b]\), a distância é a soma das duas áreas. A primeira parte é \(a^2/2\) e a segunda é \((b-a)^2/2\).
 
-The total distance is never negative. A negative result signals a sign error in one of the pieces.
+A distância total nunca é negativa. Um resultado negativo indica um erro de sinal em uma das partes.
 
-A sketch of velocity against time makes the two triangular areas visible.
+Um esboço da velocidade em função do tempo torna as duas áreas triangulares visíveis.

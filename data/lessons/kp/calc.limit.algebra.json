@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Split lim(f+g) into lim f + lim g",
-      "Factor constants out of limits",
-      "Evaluate lim(x^2+3x) at x = 2 as 10"
+      "Separar lim(f+g) em lim f + lim g",
+      "Colocar constantes em evidência nos limites",
+      "Calcular lim(x^2+3x) em x = 2 como 10"
     ]
   },
   {
-    "label": "Limit of a sum",
-    "section": "Limit of a sum",
+    "label": "Limite de uma soma",
+    "section": "Limite de uma soma",
     "subgoals": [
-      "Add termwise limits for sums",
-      "Combine lim(x^3) and lim(2x) at x = 1",
-      "Confirm 1 + 2 = 3"
+      "Somar os limites termo a termo para somas",
+      "Combinar lim(x^3) e lim(2x) em x = 1",
+      "Confirmar 1 + 2 = 3"
     ]
   },
   {
-    "label": "Limit of a difference",
-    "section": "Limit of a difference",
+    "label": "Limite de uma diferença",
+    "section": "Limite de uma diferença",
     "subgoals": [
-      "Subtract termwise limits for differences",
-      "Evaluate lim(x^2-x) at x = 3 as 6",
-      "Confirm 9 - 3 = 6"
+      "Subtrair os limites termo a termo para diferenças",
+      "Calcular lim(x^2-x) em x = 3 como 6",
+      "Confirmar 9 - 3 = 6"
     ]
   }
 ]

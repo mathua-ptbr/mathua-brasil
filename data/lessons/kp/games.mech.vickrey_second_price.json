@@ -1,29 +1,29 @@
 [
   {
-    "label": "Winner determination and second-price payment",
-    "section": "Winner determination and second-price payment",
+    "label": "Determinação do vencedor e pagamento de segundo preço",
+    "section": "Determinação do vencedor e pagamento de segundo preço",
     "subgoals": [
-      "Determine the winner and payment in a second-price auction",
-      "Compute the winner's surplus from top two bids",
-      "Explain why the highest bid does not set the price"
+      "Determinar o vencedor e o pagamento em um leilão de segundo preço",
+      "Calcular o excedente do vencedor a partir das duas maiores ofertas",
+      "Explicar por que a maior oferta não define o preço"
     ]
   },
   {
-    "label": "Truthful bidding and bidder surplus",
-    "section": "Truthful bidding and bidder surplus",
+    "label": "Lance sincero e excedente do licitante",
+    "section": "Lances verdadeiros e excedente do licitante",
     "subgoals": [
-      "Compute truthful bidder surplus against a rival bid",
-      "Explain why truthful bidding is weakly dominant",
-      "Analyze winning and losing cases separately"
+      "Calcular o excedente do licitante sincero em relação a um lance rival",
+      "Explicar por que o lance sincero é fracamente dominante",
+      "Analisar separadamente os casos de vitória e de derrota"
     ]
   },
   {
-    "label": "Ascending English auction mechanics",
-    "section": "Ascending English auction mechanics",
+    "label": "Mecânica do leilão inglês ascendente",
+    "section": "Mecânica do leilão inglês ascendente",
     "subgoals": [
-      "Compute the next bid in an ascending auction",
-      "Determine when a bidder drops out given value and increment",
-      "Explain strategic equivalence between English and Vickrey auctions"
+      "Calcular o próximo lance em um leilão ascendente",
+      "Determinar quando um licitante desiste dado o valor e o incremento",
+      "Explicar a equivalência estratégica entre os leilões inglês e de Vickrey"
     ]
   }
 ]

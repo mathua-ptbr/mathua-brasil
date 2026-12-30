@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "State the parity",
-      "Name the bound",
-      "Compare with Goldbach"
+      "Enunciar a paridade",
+      "Nomear o limitante",
+      "Comparar com Goldbach"
     ]
   },
   {
-    "label": "The method",
-    "section": "The method",
+    "label": "O método",
+    "section": "O método",
     "subgoals": [
-      "Split major and minor arcs",
-      "Estimate the minor arcs",
-      "Extract the main term"
+      "Separar arcos maiores e menores",
+      "Estimar os arcos menores",
+      "Extrair o termo principal"
     ]
   },
   {
-    "label": "Small cases",
-    "section": "Small cases",
+    "label": "Casos pequenos",
+    "section": "Casos pequenos",
     "subgoals": [
-      "Find the first odd case",
-      "Check a representation",
-      "Explain the gap"
+      "Encontrar o primeiro caso ímpar",
+      "Verificar uma representação",
+      "Explicar a lacuna"
     ]
   }
 ]

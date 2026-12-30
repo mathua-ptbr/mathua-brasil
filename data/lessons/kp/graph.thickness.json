@@ -1,29 +1,29 @@
 [
   {
-    "label": "Planar layers",
-    "section": "Planar layers",
+    "label": "Camadas planares",
+    "section": "Camadas planares",
     "subgoals": [
-      "Identify the given information for planar layers.",
-      "Apply the relationship in planar layers.",
-      "Check the result against the original graph thickness problem."
+      "Identificar as informações dadas para camadas planares.",
+      "Aplicar a relação em camadas planares.",
+      "Conferir o resultado com o problema original de espessura de grafo."
     ]
   },
   {
-    "label": "The edge bound",
-    "section": "The edge bound",
+    "label": "O limite de arestas",
+    "section": "O limite de arestas",
     "subgoals": [
-      "Identify the given information for the edge bound.",
-      "Apply the relationship in the edge bound.",
-      "Check the result against the original graph thickness problem."
+      "Identificar as informações dadas para o limite de arestas.",
+      "Aplicar a relação no limite de arestas.",
+      "Conferir o resultado com o problema original de espessura de grafo."
     ]
   },
   {
-    "label": "Complete graphs",
-    "section": "Complete graphs",
+    "label": "Grafos completos",
+    "section": "Grafos completos",
     "subgoals": [
-      "Identify the given information for complete graphs.",
-      "Apply the relationship in complete graphs.",
-      "Check the result against the original graph thickness problem."
+      "Identificar as informações dadas para grafos completos.",
+      "Aplicar a relação em grafos completos.",
+      "Conferir o resultado com o problema original de espessura de grafo."
     ]
   }
 ]

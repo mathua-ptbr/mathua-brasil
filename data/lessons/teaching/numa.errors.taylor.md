@@ -1,15 +1,15 @@
-# Taylor Truncation Error
+# Erro de truncamento de Taylor
 
-**Truncation error:** the error a method makes by replacing an exact limiting process with a finite approximation, and it behaves like the next term left out of a Taylor expansion.
+**Erro de truncamento:** o erro que um método comete ao substituir um processo limite exato por uma aproximação finita, e ele se comporta como o próximo termo deixado de fora de uma expansão de Taylor.
 
-## Cutting a series short
+## Interrompendo uma série
 
-Numerical methods approximate a limit, a derivative or an integral by finitely many operations, and the Taylor expansion shows the size of the term left behind. A method is of order n when its local error behaves like the step raised to the power n plus one. The truncation error is distinct from roundoff, which comes from finite precision rather than from the mathematics.
+Métodos numéricos aproximam um limite, uma derivada ou uma integral por um número finito de operações, e a expansão de Taylor mostra o tamanho do termo deixado para trás. Um método é de ordem n quando seu erro local se comporta como o passo elevado à potência n mais um. O erro de truncamento é distinto do erro de arredondamento, que vem da precisão finita e não da matemática.
 
-## Worked: halving the step
+## Resolvido: reduzindo o passo à metade
 
-A second-order method has a global error proportional to the square of the step, so halving the step reduces the error by a factor of four. Doubling the accuracy therefore needs a quarter of the error, not half, and the ratio of successive errors is a quick diagnostic of the order. Fourth-order methods improve by a factor of sixteen per halving.
+Um método de segunda ordem tem erro global proporcional ao quadrado do passo, de modo que reduzir o passo à metade reduz o erro por um fator de quatro. Dobrar a precisão, portanto, exige um quarto do erro, e não a metade, e a razão entre erros sucessivos é um diagnóstico rápido da ordem. Métodos de quarta ordem melhoram por um fator de dezesseis a cada redução do passo à metade.
 
-## Truncation versus roundoff
+## Truncamento versus arredondamento
 
-Making the step smaller reduces truncation error but increases the number of operations and hence the accumulated roundoff. The total error therefore has a minimum at some intermediate step, beyond which roundoff dominates. Choosing a step is a trade between the two, and neither can be driven to zero on its own.
+Diminuir o passo reduz o erro de truncamento, mas aumenta o número de operações e, portanto, o erro de arredondamento acumulado. O erro total, então, tem um mínimo em algum passo intermediário, além do qual o arredondamento domina. Escolher um passo é um compromisso entre os dois, e nenhum deles pode ser levado a zero isoladamente.

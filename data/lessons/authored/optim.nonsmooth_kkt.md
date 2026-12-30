@@ -1,21 +1,21 @@
-# KKT conditions without smoothness
+# Condições KKT sem suavidade
 
-Without differentiability the KKT gradient condition becomes an inclusion. Zero must lie in the sum of the objective subdifferential and the constraint normals.
+Sem diferenciabilidade, a condição de gradiente das KKT torna-se uma inclusão. O zero deve estar na soma do subdiferencial do objetivo com as normais das restrições.
 
-## Subdifferentials in KKT
+## Subdiferenciais nas KKT
 
-Each nonsmooth term contributes a set rather than a vector. The stationarity condition asks whether the sets can combine to contain zero.
+Cada termo não suave contribui com um conjunto em vez de um vetor. A condição de estacionariedade pergunta se os conjuntos podem se combinar para conter o zero.
 
-## The inclusion
+## A inclusão
 
-The sum of the subdifferentials plus the multiplier-weighted constraint normals must contain zero. A single choice from each set is enough to witness it.
+A soma dos subdiferenciais mais as normais das restrições ponderadas pelos multiplicadores deve conter o zero. Uma única escolha de cada conjunto é suficiente para testemunhá-la.
 
-## Verifying a point
+## Verificando um ponto
 
-A candidate is checked by finding one subgradient from each set that satisfies the inclusion. Failure means no such choice exists, so the point is not optimal.
+Um candidato é verificado encontrando-se um subgradiente de cada conjunto que satisfaça a inclusão. O fracasso significa que tal escolha não existe, logo o ponto não é ótimo.
 
-To check your understanding, list the subgradients of each term, choose one element from each set and check each active constraint.
+Para verificar seu entendimento, liste os subgradientes de cada termo, escolha um elemento de cada conjunto e verifique cada restrição ativa.
 
-The inclusion is harder to check than an equation because it is existential. Small instances are checked by enumerating the active pieces.
+A inclusão é mais difícil de verificar do que uma equação porque é existencial. Instâncias pequenas são verificadas enumerando-se as peças ativas.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

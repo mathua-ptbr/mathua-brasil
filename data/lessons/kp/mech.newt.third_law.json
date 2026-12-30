@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal-and-opposite contact forces in coupled blocks",
-    "section": "Equal-and-opposite contact forces in coupled blocks",
+    "label": "Forças de contato iguais e opostas em blocos acoplados",
+    "section": "Forças de contato iguais e opostas em blocos acoplados",
     "subgoals": [
-      "Calculate the shared acceleration of two or three contacting blocks pushed across a frictionless surface",
-      "Compute the internal contact force between adjacent blocks using the downstream mass",
-      "Compare contact force magnitudes when the external push is applied from opposite ends"
+      "Calcular a aceleração comum de dois ou três blocos em contato empurrados sobre uma superfície sem atrito",
+      "Calcular a força de contato interna entre blocos adjacentes usando a massa a jusante",
+      "Comparar as intensidades da força de contato quando o empurrão externo é aplicado pelas extremidades opostas"
     ]
   },
   {
-    "label": "Recoil accelerations and mass-ratio scaling",
-    "section": "Recoil accelerations and mass-ratio scaling",
+    "label": "Acelerações de recuo e proporção de massas",
+    "section": "Acelerações de recuo e proporção entre massas",
     "subgoals": [
-      "Use equal mutual force magnitude to compute the acceleration ratio of two interacting bodies",
-      "Find the unknown mass or acceleration of a recoiling object given its partner's motion",
-      "Compute mutual interaction force from one body's mass and observed recoil acceleration"
+      "Usar a igual intensidade da força mútua para calcular a razão das acelerações de dois corpos em interação",
+      "Determinar a massa ou a aceleração desconhecida de um objeto em recuo dada a movimento do seu par",
+      "Calcular a força de interação mútua a partir da massa de um corpo e da aceleração de recuo observada"
     ]
   },
   {
-    "label": "Distinguishing third-law pairs from equilibrium forces",
-    "section": "Distinguishing third-law pairs from equilibrium forces",
+    "label": "Distinguir pares da terceira lei de forças de equilíbrio",
+    "section": "Distinguir pares da terceira lei de forças de equilíbrio",
     "subgoals": [
-      "Compute the force exerted by a block on a supporting table or accelerating elevator floor",
-      "Distinguish equilibrium force balance on one body from action-reaction pairs across two bodies",
-      "Track normal force transfer through stacked blocks under vertical acceleration"
+      "Calcular a força exercida por um bloco sobre uma mesa de apoio ou sobre o piso de um elevador em aceleração",
+      "Distinguir o equilíbrio de forças sobre um único corpo dos pares ação-reação entre dois corpos",
+      "Acompanhar a transferência da força normal através de blocos empilhados sob aceleração vertical"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Energy of decaying exponentials and geometric sequences",
-    "section": "Energy of decaying exponentials and geometric sequences",
+    "label": "Energia de exponenciais decrescentes e sequências geométricas",
+    "section": "Energia de exponenciais decrescentes e sequências geométricas",
     "subgoals": [
-      "Compute continuous energy from amplitude and decay rate using A^2/(2a)",
-      "Sum a discrete geometric energy series using A^2/(1-r^2)",
-      "Identify the convergence requirement r<1 or a>0 for finite energy"
+      "Calcular a energia contínua a partir da amplitude e da taxa de decaimento usando A^2/(2a)",
+      "Somar uma série geométrica discreta de energia usando A^2/(1-r^2)",
+      "Identificar a condição de convergência r<1 ou a>0 para energia finita"
     ]
   },
   {
-    "label": "Average power of periodic signals",
-    "section": "Average power of periodic signals",
+    "label": "Potência média de sinais periódicos",
+    "section": "Potência média de sinais periódicos",
     "subgoals": [
-      "Separate DC and sinusoidal terms before averaging",
-      "Evaluate mean square of cosine and sine as amplitude squared over two",
-      "Explain why phase shift does not change average power"
+      "Separar os termos CC e senoidais antes de calcular a média",
+      "Calcular o valor médio quadrático do cosseno e do seno como amplitude ao quadrado sobre dois",
+      "Explicar por que o deslocamento de fase não altera a potência média"
     ]
   },
   {
-    "label": "Energy and power classification",
-    "section": "Energy and power classification",
+    "label": "Classificação em energia e potência",
+    "section": "Classificação em energia e potência",
     "subgoals": [
-      "Classify a signal as finite-energy, finite-power or neither",
-      "Contrast isolated pulses with persistent periodic waveforms",
-      "Construct a signal with infinite energy and zero average power"
+      "Classificar um sinal como de energia finita, potência finita ou nenhum dos dois",
+      "Contrastar pulsos isolados com formas de onda periódicas persistentes",
+      "Construir um sinal com energia infinita e potência média nula"
     ]
   }
 ]

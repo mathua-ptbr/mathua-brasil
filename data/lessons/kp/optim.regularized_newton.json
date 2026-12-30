@@ -1,29 +1,29 @@
 [
   {
-    "label": "The damping",
-    "section": "The damping",
+    "label": "O amortecimento",
+    "section": "O amortecimento",
     "subgoals": [
-      "Shift the Hessian",
-      "Blend Newton and gradient",
-      "Bound the step length"
+      "Deslocar a matriz hessiana",
+      "Combinar Newton e gradiente",
+      "Limitar o comprimento do passo"
     ]
   },
   {
-    "label": "The update rule",
-    "section": "The update rule",
+    "label": "A regra de atualização",
+    "section": "A regra de atualização",
     "subgoals": [
-      "Compare predicted and actual",
-      "Decrease on success",
-      "Increase on failure"
+      "Comparar o previsto e o real",
+      "Diminuir em caso de sucesso",
+      "Aumentar em caso de falha"
     ]
   },
   {
     "label": "Levenberg-Marquardt",
-    "section": "The Levenberg-Marquardt reading",
+    "section": "A leitura de Levenberg-Marquardt",
     "subgoals": [
-      "Start from Gauss-Newton",
-      "Interpolate to gradient",
-      "Read the damping scale"
+      "Partir de Gauss-Newton",
+      "Interpolar para o gradiente",
+      "Interpretar a escala de amortecimento"
     ]
   }
 ]

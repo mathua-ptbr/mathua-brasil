@@ -1,29 +1,29 @@
 [
   {
-    "label": "Angular momentum of a rotating fluid element",
-    "section": "Angular momentum of a rotating fluid element",
+    "label": "Momento angular de um elemento de fluido em rotação",
+    "section": "Momento angular de um elemento fluido em rotação",
     "subgoals": [
-      "Compute angular momentum of a rigidly rotating fluid cylinder",
-      "Derive the moment of inertia of a uniform solid cylinder about its axis",
-      "Check dimensions of angular momentum as kg m\u00b2/s"
+      "Calcular o momento angular de um cilindro de fluido em rotação rígida",
+      "Deduzir o momento de inércia de um cilindro sólido uniforme em relação ao seu eixo",
+      "Verificar as dimensões do momento angular como kg m²/s"
     ]
   },
   {
-    "label": "Stress symmetry and the symmetric shear part",
-    "section": "Stress symmetry and the symmetric shear part",
+    "label": "Simetria das tensões e a parte simétrica do cisalhamento",
+    "section": "Simetria das tensões e a parte simétrica do cisalhamento",
     "subgoals": [
-      "State the condition sigma_xy = sigma_yx from angular momentum balance",
-      "Compute the symmetric part of an unsymmetric stress component pair",
-      "Identify the antisymmetric part as a couple stress excluded in classical continua"
+      "Enunciar a condição sigma_xy = sigma_yx a partir do balanço de momento angular",
+      "Calcular a parte simétrica de um par de componentes de tensão não simétricas",
+      "Identificar a parte antissimétrica como tensão de casal excluída nos meios contínuos clássicos"
     ]
   },
   {
-    "label": "Torque required to spin a fluid disk",
-    "section": "Torque required to spin a fluid disk",
+    "label": "Torque necessário para girar um disco de fluido",
+    "section": "Torque necessário para girar um disco de fluido",
     "subgoals": [
-      "Compute the torque needed for a prescribed angular acceleration of a fluid disk",
-      "Compute moment of inertia of a thin cylindrical disk",
-      "Connect boundary wall shear to the torque transmitted to a fluid"
+      "Calcular o torque necessário para uma aceleração angular prescrita de um disco de fluido",
+      "Calcular o momento de inércia de um disco cilíndrico fino",
+      "Relacionar o cisalhamento na parede de contorno ao torque transmitido a um fluido"
     ]
   }
 ]

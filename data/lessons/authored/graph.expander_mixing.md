@@ -1,21 +1,21 @@
-# The expander mixing lemma
+# O lema de mistura de expanders
 
-The expander mixing lemma says a small second eigenvalue forces every pair of vertex sets to meet in nearly the expected number of edges.
+O lema de mistura de expanders diz que um pequeno segundo autovalor força todo par de conjuntos de vértices a se encontrar em um número de arestas próximo do esperado.
 
-## The estimate
+## A estimativa
 
-For a \(d\)-regular graph with second adjacency eigenvalue \(\lambda\), every two sets \(S,T\) satisfy \(\left|e(S,T)-\frac{d|S||T|}{n}\right|\le\lambda\sqrt{|S||T|}\). The first term is the edge count a random \(d\)-regular graph would give.
+Para um grafo \(d\)-regular com segundo autovalor da matriz de adjacência \(\lambda\), quaisquer dois conjuntos \(S,T\) satisfazem \(\left|e(S,T)-\frac{d|S||T|}{n}\right|\le\lambda\sqrt{|S||T|}\). O primeiro termo é a contagem de arestas que um grafo \(d\)-regular aleatório forneceria.
 
-## Consequences
+## Consequências
 
-When \(\lambda\) is much smaller than \(d\), the graph behaves like a random graph for edge counts. Every set of reasonable size has many neighbours, so the graph expands.
+Quando \(\lambda\) é muito menor que \(d\), o grafo se comporta como um grafo aleatório quanto à contagem de arestas. Todo conjunto de tamanho razoável tem muitos vizinhos, de modo que o grafo expande.
 
-## The parameters
+## Os parâmetros
 
-The expected number of edges between \(S\) and \(T\) is \(d|S||T|/n\). The deviation is controlled by \(\lambda\), which is at most \(d\) and is zero only for a union of complete graphs.
+O número esperado de arestas entre \(S\) e \(T\) é \(d|S||T|/n\). O desvio é controlado por \(\lambda\), que é no máximo \(d\) e é zero apenas para uma união de grafos completos.
 
-To check your understanding, compute the expected edges, take large sets and divide by the order.
+Para verificar seu entendimento, calcule as arestas esperadas, tome conjuntos grandes e divida pela ordem.
 
-A spectral gap turns into a uniform statement about how evenly edges spread between sets.
+Uma lacuna espectral se transforma em uma afirmação uniforme sobre quão uniformemente as arestas se distribuem entre os conjuntos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

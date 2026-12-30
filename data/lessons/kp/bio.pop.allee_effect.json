@@ -1,29 +1,29 @@
 [
   {
-    "label": "Strong Allee growth model",
-    "section": "Strong Allee growth model",
+    "label": "Modelo de crescimento de Allee forte",
+    "section": "Modelo de crescimento com efeito Allee forte",
     "subgoals": [
-      "Write the strong Allee growth model and list its three equilibria",
-      "Determine the sign of dN/dt on each interval between equilibria",
-      "Explain why A is an unstable separatrix"
+      "Escrever o modelo de crescimento de Allee forte e listar seus três equilíbrios",
+      "Determinar o sinal de dN/dt em cada intervalo entre os equilíbrios",
+      "Explicar por que A é uma separatriz instável"
     ]
   },
   {
-    "label": "Extinction threshold and basins of attraction",
-    "section": "Extinction threshold and basins of attraction",
+    "label": "Limiar de extinção e bacias de atração",
+    "section": "Limiar de extinção e bacias de atração",
     "subgoals": [
-      "Linearize the strong Allee equation at 0, A and K",
-      "Classify each equilibrium as stable or unstable",
-      "Use the sign chart to identify extinction and persistence basins"
+      "Linearizar a equação de Allee forte em 0, A e K",
+      "Classificar cada equilíbrio como estável ou instável",
+      "Usar o quadro de sinais para identificar as bacias de extinção e de persistência"
     ]
   },
   {
-    "label": "Maximum growth density and weak Allee effect",
-    "section": "Maximum growth density and weak Allee effect",
+    "label": "Densidade de crescimento máximo e efeito Allee fraco",
+    "section": "Densidade de crescimento máximo e efeito Allee fraco",
     "subgoals": [
-      "Differentiate total growth to find the density of maximal recruitment",
-      "Distinguish strong from weak Allee effects by the sign near zero",
-      "Compare the low-density per-capita growth with the logistic case"
+      "Derivar o crescimento total para encontrar a densidade de recrutamento máximo",
+      "Distinguir os efeitos Allee forte e fraco pelo sinal próximo de zero",
+      "Comparar o crescimento per capita em baixa densidade com o caso logístico"
     ]
   }
 ]

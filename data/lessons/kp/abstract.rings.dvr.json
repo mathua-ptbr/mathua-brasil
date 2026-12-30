@@ -1,29 +1,29 @@
 [
   {
-    "label": "Valuation",
-    "section": "Valuation",
+    "label": "Valoração",
+    "section": "Valoração",
     "subgoals": [
-      "Pick a uniformiser",
-      "Compute its value",
-      "Read the order"
+      "Escolher um uniformizante",
+      "Calcular seu valor",
+      "Ler a ordem"
     ]
   },
   {
-    "label": "Ideals",
-    "section": "Ideals",
+    "label": "Ideais",
+    "section": "Ideais",
     "subgoals": [
-      "List the powers",
-      "Check principality",
-      "Identify the maximal ideal"
+      "Listar as potências",
+      "Verificar a principalidade",
+      "Identificar o ideal maximal"
     ]
   },
   {
-    "label": "Residue field",
-    "section": "Residue field",
+    "label": "Corpo residual",
+    "section": "Corpo residual",
     "subgoals": [
-      "Take the quotient",
-      "Count its elements",
-      "Check the field axioms"
+      "Tomar o quociente",
+      "Contar seus elementos",
+      "Verificar os axiomas de corpo"
     ]
   }
 ]

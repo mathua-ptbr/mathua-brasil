@@ -1,29 +1,29 @@
 [
   {
-    "label": "All-pass impulse response from a first-order section",
-    "section": "All-pass impulse response from a first-order section",
+    "label": "Resposta ao impulso de um filtro passa-tudo a partir de uma seção de primeira ordem",
+    "section": "Resposta ao impulso passa-tudo a partir de uma seção de primeira ordem",
     "subgoals": [
-      "Expand (z^{-1}-a)/(1-az^{-1}) into a direct term and geometric tail",
-      "Compute impulse response sample h[N] for N at least one",
-      "State the stability condition absolute a less than one"
+      "Expandir (z^{-1}-a)/(1-az^{-1}) em um termo direto e uma cauda geométrica",
+      "Calcular a amostra h[N] da resposta ao impulso para N maior ou igual a um",
+      "Enunciar a condição de estabilidade: módulo de a menor que um"
     ]
   },
   {
-    "label": "Group delay of an all-pass section",
-    "section": "Group delay of an all-pass section",
+    "label": "Atraso de grupo de uma seção passa-tudo",
+    "section": "Atraso de grupo de uma seção passa-tudo",
     "subgoals": [
-      "Evaluate the first-order all-pass group delay at Omega equal to zero",
-      "Relate a approaching one to diverging group delay",
-      "Explain why all-pass sections equalize phase without changing magnitude"
+      "Calcular o atraso de grupo da seção passa-tudo de primeira ordem em Omega igual a zero",
+      "Relacionar a tendendo a um com o atraso de grupo divergente",
+      "Explicar por que as seções passa-tudo equalizam a fase sem alterar o módulo"
     ]
   },
   {
-    "label": "Minimum-phase reflection and DC gain",
-    "section": "Minimum-phase reflection and DC gain",
+    "label": "Reflexão de fase mínima e ganho em corrente contínua",
+    "section": "Reflexão de fase mínima e ganho em corrente contínua",
     "subgoals": [
-      "Reflect an outside zero z0 to 1/z0 with scaling z0",
-      "Verify unit-circle magnitude preservation by the scaling factor",
-      "Compute the DC gain of the reflected minimum-phase system"
+      "Refletir um zero externo z0 para 1/z0 com fator de escala z0",
+      "Verificar a preservação do módulo sobre a circunferência unitária pelo fator de escala",
+      "Calcular o ganho em corrente contínua do sistema de fase mínima refletido"
     ]
   }
 ]

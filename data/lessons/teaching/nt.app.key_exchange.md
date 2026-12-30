@@ -1,13 +1,13 @@
-# Diffie-Hellman Key Exchange
+# Troca de Chaves Diffie-Hellman
 
-## Public and Private Values
+## Valores Públicos e Privados
 
-Diffie-Hellman key exchange lets two parties agree on a shared secret over a public channel. They agree on a large prime p and a generator g modulo p. Each party chooses a private exponent, publishes g raised to that exponent modulo p, and keeps the exponent secret.
+A troca de chaves Diffie-Hellman permite que duas partes cheguem a um acordo sobre um segredo compartilhado por meio de um canal público. Elas concordam com um primo grande p e um gerador g módulo p. Cada parte escolhe um expoente privado, publica g elevado a esse expoente módulo p e mantém o expoente em segredo.
 
-## The Shared Secret
+## O Segredo Compartilhado
 
-The shared secret is the other party's public value raised to one's own private exponent. Both sides compute the same number because exponentiation commutes: g to the a b equals g to the b a modulo p. An eavesdropper sees g, p, g to the a and g to the b, and recovering the secret requires solving a discrete logarithm problem.
+O segredo compartilhado é o valor público da outra parte elevado ao próprio expoente privado. Ambos os lados calculam o mesmo número porque a exponenciação é comutativa: g elevado a a b é igual a g elevado a b a módulo p. Um interceptador vê g, p, g elevado a a e g elevado a b, e recuperar o segredo exige resolver um problema de logaritmo discreto.
 
-## Choosing Parameters
+## Escolha dos Parâmetros
 
-Security depends on choosing p and g carefully and on keeping the private exponents secret. Small parameters are fine for illustrating the arithmetic but provide no security. Real implementations use large primes, ephemeral exponents and authenticated messages so that an active attacker cannot substitute public values.
+A segurança depende de escolher p e g com cuidado e de manter os expoentes privados em segredo. Parâmetros pequenos são adequados para ilustrar a aritmética, mas não oferecem segurança alguma. Implementações reais usam primos grandes, expoentes efêmeros e mensagens autenticadas, de modo que um atacante ativo não consiga substituir os valores públicos.

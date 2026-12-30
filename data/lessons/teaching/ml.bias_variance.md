@@ -1,19 +1,19 @@
-# The bias-variance tradeoff
+# O dilema viés-variância
 
-## Decomposing the error
+## Decompondo o erro
 
-The expected squared prediction error of a learned model splits into three parts: the squared bias of the model family, the variance of the fitted model around its own average, and the irreducible noise in the target.
+O erro quadrático médio esperado de predição de um modelo aprendido se divide em três partes: o viés quadrático da família de modelos, a variância do modelo ajustado em torno de sua própria média e o ruído irredutível no alvo.
 
-Bias measures how far the average prediction lies from the truth. Variance measures how much the prediction moves when the training sample changes.
+O viés mede o quão distante a predição média está da verdade. A variância mede o quanto a predição se move quando a amostra de treino muda.
 
-## Model complexity
+## Complexidade do modelo
 
-Simple models tend to have high bias and low variance, while flexible models tend to have low bias and high variance. Moving along that spectrum trades one component against the other.
+Modelos simples tendem a ter viés alto e variância baixa, enquanto modelos flexíveis tendem a ter viés baixo e variância alta. Ao percorrer esse espectro, troca-se um componente pelo outro.
 
-The best expected error occurs where the sum of squared bias and variance is smallest, which is not necessarily at the most flexible model.
+O melhor erro esperado ocorre onde a soma do viés quadrático com a variância é menor, o que não é necessariamente no modelo mais flexível.
 
-## Averaging reduces variance
+## A média reduz a variância
 
-If n independent predictions each have variance v, their average has variance v divided by n. Ensembles exploit this effect by combining many models whose errors are not perfectly correlated.
+Se n predições independentes têm cada uma variância v, a média delas tem variância v dividida por n. Os ensembles exploram esse efeito combinando muitos modelos cujos erros não são perfeitamente correlacionados.
 
-Regularisation also reduces variance by constraining the fitted parameters, at the cost of introducing a small amount of bias.
+A regularização também reduz a variância ao restringir os parâmetros ajustados, ao custo de introduzir uma pequena quantidade de viés.

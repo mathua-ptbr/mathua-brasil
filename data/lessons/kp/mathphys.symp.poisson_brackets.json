@@ -1,29 +1,29 @@
 [
   {
-    "label": "Algebraic axioms and the Leibniz rule",
-    "section": "Algebraic axioms and the Leibniz rule",
+    "label": "Axiomas algébricos e a regra de Leibniz",
+    "section": "Axiomas algébricos e a regra de Leibniz",
     "subgoals": [
-      "Evaluate canonical Poisson brackets of polynomial observables in phase space",
-      "Apply skew-symmetry and the Leibniz rule to expand composite brackets",
-      "Represent a Poisson bracket by its antisymmetric bivector matrix"
+      "Calcular colchetes de Poisson canônicos de observáveis polinomiais no espaço de fase",
+      "Aplicar a antissimetria e a regra de Leibniz para expandir colchetes compostos",
+      "Representar um colchete de Poisson por sua matriz bivetor antissimétrica"
     ]
   },
   {
-    "label": "Symplectic Poisson bracket and Lie algebra homomorphism",
-    "section": "Symplectic Poisson bracket and Lie algebra homomorphism",
+    "label": "Colchete de Poisson simplético e homomorfismo de álgebra de Lie",
+    "section": "Colchete de Poisson simplético e homomorfismo de álgebras de Lie",
     "subgoals": [
-      "Compute the Lie bracket of two Hamiltonian vector fields from their Poisson bracket",
-      "Derive the time evolution rate of an observable using df/dt = {f, H}",
-      "Check the Jacobi identity from closedness of the symplectic two-form"
+      "Calcular o colchete de Lie de dois campos vetoriais hamiltonianos a partir de seu colchete de Poisson",
+      "Deduzir a taxa de evolução temporal de um observável usando df/dt = {f, H}",
+      "Verificar a identidade de Jacobi a partir do fechamento da forma simplética de grau dois"
     ]
   },
   {
-    "label": "Degenerate Poisson manifolds and Casimir functions",
-    "section": "Degenerate Poisson manifolds and Casimir functions",
+    "label": "Variedades de Poisson degeneradas e funções de Casimir",
+    "section": "Variedades de Poisson degeneradas e funções de Casimir",
     "subgoals": [
-      "Compute Lie-Poisson brackets on the dual of a three-dimensional Lie algebra",
-      "Verify that a Casimir function Poisson-commutes with every linear coordinate",
-      "Determine the rank of a Poisson bivector and the dimension of its symplectic leaves"
+      "Calcular colchetes de Lie-Poisson no dual de uma álgebra de Lie tridimensional",
+      "Verificar que uma função de Casimir comuta em relação ao colchete de Poisson com toda coordenada linear",
+      "Determinar o posto de um bivetor de Poisson e a dimensão de suas folhas simpléticas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conservation",
-    "section": "Conservation",
+    "label": "Conservação",
+    "section": "Conservação",
     "subgoals": [
-      "Balance inflow and outflow",
-      "Recognise the zero circulation",
-      "Send flow around a cycle"
+      "Equilibrar entrada e saída",
+      "Reconhecer a circulação nula",
+      "Enviar fluxo ao longo de um ciclo"
     ]
   },
   {
-    "label": "Lower bounds",
-    "section": "Lower bounds",
+    "label": "Limites inferiores",
+    "section": "Limites inferiores",
     "subgoals": [
-      "Subtract the lower bounds",
-      "Build the residual network",
-      "Test feasibility on cuts"
+      "Subtrair os limites inferiores",
+      "Construir a rede residual",
+      "Testar a viabilidade em cortes"
     ]
   },
   {
-    "label": "Cycle decomposition",
-    "section": "Cycle decomposition",
+    "label": "Decomposição em ciclos",
+    "section": "Decomposição em ciclos",
     "subgoals": [
-      "Find a positive cycle",
-      "Subtract its flow",
-      "Repeat until empty"
+      "Encontrar um ciclo positivo",
+      "Subtrair seu fluxo",
+      "Repetir até esvaziar"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Zorn's Lemma
+# Lema de Zorn
 
-## Partial orders
+## Ordens parciais
 
-A partial order is a relation that is reflexive, antisymmetric and transitive. A chain is a subset in which every two elements are comparable, and an upper bound of a subset is an element of the ambient set that lies above every member of the subset. These three ideas are enough to state the lemma precisely.
+Uma ordem parcial é uma relação reflexiva, antissimétrica e transitiva. Uma cadeia é um subconjunto no qual dois elementos quaisquer são comparáveis, e uma cota superior de um subconjunto é um elemento do conjunto ambiente que está acima de todo membro do subconjunto. Essas três ideias bastam para enunciar o lema com precisão.
 
-Finite partial orders already display the phenomenon: a chain of divisors of a number has an upper bound, namely the number itself. Zorn's lemma extends that observation to orders that need not be finite, provided every chain has an upper bound.
+Ordens parciais finitas já exibem o fenômeno: uma cadeia de divisores de um número tem uma cota superior, a saber, o próprio número. O lema de Zorn estende essa observação a ordens que não precisam ser finitas, desde que toda cadeia tenha uma cota superior.
 
-## Maximal elements
+## Elementos maximais
 
-An element is maximal when no strictly larger element exists. Maximal does not mean largest: a partial order can have several maximal elements that are incomparable. In the divisibility order on the positive integers, the maximal elements below a fixed number are its maximal proper divisors.
+Um elemento é maximal quando não existe elemento estritamente maior. Maximal não significa maior: uma ordem parcial pode ter vários elementos maximais que são incomparáveis. Na ordem de divisibilidade sobre os inteiros positivos, os elementos maximais abaixo de um número fixado são os seus divisores próprios maximais.
 
-Zorn's lemma says that if every chain has an upper bound, then a maximal element exists. The hypothesis is checked chain by chain, which is often easier than constructing a maximal element directly. The lemma is equivalent to the axiom of choice in the usual foundations.
+O lema de Zorn diz que, se toda cadeia tem uma cota superior, então existe um elemento maximal. A hipótese é verificada cadeia por cadeia, o que costuma ser mais fácil do que construir diretamente um elemento maximal. O lema é equivalente ao axioma da escolha nos fundamentos usuais.
 
-## An application
+## Uma aplicação
 
-A typical application builds a maximal object by taking the union of a chain of smaller objects. If the union remains inside the class under study, the chain has an upper bound and the lemma supplies a maximal member. This pattern proves the existence of maximal ideals, bases and maximal independent sets.
+Uma aplicação típica constrói um objeto maximal tomando a união de uma cadeia de objetos menores. Se a união permanece dentro da classe em estudo, a cadeia tem uma cota superior e o lema fornece um membro maximal. Esse padrão demonstra a existência de ideais maximais, bases e conjuntos independentes maximais.
 
-To use the lemma safely, verify that the union of an arbitrary chain still satisfies every required property. A union of nested independent sets is independent, while a union of nested finite sets can be infinite. The verification step is where most proofs succeed or fail.
+Para usar o lema com segurança, verifique que a união de uma cadeia arbitrária ainda satisfaz todas as propriedades exigidas. Uma união de conjuntos independentes encaixados é independente, enquanto uma união de conjuntos finitos encaixados pode ser infinita. A etapa de verificação é onde a maioria das demonstrações tem êxito ou falha.

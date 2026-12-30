@@ -1,29 +1,29 @@
 [
   {
-    "label": "MIMO channel model and SVD decomposition",
-    "section": "MIMO channel model and SVD decomposition",
+    "label": "Modelo de canal MIMO e decomposição SVD",
+    "section": "Modelo de canal MIMO e decomposição SVD",
     "subgoals": [
-      "State the definition and hypotheses for MIMO channel model and SVD decomposition",
-      "Work through the derivation or bound in MIMO channel model and SVD decomposition",
-      "Apply MIMO channel model and SVD decomposition to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do modelo de canal MIMO e da decomposição SVD",
+      "Desenvolver a dedução ou o limitante no modelo de canal MIMO e na decomposição SVD",
+      "Aplicar o modelo de canal MIMO e a decomposição SVD a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Capacity with channel state information at receiver",
-    "section": "Capacity with channel state information at receiver",
+    "label": "Capacidade com informação de estado do canal no receptor",
+    "section": "Capacidade com informação de estado do canal no receptor",
     "subgoals": [
-      "State the definition and hypotheses for Capacity with channel state information at receiver",
-      "Work through the derivation or bound in Capacity with channel state information at receiver",
-      "Apply Capacity with channel state information at receiver to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da capacidade com informação de estado do canal no receptor",
+      "Desenvolver a dedução ou o limitante na capacidade com informação de estado do canal no receptor",
+      "Aplicar a capacidade com informação de estado do canal no receptor a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Beamforming, multiplexing and rank limits",
-    "section": "Beamforming, multiplexing and rank limits",
+    "label": "Formação de feixe, multiplexação e limites de posto",
+    "section": "Formação de feixe, multiplexação e limites de posto",
     "subgoals": [
-      "State the definition and hypotheses for Beamforming, multiplexing and rank limits",
-      "Work through the derivation or bound in Beamforming, multiplexing and rank limits",
-      "Apply Beamforming, multiplexing and rank limits to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da formação de feixe, multiplexação e limites de posto",
+      "Desenvolver a dedução ou o limitante na formação de feixe, multiplexação e limites de posto",
+      "Aplicar a formação de feixe, multiplexação e limites de posto a um exemplo finito concreto"
     ]
   }
 ]

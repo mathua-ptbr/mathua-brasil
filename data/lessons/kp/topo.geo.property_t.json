@@ -1,29 +1,29 @@
 [
   {
-    "label": "Abelian groups",
-    "section": "Abelian groups",
+    "label": "Grupos abelianos",
+    "section": "Grupos abelianos",
     "subgoals": [
-      "Recognise the failure",
-      "Check the line",
-      "Check the plane"
+      "Reconhecer a falha",
+      "Verificar a reta",
+      "Verificar o plano"
     ]
   },
   {
-    "label": "Finite groups",
-    "section": "Finite groups",
+    "label": "Grupos finitos",
+    "section": "Grupos finitos",
     "subgoals": [
-      "Average over the group",
-      "Check the trivial group",
-      "Compare with abelian groups"
+      "Fazer a média sobre o grupo",
+      "Verificar o grupo trivial",
+      "Comparar com grupos abelianos"
     ]
   },
   {
-    "label": "Higher rank",
-    "section": "Higher rank",
+    "label": "Posto superior",
+    "section": "Posto superior",
     "subgoals": [
-      "Recognise the lattice",
-      "Check rank three",
-      "Compare with a free group"
+      "Reconhecer o reticulado",
+      "Verificar o posto três",
+      "Comparar com um grupo livre"
     ]
   }
 ]

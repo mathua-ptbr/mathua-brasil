@@ -1,21 +1,21 @@
-# Critical points of smooth functions
+# Pontos críticos de funções suaves
 
-A critical point is where the derivative vanishes. For a Morse function the Hessian is nondegenerate, and each critical point carries an index.
+Um ponto crítico é onde a derivada se anula. Para uma função de Morse, a matriz hessiana é não degenerada, e cada ponto crítico carrega um índice.
 
-## The index
+## O índice
 
-The index of a nondegenerate critical point is the number of negative Hessian eigenvalues. A local maximum in dimension \(n\) has index \(n\).
+O índice de um ponto crítico não degenerado é o número de autovalores negativos da matriz hessiana. Um máximo local em dimensão \(n\) tem índice \(n\).
 
-## Height on the sphere
+## Altura na esfera
 
-The height function on the round sphere has exactly two critical points, a maximum and a minimum. Both are nondegenerate, so the function is Morse.
+A função altura na esfera redonda tem exatamente dois pontos críticos, um máximo e um mínimo. Ambos são não degenerados, então a função é de Morse.
 
-## Morse data
+## Dados de Morse
 
-The number of critical points of index \(k\) is written \(m_k\). For the height function on \(S^n\), \(m_0 = m_n = 1\) and every other count is zero.
+O número de pontos críticos de índice \(k\) é escrito \(m_k\). Para a função altura em \(S^n\), \(m_0 = m_n = 1\) e todas as outras contagens são zero.
 
-To check your understanding, count negative eigenvalues, count the critical points and read the index counts.
+Para verificar sua compreensão, conte os autovalores negativos, conte os pontos críticos e leia as contagens de índices.
 
-Critical points carry an index that matches the homology.
+Os pontos críticos carregam um índice que corresponde à homologia.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

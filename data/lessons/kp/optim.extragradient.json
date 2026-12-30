@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two evaluations",
-    "section": "The two evaluations",
+    "label": "Duas avaliações",
+    "section": "As duas avaliações",
     "subgoals": [
-      "Compute the current gradient",
-      "Form the trial point",
-      "Recompute at the trial point"
+      "Calcular o gradiente atual",
+      "Formar o ponto de teste",
+      "Recalcular no ponto de teste"
     ]
   },
   {
-    "label": "Stability argument",
-    "section": "The stability argument",
+    "label": "Argumento de estabilidade",
+    "section": "O argumento de estabilidade",
     "subgoals": [
-      "Assume a monotone operator",
-      "Remove the rotational overshoot",
-      "Keep a step below the Lipschitz bound"
+      "Supor um operador monótono",
+      "Remover o excesso rotacional",
+      "Manter um passo abaixo do limite de Lipschitz"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Pay two evaluations",
-      "Store one trial point",
-      "Compare with optimistic variants"
+      "Pagar duas avaliações",
+      "Armazenar um ponto de teste",
+      "Comparar com variantes otimistas"
     ]
   }
 ]

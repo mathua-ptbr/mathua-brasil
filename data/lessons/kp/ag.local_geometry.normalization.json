@@ -1,29 +1,29 @@
 [
   {
-    "label": "Integral closure and finite birational normalization",
-    "section": "Definitions and hypotheses",
+    "label": "Fecho integral e normalização birracional finita",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define integral elements and the integral closure of a coordinate ring",
-      "Explain why normalization preserves the function field",
-      "Identify the number of points over a singular point with branches"
+      "Definir elementos integrais e o fecho integral de um anel de coordenadas",
+      "Explicar por que a normalização preserva o corpo de funções",
+      "Identificar o número de pontos sobre um ponto singular com ramos"
     ]
   },
   {
-    "label": "Smoothness of normalized curves and genus drop",
-    "section": "Theorem and proof",
+    "label": "Suavidade de curvas normalizadas e queda do gênero",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State finiteness and birationality of normalization for curves",
-      "Use delta invariants to relate arithmetic and geometric genus",
-      "Show normal curve local rings are discrete valuation rings"
+      "Enunciar a finitude e a birracionalidade da normalização para curvas",
+      "Usar invariantes delta para relacionar o gênero aritmético e o geométrico",
+      "Mostrar que os anéis locais de uma curva normal são anéis de valoração discreta"
     ]
   },
   {
-    "label": "Cusp normalization by k[t] and node branch separation",
-    "section": "Worked example and failure modes",
+    "label": "Normalização da cúspide por k[t] e separação de ramos do nó",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Show t equals y over x is integral over k[t^2,t^3]",
-      "Describe the normalization map t maps to (t^2,t^3)",
-      "Compare the bijective cusp normalization with the two-branch node normalization"
+      "Mostrar que t igual a y sobre x é integral sobre k[t^2,t^3]",
+      "Descrever a aplicação de normalização t leva a (t^2,t^3)",
+      "Comparar a normalização bijetiva da cúspide com a normalização do nó de dois ramos"
     ]
   }
 ]

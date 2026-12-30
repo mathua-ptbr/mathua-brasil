@@ -1,29 +1,29 @@
 [
   {
-    "label": "Global extrema on intervals",
-    "section": "Global maximum and minimum points",
+    "label": "Extremos globais em intervalos",
+    "section": "Pontos de máximo e mínimo globais",
     "subgoals": [
-      "Contrast global vs local extrema",
-      "List interior critical points",
-      "Add the interval endpoints"
+      "Contrastar extremos globais e locais",
+      "Listar os pontos críticos interiores",
+      "Adicionar as extremidades do intervalo"
     ]
   },
   {
-    "label": "Local vs global comparison",
-    "section": "Local maximum and minimum points",
+    "label": "Comparação entre locais e globais",
+    "section": "Pontos de máximo e mínimo locais",
     "subgoals": [
-      "Evaluate f at every candidate",
-      "Take largest and smallest values",
-      "Check x^2-4x on [0,3]"
+      "Calcular o valor de f em cada candidato",
+      "Tomar o maior e o menor valor",
+      "Verificar x^2-4x em [0,3]"
     ]
   },
   {
-    "label": "Worked global extrema",
-    "section": "Example 1",
+    "label": "Extremos globais resolvidos",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Evaluate the worked -x^2+4x at endpoints and critical point",
-      "Compare critical values with endpoints",
-      "Confirm -x^2+4x peaks at x = 2 on [0,3]"
+      "Calcular o valor de -x^2+4x nas extremidades e no ponto crítico",
+      "Comparar os valores críticos com os das extremidades",
+      "Confirmar que -x^2+4x atinge o máximo em x = 2 em [0,3]"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find a basic solution",
-    "section": "Finding a basic solution",
+    "label": "Encontrar uma solução básica",
+    "section": "Encontrando uma solução básica",
     "subgoals": [
-      "choose a square column set",
-      "set other variables to zero",
-      "solve the square system"
+      "escolher um conjunto de colunas quadrado",
+      "igualar as outras variáveis a zero",
+      "resolver o sistema quadrado"
     ]
   },
   {
-    "label": "Test feasibility",
-    "section": "Testing feasibility",
+    "label": "Testar a viabilidade",
+    "section": "Testando a viabilidade",
     "subgoals": [
-      "check non-negativity",
-      "keep non-basic variables at zero",
-      "separate solving from feasibility"
+      "verificar a não negatividade",
+      "manter as variáveis não básicas em zero",
+      "separar a resolução da viabilidade"
     ]
   },
   {
-    "label": "Count bases",
-    "section": "Counting possible bases",
+    "label": "Contar bases",
+    "section": "Contando as bases possíveis",
     "subgoals": [
-      "use a binomial coefficient",
-      "identify rows and columns",
-      "explain why enumeration is limited"
+      "usar um coeficiente binomial",
+      "identificar linhas e colunas",
+      "explicar por que a enumeração é limitada"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The five lemma
+# O lema dos cinco
 
-The five lemma says that in a commutative diagram with exact rows, four isomorphisms force the fifth. It is the standard shortcut for proving that an induced map is an isomorphism.
+O lema dos cinco diz que, em um diagrama comutativo com linhas exatas, quatro isomorfismos forçam o quinto. É o atalho padrão para provar que uma aplicação induzida é um isomorfismo.
 
-## The shape
+## A forma
 
-The diagram has five columns. Two exact rows and five vertical maps form the setting of the lemma.
+O diagrama tem cinco colunas. Duas linhas exatas e cinco aplicações verticais formam o cenário do lema.
 
-## The hypothesis
+## A hipótese
 
-Four of the five vertical maps must be isomorphisms. The two outer ones and the two adjacent to the middle are enough.
+Quatro das cinco aplicações verticais devem ser isomorfismos. As duas externas e as duas adjacentes à do meio já bastam.
 
-## The conclusion
+## A conclusão
 
-The middle vertical map is then an isomorphism. The lemma is applied most often to a map of long exact sequences induced by a continuous map.
+A aplicação vertical do meio é, então, um isomorfismo. O lema é aplicado com mais frequência a uma aplicação de sequências exatas longas induzida por uma aplicação contínua.
 
-To check your understanding, count the columns, count the assumed isomorphisms and conclude the middle map.
+Para verificar sua compreensão, conte as colunas, conte os isomorfismos supostos e conclua a aplicação do meio.
 
-Four known isomorphisms determine the fifth.
+Quatro isomorfismos conhecidos determinam o quinto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adjoint domains and the Cayley transform",
-    "section": "Adjoint domains and the Cayley transform",
+    "label": "Domínios do adjunto e a transformada de Cayley",
+    "section": "Domínios do adjunto e a transformada de Cayley",
     "subgoals": [
-      "Compute the adjoint domain D(T*) and boundary form of a symmetric differential operator",
-      "Relate closedness of Ran(T - zI) to the lower norm bound ||(T - zI)psi|| >= |Im z| ||psi||",
-      "Construct the Cayley transform isometry V = (T - iI)(T + iI)^(-1)"
+      "Calcular o domínio do adjunto D(T*) e a forma de fronteira de um operador diferencial simétrico",
+      "Relacionar a fechamento de Ran(T - zI) à cota inferior da norma ||(T - zI)psi|| >= |Im z| ||psi||",
+      "Construir a isometria da transformada de Cayley V = (T - iI)(T + iI)^(-1)"
     ]
   },
   {
-    "label": "Deficiency indices and von Neumann's criterion",
-    "section": "Deficiency indices and von Neumann's criterion",
+    "label": "Índices de deficiência e o critério de von Neumann",
+    "section": "Índices de deficiência e o critério de von Neumann",
     "subgoals": [
-      "Solve T* phi = +/- i phi in L^2 to compute the deficiency indices (n_+, n_-)",
-      "Classify a symmetric operator as essentially self-adjoint, extendable or non-extendable from (n_+, n_-)",
-      "Use the first von Neumann decomposition to compute codimensions inside D(T*)"
+      "Resolver T* phi = +/- i phi em L^2 para calcular os índices de deficiência (n_+, n_-)",
+      "Classificar um operador simétrico como essencialmente autoadjunto, extensível ou não extensível a partir de (n_+, n_-)",
+      "Usar a primeira decomposição de von Neumann para calcular codimensões dentro de D(T*)"
     ]
   },
   {
-    "label": "Parameterizing self-adjoint extensions by U(n)",
-    "section": "Parameterizing self-adjoint extensions by U(n)",
+    "label": "Parametrizando extensões autoadjuntas por U(n)",
+    "section": "Parametrização das extensões autoadjuntas por U(n)",
     "subgoals": [
-      "Compute the real dimension n^2 of the unitary family U(n) of self-adjoint extensions",
-      "Match unitary maps U: K_+ -> K_- to explicit boundary conditions on intervals and half-lines",
-      "Verify why unequal deficiency indices on (0, infinity) obstruct unitary momentum translations"
+      "Calcular a dimensão real n^2 da família unitária U(n) de extensões autoadjuntas",
+      "Associar aplicações unitárias U: K_+ -> K_- a condições de fronteira explícitas em intervalos e semirretas",
+      "Verificar por que índices de deficiência desiguais em (0, infinito) impedem translações unitárias do momento"
     ]
   }
 ]

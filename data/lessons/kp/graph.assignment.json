@@ -1,29 +1,29 @@
 [
   {
-    "label": "Permutations",
-    "section": "Permutations",
+    "label": "Permutações",
+    "section": "Permutações",
     "subgoals": [
-      "State the governing relation for the assignment problem",
-      "Identify the quantities in the permutations step",
-      "Carry out the permutations computation"
+      "Enunciar a relação que rege o problema de designação",
+      "Identificar as grandezas na etapa de permutações",
+      "Realizar o cálculo das permutações"
     ]
   },
   {
-    "label": "The optimum",
-    "section": "The optimum",
+    "label": "O ótimo",
+    "section": "O ótimo",
     "subgoals": [
-      "State the governing relation for the assignment problem",
-      "Identify the quantities in the the optimum step",
-      "Carry out the the optimum computation"
+      "Enunciar a relação que rege o problema de designação",
+      "Identificar as grandezas na etapa do ótimo",
+      "Realizar o cálculo do ótimo"
     ]
   },
   {
-    "label": "Checking a candidate",
-    "section": "Checking a candidate",
+    "label": "Verificação de um candidato",
+    "section": "Verificando um candidato",
     "subgoals": [
-      "State the governing relation for the assignment problem",
-      "Identify the quantities in the checking a candidate step",
-      "Carry out the checking a candidate computation"
+      "Enunciar a relação que rege o problema de designação",
+      "Identificar as grandezas na etapa de verificação de um candidato",
+      "Realizar o cálculo da verificação de um candidato"
     ]
   }
 ]

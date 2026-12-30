@@ -1,54 +1,54 @@
-# Electric field and field lines
+# Campo elétrico e linhas de campo
 
-Rather than treating electrostatic interaction as instantaneous action at a distance, electromagnetism describes every charge distribution as creating a vector electric field throughout surrounding space. A test charge placed at any point responds locally to the field value at that location. Field lines provide a geometric map of this vector field: their tangent gives the direction of the force on a positive charge; their local density indicates field magnitude. In electrostatics, field lines originate on positive charges, terminate on negative charges or extend to infinity without ever crossing or forming closed loops.
+Em vez de tratar a interação eletrostática como ação instantânea à distância, o eletromagnetismo descreve toda distribuição de cargas como criadora de um campo elétrico vetorial em todo o espaço ao redor. Uma carga de prova colocada em qualquer ponto responde localmente ao valor do campo naquele ponto. As linhas de campo fornecem um mapa geométrico desse campo vetorial: sua tangente dá a direção da força sobre uma carga positiva; sua densidade local indica o módulo do campo. Na eletrostática, as linhas de campo originam-se em cargas positivas, terminam em cargas negativas ou se estendem ao infinito sem nunca se cruzarem ou formarem laços fechados.
 
-## Point-charge electric field strength
+## Intensidade do campo elétrico de uma carga puntiforme
 
-A single source charge $q$ located at position $\mathbf{r}'$ establishes an electric field at observation point $\mathbf{r}$ given by
+Uma única carga fonte $q$ localizada na posição $\mathbf{r}'$ estabelece um campo elétrico no ponto de observação $\mathbf{r}$ dado por
 $$\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\frac{q}{|\mathbf{r} - \mathbf{r}'|^2}\hat{\mathbf{R}}, \qquad \hat{\mathbf{R}} = \frac{\mathbf{r} - \mathbf{r}'}{|\mathbf{r} - \mathbf{r}'|}.$$
-For $q > 0$ the field points radially outward; for $q < 0$ it points radially inward. Superposition lets us compute the field of $N$ point charges as $\mathbf{E}(\mathbf{r}) = \sum_{i=1}^N \mathbf{E}_i(\mathbf{r})$.
+Para $q > 0$ o campo aponta radialmente para fora; para $q < 0$ aponta radialmente para dentro. A superposição permite calcular o campo de $N$ cargas puntiformes como $\mathbf{E}(\mathbf{r}) = \sum_{i=1}^N \mathbf{E}_i(\mathbf{r})$.
 
-## Test-charge force and acceleration in a uniform field
+## Força e aceleração de uma carga de prova em um campo uniforme
 
-Once $\mathbf{E}(\mathbf{r})$ is known, the electrostatic force on a particle of charge $q_0$ and mass $m$ placed at $\mathbf{r}$ is $\mathbf{F} = q_0 \mathbf{E}(\mathbf{r})$. Inside a uniform field $\mathbf{E} = E_0 \hat{\mathbf{x}}$ where non-electric forces are negligible, Newton's second law gives constant acceleration
+Uma vez conhecido $\mathbf{E}(\mathbf{r})$, a força eletrostática sobre uma partícula de carga $q_0$ e massa $m$ colocada em $\mathbf{r}$ é $\mathbf{F} = q_0 \mathbf{E}(\mathbf{r})$. Dentro de um campo uniforme $\mathbf{E} = E_0 \hat{\mathbf{x}}$ em que forças não elétricas são desprezíveis, a segunda lei de Newton fornece aceleração constante
 $$a_x = \frac{q_0 E_0}{m}.$$
-A positive charge accelerates along $\mathbf{E}$, whereas a negative charge such as an electron accelerates opposite to $\mathbf{E}$.
+Uma carga positiva acelera ao longo de $\mathbf{E}$, enquanto uma carga negativa, como um elétron, acelera em sentido oposto a $\mathbf{E}$.
 
-## Electric field of a finite charged ring on axis
+## Campo elétrico de um anel carregado finito no eixo
 
-Continuous charge distributions replace discrete sums with integrals over linear density $\lambda$, surface density $\sigma$ or volume density $\rho$. For a thin ring of radius $R$ carrying total uniform charge $Q$ in the $xy$-plane centered at the origin, symmetry cancels all radial field components at a point $(0, 0, z)$ on the $z$-axis, leaving only
+Distribuições contínuas de carga substituem somas discretas por integrais sobre densidade linear $\lambda$, densidade superficial $\sigma$ ou densidade volumétrica $\rho$. Para um anel fino de raio $R$ carregando carga total uniforme $Q$ no plano $xy$ centrado na origem, a simetria cancela todas as componentes radiais do campo em um ponto $(0, 0, z)$ sobre o eixo $z$, restando apenas
 $$E_z(z) = \frac{1}{4\pi\varepsilon_0}\frac{Q z}{(z^2 + R^2)^{3/2}}.$$
 
-## Definition
+## Definição
 
-The electric field at point $\mathbf{r}$ is defined operationally as the limiting force per unit test charge:
+O campo elétrico no ponto $\mathbf{r}$ é definido operacionalmente como a força limite por unidade de carga de prova:
 $$\mathbf{E}(\mathbf{r}) = \lim_{q_0 \to 0} \frac{\mathbf{F}(\mathbf{r})}{q_0}.$$
-Its SI unit is newton per coulomb ($\text{N/C}$), identically equal to volt per meter ($\text{V/m}$), with dimensions $\text{M}\cdot\text{L}\cdot\text{T}^{-3}\cdot\text{I}^{-1}$. The limit $q_0 \to 0$ ensures that the probe charge does not redistribute the source charges producing the field. In Cartesian coordinates $(x, y, z)$, field components satisfy $F_i = q_0 E_i$ for each axis $i \in \{x, y, z\}$.
+Sua unidade no SI é newton por coulomb ($\text{N/C}$), identicamente igual a volt por metro ($\text{V/m}$), com dimensões $\text{M}\cdot\text{L}\cdot\text{T}^{-3}\cdot\text{I}^{-1}$. O limite $q_0 \to 0$ garante que a carga de prova não redistribua as cargas fonte que produzem o campo. Em coordenadas cartesianas $(x, y, z)$, as componentes do campo satisfazem $F_i = q_0 E_i$ para cada eixo $i \in \{x, y, z\}$.
 
-## Derivation
+## Dedução
 
-Partition a uniformly charged ring of radius $R$ and linear charge density $\lambda = Q/(2\pi R)$ into infinitesimal arcs of length $ds = R\,d\phi$ carrying charge $dq = \lambda\,ds$. Each element lies at distance $r = \sqrt{z^2 + R^2}$ from the axial point $(0, 0, z)$ and contributes field magnitude $dE = k_e\,dq/(z^2 + R^2)$. Because every arc element at angle $\phi$ pairs with an opposite element at $\phi + \pi$, horizontal components perpendicular to the axis cancel identically. The axial component is $dE_z = dE\cos\alpha$, where $\cos\alpha = z/\sqrt{z^2 + R^2}$. Integrating $\phi$ from 0 to $2\pi$ multiplies by $2\pi R$ and yields
+Divida um anel uniformemente carregado de raio $R$ e densidade linear de carga $\lambda = Q/(2\pi R)$ em arcos infinitesimais de comprimento $ds = R\,d\phi$ carregando carga $dq = \lambda\,ds$. Cada elemento está à distância $r = \sqrt{z^2 + R^2}$ do ponto axial $(0, 0, z)$ e contribui com módulo de campo $dE = k_e\,dq/(z^2 + R^2)$. Como cada elemento de arco no ângulo $\phi$ forma par com um elemento oposto em $\phi + \pi$, as componentes horizontais perpendiculares ao eixo se cancelam identicamente. A componente axial é $dE_z = dE\cos\alpha$, em que $\cos\alpha = z/\sqrt{z^2 + R^2}$. Integrando $\phi$ de 0 a $2\pi$ multiplica-se por $2\pi R$ e obtém-se
 $$E_z(z) = \int_0^{2\pi} k_e \frac{\lambda R\,d\phi}{z^2 + R^2}\frac{z}{\sqrt{z^2 + R^2}} = \frac{k_e Q z}{(z^2 + R^2)^{3/2}}.$$
 
-## Worked example
+## Exemplo resolvido
 
-A thin circular ring of radius $R = 0.40\text{ m}$ carries uniform charge $Q = 5.0\,\mu\text{C}$. Find the axial electric field at $z = 0.30\text{ m}$ using $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$.
+Um anel circular fino de raio $R = 0,40\text{ m}$ carrega carga uniforme $Q = 5,0\,\mu\text{C}$. Encontre o campo elétrico axial em $z = 0,30\text{ m}$ usando $k_e = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$.
 
-1. Compute the slant distance: $\sqrt{z^2 + R^2} = \sqrt{0.30^2 + 0.40^2} = 0.50\text{ m}$, so $(z^2 + R^2)^{3/2} = (0.50)^3 = 0.125\text{ m}^3$.
-2. Substitute into the axial ring formula:
-$$E_z = (9 \times 10^9)\frac{(5.0 \times 10^{-6})(0.30)}{0.125} = \frac{1.35 \times 10^4}{0.125} = 1.08 \times 10^5\text{ N/C} = 108\text{ kN/C}.$$
-Unit check: $(\text{N}\cdot\text{m}^2/\text{C}^2)\cdot(\text{C}\cdot\text{m})/\text{m}^3 = \text{N/C}$. Because $Q > 0$ and $z > 0$, the field points in the $+z$ direction.
+1. Calcule a distância oblíqua: $\sqrt{z^2 + R^2} = \sqrt{0,30^2 + 0,40^2} = 0,50\text{ m}$, logo $(z^2 + R^2)^{3/2} = (0,50)^3 = 0,125\text{ m}^3$.
+2. Substitua na fórmula do anel axial:
+$$E_z = (9 \times 10^9)\frac{(5,0 \times 10^{-6})(0,30)}{0,125} = \frac{1,35 \times 10^4}{0,125} = 1,08 \times 10^5\text{ N/C} = 108\text{ kN/C}.$$
+Verificação de unidades: $(\text{N}\cdot\text{m}^2/\text{C}^2)\cdot(\text{C}\cdot\text{m})/\text{m}^3 = \text{N/C}$. Como $Q > 0$ e $z > 0$, o campo aponta na direção $+z$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Ring center ($z \to 0$):** $E_z \to 0$ smoothly as radial pulls from all sides balance symmetrically.
-- **Far-field limit ($|z| \gg R$):** $(z^2 + R^2)^{3/2} \approx |z|^3$, so $E_z \approx k_e Q / z^2\,\operatorname{sgn}(z)$, recovering a point charge of total charge $Q$.
-- **Maximum axial field:** Differentiating $E_z(z)$ gives extrema at $z = \pm R/\sqrt{2}$, showing why field strength does not decrease monotonically from the center.
+- **Centro do anel ($z \to 0$):** $E_z \to 0$ suavemente, pois as atrações radiais de todos os lados se equilibram simetricamente.
+- **Limite de campo distante ($|z| \gg R$):** $(z^2 + R^2)^{3/2} \approx |z|^3$, logo $E_z \approx k_e Q / z^2\,\operatorname{sgn}(z)$, recuperando uma carga puntiforme de carga total $Q$.
+- **Campo axial máximo:** Derivando $E_z(z)$ obtêm-se extremos em $z = \pm R/\sqrt{2}$, mostrando por que a intensidade do campo não decresce monotonicamente a partir do centro.
 
-### Common mistake
+### Erro comum
 
-Assuming the electric field of a charged ring is strongest at its geometric center $z = 0$, or forgetting the geometric projection factor $\cos\alpha = z/\sqrt{z^2 + R^2}$ and writing $k_e Q / (z^2 + R^2)$ instead of $k_e Q z / (z^2 + R^2)^{3/2}$.
+Supor que o campo elétrico de um anel carregado é mais intenso em seu centro geométrico $z = 0$, ou esquecer o fator de projeção geométrica $\cos\alpha = z/\sqrt{z^2 + R^2}$ e escrever $k_e Q / (z^2 + R^2)$ em vez de $k_e Q z / (z^2 + R^2)^{3/2}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Coulomb's law and superposition of point charges and Triple integrals over a box. It provides the foundation for Gauss's law for electric flux, Electric potential and conservative electrostatic fields and Magnetic Lorentz force and cyclotron motion.
+Esta aula baseia-se na lei de Coulomb e na superposição de cargas puntiformes e em Integrais triplas sobre uma caixa. Ela fornece a base para a lei de Gauss para o fluxo elétrico, Potencial elétrico e campos eletrostáticos conservativos e Força magnética de Lorentz e movimento ciclotrônico.

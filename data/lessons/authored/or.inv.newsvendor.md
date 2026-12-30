@@ -1,50 +1,50 @@
-# Single-period newsvendor model and critical fractile
+# Modelo do jornaleiro de período único e fractil crítico
 
-The newsvendor model decides how many units of a perishable or single-season item to order before random demand is observed. Ordering too little forfeits profitable sales, while ordering too much leaves unsold units worth only salvage value. The optimal order quantity is the smallest quantity whose cumulative demand probability reaches the critical fractile of underage cost relative to total marginal mismatch cost.
+O modelo do jornaleiro decide quantas unidades de um item perecível ou de estação única pedir antes de observar a demanda aleatória. Pedir de menos deixa de ganhar vendas lucrativas, enquanto pedir demais deixa unidades não vendidas que valem apenas o valor de recuperação. A quantidade ótima de pedido é a menor quantidade cuja probabilidade acumulada de demanda atinge o fractil crítico do custo de falta em relação ao custo total de descompasso marginal.
 
-## Definition and notation
+## Definição e notação
 
-A single selling period has random demand $D$ with known distribution and cumulative distribution function $F$. The seller orders $Q$ units before demand is realized at unit cost $c$. Each unit sold earns price $p$ and each unsold unit is salvaged for $s$, with $u = p - c > 0$ as underage profit per unit and $o = c - s > 0$ as overage loss per unit. Profit for demand $D$ and order $Q$ is
+Um único período de venda tem demanda aleatória $D$ com distribuição conhecida e função de distribuição acumulada $F$. O vendedor pede $Q$ unidades antes de a demanda se realizar, a um custo unitário $c$. Cada unidade vendida rende preço $p$ e cada unidade não vendida é recuperada por $s$, com $u = p - c > 0$ como lucro por falta por unidade e $o = c - s > 0$ como perda por excesso por unidade. O lucro para demanda $D$ e pedido $Q$ é
 $$\Pi(Q,D) = p\min(Q,D) + s\max(Q-D,0) - cQ.$$
-The critical fractile is
+O fractil crítico é
 $$\frac{C_u}{C_u + C_o} = \frac{p - c}{(p - c) + (c - s)} = \frac{p - c}{p - s}.$$
-For continuous demand, $Q^*$ satisfies $F(Q^*) = (p-c)/(p-s)$. For discrete integer demand, $Q^*$ is the smallest integer $Q$ with $F(Q) \ge (p-c)/(p-s)$.
+Para demanda contínua, $Q^*$ satisfaz $F(Q^*) = (p-c)/(p-s)$. Para demanda discreta inteira, $Q^*$ é o menor inteiro $Q$ com $F(Q) \ge (p-c)/(p-s)$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The model assumes a single period with no replenishment, known demand distribution, constant unit cost, price and salvage value and linear shortage and excess costs. It assumes unmet demand is lost rather than backordered and that all unsold units receive salvage value $s$ with no disposal cost. It also assumes the seller is risk neutral and maximizes expected profit.
+O modelo assume um único período sem reabastecimento, distribuição de demanda conhecida, custo unitário, preço e valor de recuperação constantes e custos lineares de falta e excesso. Assume que a demanda não atendida é perdida em vez de ficar em espera e que todas as unidades não vendidas recebem valor de recuperação $s$ sem custo de descarte. Também assume que o vendedor é neutro ao risco e maximiza o lucro esperado.
 
-Consider increasing the order from $Q-1$ to $Q$. The extra unit earns $p - c$ if demand is at least $Q$ and loses $c - s$ if demand is at most $Q-1$ after salvage. The expected marginal profit is
+Considere aumentar o pedido de $Q-1$ para $Q$. A unidade extra rende $p - c$ se a demanda for pelo menos $Q$ e perde $c - s$ se a demanda for no máximo $Q-1$ após a recuperação. O lucro marginal esperado é
 $$\Delta(Q) = (p-c)\Pr(D \ge Q) - (c-s)\Pr(D \le Q-1).$$
-Expected profit increases while $\Delta(Q) > 0$. Rewriting with $\Pr(D \ge Q) = 1 - F(Q-1)$ shows that the threshold occurs when $F(Q-1) \le (p-c)/(p-s) \le F(Q)$. Thus the optimal discrete order quantity is the smallest $Q$ with $F(Q)$ at least the critical fractile.
+O lucro esperado aumenta enquanto $\Delta(Q) > 0$. Reescrevendo com $\Pr(D \ge Q) = 1 - F(Q-1)$, mostra-se que o limiar ocorre quando $F(Q-1) \le (p-c)/(p-s) \le F(Q)$. Assim, a quantidade ótima de pedido discreta é o menor $Q$ com $F(Q)$ pelo menos o fractil crítico.
 
-For discrete uniform demand on the integers $1,\dots,N$, each value has probability $1/N$. The expected overage cost per unit of overage cost $c_o$ is
+Para demanda uniforme discreta nos inteiros $1,\dots,N$, cada valor tem probabilidade $1/N$. O custo esperado de excesso por unidade de custo de excesso $c_o$ é
 $$c_o \mathbb{E}[(Q-D)^+] = c_o \sum_{d=1}^{Q} \frac{Q-d}{N} = c_o \frac{Q(Q-1)}{2N}.$$
-This formula is useful for checking the expected cost of leftover stock at a chosen order.
+Esta fórmula é útil para verificar o custo esperado do estoque remanescente em um pedido escolhido.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Compute underage profit $C_u = p-c$ and overage loss $C_o = c-s$, form the critical fractile $C_u/(C_u+C_o)$, then invert the demand CDF: for continuous demand solve $F(Q)=$ fractile, while for discrete demand find the smallest $Q$ whose cumulative probability is at least the fractile. Evaluate expected profit or expected mismatch cost at candidate quantities to confirm rounding.
+Calcule o lucro por falta $C_u = p-c$ e a perda por excesso $C_o = c-s$, forme o fractil crítico $C_u/(C_u+C_o)$ e então inverta a FDA da demanda: para demanda contínua resolva $F(Q)=$ fractil, enquanto para demanda discreta encontre o menor $Q$ cuja probabilidade acumulada seja pelo menos o fractil. Avalie o lucro esperado ou o custo esperado de descompasso nas quantidades candidatas para confirmar o arredondamento.
 
-Worked example. A retailer buys at cost $c = 8$, sells at price $p = 15$ and salvages unsold units at $s = 3$. Then $C_u = 15 - 8 = 7$ and $C_o = 8 - 3 = 5$, so the critical fractile is
-$$\frac{C_u}{C_u + C_o} = \frac{7}{7 + 5} = \frac{7}{12} \approx 0.5833.$$
-If demand is equally likely on integers 1 through 60, the optimal quantity is the smallest $Q$ with $Q/60 \ge 7/12$, namely
+Exemplo resolvido. Um varejista compra a um custo $c = 8$, vende a um preço $p = 15$ e recupera unidades não vendidas por $s = 3$. Então $C_u = 15 - 8 = 7$ e $C_o = 8 - 3 = 5$, de modo que o fractil crítico é
+$$\frac{C_u}{C_u + C_o} = \frac{7}{7 + 5} = \frac{7}{12} \approx 0,5833.$$
+Se a demanda é igualmente provável nos inteiros de 1 a 60, a quantidade ótima é o menor $Q$ com $Q/60 \ge 7/12$, ou seja,
 $$Q^* = \left\lceil 60 \times \frac{7}{12} \right\rceil = \left\lceil 35 \right\rceil = 35.$$
 
-If demand is uniform on 1 through 50, order quantity is 20 and overage cost is $c_o = 4$ per unsold unit, then expected leftover units are $20 \times 19/(2 \times 50) = 3.8$ and expected overage cost is $4 \times 3.8 = 15.20$.
+Se a demanda é uniforme de 1 a 50, a quantidade pedida é 20 e o custo de excesso é $c_o = 4$ por unidade não vendida, então as unidades remanescentes esperadas são $20 \times 19/(2 \times 50) = 3,8$ e o custo esperado de excesso é $4 \times 3,8 = 15,20$.
 
-## Counterexample
+## Contraexemplo
 
-If the salvage value exceeds the purchase cost, the overage "loss" $c-s$ becomes negative, so ordering an extra unit earns money even when demand is low. The critical ratio $(p-c)/(p-s)$ can exceed one and the standard formula no longer yields a finite interior order; the optimal order covers the maximum possible demand. Similarly, if price is below cost ($p \le c$), underage profit is nonpositive and the optimal order is zero rather than the fractile solution.
+Se o valor de recuperação excede o custo de compra, a "perda" por excesso $c-s$ torna-se negativa, de modo que pedir uma unidade extra rende dinheiro mesmo quando a demanda é baixa. A razão crítica $(p-c)/(p-s)$ pode exceder um e a fórmula padrão deixa de produzir um pedido interior finito; o pedido ótimo cobre a demanda máxima possível. De modo semelhante, se o preço está abaixo do custo ($p \le c$), o lucro por falta é não positivo e o pedido ótimo é zero em vez da solução do fractil.
 
-Another counterexample is using expected demand as the order quantity when costs are asymmetric. With $c=8$, $p=15$, $s=3$ and mean demand 30, the fractile is 0.5833, so a symmetric demand distribution with median near 30 may justify a quantity above the mean. Ordering exactly the mean ignores the asymmetric marginal tradeoff between underage and overage.
+Outro contraexemplo é usar a demanda esperada como quantidade de pedido quando os custos são assimétricos. Com $c=8$, $p=15$, $s=3$ e demanda média 30, o fractil é 0,5833, então uma distribuição de demanda simétrica com mediana próxima de 30 pode justificar uma quantidade acima da média. Pedir exatamente a média ignora o tradeoff marginal assimétrico entre falta e excesso.
 
-## Common mistakes
+## Erros comuns
 
-Students often confuse the critical fractile with the in-stock probability target or swap underage and overage costs. The numerator must be underage profit $p-c$ and the denominator is $p-s$, which equals $C_u + C_o$.
+Os estudantes frequentemente confundem o fractil crítico com a meta de probabilidade de estar em estoque ou trocam os custos de falta e excesso. O numerador deve ser o lucro por falta $p-c$ e o denominador é $p-s$, que é igual a $C_u + C_o$.
 
-A common discrete-demand error uses $F(Q-1)$ instead of the smallest $Q$ with $F(Q)$ meeting the fractile and forgets to round upward. In continuous demand, students plug the fractile into the demand distribution as a quantity rather than inverting the CDF to find the quantile. Finally, omitting salvage from the denominator underprices overage cost.
+Um erro comum em demanda discreta usa $F(Q-1)$ em vez do menor $Q$ com $F(Q)$ atingindo o fractil e esquece de arredondar para cima. Em demanda contínua, os estudantes substituem o fractil na distribuição de demanda como uma quantidade em vez de inverter a FDA para encontrar o quantil. Por fim, omitir o valor de recuperação do denominador subestima o custo de excesso.
 
-## Related concepts
+## Conceitos relacionados
 
-The newsvendor model is a stochastic inventory optimization problem built on expected value and calculus or finite differences. Its critical fractile reappears in base-stock policies, continuous-review safety stock and multi-echelon service-level targets, while risk pooling changes the demand distribution but not the fractile logic.
+O modelo do jornaleiro é um problema de otimização estocástica de estoque construído sobre valor esperado e cálculo ou diferenças finitas. Seu fractil crítico reaparece em políticas de estoque base, estoque de segurança em revisão contínua e metas de nível de serviço multi-echelon, enquanto o agrupamento de riscos altera a distribuição de demanda, mas não a lógica do fractil.

@@ -1,17 +1,17 @@
-# Initial and final value theorems
+# Teoremas do valor inicial e final
 
-The initial and final value theorems read limiting values of a time function from its Laplace transform.
+Os teoremas do valor inicial e final leem valores limites de uma função do tempo a partir de sua transformada de Laplace.
 
-## Read the initial value
+## Ler o valor inicial
 
-The initial value is the limit of s times the transform as s tends to infinity. The limit must exist for the theorem to apply. A transform with a polynomial numerator of lower degree gives zero.
+O valor inicial é o limite de s vezes a transformada quando s tende ao infinito. O limite deve existir para que o teorema se aplique. Uma transformada com numerador polinomial de grau menor dá zero.
 
-## Read the final value
+## Ler o valor final
 
-The final value is the limit of s times the transform as s tends to zero. All poles of the transform must lie in the open left half-plane. A pole on the imaginary axis or in the right half-plane makes the final value theorem invalid.
+O valor final é o limite de s vezes a transformada quando s tende a zero. Todos os polos da transformada devem estar no semiplano esquerdo aberto. Um polo sobre o eixo imaginário ou no semiplano direito torna o teorema do valor final inválido.
 
-## Check the limit conditions
+## Verificar as condições de limite
 
-Verify that the time function has a limit and that the poles satisfy the stability condition. The theorems give a quick check but not a substitute for the inverse transform. A failed hypothesis is the usual reason for a wrong answer.
+Verifique que a função do tempo tem limite e que os polos satisfazem a condição de estabilidade. Os teoremas fornecem uma verificação rápida, mas não substituem a transformada inversa. Uma hipótese não satisfeita é a razão usual de uma resposta errada.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

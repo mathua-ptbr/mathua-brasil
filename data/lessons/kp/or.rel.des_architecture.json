@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discrete-event simulation clock and event calendar",
-    "section": "Definition and notation",
+    "label": "Relógio de simulação de eventos discretos e calendário de eventos",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define simulation clock, event list records and next-event time advance",
-      "Write deterministic arrival count floor(T/d) and superposed Poisson expected event count",
-      "Write FCFS second-customer completion time with max start rule"
+      "Definir relógio de simulação, registros da lista de eventos e avanço de tempo para o próximo evento",
+      "Escrever a contagem determinística de chegadas floor(T/d) e a contagem esperada de eventos de Poisson superpostos",
+      "Escrever o tempo de conclusão do segundo cliente em FCFS com a regra de início em max"
     ]
   },
   {
-    "label": "Event scheduling correctness and complexity",
-    "section": "Assumptions and derivation",
+    "label": "Correção e complexidade do agendamento de eventos",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Explain why next-event time advance is exact between event epochs",
-      "Derive floor(T/d) counting of positive multiples not exceeding horizon T",
-      "State priority-queue heap complexity and simultaneous-event tie-breaking requirement"
+      "Explicar por que o avanço de tempo para o próximo evento é exato entre épocas de eventos",
+      "Deduzir a contagem floor(T/d) de múltiplos positivos que não excedem o horizonte T",
+      "Enunciar a complexidade do heap de fila de prioridades e o requisito de desempate para eventos simultâneos"
     ]
   },
   {
-    "label": "Event simulation calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de simulação de eventos",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute deterministic arrival count by a simulation horizon",
-      "Calculate expected merged Poisson event count from rates and horizon",
-      "Compute FCFS completion time from two arrival times and service time"
+      "Calcular a contagem determinística de chegadas por um horizonte de simulação",
+      "Calcular a contagem esperada de eventos de Poisson combinados a partir das taxas e do horizonte",
+      "Calcular o tempo de conclusão em FCFS a partir de dois tempos de chegada e do tempo de serviço"
     ]
   }
 ]

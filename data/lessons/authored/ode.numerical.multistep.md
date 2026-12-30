@@ -1,17 +1,17 @@
-# Multistep methods
+# Métodos de múltiplos passos
 
-A multistep method uses several previous solution values to advance one step. Adams-Bashforth methods are explicit and Adams-Moulton methods are implicit.
+Um método de múltiplos passos usa vários valores anteriores da solução para avançar um passo. Os métodos de Adams-Bashforth são explícitos e os métodos de Adams-Moulton são implícitos.
 
-## Apply the multistep formula
+## Aplicar a fórmula de múltiplos passos
 
-The two-step Adams-Bashforth update is y next equals y plus h times three halves f sub n minus one half f sub n minus 1. The previous slope is stored from the last step. The formula is a weighted average of recent slopes.
+A atualização de Adams-Bashforth de dois passos é: y próximo é igual a y mais h vezes três meios f índice n menos um meio f índice n menos 1. A inclinação anterior é armazenada do último passo. A fórmula é uma média ponderada das inclinações recentes.
 
-## Determine the order
+## Determinar a ordem
 
-The order is the power of h in the leading local error term. Adams-Bashforth with k steps has order k. A higher order needs more history but gives a smaller error.
+A ordem é a potência de h no termo principal do erro local. Adams-Bashforth com k passos tem ordem k. Uma ordem mais alta exige mais histórico, mas fornece um erro menor.
 
-## Check zero stability
+## Verificar a estabilidade zero
 
-The roots of the first characteristic polynomial must lie inside or on the unit circle. A root outside the circle makes the method unstable. A double root on the circle also fails the strict stability test.
+As raízes do primeiro polinômio característico devem estar dentro ou sobre a circunferência unitária. Uma raiz fora da circunferência torna o método instável. Uma raiz dupla sobre a circunferência também reprova no teste de estabilidade estrita.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

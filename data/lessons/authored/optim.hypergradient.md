@@ -1,19 +1,19 @@
-# Hyperparameter gradients
+# Gradientes de hiperparâmetros
 
-A hypergradient differentiates a validation loss with respect to a regularisation strength or another hyperparameter. The derivative exists even though the hyperparameter never appears in the inner gradient directly.
+Um hipergradiente diferencia uma perda de validação em relação a uma força de regularização ou a outro hiperparâmetro. A derivada existe mesmo que o hiperparâmetro nunca apareça diretamente no gradiente interno.
 
-## The stationarity route
+## A rota da estacionariedade
 
-At the inner optimum the gradient of the training loss vanishes. Differentiating that identity with respect to the hyperparameter gives a linear system for the derivative of the weights, and the chain rule then gives the hypergradient.
+No ótimo interno, o gradiente da perda de treinamento se anula. Derivar essa identidade em relação ao hiperparâmetro fornece um sistema linear para a derivada dos pesos, e a regra da cadeia fornece então o hipergradiente.
 
-## The cost
+## O custo
 
-The linear system is the Hessian of the training loss, so one hypergradient needs one Hessian-vector product solve. Conjugate gradient handles the solve without forming the Hessian.
+O sistema linear é a matriz hessiana da perda de treinamento, de modo que um hipergradiente exige a resolução de um produto matriz hessiana-vetor. O método do gradiente conjugado resolve o sistema sem formar a matriz hessiana.
 
-## Why it beats grid search
+## Por que supera a busca em grade
 
-A hypergradient gives a direction, so the search follows the validation surface instead of sampling it. That matters when each inner training run is expensive and the hyperparameter count is large.
+Um hipergradiente fornece uma direção, de modo que a busca segue a superfície de validação em vez de amostrá-la. Isso importa quando cada execução de treinamento interno é cara e o número de hiperparâmetros é grande.
 
-To check your understanding, differentiate the stationarity identity, form a Hessian-vector product and follow the validation surface.
+Para verificar seu entendimento, derive a identidade de estacionariedade, forme um produto matriz hessiana-vetor e siga a superfície de validação.
 
-Hypergradients replace a grid over expensive retrainings with a derivative that reuses the inner solution.
+Os hipergradientes substituem uma grade sobre retreinamentos caros por uma derivada que reutiliza a solução interna.

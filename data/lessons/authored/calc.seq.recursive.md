@@ -1,21 +1,21 @@
-# Limits of recursive sequences
+# Limites de sequências recorrentes
 
-A recursive sequence is analysed by finding its fixed points and then proving the iteration approaches one. Monotonicity and boundedness usually supply the proof.
+Uma sequência recorrente é analisada encontrando seus pontos fixos e depois provando que a iteração se aproxima de um deles. A monotonicidade e a limitação geralmente fornecem a prova.
 
-## Halving
+## Divisão pela metade
 
-If \(x_{n+1}=x_{n}/2\), every step halves the distance to zero. Starting from \(k\), the number of steps needed to drop below one is the number of halvings that fit into \(k\).
+Se \(x_{n+1}=x_{n}/2\), cada passo reduz à metade a distância até zero. Partindo de \(k\), o número de passos necessários para cair abaixo de um é o número de divisões pela metade que cabem em \(k\).
 
-## Averaging
+## Média
 
-If \(x_{n+1}=(x_{n}+a)/2\), the limit solves \(x=(x+a)/2\). The fixed point is \(a\), so the sequence converges to the constant being averaged in.
+Se \(x_{n+1}=(x_{n}+a)/2\), o limite resolve \(x=(x+a)/2\). O ponto fixo é \(a\), então a sequência converge para a constante que está sendo usada na média.
 
-## A linear map
+## Uma aplicação linear
 
-If \(x_{n+1}=rx_{n}+c\) with \(|r|<1\), the limit is \(c/(1-r)\). For \(r=1/2\) the limit is \(2c\), twice the constant term.
+Se \(x_{n+1}=rx_{n}+c\) com \(|r|<1\), o limite é \(c/(1-r)\). Para \(r=1/2\) o limite é \(2c\), o dobro do termo constante.
 
-To check your understanding, halve repeatedly, solve the fixed-point equation and solve for the limit.
+Para verificar sua compreensão, divida pela metade repetidamente, resolva a equação do ponto fixo e determine o limite.
 
-Find the fixed point first, then prove the iteration reaches it.
+Encontre primeiro o ponto fixo, depois prove que a iteração o atinge.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a estabilizar, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um erro de sinal ou de ordem das operações, não uma aproximação.

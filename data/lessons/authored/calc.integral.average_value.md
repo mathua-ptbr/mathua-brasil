@@ -1,23 +1,23 @@
-# The average value of a function
+# O valor médio de uma função
 
-## Dividing by the width
+## Dividindo pela largura
 
-The average value of a continuous function on an interval is its integral divided by the interval's width:
+O valor médio de uma função contínua em um intervalo é a sua integral dividida pela largura do intervalo:
 
 \[
 f_{\text{avg}} = \frac{1}{b-a}\int_a^b f(x)\,dx.
 \]
 
-For a linear function on an interval starting at zero, that is the value at the interval's midpoint, which is a useful check on the formula.
+Para uma função afim em um intervalo que começa em zero, esse valor é o valor no ponto médio do intervalo, o que é uma verificação útil da fórmula.
 
-## What average means here
+## O que média significa aqui
 
-The integral is the area under the curve, and dividing by the width turns area into a height: the average value is the height of the rectangle that has the same base and the same area as the region under the curve. Nothing about the function's shape survives, only its average.
+A integral é a área sob a curva, e dividir pela largura transforma área em altura: o valor médio é a altura do retângulo que tem a mesma base e a mesma área que a região sob a curva. Nada da forma da função sobrevive, apenas a sua média.
 
-That reading explains why the average of a linear function is its midpoint value and why the average of a constant is the constant itself.
+Essa leitura explica por que a média de uma função afim é o seu valor no ponto médio e por que a média de uma função constante é a própria constante.
 
-## Using it
+## Usando isso
 
-The theorem that makes the average value useful is that a continuous function actually takes it somewhere on the interval. So an average speed is a speed that was attained, and an average temperature is a temperature that occurred.
+O teorema que torna o valor médio útil é que uma função contínua de fato assume esse valor em algum ponto do intervalo. Assim, uma velocidade média é uma velocidade que foi atingida, e uma temperatura média é uma temperatura que ocorreu.
 
-That is the mean value theorem for integrals, and it is why an average value is a fact about the function rather than only about its integral.
+Esse é o teorema do valor médio para integrais, e é por isso que um valor médio é um fato sobre a função, e não apenas sobre a sua integral.

@@ -1,48 +1,48 @@
 [
   {
-    "label": "The threshold",
-    "section": "The threshold",
+    "label": "O limiar",
+    "section": "O limiar",
     "subgoals": [
-      "Set the exponent above one for convergence",
-      "Recognise the harmonic boundary case",
-      "Use the integral test"
+      "Definir o expoente acima de um para a convergência",
+      "Reconhecer o caso limite da série harmônica",
+      "Usar o teste da integral"
     ],
     "visual": {
       "type": "calc.seriessum",
-      "title": "The exponent decides",
-      "caption": "At p = 2 the partial sums settle quickly toward π²/6. At p = 1 they do not settle at all, so the boundary sits exactly at one.",
+      "title": "O expoente decide",
+      "caption": "Em p = 2 as somas parciais se estabilizam rapidamente em direção a π²/6. Em p = 1 elas não se estabilizam de modo algum, então o limiar fica exatamente em um.",
       "params": {
         "kind": "p2",
         "terms": 20
       },
       "predict": {
-        "question": "Σ 1/k^p converges exactly when:",
+        "question": "Σ 1/k^p converge exatamente quando:",
         "options": [
           "p > 0",
           "p > 1",
           "p ≥ 0"
         ],
         "answer": 1,
-        "explain": "The integral test gives convergence for p > 1. The case p = 1 is the harmonic series, which diverges."
+        "explain": "O teste da integral dá convergência para p > 1. O caso p = 1 é a série harmônica, que diverge."
       }
     }
   },
   {
-    "label": "Why the boundary differs",
-    "section": "Why the boundary differs",
+    "label": "Por que o limiar é diferente",
+    "section": "Por que o caso-limite difere",
     "subgoals": [
-      "See the harmonic partial sums grow like a logarithm",
-      "Watch a steeper power settle",
-      "Separate shrinking from converging"
+      "Ver as somas parciais harmônicas crescerem como um logaritmo",
+      "Observar uma potência mais acentuada se estabilizar",
+      "Separar encolher de convergir"
     ]
   },
   {
-    "label": "Comparison and the tests",
-    "section": "Comparison and the tests",
+    "label": "Comparação e os testes",
+    "section": "Comparação e os testes",
     "subgoals": [
-      "Compare term by term",
-      "Use limit comparison for asymptotic rates",
-      "Read the verdict from the decay rate"
+      "Comparar termo a termo",
+      "Usar a comparação por limite para taxas assintóticas",
+      "Ler o veredito a partir da taxa de decaimento"
     ]
   }
 ]

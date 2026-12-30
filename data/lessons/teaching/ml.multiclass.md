@@ -1,19 +1,19 @@
-# Multiclass classification
+# Classificação multiclasse
 
-## Reducing to binary problems
+## Redução a problemas binários
 
-One-versus-rest trains one binary classifier per class, each separating that class from all the others. A problem with k classes therefore needs k classifiers.
+A estratégia um-contra-todos treina um classificador binário por classe, cada um separando aquela classe de todas as outras. Um problema com k classes, portanto, precisa de k classificadores.
 
-One-versus-one trains a classifier for every pair of classes. The number of pairs is k times k minus one divided by two, and a vote combines their predictions.
+A estratégia um-contra-um treina um classificador para cada par de classes. O número de pares é k vezes k menos um dividido por dois, e uma votação combina suas previsões.
 
-## Direct multiclass models
+## Modelos multiclasse diretos
 
-A softmax model produces one score per class and converts the scores into probabilities that sum to one. Training minimises the cross-entropy between the predicted distribution and the true class.
+Um modelo softmax produz uma pontuação por classe e converte as pontuações em probabilidades que somam um. O treinamento minimiza a entropia cruzada entre a distribuição prevista e a classe verdadeira.
 
-For n examples and k classes the score matrix has n times k entries, and the predicted label is the column with the largest score in each row.
+Para n exemplos e k classes, a matriz de pontuações tem n vezes k entradas, e o rótulo previsto é a coluna com a maior pontuação em cada linha.
 
-## Evaluation
+## Avaliação
 
-Accuracy alone can hide poor performance on rare classes. A confusion matrix records counts for every true and predicted pair, and per-class precision and recall are read from its rows and columns.
+A acurácia sozinha pode esconder um desempenho ruim em classes raras. Uma matriz de confusão registra as contagens para cada par de classe verdadeira e prevista, e a precisão e a revocação por classe são lidas em suas linhas e colunas.
 
-Macro averaging treats every class equally, while micro averaging weights each class by its number of examples. The two agree only when the classes are balanced.
+A média macro trata todas as classes igualmente, enquanto a média micro pondera cada classe pelo seu número de exemplos. As duas coincidem apenas quando as classes estão balanceadas.

@@ -1,19 +1,19 @@
-# AMSGrad and long-term memory
+# AMSGrad e memória de longo prazo
 
-Adam's second moment is a decaying average, so a single small gradient can shrink the denominator and produce a large step. AMSGrad keeps the maximum of the second moment instead.
+O segundo momento do Adam é uma média decrescente, então um único gradiente pequeno pode encolher o denominador e produzir um passo grande. O AMSGrad mantém o máximo do segundo momento em vez disso.
 
-## The maximum
+## O máximo
 
-The denominator uses the largest decayed second moment seen so far. It therefore never decreases, which prevents the step from growing after a quiet period.
+O denominador usa o maior segundo momento decrescido visto até agora. Ele, portanto, nunca diminui, o que impede que o passo cresça após um período de calmaria.
 
-## The consequence
+## A consequência
 
-Steps become non-increasing for a fixed gradient magnitude. Convergence analyses that fail for Adam in some settings hold for the maximum form, at the cost of a slower response to genuinely easier regions.
+Os passos tornam-se não crescentes para uma magnitude de gradiente fixa. Análises de convergência que falham para o Adam em alguns cenários valem para a forma com máximo, ao custo de uma resposta mais lenta a regiões genuinamente mais fáceis.
 
-## When it matters
+## Quando isso importa
 
-The difference is largest in adversarial or sparse settings where the gradient scale changes sharply. In smooth, well-scaled problems the two methods behave almost identically.
+A diferença é maior em cenários adversariais ou esparsos, nos quais a escala do gradiente muda bruscamente. Em problemas suaves e bem escalonados, os dois métodos se comportam de forma quase idêntica.
 
-To check your understanding, keep the largest second moment, make steps non-increasing and expect sparse settings.
+Para verificar seu entendimento, mantenha o maior segundo momento, torne os passos não crescentes e espere cenários esparsos.
 
-AMSGrad is a reminder that a decaying average can hide the largest scale a coordinate has seen, and that the choice of memory shape is part of the method.
+O AMSGrad é um lembrete de que uma média decrescente pode ocultar a maior escala que uma coordenada já viu, e que a escolha da forma da memória faz parte do método.

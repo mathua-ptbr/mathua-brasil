@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exact potential and unilateral deviations",
-    "section": "Exact potential and unilateral deviations",
+    "label": "Potencial exato e desvios unilaterais",
+    "section": "Potencial exato e desvios unilaterais",
     "subgoals": [
-      "Compute the cost change from a unilateral move in a congestion game",
-      "Relate unilateral cost changes to changes in the exact potential",
-      "Identify when a move reduces congestion cost"
+      "Calcular a variação de custo de um movimento unilateral em um jogo de congestionamento",
+      "Relacionar variações de custo unilaterais a variações no potencial exato",
+      "Identificar quando um movimento reduz o custo de congestionamento"
     ]
   },
   {
-    "label": "Congestion equilibria and social cost",
-    "section": "Congestion equilibria and social cost",
+    "label": "Equilíbrios de congestionamento e custo social",
+    "section": "Equilíbrios de congestionamento e custo social",
     "subgoals": [
-      "Compute total social cost in a congestion game",
-      "Check the unilateral deviation condition for a congestion equilibrium",
-      "Compare social cost with individual costs"
+      "Calcular o custo social total em um jogo de congestionamento",
+      "Verificar a condição de desvio unilateral para um equilíbrio de congestionamento",
+      "Comparar o custo social com os custos individuais"
     ]
   },
   {
-    "label": "Rosenthal's potential value",
-    "section": "Rosenthal's potential value",
+    "label": "Valor do potencial de Rosenthal",
+    "section": "Valor do potencial de Rosenthal",
     "subgoals": [
-      "Evaluate Rosenthal's potential for a linear latency congestion game",
-      "Distinguish the exact potential from total social cost",
-      "Use potential increases to prove convergence of better responses"
+      "Calcular o potencial de Rosenthal para um jogo de congestionamento com latência linear",
+      "Distinguir o potencial exato do custo social total",
+      "Usar aumentos do potencial para provar a convergência de melhores respostas"
     ]
   }
 ]

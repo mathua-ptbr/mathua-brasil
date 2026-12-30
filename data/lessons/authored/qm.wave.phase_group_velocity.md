@@ -1,46 +1,46 @@
-# Dispersion relations, phase velocity and group velocity
+# Relações de dispersão, velocidade de fase e velocidade de grupo
 
-A pure infinite sine wave carries no localized signal because it fills all space uniformly. Real pulses—water wave trains, optical fiber bits and quantum wave packets—are superpositions of many wavenumbers obeying a dispersion relation $\omega(k)$. Whenever $\omega(k)$ is not strictly linear in $k$, individual phase crests move at the phase velocity $v_p = \omega/k$ while the localized pulse envelope and its energy travel at the group velocity $v_g = \mathrm{d}\omega/\mathrm{d}k$. Deep-water waves, hollow waveguides, plasmas and free Schrodinger particles all exhibit distinct $v_p$ and $v_g$.
+Uma onda senoidal pura e infinita não carrega sinal localizado, pois preenche todo o espaço uniformemente. Pulsos reais — trens de ondas na água, bits em fibras ópticas e pacotes de onda quânticos — são superposições de muitos números de onda que obedecem a uma relação de dispersão $\omega(k)$. Sempre que $\omega(k)$ não é estritamente linear em $k$, as cristas de fase individuais se movem com a velocidade de fase $v_p = \omega/k$, enquanto o envelope do pulso localizado e sua energia viajam com a velocidade de grupo $v_g = \mathrm{d}\omega/\mathrm{d}k$. Ondas em águas profundas, guias de onda ocos, plasmas e partículas livres de Schrödinger exibem todos $v_p$ e $v_g$ distintos.
 
-## Dispersion relations across physical media
+## Relações de dispersão em diferentes meios físicos
 
-The function $\omega(k)$ encodes the medium's wave PDE. Nondispersive strings obey $\omega = ck$; deep-water gravity waves follow $\omega = \sqrt{gk}$; waveguides and Klein-Gordon fields obey $\omega = \sqrt{\omega_c^2 + c^2 k^2}$; nonrelativistic free matter waves obey $\omega = \hbar k^2/(2m)$.
+A função $\omega(k)$ codifica a EDP de onda do meio. Cordas não dispersivas obedecem $\omega = ck$; ondas gravitacionais em águas profundas seguem $\omega = \sqrt{gk}$; guias de onda e campos de Klein-Gordon obedecem $\omega = \sqrt{\omega_c^2 + c^2 k^2}$; ondas de matéria livre não relativísticas obedecem $\omega = \hbar k^2/(2m)$.
 
-## Phase velocity versus group velocity
+## Velocidade de fase versus velocidade de grupo
 
-Monochromatic crests advance at $v_p(k) = \omega(k)/k$ while the packet envelope travels at $v_g(k) = \mathrm{d}\omega/\mathrm{d}k$. For deep-water waves $v_g = \frac{1}{2}v_p$ so crests emerge at the rear and vanish at the front. For a free quantum particle, $v_g = \hbar k/m = 2 v_p$ matches the classical speed $p/m$.
+Cristas monocromáticas avançam com $v_p(k) = \omega(k)/k$, enquanto o envelope do pacote viaja com $v_g(k) = \mathrm{d}\omega/\mathrm{d}k$. Para ondas em águas profundas, $v_g = \frac{1}{2}v_p$, de modo que as cristas surgem na parte traseira e desaparecem na frente. Para uma partícula quântica livre, $v_g = \hbar k/m = 2 v_p$ coincide com a velocidade clássica $p/m$.
 
-## Optical dispersion and refractive index
+## Dispersão óptica e índice de refração
 
-In a dielectric with refractive index $n(\omega)$, $k(\omega) = n(\omega)\omega/c$ gives $v_p = c/n$ and $v_g = c/n_g$ with group index $n_g = n + \omega\,\mathrm{d}n/\mathrm{d}\omega = n - \lambda\,\mathrm{d}n/\mathrm{d}\lambda$. Normal dispersion ($\mathrm{d}n/\mathrm{d}\omega > 0$) yields $v_g < v_p$; anomalous dispersion ($\mathrm{d}n/\mathrm{d}\omega < 0$) raises $v_g$ above $v_p$.
+Em um dielétrico com índice de refração $n(\omega)$, $k(\omega) = n(\omega)\omega/c$ fornece $v_p = c/n$ e $v_g = c/n_g$, com índice de grupo $n_g = n + \omega\,\mathrm{d}n/\mathrm{d}\omega = n - \lambda\,\mathrm{d}n/\mathrm{d}\lambda$. Dispersão normal ($\mathrm{d}n/\mathrm{d}\omega > 0$) resulta em $v_g < v_p$; dispersão anômala ($\mathrm{d}n/\mathrm{d}\omega < 0$) eleva $v_g$ acima de $v_p$.
 
-## Definition
+## Definição
 
-For a differentiable dispersion relation $\omega(k)$ relating angular frequency $\omega$ ($\mathrm{rad/s}$, dimension $T^{-1}$) to wavenumber $k > 0$ ($\mathrm{rad/m}$, dimension $L^{-1}$), phase velocity and group velocity ($\mathrm{m/s}$, dimension $L T^{-1}$) are
+Para uma relação de dispersão diferenciável $\omega(k)$ que relaciona a frequência angular $\omega$ ($\mathrm{rad/s}$, dimensão $T^{-1}$) ao número de onda $k > 0$ ($\mathrm{rad/m}$, dimensão $L^{-1}$), a velocidade de fase e a velocidade de grupo ($\mathrm{m/s}$, dimensão $L T^{-1}$) são
 $$v_p(k) = \frac{\omega(k)}{k}, \qquad v_g(k) = \frac{\mathrm{d}\omega}{\mathrm{d}k}.$$
-For power-law dispersion $\omega = \alpha k^p$, $v_g/v_p = p$. In dispersive optics, $n_g = n + \omega\,\mathrm{d}n/\mathrm{d}\omega$ (dimensionless) and $v_g = c/n_g$.
+Para dispersão de lei de potência $\omega = \alpha k^p$, $v_g/v_p = p$. Em óptica dispersiva, $n_g = n + \omega\,\mathrm{d}n/\mathrm{d}\omega$ (adimensional) e $v_g = c/n_g$.
 
-## Derivation
+## Dedução
 
-Superpose two modes $k_0 \pm \Delta k$ with $\omega_0 \pm \Delta\omega$ ($\Delta\omega \approx (\mathrm{d}\omega/\mathrm{d}k)\Delta k$):
+Superponha dois modos $k_0 \pm \Delta k$ com $\omega_0 \pm \Delta\omega$ ($\Delta\omega \approx (\mathrm{d}\omega/\mathrm{d}k)\Delta k$):
 $$\psi(x,t) = 2A\cos(\Delta k\,x - \Delta\omega\,t)\cos(k_0 x - \omega_0 t).$$
-Carrier crests obey $k_0 x - \omega_0 t = \text{const}$ ($v_p = \omega_0/k_0$) while envelope peaks obey $\Delta k\,x - \Delta\omega\,t = \text{const}$ ($v_g = \Delta\omega/\Delta k \to \mathrm{d}\omega/\mathrm{d}k$).
+As cristas da portadora obedecem $k_0 x - \omega_0 t = \text{const}$ ($v_p = \omega_0/k_0$), enquanto os picos do envelope obedecem $\Delta k\,x - \Delta\omega\,t = \text{const}$ ($v_g = \Delta\omega/\Delta k \to \mathrm{d}\omega/\mathrm{d}k$).
 
-## Worked example
+## Exemplo resolvido
 
-A waveguide obeys $\omega(k) = \sqrt{\omega_c^2 + c^2 k^2}$ with $\omega_c = 6 \times 10^9\,\mathrm{rad/s}$, $c = 3 \times 10^8\,\mathrm{m/s}$ and $k = 25\,\mathrm{rad/m}$. Compute $\omega$, $v_p$ and $v_g$.
+Um guia de onda obedece $\omega(k) = \sqrt{\omega_c^2 + c^2 k^2}$ com $\omega_c = 6 \times 10^9\,\mathrm{rad/s}$, $c = 3 \times 10^8\,\mathrm{m/s}$ e $k = 25\,\mathrm{rad/m}$. Calcule $\omega$, $v_p$ e $v_g$.
 
 1. $ck = 7.5 \times 10^9\,\mathrm{rad/s} \implies \omega = \sqrt{36 + 56.25}\times 10^9 \approx 9.605 \times 10^9\,\mathrm{rad/s}$.
-2. $v_p = \omega/k \approx 3.842 \times 10^8\,\mathrm{m/s} > c$; differentiating $\omega^2 = \omega_c^2 + c^2 k^2$ gives $v_g = c^2 k/\omega = c^2/v_p \approx 2.343 \times 10^8\,\mathrm{m/s} < c$ ($v_p v_g = c^2$, unit $\mathrm{m^2/s^2}$).
+2. $v_p = \omega/k \approx 3.842 \times 10^8\,\mathrm{m/s} > c$; derivando $\omega^2 = \omega_c^2 + c^2 k^2$ obtém-se $v_g = c^2 k/\omega = c^2/v_p \approx 2.343 \times 10^8\,\mathrm{m/s} < c$ ($v_p v_g = c^2$, unidade $\mathrm{m^2/s^2}$).
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $k \to \infty$ in the waveguide, $v_p \to c$ and $v_g \to c$ (nondispersive vacuum limit). As $k \to 0^+$ (cutoff), $v_g \to 0$ while $v_p \to \infty$ with no causality violation. Near strong absorption lines where $\mathrm{d}^2\omega/\mathrm{d}k^2$ is large, pulses reshape rapidly and $v_g$ no longer equals the front signal speed.
+Quando $k \to \infty$ no guia de onda, $v_p \to c$ e $v_g \to c$ (limite não dispersivo do vácuo). Quando $k \to 0^+$ (corte), $v_g \to 0$ enquanto $v_p \to \infty$, sem violação de causalidade. Próximo a linhas de absorção intensa, onde $\mathrm{d}^2\omega/\mathrm{d}k^2$ é grande, os pulsos se remodelam rapidamente e $v_g$ deixa de ser igual à velocidade do sinal de frente.
 
-### Common mistake
+### Erro comum
 
-A frequent misconception is claiming that $v_p > c$ in a plasma or waveguide violates special relativity. Phase velocity tracks the geometric phase pattern of an infinite wave rather than causal energy transfer, which moves at $v_g < c$ in weakly dispersive regimes.
+Um equívoco frequente é afirmar que $v_p > c$ em um plasma ou guia de onda viola a relatividade especial. A velocidade de fase acompanha o padrão geométrico de fase de uma onda infinita, e não a transferência causal de energia, que se move com $v_g < c$ em regimes fracamente dispersivos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Wave superposition and beat frequencies and Derivative as slope of tangent line. It leads directly to Gaussian wave packets and dispersion.
+Esta aula se baseia em Superposição de ondas e frequências de batimento e em Derivada como coeficiente angular da reta tangente. Ela leva diretamente a Pacotes de onda gaussianos e dispersão.

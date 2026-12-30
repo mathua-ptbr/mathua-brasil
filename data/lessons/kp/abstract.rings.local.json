@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Count maximal ideals",
-      "Identify the non-units",
-      "Confirm uniqueness"
+      "Contar os ideais maximais",
+      "Identificar os não unidades",
+      "Confirmar a unicidade"
     ]
   },
   {
-    "label": "Localisation",
-    "section": "Localisation",
+    "label": "Localização",
+    "section": "Localização",
     "subgoals": [
-      "Invert the complement",
-      "Find the maximal ideal",
-      "Check locality"
+      "Inverter o complemento",
+      "Encontrar o ideal maximal",
+      "Verificar a localidade"
     ]
   },
   {
-    "label": "Residue field",
-    "section": "Residue field",
+    "label": "Corpo residual",
+    "section": "Corpo residual",
     "subgoals": [
-      "Take the quotient",
-      "Check the field",
-      "Compute its size"
+      "Tomar o quociente",
+      "Verificar o corpo",
+      "Calcular sua ordem"
     ]
   }
 ]

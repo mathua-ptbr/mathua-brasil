@@ -1,29 +1,29 @@
 [
   {
-    "label": "Curve definitions and smooth plane genus formula",
-    "section": "Definitions and hypotheses",
+    "label": "Definições de curvas e fórmula do gênero de curvas planas lisas",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define projective and affine algebraic curves",
-      "State the genus formula for smooth plane curves of degree d",
-      "Identify points at infinity of an affine plane model"
+      "Definir curvas algébricas projetivas e afins",
+      "Enunciar a fórmula do gênero para curvas planas lisas de grau d",
+      "Identificar os pontos no infinito de um modelo afim plano"
     ]
   },
   {
-    "label": "Adjunction proof and degree-genus relation",
-    "section": "Theorem and proof",
+    "label": "Prova por adjunção e relação grau-gênero",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Use adjunction to compute canonical degree d(d-3)",
-      "Relate canonical degree to 2g minus 2",
-      "Count intersection with a line as a degree d binary form"
+      "Usar a adjunção para calcular o grau canônico d(d-3)",
+      "Relacionar o grau canônico a 2g menos 2",
+      "Contar a interseção com uma reta como uma forma binária de grau d"
     ]
   },
   {
-    "label": "Smooth cubic genus and singular cubic drop",
-    "section": "Worked example and failure modes",
+    "label": "Gênero de cúbica lisa e queda em cúbica singular",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the genus of a smooth plane cubic as one",
-      "Show a cuspidal cubic has geometric genus zero",
-      "Find the unique point at infinity of a Weierstrass cubic"
+      "Calcular o gênero de uma cúbica plana lisa como um",
+      "Mostrar que uma cúbica com cúspide tem gênero geométrico zero",
+      "Encontrar o único ponto no infinito de uma cúbica de Weierstrass"
     ]
   }
 ]

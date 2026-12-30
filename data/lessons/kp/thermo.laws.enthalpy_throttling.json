@@ -1,29 +1,29 @@
 [
   {
-    "label": "Enthalpy definition and constant-pressure heat",
-    "section": "Enthalpy definition and constant-pressure heat",
+    "label": "Definição de entalpia e calor a pressão constante",
+    "section": "Definição de entalpia e calor a pressão constante",
     "subgoals": [
-      "Evaluate enthalpy H = U + PV and its change Delta H = Delta U + Delta(PV)",
-      "Equate constant-pressure reversible heat Q_P to Delta H for closed systems",
-      "Compute Delta H = n C_P Delta T for ideal gases"
+      "Calcular a entalpia H = U + PV e sua variação Delta H = Delta U + Delta(PV)",
+      "Igualar o calor reversível a pressão constante Q_P a Delta H para sistemas fechados",
+      "Calcular Delta H = n C_P Delta T para gases ideais"
     ]
   },
   {
-    "label": "Isenthalpic Joule-Thomson temperature change",
-    "section": "Isenthalpic Joule-Thomson temperature change",
+    "label": "Variação de temperatura isentálpica de Joule-Thomson",
+    "section": "Variação de temperatura isentálpica de Joule-Thomson",
     "subgoals": [
-      "Prove that steady-state adiabatic throttling through a porous plug conserves enthalpy",
-      "Estimate the temperature shift Delta T = mu_JT Delta P across a small pressure drop",
-      "Determine whether throttling cools or warms a gas from the sign of mu_JT"
+      "Provar que o estrangulamento adiabático em regime estacionário através de um tampão poroso conserva a entalpia",
+      "Estimar a variação de temperatura Delta T = mu_JT Delta P para uma pequena queda de pressão",
+      "Determinar se o estrangulamento resfria ou aquece um gás a partir do sinal de mu_JT"
     ]
   },
   {
-    "label": "Joule-Thomson coefficient and inversion temperature",
-    "section": "Joule-Thomson coefficient and inversion temperature",
+    "label": "Coeficiente de Joule-Thomson e temperatura de inversão",
+    "section": "Coeficiente de Joule-Thomson e temperatura de inversão",
     "subgoals": [
-      "Compute the Joule-Thomson coefficient mu_JT = (1/C_P)[T(dV/dT)_P - V]",
-      "Evaluate the van der Waals approximation mu_JT approx (1/C_P)(2a/(RT) - b)",
-      "Find the maximum inversion temperature T_inv = 2a/(Rb) separating cooling from heating"
+      "Calcular o coeficiente de Joule-Thomson mu_JT = (1/C_P)[T(dV/dT)_P - V]",
+      "Calcular a aproximação de van der Waals mu_JT aprox (1/C_P)(2a/(RT) - b)",
+      "Encontrar a temperatura máxima de inversão T_inv = 2a/(Rb) que separa o resfriamento do aquecimento"
     ]
   }
 ]

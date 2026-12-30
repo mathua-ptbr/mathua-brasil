@@ -1,21 +1,21 @@
-# Infeasibility certificates
+# Certificados de inviabilidade
 
-An infeasibility certificate is a direction that separates the constraints from every candidate point. Farkas' lemma gives the linear-programming form.
+Um certificado de inviabilidade é uma direção que separa as restrições de todo ponto candidato. O lema de Farkas fornece a forma de programação linear.
 
-## Farkas' lemma
+## Lema de Farkas
 
-Exactly one of two statements holds. Either the system with a nonnegative variable has a solution, or there is a multiplier whose transposed product with the columns is nonnegative and whose product with the right-hand side is negative.
+Exatamente uma de duas afirmações é válida. Ou o sistema com uma variável não negativa tem solução, ou existe um multiplicador cujo produto transposto com as colunas é não negativo e cujo produto com o lado direito é negativo.
 
-## Reading the certificate
+## Lendo o certificado
 
-A negative right-hand product while every column product is nonnegative contradicts every feasible point. The inner product would be both nonnegative and negative.
+Um produto negativo com o lado direito, enquanto todo produto com as colunas é não negativo, contradiz todo ponto viável. O produto interno seria ao mesmo tempo não negativo e negativo.
 
-## Numerical caution
+## Cuidado numérico
 
-Interior-point solvers approach infeasibility with a diverging certificate. Scaling decides whether the returned vector is a useful proof.
+Métodos de ponto interior se aproximam da inviabilidade com um certificado divergente. O escalonamento decide se o vetor retornado é uma prova útil.
 
-To check your understanding, compute the right-hand product, compute a column product and scale a certificate.
+Para verificar seu entendimento, calcule o produto com o lado direito, calcule um produto com uma coluna e escale um certificado.
 
-An infeasibility certificate is a short proof that no feasible point exists.
+Um certificado de inviabilidade é uma prova curta de que não existe ponto viável.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

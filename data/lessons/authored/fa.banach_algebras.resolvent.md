@@ -1,39 +1,39 @@
-# Resolvent set and resolvent
+# Conjunto resolvente e resolvente
 
-For an element $a$ of a unital Banach algebra the resolvent set is the open set of scalars where $\lambda1-a$ is invertible, and the resolvent function is the inverse. Away from the spectrum it is controlled by a Neumann series, and its algebraic identities drive the spectral theory.
+Para um elemento $a$ de uma álgebra de Banach com unidade, o conjunto resolvente é o conjunto aberto de escalares em que $\lambda1-a$ é invertível, e a função resolvente é a inversa. Fora do espectro, ela é controlada por uma série de Neumann, e suas identidades algébricas impulsionam a teoria espectral.
 
-## Resolvent set and the resolvent identity
+## Conjunto resolvente e a identidade do resolvente
 
-Let $\mathbb{A}$ be a unital complex Banach algebra and $a\in\mathbb{A}$. The **resolvent set** is $\rho(a)=\{\lambda\in\mathbb{C}:\lambda1-a\in G(\mathbb{A})\}$ and the **resolvent** is $R(\lambda,a)=(\lambda1-a)^{-1}$. Because $G(\mathbb{A})$ is open and $\lambda\mapsto\lambda1-a$ is continuous, $\rho(a)$ is open.
+Seja $\mathbb{A}$ uma álgebra de Banach complexa com unidade e $a\in\mathbb{A}$. O **conjunto resolvente** é $\rho(a)=\{\lambda\in\mathbb{C}:\lambda1-a\in G(\mathbb{A})\}$ e o **resolvente** é $R(\lambda,a)=(\lambda1-a)^{-1}$. Como $G(\mathbb{A})$ é aberto e $\lambda\mapsto\lambda1-a$ é contínua, $\rho(a)$ é aberto.
 
-## Theorem
+## Teorema
 
-For $\lambda,\mu\in\rho(a)$ the resolvent identity holds: $R(\lambda,a)-R(\mu,a)=(\mu-\lambda)R(\lambda,a)R(\mu,a)$.
+Para $\lambda,\mu\in\rho(a)$ vale a identidade do resolvente: $R(\lambda,a)-R(\mu,a)=(\mu-\lambda)R(\lambda,a)R(\mu,a)$.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof:** start from the algebraic identity $(\lambda1-a)^{-1}[(\mu1-a)-(\lambda1-a)](\mu1-a)^{-1}=(\lambda1-a)^{-1}(\mu-\lambda)1(\mu1-a)^{-1}$, then cancel the middle resolvents to rewrite the left side as $R(\lambda,a)-R(\mu,a)$. The identity quantifies over all $\lambda,\mu$ in the resolvent set and shows that commuting resolvents satisfy a divided-difference law.
+**Demonstração:** parta da identidade algébrica $(\lambda1-a)^{-1}[(\mu1-a)-(\lambda1-a)](\mu1-a)^{-1}=(\lambda1-a)^{-1}(\mu-\lambda)1(\mu1-a)^{-1}$ e, em seguida, cancele os resolventes do meio para reescrever o lado esquerdo como $R(\lambda,a)-R(\mu,a)$. A identidade quantifica sobre todos os $\lambda,\mu$ no conjunto resolvente e mostra que resolventes que comutam satisfazem uma lei de diferenças divididas.
 
-## Worked example
+## Exemplo resolvido
 
-For an upper triangular matrix with diagonal entries $a$ and $b$ the distance from $\lambda$ to the spectrum is $\min(|\lambda-a|,|\lambda-b|)$.
+Para uma matriz triangular superior com entradas diagonais $a$ e $b$, a distância de $\lambda$ ao espectro é $\min(|\lambda-a|,|\lambda-b|)$.
 
-## Resolvent norm bounds away from the spectrum
+## Cotas para a norma do resolvente longe do espectro
 
-If $|\lambda|>\|a\|$, the resolvent exists and its norm satisfies $\|(\lambda1-a)^{-1}\|\le1/(|\lambda|-\|a\|)$. **Proof sketch:** write $\lambda1-a=\lambda(1-\lambda^{-1}a)$ and expand $(1-\lambda^{-1}a)^{-1}=\sum_{n\ge0}(\lambda^{-1}a)^n$. The geometric series has norm at most $\sum_{n\ge0}(\|a\|/|\lambda|)^n=1/(1-\|a\|/|\lambda|)$, and multiplying by $1/|\lambda|$ gives the bound. This estimate is the quantitative core of the spectral radius formula. Multiplying by $\|a\|\le r$ gives the often-used bound $\|a\|\|(\lambda1-a)^{-1}\|\le r/(M-r)$ when $|\lambda|=M>r$. With $r=54$ and $M=57$ the bound is $54/(57-54)=18$. The hypothesis $M>r$ is essential: the estimate is derived from $\|\lambda^{-1}a\|<1$, and on the boundary $M=r$ the Neumann series need not converge.
+Se $|\lambda|>\|a\|$, o resolvente existe e sua norma satisfaz $\|(\lambda1-a)^{-1}\|\le1/(|\lambda|-\|a\|)$. **Esboço da demonstração:** escreva $\lambda1-a=\lambda(1-\lambda^{-1}a)$ e expanda $(1-\lambda^{-1}a)^{-1}=\sum_{n\ge0}(\lambda^{-1}a)^n$. A série geométrica tem norma no máximo $\sum_{n\ge0}(\|a\|/|\lambda|)^n=1/(1-\|a\|/|\lambda|)$ e, multiplicando por $1/|\lambda|$, obtém-se a cota. Essa estimativa é o núcleo quantitativo da fórmula do raio espectral. Multiplicando por $\|a\|\le r$ obtém-se a cota frequentemente usada $\|a\|\|(\lambda1-a)^{-1}\|\le r/(M-r)$ quando $|\lambda|=M>r$. Com $r=54$ e $M=57$, a cota é $54/(57-54)=18$. A hipótese $M>r$ é essencial: a estimativa é deduzida de $\|\lambda^{-1}a\|<1$ e, na fronteira $M=r$, a série de Neumann pode não convergir.
 
-## Finite-dimensional resolvent determinants
+## Determinantes do resolvente em dimensão finita
 
-For a finite-dimensional matrix $A$ the resolvent entries are rational functions with denominator $\det(\lambda I-A)$, so the spectrum is exactly the zero set of the characteristic polynomial. For a $2\times2$ upper triangular matrix $A=\begin{pmatrix}a&b\\0&d\end{pmatrix}$ the matrix $\lambda I-A$ is upper triangular with diagonal entries $\lambda-a$ and $\lambda-d$, hence $\det(\lambda I-A)=(\lambda-a)(\lambda-d)$. With $a=1$, $d=5$ and $\lambda=3$ this determinant is $(3-1)(3-5)=2(-2)=-4$. The resolvent itself is $\begin{pmatrix}1/(\lambda-a)&-b/((\lambda-a)(\lambda-d))\\0&1/(\lambda-d)\end{pmatrix}$ whenever $\lambda$ is different from both eigenvalues. This explicit formula lets one check the resolvent identity entry by entry and explains why poles occur only at spectral points.
+Para uma matriz $A$ de dimensão finita, as entradas do resolvente são funções racionais com denominador $\det(\lambda I-A)$, de modo que o espectro é exatamente o conjunto de zeros do polinômio característico. Para uma matriz triangular superior $2\times2$ $A=\begin{pmatrix}a&b\\0&d\end{pmatrix}$, a matriz $\lambda I-A$ é triangular superior com entradas diagonais $\lambda-a$ e $\lambda-d$, logo $\det(\lambda I-A)=(\lambda-a)(\lambda-d)$. Com $a=1$, $d=5$ e $\lambda=3$, esse determinante é $(3-1)(3-5)=2(-2)=-4$. O próprio resolvente é $\begin{pmatrix}1/(\lambda-a)&-b/((\lambda-a)(\lambda-d))\\0&1/(\lambda-d)\end{pmatrix}$ sempre que $\lambda$ for diferente de ambos os autovalores. Essa fórmula explícita permite verificar a identidade do resolvente entrada por entrada e explica por que os polos ocorrem apenas em pontos espectrais.
 
-## Counterexample
+## Contraexemplo
 
-Let $A=\operatorname{diag}(2,0)$ on $\mathbb{C}^2$ and take $\lambda=1$. Then $\|A\|=2$ and $|\lambda|-\|A\|=-1$, so the formula $\|(\lambda I-A)^{-1}\|\le1/(|\lambda|-\|A\|)$ would give a negative upper bound. Yet $I-A=\operatorname{diag}(-1,1)$ is invertible with inverse norm 1. The inequality is not false as a statement about this $\lambda$ because its hypothesis $|\lambda|>\|A\|$ fails; it is simply unavailable outside the disk of radius $\|A\|$.
+Seja $A=\operatorname{diag}(2,0)$ em $\mathbb{C}^2$ e tome $\lambda=1$. Então $\|A\|=2$ e $|\lambda|-\|A\|=-1$, de modo que a fórmula $\|(\lambda I-A)^{-1}\|\le1/(|\lambda|-\|A\|)$ daria uma cota superior negativa. No entanto, $I-A=\operatorname{diag}(-1,1)$ é invertível com norma da inversa igual a 1. A desigualdade não é falsa como afirmação sobre esse $\lambda$ porque sua hipótese $|\lambda|>\|A\|$ falha; ela simplesmente não está disponível fora do disco de raio $\|A\|$.
 
-### Common mistake
+### Erro comum
 
-Assuming that the resolvent inequality holds wherever the resolvent happens to exist, or forgetting the strict condition $|\lambda|>\|a\|$. Also signs in the resolvent identity are easy to reverse; test the formula on a scalar $a$ where $R(\lambda)=1/(\lambda-a)$ immediately gives the correct sign.
+Supor que a desigualdade do resolvente vale onde quer que o resolvente exista, ou esquecer a condição estrita $|\lambda|>\|a\|$. Além disso, os sinais na identidade do resolvente são fáceis de inverter; teste a fórmula em um escalar $a$, em que $R(\lambda)=1/(\lambda-a)$ fornece imediatamente o sinal correto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Spectrum of an element and the Neumann series in Banach algebras. It prepares Spectral radius formula, Holomorphic functional calculus and the resolvent-based spectral theorem.
+Esta aula se apoia em Espectro de um elemento e na série de Neumann em álgebras de Banach. Ela prepara a Fórmula do raio espectral, o Cálculo funcional holomorfo e o teorema espectral baseado no resolvente.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of implied volatility and smile",
-    "section": "Implied volatility and the volatility smile: definition and assumptions",
+    "label": "Definições de volatilidade implícita e sorriso",
+    "section": "Volatilidade implícita e o sorriso de volatilidade: definição e hipóteses",
     "subgoals": [
-      "Define implied volatility as the Black-Scholes volatility matching an observed option price",
-      "State the no-arbitrage price bounds that guarantee existence and uniqueness of implied volatility",
-      "Define volatility skew and butterfly in terms of wing and at-the-money implied volatilities"
+      "Definir volatilidade implícita como a volatilidade de Black-Scholes que iguala um preço de opção observado",
+      "Enunciar os limites de preço sem arbitragem que garantem a existência e a unicidade da volatilidade implícita",
+      "Definir inclinação de volatilidade e borboleta em termos das volatilidades implícitas das asas e no dinheiro"
     ]
   },
   {
-    "label": "Monotonicity and Newton derivation",
-    "section": "Implied volatility and the volatility smile: derivation and core formulas",
+    "label": "Monotonicidade e derivação por Newton",
+    "section": "Volatilidade implícita e o sorriso de volatilidade: dedução e fórmulas centrais",
     "subgoals": [
-      "Show that Black-Scholes call price is strictly increasing in volatility with vega positive",
-      "Derive the zero-volatility and infinite-volatility price limits and the intermediate-value argument",
-      "Derive the Newton update for implied volatility from a first-order Taylor expansion"
+      "Mostrar que o preço de compra de Black-Scholes é estritamente crescente na volatilidade, com vega positivo",
+      "Deduzir os limites de preço com volatilidade nula e volatilidade infinita e o argumento do valor intermediário",
+      "Deduzir a atualização de Newton para a volatilidade implícita a partir de uma expansão de Taylor de primeira ordem"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Implied volatility and the volatility smile: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Volatilidade implícita e o sorriso de volatilidade: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Perform one Newton step on implied volatility and convert the decimal update to percentage points",
-      "Compute volatility skew and butterfly from put, at-the-money and call implied volatilities",
-      "Construct a price below the no-arbitrage lower bound and show no implied volatility exists"
+      "Executar um passo de Newton sobre a volatilidade implícita e converter a atualização decimal em pontos percentuais",
+      "Calcular a inclinação de volatilidade e a borboleta a partir das volatilidades implícitas de venda, no dinheiro e de compra",
+      "Construir um preço abaixo do limite inferior sem arbitragem e mostrar que não existe volatilidade implícita"
     ]
   }
 ]

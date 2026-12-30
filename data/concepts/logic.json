@@ -1,7 +1,7 @@
 [
   {
     "id": "logic.first_order.syntax",
-    "label": "Syntax of first-order logic",
+    "label": "Sintaxe da lógica de primeira ordem",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -18,7 +18,7 @@
   },
   {
     "id": "logic.first_order.structures",
-    "label": "Structures and interpretations",
+    "label": "Estruturas e interpretações",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "logic.first_order.assignments",
-    "label": "Variable assignments",
+    "label": "Atribuições de variáveis",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "logic.first_order.satisfaction",
-    "label": "Tarski satisfaction and truth",
+    "label": "Satisfação e verdade de Tarski",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -73,7 +73,7 @@
   },
   {
     "id": "logic.first_order.consequence",
-    "label": "Validity and semantic consequence",
+    "label": "Validade e consequência semântica",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -92,7 +92,7 @@
   },
   {
     "id": "logic.first_order.soundness",
-    "label": "Soundness of proof systems",
+    "label": "Correção dos sistemas de prova",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -111,7 +111,7 @@
   },
   {
     "id": "logic.first_order.completeness",
-    "label": "Godel completeness theorem",
+    "label": "Teorema da completude de Gödel",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -130,7 +130,7 @@
   },
   {
     "id": "logic.first_order.compactness",
-    "label": "Compactness theorem",
+    "label": "Teorema da compacidade",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -149,7 +149,7 @@
   },
   {
     "id": "logic.first_order.lowenheim",
-    "label": "Lowenheim-Skolem theorem",
+    "label": "Teorema de Löwenheim-Skolem",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -169,7 +169,7 @@
   },
   {
     "id": "logic.first_order.ultraproduct",
-    "label": "Ultraproducts and Los theorem",
+    "label": "Ultraprodutos e teorema de Łoś",
     "domain": "logic",
     "subdomain": "logic.first_order",
     "grading_type": "numeric",
@@ -188,7 +188,7 @@
   },
   {
     "id": "logic.model_theory.elem_equivalence",
-    "label": "Elementary equivalence",
+    "label": "Equivalência elementar",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -207,7 +207,7 @@
   },
   {
     "id": "logic.model_theory.embeddings",
-    "label": "Elementary embeddings and substructures",
+    "label": "Imersões e subestruturas elementares",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -226,7 +226,7 @@
   },
   {
     "id": "logic.model_theory.quantifier_elim",
-    "label": "Quantifier elimination",
+    "label": "Eliminação de quantificadores",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -245,7 +245,7 @@
   },
   {
     "id": "logic.model_theory.back_and_forth",
-    "label": "Back-and-forth method",
+    "label": "Método vai e vem",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -264,7 +264,7 @@
   },
   {
     "id": "logic.model_theory.categoricity",
-    "label": "Categoricity in cardinalities",
+    "label": "Categoricidade em cardinalidades",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -283,7 +283,7 @@
   },
   {
     "id": "logic.model_theory.types",
-    "label": "Types and type spaces",
+    "label": "Tipos e espaços de tipos",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -302,7 +302,7 @@
   },
   {
     "id": "logic.model_theory.saturated",
-    "label": "Saturated models",
+    "label": "Modelos saturados",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -321,7 +321,7 @@
   },
   {
     "id": "logic.model_theory.ominality",
-    "label": "O-minimal structures",
+    "label": "Estruturas o-minimais",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -340,7 +340,7 @@
   },
   {
     "id": "logic.model_theory.definable_sets",
-    "label": "Definable sets",
+    "label": "Conjuntos definíveis",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -359,7 +359,7 @@
   },
   {
     "id": "logic.model_theory.decidable_theory",
-    "label": "Decidable and complete theories",
+    "label": "Teorias decidíveis e completas",
     "domain": "logic",
     "subdomain": "logic.model_theory",
     "grading_type": "numeric",
@@ -378,7 +378,7 @@
   },
   {
     "id": "logic.proof_theory.natural_deduction",
-    "label": "Natural deduction",
+    "label": "Dedução natural",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -395,7 +395,7 @@
   },
   {
     "id": "logic.proof_theory.sequent_calculus",
-    "label": "Sequent calculus",
+    "label": "Cálculo de sequentes",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -412,7 +412,7 @@
   },
   {
     "id": "logic.proof_theory.cut_elimination",
-    "label": "Cut elimination",
+    "label": "Eliminação do corte",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -429,7 +429,7 @@
   },
   {
     "id": "logic.proof_theory.peano_axioms",
-    "label": "Peano axioms",
+    "label": "Axiomas de Peano",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -446,7 +446,7 @@
   },
   {
     "id": "logic.proof_theory.representability",
-    "label": "Representability of recursive functions",
+    "label": "Representabilidade de funções recursivas",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -465,7 +465,7 @@
   },
   {
     "id": "logic.proof_theory.godel_numbering",
-    "label": "Godel numbering and diagonalization",
+    "label": "Numeração de Gödel e diagonalização",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -484,7 +484,7 @@
   },
   {
     "id": "logic.proof_theory.first_incompleteness",
-    "label": "Godel first incompleteness theorem",
+    "label": "Primeiro teorema da incompletude de Gödel",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -503,7 +503,7 @@
   },
   {
     "id": "logic.proof_theory.second_incompleteness",
-    "label": "Godel second incompleteness theorem",
+    "label": "Segundo teorema da incompletude de Gödel",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -520,7 +520,7 @@
   },
   {
     "id": "logic.proof_theory.tarski_undefinability",
-    "label": "Tarski undefinability theorem",
+    "label": "Teorema da indefinibilidade de Tarski",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -539,7 +539,7 @@
   },
   {
     "id": "logic.proof_theory.lob_theorem",
-    "label": "Lob theorem",
+    "label": "Teorema de Löb",
     "domain": "logic",
     "subdomain": "logic.proof_theory",
     "grading_type": "numeric",
@@ -556,7 +556,7 @@
   },
   {
     "id": "logic.set_theory.zfc_axioms",
-    "label": "ZFC axioms",
+    "label": "Axiomas de ZFC",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -575,7 +575,7 @@
   },
   {
     "id": "logic.set_theory.ordinals",
-    "label": "Ordinals and well-ordering",
+    "label": "Ordinais e boa ordenação",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -594,7 +594,7 @@
   },
   {
     "id": "logic.set_theory.transfinite_induction",
-    "label": "Transfinite induction and recursion",
+    "label": "Indução e recursão transfinita",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -613,7 +613,7 @@
   },
   {
     "id": "logic.set_theory.cardinals",
-    "label": "Cardinal arithmetic of sets",
+    "label": "Aritmética cardinal de conjuntos",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -633,7 +633,7 @@
   },
   {
     "id": "logic.set_theory.cofinality",
-    "label": "Cofinality and regular cardinals",
+    "label": "Cofinalidade e cardinais regulares",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -652,7 +652,7 @@
   },
   {
     "id": "logic.set_theory.axiom_of_choice",
-    "label": "Axiom of choice and equivalents",
+    "label": "Axioma da escolha e equivalentes",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -671,7 +671,7 @@
   },
   {
     "id": "logic.set_theory.continuum_hypothesis",
-    "label": "Continuum hypothesis",
+    "label": "Hipótese do contínuo",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -690,7 +690,7 @@
   },
   {
     "id": "logic.set_theory.constructible",
-    "label": "Constructible universe L",
+    "label": "Universo construtível L",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -710,7 +710,7 @@
   },
   {
     "id": "logic.set_theory.forcing",
-    "label": "Forcing and generic extensions",
+    "label": "Forcing e extensões genéricas",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -730,7 +730,7 @@
   },
   {
     "id": "logic.set_theory.independence_ch",
-    "label": "Independence of the continuum hypothesis",
+    "label": "Independência da hipótese do contínuo",
     "domain": "logic",
     "subdomain": "logic.set_theory",
     "grading_type": "numeric",
@@ -749,7 +749,7 @@
   },
   {
     "id": "logic.computability_types.recursive_functions",
-    "label": "Recursive and computable functions",
+    "label": "Funções recursivas e computáveis",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -768,7 +768,7 @@
   },
   {
     "id": "logic.computability_types.turing_machines",
-    "label": "Turing machines and computability",
+    "label": "Máquinas de Turing e computabilidade",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -787,7 +787,7 @@
   },
   {
     "id": "logic.computability_types.halting_problem",
-    "label": "Halting problem undecidability",
+    "label": "Indecidibilidade do problema da parada",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -806,7 +806,7 @@
   },
   {
     "id": "logic.computability_types.rice_theorem",
-    "label": "Rice theorem",
+    "label": "Teorema de Rice",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -823,7 +823,7 @@
   },
   {
     "id": "logic.computability_types.turing_degrees",
-    "label": "Turing degrees",
+    "label": "Graus de Turing",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -842,7 +842,7 @@
   },
   {
     "id": "logic.computability_types.arithmetical_hierarchy",
-    "label": "Arithmetical hierarchy",
+    "label": "Hierarquia aritmética",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -861,7 +861,7 @@
   },
   {
     "id": "logic.computability_types.lambda_untyped",
-    "label": "Untyped lambda calculus",
+    "label": "Cálculo lambda não tipado",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -878,7 +878,7 @@
   },
   {
     "id": "logic.computability_types.lambda_typed",
-    "label": "Simply typed lambda calculus",
+    "label": "Cálculo lambda simplesmente tipado",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -897,7 +897,7 @@
   },
   {
     "id": "logic.computability_types.curry_howard",
-    "label": "Curry-Howard correspondence",
+    "label": "Correspondência de Curry-Howard",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",
@@ -916,7 +916,7 @@
   },
   {
     "id": "logic.computability_types.dependent_types",
-    "label": "Dependent types and proof assistants",
+    "label": "Tipos dependentes e assistentes de prova",
     "domain": "logic",
     "subdomain": "logic.computability_types",
     "grading_type": "numeric",

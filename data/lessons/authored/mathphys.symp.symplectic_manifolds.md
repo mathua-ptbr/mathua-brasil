@@ -1,52 +1,52 @@
-# Symplectic manifolds and nondegenerate two-forms
+# Variedades simpléticas e formas duplas não degeneradas
 
-Classical Hamiltonian mechanics takes place on a phase space of generalized positions and conjugate momenta where areas in position-momentum planes remain invariant under time evolution. A symplectic manifold isolates the exact geometric structure behind this conservation law: a smooth manifold equipped with a closed nondegenerate differential two-form. Unlike a Riemannian metric that measures lengths and angles symmetrically, a symplectic form pairs tangent vectors skew-symmetrically and forces the ambient dimension to be even while canonically identifying tangent vectors with covectors.
+A mecânica hamiltoniana clássica se desenvolve em um espaço de fase de posições generalizadas e momentos conjugados, no qual as áreas em planos de posição-momento permanecem invariantes sob a evolução temporal. Uma variedade simplética isola a estrutura geométrica exata por trás dessa lei de conservação: uma variedade diferenciável equipada com uma forma diferencial dupla fechada e não degenerada. Diferentemente de uma métrica riemanniana, que mede comprimentos e ângulos de forma simétrica, uma forma simplética emparelha vetores tangentes de maneira antissimétrica e força a dimensão do ambiente a ser par, ao mesmo tempo que identifica canonicamente vetores tangentes com covetores.
 
-## Skew-symmetric pairings and even dimension
+## Emparelhamentos antissimétricos e dimensão par
 
-On any finite-dimensional real vector space $V$, a skew-symmetric bilinear form $\omega \colon V \times V \to \mathbb{R}$ satisfies $\omega(u, v) = -\omega(v, u)$ and is nondegenerate when $\omega(u, v) = 0$ for all $v \in V$ implies $u = 0$. Representing $\omega$ in a basis yields a real skew-symmetric matrix $A = -A^{T}$ whose determinant satisfies $\det(A) = \det(A^{T}) = (-1)^{\dim V} \det(A)$. When $\dim V$ is odd, $\det(A) = 0$ identically, so nondegeneracy forces $\dim V = 2n$. The standard symplectic space $(\mathbb{R}^{2n}, \omega_0)$ uses coordinates $(q^1, \dots, q^n, p_1, \dots, p_n)$ with $\omega_0 = \sum_{i=1}^n dq^i \wedge dp_i$ (the canonical mechanics sign convention).
+Em qualquer espaço vetorial real de dimensão finita $V$, uma forma bilinear antissimétrica $\omega \colon V \times V \to \mathbb{R}$ satisfaz $\omega(u, v) = -\omega(v, u)$ e é não degenerada quando $\omega(u, v) = 0$ para todo $v \in V$ implica $u = 0$. Representar $\omega$ em uma base produz uma matriz real antissimétrica $A = -A^{T}$ cujo determinante satisfaz $\det(A) = \det(A^{T}) = (-1)^{\dim V} \det(A)$. Quando $\dim V$ é ímpar, $\det(A) = 0$ identicamente, de modo que a não degenerescência força $\dim V = 2n$. O espaço simplético padrão $(\mathbb{R}^{2n}, \omega_0)$ usa coordenadas $(q^1, \dots, q^n, p_1, \dots, p_n)$ com $\omega_0 = \sum_{i=1}^n dq^i \wedge dp_i$ (a convenção de sinal canônica da mecânica).
 
-## Closedness and the cotangent bundle prototype
+## Fechamento e o protótipo do fibrado cotangente
 
-Passing from a vector space to a smooth manifold $M$ requires both pointwise nondegeneracy and the differential closure condition $d\omega = 0$. The primary physical prototype is the cotangent bundle $M = T^{*}Q$ of an $n$-dimensional configuration manifold $Q$. It carries the canonical tautological one-form $\theta = \sum_{i=1}^n p_i\,dq^i$ (with units of action, $\text{J}\cdot\text{s}$); its exterior derivative defines the canonical symplectic form $\omega = -d\theta = \sum_{i=1}^n dq^i \wedge dp_i$ (some texts use $+d\theta = \sum dp_i \wedge dq^i$; signs must be fixed consistently). Closedness ensures that symplectic area around a contractible loop depends only on the enclosed homology class and underlies the Jacobi identity for Poisson brackets.
+Passar de um espaço vetorial para uma variedade diferenciável $M$ exige tanto a não degenerescência pontual quanto a condição de fechamento diferencial $d\omega = 0$. O protótipo físico principal é o fibrado cotangente $M = T^{*}Q$ de uma variedade de configuração $Q$ de dimensão $n$. Ele carrega a um-forma tautológica canônica $\theta = \sum_{i=1}^n p_i\,dq^i$ (com unidades de ação, $\text{J}\cdot\text{s}$); sua derivada exterior define a forma simplética canônica $\omega = -d\theta = \sum_{i=1}^n dq^i \wedge dp_i$ (alguns textos usam $+d\theta = \sum dp_i \wedge dq^i$; os sinais devem ser fixados de forma consistente). O fechamento garante que a área simplética em torno de um laço contrátil depende apenas da classe de homologia envolvida e está na base da identidade de Jacobi para os colchetes de Poisson.
 
-## Symplectic linear algebra and volume forms
+## Álgebra linear simplética e formas de volume
 
-Nondegeneracy induces the musical isomorphism $\flat \colon TM \to T^{*}M$ given by $v \mapsto \iota_v \omega = \omega(v, \cdot)$. Raising the two-form to the $n$-th exterior power yields the Liouville volume form $\Omega = \omega^{n}/n!$, which vanishes nowhere on a $2n$-dimensional symplectic manifold. Consequently every symplectic manifold is automatically orientable and carries a canonical measure independent of any choice of Riemannian metric.
+A não degenerescência induz o isomorfismo musical $\flat \colon TM \to T^{*}M$ dado por $v \mapsto \iota_v \omega = \omega(v, \cdot)$. Elevar a forma dupla à $n$-ésima potência exterior produz a forma de volume de Liouville $\Omega = \omega^{n}/n!$, que não se anula em nenhum ponto de uma variedade simplética de dimensão $2n$. Consequentemente, toda variedade simplética é automaticamente orientável e carrega uma medida canônica independente de qualquer escolha de métrica riemanniana.
 
-## Definition
+## Definição
 
-A **symplectic manifold** is a pair $(M, \omega)$ consisting of a smooth manifold $M$ of even dimension $2n$ and a smooth two-form $\omega \in \Omega^{2}(M)$ such that:
-1. **Closedness**: $d\omega = 0$.
-2. **Nondegeneracy**: for every $x \in M$ and every $u \in T_x M$, if $\omega_x(u, v) = 0$ for all $v \in T_x M$, then $u = 0$.
+Uma **variedade simplética** é um par $(M, \omega)$ formado por uma variedade diferenciável $M$ de dimensão par $2n$ e uma forma dupla diferenciável $\omega \in \Omega^{2}(M)$ tal que:
+1. **Fechamento**: $d\omega = 0$.
+2. **Não degenerescência**: para todo $x \in M$ e todo $u \in T_x M$, se $\omega_x(u, v) = 0$ para todo $v \in T_x M$, então $u = 0$.
 
-On $\mathbb{R}^{2n}$ with Darboux coordinates $(q, p)$, we adopt the convention $\omega_0 = \sum_{i=1}^n dq^i \wedge dp_i$, represented by the block matrix $J = \begin{pmatrix} 0 & I_n \\ -I_n & 0 \end{pmatrix}$ so that $\omega_0(u, v) = u^{T} J v$.
+Em $\mathbb{R}^{2n}$ com coordenadas de Darboux $(q, p)$, adotamos a convenção $\omega_0 = \sum_{i=1}^n dq^i \wedge dp_i$, representada pela matriz em blocos $J = \begin{pmatrix} 0 & I_n \\ -I_n & 0 \end{pmatrix}$ de modo que $\omega_0(u, v) = u^{T} J v$.
 
-## Theorem
+## Teorema
 
-Let $(M, \omega)$ be a smooth $2n$-dimensional symplectic manifold. Then the $2n$-form $\omega^{n} = \omega \wedge \dots \wedge \omega$ ($n$ factors) is nowhere vanishing on $M$; in particular, $M$ is orientable and if $M$ is compact without boundary then the de Rham cohomology class $[\omega] \in H^{2}_{\mathrm{dR}}(M)$ is nonzero.
+Seja $(M, \omega)$ uma variedade simplética diferenciável de dimensão $2n$. Então a $2n$-forma $\omega^{n} = \omega \wedge \dots \wedge \omega$ ($n$ fatores) não se anula em nenhum ponto de $M$; em particular, $M$ é orientável e, se $M$ é compacta sem bordo, então a classe de cohomologia de de Rham $[\omega] \in H^{2}_{\mathrm{dR}}(M)$ é não nula.
 
-## Proof
+## Demonstração
 
-Fix $x \in M$. Because $\omega_x$ is a skew-symmetric nondegenerate bilinear form on $T_x M$, Gram-Schmidt-style symplectic reduction produces a basis $(e_1, \dots, e_n, f_1, \dots, f_n)$ of $T_x M$ with dual basis $(\alpha^1, \dots, \alpha^n, \beta^1, \dots, \beta^n)$ in which $\omega_x = \sum_{i=1}^n \alpha^i \wedge \beta^i$. Expanding the $n$-th wedge power, every term repeating an index vanishes by skew-symmetry, while the $n!$ permutations of the pairs $(\alpha^i \wedge \beta^i)$ each contribute the same sign because two-forms commute under the wedge product. Thus
+Fixe $x \in M$. Como $\omega_x$ é uma forma bilinear antissimétrica não degenerada em $T_x M$, uma redução simplética do tipo Gram-Schmidt produz uma base $(e_1, \dots, e_n, f_1, \dots, f_n)$ de $T_x M$ com base dual $(\alpha^1, \dots, \alpha^n, \beta^1, \dots, \beta^n)$ na qual $\omega_x = \sum_{i=1}^n \alpha^i \wedge \beta^i$. Expandindo a $n$-ésima potência exterior, todo termo que repete um índice se anula por antissimetria, enquanto as $n!$ permutações dos pares $(\alpha^i \wedge \beta^i)$ contribuem cada uma com o mesmo sinal, pois as formas duplas comutam sob o produto exterior. Assim,
 $$\omega_x^{n} = n!\,\alpha^1 \wedge \beta^1 \wedge \dots \wedge \alpha^n \wedge \beta^n \neq 0.$$
-Since $\omega^{n}$ is a global nowhere-vanishing top form, $M$ is orientable with $\int_M \omega^{n} > 0$ when $M$ is compact without boundary. If $\omega = d\eta$ were exact for a global one-form $\eta$, then $\omega^{n} = d(\eta \wedge \omega^{n-1})$ because $d\omega = 0$; Stokes' theorem on a compact manifold without boundary would force $\int_M \omega^{n} = 0$, contradicting positivity. Hence $[\omega] \neq 0$ in $H^{2}_{\mathrm{dR}}(M)$.
+Como $\omega^{n}$ é uma forma de topo global que não se anula em nenhum ponto, $M$ é orientável com $\int_M \omega^{n} > 0$ quando $M$ é compacta sem bordo. Se $\omega = d\eta$ fosse exata para uma um-forma global $\eta$, então $\omega^{n} = d(\eta \wedge \omega^{n-1})$ porque $d\omega = 0$; o teorema de Stokes em uma variedade compacta sem bordo forçaria $\int_M \omega^{n} = 0$, contradizendo a positividade. Portanto, $[\omega] \neq 0$ em $H^{2}_{\mathrm{dR}}(M)$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider $(\mathbb{R}^4, \omega_0)$ with $\omega_0 = dq^1 \wedge dp_1 + dq^2 \wedge dp_2$ and tangent vectors $u = (2, -1, 3, 4)$ and $v = (5, 2, -2, 1)$ ordered as $(q^1, q^2, p_1, p_2)$. Evaluating the canonical skew pairing gives:
+Considere $(\mathbb{R}^4, \omega_0)$ com $\omega_0 = dq^1 \wedge dp_1 + dq^2 \wedge dp_2$ e vetores tangentes $u = (2, -1, 3, 4)$ e $v = (5, 2, -2, 1)$ ordenados como $(q^1, q^2, p_1, p_2)$. Calcular o emparelhamento antissimétrico canônico fornece:
 $$\omega_0(u, v) = (u_{q^1} v_{p_1} - u_{p_1} v_{q^1}) + (u_{q^2} v_{p_2} - u_{p_2} v_{q^2})$$
 $$= (2(-2) - 3(5)) + ((-1)(1) - 4(2)) = (-4 - 15) + (-1 - 8) = -28.$$
-Checking skew-symmetry, $\omega_0(v, u) = (5(3) - (-2)(2)) + (2(4) - 1(-1)) = 19 + 9 = 28 = -\omega_0(u, v)$.
+Verificando a antissimetria, $\omega_0(v, u) = (5(3) - (-2)(2)) + (2(4) - 1(-1)) = 19 + 9 = 28 = -\omega_0(u, v)$.
 
-## Counterexample
+## Contraexemplo
 
-The four-sphere $S^4$ is compact, orientable and even-dimensional, yet it admits no symplectic structure. Its second de Rham cohomology vanishes ($H^{2}_{\mathrm{dR}}(S^4) = 0$), so every closed two-form on $S^4$ is exact; by the theorem above, any exact two-form satisfies $\int_{S^4} \omega^2 = 0$ and cannot be nowhere degenerate. Likewise, on $\mathbb{R}^4$ the nondegenerate two-form $\tilde{\omega} = e^{q^2} dq^1 \wedge dp_1 + dq^2 \wedge dp_2$ fails closedness because $d\tilde{\omega} = e^{q^2} dq^2 \wedge dq^1 \wedge dp_1 \neq 0$, which breaks both Stokes' area invariance and the Jacobi identity.
+A esfera quadridimensional $S^4$ é compacta, orientável e de dimensão par, mas não admite estrutura simplética. Sua segunda cohomologia de de Rham se anula ($H^{2}_{\mathrm{dR}}(S^4) = 0$), de modo que toda forma dupla fechada em $S^4$ é exata; pelo teorema acima, qualquer forma dupla exata satisfaz $\int_{S^4} \omega^2 = 0$ e não pode ser não degenerada em nenhum ponto. Do mesmo modo, em $\mathbb{R}^4$ a forma dupla não degenerada $\tilde{\omega} = e^{q^2} dq^1 \wedge dp_1 + dq^2 \wedge dp_2$ falha no fechamento porque $d\tilde{\omega} = e^{q^2} dq^2 \wedge dq^1 \wedge dp_1 \neq 0$, o que quebra tanto a invariância de área de Stokes quanto a identidade de Jacobi.
 
-### Common mistake
+### Erro comum
 
-Learners often treat nondegeneracy on an even-dimensional manifold as sufficient for a symplectic structure and overlook closedness $d\omega = 0$ (an almost symplectic form). Pointwise nondegeneracy still yields a nowhere-vanishing top form $\omega^n$, so an almost symplectic form defines an orientation; however, without $d\omega = 0$ there are no local canonical Darboux coordinates and the induced bracket fails the Jacobi identity.
+Os estudantes frequentemente tratam a não degenerescência em uma variedade de dimensão par como suficiente para uma estrutura simplética e negligenciam o fechamento $d\omega = 0$ (uma forma quase simplética). A não degenerescência pontual ainda produz uma forma de topo que não se anula em nenhum ponto $\omega^n$, de modo que uma forma quase simplética define uma orientação; no entanto, sem $d\omega = 0$ não existem coordenadas canônicas de Darboux locais e o colchete induzido falha na identidade de Jacobi.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Tensor bundles and differential forms and Hamiltonian dynamics and phase space. It provides the foundation for Darboux's theorem and local canonical coordinates and Hamiltonian vector fields and Liouville volume.
+Esta aula se baseia em Fibrados tensoriais e formas diferenciais e em Dinâmica hamiltoniana e espaço de fase. Ela fornece a base para o Teorema de Darboux e coordenadas canônicas locais e para Campos vetoriais hamiltonianos e volume de Liouville.

@@ -1,19 +1,19 @@
-# The Hartman-Grobman theorem
+# O teorema de Hartman-Grobman
 
-The Hartman-Grobman theorem says a hyperbolic fixed point and its linearisation have the same phase portrait up to a homeomorphism. The nonlinear terms bend the picture but do not change its topology.
+O teorema de Hartman-Grobman diz que um ponto fixo hiperbólico e sua linearização têm o mesmo retrato de fase a menos de um homeomorfismo. Os termos não lineares curvam a figura, mas não alteram sua topologia.
 
-## Hyperbolicity
+## Hiperbolicidade
 
-The theorem needs every eigenvalue of the Jacobian to have a non-zero real part. That condition rules out a centre, where the linear and nonlinear portraits can genuinely differ.
+O teorema exige que todo autovalor do jacobiano tenha parte real não nula. Essa condição exclui um centro, onde os retratos linear e não linear podem de fato diferir.
 
-## Topological conjugacy
+## Conjugação topológica
 
-A homeomorphism defined near the fixed point carries trajectories of the nonlinear flow onto trajectories of the linear flow. It preserves order in time and the topology of the orbits, not their shape.
+Um homeomorfismo definido nas proximidades do ponto fixo leva trajetórias do fluxo não linear em trajetórias do fluxo linear. Ele preserva a ordem no tempo e a topologia das órbitas, não a sua forma.
 
-## What is not preserved
+## O que não é preservado
 
-Angles between orbits, distances and periods are not preserved. A linear centre can become a nonlinear spiral with a very different rate, which is why a zero real part needs a separate analysis.
+Ângulos entre órbitas, distâncias e períodos não são preservados. Um centro linear pode se tornar uma espiral não linear com uma taxa bem diferente, e é por isso que uma parte real nula exige uma análise separada.
 
-To check your understanding, compute the eigenvalues, state the conjugacy and compare a centre with a spiral.
+Para verificar sua compreensão, calcule os autovalores, enuncie a conjugação e compare um centro com uma espiral.
 
-The theorem is the licence to classify a nonlinear fixed point by its Jacobian, and the licence expires exactly at the imaginary axis.
+O teorema é a licença para classificar um ponto fixo não linear pelo seu jacobiano, e a licença expira exatamente no eixo imaginário.

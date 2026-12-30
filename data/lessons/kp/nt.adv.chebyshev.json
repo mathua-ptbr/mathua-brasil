@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: theta at 10",
-    "section": "Worked: theta at 10",
+    "label": "Resolvido: teta em 10",
+    "section": "Resolvido: teta em 10",
     "subgoals": [
-      "List the primes 2, 3, 5, 7",
-      "Add their logs to 5.35",
-      "Compare against the asymptote x"
+      "Liste os primos 2, 3, 5, 7",
+      "Some seus logaritmos a 5,35",
+      "Compare com a assíntota x"
     ]
   },
   {
-    "label": "Worked: von Mangoldt at 8, 9, 12",
-    "section": "Worked: von Mangoldt at 8, 9, 12",
+    "label": "Resolvido: von Mangoldt em 8, 9, 12",
+    "section": "Resolvido: von Mangoldt em 8, 9, 12",
     "subgoals": [
-      "Detect the prime powers 8 and 9",
-      "Name their base-prime logs",
-      "Zero out 12 for its two distinct primes"
+      "Detecte as potências de primos 8 e 9",
+      "Nomeie seus logaritmos na base primo",
+      "Zere 12 por seus dois primos distintos"
     ]
   },
   {
-    "label": "Worked: psi at 10",
-    "section": "Worked: psi at 10",
+    "label": "Resolvido: psi em 10",
+    "section": "Resolvido: psi em 10",
     "subgoals": [
-      "Add the prime-power tail to theta(10)",
-      "Total the sum to 7.83",
-      "Read psi(x) as the sharpest PNT form"
+      "Some a cauda das potências de primos a teta(10)",
+      "Totalize a soma em 7,83",
+      "Leia psi(x) como a forma mais precisa do TNP"
     ]
   }
 ]

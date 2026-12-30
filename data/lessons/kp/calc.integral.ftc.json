@@ -1,49 +1,49 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Contrast instantaneous variation with accumulated quantity",
-      "State the two complementary claims",
-      "Preview antiderivative construction vs endpoint evaluation"
+      "Contrastar variação instantânea com quantidade acumulada",
+      "Enunciar as duas afirmações complementares",
+      "Pré-visualizar a construção da primitiva versus a avaliação nos extremos"
     ],
     "visual": {
       "type": "calc.accumulation",
-      "title": "The two halves of one theorem",
-      "caption": "The upper panel is the integrand and the shaded area. The lower panel is the accumulated area. The tangent there has slope equal to the height above it, which is the theorem.",
+      "title": "As duas metades de um mesmo teorema",
+      "caption": "O painel superior é o integrando e a área sombreada. O painel inferior é a área acumulada. A reta tangente ali tem inclinação igual à altura acima dela, que é o teorema.",
       "params": {
         "fn": "square",
         "a": 0.5,
         "x": 2
       },
       "predict": {
-        "question": "The fundamental theorem of calculus connects:",
+        "question": "O teorema fundamental do cálculo relaciona:",
         "options": [
-          "Area and antiderivatives",
-          "Limits and continuity",
-          "Derivatives and series"
+          "Área e primitivas",
+          "Limites e continuidade",
+          "Derivadas e séries"
         ],
         "answer": 0,
-        "explain": "It states ∫ₐᵇ f = F(b) − F(a) for a primitive F. The readout shows the slope of A matching f(x) at the same x."
+        "explain": "Ele afirma que ∫ₐᵇ f = F(b) − F(a) para uma primitiva F. A leitura mostra a inclinação de A coincidindo com f(x) no mesmo x."
       }
     }
   },
   {
-    "label": "The First Fundamental Theorem of Calculus",
-    "section": "The First Fundamental Theorem of Calculus",
+    "label": "O Primeiro Teorema Fundamental do Cálculo",
+    "section": "O Primeiro Teorema Fundamental do Cálculo",
     "subgoals": [
-      "Split the accumulation at x+h",
-      "Apply the integral mean value theorem",
-      "Take h to 0 through continuity"
+      "Dividir o acúmulo em x+h",
+      "Aplicar o teorema do valor médio para integrais",
+      "Tomar h tendendo a 0 usando a continuidade"
     ]
   },
   {
-    "label": "Extension to variable limits of integration",
-    "section": "Extension to variable limits of integration",
+    "label": "Extensão a limites de integração variáveis",
+    "section": "Extensão a limites de integração variáveis",
     "subgoals": [
-      "Split at a fixed constant c",
-      "Chain-rule through b(x) and a(x)",
-      "Weight each boundary by its speed"
+      "Dividir em uma constante fixa c",
+      "Aplicar a regra da cadeia através de b(x) e a(x)",
+      "Ponderar cada fronteira pela sua velocidade"
     ]
   }
 ]

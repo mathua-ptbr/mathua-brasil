@@ -1,144 +1,144 @@
-## Introduction
+## Introdução
 
-Integrals of irrational functions, where the variable appears under a radical sign, can be rather laborious if one does not know the techniques needed to evaluate them comfortably. As a rule, our aim is to reduce the initial integral to a form free of radicals and to turn the problem into an integral of a rational function, whose evaluation is far simpler.
+As integrais de funções irracionais, em que a variável aparece sob um sinal de radical, podem ser bastante trabalhosas se não se conhecem as técnicas necessárias para calculá-las com comodidade. Em regra, nosso objetivo é reduzir a integral inicial a uma forma livre de radicais e transformar o problema em uma integral de uma função racional, cujo cálculo é bem mais simples.
 
-Let $R(u,v)$ denote a rational function in the two indeterminates $u$ and $v.$ Consider a substitution $x=\chi(t)$ and set $\psi(t)=\sqrt[n]{\varphi\big(\chi(t)\big)}.$ If $\chi(t)$ and $\psi(t)$ are rational functions of $t,$ the substitution rationalises the integral and we have:
+Denote por $R(u,v)$ uma função racional nas duas indeterminadas $u$ e $v.$ Considere uma substituição $x=\chi(t)$ e faça $\psi(t)=\sqrt[n]{\varphi\big(\chi(t)\big)}.$ Se $\chi(t)$ e $\psi(t)$ são funções racionais de $t,$ a substituição racionaliza a integral e temos:
 
 $$\int R\big(x,\sqrt[n]{\varphi(x)}\big) \ dx=\int R\big(\chi(t),\psi(t)\big)\chi'(t) \ dt$$
 
-In what follows, every substitution is understood on an interval of the real domain where a branch of the radicals is fixed and the denominators do not vanish. This convention lets us read the identities between radicals and powers without introducing sign changes.
+No que segue, toda substituição é entendida em um intervalo do domínio real em que um ramo dos radicais está fixado e os denominadores não se anulam. Essa convenção permite ler as identidades entre radicais e potências sem introduzir mudanças de sinal.
 
-This is the formula of the general procedure, but it should be kept in mind that not every irrational function admits an elementary antiderivative. Integrals such as the one below belong to the class of elliptic integrals and cannot be expressed in terms of elementary functions:
+Esta é a fórmula do procedimento geral, mas convém ter em mente que nem toda função irracional admite uma primitiva elementar. Integrais como a de baixo pertencem à classe das integrais elípticas e não podem ser expressas em termos de funções elementares:
 
 $$\int\frac{dx}{\sqrt{1-x^4}}$$
 
-All the substitutions discussed in this entry therefore concern only the cases where rationalisation is possible, and elliptic integrals are left to a separate treatment. Before going on, make sure you have acquired the main integration techniques, since otherwise what follows may be hard to understand.
+Todas as substituições discutidas neste verbete dizem respeito, portanto, apenas aos casos em que a racionalização é possível, e as integrais elípticas ficam para um tratamento separado. Antes de prosseguir, certifique-se de ter adquirido as principais técnicas de integração, pois, caso contrário, o que segue pode ser difícil de compreender.
 
-## Radicals of linear fractional expressions
+## Radicais de expressões fracionárias lineares
 
-We begin with a relatively simple case, an integrand that is rational in $x$ and in the $n$-th root of a ratio of two first-degree binomials:
+Começamos com um caso relativamente simples, um integrando que é racional em $x$ e na raiz $n$-ésima de uma razão de dois binômios do primeiro grau:
 
 $$\int R\left(x,\sqrt[n]{\frac{ax+b}{cx+d}}\right) \tag{1}dx$$
 
-Before going on we must impose the condition $ad-bc\neq0,$ which rules out the case where numerator and denominator are proportional. If they were, the radical would reduce to a number and no substitution would be needed. The point becomes clearer with the following example. Set $a=2,$ $b=4,$ $c=1$ and $d=2,$ which gives:
+Antes de prosseguir, devemos impor a condição $ad-bc\neq0,$ que exclui o caso em que numerador e denominador são proporcionais. Se fossem, o radical se reduziria a um número e nenhuma substituição seria necessária. O ponto fica mais claro com o exemplo a seguir. Faça $a=2,$ $b=4,$ $c=1$ e $d=2,$ o que dá:
 
 $$\sqrt{\frac{2x+4}{x+2}}=\sqrt2 \qquad x\neq-2$$
 
-The radical is a constant and the integrand is already rational in $x$ alone, so no substitution is required. Since luck favours few, one more often meets integrals that do require a substitution, which for $(1)$ consists in replacing the radical with $t$:
+O radical é uma constante e o integrando já é racional apenas em $x$, de modo que nenhuma substituição é necessária. Como a sorte favorece poucos, encontram-se com mais frequência integrais que de fato exigem uma substituição, a qual, para $(1)$, consiste em substituir o radical por $t$:
 
 $$t=\sqrt[n]{\frac{ax+b}{cx+d}}$$
 
-The previous expression implies that:
+A expressão anterior implica que:
 
 $$t^n=\frac{ax+b}{cx+d}$$
 
-At this point we solve the second equality for $x,$ and a few elementary algebraic steps give:
+Neste ponto resolvemos a segunda igualdade em relação a $x,$ e alguns passos algébricos elementares dão:
 
 $$x=\frac{b-dt^n}{ct^n-a}$$
 
-This is a rational function of $t,$ and so is its derivative. Expanding the derivative of the quotient, the numerator collapses to the constant $ad-bc$ multiplied by $nt^{n-1}$:
+Esta é uma função racional de $t,$ e sua derivada também é. Desenvolvendo a derivada do quociente, o numerador se reduz à constante $ad-bc$ multiplicada por $nt^{n-1}$:
 
 $$dx=\frac{n(ad-bc)t^{n-1}}{(ct^n-a)^2} \ dt$$
 
-In this way the rationalisation is complete.
+Dessa forma, a racionalização está completa.
 
 - - -
 
-A frequent case occurs for $c=0$ and $d=1,$ when a simple first-degree binomial appears under the radical:
+Um caso frequente ocorre para $c=0$ e $d=1,$ quando um simples binômio do primeiro grau aparece sob o radical:
 
 $$\int R\big(x,\sqrt[n]{ax+b}\big) \ dx \qquad t=\sqrt[n]{ax+b}$$
 
-Here the inverse substitution is $x=(t^n-b)/a$ and the differential is $dx=(n/a)t^{n-1} \ dt.$
+Aqui a substituição inversa é $x=(t^n-b)/a$ e o diferencial é $dx=(n/a)t^{n-1} \ dt.$
 
-When the same binomial appears under radicals of different indices, a single substitution rationalises all of them, provided the chosen exponent is divisible by each index. The general form with several radicals is the following:
+Quando o mesmo binômio aparece sob radicais de índices diferentes, uma única substituição racionaliza todos eles, desde que o expoente escolhido seja divisível por cada índice. A forma geral com vários radicais é a seguinte:
 
 $$\int R\big(x,\sqrt[n_1]{ax+b},\dots,\sqrt[n_j]{ax+b}\big) \ dx$$
 
-Here we set $t^m=ax+b$ with $m$ equal to the least common multiple of $n_1,\dots,n_j.$ If $m$ is even, we choose $t\geq0.$ Every root then becomes an integer power of $t,$ because $\sqrt[n_i]{ax+b}=t^{m/n_i}$ and the exponent $m/n_i$ is an integer by the way $m$ was chosen.
+Aqui fazemos $t^m=ax+b$ com $m$ igual ao mínimo múltiplo comum de $n_1,\dots,n_j.$ Se $m$ é par, escolhemos $t\geq0.$ Cada raiz então se torna uma potência inteira de $t,$ pois $\sqrt[n_i]{ax+b}=t^{m/n_i}$ e o expoente $m/n_i$ é um inteiro pela forma como $m$ foi escolhido.
 
-To make the criterion more concrete, let us apply it to the following integral:
+Para tornar o critério mais concreto, vamos aplicá-lo à seguinte integral:
 
 $$\int\frac{dx}{\sqrt x+\sqrt[3]x}$$
 
-In this example the indices of the radicals are 2 and 3 respectively, and their least common multiple is 6. Setting $x=t^6$ with $t>0$, we get $dx=6t^5 \ dt,$ $\sqrt x=t^3$ and $\sqrt[3]x=t^2.$ A short calculation gives:
+Neste exemplo os índices dos radicais são 2 e 3, respectivamente, e seu mínimo múltiplo comum é 6. Fazendo $x=t^6$ com $t>0$, obtemos $dx=6t^5 \ dt,$ $\sqrt x=t^3$ e $\sqrt[3]x=t^2.$ Um cálculo curto dá:
 
 $$\int\frac{6t^5}{t^3+t^2} \ dt=6\int\frac{t^3}{t+1} \ dt$$
 
-The numerator now has higher degree than the denominator, so we can apply polynomial division, which gives:
+O numerador agora tem grau maior que o denominador, então podemos aplicar a divisão de polinômios, que dá:
 
 $$\frac{t^3}{t+1}=t^2-t+1-\frac{1}{t+1}$$
 
-The integral is elementary and we can proceed term by term:
+A integral é elementar e podemos prosseguir termo a termo:
 
 $$6\left(\frac{t^3}{3}-\frac{t^2}{2}+t-\ln|t+1|\right)=2t^3-3t^2+6t-6\ln(t+1)$$
 
-Since $t > 0$ we can drop the absolute value inside the logarithm. Returning now to the original variable, $t=\sqrt[6]x,$ hence $t^3=\sqrt x$ and $t^2=\sqrt[3]x$. The integral we started from is therefore:
+Como $t > 0$ podemos dispensar o valor absoluto dentro do logaritmo. Voltando agora à variável original, $t=\sqrt[6]x,$ logo $t^3=\sqrt x$ e $t^2=\sqrt[3]x$. A integral de que partimos é, portanto:
 
 $$\int\frac{dx}{\sqrt x+\sqrt[3]x}=2\sqrt x-3\sqrt[3]x+6\sqrt[6]x-6\ln\big(\sqrt[6]x+1\big)+k$$
 
 - - -
 
-Let us take a second example and evaluate the following integral:
+Tomemos um segundo exemplo e calculemos a seguinte integral:
 
 $$\int\sqrt{\frac{x}{1-x}} \ dx \qquad 0\leq x<1$$
 
-The coefficients are $a=1,$ $b=0,$ $c=-1,$ $d=1,$ so $ad-bc=1$ and the substitution must be applied. We set $t=\sqrt{x/(1-x)},$ from which $t^2(1-x)=x,$ and we obtain:
+Os coeficientes são $a=1,$ $b=0,$ $c=-1,$ $d=1,$ logo $ad-bc=1$ e a substituição deve ser aplicada. Fazemos $t=\sqrt{x/(1-x)},$ de onde $t^2(1-x)=x,$ e obtemos:
 
 $$x=\frac{t^2}{1+t^2} \qquad dx=\frac{2t}{(1+t^2)^2} \ dt$$
 
-At this point the integrand becomes a rational function:
+Neste ponto o integrando se torna uma função racional:
 
 $$\int t\cdot\frac{2t}{(1+t^2)^2} \ dt=2\int\frac{t^2}{(1+t^2)^2} \ dt$$
 
-A short digression: bear in mind that, in a great many contexts, adding and subtracting the same quantity within an expression you seem to be stuck on can turn the situation around. A classic trick, which students either do not know or struggle to handle because standard mathematics courses treat it as an almost superfluous embellishment, is to add and subtract 1. In our example, writing $t^2=(1+t^2)-1$ splits the quotient into the difference between $1/(1+t^2)$ and $1/(1+t^2)^2.$ The second term reduces to the case $n=2$ of the reduction formula for powers of a quadratic denominator, and we obtain:
+Uma pequena digressão: tenha em mente que, em muitíssimos contextos, somar e subtrair a mesma quantidade dentro de uma expressão na qual você parece estar travado pode virar a situação. Um truque clássico, que os estudantes ou desconhecem ou têm dificuldade em manejar porque os cursos padrão de matemática o tratam como um enfeite quase supérfluo, é somar e subtrair 1. Em nosso exemplo, escrever $t^2=(1+t^2)-1$ decompõe o quociente na diferença entre $1/(1+t^2)$ e $1/(1+t^2)^2.$ O segundo termo se reduz ao caso $n=2$ da fórmula de redução para potências de um denominador quadrático, e obtemos:
 
 $$\int\frac{dt}{(1+t^2)^2}=\frac{t}{2(1+t^2)}+\frac{1}{2}\arctan t$$
 
-To return now to the original variable, observe that $1+t^2=1/(1-x),$ hence $t/(1+t^2)=t(1-x)=\sqrt{x(1-x)}.$ The result is:
+Para voltar agora à variável original, observe que $1+t^2=1/(1-x),$ logo $t/(1+t^2)=t(1-x)=\sqrt{x(1-x)}.$ O resultado é:
 
 $$\int\sqrt{\frac{x}{1-x}} \ dx=\arctan\sqrt{\frac{x}{1-x}}-\sqrt{x(1-x)}+k$$
 
-## The square root of a quadratic trinomial
+## A raiz quadrada de um trinômio quadrático
 
-We now turn to the most frequent family of integrals, the one in which a second-degree polynomial appears under the radical:
+Passamos agora à família de integrais mais frequente, aquela em que um polinômio do segundo grau aparece sob o radical:
 
 $$\int R\big(x,\sqrt{ax^2+bx+c}\big) \ dx$$
 
-We must impose the conditions $a\neq0$ and $b^2-4ac\neq0$ to exclude a degenerate case. The first tool to use here is completing the square, which brings the trinomial back to one of the three canonical forms treated on the page about trigonometric substitution. It is better, though, to record first the two elementary antiderivatives that occur in almost every computation of this family. Write $Q(x)=ax^2+bx+c$ and $D=b^2-4ac,$ and observe that multiplying $Q$ by $4a$ and completing the square gives the identity:
+Devemos impor as condições $a\neq0$ e $b^2-4ac\neq0$ para excluir um caso degenerado. A primeira ferramenta a usar aqui é completar o quadrado, o que traz o trinômio de volta a uma das três formas canônicas tratadas na página sobre substituição trigonométrica. É melhor, porém, registrar primeiro as duas primitivas elementares que ocorrem em quase todo cálculo desta família. Escreva $Q(x)=ax^2+bx+c$ e $D=b^2-4ac,$ e observe que multiplicar $Q$ por $4a$ e completar o quadrado dá a identidade:
 
 $$4aQ(x)=(2ax+b)^2-D$$
 
-This relation suggests a linear substitution $w=2ax+b,$ with $dw=2a \ dx$. For $a>0$ the identity gives $\sqrt{Q(x)}=\sqrt{w^2-D}/(2\sqrt a),$ and the integral reduces to the antiderivative of $1/\sqrt{w^2-D}:$
+Esta relação sugere uma substituição linear $w=2ax+b,$ com $dw=2a \ dx$. Para $a>0$ a identidade dá $\sqrt{Q(x)}=\sqrt{w^2-D}/(2\sqrt a),$ e a integral se reduz à primitiva de $1/\sqrt{w^2-D}:$
 
 $$\int\frac{dx}{\sqrt{ax^2+bx+c}}=\frac{1}{\sqrt a}\ln\left|2ax+b+2\sqrt a\sqrt{ax^2+bx+c}\right|+k$$
 
-For $a<0$ the radicand is positive only on a bounded interval, and this forces the discriminant to be positive. The identity now gives $\sqrt{Q(x)}=\sqrt{D-w^2}/(2\sqrt{-a}),$ and the integral reduces to the arcsine antiderivative:
+Para $a<0$ o radicando é positivo apenas em um intervalo limitado, e isso força o discriminante a ser positivo. A identidade agora dá $\sqrt{Q(x)}=\sqrt{D-w^2}/(2\sqrt{-a}),$ e a integral se reduz à primitiva do arco-seno:
 
 $$\int\frac{dx}{\sqrt{ax^2+bx+c}}=-\frac{1}{\sqrt{-a}}\arcsin\frac{2ax+b}{\sqrt{b^2-4ac}}+k$$
 
-Since $Q'(x)=2ax+b,$ every binomial $mx+n$ decomposes as a linear combination of the derivative of the trinomial and the constant 1:
+Como $Q'(x)=2ax+b,$ todo binômio $mx+n$ se decompõe como combinação linear da derivada do trinômio e da constante 1:
 
 $$mx+n=\frac{m}{2a}(2ax+b)+\left(n-\frac{mb}{2a}\right)$$
 
-The first summand produces an immediate integral, because its numerator is exactly the derivative of the radicand and the antiderivative of $Q'/\sqrt Q$ is $2\sqrt Q.$ The second one leads back to the two formulas just written, so:
+A primeira parcela produz uma integral imediata, pois seu numerador é exatamente a derivada do radicando e a primitiva de $Q'/\sqrt Q$ é $2\sqrt Q.$ A segunda nos leva de volta às duas fórmulas que acabamos de escrever, logo:
 
 $$\int\frac{mx+n}{\sqrt{ax^2+bx+c}} \ dx=\frac{m}{a}\sqrt{ax^2+bx+c}+\left(n-\frac{mb}{2a}\right)\int\frac{dx}{\sqrt{ax^2+bx+c}}$$
 
-## The Euler substitutions
+## As substituições de Euler
 
-Things do not always run smoothly, however. Completing the square settles only the cases where the radical appears on its own in the numerator or in the denominator. When $R$ instead combines $x$ and the radical into an arbitrary fraction, the trigonometric route leads to the integral of a rational function of sine and cosine, which in turn calls for the Weierstrass substitution.
+As coisas nem sempre correm bem, porém. Completar o quadrado resolve apenas os casos em que o radical aparece sozinho no numerador ou no denominador. Quando $R$ em vez disso combina $x$ e o radical em uma fração arbitrária, a via trigonométrica leva à integral de uma função racional de seno e cosseno, que por sua vez exige a substituição de Weierstrass.
 
-In these cases the Euler substitutions come into play, and they rationalise the integrand directly, without going through trigonometric functions.
+Nestes casos entram em cena as substituições de Euler, e elas racionalizam o integrando diretamente, sem passar por funções trigonométricas.
 
-The first substitution requires $a>0$ and sets:
+A primeira substituição exige $a>0$ e faz:
 
 $$\sqrt{ax^2+bx+c}=t-x\sqrt a$$
 
-Squaring both sides cancels the term $ax^2$ and leaves $bx+c=t^2-2\sqrt atx.$ From here $x$ is obtained as a rational function of $t$:
+Elevando ambos os lados ao quadrado, cancela-se o termo $ax^2$ e resta $bx+c=t^2-2\sqrt atx.$ Daqui se obtém $x$ como função racional de $t$:
 
 $$x=\frac{t^2-c}{2\sqrt at+b}$$
 
-Differentiating the quotient gives the differential, and carrying the expression of $x$ back into the substitution gives the radical:
+Derivando o quociente obtém-se o diferencial, e levando a expressão de $x$ de volta à substituição obtém-se o radical:
 
 $$dx=\frac{2\big(\sqrt at^2+bt+\sqrt ac\big)}{(2\sqrt at+b)^2} 
 \ dt$$
@@ -147,51 +147,51 @@ $$\sqrt{ax^2+bx+c}=\frac{\sqrt at^2+bt+\sqrt ac}{2\sqrt at+b}$$
 
 - - -
 
-The second substitution requires $c>0$ and sets:
+A segunda substituição exige $c>0$ e faz:
 
 $$\sqrt{ax^2+bx+c}=xt+\sqrt c$$
 
-Squaring cancels the constant term and leaves $ax^2+bx=x^2t^2+2\sqrt cxt.$ Factoring out $x$ yields the solution $x=0,$ which does not determine the change of variables. On an interval where $x\neq0,$ we divide by $x$ and obtain a first-degree equation, hence:
+Elevando ao quadrado, cancela-se o termo constante e resta $ax^2+bx=x^2t^2+2\sqrt cxt.$ Colocando $x$ em evidência, obtém-se a solução $x=0,$ que não determina a mudança de variáveis. Em um intervalo em que $x\neq0,$ dividimos por $x$ e obtemos uma equação do primeiro grau, logo:
 
 $$x=\frac{2\sqrt ct-b}{a-t^2}$$
 
 - - -
 
-The third substitution requires the trinomial to have two distinct real roots $\alpha$ and $\beta,$ that is $b^2-4ac>0.$ In that case the factorisation holds:
+A terceira substituição exige que o trinômio tenha duas raízes reais distintas $\alpha$ e $\beta,$ isto é, $b^2-4ac>0.$ Nesse caso vale a fatoração:
 
 $$ax^2+bx+c=a(x-\alpha)(x-\beta)$$
 
-We then set:
+Fazemos então:
 
 $$\sqrt{ax^2+bx+c}=t(x-\alpha)$$
 
-Squaring everything and dividing by the common factor $x-\alpha$ we obtain:
+Elevando tudo ao quadrado e dividindo pelo fator comum $x-\alpha$ obtemos:
 
 $$x=\frac{a\beta-\alpha t^2}{a-t^2}$$
 
-It is useful to know that the three substitutions overlap in the cases they cover. When $a>0$ the first one applies. When $a<0$ the radicand is positive only on a bounded interval and the discriminant is therefore positive, which makes the third one applicable. The first and the third are enough to cover every trinomial whose radicand is not negative everywhere, while the second is a shortcut worth taking when $c>0,$ because it shortens the computations appreciably.
+É útil saber que as três substituições se sobrepõem nos casos que cobrem. Quando $a>0$ a primeira se aplica. Quando $a<0$ o radicando é positivo apenas em um intervalo limitado e o discriminante é, portanto, positivo, o que torna a terceira aplicável. A primeira e a terceira bastam para cobrir todo trinômio cujo radicando não seja negativo em toda parte, enquanto a segunda é um atalho que vale a pena tomar quando $c>0,$ pois encurta os cálculos de modo apreciável.
 
 - - -
 
-To clarify with a worked example what we have described so far, let us evaluate the following integral by this method:
+Para esclarecer com um exemplo resolvido o que descrevemos até aqui, calculemos a seguinte integral por este método:
 
 $$\int\frac{dx}{x\sqrt{x^2+x+1}}$$
 
-The trinomial has $a=1$ and $c=1,$ so we can use either the first or the second substitution (since the discriminant equals $-3,$ we can rule out the third). We choose the second and set:
+O trinômio tem $a=1$ e $c=1,$ então podemos usar a primeira ou a segunda substituição (como o discriminante é igual a $-3,$ podemos descartar a terceira). Escolhemos a segunda e fazemos:
 
 $$\sqrt{x^2+x+1}=xt+1$$
 
-Squaring and cancelling the constant term leaves $x^2+x=x^2t^2+2xt.$ Dividing by $x$ we get $x+1=xt^2+2t,$ and therefore:
+Elevando ao quadrado e cancelando o termo constante, resta $x^2+x=x^2t^2+2xt.$ Dividindo por $x$ obtemos $x+1=xt^2+2t,$ e portanto:
 
 $$x=\frac{2t-1}{1-t^2}$$
 
-From this expression we obtain the differential and the radical as rational functions of $t$:
+A partir desta expressão obtemos o diferencial e o radical como funções racionais de $t$:
 
 $$dx=\frac{2\big(t^2-t+1\big)}{(1-t^2)^2} \ dt$$
 
 $$\sqrt{x^2+x+1}=xt+1=\frac{t^2-t+1}{1-t^2}$$
 
-Substituting the three factors into the integrand and carrying out the computation we obtain:
+Substituindo os três fatores no integrando e efetuando o cálculo, obtemos:
 
 $$
 \begin{align}
@@ -200,63 +200,63 @@ $$
 \end{align}
 $$
 
-The final integral equals $\ln|2t-1|.$ From the substitution we then get $t=\big(\sqrt{x^2+x+1}-1\big)/x,$ hence $2t-1=\big(2\sqrt{x^2+x+1}-x-2\big)/x,$ and the antiderivative is:
+A integral final é igual a $\ln|2t-1|.$ Da substituição obtemos então $t=\big(\sqrt{x^2+x+1}-1\big)/x,$ logo $2t-1=\big(2\sqrt{x^2+x+1}-x-2\big)/x,$ e a primitiva é:
 
 $$\int\frac{dx}{x\sqrt{x^2+x+1}}=\ln\left|\frac{2\sqrt{x^2+x+1}-x-2}{x}\right|+k$$
 
-> Take it on trust that this procedure is far more efficient than trigonometric substitution, which in some cases can complicate the original integral considerably, making the computations much longer or even barely practicable. The advice is therefore to learn to handle these methods with some confidence, because the practical cases they apply to are rather frequent, so they can prove very useful, if not decisive, for solving integrals that look quite laborious at first sight.
+> Acredite que este procedimento é bem mais eficiente que a substituição trigonométrica, que em alguns casos pode complicar consideravelmente a integral original, tornando os cálculos muito mais longos ou até pouco praticáveis. O conselho, portanto, é aprender a manejar estes métodos com alguma segurança, pois os casos práticos a que se aplicam são bastante frequentes, de modo que podem se mostrar muito úteis, quando não decisivos, para resolver integrais que à primeira vista parecem bem trabalhosas.
 
-## Polynomial numerator and undetermined coefficients
+## Numerador polinomial e coeficientes a determinar
 
-Let us examine at this point a further case, the one where the radical appears only in the denominator and the numerator is a polynomial. The good news is that a method exists which avoids substitutions altogether. Let $P_n$ denote a polynomial of degree $n$ and, as above, let $Q(x)=ax^2+bx+c$ be the trinomial under the radical. We look for an antiderivative of the following form:
+Examinemos neste ponto um caso adicional, aquele em que o radical aparece apenas no denominador e o numerador é um polinômio. A boa notícia é que existe um método que dispensa completamente as substituições. Denote por $P_n$ um polinômio de grau $n$ e, como acima, seja $Q(x)=ax^2+bx+c$ o trinômio sob o radical. Procuramos uma primitiva da seguinte forma:
 
 $$\int\frac{P_n(x)}{\sqrt{Q(x)}} \ dx=S_{n-1}(x)\sqrt{Q(x)}+\lambda\int\frac{dx}{\sqrt{Q(x)}}$$
 
-$S_{n-1}$ is a polynomial of degree $n-1$ with unknown coefficients and $\lambda$ is a constant. The integral on the right is one of the two antiderivatives obtained above by completing the square, so it is already known. To determine the coefficients we differentiate the equality with respect to $x$ and multiply both sides by $\sqrt Q,$ an operation that removes every radical and leaves an identity between polynomials:
+$S_{n-1}$ é um polinômio de grau $n-1$ com coeficientes desconhecidos e $\lambda$ é uma constante. A integral à direita é uma das duas primitivas obtidas acima completando o quadrado, logo já é conhecida. Para determinar os coeficientes, derivamos a igualdade em relação a $x$ e multiplicamos ambos os lados por $\sqrt Q,$ operação que remove todo radical e deixa uma identidade entre polinômios:
 
 $$P_n(x)=S_{n-1}'(x)Q(x)+\frac{1}{2}S_{n-1}(x)Q'(x)+\lambda$$
 
-The two sides have the same degree $n,$ because $S_{n-1}'$ has degree $n-2$ and $Q$ has degree 2, while $S_{n-1}$ has degree $n-1$ and $Q'$ has degree 1. Comparing the coefficients produces $n+1$ linear equations in the $n$ unknowns of $S_{n-1}$ and in $\lambda,$ that is in $n+1$ unknowns, and the system is solved in succession starting from the highest degree. Let us see a worked case, which I hope will make the whole thing less murky. We evaluate the following integral:
+Os dois lados têm o mesmo grau $n,$ pois $S_{n-1}'$ tem grau $n-2$ e $Q$ tem grau 2, enquanto $S_{n-1}$ tem grau $n-1$ e $Q'$ tem grau 1. Comparando os coeficientes, obtêm-se $n+1$ equações lineares nas $n$ incógnitas de $S_{n-1}$ e em $\lambda,$ isto é, em $n+1$ incógnitas, e o sistema é resolvido sucessivamente a partir do grau mais alto. Vejamos um caso resolvido, que espero torne tudo menos nebuloso. Calculemos a seguinte integral:
 
 $$\int\frac{x^2}{\sqrt{x^2+1}} \ dx$$
 
-Here $n=2,$ so $S_1(x)=Ax+B$ and the identity between polynomials becomes:
+Aqui $n=2,$ logo $S_1(x)=Ax+B$ e a identidade entre polinômios se torna:
 
 $$x^2=A\big(x^2+1\big)+\frac{1}{2}(Ax+B)(2x)+\lambda=2Ax^2+Bx+(A+\lambda)$$
 
-Comparing the coefficients gives $A=1/2$ from the quadratic term, $B=0$ from the linear term and $\lambda=-1/2$ from the constant term. The remaining integral is the case $a=1,$ $b=0,$ $c=1$ of the formula for $a>0,$ which reduces to $\ln\big(x+\sqrt{x^2+1}\big)$. The antiderivative is therefore:
+Comparando os coeficientes, obtém-se $A=1/2$ do termo quadrático, $B=0$ do termo linear e $\lambda=-1/2$ do termo constante. A integral restante é o caso $a=1,$ $b=0,$ $c=1$ da fórmula para $a>0,$ que se reduz a $\ln\big(x+\sqrt{x^2+1}\big)$. A primitiva é, portanto:
 
 $$\int\frac{x^2}{\sqrt{x^2+1}} \ dx=\frac{x}{2}\sqrt{x^2+1}-\frac{1}{2}\ln\big(x+\sqrt{x^2+1}\big)+k$$
 
-## Binomial differentials
+## Diferenciais binomiais
 
-The last family of integrals we shall see has a structure different from those seen so far, because the radical applies to a binomial in which the variable appears with an arbitrary exponent. A binomial differential is defined as an expression of the form:
+A última família de integrais que veremos tem uma estrutura diferente das vistas até aqui, pois o radical se aplica a um binômio no qual a variável aparece com um expoente arbitrário. Um diferencial binomial é definido como uma expressão da forma:
 
 $$x^m\big(a+bx^n\big)^p \ dx \qquad a,b\neq0, \quad m,n,p\in\mathbb{Q}, \quad n\neq0$$
 
-The assumption $n\neq0$ excludes the degenerate case $n=0,$ in which the factor $(a+bx^n)^p$ is constant and the integral, when defined, reduces to the integral of a monomial.
+A hipótese $n\neq0$ exclui o caso degenerado $n=0,$ em que o fator $(a+bx^n)^p$ é constante e a integral, quando definida, se reduz à integral de um monômio.
 
-Setting $z=x^n,$ from which $dz=nx^{n-1} \ dx,$ the integral is rewritten in a form that brings out the exponents $(m+1)/n-1$ and $p,$ on which the classification below depends:
+Fazendo $z=x^n,$ de onde $dz=nx^{n-1} \ dx,$ a integral é reescrita em uma forma que evidencia os expoentes $(m+1)/n-1$ e $p,$ dos quais depende a classificação abaixo:
 
 $$\int x^m\big(a+bx^n\big)^p \ dx=\frac{1}{n}\int z^{\frac{m+1}{n}-1}(a+bz)^p \ dz$$
 
-In the general case the antiderivative is not elementary at all. The result that establishes exactly when it is, due to Chebyshev (but outside our treatment), concerns the following three numbers:
+No caso geral a primitiva não é elementar de modo algum. O resultado que estabelece exatamente quando ela é, devido a Chebyshev (mas fora de nosso tratamento), diz respeito aos três números seguintes:
 
 $$p \qquad \frac{m+1}{n} \qquad \frac{m+1}{n}+p$$
 
-Just note that, in these cases, the integral is expressible through elementary functions if and only if at least one of these three numbers is an integer.
+Basta observar que, nesses casos, a integral é expressável por meio de funções elementares se e somente se ao menos um destes três números for um inteiro.
 
-+ If $p$ is an integer, the integrand is rational in the powers of $x^{1/s},$ where $s$ is the least common multiple of the denominators of $m$ and $n,$ so we set $x=t^s.$
-+ If $(m+1)/n$ is an integer, we set $a+bx^n=t^s,$ where $s$ is the denominator of $p.$
-+ If $(m+1)/n+p$ is an integer, we set $ax^{-n}+b=t^s,$ with the same $s.$
++ Se $p$ é um inteiro, o integrando é racional nas potências de $x^{1/s},$ onde $s$ é o mínimo múltiplo comum dos denominadores de $m$ e $n,$ então fazemos $x=t^s.$
++ Se $(m+1)/n$ é um inteiro, fazemos $a+bx^n=t^s,$ onde $s$ é o denominador de $p.$
++ Se $(m+1)/n+p$ é um inteiro, fazemos $ax^{-n}+b=t^s,$ com o mesmo $s.$
 
 - - -
 
-The second case is easy to recognise. Consider for instance:
+O segundo caso é fácil de reconhecer. Considere, por exemplo:
 
 $$\int\frac{\sqrt[3]{1+\sqrt[4]x}}{\sqrt x} \ dx \qquad x>0$$
 
-Rewritten as a binomial differential it has $m=-1/2,$ $n=1/4$ and $p=1/3.$ The denominator of $p$ equals 3, and the substitution is $1+x^{1/4}=t^3,$ from which:
+Reescrita como diferencial binomial, ela tem $m=-1/2,$ $n=1/4$ e $p=1/3.$ O denominador de $p$ é igual a 3, e a substituição é $1+x^{1/4}=t^3,$ de onde:
 
 $$x=\big(t^3-1\big)^4$$
 
@@ -264,7 +264,7 @@ $$dx=12t^2\big(t^3-1\big)^3 \ dt$$
 
 $$\sqrt x=\big(t^3-1\big)^2$$
 
-We can rewrite everything as
+Podemos reescrever tudo como
 
 $$
 \begin{align}
@@ -273,25 +273,25 @@ $$
 \end{align}
 $$
 
-Returning to the original variable with $t=\sqrt[3]{1+\sqrt[4]x}$ we obtain:
+Voltando à variável original com $t=\sqrt[3]{1+\sqrt[4]x}$ obtemos:
 
 $$\int\frac{\sqrt[3]{1+\sqrt[4]x}}{\sqrt x} \ dx=\frac{12}{7}\big(1+\sqrt[4]x\big)^{7/3}-3\big(1+\sqrt[4]x\big)^{4/3}+k$$
 
-A little laborious, as you have seen, but feasible.
+Um pouco trabalhoso, como você viu, mas factível.
 
 - - -
 
-The third case is the least immediate to recognise, because the condition involves a sum and not a single exponent. Take for instance:
+O terceiro caso é o menos imediato de reconhecer, pois a condição envolve uma soma e não um único expoente. Tome, por exemplo:
 
 $$\int\frac{dx}{x^4\sqrt{1+x^2}} \qquad x>0$$
 
-The exponents are $m=-4,$ $n=2$ and $p=-1/2.$ Neither $p$ nor $(m+1)/n=-3/2$ is an integer, while the sum $(m+1)/n+p=-2$ is, so we set $x^{-2}+1=t^2$ with $t>1.$ From this relation $x^2=1/(t^2-1),$ and differentiating we obtain:
+Os expoentes são $m=-4,$ $n=2$ e $p=-1/2.$ Nem $p$ nem $(m+1)/n=-3/2$ é um inteiro, enquanto a soma $(m+1)/n+p=-2$ é, então fazemos $x^{-2}+1=t^2$ com $t>1.$ Desta relação $x^2=1/(t^2-1),$ e derivando obtemos:
 
 $$dx=-t\big(t^2-1\big)^{-3/2} \ dt$$
 
 $$\sqrt{1+x^2}=\frac{t}{\sqrt{t^2-1}}$$
 
-Simplifying the powers of $t^2-1,$ the integrand reduces once again to a polynomial, and therefore:
+Simplificando as potências de $t^2-1,$ o integrando se reduz mais uma vez a um polinômio, e portanto:
 
 $$
 \begin{align}
@@ -301,21 +301,21 @@ $$
 \end{align}
 $$
 
-Returning to the original substitution, with $t=\sqrt{1+x^2}/x$ and collecting the radical as a common factor, we obtain:
+Voltando à substituição original, com $t=\sqrt{1+x^2}/x$ e colocando o radical em evidência como fator comum, obtemos:
 
 $$\int\frac{dx}{x^4\sqrt{1+x^2}}=\frac{\big(2x^2-1\big)\sqrt{1+x^2}}{3x^3}+k$$
 
-## Remarks on the choice of the substitution
+## Observações sobre a escolha da substituição
 
-We can summarise the choice of the criterion to use in the following points.
+Podemos resumir a escolha do critério a usar nos seguintes pontos.
 
-+ For roots of a first-degree binomial, including roots of different indices, set $t^m=ax+b$ with $m$ the least common multiple of the indices.
-+ For the root of a ratio of two first-degree binomials, set $t$ equal to the radical, after checking that $ad-bc\neq0.$
-+ For the square root of a quadratic trinomial appearing on its own, complete the square and apply the trigonometric substitution, or use the two direct formulas obtained above.
-+ For the root of a trinomial inside an arbitrary rational expression, choose among the three Euler substitutions according to the sign of $a,$ the sign of $c$ and the discriminant.
-+ For a polynomial divided by the square root of a trinomial, apply the method of undetermined coefficients.
-+ For a power of $x$ multiplied by a power of a binomial in $x^n,$ check Chebyshev's criterion and choose among the three corresponding substitutions.
++ Para raízes de um binômio do primeiro grau, incluindo raízes de índices diferentes, faça $t^m=ax+b$ com $m$ o mínimo múltiplo comum dos índices.
++ Para a raiz de uma razão de dois binômios do primeiro grau, faça $t$ igual ao radical, após verificar que $ad-bc\neq0.$
++ Para a raiz quadrada de um trinômio quadrático aparecendo sozinha, complete o quadrado e aplique a substituição trigonométrica, ou use as duas fórmulas diretas obtidas acima.
++ Para a raiz de um trinômio dentro de uma expressão racional arbitrária, escolha entre as três substituições de Euler conforme o sinal de $a,$ o sinal de $c$ e o discriminante.
++ Para um polinômio dividido pela raiz quadrada de um trinômio, aplique o método dos coeficientes a determinar.
++ Para uma potência de $x$ multiplicada por uma potência de um binômio em $x^n,$ verifique o critério de Chebyshev e escolha entre as três substituições correspondentes.
 
-An integral can fall under more than one entry of the list, and in that case the decision is best made on the length of the computations that each route involves. This is of course not immediate beforehand, but with a little experience it becomes reasonably easy to see which substitution is preferable.
+Uma integral pode se enquadrar em mais de um item da lista e, nesse caso, a decisão é melhor tomada com base no comprimento dos cálculos que cada caminho envolve. Isso, é claro, não é imediato de antemão, mas com um pouco de experiência torna-se razoavelmente fácil ver qual substituição é preferível.
 
-> Outside these families an elementary antiderivative does not exist in general. If $P$ is a polynomial of degree 3 or 4 with no multiple roots, the integral $\int \frac{dx}{\sqrt{P(x)}}$ is an elliptic integral. The mere presence of $\sqrt{P(x)}$ in the integrand is not enough to rule out an elementary antiderivative, because multiple roots or particular numerators can reduce the integral to elementary forms. Elliptic integrals appear, for example, in computing the length of an arc of an ellipse, and they are studied as special functions.
+> Fora destas famílias, uma primitiva elementar não existe em geral. Se $P$ é um polinômio de grau 3 ou 4 sem raízes múltiplas, a integral $\int \frac{dx}{\sqrt{P(x)}}$ é uma integral elíptica. A mera presença de $\sqrt{P(x)}$ no integrando não basta para descartar uma primitiva elementar, pois raízes múltiplas ou numeradores particulares podem reduzir a integral a formas elementares. Integrais elípticas aparecem, por exemplo, no cálculo do comprimento de um arco de elipse, e são estudadas como funções especiais.

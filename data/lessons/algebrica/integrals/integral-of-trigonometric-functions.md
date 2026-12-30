@@ -1,8 +1,8 @@
-> Content sourced from [Algebrica](https://algebrica.org/integral-of-trigonometric-functions/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/integral-of-trigonometric-functions/), CC BY-NC 4.0
 
-## Introduction
+## Introdução
 
-On the individual [function](<../functions/>) pages, such as those for [sine](<../sine-function/>), [cosine](<../cosine-function/>), [tangent](<../tangent-function/>), and [cotangent](<../cotangent-function/>), the corresponding antiderivatives are stated alongside the other defining properties. These integrals are straightforward to compute and worth keeping in mind, since they appear constantly in problem solving. The list below collects the antiderivatives of all the main trigonometric functions, giving an immediate overall view of the essential results. The final six entries record the corresponding [hyperbolic](<../?s=hyperbolic+functions>) integrals, included here for completeness because they arise from the same techniques and are often needed alongside their circular counterparts.
+Nas páginas individuais de [funções](<../functions/>), como as de [seno](<../sine-function/>), [cosseno](<../cosine-function/>), [tangente](<../tangent-function/>) e [cotangente](<../cotangent-function/>), as primitivas correspondentes são apresentadas junto com as demais propriedades que as definem. Essas integrais são simples de calcular e vale a pena tê-las em mente, pois aparecem constantemente na resolução de problemas. A lista abaixo reúne as primitivas de todas as principais funções trigonométricas, oferecendo uma visão geral imediata dos resultados essenciais. As seis últimas entradas registram as integrais [hiperbólicas](<../?s=hyperbolic+functions>) correspondentes, incluídas aqui por completude, pois decorrem das mesmas técnicas e costumam ser necessárias junto com suas contrapartes circulares.
 
   * \[\text{1. } \quad \int \sin x\,dx = -\cos x + c\]
 
@@ -29,261 +29,261 @@ On the individual [function](<../functions/>) pages, such as those for [sine](<.
   * \[\text{12. } \quad \int \operatorname{csch} x\,dx = \ln\left|\tanh\frac{x}{2}\right| + c\]
 
 
-> Here \(c\) denotes the constant of integration, included to represent the entire family of antiderivatives associated with an [indefinite integral](<../indefinite-integrals/>). Each value of \(c\) corresponds to a different primitive, and all of them share the same derivative.
+> Aqui \(c\) denota a constante de integração, incluída para representar toda a família de primitivas associada a uma [integral indefinida](<../indefinite-integrals/>). Cada valor de \(c\) corresponde a uma primitiva diferente, e todas compartilham a mesma derivada.
 
-## Integrals of trigonometric powers with \(n\) even
+## Integrais de potências trigonométricas com \(n\) par
 
-A frequent case in which the antiderivative is not immediately accessible occurs when sine or cosine appears raised to an integer power, namely:
+Um caso frequente em que a primitiva não é imediatamente acessível ocorre quando o seno ou o cosseno aparece elevado a uma potência inteira, a saber:
 
 \[\int \sin^{n} x\,dx\] \[\int \cos^{n} x\,dx\]
 
-When the exponent \(n\) is even, the integral is simplified by rewriting the squared trigonometric terms through the power-reduction identities:
+Quando o expoente \(n\) é par, a integral é simplificada reescrevendo os termos trigonométricos ao quadrado por meio das identidades de redução de potência:
 
 \[\sin^{2} x = \frac{1 - \cos 2x}{2}\] \[\cos^{2} x = \frac{1 + \cos 2x}{2}\]
 
-These identities lower the power of the function and make the integral accessible. They follow directly from two standard relationships. Starting from the [Pythagorean identity](<../pythagorean-identity/>):
+Essas identidades reduzem a potência da função e tornam a integral acessível. Elas decorrem diretamente de duas relações padrão. Partindo da [identidade fundamental](<../pythagorean-identity/>):
 
 \[\sin^{2}x + \cos^{2}x = 1 \]
 
-and combining it with the [double-angle formula](<../trigonometric-identities/>):
+e combinando-a com a [fórmula do arco duplo](<../trigonometric-identities/>):
 
 \[\cos 2x = \cos^{2}x - \sin^{2}x \]
 
-we can express \(\cos 2x\) entirely in terms of either \(\cos^{2}x\) or \(\sin^{2}x\).
+podemos expressar \(\cos 2x\) inteiramente em termos de \(\cos^{2}x\) ou de \(\sin^{2}x\).
 
-Replacing \(\sin^{2}x\) with \(1 - \cos^{2}x\) we obtain:
+Substituindo \(\sin^{2}x\) por \(1 - \cos^{2}x\), obtemos:
 
 \[\cos 2x = \cos^{2}x - (1 - \cos^{2}x) = 2\cos^{2}x - 1 \]
 
-Solving this expression for \(\cos^{2}x\) yields:
+Resolvendo essa expressão para \(\cos^{2}x\), obtemos:
 
 \[\cos^{2}x = \frac{1 + \cos 2x}{2} \]
 
-A similar argument holds for \(\sin^{2}x\). Substituting \(\cos^{2}x = 1 - \sin^{2}x\) into the double-angle formula gives:
+Um argumento semelhante vale para \(\sin^{2}x\). Substituindo \(\cos^{2}x = 1 - \sin^{2}x\) na fórmula do arco duplo, obtemos:
 
 \[\cos 2x = (1 - \sin^{2}x) - \sin^{2}x = 1 - 2\sin^{2}x \]
 
-Solving for \(\sin^{2}x\) gives:
+Resolvendo para \(\sin^{2}x\), obtemos:
 
 \[\sin^{2}x = \frac{1 - \cos 2x}{2} \]
 
-  * definition 1.  The identities \( \sin^{2} x = \frac{1 - \cos 2x}{2} \) and \( \cos^{2} x = \frac{1 + \cos 2x}{2} \), which express a squared sine or cosine in terms of the cosine of the double angle. They lower the exponent of a trigonometric power by one degree at the cost of doubling the argument, and they follow from the Pythagorean identity combined with the double-angle formula for the cosine.
+  * definição 1.  As identidades \( \sin^{2} x = \frac{1 - \cos 2x}{2} \) e \( \cos^{2} x = \frac{1 + \cos 2x}{2} \), que expressam um seno ou cosseno ao quadrado em termos do cosseno do arco duplo. Elas reduzem o expoente de uma potência trigonométrica em um grau ao custo de dobrar o argumento, e decorrem da identidade fundamental combinada com a fórmula do arco duplo para o cosseno.
 
 
-## Example 1
+## Exemplo 1
 
-As an illustration of the method, let us consider the following integral:
+Como ilustração do método, consideremos a seguinte integral:
 
 \[\int 2\cos^{4}x\,dx \]
 
-To handle the fourth power of the cosine, we start by recalling the power-reduction identity:
+Para lidar com a quarta potência do cosseno, começamos recordando a identidade de redução de potência:
 
 \[\cos^{2}x = \frac{1+\cos 2x}{2} \]
 
-Applying this identity allows us to rewrite the expression in a more manageable form:
+Aplicando essa identidade, podemos reescrever a expressão de uma forma mais manejável:
 
 \[\begin{aligned} \cos^{4}x & = \left(\frac{1+\cos 2x}{2}\right)^{2} \\\\[6pt] &= \frac{1}{4}\left(1 + 2\cos 2x + \cos^{2} 2x\right) \end{aligned} \]
 
-At this point, one power of cosine still remains. We reduce it using the identity:
+Neste ponto, ainda resta uma potência de cosseno. Reduzimo-la usando a identidade:
 
 \[\cos^{2} 2x = \frac{1+\cos 4x}{2} \]
 
-Substituting this expression into the previous result gives:
+Substituindo essa expressão no resultado anterior, obtemos:
 
 \[\begin{aligned} \cos^{4}x & = \frac{1}{4}\left(1 + 2\cos 2x + \frac{1+\cos 4x}{2}\right) \\\\[6pt] &= \frac{1}{4}\left(\frac{3}{2} + 2\cos 2x + \frac{1}{2}\cos 4x\right) \\\\[6pt] &= \frac{3}{8} + \frac{1}{2}\cos 2x + \frac{1}{8}\cos 4x \end{aligned} \]
 
-Multiplying by 2, as required by the original integral, we obtain the simplified form:
+Multiplicando por 2, como exige a integral original, obtemos a forma simplificada:
 
 \[2\cos^{4}x = \frac{3}{4} + \cos 2x + \frac{1}{4}\cos 4x \]
 
-Integrating each term separately, we obtain:
+Integrando cada termo separadamente, obtemos:
 
 \[\int 2\cos^{4}x\,dx = \frac{3}{4}x + \frac{1}{2}\sin 2x + \frac{1}{16}\sin 4x + c \]
 
-> The fourth power has therefore been reduced to a sum of elementary terms, each integrable on sight, which is the central advantage of the power-reduction approach when the exponent is even.
+> A quarta potência foi, portanto, reduzida a uma soma de termos elementares, cada um integrável de imediato, o que é a vantagem central da abordagem de redução de potência quando o expoente é par.
 
-## Integrals of trigonometric powers with \(n\) odd
+## Integrais de potências trigonométricas com \(n\) ímpar
 
-When the exponent \(n\) is odd, the method becomes more direct. We separate one factor of the function whose power is odd and rewrite the remaining even power using the Pythagorean identity. Writing \(n = 2k + 1\), for sine this gives:
+Quando o expoente \(n\) é ímpar, o método torna-se mais direto. Separamos um fator da função cuja potência é ímpar e reescrevemos a potência par restante usando a identidade fundamental. Escrevendo \(n = 2k + 1\), para o seno obtemos:
 
 \[\begin{aligned} \int \sin^{n} x\,dx &= \int \sin x\,(\sin^{2}x)^{k}\,dx \\\\[6pt] &= \int \sin x\,(1 - \cos^{2}x)^{k}\,dx \end{aligned} \]
 
-The [substitution](<../integration-by-substitution/>):
+A [substituição](<../integration-by-substitution/>):
 
 \[u = \cos x \] \[du = -\sin x\,dx \]
 
-transforms the integral into a [polynomial](<../polynomials/>) in \(u\), which can then be integrated without difficulty. The procedure for an odd power of cosine is entirely analogous: one extracts a single factor \(\cos x\) and rewrites the remaining even power using
+transforma a integral em um [polinômio](<../polynomials/>) em \(u\), que pode então ser integrado sem dificuldade. O procedimento para uma potência ímpar do cosseno é inteiramente análogo: extrai-se um único fator \(\cos x\) e reescreve-se a potência par restante usando
 
 \[\cos^{2}x = 1 - \sin^{2}x \]
 
-leading to the substitution \(u = \sin x\). In both cases, isolating one factor reduces the integral to a polynomial form.
+o que leva à substituição \(u = \sin x\). Em ambos os casos, isolar um fator reduz a integral a uma forma polinomial.
 
-  * definition 2.  A technique for integrating an odd power \( \int \sin^{n} x \, dx \) or \( \int \cos^{n} x \, dx \) with \( n = 2k + 1 \). One factor of the function is detached and the remaining even power is rewritten through the Pythagorean identity, so that \( \sin^{n} x = \sin x \,(1 - \cos^{2} x)^{k} \) or \( \cos^{n} x = \cos x \,(1 - \sin^{2} x)^{k} \). The substitution \( u = \cos x \) or \( u = \sin x \) then turns the integral into a polynomial in \( u \).
+  * definição 2.  Uma técnica para integrar uma potência ímpar \( \int \sin^{n} x \, dx \) ou \( \int \cos^{n} x \, dx \) com \( n = 2k + 1 \). Um fator da função é destacado e a potência par restante é reescrita por meio da identidade fundamental, de modo que \( \sin^{n} x = \sin x \,(1 - \cos^{2} x)^{k} \) ou \( \cos^{n} x = \cos x \,(1 - \sin^{2} x)^{k} \). A substituição \( u = \cos x \) ou \( u = \sin x \) transforma então a integral em um polinômio em \( u \).
 
 
-## Example 2
+## Exemplo 2
 
-Consider the following integral:
+Consideremos a seguinte integral:
 
 \[\int \cos^{5}x \, dx\]
 
-The exponent is odd, so the strategy is to isolate one factor of cosine and rewrite the remaining even [power](<../powers/>) using the Pythagorean identity. We write:
+O expoente é ímpar, então a estratégia é isolar um fator do cosseno e reescrever a [potência](<../powers/>) par restante usando a identidade fundamental. Escrevemos:
 
 \[\int \cos^{5}x \, dx = \int \cos^{4}x \cdot \cos x \, dx\]
 
-The factor \(\cos^{4}x\) is an even power, so we can express it in terms of \(\sin^{2}x\):
+O fator \(\cos^{4}x\) é uma potência par, então podemos expressá-lo em termos de \(\sin^{2}x\):
 
 \[\cos^{4}x = (\cos^{2}x)^{2} = (1 - \sin^{2}x)^{2}\]
 
-The integral becomes:
+A integral torna-se:
 
 \[\int (1 - \sin^{2}x)^{2} \cdot \cos x \, dx\]
 
-At this point the factor \(\cos x \, dx\) is exactly the differential of \(\sin x\), so we set:
+Neste ponto, o fator \(\cos x \, dx\) é exatamente o diferencial de \(\sin x\), então fazemos:
 
 \[u = \sin x \qquad du = \cos x \, dx\]
 
-and the integral transforms into a [polynomial](<../polynomials/>) in \(u\):
+e a integral se transforma em um [polinômio](<../polynomials/>) em \(u\):
 
 \[\int (1 - u^{2})^{2} \, du\]
 
-Expanding the square we obtain:
+Expandindo o quadrado, obtemos:
 
 \[\int (1 - 2u^{2} + u^{4}) \, du\]
 
-Each term integrates immediately:
+Cada termo integra-se imediatamente:
 
 \[u - \frac{2}{3}u^{3} + \frac{1}{5}u^{5} + c\]
 
-Substituting back \(u = \sin x\) we have:
+Substituindo de volta \(u = \sin x\), temos:
 
 \[\sin x - \frac{2}{3}\sin^{3}x + \frac{1}{5}\sin^{5}x + c\]
 
-> The substitution resolved the integral cleanly because the isolated factor \(\cos x\) was precisely the derivative of \(u = \sin x\). Recognising this pattern is what reduces the odd-exponent case to a routine polynomial integration.
+> A substituição resolveu a integral de forma limpa porque o fator isolado \(\cos x\) era precisamente a derivada de \(u = \sin x\). Reconhecer esse padrão é o que reduz o caso de expoente ímpar a uma integração polinomial de rotina.
 
-## Mixed powers of sine and cosine
+## Potências mistas de seno e cosseno
 
-A more general situation arises when sine and cosine appear together, in integrals of the form:
+Uma situação mais geral surge quando seno e cosseno aparecem juntos, em integrais da forma:
 
 \[\int \sin^{m} x \cos^{n} x\,dx\]
 
-The strategy depends on the parity of the exponents, and it combines the two methods already developed. If at least one of the exponents is odd, the odd-power technique applies directly. Suppose \(n\) is odd. We isolate one factor of \(\cos x\), convert the remaining even power of cosine into sine through \(\cos^{2}x = 1 - \sin^{2}x\), and use the substitution \(u = \sin x\). If instead \(m\) is odd, the symmetric procedure isolates one factor of \(\sin x\) and substitutes \(u = \cos x\). When both exponents are odd, either choice works.
+A estratégia depende da paridade dos expoentes e combina os dois métodos já desenvolvidos. Se ao menos um dos expoentes for ímpar, a técnica da potência ímpar se aplica diretamente. Suponhamos que \(n\) seja ímpar. Isolamos um fator de \(\cos x\), convertemos a potência par restante do cosseno em seno por meio de \(\cos^{2}x = 1 - \sin^{2}x\) e usamos a substituição \(u = \sin x\). Se, em vez disso, \(m\) for ímpar, o procedimento simétrico isola um fator de \(\sin x\) e substitui \(u = \cos x\). Quando ambos os expoentes são ímpares, qualquer uma das escolhas funciona.
 
-If both \(m\) and \(n\) are even, no factor can be split off to serve as a differential. In this case the power-reduction identities are applied to every squared term:
+Se tanto \(m\) quanto \(n\) forem pares, nenhum fator pode ser separado para servir como diferencial. Nesse caso, as identidades de redução de potência são aplicadas a cada termo ao quadrado:
 
 \[\sin^{2} x = \frac{1 - \cos 2x}{2}\] \[\cos^{2} x = \frac{1 + \cos 2x}{2}\]
 
-The identity \(\sin x \cos x = \tfrac{1}{2}\sin 2x\) is frequently useful as well, since it lowers the combined degree in a single step. Repeated application reduces the integrand to a sum of terms of the form \(\cos kx\), each of which integrates immediately, exactly as in Example 1.
+A identidade \(\sin x \cos x = \tfrac{1}{2}\sin 2x\) também é frequentemente útil, pois reduz o grau combinado em um único passo. A aplicação repetida reduz o integrando a uma soma de termos da forma \(\cos kx\), cada um dos quais integra imediatamente, exatamente como no Exemplo 1.
 
-  * definition 3.  A strategy for integrals of the form \( \int \sin^{m} x \cos^{n} x \, dx \), chosen according to the parity of the exponents. If at least one exponent is odd, one factor of that function is detached and the remaining even power is converted through \( \sin^{2} x + \cos^{2} x = 1 \), leading to a substitution that produces a polynomial integrand. If both exponents are even, the power-reduction identities, together with \( \sin x \cos x = \frac{1}{2} \sin 2x \), are applied repeatedly until the integrand becomes a sum of terms of the form \( \cos kx \).
+  * definição 3.  Uma estratégia para integrais da forma \( \int \sin^{m} x \cos^{n} x \, dx \), escolhida de acordo com a paridade dos expoentes. Se ao menos um expoente for ímpar, um fator dessa função é destacado e a potência par restante é convertida por meio de \( \sin^{2} x + \cos^{2} x = 1 \), levando a uma substituição que produz um integrando polinomial. Se ambos os expoentes forem pares, as identidades de redução de potência, juntamente com \( \sin x \cos x = \frac{1}{2} \sin 2x \), são aplicadas repetidamente até que o integrando se torne uma soma de termos da forma \( \cos kx \).
 
 
-## Example 3
+## Exemplo 3
 
-Consider the following integral:
+Consideremos a seguinte integral:
 
 \[\int \sin^{2} x \cos^{3} x \, dx\]
 
-The exponent of cosine is odd, so we isolate one factor of \(\cos x\) and rewrite the remaining even power in terms of sine:
+O expoente do cosseno é ímpar, então isolamos um fator de \(\cos x\) e reescrevemos a potência par restante em termos do seno:
 
 \[\int \sin^{2} x \cos^{3} x \, dx = \int \sin^{2} x \cdot \cos^{2} x \cdot \cos x \, dx\]
 
-Using \(\cos^{2}x = 1 - \sin^{2}x\), the integral becomes:
+Usando \(\cos^{2}x = 1 - \sin^{2}x\), a integral torna-se:
 
 \[\int \sin^{2} x \,(1 - \sin^{2}x) \cdot \cos x \, dx\]
 
-The factor \(\cos x \, dx\) is the differential of \(\sin x\), so we set:
+O fator \(\cos x \, dx\) é o diferencial de \(\sin x\), então fazemos:
 
 \[u = \sin x \qquad du = \cos x \, dx\]
 
-and the integral transforms into a [polynomial](<../polynomials/>) in \(u\):
+e a integral se transforma em um [polinômio](<../polynomials/>) em \(u\):
 
 \[\int u^{2}\,(1 - u^{2}) \, du = \int (u^{2} - u^{4}) \, du\]
 
-Each term integrates immediately:
+Cada termo integra-se imediatamente:
 
 \[\frac{1}{3}u^{3} - \frac{1}{5}u^{5} + c\]
 
-Substituting back \(u = \sin x\) we have:
+Substituindo de volta \(u = \sin x\), temos:
 
 \[\frac{1}{3}\sin^{3}x - \frac{1}{5}\sin^{5}x + c\]
 
-The presence of a second function raised to a power did not change the method: as long as one factor with an odd exponent can be detached, the integral reduces to a polynomial in the complementary function.
+A presença de uma segunda função elevada a uma potência não alterou o método: desde que um fator com expoente ímpar possa ser destacado, a integral se reduz a um polinômio na função complementar.
 
-## Reciprocals of sine and cosine
+## Recíprocos do seno e do cosseno
 
-Other frequently encountered cases involve the integrals of the reciprocals of sine and cosine. Although these expressions appear less straightforward at first, both follow from the same algebraic device. For the secant, the integrand is multiplied by a fraction equal to 1:
+Outros casos frequentemente encontrados envolvem as integrais dos recíprocos do seno e do cosseno. Embora essas expressões pareçam menos diretas à primeira vista, ambas decorrem do mesmo artifício algébrico. Para a secante, o integrando é multiplicado por uma fração igual a 1:
 
 \[\begin{aligned} \int \sec x\,dx &= \int \sec x \cdot \frac{\sec x + \tan x}{\sec x + \tan x}\,dx \\\\[6pt] &= \int \frac{\sec^{2}x + \sec x\tan x}{\sec x + \tan x}\,dx \end{aligned} \]
 
-The numerator is now exactly the derivative of the denominator, since:
+O numerador agora é exatamente a derivada do denominador, pois:
 
 \[\frac{d}{dx}(\sec x + \tan x) = \sec x\tan x + \sec^{2}x \]
 
-The integral therefore has the form \(\int \frac{f'(x)}{f(x)}\,dx\), which integrates directly to \(\ln|f(x)|\). We obtain:
+A integral tem, portanto, a forma \(\int \frac{f'(x)}{f(x)}\,dx\), que integra diretamente para \(\ln|f(x)|\). Obtemos:
 
 \[\int \frac{1}{\cos x}\,dx = \int \sec x\,dx = \ln|\sec x + \tan x| + c \]
 
-The same structure applies to the cosecant. Multiplying the integrand by \(\frac{\csc x - \cot x}{\csc x - \cot x}\) gives:
+A mesma estrutura se aplica à cossecante. Multiplicando o integrando por \(\frac{\csc x - \cot x}{\csc x - \cot x}\), obtemos:
 
 \[\begin{aligned} \int \csc x\,dx &= \int \csc x \cdot \frac{\csc x - \cot x}{\csc x - \cot x}\,dx \\\\[6pt] &= \int \frac{\csc^{2}x - \csc x\cot x}{\csc x - \cot x}\,dx \end{aligned} \]
 
-Once again the numerator is the derivative of the denominator, since:
+Mais uma vez, o numerador é a derivada do denominador, pois:
 
 \[\frac{d}{dx}(\csc x - \cot x) = -\csc x\cot x + \csc^{2}x \]
 
-so the integral of \(\csc x\) produces:
+de modo que a integral de \(\csc x\) resulta em:
 
 \[\int \frac{1}{\sin x}\,dx = \int \csc x\,dx = \ln|\csc x - \cot x| + c \]
 
-In both cases the result is [logarithmic](<../logarithms/>), and the sign inside the [absolute value](<../absolute-value/>) is easily confused. The two forms are best memorised together: \(\sec x + \tan x\) for the cosine reciprocal, \(\csc x - \cot x\) for the sine reciprocal.
+Em ambos os casos o resultado é [logarítmico](<../logarithms/>), e o sinal dentro do [valor absoluto](<../absolute-value/>) é facilmente confundido. As duas formas são melhor memorizadas juntas: \(\sec x + \tan x\) para o recíproco do cosseno, \(\csc x - \cot x\) para o recíproco do seno.
 
-  * theorem 4.  The reciprocals of cosine and sine integrate to \( \int \sec x \, dx = \ln|\sec x + \tan x| + c \) and \( \int \csc x \, dx = \ln|\csc x - \cot x| + c \). Each result is obtained by multiplying the integrand by a fraction equal to 1, chosen so that the numerator becomes the derivative of the denominator, which reduces the integral to the logarithmic form \( \int \frac{f'(x)}{f(x)} \, dx = \ln|f(x)| + c \).
-
-
-## Flowchart
-
-  * `Integral to solve`
-    * **IF** the integrand is a single trigonometric or hyperbolic function
-      *  _integrate directly_ apply the corresponding standard formula from the summary list
-    * `ELSE IF` the integrand is a single power \( \sin^{n} x \) or \( \cos^{n} x \)
-      * **IF** the exponent \( n \) is even
-        *  _apply the power-reduction identities_ rewrite each squared term using \[\begin{align*} \sin^{2} x &= \frac{1 - \cos 2x}{2} \\\\[3pt] \cos^{2} x &= \frac{1 + \cos 2x}{2} \end{align*}\]
-        * _repeat until no even power remains_ a residual squared term is reduced again, doubling the angle each time
-        *  _integrate term by term_ the integrand is now a sum of expressions of the form \( \cos kx \)
-      * `ELSE` the exponent \( n \) is odd
-        *  _detach one factor of the function_ write \( \sin^{n} x = \sin x ,(\sin^{2} x)^{k} \) or the analogous form for cosine
-        *  _convert the remaining even power_ use \( \sin^{2} x + \cos^{2} x = 1 \) to express it through the complementary function
-        *  _substitute_ set \( u = \cos x \) or \( u = \sin x \), so the differential matches the detached factor
-        *  _integrate the polynomial in \( u \) and substitute back_
-    * `ELSE IF` the integrand has the form \( \sin^{m} x \cos^{n} x \)
-      * **IF** at least one exponent is odd
-        *  _detach one factor of the odd-power function_ convert the remaining even power through the Pythagorean identity
-        *  _substitute with the complementary function_ \( u = \sin x \) when cosine has the odd power, \( u = \cos x \) otherwise
-        *  _integrate the polynomial in \( u \) and substitute back_
-      * `ELSE` both exponents are even
-        *  _apply the power-reduction identities to every squared term_ the identity \( \sin x \cos x = \frac{1}{2}\sin 2x \) often shortens the work
-        *  _integrate term by term_ the integrand reduces to a sum of expressions of the form \( \cos kx \)
-    * `ELSE IF` the integrand is \( \sec x \) or \( \csc x \)
-      * _multiply by a fraction equal to_ 1 use \( \frac{\sec x + \tan x}{\sec x + \tan x} \) for the secant, \( \frac{\csc x - \cot x}{\csc x - \cot x} \) for the cosecant
-      *  _recognise the logarithmic form_ the numerator is the derivative of the denominator, so the integral is \( \int \frac{f'(x)}{f(x)},dx = \ln|f(x)| + c \)
-    * `ELSE`
-      *  _simplify the integrand first_ expand, factor, or apply trigonometric identities to reach one of the cases above
-      *  _restart_
+  * teorema 4.  Os recíprocos do cosseno e do seno integram-se como \( \int \sec x \, dx = \ln|\sec x + \tan x| + c \) e \( \int \csc x \, dx = \ln|\csc x - \cot x| + c \). Cada resultado é obtido multiplicando o integrando por uma fração igual a 1, escolhida de modo que o numerador se torne a derivada do denominador, o que reduz a integral à forma logarítmica \( \int \frac{f'(x)}{f(x)} \, dx = \ln|f(x)| + c \).
 
 
-Technique
+## Fluxograma
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+  * `Integral a resolver`
+    * **SE** o integrando é uma única função trigonométrica ou hiperbólica
+      *  _integrar diretamente_ aplique a fórmula padrão correspondente da lista-resumo
+    * `SENÃO SE` o integrando é uma única potência \( \sin^{n} x \) ou \( \cos^{n} x \)
+      * **SE** o expoente \( n \) é par
+        *  _aplicar as identidades de redução de potência_ reescreva cada termo ao quadrado usando \[\begin{align*} \sin^{2} x &= \frac{1 - \cos 2x}{2} \\\\[3pt] \cos^{2} x &= \frac{1 + \cos 2x}{2} \end{align*}\]
+        * _repetir até que não reste nenhuma potência par_ um termo ao quadrado residual é reduzido novamente, dobrando o ângulo a cada vez
+        *  _integrar termo a termo_ o integrando agora é uma soma de expressões da forma \( \cos kx \)
+      * `SENÃO` o expoente \( n \) é ímpar
+        *  _destacar um fator da função_ escreva \( \sin^{n} x = \sin x ,(\sin^{2} x)^{k} \) ou a forma análoga para o cosseno
+        *  _converter a potência par restante_ use \( \sin^{2} x + \cos^{2} x = 1 \) para expressá-la por meio da função complementar
+        *  _substituir_ faça \( u = \cos x \) ou \( u = \sin x \), de modo que o diferencial corresponda ao fator destacado
+        *  _integrar o polinômio em \( u \) e substituir de volta_
+    * `SENÃO SE` o integrando tem a forma \( \sin^{m} x \cos^{n} x \)
+      * **SE** ao menos um expoente é ímpar
+        *  _destacar um fator da função de potência ímpar_ converta a potência par restante por meio da identidade fundamental
+        *  _substituir pela função complementar_ \( u = \sin x \) quando o cosseno tem a potência ímpar, \( u = \cos x \) caso contrário
+        *  _integrar o polinômio em \( u \) e substituir de volta_
+      * `SENÃO` ambos os expoentes são pares
+        *  _aplicar as identidades de redução de potência a cada termo ao quadrado_ a identidade \( \sin x \cos x = \frac{1}{2}\sin 2x \) frequentemente encurta o trabalho
+        *  _integrar termo a termo_ o integrando se reduz a uma soma de expressões da forma \( \cos kx \)
+    * `SENÃO SE` o integrando é \( \sec x \) ou \( \csc x \)
+      * _multiplicar por uma fração igual a_ 1 use \( \frac{\sec x + \tan x}{\sec x + \tan x} \) para a secante, \( \frac{\csc x - \cot x}{\csc x - \cot x} \) para a cossecante
+      *  _reconhecer a forma logarítmica_ o numerador é a derivada do denominador, então a integral é \( \int \frac{f'(x)}{f(x)},dx = \ln|f(x)| + c \)
+    * `SENÃO`
+      *  _simplificar o integrando primeiro_ expanda, fatore ou aplique identidades trigonométricas para chegar a um dos casos acima
+      *  _recomeçar_
 
-Advanced
+
+Técnica
+
+A estrutura da entrada é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
+
+Avançado
 
 1
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Indefinite Integrals](https://algebrica.org/indefinite-integrals/), are required as prerequisites for this entry.
+Os conceitos a seguir, [Integrais Indefinidas](https://algebrica.org/indefinite-integrals/), são exigidos como pré-requisitos para esta entrada.

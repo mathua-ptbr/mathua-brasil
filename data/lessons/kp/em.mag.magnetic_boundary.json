@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continuity of normal magnetic field across an interface",
-    "section": "Continuity of normal magnetic field across an interface",
+    "label": "Continuidade do campo magnético normal através de uma interface",
+    "section": "Continuidade do campo magnético normal através de uma interface",
     "subgoals": [
-      "Enforce B_2perp = B_1perp across any magnetic interface from div B = 0",
-      "Compute the corresponding jump in normal auxiliary field H_2perp = (mu_r1/mu_r2) H_1perp",
-      "Verify that normal B remains continuous even when free surface currents flow"
+      "Impor B_2perp = B_1perp em qualquer interface magnética a partir de div B = 0",
+      "Calcular o salto correspondente no campo auxiliar normal H_2perp = (mu_r1/mu_r2) H_1perp",
+      "Verificar que o campo B normal permanece contínuo mesmo quando correntes superficiais livres fluem"
     ]
   },
   {
-    "label": "Tangential H jump across a surface free current",
-    "section": "Tangential H jump across a surface free current",
+    "label": "Salto do campo H tangencial através de uma corrente superficial livre",
+    "section": "Salto de H tangencial através de uma corrente superficial livre",
     "subgoals": [
-      "Apply n-hat x (H_2 - H_1) = K_f across a current-carrying boundary sheet",
-      "Compute tangential B scaling B_2parallel = (mu_r2/mu_r1) B_1parallel at a current-free interface",
-      "Reconstruct resultant magnetic field magnitude from orthogonal boundary components"
+      "Aplicar n-hat x (H_2 - H_1) = K_f através de uma lâmina de corrente na fronteira",
+      "Calcular a escala do campo B tangencial B_2parallel = (mu_r2/mu_r1) B_1parallel em uma interface livre de corrente",
+      "Reconstruir o módulo do campo magnético resultante a partir das componentes ortogonais na fronteira"
     ]
   },
   {
-    "label": "Refraction of magnetic field lines across permeable media",
-    "section": "Refraction of magnetic field lines across permeable media",
+    "label": "Refração das linhas de campo magnético através de meios permeáveis",
+    "section": "Refração das linhas de campo magnético através de meios permeáveis",
     "subgoals": [
-      "Apply the tangent refraction law tan(theta_2)/tan(theta_1) = mu_r2/mu_r1",
-      "Explain how high-permeability shells guide magnetic flux around shielded cavities",
-      "Verify why magnetic field lines exit high-mu iron nearly perpendicular to the surface"
+      "Aplicar a lei de refração da tangente tan(theta_2)/tan(theta_1) = mu_r2/mu_r1",
+      "Explicar como cascas de alta permeabilidade guiam o fluxo magnético ao redor de cavidades blindadas",
+      "Verificar por que as linhas de campo magnético saem do ferro de alto mu quase perpendiculares à superfície"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scattering matrix and unitarity (S^dagger S = I)",
-    "section": "Scattering matrix and unitarity ($S^\\dagger S = I$)",
+    "label": "Matriz de espalhamento e unitariedade (S^dagger S = I)",
+    "section": "Matriz de espalhamento e unitariedade ($S^\\dagger S = I$)",
     "subgoals": [
-      "Verify S-matrix unitarity |r_L|^2 + |t_L|^2 = 1 and orthogonality r_L^* t_R + t_L^* r_R = 0",
-      "Compute unknown reflection or transmission phases from unitarity constraints",
-      "Apply time-reversal symmetry t_L = t_R and parity symmetry r_L = r_R to simplify S-matrices"
+      "Verificar a unitariedade da matriz S |r_L|^2 + |t_L|^2 = 1 e a ortogonalidade r_L^* t_R + t_L^* r_R = 0",
+      "Calcular fases de reflexão ou transmissão desconhecidas a partir das restrições de unitariedade",
+      "Aplicar a simetria de reversão temporal t_L = t_R e a simetria de paridade r_L = r_R para simplificar matrizes S"
     ]
   },
   {
-    "label": "Transfer matrix composition and determinant",
-    "section": "Transfer matrix composition and determinant",
+    "label": "Composição e determinante da matriz de transferência",
+    "section": "Composição da matriz de transferência e determinante",
     "subgoals": [
-      "Multiply transfer matrices M_tot = M_2 P(d) M_1 for cascaded barriers and free drift regions",
-      "Verify flux conservation via det(M) = 1 and |M_22|^2 - |M_21|^2 = 1",
-      "Apply the periodic-band condition |Tr(M_cell)| <= 2 to identify allowed Bloch bands versus gaps"
+      "Multiplicar matrizes de transferência M_tot = M_2 P(d) M_1 para barreiras em cascata e regiões de deriva livre",
+      "Verificar a conservação de fluxo via det(M) = 1 e |M_22|^2 - |M_21|^2 = 1",
+      "Aplicar a condição de banda periódica |Tr(M_cell)| <= 2 para identificar bandas de Bloch permitidas versus lacunas"
     ]
   },
   {
-    "label": "Converting between M-matrix and S-matrix observables",
-    "section": "Converting between $M$-matrix and $S$-matrix observables",
+    "label": "Conversão entre observáveis da matriz M e da matriz S",
+    "section": "Conversão entre observáveis da matriz $M$ e da matriz $S$",
     "subgoals": [
-      "Extract transmission T = 1/|M_22|^2 and reflection R = |M_21|^2/|M_22|^2 directly from transfer matrix entries",
-      "Convert S-matrix elements (r_L, r_R, t) into the corresponding 2x2 transfer matrix M",
-      "Locate resonant tunneling energies by solving M_21 = 0 for composite double-barrier structures"
+      "Extrair a transmissão T = 1/|M_22|^2 e a reflexão R = |M_21|^2/|M_22|^2 diretamente das entradas da matriz de transferência",
+      "Converter os elementos da matriz S (r_L, r_R, t) na matriz de transferência 2x2 M correspondente",
+      "Localizar energias de tunelamento ressonante resolvendo M_21 = 0 para estruturas compostas de barreira dupla"
     ]
   }
 ]

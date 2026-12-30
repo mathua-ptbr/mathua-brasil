@@ -1,17 +1,17 @@
-# Repeating decimal periods
+# Períodos de dízimas periódicas
 
-The repeating part of a rational decimal is governed by the order of 10 modulo the denominator after the factors 2 and 5 are removed.
+A parte que se repete em um decimal racional é regida pela ordem de 10 módulo o denominador, depois de removidos os fatores 2 e 5.
 
-## The period as an order
+## O período como uma ordem
 
-For a denominator n coprime to 10, the decimal of 1 over n repeats with the smallest k such that 10 to the k is congruent to 1 modulo n. That k is the multiplicative order of 10 modulo n. The repetend then has exactly k digits.
+Para um denominador n coprimo com 10, o decimal de 1 sobre n se repete com o menor k tal que 10 elevado a k é congruente a 1 módulo n. Esse k é a ordem multiplicativa de 10 módulo n. O período tem, então, exatamente k algarismos.
 
-## Reducing the fraction
+## Reduzindo a fração
 
-A numerator that shares a factor with the denominator changes the digits but not the period. Reduce first and then compute the order of 10 modulo the reduced denominator. The numerator does not enter the period calculation.
+Um numerador que compartilha um fator com o denominador altera os algarismos, mas não o período. Reduza primeiro e depois calcule a ordem de 10 módulo o denominador reduzido. O numerador não entra no cálculo do período.
 
-## Removing terminating factors
+## Removendo fatores que geram decimais exatos
 
-Factors of 2 and 5 produce a terminating prefix and do not affect the repeating tail. Remove them, compute the order modulo the remaining core and attach the prefix afterward. If the core is 1, the decimal terminates and the period is zero.
+Fatores de 2 e 5 produzem um prefixo que termina e não afetam a cauda que se repete. Remova-os, calcule a ordem módulo o núcleo restante e anexe o prefixo depois. Se o núcleo for 1, o decimal é exato e o período é zero.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

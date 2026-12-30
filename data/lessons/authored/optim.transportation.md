@@ -1,17 +1,17 @@
-# The transportation problem
+# O problema de transporte
 
-The transportation problem moves goods from sources with supplies to destinations with demands at minimum cost. Its constraint matrix has a special structure, one row per source and one column per destination, and a basic feasible solution has one fewer positive route than the number of rows plus columns.
+O problema de transporte move mercadorias de origens com ofertas para destinos com demandas a custo mínimo. Sua matriz de restrições tem uma estrutura especial, uma linha por origem e uma coluna por destino, e uma solução básica viável tem uma rota positiva a menos do que o número de linhas mais colunas.
 
-## Balancing a table
+## Balanceando uma tabela
 
-Add the supplies and the demands. If they differ, add a dummy source or destination with the difference and zero costs. A balanced instance has equal totals and a feasible flow. Without balancing, the constraints are inconsistent or a destination is left unmet.
+Some as ofertas e as demandas. Se forem diferentes, adicione uma origem ou destino fictício com a diferença e custos zero. Uma instância balanceada tem totais iguais e um fluxo viável. Sem o balanceamento, as restrições são inconsistentes ou um destino fica sem atendimento.
 
-## Finding a basic solution
+## Encontrando uma solução básica
 
-The northwest corner rule fills the table from the top left, moving right or down as a supply or demand is exhausted. It produces a basic feasible solution with the required number of positive entries. Other rules, such as minimum cost, produce a cheaper starting point but the same structure.
+A regra do canto noroeste preenche a tabela a partir do canto superior esquerdo, avançando para a direita ou para baixo à medida que uma oferta ou demanda se esgota. Ela produz uma solução básica viável com o número exigido de entradas positivas. Outras regras, como a do custo mínimo, produzem um ponto de partida mais barato, mas a mesma estrutura.
 
-## Computing a cost
+## Calculando um custo
 
-Multiply each shipped quantity by its unit cost and sum. The cost is what the objective measures, and a proposed improvement is accepted only when the recomputed total is lower. The arithmetic is a check on the routing, not a substitute for the optimality test.
+Multiplique cada quantidade transportada pelo seu custo unitário e some. O custo é o que a função objetivo mede, e uma melhoria proposta só é aceita quando o total recalculado é menor. A aritmética é uma verificação do roteamento, não um substituto para o teste de otimalidade.
 
-Transportation is the canonical structured linear program. Its table is a compact model, and its basic solutions have a counting rule that makes hand computation feasible.
+O transporte é o programa linear estruturado canônico. Sua tabela é um modelo compacto, e suas soluções básicas têm uma regra de contagem que torna viável o cálculo manual.

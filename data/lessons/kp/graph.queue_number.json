@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Order the vertices",
-      "Assign edges to queues",
-      "Forbid nested pairs"
+      "Ordenar os vértices",
+      "Atribuir arestas às filas",
+      "Proibir pares aninhados"
     ]
   },
   {
-    "label": "Nesting versus crossing",
-    "section": "Nesting versus crossing",
+    "label": "Aninhamento versus cruzamento",
+    "section": "Aninhamento versus cruzamento",
     "subgoals": [
-      "Compare the two patterns",
-      "Draw a nesting",
-      "Draw a crossing"
+      "Comparar os dois padrões",
+      "Desenhar um aninhamento",
+      "Desenhar um cruzamento"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Layout a path",
-      "Layout a cycle",
-      "Read the complete graph count"
+      "Dispor um caminho",
+      "Dispor um ciclo",
+      "Ler a contagem do grafo completo"
     ]
   }
 ]

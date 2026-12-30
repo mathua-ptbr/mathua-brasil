@@ -1,33 +1,33 @@
-> Content sourced from [Algebrica](https://algebrica.org/maximum-minimum-and-inflection-points/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/maximum-minimum-and-inflection-points/), CC BY-NC 4.0
 
-## Global maximum and minimum points
+## Pontos de máximo e mínimo globais
 
-The maximum and minimum of a function \( f(x) \) represent, respectively, the highest and lowest values that the function can attain within its [domain](<../determining-the-domain-of-a-function/>). In other words, they indicate the extreme points of the function, showing where \( f(x) \) reaches its greatest possible value or its smallest possible value for all permissible values of \( x \) in the given domain.
+O máximo e o mínimo de uma função \( f(x) \) representam, respectivamente, o maior e o menor valor que a função pode atingir dentro de seu [domínio](<../determining-the-domain-of-a-function/>). Em outras palavras, eles indicam os pontos extremos da função, mostrando onde \( f(x) \) atinge seu maior valor possível ou seu menor valor possível para todos os valores admissíveis de \( x \) no domínio dado.
 
-Given a function \( y = f(x) \) with domain \( D \), a point \( x_0 \in D \) is a **global maximum** if \( f(x_0) \geq f(x) \) for every \( x \in D \). The value \( f(x_0) = M \) is the global maximum of the function.
+Dada uma função \( y = f(x) \) com domínio \( D \), um ponto \( x_0 \in D \) é um **máximo global** se \( f(x_0) \geq f(x) \) para todo \( x \in D \). O valor \( f(x_0) = M \) é o máximo global da função.
 
-![Graph of a function f\(x\) showing a maximum point, where the curve reaches its highest value at a smooth peak.](/diagrams/algebrica/max-min-1.png)
+![Gráfico de uma função f\(x\) mostrando um ponto de máximo, onde a curva atinge seu maior valor em um pico suave.](/diagrams/algebrica/max-min-1.png)
 
 
-Given a function \( y = f(x) \) with domain \( D \), a point \( x_0 \in D \) is a **global minimum** if \( f(x_0) \leq f(x) \) for every \( x \in D \). The value \( f(x_0) = m \) is the global minimum of the function.
+Dada uma função \( y = f(x) \) com domínio \( D \), um ponto \( x_0 \in D \) é um **mínimo global** se \( f(x_0) \leq f(x) \) para todo \( x \in D \). O valor \( f(x_0) = m \) é o mínimo global da função.
 
-![Graph of a function f\(x\) showing a minimum point, where the curve reaches its lowest value at a smooth valley.](/diagrams/algebrica/max-min-2.png)
+![Gráfico de uma função f\(x\) mostrando um ponto de mínimo, onde a curva atinge seu menor valor em um vale suave.](/diagrams/algebrica/max-min-2.png)
 
-If the global maximum and global minimum of a function exist, they are unique. By the [Weierstrass’s Theorem](<../weierstrass-theorem/>), if a function is [continuous](<../continuous-functions/>) on a closed and bounded interval \([a, b]\), then it attains both a global maximum and a global minimum on that interval.
+Se o máximo global e o mínimo global de uma função existem, eles são únicos. Pelo [Teorema de Weierstrass](<../weierstrass-theorem/>), se uma função é [contínua](<../continuous-functions/>) em um intervalo fechado e limitado \([a, b]\), então ela atinge tanto um máximo global quanto um mínimo global nesse intervalo.
 
-## Local maximum and minimum points
+## Pontos de máximo e mínimo locais
 
-In some cases, a function can display more than one peak or valley within a particular interval. Such points are known as local maxima and local minima. They correspond to positions where the function reaches a relatively highest or lowest value compared to its immediate surroundings, without necessarily being the absolute extremes over the entire domain.
+Em alguns casos, uma função pode apresentar mais de um pico ou vale dentro de um determinado intervalo. Tais pontos são conhecidos como máximos locais e mínimos locais. Eles correspondem a posições onde a função atinge um valor relativamente maior ou menor em comparação com sua vizinhança imediata, sem necessariamente serem os extremos absolutos em todo o domínio.
 
-Given a function \( y = f(x) \) defined on an interval \([a, b]\), the point \( x_0 \in [a, b] \) is a **local maximum** if there exists a neighborhood \( I \) of the point \( x_0 \) such that \( f(x_0) \geq f(x) \) for every \( x \) in the interval \( I \).
+Dada uma função \( y = f(x) \) definida em um intervalo \([a, b]\), o ponto \( x_0 \in [a, b] \) é um **máximo local** se existe uma vizinhança \( I \) do ponto \( x_0 \) tal que \( f(x_0) \geq f(x) \) para todo \( x \) no intervalo \( I \).
 
-![Graph of a function f\(x\) showing a local maximum point, where the curve reaches a temporary highest value compared to nearby points.](/diagrams/algebrica/max-min-3-1.png)
+![Gráfico de uma função f\(x\) mostrando um ponto de máximo local, onde a curva atinge um valor máximo temporário em comparação com pontos próximos.](/diagrams/algebrica/max-min-3-1.png)
 
-In more formal terms, given a function \( y = f(x) \) that is defined and continuous in a neighborhood of the point \( x_0 \), and differentiable in the same neighborhood for every \( x \neq x_0 \), if for every \( x \) in the neighborhood the following conditions hold:
+Em termos mais formais, dada uma função \( y = f(x) \) definida e contínua em uma vizinhança do ponto \( x_0 \), e diferenciável na mesma vizinhança para todo \( x \neq x_0 \), se para todo \( x \) na vizinhança valem as seguintes condições:
 
-\[\begin{align} f'(x) &> 0 \quad \text{for} \quad x < x_0 \\\ f'(x) &< 0 \quad \text{for} \quad x > x_0 \end{align} \]
+\[\begin{align} f'(x) &> 0 \quad \text{para} \quad x < x_0 \\\ f'(x) &< 0 \quad \text{para} \quad x > x_0 \end{align} \]
 
-then, \( x_0 \) is a point of **local maximum** for the function \( f(x) \). We have:
+então, \( x_0 \) é um ponto de **máximo local** para a função \( f(x) \). Temos:
 
 | | \[x_0 \]  
 ---|---|---  
@@ -35,15 +35,15 @@ then, \( x_0 \) is a point of **local maximum** for the function \( f(x) \). We 
 \( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)  
   
 
-Given a function \( y = f(x) \) defined on an interval \([a, b]\), the point \( x_0 \in [a, b] \) is a **local minimum** if there exists a neighborhood \( I \) of the point \( x_0 \) such that \( f(x_0) \leq f(x) \) for every \( x \) in the interval \( I \).
+Dada uma função \( y = f(x) \) definida em um intervalo \([a, b]\), o ponto \( x_0 \in [a, b] \) é um **mínimo local** se existe uma vizinhança \( I \) do ponto \( x_0 \) tal que \( f(x_0) \leq f(x) \) para todo \( x \) no intervalo \( I \).
 
-![Graph of a function f\(x\) showing a local minimum point, where the curve reaches a temporary lowest value compared to nearby points.](/diagrams/algebrica/max-min-4.png)
+![Gráfico de uma função f\(x\) mostrando um ponto de mínimo local, onde a curva atinge um valor mínimo temporário em comparação com pontos próximos.](/diagrams/algebrica/max-min-4.png)
 
-If the following conditions hold:
+Se valem as seguintes condições:
 
-\[\begin{align} f'(x) &< 0 \quad \text{for} \quad x < x_0 \\\ f'(x) &> 0 \quad \text{for} \quad x > x_0 \end{align} \]
+\[\begin{align} f'(x) &< 0 \quad \text{para} \quad x < x_0 \\\ f'(x) &> 0 \quad \text{para} \quad x > x_0 \end{align} \]
 
-then, \( x_0 \) is a point of **local minimum** for the function \( f(x) \). We have:
+então, \( x_0 \) é um ponto de **mínimo local** para a função \( f(x) \). Temos:
 
 | | \[x_0 \]  
 ---|---|---  
@@ -51,86 +51,86 @@ then, \( x_0 \) is a point of **local minimum** for the function \( f(x) \). We 
 \( f(x) \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)  
   
 
-A function can have at most one global maximum and at most one global minimum, but it can have multiple local maxima and local minima within its domain. By [Fermat’s theorem](<../fermat-theorem/>), the relative maximum and minimum points of a differentiable function, located within the domain of the function, are **stationary points**. This implies that the tangent line at a point of a relative maximum or minimum is parallel to the x-axis. In this case, the [derivative](<../derivatives/>) of the function at \(x_0\) is zero, and we have \(f{\prime}(x_0) = 0\).
+Uma função pode ter no máximo um máximo global e no máximo um mínimo global, mas pode ter vários máximos locais e mínimos locais dentro de seu domínio. Pelo [Teorema de Fermat](<../fermat-theorem/>), os pontos de máximo e mínimo relativos de uma função diferenciável, localizados dentro do domínio da função, são **pontos estacionários**. Isso implica que a reta tangente em um ponto de máximo ou mínimo relativo é paralela ao eixo x. Nesse caso, a [derivada](<../derivatives/>) da função em \(x_0\) é zero, e temos \(f{\prime}(x_0) = 0\).
 
-## Upward and downward concavity
+## Concavidade para cima e para baixo
 
-We say that the function \( f(x) \) is **concave upward** at \( x_0 \) if there exists a neighborhood \( I \) of \( x_0 \) such that, for every \( x \in I \) with \( x \neq x_0 \), the function \( f(x) \) takes values greater than those of the line \( y = t(x) \), which is the tangent line to the graph of \( f(x) \) at \( x_0 \).
+Dizemos que a função \( f(x) \) é **côncava para cima** em \( x_0 \) se existe uma vizinhança \( I \) de \( x_0 \) tal que, para todo \( x \in I \) com \( x \neq x_0 \), a função \( f(x) \) assume valores maiores que os da reta \( y = t(x) \), que é a reta tangente ao gráfico de \( f(x) \) em \( x_0 \).
 
 \[f(x) > t(x) \quad \forall x \in I - \lbrace x_0 \rbrace \]
 
 ![](/diagrams/algebrica/max-min-5.png)
 
 
-Similarly, we say that the function \( f(x) \) is **concave downward** at \( x_0 \) if there exists a neighborhood \( I \) of \( x_0 \) such that, for every \( x \in I \) with \( x \neq x_0 \), the function \( f(x) \) takes values less than those of the line \( y = t(x) \).
+De modo análogo, dizemos que a função \( f(x) \) é **côncava para baixo** em \( x_0 \) se existe uma vizinhança \( I \) de \( x_0 \) tal que, para todo \( x \in I \) com \( x \neq x_0 \), a função \( f(x) \) assume valores menores que os da reta \( y = t(x) \).
 
 \[f(x) < t(x) \quad \forall x \in I - \lbrace x_0 \rbrace \]
 
 ![](/diagrams/algebrica/maximum-minimum-6-1.png)
 
-The concepts of concavity and convexity are discussed in detail and in their analytical formulation in the entry [Convexity and Concavity of Functions](<../convexity-and-concavity-of-functions/>)
+Os conceitos de concavidade e convexidade são discutidos em detalhe e em sua formulação analítica no verbete [Convexidade e Concavidade de Funções](<../convexity-and-concavity-of-functions/>)
 
-## Inflection points and change in concavity
+## Pontos de inflexão e mudança de concavidade
 
-An **inflection point** is a point where the concavity of a function changes.
+Um **ponto de inflexão** é um ponto onde a concavidade de uma função muda.
 
-Let us consider the case where a function \( y = f(x) \) is defined on an interval \( (a, b) \), and let \( x_0 \in (a, b) \) be either a point where \( f(x) \) is differentiable, or a point where:
+Consideremos o caso em que uma função \( y = f(x) \) está definida em um intervalo \( (a, b) \), e seja \( x_0 \in (a, b) \) um ponto onde \( f(x) \) é diferenciável, ou um ponto onde:
 
-\[\lim_{x \to x_0} f'(x) = +\infty \quad \text{or} \quad \lim_{x \to x_0} f'(x) = -\infty \]
+\[\lim_{x \to x_0} f'(x) = +\infty \quad \text{ou} \quad \lim_{x \to x_0} f'(x) = -\infty \]
 
-The point \( x_0 \) is defined as an inflection point if the function changes concavity at \( x_0 \).
+O ponto \( x_0 \) é definido como ponto de inflexão se a função muda de concavidade em \( x_0 \).
 
-![An _inflection point_ is a point where the concavity of a function changes.](/diagrams/algebrica/maximum-minimum-7.png)
+![Um _ponto de inflexão_ é um ponto onde a concavidade de uma função muda.](/diagrams/algebrica/maximum-minimum-7.png)
 
-An inflection point is called horizontal if the tangent at the inflection point is parallel to the x-axis. When the tangent is parallel to the y-axis, the inflection point is called vertical. In all other cases, as in the case shown in the figure, it is called oblique.
+Um ponto de inflexão é chamado horizontal se a tangente no ponto de inflexão é paralela ao eixo x. Quando a tangente é paralela ao eixo y, o ponto de inflexão é chamado vertical. Em todos os outros casos, como no caso mostrado na figura, ele é chamado oblíquo.
 
 ![](/diagrams/algebrica/maximum-minimum-8.png)
 
-\( x_0 \) is an **horizontal inflection point** for a function \( f(x) \) if \( f'(x) = 0 \) and the sign of \( f'(x) \) is the same\(^1\) for every \( x \neq x_0 \) in the neighborhood \( I \).
+\( x_0 \) é um **ponto de inflexão horizontal** para uma função \( f(x) \) se \( f'(x) = 0 \) e o sinal de \( f'(x) \) é o mesmo\(^1\) para todo \( x \neq x_0 \) na vizinhança \( I \).
 
 | | \[x_0 \]  
 ---|---|---  
 \( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
 \( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\nearrow} \)  
   
-###### The signs in the neighborhood of \(x_0\) can be both positive (as in the scheme above) or both negative.
+###### Os sinais na vizinhança de \(x_0\) podem ser ambos positivos (como no esquema acima) ou ambos negativos.
 
-## How to calculate the points of local maximum and minimum
+## Como calcular os pontos de máximo e mínimo locais
 
-Given a continuous function, to find the local maximum and minimum points, we analyze the sign of the first derivative. The procedure involves the following steps:
+Dada uma função contínua, para encontrar os pontos de máximo e mínimo locais, analisamos o sinal da primeira derivada. O procedimento envolve os seguintes passos:
 
-  * Compute the derivative \( f'(x) \) and determine its domain to identify points where the function is not differentiable (e.g., cusps, corners).
+  * Calcular a derivada \( f'(x) \) e determinar seu domínio para identificar pontos onde a função não é diferenciável (por exemplo, cúspides, bicos).
 
-  * Study the sign of the derivative by analyzing where \( f'(x) \) is positive, negative, or zero.
+  * Estudar o sinal da derivada analisando onde \( f'(x) \) é positiva, negativa ou nula.
 
-  * Identify local maxima and minima: a point \( x_0 \) is a local maximum if \( f'(x) \) changes from positive to negative around \( x_0 \). A point \( x_0 \) is a local minimum if \( f'(x) \) changes from negative to positive around \( x_0 \).
+  * Identificar máximos e mínimos locais: um ponto \( x_0 \) é um máximo local se \( f'(x) \) muda de positiva para negativa em torno de \( x_0 \). Um ponto \( x_0 \) é um mínimo local se \( f'(x) \) muda de negativa para positiva em torno de \( x_0 \).
 
 
-## Example 1
+## Exemplo 1
 
-Let us calculate the local maximum and minimum points of the following function:
+Vamos calcular os pontos de máximo e mínimo locais da seguinte função:
 
 \[y = f(x) = x^3 - \frac{1}{2}x^2 \]
 
 
-Being a [polynomial function](<../polynomial-function/>), it is continuous and differentiable for all \( x \in \mathbb{R} \). Therefore, it does not have any points of discontinuity within its domain. Let us now calculate the first derivative of the function. We obtain:
+Sendo uma [função polinomial](<../polynomial-function/>), ela é contínua e diferenciável para todo \( x \in \mathbb{R} \). Portanto, ela não possui pontos de descontinuidade dentro de seu domínio. Vamos agora calcular a primeira derivada da função. Obtemos:
 
 \[f'(x) = 3x^2 - x\]
 
 
-Now, we study the sign of the derivative by imposing: \[3x^2 - x > 0 \]
+Agora, estudamos o sinal da derivada impondo: \[3x^2 - x > 0 \]
 
-Passing to the associated equation, we obtain:
+Passando à equação associada, obtemos:
 
 \[3x^2 - x = 0 \implies x(3x -1) = 0\]
 
-The equation is satisfied for \( x = 0 \) and \( x = \dfrac{1}{3} \).
+A equação é satisfeita para \( x = 0 \) e \( x = \dfrac{1}{3} \).
 
 
-Returning to the inequality, we obtain that \( f'(x) > 0 \) for \( x < 0 \) and \( x > \dfrac{1}{3} \).
+Voltando à inequação, obtemos que \( f'(x) > 0 \) para \( x < 0 \) e \( x > \dfrac{1}{3} \).
 
 
-Let us now represent the sign chart and observe that the function is increasing for \( x < 0 \), decreasing for \( 0 < x < \dfrac{1}{3} \), and increasing again for \( x > \dfrac{1}{3} \).
+Vamos agora representar o quadro de sinais e observar que a função é crescente para \( x < 0 \), decrescente para \( 0 < x < \dfrac{1}{3} \), e crescente novamente para \( x > \dfrac{1}{3} \).
 
 | | \[0 \]| \[+\dfrac{1}{3} \]  
 ---|---|---|---  
@@ -138,73 +138,73 @@ Let us now represent the sign chart and observe that the function is increasing 
 \( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)  
   
 
-For ( x = 0 ) the function takes the value \( f(0) = 0^3 - \dfrac{1}{2}0^2 = 0 \). The point \( (0,0) \) is therefore a local maximum.
+Para ( x = 0 ) a função assume o valor \( f(0) = 0^3 - \dfrac{1}{2}0^2 = 0 \). O ponto \( (0,0) \) é, portanto, um máximo local.
 
 
-For \( x = \dfrac{1}{3} \), the function takes the value: \[\begin{align} f\left( \dfrac{1}{3} \right) &= \left( \dfrac{1}{3} \right)^3 - \dfrac{1}{2} \left( \dfrac{1}{3} \right)^2 \\\\[0.5em] &= \dfrac{1}{27} - \dfrac{1}{2} \times \dfrac{1}{9} \\\\[0.5em] &= -\dfrac{1}{54}\\\ \end{align} \]
+Para \( x = \dfrac{1}{3} \), a função assume o valor: \[\begin{align} f\left( \dfrac{1}{3} \right) &= \left( \dfrac{1}{3} \right)^3 - \dfrac{1}{2} \left( \dfrac{1}{3} \right)^2 \\\\[0.5em] &= \dfrac{1}{27} - \dfrac{1}{2} \times \dfrac{1}{9} \\\\[0.5em] &= -\dfrac{1}{54}\\\ \end{align} \]
 
-The point \( \left( \dfrac{1}{3}, -\dfrac{1}{54} \right) \) is therefore a local minimum. In this way, we have found the local maximum and minimum points of the function \(f(x)\).
+O ponto \( \left( \dfrac{1}{3}, -\dfrac{1}{54} \right) \) é, portanto, um mínimo local. Dessa forma, encontramos os pontos de máximo e mínimo locais da função \(f(x)\).
 
-## How to determine the concavity of a function
+## Como determinar a concavidade de uma função
 
-Let \( y = f(x) \) be a continuous function defined in a neighborhood of the point \( x_0 \), along with its first and second derivatives.
+Seja \( y = f(x) \) uma função contínua definida em uma vizinhança do ponto \( x_0 \), juntamente com sua primeira e segunda derivadas.
 
-If at \( x_0 \) we have \( f''(x_0) \neq 0 \), then:
+Se em \( x_0 \) temos \( f''(x_0) \neq 0 \), então:
 
-  * The function is concave upward if \( f''(x_0) > 0 \).
-  * The function is concave downward if \( f''(x_0) < 0 \).
+  * A função é côncava para cima se \( f''(x_0) > 0 \).
+  * A função é côncava para baixo se \( f''(x_0) < 0 \).
 
 
-## Example 2
+## Exemplo 2
 
-Let us consider the function from Example 1 and determine its [convexity and concavity](<../convexity-and-concavity-of-functions/>):
+Vamos considerar a função do Exemplo 1 e determinar sua [convexidade e concavidade](<../convexity-and-concavity-of-functions/>):
 
 \[y = f(x) = x^3 - \frac{1}{2}x^2 \]
 
 
-The second derivative of the function is:
+A segunda derivada da função é:
 
 \[f''(x) = 6x - 1 \]
 
-Let us now study the sign by imposing:
+Vamos agora estudar o sinal impondo:
 
 \[6x - 1 > 0 \implies x > \frac{1}{6} \]
 
 
-Let’s represent the sign chart, obtaining the intervals in which the function is concave upward or concave downward.
+Vamos representar o quadro de sinais, obtendo os intervalos em que a função é côncava para cima ou côncava para baixo.
 
 | | \[0 \]  
 ---|---|---  
 \( f''(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
 \( f(x) \)| \( \boldsymbol{\bigcup} \)| \( \boldsymbol{\bigcap} \)  
-Concavity| Upward| Downward  
+Concavidade| Para cima| Para baixo  
   
-In this way, we have obtained the intervals of concavity of the function.
+Dessa forma, obtivemos os intervalos de concavidade da função.
 
-## Identifying inflection points
+## Identificando pontos de inflexão
 
-An inflection point occurs when the concavity of a function changes sign. This change indicates a transition from a concave upward shape to a concave downward shape, or vice versa. To determine if a point is truly an inflection point, we need to verify if the second derivative \(f{\prime}{\prime}(x)\) changes sign as we pass through that point.
+Um ponto de inflexão ocorre quando a concavidade de uma função muda de sinal. Essa mudança indica uma transição de uma forma côncava para cima para uma forma côncava para baixo, ou vice-versa. Para determinar se um ponto é realmente um ponto de inflexão, precisamos verificar se a segunda derivada \(f{\prime}{\prime}(x)\) muda de sinal ao passar por esse ponto.
 
-  * A point \( x_0 \) is a horizontal inflection point if: \[f'(x_0) = 0, \quad f''(x_0) = 0 \] but the concavity changes sign in the neighborhood of \( x_0 \). In this case, the tangent line at \( x_0 \) is horizontal.
+  * Um ponto \( x_0 \) é um ponto de inflexão horizontal se: \[f'(x_0) = 0, \quad f''(x_0) = 0 \] mas a concavidade muda de sinal na vizinhança de \( x_0 \). Nesse caso, a reta tangente em \( x_0 \) é horizontal.
 
-  * A point \( x_0 \) is a vertical inflection point if the function is not differentiable at \( x_0 \) and the concavity changes sign around \( x_0 \). This type of inflection point often occurs at points with sharp corners or cusps where the function is continuous but not smooth.
+  * Um ponto \( x_0 \) é um ponto de inflexão vertical se a função não é diferenciável em \( x_0 \) e a concavidade muda de sinal em torno de \( x_0 \). Esse tipo de ponto de inflexão frequentemente ocorre em pontos com bicos ou cúspides, onde a função é contínua mas não suave.
 
-  * A point \( x_0 \) is an oblique inflection point if: \[f'(x_0) \neq 0, \quad f''(x_0) = 0 \] and the concavity changes sign around \( x_0 \). In this case, the tangent line is neither horizontal nor vertical but has a non-zero slope.
-
-
-## Exercises to find maxima, minima, and inflection points of functions
-
-  * \[\text{1. } \quad f(x) = x^3 - 6x^2 + 9x \] [solution](<#>)
-
-  * \[\text{2. } \quad f(x) = \dfrac{x^2}{x^2 + 1} \] [solution](<#>)
-
-  * \[\text{3. } \quad f(x) = \ln(x^2 + 1) \] [solution](<#>)
-
-  * \[\text{4. } \quad f(x) = x e^{-x} \] [solution](<#>)
-
-  * \[\text{5. } \quad f(x) = \sin(x) + \cos(x) \] [solution](<#>)
-
-  * \[\text{5. } \quad f(x) = x^2 \ln(x) \] [solution](<#>)
+  * Um ponto \( x_0 \) é um ponto de inflexão oblíquo se: \[f'(x_0) \neq 0, \quad f''(x_0) = 0 \] e a concavidade muda de sinal em torno de \( x_0 \). Nesse caso, a reta tangente não é horizontal nem vertical, mas tem coeficiente angular não nulo.
 
 
-##### The proposed functions are carefully designed to help you consolidate your understanding of local maxima, minima, and inflection points. Each function requires you to compute the first and second derivatives, identify critical points, and analyze concavity changes. Some are more direct, while others involve algebraic manipulation or mixed expressions ([polynomial](<../polynomials>), [exponential](<../exponential-function/>), [logarithmic](<../logarithms/>), or [trigonometric](<../unit-circle/>)). Try to determine and classify all relevant points independently before checking the solutions.
+## Exercícios para encontrar máximos, mínimos e pontos de inflexão de funções
+
+  * \[\text{1. } \quad f(x) = x^3 - 6x^2 + 9x \] [solução](<#>)
+
+  * \[\text{2. } \quad f(x) = \dfrac{x^2}{x^2 + 1} \] [solução](<#>)
+
+  * \[\text{3. } \quad f(x) = \ln(x^2 + 1) \] [solução](<#>)
+
+  * \[\text{4. } \quad f(x) = x e^{-x} \] [solução](<#>)
+
+  * \[\text{5. } \quad f(x) = \sin(x) + \cos(x) \] [solução](<#>)
+
+  * \[\text{5. } \quad f(x) = x^2 \ln(x) \] [solução](<#>)
+
+
+##### As funções propostas foram cuidadosamente elaboradas para ajudá-lo a consolidar sua compreensão de máximos, mínimos e pontos de inflexão locais. Cada função exige que você calcule a primeira e a segunda derivadas, identifique pontos críticos e analise mudanças de concavidade. Algumas são mais diretas, enquanto outras envolvem manipulação algébrica ou expressões mistas ([polinomial](<../polynomials>), [exponencial](<../exponential-function/>), [logarítmica](<../logarithms/>) ou [trigonométrica](<../unit-circle/>)). Tente determinar e classificar todos os pontos relevantes de forma independente antes de verificar as soluções.

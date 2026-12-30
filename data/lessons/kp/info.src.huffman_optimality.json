@@ -1,29 +1,29 @@
 [
   {
-    "label": "Huffman algorithm and tree construction",
-    "section": "Huffman algorithm and tree construction",
+    "label": "Algoritmo de Huffman e construção da árvore",
+    "section": "Algoritmo de Huffman e construção da árvore",
     "subgoals": [
-      "State the definition and hypotheses for Huffman algorithm and tree construction",
-      "Work through the derivation or bound in Huffman algorithm and tree construction",
-      "Apply Huffman algorithm and tree construction to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do algoritmo de Huffman e da construção da árvore",
+      "Desenvolver a dedução ou o limitante no algoritmo de Huffman e na construção da árvore",
+      "Aplicar o algoritmo de Huffman e a construção da árvore a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Optimality proof by exchange argument",
-    "section": "Optimality proof by exchange argument",
+    "label": "Prova de otimalidade por argumento de troca",
+    "section": "Prova de otimalidade por argumento de troca",
     "subgoals": [
-      "State the definition and hypotheses for Optimality proof by exchange argument",
-      "Work through the derivation or bound in Optimality proof by exchange argument",
-      "Apply Optimality proof by exchange argument to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da prova de otimalidade por argumento de troca",
+      "Desenvolver a dedução ou o limitante na prova de otimalidade por argumento de troca",
+      "Aplicar a prova de otimalidade por argumento de troca a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Redundancy bounds and non-dyadic sources",
-    "section": "Redundancy bounds and non-dyadic sources",
+    "label": "Limitantes de redundância e fontes não diádicas",
+    "section": "Limites de redundância e fontes não diádicas",
     "subgoals": [
-      "State the definition and hypotheses for Redundancy bounds and non-dyadic sources",
-      "Work through the derivation or bound in Redundancy bounds and non-dyadic sources",
-      "Apply Redundancy bounds and non-dyadic sources to a concrete finite instance"
+      "Enunciar a definição e as hipóteses dos limitantes de redundância e das fontes não diádicas",
+      "Desenvolver a dedução ou o limitante nos limitantes de redundância e nas fontes não diádicas",
+      "Aplicar os limitantes de redundância e as fontes não diádicas a um exemplo finito concreto"
     ]
   }
 ]

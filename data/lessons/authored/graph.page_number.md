@@ -1,21 +1,21 @@
-# The page number
+# O número de páginas
 
-The page number is the book thickness of a graph, the minimum number of pages in a book embedding.
+O número de páginas é a espessura de livro de um grafo, o número mínimo de páginas em uma imersão em livro.
 
-## The definition
+## A definição
 
-The page number \(p(G)\) is the smallest number of pages in a book embedding with the vertices on a line. It equals one for outerplanar graphs and grows with the density of the graph.
+O número de páginas \(p(G)\) é o menor número de páginas em uma imersão em livro com os vértices sobre uma reta. Ele é igual a um para grafos outerplanares e cresce com a densidade do grafo.
 
-## Planar graphs
+## Grafos planares
 
-Every planar graph has page number at most four, and some planar graphs need four. The bound is a classical theorem, and three pages do not suffice in general.
+Todo grafo planar tem número de páginas no máximo quatro, e alguns grafos planares precisam de quatro. O limite é um teorema clássico, e três páginas não bastam em geral.
 
-## Values
+## Valores
 
-A path has page number one, a cycle has two and a complete graph \(K_n\) has \(\lceil n/2\rceil\). Every tree has page number one because it is outerplanar.
+Um caminho tem número de páginas um, um ciclo tem dois e um grafo completo \(K_n\) tem \(\lceil n/2\rceil\). Toda árvore tem número de páginas um porque é outerplanar.
 
-To check your understanding, count the pages, state the planar bound and read a path.
+Para verificar sua compreensão, conte as páginas, enuncie o limite planar e leia um caminho.
 
-Page number turns a drawing question into a bookkeeping question about how many half-planes are needed.
+O número de páginas transforma uma questão de desenho em uma questão de contabilidade sobre quantos semiplanos são necessários.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

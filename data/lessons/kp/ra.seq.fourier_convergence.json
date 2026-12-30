@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coefficient decay",
-    "section": "Coefficient decay",
+    "label": "Decaimento dos coeficientes",
+    "section": "Decaimento dos coeficientes",
     "subgoals": [
-      "Write the governing relation for convergence of fourier series",
-      "Substitute the given values in the coefficient decay step",
-      "Simplify and state the coefficient decay result"
+      "Escrever a relação que rege a convergência da série de Fourier",
+      "Substituir os valores dados na etapa de decaimento dos coeficientes",
+      "Simplificar e enunciar o resultado do decaimento dos coeficientes"
     ]
   },
   {
-    "label": "The Dirichlet kernel",
-    "section": "The Dirichlet kernel",
+    "label": "O núcleo de Dirichlet",
+    "section": "O núcleo de Dirichlet",
     "subgoals": [
-      "Write the governing relation for convergence of fourier series",
-      "Substitute the given values in the the dirichlet kernel step",
-      "Simplify and state the the dirichlet kernel result"
+      "Escrever a relação que rege a convergência da série de Fourier",
+      "Substituir os valores dados na etapa do núcleo de Dirichlet",
+      "Simplificar e enunciar o resultado do núcleo de Dirichlet"
     ]
   },
   {
-    "label": "Pointwise values",
-    "section": "Pointwise values",
+    "label": "Valores pontuais",
+    "section": "Valores pontuais",
     "subgoals": [
-      "Write the governing relation for convergence of fourier series",
-      "Substitute the given values in the pointwise values step",
-      "Simplify and state the pointwise values result"
+      "Escrever a relação que rege a convergência da série de Fourier",
+      "Substituir os valores dados na etapa dos valores pontuais",
+      "Simplificar e enunciar o resultado dos valores pontuais"
     ]
   }
 ]

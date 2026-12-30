@@ -1,19 +1,19 @@
-# Derivatives of floor and ceiling functions
+# Derivadas das funções piso e teto
 
-The floor function is constant between integers and jumps at each integer. Its derivative is zero on every open interval between jumps.
+A função piso é constante entre números inteiros e salta em cada número inteiro. Sua derivada é zero em todo intervalo aberto entre os saltos.
 
-## The floor function
+## A função piso
 
-On an interval between consecutive integers, the floor is constant. The derivative of a constant is zero. At an integer the function jumps and the derivative does not exist.
+Em um intervalo entre números inteiros consecutivos, a função piso é constante. A derivada de uma constante é zero. Em um número inteiro a função salta e a derivada não existe.
 
-## Jumps
+## Saltos
 
-The jump occurs at every integer. The left and right values differ by one. A jump discontinuity prevents differentiability.
+O salto ocorre em cada número inteiro. Os valores à esquerda e à direita diferem em uma unidade. Uma descontinuidade de salto impede a diferenciabilidade.
 
-## Derivative on intervals
+## Derivada nos intervalos
 
-Away from integers the derivative is zero. The derivative is undefined at integers. This pattern is the simplest example of a piecewise constant function.
+Longe dos números inteiros a derivada é zero. A derivada é indefinida nos números inteiros. Esse padrão é o exemplo mais simples de uma função constante por partes.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

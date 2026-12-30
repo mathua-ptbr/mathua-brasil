@@ -1,25 +1,25 @@
-# Dropout Regularization
+# Regularização por Dropout
 
-**Dropout:** During training, zero each activation independently with probability $p$, and scale survivors by $1/(1-p)$ (inverted dropout) to keep expectations fixed. At test time dropout is off and all units stay on.
+**Dropout:** Durante o treinamento, zere cada ativação de forma independente com probabilidade $p$ e reescale as sobreviventes por $1/(1-p)$ (dropout invertido) para manter as esperanças fixas. No momento do teste, o dropout está desligado e todas as unidades permanecem ativas.
 
-## Worked: one dropout mask
+## Exemplo resolvido: uma máscara de dropout
 
-Take a layer of 100 units with $p = 0.5$:
-1. Each unit survives with probability $1 - p = 0.5$, so about 50 stay active per forward pass.
-2. Scale survivors by $1/(1-0.5) = 2$: a unit outputting 3 contributes 6 when kept, 0 when dropped, expectation stays 3 either way.
-3. At test time all 100 units run unscaled, averaging the subnetworks seen in training.
+Considere uma camada de 100 unidades com $p = 0,5$:
+1. Cada unidade sobrevive com probabilidade $1 - p = 0,5$, então cerca de 50 permanecem ativas por passagem direta.
+2. Reescale as sobreviventes por $1/(1-0,5) = 2$: uma unidade que produz 3 contribui com 6 quando mantida, 0 quando descartada; a esperança permanece 3 em ambos os casos.
+3. No momento do teste, todas as 100 unidades operam sem reescalonamento, fazendo a média das sub-redes vistas no treinamento.
 
-So inverted dropout keeps train and test expectations matched: the network never sees a scale shift at deployment.
+Assim, o dropout invertido mantém as esperanças de treino e teste alinhadas: a rede nunca sofre uma mudança de escala na implantação.
 
-## Worked: counting the ensemble
+## Exemplo resolvido: contando o conjunto
 
-Take $n$ units with independent masks:
-1. Each unit is on or off: 2 states per unit, $2^n$ possible masks total.
-2. With $n = 100$ that is $2^{100}$ subnetworks sharing weights, far more than could ever train separately.
-3. Each training step samples one mask and updates only its active weights, so every subnetwork gets some training.
+Considere $n$ unidades com máscaras independentes:
+1. Cada unidade está ativa ou inativa: 2 estados por unidade, $2^n$ máscaras possíveis no total.
+2. Com $n = 100$, isso dá $2^{100}$ sub-redes compartilhando pesos, muito mais do que se poderia treinar separadamente.
+3. Cada passo de treinamento amostra uma máscara e atualiza apenas seus pesos ativos, então toda sub-rede recebe algum treinamento.
 
-So dropout trains an enormous weight-shared ensemble cheaply, and the test-time full network approximates its average.
+Assim, o dropout treina um enorme conjunto com pesos compartilhados de forma barata, e a rede completa no momento do teste aproxima sua média.
 
-## When dropout hurts
+## Quando o dropout prejudica
 
-Dropout noise helps large networks but starves small ones: a 10-unit layer at $p = 0.5$ keeps 5 units and may never form stable features. Use it where capacity is ample; skip it (or lower $p$) on tiny layers and at test time, always.
+O ruído do dropout ajuda redes grandes, mas deixa as pequenas famintas: uma camada de 10 unidades com $p = 0,5$ mantém 5 unidades e pode nunca formar características estáveis. Use-o onde a capacidade é ampla; omita-o (ou reduza $p$) em camadas minúsculas e, sempre, no momento do teste.

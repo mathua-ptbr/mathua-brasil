@@ -1,29 +1,29 @@
 [
   {
-    "label": "Implicit function theorem",
-    "section": "The implicit function theorem",
+    "label": "Teorema da função implícita",
+    "section": "O teorema da função implícita",
     "subgoals": [
-      "State the defining equation",
-      "Require a nonsingular derivative",
-      "Solve the implied linear system"
+      "Enunciar a equação que define a função",
+      "Exigir derivada não singular",
+      "Resolver o sistema linear implícito"
     ]
   },
   {
-    "label": "Adjoint solve",
-    "section": "The adjoint solve",
+    "label": "Resolução pela adjunta",
+    "section": "A resolução adjunta",
     "subgoals": [
-      "Use the transposed Jacobian",
-      "Pay one solve",
-      "Decouple from iteration count"
+      "Usar o jacobiano transposto",
+      "Pagar apenas uma resolução de sistema",
+      "Desacoplar do número de iterações"
     ]
   },
   {
-    "label": "Fixed-point case",
-    "section": "The fixed-point case",
+    "label": "Caso de ponto fixo",
+    "section": "O caso do ponto fixo",
     "subgoals": [
-      "Differentiate the fixed-point equation",
-      "Keep memory constant",
-      "Avoid unrolling"
+      "Derivar a equação de ponto fixo",
+      "Manter a memória constante",
+      "Evitar o desenrolar das iterações"
     ]
   }
 ]

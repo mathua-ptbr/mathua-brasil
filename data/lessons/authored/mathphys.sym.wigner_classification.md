@@ -1,64 +1,64 @@
-# Induced representations and Wigner's particle classification
+# Representações induzidas e a classificação de partículas de Wigner
 
-What is an elementary particle in relativistic quantum physics? In 1939 Eugene Wigner gave a purely mathematical answer: an elementary particle is an irreducible unitary representation of the universal cover of the Poincare group $\widetilde{\mathcal{P}} = \mathbb{R}^{1,3} \rtimes \mathrm{SL}(2, \mathbb{C})$. Using Mackey's theory of induced representations for semidirect products with an abelian normal subgroup, Wigner classified every such representation by two pieces of data: a Lorentz orbit $\mathcal{O}_{p_0}$ in momentum space (determining mass and energy sign) and an irreducible unitary representation of the stabilizer subgroup $H_{p_0} \subset \mathrm{SL}(2, \mathbb{C})$ called **Wigner's little group** (determining spin or helicity).
+O que é uma partícula elementar na física quântica relativística? Em 1939, Eugene Wigner deu uma resposta puramente matemática: uma partícula elementar é uma representação unitária irredutível do recobrimento universal do grupo de Poincaré $\widetilde{\mathcal{P}} = \mathbb{R}^{1,3} \rtimes \mathrm{SL}(2, \mathbb{C})$. Usando a teoria de representações induzidas de Mackey para produtos semidiretos com um subgrupo normal abeliano, Wigner classificou cada uma dessas representações por dois dados: uma órbita de Lorentz $\mathcal{O}_{p_0}$ no espaço de momentos (que determina a massa e o sinal da energia) e uma representação unitária irredutível do subgrupo estabilizador $H_{p_0} \subset \mathrm{SL}(2, \mathbb{C})$ chamado **pequeno grupo de Wigner** (que determina o spin ou a helicidade).
 
-## Momentum orbits under SO+(1, 3)
+## Órbitas de momento sob SO+(1, 3)
 
-Because the translation subgroup $\mathbb{R}^{1,3}$ is abelian, its characters are labeled by four-momenta $p \in (\mathbb{R}^{1,3})^{*}$. The restricted Lorentz group $\mathrm{SO}^{+}(1, 3)$ partitions momentum space into six families of invariant orbits $\mathcal{O}_{p_0} = \{\Lambda p_0 : \Lambda \in \mathrm{SO}^{+}(1, 3)\}$:
-1. **Massive positive-energy hyperboloids** $\mathcal{O}_m^+$: $p^2 = m^2 > 0$, $p^0 > 0$ (reference vector $p_0 = (m, 0, 0, 0)$).
-2. **Massive negative-energy hyperboloids** $\mathcal{O}_m^-$: $p^2 = m^2 > 0$, $p^0 < 0$.
-3. **Massless future light cone** $\mathcal{O}_0^+$: $p^2 = 0$, $p^0 > 0$ (reference vector $p_0 = (E, 0, 0, E)$).
-4. **Massless past light cone** $\mathcal{O}_0^-$: $p^2 = 0$, $p^0 < 0$.
-5. **Spacelike tachyonic hyperboloids** $\mathcal{O}_{-\mu^2}$: $p^2 = -\mu^2 < 0$ (reference $p_0 = (0, 0, 0, \mu)$).
-6. **Vacuum orbit** $\mathcal{O}_{\mathrm{vac}}$: $p = 0$.
+Como o subgrupo de translações $\mathbb{R}^{1,3}$ é abeliano, seus caracteres são rotulados por quadrimomentos $p \in (\mathbb{R}^{1,3})^{*}$. O grupo de Lorentz restrito $\mathrm{SO}^{+}(1, 3)$ particiona o espaço de momentos em seis famílias de órbitas invariantes $\mathcal{O}_{p_0} = \{\Lambda p_0 : \Lambda \in \mathrm{SO}^{+}(1, 3)\}$:
+1. **Hiperboloides massivos de energia positiva** $\mathcal{O}_m^+$: $p^2 = m^2 > 0$, $p^0 > 0$ (vetor de referência $p_0 = (m, 0, 0, 0)$).
+2. **Hiperboloides massivos de energia negativa** $\mathcal{O}_m^-$: $p^2 = m^2 > 0$, $p^0 < 0$.
+3. **Cone de luz futuro sem massa** $\mathcal{O}_0^+$: $p^2 = 0$, $p^0 > 0$ (vetor de referência $p_0 = (E, 0, 0, E)$).
+4. **Cone de luz passado sem massa** $\mathcal{O}_0^-$: $p^2 = 0$, $p^0 < 0$.
+5. **Hiperboloides taquiônicos do tipo espaço** $\mathcal{O}_{-\mu^2}$: $p^2 = -\mu^2 < 0$ (referência $p_0 = (0, 0, 0, \mu)$).
+6. **Órbita de vácuo** $\mathcal{O}_{\mathrm{vac}}$: $p = 0$.
 
-## Wigner's little groups for massive and massless orbits
+## Os pequenos grupos de Wigner para órbitas massivas e sem massa
 
-Fix a reference momentum $p_0 \in \mathcal{O}$ and define its **little group** $H_{p_0} = \{A \in \mathrm{SL}(2, \mathbb{C}) : \Phi(A)p_0 = p_0\}$.
-- For a **massive particle** ($p_0 = (m, 0, 0, 0)$), the matrices fixing $p_0$ are precisely spatial rotations, so $H_{p_0} = \mathrm{SU}(2)$ (or $\mathrm{SO}(3)$ before lifting). Its unitary irreps are the $(2s+1)$-dimensional spin-$s$ spaces $D^{(s)}$ ($s \in \frac{1}{2}\mathbb{Z}_{\ge 0}$), so a massive spin-$s$ particle has $2s+1$ polarization states!
-- For a **massless particle** ($p_0 = (E, 0, 0, E)$), the matrices in $\mathrm{SL}(2, \mathbb{C})$ fixing $X(p_0) = \operatorname{diag}(2E, 0)$ are upper-triangular matrices $\begin{pmatrix} e^{i\theta/2} & z \\ 0 & e^{-i\theta/2} \end{pmatrix}$ ($z \in \mathbb{C}$), forming the double cover $\widetilde{\mathrm{ISO}}(2) \cong \mathbb{R}^2 \rtimes \mathrm{U}(1)$ of the 2D Euclidean group!
+Fixe um momento de referência $p_0 \in \mathcal{O}$ e defina seu **pequeno grupo** $H_{p_0} = \{A \in \mathrm{SL}(2, \mathbb{C}) : \Phi(A)p_0 = p_0\}$.
+- Para uma **partícula massiva** ($p_0 = (m, 0, 0, 0)$), as matrizes que fixam $p_0$ são precisamente as rotações espaciais, logo $H_{p_0} = \mathrm{SU}(2)$ (ou $\mathrm{SO}(3)$ antes do levantamento). Suas representações unitárias irredutíveis são os espaços de spin $s$ de dimensão $(2s+1)$ $D^{(s)}$ ($s \in \frac{1}{2}\mathbb{Z}_{\ge 0}$), então uma partícula massiva de spin $s$ tem $2s+1$ estados de polarização!
+- Para uma **partícula sem massa** ($p_0 = (E, 0, 0, E)$), as matrizes em $\mathrm{SL}(2, \mathbb{C})$ que fixam $X(p_0) = \operatorname{diag}(2E, 0)$ são matrizes triangulares superiores $\begin{pmatrix} e^{i\theta/2} & z \\ 0 & e^{-i\theta/2} \end{pmatrix}$ ($z \in \mathbb{C}$), formando o recobrimento duplo $\widetilde{\mathrm{ISO}}(2) \cong \mathbb{R}^2 \rtimes \mathrm{U}(1)$ do grupo euclidiano bidimensional!
 
-## Induced Hilbert spaces and helicity quantization
+## Espaços de Hilbert induzidos e quantização da helicidade
 
-Physical finite-component massless particles have the noncompact translation subgroup $\mathbb{R}^2 \subset \widetilde{\mathrm{ISO}}(2)$ acting trivially (otherwise they acquire infinitely many continuous-spin polarizations). What remains is a 1D unitary representation of $\mathrm{U}(1)$: $e^{i\theta/2} \mapsto e^{i\lambda\theta}$ where **helicity** $\lambda \in \frac{1}{2}\mathbb{Z}$ is quantized! Because $\mathrm{U}(1)$ irreps are one-dimensional, a massless particle with nonzero helicity $\lambda$ has only **1** state under $\mathcal{P}_+^\uparrow$ (or **2** states $\pm|\lambda|$ once parity is included, explaining why photons have 2 polarizations instead of $2(1)+1 = 3$!).
+Partículas físicas sem massa de número finito de componentes têm o subgrupo de translações não compacto $\mathbb{R}^2 \subset \widetilde{\mathrm{ISO}}(2)$ agindo trivialmente (caso contrário, adquirem infinitas polarizações de spin contínuo). O que resta é uma representação unitária unidimensional de $\mathrm{U}(1)$: $e^{i\theta/2} \mapsto e^{i\lambda\theta}$ onde a **helicidade** $\lambda \in \frac{1}{2}\mathbb{Z}$ é quantizada! Como as representações irredutíveis de $\mathrm{U}(1)$ são unidimensionais, uma partícula sem massa com helicidade não nula $\lambda$ tem apenas **1** estado sob $\mathcal{P}_+^\uparrow$ (ou **2** estados $\pm|\lambda|$ quando a paridade é incluída, o que explica por que os fótons têm 2 polarizações em vez de $2(1)+1 = 3$!).
 
-## Definition
+## Definição
 
-Let $\widetilde{\mathcal{P}} = \mathbb{R}^{1,3} \rtimes \mathrm{SL}(2, \mathbb{C})$. For a momentum orbit $\mathcal{O}_{p_0}$ with Lorentz-invariant measure $d\mu(p) = \frac{d^3\mathbf{p}}{2\omega_{\mathbf{p}}}$ ($\omega_{\mathbf{p}} = \sqrt{|\mathbf{p}|^2 + m^2}$), the **Wigner little group** is $H_{p_0} = \{A \in \mathrm{SL}(2, \mathbb{C}) : \Phi(A)p_0 = p_0\}$. Given a unitary representation $\sigma \colon H_{p_0} \to \mathrm{U}(V)$ and a measurable section $L_p \in \mathrm{SL}(2, \mathbb{C})$ with $\Phi(L_p)p_0 = p$, the **induced representation** acts on $\mathcal{H} = L^2(\mathcal{O}_{p_0}, d\mu; V)$ by
+Seja $\widetilde{\mathcal{P}} = \mathbb{R}^{1,3} \rtimes \mathrm{SL}(2, \mathbb{C})$. Para uma órbita de momento $\mathcal{O}_{p_0}$ com medida invariante de Lorentz $d\mu(p) = \frac{d^3\mathbf{p}}{2\omega_{\mathbf{p}}}$ ($\omega_{\mathbf{p}} = \sqrt{|\mathbf{p}|^2 + m^2}$), o **pequeno grupo de Wigner** é $H_{p_0} = \{A \in \mathrm{SL}(2, \mathbb{C}) : \Phi(A)p_0 = p_0\}$. Dada uma representação unitária $\sigma \colon H_{p_0} \to \mathrm{U}(V)$ e uma seção mensurável $L_p \in \mathrm{SL}(2, \mathbb{C})$ com $\Phi(L_p)p_0 = p$, a **representação induzida** age sobre $\mathcal{H} = L^2(\mathcal{O}_{p_0}, d\mu; V)$ por
 $$\bigl(U(a, A)\psi\bigr)(p) = e^{ia\cdot p}\,\sigma\!\bigl(W(A, p)\bigr)\,\psi\bigl(\Phi(A)^{-1}p\bigr),$$
-where $W(A, p) = L_p^{-1} A L_{\Phi(A)^{-1}p} \in H_{p_0}$ is the **Wigner rotation**.
+onde $W(A, p) = L_p^{-1} A L_{\Phi(A)^{-1}p} \in H_{p_0}$ é a **rotação de Wigner**.
 
-## Theorem
+## Teorema
 
-**Wigner's Classification Theorem (Mackey Machine).** Every irreducible unitary representation of $\widetilde{\mathcal{P}} = \mathbb{R}^{1,3} \rtimes \mathrm{SL}(2, \mathbb{C})$ is unitarily equivalent to an induced representation $\operatorname{Ind}_{\mathbb{R}^{1,3}\rtimes H_{p_0}}^{\widetilde{\mathcal{P}}}(e^{ip_0\cdot(\cdot)} \otimes \sigma)$ determined uniquely by a momentum orbit $\mathcal{O}_{p_0}$ and an equivalence class of irreducible unitary representations $\sigma$ of $H_{p_0}$. In particular:
-1. Physical massive ($m > 0, p^0 > 0$) particles are classified by mass $m > 0$ and spin $s \in \{0, \frac{1}{2}, 1, \dots\}$ with $2s+1$ internal states.
-2. Physical massless ($m = 0, p^0 > 0$, finite polarization) particles are classified by a single quantized helicity $\lambda \in \frac{1}{2}\mathbb{Z}$ (1 state per $\lambda$; 2 states $\pm|\lambda|$ under parity).
+**Teorema da Classificação de Wigner (Máquina de Mackey).** Toda representação unitária irredutível de $\widetilde{\mathcal{P}} = \mathbb{R}^{1,3} \rtimes \mathrm{SL}(2, \mathbb{C})$ é unitariamente equivalente a uma representação induzida $\operatorname{Ind}_{\mathbb{R}^{1,3}\rtimes H_{p_0}}^{\widetilde{\mathcal{P}}}(e^{ip_0\cdot(\cdot)} \otimes \sigma)$ determinada de forma única por uma órbita de momento $\mathcal{O}_{p_0}$ e uma classe de equivalência de representações unitárias irredutíveis $\sigma$ de $H_{p_0}$. Em particular:
+1. Partículas físicas massivas ($m > 0, p^0 > 0$) são classificadas pela massa $m > 0$ e pelo spin $s \in \{0, \frac{1}{2}, 1, \dots\}$ com $2s+1$ estados internos.
+2. Partículas físicas sem massa ($m = 0, p^0 > 0$, polarização finita) são classificadas por uma única helicidade quantizada $\lambda \in \frac{1}{2}\mathbb{Z}$ (1 estado por $\lambda$; 2 estados $\pm|\lambda|$ sob paridade).
 
-## Proof
+## Demonstração
 
-We verify unitarity and the homomorphism property of the induced representation, and derive the massless little group explicitly. First check $W(A, p) = L_p^{-1} A L_{\Phi(A)^{-1}p} \in H_{p_0}$: applying $\Phi$ to $p_0$ gives
+Verificamos a unitariedade e a propriedade de homomorfismo da representação induzida, e deduzimos explicitamente o pequeno grupo sem massa. Primeiro verificamos $W(A, p) = L_p^{-1} A L_{\Phi(A)^{-1}p} \in H_{p_0}$: aplicando $\Phi$ a $p_0$ obtemos
 $$\Phi(L_p^{-1})\Phi(A)\Phi(L_{\Phi(A)^{-1}p})p_0 = \Phi(L_p^{-1})\Phi(A)\Phi(A)^{-1}p = \Phi(L_p^{-1})p = p_0,$$
-confirming $W(A, p) \in H_{p_0}$. Next check the cocycle composition $W(A_1 A_2, p) = L_p^{-1} A_1 A_2 L_{\Phi(A_1 A_2)^{-1}p} = (L_p^{-1} A_1 L_{\Phi(A_1)^{-1}p})(L_{\Phi(A_1)^{-1}p}^{-1} A_2 L_{\Phi(A_2)^{-1}\Phi(A_1)^{-1}p}) = W(A_1, p)\,W(A_2, \Phi(A_1)^{-1}p)$. Using $\sigma$ being a homomorphism and $a_1\cdot p + a_2\cdot(\Phi(A_1)^{-1}p) = (a_1 + \Phi(A_1)a_2)\cdot p$ immediately yields $U(a_1, A_1)U(a_2, A_2) = U((a_1, A_1)(a_2, A_2))$. Unitarity follows because $\sigma(W(A, p))$ is unitary on $V$, $|e^{ia\cdot p}| = 1$ and $d\mu(p) = d^3\mathbf{p}/(2\omega_{\mathbf{p}})$ is $\mathrm{SO}^{+}(1, 3)$-invariant.
+confirmando $W(A, p) \in H_{p_0}$. Em seguida verificamos a composição do cociclo $W(A_1 A_2, p) = L_p^{-1} A_1 A_2 L_{\Phi(A_1 A_2)^{-1}p} = (L_p^{-1} A_1 L_{\Phi(A_1)^{-1}p})(L_{\Phi(A_1)^{-1}p}^{-1} A_2 L_{\Phi(A_2)^{-1}\Phi(A_1)^{-1}p}) = W(A_1, p)\,W(A_2, \Phi(A_1)^{-1}p)$. Usando que $\sigma$ é um homomorfismo e $a_1\cdot p + a_2\cdot(\Phi(A_1)^{-1}p) = (a_1 + \Phi(A_1)a_2)\cdot p$ obtemos imediatamente $U(a_1, A_1)U(a_2, A_2) = U((a_1, A_1)(a_2, A_2))$. A unitariedade segue porque $\sigma(W(A, p))$ é unitária sobre $V$, $|e^{ia\cdot p}| = 1$ e $d\mu(p) = d^3\mathbf{p}/(2\omega_{\mathbf{p}})$ é $\mathrm{SO}^{+}(1, 3)$-invariante.
 
-To identify the massless little group at $p_0 = (E, 0, 0, E)$, solve $A X(p_0) A^{*} = X(p_0)$ for $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \mathrm{SL}(2, \mathbb{C})$ with $X(p_0) = \begin{pmatrix} 2E & 0 \\ 0 & 0 \end{pmatrix}$:
+Para identificar o pequeno grupo sem massa em $p_0 = (E, 0, 0, E)$, resolvemos $A X(p_0) A^{*} = X(p_0)$ para $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \mathrm{SL}(2, \mathbb{C})$ com $X(p_0) = \begin{pmatrix} 2E & 0 \\ 0 & 0 \end{pmatrix}$:
 $$A X(p_0) A^{*} = 2E \begin{pmatrix} |a|^2 & a\bar{c} \\ c\bar{a} & |c|^2 \end{pmatrix} = \begin{pmatrix} 2E & 0 \\ 0 & 0 \end{pmatrix}.$$
-This forces $c = 0$ and $|a| = 1$, so $a = e^{i\theta/2}$ and $\det A = ad = 1$ forces $d = e^{-i\theta/2}$, while $b \in \mathbb{C}$ is arbitrary! Setting $z = b e^{i\theta/2}$ gives the semidirect product $\mathbb{C} \rtimes \mathrm{U}(1) \cong \widetilde{\mathrm{ISO}}(2)$. Because $\theta \mapsto \theta + 2\pi$ sends $A \mapsto -A$ and $\theta \mapsto \theta + 4\pi$ returns to $+I$, unitary 1D characters with $b$-translations trivial satisfy $\chi(e^{i\theta/2}) = e^{i\lambda\theta}$ with $2\lambda \in \mathbb{Z}$, quantizing helicity to half-integers $\lambda \in \frac{1}{2}\mathbb{Z}$.
+Isso força $c = 0$ e $|a| = 1$, logo $a = e^{i\theta/2}$ e $\det A = ad = 1$ força $d = e^{-i\theta/2}$, enquanto $b \in \mathbb{C}$ é arbitrário! Tomando $z = b e^{i\theta/2}$ obtemos o produto semidireto $\mathbb{C} \rtimes \mathrm{U}(1) \cong \widetilde{\mathrm{ISO}}(2)$. Como $\theta \mapsto \theta + 2\pi$ leva $A \mapsto -A$ e $\theta \mapsto \theta + 4\pi$ retorna a $+I$, caracteres unitários unidimensionais com translações em $b$ triviais satisfazem $\chi(e^{i\theta/2}) = e^{i\lambda\theta}$ com $2\lambda \in \mathbb{Z}$, quantizando a helicidade em semi-inteiros $\lambda \in \frac{1}{2}\mathbb{Z}$.
 
-## Worked example
+## Exemplo resolvido
 
-Compare the polarization counts of a massive spin-2 tensor boson versus a massless graviton (helicity $\pm 2$, parity-invariant) and a massive spin-1 vector boson ($W/Z$) versus a massless photon (helicity $\pm 1$, parity-invariant):
-- Massive spin $s = 1$: little group $\mathrm{SU}(2)$ gives $2(1) + 1 = 3$ polarizations (two transverse plus one longitudinal).
-- Massless photon ($|\lambda| = 1$): little group $\widetilde{\mathrm{ISO}}(2)$ with trivial translations gives 1 state per helicity, totaling 2 polarizations ($\lambda = +1, -1$) under parity.
-- Massive spin $s = 2$: $2(2) + 1 = 5$ polarizations, whereas a massless graviton ($|\lambda| = 2$) has only 2 polarizations ($\lambda = +2, -2$).
+Compare as contagens de polarização de um bóson tensorial massivo de spin 2 versus um gráviton sem massa (helicidade $\pm 2$, invariante por paridade) e de um bóson vetorial massivo de spin 1 ($W/Z$) versus um fóton sem massa (helicidade $\pm 1$, invariante por paridade):
+- Spin massivo $s = 1$: o pequeno grupo $\mathrm{SU}(2)$ dá $2(1) + 1 = 3$ polarizações (duas transversais mais uma longitudinal).
+- Fóton sem massa ($|\lambda| = 1$): o pequeno grupo $\widetilde{\mathrm{ISO}}(2)$ com translações triviais dá 1 estado por helicidade, totalizando 2 polarizações ($\lambda = +1, -1$) sob paridade.
+- Spin massivo $s = 2$: $2(2) + 1 = 5$ polarizações, enquanto um gráviton sem massa ($|\lambda| = 2$) tem apenas 2 polarizações ($\lambda = +2, -2$).
 
-## Counterexample
+## Contraexemplo
 
-If one keeps the noncompact translation subgroup $\mathbb{R}^2 \subset \widetilde{\mathrm{ISO}}(2)$ acting **nontrivially** on the massless orbit $\mathcal{O}_0^+$, one obtains Wigner's **continuous-spin representations** labeled by a positive radius $\rho > 0$ in the dual of $\mathbb{R}^2$. Such representations remain completely valid irreducible unitary representations of $\widetilde{\mathcal{P}}$, yet they carry an **infinite tower of helicities** (all integer or all half-integer helicities simultaneously!) at fixed momentum $p_0$, failing to match any observed finite-polarization massless particle. Similarly, on the tachyonic orbit $p^2 = -\mu^2 < 0$, the little group is noncompact $\mathrm{SL}(2, \mathbb{R}) \cong \mathrm{SU}(1, 1)$, whose nontrivial unitary representations are all infinite-dimensional!
+Se mantivermos o subgrupo de translações não compacto $\mathbb{R}^2 \subset \widetilde{\mathrm{ISO}}(2)$ agindo de forma **não trivial** sobre a órbita sem massa $\mathcal{O}_0^+$, obtemos as **representações de spin contínuo** de Wigner, rotuladas por um raio positivo $\rho > 0$ no dual de $\mathbb{R}^2$. Tais representações continuam sendo representações unitárias irredutíveis perfeitamente válidas de $\widetilde{\mathcal{P}}$, mas carregam uma **torre infinita de helicidades** (todas as helicidades inteiras ou todas as semi-inteiras simultaneamente!) em um momento fixo $p_0$, deixando de corresponder a qualquer partícula sem massa de polarização finita observada. De modo semelhante, sobre a órbita taquiônica $p^2 = -\mu^2 < 0$, o pequeno grupo é o grupo não compacto $\mathrm{SL}(2, \mathbb{R}) \cong \mathrm{SU}(1, 1)$, cujas representações unitárias não triviais são todas de dimensão infinita!
 
-### Common mistake
+### Erro comum
 
-Students frequently assume a massless spin-$s$ particle has $2s + 1$ spin states just like a massive particle, forgetting that no rest frame exists at $m = 0$. The abrupt drop from $2s + 1$ states (for $m > 0$) to 2 helicity states $\pm s$ (for $m = 0$, $s > 0$) is controlled directly by the contraction of the little group from compact $\mathrm{SU}(2)$ to noncompact $\widetilde{\mathrm{ISO}}(2)$.
+Os estudantes frequentemente supõem que uma partícula sem massa de spin $s$ tem $2s + 1$ estados de spin, assim como uma partícula massiva, esquecendo que não existe referencial de repouso quando $m = 0$. A queda abrupta de $2s + 1$ estados (para $m > 0$) para 2 estados de helicidade $\pm s$ (para $m = 0$, $s > 0$) é controlada diretamente pela contração do pequeno grupo de $\mathrm{SU}(2)$ compacto para $\widetilde{\mathrm{ISO}}(2)$ não compacto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Poincare group, Casimir invariants and Lie algebra and Induced representations. It provides the group-theoretic foundation for relativistic wave equations and quantum field theory.
+Esta aula se baseia em grupo de Poincaré, invariantes de Casimir e álgebra de Lie e representações induzidas. Ela fornece a base teórica de grupos para equações de onda relativísticas e teoria quântica de campos.

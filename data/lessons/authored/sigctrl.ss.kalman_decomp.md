@@ -1,39 +1,39 @@
-# Minimal realizations and Kalman decomposition
+# Realizações mínimas e decomposição de Kalman
 
-A realization is minimal when no state is both uncontrollable and unobservable, so its dimension equals the degree of the transfer function after pole-zero cancellation. The Kalman decomposition organizes any realization into four invariant blocks depending on controllability and observability. Identifying hidden modes is essential for avoiding unnecessarily large controllers and for understanding internal stability versus input-output cancellation.
+Uma realização é mínima quando nenhum estado é simultaneamente incontrolável e não observável, de modo que sua dimensão é igual ao grau da função de transferência após o cancelamento de polos e zeros. A decomposição de Kalman organiza qualquer realização em quatro blocos invariantes, dependendo da controlabilidade e da observabilidade. Identificar modos ocultos é essencial para evitar controladores desnecessariamente grandes e para compreender a estabilidade interna em contraste com o cancelamento entrada-saída.
 
-## Definition
+## Definição
 
-A state-space realization $(A,B,C,D)$ of a transfer matrix is minimal when no input-output behavior can be realized with fewer states, equivalently when $(A,B)$ is controllable and $(A,C)$ is observable. The McMillan degree is the order of the minimal realization, equal to the denominator degree after cancelling common factors of numerator and denominator in scalar transfer functions. The Kalman decomposition applies a similarity transformation that separates the state space into four invariant parts: controllable and observable, controllable and unobservable, uncontrollable and observable and uncontrollable and unobservable. Only the controllable and observable block contributes to the transfer function; its dimension is the minimal order.
+Uma realização em espaço de estados $(A,B,C,D)$ de uma matriz de transferência é mínima quando nenhum comportamento entrada-saída pode ser realizado com menos estados, equivalentemente quando $(A,B)$ é controlável e $(A,C)$ é observável. O grau de McMillan é a ordem da realização mínima, igual ao grau do denominador após cancelar fatores comuns do numerador e do denominador em funções de transferência escalares. A decomposição de Kalman aplica uma transformação de similaridade que separa o espaço de estados em quatro partes invariantes: controlável e observável, controlável e não observável, incontrolável e observável e incontrolável e não observável. Apenas o bloco controlável e observável contribui para a função de transferência; sua dimensão é a ordem mínima.
 
-## Pole-zero cancellation and minimal order
+## Cancelamento de polos e zeros e ordem mínima
 
-For a scalar transfer function written in factored form with repeated factors, common numerator and denominator factors cancel before determining order. For example $H(s)=\frac{(s+a)^m}{(s+a)^k(s+b)^l}$ with $m<k$ and positive distinct $a,b$ reduces to denominator degree $(k-m)+l$. Each uncancelled denominator factor contributes one pole and hence one state to the minimal realization. Factors that cancel correspond to modes that are either uncontrollable, unobservable or both.
+Para uma função de transferência escalar escrita na forma fatorada com fatores repetidos, fatores comuns do numerador e do denominador se cancelam antes de determinar a ordem. Por exemplo, $H(s)=\frac{(s+a)^m}{(s+a)^k(s+b)^l}$ com $m<k$ e $a,b$ positivos e distintos reduz-se ao grau do denominador $(k-m)+l$. Cada fator do denominador não cancelado contribui com um polo e, portanto, com um estado para a realização mínima. Fatores que se cancelam correspondem a modos que são incontroláveis, não observáveis ou ambos.
 
-## Kalman decomposition blocks
+## Blocos da decomposição de Kalman
 
-The Kalman decomposition arranges the state into four subsystems: modes that are both controllable and observable, controllable only, observable only and neither. The controllable subspace has dimension equal to the rank of the controllability matrix, while the unobservable subspace has dimension $n$ minus the rank of the observability matrix. The transfer function has no poles or residues from the three nonminimal blocks, though internal stability still requires checking their dynamics.
+A decomposição de Kalman organiza o estado em quatro subsistemas: modos que são simultaneamente controláveis e observáveis, apenas controláveis, apenas observáveis e nem um nem outro. O subespaço controlável tem dimensão igual ao posto da matriz de controlabilidade, enquanto o subespaço não observável tem dimensão $n$ menos o posto da matriz de observabilidade. A função de transferência não tem polos nem resíduos provenientes dos três blocos não mínimos, embora a estabilidade interna ainda exija a verificação de suas dinâmicas.
 
-## Diagonal modes and hidden states
+## Modos diagonais e estados ocultos
 
-For a diagonal realization with distinct eigenvalues, each mode $i$ is controllable when the corresponding input entry $b_i$ is nonzero and observable when the corresponding output entry $c_i$ is nonzero. The residue of mode $i$ in the transfer function is proportional to $b_ic_i$. A mode disappears from the input-output map if either entry is zero, so the minimal realization order counts indices for which both $b_i$ and $c_i$ are nonzero.
+Para uma realização diagonal com autovalores distintos, cada modo $i$ é controlável quando a entrada correspondente $b_i$ é não nula e observável quando a saída correspondente $c_i$ é não nula. O resíduo do modo $i$ na função de transferência é proporcional a $b_ic_i$. Um modo desaparece do mapa entrada-saída se qualquer uma das entradas for nula, de modo que a ordem da realização mínima conta os índices para os quais tanto $b_i$ quanto $c_i$ são não nulos.
 
-## Derivation
+## Dedução
 
-A similarity transformation can choose a basis adapted to the invariant subspaces of controllable and unobservable states. In that basis the matrices become block triangular or block diagonal and the transfer function $C(sI-A)^{-1}B$ selects only paths that start in the controllable part (to receive input) and reach the observable part (to produce output). Any common factor $(s+\lambda)^m$ cancelling from numerator and denominator removes an unobservable or uncontrollable mode at $-\lambda$, lowering minimal order by $m$. For diagonal systems the resolvent has entries $b_ic_i/(s-\lambda_i)$, making the visibility condition explicit.
+Uma transformação de similaridade pode escolher uma base adaptada aos subespaços invariantes de estados controláveis e não observáveis. Nessa base, as matrizes tornam-se triangulares em blocos ou diagonais em blocos, e a função de transferência $C(sI-A)^{-1}B$ seleciona apenas os caminhos que começam na parte controlável (para receber entrada) e alcançam a parte observável (para produzir saída). Qualquer fator comum $(s+\lambda)^m$ que se cancela do numerador e do denominador remove um modo não observável ou incontrolável em $-\lambda$, reduzindo a ordem mínima em $m$. Para sistemas diagonais, a resolvente tem entradas $b_ic_i/(s-\lambda_i)$, tornando explícita a condição de visibilidade.
 
-## Worked example
+## Exemplo resolvido
 
-For $H(s)=\frac{(s+2)^1}{(s+2)^3(s+5)^2}$, cancelling one factor of $(s+2)$ leaves a denominator of degree $(3-1)+2=4$, so the minimal realization order is 4. For a system with $n=7$ states and observability matrix rank $r=2$, the unobservable subspace has dimension $7-2=5$. For a diagonal four-mode realization with $B=[1,0,2,3]^T$ and $C=[4,5,0,2]$, modes one and four have both entries nonzero while modes two and three each have a zero entry, giving minimal order 2.
+Para $H(s)=\frac{(s+2)^1}{(s+2)^3(s+5)^2}$, cancelar um fator de $(s+2)$ deixa um denominador de grau $(3-1)+2=4$, de modo que a ordem da realização mínima é 4. Para um sistema com $n=7$ estados e posto da matriz de observabilidade $r=2$, o subespaço não observável tem dimensão $7-2=5$. Para uma realização diagonal de quatro modos com $B=[1,0,2,3]^T$ e $C=[4,5,0,2]$, os modos um e quatro têm ambas as entradas não nulas, enquanto os modos dois e três têm cada um uma entrada nula, resultando em ordem mínima 2.
 
-## Counterexample
+## Contraexemplo
 
-The two-state realization $A=\operatorname{diag}(-1,-2)$, $B=[1,0]^T$, $C=[1,0]$ is not minimal even though both matrices are simple. Its transfer function is $H(s)=1/(s+1)$ because the mode at $-2$ has zero input and zero output coupling. The state dimension is two while the minimal order is one; ignoring the hidden mode overestimates the dynamic order and can hide an unstable internal mode that never appears in input-output tests.
+A realização de dois estados $A=\operatorname{diag}(-1,-2)$, $B=[1,0]^T$, $C=[1,0]$ não é mínima, ainda que ambas as matrizes sejam simples. Sua função de transferência é $H(s)=1/(s+1)$ porque o modo em $-2$ tem acoplamento de entrada e de saída nulos. A dimensão do estado é dois, enquanto a ordem mínima é um; ignorar o modo oculto superestima a ordem dinâmica e pode esconder um modo interno instável que nunca aparece nos testes de entrada-saída.
 
-### Common mistake
+### Erro comum
 
-A common error is to equate state dimension with transfer-function order without checking pole-zero cancellation or both rank tests. Another is to assume a cancelled mode is harmless in every sense; a hidden unstable mode cancelled by an unobservable direction can still blow up internally and destroy a physical implementation. Always verify both controllability and observability and check internal stability separately.
+Um erro comum é igualar a dimensão do estado à ordem da função de transferência sem verificar o cancelamento de polos e zeros ou ambos os testes de posto. Outro é supor que um modo cancelado é inofensivo em todos os sentidos; um modo instável oculto cancelado por uma direção não observável ainda pode divergir internamente e destruir uma implementação física. Verifique sempre tanto a controlabilidade quanto a observabilidade e confira a estabilidade interna separadamente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Kalman controllability rank test and Gramian and Observability rank test and duality. It prepares State feedback and Ackermann pole placement, Luenberger state observers and estimation error and Output feedback and the separation principle.
+Esta aula baseia-se no teste de posto de controlabilidade de Kalman e na gramiana e no teste de posto de observabilidade e dualidade. Ela prepara para realimentação de estados e alocação de polos de Ackermann, observadores de estado de Luenberger e erro de estimação e realimentação de saída e o princípio da separação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The area integral",
-    "section": "The area integral",
+    "label": "A integral da área",
+    "section": "A integral de área",
     "subgoals": [
-      "Write the area as an integral of y with respect to x",
-      "Replace dx by x prime dt",
-      "Evaluate a simple polynomial case"
+      "Escrever a área como uma integral de y em relação a x",
+      "Substituir dx por x linha dt",
+      "Calcular um caso polinomial simples"
     ]
   },
   {
-    "label": "The substitution",
-    "section": "The substitution",
+    "label": "A substituição",
+    "section": "A substituição",
     "subgoals": [
-      "State the monotonicity requirement",
-      "Substitute into the parametrised integral",
-      "Handle the sign of the result"
+      "Enunciar o requisito de monotonicidade",
+      "Substituir na integral parametrizada",
+      "Tratar o sinal do resultado"
     ]
   },
   {
-    "label": "A worked area",
-    "section": "A worked area",
+    "label": "Uma área resolvida",
+    "section": "Uma área resolvida",
     "subgoals": [
-      "Parametrise a square root curve",
-      "Integrate in the parameter",
-      "Confirm with the x integral"
+      "Parametrizar uma curva com raiz quadrada",
+      "Integrar no parâmetro",
+      "Confirmar com a integral em x"
     ]
   }
 ]

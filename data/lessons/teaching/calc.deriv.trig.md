@@ -1,52 +1,52 @@
-> Content sourced from [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) by Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) por Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
 
-## 3.5 Derivatives of Trigonometric Functions
+## 3.5 Derivadas das Funções Trigonométricas
 
-### Learning Objectives
+### Objetivos de Aprendizagem
 
-- 3.5.1 Find the derivatives of the sine and cosine function.
-- 3.5.2 Find the derivatives of the standard trigonometric functions.
-- 3.5.3 Calculate the higher-order derivatives of the sine and cosine.
+- 3.5.1 Encontrar as derivadas das funções seno e cosseno.
+- 3.5.2 Encontrar as derivadas das funções trigonométricas usuais.
+- 3.5.3 Calcular as derivadas de ordem superior do seno e do cosseno.
 
-One of the most important types of motion in physics is simple harmonic motion, which is associated with such systems as an object with mass oscillating on a spring. Simple harmonic motion can be described by using either sine or cosine functions. In this section we expand our knowledge of derivative formulas to include derivatives of these and other trigonometric functions. We begin with the derivatives of the sine and cosine functions and then use them to obtain formulas for the derivatives of the remaining four trigonometric functions. Being able to calculate the derivatives of the sine and cosine functions will enable us to find the velocity and acceleration of simple harmonic motion.
+Um dos tipos mais importantes de movimento na física é o movimento harmônico simples, que está associado a sistemas como um objeto com massa oscilando em uma mola. O movimento harmônico simples pode ser descrito usando funções seno ou cosseno. Nesta seção, ampliamos nosso conhecimento de fórmulas de derivadas para incluir as derivadas dessas e de outras funções trigonométricas. Começamos com as derivadas das funções seno e cosseno e, em seguida, usamos essas fórmulas para obter as derivadas das quatro funções trigonométricas restantes. Saber calcular as derivadas das funções seno e cosseno nos permitirá encontrar a velocidade e a aceleração do movimento harmônico simples.
 
-### Derivatives of the Sine and Cosine Functions
+### Derivadas das Funções Seno e Cosseno
 
-We begin our exploration of the derivative for the sine function by using the formula to make a reasonable guess at its derivative. Recall that for a function $f(x),$
+Começamos nossa exploração da derivada da função seno usando a fórmula para fazer uma estimativa razoável de sua derivada. Lembre-se de que, para uma função $f(x),$
 
 $$
 f'(x) = \underset{h\rightarrow 0}{\text{lim}}\frac{f\left( {x + h} \right) - f(x)}{h}.
 $$
 
-Consequently, for values of $h$ very close to 0, $f'(x) \approx \frac{f\left( {x + h} \right) - f(x)}{h}.$ We see that by using $h = 0.01,$
+Consequentemente, para valores de $h$ muito próximos de 0, $f'(x) \approx \frac{f\left( {x + h} \right) - f(x)}{h}.$ Vemos que, usando $h = 0,01,$
 
 $$
-\frac{d}{dx}(\text{sin} x) \approx \frac{\text{sin}\left( {x + 0.01} \right) - \text{sin} x}{0.01}
+\frac{d}{dx}(\text{sin} x) \approx \frac{\text{sin}\left( {x + 0,01} \right) - \text{sin} x}{0,01}
 $$
 
-By setting $D(x) = \frac{\text{sin}\left( {x + 0.01} \right) - \text{sin} x}{0.01}$ and using a graphing utility, we can get a graph of an approximation to the derivative of $\text{sin} x$ (Figure 3.25).
+Definindo $D(x) = \frac{\text{sin}\left( {x + 0,01} \right) - \text{sin} x}{0,01}$ e usando um recurso gráfico, podemos obter o gráfico de uma aproximação para a derivada de $\text{sin} x$ (Figura 3.25).
 
-![The graph of the function D(x) looks a lot like a cosine curve.](/diagrams/calculus/difference-quotient.svg)
+![O gráfico da função D(x) se parece muito com uma curva cosseno.](/diagrams/calculus/difference-quotient.svg)
 
-*Figure 3.25 The graph of the function $D(x)$ looks a lot like a cosine curve.*
+*Figura 3.25 O gráfico da função $D(x)$ se parece muito com uma curva cosseno.*
 
-Upon inspection, the graph of $D(x)$ appears to be very close to the graph of the cosine function. Indeed, we will show that
+Ao inspecionar, o gráfico de $D(x)$ parece estar muito próximo do gráfico da função cosseno. De fato, mostraremos que
 
 $$
 \frac{d}{dx}\left( {\text{sin} x} \right) = \text{cos} x.
 $$
 
-If we were to follow the same steps to approximate the derivative of the cosine function, we would find that
+Se seguíssemos os mesmos passos para aproximar a derivada da função cosseno, encontraríamos que
 
 $$
 \frac{d}{dx}(\text{cos} x) = \text{−}\text{sin}{x.}
 $$
 
-### Theorem 3.8
+### Teorema 3.8
 
-#### The Derivatives of sin *x* and cos *x*
+#### As Derivadas de sen *x* e cos *x*
 
-The derivative of the sine function is the cosine and the derivative of the cosine function is the negative sine.
+A derivada da função seno é o cosseno e a derivada da função cosseno é o simétrico do seno.
 
 $$
 \frac{d}{dx}\left( {\text{sin} x} \right) = \text{cos} x
@@ -59,56 +59,56 @@ $$
 
 (3.12)
 
-#### Proof
+#### Demonstração
 
-Because the proofs for $\frac{d}{dx}\left( {\text{sin} x} \right) = \text{cos} x$ and $\frac{d}{dx}\left( {\text{cos} x} \right) = \text{-}\text{sin} x$ use similar techniques, we provide only the proof for $\frac{d}{dx}\left( {\text{sin} x} \right) = \text{cos} x.$ Before beginning, recall two important trigonometric limits we learned in Introduction to Limits:
+Como as demonstrações para $\frac{d}{dx}\left( {\text{sin} x} \right) = \text{cos} x$ e $\frac{d}{dx}\left( {\text{cos} x} \right) = \text{-}\text{sin} x$ usam técnicas semelhantes, apresentamos apenas a demonstração para $\frac{d}{dx}\left( {\text{sin} x} \right) = \text{cos} x.$ Antes de começar, lembre-se de dois limites trigonométricos importantes que aprendemos em Introdução aos Limites:
 
 $$
-\underset{h\rightarrow 0}{\text{lim}}\frac{\text{sin} h}{h} = 1\ \text{and}\ \underset{h\rightarrow 0}{\text{lim}}\frac{\text{cos} h - 1}{h} = 0.
+\underset{h\rightarrow 0}{\text{lim}}\frac{\text{sin} h}{h} = 1\ \text{e}\ \underset{h\rightarrow 0}{\text{lim}}\frac{\text{cos} h - 1}{h} = 0.
 $$
 
-The graphs of $y = \frac{\left( {\text{sin} h} \right)}{h}$ and $y = \frac{\left( {\text{cos} h - 1} \right)}{h}$ are shown in Figure 3.26.
+Os gráficos de $y = \frac{\left( {\text{sin} h} \right)}{h}$ e $y = \frac{\left( {\text{cos} h - 1} \right)}{h}$ são mostrados na Figura 3.26.
 
-![These graphs show two important limits needed to establish the derivative formulas for the sine and cosine functions.](/diagrams/calculus/two-limits.svg)
+![Esses gráficos mostram dois limites importantes necessários para estabelecer as fórmulas das derivadas das funções seno e cosseno.](/diagrams/calculus/two-limits.svg)
 
-*Figure 3.26 These graphs show two important limits needed to establish the derivative formulas for the sine and cosine functions.*
+*Figura 3.26 Esses gráficos mostram dois limites importantes necessários para estabelecer as fórmulas das derivadas das funções seno e cosseno.*
 
-We also recall the following trigonometric identity for the sine of the sum of two angles:
+Também recordamos a seguinte identidade trigonométrica para o seno da soma de dois ângulos:
 
 $$
 \text{sin}\left( {x + h} \right) = \text{sin} x\text{cos} h + \text{cos} x\text{sin} h.
 $$
 
-Now that we have gathered all the necessary equations and identities, we proceed with the proof.
+Agora que reunimos todas as equações e identidades necessárias, prosseguimos com a demonstração.
 
 $$
 \begin{array}{clccl}
-{\frac{d}{dx}\text{sin} x} & {= \underset{h\rightarrow 0}{\text{lim}}\frac{\text{sin}\left( {x + h} \right) - \text{sin} x}{h}} & & & {\text{Apply the definition}\ \text{of the derivative.}} \\
- & {= \underset{h\rightarrow 0}{\text{lim}}\frac{\text{sin} x\text{cos} h + \text{cos} x\text{sin} h - \text{sin} x}{h}} & & & \text{Use trig identity for the sine of the sum of two angles.} \\
- & {= \underset{h\rightarrow 0}{\text{lim}}\left( {\frac{\text{sin} x\text{cos} h - \text{sin} x}{h} + \frac{\text{cos} x\text{sin} h}{h}} \right)} & & & \text{Regroup.} \\
- & {= \underset{h\rightarrow 0}{\text{lim}}\left( {\text{sin} x\left( \frac{\text{cos} h - 1}{h} \right) + \text{cos} x\left( \frac{\text{sin} h}{h} \right)} \right)} & & & {\text{Factor out}\ \text{sin} x\ \text{and}\ \text{cos} x.} \\
- & {= \text{sin} x{\cdot 0} + \text{cos} x{\cdot 1}} & & & \text{Apply trig limit formulas.} \\
- & {= \text{cos} x} & & & \text{Simplify.}
+{\frac{d}{dx}\text{sin} x} & {= \underset{h\rightarrow 0}{\text{lim}}\frac{\text{sin}\left( {x + h} \right) - \text{sin} x}{h}} & & & {\text{Aplicar a definição}\ \text{de derivada.}} \\
+ & {= \underset{h\rightarrow 0}{\text{lim}}\frac{\text{sin} x\text{cos} h + \text{cos} x\text{sin} h - \text{sin} x}{h}} & & & \text{Usar a identidade trigonométrica para o seno da soma de dois ângulos.} \\
+ & {= \underset{h\rightarrow 0}{\text{lim}}\left( {\frac{\text{sin} x\text{cos} h - \text{sin} x}{h} + \frac{\text{cos} x\text{sin} h}{h}} \right)} & & & \text{Reagrupar.} \\
+ & {= \underset{h\rightarrow 0}{\text{lim}}\left( {\text{sin} x\left( \frac{\text{cos} h - 1}{h} \right) + \text{cos} x\left( \frac{\text{sin} h}{h} \right)} \right)} & & & {\text{Colocar}\ \text{sin} x\ \text{e}\ \text{cos} x\ \text{em evidência.}} \\
+ & {= \text{sin} x{\cdot 0} + \text{cos} x{\cdot 1}} & & & \text{Aplicar as fórmulas dos limites trigonométricos.} \\
+ & {= \text{cos} x} & & & \text{Simplificar.}
 \end{array}
 $$
 
 □
 
-Figure 3.27 shows the relationship between the graph of $f(x) = \text{sin} x$ and its derivative $f'(x) = \text{cos} x.$ Notice that at the points where $f(x) = \text{sin} x$ has a horizontal tangent, its derivative $f'(x) = \text{cos} x$ takes on the value zero. We also see that where $f(x) = \text{sin} x$ is increasing, $f'(x) = \text{cos} x > 0$ and where $f(x) = \text{sin} x$ is decreasing, $f'(x) = \text{cos} x < 0.$
+A Figura 3.27 mostra a relação entre o gráfico de $f(x) = \text{sin} x$ e sua derivada $f'(x) = \text{cos} x.$ Observe que, nos pontos em que $f(x) = \text{sin} x$ tem reta tangente horizontal, sua derivada $f'(x) = \text{cos} x$ assume o valor zero. Vemos também que, onde $f(x) = \text{sin} x$ é crescente, $f'(x) = \text{cos} x > 0$ e, onde $f(x) = \text{sin} x$ é decrescente, $f'(x) = \text{cos} x < 0.$
 
-![Where f(x) has a maximum or a minimum, f'(x) = 0 that is, f'(x) = 0 where f(x) has a horizontal tangent. These points are noted with dots on the graphs.](/diagrams/calculus/sine-and-cosine.svg)
+![Onde f(x) tem um máximo ou um mínimo, f'(x) = 0, ou seja, f'(x) = 0 onde f(x) tem reta tangente horizontal. Esses pontos estão marcados com pontos nos gráficos.](/diagrams/calculus/sine-and-cosine.svg)
 
-*Figure 3.27 Where $f(x)$ has a maximum or a minimum, $f'(x) = 0$ that is, $f'(x) = 0$ where $f(x)$ has a horizontal tangent. These points are noted with dots on the graphs.*
+*Figura 3.27 Onde $f(x)$ tem um máximo ou um mínimo, $f'(x) = 0$, ou seja, $f'(x) = 0$ onde $f(x)$ tem reta tangente horizontal. Esses pontos estão marcados com pontos nos gráficos.*
 
-### Example 3.39
+### Exemplo 3.39
 
-#### Differentiating a Function Containing sin *x*
+#### Derivando uma Função que Contém sen *x*
 
-Find the derivative of $f(x) = 5x^{3}\text{sin} x.$
+Encontre a derivada de $f(x) = 5x^{3}\text{sin} x.$
 
-#### Solution
+#### Solução
 
-Using the product rule, we have
+Usando a regra do produto, temos
 
 $$
 \begin{array}{cl}
@@ -117,31 +117,31 @@ $$
 \end{array}
 $$
 
-After simplifying, we obtain
+Após simplificar, obtemos
 
 $$
 f'(x) = 15x^{2}\text{sin} x + 5x^{3}\text{cos} x.
 $$
 
-### Checkpoint 3.25
+### Ponto de Verificação 3.25
 
-Find the derivative of $f(x) = \text{sin} x\text{cos} x.$
+Encontre a derivada de $f(x) = \text{sin} x\text{cos} x.$
 
-### Example 3.40
+### Exemplo 3.40
 
-#### Finding the Derivative of a Function Containing cos *x*
+#### Encontrando a Derivada de uma Função que Contém cos *x*
 
-Find the derivative of $g(x) = \frac{\text{cos} x}{4x^{2}}.$
+Encontre a derivada de $g(x) = \frac{\text{cos} x}{4x^{2}}.$
 
-#### Solution
+#### Solução
 
-By applying the quotient rule, we have
+Aplicando a regra do quociente, temos
 
 $$
 g'(x) = \frac{(\text{−}\text{sin} x)4x^{2} - 8x(\text{cos} x)}{\left( {4x^{2}} \right)^{2}}.
 $$
 
-Simplifying, we obtain
+Simplificando, obtemos
 
 $$
 \begin{array}{cl}
@@ -150,89 +150,89 @@ $$
 \end{array}
 $$
 
-### Checkpoint 3.26
+### Ponto de Verificação 3.26
 
-Find the derivative of $f(x) = \frac{x}{\text{cos} x}.$
+Encontre a derivada de $f(x) = \frac{x}{\text{cos} x}.$
 
-### Example 3.41
+### Exemplo 3.41
 
-#### An Application to Velocity
+#### Uma Aplicação à Velocidade
 
-A particle moves along a coordinate axis in such a way that its position at time $t$ is given by $s(t) = 2\text{sin} t - t$ for $0 \leq t \leq 2\pi.$ At what times is the particle at rest?
+Uma partícula se move ao longo de um eixo coordenado de modo que sua posição no instante $t$ é dada por $s(t) = 2\text{sin} t - t$ para $0 \leq t \leq 2\pi.$ Em que instantes a partícula está em repouso?
 
-#### Solution
+#### Solução
 
-To determine when the particle is at rest, set $s'(t) = v(t) = 0.$ Begin by finding $s'(t).$ We obtain
+Para determinar quando a partícula está em repouso, faça $s'(t) = v(t) = 0.$ Comece encontrando $s'(t).$ Obtemos
 
 $$
 s'(t) = 2\text{cos} t - 1,
 $$
 
-so we must solve
+então devemos resolver
 
 $$
-2\text{cos} t - 1 = 0\ \text{for}\ 0 \leq t \leq 2\pi.
+2\text{cos} t - 1 = 0\ \text{para}\ 0 \leq t \leq 2\pi.
 $$
 
-The solutions to this equation are $t = \frac{\pi}{3}$ and $t = \frac{5\pi}{3}.$ Thus the particle is at rest at times $t = \frac{\pi}{3}$ and $t = \frac{5\pi}{3}.$
+As soluções dessa equação são $t = \frac{\pi}{3}$ e $t = \frac{5\pi}{3}.$ Assim, a partícula está em repouso nos instantes $t = \frac{\pi}{3}$ e $t = \frac{5\pi}{3}.$
 
-### Checkpoint 3.27
+### Ponto de Verificação 3.27
 
-A particle moves along a coordinate axis. Its position at time $t$ is given by $s(t) = \sqrt{3}t + 2\text{cos} t$ for $0 \leq t \leq 2\pi.$ At what times is the particle at rest?
+Uma partícula se move ao longo de um eixo coordenado. Sua posição no instante $t$ é dada por $s(t) = \sqrt{3}t + 2\text{cos} t$ para $0 \leq t \leq 2\pi.$ Em que instantes a partícula está em repouso?
 
-### Derivatives of Other Trigonometric Functions
+### Derivadas das Outras Funções Trigonométricas
 
-Since the remaining four trigonometric functions may be expressed as quotients involving sine, cosine, or both, we can use the quotient rule to find formulas for their derivatives.
+Como as quatro funções trigonométricas restantes podem ser expressas como quocientes envolvendo seno, cosseno, ou ambos, podemos usar a regra do quociente para encontrar as fórmulas de suas derivadas.
 
-### Example 3.42
+### Exemplo 3.42
 
-#### The Derivative of the Tangent Function
+#### A Derivada da Função Tangente
 
-Find the derivative of $f(x) = \text{tan} x.$
+Encontre a derivada de $f(x) = \text{tan} x.$
 
-#### Solution
+#### Solução
 
-Start by expressing $\text{tan} x$ as the quotient of $\text{sin} x$ and $\text{cos} x:$
+Comece expressando $\text{tan} x$ como o quociente de $\text{sin} x$ e $\text{cos} x:$
 
 $$
 f(x) = \text{tan} x = \frac{\text{sin} x}{\text{cos} x}.
 $$
 
-Now apply the quotient rule to obtain
+Agora aplique a regra do quociente para obter
 
 $$
 f'(x) = \frac{\text{cos} x\text{cos} x - (\text{−}\text{sin} x)\text{sin} x}{\left( {\text{cos} x} \right)^{2}}.
 $$
 
-Simplifying, we obtain
+Simplificando, obtemos
 
 $$
 f'(x) = \frac{\text{cos}^{2}x + {\ \text{sin}}^{2}x}{\text{cos}^{2}x}.
 $$
 
-Recognizing that $\text{cos}^{2}x + \text{sin}^{2}x = 1,$ by the Pythagorean theorem, we now have
+Reconhecendo que $\text{cos}^{2}x + \text{sin}^{2}x = 1,$ pelo teorema de Pitágoras, agora temos
 
 $$
 f'(x) = \frac{1}{\text{cos}^{2}x}.
 $$
 
-Finally, use the identity $\text{sec} x = \frac{1}{\text{cos} x}$ to obtain
+Por fim, use a identidade $\text{sec} x = \frac{1}{\text{cos} x}$ para obter
 
 $$
 f'(x) = \text{sec}^{2}x.
 $$
 
-### Checkpoint 3.28
+### Ponto de Verificação 3.28
 
-Find the derivative of $f(x) = \text{cot} x.$
+Encontre a derivada de $f(x) = \text{cot} x.$
 
-The derivatives of the remaining trigonometric functions may be obtained by using similar techniques. We provide these formulas in the following theorem.
+As derivadas das funções trigonométricas restantes podem ser obtidas usando técnicas semelhantes. Apresentamos essas fórmulas no teorema a seguir.
 
-### Theorem 3.9
+### Teorema 3.9
 
-#### Derivatives of $\text{tan} x,\text{cot} x,\text{sec} x,$ and $\text{csc} x$
+#### Derivadas de $\text{tan} x,\text{cot} x,\text{sec} x,$ e $\text{csc} x$
 
-The derivatives of the remaining trigonometric functions are as follows:
+As derivadas das funções trigonométricas restantes são as seguintes:
 
 $$
 \frac{d}{dx}\left( {\text{tan} x} \right) = \text{sec}^{2}x
@@ -255,85 +255,85 @@ $$
 
 (3.16)
 
-### Example 3.43
+### Exemplo 3.43
 
-#### Finding the Equation of a Tangent Line
+#### Encontrando a Equação de uma Reta Tangente
 
-Find the equation of a line tangent to the graph of $f(x) = \text{cot} x$ at $x = \frac{\text{π}}{4}.$
+Encontre a equação da reta tangente ao gráfico de $f(x) = \text{cot} x$ em $x = \frac{\text{π}}{4}.$
 
-#### Solution
+#### Solução
 
-To find an equation of the tangent line, we need a point and a slope at that point. To find the point, compute
+Para encontrar a equação da reta tangente, precisamos de um ponto e da inclinação nesse ponto. Para encontrar o ponto, calcule
 
 $$
 f\left( \frac{\pi}{4} \right) = \text{cot}\ \frac{\pi}{4} = 1.
 $$
 
-Thus the tangent line passes through the point $\left( {\frac{\pi}{4},1} \right).$ Next, find the slope by finding the derivative of $f(x) = \text{cot} x$ and evaluating it at $\frac{\pi}{4}\text{:}$
+Assim, a reta tangente passa pelo ponto $\left( {\frac{\pi}{4},1} \right).$ Em seguida, encontre a inclinação calculando a derivada de $f(x) = \text{cot} x$ e avaliando-a em $\frac{\pi}{4}\text{:}$
 
 $$
-f'(x) = \text{−}\text{csc}^{2}x\ \text{and}\ f'\left( \frac{\pi}{4} \right) = \text{−}\text{csc}^{2}\left( \frac{\pi}{4} \right) = -2.
+f'(x) = \text{−}\text{csc}^{2}x\ \text{e}\ f'\left( \frac{\pi}{4} \right) = \text{−}\text{csc}^{2}\left( \frac{\pi}{4} \right) = -2.
 $$
 
-Using the point-slope equation of the line, we obtain
+Usando a equação ponto-inclinação da reta, obtemos
 
 $$
 y - 1 = -2\left( {x - \frac{\pi}{4}} \right)
 $$
 
-or equivalently,
+ou, equivalentemente,
 
 $$
 y = -2x + 1 + \frac{\pi}{2}.
 $$
 
-### Example 3.44
+### Exemplo 3.44
 
-#### Finding the Derivative of Trigonometric Functions
+#### Encontrando a Derivada de Funções Trigonométricas
 
-Find the derivative of $f(x) = \text{csc} x + x\text{tan} x.$
+Encontre a derivada de $f(x) = \text{csc} x + x\text{tan} x.$
 
-#### Solution
+#### Solução
 
-To find this derivative, we must use both the sum rule and the product rule. Using the sum rule, we find
+Para encontrar essa derivada, devemos usar tanto a regra da soma quanto a regra do produto. Usando a regra da soma, encontramos
 
 $$
 f'(x) = \frac{d}{dx}\left( {\text{csc} x} \right) + \frac{d}{dx}(x\text{tan} x).
 $$
 
-In the first term, $\frac{d}{dx}\left( {\text{csc} x} \right) = \text{-}\text{csc} x\text{cot} x,$ and by applying the product rule to the second term we obtain
+No primeiro termo, $\frac{d}{dx}\left( {\text{csc} x} \right) = \text{-}\text{csc} x\text{cot} x,$ e, aplicando a regra do produto ao segundo termo, obtemos
 
 $$
 \frac{d}{dx}(x\text{tan} x) = (1)(\text{tan} x) + (\text{sec}^{2}x)(x).
 $$
 
-Therefore, we have
+Portanto, temos
 
 $$
 f'(x) = \text{−}\text{csc} x\text{cot} x + \text{tan} x + x\text{sec}^{2}x.
 $$
 
-### Checkpoint 3.29
+### Ponto de Verificação 3.29
 
-Find the derivative of $f(x) = 2\text{tan} x - 3\text{cot} x.$
+Encontre a derivada de $f(x) = 2\text{tan} x - 3\text{cot} x.$
 
-### Checkpoint 3.30
+### Ponto de Verificação 3.30
 
-Find the slope of the line tangent to the graph of $f(x) = \text{tan} x$ at $x = \frac{\pi}{6}.$
+Encontre a inclinação da reta tangente ao gráfico de $f(x) = \text{tan} x$ em $x = \frac{\pi}{6}.$
 
-### Higher-Order Derivatives
+### Derivadas de Ordem Superior
 
-The higher-order derivatives of $\text{sin} x$ and $\text{cos} x$ follow a repeating pattern. By following the pattern, we can find any higher-order derivative of $\text{sin} x$ and $\text{cos} x.$
+As derivadas de ordem superior de $\text{sin} x$ e $\text{cos} x$ seguem um padrão que se repete. Seguindo o padrão, podemos encontrar qualquer derivada de ordem superior de $\text{sin} x$ e $\text{cos} x.$
 
-### Example 3.45
+### Exemplo 3.45
 
-#### Finding Higher-Order Derivatives of $y = \text{sin} x$
+#### Encontrando Derivadas de Ordem Superior de $y = \text{sin} x$
 
-Find the first four derivatives of $y = \text{sin} x.$
+Encontre as quatro primeiras derivadas de $y = \text{sin} x.$
 
-#### Solution
+#### Solução
 
-Each step in the chain is straightforward:
+Cada passo da cadeia é direto:
 
 $$
 \begin{array}{rll}
@@ -345,9 +345,9 @@ y & = & {\text{sin} x} \\
 \end{array}
 $$
 
-#### Analysis
+#### Análise
 
-Once we recognize the pattern of derivatives, we can find any higher-order derivative by determining the step in the pattern to which it corresponds. For example, every fourth derivative of sin *x* equals sin *x*, so
+Depois de reconhecer o padrão das derivadas, podemos encontrar qualquer derivada de ordem superior determinando o passo do padrão ao qual ela corresponde. Por exemplo, toda quarta derivada de sen *x* é igual a sen *x*, então
 
 $$
 \begin{array}{l}
@@ -356,56 +356,56 @@ $$
 \end{array}
 $$
 
-### Checkpoint 3.31
+### Ponto de Verificação 3.31
 
-For $y = \text{cos} x,$ find $\frac{d^{4}y}{dx^{4}}.$
+Para $y = \text{cos} x,$ encontre $\frac{d^{4}y}{dx^{4}}.$
 
-### Example 3.46
+### Exemplo 3.46
 
-#### Using the Pattern for Higher-Order Derivatives of $y = \text{sin} x$
+#### Usando o Padrão para Derivadas de Ordem Superior de $y = \text{sin} x$
 
-Find $\frac{d^{74}}{dx^{74}}\left( {\text{sin} x} \right).$
+Encontre $\frac{d^{74}}{dx^{74}}\left( {\text{sin} x} \right).$
 
-#### Solution
+#### Solução
 
-We can see right away that for the 74th derivative of $\text{sin} x,74 = 4(18) + 2,$ so
+Podemos ver imediatamente que, para a 74ª derivada de $\text{sin} x,74 = 4(18) + 2,$ então
 
 $$
 \frac{d^{74}}{dx^{74}}\left( {\text{sin} x} \right) = \frac{d^{72 + 2}}{dx^{72 + 2}}\left( {\text{sin} x} \right) = \frac{d^{2}}{dx^{2}}\left( {\text{sin} x} \right) = \text{−}\text{sin} x.
 $$
 
-### Checkpoint 3.32
+### Ponto de Verificação 3.32
 
-For $y = \text{sin} x,$ find $\frac{d^{59}}{dx^{59}}\left( {\text{sin} x} \right).$
+Para $y = \text{sin} x,$ encontre $\frac{d^{59}}{dx^{59}}\left( {\text{sin} x} \right).$
 
-### Example 3.47
+### Exemplo 3.47
 
-#### An Application to Acceleration
+#### Uma Aplicação à Aceleração
 
-A particle moves along a coordinate axis in such a way that its position at time $t$ is given by $s(t) = 2 - \text{sin} t.$ Find $v\left( {\pi\text{/}4} \right)$ and $a\left( {\pi\text{/}4} \right).$ Compare these values and decide whether the particle is speeding up or slowing down.
+Uma partícula se move ao longo de um eixo coordenado de modo que sua posição no instante $t$ é dada por $s(t) = 2 - \text{sin} t.$ Encontre $v\left( {\pi\text{/}4} \right)$ e $a\left( {\pi\text{/}4} \right).$ Compare esses valores e decida se a partícula está acelerando ou desacelerando.
 
-#### Solution
+#### Solução
 
-First find $v(t) = s'(t)\text{:}$
+Primeiro encontre $v(t) = s'(t)\text{:}$
 
 $$
 v(t) = s'(t) = \text{−}\text{cos} t.
 $$
 
-Thus,
+Assim,
 
 $$
 v\left( \frac{\pi}{4} \right) = - \frac{1}{\sqrt{2}}.
 $$
 
-Next, find $a(t) = v'(t).$ Thus, $a(t) = v'(t) = \text{sin} t$ and we have
+Em seguida, encontre $a(t) = v'(t).$ Assim, $a(t) = v'(t) = \text{sin} t$ e temos
 
 $$
 a\left( \frac{\pi}{4} \right) = \frac{1}{\sqrt{2}}.
 $$
 
-Since $v\left( \frac{\pi}{4} \right) = - \frac{1}{\sqrt{2}} < 0$ and $a\left( \frac{\pi}{4} \right) = \frac{1}{\sqrt{2}} > 0,$ we see that velocity and acceleration are acting in opposite directions; that is, the object is being accelerated in the direction opposite to the direction in which it is travelling. Consequently, the particle is slowing down.
+Como $v\left( \frac{\pi}{4} \right) = - \frac{1}{\sqrt{2}} < 0$ e $a\left( \frac{\pi}{4} \right) = \frac{1}{\sqrt{2}} > 0,$ vemos que a velocidade e a aceleração atuam em direções opostas; ou seja, o objeto está sendo acelerado na direção oposta à direção em que está se deslocando. Consequentemente, a partícula está desacelerando.
 
-### Checkpoint 3.33
+### Ponto de Verificação 3.33
 
-A block attached to a spring is moving vertically. Its position at time $t$ is given by $s(t) = 2\text{sin} t.$ Find $v\left( \frac{5\pi}{6} \right)$ and $a\left( \frac{5\pi}{6} \right).$ Compare these values and decide whether the block is speeding up or slowing down.
+Um bloco preso a uma mola se move verticalmente. Sua posição no instante $t$ é dada por $s(t) = 2\text{sin} t.$ Encontre $v\left( \frac{5\pi}{6} \right)$ e $a\left( \frac{5\pi}{6} \right).$ Compare esses valores e decida se o bloco está acelerando ou desacelerando.

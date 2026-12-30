@@ -1,50 +1,50 @@
-# Internal forces and many-particle dynamics
+# Forças internas e dinâmica de muitos corpos
 
-When a firework shell explodes mid-flight, dozens of burning fragments scatter violently in all directions, driven by fierce chemical forces inside the casing. Yet if you track the mass-weighted average position of all fragments (ignoring air resistance), that center of mass continues smoothly along the exact original parabola as if no explosion had occurred. Newton's third law guarantees that every pairwise internal force cancels identically when summed over the system, so only net external forces can accelerate the center of mass.
+Quando um artefato pirotécnico explode em pleno voo, dezenas de fragmentos em chamas se espalham violentamente em todas as direções, impulsionados por forças químicas intensas dentro do invólucro. No entanto, se você acompanhar a posição média ponderada pela massa de todos os fragmentos (ignorando a resistência do ar), esse centro de massa continua suavemente ao longo da mesma parábola original, como se nenhuma explosão tivesse ocorrido. A terceira lei de Newton garante que toda força interna de cada par se cancela identicamente quando somada sobre o sistema, de modo que apenas as forças externas resultantes podem acelerar o centro de massa.
 
-## Definition
+## Definição
 
-Consider a system of $N$ particles with masses $m_i > 0$ ($\text{kg}$), total mass $M = \sum_{i=1}^N m_i$, positions $\mathbf{r}_i$ ($\text{m}$) and velocities $\mathbf{v}_i$ ($\text{m/s}$). On particle $i$, the total force splits into an external force $\mathbf{F}_i^{\text{ext}}$ from agents outside the system plus internal forces $\sum_{j \neq i} \mathbf{F}_{ji}$ from the other particles inside the system (all in newtons $\text{N}$). The total linear momentum is $\mathbf{P} = \sum_{i=1}^N m_i \mathbf{v}_i = M\mathbf{V}_{\text{cm}}$ ($\text{kg}\cdot\text{m/s}$) and the center-of-mass acceleration is $\mathbf{A}_{\text{cm}} = d^2\mathbf{R}_{\text{cm}}/dt^2$ ($\text{m/s}^2$).
+Considere um sistema de $N$ partículas com massas $m_i > 0$ ($\text{kg}$), massa total $M = \sum_{i=1}^N m_i$, posições $\mathbf{r}_i$ ($\text{m}$) e velocidades $\mathbf{v}_i$ ($\text{m/s}$). Sobre a partícula $i$, a força total se divide em uma força externa $\mathbf{F}_i^{\text{ext}}$ proveniente de agentes fora do sistema, mais as forças internas $\sum_{j \neq i} \mathbf{F}_{ji}$ exercidas pelas outras partículas dentro do sistema (todas em newtons $\text{N}$). O momento linear total é $\mathbf{P} = \sum_{i=1}^N m_i \mathbf{v}_i = M\mathbf{V}_{\text{cm}}$ ($\text{kg}\cdot\text{m/s}$) e a aceleração do centro de massa é $\mathbf{A}_{\text{cm}} = d^2\mathbf{R}_{\text{cm}}/dt^2$ ($\text{m/s}^2$).
 
-## Center-of-mass equation of motion
+## Equação de movimento do centro de massa
 
-Summing Newton's second law across all $N$ particles eliminates every internal force pair and yields
+Somando a segunda lei de Newton sobre todas as $N$ partículas, elimina-se cada par de forças internas e obtém-se
 $$\mathbf{F}_{\text{ext}} = \sum_{i=1}^{N} \mathbf{F}_i^{\text{ext}} = M\mathbf{A}_{\text{cm}} = \frac{d\mathbf{P}}{dt}.$$
-No matter how complex the internal springs, collisions or explosions are, the center of mass moves exactly as a single particle of mass $M$ acted upon by $\mathbf{F}_{\text{ext}}$.
+Por mais complexas que sejam as molas internas, as colisões ou as explosões, o centro de massa se move exatamente como uma única partícula de massa $M$ sujeita a $\mathbf{F}_{\text{ext}}$.
 
-## Fragmentation and midpoint trajectory tracking
+## Fragmentação e rastreamento da trajetória do ponto médio
 
-If a projectile of mass $M$ breaks in midair solely under internal explosive forces into two pieces $m_1$ and $m_2$, the center of mass still lands at the unexploded range $R_{\text{cm}}$. Knowing where $m_1$ lands at $x_1$ immediately fixes where $m_2$ must land:
+Se um projétil de massa $M$ se rompe no ar apenas sob forças explosivas internas em dois pedaços $m_1$ e $m_2$, o centro de massa ainda atinge o alcance $R_{\text{cm}}$ que teria sem a explosão. Sabendo onde $m_1$ cai, em $x_1$, determina-se imediatamente onde $m_2$ deve cair:
 $$m_1 x_1 + m_2 x_2 = (m_1 + m_2)R_{\text{cm}} \implies x_2 = \frac{(m_1 + m_2)R_{\text{cm}} - m_1 x_1}{m_2}.$$
 
-## Koenig's kinetic energy decomposition
+## Decomposição da energia cinética de Koenig
 
-Decomposing each particle's velocity relative to the center of mass as $\mathbf{v}_i = \mathbf{V}_{\text{cm}} + \mathbf{u}_i$ (where $\sum m_i \mathbf{u}_i = \mathbf{0}$) separates total kinetic energy cleanly into bulk translational energy plus internal relative kinetic energy:
+Decompondo a velocidade de cada partícula em relação ao centro de massa como $\mathbf{v}_i = \mathbf{V}_{\text{cm}} + \mathbf{u}_i$ (onde $\sum m_i \mathbf{u}_i = \mathbf{0}$), separa-se a energia cinética total de forma limpa em energia de translação do conjunto mais energia cinética interna relativa:
 $$K_{\text{tot}} = \frac{1}{2}M V_{\text{cm}}^2 + \frac{1}{2}\sum_{i=1}^{N} m_i u_i^2 = K_{\text{cm}} + K_{\text{rel}}.$$
-Internal forces cannot alter $K_{\text{cm}}$, although they can convert stored chemical or spring energy into $K_{\text{rel}}$ (explosions) or dissipate $K_{\text{rel}}$ into heat (inelastic collisions).
+As forças internas não podem alterar $K_{\text{cm}}$, embora possam converter energia química ou elástica armazenada em $K_{\text{rel}}$ (explosões) ou dissipar $K_{\text{rel}}$ em calor (colisões inelásticas).
 
-## Derivation
+## Dedução
 
-Write Newton's second law for particle $i$: $m_i\ddot{\mathbf{r}}_i = \mathbf{F}_i^{\text{ext}} + \sum_{j \neq i}\mathbf{F}_{ji}$. Sum over $i = 1, \dots, N$:
+Escreva a segunda lei de Newton para a partícula $i$: $m_i\ddot{\mathbf{r}}_i = \mathbf{F}_i^{\text{ext}} + \sum_{j \neq i}\mathbf{F}_{ji}$. Some sobre $i = 1, \dots, N$:
 $$\sum_{i=1}^{N} m_i \ddot{\mathbf{r}}_i = \sum_{i=1}^{N} \mathbf{F}_i^{\text{ext}} + \sum_{i=1}^{N}\sum_{j \neq i} \mathbf{F}_{ji}.$$
-Group each unordered pair $\{i, j\}$ in the double sum as $(\mathbf{F}_{ji} + \mathbf{F}_{ij})$. By Newton's third law, $\mathbf{F}_{ji} + \mathbf{F}_{ij} = \mathbf{0}$ for every pair, so the entire internal double sum vanishes identically. Because $\sum m_i \ddot{\mathbf{r}}_i = M\ddot{\mathbf{R}}_{\text{cm}}$, we obtain $\mathbf{F}_{\text{ext}} = M\mathbf{A}_{\text{cm}}$. For kinetic energy, expanding $\frac{1}{2}\sum m_i\|\mathbf{V}_{\text{cm}} + \mathbf{u}_i\|^2$ gives $\frac{1}{2}M V_{\text{cm}}^2 + \mathbf{V}_{\text{cm}}\cdot(\sum m_i \mathbf{u}_i) + \frac{1}{2}\sum m_i u_i^2$ and the cross term vanishes because $\sum m_i \mathbf{u}_i = \mathbf{0}$.
+Agrupe cada par não ordenado $\{i, j\}$ na soma dupla como $(\mathbf{F}_{ji} + \mathbf{F}_{ij})$. Pela terceira lei de Newton, $\mathbf{F}_{ji} + \mathbf{F}_{ij} = \mathbf{0}$ para todo par, de modo que toda a soma dupla interna se anula identicamente. Como $\sum m_i \ddot{\mathbf{r}}_i = M\ddot{\mathbf{R}}_{\text{cm}}$, obtemos $\mathbf{F}_{\text{ext}} = M\mathbf{A}_{\text{cm}}$. Para a energia cinética, expandindo $\frac{1}{2}\sum m_i\|\mathbf{V}_{\text{cm}} + \mathbf{u}_i\|^2$ obtém-se $\frac{1}{2}M V_{\text{cm}}^2 + \mathbf{V}_{\text{cm}}\cdot(\sum m_i \mathbf{u}_i) + \frac{1}{2}\sum m_i u_i^2$, e o termo cruzado se anula porque $\sum m_i \mathbf{u}_i = \mathbf{0}$.
 
-## Worked example
+## Exemplo resolvido
 
-A test shell of mass $M = 10\text{ kg}$ is launched over level ground on a trajectory whose intact landing point would be $R_{\text{cm}} = 120\text{ m}$. At the apex, an internal charge splits the shell into a $m_1 = 4\text{ kg}$ piece that drops straight down and lands at $x_1 = 60\text{ m}$ and a $m_2 = 6\text{ kg}$ piece. Find the landing position $x_2$ of the second piece.
+Um projétil de teste de massa $M = 10\text{ kg}$ é lançado sobre solo plano em uma trajetória cujo ponto de queda, se intacto, seria $R_{\text{cm}} = 120\text{ m}$. No ápice, uma carga interna divide o projétil em um pedaço de $m_1 = 4\text{ kg}$ que cai verticalmente e atinge o solo em $x_1 = 60\text{ m}$, e um pedaço de $m_2 = 6\text{ kg}$. Determine a posição de queda $x_2$ do segundo pedaço.
 
-Gravity is the only external force before impact, so the center of mass still reaches $X_{\text{cm}} = 120\text{ m}$ at the moment both fragments hit the ground (they were launched horizontally from the same apex height, so both have the same fall time). Apply the center-of-mass identity:
+A gravidade é a única força externa antes do impacto, então o centro de massa ainda atinge $X_{\text{cm}} = 120\text{ m}$ no momento em que ambos os fragmentos tocam o solo (eles foram lançados horizontalmente da mesma altura do ápice, portanto têm o mesmo tempo de queda). Aplique a identidade do centro de massa:
 $$4(60) + 6 x_2 = 10(120) \implies 240 + 6 x_2 = 1200 \implies 6 x_2 = 960 \implies x_2 = 160\text{ m}.$$
-Dimensional check: $(\text{kg}\cdot\text{m})/\text{kg} = \text{m}$.
+Verificação dimensional: $(\text{kg}\cdot\text{m})/\text{kg} = \text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $\mathbf{F}_{\text{ext}} = \mathbf{0}$, $\mathbf{A}_{\text{cm}} = \mathbf{0}$ and total momentum $\mathbf{P}$ is conserved. For a single particle ($N = 1$), $\mathbf{u}_1 = \mathbf{0}$, $K_{\text{rel}} = 0$ and the system equations collapse to $\mathbf{F} = m\mathbf{a}$. In the shell fragmentation example, the simple landing relation $m_1 x_1 + m_2 x_2 = M R_{\text{cm}}$ holds only while both fragments remain airborne under the same external gravity; once one fragment hits the ground, an external normal impulse from Earth acts on it and shifts $\mathbf{A}_{\text{cm}}$.
+Quando $\mathbf{F}_{\text{ext}} = \mathbf{0}$, tem-se $\mathbf{A}_{\text{cm}} = \mathbf{0}$ e o momento linear total $\mathbf{P}$ se conserva. Para uma única partícula ($N = 1$), $\mathbf{u}_1 = \mathbf{0}$, $K_{\text{rel}} = 0$ e as equações do sistema se reduzem a $\mathbf{F} = m\mathbf{a}$. No exemplo da fragmentação do projétil, a relação simples de queda $m_1 x_1 + m_2 x_2 = M R_{\text{cm}}$ vale apenas enquanto ambos os fragmentos permanecem no ar sob a mesma gravidade externa; assim que um fragmento toca o solo, um impulso normal externo da Terra atua sobre ele e desloca $\mathbf{A}_{\text{cm}}$.
 
-### Common mistake
+### Erro comum
 
-Students often claim that internal forces cannot change the kinetic energy of a system. Internal forces cannot change total momentum $\mathbf{P}$ or $K_{\text{cm}}$, yet an internal explosion or released spring readily increases $K_{\text{rel}}$ (and thus $K_{\text{tot}}$) while keeping $\mathbf{P}$ strictly fixed.
+Estudantes frequentemente afirmam que forças internas não podem alterar a energia cinética de um sistema. As forças internas não podem alterar o momento linear total $\mathbf{P}$ nem $K_{\text{cm}}$, mas uma explosão interna ou uma mola liberada prontamente aumenta $K_{\text{rel}}$ (e, portanto, $K_{\text{tot}}$) mantendo $\mathbf{P}$ estritamente fixo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Center of mass of particle systems. It directly supports Linear momentum and impulse and Static equilibrium of rigid assemblies.
+Esta aula se baseia em Centro de massa de sistemas de partículas. Ela dá suporte direto a Momento linear e impulso e a Equilíbrio estático de conjuntos rígidos.

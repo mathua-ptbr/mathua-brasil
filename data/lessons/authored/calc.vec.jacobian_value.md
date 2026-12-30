@@ -1,21 +1,21 @@
-# The Jacobian as a change of measure
+# O jacobiano como mudança de medida
 
-## The determinant of partials
+## O determinante das derivadas parciais
 
-Changing variables in several variables stretches area and volume, and the local stretch factor is the determinant of the matrix of partial derivatives, written \(\partial(x,y)/\partial(u,v)\).
+Mudar variáveis em várias variáveis estica área e volume, e o fator de esticamento local é o determinante da matriz das derivadas parciais, escrito \(\partial(x,y)/\partial(u,v)\).
 
-Its absolute value converts an area element in one coordinate system into the area element in the other: \(dx\,dy = \left|\partial(x,y)/\partial(u,v)\right| du\,dv\).
+Seu valor absoluto converte um elemento de área em um sistema de coordenadas no elemento de área no outro: \(dx\,dy = \left|\partial(x,y)/\partial(u,v)\right| du\,dv\).
 
-## Polar coordinates
+## Coordenadas polares
 
-For \(x = r\cos\theta\) and \(y = r\sin\theta\) the partials are \(\cos\theta\), \(\sin\theta\), \(-r\sin\theta\) and \(r\cos\theta\), and the determinant is
+Para \(x = r\cos\theta\) e \(y = r\sin\theta\), as derivadas parciais são \(\cos\theta\), \(\sin\theta\), \(-r\sin\theta\) e \(r\cos\theta\), e o determinante é
 
 \[r\left(\sin^2\theta + \cos^2\theta\right) = r.\]
 
-So the factor is the radius itself, and evaluating it at \(r = 5\) gives 5. Away from the origin the factor is never zero, and at the origin the whole change of variables collapses the plane to a point.
+Assim, o fator é o próprio raio, e calculá-lo em \(r = 5\) dá 5. Longe da origem o fator nunca é zero, e na origem toda a mudança de variáveis colapsa o plano em um ponto.
 
-## Why the factor appears
+## Por que o fator aparece
 
-A small rectangle in \((r, \theta)\) space has sides \(dr\) and \(r\,d\theta\): the arc traced by a small angle grows with the radius, which is the geometry behind the algebraic factor \(r\).
+Um pequeno retângulo no espaço \((r, \theta)\) tem lados \(dr\) e \(r\,d\theta\): o arco traçado por um ângulo pequeno cresce com o raio, que é a geometria por trás do fator algébrico \(r\).
 
-The Jacobian is the general version of that observation. It is also what makes an integral computable in a coordinate system suited to the region, since the region's boundary can be constant in the new variables while the factor carries the distortion.
+O jacobiano é a versão geral dessa observação. É também o que torna uma integral calculável em um sistema de coordenadas adequado à região, já que a fronteira da região pode ser constante nas novas variáveis enquanto o fator carrega a distorção.

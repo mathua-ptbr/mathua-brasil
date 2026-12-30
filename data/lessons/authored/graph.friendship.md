@@ -1,19 +1,19 @@
-# The friendship theorem
+# O teorema da amizade
 
-The friendship theorem says that a graph in which every two vertices have exactly one common neighbour is a windmill of triangles sharing one vertex.
+O teorema da amizade diz que um grafo no qual quaisquer dois vértices têm exatamente um vizinho em comum é um cata-vento de triângulos que compartilham um único vértice.
 
-## The windmill
+## O cata-vento
 
-The windmill \(F_k\) consists of \(k\) triangles sharing a single common vertex. It has \(2k+1\) vertices, \(3k\) edges and \(k\) triangles.
+O cata-vento \(F_k\) é formado por \(k\) triângulos que compartilham um único vértice comum. Ele tem \(2k+1\) vértices, \(3k\) arestas e \(k\) triângulos.
 
-## The conclusion
+## A conclusão
 
-If every pair of distinct vertices has exactly one common neighbour, the graph is \(F_k\) for some \(k\). The shared vertex is adjacent to every other vertex, and the remaining edges form a perfect matching.
+Se todo par de vértices distintos tem exatamente um vizinho em comum, o grafo é \(F_k\) para algum \(k\). O vértice compartilhado é adjacente a todos os outros vértices, e as arestas restantes formam um emparelhamento perfeito.
 
-## Counting the pairs
+## Contando os pares
 
-Each triangle of the windmill supplies the unique common neighbour for its two outer vertices. The common vertex pairs with every other vertex through the triangle that contains it, which is why no other graph survives the condition.
+Cada triângulo do cata-vento fornece o único vizinho em comum para os seus dois vértices externos. O vértice comum se emparelha com todos os outros vértices por meio do triângulo que o contém, e é por isso que nenhum outro grafo satisfaz a condição.
 
-To check your understanding, count the vertices, name the shared vertex and assign a triangle to a pair.
+Para verificar seu entendimento, conte os vértices, nomeie o vértice compartilhado e associe um triângulo a um par.
 
-A single common neighbour for every pair forces a very rigid structure, and the windmill is the only one.
+Um único vizinho em comum para cada par força uma estrutura muito rígida, e o cata-vento é a única possível.

@@ -1,39 +1,39 @@
-# Geometric Brownian motion and lognormal returns
+# Movimento browniano geométrico e retornos lognormais
 
-Geometric Brownian motion is the standard continuous-time model for a positive stock price. The price itself has a lognormal distribution, while log returns are normal with mean equal to the arithmetic drift minus half the variance rate times time. This distinction between arithmetic drift, expected log return and expected price is essential throughout option pricing.
+O movimento browniano geométrico é o modelo contínuo padrão para o preço positivo de uma ação. O preço em si tem distribuição lognormal, enquanto os log-retornos são normais com média igual ao drift aritmético menos metade da taxa de variância vezes o tempo. Essa distinção entre drift aritmético, log-retorno esperado e preço esperado é essencial em toda a precificação de opções.
 
-## Geometric Brownian motion and lognormal returns: definition and assumptions
+## Movimento browniano geométrico e retornos lognormais: definição e hipóteses
 
-Let $S_t>0$ follow the geometric Brownian motion stochastic differential equation
+Seja $S_t>0$ seguindo a equação diferencial estocástica do movimento browniano geométrico
 $$dS_t=\mu S_t\,dt+\sigma S_t\,dW_t,$$
-where $W_t$ is a standard Brownian motion under a probability measure, $\mu\in\mathbb{R}$ is the arithmetic drift and $\sigma>0$ is the volatility. Applying Ito's formula to $\ln S_t$ gives
+em que $W_t$ é um movimento browniano padrão sob uma medida de probabilidade, $\mu\in\mathbb{R}$ é o drift aritmético e $\sigma>0$ é a volatilidade. Aplicando a fórmula de Itô a $\ln S_t$, obtém-se
 $$d\ln S_t=\left(\mu-\frac{1}{2}\sigma^2\right)dt+\sigma\,dW_t,$$
-so over a horizon $t\ge 0$ the log return is normal:
+de modo que, ao longo de um horizonte $t\ge 0$, o log-retorno é normal:
 $$\ln\frac{S_t}{S_0}\sim\mathcal{N}\left(\left(\mu-\frac{1}{2}\sigma^2\right)t,\ \sigma^2 t\right).$$
-Equivalently $S_t=S_0\exp((\mu-\frac{1}{2}\sigma^2)t+\sigma W_t)$ is lognormal. Its expectation is $E[S_t]=S_0e^{\mu t}$ and its median is $S_0e^{(\mu-\frac{1}{2}\sigma^2)t}$. The model assumes constant drift and volatility, continuous trading, no jumps, frictionless markets and a single source of Brownian risk. At $t=0$ the formula returns $S_0$; when $\sigma=0$ it reduces to deterministic exponential growth $S_0e^{\mu t}$. Under the risk-neutral measure the same process has drift $r-q$ instead of $\mu$.
+Equivalentemente, $S_t=S_0\exp((\mu-\frac{1}{2}\sigma^2)t+\sigma W_t)$ é lognormal. Sua esperança é $E[S_t]=S_0e^{\mu t}$ e sua mediana é $S_0e^{(\mu-\frac{1}{2}\sigma^2)t}$. O modelo supõe drift e volatilidade constantes, negociação contínua, ausência de saltos, mercados sem fricções e uma única fonte de risco browniano. Em $t=0$ a fórmula retorna $S_0$; quando $\sigma=0$ ela se reduz ao crescimento exponencial determinístico $S_0e^{\mu t}$. Sob a medida neutra ao risco, o mesmo processo tem drift $r-q$ em vez de $\mu$.
 
-## Geometric Brownian motion and lognormal returns: derivation and core formulas
+## Movimento browniano geométrico e retornos lognormais: dedução e fórmulas centrais
 
-Ito's formula for a smooth function $f(S,t)$ gives
+A fórmula de Itô para uma função suave $f(S,t)$ fornece
 $$df=\left(f_t+\mu S f_S+\frac{1}{2}\sigma^2 S^2 f_{SS}\right)dt+\sigma S f_S\,dW_t.$$
-Apply this to $f(S,t)=\ln S$. Then $f_S=1/S$, $f_{SS}=-1/S^2$ and the diffusion coefficient is $\sigma S(1/S)=\sigma$, while the drift is $\mu S(1/S)+\frac{1}{2}\sigma^2 S^2(-1/S^2)=\mu-\frac{1}{2}\sigma^2$. Integrating from 0 to $t$ gives $\ln S_t-\ln S_0=(\mu-\frac{1}{2}\sigma^2)t+\sigma W_t$, and exponentiating gives the closed-form solution. The expectation follows from the moment-generating function of a normal random variable: $E[e^{\sigma W_t}]=e^{\frac{1}{2}\sigma^2t}$, so $E[S_t]=S_0e^{(\mu-\frac{1}{2}\sigma^2)t}e^{\frac{1}{2}\sigma^2t}=S_0e^{\mu t}$. The median is the exponential of the mean log return because the exponential is monotone. Because $\ln$ is concave, Jensen's inequality gives $E[\ln S_t]< \ln E[S_t]$ whenever $\sigma>0$.
+Aplique-a a $f(S,t)=\ln S$. Então $f_S=1/S$, $f_{SS}=-1/S^2$ e o coeficiente de difusão é $\sigma S(1/S)=\sigma$, enquanto o drift é $\mu S(1/S)+\frac{1}{2}\sigma^2 S^2(-1/S^2)=\mu-\frac{1}{2}\sigma^2$. Integrando de 0 a $t$, obtém-se $\ln S_t-\ln S_0=(\mu-\frac{1}{2}\sigma^2)t+\sigma W_t$, e exponenciando chega-se à solução em forma fechada. A esperança decorre da função geradora de momentos de uma variável aleatória normal: $E[e^{\sigma W_t}]=e^{\frac{1}{2}\sigma^2t}$, logo $E[S_t]=S_0e^{(\mu-\frac{1}{2}\sigma^2)t}e^{\frac{1}{2}\sigma^2t}=S_0e^{\mu t}$. A mediana é a exponencial do log-retorno médio porque a exponencial é monótona. Como $\ln$ é côncava, a desigualdade de Jensen fornece $E[\ln S_t]< \ln E[S_t]$ sempre que $\sigma>0$.
 
-## Geometric Brownian motion and lognormal returns: worked example and boundary cases
+## Movimento browniano geométrico e retornos lognormais: exemplo resolvido e casos-limite
 
-Suppose a stock trades at $S_0=100$ dollars with arithmetic drift $\mu=8$ percent and volatility $\sigma=20$ percent over $T=1$ year. The expected price is
-$$E[S_T]=100e^{0.08}=108.33\text{ dollars},$$
-while the median price is
-$$S_0e^{(\mu-\frac{1}{2}\sigma^2)T}=100e^{0.08-0.02}=106.18\text{ dollars}.$$
-The expected continuously compounded log return in percent is $(\mu-\frac{1}{2}\sigma^2)T\times 100=(0.08-0.02)\times 100=6.00$ percent. The expected log price is $\ln 100+0.06=4.67$, whereas $\ln E[S_T]=4.69$ is slightly larger. At the boundary $\sigma=0$ the median and expected price both equal $100e^{0.08}=108.33$ dollars and the mean log return equals the arithmetic drift times $T$.
+Suponha que uma ação seja negociada a $S_0=100$ dólares com drift aritmético $\mu=8$ por cento e volatilidade $\sigma=20$ por cento ao longo de $T=1$ ano. O preço esperado é
+$$E[S_T]=100e^{0.08}=108{,}33\text{ dólares},$$
+enquanto o preço mediano é
+$$S_0e^{(\mu-\frac{1}{2}\sigma^2)T}=100e^{0.08-0.02}=106{,}18\text{ dólares}.$$
+O log-retorno esperado em capitalização contínua, em porcentagem, é $(\mu-\frac{1}{2}\sigma^2)T\times 100=(0.08-0.02)\times 100=6{,}00$ por cento. O log-preço esperado é $\ln 100+0.06=4{,}67$, ao passo que $\ln E[S_T]=4{,}69$ é ligeiramente maior. No caso-limite $\sigma=0$, a mediana e o preço esperado são ambos iguais a $100e^{0.08}=108{,}33$ dólares, e o log-retorno médio é igual ao drift aritmético vezes $T$.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that the expected log return equals the arithmetic drift $\mu$ is false when volatility is positive. With $\mu=8$ percent and $\sigma=20$ percent over one year, the expected log return is $8-2=6$ percent, not 8 percent. Equivalently the median price 106.18 dollars is below the expected price 108.33 dollars, and $E[\ln S_T]=4.67$ is below $\ln E[S_T]=4.69$. The example satisfies positive volatility and constant parameters, and it illustrates the Ito correction $-\frac{1}{2}\sigma^2$ rather than a violation of the model.
+A afirmação de que o log-retorno esperado é igual ao drift aritmético $\mu$ é falsa quando a volatilidade é positiva. Com $\mu=8$ por cento e $\sigma=20$ por cento ao longo de um ano, o log-retorno esperado é $8-2=6$ por cento, e não 8 por cento. Equivalentemente, o preço mediano 106,18 dólares está abaixo do preço esperado 108,33 dólares, e $E[\ln S_T]=4{,}67$ está abaixo de $\ln E[S_T]=4{,}69$. O exemplo satisfaz volatilidade positiva e parâmetros constantes, e ilustra a correção de Itô $-\frac{1}{2}\sigma^2$ em vez de uma violação do modelo.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to model the arithmetic return as normal or to forget the $-\frac{1}{2}\sigma^2$ term in the log-return mean, which overstates median and log-expected prices. Another error is to use the expected price $S_0e^{\mu T}$ as the median or as the expected log price. When moving to risk-neutral pricing the drift must also change from $\mu$ to $r-q$; keeping the physical drift in a pricing expectation produces a price that reflects the asset's expected return rather than no-arbitrage.
+Um erro comum é modelar o retorno aritmético como normal ou esquecer o termo $-\frac{1}{2}\sigma^2$ na média do log-retorno, o que superestima os preços medianos e log-esperados. Outro erro é usar o preço esperado $S_0e^{\mu T}$ como mediana ou como log-preço esperado. Ao passar para a precificação neutra ao risco, o drift também deve mudar de $\mu$ para $r-q$; manter o drift físico em uma esperança de precificação produz um preço que reflete o retorno esperado do ativo em vez da ausência de arbitragem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Brownian motion and Ito's formula and supplies the stochastic process behind the Black-Scholes-Merton PDE. It leads directly to risk-neutral Girsanov drift changes, the lognormal terminal distribution used in closed-form option prices, Feynman-Kac expectations and Monte Carlo simulation of asset paths.
+Esta aula se apoia no movimento browniano e na fórmula de Itô e fornece o processo estocástico por trás da EDP de Black-Scholes-Merton. Ela leva diretamente às mudanças de drift de Girsanov na medida neutra ao risco, à distribuição lognormal do valor terminal usada em preços de opções em forma fechada, às esperanças de Feynman-Kac e à simulação de Monte Carlo de trajetórias de ativos.

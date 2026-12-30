@@ -1,19 +1,19 @@
-# Snapshots and epochs
+# Snapshots e épocas
 
-SVRG organises its work in epochs. One epoch is one pass over the data, and its boundaries decide when the snapshot is refreshed.
+O SVRG organiza seu trabalho em épocas. Uma época é uma passagem pelos dados, e suas fronteiras decidem quando o snapshot é atualizado.
 
-## Epoch length
+## Comprimento da época
 
-The inner loop runs for a fixed number of steps, often equal to the sample count. A shorter epoch refreshes more often and lowers bias, while a longer epoch amortises the full gradient over more cheap steps.
+O laço interno executa por um número fixo de passos, muitas vezes igual à quantidade de amostras. Uma época mais curta atualiza com mais frequência e reduz o viés, enquanto uma época mais longa amortiza o gradiente completo ao longo de mais passos baratos.
 
-## The snapshot point
+## O ponto do snapshot
 
-The snapshot is taken at the iterate where the epoch begins. If the iterate moves far during the epoch the correction weakens, which is why the step size is kept small relative to the strong convexity.
+O snapshot é tomado no iterado em que a época começa. Se o iterado se desloca muito durante a época, a correção enfraquece, e é por isso que o tamanho do passo é mantido pequeno em relação à convexidade forte.
 
-## Cost per epoch
+## Custo por época
 
-Each epoch costs one full gradient plus one sample gradient per inner step. The full pass is a small fraction of the epoch when the sample count is large, so the method stays close to the sample cost.
+Cada época custa um gradiente completo mais um gradiente de amostra por passo interno. A passagem completa é uma fração pequena da época quando a quantidade de amostras é grande, de modo que o método permanece próximo do custo por amostra.
 
-To check your understanding, fix the inner steps, take it at the epoch start and pay one full gradient.
+Para verificar seu entendimento, fixe os passos internos, tome-o no início da época e pague um gradiente completo.
 
-Treating the snapshot as an epoch boundary makes the memory and the cost accounting explicit, which is how SVRG is implemented and how its learning rate is tuned.
+Tratar o snapshot como uma fronteira de época torna explícitos a memória e a contabilização de custos, que é como o SVRG é implementado e como sua taxa de aprendizado é ajustada.

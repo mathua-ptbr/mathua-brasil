@@ -1,29 +1,29 @@
 [
   {
-    "label": "Curtate lifetime probability mass function",
-    "section": "Curtate lifetime probability mass function",
+    "label": "Função de probabilidade do tempo de vida futuro discreto",
+    "section": "Função de probabilidade do tempo de vida discreto",
     "subgoals": [
-      "Derive $\\Pr(K_x=k)={}_k p_x q_{x+k}$ from completed-year survival",
-      "Compute a geometric curtate mass $p^k(1-p)$ for specified $p$ and $k$",
-      "Verify that the geometric masses sum to one"
+      "Deduzir $\\Pr(K_x=k)={}_k p_x q_{x+k}$ a partir da sobrevivência em anos completos",
+      "Calcular uma massa geométrica discreta $p^k(1-p)$ para $p$ e $k$ especificados",
+      "Verificar que as massas geométricas somam um"
     ]
   },
   {
-    "label": "Temporary curtate life expectancy as a survival sum",
-    "section": "Temporary curtate life expectancy as a survival sum",
+    "label": "Esperança de vida temporária discreta como soma de sobrevivência",
+    "section": "Esperança de vida discreta temporária como soma de sobrevivência",
     "subgoals": [
-      "Use $e_x=\\sum_{k\\ge1}{}_k p_x$ and evaluate the geometric mean",
-      "Truncate the survival sum to obtain $e_{x:\\overline{n}|}$",
-      "Contrast curtate and complete expectations"
+      "Usar $e_x=\\sum_{k\\ge1}{}_k p_x$ e calcular a média geométrica",
+      "Truncar a soma de sobrevivência para obter $e_{x:\\overline{n}|}$",
+      "Contrastar as esperanças discreta e completa"
     ]
   },
   {
-    "label": "Variance of the curtate lifetime",
-    "section": "Variance of the curtate lifetime",
+    "label": "Variância do tempo de vida futuro discreto",
+    "section": "Variância do tempo de vida discreto",
     "subgoals": [
-      "Derive the geometric second moment and subtract the mean squared",
-      "Compute $\\mathrm{Var}(K)=p/(1-p)^2$ and explain its growth near $p=1$",
-      "Identify a nonconstant-mortality case where geometric formulas fail"
+      "Deduzir o segundo momento geométrico e subtrair o quadrado da média",
+      "Calcular $\\mathrm{Var}(K)=p/(1-p)^2$ e explicar seu crescimento próximo de $p=1$",
+      "Identificar um caso de mortalidade não constante em que as fórmulas geométricas falham"
     ]
   }
 ]

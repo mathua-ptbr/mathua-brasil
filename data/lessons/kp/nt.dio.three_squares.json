@@ -1,29 +1,29 @@
 [
   {
-    "label": "The theorem",
-    "section": "The theorem",
+    "label": "O teorema",
+    "section": "O teorema",
     "subgoals": [
-      "State the excluded form",
-      "Divide out powers of four",
-      "Decide representability"
+      "Enunciar a forma excluída",
+      "Dividir pelas potências de quatro",
+      "Decidir a representabilidade"
     ]
   },
   {
-    "label": "The obstruction",
-    "section": "The obstruction",
+    "label": "A obstrução",
+    "section": "O obstáculo",
     "subgoals": [
-      "Reduce modulo eight",
-      "List square residues",
-      "Sum three of them"
+      "Reduzir módulo oito",
+      "Listar os resíduos quadráticos",
+      "Somar três deles"
     ]
   },
   {
-    "label": "Descent",
-    "section": "Descent",
+    "label": "Descida",
+    "section": "Descida",
     "subgoals": [
-      "Assume divisibility by four",
-      "Show all roots are even",
-      "Divide and repeat"
+      "Supor a divisibilidade por quatro",
+      "Mostrar que todas as raízes são pares",
+      "Dividir e repetir"
     ]
   }
 ]

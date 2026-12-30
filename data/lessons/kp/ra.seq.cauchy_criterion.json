@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Form the difference of two partial sums",
-      "Recognise it as a block of terms",
-      "Demand every tail block be small"
+      "Formar a diferença de duas somas parciais",
+      "Reconhecê-la como um bloco de termos",
+      "Exigir que todo bloco da cauda seja pequeno"
     ]
   },
   {
-    "label": "Why it matters",
-    "section": "Why it matters",
+    "label": "Por que isso importa",
+    "section": "Por que isso importa",
     "subgoals": [
-      "Avoid naming the limit",
-      "Apply it to test the terms",
-      "Invoke completeness of the reals"
+      "Evitar nomear o limite",
+      "Aplicá-lo para testar os termos",
+      "Invocar a completude dos reais"
     ]
   },
   {
-    "label": "Worked: a geometric tail",
-    "section": "Worked: a geometric tail",
+    "label": "Resolvido: uma cauda geométrica",
+    "section": "Resolvido: uma cauda geométrica",
     "subgoals": [
-      "Bound a block by its first term",
-      "Divide by one minus the ratio",
-      "Send the first term to zero"
+      "Limitar um bloco pelo seu primeiro termo",
+      "Dividir por um menos a razão",
+      "Fazer o primeiro termo tender a zero"
     ]
   }
 ]

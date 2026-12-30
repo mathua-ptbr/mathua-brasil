@@ -1,29 +1,29 @@
 [
   {
-    "label": "The discrepancy",
-    "section": "The discrepancy",
+    "label": "A discrepância",
+    "section": "A discrepância",
     "subgoals": [
-      "Measure the difference",
-      "Align the features",
-      "Check the objective"
+      "Medir a diferença",
+      "Alinhar as características",
+      "Verificar o objetivo"
     ]
   },
   {
-    "label": "The sample sizes",
-    "section": "The sample sizes",
+    "label": "Os tamanhos das amostras",
+    "section": "Os tamanhos de amostra",
     "subgoals": [
-      "Count the source",
-      "Count the target",
-      "Use unlabelled features"
+      "Contar a origem",
+      "Contar o destino",
+      "Usar características não rotuladas"
     ]
   },
   {
-    "label": "The assumption",
-    "section": "The assumption",
+    "label": "A hipótese",
+    "section": "A hipótese",
     "subgoals": [
-      "Share the label rule",
-      "Test the assumption",
-      "Bound the gap"
+      "Compartilhar a regra de rotulagem",
+      "Testar a hipótese",
+      "Limitar a lacuna"
     ]
   }
 ]

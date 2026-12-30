@@ -1,29 +1,29 @@
 [
   {
-    "label": "The function g(k)",
-    "section": "The function g(k)",
+    "label": "A função g(k)",
+    "section": "A função g(k)",
     "subgoals": [
-      "Define the least count",
-      "State finiteness",
-      "Compare with G(k)"
+      "Definir a menor quantidade",
+      "Enunciar a finitude",
+      "Comparar com G(k)"
     ]
   },
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Raise two to k",
-      "Floor three halves to k",
-      "Subtract two"
+      "Elevar dois a k",
+      "Aplicar o piso a três meios elevado a k",
+      "Subtrair dois"
     ]
   },
   {
-    "label": "Small cases",
-    "section": "Small cases",
+    "label": "Casos pequenos",
+    "section": "Casos pequenos",
     "subgoals": [
-      "Recall four squares",
-      "Recall nine cubes",
-      "Evaluate a larger k"
+      "Recordar quatro quadrados",
+      "Recordar nove cubos",
+      "Calcular um k maior"
     ]
   }
 ]

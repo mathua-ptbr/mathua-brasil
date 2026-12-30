@@ -1,20 +1,20 @@
-# Bridges
+# Pontes
 
-**Bridge:** An edge $e$ is a bridge of a connected graph when deleting $e$ disconnects the graph. Equivalently, $e$ lies on no cycle, because an edge on a cycle has an alternate route between its endpoints.
+**Ponte:** Uma aresta $e$ é uma ponte de um grafo conexo quando a remoção de $e$ desconecta o grafo. De forma equivalente, $e$ não pertence a nenhum ciclo, pois uma aresta em um ciclo tem uma rota alternativa entre seus extremos.
 
-## Edges whose removal disconnects
+## Arestas cuja remoção desconecta
 
-Bridges are the edge analogue of cut vertices. Every edge of a tree is a bridge; a cycle has none. A connected graph with no bridge is 2-edge-connected, and its maximal 2-edge-connected pieces are its 2-edge-connected components, joined by bridges.
+As pontes são o análogo, para arestas, dos vértices de corte. Toda aresta de uma árvore é uma ponte; um ciclo não tem nenhuma. Um grafo conexo sem pontes é 2-aresta-conexo, e suas peças maximais 2-aresta-conexas são suas componentes 2-aresta-conexas, unidas por pontes.
 
-## Worked: trees and cycles
+## Resolvido: árvores e ciclos
 
-1. The path $P_4$ has three edges and every one is a bridge.
-2. The cycle $C_5$ has five edges and none is a bridge.
-3. The star $K_{1,4}$ has four bridges, one at each leaf.
-4. A tree on six vertices has five edges and all five are bridges.
+1. O caminho $P_4$ tem três arestas e todas elas são pontes.
+2. O ciclo $C_5$ tem cinco arestas e nenhuma delas é uma ponte.
+3. A estrela $K_{1,4}$ tem quatro pontes, uma em cada folha.
+4. Uma árvore com seis vértices tem cinco arestas e todas as cinco são pontes.
 
-A square with one diagonal has no bridge: every edge lies on a triangle or on the square.
+Um quadrado com uma diagonal não tem ponte: toda aresta pertence a um triângulo ou ao quadrado.
 
-## Bridges and cut vertices
+## Pontes e vértices de corte
 
-A bridge's endpoints need not be cut vertices: in a path of two edges, the middle vertex is a cut vertex and both edges are bridges, but in a single edge both endpoints have degree 1 and the edge is a bridge without either endpoint being a cut vertex of a larger graph. A bridge always produces a separation of the graph into two sides, which is why bridges appear in matching conditions such as Tutte's theorem.
+Os extremos de uma ponte não precisam ser vértices de corte: em um caminho de duas arestas, o vértice do meio é um vértice de corte e ambas as arestas são pontes, mas em uma única aresta ambos os extremos têm grau 1 e a aresta é uma ponte sem que nenhum dos extremos seja vértice de corte de um grafo maior. Uma ponte sempre produz uma separação do grafo em dois lados, e é por isso que as pontes aparecem em condições de emparelhamento, como o teorema de Tutte.

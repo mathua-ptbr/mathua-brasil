@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Check continuity on [a,b] plus differentiability inside",
-      "Locate c with f'(c) = [f(b)-f(a)]/(b-a)",
-      "Recover Rolle when f(a) = f(b)"
+      "Verificar a continuidade em [a,b] e a diferenciabilidade no interior",
+      "Localizar c com f'(c) = [f(b)-f(a)]/(b-a)",
+      "Recuperar Rolle quando f(a) = f(b)"
     ]
   },
   {
-    "label": "A geometric view of Lagrange’s theorem",
-    "section": "A geometric view of Lagrange’s theorem",
+    "label": "Uma visão geométrica do teorema de Lagrange",
+    "section": "Uma visão geométrica do teorema de Lagrange",
     "subgoals": [
-      "Read f'(c) as parallel to the secant chord",
-      "Slide the tangent until it matches the chord slope",
-      "Test f(x) = x^2 on [0,2] to get c = 1"
+      "Ler f'(c) como paralela à corda secante",
+      "Deslizar a reta tangente até que ela coincida com a inclinação da corda",
+      "Testar f(x) = x^2 em [0,2] para obter c = 1"
     ]
   },
   {
-    "label": "Proof",
-    "section": "Proof",
+    "label": "Demonstração",
+    "section": "Demonstração",
     "subgoals": [
-      "Build phi(x) = f(x) - secant*x to equalize endpoints",
-      "Invoke Rolle on phi for horizontal tangent",
-      "Translate phi'(c) = 0 back to f'(c)"
+      "Construir phi(x) = f(x) - secante*x para igualar os extremos",
+      "Invocar Rolle em phi para obter tangente horizontal",
+      "Traduzir phi'(c) = 0 de volta para f'(c)"
     ]
   }
 ]

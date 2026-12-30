@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two levels",
-    "section": "The two levels",
+    "label": "Dois níveis",
+    "section": "Os dois níveis",
     "subgoals": [
-      "Run inner training",
-      "Score on validation",
-      "Differentiate the outcome"
+      "Executar o treinamento interno",
+      "Avaliar na validação",
+      "Derivar o resultado"
     ]
   },
   {
-    "label": "Backward pass",
-    "section": "The backward pass",
+    "label": "Passagem reversa",
+    "section": "A passagem reversa",
     "subgoals": [
-      "Unroll or use implicit form",
-      "Trade memory for exactness",
-      "Handle truncation"
+      "Desenrolar ou usar a forma implícita",
+      "Trocar memória por exatidão",
+      "Lidar com o truncamento"
     ]
   },
   {
-    "label": "The use",
-    "section": "The use",
+    "label": "O uso",
+    "section": "O uso",
     "subgoals": [
-      "Tune learning rates",
-      "Tune initialisation",
-      "Fight gradient variance"
+      "Ajustar as taxas de aprendizado",
+      "Ajustar a inicialização",
+      "Combater a variância do gradiente"
     ]
   }
 ]

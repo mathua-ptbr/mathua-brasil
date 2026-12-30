@@ -1,15 +1,15 @@
-# L'Hopital's Rule
+# Regra de L'Hôpital
 
-**L'Hopital's rule:** for a quotient whose numerator and denominator both tend to zero or both to infinity, the limit of the quotient equals the limit of the quotient of derivatives, when that limit exists.
+**Regra de L'Hôpital:** para um quociente cujo numerador e denominador tendem ambos a zero ou ambos ao infinito, o limite do quociente é igual ao limite do quociente das derivadas, quando esse limite existe.
 
-## The indeterminate case
+## O caso indeterminado
 
-When a quotient has numerator and denominator both tending to zero, the ratio is not determined by the two limits alone and is called an indeterminate form. L'Hopital's rule replaces the ratio of the functions by the ratio of their derivatives near the point, because the derivatives control how fast each side approaches zero. If the new ratio has a limit, that limit is the limit of the original quotient. The rule applies to the form infinity over infinity as well, by the same comparison of rates.
+Quando um quociente tem numerador e denominador tendendo ambos a zero, a razão não é determinada apenas pelos dois limites e é chamada de forma indeterminada. A regra de L'Hôpital substitui a razão das funções pela razão de suas derivadas nas proximidades do ponto, porque as derivadas controlam a rapidez com que cada lado se aproxima de zero. Se a nova razão tiver um limite, esse limite é o limite do quociente original. A regra se aplica também à forma infinito sobre infinito, pela mesma comparação de taxas.
 
-## Repeated application
+## Aplicação repetida
 
-When the ratio of the derivatives is again indeterminate, the rule may be applied again, as long as the functions stay differentiable and the new ratio has a limit. Applying it twice is what settles the limit of one minus the cosine over the square, because one application still leaves zero over zero and the second leaves a finite ratio. Each application must itself meet the hypotheses; applying the rule blindly when the ratio of derivatives has no limit proves nothing, even if the original limit exists.
+Quando a razão das derivadas é novamente indeterminada, a regra pode ser aplicada outra vez, desde que as funções permaneçam diferenciáveis e a nova razão tenha um limite. Aplicá-la duas vezes é o que resolve o limite de um menos o cosseno sobre o quadrado, porque uma aplicação ainda deixa zero sobre zero e a segunda deixa uma razão finita. Cada aplicação deve, ela própria, satisfazer as hipóteses; aplicar a regra cegamente quando a razão das derivadas não tem limite nada prova, mesmo que o limite original exista.
 
-## When it does not help
+## Quando ela não ajuda
 
-L'Hopital's rule is a sufficient tool, not a necessary one: the ratio of derivatives may have no limit while the original quotient does, and then the rule is silent. It also gives the wrong answer if the hypotheses are ignored, notably when the denominator has zeros accumulating at the point so that the derivative quotient oscillates. The safe practice is to confirm that the limit of the derivative ratio exists before quoting the rule, and to fall back on the Taylor expansion or a direct estimate when it does not.
+A regra de L'Hôpital é uma ferramenta suficiente, não necessária: a razão das derivadas pode não ter limite enquanto o quociente original tem, e então a regra é omissa. Ela também fornece a resposta errada se as hipóteses forem ignoradas, notadamente quando o denominador tem zeros acumulando-se no ponto, de modo que o quociente das derivadas oscila. A prática segura é confirmar que o limite da razão das derivadas existe antes de invocar a regra, e recorrer à expansão de Taylor ou a uma estimativa direta quando ele não existir.

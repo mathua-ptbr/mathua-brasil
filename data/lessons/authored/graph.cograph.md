@@ -1,17 +1,17 @@
-# Cographs
+# Cografos
 
-Cographs are built from single vertices by disjoint union and join. They are exactly the graphs with no induced path on four vertices.
+Cografos são construídos a partir de vértices isolados por meio de união disjunta e junção. Eles são exatamente os grafos que não possuem caminho induzido com quatro vértices.
 
-## Cotrees
+## Có-árvores
 
-A cotree records how a cograph is built. Leaves are vertices, and internal nodes are labelled union or join. A binary cotree with n leaves has n minus one internal nodes.
+Uma có-árvore registra como um cografo é construído. As folhas são vértices, e os nós internos são rotulados como união ou junção. Uma có-árvore binária com n folhas possui n menos um nós internos.
 
-## Complement and joins
+## Complemento e junções
 
-The complement of a cograph is obtained by swapping union and join labels in its cotree. A join adds every edge between its two parts, while a union adds none. Counting edges therefore separates into the edges inside the parts and the edges added by joins.
+O complemento de um cografo é obtido trocando os rótulos de união e junção em sua có-árvore. Uma junção adiciona todas as arestas entre suas duas partes, enquanto uma união não adiciona nenhuma. Contar arestas, portanto, separa-se nas arestas dentro das partes e nas arestas adicionadas pelas junções.
 
-## P4-free graphs
+## Grafos livres de P4
 
-A P4 is an induced path on four vertices. Cographs are exactly the graphs that contain no induced P4. Checking every four-vertex subset decides P4-freeness on a small graph.
+Um P4 é um caminho induzido com quatro vértices. Cografos são exatamente os grafos que não contêm nenhum P4 induzido. Verificar cada subconjunto de quatro vértices decide a ausência de P4 em um grafo pequeno.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

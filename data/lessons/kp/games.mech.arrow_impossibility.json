@@ -1,29 +1,29 @@
 [
   {
-    "label": "Independence of irrelevant alternatives",
-    "section": "Independence of irrelevant alternatives",
+    "label": "Independência de alternativas irrelevantes",
+    "section": "Independência de alternativas irrelevantes",
     "subgoals": [
-      "Count ordered or unordered pairs relevant to IIA",
-      "State the independence of irrelevant alternatives axiom",
-      "Explain how a third alternative can violate IIA"
+      "Contar pares ordenados ou não ordenados relevantes para a IIA",
+      "Enunciar o axioma da independência de alternativas irrelevantes",
+      "Explicar como uma terceira alternativa pode violar a IIA"
     ]
   },
   {
-    "label": "Rankings and positional restrictions",
-    "section": "Rankings and positional restrictions",
+    "label": "Ordenações e restrições posicionais",
+    "section": "Ordenações e restrições posicionais",
     "subgoals": [
-      "Count strict rankings of alternatives",
-      "Count rankings with one alternative fixed at a given rank",
-      "Use permutation counts to describe social welfare function inputs"
+      "Contar ordenações estritas das alternativas",
+      "Contar ordenações com uma alternativa fixada em uma dada posição",
+      "Usar contagens de permutações para descrever as entradas de uma função de bem-estar social"
     ]
   },
   {
-    "label": "Dictatorships and unrestricted domain",
-    "section": "Dictatorships and unrestricted domain",
+    "label": "Ditaduras e domínio irrestrito",
+    "section": "Ditaduras e domínio irrestrito",
     "subgoals": [
-      "Define a dictatorial social welfare function",
-      "Count possible dictatorships among n voters",
-      "State Arrow's theorem with its hypotheses"
+      "Definir uma função de bem-estar social ditatorial",
+      "Contar as ditaduras possíveis entre n eleitores",
+      "Enunciar o teorema de Arrow com suas hipóteses"
     ]
   }
 ]

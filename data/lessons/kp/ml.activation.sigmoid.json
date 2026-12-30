@@ -1,29 +1,29 @@
 [
   {
-    "label": "A smooth step from 0 to 1",
-    "section": "A smooth step from 0 to 1",
+    "label": "Um passo suave de 0 a 1",
+    "section": "Um degrau suave de 0 a 1",
     "subgoals": [
-      "Evaluate 1/(1+e^-x) at exact inputs",
-      "Use sigma(-x) = 1 - sigma(x)",
-      "Bound the derivative by 1/4"
+      "Calcular 1/(1+e^-x) em entradas exatas",
+      "Usar sigma(-x) = 1 - sigma(x)",
+      "Limitar a derivada por 1/4"
     ]
   },
   {
-    "label": "Worked: sigma of exact inputs",
-    "section": "Worked: sigma of exact inputs",
+    "label": "Resolvido: sigma de entradas exatas",
+    "section": "Resolvido: sigma de entradas exatas",
     "subgoals": [
-      "Compute sigma(0) as one half",
-      "Rewrite e^(-ln 3) as 1/3",
-      "Pair ln 3 with -ln 3"
+      "Calcular sigma(0) como um meio",
+      "Reescrever e^(-ln 3) como 1/3",
+      "Emparelhar ln 3 com -ln 3"
     ]
   },
   {
-    "label": "Why the derivative is small",
-    "section": "Why the derivative is small",
+    "label": "Por que a derivada é pequena",
+    "section": "Por que a derivada é pequena",
     "subgoals": [
-      "Differentiate sigma(x)(1 - sigma(x))",
-      "Maximise at x = 0",
-      "Multiply the bound through many layers"
+      "Derivar sigma(x)(1 - sigma(x))",
+      "Maximizar em x = 0",
+      "Multiplicar o limite ao longo de muitas camadas"
     ]
   }
 ]

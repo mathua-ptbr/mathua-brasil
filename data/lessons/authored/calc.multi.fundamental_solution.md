@@ -1,17 +1,17 @@
-# The fundamental solution
+# A solução fundamental
 
-The fundamental solution of the Laplacian is the potential produced by a point source. Its singularity encodes the delta function on the right-hand side.
+A solução fundamental do laplaciano é o potencial produzido por uma fonte pontual. Sua singularidade codifica a função delta no lado direito.
 
-## The power law
+## A lei de potência
 
-In dimension n, the fundamental solution grows or decays like r to the power 2 minus n. In two dimensions it is logarithmic. The exponent is the only part that depends on dimension.
+Em dimensão n, a solução fundamental cresce ou decai como r elevado a 2 menos n. Em duas dimensões, ela é logarítmica. O expoente é a única parte que depende da dimensão.
 
-## Normalisation
+## Normalização
 
-A normalising constant makes the Laplacian equal the delta function rather than a multiple of it. The constant depends on the surface area of the unit sphere. It does not change the location of the singularity.
+Uma constante de normalização faz o laplaciano ser igual à função delta, em vez de um múltiplo dela. A constante depende da área da superfície da esfera unitária. Ela não altera a localização da singularidade.
 
-## Source flux
+## Fluxo da fonte
 
-The flux of the fundamental solution through a small circle or sphere equals the source strength. This is the divergence theorem applied to a punctured domain. It identifies the coefficient of the delta function.
+O fluxo da solução fundamental através de um pequeno círculo ou esfera é igual à intensidade da fonte. Este é o teorema da divergência aplicado a um domínio perfurado. Ele identifica o coeficiente da função delta.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

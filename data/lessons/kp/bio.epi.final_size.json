@@ -1,29 +1,29 @@
 [
   {
-    "label": "Final-size equation for SIR",
-    "section": "Final-size equation for SIR",
+    "label": "Equação de tamanho final para o SIR",
+    "section": "Equação do tamanho final para o SIR",
     "subgoals": [
-      "Integrate dI/dS to obtain the final-size relation s_inf=s0 exp(-R0 z)",
-      "Write the final-size equation z=s0(1-exp(-R0 z))",
-      "Explain why z>0 only when R0 s0>1"
+      "Integrar dI/dS para obter a relação de tamanho final s_inf=s0 exp(-R0 z)",
+      "Escrever a equação de tamanho final z=s0(1-exp(-R0 z))",
+      "Explicar por que z>0 somente quando R0 s0>1"
     ]
   },
   {
-    "label": "Peak prevalence integral",
-    "section": "Peak prevalence integral",
+    "label": "Integral do pico de prevalência",
+    "section": "Integral da prevalência de pico",
     "subgoals": [
-      "Integrate dI/dS to express i(s) in terms of s0, s and R0",
-      "Set di/ds=0 to find s_peak=1/R0",
-      "Evaluate i_peak=s0-1/R0-(1/R0)ln(R0 s0)"
+      "Integrar dI/dS para expressar i(s) em termos de s0, s e R0",
+      "Igualar di/ds=0 para encontrar s_peak=1/R0",
+      "Calcular i_peak=s0-1/R0-(1/R0)ln(R0 s0)"
     ]
   },
   {
-    "label": "Initial susceptible fraction and attack rate",
-    "section": "Initial susceptible fraction and attack rate",
+    "label": "Fração inicial de suscetíveis e taxa de ataque",
+    "section": "Fração inicial de suscetíveis e taxa de ataque",
     "subgoals": [
-      "Solve or approximate the positive root of z=s0(1-exp(-R0 z))",
-      "Check the outbreak condition R0 s0>1",
-      "Distinguish whole-population attack rate from within-susceptible attack rate"
+      "Resolver ou aproximar a raiz positiva de z=s0(1-exp(-R0 z))",
+      "Verificar a condição de surto R0 s0>1",
+      "Distinguir a taxa de ataque da população total da taxa de ataque entre os suscetíveis"
     ]
   }
 ]

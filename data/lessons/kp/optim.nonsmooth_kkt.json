@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subdifferential sum",
-    "section": "Subdifferentials in KKT",
+    "label": "Soma de subdiferenciais",
+    "section": "Subdiferenciais nas KKT",
     "subgoals": [
-      "List the subgradients of each term",
-      "Add the multiplier terms",
-      "Report the resulting set"
+      "Liste os subgradientes de cada termo",
+      "Some os termos dos multiplicadores",
+      "Informe o conjunto resultante"
     ]
   },
   {
-    "label": "Inclusion test",
-    "section": "The inclusion",
+    "label": "Teste de inclusão",
+    "section": "A inclusão",
     "subgoals": [
-      "Choose one element from each set",
-      "Sum them",
-      "Decide whether zero is reachable"
+      "Escolha um elemento de cada conjunto",
+      "Some-os",
+      "Decida se o zero é alcançável"
     ]
   },
   {
-    "label": "Multiplier sign",
-    "section": "Verifying a point",
+    "label": "Sinal do multiplicador",
+    "section": "Verificando um ponto",
     "subgoals": [
-      "Check each active constraint",
-      "Compare its multiplier with zero",
-      "Decide whether the sign condition holds"
+      "Verifique cada restrição ativa",
+      "Compare seu multiplicador com zero",
+      "Decida se a condição de sinal é satisfeita"
     ]
   }
 ]

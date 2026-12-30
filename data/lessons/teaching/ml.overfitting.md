@@ -1,25 +1,25 @@
-# Overfitting and Generalization
+# Sobreajuste e Generalização
 
-**Overfitting:** Training error far below test error, the model memorized noise instead of pattern. Well-fit means both low and close; underfit means both high. Only test error measures generalization.
+**Sobreajuste:** erro de treino muito abaixo do erro de teste, o modelo memorizou ruído em vez de padrão. Ajuste adequado significa ambos baixos e próximos; subajuste significa ambos altos. Apenas o erro de teste mede a generalização.
 
-## Worked: three polynomial fits
+## Resolvido: três ajustes polinomiais
 
-Take 20 noisy points from a cubic and fit polynomials of degree 2, 4, and 12:
-1. Degree 2 underfits: training error about 1.8, test error about 1.9, both high, the curve is too stiff.
-2. Degree 12 overfits: training error near 0.05, test error about 3.4, it threads every noisy point and swings wildly between them.
-3. Degree 4 balances: training error about 0.9, test error about 1.0, both low and close.
+Tome 20 pontos com ruído de uma cúbica e ajuste polinômios de grau 2, 4 e 12:
+1. Grau 2 subajusta: erro de treino cerca de 1,8, erro de teste cerca de 1,9, ambos altos, a curva é rígida demais.
+2. Grau 12 sobreajusta: erro de treino próximo de 0,05, erro de teste cerca de 3,4, ele atravessa cada ponto com ruído e oscila violentamente entre eles.
+3. Grau 4 equilibra: erro de treino cerca de 0,9, erro de teste cerca de 1,0, ambos baixos e próximos.
 
-So capacity has a sweet spot: the test error falls while the model learns signal, then rises when it starts fitting noise.
+Assim, a capacidade tem um ponto ideal: o erro de teste cai enquanto o modelo aprende o sinal, depois sobe quando ele começa a ajustar o ruído.
 
-## Worked: reading the capacity curve
+## Resolvido: lendo a curva de capacidade
 
-Take test error plotted against model capacity:
-1. On the left (tiny models) both errors are high, underfit, add capacity.
-2. In the middle test error bottoms out while training error keeps falling, the gap opening past the minimum is overfitting.
-3. The minimum marks the best capacity; everything right of it buys training fit with test accuracy.
+Tome o erro de teste plotado em função da capacidade do modelo:
+1. À esquerda (modelos minúsculos) ambos os erros são altos, subajuste, adicione capacidade.
+2. No meio, o erro de teste atinge o mínimo enquanto o erro de treino continua caindo; a lacuna que se abre além do mínimo é sobreajuste.
+3. O mínimo marca a melhor capacidade; tudo à direita dele troca ajuste de treino por acurácia de teste.
 
-So the U-shape of test error against capacity diagnoses the regime: falling means underfit, rising means overfit.
+Assim, a forma de U do erro de teste em função da capacidade diagnostica o regime: caindo significa subajuste, subindo significa sobreajuste.
 
-## When more data fixes it
+## Quando mais dados resolvem
 
-Overfitting is a data-to-capacity mismatch, so more training samples shrink the gap: the degree-12 polynomial above generalizes once given 200 points instead of 20. When data cannot grow, shrink the model or regularize instead.
+O sobreajuste é um descompasso entre dados e capacidade, então mais amostras de treino reduzem a lacuna: o polinômio de grau 12 acima generaliza quando recebe 200 pontos em vez de 20. Quando os dados não podem crescer, reduza o modelo ou regularize.

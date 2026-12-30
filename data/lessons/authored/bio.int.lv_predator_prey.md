@@ -1,37 +1,37 @@
-# Lotka-Volterra predator-prey oscillations
+# Oscilações predador-presa de Lotka-Volterra
 
-The Lotka-Volterra predator-prey model couples prey growth to predator consumption and predator growth to feeding. It conserves a nonlinear combination of prey and predator abundances, so solutions lie on closed curves around a neutrally stable equilibrium. The model explains why predator and prey can oscillate out of phase without any external seasonal forcing.
+O modelo predador-presa de Lotka-Volterra acopla o crescimento da presa ao consumo pelo predador e o crescimento do predador à alimentação. Ele conserva uma combinação não linear das abundâncias de presas e predadores, de modo que as soluções ficam sobre curvas fechadas em torno de um equilíbrio neutramente estável. O modelo explica por que predador e presa podem oscilar fora de fase sem qualquer forçamento sazonal externo.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Let $N(t)>0$ be prey density and $P(t)>0$ be predator density. Prey grow exponentially at rate $r>0$ in the absence of predators and are eaten at per-capita attack rate $aNP$. Predators convert prey into new predators with coefficient $c>0$ and die at per-capita rate $m>0$. The equations are $dN/dt=rN-aNP$ and $dP/dt=cNP-mP$. There is no carrying capacity, no handling time and no predator satiation.
+Seja $N(t)>0$ a densidade de presas e $P(t)>0$ a densidade de predadores. As presas crescem exponencialmente à taxa $r>0$ na ausência de predadores e são consumidas a uma taxa de ataque per capita $aNP$. Os predadores convertem presas em novos predadores com coeficiente $c>0$ e morrem a uma taxa per capita $m>0$. As equações são $dN/dt=rN-aNP$ e $dP/dt=cNP-mP$. Não há capacidade de suporte, tempo de manipulação nem saciação do predador.
 
-## Derivation
+## Dedução
 
-### Lotka-Volterra predator-prey equations
+### Equações predador-presa de Lotka-Volterra
 
-The model consists of $\frac{dN}{dt}=rN-aNP$ and $\frac{dP}{dt}=cNP-mP$. The term $aNP$ is a bilinear mass-action encounter rate. Setting $dP/dt=0$ with $P>0$ gives $cN-m=0$ and the prey equilibrium $N^*=m/c$. Setting $dN/dt=0$ with $N>0$ gives $r-aP=0$ and the predator equilibrium $P^*=r/a$. The only interior equilibrium is $(N^*,P^*)$. At $N=0$ and $P=0$ populations remain zero, so the axes are invariant but not biologically stable for small positive perturbing prey when predators are absent.
+O modelo consiste em $\frac{dN}{dt}=rN-aNP$ e $\frac{dP}{dt}=cNP-mP$. O termo $aNP$ é uma taxa de encontro bilinear de ação de massas. Igualando $dP/dt=0$ com $P>0$, obtém-se $cN-m=0$ e o equilíbrio de presas $N^*=m/c$. Igualando $dN/dt=0$ com $N>0$, obtém-se $r-aP=0$ e o equilíbrio de predadores $P^*=r/a$. O único equilíbrio interior é $(N^*,P^*)$. Em $N=0$ e $P=0$ as populações permanecem nulas, de modo que os eixos são invariantes, mas não biologicamente estáveis para pequenas perturbações positivas de presas quando os predadores estão ausentes.
 
-## Equilibria and the conserved quantity
+## Equilíbrios e a quantidade conservada
 
-Divide the predator equation by the prey equation after separating variables. From $dP/dt=P(cN-m)$ and $dN/dt=N(r-aP)$ we get $\frac{cN-m}{N}dN=\frac{r-aP}{P}dP$ after multiplying appropriately. More directly, $\frac{d}{dt}\ln N = r-aP$ and $\frac{d}{dt}\ln P = cN-m$. Orthogonal trajectories show the quantity $H(N,P)=cN-m\ln N+aP-r\ln P$ is constant along solutions because $H_N=c-m/N$ and $H_P=a-r/P$, so $H_N\dot N+H_P\dot P=(c-m/N)(rN-aNP)+(a-r/P)(cNP-mP)=0$. Level sets of $H$ are closed curves around the minimum at $(N^*,P^*)$ for positive starting values, so solutions are periodic.
+Divida a equação do predador pela equação da presa após separar as variáveis. De $dP/dt=P(cN-m)$ e $dN/dt=N(r-aP)$ obtemos $\frac{cN-m}{N}dN=\frac{r-aP}{P}dP$ após multiplicar adequadamente. Mais diretamente, $\frac{d}{dt}\ln N = r-aP$ e $\frac{d}{dt}\ln P = cN-m$. As trajetórias ortogonais mostram que a quantidade $H(N,P)=cN-m\ln N+aP-r\ln P$ é constante ao longo das soluções, pois $H_N=c-m/N$ e $H_P=a-r/P$, de modo que $H_N\dot N+H_P\dot P=(c-m/N)(rN-aNP)+(a-r/P)(cNP-mP)=0$. As curvas de nível de $H$ são curvas fechadas em torno do mínimo em $(N^*,P^*)$ para valores iniciais positivos, logo as soluções são periódicas.
 
-## Small-amplitude oscillation period
+## Período de oscilação de pequena amplitude
 
-Near the equilibrium write $N=N^*+u$ and $P=P^*+v$ with small $u$ and $v$. Substituting into the equations and keeping linear terms gives $\dot u=-aN^*v=-(am/c)v$ and $\dot v=cP^*u=(cr/a)u$. The Jacobian is $\begin{pmatrix}0&-am/c\\cr/a&0\end{pmatrix}$ with trace zero and determinant $rm>0$, so eigenvalues are $\pm i\sqrt{rm}$. The small-amplitude period is $T=2\pi/\sqrt{rm}$, which depends on prey growth rate $r$ and predator mortality $m$ but not on the attack coefficients $a$ or $c$. Larger $r$ or larger $m$ gives faster cycling.
+Próximo ao equilíbrio, escreva $N=N^*+u$ e $P=P^*+v$ com $u$ e $v$ pequenos. Substituindo nas equações e mantendo os termos lineares, obtém-se $\dot u=-aN^*v=-(am/c)v$ e $\dot v=cP^*u=(cr/a)u$. A matriz jacobiana é $\begin{pmatrix}0&-am/c\\cr/a&0\end{pmatrix}$ com traço zero e determinante $rm>0$, de modo que os autovalores são $\pm i\sqrt{rm}$. O período de pequena amplitude é $T=2\pi/\sqrt{rm}$, que depende da taxa de crescimento das presas $r$ e da mortalidade dos predadores $m$, mas não dos coeficientes de ataque $a$ ou $c$. Valores maiores de $r$ ou de $m$ produzem ciclos mais rápidos.
 
-## Worked example
+## Exemplo resolvido
 
-Take $r=0.5$, $a=0.02$, $c=0.01$ and $m=0.2$. Then $N^*=m/c=0.2/0.01=20$ and $P^*=r/a=0.5/0.02=25$. At $(N,P)=(10,10)$ the prey rate is $0.5\cdot 10-0.02\cdot 10\cdot 10=5-2=3$ prey per unit time and the predator rate is $0.01\cdot 10\cdot 10-0.2\cdot 10=1-2=-1$ predator per unit time, so the trajectory moves right and down. The small-amplitude period is $T=2\pi/\sqrt{0.5\cdot 0.2}=2\pi/\sqrt{0.1}\approx 19.87$ time units.
+Tome $r=0.5$, $a=0.02$, $c=0.01$ e $m=0.2$. Então $N^*=m/c=0.2/0.01=20$ e $P^*=r/a=0.5/0.02=25$. Em $(N,P)=(10,10)$ a taxa de presas é $0.5\cdot 10-0.02\cdot 10\cdot 10=5-2=3$ presas por unidade de tempo e a taxa de predadores é $0.01\cdot 10\cdot 10-0.2\cdot 10=1-2=-1$ predador por unidade de tempo, de modo que a trajetória se move para a direita e para baixo. O período de pequena amplitude é $T=2\pi/\sqrt{0.5\cdot 0.2}=2\pi/\sqrt{0.1}\approx 19.87$ unidades de tempo.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The model predicts neutral cycles with amplitude fixed by initial conditions, which is structurally fragile: adding prey self-limitation, predator satiation or harvesting changes the center into a stable or unstable spiral. It also requires positive populations because the equations are undefined or lose biological meaning for negative densities. The linear period formula applies only to infinitesimally small oscillations; large oscillations about the nonlinear center have longer periods and are not given by $2\pi/\sqrt{rm}$.
+O modelo prevê ciclos neutros com amplitude fixada pelas condições iniciais, o que é estruturalmente frágil: acrescentar autolimitação das presas, saciação do predador ou colheita transforma o centro em uma espiral estável ou instável. Ele também exige populações positivas, pois as equações são indefinidas ou perdem significado biológico para densidades negativas. A fórmula linear do período aplica-se apenas a oscilações infinitesimalmente pequenas; oscilações grandes em torno do centro não linear têm períodos mais longos e não são dadas por $2\pi/\sqrt{rm}$.
 
-### Common mistake
+### Erro comum
 
-Students often conclude that the equilibrium itself oscillates because the eigenvalues are purely imaginary. The equilibrium is a fixed point; nearby orbits are closed curves surrounding it. Another error is to set predator and prey births equal to each other rather than each rate to zero. Finally, they may think the period depends on the encounter coefficients $a$ and $c$, but the linear period depends only on $rm$.
+Os estudantes frequentemente concluem que o próprio equilíbrio oscila porque os autovalores são puramente imaginários. O equilíbrio é um ponto fixo; as órbitas próximas são curvas fechadas que o circundam. Outro erro é igualar os nascimentos de predadores e presas entre si, em vez de igualar cada taxa a zero. Por fim, podem pensar que o período depende dos coeficientes de encontro $a$ e $c$, mas o período linear depende apenas de $rm$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on exponential growth and autonomous two-dimensional systems. It leads to Holling functional responses, Rosenzweig-MacArthur limit cycles and SIR models.
+Esta aula se apoia no crescimento exponencial e em sistemas autônomos bidimensionais. Ela conduz às respostas funcionais de Holling, aos ciclos-limite de Rosenzweig-MacArthur e aos modelos SIR.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The shape ratio",
-    "section": "The shape ratio",
+    "label": "A razão da forma",
+    "section": "A razão de forma",
     "subgoals": [
-      "Use similar triangles",
-      "Write the shape ratio",
-      "Reduce to one variable"
+      "Usar semelhança de triângulos",
+      "Escrever a razão da forma",
+      "Reduzir a uma variável"
     ]
   },
   {
-    "label": "The volume relation",
-    "section": "The volume relation",
+    "label": "A relação do volume",
+    "section": "A relação de volume",
     "subgoals": [
-      "Substitute the radius",
-      "Differentiate volume",
-      "Relate inflow to depth rate"
+      "Substituir o raio",
+      "Derivar o volume",
+      "Relacionar a vazão de entrada com a taxa de variação da profundidade"
     ]
   },
   {
-    "label": "Solving the rate",
-    "section": "Solving the rate",
+    "label": "Resolvendo a taxa",
+    "section": "Resolvendo a taxa",
     "subgoals": [
-      "Substitute known values",
-      "Solve for the depth rate",
-      "Check the units"
+      "Substituir os valores conhecidos",
+      "Resolver para a taxa de variação da profundidade",
+      "Verificar as unidades"
     ]
   }
 ]

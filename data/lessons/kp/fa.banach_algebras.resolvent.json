@@ -1,29 +1,29 @@
 [
   {
-    "label": "Resolvent set and the resolvent identity",
-    "section": "Resolvent set and the resolvent identity",
+    "label": "Conjunto resolvente e a identidade do resolvente",
+    "section": "Conjunto resolvente e a identidade do resolvente",
     "subgoals": [
-      "Define the resolvent set and the resolvent function",
-      "Prove the resolvent identity from telescoping inverses",
-      "Relate the distance to the spectrum to the resolvent domain"
+      "Definir o conjunto resolvente e a função resolvente",
+      "Provar a identidade do resolvente a partir de inversos telescópicos",
+      "Relacionar a distância ao espectro com o domínio do resolvente"
     ]
   },
   {
-    "label": "Resolvent norm bounds away from the spectrum",
-    "section": "Resolvent norm bounds away from the spectrum",
+    "label": "Cotas para a norma do resolvente longe do espectro",
+    "section": "Cotas para a norma do resolvente longe do espectro",
     "subgoals": [
-      "Derive the Neumann bound for ||(lambda-a)^(-1)|| outside ||a||",
-      "Apply the bound to compute r/(M-r)",
-      "Explain why the strict inequality M > r is needed"
+      "Deduzir a cota de Neumann para ||(lambda-a)^(-1)|| fora de ||a||",
+      "Aplicar a cota para calcular r/(M-r)",
+      "Explicar por que a desigualdade estrita M > r é necessária"
     ]
   },
   {
-    "label": "Finite-dimensional resolvent determinants",
-    "section": "Finite-dimensional resolvent determinants",
+    "label": "Determinantes do resolvente em dimensão finita",
+    "section": "Determinantes do resolvente em dimensão finita",
     "subgoals": [
-      "Compute a 2 by 2 triangular resolvent determinant",
-      "Write the resolvent entries in terms of diagonal eigenvalues",
-      "Locate the poles of the resolvent from the spectrum"
+      "Calcular o determinante do resolvente de uma matriz triangular 2 por 2",
+      "Escrever as entradas do resolvente em termos dos autovalores da diagonal",
+      "Localizar os polos do resolvente a partir do espectro"
     ]
   }
 ]

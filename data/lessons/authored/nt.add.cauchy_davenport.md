@@ -1,21 +1,21 @@
-# The Cauchy-Davenport theorem
+# O teorema de Cauchy-Davenport
 
-The Cauchy-Davenport theorem gives a lower bound for a sumset in a prime field. The bound is the sum of the sizes minus one, capped by the field size.
+O teorema de Cauchy-Davenport fornece uma cota inferior para um conjunto soma em um corpo primo. A cota é a soma dos tamanhos menos um, limitada pelo tamanho do corpo.
 
-## The statement
+## O enunciado
 
-For nonempty subsets of the integers modulo a prime p, the sumset has size at least the minimum of p and the sum of the sizes minus one.
+Para subconjuntos não vazios dos inteiros módulo um primo p, o conjunto soma tem tamanho pelo menos o mínimo entre p e a soma dos tamanhos menos um.
 
-## Sharpness
+## Justeza da cota
 
-Arithmetic progressions attain the bound. When the two sets are the same interval, the sumset is the doubled interval and the bound is exact.
+Progressões aritméticas atingem a cota. Quando os dois conjuntos são o mesmo intervalo, o conjunto soma é o intervalo dobrado e a cota é exata.
 
-## The cap
+## O limite superior
 
-When the sum of the sizes exceeds the field size, the sumset is the whole field. The cap is why the theorem is stated with a minimum.
+Quando a soma dos tamanhos excede o tamanho do corpo, o conjunto soma é o corpo inteiro. O limite superior é a razão pela qual o teorema é enunciado com um mínimo.
 
-To check your understanding, add the sizes, use an interval and exceed the field size.
+Para verificar sua compreensão, some os tamanhos, use um intervalo e exceda o tamanho do corpo.
 
-Cauchy-Davenport is the model result for sumsets in prime fields, and its bound is sharp for intervals.
+Cauchy-Davenport é o resultado modelo para conjuntos soma em corpos primos, e sua cota é justa para intervalos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

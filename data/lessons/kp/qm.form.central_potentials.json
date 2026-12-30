@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separation of the 3D Laplacian and reduced radial function",
-    "section": "Separation of the 3D Laplacian and reduced radial function",
+    "label": "Separação do laplaciano em 3D e função radial reduzida",
+    "section": "Separação do laplaciano 3D e função radial reduzida",
     "subgoals": [
-      "Transform R(r) into reduced radial wavefunction u(r) = r R(r) and apply normalization integral |u(r)|^2 dr = 1",
-      "Compute s-wave (l = 0) bound-state energies in a 3D infinite spherical well from u(0) = u(a) = 0",
-      "Verify the minimum depth threshold z_0 > pi/2 required for a 3D finite spherical well to hold a bound state"
+      "Transformar R(r) na função de onda radial reduzida u(r) = r R(r) e aplicar a integral de normalização |u(r)|^2 dr = 1",
+      "Calcular as energias de estados ligados da onda s (l = 0) em um poço esférico infinito 3D a partir de u(0) = u(a) = 0",
+      "Verificar o limiar de profundidade mínima z_0 > pi/2 necessário para que um poço esférico finito 3D possua um estado ligado"
     ]
   },
   {
-    "label": "Centrifugal barrier and effective potential",
-    "section": "Centrifugal barrier and effective potential",
+    "label": "Barreira centrífuga e potencial efetivo",
+    "section": "Barreira centrífuga e potencial efetivo",
     "subgoals": [
-      "Evaluate centrifugal potential V_cent = hbar^2 l(l + 1) / (2 m r^2) at a given radius and orbital quantum number",
-      "Find the minimum radius r_min of V_eff(r) for power-law and Coulomb central potentials",
-      "Determine small-r power-law scaling u(r) ~ r^(l+1) and R(r) ~ r^l near the origin"
+      "Calcular o potencial centrífugo V_cent = hbar^2 l(l + 1) / (2 m r^2) em um dado raio e número quântico orbital",
+      "Encontrar o raio mínimo r_min de V_eff(r) para potenciais centrais do tipo lei de potência e de Coulomb",
+      "Determinar o comportamento assintótico para r pequeno u(r) ~ r^(l+1) e R(r) ~ r^l próximo à origem"
     ]
   },
   {
-    "label": "Radial probability density and 3D spherical box / oscillator",
-    "section": "Radial probability density and 3D spherical box / oscillator",
+    "label": "Densidade de probabilidade radial e caixa esférica 3D / oscilador",
+    "section": "Densidade de probabilidade radial e caixa esférica 3D / oscilador",
     "subgoals": [
-      "Compute radial probability density P(r) = r^2 |R(r)|^2 and locate the most probable radius by setting dP/dr = 0",
-      "Calculate 3D isotropic harmonic oscillator energies E_N = (N + 3/2) hbar omega and shell degeneracies (N+1)(N+2)/2",
-      "List the allowed orbital angular momenta l sharing a given 3D oscillator shell N"
+      "Calcular a densidade de probabilidade radial P(r) = r^2 |R(r)|^2 e localizar o raio mais provável impondo dP/dr = 0",
+      "Calcular as energias do oscilador harmônico isotrópico 3D E_N = (N + 3/2) hbar omega e as degenerescências de camada (N+1)(N+2)/2",
+      "Listar os momentos angulares orbitais l permitidos que compartilham uma dada camada N do oscilador 3D"
     ]
   }
 ]

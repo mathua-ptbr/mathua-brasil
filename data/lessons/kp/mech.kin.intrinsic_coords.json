@@ -1,29 +1,29 @@
 [
   {
-    "label": "Tangential acceleration and speed change",
-    "section": "Tangential acceleration and speed change",
+    "label": "Aceleração tangencial e variação da velocidade",
+    "section": "Aceleração tangencial e variação do módulo da velocidade",
     "subgoals": [
-      "Project Cartesian acceleration onto velocity to compute tangential acceleration a_T",
-      "Determine whether speed is increasing or decreasing from the sign of a dot v",
-      "Compute speed change along a curved track from a given tangential acceleration"
+      "Projetar a aceleração cartesiana sobre a velocidade para calcular a aceleração tangencial a_T",
+      "Determinar se a velocidade está aumentando ou diminuindo a partir do sinal de a escalar v",
+      "Calcular a variação da velocidade ao longo de uma trajetória curva a partir de uma aceleração tangencial dada"
     ]
   },
   {
-    "label": "Normal acceleration and radius of curvature",
-    "section": "Normal acceleration and radius of curvature",
+    "label": "Aceleração normal e raio de curvatura",
+    "section": "Aceleração normal e raio de curvatura",
     "subgoals": [
-      "Compute normal acceleration a_N from total acceleration and tangential acceleration",
-      "Calculate instantaneous radius of curvature rho = v squared divided by a_N",
-      "Evaluate total acceleration magnitude from speed, tangential acceleration and radius of curvature"
+      "Calcular a aceleração normal a_N a partir da aceleração total e da aceleração tangencial",
+      "Calcular o raio de curvatura instantâneo rho = v ao quadrado dividido por a_N",
+      "Calcular o módulo da aceleração total a partir da velocidade, da aceleração tangencial e do raio de curvatura"
     ]
   },
   {
-    "label": "Curvature of planar paths from Cartesian coordinates",
-    "section": "Curvature of planar paths from Cartesian coordinates",
+    "label": "Curvatura de trajetórias planas a partir de coordenadas cartesianas",
+    "section": "Curvatura de trajetórias planas a partir de coordenadas cartesianas",
     "subgoals": [
-      "Compute radius of curvature of a planar curve y(x) at a hilltop or valley where y' = 0",
-      "Find normal acceleration at the apex of a parabolic trajectory from speed and curvature",
-      "Determine maximum safe speed on a curved track given an upper limit on normal acceleration"
+      "Calcular o raio de curvatura de uma curva plana y(x) no topo de uma colina ou no fundo de um vale onde y' = 0",
+      "Encontrar a aceleração normal no vértice de uma trajetória parabólica a partir da velocidade e da curvatura",
+      "Determinar a velocidade máxima segura em uma trajetória curva dado um limite superior para a aceleração normal"
     ]
   }
 ]

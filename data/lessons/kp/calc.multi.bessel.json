@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Bessel equation",
-    "section": "The Bessel equation",
+    "label": "A equação de Bessel",
+    "section": "A equação de Bessel",
     "subgoals": [
-      "Write the equation for order n",
-      "Note the singular coefficient",
-      "Specialize to order 0"
+      "Escrever a equação para a ordem n",
+      "Observar o coeficiente singular",
+      "Particularizar para a ordem 0"
     ]
   },
   {
-    "label": "The series solution",
-    "section": "The series solution",
+    "label": "A solução em série",
+    "section": "A solução em série",
     "subgoals": [
-      "Insert the power series",
-      "Read the coefficients",
-      "Check the radius of convergence"
+      "Inserir a série de potências",
+      "Ler os coeficientes",
+      "Verificar o raio de convergência"
     ]
   },
   {
-    "label": "A worked value",
-    "section": "A worked value",
+    "label": "Um valor calculado",
+    "section": "Um valor calculado",
     "subgoals": [
-      "Set x = 2",
-      "Sum the alternating terms",
-      "Locate the first positive zero"
+      "Definir x = 2",
+      "Somar os termos alternados",
+      "Localizar o primeiro zero positivo"
     ]
   }
 ]

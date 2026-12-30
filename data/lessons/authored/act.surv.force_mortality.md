@@ -1,46 +1,46 @@
-# Force of mortality and hazard integration
+# Força de mortalidade e integração do risco
 
-The force of mortality translates a survival function into an instantaneous hazard rate, measuring the rate of death per alive person at exact age $y$. It is the natural language for continuous-time models, for assembling hazards from several causes and for connecting survival probabilities through integration of a hazard function. Every continuous survival distribution determines a unique force, and conversely a nonnegative hazard with divergent integral determines a unique survival law.
+A força de mortalidade traduz uma função de sobrevivência em uma taxa de risco instantânea, medindo a taxa de morte por pessoa viva em idade exata $y$. É a linguagem natural para modelos em tempo contínuo, para compor riscos de várias causas e para conectar probabilidades de sobrevivência por meio da integração de uma função de risco. Toda distribuição de sobrevivência contínua determina uma única força, e, reciprocamente, um risco não negativo com integral divergente determina uma única lei de sobrevivência.
 
-## Force of mortality from the survival function
+## Força de mortalidade a partir da função de sobrevivência
 
-For a differentiable survival function $S$, the force of mortality at age $y$ is $\mu(y)=-S'(y)/S(y)=-\frac{d}{dy}\ln S(y)$. Over a short interval $[y,y+dy]$, an alive life has conditional death probability $\mu(y)\,dy+o(dy)$, so $\mu$ is a rate with units of inverse years. If $S(y)=((\omega-y)/\omega)^\alpha$ on $0\le y<\omega$, then $S'(y)=-\alpha(\omega-y)^{\alpha-1}/\omega^\alpha$ and dividing by $-S(y)$ gives $\mu(y)=\alpha/(\omega-y)$. The force rises with age, blows up as $y\to\omega$, and reduces to $1/(\omega-y)$ for the De Moivre law.
+Para uma função de sobrevivência diferenciável $S$, a força de mortalidade na idade $y$ é $\mu(y)=-S'(y)/S(y)=-\frac{d}{dy}\ln S(y)$. Em um intervalo curto $[y,y+dy]$, um indivíduo vivo tem probabilidade condicional de morte $\mu(y)\,dy+o(dy)$, de modo que $\mu$ é uma taxa com unidades de anos inversos. Se $S(y)=((\omega-y)/\omega)^\alpha$ em $0\le y<\omega$, então $S'(y)=-\alpha(\omega-y)^{\alpha-1}/\omega^\alpha$ e, dividindo por $-S(y)$, obtém-se $\mu(y)=\alpha/(\omega-y)$. A força cresce com a idade, tende ao infinito quando $y\to\omega$ e se reduz a $1/(\omega-y)$ para a lei de De Moivre.
 
-## Integrating the hazard to recover survival
+## Integrando o risco para recuperar a sobrevivência
 
-Cumulative hazard $H(x)=\int_0^x\mu(y)\,dy$ accumulates instantaneous risk from birth to age $x$, and survival is recovered from $S(x)=\exp(-H(x))$. For an interval model with $\mu(y)=a+by$ and $b\ge0$, the cumulative hazard from age $x$ to $x+t$ is $\int_x^{x+t}(a+by)\,dy=at+b(xt+t^2/2)$. Thus $\Pr(T_x>t)=\exp(-(at+b(xt+t^2/2)))$. This additive linear hazard is a tractable case of a Gompertz-type force with a constant background component, and it shows how integrating a rate over an interval produces a dimensionless survival probability only after multiplying by years.
+O risco acumulado $H(x)=\int_0^x\mu(y)\,dy$ acumula o risco instantâneo do nascimento até a idade $x$, e a sobrevivência é recuperada por $S(x)=\exp(-H(x))$. Para um modelo de intervalo com $\mu(y)=a+by$ e $b\ge0$, o risco acumulado da idade $x$ até $x+t$ é $\int_x^{x+t}(a+by)\,dy=at+b(xt+t^2/2)$. Assim, $\Pr(T_x>t)=\exp(-(at+b(xt+t^2/2)))$. Esse risco linear aditivo é um caso tratável de uma força do tipo Gompertz com uma componente de fundo constante, e mostra como integrar uma taxa ao longo de um intervalo produz uma probabilidade de sobrevivência adimensional somente após a multiplicação por anos.
 
-## Relating constant force to annual survival
+## Relacionando força constante à sobrevivência anual
 
-A constant force $\mu$ over time produces exponential survival $S(t)=e^{-\mu t}$ and survival ${}_t p_x=e^{-\mu t}$ regardless of starting age. When only an annual or $t$-year survival probability $p$ is available, inverting the exponential relation gives $\mu=-\ln(p)/t$ if the constant-force assumption over that period is defensible. For example, dying within one year with probability $q_x$ implies $p_x=1-q_x$ and $\mu=-\ln(1-q_x)$. The approximation $\mu\approx q_x+q_x^2/2$ reveals why $\mu$ slightly exceeds the annual death probability for moderate $q_x$.
+Uma força constante $\mu$ ao longo do tempo produz sobrevivência exponencial $S(t)=e^{-\mu t}$ e sobrevivência ${}_t p_x=e^{-\mu t}$, independentemente da idade inicial. Quando apenas uma probabilidade de sobrevivência anual ou de $t$ anos $p$ está disponível, inverter a relação exponencial fornece $\mu=-\ln(p)/t$ se a hipótese de força constante nesse período for defensável. Por exemplo, morrer em um ano com probabilidade $q_x$ implica $p_x=1-q_x$ e $\mu=-\ln(1-q_x)$. A aproximação $\mu\approx q_x+q_x^2/2$ revela por que $\mu$ excede ligeiramente a probabilidade anual de morte para $q_x$ moderados.
 
-## Definition and notation
+## Definição e notação
 
-For a survival function $S$ that is continuously differentiable and positive on an interval $I$, the force of mortality is $\mu(y)=-\frac{d}{dy}\ln S(y)$ on $I$. It is nonnegative, has units of inverse time, and satisfies $S(y)=\exp(-\int_{y_0}^y \mu(u)\,du)$ when $S(y_0)=1$ at a reference point. The conditional probability of surviving from age $x$ to $x+t$ is $\exp(-\int_x^{x+t}\mu(u)\,du)$, which requires the integral to be finite on the interval considered.
+Para uma função de sobrevivência $S$ continuamente diferenciável e positiva em um intervalo $I$, a força de mortalidade é $\mu(y)=-\frac{d}{dy}\ln S(y)$ em $I$. Ela é não negativa, tem unidades de tempo inverso e satisfaz $S(y)=\exp(-\int_{y_0}^y \mu(u)\,du)$ quando $S(y_0)=1$ em um ponto de referência. A probabilidade condicional de sobreviver da idade $x$ até $x+t$ é $\exp(-\int_x^{x+t}\mu(u)\,du)$, o que exige que a integral seja finita no intervalo considerado.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The survival function is positive and differentiable on the age interval where the force is evaluated.
-- The hazard is nonnegative; negative values would make survival increase with age and violate the meaning of mortality.
-- Recovering survival from a hazard uses the boundary value $S(0)=1$ or a known survival probability at the starting age.
-- The constant-force inversion $\mu=-\ln(p)/t$ assumes the hazard is constant over the entire interval of length $t$, not merely average.
+- A função de sobrevivência é positiva e diferenciável no intervalo de idades em que a força é avaliada.
+- O risco é não negativo; valores negativos fariam a sobrevivência aumentar com a idade e violariam o significado da mortalidade.
+- Recuperar a sobrevivência a partir de um risco usa o valor de fronteira $S(0)=1$ ou uma probabilidade de sobrevivência conhecida na idade inicial.
+- A inversão de força constante $\mu=-\ln(p)/t$ supõe que o risco é constante ao longo de todo o intervalo de comprimento $t$, e não apenas em média.
 
-## Derivation
+## Dedução
 
-Differentiating the logarithm of $S$ gives $\frac{d}{dy}\ln S(y)=S'(y)/S(y)=-\mu(y)$. Integrating from 0 to $x$ yields $\ln S(x)-\ln S(0)=-\int_0^x\mu(u)\,du$, and $S(0)=1$ gives $S(x)=e^{-\int_0^x\mu(u)\,du}$. For conditional survival from $x$ to $x+t$, divide $S(x+t)$ by $S(x)$ so the exponent is the negative of $\int_x^{x+t}\mu(u)\,du$. With $\mu(u)=a+bu$, evaluating the definite integral gives $at+b(xt+t^2/2)$ directly. For constant force, integrating $\mu$ across $t$ years gives $\mu t$ and $p=e^{-\mu t}$, so $\ln p=-\mu t$ and $\mu=-\ln(p)/t$.
+Diferenciando o logaritmo de $S$, obtém-se $\frac{d}{dy}\ln S(y)=S'(y)/S(y)=-\mu(y)$. Integrando de 0 a $x$, resulta $\ln S(x)-\ln S(0)=-\int_0^x\mu(u)\,du$, e $S(0)=1$ fornece $S(x)=e^{-\int_0^x\mu(u)\,du}$. Para a sobrevivência condicional de $x$ até $x+t$, divide-se $S(x+t)$ por $S(x)$, de modo que o expoente é o negativo de $\int_x^{x+t}\mu(u)\,du$. Com $\mu(u)=a+bu$, calcular a integral definida fornece diretamente $at+b(xt+t^2/2)$. Para força constante, integrar $\mu$ ao longo de $t$ anos dá $\mu t$ e $p=e^{-\mu t}$, logo $\ln p=-\mu t$ e $\mu=-\ln(p)/t$.
 
-## Worked example
+## Exemplo resolvido
 
-Take the power survival law $S(y)=((100-y)/100)^2$. At age $x=60$, the force is $\mu(60)=2/(100-60)=0.05$ per year. The probability of surviving from 60 to 70 is $S(70)/S(60)=(30/100)^2/(40/100)^2=(0.3/0.4)^2=0.5625$. Now take the linear hazard $\mu(y)=0.01+0.0005y$. From age 40 to 60, the cumulative hazard is $0.01(20)+0.0005(60^2-40^2)/2=0.20+0.50=0.70$, so ${}_{20}p_{40}=e^{-0.70}=0.496585$. Finally, if a constant force gives $p=0.90$ over one year, $\mu=-\ln(0.90)=0.105361$ per year.
+Considere a lei de sobrevivência de potência $S(y)=((100-y)/100)^2$. Na idade $x=60$, a força é $\mu(60)=2/(100-60)=0,05$ por ano. A probabilidade de sobreviver de 60 a 70 é $S(70)/S(60)=(30/100)^2/(40/100)^2=(0,3/0,4)^2=0,5625$. Agora considere o risco linear $\mu(y)=0,01+0,0005y$. Da idade 40 a 60, o risco acumulado é $0,01(20)+0,0005(60^2-40^2)/2=0,20+0,50=0,70$, de modo que ${}_{20}p_{40}=e^{-0,70}=0,496585$. Por fim, se uma força constante fornece $p=0,90$ ao longo de um ano, então $\mu=-\ln(0,90)=0,105361$ por ano.
 
-## Counterexample
+## Contraexemplo
 
-If the survival function is not positive on the interval, the logarithmic derivative fails: at a limiting age $\omega$ where $S(\omega)=0$ and $\mu(y)=\alpha/(\omega-y)$ blows up, the force is undefined at $\omega$ even though survival probabilities strictly below $\omega$ are well defined. Another failure occurs when $\mu$ changes with age but a student uses a single constant-force formula over a long period. Suppose $\mu(50)=0.02$ and $\mu(70)=0.08$; applying $\mu=-\ln({}_{20}p_{50})/20$ returns only an average hazard, not the force at age 50 or 70. The identity is valid for recovering survival from $\mu$, but not for recovering a nonconstant $\mu$ from one endpoint survival number.
+Se a função de sobrevivência não for positiva no intervalo, a derivada logarítmica falha: em uma idade limite $\omega$ em que $S(\omega)=0$ e $\mu(y)=\alpha/(\omega-y)$ tende ao infinito, a força é indefinida em $\omega$, ainda que as probabilidades de sobrevivência estritamente abaixo de $\omega$ estejam bem definidas. Outra falha ocorre quando $\mu$ varia com a idade, mas o estudante usa uma única fórmula de força constante ao longo de um período longo. Suponha $\mu(50)=0,02$ e $\mu(70)=0,08$; aplicar $\mu=-\ln({}_{20}p_{50})/20$ retorna apenas um risco médio, e não a força na idade 50 ou 70. A identidade é válida para recuperar a sobrevivência a partir de $\mu$, mas não para recuperar um $\mu$ não constante a partir de um único valor de sobrevivência em um extremo.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to equate the force of mortality with the one-year death probability, writing $\mu_x=q_x$. They agree only to first order for very small $q_x$: for $q_x=0.20$, the constant-force value is $\mu=-\ln(0.80)=0.223144$, while $q_x=0.20$ understates the instantaneous rate. Another error is to integrate $\mu(x)$ over $t$ instead of $\mu(x+s)$ over $s\in[0,t]$, which silently holds the hazard fixed at issue age and understates or overstates survival whenever mortality is increasing.
+Um erro comum é igualar a força de mortalidade à probabilidade de morte em um ano, escrevendo $\mu_x=q_x$. Elas coincidem apenas em primeira ordem para $q_x$ muito pequenos: para $q_x=0,20$, o valor com força constante é $\mu=-\ln(0,80)=0,223144$, enquanto $q_x=0,20$ subestima a taxa instantânea. Outro erro é integrar $\mu(x)$ ao longo de $t$ em vez de $\mu(x+s)$ em $s\in[0,t]$, o que mantém silenciosamente o risco fixo na idade inicial e subestima ou superestima a sobrevivência sempre que a mortalidade é crescente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Future lifetime random variable and survival probabilities and The hazard rate. It provides the foundation for Constant force and Balducci fractional-age assumptions, Gompertz and Makeham mortality laws, Whole-life insurance present value and Multiple-decrement models and associated single decrements.
+Esta aula se baseia em Variável aleatória de tempo de vida futuro e probabilidades de sobrevivência e em A taxa de risco. Ela fornece a base para as hipóteses de força constante e de idade fracionária de Balducci, as leis de mortalidade de Gompertz e Makeham, o valor presente do seguro de vida inteira e os modelos de múltiplos decrementos e decrementos únicos associados.

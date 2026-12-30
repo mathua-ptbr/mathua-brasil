@@ -1,49 +1,49 @@
 [
   {
-    "label": "The discriminant",
-    "section": "The discriminant",
+    "label": "O discriminante",
+    "section": "O discriminante",
     "subgoals": [
-      "Write the discriminant",
-      "Compute it for a quadratic",
-      "Explain the subtracted square"
+      "Escrever o discriminante",
+      "Calculá-lo para uma função quadrática",
+      "Explicar o quadrado subtraído"
     ],
     "visual": {
       "type": "calc.surface",
-      "title": "The discriminant at a critical point",
-      "caption": "At the origin the surface rises in one direction and falls in the other. The gradient vanishes, so only the second derivatives can tell which kind of critical point it is.",
+      "title": "O discriminante em um ponto crítico",
+      "caption": "Na origem, a superfície sobe em uma direção e desce na outra. O gradiente se anula, então apenas as derivadas segundas podem dizer que tipo de ponto crítico é esse.",
       "params": {
         "field": "saddle",
         "x0": 0,
         "y0": 0
       },
       "predict": {
-        "question": "For f = x² − y² at the origin, D = f_xx f_yy − f_xy² is:",
+        "question": "Para f = x² − y² na origem, D = f_xx f_yy − f_xy² é:",
         "options": [
-          "4, a saddle",
-          "−4, a saddle",
-          "0, degenerate"
+          "4, uma sela",
+          "−4, uma sela",
+          "0, degenerado"
         ],
         "answer": 1,
-        "explain": "f_xx = 2, f_yy = −2 and f_xy = 0, so D = −4. A negative discriminant means a saddle."
+        "explain": "f_xx = 2, f_yy = −2 e f_xy = 0, então D = −4. Um discriminante negativo significa uma sela."
       }
     }
   },
   {
-    "label": "Minima, maxima and saddles",
-    "section": "Minima, maxima and saddles",
+    "label": "Mínimos, máximos e selas",
+    "section": "Mínimos, máximos e selas",
     "subgoals": [
-      "Classify a point with D > 0",
-      "Classify a saddle",
-      "Use the sign of f_xx"
+      "Classificar um ponto com D > 0",
+      "Classificar uma sela",
+      "Usar o sinal de f_xx"
     ]
   },
   {
-    "label": "Why the test fails when D is zero",
-    "section": "Why the test fails when D is zero",
+    "label": "Por que o teste falha quando D é zero",
+    "section": "Por que o teste falha quando D é zero",
     "subgoals": [
-      "Read D as a determinant",
-      "Explain the flat direction",
-      "See why higher terms are needed"
+      "Ler D como um determinante",
+      "Explicar a direção plana",
+      "Ver por que termos de ordem superior são necessários"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "O limite",
+    "section": "O limite",
     "subgoals": [
-      "Take the square root",
-      "Stop at the bound",
-      "Justify completeness"
+      "Calcular a raiz quadrada",
+      "Parar no limite",
+      "Justificar a completude"
     ]
   },
   {
-    "label": "The count",
-    "section": "The count",
+    "label": "A contagem",
+    "section": "A contagem",
     "subgoals": [
-      "Sieve the primes",
-      "Count below the bound",
-      "Compare with the bound"
+      "Peneirar os primos",
+      "Contar abaixo do limite",
+      "Comparar com o limite"
     ]
   },
   {
-    "label": "When it wins",
-    "section": "When it wins",
+    "label": "Quando compensa",
+    "section": "Quando ela vence",
     "subgoals": [
-      "Test a small factor",
-      "Test a semiprime",
-      "Choose a hybrid"
+      "Testar um fator pequeno",
+      "Testar um semiprimo",
+      "Escolher uma abordagem híbrida"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dominant TE10 mode cutoff frequency and cutoff wavelength",
-    "section": "Dominant TE10 mode cutoff frequency and cutoff wavelength",
+    "label": "Frequência de corte e comprimento de onda de corte do modo dominante TE10",
+    "section": "Frequência de corte e comprimento de onda de corte do modo dominante TE10",
     "subgoals": [
-      "Compute dominant TE10 cutoff wavelength 2a and cutoff frequency c / (2 n a)",
-      "Identify the single-mode operating frequency window between TE10 and the next higher mode",
-      "Explain why a hollow single-conductor waveguide cannot support a TEM mode"
+      "Calcular o comprimento de onda de corte do modo dominante TE10, 2a, e a frequência de corte c / (2 n a)",
+      "Identificar a janela de frequência de operação monomodo entre o TE10 e o próximo modo superior",
+      "Explicar por que um guia de onda oco de condutor único não pode suportar um modo TEM"
     ]
   },
   {
-    "label": "Higher-order TE_mn cutoff frequencies in a rectangular waveguide",
-    "section": "Higher-order TE_mn cutoff frequencies in a rectangular waveguide",
+    "label": "Frequências de corte dos modos TE_mn de ordem superior em um guia de onda retangular",
+    "section": "Frequências de corte dos modos TE_mn de ordem superior em um guia de onda retangular",
     "subgoals": [
-      "Evaluate rectangular cutoff frequency f_mn = (v/2) sqrt((m/a)^2 + (n/b)^2)",
-      "Distinguish valid TE mode indices from TM mode indices requiring both m >= 1 and n >= 1",
-      "Compute evanescent decay constant below cutoff frequency"
+      "Calcular a frequência de corte retangular f_mn = (v/2) sqrt((m/a)^2 + (n/b)^2)",
+      "Distinguir índices de modo TE válidos dos índices de modo TM que exigem m >= 1 e n >= 1",
+      "Calcular a constante de decaimento evanescente abaixo da frequência de corte"
     ]
   },
   {
-    "label": "Guided wavelength, phase velocity and group velocity",
-    "section": "Guided wavelength, phase velocity and group velocity",
+    "label": "Comprimento de onda guiado, velocidade de fase e velocidade de grupo",
+    "section": "Comprimento de onda guiado, velocidade de fase e velocidade de grupo",
     "subgoals": [
-      "Compute guided wavelength lambda_g = lambda_0 / sqrt(1 - (f_c/f)^2)",
-      "Evaluate phase velocity v_p and group velocity v_g and verify v_p v_g = c^2",
-      "Explain why superluminal phase velocity v_p > c remains fully consistent with causality"
+      "Calcular o comprimento de onda guiado lambda_g = lambda_0 / sqrt(1 - (f_c/f)^2)",
+      "Calcular a velocidade de fase v_p e a velocidade de grupo v_g e verificar v_p v_g = c^2",
+      "Explicar por que a velocidade de fase superluminal v_p > c permanece totalmente consistente com a causalidade"
     ]
   }
 ]

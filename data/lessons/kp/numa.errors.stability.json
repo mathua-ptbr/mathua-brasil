@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pushing the error back into the data",
-    "section": "Pushing the error back into the data",
+    "label": "Empurrando o erro de volta para os dados",
+    "section": "Empurrando o erro de volta para os dados",
     "subgoals": [
-      "Define the nearby problem",
-      "Measure the perturbation of the data",
-      "Bound it by a small multiple of epsilon"
+      "Definir o problema próximo",
+      "Medir a perturbação dos dados",
+      "Limitá-la por um pequeno múltiplo de épsilon"
     ]
   },
   {
-    "label": "Worked: an accumulation of roundoff",
-    "section": "Worked: an accumulation of roundoff",
+    "label": "Resolvido: uma acumulação de arredondamento",
+    "section": "Resolvido: uma acumulação de arredondamento",
     "subgoals": [
-      "Regroup the sum",
-      "Describe the perturbed data behind each result",
-      "Attribute the difference to the condition number"
+      "Reagrupar a soma",
+      "Descrever os dados perturbados por trás de cada resultado",
+      "Atribuir a diferença ao número de condição"
     ]
   },
   {
-    "label": "Why it is the right standard",
-    "section": "Why it is the right standard",
+    "label": "Por que é o padrão correto",
+    "section": "Por que é o padrão correto",
     "subgoals": [
-      "State the guarantee on a good problem",
-      "State the limit on a bad problem",
-      "Assign the blame correctly"
+      "Enunciar a garantia em um problema bem condicionado",
+      "Enunciar o limite em um problema mal condicionado",
+      "Atribuir a culpa corretamente"
     ]
   }
 ]

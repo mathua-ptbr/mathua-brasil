@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the indicial roots",
-    "section": "Find the indicial roots",
+    "label": "Encontrar as raízes da equação indicial",
+    "section": "Encontre as raízes indiciais",
     "subgoals": [
-      "State the governing relation for the frobenius method",
-      "Identify the quantities in the find the indicial roots step",
-      "Carry out the find the indicial roots computation"
+      "Enunciar a relação que rege o método de Frobenius",
+      "Identificar as grandezas na etapa de encontrar as raízes da equação indicial",
+      "Executar o cálculo de encontrar as raízes da equação indicial"
     ]
   },
   {
-    "label": "Build the recurrence",
-    "section": "Build the recurrence",
+    "label": "Construir a recorrência",
+    "section": "Construa a recorrência",
     "subgoals": [
-      "State the governing relation for the frobenius method",
-      "Identify the quantities in the build the recurrence step",
-      "Carry out the build the recurrence computation"
+      "Enunciar a relação que rege o método de Frobenius",
+      "Identificar as grandezas na etapa de construir a recorrência",
+      "Executar o cálculo de construir a recorrência"
     ]
   },
   {
-    "label": "State the solution near the singularity",
-    "section": "State the solution near the singularity",
+    "label": "Enunciar a solução próxima à singularidade",
+    "section": "Enuncie a solução nas proximidades da singularidade",
     "subgoals": [
-      "State the governing relation for the frobenius method",
-      "Identify the quantities in the state the solution near the singularity step",
-      "Carry out the state the solution near the singularity computation"
+      "Enunciar a relação que rege o método de Frobenius",
+      "Identificar as grandezas na etapa de enunciar a solução próxima à singularidade",
+      "Executar o cálculo de enunciar a solução próxima à singularidade"
     ]
   }
 ]

@@ -1,39 +1,39 @@
-# Decimation, interpolation and polyphase resampling
+# Decimação, interpolação e reamostragem polifásica
 
-Multirate signal processing changes the sampling rate by integer or rational factors. Decimation lowers the rate by keeping every $M$-th sample after low-pass filtering, while interpolation raises the rate by zero insertion followed by low-pass filtering. Polyphase decomposition reorganizes filter operations so that each output sample requires only one branch of work.
+O processamento de sinais multitaxa altera a taxa de amostragem por fatores inteiros ou racionais. A decimação reduz a taxa mantendo cada $M$-ésima amostra após a filtragem passa-baixa, enquanto a interpolação aumenta a taxa por inserção de zeros seguida de filtragem passa-baixa. A decomposição polifásica reorganiza as operações de filtragem de modo que cada amostra de saída exige apenas o trabalho de um ramo.
 
-## Definition
+## Definição
 
-Downsampling by integer $M$ maps $x[n]$ to $y[n]=x[Mn]$ and lowers the sampling rate from $f_s$ to $f_s/M$. Decimation is downsampling preceded by a low-pass anti-aliasing filter with cutoff below $f_s/(2M)$. Upsampling by integer $L$ inserts $L-1$ zeros between samples and raises the rate to $Lf_s$; interpolation adds a low-pass imaging filter with cutoff below $f_s/2$ to fill the inserted zeros smoothly. Rational resampling by $L/M$ cascades upsampling and downsampling with appropriate filters. For an FIR filter of length $N$ divisible by $M$, polyphase decimation uses $N/M$ multiplications per output sample.
+A subamostragem por um inteiro $M$ mapeia $x[n]$ em $y[n]=x[Mn]$ e reduz a taxa de amostragem de $f_s$ para $f_s/M$. A decimação é a subamostragem precedida por um filtro passa-baixa antialias com frequência de corte abaixo de $f_s/(2M)$. A sobreamostragem por um inteiro $L$ insere $L-1$ zeros entre as amostras e eleva a taxa para $Lf_s$; a interpolação acrescenta um filtro passa-baixa de imagens com frequência de corte abaixo de $f_s/2$ para preencher suavemente os zeros inseridos. A reamostragem racional por $L/M$ encadeia sobreamostragem e subamostragem com filtros apropriados. Para um filtro FIR de comprimento $N$ divisível por $M$, a decimação polifásica usa $N/M$ multiplicações por amostra de saída.
 
-## Decimation and downsampling rate
+## Taxa de decimação e subamostragem
 
-Downsampling by $M$ keeps samples at indices $0,M,2M,\dots$ and produces a new sampling rate $f_s/M$. The new Nyquist frequency is $f_s/(2M)$, so any input content above that limit would alias during downsampling. An anti-aliasing filter placed before the downsampler must suppress frequencies above $f_s/(2M)$; the ideal decimator includes that filter by definition.
+A subamostragem por $M$ mantém as amostras nos índices $0,M,2M,\dots$ e produz uma nova taxa de amostragem $f_s/M$. A nova frequência de Nyquist é $f_s/(2M)$, de modo que qualquer conteúdo de entrada acima desse limite sofreria aliasing durante a subamostragem. Um filtro antialias colocado antes do subamostrador deve suprimir frequências acima de $f_s/(2M)$; o decimador ideal inclui esse filtro por definição.
 
-## Interpolation and upsampling rate
+## Taxa de interpolação e sobreamostragem
 
-Upsampling by $L$ inserts zeros between original samples and raises the sample rate to $Lf_s$. In the frequency domain the original spectrum repeats $L$ times, creating images above the original Nyquist frequency. A low-pass interpolation filter removes those images and smooths the sequence. The final output rate is $L$ times the input rate, independent of the filter length.
+A sobreamostragem por $L$ insere zeros entre as amostras originais e eleva a taxa de amostragem para $Lf_s$. No domínio da frequência, o espectro original se repete $L$ vezes, criando imagens acima da frequência de Nyquist original. Um filtro de interpolação passa-baixa remove essas imagens e suaviza a sequência. A taxa de saída final é $L$ vezes a taxa de entrada, independentemente do comprimento do filtro.
 
-## Polyphase implementation cost
+## Custo da implementação polifásica
 
-In polyphase decimation the $N$ filter taps are partitioned by index modulo $M$ into $M$ shorter branch filters of length $N/M$. Because only one input sample per output is shifted into each branch in turn, each output requires only $N/M$ multiplications instead of $N$. For example a length-48 filter with decimation factor 6 uses eight multiplications per output sample. Polyphase decomposition does not change the input-output transfer function; it changes the order of filtering and downsampling using noble identities.
+Na decimação polifásica, os $N$ coeficientes do filtro são particionados pelo índice módulo $M$ em $M$ filtros de ramo mais curtos, de comprimento $N/M$. Como apenas uma amostra de entrada por saída é deslocada para cada ramo, por vez, cada saída exige apenas $N/M$ multiplicações em vez de $N$. Por exemplo, um filtro de comprimento 48 com fator de decimação 6 usa oito multiplicações por amostra de saída. A decomposição polifásica não altera a função de transferência de entrada-saída; ela altera a ordem da filtragem e da subamostragem usando as identidades nobres.
 
-## Derivation
+## Dedução
 
-Downsampling keeps the subsequence at multiples of $M$, which stretches its DTFT in frequency by a factor $M$ and compresses the baseband; without prefiltering, frequencies separated by multiples of the new rate fold onto each other. Upsampling inserts zeros and compresses the original DTFT by factor $M=L$, repeating it at multiples of the original Nyquist frequency. Polyphase identity follows by writing $H(z)=\sum_{k=0}^{M-1}z^{-k}E_k(z^M)$ and moving the subsampling factor inside each branch, so branch $k$ processes one phase of the input and only $N/M$ multiplies are needed per output.
+A subamostragem mantém a subsequência nos múltiplos de $M$, o que estica sua DTFT em frequência por um fator $M$ e comprime a banda base; sem pré-filtragem, frequências separadas por múltiplos da nova taxa se dobram umas sobre as outras. A sobreamostragem insere zeros e comprime a DTFT original pelo fator $M=L$, repetindo-a em múltiplos da frequência de Nyquist original. A identidade polifásica decorre de escrever $H(z)=\sum_{k=0}^{M-1}z^{-k}E_k(z^M)$ e mover o fator de subamostragem para dentro de cada ramo, de modo que o ramo $k$ processa uma fase da entrada e apenas $N/M$ multiplicações são necessárias por saída.
 
-## Worked example
+## Exemplo resolvido
 
-A signal sampled at 2400 Hz decimated by $M=6$ has output rate $2400/6=400$ Hz. A 400 Hz signal upsampled by $L=5$ has output rate $400\times5=2000$ Hz. A length-48 FIR filter implemented as a polyphase decimator with $M=6$ uses $48/6=8$ multiplications per output sample.
+Um sinal amostrado a 2400 Hz, decimado por $M=6$, tem taxa de saída $2400/6=400$ Hz. Um sinal de 400 Hz sobreamostrado por $L=5$ tem taxa de saída $400\times5=2000$ Hz. Um filtro FIR de comprimento 48 implementado como decimador polifásico com $M=6$ usa $48/6=8$ multiplicações por amostra de saída.
 
-## Counterexample
+## Contraexemplo
 
-Suppose a 600 Hz tone is sampled at 1000 Hz and then downsampled by keeping every second sample without an anti-aliasing filter. The new rate is 500 Hz with Nyquist frequency 250 Hz, and the kept samples obey $\cos(2\pi\cdot600\cdot2n/1000)=\cos(2\pi\cdot1.2n)=\cos(2\pi\cdot0.2n)$, which looks like a 100 Hz tone. The original 600 Hz content aliases to a fictitious low frequency because the anti-aliasing filter was omitted.
+Suponha que um tom de 600 Hz seja amostrado a 1000 Hz e então subamostrado mantendo cada segunda amostra sem um filtro antialias. A nova taxa é 500 Hz com frequência de Nyquist de 250 Hz, e as amostras mantidas obedecem a $\cos(2\pi\cdot600\cdot2n/1000)=\cos(2\pi\cdot1.2n)=\cos(2\pi\cdot0.2n)$, o que se parece com um tom de 100 Hz. O conteúdo original de 600 Hz sofre aliasing para uma frequência baixa fictícia porque o filtro antialias foi omitido.
 
-### Common mistake
+### Erro comum
 
-The most common mistakes are decimating before anti-alias filtering, interpolating without an imaging filter and multiplying rather than dividing the sampling rate when decimating. Another error is to think polyphase filtering changes the frequency response; it produces the same output as direct filtering followed by downsampling, only with fewer operations per output because most branch products are discarded.
+Os erros mais comuns são decimar antes da filtragem antialias, interpolar sem um filtro de imagens e multiplicar em vez de dividir a taxa de amostragem ao decimar. Outro erro é pensar que a filtragem polifásica altera a resposta em frequência; ela produz a mesma saída que a filtragem direta seguida de subamostragem, apenas com menos operações por saída, porque a maioria dos produtos dos ramos é descartada.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Spectral aliasing and anti-aliasing filters and Linear-phase FIR digital filters. It prepares Haar and multiresolution wavelet filter banks and Optimal Wiener filtering for noisy signals.
+Esta aula se baseia em Aliasing espectral e filtros antialias e Filtros digitais FIR de fase linear. Ela prepara para Bancos de filtros wavelet de Haar e multirresolução e Filtragem de Wiener ótima para sinais ruidosos.

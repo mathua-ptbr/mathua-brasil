@@ -1,18 +1,18 @@
-# Lambert series
+# Séries de Lambert
 
-A Lambert series sums a_n x to the n divided by one minus x to the n. Expanding the geometric factor turns it into a divisor series.
+Uma série de Lambert soma a_n x elevado a n dividido por um menos x elevado a n. Expandir o fator geométrico a transforma em uma série de divisores.
 
-## The Lambert-series form
+## A forma da série de Lambert
 
-The n-th denominator expands as a geometric series in x to the n. Collecting powers of x gives a coefficient that sums a_d over the divisors d of n. The transformation is exact inside the radius.
+O n-ésimo denominador se expande como uma série geométrica em x elevado a n. Reunindo as potências de x, obtém-se um coeficiente que soma a_d sobre os divisores d de n. A transformação é exata dentro do raio.
 
-## Divisor coefficients
+## Coeficientes de divisores
 
-For a_n equal to one, the coefficient of x to the n is the number of divisors of n. For a_n equal to n, the coefficient is the sum of the divisors. These arithmetic functions are the reason Lambert series are useful.
+Para a_n igual a um, o coeficiente de x elevado a n é o número de divisores de n. Para a_n igual a n, o coeficiente é a soma dos divisores. Essas funções aritméticas são a razão pela qual as séries de Lambert são úteis.
 
-## Evaluating at zero
+## Avaliação em zero
 
-At x equal to zero every term with n greater than one vanishes. The value is a_1. This is the constant term of the series.
+Em x igual a zero, todo termo com n maior que um se anula. O valor é a_1. Este é o termo constante da série.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

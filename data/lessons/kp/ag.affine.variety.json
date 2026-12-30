@@ -1,29 +1,29 @@
 [
   {
-    "label": "Affine algebraic sets and basic identities",
-    "section": "Definitions and hypotheses",
+    "label": "Conjuntos algébricos afins e identidades básicas",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define V(S) as the common zero set of a family of polynomials",
-      "Verify the identities for unions and intersections of vanishing sets",
-      "Identify the maximal ideal of a point in affine space"
+      "Definir V(S) como o conjunto de zeros comuns de uma família de polinômios",
+      "Verificar as identidades para uniões e interseções de conjuntos de anulamento",
+      "Identificar o ideal maximal de um ponto no espaço afim"
     ]
   },
   {
-    "label": "Zariski closed sets and finite generation",
-    "section": "Theorem and proof",
+    "label": "Conjuntos fechados de Zariski e geração finita",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Check the three axioms of the Zariski topology from ideal operations",
-      "Use finite generation to cut out a set by finitely many polynomials",
-      "Relate closed points to evaluation kernels"
+      "Verificar os três axiomas da topologia de Zariski a partir de operações com ideais",
+      "Usar a geração finita para recortar um conjunto por meio de finitos polinômios",
+      "Relacionar pontos fechados com núcleos de avaliação"
     ]
   },
   {
-    "label": "Finite-field example and union failure",
-    "section": "Worked example and failure modes",
+    "label": "Exemplo em corpo finito e falha da união",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Count points of V(xy-1) over F_5 by inverting units",
-      "Test whether an infinite union of points is Zariski closed",
-      "Contrast vanishing sets of (x^2) and (x) to see the radical issue"
+      "Contar os pontos de V(xy-1) sobre F_5 invertendo unidades",
+      "Testar se uma união infinita de pontos é fechada de Zariski",
+      "Contrastar os conjuntos de anulamento de (x^2) e (x) para ver a questão do radical"
     ]
   }
 ]

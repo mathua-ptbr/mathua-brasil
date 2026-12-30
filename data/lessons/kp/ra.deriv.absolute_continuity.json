@@ -1,29 +1,29 @@
 [
   {
-    "label": "The fundamental theorem",
-    "section": "The fundamental theorem",
+    "label": "O teorema fundamental",
+    "section": "O teorema fundamental",
     "subgoals": [
-      "Write the governing relation for absolutely continuous functions",
-      "Substitute the given values in the the fundamental theorem step",
-      "Simplify and state the the fundamental theorem result"
+      "Escrever a relação que rege as funções absolutamente contínuas",
+      "Substituir os valores dados na etapa do teorema fundamental",
+      "Simplificar e enunciar o resultado do teorema fundamental"
     ]
   },
   {
-    "label": "The Cantor function",
-    "section": "The Cantor function",
+    "label": "A função de Cantor",
+    "section": "A função de Cantor",
     "subgoals": [
-      "Write the governing relation for absolutely continuous functions",
-      "Substitute the given values in the the cantor function step",
-      "Simplify and state the the cantor function result"
+      "Escrever a relação que rege as funções absolutamente contínuas",
+      "Substituir os valores dados na etapa da função de Cantor",
+      "Simplificar e enunciar o resultado da função de Cantor"
     ]
   },
   {
-    "label": "Epsilon-delta estimate",
-    "section": "Epsilon-delta estimate",
+    "label": "Estimativa épsilon-delta",
+    "section": "Estimativa épsilon-delta",
     "subgoals": [
-      "Write the governing relation for absolutely continuous functions",
-      "Substitute the given values in the epsilon-delta estimate step",
-      "Simplify and state the epsilon-delta estimate result"
+      "Escrever a relação que rege as funções absolutamente contínuas",
+      "Substituir os valores dados na etapa da estimativa épsilon-delta",
+      "Simplificar e enunciar o resultado da estimativa épsilon-delta"
     ]
   }
 ]

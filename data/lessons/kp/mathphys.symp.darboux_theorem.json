@@ -1,29 +1,29 @@
 [
   {
-    "label": "Absence of local symplectic invariants",
-    "section": "Absence of local symplectic invariants",
+    "label": "Ausência de invariantes simpléticos locais",
+    "section": "Ausência de invariantes simpléticos locais",
     "subgoals": [
-      "Contrast local symplectic equivalence with Riemannian curvature obstructions",
-      "Verify whether a non-canonical two-form admits local Darboux coordinates by testing closedness and nondegeneracy",
-      "Identify global symplectic invariants that survive local Darboux flattening"
+      "Contrastar a equivalência simplética local com obstruções de curvatura riemanniana",
+      "Verificar se uma forma dois não canônica admite coordenadas de Darboux locais testando o fechamento e a não degenerescência",
+      "Identificar invariantes simpléticos globais que sobrevivem ao achatamento local de Darboux"
     ]
   },
   {
-    "label": "Moser's homotopy trick and time-dependent flows",
-    "section": "Moser's homotopy trick and time-dependent flows",
+    "label": "O truque de homotopia de Moser e fluxos dependentes do tempo",
+    "section": "O truque de homotopia de Moser e fluxos dependentes do tempo",
     "subgoals": [
-      "Form the linear homotopy between two co-incident symplectic forms on a neighborhood",
-      "Apply Cartan's magic formula to derive the Moser equation for the isotopy vector field",
-      "Check the nondegeneracy radius required for the homotopy flow to remain defined"
+      "Formar a homotopia linear entre duas formas simpléticas coincidentes em uma vizinhança",
+      "Aplicar a fórmula mágica de Cartan para deduzir a equação de Moser para o campo vetorial da isotopia",
+      "Verificar o raio de não degenerescência necessário para que o fluxo da homotopia permaneça definido"
     ]
   },
   {
-    "label": "Constructing local canonical charts",
-    "section": "Constructing local canonical charts",
+    "label": "Construção de cartas canônicas locais",
+    "section": "Construção de cartas canônicas locais",
     "subgoals": [
-      "Solve for an explicit Darboux coordinate transformation from a scaled two-form",
-      "Compute the Jacobian determinant matching a non-canonical symplectic density",
-      "Evaluate canonical coordinates and transformed tangent vectors at a target phase-space point"
+      "Resolver uma transformação de coordenadas de Darboux explícita a partir de uma forma dois escalonada",
+      "Calcular o determinante jacobiano que corresponde a uma densidade simplética não canônica",
+      "Calcular coordenadas canônicas e vetores tangentes transformados em um ponto alvo do espaço de fases"
     ]
   }
 ]

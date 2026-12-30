@@ -1,29 +1,29 @@
 [
   {
-    "label": "Averaging partial sums",
-    "section": "Averaging partial sums",
+    "label": "Média das somas parciais",
+    "section": "Média das somas parciais",
     "subgoals": [
-      "Form the partial sums",
-      "Average the first N sums",
-      "Compute a Cesaro mean"
+      "Formar as somas parciais",
+      "Calcular a média das primeiras N somas",
+      "Calcular uma média de Cesàro"
     ]
   },
   {
-    "label": "Regularity",
-    "section": "Regularity",
+    "label": "Regularidade",
+    "section": "Regularidade",
     "subgoals": [
-      "Show convergence implies Cesaro convergence",
-      "Keep the same limit",
-      "Find a divergent example"
+      "Mostrar que a convergência implica a convergência de Cesàro",
+      "Manter o mesmo limite",
+      "Encontrar um exemplo divergente"
     ]
   },
   {
-    "label": "Divergent series made summable",
-    "section": "Divergent series made summable",
+    "label": "Séries divergentes tornadas somáveis",
+    "section": "Séries divergentes tornadas somáveis",
     "subgoals": [
-      "Sum the Grandi series",
-      "Average an arithmetic progression",
-      "Compare Cesaro and Abel summation"
+      "Somar a série de Grandi",
+      "Calcular a média de uma progressão aritmética",
+      "Comparar a soma de Cesàro e a soma de Abel"
     ]
   }
 ]

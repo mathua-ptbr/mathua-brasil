@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spheres",
-    "section": "Spheres",
+    "label": "Esferas",
+    "section": "Esferas",
     "subgoals": [
-      "State the relation behind higher homotopy groups",
-      "Identify the data in spheres",
-      "Carry out the spheres step"
+      "Enunciar a relação por trás dos grupos de homotopia superiores",
+      "Identificar os dados nas esferas",
+      "Executar a etapa das esferas"
     ]
   },
   {
-    "label": "Vanishing range",
-    "section": "Vanishing range",
+    "label": "Intervalo de anulamento",
+    "section": "Faixa de anulamento",
     "subgoals": [
-      "State the relation behind higher homotopy groups",
-      "Identify the data in vanishing range",
-      "Carry out the vanishing range step"
+      "Enunciar a relação por trás dos grupos de homotopia superiores",
+      "Identificar os dados no intervalo de anulamento",
+      "Executar a etapa do intervalo de anulamento"
     ]
   },
   {
-    "label": "Commutativity",
-    "section": "Commutativity",
+    "label": "Comutatividade",
+    "section": "Comutatividade",
     "subgoals": [
-      "State the relation behind higher homotopy groups",
-      "Identify the data in commutativity",
-      "Carry out the commutativity step"
+      "Enunciar a relação por trás dos grupos de homotopia superiores",
+      "Identificar os dados na comutatividade",
+      "Executar a etapa da comutatividade"
     ]
   }
 ]

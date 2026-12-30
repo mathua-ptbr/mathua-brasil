@@ -1,29 +1,29 @@
 [
   {
-    "label": "Elementary symmetric polynomials",
-    "section": "Elementary symmetric polynomials",
+    "label": "Polinômios simétricos elementares",
+    "section": "Polinômios simétricos elementares",
     "subgoals": [
-      "State the relation for symmetric polynomials",
-      "Identify the quantities in the elementary symmetric polynomials step",
-      "Carry out the elementary symmetric polynomials computation"
+      "Enunciar a relação para polinômios simétricos",
+      "Identificar as quantidades na etapa dos polinômios simétricos elementares",
+      "Realizar o cálculo dos polinômios simétricos elementares"
     ]
   },
   {
-    "label": "Power sums",
-    "section": "Power sums",
+    "label": "Somas de potências",
+    "section": "Somas de potências",
     "subgoals": [
-      "State the relation for symmetric polynomials",
-      "Identify the quantities in the power sums step",
-      "Carry out the power sums computation"
+      "Enunciar a relação para polinômios simétricos",
+      "Identificar as quantidades na etapa das somas de potências",
+      "Realizar o cálculo das somas de potências"
     ]
   },
   {
-    "label": "The fundamental theorem",
-    "section": "The fundamental theorem",
+    "label": "O teorema fundamental",
+    "section": "O teorema fundamental",
     "subgoals": [
-      "State the relation for symmetric polynomials",
-      "Identify the quantities in the the fundamental theorem step",
-      "Carry out the the fundamental theorem computation"
+      "Enunciar a relação para polinômios simétricos",
+      "Identificar as quantidades na etapa do teorema fundamental",
+      "Realizar o cálculo do teorema fundamental"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mirror map",
-    "section": "The mirror map",
+    "label": "Aplicação espelhada",
+    "section": "A aplicação espelho",
     "subgoals": [
-      "Map to the dual space",
-      "Take a dual gradient step",
-      "Map back to the primal"
+      "Mapear para o espaço dual",
+      "Dar um passo de gradiente no dual",
+      "Mapear de volta para o primal"
     ]
   },
   {
-    "label": "Regret bound",
-    "section": "The regret bound",
+    "label": "Cota de arrependimento",
+    "section": "A cota de arrependimento",
     "subgoals": [
-      "Use entropy on a simplex",
-      "Log dependence on dimension",
-      "Compare with Euclidean regret"
+      "Usar entropia em um simplex",
+      "Dependência logarítmica na dimensão",
+      "Comparar com o arrependimento euclidiano"
     ]
   },
   {
-    "label": "The trade",
-    "section": "The trade",
+    "label": "O trade-off",
+    "section": "O trade-off",
     "subgoals": [
-      "Match divergence to the set",
-      "Avoid an implicit subproblem",
-      "Treat the divergence as a model choice"
+      "Ajustar a divergência ao conjunto",
+      "Evitar um subproblema implícito",
+      "Tratar a divergência como escolha de modelo"
     ]
   }
 ]

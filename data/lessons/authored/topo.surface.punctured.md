@@ -1,21 +1,21 @@
-# Punctured surfaces
+# Superfícies perfuradas
 
-Removing points from a surface changes its homotopy type and its Euler characteristic. A punctured surface deformation retracts onto a graph, so its homology is computable by counting.
+Remover pontos de uma superfície altera seu tipo de homotopia e sua característica de Euler. Uma superfície perfurada se retrai por deformação sobre um grafo, de modo que sua homologia é calculável por contagem.
 
-## Euler characteristic
+## Característica de Euler
 
-Removing \(p\) points from a closed orientable surface of genus \(g\) gives \(\chi = 2 - 2g - p\). Each puncture is an open disc removed, and the Euler characteristic falls by one.
+Remover \(p\) pontos de uma superfície fechada orientável de gênero \(g\) dá \(\chi = 2 - 2g - p\). Cada punctura é um disco aberto removido, e a característica de Euler cai de uma unidade.
 
-## First Betti number
+## Primeiro número de Betti
 
-A surface of genus \(g\) with \(p \ge 1\) punctures has \(b_1 = 2g + p - 1\). The punctures add independent loops, which is why a plane with \(p\) punctures has first Betti number \(p - 1\).
+Uma superfície de gênero \(g\) com \(p \ge 1\) puncturas tem \(b_1 = 2g + p - 1\). As puncturas acrescentam laços independentes, e é por isso que um plano com \(p\) puncturas tem primeiro número de Betti \(p - 1\).
 
-## The plane
+## O plano
 
-The plane has \(\chi = 1\). Removing \(p\) points gives \(\chi = 1 - p\), and the complement retracts onto a wedge of \(p\) circles when \(p \ge 1\).
+O plano tem \(\chi = 1\). Remover \(p\) pontos dá \(\chi = 1 - p\), e o complementar se retrai sobre um buquê de \(p\) circunferências quando \(p \ge 1\).
 
-To check your understanding, subtract one per puncture, add twice the genus and the punctures and start from one.
+Para verificar seu entendimento, subtraia um por punctura, some o dobro do gênero e as puncturas e comece a partir de um.
 
-Punctures trade two-dimensional cells for one-dimensional loops.
+As puncturas trocam células bidimensionais por laços unidimensionais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

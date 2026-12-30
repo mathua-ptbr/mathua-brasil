@@ -1,29 +1,29 @@
 [
   {
-    "label": "Retarded time and light-cone causal delay",
-    "section": "Retarded time and light-cone causal delay",
+    "label": "Tempo retardado e atraso causal do cone de luz",
+    "section": "Tempo retardado e atraso causal no cone de luz",
     "subgoals": [
-      "Compute causal signal delay R/c and retarded time t_r = t - R/c",
-      "Determine whether an observation event lies inside, on or outside a source's future light cone",
-      "Explain why physical causality selects retarded over advanced wave solutions"
+      "Calcular o atraso causal do sinal R/c e o tempo retardado t_r = t - R/c",
+      "Determinar se um evento de observação está dentro, sobre ou fora do cone de luz futuro de uma fonte",
+      "Explicar por que a causalidade física seleciona as soluções de onda retardadas em vez das avançadas"
     ]
   },
   {
-    "label": "Retarded scalar potential of a time-varying source",
-    "section": "Retarded scalar potential of a time-varying source",
+    "label": "Potencial escalar retardado de uma fonte variável no tempo",
+    "section": "Potencial escalar retardado de uma fonte variável no tempo",
     "subgoals": [
-      "Evaluate retarded scalar potential V(r, t) from source charge at retarded time t_r",
-      "Verify that retarded potentials reduce to static Coulomb potential when r/c << T",
-      "Check SI units connecting retarded charge density and separation to volts"
+      "Calcular o potencial escalar retardado V(r, t) a partir da carga da fonte no tempo retardado t_r",
+      "Verificar que os potenciais retardados se reduzem ao potencial de Coulomb estático quando r/c << T",
+      "Conferir as unidades do SI que ligam a densidade de carga retardada e a separação a volts"
     ]
   },
   {
-    "label": "Retarded vector potential and radiation-zone delay phase",
-    "section": "Retarded vector potential and radiation-zone delay phase",
+    "label": "Potencial vetorial retardado e fase de atraso na zona de radiação",
+    "section": "Potencial vetor retardado e fase de atraso na zona de radiação",
     "subgoals": [
-      "Compute propagation phase lag delta-phi = omega r / c = 2 pi r / lambda",
-      "Assess when retardation effects can be neglected via d << lambda",
-      "Recognize how differentiating t_r = t - R/c generates 1/r radiation terms"
+      "Calcular o atraso de fase de propagação delta-phi = omega r / c = 2 pi r / lambda",
+      "Avaliar quando os efeitos de retardo podem ser desprezados por meio de d << lambda",
+      "Reconhecer como a diferenciação de t_r = t - R/c gera termos de radiação 1/r"
     ]
   }
 ]

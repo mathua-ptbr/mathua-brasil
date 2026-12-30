@@ -1,39 +1,39 @@
-# Inverse Z-transform via partial fractions and residues
+# Transformada Z inversa por frações parciais e resíduos
 
-The inverse Z-transform recovers a sequence from its rational transform and region of convergence. Partial fractions decompose the rational function into first-order and repeated-pole terms whose causal inverses are known geometric sequences. Equivalently, residues of $X(z)z^{n-1}$ enumerate the coefficients inside a contour chosen in the region of convergence.
+A transformada Z inversa recupera uma sequência a partir de sua transformada racional e da região de convergência. As frações parciais decompõem a função racional em termos de primeira ordem e de polos repetidos cujas inversas causais são sequências geométricas conhecidas. De modo equivalente, os resíduos de $X(z)z^{n-1}$ enumeram os coeficientes dentro de um contorno escolhido na região de convergência.
 
-## Definition
+## Definição
 
-For a rational $X(z)$ with region of convergence chosen as an annulus, the inverse Z-transform is $x[n]=\frac{1}{2\pi j}\oint_C X(z)z^{n-1}\,dz$ where $C$ is a counterclockwise closed contour inside the region of convergence. The integral equals the sum of residues of $X(z)z^{n-1}$ at poles inside $C$ for the relevant $n$. For a causal region $|z|>R$, all finite poles lie inside $C$ and terms $z/(z-p)$ invert to $p^nu[n]$. A repeated pole $(z-r)^2$ in the denominator produces a polynomial factor in $n$ in the inverse sequence.
+Para uma função racional $X(z)$ com região de convergência escolhida como um anel, a transformada Z inversa é $x[n]=\frac{1}{2\pi j}\oint_C X(z)z^{n-1}\,dz$, em que $C$ é um contorno fechado percorrido no sentido anti-horário dentro da região de convergência. A integral é igual à soma dos resíduos de $X(z)z^{n-1}$ nos polos dentro de $C$ para o $n$ correspondente. Para uma região causal $|z|>R$, todos os polos finitos estão dentro de $C$ e os termos $z/(z-p)$ se invertem para $p^nu[n]$. Um polo repetido $(z-r)^2$ no denominador produz um fator polinomial em $n$ na sequência inversa.
 
-## Two simple causal poles
+## Dois polos causais simples
 
-For $X(z)=\frac{Az}{(z-p)(z-q)}$ with distinct real $p,q$ and region $|z|>\max(|p|,|q|)$, partial fractions give $X(z)=\frac{A}{q-p}\left(\frac{z}{z-q}-\frac{z}{z-p}\right)$ after ordering $q>p$. Therefore $x[n]=\frac{A}{q-p}(q^n-p^n)$ for $n\ge0$. The factor $q-p$ in the denominator is essential; omitting it inflates the sequence by the separation between the poles.
+Para $X(z)=\frac{Az}{(z-p)(z-q)}$ com $p,q$ reais distintos e região $|z|>\max(|p|,|q|)$, as frações parciais dão $X(z)=\frac{A}{q-p}\left(\frac{z}{z-q}-\frac{z}{z-p}\right)$ após ordenar $q>p$. Portanto, $x[n]=\frac{A}{q-p}(q^n-p^n)$ para $n\ge0$. O fator $q-p$ no denominador é essencial; omiti-lo infla a sequência pela separação entre os polos.
 
-## Repeated poles and the n factor
+## Polos repetidos e o fator n
 
-For $X(z)=\frac{Az}{(z-r)^2}$ with region $|z|>|r|$, rewriting as $Az^{-1}/(1-rz^{-1})^2$ and expanding the squared geometric series gives $x[n]=Anr^{n-1}$ for $n\ge1$, with $x[0]=0$. The repeated pole introduces the linear factor $n$. The scaling $r^{n-1}$ rather than $r^n$ follows from the single factor of $z$ in the numerator.
+Para $X(z)=\frac{Az}{(z-r)^2}$ com região $|z|>|r|$, reescrevendo como $Az^{-1}/(1-rz^{-1})^2$ e expandindo a série geométrica ao quadrado, obtém-se $x[n]=Anr^{n-1}$ para $n\ge1$, com $x[0]=0$. O polo repetido introduz o fator linear $n$. O escalonamento $r^{n-1}$ em vez de $r^n$ decorre do único fator $z$ no numerador.
 
-## Residue coefficients and partial fractions
+## Coeficientes por resíduos e frações parciais
 
-For $X(z)=\frac{A}{(z-p)(z-q)}$ with $p\neq q$ and causal region outside both poles, the coefficient of $z^{-n}$ for $n\ge1$ is the residue sum $x[n]=\frac{A}{p-q}(p^{n-1}-q^{n-1})$. The first nonzero sample is at $n=2$ because the numerator has no factor of $z$; the transform decays as $A/z^2$ at infinity. The same residue sum can be obtained by expanding each simple-pole partial fraction into its causal power series.
+Para $X(z)=\frac{A}{(z-p)(z-q)}$ com $p\neq q$ e região causal fora de ambos os polos, o coeficiente de $z^{-n}$ para $n\ge1$ é a soma de resíduos $x[n]=\frac{A}{p-q}(p^{n-1}-q^{n-1})$. A primeira amostra não nula está em $n=2$, pois o numerador não tem fator $z$; a transformada decai como $A/z^2$ no infinito. A mesma soma de resíduos pode ser obtida expandindo cada fração parcial de polo simples em sua série de potências causal.
 
-## Derivation
+## Dedução
 
-Write a causal partial fraction as $\frac{z}{z-p}$, expand on $|z|>|p|$ as $\frac{1}{1-pz^{-1}}=\sum_{n=0}^{\infty}p^nz^{-n}$ and read the coefficient of $z^{-n}$. For the two-pole product, clear denominators and solve for the coefficients of $z/(z-p)$ and $z/(z-q)$; the difference $q-p$ appears in the common denominator. For the repeated pole, differentiate or use the binomial series $(1-x)^{-2}=\sum_{n=1}^{\infty}nx^{n-1}$ with $x=rz^{-1}$ after factoring out $z^{-1}$. The residue integral is evaluated by closing the contour in the announced region of convergence and collecting enclosed poles.
+Escreva uma fração parcial causal como $\frac{z}{z-p}$, expanda em $|z|>|p|$ como $\frac{1}{1-pz^{-1}}=\sum_{n=0}^{\infty}p^nz^{-n}$ e leia o coeficiente de $z^{-n}$. Para o produto de dois polos, elimine os denominadores e resolva para os coeficientes de $z/(z-p)$ e $z/(z-q)$; a diferença $q-p$ aparece no denominador comum. Para o polo repetido, derive ou use a série binomial $(1-x)^{-2}=\sum_{n=1}^{\infty}nx^{n-1}$ com $x=rz^{-1}$ após colocar $z^{-1}$ em evidência. A integral de resíduos é calculada fechando o contorno na região de convergência anunciada e coletando os polos envolvidos.
 
-## Worked example
+## Exemplo resolvido
 
-For $X(z)=\frac{2z}{(z-1)(z-3)}$ with region $|z|>3$, the coefficients give $x[2]=\frac{2}{3-1}(3^2-1^2)=\frac{2}{2}(9-1)=8$. For $X(z)=\frac{8z}{(z-0.5)^2}$ with region $|z|>0.5$, the formula gives $x[3]=8\times3\times(0.5)^2=6.00$. For $X(z)=\frac{6}{(z-1)(z-2)}$ with region $|z|>2$, at $n=3$ the residue formula gives $x[3]=\frac{6}{1-2}(1^2-2^2)=18$.
+Para $X(z)=\frac{2z}{(z-1)(z-3)}$ com região $|z|>3$, os coeficientes dão $x[2]=\frac{2}{3-1}(3^2-1^2)=\frac{2}{2}(9-1)=8$. Para $X(z)=\frac{8z}{(z-0,5)^2}$ com região $|z|>0,5$, a fórmula dá $x[3]=8\times3\times(0,5)^2=6,00$. Para $X(z)=\frac{6}{(z-1)(z-2)}$ com região $|z|>2$, em $n=3$ a fórmula dos resíduos dá $x[3]=\frac{6}{1-2}(1^2-2^2)=18$.
 
-## Counterexample
+## Contraexemplo
 
-The rational expression $X(z)=z/(z-0.5)$ has two valid inverse sequences depending on its region of convergence. On $|z|>0.5$ it is the causal sequence $(0.5)^nu[n]$. On $|z|<0.5$ it is the left-sided sequence $-(0.5)^nu[-n-1]$. Choosing the wrong region produces a sequence that does not even have the same transform support, showing that partial fraction algebra alone cannot select the inverse.
+A expressão racional $X(z)=z/(z-0,5)$ tem duas sequências inversas válidas, dependendo de sua região de convergência. Em $|z|>0,5$, é a sequência causal $(0,5)^nu[n]$. Em $|z|<0,5$, é a sequência à esquerda $-(0,5)^nu[-n-1]$. Escolher a região errada produz uma sequência que sequer tem o mesmo suporte da transformada, mostrando que a álgebra das frações parciais sozinha não consegue selecionar a inversa.
 
-### Common mistake
+### Erro comum
 
-Frequent mistakes are forgetting the $z$ factor when comparing numerator forms, omitting the pole-separation denominator in two-pole partial fractions and treating a repeated pole as two independent simple poles. Also check the starting index: the same rational expression with or without a factor $z$ in the numerator shifts the first nonzero coefficient by one sample.
+Erros frequentes são esquecer o fator $z$ ao comparar formas do numerador, omitir o denominador de separação dos polos em frações parciais de dois polos e tratar um polo repetido como dois polos simples independentes. Verifique também o índice inicial: a mesma expressão racional, com ou sem um fator $z$ no numerador, desloca o primeiro coeficiente não nulo em uma amostra.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Z-transform and discrete regions of convergence and Residues and contour integration. It prepares Linear constant-coefficient difference equations and Linear-phase FIR digital filters.
+Esta aula se apoia em Transformada Z e regiões de convergência discretas e em Resíduos e integração de contorno. Ela prepara para Equações de diferenças lineares de coeficientes constantes e Filtros digitais FIR de fase linear.

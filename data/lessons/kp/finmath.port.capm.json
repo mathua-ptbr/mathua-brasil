@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of beta and the security market line",
-    "section": "Capital asset pricing model and beta: definition and assumptions",
+    "label": "Definições de beta e da linha do mercado de títulos",
+    "section": "Modelo de precificação de ativos de capital e beta: definição e hipóteses",
     "subgoals": [
-      "Define market beta as covariance with the market divided by market variance",
-      "Write the CAPM expected return equation and define Jensen alpha",
-      "State the homogeneous-belief, frictionless-market and single-period assumptions of the model"
+      "Definir o beta de mercado como a covariância com o mercado dividida pela variância do mercado",
+      "Escrever a equação do retorno esperado do CAPM e definir o alfa de Jensen",
+      "Enunciar as hipóteses do modelo de crenças homogêneas, mercado sem fricções e período único"
     ]
   },
   {
-    "label": "Equilibrium derivation",
-    "section": "Capital asset pricing model and beta: derivation and core formulas",
+    "label": "Dedução de equilíbrio",
+    "section": "Modelo de precificação de ativos de capital e beta: dedução e fórmulas centrais",
     "subgoals": [
-      "Apply the tangency first-order condition to an arbitrary asset and to the market portfolio",
-      "Divide the two expected excess return equations to eliminate the price of risk and derive CAPM",
-      "Explain why beta captures systematic risk rather than total volatility"
+      "Aplicar a condição de primeira ordem de tangência a um ativo arbitrário e à carteira de mercado",
+      "Dividir as duas equações de retorno excedente esperado para eliminar o preço do risco e deduzir o CAPM",
+      "Explicar por que o beta captura o risco sistemático em vez da volatilidade total"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Capital asset pricing model and beta: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Modelo de precificação de ativos de capital e beta: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute CAPM required return and Jensen alpha for a stock with given beta and realized return",
-      "Check the beta zero and beta one boundary cases on the security market line",
-      "Construct a high-volatility zero-beta asset that earns only the risk-free rate"
+      "Calcular o retorno exigido pelo CAPM e o alfa de Jensen para uma ação com beta e retorno realizado dados",
+      "Verificar os casos-limite de beta zero e beta um na linha do mercado de títulos",
+      "Construir um ativo de beta zero com alta volatilidade que rende apenas a taxa livre de risco"
     ]
   }
 ]

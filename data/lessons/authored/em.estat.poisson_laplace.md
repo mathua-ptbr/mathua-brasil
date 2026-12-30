@@ -1,56 +1,56 @@
-# Poisson and Laplace equations in electrostatics
+# Equações de Poisson e de Laplace em eletrostática
 
-In real electrostatic engineering, charge distributions on conductors are rarely known beforehand; instead, we know the voltages held on metallic boundaries and want to determine the potential throughout the intervening space. Combining Gauss's law with the gradient relation between field and potential produces Poisson's equation, a second-order elliptic partial differential equation linking the curvature of $V$ directly to the local volume charge density. In charge-free regions it reduces to Laplace's equation, whose harmonic solutions possess remarkable smoothness and cannot sustain local maxima or minima in the interior.
+Na engenharia eletrostática real, as distribuições de carga em condutores raramente são conhecidas de antemão; em vez disso, conhecemos as tensões mantidas em fronteiras metálicas e queremos determinar o potencial em todo o espaço intermediário. Combinar a lei de Gauss com a relação de gradiente entre campo e potencial produz a equação de Poisson, uma equação diferencial parcial elíptica de segunda ordem que liga a curvatura de $V$ diretamente à densidade volumétrica de carga local. Em regiões sem carga, ela se reduz à equação de Laplace, cujas soluções harmônicas possuem suavidade notável e não podem sustentar máximos ou mínimos locais no interior.
 
-## Charge density from a polynomial potential via Poisson's equation
+## Densidade de carga a partir de um potencial polinomial via equação de Poisson
 
-Given an explicit potential $V(x, y, z)$ in a region, Poisson's equation $\nabla^2 V = -\rho/\varepsilon_0$ acts in reverse to determine the volume charge density required to sustain it:
+Dado um potencial explícito $V(x, y, z)$ em uma região, a equação de Poisson $\nabla^2 V = -\rho/\varepsilon_0$ atua de forma inversa para determinar a densidade volumétrica de carga necessária para sustentá-lo:
 $$\rho(x, y, z) = -\varepsilon_0 \left(\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}\right).$$
-Positive charge density makes the Laplacian negative (concave-down potential peak), whereas negative charge density produces positive curvature.
+Densidade de carga positiva torna o laplaciano negativo (pico de potencial com concavidade para baixo), enquanto densidade de carga negativa produz curvatura positiva.
 
-## One-dimensional Laplace solution between parallel plates
+## Solução unidimensional de Laplace entre placas paralelas
 
-When potential varies along a single coordinate $x$ in a charge-free gap between parallel conducting plates at $x = 0$ (potential $V_1$) and $x = d$ (potential $V_2$), Laplace's equation simplifies to $d^2 V/dx^2 = 0$. Integrating twice gives the linear profile
+Quando o potencial varia ao longo de uma única coordenada $x$ em uma região sem carga entre placas condutoras paralelas em $x = 0$ (potencial $V_1$) e $x = d$ (potencial $V_2$), a equação de Laplace se simplifica para $d^2 V/dx^2 = 0$. Integrando duas vezes, obtém-se o perfil linear
 $$V(x) = V_1 + \frac{V_2 - V_1}{d}\,x,$$
-which corresponds to a constant electric field $E_x = -(V_2 - V_1)/d$ across the gap.
+que corresponde a um campo elétrico constante $E_x = -(V_2 - V_1)/d$ ao longo da região entre as placas.
 
-## Harmonicity check and coefficient balancing in two dimensions
+## Verificação de harmonicidade e balanceamento de coeficientes em duas dimensões
 
-A two-dimensional potential $V(x, y)$ in a charge-free region must satisfy Laplace's equation $\partial^2 V/\partial x^2 + \partial^2 V/\partial y^2 = 0$. For a quadratic form $V(x, y) = a x^2 + b y^2 + c x y + d x + e y + f$, computing second derivatives gives $\nabla^2 V = 2a + 2b$. Therefore the potential is harmonic if and only if $b = -a$, producing saddle-shaped equipotentials (the geometry of a quadrupole ion trap) rather than bowls or peaks.
+Um potencial bidimensional $V(x, y)$ em uma região sem carga deve satisfazer a equação de Laplace $\partial^2 V/\partial x^2 + \partial^2 V/\partial y^2 = 0$. Para uma forma quadrática $V(x, y) = a x^2 + b y^2 + c x y + d x + e y + f$, calcular as derivadas segundas fornece $\nabla^2 V = 2a + 2b$. Portanto, o potencial é harmônico se e somente se $b = -a$, produzindo equipotenciais em forma de sela (a geometria de uma armadilha de íons quadrupolar) em vez de tigelas ou picos.
 
-## Definition
+## Definição
 
-Poisson's equation in electrostatics is
+A equação de Poisson em eletrostática é
 $$\nabla^2 V = -\frac{\rho}{\varepsilon_0},$$
-where $\nabla^2 = \nabla \cdot \nabla$ is the scalar Laplacian operator (SI unit $\text{m}^{-2}$), $V$ is electric potential ($\text{V}$), $\rho$ is volume charge density ($\text{C/m}^3$, dimension $\text{I}\cdot\text{T}\cdot\text{L}^{-3}$) and $\varepsilon_0$ is vacuum permittivity. Where $\rho = 0$, this reduces to Laplace's equation $\nabla^2 V = 0$. In spherical symmetry depending only on $r$, $\nabla^2 V = \frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{dV}{dr}\right)$; in cylindrical symmetry depending only on $s$, $\nabla^2 V = \frac{1}{s}\frac{d}{ds}\left(s\frac{dV}{ds}\right)$.
+onde $\nabla^2 = \nabla \cdot \nabla$ é o operador laplaciano escalar (unidade SI $\text{m}^{-2}$), $V$ é o potencial elétrico ($\text{V}$), $\rho$ é a densidade volumétrica de carga ($\text{C/m}^3$, dimensão $\text{I}\cdot\text{T}\cdot\text{L}^{-3}$) e $\varepsilon_0$ é a permissividade do vácuo. Onde $\rho = 0$, isso se reduz à equação de Laplace $\nabla^2 V = 0$. Em simetria esférica dependendo apenas de $r$, $\nabla^2 V = \frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{dV}{dr}\right)$; em simetria cilíndrica dependendo apenas de $s$, $\nabla^2 V = \frac{1}{s}\frac{d}{ds}\left(s\frac{dV}{ds}\right)$.
 
-## Derivation
+## Dedução
 
-Start from the differential form of Gauss's law ($\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$) together with the conservative electrostatic relation $\mathbf{E} = -\nabla V$ guaranteed by $\nabla \times \mathbf{E} = \mathbf{0}$. Substituting $\mathbf{E} = -\nabla V$ into Gauss's law gives
+Comece pela forma diferencial da lei de Gauss ($\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$) juntamente com a relação eletrostática conservativa $\mathbf{E} = -\nabla V$ garantida por $\nabla \times \mathbf{E} = \mathbf{0}$. Substituindo $\mathbf{E} = -\nabla V$ na lei de Gauss, obtém-se
 $$\nabla \cdot (-\nabla V) = \frac{\rho}{\varepsilon_0} \implies \nabla^2 V = -\frac{\rho}{\varepsilon_0}.$$
-In Cartesian coordinates, expanding the divergence of the gradient yields $\partial_x^2 V + \partial_y^2 V + \partial_z^2 V = -\rho/\varepsilon_0$. Setting $\rho = 0$ in source-free space immediately produces Laplace's equation $\nabla^2 V = 0$. Because the Laplacian measures the difference between $V(\mathbf{r})$ and its average on an infinitesimal surrounding sphere, $\nabla^2 V = 0$ forces every interior point to equal the average of its neighbors, forbidding strict interior extrema (Earnshaw's theorem).
+Em coordenadas cartesianas, expandir o divergente do gradiente fornece $\partial_x^2 V + \partial_y^2 V + \partial_z^2 V = -\rho/\varepsilon_0$. Fazendo $\rho = 0$ no espaço sem fontes, obtém-se imediatamente a equação de Laplace $\nabla^2 V = 0$. Como o laplaciano mede a diferença entre $V(\mathbf{r})$ e sua média em uma esfera infinitesimal ao redor, $\nabla^2 V = 0$ força cada ponto interior a ser igual à média de seus vizinhos, proibindo extremos estritos no interior (teorema de Earnshaw).
 
-## Worked example
+## Exemplo resolvido
 
-Inside a semiconductor depletion layer of width $d$, the electrostatic potential is $V(x, y) = 400 x^2 - 150 y^2 + 60 xy$ (volts, with $x, y$ in meters). Compute $\nabla^2 V$ and the corresponding charge density $\rho/\varepsilon_0$ in $\text{V/m}^2$.
+Dentro de uma camada de depleção de um semicondutor de largura $d$, o potencial eletrostático é $V(x, y) = 400 x^2 - 150 y^2 + 60 xy$ (volts, com $x, y$ em metros). Calcule $\nabla^2 V$ e a densidade de carga correspondente $\rho/\varepsilon_0$ em $\text{V/m}^2$.
 
-1. Differentiate twice in each coordinate:
+1. Derive duas vezes em cada coordenada:
 $$\frac{\partial^2 V}{\partial x^2} = 800\text{ V/m}^2, \qquad \frac{\partial^2 V}{\partial y^2} = -300\text{ V/m}^2, \qquad \frac{\partial^2 V}{\partial z^2} = 0.$$
-2. Sum to obtain the Laplacian:
+2. Some para obter o laplaciano:
 $$\nabla^2 V = 800 - 300 = 500\text{ V/m}^2.$$
-3. Apply Poisson's equation $\rho/\varepsilon_0 = -\nabla^2 V = -500\text{ V/m}^2$, so $\rho = -500\varepsilon_0 \approx -4.43\text{ nC/m}^3$.
-Unit check: $\varepsilon_0 \nabla^2 V$ has units $(\text{C}^2/(\text{N}\cdot\text{m}^2))(\text{N}\cdot\text{m}/(\text{C}\cdot\text{m}^2)) = \text{C/m}^3$.
+3. Aplique a equação de Poisson $\rho/\varepsilon_0 = -\nabla^2 V = -500\text{ V/m}^2$, logo $\rho = -500\varepsilon_0 \approx -4,43\text{ nC/m}^3$.
+Verificação de unidades: $\varepsilon_0 \nabla^2 V$ tem unidades $(\text{C}^2/(\text{N}\cdot\text{m}^2))(\text{N}\cdot\text{m}/(\text{C}\cdot\text{m}^2)) = \text{C/m}^3$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Zero charge limit ($\rho \to 0$):** Poisson's equation continuously reduces to Laplace's equation, and any non-zero Laplacian indicates space charge must exist in that region.
-- **Curvilinear coordinate pitfall:** In cylindrical or spherical coordinates, $d^2 V/dr^2 = 0$ is NOT Laplace's equation; one must include the metric factors giving $V(s) = A\ln s + B$ (cylindrical) and $V(r) = A/r + B$ (spherical).
-- **Static regime:** At high frequencies where displacement current matters, the scalar potential satisfies the inhomogeneous wave equation $\nabla^2 V - \frac{1}{c^2}\frac{\partial^2 V}{\partial t^2} = -\rho/\varepsilon_0$ (in Lorenz gauge) rather than Poisson's equation.
+- **Limite de carga nula ($\rho \to 0$):** a equação de Poisson se reduz continuamente à equação de Laplace, e qualquer laplaciano não nulo indica que deve existir carga espacial naquela região.
+- **Armadilha das coordenadas curvilíneas:** em coordenadas cilíndricas ou esféricas, $d^2 V/dr^2 = 0$ NÃO é a equação de Laplace; é preciso incluir os fatores métricos que fornecem $V(s) = A\ln s + B$ (cilíndrica) e $V(r) = A/r + B$ (esférica).
+- **Regime estático:** em altas frequências, onde a corrente de deslocamento importa, o potencial escalar satisfaz a equação de onda não homogênea $\nabla^2 V - \frac{1}{c^2}\frac{\partial^2 V}{\partial t^2} = -\rho/\varepsilon_0$ (no gauge de Lorenz) em vez da equação de Poisson.
 
-### Common mistake
+### Erro comum
 
-Writing $\nabla^2 V = +\rho/\varepsilon_0$ without the minus sign, or applying the one-dimensional Cartesian formula $d^2 V/dr^2 = 0$ to spherical or cylindrical coaxial geometries instead of using the full curvilinear Laplacian.
+Escrever $\nabla^2 V = +\rho/\varepsilon_0$ sem o sinal de menos, ou aplicar a fórmula cartesiana unidimensional $d^2 V/dr^2 = 0$ a geometrias esféricas ou cilíndricas coaxiais em vez de usar o laplaciano curvilíneo completo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Gauss's law for electric flux, Electric potential and conservative electrostatic fields and Laplace equation. It provides the foundation for Uniqueness theorems for electrostatic potentials.
+Esta aula se baseia na lei de Gauss para o fluxo elétrico, em Potencial elétrico e campos eletrostáticos conservativos e na equação de Laplace. Ela fornece a base para os Teoremas de unicidade para potenciais eletrostáticos.

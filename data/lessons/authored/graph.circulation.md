@@ -1,21 +1,21 @@
-# Circulations
+# Circulações
 
-A circulation is a flow with no source and no sink. Every vertex conserves flow, and the feasible circulations form a cone.
+Uma circulação é um fluxo sem fonte e sem sumidouro. Todo vértice conserva o fluxo, e as circulações viáveis formam um cone.
 
-## Conservation
+## Conservação
 
-At every vertex the inflow equals the outflow. A circulation can carry flow around a cycle without any external supply, and the zero flow is always feasible.
+Em todo vértice, a vazão de entrada é igual à vazão de saída. Uma circulação pode transportar fluxo ao longo de um ciclo sem qualquer suprimento externo, e o fluxo nulo é sempre viável.
 
-## Lower bounds
+## Limites inferiores
 
-With lower bounds \(l_e\) and upper bounds \(u_e\), a feasible circulation exists exactly when every cut has enough capacity to absorb the lower bounds crossing it. Subtracting the lower bounds turns the question into an ordinary flow feasibility problem.
+Com limites inferiores \(l_e\) e limites superiores \(u_e\), uma circulação viável existe exatamente quando todo corte tem capacidade suficiente para absorver os limites inferiores que o atravessam. Subtrair os limites inferiores transforma a questão em um problema comum de viabilidade de fluxo.
 
-## Cycle decomposition
+## Decomposição em ciclos
 
-Every circulation decomposes into flows around simple cycles. The decomposition is not unique, but the total flow on any cut is fixed by the circulation.
+Toda circulação se decompõe em fluxos ao longo de ciclos simples. A decomposição não é única, mas o fluxo total em qualquer corte é fixado pela circulação.
 
-To check your understanding, balance inflow and outflow, subtract the lower bounds and find a positive cycle.
+Para verificar seu entendimento, equilibre a vazão de entrada e a de saída, subtraia os limites inferiores e encontre um ciclo positivo.
 
-Remove the source and sink, and what remains is a flow that only moves in loops.
+Remova a fonte e o sumidouro, e o que resta é um fluxo que só se move em laços.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

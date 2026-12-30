@@ -1,15 +1,15 @@
-# Gaussian Elimination
+# Eliminação de Gauss
 
-**Gaussian elimination:** solve a linear system by using each equation to eliminate one unknown from the equations below it, then back-substitute.
+**Eliminação de Gauss:** resolver um sistema linear usando cada equação para eliminar uma incógnita das equações abaixo dela e, em seguida, fazer a substituição regressiva.
 
-## Clearing below the pivot
+## Zerando abaixo do pivô
 
-Elimination takes the first unknown and uses the first equation as a pivot to remove it from every equation below. The same is then done for the second unknown with the second equation, and so on, until the system is upper triangular. Each step subtracts a multiple of the pivot row, chosen so that the target entry becomes zero.
+A eliminação toma a primeira incógnita e usa a primeira equação como pivô para removê-la de todas as equações abaixo. O mesmo é feito então para a segunda incógnita com a segunda equação, e assim por diante, até que o sistema fique na forma triangular superior. Cada passo subtrai um múltiplo da linha do pivô, escolhido de modo que a entrada alvo se torne zero.
 
-## Worked: a two-by-two system
+## Resolvido: um sistema dois por dois
 
-For the system with coefficients two and one in the first row and one and three in the second, the pivot is two. Subtracting half the first row from the second removes the first unknown and leaves a single equation for the second, giving it the value three. Back-substitution then gives the first unknown the value one.
+Para o sistema com coeficientes dois e um na primeira linha e um e três na segunda, o pivô é dois. Subtraindo metade da primeira linha da segunda, remove-se a primeira incógnita e resta uma única equação para a segunda, dando a ela o valor três. A substituição regressiva então dá à primeira incógnita o valor um.
 
-## Cost and the back substitution
+## Custo e a substituição regressiva
 
-Elimination on n equations costs about one third of n cubed operations, and back-substitution costs about one half of n squared, so the elimination dominates for large systems. The method is direct: it finishes in a fixed number of steps rather than iterating. Its accuracy depends on the size of the pivots, which is why pivoting matters.
+A eliminação em n equações custa cerca de um terço de n ao cubo operações, e a substituição regressiva custa cerca de metade de n ao quadrado, de modo que a eliminação domina para sistemas grandes. O método é direto: termina em um número fixo de passos em vez de iterar. Sua precisão depende do tamanho dos pivôs, e é por isso que o pivoteamento é importante.

@@ -1,55 +1,55 @@
-# Conduction, convection and thermal diffusion
+# Condução, convecção e difusão térmica
 
-Classical equilibrium thermodynamics tells us how much heat must flow between two reservoirs, but it never says how *fast* energy moves. Heat transfer bridges equilibrium laws with transport dynamics: conduction carries energy via microscopic collisions and lattice vibrations down a temperature gradient, convection couples conduction to bulk fluid motion and transient thermal diffusion governs how quickly temperature profiles equilibrate inside a body. These continuum laws hold whenever length scales far exceed the microscopic mean free path.
+A termodinâmica clássica de equilíbrio nos diz quanto calor deve fluir entre dois reservatórios, mas nunca diz quão *rápido* a energia se move. A transferência de calor faz a ponte entre as leis de equilíbrio e a dinâmica de transporte: a condução transporta energia por meio de colisões microscópicas e vibrações da rede ao longo de um gradiente de temperatura, a convecção acopla a condução ao movimento macroscópico do fluido e a difusão térmica transiente governa a rapidez com que os perfis de temperatura se equilibram no interior de um corpo. Essas leis de meio contínuo valem sempre que as escalas de comprimento forem muito maiores que o caminho livre médio microscópico.
 
-## Steady-state Fourier conduction and thermal resistance
+## Condução de Fourier em regime estacionário e resistência térmica
 
-Fourier's law states that conductive heat flux is proportional to the negative temperature gradient: $\mathbf{q} = -k \nabla T$. For steady one-dimensional conduction across a slab of thickness $L$, cross-sectional area $A$ and thermal conductivity $k$, the heat current $\dot{Q}$ is
+A lei de Fourier afirma que o fluxo de calor por condução é proporcional ao negativo do gradiente de temperatura: $\mathbf{q} = -k \nabla T$. Para condução unidimensional estacionária através de uma placa de espessura $L$, área de seção transversal $A$ e condutividade térmica $k$, a corrente de calor $\dot{Q}$ é
 $$\dot{Q} = \frac{k A (T_1 - T_2)}{L} = \frac{T_1 - T_2}{R_{\text{th}}}, \qquad R_{\text{th}} = \frac{L}{k A}.$$
-Just like electrical resistors, slabs in series share the same heat current $\dot{Q}$ and have additive thermal resistances $R_{\text{tot}} = \sum_i R_i$.
+Assim como os resistores elétricos, placas em série compartilham a mesma corrente de calor $\dot{Q}$ e têm resistências térmicas aditivas $R_{\text{tot}} = \sum_i R_i$.
 
-## Newtonian convective cooling
+## Resfriamento convectivo newtoniano
 
-When a fluid at bulk ambient temperature $T_\infty$ flows past a solid surface at temperature $T_s$, convective heat transfer is modeled by **Newton's law of cooling**:
+Quando um fluido à temperatura ambiente de bulk $T_\infty$ escoa sobre uma superfície sólida à temperatura $T_s$, a transferência de calor por convecção é modelada pela **lei do resfriamento de Newton**:
 $$\dot{Q} = h A (T_s - T_\infty), \qquad R_{\text{conv}} = \frac{1}{h A},$$
-where $h$ is the convective heat transfer coefficient. Series combinations of wall conduction and surface convection add resistances: $R_{\text{tot}} = R_{\text{cond}} + R_{\text{conv}}$.
+em que $h$ é o coeficiente de transferência de calor por convecção. Combinações em série de condução na parede e convecção na superfície somam resistências: $R_{\text{tot}} = R_{\text{cond}} + R_{\text{conv}}$.
 
-## Thermal diffusivity and diffusion timescale
+## Difusividade térmica e escala de tempo de difusão
 
-Combining Fourier's law with local energy conservation yields the heat diffusion equation $\partial T/\partial t = \alpha \nabla^2 T$, where the **thermal diffusivity** is
+Combinando a lei de Fourier com a conservação local de energia, obtém-se a equação de difusão do calor $\partial T/\partial t = \alpha \nabla^2 T$, em que a **difusividade térmica** é
 $$\alpha = \frac{k}{\rho c_p}.$$
-Dimensional scaling gives the characteristic time for heat to diffuse across distance $L$ as $\tau \sim L^2 / \alpha$, so penetration depth grows as $\sqrt{\alpha t}$.
+A análise dimensional fornece o tempo característico para o calor se difundir ao longo de uma distância $L$ como $\tau \sim L^2 / \alpha$, de modo que a profundidade de penetração cresce como $\sqrt{\alpha t}$.
 
-## Definition
+## Definição
 
-**Heat current** $\dot{Q} = dQ/dt$ has SI unit watt ($\text{W} = \text{J/s}$; dimension $\text{M L}^2\text{T}^{-3}$). **Thermal conductivity** $k$ has units $\text{W/(m}\cdot\text{K)}$, **convective coefficient** $h$ has units $\text{W/(m}^2\cdot\text{K)}$, **thermal resistance** $R_{\text{th}}$ has units $\text{K/W}$ and **thermal diffusivity** $\alpha$ has units $\text{m}^2/\text{s}$ (dimension $\text{L}^2\text{T}^{-1}$), where $\rho$ is mass density ($\text{kg/m}^3$) and $c_p$ is specific heat ($\text{J/(kg}\cdot\text{K)}$).
+A **corrente de calor** $\dot{Q} = dQ/dt$ tem unidade SI watt ($\text{W} = \text{J/s}$; dimensão $\text{M L}^2\text{T}^{-3}$). A **condutividade térmica** $k$ tem unidades $\text{W/(m}\cdot\text{K)}$, o **coeficiente convectivo** $h$ tem unidades $\text{W/(m}^2\cdot\text{K)}$, a **resistência térmica** $R_{\text{th}}$ tem unidades $\text{K/W}$ e a **difusividade térmica** $\alpha$ tem unidades $\text{m}^2/\text{s}$ (dimensão $\text{L}^2\text{T}^{-1}$), em que $\rho$ é a densidade de massa ($\text{kg/m}^3$) e $c_p$ é o calor específico ($\text{J/(kg}\cdot\text{K)}$).
 
-## Derivation
+## Dedução
 
-Consider a thin slice of solid of area $A$ and thickness $\Delta x$ along the $x$-axis with no internal heat sources. The net rate of heat entering the slice is $\dot{Q}(x) - \dot{Q}(x + \Delta x) \approx -A(\partial q_x/\partial x)\Delta x$. By the first law at constant pressure, this net heat inflow raises the slice's thermal energy at rate $(\rho A \Delta x) c_p (\partial T / \partial t)$. Substituting Fourier's law $q_x = -k (\partial T / \partial x)$ for constant $k$ yields
+Considere uma fatia fina de sólido de área $A$ e espessura $\Delta x$ ao longo do eixo $x$, sem fontes internas de calor. A taxa líquida de calor que entra na fatia é $\dot{Q}(x) - \dot{Q}(x + \Delta x) \approx -A(\partial q_x/\partial x)\Delta x$. Pela primeira lei a pressão constante, esse influxo líquido de calor eleva a energia térmica da fatia à taxa $(\rho A \Delta x) c_p (\partial T / \partial t)$. Substituindo a lei de Fourier $q_x = -k (\partial T / \partial x)$ para $k$ constante, obtém-se
 $$\rho c_p \frac{\partial T}{\partial t} = k \frac{\partial^2 T}{\partial x^2} \implies \frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial x^2}, \qquad \alpha = \frac{k}{\rho c_p}.$$
-In steady state ($\partial T/\partial t = 0$), $\partial^2 T/\partial x^2 = 0$, so $T(x)$ is linear across a uniform slab and $\dot{Q} = k A (T_1 - T_2)/L$.
+No regime estacionário ($\partial T/\partial t = 0$), $\partial^2 T/\partial x^2 = 0$, de modo que $T(x)$ é linear ao longo de uma placa uniforme e $\dot{Q} = k A (T_1 - T_2)/L$.
 
-## Worked example
+## Exemplo resolvido
 
-An aluminum plate of thickness $L = 0.020\text{ m}$ and area $A = 0.50\text{ m}^2$ has thermal conductivity $k = 200\text{ W/(m}\cdot\text{K)}$, density $\rho = 2700\text{ kg/m}^3$ and specific heat $c_p = 900\text{ J/(kg}\cdot\text{K)}$. If its faces are held at $T_1 = 350\text{ K}$ and $T_2 = 310\text{ K}$, find the steady heat current $\dot{Q}$ and the thermal diffusion timescale $\tau = L^2/\alpha$.
+Uma placa de alumínio de espessura $L = 0,020\text{ m}$ e área $A = 0,50\text{ m}^2$ tem condutividade térmica $k = 200\text{ W/(m}\cdot\text{K)}$, densidade $\rho = 2700\text{ kg/m}^3$ e calor específico $c_p = 900\text{ J/(kg}\cdot\text{K)}$. Se suas faces são mantidas a $T_1 = 350\text{ K}$ e $T_2 = 310\text{ K}$, determine a corrente de calor estacionária $\dot{Q}$ e a escala de tempo de difusão térmica $\tau = L^2/\alpha$.
 
-For steady conduction,
-$$\dot{Q} = \frac{k A (T_1 - T_2)}{L} = \frac{200 \times 0.50 \times (350 - 310)}{0.020} = \frac{4000}{0.020} = 2.00 \times 10^5\text{ W}.$$
-The thermal diffusivity is
-$$\alpha = \frac{k}{\rho c_p} = \frac{200}{2700 \times 900} = 8.23 \times 10^{-5}\text{ m}^2/\text{s}.$$
-Thus the diffusion timescale across $L = 0.020\text{ m}$ is
-$$\tau = \frac{L^2}{\alpha} = \frac{(0.020)^2}{8.23 \times 10^{-5}} = 4.86\text{ s}.$$
-Dimensional check: $[\text{W/(m}\cdot\text{K)}]/[(\text{kg/m}^3)(\text{J/(kg}\cdot\text{K)})] = \text{m}^2/\text{s}$, so $\text{m}^2/(\text{m}^2/\text{s}) = \text{s}$.
+Para condução estacionária,
+$$\dot{Q} = \frac{k A (T_1 - T_2)}{L} = \frac{200 \times 0,50 \times (350 - 310)}{0,020} = \frac{4000}{0,020} = 2,00 \times 10^5\text{ W}.$$
+A difusividade térmica é
+$$\alpha = \frac{k}{\rho c_p} = \frac{200}{2700 \times 900} = 8,23 \times 10^{-5}\text{ m}^2/\text{s}.$$
+Assim, a escala de tempo de difusão ao longo de $L = 0,020\text{ m}$ é
+$$\tau = \frac{L^2}{\alpha} = \frac{(0,020)^2}{8,23 \times 10^{-5}} = 4,86\text{ s}.$$
+Verificação dimensional: $[\text{W/(m}\cdot\text{K)}]/[(\text{kg/m}^3)(\text{J/(kg}\cdot\text{K)})] = \text{m}^2/\text{s}$, logo $\text{m}^2/(\text{m}^2/\text{s}) = \text{s}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In the steady-state limit $t \gg L^2/\alpha$, transient temperature curvature decays exponentially and Fourier's linear resistance formula holds. In the thin-wall or high-conductivity limit ($L/k \ll 1/h$, small Biot number $\text{Bi} = hL/k \ll 1$), internal conduction resistance is negligible and the solid cools as a spatially uniform lumped body. At high temperatures or in vacuum, thermal radiation ($\propto T^4$) becomes essential alongside conduction and convection.
+No limite estacionário $t \gg L^2/\alpha$, a curvatura transiente da temperatura decai exponencialmente e a fórmula linear de resistência de Fourier vale. No limite de parede fina ou alta condutividade ($L/k \ll 1/h$, número de Biot pequeno $\text{Bi} = hL/k \ll 1$), a resistência de condução interna é desprezível e o sólido resfria como um corpo concentrado espacialmente uniforme. Em altas temperaturas ou no vácuo, a radiação térmica ($\propto T^4$) torna-se essencial ao lado da condução e da convecção.
 
-### Common mistake
+### Erro comum
 
-Averaging the thermal conductivities of two slabs in *series* directly as $(k_1 + k_2)/2$ gives the wrong heat current; conductivities add in parallel, whereas thermal *resistances* $L_i/(k_i A)$ add in series, meaning an insulating layer with small $k$ dominates the total resistance.
+Fazer a média das condutividades térmicas de duas placas em *série* diretamente como $(k_1 + k_2)/2$ fornece a corrente de calor errada; as condutividades se somam em paralelo, enquanto as *resistências* térmicas $L_i/(k_i A)$ se somam em série, o que significa que uma camada isolante com $k$ pequeno domina a resistência total.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Heat, internal energy and the first law and Heat equation and separation of variables.
+Esta aula se baseia em Calor, energia interna e a primeira lei e Equação do calor e separação de variáveis.

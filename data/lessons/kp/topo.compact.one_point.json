@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the line closes into a circle",
-    "section": "Worked: the line closes into a circle",
+    "label": "Resolvido: a reta se fecha em um círculo",
+    "section": "Resolvido: a reta se fecha em uma circunferência",
     "subgoals": [
-      "Identify the compact sets of R",
-      "Trap infinity between both tails",
-      "Match the result against the circle"
+      "Identificar os conjuntos compactos de R",
+      "Prender o infinito entre as duas caudas",
+      "Comparar o resultado com o círculo"
     ]
   },
   {
-    "label": "Worked: the plane closes into a sphere",
-    "section": "Worked: the plane closes into a sphere",
+    "label": "Resolvido: o plano se fecha em uma esfera",
+    "section": "Resolvido: o plano se fecha em uma esfera",
     "subgoals": [
-      "Complement large discs for infinity",
-      "Project stereographically",
-      "Extend continuously to the pole"
+      "Complementar discos grandes para o infinito",
+      "Projetar estereograficamente",
+      "Estender continuamente até o polo"
     ]
   },
   {
-    "label": "When compactification fails",
-    "section": "When compactification fails",
+    "label": "Quando a compactificação falha",
+    "section": "Quando a compactificação falha",
     "subgoals": [
-      "Search Q for a compact neighbourhood",
-      "Show infinity cannot be separated",
-      "Conclude local compactness is required"
+      "Procurar em Q uma vizinhança compacta",
+      "Mostrar que o infinito não pode ser separado",
+      "Concluir que a compacidade local é necessária"
     ]
   }
 ]

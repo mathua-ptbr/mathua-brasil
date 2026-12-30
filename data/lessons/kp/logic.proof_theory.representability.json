@@ -1,29 +1,29 @@
 [
   {
-    "label": "Primitive recursive functions and bounded search",
-    "section": "Primitive recursive functions and bounded search",
+    "label": "Funções recursivas primitivas e busca limitada",
+    "section": "Funções recursivas primitivas e busca limitada",
     "subgoals": [
-      "Build addition, multiplication and truncated subtraction from the initial functions by primitive recursion",
-      "Decide whether a predicate is primitive recursive using closure under bounded quantification and minimization",
-      "Evaluate a primitive recursive function or nested loop count from its recursive equations"
+      "Construir a adição, a multiplicação e a subtração truncada a partir das funções iniciais por recursão primitiva",
+      "Decidir se um predicado é recursivo primitivo usando fechamento sob quantificação limitada e minimização",
+      "Calcular o valor de uma função recursiva primitiva ou a contagem de laços aninhados a partir de suas equações recursivas"
     ]
   },
   {
-    "label": "Arithmetization and the beta-function",
-    "section": "Arithmetization and the $\\beta$-function",
+    "label": "Aritmetização e a função beta",
+    "section": "Aritmetização e a função $\\beta$",
     "subgoals": [
-      "Use the Chinese remainder theorem to choose moduli for encoding a finite sequence by the beta-function",
-      "Verify beta(a,b,i) recovers the chosen sequence entries and explain why the moduli must be pairwise coprime",
-      "Compute beta-decoding values and explain how bounded existential formulas express computation histories"
+      "Usar o teorema chinês dos restos para escolher módulos que codifiquem uma sequência finita pela função beta",
+      "Verificar que beta(a,b,i) recupera as entradas escolhidas da sequência e explicar por que os módulos devem ser dois a dois coprimos",
+      "Calcular valores de decodificação beta e explicar como fórmulas existenciais limitadas expressam históricos de computação"
     ]
   },
   {
-    "label": "Representability formulas and numeral correctness",
-    "section": "Representability formulas and numeral correctness",
+    "label": "Fórmulas de representabilidade e correção de numerais",
+    "section": "Fórmulas de representabilidade e correção dos numerais",
     "subgoals": [
-      "Write a Sigma-1 formula representing a recursive function via the Kleene T-predicate",
-      "Verify that the defining equivalence holds for every standard numeral tuple in Robinson arithmetic Q",
-      "Distinguish strong representability of a relation from representability of a function and prove the failure case"
+      "Escrever uma fórmula Sigma-1 que represente uma função recursiva por meio do predicado T de Kleene",
+      "Verificar que a equivalência definidora vale para toda tupla de numerais padrão na aritmética de Robinson Q",
+      "Distinguir a representabilidade forte de uma relação da representabilidade de uma função e provar o caso de falha"
     ]
   }
 ]

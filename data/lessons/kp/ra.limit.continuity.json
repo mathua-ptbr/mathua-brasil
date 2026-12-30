@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Compare the limit with the value",
-      "Remove the punctured condition",
-      "Recognise a discontinuity of the value"
+      "Comparar o limite com o valor",
+      "Remover a condição de ponto excluído",
+      "Reconhecer uma descontinuidade do valor"
     ]
   },
   {
-    "label": "The algebra of continuity",
-    "section": "The algebra of continuity",
+    "label": "A álgebra da continuidade",
+    "section": "A álgebra da continuidade",
     "subgoals": [
-      "Add and multiply continuous functions",
-      "Guard the denominator against zero",
-      "Compose continuous functions"
+      "Somar e multiplicar funções contínuas",
+      "Proteger o denominador contra zero",
+      "Compor funções contínuas"
     ]
   },
   {
-    "label": "Elementary functions",
-    "section": "Elementary functions",
+    "label": "Funções elementares",
+    "section": "Funções elementares",
     "subgoals": [
-      "Build polynomials from products and sums",
-      "Locate the rational discontinuities",
-      "State the domain of each elementary function"
+      "Construir polinômios a partir de produtos e somas",
+      "Localizar as descontinuidades racionais",
+      "Enunciar o domínio de cada função elementar"
     ]
   }
 ]

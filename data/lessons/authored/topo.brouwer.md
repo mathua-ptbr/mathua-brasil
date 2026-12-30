@@ -1,19 +1,19 @@
-# The Brouwer fixed point theorem
+# O teorema do ponto fixo de Brouwer
 
-The Brouwer fixed point theorem studies Brouwer's theorem guarantees a fixed point for a continuous self-map of a closed disk. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O teorema do ponto fixo de Brouwer estuda o teorema de Brouwer, que garante um ponto fixo para uma aplicação contínua de um disco fechado em si mesmo. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Fixed points
+## Pontos fixos
 
-Fixed points starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Pontos fixos parte dos objetos que definem o problema. Identifique o que é dado, enunciar a relação que governa a situação e verificar as hipóteses antes de substituir números.
 
-## Dimension
+## Dimensão
 
-Dimension carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Dimensão realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The open disk
+## O disco aberto
 
-The open disk interprets the result and checks it against the definition. Compare with a second example and state what the answer means in the brouwer fixed point theorem.
+O disco aberto interpreta o resultado e o confronta com a definição. Compare com um segundo exemplo e diga o que a resposta significa no teorema do ponto fixo de Brouwer.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

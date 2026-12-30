@@ -1,29 +1,29 @@
 [
   {
-    "label": "Votes",
-    "section": "Votes",
+    "label": "Votos",
+    "section": "Votos",
     "subgoals": [
-      "Identify the given information for votes.",
-      "Apply the relationship in votes.",
-      "Check the result against the original voting classifier problem."
+      "Identificar as informações dadas para votos.",
+      "Aplicar a relação em votos.",
+      "Verificar o resultado em relação ao problema original do classificador por votação."
     ]
   },
   {
-    "label": "Majority",
-    "section": "Majority",
+    "label": "Maioria",
+    "section": "Maioria",
     "subgoals": [
-      "Identify the given information for majority.",
-      "Apply the relationship in majority.",
-      "Check the result against the original voting classifier problem."
+      "Identificar as informações dadas para maioria.",
+      "Aplicar a relação em maioria.",
+      "Verificar o resultado em relação ao problema original do classificador por votação."
     ]
   },
   {
-    "label": "Ties",
-    "section": "Ties",
+    "label": "Empates",
+    "section": "Empates",
     "subgoals": [
-      "Identify the given information for ties.",
-      "Apply the relationship in ties.",
-      "Check the result against the original voting classifier problem."
+      "Identificar as informações dadas para empates.",
+      "Aplicar a relação em empates.",
+      "Verificar o resultado em relação ao problema original do classificador por votação."
     ]
   }
 ]

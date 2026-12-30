@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two coins",
-    "section": "Two coins",
+    "label": "Duas moedas",
+    "section": "Duas moedas",
     "subgoals": [
-      "Multiply the coins",
-      "Subtract both",
-      "State the largest gap"
+      "Multiplicar as moedas",
+      "Subtrair ambas",
+      "Indicar a maior diferença"
     ]
   },
   {
-    "label": "The count",
-    "section": "The count",
+    "label": "A contagem",
+    "section": "A contagem",
     "subgoals": [
-      "Subtract one from each",
-      "Multiply",
-      "Halve the product"
+      "Subtrair um de cada",
+      "Multiplicar",
+      "Dividir o produto pela metade"
     ]
   },
   {
-    "label": "More coins",
-    "section": "More coins",
+    "label": "Mais moedas",
+    "section": "Mais moedas",
     "subgoals": [
-      "Compare with two coins",
-      "Name the structure",
-      "Explain the missing formula"
+      "Comparar com duas moedas",
+      "Nomear a estrutura",
+      "Explicar a fórmula ausente"
     ]
   }
 ]

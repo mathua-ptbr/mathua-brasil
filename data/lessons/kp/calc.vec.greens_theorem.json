@@ -1,49 +1,49 @@
 [
   {
-    "label": "Boundary and interior",
-    "section": "Boundary and interior",
+    "label": "Fronteira e interior",
+    "section": "Fronteira e interior",
     "subgoals": [
-      "State Green's theorem",
-      "Identify each side's integral",
-      "Check the orientation convention"
+      "Enunciar o Teorema de Green",
+      "Identificar a integral de cada lado",
+      "Verificar a convenção de orientação"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "The boundary and the interior agree",
-      "caption": "The red loop is the boundary. The circulation around it is compared with the curl times the enclosed area, and the two numbers match because the curl is constant.",
+      "title": "A fronteira e o interior concordam",
+      "caption": "O laço vermelho é a fronteira. A circulação ao longo dele é comparada com o rotacional vezes a área delimitada, e os dois números coincidem porque o rotacional é constante.",
       "params": {
         "preset": "vortex",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "Green's theorem relates the circulation to:",
+        "question": "O Teorema de Green relaciona a circulação com:",
         "options": [
-          "The flux through the boundary",
-          "The double integral of the curl over the interior",
-          "The arc length of the boundary"
+          "O fluxo através da fronteira",
+          "A integral dupla do rotacional sobre o interior",
+          "O comprimento de arco da fronteira"
         ],
         "answer": 1,
-        "explain": "∮F·dr = ∬curl F dA. Here the circulation 2πr² equals the constant curl 2 times the area πr²."
+        "explain": "∮F·dr = ∬rot F dA. Aqui a circulação 2πr² é igual ao rotacional constante 2 vezes a área πr²."
       }
     }
   },
   {
-    "label": "Area from a boundary integral",
-    "section": "Area from a boundary integral",
+    "label": "Área a partir de uma integral de fronteira",
+    "section": "Área a partir de uma integral de fronteira",
     "subgoals": [
-      "Choose P and Q to make the integrand 1",
-      "Compute a rectangle's area",
-      "Use the boundary of an awkward shape"
+      "Escolher P e Q para tornar o integrando igual a 1",
+      "Calcular a área de um retângulo",
+      "Usar a fronteira de uma forma complicada"
     ]
   },
   {
-    "label": "Orientation",
-    "section": "Orientation",
+    "label": "Orientação",
+    "section": "Orientação",
     "subgoals": [
-      "Show that reversing the path flips the sign",
-      "Orient a region with a hole",
-      "Keep the area positive"
+      "Mostrar que inverter o caminho troca o sinal",
+      "Orientar uma região com um furo",
+      "Manter a área positiva"
     ]
   }
 ]

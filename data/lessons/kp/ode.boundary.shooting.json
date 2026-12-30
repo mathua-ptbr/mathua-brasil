@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choose an initial slope",
-    "section": "Choose an initial slope",
+    "label": "Escolher uma inclinação inicial",
+    "section": "Escolha uma inclinação inicial",
     "subgoals": [
-      "State the governing relation for the shooting method",
-      "Identify the quantities in the choose an initial slope step",
-      "Carry out the choose an initial slope computation"
+      "Enunciar a relação que rege o método do tiro",
+      "Identificar as grandezas na etapa de escolher uma inclinação inicial",
+      "Executar o cálculo de escolher uma inclinação inicial"
     ]
   },
   {
-    "label": "Integrate to the boundary",
-    "section": "Integrate to the boundary",
+    "label": "Integrar até a fronteira",
+    "section": "Integre até a fronteira",
     "subgoals": [
-      "State the governing relation for the shooting method",
-      "Identify the quantities in the integrate to the boundary step",
-      "Carry out the integrate to the boundary computation"
+      "Enunciar a relação que rege o método do tiro",
+      "Identificar as grandezas na etapa de integrar até a fronteira",
+      "Executar o cálculo de integrar até a fronteira"
     ]
   },
   {
-    "label": "Update the slope",
-    "section": "Update the slope",
+    "label": "Atualizar a inclinação",
+    "section": "Atualize a inclinação",
     "subgoals": [
-      "State the governing relation for the shooting method",
-      "Identify the quantities in the update the slope step",
-      "Carry out the update the slope computation"
+      "Enunciar a relação que rege o método do tiro",
+      "Identificar as grandezas na etapa de atualizar a inclinação",
+      "Executar o cálculo de atualizar a inclinação"
     ]
   }
 ]

@@ -1,27 +1,27 @@
-# The Riemann curvature tensor
+# O tensor de curvatura de Riemann
 
-The Riemann tensor measures the failure of second covariant derivatives to commute.
+O tensor de Riemann mede a falha das segundas derivadas covariantes em comutar.
 
-## The commutator of covariant derivatives
+## O comutador das derivadas covariantes
 
-Two covariant derivatives in opposite orders differ by a term involving the tensor.
+Duas derivadas covariantes em ordens opostas diferem por um termo envolvendo o tensor.
 
-The difference is linear in the field and in the directions, so it is a tensor. In flat space the commutator vanishes at every point.
+A diferença é linear no campo e nas direções, portanto é um tensor. No espaço plano o comutador se anula em todos os pontos.
 
-For the plane in polar coordinates the commutator applied to \(\partial_\phi\) gives 0, even though the symbols are nonzero.
+Para o plano em coordenadas polares, o comutador aplicado a \(\partial_\phi\) dá 0, ainda que os símbolos sejam não nulos.
 
-## The tensor in components
+## O tensor em componentes
 
-The components use derivatives of the symbols and products of symbols.
+As componentes usam derivadas dos símbolos e produtos de símbolos.
 
-The pattern is a difference of derivatives plus a quadratic correction. The tensor is antisymmetric in its first two indices and its last two.
+O padrão é uma diferença de derivadas mais uma correção quadrática. O tensor é antissimétrico nos dois primeiros índices e nos dois últimos.
 
-On the unit sphere the component with two \(\theta\) and two \(\phi\) indices is \(\sin^{2}\theta\), which at the equator is 1.
+Na esfera unitária a componente com dois índices \(\theta\) e dois índices \(\phi\) é \(\sin^{2}\theta\), que no equador vale 1.
 
-## A worked plane and sphere
+## Um plano e uma esfera resolvidos
 
-The plane has nonzero symbols in polar coordinates but a vanishing tensor, since the derivative terms cancel the quadratic ones.
+O plano tem símbolos não nulos em coordenadas polares, mas tensor nulo, pois os termos de derivada cancelam os quadráticos.
 
-On the sphere the sectional curvature is 1 at the equator. The scalar curvature is twice that, so 2.
+Na esfera a curvatura seccional é 1 no equador. A curvatura escalar é o dobro disso, ou seja, 2.
 
-For a sphere of radius \(a\) the curvature falls as \(1/a^{2}\). These numbers record curvature without an embedding.
+Para uma esfera de raio \(a\) a curvatura decai como \(1/a^{2}\). Esses números registram a curvatura sem um mergulho.

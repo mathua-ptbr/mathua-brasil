@@ -1,29 +1,29 @@
 [
   {
-    "label": "One constant per integration",
-    "section": "One constant per integration",
+    "label": "Uma constante por integração",
+    "section": "Uma constante por integração",
     "subgoals": [
-      "See where the constant comes from",
-      "State that the condition fixes it",
-      "Keep the two steps in order"
+      "Ver de onde vem a constante",
+      "Afirmar que a condição a determina",
+      "Manter os dois passos em ordem"
     ]
   },
   {
-    "label": "Using the initial condition",
-    "section": "Using the initial condition",
+    "label": "Usando a condição inicial",
+    "section": "Usando a condição inicial",
     "subgoals": [
-      "Substitute the given point",
-      "Solve for the constant",
-      "Show the step"
+      "Substituir o ponto dado",
+      "Resolver para a constante",
+      "Mostrar o passo"
     ]
   },
   {
-    "label": "Evaluating at a point",
-    "section": "Evaluating at a point",
+    "label": "Calcular o valor em um ponto",
+    "section": "Calculando o valor em um ponto",
     "subgoals": [
-      "Evaluate after the constant is fixed",
-      "Check against the condition",
-      "Do the arithmetic last"
+      "Calcular o valor depois de determinar a constante",
+      "Conferir com a condição",
+      "Fazer a aritmética por último"
     ]
   }
 ]

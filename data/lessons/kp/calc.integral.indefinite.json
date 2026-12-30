@@ -1,29 +1,29 @@
 [
   {
-    "label": "Primitives",
-    "section": "Primitives",
+    "label": "Primitivas",
+    "section": "Primitivas",
     "subgoals": [
-      "Read F' = f to certify antiderivatives",
-      "Add +C for the family",
-      "Check x^3/3 against x^2 by differentiating"
+      "Ler F' = f para certificar primitivas",
+      "Adicionar +C para a família",
+      "Conferir x^3/3 contra x^2 derivando"
     ]
   },
   {
-    "label": "What is the indefinite integral",
-    "section": "What is the indefinite integral",
+    "label": "O que é a integral indefinida",
+    "section": "O que é a integral indefinida",
     "subgoals": [
-      "Write integral of f as F + C with F' = f",
-      "Contrast definite (number) vs indefinite (family)",
-      "Test integral of 2x dx = x^2 + C"
+      "Escrever a integral de f como F + C com F' = f",
+      "Contrastar definida (número) vs indefinida (família)",
+      "Testar integral de 2x dx = x^2 + C"
     ]
   },
   {
-    "label": "Linearity properties",
-    "section": "Linearity properties",
+    "label": "Propriedades de linearidade",
+    "section": "Propriedades de linearidade",
     "subgoals": [
-      "Split integral of (f+g) into integral of f + integral of g",
-      "Pull constants out of the integral",
-      "Integrate 3x^2+2x to x^3+x^2 + C"
+      "Separar a integral de (f+g) em integral de f + integral de g",
+      "Tirar constantes para fora da integral",
+      "Integrar 3x^2+2x para x^3+x^2 + C"
     ]
   }
 ]

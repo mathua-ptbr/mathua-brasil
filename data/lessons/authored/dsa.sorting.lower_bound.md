@@ -1,51 +1,51 @@
-# The comparison-sorting lower bound
+# O limite inferior da ordenação por comparação
 
-Objective: prove that any comparison sort needs \(\Omega(n \log n)\) comparisons in the worst case, and identify the assumptions that make the proof valid. This concept follows recurrence analysis because it explains why the \(n \log n\) algorithms that come next cannot be improved within the comparison model.
+Objetivo: provar que qualquer ordenação por comparação precisa de \(\Omega(n \log n)\) comparações no pior caso e identificar as hipóteses que tornam a prova válida. Este conceito vem depois da análise de recorrências porque explica por que os algoritmos \(n \log n\) que vêm a seguir não podem ser melhorados dentro do modelo de comparação.
 
-A comparison sort learns about the input only by asking questions of the form "is key \(x\) less than key \(y\)?" Each answer has two outcomes, so a sequence of comparisons is a binary decision tree.
+Uma ordenação por comparação só obtém informação sobre a entrada fazendo perguntas da forma "a chave \(x\) é menor que a chave \(y\)?" Cada resposta tem dois resultados possíveis, então uma sequência de comparações é uma árvore de decisão binária.
 
-## Decision trees and leaves
+## Árvores de decisão e folhas
 
-Every input permutation must end at a distinct leaf, because two different permutations that reach the same leaf would receive the same output and one of them would be sorted incorrectly. There are \(n!\) input permutations of \(n\) distinct keys, so the decision tree has at least \(n!\) leaves. A binary tree of height \(h\) has at most \(2^h\) leaves, so \(2^h \ge n!\) and \(h \ge \lceil \log_2(n!) \rceil\). Stirling's formula gives \(\log_2(n!) = \Theta(n \log n)\).
+Cada permutação da entrada deve terminar em uma folha distinta, porque duas permutações diferentes que chegassem à mesma folha receberiam a mesma saída e uma delas seria ordenada incorretamente. Há \(n!\) permutações de entrada de \(n\) chaves distintas, então a árvore de decisão tem pelo menos \(n!\) folhas. Uma árvore binária de altura \(h\) tem no máximo \(2^h\) folhas, logo \(2^h \ge n!\) e \(h \ge \lceil \log_2(n!) \rceil\). A fórmula de Stirling dá \(\log_2(n!) = \Theta(n \log n)\).
 
-## The height bound
+## O limite de altura
 
-For \(n=4\), \(n! = 24\) and \(2^4 = 16 < 24 \le 32 = 2^5\), so at least five comparisons are needed in the worst case even though some inputs finish in four. The bound is a worst-case statement: an algorithm may sort a particular input with fewer comparisons, and an average-case claim needs a distribution over inputs.
+Para \(n=4\), \(n! = 24\) e \(2^4 = 16 < 24 \le 32 = 2^5\), então são necessárias pelo menos cinco comparações no pior caso, mesmo que algumas entradas terminem em quatro. O limite é uma afirmação sobre o pior caso: um algoritmo pode ordenar uma entrada específica com menos comparações, e uma afirmação sobre o caso médio precisa de uma distribuição sobre as entradas.
 
-## What the lower bound assumes
+## O que o limite inferior pressupõe
 
-The argument assumes that the only access to the keys is pairwise comparison and that the \(n\) keys are distinct. If keys are small integers, a counting sort can beat the bound by using the values as array indices. If many keys are equal, the number of distinct permutations falls and so does the number of leaves. The model matters: the lower bound is a theorem about comparison sorts, not about all possible algorithms.
+O argumento pressupõe que o único acesso às chaves é a comparação par a par e que as \(n\) chaves são distintas. Se as chaves forem inteiros pequenos, uma ordenação por contagem pode superar o limite usando os valores como índices de vetor. Se muitas chaves forem iguais, o número de permutações distintas diminui e o número de folhas também. O modelo importa: o limite inferior é um teorema sobre ordenações por comparação, não sobre todos os algoritmos possíveis.
 
-A structured assumption item asks the learner to separate the hypotheses the bound needs from assumptions that are stronger than necessary or irrelevant, such as stability or an in-place requirement. Those properties are useful, but neither is used in the decision-tree argument.
+Um item de hipóteses estruturadas pede ao estudante que separe as hipóteses de que o limite precisa das hipóteses que são mais fortes do que o necessário ou irrelevantes, como estabilidade ou o requisito de ser in-place. Essas propriedades são úteis, mas nenhuma delas é usada no argumento da árvore de decisão.
 
-The learner should be able to count leaves, derive the height bound and say precisely which assumptions the theorem requires.
+O estudante deve ser capaz de contar folhas, deduzir o limite de altura e dizer com precisão quais hipóteses o teorema exige.
 
-## Definition
+## Definição
 
-In the comparison model an algorithm may inspect keys only by comparing two of them and may branch on the result. A lower bound is a statement that every algorithm in the model needs at least a stated number of comparisons on some input of size \(n\).
+No modelo de comparação, um algoritmo só pode inspecionar chaves comparando duas delas e ramificando conforme o resultado. Um limite inferior é uma afirmação de que todo algoritmo do modelo precisa de pelo menos um número declarado de comparações em alguma entrada de tamanho \(n\).
 
-## Worked example
+## Exemplo resolvido
 
-Sort three distinct keys \(a, b, c\). There are \(3! = 6\) possible orders. A decision tree that sorts them needs at least \(\lceil \log_2 6 \rceil = 3\) comparisons, because a tree of height 2 has at most 4 leaves and cannot distinguish 6 outcomes. One tree of height 3 exists: compare \(a\) with \(b\), then place \(c\) by comparing it with the larger and, if needed, with the smaller. So the worst case is exactly 3 comparisons. Two of the six orders finish in two comparisons and the other four need three, so the average is \(8/3\).
+Ordene três chaves distintas \(a, b, c\). Há \(3! = 6\) ordens possíveis. Uma árvore de decisão que as ordene precisa de pelo menos \(\lceil \log_2 6 \rceil = 3\) comparações, porque uma árvore de altura 2 tem no máximo 4 folhas e não consegue distinguir 6 resultados. Existe uma árvore de altura 3: compare \(a\) com \(b\), depois posicione \(c\) comparando-a com a maior e, se necessário, com a menor. Assim, o pior caso é exatamente 3 comparações. Duas das seis ordens terminam em duas comparações e as outras quatro precisam de três, então a média é \(8/3\).
 
-## Derivation
+## Dedução
 
-Every comparison has two outcomes, so a decision tree of height \(h\) has at most \(2^h\) leaves. A correct sorting algorithm must reach a distinct leaf for each of the \(n!\) input orders, so \(2^h \ge n!\), which gives \(h \ge \log_2(n!)\).
+Cada comparação tem dois resultados, então uma árvore de decisão de altura \(h\) tem no máximo \(2^h\) folhas. Um algoritmo de ordenação correto deve chegar a uma folha distinta para cada uma das \(n!\) ordens de entrada, logo \(2^h \ge n!\), o que dá \(h \ge \log_2(n!)\).
 
-Stirling's approximation turns this into a familiar form. Since \(\log_2(n!) = \sum_{k=1}^{n} \log_2 k\) and the sum is at least the integral of \(\log_2 x\) from 1 to \(n\),
+A aproximação de Stirling transforma isso em uma forma familiar. Como \(\log_2(n!) = \sum_{k=1}^{n} \log_2 k\) e a soma é pelo menos a integral de \(\log_2 x\) de 1 a \(n\),
 
 \[
 \log_2(n!) \ge n \log_2 n - \frac{n}{\ln 2} + O(\log n).
 \]
 
-The leading term is \(n \log_2 n\), so no comparison sort can beat \(\Theta(n \log n)\) in the worst case. Merge sort attains the bound up to a constant, which is why the two results are usually quoted together.
+O termo dominante é \(n \log_2 n\), então nenhuma ordenação por comparação pode superar \(\Theta(n \log n)\) no pior caso. O mergesort atinge o limite a menos de uma constante, e é por isso que os dois resultados costumam ser citados juntos.
 
-The model matters. Counting sort and radix sort run in linear time because they inspect key values rather than only comparing them, so the lower bound does not apply to them.
+O modelo importa. A ordenação por contagem e a ordenação radix rodam em tempo linear porque inspecionam os valores das chaves em vez de apenas compará-las, então o limite inferior não se aplica a elas.
 
-### Common mistake
+### Erro comum
 
-The bound is on comparisons, not on running time in every model. A radix sort that runs in \(O(n)\) under a digit model does not contradict the theorem, and the theorem does not say that sorting is impossible in linear time.
+O limite é sobre comparações, não sobre o tempo de execução em todos os modelos. Uma ordenação radix que roda em \(O(n)\) sob um modelo de dígitos não contradiz o teorema, e o teorema não diz que ordenar em tempo linear é impossível.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Recurrences and divide-and-conquer analysis and The product and sum rules for counting and applies them to The comparison-sorting lower bound.
+Esta aula se apoia em Recorrências e análise de divisão e conquista e em As regras do produto e da soma para contagem e as aplica a O limite inferior da ordenação por comparação.

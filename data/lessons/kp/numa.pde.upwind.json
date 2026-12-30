@@ -1,29 +1,29 @@
 [
   {
-    "label": "The stencil",
-    "section": "The stencil",
+    "label": "O estêncil",
+    "section": "O estêncil",
     "subgoals": [
-      "Read the flow direction",
-      "Pick the one-sided difference",
-      "Write the stencil"
+      "Ler a direção do escoamento",
+      "Escolher a diferença unilateral",
+      "Escrever o estêncil"
     ]
   },
   {
-    "label": "Numerical diffusion",
-    "section": "Numerical diffusion",
+    "label": "Difusão numérica",
+    "section": "Difusão numérica",
     "subgoals": [
-      "Identify the truncation term",
-      "Scale by the cell size",
-      "Predict the smearing"
+      "Identificar o termo de truncamento",
+      "Escalar pelo tamanho da célula",
+      "Prever o espalhamento"
     ]
   },
   {
-    "label": "Accuracy",
-    "section": "Accuracy",
+    "label": "Precisão",
+    "section": "Precisão",
     "subgoals": [
-      "State the order",
-      "Reduce the smearing",
-      "Watch for oscillations"
+      "Indicar a ordem",
+      "Reduzir o espalhamento",
+      "Ficar atento a oscilações"
     ]
   }
 ]

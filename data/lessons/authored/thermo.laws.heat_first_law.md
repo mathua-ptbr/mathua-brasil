@@ -1,53 +1,53 @@
-# Heat, internal energy and the first law
+# Calor, energia interna e a primeira lei
 
-Mechanical work is not the only channel through which a macroscopic body exchanges energy with its environment; energy also crosses a diathermal boundary as heat driven by a temperature difference. The first law of thermodynamics unifies heat and mechanical work into a single conservation principle by introducing internal energy $U$, a state function encompassing all microscopic kinetic and potential energies of the system. It holds universally across reversible and irreversible processes alike.
+O trabalho mecânico não é o único canal pelo qual um corpo macroscópico troca energia com o ambiente; a energia também atravessa uma fronteira diatérmica na forma de calor, impulsionada por uma diferença de temperatura. A primeira lei da termodinâmica unifica calor e trabalho mecânico em um único princípio de conservação ao introduzir a energia interna $U$, uma função de estado que abrange todas as energias cinéticas e potenciais microscópicas do sistema. Ela vale universalmente, tanto para processos reversíveis quanto irreversíveis.
 
-## Energy balance in thermodynamic processes
+## Balanço de energia em processos termodinâmicos
 
-For any closed system transitioning between two equilibrium states, the change in internal energy equals the net heat absorbed by the system minus the net work done by the system:
+Para qualquer sistema fechado que transita entre dois estados de equilíbrio, a variação da energia interna é igual ao calor líquido absorvido pelo sistema menos o trabalho líquido realizado pelo sistema:
 $$\Delta U = Q - W.$$
-In our sign convention, $Q > 0$ means heat flows into the system, $Q < 0$ means heat leaves the system, $W > 0$ means the system does work on its surroundings and $W < 0$ means work is done on the system.
+Em nossa convenção de sinais, $Q > 0$ significa que o calor flui para dentro do sistema, $Q < 0$ significa que o calor sai do sistema, $W > 0$ significa que o sistema realiza trabalho sobre a vizinhança e $W < 0$ significa que se realiza trabalho sobre o sistema.
 
-## Path independence of internal energy
+## Independência do caminho da energia interna
 
-Although $Q$ and $W$ individually depend on the thermodynamic path, their difference $Q - W$ depends solely on the initial state $i$ and final state $f$. Thus for any two paths $A$ and $B$ joining $i$ to $f$,
+Embora $Q$ e $W$ dependam individualmente do caminho termodinâmico, sua diferença $Q - W$ depende apenas do estado inicial $i$ e do estado final $f$. Assim, para quaisquer dois caminhos $A$ e $B$ que ligam $i$ a $f$,
 $$Q_A - W_A = U_f - U_i = Q_B - W_B.$$
-This makes $dU$ an exact differential ($\oint dU = 0$), whereas $\delta Q$ and $\delta W$ are inexact differentials whose values depend on the intermediate trajectory.
+Isso torna $dU$ um diferencial exato ($\oint dU = 0$), enquanto $\delta Q$ e $\delta W$ são diferenciais inexatos cujos valores dependem da trajetória intermediária.
 
-## Closed-cycle energy conservation
+## Conservação de energia em ciclo fechado
 
-Over any closed cycle that returns to its starting state, the net change in internal energy vanishes:
-$$\Delta U_{\text{cycle}} = 0 \implies Q_{\text{net}} = W_{\text{net}}.$$
-Consequently, a cyclic engine cannot produce net mechanical work without absorbing an equal amount of net heat from its surroundings.
+Ao longo de qualquer ciclo fechado que retorna ao estado inicial, a variação líquida da energia interna se anula:
+$$\Delta U_{\text{ciclo}} = 0 \implies Q_{\text{liq}} = W_{\text{liq}}.$$
+Consequentemente, uma máquina cíclica não pode produzir trabalho mecânico líquido sem absorver uma quantidade igual de calor líquido da vizinhança.
 
-## Definition
+## Definição
 
-**Internal energy** $U$ (SI unit: joule, $\text{J}$; dimension $\text{M L}^2\text{T}^{-2}$) is the extensive state function representing the total microscopic energy of a system in its center-of-mass rest frame. **Heat** $Q$ ($\text{J}$) is energy transferred across a boundary due to a temperature difference. The **first law** states $dU = \delta Q - \delta W$ in differential form and $\Delta U = Q - W$ in finite form, with $W = \int P\,dV$ for quasistatic mechanical boundary work.
+A **energia interna** $U$ (unidade SI: joule, $\text{J}$; dimensão $\text{M L}^2\text{T}^{-2}$) é a função de estado extensiva que representa a energia microscópica total de um sistema em seu referencial de repouso do centro de massa. O **calor** $Q$ ($\text{J}$) é a energia transferida através de uma fronteira devido a uma diferença de temperatura. A **primeira lei** afirma $dU = \delta Q - \delta W$ na forma diferencial e $\Delta U = Q - W$ na forma finita, com $W = \int P\,dV$ para trabalho mecânico quase estático na fronteira.
 
-## Derivation
+## Dedução
 
-Joule's paddle-wheel experiments established that the adiabatic work $W_{\text{ad}}$ required to take a thermally insulated system from state $i$ to state $f$ depends only on the endpoints $i$ and $f$, regardless of whether the work is mechanical, electrical or stirring. This endpoint-only property defines the state function $U$ via $U_f - U_i = -W_{\text{ad}}$. When the same transition $i \to f$ is performed non-adiabatically with measured work $W \neq W_{\text{ad}}$, the energy discrepancy is defined as the heat absorbed:
+Os experimentos da roda de pás de Joule estabeleceram que o trabalho adiabático $W_{\text{ad}}$ necessário para levar um sistema termicamente isolado do estado $i$ ao estado $f$ depende apenas dos extremos $i$ e $f$, independentemente de o trabalho ser mecânico, elétrico ou de agitação. Essa propriedade de depender apenas dos extremos define a função de estado $U$ por meio de $U_f - U_i = -W_{\text{ad}}$. Quando a mesma transição $i \to f$ é realizada de forma não adiabática com trabalho medido $W \neq W_{\text{ad}}$, a discrepância de energia é definida como o calor absorvido:
 $$Q \equiv (U_f - U_i) + W = \Delta U + W.$$
-Rearranging gives $\Delta U = Q - W$. Because $U$ is defined purely by equilibrium endpoints, the law applies equally to reversible quasistatic steps and violent irreversible processes.
+Reorganizando, obtém-se $\Delta U = Q - W$. Como $U$ é definida puramente pelos extremos de equilíbrio, a lei se aplica igualmente a etapas reversíveis quase estáticas e a processos irreversíveis violentos.
 
-## Worked example
+## Exemplo resolvido
 
-Along path $A$ from state $i$ to state $f$, a gas absorbs $Q_A = 950\text{ J}$ of heat and performs $W_A = 350\text{ J}$ of work. Along a different path $B$ connecting the same states $i$ and $f$, the gas performs $W_B = 220\text{ J}$ of work. Find $\Delta U$ and the heat $Q_B$.
+Ao longo do caminho $A$ do estado $i$ ao estado $f$, um gás absorve $Q_A = 950\text{ J}$ de calor e realiza $W_A = 350\text{ J}$ de trabalho. Ao longo de um caminho diferente $B$ que conecta os mesmos estados $i$ e $f$, o gás realiza $W_B = 220\text{ J}$ de trabalho. Determine $\Delta U$ e o calor $Q_B$.
 
-From path $A$,
+Pelo caminho $A$,
 $$\Delta U = Q_A - W_A = 950\text{ J} - 350\text{ J} = 600\text{ J}.$$
-Because $U$ is a state function, $\Delta U$ along path $B$ is also $600\text{ J}$. Therefore
+Como $U$ é uma função de estado, $\Delta U$ ao longo do caminho $B$ também é $600\text{ J}$. Portanto
 $$Q_B = \Delta U + W_B = 600\text{ J} + 220\text{ J} = 820\text{ J}.$$
-Dimensional check: every term carries joules ($\text{J}$), and the smaller work output on path $B$ requires correspondingly less heat input to achieve the same $\Delta U$.
+Verificação dimensional: todos os termos estão em joules ($\text{J}$), e o menor trabalho realizado no caminho $B$ exige uma quantidade correspondentemente menor de calor fornecido para atingir o mesmo $\Delta U$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In an isolated system ($Q = 0$ and $W = 0$), the first law reduces to $\Delta U = 0$, recovering conservation of total energy. In a rigid container ($W = 0$), $\Delta U = Q$, so all heat input raises internal energy directly. For open systems that exchange matter across boundaries, the closed-system form must be generalized to include enthalpy and chemical potential fluxes ($dU = \delta Q - \delta W + \mu\,dN$).
+Em um sistema isolado ($Q = 0$ e $W = 0$), a primeira lei se reduz a $\Delta U = 0$, recuperando a conservação da energia total. Em um recipiente rígido ($W = 0$), $\Delta U = Q$, de modo que todo o calor fornecido eleva diretamente a energia interna. Para sistemas abertos que trocam matéria através das fronteiras, a forma para sistema fechado deve ser generalizada para incluir fluxos de entalpia e potencial químico ($dU = \delta Q - \delta W + \mu\,dN$).
 
-### Common mistake
+### Erro comum
 
-Many chemistry textbooks define $W_{\text{on}}$ as work done *on* the system and write $\Delta U = Q + W_{\text{on}}$, while physics textbooks define $W$ as work done *by* the system and write $\Delta U = Q - W$. Mixing the two conventions in the same problem flips the sign of $W$ and yields the wrong $\Delta U$. Always state the sign convention before substituting numbers.
+Muitos livros de química definem $W_{\text{sobre}}$ como o trabalho realizado *sobre* o sistema e escrevem $\Delta U = Q + W_{\text{sobre}}$, enquanto livros de física definem $W$ como o trabalho realizado *pelo* sistema e escrevem $\Delta U = Q - W$. Misturar as duas convenções no mesmo problema inverte o sinal de $W$ e produz um $\Delta U$ errado. Sempre declare a convenção de sinais antes de substituir os números.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Quasistatic work and indicator diagrams and Mechanical work and the work-energy theorem. It underpins Heat capacities at constant volume and pressure, Isothermal processes and reversible work, Conduction, convection and thermal diffusion, Second law of thermodynamics: Kelvin and Clausius, Fundamental thermodynamic identity and Continuum internal energy and viscous dissipation.
+Esta aula se apoia em Trabalho quase estático e diagramas indicadores e em Trabalho mecânico e o teorema trabalho-energia. Ela fundamenta Capacidades térmicas a volume e pressão constantes, Processos isotérmicos e trabalho reversível, Condução, convecção e difusão térmica, Segunda lei da termodinâmica: Kelvin e Clausius, Identidade termodinâmica fundamental e Energia interna em meios contínuos e dissipação viscosa.

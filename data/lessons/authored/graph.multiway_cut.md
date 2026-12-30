@@ -1,21 +1,21 @@
-# Multiway cuts
+# Cortes multiway
 
-A multiway cut separates a set of terminals from each other by deleting as few edges as possible.
+Um corte multiway separa um conjunto de terminais entre si, removendo o menor número possível de arestas.
 
-## The problem
+## O problema
 
-Given terminals \(t_1,\dots,t_k\), a multiway cut removes edges so that no two terminals remain connected. For \(k=2\) it reduces to an ordinary minimum cut.
+Dados os terminais \(t_1,\dots,t_k\), um corte multiway remove arestas de modo que dois terminais quaisquer não permaneçam conectados. Para \(k=2\), ele se reduz a um corte mínimo comum.
 
-## The isolating cut bound
+## A cota do corte isolante
 
-Isolating each terminal with its own minimum cut and deleting all but the largest gives a cut of cost at most \(2-2/k\) times the optimum. The bound is tight on a star whose leaves are the terminals.
+Isolar cada terminal com seu próprio corte mínimo e remover todos, exceto o maior, produz um corte de custo no máximo \(2-2/k\) vezes o ótimo. A cota é justa em uma estrela cujas folhas são os terminais.
 
-## The star case
+## O caso da estrela
 
-In a star with \(k\) leaves as terminals, deleting all \(k\) spokes separates every pair at cost \(k\). Any solution must delete at least \(k-1\) edges, so the star is a useful test of a heuristic.
+Em uma estrela com \(k\) folhas como terminais, remover todos os \(k\) raios separa cada par a um custo \(k\). Qualquer solução precisa remover ao menos \(k-1\) arestas, de modo que a estrela é um teste útil para uma heurística.
 
-To check your understanding, name the terminals, cut around each terminal and count the spokes.
+Para verificar seu entendimento, nomeie os terminais, corte ao redor de cada terminal e conte os raios.
 
-Separating many terminals at once costs more than one cut, and the isolating-cut heuristic bounds how much more.
+Separar muitos terminais de uma só vez custa mais do que um único corte, e a heurística do corte isolante limita quanto mais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

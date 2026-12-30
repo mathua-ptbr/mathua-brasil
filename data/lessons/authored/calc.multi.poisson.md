@@ -1,17 +1,17 @@
-# The Poisson equation
+# A equação de Poisson
 
-The Poisson equation prescribes the Laplacian of an unknown function. It models steady heat flow with sources, electrostatics and potential flow.
+A equação de Poisson prescreve o laplaciano de uma função desconhecida. Ela modela o fluxo de calor estacionário com fontes, a eletrostática e o escoamento potencial.
 
-## The Laplacian
+## O laplaciano
 
-For a quadratic function, the Laplacian is constant. The coefficients determine the source strength. A positive Laplacian means a source and a negative Laplacian means a sink.
+Para uma função quadrática, o laplaciano é constante. Os coeficientes determinam a intensidade da fonte. Um laplaciano positivo significa uma fonte e um laplaciano negativo significa um sumidouro.
 
-## A particular solution
+## Uma solução particular
 
-For a constant source, a radial quadratic is a particular solution. In two dimensions, k times x squared plus y squared has Laplacian 4k. The coefficient k is one quarter of the source strength.
+Para uma fonte constante, uma quadrática radial é uma solução particular. Em duas dimensões, k vezes x ao quadrado mais y ao quadrado tem laplaciano 4k. O coeficiente k é um quarto da intensidade da fonte.
 
-## Compatibility
+## Compatibilidade
 
-On a closed surface, the total source must be balanced by the boundary flux. A Neumann problem needs the integral of the source plus the boundary data to vanish. This is the compatibility condition.
+Em uma superfície fechada, a fonte total deve ser equilibrada pelo fluxo na fronteira. Um problema de Neumann exige que a integral da fonte mais os dados de fronteira se anule. Esta é a condição de compatibilidade.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

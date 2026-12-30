@@ -1,29 +1,29 @@
 [
   {
-    "label": "The barrier family",
-    "section": "The barrier family",
+    "label": "A família de barreiras",
+    "section": "A família de barreiras",
     "subgoals": [
-      "Write the barrier objective",
-      "Identify the barrier parameter",
-      "Relate mu to the slack"
+      "Escrever o objetivo de barreira",
+      "Identificar o parâmetro de barreira",
+      "Relacionar mu à folga"
     ]
   },
   {
-    "label": "Following the parameter",
-    "section": "Following the parameter",
+    "label": "Seguindo o parâmetro",
+    "section": "Acompanhando o parâmetro",
     "subgoals": [
-      "Predict the direction of movement",
-      "Bound the duality gap",
-      "Choose a reduction factor"
+      "Prever a direção do movimento",
+      "Limitar a lacuna de dualidade",
+      "Escolher um fator de redução"
     ]
   },
   {
-    "label": "Reading a point",
-    "section": "Reading a point",
+    "label": "Lendo um ponto",
+    "section": "Lendo um ponto",
     "subgoals": [
-      "Solve the stationarity equation",
-      "Estimate a multiplier",
-      "Interpret a shrinking slack"
+      "Resolver a equação de estacionariedade",
+      "Estimar um multiplicador",
+      "Interpretar uma folga que encolhe"
     ]
   }
 ]

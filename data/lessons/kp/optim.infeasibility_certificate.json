@@ -1,29 +1,29 @@
 [
   {
-    "label": "Farkas' lemma",
-    "section": "Farkas' lemma",
+    "label": "Lema de Farkas",
+    "section": "Lema de Farkas",
     "subgoals": [
-      "Compute the right-hand product",
-      "State the alternative",
-      "Recognise the form"
+      "Calcular o produto do lado direito",
+      "Enunciar a alternativa",
+      "Reconhecer a forma"
     ]
   },
   {
-    "label": "Reading the certificate",
-    "section": "Reading the certificate",
+    "label": "Lendo o certificado",
+    "section": "Lendo o certificado",
     "subgoals": [
-      "Compute a column product",
-      "Check the sign pattern",
-      "Reach a contradiction"
+      "Calcular o produto de uma coluna",
+      "Verificar o padrão de sinais",
+      "Chegar a uma contradição"
     ]
   },
   {
-    "label": "Numerical caution",
-    "section": "Numerical caution",
+    "label": "Cuidado numérico",
+    "section": "Cuidado numérico",
     "subgoals": [
-      "Scale a certificate",
-      "Test a rounded certificate",
-      "Decide whether it proves anything"
+      "Escalar um certificado",
+      "Testar um certificado arredondado",
+      "Decidir se ele prova algo"
     ]
   }
 ]

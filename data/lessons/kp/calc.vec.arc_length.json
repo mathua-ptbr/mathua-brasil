@@ -1,29 +1,29 @@
 [
   {
-    "label": "The speed integral",
-    "section": "The speed integral",
+    "label": "A integral da velocidade",
+    "section": "A integral da velocidade",
     "subgoals": [
-      "State the arc length integral",
-      "Identify the integrand as a speed",
-      "Explain why reparametrising does not change it"
+      "Enunciar a integral do comprimento de arco",
+      "Identificar o integrando como uma velocidade",
+      "Explicar por que reparametrizar não a altera"
     ]
   },
   {
-    "label": "Straight parametrisations",
-    "section": "Straight parametrisations",
+    "label": "Parametrizações retilíneas",
+    "section": "Parametrizações retilíneas",
     "subgoals": [
-      "Compute the velocity of a straight path",
-      "Use a Pythagorean direction",
-      "Check the answer against the endpoints"
+      "Calcular a velocidade de um caminho retilíneo",
+      "Usar uma direção pitagórica",
+      "Conferir a resposta com os pontos extremos"
     ]
   },
   {
-    "label": "Why the formula works",
-    "section": "Why the formula works",
+    "label": "Por que a fórmula funciona",
+    "section": "Por que a fórmula funciona",
     "subgoals": [
-      "Approximate a curve by straight pieces",
-      "Turn the sum into a Riemann sum",
-      "Recover the graph formula as a special case"
+      "Aproximar uma curva por segmentos de reta",
+      "Transformar a soma em uma soma de Riemann",
+      "Recuperar a fórmula do gráfico como caso particular"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The average",
-    "section": "The average",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Sum the losses",
-      "Divide by the sample",
-      "Compare to the population"
+      "Somar as perdas",
+      "Dividir pelo tamanho da amostra",
+      "Comparar com a população"
     ]
   },
   {
-    "label": "The 0-1 loss",
-    "section": "The 0-1 loss",
+    "label": "A perda 0-1",
+    "section": "A perda 0-1",
     "subgoals": [
-      "Count mistakes",
-      "Divide by n",
-      "Read the rate"
+      "Contar os erros",
+      "Dividir por n",
+      "Ler a taxa"
     ]
   },
   {
-    "label": "The gap",
-    "section": "The gap",
+    "label": "A lacuna",
+    "section": "A lacuna",
     "subgoals": [
-      "Measure the gap",
-      "Bound the capacity",
-      "Trade fit for generalisation"
+      "Medir a lacuna",
+      "Limitar a capacidade",
+      "Trocar ajuste por generalização"
     ]
   }
 ]

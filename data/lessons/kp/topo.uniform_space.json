@@ -3,27 +3,27 @@
     "label": "Entourages",
     "section": "Entourages",
     "subgoals": [
-      "State the relation behind uniform spaces",
-      "Identify the data in entourages",
-      "Carry out the entourages step"
+      "Enunciar a relação por trás dos espaços uniformes",
+      "Identificar os dados nos entourages",
+      "Executar a etapa dos entourages"
     ]
   },
   {
-    "label": "Uniform continuity",
-    "section": "Uniform continuity",
+    "label": "Continuidade uniforme",
+    "section": "Continuidade uniforme",
     "subgoals": [
-      "State the relation behind uniform spaces",
-      "Identify the data in uniform continuity",
-      "Carry out the uniform continuity step"
+      "Enunciar a relação por trás dos espaços uniformes",
+      "Identificar os dados na continuidade uniforme",
+      "Executar a etapa da continuidade uniforme"
     ]
   },
   {
-    "label": "Completion",
-    "section": "Completion",
+    "label": "Completamento",
+    "section": "Completamento",
     "subgoals": [
-      "State the relation behind uniform spaces",
-      "Identify the data in completion",
-      "Carry out the completion step"
+      "Enunciar a relação por trás dos espaços uniformes",
+      "Identificar os dados no completamento",
+      "Executar a etapa do completamento"
     ]
   }
 ]

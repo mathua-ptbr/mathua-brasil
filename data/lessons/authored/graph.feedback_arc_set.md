@@ -1,21 +1,21 @@
-# Minimum feedback arc sets
+# Conjuntos de realimentação de arcos mínimos
 
-## Directed cycles
+## Ciclos direcionados
 
-A directed cycle is a closed directed walk that returns to its start without repeating an arc. Removing a feedback arc set breaks every directed cycle. The minimum size is the feedback arc number.
+Um ciclo direcionado é um passeio direcionado fechado que retorna ao seu início sem repetir um arco. Remover um conjunto de realimentação de arcos quebra todos os ciclos direcionados. O tamanho mínimo é o número de realimentação de arcos.
 
-A graph with no directed cycles is a directed acyclic graph. The feedback arc set is the smallest set of arcs whose removal leaves a DAG.
+Um grafo sem ciclos direcionados é um grafo direcionado acíclico. O conjunto de realimentação de arcos é o menor conjunto de arcos cuja remoção deixa um DAG.
 
-## Removing arcs
+## Removendo arcos
 
-Check a proposed set by deleting its arcs and searching for a remaining directed cycle. A single remaining cycle means the set is not a feedback arc set.
+Verifique um conjunto proposto excluindo seus arcos e procurando por um ciclo direcionado remanescente. Um único ciclo remanescente significa que o conjunto não é um conjunto de realimentação de arcos.
 
-The minimum size is not always one. Disjoint directed cycles each need at least one removed arc, so the minimum is at least the number of disjoint cycles.
+O tamanho mínimo nem sempre é um. Ciclos direcionados disjuntos precisam cada um de pelo menos um arco removido, então o mínimo é pelo menos o número de ciclos disjuntos.
 
-## Acyclic remainder
+## Resto acíclico
 
-After removing one arc from a directed cycle, the remaining arcs form a directed path. A path has no directed cycle. Several cycles require one removal each.
+Após remover um arco de um ciclo direcionado, os arcos restantes formam um caminho direcionado. Um caminho não tem ciclo direcionado. Vários ciclos exigem uma remoção cada.
 
-Count the remaining arcs to check the arithmetic. If the original graph has m arcs and k disjoint cycles, removing one arc per cycle leaves m - k arcs.
+Conte os arcos restantes para verificar a aritmética. Se o grafo original tem m arcos e k ciclos disjuntos, remover um arco por ciclo deixa m - k arcos.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reafirmar a resposta nas unidades e no contexto da questão original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

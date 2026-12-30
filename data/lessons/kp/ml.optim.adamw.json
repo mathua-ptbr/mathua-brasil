@@ -1,29 +1,29 @@
 [
   {
-    "label": "Decoupled decay",
-    "section": "Decoupled decay",
+    "label": "Decaimento desacoplado",
+    "section": "Decaimento desacoplado",
     "subgoals": [
-      "Identify the given information for decoupled decay.",
-      "Apply the relationship in decoupled decay.",
-      "Check the result against the original AdamW update problem."
+      "Identificar as informações dadas para o decaimento desacoplado.",
+      "Aplicar a relação no decaimento desacoplado.",
+      "Conferir o resultado com o problema original de atualização do AdamW."
     ]
   },
   {
-    "label": "The adaptive step",
-    "section": "The adaptive step",
+    "label": "O passo adaptativo",
+    "section": "O passo adaptativo",
     "subgoals": [
-      "Identify the given information for the adaptive step.",
-      "Apply the relationship in the adaptive step.",
-      "Check the result against the original AdamW update problem."
+      "Identificar as informações dadas para o passo adaptativo.",
+      "Aplicar a relação no passo adaptativo.",
+      "Conferir o resultado com o problema original de atualização do AdamW."
     ]
   },
   {
-    "label": "The combined update",
-    "section": "The combined update",
+    "label": "A atualização combinada",
+    "section": "A atualização combinada",
     "subgoals": [
-      "Identify the given information for the combined update.",
-      "Apply the relationship in the combined update.",
-      "Check the result against the original AdamW update problem."
+      "Identificar as informações dadas para a atualização combinada.",
+      "Aplicar a relação na atualização combinada.",
+      "Conferir o resultado com o problema original de atualização do AdamW."
     ]
   }
 ]

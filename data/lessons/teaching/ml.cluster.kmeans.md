@@ -1,17 +1,17 @@
-# k-Means Clustering
+# Agrupamento k-médias
 
-**k-means:** Choose $k$ centres, assign each point to the nearest centre, move each centre to the mean of its points, and repeat until the assignments stop changing. It partitions the data into $k$ clusters without using labels.
+**k-médias:** Escolha $k$ centros, atribua cada ponto ao centro mais próximo, mova cada centro para a média dos seus pontos e repita até que as atribuições parem de mudar. Isso particiona os dados em $k$ agrupamentos sem usar rótulos.
 
-## Assign, then move the centroid
+## Atribuir, depois mover o centroide
 
-Each iteration has two steps. Assignment uses squared Euclidean distance, so a point belongs to the centre it is closest to. The update replaces each centre by the coordinate-wise mean of its assigned points. Both steps can only decrease the within-cluster sum of squares, so the loop terminates.
+Cada iteração tem duas etapas. A atribuição usa a distância euclidiana ao quadrado, então um ponto pertence ao centro mais próximo dele. A atualização substitui cada centro pela média, coordenada a coordenada, dos seus pontos atribuídos. Ambas as etapas só podem diminuir a soma dos quadrados dentro dos agrupamentos, então o laço termina.
 
-## Worked: one centroid update
+## Resolvido: uma atualização de centroide
 
-1. Points $(1, 1)$, $(3, 5)$ and $(5, 3)$ are assigned to one cluster.
-2. The x-coordinate is $(1 + 3 + 5)/3 = 3$.
-3. The y-coordinate is $(1 + 5 + 3)/3 = 3$, so the new centroid is $(3, 3)$.
+1. Os pontos $(1, 1)$, $(3, 5)$ e $(5, 3)$ são atribuídos a um agrupamento.
+2. A coordenada x é $(1 + 3 + 5)/3 = 3$.
+3. A coordenada y é $(1 + 5 + 3)/3 = 3$, então o novo centroide é $(3, 3)$.
 
-## Choosing k and when k-means fails
+## Escolha de k e quando o k-médias falha
 
-The number of clusters is a hyperparameter chosen by validation or an elbow plot, not by the algorithm. k-means assumes clusters are roughly spherical and similarly sized, and it converges to a local optimum that depends on initialization, which is why k-means++ spreads the starting centres.
+O número de agrupamentos é um hiperparâmetro escolhido por validação ou por um gráfico de cotovelo, não pelo algoritmo. O k-médias assume que os agrupamentos são aproximadamente esféricos e de tamanhos semelhantes, e converge para um ótimo local que depende da inicialização, razão pela qual o k-means++ espalha os centros iniciais.

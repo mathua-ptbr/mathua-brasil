@@ -1,19 +1,19 @@
-# Stepping through an interval
+# Percorrendo um intervalo
 
-## How many steps fit
+## Quantos passos cabem
 
-A numerical method steps across an interval in fixed increments, so the number of steps is the width of the interval divided by the step size. The count is arithmetic and needs no knowledge of the equation.
+Um método numérico percorre um intervalo em incrementos fixos, de modo que o número de passos é a largura do intervalo dividida pelo tamanho do passo. A contagem é aritmética e não exige conhecimento da equação.
 
-The step size is usually chosen to divide the interval, which makes the count whole and the last step land exactly on the far end.
+O tamanho do passo costuma ser escolhido de modo a dividir o intervalo, o que torna a contagem inteira e faz o último passo cair exatamente na extremidade final.
 
-## Why the step size divides the interval
+## Por que o tamanho do passo divide o intervalo
 
-A step size that does not divide the interval leaves a partial step, and the method then either overshoots or stops short. Choosing the step to suit the interval avoids the question entirely.
+Um tamanho de passo que não divide o intervalo deixa um passo parcial, e o método então ou ultrapassa ou para antes do fim. Escolher o passo de modo a se ajustar ao intervalo evita a questão por completo.
 
-That is why numerical work starts by fixing the interval and then choosing a step size from a list of divisors.
+É por isso que o trabalho numérico começa fixando o intervalo e, em seguida, escolhendo um tamanho de passo a partir de uma lista de divisores.
 
-## The cost of a smaller step
+## O custo de um passo menor
 
-Halving the step size doubles the number of steps, and each step costs an evaluation of the equation. So the accuracy of the estimate is bought at a cost that grows in proportion to the number of steps, and the method's error shrinks in proportion to the step for Euler's method.
+Reduzir o tamanho do passo à metade dobra o número de passos, e cada passo custa uma avaliação da equação. Assim, a precisão da estimativa é comprada a um custo que cresce em proporção ao número de passos, e o erro do método diminui em proporção ao passo no método de Euler.
 
-That trade is why a method with a smaller error per step is worth the extra arithmetic, and why the count matters before the estimate does.
+Essa troca é o motivo pelo qual um método com erro menor por passo vale a aritmética extra, e pelo qual a contagem importa antes da estimativa.

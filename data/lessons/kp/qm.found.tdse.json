@@ -1,29 +1,29 @@
 [
   {
-    "label": "Structure of the time-dependent Schrodinger equation",
-    "section": "Structure of the time-dependent Schrodinger equation",
+    "label": "Estrutura da equação de Schrödinger dependente do tempo",
+    "section": "Estrutura da equação de Schrödinger dependente do tempo",
     "subgoals": [
-      "Verify whether a given plane wave or complex function solves the free or constant-potential TDSE",
-      "Check dimensional consistency of every term in i hbar d psi / dt = H psi",
-      "Compute instantaneous time derivative d psi / dt from spatial curvature and potential V(x)"
+      "Verificar se uma dada onda plana ou função complexa resolve a equação de Schrödinger dependente do tempo livre ou com potencial constante",
+      "Verificar a consistência dimensional de cada termo em i hbar d psi / dt = H psi",
+      "Calcular a derivada temporal instantânea d psi / dt a partir da curvatura espacial e do potencial V(x)"
     ]
   },
   {
-    "label": "Time evolution of energy superpositions",
-    "section": "Time evolution of energy superpositions",
+    "label": "Evolução temporal de superposições de energia",
+    "section": "Evolução temporal de superposições de energia",
     "subgoals": [
-      "Attach individual phases e^(-i E_n t / hbar) to each eigenstate in a two-level or multi-level superposition",
-      "Compute Bohr beat angular frequency omega_21 = |E_2 - E_1| / hbar and revival period T = 2 pi hbar / |E_2 - E_1|",
-      "Evaluate relative phase accumulated between two eigenstates after a specified elapsed time t"
+      "Atribuir fases individuais e^(-i E_n t / hbar) a cada autoestado em uma superposição de dois ou mais níveis",
+      "Calcular a frequência angular de batimento de Bohr omega_21 = |E_2 - E_1| / hbar e o período de revival T = 2 pi hbar / |E_2 - E_1|",
+      "Calcular a fase relativa acumulada entre dois autoestados após um tempo decorrido t especificado"
     ]
   },
   {
-    "label": "Unitarity and norm conservation",
-    "section": "Unitarity and norm conservation",
+    "label": "Unitariedade e conservação da norma",
+    "section": "Unitariedade e conservação da norma",
     "subgoals": [
-      "Verify that energy outcome probabilities |c_n(t)|^2 = |c_n(0)|^2 remain constant for time-independent Hamiltonians",
-      "Calculate time-independent expectation value of energy <E> = sum of E_n |c_n|^2",
-      "Contrast norm conservation for real potentials against exponential probability decay for imaginary optical potentials"
+      "Verificar que as probabilidades dos resultados de energia |c_n(t)|^2 = |c_n(0)|^2 permanecem constantes para hamiltonianas independentes do tempo",
+      "Calcular o valor esperado da energia independente do tempo <E> = soma de E_n |c_n|^2",
+      "Contrastar a conservação da norma para potenciais reais com o decaimento exponencial de probabilidade para potenciais ópticos imaginários"
     ]
   }
 ]

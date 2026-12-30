@@ -1,27 +1,27 @@
-# Sturm-Liouville problems
+# Problemas de Sturm-Liouville
 
-A Sturm-Liouville problem is an eigenvalue problem for a second-order equation in self-adjoint form.
+Um problema de Sturm-Liouville é um problema de autovalores para uma equação de segunda ordem na forma autoadjunta.
 
-## The Sturm-Liouville form
+## A forma de Sturm-Liouville
 
-The equation is \(-(py')'+qy=\lambda wy\), with \(p\) and the weight \(w\) positive on the interval.
+A equação é \(-(py')'+qy=\lambda wy\), com \(p\) e o peso \(w\) positivos no intervalo.
 
-Writing it this way makes the self-adjointness visible, so integration by parts moves derivatives from one eigenfunction to the other without a boundary term.
+Escrevê-la dessa forma torna a autoadjunção visível, de modo que a integração por partes move as derivadas de uma autofunção para a outra sem termo de fronteira.
 
-With \(p=1\), \(q=0\) and \(w=1\) the equation is \(-y''=\lambda y\). Then \(\lambda=4\) has the solution \(\sin 2x\).
+Com \(p=1\), \(q=0\) e \(w=1\) a equação é \(-y''=\lambda y\). Então \(\lambda=4\) tem a solução \(\sin 2x\).
 
-## Eigenvalues and eigenfunctions
+## Autovalores e autofunções
 
-The eigenvalues are real, increasing and tending to infinity. Eigenfunctions for different eigenvalues are orthogonal under the weighted integral.
+Os autovalores são reais, crescentes e tendem ao infinito. As autofunções associadas a autovalores diferentes são ortogonais sob a integral ponderada.
 
-Each eigenvalue has a one-dimensional space of eigenfunctions. On an interval of length \(\pi\) the eigenvalues are \(n^{2}\), so the first three are 1, 4 and 9.
+Cada autovalor tem um espaço unidimensional de autofunções. Em um intervalo de comprimento \(\pi\) os autovalores são \(n^{2}\), então os três primeiros são 1, 4 e 9.
 
-## An example on an interval
+## Um exemplo em um intervalo
 
-Take \(p=1\), \(q=0\) and \(w=1\) on the interval from 0 to 2 with zero end values.
+Tome \(p=1\), \(q=0\) e \(w=1\) no intervalo de 0 a 2 com valores nulos nas extremidades.
 
-The eigenvalues are \((n\pi/2)^{2}\) and the functions are \(\sin(n\pi x/2)\). The first eigenvalue is \(\pi^{2}/4\), about 2.467. The first function has weighted norm squared equal to 1.
+Os autovalores são \((n\pi/2)^{2}\) e as funções são \(\sin(n\pi x/2)\). O primeiro autovalor é \(\pi^{2}/4\), aproximadamente 2,467. A primeira função tem norma ponderada ao quadrado igual a 1.
 
-Its integral against the second function is zero, as orthogonality promises.
+Sua integral contra a segunda função é zero, como a ortogonalidade promete.
 
-The weight changes the numbers, not the structure. The general theory promises as much.
+O peso muda os números, não a estrutura. A teoria geral promete exatamente isso.

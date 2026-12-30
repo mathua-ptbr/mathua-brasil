@@ -1,29 +1,29 @@
 [
   {
-    "label": "The surface",
-    "section": "The surface",
+    "label": "A superfície",
+    "section": "A superfície",
     "subgoals": [
-      "Set the Euler characteristic",
-      "Count cells",
-      "Compare with the plane"
+      "Definir a característica de Euler",
+      "Contar as células",
+      "Comparar com o plano"
     ]
   },
   {
-    "label": "Edge bound",
-    "section": "Edge bound",
+    "label": "Cota para as arestas",
+    "section": "Limite de arestas",
     "subgoals": [
-      "Bound the face lengths",
-      "Apply Euler's formula",
-      "Solve for the edge count"
+      "Limitar os comprimentos das faces",
+      "Aplicar a fórmula de Euler",
+      "Resolver para o número de arestas"
     ]
   },
   {
-    "label": "Complete graphs",
-    "section": "Complete graphs",
+    "label": "Grafos completos",
+    "section": "Grafos completos",
     "subgoals": [
-      "Count the edges of \\(K_7\\)",
-      "Check the bound",
-      "See why \\(K_8\\) fails"
+      "Contar as arestas de \\(K_7\\)",
+      "Verificar a cota",
+      "Ver por que \\(K_8\\) falha"
     ]
   }
 ]

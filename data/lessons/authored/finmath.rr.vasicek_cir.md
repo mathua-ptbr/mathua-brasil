@@ -1,41 +1,41 @@
-# Short-rate models: Vasicek and Cox-Ingersoll-Ross
+# Modelos de taxa curta: Vasicek e Cox-Ingersoll-Ross
 
-Short-rate models describe the instantaneous risk-free rate as a stochastic diffusion and imply the entire zero-coupon yield curve through bond pricing. The Vasicek model uses a Gaussian Ornstein-Uhlenbeck process that allows negative rates, while the Cox-Ingersoll-Ross model uses a square-root diffusion that can keep the short rate nonnegative under the Feller condition.
+Os modelos de taxa curta descrevem a taxa livre de risco instantânea como uma difusão estocástica e implicam toda a curva de juros de cupom zero por meio da precificação de títulos. O modelo de Vasicek usa um processo gaussiano de Ornstein-Uhlenbeck que permite taxas negativas, enquanto o modelo de Cox-Ingersoll-Ross usa uma difusão de raiz quadrada que pode manter a taxa curta não negativa sob a condição de Feller.
 
-## Vasicek and CIR short-rate models: definition and assumptions
+## Modelos de taxa curta de Vasicek e CIR: definição e hipóteses
 
-The Vasicek model specifies the short rate $r_t$ under a probability measure as
+O modelo de Vasicek especifica a taxa curta $r_t$ sob uma medida de probabilidade como
 $$dr_t=\kappa(\theta-r_t)\,dt+\sigma\,dW_t,$$
-where $\kappa>0$ is the speed of mean reversion, $\theta$ is the long-run mean rate, $\sigma>0$ is rate volatility and $W_t$ is Brownian motion. Its conditional expectation is
+em que $\kappa>0$ é a velocidade de reversão à média, $\theta$ é a taxa média de longo prazo, $\sigma>0$ é a volatilidade da taxa e $W_t$ é o movimento browniano. Sua esperança condicional é
 $$E[r_t]=\theta+(r_0-\theta)e^{-\kappa t},$$
-and its conditional variance is $\frac{\sigma^2}{2\kappa}(1-e^{-2\kappa t})$. Because the distribution is Gaussian for every $t>0$, Vasicek assigns positive probability to negative interest rates. The Cox-Ingersoll-Ross model modifies the diffusion coefficient to
+e sua variância condicional é $\frac{\sigma^2}{2\kappa}(1-e^{-2\kappa t})$. Como a distribuição é gaussiana para todo $t>0$, Vasicek atribui probabilidade positiva a taxas de juros negativas. O modelo de Cox-Ingersoll-Ross modifica o coeficiente de difusão para
 $$dr_t=\kappa(\theta-r_t)\,dt+\sigma\sqrt{r_t}\,dW_t,$$
-with $\kappa,\theta,\sigma>0$. It shares the same conditional mean formula but keeps $r_t\ge0$ when $r_0\ge0$ and the Feller condition
+com $\kappa,\theta,\sigma>0$. Ele compartilha a mesma fórmula de média condicional, mas mantém $r_t\ge0$ quando $r_0\ge0$ e a condição de Feller
 $$2\kappa\theta\ge\sigma^2$$
-holds; when the inequality is strict the origin is inaccessible and the rate stays strictly positive. Both models are affine term-structure models: zero-coupon bond prices have the form $P(t,T)=A(t,T)e^{-B(t,T)r_t}$ with explicit functions of $\kappa,\theta,\sigma$ and maturity. For Vasicek with zero market price of risk, $B=(1-e^{-\kappa T})/\kappa$ and $\ln A=(\theta-\sigma^2/(2\kappa^2))(B-T)-\sigma^2B^2/(4\kappa)$ at $t=0$. The formulas assume constant parameters, Markov diffusion and frictionless bond markets; they do not fit an arbitrary initial yield curve without calibration or time-dependent drift.
+é satisfeita; quando a desigualdade é estrita, a origem é inacessível e a taxa permanece estritamente positiva. Ambos os modelos são modelos de estrutura a termo afins: os preços de títulos de cupom zero têm a forma $P(t,T)=A(t,T)e^{-B(t,T)r_t}$ com funções explícitas de $\kappa,\theta,\sigma$ e do vencimento. Para Vasicek com preço de mercado do risco nulo, $B=(1-e^{-\kappa T})/\kappa$ e $\ln A=(\theta-\sigma^2/(2\kappa^2))(B-T)-\sigma^2B^2/(4\kappa)$ em $t=0$. As fórmulas pressupõem parâmetros constantes, difusão de Markov e mercados de títulos sem atrito; elas não se ajustam a uma curva de juros inicial arbitrária sem calibração ou deriva dependente do tempo.
 
-## Vasicek and CIR short-rate models: derivation and core formulas
+## Modelos de taxa curta de Vasicek e CIR: dedução e fórmulas centrais
 
-Taking expectations of the Vasicek SDE gives the ordinary differential equation $m'(t)=\kappa(\theta-m(t))$ for $m(t)=E[r_t]$ with $m(0)=r_0$. Separating variables and integrating yields $m(t)=\theta+(r_0-\theta)e^{-\kappa t}$, so the expected rate decays geometrically toward $\theta$ with half-life $\ln 2/\kappa$. Solving the SDE explicitly gives
+Tomando as esperanças da EDE de Vasicek, obtém-se a equação diferencial ordinária $m'(t)=\kappa(\theta-m(t))$ para $m(t)=E[r_t]$ com $m(0)=r_0$. Separando as variáveis e integrando, obtém-se $m(t)=\theta+(r_0-\theta)e^{-\kappa t}$, de modo que a taxa esperada decai geometricamente em direção a $\theta$ com meia-vida $\ln 2/\kappa$. Resolvendo a EDE explicitamente, obtém-se
 $$r_t=\theta+(r_0-\theta)e^{-\kappa t}+\sigma\int_0^t e^{-\kappa(t-s)}\,dW_s,$$
-whose stochastic integral is Gaussian with variance $\sigma^2\int_0^t e^{-2\kappa(t-s)}ds=\frac{\sigma^2}{2\kappa}(1-e^{-2\kappa t})$. For bond pricing, substitute the affine ansatz $P(t,T)=A(\tau)e^{-B(\tau)r_t}$ with $\tau=T-t$ into the Vasicek pricing PDE and match coefficients of $r_t$ to obtain $B'(\tau)=1-\kappa B(\tau)$ and a scalar ODE for $\ln A$. Solving with $B(0)=0$ gives $B=(1-e^{-\kappa\tau})/\kappa$ and the stated $\ln A$. For CIR the same affine ansatz leads to different Riccati equations because the diffusion coefficient is $\sigma^2r_t$, producing $B(\tau)=2(e^{\gamma\tau}-1)/(( \gamma+\kappa)(e^{\gamma\tau}-1)+2\gamma)$ with $\gamma=\sqrt{\kappa^2+2\sigma^2}$. The squared Bessel boundary classification shows that $r_t$ cannot hit zero when $2\kappa\theta\ge\sigma^2$; when the inequality fails the origin is attainable and the process may spend time at zero.
+cuja integral estocástica é gaussiana com variância $\sigma^2\int_0^t e^{-2\kappa(t-s)}ds=\frac{\sigma^2}{2\kappa}(1-e^{-2\kappa t})$. Para a precificação de títulos, substitui-se a forma afim $P(t,T)=A(\tau)e^{-B(\tau)r_t}$ com $\tau=T-t$ na EDP de precificação de Vasicek e igualam-se os coeficientes de $r_t$ para obter $B'(\tau)=1-\kappa B(\tau)$ e uma EDO escalar para $\ln A$. Resolvendo com $B(0)=0$, obtém-se $B=(1-e^{-\kappa\tau})/\kappa$ e o $\ln A$ indicado. Para CIR, a mesma forma afim leva a equações de Riccati diferentes, porque o coeficiente de difusão é $\sigma^2r_t$, produzindo $B(\tau)=2(e^{\gamma\tau}-1)/(( \gamma+\kappa)(e^{\gamma\tau}-1)+2\gamma)$ com $\gamma=\sqrt{\kappa^2+2\sigma^2}$. A classificação de fronteira do Bessel quadrático mostra que $r_t$ não pode atingir zero quando $2\kappa\theta\ge\sigma^2$; quando a desigualdade falha, a origem é atingível e o processo pode passar tempo em zero.
 
-## Vasicek and CIR short-rate models: worked example and boundary cases
+## Modelos de taxa curta de Vasicek e CIR: exemplo resolvido e casos de fronteira
 
-Suppose a Vasicek model has current short rate 5 percent, long-run mean 6 percent and mean-reversion speed $\kappa=0.5$ per year. After $t=2$ years the expected short rate is
-$$E[r_2]=6+(5-6)e^{-0.5\times 2}=6-e^{-1}=5.63\text{ percent}.$$
-The expected rate moves most of the way toward the long-run mean over four mean-reversion half-lives. For a CIR model with $\kappa=0.5$, $\theta=0.06$ and $\sigma=0.20$, the Feller ratio is
+Suponha que um modelo de Vasicek tenha taxa curta atual de 5 por cento, média de longo prazo de 6 por cento e velocidade de reversão à média $\kappa=0.5$ por ano. Após $t=2$ anos, a taxa curta esperada é
+$$E[r_2]=6+(5-6)e^{-0.5\times 2}=6-e^{-1}=5.63\text{ por cento}.$$
+A taxa esperada percorre a maior parte do caminho em direção à média de longo prazo ao longo de quatro meias-vidas de reversão à média. Para um modelo CIR com $\kappa=0.5$, $\theta=0.06$ e $\sigma=0.20$, a razão de Feller é
 $$\frac{2\kappa\theta}{\sigma^2}=\frac{2(0.5)(0.06)}{0.04}=1.50,$$
-which exceeds one, so the origin is inaccessible and the CIR short rate remains strictly positive. At the boundary $\kappa\to0$ the Vasicek SDE becomes Brownian motion with drift $\theta$ and no mean reversion, while the expectation formula tends to $r_0+\theta t$; when $t=0$ the expected rate equals the current rate in both models.
+que excede um, de modo que a origem é inacessível e a taxa curta CIR permanece estritamente positiva. No limite $\kappa\to0$, a EDE de Vasicek torna-se movimento browniano com deriva $\theta$ e sem reversão à média, enquanto a fórmula da esperança tende a $r_0+\theta t$; quando $t=0$, a taxa esperada é igual à taxa atual em ambos os modelos.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that the Vasicek model guarantees nonnegative interest rates is false. For any $t>0$ the Vasicek rate is normally distributed with mean $E[r_t]$ and positive variance $\frac{\sigma^2}{2\kappa}(1-e^{-2\kappa t})$. Even when $r_0=1$ percent, $\theta=1$ percent and $\kappa=0.5$, a positive volatility such as $\sigma=5$ percent gives positive probability to the event $r_t<0$ because the normal density is positive on the entire real line. The model satisfies its SDE with constant positive parameters; the negative-rate probability is a structural feature, not a calibration error. The CIR model addresses this by using $\sigma\sqrt{r_t}$ with the Feller condition, whereas Vasicek does not.
+A afirmação de que o modelo de Vasicek garante taxas de juros não negativas é falsa. Para qualquer $t>0$, a taxa de Vasicek é normalmente distribuída com média $E[r_t]$ e variância positiva $\frac{\sigma^2}{2\kappa}(1-e^{-2\kappa t})$. Mesmo quando $r_0=1$ por cento, $\theta=1$ por cento e $\kappa=0.5$, uma volatilidade positiva como $\sigma=5$ por cento dá probabilidade positiva ao evento $r_t<0$, porque a densidade normal é positiva em toda a reta real. O modelo satisfaz sua EDE com parâmetros positivos constantes; a probabilidade de taxa negativa é uma característica estrutural, não um erro de calibração. O modelo CIR resolve isso usando $\sigma\sqrt{r_t}$ com a condição de Feller, enquanto Vasicek não o faz.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse the Feller condition with existence of the CIR process: the square-root diffusion has a nonnegative solution without the inequality, but the boundary at zero is attainable when $2\kappa\theta<\sigma^2$ and the rate can hit zero, which is problematic for negative rates and some pricing formulas. Another error is to use the same affine bond coefficients for Vasicek and CIR even though the CIR Riccati equations differ because of the $\sigma^2r_t$ diffusion term. Finally, the expectation formula gives the mean rate, not the whole yield curve; bond prices require the affine $A$ and $B$ functions and a market-price-of-risk assumption.
+Um erro comum é confundir a condição de Feller com a existência do processo CIR: a difusão de raiz quadrada tem solução não negativa sem a desigualdade, mas a fronteira em zero é atingível quando $2\kappa\theta<\sigma^2$ e a taxa pode atingir zero, o que é problemático para taxas negativas e algumas fórmulas de precificação. Outro erro é usar os mesmos coeficientes afins de título para Vasicek e CIR, ainda que as equações de Riccati do CIR sejam diferentes por causa do termo de difusão $\sigma^2r_t$. Por fim, a fórmula da esperança fornece a taxa média, não a curva de juros inteira; os preços de títulos exigem as funções afins $A$ e $B$ e uma hipótese sobre o preço de mercado do risco.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on stochastic differential equations, the spot-rate curve and affine bond pricing. It leads to Hull-White no-arbitrage calibration, multi-factor short-rate models, the CIR variance process inside the Heston model and credit-risk structural models that use diffusion processes for firm value.
+Esta aula baseia-se em equações diferenciais estocásticas, na curva de taxa à vista e na precificação afim de títulos. Ela conduz à calibração sem arbitragem de Hull-White, a modelos de taxa curta multifatoriais, ao processo de variância CIR dentro do modelo de Heston e a modelos estruturais de risco de crédito que usam processos de difusão para o valor da firma.

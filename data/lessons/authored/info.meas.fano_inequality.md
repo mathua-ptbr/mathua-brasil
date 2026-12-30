@@ -1,44 +1,44 @@
-# Fano's inequality and error bounds
+# Desigualdade de Fano e cotas de erro
 
-Fano's inequality converts a bound on decoding error probability into an upper bound on the conditional entropy of the message given the channel output. It is the bridge between information entropy and error probability in converse proofs.
+A desigualdade de Fano converte uma cota sobre a probabilidade de erro de decodificação em uma cota superior para a entropia condicional da mensagem dado o sinal de saída do canal. Ela é a ponte entre a entropia da informação e a probabilidade de erro nas provas de recíproca.
 
-## Fano's inequality and error probability
+## Desigualdade de Fano e probabilidade de erro
 
-Let $S$ be a random variable on a finite alphabet of size $M$ and let $\hat S(Y)$ be an estimator. Define the error probability $P_e=\Pr(\hat S(Y)\ne S)$. Fano's inequality states
+Seja $S$ uma variável aleatória sobre um alfabeto finito de tamanho $M$ e seja $\hat S(Y)$ um estimador. Defina a probabilidade de erro $P_e=\Pr(\hat S(Y)\ne S)$. A desigualdade de Fano afirma que
 $$H(S\mid Y)\le h_2(P_e)+P_e\log_2(M-1)\le 1+P_e\log_2 M.$$
-The proof introduces the error indicator $E=\mathbf 1\{\hat S(Y)\ne S\}$ and applies the chain rule to $H(S,E\mid Y)=H(E\mid Y)+H(S\mid E,Y)$. The error term contributes $h_2(P_e)$ while the no-error term is zero and the error term is bounded by $\log_2(M-1)$.
+A demonstração introduz o indicador de erro $E=\mathbf 1\{\hat S(Y)\ne S\}$ e aplica a regra da cadeia a $H(S,E\mid Y)=H(E\mid Y)+H(S\mid E,Y)$. O termo de erro contribui com $h_2(P_e)$, enquanto o termo sem erro é nulo e o termo com erro é limitado por $\log_2(M-1)$.
 
-## Converse bound on decoding error
+## Cota de recíproca sobre o erro de decodificação
 
-Rearranging Fano's inequality for $M\ge 3$ gives a lower bound on error probability
+Reorganizando a desigualdade de Fano para $M\ge 3$, obtém-se uma cota inferior para a probabilidade de erro
 $$P_e\ge\frac{H(S\mid Y)-1}{\log_2(M-1)}.$$
-For $M=2$ the denominator vanishes and one uses the sharp binary form $H(S\mid Y)\le h_2(P_e)$ instead. In channel coding $S$ is the uniformly distributed message of entropy $\log_2 M$ and $Y$ is the received block, so Fano's inequality relates residual uncertainty to block error rate and seeds the converse rate bound.
+Para $M=2$ o denominador se anula e usa-se a forma binária exata $H(S\mid Y)\le h_2(P_e)$. Na codificação de canal, $S$ é a mensagem uniformemente distribuída de entropia $\log_2 M$ e $Y$ é o bloco recebido, de modo que a desigualdade de Fano relaciona a incerteza residual à taxa de erro de bloco e fundamenta a cota de recíproca da taxa.
 
-## Binary case and tightness
+## Caso binário e exatidão
 
-For a binary message the bound reduces to $H(S\mid Y)\le h_2(P_e)$, which can be tight when the channel is symmetric and decisions are randomized optimally. At $P_e=1/4$ the bound is $h_2(1/4)=0.811278$ bits, and at $P_e=1/8$ it is $h_2(1/8)=0.543564$ bits. The logarithmic term $P_e\log_2(M-1)$ accounts for the remaining $M-1$ candidate messages on an error and grows with alphabet size.
+Para uma mensagem binária, a cota se reduz a $H(S\mid Y)\le h_2(P_e)$, que pode ser exata quando o canal é simétrico e as decisões são aleatorizadas de forma ótima. Em $P_e=1/4$ a cota é $h_2(1/4)=0,811278$ bits, e em $P_e=1/8$ ela é $h_2(1/8)=0,543564$ bits. O termo logarítmico $P_e\log_2(M-1)$ responde pelas $M-1$ mensagens candidatas restantes em caso de erro e cresce com o tamanho do alfabeto.
 
-## Derivation
+## Dedução
 
-Let $E=\mathbf 1\{\hat S(Y)\ne S\}$. Conditioning reduces entropy, so
+Seja $E=\mathbf 1\{\hat S(Y)\ne S\}$. O condicionamento reduz a entropia, logo
 $$H(S\mid Y)\le H(S,E\mid Y)=H(E\mid Y)+H(S\mid E,Y).$$
-The binary error indicator satisfies $H(E\mid Y)\le h_2(P_e)$. When $E=1$, $S$ ranges over at most $M-1$ values given $Y$, so $H(S\mid E=1,Y)\le\log_2(M-1)$; when $E=0$ this entropy is zero. Weighting by $P_e$ gives
+O indicador binário de erro satisfaz $H(E\mid Y)\le h_2(P_e)$. Quando $E=1$, $S$ assume no máximo $M-1$ valores dados $Y$, de modo que $H(S\mid E=1,Y)\le\log_2(M-1)$; quando $E=0$, essa entropia é nula. Ponderando por $P_e$, obtém-se
 $$H(S\mid Y)\le h_2(P_e)+P_e\log_2(M-1)\le 1+P_e\log_2 M.$$
 
-## Worked example
+## Exemplo resolvido
 
-Take a four-valued message and an estimator with error probability $P_e=1/8$. Then the binary entropy term is
-$$h_2(1/8)=-\tfrac18\log_2\tfrac18-\tfrac78\log_2\tfrac78=0.543564\text{ bits}.$$
-The error branch also pays $P_e\log_2(M-1)=(1/8)\log_2 3=0.198119$ bits, so Fano's bound is $0.543564+0.198119=0.741683$ bits. For the converse direction suppose $H(S\mid Y)=2$ bits and $M=4$. Then $P_e\ge(2-1)/\log_2 3=0.630930$, so an error rate below about 0.631 is impossible at that residual entropy.
+Considere uma mensagem de quatro valores e um estimador com probabilidade de erro $P_e=1/8$. Então o termo de entropia binária é
+$$h_2(1/8)=-\tfrac18\log_2\tfrac18-\tfrac78\log_2\tfrac78=0,543564\text{ bits}.$$
+O ramo de erro também paga $P_e\log_2(M-1)=(1/8)\log_2 3=0,198119$ bits, de modo que a cota de Fano é $0,543564+0,198119=0,741683$ bits. Para a direção da recíproca, suponha $H(S\mid Y)=2$ bits e $M=4$. Então $P_e\ge(2-1)/\log_2 3=0,630930$, de modo que uma taxa de erro abaixo de cerca de 0,631 é impossível com essa entropia residual.
 
-## Counterexample
+## Contraexemplo
 
-Fano's inequality is an upper bound on entropy given error probability and can be loose. For a deterministic estimator with $P_e=0$ it gives $H(S\mid Y)\le 0$, which is tight. For $M=2$ and $P_e=0.5$ it gives $H(S\mid Y)\le 1$ bit, which is simply the trivial binary entropy bound and does not imply that every distribution with entropy below one is achievable by a 50 percent error estimator. Conversely the naive division formula $(H-1)/\log_2(M-1)$ is undefined at $M=2$ because $\log_2 1=0$.
+A desigualdade de Fano é uma cota superior para a entropia dada a probabilidade de erro e pode ser frouxa. Para um estimador determinístico com $P_e=0$, ela fornece $H(S\mid Y)\le 0$, o que é exato. Para $M=2$ e $P_e=0,5$, ela fornece $H(S\mid Y)\le 1$ bit, o que é simplesmente a cota trivial da entropia binária e não implica que toda distribuição com entropia abaixo de um seja atingível por um estimador com 50 por cento de erro. Por outro lado, a fórmula ingênua de divisão $(H-1)/\log_2(M-1)$ é indefinida em $M=2$ porque $\log_2 1=0$.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to apply the $M\ge 3$ lower-bound formula with $M=2$ and divide by zero, or to use $H(S)$ rather than $H(S\mid Y)$ in the converse. Another error is to forget that $P_e$ in the bound is the error probability of the estimator given $Y$ and not the prior probability of the most likely message.
+Um erro comum é aplicar a fórmula da cota inferior para $M\ge 3$ com $M=2$ e dividir por zero, ou usar $H(S)$ em vez de $H(S\mid Y)$ na recíproca. Outro erro é esquecer que $P_e$ na cota é a probabilidade de erro do estimador dado $Y$ e não a probabilidade a priori da mensagem mais provável.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on conditioning, mutual information and the data-processing inequality and leads to the channel coding converse and source-channel separation.
+Esta aula se apoia em condicionamento, informação mútua e na desigualdade de processamento de dados e conduz à recíproca da codificação de canal e à separação fonte-canal.

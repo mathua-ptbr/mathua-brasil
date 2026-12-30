@@ -1,29 +1,29 @@
 [
   {
-    "label": "Keller-Segel chemotaxis model",
-    "section": "Keller-Segel chemotaxis model",
+    "label": "Modelo de quimiotaxia de Keller-Segel",
+    "section": "Modelo de quimiotaxia de Keller-Segel",
     "subgoals": [
-      "Write the Keller-Segel cell and attractant equations and interpret each term",
-      "Compute the chemotactic flux magnitude chi rho |grad c|",
-      "Explain why uniform attractant causes no chemotactic movement"
+      "Escrever as equações de Keller-Segel para as células e para o atrativo e interpretar cada termo",
+      "Calcular o módulo do fluxo quimiotático chi rho |grad c|",
+      "Explicar por que um atrativo uniforme não causa movimento quimiotático"
     ]
   },
   {
-    "label": "Critical mass in two dimensions",
-    "section": "Critical mass in two dimensions",
+    "label": "Massa crítica em duas dimensões",
+    "section": "Massa crítica em duas dimensões",
     "subgoals": [
-      "State the two-dimensional critical mass Mc=8 pi D/chi",
-      "Explain how increasing D or chi shifts the aggregation threshold",
-      "Distinguish the parabolic-elliptic classical model from other variants"
+      "Enunciar a massa crítica bidimensional Mc=8 pi D/chi",
+      "Explicar como o aumento de D ou de chi desloca o limiar de agregação",
+      "Distinguir o modelo clássico parabólico-elíptico de outras variantes"
     ]
   },
   {
-    "label": "Chemotactic Peclet number",
-    "section": "Chemotactic Peclet number",
+    "label": "Número de Péclet quimiotático",
+    "section": "Número de Péclet quimiotático",
     "subgoals": [
-      "Form the dimensionless group chi rho L/D and identify its numerator and denominator",
-      "Interpret Pe much larger than one as chemotaxis-dominated transport",
-      "Explain why larger diffusion lowers the Peclet number"
+      "Formar o grupo adimensional chi rho L/D e identificar seu numerador e seu denominador",
+      "Interpretar Pe muito maior que um como transporte dominado pela quimiotaxia",
+      "Explicar por que uma difusão maior diminui o número de Péclet"
     ]
   }
 ]

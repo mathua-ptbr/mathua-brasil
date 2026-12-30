@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weak dominance definition and boundary ties",
-    "section": "Weak dominance definition and boundary ties",
+    "label": "Definição de dominância fraca e empates na fronteira",
+    "section": "Definição de dominância fraca e empates na fronteira",
     "subgoals": [
-      "Check weak dominance across columns including ties",
-      "Find the boundary payoff for weak dominance",
-      "Distinguish weak dominance from strict dominance"
+      "Verificar a dominância fraca entre colunas, incluindo empates",
+      "Encontrar o pagamento de fronteira para a dominância fraca",
+      "Distinguir dominância fraca de dominância estrita"
     ]
   },
   {
-    "label": "Iterated elimination of weakly dominated strategies",
-    "section": "Iterated elimination of weakly dominated strategies",
+    "label": "Eliminação iterada de estratégias fracamente dominadas",
+    "section": "Eliminação iterada de estratégias fracamente dominadas",
     "subgoals": [
-      "Eliminate weakly dominated strategies round by round",
-      "Compute surviving profile counts",
-      "Show by example that weak deletion can depend on order"
+      "Eliminar estratégias fracamente dominadas rodada a rodada",
+      "Calcular as contagens de perfis sobreviventes",
+      "Mostrar por exemplo que a eliminação fraca pode depender da ordem"
     ]
   },
   {
-    "label": "Weak dominance and strict advantage counts",
-    "section": "Weak dominance and strict advantage counts",
+    "label": "Dominância fraca e contagens de vantagem estrita",
+    "section": "Dominância fraca e contagens de vantagem estrita",
     "subgoals": [
-      "Count ties and strict wins in a dominance relation",
-      "Verify the strict-improvement part of weak dominance",
-      "Identify boundary cases where only ties occur"
+      "Contar empates e vitórias estritas em uma relação de dominância",
+      "Verificar a parte de melhoria estrita da dominância fraca",
+      "Identificar casos de fronteira em que ocorrem apenas empates"
     ]
   }
 ]

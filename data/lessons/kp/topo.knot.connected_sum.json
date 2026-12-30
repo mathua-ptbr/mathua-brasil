@@ -1,29 +1,29 @@
 [
   {
-    "label": "Crossing numbers",
-    "section": "Crossing numbers",
+    "label": "Números de cruzamento",
+    "section": "Números de cruzamento",
     "subgoals": [
-      "Add the crossing numbers",
-      "Check two trefoils",
-      "Check a trefoil and the unknot"
+      "Somar os números de cruzamento",
+      "Verificar dois trevos",
+      "Verificar um trevo e o nó trivial"
     ]
   },
   {
-    "label": "Genera",
-    "section": "Genera",
+    "label": "Gêneros",
+    "section": "Gêneros",
     "subgoals": [
-      "Add the genera",
-      "Check two trefoils",
-      "Check the unknot"
+      "Somar os gêneros",
+      "Verificar dois trevos",
+      "Verificar o nó trivial"
     ]
   },
   {
-    "label": "Alexander polynomials",
-    "section": "Alexander polynomials",
+    "label": "Polinômios de Alexander",
+    "section": "Polinômios de Alexander",
     "subgoals": [
-      "Multiply the polynomials",
-      "Add the degrees",
-      "Check two trefoils"
+      "Multiplicar os polinômios",
+      "Somar os graus",
+      "Verificar dois trevos"
     ]
   }
 ]

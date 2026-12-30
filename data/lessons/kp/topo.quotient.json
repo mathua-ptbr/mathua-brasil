@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the circle from an interval",
-    "section": "Worked: the circle from an interval",
+    "label": "Resolvido: a circunferência a partir de um intervalo",
+    "section": "Resolvido: a circunferência a partir de um intervalo",
     "subgoals": [
-      "Collapse the endpoint class to one point",
-      "Pull neighbourhoods back to both ends",
-      "Match the quotient against the circle"
+      "Colapsar a classe dos extremos em um único ponto",
+      "Puxar as vizinhanças de volta para ambas as extremidades",
+      "Comparar o quociente com a circunferência"
     ]
   },
   {
-    "label": "Worked: the quotient map is continuous",
-    "section": "Worked: the quotient map is continuous",
+    "label": "Resolvido: a aplicação quociente é contínua",
+    "section": "Resolvido: a aplicação quociente é contínua",
     "subgoals": [
-      "Take an open set in the quotient",
-      "Read openness off the preimage rule",
-      "Conclude continuity by construction"
+      "Tomar um conjunto aberto no quociente",
+      "Ler a abertura a partir da regra da pré-imagem",
+      "Concluir a continuidade por construção"
     ]
   },
   {
-    "label": "When the quotient is not Hausdorff",
-    "section": "When the quotient is not Hausdorff",
+    "label": "Quando o quociente não é de Hausdorff",
+    "section": "Quando o quociente não é de Hausdorff",
     "subgoals": [
-      "Collapse a non-closed set to a point",
-      "Show every neighbourhood reaches the missing limit",
-      "Conclude separation fails"
+      "Colapsar um conjunto não fechado em um ponto",
+      "Mostrar que toda vizinhança alcança o limite ausente",
+      "Concluir que a separação falha"
     ]
   }
 ]

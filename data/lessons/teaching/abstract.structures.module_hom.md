@@ -1,21 +1,21 @@
-# Module Homomorphisms
+# Homomorfismos de Módulos
 
-**Module homomorphism:** Let $M$ and $N$ be modules over the same ring $R$. A function $f: M \to N$ is an $R$-module homomorphism if $f(x + y) = f(x) + f(y)$ and $f(rx) = r f(x)$ for all $x, y \in M$ and all $r \in R$.
+**Homomorfismo de módulos:** Sejam $M$ e $N$ módulos sobre o mesmo anel $R$. Uma função $f: M \to N$ é um homomorfismo de $R$-módulos se $f(x + y) = f(x) + f(y)$ e $f(rx) = r f(x)$ para todos $x, y \in M$ e todo $r \in R$.
 
-## Maps that preserve addition and scaling
+## Aplicações que preservam a adição e a multiplicação por escalar
 
-The first condition makes $f$ a homomorphism of the additive groups, and the second makes it respect the ring action. The scalar $r$ is not an argument of $f$, so it appears unchanged on the right of the equation. A bijective module homomorphism is an isomorphism, and its inverse is automatically a module homomorphism as well.
+A primeira condição faz de $f$ um homomorfismo dos grupos aditivos, e a segunda faz com que ele respeite a ação do anel. O escalar $r$ não é um argumento de $f$, portanto aparece inalterado no lado direito da equação. Um homomorfismo de módulos bijetor é um isomorfismo, e sua inversa é automaticamente um homomorfismo de módulos também.
 
-## Kernels, images and injectivity
+## Núcleos, imagens e injetividade
 
-The kernel $\{x : f(x) = 0\}$ is a submodule of the domain, and the image is a submodule of the codomain. Because $f(x) = f(y)$ exactly when $f(x - y) = 0$, the map is injective precisely when its kernel is $\{0\}$. The first isomorphism theorem then gives $M/\ker f \cong \operatorname{im} f$ as modules.
+O núcleo $\{x : f(x) = 0\}$ é um submódulo do domínio, e a imagem é um submódulo do contradomínio. Como $f(x) = f(y)$ exatamente quando $f(x - y) = 0$, a aplicação é injetora precisamente quando seu núcleo é $\{0\}$. O primeiro teorema do isomorfismo fornece então $M/\ker f \cong \operatorname{im} f$ como módulos.
 
-## Worked: homomorphisms from Z_2 to Z_4
+## Resolvido: homomorfismos de Z_2 em Z_4
 
-As $Z$-modules these are abelian groups, and a homomorphism is fixed by the image of the class of 1.
+Como $Z$-módulos, esses são grupos abelianos, e um homomorfismo fica determinado pela imagem da classe de 1.
 
-1. In $Z_2$ we have $2 \cdot 1 = 0$, so the image $a$ must satisfy $2a = 0$ in $Z_4$.
-2. The solutions are $a = 0$ and $a = 2$.
-3. So there are exactly two $Z$-module homomorphisms from $Z_2$ to $Z_4$.
+1. Em $Z_2$ temos $2 \cdot 1 = 0$, então a imagem $a$ deve satisfazer $2a = 0$ em $Z_4$.
+2. As soluções são $a = 0$ e $a = 2$.
+3. Portanto, existem exatamente dois homomorfismos de $Z$-módulos de $Z_2$ em $Z_4$.
 
-The count is the size of the annihilator of 2 in $Z_4$, which is the subgroup $\{0, 2\}$.
+A contagem é o tamanho do anulador de 2 em $Z_4$, que é o subgrupo $\{0, 2\}$.

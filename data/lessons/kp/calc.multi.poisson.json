@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Laplacian",
-    "section": "The Laplacian",
+    "label": "O laplaciano",
+    "section": "O laplaciano",
     "subgoals": [
-      "Write the governing relation for the poisson equation",
-      "Substitute the given values in the the laplacian step",
-      "Simplify and state the the laplacian result"
+      "Escrever a relação que rege a equação de Poisson",
+      "Substituir os valores dados na etapa do laplaciano",
+      "Simplificar e indicar o resultado do laplaciano"
     ]
   },
   {
-    "label": "A particular solution",
-    "section": "A particular solution",
+    "label": "Uma solução particular",
+    "section": "Uma solução particular",
     "subgoals": [
-      "Write the governing relation for the poisson equation",
-      "Substitute the given values in the a particular solution step",
-      "Simplify and state the a particular solution result"
+      "Escrever a relação que rege a equação de Poisson",
+      "Substituir os valores dados na etapa da solução particular",
+      "Simplificar e indicar o resultado da solução particular"
     ]
   },
   {
-    "label": "Compatibility",
-    "section": "Compatibility",
+    "label": "Compatibilidade",
+    "section": "Compatibilidade",
     "subgoals": [
-      "Write the governing relation for the poisson equation",
-      "Substitute the given values in the compatibility step",
-      "Simplify and state the compatibility result"
+      "Escrever a relação que rege a equação de Poisson",
+      "Substituir os valores dados na etapa da compatibilidade",
+      "Simplificar e indicar o resultado da compatibilidade"
     ]
   }
 ]

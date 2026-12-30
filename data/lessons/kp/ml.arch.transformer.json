@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one attention computation",
-    "section": "Worked: one attention computation",
+    "label": "Resolvido: um cálculo de atenção",
+    "section": "Resolvido: um cálculo de atenção",
     "subgoals": [
-      "Score the query against each key",
-      "Normalize scores into weights",
-      "Mix values by the weights"
+      "Pontuar a consulta em relação a cada chave",
+      "Normalizar as pontuações em pesos",
+      "Misturar os valores pelos pesos"
     ]
   },
   {
-    "label": "Worked: dimensions and cost",
-    "section": "Worked: dimensions and cost",
+    "label": "Resolvido: dimensões e custo",
+    "section": "Resolvido: dimensões e custo",
     "subgoals": [
-      "Size the n-by-n score matrix",
-      "Split width across heads",
-      "Add encodings for order"
+      "Dimensionar a matriz de pontuações n por n",
+      "Dividir a largura entre as cabeças",
+      "Adicionar codificações para a ordem"
     ]
   },
   {
-    "label": "When attention is too expensive",
-    "section": "When attention is too expensive",
+    "label": "Quando a atenção é cara demais",
+    "section": "Quando a atenção é cara demais",
     "subgoals": [
-      "Price quadratic cost at long n",
-      "Mask the future for generation",
-      "Swap in sparse or linear variants"
+      "Calcular o custo quadrático para n grande",
+      "Mascarar o futuro para a geração",
+      "Trocar por variantes esparsas ou lineares"
     ]
   }
 ]

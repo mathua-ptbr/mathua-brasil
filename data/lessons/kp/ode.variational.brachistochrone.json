@@ -1,29 +1,29 @@
 [
   {
-    "label": "The functional",
-    "section": "The functional",
+    "label": "O funcional",
+    "section": "O funcional",
     "subgoals": [
-      "Write the arc length",
-      "Use energy conservation for the speed",
-      "Form the time integral"
+      "Escrever o comprimento de arco",
+      "Usar a conservação de energia para a velocidade",
+      "Formar a integral de tempo"
     ]
   },
   {
-    "label": "The first integral",
-    "section": "The first integral",
+    "label": "A primeira integral",
+    "section": "A primeira integral",
     "subgoals": [
-      "Note the missing coordinate",
-      "Apply the Beltrami identity",
-      "Separate the equation"
+      "Observar a coordenada ausente",
+      "Aplicar a identidade de Beltrami",
+      "Separar a equação"
     ]
   },
   {
-    "label": "The solution",
-    "section": "The solution",
+    "label": "A solução",
+    "section": "A solução",
     "subgoals": [
-      "Parametrise the cycloid",
-      "Check the initial slope",
-      "Read the descent time"
+      "Parametrizar a cicloide",
+      "Verificar a inclinação inicial",
+      "Ler o tempo de descida"
     ]
   }
 ]

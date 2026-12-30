@@ -1,29 +1,29 @@
 [
   {
-    "label": "Load factor",
-    "section": "Load factor",
+    "label": "Fator de carga",
+    "section": "Fator de carga",
     "subgoals": [
-      "Compute alpha=n/m",
-      "Read the probe formula",
-      "Keep alpha away from one"
+      "Calcular alfa=n/m",
+      "Ler a fórmula de sondagem",
+      "Manter alfa longe de um"
     ]
   },
   {
-    "label": "Collisions and chaining",
-    "section": "Collisions and chaining",
+    "label": "Colisões e encadeamento",
+    "section": "Colisões e encadeamento",
     "subgoals": [
-      "Count bucket collisions",
-      "Explain a bad hash function",
-      "Separate expected from worst case"
+      "Contar colisões em baldes",
+      "Explicar uma função hash ruim",
+      "Separar o caso esperado do pior caso"
     ]
   },
   {
-    "label": "Resizing and amortized cost",
-    "section": "Resizing and amortized cost",
+    "label": "Redimensionamento e custo amortizado",
+    "section": "Redimensionamento e custo amortizado",
     "subgoals": [
-      "Sum the copied keys over doublings",
-      "Divide by the number of insertions",
-      "Separate amortized from expected"
+      "Somar as chaves copiadas ao longo das duplicações",
+      "Dividir pelo número de inserções",
+      "Separar o amortizado do esperado"
     ]
   }
 ]

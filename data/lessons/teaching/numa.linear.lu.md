@@ -1,15 +1,15 @@
-# LU Factorization
+# Fatoração LU
 
-**LU factorization:** write the matrix as the product of a lower-triangular matrix and an upper-triangular matrix, so the same elimination can be reused for many right-hand sides.
+**Fatoração LU:** escrever a matriz como o produto de uma matriz triangular inferior por uma matriz triangular superior, de modo que a mesma eliminação possa ser reutilizada para muitos lados direitos.
 
-## Separating the elimination from the data
+## Separando a eliminação dos dados
 
-Gaussian elimination is a sequence of row operations that turns the matrix into an upper-triangular one. Recording the multipliers in a lower-triangular matrix turns that process into a factorization of the original matrix. Once the factors are known, a new right-hand side is handled by two cheap triangular solves instead of a fresh elimination.
+A eliminação de Gauss é uma sequência de operações elementares sobre as linhas que transforma a matriz em uma matriz triangular superior. Registrar os multiplicadores em uma matriz triangular inferior transforma esse processo em uma fatoração da matriz original. Uma vez conhecidos os fatores, um novo lado direito é resolvido por duas substituições triangulares baratas, em vez de uma nova eliminação.
 
-## Worked: the multiplier
+## Resolvido: o multiplicador
 
-The multiplier that clears the entry below the pivot is that entry divided by the pivot. For a matrix whose first entry is two and whose lower-left entry is four, the multiplier is two. Each multiplier is exactly one entry of the lower-triangular factor, so the factorization is read off from the elimination rather than computed separately.
+O multiplicador que zera a entrada abaixo do pivô é essa entrada dividida pelo pivô. Para uma matriz cuja primeira entrada é dois e cuja entrada inferior esquerda é quatro, o multiplicador é dois. Cada multiplicador é exatamente uma entrada do fator triangular inferior, de modo que a fatoração é lida diretamente da eliminação, em vez de calculada separadamente.
 
-## Solving and factoring again
+## Resolvendo e fatorando novamente
 
-With the factorization in hand, solving is a forward substitution with the lower factor followed by a back-substitution with the upper one. Pivoting interleaves row interchanges with the factors, giving a permuted factorization in which the lower factor is still triangular. The factorization costs the same as one elimination and pays off when many right-hand sides share the same matrix.
+Com a fatoração em mãos, a resolução consiste em uma substituição direta com o fator inferior, seguida de uma substituição inversa com o fator superior. O pivoteamento intercala trocas de linhas com os fatores, produzindo uma fatoração permutada na qual o fator inferior continua triangular. A fatoração custa o mesmo que uma eliminação e compensa quando muitos lados direitos compartilham a mesma matriz.

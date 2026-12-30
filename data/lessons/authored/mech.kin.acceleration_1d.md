@@ -1,52 +1,52 @@
-# Acceleration and constant-acceleration kinematics
+# Aceleração e cinemática de aceleração constante
 
-Whenever an object speeds up, slows down or reverses direction along a line, its velocity is changing in time. Acceleration measures that rate of change and provides the direct kinematic bridge to Newtonian dynamics because forces produce accelerations rather than velocities. When the net force on a body is steady, acceleration stays constant and the entire trajectory collapses to a compact algebraic family of equations linking position, velocity, acceleration and elapsed time. These relations govern falling bodies near Earth's surface, braking vehicles and uniformly accelerating trains whenever drag and curvature are negligible.
+Sempre que um objeto acelera, desacelera ou inverte o sentido ao longo de uma reta, sua velocidade está variando no tempo. A aceleração mede essa taxa de variação e fornece a ponte cinemática direta com a dinâmica newtoniana, pois as forças produzem acelerações, e não velocidades. Quando a força resultante sobre um corpo é constante, a aceleração permanece constante e toda a trajetória se reduz a uma família algébrica compacta de equações que relacionam posição, velocidade, aceleração e tempo decorrido. Essas relações governam corpos em queda livre nas proximidades da superfície da Terra, veículos freando e trens em aceleração uniforme, sempre que o arrasto e a curvatura forem desprezíveis.
 
-## Definition
+## Definição
 
-For one-dimensional motion along an $x$-axis with unit vector $\hat{\mathbf{i}}$, instantaneous acceleration is $a_x(t) = dv_x/dt = d^2x/dt^2$, with dimension $[L][T]^{-2}$ and SI unit $\text{m/s}^2$. Average acceleration over $[t_1, t_2]$ is $a_{\text{avg}} = (v_x(t_2) - v_x(t_1))/(t_2 - t_1)$. We take the positive $x$-direction as fixed beforehand; an object speeds up when $v_x$ and $a_x$ share the same sign and slows down when they carry opposite signs. Initial conditions at $t = 0$ are denoted $x_0 = x(0)$ and $v_0 = v_x(0)$.
+Para o movimento unidimensional ao longo de um eixo $x$ com vetor unitário $\hat{\mathbf{i}}$, a aceleração instantânea é $a_x(t) = dv_x/dt = d^2x/dt^2$, com dimensão $[L][T]^{-2}$ e unidade SI $\text{m/s}^2$. A aceleração média em $[t_1, t_2]$ é $a_{\text{avg}} = (v_x(t_2) - v_x(t_1))/(t_2 - t_1)$. Tomamos o sentido positivo de $x$ como fixado previamente; um objeto acelera quando $v_x$ e $a_x$ têm o mesmo sinal e desacelera quando têm sinais opostos. As condições iniciais em $t = 0$ são denotadas por $x_0 = x(0)$ e $v_0 = v_x(0)$.
 
-## Instantaneous and average acceleration
+## Aceleração instantânea e média
 
-Average acceleration depends only on the initial and final velocities over $\Delta t$, ignoring intermediate spikes or dips. Instantaneous acceleration is the slope of the velocity-time graph $v_x(t)$ at a specific moment. If position is given as a cubic or higher-degree function of time, differentiating twice yields a time-varying acceleration $a_x(t)$ and only when $x(t)$ is at most quadratic in $t$ is acceleration constant.
+A aceleração média depende apenas das velocidades inicial e final ao longo de $\Delta t$, ignorando picos ou vales intermediários. A aceleração instantânea é a inclinação do gráfico velocidade-tempo $v_x(t)$ em um instante específico. Se a posição for dada como uma função cúbica ou de grau superior do tempo, derivar duas vezes fornece uma aceleração variável no tempo $a_x(t)$ e somente quando $x(t)$ é no máximo quadrática em $t$ a aceleração é constante.
 
-## Constant-acceleration kinematic equations
+## Equações da cinemática com aceleração constante
 
-When $a_x = a$ is constant, velocity grows linearly and position grows quadratically in time:
+Quando $a_x = a$ é constante, a velocidade cresce linearmente e a posição cresce quadraticamente no tempo:
 $$v(t) = v_0 + at, \qquad x(t) = x_0 + v_0 t + \frac{1}{2}at^2.$$
-Because velocity varies linearly, the average velocity on $[0, t]$ is simply the arithmetic mean $\frac{1}{2}(v_0 + v)$, giving $\Delta x = \frac{1}{2}(v_0 + v)t$.
+Como a velocidade varia linearmente, a velocidade média em $[0, t]$ é simplesmente a média aritmética $\frac{1}{2}(v_0 + v)$, o que dá $\Delta x = \frac{1}{2}(v_0 + v)t$.
 
-## Time-independent velocity-displacement relation
+## Relação velocidade-deslocamento independente do tempo
 
-Eliminating $t$ between the velocity and position equations connects initial speed, final speed, constant acceleration and net displacement directly:
+Eliminando $t$ entre as equações de velocidade e posição, obtém-se uma relação direta entre velocidade inicial, velocidade final, aceleração constante e deslocamento resultante:
 $$v^2 = v_0^2 + 2a(x - x_0).$$
-This identity is especially practical for stopping distances, vertical free-fall apex heights and launch-speed calculations when the travel duration is neither given nor required.
+Essa identidade é especialmente prática para distâncias de parada, alturas máximas em queda livre vertical e cálculos de velocidade de lançamento quando a duração do percurso não é dada nem necessária.
 
-## Derivation
+## Dedução
 
-Start from $dv/dt = a$ with constant $a$ and integrate from $t' = 0$ to $t' = t$:
+Parta de $dv/dt = a$ com $a$ constante e integre de $t' = 0$ a $t' = t$:
 $$v(t) - v_0 = \int_0^t a\,dt' = at \implies v(t) = v_0 + at.$$
-Substitute $dx/dt = v_0 + at$ and integrate once more from 0 to $t$:
+Substitua $dx/dt = v_0 + at$ e integre mais uma vez de 0 a $t$:
 $$x(t) - x_0 = \int_0^t (v_0 + at')\,dt' = v_0 t + \frac{1}{2}at^2.$$
-To eliminate time, solve the first relation for $t = (v - v_0)/a$ (for $a \neq 0$) and substitute into $\Delta x = \frac{1}{2}(v_0 + v)t$:
+Para eliminar o tempo, resolva a primeira relação para $t = (v - v_0)/a$ (para $a \neq 0$) e substitua em $\Delta x = \frac{1}{2}(v_0 + v)t$:
 $$\Delta x = \frac{v^2 - v_0^2}{2a} \implies v^2 = v_0^2 + 2a\Delta x.$$
 
-## Worked example
+## Exemplo resolvido
 
-A commuter train traveling at $v_0 = 24\text{ m/s}$ along a straight track applies uniform braking with $a = -3\text{ m/s}^2$ until it comes to rest. Determine the braking time and the stopping distance.
+Um trem de passageiros viajando a $v_0 = 24\text{ m/s}$ ao longo de um trilho reto aplica frenagem uniforme com $a = -3\text{ m/s}^2$ até parar. Determine o tempo de frenagem e a distância de parada.
 
-Set $v = 0$ in $v = v_0 + at$: $0 = 24 + (-3)t$, which yields $t = 24 / 3 = 8\text{ s}$. For the stopping distance, apply $v^2 = v_0^2 + 2a\Delta x$:
+Faça $v = 0$ em $v = v_0 + at$: $0 = 24 + (-3)t$, o que dá $t = 24 / 3 = 8\text{ s}$. Para a distância de parada, aplique $v^2 = v_0^2 + 2a\Delta x$:
 $$0 = (24\text{ m/s})^2 + 2(-3\text{ m/s}^2)\Delta x \implies 6\Delta x = 576 \implies \Delta x = 96\text{ m}.$$
-Cross-check with the position equation: $\Delta x = 24(8) + \frac{1}{2}(-3)(8)^2 = 192 - 96 = 96\text{ m}$. Dimensional check: $(\text{m/s})^2 / (\text{m/s}^2) = \text{m}$.
+Confira com a equação da posição: $\Delta x = 24(8) + \frac{1}{2}(-3)(8)^2 = 192 - 96 = 96\text{ m}$. Verificação dimensional: $(\text{m/s})^2 / (\text{m/s}^2) = \text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-Setting $a = 0$ recovers uniform motion $v(t) = v_0$ and $x(t) = x_0 + v_0 t$, while setting $v_0 = 0$ gives $\Delta x = \frac{1}{2}at^2$ and $v^2 = 2a\Delta x$, showing stopping distance scales as $v_0^2$. These formulas become invalid whenever acceleration varies with time, position or velocity, such as during fluid drag, harmonic oscillation or variable thrust; in those regimes one must integrate $a = dv/dt$ or $v\,dv/dx = a$ directly.
+Fazendo $a = 0$, recupera-se o movimento uniforme $v(t) = v_0$ e $x(t) = x_0 + v_0 t$, enquanto fazendo $v_0 = 0$ obtém-se $\Delta x = \frac{1}{2}at^2$ e $v^2 = 2a\Delta x$, mostrando que a distância de parada escala com $v_0^2$. Essas fórmulas tornam-se inválidas sempre que a aceleração varia com o tempo, a posição ou a velocidade, como durante o arrasto em fluidos, a oscilação harmônica ou o empuxo variável; nesses regimes é preciso integrar $a = dv/dt$ ou $v\,dv/dx = a$ diretamente.
 
-### Common mistake
+### Erro comum
 
-Students often equate negative acceleration with deceleration. If a car moves in the negative $x$-direction ($v_x = -15\text{ m/s}$) with $a_x = -2\text{ m/s}^2$, its velocity becomes $-17\text{ m/s}$ after $1\text{ s}$, so its speed increases. Deceleration occurs only when $v_x$ and $a_x$ have opposite signs.
+Os estudantes frequentemente confundem aceleração negativa com desaceleração. Se um carro se move no sentido negativo de $x$ ($v_x = -15\text{ m/s}$) com $a_x = -2\text{ m/s}^2$, sua velocidade passa a $-17\text{ m/s}$ após $1\text{ s}$, de modo que seu módulo da velocidade aumenta. A desaceleração ocorre apenas quando $v_x$ e $a_x$ têm sinais opostos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Position, displacement and velocity in mechanics and Definite integrals and area. It supports Projectile motion in uniform gravity, Dimensional analysis and physical scaling and Newton's second law and equation of motion.
+Esta aula se apoia em Posição, deslocamento e velocidade em mecânica e em Integrais definidas e área. Ela dá suporte a Lançamento oblíquo em gravidade uniforme, Análise dimensional e escalonamento físico e Segunda lei de Newton e equação do movimento.

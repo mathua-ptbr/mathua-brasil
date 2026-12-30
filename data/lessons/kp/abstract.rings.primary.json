@@ -1,29 +1,29 @@
 [
   {
-    "label": "The radical",
-    "section": "The radical",
+    "label": "O radical",
+    "section": "O radical",
     "subgoals": [
-      "State the relation behind primary decomposition",
-      "Identify the data in the radical",
-      "Carry out the the radical step"
+      "Enunciar a relação por trás da decomposição primária",
+      "Identificar os dados no radical",
+      "Executar a etapa do radical"
     ]
   },
   {
-    "label": "The primary test",
-    "section": "The primary test",
+    "label": "O teste primário",
+    "section": "O teste de primalidade",
     "subgoals": [
-      "State the relation behind primary decomposition",
-      "Identify the data in the primary test",
-      "Carry out the the primary test step"
+      "Enunciar a relação por trás da decomposição primária",
+      "Identificar os dados no teste primário",
+      "Executar a etapa do teste primário"
     ]
   },
   {
-    "label": "Minimal primes",
-    "section": "Minimal primes",
+    "label": "Primos minimais",
+    "section": "Primos minimais",
     "subgoals": [
-      "State the relation behind primary decomposition",
-      "Identify the data in minimal primes",
-      "Carry out the minimal primes step"
+      "Enunciar a relação por trás da decomposição primária",
+      "Identificar os dados nos primos minimais",
+      "Executar a etapa dos primos minimais"
     ]
   }
 ]

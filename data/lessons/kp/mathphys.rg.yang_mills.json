@@ -1,29 +1,29 @@
 [
   {
-    "label": "Curvature two-form and the Bianchi identity",
-    "section": "Curvature two-form and the Bianchi identity",
+    "label": "Forma diferencial de curvatura e a identidade de Bianchi",
+    "section": "2-forma de curvatura e a identidade de Bianchi",
     "subgoals": [
-      "Compute non-abelian curvature two-form components F_{mu nu}^a = partial_mu A_nu^a - partial_nu A_mu^a + f^a_{bc} A_mu^b A_nu^c",
-      "Verify the non-abelian Bianchi identity d_A F = 0 and covariant current conservation D_nu J^nu = 0",
-      "Count independent field strength components (d(d-1)/2) * dim G in d dimensions"
+      "Calcular as componentes da 2-forma de curvatura não abeliana F_{mu nu}^a = partial_mu A_nu^a - partial_nu A_mu^a + f^a_{bc} A_mu^b A_nu^c",
+      "Verificar a identidade de Bianchi não abeliana d_A F = 0 e a conservação covariante da corrente D_nu J^nu = 0",
+      "Contar as componentes independentes da intensidade de campo (d(d-1)/2) * dim G em d dimensões"
     ]
   },
   {
-    "label": "Yang-Mills action and scaling in dimension d",
-    "section": "Yang-Mills action and scaling in dimension d",
+    "label": "Ação de Yang-Mills e escala em dimensão d",
+    "section": "Ação de Yang-Mills e escalonamento em dimensão d",
     "subgoals": [
-      "Compute the Euclidean and Minkowski Yang-Mills action density (1/(4g^2)) F_{mu nu}^a F^{a mu nu}",
-      "Determine the dilation scaling exponent (4 - d) of S_YM in dimension d and apply Derrick's theorem",
-      "Verify conformal invariance of the Hodge star on two-forms exclusively in d = 4"
+      "Calcular a densidade de ação de Yang-Mills euclidiana e de Minkowski (1/(4g^2)) F_{mu nu}^a F^{a mu nu}",
+      "Determinar o expoente de escala por dilatação (4 - d) de S_YM na dimensão d e aplicar o teorema de Derrick",
+      "Verificar a invariância conforme do operador estrela de Hodge sobre 2-formas exclusivamente em d = 4"
     ]
   },
   {
-    "label": "Nonlinear Yang-Mills field equations and covariant current conservation",
-    "section": "Nonlinear Yang-Mills field equations and covariant current conservation",
+    "label": "Equações de campo não lineares de Yang-Mills e conservação covariante da corrente",
+    "section": "Equações de campo não lineares de Yang-Mills e conservação covariante da corrente",
     "subgoals": [
-      "Derive the Yang-Mills equations d_A(*F) = 0 from the first variation of S_YM",
-      "Evaluate cubic and quartic gluon self-interaction terms in D_mu F^{mu nu}",
-      "Check energy-momentum positivity of Euclidean Yang-Mills fields (1/(2g^2))(|E|^2 + |B|^2)"
+      "Deduzir as equações de Yang-Mills d_A(*F) = 0 a partir da primeira variação de S_YM",
+      "Calcular os termos de autointeração de glúons cúbicos e quárticos em D_mu F^{mu nu}",
+      "Verificar a positividade do tensor energia-momento de campos de Yang-Mills euclidianos (1/(2g^2))(|E|^2 + |B|^2)"
     ]
   }
 ]

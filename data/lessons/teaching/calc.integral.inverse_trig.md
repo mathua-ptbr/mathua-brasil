@@ -1,37 +1,37 @@
-# Integrals yielding inverse trigonometric functions
+# Integrais que resultam em funções trigonométricas inversas
 
-## The arctangent form
-
-
-
-An integrand of the form one over a squared plus x squared produces an arctangent.
-
-The coefficient is one over a.
-
-Complete the square when the denominator is quadratic.
-
-The pattern is easy to recognise once the denominator is a sum of squares. The constant a controls both the scale of the answer and the coefficient in front of the arctangent.
-
-## Completing the square
+## A forma do arco-tangente
 
 
 
-Rewrite the quadratic as a shift squared plus a constant.
+Um integrando da forma um sobre a ao quadrado mais x ao quadrado produz um arco-tangente.
 
-Substitute to reach the standard arctangent form.
+O coeficiente é um sobre a.
 
-Return to the original variable in the final answer.
+Complete o quadrado quando o denominador for quadrático.
 
-Completing the square turns any quadratic denominator into the standard form. The shift becomes the inner variable of the arctangent and the remaining constant becomes a.
+O padrão é fácil de reconhecer quando o denominador é uma soma de quadrados. A constante a controla tanto a escala da resposta quanto o coeficiente que multiplica o arco-tangente.
 
-## Choosing the substitution
+## Completar o quadrado
 
 
 
-Match the integrand to the arcsine or arctangent pattern.
+Reescreva o quadrático como um deslocamento ao quadrado mais uma constante.
 
-A square root of a squared minus x squared points to arcsine.
+Faça a substituição para chegar à forma padrão do arco-tangente.
 
-Check the sign and the constant before integrating.
+Retorne à variável original na resposta final.
 
-Compare the integrand with the derivative formulas for arcsine and arctangent before choosing a method. A square root usually points to arcsine, while a quadratic denominator without a root points to arctangent.
+Completar o quadrado transforma qualquer denominador quadrático na forma padrão. O deslocamento torna-se a variável interna do arco-tangente e a constante restante torna-se a.
+
+## Escolher a substituição
+
+
+
+Compare o integrando com o padrão do arco-seno ou do arco-tangente.
+
+Uma raiz quadrada de a ao quadrado menos x ao quadrado aponta para o arco-seno.
+
+Verifique o sinal e a constante antes de integrar.
+
+Compare o integrando com as fórmulas de derivada do arco-seno e do arco-tangente antes de escolher um método. Uma raiz quadrada geralmente aponta para o arco-seno, enquanto um denominador quadrático sem raiz aponta para o arco-tangente.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assemble the second partials",
-    "section": "Building the matrix",
+    "label": "Montar as derivadas parciais de segunda ordem",
+    "section": "Construindo a matriz",
     "subgoals": [
-      "differentiate the gradient",
-      "place entries in row-column order",
-      "use symmetry to halve the work"
+      "derivar o gradiente",
+      "dispor as entradas na ordem linha-coluna",
+      "usar a simetria para reduzir o trabalho pela metade"
     ]
   },
   {
-    "label": "Evaluate at a point",
-    "section": "Evaluating at a point",
+    "label": "Calcular em um ponto",
+    "section": "Calculando em um ponto",
     "subgoals": [
-      "substitute coordinates into each entry",
-      "keep the numeric matrix",
-      "state the point with the result"
+      "substituir as coordenadas em cada entrada",
+      "manter a matriz numérica",
+      "indicar o ponto junto com o resultado"
     ]
   },
   {
-    "label": "Test definiteness",
-    "section": "Testing positive definiteness",
+    "label": "Testar a definição de sinal",
+    "section": "Testando a definição positiva",
     "subgoals": [
-      "use leading minors or eigenvalues",
-      "separate definite from semidefinite",
-      "interpret the result as curvature"
+      "usar menores principais ou autovalores",
+      "separar definida de semidefinida",
+      "interpretar o resultado como curvatura"
     ]
   }
 ]

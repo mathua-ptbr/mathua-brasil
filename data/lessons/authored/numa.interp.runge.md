@@ -1,27 +1,27 @@
-# The Runge phenomenon
+# O fenômeno de Runge
 
-The Runge phenomenon shows that high-degree interpolation on equally spaced nodes can oscillate violently near the endpoints.
+O fenômeno de Runge mostra que a interpolação de grau elevado em nós igualmente espaçados pode oscilar violentamente perto dos extremos.
 
-## Equally spaced nodes
+## Nós igualmente espaçados
 
-With \(n+1\) equally spaced nodes there are \(n\) subintervals. The nodes cluster near the center when measured against the endpoints.
+Com \(n+1\) nós igualmente espaçados há \(n\) subintervalos. Os nós se aglomeram perto do centro quando medidos em relação aos extremos.
 
-The interpolation error depends on the node distribution, not only on the number of nodes.
+O erro de interpolação depende da distribuição dos nós, não apenas do número de nós.
 
-The two endpoints are always included, and the interior spacing is uniform.
+Os dois extremos são sempre incluídos, e o espaçamento interno é uniforme.
 
-## Endpoint oscillations
+## Oscilações nos extremos
 
-For Runge’s function \(1/(1+25x^2)\), the interpolant develops large oscillations near \(x=\pm1\) as the degree grows.
+Para a função de Runge \(1/(1+25x^2)\), o interpolante desenvolve grandes oscilações perto de \(x=\pm1\) à medida que o grau cresce.
 
-The oscillations can grow even though the function is smooth. Adding more equally spaced nodes can make the maximum error worse.
+As oscilações podem crescer mesmo que a função seja suave. Acrescentar mais nós igualmente espaçados pode piorar o erro máximo.
 
-The effect is not a roundoff error. It comes from the interpolation formula itself.
+O efeito não é um erro de arredondamento. Ele vem da própria fórmula de interpolação.
 
-## Choosing better nodes
+## Escolhendo nós melhores
 
-Chebyshev nodes cluster near the endpoints and control the oscillation. They make high-degree interpolation stable for smooth functions.
+Os nós de Chebyshev se aglomeram perto dos extremos e controlam a oscilação. Eles tornam a interpolação de grau elevado estável para funções suaves.
 
-Piecewise interpolation with low-degree pieces is another remedy. It avoids a single high-degree polynomial.
+A interpolação por partes com peças de grau baixo é outro remédio. Ela evita um único polinômio de grau elevado.
 
-The choice of nodes is a design decision, not an implementation detail.
+A escolha dos nós é uma decisão de projeto, não um detalhe de implementação.

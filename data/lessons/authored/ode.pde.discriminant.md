@@ -1,19 +1,19 @@
-# Classifying a second-order PDE
+# Classificando uma EDP de segunda ordem
 
-## The discriminant of a second-order equation
+## O discriminante de uma equação de segunda ordem
 
-A second-order linear equation in two variables has coefficients on its three second derivatives, and the combination of the middle coefficient squared minus four times the product of the outer two is its discriminant. That number has the same form as the one from the quadratic formula, and it plays the same role.
+Uma equação linear de segunda ordem em duas variáveis tem coeficientes em suas três derivadas segundas, e a combinação do coeficiente do meio ao quadrado menos quatro vezes o produto dos dois externos é o seu discriminante. Esse número tem a mesma forma que o da fórmula de Bhaskara, e desempenha o mesmo papel.
 
-The equation's type is decided by its sign and not by its size, so the value is worth computing before any solution method is chosen.
+O tipo da equação é decidido pelo seu sinal e não pelo seu tamanho, então vale a pena calcular o valor antes de escolher qualquer método de solução.
 
-## The three types
+## Os três tipos
 
-A positive discriminant makes the equation hyperbolic, a zero one parabolic, and a negative one elliptic. Each type has its own character: hyperbolic equations have wave-like solutions that propagate, parabolic ones smooth initial data, and elliptic ones are determined by boundary values alone.
+Um discriminante positivo torna a equação hiperbólica, um nulo a torna parabólica, e um negativo a torna elíptica. Cada tipo tem seu próprio caráter: equações hiperbólicas têm soluções do tipo onda que se propagam, as parabólicas suavizam os dados iniciais, e as elípticas são determinadas apenas por valores de contorno.
 
-Recognising the type tells you which kind of data the problem needs and which method will work.
+Reconhecer o tipo indica de que espécie de dados o problema precisa e qual método funcionará.
 
-## Comparing with the classical equations
+## Comparando com as equações clássicas
 
-The wave equation has a positive discriminant, the heat equation a zero one, and Laplace's equation a negative one. The three classical equations are therefore one representative each of the three types, which is why they are the examples every course uses.
+A equação da onda tem discriminante positivo, a equação do calor tem discriminante nulo, e a equação de Laplace tem discriminante negativo. As três equações clássicas são, portanto, um representante de cada um dos três tipos, e é por isso que são os exemplos que todo curso usa.
 
-A general equation is classified by placing it beside those three, and the discriminant is how that placement is done.
+Uma equação geral é classificada colocando-a ao lado dessas três, e o discriminante é como essa colocação é feita.

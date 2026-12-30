@@ -1,29 +1,29 @@
 [
   {
-    "label": "Blocking",
-    "section": "Blocking",
+    "label": "Bloqueio",
+    "section": "Bloqueio",
     "subgoals": [
-      "Find a backdoor path",
-      "Condition on a node",
-      "Check the block"
+      "Encontrar um caminho de porta dos fundos",
+      "Condicionar em um nó",
+      "Verificar o bloqueio"
     ]
   },
   {
-    "label": "Descendants",
-    "section": "Descendants",
+    "label": "Descendentes",
+    "section": "Descendentes",
     "subgoals": [
-      "Identify descendants",
-      "Exclude them",
-      "Keep the effect"
+      "Identificar os descendentes",
+      "Excluí-los",
+      "Manter o efeito"
     ]
   },
   {
-    "label": "Minimal sets",
-    "section": "Minimal sets",
+    "label": "Conjuntos minimais",
+    "section": "Conjuntos minimais",
     "subgoals": [
-      "Remove a member",
-      "Recheck the paths",
-      "Keep it minimal"
+      "Remover um membro",
+      "Revisar os caminhos",
+      "Manter o conjunto minimal"
     ]
   }
 ]

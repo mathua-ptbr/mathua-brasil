@@ -1,29 +1,29 @@
 [
   {
-    "label": "Truth predicates and Tarski biconditionals",
-    "section": "Truth predicates and Tarski biconditionals",
+    "label": "Predicados de verdade e bicondicionais de Tarski",
+    "section": "Predicados de verdade e bicondicionais de Tarski",
     "subgoals": [
-      "State the Tarski biconditional for a candidate truth predicate Tr(x) and a sentence phi",
-      "Distinguish an object-language truth predicate from a satisfaction relation defined in a set-theoretic metatheory",
-      "Explain why definability of the set of true sentences would satisfy all Tarski biconditionals in the standard model"
+      "Enunciar o bicondicional de Tarski para um candidato a predicado de verdade Tr(x) e uma sentença phi",
+      "Distinguir um predicado de verdade na linguagem-objeto de uma relação de satisfação definida em uma metateoria conjuntista",
+      "Explicar por que a definibilidade do conjunto das sentenças verdadeiras satisfaria todos os bicondicionais de Tarski no modelo padrão"
     ]
   },
   {
-    "label": "The diagonal argument and the liar sentence",
-    "section": "The diagonal argument and the liar sentence",
+    "label": "O argumento diagonal e a sentença do mentiroso",
+    "section": "O argumento diagonal e a sentença do mentiroso",
     "subgoals": [
-      "Apply the diagonal lemma to the formula not Tr(x) to obtain the liar sentence L",
-      "Combine L with its Tarski biconditional to derive T proves L iff not L and hence inconsistency",
-      "List the consistency and arithmetic-strength hypotheses required for the contradiction"
+      "Aplicar o lema diagonal à fórmula não Tr(x) para obter a sentença do mentiroso L",
+      "Combinar L com seu bicondicional de Tarski para deduzir que T prova L se e somente se não L e, portanto, a inconsistência",
+      "Listar as hipóteses de consistência e de força aritmética necessárias para a contradição"
     ]
   },
   {
-    "label": "Truth, provability and the hierarchy of predicates",
-    "section": "Truth, provability and the hierarchy of predicates",
+    "label": "Verdade, demonstrabilidade e a hierarquia de predicados",
+    "section": "Verdade, demonstrabilidade e a hierarquia de predicados",
     "subgoals": [
-      "Contrast the Sigma-1 provability predicate Prov_T with the non-definable truth predicate",
-      "Relate Tarski undefinability to the finite levels of the arithmetical hierarchy",
-      "Explain why truth for a fragment can be definable at a higher level while global arithmetic truth is not definable at any finite level"
+      "Contrastar o predicado de demonstrabilidade Sigma-1 Prov_T com o predicado de verdade não definível",
+      "Relacionar a indefinibilidade de Tarski aos níveis finitos da hierarquia aritmética",
+      "Explicar por que a verdade para um fragmento pode ser definível em um nível superior, enquanto a verdade aritmética global não é definível em nenhum nível finito"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Perfect Graphs
+# Grafos Perfeitos
 
-**Perfect graph:** A graph $G$ is perfect when $\omega(H) = \chi(H)$ for every induced subgraph $H$, where $\omega$ is the clique number and $\chi$ the chromatic number. The clique is an obvious lower bound on the chromatic number; perfection says the bound is always tight.
+**Grafo perfeito:** Um grafo $G$ é perfeito quando $\omega(H) = \chi(H)$ para todo subgrafo induzido $H$, em que $\omega$ é o número de clique e $\chi$ o número cromático. A clique é um limitante inferior óbvio para o número cromático; a perfeição diz que esse limitante é sempre justo.
 
-## Clique number equals chromatic number
+## Número de clique igual ao número cromático
 
-In a perfect graph, the largest clique explains exactly how many colors are needed, on the graph and on every induced subgraph. Complete graphs, bipartite graphs, interval graphs and chordal graphs are perfect. Odd cycles of length at least 5 are the smallest imperfections: their clique number is 2 but they need 3 colors.
+Em um grafo perfeito, a maior clique explica exatamente quantas cores são necessárias, tanto no grafo quanto em todo subgrafo induzido. Grafos completos, grafos bipartidos, grafos de intervalo e grafos cordais são perfeitos. Ciclos ímpares de comprimento pelo menos 5 são as menores imperfeições: seu número de clique é 2, mas eles precisam de 3 cores.
 
-## Worked: bipartite and odd cycles
+## Resolvido: grafos bipartidos e ciclos ímpares
 
-1. A bipartite graph has clique number at most 2 and chromatic number at most 2, and every induced subgraph is bipartite.
-2. The cycle $C_5$ has $\omega = 2$ and $\chi = 3$, so it is not perfect.
-3. The complement of $C_5$ is also $C_5$, so it fails the same way.
+1. Um grafo bipartido tem número de clique no máximo 2 e número cromático no máximo 2, e todo subgrafo induzido é bipartido.
+2. O ciclo $C_5$ tem $\omega = 2$ e $\chi = 3$, logo não é perfeito.
+3. O complemento de $C_5$ também é $C_5$, então ele falha da mesma forma.
 
-## The strong perfect graph theorem
+## O teorema forte dos grafos perfeitos
 
-The strong perfect graph theorem (Chudnovsky, Robertson, Seymour and Thomas) characterizes perfect graphs: a graph is perfect exactly when neither it nor its complement contains an induced odd cycle of length at least 5. Such a cycle is an odd hole, and its complement is an odd antihole. The theorem settled a conjecture from 1960.
+O teorema forte dos grafos perfeitos (Chudnovsky, Robertson, Seymour e Thomas) caracteriza os grafos perfeitos: um grafo é perfeito exatamente quando nem ele nem seu complemento contêm um ciclo ímpar induzido de comprimento pelo menos 5. Tal ciclo é um buraco ímpar, e seu complemento é um antiburaco ímpar. O teorema resolveu uma conjectura de 1960.

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Density and Mass",
-    "section": "Density and Mass",
+    "label": "Densidade e Massa",
+    "section": "Densidade e Massa",
     "subgoals": [
-      "Explain density and mass",
-      "Apply density and mass in a worked problem"
+      "Explicar densidade e massa",
+      "Aplicar densidade e massa em um problema resolvido"
     ]
   },
   {
-    "label": "First Moments",
-    "section": "First Moments",
+    "label": "Primeiros Momentos",
+    "section": "Primeiros Momentos",
     "subgoals": [
-      "Explain first moments",
-      "Apply first moments in a worked problem"
+      "Explicar primeiros momentos",
+      "Aplicar primeiros momentos em um problema resolvido"
     ]
   },
   {
-    "label": "Moments of Inertia",
-    "section": "Moments of Inertia",
+    "label": "Momentos de Inércia",
+    "section": "Momentos de Inércia",
     "subgoals": [
-      "Explain moments of inertia",
-      "Apply moments of inertia in a worked problem"
+      "Explicar momentos de inércia",
+      "Aplicar momentos de inércia em um problema resolvido"
     ]
   }
 ]

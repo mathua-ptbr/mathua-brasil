@@ -1,26 +1,26 @@
 [
   {
-    "label": "The p-adic Valuation",
-    "section": "The p-adic Valuation",
+    "label": "A valoração p-ádica",
+    "section": "A Valoração p-ádica",
     "subgoals": [
-      "Compute a p-adic valuation",
-      "Apply the p-adic valuation to a concrete example"
+      "Calcular uma valoração p-ádica",
+      "Aplicar a valoração p-ádica a um exemplo concreto"
     ]
   },
   {
-    "label": "Valuations of Factorials",
-    "section": "Valuations of Factorials",
+    "label": "Valorações de fatoriais",
+    "section": "Valorações de Fatoriais",
     "subgoals": [
-      "Apply Legendre's formula to a factorial",
-      "Apply valuations of factorials to a concrete example"
+      "Aplicar a fórmula de Legendre a um fatorial",
+      "Aplicar valorações de fatoriais a um exemplo concreto"
     ]
   },
   {
-    "label": "Valuations in Products",
-    "section": "Valuations in Products",
+    "label": "Valorações em produtos",
+    "section": "Valorações em Produtos",
     "subgoals": [
-      "Add valuations across a product",
-      "Apply valuations in products to a concrete example"
+      "Somar valorações em um produto",
+      "Aplicar valorações em produtos a um exemplo concreto"
     ]
   }
 ]

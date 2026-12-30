@@ -1,29 +1,29 @@
 [
   {
-    "label": "Duality and the opposite category",
-    "section": "Duality and the opposite category",
+    "label": "Dualidade e a categoria oposta",
+    "section": "Dualidade e a categoria oposta",
     "subgoals": [
-      "Define the objects and morphisms involved in duality and the opposite category",
-      "Apply the stated property in duality and the opposite category to a finite configuration",
-      "Check a boundary case or counterexample for duality and the opposite category"
+      "Definir os objetos e morfismos envolvidos em dualidade e na categoria oposta",
+      "Aplicar a propriedade enunciada em dualidade e na categoria oposta a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para dualidade e a categoria oposta"
     ]
   },
   {
-    "label": "Monomorphisms and epimorphisms dualize",
-    "section": "Monomorphisms and epimorphisms dualize",
+    "label": "Monomorfismos e epimorfismos se dualizam",
+    "section": "Monomorfismos e epimorfismos se dualizam",
     "subgoals": [
-      "Define the objects and morphisms involved in monomorphisms and epimorphisms dualize",
-      "Apply the stated property in monomorphisms and epimorphisms dualize to a finite configuration",
-      "Check a boundary case or counterexample for monomorphisms and epimorphisms dualize"
+      "Definir os objetos e morfismos envolvidos em monomorfismos e epimorfismos se dualizam",
+      "Aplicar a propriedade enunciada em monomorfismos e epimorfismos se dualizam a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para monomorfismos e epimorfismos se dualizam"
     ]
   },
   {
-    "label": "Composition in the opposite category",
-    "section": "Composition in the opposite category",
+    "label": "Composição na categoria oposta",
+    "section": "Composição na categoria oposta",
     "subgoals": [
-      "Define the objects and morphisms involved in composition in the opposite category",
-      "Apply the stated property in composition in the opposite category to a finite configuration",
-      "Check a boundary case or counterexample for composition in the opposite category"
+      "Definir os objetos e morfismos envolvidos em composição na categoria oposta",
+      "Aplicar a propriedade enunciada em composição na categoria oposta a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para composição na categoria oposta"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Error Bounds for Numerical Integration
+# Limites de erro para integração numérica
 
-**Error bound:** the guaranteed maximum error of the trapezoid and Simpson rules, read from a derivative of the integrand and the step size.
+**Limite de erro:** o erro máximo garantido das regras do trapézio e de Simpson, obtido a partir de uma derivada do integrando e do tamanho do passo.
 
-## Where the bound comes from
+## De onde vem o limite
 
-The trapezoid rule replaces the curve on each subinterval by a chord. Repeating this on every subinterval and summing the local errors is what leaves the global error, and the local error on one subinterval is governed by the second derivative of the integrand. This gives a bound equal to the maximum size of the second derivative, times the cube of the interval length, divided by twelve times the square of the number of subintervals. The bound is therefore smaller when the curve is straighter and when the subintervals are finer.
+A regra do trapézio substitui a curva em cada subintervalo por uma corda. Repetir isso em cada subintervalo e somar os erros locais é o que deixa o erro global, e o erro local em um subintervalo é governado pela segunda derivada do integrando. Isso fornece um limite igual ao valor máximo da segunda derivada, vezes o cubo do comprimento do intervalo, dividido por doze vezes o quadrado do número de subintervalos. O limite é, portanto, menor quando a curva é mais reta e quando os subintervalos são mais finos.
 
-## Doubling the subintervals
+## Dobrando os subintervalos
 
-Because the trapezoid error falls like the square of the number of subintervals, halving the step reduces it by about a factor of four. This is the practical rule for choosing how many subintervals to use: compute the bound, compare it with the tolerance, and increase the number of subintervals until the bound is below the tolerance. The fourth power of the step governs Simpson's rule, so it converges faster, at the cost of needing an extra function value per subinterval.
+Como o erro do trapézio cai com o quadrado do número de subintervalos, reduzir o passo pela metade o diminui por um fator de aproximadamente quatro. Essa é a regra prática para escolher quantos subintervalos usar: calcule o limite, compare-o com a tolerância e aumente o número de subintervalos até que o limite fique abaixo da tolerância. A quarta potência do passo governa a regra de Simpson, de modo que ela converge mais rápido, ao custo de precisar de um valor extra da função por subintervalo.
 
-## Reading the estimate honestly
+## Interpretando a estimativa com honestidade
 
-The bound uses the largest size of the second derivative on the interval, which is often not known exactly and must itself be bounded. A bound that is larger than necessary is still correct, just pessimistic, and refinements compare successive estimates instead of bounding the derivative. The same structure recurs for other quadrature rules, each with its own derivative order and power of the step, so understanding one bound gives the pattern for the rest.
+O limite usa o maior valor da segunda derivada no intervalo, que muitas vezes não é conhecido exatamente e precisa ele mesmo ser limitado. Um limite maior do que o necessário ainda é correto, apenas pessimista, e os refinamentos comparam estimativas sucessivas em vez de limitar a derivada. A mesma estrutura se repete para outras regras de quadratura, cada uma com sua própria ordem de derivada e potência do passo, de modo que entender um limite fornece o padrão para os demais.

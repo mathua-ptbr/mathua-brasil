@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Lie derivative and flows using flows, brackets and Cartan's magic formula",
-      "Identify the ambient space, dimension and edge conditions in flows, brackets and Cartan's magic formula",
-      "Distinguish the intrinsic notion in Lie derivative and flows from a coordinate description"
+      "Enunciar a definição de derivada de Lie e fluxos usando fluxos, colchetes e a fórmula mágica de Cartan",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em fluxos, colchetes e a fórmula mágica de Cartan",
+      "Distinguir a noção intrínseca em derivada de Lie e fluxos de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Lie derivative and flows with every hypothesis on flows, brackets and Cartan's magic formula",
-      "Reconstruct the proof step for flows, brackets and Cartan's magic formula in Lie derivative and flows",
-      "Locate where each hypothesis on flows, brackets and Cartan's magic formula is used in the proof"
+      "Enunciar o teorema para derivada de Lie e fluxos com todas as hipóteses sobre fluxos, colchetes e a fórmula mágica de Cartan",
+      "Reconstruir o passo da demonstração para fluxos, colchetes e a fórmula mágica de Cartan em derivada de Lie e fluxos",
+      "Localizar onde cada hipótese sobre fluxos, colchetes e a fórmula mágica de Cartan é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Lie derivative and flows step by step",
-      "Test a limiting case or counterexample for flows, brackets and Cartan's magic formula",
-      "Correct the misconception about flows, brackets and Cartan's magic formula with explicit conditions"
+      "Realizar o cálculo resolvido para derivada de Lie e fluxos passo a passo",
+      "Testar um caso limite ou contraexemplo para fluxos, colchetes e a fórmula mágica de Cartan",
+      "Corrigir o equívoco sobre fluxos, colchetes e a fórmula mágica de Cartan com condições explícitas"
     ]
   }
 ]

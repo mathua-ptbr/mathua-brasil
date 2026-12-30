@@ -1,29 +1,29 @@
 [
   {
-    "label": "Configuration spaces, Hamiltonians and boundary conditions",
-    "section": "Configuration spaces, Hamiltonians and boundary conditions",
+    "label": "Espaços de configuração, hamiltonianas e condições de contorno",
+    "section": "Espaços de configuração, hamiltonianas e condições de contorno",
     "subgoals": [
-      "Compute the Ising Hamiltonian H_Lambda^eta(sigma) with free, periodic or fixed boundary conditions",
-      "Count interior bonds and boundary bonds on finite hypercubic lattices without double-counting",
-      "Compute configuration space cardinality q^|Lambda| for Ising and q-state Potts models"
+      "Calcular a hamiltoniana de Ising H_Lambda^eta(sigma) com condições de contorno livres, periódicas ou fixas",
+      "Contar ligações internas e ligações de fronteira em reticulados hipercúbicos finitos sem contagem dupla",
+      "Calcular a cardinalidade do espaço de configuração q^|Lambda| para os modelos de Ising e de Potts com q estados"
     ]
   },
   {
-    "label": "Finite-volume Gibbs distributions and partition functions",
-    "section": "Finite-volume Gibbs distributions and partition functions",
+    "label": "Distribuições de Gibbs em volume finito e funções de partição",
+    "section": "Distribuições de Gibbs em volume finito e funções de partição",
     "subgoals": [
-      "Evaluate finite-volume partition functions, Boltzmann probabilities and spin-spin correlations",
-      "Obtain magnetization and magnetic susceptibility as derivatives of ln Z with respect to beta h",
-      "Explain why finite-volume partition functions are analytic and cannot exhibit sharp phase transitions"
+      "Calcular funções de partição em volume finito, probabilidades de Boltzmann e correlações spin-spin",
+      "Obter a magnetização e a suscetibilidade magnética como derivadas de ln Z em relação a beta h",
+      "Explicar por que as funções de partição em volume finito são analíticas e não podem exibir transições de fase abruptas"
     ]
   },
   {
-    "label": "Gibbs variational principle and relative entropy",
-    "section": "Gibbs variational principle and relative entropy",
+    "label": "Princípio variacional de Gibbs e entropia relativa",
+    "section": "Princípio variacional de Gibbs e entropia relativa",
     "subgoals": [
-      "Compute the Helmholtz free-energy functional E_nu[H] - beta^(-1) S(nu) for trial distributions",
-      "Express the excess free energy F(nu) - F(mu) directly via Kullback-Leibler divergence",
-      "Identify why non-coercive continuous spin Hamiltonians fail to admit normalizable Gibbs measures"
+      "Calcular o funcional de energia livre de Helmholtz E_nu[H] - beta^(-1) S(nu) para distribuições de teste",
+      "Expressar o excesso de energia livre F(nu) - F(mu) diretamente pela divergência de Kullback-Leibler",
+      "Identificar por que hamiltonianas de spin contínuo não coercivas não admitem medidas de Gibbs normalizáveis"
     ]
   }
 ]

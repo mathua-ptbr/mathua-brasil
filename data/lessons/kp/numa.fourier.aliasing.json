@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Nyquist limit",
-    "section": "The Nyquist limit",
+    "label": "O limite de Nyquist",
+    "section": "O limite de Nyquist",
     "subgoals": [
-      "Define the Nyquist frequency",
-      "State the sampling condition",
-      "Explain ambiguity above Nyquist"
+      "Definir a frequência de Nyquist",
+      "Enunciar a condição de amostragem",
+      "Explicar a ambiguidade acima de Nyquist"
     ]
   },
   {
-    "label": "Folding frequencies",
-    "section": "Folding frequencies",
+    "label": "Frequências que se dobram",
+    "section": "Frequências dobradas",
     "subgoals": [
-      "Compute an alias frequency",
-      "Explain folding",
-      "Distinguish alias from true frequency"
+      "Calcular uma frequência de alias",
+      "Explicar o dobramento",
+      "Distinguir o alias da frequência verdadeira"
     ]
   },
   {
-    "label": "Preventing aliasing",
-    "section": "Preventing aliasing",
+    "label": "Prevenção do aliasing",
+    "section": "Como evitar o aliasing",
     "subgoals": [
-      "Use an anti-aliasing filter",
-      "Raise the sampling rate",
-      "Explain why post-processing cannot undo aliasing"
+      "Usar um filtro anti-aliasing",
+      "Aumentar a taxa de amostragem",
+      "Explicar por que o pós-processamento não pode desfazer o aliasing"
     ]
   }
 ]

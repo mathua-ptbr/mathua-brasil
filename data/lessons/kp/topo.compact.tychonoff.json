@@ -1,29 +1,29 @@
 [
   {
-    "label": "Arbitrary Products",
-    "section": "Arbitrary Products",
+    "label": "Produtos Arbitrários",
+    "section": "Produtos Arbitrários",
     "subgoals": [
-      "Explain arbitrary products.",
-      "Use tychonoff's theorem in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar produtos arbitrários.",
+      "Usar o teorema de Tychonoff em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "The Finite Intersection Property",
-    "section": "The Finite Intersection Property",
+    "label": "A Propriedade da Interseção Finita",
+    "section": "A Propriedade da Interseção Finita",
     "subgoals": [
-      "Explain the finite intersection property.",
-      "Use tychonoff's theorem in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a propriedade da interseção finita.",
+      "Usar o teorema de Tychonoff em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Explain consequences.",
-      "Use tychonoff's theorem in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar as consequências.",
+      "Usar o teorema de Tychonoff em um exemplo concreto.",
+      "Verificar a conclusão em relação às definições."
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bounded second moment",
-    "section": "Bounded second moment",
+    "label": "Segundo momento limitado",
+    "section": "Segundo momento limitado",
     "subgoals": [
-      "Bound the squared norm",
-      "Pick a constant step",
-      "Accept a neighbourhood"
+      "Limitar a norma ao quadrado",
+      "Escolher um passo constante",
+      "Aceitar uma vizinhança"
     ]
   },
   {
-    "label": "Bounded variance at the optimum",
-    "section": "Bounded variance at the optimum",
+    "label": "Variância limitada no ótimo",
+    "section": "Variância limitada no ótimo",
     "subgoals": [
-      "Bound at the solution",
-      "Shrink the neighbourhood",
-      "Use the smaller constant"
+      "Limitar na solução",
+      "Encolher a vizinhança",
+      "Usar a constante menor"
     ]
   },
   {
-    "label": "The relaxation term",
-    "section": "The relaxation term",
+    "label": "O termo de relaxação",
+    "section": "O termo de relaxação",
     "subgoals": [
-      "Grow with the norm",
-      "Allow far-field noise",
-      "Keep the local bound"
+      "Crescer com a norma",
+      "Permitir ruído distante",
+      "Manter o limite local"
     ]
   }
 ]

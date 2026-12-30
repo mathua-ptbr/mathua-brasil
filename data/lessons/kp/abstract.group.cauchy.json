@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Theorem",
-    "section": "The Theorem",
+    "label": "O Teorema",
+    "section": "O Teorema",
     "subgoals": [
-      "Explain the theorem",
-      "Apply the theorem in a worked example",
-      "Check the result against the definition"
+      "Explicar o teorema",
+      "Aplicar o teorema em um exemplo resolvido",
+      "Verificar o resultado em relação à definição"
     ]
   },
   {
-    "label": "Prime Divisors",
-    "section": "Prime Divisors",
+    "label": "Divisores Primos",
+    "section": "Divisores Primos",
     "subgoals": [
-      "Explain prime divisors",
-      "Apply prime divisors in a worked example",
-      "Check the result against the definition"
+      "Explicar divisores primos",
+      "Aplicar divisores primos em um exemplo resolvido",
+      "Verificar o resultado em relação à definição"
     ]
   },
   {
-    "label": "Prime Power Groups",
-    "section": "Prime Power Groups",
+    "label": "Grupos de Potência de Primo",
+    "section": "Grupos de Potência de Primo",
     "subgoals": [
-      "Explain prime power groups",
-      "Apply prime power groups in a worked example",
-      "Check the result against the definition"
+      "Explicar grupos de potência de primo",
+      "Aplicar grupos de potência de primo em um exemplo resolvido",
+      "Verificar o resultado em relação à definição"
     ]
   }
 ]

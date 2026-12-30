@@ -1,29 +1,29 @@
 [
   {
-    "label": "Term structure",
-    "section": "The term structure",
+    "label": "Estrutura de termos",
+    "section": "A estrutura dos termos",
     "subgoals": [
-      "Form an outer product",
-      "Touch one row",
-      "Touch one column"
+      "Formar um produto externo",
+      "Tocar uma linha",
+      "Tocar uma coluna"
     ]
   },
   {
-    "label": "The step",
-    "section": "The step",
+    "label": "O passo",
+    "section": "O passo",
     "subgoals": [
-      "Apply the sampled gradient",
-      "Leave other blocks fixed",
-      "Keep the update cheap"
+      "Aplicar o gradiente amostrado",
+      "Manter os outros blocos fixos",
+      "Manter a atualização barata"
     ]
   },
   {
-    "label": "The variance",
-    "section": "The variance",
+    "label": "A variância",
+    "section": "A variância",
     "subgoals": [
-      "Expect skew from coverage",
-      "Weight by norms",
-      "Reduce the spread"
+      "Esperar assimetria pela cobertura",
+      "Ponderar pelas normas",
+      "Reduzir a dispersão"
     ]
   }
 ]

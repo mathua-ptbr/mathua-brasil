@@ -1,21 +1,21 @@
-# Adversarial examples
+# Exemplos adversariais
 
-An adversarial example is an input perturbed so that a model changes its prediction. The perturbation is usually small in a chosen norm, so a human sees no difference.
+Um exemplo adversarial é uma entrada perturbada de modo que um modelo mude sua previsão. A perturbação é geralmente pequena em uma norma escolhida, de modo que um humano não vê diferença.
 
-## The perturbation budget
+## O orçamento de perturbação
 
-An \(\ell_\infty\) budget of \(\epsilon\) allows every coordinate to move by at most \(\epsilon\). The ball has \(2\epsilon\) side length in each dimension.
+Um orçamento \(\ell_\infty\) de \(\epsilon\) permite que cada coordenada se desloque no máximo \(\epsilon\). A bola tem comprimento de lado \(2\epsilon\) em cada dimensão.
 
-## The fast gradient sign method
+## O método do sinal do gradiente rápido
 
-One step moves every coordinate by \(\epsilon\) in the sign of the gradient. The step costs one backward pass.
+Um passo desloca cada coordenada em \(\epsilon\) no sentido do sinal do gradiente. O passo custa uma passagem reversa.
 
-## The transfer
+## A transferência
 
-Perturbations often transfer between models trained on the same task. Transfer is why an attack need not know the target weights.
+As perturbações frequentemente transferem entre modelos treinados na mesma tarefa. A transferência é o motivo pelo qual um ataque não precisa conhecer os pesos do alvo.
 
-To check your understanding, set the norm, take the gradient and attack a surrogate.
+Para verificar seu entendimento, defina a norma, calcule o gradiente e ataque um substituto.
 
-Adversarial examples exploit the local sensitivity of a trained model.
+Os exemplos adversariais exploram a sensibilidade local de um modelo treinado.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

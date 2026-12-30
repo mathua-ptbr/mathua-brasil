@@ -1,29 +1,29 @@
 [
   {
-    "label": "From Lagrangian to Hamiltonian",
-    "section": "From Lagrangian to Hamiltonian",
+    "label": "Da lagrangiana à hamiltoniana",
+    "section": "Da lagrangiana à hamiltoniana",
     "subgoals": [
-      "Define the momentum",
-      "Perform the Legendre transform",
-      "Write the first-order system"
+      "Definir o momento",
+      "Realizar a transformada de Legendre",
+      "Escrever o sistema de primeira ordem"
     ]
   },
   {
-    "label": "The equations",
-    "section": "The equations",
+    "label": "As equações",
+    "section": "As equações",
     "subgoals": [
-      "Write both equations",
-      "Check the signs",
-      "Compare with a gradient flow"
+      "Escrever ambas as equações",
+      "Verificar os sinais",
+      "Comparar com um fluxo de gradiente"
     ]
   },
   {
-    "label": "Conservation",
-    "section": "Conservation",
+    "label": "Conservação",
+    "section": "Conservação",
     "subgoals": [
-      "Differentiate the Hamiltonian",
-      "Use the equations",
-      "Read the conservation law"
+      "Derivar a hamiltoniana",
+      "Usar as equações",
+      "Interpretar a lei de conservação"
     ]
   }
 ]

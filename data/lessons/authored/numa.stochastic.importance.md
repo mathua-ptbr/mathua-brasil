@@ -1,21 +1,21 @@
-# Importance sampling for integrals
+# Amostragem por importância para integrais
 
-Importance sampling draws from a proposal distribution and reweights each sample. It concentrates work where the integrand matters, which helps when rare events dominate.
+A amostragem por importância sorteia de uma distribuição proposta e repondera cada amostra. Ela concentra o esforço onde o integrando importa, o que ajuda quando eventos raros dominam.
 
-## The weight
+## O peso
 
-The estimator averages \(f(X)p(X)/q(X)\) with \(X\sim q\). The ratio \(p/q\) is the likelihood ratio or weight.
+O estimador calcula a média de \(f(X)p(X)/q(X)\) com \(X\sim q\). A razão \(p/q\) é a razão de verossimilhança ou peso.
 
-## Variance
+## Variância
 
-The variance is small when q resembles the integrand times p. A proposal with thinner tails than the integrand gives infinite variance.
+A variância é pequena quando q se assemelha ao integrando multiplicado por p. Uma proposta com caudas mais finas que o integrando dá variância infinita.
 
-## Diagnostics
+## Diagnósticos
 
-The effective sample size is \((\sum w_i)^{2}/\sum w_i^{2}\). It falls below n when a few weights dominate.
+O tamanho efetivo da amostra é \((\sum w_i)^{2}/\sum w_i^{2}\). Ele cai abaixo de n quando poucos pesos dominam.
 
-To check your understanding, form the likelihood ratio, match proposal to integrand and compute the effective size.
+Para verificar seu entendimento, forme a razão de verossimilhança, faça a proposta corresponder ao integrando e calcule o tamanho efetivo.
 
-Importance sampling works when the proposal is shaped like the thing being measured.
+A amostragem por importância funciona quando a proposta tem o formato daquilo que está sendo medido.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

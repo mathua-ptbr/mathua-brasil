@@ -1,39 +1,39 @@
-# Self-adjoint operators
+# Operadores autoadjuntos
 
-A bounded operator on a Hilbert space is self-adjoint when it equals its adjoint, equivalently when its quadratic form is real-valued for every vector. Self-adjoint operators have real spectrum, orthogonal eigenspaces and a rich functional calculus.
+Um operador limitado em um espaço de Hilbert é autoadjunto quando é igual ao seu adjunto, equivalentemente quando sua forma quadrática é real para todo vetor. Operadores autoadjuntos têm espectro real, autoespaços ortogonais e um cálculo funcional rico.
 
-## Self-adjointness and real spectrum
+## Autoadjunção e espectro real
 
-Let $H$ be a complex Hilbert space and $T\in B(H)$. Then $T$ is **self-adjoint** when $\langle Tx,y\rangle=\langle x,Ty\rangle$ for all $x,y\in H$, equivalently $T=T^*$. Over a complex Hilbert space, self-adjointness is equivalent to $\langle Tx,x\rangle\in\mathbb{R}$ for all $x\in H$; this follows from polarization, because the imaginary parts of $\langle Tx,y\rangle$ and $\langle x,Ty\rangle$ are recovered from quadratic forms. If $T$ is self-adjoint and $Tx=\lambda x$ with $x\ne0$, then $\lambda\|x\|^2=\langle Tx,x\rangle=\overline{\langle Tx,x\rangle}=\overline{\lambda}\|x\|^2$, so $\lambda\in\mathbb{R}$. If $Tx=\lambda x$ and $Ty=\mu y$ with $\lambda\ne\mu$, then $\lambda\langle x,y\rangle=\langle Tx,y\rangle=\langle x,Ty\rangle=\mu\langle x,y\rangle$, forcing $\langle x,y\rangle=0$. For the symmetric $2\times2$ matrix $A=[[a,b],[b,d]]$ the trace is $a+d$; with $a=4$, $b=1$ and $d=2$ the trace is 6, which equals the sum of the two real eigenvalues.
+Seja $H$ um espaço de Hilbert complexo e $T\in B(H)$. Então $T$ é **autoadjunto** quando $\langle Tx,y\rangle=\langle x,Ty\rangle$ para todos $x,y\in H$, equivalentemente $T=T^*$. Sobre um espaço de Hilbert complexo, a autoadjunção é equivalente a $\langle Tx,x\rangle\in\mathbb{R}$ para todo $x\in H$; isso decorre da polarização, pois as partes imaginárias de $\langle Tx,y\rangle$ e $\langle x,Ty\rangle$ são recuperadas a partir das formas quadráticas. Se $T$ é autoadjunto e $Tx=\lambda x$ com $x\ne0$, então $\lambda\|x\|^2=\langle Tx,x\rangle=\overline{\langle Tx,x\rangle}=\overline{\lambda}\|x\|^2$, logo $\lambda\in\mathbb{R}$. Se $Tx=\lambda x$ e $Ty=\mu y$ com $\lambda\ne\mu$, então $\lambda\langle x,y\rangle=\langle Tx,y\rangle=\langle x,Ty\rangle=\mu\langle x,y\rangle$, forçando $\langle x,y\rangle=0$. Para a matriz simétrica $2\times2$ $A=[[a,b],[b,d]]$ o traço é $a+d$; com $a=4$, $b=1$ e $d=2$ o traço é 6, que é igual à soma dos dois autovalores reais.
 
-## Quadratic forms and Rayleigh quotients
+## Formas quadráticas e quocientes de Rayleigh
 
-The quadratic form of $T$ is $q(x)=\langle Tx,x\rangle$. For $A=[[a,b],[b,d]]$ and $x=(u,v)$ one computes $q(x)=a u^2+2b u v+d v^2$. With $a=-3$, $b=-1$, $d=6$ and $x=(4,-2)$ this is $-3\cdot16+2(-1)(4)(-2)+6\cdot4=-48+16+24=-8$.
+A forma quadrática de $T$ é $q(x)=\langle Tx,x\rangle$. Para $A=[[a,b],[b,d]]$ e $x=(u,v)$ calcula-se $q(x)=a u^2+2b u v+d v^2$. Com $a=-3$, $b=-1$, $d=6$ e $x=(4,-2)$ isso é $-3\cdot16+2(-1)(4)(-2)+6\cdot4=-48+16+24=-8$.
 
-## Theorem
+## Teorema
 
-A bounded self-adjoint operator satisfies $\|T\|=\sup_{\|x\|=1}|\langle Tx,x\rangle|$.
+Um operador autoadjunto limitado satisfaz $\|T\|=\sup_{\|x\|=1}|\langle Tx,x\rangle|$.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** Cauchy-Schwarz gives $|\langle Tx,x\rangle|\le\|T\|\|x\|^2$, so the supremum is at most $\|T\|$. Conversely, use the polarization identity to express $\langle Tx,y\rangle$ in terms of quadratic forms at $x+y$ and $x-y$; bounding each term by the supremum times $\|x\pm y\|^2$ and choosing a unit vector $x$ with $Tx=\|T\|x$ recovers the reverse inequality. The maximum over the unit sphere of the Rayleigh quotient is therefore the largest absolute spectral value.
+**Esboço da demonstração:** Cauchy-Schwarz dá $|\langle Tx,x\rangle|\le\|T\|\|x\|^2$, logo o supremo é no máximo $\|T\|$. Reciprocamente, use a identidade de polarização para expressar $\langle Tx,y\rangle$ em termos das formas quadráticas em $x+y$ e $x-y$; limitando cada termo pelo supremo vezes $\|x\pm y\|^2$ e escolhendo um vetor unitário $x$ com $Tx=\|T\|x$ recupera-se a desigualdade inversa. O máximo sobre a esfera unitária do quociente de Rayleigh é, portanto, o maior valor espectral em módulo.
 
-## Spectral norm and the spectral theorem
+## Norma espectral e o teorema espectral
 
-For a bounded self-adjoint operator $T$ the spectral radius equals the operator norm: $\|T\|=\sup_{\lambda\in\sigma(T)}|\lambda|$, and $\sigma(T)\subseteq\mathbb{R}$ is a nonempty compact set. The spectral theorem states that there is a projection-valued measure $E$ on the Borel subsets of $\mathbb{R}$ such that $T=\int_{\mathbb{R}}\lambda\,dE(\lambda)$, and every continuous function $f:\sigma(T)\to\mathbb{C}$ has a functional calculus with $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$.
+Para um operador autoadjunto limitado $T$ o raio espectral é igual à norma do operador: $\|T\|=\sup_{\lambda\in\sigma(T)}|\lambda|$, e $\sigma(T)\subseteq\mathbb{R}$ é um conjunto compacto não vazio. O teorema espectral afirma que existe uma medida a valores em projeções $E$ sobre os subconjuntos de Borel de $\mathbb{R}$ tal que $T=\int_{\mathbb{R}}\lambda\,dE(\lambda)$, e toda função contínua $f:\sigma(T)\to\mathbb{C}$ tem um cálculo funcional com $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$.
 
-## Worked example
+## Exemplo resolvido
 
-For a diagonal self-adjoint operator with eigenvalues $a=-5$, $b=12$ and $c=-9$ the norm is $\max(5,12,9)=12$. The proof of the spectral theorem uses the commutative C-star algebra generated by $T$ and the Gelfand-Naimark theorem, or a multiplication-operator model on a measure space. The result is the backbone of quantum measurement theory and of every spectral calculation for symmetric matrices.
+Para um operador autoadjunto diagonal com autovalores $a=-5$, $b=12$ e $c=-9$ a norma é $\max(5,12,9)=12$. A demonstração do teorema espectral usa a C*-álgebra comutativa gerada por $T$ e o teorema de Gelfand-Naimark, ou um modelo de operador de multiplicação em um espaço de medida. O resultado é a espinha dorsal da teoria quântica de medição e de todo cálculo espectral para matrizes simétricas.
 
-## Counterexample
+## Contraexemplo
 
-On $\mathbb{R}^2$ let $T$ be the quarter-turn $T(x,y)=(-y,x)$. Then $\langle Tx,x\rangle=\langle (-y,x),(x,y)\rangle=-xy+xy=0$ for every $x$, so the quadratic form vanishes identically. Yet $T\ne0$ because $T(1,0)=(0,1)$. Thus over a real inner product space, $\langle Tx,x\rangle=0$ for all $x$ does not force $T=0$; the operator is skew-adjoint rather than self-adjoint. Over a complex Hilbert space one needs both the real and imaginary parts of the quadratic form, or the polarized identity, to recover the operator.
+Em $\mathbb{R}^2$ seja $T$ o quarto de volta $T(x,y)=(-y,x)$. Então $\langle Tx,x\rangle=\langle (-y,x),(x,y)\rangle=-xy+xy=0$ para todo $x$, logo a forma quadrática se anula identicamente. No entanto $T\ne0$ porque $T(1,0)=(0,1)$. Assim, sobre um espaço com produto interno real, $\langle Tx,x\rangle=0$ para todo $x$ não força $T=0$; o operador é antiautoadjunto em vez de autoadjunto. Sobre um espaço de Hilbert complexo é preciso tanto a parte real quanto a imaginária da forma quadrática, ou a identidade polarizada, para recuperar o operador.
 
-### Common mistake
+### Erro comum
 
-Thinking that a matrix with real eigenvalues is automatically self-adjoint, or that a bounded operator automatically has the spectral theorem. The upper triangular matrix $[[1,1],[0,2]]$ has real eigenvalues 1 and 2 but is not self-adjoint, and its eigenvectors are not orthogonal. Self-adjointness requires $T=T^*$, which forces orthogonal eigenspaces and real spectrum.
+Pensar que uma matriz com autovalores reais é automaticamente autoadjunta, ou que um operador limitado tem automaticamente o teorema espectral. A matriz triangular superior $[[1,1],[0,2]]$ tem autovalores reais 1 e 2, mas não é autoadjunta, e seus autovetores não são ortogonais. A autoadjunção exige $T=T^*$, o que força autoespaços ortogonais e espectro real.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Adjoint operators and the spectral theorem for finite symmetric matrices. It prepares Normal operators, Spectral theorem for bounded self-adjoint operators and Projection-valued measures.
+Esta aula se baseia em Operadores adjuntos e no teorema espectral para matrizes simétricas finitas. Ela prepara Operadores normais, Teorema espectral para operadores autoadjuntos limitados e Medidas a valores em projeções.

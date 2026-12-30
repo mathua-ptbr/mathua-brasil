@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test stationarity",
-    "section": "Testing a stationary point",
+    "label": "Testar a estacionariedade",
+    "section": "Testando um ponto estacionário",
     "subgoals": [
-      "evaluate every partial derivative",
-      "apply the stated tolerance",
-      "treat a nonzero component as a descent direction"
+      "calcular cada derivada parcial",
+      "aplicar a tolerância indicada",
+      "tratar uma componente não nula como direção de descida"
     ]
   },
   {
-    "label": "Solve the gradient system",
-    "section": "Solving the gradient condition",
+    "label": "Resolver o sistema do gradiente",
+    "section": "Resolvendo a condição do gradiente",
     "subgoals": [
-      "write one equation per variable",
-      "recognise the linear quadratic case",
-      "verify by substitution"
+      "escrever uma equação por variável",
+      "reconhecer o caso quadrático linear",
+      "verificar por substituição"
     ]
   },
   {
-    "label": "Choose a descent direction",
-    "section": "Using a descent direction",
+    "label": "Escolher uma direção de descida",
+    "section": "Usando uma direção de descida",
     "subgoals": [
-      "take the inner product with the gradient",
-      "require a negative value",
-      "explain why a small step decreases the objective"
+      "calcular o produto interno com o gradiente",
+      "exigir um valor negativo",
+      "explicar por que um passo pequeno diminui a função objetivo"
     ]
   }
 ]

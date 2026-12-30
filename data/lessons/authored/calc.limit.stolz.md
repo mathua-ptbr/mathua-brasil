@@ -1,21 +1,21 @@
-# The Stolz-Cesaro theorem
+# O teorema de Stolz-Cesàro
 
-The Stolz-Cesaro theorem is the discrete analogue of L'Hopital's rule. It replaces the limit of a ratio by the limit of the ratio of consecutive differences.
+O teorema de Stolz-Cesàro é o análogo discreto da regra de L'Hôpital. Ele substitui o limite de uma razão pelo limite da razão das diferenças consecutivas.
 
-## The ratio
+## A razão
 
-For \(a_n=n^{p}\) and \(b_n=n^{p+1}\), the difference ratio tends to \(p/(p+1)\). The theorem says the original ratio has the same limit.
+Para \(a_n=n^{p}\) e \(b_n=n^{p+1}\), a razão das diferenças tende a \(p/(p+1)\). O teorema diz que a razão original tem o mesmo limite.
 
-## The exponent
+## O expoente
 
-If \(b_n=n^{k}\) grows and \(a_n=n^{k+1}\), the difference ratio tends to \(k+1\). The exponent of the numerator is one above the exponent of the denominator.
+Se \(b_n=n^{k}\) cresce e \(a_n=n^{k+1}\), a razão das diferenças tende a \(k+1\). O expoente do numerador está uma unidade acima do expoente do denominador.
 
-## The geometric case
+## O caso geométrico
 
-For \(a_n=q^{n}\) and \(b_n=p^{n}\) with \(q<p\), the difference ratio tends to \(q/p\). The limit is the ratio of the two bases, not of the two values.
+Para \(a_n=q^{n}\) e \(b_n=p^{n}\) com \(q<p\), a razão das diferenças tende a \(q/p\). O limite é a razão das duas bases, não dos dois valores.
 
-To check your understanding, form consecutive differences, compare the powers and divide the bases.
+Para verificar seu entendimento, forme as diferenças consecutivas, compare as potências e divida as bases.
 
-A ratio of sequences has the same limit as the ratio of their differences.
+Uma razão de sequências tem o mesmo limite que a razão de suas diferenças.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

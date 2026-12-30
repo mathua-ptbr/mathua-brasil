@@ -1,19 +1,19 @@
-# Stokes' theorem
+# Teorema de Stokes
 
-## Circulation and flux of curl
+## Circulação e fluxo do rotacional
 
-Stokes' theorem equates the circulation of a field around a closed curve with the flux of its curl through any surface the curve bounds:
+O teorema de Stokes iguala a circulação de um campo ao longo de uma curva fechada ao fluxo do seu rotacional através de qualquer superfície delimitada pela curva:
 
 \[\oint_C \mathbf{F} \cdot d\mathbf{r} = \iint_S (\nabla \times \mathbf{F}) \cdot d\mathbf{S}.\]
 
-It generalises Green's theorem from the plane to a surface in space, and the plane version is the case where the surface is flat and lies in the \(xy\)-plane.
+Ele generaliza o teorema de Green do plano para uma superfície no espaço, e a versão plana é o caso em que a superfície é plana e está no plano \(xy\).
 
-## A flat surface
+## Uma superfície plana
 
-For \((ay, bx, 0)\) the curl is \((0, 0, b - a)\), a constant pointing up. Over a rectangle of sides \(p\) and \(q\) in a horizontal plane the flux is \((b-a)pq\), and that is also the circulation around the boundary.
+Para \((ay, bx, 0)\) o rotacional é \((0, 0, b - a)\), uma constante apontando para cima. Sobre um retângulo de lados \(p\) e \(q\) em um plano horizontal o fluxo é \((b-a)pq\), e essa também é a circulação ao longo da fronteira.
 
-Because the answer does not depend on which surface spans the curve, a wobbly surface can be replaced by a flat one, which is the usual reason to reach for the theorem.
+Como a resposta não depende de qual superfície é delimitada pela curva, uma superfície irregular pode ser substituída por uma plana, que é a razão usual para recorrer ao teorema.
 
-## Why the surface does not matter
+## Por que a superfície não importa
 
-Two surfaces with the same boundary enclose a volume, and the flux of a curl through the boundary of any closed volume is zero -- the divergence theorem applied to a curl, and the divergence of a curl is identically zero. The two fluxes therefore agree, which is why the statement can leave the surface unspecified.
+Duas superfícies com a mesma fronteira delimitam um volume, e o fluxo de um rotacional através da fronteira de qualquer volume fechado é zero -- o teorema da divergência aplicado a um rotacional, e o divergente de um rotacional é identicamente nulo. Os dois fluxos, portanto, coincidem, e é por isso que o enunciado pode deixar a superfície indefinida.

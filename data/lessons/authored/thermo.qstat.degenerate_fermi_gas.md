@@ -1,52 +1,52 @@
-# Degenerate Fermi gas and Sommerfeld expansion
+# Gás de Fermi degenerado e expansão de Sommerfeld
 
-Because Pauli exclusion fills every state up to $\varepsilon_F$, a 3D Fermi gas at $T = 0$ retains enormous kinetic energy and exerts a huge outward **degeneracy pressure** even with zero thermal motion — holding up white dwarf stars against gravity and contributing to the stiffness of metals. At low positive temperature $T \ll T_F$, only the tiny fraction $\sim T/T_F$ of electrons near the Fermi surface can absorb heat, explaining why metals have a linear electronic heat capacity $C_V \propto T$ roughly a hundred times smaller than classical equipartition predicts.
+Como a exclusão de Pauli preenche todos os estados até $\varepsilon_F$, um gás de Fermi 3D a $T = 0$ retém enorme energia cinética e exerce uma enorme **pressão de degenerescência** para fora, mesmo com movimento térmico nulo — sustentando estrelas anãs brancas contra a gravidade e contribuindo para a rigidez dos metais. A baixa temperatura positiva $T \ll T_F$, apenas a pequena fração $\sim T/T_F$ de elétrons próxima à superfície de Fermi pode absorver calor, explicando por que os metais têm uma capacidade térmica eletrônica linear $C_V \propto T$ cerca de cem vezes menor do que a equipartição clássica prevê.
 
-## Ground-state mean energy and degeneracy pressure
+## Energia média do estado fundamental e pressão de degenerescência
 
-Integrating $\varepsilon g(\varepsilon)$ from 0 to $\varepsilon_F$ for 3D non-relativistic fermions ($g(\varepsilon) \propto \varepsilon^{1/2}$) yields the $T = 0$ internal energy and degeneracy pressure ($P = \frac{2}{3}U/V$):
+Integrando $\varepsilon g(\varepsilon)$ de 0 a $\varepsilon_F$ para férmions 3D não relativísticos ($g(\varepsilon) \propto \varepsilon^{1/2}$) obtém-se a energia interna a $T = 0$ e a pressão de degenerescência ($P = \frac{2}{3}U/V$):
 $$U_0 = \frac{3}{5} N \varepsilon_F, \qquad P_0 = \frac{2}{3}\frac{U_0}{V} = \frac{2}{5} n \varepsilon_F \propto \frac{n^{5/3}}{m}.$$
 
-## Fermi gas bulk modulus and compressibility
+## Módulo de compressibilidade e compressibilidade do gás de Fermi
 
-Since $P_0 \propto V^{-5/3}$, differentiating gives the zero-temperature **bulk modulus**:
+Como $P_0 \propto V^{-5/3}$, a diferenciação fornece o **módulo de compressibilidade** a temperatura zero:
 $$B_0 = -V\left(\frac{\partial P_0}{\partial V}\right)_N = \frac{5}{3} P_0 = \frac{2}{3} n \varepsilon_F.$$
-For ultra-relativistic fermions ($\varepsilon = pc$), $U_0 = \frac{3}{4}N\varepsilon_F$ and $P_0 = \frac{1}{3}U_0/V = \frac{1}{4}n\varepsilon_F \propto n^{4/3}$, a softer equation of state that produces the Chandrasekhar mass limit.
+Para férmions ultra-relativísticos ($\varepsilon = pc$), $U_0 = \frac{3}{4}N\varepsilon_F$ e $P_0 = \frac{1}{3}U_0/V = \frac{1}{4}n\varepsilon_F \propto n^{4/3}$, uma equação de estado mais suave que produz o limite de massa de Chandrasekhar.
 
-## Sommerfeld low-temperature electronic heat capacity
+## Capacidade térmica eletrônica de baixa temperatura de Sommerfeld
 
-Expanding Fermi integrals in powers of $T/T_F \ll 1$ (the **Sommerfeld expansion**) gives the leading thermal corrections to $\mu(T)$, $U(T)$ and $C_V(T)$:
+Expandindo as integrais de Fermi em potências de $T/T_F \ll 1$ (a **expansão de Sommerfeld**) obtêm-se as correções térmicas dominantes para $\mu(T)$, $U(T)$ e $C_V(T)$:
 $$\mu(T) \approx \varepsilon_F\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right], \qquad C_V \approx \frac{\pi^2}{2} N k_B \frac{T}{T_F} = \frac{\pi^2}{3} g(\varepsilon_F) k_B^2 T.$$
 
-## Definition
+## Definição
 
-**Ground-state energy** $U_0$ ($\text{J}$), **degeneracy pressure** $P_0$ ($\text{Pa}$), **bulk modulus** $B_0$ ($\text{Pa}$) and **electronic heat capacity** $C_V = \gamma_{\text{el}} T$ ($\text{J/K}$, Sommerfeld coefficient $\gamma_{\text{el}}$ in $\text{J/K}^2$) describe a 3D ideal spin-$1/2$ Fermi gas for $T \ll T_F = \varepsilon_F/k_B$.
+A **energia do estado fundamental** $U_0$ ($\text{J}$), a **pressão de degenerescência** $P_0$ ($\text{Pa}$), o **módulo de compressibilidade** $B_0$ ($\text{Pa}$) e a **capacidade térmica eletrônica** $C_V = \gamma_{\text{el}} T$ ($\text{J/K}$, coeficiente de Sommerfeld $\gamma_{\text{el}}$ em $\text{J/K}^2$) descrevem um gás de Fermi ideal 3D de spin $1/2$ para $T \ll T_F = \varepsilon_F/k_B$.
 
-## Derivation
+## Dedução
 
-Write $g(\varepsilon) = \frac{3N}{2\varepsilon_F^{3/2}}\varepsilon^{1/2}$ (normalized so $\int_0^{\varepsilon_F} g(\varepsilon)\,d\varepsilon = N$). At $T = 0$,
+Escreva $g(\varepsilon) = \frac{3N}{2\varepsilon_F^{3/2}}\varepsilon^{1/2}$ (normalizado de modo que $\int_0^{\varepsilon_F} g(\varepsilon)\,d\varepsilon = N$). A $T = 0$,
 $$U_0 = \int_0^{\varepsilon_F} \varepsilon g(\varepsilon)\,d\varepsilon = \frac{3N}{2\varepsilon_F^{3/2}}\int_0^{\varepsilon_F} \varepsilon^{3/2}\,d\varepsilon = \frac{3N}{2\varepsilon_F^{3/2}}\cdot\frac{2}{5}\varepsilon_F^{5/2} = \frac{3}{5}N\varepsilon_F.$$
-Because $\varepsilon_F \propto V^{-2/3}$, $P_0 = -(\partial U_0/\partial V)_N = \frac{2}{3}(U_0/V) = \frac{2}{5}n\varepsilon_F$. At small $T > 0$, the Sommerfeld identity $\int_0^\infty H(\varepsilon) f(\varepsilon)\,d\varepsilon \approx \int_0^\mu H(\varepsilon)\,d\varepsilon + \frac{\pi^2}{6}(k_B T)^2 H'(\mu)$ applied to $N$ and $U$ yields $U(T) - U_0 \approx \frac{\pi^2}{4} N k_B T^2 / T_F$, whose derivative is $C_V = \frac{\pi^2}{2} N k_B (T/T_F)$.
+Como $\varepsilon_F \propto V^{-2/3}$, $P_0 = -(\partial U_0/\partial V)_N = \frac{2}{3}(U_0/V) = \frac{2}{5}n\varepsilon_F$. Para $T > 0$ pequeno, a identidade de Sommerfeld $\int_0^\infty H(\varepsilon) f(\varepsilon)\,d\varepsilon \approx \int_0^\mu H(\varepsilon)\,d\varepsilon + \frac{\pi^2}{6}(k_B T)^2 H'(\mu)$ aplicada a $N$ e $U$ fornece $U(T) - U_0 \approx \frac{\pi^2}{4} N k_B T^2 / T_F$, cuja derivada é $C_V = \frac{\pi^2}{2} N k_B (T/T_F)$.
 
-## Worked example
+## Exemplo resolvido
 
-A degenerate metal has electron density $n = 5.0 \times 10^{28}\text{ m}^{-3}$ and Fermi energy $\varepsilon_F = 5.0\text{ eV} = 8.0 \times 10^{-19}\text{ J}$ ($T_F = 5.8 \times 10^4\text{ K}$). Compute its zero-temperature degeneracy pressure $P_0$ and bulk modulus $B_0$, plus the ratio $C_V / (\frac{3}{2}Nk_B)$ at $T = 290\text{ K}$ ($T/T_F = 0.0050$).
+Um metal degenerado tem densidade eletrônica $n = 5,0 \times 10^{28}\text{ m}^{-3}$ e energia de Fermi $\varepsilon_F = 5,0\text{ eV} = 8,0 \times 10^{-19}\text{ J}$ ($T_F = 5,8 \times 10^4\text{ K}$). Calcule sua pressão de degenerescência a temperatura zero $P_0$ e o módulo de compressibilidade $B_0$, além da razão $C_V / (\frac{3}{2}Nk_B)$ a $T = 290\text{ K}$ ($T/T_F = 0,0050$).
 
-Evaluate $P_0$ and $B_0$:
-$$P_0 = \frac{2}{5} n \varepsilon_F = 0.40 \times (5.0 \times 10^{28}\text{ m}^{-3})(8.0 \times 10^{-19}\text{ J}) = 1.60 \times 10^{10}\text{ Pa} = 16.0\text{ GPa},$$
-$$B_0 = \frac{5}{3} P_0 = 26.7\text{ GPa}.$$
-The ratio of electronic heat capacity to the classical value $\frac{3}{2}Nk_B$ is
-$$\frac{C_V}{\frac{3}{2}Nk_B} = \frac{\pi^2}{3}\frac{T}{T_F} \approx 3.290 \times 0.0050 = 0.0164\text{ (1.64\%)}.$$
-Dimensional check: $\text{m}^{-3}\cdot\text{J} = \text{Pa}$.
+Calcule $P_0$ e $B_0$:
+$$P_0 = \frac{2}{5} n \varepsilon_F = 0,40 \times (5,0 \times 10^{28}\text{ m}^{-3})(8,0 \times 10^{-19}\text{ J}) = 1,60 \times 10^{10}\text{ Pa} = 16,0\text{ GPa},$$
+$$B_0 = \frac{5}{3} P_0 = 26,7\text{ GPa}.$$
+A razão entre a capacidade térmica eletrônica e o valor clássico $\frac{3}{2}Nk_B$ é
+$$\frac{C_V}{\frac{3}{2}Nk_B} = \frac{\pi^2}{3}\frac{T}{T_F} \approx 3,290 \times 0,0050 = 0,0164\text{ (1,64\%)}.$$
+Verificação dimensional: $\text{m}^{-3}\cdot\text{J} = \text{Pa}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $T \to 0$, $C_V = \gamma_{\text{el}} T \to 0$ linearly, satisfying the third law while $P_0$ stays large and finite. As $T \gg T_F$, the Sommerfeld series diverges and the gas crosses over smoothly to classical $P = n k_B T$ and $C_V = \frac{3}{2}Nk_B$. In real metals, Coulomb interactions renormalize electron mass to effective mass $m^*$, preserving the linear $C_V \propto T$ law (Landau Fermi-liquid theory).
+Quando $T \to 0$, $C_V = \gamma_{\text{el}} T \to 0$ linearmente, satisfazendo a terceira lei enquanto $P_0$ permanece grande e finito. Quando $T \gg T_F$, a série de Sommerfeld diverge e o gás passa suavemente para o comportamento clássico $P = n k_B T$ e $C_V = \frac{3}{2}Nk_B$. Em metais reais, as interações de Coulomb renormalizam a massa do elétron para a massa efetiva $m^*$, preservando a lei linear $C_V \propto T$ (teoria do líquido de Fermi de Landau).
 
-### Common mistake
+### Erro comum
 
-Using the classical formula $U = \frac{3}{2}N k_B T$ for conduction electrons in a metal at $300\text{ K}$ predicts an electronic specific heat nearly 100 times larger than measured experimentally. Pauli blocking suppresses $C_V$ by $O(T/T_F)$.
+Usar a fórmula clássica $U = \frac{3}{2}N k_B T$ para os elétrons de condução em um metal a $300\text{ K}$ prevê um calor específico eletrônico quase 100 vezes maior do que o medido experimentalmente. O bloqueio de Pauli suprime $C_V$ por $O(T/T_F)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Fermi-Dirac statistics and Fermi energy.
+Esta aula baseia-se na estatística de Fermi-Dirac e na energia de Fermi.

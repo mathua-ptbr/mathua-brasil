@@ -1,46 +1,46 @@
-# Curtate future lifetime and life expectancy
+# Tempo de vida futuro discreto e esperança de vida
 
-Many life insurance contracts pay benefits only at the end of a policy year, so actuaries track completed years lived rather than exact continuous time. The curtate future lifetime $K_x$ is the integer part of $T_x$, and its geometric-like distribution under constant annual survival turns life-contingency sums into finite or infinite geometric series. Expectation and variance of $K_x$ are the backbone of whole-life and term insurance formulas.
+Muitos contratos de seguro de vida pagam benefícios apenas no final de um ano de apólice, então os atuários acompanham os anos completos vividos em vez do tempo contínuo exato. O tempo de vida futuro discreto $K_x$ é a parte inteira de $T_x$, e sua distribuição do tipo geométrica sob sobrevivência anual constante transforma somas de contingências de vida em séries geométricas finitas ou infinitas. A esperança e a variância de $K_x$ são a base das fórmulas de seguros de vida inteira e temporário.
 
-## Curtate lifetime probability mass function
+## Função de probabilidade do tempo de vida discreto
 
-Let $K_x=\lfloor T_x\rfloor$ be the number of completed future years lived by a life aged $x$, so $K_x=k$ means death occurs between ages $x+k$ and $x+k+1$. The probability mass function is $\Pr(K_x=k)={}_k p_x\,q_{x+k}$ for $k=0,1,2,\dots$, obtained by surviving $k$ years and then dying in the next year. If annual survival is a constant $p$ independent of age, then $\Pr(K_x=k)=p^k(1-p)$ for $k\ge0$, the geometric distribution on the nonnegative integers. Its tail probability is $\Pr(K_x\ge k)=p^k$, matching ${}_k p_x$.
+Seja $K_x=\lfloor T_x\rfloor$ o número de anos futuros completos vividos por uma vida com idade $x$, de modo que $K_x=k$ significa que a morte ocorre entre as idades $x+k$ e $x+k+1$. A função de probabilidade é $\Pr(K_x=k)={}_k p_x\,q_{x+k}$ para $k=0,1,2,\dots$, obtida sobrevivendo $k$ anos e então morrendo no ano seguinte. Se a sobrevivência anual é uma constante $p$ independente da idade, então $\Pr(K_x=k)=p^k(1-p)$ para $k\ge0$, a distribuição geométrica nos inteiros não negativos. Sua probabilidade de cauda é $\Pr(K_x\ge k)=p^k$, coincidindo com ${}_k p_x$.
 
-## Temporary curtate life expectancy as a survival sum
+## Esperança de vida discreta temporária como soma de sobrevivência
 
-The curtate expectation of life is $e_x=\mathrm{E}[K_x]=\sum_{k=0}^\infty k\,p^k(1-p)=\sum_{k=1}^\infty p^k=p/(1-p)$ when $p$ is constant and $0\le p<1$. More generally, for any survival sequence one uses the survival-sum identity $e_x=\sum_{k=1}^\infty {}_k p_x$, which follows from summing $k\Pr(K=k)$ by parts. Over a finite horizon $n$, the temporary curtate expectation is $e_{x:\overline{n}|}=\sum_{k=1}^n {}_k p_x$; with constant survival this is the geometric sum $p(1-p^n)/(1-p)$. If a benefit is limited to $n$ years, truncating the sum at $n$ accounts for the probability of surviving past the term.
+A esperança de vida discreta é $e_x=\mathrm{E}[K_x]=\sum_{k=0}^\infty k\,p^k(1-p)=\sum_{k=1}^\infty p^k=p/(1-p)$ quando $p$ é constante e $0\le p<1$. De modo mais geral, para qualquer sequência de sobrevivência usa-se a identidade da soma de sobrevivência $e_x=\sum_{k=1}^\infty {}_k p_x$, que decorre de somar $k\Pr(K=k)$ por partes. Em um horizonte finito $n$, a esperança discreta temporária é $e_{x:\overline{n}|}=\sum_{k=1}^n {}_k p_x$; com sobrevivência constante, isso é a soma geométrica $p(1-p^n)/(1-p)$. Se um benefício é limitado a $n$ anos, truncar a soma em $n$ leva em conta a probabilidade de sobreviver além do prazo.
 
-## Variance of the curtate lifetime
+## Variância do tempo de vida discreto
 
-The second moment of a geometric curtate lifetime is $\mathrm{E}[K^2]=\sum_{k=0}^\infty k^2 p^k(1-p)=p(1+p)/(1-p)^2$, so the variance is $\mathrm{E}[K^2]-(\mathrm{E}[K])^2=p/(1-p)^2$. The variance grows sharply as $p$ approaches one because long tails become increasingly frequent while the mean $p/(1-p)$ also grows. For general nonconstant mortality, recursion gives $\mathrm{E}[K_x]=p_x(1+\mathrm{E}[K_{x+1}])$ and $\mathrm{E}[K_x^2]=p_x(1+2\mathrm{E}[K_{x+1}]+\mathrm{E}[K_{x+1}^2])$, which are useful when a life table supplies year-by-year survival probabilities.
+O segundo momento de um tempo de vida discreto geométrico é $\mathrm{E}[K^2]=\sum_{k=0}^\infty k^2 p^k(1-p)=p(1+p)/(1-p)^2$, então a variância é $\mathrm{E}[K^2]-(\mathrm{E}[K])^2=p/(1-p)^2$. A variância cresce acentuadamente à medida que $p$ se aproxima de um, porque caudas longas se tornam cada vez mais frequentes enquanto a média $p/(1-p)$ também cresce. Para mortalidade geral não constante, a recursão fornece $\mathrm{E}[K_x]=p_x(1+\mathrm{E}[K_{x+1}])$ e $\mathrm{E}[K_x^2]=p_x(1+2\mathrm{E}[K_{x+1}]+\mathrm{E}[K_{x+1}^2])$, que são úteis quando uma tábua de mortalidade fornece probabilidades de sobrevivência ano a ano.
 
-## Definition and notation
+## Definição e notação
 
-For a life aged $x$, let $K_x=\lfloor T_x\rfloor$ be the curtate future lifetime, taking values in the nonnegative integers. Its probability mass function is $\Pr(K_x=k)={}_k p_x\,q_{x+k}$ for $k=0,1,2,\dots$, with $q_{x+k}>0$ at ages where death can occur. The curtate expectation is $e_x=\mathrm{E}[K_x]=\sum_{k=1}^\infty {}_k p_x$ (finite when life expectancy is finite), and the temporary curtate expectation over $n$ years is $e_{x:\overline{n}|}=\sum_{k=1}^n {}_k p_x$. Variance is defined only when $\mathrm{E}[K_x^2]$ is finite.
+Para uma vida com idade $x$, seja $K_x=\lfloor T_x\rfloor$ o tempo de vida futuro discreto, assumindo valores nos inteiros não negativos. Sua função de probabilidade é $\Pr(K_x=k)={}_k p_x\,q_{x+k}$ para $k=0,1,2,\dots$, com $q_{x+k}>0$ nas idades em que a morte pode ocorrer. A esperança discreta é $e_x=\mathrm{E}[K_x]=\sum_{k=1}^\infty {}_k p_x$ (finita quando a esperança de vida é finita), e a esperança discreta temporária ao longo de $n$ anos é $e_{x:\overline{n}|}=\sum_{k=1}^n {}_k p_x$. A variância é definida apenas quando $\mathrm{E}[K_x^2]$ é finito.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The curtate variable assumes benefits and status changes occur at integer year boundaries, so fractional-year timing is ignored by $K_x$.
-- For the geometric formulas, annual survival $p$ must be constant across years and satisfy $0\le p<1$; the case $p=1$ gives infinite expectation.
-- Temporary sums require $n$ to be a nonnegative integer and truncate the survival sum after $n$ terms.
-- Finite moments require the survival tail to decay fast enough; a geometric tail has finite moments of every order for $p<1$.
+- A variável discreta assume que benefícios e mudanças de estado ocorrem em fronteiras de anos inteiros, então o momento fracionário do ano é ignorado por $K_x$.
+- Para as fórmulas geométricas, a sobrevivência anual $p$ deve ser constante ao longo dos anos e satisfazer $0\le p<1$; o caso $p=1$ dá esperança infinita.
+- As somas temporárias exigem que $n$ seja um inteiro não negativo e truncam a soma de sobrevivência após $n$ termos.
+- Momentos finitos exigem que a cauda de sobrevivência decaia rápido o suficiente; uma cauda geométrica tem momentos finitos de toda ordem para $p<1$.
 
-## Derivation
+## Dedução
 
-By definition, $K_x=k$ exactly when the life survives $k$ complete years and then dies before completing year $k+1$, so $\Pr(K_x=k)={}_k p_x\,q_{x+k}$. If $p$ is constant, ${}_k p_x=p^k$ and $q_{x+k}=1-p$, giving $\Pr(K_x=k)=p^k(1-p)$. For the mean, $\sum_{k=0}^\infty k p^k(1-p)=(1-p)\frac{p}{(1-p)^2}=p/(1-p)$ using the geometric derivative identity; alternatively $\mathrm{E}[K_x]=\sum_{k\ge1}\Pr(K_x\ge k)=\sum_{k\ge1}p^k=p/(1-p)$. The second moment uses $\sum k^2p^k(1-p)=p(1+p)/(1-p)^2$, and subtracting the squared mean leaves $p/(1-p)^2$. For the temporary sum, $\sum_{k=1}^n p^k=p(1-p^n)/(1-p)$ for $p\ne1$.
+Por definição, $K_x=k$ exatamente quando a vida sobrevive $k$ anos completos e então morre antes de completar o ano $k+1$, então $\Pr(K_x=k)={}_k p_x\,q_{x+k}$. Se $p$ é constante, ${}_k p_x=p^k$ e $q_{x+k}=1-p$, dando $\Pr(K_x=k)=p^k(1-p)$. Para a média, $\sum_{k=0}^\infty k p^k(1-p)=(1-p)\frac{p}{(1-p)^2}=p/(1-p)$ usando a identidade da derivada da série geométrica; alternativamente $\mathrm{E}[K_x]=\sum_{k\ge1}\Pr(K_x\ge k)=\sum_{k\ge1}p^k=p/(1-p)$. O segundo momento usa $\sum k^2p^k(1-p)=p(1+p)/(1-p)^2$, e subtrair o quadrado da média deixa $p/(1-p)^2$. Para a soma temporária, $\sum_{k=1}^n p^k=p(1-p^n)/(1-p)$ para $p\ne1$.
 
-## Worked example
+## Exemplo resolvido
 
-Let annual survival be constant at $p=0.90$ for a life aged 50. The probability that $K_{50}=3$ is $p^3(1-p)=0.9^3(0.1)=0.0729$. The curtate life expectancy is $e_{50}=0.9/0.1=9.0$ years, while the complete expectation under the same exponential-like geometric approximation would be larger by roughly half a year. The temporary curtate expectation over 10 years is $e_{50:\overline{10}|}=0.9(1-0.9^{10})/0.1=0.9(1-0.3486784401)/0.1=5.861894$ years. The variance is $\mathrm{Var}(K_{50})=0.9/(0.1)^2=90$, so the standard deviation is about 9.49 years.
+Seja a sobrevivência anual constante em $p=0,90$ para uma vida com idade 50. A probabilidade de que $K_{50}=3$ é $p^3(1-p)=0,9^3(0,1)=0,0729$. A esperança de vida discreta é $e_{50}=0,9/0,1=9,0$ anos, enquanto a esperança completa sob a mesma aproximação geométrica do tipo exponencial seria maior em cerca de meio ano. A esperança discreta temporária ao longo de 10 anos é $e_{50:\overline{10}|}=0,9(1-0,9^{10})/0,1=0,9(1-0,3486784401)/0,1=5,861894$ anos. A variância é $\mathrm{Var}(K_{50})=0,9/(0,1)^2=90$, então o desvio padrão é de aproximadamente 9,49 anos.
 
-## Counterexample
+## Contraexemplo
 
-The geometric formulas fail when annual survival varies with age. Suppose a life aged 60 has survival 0.99 in the first year and 0.50 in the second, with death certain by the third. Then the true probabilities are $\Pr(K=0)=0.01$, $\Pr(K=1)=0.99(0.01)=0.0099$ and $\Pr(K=2)=0.99(0.50)=0.495$, so the mean is $0.0099+0.99=0.9999$ years. Using a geometric model fitted to the first-year survival $p=0.99$ would give mean 99 years, a gross overstatement because it ignores the sharp rise in second-year mortality. Another edge case is $p=1$, where $K_x$ has infinite mean and the formula $p/(1-p)$ divides by zero.
+As fórmulas geométricas falham quando a sobrevivência anual varia com a idade. Suponha que uma vida com idade 60 tenha sobrevivência 0,99 no primeiro ano e 0,50 no segundo, com morte certa até o terceiro. Então as probabilidades verdadeiras são $\Pr(K=0)=0,01$, $\Pr(K=1)=0,99(0,01)=0,0099$ e $\Pr(K=2)=0,99(0,50)=0,495$, então a média é $0,0099+0,99=0,9999$ anos. Usar um modelo geométrico ajustado à sobrevivência do primeiro ano $p=0,99$ daria média 99 anos, um exagero grosseiro porque ignora o aumento acentuado da mortalidade no segundo ano. Outro caso extremo é $p=1$, em que $K_x$ tem média infinita e a fórmula $p/(1-p)$ divide por zero.
 
-## Common mistake
+## Erro comum
 
-A persistent mistake is to confuse $K_x$ with $T_x$ and use the complete expectation formula in place of the curtate sum, or to compute $\Pr(K=k)$ as $p^k$ instead of $p^k(1-p)$. The missing factor $1-p$ leaves a sequence summing to $1/(1-p)$ rather than one. A second error is to truncate a temporary annuity without adjusting the final payment: the sum $\sum_{k=1}^n p^k$ corresponds to payments contingent on survival through each of the $n$ years and is not equal to $n p^n$.
+Um erro persistente é confundir $K_x$ com $T_x$ e usar a fórmula da esperança completa no lugar da soma discreta, ou calcular $\Pr(K=k)$ como $p^k$ em vez de $p^k(1-p)$. O fator $1-p$ ausente deixa uma sequência que soma $1/(1-p)$ em vez de um. Um segundo erro é truncar uma anuidade temporária sem ajustar o pagamento final: a soma $\sum_{k=1}^n p^k$ corresponde a pagamentos contingentes à sobrevivência ao longo de cada um dos $n$ anos e não é igual a $n p^n$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Future lifetime random variable and survival probabilities. It provides the foundation for Life tables and radix survivorship counts.
+Esta aula se baseia em Variável aleatória do tempo de vida futuro e probabilidades de sobrevivência. Ela fornece a base para Tábuas de mortalidade e contagens de sobrevivência pela raiz.

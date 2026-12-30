@@ -1,39 +1,39 @@
-# Singular value decomposition of compact operators
+# Decomposição em valores singulares de operadores compactos
 
-Every compact operator between Hilbert spaces admits a singular value decomposition with nonnegative singular values tending to zero. The decomposition reduces the operator to a diagonal action between two orthonormal families and makes rank, norms and spectral data transparent.
+Todo operador compacto entre espaços de Hilbert admite uma decomposição em valores singulares com valores singulares não negativos tendendo a zero. A decomposição reduz o operador a uma ação diagonal entre duas famílias ortonormais e torna transparentes o posto, as normas e os dados espectrais.
 
-## Singular value decomposition of compact operators
+## Decomposição em valores singulares de operadores compactos
 
-Let $H_1$ and $H_2$ be separable Hilbert spaces and let $T:H_1\to H_2$ be compact.
+Sejam $H_1$ e $H_2$ espaços de Hilbert separáveis e seja $T:H_1\to H_2$ compacto.
 
-## Theorem
+## Teorema
 
-Then there exist orthonormal families $(e_n)$ in $H_1$ and $(f_n)$ in $H_2$ and nonincreasing nonnegative singular values $s_1\ge s_2\ge\cdots$, either finitely many nonzero terms or $s_n\to0$, such that $Tx=\sum_n s_n\langle x,e_n\rangle f_n$ and $T^*y=\sum_n s_n\langle y,f_n\rangle e_n$.
+Então existem famílias ortonormais $(e_n)$ em $H_1$ e $(f_n)$ em $H_2$ e valores singulares não negativos não crescentes $s_1\ge s_2\ge\cdots$, com finitos termos não nulos ou $s_n\to0$, tais que $Tx=\sum_n s_n\langle x,e_n\rangle f_n$ e $T^*y=\sum_n s_n\langle y,f_n\rangle e_n$.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** $T^*T$ is compact, positive and self-adjoint. The spectral theorem for compact self-adjoint operators gives an orthonormal basis of eigenvectors $e_n$ with eigenvalues $\lambda_n\downarrow0$ on the orthogonal complement of the kernel. Set $s_n=\sqrt{\lambda_n}$ and, when $s_n>0$, define $f_n=s_n^{-1}Te_n$. Then $\langle f_n,f_m\rangle=s_n^{-1}s_m^{-1}\langle T^*Te_n,e_m\rangle=\delta_{nm}$, and the series converges in operator norm because $\|T-T_N\|=\sup_{n>N}s_n\to0$. Compactness is used to make the spectral problem discrete with singular values tending to zero.
+**Esboço da demonstração:** $T^*T$ é compacto, positivo e autoadjunto. O teorema espectral para operadores compactos autoadjuntos fornece uma base ortonormal de autovetores $e_n$ com autovalores $\lambda_n\downarrow0$ no complemento ortogonal do núcleo. Defina $s_n=\sqrt{\lambda_n}$ e, quando $s_n>0$, defina $f_n=s_n^{-1}Te_n$. Então $\langle f_n,f_m\rangle=s_n^{-1}s_m^{-1}\langle T^*Te_n,e_m\rangle=\delta_{nm}$, e a série converge na norma de operador porque $\|T-T_N\|=\sup_{n>N}s_n\to0$. A compacidade é usada para tornar o problema espectral discreto com valores singulares tendendo a zero.
 
-## Eigenvalues of T*T and singular values
+## Autovalores de T*T e valores singulares
 
-The singular values of $T$ are the nonnegative square roots of the nonzero eigenvalues of $T^*T$, counted with multiplicity. The largest singular value is the operator norm, $\|T\|=s_1$. The sum of squared singular values is the squared Hilbert-Schmidt norm, $\|T\|_{HS}^2=\sum_n s_n^2$, and the sum of singular values is the trace norm $\|T\|_1=\sum_n s_n$. For a finite-rank operator the sum is finite; for a compact operator it may diverge.
+Os valores singulares de $T$ são as raízes quadradas não negativas dos autovalores não nulos de $T^*T$, contados com multiplicidade. O maior valor singular é a norma de operador, $\|T\|=s_1$. A soma dos quadrados dos valores singulares é o quadrado da norma de Hilbert-Schmidt, $\|T\|_{HS}^2=\sum_n s_n^2$, e a soma dos valores singulares é a norma traço $\|T\|_1=\sum_n s_n$. Para um operador de posto finito a soma é finita; para um operador compacto ela pode divergir.
 
-## Worked example
+## Exemplo resolvido
 
-For a diagonal compact operator with diagonal entries $a=-15$, $b=15$ and $c=0$, the singular values are 15, 15 and 0, the operator norm is 15, the nuclear norm is 30 and the rank is 2. The minimax formula for singular values follows from the decomposition by restricting $T$ to the span of the first $k+1$ right singular vectors and noting that any rank-$k$ operator has a nonzero kernel there.
+Para um operador compacto diagonal com entradas diagonais $a=-15$, $b=15$ e $c=0$, os valores singulares são 15, 15 e 0, a norma de operador é 15, a norma nuclear é 30 e o posto é 2. A fórmula minimax para valores singulares decorre da decomposição restringindo $T$ ao subespaço gerado pelos primeiros $k+1$ vetores singulares à direita e observando que qualquer operador de posto $k$ tem núcleo não nulo nesse subespaço.
 
-## Diagonal and finite-dimensional examples
+## Exemplos diagonais e de dimensão finita
 
-For a diagonal compact operator $D=\operatorname{diag}(a,b,c)$ the standard basis is an orthonormal eigenbasis and the singular values are $|a|$, $|b|$ and $|c|$. The largest singular value is $\max(|a|,|b|,|c|)$, the nuclear norm is $|a|+|b|+|c|$ and the rank is the number of nonzero entries among $a,b,c$. For $a=-15$, $b=15$ and $c=0$ the largest singular value is 15 and the nuclear norm is 30. In finite dimensions the SVD is $T=F\Sigma E^*$ with unitary matrices $E$ and $F$ and a rectangular diagonal matrix $\Sigma$ of singular values. The rank equals the number of positive diagonal entries of $\Sigma$, and the kernel dimension is the number of zero singular values when the domain equals the codomain. For compact operators the same formulas hold with $e_n$ and $f_n$ sequences rather than finite bases.
+Para um operador compacto diagonal $D=\operatorname{diag}(a,b,c)$ a base canônica é uma base ortonormal de autovetores e os valores singulares são $|a|$, $|b|$ e $|c|$. O maior valor singular é $\max(|a|,|b|,|c|)$, a norma nuclear é $|a|+|b|+|c|$ e o posto é o número de entradas não nulas entre $a,b,c$. Para $a=-15$, $b=15$ e $c=0$ o maior valor singular é 15 e a norma nuclear é 30. Em dimensão finita a SVD é $T=F\Sigma E^*$ com matrizes unitárias $E$ e $F$ e uma matriz diagonal retangular $\Sigma$ de valores singulares. O posto é igual ao número de entradas diagonais positivas de $\Sigma$, e a dimensão do núcleo é o número de valores singulares nulos quando o domínio é igual ao contradomínio. Para operadores compactos as mesmas fórmulas valem com $e_n$ e $f_n$ sequências em vez de bases finitas.
 
-## Counterexample
+## Contraexemplo
 
-Let $I$ be the identity operator on infinite-dimensional $\ell^2$. Its singular values would all equal 1, so they do not tend to zero and the SVD partial sums $P_N=\sum_{n=1}^N\langle\cdot,e_n\rangle e_n$ satisfy $\|I-P_N\|=1$ for every $N$. Hence the SVD series does not converge to $I$ in operator norm, even though it converges strongly. This refutes the claim that every bounded operator has a norm-convergent singular value decomposition; compactness is exactly what makes the tail norm tend to zero.
+Seja $I$ o operador identidade no espaço $\ell^2$ de dimensão infinita. Seus valores singulares seriam todos iguais a 1, de modo que não tendem a zero e as somas parciais da SVD $P_N=\sum_{n=1}^N\langle\cdot,e_n\rangle e_n$ satisfazem $\|I-P_N\|=1$ para todo $N$. Portanto a série da SVD não converge para $I$ na norma de operador, ainda que convirja fortemente. Isso refuta a afirmação de que todo operador limitado tem uma decomposição em valores singulares convergente em norma; a compacidade é exatamente o que faz a norma da cauda tender a zero.
 
-### Common mistake
+### Erro comum
 
-Confusing singular values with eigenvalues, or forgetting to take absolute values on diagonal entries. Singular values are nonnegative by definition even when eigenvalues are negative or complex. Also the norm convergence of the SVD series needs compactness; for a bounded noncompact operator the singular series may only converge strongly.
+Confundir valores singulares com autovalores, ou esquecer de tomar valores absolutos nas entradas diagonais. Os valores singulares são não negativos por definição, mesmo quando os autovalores são negativos ou complexos. Além disso, a convergência em norma da série da SVD exige compacidade; para um operador limitado não compacto a série de valores singulares pode convergir apenas fortemente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Compact operators, spectral theorem for compact self-adjoint operators and Hilbert spaces. It prepares Schatten classes, best low-rank approximation and compact operator ideals.
+Esta aula se apoia em Operadores compactos, teorema espectral para operadores compactos autoadjuntos e espaços de Hilbert. Ela prepara para classes de Schatten, melhor aproximação de posto baixo e ideais de operadores compactos.

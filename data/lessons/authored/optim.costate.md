@@ -1,19 +1,19 @@
-# Costate equations
+# Equações de costado
 
-The costate is the multiplier attached to the dynamics, and it measures the marginal cost of the state. Its equation is the dual of the state equation and runs backward in time.
+O costado é o multiplicador associado à dinâmica e mede o custo marginal do estado. Sua equação é a dual da equação de estado e corre para trás no tempo.
 
-## The economic reading
+## A leitura econômica
 
-The costate at a time is the sensitivity of the optimal cost to a small change in the state at that time. A large costate means that the state is expensive and worth correcting.
+O costado em um instante é a sensibilidade do custo ótimo a uma pequena variação do estado naquele instante. Um costado grande significa que o estado é caro e vale a pena corrigi-lo.
 
-## The backward equation
+## A equação retrógrada
 
-The costate derivative is the negative derivative of the Hamiltonian with respect to the state. The terminal cost provides the terminal costate, so the equation is integrated from the horizon back to the start.
+A derivada do costado é a derivada negativa do hamiltoniano em relação ao estado. O custo terminal fornece o costado terminal, de modo que a equação é integrada do horizonte de volta ao início.
 
-## The jump conditions
+## As condições de salto
 
-A state constraint that becomes active introduces a jump in the costate. The jump is the multiplier of the constraint, and ignoring it produces a trajectory that satisfies the dynamics but not optimality.
+Uma restrição de estado que se torna ativa introduz um salto no costado. O salto é o multiplicador da restrição, e ignorá-lo produz uma trajetória que satisfaz a dinâmica, mas não a otimalidade.
 
-To check your understanding, read a marginal cost, differentiate the Hamiltonian and detect an active state constraint.
+Para verificar sua compreensão, leia um custo marginal, diferencie o hamiltoniano e detecte uma restrição de estado ativa.
 
-The costate prices the state, and its backward equation is the shadow-price system of an optimal control problem.
+O costado precifica o estado, e sua equação retrógrada é o sistema de preços-sombra de um problema de controle ótimo.

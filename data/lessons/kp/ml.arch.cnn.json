@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: output size",
-    "section": "Worked: output size",
+    "label": "Resolvido: tamanho da saída",
+    "section": "Resolvido: tamanho da saída",
     "subgoals": [
-      "Count filter placements per side",
-      "Apply (in-filter)/stride + 1",
-      "Multiply placements by ops each"
+      "Contar os posicionamentos do filtro por lado",
+      "Aplicar (entrada - filtro)/passo + 1",
+      "Multiplicar os posicionamentos pelas operações de cada um"
     ]
   },
   {
-    "label": "Worked: why sharing saves parameters",
-    "section": "Worked: why sharing saves parameters",
+    "label": "Resolvido: por que o compartilhamento economiza parâmetros",
+    "section": "Resolvido: por que o compartilhamento economiza parâmetros",
     "subgoals": [
-      "Count fully connected weights",
-      "Count one shared filter plus bias",
-      "Trade position freedom for efficiency"
+      "Contar os pesos totalmente conectados",
+      "Contar um filtro compartilhado mais o viés",
+      "Trocar liberdade de posição por eficiência"
     ]
   },
   {
-    "label": "When convolutions are wrong",
-    "section": "When convolutions are wrong",
+    "label": "Quando as convoluções são inadequadas",
+    "section": "Quando as convoluções estão erradas",
     "subgoals": [
-      "Test whether neighbors correlate",
-      "Drop locality where it buys nothing",
-      "Pick dense or attention layers instead"
+      "Testar se os vizinhos se correlacionam",
+      "Abandonar a localidade onde ela não traz benefício",
+      "Optar por camadas densas ou de atenção"
     ]
   }
 ]

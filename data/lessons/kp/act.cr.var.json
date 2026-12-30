@@ -1,29 +1,29 @@
 [
   {
-    "label": "Value-at-Risk under a normal loss distribution",
-    "section": "Value-at-Risk under a normal loss distribution",
+    "label": "Valor em Risco sob uma distribuição normal de perdas",
+    "section": "Valor em Risco sob uma distribuição normal de perdas",
     "subgoals": [
-      "Apply $\\operatorname{VaR}_\\alpha=\\mu+z_\\alpha\\sigma$ for a normal loss",
-      "Use the correct one-sided quantile for a stated confidence level",
-      "Check behavior at $\\alpha=0.50$ where VaR equals the mean"
+      "Aplicar $\\operatorname{VaR}_\\alpha=\\mu+z_\\alpha\\sigma$ para uma perda normal",
+      "Usar o quantil unilateral correto para um nível de confiança dado",
+      "Verificar o comportamento em $\\alpha=0,50$, onde o VaR é igual à média"
     ]
   },
   {
-    "label": "Value-at-Risk for exponential losses",
-    "section": "Value-at-Risk for exponential losses",
+    "label": "Valor em Risco para perdas exponenciais",
+    "section": "Valor em Risco para perdas exponenciais",
     "subgoals": [
-      "Invert the exponential survival function to get $-\\theta\\ln(1-\\alpha)$",
-      "Compute exponential VaR at two confidence levels",
-      "Explain why the formula uses $1-\\alpha$ rather than $\\alpha$"
+      "Inverter a função de sobrevivência exponencial para obter $-\\theta\\ln(1-\\alpha)$",
+      "Calcular o VaR exponencial em dois níveis de confiança",
+      "Explicar por que a fórmula usa $1-\\alpha$ em vez de $\\alpha$"
     ]
   },
   {
-    "label": "Normal approximation for compound Poisson VaR",
-    "section": "Normal approximation for compound Poisson VaR",
+    "label": "Aproximação normal para o VaR de Poisson composto",
+    "section": "Aproximação normal para o VaR de Poisson composta",
     "subgoals": [
-      "Compute compound Poisson mean and variance $2\\lambda\\theta^2$",
-      "Evaluate the normal-approximation VaR for aggregate loss",
-      "Identify conditions where the normal approximation is unreliable"
+      "Calcular a média e a variância $2\\lambda\\theta^2$ do Poisson composto",
+      "Calcular o VaR pela aproximação normal para a perda agregada",
+      "Identificar condições em que a aproximação normal não é confiável"
     ]
   }
 ]

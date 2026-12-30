@@ -1,29 +1,29 @@
 [
   {
-    "label": "The goal",
-    "section": "The goal",
+    "label": "O objetivo",
+    "section": "O objetivo",
     "subgoals": [
-      "Describe the lattice",
-      "Shorten a basis",
-      "Check near-orthogonality"
+      "Descrever o reticulado",
+      "Encurtar uma base",
+      "Verificar a quase ortogonalidade"
     ]
   },
   {
-    "label": "The approximation",
-    "section": "The approximation",
+    "label": "A aproximação",
+    "section": "A aproximação",
     "subgoals": [
-      "State the factor",
-      "Compare with exact SVP",
-      "Explain the dimension"
+      "Enunciar o fator",
+      "Comparar com o SVP exato",
+      "Explicar a dimensão"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Attack a knapsack",
-      "Find a relation",
-      "Name a stronger method"
+      "Atacar uma mochila",
+      "Encontrar uma relação",
+      "Nomear um método mais forte"
     ]
   }
 ]

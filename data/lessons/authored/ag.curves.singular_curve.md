@@ -1,38 +1,38 @@
-# Singular curves and geometric genus
+# Curvas singulares e gênero geométrico
 
-Singular plane curves have arithmetic genus fixed by their degree, but their geometric genus is smaller because singularities consume genus. Each singularity contributes a delta invariant measuring the defect between the local ring and its normalization. Subtracting the total delta invariant from the arithmetic genus recovers the genus of the smooth normalization, and the number of branches records how the singular point separates locally.
+Curvas planas singulares têm gênero aritmético fixado pelo seu grau, mas seu gênero geométrico é menor porque as singularidades consomem gênero. Cada singularidade contribui com um invariante delta que mede o defeito entre o anel local e sua normalização. Subtrair o invariante delta total do gênero aritmético recupera o gênero da normalização lisa, e o número de ramos registra como o ponto singular se separa localmente.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $C=V_h(F)\subset\mathbb{P}^2_k$ be an irreducible reduced plane curve of degree $d\ge1$ over an algebraically closed field. Its arithmetic genus is
+Seja $C=V_h(F)\subset\mathbb{P}^2_k$ uma curva plana irredutível e reduzida de grau $d\ge1$ sobre um corpo algebricamente fechado. Seu gênero aritmético é
 $$p_a(C)=\frac{(d-1)(d-2)}{2}.$$
-Let $\nu:C^\nu\to C$ be the normalization. The geometric genus is $g(C)=g(C^\nu)$, the genus of the smooth projective normalized curve.
+Seja $\nu:C^\nu\to C$ a normalização. O gênero geométrico é $g(C)=g(C^\nu)$, o gênero da curva normalizada projetiva lisa.
 
-**Definition.** At a singular point $P\in C$ the delta invariant is
+**Definição.** Em um ponto singular $P\in C$, o invariante delta é
 $$\delta_P=\dim_k\bigl(\widetilde{\mathcal{O}}_{C,P}/\mathcal{O}_{C,P}\bigr),$$
-where $\widetilde{\mathcal{O}}_{C,P}$ is the normalization of the local ring. Equivalently $2\delta_P$ is the drop in vector-space dimension between the local ring and its integral closure. The total delta invariant is $\delta(C)=\sum_{P\in C_{\mathrm{sing}}}\delta_P$, and
+onde $\widetilde{\mathcal{O}}_{C,P}$ é a normalização do anel local. Equivalentemente, $2\delta_P$ é a queda na dimensão do espaço vetorial entre o anel local e seu fecho integral. O invariante delta total é $\delta(C)=\sum_{P\in C_{\mathrm{sing}}}\delta_P$, e
 $$g(C)=p_a(C)-\delta(C).$$
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $C$ be an irreducible reduced plane projective curve of degree $d$ over an algebraically closed field. Then its geometric genus satisfies
+**Teorema.** Seja $C$ uma curva plana projetiva irredutível e reduzida de grau $d$ sobre um corpo algebricamente fechado. Então seu gênero geométrico satisfaz
 $$g(C)=\frac{(d-1)(d-2)}{2}-\sum_{P\in C_{\mathrm{sing}}}\delta_P.$$
-In particular $g(C)\ge0$. For an ordinary $m$-fold singular point with $m$ distinct smooth branches meeting transversely, $\delta_P=\binom{m}{2}$. For a node with two transverse branches $\delta_P=1$; for an ordinary cusp with one branch and multiplicity two $\delta_P=1$.
+Em particular, $g(C)\ge0$. Para um ponto singular ordinário de multiplicidade $m$ com $m$ ramos lisos distintos que se intersectam transversalmente, $\delta_P=\binom{m}{2}$. Para um nó com dois ramos transversais, $\delta_P=1$; para uma cúspide ordinária com um ramo e multiplicidade dois, $\delta_P=1$.
 
-**Proof sketch.** The normalization $\nu:C^\nu\to C$ is finite and birational. For any coherent sheaf on $C$, the Euler characteristic changes under normalization by the sum of the local defects $\delta_P$, because $\nu_*\mathcal{O}_{C^\nu}/\mathcal{O}_C$ is a skyscraper sheaf supported at the singular points whose stalk length is $\delta_P$. Thus $\chi(\mathcal{O}_{C^\nu})=\chi(\mathcal{O}_C)-\sum_P\delta_P$. Since $1-\chi(\mathcal{O}_{C^\nu})=g(C)$ and $1-\chi(\mathcal{O}_C)=p_a(C)$, rearranging gives $g(C)=p_a(C)-\delta(C)$. At an ordinary $m$-fold point the local branches are smooth with distinct tangents, so the normalization has $m$ branches and a direct computation in the completed local ring gives $\delta_P=m(m-1)/2$. This derivation explains why singularity complexity reduces geometric genus.
+**Esboço da demonstração.** A normalização $\nu:C^\nu\to C$ é finita e birracional. Para qualquer feixe coerente sobre $C$, a característica de Euler muda sob normalização pela soma dos defeitos locais $\delta_P$, pois $\nu_*\mathcal{O}_{C^\nu}/\mathcal{O}_C$ é um feixe arranha-céu suportado nos pontos singulares cujo comprimento do talo é $\delta_P$. Assim, $\chi(\mathcal{O}_{C^\nu})=\chi(\mathcal{O}_C)-\sum_P\delta_P$. Como $1-\chi(\mathcal{O}_{C^\nu})=g(C)$ e $1-\chi(\mathcal{O}_C)=p_a(C)$, reorganizando obtém-se $g(C)=p_a(C)-\delta(C)$. Em um ponto ordinário de multiplicidade $m$, os ramos locais são lisos com tangentes distintas, de modo que a normalização tem $m$ ramos e um cálculo direto no anel local completado fornece $\delta_P=m(m-1)/2$. Essa dedução explica por que a complexidade da singularidade reduz o gênero geométrico.
 
-The formula is practical: compute the arithmetic genus from the degree, locate all singular points, compute each delta invariant from branches and intersection multiplicities and subtract.
+A fórmula é prática: calcule o gênero aritmético a partir do grau, localize todos os pontos singulares, calcule cada invariante delta a partir dos ramos e das multiplicidades de interseção e subtraia.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Let $C\subset\mathbb{P}^2_k$ be an irreducible quartic curve of degree 4 with exactly one ordinary node and no other singularities. Its arithmetic genus is
+**Exemplo resolvido.** Seja $C\subset\mathbb{P}^2_k$ uma curva quártica irredutível de grau 4 com exatamente um nó ordinário e nenhuma outra singularidade. Seu gênero aritmético é
 $$p_a(C)=\frac{(4-1)(4-2)}{2}=3.$$
-A node has two transverse smooth branches, so its delta invariant is $\delta=1$. Hence the geometric genus is $g(C)=3-1=2$. The normalization $C^\nu$ of the quartic is a smooth projective curve of genus two, and the normalization map separates the two branches of the node into two distinct points of $C^\nu$ lying over the node.
+Um nó tem dois ramos lisos transversais, então seu invariante delta é $\delta=1$. Logo, o gênero geométrico é $g(C)=3-1=2$. A normalização $C^\nu$ da quártica é uma curva projetiva lisa de gênero dois, e a aplicação de normalização separa os dois ramos do nó em dois pontos distintos de $C^\nu$ situados sobre o nó.
 
-**Counterexample.** A plane cubic with a cusp $C=V(y^2z-x^3)$ has arithmetic genus $p_a=(3-1)(3-2)/2=1$. The cusp has one branch and delta invariant $\delta=1$, so $g(C)=1-1=0$. Thus a singular cubic can have geometric genus zero even though its degree is three, and its normalization is $\mathbb{P}^1$. Treating the arithmetic genus as the geometric genus would incorrectly conclude that the cusp curve is elliptic.
+**Contraexemplo.** Uma cúbica plana com uma cúspide $C=V(y^2z-x^3)$ tem gênero aritmético $p_a=(3-1)(3-2)/2=1$. A cúspide tem um ramo e invariante delta $\delta=1$, então $g(C)=1-1=0$. Assim, uma cúbica singular pode ter gênero geométrico zero mesmo tendo grau três, e sua normalização é $\mathbb{P}^1$. Tratar o gênero aritmético como gênero geométrico levaria à conclusão incorreta de que a curva com cúspide é elíptica.
 
-**Common mistake.** Students often locate singularities only in an affine chart and forget singular points at infinity, which also contribute delta invariants to the total. Another error is to subtract the number of singular points instead of the sum of their delta invariants: a high-multiplicity singularity or a singularity with several branches can have delta greater than one. The formula uses the invariant delta, not the count of singular points.
+**Erro comum.** Os estudantes frequentemente localizam singularidades apenas em uma carta afim e esquecem os pontos singulares no infinito, que também contribuem com invariantes delta para o total. Outro erro é subtrair o número de pontos singulares em vez da soma de seus invariantes delta: uma singularidade de alta multiplicidade ou uma singularidade com vários ramos pode ter delta maior que um. A fórmula usa o invariante delta, não a contagem de pontos singulares.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on genus, singularities, normalization and multiplicity. It completes the curve chapter and supports resolution of plane singularities and the study of rational and elliptic models.
+Esta aula se apoia em gênero, singularidades, normalização e multiplicidade. Ela completa o capítulo de curvas e dá suporte à resolução de singularidades planas e ao estudo de modelos racionais e elípticos.

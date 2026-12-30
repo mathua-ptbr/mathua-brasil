@@ -1,29 +1,29 @@
 [
   {
-    "label": "Characteristic function values",
-    "section": "Characteristic function values",
+    "label": "Valores da função característica",
+    "section": "Valores da função característica",
     "subgoals": [
-      "Evaluate a characteristic function on a coalition",
-      "Count members and pairs in a coalition",
-      "Interpret synergy terms in a TU characteristic function"
+      "Calcular o valor de uma função característica em uma coalizão",
+      "Contar membros e pares em uma coalizão",
+      "Interpretar termos de sinergia em uma função característica de jogos com utilidade transferível (TU)"
     ]
   },
   {
-    "label": "Cost games and coalition cost savings",
-    "section": "Cost games and coalition cost savings",
+    "label": "Jogos de custo e economias de custo de coalizões",
+    "section": "Jogos de custo e economias de custo de coalizão",
     "subgoals": [
-      "Compute cost savings from forming a coalition",
-      "Distinguish fixed costs from marginal costs in a cost game",
-      "Explain why cooperation saves the duplicated fixed cost"
+      "Calcular a economia de custo obtida ao formar uma coalizão",
+      "Distinguir custos fixos de custos marginais em um jogo de custo",
+      "Explicar por que a cooperação economiza o custo fixo duplicado"
     ]
   },
   {
-    "label": "Coalitions and the power set",
-    "section": "Coalitions and the power set",
+    "label": "Coalizões e o conjunto das partes",
+    "section": "Coalizões e o conjunto das partes",
     "subgoals": [
-      "Count coalitions containing a specified group of players",
-      "Use the power set to enumerate feasible coalitions",
-      "Relate coalition counts to the number of cooperative agreements"
+      "Contar coalizões que contêm um grupo especificado de jogadores",
+      "Usar o conjunto das partes para enumerar coalizões viáveis",
+      "Relacionar a contagem de coalizões ao número de acordos de cooperação"
     ]
   }
 ]

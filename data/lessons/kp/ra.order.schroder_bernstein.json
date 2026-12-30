@@ -1,29 +1,29 @@
 [
   {
-    "label": "Injections and surjections",
-    "section": "Injections and surjections",
+    "label": "Injeções e sobrejeções",
+    "section": "Injeções e sobrejeções",
     "subgoals": [
-      "Explain the main idea of injections and surjections.",
-      "Apply the result in injections and surjections to a concrete example.",
-      "Recognise a common mistake involving injections and surjections."
+      "Explicar a ideia principal de injeções e sobrejeções.",
+      "Aplicar o resultado sobre injeções e sobrejeções a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo injeções e sobrejeções."
     ]
   },
   {
-    "label": "The Cantor-Bernstein argument",
-    "section": "The Cantor-Bernstein argument",
+    "label": "O argumento de Cantor-Bernstein",
+    "section": "O argumento de Cantor-Bernstein",
     "subgoals": [
-      "Explain the main idea of the cantor-bernstein argument.",
-      "Apply the result in the cantor-bernstein argument to a concrete example.",
-      "Recognise a common mistake involving the cantor-bernstein argument."
+      "Explicar a ideia principal do argumento de Cantor-Bernstein.",
+      "Aplicar o resultado do argumento de Cantor-Bernstein a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo o argumento de Cantor-Bernstein."
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Explain the main idea of consequences.",
-      "Apply the result in consequences to a concrete example.",
-      "Recognise a common mistake involving consequences."
+      "Explicar a ideia principal de consequências.",
+      "Aplicar o resultado sobre consequências a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo consequências."
     ]
   }
 ]

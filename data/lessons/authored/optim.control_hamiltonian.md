@@ -1,19 +1,19 @@
-# The control Hamiltonian
+# O hamiltoniano de controle
 
-The Hamiltonian packages the running cost and the dynamics into one scalar function of state, control and costate. Minimising it over the control at each instant gives the optimal control as a pointwise decision.
+O hamiltoniano reúne o custo corrente e a dinâmica em uma única função escalar do estado, do controle e do costado. Minimizá-lo em relação ao controle a cada instante fornece o controle ótimo como uma decisão pontual.
 
-## The definition
+## A definição
 
-The Hamiltonian is the running cost plus the inner product of the costate with the state derivative. The costate plays the role of a multiplier attached to the dynamics at every instant.
+O hamiltoniano é o custo corrente mais o produto interno do costado com a derivada do estado. O costado desempenha o papel de um multiplicador associado à dinâmica em cada instante.
 
-## Pointwise minimisation
+## Minimização pontual
 
-At an interior optimum the derivative of the Hamiltonian with respect to the control vanishes. With a control bound the minimisation becomes a constrained problem at each instant, and the solution may sit on the boundary.
+Em um ótimo interior, a derivada do hamiltoniano em relação ao controle se anula. Com uma restrição sobre o controle, a minimização torna-se um problema com restrições a cada instante, e a solução pode estar na fronteira.
 
-## The costate equation
+## A equação do costado
 
-The costate obeys a differential equation driven by the derivative of the Hamiltonian with respect to the state, integrated backward from the terminal condition. State and costate together form a two-point boundary value problem.
+O costado obedece a uma equação diferencial determinada pela derivada do hamiltoniano em relação ao estado, integrada de trás para frente a partir da condição terminal. Estado e costado juntos formam um problema de valor de contorno de dois pontos.
 
-To check your understanding, add the running cost, differentiate in the control and integrate backward.
+Para verificar seu entendimento, some o custo corrente, derive em relação ao controle e integre de trás para frente.
 
-The Hamiltonian converts a calculus of variations problem into a pointwise minimisation plus a boundary value problem, which is the form every indirect method solves.
+O hamiltoniano converte um problema de cálculo variacional em uma minimização pontual mais um problema de valor de contorno, que é a forma que todo método indireto resolve.

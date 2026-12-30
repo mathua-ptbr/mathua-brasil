@@ -1,29 +1,29 @@
 [
   {
-    "label": "Partial types, complete n-types and realization",
-    "section": "Partial types, complete n-types and realization",
+    "label": "Tipos parciais, n-tipos completos e realização",
+    "section": "Tipos parciais, $n$-tipos completos e realização",
     "subgoals": [
-      "Verify finite satisfiability of a partial type and distinguish realization from omission in a structure",
-      "Construct an elementary extension realizing a consistent partial type via Compactness on ElDiag(M)",
-      "Compute the complete type realized by a specific element over a finite parameter set"
+      "Verificar a satisfatibilidade finita de um tipo parcial e distinguir realização de omissão em uma estrutura",
+      "Construir uma extensão elementar que realiza um tipo parcial consistente via Compacidade sobre ElDiag(M)",
+      "Calcular o tipo completo realizado por um elemento específico sobre um conjunto finito de parâmetros"
     ]
   },
   {
-    "label": "Isolated types and the Stone topology on S_n(A)",
-    "section": "Isolated types and the Stone topology on S_n(A)",
+    "label": "Tipos isolados e a topologia de Stone em S_n(A)",
+    "section": "Tipos isolados e a topologia de Stone em $S_n(A)$",
     "subgoals": [
-      "Identify isolating formulas for principal types and verify that every isolated type is realized in every model",
-      "Prove that the Stone space S_n(A) is compact, Hausdorff and totally disconnected using basic clopen sets",
-      "Contrast non-isolated types omitted in a small model with realized non-isolated types in a larger model"
+      "Identificar fórmulas isolantes para tipos principais e verificar que todo tipo isolado é realizado em todo modelo",
+      "Provar que o espaço de Stone S_n(A) é compacto, de Hausdorff e totalmente desconexo usando conjuntos básicos clopen",
+      "Contrastar tipos não isolados omitidos em um modelo pequeno com tipos não isolados realizados em um modelo maior"
     ]
   },
   {
-    "label": "Counting types over finite parameter sets and stability",
-    "section": "Counting types over finite parameter sets and stability",
+    "label": "Contagem de tipos sobre conjuntos finitos de parâmetros e estabilidade",
+    "section": "Contagem de tipos sobre conjuntos finitos de parâmetros e estabilidade",
     "subgoals": [
-      "Count complete 1-types and 2-types over an m-element parameter set in DLO or finite equivalence structures",
-      "Determine how many Boolean combinations of k atomic formulas partition a type space",
-      "Distinguish algebraic types from generic transcendental types over a subfield in ACF_0"
+      "Contar 1-tipos e 2-tipos completos sobre um conjunto de parâmetros com m elementos em DLO ou estruturas de equivalência finitas",
+      "Determinar quantas combinações booleanas de k fórmulas atômicas particionam um espaço de tipos",
+      "Distinguir tipos algébricos de tipos transcendentes genéricos sobre um subcorpo em ACF_0"
     ]
   }
 ]

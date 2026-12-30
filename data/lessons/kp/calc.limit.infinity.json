@@ -1,29 +1,29 @@
 [
   {
-    "label": "4.6 Limits at Infinity and Asymptotes",
-    "section": "4.6 Limits at Infinity and Asymptotes",
+    "label": "4.6 Limites no infinito e assíntotas",
+    "section": "4.6 Limites no infinito e assíntotas",
     "subgoals": [
-      "Divide by the top power of x",
-      "Take x to +-inf termwise",
-      "Read y = L off the limit"
+      "Dividir pela maior potência de x",
+      "Tomar x tendendo a +-inf termo a termo",
+      "Ler y = L a partir do limite"
     ]
   },
   {
-    "label": "Limits at Infinity",
-    "section": "Limits at Infinity",
+    "label": "Limites no infinito",
+    "section": "Limites no infinito",
     "subgoals": [
-      "Compute lim(x to inf) 1/x^r = 0",
-      "Split rational into leading vs rest",
-      "Evaluate (2x+1)/(x-3) to 2"
+      "Calcular lim(x tendendo a inf) 1/x^r = 0",
+      "Separar a racional em termo dominante e restante",
+      "Calcular (2x+1)/(x-3) tendendo a 2"
     ]
   },
   {
-    "label": "Limits at Infinity and Horizontal Asymptotes",
-    "section": "Limits at Infinity and Horizontal Asymptotes",
+    "label": "Limites no infinito e assíntotas horizontais",
+    "section": "Limites no infinito e assíntotas horizontais",
     "subgoals": [
-      "Equate horizontal asymptote to the two-sided end limits",
-      "Test e^x: 0 left, inf right",
-      "Sketch end behavior from limits"
+      "Igualar a assíntota horizontal aos dois limites laterais no infinito",
+      "Testar e^x: 0 à esquerda, inf à direita",
+      "Esboçar o comportamento no infinito a partir dos limites"
     ]
   }
 ]

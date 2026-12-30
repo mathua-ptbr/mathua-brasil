@@ -1,49 +1,49 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Split a = qn + r with 0 <= r < n",
-      "Compute 17 = 3*5 + 2 for 17 mod 5 = 2",
-      "Name n the modulus of the operation"
+      "Decompor a = qn + r com 0 <= r < n",
+      "Calcular 17 = 3*5 + 2 para 17 mod 5 = 2",
+      "Chamar n de módulo da operação"
     ],
     "visual": {
       "type": "nt.modular",
-      "title": "Seventeen modulo five",
-      "caption": "The residue circle groups integers by their remainder after division by five. Seventeen makes three full turns and lands on residue 2.",
+      "title": "Dezessete módulo cinco",
+      "caption": "O círculo de resíduos agrupa os inteiros pelo seu resto após a divisão por cinco. Dezessete dá três voltas completas e cai no resíduo 2.",
       "params": {
         "mode": "residue",
         "a": 17,
         "n": 5
       },
       "predict": {
-        "question": "What is 17 modulo 5?",
+        "question": "Quanto é 17 módulo 5?",
         "options": [
           "2",
           "3",
           "17"
         ],
         "answer": 0,
-        "explain": "17 = 3 times 5 + 2, and the remainder 2 is the residue."
+        "explain": "17 = 3 vezes 5 + 2, e o resto 2 é o resíduo."
       }
     }
   },
   {
-    "label": "Modulo of a negative integer",
-    "section": "Modulo of a negative integer",
+    "label": "Módulo de um número inteiro negativo",
+    "section": "Módulo de um número inteiro negativo",
     "subgoals": [
-      "Force a nonnegative remainder for negatives",
-      "Compute -7 = (-2)*5 + 3 for -7 mod 5 = 3",
-      "Flag language % returning -2 instead"
+      "Forçar um resto não negativo para negativos",
+      "Calcular -7 = (-2)*5 + 3 para -7 mod 5 = 3",
+      "Observar que a linguagem % retorna -2 em vez disso"
     ]
   },
   {
-    "label": "Congruence modulo n",
-    "section": "Congruence modulo n",
+    "label": "Congruência módulo n",
+    "section": "Congruência módulo n",
     "subgoals": [
-      "Equate remainders for a = b mod n",
-      "Check 17 = 2 mod 5 through 15 divisible by 5",
-      "Separate operator a mod n from relation a = b mod n"
+      "Igualar restos para a = b mod n",
+      "Verificar 17 = 2 mod 5 por meio de 15 divisível por 5",
+      "Separar o operador a mod n da relação a = b mod n"
     ]
   }
 ]

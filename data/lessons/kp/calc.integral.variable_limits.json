@@ -1,49 +1,49 @@
 [
   {
-    "label": "Variable limits of integration",
-    "section": "Extension to variable limits of integration",
+    "label": "Limites de integração variáveis",
+    "section": "Extensão a limites de integração variáveis",
     "subgoals": [
-      "Apply FTC1 to d/dx ∫_0^x",
-      "Chain-rule through x^2 limits",
-      "Negate for lower-limit variables"
+      "Aplicar o TFC1 a d/dx ∫_0^x",
+      "Regra da cadeia através de limites x^2",
+      "Trocar o sinal para variáveis no limite inferior"
     ],
     "visual": {
       "type": "calc.accumulation",
-      "title": "Differentiate the upper limit",
-      "caption": "Moving the right end by a little adds a thin strip of area whose height is the integrand there. That is why the derivative of the area is the integrand.",
+      "title": "Derive o limite superior",
+      "caption": "Mover a extremidade direita um pouco adiciona uma faixa fina de área cuja altura é o integrando ali. É por isso que a derivada da área é o integrando.",
       "params": {
         "fn": "sine",
         "a": 0,
         "x": 1.5
       },
       "predict": {
-        "question": "d/dx ∫₀ˣ f(t) dt equals:",
+        "question": "d/dx ∫₀ˣ f(t) dt é igual a:",
         "options": [
           "f′(x)",
           "f(x) − f(0)",
           "f(x)"
         ],
         "answer": 2,
-        "explain": "FTC1: differentiating with respect to the upper limit returns the integrand at that limit, with no subtraction."
+        "explain": "TFC1: derivar em relação ao limite superior retorna o integrando nesse limite, sem subtração."
       }
     }
   },
   {
-    "label": "First theorem refresher",
-    "section": "The First Fundamental Theorem of Calculus",
+    "label": "Revisão do primeiro teorema",
+    "section": "O Primeiro Teorema Fundamental do Cálculo",
     "subgoals": [
-      "Recall accumulation differentiates back",
-      "Fix the lower limit as constant",
-      "Check sin and t^2 cases"
+      "Lembrar que a acumulação se diferencia de volta",
+      "Fixar o limite inferior como constante",
+      "Verificar os casos sin e t^2"
     ]
   },
   {
-    "label": "Worked variable-limit examples",
-    "section": "Example 2",
+    "label": "Exemplos resolvidos com limites variáveis",
+    "section": "Exemplo 2",
     "subgoals": [
-      "Verify 2x^3 for the x^2 cap",
-      "Verify -e^x for the flipped limit",
-      "Name the entering/leaving boundary terms"
+      "Verificar 2x^3 para o limite x^2",
+      "Verificar -e^x para o limite invertido",
+      "Nomear os termos de fronteira que entram/saem"
     ]
   }
 ]

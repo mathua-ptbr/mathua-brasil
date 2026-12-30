@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Laplacian in polar form",
-    "section": "The Laplacian in polar form",
+    "label": "O laplaciano em forma polar",
+    "section": "O laplaciano na forma polar",
     "subgoals": [
-      "Write the polar Laplacian",
-      "Multiply by the radius squared",
-      "Separate the variables"
+      "Escrever o laplaciano em coordenadas polares",
+      "Multiplicar pelo raio ao quadrado",
+      "Separar as variáveis"
     ]
   },
   {
-    "label": "The angular problem",
-    "section": "The angular problem",
+    "label": "O problema angular",
+    "section": "O problema angular",
     "subgoals": [
-      "Impose periodicity",
-      "Solve the angular equation",
-      "Read the integer eigenvalue"
+      "Impor a periodicidade",
+      "Resolver a equação angular",
+      "Identificar o autovalor inteiro"
     ]
   },
   {
-    "label": "The radial solution",
-    "section": "The radial solution",
+    "label": "A solução radial",
+    "section": "A solução radial",
     "subgoals": [
-      "Write the radial equation",
-      "Solve the power ansatz",
-      "Discard the singular power"
+      "Escrever a equação radial",
+      "Resolver a proposta de potência",
+      "Descartar a potência singular"
     ]
   }
 ]

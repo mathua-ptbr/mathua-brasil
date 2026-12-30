@@ -1,29 +1,29 @@
 [
   {
-    "label": "The power law",
-    "section": "The power law",
+    "label": "A lei de potência",
+    "section": "A lei de potência",
     "subgoals": [
-      "Write the governing relation for the fundamental solution",
-      "Substitute the given values in the the power law step",
-      "Simplify and state the the power law result"
+      "Escreva a relação que rege a solução fundamental",
+      "Substitua os valores dados na etapa da lei de potência",
+      "Simplifique e apresente o resultado da lei de potência"
     ]
   },
   {
-    "label": "Normalisation",
-    "section": "Normalisation",
+    "label": "Normalização",
+    "section": "Normalização",
     "subgoals": [
-      "Write the governing relation for the fundamental solution",
-      "Substitute the given values in the normalisation step",
-      "Simplify and state the normalisation result"
+      "Escreva a relação que rege a solução fundamental",
+      "Substitua os valores dados na etapa de normalização",
+      "Simplifique e apresente o resultado da normalização"
     ]
   },
   {
-    "label": "Source flux",
-    "section": "Source flux",
+    "label": "Fluxo da fonte",
+    "section": "Fluxo da fonte",
     "subgoals": [
-      "Write the governing relation for the fundamental solution",
-      "Substitute the given values in the source flux step",
-      "Simplify and state the source flux result"
+      "Escreva a relação que rege a solução fundamental",
+      "Substitua os valores dados na etapa do fluxo da fonte",
+      "Simplifique e apresente o resultado do fluxo da fonte"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Homomorphisms preserve structure",
-    "section": "Homomorphisms for standard algebraic structures",
+    "label": "Homomorfismos preservam estrutura",
+    "section": "Homomorfismos para estruturas algébricas padrão",
     "subgoals": [
-      "Check phi(a*b) against phi(a)*phi(b)",
-      "Derive identity and inverse preservation",
-      "Add the unity condition for unital rings"
+      "Verificar phi(a*b) em relação a phi(a)*phi(b)",
+      "Deduzir a preservação do elemento neutro e do inverso",
+      "Adicionar a condição de unidade para anéis com unidade"
     ]
   },
   {
-    "label": "Kernel detects injectivity",
-    "section": "Kernel and image",
+    "label": "O núcleo detecta injetividade",
+    "section": "Núcleo e imagem",
     "subgoals": [
-      "Compute ker(phi) as the identity preimage",
-      "Test triviality for injectivity",
-      "Build SL(n,F) as a determinant kernel"
+      "Calcular ker(phi) como a pré-imagem do elemento neutro",
+      "Testar a trivialidade para injetividade",
+      "Construir SL(n,F) como núcleo do determinante"
     ]
   },
   {
-    "label": "Sign of a permutation",
-    "section": "The sign homomorphism",
+    "label": "Sinal de uma permutação",
+    "section": "O homomorfismo de sinal",
     "subgoals": [
-      "Take determinants of permutation matrices",
-      "Read parity from (-1)^r",
-      "Land even permutations in A_n"
+      "Tomar determinantes de matrizes de permutação",
+      "Ler a paridade a partir de (-1)^r",
+      "Colocar as permutações pares em A_n"
     ]
   }
 ]

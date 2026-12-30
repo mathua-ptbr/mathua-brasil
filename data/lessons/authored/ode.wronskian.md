@@ -1,19 +1,19 @@
-# The Wronskian
+# O wronskiano
 
-## A determinant that tests independence
+## Um determinante que testa a independência
 
-The Wronskian of two functions is the determinant of the matrix of the functions and their derivatives. It is non-zero at a point exactly when the two are independent there, so a single number answers a question about independence.
+O wronskiano de duas funções é o determinante da matriz formada pelas funções e suas derivadas. Ele é não nulo em um ponto exatamente quando as duas são independentes nesse ponto, de modo que um único número responde a uma pergunta sobre independência.
 
-That is its purpose: two solutions of a second-order equation are a basis precisely when their Wronskian does not vanish.
+Esse é o seu propósito: duas soluções de uma equação de segunda ordem formam uma base precisamente quando seu wronskiano não se anula.
 
-## The two powers case
+## O caso das duas potências
 
-For two powers the determinant collapses to a single term: the difference of the exponents times a power. Most of the algebra cancels because differentiating a power only changes its coefficient.
+Para duas potências, o determinante se reduz a um único termo: a diferença dos expoentes vezes uma potência. A maior parte da álgebra se cancela porque derivar uma potência apenas altera seu coeficiente.
 
-The power form is worth doing by hand once, since the general Wronskian is rarely computed in a first course.
+Vale a pena calcular a forma em potências à mão uma vez, já que o wronskiano geral raramente é calculado em um primeiro curso.
 
-## A non-zero value
+## Um valor não nulo
 
-A non-zero value at any point is enough to conclude independence on the interval, because solutions of a linear equation either have a Wronskian that vanishes everywhere or one that vanishes nowhere.
+Um valor não nulo em qualquer ponto é suficiente para concluir a independência no intervalo, porque as soluções de uma equação linear ou têm um wronskiano que se anula em todos os pontos, ou um que não se anula em ponto algum.
 
-That dichotomy is the reason a single evaluation settles the question, and it is a property of linear equations rather than of determinants.
+Essa dicotomia é a razão pela qual uma única avaliação resolve a questão, e é uma propriedade das equações lineares, e não dos determinantes.

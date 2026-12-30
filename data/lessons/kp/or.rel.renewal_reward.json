@@ -1,29 +1,29 @@
 [
   {
-    "label": "Renewal-reward and age-replacement definitions",
-    "section": "Definition and notation",
+    "label": "Definições de recompensa por renovação e substituição por idade",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define iid cycle lengths and rewards and the long-run reward rate formula",
-      "Write deterministic renewal count floor(t/L) and cumulative reward",
-      "Define age replacement, survival probability q^T and expected cycle cost and length"
+      "Definir comprimentos de ciclo e recompensas iid e a fórmula da taxa de recompensa de longo prazo",
+      "Escrever a contagem de renovações determinística floor(t/L) e a recompensa acumulada",
+      "Definir substituição por idade, probabilidade de sobrevivência q^T e custo e comprimento esperados do ciclo"
     ]
   },
   {
-    "label": "Law-of-large-numbers derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução pela lei dos grandes números",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove the renewal-reward ratio using the strong law of large numbers",
-      "Derive age-replacement expected cycle length as a truncated geometric sum",
-      "Explain why long-run rate is ratio of expectations rather than expectation of ratios"
+      "Provar a razão de recompensa por renovação usando a lei forte dos grandes números",
+      "Deduzir o comprimento esperado do ciclo na substituição por idade como uma soma geométrica truncada",
+      "Explicar por que a taxa de longo prazo é a razão de esperanças em vez da esperança das razões"
     ]
   },
   {
-    "label": "Renewal and replacement calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de renovação e substituição",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute long-run average reward from reward per cycle and mean length",
-      "Calculate age-replacement expected cost, cycle length and cost rate",
-      "Compute cumulative renewal reward by a deterministic time horizon"
+      "Calcular a recompensa média de longo prazo a partir da recompensa por ciclo e do comprimento médio",
+      "Calcular o custo esperado, o comprimento do ciclo e a taxa de custo na substituição por idade",
+      "Calcular a recompensa acumulada de renovação até um horizonte de tempo determinístico"
     ]
   }
 ]

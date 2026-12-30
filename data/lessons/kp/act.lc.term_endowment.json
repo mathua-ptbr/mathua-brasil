@@ -1,29 +1,29 @@
 [
   {
-    "label": "Term insurance as a discounted death benefit",
-    "section": "Term insurance as a discounted death benefit",
+    "label": "Seguro temporário como benefício por morte descontado",
+    "section": "Seguro temporário como benefício por morte descontado",
     "subgoals": [
-      "Condition on $K_x=k$ for $k<n$ to build the term insurance sum",
-      "Evaluate the constant-survival term formula for specified $n,p,i$",
-      "Explain how the term value changes with $n$ and with the interest rate"
+      "Condicionar em $K_x=k$ para $k<n$ para construir a soma do seguro temporário",
+      "Calcular a fórmula do temporário com sobrevivência constante para $n,p,i$ especificados",
+      "Explicar como o valor do temporário varia com $n$ e com a taxa de juros"
     ]
   },
   {
-    "label": "Pure endowment present value",
-    "section": "Pure endowment present value",
+    "label": "Valor presente do dotal puro",
+    "section": "Valor presente do dotal puro",
     "subgoals": [
-      "Write the pure endowment as $v^n{}_n p_x$ and evaluate it",
-      "Compare $v^n$ with $v^n{}_n p_x$ to see the survival discount",
-      "Identify the pure endowment as a survival-contingent zero-coupon payment"
+      "Escrever o dotal puro como $v^n{}_n p_x$ e calculá-lo",
+      "Comparar $v^n$ com $v^n{}_n p_x$ para ver o desconto por sobrevivência",
+      "Identificar o dotal puro como um pagamento de cupom zero condicionado à sobrevivência"
     ]
   },
   {
-    "label": "Endowment insurance combining term and pure endowment",
-    "section": "Endowment insurance combining term and pure endowment",
+    "label": "Seguro dotal combinando temporário e dotal puro",
+    "section": "Seguro dotal combinando temporário e dotal puro",
     "subgoals": [
-      "Add disjoint term and pure endowment values to obtain endowment insurance",
-      "Verify that endowment insurance lies between term insurance and one",
-      "Explain why overlapping death and maturity benefits break additivity"
+      "Somar os valores disjuntos do temporário e do dotal puro para obter o seguro dotal",
+      "Verificar que o seguro dotal está entre o seguro temporário e um",
+      "Explicar por que benefícios de morte e de vencimento sobrepostos quebram a aditividade"
     ]
   }
 ]

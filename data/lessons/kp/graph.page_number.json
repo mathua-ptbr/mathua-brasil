@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Count the pages",
-      "Fix the spine order",
-      "Minimise the count"
+      "Contar as páginas",
+      "Fixar a ordem da lombada",
+      "Minimizar a contagem"
     ]
   },
   {
-    "label": "Planar graphs",
-    "section": "Planar graphs",
+    "label": "Grafos planares",
+    "section": "Grafos planares",
     "subgoals": [
-      "State the planar bound",
-      "Note the tight example",
-      "Compare with outerplanar graphs"
+      "Enunciar o limite planar",
+      "Observar o exemplo justo",
+      "Comparar com grafos outerplanares"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Read a path",
-      "Read a cycle",
-      "Read a complete graph"
+      "Ler um caminho",
+      "Ler um ciclo",
+      "Ler um grafo completo"
     ]
   }
 ]

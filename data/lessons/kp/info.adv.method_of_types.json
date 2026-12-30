@@ -1,29 +1,29 @@
 [
   {
-    "label": "Types and type classes",
-    "section": "Types and type classes",
+    "label": "Tipos e classes de tipos",
+    "section": "Tipos e classes de tipo",
     "subgoals": [
-      "State the definition and hypotheses for Types and type classes",
-      "Work through the derivation or bound in Types and type classes",
-      "Apply Types and type classes to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Tipos e classes de tipos",
+      "Desenvolver a dedução ou o limitante em Tipos e classes de tipos",
+      "Aplicar Tipos e classes de tipos a uma instância finita concreta"
     ]
   },
   {
-    "label": "Number of types and size of type classes",
-    "section": "Number of types and size of type classes",
+    "label": "Número de tipos e tamanho das classes de tipos",
+    "section": "Número de tipos e tamanho das classes de tipo",
     "subgoals": [
-      "State the definition and hypotheses for Number of types and size of type classes",
-      "Work through the derivation or bound in Number of types and size of type classes",
-      "Apply Number of types and size of type classes to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Número de tipos e tamanho das classes de tipos",
+      "Desenvolver a dedução ou o limitante em Número de tipos e tamanho das classes de tipos",
+      "Aplicar Número de tipos e tamanho das classes de tipos a uma instância finita concreta"
     ]
   },
   {
-    "label": "Probability of a type class",
-    "section": "Probability of a type class",
+    "label": "Probabilidade de uma classe de tipos",
+    "section": "Probabilidade de uma classe de tipo",
     "subgoals": [
-      "State the definition and hypotheses for Probability of a type class",
-      "Work through the derivation or bound in Probability of a type class",
-      "Apply Probability of a type class to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Probabilidade de uma classe de tipos",
+      "Desenvolver a dedução ou o limitante em Probabilidade de uma classe de tipos",
+      "Aplicar Probabilidade de uma classe de tipos a uma instância finita concreta"
     ]
   }
 ]

@@ -1,47 +1,47 @@
-# Revenue equivalence theorem
+# Teorema da equivalência de receita
 
-The revenue equivalence theorem says that in a symmetric independent private values setting, any two auction mechanisms that allocate efficiently and give the lowest type zero expected utility yield the same expected revenue. First-price and second-price auctions therefore generate the same seller revenue even though payment rules differ. The theorem links allocation rules to expected payments through each bidder's information rent.
+O teorema da equivalência de receita diz que, em um cenário simétrico de valores privados independentes, quaisquer dois mecanismos de leilão que alocam de forma eficiente e atribuem utilidade esperada nula ao tipo mais baixo produzem a mesma receita esperada. Leilões de primeiro preço e de segundo preço, portanto, geram a mesma receita para o vendedor, ainda que as regras de pagamento sejam diferentes. O teorema relaciona as regras de alocação aos pagamentos esperados por meio da renda informacional de cada licitante.
 
-## Expected revenue with uniform values
+## Receita esperada com valores uniformes
 
-For $n$ bidders with independent values uniform on $[0,V]$ and efficient allocation, expected revenue is
+Para $n$ licitantes com valores independentes uniformes em $[0,V]$ e alocação eficiente, a receita esperada é
 $$E[R]=\frac{n-1}{n+1}V.$$
-For example with $n=4$ bidders and $V=1000$, expected revenue is $(3/5)(1000)=600$. Both a first-price auction and a second-price auction generate this expected revenue under symmetric equilibrium behavior. As $n$ grows the fraction $(n-1)/(n+1)$ approaches one, so competition drives revenue toward the maximum value.
+Por exemplo, com $n=4$ licitantes e $V=1000$, a receita esperada é $(3/5)(1000)=600$. Tanto um leilão de primeiro preço quanto um de segundo preço geram essa receita esperada sob comportamento de equilíbrio simétrico. À medida que $n$ cresce, a fração $(n-1)/(n+1)$ se aproxima de um, de modo que a competição leva a receita em direção ao valor máximo.
 
-## Bidder expected utility and payments
+## Utilidade esperada do licitante e pagamentos
 
-In any efficient symmetric auction with participation value zero at the lowest type, a bidder with value $v$ who wins with probability $\Pi(v)$ and has expected payment $M(v)$ receives expected utility
+Em qualquer leilão simétrico eficiente com valor de participação nulo no tipo mais baixo, um licitante com valor $v$ que vence com probabilidade $\Pi(v)$ e tem pagamento esperado $M(v)$ recebe utilidade esperada
 $$u(v)=\Pi(v)v-M(v).$$
-For example if a bidder wins with probability 60 percent, has value 200 and expected payment 80, expected utility is $0.6(200)-80=40$. Revenue equivalence pins down $M(v)$ once the allocation rule $\Pi(v)$ is fixed, so different payment schemes that implement the same allocation yield the same expected payments.
+Por exemplo, se um licitante vence com probabilidade de 60 por cento, tem valor 200 e pagamento esperado 80, a utilidade esperada é $0,6(200)-80=40$. A equivalência de receita determina $M(v)$ uma vez fixada a regra de alocação $\Pi(v)$, de modo que diferentes esquemas de pagamento que implementam a mesma alocação produzem os mesmos pagamentos esperados.
 
-## Reserve prices and seller revenue
+## Preços de reserva e receita do vendedor
 
-A reserve price $r$ means the seller will not sell below $r$. In a second-price auction with reserve $r$, highest bid $h$ and second-highest bid $s$, a sale occurs only if $h\ge r$, and the price paid is
+Um preço de reserva $r$ significa que o vendedor não venderá abaixo de $r$. Em um leilão de segundo preço com reserva $r$, maior lance $h$ e segundo maior lance $s$, a venda ocorre somente se $h\ge r$, e o preço pago é
 $$p=\max(r,s).$$
-For example with reserve 150, highest bid 300 and second-highest bid 120, the winner pays 150 rather than 120. If the second-highest bid exceeded the reserve, say 180, the price would be 180. A reserve can raise revenue when the second-highest value is low but risks no sale when all bids fall below it.
+Por exemplo, com reserva 150, maior lance 300 e segundo maior lance 120, o vencedor paga 150 em vez de 120. Se o segundo maior lance superasse a reserva, digamos 180, o preço seria 180. Uma reserva pode aumentar a receita quando o segundo maior valor é baixo, mas corre o risco de não haver venda quando todos os lances ficam abaixo dela.
 
-## Definition
+## Definição
 
-Consider a symmetric independent private values auction with $n$ bidders, values drawn i.i.d. from a distribution $F$ with positive density on an interval, and risk-neutral bidders and seller. An allocation rule assigns the object to a bidder with the highest value (efficient allocation). A direct mechanism is incentive compatible and individually rational if each type reports truthfully and receives nonnegative expected utility. The revenue equivalence theorem states that any two such mechanisms with the same allocation rule and the same expected utility for the lowest type yield the same expected payment for every type and hence the same expected seller revenue.
+Considere um leilão simétrico de valores privados independentes com $n$ licitantes, valores sorteados i.i.d. de uma distribuição $F$ com densidade positiva em um intervalo, e licitantes e vendedor neutros ao risco. Uma regra de alocação atribui o objeto a um licitante com o maior valor (alocação eficiente). Um mecanismo direto é compatível com incentivos e individualmente racional se cada tipo reporta a verdade e recebe utilidade esperada não negativa. O teorema da equivalência de receita afirma que quaisquer dois desses mecanismos com a mesma regra de alocação e a mesma utilidade esperada para o tipo mais baixo produzem o mesmo pagamento esperado para cada tipo e, portanto, a mesma receita esperada para o vendedor.
 
-## Derivation
+## Dedução
 
-Let $U(v)$ be the equilibrium expected utility of a bidder with value $v$ and let $Q(v)$ be the probability of winning. Incentive compatibility implies the envelope condition $U'(v)=Q(v)$ almost everywhere, because a small increase in value does not change the optimal report to first order. Integrating from the lowest type $v_0$ gives $U(v)=U(v_0)+\int_{v_0}^v Q(t)\,dt$. Since expected utility equals $vQ(v)-M(v)$ for payment $M(v)$, expected payment is $M(v)=vQ(v)-U(v)$. Thus the payment schedule is determined entirely by the allocation rule and the boundary utility $U(v_0)$. For uniform values on $[0,V]$ with efficient allocation, the highest value has distribution with expectation $V(n-1)/(n+1)$, and the expected payment of the winner equals that expected order statistic, giving seller revenue $V(n-1)/(n+1)$.
+Seja $U(v)$ a utilidade esperada de equilíbrio de um licitante com valor $v$ e seja $Q(v)$ a probabilidade de vitória. A compatibilidade com incentivos implica a condição do envelope $U'(v)=Q(v)$ quase em toda parte, pois um pequeno aumento no valor não altera o relato ótimo em primeira ordem. Integrando a partir do tipo mais baixo $v_0$, obtém-se $U(v)=U(v_0)+\int_{v_0}^v Q(t)\,dt$. Como a utilidade esperada é igual a $vQ(v)-M(v)$ para o pagamento $M(v)$, o pagamento esperado é $M(v)=vQ(v)-U(v)$. Assim, o cronograma de pagamentos é determinado inteiramente pela regra de alocação e pela utilidade de fronteira $U(v_0)$. Para valores uniformes em $[0,V]$ com alocação eficiente, o maior valor tem distribuição com esperança $V(n-1)/(n+1)$, e o pagamento esperado do vencedor é igual a essa estatística de ordem esperada, resultando na receita do vendedor $V(n-1)/(n+1)$.
 
-## Worked example
+## Exemplo resolvido
 
-Suppose $n=3$ bidders have independent values uniform on $[0,1]$ and the seller uses an efficient auction with no reserve. Revenue equivalence predicts expected revenue
+Suponha que $n=3$ licitantes tenham valores independentes uniformes em $[0,1]$ e que o vendedor use um leilão eficiente sem reserva. A equivalência de receita prevê receita esperada
 $$\frac{3-1}{3+1}\cdot1=\frac12.$$
-In a second-price auction the seller receives the second-highest of three uniform draws, whose expectation is $1/2$. In a symmetric first-price auction each bidder uses the bidding function $b(v)=2v/3$, and the same expected payment $1/2$ results. If the seller sets a reserve of 0.4, the price paid is the maximum of the reserve and the second-highest bid, which changes the revenue calculation because the allocation is no longer the same in all states.
+Em um leilão de segundo preço, o vendedor recebe o segundo maior de três sorteios uniformes, cuja esperança é $1/2$. Em um leilão simétrico de primeiro preço, cada licitante usa a função de lance $b(v)=2v/3$, e o mesmo pagamento esperado $1/2$ resulta. Se o vendedor fixa uma reserva de 0,4, o preço pago é o máximo entre a reserva e o segundo maior lance, o que altera o cálculo da receita porque a alocação deixa de ser a mesma em todos os estados.
 
-## Counterexample
+## Contraexemplo
 
-Revenue equivalence fails when the allocation rule differs or when the lowest type receives a different expected utility. Suppose the seller sets a reserve price that sometimes leaves the object unsold even when bidders have positive values. The allocation rule is no longer efficient in all states, so expected revenue can change and is not pinned by the no-reserve formula. Similarly if bidders are risk-averse or values are correlated, the symmetry and private-values hypotheses fail and different auction formats can yield different revenues.
+A equivalência de receita falha quando a regra de alocação difere ou quando o tipo mais baixo recebe utilidade esperada diferente. Suponha que o vendedor fixe um preço de reserva que às vezes deixa o objeto sem venda mesmo quando os licitantes têm valores positivos. A regra de alocação deixa de ser eficiente em todos os estados, de modo que a receita esperada pode mudar e não é determinada pela fórmula sem reserva. De modo semelhante, se os licitantes são avessos ao risco ou se os valores são correlacionados, as hipóteses de simetria e de valores privados falham, e diferentes formatos de leilão podem produzir receitas diferentes.
 
-### Common mistake
+### Erro comum
 
-Students sometimes think revenue equivalence says first-price and second-price auctions have identical bid functions or identical payments in every realization. It says expected revenue and expected payments given the allocation are equal, while actual payments differ: first-price winners pay their own bids and second-price winners pay the second-highest bid.
+Os estudantes às vezes pensam que a equivalência de receita diz que leilões de primeiro preço e de segundo preço têm funções de lance idênticas ou pagamentos idênticos em cada realização. Ela diz que a receita esperada e os pagamentos esperados, dada a alocação, são iguais, enquanto os pagamentos efetivos diferem: os vencedores do primeiro preço pagam seus próprios lances e os vencedores do segundo preço pagam o segundo maior lance.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on First-price sealed-bid and Dutch auctions. It provides the foundation for Virtual valuations and Myerson optimal auctions.
+Esta aula se baseia em Leilão de primeiro preço selado e Leilão holandês. Ela fornece a base para Valorações virtuais e leilões ótimos de Myerson.

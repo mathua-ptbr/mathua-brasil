@@ -1,21 +1,21 @@
-# Upwind differencing
+# Diferenças upwind
 
-Upwind differencing takes the spatial derivative from the side the flow comes from. It keeps the scheme stable at the cost of artificial diffusion.
+O esquema de diferenças upwind (a favor do escoamento) toma a derivada espacial do lado de onde o escoamento vem. Ele mantém o esquema estável ao custo de uma difusão artificial.
 
-## The stencil
+## O estêncil
 
-For positive speed the backward difference is used, so the stencil leans upstream. For negative speed the forward difference is used.
+Para velocidade positiva, usa-se a diferença regressiva, de modo que o estêncil se inclina para montante. Para velocidade negativa, usa-se a diferença progressiva.
 
-## Numerical diffusion
+## Difusão numérica
 
-The leading truncation term is \(\tfrac{c\Delta x}{2}(1-C)u_{xx}\), a diffusion proportional to the cell size. It smears fronts even when the physical problem has none.
+O termo dominante de truncamento é \(\tfrac{c\Delta x}{2}(1-C)u_{xx}\), uma difusão proporcional ao tamanho da célula. Ele suaviza frentes mesmo quando o problema físico não tem nenhuma.
 
-## Accuracy
+## Precisão
 
-The scheme is first order. Higher-order upwind reconstructions reduce the smearing but can produce oscillations near discontinuities.
+O esquema é de primeira ordem. Reconstruções upwind de ordem superior reduzem o borramento, mas podem produzir oscilações perto de descontinuidades.
 
-To check your understanding, read the flow direction, identify the truncation term and state the order.
+Para verificar seu entendimento, leia a direção do escoamento, identifique o termo de truncamento e diga a ordem.
 
-Upwind leans into the flow and pays for stability with smearing.
+O upwind se inclina para o escoamento e paga pela estabilidade com o borramento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de seguir adiante. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

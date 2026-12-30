@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of dividend-yield and FX models",
-    "section": "Continuous dividends and Garman-Kohlhagen FX options: definition and assumptions",
+    "label": "Definições dos modelos de rendimento de dividendos e de câmbio",
+    "section": "Dividendos contínuos e opções de câmbio de Garman-Kohlhagen: definição e hipóteses",
     "subgoals": [
-      "Write the Merton call and put formulas with continuous dividend yield q and drift r minus q in d1",
-      "Write the Garman-Kohlhagen call formula with domestic rate on the strike and foreign rate on the spot",
-      "State the continuous-yield, constant-rate, European-exercise and no-jump assumptions"
+      "Escrever as fórmulas de Merton para a opção de compra e de venda com rendimento de dividendos contínuo q e deriva r menos q em d1",
+      "Escrever a fórmula de Garman-Kohlhagen para a opção de compra com taxa doméstica sobre o preço de exercício e taxa estrangeira sobre o preço à vista",
+      "Enunciar as hipóteses de rendimento contínuo, taxas constantes, exercício europeu e ausência de saltos"
     ]
   },
   {
-    "label": "Risk-neutral drift derivation and parity",
-    "section": "Continuous dividends and Garman-Kohlhagen FX options: derivation and core formulas",
+    "label": "Derivação da deriva neutra ao risco e paridade",
+    "section": "Dividendos contínuos e opções de câmbio de Garman-Kohlhagen: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the risk-neutral stock drift r minus q from the dividend-paying asset and the lognormal integral",
-      "Explain the foreign currency as a dividend-paying asset under the domestic numeraire",
-      "Derive dividend-adjusted put-call parity from the call and put formulas"
+      "Deduzir a deriva neutra ao risco do ativo r menos q a partir do ativo que paga dividendos e da integral lognormal",
+      "Explicar a moeda estrangeira como um ativo que paga dividendos sob o numerário doméstico",
+      "Deduzir a paridade put-call ajustada por dividendos a partir das fórmulas de compra e de venda"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Continuous dividends and Garman-Kohlhagen FX options: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Dividendos contínuos e opções de câmbio de Garman-Kohlhagen: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute Merton call and put prices and compare with the zero-dividend Black-Scholes values",
-      "Compute a Garman-Kohlhagen FX call price from spot, strike and both rates",
-      "Check the zero-dividend and equal-domestic-foreign-rate boundary cases and verify adjusted parity"
+      "Calcular os preços de Merton para a opção de compra e de venda e comparar com os valores de Black-Scholes sem dividendos",
+      "Calcular o preço de uma opção de compra de câmbio de Garman-Kohlhagen a partir do preço à vista, do preço de exercício e de ambas as taxas",
+      "Verificar os casos-limite de dividendos nulos e de taxas doméstica e estrangeira iguais e conferir a paridade ajustada"
     ]
   }
 ]

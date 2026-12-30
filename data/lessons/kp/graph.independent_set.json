@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vertices with no edges between them",
-    "section": "Vertices with no edges between them",
+    "label": "Vértices sem arestas entre eles",
+    "section": "Vértices sem arestas entre si",
     "subgoals": [
-      "Avoid edges inside the set",
-      "Complement a vertex cover",
-      "Define alpha"
+      "Evitar arestas dentro do conjunto",
+      "Complementar uma cobertura por vértices",
+      "Definir alfa"
     ]
   },
   {
-    "label": "Worked: paths and complete bipartite",
-    "section": "Worked: paths and complete bipartite",
+    "label": "Resolvido: caminhos e bipartido completo",
+    "section": "Resolvido: caminhos e bipartido completo",
     "subgoals": [
-      "Take alternate vertices of P_4",
-      "Take all leaves of a star",
-      "Take the larger side of K_{2,3}"
+      "Tomar vértices alternados de P_4",
+      "Tomar todas as folhas de uma estrela",
+      "Tomar o lado maior de K_{2,3}"
     ]
   },
   {
-    "label": "Complement of a cover",
-    "section": "Complement of a cover",
+    "label": "Complemento de uma cobertura",
+    "section": "Complemento de uma cobertura",
     "subgoals": [
-      "Show V minus a cover is independent",
-      "Show the complement of an independent set covers",
-      "Use tau = n - alpha"
+      "Mostrar que V menos uma cobertura é independente",
+      "Mostrar que o complemento de um conjunto independente cobre",
+      "Usar tau = n - alfa"
     ]
   }
 ]

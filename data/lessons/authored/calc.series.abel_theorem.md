@@ -1,18 +1,18 @@
-# Abel's theorem for power series
+# Teorema de Abel para séries de potências
 
-Abel's theorem extends a power series to the boundary of its interval when the boundary series converges. The boundary value is the limit of the interior sums.
+O teorema de Abel estende uma série de potências até a fronteira do seu intervalo quando a série na fronteira converge. O valor na fronteira é o limite das somas no interior.
 
-## Power series at the boundary
+## Séries de potências na fronteira
 
-A power series converges inside its radius and may converge at an endpoint. Abel's theorem relates the endpoint sum to the limit of the function from inside. The theorem requires convergence at the endpoint.
+Uma série de potências converge dentro do seu raio e pode convergir em um extremo. O teorema de Abel relaciona a soma no extremo ao limite da função a partir do interior. O teorema exige convergência no extremo.
 
-## Abel's theorem
+## Teorema de Abel
 
-If the series converges at the endpoint, the sum equals the limit of the function as x approaches the endpoint from inside. The limit is one-sided. The theorem does not claim convergence when the endpoint series diverges.
+Se a série converge no extremo, a soma é igual ao limite da função quando x se aproxima do extremo a partir do interior. O limite é lateral. O teorema não afirma convergência quando a série no extremo diverge.
 
-## An interior check
+## Uma verificação no interior
 
-At a point strictly inside the radius, the geometric series can be summed directly. For a ratio of one half, the sum is two. This checks the formula before taking a boundary limit.
+Em um ponto estritamente dentro do raio, a série geométrica pode ser somada diretamente. Para uma razão de um meio, a soma é dois. Isso verifica a fórmula antes de tomar um limite na fronteira.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

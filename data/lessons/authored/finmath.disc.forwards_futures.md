@@ -1,33 +1,33 @@
-# Forwards, futures and cost-of-carry pricing
+# Preços de forwards, futuros e custo de carregamento
 
-A forward contract fixes a price today for delivery of an asset at a future date. Cost-of-carry pricing links that forward price to the spot price, the financing rate and any income or storage costs incurred over the contract life. Futures prices obey the same no-arbitrage relation when daily marking to market is ignored, and the small difference between futures and forwards comes from stochastic interest rates and marking-to-market cash flows.
+Um contrato a termo (forward) fixa hoje um preço para a entrega de um ativo em uma data futura. A precificação pelo custo de carregamento relaciona esse preço a termo ao preço à vista, à taxa de financiamento e a quaisquer custos de renda ou de armazenagem incorridos ao longo da vida do contrato. Os preços de futuros obedecem à mesma relação de não arbitragem quando se ignora o ajuste diário a mercado, e a pequena diferença entre futuros e forwards decorre de taxas de juros estocásticas e dos fluxos de caixa do ajuste diário a mercado.
 
-## Forwards, futures and cost of carry: definition and assumptions
+## Forwards, futuros e custo de carregamento: definição e hipóteses
 
-Let $S_0>0$ be the spot price, $r>-1$ the annual risk-free rate and $T\ge 0$ the time to delivery. For an asset with continuous dividend or convenience yield $q\ge 0$ and no storage cost, the forward price is
+Seja $S_0>0$ o preço à vista, $r>-1$ a taxa livre de risco anual e $T\ge 0$ o tempo até a entrega. Para um ativo com dividend yield ou rendimento de conveniência contínuo $q\ge 0$ e sem custo de armazenagem, o preço a termo é
 $$F_0=S_0 e^{(r-q)T}.$$
-With a discrete present value of storage or income $C$ and annual discrete compounding,
+Com um valor presente discreto de armazenagem ou renda $C$ e capitalização discreta anual,
 $$F_0=(S_0+C)(1+r)^T,$$
-where a storage cost raises the forward price and a cash income reduces it. The no-arbitrage fair value is the cost of buying the asset today and carrying it to delivery, net of the value of income received. The relation assumes frictionless markets, known rates and income, no default and no short-sale constraints. At $T=0$ the forward price equals the spot price; when $q=0$ it simplifies to $S_0e^{rT}$; when $q=r$ it equals the spot price. A futures price differs from a forward price in general because futures settle daily and reinvest gains at changing rates, a convexity adjustment that vanishes when rates are deterministic.
+em que um custo de armazenagem eleva o preço a termo e uma renda em dinheiro o reduz. O valor justo de não arbitragem é o custo de comprar o ativo hoje e carregá-lo até a entrega, líquido do valor da renda recebida. A relação pressupõe mercados sem fricções, taxas e rendas conhecidas, ausência de inadimplência e ausência de restrições à venda a descoberto. Em $T=0$ o preço a termo é igual ao preço à vista; quando $q=0$ ele se simplifica para $S_0e^{rT}$; quando $q=r$ ele é igual ao preço à vista. Um preço de futuro difere de um preço a termo em geral porque os futuros se liquidam diariamente e reinvestem os ganhos a taxas variáveis, um ajuste de convexidade que se anula quando as taxas são determinísticas.
 
-## Forwards, futures and cost of carry: derivation and core formulas
+## Forwards, futuros e custo de carregamento: dedução e fórmulas centrais
 
-To derive the continuous relation, buy one unit of the asset today at $S_0$ and finance the purchase at rate $r$. Carrying the asset until $T$ costs $S_0e^{rT}$, while holding the asset earns the dividend or convenience yield $q$, whose continuously reinvested value reduces the net carrying cost to $S_0e^{(r-q)T}$. The forward price must equal this net carrying cost; otherwise an investor can make a riskless profit by buying spot and shorting the forward when $F_0$ is too high (cash-and-carry), or by shorting spot and buying the forward when $F_0$ is too low (reverse cash-and-carry). In discrete-time form, pay $S_0+C$ today and carry the total to $T$ at $(1+r)^T$. The sign of the mispricing is $F_{\text{observed}}-F_0$; positive mispricing invites cash-and-carry and negative mispricing invites reverse cash-and-carry.
+Para deduzir a relação contínua, compre uma unidade do ativo hoje por $S_0$ e financie a compra à taxa $r$. Carregar o ativo até $T$ custa $S_0e^{rT}$, enquanto manter o ativo rende o dividendo ou rendimento de conveniência $q$, cujo valor reinvestido continuamente reduz o custo líquido de carregamento para $S_0e^{(r-q)T}$. O preço a termo deve ser igual a esse custo líquido de carregamento; caso contrário, um investidor pode obter lucro sem risco comprando à vista e vendendo o forward a descoberto quando $F_0$ está alto demais (cash-and-carry), ou vendendo à vista a descoberto e comprando o forward quando $F_0$ está baixo demais (reverse cash-and-carry). Na forma discreta, pague $S_0+C$ hoje e carregue o total até $T$ a $(1+r)^T$. O sinal do desalinhamento de preço é $F_{\text{observado}}-F_0$; um desalinhamento positivo convida ao cash-and-carry e um desalinhamento negativo convida ao reverse cash-and-carry.
 
-## Forwards, futures and cost of carry: worked example and boundary cases
+## Forwards, futuros e custo de carregamento: exemplo resolvido e casos-limite
 
-Suppose a stock trades at 100 dollars, pays a continuous dividend yield of 2 percent and the continuously compounded risk-free rate is 5 percent. For a one-year forward,
-$$F_0=100e^{(0.05-0.02)\times 1}=100e^{0.03}=103.05\text{ dollars}.$$
-If the observed futures price were 105.00 dollars, the signed mispricing would be $105.00-103.05=1.95$ dollars per unit. An investor could buy the stock at 100, short the futures at 105.00 and carry the position for one year to lock in that difference, before transaction costs and margin effects. In the boundary case $q=0.05$ equal to the rate, the exponent vanishes and the forward price equals 100 dollars; at $T=0$ every forward price collapses to the spot price regardless of $q$.
+Suponha que uma ação seja negociada a 100 dólares, pague um dividend yield contínuo de 2 por cento e a taxa livre de risco com capitalização contínua seja de 5 por cento. Para um forward de um ano,
+$$F_0=100e^{(0,05-0,02)\times 1}=100e^{0,03}=103,05\text{ dólares}.$$
+Se o preço de futuro observado fosse 105,00 dólares, o desalinhamento com sinal seria $105,00-103,05=1,95$ dólares por unidade. Um investidor poderia comprar a ação a 100, vender o futuro a descoberto a 105,00 e carregar a posição por um ano para travar essa diferença, antes dos custos de transação e dos efeitos de margem. No caso-limite $q=0,05$ igual à taxa, o expoente se anula e o preço a termo é igual a 100 dólares; em $T=0$ todo preço a termo colapsa para o preço à vista, independentemente de $q$.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The statement that dividends always raise the forward price is false. If $q>r$ and $T>0$, the dividend yield reduces the net cost of carry and makes the forward price lower than the spot price. For example, with $S_0=100$, $r=3$ percent, $q=5$ percent and $T=1$, the forward price is $100e^{-0.02}\approx 98.02$ dollars, which is below the spot price. The formula satisfies positive spot and nonnegative yields and shows why storage costs and income enter with opposite signs.
+A afirmação de que os dividendos sempre elevam o preço a termo é falsa. Se $q>r$ e $T>0$, o dividend yield reduz o custo líquido de carregamento e faz o preço a termo ficar abaixo do preço à vista. Por exemplo, com $S_0=100$, $r=3$ por cento, $q=5$ por cento e $T=1$, o preço a termo é $100e^{-0,02}\approx 98,02$ dólares, que está abaixo do preço à vista. A fórmula satisfaz preço à vista positivo e rendimentos não negativos e mostra por que custos de armazenagem e renda entram com sinais opostos.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to set the forward price equal to $S_0(1+r)^T$ while ignoring dividends or storage costs, or to subtract a future dividend from the spot price without discounting it to time zero. Another error is treating a futures price as exactly a forward price when interest rates are stochastic, which ignores the daily settlement convexity adjustment, or forgetting that a cash-and-carry arbitrage also requires financing the spot purchase and handling margin calls.
+Um erro comum é igualar o preço a termo a $S_0(1+r)^T$ ignorando dividendos ou custos de armazenagem, ou subtrair um dividendo futuro do preço à vista sem descontá-lo para o tempo zero. Outro erro é tratar um preço de futuro como exatamente um preço a termo quando as taxas de juros são estocásticas, o que ignora o ajuste de convexidade da liquidação diária, ou esquecer que uma arbitragem de cash-and-carry também exige financiar a compra à vista e lidar com chamadas de margem.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on continuous and discrete compounding and present value. It leads to option payoffs and put-call parity, to discrete-dividend and continuous-dividend option pricing and to the commodity and foreign-exchange carry relations used in risk management.
+Esta aula se apoia em capitalização contínua e discreta e em valor presente. Ela conduz aos payoffs de opções e à paridade put-call, à precificação de opções com dividendos discretos e contínuos e às relações de carry de commodities e de câmbio usadas na gestão de risco.

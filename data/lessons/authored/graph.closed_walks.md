@@ -1,21 +1,21 @@
-# Closed walks and eigenvalues
+# Caminhadas fechadas e autovalores
 
-The trace of a power of the adjacency matrix counts closed walks, which links walk counts to the spectrum.
+O traço de uma potência da matriz de adjacência conta caminhadas fechadas, o que liga as contagens de caminhadas ao espectro.
 
-## The identity
+## A identidade
 
-The number of closed walks of length \(k\) equals \(\sum_i \lambda_i^k\), the trace of \(A^k\). Every closed walk contributes to a diagonal entry of the power.
+O número de caminhadas fechadas de comprimento \(k\) é igual a \(\sum_i \lambda_i^k\), o traço de \(A^k\). Cada caminhada fechada contribui para uma entrada diagonal da potência.
 
-## Small lengths
+## Comprimentos pequenos
 
-For \(k=2\) the count is \(2m\), twice the number of edges. For \(k=3\) the count is six times the number of triangles, because each triangle supports six starting points and directions.
+Para \(k=2\) a contagem é \(2m\), o dobro do número de arestas. Para \(k=3\) a contagem é seis vezes o número de triângulos, porque cada triângulo sustenta seis pontos de partida e direções.
 
-## Open walks
+## Caminhadas abertas
 
-The number of walks of length \(k\) from vertex \(i\) to vertex \(j\) is the \((i,j)\) entry of \(A^k\). A single step reaches the neighbours, and two steps count the length-two paths through common neighbours.
+O número de caminhadas de comprimento \(k\) do vértice \(i\) ao vértice \(j\) é a entrada \((i,j)\) de \(A^k\). Um único passo alcança os vizinhos, e dois passos contam os caminhos de comprimento dois por meio de vizinhos comuns.
 
-To check your understanding, raise the adjacency matrix, count length-two closed walks and read a matrix entry.
+Para verificar seu entendimento, eleve a matriz de adjacência, conte as caminhadas fechadas de comprimento dois e leia uma entrada da matriz.
 
-Powers of the adjacency matrix count walks, and their traces count the closed ones through the eigenvalues.
+As potências da matriz de adjacência contam caminhadas, e seus traços contam as fechadas por meio dos autovalores.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Bianchi identities using the algebraic and differential Bianchi identities",
-      "Identify the ambient space, dimension and edge conditions in the algebraic and differential Bianchi identities",
-      "Distinguish the intrinsic notion in Bianchi identities from a coordinate description"
+      "Enunciar a definição das identidades de Bianchi usando as identidades de Bianchi algébrica e diferencial",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno nas identidades de Bianchi algébrica e diferencial",
+      "Distinguir a noção intrínseca nas identidades de Bianchi de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Bianchi identities with every hypothesis on the algebraic and differential Bianchi identities",
-      "Reconstruct the proof step for the algebraic and differential Bianchi identities in Bianchi identities",
-      "Locate where each hypothesis on the algebraic and differential Bianchi identities is used in the proof"
+      "Enunciar o teorema para as identidades de Bianchi com todas as hipóteses sobre as identidades de Bianchi algébrica e diferencial",
+      "Reconstruir o passo da demonstração para as identidades de Bianchi algébrica e diferencial nas identidades de Bianchi",
+      "Localizar onde cada hipótese sobre as identidades de Bianchi algébrica e diferencial é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Bianchi identities step by step",
-      "Test a limiting case or counterexample for the algebraic and differential Bianchi identities",
-      "Correct the misconception about the algebraic and differential Bianchi identities with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para as identidades de Bianchi passo a passo",
+      "Testar um caso limite ou contraexemplo para as identidades de Bianchi algébrica e diferencial",
+      "Corrigir o equívoco sobre as identidades de Bianchi algébrica e diferencial com condições explícitas"
     ]
   }
 ]

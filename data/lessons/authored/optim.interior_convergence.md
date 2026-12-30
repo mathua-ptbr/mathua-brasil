@@ -1,21 +1,21 @@
-# Convergence of interior-point methods
+# Convergência de métodos de ponto interior
 
-Interior-point methods converge in a number of iterations that grows with the logarithm of the accuracy rather than with the problem size.
+Os métodos de ponto interior convergem em um número de iterações que cresce com o logaritmo da precisão, e não com o tamanho do problema.
 
-## The iteration count
+## O número de iterações
 
-Each step reduces the complementarity gap by a constant factor. Reaching a gap from an initial gap takes about the logarithm of the ratio divided by the logarithm of the reduction.
+Cada passo reduz a lacuna de complementaridade por um fator constante. Atingir uma lacuna a partir de uma lacuna inicial exige aproximadamente o logaritmo da razão dividido pelo logaritmo da redução.
 
-## Work per iteration
+## Trabalho por iteração
 
-One factorisation of the KKT matrix dominates the cost. Its size grows with the variables and constraints, so total work is the iteration count times the factorisation.
+Uma fatoração da matriz KKT domina o custo. Seu tamanho cresce com as variáveis e as restrições, de modo que o trabalho total é o número de iterações vezes a fatoração.
 
-## Polynomial bounds
+## Cotas polinomiais
 
-Worst-case bounds are polynomial in the dimension and the number of bits of the data. The logarithmic factor in accuracy is what makes the methods competitive.
+As cotas de pior caso são polinomiais na dimensão e no número de bits dos dados. O fator logarítmico na precisão é o que torna os métodos competitivos.
 
-To check your understanding, apply a reduction factor, estimate a factorisation and read a worst-case bound.
+Para verificar sua compreensão, aplique um fator de redução, estime uma fatoração e leia uma cota de pior caso.
 
-Interior-point complexity is logarithmic in accuracy and polynomial in size.
+A complexidade do ponto interior é logarítmica na precisão e polinomial no tamanho.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, e não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linearisation",
-    "section": "Linearisation",
+    "label": "Linearização",
+    "section": "Linearização",
     "subgoals": [
-      "Expand the right-hand side",
-      "Collect the new value",
-      "Write the linear system"
+      "Expandir o lado direito",
+      "Coletar o novo valor",
+      "Escrever o sistema linear"
     ]
   },
   {
-    "label": "Stage equations",
-    "section": "Stage equations",
+    "label": "Equações de estágio",
+    "section": "Equações de estágio",
     "subgoals": [
-      "Form the stage matrix",
-      "Factor once",
-      "Solve each stage"
+      "Formar a matriz de estágios",
+      "Fatorar uma vez",
+      "Resolver cada estágio"
     ]
   },
   {
-    "label": "Cost and use",
-    "section": "Cost and use",
+    "label": "Custo e uso",
+    "section": "Custo e uso",
     "subgoals": [
-      "Count the Jacobians",
-      "Compare with a Newton iteration",
-      "Choose a problem size"
+      "Contar os jacobianos",
+      "Comparar com uma iteração de Newton",
+      "Escolher um tamanho de problema"
     ]
   }
 ]

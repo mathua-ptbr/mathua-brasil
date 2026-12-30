@@ -1,17 +1,17 @@
-# Logarithmic barrier method
+# Método da barreira logarítmica
 
-A barrier method keeps the iterates strictly inside the feasible region by adding a logarithmic term that grows without bound at the boundary. Decreasing the barrier parameter traces a path of interior minimizers toward the constrained optimum. The method is naturally suited to inequalities and produces strictly feasible iterates throughout.
+Um método de barreira mantém os iterados estritamente dentro da região viável ao adicionar um termo logarítmico que cresce sem limite na fronteira. Diminuir o parâmetro de barreira traça um caminho de minimizadores interiores em direção ao ótimo com restrições. O método é naturalmente adequado a inequações e produz iterados estritamente viáveis ao longo de todo o processo.
 
-## Evaluating a barrier
+## Avaliando uma barreira
 
-Add minus the barrier parameter times the logarithm of each slack to the objective. The term is finite inside the region and tends to infinity at the boundary, so a minimizer cannot approach the boundary too closely. The barrier parameter controls how strong that repulsion is.
+Adicione ao objetivo menos o parâmetro de barreira vezes o logaritmo de cada folga. O termo é finito dentro da região e tende ao infinito na fronteira, de modo que um minimizador não pode se aproximar demais da fronteira. O parâmetro de barreira controla quão forte é essa repulsão.
 
-## Taking a barrier step
+## Dando um passo de barreira
 
-For a fixed parameter, minimize the barrier objective from a strictly interior point. The result is the next point on the central path. Reducing the parameter and repeating moves the path toward the boundary and toward the constrained optimum.
+Para um parâmetro fixo, minimize o objetivo de barreira a partir de um ponto estritamente interior. O resultado é o próximo ponto no caminho central. Reduzir o parâmetro e repetir move o caminho em direção à fronteira e ao ótimo com restrições.
 
-## Testing the central path
+## Testando o caminho central
 
-The central path is the set of minimizers as the parameter varies. A point is on it when the gradient of the barrier objective vanishes. The duality gap at a barrier point is bounded by the parameter times the number of inequalities, which gives a computable stopping rule.
+O caminho central é o conjunto de minimizadores conforme o parâmetro varia. Um ponto está nele quando o gradiente do objetivo de barreira se anula. A lacuna de dualidade em um ponto de barreira é limitada pelo parâmetro vezes o número de inequações, o que fornece uma regra de parada computável.
 
-Barriers replace a hard boundary with a smooth repulsion. They are the interior-point idea, and the parameter schedule is what connects the interior to the solution.
+As barreiras substituem uma fronteira rígida por uma repulsão suave. Elas são a ideia dos métodos de ponto interior, e o cronograma do parâmetro é o que conecta o interior à solução.

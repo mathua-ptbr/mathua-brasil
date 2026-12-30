@@ -1,37 +1,37 @@
-# Jointly typical sequences and packing lemma
+# Sequências conjuntamente típicas e lema de empacotamento
 
-Joint typicality describes pairs of sequences whose empirical behavior matches a joint distribution. The packing lemma counts how many codewords can have disjoint typical decoding sets and proves the achievability step of channel coding.
+A tipicidade conjunta descreve pares de sequências cujo comportamento empírico corresponde a uma distribuição conjunta. O lema de empacotamento conta quantas palavras-código podem ter conjuntos de decodificação típicos disjuntos e prova a etapa de atingibilidade da codificação de canal.
 
-## Jointly typical pairs
+## Pares conjuntamente típicos
 
-Let $(X,Y)$ have joint law $p(x,y)$ on finite alphabets and let $\epsilon>0$. The jointly typical set $A_\epsilon^{(n)}$ consists of pairs $(x^n,y^n)$ such that the joint self-information is within $n\epsilon$ of $nH(X,Y)$, and usually also each marginal sequence is typical for its marginal law. For iid pairs drawn from $p(x,y)$ the joint AEP gives
+Sejam $(X,Y)$ com lei conjunta $p(x,y)$ sobre alfabetos finitos e seja $\epsilon>0$. O conjunto conjuntamente típico $A_\epsilon^{(n)}$ consiste em pares $(x^n,y^n)$ tais que a autoinformação conjunta está dentro de $n\epsilon$ de $nH(X,Y)$ e, usualmente, também cada sequência marginal é típica para sua lei marginal. Para pares iid extraídos de $p(x,y)$, o AEP conjunto fornece
 $$\Pr\bigl((X^n,Y^n)\in A_\epsilon^{(n)}\bigr)\to 1\quad\text{as }n\to\infty.$$
-Every jointly typical pair has probability between $2^{-n(H(X,Y)+\epsilon)}$ and $2^{-n(H(X,Y)-\epsilon)}$.
+Todo par conjuntamente típico tem probabilidade entre $2^{-n(H(X,Y)+\epsilon)}$ e $2^{-n(H(X,Y)-\epsilon)}$.
 
-## Size of the jointly typical set
+## Tamanho do conjunto conjuntamente típico
 
-Summing the probability lower bound over the jointly typical set and using total probability at most one yields
+Somando o limitante inferior de probabilidade sobre o conjunto conjuntamente típico e usando que a probabilidade total é no máximo um, obtém-se
 $$|A_\epsilon^{(n)}|\le 2^{n(H(X,Y)+\epsilon)}.$$
-For a fixed typical $x^n$ the number of $y^n$ jointly typical with it is at most $2^{n(H(Y\mid X)+\epsilon)}$, because all such pairs share the same $x^n$ and the conditional probabilities are bounded by the joint typical window. This conditional count is the volume used in decoding: looking only within the conditional typical cloud for a received $y^n$ leaves only about $2^{n(H(Y\mid X)+\epsilon)}$ candidates among all typical inputs.
+Para um $x^n$ típico fixado, o número de $y^n$ conjuntamente típicos com ele é no máximo $2^{n(H(Y\mid X)+\epsilon)}$, pois todos esses pares compartilham o mesmo $x^n$ e as probabilidades condicionais estão limitadas pela janela típica conjunta. Essa contagem condicional é o volume usado na decodificação: procurando apenas dentro da nuvem típica condicional para um $y^n$ recebido, restam apenas cerca de $2^{n(H(Y\mid X)+\epsilon)}$ candidatos entre todas as entradas típicas.
 
-## The packing lemma and its consequences
+## O lema de empacotamento e suas consequências
 
-Generate $M=2^{nR}$ codewords $X^n(m)$ independently from $p_X$. For a fixed message and output from the channel, the probability that an independent codeword is jointly typical with the output is bounded by $2^{-n(I(X;Y)-\epsilon)}$ for large $n$. A union bound over the other $M-1$ codewords gives
+Gere $M=2^{nR}$ palavras-código $X^n(m)$ independentemente de $p_X$. Para uma mensagem fixada e a saída do canal, a probabilidade de que uma palavra-código independente seja conjuntamente típica com a saída é limitada por $2^{-n(I(X;Y)-\epsilon)}$ para $n$ grande. Uma cota de união sobre as outras $M-1$ palavras-código fornece
 $$P_e\le (M-1)2^{-n(I(X;Y)-\epsilon)}+o(1),$$
-which tends to zero whenever $R<I(X;Y)$. Maximizing over input distributions upgrades $I(X;Y)$ to capacity $C$ and proves achievability of every rate below capacity.
+que tende a zero sempre que $R<I(X;Y)$. Maximizando sobre as distribuições de entrada, $I(X;Y)$ é elevada à capacidade $C$ e prova-se a atingibilidade de toda taxa abaixo da capacidade.
 
-## Worked example
+## Exemplo resolvido
 
-Take block length $n=4$, joint entropy $H(X,Y)=3/2$ bits and tolerance $\epsilon=1/2$. A jointly typical pair has probability between $2^{-4(2)}=2^{-8}=1/256$ and $2^{-4(1)}=2^{-4}=1/16$, so the jointly typical set has size at most $2^{4(2)}=2^8=256$. If mutual information is $I=1$ bit and we set tolerance $\epsilon=1/4$, the packing exponent is $n(I-\epsilon)=4\cdot 3/4=3$ bits, so packing supports about $2^3=8$ messages with error tending to zero in the ideal asymptotic accounting.
+Tome comprimento de bloco $n=4$, entropia conjunta $H(X,Y)=3/2$ bits e tolerância $\epsilon=1/2$. Um par conjuntamente típico tem probabilidade entre $2^{-4(2)}=2^{-8}=1/256$ e $2^{-4(1)}=2^{-4}=1/16$, de modo que o conjunto conjuntamente típico tem tamanho no máximo $2^{4(2)}=2^8=256$. Se a informação mútua é $I=1$ bit e fixamos a tolerância $\epsilon=1/4$, o expoente de empacotamento é $n(I-\epsilon)=4\cdot 3/4=3$ bits, então o empacotamento suporta cerca de $2^3=8$ mensagens com erro tendendo a zero na contabilidade assintótica ideal.
 
-## Counterexample
+## Contraexemplo
 
-The jointly typical set is not the Cartesian product of the marginal typical sets. Let $X$ and $Y$ both be $n$ fair bits with $Y=X$. Each marginal typical set has about $2^n$ strings, so their Cartesian product has $2^{2n}$ pairs. But the jointly typical set for $p(x,y)$ with $Y=X$ contains only the $2^n$ diagonal pairs, smaller by a factor $2^n$. Ignoring correlation and multiplying marginal volumes overcounts candidate decodings exponentially.
+O conjunto conjuntamente típico não é o produto cartesiano dos conjuntos típicos marginais. Sejam $X$ e $Y$ ambos $n$ bits justos com $Y=X$. Cada conjunto típico marginal tem cerca de $2^n$ sequências, então seu produto cartesiano tem $2^{2n}$ pares. Mas o conjunto conjuntamente típico para $p(x,y)$ com $Y=X$ contém apenas os $2^n$ pares da diagonal, menor por um fator $2^n$. Ignorar a correlação e multiplicar os volumes marginais superestima exponencialmente os candidatos de decodificação.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to bound the number of codewords by $2^{nH(Y)}$ or $2^{nH(X,Y)}$ instead of the mutual-information exponent $2^{nI(X;Y)}$. Another error is to omit the tolerance $\epsilon$ or to treat joint typicality as a deterministic constraint on every sequence rather than a high-probability event for the random pair.
+Um erro comum é limitar o número de palavras-código por $2^{nH(Y)}$ ou $2^{nH(X,Y)}$ em vez do expoente de informação mútua $2^{nI(X;Y)}$. Outro erro é omitir a tolerância $\epsilon$ ou tratar a tipicidade conjunta como uma restrição determinística sobre toda sequência, em vez de um evento de alta probabilidade para o par aleatório.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on typical sets and leads to coding achievability, the packing lemma and error exponents.
+Esta aula se baseia em conjuntos típicos e leva à atingibilidade da codificação, ao lema de empacotamento e aos expoentes de erro.

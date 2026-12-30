@@ -1,29 +1,29 @@
 [
   {
-    "label": "Density as a function of position",
-    "section": "Density as a function of position",
+    "label": "Densidade como função da posição",
+    "section": "Densidade como função da posição",
     "subgoals": [
-      "Describe the local piece",
-      "Write its approximate mass",
-      "Say why it becomes an integral"
+      "Descrever o pedaço local",
+      "Escrever sua massa aproximada",
+      "Explicar por que isso se torna uma integral"
     ]
   },
   {
-    "label": "Integrating along the rod",
-    "section": "Integrating along the rod",
+    "label": "Integrando ao longo da barra",
+    "section": "Integrando ao longo da barra",
     "subgoals": [
-      "Integrate the density over the length",
-      "Evaluate a linear density",
-      "Note the quadratic growth"
+      "Integrar a densidade ao longo do comprimento",
+      "Calcular uma densidade linear",
+      "Observar o crescimento quadrático"
     ]
   },
   {
-    "label": "Why not multiply",
-    "section": "Why not multiply",
+    "label": "Por que não multiplicar",
+    "section": "Por que não multiplicar",
     "subgoals": [
-      "Give the average-density shortcut",
-      "Say when it is easy",
-      "Keep the integral as the definition"
+      "Apresentar o atalho da densidade média",
+      "Dizer quando ele é fácil",
+      "Manter a integral como definição"
     ]
   }
 ]

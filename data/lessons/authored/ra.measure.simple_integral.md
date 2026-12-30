@@ -1,17 +1,17 @@
-# The integral of a simple function
+# A integral de uma função simples
 
-A simple function takes finitely many values on measurable sets. Its integral is the sum of each value times the measure of the set where it is attained.
+Uma função simples assume um número finito de valores em conjuntos mensuráveis. Sua integral é a soma de cada valor multiplicado pela medida do conjunto onde ele é atingido.
 
-## Simple functions
+## Funções simples
 
-A simple function is a finite linear combination of indicator functions of measurable sets. It is the first class of functions for which the Lebesgue integral is defined directly. The sets are usually taken disjoint when the representation is used for integration. The measure of the support is the measure of the set where the function is nonzero. It is not the same as the integral: the integral weights each level set by its measure, so a function equal to 2 on a set of measure 3 has integral 6 while its support has measure 3.
+Uma função simples é uma combinação linear finita de funções indicadoras de conjuntos mensuráveis. É a primeira classe de funções para a qual a integral de Lebesgue é definida diretamente. Os conjuntos costumam ser tomados disjuntos quando a representação é usada para integração. A medida do suporte é a medida do conjunto onde a função é não nula. Ela não é o mesmo que a integral: a integral pondera cada conjunto de nível pela sua medida, de modo que uma função igual a 2 em um conjunto de medida 3 tem integral 6, enquanto seu suporte tem medida 3.
 
-## Integrating over disjoint intervals
+## Integrando sobre intervalos disjuntos
 
-If a simple function equals c1 on one interval and c2 on a disjoint interval, its integral is c1 times the length of the first plus c2 times the length of the second. This is the finite version of the general formula. The intervals do not need to have equal length.
+Se uma função simples é igual a c1 em um intervalo e a c2 em um intervalo disjunto, sua integral é c1 vezes o comprimento do primeiro mais c2 vezes o comprimento do segundo. Esta é a versão finita da fórmula geral. Os intervalos não precisam ter o mesmo comprimento.
 
-## Counting measure
+## Medida de contagem
 
-On a finite set with counting measure, the integral of a function is the sum of its values with the prescribed weights. The weights play the role of lengths. A simple function on finitely many atoms therefore reduces to a finite sum.
+Em um conjunto finito com medida de contagem, a integral de uma função é a soma de seus valores com os pesos prescritos. Os pesos desempenham o papel dos comprimentos. Uma função simples sobre um número finito de átomos, portanto, reduz-se a uma soma finita.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

@@ -1,17 +1,17 @@
-# Chordal graphs
+# Grafos cordais
 
-A chordal graph has no induced cycle of length four or more. Every chordal graph has a perfect elimination ordering, and the ordering exposes its clique structure.
+Um grafo cordal não tem ciclo induzido de comprimento quatro ou mais. Todo grafo cordal tem uma ordenação de eliminação perfeita, e a ordenação expõe sua estrutura de cliques.
 
-## Perfect elimination orderings
+## Ordenações de eliminação perfeita
 
-An ordering is a perfect elimination ordering when the later neighbours of every vertex form a clique. A graph is chordal exactly when such an ordering exists. The ordering is a certificate that can be checked vertex by vertex.
+Uma ordenação é uma ordenação de eliminação perfeita quando os vizinhos posteriores de cada vértice formam um clique. Um grafo é cordal exatamente quando tal ordenação existe. A ordenação é um certificado que pode ser verificado vértice a vértice.
 
-## Chordless cycles
+## Ciclos sem corda
 
-A chordless cycle is an induced cycle with no edge between nonconsecutive vertices. Chordal graphs are exactly the graphs with no chordless cycle of length at least four. Checking all small induced subgraphs finds such a cycle in a finite graph.
+Um ciclo sem corda é um ciclo induzido sem aresta entre vértices não consecutivos. Grafos cordais são exatamente os grafos sem ciclo sem corda de comprimento pelo menos quatro. Verificar todos os pequenos subgrafos induzidos encontra tal ciclo em um grafo finito.
 
-## Clique trees
+## Árvores de cliques
 
-The maximal cliques of a chordal graph can be arranged in a clique tree. Consecutive cliques intersect, and the tree records how the graph decomposes. Counting maximal cliques is a direct clique-enumeration task on a small graph.
+Os cliques maximais de um grafo cordal podem ser organizados em uma árvore de cliques. Cliques consecutivos se intersectam, e a árvore registra como o grafo se decompõe. Contar cliques maximais é uma tarefa direta de enumeração de cliques em um grafo pequeno.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção para que os três movimentos permaneçam conectados.

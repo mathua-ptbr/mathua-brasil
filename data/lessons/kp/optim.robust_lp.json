@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worst-case shift",
-    "section": "Uncertainty as a norm ball",
+    "label": "Deslocamento no pior caso",
+    "section": "Incerteza como uma bola de norma",
     "subgoals": [
-      "Compute the norm of the variable",
-      "Multiply by the radius",
-      "Add the nominal left side"
+      "Calcular a norma da variável",
+      "Multiplicar pelo raio",
+      "Somar ao lado esquerdo nominal"
     ]
   },
   {
-    "label": "Radius budget",
-    "section": "The worst case",
+    "label": "Orçamento de raio",
+    "section": "O pior caso",
     "subgoals": [
-      "Subtract the nominal value from the bound",
-      "Divide by the norm of the variable",
-      "Report the largest radius that stays feasible"
+      "Subtrair o valor nominal do limite",
+      "Dividir pela norma da variável",
+      "Indicar o maior raio que permanece viável"
     ]
   },
   {
-    "label": "Feasibility test",
-    "section": "The robust counterpart",
+    "label": "Teste de viabilidade",
+    "section": "A contraparte robusta",
     "subgoals": [
-      "Evaluate the worst case",
-      "Compare it with the bound",
-      "Decide whether the point is robustly feasible"
+      "Calcular o pior caso",
+      "Compará-lo com o limite",
+      "Decidir se o ponto é robustamente viável"
     ]
   }
 ]

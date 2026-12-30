@@ -1,29 +1,29 @@
 [
   {
-    "label": "The shift",
-    "section": "The shift",
+    "label": "O deslocamento",
+    "section": "O deslocamento",
     "subgoals": [
-      "Explain the role of the shift",
-      "Target the smallest eigenvalue",
-      "Choose a shift near an eigenvalue"
+      "Explicar o papel do deslocamento",
+      "Mirar no menor autovalor",
+      "Escolher um deslocamento próximo de um autovalor"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Relate convergence to distance",
-      "Explain a tie",
-      "Choose a separating shift"
+      "Relacionar a convergência à distância",
+      "Explicar um empate",
+      "Escolher um deslocamento que separe"
     ]
   },
   {
-    "label": "The power method connection",
-    "section": "The power method connection",
+    "label": "A conexão com o método das potências",
+    "section": "A conexão com o método das potências",
     "subgoals": [
-      "Compare power and inverse power",
-      "Explain the ordering reversal",
-      "State the starting-vector condition"
+      "Comparar o método das potências e o das potências inversas",
+      "Explicar a inversão da ordenação",
+      "Enunciar a condição sobre o vetor inicial"
     ]
   }
 ]

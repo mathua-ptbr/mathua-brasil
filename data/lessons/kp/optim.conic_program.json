@@ -1,29 +1,29 @@
 [
   {
-    "label": "The standard form",
-    "section": "The standard form",
+    "label": "A forma padrão",
+    "section": "A forma padrão",
     "subgoals": [
-      "Write the conic constraint",
-      "Count the primal variables",
-      "Test a point for membership"
+      "Escrever a restrição cônica",
+      "Contar as variáveis primais",
+      "Testar um ponto para verificar se pertence ao conjunto"
     ]
   },
   {
-    "label": "The dual cone",
-    "section": "The dual cone",
+    "label": "O cone dual",
+    "section": "O cone dual",
     "subgoals": [
-      "Write the dual objective",
-      "Count the dual variables",
-      "Test dual feasibility"
+      "Escrever o objetivo dual",
+      "Contar as variáveis duais",
+      "Testar a viabilidade dual"
     ]
   },
   {
-    "label": "Self-dual cones",
-    "section": "Self-dual cones",
+    "label": "Cones autoduais",
+    "section": "Cones autoduais",
     "subgoals": [
-      "Recognise a self-dual cone",
-      "Compare the two dimensions",
-      "Use symmetry"
+      "Reconhecer um cone autodual",
+      "Comparar as duas dimensões",
+      "Usar a simetria"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Roots of Unity",
-    "section": "Roots of Unity",
+    "label": "Raízes da unidade",
+    "section": "Raízes da Unidade",
     "subgoals": [
-      "Explain the idea behind roots of unity.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás das raízes da unidade.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Divide and Conquer",
-    "section": "Divide and Conquer",
+    "label": "Divisão e conquista",
+    "section": "Dividir e Conquistar",
     "subgoals": [
-      "Explain the idea behind divide and conquer.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da divisão e conquista.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Counting Operations",
-    "section": "Counting Operations",
+    "label": "Contagem de operações",
+    "section": "Contagem de Operações",
     "subgoals": [
-      "Explain the idea behind counting operations.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da contagem de operações.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

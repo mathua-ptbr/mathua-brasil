@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equally spaced nodes",
-    "section": "Equally spaced nodes",
+    "label": "Nós igualmente espaçados",
+    "section": "Nós igualmente espaçados",
     "subgoals": [
-      "Count nodes and intervals",
-      "Describe the node distribution",
-      "Connect spacing to error"
+      "Contar nós e intervalos",
+      "Descrever a distribuição dos nós",
+      "Relacionar o espaçamento ao erro"
     ]
   },
   {
-    "label": "Endpoint oscillations",
-    "section": "Endpoint oscillations",
+    "label": "Oscilações nas extremidades",
+    "section": "Oscilações nos extremos",
     "subgoals": [
-      "Identify where the error is largest",
-      "Explain why more nodes can hurt",
-      "Describe the Runge function"
+      "Identificar onde o erro é maior",
+      "Explicar por que mais nós podem prejudicar",
+      "Descrever a função de Runge"
     ]
   },
   {
-    "label": "Choosing better nodes",
-    "section": "Choosing better nodes",
+    "label": "Escolhendo nós melhores",
+    "section": "Escolhendo nós melhores",
     "subgoals": [
-      "Use Chebyshev nodes",
-      "Compare with piecewise interpolation",
-      "Explain the stability improvement"
+      "Usar nós de Chebyshev",
+      "Comparar com a interpolação por partes",
+      "Explicar a melhoria de estabilidade"
     ]
   }
 ]

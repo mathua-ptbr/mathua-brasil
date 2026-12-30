@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block entropy and rate of Markov sources",
-    "section": "Block entropy and rate of Markov sources",
+    "label": "Entropia de bloco e taxa de fontes de Markov",
+    "section": "Entropia de bloco e taxa de fontes de Markov",
     "subgoals": [
-      "State the definition and hypotheses for Block entropy and rate of Markov sources",
-      "Work through the derivation or bound in Block entropy and rate of Markov sources",
-      "Apply Block entropy and rate of Markov sources to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Entropia de bloco e taxa de fontes de Markov",
+      "Desenvolver a dedução ou o limitante em Entropia de bloco e taxa de fontes de Markov",
+      "Aplicar Entropia de bloco e taxa de fontes de Markov a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Typical blocks and achievability",
-    "section": "Typical blocks and achievability",
+    "label": "Blocos típicos e atingibilidade",
+    "section": "Blocos típicos e atingibilidade",
     "subgoals": [
-      "State the definition and hypotheses for Typical blocks and achievability",
-      "Work through the derivation or bound in Typical blocks and achievability",
-      "Apply Typical blocks and achievability to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Blocos típicos e atingibilidade",
+      "Desenvolver a dedução ou o limitante em Blocos típicos e atingibilidade",
+      "Aplicar Blocos típicos e atingibilidade a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Conditional entropy from transition tables",
-    "section": "Conditional entropy from transition tables",
+    "label": "Entropia condicional a partir de tabelas de transição",
+    "section": "Entropia condicional a partir de tabelas de transição",
     "subgoals": [
-      "State the definition and hypotheses for Conditional entropy from transition tables",
-      "Work through the derivation or bound in Conditional entropy from transition tables",
-      "Apply Conditional entropy from transition tables to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Entropia condicional a partir de tabelas de transição",
+      "Desenvolver a dedução ou o limitante em Entropia condicional a partir de tabelas de transição",
+      "Aplicar Entropia condicional a partir de tabelas de transição a um exemplo finito concreto"
     ]
   }
 ]

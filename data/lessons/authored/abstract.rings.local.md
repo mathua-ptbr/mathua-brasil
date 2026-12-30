@@ -1,21 +1,21 @@
-# Local rings
+# Anéis locais
 
-A local ring has a unique maximal ideal. Localising at a prime produces one, and local information often determines global behaviour.
+Um anel local tem um único ideal maximal. A localização em um primo produz um, e a informação local frequentemente determina o comportamento global.
 
-## Definition
+## Definição
 
-A ring is local when it has exactly one maximal ideal, which then contains every non-unit.
+Um anel é local quando tem exatamente um ideal maximal, que então contém toda não unidade.
 
-## Localisation
+## Localização
 
-Localising at a prime ideal \(\mathfrak{p}\) gives a local ring whose maximal ideal is the image of \(\mathfrak{p}\).
+Localizar em um ideal primo \(\mathfrak{p}\) dá um anel local cujo ideal maximal é a imagem de \(\mathfrak{p}\).
 
-## Residue field
+## Corpo residual
 
-The quotient by the maximal ideal is a field, called the residue field.
+O quociente pelo ideal maximal é um corpo, chamado de corpo residual.
 
-To check your understanding, count maximal ideals, invert the complement and take the quotient.
+Para verificar seu entendimento, conte os ideais maximais, inverta o complemento e tome o quociente.
 
-Local rings isolate behaviour near a prime.
+Os anéis locais isolam o comportamento próximo a um primo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

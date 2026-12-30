@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rational maps and indeterminacy loci",
-    "section": "Definitions and hypotheses",
+    "label": "Aplicações racionais e lugares de indeterminação",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define a rational map using homogeneous polynomial representatives",
-      "Identify the indeterminacy locus where all coordinates vanish",
-      "Explain equality of rational maps on dense opens"
+      "Definir uma aplicação racional usando representantes polinomiais homogêneos",
+      "Identificar o lugar de indeterminação onde todas as coordenadas se anulam",
+      "Explicar a igualdade de aplicações racionais em abertos densos"
     ]
   },
   {
-    "label": "Birational equivalence as function field isomorphism",
-    "section": "Theorem and proof",
+    "label": "Equivalência birracional como isomorfismo de corpos de funções",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Construct the pullback injection from k(Y) into k(X)",
-      "Prove birational maps give field isomorphisms in both directions",
-      "Recover rational maps from field homomorphisms"
+      "Construir a injeção de pullback de k(Y) em k(X)",
+      "Provar que aplicações birracionais dão isomorfismos de corpos em ambas as direções",
+      "Recuperar aplicações racionais a partir de homomorfismos de corpos"
     ]
   },
   {
-    "label": "Cusp birational parametrization and origin indeterminacy",
-    "section": "Worked example and failure modes",
+    "label": "Parametrização birracional da cúspide e indeterminação na origem",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Parametrize the cusp by t maps to (t^2,t^3) and invert rationally by y over x",
-      "Show the map [x:y] is indeterminate at the origin",
-      "Distinguish birational equivalence from isomorphism at a singularity"
+      "Parametrizar a cúspide por t mapeando em (t^2,t^3) e inverter racionalmente por y sobre x",
+      "Mostrar que a aplicação [x:y] é indeterminada na origem",
+      "Distinguir equivalência birracional de isomorfismo em uma singularidade"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spectrum, resolvent and compactness",
-    "section": "Spectrum, resolvent and compactness",
+    "label": "Espectro, resolvente e compacidade",
+    "section": "Espectro, resolvente e compacidade",
     "subgoals": [
-      "Define the spectrum as the complement of the invertible group",
-      "Prove that the spectrum lies in the disk of radius ||a||",
-      "Explain why the spectrum is nonempty over C"
+      "Definir o espectro como o complemento do grupo dos invertíveis",
+      "Provar que o espectro está contido no disco de raio ||a||",
+      "Explicar por que o espectro é não vazio sobre C"
     ]
   },
   {
-    "label": "Spectral mapping theorem",
-    "section": "Spectral mapping theorem",
+    "label": "Teorema do mapeamento espectral",
+    "section": "Teorema do mapeamento espectral",
     "subgoals": [
-      "Prove sigma(p(a))=p(sigma(a)) for polynomials",
-      "Use a factorization to reduce invertibility of p(a)-mu 1 to linear factors",
-      "Apply spectral mapping to compute the spectrum of a square"
+      "Provar que sigma(p(a))=p(sigma(a)) para polinômios",
+      "Usar uma fatoração para reduzir a invertibilidade de p(a)-mu 1 a fatores lineares",
+      "Aplicar o mapeamento espectral para calcular o espectro de um quadrado"
     ]
   },
   {
-    "label": "Examples: diagonal, triangular and nilpotent spectra",
-    "section": "Examples: diagonal, triangular and nilpotent spectra",
+    "label": "Exemplos: espectros diagonal, triangular e nilpotente",
+    "section": "Exemplos: espectros diagonal, triangular e nilpotente",
     "subgoals": [
-      "Compute spectra of diagonal and triangular matrices",
-      "Prove that a nilpotent element has spectrum {0}",
-      "Count distinct spectral values from diagonal entries"
+      "Calcular espectros de matrizes diagonais e triangulares",
+      "Provar que um elemento nilpotente tem espectro {0}",
+      "Contar valores espectrais distintos a partir das entradas diagonais"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Fixed-Point Iteration
+# Iteração de Ponto Fixo
 
-**Fixed-point iteration:** rewrite the equation as $x = g(x)$ and generate the sequence $x_{k+1} = g(x_k)$, which converges to a fixed point when the slope of $g$ is small enough.
+**Iteração de ponto fixo:** reescreva a equação como $x = g(x)$ e gere a sequência $x_{k+1} = g(x_k)$, que converge para um ponto fixo quando a inclinação de $g$ é suficientemente pequena.
 
-## Turning a root into a fixed point
+## Transformando uma raiz em um ponto fixo
 
-Any equation can be rearranged into the form x equals some function of x, and a value that equals its own image is a fixed point. Iterating the function from a starting guess walks toward such a value. The rearrangement matters: the same root can be reached by a convergent rearrangement or missed by a divergent one.
+Qualquer equação pode ser rearranjada na forma x igual a alguma função de x, e um valor que é igual à sua própria imagem é um ponto fixo. Iterar a função a partir de um palpite inicial caminha em direção a esse valor. O rearranjo importa: a mesma raiz pode ser alcançada por um rearranjo convergente ou perdida por um divergente.
 
-## Worked: a geometric iteration
+## Resolvido: uma iteração geométrica
 
-With $g(x) = 1 + x/2$ and a starting value of zero, the iterates are one, one and a half, and one and three quarters. Each step halves the distance to the fixed point, which is two, so the iteration converges steadily. The slope of the right-hand side is one half, and its small size is what drives the convergence.
+Com $g(x) = 1 + x/2$ e um valor inicial igual a zero, os iterados são um, um e meio, e um e três quartos. Cada passo reduz pela metade a distância até o ponto fixo, que é dois, então a iteração converge de forma constante. A inclinação do lado direito é um meio, e é o seu tamanho pequeno que impulsiona a convergência.
 
-## The contraction condition
+## A condição de contração
 
-The iteration converges when the absolute slope of the right-hand side is less than one near the fixed point, because each step shrinks the error by that factor. A slope close to one gives slow convergence and a slope above one in absolute value causes divergence. Finding a rearrangement whose slope is small is the practical art of the method.
+A iteração converge quando a inclinação absoluta do lado direito é menor que um nas proximidades do ponto fixo, porque cada passo encolhe o erro por esse fator. Uma inclinação próxima de um dá convergência lenta, e uma inclinação acima de um em valor absoluto causa divergência. Encontrar um rearranjo cuja inclinação seja pequena é a arte prática do método.

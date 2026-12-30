@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spanning Trees and Weight",
-    "section": "Spanning Trees and Weight",
+    "label": "Árvores geradoras e peso",
+    "section": "Árvores Geradoras e Peso",
     "subgoals": [
-      "Explain spanning trees and weight",
-      "Apply spanning trees and weight to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar árvores geradoras e peso",
+      "Aplicar árvores geradoras e peso a um grafo concreto",
+      "Verificar o resultado em relação às definições"
     ]
   },
   {
-    "label": "Kruskal's Algorithm",
-    "section": "Kruskal's Algorithm",
+    "label": "Algoritmo de Kruskal",
+    "section": "Algoritmo de Kruskal",
     "subgoals": [
-      "Explain kruskal's algorithm",
-      "Apply kruskal's algorithm to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar o algoritmo de Kruskal",
+      "Aplicar o algoritmo de Kruskal a um grafo concreto",
+      "Verificar o resultado em relação às definições"
     ]
   },
   {
-    "label": "Minimum Weight Examples",
-    "section": "Minimum Weight Examples",
+    "label": "Exemplos de peso mínimo",
+    "section": "Exemplos de Peso Mínimo",
     "subgoals": [
-      "Explain minimum weight examples",
-      "Apply minimum weight examples to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar exemplos de peso mínimo",
+      "Aplicar exemplos de peso mínimo a um grafo concreto",
+      "Verificar o resultado em relação às definições"
     ]
   }
 ]

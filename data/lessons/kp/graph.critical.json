@@ -1,29 +1,29 @@
 [
   {
-    "label": "The minimum degree",
-    "section": "The minimum degree",
+    "label": "O grau mínimo",
+    "section": "O grau mínimo",
     "subgoals": [
-      "Delete a low-degree vertex",
-      "Colour the remainder",
-      "Recolour the vertex"
+      "Remover um vértice de grau baixo",
+      "Colorir o restante",
+      "Recolorir o vértice"
     ]
   },
   {
-    "label": "The edge lower bound",
-    "section": "The edge lower bound",
+    "label": "A cota inferior pelo número de arestas",
+    "section": "A cota inferior para o número de arestas",
     "subgoals": [
-      "Apply the handshake lemma",
-      "Substitute the minimum degree",
-      "Check the odd cycle case"
+      "Aplicar o lema do aperto de mãos",
+      "Substituir o grau mínimo",
+      "Verificar o caso do ciclo ímpar"
     ]
   },
   {
-    "label": "Critical examples",
-    "section": "Critical examples",
+    "label": "Exemplos críticos",
+    "section": "Exemplos críticos",
     "subgoals": [
-      "Count the edges of a complete graph",
-      "Identify an odd cycle",
-      "Rule out a cut vertex"
+      "Contar as arestas de um grafo completo",
+      "Identificar um ciclo ímpar",
+      "Descartar um vértice de corte"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: an identity layer",
-    "section": "Worked: an identity layer",
+    "label": "Resolvido: uma camada identidade",
+    "section": "Exemplo resolvido: uma camada identidade",
     "subgoals": [
-      "Multiply weights by the input",
-      "Add the bias vector",
-      "Apply the activation"
+      "Multiplicar os pesos pela entrada",
+      "Somar o vetor de viés",
+      "Aplicar a ativação"
     ]
   },
   {
-    "label": "Worked: a ReLU layer",
-    "section": "Worked: a ReLU layer",
+    "label": "Resolvido: uma camada ReLU",
+    "section": "Exemplo resolvido: uma camada ReLU",
     "subgoals": [
-      "Compute the affine map z",
-      "Threshold negatives with ReLU",
-      "Feed the output to the next layer"
+      "Calcular a transformação afim z",
+      "Zerar os negativos com a ReLU",
+      "Enviar a saída para a próxima camada"
     ]
   },
   {
-    "label": "Before backpropagation",
-    "section": "Before backpropagation",
+    "label": "Antes da retropropagação",
+    "section": "Antes da retropropagação",
     "subgoals": [
-      "Finish the forward pass to get loss",
-      "Order forward before backward",
-      "Hand predictions to the loss"
+      "Concluir a passagem direta para obter a perda",
+      "Ordenar a passagem direta antes da reversa",
+      "Entregar as previsões à função de perda"
     ]
   }
 ]

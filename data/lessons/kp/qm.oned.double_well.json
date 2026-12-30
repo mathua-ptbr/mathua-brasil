@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two-state tunneling Hamiltonian and level splitting",
-    "section": "Two-state tunneling Hamiltonian and level splitting",
+    "label": "Hamiltoniano de tunelamento de dois estados e desdobramento de níveis",
+    "section": "Hamiltoniano de tunelamento de dois estados e desdobramento de níveis",
     "subgoals": [
-      "Compute symmetric ground energy E_+ = E_0 - Delta/2 and antisymmetric excited energy E_- = E_0 + Delta/2",
-      "Determine tunnel splitting Delta from the off-diagonal coupling matrix element -Delta/2",
-      "Explain why the nodeless symmetric state |+> always lies lower in energy than |->"
+      "Calcular a energia simétrica do estado fundamental E_+ = E_0 - Delta/2 e a energia antissimétrica do estado excitado E_- = E_0 + Delta/2",
+      "Determinar o desdobramento de tunelamento Delta a partir do elemento de matriz de acoplamento fora da diagonal -Delta/2",
+      "Explicar por que o estado simétrico sem nós |+> sempre tem energia menor que |->"
     ]
   },
   {
-    "label": "Coherent left-right tunneling oscillations",
-    "section": "Coherent left-right tunneling oscillations",
+    "label": "Oscilações coerentes de tunelamento esquerda-direita",
+    "section": "Oscilações coerentes de tunelamento esquerda-direita",
     "subgoals": [
-      "Evaluate left-well probability P_L(t) = cos^2(Delta t / (2 hbar)) and right-well probability P_R(t) = sin^2(Delta t / (2 hbar))",
-      "Compute left-to-right flip time t_flip = pi hbar / Delta and full revival period T_tun = 2 pi hbar / Delta",
-      "Calculate radiative transition frequency f = Delta / h between the split doublet levels"
+      "Calcular a probabilidade no poço esquerdo P_L(t) = cos^2(Delta t / (2 hbar)) e a probabilidade no poço direito P_R(t) = sin^2(Delta t / (2 hbar))",
+      "Calcular o tempo de inversão esquerda-direita t_flip = pi hbar / Delta e o período completo de revival T_tun = 2 pi hbar / Delta",
+      "Calcular a frequência de transição radiativa f = Delta / h entre os níveis desdobrados do dubleto"
     ]
   },
   {
-    "label": "Asymmetric double wells and detuned mixing",
-    "section": "Asymmetric double wells and detuned mixing",
+    "label": "Poços duplos assimétricos e mistura com dessintonia",
+    "section": "Poços duplos assimétricos e mistura com dessintonia",
     "subgoals": [
-      "Compute avoided-crossing energy splitting sqrt(delta^2 + Delta^2) for a biased double well",
-      "Calculate maximum tunneling transfer probability P_R,max = Delta^2 / (delta^2 + Delta^2) under detuning delta",
-      "Analyze suppression of tunneling when energy bias |delta| greatly exceeds tunnel coupling Delta"
+      "Calcular o desdobramento de energia no cruzamento evitado sqrt(delta^2 + Delta^2) para um poço duplo com viés",
+      "Calcular a probabilidade máxima de transferência por tunelamento P_R,max = Delta^2 / (delta^2 + Delta^2) sob dessintonia delta",
+      "Analisar a supressão do tunelamento quando o viés de energia |delta| excede muito o acoplamento de tunelamento Delta"
     ]
   }
 ]

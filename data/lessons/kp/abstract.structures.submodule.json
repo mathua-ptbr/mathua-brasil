@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed under addition and scaling",
-    "section": "Closed under addition and scaling",
+    "label": "Fechado sob adição e multiplicação por escalar",
+    "section": "Fechado sob adição e multiplicação por escalar",
     "subgoals": [
-      "Check the additive subgroup axioms",
-      "Check rn stays in N",
-      "Specialize to vector spaces and abelian groups"
+      "Verificar os axiomas do subgrupo aditivo",
+      "Verificar que rn permanece em N",
+      "Particularizar para espaços vetoriais e grupos abelianos"
     ]
   },
   {
-    "label": "Worked: submodules of Z_6",
-    "section": "Worked: submodules of Z_6",
+    "label": "Resolvido: submódulos de Z_6",
+    "section": "Resolvido: submódulos de Z_6",
     "subgoals": [
-      "List the subgroups by order",
-      "Verify closure under integers",
-      "Include the trivial and full submodules"
+      "Listar os subgrupos por ordem",
+      "Verificar o fechamento sob inteiros",
+      "Incluir os submódulos trivial e total"
     ]
   },
   {
-    "label": "Quotients of modules",
-    "section": "Quotients of modules",
+    "label": "Quocientes de módulos",
+    "section": "Quocientes de módulos",
     "subgoals": [
-      "Form the cosets m + N",
-      "Check the operations are well defined",
-      "Identify the kernel as N"
+      "Formar as classes laterais m + N",
+      "Verificar que as operações estão bem definidas",
+      "Identificar o núcleo como N"
     ]
   }
 ]

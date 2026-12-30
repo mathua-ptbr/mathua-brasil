@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Gaussian Integers",
-    "section": "The Gaussian Integers",
+    "label": "Os inteiros gaussianos",
+    "section": "Os Inteiros Gaussianos",
     "subgoals": [
-      "Add and multiply Gaussian integers",
-      "Apply the gaussian integers to a concrete example"
+      "Somar e multiplicar inteiros gaussianos",
+      "Aplicar os inteiros gaussianos a um exemplo concreto"
     ]
   },
   {
-    "label": "Norm and Units",
-    "section": "Norm and Units",
+    "label": "Norma e unidades",
+    "section": "Norma e Unidades",
     "subgoals": [
-      "Compute a Gaussian norm and identify units",
-      "Apply norm and units to a concrete example"
+      "Calcular uma norma gaussiana e identificar unidades",
+      "Aplicar norma e unidades a um exemplo concreto"
     ]
   },
   {
-    "label": "Arithmetic in the Plane",
-    "section": "Arithmetic in the Plane",
+    "label": "Aritmética no plano",
+    "section": "Aritmética no Plano",
     "subgoals": [
-      "Interpret multiplication as a planar transformation",
-      "Apply arithmetic in the plane to a concrete example"
+      "Interpretar a multiplicação como uma transformação no plano",
+      "Aplicar a aritmética no plano a um exemplo concreto"
     ]
   }
 ]

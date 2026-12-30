@@ -1,29 +1,29 @@
 [
   {
-    "label": "What the theorem promises",
-    "section": "What the theorem promises",
+    "label": "O que o teorema promete",
+    "section": "O que o teorema garante",
     "subgoals": [
-      "Require continuity on the whole interval",
-      "Read a sign change as a root",
-      "Separate existence from location"
+      "Exigir continuidade em todo o intervalo",
+      "Interpretar uma mudança de sinal como uma raiz",
+      "Separar existência de localização"
     ]
   },
   {
-    "label": "Turning the theorem into arithmetic",
-    "section": "Turning the theorem into arithmetic",
+    "label": "Transformando o teorema em aritmética",
+    "section": "Transformando o teorema em aritmética",
     "subgoals": [
-      "Evaluate the function at the endpoints",
-      "Solve for the crossing value",
-      "Check the crossing lies in the interval"
+      "Calcular o valor da função nos extremos",
+      "Resolver para o valor de cruzamento",
+      "Verificar se o cruzamento está no intervalo"
     ]
   },
   {
-    "label": "Bracketing and the practical use",
-    "section": "Bracketing and the practical use",
+    "label": "Bracket e o uso prático",
+    "section": "Bracketamento e o uso prático",
     "subgoals": [
-      "Start from a sign change",
-      "Halve the bracket and keep the change",
-      "Remember uniqueness is not promised"
+      "Começar de uma mudança de sinal",
+      "Dividir o intervalo pela metade e manter a mudança",
+      "Lembrar que a unicidade não é garantida"
     ]
   }
 ]

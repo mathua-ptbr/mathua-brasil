@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distributed representations",
-    "section": "Distributed representations",
+    "label": "Representações distribuídas",
+    "section": "Representações distribuídas",
     "subgoals": [
-      "Explain the main idea of distributed representations",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal das representações distribuídas",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Context windows",
-    "section": "Context windows",
+    "label": "Janelas de contexto",
+    "section": "Janelas de contexto",
     "subgoals": [
-      "Explain the main idea of context windows",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal das janelas de contexto",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Using embeddings",
-    "section": "Using embeddings",
+    "label": "Uso de embeddings",
+    "section": "Usando embeddings",
     "subgoals": [
-      "Explain the main idea of using embeddings",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal do uso de embeddings",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

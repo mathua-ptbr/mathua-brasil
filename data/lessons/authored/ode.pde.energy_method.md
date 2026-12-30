@@ -1,19 +1,19 @@
-# Energy methods for parabolic equations
+# Métodos de energia para equações parabólicas
 
-Multiplying a parabolic equation by its own solution and integrating by parts produces an energy that cannot increase. The estimate is the standard proof that the heat equation smooths data and forgets its initial condition.
+Multiplicar uma equação parabólica pela sua própria solução e integrar por partes produz uma energia que não pode aumentar. A estimativa é a prova padrão de que a equação do calor suaviza os dados e esquece sua condição inicial.
 
-## Multiply and integrate
+## Multiplicar e integrar
 
-For u_t = u_xx, multiply by u and integrate over the domain. The product u u_t is half the time derivative of u squared, and u u_xx is a divergence minus the square of the gradient.
+Para u_t = u_xx, multiplique por u e integre sobre o domínio. O produto u u_t é metade da derivada temporal de u ao quadrado, e u u_xx é um divergente menos o quadrado do gradiente.
 
-## Boundary terms
+## Termos de fronteira
 
-A Dirichlet condition makes the boundary term vanish because the solution is fixed there. A Neumann condition makes the normal derivative vanish. Either way the boundary contributes no positive term, which is what turns the identity into an inequality.
+Uma condição de Dirichlet faz o termo de fronteira se anular porque a solução é fixada ali. Uma condição de Neumann faz a derivada normal se anular. De qualquer forma, a fronteira não contribui com nenhum termo positivo, o que transforma a identidade em uma inequação.
 
-## The decay estimate
+## A estimativa de decaimento
 
-The energy decreases at a rate equal to the Dirichlet integral of the gradient. A Poincare inequality bounds that integral below by a constant times the energy, so the energy decays exponentially and the solution is unique.
+A energia decresce a uma taxa igual à integral de Dirichlet do gradiente. Uma desigualdade de Poincaré limita essa integral inferiormente por uma constante vezes a energia, de modo que a energia decai exponencialmente e a solução é única.
 
-To check your understanding, multiply the equation by the solution, apply the divergence theorem and apply the Poincare inequality.
+Para verificar seu entendimento, multiplique a equação pela solução, aplique o teorema da divergência e aplique a desigualdade de Poincaré.
 
-The energy identity turns a partial differential equation into an inequality about one scalar, and the inequality is usually enough to prove uniqueness.
+A identidade de energia transforma uma equação diferencial parcial em uma inequação sobre um único escalar, e a inequação geralmente é suficiente para provar a unicidade.

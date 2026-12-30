@@ -1,29 +1,29 @@
 [
   {
-    "label": "Update the approximation",
-    "section": "Updating the inverse Hessian",
+    "label": "Atualizar a aproximação",
+    "section": "Atualizando a inversa da matriz hessiana",
     "subgoals": [
-      "form the step and gradient change",
-      "compute the two denominators",
-      "add the rank-two correction"
+      "formar a variação do passo e do gradiente",
+      "calcular os dois denominadores",
+      "adicionar a correção de posto dois"
     ]
   },
   {
-    "label": "Check the secant condition",
-    "section": "Testing the secant condition",
+    "label": "Verificar a condição secante",
+    "section": "Testando a condição da secante",
     "subgoals": [
-      "multiply the new matrix by y",
-      "compare with s",
-      "treat a mismatch as an arithmetic error"
+      "multiplicar a nova matriz por y",
+      "comparar com s",
+      "tratar uma discrepância como erro aritmético"
     ]
   },
   {
-    "label": "Apply the update cheaply",
-    "section": "Applying a rank-two update",
+    "label": "Aplicar a atualização de forma econômica",
+    "section": "Aplicando uma atualização de posto dois",
     "subgoals": [
-      "work with vectors and inner products",
-      "avoid factorizing the matrix",
-      "preserve symmetry and definiteness"
+      "trabalhar com vetores e produtos internos",
+      "evitar fatorar a matriz",
+      "preservar a simetria e a definição positiva"
     ]
   }
 ]

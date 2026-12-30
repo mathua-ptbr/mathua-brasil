@@ -1,19 +1,19 @@
-# The Hamilton-Jacobi-Bellman equation
+# A equação de Hamilton-Jacobi-Bellman
 
-Dynamic programming defines a value function as the best remaining cost from a state and time. The Hamilton-Jacobi-Bellman equation is the partial differential equation that the value function satisfies.
+A programação dinâmica define uma função valor como o melhor custo restante a partir de um estado e um instante. A equação de Hamilton-Jacobi-Bellman é a equação diferencial parcial que a função valor satisfaz.
 
-## The value function
+## A função valor
 
-The value function records the optimal cost to the horizon from every state and time. Its gradient with respect to the state is the costate, so the value function encodes the whole family of optimal trajectories at once.
+A função valor registra o custo ótimo até o horizonte a partir de cada estado e instante. Seu gradiente em relação ao estado é o costado, de modo que a função valor codifica toda a família de trajetórias ótimas de uma só vez.
 
-## The equation
+## A equação
 
-The equation sets the time derivative of the value plus the minimum over the control of the Hamiltonian to zero, with a terminal condition at the horizon. The minimum is taken pointwise, exactly as in the Hamiltonian formulation.
+A equação iguala a zero a derivada temporal do valor mais o mínimo, sobre o controle, do hamiltoniano, com uma condição terminal no horizonte. O mínimo é tomado ponto a ponto, exatamente como na formulação hamiltoniana.
 
-## Why it is hard
+## Por que é difícil
 
-The equation lives in the state space, which grows with the dimension, and its solution needs a grid or a parametric approximation. Curse of dimensionality is the reason direct methods often beat dynamic programming in practice.
+A equação vive no espaço de estados, que cresce com a dimensão, e sua solução exige uma malha ou uma aproximação paramétrica. A maldição da dimensionalidade é a razão pela qual os métodos diretos frequentemente superam a programação dinâmica na prática.
 
-To check your understanding, record the remaining cost, differentiate in time and face state-space growth.
+Para verificar sua compreensão, registre o custo restante, derive em relação ao tempo e enfrente o crescimento do espaço de estados.
 
-The Bellman equation is exact and global, and its cost is the state-space grid that makes it impractical above a few dimensions.
+A equação de Bellman é exata e global, e seu custo é a malha do espaço de estados que a torna impraticável acima de algumas dimensões.

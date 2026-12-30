@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Sparse tables and O(1) idempotent RMQ: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Tabelas esparsas e RMQ idempotente em O(1): definições e notação",
     "subgoals": [
-      "State the definitions and notation for Sparse tables and O(1) idempotent RMQ",
-      "Identify the variables, constraints and hypotheses in Sparse tables and O(1) idempotent RMQ",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para tabelas esparsas e RMQ idempotente em O(1)",
+      "Identificar as variáveis, restrições e hipóteses em tabelas esparsas e RMQ idempotente em O(1)",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Sparse tables and O(1) idempotent RMQ: core result",
+    "label": "Resultado central",
+    "section": "Tabelas esparsas e RMQ idempotente em O(1): resultado central",
     "subgoals": [
-      "Explain the central statement for Sparse tables and O(1) idempotent RMQ in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para tabelas esparsas e RMQ idempotente em O(1) em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Sparse tables and O(1) idempotent RMQ: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Tabelas esparsas e RMQ idempotente em O(1): padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Sparse tables and O(1) idempotent RMQ",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para tabelas esparsas e RMQ idempotente em O(1)",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

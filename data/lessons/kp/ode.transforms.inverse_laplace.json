@@ -1,29 +1,29 @@
 [
   {
-    "label": "Match a transform pair",
-    "section": "Match a transform pair",
+    "label": "Reconhecer um par de transformadas",
+    "section": "Reconhecer um par de transformadas",
     "subgoals": [
-      "State the governing relation for inverse laplace transforms",
-      "Identify the quantities in the match a transform pair step",
-      "Carry out the match a transform pair computation"
+      "Enunciar a relação que rege as transformadas inversas de Laplace",
+      "Identificar as grandezas na etapa de reconhecer um par de transformadas",
+      "Executar o cálculo de reconhecer um par de transformadas"
     ]
   },
   {
-    "label": "Invert a linear combination",
-    "section": "Invert a linear combination",
+    "label": "Inverter uma combinação linear",
+    "section": "Inverter uma combinação linear",
     "subgoals": [
-      "State the governing relation for inverse laplace transforms",
-      "Identify the quantities in the invert a linear combination step",
-      "Carry out the invert a linear combination computation"
+      "Enunciar a relação que rege as transformadas inversas de Laplace",
+      "Identificar as grandezas na etapa de inverter uma combinação linear",
+      "Executar o cálculo de inverter uma combinação linear"
     ]
   },
   {
-    "label": "Invert a shifted transform",
-    "section": "Invert a shifted transform",
+    "label": "Inverter uma transformada deslocada",
+    "section": "Inverter uma transformada deslocada",
     "subgoals": [
-      "State the governing relation for inverse laplace transforms",
-      "Identify the quantities in the invert a shifted transform step",
-      "Carry out the invert a shifted transform computation"
+      "Enunciar a relação que rege as transformadas inversas de Laplace",
+      "Identificar as grandezas na etapa de inverter uma transformada deslocada",
+      "Executar o cálculo de inverter uma transformada deslocada"
     ]
   }
 ]

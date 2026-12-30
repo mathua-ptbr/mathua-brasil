@@ -1,37 +1,37 @@
-# Maclaurin series
+# Séries de Maclaurin
 
-## Taylor series centred at zero
-
-
-
-A Maclaurin series is a Taylor series with centre zero.
-
-Write the coefficients as derivatives at zero divided by factorials.
-
-The radius of convergence is inherited from the Taylor expansion.
-
-A Maclaurin series is useful because every coefficient is read from the behaviour of the function at a single point. When the derivatives at zero are simple, the expansion can be written down directly.
-
-## Standard Maclaurin series
+## Séries de Taylor centradas em zero
 
 
 
-The exponential function expands with reciprocal factorial coefficients.
+Uma série de Maclaurin é uma série de Taylor com centro em zero.
 
-Sine and cosine alternate signs and use odd or even powers.
+Escreva os coeficientes como derivadas em zero divididas por fatoriais.
 
-The geometric series is the simplest Maclaurin series.
+O raio de convergência é herdado da expansão de Taylor.
 
-These standard expansions are worth memorising because they are the building blocks for more complicated functions. Substitution and algebraic manipulation extend them without recomputing derivatives.
+Uma série de Maclaurin é útil porque cada coeficiente é lido a partir do comportamento da função em um único ponto. Quando as derivadas em zero são simples, a expansão pode ser escrita diretamente.
 
-## Building new series
+## Séries de Maclaurin usuais
 
 
 
-Substitute a multiple of x into a known series.
+A função exponencial se expande com coeficientes de fatorial inverso.
 
-Integrate or differentiate a series term by term inside its radius.
+Seno e cosseno alternam sinais e usam potências ímpares ou pares.
 
-Check the interval of convergence after the operation.
+A série geométrica é a série de Maclaurin mais simples.
 
-After changing a series, state the new radius and check the endpoints separately. A series that is valid inside an interval may fail at one or both ends.
+Vale a pena memorizar essas expansões usuais, pois são os blocos de construção para funções mais complicadas. A substituição e a manipulação algébrica as estendem sem recalcular derivadas.
+
+## Construindo novas séries
+
+
+
+Substitua um múltiplo de x em uma série conhecida.
+
+Integre ou derive uma série termo a termo dentro de seu raio.
+
+Verifique o intervalo de convergência após a operação.
+
+Depois de alterar uma série, declare o novo raio e verifique os extremos separadamente. Uma série que é válida dentro de um intervalo pode falhar em uma ou ambas as extremidades.

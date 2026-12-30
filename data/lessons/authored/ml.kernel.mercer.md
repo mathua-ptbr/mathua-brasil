@@ -1,21 +1,21 @@
-# Mercer's theorem
+# Teorema de Mercer
 
-Mercer's theorem turns a continuous positive semidefinite kernel into an inner product in a feature space. The eigenfunctions of the integral operator supply the coordinates.
+O teorema de Mercer transforma um núcleo contínuo positivo semidefinido em um produto interno em um espaço de características. As autofunções do operador integral fornecem as coordenadas.
 
-## The integral operator
+## O operador integral
 
-The kernel defines an operator that maps a function to a weighted integral against the kernel. Positive semidefiniteness makes its eigenvalues non-negative.
+O núcleo define um operador que mapeia uma função para uma integral ponderada em relação ao núcleo. A positividade semidefinida faz com que seus autovalores sejam não negativos.
 
-## The expansion
+## A expansão
 
-The kernel equals a sum of eigenvalue-weighted eigenfunction products. Truncating the sum gives a finite approximation.
+O núcleo é igual a uma soma de produtos de autofunções ponderados por autovalores. Truncar a soma fornece uma aproximação finita.
 
-## The consequence
+## A consequência
 
-Every valid kernel is an inner product in some space. That is the licence behind the kernel trick.
+Todo núcleo válido é um produto interno em algum espaço. Essa é a licença por trás do truque do kernel.
 
-To check your understanding, define the operator, write the sum and state the inner product.
+Para verificar sua compreensão, defina o operador, escreva a soma e declare o produto interno.
 
-Mercer's theorem is the bridge from a kernel function to a feature space.
+O teorema de Mercer é a ponte de uma função de núcleo para um espaço de características.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

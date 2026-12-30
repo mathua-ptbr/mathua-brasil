@@ -1,29 +1,29 @@
 [
   {
-    "label": "Aggregate stop-loss recovery for exponential aggregate",
-    "section": "Aggregate stop-loss recovery for exponential aggregate",
+    "label": "Recuperação de stop-loss agregado para agregado exponencial",
+    "section": "Recuperação de stop-loss agregado para agregado exponencial",
     "subgoals": [
-      "Compute exponential stop-loss premium $\\mu e^{-A/\\mu}$",
-      "Interpret attachment $A$ relative to aggregate mean $\\mu$",
-      "Explain why stop-loss protects against aggregate variability"
+      "Calcular o prêmio de stop-loss exponencial $\\mu e^{-A/\\mu}$",
+      "Interpretar o ponto de retenção $A$ em relação à média agregada $\\mu$",
+      "Explicar por que o stop-loss protege contra a variabilidade agregada"
     ]
   },
   {
-    "label": "Limited expected value from a stop-loss premium",
-    "section": "Limited expected value from a stop-loss premium",
+    "label": "Valor esperado limitado a partir de um prêmio de stop-loss",
+    "section": "Valor esperado limitado a partir de um prêmio de stop-loss",
     "subgoals": [
-      "Derive and apply $\\mathrm{E}[(S-A)_+]=\\mathrm{E}[S]-\\mathrm{E}[S\\wedge A]$",
-      "Recover limited expected value from mean and stop-loss premium",
-      "Identify when infinite means invalidate the identity"
+      "Deduzir e aplicar $\\mathrm{E}[(S-A)_+]=\\mathrm{E}[S]-\\mathrm{E}[S\\wedge A]$",
+      "Recuperar o valor esperado limitado a partir da média e do prêmio de stop-loss",
+      "Identificar quando médias infinitas invalidam a identidade"
     ]
   },
   {
-    "label": "Stop-loss recovery on a two-point aggregate loss",
-    "section": "Stop-loss recovery on a two-point aggregate loss",
+    "label": "Recuperação de stop-loss em uma perda agregada de dois pontos",
+    "section": "Recuperação de stop-loss em uma perda agregada de dois pontos",
     "subgoals": [
-      "Evaluate two-point stop-loss premium $(1-p_0)(L-A)$",
-      "Check boundary cases $A<L$ and $A\\ge L$",
-      "Relate upper-tail probability and excess amount in the two-point model"
+      "Calcular o prêmio de stop-loss de dois pontos $(1-p_0)(L-A)$",
+      "Verificar os casos limites $A<L$ e $A\\ge L$",
+      "Relacionar a probabilidade da cauda superior e o valor excedente no modelo de dois pontos"
     ]
   }
 ]

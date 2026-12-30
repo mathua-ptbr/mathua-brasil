@@ -1,37 +1,37 @@
-# Estimating the sum of a series
+# Estimando a soma de uma série
 
-## The alternating remainder
-
-
-
-For an alternating series the remainder is bounded by the next term.
-
-The bound is tight enough for numerical estimates.
-
-Stop when the next term falls below the requested accuracy.
-
-The next term is a convenient error bound because the alternating signs force the true sum to lie between consecutive partial sums. The estimate is therefore both simple and reliable.
-
-## The integral remainder
+## O resto alternado
 
 
 
-The integral test gives upper and lower bounds for a sum.
+Para uma série alternada, o resto é limitado pelo termo seguinte.
 
-The remainder lies between two adjacent integrals.
+A cota é suficientemente justa para estimativas numéricas.
 
-The bounds improve as the terms decrease faster.
+Pare quando o termo seguinte ficar abaixo da precisão solicitada.
 
-The integral test converts a discrete tail into an area that can be computed. The upper and lower bounds differ by the first omitted term, so the interval shrinks as N grows.
+O termo seguinte é uma cota de erro conveniente porque os sinais alternados forçam a soma verdadeira a ficar entre somas parciais consecutivas. A estimativa é, portanto, simples e confiável.
 
-## Choosing enough terms
+## O resto integral
 
 
 
-Decide the accuracy first.
+O teste da integral fornece cotas superior e inferior para uma soma.
 
-Use the remainder bound to solve for the number of terms.
+O resto fica entre duas integrais adjacentes.
 
-Report the estimate with its error bound.
+As cotas melhoram à medida que os termos decrescem mais rapidamente.
 
-Accuracy requirements determine how many terms are needed, not the other way round. Report the bound alongside the estimate so the reader knows how much to trust the digits.
+O teste da integral converte uma cauda discreta em uma área que pode ser calculada. As cotas superior e inferior diferem pelo primeiro termo omitido, de modo que o intervalo encolhe à medida que N cresce.
+
+## Escolhendo termos suficientes
+
+
+
+Decida primeiro a precisão.
+
+Use a cota do resto para resolver o número de termos.
+
+Relate a estimativa com sua cota de erro.
+
+Os requisitos de precisão determinam quantos termos são necessários, e não o contrário. Relate a cota junto com a estimativa para que o leitor saiba o quanto confiar nos dígitos.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal endpoints",
-    "section": "Equal endpoints",
+    "label": "Extremos iguais",
+    "section": "Extremos iguais",
     "subgoals": [
-      "Check continuity on the closed interval",
-      "Check differentiability inside",
-      "Note the equal endpoint values"
+      "Verificar a continuidade no intervalo fechado",
+      "Verificar a diferenciabilidade no interior",
+      "Observar os valores iguais nos extremos"
     ]
   },
   {
-    "label": "The interior critical point",
-    "section": "The interior critical point",
+    "label": "O ponto crítico interior",
+    "section": "O ponto crítico interior",
     "subgoals": [
-      "Find the critical point of a quadratic",
-      "Use Fermat's theorem",
-      "Compute the point for given roots"
+      "Encontrar o ponto crítico de uma função quadrática",
+      "Usar o teorema de Fermat",
+      "Calcular o ponto para raízes dadas"
     ]
   },
   {
-    "label": "Proving the mean value theorem",
-    "section": "Proving the mean value theorem",
+    "label": "Demonstração do teorema do valor médio",
+    "section": "Demonstração do teorema do valor médio",
     "subgoals": [
-      "Subtract the chord from the function",
-      "Apply Rolle's theorem",
-      "Recover the mean value statement"
+      "Subtrair a corda da função",
+      "Aplicar o teorema de Rolle",
+      "Recuperar o enunciado do valor médio"
     ]
   }
 ]

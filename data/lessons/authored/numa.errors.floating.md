@@ -1,21 +1,21 @@
-# Floating-point representation error
+# Erro de representação em ponto flutuante
 
-A computer stores numbers in a fixed number of binary digits. Most decimal fractions cannot be represented exactly in that format, so every stored value may already carry a small error before any arithmetic begins. Understanding that error is the first step in trusting a numerical result.
+Um computador armazena números em uma quantidade fixa de dígitos binários. A maioria das frações decimais não pode ser representada exatamente nesse formato, então todo valor armazenado pode já carregar um pequeno erro antes mesmo de qualquer aritmética começar. Compreender esse erro é o primeiro passo para confiar em um resultado numérico.
 
-## Numbers a machine can hold
+## Números que uma máquina consegue armazenar
 
-Floating-point numbers are written as a sign, a significand and an exponent. The significand has a fixed number of bits, so only finitely many values exist in any interval. The gap between neighbouring values is the machine epsilon at that scale.
+Números em ponto flutuante são escritos como um sinal, um significando e um expoente. O significando tem uma quantidade fixa de bits, então existem apenas finitamente muitos valores em qualquer intervalo. A distância entre valores vizinhos é o épsilon de máquina naquela escala.
 
-A number such as 0.1 has no finite binary expansion, just as \(1/3\) has no finite decimal expansion. The stored value is the nearest representable number, and the difference is the representation error. It is small, but it is not zero.
+Um número como 0,1 não tem expansão binária finita, assim como \(1/3\) não tem expansão decimal finita. O valor armazenado é o número representável mais próximo, e a diferença é o erro de representação. Ele é pequeno, mas não é zero.
 
-## Absolute and relative error
+## Erro absoluto e relativo
 
-Absolute error is the size of the difference: \(|\hat x-x|\). Relative error divides by the true value: \(|\hat x-x|/|x|\). Relative error is usually the more informative measure because it accounts for scale.
+O erro absoluto é o tamanho da diferença: \(|\hat x-x|\). O erro relativo divide pelo valor verdadeiro: \(|\hat x-x|/|x|\). O erro relativo costuma ser a medida mais informativa porque leva em conta a escala.
 
-An absolute error of 0.01 is serious for a length of 0.05 and negligible for a length of 1000. The relative error says which case you are in. Percent error is relative error multiplied by one hundred.
+Um erro absoluto de 0,01 é grave para um comprimento de 0,05 e desprezível para um comprimento de 1000. O erro relativo diz em qual caso você está. O erro percentual é o erro relativo multiplicado por cem.
 
-## Significant digits
+## Algarismos significativos
 
-The number of correct significant digits is roughly the negative logarithm of the relative error. A relative error of \(10^{-3}\) leaves about three correct digits. Rounding to a stated number of significant figures keeps the leading digits and replaces the rest with zeros.
+O número de algarismos significativos corretos é aproximadamente o logaritmo negativo do erro relativo. Um erro relativo de \(10^{-3}\) deixa cerca de três algarismos corretos. Arredondar para uma quantidade declarada de algarismos significativos mantém os algarismos iniciais e substitui o restante por zeros.
 
-Significant figures count from the first nonzero digit, not from the decimal point. Trailing zeros after the decimal point are significant; leading zeros are not. Reporting more digits than the error justifies suggests a precision the computation does not have.
+Os algarismos significativos contam a partir do primeiro dígito diferente de zero, não a partir da vírgula decimal. Zeros à direita depois da vírgula decimal são significativos; zeros à esquerda não são. Relatar mais algarismos do que o erro justifica sugere uma precisão que o cálculo não possui.

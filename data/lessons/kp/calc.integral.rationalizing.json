@@ -1,26 +1,26 @@
 [
   {
-    "label": "Roots in the integrand",
-    "section": "Roots in the integrand",
+    "label": "Raízes no integrando",
+    "section": "Raízes no integrando",
     "subgoals": [
-      "A single square root can be removed by substitution.",
-      "Set the root equal to a new variable and solve for x."
+      "Uma única raiz quadrada pode ser eliminada por substituição.",
+      "Iguale a raiz a uma nova variável e resolva para x."
     ]
   },
   {
-    "label": "The rationalizing substitution",
-    "section": "The rationalizing substitution",
+    "label": "A substituição racionalizante",
+    "section": "A substituição racionalizante",
     "subgoals": [
-      "Higher roots require the corresponding power substitution.",
-      "The integrand becomes rational in the new variable."
+      "Raízes de ordem superior exigem a substituição de potência correspondente.",
+      "O integrando torna-se racional na nova variável."
     ]
   },
   {
-    "label": "Back-substituting",
-    "section": "Back-substituting",
+    "label": "Substituição de volta",
+    "section": "Substituição inversa",
     "subgoals": [
-      "Express the antiderivative in the new variable first.",
-      "Replace the new variable with the original root."
+      "Expresse primeiro a primitiva na nova variável.",
+      "Substitua a nova variável pela raiz original."
     ]
   }
 ]

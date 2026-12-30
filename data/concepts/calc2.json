@@ -1,7 +1,7 @@
 [
   {
     "id": "calc.integral.substitution",
-    "label": "U-substitution",
+    "label": "Substituição simples",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "expression",
@@ -16,7 +16,7 @@
   },
   {
     "id": "calc.integral.area_between",
-    "label": "Area between two curves",
+    "label": "Área entre duas curvas",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -31,7 +31,7 @@
   },
   {
     "id": "calc.integral.volume",
-    "label": "Volume of solids of revolution",
+    "label": "Volume de sólidos de revolução",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "expression",
@@ -46,7 +46,7 @@
   },
   {
     "id": "calc.integral.disc",
-    "label": "Disc method for volumes of revolution",
+    "label": "Método dos discos para volumes de revolução",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -60,7 +60,7 @@
   },
   {
     "id": "calc.integral.washer",
-    "label": "Washer method for volumes of revolution",
+    "label": "Método dos anéis para volumes de revolução",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -74,7 +74,7 @@
   },
   {
     "id": "calc.integral.shell",
-    "label": "Shell method for volumes of revolution",
+    "label": "Método das cascas cilíndricas para volumes de revolução",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -88,7 +88,7 @@
   },
   {
     "id": "calc.integral.parts",
-    "label": "Integration by parts",
+    "label": "Integração por partes",
     "domain": "calc2",
     "subdomain": "calculus.advanced",
     "grading_type": "expression",
@@ -103,7 +103,7 @@
   },
   {
     "id": "calc.integral.partial_fractions",
-    "label": "Integration by partial fractions",
+    "label": "Integração por frações parciais",
     "domain": "calc2",
     "subdomain": "calculus.advanced",
     "grading_type": "expression",
@@ -118,7 +118,7 @@
   },
   {
     "id": "calc.integral.improper",
-    "label": "Improper integrals",
+    "label": "Integrais impróprias",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -132,7 +132,7 @@
   },
   {
     "id": "calc.integral.trig_integrals",
-    "label": "Integrals of trigonometric functions",
+    "label": "Integrais de funções trigonométricas",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -146,7 +146,7 @@
   },
   {
     "id": "calc.integral.trig_substitution",
-    "label": "Trigonometric substitution for integrals",
+    "label": "Substituição trigonométrica para integrais",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -160,7 +160,7 @@
   },
   {
     "id": "calc.integral.weierstrass_sub",
-    "label": "Weierstrass substitution (tangent half-angle)",
+    "label": "Substituição de Weierstrass (tangente do meio ângulo)",
     "domain": "calc2",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -174,7 +174,7 @@
   },
   {
     "id": "calc.integral.numerical",
-    "label": "Numerical integration",
+    "label": "Integração numérica",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -188,7 +188,7 @@
   },
   {
     "id": "calc.integral.arc_length",
-    "label": "Arc length of a curve",
+    "label": "Comprimento de arco de uma curva",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -202,7 +202,7 @@
   },
   {
     "id": "calc.integral.exp_integral",
-    "label": "Integral of exponential functions",
+    "label": "Integral de funções exponenciais",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -216,7 +216,7 @@
   },
   {
     "id": "calc.seq.monotone",
-    "label": "Monotone sequences",
+    "label": "Sequências monótonas",
     "domain": "calc2",
     "subdomain": "calculus.sequences",
     "grading_type": "symbolic",
@@ -230,7 +230,7 @@
   },
   {
     "id": "calc.series.concept",
-    "label": "Series: definition and convergence",
+    "label": "Séries: definição e convergência",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -244,7 +244,7 @@
   },
   {
     "id": "calc.series.harmonic",
-    "label": "Harmonic series",
+    "label": "Série harmônica",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -258,7 +258,7 @@
   },
   {
     "id": "calc.series.positive_terms",
-    "label": "Series with positive terms",
+    "label": "Séries de termos positivos",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -272,7 +272,7 @@
   },
   {
     "id": "calc.series.integral_test",
-    "label": "Integral test for series convergence",
+    "label": "Teste da integral para convergência de séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -286,7 +286,7 @@
   },
   {
     "id": "calc.series.root_test",
-    "label": "Root test for series convergence",
+    "label": "Teste da raiz para convergência de séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -300,7 +300,7 @@
   },
   {
     "id": "calc.series.alternating",
-    "label": "Alternating series and Leibniz criterion",
+    "label": "Séries alternadas e critério de Leibniz",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -314,7 +314,7 @@
   },
   {
     "id": "calc.series.function_series",
-    "label": "Series of functions",
+    "label": "Séries de funções",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -328,7 +328,7 @@
   },
   {
     "id": "calc.series.power",
-    "label": "Power series",
+    "label": "Séries de potências",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -342,7 +342,7 @@
   },
   {
     "id": "calc.series.taylor",
-    "label": "Taylor series",
+    "label": "Série de Taylor",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -356,7 +356,7 @@
   },
   {
     "id": "calc.series.fourier",
-    "label": "Fourier series",
+    "label": "Série de Fourier",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -370,7 +370,7 @@
   },
   {
     "id": "calc.integral.net_change",
-    "label": "Net change theorem",
+    "label": "Teorema da variação líquida",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -384,7 +384,7 @@
   },
   {
     "id": "calc.integral.variable_limits",
-    "label": "Differentiation of integrals with variable limits",
+    "label": "Derivação de integrais com limites variáveis",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -398,7 +398,7 @@
   },
   {
     "id": "calc.integral.mvt",
-    "label": "Mean value theorem for integrals",
+    "label": "Teorema do valor médio para integrais",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -412,7 +412,7 @@
   },
   {
     "id": "calc.integral.work",
-    "label": "Work computed by integration",
+    "label": "Trabalho calculado por integração",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -426,7 +426,7 @@
   },
   {
     "id": "calc.integral.center_mass",
-    "label": "Center of mass by integration",
+    "label": "Centro de massa por integração",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -440,7 +440,7 @@
   },
   {
     "id": "calc.integral.surface_area",
-    "label": "Surface area of solids of revolution",
+    "label": "Área de superfície de sólidos de revolução",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -454,7 +454,7 @@
   },
   {
     "id": "calc.integral.trapezoid",
-    "label": "Trapezoidal rule for numerical integration",
+    "label": "Regra do trapézio para integração numérica",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -468,7 +468,7 @@
   },
   {
     "id": "calc.integral.simpson",
-    "label": "Simpson's rule for numerical integration",
+    "label": "Regra de Simpson para integração numérica",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -482,7 +482,7 @@
   },
   {
     "id": "calc.integral.improper_compare",
-    "label": "Comparison test for improper integrals",
+    "label": "Teste da comparação para integrais impróprias",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -496,7 +496,7 @@
   },
   {
     "id": "calc.integral.p_test",
-    "label": "p-integral test for improper integrals",
+    "label": "Teste da p-integral para integrais impróprias",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -510,7 +510,7 @@
   },
   {
     "id": "calc.series.ratio_test",
-    "label": "Ratio test for series convergence",
+    "label": "Teste da razão para convergência de séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -524,7 +524,7 @@
   },
   {
     "id": "calc.series.geometric",
-    "label": "Geometric series and its sum",
+    "label": "Série geométrica e sua soma",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -538,7 +538,7 @@
   },
   {
     "id": "calc.series.nth_term",
-    "label": "nth-term divergence test",
+    "label": "Teste da divergência pelo termo geral",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -552,7 +552,7 @@
   },
   {
     "id": "calc.series.telescoping",
-    "label": "Telescoping series",
+    "label": "Séries telescópicas",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -566,7 +566,7 @@
   },
   {
     "id": "calc.series.direct_compare",
-    "label": "Direct comparison test for series",
+    "label": "Teste da comparação direta para séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -580,7 +580,7 @@
   },
   {
     "id": "calc.series.limit_compare",
-    "label": "Limit comparison test for series",
+    "label": "Teste da comparação no limite para séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -594,7 +594,7 @@
   },
   {
     "id": "calc.series.absolute",
-    "label": "Absolute and conditional convergence",
+    "label": "Convergência absoluta e condicional",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -608,7 +608,7 @@
   },
   {
     "id": "calc.series.remainder",
-    "label": "Alternating series remainder estimate",
+    "label": "Estimativa do resto de séries alternadas",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -622,7 +622,7 @@
   },
   {
     "id": "calc.series.radius",
-    "label": "Radius and interval of convergence",
+    "label": "Raio e intervalo de convergência",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "symbolic",
@@ -636,7 +636,7 @@
   },
   {
     "id": "calc.seq.bounded",
-    "label": "Bounded sequences",
+    "label": "Sequências limitadas",
     "domain": "calc2",
     "subdomain": "calculus.sequences",
     "grading_type": "symbolic",
@@ -650,7 +650,7 @@
   },
   {
     "id": "calc.integral.convergence",
-    "label": "Convergence tests for improper integrals",
+    "label": "Testes de convergência para integrais impróprias",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -664,7 +664,7 @@
   },
   {
     "id": "calc.integral.irrational",
-    "label": "Integrals of irrational functions",
+    "label": "Integrais de funções irracionais",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -678,7 +678,7 @@
   },
   {
     "id": "calc.integral.strategy",
-    "label": "Integration strategies (method selection)",
+    "label": "Estratégias de integração (escolha do método)",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -692,7 +692,7 @@
   },
   {
     "id": "calc.integral.reduction",
-    "label": "Reduction formulas for integrals",
+    "label": "Fórmulas de redução para integrais",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -706,7 +706,7 @@
   },
   {
     "id": "calc.integral.hydrostatic",
-    "label": "Hydrostatic force",
+    "label": "Força hidrostática",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -721,7 +721,7 @@
   },
   {
     "id": "calc.integral.pappus",
-    "label": "Pappus's centroid theorem",
+    "label": "Teorema de Pappus para centroides",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "symbolic",
@@ -736,7 +736,7 @@
   },
   {
     "id": "calc.integral.moment_inertia",
-    "label": "Moment of inertia",
+    "label": "Momento de inércia",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -751,7 +751,7 @@
   },
   {
     "id": "calc.series.operations",
-    "label": "Operations on series",
+    "label": "Operações com séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -765,7 +765,7 @@
   },
   {
     "id": "calc.series.binomial",
-    "label": "The binomial series",
+    "label": "Série binomial",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -779,7 +779,7 @@
   },
   {
     "id": "calc.series.cauchy_product",
-    "label": "The Cauchy product",
+    "label": "Produto de Cauchy",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -793,7 +793,7 @@
   },
   {
     "id": "calc.series.p_series",
-    "label": "The p-series",
+    "label": "Série p",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -807,7 +807,7 @@
   },
   {
     "id": "calc.series.dirichlet_test",
-    "label": "Dirichlet's test",
+    "label": "Teste de Dirichlet",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -821,7 +821,7 @@
   },
   {
     "id": "calc.series.gamma",
-    "label": "The gamma function",
+    "label": "Função gama",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -835,7 +835,7 @@
   },
   {
     "id": "calc.integral.numerical_error",
-    "label": "Error bounds for numerical integration",
+    "label": "Cotas de erro para integração numérica",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -849,7 +849,7 @@
   },
   {
     "id": "calc.integral.beta",
-    "label": "The beta function",
+    "label": "A função beta",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -863,7 +863,7 @@
   },
   {
     "id": "calc.integral.consumer_surplus",
-    "label": "Consumer surplus",
+    "label": "Excedente do consumidor",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -877,7 +877,7 @@
   },
   {
     "id": "calc.integral.fourier_coefficients",
-    "label": "Fourier coefficients",
+    "label": "Coeficientes de Fourier",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -891,7 +891,7 @@
   },
   {
     "id": "calc.series.taylor_error",
-    "label": "Taylor remainder and error bounds",
+    "label": "Resto de Taylor e cotas de erro",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -906,7 +906,7 @@
   },
   {
     "id": "calc.series.termwise",
-    "label": "Termwise differentiation and integration",
+    "label": "Derivação e integração termo a termo",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -921,7 +921,7 @@
   },
   {
     "id": "calc.series.maclaurin",
-    "label": "Maclaurin series",
+    "label": "Série de Maclaurin",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -936,7 +936,7 @@
   },
   {
     "id": "calc.integral.inverse_trig",
-    "label": "Integrals yielding inverse trigonometric functions",
+    "label": "Integrais que resultam em funções trigonométricas inversas",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -951,7 +951,7 @@
   },
   {
     "id": "calc.integral.probability",
-    "label": "Probability from a density curve",
+    "label": "Probabilidade a partir de uma curva de densidade",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -966,7 +966,7 @@
   },
   {
     "id": "calc.series.estimate",
-    "label": "Estimating the sum of a series",
+    "label": "Estimativa da soma de uma série",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -982,7 +982,7 @@
   },
   {
     "id": "calc.integral.log",
-    "label": "Integrals involving logarithms",
+    "label": "Integrais envolvendo logaritmos",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -997,7 +997,7 @@
   },
   {
     "id": "calc.integral.rationalizing",
-    "label": "Rationalizing substitutions",
+    "label": "Substituições racionalizantes",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1012,7 +1012,7 @@
   },
   {
     "id": "calc.series.cauchy_condensation",
-    "label": "Cauchy condensation test",
+    "label": "Teste da condensação de Cauchy",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1026,7 +1026,7 @@
   },
   {
     "id": "calc.series.raabe",
-    "label": "Raabe's test",
+    "label": "Teste de Raabe",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "calc.series.bertrand",
-    "label": "Bertrand's test",
+    "label": "Teste de Bertrand",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "calc.series.kummer",
-    "label": "Kummer's test",
+    "label": "Teste de Kummer",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1068,7 +1068,7 @@
   },
   {
     "id": "calc.series.gauss",
-    "label": "Gauss's test",
+    "label": "Teste de Gauss",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1082,7 +1082,7 @@
   },
   {
     "id": "calc.series.abel",
-    "label": "Abel's test",
+    "label": "Teste de Abel",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "multiple_choice",
@@ -1096,7 +1096,7 @@
   },
   {
     "id": "calc.series.uniform_convergence",
-    "label": "Uniform convergence on a set",
+    "label": "Convergência uniforme em um conjunto",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "multiple_choice",
@@ -1110,7 +1110,7 @@
   },
   {
     "id": "calc.series.euler_transform",
-    "label": "Euler's transformation of series",
+    "label": "Transformação de séries de Euler",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1124,7 +1124,7 @@
   },
   {
     "id": "calc.series.power_integration",
-    "label": "Integrating power series",
+    "label": "Integração de séries de potências",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "calc.series.power_differentiation",
-    "label": "Differentiating power series",
+    "label": "Derivação de séries de potências",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1152,7 +1152,7 @@
   },
   {
     "id": "calc.series.lagrange_inversion",
-    "label": "Lagrange inversion",
+    "label": "Inversão de Lagrange",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1166,7 +1166,7 @@
   },
   {
     "id": "calc.integral.romberg",
-    "label": "Romberg extrapolation",
+    "label": "Extrapolação de Romberg",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1180,7 +1180,7 @@
   },
   {
     "id": "calc.integral.monte_carlo",
-    "label": "Monte Carlo quadrature",
+    "label": "Quadratura de Monte Carlo",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1194,7 +1194,7 @@
   },
   {
     "id": "calc.integral.gauss_legendre",
-    "label": "Gauss-Legendre quadrature",
+    "label": "Quadratura de Gauss-Legendre",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1208,7 +1208,7 @@
   },
   {
     "id": "calc.integral.fresnel",
-    "label": "Fresnel integrals",
+    "label": "Integrais de Fresnel",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1222,7 +1222,7 @@
   },
   {
     "id": "calc.integral.elliptic",
-    "label": "Elliptic integrals",
+    "label": "Integrais elípticas",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1236,7 +1236,7 @@
   },
   {
     "id": "calc.integral.wallis",
-    "label": "Wallis integrals",
+    "label": "Integrais de Wallis",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1250,7 +1250,7 @@
   },
   {
     "id": "calc.integral.centroid_curve",
-    "label": "Centroid of a curve",
+    "label": "Centroide de uma curva",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1264,7 +1264,7 @@
   },
   {
     "id": "calc.series.cesaro",
-    "label": "Cesaro summability",
+    "label": "Somatibilidade de Cesàro",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1279,7 +1279,7 @@
   },
   {
     "id": "calc.series.dirichlet_series",
-    "label": "Dirichlet series",
+    "label": "Série de Dirichlet",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1294,7 +1294,7 @@
   },
   {
     "id": "calc.series.abel_theorem",
-    "label": "Abel's theorem for power series",
+    "label": "Teorema de Abel para séries de potências",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1309,7 +1309,7 @@
   },
   {
     "id": "calc.series.asymptotic",
-    "label": "Asymptotic series",
+    "label": "Séries assintóticas",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "calc.series.euler_maclaurin",
-    "label": "The Euler-Maclaurin formula",
+    "label": "A fórmula de Euler-Maclaurin",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1339,7 +1339,7 @@
   },
   {
     "id": "calc.series.borel",
-    "label": "Borel summability",
+    "label": "Somatibilidade de Borel",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1354,7 +1354,7 @@
   },
   {
     "id": "calc.series.taubian",
-    "label": "Tauberian theorems",
+    "label": "Teoremas tauberianos",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "calc.series.lambert",
-    "label": "Lambert series",
+    "label": "Série de Lambert",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1384,7 +1384,7 @@
   },
   {
     "id": "calc.seq.limit",
-    "label": "Limit of a sequence",
+    "label": "Limite de uma sequência",
     "domain": "calc2",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -1399,7 +1399,7 @@
   },
   {
     "id": "calc.seq.subsequence",
-    "label": "Subsequences and the Bolzano-Weierstrass theorem",
+    "label": "Subsequências e o teorema de Bolzano-Weierstrass",
     "domain": "calc2",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -1414,7 +1414,7 @@
   },
   {
     "id": "calc.series.riemann_zeta",
-    "label": "The Riemann zeta function as a series",
+    "label": "A função zeta de Riemann como série",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1429,7 +1429,7 @@
   },
   {
     "id": "calc.series.eta",
-    "label": "The Dirichlet eta function",
+    "label": "A função eta de Dirichlet",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1444,7 +1444,7 @@
   },
   {
     "id": "calc.series.bernoulli",
-    "label": "Bernoulli numbers",
+    "label": "Números de Bernoulli",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1459,7 +1459,7 @@
   },
   {
     "id": "calc.series.double",
-    "label": "Convergence of double series",
+    "label": "Convergência de séries duplas",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1474,7 +1474,7 @@
   },
   {
     "id": "calc.series.stirling",
-    "label": "Stirling's approximation",
+    "label": "Aproximação de Stirling",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "calc.series.abel_summation",
-    "label": "Abel summation by parts",
+    "label": "Soma por partes de Abel",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1504,7 +1504,7 @@
   },
   {
     "id": "calc.series.power_uniqueness",
-    "label": "Uniqueness of power series coefficients",
+    "label": "Unicidade dos coeficientes de séries de potências",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1519,7 +1519,7 @@
   },
   {
     "id": "calc.series.grouping",
-    "label": "Grouping the terms of a series",
+    "label": "Agrupamento dos termos de uma série",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1534,7 +1534,7 @@
   },
   {
     "id": "calc.series.generating",
-    "label": "Ordinary generating functions as series",
+    "label": "Funções geradoras ordinárias como séries",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1549,7 +1549,7 @@
   },
   {
     "id": "calc.series.arithmetico_geometric",
-    "label": "Arithmetico-geometric series",
+    "label": "Série aritmético-geométrica",
     "domain": "calc2",
     "subdomain": "calculus.series",
     "grading_type": "numeric",
@@ -1564,7 +1564,7 @@
   },
   {
     "id": "calc.integral.cross_sections",
-    "label": "Volumes by known cross sections",
+    "label": "Volumes por seções transversais conhecidas",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1579,7 +1579,7 @@
   },
   {
     "id": "calc.integral.parametric_length",
-    "label": "Arc length of parametric curves",
+    "label": "Comprimento de arco de curvas paramétricas",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1593,7 +1593,7 @@
   },
   {
     "id": "calc.integral.parametric_area",
-    "label": "Area under a parametric curve",
+    "label": "Área sob uma curva paramétrica",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1608,7 +1608,7 @@
   },
   {
     "id": "calc.integral.beta_gamma",
-    "label": "The beta-gamma relation",
+    "label": "A relação beta-gama",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1623,7 +1623,7 @@
   },
   {
     "id": "calc.integral.unbounded",
-    "label": "Improper integrals with unbounded integrands",
+    "label": "Integrais impróprias com integrandos ilimitados",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1637,7 +1637,7 @@
   },
   {
     "id": "calc.integral.pumping",
-    "label": "Work by pumping a liquid",
+    "label": "Trabalho de bombeamento de um líquido",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1651,7 +1651,7 @@
   },
   {
     "id": "calc.integral.simpson_38",
-    "label": "Simpson's three-eighths rule",
+    "label": "Regra dos três oitavos de Simpson",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -1665,7 +1665,7 @@
   },
   {
     "id": "calc.integral.stieltjes",
-    "label": "Riemann-Stieltjes integrals",
+    "label": "Integrais de Riemann-Stieltjes",
     "domain": "calc2",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1679,7 +1679,7 @@
   },
   {
     "id": "calc.integral.holder",
-    "label": "Holder's inequality for integrals",
+    "label": "Desigualdade de Hölder para integrais",
     "domain": "calc2",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1694,7 +1694,7 @@
   },
   {
     "id": "calc.integral.jensen",
-    "label": "Jensen's inequality for integrals",
+    "label": "Desigualdade de Jensen para integrais",
     "domain": "calc2",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1709,7 +1709,7 @@
   },
   {
     "id": "calc.integral.radial_mass",
-    "label": "Mass from a radial density",
+    "label": "Massa a partir de uma densidade radial",
     "domain": "calc2",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",

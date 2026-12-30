@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Bloom filters and false-positive tradeoffs: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Filtros de Bloom e compromissos de falsos positivos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Bloom filters and false-positive tradeoffs",
-      "Identify the variables, constraints and hypotheses in Bloom filters and false-positive tradeoffs",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para filtros de Bloom e o compromisso com falsos positivos",
+      "Identificar as variáveis, restrições e hipóteses em filtros de Bloom e o compromisso com falsos positivos",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Bloom filters and false-positive tradeoffs: core result",
+    "label": "Resultado central",
+    "section": "Filtros de Bloom e compromissos de falsos positivos: resultado central",
     "subgoals": [
-      "Explain the central statement for Bloom filters and false-positive tradeoffs in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para filtros de Bloom e o compromisso com falsos positivos em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Bloom filters and false-positive tradeoffs: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Filtros de Bloom e compromissos de falsos positivos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Bloom filters and false-positive tradeoffs",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para filtros de Bloom e o compromisso com falsos positivos",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

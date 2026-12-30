@@ -1,19 +1,19 @@
-# Stratified sampling
+# Amostragem estratificada
 
-A population can be split into groups whose internal variation is small. Sampling inside each group and combining the group estimates removes the between-group component of the variance.
+Uma população pode ser dividida em grupos cuja variação interna é pequena. Amostrar dentro de cada grupo e combinar as estimativas dos grupos remove a componente de variância entre os grupos.
 
-## The strata
+## Os estratos
 
-Each stratum is sampled separately and weighted by its share of the population. The combined estimator is unbiased and its variance is the weighted sum of the within-stratum variances.
+Cada estrato é amostrado separadamente e ponderado pela sua fração da população. O estimador combinado é não viesado e sua variância é a soma ponderada das variâncias dentro dos estratos.
 
-## Allocation
+## Alocação
 
-Samples can be allocated in proportion to stratum size or in proportion to size times standard deviation. The second rule minimises variance for a fixed budget when the strata differ in spread.
+As amostras podem ser alocadas em proporção ao tamanho do estrato ou em proporção ao tamanho vezes o desvio padrão. A segunda regra minimiza a variância para um orçamento fixo quando os estratos diferem em dispersão.
 
-## The gain
+## O ganho
 
-The reduction equals the between-stratum variance that the unstratified design would have carried. Strong separation between strata therefore gives a large gain, and overlapping strata give almost none.
+A redução é igual à variância entre estratos que o delineamento não estratificado teria carregado. Portanto, uma forte separação entre os estratos proporciona um grande ganho, e estratos sobrepostos proporcionam quase nenhum.
 
-To check your understanding, sample each stratum, use proportional allocation and remove between-group variance.
+Para verificar sua compreensão, amostre cada estrato, use alocação proporcional e remova a variância entre grupos.
 
-Stratification is useful when the data has natural blocks, for example by class or by region, and the block means differ while the within-block spread stays modest.
+A estratificação é útil quando os dados têm blocos naturais, por exemplo por turma ou por região, e as médias dos blocos diferem enquanto a dispersão dentro dos blocos permanece modesta.

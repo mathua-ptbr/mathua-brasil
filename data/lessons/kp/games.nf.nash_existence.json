@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mixed-strategy simplices and product dimension",
-    "section": "Mixed-strategy simplices and product dimension",
+    "label": "Simplexos de estratégias mistas e dimensão do produto",
+    "section": "Simplexos de estratégias mistas e dimensão do produto",
     "subgoals": [
-      "Compute the dimension of a mixed-strategy simplex product",
-      "Describe the simplex of mixed strategies over m actions",
-      "Connect compactness and convexity to existence of fixed points"
+      "Calcular a dimensão do produto de simplexos de estratégias mistas",
+      "Descrever o simplexo de estratégias mistas sobre m ações",
+      "Conectar compacidade e convexidade à existência de pontos fixos"
     ]
   },
   {
-    "label": "Best-response fixed points",
-    "section": "Best-response fixed points",
+    "label": "Pontos fixos de melhor resposta",
+    "section": "Pontos fixos de melhor resposta",
     "subgoals": [
-      "Explain the fixed-point strategy behind Nash existence",
-      "Count free probability parameters of a mixed profile",
-      "Identify the linearity that makes best-response sets convex"
+      "Explicar a estratégia de ponto fixo por trás da existência de Nash",
+      "Contar os parâmetros de probabilidade livres de um perfil misto",
+      "Identificar a linearidade que torna convexos os conjuntos de melhor resposta"
     ]
   },
   {
-    "label": "Finite games and pure profile counts",
-    "section": "Finite games and pure profile counts",
+    "label": "Jogos finitos e contagem de perfis puros",
+    "section": "Jogos finitos e contagem de perfis puros",
     "subgoals": [
-      "Count pure profiles in a three-player finite game",
-      "Explain what the mixed extension of a finite game is",
-      "Relate finiteness of strategy sets to existence of equilibrium"
+      "Contar perfis puros em um jogo finito de três jogadores",
+      "Explicar o que é a extensão mista de um jogo finito",
+      "Relacionar a finitude dos conjuntos de estratégias à existência de equilíbrio"
     ]
   }
 ]

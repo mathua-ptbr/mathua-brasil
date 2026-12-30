@@ -1,13 +1,13 @@
-# AdaGrad optimization
+# Otimização com AdaGrad
 
-## Accumulating squared gradients
+## Acumulando gradientes ao quadrado
 
-AdaGrad adapts the learning rate to each parameter. It accumulates the squares of past gradients and divides the current gradient by the square root of that accumulator. At step t, add the square of the current gradient to the accumulator: G_t = G_{t-1} + g_t^2. A first gradient of 3 gives G_1 = 9. A second gradient of 4 gives G_2 = 9 + 16 = 25.
+O AdaGrad adapta a taxa de aprendizado a cada parâmetro. Ele acumula os quadrados dos gradientes passados e divide o gradiente atual pela raiz quadrada desse acumulador. No passo t, some o quadrado do gradiente atual ao acumulador: G_t = G_{t-1} + g_t^2. Um primeiro gradiente de 3 dá G_1 = 9. Um segundo gradiente de 4 dá G_2 = 9 + 16 = 25.
 
-## The first update
+## A primeira atualização
 
-The first update is w_1 = w_0 - eta g_1 / sqrt(G_1). With g_1 = 3, G_1 = 9 and eta = 10, the denominator is 3 and the update is 10. Starting at w_0 = 20 gives w_1 = 10. The sign of the gradient controls the direction. A positive gradient decreases the parameter.
+A primeira atualização é w_1 = w_0 - eta g_1 / sqrt(G_1). Com g_1 = 3, G_1 = 9 e eta = 10, o denominador é 3 e a atualização é 10. Partindo de w_0 = 20, obtém-se w_1 = 10. O sinal do gradiente controla a direção. Um gradiente positivo diminui o parâmetro.
 
-## Later updates and diminishing steps
+## Atualizações posteriores e passos decrescentes
 
-At the second step, use G_2 in the denominator. With g_2 = 4 and G_2 = 25, the second update is 10 x 4 / 5 = 8. The second step is smaller than the first because the accumulator grew. This diminishing step is the defining behaviour of AdaGrad. Parameters with large past gradients receive smaller steps.
+No segundo passo, use G_2 no denominador. Com g_2 = 4 e G_2 = 25, a segunda atualização é 10 x 4 / 5 = 8. O segundo passo é menor que o primeiro porque o acumulador cresceu. Esse passo decrescente é o comportamento que define o AdaGrad. Parâmetros com gradientes passados grandes recebem passos menores.

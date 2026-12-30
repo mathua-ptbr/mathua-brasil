@@ -1,19 +1,19 @@
-# Eisenstein's criterion
+# Critério de Eisenstein
 
-Eisenstein's criterion studies Eisenstein's criterion proves irreducibility from divisibility of the coefficients by a prime. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O critério de Eisenstein estuda a irredutibilidade a partir da divisibilidade dos coeficientes por um número primo. A aula separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Prime divisibility
+## Divisibilidade por um primo
 
-Prime divisibility starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A divisibilidade por um primo parte dos objetos definidos. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Irreducibility
+## Irredutibilidade
 
-Irreducibility carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A irredutibilidade realiza o cálculo. Trabalhe com dados explícitos e pequenos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The constant term
+## O termo constante
 
-The constant term interprets the result and checks it against the definition. Compare with a second example and state what the answer means in eisenstein's criterion.
+O termo constante interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e diga o que a resposta significa no critério de Eisenstein.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

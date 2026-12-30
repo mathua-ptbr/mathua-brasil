@@ -1,29 +1,29 @@
 [
   {
-    "label": "The distance matrix",
-    "section": "The distance matrix",
+    "label": "A matriz de distâncias",
+    "section": "A matriz de distâncias",
     "subgoals": [
-      "State the governing relation for all-pairs shortest paths",
-      "Identify the quantities in the the distance matrix step",
-      "Carry out the the distance matrix computation"
+      "Enunciar a relação que rege os caminhos mais curtos entre todos os pares",
+      "Identificar as grandezas na etapa da matriz de distâncias",
+      "Executar o cálculo da matriz de distâncias"
     ]
   },
   {
-    "label": "Diameter",
-    "section": "Diameter",
+    "label": "Diâmetro",
+    "section": "Diâmetro",
     "subgoals": [
-      "State the governing relation for all-pairs shortest paths",
-      "Identify the quantities in the diameter step",
-      "Carry out the diameter computation"
+      "Enunciar a relação que rege os caminhos mais curtos entre todos os pares",
+      "Identificar as grandezas na etapa do diâmetro",
+      "Executar o cálculo do diâmetro"
     ]
   },
   {
-    "label": "Finite pairs",
-    "section": "Finite pairs",
+    "label": "Pares finitos",
+    "section": "Pares finitos",
     "subgoals": [
-      "State the governing relation for all-pairs shortest paths",
-      "Identify the quantities in the finite pairs step",
-      "Carry out the finite pairs computation"
+      "Enunciar a relação que rege os caminhos mais curtos entre todos os pares",
+      "Identificar as grandezas na etapa dos pares finitos",
+      "Executar o cálculo dos pares finitos"
     ]
   }
 ]

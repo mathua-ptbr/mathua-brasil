@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Cauchy criterion",
-    "section": "The Cauchy criterion",
+    "label": "O critério de Cauchy",
+    "section": "O critério de Cauchy",
     "subgoals": [
-      "Test tail integrals over [u,v] against epsilon",
-      "Read absolute convergence as Cauchy on |f|",
-      "Apply the criterion to sin(x)/x^p tails"
+      "Testar integrais de cauda em [u,v] contra épsilon",
+      "Ler convergência absoluta como Cauchy em |f|",
+      "Aplicar o critério às caudas de sin(x)/x^p"
     ]
   },
   {
-    "label": "Dirichlet's test",
-    "section": "Dirichlet's test",
+    "label": "O teste de Dirichlet",
+    "section": "O teste de Dirichlet",
     "subgoals": [
-      "Bound the accumulation F(t) of sin x by 2",
-      "Pair bounded F with decreasing g to 0",
-      "Conclude integral of sin(x)/x^p converges for p>0"
+      "Limitar o acúmulo F(t) de sin x por 2",
+      "Combinar F limitada com g decrescente tendendo a 0",
+      "Concluir que a integral de sin(x)/x^p converge para p>0"
     ]
   },
   {
-    "label": "Integrals involving the sine function",
-    "section": "Integrals involving the sine function",
+    "label": "Integrais envolvendo a função seno",
+    "section": "Integrais envolvendo a função seno",
     "subgoals": [
-      "Sort p>1 as absolute, 0<p<=1 as conditional, p<=0 as divergent",
-      "Split |sin x|/x^p via the sin^2 identity for 0<p<=1",
-      "Reduce Fresnel sin(x^2) to p=1/2 via t=x^2"
+      "Classificar p>1 como absoluta, 0<p<=1 como condicional, p<=0 como divergente",
+      "Decompor |sin x|/x^p pela identidade de sin^2 para 0<p<=1",
+      "Reduzir Fresnel sin(x^2) a p=1/2 via t=x^2"
     ]
   }
 ]

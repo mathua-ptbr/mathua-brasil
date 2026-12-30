@@ -1,46 +1,46 @@
-# Buhlmann-Straub exposure-weighted credibility
+# Credibilidade de Buhlmann-Straub ponderada por exposição
 
-Buhlmann-Straub credibility generalizes Buhlmann credibility to risks with unequal exposures or observations of different precisions. Each risk's experience is weighted by its exposure $m_i$, and the credibility factor becomes $Z_i=m_i/(m_i+k)$ with the same structural parameter $k=\mathrm{EPV}/\mathrm{VHM}$. This makes credibility applicable to groups of different sizes, such as policies with different years at risk or claims counts, and it underlies modern experience-rating systems.
+A credibilidade de Buhlmann-Straub generaliza a credibilidade de Buhlmann para riscos com exposições desiguais ou observações de precisões diferentes. A experiência de cada risco é ponderada pela sua exposição $m_i$, e o fator de credibilidade torna-se $Z_i=m_i/(m_i+k)$ com o mesmo parâmetro estrutural $k=\mathrm{EPV}/\mathrm{VHM}$. Isso torna a credibilidade aplicável a grupos de tamanhos diferentes, como apólices com diferentes anos de exposição ao risco ou contagens de sinistros, e fundamenta os sistemas modernos de tarifação por experiência.
 
-## Exposure-weighted credibility factor
+## Fator de credibilidade ponderado por exposição
 
-In the Buhlmann-Straub model, risk $i$ has exposure $m_i>0$ and sample mean $\bar X_i$ (for example total claims divided by exposure). Conditional on the risk parameter $\Theta_i$, the mean of the exposure-weighted average is $\mu(\Theta_i)$ and its variance is $v(\Theta_i)/m_i$. The credibility factor for risk $i$ is $Z_i=m_i/(m_i+k)$ with $k=\mathrm{EPV}/\mathrm{VHM}$. With exposure $m=4$ and $k=6$, $Z=4/(4+6)=0.4$; doubling exposure to $m=8$ raises $Z$ to $8/14=0.571429$ without changing $k$.
+No modelo de Buhlmann-Straub, o risco $i$ tem exposição $m_i>0$ e média amostral $\bar X_i$ (por exemplo, total de sinistros dividido pela exposição). Condicional ao parâmetro de risco $\Theta_i$, a média da média ponderada por exposição é $\mu(\Theta_i)$ e sua variância é $v(\Theta_i)/m_i$. O fator de credibilidade para o risco $i$ é $Z_i=m_i/(m_i+k)$ com $k=\mathrm{EPV}/\mathrm{VHM}$. Com exposição $m=4$ e $k=6$, $Z=4/(4+6)=0,4$; dobrar a exposição para $m=8$ eleva $Z$ para $8/14=0,571429$ sem alterar $k$.
 
-## Buhlmann-Straub credibility estimate
+## Estimativa de credibilidade de Buhlmann-Straub
 
-The Buhlmann-Straub credibility estimate is $Z_i\bar X_i+(1-Z_i)\mu$. With exposure $m=6$, $k=4$, observed mean $\bar X=1{,}500$ and collective mean $\mu=1{,}000$, the factor is $Z=6/10=0.6$ and the estimate is $0.6(1{,}500)+0.4(1{,}000)=900+400=1{,}300$. If the risk has larger exposure but the same observed mean, its estimate moves closer to $1{,}500$ because its own experience is more precise; if exposure is small, the collective mean dominates.
+A estimativa de credibilidade de Buhlmann-Straub é $Z_i\bar X_i+(1-Z_i)\mu$. Com exposição $m=6$, $k=4$, média observada $\bar X=1.500$ e média coletiva $\mu=1.000$, o fator é $Z=6/10=0,6$ e a estimativa é $0,6(1.500)+0,4(1.000)=900+400=1.300$. Se o risco tem exposição maior mas a mesma média observada, sua estimativa se aproxima mais de $1.500$ porque sua própria experiência é mais precisa; se a exposição é pequena, a média coletiva predomina.
 
-## Aggregated exposure credibility weight
+## Peso de credibilidade de exposição agregada
 
-Risk groups with the same structural $k$ can be combined by adding exposures. If group 1 has exposure $m_1=4$ and group 2 has exposure $m_2=6$, the combined exposure is $m_1+m_2=10$, so the credibility factor for the combined group is $(m_1+m_2)/(m_1+m_2+k)$. With $k=5$, this is $10/15=0.666667$. When groups have different underlying risk parameters, combining them is appropriate only if they are viewed as a single risk or if the combined mean is computed weighted by exposure and treated as one experience period. The structural parameter $k=\mathrm{EPV}/\mathrm{VHM}$ has the same meaning as in Buhlmann credibility, where $\mathrm{EPV}=\mathrm{E}[v(\Theta)]$ is expected process variance per unit of exposure and $\mathrm{VHM}=\operatorname{Var}(\mu(\Theta))$ is the variance of hypothetical means. In experience rating, $m_i$ is often the number of claims or amount of exposure, and the estimate shrinks each risk's observed average toward the collective average by an amount controlled by $k$.
+Grupos de risco com o mesmo $k$ estrutural podem ser combinados somando as exposições. Se o grupo 1 tem exposição $m_1=4$ e o grupo 2 tem exposição $m_2=6$, a exposição combinada é $m_1+m_2=10$, então o fator de credibilidade para o grupo combinado é $(m_1+m_2)/(m_1+m_2+k)$. Com $k=5$, isso é $10/15=0,666667$. Quando os grupos têm parâmetros de risco subjacentes diferentes, combiná-los é apropriado apenas se forem vistos como um único risco ou se a média combinada for calculada ponderada pela exposição e tratada como um único período de experiência. O parâmetro estrutural $k=\mathrm{EPV}/\mathrm{VHM}$ tem o mesmo significado que na credibilidade de Buhlmann, onde $\mathrm{EPV}=\mathrm{E}[v(\Theta)]$ é a variância esperada do processo por unidade de exposição e $\mathrm{VHM}=\operatorname{Var}(\mu(\Theta))$ é a variância das médias hipotéticas. Na tarifação por experiência, $m_i$ é frequentemente o número de sinistros ou a quantidade de exposição, e a estimativa encolhe a média observada de cada risco em direção à média coletiva por uma quantidade controlada por $k$.
 
-## Definition and notation
+## Definição e notação
 
-For risk $i$ with exposure $m_i>0$ and exposure-weighted sample mean $\bar X_i$, the Buhlmann-Straub credibility factor is $Z_i=m_i/(m_i+k)$ where $k=\mathrm{EPV}/\mathrm{VHM}$ with $\mathrm{EPV}=\mathrm{E}[v(\Theta)]$ and $\mathrm{VHM}=\operatorname{Var}(\mu(\Theta))$. The credibility estimate is $Z_i\bar X_i+(1-Z_i)\mu$, where $\mu=\mathrm{E}[\mu(\Theta)]$ is the collective mean. For a combined exposure $m_1+m_2$ of groups sharing the same risk parameter, the combined factor is $(m_1+m_2)/(m_1+m_2+k)$. Exposures must be positive and $\mathrm{VHM}>0$ for finite $k$.
+Para o risco $i$ com exposição $m_i>0$ e média amostral ponderada por exposição $\bar X_i$, o fator de credibilidade de Buhlmann-Straub é $Z_i=m_i/(m_i+k)$ onde $k=\mathrm{EPV}/\mathrm{VHM}$ com $\mathrm{EPV}=\mathrm{E}[v(\Theta)]$ e $\mathrm{VHM}=\operatorname{Var}(\mu(\Theta))$. A estimativa de credibilidade é $Z_i\bar X_i+(1-Z_i)\mu$, onde $\mu=\mathrm{E}[\mu(\Theta)]$ é a média coletiva. Para uma exposição combinada $m_1+m_2$ de grupos que compartilham o mesmo parâmetro de risco, o fator combinado é $(m_1+m_2)/(m_1+m_2+k)$. As exposições devem ser positivas e $\mathrm{VHM}>0$ para que $k$ seja finito.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Conditional on the risk parameter $\Theta_i$, observations contributing to risk $i$'s average are independent with mean $\mu(\Theta_i)$ and variance $v(\Theta_i)$ per unit exposure.
-- The exposure $m_i$ is proportional to the precision of the risk's observed average, so the effective variance of $\bar X_i$ is $v(\Theta_i)/m_i$.
-- Risk parameters are exchangeable draws across the collective with finite second moments and $\mathrm{VHM}>0$.
-- The structural parameter $k$ is common across risks in the comparison group; if $k$ differs across groups, credibility factors must use each group's appropriate $k$.
+- Condicional ao parâmetro de risco $\Theta_i$, as observações que contribuem para a média do risco $i$ são independentes com média $\mu(\Theta_i)$ e variância $v(\Theta_i)$ por unidade de exposição.
+- A exposição $m_i$ é proporcional à precisão da média observada do risco, de modo que a variância efetiva de $\bar X_i$ é $v(\Theta_i)/m_i$.
+- Os parâmetros de risco são sorteios permutáveis entre o coletivo com segundos momentos finitos e $\mathrm{VHM}>0$.
+- O parâmetro estrutural $k$ é comum entre os riscos do grupo de comparação; se $k$ difere entre grupos, os fatores de credibilidade devem usar o $k$ apropriado de cada grupo.
 
-## Derivation
+## Dedução
 
-Consider the linear estimator $Z\bar X_i+(1-Z)\mu$ for risk $i$ with exposure $m_i$. Conditional on $\Theta_i$, $\mathrm{Var}(\bar X_i\mid\Theta_i)=v(\Theta_i)/m_i$. The mean squared error decomposes into $Z^2\mathrm{E}[v(\Theta_i)]/m_i+(1-Z)^2\mathrm{VHM}$ by the same argument as in Buhlmann credibility. Differentiating with respect to $Z$ gives $2Z\mathrm{EPV}/m_i-2(1-Z)\mathrm{VHM}=0$, so $Z(\mathrm{EPV}/m_i+\mathrm{VHM})=\mathrm{VHM}$, hence $Z=m_i\mathrm{VHM}/(m_i\mathrm{VHM}+\mathrm{EPV})=m_i/(m_i+\mathrm{EPV}/\mathrm{VHM})=m_i/(m_i+k)$. Combining exposures of groups with the same risk parameter adds exposures because conditional averages are precision-weighted, giving the combined factor $(m_1+m_2)/(m_1+m_2+k)$.
+Considere o estimador linear $Z\bar X_i+(1-Z)\mu$ para o risco $i$ com exposição $m_i$. Condicional a $\Theta_i$, $\mathrm{Var}(\bar X_i\mid\Theta_i)=v(\Theta_i)/m_i$. O erro quadrático médio se decompõe em $Z^2\mathrm{E}[v(\Theta_i)]/m_i+(1-Z)^2\mathrm{VHM}$ pelo mesmo argumento da credibilidade de Buhlmann. Derivando em relação a $Z$ obtém-se $2Z\mathrm{EPV}/m_i-2(1-Z)\mathrm{VHM}=0$, logo $Z(\mathrm{EPV}/m_i+\mathrm{VHM})=\mathrm{VHM}$, portanto $Z=m_i\mathrm{VHM}/(m_i\mathrm{VHM}+\mathrm{EPV})=m_i/(m_i+\mathrm{EPV}/\mathrm{VHM})=m_i/(m_i+k)$. Combinar exposições de grupos com o mesmo parâmetro de risco soma as exposições porque as médias condicionais são ponderadas pela precisão, resultando no fator combinado $(m_1+m_2)/(m_1+m_2+k)$.
 
-## Worked example
+## Exemplo resolvido
 
-Take exposure $m=6$, structural parameter $k=4$, observed mean $\bar X=1{,}500$ and collective mean $\mu=1{,}000$. The credibility factor is $Z=6/(6+4)=0.6$, and the estimate is $0.6(1{,}500)+0.4(1{,}000)=900+400=1{,}300$. With exposure $m=4$ and $k=6$, $Z=4/(4+6)=0.4$. For two groups with exposures $m_1=4$ and $m_2=6$ and $k=5$, the combined exposure is 10 and the combined factor is $10/(10+5)=10/15=0.666667$. If $k$ is computed from $\mathrm{EPV}=300$ and $\mathrm{VHM}=150$, then $k=2$, and with $m=6$ the factor is $6/8=0.75$.
+Tome exposição $m=6$, parâmetro estrutural $k=4$, média observada $\bar X=1.500$ e média coletiva $\mu=1.000$. O fator de credibilidade é $Z=6/(6+4)=0,6$, e a estimativa é $0,6(1.500)+0,4(1.000)=900+400=1.300$. Com exposição $m=4$ e $k=6$, $Z=4/(4+6)=0,4$. Para dois grupos com exposições $m_1=4$ e $m_2=6$ e $k=5$, a exposição combinada é 10 e o fator combinado é $10/(10+5)=10/15=0,666667$. Se $k$ é calculado a partir de $\mathrm{EPV}=300$ e $\mathrm{VHM}=150$, então $k=2$, e com $m=6$ o fator é $6/8=0,75$.
 
-## Counterexample
+## Contraexemplo
 
-If exposures $m_i$ are not proportional to precision, Buhlmann-Straub factors misweight the data. For example, suppose risk A has $m=100$ policies but its observed average is based on only one large claim while risk B has $m=10$ policies with stable experience; treating $m$ as precision overstates A's credibility. Another failure is applying the Buhlmann-Straub formula with a $k$ estimated under a different exposure unit: if $k$ is in policy-years but $m_i$ is in number of claims, units are inconsistent and $Z$ is meaningless. Finally, if $\mathrm{VHM}=0$, then $k$ is infinite and $Z=0$ for every finite exposure, so all credibility disappears.
+Se as exposições $m_i$ não são proporcionais à precisão, os fatores de Buhlmann-Straub ponderam mal os dados. Por exemplo, suponha que o risco A tenha $m=100$ apólices, mas sua média observada se baseie em apenas um sinistro grande, enquanto o risco B tenha $m=10$ apólices com experiência estável; tratar $m$ como precisão superestima a credibilidade de A. Outra falha é aplicar a fórmula de Buhlmann-Straub com um $k$ estimado sob uma unidade de exposição diferente: se $k$ está em apólices-ano mas $m_i$ está em número de sinistros, as unidades são inconsistentes e $Z$ não tem significado. Por fim, se $\mathrm{VHM}=0$, então $k$ é infinito e $Z=0$ para toda exposição finita, de modo que toda a credibilidade desaparece.
 
-## Common mistake
+## Erro comum
 
-A common error is to use $Z=m/(m+k)$ but compute the observed mean as total claims without dividing by exposure; then the estimate mixes a claim count with a mean frequency and has the wrong scale. Another mistake is to average credibility factors across groups instead of using the factor based on each group's exposure. Learners also carry Buhlmann's unweighted sample mean $n$ into Buhlmann-Straub; there $n$ is replaced by exposure $m$, and for a risk with annual means of different exposures the correct overall mean weights each year by its exposure.
+Um erro comum é usar $Z=m/(m+k)$ mas calcular a média observada como total de sinistros sem dividir pela exposição; então a estimativa mistura uma contagem de sinistros com uma frequência média e tem escala errada. Outro erro é fazer a média dos fatores de credibilidade entre grupos em vez de usar o fator baseado na exposição de cada grupo. Os estudantes também transportam a média amostral não ponderada $n$ de Buhlmann para Buhlmann-Straub; ali $n$ é substituído pela exposição $m$, e para um risco com médias anuais de exposições diferentes a média geral correta pondera cada ano pela sua exposição.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Buhlmann linear empirical Bayes credibility. It supports later risk aggregation and capital applications in the domain.
+Esta aula se baseia na credibilidade linear empírica de Bayes de Buhlmann. Ela sustenta aplicações posteriores de agregação de risco e capital no domínio.

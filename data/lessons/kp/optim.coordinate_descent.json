@@ -1,29 +1,29 @@
 [
   {
-    "label": "Take a coordinate step",
-    "section": "Taking a coordinate step",
+    "label": "Dar um passo em uma coordenada",
+    "section": "Dando um passo em uma coordenada",
     "subgoals": [
-      "fix all other variables",
-      "solve the one-dimensional problem",
-      "update only that coordinate"
+      "fixar todas as outras variáveis",
+      "resolver o problema unidimensional",
+      "atualizar apenas essa coordenada"
     ]
   },
   {
-    "label": "Choose the next coordinate",
-    "section": "Choosing the next coordinate",
+    "label": "Escolher a próxima coordenada",
+    "section": "Escolhendo a próxima coordenada",
     "subgoals": [
-      "compare cyclic and greedy order",
-      "use the largest partial derivative",
-      "explain random order"
+      "comparar a ordem cíclica e a gulosa",
+      "usar a maior derivada parcial",
+      "explicar a ordem aleatória"
     ]
   },
   {
-    "label": "Test coordinate minimality",
-    "section": "Testing a coordinate minimum",
+    "label": "Testar a minimalidade por coordenadas",
+    "section": "Testando um mínimo por coordenadas",
     "subgoals": [
-      "check every partial derivative",
-      "use subdifferentials when nonsmooth",
-      "relate it to stationarity"
+      "verificar cada derivada parcial",
+      "usar subdiferenciais quando não suave",
+      "relacionar isso à estacionariedade"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Edges whose removal disconnects",
-    "section": "Edges whose removal disconnects",
+    "label": "Arestas cuja remoção desconecta",
+    "section": "Arestas cuja remoção desconecta",
     "subgoals": [
-      "Delete an edge and count components",
-      "Check whether the edge lies on a cycle",
-      "Name the 2-edge-connected case"
+      "Remover uma aresta e contar componentes",
+      "Verificar se a aresta está em um ciclo",
+      "Nomear o caso 2-aresta-conexo"
     ]
   },
   {
-    "label": "Worked: trees and cycles",
-    "section": "Worked: trees and cycles",
+    "label": "Resolvido: árvores e ciclos",
+    "section": "Resolvido: árvores e ciclos",
     "subgoals": [
-      "Count n-1 bridges in a tree",
-      "See 0 bridges in a cycle",
-      "Count all leaf edges in a star"
+      "Contar n-1 pontes em uma árvore",
+      "Ver 0 pontes em um ciclo",
+      "Contar todas as arestas folha em uma estrela"
     ]
   },
   {
-    "label": "Bridges and cut vertices",
-    "section": "Bridges and cut vertices",
+    "label": "Pontes e vértices de corte",
+    "section": "Pontes e vértices de corte",
     "subgoals": [
-      "Separate the two sides",
-      "Relate a bridge to Tutte's condition",
-      "Distinguish edge cuts from vertex cuts"
+      "Separar os dois lados",
+      "Relacionar uma ponte à condição de Tutte",
+      "Distinguir cortes de arestas de cortes de vértices"
     ]
   }
 ]

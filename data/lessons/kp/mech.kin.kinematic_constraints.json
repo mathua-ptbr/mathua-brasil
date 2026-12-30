@@ -1,29 +1,29 @@
 [
   {
-    "label": "Holonomic constraints and degree-of-freedom counting",
-    "section": "Holonomic constraints and degree-of-freedom counting",
+    "label": "Vínculos holonômicos e contagem de graus de liberdade",
+    "section": "Restrições holonômicas e contagem de graus de liberdade",
     "subgoals": [
-      "Calculate degrees of freedom n = dN minus m for particles with independent holonomic constraints",
-      "Identify redundant distance constraints in rigid multi-particle assemblies",
-      "Distinguish holonomic, scleronomic, rheonomic and nonholonomic constraints"
+      "Calcular graus de liberdade n = dN menos m para partículas com vínculos holonômicos independentes",
+      "Identificar vínculos de distância redundantes em conjuntos rígidos de múltiplas partículas",
+      "Distinguir vínculos holonômicos, escleronômicos, reonômicos e não holonômicos"
     ]
   },
   {
-    "label": "Differentiating constraints for velocity and acceleration links",
-    "section": "Differentiating constraints for velocity and acceleration links",
+    "label": "Derivação de vínculos para relações de velocidade e aceleração",
+    "section": "Derivar restrições para vínculos de velocidade e aceleração",
     "subgoals": [
-      "Write the linear length constraint for an inextensible rope over fixed and movable pulleys",
-      "Differentiate a rope constraint once and twice to relate block velocities and accelerations",
-      "Track positive coordinate directions consistently so relative acceleration signs are exact"
+      "Escrever o vínculo de comprimento linear para uma corda inextensível sobre polias fixas e móveis",
+      "Derivar um vínculo de corda uma e duas vezes para relacionar velocidades e acelerações dos blocos",
+      "Acompanhar consistentemente os sentidos positivos das coordenadas para que os sinais das acelerações relativas sejam exatos"
     ]
   },
   {
-    "label": "Rolling and velocity-level constraints",
-    "section": "Rolling and velocity-level constraints",
+    "label": "Vínculos de rolamento e no nível da velocidade",
+    "section": "Restrições de rolamento e no nível da velocidade",
     "subgoals": [
-      "Apply the no-slip rolling condition v = R omega and a = R alpha to coupled translational-rotational systems",
-      "Determine when a velocity constraint integrates into a holonomic position relation",
-      "Compute constrained speed of one endpoint of a rigid rod sliding along orthogonal walls"
+      "Aplicar a condição de rolamento sem deslizamento v = R omega e a = R alpha a sistemas acoplados de translação e rotação",
+      "Determinar quando um vínculo de velocidade se integra em uma relação holonômica de posição",
+      "Calcular a velocidade vinculada de uma extremidade de uma haste rígida que desliza ao longo de paredes ortogonais"
     ]
   }
 ]

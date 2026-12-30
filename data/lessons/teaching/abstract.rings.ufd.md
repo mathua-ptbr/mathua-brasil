@@ -1,25 +1,25 @@
-# Unique Factorization Domains
+# Domínios de Fatoração Única
 
-**UFD:** An integral domain where every nonzero non-unit factors into irreducibles, uniquely up to order and units. UFD is the precise sense in which "prime factorization works" and it can fail.
+**DFU:** Um domínio de integridade em que todo elemento não nulo e não invertível se fatora em irredutíveis, de forma única a menos da ordem e de unidades. DFU é o sentido preciso em que "a fatoração em primos funciona" e que pode falhar.
 
-## Worked: 12 has three prime factors in Z
+## Resolvido: 12 tem três fatores primos em Z
 
-Factor 12 in the integers:
+Fatore 12 nos inteiros:
 1. $12 = 2 \cdot 6 = 2 \cdot 2 \cdot 3$.
-2. 2 and 3 are irreducible (hence prime) in $\mathbb Z$.
-3. Three prime factors with multiplicity and any other factorization regroups these same primes.
+2. 2 e 3 são irredutíveis (logo primos) em $\mathbb Z$.
+3. Três fatores primos com multiplicidade e qualquer outra fatoração reagrupa esses mesmos primos.
 
-So unique factorization means the multiset of irreducibles is an invariant of the number.
+Assim, fatoração única significa que o multiconjunto de irredutíveis é um invariante do número.
 
-## Worked: 6 breaks in Z[√-5]
+## Resolvido: 6 se decompõe de duas formas em Z[√-5]
 
-Factor 6 two ways in $\mathbb Z[\sqrt{-5}]$:
-1. $6 = 2 \cdot 3$: both factors are irreducible (no proper factorization exists).
-2. $6 = (1+\sqrt{-5})(1-\sqrt{-5})$: also irreducible, genuinely different (norms: $N(2) = 4$ vs $N(1\pm\sqrt{-5}) = 6$).
-3. Two distinct factorizations: $\mathbb Z[\sqrt{-5}]$ is not a UFD.
+Fatore 6 de duas maneiras em $\mathbb Z[\sqrt{-5}]$:
+1. $6 = 2 \cdot 3$: ambos os fatores são irredutíveis (não existe fatoração própria).
+2. $6 = (1+\sqrt{-5})(1-\sqrt{-5})$: também irredutíveis, genuinamente diferentes (normas: $N(2) = 4$ contra $N(1\pm\sqrt{-5}) = 6$).
+3. Duas fatorações distintas: $\mathbb Z[\sqrt{-5}]$ não é um DFU.
 
-So norms certify the break: same element, incompatible irreducible pieces.
+Assim, as normas certificam a quebra: mesmo elemento, peças irredutíveis incompatíveis.
 
-## PID implies UFD
+## DIP implica DFU
 
-Every PID is a UFD (irreducible elements are prime once principal ideals give Bézout). $\mathbb Z$ and $F[x]$ inherit uniqueness from principality.
+Todo DIP é um DFU (elementos irredutíveis são primos uma vez que ideais principais fornecem Bézout). $\mathbb Z$ e $F[x]$ herdam a unicidade da principalidade.

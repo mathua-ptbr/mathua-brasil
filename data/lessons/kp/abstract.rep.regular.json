@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take the group algebra",
-      "Act by left multiplication",
-      "Read the dimension"
+      "Tomar a álgebra do grupo",
+      "Agir por multiplicação à esquerda",
+      "Ler a dimensão"
     ]
   },
   {
-    "label": "Decomposition",
-    "section": "Decomposition",
+    "label": "Decomposição",
+    "section": "Decomposição",
     "subgoals": [
-      "List irreducibles",
-      "Use degrees",
-      "Sum the squares"
+      "Listar as irredutíveis",
+      "Usar os graus",
+      "Somar os quadrados"
     ]
   },
   {
-    "label": "Trivial copy",
-    "section": "Trivial copy",
+    "label": "Cópia trivial",
+    "section": "Cópia trivial",
     "subgoals": [
-      "Find invariant vectors",
-      "Count them",
-      "Identify the copy"
+      "Encontrar os vetores invariantes",
+      "Contá-los",
+      "Identificar a cópia"
     ]
   }
 ]

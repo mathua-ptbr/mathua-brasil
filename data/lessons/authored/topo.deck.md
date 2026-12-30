@@ -1,17 +1,17 @@
-# Deck transformations
+# Transformações de recobrimento
 
-A deck transformation is a homeomorphism of a covering space that preserves the covering map. The deck transformations form a group that records the symmetry of the cover.
+Uma transformação de recobrimento é um homeomorfismo de um espaço de recobrimento que preserva a aplicação de recobrimento. As transformações de recobrimento formam um grupo que registra a simetria do recobrimento.
 
-## The deck transformation group
+## O grupo de transformações de recobrimento
 
-A deck transformation of a covering p from E to B is a homeomorphism of E with p of f equal to p. It permutes the sheets above each point. The identity is always a deck transformation and composition gives the group law.
+Uma transformação de recobrimento de um recobrimento p de E sobre B é um homeomorfismo de E tal que p composta com f é igual a p. Ela permuta as folhas acima de cada ponto. A identidade é sempre uma transformação de recobrimento e a composição fornece a lei de grupo.
 
-## The deck group
+## O grupo de recobrimento
 
-For the covering of the circle by itself of degree n, the deck group is cyclic of order n. A cyclic group of order n has phi of n generators. The deck group measures how the sheets are permuted.
+Para o recobrimento do círculo por ele mesmo de grau n, o grupo de recobrimento é cíclico de ordem n. Um grupo cíclico de ordem n tem phi de n geradores. O grupo de recobrimento mede como as folhas são permutadas.
 
-## Regular coverings
+## Recobrimentos regulares
 
-A covering is regular when the deck group acts transitively on each fiber. The universal cover of a wedge of circles is regular, and its deck group is the free group on the same number of generators. The rank is therefore the number of circles.
+Um recobrimento é regular quando o grupo de recobrimento age transitivamente sobre cada fibra. O recobrimento universal de um buquê de círculos é regular, e seu grupo de recobrimento é o grupo livre com o mesmo número de geradores. O posto é, portanto, o número de círculos.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto.

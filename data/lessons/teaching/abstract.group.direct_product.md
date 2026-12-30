@@ -1,29 +1,29 @@
-# Direct products of groups
+# Produtos diretos de grupos
 
-## Ordered Pairs
+## Pares ordenados
 
-The direct product consists of pairs with coordinatewise multiplication.
+O produto direto consiste em pares com multiplicação coordenada a coordenada.
 
-The identity is the pair of identities, and inverses are taken coordinate by coordinate.
+O elemento neutro é o par de elementos neutros, e os inversos são tomados coordenada a coordenada.
 
-The order of the product is the product of the factor orders.
+A ordem do produto é o produto das ordens dos fatores.
 
-## Element Orders
+## Ordens de elementos
 
-The order of a pair is the least common multiple of the coordinate orders.
+A ordem de um par é o mínimo múltiplo comum das ordens das coordenadas.
 
-The exponent of the product is the least common multiple of the factor exponents.
+O expoente do produto é o mínimo múltiplo comum dos expoentes dos fatores.
 
-This is why a product of cyclic groups need not be cyclic.
+É por isso que um produto de grupos cíclicos não precisa ser cíclico.
 
-## When the Product Is Cyclic
+## Quando o produto é cíclico
 
-A product of two cyclic groups is cyclic exactly when the orders are coprime.
+Um produto de dois grupos cíclicos é cíclico exatamente quando as ordens são primas entre si.
 
-The Chinese remainder theorem is the classical number-theoretic case.
+O teorema chinês dos restos é o caso clássico da teoria dos números.
 
-Checking coprimality is usually the fastest route to the answer.
+Verificar se são primos entre si costuma ser o caminho mais rápido para a resposta.
 
-When a product is presented as several cyclic factors, collect the orders and take the least common multiple for the exponent. If the question asks whether the product is cyclic, test pairwise coprimality rather than searching for a generator.
+Quando um produto é apresentado como vários fatores cíclicos, reúna as ordens e tome o mínimo múltiplo comum para o expoente. Se a questão perguntar se o produto é cíclico, teste a primalidade entre si aos pares em vez de procurar um gerador.
 
-The same reasoning extends to any finite number of factors. Take the least common multiple of all coordinate orders for an element, and of all factor exponents for the whole product.
+O mesmo raciocínio se estende a qualquer número finito de fatores. Tome o mínimo múltiplo comum de todas as ordens das coordenadas para um elemento, e de todos os expoentes dos fatores para o produto inteiro.

@@ -1,21 +1,21 @@
-# Dual certificates
+# Certificados duais
 
-A dual certificate is a dual feasible point whose value proves a bound on the primal optimum. When the bound meets a primal value, the certificate proves optimality.
+Um certificado dual é um ponto viável do dual cujo valor comprova um limitante para o ótimo primal. Quando o limitante coincide com um valor primal, o certificado prova a otimalidade.
 
-## The bound
+## O limitante
 
-Weak duality says every dual feasible value bounds a minimisation from below. A certificate is therefore a checkable proof of a bound rather than a claim about an algorithm.
+A dualidade fraca diz que todo valor viável do dual limita um problema de minimização por baixo. Um certificado é, portanto, uma prova verificável de um limitante, e não uma afirmação sobre um algoritmo.
 
-## The gap
+## A folga
 
-If a primal feasible point and a dual certificate have the same value, both are optimal. The gap is the only quantity that needs to be checked.
+Se um ponto viável do primal e um certificado dual tiverem o mesmo valor, ambos são ótimos. A folga é a única quantidade que precisa ser verificada.
 
-## Certificates in practice
+## Certificados na prática
 
-Solvers return a certificate with the solution. A certificate that is slightly infeasible is a numerical warning rather than a proof.
+Os solucionadores retornam um certificado junto com a solução. Um certificado ligeiramente inviável é um aviso numérico, e não uma prova.
 
-To check your understanding, evaluate the dual objective, compute the gap and test a certificate.
+Para verificar seu entendimento, calcule o valor da função objetivo dual, compute a folga e teste um certificado.
 
-A certificate converts an answer into a check: plug in, evaluate and compare.
+Um certificado transforma uma resposta em uma verificação: substitua, calcule e compare.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

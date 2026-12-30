@@ -1,29 +1,29 @@
 [
   {
-    "label": "Decreasing terms",
-    "section": "Decreasing terms",
+    "label": "Termos decrescentes",
+    "section": "Termos decrescentes",
     "subgoals": [
-      "Check the terms decrease",
-      "Check the terms are positive",
-      "Relate the first term to the integral"
+      "Verificar se os termos decrescem",
+      "Verificar se os termos são positivos",
+      "Relacionar o primeiro termo com a integral"
     ]
   },
   {
-    "label": "The integral comparison",
-    "section": "The integral comparison",
+    "label": "A comparação por integral",
+    "section": "A comparação por integrais",
     "subgoals": [
-      "Set up the improper integral",
-      "Evaluate the p-integral",
-      "Conclude convergence or divergence"
+      "Montar a integral imprópria",
+      "Calcular a p-integral",
+      "Concluir convergência ou divergência"
     ]
   },
   {
-    "label": "Remainder estimates",
-    "section": "Remainder estimates",
+    "label": "Estimativas do resto",
+    "section": "Estimativas do resto",
     "subgoals": [
-      "Bound the tail by an integral",
-      "Solve the bound for the index",
-      "Compare two tail bounds"
+      "Limitar a cauda por uma integral",
+      "Resolver a cota para o índice",
+      "Comparar duas cotas de cauda"
     ]
   }
 ]

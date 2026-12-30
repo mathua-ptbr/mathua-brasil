@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prospective net premium reserve with given premium",
-    "section": "Prospective net premium reserve with given premium",
+    "label": "Reserva matemática prospectiva de prêmio puro com prêmio dado",
+    "section": "Reserva prospectiva de prêmio puro com prêmio dado",
     "subgoals": [
-      "Write ${}_tV=B A_{x+t}-P\\ddot a_{x+t}$ for a whole-life policy",
-      "Compute the prospective reserve at a stated duration from future factors",
-      "Explain how the reserve is conditional on survival to $t$"
+      "Escrever ${}_tV=B A_{x+t}-P\\ddot a_{x+t}$ para uma apólice de vida inteira",
+      "Calcular a reserva prospectiva em uma duração declarada a partir de fatores futuros",
+      "Explicar como a reserva está condicionada à sobrevivência até $t$"
     ]
   },
   {
-    "label": "Prospective reserve for term insurance",
-    "section": "Prospective reserve for term insurance",
+    "label": "Reserva prospectiva para seguro temporário",
+    "section": "Reserva prospectiva para seguro temporário",
     "subgoals": [
-      "Shorten term insurance and annuity factors to $n-t$ at duration $t$",
-      "Evaluate a term reserve using remaining-term factors",
-      "Identify the error of using original-term factors"
+      "Encurtar os fatores de seguro temporário e de anuidade para $n-t$ na duração $t$",
+      "Calcular uma reserva de seguro temporário usando fatores do prazo restante",
+      "Identificar o erro de usar fatores do prazo original"
     ]
   },
   {
-    "label": "Prospective reserve from issue equivalence",
-    "section": "Prospective reserve from issue equivalence",
+    "label": "Reserva prospectiva a partir da equivalência na emissão",
+    "section": "Reserva prospectiva a partir da equivalência na emissão",
     "subgoals": [
-      "Derive the net premium from issue equivalence and substitute into ${}_tV$",
-      "Compute a reserve without a separately given premium",
-      "Explain how valuation assumptions affect the reserve while $P$ stays fixed"
+      "Deduzir o prêmio puro a partir da equivalência na emissão e substituir em ${}_tV$",
+      "Calcular uma reserva sem um prêmio dado separadamente",
+      "Explicar como as hipóteses de avaliação afetam a reserva enquanto $P$ permanece fixo"
     ]
   }
 ]

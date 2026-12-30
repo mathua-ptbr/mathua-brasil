@@ -1,17 +1,17 @@
-# Pisano Periods
+# Períodos de Pisano
 
-**Pisano period:** The Fibonacci sequence reduced modulo $n$ is periodic, and because the pair $(F_k, F_{k+1})$ determines the rest, it is periodic from the start. The Pisano period $\pi(n)$ is the smallest $k > 0$ with $F_k \equiv 0$ and $F_{k+1} \equiv 1 \pmod n$.
+**Período de Pisano:** A sequência de Fibonacci reduzida módulo $n$ é periódica e, como o par $(F_k, F_{k+1})$ determina o restante, ela é periódica desde o início. O período de Pisano $\pi(n)$ é o menor $k > 0$ tal que $F_k \equiv 0$ e $F_{k+1} \equiv 1 \pmod n$.
 
-## Fibonacci modulo n
+## Fibonacci módulo n
 
-The pair of consecutive values is the state. There are only $n^2$ possible pairs, so the sequence must repeat; the pair $(0,1)$ is the start, so the first return to it closes the period. The state view also explains why the period is finite and why it can be found by iteration.
+O par de valores consecutivos é o estado. Há apenas $n^2$ pares possíveis, então a sequência deve se repetir; o par $(0,1)$ é o início, então o primeiro retorno a ele fecha o período. A visão por estados também explica por que o período é finito e por que ele pode ser encontrado por iteração.
 
-## Worked: periods modulo 2, 5 and 6
+## Resolvido: períodos módulo 2, 5 e 6
 
-1. Modulo 2 the pairs are $(0,1)$, $(1,1)$, $(1,0)$, $(0,1)$, so $\pi(2) = 3$.
-2. Modulo 5 the pair returns after 20 steps, so $\pi(5) = 20$.
-3. Modulo 6 the period is the least common multiple of the periods modulo 2 and 3, which is 24.
+1. Módulo 2, os pares são $(0,1)$, $(1,1)$, $(1,0)$, $(0,1)$, logo $\pi(2) = 3$.
+2. Módulo 5, o par retorna após 20 passos, logo $\pi(5) = 20$.
+3. Módulo 6, o período é o mínimo múltiplo comum dos períodos módulo 2 e 3, que é 24.
 
-## Why the period exists
+## Por que o período existe
 
-The Fibonacci recurrence is deterministic on the finite set of pairs modulo $n$, so every orbit is eventually periodic. Because the transition $(a,b) \mapsto (b,a+b)$ has determinant $-1$, which is a unit modulo $n$, it is invertible, so the orbit is purely periodic. The period divides $n^2$, and in practice it is much smaller.
+A recorrência de Fibonacci é determinística sobre o conjunto finito de pares módulo $n$, então toda órbita é eventualmente periódica. Como a transição $(a,b) \mapsto (b,a+b)$ tem determinante $-1$, que é uma unidade módulo $n$, ela é invertível, então a órbita é puramente periódica. O período divide $n^2$ e, na prática, é bem menor.

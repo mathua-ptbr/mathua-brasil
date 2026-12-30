@@ -1,15 +1,15 @@
-# The Adjacency Matrix
+# A Matriz de Adjacência
 
-**Adjacency matrix:** For a simple graph on $n$ vertices, the adjacency matrix $A$ is the $n \times n$ matrix with $A_{ij} = 1$ when $i$ and $j$ are adjacent and $A_{ij} = 0$ otherwise.
+**Matriz de adjacência:** Para um grafo simples com $n$ vértices, a matriz de adjacência $A$ é a matriz $n \times n$ com $A_{ij} = 1$ quando $i$ e $j$ são adjacentes e $A_{ij} = 0$ caso contrário.
 
-## From graph to matrix
+## Do grafo à matriz
 
-The matrix is symmetric with zero diagonal, and the sum of row $i$ is the degree of vertex $i$. A loopless undirected graph and its adjacency matrix carry the same information, so every graph property can be read from the matrix. For a multigraph the entries count edges, and for a weighted graph they hold the weights. Powers of $A$ count walks.
+A matriz é simétrica com diagonal nula, e a soma da linha $i$ é o grau do vértice $i$. Um grafo não direcionado sem laços e sua matriz de adjacência carregam a mesma informação, de modo que toda propriedade do grafo pode ser lida a partir da matriz. Para um multigrafo as entradas contam arestas, e para um grafo ponderado elas contêm os pesos. As potências de $A$ contam passeios.
 
-## Worked: walks of length two
+## Resolvido: passeios de comprimento dois
 
-The $(i,j)$ entry of $A^2$ counts the walks of length two from $i$ to $j$. In the cycle $C_4$ with vertices 1, 2, 3, 4 in order, $(A^2)_{11} = 2$, from the walks $1-2-1$ and $1-4-1$, and $(A^2)_{13} = 2$, from $1-2-3$ and $1-4-3$. The diagonal entry $(A^2)_{ii}$ equals the degree of $i$, because each neighbour gives one closed walk of length two.
+A entrada $(i,j)$ de $A^2$ conta os passeios de comprimento dois de $i$ a $j$. No ciclo $C_4$ com vértices 1, 2, 3, 4 em ordem, $(A^2)_{11} = 2$, proveniente dos passeios $1-2-1$ e $1-4-1$, e $(A^2)_{13} = 2$, proveniente de $1-2-3$ e $1-4-3$. A entrada diagonal $(A^2)_{ii}$ é igual ao grau de $i$, porque cada vizinho fornece um passeio fechado de comprimento dois.
 
-## What the spectrum sees
+## O que o espectro enxerga
 
-The eigenvalues of $A$ are the spectrum of the graph, and they encode structure. The number of closed walks of length $k$ is the sum of the $k$-th powers of the eigenvalues. A graph is bipartite exactly when its spectrum is symmetric about zero, so a connected graph is bipartite when its smallest eigenvalue is $-\rho$. Cospectral graphs share the spectrum but may not be isomorphic, which is why the spectrum alone does not determine a graph.
+Os autovalores de $A$ são o espectro do grafo, e eles codificam a estrutura. O número de passeios fechados de comprimento $k$ é a soma das $k$-ésimas potências dos autovalores. Um grafo é bipartido exatamente quando seu espectro é simétrico em relação ao zero, de modo que um grafo conexo é bipartido quando seu menor autovalor é $-\rho$. Grafos coespectrais compartilham o espectro, mas podem não ser isomorfos, e é por isso que o espectro sozinho não determina um grafo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one confident prediction",
-    "section": "Worked: one confident prediction",
+    "label": "Resolvido: uma previsão confiante",
+    "section": "Resolvido: uma previsão confiante",
     "subgoals": [
-      "Keep only the true-class term",
-      "Evaluate negative log probability",
-      "Reward sharper correct confidence"
+      "Manter apenas o termo da classe verdadeira",
+      "Calcular o logaritmo negativo da probabilidade",
+      "Recompensar uma confiança correta mais acentuada"
     ]
   },
   {
-    "label": "Worked: confident and wrong",
-    "section": "Worked: confident and wrong",
+    "label": "Resolvido: confiante e errado",
+    "section": "Resolvido: confiante e errado",
     "subgoals": [
-      "Score a confident mistake",
-      "Watch the loss grow without bound",
-      "Contrast with bounded squared error"
+      "Pontuar um erro confiante",
+      "Observar a perda crescer sem limite",
+      "Contrastar com o erro quadrático limitado"
     ]
   },
   {
-    "label": "When cross-entropy misleads",
-    "section": "When cross-entropy misleads",
+    "label": "Quando a entropia cruzada engana",
+    "section": "Quando a entropia cruzada engana",
     "subgoals": [
-      "Price one flipped label",
-      "See the boundary chase noise",
-      "Cap the penalty with smoothing"
+      "Pagar o preço de um rótulo invertido",
+      "Ver a fronteira perseguir o ruído",
+      "Limitar a penalidade com suavização"
     ]
   }
 ]

@@ -1,46 +1,46 @@
-# Ordinary and franchise deductibles and loss elimination
+# Franquias ordinárias e de franquia e razão de eliminação de perdas
 
-Deductibles require the policyholder to bear the first portion of each loss, reducing both the number and size of small claims. An ordinary deductible subtracts a fixed amount from each loss above the attachment, while a franchise deductible pays the full loss once it exceeds the threshold. Expected insurer payments and the loss elimination ratio quantify the effect of deductible design on insurance costs.
+As franquias exigem que o segurado arque com a primeira parcela de cada perda, reduzindo tanto o número quanto o tamanho dos sinistros pequenos. Uma franquia ordinária subtrai um valor fixo de cada perda acima do ponto de retenção, enquanto uma franquia de franquia paga a perda integral assim que ela ultrapassa o limite. Os pagamentos esperados da seguradora e a razão de eliminação de perdas quantificam o efeito do desenho da franquia sobre os custos do seguro.
 
-## Expected payment with an ordinary deductible
+## Pagamento esperado com uma franquia ordinária
 
-With an ordinary deductible $d$, the insurer pays $Y=(X-d)_+=\max(X-d,0)$ for a per-loss ground-up severity $X$. For exponential severity with mean $\theta$, the memoryless property gives $\mathrm{E}[Y]=\mathrm{E}[(X-d)_+]=\int_d^\infty(x-d)\theta^{-1}e^{-x/\theta}\,dx=\theta e^{-d/\theta}$. If the expected annual claim count is $n$, expected aggregate insurer payment is $n\theta e^{-d/\theta}$. With $n=50$, $\theta=1{,}000$ and $d=200$, expected payment per claim is $1{,}000e^{-0.2}=818.73$ and annual expected payment is $50(818.73)=40{,}936.53$.
+Com uma franquia ordinária $d$, a seguradora paga $Y=(X-d)_+=\max(X-d,0)$ para uma severidade bruta por perda $X$. Para severidade exponencial com média $\theta$, a propriedade sem memória fornece $\mathrm{E}[Y]=\mathrm{E}[(X-d)_+]=\int_d^\infty(x-d)\theta^{-1}e^{-x/\theta}\,dx=\theta e^{-d/\theta}$. Se o número esperado de sinistros anuais é $n$, o pagamento agregado esperado da seguradora é $n\theta e^{-d/\theta}$. Com $n=50$, $\theta=1{,}000$ e $d=200$, o pagamento esperado por sinistro é $1{,}000e^{-0.2}=818.73$ e o pagamento anual esperado é $50(818.73)=40{,}936.53$.
 
-## Expected payment with a franchise deductible
+## Pagamento esperado com uma franquia de franquia
 
-Under a franchise deductible, the insurer pays the full loss $X$ if $X>d$ and pays zero if $X\le d$. Thus the payment is $X\mathbf{1}_{X>d}$ and its expectation for exponential severity is $\int_d^\infty x\theta^{-1}e^{-x/\theta}\,dx=(d+\theta)e^{-d/\theta}$. Multiplying by expected claim count $n$ gives annual expected payment $n(d+\theta)e^{-d/\theta}$. With $n=50$, $\theta=1{,}000$ and $d=200$, this is $50(1{,}200)e^{-0.2}=60{,}000(0.818731)=49{,}123.88$, which is higher than the ordinary deductible payment because the insured loss above the threshold receives the full amount rather than only the excess.
+Sob uma franquia de franquia, a seguradora paga a perda integral $X$ se $X>d$ e paga zero se $X\le d$. Assim, o pagamento é $X\mathbf{1}_{X>d}$ e sua esperança para severidade exponencial é $\int_d^\infty x\theta^{-1}e^{-x/\theta}\,dx=(d+\theta)e^{-d/\theta}$. Multiplicando pelo número esperado de sinistros $n$, obtém-se o pagamento anual esperado $n(d+\theta)e^{-d/\theta}$. Com $n=50$, $\theta=1{,}000$ e $d=200$, isso é $50(1{,}200)e^{-0.2}=60{,}000(0.818731)=49{,}123.88$, que é maior do que o pagamento com franquia ordinária porque a perda segurada acima do limite recebe o valor integral em vez de apenas o excedente.
 
-## Loss elimination ratio under exponential severity
+## Razão de eliminação de perdas sob severidade exponencial
 
-The loss elimination ratio measures the fraction of ground-up expected loss removed by a deductible: $\mathrm{LER}=\mathrm{E}[X]-\mathrm{E}[(X-d)_+]/\mathrm{E}[X]$ for a loss or the analogous reduction for limited losses. For exponential severity, $\mathrm{LER}=1-e^{-d/\theta}$. With $\theta=1{,}000$ and $d=200$, $\mathrm{LER}=1-e^{-0.2}=1-0.818731=0.181269$, so the deductible eliminates about 18.13 percent of expected loss. The LER increases with $d/\theta$ and approaches one as the deductible grows large relative to the mean loss, but it does so at a decreasing rate.
+A razão de eliminação de perdas mede a fração da perda esperada bruta removida por uma franquia: $\mathrm{LER}=\mathrm{E}[X]-\mathrm{E}[(X-d)_+]/\mathrm{E}[X]$ para uma perda ou a redução análoga para perdas limitadas. Para severidade exponencial, $\mathrm{LER}=1-e^{-d/\theta}$. Com $\theta=1{,}000$ e $d=200$, $\mathrm{LER}=1-e^{-0.2}=1-0.818731=0.181269$, de modo que a franquia elimina cerca de 18,13 por cento da perda esperada. A LER aumenta com $d/\theta$ e tende a um à medida que a franquia cresce em relação à perda média, mas o faz a uma taxa decrescente.
 
-## Definition and notation
+## Definição e notação
 
-For a nonnegative ground-up loss $X$, an ordinary deductible $d\ge0$ makes the insurer payment $Y_{\text{ord}}=(X-d)_+=\max(X-d,0)$. A franchise deductible pays $Y_{\text{fran}}=X\mathbf{1}_{X>d}$. The loss elimination ratio for a deductible is $\mathrm{LER}=(\mathrm{E}[X]-\mathrm{E}[Y])/\mathrm{E}[X]$ when $\mathrm{E}[X]>0$ and $Y$ is the retained insured payment. For exponential severity with mean $\theta>0$, $\mathrm{E}[(X-d)_+]=\theta e^{-d/\theta}$, $\mathrm{E}[X\mathbf{1}_{X>d}]=(d+\theta)e^{-d/\theta}$, and $\mathrm{LER}=1-e^{-d/\theta}$. Deductibles require $d\ge0$ and finite means.
+Para uma perda bruta não negativa $X$, uma franquia ordinária $d\ge0$ faz com que o pagamento da seguradora seja $Y_{\text{ord}}=(X-d)_+=\max(X-d,0)$. Uma franquia de franquia paga $Y_{\text{fran}}=X\mathbf{1}_{X>d}$. A razão de eliminação de perdas para uma franquia é $\mathrm{LER}=(\mathrm{E}[X]-\mathrm{E}[Y])/\mathrm{E}[X]$ quando $\mathrm{E}[X]>0$ e $Y$ é o pagamento segurado retido. Para severidade exponencial com média $\theta>0$, $\mathrm{E}[(X-d)_+]=\theta e^{-d/\theta}$, $\mathrm{E}[X\mathbf{1}_{X>d}]=(d+\theta)e^{-d/\theta}$ e $\mathrm{LER}=1-e^{-d/\theta}$. As franquias exigem $d\ge0$ e médias finitas.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Deductibles apply separately to each loss or claim unless a different aggregate deductible is specified.
-- Severity has a known ground-up distribution, exponential with mean $\theta$ in the closed-form examples, and claim count is independent of severity.
-- The ordinary deductible payment is capped only by the loss amount above $d$; policy limits are considered separately unless added to the contract.
-- The loss elimination ratio uses ground-up expected loss in the denominator and requires positive expected severity.
+- As franquias aplicam-se separadamente a cada perda ou sinistro, a menos que uma franquia agregada diferente seja especificada.
+- A severidade tem uma distribuição bruta conhecida, exponencial com média $\theta$ nos exemplos de forma fechada, e o número de sinistros é independente da severidade.
+- O pagamento com franquia ordinária é limitado apenas pelo valor da perda acima de $d$; os limites de apólice são considerados separadamente, a menos que sejam adicionados ao contrato.
+- A razão de eliminação de perdas usa a perda esperada bruta no denominador e exige severidade esperada positiva.
 
-## Derivation
+## Dedução
 
-For any nonnegative $X$, $\mathrm{E}[(X-d)_+]=\int_d^\infty\Pr(X>t)\,dt=\int_d^\infty(x-d)f_X(x)\,dx$. For exponential survival $\Pr(X>t)=e^{-t/\theta}$, the survival integral gives $\int_d^\infty e^{-t/\theta}\,dt=\theta e^{-d/\theta}$. For the franchise payment, $\mathrm{E}[X\mathbf{1}_{X>d}]=\int_d^\infty x\theta^{-1}e^{-x/\theta}\,dx$; integrating by parts or writing $x=(x-d)+d$ yields $\theta e^{-d/\theta}+d e^{-d/\theta}=(d+\theta)e^{-d/\theta}$. The LER is $(\theta-\theta e^{-d/\theta})/\theta=1-e^{-d/\theta}$ for decomposable loss expectation; multiplying expected claim count by the per-claim expectation gives annual aggregate expected payments.
+Para qualquer $X$ não negativa, $\mathrm{E}[(X-d)_+]=\int_d^\infty\Pr(X>t)\,dt=\int_d^\infty(x-d)f_X(x)\,dx$. Para a sobrevivência exponencial $\Pr(X>t)=e^{-t/\theta}$, a integral de sobrevivência fornece $\int_d^\infty e^{-t/\theta}\,dt=\theta e^{-d/\theta}$. Para o pagamento de franquia, $\mathrm{E}[X\mathbf{1}_{X>d}]=\int_d^\infty x\theta^{-1}e^{-x/\theta}\,dx$; integrando por partes ou escrevendo $x=(x-d)+d$, obtém-se $\theta e^{-d/\theta}+d e^{-d/\theta}=(d+\theta)e^{-d/\theta}$. A LER é $(\theta-\theta e^{-d/\theta})/\theta=1-e^{-d/\theta}$ para a esperança de perda decomponível; multiplicar o número esperado de sinistros pela esperança por sinistro fornece os pagamentos agregados anuais esperados.
 
-## Worked example
+## Exemplo resolvido
 
-Let expected claim count be $n=50$, exponential severity mean $\theta=1{,}000$ and deductible $d=200$. For an ordinary deductible, expected insurer payment per loss is $\theta e^{-d/\theta}=1{,}000e^{-0.2}=818.73$, and annual aggregate expected payment is $50(818.73)=40{,}936.53$. For a franchise deductible, expected payment per loss is $(d+\theta)e^{-d/\theta}=1{,}200(0.818731)=982.48$, giving annual expected payment $49{,}123.88$. The ground-up expected annual loss is $50(1{,}000)=50{,}000$, so the ordinary deductible LER is $1-e^{-0.2}=0.181269$, and the eliminated loss is $50{,}000-40{,}936.53=9{,}063.47$.
+Seja o número esperado de sinistros $n=50$, a média de severidade exponencial $\theta=1{,}000$ e a franquia $d=200$. Para uma franquia ordinária, o pagamento esperado da seguradora por perda é $\theta e^{-d/\theta}=1{,}000e^{-0.2}=818.73$, e o pagamento agregado anual esperado é $50(818.73)=40{,}936.53$. Para uma franquia de franquia, o pagamento esperado por perda é $(d+\theta)e^{-d/\theta}=1{,}200(0.818731)=982.48$, resultando em pagamento anual esperado de $49{,}123.88$. A perda anual bruta esperada é $50(1{,}000)=50{,}000$, então a LER da franquia ordinária é $1-e^{-0.2}=0.181269$, e a perda eliminada é $50{,}000-40{,}936.53=9{,}063.47$.
 
-## Counterexample
+## Contraexemplo
 
-The shortcut formulas in $d$ and $\theta$ require the exponential memoryless severity. For a uniform severity on $[0,M]$, an ordinary deductible $d<M$ has expected payment $\int_d^M(x-d)/(M)\,dx=(M-d)^2/(2M)$, not $\theta e^{-d/\theta}$. Using the exponential formula with $\theta=M/2$ and $d=M/4$ can give a very different answer because exponential severity has infinite right support while uniform severity is bounded. Another failure is to apply a per-claim deductible to aggregate annual losses; if a policy has three small claims below $d$, an aggregate deductible may pay on the sum even though no single claim exceeds the per-claim threshold. Finally, if $d$ exceeds the maximum possible loss, the ordinary payment is zero, while the exponential formula remains positive for every finite $d$.
+As fórmulas abreviadas em $d$ e $\theta$ exigem a severidade exponencial sem memória. Para uma severidade uniforme em $[0,M]$, uma franquia ordinária $d<M$ tem pagamento esperado $\int_d^M(x-d)/(M)\,dx=(M-d)^2/(2M)$, não $\theta e^{-d/\theta}$. Usar a fórmula exponencial com $\theta=M/2$ e $d=M/4$ pode dar uma resposta muito diferente porque a severidade exponencial tem suporte à direita infinito, enquanto a severidade uniforme é limitada. Outra falha é aplicar uma franquia por sinistro a perdas anuais agregadas; se uma apólice tem três sinistros pequenos abaixo de $d$, uma franquia agregada pode pagar sobre a soma mesmo que nenhum sinistro individual ultrapasse o limite por sinistro. Por fim, se $d$ excede a perda máxima possível, o pagamento ordinário é zero, enquanto a fórmula exponencial permanece positiva para todo $d$ finito.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to assume the franchise deductible payment equals the ordinary payment plus $d$; it is $X$ on $X>d$, which equals the ordinary payment $X-d$ plus $d$, so conditional on exceeding $d$ it is larger by $d$, but the unconditional expectation differs by $d e^{-d/\theta}$ because the probability of exceeding $d$ is $e^{-d/\theta}$. Another error is to write the LER as $d/\theta$ or as $d/\mathrm{E}[X]$; the exponential LER is $1-e^{-d/\theta}$, which is nonlinear and less than $d/\theta$ for positive $d/\theta$. Finally, forgetting to multiply a per-claim expectation by the expected claim count gives a per-claim number when the question asks for an annual aggregate amount.
+Um erro comum é supor que o pagamento com franquia de franquia é igual ao pagamento ordinário mais $d$; ele é $X$ em $X>d$, o que equivale ao pagamento ordinário $X-d$ mais $d$, de modo que, condicionado a ultrapassar $d$, é maior em $d$, mas a esperança incondicional difere em $d e^{-d/\theta}$ porque a probabilidade de ultrapassar $d$ é $e^{-d/\theta}$. Outro erro é escrever a LER como $d/\theta$ ou como $d/\mathrm{E}[X]$; a LER exponencial é $1-e^{-d/\theta}$, que é não linear e menor que $d/\theta$ para $d/\theta$ positivo. Por fim, esquecer de multiplicar uma esperança por sinistro pelo número esperado de sinistros fornece um número por sinistro quando a questão pede um valor agregado anual.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Claim frequency and severity distributions. It provides the foundation for Policy limits, coinsurance and limited expected value.
+Esta lição baseia-se em Distribuições de frequência e severidade de sinistros. Ela fornece a base para Limites de apólice, cosseguro e valor esperado limitado.

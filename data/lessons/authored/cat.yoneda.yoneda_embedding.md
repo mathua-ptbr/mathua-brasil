@@ -1,41 +1,41 @@
-# The Yoneda embedding
+# O mergulho de Yoneda
 
-Every category embeds fully faithfully into its category of presheaves through the Yoneda embedding, which sends an object to its representable presheaf. This embedding turns abstract objects into concrete set-valued functors and is the categorical version of the Cayley representation. This lesson defines the embedding, computes its action on hom-sets and counts representable presheaves up to natural isomorphism.
+Toda categoria se mergulha plenamente fiel em sua categoria de pré-feixes por meio do mergulho de Yoneda, que envia um objeto ao seu pré-feixe representável. Esse mergulho transforma objetos abstratos em funtores concretos com valores em conjuntos e é a versão categórica da representação de Cayley. Esta lição define o mergulho, calcula sua ação sobre hom-conjuntos e conta os pré-feixes representáveis a menos de isomorfismo natural.
 
-## Definition and notation
+## Definição e notação
 
-The **Yoneda embedding** $y:\mathcal{C}\to[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ sends an object $A$ to the presheaf $y(A)=\operatorname{Hom}_{\mathcal{C}}(-,A)$ and a morphism $f:A\to B$ to the natural transformation $y(A)\Rightarrow y(B)$ given by postcomposition with $f$. The presheaf category $[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ is also called the category of presheaves on $\mathcal{C}$.
+O **mergulho de Yoneda** $y:\mathcal{C}\to[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ envia um objeto $A$ ao pré-feixe $y(A)=\operatorname{Hom}_{\mathcal{C}}(-,A)$ e um morfismo $f:A\to B$ à transformação natural $y(A)\Rightarrow y(B)$ dada pela pós-composição com $f$. A categoria de pré-feixes $[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ também é chamada de categoria de pré-feixes sobre $\mathcal{C}$.
 
-## The Yoneda embedding and representable presheaves
+## O mergulho de Yoneda e os pré-feixes representáveis
 
-The category of elements of $y(A)=\operatorname{Hom}(-,A)$ is the slice category over $A$: its objects are morphisms $x\to A$. In a finite category with $n$ objects, $k$ endomorphisms at each object and $m$ morphisms from each other object into $A$, this slice has $k+(n-1)m$ objects. This identifies the concrete data of a representable presheaf as the generalized elements of $A$.
+A categoria de elementos de $y(A)=\operatorname{Hom}(-,A)$ é a categoria de fatias sobre $A$: seus objetos são os morfismos $x\to A$. Em uma categoria finita com $n$ objetos, $k$ endomorfismos em cada objeto e $m$ morfismos de cada outro objeto em $A$, essa fatia tem $k+(n-1)m$ objetos. Isso identifica os dados concretos de um pré-feixe representável como os elementos generalizados de $A$.
 
-## Fully faithful embedding and natural transformations
+## Mergulho plenamente fiel e transformações naturais
 
-The Yoneda embedding is fully faithful: natural transformations $y(A)\Rightarrow y(B)$ are in bijection with morphisms $A\to B$. In the category of finite sets, a morphism $A\to B$ is a function and the number of natural transformations between the representable presheaves is $b^a$ where $|A|=a$ and $|B|=b$. The direction reverses twice because the hom functor is contravariant in its first variable and the natural transformation is covariant in the morphism.
+O mergulho de Yoneda é plenamente fiel: as transformações naturais $y(A)\Rightarrow y(B)$ estão em bijeção com os morfismos $A\to B$. Na categoria dos conjuntos finitos, um morfismo $A\to B$ é uma função e o número de transformações naturais entre os pré-feixes representáveis é $b^a$, onde $|A|=a$ e $|B|=b$. A direção se inverte duas vezes porque o funtor hom é contravariante em sua primeira variável e a transformação natural é covariante no morfismo.
 
-## Representable presheaves up to isomorphism
+## Pré-feixes representáveis a menos de isomorfismo
 
-Representable presheaves $y(A)$ and $y(B)$ are naturally isomorphic exactly when $A$ and $B$ are isomorphic. Hence the number of representable presheaves up to natural isomorphism equals the number of isomorphism classes of objects in the category. If a finite category has $n$ objects partitioned into isomorphism classes of size $k$ each, there are $n/k$ representable presheaves up to isomorphism, one for each class.
+Os pré-feixes representáveis $y(A)$ e $y(B)$ são naturalmente isomorfos exatamente quando $A$ e $B$ são isomorfos. Portanto, o número de pré-feixes representáveis a menos de isomorfismo natural é igual ao número de classes de isomorfismo de objetos da categoria. Se uma categoria finita tem $n$ objetos particionados em classes de isomorfismo de tamanho $k$ cada, há $n/k$ pré-feixes representáveis a menos de isomorfismo, um para cada classe.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** The Yoneda embedding $y:\mathcal{C}\to[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ is fully faithful and an object $A$ is uniquely determined up to isomorphism by the representable presheaf $y(A)$.
+**Teorema.** O mergulho de Yoneda $y:\mathcal{C}\to[\mathcal{C}^{\mathrm{op}},\mathbf{Set}]$ é plenamente fiel e um objeto $A$ é determinado de forma única a menos de isomorfismo pelo pré-feixe representável $y(A)$.
 
-- Proof. Full faithfulness is the Yoneda lemma applied to the presheaf $\operatorname{Hom}(-,B)$: natural transformations $\operatorname{Hom}(-,A)\Rightarrow\operatorname{Hom}(-,B)$ correspond bijectively to elements of $\operatorname{Hom}(A,B)$ by evaluating at $1_A$ and naturality recovers the transformation from the morphism. Faithfulness follows because two morphisms giving the same natural transformation agree on $1_A$ and fullness because every morphism $A\to B$ gives a natural transformation by postcomposition. If $y(A)\cong y(B)$, full faithfulness turns the natural isomorphism into a pair of morphisms $A\to B$ and $B\to A$ whose composites correspond to identity natural transformations, hence are identities, so $A\cong B$.
+- Prova. A plena fidelidade é o lema de Yoneda aplicado ao pré-feixe $\operatorname{Hom}(-,B)$: as transformações naturais $\operatorname{Hom}(-,A)\Rightarrow\operatorname{Hom}(-,B)$ correspondem bijetivamente a elementos de $\operatorname{Hom}(A,B)$ ao se avaliar em $1_A$, e a naturalidade recupera a transformação a partir do morfismo. A fidelidade segue porque dois morfismos que dão a mesma transformação natural coincidem em $1_A$, e a plenitude porque todo morfismo $A\to B$ dá uma transformação natural por pós-composição. Se $y(A)\cong y(B)$, a plena fidelidade transforma o isomorfismo natural em um par de morfismos $A\to B$ e $B\to A$ cujas composições correspondem a transformações naturais identidade, logo são identidades, de modo que $A\cong B$.
 
-## Worked example
+## Exemplo resolvido
 
-Let a finite category have 6 objects in isomorphism classes of size 2 each, so it has 3 representable presheaves up to isomorphism. If the category has 4 objects, 2 endomorphisms at each object and 3 morphisms from each other object into a fixed object $A$, the category of elements of $y(A)$ has $2+3\cdot3=11$ objects. In the presheaf category on finite sets, the number of natural transformations $y(A)\Rightarrow y(B)$ is $5^3=125$ when $|A|=3$ and $|B|=5$.
+Suponha que uma categoria finita tenha 6 objetos em classes de isomorfismo de tamanho 2 cada, de modo que ela tem 3 pré-feixes representáveis a menos de isomorfismo. Se a categoria tem 4 objetos, 2 endomorfismos em cada objeto e 3 morfismos de cada outro objeto em um objeto fixado $A$, a categoria de elementos de $y(A)$ tem $2+3\cdot3=11$ objetos. Na categoria de pré-feixes sobre conjuntos finitos, o número de transformações naturais $y(A)\Rightarrow y(B)$ é $5^3=125$ quando $|A|=3$ e $|B|=5$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The Yoneda embedding is not essentially surjective in general. On finite sets let $F(X)$ be the set of subsets of $X$ of cardinality at most one; pullback makes $F$ a presheaf. If $F$ were representable by a finite set $A$, then $|F(X)|=|X|^{|A|}$ for every finite $X$. At a one-element set $X$, $F(X)$ has two elements, the empty set and the singleton, while $|X|^{|A|}=1$ for every $A$. Thus $F$ is not representable.
+O mergulho de Yoneda não é essencialmente sobrejetor em geral. Sobre conjuntos finitos, seja $F(X)$ o conjunto dos subconjuntos de $X$ de cardinalidade no máximo um; o pullback torna $F$ um pré-feixe. Se $F$ fosse representável por um conjunto finito $A$, então $|F(X)|=|X|^{|A|}$ para todo $X$ finito. Em um conjunto unitário $X$, $F(X)$ tem dois elementos, o conjunto vazio e o conjunto unitário, enquanto $|X|^{|A|}=1$ para todo $A$. Assim, $F$ não é representável.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to think that the Yoneda embedding is an isomorphism of categories. It is fully faithful but its essential image consists only of representable presheaves, a small subclass of all presheaves. On finite sets the presheaf of subsets of cardinality at most one is not representable, so the Yoneda embedding is not essentially surjective and hence not an isomorphism of categories.
+Um erro comum é pensar que o mergulho de Yoneda é um isomorfismo de categorias. Ele é plenamente fiel, mas sua imagem essencial consiste apenas nos pré-feixes representáveis, uma subclasse pequena de todos os pré-feixes. Sobre conjuntos finitos, o pré-feixe dos subconjuntos de cardinalidade no máximo um não é representável, de modo que o mergulho de Yoneda não é essencialmente sobrejetor e, portanto, não é um isomorfismo de categorias.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on the Yoneda lemma and presheaves. It leads to presheaf categories, the Cayley embedding of groups via Yoneda, the Dedekind-MacNeille completion and density of representables among presheaves.
+Esta lição se apoia no lema de Yoneda e nos pré-feixes. Ela conduz às categorias de pré-feixes, ao mergulho de Cayley de grupos via Yoneda, ao completamento de Dedekind-MacNeille e à densidade dos representáveis entre os pré-feixes.

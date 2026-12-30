@@ -1,29 +1,29 @@
 [
   {
-    "label": "Posets, filters and generic extensions",
-    "section": "Posets, filters and generic extensions",
+    "label": "Conjuntos parcialmente ordenados, filtros e extensões genéricas",
+    "section": "Posets, filtros e extensões genéricas",
     "subgoals": [
-      "Test whether a subset of a forcing poset is dense and whether a filter is directed and upward closed",
-      "Construct an M-generic filter by the Rasiowa-Sikorski descending sequence over countably many dense sets",
-      "Interpret a P-name tau^G and show that check names recover ground-model sets"
+      "Testar se um subconjunto de um poset de forcing é denso e se um filtro é direcionado e fechado para cima",
+      "Construir um filtro M-genérico pela sequência descendente de Rasiowa-Sikorski sobre uma quantidade enumerável de conjuntos densos",
+      "Interpretar um P-nome tau^G e mostrar que os nomes de verificação recuperam conjuntos do modelo de base"
     ]
   },
   {
-    "label": "The forcing relation and preservation theorems",
-    "section": "The forcing relation and preservation theorems",
+    "label": "A relação de forcing e os teoremas de preservação",
+    "section": "A relação de forcing e os teoremas de preservação",
     "subgoals": [
-      "State the recursive clauses for p forcing membership, equality, negation, conjunction and existential quantification",
-      "Prove the truth lemma linking p in G forcing phi to satisfaction in M[G]",
-      "Use the kappa-chain condition to preserve cardinals and cofinalities in a generic extension"
+      "Enunciar as cláusulas recursivas para p forçar pertinência, igualdade, negação, conjunção e quantificação existencial",
+      "Provar o lema da verdade que liga p em G forçando phi à satisfação em M[G]",
+      "Usar a condição da cadeia kappa para preservar cardinais e cofinalidades em uma extensão genérica"
     ]
   },
   {
-    "label": "Generic filters, names and the truth lemma",
-    "section": "Generic filters, names and the truth lemma",
+    "label": "Filtros genéricos, nomes e o lema da verdade",
+    "section": "Filtros genéricos, nomes e o lema da verdade",
     "subgoals": [
-      "Count finite conditions and downward-closed subsets of small forcing posets",
-      "Explain why a generic filter cannot lie in the ground model using a diagonal dense set",
-      "Verify that the forcing relation is definable in the ground model by recursion on formula and name rank"
+      "Contar condições finitas e subconjuntos fechados para baixo de posets de forcing pequenos",
+      "Explicar por que um filtro genérico não pode estar no modelo de base usando um conjunto denso diagonal",
+      "Verificar que a relação de forcing é definível no modelo de base por recursão sobre a fórmula e o posto do nome"
     ]
   }
 ]

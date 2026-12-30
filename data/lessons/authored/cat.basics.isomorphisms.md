@@ -1,41 +1,41 @@
-# Isomorphisms and split morphisms
+# Isomorfismos e morfismos divididos
 
-An isomorphism is a morphism with a two-sided inverse, the categorical notion of a reversible arrow. Split monomorphisms and split epimorphisms supply one-sided inverses and connect cancellation to retractions and sections. This lesson states the basic laws, counts split retractions in finite sets and studies inverse pairs in finite groupoids.
+Um isomorfismo é um morfismo com inverso bilateral, a noção categórica de uma seta reversível. Monomorfismos divididos e epimorfismos divididos fornecem inversos unilaterais e conectam o cancelamento a retrações e seções. Esta lição enuncia as leis básicas, conta retrações divididas em conjuntos finitos e estuda pares inversos em grupoides finitos.
 
-## Definition and notation
+## Definição e notação
 
-A morphism $f:x\to y$ is an **isomorphism** if there exists $g:y\to x$ with $g\circ f=1_x$ and $f\circ g=1_y$. Then $g$ is the inverse of $f$ and is unique. A **split monomorphism** is a morphism $i:x\to y$ with a retraction $r:y\to x$ satisfying $r\circ i=1_x$. A **split epimorphism** is a morphism $p:y\to x$ with a section $s:x\to y$ satisfying $p\circ s=1_x$.
+Um morfismo $f:x\to y$ é um **isomorfismo** se existe $g:y\to x$ com $g\circ f=1_x$ e $f\circ g=1_y$. Então $g$ é o inverso de $f$ e é único. Um **monomorfismo dividido** é um morfismo $i:x\to y$ com uma retração $r:y\to x$ satisfazendo $r\circ i=1_x$. Um **epimorfismo dividido** é um morfismo $p:y\to x$ com uma seção $s:x\to y$ satisfazendo $p\circ s=1_x$.
 
-## Isomorphisms and two-sided inverses
+## Isomorfismos e inversos bilaterais
 
-Being an isomorphism requires both inverse equations. In $\mathbf{Set}$ isomorphisms are bijections, so an isomorphism from an $n$-element set to an $m$-element set exists exactly when $n=m$ and then there are $n!$ choices. The inverse of an isomorphism is unique and isomorphisms are closed under composition: $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$.
+Ser um isomorfismo exige ambas as equações de inverso. Em $\mathbf{Set}$ os isomorfismos são bijeções, então um isomorfismo de um conjunto de $n$ elementos para um conjunto de $m$ elementos existe exatamente quando $n=m$ e, nesse caso, há $n!$ escolhas. O inverso de um isomorfismo é único e os isomorfismos são fechados sob composição: $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$.
 
-## Split monomorphisms and retractions
+## Monomorfismos divididos e retrações
 
-A split monomorphism is a monomorphism that is a section of some retraction. In $\mathbf{Set}$ every injection $i:X\to Y$ splits: choose a retraction $r$ that sends each point of $X$ back to itself and sends every element of $Y\setminus i(X)$ to any chosen element of $X$. If $|X|=a$ and $|Y|=b$, the number of pairs $(i,r)$ is $b(b-1)\cdots(b-a+1)\cdot a^{b-a}$. The injection $i$ is chosen first and then the $b-a$ remaining elements of $Y$ choose their images under $r$ freely.
+Um monomorfismo dividido é um monomorfismo que é seção de alguma retração. Em $\mathbf{Set}$ toda injeção $i:X\to Y$ se divide: escolha uma retração $r$ que envia cada ponto de $X$ de volta a si mesmo e envia cada elemento de $Y\setminus i(X)$ a qualquer elemento escolhido de $X$. Se $|X|=a$ e $|Y|=b$, o número de pares $(i,r)$ é $b(b-1)\cdots(b-a+1)\cdot a^{b-a}$. A injeção $i$ é escolhida primeiro e então os $b-a$ elementos restantes de $Y$ escolhem livremente suas imagens sob $r$.
 
-## Inverse pairs in finite groupoids
+## Pares inversos em grupoides finitos
 
-In a groupoid every morphism is an isomorphism. For a disjoint union of $n$ copies of a one-object groupoid whose morphisms form a cyclic group of order $k$, inversion pairs each morphism with its inverse. The equation $g^2=1$ has one solution in a cyclic group of odd order and two solutions in a cyclic group of even order. Hence each copy has $(k+1)/2$ or $(k+2)/2$ unordered inverse pairs and $n$ copies multiply that count by $n$.
+Em um grupoide todo morfismo é um isomorfismo. Para uma união disjunta de $n$ cópias de um grupoide de um único objeto cujos morfismos formam um grupo cíclico de ordem $k$, a inversão emparelha cada morfismo com seu inverso. A equação $g^2=1$ tem uma solução em um grupo cíclico de ordem ímpar e duas soluções em um grupo cíclico de ordem par. Portanto, cada cópia tem $(k+1)/2$ ou $(k+2)/2$ pares inversos não ordenados e $n$ cópias multiplicam essa contagem por $n$.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** A morphism is an isomorphism if and only if it is both a split monomorphism and a split epimorphism.
+**Proposição.** Um morfismo é um isomorfismo se e somente se é ao mesmo tempo um monomorfismo dividido e um epimorfismo dividido.
 
-- Proof. If $f$ has inverse $g$, then $g$ is both a retraction and a section of $f$. Conversely, suppose $r\circ f=1_x$ and $f\circ s=1_x$ for the same morphism $f:x\to y$. Then $r=r\circ 1_y=r\circ(f\circ s)=(r\circ f)\circ s=1_x\circ s=s$. Thus the one-sided inverse is equal on both sides and $f$ has a two-sided inverse.
+- Prova. Se $f$ tem inverso $g$, então $g$ é ao mesmo tempo uma retração e uma seção de $f$. Reciprocamente, suponha que $r\circ f=1_x$ e $f\circ s=1_x$ para o mesmo morfismo $f:x\to y$. Então $r=r\circ 1_y=r\circ(f\circ s)=(r\circ f)\circ s=1_x\circ s=s$. Assim, o inverso unilateral é igual em ambos os lados e $f$ tem um inverso bilateral.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$ take $|X|=2$ and $|Y|=4$. The injections $i:X\to Y$ number $4\cdot 3=12$. For each injection the two remaining points of $Y$ each choose one of the 2 points of $X$ as their image under $r$, giving $2^2=4$ retractions. Thus there are $12\cdot 4=48$ split-retraction pairs. In a cyclic group of order 6, inversion fixes the two elements of order at most 2 and pairs the other 4 elements into 2 pairs, giving 4 unordered inverse pairs or 12 across three disjoint copies.
+Em $\mathbf{Set}$ tome $|X|=2$ e $|Y|=4$. As injeções $i:X\to Y$ são em número de $4\cdot 3=12$. Para cada injeção, os dois pontos restantes de $Y$ escolhem cada um um dos 2 pontos de $X$ como sua imagem sob $r$, dando $2^2=4$ retrações. Assim, há $12\cdot 4=48$ pares de retração dividida. Em um grupo cíclico de ordem 6, a inversão fixa os dois elementos de ordem no máximo 2 e emparelha os outros 4 elementos em 2 pares, dando 4 pares inversos não ordenados ou 12 ao longo de três cópias disjuntas.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-In the category of topological spaces the inclusion of a closed interval into the plane is a monomorphism but not a split monomorphism: a continuous map from the plane onto the interval would contradict invariance of domain. So not every monomorphism in a category splits, even though every injection of sets does.
+Na categoria dos espaços topológicos, a inclusão de um intervalo fechado no plano é um monomorfismo, mas não um monomorfismo dividido: uma aplicação contínua do plano sobre o intervalo contradiria a invariância do domínio. Portanto, nem todo monomorfismo em uma categoria se divide, ainda que toda injeção de conjuntos se divida.
 
-### Common mistake
+### Erro comum
 
-A common error is to think that a morphism having a left inverse and a right inverse separately guarantees a two-sided inverse without checking that the two-sided equations use the same morphism. The proof above shows this is true for the same morphism $f$; however, a monomorphism that is not split has no left inverse at all and a bimorphism need not be an isomorphism in a general category.
+Um erro comum é pensar que um morfismo ter um inverso à esquerda e um inverso à direita separadamente garante um inverso bilateral sem verificar que as equações bilaterais usam o mesmo morfismo. A prova acima mostra que isso é verdade para o mesmo morfismo $f$; no entanto, um monomorfismo que não é dividido não tem inverso à esquerda algum e um bimorfismo não precisa ser um isomorfismo em uma categoria geral.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on monomorphisms and epimorphisms. It leads to groupoids, inverse pairs in finite categories and the definition of equivalent categories, which only require natural isomorphisms rather than strict inverses.
+Esta lição se baseia em monomorfismos e epimorfismos. Ela conduz a grupoides, pares inversos em categorias finitas e à definição de categorias equivalentes, que exigem apenas isomorfismos naturais em vez de inversos estritos.

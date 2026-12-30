@@ -1,21 +1,21 @@
-# Group Automorphisms
+# Automorfismos de Grupos
 
-**Automorphism:** An automorphism of a group $G$ is an isomorphism from $G$ to itself. The automorphisms form a group $\operatorname{Aut}(G)$ under composition, with the identity map as unit.
+**Automorfismo:** Um automorfismo de um grupo $G$ é um isomorfismo de $G$ nele mesmo. Os automorfismos formam um grupo $\operatorname{Aut}(G)$ sob composição, com a aplicação identidade como elemento neutro.
 
-## Structure-preserving bijections
+## Bijções que preservam a estrutura
 
-An automorphism must be a bijection and satisfy $\varphi(xy) = \varphi(x)\varphi(y)$. It sends the identity to the identity and preserves the order of every element, so it permutes the elements of each order among themselves. That constraint is what keeps $\operatorname{Aut}(G)$ from being all of the symmetric group on the elements.
+Um automorfismo deve ser uma bijção e satisfazer $\varphi(xy) = \varphi(x)\varphi(y)$. Ele leva o elemento neutro no elemento neutro e preserva a ordem de cada elemento, de modo que permuta entre si os elementos de cada ordem. Essa restrição é o que impede que $\operatorname{Aut}(G)$ seja todo o grupo simétrico sobre os elementos.
 
-## Worked: Aut(Z_5) has four elements
+## Resolvido: Aut(Z_5) tem quatro elementos
 
-A homomorphism from $Z_5$ is fixed by the image of the generator 1.
+Um homomorfismo a partir de $Z_5$ fica determinado pela imagem do gerador 1.
 
-1. If $\varphi(1) = k$, then $\varphi(n) = nk \bmod 5$.
-2. For $\varphi$ to be bijective, $k$ must generate $Z_5$, so $k \in \{1, 2, 3, 4\}$.
-3. Multiplication by each of those four values is bijective.
+1. Se $\varphi(1) = k$, então $\varphi(n) = nk \bmod 5$.
+2. Para que $\varphi$ seja bijetora, $k$ deve gerar $Z_5$, logo $k \in \{1, 2, 3, 4\}$.
+3. A multiplicação por cada um desses quatro valores é bijetora.
 
-So $\operatorname{Aut}(Z_5)$ has $4 = \varphi(5)$ elements. More generally $\operatorname{Aut}(Z_n)$ has $\varphi(n)$ elements, isomorphic to the unit group $(Z/nZ)^\times$.
+Assim, $\operatorname{Aut}(Z_5)$ tem $4 = \varphi(5)$ elementos. De modo mais geral, $\operatorname{Aut}(Z_n)$ tem $\varphi(n)$ elementos, isomorfo ao grupo das unidades $(Z/nZ)^\times$.
 
-## Inner automorphisms
+## Automorfismos internos
 
-Conjugation by a fixed element, $\iota_g(x) = gxg^{-1}$, is always an automorphism, called inner. The map $g \mapsto \iota_g$ is a homomorphism from $G$ to $\operatorname{Aut}(G)$ whose kernel is $Z(G)$, so the inner automorphisms form a subgroup isomorphic to $G/Z(G)$, and that subgroup is normal in $\operatorname{Aut}(G)$.
+A conjugação por um elemento fixo, $\iota_g(x) = gxg^{-1}$, é sempre um automorfismo, chamado interno. A aplicação $g \mapsto \iota_g$ é um homomorfismo de $G$ em $\operatorname{Aut}(G)$ cujo núcleo é $Z(G)$, de modo que os automorfismos internos formam um subgrupo isomorfo a $G/Z(G)$, e esse subgrupo é normal em $\operatorname{Aut}(G)$.

@@ -1,17 +1,17 @@
-# The inverse function theorem
+# O teorema da função inversa
 
-The inverse function theorem says a differentiable map with invertible derivative is locally invertible, with a differentiable inverse.
+O teorema da função inversa diz que uma aplicação diferenciável com derivada invertível é localmente invertível, com inversa diferenciável.
 
-## Local invertibility
+## Invertibilidade local
 
-If \(f\) is continuously differentiable near \(a\) and \(f'(a) \ne 0\), then \(f\) maps a small interval around \(a\) one-to-one onto an interval around \(f(a)\). For \(f(t) = t^3 + t\) at \(a = 1\) the derivative is 4, and near 2 the map is invertible on a small interval.
+Se \(f\) é continuamente diferenciável perto de \(a\) e \(f'(a) \ne 0\), então \(f\) aplica um pequeno intervalo em torno de \(a\) de forma injetora sobre um intervalo em torno de \(f(a)\). Para \(f(t) = t^3 + t\) em \(a = 1\) a derivada é 4, e perto de 2 a aplicação é invertível em um pequeno intervalo.
 
-## The derivative of the inverse
+## A derivada da inversa
 
-The inverse satisfies \((f^{-1})'(b) = 1/f'(a)\) where \(b = f(a)\). Here \(f(1) = 2\) and \(f'(1) = 4\), so the inverse has derivative \(1/4\) at 2. Solving \(x^3 + x = 2.1\) gives \(x \approx 1.0245\), and \((1.0245 - 1)/0.1 \approx 0.245\), which matches \(1/4\).
+A inversa satisfaz \((f^{-1})'(b) = 1/f'(a)\) onde \(b = f(a)\). Aqui \(f(1) = 2\) e \(f'(1) = 4\), então a inversa tem derivada \(1/4\) em 2. Resolver \(x^3 + x = 2,1\) dá \(x \approx 1,0245\), e \((1,0245 - 1)/0,1 \approx 0,245\), o que confere com \(1/4\).
 
-## Global consequences
+## Consequências globais
 
-If \(f'\) never vanishes and \(f\) is proper, the local inverses patch into a global one. The exponential map has derivative \(e^t > 0\) everywhere and is a bijection onto the positive reals, with inverse \(\ln\). The theorem is the reason the logarithm is differentiable with derivative \(1/b\).
+Se \(f'\) nunca se anula e \(f\) é própria, as inversas locais se colam em uma inversa global. A aplicação exponencial tem derivada \(e^t > 0\) em toda parte e é uma bijeção sobre os reais positivos, com inversa \(\ln\). O teorema é a razão pela qual o logaritmo é diferenciável com derivada \(1/b\).
 
-The theorem turns a nonzero derivative into a local coordinate change, and a patching argument carries the local statement to the whole domain.
+O teorema transforma uma derivada não nula em uma mudança de coordenadas local, e um argumento de colagem leva o enunciado local a todo o domínio.

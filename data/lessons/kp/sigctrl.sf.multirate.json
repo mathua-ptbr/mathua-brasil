@@ -1,29 +1,29 @@
 [
   {
-    "label": "Decimation and downsampling rate",
-    "section": "Decimation and downsampling rate",
+    "label": "Taxa de decimação e subamostragem",
+    "section": "Taxa de decimação e subamostragem",
     "subgoals": [
-      "Divide input sample rate by integer decimation factor M",
-      "State the anti-aliasing cutoff limit fs over 2M",
-      "Explain why downsampling is a rate reduction not a bandwidth expansion"
+      "Dividir a taxa de amostragem de entrada pelo fator inteiro de decimação M",
+      "Enunciar o limite de corte antialiasing fs sobre 2M",
+      "Explicar por que a subamostragem é uma redução de taxa e não uma expansão de largura de banda"
     ]
   },
   {
-    "label": "Interpolation and upsampling rate",
-    "section": "Interpolation and upsampling rate",
+    "label": "Taxa de interpolação e sobreamostragem",
+    "section": "Taxa de interpolação e sobreamostragem",
     "subgoals": [
-      "Multiply input sample rate by integer interpolation factor L",
-      "Describe zero insertion and the need for an imaging low-pass filter",
-      "Relate images in the spectrum to upsampled copies"
+      "Multiplicar a taxa de amostragem de entrada pelo fator inteiro de interpolação L",
+      "Descrever a inserção de zeros e a necessidade de um filtro passa-baixa de imagem",
+      "Relacionar as imagens no espectro às cópias sobreamostradas"
     ]
   },
   {
-    "label": "Polyphase implementation cost",
-    "section": "Polyphase implementation cost",
+    "label": "Custo da implementação polifásica",
+    "section": "Custo da implementação polifásica",
     "subgoals": [
-      "Compute N/M branch filter length for divisible N and M",
-      "Identify multiplications per output sample in polyphase decimation",
-      "Explain why polyphase saves work without changing the transfer function"
+      "Calcular o comprimento do filtro de ramo N/M para N e M divisíveis",
+      "Identificar as multiplicações por amostra de saída na decimação polifásica",
+      "Explicar por que a polifásica economiza trabalho sem alterar a função de transferência"
     ]
   }
 ]

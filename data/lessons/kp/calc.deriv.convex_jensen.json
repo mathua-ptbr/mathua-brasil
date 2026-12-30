@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two faces of convexity",
-    "section": "Two faces of convexity",
+    "label": "Duas faces da convexidade",
+    "section": "Duas faces da convexidade",
     "subgoals": [
-      "Draw a chord above the graph",
-      "Equate it with a nonnegative second derivative",
-      "Keep convexity under positive combinations"
+      "Traçar uma corda acima do gráfico",
+      "Igualar isso a uma segunda derivada não negativa",
+      "Manter a convexidade sob combinações positivas"
     ]
   },
   {
-    "label": "Jensen's inequality",
-    "section": "Jensen's inequality",
+    "label": "Desigualdade de Jensen",
+    "section": "A desigualdade de Jensen",
     "subgoals": [
-      "Average the inputs with weights",
-      "Compare the value of the average with the average of the values",
-      "Reverse it for concave functions"
+      "Calcular a média das entradas com pesos",
+      "Comparar o valor da média com a média dos valores",
+      "Inverter para funções côncavas"
     ]
   },
   {
-    "label": "Subgradients and uses",
-    "section": "Subgradients and uses",
+    "label": "Subgradientes e aplicações",
+    "section": "Subgradientes e aplicações",
     "subgoals": [
-      "Allow corners, keep continuity",
-      "Use the increasing derivative",
-      "Find the global minimum at a flat point"
+      "Permitir cantos, manter a continuidade",
+      "Usar a derivada crescente",
+      "Encontrar o mínimo global em um ponto plano"
     ]
   }
 ]

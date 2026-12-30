@@ -1,29 +1,29 @@
 [
   {
-    "label": "Macroscopic Gauss flux for free charge and magnetic flux closure",
-    "section": "Macroscopic Gauss flux for free charge and magnetic flux closure",
+    "label": "Fluxo de Gauss macroscópico para carga livre e fechamento do fluxo magnético",
+    "section": "Fluxo de Gauss macroscópico para carga livre e fechamento do fluxo magnético",
     "subgoals": [
-      "Evaluate closed-surface electric displacement flux from enclosed free charge Q_f,enc",
-      "Enforce zero closed-surface magnetic flux for B across arbitrary media",
-      "Distinguish free-charge flux laws from microscopic total-charge laws"
+      "Calcular o fluxo do deslocamento elétrico através de uma superfície fechada a partir da carga livre envolvida Q_f,enc",
+      "Impor fluxo magnético nulo através de superfície fechada para B em meios arbitrários",
+      "Distinguir as leis de fluxo para carga livre das leis microscópicas para carga total"
     ]
   },
   {
-    "label": "Faraday circulation around a loop enclosing time-varying flux",
-    "section": "Faraday circulation around a loop enclosing time-varying flux",
+    "label": "Circulação de Faraday em torno de um laço que envolve fluxo variável no tempo",
+    "section": "Circulação de Faraday em torno de um laço que encerra fluxo variável no tempo",
     "subgoals": [
-      "Compute electric field loop circulation from -dPhi_B/dt inside permeable cores",
-      "Verify that Faraday's law retains identical form in vacuum and material media",
-      "Apply integral loop rules across sharp interfaces where derivatives fail"
+      "Calcular a circulação do campo elétrico ao longo de um laço a partir de -dPhi_B/dt no interior de núcleos permeáveis",
+      "Verificar que a lei de Faraday mantém forma idêntica no vácuo e em meios materiais",
+      "Aplicar as regras integrais de laço através de interfaces abruptas onde as derivadas falham"
     ]
   },
   {
-    "label": "Macroscopic Ampere-Maxwell circulation in a dielectric medium",
-    "section": "Macroscopic Ampere-Maxwell circulation in a dielectric medium",
+    "label": "Circulação de Ampère-Maxwell macroscópica em um meio dielétrico",
+    "section": "Circulação macroscópica de Ampère-Maxwell em um meio dielétrico",
     "subgoals": [
-      "Combine free conduction current and dielectric displacement flux rate dPhi_D/dt",
-      "Compute auxiliary field H from total enclosed free and displacement currents",
-      "Account for the polarization current dP/dt absorbed inside dD/dt"
+      "Combinar a corrente de condução livre e a taxa de fluxo de deslocamento dielétrico dPhi_D/dt",
+      "Calcular o campo auxiliar H a partir das correntes livres e de deslocamento totais envolvidas",
+      "Considerar a corrente de polarização dP/dt absorvida dentro de dD/dt"
     ]
   }
 ]

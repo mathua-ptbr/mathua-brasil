@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lotka-Volterra predator-prey equations",
-    "section": "Lotka-Volterra predator-prey equations",
+    "label": "Equações predador-presa de Lotka-Volterra",
+    "section": "Equações predador-presa de Lotka-Volterra",
     "subgoals": [
-      "Write the two Lotka-Volterra equations and identify the bilinear interaction term",
-      "Solve dN/dt=0 and dP/dt=0 for the interior equilibrium N*=m/c and P*=r/a",
-      "Explain why the coordinate axes are invariant"
+      "Escrever as duas equações de Lotka-Volterra e identificar o termo de interação bilinear",
+      "Resolver dN/dt=0 e dP/dt=0 para o equilíbrio interior N*=m/c e P*=r/a",
+      "Explicar por que os eixos coordenados são invariantes"
     ]
   },
   {
-    "label": "Equilibria and the conserved quantity",
-    "section": "Equilibria and the conserved quantity",
+    "label": "Equilíbrios e a quantidade conservada",
+    "section": "Equilíbrios e a quantidade conservada",
     "subgoals": [
-      "Show dH/dt=0 for the Lotka-Volterra conserved quantity",
-      "Explain why bounded level curves imply periodic orbits",
-      "Locate the minimum of H at the equilibrium"
+      "Mostrar que dH/dt=0 para a quantidade conservada de Lotka-Volterra",
+      "Explicar por que curvas de nível limitadas implicam órbitas periódicas",
+      "Localizar o mínimo de H no equilíbrio"
     ]
   },
   {
-    "label": "Small-amplitude oscillation period",
-    "section": "Small-amplitude oscillation period",
+    "label": "Período de oscilação de pequena amplitude",
+    "section": "Período de oscilação de pequena amplitude",
     "subgoals": [
-      "Linearize the Lotka-Volterra equations at the interior equilibrium",
-      "Derive eigenvalues plus or minus i sqrt(rm)",
-      "Compute the small-amplitude period from r and m"
+      "Linearizar as equações de Lotka-Volterra no equilíbrio interior",
+      "Deduzir os autovalores mais ou menos i sqrt(rm)",
+      "Calcular o período de pequena amplitude a partir de r e m"
     ]
   }
 ]

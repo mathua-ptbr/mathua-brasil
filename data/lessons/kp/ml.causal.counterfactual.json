@@ -1,29 +1,29 @@
 [
   {
-    "label": "Potential outcomes",
-    "section": "Potential outcomes",
+    "label": "Resultados potenciais",
+    "section": "Resultados potenciais",
     "subgoals": [
-      "Write both outcomes",
-      "Observe one",
-      "Name the missing one"
+      "Escrever os dois resultados",
+      "Observar um",
+      "Nomear o que falta"
     ]
   },
   {
-    "label": "The individual effect",
-    "section": "The individual effect",
+    "label": "O efeito individual",
+    "section": "O efeito individual",
     "subgoals": [
-      "Subtract the outcomes",
-      "Note unobservability",
-      "Average instead"
+      "Subtrair os resultados",
+      "Observar a não observabilidade",
+      "Usar a média em vez disso"
     ]
   },
   {
-    "label": "Assumptions",
-    "section": "Assumptions",
+    "label": "Suposições",
+    "section": "Suposições",
     "subgoals": [
-      "State SUTVA",
-      "Apply consistency",
-      "Connect to the data"
+      "Enunciar o SUTVA",
+      "Aplicar a consistência",
+      "Conectar aos dados"
     ]
   }
 ]

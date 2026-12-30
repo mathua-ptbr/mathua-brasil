@@ -1,29 +1,29 @@
 [
   {
-    "label": "Correction step",
-    "section": "The correction step",
+    "label": "Etapa de correção",
+    "section": "O passo de correção",
     "subgoals": [
-      "Compute the residual",
-      "Reuse the factorisation",
-      "Add the correction"
+      "Calcular o resíduo",
+      "Reutilizar a fatoração",
+      "Adicionar a correção"
     ]
   },
   {
-    "label": "Mixed precision",
-    "section": "Mixed precision",
+    "label": "Precisão mista",
+    "section": "Precisão mista",
     "subgoals": [
-      "Widen the residual",
-      "Keep the fast factorisation",
-      "Recover accuracy"
+      "Ampliar o resíduo",
+      "Manter a fatoração rápida",
+      "Recuperar a precisão"
     ]
   },
   {
-    "label": "When it fails",
-    "section": "When it fails",
+    "label": "Quando falha",
+    "section": "Quando falha",
     "subgoals": [
-      "Compare conditioning to precision",
-      "Stop refining",
-      "Improve the factorisation"
+      "Comparar condicionamento com precisão",
+      "Parar o refinamento",
+      "Melhorar a fatoração"
     ]
   }
 ]

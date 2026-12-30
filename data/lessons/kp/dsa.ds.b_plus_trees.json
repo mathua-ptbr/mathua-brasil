@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "B+ trees and sequential leaf range scans: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores B+ e varreduras sequenciais de faixas nas folhas: definições e notação",
     "subgoals": [
-      "State the definitions and notation for B+ trees and sequential leaf range scans",
-      "Identify the variables, constraints and hypotheses in B+ trees and sequential leaf range scans",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores B+ e varreduras sequenciais de faixas nas folhas",
+      "Identificar as variáveis, restrições e hipóteses em árvores B+ e varreduras sequenciais de faixas nas folhas",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "B+ trees and sequential leaf range scans: core result",
+    "label": "Resultado central",
+    "section": "Árvores B+ e varreduras sequenciais de faixas nas folhas: resultado central",
     "subgoals": [
-      "Explain the central statement for B+ trees and sequential leaf range scans in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores B+ e varreduras sequenciais de faixas nas folhas em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "B+ trees and sequential leaf range scans: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores B+ e varreduras sequenciais de faixas nas folhas: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for B+ trees and sequential leaf range scans",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores B+ e varreduras sequenciais de faixas nas folhas",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

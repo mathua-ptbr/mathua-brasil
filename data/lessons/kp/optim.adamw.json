@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coupled decay",
-    "section": "Coupled decay",
+    "label": "Decaimento acoplado",
+    "section": "Decaimento acoplado",
     "subgoals": [
-      "Add decay to the gradient",
-      "Scale by the denominator",
-      "Lose per-coordinate parity"
+      "Adicionar o decaimento ao gradiente",
+      "Escalar pelo denominador",
+      "Perder a paridade por coordenada"
     ]
   },
   {
-    "label": "Decoupled decay",
-    "section": "Decoupled decay",
+    "label": "Decaimento desacoplado",
+    "section": "Decaimento desacoplado",
     "subgoals": [
-      "Shrink the parameters",
-      "Add the adaptive step",
-      "Keep decay uniform"
+      "Encolher os parâmetros",
+      "Adicionar o passo adaptativo",
+      "Manter o decaimento uniforme"
     ]
   },
   {
-    "label": "The effect",
-    "section": "The effect",
+    "label": "O efeito",
+    "section": "O efeito",
     "subgoals": [
-      "Agree only when constant",
-      "Differ in general",
-      "Prefer predictable shrinkage"
+      "Concordar apenas quando constante",
+      "Divergir em geral",
+      "Preferir encolhimento previsível"
     ]
   }
 ]

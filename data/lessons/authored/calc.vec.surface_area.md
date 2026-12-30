@@ -1,21 +1,21 @@
-# Surface area of a graph
+# Área de superfície de um gráfico
 
-## The area element
+## O elemento de área
 
-For a surface given as \(z = f(x,y)\) above a region in the plane, a small rectangle \(dx\,dy\) in the plane covers a tilted patch whose area is larger by a factor of
+Para uma superfície dada por \(z = f(x,y)\) acima de uma região no plano, um pequeno retângulo \(dx\,dy\) no plano cobre uma faixa inclinada cuja área é maior por um fator de
 
 \[\sqrt{1 + f_x^2 + f_y^2}.\]
 
-The factor is the length of the cross product of the two tangent vectors, which is why it depends on both partial derivatives: a surface that tilts in two directions stretches in both.
+O fator é o comprimento do produto vetorial dos dois vetores tangentes, e é por isso que ele depende das duas derivadas parciais: uma superfície que se inclina em duas direções se estende nas duas.
 
-## A tilted plane
+## Um plano inclinado
 
-For \(z = 2x + 2y\) over a rectangle of sides \(p\) and \(q\), the factor is \(\sqrt{1 + 4 + 4} = 3\), a constant. The area is therefore \(3pq\), three times the area of the rectangle it sits above.
+Para \(z = 2x + 2y\) sobre um retângulo de lados \(p\) e \(q\), o fator é \(\sqrt{1 + 4 + 4} = 3\), uma constante. A área é, portanto, \(3pq\), três vezes a área do retângulo sobre o qual ela se apoia.
 
-A flat surface with \(f_x = f_y = 0\) gives the factor 1, which recovers the ordinary area, the surface integral over the plane \(z = 0\) is just a double integral.
+Uma superfície plana com \(f_x = f_y = 0\) dá o fator 1, o que recupera a área comum; a integral de superfície sobre o plano \(z = 0\) é apenas uma integral dupla.
 
-## When the factor varies
+## Quando o fator varia
 
-For a curved surface the factor varies from point to point and stays inside the integral. For \(z = x^2\) the factor is \(\sqrt{1 + 4x^2}\), which grows with \(x\), so equal rectangles in the plane cover larger patches as \(x\) grows.
+Para uma superfície curva, o fator varia de ponto a ponto e permanece dentro da integral. Para \(z = x^2\), o fator é \(\sqrt{1 + 4x^2}\), que cresce com \(x\), de modo que retângulos iguais no plano cobrem faixas maiores à medida que \(x\) cresce.
 
-That is the difference between the surface integral and the double integral: the surface integral counts the tilted area, and the double integral counts the shadow.
+Essa é a diferença entre a integral de superfície e a integral dupla: a integral de superfície conta a área inclinada, e a integral dupla conta a sombra.

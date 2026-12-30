@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parent pointers and forests",
-    "section": "Parent pointers and forests",
+    "label": "Ponteiros para o pai e florestas",
+    "section": "Ponteiros para o pai e florestas",
     "subgoals": [
-      "Follow parent pointers to a root",
-      "Link one root under another",
-      "Read the partition from the parent array"
+      "Seguir os ponteiros para o pai até uma raiz",
+      "Ligar uma raiz sob outra",
+      "Ler a partição a partir do vetor de pais"
     ]
   },
   {
-    "label": "Union by rank",
-    "section": "Union by rank",
+    "label": "União por posto",
+    "section": "União por posto",
     "subgoals": [
-      "Attach the shorter tree",
-      "Relate height to the size bound",
-      "Avoid the chain built by naive union"
+      "Anexar a árvore mais baixa",
+      "Relacionar a altura ao limite de tamanho",
+      "Evitar a cadeia construída pela união ingênua"
     ]
   },
   {
-    "label": "Path compression and amortized time",
-    "section": "Path compression and amortized time",
+    "label": "Compressão de caminhos e tempo amortizado",
+    "section": "Compressão de caminhos e tempo amortizado",
     "subgoals": [
-      "Flatten a find path",
-      "Count the parent changes",
-      "State the inverse-Ackermann amortized bound"
+      "Achatar um caminho de busca",
+      "Contar as mudanças de pai",
+      "Enunciar o limite amortizado do inverso de Ackermann"
     ]
   }
 ]

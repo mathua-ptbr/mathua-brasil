@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "State the curvature formula for a graph",
-      "Explain the role of each factor",
-      "Compute kappa at a point"
+      "Enunciar a fórmula da curvatura para um gráfico",
+      "Explicar o papel de cada fator",
+      "Calcular kappa em um ponto"
     ]
   },
   {
-    "label": "A parabola at its vertex",
-    "section": "A parabola at its vertex",
+    "label": "Uma parábola em seu vértice",
+    "section": "Uma parábola em seu vértice",
     "subgoals": [
-      "Evaluate curvature where the slope is zero",
-      "Relate the coefficient to the bending",
-      "Contrast the vertex with a steeper point"
+      "Calcular a curvatura onde o coeficiente angular é zero",
+      "Relacionar o coeficiente à curvatura",
+      "Contrastar o vértice com um ponto mais inclinado"
     ]
   },
   {
-    "label": "Circles",
-    "section": "Circles",
+    "label": "Círculos",
+    "section": "Circunferências",
     "subgoals": [
-      "State the curvature of a circle",
-      "Explain the reciprocal radius",
-      "Recognise zero curvature"
+      "Enunciar a curvatura de um círculo",
+      "Explicar o raio recíproco",
+      "Reconhecer curvatura nula"
     ]
   }
 ]

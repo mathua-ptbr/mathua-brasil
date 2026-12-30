@@ -1,21 +1,21 @@
-# The handshake lemma
+# O lema do aperto de mãos
 
-The handshake lemma counts each edge twice when the degrees are summed. It is the first constraint every degree sequence must satisfy.
+O lema do aperto de mãos conta cada aresta duas vezes quando os graus são somados. É a primeira restrição que toda sequência de graus deve satisfazer.
 
-## Summing the degrees
+## Somando os graus
 
-For a graph with \(m\) edges and degrees \(d_1,\dots,d_n\), \(\sum_i d_i = 2m\). Each edge contributes one to the degree of each endpoint, so the total is even.
+Para um grafo com \(m\) arestas e graus \(d_1,\dots,d_n\), \(\sum_i d_i = 2m\). Cada aresta contribui com um para o grau de cada extremidade, então o total é par.
 
-## Counting odd vertices
+## Contando vértices ímpares
 
-The number of vertices of odd degree is even, because the sum of the even degrees is even and the total is even. A degree sequence with an odd number of odd entries cannot be drawn.
+O número de vértices de grau ímpar é par, porque a soma dos graus pares é par e o total é par. Uma sequência de graus com um número ímpar de entradas ímpares não pode ser desenhada.
 
-## Average degree
+## Grau médio
 
-The average degree is \(2m/n\). A graph with average degree \(d\) therefore has \(dn/2\) edges, and a graph with minimum degree \(\delta\) has at least \(\delta n/2\) edges.
+O grau médio é \(2m/n\). Um grafo com grau médio \(d\) tem, portanto, \(dn/2\) arestas, e um grafo com grau mínimo \(\delta\) tem pelo menos \(\delta n/2\) arestas.
 
-To check your understanding, double the edge count, count odd degrees and divide the degree sum by the order.
+Para verificar seu entendimento, dobre a contagem de arestas, conte os graus ímpares e divida a soma dos graus pela ordem.
 
-Every edge is counted at both ends, and that single observation constrains every degree list.
+Cada aresta é contada nas duas extremidades, e essa única observação restringe toda lista de graus.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

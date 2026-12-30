@@ -1,29 +1,29 @@
 [
   {
-    "label": "Absolute convergence",
-    "section": "Absolute convergence",
+    "label": "Convergência absoluta",
+    "section": "Convergência absoluta",
     "subgoals": [
-      "Form the series of absolute values",
-      "Bound any block of terms",
-      "Use the Cauchy criterion to conclude"
+      "Formar a série dos valores absolutos",
+      "Limitar qualquer bloco de termos",
+      "Usar o critério de Cauchy para concluir"
     ]
   },
   {
-    "label": "Conditional convergence",
-    "section": "Conditional convergence",
+    "label": "Convergência condicional",
+    "section": "Convergência condicional",
     "subgoals": [
-      "Check the absolute values diverge",
-      "Alternate the signs of the terms",
-      "Trap the sum between consecutive partial sums"
+      "Verificar que os valores absolutos divergem",
+      "Alternar os sinais dos termos",
+      "Enquadrar a soma entre somas parciais consecutivas"
     ]
   },
   {
-    "label": "Reading the tests correctly",
-    "section": "Reading the tests correctly",
+    "label": "Ler os testes corretamente",
+    "section": "Lendo os testes corretamente",
     "subgoals": [
-      "Use an absolute test first",
-      "Apply the alternating test only for the signed sum",
-      "Examine the absolute values separately"
+      "Usar primeiro um teste de convergência absoluta",
+      "Aplicar o teste das séries alternadas apenas para a soma com sinais",
+      "Examinar os valores absolutos separadamente"
     ]
   }
 ]

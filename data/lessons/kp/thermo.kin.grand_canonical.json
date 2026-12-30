@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gibbs factor and grand partition function Xi",
-    "section": "Gibbs factor and grand partition function Xi",
+    "label": "Fator de Gibbs e função de partição grande Xi",
+    "section": "Fator de Gibbs e função de partição grande canônica Xi",
     "subgoals": [
-      "Evaluate Gibbs weights exp(-beta(E - mu N)) and fugacity z = exp(beta mu)",
-      "Construct the grand partition function Xi = sum_{N,i} exp(-beta(E_i - mu N))",
-      "Compute occupation probabilities of single adsorption sites with binding energy epsilon"
+      "Calcular os pesos de Gibbs exp(-beta(E - mu N)) e a fugacidade z = exp(beta mu)",
+      "Construir a função de partição grande Xi = soma_{N,i} exp(-beta(E_i - mu N))",
+      "Calcular as probabilidades de ocupação de sítios de adsorção individuais com energia de ligação epsilon"
     ]
   },
   {
-    "label": "Grand potential Omega_G and mean particle number",
-    "section": "Grand potential Omega_G and mean particle number",
+    "label": "Potencial grande Omega_G e número médio de partículas",
+    "section": "Potencial grande canônico Omega_G e número médio de partículas",
     "subgoals": [
-      "Relate grand potential Omega_G = -k_B T ln Xi = U - TS - mu N = -PV",
-      "Extract mean particle number <N> = k_B T (d ln Xi / d mu)_{T,V} = z (d ln Xi / dz)",
-      "Derive the Langmuir adsorption isotherm theta = 1 / (1 + exp(beta(epsilon - mu)))"
+      "Relacionar o potencial grande Omega_G = -k_B T ln Xi = U - TS - mu N = -PV",
+      "Extrair o número médio de partículas <N> = k_B T (d ln Xi / d mu)_{T,V} = z (d ln Xi / dz)",
+      "Deduzir a isoterma de adsorção de Langmuir theta = 1 / (1 + exp(beta(epsilon - mu)))"
     ]
   },
   {
-    "label": "Particle number fluctuations and isothermal compressibility",
-    "section": "Particle number fluctuations and isothermal compressibility",
+    "label": "Flutuações do número de partículas e compressibilidade isotérmica",
+    "section": "Flutuações do número de partículas e compressibilidade isotérmica",
     "subgoals": [
-      "Compute particle variance <(Delta N)^2> = k_B T (d<N>/d mu)_{T,V}",
-      "Connect number fluctuations to compressibility via <(Delta N)^2>/<N> = n_num k_B T kappa_T",
-      "Verify Poisson statistics <(Delta N)^2> = <N> for a classical ideal gas"
+      "Calcular a variância do número de partículas <(Delta N)^2> = k_B T (d<N>/d mu)_{T,V}",
+      "Conectar as flutuações do número de partículas à compressibilidade via <(Delta N)^2>/<N> = n_num k_B T kappa_T",
+      "Verificar a estatística de Poisson <(Delta N)^2> = <N> para um gás ideal clássico"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Consensus ADMM
+# ADMM de consenso
 
-Consensus ADMM gives each block a local copy of the shared variable. The copies are pulled together by a penalty, and the average is the consensus value.
+O ADMM de consenso dá a cada bloco uma cópia local da variável compartilhada. As cópias são aproximadas por uma penalidade, e a média é o valor de consenso.
 
-## Local copies
+## Cópias locais
 
-Every block keeps its own copy of the global variable. Its local objective sees only its copy, so the blocks stay independent.
+Cada bloco mantém sua própria cópia da variável global. Seu objetivo local enxerga apenas sua cópia, de modo que os blocos permanecem independentes.
 
-## The consensus penalty
+## A penalidade de consenso
 
-A quadratic penalty measures each copy against the global average. The penalty weight controls how strictly the copies must agree.
+Uma penalidade quadrática mede cada cópia em relação à média global. O peso da penalidade controla quão estritamente as cópias devem concordar.
 
-## The update order
+## A ordem de atualização
 
-Each block updates its copy, then the global variable becomes the average, then the dual variables absorb the disagreement. One pass is one ADMM iteration.
+Cada bloco atualiza sua cópia, depois a variável global se torna a média, e então as variáveis duais absorvem a discordância. Uma passagem é uma iteração do ADMM.
 
-To check your understanding, sum the local copies, subtract the average from a copy and compute each deviation.
+Para verificar seu entendimento, some as cópias locais, subtraia a média de uma cópia e calcule cada desvio.
 
-The average is what makes the method distributed. No block ever sees another block's data, only the shared average.
+A média é o que torna o método distribuído. Nenhum bloco jamais vê os dados de outro bloco, apenas a média compartilhada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Open unit ball around the identity",
-    "section": "Open unit ball around the identity",
+    "label": "Bola unitária aberta em torno da identidade",
+    "section": "Bola unitária aberta em torno da identidade",
     "subgoals": [
-      "Prove that the ball ||1-u|| < 1 lies in the units group",
-      "Bound the inverse norm by a geometric series",
-      "Show that the units group is open using a perturbation argument"
+      "Prove que a bola ||1-u|| < 1 está contida no grupo das unidades",
+      "Limite a norma do inverso por uma série geométrica",
+      "Mostre que o grupo das unidades é aberto usando um argumento de perturbação"
     ]
   },
   {
-    "label": "Group operation and triangular inverses",
-    "section": "Group operation and triangular inverses",
+    "label": "Operação de grupo e inversos triangulares",
+    "section": "Operação de grupo e inversas triangulares",
     "subgoals": [
-      "Prove (uv)^(-1)=v^(-1)u^(-1)",
-      "Invert an upper triangular 2 by 2 matrix explicitly",
-      "Check invertibility of triangular matrices by their diagonal entries"
+      "Prove que (uv)^(-1)=v^(-1)u^(-1)",
+      "Inverta explicitamente uma matriz triangular superior 2 por 2",
+      "Verifique a invertibilidade de matrizes triangulares por suas entradas diagonais"
     ]
   },
   {
-    "label": "Components and finite-dimensional dimensions",
-    "section": "Components and finite-dimensional dimensions",
+    "label": "Componentes e dimensões em dimensão finita",
+    "section": "Componentes e dimensões em dimensão finita",
     "subgoals": [
-      "Compute the dimension of GL_n(R) and direct products",
-      "Distinguish connected components using the determinant sign",
-      "Give an invertible sequence converging to a singular matrix"
+      "Calcule a dimensão de GL_n(R) e de produtos diretos",
+      "Distinga componentes conexas usando o sinal do determinante",
+      "Dê uma sequência de matrizes invertíveis convergindo para uma matriz singular"
     ]
   }
 ]

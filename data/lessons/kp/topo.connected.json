@@ -1,17 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
-    "subgoals": ["State the disjoint open sets criterion", "Identify clopen subsets", "Apply to intervals"]
+    "label": "Definição",
+    "section": "Definição",
+    "subgoals": [
+      "Enunciar o critério dos abertos disjuntos",
+      "Identificar subconjuntos fechados e abertos (clopen)",
+      "Aplicar a intervalos"
+    ]
   },
   {
-    "label": "Examples and characterizations",
-    "section": "Examples and characterizations",
-    "subgoals": ["Recognize intervals as connected", "See Q as totally disconnected", "Use separation by rationals"]
+    "label": "Exemplos e caracterizações",
+    "section": "Exemplos e caracterizações",
+    "subgoals": [
+      "Reconhecer intervalos como conexos",
+      "Ver que Q é totalmente desconexo",
+      "Usar separação por racionais"
+    ]
   },
   {
-    "label": "Separation by open sets",
-    "section": "Separation by open sets",
-    "subgoals": ["Find separating opens", "Write the space as a union", "Conclude disconnectedness"]
+    "label": "Separação por conjuntos abertos",
+    "section": "Separação por conjuntos abertos",
+    "subgoals": [
+      "Encontrar abertos que separam",
+      "Escrever o espaço como união",
+      "Concluir a desconexidade"
+    ]
   }
 ]

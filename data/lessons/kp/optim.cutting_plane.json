@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test a cut",
-    "section": "Testing a cut",
+    "label": "Testar um corte",
+    "section": "Testando um corte",
     "subgoals": [
-      "evaluate at the relaxation point",
-      "check the violation sign",
-      "verify validity on integer points"
+      "calcular o valor no ponto da relaxação",
+      "verificar o sinal da violação",
+      "verificar a validade nos pontos inteiros"
     ]
   },
   {
-    "label": "Add a valid inequality",
-    "section": "Adding a valid inequality",
+    "label": "Adicionar uma desigualdade válida",
+    "section": "Adicionando uma inequação válida",
     "subgoals": [
-      "derive it from the model",
-      "add it to the relaxation",
-      "re-solve the linear program"
+      "deduzi-la a partir do modelo",
+      "adicioná-la à relaxação",
+      "resolver novamente o problema de programação linear"
     ]
   },
   {
-    "label": "Measure the violation",
-    "section": "Deciding whether a cut is violated",
+    "label": "Medir a violação",
+    "section": "Decidindo se um corte é violado",
     "subgoals": [
-      "subtract the right side",
-      "interpret the sign",
-      "distinguish noise from a useful cut"
+      "subtrair o lado direito",
+      "interpretar o sinal",
+      "distinguir ruído de um corte útil"
     ]
   }
 ]

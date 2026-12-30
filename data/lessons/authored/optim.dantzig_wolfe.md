@@ -1,21 +1,21 @@
-# Dantzig-Wolfe decomposition
+# Decomposição de Dantzig-Wolfe
 
-Dantzig-Wolfe writes each block as a convex combination of its extreme points. The master then chooses the weights and the pricing problem is a block optimisation.
+A decomposição de Dantzig-Wolfe escreve cada bloco como uma combinação convexa de seus pontos extremos. O problema mestre então escolhe os pesos e o problema de precificação é uma otimização de bloco.
 
-## Extreme points as columns
+## Pontos extremos como colunas
 
-Any point of a bounded block is a convex combination of its extreme points. The master's variables are the weights of those combinations.
+Qualquer ponto de um bloco limitado é uma combinação convexa de seus pontos extremos. As variáveis do problema mestre são os pesos dessas combinações.
 
-## The master and pricing
+## O mestre e a precificação
 
-The master enforces the coupling through the weights. Pricing maximises the reduced profit over one block, which is a small linear program.
+O problema mestre impõe o acoplamento por meio dos pesos. A precificação maximiza o lucro reduzido sobre um bloco, que é um pequeno problema de programação linear.
 
-## Reading the bound
+## Interpretando o limitante
 
-The restricted master bounds the full optimum from the appropriate side. The difference between that bound and the best known value is the gap.
+O problema mestre restrito limita o ótimo completo pelo lado apropriado. A diferença entre esse limitante e o melhor valor conhecido é o gap.
 
-To check your understanding, multiply the extreme points by their weights, solve the restricted master and subtract the known value from the bound.
+Para verificar seu entendimento, multiplique os pontos extremos por seus pesos, resolva o problema mestre restrito e subtraia o valor conhecido do limitante.
 
-The master sees only the weights. Block detail stays inside pricing, which is why the method handles huge block-structured models.
+O problema mestre enxerga apenas os pesos. O detalhe do bloco permanece dentro da precificação, e é por isso que o método lida com modelos enormes estruturados em blocos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

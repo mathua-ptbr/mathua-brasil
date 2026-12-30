@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Embedded submanifolds and level sets using regular level sets and the implicit function theorem",
-      "Identify the ambient space, dimension and edge conditions in regular level sets and the implicit function theorem",
-      "Distinguish the intrinsic notion in Embedded submanifolds and level sets from a coordinate description"
+      "Enunciar a definição de subvariedades mergulhadas e conjuntos de nível usando conjuntos de nível regulares e o teorema da função implícita",
+      "Identificar o espaço ambiente, a dimensão e as condições de fronteira em conjuntos de nível regulares e no teorema da função implícita",
+      "Distinguir a noção intrínseca em subvariedades mergulhadas e conjuntos de nível de uma descrição por coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Embedded submanifolds and level sets with every hypothesis on regular level sets and the implicit function theorem",
-      "Reconstruct the proof step for regular level sets and the implicit function theorem in Embedded submanifolds and level sets",
-      "Locate where each hypothesis on regular level sets and the implicit function theorem is used in the proof"
+      "Enunciar o teorema para subvariedades mergulhadas e conjuntos de nível com todas as hipóteses sobre conjuntos de nível regulares e o teorema da função implícita",
+      "Reconstruir o passo da demonstração para conjuntos de nível regulares e o teorema da função implícita em subvariedades mergulhadas e conjuntos de nível",
+      "Localizar onde cada hipótese sobre conjuntos de nível regulares e o teorema da função implícita é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Embedded submanifolds and level sets step by step",
-      "Test a limiting case or counterexample for regular level sets and the implicit function theorem",
-      "Correct the misconception about regular level sets and the implicit function theorem with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para subvariedades mergulhadas e conjuntos de nível passo a passo",
+      "Testar um caso limite ou contraexemplo para conjuntos de nível regulares e o teorema da função implícita",
+      "Corrigir o equívoco sobre conjuntos de nível regulares e o teorema da função implícita com condições explícitas"
     ]
   }
 ]

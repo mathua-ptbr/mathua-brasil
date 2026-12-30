@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of d1, d2 and the formula",
-    "section": "Black-Scholes closed-form pricing formula: definition and assumptions",
+    "label": "Definições de d1, d2 e a fórmula",
+    "section": "Fórmula de precificação em forma fechada de Black-Scholes: definição e hipóteses",
     "subgoals": [
-      "Write d1 and d2 in terms of stock price, strike, rate, volatility and maturity",
-      "Write the Black-Scholes call and put formulas using the standard normal CDF",
-      "State the geometric Brownian motion, European exercise, no-dividend and frictionless assumptions"
+      "Escrever d1 e d2 em termos do preço da ação, do preço de exercício, da taxa, da volatilidade e do vencimento",
+      "Escrever as fórmulas de compra (call) e de venda (put) de Black-Scholes usando a função de distribuição acumulada normal padrão",
+      "Enunciar as hipóteses de movimento browniano geométrico, exercício europeu, ausência de dividendos e mercado sem atritos"
     ]
   },
   {
-    "label": "Risk-neutral and PDE derivation",
-    "section": "Black-Scholes closed-form pricing formula: derivation and core formulas",
+    "label": "Dedução neutra ao risco e por EDP",
+    "section": "Fórmula de precificação em forma fechada de Black-Scholes: dedução e fórmulas centrais",
     "subgoals": [
-      "Express the call as a discounted risk-neutral expectation of the positive part payoff",
-      "Integrate the lognormal payoff to obtain N(d1) and N(d2) terms in the call formula",
-      "Derive the put formula from call-put parity or by direct integration"
+      "Expressar a opção de compra como o valor esperado descontado, sob medida neutra ao risco, da parte positiva do payoff",
+      "Integrar o payoff lognormal para obter os termos N(d1) e N(d2) na fórmula da opção de compra",
+      "Deduzir a fórmula da opção de venda a partir da paridade put-call ou por integração direta"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Black-Scholes closed-form pricing formula: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Fórmula de precificação em forma fechada de Black-Scholes: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute d1, d2, call price and put price for an at-the-money one-year option",
-      "Verify put-call parity using the computed call and put prices",
-      "Check the zero-volatility, zero-maturity and extreme moneyness limits"
+      "Calcular d1, d2, o preço da opção de compra e o preço da opção de venda para uma opção de um ano no dinheiro (at-the-money)",
+      "Verificar a paridade put-call usando os preços calculados da opção de compra e da opção de venda",
+      "Verificar os limites de volatilidade nula, vencimento nulo e moneyness extrema"
     ]
   }
 ]

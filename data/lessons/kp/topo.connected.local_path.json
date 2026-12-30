@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: Euclidean balls do the job",
-    "section": "Worked: Euclidean balls do the job",
+    "label": "Resolvido: as bolas euclidianas dão conta do recado",
+    "section": "Resolvido: as bolas euclidianas dão conta do recado",
     "subgoals": [
-      "Take balls as the neighbourhood base",
-      "Join two ball points by a segment",
-      "Conclude each basic neighbourhood is path-connected"
+      "Tomar as bolas como base de vizinhanças",
+      "Ligar dois pontos da bola por um segmento",
+      "Concluir que cada vizinhança básica é conexa por caminhos"
     ]
   },
   {
-    "label": "Worked: the bridge theorem",
-    "section": "Worked: the bridge theorem",
+    "label": "Resolvido: o teorema da ponte",
+    "section": "Resolvido: o teorema-ponte",
     "subgoals": [
-      "Open up the reachable set by paths",
-      "Open up its complement the same way",
-      "Conclude reachability is everything"
+      "Mostrar que o conjunto alcançável por caminhos é aberto",
+      "Mostrar que seu complemento também é aberto da mesma forma",
+      "Concluir que a alcançabilidade é tudo"
     ]
   },
   {
-    "label": "When local paths fail",
-    "section": "When local paths fail",
+    "label": "Quando os caminhos locais falham",
+    "section": "Quando os caminhos locais falham",
     "subgoals": [
-      "Zoom in on a baseline neighbourhood",
-      "Find gaps no path can cross",
-      "Conclude path-connected need not be local"
+      "Aproximar o olhar de uma vizinhança de referência",
+      "Encontrar lacunas que nenhum caminho consegue atravessar",
+      "Concluir que ser conexo por caminhos não precisa ser local"
     ]
   }
 ]

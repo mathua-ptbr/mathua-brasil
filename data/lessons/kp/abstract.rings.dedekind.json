@@ -1,29 +1,29 @@
 [
   {
-    "label": "Factorisation exponents",
-    "section": "Factorisation exponents",
+    "label": "Expoentes da fatoração",
+    "section": "Expoentes de fatoração",
     "subgoals": [
-      "State the relation behind dedekind domains",
-      "Identify the data in factorisation exponents",
-      "Carry out the factorisation exponents step"
+      "Enunciar a relação por trás dos domínios de Dedekind",
+      "Identificar os dados nos expoentes da fatoração",
+      "Executar a etapa dos expoentes da fatoração"
     ]
   },
   {
-    "label": "Unique factorisation",
-    "section": "Unique factorisation",
+    "label": "Fatoração única",
+    "section": "Fatoração única",
     "subgoals": [
-      "State the relation behind dedekind domains",
-      "Identify the data in unique factorisation",
-      "Carry out the unique factorisation step"
+      "Enunciar a relação por trás dos domínios de Dedekind",
+      "Identificar os dados na fatoração única",
+      "Executar a etapa da fatoração única"
     ]
   },
   {
-    "label": "Squaring the ideal",
-    "section": "Squaring the ideal",
+    "label": "Elevar o ideal ao quadrado",
+    "section": "Elevando o ideal ao quadrado",
     "subgoals": [
-      "State the relation behind dedekind domains",
-      "Identify the data in squaring the ideal",
-      "Carry out the squaring the ideal step"
+      "Enunciar a relação por trás dos domínios de Dedekind",
+      "Identificar os dados em elevar o ideal ao quadrado",
+      "Executar a etapa de elevar o ideal ao quadrado"
     ]
   }
 ]

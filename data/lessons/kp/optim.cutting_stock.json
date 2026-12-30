@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pattern model",
-    "section": "The pattern model",
+    "label": "Modelo de padrões",
+    "section": "O modelo de padrões",
     "subgoals": [
-      "Count rolls per pattern",
-      "Meet each piece demand",
-      "Minimise roll count"
+      "Contar rolos por padrão",
+      "Atender à demanda de cada peça",
+      "Minimizar o número de rolos"
     ]
   },
   {
-    "label": "Column generation",
-    "section": "Column generation",
+    "label": "Geração de colunas",
+    "section": "Geração de colunas",
     "subgoals": [
-      "Solve a restricted master",
-      "Price with a knapsack",
-      "Add negative reduced cost"
+      "Resolver um problema mestre restrito",
+      "Precificar com um problema da mochila",
+      "Adicionar custo reduzido negativo"
     ]
   },
   {
-    "label": "Integer step",
-    "section": "The integer step",
+    "label": "Etapa inteira",
+    "section": "A etapa inteira",
     "subgoals": [
-      "Notice fractional counts",
+      "Observar contagens fracionárias",
       "Branch and price",
-      "Compare with rounding"
+      "Comparar com arredondamento"
     ]
   }
 ]

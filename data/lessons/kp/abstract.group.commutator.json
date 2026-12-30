@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: S_3' = A_3",
-    "section": "Worked: S_3' = A_3",
+    "label": "Resolvido: S_3' = A_3",
+    "section": "Resolvido: S_3' = A_3",
     "subgoals": [
-      "Push commutators into A_3 via the sign map",
-      "Exhibit a nontrivial commutator",
-      "Pin S_3' to exactly A_3"
+      "Empurrar os comutadores para A_3 por meio da aplicação sinal",
+      "Exibir um comutador não trivial",
+      "Fixar S_3' exatamente em A_3"
     ]
   },
   {
-    "label": "Worked: abelianization of F_2",
-    "section": "Worked: abelianization of F_2",
+    "label": "Resolvido: abelianização de F_2",
+    "section": "Resolvido: abelianização de F_2",
     "subgoals": [
-      "Force a and b to commute",
-      "Read two infinite-order generators",
-      "Conclude Z^2"
+      "Forçar a e b a comutar",
+      "Ler dois geradores de ordem infinita",
+      "Concluir Z^2"
     ]
   },
   {
-    "label": "Abelian test",
-    "section": "Abelian test",
+    "label": "Teste de abelianidade",
+    "section": "Teste de abelianidade",
     "subgoals": [
-      "Check G' equals 1",
-      "Apply to A_3",
-      "Read order 1"
+      "Verificar que G' é igual a 1",
+      "Aplicar a A_3",
+      "Ler ordem 1"
     ]
   }
 ]

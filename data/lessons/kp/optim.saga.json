@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gradient table",
-    "section": "The gradient table",
+    "label": "Tabela de gradientes",
+    "section": "A tabela de gradientes",
     "subgoals": [
-      "Store one gradient per sample",
-      "Replace one entry per step",
-      "Combine new, old and average"
+      "Armazenar um gradiente por amostra",
+      "Substituir uma entrada por passo",
+      "Combinar novo, antigo e média"
     ]
   },
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Subtract the old entry",
-      "Add the table average",
-      "Update the average incrementally"
+      "Subtrair a entrada antiga",
+      "Adicionar a média da tabela",
+      "Atualizar a média de forma incremental"
     ]
   },
   {
-    "label": "Memory and bias",
-    "section": "Memory and bias",
+    "label": "Memória e viés",
+    "section": "Memória e viés",
     "subgoals": [
-      "Cost one vector per sample",
-      "Stay unbiased at every step",
-      "Converge stored entries"
+      "Custar um vetor por amostra",
+      "Permanecer sem viés em cada passo",
+      "Convergir as entradas armazenadas"
     ]
   }
 ]

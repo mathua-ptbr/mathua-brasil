@@ -1,15 +1,15 @@
-# Area under a parametric curve
+# Área sob uma curva paramétrica
 
-## The area integral
+## A integral de área
 
-The area integral is \(\int y\,dx\), written in the parameter as \(\int y(t)x'(t)\,dt\). With \(x = t\) and \(y = t^2\) on the interval from 0 to 2 the integral is \(\int_0^2 t^2 dt = 8/3\), the area under \(y = x^2\).
+A integral de área é \(\int y\,dx\), escrita no parâmetro como \(\int y(t)x'(t)\,dt\). Com \(x = t\) e \(y = t^2\) no intervalo de 0 a 2, a integral é \(\int_0^2 t^2 dt = 8/3\), a área sob \(y = x^2\).
 
-## The substitution
+## A substituição
 
-The substitution requires \(x(t)\) to be monotone on the interval, so each \(x\) is visited once. The half circle \(x = \cos t\) and \(y = \sin t\) on the interval from 0 to \(\pi\) gives \(\int -\sin^2 t\,dt = -\pi/2\). The sign follows the direction of travel and the magnitude \(\pi/2\) is the area.
+A substituição exige que \(x(t)\) seja monótona no intervalo, de modo que cada \(x\) seja visitado uma única vez. O semicírculo \(x = \cos t\) e \(y = \sin t\) no intervalo de 0 a \(\pi\) dá \(\int -\sin^2 t\,dt = -\pi/2\). O sinal acompanha o sentido do percurso e o módulo \(\pi/2\) é a área.
 
-## A worked area
+## Uma área resolvida
 
-A worked area: \(x = t^2\) and \(y = t\) on the interval from 0 to 2 give \(\int_0^2 t \cdot 2t\,dt = 16/3 \approx 5.333\). The curve is \(y = \sqrt{x}\) for \(x\) from 0 to 4. The integral \(\int_0^4 x^{1/2} dx = 16/3\) confirms it.
+Uma área resolvida: \(x = t^2\) e \(y = t\) no intervalo de 0 a 2 dão \(\int_0^2 t \cdot 2t\,dt = 16/3 \approx 5,333\). A curva é \(y = \sqrt{x}\) para \(x\) de 0 a 4. A integral \(\int_0^4 x^{1/2} dx = 16/3\) confirma isso.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

@@ -1,49 +1,49 @@
 [
   {
-    "label": "Greedy colouring",
-    "section": "Greedy colouring",
+    "label": "Coloração gulosa",
+    "section": "Coloração gulosa",
     "subgoals": [
-      "Order the vertices",
-      "Take the smallest available colour",
-      "Compare two orders"
+      "Ordenar os vértices",
+      "Escolher a menor cor disponível",
+      "Comparar duas ordens"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "Greedy colouring, one vertex at a time",
-      "caption": "Each vertex takes the smallest colour no neighbour already has. The odd cycle forces a third colour, and the chord makes sure the greedy order cannot avoid it.",
+      "title": "Coloração gulosa, um vértice por vez",
+      "caption": "Cada vértice recebe a menor cor que nenhum vizinho já possui. O ciclo ímpar força uma terceira cor, e a corda garante que a ordem gulosa não consiga evitá-la.",
       "params": {
         "algorithm": "colouring",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "How many colours does the greedy colouring of this graph use?",
+        "question": "Quantas cores a coloração gulosa deste grafo utiliza?",
         "options": [
           "2",
           "3",
           "4"
         ],
         "answer": 1,
-        "explain": "An odd cycle needs three colours. The chord joins two vertices at distance two, so a two-colouring would give adjacent vertices the same colour."
+        "explain": "Um ciclo ímpar precisa de três cores. A corda liga dois vértices a distância dois, então uma bicoloração daria a mesma cor a vértices adjacentes."
       }
     }
   },
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Maximise over orders",
-      "Describe the colour classes",
-      "Relate to first-fit"
+      "Maximizar sobre as ordens",
+      "Descrever as classes de cores",
+      "Relacionar com a primeira cor disponível"
     ]
   },
   {
-    "label": "Values",
-    "section": "Values",
+    "label": "Valores",
+    "section": "Valores",
     "subgoals": [
-      "Colour a complete graph",
-      "Colour a path",
-      "Delete an edge from a complete graph"
+      "Colorir um grafo completo",
+      "Colorir um caminho",
+      "Remover uma aresta de um grafo completo"
     ]
   }
 ]

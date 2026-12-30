@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gibbs phase rule degrees of freedom",
-    "section": "Gibbs phase rule degrees of freedom",
+    "label": "Graus de liberdade pela regra das fases de Gibbs",
+    "section": "Graus de liberdade da regra das fases de Gibbs",
     "subgoals": [
-      "Apply the Gibbs phase rule F = C - P + 2 for non-reacting multi-phase systems",
-      "Identify invariant triple points (F = 0), univariant coexistence curves (F = 1) and single-phase regions (F = 2)",
-      "Account for independent chemical reactions R via F = C - R - P + 2"
+      "Aplicar a regra das fases de Gibbs F = C - P + 2 para sistemas multifásicos sem reação",
+      "Identificar pontos triplos invariantes (F = 0), curvas de coexistência univariantes (F = 1) e regiões monofásicas (F = 2)",
+      "Considerar reações químicas independentes R por meio de F = C - R - P + 2"
     ]
   },
   {
-    "label": "Chemical potential equality across coexisting phases",
-    "section": "Chemical potential equality across coexisting phases",
+    "label": "Igualdade de potencial químico entre fases em coexistência",
+    "section": "Igualdade dos potenciais químicos entre fases em coexistência",
     "subgoals": [
-      "Enforce T^alpha = T^beta, P^alpha = P^beta and mu_i^alpha = mu_i^beta at phase equilibrium",
-      "Determine which phase is stable at a given (T, P) by choosing the lowest molar Gibbs energy",
-      "Calculate equilibrium transition temperature where two molar Gibbs curves intersect"
+      "Impor T^alpha = T^beta, P^alpha = P^beta e mu_i^alpha = mu_i^beta no equilíbrio de fases",
+      "Determinar qual fase é estável em um dado (T, P) escolhendo a menor energia de Gibbs molar",
+      "Calcular a temperatura de transição de equilíbrio onde duas curvas de energia de Gibbs molar se intersectam"
     ]
   },
   {
-    "label": "Lever rule for two-phase mixtures",
-    "section": "Lever rule for two-phase mixtures",
+    "label": "Regra da alavanca para misturas bifásicas",
+    "section": "Regra da alavanca para misturas bifásicas",
     "subgoals": [
-      "Compute liquid and vapor fractions f_L and f_V from total molar volume v = f_L v_L + f_V v_V",
-      "Apply the lever rule f_V = (v - v_L) / (v_V - v_L) inside a two-phase coexistence dome",
-      "Calculate total extensive enthalpy or entropy of a wet vapor mixture from phase fractions"
+      "Calcular as frações de líquido e vapor f_L e f_V a partir do volume molar total v = f_L v_L + f_V v_V",
+      "Aplicar a regra da alavanca f_V = (v - v_L) / (v_V - v_L) dentro de uma cúpula de coexistência bifásica",
+      "Calcular a entalpia ou entropia extensiva total de uma mistura de vapor úmido a partir das frações de fase"
     ]
   }
 ]

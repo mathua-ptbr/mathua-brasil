@@ -1,17 +1,17 @@
-# Elasticity of demand
+# Elasticidade da demanda
 
-Elasticity measures the percentage change in demand for a one-percent change in price. It is a dimensionless ratio built from the derivative of the demand function.
+A elasticidade mede a variação percentual da demanda para uma variação de um por cento no preço. É uma razão adimensional construída a partir da derivada da função de demanda.
 
-## The elasticity formula
+## A fórmula da elasticidade
 
-For demand q as a function of price p, elasticity is the price divided by the quantity times dq over dp. The sign is often omitted when speaking about magnitude. A power demand q equal to a p to the minus k has constant elasticity k.
+Para a demanda q como função do preço p, a elasticidade é o preço dividido pela quantidade vezes dq sobre dp. O sinal costuma ser omitido quando se fala em magnitude. Uma demanda de potência q igual a a p elevado a menos k tem elasticidade constante k.
 
-## Elastic, inelastic and unit
+## Elástica, inelástica e unitária
 
-Demand is elastic when the elasticity magnitude is greater than 1. It is inelastic when the magnitude is less than 1 and unit elastic when it equals 1. The labels describe how strongly quantity responds to price.
+A demanda é elástica quando a magnitude da elasticidade é maior que 1. É inelástica quando a magnitude é menor que 1 e unitária quando é igual a 1. Os rótulos descrevem com que intensidade a quantidade responde ao preço.
 
-## Elasticity and revenue
+## Elasticidade e receita
 
-Revenue is price times quantity. Its derivative with respect to price is positive when demand is inelastic and negative when demand is elastic. Unit elasticity is the boundary where revenue stops rising.
+A receita é o preço vezes a quantidade. Sua derivada em relação ao preço é positiva quando a demanda é inelástica e negativa quando a demanda é elástica. A elasticidade unitária é a fronteira em que a receita deixa de crescer.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.

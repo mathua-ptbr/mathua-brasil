@@ -1,21 +1,21 @@
-# Differential privacy
+# Privacidade diferencial
 
-Differential privacy bounds how much one record can change the output distribution. The bound is a ratio of probabilities controlled by a privacy parameter.
+A privacidade diferencial limita o quanto um único registro pode alterar a distribuição de saída. O limite é uma razão de probabilidades controlada por um parâmetro de privacidade.
 
-## The definition
+## A definição
 
-Neighbouring data sets must produce outputs whose probabilities differ by at most a factor \(e^\epsilon\). Smaller \(\epsilon\) means stronger privacy.
+Conjuntos de dados vizinhos devem produzir saídas cujas probabilidades difiram por, no máximo, um fator \(e^\epsilon\). Quanto menor o \(\epsilon\), mais forte é a privacidade.
 
-## The Laplace mechanism
+## O mecanismo de Laplace
 
-Noise scaled by sensitivity over \(\epsilon\) gives \(\epsilon\)-differential privacy. The sensitivity is the largest change one record can cause.
+O ruído escalado pela sensibilidade sobre \(\epsilon\) fornece privacidade diferencial \(\epsilon\). A sensibilidade é a maior mudança que um único registro pode causar.
 
-## Composition
+## Composição
 
-Running \(k\) mechanisms with parameters \(\epsilon_i\) costs at most their sum. Composition is why privacy budgets are spent carefully.
+Executar \(k\) mecanismos com parâmetros \(\epsilon_i\) custa, no máximo, a soma deles. A composição é o motivo pelo qual os orçamentos de privacidade são gastos com cuidado.
 
-To check your understanding, compare neighbours, compute sensitivity and add the budgets.
+Para verificar sua compreensão, compare vizinhos, calcule a sensibilidade e some os orçamentos.
 
-Differential privacy is a worst-case guarantee per record.
+A privacidade diferencial é uma garantia de pior caso por registro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

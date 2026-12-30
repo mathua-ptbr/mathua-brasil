@@ -1,29 +1,29 @@
 [
   {
-    "label": "The logistic model",
-    "section": "The logistic model",
+    "label": "O modelo logístico",
+    "section": "O modelo logístico",
     "subgoals": [
-      "State the logistic differential equation",
-      "Interpret the growth rate and carrying capacity",
-      "Compare logistic and exponential growth"
+      "Enunciar a equação diferencial logística",
+      "Interpretar a taxa de crescimento e a capacidade de suporte",
+      "Comparar o crescimento logístico e o exponencial"
     ]
   },
   {
-    "label": "Carrying capacity and equilibria",
-    "section": "Carrying capacity and equilibria",
+    "label": "Capacidade de suporte e equilíbrios",
+    "section": "Capacidade de suporte e equilíbrios",
     "subgoals": [
-      "Solve for the constant solutions",
-      "Identify the stable equilibrium",
-      "Describe the long-run population"
+      "Resolver as soluções constantes",
+      "Identificar o equilíbrio estável",
+      "Descrever a população no longo prazo"
     ]
   },
   {
-    "label": "Maximum growth and long-run behavior",
-    "section": "Maximum growth and long-run behavior",
+    "label": "Crescimento máximo e comportamento no longo prazo",
+    "section": "Crescimento máximo e comportamento a longo prazo",
     "subgoals": [
-      "Locate the inflection population",
-      "Evaluate the maximum growth rate",
-      "Predict the limit of a solution"
+      "Localizar a população no ponto de inflexão",
+      "Calcular a taxa de crescimento máxima",
+      "Prever o limite de uma solução"
     ]
   }
 ]

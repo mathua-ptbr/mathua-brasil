@@ -1,21 +1,21 @@
-# Pseudorandom generators
+# Geradores pseudorrandômicos
 
-A pseudorandom generator is a deterministic recurrence whose output passes statistical tests for randomness. Its period and correlation structure decide whether a simulation is trustworthy.
+Um gerador pseudorrandômico é uma recorrência determinística cuja saída passa em testes estatísticos de aleatoriedade. Seu período e sua estrutura de correlação determinam se uma simulação é confiável.
 
-## Linear congruential
+## Congruência linear
 
-\(x_{n+1}=(ax_n+c)\bmod m\) has period at most m, and much less for poor multipliers. Its low-dimensional structure is visible in lattice tests.
+\(x_{n+1}=(ax_n+c)\bmod m\) tem período no máximo m, e muito menor para multiplicadores ruins. Sua estrutura de baixa dimensão é visível em testes de reticulado.
 
-## Modern generators
+## Geradores modernos
 
-The Mersenne Twister has period \(2^{19937}-1\) and passes most tests, but it is not cryptographically secure. Counter-based generators are parallel-friendly and reproducible.
+O Mersenne Twister tem período \(2^{19937}-1\) e passa na maioria dos testes, mas não é criptograficamente seguro. Geradores baseados em contador são adequados ao paralelismo e reprodutíveis.
 
-## Seeding
+## Semeadura
 
-Independent streams need seeds that are provably separated. Reusing a seed across parallel workers correlates the results.
+Fluxos independentes precisam de sementes comprovadamente separadas. Reutilizar uma semente entre trabalhadores paralelos correlaciona os resultados.
 
-To check your understanding, apply the recurrence, state the Mersenne period and separate the streams.
+Para verificar seu entendimento, aplique a recorrência, indique o período do Mersenne e separe os fluxos.
 
-A simulation inherits every defect of the stream that drives it.
+Uma simulação herda todos os defeitos do fluxo que a alimenta.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

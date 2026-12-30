@@ -1,139 +1,139 @@
-# Natural Numbers
+# Números Naturais
 
 
-## Introduction
+## Introdução
 
-The natural numbers arise from the act of counting, but a modern treatment demands an axiomatic foundation that makes their properties explicit and independent from any informal notion. This page develops the natural numbers from two complementary perspectives: an axiomatic one, based on the Peano axioms, and an algebraic one, focused on the operations defined on them and on the structure they give rise to.
+Os números naturais surgem do ato de contar, mas um tratamento moderno exige uma fundamentação axiomática que torne suas propriedades explícitas e independentes de qualquer noção informal. Esta página desenvolve os números naturais a partir de duas perspectivas complementares: uma axiomática, baseada nos axiomas de Peano, e outra algébrica, voltada para as operações definidas sobre eles e para a estrutura que tais operações originam.
 
-We denote the set of natural numbers by \(\\mathbb{N}\), and throughout this page we adopt the convention that \(0 \\in \\mathbb{N}\), consistent with the modern formulation of the Peano axioms and with the treatment of the principle of mathematical induction already developed on this site.
+Denotamos o conjunto dos números naturais por \(\mathbb{N}\) e, ao longo desta página, adotamos a convenção de que \(0 \in \mathbb{N}\), em consonância com a formulação moderna dos axiomas de Peano e com o tratamento do princípio de indução matemática já desenvolvido neste site.
 
 
-A useful way to visualise the natural numbers is to place them on the real line, alongside the other numerical systems that extend them. The real line provides a geometric representation of every number, and the natural numbers appear within it as a distinguished discrete subset.
+Uma maneira útil de visualizar os números naturais é dispô-los sobre a reta real, ao lado dos demais sistemas numéricos que os estendem. A reta real fornece uma representação geométrica de cada número, e os números naturais aparecem nela como um subconjunto discreto destacado.
 
-Starting from 0, the natural numbers occupy equally spaced positions to the right, corresponding to \(0, 1, 2, 3, \\dots\), and extending indefinitely in that direction. They form an unbounded, discrete sequence of points, with no natural number lying strictly between two consecutive ones. This discreteness sets them apart from the rational and irrational numbers, which are densely distributed along the line and fill the gaps between the integer positions.
+Partindo do 0, os números naturais ocupam posições igualmente espaçadas à direita, correspondendo a \(0, 1, 2, 3, \dots\), e estendendo-se indefinidamente nessa direção. Eles formam uma sequência ilimitada e discreta de pontos, sem que nenhum número natural se situe estritamente entre dois consecutivos. Essa discretude os distingue dos números racionais e irracionais, que se distribuem densamente ao longo da reta e preenchem as lacunas entre as posições inteiras.
 
-To the left of 0, the line continues with the negative integers \(-1, -2, -3, \\dots\), which do not belong to \(\\mathbb{N}\) and are introduced only when the set is extended to the integers \(\\mathbb{Z}\). Between any two consecutive integers one finds infinitely many rational numbers, such as \(1/3\), and infinitely many irrational numbers, such as \(-\\sqrt{3}\) or \(\\pi\), which require the further extensions to \(\\mathbb{Q}\) and \(\\mathbb{R}\). In this picture the natural numbers are the most elementary layer, from which all the other numerical systems are progressively built.
+À esquerda do 0, a reta prossegue com os inteiros negativos \(-1, -2, -3, \dots\), que não pertencem a \(\mathbb{N}\) e só são introduzidos quando o conjunto é estendido para os inteiros \(\mathbb{Z}\). Entre dois inteiros consecutivos quaisquer encontram-se infinitos números racionais, como \(1/3\), e infinitos números irracionais, como \(-\sqrt{3}\) ou \(\pi\), que exigem as extensões posteriores para \(\mathbb{Q}\) e \(\mathbb{R}\). Nessa imagem, os números naturais constituem a camada mais elementar, a partir da qual todos os demais sistemas numéricos são progressivamente construídos.
 
-## The Peano axioms
+## Os axiomas de Peano
 
-The axiomatic approach characterises \(\\mathbb{N}\)as a set that satisfies a minimal list of properties, from which every other fact about natural numbers can be derived. The Peano axioms describe a set \(\\mathbb{N}\) together with a distinguished element 0 and a function \(S : \\mathbb{N} \\to \\mathbb{N}\), called the successor function, subject to the following conditions:
+A abordagem axiomática caracteriza \(\mathbb{N}\) como um conjunto que satisfaz uma lista mínima de propriedades, a partir das quais todo outro fato sobre os números naturais pode ser deduzido. Os axiomas de Peano descrevem um conjunto \(\mathbb{N}\) juntamente com um elemento destacado 0 e uma função \(S : \mathbb{N} \to \mathbb{N}\), chamada função sucessor, sujeitos às seguintes condições:
 
 \[
-\\begin{align}
-&\\text{(P1)} \\quad 0 \\in \\mathbb{N} \\\\[6pt]
-&\\text{(P2)} \\quad \\forall \\, n \\in \\mathbb{N}, \\ S(n) \\in \\mathbb{N} \\\\[6pt]
-&\\text{(P3)} \\quad \\forall \\, n \\in \\mathbb{N}, \\ S(n) \\neq 0\\\\[6pt]
-&\\text{(P4)} \\quad \\forall \\, m, n \\in \\mathbb{N}, \\ S(m) = S(n) \\implies m = n\\\\[6pt]
-&\\text{(P5)} \\quad \\text{induction axiom}
-\\end{align}
+\begin{align}
+&\text{(P1)} \quad 0 \in \mathbb{N} \\[6pt]
+&\text{(P2)} \quad \forall \, n \in \mathbb{N}, \ S(n) \in \mathbb{N} \\[6pt]
+&\text{(P3)} \quad \forall \, n \in \mathbb{N}, \ S(n) \neq 0\\[6pt]
+&\text{(P4)} \quad \forall \, m, n \in \mathbb{N}, \ S(m) = S(n) \implies m = n\\[6pt]
+&\text{(P5)} \quad \text{axioma da indução}
+\end{align}
 \]
 
-+ The first axiom ensures the existence of an initial element, which acts as the starting point of the construction.
-+ The second states that the successor operation never leaves the set, so that every natural number has a natural number as its successor.
-+ The third excludes the possibility that 0 is itself the successor of some element, which guarantees that the sequence does not close into a cycle.
-+ The fourth axiom, often called the injectivity of the successor, ensures that distinct natural numbers have distinct successors, so that applying \(S\) repeatedly generates genuinely new elements at each step.
++ O primeiro axioma garante a existência de um elemento inicial, que atua como ponto de partida da construção.
++ O segundo afirma que a operação sucessor nunca deixa o conjunto, de modo que todo número natural tem como sucessor um número natural.
++ O terceiro exclui a possibilidade de que 0 seja ele próprio o sucessor de algum elemento, o que garante que a sequência não se feche em um ciclo.
++ O quarto axioma, frequentemente chamado de injetividade do sucessor, garante que números naturais distintos tenham sucessores distintos, de modo que aplicar \(S\) repetidamente gera elementos genuinamente novos a cada passo.
 
-The fifth axiom, the principle of induction, asserts that any subset of \(\\mathbb{N}\) containing 0 and closed under the successor function must coincide with \(\\mathbb{N}\) itself. This is the axiom that fixes \(\\mathbb{N}\) as the smallest structure satisfying the previous four, and it is the conceptual engine behind every proof by induction. A detailed treatment is given in the page on the principle of mathematical induction.
+O quinto axioma, o princípio de indução, afirma que qualquer subconjunto de \(\mathbb{N}\) que contenha 0 e seja fechado sob a função sucessor deve coincidir com o próprio \(\mathbb{N}\). É o axioma que fixa \(\mathbb{N}\) como a menor estrutura que satisfaz os quatro anteriores, e é o motor conceitual por trás de toda demonstração por indução. Um tratamento detalhado é apresentado na página sobre o princípio de indução matemática.
 
-## Set-theoretic construction
+## Construção conjuntista
 
-The Peano axioms characterise \(\\mathbb{N}\) up to isomorphism, but they do not exhibit an explicit model. A concrete realisation was proposed by John von Neumann within the framework of set theory, and it is by now the standard reference construction. In this construction the natural number 0 is identified with the empty set, and the successor of a natural number is defined as the union of that number with the singleton containing it. The definitions are the following:
+Os axiomas de Peano caracterizam \(\mathbb{N}\) a menos de isomorfismo, mas não exibem um modelo explícito. Uma realização concreta foi proposta por John von Neumann no âmbito da teoria dos conjuntos, e é hoje a construção de referência padrão. Nessa construção, o número natural 0 é identificado com o conjunto vazio, e o sucessor de um número natural é definido como a união desse número com o conjunto unitário que o contém. As definições são as seguintes:
 
 \[
-\\begin{align}
-&0 = \\varnothing \\\\[6pt]
-&S(n) = n \\cup \\{n\\}
-\\end{align}
+\begin{align}
+&0 = \varnothing \\[6pt]
+&S(n) = n \cup \{n\}
+\end{align}
 \]
 
-Applying the successor function repeatedly produces an explicit sequence of sets that realises the natural numbers. The first few elements are as follows:
+Aplicar a função sucessor repetidamente produz uma sequência explícita de conjuntos que realiza os números naturais. Os primeiros elementos são os seguintes:
 
 \[
-\\begin{align}
-&1 = \\{0\\} = \\{\\varnothing\\} \\\\[6pt]
-&2 = \\{0, 1\\} = \\{\\varnothing, \\{\\varnothing\\}\\} \\\\[6pt]
-&3 = \\{0, 1, 2\\}
-\\end{align}
+\begin{align}
+&1 = \{0\} = \{\varnothing\} \\[6pt]
+&2 = \{0, 1\} = \{\varnothing, \{\varnothing\}\} \\[6pt]
+&3 = \{0, 1, 2\}
+\end{align}
 \]
 
-A notable feature of this construction is that each natural number coincides with the set of all its predecessors, so that the number \(n\) has exactly \(n\) elements. This provides a direct and elegant link between the ordinal and the cardinal aspects of \(\\mathbb{N}\).
+Uma característica notável dessa construção é que cada número natural coincide com o conjunto de todos os seus antecessores, de modo que o número \(n\) tem exatamente \(n\) elementos. Isso fornece uma ligação direta e elegante entre os aspectos ordinal e cardinal de \(\mathbb{N}\).
 
-## Addition and multiplication
+## Adição e multiplicação
 
-Once the successor function is available, the two fundamental arithmetic operations can be introduced by recursion. The idea is to define each operation by specifying its value in a base case and then extending it to all natural numbers by appealing to the successor.
+Uma vez disponível a função sucessor, as duas operações aritméticas fundamentais podem ser introduzidas por recursão. A ideia é definir cada operação especificando seu valor em um caso base e, em seguida, estendê-la a todos os números naturais recorrendo ao sucessor.
 
-Addition is defined, for every \(m \\in \\mathbb{N}\), by the recursive clauses:
+A adição é definida, para todo \(m \in \mathbb{N}\), pelas cláusulas recursivas:
 
 \[
-\\begin{align}
-&m + 0 = m \\\\[6pt]
+\begin{align}
+&m + 0 = m \\[6pt]
 &m + S(n) = S(m + n)
-\\end{align}
+\end{align}
 \]
 
-The first clause specifies that adding zero leaves the number unchanged, while the second reduces the addition of a successor to the successor of an addition, thereby propagating the definition to all natural numbers.
+A primeira cláusula especifica que somar zero deixa o número inalterado, enquanto a segunda reduz a adição de um sucessor ao sucessor de uma adição, propagando assim a definição a todos os números naturais.
 
 
-Multiplication is defined in a similar way, for every \(m \\in \\mathbb{N}\), by the clauses:
+A multiplicação é definida de modo semelhante, para todo \(m \in \mathbb{N}\), pelas cláusulas:
 
 \[
-\\begin{align}
-&m \\cdot 0 = 0 \\\\[6pt]
-&m \\cdot S(n) = m \\cdot n + m
-\\end{align}
+\begin{align}
+&m \cdot 0 = 0 \\[6pt]
+&m \cdot S(n) = m \cdot n + m
+\end{align}
 \]
 
-Multiplication is therefore constructed on top of addition, according to the idea that multiplying by a successor corresponds to adding one further copy of the multiplicand.
+A multiplicação é, portanto, construída sobre a adição, segundo a ideia de que multiplicar por um sucessor corresponde a acrescentar uma cópia adicional do multiplicando.
 
-## Properties of the operations
+## Propriedades das operações
 
-From the recursive definitions, together with the induction axiom, one can prove that addition and multiplication satisfy the expected algebraic properties. The proofs proceed by induction on one of the arguments, and they are a standard exercise in arithmetic.
+A partir das definições recursivas, juntamente com o axioma da indução, pode-se provar que a adição e a multiplicação satisfazem as propriedades algébricas esperadas. As demonstrações procedem por indução sobre um dos argumentos e constituem um exercício padrão de aritmética.
 
-+ Addition is associative and commutative, and admits 0 as neutral element.
-+ Multiplication is associative and commutative, admits 1 as neutral element, and distributes over addition.
++ A adição é associativa e comutativa, e admite 0 como elemento neutro.
++ A multiplicação é associativa e comutativa, admite 1 como elemento neutro e é distributiva em relação à adição.
 
-These properties are summarised as follows:
+Essas propriedades são resumidas a seguir:
 
 \[
-\\begin{align}
-&(a + b) + c = a + (b + c) \\\\[6pt]
-&a + b = b + a \\\\[6pt]
-&a + 0 = a, \\\\[6pt]
-&(a \\cdot b) \\cdot c = a \\cdot (b \\cdot c) \\\\[6pt]
-&a \\cdot b = b \\cdot a \\\\[6pt]
-&a \\cdot 1 = a \\\\[6pt]
-&a \\cdot (b + c) = a \\cdot b + a \\cdot c
-\\end{align}
+\begin{align}
+&(a + b) + c = a + (b + c) \\[6pt]
+&a + b = b + a \\[6pt]
+&a + 0 = a, \\[6pt]
+&(a \cdot b) \cdot c = a \cdot (b \cdot c) \\[6pt]
+&a \cdot b = b \cdot a \\[6pt]
+&a \cdot 1 = a \\[6pt]
+&a \cdot (b + c) = a \cdot b + a \cdot c
+\end{align}
 \]
 
-A further property, which distinguishes \(\\mathbb{N}\) from more general algebraic structures, is the absence of zero divisors. If the product of two natural numbers equals zero, then at least one of the two factors must be zero.
+Uma propriedade adicional, que distingue \(\mathbb{N}\) de estruturas algébricas mais gerais, é a ausência de divisores de zero. Se o produto de dois números naturais é igual a zero, então ao menos um dos dois fatores deve ser zero.
 
-## Order and well-ordering
+## Ordem e boa ordenação
 
-The set \(\\mathbb{N}\) is equipped with a total order, which can be defined directly in terms of addition. Given two natural numbers \(m\) and \(n\), the relation \(m \\leq n\) holds if and only if there exists a natural number \(k\) such that the following equality is satisfied:
+O conjunto \(\mathbb{N}\) é dotado de uma ordem total, que pode ser definida diretamente em termos da adição. Dados dois números naturais \(m\) e \(n\), a relação \(m \leq n\) vale se, e somente se, existe um número natural \(k\) tal que a seguinte igualdade é satisfeita:
 
 \[
 n = m + k.
 \]
 
-In this definition the element \(k\) measures the gap between \(m\) and \(n\), and its existence corresponds to the intuitive idea that \(n\) can be reached from \(m\) by a finite number of successor steps. The relation so defined is reflexive, antisymmetric, transitive, and total, so that any two natural numbers are comparable.
+Nessa definição, o elemento \(k\) mede a distância entre \(m\) e \(n\), e sua existência corresponde à ideia intuitiva de que \(n\) pode ser alcançado a partir de \(m\) por um número finito de passos de sucessor. A relação assim definida é reflexiva, antissimétrica, transitiva e total, de modo que dois números naturais quaisquer são comparáveis.
 
-A distinctive feature of this order is the well-ordering property. Every non-empty subset of \(\\mathbb{N}\) admits a least element with respect to \(\\leq\). It is logically equivalent to the principle of induction, in the sense that each can be derived from the other within a suitable axiomatic framework, and it provides an alternative foundation for the same body of results.
+Uma característica distintiva dessa ordem é a propriedade de boa ordenação. Todo subconjunto não vazio de \(\mathbb{N}\) admite um menor elemento em relação a \(\leq\). Ela é logicamente equivalente ao princípio de indução, no sentido de que cada um pode ser deduzido do outro dentro de um arcabouço axiomático adequado, e fornece uma fundamentação alternativa para o mesmo conjunto de resultados.
 
-## Example
+## Exemplo
 
-As an illustration of how the recursive definitions interact with the algebraic properties, we compute the sum \(2 + 3\) directly from the definition of addition. The computation relies exclusively on the recursive clauses and on the fact that \(3 = S(S(S(0)))\). We start from the outer successor and apply the recursive clause for addition at each step:
+Como ilustração de como as definições recursivas interagem com as propriedades algébricas, calculamos a soma \(2 + 3\) diretamente a partir da definição de adição. O cálculo baseia-se exclusivamente nas cláusulas recursivas e no fato de que \(3 = S(S(S(0)))\). Partimos do sucessor mais externo e aplicamos a cláusula recursiva da adição a cada passo:
 
 \[
-\\begin{align}
-2 + 3 &= 2 + S(S(S(0))) \\\\[6pt]
-&= S(2 + S(S(0))) \\\\[6pt]
-&= S(S(2 + S(0))) \\\\[6pt]
-&= S(S(S(2 + 0))) \\\\[6pt]
+\begin{align}
+2 + 3 &= 2 + S(S(S(0))) \\[6pt]
+&= S(2 + S(S(0))) \\[6pt]
+&= S(S(2 + S(0))) \\[6pt]
+&= S(S(S(2 + 0))) \\[6pt]
 &= S(S(S(2)))
-\\end{align}
+\end{align}
 \]
 
-Since \(S(S(S(2)))\) is, by definition, the natural number obtained from 2 by applying the successor function three times, the final value coincides with the natural number 5.
+Como \(S(S(S(2)))\) é, por definição, o número natural obtido a partir de 2 aplicando a função sucessor três vezes, o valor final coincide com o número natural 5.
 
-The result of the computation is \(2 + 3 = 5\).
+O resultado do cálculo é \(2 + 3 = 5\).

@@ -1,49 +1,49 @@
 [
   {
-    "label": "Weighted Paths",
-    "section": "Weighted Paths",
+    "label": "Caminhos Ponderados",
+    "section": "Caminhos Ponderados",
     "subgoals": [
-      "Explain weighted paths",
-      "Apply weighted paths to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar caminhos ponderados",
+      "Aplicar caminhos ponderados a um grafo concreto",
+      "Conferir o resultado com as definições"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "Dijkstra keeps the shortest distances",
-      "caption": "Dijkstra settles the nearest unsettled node, then relaxes its edges. The labels are the shortest distances from the start, and the highlighted edges are the predecessor tree that produces them.",
+      "title": "Dijkstra mantém as menores distâncias",
+      "caption": "Dijkstra fixa o nó não fixado mais próximo e, em seguida, relaxa suas arestas. Os rótulos são as menores distâncias a partir do início, e as arestas destacadas formam a árvore de predecessores que as produz.",
       "params": {
         "algorithm": "dijkstra",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "From A, what is the shortest-path distance to F?",
+        "question": "A partir de A, qual é a distância do caminho mais curto até F?",
         "options": [
           "2",
           "4",
           "3"
         ],
         "answer": 2,
-        "explain": "One shortest route is A → B → E → F. Each edge has weight 1, so the distance is 3. The route through D is longer."
+        "explain": "Uma rota mais curta é A → B → E → F. Cada aresta tem peso 1, então a distância é 3. A rota passando por D é mais longa."
       }
     }
   },
   {
-    "label": "Dijkstra's Algorithm",
-    "section": "Dijkstra's Algorithm",
+    "label": "Algoritmo de Dijkstra",
+    "section": "Algoritmo de Dijkstra",
     "subgoals": [
-      "Explain dijkstra's algorithm",
-      "Apply dijkstra's algorithm to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar o algoritmo de Dijkstra",
+      "Aplicar o algoritmo de Dijkstra a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   },
   {
-    "label": "Counting Shortest Routes",
-    "section": "Counting Shortest Routes",
+    "label": "Contagem de Rotas Mais Curtas",
+    "section": "Contagem de Rotas Mínimas",
     "subgoals": [
-      "Explain counting shortest routes",
-      "Apply counting shortest routes to a concrete graph",
-      "Check the result against the definitions"
+      "Explicar a contagem de rotas mais curtas",
+      "Aplicar a contagem de rotas mais curtas a um grafo concreto",
+      "Conferir o resultado com as definições"
     ]
   }
 ]

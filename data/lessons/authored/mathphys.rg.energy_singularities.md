@@ -1,68 +1,68 @@
-# Raychaudhuri equation, energy conditions and singularities
+# Equação de Raychaudhuri, condições de energia e singularidades
 
-For decades after Schwarzschild's discovery, physicists wondered whether the central singularity at $r = 0$ was merely an artifact of perfect spherical symmetry that would vanish in any realistic asymmetric collapse. In 1965 Roger Penrose and later Stephen Hawking shattered that hope with the **singularity theorems**: using only the **Raychaudhuri equation** (which tracks how bundles of geodesics focus under curvature), a reasonable positivity requirement on matter (**energy conditions**) and a trapping condition (such as a trapped surface or expanding universe), they proved that **geodesic incompleteness** is an inevitable, generic feature of general relativity regardless of symmetry!
+Durante décadas após a descoberta de Schwarzschild, os físicos se perguntavam se a singularidade central em $r = 0$ era apenas um artefato da simetria esférica perfeita que desapareceria em qualquer colapso assimétrico realista. Em 1965, Roger Penrose e, mais tarde, Stephen Hawking destruíram essa esperança com os **teoremas de singularidade**: usando apenas a **equação de Raychaudhuri** (que acompanha como feixes de geodésicas se focalizam sob curvatura), um requisito razoável de positividade sobre a matéria (**condições de energia**) e uma condição de aprisionamento (como uma superfície aprisionada ou um universo em expansão), eles provaram que a **incompletude geodésica** é uma característica inevitável e genérica da relatividade geral, independentemente da simetria!
 
-## Geodesic congruences and the Raychaudhuri equation
+## Congruências geodésicas e a equação de Raychaudhuri
 
-Consider a smooth congruence of affinely parameterized timelike geodesics with unit tangent $u^\mu$ ($u_\mu u^\mu = -1$, $\nabla_u u = 0$). Decompose the spatial velocity-gradient tensor $B_{\mu\nu} = \nabla_\nu u_\mu$ (orthogonal to $u^\mu$) into three irreducible pieces on the 3D orthogonal subspace $h_{\mu\nu} = g_{\mu\nu} + u_\mu u_\nu$:
+Considere uma congruência suave de geodésicas temporais parametrizadas afimmente com vetor tangente unitário $u^\mu$ ($u_\mu u^\mu = -1$, $\nabla_u u = 0$). Decomponha o tensor gradiente de velocidade espacial $B_{\mu\nu} = \nabla_\nu u_\mu$ (ortogonal a $u^\mu$) em três partes irredutíveis no subespaço ortogonal tridimensional $h_{\mu\nu} = g_{\mu\nu} + u_\mu u_\nu$:
 $$B_{\mu\nu} = \frac{1}{3}\theta\,h_{\mu\nu} + \sigma_{\mu\nu} + \omega_{\mu\nu},$$
-where **expansion** $\theta = \nabla_\mu u^\mu$ measures fractional volume growth, **shear** $\sigma_{\mu\nu} = B_{(\mu\nu)} - \frac{1}{3}\theta h_{\mu\nu}$ measures volume-preserving distortion ($\sigma_{\mu\nu}\sigma^{\mu\nu} \ge 0$) and **vorticity** $\omega_{\mu\nu} = B_{[\mu\nu]}$ measures twist ($\omega_{\mu\nu}\omega^{\mu\nu} \ge 0$). Differentiating $\theta$ along proper time $\tau$ produces the **timelike Raychaudhuri equation**:
+onde a **expansão** $\theta = \nabla_\mu u^\mu$ mede o crescimento fracionário do volume, o **cisalhamento** $\sigma_{\mu\nu} = B_{(\mu\nu)} - \frac{1}{3}\theta h_{\mu\nu}$ mede a distorção que preserva volume ($\sigma_{\mu\nu}\sigma^{\mu\nu} \ge 0$) e a **vorticidade** $\omega_{\mu\nu} = B_{[\mu\nu]}$ mede a torção ($\omega_{\mu\nu}\omega^{\mu\nu} \ge 0$). Derivando $\theta$ ao longo do tempo próprio $\tau$, obtém-se a **equação de Raychaudhuri temporal**:
 $$\frac{d\theta}{d\tau} = -\frac{1}{3}\theta^2 - \sigma_{\mu\nu}\sigma^{\mu\nu} + \omega_{\mu\nu}\omega^{\mu\nu} - R_{\mu\nu}u^\mu u^\nu.$$
-(For a null geodesic congruence in 4D with affine parameter $\lambda$, the coefficient $1/3$ changes to $1/2$ because the transverse screen space is 2-dimensional!)
+(Para uma congruência de geodésicas nulas em 4D com parâmetro afim $\lambda$, o coeficiente $1/3$ muda para $1/2$ porque o espaço de tela transversal é bidimensional!)
 
-## Energy conditions and gravitational focusing
+## Condições de energia e focalização gravitacional
 
-To conclude that gravity is universally **attractive** ($R_{\mu\nu}u^\mu u^\nu \ge 0$), physics imposes local pointwise **energy conditions** on $T_{\mu\nu}$ (which via Einstein's equations translate directly to Ricci positivity):
-- **Null Energy Condition (NEC)**: $T_{\mu\nu}k^\mu k^\nu \ge 0$ for all null $k^\mu$ (for a perfect fluid: $\rho + p \ge 0$), equivalent to $R_{\mu\nu}k^\mu k^\nu \ge 0$ (even with $\Lambda \neq 0$!).
-- **Weak Energy Condition (WEC)**: $T_{\mu\nu}u^\mu u^\nu \ge 0$ for all timelike $u^\mu$ ($\rho \ge 0$ and $\rho + p \ge 0$).
-- **Strong Energy Condition (SEC)**: $(T_{\mu\nu} - \frac{1}{2}T g_{\mu\nu})u^\mu u^\nu \ge 0$ ($\rho + p \ge 0$ and $\rho + 3p \ge 0$), equivalent for $\Lambda = 0$ to the timelike convergence condition $R_{\mu\nu}u^\mu u^\nu \ge 0$!
-- **Dominant Energy Condition (DEC)**: WEC plus $-T^\mu{}_\nu u^\nu$ is future-directed causal ($\rho \ge |p|$).
+Para concluir que a gravidade é universalmente **atrativa** ($R_{\mu\nu}u^\mu u^\nu \ge 0$), a física impõe **condições de energia** locais pontuais sobre $T_{\mu\nu}$ (que, via equações de Einstein, se traduzem diretamente em positividade do Ricci):
+- **Condição de Energia Nula (NEC)**: $T_{\mu\nu}k^\mu k^\nu \ge 0$ para todo $k^\mu$ nulo (para um fluido perfeito: $\rho + p \ge 0$), equivalente a $R_{\mu\nu}k^\mu k^\nu \ge 0$ (mesmo com $\Lambda \neq 0$!).
+- **Condição de Energia Fraca (WEC)**: $T_{\mu\nu}u^\mu u^\nu \ge 0$ para todo $u^\mu$ temporal ($\rho \ge 0$ e $\rho + p \ge 0$).
+- **Condição de Energia Forte (SEC)**: $(T_{\mu\nu} - \frac{1}{2}T g_{\mu\nu})u^\mu u^\nu \ge 0$ ($\rho + p \ge 0$ e $\rho + 3p \ge 0$), equivalente, para $\Lambda = 0$, à condição de convergência temporal $R_{\mu\nu}u^\mu u^\nu \ge 0$!
+- **Condição de Energia Dominante (DEC)**: WEC mais $-T^\mu{}_\nu u^\nu$ é causal futuro-direcionado ($\rho \ge |p|$).
 
-## Caustic blow-up time and the Penrose-Hawking theorems
+## Tempo de explosão da cáustica e os teoremas de Penrose-Hawking
 
-Whenever a timelike congruence is hypersurface-orthogonal (irrotational, $\omega_{\mu\nu} = 0$) and SEC holds ($R_{\mu\nu}u^\mu u^\nu \ge 0$), the Raychaudhuri equation simplifies to the Riccati inequality $\frac{d\theta}{d\tau} \le -\frac{1}{3}\theta^2$. If the bundle is initially converging ($\theta(0) = \theta_0 < 0$), integrating immediately forces $\theta(\tau) \to -\infty$ (a **caustic / conjugate point**) within finite proper time $\tau \le \frac{3}{|\theta_0|}$ (or affine parameter $\lambda \le \frac{2}{|\theta_0|}$ for null congruences)! Combining focusing with global hyperbolicity and a **closed trapped surface** (where BOTH outgoing and ingoing null congruences have $\theta_0 < 0$) yields Penrose's theorem: spacetime MUST be null-geodesically incomplete!
+Sempre que uma congruência temporal é ortogonal a hipersuperfícies (irrotacional, $\omega_{\mu\nu} = 0$) e a SEC vale ($R_{\mu\nu}u^\mu u^\nu \ge 0$), a equação de Raychaudhuri se simplifica para a desigualdade de Riccati $\frac{d\theta}{d\tau} \le -\frac{1}{3}\theta^2$. Se o feixe é inicialmente convergente ($\theta(0) = \theta_0 < 0$), a integração imediatamente força $\theta(\tau) \to -\infty$ (uma **cáustica / ponto conjugado**) dentro de um tempo próprio finito $\tau \le \frac{3}{|\theta_0|}$ (ou parâmetro afim $\lambda \le \frac{2}{|\theta_0|}$ para congruências nulas)! Combinando a focalização com a hiperbolicidade global e uma **superfície aprisionada fechada** (onde AMBAS as congruências nulas, de saída e de entrada, têm $\theta_0 < 0$), obtém-se o teorema de Penrose: o espaço-tempo DEVE ser nulo-geodesicamente incompleto!
 
-## Definition
+## Definição
 
-For a hypersurface-orthogonal timelike geodesic congruence ($u_\mu u^\mu = -1$, $\omega_{\mu\nu} = 0$) in 4D spacetime with expansion $\theta = \nabla_\mu u^\mu$ and shear $\sigma_{\mu\nu}$, the **timelike convergence condition** is $R_{\mu\nu}u^\mu u^\nu \ge 0$ (equivalent to the **Strong Energy Condition** $\rho + 3p \ge 0$, $\rho + p \ge 0$ when $\Lambda = 0$). For a null geodesic congruence ($k_\mu k^\mu = 0$, $\omega_{\mu\nu} = 0$), the **null convergence condition** is $R_{\mu\nu}k^\mu k^\nu \ge 0$ (equivalent to the **Null Energy Condition** $\rho + p \ge 0$).
+Para uma congruência de geodésicas temporais ortogonal a hipersuperfícies ($u_\mu u^\mu = -1$, $\omega_{\mu\nu} = 0$) em um espaço-tempo 4D com expansão $\theta = \nabla_\mu u^\mu$ e cisalhamento $\sigma_{\mu\nu}$, a **condição de convergência temporal** é $R_{\mu\nu}u^\mu u^\nu \ge 0$ (equivalente à **Condição de Energia Forte** $\rho + 3p \ge 0$, $\rho + p \ge 0$ quando $\Lambda = 0$). Para uma congruência de geodésicas nulas ($k_\mu k^\mu = 0$, $\omega_{\mu\nu} = 0$), a **condição de convergência nula** é $R_{\mu\nu}k^\mu k^\nu \ge 0$ (equivalente à **Condição de Energia Nula** $\rho + p \ge 0$).
 
-## Theorem
+## Teorema
 
-**Focusing Theorem (Raychaudhuri Bound).** Let $u^\mu$ be a hypersurface-orthogonal ($\omega_{\mu\nu} = 0$) timelike geodesic congruence in a 4D spacetime satisfying the timelike convergence condition $R_{\mu\nu}u^\mu u^\nu \ge 0$. If $\theta(0) = \theta_0 < 0$ along a geodesic $\gamma(\tau)$, then $\theta(\tau) \to -\infty$ within proper time
+**Teorema da Focalização (Cota de Raychaudhuri).** Seja $u^\mu$ uma congruência de geodésicas temporais ortogonal a hipersuperfícies ($\omega_{\mu\nu} = 0$) em um espaço-tempo 4D satisfazendo a condição de convergência temporal $R_{\mu\nu}u^\mu u^\nu \ge 0$. Se $\theta(0) = \theta_0 < 0$ ao longo de uma geodésica $\gamma(\tau)$, então $\theta(\tau) \to -\infty$ dentro do tempo próprio
 $$\tau_* \le \frac{3}{|\theta_0|}$$
-(assuming the geodesic extends that far). For a hypersurface-orthogonal null congruence satisfying $R_{\mu\nu}k^\mu k^\nu \ge 0$ with $\theta(0) = \theta_0 < 0$, focusing occurs within affine parameter $\lambda_* \le \frac{2}{|\theta_0|}$.
+(supondo que a geodésica se estenda até lá). Para uma congruência nula ortogonal a hipersuperfícies satisfazendo $R_{\mu\nu}k^\mu k^\nu \ge 0$ com $\theta(0) = \theta_0 < 0$, a focalização ocorre dentro do parâmetro afim $\lambda_* \le \frac{2}{|\theta_0|}$.
 
-## Proof
+## Demonstração
 
-First derive the Raychaudhuri equation from the Ricci identity $(\nabla_\nu \nabla_\mu - \nabla_\mu \nabla_\nu)u^\rho = R^\rho{}_{\sigma\nu\mu} u^\sigma$. For $B_{\mu\nu} = \nabla_\nu u_\mu$, differentiate along $u^\sigma$:
+Primeiro, deduza a equação de Raychaudhuri a partir da identidade de Ricci $(\nabla_\nu \nabla_\mu - \nabla_\mu \nabla_\nu)u^\rho = R^\rho{}_{\sigma\nu\mu} u^\sigma$. Para $B_{\mu\nu} = \nabla_\nu u_\mu$, derive ao longo de $u^\sigma$:
 $$u^\sigma \nabla_\sigma B_{\mu\nu} = u^\sigma \nabla_\sigma \nabla_\nu u_\mu = u^\sigma \nabla_\nu \nabla_\sigma u_\mu + R^\rho{}_{\mu\nu\sigma} u_\rho u^\sigma.$$
-Rewrite $u^\sigma \nabla_\nu \nabla_\sigma u_\mu = \nabla_\nu(u^\sigma \nabla_\sigma u_\mu) - (\nabla_\nu u^\sigma)(\nabla_\sigma u_\mu) = 0 - B^\sigma{}_\nu B_{\mu\sigma}$ using the geodesic equation $u^\sigma \nabla_\sigma u_\mu = 0$. Contracting with $g^{\mu\nu}$ (using $g^{\mu\nu}B_{\mu\nu} = \theta$ and $g^{\mu\nu}R^\rho{}_{\mu\nu\sigma}u_\rho u^\sigma = -R_{\rho\sigma}u^\rho u^\sigma$) gives
+Reescreva $u^\sigma \nabla_\nu \nabla_\sigma u_\mu = \nabla_\nu(u^\sigma \nabla_\sigma u_\mu) - (\nabla_\nu u^\sigma)(\nabla_\sigma u_\mu) = 0 - B^\sigma{}_\nu B_{\mu\sigma}$ usando a equação da geodésica $u^\sigma \nabla_\sigma u_\mu = 0$. Contraindo com $g^{\mu\nu}$ (usando $g^{\mu\nu}B_{\mu\nu} = \theta$ e $g^{\mu\nu}R^\rho{}_{\mu\nu\sigma}u_\rho u^\sigma = -R_{\rho\sigma}u^\rho u^\sigma$), obtém-se
 $$\frac{d\theta}{d\tau} = -B^{\sigma\mu}B_{\mu\sigma} - R_{\mu\nu}u^\mu u^\nu.$$
-Substitute the orthogonal decomposition $B_{\mu\nu} = \frac{1}{3}\theta h_{\mu\nu} + \sigma_{\mu\nu} + \omega_{\mu\nu}$ (where $h^{\mu\nu}h_{\mu\nu} = 3$, $\sigma_{\mu\nu}$ is symmetric traceless and $\omega_{\mu\nu}$ is antisymmetric): cross terms vanish and $B^{\sigma\mu}B_{\mu\sigma} = \frac{1}{3}\theta^2 + \sigma_{\mu\nu}\sigma^{\mu\nu} - \omega_{\mu\nu}\omega^{\mu\nu}$, yielding the exact Raychaudhuri equation!
+Substitua a decomposição ortogonal $B_{\mu\nu} = \frac{1}{3}\theta h_{\mu\nu} + \sigma_{\mu\nu} + \omega_{\mu\nu}$ (onde $h^{\mu\nu}h_{\mu\nu} = 3$, $\sigma_{\mu\nu}$ é simétrico e sem traço e $\omega_{\mu\nu}$ é antissimétrico): os termos cruzados se anulam e $B^{\sigma\mu}B_{\mu\sigma} = \frac{1}{3}\theta^2 + \sigma_{\mu\nu}\sigma^{\mu\nu} - \omega_{\mu\nu}\omega^{\mu\nu}$, resultando na equação de Raychaudhuri exata!
 
-Now impose $\omega_{\mu\nu} = 0$ and $R_{\mu\nu}u^\mu u^\nu \ge 0$. Since $\sigma_{\mu\nu}$ is purely spatial, $\sigma_{\mu\nu}\sigma^{\mu\nu} \ge 0$, so
+Agora imponha $\omega_{\mu\nu} = 0$ e $R_{\mu\nu}u^\mu u^\nu \ge 0$. Como $\sigma_{\mu\nu}$ é puramente espacial, $\sigma_{\mu\nu}\sigma^{\mu\nu} \ge 0$, logo
 $$\frac{d\theta}{d\tau} \le -\frac{1}{3}\theta^2.$$
-For $\theta(0) = \theta_0 < 0$, $\theta(\tau)$ remains strictly negative, so dividing by $\theta^2 > 0$ gives $\frac{d}{d\tau}\!\left(\frac{1}{\theta}\right) = -\frac{1}{\theta^2}\frac{d\theta}{d\tau} \ge \frac{1}{3}$. Integrating from 0 to $\tau$ yields
+Para $\theta(0) = \theta_0 < 0$, $\theta(\tau)$ permanece estritamente negativo, então dividindo por $\theta^2 > 0$ obtém-se $\frac{d}{d\tau}\!\left(\frac{1}{\theta}\right) = -\frac{1}{\theta^2}\frac{d\theta}{d\tau} \ge \frac{1}{3}$. Integrando de 0 a $\tau$, obtém-se
 $$\frac{1}{\theta(\tau)} \ge \frac{1}{\theta_0} + \frac{\tau}{3} = -\frac{1}{|\theta_0|} + \frac{\tau}{3}.$$
-As $\tau$ approaches $\frac{3}{|\theta_0|}$, the right-hand side approaches 0 from below, forcing $\theta(\tau) \to -\infty$ at some $\tau_* \le \frac{3}{|\theta_0|}$! For null congruences, the screen space has dimension $n - 2 = 2$, replacing $\frac{1}{3}\theta^2$ by $\frac{1}{2}\theta^2$ and yielding $\lambda_* \le \frac{2}{|\theta_0|}$.
+À medida que $\tau$ se aproxima de $\frac{3}{|\theta_0|}$, o lado direito se aproxima de 0 por baixo, forçando $\theta(\tau) \to -\infty$ em algum $\tau_* \le \frac{3}{|\theta_0|}$! Para congruências nulas, o espaço de tela tem dimensão $n - 2 = 2$, substituindo $\frac{1}{3}\theta^2$ por $\frac{1}{2}\theta^2$ e resultando em $\lambda_* \le \frac{2}{|\theta_0|}$.
 
-## Worked example
+## Exemplo resolvido
 
-Test the four energy conditions on a cosmological fluid with $\rho = 10$ and $p = -4$ ($w = -0.4$), and compute a caustic bound:
-- **NEC** ($\rho + p \ge 0$): $10 + (-4) = 6 \ge 0$ — **holds**.
-- **WEC** ($\rho \ge 0$ and $\rho + p \ge 0$): $10 \ge 0$ and $6 \ge 0$ — **holds**.
-- **DEC** ($\rho \ge |p|$): $10 \ge 4$ — **holds**.
-- **SEC** ($\rho + 3p \ge 0$): $10 + 3(-4) = -2 < 0$ — **violated!** (Indeed, any dark-energy fluid with $w < -1/3$ violates SEC and causes cosmic acceleration rather than deceleration!)
-For an irrotational dust congruence ($\rho = 10, p = 0$, SEC holds) starting with initial convergence $\theta_0 = -0.6\,\text{s}^{-1}$, the focusing theorem guarantees a caustic within proper time $\tau_* \le \frac{3}{0.6} = 5\,\text{s}$.
+Teste as quatro condições de energia em um fluido cosmológico com $\rho = 10$ e $p = -4$ ($w = -0.4$) e calcule uma cota de cáustica:
+- **NEC** ($\rho + p \ge 0$): $10 + (-4) = 6 \ge 0$ — **vale**.
+- **WEC** ($\rho \ge 0$ e $\rho + p \ge 0$): $10 \ge 0$ e $6 \ge 0$ — **vale**.
+- **DEC** ($\rho \ge |p|$): $10 \ge 4$ — **vale**.
+- **SEC** ($\rho + 3p \ge 0$): $10 + 3(-4) = -2 < 0$ — **violada!** (De fato, qualquer fluido de energia escura com $w < -1/3$ viola a SEC e causa aceleração cósmica em vez de desaceleração!)
+Para uma congruência de poeira irrotacional ($\rho = 10, p = 0$, SEC vale) começando com convergência inicial $\theta_0 = -0.6\,\text{s}^{-1}$, o teorema da focalização garante uma cáustica dentro do tempo próprio $\tau_* \le \frac{3}{0.6} = 5\,\text{s}$.
 
-## Counterexample
+## Contraexemplo
 
-Both **irrotationality ($\omega_{\mu\nu} = 0$)** and the **energy condition ($R_{\mu\nu}u^\mu u^\nu \ge 0$)** are indispensable for focusing and singularity formation! First, **de Sitter spacetime** (pure positive cosmological constant $\Lambda > 0$, equivalent to $p = -\rho < 0$) violates SEC ($\rho + 3p = -2\rho < 0$) and has $R_{\mu\nu}u^\mu u^\nu = -\Lambda < 0$: de Sitter spacetime is completely **geodesically complete** with zero singularities! Second, **Godel's rotating universe** satisfies WEC and SEC with dust plus negative $\Lambda$, yet its matter congruence has nonzero **vorticity** $\omega_{\mu\nu}\omega^{\mu\nu} > 0$, whose centrifugal repulsion balances gravitational attraction so Godel spacetime is geodesically complete and singularity-free!
+Tanto a **irrotacionalidade ($\omega_{\mu\nu} = 0$)** quanto a **condição de energia ($R_{\mu\nu}u^\mu u^\nu \ge 0$)** são indispensáveis para a focalização e a formação de singularidades! Primeiro, o **espaço-tempo de de Sitter** (constante cosmológica puramente positiva $\Lambda > 0$, equivalente a $p = -\rho < 0$) viola a SEC ($\rho + 3p = -2\rho < 0$) e tem $R_{\mu\nu}u^\mu u^\nu = -\Lambda < 0$: o espaço-tempo de de Sitter é completamente **geodesicamente completo**, com zero singularidades! Segundo, o **universo rotativo de Gödel** satisfaz WEC e SEC com poeira mais $\Lambda$ negativo, mas sua congruência de matéria tem **vorticidade** não nula $\omega_{\mu\nu}\omega^{\mu\nu} > 0$, cuja repulsão centrífuga equilibra a atração gravitacional, de modo que o espaço-tempo de Gödel é geodesicamente completo e livre de singularidades!
 
-### Common mistake
+### Erro comum
 
-Students often interpret the Penrose-Hawking singularity theorems as proving that a **curvature invariant** (such as $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$) blows up to infinity. Technically, the singularity theorems prove **geodesic incompleteness** (existence of a causal geodesic that terminates at finite affine parameter); while curvature blow-up is the physical mechanism in Schwarzschild and FLRW Big Bang singularities, geodesic incompleteness can also occur at a Cauchy horizon or conical/extendible boundary!
+Os estudantes frequentemente interpretam os teoremas de singularidade de Penrose-Hawking como provando que um **invariante de curvatura** (como $R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$) explode para o infinito. Tecnicamente, os teoremas de singularidade provam a **incompletude geodésica** (existência de uma geodésica causal que termina em parâmetro afim finito); embora a explosão da curvatura seja o mecanismo físico nas singularidades de Schwarzschild e do Big Bang em FLRW, a incompletude geodésica também pode ocorrer em um horizonte de Cauchy ou em uma fronteira cônica/extensível!
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Stress-energy conservation and Einstein field equations and Comparison theorems and Bonnet-Myers. It is the foundation of global causal analysis and black-hole thermodynamics.
+Esta lição se baseia em Conservação do tensor de energia-momento e equações de campo de Einstein e em Teoremas de comparação e Bonnet-Myers. Ela é a base da análise causal global e da termodinâmica de buracos negros.

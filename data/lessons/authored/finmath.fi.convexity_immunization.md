@@ -1,39 +1,39 @@
-# Bond convexity and portfolio immunization
+# Convexidade de títulos e imunização de carteiras
 
-Convexity measures how the slope of the price-yield curve changes as yields move, correcting the linear duration approximation. Immunization uses duration and convexity matching to protect the value of a bond portfolio against interest-rate shifts while satisfying a liability schedule.
+A convexidade mede como a inclinação da curva preço-taxa de juros muda conforme as taxas se movem, corrigindo a aproximação linear da duration. A imunização usa o casamento de duration e convexidade para proteger o valor de uma carteira de títulos contra variações das taxas de juros, ao mesmo tempo que satisfaz um cronograma de obrigações.
 
-## Bond convexity and immunization: definition and assumptions
+## Convexidade de títulos e imunização: definição e hipóteses
 
-For an annual-coupon bond with price $P>0$, yield $y>-1$ and cash flows $CF_t$, convexity is
+Para um título com cupom anual, preço $P>0$, taxa de juros $y>-1$ e fluxos de caixa $CF_t$, a convexidade é
 $$C=\frac{1}{P}\sum_{t=1}^{n}\frac{t(t+1)CF_t}{(1+y)^{t+2}}.$$
-The second-order Taylor expansion of relative price change is
+A expansão de Taylor de segunda ordem da variação relativa de preço é
 $$\frac{\Delta P}{P}\approx -D_{\text{mod}}\Delta y+\frac{1}{2}C(\Delta y)^2.$$
-For an option-free bond convexity is positive. In a two-bond immunization with durations $D_1<D_L<D_2$ and portfolio weights $w_1+w_2=1$, matching duration requires $w_1D_1+w_2D_2=D_L$, which solves to $w_1=(D_2-D_L)/(D_2-D_1)$. Full immunization additionally matches the present value and convexity of assets and liabilities and assumes parallel shifts of a flat curve; nonparallel twists, credit deterioration and embedded options remain outside the model.
+Para um título sem opções embutidas, a convexidade é positiva. Em uma imunização com dois títulos, com durations $D_1<D_L<D_2$ e pesos de carteira $w_1+w_2=1$, igualar a duration exige $w_1D_1+w_2D_2=D_L$, o que resulta em $w_1=(D_2-D_L)/(D_2-D_1)$. A imunização completa também iguala o valor presente e a convexidade dos ativos e das obrigações e pressupõe deslocamentos paralelos de uma curva plana; torções não paralelas, deterioração de crédito e opções embutidas permanecem fora do modelo.
 
-## Bond convexity and immunization: derivation and core formulas
+## Convexidade de títulos e imunização: dedução e fórmulas centrais
 
-Differentiate the bond price twice with respect to $y$:
+Derive o preço do título duas vezes em relação a $y$:
 $$\frac{d^2P}{dy^2}=\sum_{t=1}^{n} t(t+1)CF_t(1+y)^{-t-2}.$$
-Dividing by $P$ defines convexity, so the second-order Taylor polynomial for $P(y+\Delta y)$ gives $\Delta P/P\approx -D_{\text{mod}}\Delta y+\frac{1}{2}C(\Delta y)^2$. The positive convexity term explains why actual prices exceed the duration-only tangent for both positive and negative rate shifts. For immunization, solve the two linear constraints $w_1+w_2=1$ and $w_1D_1+w_2D_2=D_L$; the duration constraint alone gives the closed-form weight, and matching convexity with a third asset removes the residual second-order gap.
+Dividindo por $P$, define-se a convexidade, de modo que o polinômio de Taylor de segunda ordem para $P(y+\Delta y)$ fornece $\Delta P/P\approx -D_{\text{mod}}\Delta y+\frac{1}{2}C(\Delta y)^2$. O termo positivo de convexidade explica por que os preços reais superam a reta tangente baseada apenas na duration tanto para deslocamentos positivos quanto negativos das taxas. Para a imunização, resolva as duas restrições lineares $w_1+w_2=1$ e $w_1D_1+w_2D_2=D_L$; apenas a restrição de duration fornece o peso em forma fechada, e igualar a convexidade com um terceiro ativo elimina a diferença residual de segunda ordem.
 
-## Bond convexity and immunization: worked example and boundary cases
+## Convexidade de títulos e imunização: exemplo resolvido e casos-limite
 
-For the three-year bond with face value 1000 dollars, coupon rate 5 percent and yield 6 percent, convexity is
+Para o título de três anos com valor de face de 1.000 dólares, taxa de cupom de 5 por cento e taxa de juros de 6 por cento, a convexidade é
 $$C=\frac{1}{973.27(1.06)^2}\sum_{t=1}^{3} t(t+1)\frac{CF_t}{1.06^t}=10.00.$$
-A 6 percentage point upward yield shift gives a duration-plus-convexity estimate of
+Um deslocamento de alta de 6 pontos percentuais na taxa de juros fornece uma estimativa por duration mais convexidade de
 $$\frac{\Delta P}{P}\approx -2.70(0.06)+\frac{1}{2}10.00(0.06)^2,$$
-which is $-14.37$ percent. For immunization, a liability with duration 6 years can be matched by bonds of durations 3 and 9 years only if
+que é $-14.37$ por cento. Para a imunização, uma obrigação com duration de 6 anos pode ser casada por títulos de durations 3 e 9 anos apenas se
 $$w_1=\frac{9-6}{9-3}=0.50.$$
-So 50 percent is placed in the shorter bond and 50 percent in the longer bond. At the boundary where the liability duration equals 3 years the solution places 100 percent in the first bond, and when it equals 9 years the weight on the first bond is zero.
+Assim, 50 por cento é alocado no título mais curto e 50 por cento no título mais longo. No caso-limite em que a duration da obrigação é igual a 3 anos, a solução aloca 100 por cento no primeiro título, e quando é igual a 9 anos, o peso no primeiro título é zero.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-Matching duration alone does not guarantee immunity against large or nonparallel shifts. Suppose a liability is a single zero-coupon payment in five years, so its duration is five years, and it is matched with a portfolio of coupon bonds whose Macaulay duration is also five years. The coupon portfolio has a different convexity from the zero-coupon liability, so a large parallel rate move changes the surplus; a twist that raises short rates while lowering long rates changes it further. Thus the claim that duration matching eliminates all interest-rate risk is false under shifts that violate the parallel-flat-curve hypothesis.
+Igualar apenas a duration não garante imunidade contra deslocamentos grandes ou não paralelos. Suponha que uma obrigação seja um único pagamento de cupom zero em cinco anos, de modo que sua duration seja de cinco anos, e que seja casada com uma carteira de títulos com cupom cuja duration de Macaulay também seja de cinco anos. A carteira com cupom tem convexidade diferente da obrigação de cupom zero, então um grande deslocamento paralelo das taxas altera o excedente; uma torção que eleva as taxas curtas enquanto reduz as longas altera-o ainda mais. Assim, a afirmação de que o casamento de duration elimina todo o risco de taxa de juros é falsa sob deslocamentos que violam a hipótese de curva plana e paralela.
 
-### Common mistake
+### Erro comum
 
-Learners often forget the factor $(1+y)^2$ in the convexity denominator or use $t^2$ instead of $t(t+1)$ for annual compounding. Another common error is assuming convexity always helps regardless of position: for callable bonds or mortgage-backed securities, negative convexity means price rises less than duration predicts when rates fall. Immunization weights must also be rebalanced as durations drift over time.
+Os estudantes frequentemente esquecem o fator $(1+y)^2$ no denominador da convexidade ou usam $t^2$ em vez de $t(t+1)$ para capitalização anual. Outro erro comum é supor que a convexidade sempre ajuda, independentemente da posição: para títulos resgatáveis antecipadamente ou títulos lastreados em hipotecas, a convexidade negativa significa que o preço sobe menos do que a duration prevê quando as taxas caem. Os pesos de imunização também devem ser rebalanceados à medida que as durations se desviam ao longo do tempo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson extends Macaulay and modified duration and uses the second derivative as a Taylor approximation. It connects to portfolio risk management, asset-liability management and the fixed-income hedging problems that use duration and convexity simultaneously.
+Esta aula estende a duration de Macaulay e a duration modificada e usa a segunda derivada como aproximação de Taylor. Ela se conecta à gestão de risco de carteiras, à gestão de ativos e passivos e aos problemas de hedge de renda fixa que usam duration e convexidade simultaneamente.

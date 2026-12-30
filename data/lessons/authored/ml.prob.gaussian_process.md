@@ -1,21 +1,21 @@
-# Gaussian process priors
+# Priors de processos gaussianos
 
-A Gaussian process places a joint Gaussian distribution over function values at every finite set of inputs. The kernel fixes the covariance, so conditioning on observations gives a posterior over functions rather than a single fit.
+Um processo gaussiano coloca uma distribuição gaussiana conjunta sobre os valores da função em todo conjunto finito de entradas. O kernel fixa a covariância, de modo que condicionar às observações fornece uma posterior sobre funções, em vez de um único ajuste.
 
-## The covariance matrix
+## A matriz de covariância
 
-With \(n\) observed inputs the covariance matrix has \(n^2\) entries. Symmetry leaves \(n(n+1)/2\) independent entries before noise is added.
+Com \(n\) entradas observadas, a matriz de covariância tem \(n^2\) entradas. A simetria deixa \(n(n+1)/2\) entradas independentes antes de o ruído ser adicionado.
 
-## Posterior prediction
+## Predição a posteriori
 
-The posterior mean at a new input is a weighted combination of the observed values. The weights come from the kernel between the new input and each observation.
+A média a posteriori em uma nova entrada é uma combinação ponderada dos valores observados. Os pesos vêm do kernel entre a nova entrada e cada observação.
 
-## The noise term
+## O termo de ruído
 
-Adding noise variance \(\sigma^2\) to the diagonal makes the matrix positive definite. Without that term the matrix can be singular when two inputs coincide.
+Adicionar variância de ruído \(\sigma^2\) à diagonal torna a matriz positiva definida. Sem esse termo, a matriz pode ser singular quando duas entradas coincidem.
 
-To check your understanding, count the covariance entries, count the weights and add the diagonal term.
+Para verificar seu entendimento, conte as entradas da covariância, conte os pesos e adicione o termo da diagonal.
 
-A Gaussian process is a prior over functions, and conditioning is the update.
+Um processo gaussiano é um prior sobre funções, e o condicionamento é a atualização.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

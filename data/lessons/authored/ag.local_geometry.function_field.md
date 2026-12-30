@@ -1,29 +1,29 @@
-# Function fields of varieties
+# Corpos de funções de variedades
 
-The function field of an irreducible variety is the field of rational functions on it. It forgets the detailed coordinate ring but remembers the birational equivalence class of the variety. Its transcendence degree over the base field equals the dimension of the variety, so dimension can be measured by field theory and rational maps between varieties become field homomorphisms in the opposite direction.
+O corpo de funções de uma variedade irredutível é o corpo das funções racionais sobre ela. Ele esquece o anel de coordenadas detalhado, mas lembra a classe de equivalência birracional da variedade. Seu grau de transcendência sobre o corpo de base é igual à dimensão da variedade, de modo que a dimensão pode ser medida pela teoria dos corpos e as aplicações racionais entre variedades tornam-se homomorfismos de corpos na direção oposta.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be a field and let $X$ be an irreducible affine variety over $k$ with coordinate ring $k[X]$, which is a domain. The function field of $X$ is the localization
+Seja $k$ um corpo e seja $X$ uma variedade afim irredutível sobre $k$ com anel de coordenadas $k[X]$, que é um domínio. O corpo de funções de $X$ é a localização
 $$k(X)=\operatorname{Frac}(k[X])=\left\{\frac{f}{g}:f,g\in k[X],\ g\neq0\right\}.$$
-Elements are rational functions on $X$, defined on some nonempty open subset where the denominator does not vanish.
+Os elementos são funções racionais sobre $X$, definidas em algum subconjunto aberto não vazio onde o denominador não se anula.
 
-**Definition.** The transcendence degree $\operatorname{trdeg}_k k(X)$ is the maximum number of algebraically independent elements of $k(X)$ over $k$. For an irreducible variety $X$ of dimension $d$, the function field $k(X)$ is a finitely generated field extension of $k$ of transcendence degree $d$. Two irreducible varieties are birational precisely when their function fields are isomorphic as $k$-fields.
+**Definição.** O grau de transcendência $\operatorname{trdeg}_k k(X)$ é o número máximo de elementos algebricamente independentes de $k(X)$ sobre $k$. Para uma variedade irredutível $X$ de dimensão $d$, o corpo de funções $k(X)$ é uma extensão de corpos finitamente gerada de $k$ com grau de transcendência $d$. Duas variedades irredutíveis são birracionais precisamente quando seus corpos de funções são isomorfos como $k$-corpos.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $X$ be an irreducible affine variety over $k$. Then $\dim X=\operatorname{trdeg}_k k(X)$. If $X$ is an affine curve, $k(X)$ is a finitely generated extension of $k$ of transcendence degree one, and every nonconstant rational function $f\in k(X)$ defines a finite morphism from a nonempty open subset of the curve to $\mathbb{A}^1_k$ whose degree equals $[k(X):k(f)]$.
+**Teorema.** Seja $X$ uma variedade afim irredutível sobre $k$. Então $\dim X=\operatorname{trdeg}_k k(X)$. Se $X$ é uma curva afim, $k(X)$ é uma extensão finitamente gerada de $k$ com grau de transcendência um, e toda função racional não constante $f\in k(X)$ define um morfismo finito de um subconjunto aberto não vazio da curva para $\mathbb{A}^1_k$ cujo grau é igual a $[k(X):k(f)]$.
 
-**Proof sketch.** Choose a transcendence basis $t_1,\dots,t_d$ of $k(X)$ over $k$. The map $k[t_1,\dots,t_d]\to k[X]$ extends to a finite map by the Noether normalization theorem applied to the finitely generated domain $k[X]$: there exist algebraically independent elements such that $k[X]$ is integral over a polynomial subring. Integral extensions preserve Krull dimension because they satisfy the going-up and going-down properties, so $\dim k[X]=d$. Since $\dim X=\dim k[X]$, the equality follows. For a curve, a nonzero element $f\in k(X)$ is transcendental over $k$ because the trdeg is one, so $k(f)$ is a rational function field and $k(X)$ is finite over it. This derivation connects dimension to algebraic independence and makes the curve theory reduce to finite extensions of $k(t)$.
+**Esboço da demonstração.** Escolha uma base de transcendência $t_1,\dots,t_d$ de $k(X)$ sobre $k$. A aplicação $k[t_1,\dots,t_d]\to k[X]$ estende-se a uma aplicação finita pelo teorema de normalização de Noether aplicado ao domínio finitamente gerado $k[X]$: existem elementos algebricamente independentes tais que $k[X]$ é integral sobre um subanel de polinômios. Extensões integrais preservam a dimensão de Krull porque satisfazem as propriedades de subida e descida, logo $\dim k[X]=d$. Como $\dim X=\dim k[X]$, a igualdade segue. Para uma curva, um elemento não nulo $f\in k(X)$ é transcendente sobre $k$ porque o grau de transcendência é um, então $k(f)$ é um corpo de funções racionais e $k(X)$ é finito sobre ele. Essa dedução conecta a dimensão à independência algébrica e faz a teoria das curvas reduzir-se a extensões finitas de $k(t)$.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** The affine plane $\mathbb{A}^2_k$ has coordinate ring $k[x,y]$ and function field $k(x,y)$ of transcendence degree 2, matching dimension 2. The parabola $X=V(y-x^2)$ has coordinate ring $k[X]\cong k[x]$ via $y\mapsto x^2$. Hence $k(X)\cong k(x)$ has transcendence degree 1, so the parabola is a curve. The field generated by $x$ already determines $y$, so there are no additional transcendental functions on the parabola.
+**Exemplo resolvido.** O plano afim $\mathbb{A}^2_k$ tem anel de coordenadas $k[x,y]$ e corpo de funções $k(x,y)$ com grau de transcendência 2, coincidindo com a dimensão 2. A parábola $X=V(y-x^2)$ tem anel de coordenadas $k[X]\cong k[x]$ via $y\mapsto x^2$. Portanto $k(X)\cong k(x)$ tem grau de transcendência 1, logo a parábola é uma curva. O corpo gerado por $x$ já determina $y$, então não há funções transcendentes adicionais sobre a parábola.
 
-**Counterexample.** The field of rational functions $k(x)$ is strictly larger than the coordinate ring $k[x]$. The element $1/x$ is regular on the dense open set $x\neq0$ but has a pole at $x=0$ and is not in $k[x]$. Thus a rational function on a variety need not be globally regular, and the function field is a birational invariant rather than a replacement for the coordinate ring.
+**Contraexemplo.** O corpo de funções racionais $k(x)$ é estritamente maior que o anel de coordenadas $k[x]$. O elemento $1/x$ é regular no conjunto aberto denso $x\neq0$, mas tem um polo em $x=0$ e não pertence a $k[x]$. Assim, uma função racional sobre uma variedade não precisa ser globalmente regular, e o corpo de funções é um invariante birracional, e não um substituto para o anel de coordenadas.
 
-**Common mistake.** A student may conclude that two varieties with isomorphic function fields are isomorphic. The cusp $C=V(y^2-x^3)$ has function field $k(t)$ via $t=y/x$ and is birational to $\mathbb{A}^1$, yet $C$ is singular at the origin and its coordinate ring $k[t^2,t^3]$ is not isomorphic to $k[t]$. Birational equivalence allows isomorphism on a nonempty open subset only.
+**Erro comum.** Um estudante pode concluir que duas variedades com corpos de funções isomorfos são isomorfas. A cúspide $C=V(y^2-x^3)$ tem corpo de funções $k(t)$ via $t=y/x$ e é birracional a $\mathbb{A}^1$, mas $C$ é singular na origem e seu anel de coordenadas $k[t^2,t^3]$ não é isomorfo a $k[t]$. A equivalência birracional permite isomorfismo apenas em um subconjunto aberto não vazio.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on irreducible varieties, coordinate rings and field extensions. It leads to rational maps and birational equivalence, dimension theory and the normalization of curves.
+Esta lição baseia-se em variedades irredutíveis, anéis de coordenadas e extensões de corpos. Ela conduz a aplicações racionais e equivalência birracional, teoria da dimensão e normalização de curvas.

@@ -1,48 +1,48 @@
 [
   {
-    "label": "Surface of revolution formula",
-    "section": "From the sum to the integral",
+    "label": "Fórmula da área de superfície de revolução",
+    "section": "Da soma à integral",
     "subgoals": [
-      "Replace each curve chord by a cone frustum",
-      "Apply the mean value theorem to the chord length",
-      "Take the limit to S = 2pi times the integral of f times sqrt(1+(f')^2)"
+      "Substituir cada corda da curva por um tronco de cone",
+      "Aplicar o teorema do valor médio ao comprimento da corda",
+      "Tomar o limite para S = 2pi vezes a integral de f vezes sqrt(1+(f')^2)"
     ],
     "visual": {
       "type": "calc.solidrev",
-      "title": "Slant length, not thickness",
-      "caption": "A slice of the surface is a band, and its width is the slant length of the profile rather than dx. That extra factor is why surface area is not the derivative of volume.",
+      "title": "Comprimento de geratriz, não espessura",
+      "caption": "Uma fatia da superfície é uma faixa, e sua largura é o comprimento de geratriz do perfil, e não dx. Esse fator extra é o motivo pelo qual a área de superfície não é a derivada do volume.",
       "params": {
         "mode": "disk",
         "slice": 1.2
       },
       "predict": {
-        "question": "The surface area element of a body of revolution is:",
+        "question": "O elemento de área de superfície de um sólido de revolução é:",
         "options": [
           "2π f(x) dx",
           "2π f(x) √(1 + f′(x)²) dx",
           "π f(x)² dx"
         ],
         "answer": 1,
-        "explain": "The band width is the arc length ds = √(1 + f′²) dx. Replacing dx with ds is exactly what distinguishes surface area from volume."
+        "explain": "A largura da faixa é o comprimento de arco ds = √(1 + f′²) dx. Substituir dx por ds é exatamente o que distingue a área de superfície do volume."
       }
     }
   },
   {
-    "label": "Slant correction",
-    "section": "The surface element",
+    "label": "Correção pela geratriz",
+    "section": "O elemento de superfície",
     "subgoals": [
-      "Split dS into 2pi times r times ds",
-      "Read the radius r from the axis of revolution",
-      "Pick ds for a graph versus a parametric curve"
+      "Separar dS em 2pi vezes r vezes ds",
+      "Ler o raio r a partir do eixo de revolução",
+      "Escolher ds para um gráfico versus uma curva paramétrica"
     ]
   },
   {
-    "label": "Sphere check",
-    "section": "Example 1",
+    "label": "Verificação com a esfera",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Differentiate sqrt(r^2-x^2) on the open interval",
-      "Cancel the radical against the ordinate to the constant r",
-      "Integrate the constant over [-r,r] to 4pi times r^2"
+      "Derivar sqrt(r^2-x^2) no intervalo aberto",
+      "Cancelar o radical com a ordenada até a constante r",
+      "Integrar a constante em [-r,r] para 4pi vezes r^2"
     ]
   }
 ]

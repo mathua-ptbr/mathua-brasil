@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Double the characteristic",
-      "Check the projective plane",
-      "Check the torus"
+      "Dobrar a característica",
+      "Verificar o plano projetivo",
+      "Verificar o toro"
     ]
   },
   {
-    "label": "Genus of the cover",
-    "section": "Genus of the cover",
+    "label": "Gênero do recobrimento",
+    "section": "Gênero do recobrimento",
     "subgoals": [
-      "Subtract one from the crosscap number",
-      "Cover the Klein bottle",
-      "Cover four crosscaps"
+      "Subtrair um do número de crosscaps",
+      "Recobrir a garrafa de Klein",
+      "Recobrir quatro crosscaps"
     ]
   },
   {
-    "label": "Disconnected case",
-    "section": "Disconnected case",
+    "label": "Caso desconexo",
+    "section": "Caso desconexo",
     "subgoals": [
-      "Count the components",
-      "Decide orientability",
-      "Compare the two sheets"
+      "Contar as componentes",
+      "Decidir a orientabilidade",
+      "Comparar as duas folhas"
     ]
   }
 ]

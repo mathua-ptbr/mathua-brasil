@@ -1,19 +1,19 @@
-# Testing a field for a potential
+# Testando um campo para um potencial
 
-## The cross-partial test
+## O teste das derivadas parciais cruzadas
 
-A field is conservative exactly when it is the gradient of a function, and on a simply connected region that happens exactly when
+Um campo é conservativo exatamente quando é o gradiente de uma função e, em uma região simplesmente conexa, isso acontece exatamente quando
 
 \[\frac{\partial Q}{\partial x} = \frac{\partial P}{\partial y}.\]
 
-The test is one computation on the two components, and for \(\mathbf{F} = (2x + 3y,\ 4x + 5y)\) it gives 4 against 3, so the field is not conservative and no potential exists.
+O teste é um cálculo sobre as duas componentes e, para \(\mathbf{F} = (2x + 3y,\ 4x + 5y)\), ele dá 4 contra 3, então o campo não é conservativo e não existe potencial.
 
-## Finding the potential
+## Encontrando o potencial
 
-When the test passes, integrate either component to recover the potential. For \((2x,\ 2y)\) the cross partials are both zero, so integrating \(P\) in \(x\) gives \(x^2 + g(y)\), and differentiating that in \(y\) and comparing with \(Q\) gives \(g'(y) = 2y\). The potential is \(x^2 + y^2 + C\).
+Quando o teste passa, integre qualquer uma das componentes para recuperar o potencial. Para \((2x,\ 2y)\), as derivadas parciais cruzadas são ambas zero, então integrar \(P\) em \(x\) dá \(x^2 + g(y)\), e derivar isso em \(y\) e comparar com \(Q\) dá \(g'(y) = 2y\). O potencial é \(x^2 + y^2 + C\).
 
-The constant matters for the integral but not for a difference of potentials, which is all a line integral asks for.
+A constante importa para a integral, mas não para uma diferença de potenciais, que é tudo o que uma integral de linha pede.
 
-## When the test is not enough
+## Quando o teste não é suficiente
 
-The test is about a simply connected region. The field \((-y, x)/(x^2 + y^2)\) passes it everywhere except the origin, and its integral around a circle centred there is not zero, so no single potential exists on the punctured plane. The failure is in the domain, not in the computation.
+O teste diz respeito a uma região simplesmente conexa. O campo \((-y, x)/(x^2 + y^2)\) passa nele em todos os pontos, exceto na origem, e sua integral ao longo de um círculo centrado ali não é zero, então não existe um único potencial no plano perfurado. A falha está no domínio, não no cálculo.

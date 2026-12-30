@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dimension",
-    "section": "Dimension",
+    "label": "Dimensão",
+    "section": "Dimensão",
     "subgoals": [
-      "Double the base dimension",
-      "Check the circle",
-      "Check a surface"
+      "Dobrar a dimensão da base",
+      "Verificar o círculo",
+      "Verificar uma superfície"
     ]
   },
   {
-    "label": "Rank",
-    "section": "Rank",
+    "label": "Posto",
+    "section": "Posto",
     "subgoals": [
-      "Read the fibre dimension",
-      "Check the circle",
-      "Check three dimensions"
+      "Ler a dimensão da fibra",
+      "Verificar o círculo",
+      "Verificar três dimensões"
     ]
   },
   {
-    "label": "The unit tangent bundle",
-    "section": "The unit tangent bundle",
+    "label": "O fibrado tangente unitário",
+    "section": "O fibrado tangente unitário",
     "subgoals": [
-      "Subtract one from twice the dimension",
-      "Check the circle",
-      "Check a surface"
+      "Subtrair um do dobro da dimensão",
+      "Verificar o círculo",
+      "Verificar uma superfície"
     ]
   }
 ]

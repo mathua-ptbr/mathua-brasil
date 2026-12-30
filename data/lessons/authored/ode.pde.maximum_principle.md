@@ -1,19 +1,19 @@
-# The parabolic maximum principle
+# O princípio do máximo parabólico
 
-A solution of the heat equation cannot exceed its initial and boundary values. The maximum principle converts that observation into a comparison tool and a short uniqueness proof.
+Uma solução da equação do calor não pode exceder seus valores iniciais e de fronteira. O princípio do máximo converte essa observação em uma ferramenta de comparação e em uma prova curta de unicidade.
 
-## The interior maximum
+## O máximo interior
 
-At an interior maximum in space and time, the time derivative is non-negative and the second spatial derivative is non-positive. The heat equation sets them equal, so a non-constant solution cannot attain an interior maximum.
+Em um máximo interior no espaço e no tempo, a derivada temporal é não negativa e a segunda derivada espacial é não positiva. A equação do calor as iguala, de modo que uma solução não constante não pode atingir um máximo interior.
 
-## Boundary data
+## Dados de fronteira
 
-The maximum is therefore attained on the parabolic boundary, which is the initial line together with the lateral boundary. The value there is read from the data rather than computed from the equation.
+O máximo é, portanto, atingido na fronteira parabólica, que é a linha inicial juntamente com a fronteira lateral. O valor ali é lido dos dados, e não calculado a partir da equação.
 
-## Comparison principle
+## Princípio de comparação
 
-If two solutions are ordered on the parabolic boundary then they stay ordered inside. Applying that to a solution and to a constant gives uniqueness and an explicit bound on the solution.
+Se duas soluções estão ordenadas na fronteira parabólica, então elas permanecem ordenadas no interior. Aplicando isso a uma solução e a uma constante, obtém-se a unicidade e uma cota explícita para a solução.
 
-To check your understanding, write the sign conditions at an interior maximum, identify the parabolic boundary and compare two ordered solutions.
+Para verificar seu entendimento, escreva as condições de sinal em um máximo interior, identifique a fronteira parabólica e compare duas soluções ordenadas.
 
-The maximum principle is the parabolic analogue of an energy estimate, and it gives pointwise bounds that an energy method cannot.
+O princípio do máximo é o análogo parabólico de uma estimativa de energia e fornece cotas pontuais que um método de energia não consegue.

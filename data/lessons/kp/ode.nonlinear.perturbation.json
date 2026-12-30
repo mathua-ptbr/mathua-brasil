@@ -1,29 +1,29 @@
 [
   {
-    "label": "Find the leading term",
-    "section": "Find the leading term",
+    "label": "Encontrar o termo dominante",
+    "section": "Encontre o termo dominante",
     "subgoals": [
-      "State the governing relation for perturbation methods",
-      "Identify the quantities in the find the leading term step",
-      "Carry out the find the leading term computation"
+      "Enunciar a relação governante para métodos de perturbação",
+      "Identificar as grandezas na etapa de encontrar o termo dominante",
+      "Executar o cálculo de encontrar o termo dominante"
     ]
   },
   {
-    "label": "Compute the first correction",
-    "section": "Compute the first correction",
+    "label": "Calcular a primeira correção",
+    "section": "Calcule a primeira correção",
     "subgoals": [
-      "State the governing relation for perturbation methods",
-      "Identify the quantities in the compute the first correction step",
-      "Carry out the compute the first correction computation"
+      "Enunciar a relação governante para métodos de perturbação",
+      "Identificar as grandezas na etapa de calcular a primeira correção",
+      "Executar o cálculo de calcular a primeira correção"
     ]
   },
   {
-    "label": "Check the validity range",
-    "section": "Check the validity range",
+    "label": "Verificar o intervalo de validade",
+    "section": "Verifique o intervalo de validade",
     "subgoals": [
-      "State the governing relation for perturbation methods",
-      "Identify the quantities in the check the validity range step",
-      "Carry out the check the validity range computation"
+      "Enunciar a relação governante para métodos de perturbação",
+      "Identificar as grandezas na etapa de verificar o intervalo de validade",
+      "Executar o cálculo de verificar o intervalo de validade"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# k-wise independent hash functions
+# Funções hash k-independentes
 
-Random degree-(k-1) polynomials over finite fields make any k distinct keys map independently and uniformly across buckets. This lesson develops k-wise independent hash functions by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Polinômios aleatórios de grau $(k-1)$ sobre corpos finitos fazem com que quaisquer $k$ chaves distintas sejam mapeadas de forma independente e uniforme entre os baldes. Esta aula desenvolve as funções hash k-independentes fixando as definições, com foco nas equações que as regem, e verifica o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## k-wise independent hash functions: definitions and notation
+## Funções hash k-independentes: definições e notação
 
-Random degree-(k-1) polynomials over finite fields make any k distinct keys map independently and uniformly across buckets. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Polinômios aleatórios de grau $(k-1)$ sobre corpos finitos fazem com que quaisquer $k$ chaves distintas sejam mapeadas de forma independente e uniforme entre os baldes. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## k-wise independent hash functions: core result
+## Funções hash k-independentes: resultado central
 
-The central claim for k-wise independent hash functions is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Random degree-(k-1) polynomials over finite fields make any k distinct keys map independently and uniformly across buckets. The derivation below records the structural reason this works.
+A afirmação central sobre funções hash k-independentes é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Polinômios aleatórios de grau $(k-1)$ sobre corpos finitos fazem com que quaisquer $k$ chaves distintas sejam mapeadas de forma independente e uniforme entre os baldes. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## k-wise independent hash functions: worked patterns
+## Funções hash k-independentes: padrões resolvidos
 
-Practice for k-wise independent hash functions varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática com funções hash k-independentes varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-k-wise independent hash functions: Random degree-(k-1) polynomials over finite fields make any k distinct keys map independently and uniformly across buckets.
+Funções hash k-independentes: polinômios aleatórios de grau $(k-1)$ sobre corpos finitos fazem com que quaisquer $k$ chaves distintas sejam mapeadas de forma independente e uniforme entre os baldes.
 
-## Theorem
+## Teorema
 
-Under the definitions of k-wise independent hash functions, every finite instance satisfies the characterization summarized here: Random degree-(k-1) polynomials over finite fields make any k distinct keys map independently and uniformly across buckets.
+Sob as definições de funções hash k-independentes, toda instância finita satisfaz a caracterização aqui resumida: polinômios aleatórios de grau $(k-1)$ sobre corpos finitos fazem com que quaisquer $k$ chaves distintas sejam mapeadas de forma independente e uniforme entre os baldes.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A polynomial space associated with k-wise independent hash functions allows degree at most 13. What is its dimension?
+Um espaço de polinômios associado a funções hash k-independentes admite grau no máximo 13. Qual é a sua dimensão?
 
-The answer is **14**. Coefficients run from degree 0 through degree 13, giving 13 plus 1 = 14 basis monomials.
+A resposta é **14**. Os coeficientes vão do grau 0 até o grau 13, o que dá 13 mais 1 = 14 monômios da base.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of k-wise independent hash functions drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de funções hash k-independentes remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in k-wise independent hash functions is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em funções hash k-independentes é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Universal hash families and collision bounds.
+Esta aula se baseia em Famílias hash universais e limites de colisão.

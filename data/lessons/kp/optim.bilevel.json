@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nested structure",
-    "section": "The nested structure",
+    "label": "Estrutura aninhada",
+    "section": "A estrutura aninhada",
     "subgoals": [
-      "Solve the inner problem",
-      "Substitute its solution",
-      "Evaluate the outer objective"
+      "Resolver o problema interno",
+      "Substituir sua solução",
+      "Calcular o valor da função objetivo externa"
     ]
   },
   {
-    "label": "Reformulations",
-    "section": "Reformulations",
+    "label": "Reformulações",
+    "section": "Reformulações",
     "subgoals": [
-      "Replace the inner problem by its conditions",
-      "Introduce complementarity",
-      "Accept nonconvexity"
+      "Substituir o problema interno por suas condições",
+      "Introduzir complementaridade",
+      "Aceitar a não convexidade"
     ]
   },
   {
-    "label": "Why they are hard",
-    "section": "Why they are hard",
+    "label": "Por que são difíceis",
+    "section": "Por que são difíceis",
     "subgoals": [
-      "Face a nonsmooth value function",
-      "Lose convexity",
-      "Differentiate the inner solution"
+      "Enfrentar uma função valor não suave",
+      "Perder a convexidade",
+      "Derivar a solução interna"
     ]
   }
 ]

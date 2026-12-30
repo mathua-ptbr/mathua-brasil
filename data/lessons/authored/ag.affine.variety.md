@@ -1,33 +1,33 @@
-# Affine algebraic sets
+# Conjuntos algébricos afins
 
-Affine algebraic geometry studies subsets of affine space cut out by polynomial equations. Passing from a system of equations to its common zero locus gives the variety, while passing back from a set of points to all polynomials vanishing on it gives an ideal. The order reversal between sets and ideals is the engine behind every correspondence in this domain, and the Noetherian hypothesis on polynomial rings makes vanishing sets rise from finitely many equations.
+A geometria algébrica afim estuda subconjuntos do espaço afim recortados por equações polinomiais. Passar de um sistema de equações ao seu lugar geométrico de zeros comuns dá a variedade, enquanto voltar de um conjunto de pontos a todos os polinômios que se anulam sobre ele dá um ideal. A inversão de ordem entre conjuntos e ideais é o motor por trás de toda correspondência neste domínio, e a hipótese noetheriana sobre anéis de polinômios faz com que conjuntos de anulamento surjam de finitas equações.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $k$ be a field and let $\mathbb{A}^n_k = k^n$ be affine $n$-space with coordinates $x_1,\dots,x_n$. For a subset $S \subset k[x_1,\dots,x_n]$, its common zero set is
-$$V(S) = \{P \in k^n : f(P) = 0 \text{ for every } f \in S\}.$$
-A subset $X \subset k^n$ is an affine algebraic set when $X = V(S)$ for some set of polynomials $S$. Equivalently, by the Hilbert basis theorem, one may take $S$ finite and form the ideal $I=(S)$ because $V(S)=V(I)$.
+Seja $k$ um corpo e seja $\mathbb{A}^n_k = k^n$ o espaço afim $n$-dimensional com coordenadas $x_1,\dots,x_n$. Para um subconjunto $S \subset k[x_1,\dots,x_n]$, seu conjunto de zeros comuns é
+$$V(S) = \{P \in k^n : f(P) = 0 \text{ para todo } f \in S\}.$$
+Um subconjunto $X \subset k^n$ é um conjunto algébrico afim quando $X = V(S)$ para algum conjunto de polinômios $S$. Equivalentemente, pelo teorema da base de Hilbert, pode-se tomar $S$ finito e formar o ideal $I=(S)$ porque $V(S)=V(I)$.
 
-**Definition.** The affine algebraic sets of $\mathbb{A}^n_k$ are the sets $V(I)$ where $I \subset k[x_1,\dots,x_n]$ is an ideal. When $k$ is algebraically closed, a nonempty affine algebraic set is an affine variety if $I(X)=\{f : f(P)=0 \text{ for all } P\in X\}$ is a prime ideal.
+**Definição.** Os conjuntos algébricos afins de $\mathbb{A}^n_k$ são os conjuntos $V(I)$ onde $I \subset k[x_1,\dots,x_n]$ é um ideal. Quando $k$ é algebricamente fechado, um conjunto algébrico afim não vazio é uma variedade afim se $I(X)=\{f : f(P)=0 \text{ para todo } P\in X\}$ é um ideal primo.
 
-The basic identities follow directly from evaluation at points. For ideals $I,J$ one has $V(IJ)=V(I\cap J)=V(I)\cup V(J)$ and $V(\sum_\alpha I_\alpha)=\bigcap_\alpha V(I_\alpha)$. Also $V(k[x])=V(1)=\emptyset$ and $V(0)=k^n$. These identities already indicate that arbitrary intersections and finite unions of affine algebraic sets remain affine algebraic sets.
+As identidades básicas decorrem diretamente da avaliação em pontos. Para ideais $I,J$ tem-se $V(IJ)=V(I\cap J)=V(I)\cup V(J)$ e $V(\sum_\alpha I_\alpha)=\bigcap_\alpha V(I_\alpha)$. Também $V(k[x])=V(1)=\emptyset$ e $V(0)=k^n$. Essas identidades já indicam que interseções arbitrárias e uniões finitas de conjuntos algébricos afins permanecem conjuntos algébricos afins.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Affine algebraic sets in $\mathbb{A}^n_k$ are exactly the closed sets of the Zariski topology: the empty set and $k^n$ are closed, finite unions of closed sets are closed and arbitrary intersections of closed sets are closed.
+**Teorema.** Os conjuntos algébricos afins em $\mathbb{A}^n_k$ são exatamente os conjuntos fechados da topologia de Zariski: o conjunto vazio e $k^n$ são fechados, uniões finitas de conjuntos fechados são fechadas e interseções arbitrárias de conjuntos fechados são fechadas.
 
-**Proof sketch.** The closure axioms are immediate from $V(I)\cup V(J)=V(I\cap J)$ and $\bigcap_\alpha V(I_\alpha)=V(\sum_\alpha I_\alpha)$. Conversely every closed set is by definition a set of the form $V(I)$ for an ideal $I$. The principal ideal theorem adds the finiteness content: in the polynomial ring $k[x_1,\dots,x_n]$ every ideal is finitely generated, so every affine algebraic set is cut out by finitely many polynomials. This derivation uses only the ring identities and the ascending chain condition on ideals.
+**Esboço da demonstração.** Os axiomas de fechamento decorrem imediatamente de $V(I)\cup V(J)=V(I\cap J)$ e $\bigcap_\alpha V(I_\alpha)=V(\sum_\alpha I_\alpha)$. Reciprocamente, todo conjunto fechado é, por definição, um conjunto da forma $V(I)$ para um ideal $I$. O teorema do ideal principal acrescenta o conteúdo de finitude: no anel de polinômios $k[x_1,\dots,x_n]$ todo ideal é finitamente gerado, logo todo conjunto algébrico afim é recortado por finitos polinômios. Essa dedução usa apenas as identidades de anéis e a condição de cadeia ascendente sobre ideais.
 
-For a point $P=(a_1,\dots,a_n)$ the evaluation map $\mathrm{ev}_P : k[x_1,\dots,x_n] \to k$, $f\mapsto f(P)$ is a ring homomorphism with kernel $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)$. Therefore every point is closed because $\{P\}=V(\mathfrak{m}_P)$. Over an algebraically closed field these are all the maximal ideals, a fact used later in the Nullstellensatz.
+Para um ponto $P=(a_1,\dots,a_n)$ a aplicação de avaliação $\mathrm{ev}_P : k[x_1,\dots,x_n] \to k$, $f\mapsto f(P)$ é um homomorfismo de anéis com núcleo $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)$. Portanto todo ponto é fechado porque $\{P\}=V(\mathfrak{m}_P)$. Sobre um corpo algebricamente fechado esses são todos os ideais maximais, fato usado mais adiante no Nullstellensatz.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Take $X=V(xy-1)\subset \mathbb{A}^2_{\mathbb{F}_5}$. In the finite field with five elements, a point satisfies $xy=1$ exactly when $x\in\mathbb{F}_5^\times$ and $y=x^{-1}$. The four units 1,2,3,4 have inverses 1,3,2,4 respectively, so $X$ has 4 points: $(1,1),(2,3),(3,2),(4,4)$. Its ideal is $(xy-1)$ because $xy-1$ is irreducible in $\mathbb{F}_5[x,y]$.
+**Exemplo resolvido.** Tome $X=V(xy-1)\subset \mathbb{A}^2_{\mathbb{F}_5}$. No corpo finito com cinco elementos, um ponto satisfaz $xy=1$ exatamente quando $x\in\mathbb{F}_5^\times$ e $y=x^{-1}$. As quatro unidades 1,2,3,4 têm inversos 1,3,2,4 respectivamente, logo $X$ tem 4 pontos: $(1,1),(2,3),(3,2),(4,4)$. Seu ideal é $(xy-1)$ porque $xy-1$ é irredutível em $\mathbb{F}_5[x,y]$.
 
-**Counterexample.** Arbitrary unions of affine algebraic sets need not be algebraic. Over $\mathbb{C}$ the union $\bigcup_{n\in\mathbb{Z}}\{(n,0)\}$ is an infinite proper subset of $\mathbb{A}^1$, hence not closed in the cofinite Zariski topology, so it is not an affine algebraic set. Only finite unions preserve algebraicity.
+**Contraexemplo.** Uniões arbitrárias de conjuntos algébricos afins não precisam ser algébricas. Sobre $\mathbb{C}$ a união $\bigcup_{n\in\mathbb{Z}}\{(n,0)\}$ é um subconjunto próprio infinito de $\mathbb{A}^1$, logo não é fechada na topologia de Zariski cofinita, portanto não é um conjunto algébrico afim. Apenas uniões finitas preservam a algebraicidade.
 
-**Common mistake.** A frequent misconception is that $V(I)=V(J)$ forces $I=J$. In $\mathbb{C}[x]$ the ideals $(x^2)$ and $(x)$ both have zero set $\{0\}$ but they are different ideals. The equality $I(V(I))=\sqrt{I}$ requires taking the radical, so equations and ideals encode a variety only after radical closure.
+**Erro comum.** Um equívoco frequente é que $V(I)=V(J)$ força $I=J$. Em $\mathbb{C}[x]$ os ideais $(x^2)$ e $(x)$ têm ambos conjunto de zeros $\{0\}$, mas são ideais diferentes. A igualdade $I(V(I))=\sqrt{I}$ exige tomar o radical, logo equações e ideais codificam uma variedade apenas após o fechamento radical.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on polynomial rings and topological spaces. It prepares the Zariski topology on affine space, coordinate rings of affine varieties, affine hypersurfaces and linear varieties and affine subspaces.
+Esta aula se apoia em anéis de polinômios e espaços topológicos. Ela prepara a topologia de Zariski no espaço afim, os anéis de coordenadas de variedades afins, as hipersuperfícies afins e as variedades lineares e subespaços afins.

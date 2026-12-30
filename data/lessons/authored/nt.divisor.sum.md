@@ -1,19 +1,19 @@
-# The sum of the divisors
+# A soma dos divisores
 
-## Each prime contributes a series
+## Cada primo contribui com uma série
 
-The divisors of a prime power are the powers below it, so their sum is a geometric series. For the whole number, every divisor is a product of one choice from each prime's list, and the sum over all of them factors accordingly.
+Os divisores de uma potência de primo são as potências abaixo dela, então sua soma é uma série geométrica. Para o número inteiro, todo divisor é um produto de uma escolha de cada lista de primo, e a soma sobre todos eles se fatora de acordo.
 
-That factorisation is what turns a sum over many divisors into a product of small sums.
+Essa fatoração é o que transforma uma soma sobre muitos divisores em um produto de pequenas somas.
 
-## Multiplying the series
+## Multiplicando as séries
 
-Each prime contributes the series one plus p plus p squared up to its power, and the sum of the divisors is the product of those series. Expanding the product produces every combination once, which is exactly the divisor list.
+Cada primo contribui com a série um mais p mais p ao quadrado até sua potência, e a soma dos divisores é o produto dessas séries. Expandir o produto produz cada combinação uma vez, o que é exatamente a lista de divisores.
 
-The formula is finite and has a closed form, which is why a divisor sum can be computed from a factorisation rather than by enumeration.
+A fórmula é finita e tem uma forma fechada, e é por isso que uma soma de divisores pode ser calculada a partir de uma fatoração em vez de por enumeração.
 
-## Perfect numbers
+## Números perfeitos
 
-A number equals the sum of its proper divisors exactly when the divisor sum is twice the number. That is the definition of a perfect number, and it turns a question about a list of divisors into one equation.
+Um número é igual à soma de seus divisores próprios exatamente quando a soma dos divisores é o dobro do número. Essa é a definição de número perfeito, e transforma uma pergunta sobre uma lista de divisores em uma equação.
 
-The Euclid-Euler theorem then characterises the even perfect numbers by Mersenne primes, which is the historical reason this sum was studied at all.
+O teorema de Euclides-Euler então caracteriza os números perfeitos pares por primos de Mersenne, que é a razão histórica pela qual essa soma foi estudada.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cuts and the greedy choice",
-    "section": "Cuts and the greedy choice",
+    "label": "Cortes e a escolha gulosa",
+    "section": "Cortes e a escolha gulosa",
     "subgoals": [
-      "Identify the edges crossing a cut",
-      "Select a minimum crossing edge",
-      "State the cut property"
+      "Identificar as arestas que cruzam um corte",
+      "Selecionar uma aresta de peso mínimo que cruza o corte",
+      "Enunciar a propriedade do corte"
     ]
   },
   {
-    "label": "Kruskal and Prim",
-    "section": "Kruskal and Prim",
+    "label": "Kruskal e Prim",
+    "section": "Kruskal e Prim",
     "subgoals": [
-      "Sort the edges by weight",
-      "Use union-find to reject a cycle",
-      "Grow a tree with a priority queue"
+      "Ordenar as arestas por peso",
+      "Usar união e busca para rejeitar um ciclo",
+      "Crescer uma árvore com uma fila de prioridades"
     ]
   },
   {
-    "label": "The exchange argument",
-    "section": "The exchange argument",
+    "label": "O argumento de troca",
+    "section": "O argumento de troca",
     "subgoals": [
-      "Add a safe edge to a tree",
-      "Remove a crossing edge from the cycle",
-      "Show the total weight does not increase"
+      "Adicionar uma aresta segura a uma árvore",
+      "Remover uma aresta que cruza o corte do ciclo",
+      "Mostrar que o peso total não aumenta"
     ]
   }
 ]

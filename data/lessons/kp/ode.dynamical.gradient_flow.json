@@ -1,29 +1,29 @@
 [
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Write the gradient flow",
-      "Set the velocity to zero",
-      "Find the critical points"
+      "Escrever o fluxo de gradiente",
+      "Igualar a velocidade a zero",
+      "Encontrar os pontos críticos"
     ]
   },
   {
-    "label": "Monotone decrease",
-    "section": "Monotone decrease",
+    "label": "Decaimento monótono",
+    "section": "Decréscimo monótono",
     "subgoals": [
-      "Differentiate the potential",
-      "Substitute the flow",
-      "Read the sign"
+      "Derivar o potencial",
+      "Substituir o fluxo",
+      "Ler o sinal"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Apply LaSalle's principle",
-      "Identify the limit set",
-      "Estimate the rate"
+      "Aplicar o princípio de LaSalle",
+      "Identificar o conjunto limite",
+      "Estimar a taxa"
     ]
   }
 ]

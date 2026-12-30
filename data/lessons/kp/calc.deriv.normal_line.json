@@ -1,29 +1,29 @@
 [
   {
-    "label": "The tangent slope",
-    "section": "The tangent slope",
+    "label": "O coeficiente angular da reta tangente",
+    "section": "O coeficiente angular da tangente",
     "subgoals": [
-      "Differentiate to get the tangent slope",
-      "Evaluate at the point",
-      "Use the power rule"
+      "Derivar para obter o coeficiente angular da reta tangente",
+      "Calcular o valor no ponto",
+      "Usar a regra da potência"
     ]
   },
   {
-    "label": "The negative reciprocal",
-    "section": "The negative reciprocal",
+    "label": "O inverso com sinal trocado",
+    "section": "O inverso negativo",
     "subgoals": [
-      "Apply the negative reciprocal",
-      "Handle horizontal and vertical cases",
-      "Check the product of slopes"
+      "Aplicar o inverso com sinal trocado",
+      "Tratar os casos horizontal e vertical",
+      "Verificar o produto dos coeficientes angulares"
     ]
   },
   {
-    "label": "Writing the normal line",
-    "section": "Writing the normal line",
+    "label": "Escrever a equação da reta normal",
+    "section": "Escrevendo a reta normal",
     "subgoals": [
-      "Write a point-slope equation",
-      "Use the correct point",
-      "Distinguish normal from tangent"
+      "Escrever uma equação na forma ponto-inclinação",
+      "Usar o ponto correto",
+      "Distinguir a reta normal da reta tangente"
     ]
   }
 ]

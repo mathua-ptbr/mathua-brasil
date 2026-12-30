@@ -1,19 +1,19 @@
-# Iterative refinement
+# Refinamento iterativo
 
-A direct solve in floating point leaves a residual because of rounding. Iterative refinement computes that residual in higher precision and solves a correction system with the existing factorisation.
+Uma resolução direta em ponto flutuante deixa um resíduo por causa do arredondamento. O refinamento iterativo calcula esse resíduo em precisão mais alta e resolve um sistema de correção com a fatoração já existente.
 
-## The correction step
+## O passo de correção
 
-The residual of the computed solution is evaluated, then the same factorisation solves for a correction. Adding the correction reduces the error when the factorisation is not too ill-conditioned.
+O resíduo da solução calculada é avaliado, e então a mesma fatoração resolve uma correção. Somar a correção reduz o erro quando a fatoração não está excessivamente mal-condicionada.
 
-## Mixed precision
+## Precisão mista
 
-The residual is often computed in a wider format than the factorisation. That combination recovers much of the accuracy of a fully wide solve at a fraction of the cost.
+O resíduo é frequentemente calculado em um formato mais amplo do que a fatoração. Essa combinação recupera boa parte da exatidão de uma resolução totalmente em precisão ampla a uma fração do custo.
 
-## When it fails
+## Quando falha
 
-If the condition number exceeds the reciprocal of the working precision, the correction does not converge. The remedy is a better preconditioner or a wider factorisation, not more refinement rounds.
+Se o número de condição excede o inverso da precisão de trabalho, a correção não converge. O remédio é um pré-condicionador melhor ou uma fatoração mais ampla, não mais rodadas de refinamento.
 
-To check your understanding, compute the residual, widen the residual and compare conditioning to precision.
+Para verificar seu entendimento, calcule o resíduo, amplie o resíduo e compare o condicionamento com a precisão.
 
-Iterative refinement is a cheap way to recover accuracy from a factorisation already computed, and its limit is the condition number.
+O refinamento iterativo é uma forma barata de recuperar exatidão a partir de uma fatoração já calculada, e seu limite é o número de condição.

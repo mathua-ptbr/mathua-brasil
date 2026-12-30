@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euclid's formula",
-    "section": "Euclid's formula",
+    "label": "Fórmula de Euclides",
+    "section": "Fórmula de Euclides",
     "subgoals": [
-      "Name the three expressions",
-      "Say every primitive triple arises",
-      "Avoid searching"
+      "Nomear as três expressões",
+      "Dizer que todo terno primitivo surge",
+      "Evitar a busca"
     ]
   },
   {
-    "label": "Why coprime and opposite parity",
-    "section": "Why coprime and opposite parity",
+    "label": "Por que coprimos e paridade oposta",
+    "section": "Por que coprimos e paridades opostas",
     "subgoals": [
-      "Explain the shared-factor case",
-      "Explain the equal-parity case",
-      "Say what the conditions divide out"
+      "Explicar o caso do fator comum",
+      "Explicar o caso da paridade igual",
+      "Dizer o que as condições eliminam"
     ]
   },
   {
-    "label": "Checking a triple",
-    "section": "Checking a triple",
+    "label": "Verificando um terno",
+    "section": "Verificando um terno",
     "subgoals": [
-      "Square and add",
-      "Recognise a primitive triple",
-      "Name the parity pattern"
+      "Elevar ao quadrado e somar",
+      "Reconhecer um terno primitivo",
+      "Nomear o padrão de paridade"
     ]
   }
 ]

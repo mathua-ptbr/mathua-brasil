@@ -1,29 +1,29 @@
-# Optimization: revenue
+# Otimização: receita
 
-A revenue problem multiplies price by quantity. A linear demand curve makes revenue a quadratic in price.
+Um problema de receita multiplica o preço pela quantidade. Uma curva de demanda linear torna a receita uma função quadrática do preço.
 
-## Demand and revenue
+## Demanda e receita
 
-Demand \(q=a-bp\) falls as price rises. Revenue is \(R=pq=p(a-bp)\).
+A demanda \(q=a-bp\) cai à medida que o preço sobe. A receita é \(R=pq=p(a-bp)\).
 
-The revenue function is a downward parabola in \(p\). Its maximum is at the vertex.
+A função receita é uma parábola com concavidade para baixo em \(p\). Seu máximo está no vértice.
 
-The intercept \(a\) is the quantity demanded at price zero, and \(a/b\) is the price at which demand hits zero.
+O intercepto \(a\) é a quantidade demandada ao preço zero, e \(a/b\) é o preço no qual a demanda se anula.
 
-## The revenue-maximizing price
+## O preço que maximiza a receita
 
-Differentiate \(R=a p-b p^2\) to get \(a-2bp\). Setting it to zero gives \(p=a/(2b)\).
+Derive \(R=a p-b p^2\) para obter \(a-2bp\). Igualando a zero, obtém-se \(p=a/(2b)\).
 
-This price is not necessarily the profit-maximizing price. Revenue ignores cost.
+Esse preço não é necessariamente o preço que maximiza o lucro. A receita ignora o custo.
 
-The optimal price is halfway between zero and the price that kills demand.
+O preço ótimo está a meio caminho entre zero e o preço que zera a demanda.
 
-## Quantity and maximum revenue
+## Quantidade e receita máxima
 
-Substitute the optimal price into demand to get the quantity. Then multiply price by quantity for revenue.
+Substitua o preço ótimo na demanda para obter a quantidade. Em seguida, multiplique o preço pela quantidade para obter a receita.
 
-A price above the optimum leaves money on the table. A price below it sells more units at too low a margin.
+Um preço acima do ótimo deixa dinheiro na mesa. Um preço abaixo dele vende mais unidades com uma margem baixa demais.
 
-The maximum revenue is \(a^2/(4b)\), which can be used as a check.
+A receita máxima é \(a^2/(4b)\), que pode ser usada como verificação.
 
-If demand is \(q=100-2p\), revenue is maximized at \(p=25\). At that price the quantity is 50 and revenue is 1250.
+Se a demanda é \(q=100-2p\), a receita é maximizada em \(p=25\). A esse preço, a quantidade é 50 e a receita é 1.250.

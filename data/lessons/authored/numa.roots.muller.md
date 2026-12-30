@@ -1,27 +1,27 @@
-# Muller’s method
+# Método de Muller
 
-Muller’s method fits a quadratic through three points and uses one of its roots as the next estimate. It can converge to complex roots.
+O método de Muller ajusta uma parábola por três pontos e usa uma de suas raízes como a próxima estimativa. Ele pode convergir para raízes complexas.
 
-## Quadratic interpolation
+## Interpolação quadrática
 
-Three points determine a quadratic. Muller’s method writes that quadratic and solves it with the quadratic formula.
+Três pontos determinam uma parábola. O método de Muller escreve essa parábola e a resolve com a fórmula de Bhaskara.
 
-The leading coefficient is \((y_0+y_2-2y_1)/(2h^2)\) for equally spaced points. It measures the curvature of the interpolant.
+O coeficiente líder é \((y_0+y_2-2y_1)/(2h^2)\) para pontos igualmente espaçados. Ele mede a curvatura do interpolante.
 
-The linear coefficient is \((y_2-y_0)/(2h)\). Together with the constant term it determines the quadratic completely.
+O coeficiente linear é \((y_2-y_0)/(2h)\). Juntamente com o termo constante, ele determina a parábola completamente.
 
-## Three starting points
+## Três pontos iniciais
 
-Muller’s method needs three initial guesses, unlike the secant method, which needs two. The three points define the quadratic.
+O método de Muller precisa de três estimativas iniciais, ao contrário do método da secante, que precisa de duas. Os três pontos definem a parábola.
 
-The method chooses the root closest to the current iterate to keep the step stable. The quadratic formula supplies both roots.
+O método escolhe a raiz mais próxima da iterada atual para manter o passo estável. A fórmula de Bhaskara fornece ambas as raízes.
 
-A poor triangle of points can make the interpolating quadratic nearly degenerate.
+Um triângulo de pontos mal escolhido pode tornar a parábola interpoladora quase degenerada.
 
-## Complex roots
+## Raízes complexas
 
-Because the quadratic may have complex roots, Muller’s method can find complex solutions of real equations. Newton’s method with real arithmetic cannot leave the real line.
+Como a parábola pode ter raízes complexas, o método de Muller pode encontrar soluções complexas de equações reais. O método de Newton com aritmética real não consegue sair da reta real.
 
-The discriminant decides whether the roots are real or complex. A negative discriminant means a complex conjugate pair.
+O discriminante decide se as raízes são reais ou complexas. Um discriminante negativo significa um par conjugado complexo.
 
-Complex arithmetic makes each iteration more expensive, but it widens the set of reachable roots.
+A aritmética complexa torna cada iteração mais cara, mas amplia o conjunto de raízes alcançáveis.

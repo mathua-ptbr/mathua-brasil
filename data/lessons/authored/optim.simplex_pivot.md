@@ -1,17 +1,17 @@
-# The simplex pivot
+# O pivô do simplex
 
-The simplex method moves from one basic feasible solution to an adjacent one by exchanging a basic variable for a non-basic variable. The exchange is a pivot, and the rules for choosing the entering and leaving variable guarantee that the objective does not increase. Repeating until no improving exchange exists gives an optimal vertex.
+O método simplex passa de uma solução básica viável para uma adjacente trocando uma variável básica por uma variável não básica. A troca é um pivô, e as regras para escolher a variável que entra e a que sai garantem que o objetivo não aumenta. Repetir até que não exista troca que melhore dá um vértice ótimo.
 
-## Choosing an entering variable
+## Escolhendo uma variável que entra
 
-In the objective row, a negative reduced cost for a non-basic variable means increasing that variable lowers the objective. Any such column can enter, and the most negative is a common choice. If every reduced cost is non-negative, the current basis is optimal and the method stops.
+Na linha do objetivo, um custo reduzido negativo para uma variável não básica significa que aumentar essa variável diminui o objetivo. Qualquer coluna desse tipo pode entrar, e a mais negativa é uma escolha comum. Se todo custo reduzido for não negativo, a base atual é ótima e o método para.
 
-## Performing a pivot
+## Realizando um pivô
 
-Divide the pivot row by the pivot entry to make it one, then eliminate the entering column from every other row, including the objective row. The result is a new tableau with a new basis. The right-hand side stays non-negative if the leaving row was chosen by the minimum ratio test.
+Divida a linha do pivô pela entrada do pivô para torná-la um, depois elimine a coluna que entra de todas as outras linhas, incluindo a linha do objetivo. O resultado é um novo quadro com uma nova base. O lado direito permanece não negativo se a linha que sai foi escolhida pelo teste da razão mínima.
 
-## Testing optimality
+## Testando a otimalidade
 
-Optimality is the absence of an improving entering column. In the tableau this means every entry of the objective row is at least zero for a minimization problem. The test is local to the tableau, yet it certifies global optimality because of linear programming duality.
+A otimalidade é a ausência de uma coluna que entra e melhora. No quadro, isso significa que toda entrada da linha do objetivo é pelo menos zero para um problema de minimização. O teste é local ao quadro, mas certifica a otimalidade global por causa da dualidade da programação linear.
 
-The pivot is the elementary step of the simplex method. One pivot, one ratio test and one optimality check are enough to follow any small instance by hand.
+O pivô é o passo elementar do método simplex. Um pivô, um teste da razão e uma verificação de otimalidade bastam para acompanhar qualquer instância pequena à mão.

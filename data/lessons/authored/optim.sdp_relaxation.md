@@ -1,21 +1,21 @@
-# Semidefinite relaxations
+# Relaxações semidefinidas
 
-A quadratic program in a vector becomes linear in a matrix once the vector is lifted. Dropping the rank-one condition leaves a semidefinite program that bounds the original.
+Um programa quadrático em um vetor torna-se linear em uma matriz quando o vetor é elevado. Abandonar a condição de posto um deixa um programa semidefinido que limita o original.
 
-## The lift
+## A elevação
 
-The product of the vector with itself is a symmetric matrix of rank one. Every quadratic form in the vector becomes a linear function of that matrix.
+O produto do vetor por ele mesmo é uma matriz simétrica de posto um. Toda forma quadrática no vetor torna-se uma função linear dessa matriz.
 
-## Why the relaxation is looser
+## Por que a relaxação é mais frouxa
 
-The lifted matrix is required only to be positive semidefinite, not rank one. That larger set contains the original points, so its optimum can only improve.
+Exige-se apenas que a matriz elevada seja semidefinida positiva, e não de posto um. Esse conjunto maior contém os pontos originais, de modo que seu ótimo só pode melhorar.
 
-## Recovering a vector
+## Recuperando um vetor
 
-A rank-one solution factorises back into a vector. A higher-rank solution needs rounding, and the rounding step is where the approximation factor enters.
+Uma solução de posto um fatora-se de volta em um vetor. Uma solução de posto maior exige arredondamento, e é na etapa de arredondamento que o fator de aproximação entra.
 
-To check your understanding, count the entries of a symmetric matrix, take the trace of the lifted matrix and check the leading minors.
+Para verificar sua compreensão, conte as entradas de uma matriz simétrica, tome o traço da matriz elevada e verifique os menores principais.
 
-The lift replaces a nonconvex rank condition with a convex cone condition. The price is a gap between the relaxed value and the true one.
+A elevação substitui uma condição não convexa de posto por uma condição convexa de cone. O preço é uma folga entre o valor relaxado e o verdadeiro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a fechar, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

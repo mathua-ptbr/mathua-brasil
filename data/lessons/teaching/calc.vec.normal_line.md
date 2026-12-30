@@ -1,19 +1,19 @@
-# Normal Lines to Surfaces
+# Retas Normais a Superfícies
 
-## The Direction of the Normal
+## A Direção da Normal
 
-The normal line to a surface at a point is the line through the point in the direction of a normal vector. For a graph \(z=f(x,y)\), the normal direction is \(\langle f_x,f_y,-1\rangle\). The tangent plane is perpendicular to this line, so the two objects share the same normal direction.
+A reta normal a uma superfície em um ponto é a reta que passa por esse ponto na direção de um vetor normal. Para um gráfico \(z=f(x,y)\), a direção normal é \(\langle f_x,f_y,-1\rangle\). O plano tangente é perpendicular a essa reta, de modo que os dois objetos compartilham a mesma direção normal.
 
-At a point \((x_0,y_0)\), the normal vector is obtained by evaluating the partial derivatives there. For \(f(x,y)=ax^2+by^2\), the normal is \(\langle 2ax_0,2by_0,-1\rangle\). The negative one in the third component reflects the choice of writing the surface as \(z-f(x,y)=0\).
+Em um ponto \((x_0,y_0)\), o vetor normal é obtido calculando-se as derivadas parciais nesse ponto. Para \(f(x,y)=ax^2+by^2\), a normal é \(\langle 2ax_0,2by_0,-1\rangle\). O menos um na terceira componente reflete a escolha de escrever a superfície como \(z-f(x,y)=0\).
 
-## Parametric Equations
+## Equações Paramétricas
 
-A line through \((x_0,y_0,z_0)\) with direction \(\langle A,B,C\rangle\) has parametric equations \(x=x_0+At\), \(y=y_0+Bt\), \(z=z_0+Ct\). Substituting the normal direction gives the normal line. Different values of \(t\) give different points on the line, and the point of tangency corresponds to \(t=0\).
+Uma reta que passa por \((x_0,y_0,z_0)\) com direção \(\langle A,B,C\rangle\) tem equações paramétricas \(x=x_0+At\), \(y=y_0+Bt\), \(z=z_0+Ct\). Substituindo a direção normal, obtém-se a reta normal. Valores diferentes de \(t\) fornecem pontos diferentes sobre a reta, e o ponto de tangência corresponde a \(t=0\).
 
-The direction vector can be scaled by any nonzero constant without changing the line. A normal of \(\langle 2,4,-1\rangle\) and a normal of \(\langle -2,-4,1\rangle\) describe the same line with opposite orientation. The parametric equations change, but the set of points does not.
+O vetor diretor pode ser multiplicado por qualquer constante não nula sem alterar a reta. Uma normal \(\langle 2,4,-1\rangle\) e uma normal \(\langle -2,-4,1\rangle\) descrevem a mesma reta com orientação oposta. As equações paramétricas mudam, mas o conjunto de pontos não.
 
-## Points Along the Line
+## Pontos ao Longo da Reta
 
-To find a point on the normal line, substitute a value of \(t\) into all three equations. At \(t=1\), each coordinate has moved one full direction vector from the point of tangency. This is often the quickest way to answer a question about a specific point rather than the whole line.
+Para encontrar um ponto sobre a reta normal, substitua um valor de \(t\) nas três equações. Em \(t=1\), cada coordenada se deslocou um vetor diretor completo a partir do ponto de tangência. Esse costuma ser o caminho mais rápido para responder a uma pergunta sobre um ponto específico, em vez de sobre a reta inteira.
 
-The normal line is useful for measuring distance from a surface and for constructing the tangent plane. It is not the same as the normal vector: the vector gives direction and magnitude, while the line is the infinite set of points through the surface point. Keeping that distinction clear prevents sign and scaling errors.
+A reta normal é útil para medir a distância a partir de uma superfície e para construir o plano tangente. Ela não é o mesmo que o vetor normal: o vetor fornece direção e módulo, enquanto a reta é o conjunto infinito de pontos que passa pelo ponto da superfície. Manter essa distinção clara evita erros de sinal e de escala.

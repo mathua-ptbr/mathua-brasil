@@ -1,37 +1,37 @@
-# Replicator equation for evolutionary games
+# Equação do replicador para jogos evolutivos
 
-The replicator equation describes how the frequencies of strategies in a population change when individuals reproduce at rates determined by payoffs from encounters. It is the continuous-time analogue of selection in a well-mixed population. For two strategies the dynamics reduce to a one-dimensional equation whose equilibria and stability can be read directly from a payoff matrix.
+A equação do replicador descreve como as frequências das estratégias em uma população mudam quando os indivíduos se reproduzem a taxas determinadas pelos pagamentos dos encontros. É o análogo em tempo contínuo da seleção em uma população bem misturada. Para duas estratégias, a dinâmica se reduz a uma equação unidimensional cujos equilíbrios e estabilidade podem ser lidos diretamente de uma matriz de pagamentos.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Consider an infinite well-mixed population with two pure strategies 1 and 2 and frequencies $x$ and $1-x$. Encounters between individuals yield payoffs given by a symmetric $2\times 2$ matrix $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ where entry $a_{ij}$ is the payoff to strategy $i$ against strategy $j$. Expected payoffs are $f_1=ax+b(1-x)$ and $f_2=cx+d(1-x)$, and average payoff is $\bar f=x f_1+(1-x)f_2$. The replicator equation is $\dot x=x(f_1-\bar f)=x(1-x)(f_1-f_2)$. Replication is asexual, payoffs translate directly into growth rates, population size is regulated implicitly and players do not change strategy during their lifetime.
+Considere uma população infinita bem misturada com duas estratégias puras 1 e 2 e frequências $x$ e $1-x$. Os encontros entre indivíduos produzem pagamentos dados por uma matriz simétrica $2\times 2$ $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, em que a entrada $a_{ij}$ é o pagamento da estratégia $i$ contra a estratégia $j$. Os pagamentos esperados são $f_1=ax+b(1-x)$ e $f_2=cx+d(1-x)$, e o pagamento médio é $\bar f=x f_1+(1-x)f_2$. A equação do replicador é $\dot x=x(f_1-\bar f)=x(1-x)(f_1-f_2)$. A replicação é assexuada, os pagamentos se traduzem diretamente em taxas de crescimento, o tamanho populacional é regulado implicitamente e os jogadores não mudam de estratégia durante a vida.
 
-## Derivation
+## Dedução
 
-### Replicator equation for two strategies
+### Equação do replicador para duas estratégias
 
-With two strategies the replicator equation simplifies because $f_1-\bar f=(1-x)(f_1-f_2)$ and $f_2-\bar f=-x(f_1-f_2)$. Therefore $\dot x=x(1-x)(f_1-f_2)$. Substituting payoffs gives $f_1-f_2=(a-b-c+d)x+(b-d)$. Thus $\dot x=x(1-x)[(a-b-c+d)x+(b-d)]$. Equilibrium points occur at the boundaries $x=0$ and $x=1$ and at an interior point where $f_1-f_2=0$. The sign of $\dot x$ in each interval determines whether strategy 1 grows or declines. If $a-b-c+d>0$ the payoff difference increases with $x$, so the replicator has positive frequency dependence; if the coefficient is negative it has negative frequency dependence.
+Com duas estratégias, a equação do replicador se simplifica porque $f_1-\bar f=(1-x)(f_1-f_2)$ e $f_2-\bar f=-x(f_1-f_2)$. Portanto, $\dot x=x(1-x)(f_1-f_2)$. Substituindo os pagamentos, obtém-se $f_1-f_2=(a-b-c+d)x+(b-d)$. Assim, $\dot x=x(1-x)[(a-b-c+d)x+(b-d)]$. Os pontos de equilíbrio ocorrem nas fronteiras $x=0$ e $x=1$ e em um ponto interior em que $f_1-f_2=0$. O sinal de $\dot x$ em cada intervalo determina se a estratégia 1 cresce ou decresce. Se $a-b-c+d>0$, a diferença de pagamentos aumenta com $x$, de modo que o replicador tem dependência de frequência positiva; se o coeficiente é negativo, ele tem dependência de frequência negativa.
 
-## Interior mixed equilibrium
+## Equilíbrio misto interior
 
-Set $f_1-f_2=0$ with $0<x<1$. This gives $(a-b-c+d)x+(b-d)=0$ and therefore $x^*=\frac{d-b}{a-b-c+d}$ provided the denominator is nonzero. An interior equilibrium is biologically meaningful only if $0<x^*<1$. Stability from the one-dimensional flow is determined by the sign of the derivative at $x^*$. Since $x^*(1-x^*)>0$, the local derivative of $\dot x$ at $x^*$ has the same sign as $a-b-c+d$. Thus $x^*$ is stable when $a-b-c+d<0$ (negative frequency dependence or anti-coordination) and unstable when $a-b-c+d>0$ (positive frequency dependence or coordination). If the denominator is zero and $b=d$, every point is an equilibrium; if denominator zero and $b\ne d$, no interior equilibrium exists.
+Faça $f_1-f_2=0$ com $0<x<1$. Isso dá $(a-b-c+d)x+(b-d)=0$ e, portanto, $x^*=\frac{d-b}{a-b-c+d}$, desde que o denominador seja diferente de zero. Um equilíbrio interior só tem significado biológico se $0<x^*<1$. A estabilidade a partir do fluxo unidimensional é determinada pelo sinal da derivada em $x^*$. Como $x^*(1-x^*)>0$, a derivada local de $\dot x$ em $x^*$ tem o mesmo sinal que $a-b-c+d$. Assim, $x^*$ é estável quando $a-b-c+d<0$ (dependência de frequência negativa ou anti-coordenação) e instável quando $a-b-c+d>0$ (dependência de frequência positiva ou coordenação). Se o denominador é zero e $b=d$, todo ponto é um equilíbrio; se o denominador é zero e $b\ne d$, não existe equilíbrio interior.
 
-## Payoff difference and growth rate
+## Diferença de pagamentos e taxa de crescimento
 
-The evolutionary success of strategy 1 is driven by the payoff difference $\Delta f=f_1-f_2$. Its value at frequency $x$ is $\Delta f=(a-b-c+d)x+(b-d)$. At the boundaries $x=0$ and $x=1$ the replicator growth rate vanishes because of the $x(1-x)$ prefactor even if $\Delta f\ne0$; stability of a boundary is determined by whether a rare mutant has positive growth. For example strategy 1 invades when rare if $\Delta f(0)=b-d>0$, that is $b>d$. The actual rate of change is $\dot x=x(1-x)\Delta f$, not $\Delta f$ alone. In a symmetric coordination game with $a>c$ and $d>b$, both pure states can be stable and the interior equilibrium is unstable, giving bistability.
+O sucesso evolutivo da estratégia 1 é impulsionado pela diferença de pagamentos $\Delta f=f_1-f_2$. Seu valor na frequência $x$ é $\Delta f=(a-b-c+d)x+(b-d)$. Nas fronteiras $x=0$ e $x=1$, a taxa de crescimento do replicador se anula por causa do fator $x(1-x)$, mesmo que $\Delta f\ne0$; a estabilidade de uma fronteira é determinada por se um mutante raro tem crescimento positivo. Por exemplo, a estratégia 1 invade quando é rara se $\Delta f(0)=b-d>0$, isto é, $b>d$. A taxa de variação real é $\dot x=x(1-x)\Delta f$, e não $\Delta f$ isoladamente. Em um jogo de coordenação simétrico com $a>c$ e $d>b$, ambos os estados puros podem ser estáveis e o equilíbrio interior é instável, o que gera bistabilidade.
 
-## Worked example
+## Exemplo resolvido
 
-Take payoff matrix $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ and current frequency $x=0.4$. Then $f_1=1\cdot 0.4+4\cdot 0.6=0.4+2.4=2.8$ and $f_2=2\cdot 0.4+3\cdot 0.6=0.8+1.8=2.6$, so payoff difference is $f_1-f_2=0.2$. The growth rate is $\dot x=x(1-x)(f_1-f_2)=0.4\cdot 0.6\cdot 0.2=0.048$. The interior equilibrium solves $a-b-c+d=1-4-2+3=-2$ and $d-b=3-4=-1$, so $x^*=(-1)/(-2)=0.5$. Because $a-b-c+d=-2<0$ the interior equilibrium is stable: for $x<0.5$ the payoff difference is positive and $x$ increases, while for $x>0.5$ it decreases.
+Tome a matriz de pagamentos $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ e a frequência atual $x=0,4$. Então $f_1=1\cdot 0,4+4\cdot 0,6=0,4+2,4=2,8$ e $f_2=2\cdot 0,4+3\cdot 0,6=0,8+1,8=2,6$, de modo que a diferença de pagamentos é $f_1-f_2=0,2$. A taxa de crescimento é $\dot x=x(1-x)(f_1-f_2)=0,4\cdot 0,6\cdot 0,2=0,048$. O equilíbrio interior resolve $a-b-c+d=1-4-2+3=-2$ e $d-b=3-4=-1$, logo $x^*=(-1)/(-2)=0,5$. Como $a-b-c+d=-2<0$, o equilíbrio interior é estável: para $x<0,5$ a diferença de pagamentos é positiva e $x$ aumenta, enquanto para $x>0,5$ ela diminui.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The replicator equation assumes a well-mixed infinite population and payoffs that are linear in opponent frequencies. It ignores finite-population drift, spatial structure and nonlinear or frequency-dependent payoffs from multi-player interactions. In a finite population, a stable mixed equilibrium is only a deterministic approximation; drift can fix one strategy. If the population is not well mixed, spatial assortment can favor cooperation even when the mean-field replicator predicts its extinction. Finally, the equation treats payoffs as directly proportional to reproductive rate; if payoff-to-fitness mapping is nonlinear or saturating, the dynamics change.
+A equação do replicador pressupõe uma população infinita bem misturada e pagamentos lineares nas frequências dos oponentes. Ela ignora a deriva em populações finitas, a estrutura espacial e os pagamentos não lineares ou dependentes da frequência provenientes de interações com múltiplos jogadores. Em uma população finita, um equilíbrio misto estável é apenas uma aproximação determinística; a deriva pode fixar uma das estratégias. Se a população não é bem misturada, a associação espacial pode favorecer a cooperação mesmo quando o replicador de campo médio prevê sua extinção. Por fim, a equação trata os pagamentos como diretamente proporcionais à taxa reprodutiva; se a relação entre pagamento e aptidão for não linear ou saturante, a dinâmica muda.
 
-### Common mistake
+### Erro comum
 
-Students often write the replicator equation as $\dot x=f_1-f_2$ and forget the factor $x(1-x)$, which is essential for boundary equilibria and for stability. Another mistake is to formulate equilibrium as $d-b$ instead of $d-b$ divided by $a-b-c+d$. Finally, they may misclassify stability by checking $f_1-f_2$ only at boundaries; the sign of $a-b-c+d$ at the interior equilibrium determines stability.
+Os estudantes frequentemente escrevem a equação do replicador como $\dot x=f_1-f_2$ e esquecem o fator $x(1-x)$, que é essencial para os equilíbrios de fronteira e para a estabilidade. Outro erro é formular o equilíbrio como $d-b$ em vez de $d-b$ dividido por $a-b-c+d$. Por fim, podem classificar mal a estabilidade verificando $f_1-f_2$ apenas nas fronteiras; o sinal de $a-b-c+d$ no equilíbrio interior determina a estabilidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on natural selection and matrix algebra. It leads to evolutionarily stable strategies, hawk-dove games and multiplayer social evolution.
+Esta aula se baseia em seleção natural e álgebra de matrizes. Ela conduz às estratégias evolutivamente estáveis, aos jogos falcão-pomba e à evolução social com múltiplos jogadores.

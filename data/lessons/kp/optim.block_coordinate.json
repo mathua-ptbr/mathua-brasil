@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block partial",
-    "section": "One block at a time",
+    "label": "Derivada parcial por bloco",
+    "section": "Um bloco por vez",
     "subgoals": [
-      "Fix the other blocks",
-      "Differentiate in one block variable",
-      "Report the partial derivative"
+      "Fixar os outros blocos",
+      "Derivar em relação a uma variável do bloco",
+      "Reportar a derivada parcial"
     ]
   },
   {
-    "label": "Block count",
-    "section": "The block gradient",
+    "label": "Contagem de blocos",
+    "section": "O gradiente do bloco",
     "subgoals": [
-      "Partition the variables",
-      "Count the groups",
-      "Report the number of blocks"
+      "Particionar as variáveis",
+      "Contar os grupos",
+      "Reportar o número de blocos"
     ]
   },
   {
-    "label": "Sweep count",
-    "section": "Sweep order",
+    "label": "Contagem de varreduras",
+    "section": "Ordem de varredura",
     "subgoals": [
-      "Count the blocks per sweep",
-      "Count the sweeps",
-      "Report the total block solves"
+      "Contar os blocos por varredura",
+      "Contar as varreduras",
+      "Reportar o total de resoluções por bloco"
     ]
   }
 ]

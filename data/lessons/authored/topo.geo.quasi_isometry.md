@@ -1,21 +1,21 @@
-# Quasi-isometries
+# Quase-isometrias
 
-A quasi-isometry distorts distances by a bounded additive and multiplicative error. It is the right equivalence for large-scale geometry, and it preserves growth degree.
+Uma quase-isometria distorce as distâncias por um erro aditivo e multiplicativo limitado. É a equivalência adequada para a geometria em larga escala, e preserva o grau de crescimento.
 
-## The distortion constants
+## As constantes de distorção
 
-A quasi-isometry satisfies \(d(x,y)/C - D \le d(fx,fy) \le C d(x,y) + D\). The multiplicative constant \(C\) and the additive constant \(D\) are the two parameters.
+Uma quase-isometria satisfaz \(d(x,y)/C - D \le d(fx,fy) \le C d(x,y) + D\). A constante multiplicativa \(C\) e a constante aditiva \(D\) são os dois parâmetros.
 
-## Abelian dimensions
+## Dimensões abelianas
 
-The groups \(\mathbb{Z}^n\) and \(\mathbb{Z}^m\) are quasi-isometric exactly when \(n = m\). Growth degree distinguishes them.
+Os grupos \(\mathbb{Z}^n\) e \(\mathbb{Z}^m\) são quase-isométricos exatamente quando \(n = m\). O grau de crescimento os distingue.
 
-## Comparing metrics
+## Comparando métricas
 
-The word metric and the Euclidean metric on \(\mathbb{Z}^n\) are quasi-isometric. Their distance ratio is bounded above and below by constants independent of the point.
+A métrica da palavra e a métrica euclidiana em \(\mathbb{Z}^n\) são quase-isométricas. A razão entre suas distâncias é limitada superior e inferiormente por constantes independentes do ponto.
 
-To check your understanding, count the constants, compare the dimensions and bound the ratio.
+Para verificar sua compreensão, conte as constantes, compare as dimensões e limite a razão.
 
-Quasi-isometry forgets bounded detail and keeps dimension.
+A quase-isometria esquece os detalhes limitados e preserva a dimensão.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fitting a parabola",
-    "section": "Fitting a parabola",
+    "label": "Ajustando uma parábola",
+    "section": "Ajuste de uma parábola",
     "subgoals": [
-      "Fit a parabola to the three values",
-      "Integrate the parabola exactly",
-      "Read the weights one, four, one"
+      "Ajustar uma parábola aos três valores",
+      "Integrar a parábola exatamente",
+      "Ler os pesos um, quatro, um"
     ]
   },
   {
-    "label": "Worked: the square over an interval",
-    "section": "Worked: the square over an interval",
+    "label": "Resolvido: o quadrado em um intervalo",
+    "section": "Exemplo resolvido: a função quadrado em um intervalo",
     "subgoals": [
-      "Evaluate at the two endpoints and the midpoint",
-      "Apply the weights one, four, one",
-      "Divide by six and multiply by the width"
+      "Calcular nos dois extremos e no ponto médio",
+      "Aplicar os pesos um, quatro, um",
+      "Dividir por seis e multiplicar pela largura"
     ]
   },
   {
-    "label": "Why it is the default",
-    "section": "Why it is the default",
+    "label": "Por que é o padrão",
+    "section": "Por que é a regra padrão",
     "subgoals": [
-      "State the exactness on cubics",
-      "Read the fourth-order error",
-      "Prefer it for smooth integrands"
+      "Enunciar a exatidão para cúbicas",
+      "Ler o erro de quarta ordem",
+      "Preferi-lo para integrandos suaves"
     ]
   }
 ]

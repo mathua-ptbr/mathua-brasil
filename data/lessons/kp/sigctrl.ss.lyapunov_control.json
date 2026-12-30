@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continuous scalar and diagonal Lyapunov solutions",
-    "section": "Continuous scalar and diagonal Lyapunov solutions",
+    "label": "Soluções de Lyapunov escalares contínuas e diagonais",
+    "section": "Soluções de Lyapunov escalares e diagonais em tempo contínuo",
     "subgoals": [
-      "Solve P = q/(2a) for scalar A = -a",
-      "Compute trace of P for diagonal A and diagonal Q",
-      "Relate positive solution to Hurwitz stability"
+      "Resolver P = q/(2a) para o escalar A = -a",
+      "Calcular o traço de P para A diagonal e Q diagonal",
+      "Relacionar a solução positiva com a estabilidade de Hurwitz"
     ]
   },
   {
-    "label": "Discrete Lyapunov equation",
-    "section": "Discrete Lyapunov equation",
+    "label": "Equação de Lyapunov discreta",
+    "section": "Equação de Lyapunov em tempo discreto",
     "subgoals": [
-      "Solve P = q/(1-a^2) for discrete scalar A = a",
-      "Check positivity requires absolute a less than one",
-      "Explain discrete Lyapunov decrease along shifted states"
+      "Resolver P = q/(1-a^2) para o escalar discreto A = a",
+      "Verificar que a positividade exige que o valor absoluto de a seja menor que um",
+      "Explicar o decaimento de Lyapunov discreto ao longo dos estados deslocados"
     ]
   },
   {
-    "label": "Stability certificates from positive definite solutions",
-    "section": "Stability certificates from positive definite solutions",
+    "label": "Certificados de estabilidade a partir de soluções definidas positivas",
+    "section": "Certificados de estabilidade a partir de soluções definidas positivas",
     "subgoals": [
-      "Derive V dot = minus x^T Q x from A^T P + P A = -Q",
-      "State converse Lyapunov integral for Hurwitz A",
-      "Identify negative P as evidence of instability rather than a certificate"
+      "Deduzir V ponto = menos x^T Q x a partir de A^T P + P A = -Q",
+      "Enunciar a integral de Lyapunov recíproca para A de Hurwitz",
+      "Identificar P negativo como evidência de instabilidade, e não como certificado"
     ]
   }
 ]

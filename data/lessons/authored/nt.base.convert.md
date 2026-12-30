@@ -1,19 +1,19 @@
-# Writing a number in another base
+# Escrevendo um número em outra base
 
-## Place value in any base
+## Valor posicional em qualquer base
 
-A numeral's value is the sum of its digits each multiplied by a power of the base, counted from the right starting at zero. Base ten is the familiar case, and nothing about the rule depends on the base being ten.
+O valor de um numeral é a soma de seus algarismos, cada um multiplicado por uma potência da base, contadas da direita para a esquerda começando em zero. A base dez é o caso familiar, e nada na regra depende de a base ser dez.
 
-So reading a numeral in another base is the same expansion with the powers of ten replaced.
+Assim, ler um numeral em outra base é a mesma expansão com as potências de dez substituídas.
 
-## Expanding the digits
+## Expandindo os algarismos
 
-Working from the left and repeatedly multiplying by the base and adding the next digit performs the expansion in one pass, which is why that method is the quick one. The equivalent from the right is to weight each digit by its power of the base and add.
+Trabalhar da esquerda para a direita, multiplicando repetidamente pela base e somando o próximo algarismo, realiza a expansão em uma única passagem, e é por isso que esse método é o mais rápido. O equivalente a partir da direita é ponderar cada algarismo pela sua potência da base e somar.
 
-Both give the same value, and the left-to-right pass needs no powers computed separately.
+Ambos dão o mesmo valor, e a passagem da esquerda para a direita não exige que as potências sejam calculadas separadamente.
 
-## Bases that are not decimal
+## Bases que não são decimais
 
-Binary and hexadecimal appear wherever a machine's storage is described, because a group of bits is one hexadecimal digit. Base twelve survives in the division of the day and the year into twelfths, which is a reminder that the base is a convention rather than a fact about the numbers.
+O binário e o hexadecimal aparecem sempre que se descreve o armazenamento de uma máquina, porque um grupo de bits é um algarismo hexadecimal. A base doze sobrevive na divisão do dia e do ano em doze partes, o que serve de lembrete de que a base é uma convenção, e não um fato sobre os números.
 
-Converting between bases never changes the value, only the way it is written down.
+Converter entre bases nunca muda o valor, apenas a maneira como ele é escrito.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Dynamic and implicit sparse segment trees: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Árvores de segmentos esparsas dinâmicas e implícitas: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Dynamic and implicit sparse segment trees",
-      "Identify the variables, constraints and hypotheses in Dynamic and implicit sparse segment trees",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para árvores de segmentos dinâmicas e implícitas esparsas",
+      "Identificar as variáveis, restrições e hipóteses em árvores de segmentos dinâmicas e implícitas esparsas",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Dynamic and implicit sparse segment trees: core result",
+    "label": "Resultado central",
+    "section": "Árvores de segmentos esparsas dinâmicas e implícitas: resultado central",
     "subgoals": [
-      "Explain the central statement for Dynamic and implicit sparse segment trees in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para árvores de segmentos dinâmicas e implícitas esparsas em uma frase",
+      "Verificar cada passo da derivação ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Dynamic and implicit sparse segment trees: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Árvores de segmentos esparsas dinâmicas e implícitas: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Dynamic and implicit sparse segment trees",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para árvores de segmentos dinâmicas e implícitas esparsas",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

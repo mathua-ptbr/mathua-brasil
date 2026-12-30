@@ -1,39 +1,39 @@
-# Rellich-Kondrachov theorem
+# Teorema de Rellich-Kondrachov
 
-The Rellich-Kondrachov theorem upgrades the continuous Sobolev embedding to a compact embedding for subcritical Lebesgue exponents on bounded domains. Compactness fails at the critical exponent and requires boundedness of the domain or decay at infinity.
+O teorema de Rellich-Kondrachov eleva a imersão contínua de Sobolev a uma imersão compacta para expoentes de Lebesgue subcríticos em domínios limitados. A compacidade falha no expoente crítico e exige a limitação do domínio ou decaimento no infinito.
 
-## Compact embedding for subcritical exponents
+## Imersão compacta para expoentes subcríticos
 
-Let $\Omega\subseteq\mathbb{R}^n$ be a bounded Lipschitz domain and let $1\le p<n$.
+Seja $\Omega\subseteq\mathbb{R}^n$ um domínio de Lipschitz limitado e seja $1\le p<n$.
 
-## Theorem
+## Teorema
 
-Then $W^{1,p}(\Omega)$ embeds compactly into $L^q(\Omega)$ for every $q<p^*=np/(n-p)$. That is, the embedding operator is continuous and maps bounded sets in $W^{1,p}$ to relatively compact sets in $L^q$. The theorem also gives compact embedding into $C^{0,\alpha}(\overline\Omega)$ for $\alpha<1-n/p$ when $p>n$, and more generally $W^{k,p}$ into $L^q$ for $q<np/(n-kp)$ when $kp<n$.
+Então $W^{1,p}(\Omega)$ imerge compactamente em $L^q(\Omega)$ para todo $q<p^*=np/(n-p)$. Isto é, o operador de imersão é contínuo e leva conjuntos limitados em $W^{1,p}$ a conjuntos relativamente compactos em $L^q$. O teorema também fornece imersão compacta em $C^{0,\alpha}(\overline\Omega)$ para $\alpha<1-n/p$ quando $p>n$, e, mais geralmente, $W^{k,p}$ em $L^q$ para $q<np/(n-kp)$ quando $kp<n$.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** extend functions to a slightly larger Lipschitz domain, approximate by mollifications, and show the mollified functions are uniformly bounded and equicontinuous in $C(\overline\Omega)$ by Sobolev embedding and translation estimates. Arzela-Ascoli gives a uniformly convergent subsequence; interpolation between $L^1$ and $L^{p^*}$ controls the difference between the mollified functions and the original ones.
+**Esboço da demonstração:** estenda as funções a um domínio de Lipschitz ligeiramente maior, aproxime por suavizações (mollifications) e mostre que as funções suavizadas são uniformemente limitadas e equicontínuas em $C(\overline\Omega)$ pela imersão de Sobolev e por estimativas de translação. O teorema de Arzelà-Ascoli fornece uma subsequência uniformemente convergente; a interpolação entre $L^1$ e $L^{p^*}$ controla a diferença entre as funções suavizadas e as originais.
 
-## Worked example
+## Exemplo resolvido
 
-With $n=8$ and $p=3$ we have $p^*=24/5=4.8$, so the largest integer $q$ strictly below $p^*$ is 4.
+Com $n=8$ e $p=3$ temos $p^*=24/5=4,8$, de modo que o maior inteiro $q$ estritamente abaixo de $p^*$ é 4.
 
-## Critical exponent and loss of compactness
+## Expoente crítico e perda de compacidade
 
-At the critical exponent $q=p^*$ the embedding $W^{1,p}(\Omega)\to L^{p^*}(\Omega)$ is continuous but not compact. A concentrating sequence of bump functions supported in balls of radius $\varepsilon_k\to0$ centered at distinct points of $\Omega$ can be normalized to have bounded $W^{1,p}$ norm while the $L^{p^*}$ mass concentrates near the centers with no strongly convergent subsequence in $L^{p^*}$. This is the analytic reason critical nonlinearities in elliptic equations require concentration-compactness arguments. For $n=8$ and $p=3$ the critical exponent is $p^*=24/5=4.80$. The failure of compactness at the endpoint is not a defect of the proof but a genuine phenomenon: translations of a fixed bump to different locations or dilations of it produce weakly null sequences with no strong limit in $L^{p^*}$.
+No expoente crítico $q=p^*$ a imersão $W^{1,p}(\Omega)\to L^{p^*}(\Omega)$ é contínua, mas não compacta. Uma sequência concentrante de funções tipo bump (colinas suaves) com suporte em bolas de raio $\varepsilon_k\to0$ centradas em pontos distintos de $\Omega$ pode ser normalizada de modo a ter norma $W^{1,p}$ limitada, enquanto a massa em $L^{p^*}$ se concentra perto dos centros, sem subsequência fortemente convergente em $L^{p^*}$. Esta é a razão analítica pela qual não linearidades críticas em equações elípticas exigem argumentos de concentração-compacidade. Para $n=8$ e $p=3$ o expoente crítico é $p^*=24/5=4,80$. A falha de compacidade no ponto extremo não é um defeito da demonstração, mas um fenômeno genuíno: translações de um bump fixo para posições diferentes, ou dilatações dele, produzem sequências fracamente nulas sem limite forte em $L^{p^*}$.
 
-## Admissible exponent counts and nonembedding above critical
+## Contagem de expoentes admissíveis e não imersão acima do crítico
 
-For an integer upper bound $Q$, the number of integer exponents $q$ with $1\le q\le Q$ and $q<p^*$ is $\min(Q,\lceil p^*\rceil-1)$, because the largest admissible integer is $\lceil p^*\rceil-1$. With $n=3$ and $p=2$ we get $p^*=6$ and largest admissible integer 5; if $Q=10$ there are 5 admissible exponents 1,2,3,4,5, and if $Q=4$ there are 4. For $q>p^*$ the embedding can fail even continuously on a bounded domain: in a ball, the singular function $u(x)=|x|^{-\alpha}$ lies in $W^{1,p}$ when $\alpha<n/p-1$ and lies in $L^q$ when $\alpha<n/q$; choosing $\alpha$ between $n/q$ and $n/p-1$ is possible exactly when $q>p^*$. On unbounded domains even the subcritical embedding need not be compact, since translates of a fixed compactly supported bump escape to infinity without a strongly convergent subsequence.
+Para um limite superior inteiro $Q$, o número de expoentes inteiros $q$ com $1\le q\le Q$ e $q<p^*$ é $\min(Q,\lceil p^*\rceil-1)$, pois o maior inteiro admissível é $\lceil p^*\rceil-1$. Com $n=3$ e $p=2$ obtemos $p^*=6$ e maior inteiro admissível 5; se $Q=10$ há 5 expoentes admissíveis 1, 2, 3, 4, 5, e se $Q=4$ há 4. Para $q>p^*$ a imersão pode falhar até mesmo no sentido contínuo em um domínio limitado: em uma bola, a função singular $u(x)=|x|^{-\alpha}$ pertence a $W^{1,p}$ quando $\alpha<n/p-1$ e pertence a $L^q$ quando $\alpha<n/q$; escolher $\alpha$ entre $n/q$ e $n/p-1$ é possível exatamente quando $q>p^*$. Em domínios ilimitados, mesmo a imersão subcrítica pode não ser compacta, pois translações de um bump fixo de suporte compacto escapam para o infinito sem subsequência fortemente convergente.
 
-## Counterexample
+## Contraexemplo
 
-Let $\Omega$ be the unit ball in $\mathbb{R}^n$ with $1\le p<n$ and let $\varphi$ be a nonzero smooth bump supported in the unit ball. For $\varepsilon_k>0$ choose disjoint balls $B_k\subset\Omega$ of radius $\varepsilon_k$ and define $u_k(x)=\varepsilon_k^{-(n-p)/p}\varphi((x-x_k)/\varepsilon_k)$ on $B_k$ and zero elsewhere. A change of variables shows that $\|u_k\|_{W^{1,p}}$ is bounded independently of $k$ and that $\|u_k\|_{L^{p^*}}$ is a positive constant independent of $k$. The supports of $u_k$ and $u_j$ are disjoint for $k\ne j$, so $\|u_k-u_j\|_{L^{p^*}}$ is bounded below by a positive constant. Hence $(u_k)$ has no convergent subsequence in $L^{p^*}$, proving that the embedding at $q=p^*$ is not compact.
+Seja $\Omega$ a bola unitária em $\mathbb{R}^n$ com $1\le p<n$ e seja $\varphi$ um bump suave não nulo com suporte na bola unitária. Para $\varepsilon_k>0$ escolha bolas disjuntas $B_k\subset\Omega$ de raio $\varepsilon_k$ e defina $u_k(x)=\varepsilon_k^{-(n-p)/p}\varphi((x-x_k)/\varepsilon_k)$ em $B_k$ e zero fora. Uma mudança de variáveis mostra que $\|u_k\|_{W^{1,p}}$ é limitada independentemente de $k$ e que $\|u_k\|_{L^{p^*}}$ é uma constante positiva independente de $k$. Os suportes de $u_k$ e $u_j$ são disjuntos para $k\ne j$, logo $\|u_k-u_j\|_{L^{p^*}}$ é limitado inferiormente por uma constante positiva. Portanto, $(u_k)$ não tem subsequência convergente em $L^{p^*}$, o que prova que a imersão em $q=p^*$ não é compacta.
 
-### Common mistake
+### Erro comum
 
-Including the critical exponent $q=p^*$ as compact, or forgetting the boundedness of the domain hypothesis. On $\mathbb{R}^n$ translating a fixed bump to infinity gives a bounded sequence in $W^{1,p}$ with no convergent subsequence in any $L^q$; the theorem needs a bounded domain or an extension/decay hypothesis for compactness.
+Incluir o expoente crítico $q=p^*$ como compacto, ou esquecer a hipótese de limitação do domínio. Em $\mathbb{R}^n$, transladar um bump fixo para o infinito fornece uma sequência limitada em $W^{1,p}$ sem subsequência convergente em qualquer $L^q$; o teorema precisa de um domínio limitado ou de uma hipótese de extensão/decaimento para a compacidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Sobolev embedding theorem and compactness in metric spaces. It prepares elliptic partial differential equations, spectral theory of Laplacians and variational existence proofs.
+Esta aula se apoia no teorema de imersão de Sobolev e na compacidade em espaços métricos. Ela prepara para equações diferenciais parciais elípticas, teoria espectral de laplacianos e provas variacionais de existência.

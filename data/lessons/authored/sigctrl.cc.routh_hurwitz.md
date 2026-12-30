@@ -1,39 +1,39 @@
-# Routh-Hurwitz algebraic stability criterion
+# Critério algébrico de estabilidade de Routh-Hurwitz
 
-The Routh-Hurwitz criterion determines how many roots of a real polynomial lie in the right half-plane without solving for the roots. It builds a triangular array from the polynomial coefficients and counts sign changes in the first column. For low-order systems the criterion reduces to simple inequalities, such as the cubic condition that the product of the two middle coefficients must exceed the constant term.
+O critério de Routh-Hurwitz determina quantas raízes de um polinômio real estão no semiplano direito sem resolver para as raízes. Ele constrói um arranjo triangular a partir dos coeficientes do polinômio e conta as trocas de sinal na primeira coluna. Para sistemas de ordem baixa, o critério se reduz a desigualdades simples, como a condição cúbica de que o produto dos dois coeficientes centrais deve exceder o termo constante.
 
-## Definition
+## Definição
 
-For a real monic polynomial $P(s)=s^n+a_{n-1}s^{n-1}+\cdots+a_0$, form the Routh array. The first two rows contain the coefficients in alternating columns: $[1,a_{n-2},a_{n-4},\dots]$ and $[a_{n-1},a_{n-3},a_{n-5},\dots]$. Each later entry is computed by a determinant ratio from the two rows above it; for example the first entry of the third row is $b_1=(a_{n-1}a_{n-2}-a_{n-3})/a_{n-1}$. Assuming no zero pivots and no entire zero row, the number of sign changes in the first column equals the number of right-half-plane roots. The polynomial is Hurwitz stable, meaning all roots have strictly negative real part, if and only if all first-column entries have the same positive sign.
+Para um polinômio real mônico $P(s)=s^n+a_{n-1}s^{n-1}+\cdots+a_0$, forme o arranjo de Routh. As duas primeiras linhas contêm os coeficientes em colunas alternadas: $[1,a_{n-2},a_{n-4},\dots]$ e $[a_{n-1},a_{n-3},a_{n-5},\dots]$. Cada entrada posterior é calculada por uma razão de determinantes a partir das duas linhas acima dela; por exemplo, a primeira entrada da terceira linha é $b_1=(a_{n-1}a_{n-2}-a_{n-3})/a_{n-1}$. Supondo que não haja pivôs nulos nem uma linha inteira de zeros, o número de trocas de sinal na primeira coluna é igual ao número de raízes no semiplano direito. O polinômio é Hurwitz estável, ou seja, todas as raízes têm parte real estritamente negativa, se e somente se todas as entradas da primeira coluna tiverem o mesmo sinal positivo.
 
-## Cubic stability condition and critical gain
+## Condição de estabilidade cúbica e ganho crítico
 
-For the monic cubic $s^3+a_2s^2+a_1s+a_0$ with $a_2,a_1,a_0>0$, the Routh array has first-column entries 1, $a_2$ and $b_1=(a_2a_1-a_0)/a_2$. Stability requires $b_1>0$, equivalently $a_2a_1>a_0$. For the family $s^3+A s^2+B s+K$ with positive constant coefficients $A,B$, the critical gain where $b_1$ vanishes is $K=AB$; at this value a pair of roots lies on the imaginary axis and the system is marginally stable rather than stable.
+Para o polinômio cúbico mônico $s^3+a_2s^2+a_1s+a_0$ com $a_2,a_1,a_0>0$, o arranjo de Routh tem entradas na primeira coluna iguais a 1, $a_2$ e $b_1=(a_2a_1-a_0)/a_2$. A estabilidade exige $b_1>0$, equivalentemente $a_2a_1>a_0$. Para a família $s^3+A s^2+B s+K$ com coeficientes constantes positivos $A,B$, o ganho crítico em que $b_1$ se anula é $K=AB$; nesse valor, um par de raízes está sobre o eixo imaginário e o sistema é marginalmente estável, e não estável.
 
-## First-column Routh array construction
+## Construção do arranjo de Routh pela primeira coluna
 
-The third-row first entry for a cubic is $b_1=(a_2a_1-a_0)/a_2$. If $a_2>0$, its sign is the sign of $a_2a_1-a_0$; if this difference is negative the first column changes sign once after $a_2$, indicating two right-half-plane roots. For higher order the same pattern repeats: each new first-column entry is a determinant of the two preceding rows divided by the previous pivot. A zero first element in a row requires an epsilon substitution and an entire zero row requires the auxiliary polynomial method.
+A primeira entrada da terceira linha para um polinômio cúbico é $b_1=(a_2a_1-a_0)/a_2$. Se $a_2>0$, seu sinal é o sinal de $a_2a_1-a_0$; se essa diferença for negativa, a primeira coluna troca de sinal uma vez após $a_2$, indicando duas raízes no semiplano direito. Para ordens superiores, o mesmo padrão se repete: cada nova entrada da primeira coluna é um determinante das duas linhas anteriores dividido pelo pivô anterior. Um primeiro elemento nulo em uma linha exige a substituição por épsilon, e uma linha inteira de zeros exige o método do polinômio auxiliar.
 
-## Gain margin for a third-order loop
+## Margem de ganho para um laço de terceira ordem
 
-A unity-feedback loop with $G(s)=K/[s(s+a)(s+b)]$ for positive $a,b$ has characteristic polynomial $s^3+(a+b)s^2+ab s+K$. Applying the cubic Routh condition gives $K<a b(a+b)$. At the critical gain $K_{\max}=ab(a+b)$ the loop has a pair of imaginary-axis roots. The gain margin in absolute terms is therefore $K_{\max}$, and replacing $a,b$ by time constants changes the numerical bound accordingly.
+Um laço com realimentação unitária com $G(s)=K/[s(s+a)(s+b)]$ para $a,b$ positivos tem polinômio característico $s^3+(a+b)s^2+ab s+K$. Aplicando a condição cúbica de Routh, obtém-se $K<a b(a+b)$. No ganho crítico $K_{\max}=ab(a+b)$, o laço tem um par de raízes sobre o eixo imaginário. A margem de ganho em termos absolutos é, portanto, $K_{\max}$, e substituir $a,b$ por constantes de tempo altera o limite numérico de acordo.
 
-## Derivation
+## Dedução
 
-The Routh array is constructed by Euclidean elimination on the even and odd coefficient rows. The determinant formula for each new entry performs one step of polynomial division, and the first column of the resulting array has the same inertia, meaning the same count of right-half-plane zeros, as the original polynomial. For a cubic the array is three rows: $[1,a_1]$, $[a_2,a_0]$ and $[b_1,0]$, with $b_1=(a_2a_1-a_0)/a_2$. Positive first column requires $1>0$, $a_2>0$ and $b_1>0$, which gives the stated inequality. Solving $b_1=0$ gives the critical constant term for the gain family.
+O arranjo de Routh é construído por eliminação euclidiana sobre as linhas de coeficientes pares e ímpares. A fórmula do determinante para cada nova entrada realiza um passo de divisão de polinômios, e a primeira coluna do arranjo resultante tem a mesma inércia, ou seja, a mesma contagem de zeros no semiplano direito, que o polinômio original. Para um polinômio cúbico, o arranjo tem três linhas: $[1,a_1]$, $[a_2,a_0]$ e $[b_1,0]$, com $b_1=(a_2a_1-a_0)/a_2$. A primeira coluna positiva exige $1>0$, $a_2>0$ e $b_1>0$, o que fornece a desigualdade enunciada. Resolver $b_1=0$ fornece o termo constante crítico para a família de ganhos.
 
-## Worked example
+## Exemplo resolvido
 
-For $s^3+5s^2+15s+K$, the critical gain is $K=5\times15=75$. For $s^3+4s^2+9s+20$, the first entry of the $s^1$ row is $b_1=(4\times9-20)/4=16/4=4.00$. For the loop with $G(s)=K/[s(s+2)(s+3)]$, the stability bound is $K_{\max}=2\times3\times(2+3)=30$, so gains between zero and thirty stabilize the loop.
+Para $s^3+5s^2+15s+K$, o ganho crítico é $K=5\times15=75$. Para $s^3+4s^2+9s+20$, a primeira entrada da linha de $s^1$ é $b_1=(4\times9-20)/4=16/4=4,00$. Para o laço com $G(s)=K/[s(s+2)(s+3)]$, o limite de estabilidade é $K_{\max}=2\times3\times(2+3)=30$, de modo que ganhos entre zero e trinta estabilizam o laço.
 
-## Counterexample
+## Contraexemplo
 
-All positive coefficients are necessary for stability of a real polynomial but not sufficient. The cubic $s^3+s^2+s+2$ has positive coefficients 1,1,1,2, yet its Routh entry is $b_1=(1\times1-2)/1=-1$. The first column $1,1,-1$ has one sign change, so the polynomial has one pair of right-half-plane roots and is unstable despite the positive coefficients.
+Todos os coeficientes positivos são necessários para a estabilidade de um polinômio real, mas não suficientes. O polinômio cúbico $s^3+s^2+s+2$ tem coeficientes positivos 1,1,1,2, mas sua entrada de Routh é $b_1=(1\times1-2)/1=-1$. A primeira coluna $1,1,-1$ tem uma troca de sinal, então o polinômio tem um par de raízes no semiplano direito e é instável, apesar dos coeficientes positivos.
 
-### Common mistake
+### Erro comum
 
-The most common error is to assume that positive coefficients alone imply stability and to skip the determinant inequality. Another mistake is to treat the boundary $b_1=0$ as stable; at that point the roots are on the imaginary axis and the system oscillates without decay. Also remember to normalize the polynomial so its leading coefficient is positive before reading signs, and to handle zero pivots by the epsilon method rather than dividing by zero.
+O erro mais comum é supor que coeficientes positivos por si sós implicam estabilidade e pular a desigualdade do determinante. Outro erro é tratar a fronteira $b_1=0$ como estável; nesse ponto, as raízes estão sobre o eixo imaginário e o sistema oscila sem decaimento. Lembre-se também de normalizar o polinômio de modo que seu coeficiente líder seja positivo antes de ler os sinais, e de tratar pivôs nulos pelo método do épsilon em vez de dividir por zero.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Closed-loop feedback, sensitivity and disturbance rejection and System type and steady-state tracking errors. It prepares Evans root-locus rules and asymptotes and Argument principle and Nyquist stability criterion.
+Esta aula se baseia em Realimentação de malha fechada, sensibilidade e rejeição de distúrbios e em Tipo de sistema e erros de rastreamento em regime permanente. Ela prepara Regras e assíntotas do lugar das raízes de Evans e Princípio do argumento e critério de estabilidade de Nyquist.

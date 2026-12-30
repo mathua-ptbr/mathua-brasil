@@ -1,29 +1,29 @@
 [
   {
-    "label": "Four counts behind every metric",
-    "section": "Four counts behind every metric",
+    "label": "As quatro contagens por trás de cada métrica",
+    "section": "As quatro contagens por trás de cada métrica",
     "subgoals": [
-      "Fill TP, FP, FN and TN",
-      "Put actual classes on rows",
-      "Put predicted classes on columns"
+      "Preencher VP, FP, FN e VN",
+      "Colocar as classes reais nas linhas",
+      "Colocar as classes previstas nas colunas"
     ]
   },
   {
-    "label": "Worked: reading the cells",
-    "section": "Worked: reading the cells",
+    "label": "Resolvido: lendo as células",
+    "section": "Resolvido: lendo as células",
     "subgoals": [
-      "Add TP and FN for actual positives",
-      "Add TP and FP for predicted positives",
-      "Add all four for the total"
+      "Somar VP e FN para os positivos reais",
+      "Somar VP e FP para os positivos previstos",
+      "Somar as quatro para o total"
     ]
   },
   {
-    "label": "From cells to precision and recall",
-    "section": "From cells to precision and recall",
+    "label": "Das células para a precisão e a revocação",
+    "section": "Das células à precisão e à revocação",
     "subgoals": [
-      "Divide TP by TP + FP",
-      "Divide TP by TP + FN",
-      "Read both from the same table"
+      "Dividir VP por VP + FP",
+      "Dividir VP por VP + FN",
+      "Ler ambas na mesma tabela"
     ]
   }
 ]

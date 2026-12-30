@@ -1,19 +1,19 @@
-# Backward differentiation formulas
+# Fórmulas de diferenciação regressiva
 
-Backward differentiation formulas fit a polynomial through past values and impose the derivative at the new time. The family is implicit and includes methods that remain stable on stiff problems.
+As fórmulas de diferenciação regressiva ajustam um polinômio aos valores anteriores e impõem a derivada no novo instante. A família é implícita e inclui métodos que permanecem estáveis em problemas rígidos.
 
-## Construction
+## Construção
 
-A polynomial is interpolated through the new value and several past values. Its derivative at the new time is set equal to the right-hand side, which produces one implicit equation per step.
+Um polinômio é interpolado pelo novo valor e por vários valores anteriores. Sua derivada no novo instante é igualada ao lado direito, o que produz uma equação implícita por passo.
 
-## First and second order
+## Primeira e segunda ordem
 
-The first-order formula is backward Euler. The second-order formula uses the last three values and is still A-stable, which is why it is the workhorse of stiff solvers.
+A fórmula de primeira ordem é o método de Euler regressivo. A fórmula de segunda ordem usa os três últimos valores e ainda é A-estável, razão pela qual é o método mais usado em solucionadores para problemas rígidos.
 
-## Stability limits
+## Limites de estabilidade
 
-Higher-order formulas lose A-stability, and the family is zero-stable only up to order six. Beyond that order the method is unstable in principle, so a practical solver stops at five.
+As fórmulas de ordem superior perdem a A-estabilidade, e a família é zero-estável apenas até a ordem seis. Além dessa ordem o método é instável em princípio, de modo que um solucionador prático para na ordem cinco.
 
-To check your understanding, interpolate the past values, identify BDF1 and state the order bound.
+Para verificar seu entendimento, interpole os valores anteriores, identifique o BDF1 e indique o limite de ordem.
 
-BDF trades the large stability region of one-step methods for higher order at the cost of a history of past values.
+O BDF troca a grande região de estabilidade dos métodos de um passo por ordem mais alta, ao custo de um histórico de valores anteriores.

@@ -1,48 +1,48 @@
 [
   {
-    "label": "Trial division",
-    "section": "Trial division",
+    "label": "Divisão por tentativa",
+    "section": "Divisão por tentativa",
     "subgoals": [
-      "Divide by small primes",
-      "Stop at the square root",
-      "Count the divisions"
+      "Divida pelos primos pequenos",
+      "Pare na raiz quadrada",
+      "Conte as divisões"
     ],
     "visual": {
       "type": "nt.modular",
-      "title": "Break sixty into primes",
-      "caption": "A factor tree splits the number until every leaf is prime. The product of the leaves is the original number.",
+      "title": "Decomponha sessenta em primos",
+      "caption": "Uma árvore de fatores divide o número até que cada folha seja prima. O produto das folhas é o número original.",
       "params": {
         "mode": "factor",
         "a": 60
       },
       "predict": {
-        "question": "What is the prime factorisation of 60?",
+        "question": "Qual é a fatoração em primos de 60?",
         "options": [
-          "2 times 3 times 10",
-          "2 squared times 3 times 5",
-          "6 times 10"
+          "2 vezes 3 vezes 10",
+          "2 ao quadrado vezes 3 vezes 5",
+          "6 vezes 10"
         ],
         "answer": 1,
-        "explain": "60 = 2 times 30 = 2 times 2 times 15 = 2 squared times 3 times 5."
+        "explain": "60 = 2 vezes 30 = 2 vezes 2 vezes 15 = 2 ao quadrado vezes 3 vezes 5."
       }
     }
   },
   {
-    "label": "Fermat's method",
-    "section": "Fermat's method",
+    "label": "Método de Fermat",
+    "section": "Método de Fermat",
     "subgoals": [
-      "Take the ceiling root",
-      "Form the difference",
-      "Extract the square"
+      "Tome a raiz arredondada para cima",
+      "Forme a diferença",
+      "Extraia a raiz quadrada"
     ]
   },
   {
-    "label": "Modern methods",
-    "section": "Modern methods",
+    "label": "Métodos modernos",
+    "section": "Métodos modernos",
     "subgoals": [
-      "Collect congruences",
-      "Combine relations",
-      "Extract a factor"
+      "Colete congruências",
+      "Combine relações",
+      "Extraia um fator"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of frontier and separation",
-    "section": "Efficient frontier and two-fund separation: definition and assumptions",
+    "label": "Definições de fronteira e separação",
+    "section": "Fronteira eficiente e separação de dois fundos: definição e hipóteses",
     "subgoals": [
-      "Define efficiency as no other feasible portfolio offering higher return at the same or lower volatility",
-      "Write the capital allocation line return and volatility equations in terms of the tangency weight y",
-      "State the frictionless borrowing and lending assumptions behind two-fund separation"
+      "Definir eficiência como não existir outro portfólio viável oferecendo retorno maior com a mesma volatilidade ou menor",
+      "Escrever as equações de retorno e volatilidade da reta de alocação de capital em termos do peso de tangência y",
+      "Enunciar as hipóteses de empréstimo e concessão de empréstimo sem atrito por trás da separação em dois fundos"
     ]
   },
   {
-    "label": "Tangency and weight derivation",
-    "section": "Efficient frontier and two-fund separation: derivation and core formulas",
+    "label": "Derivação da tangência e do peso",
+    "section": "Fronteira eficiente e separação de dois fundos: dedução e fórmulas centrais",
     "subgoals": [
-      "Eliminate the allocation weight y to show that the capital allocation line is straight in mean-volatility space",
-      "Solve for the allocation y that achieves a target expected return",
-      "Explain why tangency maximizes the Sharpe ratio and does not depend on risk aversion"
+      "Eliminar o peso de alocação y para mostrar que a reta de alocação de capital é reta no espaço média-volatilidade",
+      "Resolver para a alocação y que atinge um retorno esperado alvo",
+      "Explicar por que a tangência maximiza o índice de Sharpe e não depende da aversão ao risco"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Efficient frontier and two-fund separation: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Fronteira eficiente e separação de dois fundos: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the tangency weight and portfolio volatility for a target expected return",
-      "Check the boundaries at the risk-free rate and at the tangency portfolio",
-      "Show why a borrowing cap breaks separation above the tangency return"
+      "Calcular o peso de tangência e a volatilidade do portfólio para um retorno esperado alvo",
+      "Verificar as fronteiras na taxa livre de risco e no portfólio de tangência",
+      "Mostrar por que um limite de empréstimo quebra a separação acima do retorno de tangência"
     ]
   }
 ]

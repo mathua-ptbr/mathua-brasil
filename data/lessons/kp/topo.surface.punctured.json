@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "Subtract one per puncture",
-      "Compute the punctured torus",
-      "Check the unpunctured case"
+      "Subtraia um por punctura",
+      "Calcule o toro punctado",
+      "Verifique o caso sem puncturas"
     ]
   },
   {
-    "label": "First Betti number",
-    "section": "First Betti number",
+    "label": "Primeiro número de Betti",
+    "section": "Primeiro número de Betti",
     "subgoals": [
-      "Add twice the genus and the punctures",
-      "Subtract one",
-      "Compute the twice-punctured plane"
+      "Some o dobro do gênero e as puncturas",
+      "Subtraia um",
+      "Calcule o plano duas vezes punctado"
     ]
   },
   {
-    "label": "The plane",
-    "section": "The plane",
+    "label": "O plano",
+    "section": "O plano",
     "subgoals": [
-      "Start from one",
-      "Subtract the punctures",
-      "Count the loops"
+      "Comece de um",
+      "Subtraia as puncturas",
+      "Conte os laços"
     ]
   }
 ]

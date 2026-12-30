@@ -1,198 +1,198 @@
-> Content sourced from [Algebrica](https://algebrica.org/limits/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/limits/), CC BY-NC 4.0
 
-## Understanding limits in calculus
+## Compreendendo os limites no cálculo
 
-The concept of a **limit** is fundamental in mathematics. Intuitively, the limit of a [function](<../functions>) \( f(x) \) as \( x \) approaches a point \( x_0 \) allows us to analyse the behaviour of the function as the values of \( x \) get arbitrarily close to \( x_0 \).
+O conceito de **limite** é fundamental na matemática. Intuitivamente, o limite de uma [função](<../functions>) \( f(x) \) quando \( x \) se aproxima de um ponto \( x_0 \) permite analisar o comportamento da função à medida que os valores de \( x \) se aproximam arbitrariamente de \( x_0 \).
 
-A neighbourhood of \( x \) refers to an interval consisting of all points sufficiently close to \( x \). More formally, a neighbourhood of \( x \) is any open interval \( (x - \delta, x + \delta) \) where \( \delta > 0 \). This concept is essential for defining limits and understanding the behaviour of functions as they approach a given point.
+Uma vizinhança de \( x \) refere-se a um intervalo constituído por todos os pontos suficientemente próximos de \( x \). Mais formalmente, uma vizinhança de \( x \) é qualquer intervalo aberto \( (x - \delta, x + \delta) \) em que \( \delta > 0 \). Esse conceito é essencial para definir limites e compreender o comportamento das funções à medida que se aproximam de um determinado ponto.
 
 ![](/diagrams/algebrica/limits-1.png)
 
-The smaller the neighbourhood, the closer the points are to \( x \). In other words, as the interval \( (x - \delta, x + \delta) \) becomes narrower (with \( \delta \) approaching zero), the distance between the points within the neighbourhood and \( x \) decreases.
+Quanto menor a vizinhança, mais próximos os pontos estão de \( x \). Em outras palavras, à medida que o intervalo \( (x - \delta, x + \delta) \) se estreita (com \( \delta \) tendendo a zero), a distância entre os pontos dentro da vizinhança e \( x \) diminui.
 
-## Definition
+## Definição
 
-Suppose we have a function \( f(x) \) whose behaviour we wish to study as \( x \) approaches the point \( x_0 \). We say that as \( x \) tends to \( x_0 \), the function \( f(x) \) has a limit \( \ell \), and we write:
+Suponha que temos uma função \( f(x \) cujo comportamento desejamos estudar quando \( x \) se aproxima do ponto \( x_0 \). Dizemos que, quando \( x \) tende a \( x_0 \), a função \( f(x) \) tem limite \( \ell \), e escrevemos:
 
 \[\lim_{x \to x_0} f(x) = \ell \]
 
-Formally, this statement asserts that for every tolerance \( \varepsilon > 0 \), there exists a corresponding distance \( \delta > 0 \) such that whenever:
+Formalmente, essa afirmação assegura que, para toda tolerância \( \varepsilon > 0 \), existe uma distância correspondente \( \delta > 0 \) tal que, sempre que:
 
 \[0 < |x - x_0| < \delta \]
 
-it follows that:
+segue-se que:
 
 \[|f(x) - \ell| < \varepsilon \]
 
-In other words, for every neighbourhood of \( \ell \), there exists a sufficiently small neighbourhood of \( x_0 \) such that all corresponding function values remain within this neighbourhood. This formal definition precisely articulates the intuitive concept that the limit represents the value approached by \( f(x) \) as \( x \) becomes arbitrarily close to \( x_0 \).
+Em outras palavras, para toda vizinhança de \( \ell \), existe uma vizinhança suficientemente pequena de \( x_0 \) tal que todos os valores correspondentes da função permanecem dentro dessa vizinhança. Essa definição formal articula com precisão o conceito intuitivo de que o limite representa o valor para o qual \( f(x) \) se aproxima à medida que \( x \) se torna arbitrariamente próximo de \( x_0 \).
 
 
-When the definition of a limit applies only to a right neighbourhood or a left neighbourhood of \( x_0 \), we refer to these as the right-hand limit and left-hand limit, respectively. They are represented as follows:
+Quando a definição de limite se aplica apenas a uma vizinhança à direita ou a uma vizinhança à esquerda de \( x_0 \), referimo-nos a esses como limite lateral à direita e limite lateral à esquerda, respectivamente. Eles são representados da seguinte forma:
 
-\[\lim_{x \to x_0^+} f(x) \quad \text{and} \quad \lim_{x \to x_0^-} f(x) \]
+\[\lim_{x \to x_0^+} f(x) \quad \text{e} \quad \lim_{x \to x_0^-} f(x) \]
 
-## Asymptotes and infinite limits
+## Assíntotas e limites infinitos
 
-In general, the value of \( x \) in a limit can approach a real number \( x_0 \) or \( \pm \infty \).
+Em geral, o valor de \( x \) em um limite pode se aproximar de um número real \( x_0 \) ou de \( \pm \infty \).
 
-\[\lim_{x \to x_0} f(x) = \ell \quad \text{or} \quad \lim_{x \to x_0} f(x) = \pm \infty \]
+\[\lim_{x \to x_0} f(x) = \ell \quad \text{ou} \quad \lim_{x \to x_0} f(x) = \pm \infty \]
 
-Additionally, the value of the limit itself can be either a finite number or \( \pm \infty \).
+Além disso, o valor do próprio limite pode ser um número finito ou \( \pm \infty \).
 
-\[\lim_{x \to \pm \infty} f(x) = \ell \quad \text{or} \quad \lim_{x \to \pm \infty} f(x) = \pm \infty \]
+\[\lim_{x \to \pm \infty} f(x) = \ell \quad \text{ou} \quad \lim_{x \to \pm \infty} f(x) = \pm \infty \]
 
 
-When the limit of \( f(x) \) exists and tends to \(\pm \infty\) as \( x \) approaches a finite real number, the behaviour of the function can resemble the simplified pattern shown in the figure. The line \( x = k \) is called a **vertical asymptote** :
+Quando o limite de \( f(x) \) existe e tende a \(\pm \infty\) à medida que \( x \) se aproxima de um número real finito, o comportamento da função pode se assemelhar ao padrão simplificado mostrado na figura. A reta \( x = k \) é chamada de **assíntota vertical**:
 
 ![](/diagrams/algebrica/limits-2.png)
 
-In the example, we have the case where the right-hand and left-hand limits of \( f(x) \) are, respectively:
+No exemplo, temos o caso em que os limites laterais à direita e à esquerda de \( f(x) \) são, respectivamente:
 
-\[\lim_{x \to x_0^+} f(x) = - \infty \quad \text{and} \quad \lim_{x \to x_0^-} f(x) = + \infty \]
+\[\lim_{x \to x_0^+} f(x) = - \infty \quad \text{e} \quad \lim_{x \to x_0^-} f(x) = + \infty \]
 
 
-When the limit of \( f(x) \) exists and approaches a finite value \( L \) as \( x \) tends to \( \pm \infty \), the behaviour of the function can resemble the simplified pattern shown in the figure. The line \( y = L \) is called a **horizontal asymptote** :
+Quando o limite de \( f(x) \) existe e se aproxima de um valor finito \( L \) à medida que \( x \) tende a \( \pm \infty \), o comportamento da função pode se assemelhar ao padrão simplificado mostrado na figura. A reta \( y = L \) é chamada de **assíntota horizontal**:
 
 ![](/diagrams/algebrica/limits-3.png)
 
-In the example, we have the case where the right-hand and left-hand limits of \( f(x) \) are, respectively:
+No exemplo, temos o caso em que os limites laterais à direita e à esquerda de \( f(x) \) são, respectivamente:
 
-\[\lim_{x \to +\infty} f(x) = L \quad \text{and} \quad \lim_{x \to -\infty} f(x) = L \]
+\[\lim_{x \to +\infty} f(x) = L \quad \text{e} \quad \lim_{x \to -\infty} f(x) = L \]
 
-##### An asymptote is defined as a line that the graph of a function approaches arbitrarily closely as either the \( x \)-value or \( y \)-value increases or decreases without bound. Consequently, the distance between the curve and the asymptote approaches zero as the graph extends toward the extremes of the coordinate plane.
+##### Uma assíntota é definida como uma reta da qual o gráfico de uma função se aproxima arbitrariamente à medida que o valor de \( x \) ou de \( y \) aumenta ou diminui sem limite. Consequentemente, a distância entre a curva e a assíntota tende a zero à medida que o gráfico se estende em direção aos extremos do plano cartesiano.
 
-## Conditions for limit existence and continuity
+## Condições para a existência do limite e continuidade
 
-When the left-hand and right-hand limits of a function both exist and are finite, but have different values with \( \ell_1 \neq \ell_2 \), we have:
+Quando os limites laterais à esquerda e à direita de uma função existem e são finitos, mas têm valores diferentes com \( \ell_1 \neq \ell_2 \), temos:
 
 \[\begin{cases} \lim\limits_{x \to x_0^-} f(x) = \ell_1 \in \mathbb{R} \\\\[0.5em] \lim\limits_{x \to x_0^+} f(x) = \ell_2 \in \mathbb{R} \end{cases} \implies \nexists \lim\limits_{x \to x_0} f(x) \]
 
-In this scenario, the limit of \( f(x) \) as \( x \) approaches \( x_0 \) does not exist because the function approaches two distinct values depending on the direction of approach. However, the left-hand limit and the right-hand limit are well-defined and finite when considered separately.
+Nesse cenário, o limite de \( f(x) \) quando \( x \) se aproxima de \( x_0 \) não existe, pois a função se aproxima de dois valores distintos dependendo da direção de aproximação. No entanto, o limite lateral à esquerda e o limite lateral à direita estão bem definidos e são finitos quando considerados separadamente.
 
 
-According to the Uniqueness Theorem of Limits, if the limit of a function \( f(x) \) as \( x \) approaches \( x_0 \) exists, whether finite or infinite, such a limit is unique. This statement can be formally represented as:
+De acordo com o Teorema da Unicidade do Limite, se o limite de uma função \( f(x) \) quando \( x \) se aproxima de \( x_0 \) existe, seja finito ou infinito, tal limite é único. Essa afirmação pode ser representada formalmente como:
 
-\[\lim_{x \to x_0} f(x) = \ell \in \overline{\mathbb{R}} \implies \ell \text{ is unique} \]
+\[\lim_{x \to x_0} f(x) = \ell \in \overline{\mathbb{R}} \implies \ell \text{ é único} \]
 
-The theorem ensures that if a limit exists, there cannot be two different values satisfying the definition of a limit for the same function and point.
+O teorema garante que, se um limite existe, não pode haver dois valores diferentes que satisfaçam a definição de limite para a mesma função e o mesmo ponto.
 
 
-The concept of a limit is fundamental for introducing and defining the concept of a [continuous](<../continuous-functions/>) function. A function \( y = f(x) \) is said to be continuous at a point \( x_0 \) if the limit of the function as \( x \) approaches \( x_0 \) exists and is equal to the value of the function at that point. Formally, this is expressed as:
+O conceito de limite é fundamental para introduzir e definir o conceito de função [contínua](<../continuous-functions/>). Uma função \( y = f(x) \) é dita contínua em um ponto \( x_0 \) se o limite da função quando \( x \) se aproxima de \( x_0 \) existe e é igual ao valor da função nesse ponto. Formalmente, isso é expresso como:
 
 \[\lim_{x \to x_0} f(x) = f(x_0) \]
 
-## Properties
+## Propriedades
 
-The following properties of limits are particularly useful for performing calculations and simplifying complex expressions. They establish the foundational rules for manipulating limits and are essential for working with more advanced mathematical problems.
+As propriedades dos limites a seguir são particularmente úteis para realizar cálculos e simplificar expressões complexas. Elas estabelecem as regras fundamentais para manipular limites e são essenciais para trabalhar com problemas matemáticos mais avançados.
 
 
-The limit of the product of a **constant** and a function is equal to the product of the constant and the limit of the function, provided the limit exists.
+O limite do produto de uma **constante** por uma função é igual ao produto da constante pelo limite da função, desde que o limite exista.
 
 \[\lim_{x \to x_0} \left( c \, f(x) \right) = c \, \lim_{x \to x_0} f(x) = c \cdot \ell \]
 
-Multiplying a function by a constant does not affect the process of taking the limit, other than scaling the result by that constant.
+Multiplicar uma função por uma constante não afeta o processo de cálculo do limite, a não ser escalando o resultado por essa constante.
 
 
-The limit of the algebraic **sum** of two functions is equal to the sum of their individual limits, provided both limits exist.
+O limite da **soma** algébrica de duas funções é igual à soma de seus limites individuais, desde que ambos os limites existam.
 
 \[\lim_{x \to x_0} \left( f(x) + g(x) \right) = \lim_{x \to x_0} f(x) + \lim_{x \to x_0} g(x) = \ell_1 + \ell_2 \]
 
-The limits of each function can therefore be evaluated separately and then added. This is particularly useful when working with [polynomial functions](<../polynomial-function/>), [trigonometric functions](<../sine-and-cosine>), and other common mathematical expressions.
+Os limites de cada função podem, portanto, ser calculados separadamente e depois somados. Isso é particularmente útil ao trabalhar com [funções polinomiais](<../polynomial-function/>), [funções trigonométricas](<../sine-and-cosine>) e outras expressões matemáticas comuns.
 
 
-The limit of the **product** of two functions is equal to the product of their individual limits, provided both limits exist.
+O limite do **produto** de duas funções é igual ao produto de seus limites individuais, desde que ambos os limites existam.
 
 \[\lim\limits_{x \to x_0} \left( f(x) \, g(x) \right) = \lim\limits_{x \to x_0} f(x) \cdot \lim\limits_{x \to x_0} g(x) = \ell_1 \cdot \ell_2 \]
 
 
-The limit of the **quotient** of two functions is equal to the quotient of their individual limits, provided both limits exist and the limit of the denominator is not zero.
+O limite do **quociente** de duas funções é igual ao quociente de seus limites individuais, desde que ambos os limites existam e o limite do denominador não seja zero.
 
 \[\lim\limits_{x \to x_0} \left( \frac{f(x)}{g(x)} \right) = \frac{\lim\limits_{x \to x_0} f(x)}{\lim\limits_{x \to x_0} g(x)} = \frac{\ell_1}{\ell_2} \]
 
-## When standard properties do not apply
+## Quando as propriedades padrão não se aplicam
 
-The previously outlined properties are valid only when all relevant limits exist and are finite, and the denominator remains nonzero. However, in practical applications, it is common to encounter expressions where direct substitution produces an undefined result, such as:
+As propriedades descritas anteriormente são válidas apenas quando todos os limites relevantes existem e são finitos, e o denominador permanece diferente de zero. No entanto, em aplicações práticas, é comum encontrar expressões em que a substituição direta produz um resultado indefinido, como:
 
 \[\dfrac{0}{0} \quad \dfrac{\infty}{\infty} \quad \infty - \infty \]
 
-Such expressions are classified as [indeterminate forms](<../indeterminate-forms/>). Resolving them requires specialised techniques that extend beyond standard algebraic manipulation of limits. A classic example illustrates this point:
+Tais expressões são classificadas como [formas indeterminadas](<../indeterminate-forms/>). Resolvê-las exige técnicas especializadas que vão além da manipulação algébrica padrão de limites. Um exemplo clássico ilustra esse ponto:
 
 \[\lim_{x \to 0} \frac{\sin x}{x} \]
 
-Direct substitution of \( x = 0 \) yields \( \frac{0}{0} \), which is undefined. The quotient property of limits does not apply in this case because the limit of the denominator is zero. The resolution of such expressions requires a specialised analytical approach, as detailed in the referenced page.
+A substituição direta de \( x = 0 \) resulta em \( \frac{0}{0} \), que é indefinido. A propriedade do quociente de limites não se aplica nesse caso porque o limite do denominador é zero. A resolução de tais expressões exige uma abordagem analítica especializada, conforme detalhado na página referenciada.
 
-## Fundamental limits of elementary functions
+## Limites fundamentais de funções elementares
 
-The following limits characterise the asymptotic behaviour of common elementary functions. These limits provide foundational tools for evaluating more complex limits and are frequently encountered in mathematical analysis.
-
-
-For the constant function \(f(x) = k\) with \(k \in \mathbb{R}\), we have:
-
-\[\lim_{x \to -\infty} k = k \quad \text{and} \quad \lim_{x \to +\infty} k = k\]
+Os limites a seguir caracterizam o comportamento assintótico de funções elementares comuns. Esses limites fornecem ferramentas fundamentais para calcular limites mais complexos e são frequentemente encontrados na análise matemática.
 
 
-For the function \( f(x) = x \), we have:
+Para a função constante \(f(x) = k\) com \(k \in \mathbb{R}\), temos:
 
-\[\lim_{x \to -\infty} x = -\infty \quad \text{and} \quad \lim_{x \to +\infty} x = +\infty\]
-
-
-For the [exponential function](<../exponential-function/>) with base \( a > 1 \), we have:
-
-\[\lim_{x \to -\infty} a^x = 0 \quad \text{and} \quad \lim_{x \to +\infty} a^x = +\infty\]
+\[\lim_{x \to -\infty} k = k \quad \text{e} \quad \lim_{x \to +\infty} k = k\]
 
 
-For the exponential function with base \( 0 < a < 1 \), we have:
+Para a função \( f(x) = x \), temos:
 
-\[\lim_{x \to -\infty} a^x = +\infty \quad \text{and} \quad \lim_{x \to +\infty} a^x = 0\]
-
-###### If the base is greater than 1, the exponential function increases without bound in one direction and approaches zero in the other. If the base is strictly between 0 and 1, this behaviour is reversed.
+\[\lim_{x \to -\infty} x = -\infty \quad \text{e} \quad \lim_{x \to +\infty} x = +\infty\]
 
 
-For the power function with an even exponent, we have:
+Para a [função exponencial](<../exponential-function/>) de base \( a > 1 \), temos:
 
-\[\lim_{x \to -\infty} x^n = +\infty \quad \text{and} \quad \lim_{x \to +\infty} x^n = +\infty\]
-
-
-For the power function with an odd exponent, we have:
-
-\[\lim_{x \to -\infty} x^n = -\infty \quad \text{and} \quad \lim_{x \to +\infty} x^n = +\infty\]
+\[\lim_{x \to -\infty} a^x = 0 \quad \text{e} \quad \lim_{x \to +\infty} a^x = +\infty\]
 
 
-For root functions with an even index, we have:
+Para a função exponencial de base \( 0 < a < 1 \), temos:
+
+\[\lim_{x \to -\infty} a^x = +\infty \quad \text{e} \quad \lim_{x \to +\infty} a^x = 0\]
+
+###### Se a base é maior que 1, a função exponencial cresce sem limite em uma direção e se aproxima de zero na outra. Se a base está estritamente entre 0 e 1, esse comportamento se inverte.
+
+
+Para a função potência com expoente par, temos:
+
+\[\lim_{x \to -\infty} x^n = +\infty \quad \text{e} \quad \lim_{x \to +\infty} x^n = +\infty\]
+
+
+Para a função potência com expoente ímpar, temos:
+
+\[\lim_{x \to -\infty} x^n = -\infty \quad \text{e} \quad \lim_{x \to +\infty} x^n = +\infty\]
+
+
+Para funções raiz com índice par, temos:
 
 \[\lim_{x \to +\infty} \sqrt[n]{x} = +\infty\]
 
-###### For even indices, the root function is defined only for \( x \geq 0 \). Therefore, the limit as \( x \to -\infty \) is not applicable.
+###### Para índices pares, a função raiz é definida apenas para \( x \geq 0 \). Portanto, o limite quando \( x \to -\infty \) não se aplica.
 
 
-For root functions with an odd index, we have:
+Para funções raiz com índice ímpar, temos:
 
-\[\lim_{x \to +\infty} \sqrt[n]{x} = +\infty \quad \text{and} \quad \lim_{x \to -\infty} \sqrt[n]{x} = -\infty\]
-
-
-For the [logarithmic function](<../logarithmic-function>) with base \( a > 1 \), we have:
-
-\[\lim_{x \to 0^+} \log_a x = -\infty \quad \text{and} \quad \lim_{x \to +\infty} \log_a x = +\infty\]
+\[\lim_{x \to +\infty} \sqrt[n]{x} = +\infty \quad \text{e} \quad \lim_{x \to -\infty} \sqrt[n]{x} = -\infty\]
 
 
-For the [logarithmic function](<../logarithmic-function>) with base \( 0 < a < 1 \), we have:
+Para a [função logarítmica](<../logarithmic-function>) de base \( a > 1 \), temos:
 
-\[\lim_{x \to 0^+} \log_a x = +\infty \quad \text{and} \quad \lim_{x \to +\infty} \log_a x = -\infty\]
-
-
-For the [absolute value function](<../absolute-value-function/>) \( f(x) = |x| \), we have:
-
-\[\lim_{x \to -\infty} |x| = +\infty \quad \text{and} \quad \lim_{x \to +\infty} |x| = +\infty\]
+\[\lim_{x \to 0^+} \log_a x = -\infty \quad \text{e} \quad \lim_{x \to +\infty} \log_a x = +\infty\]
 
 
-For the sign function \( \text{sgn}(x) \), we have:
+Para a [função logarítmica](<../logarithmic-function>) de base \( 0 < a < 1 \), temos:
 
-\[\lim_{x \to -\infty} \text{sgn}(x) = -1 \quad \text{and} \quad \lim_{x \to +\infty} \text{sgn}(x) = 1\]
+\[\lim_{x \to 0^+} \log_a x = +\infty \quad \text{e} \quad \lim_{x \to +\infty} \log_a x = -\infty\]
 
 
-When working with limits, you use algebraic operations to combine, break apart, and work with functions in a systematic way. These rules, such as limits of sums, products, quotients, powers, and compositions, are explained in more detail on the page about the [algebra of limits](<../algebra-of-limits/>).
+Para a [função valor absoluto](<../absolute-value-function/>) \( f(x) = |x| \), temos:
 
-## Selected references
+\[\lim_{x \to -\infty} |x| = +\infty \quad \text{e} \quad \lim_{x \to +\infty} |x| = +\infty\]
+
+
+Para a função sinal \( \text{sgn}(x) \), temos:
+
+\[\lim_{x \to -\infty} \text{sgn}(x) = -1 \quad \text{e} \quad \lim_{x \to +\infty} \text{sgn}(x) = 1\]
+
+
+Ao trabalhar com limites, você usa operações algébricas para combinar, separar e trabalhar com funções de maneira sistemática. Essas regras, como limites de somas, produtos, quocientes, potências e composições, são explicadas com mais detalhes na página sobre a [álgebra dos limites](<../algebra-of-limits/>).
+
+## Referências selecionadas
 
   * **Harvard University O. Knill**. [Unit 3: Limits](https://people.math.harvard.edu/~knill/teaching/math1a2021/handouts/lecture03.pdf)
 

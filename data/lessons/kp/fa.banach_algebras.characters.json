@@ -1,29 +1,29 @@
 [
   {
-    "label": "Characters as maximal ideals and evaluation",
-    "section": "Characters as maximal ideals and evaluation",
+    "label": "Caracteres como ideais maximais e avaliação",
+    "section": "Caracteres como ideais maximais e avaliação",
     "subgoals": [
-      "Define a character as a nonzero multiplicative linear functional",
-      "Prove the bijection between characters and maximal ideals",
-      "Use Gelfand-Mazur to show maximal quotients are C"
+      "Definir um caráter como um funcional linear multiplicativo não nulo",
+      "Provar a bijeção entre caracteres e ideais maximais",
+      "Usar Gelfand-Mazur para mostrar que os quocientes maximais são C"
     ]
   },
   {
-    "label": "Spectrum values and character gaps",
-    "section": "Spectrum values and character gaps",
+    "label": "Valores do espectro e lacunas entre caracteres",
+    "section": "Valores do espectro e lacunas entre caracteres",
     "subgoals": [
-      "Prove that sigma(a) equals the set of character values",
-      "Compute the gap between character values for a 2 by 2 diagonal matrix",
-      "Check why only point evaluations are characters of C(X)"
+      "Provar que sigma(a) é igual ao conjunto dos valores dos caracteres",
+      "Calcular a lacuna entre os valores dos caracteres para uma matriz diagonal 2 por 2",
+      "Verificar por que apenas as avaliações pontuais são caracteres de C(X)"
     ]
   },
   {
-    "label": "Polynomial relations under characters",
-    "section": "Polynomial relations under characters",
+    "label": "Relações polinomiais sob caracteres",
+    "section": "Relações polinomiais sob caracteres",
     "subgoals": [
-      "Evaluate phi(A^2+cI) using multiplicativity",
-      "Apply characters to polynomial relations for an element A",
-      "Evaluate a rational function at a character when the denominator is invertible"
+      "Calcular phi(A^2+cI) usando a multiplicatividade",
+      "Aplicar caracteres a relações polinomiais para um elemento A",
+      "Calcular o valor de uma função racional em um caráter quando o denominador é invertível"
     ]
   }
 ]

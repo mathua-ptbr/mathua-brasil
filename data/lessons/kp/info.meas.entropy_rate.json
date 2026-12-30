@@ -1,29 +1,29 @@
 [
   {
-    "label": "Entropy rate of a stationary process",
-    "section": "Entropy rate of a stationary process",
+    "label": "Taxa de entropia de um processo estacionário",
+    "section": "Taxa de entropia de um processo estacionário",
     "subgoals": [
-      "State the definition and hypotheses for Entropy rate of a stationary process",
-      "Work through the derivation or bound in Entropy rate of a stationary process",
-      "Apply Entropy rate of a stationary process to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a taxa de entropia de um processo estacionário",
+      "Desenvolver a demonstração ou o limitante na taxa de entropia de um processo estacionário",
+      "Aplicar a taxa de entropia de um processo estacionário a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Entropy rate of iid and Markov sources",
-    "section": "Entropy rate of iid and Markov sources",
+    "label": "Taxa de entropia de fontes iid e de Markov",
+    "section": "Taxa de entropia de fontes iid e de Markov",
     "subgoals": [
-      "State the definition and hypotheses for Entropy rate of iid and Markov sources",
-      "Work through the derivation or bound in Entropy rate of iid and Markov sources",
-      "Apply Entropy rate of iid and Markov sources to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a taxa de entropia de fontes iid e de Markov",
+      "Desenvolver a demonstração ou o limitante na taxa de entropia de fontes iid e de Markov",
+      "Aplicar a taxa de entropia de fontes iid e de Markov a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Block entropy and the chain rule limit",
-    "section": "Block entropy and the chain rule limit",
+    "label": "Entropia de bloco e o limite da regra da cadeia",
+    "section": "Entropia de bloco e o limite da regra da cadeia",
     "subgoals": [
-      "State the definition and hypotheses for Block entropy and the chain rule limit",
-      "Work through the derivation or bound in Block entropy and the chain rule limit",
-      "Apply Block entropy and the chain rule limit to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a entropia de bloco e o limite da regra da cadeia",
+      "Desenvolver a demonstração ou o limitante na entropia de bloco e o limite da regra da cadeia",
+      "Aplicar a entropia de bloco e o limite da regra da cadeia a um exemplo finito concreto"
     ]
   }
 ]

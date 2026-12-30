@@ -1,31 +1,31 @@
-# Smooth atlases and transition maps
+# Atlas suaves e aplicações de transição
 
-A smooth atlas specifies how local Euclidean coordinates patch together on a manifold. Differentiability is intrinsic because smooth transition maps translate derivatives between charts.
+Um atlas suave especifica como coordenadas euclidianas locais se encaixam em uma variedade. A diferenciabilidade é intrínseca porque aplicações de transição suaves transportam derivadas entre cartas.
 
-## Definition
+## Definição
 
-Let $M$ be a Hausdorff second-countable space. A chart is a pair $(U,\varphi)$ where $U\subseteq M$ is open and $\varphi:U\to V\subseteq\mathbb R^n$ is a homeomorphism onto an open set, with fixed $n\ge1$. A smooth atlas is a covering family of charts $\{(U_\alpha,\varphi_\alpha)\}$ such that every transition map $\varphi_\beta\circ\varphi_\alpha^{-1}$ is smooth on the open overlap $\varphi_\alpha(U_\alpha\cap U_\beta)$. A maximal atlas is a smooth structure. Empty overlaps are allowed, and the dimension $n$ is locally constant.
+Seja $M$ um espaço de Hausdorff com base enumerável. Uma carta é um par $(U,\varphi)$ em que $U\subseteq M$ é aberto e $\varphi:U\to V\subseteq\mathbb R^n$ é um homeomorfismo sobre um conjunto aberto, com $n\ge1$ fixado. Um atlas suave é uma família de cartas que cobre $M$, $\{(U_\alpha,\varphi_\alpha)\}$, tal que toda aplicação de transição $\varphi_\beta\circ\varphi_\alpha^{-1}$ é suave na interseção aberta $\varphi_\alpha(U_\alpha\cap U_\beta)$. Um atlas maximal é uma estrutura suave. Interseções vazias são permitidas, e a dimensão $n$ é localmente constante.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Transition maps satisfy the cocycle identity on triple overlaps,
+**Teorema.** As aplicações de transição satisfazem a identidade de cociclo em interseções triplas,
 $$(\varphi_\gamma\circ\varphi_\alpha^{-1})=(\varphi_\gamma\circ\varphi_\beta^{-1})\circ(\varphi_\beta\circ\varphi_\alpha^{-1}).$$
-If a function $f:M\to\mathbb R$ is smooth in one chart near each point, then it is smooth in every compatible chart.
+Se uma função $f:M\to\mathbb R$ é suave em uma carta nas proximidades de cada ponto, então ela é suave em toda carta compatível.
 
-**Proof sketch.** The cocycle identity is associativity of composition. For smoothness, write $f\circ\varphi_\alpha^{-1}=(f\circ\varphi_\beta^{-1})\circ(\varphi_\beta\circ\varphi_\alpha^{-1})$ on an overlap. The composition of smooth maps between open subsets of Euclidean space is smooth by the chain rule. This uses that the transition map is smooth on the whole overlap, not only at one point.
+**Esboço da demonstração.** A identidade de cociclo é a associatividade da composição. Para a suavidade, escreva $f\circ\varphi_\alpha^{-1}=(f\circ\varphi_\beta^{-1})\circ(\varphi_\beta\circ\varphi_\alpha^{-1})$ em uma interseção. A composição de aplicações suaves entre subconjuntos abertos do espaço euclidiano é suave pela regra da cadeia. Isso usa que a aplicação de transição é suave em toda a interseção, e não apenas em um ponto.
 
-## Worked example
+## Exemplo resolvido
 
-On $S^1$ use stereographic projection from the north pole $N=(0,1)$ with coordinate $u=x/(1-y)$ and from the south pole $S=(0,-1)$ with coordinate $v=x/(1+y)$. On $S^1\setminus\{N,S\}$ one computes $v=1/u$. The transition map on $\mathbb R\setminus\{0\}$ has derivative $-1/u^2$. At $u=2$ this derivative equals $-1/4$, which is finite and nonzero, so the two charts form a smooth atlas.
+Em $S^1$, use a projeção estereográfica a partir do polo norte $N=(0,1)$ com coordenada $u=x/(1-y)$ e a partir do polo sul $S=(0,-1)$ com coordenada $v=x/(1+y)$. Em $S^1\setminus\{N,S\}$ calcula-se $v=1/u$. A aplicação de transição em $\mathbb R\setminus\{0\}$ tem derivada $-1/u^2$. Em $u=2$ essa derivada é igual a $-1/4$, que é finita e não nula, de modo que as duas cartas formam um atlas suave.
 
-## Counterexample
+## Contraexemplo
 
-Give $\mathbb R$ the charts $\varphi_1(x)=x$ and $\varphi_2(x)=x^{1/3}$. Both are homeomorphisms onto $\mathbb R$, but the transition $\varphi_2\circ\varphi_1^{-1}(x)=x^{1/3}$ is not differentiable at 0. The pair is a topological atlas but not a smooth atlas.
+Dê a $\mathbb R$ as cartas $\varphi_1(x)=x$ e $\varphi_2(x)=x^{1/3}$. Ambas são homeomorfismos sobre $\mathbb R$, mas a transição $\varphi_2\circ\varphi_1^{-1}(x)=x^{1/3}$ não é diferenciável em 0. O par é um atlas topológico, mas não um atlas suave.
 
-## Common misconceptions
+## Erros comuns
 
-A common error is to think that any topological charts make a space smooth. Smoothness is a property of the transition maps. Another error is to insist on working in a maximal atlas; one chart suffices locally because smooth transitions make the result chart-independent.
+Um erro comum é pensar que quaisquer cartas topológicas tornam um espaço suave. A suavidade é uma propriedade das aplicações de transição. Outro erro é insistir em trabalhar em um atlas maximal; uma carta basta localmente, porque transições suaves tornam o resultado independente da carta.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on tangent bundles and manifolds with boundary. It leads to smooth maps and diffeomorphisms, smooth partitions of unity and matrix Lie groups.
+Baseia-se em fibrados tangentes e variedades com bordo. Leva a aplicações suaves e difeomorfismos, partições da unidade suaves e grupos de Lie matriciais.

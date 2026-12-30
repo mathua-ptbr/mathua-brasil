@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiplying by the conjugate",
-    "section": "Multiplying by the conjugate",
+    "label": "Multiplicação pelo conjugado",
+    "section": "Multiplicação pelo conjugado",
     "subgoals": [
-      "Form the conjugate",
-      "Multiply numerator and denominator",
-      "Simplify the difference of squares"
+      "Formar o conjugado",
+      "Multiplicar numerador e denominador",
+      "Simplificar a diferença de quadrados"
     ]
   },
   {
-    "label": "Cancelling the zero factor",
-    "section": "Cancelling the zero factor",
+    "label": "Cancelamento do fator nulo",
+    "section": "Cancelamento do fator que gera o zero",
     "subgoals": [
-      "Cancel the common factor",
-      "Evaluate the simplified limit",
-      "Explain the removable discontinuity"
+      "Cancelar o fator comum",
+      "Calcular o valor do limite simplificado",
+      "Explicar a descontinuidade removível"
     ]
   },
   {
-    "label": "The one-sided form",
-    "section": "The one-sided form",
+    "label": "A forma lateral",
+    "section": "A forma lateral",
     "subgoals": [
-      "Handle a restricted domain",
-      "Compute a one-sided limit",
-      "Recognize the conjugate pattern"
+      "Trabalhar com um domínio restrito",
+      "Calcular um limite lateral",
+      "Reconhecer o padrão do conjugado"
     ]
   }
 ]

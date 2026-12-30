@@ -1,39 +1,39 @@
-# Invertible group of a Banach algebra
+# Grupo invertível de uma álgebra de Banach
 
-The set of invertible elements of a unital Banach algebra forms a topological group under multiplication. It is open and contains the unit ball around the identity, so local invertibility is controlled by the Neumann series while global structure reflects the topology of the algebra.
+O conjunto dos elementos invertíveis de uma álgebra de Banach com unidade forma um grupo topológico sob multiplicação. Ele é aberto e contém a bola unitária em torno da identidade, de modo que a invertibilidade local é controlada pela série de Neumann, enquanto a estrutura global reflete a topologia da álgebra.
 
-## Open unit ball around the identity
+## Bola unitária aberta em torno da identidade
 
-Let $\mathbb{A}$ be a unital Banach algebra with $\|1\|=1$. The **units group** is $G(\mathbb{A})=\{u\in\mathbb{A}: u\text{ has a two-sided inverse}\}$. If $\|1-u\|<1$ then $u=1-(1-u)$ is invertible by the Neumann series, with $u^{-1}=\sum_{n=0}^{\infty}(1-u)^n$ and $\|u^{-1}\|\le1/(1-\|1-u\|)$. For $\|1-u\|=a/b=108/126=6/7$ the bound is $b/(b-a)=126/18=7$. The estimate is strict when the norm of the series is not attained; it is an upper bound, not an equality formula. More generally, if $u$ is invertible and $\|h\|<1/\|u^{-1}\|$, then $u+h=u(1+u^{-1}h)$ is invertible because $\|u^{-1}h\|<1$. Hence $G(\mathbb{A})$ is open in $\mathbb{A}$ and inversion is continuous.
+Seja $\mathbb{A}$ uma álgebra de Banach com unidade e $\|1\|=1$. O **grupo das unidades** é $G(\mathbb{A})=\{u\in\mathbb{A}: u\text{ tem inverso bilateral}\}$. Se $\|1-u\|<1$, então $u=1-(1-u)$ é invertível pela série de Neumann, com $u^{-1}=\sum_{n=0}^{\infty}(1-u)^n$ e $\|u^{-1}\|\le1/(1-\|1-u\|)$. Para $\|1-u\|=a/b=108/126=6/7$ a cota é $b/(b-a)=126/18=7$. A estimativa é estrita quando a norma da série não é atingida; trata-se de uma cota superior, não de uma fórmula de igualdade. De modo mais geral, se $u$ é invertível e $\|h\|<1/\|u^{-1}\|$, então $u+h=u(1+u^{-1}h)$ é invertível porque $\|u^{-1}h\|<1$. Logo $G(\mathbb{A})$ é aberto em $\mathbb{A}$ e a inversão é contínua.
 
-## Group operation and triangular inverses
+## Operação de grupo e inversas triangulares
 
-$G(\mathbb{A})$ is a group with identity 1, multiplication inherited from $\mathbb{A}$ and inverse $u\mapsto u^{-1}$.
+$G(\mathbb{A})$ é um grupo com identidade 1, multiplicação herdada de $\mathbb{A}$ e inverso $u\mapsto u^{-1}$.
 
-## Theorem
+## Teorema
 
-Inversion reverses products: $(uv)^{-1}=v^{-1}u^{-1}$ for all $u,v\in G(\mathbb{A})$, and the map $u\mapsto u^{-1}$ is continuous.
+A inversão inverte produtos: $(uv)^{-1}=v^{-1}u^{-1}$ para todos $u,v\in G(\mathbb{A})$, e a aplicação $u\mapsto u^{-1}$ é contínua.
 
-### Proof sketch
+### Esboço da demonstração
 
-For small $h$ the resolvent identity $(u+h)^{-1}-u^{-1}=-(u+h)^{-1}hu^{-1}$ shows that inversion is continuous at $u$.
+Para $h$ pequeno, a identidade da resolvente $(u+h)^{-1}-u^{-1}=-(u+h)^{-1}hu^{-1}$ mostra que a inversão é contínua em $u$.
 
-## Worked example
+## Exemplo resolvido
 
-In the algebra of $2\times2$ upper triangular matrices, $A=\begin{pmatrix}a&b\\0&d\end{pmatrix}$ is invertible exactly when $a\ne0$ and $d\ne0$, and then $A^{-1}=\begin{pmatrix}1/a&-b/(ad)\\0&1/d\end{pmatrix}$. With $a=7$, $b=168$ and $d=3$ the $(1,2)$ entry is $-168/(7\cdot3)=-8$. One verifies the formula by multiplying $A$ with the displayed inverse and checking that the off-diagonal entry is $a(-b/(ad))+bd^{-1}=0$.
+Na álgebra das matrizes triangulares superiores $2\times2$, $A=\begin{pmatrix}a&b\\0&d\end{pmatrix}$ é invertível exatamente quando $a\ne0$ e $d\ne0$, e então $A^{-1}=\begin{pmatrix}1/a&-b/(ad)\\0&1/d\end{pmatrix}$. Com $a=7$, $b=168$ e $d=3$, a entrada $(1,2)$ é $-168/(7\cdot3)=-8$. Verifica-se a fórmula multiplicando $A$ pela inversa exibida e conferindo que a entrada fora da diagonal é $a(-b/(ad))+bd^{-1}=0$.
 
-## Components and finite-dimensional dimensions
+## Componentes e dimensões em dimensão finita
 
-The units group is an open subset of the ambient algebra. For the full matrix algebra $M_n(\mathbb{R})$ the group $GL_n(\mathbb{R})$ has real dimension $n^2$, and a direct product of $k$ copies has dimension $kn^2$. With $k=3$ and $n=29$ this is $3\cdot29^2=2523$. Over $\mathbb{R}$ the group $GL_n(\mathbb{R})$ has two path components distinguished by the sign of the determinant; over $\mathbb{C}$ the group $GL_n(\mathbb{C})$ is connected and its real dimension is $2n^2$. The determinant sign shows that connectedness depends on the field and not only on the dimension. In general $G(\mathbb{A})$ need not be connected or closed: for $A=\begin{pmatrix}1/n&0\\0&1\end{pmatrix}$ each $A_n$ is invertible, yet $A_n$ converges in norm to a singular matrix as $n\to\infty$.
+O grupo das unidades é um subconjunto aberto da álgebra ambiente. Para a álgebra das matrizes completas $M_n(\mathbb{R})$, o grupo $GL_n(\mathbb{R})$ tem dimensão real $n^2$, e um produto direto de $k$ cópias tem dimensão $kn^2$. Com $k=3$ e $n=29$, isso é $3\cdot29^2=2523$. Sobre $\mathbb{R}$, o grupo $GL_n(\mathbb{R})$ tem duas componentes conexas por caminhos, distinguidas pelo sinal do determinante; sobre $\mathbb{C}$, o grupo $GL_n(\mathbb{C})$ é conexo e sua dimensão real é $2n^2$. O sinal do determinante mostra que a conexidade depende do corpo e não apenas da dimensão. Em geral, $G(\mathbb{A})$ não precisa ser conexo nem fechado: para $A=\begin{pmatrix}1/n&0\\0&1\end{pmatrix}$, cada $A_n$ é invertível, mas $A_n$ converge em norma para uma matriz singular quando $n\to\infty$.
 
-## Counterexample
+## Contraexemplo
 
-The group $G(\mathbb{R})=\mathbb{R}\setminus\{0\}$ in $M_1(\mathbb{R})=\mathbb{R}$ is disconnected: 1 cannot be joined to $-1$ by a continuous path avoiding 0. This shows $G(\mathbb{A})$ need not be connected. For non-invertibility, the sequence $A_n=\begin{pmatrix}1/n&0\\0&1\end{pmatrix}$ in $G(M_2(\mathbb{R}))$ converges to $\begin{pmatrix}0&0\\0&1\end{pmatrix}\notin G(M_2(\mathbb{R}))$, so $G(\mathbb{A})$ is open but not closed.
+O grupo $G(\mathbb{R})=\mathbb{R}\setminus\{0\}$ em $M_1(\mathbb{R})=\mathbb{R}$ é desconexo: 1 não pode ser ligado a $-1$ por um caminho contínuo que evite 0. Isso mostra que $G(\mathbb{A})$ não precisa ser conexo. Quanto à não invertibilidade, a sequência $A_n=\begin{pmatrix}1/n&0\\0&1\end{pmatrix}$ em $G(M_2(\mathbb{R}))$ converge para $\begin{pmatrix}0&0\\0&1\end{pmatrix}\notin G(M_2(\mathbb{R}))$, de modo que $G(\mathbb{A})$ é aberto, mas não fechado.
 
-### Common mistake
+### Erro comum
 
-Assuming that every nonzero element of a unital Banach algebra is invertible, or that the Neumann bound is exact. In $M_n$ singular matrices form a closed nowhere dense set, whereas in an infinite-dimensional Banach algebra the units group can still fail to be closed as the sequence above shows. Always check surjectivity of $u$ or a determinant criterion.
+Supor que todo elemento não nulo de uma álgebra de Banach com unidade é invertível, ou que a cota de Neumann é exata. Em $M_n$, as matrizes singulares formam um conjunto fechado e com interior vazio, enquanto em uma álgebra de Banach de dimensão infinita o grupo das unidades ainda pode deixar de ser fechado, como mostra a sequência acima. Verifique sempre a sobrejetividade de $u$ ou um critério de determinante.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Banach algebras and is used in Spectrum of an element and Resolvent set and resolvent. It also connects to the exponential map and topological groups.
+Esta aula se apoia em álgebras de Banach e é usada em Espectro de um elemento e Conjunto resolvente e resolvente. Ela também se conecta à aplicação exponencial e a grupos topológicos.

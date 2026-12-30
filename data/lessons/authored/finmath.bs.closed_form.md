@@ -1,39 +1,39 @@
-# Black-Scholes closed-form pricing formula
+# Fórmula de precificação em forma fechada de Black-Scholes
 
-The Black-Scholes formula solves the Black-Scholes PDE for European calls and puts on a non-dividend-paying stock. It expresses the option price in terms of the current stock price, strike, rate, volatility and time to expiry through the standard normal cumulative distribution function evaluated at d1 and d2.
+A fórmula de Black-Scholes resolve a EDP de Black-Scholes para opções de compra e de venda europeias sobre uma ação que não paga dividendos. Ela expressa o preço da opção em termos do preço atual da ação, do preço de exercício, da taxa, da volatilidade e do tempo até o vencimento, por meio da função de distribuição acumulada normal padrão avaliada em d1 e d2.
 
-## Black-Scholes closed-form pricing formula: definition and assumptions
+## Fórmula de precificação em forma fechada de Black-Scholes: definição e hipóteses
 
-Let $S>0$ be the current stock price, $K>0$ the strike, $r\in\mathbb{R}$ the continuously compounded risk-free rate, $\sigma>0$ the volatility and $T>0$ the time to expiry. Define
+Seja $S>0$ o preço atual da ação, $K>0$ o preço de exercício, $r\in\mathbb{R}$ a taxa livre de risco com capitalização contínua, $\sigma>0$ a volatilidade e $T>0$ o tempo até o vencimento. Defina
 $$d_1=\frac{\ln(S/K)+(r+\frac{1}{2}\sigma^2)T}{\sigma\sqrt{T}},\qquad d_2=d_1-\sigma\sqrt{T}.$$
-Let $N(x)$ be the standard normal cumulative distribution function. The Black-Scholes prices of a European call and put are
+Seja $N(x)$ a função de distribuição acumulada normal padrão. Os preços de Black-Scholes de uma opção de compra e de uma opção de venda europeias são
 $$C=SN(d_1)-Ke^{-rT}N(d_2),\qquad P=Ke^{-rT}N(-d_2)-SN(-d_1).$$
-Here $N(d_2)$ is the risk-neutral probability that the call finishes in the money and is not the call delta; the delta is $N(d_1)$. The formula assumes the stock follows geometric Brownian motion with constant $\sigma$ and $r$, pays no dividends, the option is European, markets are frictionless, trading is continuous, short selling is allowed and there are no jumps or transaction costs. At $T\to 0$ the price tends to the discounted intrinsic value or expiry payoff; as $\sigma\to 0$ the call tends to $e^{-rT}\max(S e^{rT}-K,0)$; deep in- or out-of-the-money limits are governed by $N(d_1)$ and $N(d_2)$ near zero or one. The put-call parity relation $C+K e^{-rT}=P+S$ holds identically for these formulas.
+Aqui $N(d_2)$ é a probabilidade neutra ao risco de que a opção de compra termine dentro do dinheiro e não é o delta da opção de compra; o delta é $N(d_1)$. A fórmula supõe que a ação segue um movimento browniano geométrico com $\sigma$ e $r$ constantes, não paga dividendos, a opção é europeia, os mercados são sem fricção, a negociação é contínua, a venda a descoberto é permitida e não há saltos nem custos de transação. Quando $T\to 0$, o preço tende ao valor intrínseco descontado ou ao pagamento no vencimento; quando $\sigma\to 0$, a opção de compra tende a $e^{-rT}\max(S e^{rT}-K,0)$; os limites de opção profundamente dentro ou fora do dinheiro são governados por $N(d_1)$ e $N(d_2)$ próximos de zero ou de um. A relação de paridade put-call $C+K e^{-rT}=P+S$ vale identicamente para essas fórmulas.
 
-## Black-Scholes closed-form pricing formula: derivation and core formulas
+## Fórmula de precificação em forma fechada de Black-Scholes: dedução e fórmulas centrais
 
-Under the risk-neutral measure the terminal price is $S_T=S\exp((r-\frac{1}{2}\sigma^2)T+\sigma\sqrt{T}Z)$ with $Z\sim\mathcal{N}(0,1)$. The call price is the discounted risk-neutral expectation
+Sob a medida neutra ao risco, o preço terminal é $S_T=S\exp((r-\frac{1}{2}\sigma^2)T+\sigma\sqrt{T}Z)$ com $Z\sim\mathcal{N}(0,1)$. O preço da opção de compra é a esperança neutra ao risco descontada
 $$C=e^{-rT}E^{\mathbb{Q}}[(S_T-K)^+]=e^{-rT}\int_{Z>z^*}(S e^{(r-\frac{1}{2}\sigma^2)T+\sigma\sqrt{T}z}-K)\phi(z)\,dz,$$
-where $z^*=(\ln(K/S)-(r-\frac{1}{2}\sigma^2)T)/(\sigma\sqrt{T})=-d_2$. Splitting the integral into the stock term and the strike term and completing squares in the exponential yields $SN(d_1)-Ke^{-rT}N(d_2)$, with the two normal integrals giving $N(d_2)$ and $N(d_1)$. Alternatively, changing variables $y=\ln S_t$ and $t\to T-t$ transforms the Black-Scholes PDE into the heat equation, whose fundamental solution is the normal density; integrating against the terminal payoff gives the same formula. The put formula follows either by repeating the expectation with $(K-S_T)^+$ or by substituting the call formula into put-call parity.
+onde $z^*=(\ln(K/S)-(r-\frac{1}{2}\sigma^2)T)/(\sigma\sqrt{T})=-d_2$. Separando a integral no termo da ação e no termo do preço de exercício e completando quadrados na exponencial, obtém-se $SN(d_1)-Ke^{-rT}N(d_2)$, com as duas integrais normais dando $N(d_2)$ e $N(d_1)$. Alternativamente, mudando as variáveis $y=\ln S_t$ e $t\to T-t$, transforma-se a EDP de Black-Scholes na equação do calor, cuja solução fundamental é a densidade normal; integrando contra o pagamento terminal, obtém-se a mesma fórmula. A fórmula da opção de venda decorre tanto repetindo a esperança com $(K-S_T)^+$ quanto substituindo a fórmula da opção de compra na paridade put-call.
 
-## Black-Scholes closed-form pricing formula: worked example and boundary cases
+## Fórmula de precificação em forma fechada de Black-Scholes: exemplo resolvido e casos-limite
 
-Take $S=100$, $K=100$, $r=5$ percent, $\sigma=20$ percent and $T=1$ year. Then
+Tome $S=100$, $K=100$, $r=5$ por cento, $\sigma=20$ por cento e $T=1$ ano. Então
 $$d_1=\frac{\ln(1)+(0.05+0.02)}{0.20}=0.35,\qquad d_2=0.35-0.20=0.15.$$
-Using standard normal values $N(0.35)\approx 0.6368$ and $N(0.15)\approx 0.5596$, the call price is
-$$C=100(0.6368)-100e^{-0.05}(0.5596)=10.45\text{ dollars}.$$
-The put price is
-$$P=100e^{-0.05}N(-0.15)-100N(-0.35)=5.57\text{ dollars},$$
-and parity checks: $C-P=10.45-5.57=4.88\approx S-Ke^{-rT}=100-95.12=4.88$. At the boundary $\sigma\to 0$ the call value approaches $\max(S-Ke^{-rT},0)$; at $T\to 0$ it approaches $\max(S-K,0)$; when $S\to\infty$ the call approaches $S-Ke^{-rT}$ and when $S\to 0$ it approaches zero.
+Usando os valores da normal padrão $N(0.35)\approx 0.6368$ e $N(0.15)\approx 0.5596$, o preço da opção de compra é
+$$C=100(0.6368)-100e^{-0.05}(0.5596)=10.45\text{ dólares}.$$
+O preço da opção de venda é
+$$P=100e^{-0.05}N(-0.15)-100N(-0.35)=5.57\text{ dólares},$$
+e a paridade se confirma: $C-P=10.45-5.57=4.88\approx S-Ke^{-rT}=100-95.12=4.88$. No limite $\sigma\to 0$, o valor da opção de compra se aproxima de $\max(S-Ke^{-rT},0)$; quando $T\to 0$, aproxima-se de $\max(S-K,0)$; quando $S\to\infty$, a opção de compra se aproxima de $S-Ke^{-rT}$ e, quando $S\to 0$, aproxima-se de zero.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that the Black-Scholes European put formula also gives the price of an American put is false. Consider a deep in-the-money American put with $K=110$, $S=100$, $r=5$ percent and small volatility. Immediate exercise pays 10 dollars whereas waiting discounts the strike payment and exposes the holder to the stock recovering; in a one-step comparison the American value can be strictly above the European value. Since the closed-form formula assumes European exercise and no early stopping, it can understate the American put. The example satisfies the European formula's own hypotheses while violating the European exercise restriction, which is exactly the hypothesis that fails for the American option.
+A afirmação de que a fórmula de Black-Scholes para a opção de venda europeia também fornece o preço de uma opção de venda americana é falsa. Considere uma opção de venda americana profundamente dentro do dinheiro com $K=110$, $S=100$, $r=5$ por cento e volatilidade pequena. O exercício imediato paga 10 dólares, enquanto esperar desconta o pagamento do preço de exercício e expõe o titular à recuperação da ação; em uma comparação de um passo, o valor americano pode ser estritamente maior que o valor europeu. Como a fórmula em forma fechada supõe exercício europeu e ausência de parada antecipada, ela pode subestimar a opção de venda americana. O exemplo satisfaz as próprias hipóteses da fórmula europeia, mas viola a restrição de exercício europeu, que é exatamente a hipótese que falha para a opção americana.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to interpret $N(d_2)$ as the option delta; the delta is $N(d_1)$ and $N(d_2)$ is the risk-neutral exercise probability. Other frequent errors are using time in days rather than years, dividing the rate by 252 or 365 when the formula expects a continuously compounded annual rate, using an annual discrete rate without converting $Ke^{-rT}$, or applying the formula to an American option or to a stock with dividends without replacing $S$ by $Se^{-qT}$ and adjusting the drift. Always verify put-call parity as an arithmetic check on the two prices.
+Um erro comum é interpretar $N(d_2)$ como o delta da opção; o delta é $N(d_1)$ e $N(d_2)$ é a probabilidade de exercício neutra ao risco. Outros erros frequentes são usar o tempo em dias em vez de anos, dividir a taxa por 252 ou 365 quando a fórmula espera uma taxa anual com capitalização contínua, usar uma taxa discreta anual sem converter $Ke^{-rT}$, ou aplicar a fórmula a uma opção americana ou a uma ação com dividendos sem substituir $S$ por $Se^{-qT}$ e ajustar o drift. Verifique sempre a paridade put-call como conferência aritmética dos dois preços.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson solves the Black-Scholes-Merton PDE and connects to risk-neutral valuation and put-call parity. It is the basis for the option Greeks, implied volatility, dividend and foreign-exchange variants, the Feynman-Kac representation, local volatility models and the multi-step binomial limit.
+Esta aula resolve a EDP de Black-Scholes-Merton e se conecta à avaliação neutra ao risco e à paridade put-call. Ela é a base para as gregas das opções, a volatilidade implícita, as variantes com dividendos e câmbio, a representação de Feynman-Kac, os modelos de volatilidade local e o limite binomial de múltiplos passos.

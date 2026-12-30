@@ -1,19 +1,19 @@
-# The Jones polynomial
+# O polinômio de Jones
 
-The Jones polynomial studies the Jones polynomial is a knot invariant defined by a skein relation. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O polinômio de Jones estuda o polinômio de Jones é um invariante de nós definido por uma relação de skein. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada movimento.
 
-## Value at one
+## Valor em um
 
-Value at one starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+O valor em um parte dos objetos que definem o conceito. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Skein exponent
+## Expoente de skein
 
-Skein exponent carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O expoente de skein realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Crossing change
+## Mudança de cruzamento
 
-Crossing change interprets the result and checks it against the definition. Compare with a second example and state what the answer means in the jones polynomial.
+A mudança de cruzamento interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e enuncie o que a resposta significa no polinômio de Jones.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

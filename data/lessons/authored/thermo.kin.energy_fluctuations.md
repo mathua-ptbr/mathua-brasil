@@ -1,52 +1,52 @@
-# Energy fluctuations and heat capacity in canonical ensembles
+# Flutuações de energia e capacidade térmica em ensembles canônicos
 
-In the canonical ensemble, energy is not fixed: random heat exchanges with the reservoir cause a system's instantaneous energy $E$ to fluctuate continuously around its mean $\langle E \rangle = U$. A remarkable theorem links the size of those microscopic fluctuations directly to a macroscopic response function — heat capacity $C_V$. For macroscopic bodies, relative fluctuations shrink as $1/\sqrt{N} \sim 10^{-12}$, proving why the canonical and microcanonical ensembles give identical thermodynamics.
+No ensemble canônico, a energia não é fixa: trocas aleatórias de calor com o reservatório fazem a energia instantânea $E$ de um sistema flutuar continuamente em torno de sua média $\langle E \rangle = U$. Um teorema notável relaciona o tamanho dessas flutuações microscópicas diretamente a uma função de resposta macroscópica — a capacidade térmica $C_V$. Para corpos macroscópicos, as flutuações relativas diminuem como $1/\sqrt{N} \sim 10^{-12}$, o que prova por que os ensembles canônico e microcanônico fornecem a mesma termodinâmica.
 
-## Energy variance and heat capacity relation
+## Relação entre variância da energia e capacidade térmica
 
-Taking the second derivative of $\ln Z$ with respect to $\beta = 1/(k_B T)$ yields the exact variance of energy:
+Tomando a segunda derivada de $\ln Z$ em relação a $\beta = 1/(k_B T)$ obtém-se a variância exata da energia:
 $$\sigma_E^2 = \langle E^2 \rangle - \langle E \rangle^2 = \left(\frac{\partial^2 \ln Z}{\partial \beta^2}\right)_V = -\left(\frac{\partial U}{\partial \beta}\right)_V = k_B T^2 C_V.$$
-Because variance is strictly non-negative, this identity proves microscopically that $C_V \ge 0$ for every canonical system.
+Como a variância é estritamente não negativa, essa identidade prova microscopicamente que $C_V \ge 0$ para todo sistema canônico.
 
-## Relative energy fluctuation scaling 1/sqrt(N)
+## Escala da flutuação relativa de energia 1/sqrt(N)
 
-Because both $U \propto N$ and $C_V \propto N$ are extensive, the root-mean-square energy fluctuation scales as $\sigma_E \propto \sqrt{N}$, so the **relative fluctuation** vanishes as $N \to \infty$:
+Como tanto $U \propto N$ quanto $C_V \propto N$ são extensivos, a flutuação quadrática média da energia escala como $\sigma_E \propto \sqrt{N}$, de modo que a **flutuação relativa** tende a zero quando $N \to \infty$:
 $$\frac{\sigma_E}{U} = \frac{\sqrt{k_B T^2 C_V}}{U} \propto \frac{1}{\sqrt{N}}.$$
-For a monatomic ideal gas ($U = \frac{3}{2}Nk_B T$, $C_V = \frac{3}{2}Nk_B$), $\sigma_E / U = \sqrt{2/(3N)}$.
+Para um gás ideal monoatômico ($U = \frac{3}{2}Nk_B T$, $C_V = \frac{3}{2}Nk_B$), $\sigma_E / U = \sqrt{2/(3N)}$.
 
-## Discrete two-level energy variance and susceptibility
+## Variância de energia em sistema discreto de dois níveis e suscetibilidade
 
-For a two-level system ($E \in \{0, \Delta\}$) with probabilities $P_0$ and $P_1 = 1 - P_0$, Bernoulli variance gives $\sigma_E^2 = \Delta^2 P_0 P_1$. Dividing by $k_B T^2$ yields the **Schottky heat capacity**:
+Para um sistema de dois níveis ($E \in \{0, \Delta\}$) com probabilidades $P_0$ e $P_1 = 1 - P_0$, a variância de Bernoulli fornece $\sigma_E^2 = \Delta^2 P_0 P_1$. Dividindo por $k_B T^2$ obtém-se a **capacidade térmica de Schottky**:
 $$C_V = k_B (\beta \Delta)^2 \frac{e^{\beta \Delta}}{(e^{\beta \Delta} + 1)^2},$$
-which peaks near $k_B T \approx 0.42\Delta$ and vanishes at both $T \to 0$ and $T \to \infty$.
+que atinge um pico próximo de $k_B T \approx 0,42\Delta$ e se anula tanto em $T \to 0$ quanto em $T \to \infty$.
 
-## Definition
+## Definição
 
-**Energy variance** $\sigma_E^2 = \langle (E - U)^2 \rangle$ has SI unit $\text{J}^2$, **standard deviation** $\sigma_E$ has unit $\text{J}$, **constant-volume heat capacity** $C_V = (\partial U/\partial T)_V$ has unit $\text{J/K}$ and **relative fluctuation** $\sigma_E / U$ is dimensionless.
+A **variância da energia** $\sigma_E^2 = \langle (E - U)^2 \rangle$ tem unidade SI $\text{J}^2$, o **desvio padrão** $\sigma_E$ tem unidade $\text{J}$, a **capacidade térmica a volume constante** $C_V = (\partial U/\partial T)_V$ tem unidade $\text{J/K}$ e a **flutuação relativa** $\sigma_E / U$ é adimensional.
 
-## Derivation
+## Dedução
 
-Start from $U = -\partial(\ln Z)/\partial\beta = \frac{1}{Z}\sum_i E_i e^{-\beta E_i}$ and differentiate once more with respect to $\beta$:
+Parta de $U = -\partial(\ln Z)/\partial\beta = \frac{1}{Z}\sum_i E_i e^{-\beta E_i}$ e derive mais uma vez em relação a $\beta$:
 $$-\frac{\partial U}{\partial \beta} = \frac{1}{Z}\sum_i E_i^2 e^{-\beta E_i} - \left(\frac{1}{Z}\sum_i E_i e^{-\beta E_i}\right)^2 = \langle E^2 \rangle - \langle E \rangle^2 = \sigma_E^2.$$
-Using the chain rule $\frac{\partial}{\partial \beta} = \frac{dT}{d\beta}\frac{\partial}{\partial T} = -k_B T^2 \frac{\partial}{\partial T}$ converts $-\partial U/\partial\beta$ into $k_B T^2 (\partial U/\partial T)_V = k_B T^2 C_V$, proving $\sigma_E^2 = k_B T^2 C_V$.
+Usando a regra da cadeia $\frac{\partial}{\partial \beta} = \frac{dT}{d\beta}\frac{\partial}{\partial T} = -k_B T^2 \frac{\partial}{\partial T}$, converte-se $-\partial U/\partial\beta$ em $k_B T^2 (\partial U/\partial T)_V = k_B T^2 C_V$, provando que $\sigma_E^2 = k_B T^2 C_V$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a tiny cluster of $N = 600$ monatomic ideal-gas atoms ($C_V = \frac{3}{2}Nk_B$, $U = \frac{3}{2}Nk_B T$) in thermal contact with a bath at $T = 300\text{ K}$. Find the relative energy fluctuation $\sigma_E / U$ and the ratio $\sigma_E / (k_B T)$.
+Considere um pequeno aglomerado de $N = 600$ átomos de gás ideal monoatômico ($C_V = \frac{3}{2}Nk_B$, $U = \frac{3}{2}Nk_B T$) em contato térmico com um banho a $T = 300\text{ K}$. Encontre a flutuação relativa de energia $\sigma_E / U$ e a razão $\sigma_E / (k_B T)$.
 
-Substitute $C_V = \frac{3}{2}Nk_B = 900\,k_B$ and $U = 900\,k_B T$:
-$$\frac{\sigma_E}{k_B T} = \sqrt{\frac{C_V}{k_B}} = \sqrt{900} = 30.0,$$
-$$\frac{\sigma_E}{U} = \sqrt{\frac{2}{3N}} = \sqrt{\frac{2}{1800}} = \sqrt{\frac{1}{900}} = \frac{1}{30} \approx 0.0333\text{ (3.33\%)}.$$
-Dimensional check: $\sqrt{k_B T^2 (k_B)} / (k_B T) = 1$, dimensionless. For $N = 6 \times 10^{23}$ atoms, this drops to $1.05 \times 10^{-12}$.
+Substitua $C_V = \frac{3}{2}Nk_B = 900\,k_B$ e $U = 900\,k_B T$:
+$$\frac{\sigma_E}{k_B T} = \sqrt{\frac{C_V}{k_B}} = \sqrt{900} = 30,0,$$
+$$\frac{\sigma_E}{U} = \sqrt{\frac{2}{3N}} = \sqrt{\frac{2}{1800}} = \sqrt{\frac{1}{900}} = \frac{1}{30} \approx 0,0333\text{ (3,33\%)}.$$
+Verificação dimensional: $\sqrt{k_B T^2 (k_B)} / (k_B T) = 1$, adimensional. Para $N = 6 \times 10^{23}$ átomos, isso cai para $1,05 \times 10^{-12}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-As $N \to \infty$ (thermodynamic limit), $\sigma_E/U \to 0$ except right at a second-order critical point where $C_V$ diverges faster than $N$. As $T \to 0$, $C_V \to 0$ by the third law so $\sigma_E \to 0$ faster than $T$. In the canonical ensemble $C_V$ can never be negative, unlike isolated self-gravitating microcanonical clusters.
+Quando $N \to \infty$ (limite termodinâmico), $\sigma_E/U \to 0$, exceto exatamente em um ponto crítico de segunda ordem, onde $C_V$ diverge mais rápido que $N$. Quando $T \to 0$, $C_V \to 0$ pela terceira lei, de modo que $\sigma_E \to 0$ mais rápido que $T$. No ensemble canônico, $C_V$ nunca pode ser negativa, ao contrário de aglomerados microcanônicos isolados com autogravitação.
 
-### Common mistake
+### Erro comum
 
-Computing $\sigma_E = k_B T^2 C_V$ without taking the square root confuses energy *variance* ($\text{J}^2$) with energy *standard deviation* ($\text{J}$). Always check dimensions: $k_B T^2 C_V$ has units $(\text{J/K})\cdot\text{K}^2\cdot(\text{J/K}) = \text{J}^2$.
+Calcular $\sigma_E = k_B T^2 C_V$ sem extrair a raiz quadrada confunde a *variância* da energia ($\text{J}^2$) com o *desvio padrão* da energia ($\text{J}$). Verifique sempre as dimensões: $k_B T^2 C_V$ tem unidades $(\text{J/K})\cdot\text{K}^2\cdot(\text{J/K}) = \text{J}^2$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Canonical partition function and free energy and Variance.
+Esta aula se baseia em Função de partição canônica e energia livre e em Variância.

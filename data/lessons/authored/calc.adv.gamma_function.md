@@ -1,23 +1,23 @@
-# The gamma function and its integral
+# A função gama e sua integral
 
-The gamma function extends the factorial to non-integer arguments through an integral that converges for positive real part.
+A função gama estende o fatorial a argumentos não inteiros por meio de uma integral que converge para parte real positiva.
 
-## The integral definition
+## A definição por integral
 
-The definition is the integral from 0 to infinity of \(t^{z-1}e^{-t}\). The exponential makes the upper end converge. The power makes the lower end converge when the real part of \(z\) is positive.
+A definição é a integral de 0 a infinito de \(t^{z-1}e^{-t}\). A exponencial faz o extremo superior convergir. A potência faz o extremo inferior convergir quando a parte real de \(z\) é positiva.
 
-At \(z=4\) the integrand is \(t^{3}e^{-t}\), whose integral is 6. That matches the factorial of 3.
+Em \(z=4\) o integrando é \(t^{3}e^{-t}\), cuja integral é 6. Isso corresponde ao fatorial de 3.
 
-## The functional equation
+## A equação funcional
 
-Integrating by parts gives \(\Gamma(z+1)=z\Gamma(z)\). The boundary terms vanish at both ends. What remains is the recursion.
+Integrando por partes, obtém-se \(\Gamma(z+1)=z\Gamma(z)\). Os termos de fronteira se anulam em ambos os extremos. O que resta é a recorrência.
 
-With \(\Gamma(1)=1\) the equation gives the factorial at every positive integer, so \(\Gamma(5)=24\). It also continues the function to the left of the origin, where poles appear at the nonpositive integers.
+Com \(\Gamma(1)=1\) a equação fornece o fatorial em todo inteiro positivo, de modo que \(\Gamma(5)=24\). Ela também estende a função para a esquerda da origem, onde aparecem polos nos inteiros não positivos.
 
-## Values at half-integers
+## Valores em semi-inteiros
 
-The value at one half is \(\sqrt{\pi}\), about 1.7725. The equation then gives \(\Gamma(3/2)=\sqrt{\pi}/2\), about 0.8862. It also gives \(\Gamma(5/2)=3\sqrt{\pi}/4\), about 1.3293.
+O valor em um meio é \(\sqrt{\pi}\), aproximadamente 1,7725. A equação então fornece \(\Gamma(3/2)=\sqrt{\pi}/2\), aproximadamente 0,8862. Ela também fornece \(\Gamma(5/2)=3\sqrt{\pi}/4\), aproximadamente 1,3293.
 
-Each step multiplies by the previous half-integer. The pattern is a product of odd numbers over a power of 2, times \(\sqrt{\pi}\).
+Cada passo multiplica pelo semi-inteiro anterior. O padrão é um produto de números ímpares sobre uma potência de 2, vezes \(\sqrt{\pi}\).
 
-The gamma function is the continuous version of the factorial. Its half-integer values appear in the volumes of spheres and in the beta integral.
+A função gama é a versão contínua do fatorial. Seus valores em semi-inteiros aparecem nos volumes de esferas e na integral beta.

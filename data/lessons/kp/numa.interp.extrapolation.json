@@ -1,29 +1,29 @@
 [
   {
-    "label": "Beyond the data",
-    "section": "Beyond the data",
+    "label": "Além dos dados",
+    "section": "Além dos dados",
     "subgoals": [
-      "Place the query outside the data",
-      "Note the unconstrained shape",
-      "Read the growing node product"
+      "Coloque o ponto de consulta fora dos dados",
+      "Observe a forma não restringida",
+      "Leia o produto dos nós em crescimento"
     ]
   },
   {
-    "label": "Worked: the growing error bound",
-    "section": "Worked: the growing error bound",
+    "label": "Resolvido: o limite de erro crescente",
+    "section": "Resolvido: a cota de erro crescente",
     "subgoals": [
-      "Fit inside the interval",
-      "Extend the query point",
-      "Watch the error bound grow"
+      "Ajuste dentro do intervalo",
+      "Estenda o ponto de consulta",
+      "Observe o limite de erro crescer"
     ]
   },
   {
-    "label": "The careful exceptions",
-    "section": "The careful exceptions",
+    "label": "As exceções cuidadosas",
+    "section": "As exceções cuidadosas",
     "subgoals": [
-      "Distinguish sequence extrapolation",
-      "Require a constraining model",
-      "Widen the reported uncertainty"
+      "Distinga a extrapolação de sequências",
+      "Exija um modelo restritivo",
+      "Amplie a incerteza reportada"
     ]
   }
 ]

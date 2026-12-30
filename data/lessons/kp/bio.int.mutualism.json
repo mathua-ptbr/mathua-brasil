@@ -1,29 +1,29 @@
 [
   {
-    "label": "Facultative mutualism equations",
-    "section": "Facultative mutualism equations",
+    "label": "Equações do mutualismo facultativo",
+    "section": "Equações do mutualismo facultativo",
     "subgoals": [
-      "Write the facultative mutualism equations and per-capita growth rates",
-      "Show that each species persists alone when its partner is zero",
-      "Sketch the upward-sloping zero-growth isoclines"
+      "Escrever as equações do mutualismo facultativo e as taxas de crescimento per capita",
+      "Mostrar que cada espécie persiste sozinha quando sua parceira é zero",
+      "Esboçar as isoclinas de crescimento zero com inclinação positiva"
     ]
   },
   {
-    "label": "Coexistence and runaway conditions",
-    "section": "Coexistence and runaway conditions",
+    "label": "Condições de coexistência e de fuga",
+    "section": "Condições de coexistência e de crescimento descontrolado",
     "subgoals": [
-      "Solve the mutualism isoclines for coexistence N1* and N2*",
-      "Derive the runaway threshold beta12 beta21=1",
-      "Explain why nonlinear saturation is needed beyond the threshold"
+      "Resolver as isoclinas do mutualismo para a coexistência N1* e N2*",
+      "Deduzir o limiar de fuga beta12 beta21=1",
+      "Explicar por que a saturação não linear é necessária além do limiar"
     ]
   },
   {
-    "label": "Obligate mutualism and Allee thresholds",
-    "section": "Obligate mutualism and Allee thresholds",
+    "label": "Mutualismo obrigatório e limiares de Allee",
+    "section": "Mutualismo obrigatório e limiares de Allee",
     "subgoals": [
-      "Write an obligate mutualism model with negative single-species growth",
-      "Find the partner density threshold a1/beta12 needed for positive growth",
-      "Explain why obligate mutualisms can have a joint Allee threshold"
+      "Escrever um modelo de mutualismo obrigatório com crescimento negativo de cada espécie isolada",
+      "Encontrar o limiar de densidade da parceira a1/beta12 necessário para o crescimento positivo",
+      "Explicar por que mutualismos obrigatórios podem ter um limiar de Allee conjunto"
     ]
   }
 ]

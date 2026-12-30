@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Basic Iteration",
-    "section": "The Basic Iteration",
+    "label": "A Iteração Básica",
+    "section": "A Iteração Básica",
     "subgoals": [
-      "Explain the idea behind the basic iteration.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da iteração básica.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e precisão."
     ]
   },
   {
-    "label": "Shifts",
-    "section": "Shifts",
+    "label": "Deslocamentos",
+    "section": "Deslocamentos",
     "subgoals": [
-      "Explain the idea behind shifts.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás dos deslocamentos.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e precisão."
     ]
   },
   {
-    "label": "Reading Eigenvalues",
-    "section": "Reading Eigenvalues",
+    "label": "Leitura dos Autovalores",
+    "section": "Leitura dos Autovalores",
     "subgoals": [
-      "Explain the idea behind reading eigenvalues.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da leitura dos autovalores.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e precisão."
     ]
   }
 ]

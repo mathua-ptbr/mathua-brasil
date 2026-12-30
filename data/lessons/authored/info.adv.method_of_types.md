@@ -1,45 +1,45 @@
-# Method of types and empirical distributions
+# Método dos tipos e distribuições empíricas
 
-The method of types groups sequences by their empirical symbol frequencies. Although each type class has exponential size, there are only polynomially many types, which turns probability calculations into optimization over empirical distributions.
+O método dos tipos agrupa sequências por suas frequências empíricas de símbolos. Embora cada classe de tipo tenha tamanho exponencial, há apenas um número polinomial de tipos, o que transforma cálculos de probabilidade em otimização sobre distribuições empíricas.
 
-## Types and type classes
+## Tipos e classes de tipo
 
-For a sequence $x^n=(x_1,\dots,x_n)$ over an alphabet $\mathcal X$ the type $P_{x^n}$ is the empirical distribution $P_{x^n}(a)=\frac1n N(a\mid x^n)$ where $N(a\mid x^n)$ counts occurrences of $a$. The type class $T(P)$ is the set of all sequences with empirical distribution $P$. For a type with counts $n_a=nP(a)$ the multinomial count formula gives
+Para uma sequência $x^n=(x_1,\dots,x_n)$ sobre um alfabeto $\mathcal X$, o tipo $P_{x^n}$ é a distribuição empírica $P_{x^n}(a)=\frac1n N(a\mid x^n)$, em que $N(a\mid x^n)$ conta as ocorrências de $a$. A classe de tipo $T(P)$ é o conjunto de todas as sequências com distribuição empírica $P$. Para um tipo com contagens $n_a=nP(a)$, a fórmula da contagem multinomial fornece
 $$|T(P)|=\frac{n!}{\prod_{a\in\mathcal X} n_a!}.$$
-For a binary alphabet with $nP(1)=k$ this is the binomial coefficient $\binom nk$. All sequences in the same type class share the empirical entropy $H(P)$.
+Para um alfabeto binário com $nP(1)=k$, isso é o coeficiente binomial $\binom nk$. Todas as sequências na mesma classe de tipo compartilham a entropia empírica $H(P)$.
 
-## Number of types and size of type classes
+## Número de tipos e tamanho das classes de tipo
 
-The number of distinct types of length $n$ over an alphabet of size $m$ equals the number of weak compositions of $n$ into $m$ parts:
+O número de tipos distintos de comprimento $n$ sobre um alfabeto de tamanho $m$ é igual ao número de composições fracas de $n$ em $m$ partes:
 $$\left|\mathcal P_n\right|=\binom{n+m-1}{m-1}\le (n+1)^m.$$
-This count grows polynomially in $n$ while the total number of sequences $m^n$ grows exponentially. The size of a type class satisfies the exponential bounds
+Essa contagem cresce polinomialmente em $n$, enquanto o número total de sequências $m^n$ cresce exponencialmente. O tamanho de uma classe de tipo satisfaz as cotas exponenciais
 $$(n+1)^{-m}2^{nH(P)}\le |T(P)|\le 2^{nH(P)}$$
-up to the exact multinomial formula. The polynomial factor is negligible in the exponent for large $n$.
+a menos da fórmula multinomial exata. O fator polinomial é desprezível no expoente para $n$ grande.
 
-## Probability of a type class
+## Probabilidade de uma classe de tipo
 
-Under an i.i.d. source $Q$ the probability of a sequence $x^n$ depends only on its type: $Q^n(x^n)=\prod_a Q(a)^{nP(a)}$. Therefore the probability of the entire type class is
+Sob uma fonte i.i.d. $Q$, a probabilidade de uma sequência $x^n$ depende apenas de seu tipo: $Q^n(x^n)=\prod_a Q(a)^{nP(a)}$. Portanto, a probabilidade de toda a classe de tipo é
 $$Q^n(T(P))=|T(P)|\,2^{-n\left(H(P)+D(P\Vert Q)\right)}$$
-which is of order $2^{-nD(P\Vert Q)}$ up to the same polynomial factor. Maximizing probability over types corresponds to minimizing $D(P\Vert Q)$ over the allowed set of empirical distributions, which is exactly the optimization in Sanov's theorem.
+que é da ordem de $2^{-nD(P\Vert Q)}$ a menos do mesmo fator polinomial. Maximizar a probabilidade sobre os tipos corresponde a minimizar $D(P\Vert Q)$ sobre o conjunto permitido de distribuições empíricas, que é exatamente a otimização no teorema de Sanov.
 
-## Derivation
+## Dedução
 
-For a type $P$ with counts $n_a=nP(a)$ the multinomial count gives $|T(P)|=n!/\prod_a n_a!$, while the number of types satisfies $|\mathcal P_n|=\binom{n+m-1}{m-1}\le (n+1)^m$. Stirling bounds yield $(n+1)^{-m}2^{nH(P)}\le |T(P)|\le 2^{nH(P)}$. Under an iid source $Q$ each sequence of type $P$ has probability $2^{-n(H(P)+D(P\Vert Q))}$, so multiplying by the class size gives $Q^n(T(P))$ of order $2^{-nD(P\Vert Q)}$ up to the polynomial factor.
+Para um tipo $P$ com contagens $n_a=nP(a)$, a contagem multinomial fornece $|T(P)|=n!/\prod_a n_a!$, enquanto o número de tipos satisfaz $|\mathcal P_n|=\binom{n+m-1}{m-1}\le (n+1)^m$. As cotas de Stirling fornecem $(n+1)^{-m}2^{nH(P)}\le |T(P)|\le 2^{nH(P)}$. Sob uma fonte i.i.d. $Q$, cada sequência de tipo $P$ tem probabilidade $2^{-n(H(P)+D(P\Vert Q))}$, de modo que multiplicar pelo tamanho da classe fornece $Q^n(T(P))$ da ordem de $2^{-nD(P\Vert Q)}$ a menos do fator polinomial.
 
-## Worked example
+## Exemplo resolvido
 
-Take binary sequences of length $n=8$ with $k=2$ ones. The type class has size
+Considere sequências binárias de comprimento $n=8$ com $k=2$ uns. A classe de tipo tem tamanho
 $$\binom82=\frac{8!}{2!\,6!}=28.$$
-Under a fair coin the probability of this type class is $28/2^8=28/256=0.109375$. The number of distinct binary types of length 8 is $n+1=9$, matching the general formula $\binom{n+2-1}{2-1}=\binom91=9$. For a ternary alphabet with $n=5$ the number of types is $\binom{5+3-1}{3-1}=\binom72=21$. The exponential entropy term for the binary type is $2^{n h_2(1/4)}=2^{8\cdot0.811278}=2^{6.490225}\approx 89.9$, which overestimates the true type-class size 28 by a polynomial factor.
+Sob uma moeda honesta, a probabilidade dessa classe de tipo é $28/2^8=28/256=0,109375$. O número de tipos binários distintos de comprimento 8 é $n+1=9$, o que confere com a fórmula geral $\binom{n+2-1}{2-1}=\binom91=9$. Para um alfabeto ternário com $n=5$, o número de tipos é $\binom{5+3-1}{3-1}=\binom72=21$. O termo exponencial de entropia para o tipo binário é $2^{n h_2(1/4)}=2^{8\cdot0,811278}=2^{6,490225}\approx 89,9$, o que superestima o tamanho real da classe de tipo 28 por um fator polinomial.
 
-## Counterexample
+## Contraexemplo
 
-The exponential relation $|T(P)|=2^{nH(P)}$ is not exact. At $n=8$ and $k=2$ the exact binomial size is 28 while $2^{n h_2(1/4)}\approx 89.9$, a factor of about 3.2. The discrepancy comes from the factorial polynomial prefactor. Treating the size as exactly $2^{nH(P)}$ gives wrong finite-length counts even though it is correct in the exponent as $n\to\infty$.
+A relação exponencial $|T(P)|=2^{nH(P)}$ não é exata. Para $n=8$ e $k=2$, o tamanho binomial exato é 28, enquanto $2^{n h_2(1/4)}\approx 89,9$, um fator de cerca de 3,2. A discrepância vem do prefator polinomial fatorial. Tratar o tamanho como exatamente $2^{nH(P)}$ fornece contagens incorretas para comprimento finito, ainda que esteja correto no expoente quando $n\to\infty$.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse the number of types with the number of sequences or to omit the multinomial coefficient when summing type-class probabilities. Another error is to use the type-class exponent $2^{nH(P)}$ to compute exact probabilities at small $n$ without the polynomial prefix factor.
+Um erro comum é confundir o número de tipos com o número de sequências ou omitir o coeficiente multinomial ao somar as probabilidades das classes de tipo. Outro erro é usar o expoente da classe de tipo $2^{nH(P)}$ para calcular probabilidades exatas em $n$ pequeno sem o fator de prefixo polinomial.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on combinatorics and typical sets and leads to Sanov's theorem, universal coding and universal hypothesis testing.
+Esta lição se baseia em combinatória e conjuntos típicos e leva ao teorema de Sanov, à codificação universal e ao teste de hipóteses universal.

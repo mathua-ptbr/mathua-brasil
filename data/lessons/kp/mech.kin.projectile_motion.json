@@ -1,29 +1,29 @@
 [
   {
-    "label": "Independent horizontal and vertical components",
-    "section": "Independent horizontal and vertical components",
+    "label": "Componentes horizontal e vertical independentes",
+    "section": "Componentes horizontal e vertical independentes",
     "subgoals": [
-      "Decompose initial launch velocity into horizontal and vertical components",
-      "Compute projectile coordinates x(t) and y(t) at a specified flight time",
-      "Evaluate velocity components and speed at any instant including the apex"
+      "Decompor a velocidade inicial de lançamento em componentes horizontal e vertical",
+      "Calcular as coordenadas x(t) e y(t) do projétil em um instante de voo especificado",
+      "Calcular as componentes da velocidade e o módulo da velocidade em qualquer instante, inclusive no vértice"
     ]
   },
   {
-    "label": "Flight time, apex height and horizontal range",
-    "section": "Flight time, apex height and horizontal range",
+    "label": "Tempo de voo, altura do vértice e alcance horizontal",
+    "section": "Tempo de voo, altura do ápice e alcance horizontal",
     "subgoals": [
-      "Calculate time to apex and maximum height from vertical launch velocity and g",
-      "Compute total flight time and level-ground range from launch parameters",
-      "Solve for landing distance from an elevated horizontal or angled launch"
+      "Calcular o tempo até o vértice e a altura máxima a partir da velocidade vertical de lançamento e de g",
+      "Calcular o tempo total de voo e o alcance em terreno plano a partir dos parâmetros de lançamento",
+      "Determinar a distância de aterrissagem em um lançamento horizontal ou inclinado a partir de uma altura"
     ]
   },
   {
-    "label": "Parabolic trajectory equation",
-    "section": "Parabolic trajectory equation",
+    "label": "Equação da trajetória parabólica",
+    "section": "Equação da trajetória parabólica",
     "subgoals": [
-      "Eliminate time to determine vertical height y at a given horizontal distance x",
-      "Verify whether a projectile clears an obstacle at a specified horizontal position",
-      "Relate complementary launch angles to identical level-ground ranges"
+      "Eliminar o tempo para determinar a altura vertical y em uma distância horizontal x dada",
+      "Verificar se um projétil ultrapassa um obstáculo em uma posição horizontal especificada",
+      "Relacionar ângulos de lançamento complementares a alcances idênticos em terreno plano"
     ]
   }
 ]

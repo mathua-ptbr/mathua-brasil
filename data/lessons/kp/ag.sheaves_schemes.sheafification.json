@@ -1,29 +1,29 @@
 [
   {
-    "label": "Universal property and plus construction",
-    "section": "Definitions and hypotheses",
+    "label": "Propriedade universal e construção plus",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "State the left adjoint universal property of sheafification",
-      "Describe the plus construction using locally represented germ families",
-      "Identify when a presheaf is already a sheaf"
+      "Enunciar a propriedade universal do adjunto à esquerda da sheafificação",
+      "Descrever a construção plus usando famílias de germes localmente representadas",
+      "Identificar quando um pré-feixe já é um feixe"
     ]
   },
   {
-    "label": "Stalk preservation and exactness of sheafification",
-    "section": "Theorem and proof",
+    "label": "Preservação de talos e exatidão da sheafificação",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove sheafification preserves stalks",
-      "Show presheaves with isomorphic stalks have isomorphic sheafifications",
-      "Check exactness on finite limits and colimits"
+      "Provar que a sheafificação preserva talos",
+      "Mostrar que pré-feixes com talos isomorfos têm sheafificações isomorfas",
+      "Verificar a exatidão em limites e colimites finitos"
     ]
   },
   {
-    "label": "Constant presheaf sheafification and global section change",
-    "section": "Worked example and failure modes",
+    "label": "Sheafificação do pré-feixe constante e mudança de seções globais",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the sheafification of a constant presheaf on two discrete points",
-      "Compare global section counts before and after sheafification",
-      "Explain why stalks remain unchanged although sections can be added"
+      "Calcular a sheafificação de um pré-feixe constante em dois pontos discretos",
+      "Comparar as contagens de seções globais antes e depois da sheafificação",
+      "Explicar por que os talos permanecem inalterados embora seções possam ser adicionadas"
     ]
   }
 ]

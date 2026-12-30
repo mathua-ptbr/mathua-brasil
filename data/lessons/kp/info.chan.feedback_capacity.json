@@ -1,29 +1,29 @@
 [
   {
-    "label": "Feedback model and memoryless invariance",
-    "section": "Feedback model and memoryless invariance",
+    "label": "Modelo de realimentação e invariância sem memória",
+    "section": "Modelo de realimentação e invariância sem memória",
     "subgoals": [
-      "State the definition and hypotheses for Feedback model and memoryless invariance",
-      "Work through the derivation or bound in Feedback model and memoryless invariance",
-      "Apply Feedback model and memoryless invariance to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do modelo de realimentação e invariância sem memória",
+      "Desenvolver a dedução ou o limitante no modelo de realimentação e invariância sem memória",
+      "Aplicar o modelo de realimentação e invariância sem memória a uma instância finita concreta"
     ]
   },
   {
-    "label": "Feedback cannot increase DMC capacity",
-    "section": "Feedback cannot increase DMC capacity",
+    "label": "A realimentação não pode aumentar a capacidade de um canal discreto sem memória",
+    "section": "A realimentação não pode aumentar a capacidade de um CDSM",
     "subgoals": [
-      "State the definition and hypotheses for Feedback cannot increase DMC capacity",
-      "Work through the derivation or bound in Feedback cannot increase DMC capacity",
-      "Apply Feedback cannot increase DMC capacity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de que a realimentação não pode aumentar a capacidade de um canal discreto sem memória",
+      "Desenvolver a dedução ou o limitante de que a realimentação não pode aumentar a capacidade de um canal discreto sem memória",
+      "Aplicar o resultado de que a realimentação não pode aumentar a capacidade de um canal discreto sem memória a uma instância finita concreta"
     ]
   },
   {
-    "label": "Feedback benefits in erasure channels",
-    "section": "Feedback benefits in erasure channels",
+    "label": "Benefícios da realimentação em canais com apagamento",
+    "section": "Benefícios da realimentação em canais com apagamento",
     "subgoals": [
-      "State the definition and hypotheses for Feedback benefits in erasure channels",
-      "Work through the derivation or bound in Feedback benefits in erasure channels",
-      "Apply Feedback benefits in erasure channels to a concrete finite instance"
+      "Enunciar a definição e as hipóteses dos benefícios da realimentação em canais com apagamento",
+      "Desenvolver a dedução ou o limitante dos benefícios da realimentação em canais com apagamento",
+      "Aplicar os benefícios da realimentação em canais com apagamento a uma instância finita concreta"
     ]
   }
 ]

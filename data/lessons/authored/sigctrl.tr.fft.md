@@ -1,39 +1,39 @@
-# Cooley-Tukey fast Fourier transform complexity
+# Complexidade da transformada rápida de Fourier de Cooley-Tukey
 
-The Cooley-Tukey fast Fourier transform computes a discrete Fourier transform recursively by splitting even and odd indices. For power-of-two lengths it reduces the operation count from quadratic to $N\log_2 N$ by reusing intermediate results across stages. Counting butterflies, complex multiplications and complex additions verifies both complexity claims and implementation budgets.
+A transformada rápida de Fourier de Cooley-Tukey calcula uma transformada discreta de Fourier recursivamente, separando os índices pares e ímpares. Para comprimentos que são potências de dois, ela reduz a contagem de operações de quadrática para $N\log_2 N$, reutilizando resultados intermediários entre estágios. Contar borboletas, multiplicações complexas e adições complexas verifica tanto as afirmações de complexidade quanto os orçamentos de implementação.
 
-## Definition
+## Definição
 
-A radix-2 decimation-in-time FFT of length $N=2^m$ arranges the computation in $m=\log_2 N$ stages. Each stage performs $N/2$ butterflies, and the total number of radix-2 butterflies is $(N/2)\log_2 N$. Each butterfly pairs two values with a complex twiddle factor and requires one complex multiplication and two complex additions in the standard cost model. The direct DFT requires $N^2$ complex multiplications, while the FFT requires $(N/2)\log_2 N$ complex multiplications and $N\log_2 N$ complex additions.
+Uma FFT radix-2 de decimação no tempo de comprimento $N=2^m$ organiza o cálculo em $m=\log_2 N$ estágios. Cada estágio realiza $N/2$ borboletas, e o número total de borboletas radix-2 é $(N/2)\log_2 N$. Cada borboleta combina dois valores com um fator de rotação complexo e requer uma multiplicação complexa e duas adições complexas no modelo de custo padrão. A DFT direta requer $N^2$ multiplicações complexas, enquanto a FFT requer $(N/2)\log_2 N$ multiplicações complexas e $N\log_2 N$ adições complexas.
 
-## Radix-2 decomposition and butterfly count
+## Decomposição radix-2 e contagem de borboletas
 
-The even-index samples and odd-index samples are each transformed as half-length DFTs and then combined with twiddle factors. A length-$N$ transform therefore has $\log_2 N$ stages with $N/2$ butterflies per stage. For example, a length-eight transform has three stages and $3\times4=12$ butterflies. Processing $B$ independent frames multiplies every operation count by $B$.
+As amostras de índice par e as amostras de índice ímpar são transformadas cada uma como DFTs de metade do comprimento e depois combinadas com fatores de rotação. Uma transformada de comprimento $N$ tem, portanto, $\log_2 N$ estágios com $N/2$ borboletas por estágio. Por exemplo, uma transformada de comprimento oito tem três estágios e $3\times4=12$ borboletas. Processar $B$ quadros independentes multiplica toda contagem de operações por $B$.
 
-## Complex multiplication savings over direct DFT
+## Economia de multiplicações complexas em relação à DFT direta
 
-Direct evaluation of $N$ outputs from $N$ samples costs $N^2$ complex multiplications before exploiting symmetry. The radix-2 FFT costs $(N/2)\log_2 N$ complex multiplications per transform, so the saved multiplication count is $N^2-(N/2)\log_2 N$ per transform. At $N=8$ this is $64-12=52$ saved complex multiplications, and for $B$ frames the total saving is $B$ times that value.
+A avaliação direta de $N$ saídas a partir de $N$ amostras custa $N^2$ multiplicações complexas antes de explorar a simetria. A FFT radix-2 custa $(N/2)\log_2 N$ multiplicações complexas por transformada, então a quantidade de multiplicações economizadas é $N^2-(N/2)\log_2 N$ por transformada. Em $N=8$, isso é $64-12=52$ multiplicações complexas economizadas, e para $B$ quadros a economia total é $B$ vezes esse valor.
 
-## Addition count and operation budget
+## Contagem de adições e orçamento de operações
 
-Each butterfly combines two complex values with one addition and one subtraction, so the number of complex additions per transform is twice the butterfly count, namely $N\log_2 N$. In a real-time implementation the per-frame operation budget must multiply both multiplication and addition counts by the frame rate. This makes the $O(N\log N)$ scaling decisive for long transforms.
+Cada borboleta combina dois valores complexos com uma adição e uma subtração, então o número de adições complexas por transformada é o dobro da contagem de borboletas, ou seja, $N\log_2 N$. Em uma implementação em tempo real, o orçamento de operações por quadro deve multiplicar tanto as contagens de multiplicação quanto as de adição pela taxa de quadros. Isso torna o escalonamento $O(N\log N)$ decisivo para transformadas longas.
 
-## Derivation
+## Dedução
 
-Write the DFT as $X[k]=E[k]+e^{-j2\pi k/N}O[k]$ where $E$ and $O$ are the length-$N/2$ DFTs of the even and odd samples and the twiddle factor has period $N/2$ in $k$. Computing $E$ and $O$ recursively gives the recurrence $T(N)=2T(N/2)+O(N)$ with base $T(1)=0$, whose solution is $O(N\log N)$. Counting one butterfly per pair of combined values in each of the $m$ stages gives $mN/2$ butterflies. Two additions and one multiplication per butterfly produce the stated operation counts.
+Escreva a DFT como $X[k]=E[k]+e^{-j2\pi k/N}O[k]$, em que $E$ e $O$ são as DFTs de comprimento $N/2$ das amostras pares e ímpares e o fator de rotação tem período $N/2$ em $k$. Calcular $E$ e $O$ recursivamente dá a recorrência $T(N)=2T(N/2)+O(N)$ com caso base $T(1)=0$, cuja solução é $O(N\log N)$. Contar uma borboleta por par de valores combinados em cada um dos $m$ estágios dá $mN/2$ borboletas. Duas adições e uma multiplicação por borboleta produzem as contagens de operações indicadas.
 
-## Worked example
+## Exemplo resolvido
 
-For $N=8$, we have $m=\log_2 8=3$. The butterfly count is $3\times(8/2)=12$ per transform. The direct DFT uses $8^2=64$ complex multiplications and the FFT uses 12, so 52 multiplications are saved per transform. The complex addition count is $N\log_2 N=8\times3=24$. For two frames the totals double to 24 butterflies, 104 saved multiplications and 48 additions.
+Para $N=8$, temos $m=\log_2 8=3$. A contagem de borboletas é $3\times(8/2)=12$ por transformada. A DFT direta usa $8^2=64$ multiplicações complexas e a FFT usa 12, então 52 multiplicações são economizadas por transformada. A contagem de adições complexas é $N\log_2 N=8\times3=24$. Para dois quadros, os totais dobram para 24 borboletas, 104 multiplicações economizadas e 48 adições.
 
-## Counterexample
+## Contraexemplo
 
-The radix-2 butterfly count does not apply unchanged to $N=6$. Since six is not a power of two, the transform cannot be split into equal even and odd halves repeatedly down to length one; a mixed-radix algorithm or zero padding to length eight is required. Quoting $N/2\log_2 N$ decompositions for an arbitrary integer $N$ is therefore invalid.
+A contagem de borboletas radix-2 não se aplica sem alterações a $N=6$. Como seis não é uma potência de dois, a transformada não pode ser dividida repetidamente em metades pares e ímpares iguais até o comprimento um; é necessário um algoritmo de raiz mista ou preenchimento com zeros até o comprimento oito. Citar $N/2\log_2 N$ decomposições para um inteiro arbitrário $N$ é, portanto, inválido.
 
-### Common mistake
+### Erro comum
 
-A frequent error is to quote the FFT complex multiplication count as $N\log_2 N$ rather than $(N/2)\log_2 N$, confusing additions with multiplications, or to forget that the transform must be padded or factored when the length is not a power of two. Another is to multiply per-transform operation counts by the number of stages twice; stage count and butterflies per stage already give the total.
+Um erro frequente é citar a contagem de multiplicações complexas da FFT como $N\log_2 N$ em vez de $(N/2)\log_2 N$, confundir adições com multiplicações, ou esquecer que a transformada deve ser preenchida com zeros ou fatorada quando o comprimento não é uma potência de dois. Outro é multiplicar as contagens de operações por transformada pelo número de estágios duas vezes; a contagem de estágios e as borboletas por estágio já dão o total.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Discrete Fourier transform and circular convolution. It prepares Short-time Fourier transform and time-frequency resolution and Haar and multiresolution wavelet filter banks.
+Esta aula se baseia na transformada discreta de Fourier e na convolução circular. Ela prepara para a transformada de Fourier de curta duração e resolução tempo-frequência e para os bancos de filtros wavelet de Haar e multirresolução.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Work count",
-    "section": "Work count",
+    "label": "Contagem de operações",
+    "section": "Contagem de operações",
     "subgoals": [
-      "Count the multiply-adds",
-      "Size the output",
-      "Skip the zeros"
+      "Contar as multiplicações e adições",
+      "Dimensionar a saída",
+      "Ignorar os zeros"
     ]
   },
   {
-    "label": "Memory traffic",
-    "section": "Memory traffic",
+    "label": "Tráfego de memória",
+    "section": "Tráfego de memória",
     "subgoals": [
-      "Identify the streams",
-      "Block the rows",
-      "Improve input reuse"
+      "Identificar os fluxos",
+      "Blocar as linhas",
+      "Melhorar o reúso de entrada"
     ]
   },
   {
-    "label": "Parallelism",
-    "section": "Parallelism",
+    "label": "Paralelismo",
+    "section": "Paralelismo",
     "subgoals": [
-      "Split by rows",
-      "Avoid synchronisation",
-      "Balance uneven rows"
+      "Dividir por linhas",
+      "Evitar sincronização",
+      "Equilibrar linhas desiguais"
     ]
   }
 ]

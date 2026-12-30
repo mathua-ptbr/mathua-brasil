@@ -1,43 +1,43 @@
-# Universal source coding and minimax redundancy
+# Codificação universal de fontes e redundância minimax
 
-A universal code compresses data from a family of sources without knowing which member produced the data. Its performance is judged by redundancy over the best code for the true source, and by the minimax redundancy over the whole family.
+Um código universal comprime dados de uma família de fontes sem saber qual membro produziu os dados. Seu desempenho é avaliado pela redundância em relação ao melhor código para a fonte verdadeira e pela redundância minimax sobre toda a família.
 
-## Universal codes and minimax redundancy
+## Códigos universais e redundância minimax
 
-Let $\mathcal P$ be a class of probability laws on finite strings of length $n$ and let a code assign probability $q(x^n)$ to each string. For a true law $p_\theta$ the redundancy is
+Seja $\mathcal P$ uma classe de leis de probabilidade sobre cadeias finitas de comprimento $n$ e suponha que um código atribua probabilidade $q(x^n)$ a cada cadeia. Para uma lei verdadeira $p_\theta$, a redundância é
 $$R_n(\theta)=D(p_\theta\Vert q)=\mathbb E_{p_\theta}\left[\log_2\frac{p_\theta(X^n)}{q(X^n)}\right],$$
-which is the expected excess code length. The minimax redundancy is $\inf_q\sup_{\theta} R_n(\theta)$. A universal code for an infinite family achieves redundancy growing sublinearly in $n$ relative to the family description length, and for finite parameter families typically grows like $(d/2)\log_2 n$.
+que é o excesso esperado de comprimento de código. A redundância minimax é $\inf_q\sup_{\theta} R_n(\theta)$. Um código universal para uma família infinita atinge redundância que cresce sublinearmente em $n$ em relação ao comprimento de descrição da família e, para famílias finitas de parâmetros, tipicamente cresce como $(d/2)\log_2 n$.
 
-## Krichevsky-Trofimov mixture for binary sources
+## Mistura de Krichevsky-Trofimov para fontes binárias
 
-The Krichevsky-Trofimov estimator uses the Beta$(1/2,1/2)$ mixture over the unknown Bernoulli parameter $\theta$. For a binary string of length $n$ with $k$ ones its assigned probability is
+O estimador de Krichevsky-Trofimov usa a mistura Beta$(1/2,1/2)$ sobre o parâmetro de Bernoulli desconhecido $\theta$. Para uma cadeia binária de comprimento $n$ com $k$ uns, sua probabilidade atribuída é
 $$P_{KT}(x^n)=\frac{\prod_{i=0}^{k-1}(i+1/2)\prod_{j=0}^{n-k-1}(j+1/2)}{n!}.$$
-The sequential predictive probability for a one after $k$ ones and $n-k$ zeros is $(k+1/2)/(n+1)$. The induced redundancy over Bernoulli laws satisfies $R_n\le \tfrac12\log_2 n+1$ bits for all parameters, which stays finite per symbol as $n\to\infty$.
+A probabilidade preditiva sequencial de um um após $k$ uns e $n-k$ zeros é $(k+1/2)/(n+1)$. A redundância induzida sobre as leis de Bernoulli satisfaz $R_n\le \tfrac12\log_2 n+1$ bits para todos os parâmetros, o que permanece finito por símbolo quando $n\to\infty$.
 
-## Enumerative coding and type classes
+## Codificação enumerativa e classes de tipo
 
-For a binary string of length $n$ with exactly $k$ ones the type class has $\binom{n}{k}$ strings. An enumerative code can index the string within its type class using $\lceil\log_2\binom{n}{k}\rceil$ bits. The type parameter $k$ itself needs about $\tfrac12\log_2 n$ bits, so a two-stage enumerative universal code pays a logarithmic overhead per block that vanishes per symbol. The exponent is the binary entropy $h_2(k/n)$ times $n$ up to logarithmic terms.
+Para uma cadeia binária de comprimento $n$ com exatamente $k$ uns, a classe de tipo tem $\binom{n}{k}$ cadeias. Um código enumerativo pode indexar a cadeia dentro de sua classe de tipo usando $\lceil\log_2\binom{n}{k}\rceil$ bits. O próprio parâmetro de tipo $k$ precisa de cerca de $\tfrac12\log_2 n$ bits, de modo que um código universal enumerativo em dois estágios paga uma sobrecarga logarítmica por bloco que se anula por símbolo. O expoente é a entropia binária $h_2(k/n)$ vezes $n$, a menos de termos logarítmicos.
 
-## Derivation
+## Dedução
 
-For a binary string with $k$ ones the Krichevsky-Trofimov mixture assigns probability
+Para uma cadeia binária com $k$ uns, a mistura de Krichevsky-Trofimov atribui probabilidade
 $$P_{KT}(x^n)=\frac{\prod_{i=0}^{k-1}(i+1/2)\prod_{j=0}^{n-k-1}(j+1/2)}{n!},$$
-which is the Beta$(1/2,1/2)$ integral of $\theta^k(1-\theta)^{n-k}$. Comparing this with the maximum-likelihood Bernoulli probability $(k/n)^k(1-k/n)^{n-k}$ and applying Stirling's bounds yields the redundancy bound $R_n\le\tfrac12\log_2 n+1$ bits. Within a type class of $\binom{n}{k}$ strings, enumerative coding uses $\lceil\log_2\binom{n}{k}\rceil$ bits and describing $k$ adds about $\tfrac12\log_2 n$ bits.
+que é a integral Beta$(1/2,1/2)$ de $\theta^k(1-\theta)^{n-k}$. Comparando isso com a probabilidade de Bernoulli de máxima verossimilhança $(k/n)^k(1-k/n)^{n-k}$ e aplicando as cotas de Stirling, obtém-se a cota de redundância $R_n\le\tfrac12\log_2 n+1$ bits. Dentro de uma classe de tipo de $\binom{n}{k}$ cadeias, a codificação enumerativa usa $\lceil\log_2\binom{n}{k}\rceil$ bits e descrever $k$ acrescenta cerca de $\tfrac12\log_2 n$ bits.
 
-## Worked example
+## Exemplo resolvido
 
-Take a binary block of length $n=4$ with $k=1$ one. The type class has $\binom41=4$ strings, so an enumerative index uses $\log_2 4=2$ bits. The KT probability of any specific such string is
+Tome um bloco binário de comprimento $n=4$ com $k=1$ um. A classe de tipo tem $\binom41=4$ cadeias, então um índice enumerativo usa $\log_2 4=2$ bits. A probabilidade KT de qualquer cadeia específica desse tipo é
 $$P_{KT}=\frac{(1/2)(1/2)(3/2)(5/2)}{4!}=\frac{15/16}{24}=\frac{5}{128}.$$
-Its ideal code length is $-\log_2(5/128)=\log_2(128/5)=4.678072$ bits. The corresponding KT upper bound for block length $n=4$ is $\tfrac12\log_2 4+1=2$ bits for the redundancy, and the difference between the length and the entropy of the type is consistent with that bound.
+Seu comprimento de código ideal é $-\log_2(5/128)=\log_2(128/5)=4.678072$ bits. A cota superior KT correspondente para comprimento de bloco $n=4$ é $\tfrac12\log_2 4+1=2$ bits para a redundância, e a diferença entre o comprimento e a entropia do tipo é consistente com essa cota.
 
-## Counterexample
+## Contraexemplo
 
-No code can have zero redundancy for every distribution in a nontrivial class. With a single binary code on strings of length $n$, probability mass must sum to one over $2^n$ strings. A code optimized for a fair coin assigns total expected length near $n$ bits; on a highly biased source whose entropy is near zero the same code pays close to $n$ bits and has redundancy approaching $n$. Minimax redundancy is necessarily positive and grows at least logarithmically with $n$ for a continuum of parameters.
+Nenhum código pode ter redundância zero para toda distribuição em uma classe não trivial. Com um único código binário sobre cadeias de comprimento $n$, a massa de probabilidade deve somar um sobre $2^n$ cadeias. Um código otimizado para uma moeda honesta atribui comprimento esperado total próximo de $n$ bits; em uma fonte altamente enviesada cuja entropia é próxima de zero, o mesmo código paga perto de $n$ bits e tem redundância tendendo a $n$. A redundância minimax é necessariamente positiva e cresce pelo menos logaritmicamente com $n$ para um contínuo de parâmetros.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse KT probability with the true maximum-likelihood probability $\hat\theta^k(1-\hat\theta)^{n-k}$ or to forget that universal coding pays for describing the type. Another error is to expect Lempel-Ziv or arithmetic coding with a naive fixed model to achieve zero redundancy on every source.
+Um erro comum é confundir a probabilidade KT com a probabilidade verdadeira de máxima verossimilhança $\hat\theta^k(1-\hat\theta)^{n-k}$ ou esquecer que a codificação universal paga o custo de descrever o tipo. Outro erro é esperar que Lempel-Ziv ou a codificação aritmética com um modelo fixo ingênuo atinjam redundância zero em toda fonte.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on KL divergence, Gibbs' inequality and Lempel-Ziv coding and feeds into the method of types and Sanov's theorem.
+Esta aula se baseia na divergência KL, na desigualdade de Gibbs e na codificação de Lempel-Ziv e prepara o caminho para o método dos tipos e o teorema de Sanov.

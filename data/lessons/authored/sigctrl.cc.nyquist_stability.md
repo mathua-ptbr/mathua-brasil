@@ -1,39 +1,39 @@
-# Argument principle and Nyquist stability criterion
+# Princípio do argumento e critério de estabilidade de Nyquist
 
-The Nyquist criterion determines closed-loop stability from the open-loop frequency response by counting encirclements of the critical point $-1$. It follows from the argument principle applied to $1+L(s)$ around the right half-plane. The method handles open-loop unstable plants and reveals how gain and phase together affect closed-loop stability.
+O critério de Nyquist determina a estabilidade em malha fechada a partir da resposta em frequência em malha aberta, contando os envolvimentos do ponto crítico $-1$. Ele decorre do princípio do argumento aplicado a $1+L(s)$ ao redor do semiplano direito. O método lida com plantas instáveis em malha aberta e revela como ganho e fase, em conjunto, afetam a estabilidade em malha fechada.
 
-## Definition
+## Definição
 
-Let $L(s)$ be the open-loop transfer function. The Nyquist contour traverses the boundary of the right half-plane in the clockwise direction: up the imaginary axis and along a large semicircle through the right half-plane from $+i\infty$ to $-i\infty$. Let $P$ be the number of open-loop right-half-plane poles and let $N$ be the number of clockwise encirclements of the critical point $-1$ by the mapped contour $L(s)$. Then the number of closed-loop right-half-plane poles is $Z=P+N$. The closed-loop system is stable exactly when $Z=0$, that is $N=-P$. If $L$ is open-loop stable, stability requires zero net encirclements of $-1$.
+Seja $L(s)$ a função de transferência em malha aberta. O contorno de Nyquist percorre a fronteira do semiplano direito no sentido horário: sobe pelo eixo imaginário e segue por um semicírculo de raio grande através do semiplano direito, de $+i\infty$ até $-i\infty$. Seja $P$ o número de polos em malha aberta no semiplano direito e seja $N$ o número de envolvimentos no sentido horário do ponto crítico $-1$ pelo contorno mapeado $L(s)$. Então o número de polos em malha fechada no semiplano direito é $Z=P+N$. O sistema em malha fechada é estável exatamente quando $Z=0$, isto é, $N=-P$. Se $L$ é estável em malha aberta, a estabilidade exige zero envolvimentos líquidos de $-1$.
 
-## Encirclement count and closed-loop pole count
+## Contagem de envolvimentos e contagem de polos em malha fechada
 
-The identity $Z=P+N$ follows from the argument principle. For an open-loop stable system $P=0$, a closed-loop stable design must have $N=0$, meaning the Nyquist plot neither encircles $-1$ nor has an uncompensated net winding around it. Conversely a clockwise encirclement adds a right-half-plane closed-loop pole while a counterclockwise encirclement removes one. If the desired closed-loop count is $Z$, the required clockwise count is $N=Z-P$.
+A identidade $Z=P+N$ decorre do princípio do argumento. Para um sistema estável em malha aberta $P=0$, um projeto estável em malha fechada deve ter $N=0$, o que significa que o diagrama de Nyquist não envolve $-1$ nem apresenta enrolamento líquido não compensado ao seu redor. Por outro lado, um envolvimento no sentido horário adiciona um polo em malha fechada no semiplano direito, enquanto um envolvimento no sentido anti-horário remove um. Se a contagem desejada em malha fechada é $Z$, a contagem no sentido horário necessária é $N=Z-P$.
 
-## Open-loop right-half-plane poles
+## Polos em malha aberta no semiplano direito
 
-When the plant is open-loop unstable, $P>0$ and stability requires $P$ counterclockwise encirclements of $-1$, so $N=-P$ in the clockwise-positive convention. For the simple plant $L(s)=K/(s-p)$ with one unstable pole $p>0$, the closed-loop characteristic polynomial is $s-p+K$. Its root is $s=p-K$, so the loop is stable exactly when $K>p$. At the threshold $K=p$ the closed-loop pole reaches the imaginary axis at the origin.
+Quando a planta é instável em malha aberta, $P>0$ e a estabilidade exige $P$ envolvimentos no sentido anti-horário de $-1$, de modo que $N=-P$ na convenção de sentido horário positivo. Para a planta simples $L(s)=K/(s-p)$ com um polo instável $p>0$, o polinômio característico em malha fechada é $s-p+K$. Sua raiz é $s=p-K$, então o laço é estável exatamente quando $K>p$. No limiar $K=p$, o polo em malha fechada atinge o eixo imaginário na origem.
 
-## Critical gain and graphical interpretation
+## Ganho crítico e interpretação gráfica
 
-Increasing gain scales the Nyquist plot about the origin without changing its shape. Stability is lost or gained when a point of the locus crosses $-1$. For a loop with one unstable pole, increasing gain moves the plot outward until it encloses $-1$ in the counterclockwise direction required to stabilize the closed loop. For a loop with open-loop poles on the imaginary axis, the contour is indented around those poles and the resulting infinitesimal arcs contribute fixed phase transitions.
+Aumentar o ganho escala o diagrama de Nyquist em torno da origem sem alterar sua forma. A estabilidade é perdida ou ganha quando um ponto do lugar geométrico cruza $-1$. Para um laço com um polo instável, aumentar o ganho desloca o diagrama para fora até que ele envolva $-1$ no sentido anti-horário necessário para estabilizar a malha fechada. Para um laço com polos em malha aberta sobre o eixo imaginário, o contorno é indentado ao redor desses polos e os arcos infinitesimais resultantes contribuem com transições de fase fixas.
 
-## Derivation
+## Dedução
 
-Consider $F(s)=1+L(s)$, whose zeros are the closed-loop poles and whose poles are the open-loop poles. Along a simple closed clockwise contour enclosing the right half-plane, the argument principle gives the total phase change of $F$ as $2\pi(P-Z)$ for the clockwise traversal, which equals $-2\pi$ times the clockwise winding number of $F$ about zero. Since $F-1=L$, winding of $F$ about zero equals winding of $L$ about $-1$. Thus $P-Z=N$, so $Z=P+N$. Setting $Z=0$ gives the stability condition, and substituting a parametric loop such as $K/(s-p)$ verifies the sign by direct root calculation.
+Considere $F(s)=1+L(s)$, cujos zeros são os polos em malha fechada e cujos polos são os polos em malha aberta. Ao longo de um contorno fechado simples no sentido horário que envolve o semiplano direito, o princípio do argumento fornece a variação total de fase de $F$ como $2\pi(P-Z)$ para o percurso no sentido horário, o que é igual a $-2\pi$ vezes o número de enrolamento no sentido horário de $F$ em torno de zero. Como $F-1=L$, o enrolamento de $F$ em torno de zero é igual ao enrolamento de $L$ em torno de $-1$. Assim, $P-Z=N$, logo $Z=P+N$. Impor $Z=0$ fornece a condição de estabilidade, e substituir um laço paramétrico como $K/(s-p)$ verifica o sinal por cálculo direto das raízes.
 
-## Worked example
+## Exemplo resolvido
 
-If an open-loop system has $P=2$ right-half-plane poles and the designer wants a stable closed loop with $Z=0$, the required clockwise encirclement count is $N=Z-P=0-2=-2$, meaning two net counterclockwise encirclements of $-1$. If a measured plot has $P=1$ and $N=-1$, then $Z=1+(-1)=0$ and the closed loop is stable. For $L(s)=K/(s-5)$ with one unstable pole, the critical gain where the closed-loop pole reaches the imaginary axis is $K=5$.
+Se um sistema em malha aberta tem $P=2$ polos no semiplano direito e o projetista deseja uma malha fechada estável com $Z=0$, a contagem de envolvimentos no sentido horário necessária é $N=Z-P=0-2=-2$, ou seja, dois envolvimentos líquidos no sentido anti-horário de $-1$. Se um diagrama medido tem $P=1$ e $N=-1$, então $Z=1+(-1)=0$ e a malha fechada é estável. Para $L(s)=K/(s-5)$ com um polo instável, o ganho crítico em que o polo em malha fechada atinge o eixo imaginário é $K=5$.
 
-## Counterexample
+## Contraexemplo
 
-Take the open-loop transfer function $L(s)=2/(s-1)$, which has one right-half-plane pole so $P=1$. The closed-loop characteristic polynomial is $s-1+2=s+1$, with its root at $-1$, so the closed loop is stable with $Z=0$. The Nyquist plot of $L$ encircles $-1$ once counterclockwise, so its clockwise count is $N=-1$ and $Z=P+N=1-1=0$. A student who drops the sign convention and writes $Z=P-N$ would predict two unstable closed-loop poles, contradicting the actual characteristic root.
+Tome a função de transferência em malha aberta $L(s)=2/(s-1)$, que tem um polo no semiplano direito, logo $P=1$. O polinômio característico em malha fechada é $s-1+2=s+1$, com raiz em $-1$, então a malha fechada é estável com $Z=0$. O diagrama de Nyquist de $L$ envolve $-1$ uma vez no sentido anti-horário, então sua contagem no sentido horário é $N=-1$ e $Z=P+N=1-1=0$. Um estudante que desconsidera a convenção de sinal e escreve $Z=P-N$ preveria dois polos instáveis em malha fechada, contradizendo a raiz característica real.
 
-### Common mistake
+### Erro comum
 
-The most common error is to get the sign of $N$ wrong by counting counterclockwise encirclements as positive while using the formula $Z=P+N$. Always state which direction is positive, and remember that the Nyquist contour is traversed clockwise around the right half-plane. Another error is forgetting to count open-loop poles on the imaginary axis or to indent the contour around them, which changes the relevant encirclement count.
+O erro mais comum é errar o sinal de $N$ ao contar envolvimentos no sentido anti-horário como positivos enquanto se usa a fórmula $Z=P+N$. Sempre declare qual sentido é positivo e lembre-se de que o contorno de Nyquist é percorrido no sentido horário ao redor do semiplano direito. Outro erro é esquecer de contar os polos em malha aberta sobre o eixo imaginário ou de indentar o contorno ao redor deles, o que altera a contagem de envolvimentos relevante.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Bode magnitude and phase asymptotes and Routh-Hurwitz algebraic stability criterion. It prepares Gain margin, phase margin and robustness and Lead and lag frequency-domain compensators.
+Esta aula se apoia em Assíntotas de magnitude e fase de Bode e no critério algébrico de estabilidade de Routh-Hurwitz. Ela prepara Margem de ganho, margem de fase e robustez e Compensadores de avanço e atraso no domínio da frequência.

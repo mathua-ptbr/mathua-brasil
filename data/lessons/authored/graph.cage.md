@@ -1,19 +1,19 @@
-# Cages
+# Gaiolas
 
-A cage is the smallest regular graph of a given degree and girth. Cages are the extremal witnesses for the Moore bound.
+Uma gaiola é o menor grafo regular de um dado grau e cintura. As gaiolas são as testemunhas extremas para o limitante de Moore.
 
-## The Moore bound
+## O limitante de Moore
 
-A graph of minimum degree \(r\) and girth \(g\) has at least \(1+r+r(r-1)+\cdots+r(r-1)^{(g-3)/2}\) vertices when \(g\) is odd, and one fewer term when \(g\) is even. The bound counts the breadth-first tree around a vertex.
+Um grafo de grau mínimo \(r\) e cintura \(g\) tem pelo menos \(1+r+r(r-1)+\cdots+r(r-1)^{(g-3)/2}\) vértices quando \(g\) é ímpar, e um termo a menos quando \(g\) é par. O limitante conta a árvore em largura em torno de um vértice.
 
-## Known cages
+## Gaiolas conhecidas
 
-The Petersen graph is the \((3,5)\)-cage with ten vertices, the Heawood graph is the \((3,6)\)-cage with fourteen, and the McGee graph is the \((3,7)\)-cage with twenty-four. The \((4,5)\)-cage is the Robertson graph with nineteen vertices.
+O grafo de Petersen é a gaiola \((3,5)\) com dez vértices, o grafo de Heawood é a gaiola \((3,6)\) com catorze, e o grafo de McGee é a gaiola \((3,7)\) com vinte e quatro. A gaiola \((4,5)\) é o grafo de Robertson com dezenove vértices.
 
-## Counting edges
+## Contagem de arestas
 
-A cage is \(r\)-regular, so it has \(vr/2\) edges for \(v\) vertices. The edge count is always an integer, which rules out a claimed cage of odd order and odd degree.
+Uma gaiola é \(r\)-regular, então tem \(vr/2\) arestas para \(v\) vértices. A contagem de arestas é sempre um número inteiro, o que descarta uma suposta gaiola de ordem ímpar e grau ímpar.
 
-To check your understanding, sum the levels of the tree, name the Petersen cage and multiply order by degree.
+Para verificar seu entendimento, some os níveis da árvore, nomeie a gaiola de Petersen e multiplique a ordem pelo grau.
 
-The Moore bound is a counting argument, and a cage is the graph that meets or nearly meets it.
+O limitante de Moore é um argumento de contagem, e uma gaiola é o grafo que o atinge ou quase o atinge.

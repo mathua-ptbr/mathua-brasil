@@ -1,45 +1,45 @@
-# Cross-product orientation and segment intersection
+# Orientação pelo produto vetorial e interseção de segmentos
 
-The signed 2D cross-product orientation test classifies clockwise, counterclockwise and collinear triples using exact arithmetic to detect segment intersections. This lesson develops Cross-product orientation and segment intersection by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+O teste de orientação pelo produto vetorial 2D com sinal classifica ternos em sentido horário, anti-horário e colineares usando aritmética exata para detectar interseções de segmentos. Esta aula desenvolve Orientação pelo produto vetorial e interseção de segmentos fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Cross-product orientation and segment intersection: definitions and notation
+## Orientação pelo produto vetorial e interseção de segmentos: definições e notação
 
-The signed 2D cross-product orientation test classifies clockwise, counterclockwise and collinear triples using exact arithmetic to detect segment intersections. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+O teste de orientação pelo produto vetorial 2D com sinal classifica ternos em sentido horário, anti-horário e colineares usando aritmética exata para detectar interseções de segmentos. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Cross-product orientation and segment intersection: core result
+## Orientação pelo produto vetorial e interseção de segmentos: resultado central
 
-The central claim for Cross-product orientation and segment intersection is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. The signed 2D cross-product orientation test classifies clockwise, counterclockwise and collinear triples using exact arithmetic to detect segment intersections. The derivation below records the structural reason this works.
+A afirmação central para Orientação pelo produto vetorial e interseção de segmentos é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. O teste de orientação pelo produto vetorial 2D com sinal classifica ternos em sentido horário, anti-horário e colineares usando aritmética exata para detectar interseções de segmentos. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Cross-product orientation and segment intersection: worked patterns
+## Orientação pelo produto vetorial e interseção de segmentos: padrões resolvidos
 
-Practice for Cross-product orientation and segment intersection varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Orientação pelo produto vetorial e interseção de segmentos varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Cross-product orientation and segment intersection: The signed 2D cross-product orientation test classifies clockwise, counterclockwise and collinear triples using exact arithmetic to detect segment intersections.
+Orientação pelo produto vetorial e interseção de segmentos: o teste de orientação pelo produto vetorial 2D com sinal classifica ternos em sentido horário, anti-horário e colineares usando aritmética exata para detectar interseções de segmentos.
 
-## Theorem
+## Teorema
 
-Under the definitions of Cross-product orientation and segment intersection, every finite instance satisfies the characterization summarized here: The signed 2D cross-product orientation test classifies clockwise, counterclockwise and collinear triples using exact arithmetic to detect segment intersections.
+Sob as definições de Orientação pelo produto vetorial e interseção de segmentos, toda instância finita satisfaz a caracterização aqui resumida: o teste de orientação pelo produto vetorial 2D com sinal classifica ternos em sentido horário, anti-horário e colineares usando aritmética exata para detectar interseções de segmentos.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, variáveis e relações descritos acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A paired construction for Cross-product orientation and segment intersection offers 9 choices in the first slot and 9 choices in the second. How many ordered pairs are possible?
+Uma construção emparelhada para Orientação pelo produto vetorial e interseção de segmentos oferece 9 escolhas na primeira posição e 9 escolhas na segunda. Quantos pares ordenados são possíveis?
 
-The answer is **81**. Independent choices multiply, giving 9 times 9 = 81 ordered pairs.
+A resposta é **81**. Escolhas independentes se multiplicam, dando 9 vezes 9 = 81 pares ordenados.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Cross-product orientation and segment intersection drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Orientação pelo produto vetorial e interseção de segmentos remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Cross-product orientation and segment intersection is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Orientação pelo produto vetorial e interseção de segmentos é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Determinant of a 2x2 matrix and Cost models and asymptotic notation. It provides the foundation for Convex hull: Graham scan and Andrew's monotone chain, Bentley-Ottmann sweep-line segment intersections, Divide-and-conquer closest pair of points and Polygon area, point-in-polygon and ear clipping.
+Esta aula se apoia em Determinante de uma matriz 2x2 e Modelos de custo e notação assintótica. Ela fornece a base para Fecho convexo: varredura de Graham e cadeia monótona de Andrew, Interseções de segmentos pela linha de varredura de Bentley-Ottmann, Par de pontos mais próximos por divisão e conquista e Área de polígono, ponto em polígono e recorte de orelhas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "How a curve leaves its osculating plane",
-    "section": "How a curve leaves its osculating plane",
+    "label": "Como uma curva sai do seu plano osculador",
+    "section": "Como uma curva deixa seu plano osculador",
     "subgoals": [
-      "Compute r' x r''",
-      "Normalise for the binormal",
-      "Measure the turn of B"
+      "Calcular r' x r''",
+      "Normalizar para obter a binormal",
+      "Medir a rotação de B"
     ]
   },
   {
-    "label": "Worked: the twisted cubic and the helix",
-    "section": "Worked: the twisted cubic and the helix",
+    "label": "Resolvido: a cúbica reversa e a hélice",
+    "section": "Resolvido: a cúbica torcida e a hélice",
     "subgoals": [
-      "Evaluate the derivatives at t = 0",
-      "Dot the cross product with r'''",
-      "Divide by the squared norm"
+      "Calcular as derivadas em t = 0",
+      "Fazer o produto escalar do produto vetorial com r'''",
+      "Dividir pelo quadrado da norma"
     ]
   },
   {
-    "label": "Torsion versus curvature",
-    "section": "Torsion versus curvature",
+    "label": "Torção versus curvatura",
+    "section": "Torção versus curvatura",
     "subgoals": [
-      "Compare signed torsion with nonnegative curvature",
-      "Read zero torsion as planar",
-      "Use (kappa, tau) to determine the curve"
+      "Comparar a torção com sinal com a curvatura não negativa",
+      "Interpretar torção nula como curva plana",
+      "Usar (kappa, tau) para determinar a curva"
     ]
   }
 ]

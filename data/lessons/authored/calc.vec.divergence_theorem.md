@@ -1,21 +1,21 @@
-# The divergence theorem
+# O teorema da divergência
 
-## Flux out of a closed surface
+## Fluxo através de uma superfície fechada
 
-The divergence theorem turns the total flux through a closed surface into a volume integral of the divergence:
+O teorema da divergência transforma o fluxo total através de uma superfície fechada em uma integral de volume da divergência:
 
 \[\iint_S \mathbf{F} \cdot d\mathbf{S} = \iiint_V \nabla \cdot \mathbf{F}\,dV.\]
 
-It is the three-dimensional counterpart of Green's theorem, and the two are the same statement read on a surface and in a plane.
+É o análogo tridimensional do teorema de Green, e os dois são a mesma afirmação lida sobre uma superfície e em um plano.
 
-## A box
+## Uma caixa
 
-For a linear field \((x, 2y, 3z)\) the divergence is \(1 + 2 + 3 = 6\), a constant. Over a box with sides 2, 3 and 4 the volume is 24, so the flux is \(6 \times 24 = 144\).
+Para um campo linear \((x, 2y, 3z)\) a divergência é \(1 + 2 + 3 = 6\), uma constante. Sobre uma caixa com lados 2, 3 e 4 o volume é 24, então o fluxo é \(6 \times 24 = 144\).
 
-A constant divergence makes the volume integral a product, which is why the theorem is worth using on a linear field even when each face could be done separately.
+Uma divergência constante transforma a integral de volume em um produto, e é por isso que vale a pena usar o teorema em um campo linear mesmo quando cada face poderia ser calculada separadamente.
 
-## What the theorem says
+## O que o teorema diz
 
-The divergence at a point is the flux per unit volume out of a small box around it, so summing over the whole solid counts the interior contributions twice, once in and once out, and they cancel. Only the boundary survives, which is the theorem.
+A divergência em um ponto é o fluxo por unidade de volume através de uma pequena caixa ao seu redor, então somar sobre todo o sólido conta as contribuições internas duas vezes, uma na entrada e uma na saída, e elas se cancelam. Apenas a fronteira sobrevive, e é isso que o teorema afirma.
 
-The same cancellation appears whenever a derivative is integrated: the interior disappears and the answer lives on the edge.
+O mesmo cancelamento aparece sempre que uma derivada é integrada: o interior desaparece e a resposta vive na borda.

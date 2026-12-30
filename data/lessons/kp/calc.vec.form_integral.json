@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pulling back to a parameter domain",
-    "section": "Pulling back to a parameter domain",
+    "label": "Puxando de volta para um domínio de parâmetros",
+    "section": "Puxando de volta para um domínio de parâmetros",
     "subgoals": [
-      "Choose a parameterization",
-      "Substitute into the form",
-      "Read off the area factor"
+      "Escolher uma parametrização",
+      "Substituir na forma",
+      "Identificar o fator de área"
     ]
   },
   {
-    "label": "The integral of a two-form",
-    "section": "The integral of a two-form",
+    "label": "A integral de uma 2-forma",
+    "section": "A integral de uma dois-forma",
     "subgoals": [
-      "Expand in the three basis forms",
-      "Match the vector field",
-      "Pull back the area form"
+      "Expandir nas três formas básicas",
+      "Associar ao campo vetorial",
+      "Puxar de volta a forma de área"
     ]
   },
   {
-    "label": "A worked flux",
-    "section": "A worked flux",
+    "label": "Um fluxo resolvido",
+    "section": "Um fluxo resolvido",
     "subgoals": [
-      "Integrate over the angle ranges",
-      "Multiply the two factors",
-      "Compare with the ball volume"
+      "Integrar nos intervalos de ângulo",
+      "Multiplicar os dois fatores",
+      "Comparar com o volume da bola"
     ]
   }
 ]

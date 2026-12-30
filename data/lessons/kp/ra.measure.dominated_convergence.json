@@ -1,29 +1,29 @@
 [
   {
-    "label": "Limit of integrals",
-    "section": "Limit of integrals",
+    "label": "Limite das integrais",
+    "section": "Limite de integrais",
     "subgoals": [
-      "Write the governing relation for the dominated convergence theorem",
-      "Substitute the given values in the limit of integrals step",
-      "Simplify and state the limit of integrals result"
+      "Escrever a relação que rege o teorema da convergência dominada",
+      "Substituir os valores dados na etapa do limite das integrais",
+      "Simplificar e enunciar o resultado do limite das integrais"
     ]
   },
   {
-    "label": "The dominating function",
-    "section": "The dominating function",
+    "label": "A função dominante",
+    "section": "A função dominante",
     "subgoals": [
-      "Write the governing relation for the dominated convergence theorem",
-      "Substitute the given values in the the dominating function step",
-      "Simplify and state the the dominating function result"
+      "Escrever a relação que rege o teorema da convergência dominada",
+      "Substituir os valores dados na etapa da função dominante",
+      "Simplificar e enunciar o resultado da função dominante"
     ]
   },
   {
-    "label": "Indicator sequence",
-    "section": "Indicator sequence",
+    "label": "Sequência de indicadoras",
+    "section": "Sequência de indicadoras",
     "subgoals": [
-      "Write the governing relation for the dominated convergence theorem",
-      "Substitute the given values in the indicator sequence step",
-      "Simplify and state the indicator sequence result"
+      "Escrever a relação que rege o teorema da convergência dominada",
+      "Substituir os valores dados na etapa da sequência de indicadoras",
+      "Simplificar e enunciar o resultado da sequência de indicadoras"
     ]
   }
 ]

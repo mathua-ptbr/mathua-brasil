@@ -1,21 +1,21 @@
-# Consensus optimization
+# Otimização por consenso
 
-Consensus optimisation gives each agent a local copy of a shared variable and penalises disagreement.
+A otimização por consenso dá a cada agente uma cópia local de uma variável compartilhada e penaliza a discordância.
 
-## Local copies
+## Cópias locais
 
-Each agent holds its own copy and has its own objective. A consensus constraint forces every copy to equal a common value.
+Cada agente mantém sua própria cópia e tem seu próprio objetivo. Uma restrição de consenso força todas as cópias a serem iguais a um valor comum.
 
-## Averaging
+## Média
 
-The shared value is the average of the local copies. Each agent then takes a step on its own objective plus a pull toward the average.
+O valor compartilhado é a média das cópias locais. Cada agente então dá um passo sobre seu próprio objetivo mais uma atração em direção à média.
 
-## Agreement
+## Concordância
 
-The disagreement is the spread of the copies. A small spread means the agents have reached consensus.
+A discordância é a dispersão das cópias. Uma dispersão pequena significa que os agentes chegaram ao consenso.
 
-To check your understanding, write the consensus constraint, compute the average and measure the spread.
+Para verificar seu entendimento, escreva a restrição de consenso, calcule a média e meça a dispersão.
 
-Consensus is decomposition where the coupling is an average rather than a price.
+O consenso é uma decomposição em que o acoplamento é uma média, e não um preço.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

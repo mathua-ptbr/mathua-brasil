@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Exact Sequence",
-    "section": "The Exact Sequence",
+    "label": "A Sequência Exata",
+    "section": "A sequência exata",
     "subgoals": [
-      "Explain the exact sequence.",
-      "Use the mayer-vietoris sequence in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a sequência exata.",
+      "Usar a sequência de Mayer-Vietoris em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Connecting Homomorphisms",
-    "section": "Connecting Homomorphisms",
+    "label": "Homomorfismos de Conexão",
+    "section": "Homomorfismos de conexão",
     "subgoals": [
-      "Explain connecting homomorphisms.",
-      "Use the mayer-vietoris sequence in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar os homomorfismos de conexão.",
+      "Usar a sequência de Mayer-Vietoris em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Computing Homology",
-    "section": "Computing Homology",
+    "label": "Cálculo da Homologia",
+    "section": "Cálculo da homologia",
     "subgoals": [
-      "Explain computing homology.",
-      "Use the mayer-vietoris sequence in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar o cálculo da homologia.",
+      "Usar a sequência de Mayer-Vietoris em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   }
 ]

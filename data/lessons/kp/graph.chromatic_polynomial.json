@@ -1,29 +1,29 @@
 [
   {
-    "label": "Counting colorings as a polynomial",
-    "section": "Counting colorings as a polynomial",
+    "label": "Contando colorações como um polinômio",
+    "section": "Contando colorações como um polinômio",
     "subgoals": [
-      "Order the vertices",
-      "Multiply the available colors",
-      "Read the chromatic number as the first nonzero value"
+      "Ordenar os vértices",
+      "Multiplicar as cores disponíveis",
+      "Ler o número cromático como o primeiro valor não nulo"
     ]
   },
   {
-    "label": "Worked: paths, cycles and complete graphs",
-    "section": "Worked: paths, cycles and complete graphs",
+    "label": "Resolvido: caminhos, ciclos e grafos completos",
+    "section": "Resolvido: caminhos, ciclos e grafos completos",
     "subgoals": [
-      "Compute k(k-1)^(n-1) for a path",
-      "Compute (k-1)^n + (-1)^n(k-1) for a cycle",
-      "Compute the falling factorial for K_n"
+      "Calcular k(k-1)^(n-1) para um caminho",
+      "Calcular (k-1)^n + (-1)^n(k-1) para um ciclo",
+      "Calcular o fatorial decrescente para K_n"
     ]
   },
   {
-    "label": "Evaluating and factoring",
-    "section": "Evaluating and factoring",
+    "label": "Avaliando e fatorando",
+    "section": "Calculando e fatorando",
     "subgoals": [
-      "Evaluate at k",
-      "Use deletion-contraction",
-      "Factor over blocks"
+      "Calcular o valor em k",
+      "Usar a deleção-contração",
+      "Fatorar em blocos"
     ]
   }
 ]

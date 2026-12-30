@@ -1,39 +1,39 @@
-# Stone's theorem
+# Teorema de Stone
 
-Stone's theorem establishes a bijection between strongly continuous one-parameter unitary groups and self-adjoint operators. The self-adjoint generator is the infinitesimal motion of the group, and the spectral theorem converts the group into exponentials of the generator.
+O teorema de Stone estabelece uma bijeção entre grupos unitários de um parâmetro fortemente contínuos e operadores autoadjuntos. O gerador autoadjunto é o movimento infinitesimal do grupo, e o teorema espectral converte o grupo em exponenciais do gerador.
 
-## One-parameter unitary groups and their generators
+## Grupos unitários de um parâmetro e seus geradores
 
-A **strongly continuous one-parameter unitary group** on a Hilbert space $H$ is a family $U(t)$, $t\in\mathbb{R}$, of unitary operators such that $U(s+t)=U(s)U(t)$ for all $s,t\in\mathbb{R}$, $U(0)=I$ and $t\mapsto U(t)x$ is continuous for every $x\in H$.
+Um **grupo unitário de um parâmetro fortemente contínuo** em um espaço de Hilbert $H$ é uma família $U(t)$, $t\in\mathbb{R}$, de operadores unitários tais que $U(s+t)=U(s)U(t)$ para todos $s,t\in\mathbb{R}$, $U(0)=I$ e $t\mapsto U(t)x$ é contínua para todo $x\in H$.
 
-## Theorem
+## Teorema
 
-Stone's theorem states that there is a bijection between such groups and self-adjoint operators $A$ on $H$, given by $U(t)=e^{itA}$. The generator is defined by $Ax=\frac{1}{i}\lim_{t\to0}\frac{U(t)x-x}{t}$ on the domain of vectors for which the limit exists in norm. The domain $\operatorname{dom}A$ is dense and $A$ is self-adjoint.
+O teorema de Stone afirma que existe uma bijeção entre tais grupos e operadores autoadjuntos $A$ em $H$, dada por $U(t)=e^{itA}$. O gerador é definido por $Ax=\frac{1}{i}\lim_{t\to0}\frac{U(t)x-x}{t}$ no domínio dos vetores para os quais o limite existe em norma. O domínio $\operatorname{dom}A$ é denso e $A$ é autoadjunto.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** for a self-adjoint $A$ the spectral theorem and functional calculus define $U(t)=\int e^{it\lambda}\,dE(\lambda)$, which is unitary and strongly continuous with generator $A$. Conversely, a strongly continuous unitary group has a closed skew-symmetric generator $B$ obtained by differentiating at $t=0$; the spectral theory of unitary groups and the resolvent of $B$ produce a self-adjoint operator $A=iB$ with $U(t)=e^{itA}$. Equivalently, Stone's theorem follows from the spectral theorem for self-adjoint operators via the resolvent and Fourier inversion. The convention $e^{itA}$ makes the generator self-adjoint rather than skew-adjoint.
+**Esboço da demonstração:** para um $A$ autoadjunto, o teorema espectral e o cálculo funcional definem $U(t)=\int e^{it\lambda}\,dE(\lambda)$, que é unitário e fortemente contínuo com gerador $A$. Reciprocamente, um grupo unitário fortemente contínuo tem um gerador fechado e antissimétrico $B$ obtido por diferenciação em $t=0$; a teoria espectral de grupos unitários e a resolvente de $B$ produzem um operador autoadjunto $A=iB$ com $U(t)=e^{itA}$. Equivalentemente, o teorema de Stone decorre do teorema espectral para operadores autoadjuntos via a resolvente e a inversão de Fourier. A convenção $e^{itA}$ torna o gerador autoadjunto em vez de antissimétrico.
 
-## Displacement bounds and spectral phases
+## Limites de deslocamento e fases espectrais
 
-For $x\in\operatorname{dom}A$ the function $t\mapsto U(t)x$ is differentiable with derivative $iU(t)Ax$, hence $\|U(t)x-x\|\le|t|\|Ax\|$ for all $t\in\mathbb{R}$.
+Para $x\in\operatorname{dom}A$ a função $t\mapsto U(t)x$ é diferenciável com derivada $iU(t)Ax$, logo $\|U(t)x-x\|\le|t|\|Ax\|$ para todo $t\in\mathbb{R}$.
 
-## Worked example
+## Exemplo resolvido
 
-With $t=7$ and $\|Ax\|=11$ the guaranteed upper bound is 77. The identity follows from $U(t)x-x=\int_0^t iU(s)Ax\,ds$ and the fact that $U(s)$ is an isometry. The spectrum of $U(t)$ is the image of the spectrum of $A$ under $\lambda\mapsto e^{it\lambda}$; in particular if $Ax=\lambda x$ then $U(t)x=e^{it\lambda}x$. If $A$ and $B$ are commuting self-adjoint generators then the product $W(t)=e^{itA}e^{itB}$ is a strongly continuous unitary group with generator the closure of $A+B$ on the common domain. On a common eigenvector with $Ax=\lambda x$ and $Bx=\mu x$, the generator $A+B$ has eigenvalue $\lambda+\mu$; with $\lambda=-7$ and $\mu=13$ this is 6.
+Com $t=7$ e $\|Ax\|=11$ a cota superior garantida é 77. A identidade decorre de $U(t)x-x=\int_0^t iU(s)Ax\,ds$ e do fato de que $U(s)$ é uma isometria. O espectro de $U(t)$ é a imagem do espectro de $A$ sob $\lambda\mapsto e^{it\lambda}$; em particular, se $Ax=\lambda x$ então $U(t)x=e^{it\lambda}x$. Se $A$ e $B$ são geradores autoadjuntos que comutam, então o produto $W(t)=e^{itA}e^{itB}$ é um grupo unitário fortemente contínuo com gerador o fecho de $A+B$ no domínio comum. Em um autovetor comum com $Ax=\lambda x$ e $Bx=\mu x$, o gerador $A+B$ tem autovalor $\lambda+\mu$; com $\lambda=-7$ e $\mu=13$ isso dá 6.
 
-## Generator norms and spectral representation
+## Normas do gerador e representação espectral
 
-If the generator $A$ is bounded, then $\|A\|=\sup_{\lambda\in\sigma(A)}|\lambda|$ and $\|U(t)-I\|\le|t|\|A\|$. For a diagonal generator with eigenvalues $a=-9$, $b=12$ and $c=-5$ the norm is $\max(9,12,5)=12$. For an unbounded generator the operator norm is infinite, but $U(t)$ is still unitary of norm 1 for every $t$; the translation group $(U(t)f)(x)=f(x+t)$ on $L^2(\mathbb{R})$ has generator $i\,d/dx$ (or its self-adjoint convention depending on the sign) on $H^1(\mathbb{R})$, which is unbounded. Stone's theorem therefore separates boundedness of the generator from unitarity of the group. The group is norm continuous iff $A$ is bounded; strong continuity holds for every self-adjoint $A$ by the dominated convergence theorem applied to the spectral measure.
+Se o gerador $A$ é limitado, então $\|A\|=\sup_{\lambda\in\sigma(A)}|\lambda|$ e $\|U(t)-I\|\le|t|\|A\|$. Para um gerador diagonal com autovalores $a=-9$, $b=12$ e $c=-5$ a norma é $\max(9,12,5)=12$. Para um gerador ilimitado a norma de operador é infinita, mas $U(t)$ ainda é unitário de norma 1 para todo $t$; o grupo de translação $(U(t)f)(x)=f(x+t)$ em $L^2(\mathbb{R})$ tem gerador $i\,d/dx$ (ou sua convenção autoadjunta, dependendo do sinal) em $H^1(\mathbb{R})$, que é ilimitado. O teorema de Stone, portanto, separa a limitação do gerador da unitariedade do grupo. O grupo é contínuo em norma se, e somente se, $A$ é limitado; a continuidade forte vale para todo $A$ autoadjunto pelo teorema da convergência dominada aplicado à medida espectral.
 
-## Counterexample
+## Contraexemplo
 
-Let $U(t)$ be the translation group $(U(t)f)(x)=f(x+t)$ on $L^2(\mathbb{R})$. For each fixed $f$ one has $\|U(t)f-f\|_2\to0$ as $t\to0$ by continuity of translation in $L^2$, so the group is strongly continuous. However $\|U(t)-I\|=2$ for every $t\ne0$: choose a high-frequency normalized exponential near the frequency where $e^{it\xi}=-1$, or use a shift of a function supported in two separated intervals. Thus the group is not norm continuous, and its generator is the unbounded operator $i\,d/dx$ rather than a bounded operator. Strong continuity is the correct hypothesis in Stone's theorem.
+Seja $U(t)$ o grupo de translação $(U(t)f)(x)=f(x+t)$ em $L^2(\mathbb{R})$. Para cada $f$ fixado tem-se $\|U(t)f-f\|_2\to0$ quando $t\to0$ pela continuidade da translação em $L^2$, logo o grupo é fortemente contínuo. No entanto $\|U(t)-I\|=2$ para todo $t\ne0$: escolha uma exponencial normalizada de alta frequência próxima da frequência em que $e^{it\xi}=-1$, ou use um deslocamento de uma função com suporte em dois intervalos separados. Assim, o grupo não é contínuo em norma, e seu gerador é o operador ilimitado $i\,d/dx$ em vez de um operador limitado. A continuidade forte é a hipótese correta no teorema de Stone.
 
-### Common mistake
+### Erro comum
 
-Confusing strong continuity with norm continuity, or writing the generator as skew-adjoint instead of self-adjoint. With the standard physics convention $U(t)=e^{itA}$ the generator $A$ is self-adjoint; if one writes $U(t)=e^{tB}$ then $B$ is skew-adjoint. Also a strongly continuous unitary group can have an unbounded generator, as the translation group shows.
+Confundir continuidade forte com continuidade em norma, ou escrever o gerador como antissimétrico em vez de autoadjunto. Com a convenção padrão da física $U(t)=e^{itA}$ o gerador $A$ é autoadjunto; se escrevemos $U(t)=e^{tB}$ então $B$ é antissimétrico. Além disso, um grupo unitário fortemente contínuo pode ter gerador ilimitado, como mostra o grupo de translação.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Spectral theorem for bounded self-adjoint operators, Projection-valued measures and Unbounded operators. It prepares the spectral theory of quantum dynamics, Hille-Yosida theory and Stone's theorem for representations of locally compact groups.
+Esta aula baseia-se em Teorema espectral para operadores autoadjuntos limitados, Medidas a valores de projeção e Operadores ilimitados. Ela prepara a teoria espectral da dinâmica quântica, a teoria de Hille-Yosida e o teorema de Stone para representações de grupos localmente compactos.

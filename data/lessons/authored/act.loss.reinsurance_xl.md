@@ -1,46 +1,46 @@
-# Quota-share and excess-of-loss reinsurance
+# Resseguro de quota-parte e excesso de danos
 
-Reinsurance transfers part of an insurer's risk to a reinsurer. Quota-share treaties cede a fixed percentage of every claim, while excess-of-loss treaties cede losses above an attachment point up to a cover limit. Combining the two creates a quota share of an excess layer. Expected reinsurer loss and recovery follow directly from the payment functions and the severity distribution.
+O resseguro transfere parte do risco de uma seguradora para uma resseguradora. Os tratados de quota-parte cedem uma porcentagem fixa de cada sinistro, enquanto os tratados de excesso de danos cedem as perdas acima de um ponto de retenção até um limite de cobertura. A combinação dos dois cria uma quota-parte de uma camada de excesso. A perda esperada da resseguradora e a recuperação decorrem diretamente das funções de pagamento e da distribuição de severidade.
 
-## Quota-share reinsurer expected loss
+## Perda esperada da resseguradora em quota-parte
 
-In a quota-share treaty, the reinsurer assumes fraction $q$ of every loss, so for ground-up aggregate loss $S$ the reinsurer payment is $qS$ and its expected loss is $q\mathrm{E}[S]$. The primary insurer retains $(1-q)\mathrm{E}[S]$. With expected ground-up loss $\mathrm{E}[S]=500{,}000$ and cession percentage $q=0.30$, the reinsurer's expected loss is $0.30(500{,}000)=150{,}000$ and the insurer retains $350{,}000$. Quota share reduces volatility in direct proportion to the retained share because both expected loss and variance scale by $(1-q)$ and $(1-q)^2$ respectively.
+Em um tratado de quota-parte, a resseguradora assume a fração $q$ de cada perda, de modo que, para a perda agregada bruta $S$, o pagamento da resseguradora é $qS$ e sua perda esperada é $q\mathrm{E}[S]$. A seguradora primária retém $(1-q)\mathrm{E}[S]$. Com perda bruta esperada $\mathrm{E}[S]=500{,}000$ e porcentagem de cessão $q=0.30$, a perda esperada da resseguradora é $0.30(500{,}000)=150{,}000$ e a seguradora retém $350{,}000$. A quota-parte reduz a volatilidade em proporção direta à parcela retida, pois tanto a perda esperada quanto a variância são escalonadas por $(1-q)$ e $(1-q)^2$, respectivamente.
 
-## Excess-of-loss layer expected recovery
+## Recuperação esperada de uma camada de excesso de danos
 
-An excess-of-loss treaty with attachment $a$ and cover limit $L$ makes the reinsurer pay $Y=\min((X-a)_+,L)$ per loss. For exponential ground-up severity with mean $\theta$, the expected payment per loss is $\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. With $n$ expected losses, expected aggregate recovery is $n\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. With $n=100$, $\theta=1{,}000$, $a=200$ and $L=500$, the per-loss expected recovery is $1{,}000(e^{-0.2}-e^{-0.7})=1{,}000(0.818731-0.496585)=322.15$, so aggregate recovery is $32{,}214.54$.
+Um tratado de excesso de danos com retenção $a$ e limite de cobertura $L$ faz a resseguradora pagar $Y=\min((X-a)_+,L)$ por perda. Para severidade bruta exponencial com média $\theta$, o pagamento esperado por perda é $\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. Com $n$ perdas esperadas, a recuperação agregada esperada é $n\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. Com $n=100$, $\theta=1{,}000$, $a=200$ e $L=500$, a recuperação esperada por perda é $1{,}000(e^{-0.2}-e^{-0.7})=1{,}000(0.818731-0.496585)=322.15$, logo a recuperação agregada é $32{,}214.54$.
 
-## Quota share ceded on an excess-of-loss layer
+## Quota-parte cedida sobre uma camada de excesso de danos
 
-When a quota-share reinsurer also takes fraction $q$ of an excess-of-loss layer, the expected payment is scaled by $q$: $\mathrm{E}[Y_{\text{quota-XL}}]=q\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$ for one exponential loss. With $\theta=1{,}000$, $a=200$, $L=500$ and $q=0.25$, this is $0.25(322.1455)=80.54$. More complex programs can layer several excess treaties or apply quota share after excess recovery; the expected values add or multiply linearly according to the order of the contracts, but variance depends on dependence between layers.
+Quando uma resseguradora de quota-parte também assume a fração $q$ de uma camada de excesso de danos, o pagamento esperado é escalonado por $q$: $\mathrm{E}[Y_{\text{quota-XL}}]=q\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$ para uma perda exponencial. Com $\theta=1{,}000$, $a=200$, $L=500$ e $q=0.25$, isso é $0.25(322.1455)=80.54$. Programas mais complexos podem empilhar vários tratados de excesso ou aplicar a quota-parte após a recuperação de excesso; os valores esperados se somam ou se multiplicam linearmente conforme a ordem dos contratos, mas a variância depende da dependência entre as camadas.
 
-## Definition and notation
+## Definição e notação
 
-For ground-up loss $X$ and aggregate loss $S$, a quota-share treaty with cession fraction $q\in[0,1]$ defines reinsurer payment $Y_{\text{QS}}=qS$ and expected loss $q\mathrm{E}[S]$. An excess-of-loss treaty with attachment $a\ge0$ and cover limit $L\ge0$ defines per-loss reinsurer payment $Y_{\text{XL}}=\min((X-a)_+,L)$. For exponential severity with mean $\theta>0$, $\mathrm{E}[Y_{\text{XL}}]=\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. A quota share applied to the XL layer multiplies this expectation by $q$. All expectations require nonnegative parameters and finite means.
+Para a perda bruta $X$ e a perda agregada $S$, um tratado de quota-parte com fração de cessão $q\in[0,1]$ define o pagamento da resseguradora $Y_{\text{QS}}=qS$ e a perda esperada $q\mathrm{E}[S]$. Um tratado de excesso de danos com retenção $a\ge0$ e limite de cobertura $L\ge0$ define o pagamento da resseguradora por perda $Y_{\text{XL}}=\min((X-a)_+,L)$. Para severidade exponencial com média $\theta>0$, $\mathrm{E}[Y_{\text{XL}}]=\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. Uma quota-parte aplicada à camada XL multiplica essa esperança por $q$. Todas as esperanças exigem parâmetros não negativos e médias finitas.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The reinsurance treaty applies to each loss separately unless it is explicitly an aggregate treaty, and losses are i.i.d. or the expected count is given.
-- Quota-share cession percentage $q$ is between zero and one, and the primary insurer retains the complementary share.
-- Excess-of-loss attachment $a$ and limit $L$ are nonnegative and the cover responds to the layer from $a$ to $a+L$.
-- Expected aggregate recovery equals expected loss count times per-loss expected recovery when claim count is independent of severity.
+- O tratado de resseguro se aplica a cada perda separadamente, a menos que seja explicitamente um tratado agregado, e as perdas são i.i.d. ou a contagem esperada é dada.
+- A porcentagem de cessão da quota-parte $q$ está entre zero e um, e a seguradora primária retém a parcela complementar.
+- A retenção $a$ e o limite $L$ do excesso de danos são não negativos e a cobertura responde à camada de $a$ a $a+L$.
+- A recuperação agregada esperada é igual à contagem esperada de perdas vezes a recuperação esperada por perda quando a contagem de sinistros é independente da severidade.
 
-## Derivation
+## Dedução
 
-For quota share, linearity of expectation immediately gives $\mathrm{E}[qS]=q\mathrm{E}[S]$. For excess of loss, write the layer payment as $(X-a)_+-(X-a-L)_+$, because the payment rises one-for-one above $a$ until the loss reaches $a+L$ and then stays at $L$. Taking expectations for exponential severity gives $\theta e^{-a/\theta}-\theta e^{-(a+L)/\theta}=\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. Multiplying by expected claim count $n$ gives expected aggregate recovery by linearity. Applying a quota share on top multiplies the rider's share of each layer payment by $q$, hence scales the expectation by $q$.
+Para a quota-parte, a linearidade da esperança fornece imediatamente $\mathrm{E}[qS]=q\mathrm{E}[S]$. Para o excesso de danos, escreva o pagamento da camada como $(X-a)_+-(X-a-L)_+$, pois o pagamento cresce um para um acima de $a$ até que a perda atinja $a+L$ e então permanece em $L$. Tomando as esperanças para severidade exponencial, obtém-se $\theta e^{-a/\theta}-\theta e^{-(a+L)/\theta}=\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$. Multiplicando pela contagem esperada de sinistros $n$, obtém-se a recuperação agregada esperada por linearidade. Aplicar uma quota-parte por cima multiplica a parcela do ressegurador de cada pagamento da camada por $q$, portanto escala a esperança por $q$.
 
-## Worked example
+## Exemplo resolvido
 
-Take expected ground-up aggregate loss $500{,}000$ and quota share $q=0.30$. Reinsurer expected loss is $0.30(500{,}000)=150{,}000$ and insurer retained expectation is $350{,}000$. For an excess-of-loss treaty on $n=100$ exponential losses with $\theta=1{,}000$, $a=200$ and $L=500$, expected recovery per loss is $1{,}000(e^{-0.2}-e^{-0.7})=1{,}000(0.818731-0.496585)=322.15$, and aggregate expected recovery is $100(322.15)=32{,}214.56$. With a $q=0.25$ quota share ceded on that excess layer, expected recovery per loss becomes $0.25(322.15)=80.54$. As a check, as $L\to\infty$ the XL expected recovery approaches the ordinary deductible payment $\theta e^{-a/\theta}=818.73$.
+Tome a perda agregada bruta esperada $500{,}000$ e a quota-parte $q=0.30$. A perda esperada da resseguradora é $0.30(500{,}000)=150{,}000$ e a esperança retida pela seguradora é $350{,}000$. Para um tratado de excesso de danos sobre $n=100$ perdas exponenciais com $\theta=1{,}000$, $a=200$ e $L=500$, a recuperação esperada por perda é $1{,}000(e^{-0.2}-e^{-0.7})=1{,}000(0.818731-0.496585)=322.15$, e a recuperação agregada esperada é $100(322.15)=32{,}214.56$. Com uma quota-parte $q=0.25$ cedida sobre essa camada de excesso, a recuperação esperada por perda passa a ser $0.25(322.15)=80.54$. Como verificação, quando $L\to\infty$, a recuperação esperada da XL se aproxima do pagamento de franquia ordinária $\theta e^{-a/\theta}=818.73$.
 
-## Counterexample
+## Contraexemplo
 
-Excess-of-loss expected recovery formulas fail if losses are not independent across claims or if the treaty is aggregate rather than per-loss. For an aggregate stop-loss treaty, recovery depends on $\sum X_i$ relative to an aggregate attachment, and the per-loss expectation $n\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$ is not the aggregate expectation. Another limitation is applying a quota share to a layer when the quota share applies before the excess calculation; the order of contracts matters if the quota share changes the underlying loss passed to the XL layer, because $q\min((X-a)_+,L)$ is not equal to $\min((qX-a)_+,L)$ in general. Finally, if the severity is not exponential, the memoryless layer formula must be replaced by the general difference of stop-loss expectations.
+As fórmulas de recuperação esperada do excesso de danos falham se as perdas não forem independentes entre os sinistros ou se o tratado for agregado em vez de por perda. Para um tratado de stop-loss agregado, a recuperação depende de $\sum X_i$ em relação a uma retenção agregada, e a esperança por perda $n\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$ não é a esperança agregada. Outra limitação é aplicar uma quota-parte a uma camada quando a quota-parte se aplica antes do cálculo do excesso; a ordem dos contratos importa se a quota-parte altera a perda subjacente repassada à camada XL, pois $q\min((X-a)_+,L)$ não é igual a $\min((qX-a)_+,L)$ em geral. Por fim, se a severidade não for exponencial, a fórmula da camada sem memória deve ser substituída pela diferença geral das esperanças de stop-loss.
 
-## Common mistake
+## Erro comum
 
-A common error is to subtract attachment from limit or mix up cover limit with exhaustion point. In the formula $\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$, $L$ is the width of the layer measured from the attachment $a$, not the exhaustion point $a+L$. Another mistake is to multiply by expected claim count after computing expected recovery per loss but then also use the aggregate expected loss as if it were per-loss; units must be consistent. Finally, in quota share, learners sometimes apply $q$ to profit or expense rather than to loss; the cession fraction multiplies the loss payment and expected loss, not the retention percentage.
+Um erro comum é subtrair a retenção do limite ou confundir o limite de cobertura com o ponto de esgotamento. Na fórmula $\theta(e^{-a/\theta}-e^{-(a+L)/\theta})$, $L$ é a largura da camada medida a partir da retenção $a$, não o ponto de esgotamento $a+L$. Outro erro é multiplicar pela contagem esperada de sinistros após calcular a recuperação esperada por perda, mas então também usar a perda agregada esperada como se fosse por perda; as unidades devem ser consistentes. Por fim, na quota-parte, os estudantes às vezes aplicam $q$ ao lucro ou à despesa em vez da perda; a fração de cessão multiplica o pagamento da perda e a perda esperada, não a porcentagem de retenção.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Policy limits, coinsurance and limited expected value and Compound Poisson additivity and thinning. It provides the foundation for Aggregate stop-loss reinsurance and heavy tails.
+Esta lição se baseia em Limites de apólice, cosseguro e valor esperado limitado e Aditividade e afinamento de Poisson composto. Ela fornece a base para Resseguro de stop-loss agregado e caudas pesadas.

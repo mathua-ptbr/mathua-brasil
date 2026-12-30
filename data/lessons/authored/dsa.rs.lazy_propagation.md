@@ -1,45 +1,45 @@
-# Segment trees with lazy range propagation
+# Árvores de segmentos com propagação preguiçosa em intervalos
 
-Deferring range-update tags at internal nodes until children are visited keeps range-assign and range-add updates O(log n) worst case. This lesson develops Segment trees with lazy range propagation by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Adiar as marcações de atualização de intervalo nos nós internos até que os filhos sejam visitados mantém as atualizações de atribuição em intervalo e de adição em intervalo com pior caso O(log n). Esta aula desenvolve as árvores de segmentos com propagação preguiçosa em intervalos fixando as definições, com foco nas equações que regem o processo e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Segment trees with lazy range propagation: definitions and notation
+## Árvores de segmentos com propagação preguiçosa em intervalos: definições e notação
 
-Deferring range-update tags at internal nodes until children are visited keeps range-assign and range-add updates O(log n) worst case. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Adiar as marcações de atualização de intervalo nos nós internos até que os filhos sejam visitados mantém as atualizações de atribuição em intervalo e de adição em intervalo com pior caso O(log n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Segment trees with lazy range propagation: core result
+## Árvores de segmentos com propagação preguiçosa em intervalos: resultado central
 
-The central claim for Segment trees with lazy range propagation is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Deferring range-update tags at internal nodes until children are visited keeps range-assign and range-add updates O(log n) worst case. The derivation below records the structural reason this works.
+A afirmação central para as árvores de segmentos com propagação preguiçosa em intervalos é verificada desmembrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Adiar as marcações de atualização de intervalo nos nós internos até que os filhos sejam visitados mantém as atualizações de atribuição em intervalo e de adição em intervalo com pior caso O(log n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Segment trees with lazy range propagation: worked patterns
+## Árvores de segmentos com propagação preguiçosa em intervalos: padrões resolvidos
 
-Practice for Segment trees with lazy range propagation varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para as árvores de segmentos com propagação preguiçosa em intervalos varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Segment trees with lazy range propagation: Deferring range-update tags at internal nodes until children are visited keeps range-assign and range-add updates O(log n) worst case.
+Árvores de segmentos com propagação preguiçosa em intervalos: adiar as marcações de atualização de intervalo nos nós internos até que os filhos sejam visitados mantém as atualizações de atribuição em intervalo e de adição em intervalo com pior caso O(log n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Segment trees with lazy range propagation, every finite instance satisfies the characterization summarized here: Deferring range-update tags at internal nodes until children are visited keeps range-assign and range-add updates O(log n) worst case.
+Sob as definições das árvores de segmentos com propagação preguiçosa em intervalos, toda instância finita satisfaz a caracterização aqui resumida: adiar as marcações de atualização de intervalo nos nós internos até que os filhos sejam visitados mantém as atualizações de atribuição em intervalo e de adição em intervalo com pior caso O(log n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desmembre a definição. Os objetos, as variáveis e as relações descritos acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A two-variable contribution to Segment trees with lazy range propagation equals 6 times first count plus 6 times second count. What is the total when the counts are 11 and 8?
+Uma contribuição de duas variáveis para as árvores de segmentos com propagação preguiçosa em intervalos é igual a 6 vezes a primeira contagem mais 6 vezes a segunda contagem. Qual é o total quando as contagens são 11 e 8?
 
-The answer is **114**. Substitute the counts: 6 times 11 plus 6 times 8 = 114.
+A resposta é **114**. Substitua as contagens: 6 vezes 11 mais 6 vezes 8 = 114.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Segment trees with lazy range propagation drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais das árvores de segmentos com propagação preguiçosa em intervalos abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Segment trees with lazy range propagation is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum nas árvores de segmentos com propagação preguiçosa em intervalos é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Segment trees for associative range queries. It provides the foundation for Dynamic and implicit sparse segment trees.
+Esta aula se baseia nas árvores de segmentos para consultas de intervalo associativas. Ela fornece a base para as árvores de segmentos dinâmicas e implícitas esparsas.

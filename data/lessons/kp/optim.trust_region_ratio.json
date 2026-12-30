@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compute the ratio",
-    "section": "Computing the ratio",
+    "label": "Calcular a razão",
+    "section": "Calculando a razão",
     "subgoals": [
-      "measure the actual decrease",
-      "evaluate the model decrease",
-      "divide the two"
+      "medir a redução real",
+      "avaliar a redução do modelo",
+      "dividir as duas"
     ]
   },
   {
-    "label": "Decide on the step",
-    "section": "Accepting or rejecting a step",
+    "label": "Decidir sobre o passo",
+    "section": "Aceitando ou rejeitando um passo",
     "subgoals": [
-      "accept above a threshold",
-      "reject and keep the point otherwise",
-      "explain why acceptance is not exactness"
+      "aceitar acima de um limiar",
+      "rejeitar e manter o ponto caso contrário",
+      "explicar por que a aceitação não é exatidão"
     ]
   },
   {
-    "label": "Update the radius",
-    "section": "Updating the radius",
+    "label": "Atualizar o raio",
+    "section": "Atualizando o raio",
     "subgoals": [
-      "expand on a high ratio",
-      "contract on a low ratio",
-      "keep it in the middle range"
+      "expandir com uma razão alta",
+      "contrair com uma razão baixa",
+      "mantê-lo na faixa intermediária"
     ]
   }
 ]

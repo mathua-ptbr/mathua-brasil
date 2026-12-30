@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of American exercise and stopping",
-    "section": "American options and optimal stopping: definition and assumptions",
+    "label": "Definições de exercício americano e parada",
+    "section": "Opções americanas e parada ótima: definição e hipóteses",
     "subgoals": [
-      "Define the American option payoff and the Bellman max of exercise value versus continuation value",
-      "State the backward-induction recursion on a binomial tree starting from terminal payoffs",
-      "Identify the early-exercise boundary where exercise and continuation values are equal"
+      "Definir o payoff de uma opção americana e o máximo de Bellman entre o valor de exercício e o valor de continuação",
+      "Enunciar a recursão de indução retroativa em uma árvore binomial partindo dos payoffs terminais",
+      "Identificar a fronteira de exercício antecipado onde os valores de exercício e de continuação são iguais"
     ]
   },
   {
-    "label": "Optimal stopping derivation and call equality",
-    "section": "American options and optimal stopping: derivation and core formulas",
+    "label": "Dedução da parada ótima e igualdade da call",
+    "section": "Opções americanas e parada ótima: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the Bellman equation by comparing immediate exercise with discounted risk-neutral continuation",
-      "Show that a call on a non-dividend-paying stock is never optimally exercised early when r > 0",
-      "Explain the interest and downside trade-off that can make early exercise optimal for a put"
+      "Deduzir a equação de Bellman comparando o exercício imediato com a continuação descontada neutra ao risco",
+      "Mostrar que uma call sobre uma ação que não paga dividendos nunca é exercida antecipadamente de forma ótima quando r > 0",
+      "Explicar o trade-off entre juros e desvantagem que pode tornar o exercício antecipado ótimo para uma put"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "American options and optimal stopping: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Opções americanas e parada ótima: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute continuation and exercise values for a one-step American put and choose the maximum",
-      "Verify that an American call on a non-dividend stock equals its European value",
-      "Check the boundary where continuation equals immediate exercise value"
+      "Calcular os valores de continuação e de exercício para uma put americana de um passo e escolher o máximo",
+      "Verificar que uma call americana sobre uma ação sem dividendos é igual ao seu valor europeu",
+      "Verificar a fronteira onde a continuação é igual ao valor de exercício imediato"
     ]
   }
 ]

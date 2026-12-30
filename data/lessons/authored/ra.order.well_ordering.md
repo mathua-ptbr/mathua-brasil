@@ -1,17 +1,17 @@
-# The well-ordering theorem
+# O teorema da boa ordenação
 
-Every set can be well ordered. The statement is equivalent to the axiom of choice, so it is a theorem about the reach of that axiom rather than a construction anyone performs by hand.
+Todo conjunto pode ser bem ordenado. O enunciado é equivalente ao axioma da escolha, de modo que é um teorema sobre o alcance desse axioma, e não uma construção que alguém realiza à mão.
 
-## Well-orders
+## Boas ordens
 
-A well-order is a linear order in which every nonempty subset has a least element. The natural numbers are well ordered. The integers are not, because the set of negative integers has no least element. The interval \((0,1)\) is not well ordered either, since it has no least element at all.
+Uma boa ordem é uma ordem linear na qual todo subconjunto não vazio tem um elemento mínimo. Os números naturais são bem ordenados. Os números inteiros não são, porque o conjunto dos inteiros negativos não tem elemento mínimo. O intervalo \((0,1)\) também não é bem ordenado, pois não tem elemento mínimo algum.
 
-## From choice to well-order
+## Da escolha à boa ordem
 
-Choice supplies a selection function on the nonempty subsets of a set. Transfinite recursion uses that function to pick the next element at each stage, and the process stops only when the set is exhausted. Zorn's lemma reaches the same conclusion through a maximal chain.
+A escolha fornece uma função de seleção sobre os subconjuntos não vazios de um conjunto. A recursão transfinita usa essa função para escolher o próximo elemento em cada etapa, e o processo só para quando o conjunto se esgota. O lema de Zorn chega à mesma conclusão por meio de uma cadeia maximal.
 
-## Transfinite recursion
+## Recursão transfinita
 
-Recursion over ordinals builds a sequence indexed by ordinals rather than integers. The pairs of natural numbers can be ordered by maximum first and sum second, so \((2,1)\) precedes \((3,1)\). Each ordinal stage appends one more element. The order type of the resulting well-order is a cardinal, and every cardinal is an initial ordinal.
+A recursão sobre ordinais constrói uma sequência indexada por ordinais, e não por inteiros. Os pares de números naturais podem ser ordenados pelo máximo primeiro e pela soma em seguida, de modo que \((2,1)\) precede \((3,1)\). Cada etapa ordinal acrescenta mais um elemento. O tipo de ordem da boa ordem resultante é um cardinal, e todo cardinal é um ordinal inicial.
 
-The theorem converts choice into an order, and the order is what makes transfinite induction available on an arbitrary set.
+O teorema converte a escolha em uma ordem, e é a ordem que torna a indução transfinita disponível em um conjunto arbitrário.

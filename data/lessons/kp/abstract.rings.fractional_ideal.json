@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inverse ideal",
-    "section": "The inverse ideal",
+    "label": "O ideal inverso",
+    "section": "O ideal inverso",
     "subgoals": [
-      "State the relation behind fractional ideals",
-      "Identify the data in the inverse ideal",
-      "Carry out the the inverse ideal step"
+      "Enunciar a relação por trás dos ideais fracionários",
+      "Identificar os dados no ideal inverso",
+      "Executar a etapa do ideal inverso"
     ]
   },
   {
-    "label": "Products of fractional ideals",
-    "section": "Products of fractional ideals",
+    "label": "Produtos de ideais fracionários",
+    "section": "Produtos de ideais fracionários",
     "subgoals": [
-      "State the relation behind fractional ideals",
-      "Identify the data in products of fractional ideals",
-      "Carry out the products of fractional ideals step"
+      "Enunciar a relação por trás dos ideais fracionários",
+      "Identificar os dados nos produtos de ideais fracionários",
+      "Executar a etapa dos produtos de ideais fracionários"
     ]
   },
   {
-    "label": "Integrality",
-    "section": "Integrality",
+    "label": "Integralidade",
+    "section": "Integralidade",
     "subgoals": [
-      "State the relation behind fractional ideals",
-      "Identify the data in integrality",
-      "Carry out the integrality step"
+      "Enunciar a relação por trás dos ideais fracionários",
+      "Identificar os dados na integralidade",
+      "Executar a etapa da integralidade"
     ]
   }
 ]

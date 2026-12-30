@@ -1,19 +1,19 @@
-# Variance explained by a component
+# Variância explicada por uma componente
 
-## Eigenvalues as variances
+## Autovalores como variâncias
 
-Principal-component analysis finds the directions in which the data varies most. The eigenvalue of a component is the variance of the data along it, so the components can be ranked by how much of the data's spread each one accounts for.
+A análise de componentes principais encontra as direções nas quais os dados variam mais. O autovalor de uma componente é a variância dos dados ao longo dela, de modo que as componentes podem ser ordenadas pela parcela da dispersão dos dados que cada uma explica.
 
-With eigenvalues of 12 and 4, the first component explains 12 over 16, which is 75 percent of the total.
+Com autovalores 12 e 4, a primeira componente explica 12 sobre 16, o que corresponde a 75 por cento do total.
 
-## The share of the total
+## A parcela do total
 
-A component's share of the variance is its eigenvalue divided by the sum of them all. The shares add to one across the components, which is why they are a partition of the total spread rather than independent numbers.
+A parcela da variância de uma componente é o seu autovalor dividido pela soma de todos eles. As parcelas somam um entre as componentes, e é por isso que elas formam uma partição da dispersão total, e não números independentes.
 
-That partition is what makes the analysis useful for compression: a few components with large shares summarise the data, and the rest can be dropped.
+É essa partição que torna a análise útil para compressão: poucas componentes com parcelas grandes resumem os dados, e as demais podem ser descartadas.
 
-## Choosing how many components
+## Escolher quantas componentes
 
-The usual rule is to keep enough components to reach a chosen share of the variance, such as 90 percent. The rule is a convention rather than a theorem, and the right number depends on whether the components are being used for compression, for visualisation or as the input to another model.
+A regra usual é manter componentes suficientes para atingir uma parcela escolhida da variância, como 90 por cento. A regra é uma convenção, e não um teorema, e o número adequado depende de as componentes serem usadas para compressão, para visualização ou como entrada de outro modelo.
 
-Dropping components always loses something, and the share of the variance is how much: it is the size of what was thrown away rather than a measure of what is left.
+Descartar componentes sempre perde algo, e a parcela da variância indica quanto: é o tamanho do que foi jogado fora, e não uma medida do que restou.

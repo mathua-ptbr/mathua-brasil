@@ -1,29 +1,29 @@
 [
   {
-    "label": "The split",
-    "section": "The split",
+    "label": "A divisão",
+    "section": "A divisão",
     "subgoals": [
-      "Take the square root",
-      "Write i m plus j",
-      "Separate the unknowns"
+      "Extrair a raiz quadrada",
+      "Escrever i m mais j",
+      "Separar as incógnitas"
     ]
   },
   {
-    "label": "The tables",
-    "section": "The tables",
+    "label": "As tabelas",
+    "section": "As tabelas",
     "subgoals": [
-      "Build baby steps",
-      "Build giant steps",
-      "Match an entry"
+      "Construir os passos pequenos",
+      "Construir os passos gigantes",
+      "Encontrar uma correspondência"
     ]
   },
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Count time",
-      "Count memory",
-      "Compare with brute force"
+      "Contar o tempo",
+      "Contar a memória",
+      "Comparar com a força bruta"
     ]
   }
 ]

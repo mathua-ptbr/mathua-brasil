@@ -1,29 +1,29 @@
 [
   {
-    "label": "Surface electric field just outside a conductor",
-    "section": "Surface electric field just outside a conductor",
+    "label": "Campo elétrico na superfície imediatamente externa a um condutor",
+    "section": "Campo elétrico na superfície imediatamente externa a um condutor",
     "subgoals": [
-      "Compute the normal electric field just outside a conductor from E = sigma / epsilon_0",
-      "Explain why a conductor surface field is twice that of an isolated insulating sheet",
-      "Verify that tangential field components vanish on a static conductor boundary"
+      "Calcular o campo elétrico normal imediatamente externo a um condutor a partir de E = sigma / epsilon_0",
+      "Explicar por que o campo na superfície de um condutor é o dobro daquele de uma placa isolante isolada",
+      "Verificar que as componentes tangenciais do campo se anulam na fronteira de um condutor estático"
     ]
   },
   {
-    "label": "Induced charges on cavity and outer surfaces of a conducting shell",
-    "section": "Induced charges on cavity and outer surfaces of a conducting shell",
+    "label": "Cargas induzidas na cavidade e nas superfícies externas de uma casca condutora",
+    "section": "Cargas induzidas na cavidade e nas superfícies externas de uma casca condutora",
     "subgoals": [
-      "Apply Gauss's law inside a conducting wall to find induced cavity charge q_inner = -q_cav",
-      "Use charge conservation to determine the outer surface charge q_outer = Q_shell + q_cav",
-      "Explain why an empty conducting cavity shields its interior from external static fields"
+      "Aplicar a lei de Gauss no interior da parede condutora para encontrar a carga induzida na cavidade q_inner = -q_cav",
+      "Usar a conservação da carga para determinar a carga na superfície externa q_outer = Q_shell + q_cav",
+      "Explicar por que uma cavidade condutora vazia blinda seu interior de campos estáticos externos"
     ]
   },
   {
-    "label": "Charge sharing between connected conducting spheres",
-    "section": "Charge sharing between connected conducting spheres",
+    "label": "Compartilhamento de carga entre esferas condutoras conectadas",
+    "section": "Compartilhamento de carga entre esferas condutoras conectadas",
     "subgoals": [
-      "Equate potentials of two widely separated connected conducting spheres",
-      "Partition total charge proportionally to sphere radii",
-      "Compare surface charge density and field strength between spheres of different radii"
+      "Igualar os potenciais de duas esferas condutoras conectadas e muito afastadas",
+      "Distribuir a carga total proporcionalmente aos raios das esferas",
+      "Comparar a densidade superficial de carga e a intensidade do campo entre esferas de raios diferentes"
     ]
   }
 ]

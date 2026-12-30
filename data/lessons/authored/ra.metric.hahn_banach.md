@@ -1,17 +1,17 @@
-# The Hahn-Banach theorem
+# O teorema de Hahn-Banach
 
-Hahn-Banach extends a bounded functional from a subspace to the whole space without increasing its bound. It is the main existence tool for linear functionals.
+Hahn-Banach estende um funcional limitado de um subespaço para o espaço todo sem aumentar sua cota. É a principal ferramenta de existência para funcionais lineares.
 
-## Extension of functionals
+## Extensão de funcionais
 
-Let \(f\) be linear on a subspace \(M\) of a real vector space and let \(p\) be a seminorm with \(f(x) \le p(x)\) on \(M\). Then \(f\) extends to \(F\) on the whole space with \(F \le p\) everywhere. On \(M = \{(x,0)\}\) in \(\mathbb{R}^2\) take \(f(x,0) = 3x\) and \(p(x,y) = 4\sqrt{x^2+y^2}\). The bound holds since \(3|x| \le 4|x|\), and \(F(x,y) = 3x\) extends it.
+Seja \(f\) linear em um subespaço \(M\) de um espaço vetorial real e seja \(p\) uma seminorma com \(f(x) \le p(x)\) em \(M\). Então \(f\) se estende a \(F\) no espaço todo com \(F \le p\) em todos os pontos. Em \(M = \{(x,0)\}\) em \(\mathbb{R}^2\), tome \(f(x,0) = 3x\) e \(p(x,y) = 4\sqrt{x^2+y^2}\). A cota vale, pois \(3|x| \le 4|x|\), e \(F(x,y) = 3x\) a estende.
 
-## The dominated form
+## A forma dominada
 
-The domination is what keeps the extension bounded. A functional bounded by \(L\|x\|\) on \(M\) extends with the same bound \(L\). The extension is generally not unique: on \(\mathbb{R}^2\) the functionals \(3x + cy\) all extend \(f\) and all respect the bound when \(|c| \le \sqrt{7}\).
+A dominação é o que mantém a extensão limitada. Um funcional limitado por \(L\|x\|\) em \(M\) se estende com a mesma cota \(L\). A extensão geralmente não é única: em \(\mathbb{R}^2\), os funcionais \(3x + cy\) todos estendem \(f\) e todos respeitam a cota quando \(|c| \le \sqrt{7}\).
 
-## Separation
+## Separação
 
-A point outside a closed subspace can be separated from it. If \(x_0 \notin M\) and \(M\) is closed, there is a functional vanishing on \(M\) with \(F(x_0) = 1\). This is the geometric form, and it is what proves that a nonzero vector has a nonzero functional detecting it.
+Um ponto fora de um subespaço fechado pode ser separado dele. Se \(x_0 \notin M\) e \(M\) é fechado, existe um funcional que se anula em \(M\) com \(F(x_0) = 1\). Esta é a forma geométrica, e é o que prova que um vetor não nulo tem um funcional não nulo que o detecta.
 
-Hahn-Banach builds a functional from local data, and the seminorm bound is the only constraint the extension must respect.
+Hahn-Banach constrói um funcional a partir de dados locais, e a cota pela seminorma é a única restrição que a extensão deve respeitar.

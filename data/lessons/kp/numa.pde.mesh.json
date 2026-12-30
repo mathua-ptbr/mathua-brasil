@@ -1,29 +1,29 @@
 [
   {
-    "label": "h and p",
-    "section": "h and p",
+    "label": "h e p",
+    "section": "h e p",
     "subgoals": [
-      "Subdivide the cells",
-      "Raise the degree",
-      "Compare the two routes"
+      "Subdividir as células",
+      "Aumentar o grau",
+      "Comparar as duas abordagens"
     ]
   },
   {
-    "label": "Error rate",
-    "section": "Error rate",
+    "label": "Taxa de erro",
+    "section": "Taxa de erro",
     "subgoals": [
-      "Halve the cell size",
-      "Apply the error rate",
-      "Compare the two norms"
+      "Reduzir o tamanho da célula pela metade",
+      "Aplicar a taxa de erro",
+      "Comparar as duas normas"
     ]
   },
   {
-    "label": "Adaptivity",
-    "section": "Adaptivity",
+    "label": "Adaptatividade",
+    "section": "Adaptatividade",
     "subgoals": [
-      "Estimate the local error",
-      "Mark the worst cells",
-      "Refine selectively"
+      "Estimar o erro local",
+      "Marcar as células piores",
+      "Refinar seletivamente"
     ]
   }
 ]

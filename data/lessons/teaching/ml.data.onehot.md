@@ -1,17 +1,17 @@
-# One-Hot Encoding
+# Codificação one-hot
 
-**One-hot encoding:** Represent a categorical feature with $C$ categories by $C$ binary columns, putting a 1 in the column of the observed category and 0 in every other. It is the standard way to feed unordered labels to a model that multiplies features by weights.
+**Codificação one-hot:** represente uma característica categórica com $C$ categorias por meio de $C$ colunas binárias, colocando 1 na coluna da categoria observada e 0 em todas as outras. É a forma padrão de fornecer rótulos sem ordem a um modelo que multiplica características por pesos.
 
-## One column per category
+## Uma coluna por categoria
 
-Integer codes would impose an order and a distance that the categories do not have: coding red, green and blue as 1, 2 and 3 tells the model that blue is twice green. One-hot removes that false arithmetic by making every category equidistant from every other.
+Códigos inteiros imporiam uma ordem e uma distância que as categorias não possuem: codificar vermelho, verde e azul como 1, 2 e 3 diz ao modelo que azul é o dobro de verde. A codificação one-hot elimina essa aritmética falsa ao tornar cada categoria equidistante de todas as outras.
 
-## Worked: encoding three categories
+## Exemplo resolvido: codificando três categorias
 
-1. Categories red, green and blue get columns [1, 0, 0], [0, 1, 0] and [0, 0, 1].
-2. A row with category green becomes [0, 1, 0].
-3. A linear model learns one weight per column, so each category gets its own effect.
+1. As categorias vermelho, verde e azul recebem as colunas [1, 0, 0], [0, 1, 0] e [0, 0, 1].
+2. Uma linha com a categoria verde torna-se [0, 1, 0].
+3. Um modelo linear aprende um peso por coluna, de modo que cada categoria recebe seu próprio efeito.
 
-## The dummy-variable trap
+## A armadilha das variáveis dummy
 
-With an intercept, the $C$ one-hot columns sum to the all-ones column, so the design matrix is rank deficient. Dropping one column gives $C-1$ columns and removes the collinearity; the dropped category becomes the reference level. Tree models do not need the drop, and some implementations handle categories natively.
+Com um intercepto, as $C$ colunas one-hot somam a coluna de todos os uns, de modo que a matriz de delineamento tem posto deficiente. Remover uma coluna deixa $C-1$ colunas e elimina a colinearidade; a categoria removida torna-se o nível de referência. Modelos de árvore não precisam dessa remoção, e algumas implementações tratam categorias nativamente.

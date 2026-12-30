@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pairing the ends",
-    "section": "Pairing the ends",
+    "label": "Pareamento das extremidades",
+    "section": "Emparelhando os extremos",
     "subgoals": [
-      "Describe the pairing",
-      "See why the pairs match",
-      "Name Gauss's method"
+      "Descrever o pareamento",
+      "Entender por que os pares se correspondem",
+      "Nomear o método de Gauss"
     ]
   },
   {
-    "label": "The average of the pair",
-    "section": "The average of the pair",
+    "label": "A média do par",
+    "section": "A média do par",
     "subgoals": [
-      "Compute the average of first and last",
-      "Multiply by the number of terms",
-      "Explain why symmetry makes it work"
+      "Calcular a média do primeiro e do último",
+      "Multiplicar pelo número de termos",
+      "Explicar por que a simetria faz isso funcionar"
     ]
   },
   {
-    "label": "Why the number of terms matters",
-    "section": "Why the number of terms matters",
+    "label": "Por que o número de termos importa",
+    "section": "Por que o número de termos importa",
     "subgoals": [
-      "Note the count in the formula",
-      "Name the usual error",
-      "Estimate to check"
+      "Observar a contagem na fórmula",
+      "Nomear o erro usual",
+      "Estimar para conferir"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Entropy production in thermal conduction",
-    "section": "Entropy production in thermal conduction",
+    "label": "Produção de entropia na condução térmica",
+    "section": "Produção de entropia na condução térmica",
     "subgoals": [
-      "Compute entropy generation S_gen = Q(1/T_C - 1/T_H) for finite-Delta-T heat transfer",
-      "Calculate steady-state entropy production rate S_dot_gen = Q_dot(1/T_C - 1/T_H)",
-      "Verify that S_gen vanishes only as T_H - T_C approaches zero"
+      "Calcular a geração de entropia S_gen = Q(1/T_C - 1/T_H) para transferência de calor com Delta T finito",
+      "Calcular a taxa de produção de entropia em regime estacionário S_dot_gen = Q_dot(1/T_C - 1/T_H)",
+      "Verificar que S_gen se anula apenas quando T_H - T_C tende a zero"
     ]
   },
   {
-    "label": "Gouy-Stodola lost work theorem",
-    "section": "Gouy-Stodola lost work theorem",
+    "label": "Teorema do trabalho perdido de Gouy-Stodola",
+    "section": "Teorema do trabalho perdido de Gouy-Stodola",
     "subgoals": [
-      "Apply W_lost = T_0 S_gen to quantify work opportunity destroyed by irreversibility",
-      "Identify the ambient environment temperature T_0 in exergy accounting",
-      "Compare actual work against maximum reversible work W_rev = W_actual + W_lost"
+      "Aplicar W_lost = T_0 S_gen para quantificar a oportunidade de trabalho destruída pela irreversibilidade",
+      "Identificar a temperatura ambiente T_0 na contabilidade de exergia",
+      "Comparar o trabalho real com o trabalho reversível máximo W_rev = W_actual + W_lost"
     ]
   },
   {
-    "label": "Available work and exergy of a finite body",
-    "section": "Available work and exergy of a finite body",
+    "label": "Trabalho disponível e exergia de um corpo finito",
+    "section": "Trabalho disponível e exergia de um corpo finito",
     "subgoals": [
-      "Compute maximum work W_max = C[(T_1 - T_0) - T_0 ln(T_1 / T_0)] from cooling a body to T_0",
-      "Verify that W_max is positive whether T_1 > T_0 or T_1 < T_0",
-      "Evaluate exergy destruction when a hot body cools directly in an ambient bath"
+      "Calcular o trabalho máximo W_max = C[(T_1 - T_0) - T_0 ln(T_1 / T_0)] ao resfriar um corpo até T_0",
+      "Verificar que W_max é positivo tanto para T_1 > T_0 quanto para T_1 < T_0",
+      "Avaliar a destruição de exergia quando um corpo quente se resfria diretamente em um banho ambiente"
     ]
   }
 ]

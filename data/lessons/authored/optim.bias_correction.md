@@ -1,19 +1,19 @@
-# Bias correction in adaptive methods
+# Correção de viés em métodos adaptativos
 
-Adaptive averages start at zero and are therefore biased towards zero early in training. Bias correction divides by one minus the decay raised to the step count.
+As médias adaptativas começam em zero e, portanto, são enviesadas em direção a zero no início do treinamento. A correção de viés divide por um menos o decaimento elevado ao número de passos.
 
-## The size of the bias
+## O tamanho do viés
 
-After k steps a decayed average has weight one minus the decay to the k on the current sample. The missing weight is the bias, and it is largest in the first few steps.
+Após k passos, uma média com decaimento tem peso um menos o decaimento elevado a k sobre a amostra atual. O peso que falta é o viés, e ele é maior nos primeiros passos.
 
-## The correction
+## A correção
 
-Dividing by one minus the decay to the k restores the scale of an average over the samples seen. Both the first and second moments are corrected in the same way.
+Dividir por um menos o decaimento elevado a k restaura a escala de uma média sobre as amostras vistas. Tanto o primeiro quanto o segundo momento são corrigidos da mesma forma.
 
-## The effect on steps
+## O efeito sobre os passos
 
-Without correction the first steps are too small and the denominator is too small. Correcting both moments makes the early steps well scaled, which matters most when training is short.
+Sem correção, os primeiros passos são pequenos demais e o denominador é pequeno demais. Corrigir ambos os momentos faz com que os passos iniciais tenham boa escala, o que é mais importante quando o treinamento é curto.
 
-To check your understanding, compute the missing weight, divide by one minus decay to k and avoid tiny early steps.
+Para verificar seu entendimento, calcule o peso que falta, divida por um menos o decaimento elevado a k e evite passos iniciais minúsculos.
 
-Bias correction is a small factor with a large effect on the first hundred steps, which is exactly where a badly scaled update can waste a run.
+A correção de viés é um fator pequeno com grande efeito sobre os primeiros cem passos, que é exatamente onde uma atualização mal escalada pode desperdiçar um treinamento.

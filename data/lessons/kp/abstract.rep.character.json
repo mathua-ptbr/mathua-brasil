@@ -1,29 +1,29 @@
 [
   {
-    "label": "Character at the identity",
-    "section": "Character at the identity",
+    "label": "Caráter na identidade",
+    "section": "Caractere na identidade",
     "subgoals": [
-      "State the relation behind characters of group representations",
-      "Identify the data in character at the identity",
-      "Carry out the character at the identity step"
+      "Enunciar a relação por trás dos caracteres das representações de grupo",
+      "Identificar os dados no caráter na identidade",
+      "Executar a etapa do caráter na identidade"
     ]
   },
   {
-    "label": "Direct sums",
-    "section": "Direct sums",
+    "label": "Somas diretas",
+    "section": "Somas diretas",
     "subgoals": [
-      "State the relation behind characters of group representations",
-      "Identify the data in direct sums",
-      "Carry out the direct sums step"
+      "Enunciar a relação por trás dos caracteres das representações de grupo",
+      "Identificar os dados nas somas diretas",
+      "Executar a etapa das somas diretas"
     ]
   },
   {
-    "label": "Orthogonality",
-    "section": "Orthogonality",
+    "label": "Ortogonalidade",
+    "section": "Ortogonalidade",
     "subgoals": [
-      "State the relation behind characters of group representations",
-      "Identify the data in orthogonality",
-      "Carry out the orthogonality step"
+      "Enunciar a relação por trás dos caracteres das representações de grupo",
+      "Identificar os dados na ortogonalidade",
+      "Executar a etapa da ortogonalidade"
     ]
   }
 ]

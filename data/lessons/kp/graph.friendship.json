@@ -1,29 +1,29 @@
 [
   {
-    "label": "The windmill",
-    "section": "The windmill",
+    "label": "O cata-vento",
+    "section": "O cata-vento",
     "subgoals": [
-      "Count the vertices",
-      "Count the edges",
-      "Count the triangles"
+      "Contar os vértices",
+      "Contar as arestas",
+      "Contar os triângulos"
     ]
   },
   {
-    "label": "The conclusion",
-    "section": "The conclusion",
+    "label": "A conclusão",
+    "section": "A conclusão",
     "subgoals": [
-      "Name the shared vertex",
-      "Show it is universal",
-      "Match the remaining vertices"
+      "Nomear o vértice compartilhado",
+      "Mostrar que ele é universal",
+      "Emparelhar os vértices restantes"
     ]
   },
   {
-    "label": "Counting the pairs",
-    "section": "Counting the pairs",
+    "label": "Contando os pares",
+    "section": "Contando os pares",
     "subgoals": [
-      "Assign a triangle to a pair",
-      "Count the triangles through the hub",
-      "Check uniqueness"
+      "Associar um triângulo a um par",
+      "Contar os triângulos que passam pelo centro",
+      "Verificar a unicidade"
     ]
   }
 ]

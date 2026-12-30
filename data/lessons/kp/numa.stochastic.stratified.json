@@ -1,29 +1,29 @@
 [
   {
-    "label": "The estimator",
-    "section": "The estimator",
+    "label": "O estimador",
+    "section": "O estimador",
     "subgoals": [
-      "Weight the stratum means",
-      "Sum the weights to one",
-      "Keep the estimator unbiased"
+      "Ponderar as médias dos estratos",
+      "Somar os pesos resultando em um",
+      "Manter o estimador não viesado"
     ]
   },
   {
-    "label": "Variance",
-    "section": "Variance",
+    "label": "Variância",
+    "section": "Variância",
     "subgoals": [
-      "Sum the within variances",
-      "Divide by the counts",
-      "Exclude between-stratum variation"
+      "Somar as variâncias dentro dos estratos",
+      "Dividir pelas contagens",
+      "Excluir a variação entre estratos"
     ]
   },
   {
-    "label": "Allocation",
-    "section": "Allocation",
+    "label": "Alocação",
+    "section": "Alocação",
     "subgoals": [
-      "Apply Neyman allocation",
-      "Try proportional allocation",
-      "Compare the variances"
+      "Aplicar a alocação de Neyman",
+      "Tentar a alocação proporcional",
+      "Comparar as variâncias"
     ]
   }
 ]

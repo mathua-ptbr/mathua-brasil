@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stopping times and secretary definitions",
-    "section": "Definition and notation",
+    "label": "Tempos de parada e definições do problema da secretária",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define stopping time, stop payoff and finite-horizon optimal stopping value recursion",
-      "Define secretary threshold policy and success probability P_n(r)",
-      "State no-information, random-order and no-recall assumptions"
+      "Definir tempo de parada, recompensa de parada e recursão do valor ótimo de parada com horizonte finito",
+      "Definir a política de limiar da secretária e a probabilidade de sucesso P_n(r)",
+      "Enunciar as hipóteses de ausência de informação, ordem aleatória e ausência de recall"
     ]
   },
   {
-    "label": "Dynamic stopping and threshold derivation",
-    "section": "Assumptions and derivation",
+    "label": "Parada dinâmica e derivação do limiar",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the two-stage stopping maximum of stop payoff and continuation expectation",
-      "Derive the secretary success probability by conditioning on the best applicant position",
-      "Explain why the optimal cutoff scales as n/e for large n"
+      "Deduzir o máximo de parada em dois estágios entre a recompensa de parada e a esperança de continuação",
+      "Deduzir a probabilidade de sucesso da secretária condicionando à posição da melhor candidata",
+      "Explicar por que o ponto de corte ótimo escala como n/e para n grande"
     ]
   },
   {
-    "label": "Optimal stopping numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos de parada ótima",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute secretary success probability for given n and cutoff r",
-      "Find the optimal cutoff for a small secretary instance",
-      "Evaluate a two-stage stopping decision by comparing offer and continuation mean"
+      "Calcular a probabilidade de sucesso da secretária para n e ponto de corte r dados",
+      "Encontrar o ponto de corte ótimo para uma instância pequena do problema da secretária",
+      "Avaliar uma decisão de parada em dois estágios comparando a oferta com a média de continuação"
     ]
   }
 ]

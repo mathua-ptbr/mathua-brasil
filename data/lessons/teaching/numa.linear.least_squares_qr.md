@@ -1,15 +1,15 @@
-# Least Squares by QR
+# Mínimos quadrados por QR
 
-**Least squares by QR:** factor the design matrix into an orthogonal and an upper-triangular factor, then solve a triangular system, avoiding the squaring of the condition number.
+**Mínimos quadrados por QR:** fatorar a matriz de planejamento em um fator ortogonal e um fator triangular superior e, em seguida, resolver um sistema triangular, evitando o quadrado do número de condição.
 
-## An orthogonal route to the fit
+## Uma rota ortogonal para o ajuste
 
-The normal equations solve least squares but square the condition number of the design matrix, so they lose accuracy on ill-conditioned problems. Factoring the matrix into an orthogonal factor and an upper-triangular factor lets the orthogonal part be dropped, leaving a triangular system of the same size. Orthogonal transformations preserve lengths, so they do not amplify rounding error.
+As equações normais resolvem mínimos quadrados, mas elevam ao quadrado o número de condição da matriz de planejamento, de modo que perdem precisão em problemas mal condicionados. Fatorar a matriz em um fator ortogonal e um fator triangular superior permite descartar a parte ortogonal, deixando um sistema triangular do mesmo tamanho. As transformações ortogonais preservam comprimentos, portanto não amplificam o erro de arredondamento.
 
-## Worked: the triangular system
+## Resolvido: o sistema triangular
 
-After the factorization the least-squares problem reduces to an upper-triangular system in the coefficients. Solving it by back-substitution gives the same fit the normal equations describe, but computed without ever forming the product of the matrix with its transpose. The residual is read from the discarded part of the transformed right-hand side.
+Após a fatoração, o problema de mínimos quadrados se reduz a um sistema triangular superior nos coeficientes. Resolvê-lo por substituição regressiva fornece o mesmo ajuste que as equações normais descrevem, mas calculado sem nunca formar o produto da matriz com sua transposta. O resíduo é lido a partir da parte descartada do lado direito transformado.
 
-## Why it is preferred
+## Por que é preferível
 
-QR is the recommended method whenever the design matrix might be ill conditioned, because it avoids the factor-of-two loss in the condition number that the normal equations introduce. Householder reflections do the zeroing stably, and pivoting can be added to handle rank deficiency by dropping the insignificant columns. The extra cost over the normal equations is modest.
+QR é o método recomendado sempre que a matriz de planejamento pode estar mal condicionada, porque evita a perda de um fator de dois no número de condição que as equações normais introduzem. As reflexões de Householder fazem o zeramento de forma estável, e o pivoteamento pode ser adicionado para lidar com deficiência de posto, descartando as colunas insignificantes. O custo extra em relação às equações normais é modesto.

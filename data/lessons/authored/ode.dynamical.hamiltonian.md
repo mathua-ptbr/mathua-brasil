@@ -1,19 +1,19 @@
-# Hamiltonian systems
+# Sistemas hamiltonianos
 
-A Hamiltonian system conserves its Hamiltonian and preserves phase-space volume. Its trajectories lie on level sets of the Hamiltonian, so the phase portrait is a contour map.
+Um sistema hamiltoniano conserva sua hamiltoniana e preserva o volume do espaço de fase. Suas trajetórias estão contidas em conjuntos de nível da hamiltoniana, de modo que o retrato de fase é um mapa de curvas de nível.
 
-## Hamilton's equations
+## Equações de Hamilton
 
-The position derivative is the momentum derivative of the Hamiltonian and the momentum derivative is minus the position derivative. The mixed signs are what make the field divergence-free.
+A derivada da posição é a derivada da hamiltoniana em relação ao momento, e a derivada do momento é o negativo da derivada da hamiltoniana em relação à posição. Os sinais trocados são o que torna o campo com divergente nulo.
 
-## Conservation
+## Conservação
 
-Differentiating the Hamiltonian along a trajectory and substituting the equations gives zero. The Hamiltonian is therefore constant on every orbit, and each orbit stays on one level set.
+Derivar a hamiltoniana ao longo de uma trajetória e substituir as equações resulta em zero. A hamiltoniana é, portanto, constante em toda órbita, e cada órbita permanece em um único conjunto de nível.
 
-## Volume and spectra
+## Volume e espectro
 
-The divergence of a Hamiltonian field is zero, so the flow preserves area in the plane and volume in higher dimensions. A linearised Hamiltonian system has eigenvalues in opposite pairs, which rules out a stable node.
+O divergente de um campo hamiltoniano é zero, de modo que o fluxo preserva a área no plano e o volume em dimensões superiores. Um sistema hamiltoniano linearizado tem autovalores em pares opostos, o que exclui a possibilidade de um nó estável.
 
-To check your understanding, write both equations, differentiate the Hamiltonian and compute the divergence.
+Para verificar sua compreensão, escreva as duas equações, derive a hamiltoniana e calcule o divergente.
 
-The level sets explain why a Hamiltonian system has no attractor, and the eigenvalue pairing explains why its fixed points are saddles or centres.
+Os conjuntos de nível explicam por que um sistema hamiltoniano não tem atrator, e o pareamento de autovalores explica por que seus pontos fixos são selas ou centros.

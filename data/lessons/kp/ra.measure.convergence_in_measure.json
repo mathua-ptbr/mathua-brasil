@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Fix an epsilon",
-      "Measure the superlevel set",
-      "Take the limit in n"
+      "Fixar um épsilon",
+      "Medir o conjunto de supernível",
+      "Tomar o limite em n"
     ]
   },
   {
-    "label": "Almost everywhere versus in measure",
-    "section": "Almost everywhere versus in measure",
+    "label": "Quase em toda parte versus em medida",
+    "section": "Quase em toda parte versus em medida",
     "subgoals": [
-      "Show almost everywhere implies in measure",
-      "Give a sequence converging only in measure",
-      "Compare the two modes"
+      "Mostrar que quase em toda parte implica em medida",
+      "Dar uma sequência que converge apenas em medida",
+      "Comparar os dois modos"
     ]
   },
   {
-    "label": "Cauchy in measure",
-    "section": "Cauchy in measure",
+    "label": "Cauchy em medida",
+    "section": "Cauchy em medida",
     "subgoals": [
-      "Define a Cauchy sequence in measure",
-      "Extract an almost everywhere convergent subsequence",
-      "Complete the argument"
+      "Definir uma sequência de Cauchy em medida",
+      "Extrair uma subsequência convergente quase em toda parte",
+      "Completar o argumento"
     ]
   }
 ]

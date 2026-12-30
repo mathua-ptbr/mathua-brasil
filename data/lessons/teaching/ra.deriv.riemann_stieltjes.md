@@ -1,19 +1,19 @@
-# The Riemann-Stieltjes Integral
+# A Integral de Riemann-Stieltjes
 
-## Riemann-Stieltjes sums
+## Somas de Riemann-Stieltjes
 
-The Riemann-Stieltjes integral replaces the length increment of a subinterval by the increment of an integrator function g. A sum uses values of f at sample points multiplied by the corresponding changes in g. When g is the identity, the construction reduces to the ordinary Riemann integral.
+A integral de Riemann-Stieltjes substitui o incremento de comprimento de um subintervalo pelo incremento de uma função integradora g. Uma soma usa valores de f em pontos amostrais multiplicados pelas variações correspondentes em g. Quando g é a identidade, a construção se reduz à integral de Riemann comum.
 
-The integrator need not be differentiable. It may be a step function, in which case the integral picks out weighted jumps, or a monotone function, in which case the increments are nonnegative. This flexibility lets one express sums, weighted averages and distribution functions in a single framework.
+A integradora não precisa ser diferenciável. Ela pode ser uma função escada, caso em que a integral destaca saltos ponderados, ou uma função monótona, caso em que os incrementos são não negativos. Essa flexibilidade permite expressar somas, médias ponderadas e funções de distribuição em um único arcabouço.
 
-## Integration by parts
+## Integração por partes
 
-Integration by parts has a symmetric form for Riemann-Stieltjes integrals: the integral of f with respect to g plus the integral of g with respect to f equals the boundary term. The formula holds when the integrals exist and the boundary values are interpreted correctly, and it is often the easiest way to evaluate one of the two integrals.
+A integração por partes tem uma forma simétrica para integrais de Riemann-Stieltjes: a integral de f em relação a g mais a integral de g em relação a f é igual ao termo de fronteira. A fórmula vale quando as integrais existem e os valores de fronteira são interpretados corretamente, e costuma ser a maneira mais fácil de calcular uma das duas integrais.
 
-The formula is especially useful when one integrator is smooth and the other is a step function. It transfers the jump from one factor to the other and can turn a sum into an ordinary integral. The boundary term must not be forgotten, since it carries the contribution of the endpoints.
+A fórmula é especialmente útil quando uma das integradoras é suave e a outra é uma função escada. Ela transfere o salto de um fator para o outro e pode transformar uma soma em uma integral comum. O termo de fronteira não deve ser esquecido, pois carrega a contribuição dos extremos.
 
-## When the integral exists
+## Quando a integral existe
 
-If f is continuous and g has bounded variation, the Riemann-Stieltjes integral exists. Continuity of f controls the sampling error, while bounded variation of g controls the total increment. Either hypothesis alone is not enough in every formulation, so the pair is the standard sufficient condition.
+Se f é contínua e g tem variação limitada, a integral de Riemann-Stieltjes existe. A continuidade de f controla o erro de amostragem, enquanto a variação limitada de g controla o incremento total. Nenhuma das hipóteses, isoladamente, é suficiente em toda formulação, de modo que o par é a condição suficiente padrão.
 
-If g is continuously differentiable, the Stieltjes integral equals the ordinary integral of f times the derivative of g. If g is a step function, the integral becomes a finite sum of values of f times the jumps. These two reductions cover most computations and explain why the Stieltjes notation is a unifying device rather than a new difficulty.
+Se g é continuamente diferenciável, a integral de Stieltjes é igual à integral comum de f vezes a derivada de g. Se g é uma função escada, a integral se torna uma soma finita de valores de f vezes os saltos. Essas duas reduções cobrem a maior parte dos cálculos e explicam por que a notação de Stieltjes é um recurso unificador, e não uma nova dificuldade.

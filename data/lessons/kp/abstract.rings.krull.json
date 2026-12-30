@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Build a chain",
-      "Count inclusions",
-      "Take the supremum"
+      "Construir uma cadeia",
+      "Contar as inclusões",
+      "Tomar o supremo"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Check the field",
-      "Check the integers",
-      "Check the polynomial ring"
+      "Verificar o corpo",
+      "Verificar os inteiros",
+      "Verificar o anel de polinômios"
     ]
   },
   {
-    "label": "Local rings",
-    "section": "Local rings",
+    "label": "Anéis locais",
+    "section": "Anéis locais",
     "subgoals": [
-      "Find the maximal ideal",
-      "Count generators",
-      "Compare with the dimension"
+      "Encontrar o ideal maximal",
+      "Contar os geradores",
+      "Comparar com a dimensão"
     ]
   }
 ]

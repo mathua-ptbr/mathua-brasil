@@ -1,16 +1,16 @@
 [
   {
-    "label": "Following the tangent",
-    "section": "Following the tangent",
+    "label": "Seguindo a reta tangente",
+    "section": "Seguindo a tangente",
     "subgoals": [
-      "Draw the tangent at the current guess",
-      "Find its intercept with the axis",
-      "Take that intercept as the next guess"
+      "Trace a reta tangente no palpite atual",
+      "Encontre sua interseção com o eixo",
+      "Tome essa interseção como o próximo palpite"
     ],
     "visual": {
       "type": "numa.roots",
-      "title": "Follow the tangent to the axis",
-      "caption": "Newton evaluates the function and its derivative at the current guess, draws the tangent, and takes its x-intercept as the next guess. The markers and tangent lines are the actual iterates, not an illustration of them.",
+      "title": "Siga a reta tangente até o eixo",
+      "caption": "Newton calcula o valor da função e de sua derivada no palpite atual, traça a reta tangente e toma sua interseção com o eixo x como o próximo palpite. Os marcadores e as retas tangentes são as iterações reais, não uma ilustração delas.",
       "params": {
         "fn": "cubic",
         "method": "newton",
@@ -20,33 +20,33 @@
         "iterations": 5
       },
       "predict": {
-        "question": "For x³ − x − 1, Newton starts at x = 1. What is the next guess?",
+        "question": "Para x³ − x − 1, Newton começa em x = 1. Qual é o próximo palpite?",
         "options": [
-          "1.25",
+          "1,25",
           "2",
-          "1.5"
+          "1,5"
         ],
         "answer": 2,
-        "explain": "f(1) = −1 and f′(1) = 2. The tangent intercept is x − f(x)/f′(x) = 1 − (−1)/2 = 1.5."
+        "explain": "f(1) = −1 e f′(1) = 2. A interseção da reta tangente é x − f(x)/f′(x) = 1 − (−1)/2 = 1,5."
       }
     }
   },
   {
-    "label": "Worked: one step for a square root",
-    "section": "Worked: one step for a square root",
+    "label": "Resolvido: um passo para uma raiz quadrada",
+    "section": "Resolvido: um passo para uma raiz quadrada",
     "subgoals": [
-      "Substitute into the Newton formula",
-      "Simplify for the square function",
-      "Take one step and note the improvement"
+      "Substitua na fórmula de Newton",
+      "Simplifique para a função quadrado",
+      "Dê um passo e observe a melhoria"
     ]
   },
   {
-    "label": "Quadratic convergence and its price",
-    "section": "Quadratic convergence and its price",
+    "label": "Convergência quadrática e seu preço",
+    "section": "Convergência quadrática e seu preço",
     "subgoals": [
-      "State the quadratic rate",
-      "Note the need for the derivative",
-      "See how a bad guess breaks it"
+      "Enuncie a taxa quadrática",
+      "Observe a necessidade da derivada",
+      "Veja como um palpite ruim a quebra"
     ]
   }
 ]

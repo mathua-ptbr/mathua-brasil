@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: Basel at 2",
-    "section": "Worked: Basel at 2",
+    "label": "Resolvido: Basel em 2",
+    "section": "Resolvido: Basileia em 2",
     "subgoals": [
-      "Add the first four reciprocal squares",
-      "Compare the partial sum to pi-squared over 6",
-      "Confirm the sum sits below the limit"
+      "Somar os quatro primeiros inversos de quadrados",
+      "Comparar a soma parcial com pi ao quadrado sobre 6",
+      "Confirmar que a soma fica abaixo do limite"
     ]
   },
   {
-    "label": "Worked: Euler product at 2",
-    "section": "Worked: Euler product at 2",
+    "label": "Resolvido: produto de Euler em 2",
+    "section": "Resolvido: produto de Euler em 2",
     "subgoals": [
-      "Evaluate the p=2 factor as 4/3",
-      "Multiply by the p=3 factor 9/8",
-      "Read the running product toward pi-squared over 6"
+      "Calcular o fator p=2 como 4/3",
+      "Multiplicar pelo fator p=3, 9/8",
+      "Acompanhar o produto parcial tendendo a pi ao quadrado sobre 6"
     ]
   },
   {
-    "label": "Worked: pole and zeros",
-    "section": "Worked: pole and zeros",
+    "label": "Resolvido: polo e zeros",
+    "section": "Resolvido: polo e zeros",
     "subgoals": [
-      "Locate the pole at s=1",
-      "Place the trivial zeros at negative even integers",
-      "State the Riemann hypothesis for the rest"
+      "Localizar o polo em s=1",
+      "Colocar os zeros triviais nos inteiros pares negativos",
+      "Enunciar a hipótese de Riemann para os demais"
     ]
   }
 ]

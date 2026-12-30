@@ -1,29 +1,29 @@
 [
   {
-    "label": "Same shape, different metric",
-    "section": "Same shape, different metric",
+    "label": "Mesma forma, métrica diferente",
+    "section": "Mesma forma, métrica diferente",
     "subgoals": [
-      "Compare open sets, not distances",
-      "Stretch without tearing",
-      "Match a square with a circle"
+      "Comparar conjuntos abertos, não distâncias",
+      "Esticar sem rasgar",
+      "Fazer corresponder um quadrado a um círculo"
     ]
   },
   {
-    "label": "Worked: the open interval is the line",
-    "section": "Worked: the open interval is the line",
+    "label": "Resolvido: o intervalo aberto é a reta",
+    "section": "Resolvido: o intervalo aberto é a reta",
     "subgoals": [
-      "Apply tan(pi(x - 1/2))",
-      "Send the endpoints to infinity",
-      "Invert with arctan"
+      "Aplicar tan(pi(x - 1/2))",
+      "Enviar os extremos ao infinito",
+      "Inverter com arctan"
     ]
   },
   {
-    "label": "Topological invariants",
-    "section": "Topological invariants",
+    "label": "Invariantes topológicos",
+    "section": "Invariantes topológicos",
     "subgoals": [
-      "Preserve connectedness",
-      "Preserve compactness",
-      "Use a missing invariant to separate spaces"
+      "Preservar a conexidade",
+      "Preservar a compacidade",
+      "Usar um invariante ausente para separar espaços"
     ]
   }
 ]

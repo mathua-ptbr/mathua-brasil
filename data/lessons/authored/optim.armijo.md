@@ -1,17 +1,17 @@
-# The Armijo condition
+# A condição de Armijo
 
-The Armijo condition accepts a step only when the objective decreases by at least a fixed fraction of what the first-order model predicts. It prevents a line search from accepting a step that is technically downhill but barely so, and it is the sufficient-decrease half of the Wolfe conditions.
+A condição de Armijo aceita um passo somente quando o objetivo diminui em pelo menos uma fração fixa do que o modelo de primeira ordem prevê. Ela impede que uma busca linear aceite um passo que é tecnicamente descendente, mas apenas ligeiramente, e é a metade de diminuição suficiente das condições de Wolfe.
 
-## Testing sufficient decrease
+## Testando a diminuição suficiente
 
-Compute the predicted decrease as the step size times the inner product of the gradient with the direction. The condition compares the actual decrease with a fraction, usually small, of that prediction. If the actual decrease is at least the fraction, the step passes. The test needs two evaluations per trial: the current point and the trial point.
+Calcule a diminuição prevista como o tamanho do passo vezes o produto interno do gradiente com a direção. A condição compara a diminuição real com uma fração, geralmente pequena, dessa previsão. Se a diminuição real for pelo menos a fração, o passo é aceito. O teste precisa de duas avaliações por tentativa: o ponto atual e o ponto de teste.
 
-## Choosing a backtracking step
+## Escolhendo um passo de retrocesso
 
-Start with a trial size and shrink it by a fixed factor until the condition holds. Each shrink costs one evaluation. The number of shrinks is usually small near a good direction and larger when the direction is poor. The final accepted size is what the method uses for the update.
+Comece com um tamanho de teste e reduza-o por um fator fixo até que a condição seja satisfeita. Cada redução custa uma avaliação. O número de reduções geralmente é pequeno perto de uma boa direção e maior quando a direção é ruim. O tamanho final aceito é o que o método usa para a atualização.
 
-## Comparing two trial steps
+## Comparando dois passos de teste
 
-Two trial sizes can be compared by their predicted and actual decreases. The larger size that still satisfies the condition is generally preferred, because it makes more progress. A size that fails the condition is rejected regardless of how large its predicted decrease was.
+Dois tamanhos de teste podem ser comparados por suas diminuições previstas e reais. O tamanho maior que ainda satisfaz a condição é geralmente preferido, porque faz mais progresso. Um tamanho que falha na condição é rejeitado, independentemente de quão grande tenha sido sua diminuição prevista.
 
-Sufficient decrease is the cheapest safeguard against a useless step. It is one inequality, it needs no second derivative, and it is the part of a line search that guarantees the objective sequence decreases.
+A diminuição suficiente é a salvaguarda mais barata contra um passo inútil. É uma única inequação, não precisa da segunda derivada e é a parte de uma busca linear que garante que a sequência de objetivos diminua.

@@ -1,37 +1,37 @@
-# Lie derivative and flows
+# Derivada de Lie e fluxos
 
-The Lie derivative measures change along the flow of a vector field. It is the directional derivative on functions, the Lie bracket on vector fields and is governed by Cartan's formula on forms.
+A derivada de Lie mede a variação ao longo do fluxo de um campo vetorial. É a derivada direcional sobre funções, o colchete de Lie sobre campos vetoriais e é regida pela fórmula de Cartan sobre formas.
 
-## Definition
+## Definição
 
-Let $X$ be a smooth vector field on a manifold $M$. Its flow is the local one-parameter family of diffeomorphisms $\varphi_t$ satisfying $\dot\varphi_t(p)=X(\varphi_t(p))$ and $\varphi_0(p)=p$. The Lie derivative of a function is $\mathcal L_Xf=X(f)$. For vector fields $Y$,
+Seja $X$ um campo vetorial suave em uma variedade $M$. Seu fluxo é a família local a um parâmetro de difeomorfismos $\varphi_t$ que satisfaz $\dot\varphi_t(p)=X(\varphi_t(p))$ e $\varphi_0(p)=p$. A derivada de Lie de uma função é $\mathcal L_Xf=X(f)$. Para campos vetoriais $Y$,
 $$[X,Y](f)=X(Y(f))-Y(X(f)).$$
-For a $k$-form $\omega$,
+Para uma $k$-forma $\omega$,
 $$(\mathcal L_X\omega)(X_1,\dots,X_k)=X(\omega(X_1,\dots,X_k))-\sum_{i=1}^k\omega(X_1,\dots,[X,X_i],\dots,X_k).$$
-A vector field is complete if its flow exists for all $t\in\mathbb R$.
+Um campo vetorial é completo se seu fluxo existe para todo $t\in\mathbb R$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Cartan's magic formula states
+**Teorema.** A fórmula mágica de Cartan afirma que
 $$\mathcal L_X\omega=i_X\,d\omega+d(i_X\omega)$$
-for every differential form $\omega$. The Lie derivative commutes with $d$ and satisfies $[\mathcal L_X,\mathcal L_Y]=\mathcal L_{[X,Y]}$. On a compact manifold every smooth vector field is complete; on a noncompact manifold compact support ensures completeness.
+para toda forma diferencial $\omega$. A derivada de Lie comuta com $d$ e satisfaz $[\mathcal L_X,\mathcal L_Y]=\mathcal L_{[X,Y]}$. Em uma variedade compacta, todo campo vetorial suave é completo; em uma variedade não compacta, o suporte compacto garante a completude.
 
-**Proof sketch.** Local existence and uniqueness of flows follow from the Picard-Lindelöf theorem in a coordinate chart, with smooth dependence on the initial point. Naturality under diffeomorphisms identifies the flow derivative of a vector field with the commutator. In coordinates Cartan's formula follows from the Leibniz rule for contractions and partial derivatives; both sides are natural, so the identity is global. On compact $M$ finitely many local flow intervals cover a neighborhood of $\{0\}\times M$, allowing extension to arbitrary time.
+**Esboço da demonstração.** A existência e a unicidade locais dos fluxos decorrem do teorema de Picard-Lindelöf em uma carta coordenada, com dependência suave em relação ao ponto inicial. A naturalidade sob difeomorfismos identifica a derivada do fluxo de um campo vetorial com o comutador. Em coordenadas, a fórmula de Cartan decorre da regra de Leibniz para contrações e derivadas parciais; ambos os lados são naturais, logo a identidade é global. Em $M$ compacta, finitos intervalos locais de fluxo cobrem uma vizinhança de $\{0\}\times M$, permitindo a extensão a um tempo arbitrário.
 
-## Worked example
+## Exemplo resolvido
 
-On $\mathbb R^2$ let $X=x\partial_y-y\partial_x$ and $f(x,y)=x^2+y^2$. Then
+Em $\mathbb R^2$, sejam $X=x\partial_y-y\partial_x$ e $f(x,y)=x^2+y^2$. Então
 $$\mathcal L_Xf=X(f)=x(2y)-y(2x)=0,$$
-so $f$ is constant along rotations. For a bracket example take $X=\partial_x$ and $Y=x\partial_y$. Then $[X,Y]f=f_{yx}+f_y+x f_{xy}-f_{xy}-x f_{xy}=f_y$, so $[X,Y]=\partial_y$.
+logo $f$ é constante ao longo das rotações. Para um exemplo de colchete, tomem $X=\partial_x$ e $Y=x\partial_y$. Então $[X,Y]f=f_{yx}+f_y+x f_{xy}-f_{xy}-x f_{xy}=f_y$, logo $[X,Y]=\partial_y$.
 
-## Counterexample
+## Contraexemplo
 
-On $\mathbb R$ the vector field $X(x)=x^2\partial_x$ has flow $x(t)=x_0/(1-tx_0)$ starting from $x_0$. For $x_0>0$ the solution blows up at $t=1/x_0$, so $X$ is not complete. Compactness or compact support is a genuine hypothesis.
+Em $\mathbb R$, o campo vetorial $X(x)=x^2\partial_x$ tem fluxo $x(t)=x_0/(1-tx_0)$ partindo de $x_0$. Para $x_0>0$, a solução explode em $t=1/x_0$, logo $X$ não é completo. A compacidade ou o suporte compacto é uma hipótese genuína.
 
-## Common misconceptions
+## Erros comuns
 
-Do not differentiate vector components and call the result a Lie derivative; that ignores frame variation and is not coordinate-invariant. Also, flows of noncomplete fields are only local. In Cartan's formula the contraction $i_X$ lowers degree by one and the two terms have different degrees until the exterior derivative is applied.
+Não derive as componentes do vetor e chame o resultado de derivada de Lie; isso ignora a variação do referencial e não é invariante por coordenadas. Além disso, fluxos de campos não completos são apenas locais. Na fórmula de Cartan, a contração $i_X$ baixa o grau em uma unidade e os dois termos têm graus diferentes até que a derivada exterior seja aplicada.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on tangent maps and flows. It is used in the Frobenius theorem, curvature and Cartan's structure equations on bundles.
+Baseia-se em aplicações tangentes e fluxos. É usada no teorema de Frobenius, na curvatura e nas equações de estrutura de Cartan em fibrados.

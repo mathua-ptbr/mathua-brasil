@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kirchhoff's junction rule for branch currents",
-    "section": "Kirchhoff's junction rule for branch currents",
+    "label": "Lei dos nós de Kirchhoff para correntes de ramo",
+    "section": "Lei dos nós de Kirchhoff para correntes de ramo",
     "subgoals": [
-      "Sum signed currents entering and leaving a circuit node using conservation of charge",
-      "Solve for an unknown branch current and interpret a negative value as reversed flow",
-      "Determine how many independent junction equations exist in a multi-node circuit"
+      "Somar as correntes com sinal que entram e saem de um nó do circuito usando a conservação da carga",
+      "Resolver para uma corrente de ramo desconhecida e interpretar um valor negativo como fluxo invertido",
+      "Determinar quantas equações de nó independentes existem em um circuito com vários nós"
     ]
   },
   {
-    "label": "Single-loop circuit current and terminal voltage",
-    "section": "Single-loop circuit current and terminal voltage",
+    "label": "Corrente e tensão terminal em circuito de malha única",
+    "section": "Corrente e tensão terminal em circuito de malha única",
     "subgoals": [
-      "Apply consistent sign conventions for batteries and resistors around a closed loop",
-      "Compute circuit current and battery terminal voltage V_term = E - I r",
-      "Check open-circuit and short-circuit limits of a real voltage source"
+      "Aplicar convenções de sinal consistentes para baterias e resistores ao longo de uma malha fechada",
+      "Calcular a corrente do circuito e a tensão terminal da bateria V_term = E - I r",
+      "Verificar os limites de circuito aberto e curto-circuito de uma fonte de tensão real"
     ]
   },
   {
-    "label": "Two-loop DC network current analysis",
-    "section": "Two-loop DC network current analysis",
+    "label": "Análise de correntes em rede CC de duas malhas",
+    "section": "Análise de correntes em rede CC de duas malhas",
     "subgoals": [
-      "Formulate independent junction and loop equations for a two-loop circuit",
-      "Solve the resulting linear system for shared-branch and outer-branch currents",
-      "Verify power conservation between voltage sources and resistive loads"
+      "Formular equações independentes de nó e de malha para um circuito de duas malhas",
+      "Resolver o sistema linear resultante para as correntes do ramo compartilhado e dos ramos externos",
+      "Verificar a conservação de potência entre fontes de tensão e cargas resistivas"
     ]
   }
 ]

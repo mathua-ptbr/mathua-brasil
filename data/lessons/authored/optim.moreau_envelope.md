@@ -1,21 +1,21 @@
-# The Moreau envelope
+# O envelope de Moreau
 
-The Moreau envelope smooths a function by minimising it plus a distance penalty. The smoothed function shares the minimisers of the original.
+O envelope de Moreau suaviza uma função minimizando-a mais uma penalidade de distância. A função suavizada compartilha os minimizadores da original.
 
-## The envelope
+## O envelope
 
-The envelope at a point is the smallest value of the function plus the scaled squared distance. It is always at least as small as the function itself.
+O envelope em um ponto é o menor valor da função mais a distância quadrática escalonada. Ele é sempre pelo menos tão pequeno quanto a própria função.
 
-## The gradient
+## O gradiente
 
-The gradient of the envelope is the scaled displacement from the point to its proximal image. That identity is what makes the envelope useful for optimisation.
+O gradiente do envelope é o deslocamento escalonado do ponto até sua imagem proximal. Essa identidade é o que torna o envelope útil para otimização.
 
-## The smoothing effect
+## O efeito de suavização
 
-A larger smoothing parameter gives a flatter envelope. The original function is recovered in the limit as the parameter goes to zero.
+Um parâmetro de suavização maior produz um envelope mais plano. A função original é recuperada no limite quando o parâmetro tende a zero.
 
-To check your understanding, compute the proximal image, subtract the proximal image from the point and evaluate the original at the point.
+Para verificar seu entendimento, calcule a imagem proximal, subtraia a imagem proximal do ponto e calcule o valor da função original no ponto.
 
-The envelope is convex whenever the original function is convex. Its gradient need not exist for the original, which is the point of the construction.
+O envelope é convexo sempre que a função original é convexa. Seu gradiente pode não existir para a função original, o que é justamente o propósito da construção.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

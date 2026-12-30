@@ -1,49 +1,49 @@
 [
   {
-    "label": "Identify the active set",
-    "section": "Identifying active constraints",
+    "label": "Identificar o conjunto ativo",
+    "section": "Identificando restrições ativas",
     "subgoals": [
-      "evaluate each constraint",
-      "compare with its bound",
-      "apply the solver tolerance"
+      "calcular o valor de cada restrição",
+      "comparar com o seu limite",
+      "aplicar a tolerância do solver"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "The binding constraints",
-      "caption": "At the optimum the point lies on both resource lines at once. An active constraint has zero slack; x ≥ 0 and y ≥ 0 still have room, so they are inactive.",
+      "title": "As restrições ativas",
+      "caption": "No ótimo, o ponto está sobre as duas retas de recursos ao mesmo tempo. Uma restrição ativa tem folga zero; x ≥ 0 e y ≥ 0 ainda têm folga, portanto são inativas.",
       "params": {
         "mode": "feasible",
         "candidateX": 2,
         "candidateY": 1
       },
       "predict": {
-        "question": "At the optimum (2, 1), which constraints are active?",
+        "question": "No ótimo (2, 1), quais restrições são ativas?",
         "options": [
-          "x ≥ 0 and y ≥ 0",
-          "x + 2y ≤ 4 and 2x + y ≤ 5",
-          "Only x + 2y ≤ 4"
+          "x ≥ 0 e y ≥ 0",
+          "x + 2y ≤ 4 e 2x + y ≤ 5",
+          "Apenas x + 2y ≤ 4"
         ],
         "answer": 1,
-        "explain": "At (2, 1), x + 2y = 4 and 2x + y = 5, so both resource constraints have zero slack. The bounds x ≥ 0 and y ≥ 0 are slack by 2 and 1."
+        "explain": "Em (2, 1), x + 2y = 4 e 2x + y = 5, então ambas as restrições de recursos têm folga zero. As restrições x ≥ 0 e y ≥ 0 têm folga 2 e 1, respectivamente."
       }
     }
   },
   {
-    "label": "Test a candidate",
-    "section": "Testing a candidate",
+    "label": "Testar um candidato",
+    "section": "Testando um candidato",
     "subgoals": [
-      "assume an active set",
-      "solve the stationarity system",
-      "set inactive multipliers to zero"
+      "supor um conjunto ativo",
+      "resolver o sistema de estacionariedade",
+      "igualar a zero os multiplicadores das restrições inativas"
     ]
   },
   {
-    "label": "Count active constraints",
-    "section": "Counting active inequalities",
+    "label": "Contar as restrições ativas",
+    "section": "Contando desigualdades ativas",
     "subgoals": [
-      "relate the count to dimension",
-      "recognise vertices and edges",
-      "check the geometry"
+      "relacionar a contagem com a dimensão",
+      "reconhecer vértices e arestas",
+      "verificar a geometria"
     ]
   }
 ]

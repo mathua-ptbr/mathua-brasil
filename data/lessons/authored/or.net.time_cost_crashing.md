@@ -1,45 +1,45 @@
-# Project crashing and time-cost tradeoffs
+# Compressão de projeto e tradeoffs de tempo-custo
 
-Project crashing buys shorter schedules by paying extra to reduce activity durations. In the linear crashing model each activity has a normal time and cost together with a crash time and cost and duration reductions cost a constant marginal amount per unit time up to a limit. Choosing which activities to crash turns project duration reduction into a cost minimization problem coupled with critical path analysis.
+A compressão de projeto compra cronogramas mais curtos pagando um custo extra para reduzir as durações das atividades. No modelo de compressão linear, cada atividade tem um tempo e um custo normais, juntamente com um tempo e um custo de compressão, e as reduções de duração custam um valor marginal constante por unidade de tempo até um limite. Escolher quais atividades comprimir transforma a redução da duração do projeto em um problema de minimização de custo acoplado à análise do caminho crítico.
 
-## Definition and notation
+## Definição e notação
 
-For activity $a$, let $n_a$ be normal time, $c^N_a$ normal cost, $t_a$ crash time and $c^C_a$ crash cost, with $t_a \le n_a$ and $c^C_a \ge c^N_a$. The maximum crash amount is $n_a - t_a$. The linear crash cost slope is
+Para a atividade $a$, seja $n_a$ o tempo normal, $c^N_a$ o custo normal, $t_a$ o tempo de compressão e $c^C_a$ o custo de compressão, com $t_a \le n_a$ e $c^C_a \ge c^N_a$. A compressão máxima é $n_a - t_a$. A inclinação do custo de compressão linear é
 $$s_a = \frac{c^C_a - c^N_a}{n_a - t_a}.$$
-If the activity is crashed by $x_a$ units with $0 \le x_a \le n_a - t_a$, its duration is $n_a - x_a$ and its direct cost is $c^N_a + s_a x_a$. The project duration $T(x)$ is the length of the longest path under crashed durations and the crashing problem minimizes total crash cost subject to $T(x) \le T_{\text{target}}$.
+Se a atividade for comprimida em $x_a$ unidades com $0 \le x_a \le n_a - t_a$, sua duração é $n_a - x_a$ e seu custo direto é $c^N_a + s_a x_a$. A duração do projeto $T(x)$ é o comprimento do caminho mais longo sob as durações comprimidas, e o problema de compressão minimiza o custo total de compressão sujeito a $T(x) \le T_{\text{target}}$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The linear model assumes cost and duration trade off along a straight line between the normal and crash points, crash limits are hard bounds and activity costs are additive. It assumes precedence stays fixed and resources are unlimited. In a network, reducing duration on an activity that is not on any critical path does not shorten the project, because a longer critical path still sets the makespan.
+O modelo linear supõe que custo e duração se trocam ao longo de uma reta entre os pontos normal e de compressão, que os limites de compressão são restrições rígidas e que os custos das atividades são aditivos. Supõe que a precedência permanece fixa e que os recursos são ilimitados. Em uma rede, reduzir a duração de uma atividade que não está em nenhum caminho crítico não encurta o projeto, porque um caminho crítico mais longo ainda determina o makespan.
 
-For a chain of activities whose durations all add to project length, crashing one unit on activity $a$ shortens the chain by one unit at marginal cost $s_a$. To reduce total duration by $R$ units at minimum cost, sort activities by increasing slope and use the cheapest available crash capacity first, continuing until $R$ units of reduction have been purchased. This greedy exchange argument is optimal for a single chain because all reduction units on the chain are perfect substitutes: buying a more expensive unit while a cheaper unit with remaining capacity exists can be improved by swapping.
+Para uma cadeia de atividades cujas durações somam o comprimento do projeto, comprimir uma unidade na atividade $a$ encurta a cadeia em uma unidade a um custo marginal $s_a$. Para reduzir a duração total em $R$ unidades com custo mínimo, ordene as atividades por inclinação crescente e use primeiro a capacidade de compressão mais barata disponível, continuando até que $R$ unidades de redução tenham sido compradas. Esse argumento de troca guloso é ótimo para uma única cadeia porque todas as unidades de redução na cadeia são substitutas perfeitas: comprar uma unidade mais cara enquanto existe uma unidade mais barata com capacidade restante pode ser melhorado por uma troca.
 
-In a general network the marginal cost of shortening the project by one unit is the minimum cut capacity in a critical-path subnetwork whose arc capacities are crash slopes and whose bounds reflect remaining crash room. Repeatedly crashing the minimum-cost cut of critical activities yields the optimal time-cost curve. The derivation uses the max-flow min-cut theorem on the critical subnetwork: any project-duration reduction must shorten every currently longest path, so the crashed activities must intersect every critical path, which is exactly a cut.
+Em uma rede geral, o custo marginal de encurtar o projeto em uma unidade é a capacidade do corte mínimo em uma sub-rede de caminho crítico cujas capacidades dos arcos são as inclinações de compressão e cujos limites refletem a margem de compressão restante. Comprimir repetidamente o corte de custo mínimo das atividades críticas produz a curva ótima de tempo-custo. A dedução usa o teorema do fluxo máximo-corte mínimo na sub-rede crítica: qualquer redução da duração do projeto deve encurtar todo caminho atualmente mais longo, então as atividades comprimidas devem intersectar todo caminho crítico, o que é exatamente um corte.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Trial-and-error crashing can be organized as follows. First compute normal critical paths and project duration. Second identify crashable activities on critical paths and their slopes. Third choose the cheapest feasible way to reduce duration by one unit, either a single critical activity or a cut of parallel critical paths. Fourth update durations, recompute critical paths and repeat until the target is reached or no reduction capacity remains.
+A compressão por tentativa e erro pode ser organizada da seguinte forma. Primeiro, calcule os caminhos críticos normais e a duração do projeto. Segundo, identifique as atividades comprimíveis nos caminhos críticos e suas inclinações. Terceiro, escolha a maneira viável mais barata de reduzir a duração em uma unidade, seja uma única atividade crítica, seja um corte de caminhos críticos paralelos. Quarto, atualize as durações, recalcule os caminhos críticos e repita até que o alvo seja atingido ou não reste capacidade de redução.
 
-Worked example. An activity has normal cost 200 and can be crashed by 3 time units at a linear crashing cost of 30 per unit. Its total cost after crashing the full 3 units is
+Exemplo resolvido. Uma atividade tem custo normal 200 e pode ser comprimida em 3 unidades de tempo a um custo de compressão linear de 30 por unidade. Seu custo total após comprimir as 3 unidades completas é
 $$200 + 30 \times 3 = 200 + 90 = 290.$$
-For a slope calculation, suppose normal time is 12 at cost 100 and crash time is 4 at cost 340. The slope is
-$$s = \frac{340 - 100}{12 - 4} = \frac{240}{8} = 30 \text{ per time unit}.$$
+Para um cálculo de inclinação, suponha que o tempo normal seja 12 a um custo de 100 e o tempo de compressão seja 4 a um custo de 340. A inclinação é
+$$s = \frac{340 - 100}{12 - 4} = \frac{240}{8} = 30 \text{ por unidade de tempo}.$$
 
-For a serial chain with three activities, activity 1 costs 10 per day and allows 2 crash days, activity 2 costs 25 per day and allows 3 crash days and activity 3 costs 15 per day and allows 4 crash days. To shorten the chain by 5 days, purchase the two cheapest days from activity 1 at 10 per day and three days from activity 3 at 15 per day. The minimum cost is
+Para uma cadeia serial com três atividades, a atividade 1 custa 10 por dia e permite 2 dias de compressão, a atividade 2 custa 25 por dia e permite 3 dias de compressão, e a atividade 3 custa 15 por dia e permite 4 dias de compressão. Para encurtar a cadeia em 5 dias, compre os dois dias mais baratos da atividade 1 a 10 por dia e três dias da atividade 3 a 15 por dia. O custo mínimo é
 $$2 \times 10 + 3 \times 15 = 20 + 45 = 65.$$
 
-## Counterexample
+## Contraexemplo
 
-Crashing the globally cheapest activity in a network can be wasted if that activity lies only on a noncritical path. Suppose two parallel paths have durations 10 and 6. Crashing an activity on the 6-unit path by 2 days reduces its length to 4, but the project duration remains 10 because the other path is unchanged. Cost increases with no schedule benefit.
+Comprimir a atividade globalmente mais barata em uma rede pode ser desperdício se essa atividade estiver apenas em um caminho não crítico. Suponha que dois caminhos paralelos tenham durações 10 e 6. Comprimir uma atividade no caminho de 6 unidades em 2 dias reduz seu comprimento para 4, mas a duração do projeto permanece 10 porque o outro caminho não mudou. O custo aumenta sem benefício no cronograma.
 
-A second failure is crashing one critical activity beyond the point where a parallel path becomes critical. After that point further reduction on the first path does not reduce the project duration unless the newly critical path is also compressed. A linear model that ignores slack recomputation overspends.
+Uma segunda falha é comprimir uma atividade crítica além do ponto em que um caminho paralelo se torna crítico. Após esse ponto, uma redução adicional no primeiro caminho não reduz a duração do projeto, a menos que o caminho recém-crítico também seja comprimido. Um modelo linear que ignora o recálculo da folga gasta em excesso.
 
-## Common mistakes
+## Erros comuns
 
-Students often compute the crash slope as $(n_a - t_a)/(c^C_a - c^N_a)$, inverting cost and time. Another mistake assumes every crashable activity shortens the project by the amount crashed, ignoring criticality and newly critical parallel paths. A third mistake crashes beyond the available limit $n_a - t_a$ or forgets that crashing can never make duration negative.
+Os estudantes frequentemente calculam a inclinação de compressão como $(n_a - t_a)/(c^C_a - c^N_a)$, invertendo custo e tempo. Outro erro é supor que toda atividade comprimível encurta o projeto na quantidade comprimida, ignorando a criticalidade e os caminhos paralelos que se tornam críticos. Um terceiro erro é comprimir além do limite disponível $n_a - t_a$ ou esquecer que a compressão nunca pode tornar a duração negativa.
 
-In a chain greedy problem, choosing the largest crash capacity rather than the cheapest slope can overspend. The greedy proof relies on slopes and remaining capacities, not on starting from the largest activity.
+Em um problema guloso de cadeia, escolher a maior capacidade de compressão em vez da inclinação mais barata pode gastar em excesso. A prova gulosa baseia-se nas inclinações e nas capacidades restantes, não em começar pela maior atividade.
 
-## Related concepts
+## Conceitos relacionados
 
-Crashing extends critical path method by treating durations as decision variables with linear costs. It connects to linear programming because the time-cost curve can be derived from a parametric or dual network flow formulation and it feeds into schedule compression and resource-constrained project scheduling.
+A compressão estende o método do caminho crítico ao tratar as durações como variáveis de decisão com custos lineares. Ela se conecta à programação linear porque a curva de tempo-custo pode ser deduzida de uma formulação paramétrica ou dual de fluxo em redes, e alimenta a compressão de cronogramas e o agendamento de projetos com recursos restritos.

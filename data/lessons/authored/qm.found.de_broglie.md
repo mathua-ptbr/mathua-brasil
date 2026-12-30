@@ -1,46 +1,46 @@
-# de Broglie matter waves and electron diffraction
+# Ondas de matéria de de Broglie e difração de elétrons
 
-Because electromagnetic waves carry particle-like energy $E = hf$ and momentum $p = h/\lambda$, Louis de Broglie proposed in 1924 that material particles—electrons, neutrons and atoms—symmetrically carry wave properties with wavelength $\lambda = h/p$. Three years later Davisson and Germer observed Bragg diffraction peaks from low-energy electrons scattering off nickel while G. P. Thomson recorded electron diffraction rings through gold foil. Matter-wave diffraction now powers picometer-resolution electron microscopes and molecular interferometry.
+Como as ondas eletromagnéticas carregam energia do tipo partícula $E = hf$ e momento $p = h/\lambda$, Louis de Broglie propôs em 1924 que partículas materiais — elétrons, nêutrons e átomos — carregam simetricamente propriedades ondulatórias com comprimento de onda $\lambda = h/p$. Três anos depois, Davisson e Germer observaram picos de difração de Bragg de elétrons de baixa energia espalhados por níquel, enquanto G. P. Thomson registrou anéis de difração de elétrons através de uma folha de ouro. A difração de ondas de matéria hoje impulsiona microscópios eletrônicos com resolução de picômetros e a interferometria molecular.
 
-## de Broglie wavelength and momentum
+## Comprimento de onda e momento de de Broglie
 
-Every particle of momentum magnitude $p$ carries wavelength $\lambda = h/p$ and wavenumber $k = p/\hbar$. Nonrelativistically ($K = p^2/(2m)$), $\lambda = h/\sqrt{2mK}$; at fixed kinetic energy, heavier particles have shorter wavelengths.
+Toda partícula de momento de módulo $p$ carrega comprimento de onda $\lambda = h/p$ e número de onda $k = p/\hbar$. No regime não relativístico ($K = p^2/(2m)$), $\lambda = h/\sqrt{2mK}$; a energia cinética fixa, partículas mais pesadas têm comprimentos de onda mais curtos.
 
-## Accelerating voltage and electron wavelength
+## Tensão de aceleração e comprimento de onda do elétron
 
-An electron accelerated from rest across voltage $V$ gains kinetic energy $K = eV$ (for $eV \ll m_e c^2 = 511\,\mathrm{keV}$), giving $\lambda = h/\sqrt{2 m_e e V} \approx 1.226\,\mathrm{nm}/\sqrt{V/\mathrm{V}}$. Even $V = 100\,\mathrm{V}$ produces $\lambda \approx 0.123\,\mathrm{nm}$, comparable to crystal spacings.
+Um elétron acelerado a partir do repouso por uma tensão $V$ ganha energia cinética $K = eV$ (para $eV \ll m_e c^2 = 511\,\mathrm{keV}$), o que dá $\lambda = h/\sqrt{2 m_e e V} \approx 1{,}226\,\mathrm{nm}/\sqrt{V/\mathrm{V}}$. Mesmo $V = 100\,\mathrm{V}$ produz $\lambda \approx 0{,}123\,\mathrm{nm}$, comparável aos espaçamentos cristalinos.
 
-## Bragg crystal diffraction of matter waves
+## Difração de Bragg em cristais de ondas de matéria
 
-Matter waves of wavelength $\lambda$ striking crystal planes spaced by $d$ at grazing angle $\theta$ (measured from the planes) interfere constructively when $2d\sin\theta = n\lambda$ ($n = 1, 2, 3, \dots$), verifying $\lambda \propto V^{-1/2}$ directly.
+Ondas de matéria de comprimento de onda $\lambda$ incidindo sobre planos cristalinos separados por $d$ a um ângulo rasante $\theta$ (medido a partir dos planos) interferem construtivamente quando $2d\sin\theta = n\lambda$ ($n = 1, 2, 3, \dots$), verificando diretamente $\lambda \propto V^{-1/2}$.
 
-## Definition
+## Definição
 
-For particle mass $m > 0$ ($\mathrm{kg}$) and momentum magnitude $p > 0$ ($\mathrm{kg\cdot m/s}$, dimension $M L T^{-1}$), with $\hbar = h/(2\pi) = 1.0546 \times 10^{-34}\,\mathrm{J\cdot s}$, the de Broglie wavelength ($\mathrm{m}$, dimension $L$) and wavenumber ($\mathrm{rad/m}$) are
+Para uma partícula de massa $m > 0$ ($\mathrm{kg}$) e momento de módulo $p > 0$ ($\mathrm{kg\cdot m/s}$, dimensão $M L T^{-1}$), com $\hbar = h/(2\pi) = 1{,}0546 \times 10^{-34}\,\mathrm{J\cdot s}$, o comprimento de onda de de Broglie ($\mathrm{m}$, dimensão $L$) e o número de onda ($\mathrm{rad/m}$) são
 $$\lambda = \frac{h}{p}, \qquad k = \frac{p}{\hbar}, \qquad \lambda_{\text{NR}} = \frac{h}{\sqrt{2 m K}}, \qquad 2 d \sin\theta = n\lambda \quad (n \in \mathbb{Z}^+).$$
-Relativistically, $p = \sqrt{K^2 + 2 K m c^2}/c$.
+No regime relativístico, $p = \sqrt{K^2 + 2 K m c^2}/c$.
 
-## Derivation
+## Dedução
 
-Four-momentum $P^\mu = (E/c, \mathbf{p})$ and four-wavevector $K^\mu = (\omega/c, \mathbf{k})$ both transform as Lorentz four-vectors. Since $E = \hbar\omega$ equates their time components for quanta, Lorentz covariance across all inertial frames demands $P^\mu = \hbar K^\mu$, fixing $\mathbf{p} = \hbar\mathbf{k}$ and $\lambda = 2\pi/k = h/p$.
+O quadrimomento $P^\mu = (E/c, \mathbf{p})$ e o quadrivetor de onda $K^\mu = (\omega/c, \mathbf{k})$ transformam-se ambos como quadrivetores de Lorentz. Como $E = \hbar\omega$ iguala suas componentes temporais para quanta, a covariância de Lorentz em todos os referenciais inerciais exige $P^\mu = \hbar K^\mu$, fixando $\mathbf{p} = \hbar\mathbf{k}$ e $\lambda = 2\pi/k = h/p$.
 
-For parallel crystal planes spaced by $d$ at grazing angle $\theta$, reflection from the deeper plane adds path length $d\sin\theta$ on entry and $d\sin\theta$ on exit. Setting total path difference $2d\sin\theta = n\lambda$ yields Bragg's law.
+Para planos cristalinos paralelos separados por $d$ a um ângulo rasante $\theta$, a reflexão no plano mais profundo acrescenta comprimento de caminho $d\sin\theta$ na entrada e $d\sin\theta$ na saída. Igualando a diferença total de caminho a $2d\sin\theta = n\lambda$, obtém-se a lei de Bragg.
 
-## Worked example
+## Exemplo resolvido
 
-Electrons accelerate across $V = 144\,\mathrm{V}$ onto a crystal with plane spacing $d = 0.204\,\mathrm{nm}$. Using $h/\sqrt{2 m_e e} = 1.224\,\mathrm{nm\cdot V^{1/2}}$, find $\lambda$ and the first-order Bragg grazing angle $\theta_1$.
+Elétrons são acelerados por $V = 144\,\mathrm{V}$ sobre um cristal com espaçamento entre planos $d = 0{,}204\,\mathrm{nm}$. Usando $h/\sqrt{2 m_e e} = 1{,}224\,\mathrm{nm\cdot V^{1/2}}$, determine $\lambda$ e o ângulo rasante de Bragg de primeira ordem $\theta_1$.
 
-1. Wavelength: $\lambda = 1.224/\sqrt{144} = 1.224/12 = 0.102\,\mathrm{nm}$. Unit check: $(\mathrm{nm\cdot V^{1/2}})/\mathrm{V^{1/2}} = \mathrm{nm}$; $144\,\mathrm{eV} \ll 511\,\mathrm{keV}$ confirms nonrelativistic validity.
-2. First-order angle ($n = 1$): $\sin\theta_1 = \lambda/(2d) = 0.102/0.408 = 0.25 \implies \theta_1 \approx 14.48^\circ$.
+1. Comprimento de onda: $\lambda = 1{,}224/\sqrt{144} = 1{,}224/12 = 0{,}102\,\mathrm{nm}$. Verificação de unidades: $(\mathrm{nm\cdot V^{1/2}})/\mathrm{V^{1/2}} = \mathrm{nm}$; $144\,\mathrm{eV} \ll 511\,\mathrm{keV}$ confirma a validade não relativística.
+2. Ângulo de primeira ordem ($n = 1$): $\sin\theta_1 = \lambda/(2d) = 0{,}102/0{,}408 = 0{,}25 \implies \theta_1 \approx 14{,}48^\circ$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For macroscopic bodies ($m \sim 1\,\mathrm{kg}, v \sim 1\,\mathrm{m/s}$), $\lambda = h/(mv) \sim 10^{-34}\,\mathrm{m}$ renders diffraction unobservable and restores classical trajectories. When $eV$ approaches $511\,\mathrm{keV}$ (high-voltage electron microscopes), nonrelativistic $h/\sqrt{2m_e eV}$ overestimates $\lambda$ and the relativistic momentum must be used.
+Para corpos macroscópicos ($m \sim 1\,\mathrm{kg}, v \sim 1\,\mathrm{m/s}$), $\lambda = h/(mv) \sim 10^{-34}\,\mathrm{m}$ torna a difração inobservável e restaura as trajetórias clássicas. Quando $eV$ se aproxima de $511\,\mathrm{keV}$ (microscópios eletrônicos de alta tensão), a expressão não relativística $h/\sqrt{2m_e eV}$ superestima $\lambda$ e o momento relativístico deve ser usado.
 
-### Common mistake
+### Erro comum
 
-Common errors include applying the massless photon relation $\lambda = hc/E$ to massive electrons or measuring the Bragg angle $\theta$ from the surface normal instead of the crystal planes (which replaces $\sin\theta$ with $\cos\theta$).
+Erros comuns incluem aplicar a relação do fóton sem massa $\lambda = hc/E$ a elétrons massivos ou medir o ângulo de Bragg $\theta$ a partir da normal à superfície em vez dos planos cristalinos (o que substitui $\sin\theta$ por $\cos\theta$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Compton scattering and photon momentum and Coherence and Young's double-slit interference. It leads directly to Gaussian wave packets and dispersion.
+Esta aula se baseia no espalhamento Compton e no momento do fóton e em Coerência e interferência de dupla fenda de Young. Ela leva diretamente a pacotes de ondas gaussianos e dispersão.

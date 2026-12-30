@@ -1,29 +1,29 @@
 [
   {
-    "label": "Balancing",
-    "section": "Balancing",
+    "label": "Balanceamento",
+    "section": "Equilíbrio",
     "subgoals": [
-      "Stretch the variable",
-      "Scale each term",
-      "Equate the two largest"
+      "Esticar a variável",
+      "Escalar cada termo",
+      "Igualar os dois maiores"
     ]
   },
   {
-    "label": "Thickness",
-    "section": "Thickness",
+    "label": "Espessura",
+    "section": "Espessura",
     "subgoals": [
-      "Solve for the exponent",
-      "Write the layer width",
-      "Compare two parameter values"
+      "Resolver para o expoente",
+      "Escrever a largura da camada",
+      "Comparar dois valores de parâmetro"
     ]
   },
   {
-    "label": "Matching",
-    "section": "Matching",
+    "label": "Casamento",
+    "section": "Casamento",
     "subgoals": [
-      "Take the inner limit",
-      "Take the outer limit",
-      "Equate the two"
+      "Tomar o limite interno",
+      "Tomar o limite externo",
+      "Igualar os dois"
     ]
   }
 ]

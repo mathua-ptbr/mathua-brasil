@@ -1,25 +1,25 @@
-# Mean Squared Error Loss
+# Perda de Erro Quadrático Médio
 
-**Mean squared error:** For predictions $y$ and targets $t$ over $n$ samples, $\text{MSE} = (1/n)\sum (y_i - t_i)^2$: the average squared distance. It is non-negative, zero only at perfect prediction, and punishes large errors more than small ones.
+**Erro quadrático médio:** Para previsões $y$ e alvos $t$ em $n$ amostras, $\text{MSE} = (1/n)\sum (y_i - t_i)^2$: a distância quadrática média. É não negativo, zero apenas na previsão perfeita, e pune erros grandes mais do que erros pequenos.
 
-## Worked: MSE of two predictions
+## Resolvido: MSE de duas previsões
 
-Take predictions $[0, 1]$ against targets $[1, 1]$:
-1. Square each error: $(0-1)^2 = 1$ and $(1-1)^2 = 0$.
-2. Add them: $1 + 0 = 1$.
-3. Divide by $n=2$: MSE $= 0.5$.
+Tome as previsões $[0, 1]$ contra os alvos $[1, 1]$:
+1. Eleve cada erro ao quadrado: $(0-1)^2 = 1$ e $(1-1)^2 = 0$.
+2. Some-os: $1 + 0 = 1$.
+3. Divida por $n=2$: MSE $= 0,5$.
 
-So doubling one error from 1 to 2 would quadruple its contribution from 1 to 4, large misses dominate the loss.
+Assim, dobrar um erro de 1 para 2 quadruplicaria sua contribuição de 1 para 4; erros grandes dominam a perda.
 
-## Worked: one gradient step
+## Resolvido: um passo de gradiente
 
-Minimize $(1/2)(y-t)^2$ with prediction $y=2$, target $t=3$, learning rate 0.1:
-1. Differentiate: $d/dy\, (1/2)(y-t)^2 = y - t$, so the gradient is $2 - 3 = -1$.
-2. Step against the gradient: $y \leftarrow 2 - 0.1\cdot(-1) = 2.1$.
-3. Recheck the loss: $(2.1-3)^2 = 0.81$, down from 1, the negative gradient pointed at the target.
+Minimize $(1/2)(y-t)^2$ com previsão $y=2$, alvo $t=3$, taxa de aprendizado 0,1:
+1. Derive: $d/dy\, (1/2)(y-t)^2 = y - t$, então o gradiente é $2 - 3 = -1$.
+2. Dê o passo contra o gradiente: $y \leftarrow 2 - 0,1\cdot(-1) = 2,1$.
+3. Verifique novamente a perda: $(2,1-3)^2 = 0,81$, abaixo de 1; o gradiente negativo apontou para o alvo.
 
-So the gradient $y - t$ always points from target back to prediction, and descending it pulls predictions toward targets.
+Assim, o gradiente $y - t$ sempre aponta do alvo de volta para a previsão, e descer por ele puxa as previsões em direção aos alvos.
 
-## When MSE is the wrong loss
+## Quando o MSE é a perda errada
 
-MSE measures Euclidean distance for continuous targets, so on classification it is flat when confidently wrong: prediction 0.1 for label 1 gives MSE 0.81, barely worse than predicting 0.5. Cross-entropy instead grows without bound there, which is why classification uses it.
+O MSE mede a distância euclidiana para alvos contínuos, então na classificação ele fica estável quando o modelo erra com confiança: previsão 0,1 para o rótulo 1 dá MSE 0,81, pouco pior do que prever 0,5. A entropia cruzada, por outro lado, cresce sem limite nesse caso, e é por isso que a classificação a utiliza.

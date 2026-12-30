@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cluster points",
-    "section": "Cluster points",
+    "label": "Pontos de acumulação",
+    "section": "Pontos de acumulação",
     "subgoals": [
-      "Write the governing relation for cluster points and subsequential limits",
-      "Substitute the given values in the cluster points step",
-      "Simplify and state the cluster points result"
+      "Escrever a relação que rege os pontos de acumulação e os limites de subsequências",
+      "Substituir os valores dados na etapa de pontos de acumulação",
+      "Simplificar e enunciar o resultado dos pontos de acumulação"
     ]
   },
   {
-    "label": "Two subsequences",
-    "section": "Two subsequences",
+    "label": "Duas subsequências",
+    "section": "Duas subsequências",
     "subgoals": [
-      "Write the governing relation for cluster points and subsequential limits",
-      "Substitute the given values in the two subsequences step",
-      "Simplify and state the two subsequences result"
+      "Escrever a relação que rege os pontos de acumulação e os limites de subsequências",
+      "Substituir os valores dados na etapa de duas subsequências",
+      "Simplificar e enunciar o resultado das duas subsequências"
     ]
   },
   {
-    "label": "Alternating sequences",
-    "section": "Alternating sequences",
+    "label": "Sequências alternadas",
+    "section": "Sequências alternadas",
     "subgoals": [
-      "Write the governing relation for cluster points and subsequential limits",
-      "Substitute the given values in the alternating sequences step",
-      "Simplify and state the alternating sequences result"
+      "Escrever a relação que rege os pontos de acumulação e os limites de subsequências",
+      "Substituir os valores dados na etapa de sequências alternadas",
+      "Simplificar e enunciar o resultado das sequências alternadas"
     ]
   }
 ]

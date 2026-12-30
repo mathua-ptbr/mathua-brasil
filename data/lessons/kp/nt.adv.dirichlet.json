@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: primes 1 mod 4",
-    "section": "Worked: primes 1 mod 4",
+    "label": "Resolvido: primos 1 mod 4",
+    "section": "Resolvido: primos 1 módulo 4",
     "subgoals": [
-      "Check gcd(1,4) equals 1",
-      "Spot the primes 5, 13, 17, 29 in the lane",
-      "Conclude the lane never runs dry"
+      "Verificar que mdc(1,4) é igual a 1",
+      "Identificar os primos 5, 13, 17, 29 na faixa",
+      "Concluir que a faixa nunca se esgota"
     ]
   },
   {
-    "label": "Worked: the even lane fails",
-    "section": "Worked: the even lane fails",
+    "label": "Resolvido: a faixa dos pares falha",
+    "section": "Resolvido: a faixa par falha",
     "subgoals": [
-      "Compute gcd(2,2)",
-      "List the all-even progression",
-      "Blame the common divisor for the blockage"
+      "Calcular mdc(2,2)",
+      "Listar a progressão de todos os pares",
+      "Atribuir ao divisor comum o bloqueio"
     ]
   },
   {
-    "label": "Worked: primes 3 mod 4",
-    "section": "Worked: primes 3 mod 4",
+    "label": "Resolvido: primos 3 mod 4",
+    "section": "Resolvido: primos 3 módulo 4",
     "subgoals": [
-      "Check gcd(3,4) equals 1",
-      "Spot the primes 3, 7, 11, 19, 23",
-      "Factor out the composite 15 as a check"
+      "Verificar que mdc(3,4) é igual a 1",
+      "Identificar os primos 3, 7, 11, 19, 23",
+      "Fatorar o composto 15 como verificação"
     ]
   }
 ]

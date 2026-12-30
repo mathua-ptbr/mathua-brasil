@@ -1,25 +1,25 @@
-# Gradient Descent
+# Descida do Gradiente
 
-**Gradient descent:** For parameters $w$ and loss $L$, repeat $w \leftarrow w - \eta \nabla L(w)$: step opposite the gradient, scaled by the learning rate $\eta$. The negative gradient is the locally steepest downhill direction.
+**Descida do gradiente:** Para parâmetros $w$ e perda $L$, repita $w \leftarrow w - \eta \nabla L(w)$: dê um passo no sentido oposto ao do gradiente, escalonado pela taxa de aprendizado $\eta$. O gradiente negativo é a direção local de descida mais íngreme.
 
-## Worked: one gradient step
+## Resolvido: um passo do gradiente
 
-Take weight $w = 1$, gradient $\nabla L = 2$, learning rate 0.1:
-1. Scale the gradient: $0.1 \cdot 2 = 0.2$.
-2. Step against it: $w \leftarrow 1 - 0.2 = 0.8$.
-3. The loss falls: on $L = w^2$ it drops from 1 to 0.64.
+Tome o peso $w = 1$, o gradiente $\nabla L = 2$ e a taxa de aprendizado 0,1:
+1. Escalone o gradiente: $0,1 \cdot 2 = 0,2$.
+2. Dê um passo no sentido oposto: $w \leftarrow 1 - 0,2 = 0,8$.
+3. A perda cai: em $L = w^2$, ela diminui de 1 para 0,64.
 
-So each step trades gradient information for loss decrease, small, repeated, downhill.
+Assim, cada passo troca informação do gradiente por redução da perda: pequeno, repetido, ladeira abaixo.
 
-## Worked: stochastic versus batch cost
+## Resolvido: custo estocástico versus em lote
 
-Take 1000 training points and mini-batches of 32:
-1. Batch gradient descent computes all 1000 gradients, then takes 1 step per epoch.
-2. Mini-batch SGD takes $1000/32 \approx 31$ steps per epoch on noisy estimates.
-3. SGD with one sample per update takes 1000 noisy steps per epoch, fastest per step, noisiest direction.
+Tome 1000 pontos de treino e minilotes de 32:
+1. A descida do gradiente em lote calcula todos os 1000 gradientes e então dá 1 passo por época.
+2. O SGD em minilotes dá $1000/32 \approx 31$ passos por época sobre estimativas ruidosas.
+3. O SGD com uma amostra por atualização dá 1000 passos ruidosos por época: o mais rápido por passo, com a direção mais ruidosa.
 
-So batch size trades gradient accuracy against update count: more noise per step, many more steps per pass.
+Assim, o tamanho do lote troca a precisão do gradiente pela quantidade de atualizações: mais ruído por passo, muito mais passos por passagem.
 
-## When descent diverges
+## Quando a descida diverge
 
-The same rule with $\eta$ too large overshoots: on $L = w^2$ from $w = 1$ with $\eta = 1.5$, the update jumps to $1 - 1.5\cdot 2 = -2$, and the loss grows from 1 to 4. Too large diverges, too small crawls, the rate must be tuned between the two.
+A mesma regra com $\eta$ grande demais ultrapassa o alvo: em $L = w^2$, partindo de $w = 1$ com $\eta = 1,5$, a atualização salta para $1 - 1,5\cdot 2 = -2$, e a perda cresce de 1 para 4. Grande demais diverge, pequena demais se arrasta; a taxa precisa ser ajustada entre os dois extremos.

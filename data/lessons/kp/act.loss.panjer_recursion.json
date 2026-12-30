@@ -1,29 +1,29 @@
 [
   {
-    "label": "Panjer recursion with Poisson frequency and two-point severity",
-    "section": "Panjer recursion with Poisson frequency and two-point severity",
+    "label": "Recursão de Panjer com frequência de Poisson e severidade de dois pontos",
+    "section": "Recursão de Panjer com frequência Poisson e severidade de dois pontos",
     "subgoals": [
-      "Identify $(a,b)$ parameters for Poisson, negative binomial and binomial frequencies",
-      "Set $P(S=0)=p_0$ and compute $P(S=1)$ from the recursion",
-      "Evaluate $P(S=2)$ for a two-point severity with a $(a,b,0)$ frequency"
+      "Identificar os parâmetros $(a,b)$ para frequências de Poisson, binomial negativa e binomial",
+      "Definir $P(S=0)=p_0$ e calcular $P(S=1)$ a partir da recursão",
+      "Calcular $P(S=2)$ para uma severidade de dois pontos com frequência $(a,b,0)$"
     ]
   },
   {
-    "label": "Panjer recursion with negative binomial frequency",
-    "section": "Panjer recursion with negative binomial frequency",
+    "label": "Recursão de Panjer com frequência binomial negativa",
+    "section": "Recursão de Panjer com frequência binomial negativa",
     "subgoals": [
-      "Apply the $y^{j/k}$ weighting in the Panjer sum for $k=2$",
-      "Distinguish $f_1$ and $f_2$ contributions to $P(S=2)$",
-      "Check probabilities sum to at most one for small $k$"
+      "Aplicar a ponderação $y^{j/k}$ na soma de Panjer para $k=2$",
+      "Distinguir as contribuições de $f_1$ e $f_2$ para $P(S=2)$",
+      "Verificar que as probabilidades somam no máximo um para $k$ pequeno"
     ]
   },
   {
-    "label": "Panjer recursion with binomial frequency",
-    "section": "Panjer recursion with binomial frequency",
+    "label": "Recursão de Panjer com frequência binomial",
+    "section": "Recursão de Panjer com frequência binomial",
     "subgoals": [
-      "Detect frequency distributions outside the $(a,b,0)$ class",
-      "Modify the recursion when severity has mass at zero",
-      "Compute $P(S=2)$ under three frequency families and compare"
+      "Detectar distribuições de frequência fora da classe $(a,b,0)$",
+      "Modificar a recursão quando a severidade tem massa em zero",
+      "Calcular $P(S=2)$ sob três famílias de frequência e comparar"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Causal exponentials and evaluation inside the ROC",
-    "section": "Causal exponentials and evaluation inside the ROC",
+    "label": "Exponenciais causais e avaliação dentro da região de convergência",
+    "section": "Exponenciais causais e avaliação dentro da RDC",
     "subgoals": [
-      "Derive A/(s+a) and its right half-plane region of convergence",
-      "Evaluate a causal transform at a real point inside the ROC",
-      "Recognize that evaluating outside the ROC is invalid"
+      "Deduzir A/(s+a) e sua região de convergência no semiplano direito",
+      "Calcular o valor de uma transformada causal em um ponto real dentro da região de convergência",
+      "Reconhecer que calcular o valor fora da região de convergência é inválido"
     ]
   },
   {
-    "label": "Two-sided signals and strip of convergence",
-    "section": "Two-sided signals and strip of convergence",
+    "label": "Sinais bilaterais e faixa de convergência",
+    "section": "Sinais bilaterais e faixa de convergência",
     "subgoals": [
-      "Find left and right half-plane boundaries from two exponential tails",
-      "Compute the width of the convergence strip",
-      "Determine when a two-sided exponential has no common region"
+      "Encontrar as fronteiras dos semiplanos esquerdo e direito a partir de duas caudas exponenciais",
+      "Calcular a largura da faixa de convergência",
+      "Determinar quando uma exponencial bilateral não tem região comum"
     ]
   },
   {
-    "label": "Multiplication by t and repeated poles",
-    "section": "Multiplication by t and repeated poles",
+    "label": "Multiplicação por t e polos repetidos",
+    "section": "Multiplicação por t e polos repetidos",
     "subgoals": [
-      "Apply the derivative-in-s rule to produce A/(s+a)^2",
-      "Evaluate a repeated-pole transform at a point in the ROC",
-      "Relate multiplication by t to pole order increase"
+      "Aplicar a regra da derivada em s para obter A/(s+a)^2",
+      "Calcular o valor de uma transformada com polo repetido em um ponto da região de convergência",
+      "Relacionar a multiplicação por t ao aumento da ordem do polo"
     ]
   }
 ]

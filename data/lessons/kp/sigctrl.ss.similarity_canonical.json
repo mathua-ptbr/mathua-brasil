@@ -1,29 +1,29 @@
 [
   {
-    "label": "Similarity invariance of characteristic polynomial",
-    "section": "Similarity invariance of characteristic polynomial",
+    "label": "Invariância do polinômio característico por semelhança",
+    "section": "Invariância do polinômio característico por similaridade",
     "subgoals": [
-      "Prove characteristic polynomial is unchanged by T inverse A T",
-      "Compute tr(A^2) from trace and determinant of a 2x2 matrix",
-      "Explain why eigenvalues are similarity invariants"
+      "Provar que o polinômio característico não muda por T inversa A T",
+      "Calcular tr(A^2) a partir do traço e do determinante de uma matriz 2x2",
+      "Explicar por que os autovalores são invariantes por semelhança"
     ]
   },
   {
-    "label": "Trace and determinant invariants from entries",
-    "section": "Trace and determinant invariants from entries",
+    "label": "Invariantes de traço e determinante a partir das entradas",
+    "section": "Invariantes de traço e determinante a partir das entradas",
     "subgoals": [
-      "Read trace and determinant directly from 2x2 entries",
-      "Relate coefficient of s to negative trace",
-      "Use invariants without computing eigenvectors"
+      "Ler o traço e o determinante diretamente das entradas de uma matriz 2x2",
+      "Relacionar o coeficiente de s ao negativo do traço",
+      "Usar invariantes sem calcular autovetores"
     ]
   },
   {
-    "label": "Controllable canonical companion matrix",
-    "section": "Controllable canonical companion matrix",
+    "label": "Matriz companheira na forma canônica controlável",
+    "section": "Matriz companheira canônica controlável",
     "subgoals": [
-      "Construct a third-order companion matrix from polynomial coefficients",
-      "Read trace as minus the quadratic coefficient",
-      "Check characteristic polynomial reproduction from companion form"
+      "Construir uma matriz companheira de terceira ordem a partir dos coeficientes do polinômio",
+      "Ler o traço como menos o coeficiente quadrático",
+      "Verificar a reprodução do polinômio característico a partir da forma companheira"
     ]
   }
 ]

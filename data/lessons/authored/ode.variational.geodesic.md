@@ -1,19 +1,19 @@
-# Geodesic equations
+# Equações das geodésicas
 
-A geodesic is a curve of stationary length, and its equation follows from the Euler-Lagrange equation of the length functional. On a surface the geodesic equation expresses the acceleration in the coordinate basis.
+Uma geodésica é uma curva de comprimento estacionário, e sua equação decorre da equação de Euler-Lagrange do funcional comprimento. Em uma superfície, a equação da geodésica expressa a aceleração na base de coordenadas.
 
-## Length functional
+## Funcional comprimento
 
-The length of a curve is the integral of the square root of the metric applied to the tangent. Extremising length is equivalent to extremising energy, which removes the square root and simplifies the equation.
+O comprimento de uma curva é a integral da raiz quadrada da métrica aplicada ao vetor tangente. Extremar o comprimento é equivalente a extremar a energia, o que elimina a raiz quadrada e simplifica a equação.
 
-## The equation
+## A equação
 
-The Euler-Lagrange equation of the energy functional produces an acceleration equal to minus a quadratic form in the velocities. The coefficients of that form are the Christoffel symbols.
+A equação de Euler-Lagrange do funcional energia produz uma aceleração igual a menos uma forma quadrática nas velocidades. Os coeficientes dessa forma são os símbolos de Christoffel.
 
-## Christoffel symbols
+## Símbolos de Christoffel
 
-The symbols are built from the metric and its first derivatives. They encode how the coordinate basis turns as the point moves, and they vanish in Cartesian coordinates on flat space.
+Os símbolos são construídos a partir da métrica e de suas primeiras derivadas. Eles codificam como a base de coordenadas gira à medida que o ponto se move, e se anulam em coordenadas cartesianas no espaço plano.
 
-To check your understanding, write the length integral, apply Euler-Lagrange and differentiate the metric.
+Para verificar sua compreensão, escreva a integral do comprimento, aplique Euler-Lagrange e derive a métrica.
 
-The geodesic equation is the variational origin of the Christoffel symbols, and it reduces to a straight line when the metric is constant.
+A equação da geodésica é a origem variacional dos símbolos de Christoffel, e se reduz a uma reta quando a métrica é constante.

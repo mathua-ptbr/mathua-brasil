@@ -1,29 +1,29 @@
 [
   {
-    "label": "Indicator functions",
-    "section": "Indicator functions",
+    "label": "Funções indicadoras",
+    "section": "Funções indicadoras",
     "subgoals": [
-      "Write the governing relation for measurable functions",
-      "Substitute the given values in the indicator functions step",
-      "Simplify and state the indicator functions result"
+      "Escrever a relação que rege as funções mensuráveis",
+      "Substituir os valores dados na etapa das funções indicadoras",
+      "Simplificar e enunciar o resultado das funções indicadoras"
     ]
   },
   {
-    "label": "Continuous composition",
-    "section": "Continuous composition",
+    "label": "Composição contínua",
+    "section": "Composição contínua",
     "subgoals": [
-      "Write the governing relation for measurable functions",
-      "Substitute the given values in the continuous composition step",
-      "Simplify and state the continuous composition result"
+      "Escrever a relação que rege as funções mensuráveis",
+      "Substituir os valores dados na etapa da composição contínua",
+      "Simplificar e enunciar o resultado da composição contínua"
     ]
   },
   {
-    "label": "Suprema",
-    "section": "Suprema",
+    "label": "Supremos",
+    "section": "Supremos",
     "subgoals": [
-      "Write the governing relation for measurable functions",
-      "Substitute the given values in the suprema step",
-      "Simplify and state the suprema result"
+      "Escrever a relação que rege as funções mensuráveis",
+      "Substituir os valores dados na etapa dos supremos",
+      "Simplificar e enunciar o resultado dos supremos"
     ]
   }
 ]

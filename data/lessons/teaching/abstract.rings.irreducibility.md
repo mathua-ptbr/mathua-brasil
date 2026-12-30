@@ -1,27 +1,27 @@
-# Irreducible polynomials
+# Polinômios irredutíveis
 
-## What Irreducible Means
+## O que significa irredutível
 
-A nonconstant polynomial is irreducible when it factors only through a unit and a constant multiple of itself.
+Um polinômio não constante é irredutível quando se fatora apenas por meio de uma unidade e de um múltiplo constante de si mesmo.
 
-Over a field the degree of a factor must be strictly smaller.
+Sobre um corpo, o grau de um fator deve ser estritamente menor.
 
-An irreducible polynomial generates a maximal ideal, so the quotient is a field.
+Um polinômio irredutível gera um ideal maximal, de modo que o quociente é um corpo.
 
-## Counting over Finite Fields
+## Contagem sobre corpos finitos
 
-The number of monic irreducibles of degree n over a field with p elements follows a divisor formula.
+O número de polinômios mônicos irredutíveis de grau n sobre um corpo com p elementos segue uma fórmula de divisores.
 
-For small n the count can be checked by listing candidates.
+Para n pequeno, a contagem pode ser verificada listando os candidatos.
 
-A quadratic is irreducible exactly when it has no root in the field.
+Um polinômio quadrático é irredutível exatamente quando não tem raiz no corpo.
 
-## Testing a Candidate
+## Testando um candidato
 
-The polynomial x squared plus one is irreducible over the reals and reducible over the complex numbers.
+O polinômio x ao quadrado mais um é irredutível sobre os reais e redutível sobre os números complexos.
 
-Over a finite field its status depends on whether minus one is a square.
+Sobre um corpo finito, seu status depende de menos um ser ou não um quadrado.
 
-A single root test settles the quadratic case without counting the whole family.
+Um único teste de raiz resolve o caso quadrático sem contar toda a família.
 
-For a quadratic over a finite field, substitute every element or use the quadratic residue test. For higher degree, a root rules out irreducibility but a missing root does not prove it. State which test you are using before concluding.
+Para um polinômio quadrático sobre um corpo finito, substitua cada elemento ou use o teste de resíduo quadrático. Para grau maior, uma raiz descarta a irredutibilidade, mas a ausência de raiz não a prova. Declare qual teste você está usando antes de concluir.

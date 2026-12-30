@@ -1,23 +1,23 @@
-# Recall
+# Revocação
 
-## Of the positives that exist
+## Das positivas que existem
 
-Recall is the fraction of the actual positive cases that the model found:
+A revocação é a fração dos casos positivos reais que o modelo encontrou:
 
 \[
-\frac{\text{true positives}}{\text{true positives} + \text{false negatives}}.
+\frac{\text{verdadeiros positivos}}{\text{verdadeiros positivos} + \text{falsos negativos}}.
 \]
 
-With 40 found and 10 missed the recall is 40 over 50, which is 80 percent.
+Com 40 encontrados e 10 perdidos, a revocação é 40 sobre 50, o que dá 80 por cento.
 
-## The cost it measures
+## O custo que ela mede
 
-Recall answers how many of the things that mattered were caught. It is the metric to report when a false negative is expensive: a screening test that misses a case, a safety check that passes a fault, a search that returns nothing relevant.
+A revocação responde quantas das coisas que importavam foram capturadas. É a métrica a relatar quando um falso negativo é caro: um teste de triagem que deixa passar um caso, uma verificação de segurança que aprova uma falha, uma busca que não retorna nada relevante.
 
-A model can raise recall by predicting positive more often, which is exactly what lowers precision.
+Um modelo pode aumentar a revocação prevendo positivo com mais frequência, o que é exatamente o que reduz a precisão.
 
-## The two together
+## As duas juntas
 
-Precision and recall are two views of the same confusion matrix, and neither alone describes a classifier. Reporting the pair, or the F1 score that combines them, is what keeps a result comparable between models and honest about the trade made.
+Precisão e revocação são duas visões da mesma matriz de confusão, e nenhuma delas sozinha descreve um classificador. Relatar o par, ou o escore F1 que as combina, é o que mantém um resultado comparável entre modelos e honesto quanto ao compromisso assumido.
 
-The threshold that balances them is chosen from the costs of the two errors, which is a decision about the application rather than about the model, and it is worth stating explicitly when a result is reported.
+O limiar que as equilibra é escolhido a partir dos custos dos dois erros, o que é uma decisão sobre a aplicação e não sobre o modelo, e vale a pena declará-lo explicitamente quando um resultado é relatado.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The arc length element",
-    "section": "The arc length element",
+    "label": "O elemento de comprimento de arco",
+    "section": "O elemento de comprimento de arco",
     "subgoals": [
-      "Weight each piece by its length",
-      "Replace the length element by speed times the parameter step",
-      "Note the result is direction-free"
+      "Ponderar cada pedaço pelo seu comprimento",
+      "Substituir o elemento de comprimento pelo módulo da velocidade vezes o passo do parâmetro",
+      "Observar que o resultado não depende da direção"
     ]
   },
   {
-    "label": "Computing along a segment",
-    "section": "Computing along a segment",
+    "label": "Cálculo ao longo de um segmento",
+    "section": "Cálculo ao longo de um segmento",
     "subgoals": [
-      "Parametrise the segment",
-      "Integrate the linear coordinate",
-      "Multiply the length by the average"
+      "Parametrizar o segmento",
+      "Integrar a coordenada linear",
+      "Multiplicar o comprimento pela média"
     ]
   },
   {
-    "label": "Mass, average and arc length",
-    "section": "Mass, average and arc length",
+    "label": "Massa, média e comprimento de arco",
+    "section": "Massa, média e comprimento de arco",
     "subgoals": [
-      "Set the function to one for length",
-      "Integrate a density for mass",
-      "Add direction for work"
+      "Tomar a função igual a um para o comprimento",
+      "Integrar uma densidade para a massa",
+      "Adicionar a direção para o trabalho"
     ]
   }
 ]

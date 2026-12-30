@@ -1,47 +1,47 @@
-# Random-coding error exponents and reliability function
+# Expoentes de erro de codificação aleatória e função de confiabilidade
 
-Capacity tells whether error probability can vanish at a given rate, while error exponents tell how fast it vanishes with block length. Random coding gives explicit exponential bounds through the Bhattacharyya parameter, the cutoff rate and Gallager's error exponent.
+A capacidade diz se a probabilidade de erro pode tender a zero a uma dada taxa, enquanto os expoentes de erro dizem com que rapidez ela tende a zero com o comprimento do bloco. A codificação aleatória fornece cotas exponenciais explícitas por meio do parâmetro de Bhattacharyya, da taxa de corte e do expoente de erro de Gallager.
 
-## Random-coding error exponent
+## Expoente de erro de codificação aleatória
 
-For a discrete memoryless channel with input law $p_X$ Gallager's function is
+Para um canal discreto sem memória com lei de entrada $p_X$, a função de Gallager é
 $$E_0(\rho,p_X)=-\log_2\sum_{y\in\mathcal Y}\left(\sum_{x\in\mathcal X}p_X(x)W(y\mid x)^{1/(1+\rho)}\right)^{1+\rho}$$
-for $0\le\rho\le 1$. The random-coding exponent is $E_r(R)=\max_{0\le\rho\le1}[E_0(\rho,p_X)-\rho R]$ maximized over input laws. A random codebook of $2^{nR}$ codewords has average error probability at most $2^{-nE_r(R)}$ when the exponent is positive, so $E_r(R)>0$ for every $R<C$. The reliability function $E(R)$ is the largest achievable error exponent for rate $R$ and satisfies $E(R)\ge E_r(R)$.
+para $0\le\rho\le 1$. O expoente de codificação aleatória é $E_r(R)=\max_{0\le\rho\le1}[E_0(\rho,p_X)-\rho R]$ maximizado sobre as leis de entrada. Um livro-código aleatório de $2^{nR}$ palavras-código tem probabilidade média de erro no máximo $2^{-nE_r(R)}$ quando o expoente é positivo, de modo que $E_r(R)>0$ para todo $R<C$. A função de confiabilidade $E(R)$ é o maior expoente de erro alcançável para a taxa $R$ e satisfaz $E(R)\ge E_r(R)$.
 
-## Bhattacharyya parameter and cutoff rate
+## Parâmetro de Bhattacharyya e taxa de corte
 
-For a binary symmetric channel with crossover $e$ the Bhattacharyya parameter is
+Para um canal binário simétrico com probabilidade de cruzamento $e$, o parâmetro de Bhattacharyya é
 $$Z=2\sqrt{e(1-e)}.$$
-The pairwise Bhattacharyya bound gives $P_e\le (M-1)Z^n$ for $M$ codewords under maximum-likelihood decoding. The cutoff rate is
+A cota de Bhattacharyya aos pares fornece $P_e\le (M-1)Z^n$ para $M$ palavras-código sob decodificação por máxima verossimilhança. A taxa de corte é
 $$R_0=1-\log_2(1+Z)=1-\log_2\bigl(1+2\sqrt{e(1-e)}\bigr).$$
-At $\rho=1$ the Gallager function equals $R_0$ and the random-coding exponent satisfies $E_r(R)\ge R_0-R$ for $R\le R_0$. The cutoff rate is a lower bound on capacity and equals $1-h_2(e)$ only in the noiseless limit $e\to0$.
+Em $\rho=1$ a função de Gallager é igual a $R_0$ e o expoente de codificação aleatória satisfaz $E_r(R)\ge R_0-R$ para $R\le R_0$. A taxa de corte é uma cota inferior para a capacidade e é igual a $1-h_2(e)$ apenas no limite sem ruído $e\to0$.
 
-## Union bound and reliability function
+## Cota de união e função de confiabilidade
 
-The union bound on pairwise errors gives the negative base-two logarithm of the error prefactor $M Z^n$ as
+A cota de união sobre os erros aos pares fornece o logaritmo negativo na base dois do prefator de erro $M Z^n$ como
 $$-\log_2(M Z^n)=-\log_2 M-n\log_2 Z=n\left(-\log_2 Z-R\right).$$
-This exponent is positive when $R<-\log_2 Z$. The more refined cutoff threshold $R_0=1-\log_2(1+Z)$ is below $-\log_2 Z$ and marks where the elementary cutoff bound loses positivity. Reliable communication at rate $R<C$ has positive error exponent even when the simple pairwise union bound is not tight, and the reliability function $E(R)$ is positive on the whole interval $[0,C)$.
+Esse expoente é positivo quando $R<-\log_2 Z$. O limiar de corte mais refinado $R_0=1-\log_2(1+Z)$ está abaixo de $-\log_2 Z$ e marca onde a cota de corte elementar perde a positividade. A comunicação confiável à taxa $R<C$ tem expoente de erro positivo mesmo quando a simples cota de união aos pares não é justa, e a função de confiabilidade $E(R)$ é positiva em todo o intervalo $[0,C)$.
 
-## Derivation
+## Dedução
 
-For a binary symmetric channel with crossover $e$, the Bhattacharyya coefficient between two codewords is $Z=\sum_y\sqrt{W(y\mid 0)W(y\mid 1)}=2\sqrt{e(1-e)}$. For $M$ equiprobable codewords and maximum-likelihood decoding, the pairwise union bound gives $P_e\le (M-1)Z^n$. Writing $M=2^{nR}$ gives the exponent $-\log_2((M-1)Z^n)\approx n(-\log_2 Z-R)$, positive when $R<-\log_2 Z$. At $\rho=1$ Gallager's $E_0$ gives the sharper cutoff rate $R_0=1-\log_2(1+Z)$.
+Para um canal binário simétrico com probabilidade de cruzamento $e$, o coeficiente de Bhattacharyya entre duas palavras-código é $Z=\sum_y\sqrt{W(y\mid 0)W(y\mid 1)}=2\sqrt{e(1-e)}$. Para $M$ palavras-código equiprováveis e decodificação por máxima verossimilhança, a cota de união aos pares fornece $P_e\le (M-1)Z^n$. Escrevendo $M=2^{nR}$ obtém-se o expoente $-\log_2((M-1)Z^n)\approx n(-\log_2 Z-R)$, positivo quando $R<-\log_2 Z$. Em $\rho=1$, o $E_0$ de Gallager fornece a taxa de corte mais precisa $R_0=1-\log_2(1+Z)$.
 
-## Worked example
+## Exemplo resolvido
 
-Take a BSC with crossover $e=1/8$. Then $h_2(1/8)=0.543564$ bits and capacity is $C=1-0.543564=0.456436$ bits per use. The Bhattacharyya parameter is
-$$Z=2\sqrt{(1/8)(7/8)}=\tfrac{\sqrt7}{4}=0.661438.$$
-The cutoff rate is $R_0=1-\log_2(1+0.661438)=1-0.732432=0.267568$ bits per use, which is strictly below capacity. For $M=2$ and $n=10$ the union-bound exponent is
-$$-\log_2(2 Z^{10})=-1-10\log_2(0.661438)=-1+10(0.596323)=4.963225\text{ bits},$$
-so the Bhattacharyya bound predicts error probability at most $2^{-4.963225}\approx 0.0321$.
+Considere um BSC com probabilidade de cruzamento $e=1/8$. Então $h_2(1/8)=0,543564$ bits e a capacidade é $C=1-0,543564=0,456436$ bits por uso. O parâmetro de Bhattacharyya é
+$$Z=2\sqrt{(1/8)(7/8)}=\tfrac{\sqrt7}{4}=0,661438.$$
+A taxa de corte é $R_0=1-\log_2(1+0,661438)=1-0,732432=0,267568$ bits por uso, que é estritamente menor que a capacidade. Para $M=2$ e $n=10$, o expoente da cota de união é
+$$-\log_2(2 Z^{10})=-1-10\log_2(0,661438)=-1+10(0,596323)=4,963225\text{ bits},$$
+de modo que a cota de Bhattacharyya prevê probabilidade de erro no máximo $2^{-4,963225}\approx 0,0321$.
 
-## Counterexample
+## Contraexemplo
 
-Bhattacharyya union bounds become useless when their exponent is negative. For the same BSC with $e=1/8$ and a code of rate $R=0.4$ bits per use at block length $n=20$, the code has $M=2^8=256$ codewords. The bound gives $M-1$ times $Z^{20}$, whose base-two exponent is $-8-20\log_2 Z=-8+11.926=3.926$ and is still positive here, but at $n=10$ with $M=256$ the exponent is $-8+5.963=-2.037$, so the bound exceeds one and gives no useful guarantee even though $R=0.4<C$ is achievable with a better exponent analysis.
+As cotas de união de Bhattacharyya tornam-se inúteis quando seu expoente é negativo. Para o mesmo BSC com $e=1/8$ e um código de taxa $R=0,4$ bits por uso com comprimento de bloco $n=20$, o código tem $M=2^8=256$ palavras-código. A cota fornece $M-1$ vezes $Z^{20}$, cujo expoente na base dois é $-8-20\log_2 Z=-8+11,926=3,926$ e ainda é positivo aqui, mas em $n=10$ com $M=256$ o expoente é $-8+5,963=-2,037$, de modo que a cota excede um e não fornece garantia útil, embora $R=0,4<C$ seja alcançável com uma análise de expoente melhor.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to identify the Bhattacharyya parameter $Z$ with capacity or with an error probability; it is a pairwise overlap parameter between two output distributions. Another error is to claim the cutoff rate equals capacity or that the elementary union-bound exponent is the optimal reliability exponent. Capacity, cutoff rate and the true reliability function are distinct quantities.
+Um erro comum é identificar o parâmetro de Bhattacharyya $Z$ com a capacidade ou com uma probabilidade de erro; ele é um parâmetro de sobreposição aos pares entre duas distribuições de saída. Outro erro é afirmar que a taxa de corte é igual à capacidade ou que o expoente elementar da cota de união é o expoente de confiabilidade ótimo. Capacidade, taxa de corte e a verdadeira função de confiabilidade são quantidades distintas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on coding achievability and jointly typical sets and connects to channel capacity and error-probability analysis.
+Esta aula baseia-se na alcançabilidade da codificação e nos conjuntos conjuntamente típicos e conecta-se à capacidade de canal e à análise de probabilidade de erro.

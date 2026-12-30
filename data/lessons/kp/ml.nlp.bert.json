@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: masking one batch",
-    "section": "Worked: masking one batch",
+    "label": "Resolvido: mascarando um lote",
+    "section": "Resolvido: mascarando um lote",
     "subgoals": [
-      "Mask 15 percent of tokens",
-      "Mix mask, random, and kept tokens",
-      "Predict hidden tokens from both sides"
+      "Mascarar 15 por cento dos tokens",
+      "Misturar tokens mascarados, aleatórios e mantidos",
+      "Prever tokens ocultos a partir de ambos os lados"
     ]
   },
   {
-    "label": "Worked: pretrain then fine-tune",
-    "section": "Worked: pretrain then fine-tune",
+    "label": "Resolvido: pré-treinar e depois ajustar finamente",
+    "section": "Resolvido: pré-treinar e depois ajustar finamente",
     "subgoals": [
-      "Pretrain once on raw text",
-      "Swap in one task-specific head",
-      "Fine-tune cheaply per task"
+      "Pré-treinar uma vez em texto bruto",
+      "Trocar por uma cabeça específica da tarefa",
+      "Ajustar finamente de forma barata por tarefa"
     ]
   },
   {
-    "label": "When NSP goes away",
-    "section": "When NSP goes away",
+    "label": "Quando o NSP é removido",
+    "section": "Quando a NSP desaparece",
     "subgoals": [
-      "Ablate the auxiliary objective",
-      "Scale masking and data instead",
-      "Keep objectives that prove useful"
+      "Ablacionar o objetivo auxiliar",
+      "Escalar o mascaramento e os dados em vez disso",
+      "Manter os objetivos que se mostram úteis"
     ]
   }
 ]

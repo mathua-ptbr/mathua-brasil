@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vacuum wave speed, frequency and wavelength",
-    "section": "Vacuum wave speed, frequency and wavelength",
+    "label": "Velocidade, frequência e comprimento de onda da onda no vácuo",
+    "section": "Velocidade, frequência e comprimento de onda no vácuo",
     "subgoals": [
-      "Compute vacuum speed c = 1/sqrt(mu_0 epsilon_0) and verify its units",
-      "Convert between frequency f, angular frequency omega, wavelength lambda and wavenumber k",
-      "Identify why vacuum electromagnetic waves are nondispersive across all frequencies"
+      "Calcular a velocidade no vácuo c = 1/sqrt(mu_0 epsilon_0) e verificar suas unidades",
+      "Converter entre frequência f, frequência angular omega, comprimento de onda lambda e número de onda k",
+      "Identificar por que as ondas eletromagnéticas no vácuo são não dispersivas em todas as frequências"
     ]
   },
   {
-    "label": "Wave speed and refractive index in non-magnetic media",
-    "section": "Wave speed and refractive index in non-magnetic media",
+    "label": "Velocidade da onda e índice de refração em meios não magnéticos",
+    "section": "Velocidade da onda e índice de refração em meios não magnéticos",
     "subgoals": [
-      "Calculate refractive index n = sqrt(kappa mu_r) and phase speed v = c / n",
-      "Determine compressed wavelength lambda_med = lambda_0 / n at fixed frequency",
-      "Explain why static dielectric constants can differ from optical refractive indices"
+      "Calcular o índice de refração n = sqrt(kappa mu_r) e a velocidade de fase v = c / n",
+      "Determinar o comprimento de onda comprimido lambda_med = lambda_0 / n a frequência fixa",
+      "Explicar por que as constantes dielétricas estáticas podem diferir dos índices de refração ópticos"
     ]
   },
   {
-    "label": "Transverse electric-to-magnetic field amplitude ratio",
-    "section": "Transverse electric-to-magnetic field amplitude ratio",
+    "label": "Razão de amplitude entre campo elétrico e magnético transversais",
+    "section": "Razão de amplitude entre os campos elétrico e magnético transversais",
     "subgoals": [
-      "Compute peak magnetic field B_0 = E_0 / c in vacuum or n E_0 / c in a dielectric",
-      "Verify mutual orthogonality and right-handed orientation of E, B and k-hat",
-      "Check SI units verifying that (V/m)/(m/s) equals teslas"
+      "Calcular o campo magnético de pico B_0 = E_0 / c no vácuo ou n E_0 / c em um dielétrico",
+      "Verificar a ortogonalidade mútua e a orientação dextrógira de E, B e k-chapéu",
+      "Conferir as unidades do SI verificando que (V/m)/(m/s) é igual a teslas"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Testing cone membership
+# Testando a pertinência ao cone
 
-A second-order cone holds a scalar and a vector when the scalar dominates the vector's norm. Membership is a square-root comparison, so it is cheap to evaluate.
+Um cone de segunda ordem contém um escalar e um vetor quando o escalar domina a norma do vetor. A pertinência é uma comparação com raiz quadrada, então é barata de calcular.
 
-## The second-order cone
+## O cone de segunda ordem
 
-The cone is the set of pairs whose first entry is at least the Euclidean norm of the remaining entries. It is convex, pointed and closed under positive scaling.
+O cone é o conjunto de pares cuja primeira entrada é pelo menos a norma euclidiana das entradas restantes. Ele é convexo, pontiagudo e fechado sob escala positiva.
 
-## Testing a point
+## Testando um ponto
 
-Square both sides to compare the scalar with the squared norm. Squaring is safe here because both sides are nonnegative.
+Eleve ambos os lados ao quadrado para comparar o escalar com a norma ao quadrado. Elevar ao quadrado é seguro aqui porque ambos os lados são não negativos.
 
-## The boundary
+## A fronteira
 
-The difference between the scalar and the norm is the cone margin. A zero margin is the boundary and a negative margin is outside.
+A diferença entre o escalar e a norma é a margem do cone. Uma margem nula é a fronteira e uma margem negativa está fora.
 
-To check your understanding, square each tail entry, compare the scalar with the norm and take the norm of the tail.
+Para verificar seu entendimento, eleve ao quadrado cada entrada da cauda, compare o escalar com a norma e tome a norma da cauda.
 
-The test needs no square root once both sides are squared. The margin still uses the norm itself when its size matters.
+O teste não precisa de raiz quadrada depois que ambos os lados são elevados ao quadrado. A margem ainda usa a própria norma quando seu tamanho importa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

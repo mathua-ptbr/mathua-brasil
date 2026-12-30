@@ -1,19 +1,19 @@
-# Graph Automorphisms
+# Automorfismos de Grafos
 
-## Symmetries of a Graph
+## Simetrias de um Grafo
 
-An automorphism is a bijection from a graph to itself that preserves adjacency. Automorphisms are exactly the isomorphisms whose domain and codomain are the same graph. They describe the symmetries that survive when the labels are ignored.
+Um automorfismo é uma bijeção de um grafo nele mesmo que preserva a adjacência. Os automorfismos são exatamente os isomorfismos cujo domínio e contradomínio são o mesmo grafo. Eles descrevem as simetrias que permanecem quando os rótulos são ignorados.
 
-The identity map is always an automorphism, and the set of all automorphisms forms a group under composition. That group records how many distinct labelings of the graph represent the same unlabeled structure.
+A aplicação identidade é sempre um automorfismo, e o conjunto de todos os automorfismos forma um grupo sob composição. Esse grupo registra quantas rotulações distintas do grafo representam a mesma estrutura não rotulada.
 
-## Counting Automorphisms
+## Contagem de Automorfismos
 
-The complete graph K_n has n! automorphisms because every permutation of its vertices preserves adjacency. The cycle graph C_n has 2n automorphisms, coming from n rotations and n reflections. The path graph P_n has only two automorphisms, the identity and the reversal.
+O grafo completo K_n tem n! automorfismos, pois toda permutação de seus vértices preserva a adjacência. O grafo ciclo C_n tem 2n automorfismos, provenientes de n rotações e n reflexões. O grafo caminho P_n tem apenas dois automorfismos, a identidade e a reversão.
 
-For a complete bipartite graph with parts of different sizes, the count is m! times n!, because each part must map onto itself. When the parts have equal size, the two parts can also be swapped, doubling the count.
+Para um grafo bipartido completo com partes de tamanhos diferentes, a contagem é m! vezes n!, pois cada parte deve ser aplicada sobre si mesma. Quando as partes têm o mesmo tamanho, as duas partes também podem ser trocadas, dobrando a contagem.
 
-## Automorphism Groups
+## Grupos de Automorfismos
 
-Automorphism groups connect graph theory with group theory: every finite group occurs as the automorphism group of some graph, although the construction may need many vertices. This makes graph symmetry a rich source of examples.
+Os grupos de automorfismos conectam a teoria dos grafos com a teoria dos grupos: todo grupo finito ocorre como o grupo de automorfismos de algum grafo, embora a construção possa precisar de muitos vértices. Isso faz da simetria de grafos uma rica fonte de exemplos.
 
-Counting automorphisms is often done by fixing a small set of vertices that determines the rest of the map. The orbit-stabilizer relation then turns the count into a product of choices, which is why highly symmetric graphs have large automorphism groups.
+A contagem de automorfismos costuma ser feita fixando um pequeno conjunto de vértices que determina o restante da aplicação. A relação órbita-estabilizador então transforma a contagem em um produto de escolhas, e é por isso que grafos altamente simétricos têm grupos de automorfismos grandes.

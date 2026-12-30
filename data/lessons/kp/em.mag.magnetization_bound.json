@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bound surface current density from magnetization",
-    "section": "Bound surface current density from magnetization",
+    "label": "Densidade de corrente superficial ligada a partir da magnetização",
+    "section": "Densidade de corrente superficial ligada a partir da magnetização",
     "subgoals": [
-      "Compute bound surface current density K_b = M x n-hat with correct right-hand orientation",
-      "Model a uniformly magnetized long cylinder as an equivalent surface-current solenoid",
-      "Verify that K_b and M share SI units of A/m"
+      "Calcular a densidade de corrente superficial ligada K_b = M x n-hat com a orientação correta da regra da mão direita",
+      "Modelar um cilindro longo uniformemente magnetizado como um solenoide equivalente de corrente superficial",
+      "Verificar que K_b e M compartilham as unidades SI de A/m"
     ]
   },
   {
-    "label": "Bound volume current density from the curl of magnetization",
-    "section": "Bound volume current density from the curl of magnetization",
+    "label": "Densidade de corrente volumétrica ligada a partir do rotacional da magnetização",
+    "section": "Densidade de corrente volumétrica ligada a partir do rotacional da magnetização",
     "subgoals": [
-      "Compute bound volume current density J_b = curl M in Cartesian or cylindrical coordinates",
-      "Verify that uniform magnetization produces zero volume bound current",
-      "Confirm net zero bound current by checking cancellation of bulk and surface currents"
+      "Calcular a densidade de corrente volumétrica ligada J_b = rot M em coordenadas cartesianas ou cilíndricas",
+      "Verificar que uma magnetização uniforme produz corrente volumétrica ligada nula",
+      "Confirmar corrente ligada total nula verificando o cancelamento das correntes de volume e de superfície"
     ]
   },
   {
-    "label": "Total magnetic dipole moment of a uniformly magnetized cylinder",
-    "section": "Total magnetic dipole moment of a uniformly magnetized cylinder",
+    "label": "Momento de dipolo magnético total de um cilindro uniformemente magnetizado",
+    "section": "Momento de dipolo magnético total de um cilindro uniformemente magnetizado",
     "subgoals": [
-      "Calculate total magnetic moment m = M times volume for a uniformly magnetized body",
-      "Relate interior magnetic field B = mu_0 M of a long magnetized rod to its surface current",
-      "Identify when finite-length demagnetizing effects invalidate the infinite-rod limit"
+      "Calcular o momento magnético total m = M vezes volume para um corpo uniformemente magnetizado",
+      "Relacionar o campo magnético interno B = mu_0 M de uma barra magnetizada longa à sua corrente superficial",
+      "Identificar quando efeitos desmagnetizantes de comprimento finito invalidam o limite de barra infinita"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gradient definition",
-    "section": "Gradient",
+    "label": "Definição de gradiente",
+    "section": "Gradiente",
     "subgoals": [
-      "Assemble grad f = (fx, fy)",
-      "Read it as the steepest-ascent direction",
-      "Compute (2x, 2y) for x^2+y^2"
+      "Montar grad f = (fx, fy)",
+      "Interpretar como a direção de maior subida",
+      "Calcular (2x, 2y) para x^2+y^2"
     ]
   },
   {
-    "label": "Computing gradients",
-    "section": "Definition",
+    "label": "Cálculo de gradientes",
+    "section": "Definição",
     "subgoals": [
-      "Differentiate once per variable",
-      "Evaluate at points like (1,2)",
-      "Compute (4,1) for x^2 y there"
+      "Derivar uma vez em relação a cada variável",
+      "Calcular em pontos como (1,2)",
+      "Calcular (4,1) para x^2 y nesse ponto"
     ]
   },
   {
-    "label": "Worked gradient examples",
-    "section": "Example 1",
+    "label": "Exemplos resolvidos de gradiente",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Differentiate the worked xy to (y,x)",
-      "Confirm each partial separately",
-      "Evaluate the gradient at (1,2)"
+      "Derivar o exemplo xy para (y,x)",
+      "Confirmar cada derivada parcial separadamente",
+      "Calcular o gradiente em (1,2)"
     ]
   }
 ]

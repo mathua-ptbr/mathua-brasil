@@ -1,29 +1,29 @@
 [
   {
-    "label": "One-sided derivatives",
-    "section": "One-sided derivatives",
+    "label": "Derivadas laterais",
+    "section": "Derivadas laterais",
     "subgoals": [
-      "State the relation used in one-sided derivatives",
-      "Identify the quantities in the one-sided derivatives step",
-      "Carry out the one-sided derivatives computation"
+      "Enunciar a relação usada nas derivadas laterais",
+      "Identificar as grandezas na etapa de derivadas laterais",
+      "Executar o cálculo das derivadas laterais"
     ]
   },
   {
-    "label": "The corner",
-    "section": "The corner",
+    "label": "O bico",
+    "section": "O bico",
     "subgoals": [
-      "State the relation used in the corner",
-      "Identify the quantities in the the corner step",
-      "Carry out the the corner computation"
+      "Enunciar a relação usada no bico",
+      "Identificar as grandezas na etapa do bico",
+      "Executar o cálculo do bico"
     ]
   },
   {
-    "label": "Differentiability",
-    "section": "Differentiability",
+    "label": "Diferenciabilidade",
+    "section": "Diferenciabilidade",
     "subgoals": [
-      "State the relation used in differentiability",
-      "Identify the quantities in the differentiability step",
-      "Carry out the differentiability computation"
+      "Enunciar a relação usada na diferenciabilidade",
+      "Identificar as grandezas na etapa de diferenciabilidade",
+      "Executar o cálculo da diferenciabilidade"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Size and symmetry",
-    "section": "Size and symmetry",
+    "label": "Tamanho e simetria",
+    "section": "Tamanho e simetria",
     "subgoals": [
-      "Count entries",
-      "Count independent entries",
-      "Check symmetry"
+      "Contar entradas",
+      "Contar entradas independentes",
+      "Verificar simetria"
     ]
   },
   {
-    "label": "Positive semidefiniteness",
-    "section": "Positive semidefiniteness",
+    "label": "Semidefinida positiva",
+    "section": "Positiva semidefinida",
     "subgoals": [
-      "Check eigenvalues",
-      "Relate to the kernel",
-      "Test a candidate matrix"
+      "Verificar autovalores",
+      "Relacionar com o kernel",
+      "Testar uma matriz candidata"
     ]
   },
   {
-    "label": "Rank",
-    "section": "Rank",
+    "label": "Posto",
+    "section": "Posto",
     "subgoals": [
-      "Bound the rank",
-      "Count features",
-      "Detect redundancy"
+      "Limitar o posto",
+      "Contar características",
+      "Detectar redundância"
     ]
   }
 ]

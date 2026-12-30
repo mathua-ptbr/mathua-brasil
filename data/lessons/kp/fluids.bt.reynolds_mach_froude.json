@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reynolds number and viscous similarity",
-    "section": "Reynolds number and viscous similarity",
+    "label": "Número de Reynolds e semelhança viscosa",
+    "section": "Número de Reynolds e semelhança viscosa",
     "subgoals": [
-      "Compute the Reynolds number from density, speed, length and viscosity",
-      "Interpret low, transitional and high Reynolds number regimes",
-      "Explain what dynamic similarity in Re requires between model and prototype"
+      "Calcular o número de Reynolds a partir da densidade, velocidade, comprimento e viscosidade",
+      "Interpretar os regimes de baixo, transicional e alto número de Reynolds",
+      "Explicar o que a semelhança dinâmica em Re exige entre modelo e protótipo"
     ]
   },
   {
-    "label": "Mach number and compressibility",
-    "section": "Mach number and compressibility",
+    "label": "Número de Mach e compressibilidade",
+    "section": "Número de Mach e compressibilidade",
     "subgoals": [
-      "Compute speed of sound and Mach number for an ideal gas",
-      "Identify the incompressible subsonic regime below Mach 0.3",
-      "Explain how temperature changes sound speed"
+      "Calcular a velocidade do som e o número de Mach para um gás ideal",
+      "Identificar o regime subsônico incompressível abaixo de Mach 0,3",
+      "Explicar como a temperatura altera a velocidade do som"
     ]
   },
   {
-    "label": "Froude number and free-surface flow",
-    "section": "Froude number and free-surface flow",
+    "label": "Número de Froude e escoamento com superfície livre",
+    "section": "Número de Froude e escoamento com superfície livre",
     "subgoals": [
-      "Compute the Froude number from speed, gravity and flow depth",
-      "Classify subcritical, critical and supercritical open-channel flow",
-      "Explain why Froude similarity requires matching gravity-wave speed"
+      "Calcular o número de Froude a partir da velocidade, gravidade e profundidade do escoamento",
+      "Classificar o escoamento em canal aberto como subcrítico, crítico e supercrítico",
+      "Explicar por que a semelhança de Froude exige igualar a velocidade das ondas de gravidade"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "RC time constant and initial charging current",
-    "section": "RC time constant and initial charging current",
+    "label": "Constante de tempo RC e corrente de carga inicial",
+    "section": "Constante de tempo RC e corrente inicial de carga",
     "subgoals": [
-      "Calculate the RC time constant tau = R C in seconds from kilohms and microfarads",
-      "Determine initial current I_0 = E / R immediately after closing a switch",
-      "Predict steady-state capacitor voltage and current as t approaches infinity"
+      "Calcular a constante de tempo RC tau = R C em segundos a partir de quilo-ohms e microfarads",
+      "Determinar a corrente inicial I_0 = E / R imediatamente após fechar uma chave",
+      "Prever a tensão e a corrente do capacitor em regime permanente quando t tende ao infinito"
     ]
   },
   {
-    "label": "Exponential capacitor voltage during charging and discharging",
-    "section": "Exponential capacitor voltage during charging and discharging",
+    "label": "Tensão exponencial no capacitor durante a carga e a descarga",
+    "section": "Tensão exponencial do capacitor durante a carga e a descarga",
     "subgoals": [
-      "Evaluate V_C(t) = E(1 - exp(-t/tau)) during RC charging",
-      "Evaluate V_C(t) = V_0 exp(-t/tau) during RC discharging",
-      "Solve for elapsed time required to reach a target fraction of final voltage"
+      "Calcular V_C(t) = E(1 - exp(-t/tau)) durante a carga RC",
+      "Calcular V_C(t) = V_0 exp(-t/tau) durante a descarga RC",
+      "Determinar o tempo decorrido necessário para atingir uma fração alvo da tensão final"
     ]
   },
   {
-    "label": "Half-time and energy balance in RC transients",
-    "section": "Half-time and energy balance in RC transients",
+    "label": "Tempo de meia-vida e balanço de energia em transientes RC",
+    "section": "Meia-vida e balanço de energia em transientes RC",
     "subgoals": [
-      "Compute half-time t_{1/2} = tau ln 2 for voltage or current decay",
-      "Calculate total energy supplied by the source, stored in C and dissipated in R",
-      "Explain why resistive heat loss equals (1/2) C E^2 independent of resistance R"
+      "Calcular o tempo de meia-vida t_{1/2} = tau ln 2 para o decaimento de tensão ou corrente",
+      "Calcular a energia total fornecida pela fonte, armazenada em C e dissipada em R",
+      "Explicar por que a perda de calor resistiva é igual a (1/2) C E^2 independentemente da resistência R"
     ]
   }
 ]

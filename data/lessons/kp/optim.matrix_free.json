@@ -1,29 +1,29 @@
 [
   {
-    "label": "Products only",
-    "section": "Products only",
+    "label": "Apenas produtos",
+    "section": "Apenas produtos",
     "subgoals": [
-      "Count products",
-      "Implement a product",
-      "Avoid a factorisation"
+      "Contar produtos",
+      "Implementar um produto",
+      "Evitar uma fatoração"
     ]
   },
   {
-    "label": "Iterations",
-    "section": "Iterations",
+    "label": "Iterações",
+    "section": "Iterações",
     "subgoals": [
-      "Bound exact iterations",
-      "Estimate practical ones",
-      "Read the condition number"
+      "Limitar iterações exatas",
+      "Estimar iterações práticas",
+      "Ler o número de condição"
     ]
   },
   {
-    "label": "Memory",
-    "section": "Memory",
+    "label": "Memória",
+    "section": "Memória",
     "subgoals": [
-      "Count vectors",
-      "Compare with a factorisation",
-      "Fit a budget"
+      "Contar vetores",
+      "Comparar com uma fatoração",
+      "Ajustar a um orçamento"
     ]
   }
 ]

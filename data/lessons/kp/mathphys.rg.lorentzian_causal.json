@@ -1,29 +1,29 @@
 [
   {
-    "label": "Causal classification and the reverse Cauchy-Schwarz inequality",
-    "section": "Causal classification and the reverse Cauchy-Schwarz inequality",
+    "label": "Classificação causal e a desigualdade reversa de Cauchy-Schwarz",
+    "section": "Classificação causal e a desigualdade de Cauchy-Schwarz reversa",
     "subgoals": [
-      "Classify tangent vectors as timelike, null or spacelike from the spacetime interval ds^2 = g(v, v)",
-      "Compute proper time sqrt(-g(v, v)) and verify the reverse Cauchy-Schwarz and reverse triangle inequalities",
-      "Track metric signature conversions between (-,+,+,+) and (+,-,-,-)"
+      "Classificar vetores tangentes como tipo tempo, nulos ou tipo espaço a partir do intervalo do espaço-tempo ds^2 = g(v, v)",
+      "Calcular o tempo próprio sqrt(-g(v, v)) e verificar a desigualdade reversa de Cauchy-Schwarz e a desigualdade triangular reversa",
+      "Acompanhar as conversões de assinatura da métrica entre (-,+,+,+) e (+,-,-,-)"
     ]
   },
   {
-    "label": "Chronological future, causal future and global hyperbolicity",
-    "section": "Chronological future, causal future and global hyperbolicity",
+    "label": "Futuro cronológico, futuro causal e hiperbolicidade global",
+    "section": "Futuro cronológico, futuro causal e hiperbolicidade global",
     "subgoals": [
-      "Distinguish chronological future I^+(p) from causal future J^+(p) in flat and curved spacetimes",
-      "Identify closed timelike curves and verify whether a spacelike slice is a global Cauchy hypersurface",
-      "Check orthogonality properties of timelike, null and spacelike subspaces"
+      "Distinguir o futuro cronológico I^+(p) do futuro causal J^+(p) em espaços-tempo planos e curvos",
+      "Identificar curvas tipo tempo fechadas e verificar se uma fatia tipo espaço é uma hipersuperfície de Cauchy global",
+      "Verificar propriedades de ortogonalidade de subespaços tipo tempo, nulos e tipo espaço"
     ]
   },
   {
-    "label": "Conformal invariance of light cones",
-    "section": "Conformal invariance of light cones",
+    "label": "Invariância conforme dos cones de luz",
+    "section": "Invariância conforme dos cones de luz",
     "subgoals": [
-      "Verify that conformal rescalings g_tilde = Omega^2 g preserve null cones and causal relations",
-      "Compute light-cone opening slopes dt/dx in static metric slices",
-      "Explain why Penrose diagrams preserve causal structure while compactifying infinity"
+      "Verificar que reescalonamentos conformes g_tilde = Omega^2 g preservam os cones nulos e as relações causais",
+      "Calcular as inclinações de abertura do cone de luz dt/dx em fatias de métrica estática",
+      "Explicar por que os diagramas de Penrose preservam a estrutura causal ao compactificar o infinito"
     ]
   }
 ]

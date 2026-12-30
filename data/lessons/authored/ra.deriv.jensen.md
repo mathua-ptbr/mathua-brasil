@@ -1,17 +1,17 @@
-# Jensen's inequality
+# Desigualdade de Jensen
 
-Jensen's inequality says a convex function of an average is at most the average of the values. It is the most used consequence of convexity.
+A desigualdade de Jensen diz que uma função convexa de uma média é, no máximo, igual à média dos valores. É a consequência mais usada da convexidade.
 
-## The finite form
+## A forma finita
 
-For weights \(\lambda_i \ge 0\) summing to 1 and a convex \(f\), \(\sum \lambda_i f(x_i) \ge f\left(\sum \lambda_i x_i\right)\). Take \(f(t) = t^2\) with weights \(1/4\) on 1 and \(3/4\) on 3. The left side is 7 and the right side is 6.25.
+Para pesos \(\lambda_i \ge 0\) que somam 1 e uma função convexa \(f\), \(\sum \lambda_i f(x_i) \ge f\left(\sum \lambda_i x_i\right)\). Tome \(f(t) = t^2\) com pesos \(1/4\) em 1 e \(3/4\) em 3. O lado esquerdo é 7 e o lado direito é 6,25.
 
-## Weights and expectations
+## Pesos e esperanças
 
-The weights are a probability distribution on finitely many points, so the inequality reads \(E[f(X)] \ge f(E[X])\). For \(f(t) = e^t\) with equal weights on 0 and \(\ln 4\), the mean of the values is 2.5 and \(e\) of the mean is 2. The exponential of an average is smaller than the average of exponentials.
+Os pesos são uma distribuição de probabilidade sobre um número finito de pontos, então a desigualdade se escreve \(E[f(X)] \ge f(E[X])\). Para \(f(t) = e^t\) com pesos iguais em 0 e \(\ln 4\), a média dos valores é 2,5 e \(e\) da média é 2. A exponencial de uma média é menor que a média das exponenciais.
 
-## Equality cases
+## Casos de igualdade
 
-Equality holds when all the \(x_i\) with positive weight are equal, or when \(f\) is affine on the interval they span. For the strict case \(f(t) = t^2\) and points 1 and 3, equality would need \(7 = 6.25\), which fails. For the affine \(f(t) = 2t + 1\), the two sides agree at 6 on the same data.
+A igualdade vale quando todos os \(x_i\) com peso positivo são iguais, ou quando \(f\) é afim no intervalo que eles geram. Para o caso estrito \(f(t) = t^2\) e os pontos 1 e 3, a igualdade exigiria \(7 = 6,25\), o que é falso. Para a função afim \(f(t) = 2t + 1\), os dois lados coincidem em 6 sobre os mesmos dados.
 
-Jensen's inequality converts an average inside a convex function into a bound outside it, and the equality case says when nothing is lost.
+A desigualdade de Jensen converte uma média dentro de uma função convexa em uma cota fora dela, e o caso de igualdade diz quando nada se perde.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Perron-Frobenius theorem for Leslie matrices",
-    "section": "Perron-Frobenius theorem for Leslie matrices",
+    "label": "Teorema de Perron-Frobenius para matrizes de Leslie",
+    "section": "Teorema de Perron-Frobenius para matrizes de Leslie",
     "subgoals": [
-      "State the Perron-Frobenius conclusions for a primitive Leslie matrix",
-      "Explain the roles of the right and left eigenvectors",
-      "Give a biological condition under which the Leslie matrix is primitive"
+      "Enunciar as conclusões de Perron-Frobenius para uma matriz de Leslie primitiva",
+      "Explicar os papéis dos autovetores à direita e à esquerda",
+      "Apresentar uma condição biológica sob a qual a matriz de Leslie é primitiva"
     ]
   },
   {
-    "label": "Net reproductive rate R0",
-    "section": "Net reproductive rate R0",
+    "label": "Taxa líquida de reprodução R0",
+    "section": "Taxa líquida de reprodução R0",
     "subgoals": [
-      "Compute R0 as sum of l_x m_x for a two-age life table",
-      "Relate the sign of R0-1 to cohort growth or decline",
-      "Explain why R0 and the dominant eigenvalue differ when ages are timed"
+      "Calcular R0 como soma de l_x m_x para uma tábua de vida com duas idades",
+      "Relacionar o sinal de R0-1 ao crescimento ou declínio da coorte",
+      "Explicar por que R0 e o autovalor dominante diferem quando as idades são cronometradas"
     ]
   },
   {
-    "label": "Generation time and intrinsic rate of increase",
-    "section": "Generation time and intrinsic rate of increase",
+    "label": "Tempo de geração e taxa intrínseca de crescimento",
+    "section": "Tempo de geração e taxa intrínseca de crescimento",
     "subgoals": [
-      "Compute generation time as an age-weighted average of maternity",
-      "Obtain r=ln lambda from the dominant eigenvalue",
-      "Contrast exact matrix growth with the approximation r=ln R0/T"
+      "Calcular o tempo de geração como uma média ponderada pela idade da maternidade",
+      "Obter r=ln lambda a partir do autovalor dominante",
+      "Contrastar o crescimento matricial exato com a aproximação r=ln R0/T"
     ]
   }
 ]

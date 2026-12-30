@@ -1,19 +1,19 @@
-# Flux through a surface
+# Fluxo através de uma superfície
 
-## Flux as a flow rate
+## Fluxo como taxa de escoamento
 
-Flux measures how much of a field crosses a surface. It is largest when the field is perpendicular to the surface and zero when the field is parallel to it, because a field flowing along a surface never crosses it.
+O fluxo mede quanto de um campo atravessa uma superfície. Ele é máximo quando o campo é perpendicular à superfície e nulo quando o campo é paralelo a ela, pois um campo que escoa ao longo de uma superfície nunca a atravessa.
 
-For a field of constant strength \(c\) perpendicular to a flat surface of area \(A\), the flux is simply \(cA\).
+Para um campo de intensidade constante \(c\) perpendicular a uma superfície plana de área \(A\), o fluxo é simplesmente \(cA\).
 
-## A uniform field
+## Um campo uniforme
 
-The field \((0, 0, 5)\) through a rectangle with sides 3 and 4 lying in the plane \(z = 0\) has flux \(5 \times 12 = 60\) when the surface is oriented upward. Orienting it downward makes the flux \(-60\), because the field then crosses in the negative direction.
+O campo \((0, 0, 5)\) através de um retângulo de lados 3 e 4 contido no plano \(z = 0\) tem fluxo \(5 \times 12 = 60\) quando a superfície está orientada para cima. Orientá-la para baixo torna o fluxo \(-60\), pois o campo então atravessa no sentido negativo.
 
-For a uniform field only the faces that the field meets contribute, which is why the answer is one product rather than a sum over every face.
+Para um campo uniforme, apenas as faces que o campo encontra contribuem, e é por isso que a resposta é um único produto em vez de uma soma sobre todas as faces.
 
-## Orientation
+## Orientação
 
-A surface has two sides, so a flux needs a choice of which way is positive. For a closed surface the convention is outward, and for an open one it is stated rather than assumed.
+Uma superfície tem dois lados, então um fluxo exige a escolha de qual sentido é positivo. Para uma superfície fechada, a convenção é o sentido para fora, e para uma aberta isso é declarado em vez de presumido.
 
-Reversing the orientation flips the sign, which is the same rule that reversing a line integral's direction follows.
+Inverter a orientação troca o sinal, que é a mesma regra seguida ao inverter o sentido de uma integral de linha.

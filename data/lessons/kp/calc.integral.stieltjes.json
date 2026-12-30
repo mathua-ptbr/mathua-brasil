@@ -1,29 +1,29 @@
 [
   {
-    "label": "Riemann-Stieltjes sums",
-    "section": "Riemann-Stieltjes sums",
+    "label": "Somas de Riemann-Stieltjes",
+    "section": "Somas de Riemann-Stieltjes",
     "subgoals": [
-      "Write a Riemann-Stieltjes sum",
-      "Reduce it to a Riemann sum",
-      "Describe the effect of scaling alpha"
+      "Escrever uma soma de Riemann-Stieltjes",
+      "Reduzi-la a uma soma de Riemann",
+      "Descrever o efeito de escalar alfa"
     ]
   },
   {
-    "label": "Step integrators",
-    "section": "Step integrators",
+    "label": "Integradores em degraus",
+    "section": "Integradores em degraus",
     "subgoals": [
-      "Model a step integrator",
-      "Multiply each function value by its jump",
-      "Add the contributions"
+      "Modelar um integrador em degraus",
+      "Multiplicar cada valor da função pelo seu salto",
+      "Somar as contribuições"
     ]
   },
   {
-    "label": "Summing the jumps",
-    "section": "Summing the jumps",
+    "label": "Somar os saltos",
+    "section": "Somando os saltos",
     "subgoals": [
-      "Use a floor function as integrator",
-      "List the interior jumps",
-      "Add the weighted jumps"
+      "Usar uma função piso como integrador",
+      "Listar os saltos interiores",
+      "Somar os saltos ponderados"
     ]
   }
 ]

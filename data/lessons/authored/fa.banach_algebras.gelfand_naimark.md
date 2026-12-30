@@ -1,39 +1,39 @@
-# Gelfand-Naimark theorem
+# Teorema de Gelfand-Naimark
 
-The commutative Gelfand-Naimark theorem identifies every commutative unital C-star algebra with $C(X)$ for a compact Hausdorff space $X$ of characters. The noncommutative theory represents a general C-star algebra faithfully on a Hilbert space, so both forms convert abstract algebra into concrete function or operator algebras.
+O teorema de Gelfand-Naimark comutativo identifica toda C*-álgebra comutativa com unidade com $C(X)$ para um espaço de Hausdorff compacto $X$ de caracteres. A teoria não comutativa representa uma C*-álgebra geral fielmente em um espaço de Hilbert, de modo que ambas as formas convertem álgebra abstrata em álgebras concretas de funções ou de operadores.
 
-## Commutative Gelfand-Naimark theorem
+## Teorema de Gelfand-Naimark comutativo
 
-Let $\mathbb{A}$ be a commutative unital complex C-star algebra. Let $\Delta(\mathbb{A})$ be the set of nonzero complex algebra homomorphisms (characters) with the weak-star topology coming from the dual pairing between $\mathbb{A}$ and $\mathbb{A}^*$.
+Seja $\mathbb{A}$ uma C*-álgebra complexa comutativa com unidade. Seja $\Delta(\mathbb{A})$ o conjunto dos homomorfismos de álgebra complexa não nulos (caracteres) com a topologia fraca-estrela proveniente do pareamento dual entre $\mathbb{A}$ e $\mathbb{A}^*$.
 
-## Theorem
+## Teorema
 
-Then $\Delta(\mathbb{A})$ is a compact Hausdorff space and the Gelfand transform $\Gamma:\mathbb{A}\to C(\Delta(\mathbb{A}))$, $\Gamma(a)(\varphi)=\varphi(a)$, is an isometric $*$-isomorphism onto $C(\Delta(\mathbb{A}))$. The involution is respected: $\Gamma(a^*)(\varphi)=\varphi(a^*)=\overline{\varphi(a)}=\overline{\Gamma(a)(\varphi)}$.
+Então $\Delta(\mathbb{A})$ é um espaço de Hausdorff compacto e a transformada de Gelfand $\Gamma:\mathbb{A}\to C(\Delta(\mathbb{A}))$, $\Gamma(a)(\varphi)=\varphi(a)$, é um $*$-isomorfismo isométrico sobre $C(\Delta(\mathbb{A}))$. A involução é respeitada: $\Gamma(a^*)(\varphi)=\varphi(a^*)=\overline{\varphi(a)}=\overline{\Gamma(a)(\varphi)}$.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** characters are continuous of norm 1 and the character space is weak-star compact by Alaoglu and closedness of the multiplicative relations. The Gelfand transform is an algebra homomorphism with $\|\Gamma(a)\|_\infty\le\|a\|$. The C-star identity upgrades this to equality: $\|\Gamma(a)\|_\infty^2=\|\Gamma(a^*a)\|_\infty\le\|a^*a\|=\|a\|^2$ etc., using that the Gelfand transform norm equals the spectral radius and that $a^*a$ is normal. Surjectivity onto $C(\Delta(\mathbb{A}))$ follows from the Stone-Weierstrass theorem applied to the closed self-adjoint subalgebra $\Gamma(\mathbb{A})$ which separates points and contains constants. The nonunital version identifies $\mathbb{A}$ with $C_0(X)$.
+**Esboço da demonstração:** os caracteres são contínuos de norma 1 e o espaço de caracteres é fraca-estrela compacto por Alaoglu e pela fechadura das relações multiplicativas. A transformada de Gelfand é um homomorfismo de álgebra com $\|\Gamma(a)\|_\infty\le\|a\|$. A identidade C*-estrela eleva isso à igualdade: $\|\Gamma(a)\|_\infty^2=\|\Gamma(a^*a)\|_\infty\le\|a^*a\|=\|a\|^2$ etc., usando que a norma da transformada de Gelfand é igual ao raio espectral e que $a^*a$ é normal. A sobrejetividade sobre $C(\Delta(\mathbb{A}))$ segue do teorema de Stone-Weierstrass aplicado à subálgebra autoadjunta fechada $\Gamma(\mathbb{A})$, que separa pontos e contém as constantes. A versão sem unidade identifica $\mathbb{A}$ com $C_0(X)$.
 
-## Norm from character values and spectral radius
+## Norma a partir dos valores dos caracteres e raio espectral
 
-For a commutative unital C-star algebra the Gelfand transform norm equals the operator norm: $\|a\|=\sup_{\varphi\in\Delta(\mathbb{A})}|\varphi(a)|=\rho(a)$ for every $a\in\mathbb{A}$. The first equality is the isometric part of Gelfand-Naimark; the second is the standard identification of the Gelfand norm with the spectral radius. Because $a$ is normal in a commutative algebra, this is consistent with the general C-star fact $\|a\|=\rho(a)$ for normal elements.
+Para uma C*-álgebra comutativa com unidade, a norma da transformada de Gelfand é igual à norma de operador: $\|a\|=\sup_{\varphi\in\Delta(\mathbb{A})}|\varphi(a)|=\rho(a)$ para todo $a\in\mathbb{A}$. A primeira igualdade é a parte isométrica de Gelfand-Naimark; a segunda é a identificação padrão da norma de Gelfand com o raio espectral. Como $a$ é normal em uma álgebra comutativa, isso é consistente com o fato geral de C*-álgebras de que $\|a\|=\rho(a)$ para elementos normais.
 
-## Worked example
+## Exemplo resolvido
 
-For example in $\mathbb{A}=\mathbb{C}^3\cong C(\{1,2,3\})$ an element with coordinate values $8,14,-8$ has norm $\max(8,14,8)=14$. In $C(X)$ the norm is just the supremum norm of the function. The equality is a strict strengthening of the contractive inequality $\|\Gamma(a)\|_\infty\le\|a\|$ valid in a general commutative Banach algebra; the extra strength comes from the C-star identity and the fact that the involution makes the range closed under complex conjugation.
+Por exemplo, em $\mathbb{A}=\mathbb{C}^3\cong C(\{1,2,3\})$, um elemento com valores de coordenadas $8,14,-8$ tem norma $\max(8,14,8)=14$. Em $C(X)$ a norma é simplesmente a norma do supremo da função. A igualdade é um fortalecimento estrito da desigualdade contrativa $\|\Gamma(a)\|_\infty\le\|a\|$, válida em uma álgebra de Banach comutativa geral; a força extra vem da identidade C*-estrela e do fato de que a involução torna a imagem fechada sob conjugação complexa.
 
-## Maximal ideals and finite-dimensional quotients
+## Ideais maximais e quocientes de dimensão finita
 
-In $C(X)$ with $X$ compact Hausdorff, the characters are exactly the point evaluations $f\mapsto f(x)$ with $x\in X$. For each $x$ the evaluation kernel $M_x=\{f\in C(X):f(x)=0\}$ is a maximal ideal, the quotient $C(X)/M_x$ is isomorphic to $\mathbb{C}$ via evaluation and $M_x$ has codimension 1. If $X$ has $n$ points then $C(X)\cong\mathbb{C}^n$ has dimension $n$ and $M_x$ has dimension $n-1$; for $n=59$ the maximal ideal has dimension 58. These ideals are the closed maximal ideals of $C(X)$, and every proper closed ideal is contained in some $M_x$ by the character bijection from the Gelfand-Mazur theorem. In the noncommutative setting the Gelfand-Naimark-Segal construction represents $\mathbb{A}$ faithfully on a Hilbert space, and the Gelfand-Naimark theorem for general C-star algebras states that every C-star algebra is isometrically $*$-isomorphic to a norm-closed $*$-subalgebra of bounded operators on a Hilbert space.
+Em $C(X)$ com $X$ de Hausdorff compacto, os caracteres são exatamente as avaliações pontuais $f\mapsto f(x)$ com $x\in X$. Para cada $x$, o núcleo da avaliação $M_x=\{f\in C(X):f(x)=0\}$ é um ideal maximal, o quociente $C(X)/M_x$ é isomorfo a $\mathbb{C}$ via avaliação e $M_x$ tem codimensão 1. Se $X$ tem $n$ pontos, então $C(X)\cong\mathbb{C}^n$ tem dimensão $n$ e $M_x$ tem dimensão $n-1$; para $n=59$ o ideal maximal tem dimensão 58. Esses ideais são os ideais maximais fechados de $C(X)$, e todo ideal fechado próprio está contido em algum $M_x$ pela bijeção de caracteres do teorema de Gelfand-Mazur. No contexto não comutativo, a construção de Gelfand-Naimark-Segal representa $\mathbb{A}$ fielmente em um espaço de Hilbert, e o teorema de Gelfand-Naimark para C*-álgebras gerais afirma que toda C*-álgebra é isometricamente $*$-isomorfa a uma $*$-subálgebra fechada na norma de operadores limitados em um espaço de Hilbert.
 
-## Counterexample
+## Contraexemplo
 
-The algebra $M_2(\mathbb{C})$ is a unital C-star algebra, but it cannot be isomorphic to $C(X)$ for any compact Hausdorff space $X$, because $C(X)$ is commutative while $M_2(\mathbb{C})$ is not: the matrices $E_{12}$ and $E_{21}$ satisfy $E_{12}E_{21}\ne E_{21}E_{12}$. Thus the commutative Gelfand-Naimark theorem needs the hypothesis that $\mathbb{A}$ is commutative; noncommutative C-star algebras require Hilbert-space representation theory instead.
+A álgebra $M_2(\mathbb{C})$ é uma C*-álgebra com unidade, mas não pode ser isomorfa a $C(X)$ para nenhum espaço de Hausdorff compacto $X$, porque $C(X)$ é comutativa enquanto $M_2(\mathbb{C})$ não é: as matrizes $E_{12}$ e $E_{21}$ satisfazem $E_{12}E_{21}\ne E_{21}E_{12}$. Assim, o teorema de Gelfand-Naimark comutativo precisa da hipótese de que $\mathbb{A}$ é comutativa; C*-álgebras não comutativas exigem, em vez disso, a teoria de representação em espaços de Hilbert.
 
-### Common mistake
+### Erro comum
 
-Applying the commutative Gelfand-Naimark identification to a noncommutative C-star algebra, or treating the Gelfand transform as a $*$-isomorphism when the involution is ignored. Also in the nonunital case the target is $C_0(X)$ rather than $C(X)$ with an identity.
+Aplicar a identificação de Gelfand-Naimark comutativa a uma C*-álgebra não comutativa, ou tratar a transformada de Gelfand como um $*$-isomorfismo quando a involução é ignorada. Além disso, no caso sem unidade o alvo é $C_0(X)$ em vez de $C(X)$ com uma identidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on C-star algebras, Characters and maximal ideals and Gelfand transform. It prepares spectral theorems for normal operators, Stone's theorem and von Neumann algebras.
+Esta lição baseia-se em C*-álgebras, Caracteres e ideais maximais e Transformada de Gelfand. Ela prepara os teoremas espectrais para operadores normais, o teorema de Stone e as álgebras de von Neumann.

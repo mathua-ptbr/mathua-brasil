@@ -1,49 +1,49 @@
 [
   {
-    "label": "Test a KKT point",
-    "section": "Testing a KKT point",
+    "label": "Testar um ponto KKT",
+    "section": "Testando um ponto de KKT",
     "subgoals": [
-      "check Lagrangian stationarity",
-      "check primal feasibility",
-      "check multiplier signs and slackness"
+      "verificar a estacionariedade da lagrangiana",
+      "verificar a viabilidade primal",
+      "verificar os sinais dos multiplicadores e a folga complementar"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "Stationarity, feasibility, sign",
-      "caption": "A KKT point is primal feasible, stationary against the active normals, and has nonnegative multipliers. The figure solves those multipliers from the drawn gradient and normals.",
+      "title": "Estacionariedade, viabilidade, sinal",
+      "caption": "Um ponto KKT é viável no primal, estacionário em relação às normais ativas e tem multiplicadores não negativos. A figura resolve esses multiplicadores a partir do gradiente e das normais desenhados.",
       "params": {
         "mode": "feasible",
         "candidateX": 2,
         "candidateY": 1
       },
       "predict": {
-        "question": "At the optimum, what are the signs of the two resource multipliers?",
+        "question": "No ótimo, quais são os sinais dos dois multiplicadores de recurso?",
         "options": [
-          "Both are negative",
-          "Both are positive",
-          "Both are zero"
+          "Ambos são negativos",
+          "Ambos são positivos",
+          "Ambos são nulos"
         ],
         "answer": 1,
-        "explain": "The multipliers are 1/3 and 4/3. Both are positive, so increasing either bound can improve the objective, and the gradient is their nonnegative combination."
+        "explain": "Os multiplicadores são 1/3 e 4/3. Ambos são positivos, então aumentar qualquer um dos limites pode melhorar a função objetivo, e o gradiente é a combinação não negativa deles."
       }
     }
   },
   {
-    "label": "Solve a small system",
-    "section": "Solving a small system",
+    "label": "Resolver um sistema pequeno",
+    "section": "Resolvendo um pequeno sistema",
     "subgoals": [
-      "guess an active set",
-      "solve stationarity with active constraints",
-      "verify signs and retry"
+      "supor um conjunto ativo",
+      "resolver a estacionariedade com as restrições ativas",
+      "verificar os sinais e tentar novamente"
     ]
   },
   {
-    "label": "Spot the missing condition",
-    "section": "Identifying a missing condition",
+    "label": "Identificar a condição que falta",
+    "section": "Identificando uma condição ausente",
     "subgoals": [
-      "separate stationarity from dual feasibility",
-      "check each complementary product",
-      "state the failing condition"
+      "separar a estacionariedade da viabilidade dual",
+      "verificar cada produto complementar",
+      "indicar a condição que falha"
     ]
   }
 ]

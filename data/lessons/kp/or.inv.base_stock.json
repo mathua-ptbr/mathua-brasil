@@ -1,29 +1,29 @@
 [
   {
-    "label": "Base-stock policy definitions",
-    "section": "Definition and notation",
+    "label": "Definições da política de estoque base",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define inventory position as on-hand plus pipeline minus backorders",
-      "Write the order-up-to rule q=max(0,S-IP)",
-      "Write deterministic risk-period and stochastic safety-stock base-stock levels"
+      "Definir posição de estoque como estoque disponível mais pipeline menos pedidos em atraso",
+      "Escrever a regra de pedido até o nível q=max(0,S-IP)",
+      "Escrever níveis de estoque base determinísticos do período de risco e estocásticos com estoque de segurança"
     ]
   },
   {
-    "label": "Risk-period and safety-stock derivation",
-    "section": "Assumptions and derivation",
+    "label": "Derivação do período de risco e do estoque de segurança",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive lead-time demand mean and variance from per-period demand parameters",
-      "Relate safety factor z to cycle service level through the normal CDF",
-      "Explain why deterministic base-stock covers lead time plus review interval"
+      "Derivar a média e a variância da demanda no tempo de reposição a partir dos parâmetros de demanda por período",
+      "Relacionar o fator de segurança z ao nível de serviço de ciclo por meio da função de distribuição normal",
+      "Explicar por que o estoque base determinístico cobre o tempo de reposição mais o intervalo de revisão"
     ]
   },
   {
-    "label": "Base-stock ordering calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de pedido com estoque base",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute a stochastic base-stock level from demand, lead time, standard deviation and safety factor",
-      "Calculate an order quantity from base-stock level, on-hand inventory and pipeline",
-      "Compute deterministic base-stock level from demand rate, lead time and review period"
+      "Calcular um nível de estoque base estocástico a partir da demanda, do tempo de reposição, do desvio padrão e do fator de segurança",
+      "Calcular uma quantidade de pedido a partir do nível de estoque base, do estoque disponível e do pipeline",
+      "Calcular o nível de estoque base determinístico a partir da taxa de demanda, do tempo de reposição e do período de revisão"
     ]
   }
 ]

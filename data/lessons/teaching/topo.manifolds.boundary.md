@@ -1,26 +1,25 @@
-# Manifolds with boundary
+# Variedades com fronteira
 
-## Charts with Half-Space
+## Cartas com semiespaço
 
-A manifold with boundary is locally homeomorphic either to Euclidean space or to a half-space. Points of the second type form the boundary. The definition is local, so a single space can have interior points and boundary points at once.
+Uma variedade com fronteira é localmente homeomorfa ou ao espaço euclidiano ou a um semiespaço. Os pontos do segundo tipo formam a fronteira. A definição é local, de modo que um único espaço pode ter ao mesmo tempo pontos interiores e pontos de fronteira.
 
-The closed interval is the simplest example. Its interior is an open interval, and its boundary is the two endpoints. The closed disk is a two-dimensional manifold with boundary, and its boundary is the circle.
+O intervalo fechado é o exemplo mais simples. Seu interior é um intervalo aberto, e sua fronteira são os dois extremos. O disco fechado é uma variedade bidimensional com fronteira, e sua fronteira é a circunferência.
 
-The boundary of an n-dimensional manifold with boundary is an (n-1)-dimensional manifold without boundary. This dimension drop is the key structural fact and is used constantly in Stokes' theorem and in cobordism theory.
+A fronteira de uma variedade com fronteira de dimensão n é uma variedade sem fronteira de dimensão (n-1). Essa redução de dimensão é o fato estrutural fundamental e é usada constantemente no teorema de Stokes e na teoria dos cobordismos.
 
-## The Boundary
+## A fronteira
 
-The boundary is a topological invariant of the manifold with boundary. A point cannot be both interior and boundary, because the half-space and Euclidean space are not homeomorphic. That statement is a nontrivial theorem, not a definition.
+A fronteira é um invariante topológico da variedade com fronteira. Um ponto não pode ser ao mesmo tempo interior e de fronteira, porque o semiespaço e o espaço euclidiano não são homeomorfos. Essa afirmação é um teorema não trivial, não uma definição.
 
-Boundary components can be empty. A manifold without boundary is a manifold with boundary whose boundary is empty, so the terminology is inclusive. Spheres, tori and projective spaces are examples.
+As componentes de fronteira podem ser vazias. Uma variedade sem fronteira é uma variedade com fronteira cuja fronteira é vazia, de modo que a terminologia é inclusiva. Esferas, toros e espaços projetivos são exemplos.
 
-The boundary operation is compatible with products. The boundary of a product is the union of the product of one boundary with the other factor and the product of the other boundary with the first factor, with overlaps counted once.
+A operação de fronteira é compatível com produtos. A fronteira de um produto é a união do produto de uma fronteira com o outro fator e do produto da outra fronteira com o primeiro fator, com as sobreposições contadas uma única vez.
 
-## Products and Examples
+## Produtos e exemplos
 
-The product of two manifolds with boundary is a manifold with boundary. The closed square is the product of two closed intervals, and its boundary is the four sides. The closed cube is the product of three intervals.
+O produto de duas variedades com fronteira é uma variedade com fronteira. O quadrado fechado é o produto de dois intervalos fechados, e sua fronteira são os quatro lados. O cubo fechado é o produto de três intervalos.
 
-The n-dimensional cube has 2n boundary faces. The n-dimensional ball has boundary the (n-1)-sphere. These two families supply most of the concrete examples in a first course.
+O cubo de dimensão n tem 2n faces de fronteira. A bola de dimensão n tem como fronteira a esfera de dimensão (n-1). Essas duas famílias fornecem a maior parte dos exemplos concretos em um primeiro curso.
 
-Orientation behaves well for manifolds with boundary. An orientation of the manifold induces an orientation of the boundary, and the induced boundary orientation is used in the statement of Stokes' theorem. Reversing the orientation of the manifold reverses the boundary orientation.
-
+A orientação se comporta bem para variedades com fronteira. Uma orientação da variedade induz uma orientação da fronteira, e a orientação induzida na fronteira é usada no enunciado do teorema de Stokes. Inverter a orientação da variedade inverte a orientação da fronteira.

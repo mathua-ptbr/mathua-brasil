@@ -1,21 +1,21 @@
-# The lasso
+# O lasso
 
-The lasso uses an absolute-value penalty instead of a quadratic one. The penalty drives some coefficients exactly to zero.
+O lasso usa uma penalidade de valor absoluto em vez de uma quadrática. A penalidade leva alguns coeficientes exatamente a zero.
 
-## The objective
+## O objetivo
 
-The objective is the squared residual plus a positive multiple of the sum of absolute coefficients. The absolute value is not differentiable at zero, which is where sparsity comes from.
+O objetivo é o resíduo quadrático mais um múltiplo positivo da soma dos valores absolutos dos coeficientes. O valor absoluto não é diferenciável em zero, e é daí que vem a esparsidade.
 
-## Sparsity
+## Esparsidade
 
-The solution sets coefficients to zero when the data does not justify them. The number of nonzero coefficients is not fixed in advance, so the method selects variables.
+A solução zera coeficientes quando os dados não os justificam. O número de coeficientes não nulos não é fixado de antemão, de modo que o método seleciona variáveis.
 
-## A closed form
+## Uma forma fechada
 
-In one dimension the solution is a soft threshold of the unpenalised estimate. Values inside the threshold become zero.
+Em uma dimensão, a solução é um limiar suave (soft threshold) da estimativa sem penalização. Valores dentro do limiar tornam-se zero.
 
-To check your understanding, evaluate the penalty, count nonzeros and apply a soft threshold.
+Para verificar seu entendimento, calcule a penalidade, conte os não nulos e aplique um limiar suave.
 
-The lasso is least squares with a penalty that can afford to discard variables.
+O lasso é mínimos quadrados com uma penalidade que pode se dar ao luxo de descartar variáveis.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

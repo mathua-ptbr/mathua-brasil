@@ -1,19 +1,19 @@
-# The cup product
+# O produto cup
 
-The cup product multiplies cohomology classes. It turns the direct sum of cohomology groups into a graded ring.
+O produto cup multiplica classes de cohomologia. Ele transforma a soma direta dos grupos de cohomologia em um anel graduado.
 
-## Degree
+## Grau
 
-The cup product of a class of degree p and a class of degree q has degree p plus q. The product is bilinear and associative. Degree is therefore additive under the cup product.
+O produto cup de uma classe de grau p e uma classe de grau q tem grau p mais q. O produto é bilinear e associativo. O grau é, portanto, aditivo sob o produto cup.
 
-## Graded commutativity
+## Comutatividade graduada
 
-The cup product is graded commutative. Swapping the two classes multiplies the product by minus one to the product of the degrees. The sign is trivial when either degree or the product of the degrees is even.
+O produto cup é graduado comutativo. Trocar as duas classes multiplica o produto por menos um elevado ao produto dos graus. O sinal é trivial quando um dos graus ou o produto dos graus é par.
 
-## Cohomology rings
+## Anéis de cohomologia
 
-The cup product gives the cohomology groups a ring structure. For complex projective n-space the ring is a truncated polynomial ring on a degree-two class. The first power that vanishes is n plus one.
+O produto cup confere aos grupos de cohomologia uma estrutura de anel. Para o espaço projetivo complexo n-dimensional, o anel é um anel de polinômios truncado sobre uma classe de grau dois. A primeira potência que se anula é n mais um.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto.
 
-A complete answer names the relation, substitutes the quantities in the question and states the result in the language of the concept. Where a second computation is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui as quantidades da questão e enuncia o resultado na linguagem do conceito. Quando houver um segundo cálculo disponível, compare os dois resultados antes de prosseguir.

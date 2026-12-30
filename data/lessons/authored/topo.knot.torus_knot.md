@@ -1,21 +1,21 @@
-# Torus knots
+# Nós no toro
 
-A torus knot winds \(p\) times around one circle of the torus and \(q\) times around the other. Coprime parameters give a knot rather than a link.
+Um nó no toro dá \(p\) voltas ao redor de um círculo do toro e \(q\) voltas ao redor do outro. Parâmetros coprimos dão um nó em vez de um enlace.
 
-## Winding
+## Enrolamento
 
-The torus knot \(T(p,q)\) winds \(p\) times around one circle of the torus and \(q\) times around the other. Coprime parameters give a single component rather than a link.
+O nó no toro \(T(p,q)\) dá \(p\) voltas ao redor de um círculo do toro e \(q\) voltas ao redor do outro. Parâmetros coprimos dão uma única componente em vez de um enlace.
 
-## Crossing number
+## Número de cruzamentos
 
-The crossing number is \(pq - \max(p,q)\). The cinquefoil \(T(2,5)\) has \(10 - 5 = 5\) crossings.
+O número de cruzamentos é \(pq - \max(p,q)\). O cinquefólio \(T(2,5)\) tem \(10 - 5 = 5\) cruzamentos.
 
-## Genus
+## Gênero
 
-The genus is \((p-1)(q-1)/2\). For \(T(2,5)\) the genus is two.
+O gênero é \((p-1)(q-1)/2\). Para \(T(2,5)\) o gênero é dois.
 
-To check your understanding, read the two winding numbers, multiply the parameters and multiply the shifted parameters.
+Para verificar sua compreensão, leia os dois números de enrolamento, multiplique os parâmetros e multiplique os parâmetros deslocados.
 
-Two coprime integers encode a torus knot completely.
+Dois inteiros coprimos codificam completamente um nó no toro.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

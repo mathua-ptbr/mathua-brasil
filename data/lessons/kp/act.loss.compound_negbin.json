@@ -1,29 +1,29 @@
 [
   {
-    "label": "Variance of Poisson-gamma mixed frequency",
-    "section": "Variance of Poisson-gamma mixed frequency",
+    "label": "Variância da frequência mista Poisson-gama",
+    "section": "Variância da frequência mista Poisson-gama",
     "subgoals": [
-      "Derive frequency mean $\\alpha\\theta$ and variance $\\alpha\\theta(1+\\theta)$ from Poisson-gamma mixing",
-      "Compute frequency mean and variance for given $\\alpha$ and $\\theta$",
-      "Contrast negative binomial overdispersion with Poisson"
+      "Deduzir a média da frequência $\\alpha\\theta$ e a variância $\\alpha\\theta(1+\\theta)$ a partir da mistura Poisson-gama",
+      "Calcular a média e a variância da frequência para $\\alpha$ e $\\theta$ dados",
+      "Contrastar a superdispersão da binomial negativa com a de Poisson"
     ]
   },
   {
-    "label": "Aggregate variance under compound negative binomial frequency",
-    "section": "Aggregate variance under compound negative binomial frequency",
+    "label": "Variância agregada sob frequência binomial negativa composta",
+    "section": "Variância agregada sob frequência binomial negativa composta",
     "subgoals": [
-      "Apply the law of total variance to aggregate loss $S$",
-      "Compute $\\operatorname{Var}(S)=\\alpha\\theta\\sigma^2+\\alpha\\theta(1+\\theta)\\mu^2$",
-      "Identify the extra variance term from random frequency"
+      "Aplicar a lei da variância total à perda agregada $S$",
+      "Calcular $\\operatorname{Var}(S)=\\alpha\\theta\\sigma^2+\\alpha\\theta(1+\\theta)\\mu^2$",
+      "Identificar o termo extra de variância proveniente da frequência aleatória"
     ]
   },
   {
-    "label": "Zero-claim probability under Poisson-gamma mixing",
-    "section": "Zero-claim probability under Poisson-gamma mixing",
+    "label": "Probabilidade de zero sinistros sob mistura Poisson-gama",
+    "section": "Probabilidade de zero sinistros sob mistura Poisson-gama",
     "subgoals": [
-      "Integrate the Poisson zero probability over Gamma mixing",
-      "Compute $\\Pr(N=0)=(1+\\theta)^{-\\alpha}$",
-      "Compare with the Poisson zero probability at the same mean"
+      "Integrar a probabilidade de zero de Poisson em relação à mistura Gama",
+      "Calcular $\\Pr(N=0)=(1+\\theta)^{-\\alpha}$",
+      "Comparar com a probabilidade de zero de Poisson na mesma média"
     ]
   }
 ]

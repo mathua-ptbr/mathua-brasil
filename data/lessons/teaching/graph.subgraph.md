@@ -1,19 +1,19 @@
-# Subgraphs and Induced Subgraphs
+# Subgrafos e Subgrafos Induzidos
 
-**Subgraph:** A graph $H$ is a subgraph of $G$ when $V(H) \subseteq V(G)$ and $E(H) \subseteq E(G)$. A spanning subgraph keeps every vertex. An induced subgraph $G[S]$ keeps a vertex set $S$ and every edge of $G$ whose two endpoints lie in $S$.
+**Subgrafo:** Um grafo $H$ é um subgrafo de $G$ quando $V(H) \subseteq V(G)$ e $E(H) \subseteq E(G)$. Um subgrafo gerador mantém todos os vértices. Um subgrafo induzido $G[S]$ mantém um conjunto de vértices $S$ e todas as arestas de $G$ cujas duas extremidades pertencem a $S$.
 
-## Keeping vertices or edges
+## Mantendo vértices ou arestas
 
-There are two different ways to shrink a graph. Deleting edges keeps all the vertices and produces a spanning subgraph; deleting vertices removes the vertices and all their incident edges. An induced subgraph is determined entirely by its vertex set, because no edge inside $S$ may be dropped.
+Há duas maneiras diferentes de reduzir um grafo. Excluir arestas mantém todos os vértices e produz um subgrafo gerador; excluir vértices remove os vértices e todas as suas arestas incidentes. Um subgrafo induzido é determinado inteiramente pelo seu conjunto de vértices, pois nenhuma aresta dentro de $S$ pode ser descartada.
 
-## Worked: induced versus spanning
+## Resolvido: induzido versus gerador
 
-1. Start with the square $C_4$ on vertices 1, 2, 3 and 4.
-2. Spanning subgraph: keep all four vertices and only the edges 12 and 34. The result is two disjoint edges.
-3. Induced subgraph on $S = \{1,2,3\}$: keep the edges 12 and 23, because 13 is not an edge of $C_4$. The result is the path $P_3$.
+1. Comece com o quadrado $C_4$ sobre os vértices 1, 2, 3 e 4.
+2. Subgrafo gerador: mantenha todos os quatro vértices e apenas as arestas 12 e 34. O resultado são duas arestas disjuntas.
+3. Subgrafo induzido sobre $S = \{1,2,3\}$: mantenha as arestas 12 e 23, pois 13 não é uma aresta de $C_4$. O resultado é o caminho $P_3$.
 
-So the same vertex set can support different subgraphs, and "induced" fixes which edges survive.
+Assim, o mesmo conjunto de vértices pode sustentar subgrafos diferentes, e "induzido" fixa quais arestas sobrevivem.
 
-## Deletion and containment
+## Exclusão e contenção
 
-Deleting a vertex $v$ is written $G - v$, and it removes $v$ and every edge incident to it. Deleting an edge $e$ is written $G - e$ and keeps every vertex. A subgraph is proper when it is not the whole graph. These operations are the building blocks of connectivity: a cut vertex is a vertex whose deletion increases the number of components, and a bridge is an edge whose deletion does the same.
+Excluir um vértice $v$ é escrito $G - v$, e isso remove $v$ e todas as arestas incidentes a ele. Excluir uma aresta $e$ é escrito $G - e$ e mantém todos os vértices. Um subgrafo é próprio quando não é o grafo inteiro. Essas operações são os blocos de construção da conectividade: um vértice de corte é um vértice cuja exclusão aumenta o número de componentes, e uma ponte é uma aresta cuja exclusão faz o mesmo.

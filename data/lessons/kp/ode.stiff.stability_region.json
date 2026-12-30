@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the modulus condition",
-      "Plot the boundary",
-      "Locate the origin"
+      "Escrever a condição de módulo",
+      "Traçar a fronteira",
+      "Localizar a origem"
     ]
   },
   {
-    "label": "Explicit methods",
-    "section": "Explicit methods",
+    "label": "Métodos explícitos",
+    "section": "Métodos explícitos",
     "subgoals": [
-      "Identify the polynomial",
-      "Find the real-axis extent",
-      "Explain the boundedness"
+      "Identificar o polinômio",
+      "Encontrar a extensão no eixo real",
+      "Explicar a limitação"
     ]
   },
   {
-    "label": "Reading the boundary",
-    "section": "Reading the boundary",
+    "label": "Leitura da fronteira",
+    "section": "Leitura da fronteira",
     "subgoals": [
-      "Find the imaginary crossing",
-      "Relate it to oscillation",
-      "Choose a method for a conservative system"
+      "Encontrar o cruzamento imaginário",
+      "Relacioná-lo à oscilação",
+      "Escolher um método para um sistema conservativo"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The snake lemma
+# O lema da cobra
 
-The snake lemma produces a connecting homomorphism from a commutative diagram with exact rows. The connecting map measures the obstruction to completing the diagram.
+O lema da cobra produz um homomorfismo de conexão a partir de um diagrama comutativo com linhas exatas. A aplicação de conexão mede a obstrução para completar o diagrama.
 
-## The connecting map
+## A aplicação de conexão
 
-The snake lemma yields one connecting homomorphism for a diagram of three columns. It maps the kernel of the right vertical map to the cokernel of the left one.
+O lema da cobra fornece um homomorfismo de conexão para um diagrama de três colunas. Ele leva o núcleo da aplicação vertical da direita ao conúcleo da da esquerda.
 
-## The exact sequence
+## A sequência exata
 
-The six-term sequence runs through kernels, the middle group and cokernels. It has six terms and five maps.
+A sequência de seis termos percorre os núcleos, o grupo do meio e os conúcleos. Ela tem seis termos e cinco aplicações.
 
-## The alternating count
+## A contagem alternada
 
-In the finite-rank case the alternating sum of the six ranks is zero. That identity is the reason the connecting map preserves Euler characteristics.
+No caso de posto finito, a soma alternada dos seis postos é zero. Essa identidade é a razão pela qual a aplicação de conexão preserva as características de Euler.
 
-To check your understanding, count the connecting maps, count the terms and alternate the six ranks.
+Para verificar sua compreensão, conte as aplicações de conexão, conte os termos e alterne os seis postos.
 
-The snake lemma is the diagram chase that builds a long exact sequence.
+O lema da cobra é a perseguição no diagrama que constrói uma sequência exata longa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

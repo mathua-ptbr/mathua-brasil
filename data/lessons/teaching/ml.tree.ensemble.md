@@ -1,17 +1,17 @@
-# Bagging and Random Forests
+# Bagging e Florestas Aleatórias
 
-**Bagging:** Train many copies of a model on bootstrap samples of the training data and average their predictions. **Random forests** add a random subset of features at each split, which decorrelates the trees further.
+**Bagging:** Treine muitas cópias de um modelo em amostras bootstrap dos dados de treino e faça a média das suas previsões. As **florestas aleatórias** acrescentam um subconjunto aleatório de atributos em cada divisão, o que descorrelaciona ainda mais as árvores.
 
-## Many trees, averaged
+## Muitas árvores, com média
 
-A single deep tree has low bias and high variance: small changes in the data move the splits and the predictions. Averaging many such trees keeps the low bias and cancels part of the variance, provided the trees' errors are not perfectly correlated.
+Uma única árvore profunda tem viés baixo e variância alta: pequenas mudanças nos dados deslocam as divisões e as previsões. Fazer a média de muitas dessas árvores mantém o viés baixo e cancela parte da variância, desde que os erros das árvores não sejam perfeitamente correlacionados.
 
-## Worked: variance cancellation
+## Resolvido: cancelamento de variância
 
-1. Take $B$ trees, each with prediction variance $v$ and pairwise correlation $\rho$.
-2. The variance of their average is $\rho v + (1-\rho)v/B$.
-3. As $B$ grows the second term vanishes, but the first remains, so decorrelating the trees matters more than adding more of them.
+1. Tome $B$ árvores, cada uma com variância de previsão $v$ e correlação dois a dois $\rho$.
+2. A variância da média delas é $\rho v + (1-\rho)v/B$.
+3. À medida que $B$ cresce, o segundo termo desaparece, mas o primeiro permanece, de modo que descorrelacionar as árvores importa mais do que acrescentar mais árvores.
 
-## Random forests and boosting
+## Florestas aleatórias e boosting
 
-A random forest is bagging plus feature subsampling, and it is trained in parallel. Boosting is sequential: each new weak learner fits the residual errors of the current ensemble, which reduces bias rather than only variance. Bagging is the safer default on noisy data; boosting often wins on clean tabular data but needs careful learning rates and validation.
+Uma floresta aleatória é bagging mais subamostragem de atributos, e é treinada em paralelo. O boosting é sequencial: cada novo aprendiz fraco ajusta os erros residuais do ensemble atual, o que reduz o viés em vez de apenas a variância. O bagging é a opção padrão mais segura em dados ruidosos; o boosting costuma vencer em dados tabulares limpos, mas exige taxas de aprendizado e validação cuidadosas.

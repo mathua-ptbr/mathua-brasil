@@ -1,19 +1,19 @@
-# Regularised Newton systems
+# Sistemas de Newton regularizados
 
-A Newton system with a singular or indefinite Hessian has no useful solution. Adding a multiple of the identity makes it positive definite and bounds the step, which is the principle behind Levenberg-Marquardt.
+Um sistema de Newton com uma Hessiana singular ou indefinida não tem solução útil. Adicionar um múltiplo da identidade torna-a positiva definida e limita o passo, que é o princípio por trás de Levenberg-Marquardt.
 
-## The damping
+## O amortecimento
 
-The shifted system solves for a step that trades the Newton direction against a gradient direction. As the damping grows the step shrinks toward the scaled negative gradient.
+O sistema deslocado resolve um passo que equilibra a direção de Newton contra uma direção de gradiente. À medida que o amortecimento cresce, o passo encolhe em direção ao gradiente negativo escalonado.
 
-## The update rule
+## A regra de atualização
 
-If the step reduces the model as predicted, the damping is reduced. If it does not, the damping is increased and the step is recomputed, which is a trust-region update expressed as a penalty.
+Se o passo reduz o modelo conforme previsto, o amortecimento é reduzido. Se não, o amortecimento é aumentado e o passo é recalculado, o que é uma atualização de região de confiança expressa como penalidade.
 
-## The Levenberg-Marquardt reading
+## A leitura de Levenberg-Marquardt
 
-For a least-squares objective the damped system interpolates between Gauss-Newton and gradient descent. The interpolation is smooth and monotone in the damping parameter.
+Para um objetivo de mínimos quadrados, o sistema amortecido interpola entre Gauss-Newton e a descida do gradiente. A interpolação é suave e monótona no parâmetro de amortecimento.
 
-To check your understanding, shift the Hessian, compare predicted and actual and start from Gauss-Newton.
+Para verificar seu entendimento, desloque a Hessiana, compare o previsto e o real e comece por Gauss-Newton.
 
-Regularisation is how a Newton method survives a bad Hessian, and the damping update is the same trade a trust region makes explicitly.
+A regularização é como um método de Newton sobrevive a uma Hessiana ruim, e a atualização do amortecimento é a mesma troca que uma região de confiança faz explicitamente.

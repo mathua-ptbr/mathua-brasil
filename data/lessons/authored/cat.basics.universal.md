@@ -1,41 +1,41 @@
-# Universal properties
+# Propriedades universais
 
-A universal property characterizes an object by a bijection of hom-sets or by a unique factorization through a universal morphism. Products, coproducts, equalizers and terminal objects are all examples. This lesson states the universal property of products and coproducts in sets, counts their elements and explains how maps into a product correspond to tuples of maps.
+Uma propriedade universal caracteriza um objeto por meio de uma bijeção de hom-conjuntos ou por uma fatoração única através de um morfismo universal. Produtos, coprodutos, igualadores e objetos terminais são todos exemplos. Esta lição enuncia a propriedade universal de produtos e coprodutos em conjuntos, conta seus elementos e explica como aplicações em um produto correspondem a tuplas de aplicações.
 
-## Definition and notation
+## Definição e notação
 
-Given a diagram $D$, a **cone** with apex $x$ is a family of morphisms $f_i:x\to D_i$ compatible with every arrow in the diagram. A **limit** is a terminal cone: for every cone $(g_i)$ with apex $y$ there is a unique morphism $u:y\to x$ with $f_i\circ u=g_i$ for all $i$. A **colimit** is the dual initial cocone. In particular a **product** is the limit of a discrete diagram and a **coproduct** is its colimit.
+Dado um diagrama $D$, um **cone** com ápice $x$ é uma família de morfismos $f_i:x\to D_i$ compatível com cada flecha do diagrama. Um **limite** é um cone terminal: para todo cone $(g_i)$ com ápice $y$ existe um único morfismo $u:y\to x$ com $f_i\circ u=g_i$ para todo $i$. Um **colimite** é o cocone inicial dual. Em particular, um **produto** é o limite de um diagrama discreto e um **coproduto** é o seu colimite.
 
-## Universal property of products
+## Propriedade universal dos produtos
 
-In $\mathbf{Set}$ the product of a family of sets $A_1,\dots,A_n$ is their Cartesian product, with projections to each factor. It satisfies the universal property that for every set $X$ and maps $g_i:X\to A_i$ there is a unique map $X\to\prod_i A_i$ whose $i$-th component is $g_i$. If each $A_i$ has $k$ elements, the product has $k^n$ elements because an element is an $n$-tuple choosing one element from each factor independently.
+Em $\mathbf{Set}$ o produto de uma família de conjuntos $A_1,\dots,A_n$ é o seu produto cartesiano, com projeções para cada fator. Ele satisfaz a propriedade universal de que, para todo conjunto $X$ e aplicações $g_i:X\to A_i$, existe uma única aplicação $X\to\prod_i A_i$ cuja $i$-ésima componente é $g_i$. Se cada $A_i$ tem $k$ elementos, o produto tem $k^n$ elementos, pois um elemento é uma $n$-upla escolhendo um elemento de cada fator de forma independente.
 
-## Universal property of coproducts
+## Propriedade universal dos coprodutos
 
-In $\mathbf{Set}$ the coproduct of sets $A_1,\dots,A_n$ is their disjoint union, with canonical inclusions. For every set $Y$ and maps $h_i:A_i\to Y$ there is a unique map $\coprod_i A_i\to Y$ restricting to $h_i$ on each summand. If each $A_i$ has $k$ elements, the coproduct has $nk$ elements. This is the dual universal property to the product.
+Em $\mathbf{Set}$ o coproduto de conjuntos $A_1,\dots,A_n$ é a sua união disjunta, com inclusões canônicas. Para todo conjunto $Y$ e aplicações $h_i:A_i\to Y$, existe uma única aplicação $\coprod_i A_i\to Y$ que se restringe a $h_i$ em cada parcela. Se cada $A_i$ tem $k$ elementos, o coproduto tem $nk$ elementos. Esta é a propriedade universal dual à do produto.
 
-## Cones and maps into products
+## Cones e aplicações em produtos
 
-Forming a map from a set $X$ into a product of $n$ sets each of size $k$ is equivalent to giving $n$ maps from $X$ into a $k$-element set. If $|X|=a$, the product has $k^n$ elements and a map from $X$ into it chooses one of those elements at each of the $a$ points, so there are $(k^n)^a=k^{na}$ maps. The universal property is what turns the construction of a map into a tuple of coordinate maps.
+Formar uma aplicação de um conjunto $X$ em um produto de $n$ conjuntos, cada um de tamanho $k$, é equivalente a fornecer $n$ aplicações de $X$ em um conjunto de $k$ elementos. Se $|X|=a$, o produto tem $k^n$ elementos e uma aplicação de $X$ nele escolhe um desses elementos em cada um dos $a$ pontos, logo há $(k^n)^a=k^{na}$ aplicações. A propriedade universal é o que transforma a construção de uma aplicação em uma tupla de aplicações coordenadas.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Theorem.** In any category, products are unique up to a unique isomorphism and a morphism into a product is determined by its components.
+**Teorema.** Em qualquer categoria, os produtos são únicos a menos de um isomorfismo único e um morfismo em um produto é determinado por suas componentes.
 
-- Proof. Suppose $(P,p_i)$ and $(Q,q_i)$ are both products of the same diagram. By the universal property of $P$ applied to the cone $(Q,q_i)$ there is a unique $u:Q\to P$ with $p_i\circ u=q_i$. By the universal property of $Q$ applied to $(P,p_i)$ there is a unique $v:P\to Q$ with $q_i\circ v=p_i$. Then $p_i\circ(u\circ v)=q_i\circ v=p_i$, so $u\circ v$ and $1_P$ are both factorizations of the cone $(P,p_i)$ through $P$; uniqueness gives $u\circ v=1_P$. Similarly $v\circ u=1_Q$, so $u$ and $v$ are inverse isomorphisms. For the second claim, two maps $f,g:X\to P$ with $p_i\circ f=p_i\circ g$ for all $i$ are both factorizations of the same cone, hence $f=g$.
+- Prova. Suponha que $(P,p_i)$ e $(Q,q_i)$ sejam ambos produtos do mesmo diagrama. Pela propriedade universal de $P$ aplicada ao cone $(Q,q_i)$, existe um único $u:Q\to P$ com $p_i\circ u=q_i$. Pela propriedade universal de $Q$ aplicada a $(P,p_i)$, existe um único $v:P\to Q$ com $q_i\circ v=p_i$. Então $p_i\circ(u\circ v)=q_i\circ v=p_i$, logo $u\circ v$ e $1_P$ são ambas fatorações do cone $(P,p_i)$ através de $P$; a unicidade dá $u\circ v=1_P$. De modo análogo, $v\circ u=1_Q$, logo $u$ e $v$ são isomorfismos inversos. Para a segunda afirmação, duas aplicações $f,g:X\to P$ com $p_i\circ f=p_i\circ g$ para todo $i$ são ambas fatorações do mesmo cone, portanto $f=g$.
 
-## Worked example
+## Exemplo resolvido
 
-In $\mathbf{Set}$ the product of 3 sets each of size 4 has $4^3=64$ elements. A product of 3 sets each of size 4 has $3\cdot4=12$ elements as a coproduct. The number of maps from a 2-element set into the product is $64^2=4^6=4096$, while the number of maps from the coproduct into a 5-element set is $5^{12}$.
+Em $\mathbf{Set}$ o produto de 3 conjuntos, cada um de tamanho 4, tem $4^3=64$ elementos. Um produto de 3 conjuntos, cada um de tamanho 4, tem $3\cdot4=12$ elementos como coproduto. O número de aplicações de um conjunto de 2 elementos no produto é $64^2=4^6=4096$, enquanto o número de aplicações do coproduto em um conjunto de 5 elementos é $5^{12}$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-In the category of vector spaces over a field, the product and coproduct of two finite-dimensional spaces happen to be isomorphic as vector spaces, both being the direct sum. In the category of groups the coproduct is the free product, which is much larger than the direct product. This shows that the universal property must be checked in the specific category rather than assumed from underlying sets.
+Na categoria dos espaços vetoriais sobre um corpo, o produto e o coproduto de dois espaços de dimensão finita acabam sendo isomorfos como espaços vetoriais, sendo ambos a soma direta. Na categoria dos grupos, o coproduto é o produto livre, que é muito maior que o produto direto. Isso mostra que a propriedade universal deve ser verificada na categoria específica, em vez de ser presumida a partir dos conjuntos subjacentes.
 
-### Common mistake
+### Erro comum
 
-A common error is to confuse a product with a coproduct when working with sets, counting $nk$ instead of $k^n$. In a product a tuple selects one element in each factor, giving $k^n$; in a coproduct one element is placed in one summand, giving $nk$. Remembering which universal property involves projections and which involves inclusions prevents the swap.
+Um erro comum é confundir um produto com um coproduto ao trabalhar com conjuntos, contando $nk$ em vez de $k^n$. Em um produto, uma tupla seleciona um elemento em cada fator, dando $k^n$; em um coproduto, um elemento é colocado em uma parcela, dando $nk$. Lembrar qual propriedade universal envolve projeções e qual envolve inclusões evita a troca.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on isomorphisms and split morphisms. It leads to categorical products, coproducts, limits, colimits and the universal properties that define adjoint functors.
+Esta lição se baseia em isomorfismos e morfismos cindidos. Ela conduz a produtos categóricos, coprodutos, limites, colimites e às propriedades universais que definem funtores adjuntos.

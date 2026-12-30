@@ -1,29 +1,29 @@
 [
   {
-    "label": "Haploid mutation-selection balance",
-    "section": "Haploid mutation-selection balance",
+    "label": "Equilíbrio mutação-seleção haploide",
+    "section": "Equilíbrio mutação-seleção haploide",
     "subgoals": [
-      "Balance mutation input mu against selection loss s q to obtain q*=mu/s",
-      "Explain why larger selection coefficient lowers equilibrium mutant frequency",
-      "State the weak-mutation approximation mu << s"
+      "Equilibrar a entrada de mutação mu com a perda por seleção s q para obter q*=mu/s",
+      "Explicar por que um coeficiente de seleção maior reduz a frequência mutante de equilíbrio",
+      "Enunciar a aproximação de mutação fraca mu << s"
     ]
   },
   {
-    "label": "Diploid partial dominance and mutation load",
-    "section": "Diploid partial dominance and mutation load",
+    "label": "Dominância parcial diploide e carga mutacional",
+    "section": "Dominância parcial diploide e carga de mutação",
     "subgoals": [
-      "Apply q*=mu/(h s) for a partially dominant deleterious allele",
-      "Contrast partial dominance with the recessive square-root balance sqrt(mu/s)",
-      "Explain why dominance changes the equilibrium mutation load"
+      "Aplicar q*=mu/(h s) para um alelo deletério parcialmente dominante",
+      "Contrastar a dominância parcial com o equilíbrio recessivo de raiz quadrada sqrt(mu/s)",
+      "Explicar por que a dominância altera a carga mutacional de equilíbrio"
     ]
   },
   {
-    "label": "Eigen error threshold for quasispecies",
-    "section": "Eigen error threshold for quasispecies",
+    "label": "Limiar de erro de Eigen para quasiespécies",
+    "section": "Limiar de erro de Eigen para quasispécies",
     "subgoals": [
-      "Derive the error threshold condition sigma(1-u)^L=1",
-      "Solve for u_c=ln(sigma)/L in the small-u approximation",
-      "Explain why longer genomes have smaller per-site error thresholds"
+      "Deduzir a condição de limiar de erro sigma(1-u)^L=1",
+      "Resolver para u_c=ln(sigma)/L na aproximação de u pequeno",
+      "Explicar por que genomas mais longos têm limiares de erro por sítio menores"
     ]
   }
 ]

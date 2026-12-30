@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: separating two points on the line",
-    "section": "Worked: separating two points on the line",
+    "label": "Resolvido: separando dois pontos na reta",
+    "section": "Resolvido: separando dois pontos na reta",
     "subgoals": [
-      "Set f(x) = x between the points",
-      "Extend constantly outside",
-      "Check continuity at the joints"
+      "Defina f(x) = x entre os pontos",
+      "Estenda constantemente fora do intervalo",
+      "Verifique a continuidade nas junções"
     ]
   },
   {
-    "label": "Worked: the metric formula",
-    "section": "Worked: the metric formula",
+    "label": "Resolvido: a fórmula métrica",
+    "section": "Resolvido: a fórmula métrica",
     "subgoals": [
-      "Form the distance ratio",
-      "Evaluate it on A and on B",
-      "Conclude continuity on all of X"
+      "Forme a razão de distâncias",
+      "Calcule-a em A e em B",
+      "Conclua a continuidade em todo o X"
     ]
   },
   {
-    "label": "When separation fails",
-    "section": "When separation fails",
+    "label": "Quando a separação falha",
+    "section": "Quando a separação falha",
     "subgoals": [
-      "Locate the missing disjoint neighbourhoods",
-      "See there is no room for transition values",
-      "Conclude normality is sharp"
+      "Localize as vizinhanças disjuntas ausentes",
+      "Veja que não há espaço para valores de transição",
+      "Conclua que a normalidade é justa (não pode ser enfraquecida)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The storage",
-    "section": "The storage",
+    "label": "O armazenamento",
+    "section": "O armazenamento",
     "subgoals": [
-      "Keep recent step pairs",
-      "Fix the memory budget",
-      "Scale with dimension"
+      "Manter pares de passos recentes",
+      "Fixar o orçamento de memória",
+      "Escalar com a dimensão"
     ]
   },
   {
-    "label": "Two-loop recursion",
-    "section": "The two-loop recursion",
+    "label": "Recursão de dois laços",
+    "section": "A recursão de dois laços",
     "subgoals": [
-      "Walk pairs backward",
-      "Walk them forward",
-      "Match the dense product"
+      "Percorrer os pares de trás para frente",
+      "Percorrer os pares para frente",
+      "Igualar o produto denso"
     ]
   },
   {
-    "label": "The scaling",
-    "section": "The scaling",
+    "label": "O escalonamento",
+    "section": "O escalonamento",
     "subgoals": [
-      "Use the latest pair",
-      "Set the initial matrix",
-      "Handle poor scaling"
+      "Usar o par mais recente",
+      "Definir a matriz inicial",
+      "Lidar com escalonamento ruim"
     ]
   }
 ]

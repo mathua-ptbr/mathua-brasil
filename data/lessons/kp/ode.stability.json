@@ -1,16 +1,16 @@
 [
   {
-    "label": "Worked: decay in x' = -2x",
-    "section": "Worked: decay in x' = -2x",
+    "label": "Resolvido: decaimento em x' = -2x",
+    "section": "Resolvido: decaimento em x' = -2x",
     "subgoals": [
-      "Solve to x(t) = x0 e^{-2t}",
-      "Compute the ratio e^{-2} at t = 1",
-      "Conclude asymptotic stability"
+      "Resolver para x(t) = x0 e^{-2t}",
+      "Calcular a razão e^{-2} em t = 1",
+      "Concluir a estabilidade assintótica"
     ],
     "visual": {
       "type": "ode.phase",
-      "title": "Arrows point toward a stable equilibrium",
-      "caption": "The phase line draws the sign of x prime. Where the arrow points toward an equilibrium, nearby solutions approach it. The exponential decay equation has a single stable equilibrium at zero.",
+      "title": "As setas apontam para um equilíbrio estável",
+      "caption": "A reta de fase representa o sinal de x linha. Onde a seta aponta para um equilíbrio, as soluções próximas se aproximam dele. A equação de decaimento exponencial tem um único equilíbrio estável em zero.",
       "params": {
         "mode": "line",
         "lineModel": "decay",
@@ -18,33 +18,33 @@
         "showTrajectories": true
       },
       "predict": {
-        "question": "For x prime equals minus x, what happens to a solution that starts near zero?",
+        "question": "Para x linha igual a menos x, o que acontece com uma solução que começa perto de zero?",
         "options": [
-          "It moves away from zero",
-          "It approaches zero",
-          "It stays exactly at zero unless it starts there"
+          "Ela se afasta de zero",
+          "Ela se aproxima de zero",
+          "Ela permanece exatamente em zero, a menos que comece lá"
         ],
         "answer": 1,
-        "explain": "The slope is negative for positive x and positive for negative x. Both sides point toward zero, so the equilibrium is stable."
+        "explain": "A inclinação é negativa para x positivo e positiva para x negativo. Ambos os lados apontam para zero, então o equilíbrio é estável."
       }
     }
   },
   {
-    "label": "Worked: counting equilibria of x' = 4 - x^2",
-    "section": "Worked: counting equilibria of x' = 4 - x^2",
+    "label": "Resolvido: contando equilíbrios de x' = 4 - x^2",
+    "section": "Resolvido: contando equilíbrios de x' = 4 - x^2",
     "subgoals": [
-      "Solve 4 - x^2 = 0 for +-2",
-      "Read flow signs inside vs outside",
-      "Classify both as half-stable"
+      "Resolver 4 - x^2 = 0 para +-2",
+      "Ler os sinais do fluxo dentro versus fora",
+      "Classificar ambos como semiestáveis"
     ]
   },
   {
-    "label": "Linearization decides hyperbolic cases",
-    "section": "Linearization decides hyperbolic cases",
+    "label": "A linearização decide os casos hiperbólicos",
+    "section": "A linearização decide os casos hiperbólicos",
     "subgoals": [
-      "Test eigenvalue real parts for Ax",
-      "Linearize via the Jacobian",
-      "Flag centres as the non-hyperbolic edge"
+      "Testar as partes reais dos autovalores para Ax",
+      "Linearizar via o jacobiano",
+      "Marcar os centros como o caso não hiperbólico limítrofe"
     ]
   }
 ]

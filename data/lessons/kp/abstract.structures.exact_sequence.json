@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 0 → Z --2→ Z → Z/2 → 0",
-    "section": "Worked: 0 → Z --2→ Z → Z/2 → 0",
+    "label": "Resolvido: 0 → Z --2→ Z → Z/2 → 0",
+    "section": "Resolvido: 0 → Z --2→ Z → Z/2 → 0",
     "subgoals": [
-      "Check kernel of ×2 is 0",
-      "Match image 2Z to kernel of projection",
-      "Confirm surjectivity at the end"
+      "Verificar que o núcleo de ×2 é 0",
+      "Igualar a imagem 2Z ao núcleo da projeção",
+      "Confirmar a sobrejetividade no final"
     ]
   },
   {
-    "label": "Worked: orders multiply",
-    "section": "Worked: orders multiply",
+    "label": "Resolvido: as ordens se multiplicam",
+    "section": "Resolvido: as ordens se multiplicam",
     "subgoals": [
-      "Inject A of order 2",
-      "Count 3 cosets",
-      "Multiply to 6"
+      "Injetar A de ordem 2",
+      "Contar 3 classes laterais",
+      "Multiplicar para obter 6"
     ]
   },
   {
-    "label": "Splitting",
-    "section": "Splitting",
+    "label": "Cisão",
+    "section": "Cisão",
     "subgoals": [
-      "Split to get direct sum",
-      "Spot Z_4 as non-split",
-      "Respect the extension"
+      "Cindir para obter soma direta",
+      "Identificar Z_4 como não cindida",
+      "Respeitar a extensão"
     ]
   }
 ]

@@ -1,37 +1,37 @@
-# Wright-Fisher genetic drift and fixation probability
+# Deriva genética de Wright-Fisher e probabilidade de fixação
 
-In a finite population, random sampling of gametes causes allele frequencies to fluctuate even without selection. The Wright-Fisher model idealizes this drift by drawing the next generation from a binomial distribution. Drift reduces genetic diversity over time and eventually fixes one allele or the other; the probability that a neutral allele fixes equals its current frequency.
+Em uma população finita, a amostragem aleatória de gametas faz com que as frequências alélicas flutuem mesmo sem seleção. O modelo de Wright-Fisher idealiza essa deriva sorteando a próxima geração a partir de uma distribuição binomial. A deriva reduz a diversidade genética ao longo do tempo e eventualmente fixa um alelo ou o outro; a probabilidade de que um alelo neutro se fixe é igual à sua frequência atual.
 
-## Model assumptions
+## Hipóteses do modelo
 
-Consider a diploid population with $N$ individuals and two neutral alleles with $2N$ gene copies. In each non-overlapping generation, $2N$ gene copies are drawn independently with replacement from the current allele pool. If the current allele frequency is $p$, the number of copies of allele $A$ in the next generation is $X\sim\operatorname{Binomial}(2N,p)$ and $p'=X/(2N)$. Assumptions are no selection, no mutation, no migration, random mating, constant population size and no overlapping generations. The diffusion approximation replaces discrete generations by a continuous-time limit when $N$ is large.
+Considere uma população diploide com $N$ indivíduos e dois alelos neutros com $2N$ cópias gênicas. Em cada geração não sobreposta, $2N$ cópias gênicas são sorteadas independentemente com reposição do conjunto alélico atual. Se a frequência alélica atual é $p$, o número de cópias do alelo $A$ na próxima geração é $X\sim\operatorname{Binomial}(2N,p)$ e $p'=X/(2N)$. As hipóteses são ausência de seleção, ausência de mutação, ausência de migração, acasalamento aleatório, tamanho populacional constante e gerações não sobrepostas. A aproximação por difusão substitui as gerações discretas por um limite em tempo contínuo quando $N$ é grande.
 
-## Wright-Fisher sampling model
+## Modelo de amostragem de Wright-Fisher
 
-Given the current frequency $p$, the next generation count has mean $E[X]=2Np$ and variance $\operatorname{Var}(X)=2Np(1-p)$. Therefore the allele frequency $p'=X/(2N)$ has $E[p']=p$, so allele frequency is a martingale and drift is unbiased in expectation, while $\operatorname{Var}(p')=\frac{p(1-p)}{2N}$. The process has absorbing boundaries $p=0$ and $p=1$ because once an allele is lost or fixed no further variation is generated without mutation. Conditional on $p$, the next generation sampling is independent of previous generations. For large $2N$, typical frequency fluctuations per generation are of order $\sqrt{p(1-p)/(2N)}$, small for large populations and large for small ones.
+Dada a frequência atual $p$, a contagem na próxima geração tem média $E[X]=2Np$ e variância $\operatorname{Var}(X)=2Np(1-p)$. Portanto, a frequência alélica $p'=X/(2N)$ tem $E[p']=p$, de modo que a frequência alélica é um martingal e a deriva é não enviesada em expectativa, enquanto $\operatorname{Var}(p')=\frac{p(1-p)}{2N}$. O processo tem fronteiras absorventes $p=0$ e $p=1$, pois uma vez que um alelo é perdido ou fixado, nenhuma variação adicional é gerada sem mutação. Condicionado a $p$, o sorteio da próxima geração é independente das gerações anteriores. Para $2N$ grande, as flutuações típicas de frequência por geração são da ordem de $\sqrt{p(1-p)/(2N)}$, pequenas para populações grandes e grandes para populações pequenas.
 
-## Derivation
+## Dedução
 
-### Neutral fixation probability
+### Probabilidade de fixação neutra
 
-Let $u(p)$ be the probability that an allele at frequency $p$ eventually fixes at $p=1$. Since $p$ is a martingale and the absorbing states are 0 and 1, the optional stopping theorem gives $p=E[p_\infty]=1\cdot u(p)+0\cdot(1-u(p))=u(p)$. Therefore the neutral fixation probability equals the initial frequency $p$. If an allele is present in $i$ of $2N$ gene copies, its fixation probability is $i/(2N)$. Symmetrically its probability of eventual loss is $1-i/(2N)$. For a new neutral mutation present in one copy, the fixation probability is $1/(2N)$, tiny in large populations. Selection changes this by weighting reproductive success; under neutrality every copy has equal expected contribution.
+Seja $u(p)$ a probabilidade de que um alelo com frequência $p$ eventualmente se fixe em $p=1$. Como $p$ é um martingal e os estados absorventes são 0 e 1, o teorema da parada opcional fornece $p=E[p_\infty]=1\cdot u(p)+0\cdot(1-u(p))=u(p)$. Portanto, a probabilidade de fixação neutra é igual à frequência inicial $p$. Se um alelo está presente em $i$ das $2N$ cópias gênicas, sua probabilidade de fixação é $i/(2N)$. Simetricamente, sua probabilidade de perda eventual é $1-i/(2N)$. Para uma nova mutação neutra presente em uma única cópia, a probabilidade de fixação é $1/(2N)$, minúscula em populações grandes. A seleção altera isso ponderando o sucesso reprodutivo; sob neutralidade, cada cópia tem contribuição esperada igual.
 
-## Heterozygosity decay and drift variance
+## Decaimento da heterozigosidade e variância da deriva
 
-Let $H_t$ be the probability that two randomly chosen gene copies in generation $t$ differ or the expected heterozygosity. Under neutral Wright-Fisher sampling, with probability $1/(2N)$ two lineages choose the same parental copy and coalesce, so they are identical by descent; otherwise they choose distinct parents and retain diversity. This gives $H_{t+1}=H_t\left(1-\frac{1}{2N}\right)$ and after $t$ generations $H_t=H_0\left(1-\frac{1}{2N}\right)^t$. Heterozygosity decays approximately exponentially as $H_0e^{-t/(2N)}$ for large $N$, with effective population size controlling the rate. The allele frequency variance after one generation is $\operatorname{Var}(p')=\frac{p(1-p)}{2N}$, which is the per-generation diffusion coefficient of the WF process.
+Seja $H_t$ a probabilidade de que duas cópias gênicas escolhidas aleatoriamente na geração $t$ sejam diferentes, ou a heterozigosidade esperada. Sob amostragem neutra de Wright-Fisher, com probabilidade $1/(2N)$ duas linhagens escolhem a mesma cópia parental e coalescem, de modo que são idênticas por descendência; caso contrário, escolhem pais distintos e mantêm a diversidade. Isso fornece $H_{t+1}=H_t\left(1-\frac{1}{2N}\right)$ e, após $t$ gerações, $H_t=H_0\left(1-\frac{1}{2N}\right)^t$. A heterozigosidade decai aproximadamente de forma exponencial como $H_0e^{-t/(2N)}$ para $N$ grande, com o tamanho populacional efetivo controlando a taxa. A variância da frequência alélica após uma geração é $\operatorname{Var}(p')=\frac{p(1-p)}{2N}$, que é o coeficiente de difusão por geração do processo WF.
 
-## Worked example
+## Exemplo resolvido
 
-Take a diploid population of $N=50$, so $2N=100$ gene copies. If an allele is present in $i=20$ copies, its frequency is $p=0.2$ and its neutral fixation probability is $i/(2N)=20/100=0.2$, or 20 percent. The one-generation variance of allele frequency at $p=0.2$ is $p(1-p)/(2N)=0.2\cdot 0.8/100=0.0016$, which equals 16 in units of $10^{-4}$. If initial heterozygosity is $H_0=0.4$, after $t=20$ generations $H_{20}=0.4(1-1/100)^{20}=0.4(0.99)^{20}\approx 0.4\cdot 0.8179=0.3272$, so about 32.72 percent heterozygosity remains.
+Tome uma população diploide com $N=50$, de modo que $2N=100$ cópias gênicas. Se um alelo está presente em $i=20$ cópias, sua frequência é $p=0,2$ e sua probabilidade de fixação neutra é $i/(2N)=20/100=0,2$, ou 20 por cento. A variância de uma geração da frequência alélica em $p=0,2$ é $p(1-p)/(2N)=0,2\cdot 0,8/100=0,0016$, que equivale a 16 em unidades de $10^{-4}$. Se a heterozigosidade inicial é $H_0=0,4$, após $t=20$ gerações $H_{20}=0,4(1-1/100)^{20}=0,4(0,99)^{20}\approx 0,4\cdot 0,8179=0,3272$, de modo que restam cerca de 32,72 por cento de heterozigosidade.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The simple Wright-Fisher model assumes constant $N$ and a single panmictic population; in reality population size fluctuates and the harmonic mean of $N$ determines the effective drift rate. It ignores selection, mutation and population structure, all of which modify fixation probabilities and heterozygosity. The binomial sampling assumes independent draws; in species with skewed reproductive success the effective population size $N_e$ is much smaller than census size, so drift is stronger than $N$ suggests. The discrete formula $H_t=H_0(1-1/(2N))^t$ is exact for the ideal WF process but becomes a poor approximation if $N$ is interpreted as census size rather than effective size. Finally, neutral fixation probability $p$ applies only to neutral alleles; a beneficial allele has higher fixation probability and a deleterious one lower.
+O modelo simples de Wright-Fisher supõe $N$ constante e uma única população panmítica; na realidade, o tamanho populacional flutua e a média harmônica de $N$ determina a taxa efetiva de deriva. Ele ignora seleção, mutação e estrutura populacional, todos os quais modificam as probabilidades de fixação e a heterozigosidade. A amostragem binomial supõe sorteios independentes; em espécies com sucesso reprodutivo desigual, o tamanho populacional efetivo $N_e$ é muito menor que o tamanho censitário, de modo que a deriva é mais forte do que $N$ sugere. A fórmula discreta $H_t=H_0(1-1/(2N))^t$ é exata para o processo WF ideal, mas se torna uma aproximação ruim se $N$ for interpretado como tamanho censitário em vez de tamanho efetivo. Por fim, a probabilidade de fixação neutra $p$ aplica-se apenas a alelos neutros; um alelo benéfico tem probabilidade de fixação maior e um deletério, menor.
 
-### Common mistake
+### Erro comum
 
-Students often say fixation probability of a new mutation is $1/N$ instead of $1/(2N)$, forgetting diploidy, or use the current count $i$ rather than frequency $i/(2N)$. Another mistake is to compute heterozygosity decay with factor $1-1/N$ instead of $1-1/(2N)$. Finally, they may think drift stops once an allele becomes rare; in the WF model drift continues and absorption occurs in finite expected time, though the expected time to fixation from $p$ is longer for intermediate frequencies.
+Os estudantes frequentemente dizem que a probabilidade de fixação de uma nova mutação é $1/N$ em vez de $1/(2N)$, esquecendo a diploidia, ou usam a contagem atual $i$ em vez da frequência $i/(2N)$. Outro erro é calcular o decaimento da heterozigosidade com fator $1-1/N$ em vez de $1-1/(2N)$. Por fim, podem pensar que a deriva para quando um alelo se torna raro; no modelo WF a deriva continua e a absorção ocorre em tempo esperado finito, embora o tempo esperado até a fixação a partir de $p$ seja maior para frequências intermediárias.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Hardy-Weinberg equilibrium and Markov chains. It leads to the Kingman coalescent, molecular clocks and population genomics.
+Esta aula se baseia no equilíbrio de Hardy-Weinberg e em cadeias de Markov. Ela conduz ao coalescente de Kingman, aos relógios moleculares e à genômica populacional.

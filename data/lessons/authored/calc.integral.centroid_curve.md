@@ -1,39 +1,39 @@
-# Centroid of a curve
+# Centroide de uma curva
 
-The centroid of a curve is its balance point. It is a pair of averages weighted by arc length, so the answer depends on the geometry of the curve and not only on its endpoints.
+O centroide de uma curva é o seu ponto de equilíbrio. É um par de médias ponderadas pelo comprimento de arco, de modo que a resposta depende da geometria da curva e não apenas de seus extremos.
 
-## The x-coordinate
+## A coordenada x
 
-For a curve \(y=f(x)\) from \(x=a\) to \(x=b\), the arc length element is
+Para uma curva \(y=f(x)\) de \(x=a\) a \(x=b\), o elemento de comprimento de arco é
 \[
 ds=\sqrt{1+(f'(x))^2}\,dx.
 \]
-The centroid coordinates are
+As coordenadas do centroide são
 \[
 \bar x=\frac{1}{L}\int_a^b x\,ds,\qquad \bar y=\frac{1}{L}\int_a^b f(x)\,ds,
 \]
-where \(L\) is the arc length.
+onde \(L\) é o comprimento de arco.
 
-Each coordinate is an average over the curve. The denominator \(L\) is the total weight, and the numerator adds up the coordinate times the weight.
+Cada coordenada é uma média ao longo da curva. O denominador \(L\) é o peso total, e o numerador soma a coordenada multiplicada pelo peso.
 
-For a straight segment the arc length element is constant up to a factor. The factor cancels in the average, so the centroid is the midpoint of the endpoints.
+Para um segmento de reta, o elemento de comprimento de arco é constante a menos de um fator. O fator se cancela na média, de modo que o centroide é o ponto médio dos extremos.
 
-## The y-coordinate
+## A coordenada y
 
-The \(y\)-coordinate uses the same weighted average with \(f(x)\) in place of \(x\). For a straight segment from \((x_1,y_1)\) to \((x_2,y_2)\),
+A coordenada \(y\) usa a mesma média ponderada com \(f(x)\) no lugar de \(x\). Para um segmento de reta de \((x_1,y_1)\) a \((x_2,y_2)\),
 \[
 \bar y=\frac{y_1+y_2}{2}.
 \]
-The result does not depend on the slope, because the length weighting is uniform along a straight line.
+O resultado não depende da inclinação, porque a ponderação pelo comprimento é uniforme ao longo de uma reta.
 
-For a curved graph the average is no longer the midpoint. A curve that spends more of its length near one end pulls the centroid toward that end.
+Para um gráfico curvo, a média deixa de ser o ponto médio. Uma curva que passa mais de seu comprimento próximo a um dos extremos puxa o centroide em direção a esse extremo.
 
-## Arc length
+## Comprimento de arco
 
-The weight in both averages is the arc length. For a straight segment the length is the distance between the endpoints:
+O peso em ambas as médias é o comprimento de arco. Para um segmento de reta, o comprimento é a distância entre os extremos:
 \[
 L=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.
 \]
-When the displacement is a Pythagorean triple, the length is an integer and the centroid coordinates stay rational.
+Quando o deslocamento é um terno pitagórico, o comprimento é um número inteiro e as coordenadas do centroide permanecem racionais.
 
-Computing the length first is the usual order of work. The centroid is then one integral away, and for a straight segment the integral is just the average of the endpoint coordinates.
+Calcular o comprimento primeiro é a ordem usual de trabalho. O centroide fica então a uma integral de distância e, para um segmento de reta, a integral é apenas a média das coordenadas dos extremos.

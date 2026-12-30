@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Vector bundles using local trivializations, transition cocycles and rank",
-      "Identify the ambient space, dimension and edge conditions in local trivializations, transition cocycles and rank",
-      "Distinguish the intrinsic notion in Vector bundles from a coordinate description"
+      "Enunciar a definição de fibrados vetoriais usando trivializações locais, cociclos de transição e posto",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em trivializações locais, cociclos de transição e posto",
+      "Distinguir a noção intrínseca em fibrados vetoriais de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Vector bundles with every hypothesis on local trivializations, transition cocycles and rank",
-      "Reconstruct the proof step for local trivializations, transition cocycles and rank in Vector bundles",
-      "Locate where each hypothesis on local trivializations, transition cocycles and rank is used in the proof"
+      "Enunciar o teorema para fibrados vetoriais com todas as hipóteses sobre trivializações locais, cociclos de transição e posto",
+      "Reconstruir o passo da demonstração para trivializações locais, cociclos de transição e posto em fibrados vetoriais",
+      "Localizar onde cada hipótese sobre trivializações locais, cociclos de transição e posto é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Vector bundles step by step",
-      "Test a limiting case or counterexample for local trivializations, transition cocycles and rank",
-      "Correct the misconception about local trivializations, transition cocycles and rank with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para fibrados vetoriais passo a passo",
+      "Testar um caso limite ou contraexemplo para trivializações locais, cociclos de transição e posto",
+      "Corrigir o equívoco sobre trivializações locais, cociclos de transição e posto com condições explícitas"
     ]
   }
 ]

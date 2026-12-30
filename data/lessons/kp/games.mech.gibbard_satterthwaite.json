@@ -1,29 +1,29 @@
 [
   {
-    "label": "Strategy-proofness and dictatorial rules",
-    "section": "Strategy-proofness and dictatorial rules",
+    "label": "Estratégia à prova de manipulação e regras ditatoriais",
+    "section": "À prova de estratégia e regras ditatoriais",
     "subgoals": [
-      "State the Gibbard-Satterthwaite theorem and its hypotheses",
-      "Count dictatorial social choice functions for n voters",
-      "Explain why truthful reporting is a dominant strategy under dictatorship"
+      "Enunciar o teorema de Gibbard-Satterthwaite e suas hipóteses",
+      "Contar funções de escolha social ditatoriais para n eleitores",
+      "Explicar por que a revelação sincera é uma estratégia dominante sob ditadura"
     ]
   },
   {
-    "label": "Manipulating coalitions and reports",
-    "section": "Manipulating coalitions and reports",
+    "label": "Manipulação de coalizões e relatos",
+    "section": "Manipulação de coalizões e declarações",
     "subgoals": [
-      "Count potential manipulating coalitions of a given size",
-      "Explain how coordinated misreports can change outcomes",
-      "Connect manipulation incentives to strategy-proofness"
+      "Contar coalizões manipuladoras potenciais de um dado tamanho",
+      "Explicar como relatos falsos coordenados podem alterar os resultados",
+      "Conectar incentivos à manipulação com a estratégia à prova de manipulação"
     ]
   },
   {
-    "label": "Manipulation gains and incentive measures",
-    "section": "Manipulation gains and incentive measures",
+    "label": "Ganhos de manipulação e medidas de incentivo",
+    "section": "Ganhos de manipulação e medidas de incentivo",
     "subgoals": [
-      "Compute utility gain from misreporting",
-      "Test whether a reported manipulation is profitable",
-      "Relate individual manipulation gains to strategy-proofness"
+      "Calcular o ganho de utilidade ao relatar falsamente",
+      "Testar se uma manipulação relatada é lucrativa",
+      "Relacionar ganhos individuais de manipulação com a estratégia à prova de manipulação"
     ]
   }
 ]

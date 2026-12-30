@@ -1,29 +1,29 @@
 [
   {
-    "label": "Riemann-Stieltjes sums",
-    "section": "Riemann-Stieltjes sums",
+    "label": "Somas de Riemann-Stieltjes",
+    "section": "Somas de Riemann-Stieltjes",
     "subgoals": [
-      "Explain the main idea of riemann-stieltjes sums.",
-      "Apply the result in riemann-stieltjes sums to a concrete example.",
-      "Recognise a common mistake involving riemann-stieltjes sums."
+      "Explicar a ideia principal das somas de Riemann-Stieltjes.",
+      "Aplicar o resultado das somas de Riemann-Stieltjes a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo somas de Riemann-Stieltjes."
     ]
   },
   {
-    "label": "Integration by parts",
-    "section": "Integration by parts",
+    "label": "Integração por partes",
+    "section": "Integração por partes",
     "subgoals": [
-      "Explain the main idea of integration by parts.",
-      "Apply the result in integration by parts to a concrete example.",
-      "Recognise a common mistake involving integration by parts."
+      "Explicar a ideia principal da integração por partes.",
+      "Aplicar o resultado da integração por partes a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo integração por partes."
     ]
   },
   {
-    "label": "When the integral exists",
-    "section": "When the integral exists",
+    "label": "Quando a integral existe",
+    "section": "Quando a integral existe",
     "subgoals": [
-      "Explain the main idea of when the integral exists.",
-      "Apply the result in when the integral exists to a concrete example.",
-      "Recognise a common mistake involving when the integral exists."
+      "Explicar a ideia principal de quando a integral existe.",
+      "Aplicar o resultado de quando a integral existe a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo quando a integral existe."
     ]
   }
 ]

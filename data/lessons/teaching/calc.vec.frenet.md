@@ -1,19 +1,19 @@
-# The Frenet Frame
+# O Referencial de Frenet
 
-**Frenet frame:** At a point of a regular space curve, the unit tangent $T = r'/\lVert r'\rVert$, the unit normal $N = T'/\lVert T'\rVert$, and the unit binormal $B = T \times N$ form an orthonormal frame $(T, N, B)$. The binormal can also be computed as $B = (r' \times r'')/\lVert r' \times r''\rVert$.
+**Referencial de Frenet:** Em um ponto de uma curva espacial regular, o vetor tangente unitário $T = r'/\lVert r'\rVert$, o vetor normal unitário $N = T'/\lVert T'\rVert$ e o vetor binormal unitário $B = T \times N$ formam um referencial ortonormal $(T, N, B)$. O binormal também pode ser calculado como $B = (r' \times r'')/\lVert r' \times r''\rVert$.
 
-## Three perpendicular unit vectors
+## Três vetores unitários perpendiculares
 
-$T$ points along the motion, $N$ points toward the centre of curvature, and $B$ completes the right-handed triple. The frame changes along the curve, and the Frenet-Serret equations describe that change using curvature and torsion. The order of the triple matters: swapping two vectors changes the sign of the cross product.
+$T$ aponta ao longo do movimento, $N$ aponta para o centro de curvatura e $B$ completa o terno orientado positivamente (regra da mão direita). O referencial muda ao longo da curva, e as equações de Frenet-Serret descrevem essa mudança usando a curvatura e a torção. A ordem do terno importa: trocar dois vetores muda o sinal do produto vetorial.
 
-## Worked: the frame of a circle
+## Resolvido: o referencial de uma circunferência
 
-1. For $r(t) = (\cos t, \sin t, 0)$, $r' = (-\sin t, \cos t, 0)$ and $\lVert r'\rVert = 1$.
-2. $T = (-\sin t, \cos t, 0)$; $T' = (-\cos t, -\sin t, 0)$, so $N = (-\cos t, -\sin t, 0)$.
-3. $B = T \times N = (0, 0, 1)$, and the torsion is zero because the circle is planar.
+1. Para $r(t) = (\cos t, \sin t, 0)$, temos $r' = (-\sin t, \cos t, 0)$ e $\lVert r'\rVert = 1$.
+2. $T = (-\sin t, \cos t, 0)$; $T' = (-\cos t, -\sin t, 0)$, logo $N = (-\cos t, -\sin t, 0)$.
+3. $B = T \times N = (0, 0, 1)$, e a torção é zero porque a circunferência é plana.
 
-At $t = 0$ this gives $T = (0,1,0)$, $N = (-1,0,0)$ and $B = (0,0,1)$.
+Em $t = 0$, isso fornece $T = (0,1,0)$, $N = (-1,0,0)$ e $B = (0,0,1)$.
 
-## Why the binormal matters
+## Por que o binormal importa
 
-$B$ is the normal to the osculating plane, so it is the vector the torsion turns. The generated questions ask for the whole frame, $T$, $N$ then $B$, entered as the nine components $(T_x, T_y, T_z, N_x, N_y, N_z, B_x, B_y, B_z)$ and $B$ is defined only where $r' \times r''$ is nonzero. When the curve is planar, $B$ is constant; when it twists, $B$ moves and the torsion measures the rate.
+$B$ é o vetor normal ao plano osculador, então é o vetor em torno do qual a torção gira. As questões geradas pedem o referencial completo, $T$, $N$ e depois $B$, inseridos como as nove componentes $(T_x, T_y, T_z, N_x, N_y, N_z, B_x, B_y, B_z)$, e $B$ está definido apenas onde $r' \times r''$ é não nulo. Quando a curva é plana, $B$ é constante; quando ela se torce, $B$ se move e a torção mede essa taxa.

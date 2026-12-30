@@ -1,21 +1,21 @@
-# Total coloring
+# Coloração total
 
-Total colouring colours vertices and edges together so that every two incident or adjacent elements differ.
+A coloração total colore vértices e arestas em conjunto, de modo que quaisquer dois elementos incidentes ou adjacentes tenham cores diferentes.
 
-## The definition
+## A definição
 
-A total colouring assigns colours to \(V\cup E\). Two vertices joined by an edge, two edges sharing a vertex and a vertex with an incident edge must all receive different colours.
+Uma coloração total atribui cores a \(V\cup E\). Dois vértices ligados por uma aresta, duas arestas que compartilham um vértice e um vértice com uma aresta incidente devem todos receber cores diferentes.
 
-## The lower bound
+## A cota inferior
 
-At a vertex of maximum degree \(\Delta\), the vertex and its \(\Delta\) incident edges form a clique of size \(\Delta+1\) in the conflict graph. Hence the total chromatic number is at least \(\Delta+1\).
+Em um vértice de grau máximo \(\Delta\), o vértice e suas \(\Delta\) arestas incidentes formam uma clique de tamanho \(\Delta+1\) no grafo de conflitos. Portanto, o número cromático total é pelo menos \(\Delta+1\).
 
-## Values
+## Valores
 
-The complete graph \(K_n\) has total chromatic number \(n\) for odd \(n\) and \(n+1\) for even \(n\ge 4\). A path on at least three vertices needs three colours, and a cycle needs three or four according to its length.
+O grafo completo \(K_n\) tem número cromático total \(n\) para \(n\) ímpar e \(n+1\) para \(n\ge 4\) par. Um caminho com pelo menos três vértices precisa de três cores, e um ciclo precisa de três ou quatro conforme seu comprimento.
 
-To check your understanding, colour vertices and edges, build the conflict clique and colour a complete graph.
+Para verificar sua compreensão, colore vértices e arestas, construa a clique de conflitos e colore um grafo completo.
 
-Vertices and edges compete for colours, and the maximum degree sets the floor.
+Vértices e arestas competem por cores, e o grau máximo estabelece o piso.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

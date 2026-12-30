@@ -1,29 +1,29 @@
 [
   {
-    "label": "Drawings and crossings",
-    "section": "Drawings and crossings",
+    "label": "Desenhos e cruzamentos",
+    "section": "Desenhos e cruzamentos",
     "subgoals": [
-      "Identify the given information for drawings and crossings.",
-      "Apply the relationship in drawings and crossings.",
-      "Check the result against the original crossing number problem."
+      "Identificar as informações dadas para desenhos e cruzamentos.",
+      "Aplicar a relação em desenhos e cruzamentos.",
+      "Conferir o resultado com o problema original de número de cruzamentos."
     ]
   },
   {
-    "label": "Small complete graphs",
-    "section": "Small complete graphs",
+    "label": "Grafos completos pequenos",
+    "section": "Grafos completos pequenos",
     "subgoals": [
-      "Identify the given information for small complete graphs.",
-      "Apply the relationship in small complete graphs.",
-      "Check the result against the original crossing number problem."
+      "Identificar as informações dadas para grafos completos pequenos.",
+      "Aplicar a relação em grafos completos pequenos.",
+      "Conferir o resultado com o problema original de número de cruzamentos."
     ]
   },
   {
-    "label": "Claimed drawings",
-    "section": "Claimed drawings",
+    "label": "Desenhos propostos",
+    "section": "Desenhos alegados",
     "subgoals": [
-      "Identify the given information for claimed drawings.",
-      "Apply the relationship in claimed drawings.",
-      "Check the result against the original crossing number problem."
+      "Identificar as informações dadas para desenhos propostos.",
+      "Aplicar a relação em desenhos propostos.",
+      "Conferir o resultado com o problema original de número de cruzamentos."
     ]
   }
 ]

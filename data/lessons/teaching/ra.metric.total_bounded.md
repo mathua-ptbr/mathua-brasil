@@ -1,19 +1,19 @@
-# Total Boundedness
+# Limitação total
 
-## Balls of radius epsilon
+## Bolas de raio épsilon
 
-A metric space is totally bounded when, for every positive epsilon, finitely many balls of radius epsilon cover the space. The number of balls may depend on epsilon, and the centres must lie in the space. Total boundedness is a uniform finiteness condition, stronger than ordinary boundedness in general metric spaces.
+Um espaço métrico é totalmente limitado quando, para todo épsilon positivo, uma quantidade finita de bolas de raio épsilon cobre o espaço. O número de bolas pode depender de épsilon, e os centros devem estar no espaço. A limitação total é uma condição de finitude uniforme, mais forte que a limitação comum em espaços métricos gerais.
 
-In Euclidean space a bounded set is totally bounded, because it fits inside a large box that can be divided into finitely many small boxes. In an infinite-dimensional space the unit ball is bounded but not totally bounded: no finite collection of small balls can cover it. This is one of the central differences between finite and infinite dimensions.
+No espaço euclidiano, um conjunto limitado é totalmente limitado, pois cabe dentro de uma caixa grande que pode ser dividida em uma quantidade finita de caixas pequenas. Em um espaço de dimensão infinita, a bola unitária é limitada, mas não é totalmente limitada: nenhuma coleção finita de bolas pequenas consegue cobri-la. Essa é uma das diferenças centrais entre dimensão finita e infinita.
 
-## Total boundedness and compactness
+## Limitação total e compacidade
 
-For metric spaces, compactness is equivalent to completeness together with total boundedness. Completeness prevents sequences from escaping through missing limits, while total boundedness prevents them from spreading out so far that no subsequence can cluster. Together the two conditions give the Bolzano-Weierstrass property.
+Para espaços métricos, a compacidade é equivalente à completude junto com a limitação total. A completude impede que as sequências escapem por meio de limites ausentes, enquanto a limitação total impede que elas se espalhem tanto que nenhuma subsequência consiga se aglomerar. Juntas, as duas condições fornecem a propriedade de Bolzano-Weierstrass.
 
-The proof of the forward direction uses the open cover by balls of radius epsilon. Compactness extracts a finite subcover. The reverse direction builds a sequence with no convergent subsequence from a failure of total boundedness, or uses a finite epsilon-net to construct a Cauchy subsequence.
+A demonstração da ida usa a cobertura aberta por bolas de raio épsilon. A compacidade extrai uma subcobertura finita. A volta constrói uma sequência sem subsequência convergente a partir de uma falha da limitação total, ou usa uma épsilon-rede finita para construir uma subsequência de Cauchy.
 
-## Finite nets
+## Redes finitas
 
-An epsilon-net is a finite set whose epsilon-balls cover the space. Total boundedness says that an epsilon-net exists for every positive epsilon. Nets are useful computationally because they reduce an infinite space to finitely many centres while controlling the error by epsilon.
+Uma épsilon-rede é um conjunto finito cujas bolas de raio épsilon cobrem o espaço. A limitação total diz que existe uma épsilon-rede para todo épsilon positivo. As redes são úteis computacionalmente porque reduzem um espaço infinito a uma quantidade finita de centros, controlando o erro por épsilon.
 
-The covering number is the smallest size of an epsilon-net. It measures the complexity of the space at scale epsilon. For an interval of length L the covering number grows like L divided by epsilon, while for a high-dimensional cube it grows like the ratio raised to the dimension. That growth is the source of the curse of dimensionality.
+O número de cobertura é o menor tamanho de uma épsilon-rede. Ele mede a complexidade do espaço na escala épsilon. Para um intervalo de comprimento L, o número de cobertura cresce como L dividido por épsilon, enquanto para um cubo de dimensão alta ele cresce como a razão elevada à dimensão. Esse crescimento é a origem da maldição da dimensionalidade.

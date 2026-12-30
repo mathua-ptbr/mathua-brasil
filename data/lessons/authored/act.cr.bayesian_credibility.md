@@ -1,46 +1,46 @@
-# Exact Bayesian credibility and conjugate priors
+# Credibilidade bayesiana exata e prioris conjugadas
 
-Bayesian credibility updates a prior distribution on a risk parameter with observed data to produce a posterior distribution. For conjugate families such as Poisson-gamma and binomial-beta, the posterior has the same form as the prior with updated parameters, and the posterior mean is a credibility-weighted average of the prior mean and the observed mean. Exact Bayesian credibility provides the theoretical benchmark against which linear credibility methods are compared.
+A credibilidade bayesiana atualiza uma distribuição a priori sobre um parâmetro de risco com os dados observados para produzir uma distribuição a posteriori. Para famílias conjugadas como Poisson-gama e binomial-beta, a distribuição a posteriori tem a mesma forma da priori com parâmetros atualizados, e a média a posteriori é uma média ponderada pela credibilidade entre a média a priori e a média observada. A credibilidade bayesiana exata fornece o referencial teórico com o qual os métodos de credibilidade linear são comparados.
 
-## Poisson-gamma posterior mean
+## Média a posteriori Poisson-gama
 
-Suppose claim frequency $\Lambda$ has a prior Gamma distribution with shape $\alpha$ and rate $\beta$, so the prior mean is $\alpha/\beta$. Conditional on $\Lambda=\lambda$, the number of claims $X$ over exposure $E$ years is Poisson with mean $\lambda E$ (or if $E=1$ and several years observed, mean $\lambda E$ with Poisson likelihood proportional to $\lambda^Xe^{-\lambda E}$). Multiplying the gamma prior density by the Poisson likelihood produces a posterior that is Gamma with shape $\alpha+X$ and rate $\beta+E$. The posterior mean is $\mathrm{E}[\Lambda\mid X,E]=(\alpha+X)/(\beta+E)$. With $\alpha=2$, $\beta=5$, $X=10$ and $E=3$, the posterior mean is $(2+10)/(5+3)=12/8=1.5$ claims per year.
+Suponha que a frequência de sinistros $\Lambda$ tenha uma distribuição a priori Gama com parâmetro de forma $\alpha$ e taxa $\beta$, de modo que a média a priori é $\alpha/\beta$. Condicionalmente a $\Lambda=\lambda$, o número de sinistros $X$ ao longo de uma exposição de $E$ anos é Poisson com média $\lambda E$ (ou, se $E=1$ e vários anos forem observados, média $\lambda E$ com verossimilhança de Poisson proporcional a $\lambda^Xe^{-\lambda E}$). Multiplicando a densidade a priori gama pela verossimilhança de Poisson, obtém-se uma distribuição a posteriori que é Gama com forma $\alpha+X$ e taxa $\beta+E$. A média a posteriori é $\mathrm{E}[\Lambda\mid X,E]=(\alpha+X)/(\beta+E)$. Com $\alpha=2$, $\beta=5$, $X=10$ e $E=3$, a média a posteriori é $(2+10)/(5+3)=12/8=1,5$ sinistros por ano.
 
-## Posterior standard deviation of claim frequency
+## Desvio padrão a posteriori da frequência de sinistros
 
-The posterior variance of a Gamma($\alpha'$, rate $\beta'$) distribution is $\alpha'/(\beta')^2$, so with $\alpha'=\alpha+X$ and $\beta'=\beta+E$ the posterior standard deviation is $\sqrt{\alpha+X}/(\beta+E)$. With $\alpha=2$, $\beta=5$, $X=10$ and $E=3$, this is $\sqrt{12}/8=3.464102/8=0.433013$. The posterior mean can also be written as $Z(X/E)+(1-Z)(\alpha/\beta)$ with credibility weight $Z=E/(\beta+E)$; here the weight is $3/8=0.375$, the observed frequency is $10/3=3.3333$, the prior mean is 0.4, and $0.375(3.3333)+0.625(0.4)=1.5$.
+A variância a posteriori de uma distribuição Gama($\alpha'$, taxa $\beta'$) é $\alpha'/(\beta')^2$, então, com $\alpha'=\alpha+X$ e $\beta'=\beta+E$, o desvio padrão a posteriori é $\sqrt{\alpha+X}/(\beta+E)$. Com $\alpha=2$, $\beta=5$, $X=10$ e $E=3$, isso é $\sqrt{12}/8=3,464102/8=0,433013$. A média a posteriori também pode ser escrita como $Z(X/E)+(1-Z)(\alpha/\beta)$ com peso de credibilidade $Z=E/(\beta+E)$; aqui o peso é $3/8=0,375$, a frequência observada é $10/3=3,3333$, a média a priori é 0,4, e $0,375(3,3333)+0,625(0,4)=1,5$.
 
-## Binomial-beta posterior mean
+## Média a posteriori binomial-beta
 
-For a binomial likelihood, suppose a claim probability $\theta$ has a Beta($a,b$) prior with mean $a/(a+b)$. Observing $X$ claims in $n$ independent trials gives posterior Beta($a+X,b+n-X$), with posterior mean $\mathrm{E}[\theta\mid X,n]=(a+X)/(a+b+n)$. With $a=2$, $b=3$, $n=10$ and $X=4$, the posterior mean is $(2+4)/(2+3+10)=6/15=0.4$. This is again a credibility-weighted average: weight $Z=n/(a+b+n)=10/15=0.6667$ on the observed proportion $X/n=0.4$ and $1-Z=0.3333$ on the prior mean $2/5=0.4$, which happen to coincide here.
+Para uma verossimilhança binomial, suponha que uma probabilidade de sinistro $\theta$ tenha uma priori Beta($a,b$) com média $a/(a+b)$. Observar $X$ sinistros em $n$ ensaios independentes fornece a posteriori Beta($a+X,b+n-X$), com média a posteriori $\mathrm{E}[\theta\mid X,n]=(a+X)/(a+b+n)$. Com $a=2$, $b=3$, $n=10$ e $X=4$, a média a posteriori é $(2+4)/(2+3+10)=6/15=0,4$. Isso é novamente uma média ponderada pela credibilidade: peso $Z=n/(a+b+n)=10/15=0,6667$ sobre a proporção observada $X/n=0,4$ e $1-Z=0,3333$ sobre a média a priori $2/5=0,4$, que por acaso coincidem aqui.
 
-## Definition and notation
+## Definição e notação
 
-In exact Bayesian credibility, a prior density $\pi(\theta)$ is combined with a likelihood $L(\theta\mid\text{data})$ to form the posterior density $\pi(\theta\mid\text{data})\propto\pi(\theta)L(\theta\mid\text{data})$. For a Gamma($\alpha$, rate $\beta$) prior on a Poisson rate and $X$ claims observed over exposure $E$, the posterior is Gamma($\alpha+X,\beta+E$) with mean $(\alpha+X)/(\beta+E)$ and standard deviation $\sqrt{\alpha+X}/(\beta+E)$. For a Beta($a,b$) prior on a binomial probability and $X$ claims in $n$ trials, the posterior is Beta($a+X,b+n-X$) with mean $(a+X)/(a+b+n)$. All parameters must be positive and exposure or trial count positive for updating.
+Na credibilidade bayesiana exata, uma densidade a priori $\pi(\theta)$ é combinada com uma verossimilhança $L(\theta\mid\text{dados})$ para formar a densidade a posteriori $\pi(\theta\mid\text{dados})\propto\pi(\theta)L(\theta\mid\text{dados})$. Para uma priori Gama($\alpha$, taxa $\beta$) sobre uma taxa de Poisson e $X$ sinistros observados ao longo de uma exposição $E$, a posteriori é Gama($\alpha+X,\beta+E$) com média $(\alpha+X)/(\beta+E)$ e desvio padrão $\sqrt{\alpha+X}/(\beta+E)$. Para uma priori Beta($a,b$) sobre uma probabilidade binomial e $X$ sinistros em $n$ ensaios, a posteriori é Beta($a+X,b+n-X$) com média $(a+X)/(a+b+n)$. Todos os parâmetros devem ser positivos e a exposição ou o número de ensaios deve ser positivo para a atualização.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- The data are generated conditionally from a Poisson likelihood with rate exposure $E$ or a binomial likelihood with $n$ independent trials, and observations are independent conditional on the parameter.
-- The prior belongs to a conjugate family (Gamma for Poisson rate, Beta for binomial probability) so the posterior remains in that family with updated parameters.
-- The Gamma prior is parameterized by shape and rate; using a scale parameter changes the update to reciprocal scale and must be handled consistently.
-- The posterior summaries assume the full likelihood is summarized by the sufficient statistics $X$ and $E$ (or $X$ and $n$) and that no other covariate information is conditioned on.
+- Os dados são gerados condicionalmente a partir de uma verossimilhança de Poisson com exposição de taxa $E$ ou de uma verossimilhança binomial com $n$ ensaios independentes, e as observações são independentes condicionalmente ao parâmetro.
+- A priori pertence a uma família conjugada (Gama para taxa de Poisson, Beta para probabilidade binomial), de modo que a posteriori permanece nessa família com parâmetros atualizados.
+- A priori Gama é parametrizada por forma e taxa; usar um parâmetro de escala altera a atualização para escala recíproca e deve ser tratado de forma consistente.
+- Os resumos a posteriori pressupõem que a verossimilhança completa é resumida pelas estatísticas suficientes $X$ e $E$ (ou $X$ e $n$) e que nenhuma outra informação de covariável é condicionada.
 
-## Derivation
+## Dedução
 
-For Poisson-gamma, the prior density is proportional to $\lambda^{\alpha-1}e^{-\beta\lambda}$ and the likelihood for $X$ claims over exposure $E$ is proportional to $\lambda^Xe^{-\lambda E}$. Multiplying gives $\lambda^{(\alpha+X)-1}e^{-(\beta+E)\lambda}$, the kernel of a Gamma($\alpha+X,\beta+E$) density, so the normalizing constant is $(\beta+E)^{\alpha+X}/\Gamma(\alpha+X)$. The mean of Gamma($\alpha',\beta'$) is $\alpha'/\beta'$ and the variance is $\alpha'/(\beta')^2$, yielding the stated mean and standard deviation. For binomial-beta, prior $\theta^{a-1}(1-\theta)^{b-1}$ times likelihood $\theta^X(1-\theta)^{n-X}$ yields $\theta^{a+X-1}(1-\theta)^{b+n-X-1}$, a Beta($a+X,b+n-X$) kernel with mean $(a+X)/(a+b+n)$.
+Para Poisson-gama, a densidade a priori é proporcional a $\lambda^{\alpha-1}e^{-\beta\lambda}$ e a verossimilhança para $X$ sinistros ao longo de uma exposição $E$ é proporcional a $\lambda^Xe^{-\lambda E}$. Multiplicando, obtém-se $\lambda^{(\alpha+X)-1}e^{-(\beta+E)\lambda}$, o núcleo de uma densidade Gama($\alpha+X,\beta+E$), então a constante de normalização é $(\beta+E)^{\alpha+X}/\Gamma(\alpha+X)$. A média de Gama($\alpha',\beta'$) é $\alpha'/\beta'$ e a variância é $\alpha'/(\beta')^2$, o que fornece a média e o desvio padrão indicados. Para binomial-beta, a priori $\theta^{a-1}(1-\theta)^{b-1}$ multiplicada pela verossimilhança $\theta^X(1-\theta)^{n-X}$ fornece $\theta^{a+X-1}(1-\theta)^{b+n-X-1}$, um núcleo Beta($a+X,b+n-X$) com média $(a+X)/(a+b+n)$.
 
-## Worked example
+## Exemplo resolvido
 
-Let the prior claim frequency be Gamma with shape $\alpha=2$ and rate $\beta=5$, so prior mean is $2/5=0.4$. Over exposure $E=3$ years, $X=10$ claims are observed. The Poisson-gamma posterior is Gamma with shape $2+10=12$ and rate $5+3=8$, giving posterior mean $12/8=1.5$ claims per year and posterior standard deviation $\sqrt{12}/8=0.433013$. As a weighted-average check, the credibility weight is $E/(\beta+E)=3/8=0.375$, the observed frequency is $10/3=3.3333$, and $0.375(3.3333)+0.625(0.4)=1.5$. For binomial-beta with prior Beta(2,3), $n=10$ trials and $X=4$ claims, the posterior mean is $(2+4)/(2+3+10)=6/15=0.4$.
+Seja a frequência de sinistros a priori Gama com forma $\alpha=2$ e taxa $\beta=5$, de modo que a média a priori é $2/5=0,4$. Ao longo de uma exposição $E=3$ anos, observam-se $X=10$ sinistros. A posteriori Poisson-gama é Gama com forma $2+10=12$ e taxa $5+3=8$, fornecendo média a posteriori $12/8=1,5$ sinistros por ano e desvio padrão a posteriori $\sqrt{12}/8=0,433013$. Como verificação pela média ponderada, o peso de credibilidade é $E/(\beta+E)=3/8=0,375$, a frequência observada é $10/3=3,3333$, e $0,375(3,3333)+0,625(0,4)=1,5$. Para binomial-beta com priori Beta(2,3), $n=10$ ensaios e $X=4$ sinistros, a média a posteriori é $(2+4)/(2+3+10)=6/15=0,4$.
 
-## Counterexample
+## Contraexemplo
 
-If the data are overdispersed relative to the assumed Poisson or binomial likelihood, conjugate updating understates posterior uncertainty. For example, if claims arrive in clusters so that conditional variance exceeds the Poisson mean, the Gamma-Poisson model fits poorly and the posterior standard deviation $\sqrt{\alpha+X}/(\beta+E)$ is too small. Another failure is mixing rate and scale parameterizations: a Gamma prior stated with scale $\theta$ has mean $\alpha\theta$ and variance $\alpha\theta^2$, and updating with exposure $E$ changes the scale denominator in a different way; substituting the wrong parameterization gives an incorrect posterior mean. Finally, if the exposure $E$ does not match the time units of the rate prior, the update mixes incompatible scales.
+Se os dados forem sobredispersos em relação à verossimilhança de Poisson ou binomial assumida, a atualização conjugada subestima a incerteza a posteriori. Por exemplo, se os sinistros chegam em agrupamentos de modo que a variância condicional exceda a média de Poisson, o modelo Gama-Poisson se ajusta mal e o desvio padrão a posteriori $\sqrt{\alpha+X}/(\beta+E)$ é pequeno demais. Outra falha é misturar as parametrizações de taxa e de escala: uma priori Gama declarada com escala $\theta$ tem média $\alpha\theta$ e variância $\alpha\theta^2$, e a atualização com exposição $E$ altera o denominador da escala de maneira diferente; substituir a parametrização errada fornece uma média a posteriori incorreta. Por fim, se a exposição $E$ não corresponder às unidades de tempo da priori da taxa, a atualização mistura escalas incompatíveis.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to update only the shape parameter and leave the prior rate unchanged, giving $(\alpha+X)/\beta$ instead of $(\alpha+X)/(\beta+E)$. Exposure must increase the denominator because more exposure provides information about the rate. Another error is to average prior and observed means with equal weights or with weight $E/(\alpha+\beta+E)$ instead of $E/(\beta+E)$ for the Poisson-gamma model. In the binomial-beta model, learners often forget to include both $a+b$ and $n$ in the denominator or write $(a+X)/(a+b+X)$ instead of $(a+X)/(a+b+n)$.
+Um erro comum é atualizar apenas o parâmetro de forma e deixar a taxa a priori inalterada, obtendo $(\alpha+X)/\beta$ em vez de $(\alpha+X)/(\beta+E)$. A exposição deve aumentar o denominador porque mais exposição fornece informação sobre a taxa. Outro erro é fazer a média entre as médias a priori e observada com pesos iguais ou com peso $E/(\alpha+\beta+E)$ em vez de $E/(\beta+E)$ para o modelo Poisson-gama. No modelo binomial-beta, os estudantes frequentemente esquecem de incluir tanto $a+b$ quanto $n$ no denominador ou escrevem $(a+X)/(a+b+X)$ em vez de $(a+X)/(a+b+n)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Limited fluctuation classical credibility and Bayes' theorem with priors. It provides the foundation for Buhlmann linear empirical Bayes credibility.
+Esta aula se baseia em Credibilidade clássica de flutuação limitada e no teorema de Bayes com prioris. Ela fornece a base para a credibilidade linear empírica de Buhlmann.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Minimum sampling rate",
-    "section": "Minimum sampling rate",
+    "label": "Taxa de amostragem mínima",
+    "section": "Taxa mínima de amostragem",
     "subgoals": [
-      "Double a stated highest frequency to obtain the Nyquist rate",
-      "Distinguish Nyquist rate from Nyquist frequency",
-      "Test a sampling rate against the strict bandlimit inequality"
+      "Dobrar uma frequência máxima dada para obter a taxa de Nyquist",
+      "Distinguir taxa de Nyquist de frequência de Nyquist",
+      "Testar uma taxa de amostragem contra a desigualdade estrita do limite de banda"
     ]
   },
   {
-    "label": "Sample count over an interval",
-    "section": "Sample count over an interval",
+    "label": "Número de amostras em um intervalo",
+    "section": "Número de amostras em um intervalo",
     "subgoals": [
-      "Multiply Nyquist rate by duration with kHz and ms units",
-      "Scale sample count when duration or bandwidth doubles",
-      "Convert milliseconds to seconds consistently in the rate calculation"
+      "Multiplicar a taxa de Nyquist pela duração com unidades de kHz e ms",
+      "Escalar o número de amostras quando a duração ou a largura de banda dobra",
+      "Converter milissegundos em segundos de forma consistente no cálculo da taxa"
     ]
   },
   {
-    "label": "Oversampling ratio and guard band",
-    "section": "Oversampling ratio and guard band",
+    "label": "Razão de sobreamostragem e banda de guarda",
+    "section": "Razão de sobreamostragem e banda de guarda",
     "subgoals": [
-      "Compute fs divided by twice the maximum signal frequency",
-      "Subtract transition guard band from Nyquist frequency",
-      "Explain why oversampling relaxes analog filter requirements"
+      "Calcular fs dividido pelo dobro da frequência máxima do sinal",
+      "Subtrair a banda de guarda de transição da frequência de Nyquist",
+      "Explicar por que a sobreamostragem relaxa os requisitos do filtro analógico"
     ]
   }
 ]

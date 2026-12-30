@@ -1,25 +1,25 @@
-# Convergence of Iterative Methods
+# Convergência de Métodos Iterativos
 
-## Iteration Matrices
+## Matrizes de Iteração
 
-A stationary iteration rewrites the system as x_new = T x_old + c. The matrix T is the iteration matrix, and its powers determine how the error changes from step to step.
+Uma iteração estacionária reescreve o sistema como x_new = T x_old + c. A matriz T é a matriz de iteração, e suas potências determinam como o erro muda de passo para passo.
 
-The error after k steps is T^k times the initial error. Convergence therefore depends on how quickly powers of T shrink, not on the size of the right-hand side.
+O erro após k passos é T^k vezes o erro inicial. A convergência, portanto, depende de quão rapidamente as potências de T diminuem, e não do tamanho do lado direito.
 
-Jacobi and Gauss-Seidel both fit this pattern. Their iteration matrices differ, which is why one can converge while the other diverges on the same system.
+Jacobi e Gauss-Seidel se encaixam nesse padrão. Suas matrizes de iteração diferem, e é por isso que um pode convergir enquanto o outro diverge no mesmo sistema.
 
-## Spectral Radius
+## Raio Espectral
 
-The spectral radius is the largest absolute eigenvalue of the iteration matrix. The iteration converges for every starting vector exactly when the spectral radius is strictly less than one.
+O raio espectral é o maior autovalor em valor absoluto da matriz de iteração. A iteração converge para todo vetor inicial exatamente quando o raio espectral é estritamente menor que um.
 
-A radius below one gives geometric decay, with the error multiplied by roughly the radius at each step. A radius above one amplifies the error until the computation overflows or loses all accuracy.
+Um raio abaixo de um produz decaimento geométrico, com o erro multiplicado por aproximadamente o raio a cada passo. Um raio acima de um amplifica o erro até que a computação estoure ou perca toda a precisão.
 
-The number of iterations needed for a given tolerance grows as the logarithm of the tolerance divided by the logarithm of the radius. Small improvements in the radius can therefore produce large savings.
+O número de iterações necessárias para uma dada tolerância cresce como o logaritmo da tolerância dividido pelo logaritmo do raio. Pequenas melhorias no raio podem, portanto, produzir grandes economias.
 
-## Practical Tests
+## Testes Práticos
 
-Diagonal dominance is a convenient sufficient condition. If every row has a diagonal entry larger than the sum of the off-diagonal magnitudes, Jacobi and Gauss-Seidel both converge.
+A dominância diagonal é uma condição suficiente conveniente. Se toda linha tem uma entrada diagonal maior que a soma dos módulos das entradas fora da diagonal, tanto Jacobi quanto Gauss-Seidel convergem.
 
-For symmetric positive definite matrices, Gauss-Seidel converges even without diagonal dominance. Jacobi may fail, so the structure of the matrix matters.
+Para matrizes simétricas positivas definidas, Gauss-Seidel converge mesmo sem dominância diagonal. Jacobi pode falhar, então a estrutura da matriz importa.
 
-When no theorem applies, the spectral radius can be estimated numerically or observed during a trial run. A radius close to one warns that convergence will be slow.
+Quando nenhum teorema se aplica, o raio espectral pode ser estimado numericamente ou observado durante uma execução de teste. Um raio próximo de um alerta que a convergência será lenta.

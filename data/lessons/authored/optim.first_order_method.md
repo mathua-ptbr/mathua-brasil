@@ -1,21 +1,21 @@
-# First-order methods at scale
+# Métodos de primeira ordem em escala
 
-A first-order method uses only gradients, so each iteration costs linear time and constant memory beyond the variables.
+Um método de primeira ordem usa apenas gradientes, então cada iteração custa tempo linear e memória constante além das variáveis.
 
-## Cheap iterations
+## Iterações baratas
 
-One gradient costs about as much as one matrix-vector product. No factorisation is formed, so the cost per step stays linear in the problem size.
+Um gradiente custa aproximadamente o mesmo que um produto matriz-vetor. Nenhuma fatoração é formada, então o custo por passo permanece linear no tamanho do problema.
 
-## Memory
+## Memória
 
-Beyond the variables and one or two vectors the method needs little storage. That is what lets it run on models too large to factorise.
+Além das variáveis e de um ou dois vetores, o método precisa de pouco armazenamento. É isso que permite executá-lo em modelos grandes demais para fatorar.
 
-## Convergence
+## Convergência
 
-The iteration count grows with the condition number. A well-conditioned problem converges quickly and a badly conditioned one needs acceleration or preconditioning.
+O número de iterações cresce com o número de condição. Um problema bem condicionado converge rapidamente e um mal condicionado precisa de aceleração ou pré-condicionamento.
 
-To check your understanding, cost one gradient, count vectors and read the condition number.
+Para verificar seu entendimento, calcule o custo de um gradiente, conte os vetores e leia o número de condição.
 
-First-order methods trade iteration count for iteration cost.
+Os métodos de primeira ordem trocam o número de iterações pelo custo por iteração.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

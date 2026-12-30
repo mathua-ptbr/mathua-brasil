@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write the separation ratio",
-      "Take the logarithm",
-      "Divide by the elapsed time"
+      "Escrever a razão de separação",
+      "Calcular o logaritmo",
+      "Dividir pelo tempo decorrido"
     ]
   },
   {
-    "label": "The largest exponent",
-    "section": "The largest exponent",
+    "label": "O maior expoente",
+    "section": "O maior expoente",
     "subgoals": [
-      "Compare growth rates",
-      "Select the dominant direction",
-      "Classify the trajectory"
+      "Comparar as taxas de crescimento",
+      "Selecionar a direção dominante",
+      "Classificar a trajetória"
     ]
   },
   {
-    "label": "The spectrum",
-    "section": "The spectrum",
+    "label": "O espectro",
+    "section": "O espectro",
     "subgoals": [
-      "Count the exponents",
-      "Sum the spectrum",
-      "Relate the sum to divergence"
+      "Contar os expoentes",
+      "Somar o espectro",
+      "Relacionar a soma com o divergente"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one dropout mask",
-    "section": "Worked: one dropout mask",
+    "label": "Resolvido: uma máscara de dropout",
+    "section": "Exemplo resolvido: uma máscara de dropout",
     "subgoals": [
-      "Sample the keep-or-drop mask",
-      "Rescale survivors by 1/(1-p)",
-      "Run all units unscaled at test"
+      "Amostrar a máscara de manter ou descartar",
+      "Reescalar os sobreviventes por 1/(1-p)",
+      "Executar todas as unidades sem reescalonamento no teste"
     ]
   },
   {
-    "label": "Worked: counting the ensemble",
-    "section": "Worked: counting the ensemble",
+    "label": "Resolvido: contando o ensemble",
+    "section": "Exemplo resolvido: contando o conjunto",
     "subgoals": [
-      "Count masks as 2 to the n",
-      "Share weights across subnetworks",
-      "Average via the full test network"
+      "Contar as máscaras como 2 elevado a n",
+      "Compartilhar pesos entre as sub-redes",
+      "Fazer a média pela rede de teste completa"
     ]
   },
   {
-    "label": "When dropout hurts",
-    "section": "When dropout hurts",
+    "label": "Quando o dropout prejudica",
+    "section": "Quando o dropout prejudica",
     "subgoals": [
-      "Spot capacity starved by noise",
-      "Lower p on tiny layers",
-      "Disable dropout at inference"
+      "Identificar capacidade prejudicada pelo ruído",
+      "Reduzir p em camadas pequenas",
+      "Desativar o dropout na inferência"
     ]
   }
 ]

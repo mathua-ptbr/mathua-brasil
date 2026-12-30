@@ -1,19 +1,19 @@
-# Log loss and proper scoring rules
+# Log loss e regras de pontuação próprias
 
-Log loss scores a predicted probability for a binary label. It is a proper scoring rule, so honest probabilities are rewarded over confident guesses.
+O log loss pontua uma probabilidade prevista para um rótulo binário. É uma regra de pontuação própria, então probabilidades honestas são recompensadas em vez de palpites confiantes.
 
-## Log loss for one example
+## Log loss para um exemplo
 
-For a positive label and predicted probability p, log loss is minus the logarithm of p. In base 2 the answer is an exact number of bits. A smaller predicted probability for the true label gives a larger loss.
+Para um rótulo positivo e probabilidade prevista p, o log loss é menos o logaritmo de p. Na base 2, a resposta é um número exato de bits. Uma probabilidade prevista menor para o rótulo verdadeiro gera uma perda maior.
 
-## Proper scoring rules
+## Regras de pontuação próprias
 
-A scoring rule is proper when the expected score is optimized by the true probability. Log loss has that property. Accuracy alone does not reward calibrated probabilities.
+Uma regra de pontuação é própria quando a pontuação esperada é otimizada pela probabilidade verdadeira. O log loss tem essa propriedade. A acurácia sozinha não recompensa probabilidades calibradas.
 
-## Log loss and accuracy
+## Log loss e acurácia
 
-Accuracy counts correct labels and ignores confidence. Log loss penalizes confident mistakes heavily. Two models with equal accuracy can have very different log loss.
+A acurácia conta rótulos corretos e ignora a confiança. O log loss penaliza fortemente erros confiantes. Dois modelos com acurácia igual podem ter log loss muito diferentes.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.
 
-A complete answer states the governing relation, substitutes the given values and reports the result with the correct sign and units.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e reporta o resultado com o sinal e as unidades corretos.

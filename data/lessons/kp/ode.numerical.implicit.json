@@ -1,29 +1,29 @@
 [
   {
-    "label": "Apply the implicit step",
-    "section": "Apply the implicit step",
+    "label": "Aplicar o passo implícito",
+    "section": "Aplicar o passo implícito",
     "subgoals": [
-      "State the governing relation for implicit euler and stiff equations",
-      "Identify the quantities in the apply the implicit step step",
-      "Carry out the apply the implicit step computation"
+      "Enunciar a relação que rege o método de Euler implícito e as equações rígidas",
+      "Identificar as grandezas na etapa de aplicar o passo implícito",
+      "Executar o cálculo de aplicar o passo implícito"
     ]
   },
   {
-    "label": "Solve the implicit equation",
-    "section": "Solve the implicit equation",
+    "label": "Resolver a equação implícita",
+    "section": "Resolver a equação implícita",
     "subgoals": [
-      "State the governing relation for implicit euler and stiff equations",
-      "Identify the quantities in the solve the implicit equation step",
-      "Carry out the solve the implicit equation computation"
+      "Enunciar a relação que rege o método de Euler implícito e as equações rígidas",
+      "Identificar as grandezas na etapa de resolver a equação implícita",
+      "Executar o cálculo de resolver a equação implícita"
     ]
   },
   {
-    "label": "Test stiffness",
-    "section": "Test stiffness",
+    "label": "Testar a rigidez",
+    "section": "Testar a rigidez",
     "subgoals": [
-      "State the governing relation for implicit euler and stiff equations",
-      "Identify the quantities in the test stiffness step",
-      "Carry out the test stiffness computation"
+      "Enunciar a relação que rege o método de Euler implícito e as equações rígidas",
+      "Identificar as grandezas na etapa de testar a rigidez",
+      "Executar o cálculo de testar a rigidez"
     ]
   }
 ]

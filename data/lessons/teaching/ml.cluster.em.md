@@ -1,19 +1,19 @@
-# Expectation-maximization
+# Expectativa-maximização
 
-## Latent assignments
+## Atribuições latentes
 
-Expectation-maximization fits models with unobserved variables, such as the component that generated each point in a mixture. The expectation step computes the posterior probability of each assignment given the current parameters.
+A expectativa-maximização ajusta modelos com variáveis não observadas, como o componente que gerou cada ponto em uma mistura. O passo de esperança calcula a probabilidade a posteriori de cada atribuição dados os parâmetros atuais.
 
-For two equally weighted components with densities p and q, the responsibility of the first component is p divided by p plus q. The responsibilities of all components for one point sum to one.
+Para dois componentes igualmente ponderados com densidades p e q, a responsabilidade do primeiro componente é p dividido por p mais q. As responsabilidades de todos os componentes para um ponto somam um.
 
-## The maximization step
+## O passo de maximização
 
-The maximization step updates each component using the responsibilities as soft weights. Means become weighted averages, and covariances become weighted outer products of deviations.
+O passo de maximização atualiza cada componente usando as responsabilidades como pesos suaves. As médias tornam-se médias ponderadas, e as covariâncias tornam-se produtos externos ponderados dos desvios.
 
-Each full iteration cannot decrease the observed-data likelihood. The guarantee is monotone improvement rather than a fixed number of iterations.
+Cada iteração completa não pode diminuir a verossimilhança dos dados observados. A garantia é de melhoria monótona, e não de um número fixo de iterações.
 
-## Counting parameters
+## Contagem de parâmetros
 
-A Gaussian mixture with k components in d dimensions and full covariances stores k means, k covariance matrices and k minus one free mixture weights. Each full covariance contributes d times d plus one divided by two entries.
+Uma mistura gaussiana com k componentes em d dimensões e covariâncias completas armazena k médias, k matrizes de covariância e k menos um pesos de mistura livres. Cada covariância completa contribui com d vezes d mais um dividido por dois entradas.
 
-The covariance part alone therefore has k times d times d plus one divided by two parameters, which grows quadratically in the dimension.
+A parte da covariância, sozinha, portanto, tem k vezes d vezes d mais um dividido por dois parâmetros, o que cresce quadraticamente com a dimensão.

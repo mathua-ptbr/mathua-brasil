@@ -1,18 +1,18 @@
-# Related rates: shadow length
+# Taxas relacionadas: comprimento da sombra
 
-A shadow problem relates the motion of a person to the motion of the shadow tip through similar triangles.
+Um problema de sombra relaciona o movimento de uma pessoa ao movimento da ponta da sombra por meio de triângulos semelhantes.
 
-## Similar triangles
+## Triângulos semelhantes
 
-The height of the light and the height of the person form similar triangles with the shadow. The ratio of heights equals the ratio of distances. The shadow length is proportional to the person's distance from the light.
+A altura da fonte de luz e a altura da pessoa formam triângulos semelhantes com a sombra. A razão entre as alturas é igual à razão entre as distâncias. O comprimento da sombra é proporcional à distância da pessoa até a fonte de luz.
 
-## Shadow rate
+## Taxa da sombra
 
-Differentiate the similarity relation with respect to time. The light height is constant. The shadow rate is the person's rate multiplied by the height ratio.
+Derive a relação de semelhança em relação ao tempo. A altura da fonte de luz é constante. A taxa da sombra é a taxa da pessoa multiplicada pela razão entre as alturas.
 
-## The tip distance
+## A distância da ponta
 
-The shadow tip distance is the sum of the person's distance and the shadow length. Differentiating gives the tip rate. The ratio of the tip rate to the person's rate is constant.
+A distância da ponta da sombra é a soma da distância da pessoa com o comprimento da sombra. Derivando, obtém-se a taxa da ponta. A razão entre a taxa da ponta e a taxa da pessoa é constante.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

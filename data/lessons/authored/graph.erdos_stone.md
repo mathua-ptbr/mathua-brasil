@@ -1,19 +1,19 @@
-# The Erdos-Stone theorem
+# O teorema de Erdős-Stone
 
-The Erdos-Stone theorem identifies the chromatic number as the only quantity that controls the asymptotic Turán density. Every forbidden graph with chromatic number \(r+1\) behaves like \(K_{r+1}\).
+O teorema de Erdős-Stone identifica o número cromático como a única quantidade que controla a densidade assintótica de Turán. Todo grafo proibido com número cromático \(r+1\) se comporta como \(K_{r+1}\).
 
-## The density
+## A densidade
 
-For a fixed graph \(H\) with chromatic number \(\chi(H)=r+1\), the extremal number satisfies \(\mathrm{ex}(n,H)=\left(1-\frac1r+O(1)\right)\frac{n^2}{2}\). Only the chromatic number of the forbidden graph enters.
+Para um grafo fixo \(H\) com número cromático \(\chi(H)=r+1\), o número extremal satisfaz \(\mathrm{ex}(n,H)=\left(1-\frac1r+O(1)\right)\frac{n^2}{2}\). Apenas o número cromático do grafo proibido entra na expressão.
 
-## The Turán graph
+## O grafo de Turán
 
-The extremal example is the balanced complete \(r\)-partite graph. Its edge count is \(\left(1-\frac1r\right)n^2/2\) up to a lower-order correction from unequal part sizes.
+O exemplo extremal é o grafo \(r\)-partido completo e balanceado. Seu número de arestas é \(\left(1-\frac1r\right)n^2/2\) a menos de uma correção de ordem inferior decorrente de tamanhos desiguais das partes.
 
-## Bipartite exceptions
+## Exceções bipartidas
 
-A bipartite forbidden graph has chromatic number two, so the theorem predicts density zero. Mantel and Kőnig give the exact order instead, which is why bipartite extremal problems need separate methods.
+Um grafo proibido bipartido tem número cromático dois, então o teorema prevê densidade zero. Mantel e Kőnig fornecem a ordem exata, e é por isso que problemas extremos bipartidos exigem métodos separados.
 
-To check your understanding, read the chromatic number, choose the number of parts and recognise a bipartite forbidden graph.
+Para verificar sua compreensão, leia o número cromático, escolha o número de partes e reconheça um grafo proibido bipartido.
 
-Chromatic number sets the asymptotic density, and the balanced complete multipartite graph is the extremal construction.
+O número cromático determina a densidade assintótica, e o grafo multipartido completo e balanceado é a construção extremal.

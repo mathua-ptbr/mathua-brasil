@@ -1,29 +1,29 @@
 [
   {
-    "label": "The strata",
-    "section": "The strata",
+    "label": "Os estratos",
+    "section": "Os estratos",
     "subgoals": [
-      "Sample each stratum",
-      "Weight by share",
-      "Sum within variances"
+      "Amostrar cada estrato",
+      "Ponderar pela proporção",
+      "Somar as variâncias internas"
     ]
   },
   {
-    "label": "Allocation",
-    "section": "Allocation",
+    "label": "Alocação",
+    "section": "Alocação",
     "subgoals": [
-      "Use proportional allocation",
-      "Use spread-aware allocation",
-      "Fix the budget"
+      "Usar alocação proporcional",
+      "Usar alocação sensível à dispersão",
+      "Fixar o orçamento"
     ]
   },
   {
-    "label": "The gain",
-    "section": "The gain",
+    "label": "O ganho",
+    "section": "O ganho",
     "subgoals": [
-      "Remove between-group variance",
-      "Separate the strata",
-      "Expect little from overlap"
+      "Remover a variância entre grupos",
+      "Separar os estratos",
+      "Esperar pouco da sobreposição"
     ]
   }
 ]

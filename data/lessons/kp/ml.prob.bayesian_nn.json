@@ -1,29 +1,29 @@
 [
   {
-    "label": "The posterior over weights",
-    "section": "The posterior over weights",
+    "label": "A distribuição a posteriori dos pesos",
+    "section": "A posteriori sobre os pesos",
     "subgoals": [
-      "Write Bayes' rule",
-      "Check tractability",
-      "Choose an approximation"
+      "Escrever a regra de Bayes",
+      "Verificar a tratabilidade",
+      "Escolher uma aproximação"
     ]
   },
   {
-    "label": "Predictive averaging",
-    "section": "Predictive averaging",
+    "label": "Média preditiva",
+    "section": "Média preditiva",
     "subgoals": [
-      "Average over samples",
-      "Count the samples",
-      "Read the variance"
+      "Fazer a média sobre as amostras",
+      "Contar as amostras",
+      "Ler a variância"
     ]
   },
   {
-    "label": "Uncertainty",
-    "section": "Uncertainty",
+    "label": "Incerteza",
+    "section": "Incerteza",
     "subgoals": [
-      "Separate the two kinds",
-      "Shrink epistemic uncertainty",
-      "Report a predictive interval"
+      "Separar os dois tipos",
+      "Reduzir a incerteza epistêmica",
+      "Reportar um intervalo preditivo"
     ]
   }
 ]

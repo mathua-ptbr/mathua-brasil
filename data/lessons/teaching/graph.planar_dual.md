@@ -1,19 +1,19 @@
-# Planar Dual Graphs
+# Grafos Planares Duais
 
-## Faces and Euler's Formula
+## Faces e a Fórmula de Euler
 
-A planar drawing divides the plane into faces, including the unbounded outside face. Euler's formula for a connected planar graph says V - E + F = 2. Rearranging gives F = E - V + 2, which is the quickest way to count faces once the drawing is fixed.
+Um desenho planar divide o plano em faces, incluindo a face externa ilimitada. A fórmula de Euler para um grafo planar conexo diz que V - E + F = 2. Reorganizando, obtém-se F = E - V + 2, que é a maneira mais rápida de contar faces uma vez que o desenho está fixado.
 
-The formula assumes that the graph is connected and that the drawing has no unnecessary crossings. For disconnected graphs the count changes by the number of components, so the connected case is the one used in most exercises.
+A fórmula pressupõe que o grafo é conexo e que o desenho não tem cruzamentos desnecessários. Para grafos desconexos, a contagem muda conforme o número de componentes, de modo que o caso conexo é o utilizado na maioria dos exercícios.
 
-## Constructing the Dual
+## Construindo o Dual
 
-The dual graph places one vertex inside each face of the original drawing and joins two dual vertices whenever the corresponding faces share an edge. Bridges become loops in the dual, because the same face lies on both sides of a bridge.
+O grafo dual coloca um vértice dentro de cada face do desenho original e liga dois vértices duais sempre que as faces correspondentes compartilham uma aresta. Pontes tornam-se laços no dual, porque a mesma face está em ambos os lados de uma ponte.
 
-The dual depends on the drawing, not only on the abstract graph, although different planar drawings of the same connected graph give duals that are related by planar isomorphism. The number of dual vertices always equals the number of faces.
+O dual depende do desenho, não apenas do grafo abstrato, embora desenhos planares diferentes do mesmo grafo conexo produzam duais relacionados por isomorfismo planar. O número de vértices duais é sempre igual ao número de faces.
 
-## Dual Edge Counts
+## Contagens de Arestas do Dual
 
-Each edge of the original graph corresponds to one edge of the dual, so the two graphs have the same number of edges. The dual of the dual returns the original connected planar graph. These two facts let you move counts back and forth without redrawing.
+Cada aresta do grafo original corresponde a uma aresta do dual, de modo que os dois grafos têm o mesmo número de arestas. O dual do dual retorna o grafo planar conexo original. Esses dois fatos permitem alternar as contagens sem redesenhar.
 
-Face counts, dual vertex counts and dual edge counts are therefore three views of the same Euler-formula calculation. Checking one against another is a useful way to catch arithmetic slips in a hand computation.
+Contagens de faces, contagens de vértices duais e contagens de arestas duais são, portanto, três visões do mesmo cálculo pela fórmula de Euler. Verificar uma contra a outra é uma maneira útil de detectar deslizes aritméticos em um cálculo manual.

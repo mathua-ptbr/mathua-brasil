@@ -1,29 +1,29 @@
 [
   {
-    "label": "Necessary condition",
+    "label": "Condição necessária",
     "section": "Condição necessária para a convergência",
     "subgoals": [
-      "State a(n) → 0 is required",
-      "Reject n/(n+1) via limit 1",
-      "Stress necessary, not sufficient"
+      "Enunciar que a(n) → 0 é necessário",
+      "Rejeitar n/(n+1) pelo limite 1",
+      "Enfatizar que é necessária, não suficiente"
     ]
   },
   {
-    "label": "What series are",
+    "label": "O que são séries",
     "section": "O que é uma série",
     "subgoals": [
-      "Define series via partial sums",
-      "Separate terms from sums",
-      "Preview convergence tests"
+      "Definir série por meio de somas parciais",
+      "Separar termos de somas",
+      "Antecipar os testes de convergência"
     ]
   },
   {
-    "label": "Harmonic warning",
+    "label": "Alerta da harmônica",
     "section": "Natureza de uma série",
     "subgoals": [
-      "Show 1/n → 0 yet diverges",
-      "Use harmonic as counterexample",
-      "Demand a real test after nth-term"
+      "Mostrar que 1/n → 0 mas diverge",
+      "Usar a harmônica como contraexemplo",
+      "Exigir um teste de verdade após o termo geral"
     ]
   }
 ]

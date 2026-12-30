@@ -1,29 +1,29 @@
 [
   {
-    "label": "4.1 Related Rates",
-    "section": "4.1 Related Rates",
+    "label": "4.1 Taxas relacionadas",
+    "section": "4.1 Taxas relacionadas",
     "subgoals": [
-      "Link dV/dt to dr/dt through V(r)",
-      "Differentiate the geometric relation in t",
-      "Preview balloon dV/dt to dr/dt"
+      "Relacionar dV/dt a dr/dt por meio de V(r)",
+      "Derivar a relação geométrica em t",
+      "Prévia do balão: dV/dt para dr/dt"
     ]
   },
   {
-    "label": "Setting up Related-Rates Problems",
-    "section": "Setting up Related-Rates Problems",
+    "label": "Montando problemas de taxas relacionadas",
+    "section": "Montando problemas de taxas relacionadas",
     "subgoals": [
-      "Draw and label variables at time t",
-      "Differentiate the relating equation in t",
-      "Substitute known rates last"
+      "Desenhar e rotular as variáveis no instante t",
+      "Derivar a equação de relação em t",
+      "Substituir as taxas conhecidas por último"
     ]
   },
   {
-    "label": "Inflating a Balloon",
-    "section": "Inflating a Balloon",
+    "label": "Enchendo um balão",
+    "section": "Enchendo um balão",
     "subgoals": [
-      "Differentiate V = 4/3 pi r^3 to dV/dt = 4 pi r^2 dr/dt",
-      "Plug r = 3 and dV/dt = 10",
-      "Solve dr/dt in cm/s"
+      "Derivar V = 4/3 pi r^3 para dV/dt = 4 pi r^2 dr/dt",
+      "Substituir r = 3 e dV/dt = 10",
+      "Resolver dr/dt em cm/s"
     ]
   }
 ]

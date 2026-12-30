@@ -1,18 +1,18 @@
-# List Coloring
+# Coloração por Listas
 
-**List coloring:** Each vertex receives a list of allowed colors, and a list coloring chooses one color from each list so that adjacent vertices differ. A graph is $k$-choosable when every assignment of lists of size $k$ admits a list coloring. The list chromatic number $\chi_\ell(G)$ is the smallest such $k$.
+**Coloração por listas:** Cada vértice recebe uma lista de cores permitidas, e uma coloração por listas escolhe uma cor de cada lista de modo que vértices adjacentes tenham cores diferentes. Um grafo é $k$-escolhível quando toda atribuição de listas de tamanho $k$ admite uma coloração por listas. O número cromático por listas $\chi_\ell(G)$ é o menor $k$ com essa propriedade.
 
-## Colors chosen from lists
+## Cores escolhidas a partir de listas
 
-List coloring is a generalization of ordinary coloring: giving every vertex the same list of $k$ colors recovers a $k$-coloring. The lists can be different, which makes the problem harder. A graph that is $k$-colorable need not be $k$-choosable, so $\chi_\ell(G) \ge \chi(G)$.
+A coloração por listas é uma generalização da coloração comum: dar a todos os vértices a mesma lista de $k$ cores recupera uma $k$-coloração. As listas podem ser diferentes, o que torna o problema mais difícil. Um grafo que é $k$-colorível não precisa ser $k$-escolhível, logo $\chi_\ell(G) \ge \chi(G)$.
 
-## Worked: even and odd cycles
+## Resolvido: ciclos pares e ímpares
 
-1. An even cycle is 2-choosable: color from one vertex around, avoiding the previous color, and the even length closes consistently.
-2. An odd cycle is not 2-choosable; three colors are needed in the worst case.
-3. A path is 2-choosable: color from one end, and each next vertex has at most one forbidden color.
-4. Complete bipartite graphs can require more colors than their chromatic number, so choosability is genuinely stronger.
+1. Um ciclo par é 2-escolhível: colorimos a partir de um vértice e seguimos adiante, evitando a cor anterior, e o comprimento par fecha de forma consistente.
+2. Um ciclo ímpar não é 2-escolhível; no pior caso, são necessárias três cores.
+3. Um caminho é 2-escolhível: colorimos a partir de uma extremidade, e cada vértice seguinte tem no máximo uma cor proibida.
+4. Grafos bipartidos completos podem exigir mais cores do que seu número cromático, de modo que a escolhabilidade é genuinamente mais forte.
 
-## Choosability versus chromatic number
+## Escolhabilidade versus número cromático
 
-The gap between $\chi$ and $\chi_\ell$ can be arbitrarily large: bipartite graphs can have arbitrarily high list chromatic number. The list version of Brooks' theorem says $\chi_\ell \le \Delta + 1$ for connected graphs that are not complete or odd cycles, matching the ordinary bound. List coloring is the right model when each item has its own set of allowed slots, as in channel assignment.
+A diferença entre $\chi$ e $\chi_\ell$ pode ser arbitrariamente grande: grafos bipartidos podem ter número cromático por listas arbitrariamente alto. A versão por listas do teorema de Brooks afirma que $\chi_\ell \le \Delta + 1$ para grafos conexos que não são completos nem ciclos ímpares, o que coincide com o limite comum. A coloração por listas é o modelo adequado quando cada item tem seu próprio conjunto de posições permitidas, como na atribuição de canais.

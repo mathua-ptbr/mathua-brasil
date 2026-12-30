@@ -1,29 +1,29 @@
 [
   {
-    "label": "Charts with Half-Space",
-    "section": "Charts with Half-Space",
+    "label": "Cartas com Semiespaço",
+    "section": "Cartas com semiespaço",
     "subgoals": [
-      "Explain charts with half-space.",
-      "Use manifolds with boundary in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar cartas com semiespaço.",
+      "Usar variedades com bordo em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "The Boundary",
-    "section": "The Boundary",
+    "label": "A Fronteira",
+    "section": "A fronteira",
     "subgoals": [
-      "Explain the boundary.",
-      "Use manifolds with boundary in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a fronteira.",
+      "Usar variedades com bordo em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Products and Examples",
-    "section": "Products and Examples",
+    "label": "Produtos e Exemplos",
+    "section": "Produtos e exemplos",
     "subgoals": [
-      "Explain products and examples.",
-      "Use manifolds with boundary in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar produtos e exemplos.",
+      "Usar variedades com bordo em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   }
 ]

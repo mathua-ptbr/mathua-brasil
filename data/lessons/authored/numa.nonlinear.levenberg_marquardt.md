@@ -1,21 +1,21 @@
 # Levenberg-Marquardt
 
-Levenberg-Marquardt interpolates between Gauss-Newton and gradient descent by adding a damping term to the normal equations. It is a standard solver for nonlinear least squares.
+O Levenberg-Marquardt interpola entre Gauss-Newton e a descida do gradiente ao adicionar um termo de amortecimento às equações normais. É um método padrão para mínimos quadrados não lineares.
 
-## The system
+## O sistema
 
-Solve \((J^{T}J+\lambda I)s=-J^{T}r\). As \(\lambda\to 0\) the step approaches Gauss-Newton; as \(\lambda\to\infty\) it approaches a short gradient step.
+Resolva \((J^{T}J+\lambda I)s=-J^{T}r\). Quando \(\lambda\to 0\), o passo se aproxima de Gauss-Newton; quando \(\lambda\to\infty\), ele se aproxima de um passo curto de gradiente.
 
-## Damping update
+## Atualização do amortecimento
 
-A successful step reduces lambda, usually by a factor of ten; a failed step increases it by the same factor. The damping adapts to the local linearity.
+Um passo bem-sucedido reduz lambda, geralmente por um fator de dez; um passo malsucedido o aumenta pelo mesmo fator. O amortecimento se adapta à linearidade local.
 
-## Cost
+## Custo
 
-Each trial step needs a linear solve with the same matrix plus a diagonal shift. Factorising the normal matrix once per damping value is the dominant cost.
+Cada passo de teste exige uma resolução linear com a mesma matriz mais um deslocamento diagonal. Fatorar a matriz normal uma vez por valor de amortecimento é o custo dominante.
 
-To check your understanding, add the damping term, reduce after success and factor once per lambda.
+Para verificar seu entendimento, adicione o termo de amortecimento, reduza após o sucesso e fatore uma vez por lambda.
 
-The damping parameter is a dial between speed and safety.
+O parâmetro de amortecimento é um ajuste entre velocidade e segurança.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a convergir, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

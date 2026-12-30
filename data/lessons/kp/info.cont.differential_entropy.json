@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and scaling of differential entropy",
-    "section": "Definition and scaling of differential entropy",
+    "label": "Definição e escalonamento da entropia diferencial",
+    "section": "Definição e escala da entropia diferencial",
     "subgoals": [
-      "State the definition and hypotheses for Definition and scaling of differential entropy",
-      "Work through the derivation or bound in Definition and scaling of differential entropy",
-      "Apply Definition and scaling of differential entropy to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Definição e escalonamento da entropia diferencial",
+      "Desenvolver a dedução ou o limitante em Definição e escalonamento da entropia diferencial",
+      "Aplicar Definição e escalonamento da entropia diferencial a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Differential entropy of standard families",
-    "section": "Differential entropy of standard families",
+    "label": "Entropia diferencial das famílias padrão",
+    "section": "Entropia diferencial de famílias padrão",
     "subgoals": [
-      "State the definition and hypotheses for Differential entropy of standard families",
-      "Work through the derivation or bound in Differential entropy of standard families",
-      "Apply Differential entropy of standard families to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Entropia diferencial das famílias padrão",
+      "Desenvolver a dedução ou o limitante em Entropia diferencial das famílias padrão",
+      "Aplicar Entropia diferencial das famílias padrão a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Discrete approximation and relative entropy",
-    "section": "Discrete approximation and relative entropy",
+    "label": "Aproximação discreta e entropia relativa",
+    "section": "Aproximação discreta e entropia relativa",
     "subgoals": [
-      "State the definition and hypotheses for Discrete approximation and relative entropy",
-      "Work through the derivation or bound in Discrete approximation and relative entropy",
-      "Apply Discrete approximation and relative entropy to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Aproximação discreta e entropia relativa",
+      "Desenvolver a dedução ou o limitante em Aproximação discreta e entropia relativa",
+      "Aplicar Aproximação discreta e entropia relativa a um exemplo finito concreto"
     ]
   }
 ]

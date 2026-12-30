@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two halves",
-    "section": "Two halves",
+    "label": "Duas metades",
+    "section": "Duas metades",
     "subgoals": [
-      "Form the integral with a variable limit",
-      "Differentiate it back to the integrand",
-      "Evaluate an antiderivative at the endpoints"
+      "Formar a integral com um limite variável",
+      "Derivar de volta para o integrando",
+      "Calcular uma primitiva nos extremos"
     ]
   },
   {
-    "label": "Why it holds",
-    "section": "Why it holds",
+    "label": "Por que vale",
+    "section": "Por que ele vale",
     "subgoals": [
-      "Estimate the change of the integral",
-      "Divide by the increment",
-      "Use the mean value theorem for the constant"
+      "Estimar a variação da integral",
+      "Dividir pelo incremento",
+      "Usar o teorema do valor médio para a constante"
     ]
   },
   {
-    "label": "Worked: a definite integral",
-    "section": "Worked: a definite integral",
+    "label": "Resolvido: uma integral definida",
+    "section": "Resolvido: uma integral definida",
     "subgoals": [
-      "Find an antiderivative",
-      "Evaluate at both endpoints",
-      "Subtract to get the change"
+      "Encontrar uma primitiva",
+      "Calcular nos dois extremos",
+      "Subtrair para obter a variação"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Functions of Bounded Variation
+# Funções de Variação Limitada
 
-## Partitions and variation
+## Partições e variação
 
-Given a function on a closed interval and a partition of that interval, form the sum of the absolute values of the changes over the subintervals. The total variation is the supremum of these sums over all partitions. A function has bounded variation when that supremum is finite.
+Dada uma função em um intervalo fechado e uma partição desse intervalo, forme a soma dos valores absolutos das variações sobre os subintervalos. A variação total é o supremo dessas somas sobre todas as partições. Uma função tem variação limitada quando esse supremo é finito.
 
-Monotone functions have bounded variation equal to the absolute difference of their endpoint values. A function that oscillates more and more violently can have unbounded variation even when it is continuous. Variation measures the total up-and-down travel of the graph rather than its range.
+Funções monótonas têm variação limitada igual à diferença absoluta dos valores nos extremos. Uma função que oscila de forma cada vez mais violenta pode ter variação ilimitada mesmo sendo contínua. A variação mede o percurso total de subida e descida do gráfico, e não sua imagem.
 
-## Monotone functions
+## Funções monótonas
 
-Every function of bounded variation is the difference of two increasing functions. Split the variation into positive and negative parts: the positive part records upward movement and the negative part records downward movement. Both are increasing, and their difference recovers the original function up to a constant.
+Toda função de variação limitada é a diferença de duas funções crescentes. Divida a variação em partes positiva e negativa: a parte positiva registra o movimento ascendente e a parte negativa registra o movimento descendente. Ambas são crescentes, e sua diferença recupera a função original a menos de uma constante.
 
-This decomposition is the main structural theorem about bounded variation. It implies that a function of bounded variation has at most countably many discontinuities, all of them jumps. It also connects variation to the theory of the Riemann-Stieltjes integral, where the integrator must have bounded variation for the integral to behave well.
+Essa decomposição é o principal teorema estrutural sobre variação limitada. Ela implica que uma função de variação limitada tem no máximo uma quantidade enumerável de descontinuidades, todas elas do tipo salto. Ela também conecta a variação à teoria da integral de Riemann-Stieltjes, na qual o integrador deve ter variação limitada para que a integral se comporte bem.
 
-## Algebra of variation
+## Álgebra da variação
 
-Sums and scalar multiples of functions of bounded variation again have bounded variation, and the variation of a sum is at most the sum of the variations. Products also have bounded variation on a bounded interval when both factors are bounded. These closure properties make the class convenient for integration theory.
+Somas e múltiplos escalares de funções de variação limitada também têm variação limitada, e a variação de uma soma é no máximo a soma das variações. Produtos também têm variação limitada em um intervalo limitado quando ambos os fatores são limitados. Essas propriedades de fechamento tornam a classe conveniente para a teoria da integração.
 
-The total variation defines a seminorm, and adding the absolute value at one point makes it a norm. The resulting space is complete. That completeness is another reason the class appears in analysis: it is a Banach space that contains all monotone functions and all Lipschitz functions on the interval.
+A variação total define uma seminorma, e acrescentar o valor absoluto em um ponto a transforma em uma norma. O espaço resultante é completo. Essa completude é mais uma razão pela qual a classe aparece na análise: é um espaço de Banach que contém todas as funções monótonas e todas as funções lipschitzianas no intervalo.

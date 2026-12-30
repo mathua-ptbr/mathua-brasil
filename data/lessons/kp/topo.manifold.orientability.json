@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the sphere is orientable",
-    "section": "Worked: the sphere is orientable",
+    "label": "Resolvido: a esfera é orientável",
+    "section": "Resolvido: a esfera é orientável",
     "subgoals": [
-      "Attach the outward normal field",
-      "Carry the choice across charts",
-      "Check transitions preserve it"
+      "Anexar o campo normal exterior",
+      "Transportar a escolha entre cartas",
+      "Verificar que as transições a preservam"
     ]
   },
   {
-    "label": "Worked: the Mobius band is not",
-    "section": "Worked: the Mobius band is not",
+    "label": "Resolvido: a faixa de Möbius não é",
+    "section": "Resolvido: a faixa de Möbius não é",
     "subgoals": [
-      "Start a frame on the central circle",
-      "Slide it once around the band",
-      "Watch it return mirrored"
+      "Iniciar um referencial no círculo central",
+      "Deslizá-lo uma vez ao redor da faixa",
+      "Observar que ele retorna espelhado"
     ]
   },
   {
-    "label": "Worked: the orientability test",
-    "section": "Worked: the orientability test",
+    "label": "Resolvido: o teste de orientabilidade",
+    "section": "Resolvido: o teste de orientabilidade",
     "subgoals": [
-      "Hunt for an embedded Mobius band",
-      "Compute the Stiefel-Whitney class",
-      "Certify the torus as orientable"
+      "Procurar uma faixa de Möbius mergulhada",
+      "Calcular a classe de Stiefel-Whitney",
+      "Certificar o toro como orientável"
     ]
   }
 ]

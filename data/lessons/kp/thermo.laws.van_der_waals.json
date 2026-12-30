@@ -1,29 +1,29 @@
 [
   {
-    "label": "Excluded volume and attractive pressure corrections",
-    "section": "Excluded volume and attractive pressure corrections",
+    "label": "Correções de volume excluído e de pressão atrativa",
+    "section": "Correções de volume excluído e de pressão atrativa",
     "subgoals": [
-      "Interpret the parameter b as molar excluded volume from short-range repulsion",
-      "Interpret the parameter a as long-range attractive cohesion reducing wall pressure",
-      "Evaluate van der Waals pressure directly from n, V, T, a and b"
+      "Interpretar o parâmetro b como volume molar excluído devido à repulsão de curto alcance",
+      "Interpretar o parâmetro a como coesão atrativa de longo alcance que reduz a pressão nas paredes",
+      "Calcular a pressão de van der Waals diretamente a partir de n, V, T, a e b"
     ]
   },
   {
-    "label": "Compressibility factor and deviation from ideality",
-    "section": "Compressibility factor and deviation from ideality",
+    "label": "Fator de compressibilidade e desvio da idealidade",
+    "section": "Fator de compressibilidade e desvio da idealidade",
     "subgoals": [
-      "Compute the compressibility factor Z = Pv/(RT) for a real gas",
-      "Determine whether attractive forces (Z < 1) or repulsive forces (Z > 1) dominate",
-      "Compare van der Waals pressure with ideal gas pressure at the same state"
+      "Calcular o fator de compressibilidade Z = Pv/(RT) para um gás real",
+      "Determinar se as forças atrativas (Z < 1) ou as forças repulsivas (Z > 1) predominam",
+      "Comparar a pressão de van der Waals com a pressão do gás ideal no mesmo estado"
     ]
   },
   {
-    "label": "Second virial coefficient and Boyle temperature",
-    "section": "Second virial coefficient and Boyle temperature",
+    "label": "Segundo coeficiente do virial e temperatura de Boyle",
+    "section": "Segundo coeficiente do virial e temperatura de Boyle",
     "subgoals": [
-      "Expand the van der Waals equation in powers of 1/v to extract B_2(T) = b - a/(RT)",
-      "Calculate the Boyle temperature T_B = a/(Rb) where leading non-ideal effects cancel",
-      "Predict the sign of B_2(T) above and below T_B"
+      "Expandir a equação de van der Waals em potências de 1/v para extrair B_2(T) = b - a/(RT)",
+      "Calcular a temperatura de Boyle T_B = a/(Rb), em que os efeitos não ideais dominantes se cancelam",
+      "Prever o sinal de B_2(T) acima e abaixo de T_B"
     ]
   }
 ]

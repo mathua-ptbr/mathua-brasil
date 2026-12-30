@@ -1,29 +1,29 @@
 [
   {
-    "label": "Building the basis",
-    "section": "Building the basis",
+    "label": "Construindo a base",
+    "section": "Construindo a base",
     "subgoals": [
-      "Build a polynomial that vanishes at the other nodes",
-      "Normalise it to one at its own node",
-      "Add the weighted basis polynomials"
+      "Construir um polinômio que se anula nos outros nós",
+      "Normalizá-lo para um em seu próprio nó",
+      "Somar os polinômios da base ponderados"
     ]
   },
   {
-    "label": "Worked: three points",
-    "section": "Worked: three points",
+    "label": "Resolvido: três pontos",
+    "section": "Exemplo resolvido: três pontos",
     "subgoals": [
-      "Form the three basis polynomials",
-      "Evaluate each at the query point",
-      "Combine with the node values"
+      "Formar os três polinômios da base",
+      "Calcular o valor de cada um no ponto de consulta",
+      "Combinar com os valores dos nós"
     ]
   },
   {
-    "label": "Strengths and costs",
-    "section": "Strengths and costs",
+    "label": "Vantagens e custos",
+    "section": "Vantagens e custos",
     "subgoals": [
-      "Note the simplicity for one evaluation",
-      "See the cost of adding a node",
-      "Contrast it with the Newton form"
+      "Observar a simplicidade para uma única avaliação",
+      "Ver o custo de adicionar um nó",
+      "Contrastar com a forma de Newton"
     ]
   }
 ]

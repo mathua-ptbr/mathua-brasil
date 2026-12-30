@@ -1,29 +1,29 @@
 [
   {
-    "label": "Place value in any base",
-    "section": "Place value in any base",
+    "label": "Valor posicional em qualquer base",
+    "section": "Valor posicional em qualquer base",
     "subgoals": [
-      "State the place-value rule",
-      "Note base ten is a case",
-      "Replace the powers of ten"
+      "Enunciar a regra do valor posicional",
+      "Observar que a base dez é um caso",
+      "Substituir as potências de dez"
     ]
   },
   {
-    "label": "Expanding the digits",
-    "section": "Expanding the digits",
+    "label": "Expandir os algarismos",
+    "section": "Expandindo os algarismos",
     "subgoals": [
-      "Multiply and add from the left",
-      "Or weight by powers",
-      "Compare the two methods"
+      "Multiplicar e somar da esquerda para a direita",
+      "Ou ponderar pelas potências",
+      "Comparar os dois métodos"
     ]
   },
   {
-    "label": "Bases that are not decimal",
-    "section": "Bases that are not decimal",
+    "label": "Bases que não são decimais",
+    "section": "Bases que não são decimais",
     "subgoals": [
-      "Give binary and hexadecimal",
-      "Give base twelve",
-      "Say the base is a convention"
+      "Apresentar binário e hexadecimal",
+      "Apresentar base doze",
+      "Dizer que a base é uma convenção"
     ]
   }
 ]

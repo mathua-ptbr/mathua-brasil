@@ -1,45 +1,45 @@
-# House allocation and top trading cycles
+# Alocação de casas e ciclos de troca principais
 
-Top trading cycles (TTC) allocates indivisible houses among agents who each own one house and have strict preferences over all houses. Each agent points to a favorite remaining house and each house points to its owner, producing a directed graph with at least one cycle. Cycles are executed simultaneously and removed, and the procedure repeats until every house is allocated. TTC is strategy-proof, Pareto efficient and core-selecting.
+Os ciclos de troca principais (TTC, do inglês *top trading cycles*) alocam casas indivisíveis entre agentes que cada um possui uma casa e têm preferências estritas sobre todas as casas. Cada agente aponta para uma casa remanescente favorita e cada casa aponta para seu proprietário, produzindo um grafo direcionado com pelo menos um ciclo. Os ciclos são executados simultaneamente e removidos, e o procedimento se repete até que toda casa seja alocada. O TTC é à prova de estratégia, Pareto eficiente e seleciona o núcleo.
 
-## Trading cycles and algorithm rounds
+## Ciclos de troca e rodadas do algoritmo
 
-In each round of TTC every remaining agent points to the most preferred remaining house and every remaining house points to its owner. Because each node has out-degree one in a finite directed graph, at least one directed cycle exists. Every agent in a cycle receives the house it points to, and all agents and houses in cycles are removed. If a market starts with $n$ agents and the first cycle contains $k$ agents, then
+Em cada rodada do TTC, cada agente remanescente aponta para a casa remanescente mais preferida e cada casa remanescente aponta para seu proprietário. Como cada nó tem grau de saída um em um grafo direcionado finito, existe pelo menos um ciclo direcionado. Cada agente em um ciclo recebe a casa para a qual aponta, e todos os agentes e casas nos ciclos são removidos. Se um mercado começa com $n$ agentes e o primeiro ciclo contém $k$ agentes, então
 $$n-k$$
-agents remain for the next round. For example with $n=12$ agents and a first cycle of length 4, 8 agents remain.
+agentes permanecem para a próxima rodada. Por exemplo, com $n=12$ agentes e um primeiro ciclo de comprimento 4, restam 8 agentes.
 
-## Counting house assignments
+## Contagem de atribuições de casas
 
-A house allocation problem with $m$ houses and $n$ agents where each agent must receive a distinct house has
+Um problema de alocação de casas com $m$ casas e $n$ agentes, em que cada agente deve receber uma casa distinta, tem
 $$P(m,n)=m(m-1)\cdots(m-n+1)$$
-possible assignments. For example with $m=7$ houses and $n=3$ agents the count is $7\cdot6\cdot5=210$. When $m=n$ the number of bijections is $n!$. The TTC outcome is one particular assignment determined by preferences, but the total number of feasible assignments depends only on the sizes of the sets.
+atribuições possíveis. Por exemplo, com $m=7$ casas e $n=3$ agentes, a contagem é $7\cdot6\cdot5=210$. Quando $m=n$, o número de bijeções é $n!$. O resultado do TTC é uma atribuição particular determinada pelas preferências, mas o número total de atribuições viáveis depende apenas dos tamanhos dos conjuntos.
 
-## Preference lists and ordered choices
+## Listas de preferências e escolhas ordenadas
 
-If a participant in a house allocation market ranks $k$ distinct houses out of $m$ available houses, the number of possible ordered lists is
+Se um participante em um mercado de alocação de casas ordena $k$ casas distintas entre $m$ casas disponíveis, o número de listas ordenadas possíveis é
 $$P(m,k)=\frac{m!}{(m-k)!}.$$
-For example with $m=6$ houses and a list of $k=3$ distinct houses, there are $6\cdot5\cdot4=120$ possible ordered lists. TTC requires each agent to rank remaining houses, so preference-list size is part of the input representation. Strict preferences make the top choice unique at every node.
+Por exemplo, com $m=6$ casas e uma lista de $k=3$ casas distintas, há $6\cdot5\cdot4=120$ listas ordenadas possíveis. O TTC exige que cada agente ordene as casas remanescentes, então o tamanho da lista de preferências faz parte da representação de entrada. Preferências estritas tornam a escolha principal única em cada nó.
 
-## Definition
+## Definição
 
-A house allocation problem with existing owners consists of a set of agents $N$, a set of houses $H$ with $|N|=|H|$, an initial ownership assignment assigning one house to each agent and a strict preference order $\succ_i$ over $H$ for each agent $i$. Top trading cycles proceeds in rounds: each remaining agent points to its most preferred remaining house, each remaining house points to its owner, cycles execute by assigning each agent in a cycle the house it points to, and cycle members and their houses leave the market. The algorithm terminates when all agents have received a house.
+Um problema de alocação de casas com proprietários existentes consiste em um conjunto de agentes $N$, um conjunto de casas $H$ com $|N|=|H|$, uma atribuição inicial de propriedade que designa uma casa a cada agente e uma ordem de preferência estrita $\succ_i$ sobre $H$ para cada agente $i$. Os ciclos de troca principais procedem em rodadas: cada agente remanescente aponta para sua casa remanescente mais preferida, cada casa remanescente aponta para seu proprietário, os ciclos são executados atribuindo a cada agente em um ciclo a casa para a qual ele aponta, e os membros do ciclo e suas casas saem do mercado. O algoritmo termina quando todos os agentes receberam uma casa.
 
-## Derivation
+## Dedução
 
-At each round the directed graph on remaining agents and houses gives every node out-degree one, where an agent points to a house and a house points to its owner. A finite functional graph contains a directed cycle: start at any node and follow pointers; because the node set is finite some node repeats, and the repeated segment is a cycle. Every cycle alternates agents and houses, so executing it assigns distinct houses to the agents in the cycle and removes equal numbers of agents and houses. Thus if $n$ agents are present initially and the first cycle has length $k$, the next round has $n-k$ agents. Counting assignments and ordered lists uses the multiplication principle: the first position has $m$ choices, the second $m-1$ and so on for $k$ positions, giving $P(m,k)$.
+Em cada rodada, o grafo direcionado sobre os agentes e casas remanescentes dá a cada nó grau de saída um, em que um agente aponta para uma casa e uma casa aponta para seu proprietário. Um grafo funcional finito contém um ciclo direcionado: comece em qualquer nó e siga os ponteiros; como o conjunto de nós é finito, algum nó se repete, e o segmento repetido é um ciclo. Todo ciclo alterna agentes e casas, então executá-lo atribui casas distintas aos agentes do ciclo e remove números iguais de agentes e casas. Assim, se $n$ agentes estão presentes inicialmente e o primeiro ciclo tem comprimento $k$, a próxima rodada tem $n-k$ agentes. A contagem de atribuições e listas ordenadas usa o princípio multiplicativo: a primeira posição tem $m$ escolhas, a segunda $m-1$ e assim por diante para $k$ posições, dando $P(m,k)$.
 
-## Worked example
+## Exemplo resolvido
 
-Three agents 1,2,3 own houses $A,B,C$ respectively with preferences $1:B\succ A\succ C$, $2:C\succ B\succ A$ and $3:A\succ C\succ B$. Agent 1 points to $B$, which points to its owner 2; agent 2 points to $C$, which points to owner 3; agent 3 points to $A$, which points to owner 1. All three form one cycle $1\to B\to2\to C\to3\to A\to1$, so the cycle is executed immediately: agent 1 gets $B$, agent 2 gets $C$ and agent 3 gets $A$. After removing the cycle of length 3, $3-3=0$ agents remain. The market has $3!=6$ possible assignments and no later rounds.
+Três agentes 1, 2, 3 possuem as casas $A, B, C$, respectivamente, com preferências $1:B\succ A\succ C$, $2:C\succ B\succ A$ e $3:A\succ C\succ B$. O agente 1 aponta para $B$, que aponta para seu proprietário 2; o agente 2 aponta para $C$, que aponta para o proprietário 3; o agente 3 aponta para $A$, que aponta para o proprietário 1. Todos os três formam um único ciclo $1\to B\to2\to C\to3\to A\to1$, então o ciclo é executado imediatamente: o agente 1 recebe $B$, o agente 2 recebe $C$ e o agente 3 recebe $A$. Após remover o ciclo de comprimento 3, restam $3-3=0$ agentes. O mercado tem $3!=6$ atribuições possíveis e nenhuma rodada posterior.
 
-## Counterexample
+## Contraexemplo
 
-TTC is not the same as serial dictatorship and can fail to be Pareto efficient if agents are prevented from trading cycles. Suppose agents are assigned by a fixed order where the first agent picks its favorite house and later agents choose from remaining houses. That serial rule may leave a cycle of mutually beneficial swaps unexploited, whereas TTC executes all cycles simultaneously. Also TTC requires strict preferences; with indifference the top choice need not be unique and the cycle construction requires a tie-breaking rule.
+O TTC não é o mesmo que a ditadura serial e pode falhar em ser Pareto eficiente se os agentes forem impedidos de trocar ciclos. Suponha que os agentes sejam designados por uma ordem fixa em que o primeiro agente escolhe sua casa favorita e os agentes posteriores escolhem entre as casas restantes. Essa regra serial pode deixar um ciclo de trocas mutuamente benéficas não explorado, enquanto o TTC executa todos os ciclos simultaneamente. Além disso, o TTC exige preferências estritas; com indiferença, a escolha principal não precisa ser única e a construção do ciclo requer uma regra de desempate.
 
-### Common mistake
+### Erro comum
 
-Students sometimes remove only one agent from a cycle or forget to update house ownership after cycles are removed. Every agent and house in every cycle is removed simultaneously, and the remaining houses keep their remaining owners for the next round.
+Os estudantes às vezes removem apenas um agente de um ciclo ou esquecem de atualizar a propriedade das casas após os ciclos serem removidos. Todo agente e casa em cada ciclo é removido simultaneamente, e as casas remanescentes mantêm seus proprietários remanescentes para a próxima rodada.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Two-sided matching and Gale-Shapley deferred acceptance.
+Esta aula se baseia em Emparelhamento bilateral e aceitação diferida de Gale-Shapley.

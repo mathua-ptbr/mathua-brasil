@@ -1,45 +1,45 @@
-# Bayesian games and private types
+# Jogos bayesianos e tipos privados
 
-Bayesian games model strategic situations in which players have private information about their own types or payoffs. Each player knows its own type and holds a common prior over all players' types. Strategies are functions from types to actions, and expected payoffs average over the conditional distribution of other players' types. This framework is the foundation for auctions, signaling, screening and reputation models.
+Jogos bayesianos modelam situações estratégicas nas quais os jogadores têm informação privada sobre seus próprios tipos ou pagamentos. Cada jogador conhece seu próprio tipo e mantém uma crença prévia comum sobre os tipos de todos os jogadores. As estratégias são funções dos tipos para as ações, e os pagamentos esperados são calculados pela média sobre a distribuição condicional dos tipos dos outros jogadores. Esse arcabouço é a base para modelos de leilões, sinalização, triagem e reputação.
 
-## Types, priors and expected payoffs
+## Tipos, crenças prévias e pagamentos esperados
 
-Let player $i$'s type $\theta_i$ be drawn from a finite set $\Theta_i$ with a common prior $p(\theta)$. When player $i$ has payoff $u_i(a,\theta)$, an action's expected payoff given a prior over a binary opponent type with probabilities $p$ and $1-p$ is
+Seja o tipo $\theta_i$ do jogador $i$ sorteado de um conjunto finito $\Theta_i$ com uma crença prévia comum $p(\theta)$. Quando o jogador $i$ tem pagamento $u_i(a,\theta)$, o pagamento esperado de uma ação dada uma crença prévia sobre o tipo binário do oponente com probabilidades $p$ e $1-p$ é
 $$E[u]=\sum_\theta p(\theta)u(a,\theta).$$
-For example if the high type occurs with probability 60 percent and an action pays 50 against high and 20 against low, expected payoff is $0.6(50)+0.4(20)=38$. Players condition on their own type when choosing actions.
+Por exemplo, se o tipo alto ocorre com probabilidade de 60 por cento e uma ação paga 50 contra o tipo alto e 20 contra o tipo baixo, o pagamento esperado é $0,6(50)+0,4(20)=38$. Os jogadores condicionam ao seu próprio tipo ao escolher ações.
 
-## Pure strategies of type-contingent plans
+## Estratégias puras de planos contingentes ao tipo
 
-In a Bayesian game player $i$'s pure strategy maps every possible type $\theta_i\in\Theta_i$ to an action. If player $i$ has $t_i$ types and $a_i$ actions per type, the number of pure strategies is $a_i^{t_i}$. In a two-player game the number of pure strategy profiles is $a_1^{t_1}a_2^{t_2}$. For example if player 1 has 2 types and 3 actions while player 2 has 1 type and 4 actions, there are $3^2\cdot4^1=36$ pure profiles. The type-contingent plan must specify an action even for types that may not realize.
+Em um jogo bayesiano, a estratégia pura do jogador $i$ associa cada tipo possível $\theta_i\in\Theta_i$ a uma ação. Se o jogador $i$ tem $t_i$ tipos e $a_i$ ações por tipo, o número de estratégias puras é $a_i^{t_i}$. Em um jogo de dois jogadores, o número de perfis de estratégias puras é $a_1^{t_1}a_2^{t_2}$. Por exemplo, se o jogador 1 tem 2 tipos e 3 ações, enquanto o jogador 2 tem 1 tipo e 4 ações, há $3^2\cdot4^1=36$ perfis puros. O plano contingente ao tipo deve especificar uma ação mesmo para tipos que podem não se realizar.
 
-## Ex ante and interim expected payoffs
+## Pagamentos esperados ex ante e interinos
 
-An interim payoff is computed conditional on a player's own type, while an ex ante payoff averages interim payoffs over the prior distribution of types. If an action pays $u_t$ on type $t$ and there are $n$ equally likely types, the ex ante payoff is
+Um pagamento interino é calculado condicionalmente ao próprio tipo do jogador, enquanto um pagamento ex ante calcula a média dos pagamentos interinos sobre a distribuição prévia dos tipos. Se uma ação paga $u_t$ no tipo $t$ e há $n$ tipos igualmente prováveis, o pagamento ex ante é
 $$\frac{1}{n}\sum_{t=1}^n u_t.$$
-For example with $n=4$ equally likely types and payoffs 20,26,32,38, the average is $(20+26+32+38)/4=29$. When payoffs form an arithmetic progression with first term $a$ and common difference $b$, the average is $a+b(n-1)/2$.
+Por exemplo, com $n=4$ tipos igualmente prováveis e pagamentos 20, 26, 32, 38, a média é $(20+26+32+38)/4=29$. Quando os pagamentos formam uma progressão aritmética com primeiro termo $a$ e razão $b$, a média é $a+b(n-1)/2$.
 
-## Definition
+## Definição
 
-A finite Bayesian game is a tuple $G=(N,(\Theta_i)_{i\in N},p,(A_i)_{i\in N},(u_i)_{i\in N})$ where $\Theta_i$ is player $i$'s finite type set, $A_i$ is player $i$'s finite action set, $p\in\Delta(\prod_i\Theta_i)$ is a common prior and $u_i\colon\prod_i A_i\times\prod_i\Theta_i\to\mathbb{R}$ is player $i$'s payoff. A pure strategy of player $i$ is a function $s_i\colon\Theta_i\to A_i$. Player $i$'s interim expected payoff from strategy profile $s$ given type $\theta_i$ is $E_{\theta_{-i}\mid\theta_i}[u_i(s_i(\theta_i),s_{-i}(\theta_{-i}),\theta)]$.
+Um jogo bayesiano finito é uma tupla $G=(N,(\Theta_i)_{i\in N},p,(A_i)_{i\in N},(u_i)_{i\in N})$ em que $\Theta_i$ é o conjunto finito de tipos do jogador $i$, $A_i$ é o conjunto finito de ações do jogador $i$, $p\in\Delta(\prod_i\Theta_i)$ é uma crença prévia comum e $u_i\colon\prod_i A_i\times\prod_i\Theta_i\to\mathbb{R}$ é o pagamento do jogador $i$. Uma estratégia pura do jogador $i$ é uma função $s_i\colon\Theta_i\to A_i$. O pagamento esperado interino do jogador $i$ a partir do perfil de estratégias $s$, dado o tipo $\theta_i$, é $E_{\theta_{-i}\mid\theta_i}[u_i(s_i(\theta_i),s_{-i}(\theta_{-i}),\theta)]$.
 
-## Derivation
+## Dedução
 
-Bayes' rule gives the conditional distribution of opponents' types given player $i$'s own type:
+A regra de Bayes fornece a distribuição condicional dos tipos dos oponentes dado o próprio tipo do jogador $i$:
 $$p(\theta_{-i}\mid\theta_i)=\frac{p(\theta_i,\theta_{-i})}{p(\theta_i)}$$
-whenever $p(\theta_i)>0$. Player $i$ evaluates an action by summing payoffs over opponent types with these conditional probabilities. Ex ante expected payoff is then obtained by averaging the interim payoffs over player $i$'s marginal type distribution $p(\theta_i)$. Since strategies map types to actions, counting pure plans multiplies the number of actions independently for each of the $t_i$ types, giving $a_i^{t_i}$.
+sempre que $p(\theta_i)>0$. O jogador $i$ avalia uma ação somando os pagamentos sobre os tipos dos oponentes com essas probabilidades condicionais. O pagamento esperado ex ante é então obtido calculando a média dos pagamentos interinos sobre a distribuição marginal de tipos do jogador $i$, $p(\theta_i)$. Como as estratégias associam tipos a ações, a contagem de planos puros multiplica o número de ações de forma independente para cada um dos $t_i$ tipos, resultando em $a_i^{t_i}$.
 
-## Worked example
+## Exemplo resolvido
 
-A seller faces a buyer whose willingness to pay is 100 with probability 40 percent and 40 with probability 60 percent. If the seller posts price 80, it sells to the high type only, earning $(0.4)(80)+0.6(0)=32$. Posting price 40 sells to both types and earns 40. Thus price 40 gives higher expected revenue even though price 80 extracts more from one type. If the buyer instead chooses whether to inspect the good before buying, a type-contingent strategy specifies one action for the high type and one for the low type, automatically producing $2^2=4$ plans when there are two actions and two types.
+Um vendedor enfrenta um comprador cuja disposição a pagar é 100 com probabilidade de 40 por cento e 40 com probabilidade de 60 por cento. Se o vendedor anuncia o preço 80, vende apenas para o tipo alto, obtendo $(0,4)(80)+0,6(0)=32$. Anunciar o preço 40 vende para ambos os tipos e rende 40. Assim, o preço 40 gera receita esperada maior, embora o preço 80 extraia mais de um tipo. Se, em vez disso, o comprador escolhe se inspeciona o bem antes de comprar, uma estratégia contingente ao tipo especifica uma ação para o tipo alto e uma para o tipo baixo, produzindo automaticamente $2^2=4$ planos quando há duas ações e dois tipos.
 
-## Counterexample
+## Contraexemplo
 
-A strategy that ignores type information can fail to be optimal when types have different payoffs. Suppose an action pays 20 for the high type and 0 for the low type, while another pays 8 for both types. The first action is optimal for the high type because $20>8$, while the second is optimal for the low type because $8>0$. A single type-independent action cannot be a best response for both types simultaneously, which is why Bayesian strategies are type-contingent.
+Uma estratégia que ignora a informação de tipo pode deixar de ser ótima quando os tipos têm pagamentos diferentes. Suponha que uma ação pague 20 para o tipo alto e 0 para o tipo baixo, enquanto outra pague 8 para ambos os tipos. A primeira ação é ótima para o tipo alto porque $20>8$, enquanto a segunda é ótima para o tipo baixo porque $8>0$. Uma única ação independente do tipo não pode ser melhor resposta para ambos os tipos simultaneamente, e é por isso que as estratégias bayesianas são contingentes ao tipo.
 
-### Common mistake
+### Erro comum
 
-Students sometimes average over all types when computing a type's best response instead of conditioning on the player's own type. The interim problem conditions on $\theta_i$, while the ex ante problem averages over $\theta_i$; mixing these two calculations produces wrong best responses.
+Os estudantes às vezes calculam a média sobre todos os tipos ao determinar a melhor resposta de um tipo, em vez de condicionar ao próprio tipo do jogador. O problema interino condiciona a $\theta_i$, enquanto o problema ex ante calcula a média sobre $\theta_i$; misturar esses dois cálculos produz melhores respostas incorretas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Mixed strategies and expected payoffs and Bayes' theorem with priors. It provides the foundation for Bayesian Nash equilibrium.
+Esta aula se baseia em Estratégias mistas e pagamentos esperados e no teorema de Bayes com crenças prévias. Ela fornece a base para o equilíbrio de Nash bayesiano.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Interval representation",
-    "section": "Interval representation",
+    "label": "Representação intervalar",
+    "section": "Representação por intervalos",
     "subgoals": [
-      "Identify the data for interval representation",
-      "Apply the interval graphs relation",
-      "State the resulting integer for interval representation"
+      "Identificar os dados para a representação intervalar",
+      "Aplicar a relação dos grafos de intervalos",
+      "Indicar o número inteiro resultante para a representação intervalar"
     ]
   },
   {
-    "label": "Clique number",
-    "section": "Clique number",
+    "label": "Número de clique",
+    "section": "Número de clique",
     "subgoals": [
-      "Identify the data for clique number",
-      "Apply the interval graphs relation",
-      "State the resulting integer for clique number"
+      "Identificar os dados para o número de clique",
+      "Aplicar a relação dos grafos de intervalos",
+      "Indicar o número inteiro resultante para o número de clique"
     ]
   },
   {
-    "label": "Recognition",
-    "section": "Recognition",
+    "label": "Reconhecimento",
+    "section": "Reconhecimento",
     "subgoals": [
-      "Identify the data for recognition",
-      "Apply the interval graphs relation",
-      "State the resulting integer for recognition"
+      "Identificar os dados para o reconhecimento",
+      "Aplicar a relação dos grafos de intervalos",
+      "Indicar o número inteiro resultante para o reconhecimento"
     ]
   }
 ]

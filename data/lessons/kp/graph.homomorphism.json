@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maps that preserve edges",
-    "section": "Maps that preserve edges",
+    "label": "Aplicações que preservam arestas",
+    "section": "Aplicações que preservam arestas",
     "subgoals": [
-      "Map every edge to an edge",
-      "Allow non-injective maps",
-      "Do not require non-edge preservation"
+      "Levar cada aresta a uma aresta",
+      "Permitir aplicações não injetoras",
+      "Não exigir a preservação de não-arestas"
     ]
   },
   {
-    "label": "Worked: colorings as homomorphisms",
-    "section": "Worked: colorings as homomorphisms",
+    "label": "Resolvido: colorações como homomorfismos",
+    "section": "Resolvido: colorações como homomorfismos",
     "subgoals": [
-      "Assign k colors",
-      "Treat colors as vertices of K_k",
-      "Send every edge to an edge of K_k"
+      "Atribuir k cores",
+      "Tratar as cores como vértices de K_k",
+      "Levar cada aresta a uma aresta de K_k"
     ]
   },
   {
-    "label": "Isomorphism as the bijective case",
-    "section": "Isomorphism as the bijective case",
+    "label": "Isomorfismo como o caso bijetor",
+    "section": "Isomorfismo como o caso bijetor",
     "subgoals": [
-      "Require bijection",
-      "Require a homomorphism inverse",
-      "Read a clique as a map from K_r"
+      "Exigir bijeção",
+      "Exigir um homomorfismo inverso",
+      "Ler um clique como uma aplicação a partir de K_r"
     ]
   }
 ]

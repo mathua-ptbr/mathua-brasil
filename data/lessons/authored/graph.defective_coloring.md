@@ -1,21 +1,21 @@
-# Defective coloring
+# Coloração defeituosa
 
-Defective colouring allows a bounded number of same-colour neighbours instead of forbidding them.
+A coloração defeituosa permite um número limitado de vizinhos da mesma cor em vez de proibi-los.
 
-## The definition
+## A definição
 
-A \((k,d)\)-colouring uses \(k\) colours and gives every vertex at most \(d\) neighbours of its own colour. Ordinary colouring is the case \(d=0\).
+Uma coloração \((k,d)\) usa \(k\) cores e dá a cada vértice no máximo \(d\) vizinhos de sua própria cor. A coloração comum é o caso \(d=0\).
 
-## The degree bound
+## O limite de grau
 
-A graph of maximum degree \(\Delta\) always has a \((k,d)\)-colouring when \(k(d+1)\ge\Delta+1\). Greedily colouring in decreasing degree order keeps at most \(d\) same-colour neighbours.
+Um grafo de grau máximo \(\Delta\) sempre tem uma coloração \((k,d)\) quando \(k(d+1)\ge\Delta+1\). Colorir de forma gulosa em ordem decrescente de grau mantém no máximo \(d\) vizinhos da mesma cor.
 
-## Edge counts
+## Contagem de arestas
 
-In a \((k,d)\)-colouring, each colour class induces a graph of maximum degree \(d\), so it has at most \(nd/2\) edges. Summing over classes bounds the total edges that can stay within colour classes.
+Em uma coloração \((k,d)\), cada classe de cor induz um grafo de grau máximo \(d\), logo tem no máximo \(nd/2\) arestas. Somando sobre as classes, obtém-se um limite para o total de arestas que podem permanecer dentro das classes de cor.
 
-To check your understanding, allow \(d\) same-colour neighbours, order by degree and bound one colour class.
+Para verificar seu entendimento, permita \(d\) vizinhos da mesma cor, ordene por grau e limite uma classe de cor.
 
-Tolerating a few monochromatic edges buys a large reduction in the number of colours.
+Tolerar algumas arestas monocromáticas proporciona uma grande redução no número de cores.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

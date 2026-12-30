@@ -1,53 +1,53 @@
-# Coriolis deflection and Foucault motion
+# Desvio de Coriolis e movimento de Foucault
 
-Hurricanes spin counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere, long-range artillery shells drift systematically sideways and Leon Foucault's 1851 Paris pendulum steadily rotated its swing plane beneath the dome of the Pantheon—providing the first direct laboratory proof of Earth's rotation without looking at the sky. Every one of these planetary-scale phenomena stems from the horizontal and vertical projections of the Coriolis force on a rotating sphere.
+Os furacões giram no sentido anti-horário no Hemisfério Norte e no sentido horário no Hemisfério Sul, os projéteis de artilharia de longo alcance derivam sistematicamente para o lado e o pêndulo de Paris de Léon Foucault, em 1851, girava continuamente seu plano de oscilação sob a cúpula do Panteão — fornecendo a primeira prova laboratorial direta da rotação da Terra sem olhar para o céu. Cada um desses fenômenos em escala planetária decorre das projeções horizontal e vertical da força de Coriolis sobre uma esfera em rotação.
 
-## Definition
+## Definição
 
-On a spherical planet rotating eastward at angular speed $\Omega > 0$ ($\text{rad/s}$; for Earth $\Omega \approx 7.292 \times 10^{-5}\text{ rad/s}$) at geographic latitude $\lambda \in [-\pi/2, \pi/2]$ (positive north, negative south), set local Cartesian axes: $+x$ east, $+y$ north and $+z$ vertically upward. In these coordinates,
+Em um planeta esférico que gira para o leste com velocidade angular $\Omega > 0$ ($\text{rad/s}$; para a Terra, $\Omega \approx 7{,}292 \times 10^{-5}\text{ rad/s}$) na latitude geográfica $\lambda \in [-\pi/2, \pi/2]$ (positiva ao norte, negativa ao sul), defina eixos cartesianos locais: $+x$ para o leste, $+y$ para o norte e $+z$ verticalmente para cima. Nessas coordenadas,
 $$\boldsymbol{\Omega} = (0, \Omega\cos\lambda, \Omega\sin\lambda).$$
-The Coriolis parameter is $f = 2\Omega\sin\lambda$ ($\text{s}^{-1}$, dimension $[T]^{-1}$). For horizontal motion $\mathbf{v}' = (v_E, v_N, 0)$ ($\text{m/s}$), the horizontal Coriolis acceleration components are $a_{\text{Cor},E} = f v_N$ and $a_{\text{Cor},N} = -f v_E$, which always deflect motion to the right in the Northern Hemisphere ($\lambda > 0$) and to the left in the Southern Hemisphere ($\lambda < 0$).
+O parâmetro de Coriolis é $f = 2\Omega\sin\lambda$ ($\text{s}^{-1}$, dimensão $[T]^{-1}$). Para o movimento horizontal $\mathbf{v}' = (v_E, v_N, 0)$ ($\text{m/s}$), as componentes horizontais da aceleração de Coriolis são $a_{\text{Cor},E} = f v_N$ e $a_{\text{Cor},N} = -f v_E$, que sempre desviam o movimento para a direita no Hemisfério Norte ($\lambda > 0$) e para a esquerda no Hemisfério Sul ($\lambda < 0$).
 
-## Horizontal Coriolis deflection and Rossby scale
+## Desvio horizontal de Coriolis e escala de Rossby
 
-A projectile launched horizontally at speed $v_0$ over a short flight time $t$ (or distance $d = v_0 t$) experiences an almost constant sideways acceleration $a_\perp = 2\Omega v_0\sin\lambda$, producing a lateral deflection
+Um projétil lançado horizontalmente com velocidade $v_0$ durante um curto tempo de voo $t$ (ou distância $d = v_0 t$) sofre uma aceleração lateral quase constante $a_\perp = 2\Omega v_0\sin\lambda$, produzindo um desvio lateral
 $$\Delta s = \frac{1}{2}a_\perp t^2 = \Omega v_0 t^2 \sin\lambda = \frac{\Omega d^2\sin\lambda}{v_0}.$$
-In ocean and atmosphere dynamics, the dimensionless Rossby number $\text{Ro} = U/(f L)$ compares inertial to Coriolis terms; when $\text{Ro} \ll 1$, pressure gradients balance Coriolis force in geostrophic flow.
+Na dinâmica dos oceanos e da atmosfera, o número de Rossby adimensional $\text{Ro} = U/(f L)$ compara os termos inerciais aos de Coriolis; quando $\text{Ro} \ll 1$, os gradientes de pressão equilibram a força de Coriolis no escoamento geostrófico.
 
-## Eastward deflection of a freely falling body
+## Desvio para o leste de um corpo em queda livre
 
-Drop a stone from rest at height $h$ ($\text{m}$) above Earth's surface (neglecting air drag). As it falls downward ($v_z \approx -gt$), the northward component $\Omega_y = \Omega\cos\lambda$ creates an eastward Coriolis acceleration $a_x = 2\Omega\cos\lambda\,(gt)$. Integrating twice over fall time $t = \sqrt{2h/g}$ yields the famous eastward deflection:
+Solte uma pedra a partir do repouso a uma altura $h$ ($\text{m}$) acima da superfície da Terra (desprezando a resistência do ar). Ao cair para baixo ($v_z \approx -gt$), a componente para o norte $\Omega_y = \Omega\cos\lambda$ cria uma aceleração de Coriolis para o leste $a_x = 2\Omega\cos\lambda\,(gt)$. Integrando duas vezes ao longo do tempo de queda $t = \sqrt{2h/g}$, obtém-se o famoso desvio para o leste:
 $$\Delta x_{\text{east}} = \frac{1}{3}\Omega g t^3 \cos\lambda = \frac{1}{3}\Omega\cos\lambda\sqrt{\frac{8h^3}{g}}.$$
 
-## Foucault pendulum precession rate
+## Taxa de precessão do pêndulo de Foucault
 
-For a long pendulum of length $\ell$ oscillating with small horizontal amplitude at latitude $\lambda$, the vertical component $\Omega_z = \Omega\sin\lambda$ slowly rotates the plane of oscillation clockwise in the Northern Hemisphere at angular speed
+Para um pêndulo longo de comprimento $\ell$ oscilando com pequena amplitude horizontal na latitude $\lambda$, a componente vertical $\Omega_z = \Omega\sin\lambda$ gira lentamente o plano de oscilação no sentido horário no Hemisfério Norte com velocidade angular
 $$\omega_F = \Omega\sin\lambda, \qquad T_F = \frac{2\pi}{|\Omega\sin\lambda|} = \frac{T_{\text{sidereal}}}{|\sin\lambda|}.$$
 
-## Derivation
+## Dedução
 
-Write the horizontal small-angle equations of motion for a Foucault pendulum of natural frequency $\omega_0 = \sqrt{g/\ell} \gg \Omega$:
+Escreva as equações de movimento horizontais de pequeno ângulo para um pêndulo de Foucault de frequência natural $\omega_0 = \sqrt{g/\ell} \gg \Omega$:
 $$\ddot{x} - 2\Omega_z\dot{y} + \omega_0^2 x = 0, \qquad \ddot{y} + 2\Omega_z\dot{x} + \omega_0^2 y = 0,$$
-where $\Omega_z = \Omega\sin\lambda$. Combine into the complex coordinate $u = x + i y$:
+onde $\Omega_z = \Omega\sin\lambda$. Combine na coordenada complexa $u = x + i y$:
 $$\ddot{u} + 2i\Omega_z\dot{u} + \omega_0^2 u = 0.$$
-Substituting $u(t) = w(t)e^{-i\Omega_z t}$ removes the first-derivative term and yields $\ddot{w} + (\omega_0^2 + \Omega_z^2)w = 0$. Since $\Omega_z \ll \omega_0$, $w(t)$ traces a straight oscillation in the rotating frame while the factor $e^{-i\Omega_z t}$ rotates the swing plane clockwise at rate $\omega_F = \Omega\sin\lambda$.
+Substituindo $u(t) = w(t)e^{-i\Omega_z t}$, elimina-se o termo de primeira derivada e obtém-se $\ddot{w} + (\omega_0^2 + \Omega_z^2)w = 0$. Como $\Omega_z \ll \omega_0$, $w(t)$ descreve uma oscilação retilínea no referencial em rotação, enquanto o fator $e^{-i\Omega_z t}$ gira o plano de oscilação no sentido horário à taxa $\omega_F = \Omega\sin\lambda$.
 
-## Worked example
+## Exemplo resolvido
 
-A planet rotates with angular speed $\Omega = 1.0 \times 10^{-4}\text{ rad/s}$ and gravity $g = 10\text{ m/s}^2$. At latitude $\lambda = 30^\circ$ ($\sin 30^\circ = 0.5$, $\cos 30^\circ \approx 0.866$), find: (1) the horizontal Coriolis acceleration on a wind blowing north at $v_N = 20\text{ m/s}$; (2) the Foucault precession angular speed $\omega_F$; and (3) the eastward deflection of a ball dropped for $t = 6\text{ s}$ at the equator ($\lambda = 0^\circ$).
+Um planeta gira com velocidade angular $\Omega = 1{,}0 \times 10^{-4}\text{ rad/s}$ e gravidade $g = 10\text{ m/s}^2$. Na latitude $\lambda = 30^\circ$ ($\sin 30^\circ = 0{,}5$, $\cos 30^\circ \approx 0{,}866$), determine: (1) a aceleração horizontal de Coriolis sobre um vento que sopra para o norte a $v_N = 20\text{ m/s}$; (2) a velocidade angular de precessão de Foucault $\omega_F$; e (3) o desvio para o leste de uma bola solta por $t = 6\text{ s}$ no equador ($\lambda = 0^\circ$).
 
-First, $f = 2\Omega\sin 30^\circ = 2(10^{-4})(0.5) = 1.0 \times 10^{-4}\text{ s}^{-1}$, so $a_{\text{Cor},E} = f v_N = (10^{-4}\text{ s}^{-1})(20\text{ m/s}) = 2.0 \times 10^{-3}\text{ m/s}^2$ eastward. Second, $\omega_F = \Omega\sin 30^\circ = 5.0 \times 10^{-5}\text{ rad/s}$. Third, at the equator ($\cos 0^\circ = 1$),
-$$\Delta x_{\text{east}} = \frac{1}{3}(10^{-4})(10)(6)^3 = \frac{1}{3}(10^{-3})(216) = 0.072\text{ m} = 7.2\text{ cm}.$$
-Dimensional check: $(\text{s}^{-1})(\text{m/s}^2)(\text{s}^3) = \text{m}$.
+Primeiro, $f = 2\Omega\sin 30^\circ = 2(10^{-4})(0{,}5) = 1{,}0 \times 10^{-4}\text{ s}^{-1}$, logo $a_{\text{Cor},E} = f v_N = (10^{-4}\text{ s}^{-1})(20\text{ m/s}) = 2{,}0 \times 10^{-3}\text{ m/s}^2$ para o leste. Segundo, $\omega_F = \Omega\sin 30^\circ = 5{,}0 \times 10^{-5}\text{ rad/s}$. Terceiro, no equador ($\cos 0^\circ = 1$),
+$$\Delta x_{\text{east}} = \frac{1}{3}(10^{-4})(10)(6)^3 = \frac{1}{3}(10^{-3})(216) = 0{,}072\text{ m} = 7{,}2\text{ cm}.$$
+Verificação dimensional: $(\text{s}^{-1})(\text{m/s}^2)(\text{s}^3) = \text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-At the equator ($\lambda = 0^\circ$), $\sin\lambda = 0$, so horizontal Coriolis deflection and Foucault precession vanish ($T_F \to \infty$), whereas the eastward drop deflection peaks ($\cos 0^\circ = 1$). At the poles ($\lambda = \pm 90^\circ$), Foucault precession reaches the full planetary rotation rate ($T_F = T_{\text{sidereal}} \approx 23.93\text{ h}$) while eastward drop deflection vanishes. The first-order formulas neglect $O(\Omega^2)$ corrections, air drag and elliptical pendulum-bob drift.
+No equador ($\lambda = 0^\circ$), $\sin\lambda = 0$, de modo que o desvio horizontal de Coriolis e a precessão de Foucault se anulam ($T_F \to \infty$), enquanto o desvio para o leste na queda atinge seu máximo ($\cos 0^\circ = 1$). Nos polos ($\lambda = \pm 90^\circ$), a precessão de Foucault atinge a taxa de rotação planetária completa ($T_F = T_{\text{sidereal}} \approx 23{,}93\text{ h}$), enquanto o desvio para o leste na queda se anula. As fórmulas de primeira ordem desprezam correções de $O(\Omega^2)$, a resistência do ar e a deriva elíptica do corpo do pêndulo.
 
-### Common mistake
+### Erro comum
 
-Students frequently claim that household sink drains spin opposite ways across the equator because of the Coriolis force. For a $0.3\text{ m}$ basin with $v \sim 0.3\text{ m/s}$, the Rossby number $\text{Ro} = v/(fL) \sim 10^4 \gg 1$: initial swirl and basin geometry overwhelm Earth's Coriolis effect by four orders of magnitude.
+Os estudantes frequentemente afirmam que os ralos domésticos giram em sentidos opostos ao longo do equador por causa da força de Coriolis. Para uma bacia de $0{,}3\text{ m}$ com $v \sim 0{,}3\text{ m/s}$, o número de Rossby $\text{Ro} = v/(fL) \sim 10^4 \gg 1$: o redemoinho inicial e a geometria da bacia superam o efeito de Coriolis da Terra em quatro ordens de magnitude.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Rotating reference frames and fictitious forces. It connects to Simple harmonic oscillator dynamics and geophysical fluid dynamics.
+Esta aula baseia-se em Referenciais em rotação e forças fictícias. Ela se conecta à dinâmica do oscilador harmônico simples e à dinâmica dos fluidos geofísicos.

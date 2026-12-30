@@ -1,54 +1,54 @@
-# Parity, charge conjugation and time-reversal symmetries
+# Simetrias de paridade, conjugação de carga e reversão temporal
 
-Beyond continuous Poincare transformations, relativistic physics admits three fundamental discrete symmetries: spatial inversion **parity** $\mathcal{P}$ ($\mathbf{x} \mapsto -\mathbf{x}$), particle-antiparticle exchange **charge conjugation** $\mathcal{C}$ and motion reversal **time reversal** $\mathcal{T}$ ($t \mapsto -t$). While the weak interaction famously violates $\mathcal{P}$, $\mathcal{C}$ and even their product $\mathcal{CP}$, the **CPT theorem** proves that every local, Lorentz-invariant, Hermitian quantum field theory is strictly invariant under the combined antiunitary symmetry $\Theta = \mathcal{C}\mathcal{P}\mathcal{T}$, forcing exact equality of masses and lifetimes between particles and antiparticles.
+Além das transformações contínuas de Poincaré, a física relativística admite três simetrias discretas fundamentais: a inversão espacial **paridade** $\mathcal{P}$ ($\mathbf{x} \mapsto -\mathbf{x}$), a troca partícula-antipartícula **conjugação de carga** $\mathcal{C}$ e a reversão do movimento **reversão temporal** $\mathcal{T}$ ($t \mapsto -t$). Embora a interação fraca viole notoriamente $\mathcal{P}$, $\mathcal{C}$ e até mesmo o produto $\mathcal{CP}$, o **teorema CPT** prova que toda teoria quântica de campos local, Lorentz-invariante e hermitiana é estritamente invariante sob a simetria antiunitária combinada $\Theta = \mathcal{C}\mathcal{P}\mathcal{T}$, forçando a igualdade exata de massas e tempos de vida entre partículas e antipartículas.
 
-## Discrete operators on Dirac spinors and bilinears
+## Operadores discretos sobre espinores de Dirac e bilineares
 
-In the Dirac representation (with metric $\eta = \operatorname{diag}(+1, -1, -1, -1)$), parity acts unitarily on the Dirac field as $\mathcal{P}\psi(t, \mathbf{x})\mathcal{P}^{-1} = \eta_P \gamma^0 \psi(t, -\mathbf{x})$ ($|\eta_P| = 1$). Because $\gamma^0 \gamma_5 \gamma^0 = -\gamma_5$, parity swaps left- and right-handed Weyl spinors ($\psi_L \leftrightarrow \psi_R$) and multiplies Dirac bilinears by definite intrinsic parities: scalar $\bar{\psi}\psi$ ($+1$), pseudoscalar $i\bar{\psi}\gamma_5\psi$ ($-1$), vector $\bar{\psi}\gamma^\mu\psi$ ($+1$ for $\mu=0$, $-1$ for spatial $\mu=i$) and axial vector $\bar{\psi}\gamma^\mu\gamma_5\psi$ ($-1$ for $\mu=0$, $+1$ for $\mu=i$). Notably, an antifermion carries the **opposite** intrinsic parity to its fermion ($\eta_{\bar{f}} = -\eta_f$), so a fermion-antifermion pair with orbital angular momentum $L$ has total parity $P = (-1)^{L+1}$!
+Na representação de Dirac (com métrica $\eta = \operatorname{diag}(+1, -1, -1, -1)$), a paridade atua unitariamente sobre o campo de Dirac como $\mathcal{P}\psi(t, \mathbf{x})\mathcal{P}^{-1} = \eta_P \gamma^0 \psi(t, -\mathbf{x})$ ($|\eta_P| = 1$). Como $\gamma^0 \gamma_5 \gamma^0 = -\gamma_5$, a paridade troca os espinores de Weyl canhotos e destros ($\psi_L \leftrightarrow \psi_R$) e multiplica os bilineares de Dirac por paridades intrínsecas definidas: escalar $\bar{\psi}\psi$ ($+1$), pseudoescalar $i\bar{\psi}\gamma_5\psi$ ($-1$), vetor $\bar{\psi}\gamma^\mu\psi$ ($+1$ para $\mu=0$, $-1$ para $\mu=i$ espacial) e vetor axial $\bar{\psi}\gamma^\mu\gamma_5\psi$ ($-1$ para $\mu=0$, $+1$ para $\mu=i$). Notavelmente, um antiférmion carrega a paridade intrínseca **oposta** à do seu férmion ($\eta_{\bar{f}} = -\eta_f$), de modo que um par férmion-antiférmion com momento angular orbital $L$ tem paridade total $P = (-1)^{L+1}$!
 
-## Charge conjugation and antiunitary time reversal
+## Conjugação de carga e reversão temporal antiunitária
 
-Charge conjugation $\mathcal{C}$ is a unitary operator on Fock space swapping particles and antiparticles while reversing electric charge $Q \mapsto -Q$; on the classical Dirac spinor it acts as $\psi^c = C\bar{\psi}^T$ where $C\gamma^\mu C^{-1} = -(\gamma^\mu)^T$ (in the Dirac basis, $C = i\gamma^2\gamma^0$). A **Majorana fermion** satisfies the self-conjugate condition $\psi^c = \psi$. By contrast, Wigner's theorem forces time reversal $\mathcal{T}$ to be **antiunitary**: $\mathcal{T} i \mathcal{T}^{-1} = -i$, flipping momentum $\mathbf{p} \mapsto -\mathbf{p}$ and spin $\mathbf{J} \mapsto -\mathbf{J}$ while preserving position $\mathbf{x}$ and energy $H$.
+A conjugação de carga $\mathcal{C}$ é um operador unitário no espaço de Fock que troca partículas e antipartículas enquanto inverte a carga elétrica $Q \mapsto -Q$; sobre o espinor de Dirac clássico ela atua como $\psi^c = C\bar{\psi}^T$, onde $C\gamma^\mu C^{-1} = -(\gamma^\mu)^T$ (na base de Dirac, $C = i\gamma^2\gamma^0$). Um **férmion de Majorana** satisfaz a condição autoconjugada $\psi^c = \psi$. Em contraste, o teorema de Wigner força a reversão temporal $\mathcal{T}$ a ser **antiunitária**: $\mathcal{T} i \mathcal{T}^{-1} = -i$, invertendo o momento $\mathbf{p} \mapsto -\mathbf{p}$ e o spin $\mathbf{J} \mapsto -\mathbf{J}$ enquanto preserva a posição $\mathbf{x}$ e a energia $H$.
 
-## Kramers degeneracy and the CPT theorem
+## Degenerescência de Kramers e o teorema CPT
 
-For any spin-$s$ system, applying time reversal twice yields $\mathcal{T}^2 = (-1)^{2s} I$: $\mathcal{T}^2 = +I$ for integer spin (bosons) and $\mathcal{T}^2 = -I$ for half-integer spin (fermions). Whenever $\mathcal{T}^2 = -I$ and $[H, \mathcal{T}] = 0$, **Kramers' theorem** guarantees that every energy level is at least doubly degenerate! Combining all three symmetries gives the antiunitary operator $\Theta = \mathcal{C}\mathcal{P}\mathcal{T}$, which reverses all four spacetime coordinates $x^\mu \mapsto -x^\mu$ — a transformation smoothly reachable by complexified Lorentz transformations in $\mathrm{SO}(4, \mathbb{C})$ — guaranteeing exact $\mathcal{CPT}$ symmetry for every local Lorentz-invariant QFT.
+Para qualquer sistema de spin $s$, aplicar a reversão temporal duas vezes resulta em $\mathcal{T}^2 = (-1)^{2s} I$: $\mathcal{T}^2 = +I$ para spin inteiro (bósons) e $\mathcal{T}^2 = -I$ para spin semi-inteiro (férmions). Sempre que $\mathcal{T}^2 = -I$ e $[H, \mathcal{T}] = 0$, o **teorema de Kramers** garante que todo nível de energia é pelo menos duplamente degenerado! Combinando as três simetrias obtém-se o operador antiunitário $\Theta = \mathcal{C}\mathcal{P}\mathcal{T}$, que inverte todas as quatro coordenadas do espaço-tempo $x^\mu \mapsto -x^\mu$ — uma transformação alcançável suavemente por transformações de Lorentz complexificadas em $\mathrm{SO}(4, \mathbb{C})$ — garantindo simetria $\mathcal{CPT}$ exata para toda QFT local Lorentz-invariante.
 
-## Definition
+## Definição
 
-On a quantum Hilbert space $\mathcal{H}$ with Hamiltonian $H$, charge $Q$, position $\mathbf{X}$, momentum $\mathbf{P}$ and angular momentum $\mathbf{J}$:
-1. **Parity** $\mathcal{P}$ is unitary with $\mathcal{P}(\mathbf{X}, \mathbf{P}, \mathbf{J})\mathcal{P}^{-1} = (-\mathbf{X}, -\mathbf{P}, +\mathbf{J})$.
-2. **Charge conjugation** $\mathcal{C}$ is unitary with $\mathcal{C}Q\mathcal{C}^{-1} = -Q$ and leaves $(\mathbf{X}, \mathbf{P}, \mathbf{J})$ invariant.
-3. **Time reversal** $\mathcal{T}$ is antiunitary with $\mathcal{T}(\mathbf{X}, \mathbf{P}, \mathbf{J}, H)\mathcal{T}^{-1} = (+\mathbf{X}, -\mathbf{P}, -\mathbf{J}, +H)$ and $\mathcal{T}^2 = (-1)^{2s} I$ on spin-$s$ states.
+Em um espaço de Hilbert quântico $\mathcal{H}$ com hamiltoniano $H$, carga $Q$, posição $\mathbf{X}$, momento $\mathbf{P}$ e momento angular $\mathbf{J}$:
+1. **Paridade** $\mathcal{P}$ é unitária com $\mathcal{P}(\mathbf{X}, \mathbf{P}, \mathbf{J})\mathcal{P}^{-1} = (-\mathbf{X}, -\mathbf{P}, +\mathbf{J})$.
+2. **Conjugação de carga** $\mathcal{C}$ é unitária com $\mathcal{C}Q\mathcal{C}^{-1} = -Q$ e deixa $(\mathbf{X}, \mathbf{P}, \mathbf{J})$ invariantes.
+3. **Reversão temporal** $\mathcal{T}$ é antiunitária com $\mathcal{T}(\mathbf{X}, \mathbf{P}, \mathbf{J}, H)\mathcal{T}^{-1} = (+\mathbf{X}, -\mathbf{P}, -\mathbf{J}, +H)$ e $\mathcal{T}^2 = (-1)^{2s} I$ sobre estados de spin $s$.
 
-## Theorem
+## Teorema
 
-**Kramers Degeneracy Theorem.** Let $\mathcal{T}$ be an antiunitary time-reversal operator on $\mathcal{H}$ satisfying $\mathcal{T}^2 = -I$, and let $H$ be a self-adjoint Hamiltonian commuting with $\mathcal{T}$ ($H\mathcal{T} = \mathcal{T}H$). Then for every eigenstate $\psi$ of $H$ with eigenvalue $E$, the state $\mathcal{T}\psi$ is an eigenstate with the same energy $E$ that is strictly orthogonal to $\psi$: $\langle \psi, \mathcal{T}\psi \rangle = 0$. Consequently every eigenvalue of $H$ has **even** multiplicity.
+**Teorema da Degenerescência de Kramers.** Seja $\mathcal{T}$ um operador antiunitário de reversão temporal sobre $\mathcal{H}$ satisfazendo $\mathcal{T}^2 = -I$, e seja $H$ um hamiltoniano autoadjunto que comuta com $\mathcal{T}$ ($H\mathcal{T} = \mathcal{T}H$). Então, para todo autoestado $\psi$ de $H$ com autovalor $E$, o estado $\mathcal{T}\psi$ é um autoestado com a mesma energia $E$ que é estritamente ortogonal a $\psi$: $\langle \psi, \mathcal{T}\psi \rangle = 0$. Consequentemente, todo autovalor de $H$ tem multiplicidade **par**.
 
-## Proof
+## Demonstração
 
-Let $H\psi = E\psi$ with $\|\psi\| = 1$. Since $E \in \mathbb{R}$ and $H\mathcal{T} = \mathcal{T}H$, applying $\mathcal{T}$ yields
+Seja $H\psi = E\psi$ com $\|\psi\| = 1$. Como $E \in \mathbb{R}$ e $H\mathcal{T} = \mathcal{T}H$, aplicando $\mathcal{T}$ obtém-se
 $$H(\mathcal{T}\psi) = \mathcal{T}(H\psi) = \mathcal{T}(E\psi) = \bar{E}(\mathcal{T}\psi) = E(\mathcal{T}\psi),$$
-so $\mathcal{T}\psi$ lies in the same eigenspace $\mathcal{H}_E$ and has norm $\|\mathcal{T}\psi\| = \|\psi\| = 1$. To prove orthogonality, use the antiunitary identity $\langle \mathcal{T}\phi, \mathcal{T}\chi \rangle = \langle \chi, \phi \rangle$ with $\phi = \psi$ and $\chi = \mathcal{T}\psi$:
+logo $\mathcal{T}\psi$ está no mesmo autoespaço $\mathcal{H}_E$ e tem norma $\|\mathcal{T}\psi\| = \|\psi\| = 1$. Para provar a ortogonalidade, use a identidade antiunitária $\langle \mathcal{T}\phi, \mathcal{T}\chi \rangle = \langle \chi, \phi \rangle$ com $\phi = \psi$ e $\chi = \mathcal{T}\psi$:
 $$\langle \psi, \mathcal{T}\psi \rangle = \langle \mathcal{T}(\mathcal{T}\psi), \mathcal{T}\psi \rangle = \langle \mathcal{T}^2\psi, \mathcal{T}\psi \rangle = \langle -\psi, \mathcal{T}\psi \rangle = -\langle \psi, \mathcal{T}\psi \rangle.$$
-Therefore $2\langle \psi, \mathcal{T}\psi \rangle = 0$, giving $\langle \psi, \mathcal{T}\psi \rangle = 0$. Since $\psi$ and $\mathcal{T}\psi$ are orthonormal vectors in $\mathcal{H}_E$, repeating the argument on the $\mathcal{T}$-invariant orthogonal complement $\{\psi, \mathcal{T}\psi\}^{\perp} \cap \mathcal{H}_E$ decomposes every finite-dimensional eigenspace into orthogonal Kramers pairs, proving $\dim \mathcal{H}_E$ is even.
+Portanto $2\langle \psi, \mathcal{T}\psi \rangle = 0$, o que dá $\langle \psi, \mathcal{T}\psi \rangle = 0$. Como $\psi$ e $\mathcal{T}\psi$ são vetores ortonormais em $\mathcal{H}_E$, repetindo o argumento sobre o complemento ortogonal $\mathcal{T}$-invariante $\{\psi, \mathcal{T}\psi\}^{\perp} \cap \mathcal{H}_E$ decompõe todo autoespaço de dimensão finita em pares de Kramers ortogonais, provando que $\dim \mathcal{H}_E$ é par.
 
-## Worked example
+## Exemplo resolvido
 
-Consider positronium (an $e^- e^+$ bound state of two spin-$1/2$ fermions) in orbital angular momentum state $L$ and total spin $S \in \{0, 1\}$. Compute its parity $P$ and charge-conjugation eigenvalue $C$:
-- Parity includes the opposite intrinsic parity $(-1)$ of the antifermion times the spatial spherical harmonic parity $(-1)^L$: $P = (-1)^{L+1}$.
-- Charge conjugation swaps the $e^-$ and $e^+$ labels, which by Fermi-Dirac antisymmetry equals $(-1)$ times the spin exchange $(-1)^{S+1}$ times spatial exchange $(-1)^L$: $C = (-1)^{L+S}$.
+Considere o positrônio (um estado ligado $e^- e^+$ de dois férmions de spin $1/2$) no estado de momento angular orbital $L$ e spin total $S \in \{0, 1\}$. Calcule sua paridade $P$ e seu autovalor de conjugação de carga $C$:
+- A paridade inclui a paridade intrínseca oposta $(-1)$ do antiférmion multiplicada pela paridade do harmônico esférico espacial $(-1)^L$: $P = (-1)^{L+1}$.
+- A conjugação de carga troca os rótulos $e^-$ e $e^+$, o que, pela antissimetria de Fermi-Dirac, é igual a $(-1)$ vezes a troca de spin $(-1)^{S+1}$ vezes a troca espacial $(-1)^L$: $C = (-1)^{L+S}$.
 
-For parapositronium ($^1 S_0$: $L = 0, S = 0$), $P = (-1)^1 = -1$ and $C = (-1)^0 = +1$, allowing decay into 2 photons (since $C(\gamma) = -1$ gives $C(n\gamma) = (-1)^n = +1$ for $n = 2$). For orthopositronium ($^3 S_1$: $L = 0, S = 1$), $P = -1$ and $C = -1$, forbidding $2\gamma$ decay and forcing decay into at least 3 photons!
+Para o parapositrônio ($^1 S_0$: $L = 0, S = 0$), $P = (-1)^1 = -1$ e $C = (-1)^0 = +1$, permitindo o decaimento em 2 fótons (já que $C(\gamma) = -1$ dá $C(n\gamma) = (-1)^n = +1$ para $n = 2$). Para o ortopositrônio ($^3 S_1$: $L = 0, S = 1$), $P = -1$ e $C = -1$, proibindo o decaimento em $2\gamma$ e forçando o decaimento em pelo menos 3 fótons!
 
-## Counterexample
+## Contraexemplo
 
-Both hypotheses of Kramers' theorem — **half-integer spin** ($\mathcal{T}^2 = -I$) and **time-reversal invariance** ($[H, \mathcal{T}] = 0$) — are strictly necessary. First, for an integer-spin system such as a spin-1 particle ($\mathcal{T}^2 = +I$), the proof yields $\langle \psi, \mathcal{T}\psi \rangle = +\langle \psi, \mathcal{T}\psi \rangle$, giving no contradiction; indeed $H = D J_z^2$ ($D > 0$) commutes with $\mathcal{T}$ yet has a **nondegenerate** ground state $|j=1, m=0\rangle$ of energy 0. Second, adding an external magnetic field $H_Z = -\mu B_z \sigma_z$ to a spin-$1/2$ particle breaks time-reversal symmetry ($\mathcal{T}H_Z\mathcal{T}^{-1} = -H_Z \neq H_Z$) and immediately splits the Kramers doublet into two nondegenerate levels $\pm\mu B_z$ (Zeeman splitting).
+Ambas as hipóteses do teorema de Kramers — **spin semi-inteiro** ($\mathcal{T}^2 = -I$) e **invariância sob reversão temporal** ($[H, \mathcal{T}] = 0$) — são estritamente necessárias. Primeiro, para um sistema de spin inteiro, como uma partícula de spin 1 ($\mathcal{T}^2 = +I$), a demonstração fornece $\langle \psi, \mathcal{T}\psi \rangle = +\langle \psi, \mathcal{T}\psi \rangle$, sem gerar contradição; de fato, $H = D J_z^2$ ($D > 0$) comuta com $\mathcal{T}$, mas tem um estado fundamental **não degenerado** $|j=1, m=0\rangle$ de energia 0. Segundo, adicionar um campo magnético externo $H_Z = -\mu B_z \sigma_z$ a uma partícula de spin $1/2$ quebra a simetria de reversão temporal ($\mathcal{T}H_Z\mathcal{T}^{-1} = -H_Z \neq H_Z$) e imediatamente separa o dubleto de Kramers em dois níveis não degenerados $\pm\mu B_z$ (desdobramento Zeeman).
 
-### Common mistake
+### Erro comum
 
-Students frequently treat $\mathcal{C}\mathcal{P}\mathcal{T}$ invariance as implying that $\mathcal{P}$, $\mathcal{C}$ and $\mathcal{T}$ must each be conserved individually or think that electric fields lift Kramers degeneracy. In fact, an arbitrary electrostatic crystal field $V(\mathbf{x})$ commutes with $\mathcal{T}$ and can NEVER split a Kramers doublet of an odd-electron ion; only a magnetic field (breaking $\mathcal{T}$) can lift Kramers degeneracy.
+Os estudantes frequentemente tratam a invariância $\mathcal{C}\mathcal{P}\mathcal{T}$ como implicando que $\mathcal{P}$, $\mathcal{C}$ e $\mathcal{T}$ devem ser conservados individualmente, ou pensam que campos elétricos removem a degenerescência de Kramers. Na verdade, um campo cristalino eletrostático arbitrário $V(\mathbf{x})$ comuta com $\mathcal{T}$ e NUNCA pode separar um dubleto de Kramers de um íon com número ímpar de elétrons; apenas um campo magnético (que quebra $\mathcal{T}$) pode remover a degenerescência de Kramers.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Dirac equation, spinors and antiparticles and Wigner's theorem on symmetry transformations. It provides key constraints for topological insulators, particle decay selection rules and quantum field theory.
+Esta aula baseia-se na equação de Dirac, espinores e antipartículas e no teorema de Wigner sobre transformações de simetria. Ela fornece restrições fundamentais para isolantes topológicos, regras de seleção de decaimento de partículas e teoria quântica de campos.

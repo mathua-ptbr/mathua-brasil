@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equal series and equal coefficients",
-    "section": "Equal series and equal coefficients",
+    "label": "Séries iguais e coeficientes iguais",
+    "section": "Séries iguais e coeficientes iguais",
     "subgoals": [
-      "State the uniqueness statement",
-      "Read coefficients off a known series",
-      "Explain why the interval matters"
+      "Enunciar a afirmação de unicidade",
+      "Ler os coeficientes de uma série conhecida",
+      "Explicar por que o intervalo importa"
     ]
   },
   {
-    "label": "Differentiating at the centre",
-    "section": "Differentiating at the centre",
+    "label": "Derivar no centro",
+    "section": "Derivação no centro",
     "subgoals": [
-      "Differentiate n times at the centre",
-      "Divide by n factorial",
-      "Match a term of a known expansion"
+      "Derivar n vezes no centro",
+      "Dividir por n fatorial",
+      "Comparar com um termo de uma expansão conhecida"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Apply uniqueness to an identity",
-      "Extract one coefficient",
-      "Use it to solve a recurrence"
+      "Aplicar a unicidade a uma identidade",
+      "Extrair um coeficiente",
+      "Usá-lo para resolver uma recorrência"
     ]
   }
 ]

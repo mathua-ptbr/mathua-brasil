@@ -1,29 +1,29 @@
 [
   {
-    "label": "No infinitely small positives",
-    "section": "No infinitely small positives",
+    "label": "Não existem positivos infinitamente pequenos",
+    "section": "Nenhum positivo infinitamente pequeno",
     "subgoals": [
-      "Choose a real bound",
-      "Find an integer larger than it",
-      "Rewrite as a bound on a reciprocal"
+      "Escolher uma cota real",
+      "Encontrar um inteiro maior que ela",
+      "Reescrever como uma cota sobre um inverso"
     ]
   },
   {
-    "label": "Worked: finding N",
-    "section": "Worked: finding N",
+    "label": "Resolvido: encontrando N",
+    "section": "Resolvido: encontrando N",
     "subgoals": [
-      "Invert the inequality",
-      "Compute the reciprocal of epsilon",
-      "Round up to the next integer"
+      "Inverter a inequação",
+      "Calcular o inverso de épsilon",
+      "Arredondar para o próximo inteiro"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Show the reciprocal sequence goes to zero",
-      "Use the grid to approximate a real",
-      "See where an infinitesimal would be needed"
+      "Mostrar que a sequência dos inversos tende a zero",
+      "Usar a grade para aproximar um real",
+      "Ver onde um infinitesimal seria necessário"
     ]
   }
 ]

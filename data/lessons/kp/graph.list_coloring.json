@@ -1,29 +1,29 @@
 [
   {
-    "label": "Colors chosen from lists",
-    "section": "Colors chosen from lists",
+    "label": "Cores escolhidas a partir de listas",
+    "section": "Cores escolhidas a partir de listas",
     "subgoals": [
-      "Assign a list to each vertex",
-      "Choose one color per list",
-      "Define k-choosability"
+      "Atribuir uma lista a cada vértice",
+      "Escolher uma cor por lista",
+      "Definir k-selecionabilidade"
     ]
   },
   {
-    "label": "Worked: even and odd cycles",
-    "section": "Worked: even and odd cycles",
+    "label": "Resolvido: ciclos pares e ímpares",
+    "section": "Resolvido: ciclos pares e ímpares",
     "subgoals": [
-      "Color an even cycle with two",
-      "Require three for an odd cycle",
-      "Color a path from one end"
+      "Colorir um ciclo par com duas",
+      "Exigir três para um ciclo ímpar",
+      "Colorir um caminho a partir de uma extremidade"
     ]
   },
   {
-    "label": "Choosability versus chromatic number",
-    "section": "Choosability versus chromatic number",
+    "label": "Selecionabilidade versus número cromático",
+    "section": "Escolhabilidade versus número cromático",
     "subgoals": [
-      "Note chi_l >= chi",
-      "Show the gap on bipartite graphs",
-      "Apply the list Brooks bound"
+      "Observar que chi_l >= chi",
+      "Mostrar a diferença em grafos bipartidos",
+      "Aplicar o limite de Brooks para listas"
     ]
   }
 ]

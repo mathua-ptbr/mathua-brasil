@@ -1,33 +1,33 @@
-# Zariski tangent space
+# Espaço tangente de Zariski
 
-The Zariski tangent space at a point is defined algebraically as the dual of the cotangent space coming from the local ring. For a variety embedded in affine space it is the kernel of the Jacobian matrix of the defining equations at the point. Its dimension can exceed the local dimension precisely at singular points, making it a sensitive algebraic test for smoothness.
+O espaço tangente de Zariski em um ponto é definido algebricamente como o dual do espaço cotangente proveniente do anel local. Para uma variedade mergulhada no espaço afim, ele é o núcleo da matriz jacobiana das equações que a definem no ponto. Sua dimensão pode exceder a dimensão local precisamente nos pontos singulares, o que o torna um teste algébrico sensível para a suavidade.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X\subset\mathbb{A}^n_k$ be an affine variety over a field $k$ and let $P\in X$ be a closed point with maximal ideal $\mathfrak{m}_P\subset k[X]$. The Zariski cotangent space at $P$ is
+Seja $X\subset\mathbb{A}^n_k$ uma variedade afim sobre um corpo $k$ e seja $P\in X$ um ponto fechado com ideal maximal $\mathfrak{m}_P\subset k[X]$. O espaço cotangente de Zariski em $P$ é
 $$\mathfrak{m}_P/\mathfrak{m}_P^2,$$
-a finite-dimensional $k$-vector space, and the Zariski tangent space is its dual $T_PX=(\mathfrak{m}_P/\mathfrak{m}_P^2)^*$.
+um $k$-espaço vetorial de dimensão finita, e o espaço tangente de Zariski é o seu dual $T_PX=(\mathfrak{m}_P/\mathfrak{m}_P^2)^*$.
 
-**Definition.** If $X=V(f_1,\dots,f_m)$ with $f_i\in k[x_1,\dots,x_n]$ and $P=(a_1,\dots,a_n)$, the Jacobian matrix has entries $J_{ij}(P)=\partial f_i/\partial x_j(P)$. Since functions differing by linear combinations of the $f_i$ do not affect the linear part at $P$, the tangent space is
+**Definição.** Se $X=V(f_1,\dots,f_m)$ com $f_i\in k[x_1,\dots,x_n]$ e $P=(a_1,\dots,a_n)$, a matriz jacobiana tem entradas $J_{ij}(P)=\partial f_i/\partial x_j(P)$. Como funções que diferem por combinações lineares dos $f_i$ não afetam a parte linear em $P$, o espaço tangente é
 $$T_PX=\ker\bigl(J(P):k^n\to k^m\bigr),$$
-so $\dim_k T_PX=n-\operatorname{rank} J(P)$ whenever the generators $f_i$ generate the ideal of $X$ locally at $P$.
+de modo que $\dim_k T_PX=n-\operatorname{rank} J(P)$ sempre que os geradores $f_i$ geram o ideal de $X$ localmente em $P$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $X$ be an irreducible affine variety of dimension $d$ over an algebraically closed field $k$ and let $P\in X$. Then $\dim_k T_PX\ge d$, with equality if and only if the local ring $\mathcal{O}_{X,P}$ is regular, equivalently $P$ is a smooth point of $X$. If $I(X)=(f_1,\dots,f_m)$ then the rank of the Jacobian at $P$ satisfies $\operatorname{rank} J(P)\le n-d$, and equality holds precisely at smooth points.
+**Teorema.** Seja $X$ uma variedade afim irredutível de dimensão $d$ sobre um corpo algebricamente fechado $k$ e seja $P\in X$. Então $\dim_k T_PX\ge d$, com igualdade se e somente se o anel local $\mathcal{O}_{X,P}$ é regular, equivalentemente, $P$ é um ponto suave de $X$. Se $I(X)=(f_1,\dots,f_m)$, então o posto da jacobiana em $P$ satisfaz $\operatorname{rank} J(P)\le n-d$, e a igualdade vale precisamente nos pontos suaves.
 
-**Proof sketch.** Write $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)/I(X)$. The linear terms of polynomials in $\mathfrak{m}_P$ give a surjection $\mathfrak{m}_P/\mathfrak{m}_P^2\to \mathfrak{m}_P^{\mathrm{lin}}$ onto the row space of the Jacobian in $k^n$ dual, and the kernel consists of classes represented by polynomials with zero linear part. Hence $\dim T_PX=n-\operatorname{rank}J(P)$. Krull's principal ideal theorem and the dimension of the local ring imply that a regular local ring of dimension $d$ has embedding dimension $d$, while nonregular local rings have embedding dimension strictly larger than their Krull dimension. Thus $\dim T_PX\ge d$ and equality is the regularity criterion. This derivation turns the geometric tangent space into a linear-algebra rank computation.
+**Esboço da demonstração.** Escreva $\mathfrak{m}_P=(x_1-a_1,\dots,x_n-a_n)/I(X)$. Os termos lineares dos polinômios em $\mathfrak{m}_P$ dão uma sobrejeção $\mathfrak{m}_P/\mathfrak{m}_P^2\to \mathfrak{m}_P^{\mathrm{lin}}$ sobre o espaço das linhas da jacobiana no dual de $k^n$, e o núcleo consiste nas classes representadas por polinômios com parte linear nula. Logo $\dim T_PX=n-\operatorname{rank}J(P)$. O teorema do ideal principal de Krull e a dimensão do anel local implicam que um anel local regular de dimensão $d$ tem dimensão de mergulho $d$, enquanto anéis locais não regulares têm dimensão de mergulho estritamente maior que sua dimensão de Krull. Assim, $\dim T_PX\ge d$ e a igualdade é o critério de regularidade. Essa dedução transforma o espaço tangente geométrico em um cálculo de posto de álgebra linear.
 
-In characteristic $p$ one must still use an ideal generating the reduced variety and the stated Jacobian criterion for varieties over a perfect field; nilpotent equations can change the scheme-theoretic tangent space without changing points.
+Em característica $p$, ainda é preciso usar um ideal que gere a variedade reduzida e o critério jacobiano enunciado para variedades sobre um corpo perfeito; equações nilpotentes podem alterar o espaço tangente esquemático sem alterar os pontos.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Take the cusp $X=V(y^2-x^3)\subset\mathbb{A}^2_k$ over an algebraically closed field of characteristic not equal to 2 or 3. The ideal is generated by $f=y^2-x^3$, with gradient $(\partial f/\partial x,\partial f/\partial y)=(-3x^2,2y)$. At the origin $(0,0)$ the gradient is $(0,0)$, so $\operatorname{rank}J=0$ and $\dim_k T_{(0,0)}X=2-0=2$. Since $\dim X=1$, the tangent space has dimension $2>1$ and the origin is singular. At the point $(1,1)$ the gradient is $(-3,2)$, which has rank one, so $\dim T_{(1,1)}X=2-1=1$ and the point is smooth.
+**Exemplo resolvido.** Tome a cúspide $X=V(y^2-x^3)\subset\mathbb{A}^2_k$ sobre um corpo algebricamente fechado de característica diferente de 2 e de 3. O ideal é gerado por $f=y^2-x^3$, com gradiente $(\partial f/\partial x,\partial f/\partial y)=(-3x^2,2y)$. Na origem $(0,0)$ o gradiente é $(0,0)$, logo $\operatorname{rank}J=0$ e $\dim_k T_{(0,0)}X=2-0=2$. Como $\dim X=1$, o espaço tangente tem dimensão $2>1$ e a origem é singular. No ponto $(1,1)$ o gradiente é $(-3,2)$, que tem posto um, logo $\dim T_{(1,1)}X=2-1=1$ e o ponto é suave.
 
-**Counterexample.** One might guess that the tangent space dimension always equals the dimension of the variety because derivatives measure first-order deformations. The cusp calculation refutes this at the origin: the Zariski tangent space is all of $k^2$, while the curve has dimension one. The extra tangent direction reflects the singularity, where first-order equations vanish to higher order.
+**Contraexemplo.** Poder-se-ia conjecturar que a dimensão do espaço tangente sempre é igual à dimensão da variedade, porque as derivadas medem deformações de primeira ordem. O cálculo da cúspide refuta isso na origem: o espaço tangente de Zariski é todo o $k^2$, enquanto a curva tem dimensão um. A direção tangente extra reflete a singularidade, onde as equações de primeira ordem se anulam em ordem superior.
 
-**Common mistake.** A student may compute the tangent line from a parametrization derivative and assume it gives the Zariski tangent space. For the cusp parametrization $t\mapsto(t^2,t^3)$ the derivative vanishes at $t=0$, yet the Zariski tangent space at the origin is two-dimensional. The Jacobian of the defining equation, not the derivative of an arbitrary parametrization, computes the Zariski tangent space; parametrizations can be ramified and lose information at singular points.
+**Erro comum.** Um estudante pode calcular a reta tangente a partir da derivada de uma parametrização e supor que ela fornece o espaço tangente de Zariski. Para a parametrização da cúspide $t\mapsto(t^2,t^3)$ a derivada se anula em $t=0$, mas o espaço tangente de Zariski na origem é bidimensional. A jacobiana da equação que define a variedade, e não a derivada de uma parametrização arbitrária, calcula o espaço tangente de Zariski; parametrizações podem ser ramificadas e perder informação nos pontos singulares.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on coordinate rings, local rings and dimension. It leads to smooth and singular points, local rings of varieties, intersection multiplicity and the Jacobian ideal of the singular locus.
+Esta aula se apoia em anéis de coordenadas, anéis locais e dimensão. Ela conduz aos pontos suaves e singulares, aos anéis locais de variedades, à multiplicidade de interseção e ao ideal jacobiano do lugar singular.

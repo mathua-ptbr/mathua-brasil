@@ -1,29 +1,29 @@
 [
   {
-    "label": "The summatory function",
-    "section": "The summatory function",
+    "label": "A função somatória",
+    "section": "A função somatória",
     "subgoals": [
-      "Sum the M\u00f6bius values",
-      "Read the parity",
-      "Evaluate a small case"
+      "Somar os valores de Möbius",
+      "Ler a paridade",
+      "Calcular um caso pequeno"
     ]
   },
   {
-    "label": "The square-root bound",
-    "section": "The square-root bound",
+    "label": "A cota da raiz quadrada",
+    "section": "A cota da raiz quadrada",
     "subgoals": [
-      "State the bound",
-      "Compare with n",
-      "Test a small n"
+      "Enunciar a cota",
+      "Comparar com n",
+      "Testar um n pequeno"
     ]
   },
   {
-    "label": "Squarefree density",
-    "section": "Squarefree density",
+    "label": "Densidade dos livres de quadrados",
+    "section": "Densidade dos livres de quadrados",
     "subgoals": [
-      "Count squarefree integers",
-      "State the density",
-      "Connect to six over pi squared"
+      "Contar os inteiros livres de quadrados",
+      "Enunciar a densidade",
+      "Relacionar com seis sobre pi ao quadrado"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Invert the square-root degrees",
-      "Scale the adjacency",
-      "Subtract from the identity"
+      "Inverter os graus em raiz quadrada",
+      "Escalar a adjacência",
+      "Subtrair da identidade"
     ]
   },
   {
-    "label": "The spectrum",
-    "section": "The spectrum",
+    "label": "O espectro",
+    "section": "O espectro",
     "subgoals": [
-      "Bound the eigenvalues",
-      "Count the zeros",
-      "Sum the eigenvalues"
+      "Limitar os autovalores",
+      "Contar os zeros",
+      "Somar os autovalores"
     ]
   },
   {
-    "label": "Comparison",
-    "section": "Comparison",
+    "label": "Comparação",
+    "section": "Comparação",
     "subgoals": [
-      "Scale a regular graph",
-      "Compute the complete graph value",
-      "Compare with the unnormalized case"
+      "Escalar um grafo regular",
+      "Calcular o valor do grafo completo",
+      "Comparar com o caso não normalizado"
     ]
   }
 ]

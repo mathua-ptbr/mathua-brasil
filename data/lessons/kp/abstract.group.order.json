@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: order of 2 in Z_6",
-    "section": "Worked: order of 2 in Z_6",
+    "label": "Resolvido: ordem de 2 em Z_6",
+    "section": "Resolvido: ordem de 2 em Z_6",
     "subgoals": [
-      "Add 2 twice, then three times",
-      "Stop at the first 0",
-      "Read order 3"
+      "Some 2 duas vezes, depois três vezes",
+      "Pare no primeiro 0",
+      "Leia a ordem 3"
     ]
   },
   {
-    "label": "Worked: a transposition has order 2",
-    "section": "Worked: a transposition has order 2",
+    "label": "Resolvido: uma transposição tem ordem 2",
+    "section": "Resolvido: uma transposição tem ordem 2",
     "subgoals": [
-      "Apply (1 2) twice",
-      "Contrast the 3-cycle",
-      "Read order from cycle type"
+      "Aplique (1 2) duas vezes",
+      "Compare com o 3-ciclo",
+      "Leia a ordem a partir do tipo de ciclo"
     ]
   },
   {
-    "label": "Infinite order",
-    "section": "Infinite order",
+    "label": "Ordem infinita",
+    "section": "Ordem infinita",
     "subgoals": [
-      "Test multiples of -1",
-      "Find no return to 0",
-      "Name the infinite cyclic subgroup"
+      "Teste múltiplos de -1",
+      "Verifique que não há retorno a 0",
+      "Nomeie o subgrupo cíclico infinito"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sum",
-    "section": "The sum",
+    "label": "A soma",
+    "section": "A soma",
     "subgoals": [
-      "State the relation behind partitions of unity",
-      "Identify the data in the sum",
-      "Carry out the the sum step"
+      "Enunciar a relação por trás das partições da unidade",
+      "Identificar os dados na soma",
+      "Executar a etapa da soma"
     ]
   },
   {
-    "label": "Functions subordinate to a cover",
-    "section": "Functions subordinate to a cover",
+    "label": "Funções subordinadas a uma cobertura",
+    "section": "Funções subordinadas a uma cobertura",
     "subgoals": [
-      "State the relation behind partitions of unity",
-      "Identify the data in functions subordinate to a cover",
-      "Carry out the functions subordinate to a cover step"
+      "Enunciar a relação por trás das partições da unidade",
+      "Identificar os dados em funções subordinadas a uma cobertura",
+      "Executar a etapa das funções subordinadas a uma cobertura"
     ]
   },
   {
-    "label": "Support",
-    "section": "Support",
+    "label": "Suporte",
+    "section": "Suporte",
     "subgoals": [
-      "State the relation behind partitions of unity",
-      "Identify the data in support",
-      "Carry out the support step"
+      "Enunciar a relação por trás das partições da unidade",
+      "Identificar os dados no suporte",
+      "Executar a etapa do suporte"
     ]
   }
 ]

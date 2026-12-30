@@ -1,29 +1,29 @@
 [
   {
-    "label": "Listing a set",
-    "section": "Listing a set",
+    "label": "Listar um conjunto",
+    "section": "Listar um conjunto",
     "subgoals": [
-      "Exhibit a listing of the set",
-      "Check every element appears once",
-      "Check no element is missed"
+      "Exibir uma listagem do conjunto",
+      "Verificar que cada elemento aparece uma vez",
+      "Verificar que nenhum elemento é omitido"
     ]
   },
   {
-    "label": "Closure properties",
-    "section": "Closure properties",
+    "label": "Propriedades de fechamento",
+    "section": "Propriedades de fechamento",
     "subgoals": [
-      "Take a subset and restrict the list",
-      "Interleave two lists along diagonals",
-      "Express the set as a countable union"
+      "Tomar um subconjunto e restringir a lista",
+      "Intercalar duas listas ao longo das diagonais",
+      "Expressar o conjunto como uma união enumerável"
     ]
   },
   {
-    "label": "The algebraic numbers",
-    "section": "The algebraic numbers",
+    "label": "Os números algébricos",
+    "section": "Os números algébricos",
     "subgoals": [
-      "Bound the degree and the coefficients",
-      "Count the polynomials in each block",
-      "Take the countable union over the blocks"
+      "Limitar o grau e os coeficientes",
+      "Contar os polinômios em cada bloco",
+      "Tomar a união enumerável sobre os blocos"
     ]
   }
 ]

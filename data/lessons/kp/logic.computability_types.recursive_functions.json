@@ -1,29 +1,29 @@
 [
   {
-    "label": "Primitive recursive functions and closure operations",
-    "section": "Primitive recursive functions and closure operations",
+    "label": "Funções recursivas primitivas e operações de fechamento",
+    "section": "Funções recursivas primitivas e operações de fechamento",
     "subgoals": [
-      "Derive addition or multiplication from the initial functions by primitive recursion",
-      "Check closure under composition, bounded quantification and bounded minimization",
-      "Evaluate a primitive recursive recurrence and count bounded search candidates"
+      "Deduzir a adição ou a multiplicação a partir das funções iniciais por recursão primitiva",
+      "Verificar o fechamento sob composição, quantificação limitada e minimização limitada",
+      "Calcular uma recorrência recursiva primitiva e contar os candidatos de busca limitada"
     ]
   },
   {
-    "label": "Computable functions and Church-Turing",
-    "section": "Computable functions and Church-Turing",
+    "label": "Funções computáveis e Church-Turing",
+    "section": "Funções computáveis e Church-Turing",
     "subgoals": [
-      "State the equivalence between Turing-computable, lambda-definable and recursive partial functions",
-      "Explain the role of the Church-Turing thesis as an identification of effective procedures with Turing machines",
-      "Prove that unbounded search extends primitive recursion to partial recursive functions"
+      "Enunciar a equivalência entre funções parciais computáveis por máquina de Turing, lambda-definíveis e recursivas",
+      "Explicar o papel da tese de Church-Turing como identificação de procedimentos efetivos com máquinas de Turing",
+      "Provar que a busca ilimitada estende a recursão primitiva às funções recursivas parciais"
     ]
   },
   {
-    "label": "Effective enumeration and the universal function",
-    "section": "Effective enumeration and the universal function",
+    "label": "Enumeração efetiva e a função universal",
+    "section": "Enumeração efetiva e a função universal",
     "subgoals": [
-      "Use the s-m-n theorem to substitute parameters into program indices effectively",
-      "Show the universal function U(e,x)=varphi_e(x) is partial recursive and the halting set is r.e.",
-      "Prove the halting set is not recursive by the diagonal construction"
+      "Usar o teorema s-m-n para substituir parâmetros em índices de programas de forma efetiva",
+      "Mostrar que a função universal U(e,x)=varphi_e(x) é recursiva parcial e que o conjunto de parada é recursivamente enumerável",
+      "Provar que o conjunto de parada não é recursivo pela construção diagonal"
     ]
   }
 ]

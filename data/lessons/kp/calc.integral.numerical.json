@@ -1,29 +1,29 @@
 [
   {
-    "label": "Integrals without elementary antiderivatives",
-    "section": "Integrals without elementary antiderivatives",
+    "label": "Integrais sem primitivas elementares",
+    "section": "Integrais sem primitivas elementares",
     "subgoals": [
-      "Flag e^(-x^2) as non-elementary",
-      "Replace integral of f by weighted sum of w_i f(x_i)",
-      "Preview midpoint vs Simpson on integral of x^2 over [0,1]"
+      "Marcar e^(-x^2) como não elementar",
+      "Substituir a integral de f por uma soma ponderada de w_i f(x_i)",
+      "Pré-visualizar ponto médio versus Simpson na integral de x^2 em [0,1]"
     ]
   },
   {
-    "label": "General principle of a quadrature formula",
-    "section": "General principle of a quadrature formula",
+    "label": "Princípio geral de uma fórmula de quadratura",
+    "section": "Princípio geral de uma fórmula de quadratura",
     "subgoals": [
-      "Pick nodes x_i and weights w_i",
-      "Sum w_i f(x_i) for the estimate",
-      "Refine by doubling n"
+      "Escolher os nós x_i e os pesos w_i",
+      "Somar w_i f(x_i) para obter a estimativa",
+      "Refinar dobrando n"
     ]
   },
   {
-    "label": "The rectangle and midpoint rules",
-    "section": "The rectangle and midpoint rules",
+    "label": "As regras do retângulo e do ponto médio",
+    "section": "As regras do retângulo e do ponto médio",
     "subgoals": [
-      "Multiply width dx by midpoint heights",
-      "Sum left vs midpoint on integral of x^2 over [0,1]",
-      "Compare errors at n = 4"
+      "Multiplicar a largura dx pelas alturas no ponto médio",
+      "Somar à esquerda versus ponto médio na integral de x^2 em [0,1]",
+      "Comparar os erros em n = 4"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Uniform limits of continuous functions
+# Limites uniformes de funções contínuas
 
-A uniform limit of continuous functions is continuous. Pointwise limits need not be, so uniformity is exactly the strength this theorem needs.
+Um limite uniforme de funções contínuas é contínuo. Limites pontuais não precisam ser, então a uniformidade é exatamente a força de que este teorema necessita.
 
-## The uniform metric
+## A métrica uniforme
 
-The distance between bounded functions is \(d(f,g) = \sup_x |f(x) - g(x)|\). The sequence \(f_n(t) = \sqrt{t^2 + 1/n}\) converges to \(|t|\) with \(d(f_n, |\cdot|) \le 1/\sqrt{n}\), which is 0.1 at \(n = 100\). Convergence in this metric is uniform convergence.
+A distância entre funções limitadas é \(d(f,g) = \sup_x |f(x) - g(x)|\). A sequência \(f_n(t) = \sqrt{t^2 + 1/n}\) converge para \(|t|\) com \(d(f_n, |\cdot|) \le 1/\sqrt{n}\), que é 0,1 em \(n = 100\). A convergência nessa métrica é a convergência uniforme.
 
-## Continuity is preserved
+## A continuidade é preservada
 
-If each \(f_n\) is continuous at \(x\) and \(f_n \to f\) uniformly, then \(f\) is continuous at \(x\). Take \(\varepsilon = 0.01\) and choose \(n\) with \(d(f_n,f) < 0.003\). Then choose \(\delta\) from the continuity of that \(f_n\). The three errors add to at most 0.01. The limit \(|t|\) is continuous even though each approximant is smooth at the origin.
+Se cada \(f_n\) é contínua em \(x\) e \(f_n \to f\) uniformemente, então \(f\) é contínua em \(x\). Tome \(\varepsilon = 0,01\) e escolha \(n\) com \(d(f_n,f) < 0,003\). Em seguida, escolha \(\delta\) a partir da continuidade dessa \(f_n\). Os três erros somam no máximo 0,01. O limite \(|t|\) é contínuo, ainda que cada aproximante seja suave na origem.
 
-## Interchanging limits
+## Trocando os limites
 
-Uniform convergence lets two limits be exchanged: \(\lim_{t \to x} \lim_n f_n(t) = \lim_n \lim_{t \to x} f_n(t)\). Pointwise convergence does not. The functions \(t^n\) on \([0,1]\) converge pointwise to the function that is 0 below 1 and 1 at 1, and the two orders disagree at the endpoint.
+A convergência uniforme permite trocar dois limites: \(\lim_{t \to x} \lim_n f_n(t) = \lim_n \lim_{t \to x} f_n(t)\). A convergência pontual não permite. As funções \(t^n\) em \([0,1]\) convergem pontualmente para a função que é 0 abaixo de 1 e 1 em 1, e as duas ordens discordam no ponto extremo.
 
-Uniformity controls the function as a whole, and that control is what continuity of the limit requires.
+A uniformidade controla a função como um todo, e esse controle é o que a continuidade do limite exige.

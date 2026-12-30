@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "State a-p-minus-1 for prime p and a coprime to p",
-      "Check the 2-to-4 mod 5 example",
-      "Convert between the two equivalent forms"
+      "Enunciar a^(p-1) para p primo e a coprimo com p",
+      "Verificar o exemplo de 2 a 4 módulo 5",
+      "Converter entre as duas formas equivalentes"
     ]
   },
   {
-    "label": "Proof sketch",
-    "section": "Proof Sketch",
+    "label": "Esboço da prova",
+    "section": "Esboço da demonstração",
     "subgoals": [
-      "Argue multiplication by a permutes residues",
-      "Equate the two products of permuted classes",
-      "Cancel the factorial using coprimality"
+      "Argumentar que a multiplicação por a permuta os resíduos",
+      "Igualar os dois produtos das classes permutadas",
+      "Cancelar o fatorial usando a coprimalidade"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Reduce 3-to-100 mod 7 via exponent division",
-      "Name primality testing as a use case",
-      "Connect to RSA via Euler generalization"
+      "Reduzir 3^100 módulo 7 por divisão de expoentes",
+      "Citar o teste de primalidade como caso de uso",
+      "Conectar ao RSA pela generalização de Euler"
     ]
   }
 ]

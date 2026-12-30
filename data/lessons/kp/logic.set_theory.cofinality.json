@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cofinal and unbounded subsets",
-    "section": "Cofinal and unbounded subsets",
+    "label": "Subconjuntos cofinais e ilimitados",
+    "section": "Subconjuntos cofinais e ilimitados",
     "subgoals": [
-      "Test whether a subset of an ordinal is cofinal by checking that it meets every tail",
-      "Count cofinal subsets and strictly increasing cofinal sequences in a finite linear order",
-      "Show that the cofinality of a successor ordinal is one and of omega is omega"
+      "Testar se um subconjunto de um ordinal é cofinal verificando que ele intersecta toda cauda",
+      "Contar subconjuntos cofinais e sequências cofinais estritamente crescentes em uma ordem linear finita",
+      "Mostrar que a cofinalidade de um ordinal sucessor é um e a de ômega é ômega"
     ]
   },
   {
-    "label": "Regular and singular cardinals",
-    "section": "Regular and singular cardinals",
+    "label": "Cardinais regulares e singulares",
+    "section": "Cardinais regulares e singulares",
     "subgoals": [
-      "Prove that a successor cardinal is regular by a union of fewer than kappa small sets",
-      "Distinguish regular cardinals from singular cardinals using aleph-omega and its countable cofinal sequence",
-      "Show that a supremum of fewer than kappa cardinals below a regular kappa stays below kappa"
+      "Provar que um cardinal sucessor é regular por meio de uma união de menos de kappa conjuntos pequenos",
+      "Distinguir cardinais regulares de cardinais singulares usando aleph-ômega e sua sequência cofinal enumerável",
+      "Mostrar que o supremo de menos de kappa cardinais abaixo de um kappa regular permanece abaixo de kappa"
     ]
   },
   {
-    "label": "König's theorem and cofinal maps",
-    "section": "König's theorem and cofinal maps",
+    "label": "Teorema de König e aplicações cofinais",
+    "section": "Teorema de König e aplicações cofinais",
     "subgoals": [
-      "Prove König's inequality sum kappa_i less than product lambda_i by diagonal choice",
-      "Derive Cantor's theorem and kappa less than kappa to the cf(kappa) from König's theorem",
-      "Count strictly increasing maps between finite chains and relate them to cofinal maps"
+      "Provar a desigualdade de König soma kappa_i menor que produto lambda_i por escolha diagonal",
+      "Deduzir o teorema de Cantor e kappa menor que kappa elevado a cf(kappa) a partir do teorema de König",
+      "Contar aplicações estritamente crescentes entre cadeias finitas e relacioná-las com aplicações cofinais"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Commutator algebra and canonical identities",
-    "section": "Commutator algebra and canonical identities",
+    "label": "Álgebra de comutadores e identidades canônicas",
+    "section": "Álgebra de comutadores e identidades canônicas",
     "subgoals": [
-      "Expand commutators [A, BC] and [AB, C] using antisymmetry and the Leibniz product rule",
-      "Evaluate canonical commutators [x^n, p] = i hbar n x^(n-1) and [x, p^n] = i hbar n p^(n-1)",
-      "Compute matrix commutators [A, B] = AB - BA for 2x2 and 3x3 Hermitian observables"
+      "Expandir os comutadores [A, BC] e [AB, C] usando a antissimetria e a regra de Leibniz do produto",
+      "Calcular os comutadores canônicos [x^n, p] = i hbar n x^(n-1) e [x, p^n] = i hbar n p^(n-1)",
+      "Calcular comutadores matriciais [A, B] = AB - BA para observáveis hermitianos 2x2 e 3x3"
     ]
   },
   {
-    "label": "Compatible observables and complete sets (CSCO)",
-    "section": "Compatible observables and complete sets (CSCO)",
+    "label": "Observáveis compatíveis e conjuntos completos (CSCO)",
+    "section": "Observáveis compatíveis e conjuntos completos (CSCO)",
     "subgoals": [
-      "Test whether two operators share a complete simultaneous eigenbasis by evaluating [A, B]",
-      "Check whether an observable is conserved in time by evaluating its commutator [A, H] with the Hamiltonian",
-      "Identify independent mutually commuting observables forming a CSCO for a given quantum system"
+      "Testar se dois operadores compartilham uma base própria simultânea completa calculando [A, B]",
+      "Verificar se um observável é conservado no tempo calculando seu comutador [A, H] com o hamiltoniano",
+      "Identificar observáveis independentes que comutam mutuamente e formam um CSCO para um dado sistema quântico"
     ]
   },
   {
-    "label": "Robertson generalized uncertainty inequality",
-    "section": "Robertson generalized uncertainty inequality",
+    "label": "Desigualdade de incerteza generalizada de Robertson",
+    "section": "Desigualdade de incerteza generalizada de Robertson",
     "subgoals": [
-      "Evaluate the state-dependent Robertson lower bound (1/2)|<[A, B]>| for arbitrary Hermitian pairs",
-      "Compare the Robertson bound against actual sigma_A * sigma_B computed on a concrete state",
-      "Include the covariance term (1/2)|<{delta A, delta B}>| in the tighter Schrodinger uncertainty relation"
+      "Calcular o limite inferior de Robertson dependente do estado (1/2)|<[A, B]>| para pares hermitianos arbitrários",
+      "Comparar o limite de Robertson com o sigma_A * sigma_B efetivo calculado em um estado concreto",
+      "Incluir o termo de covariância (1/2)|<{delta A, delta B}>| na relação de incerteza de Schrödinger, mais restritiva"
     ]
   }
 ]

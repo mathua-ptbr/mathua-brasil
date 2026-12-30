@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cholesky reduction",
-    "section": "Cholesky reduction",
+    "label": "Redução de Cholesky",
+    "section": "Redução por Cholesky",
     "subgoals": [
-      "Factor the mass matrix",
-      "Congruence-transform the operator",
-      "Solve the standard problem"
+      "Fatorar a matriz de massa",
+      "Transformar o operador por congruência",
+      "Resolver o problema padrão"
     ]
   },
   {
-    "label": "Singular B",
-    "section": "Singular B",
+    "label": "B singular",
+    "section": "B singular",
     "subgoals": [
-      "Find the null directions",
-      "Count infinite eigenvalues",
-      "Interpret the missing frequencies"
+      "Encontrar as direções nulas",
+      "Contar os autovalores infinitos",
+      "Interpretar as frequências ausentes"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Recognise vibration analysis",
-      "Recognise constrained least squares",
-      "Choose the right formulation"
+      "Reconhecer a análise de vibrações",
+      "Reconhecer os mínimos quadrados com restrições",
+      "Escolher a formulação correta"
     ]
   }
 ]

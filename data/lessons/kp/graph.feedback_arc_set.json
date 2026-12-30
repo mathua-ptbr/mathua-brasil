@@ -1,29 +1,29 @@
 [
   {
-    "label": "Directed cycles",
-    "section": "Directed cycles",
+    "label": "Ciclos direcionados",
+    "section": "Ciclos direcionados",
     "subgoals": [
-      "Identify the given information for directed cycles.",
-      "Apply the relationship in directed cycles.",
-      "Check the result against the original feedback arc set problem."
+      "Identificar as informações dadas para ciclos direcionados.",
+      "Aplicar a relação em ciclos direcionados.",
+      "Verificar o resultado em relação ao problema original de conjunto de arcos de retroalimentação."
     ]
   },
   {
-    "label": "Removing arcs",
-    "section": "Removing arcs",
+    "label": "Remoção de arcos",
+    "section": "Removendo arcos",
     "subgoals": [
-      "Identify the given information for removing arcs.",
-      "Apply the relationship in removing arcs.",
-      "Check the result against the original feedback arc set problem."
+      "Identificar as informações dadas para remoção de arcos.",
+      "Aplicar a relação em remoção de arcos.",
+      "Verificar o resultado em relação ao problema original de conjunto de arcos de retroalimentação."
     ]
   },
   {
-    "label": "Acyclic remainder",
-    "section": "Acyclic remainder",
+    "label": "Restante acíclico",
+    "section": "Resto acíclico",
     "subgoals": [
-      "Identify the given information for acyclic remainder.",
-      "Apply the relationship in acyclic remainder.",
-      "Check the result against the original feedback arc set problem."
+      "Identificar as informações dadas para o restante acíclico.",
+      "Aplicar a relação no restante acíclico.",
+      "Verificar o resultado em relação ao problema original de conjunto de arcos de retroalimentação."
     ]
   }
 ]

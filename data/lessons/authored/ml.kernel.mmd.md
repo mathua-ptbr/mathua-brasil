@@ -1,21 +1,21 @@
-# Maximum mean discrepancy
+# Máxima discrepância média
 
-Maximum mean discrepancy measures the distance between two distributions by comparing their mean embeddings in a reproducing kernel Hilbert space. It is zero exactly when the embeddings agree.
+A máxima discrepância média mede a distância entre duas distribuições comparando suas imersões médias em um espaço de Hilbert de núcleo reprodutor. Ela é zero exatamente quando as imersões coincidem.
 
-## The embedding
+## A imersão
 
-A distribution maps to the mean of the kernel sections over its support. Two distributions with the same embedding are indistinguishable to the kernel.
+Uma distribuição é mapeada para a média das seções do núcleo sobre seu suporte. Duas distribuições com a mesma imersão são indistinguíveis para o núcleo.
 
-## The estimator
+## O estimador
 
-The biased estimator averages kernel values within and across the two samples. With \(m\) and \(n\) points it uses \(m^2+n^2+2mn\) kernel evaluations.
+O estimador viesado calcula a média dos valores do núcleo dentro e entre as duas amostras. Com \(m\) e \(n\) pontos, ele usa \(m^2+n^2+2mn\) avaliações do núcleo.
 
-## The test
+## O teste
 
-A permutation test calibrates the statistic under the null. The kernel choice sets which differences the test can detect.
+Um teste de permutação calibra a estatística sob a hipótese nula. A escolha do núcleo determina quais diferenças o teste consegue detectar.
 
-To check your understanding, define the mean map, average within each sample and permute the labels.
+Para verificar seu entendimento, defina a aplicação média, calcule a média dentro de cada amostra e permute os rótulos.
 
-MMD turns a two-sample question into a distance between mean embeddings.
+A MMD transforma uma questão de duas amostras em uma distância entre imersões médias.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um erro de sinal ou de ordem das operações, não uma aproximação.

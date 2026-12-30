@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Name the equation",
-      "Require exponents above one",
-      "State uniqueness"
+      "Nomear a equação",
+      "Exigir expoentes maiores que um",
+      "Enunciar a unicidade"
     ]
   },
   {
-    "label": "The small case",
-    "section": "The small case",
+    "label": "O caso pequeno",
+    "section": "O caso pequeno",
     "subgoals": [
-      "Compute two cubed",
-      "Compute three squared",
-      "Take the difference"
+      "Calcular dois ao cubo",
+      "Calcular três ao quadrado",
+      "Fazer a diferença"
     ]
   },
   {
-    "label": "Why it is hard",
-    "section": "Why it is hard",
+    "label": "Por que é difícil",
+    "section": "Por que é difícil",
     "subgoals": [
-      "Compare exponent structures",
-      "Name the method",
-      "Explain the exception"
+      "Comparar as estruturas dos expoentes",
+      "Nomear o método",
+      "Explicar a exceção"
     ]
   }
 ]

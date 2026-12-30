@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sum of second partials",
-    "section": "The sum of second partials",
+    "label": "A soma das derivadas parciais de segunda ordem",
+    "section": "A soma das derivadas parciais segundas",
     "subgoals": [
-      "Differentiate twice in each variable",
-      "Hold the other variable fixed",
-      "Add the two second derivatives"
+      "Derivar duas vezes em cada variável",
+      "Manter a outra variável fixa",
+      "Somar as duas derivadas de segunda ordem"
     ]
   },
   {
-    "label": "The Laplacian in polar coordinates",
-    "section": "The Laplacian in polar coordinates",
+    "label": "O laplaciano em coordenadas polares",
+    "section": "O Laplaciano em coordenadas polares",
     "subgoals": [
-      "Write the polar form",
-      "Apply it to a radial function",
-      "Check against the Cartesian result"
+      "Escrever a forma polar",
+      "Aplicá-la a uma função radial",
+      "Conferir com o resultado cartesiano"
     ]
   },
   {
-    "label": "A worked computation",
-    "section": "A worked computation",
+    "label": "Um cálculo resolvido",
+    "section": "Um cálculo resolvido",
     "subgoals": [
-      "Compute both second derivatives",
-      "Evaluate at the given point",
-      "Confirm a harmonic case"
+      "Calcular as duas derivadas de segunda ordem",
+      "Calcular o valor no ponto dado",
+      "Confirmar um caso harmônico"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Set cover
+# Cobertura de conjuntos
 
-Set cover chooses the fewest sets whose union contains every element. It is an integer program with a binary variable per set and one covering constraint per element. Vertex cover is the special case where each set has two elements, namely the endpoints of an edge.
+A cobertura de conjuntos escolhe a menor quantidade de conjuntos cuja união contém todos os elementos. É um programa inteiro com uma variável binária por conjunto e uma restrição de cobertura por elemento. A cobertura de vértices é o caso especial em que cada conjunto tem dois elementos, a saber, as extremidades de uma aresta.
 
-## Testing a cover
+## Testando uma cobertura
 
-For each element, check whether at least one chosen set contains it. A single uncovered element disqualifies the selection. The test is a union computation, and it is the feasibility check for both the integer model and any heuristic.
+Para cada elemento, verifique se ao menos um conjunto escolhido o contém. Um único elemento não coberto desqualifica a seleção. O teste é um cálculo de união, e é a verificação de viabilidade tanto para o modelo inteiro quanto para qualquer heurística.
 
-## Finding a minimum cover
+## Encontrando uma cobertura mínima
 
-For a small instance, enumerate subsets of sets in increasing size and stop at the first cover. That is exact and finite. For larger instances, the LP relaxation gives a lower bound and a greedy choice by coverage gives an upper bound, and the two together bound the optimum.
+Para uma instância pequena, enumere subconjuntos de conjuntos em ordem crescente de tamanho e pare na primeira cobertura. Isso é exato e finito. Para instâncias maiores, a relaxação de PL fornece um limite inferior e uma escolha gulosa por cobertura fornece um limite superior, e os dois juntos limitam o ótimo.
 
-## Comparing with a vertex cover
+## Comparando com uma cobertura de vértices
 
-A vertex cover is a set cover whose elements are edges and whose sets are the stars at each vertex. The reduction shows why set cover is at least as hard as vertex cover. A cover of a graph by vertices is therefore a special case, and a general set cover instance need not come from a graph.
+Uma cobertura de vértices é uma cobertura de conjuntos cujos elementos são arestas e cujos conjuntos são as estrelas em cada vértice. A redução mostra por que a cobertura de conjuntos é pelo menos tão difícil quanto a cobertura de vértices. Uma cobertura de um grafo por vértices é, portanto, um caso especial, e uma instância geral de cobertura de conjuntos não precisa vir de um grafo.
 
-Set cover is the general covering model behind many selection problems. Its LP relaxation and its greedy bound are the two facts most often used in practice.
+A cobertura de conjuntos é o modelo geral de cobertura por trás de muitos problemas de seleção. Sua relaxação de PL e seu limite guloso são os dois fatos mais usados na prática.

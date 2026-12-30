@@ -1,29 +1,29 @@
 [
   {
-    "label": "The transform",
-    "section": "The transform",
+    "label": "A transformada",
+    "section": "A transformada",
     "subgoals": [
-      "Define the DFT",
-      "Interpret X zero",
-      "Read the DC level"
+      "Definir a DFT",
+      "Interpretar X zero",
+      "Ler o nível DC"
     ]
   },
   {
-    "label": "Special coefficients",
-    "section": "Special coefficients",
+    "label": "Coeficientes especiais",
+    "section": "Coeficientes especiais",
     "subgoals": [
-      "Compute the Nyquist coefficient",
-      "Use the alternating sum",
-      "Explain conjugate symmetry"
+      "Calcular o coeficiente de Nyquist",
+      "Usar a soma alternada",
+      "Explicar a simetria conjugada"
     ]
   },
   {
-    "label": "Computational cost",
-    "section": "Computational cost",
+    "label": "Custo computacional",
+    "section": "Custo computacional",
     "subgoals": [
-      "Count direct multiplications",
-      "State the FFT saving",
-      "Distinguish transform from algorithm"
+      "Contar as multiplicações diretas",
+      "Enunciar a economia da FFT",
+      "Distinguir a transformada do algoritmo"
     ]
   }
 ]

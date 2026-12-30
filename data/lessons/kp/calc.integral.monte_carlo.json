@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sample-mean estimator",
-    "section": "The sample-mean estimator",
+    "label": "O estimador da média amostral",
+    "section": "O estimador da média amostral",
     "subgoals": [
-      "Average the sample values",
-      "Multiply by the interval length",
-      "Report the estimate"
+      "Calcular a média dos valores da amostra",
+      "Multiplicar pelo comprimento do intervalo",
+      "Apresentar a estimativa"
     ]
   },
   {
-    "label": "Estimating pi",
-    "section": "Estimating pi",
+    "label": "Estimando pi",
+    "section": "Estimando pi",
     "subgoals": [
-      "Count the points inside the quarter circle",
-      "Form the ratio 4m/N",
-      "Round to the requested precision"
+      "Contar os pontos dentro do quarto de círculo",
+      "Formar a razão 4m/N",
+      "Arredondar para a precisão solicitada"
     ]
   },
   {
-    "label": "Standard error",
-    "section": "Standard error",
+    "label": "Erro padrão",
+    "section": "Erro padrão",
     "subgoals": [
-      "Identify the sample deviation",
-      "Divide by the square root of N",
-      "Round to the requested precision"
+      "Identificar o desvio da amostra",
+      "Dividir pela raiz quadrada de N",
+      "Arredondar para a precisão solicitada"
     ]
   }
 ]

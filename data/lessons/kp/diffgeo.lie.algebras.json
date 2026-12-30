@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Lie algebras and Lie bracket using the alternating bracket, Jacobi identity and classical matrix examples",
-      "Identify the ambient space, dimension and edge conditions in the alternating bracket, Jacobi identity and classical matrix examples",
-      "Distinguish the intrinsic notion in Lie algebras and Lie bracket from a coordinate description"
+      "Enunciar a definição de álgebras de Lie e colchete de Lie usando o colchete alternado, a identidade de Jacobi e exemplos matriciais clássicos",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno no colchete alternado, na identidade de Jacobi e nos exemplos matriciais clássicos",
+      "Distinguir a noção intrínseca em álgebras de Lie e colchete de Lie de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Lie algebras and Lie bracket with every hypothesis on the alternating bracket, Jacobi identity and classical matrix examples",
-      "Reconstruct the proof step for the alternating bracket, Jacobi identity and classical matrix examples in Lie algebras and Lie bracket",
-      "Locate where each hypothesis on the alternating bracket, Jacobi identity and classical matrix examples is used in the proof"
+      "Enunciar o teorema para álgebras de Lie e colchete de Lie com todas as hipóteses sobre o colchete alternado, a identidade de Jacobi e os exemplos matriciais clássicos",
+      "Reconstruir o passo da demonstração para o colchete alternado, a identidade de Jacobi e os exemplos matriciais clássicos em álgebras de Lie e colchete de Lie",
+      "Localizar onde cada hipótese sobre o colchete alternado, a identidade de Jacobi e os exemplos matriciais clássicos é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Lie algebras and Lie bracket step by step",
-      "Test a limiting case or counterexample for the alternating bracket, Jacobi identity and classical matrix examples",
-      "Correct the misconception about the alternating bracket, Jacobi identity and classical matrix examples with explicit conditions"
+      "Realizar o cálculo resolvido para álgebras de Lie e colchete de Lie passo a passo",
+      "Testar um caso limite ou contraexemplo para o colchete alternado, a identidade de Jacobi e os exemplos matriciais clássicos",
+      "Corrigir o equívoco sobre o colchete alternado, a identidade de Jacobi e os exemplos matriciais clássicos com condições explícitas"
     ]
   }
 ]

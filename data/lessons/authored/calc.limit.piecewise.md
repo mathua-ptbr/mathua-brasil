@@ -1,21 +1,21 @@
-# Limits of piecewise functions
+# Limites de funções definidas por partes
 
-A piecewise function changes its rule at a boundary. Its limit there depends on what each side approaches, not on the value assigned at the boundary. The two one-sided limits decide everything.
+Uma função definida por partes muda sua lei de formação em uma fronteira. Seu limite nesse ponto depende do que cada lado se aproxima, não do valor atribuído na fronteira. Os dois limites laterais decidem tudo.
 
-## Approach from each side
+## Aproximação por cada lado
 
-Evaluate the left-hand limit with the rule that governs inputs below the boundary. Evaluate the right-hand limit with the rule above it. The boundary value itself is irrelevant to either limit, because a limit describes the approach, not the arrival.
+Calcule o limite à esquerda com a lei de formação que governa os valores de entrada abaixo da fronteira. Calcule o limite à direita com a lei acima dela. O valor da fronteira em si é irrelevante para qualquer um dos limites, porque um limite descreve a aproximação, não a chegada.
 
-If both one-sided limits agree, the two-sided limit exists and equals that common value. If they disagree, the limit does not exist, even though both one-sided limits do. A jump in the graph is exactly this disagreement.
+Se ambos os limites laterais coincidem, o limite bilateral existe e é igual a esse valor comum. Se eles não coincidem, o limite não existe, ainda que ambos os limites laterais existam. Um salto no gráfico é exatamente essa discordância.
 
-## The boundary itself
+## A própria fronteira
 
-The function may be defined at the boundary, undefined there, or defined with a value that matches neither side. None of those choices changes the limit. They only affect continuity.
+A função pode estar definida na fronteira, indefinida ali, ou definida com um valor que não corresponde a nenhum dos lados. Nenhuma dessas escolhas altera o limite. Elas afetam apenas a continuidade.
 
-Continuity at the boundary requires three things: the limit exists, the function is defined there, and the two agree. A removable gap can be repaired by redefining one point; a jump cannot be repaired by changing a single value.
+A continuidade na fronteira exige três coisas: o limite existe, a função está definida ali, e os dois coincidem. Uma descontinuidade removível pode ser corrigida redefinindo um único ponto; um salto não pode ser corrigido alterando um único valor.
 
-## Choosing a constant
+## Escolha de uma constante
 
-Many piecewise problems ask for the constant that makes the pieces meet. Compute both one-sided limits, set them equal, and solve for the unknown. The result is the value that removes the jump.
+Muitos problemas com funções definidas por partes pedem a constante que faz os trechos se encontrarem. Calcule ambos os limites laterais, iguale-os e resolva para a incógnita. O resultado é o valor que elimina o salto.
 
-Check the answer by substituting it back into both branches. If the two heights now match, the function is continuous. If they do not, the algebra or the branch assignment is wrong.
+Verifique a resposta substituindo-a de volta em ambos os ramos. Se as duas alturas agora coincidem, a função é contínua. Se não coincidem, a álgebra ou a atribuição dos ramos está errada.

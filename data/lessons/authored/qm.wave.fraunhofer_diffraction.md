@@ -1,48 +1,48 @@
-# Single-slit and grating Fraunhofer diffraction
+# Difração de Fraunhofer por fenda simples e por rede de difração
 
-Whenever a wavefront passes through a finite aperture, Huygens-Fresnel secondary wavelets spread around the edges and interfere. In the Fraunhofer (far-field) limit $L \gg a^2/\lambda$ for aperture width $a$, the far-field screen amplitude is the spatial Fourier transform of the aperture transmission function. Single-slit diffraction explains why narrower apertures spread waves wider and modulates double-slit fringes, while multi-slit diffraction gratings disperse wavelengths with high chromatic resolving power for atomic spectroscopy.
+Sempre que uma frente de onda atravessa uma abertura finita, as ondaletas secundárias de Huygens-Fresnel se espalham pelas bordas e interferem. No limite de Fraunhofer (campo distante) $L \gg a^2/\lambda$ para largura de abertura $a$, a amplitude no anteparo distante é a transformada de Fourier espacial da função de transmissão da abertura. A difração por fenda simples explica por que aberturas mais estreitas espalham as ondas mais amplamente e modula as franjas de fenda dupla, enquanto redes de difração de múltiplas fendas dispersam comprimentos de onda com alto poder de resolução cromática para espectroscopia atômica.
 
-## Single-slit diffraction minima and central width
+## Mínimos de difração por fenda simples e largura central
 
-Pairing strips separated by $a/2$ across a slit of width $a$ shows complete cancellation whenever $a\sin\theta = m\lambda$ ($m = \pm 1, \pm 2, \dots$; $m = 0$ is the central peak). The central bright lobe has twice the width of secondary lobes, spanning $W = 2\lambda L/a$ at small angles.
+Emparelhar faixas separadas por $a/2$ ao longo de uma fenda de largura $a$ mostra cancelamento completo sempre que $a\sin\theta = m\lambda$ ($m = \pm 1, \pm 2, \dots$; $m = 0$ é o pico central). O lóbulo brilhante central tem o dobro da largura dos lóbulos secundários, abrangendo $W = 2\lambda L/a$ em ângulos pequenos.
 
-## Single-slit Fraunhofer intensity profile
+## Perfil de intensidade de Fraunhofer por fenda simples
 
-Integrating wavelets across $[-a/2, a/2]$ yields $I(\theta) = I_0(\sin\beta/\beta)^2$ with $\beta = (\pi a\sin\theta)/\lambda$. Because the first side peak near $\beta \approx 1.43\pi$ reaches only $4.7\%$ of $I_0$, most power stays inside the central peak.
+Integrar as ondaletas ao longo de $[-a/2, a/2]$ fornece $I(\theta) = I_0(\sin\beta/\beta)^2$ com $\beta = (\pi a\sin\theta)/\lambda$. Como o primeiro pico lateral próximo de $\beta \approx 1,43\pi$ atinge apenas $4,7\%$ de $I_0$, a maior parte da potência permanece dentro do pico central.
 
-## Diffraction gratings and chromatic resolving power
+## Redes de difração e poder de resolução cromática
 
-An $N$-slit grating of period $d$ produces sharp principal maxima at $d\sin\theta = m\lambda$ ($m \in \mathbb{Z}$) with peak intensity $N^2 I_1$. Because the adjacent zero lies at phase shift $\pi/N$, the chromatic resolving power in order $m$ is $R = \lambda/\Delta\lambda = m N$.
+Uma rede de $N$ fendas de período $d$ produz máximos principais nítidos em $d\sin\theta = m\lambda$ ($m \in \mathbb{Z}$) com intensidade de pico $N^2 I_1$. Como o zero adjacente está em defasagem $\pi/N$, o poder de resolução cromática na ordem $m$ é $R = \lambda/\Delta\lambda = m N$.
 
-## Definition
+## Definição
 
-For slit width $a > 0$ ($\mathrm{m}$), grating spacing $d > 0$ ($\mathrm{m}$), illuminated slit count $N \ge 2$ and wavelength $\lambda > 0$ ($\mathrm{m}$, dimension $L$), define $\beta = (\pi a\sin\theta)/\lambda$ ($\mathrm{rad}$). In the Fraunhofer regime $L \gg a^2/\lambda$:
+Para largura de fenda $a > 0$ ($\mathrm{m}$), espaçamento da rede $d > 0$ ($\mathrm{m}$), número de fendas iluminadas $N \ge 2$ e comprimento de onda $\lambda > 0$ ($\mathrm{m}$, dimensão $L$), defina $\beta = (\pi a\sin\theta)/\lambda$ ($\mathrm{rad}$). No regime de Fraunhofer $L \gg a^2/\lambda$:
 $$I_{\text{slit}}(\theta) = I_0\left(\frac{\sin\beta}{\beta}\right)^2, \qquad a\sin\theta_m = m\lambda \quad (m \in \mathbb{Z}\setminus\{0\}),$$
-$$d\sin\theta_m = m\lambda \quad (\text{grating maxima}), \qquad R = \frac{\lambda}{\Delta\lambda} = m N.$$
+$$d\sin\theta_m = m\lambda \quad (\text{máximos da rede}), \qquad R = \frac{\lambda}{\Delta\lambda} = m N.$$
 
-## Derivation
+## Dedução
 
-Integrating uniform amplitude $E_0/a$ over $u \in [-a/2, a/2]$ with phase $-k u\sin\theta$ yields
+Integrar a amplitude uniforme $E_0/a$ ao longo de $u \in [-a/2, a/2]$ com fase $-k u\sin\theta$ fornece
 $$E(\theta) = \frac{E_0}{a}\int_{-a/2}^{a/2} e^{-i k u\sin\theta}\,\mathrm{d}u = E_0\frac{\sin\beta}{\beta}, \qquad \beta = \frac{\pi a\sin\theta}{\lambda}.$$
-Thus $I(\theta) = I_0(\sin\beta/\beta)^2$ vanishes at $a\sin\theta = m\lambda$ ($m \neq 0$). For $N$ slits spaced by $d$, geometric summation multiplies $I_{\text{slit}}$ by $(\sin N\alpha/\sin\alpha)^2$ ($\alpha = \pi d\sin\theta/\lambda$); matching first zero width $\Delta\alpha = \pi/N$ to order-$m$ dispersion gives $R = mN$.
+Assim, $I(\theta) = I_0(\sin\beta/\beta)^2$ se anula em $a\sin\theta = m\lambda$ ($m \neq 0$). Para $N$ fendas espaçadas por $d$, a soma geométrica multiplica $I_{\text{slit}}$ por $(\sin N\alpha/\sin\alpha)^2$ ($\alpha = \pi d\sin\theta/\lambda$); igualar a largura do primeiro zero $\Delta\alpha = \pi/N$ à dispersão de ordem $m$ fornece $R = mN$.
 
-## Worked example
+## Exemplo resolvido
 
-A grating has $500\,\text{lines/mm}$ illuminated across $4.0\,\mathrm{mm}$ by normal-incidence light ($\lambda = 600\,\mathrm{nm}$). Find $d$, $\theta_1$, $m_{\max}$ and third-order $R$.
+Uma rede tem $500\,\text{linhas/mm}$ iluminada ao longo de $4,0\,\mathrm{mm}$ por luz em incidência normal ($\lambda = 600\,\mathrm{nm}$). Determine $d$, $\theta_1$, $m_{\max}$ e $R$ de terceira ordem.
 
-1. Spacing $d = 1\,\mathrm{mm}/500 = 2000\,\mathrm{nm}$; slit count $N = 4.0 \times 500 = 2000$.
-2. First order: $\sin\theta_1 = \lambda/d = 600/2000 = 0.30 \implies \theta_1 \approx 17.46^\circ$.
-3. Max order: $m_{\max} = \lfloor 2000/600 \rfloor = 3$.
-4. Resolving power: $R = 3 \times 2000 = 6000$, resolving $\Delta\lambda = 600/6000 = 0.10\,\mathrm{nm}$. Unit check: dimensionless $R$.
+1. Espaçamento $d = 1\,\mathrm{mm}/500 = 2000\,\mathrm{nm}$; número de fendas $N = 4,0 \times 500 = 2000$.
+2. Primeira ordem: $\sin\theta_1 = \lambda/d = 600/2000 = 0,30 \implies \theta_1 \approx 17,46^\circ$.
+3. Ordem máxima: $m_{\max} = \lfloor 2000/600 \rfloor = 3$.
+4. Poder de resolução: $R = 3 \times 2000 = 6000$, resolvendo $\Delta\lambda = 600/6000 = 0,10\,\mathrm{nm}$. Verificação de unidades: $R$ é adimensional.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-When $a \gg \lambda$, $\theta_1 \approx \lambda/a \to 0$ recovers the sharp geometric shadow. When $a \le \lambda$, no dark minima exist and light spreads over the full forward hemisphere. At near distances $L \lesssim a^2/\lambda$ (Fresnel diffraction), quadratic phase terms break the simple Fourier-transform formula.
+Quando $a \gg \lambda$, $\theta_1 \approx \lambda/a \to 0$ recupera a sombra geométrica nítida. Quando $a \le \lambda$, não existem mínimos escuros e a luz se espalha por todo o hemisfério frontal. A distâncias próximas $L \lesssim a^2/\lambda$ (difração de Fresnel), os termos de fase quadrática quebram a fórmula simples da transformada de Fourier.
 
-### Common mistake
+### Erro comum
 
-Students often mistake the single-slit minimum equation $a\sin\theta = m\lambda$ ($m \neq 0$) for bright fringes because it mirrors the grating maximum formula $d\sin\theta = m\lambda$. Single-slit integer multiples locate dark zeros whereas grating integer multiples locate bright principal peaks.
+Os estudantes frequentemente confundem a equação de mínimo por fenda simples $a\sin\theta = m\lambda$ ($m \neq 0$) com franjas brilhantes porque ela espelha a fórmula de máximo da rede $d\sin\theta = m\lambda$. Múltiplos inteiros na fenda simples localizam zeros escuros, enquanto múltiplos inteiros na rede localizam picos principais brilhantes.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Coherence and Young's double-slit interference and Fourier transforms and ODEs. It leads directly to Circular apertures and the Rayleigh resolution criterion.
+Esta aula se baseia em Coerência e interferência de fenda dupla de Young e em Transformadas de Fourier e EDOs. Ela leva diretamente a Aberturas circulares e ao critério de resolução de Rayleigh.

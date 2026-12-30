@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local triviality and sections",
-    "section": "Local Triviality and Sections",
+    "label": "Trivialidade local e seções",
+    "section": "Trivialidade Local e Seções",
     "subgoals": [
-      "State the local product condition over U",
-      "Define a section as a right inverse of the projection",
-      "Test the cylinder for a global section"
+      "Enunciar a condição de produto local sobre U",
+      "Definir uma seção como inversa à direita da projeção",
+      "Testar o cilindro para uma seção global"
     ]
   },
   {
-    "label": "Vector bundles and twisting",
-    "section": "Vector Bundles and Twisting",
+    "label": "Fibrados vetoriais e torção",
+    "section": "Fibrados Vetoriais e Torção",
     "subgoals": [
-      "Define a vector bundle via linear transitions",
-      "Explain the half-twist in the Mobius strip",
-      "Argue the Mobius strip has no nowhere-zero section"
+      "Definir um fibrado vetorial por meio de transições lineares",
+      "Explicar a meia-torção na fita de Möbius",
+      "Argumentar que a fita de Möbius não tem seção que não se anula em nenhum ponto"
     ]
   },
   {
-    "label": "Clutching and the Hopf fibration",
-    "section": "Clutching and the Hopf Fibration",
+    "label": "Colagem e a fibração de Hopf",
+    "section": "Colagem e a Fibrilação de Hopf",
     "subgoals": [
-      "Glue hemisphere bundles via an equator transition map",
-      "Write the Hopf map from S-3 to S-2",
-      "Conclude S-3 is not the product S-2 cross S-1"
+      "Colar fibrados dos hemisférios por meio de uma aplicação de transição no equador",
+      "Escrever a aplicação de Hopf de S-3 em S-2",
+      "Concluir que S-3 não é o produto S-2 vezes S-1"
     ]
   }
 ]

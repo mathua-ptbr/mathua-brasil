@@ -1,35 +1,35 @@
-# Length and distance
+# Comprimento e distância
 
-Length is the integral of speed, and Riemannian distance is the infimum of curve lengths. This distance makes each connected Riemannian manifold a metric space with the manifold topology.
+O comprimento é a integral da velocidade, e a distância riemanniana é o ínfimo dos comprimentos das curvas. Essa distância torna cada variedade riemanniana conexa um espaço métrico com a topologia da variedade.
 
-## Definition
+## Definição
 
-For a piecewise smooth curve $\gamma:[a,b]\to(M,g)$ its length is
+Para uma curva suave por partes $\gamma:[a,b]\to(M,g)$, seu comprimento é
 $$L_g(\gamma)=\int_a^b\sqrt{g_{\gamma(t)}(\gamma'(t),\gamma'(t))}\,dt.$$
-For $p,q\in M$ in the same connected component,
+Para $p,q\in M$ na mesma componente conexa,
 $$d_g(p,q)=\inf\{L_g(\gamma):\gamma(a)=p,\ \gamma(b)=q\},$$
-where the infimum runs over piecewise smooth curves. If $M$ is disconnected, the distance between different components is infinite. Length is invariant under smooth reparameterization. A curve is a geodesic segment if it is locally minimizing and has constant speed in affine parameter.
+onde o ínfimo é tomado sobre curvas suaves por partes. Se $M$ é desconexa, a distância entre componentes diferentes é infinita. O comprimento é invariante sob reparametrização suave. Uma curva é um segmento geodésico se é localmente minimizante e tem velocidade constante em parâmetro afim.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** On a connected Riemannian manifold $(M,g)$, $d_g$ is a metric: it is nonnegative, $d_g(p,q)=0$ if and only if $p=q$, symmetric and satisfies the triangle inequality. Its topology equals the manifold topology. On a compact manifold $(M,d_g)$ is complete and bounded, and local distance in a chart is equivalent to Euclidean distance on compact sub-balls.
+**Teorema.** Em uma variedade riemanniana conexa $(M,g)$, $d_g$ é uma métrica: é não negativa, $d_g(p,q)=0$ se e somente se $p=q$, simétrica e satisfaz a desigualdade triangular. Sua topologia coincide com a topologia da variedade. Em uma variedade compacta, $(M,d_g)$ é completa e limitada, e a distância local em uma carta é equivalente à distância euclidiana em sub-bolas compactas.
 
-**Proof sketch.** Positivity follows because a smooth curve joining distinct points has nonzero speed on a subinterval, while the constant curve gives $d_g(p,p)=0$. Reversing parameterization preserves the speed integral, giving symmetry. Concatenating curves from $p$ to $q$ and from $q$ to $r$ makes the length additive, and taking infima gives the triangle inequality. Continuity and positive definiteness of $g$ bound speeds between positive constants on a compact coordinate ball, giving the local comparison with Euclidean distance. Compactness yields a finite cover by such balls and completeness.
+**Esboço da demonstração.** A positividade decorre do fato de que uma curva suave que une pontos distintos tem velocidade não nula em um subintervalo, enquanto a curva constante fornece $d_g(p,p)=0$. Inverter a parametrização preserva a integral da velocidade, o que dá a simetria. Concatenar curvas de $p$ a $q$ e de $q$ a $r$ torna o comprimento aditivo, e tomar ínfimos fornece a desigualdade triangular. A continuidade e a positividade definida de $g$ limitam as velocidades entre constantes positivas em uma bola coordenada compacta, o que dá a comparação local com a distância euclidiana. A compacidade fornece uma cobertura finita por tais bolas e a completude.
 
-## Worked example
+## Exemplo resolvido
 
-In the Euclidean plane the segment from $(0,0)$ to $(3,4)$ has
+No plano euclidiano, o segmento de $(0,0)$ a $(3,4)$ tem
 $$L=\int_0^1\sqrt{3^2+4^2}\,dt=5.$$
-The triangle inequality shows no shorter curve joins these endpoints. On a circle of circumference 10, if one oriented arc between two points has length 7, the other has length 3, so the Riemannian distance is $\min(7,3)=3$.
+A desigualdade triangular mostra que nenhuma curva mais curta une esses extremos. Em uma circunferência de comprimento 10, se um arco orientado entre dois pontos tem comprimento 7, o outro tem comprimento 3, de modo que a distância riemanniana é $\min(7,3)=3$.
 
-## Counterexample
+## Contraexemplo
 
-In the punctured plane $\mathbb R^2\setminus\{0\}$ the points $(-1,0)$ and $(1,0)$ have distance 2, because curves avoiding the origin have lengths approaching 2 from above. No curve in the punctured plane attains length 2, so a shortest curve need not exist. Also the closed ball around $(1,0)$ of radius 2 is bounded and closed but not compact because the Cauchy sequence $(1/n,0)$ has no limit in the punctured plane.
+No plano perfurado $\mathbb R^2\setminus\{0\}$, os pontos $(-1,0)$ e $(1,0)$ têm distância 2, pois as curvas que evitam a origem têm comprimentos que se aproximam de 2 por valores maiores. Nenhuma curva no plano perfurado atinge comprimento 2, logo uma curva mais curta pode não existir. Além disso, a bola fechada em torno de $(1,0)$ de raio 2 é limitada e fechada, mas não é compacta, pois a sequência de Cauchy $(1/n,0)$ não tem limite no plano perfurado.
 
-## Common misconceptions
+## Erros comuns
 
-The Riemannian distance is not always achieved by a minimizing geodesic; Hopf-Rinow guarantees this in complete manifolds, not in incomplete models such as the punctured plane. Length is also not the length of a coordinate straight line in an arbitrary chart; the metric integrand matters.
+A distância riemanniana nem sempre é atingida por uma geodésica minimizante; o teorema de Hopf-Rinow garante isso em variedades completas, mas não em modelos incompletos como o plano perfurado. O comprimento também não é o comprimento de uma reta coordenada em uma carta arbitrária; o integrando da métrica importa.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on Riemannian metrics and arc length. It leads to geodesics, metric completeness and Hopf-Rinow.
+Baseia-se em métricas riemannianas e comprimento de arco. Conduz a geodésicas, completude métrica e Hopf-Rinow.

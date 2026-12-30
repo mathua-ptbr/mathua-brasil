@@ -1,29 +1,29 @@
 [
   {
-    "label": "One index for the whole domain",
-    "section": "One index for the whole domain",
+    "label": "Um único índice para todo o domínio",
+    "section": "Um índice para todo o domínio",
     "subgoals": [
-      "Bound the whole sup of the error",
-      "Use one index for every point",
-      "Contrast with pointwise convergence"
+      "Limitar todo o supremo do erro",
+      "Usar um único índice para cada ponto",
+      "Contrastar com a convergência pontual"
     ]
   },
   {
-    "label": "The sup norm criterion",
-    "section": "The sup norm criterion",
+    "label": "O critério da norma do supremo",
+    "section": "O critério da norma do supremo",
     "subgoals": [
-      "Form the sup of the error",
-      "Send the sup to zero",
-      "Recover the definition at every point"
+      "Formar o supremo do erro",
+      "Fazer o supremo tender a zero",
+      "Recuperar a definição em cada ponto"
     ]
   },
   {
-    "label": "What uniformity buys",
-    "section": "What uniformity buys",
+    "label": "O que a uniformidade proporciona",
+    "section": "O que a uniformidade garante",
     "subgoals": [
-      "Get continuity of the limit",
-      "Interchange the limit with the integral",
-      "Apply it term by term to a series"
+      "Obter a continuidade do limite",
+      "Permutar o limite com a integral",
+      "Aplicá-lo termo a termo a uma série"
     ]
   }
 ]

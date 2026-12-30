@@ -1,48 +1,48 @@
 [
   {
-    "label": "6.3 Volumes of Revolution: Cylindrical Shells",
-    "section": "6.3 Volumes of Revolution: Cylindrical Shells",
+    "label": "6.3 Volumes de Revolução: Cascas Cilíndricas",
+    "section": "6.3 Volumes de Revolução: Cascas Cilíndricas",
     "subgoals": [
-      "Rotate the region and pick shells vs washers",
-      "Set up 2 pi integral of radius*height dx",
-      "Preview shell for rotation around y-axis"
+      "Girar a região e escolher cascas em vez de anéis",
+      "Montar a integral 2 pi de raio*altura dx",
+      "Pré-visualizar a casca para rotação em torno do eixo y"
     ],
     "visual": {
       "type": "calc.solidrev",
-      "title": "Two partitions, one volume",
-      "caption": "The body is swept from the drawn profile. A disk slice is a thin cylinder, a washer slice is a thin annulus and a shell slice is a thin tube. Each readout is the integral of that slice over the interval. Disks and washers share one body about the horizontal axis; the shell body is a second solid about the vertical axis, so its volume is not meant to match theirs.",
+      "title": "Duas partições, um volume",
+      "caption": "O sólido é gerado a partir do perfil desenhado. Uma fatia de disco é um cilindro fino, uma fatia de anel é um anel fino e uma fatia de casca é um tubo fino. Cada leitura é a integral dessa fatia ao longo do intervalo. Discos e anéis compartilham um mesmo sólido em torno do eixo horizontal; o sólido de cascas é um segundo sólido em torno do eixo vertical, portanto seu volume não precisa coincidir com o deles.",
       "params": {
         "mode": "shell",
         "slice": 1.2
       },
       "predict": {
-        "question": "In the shell formula V = 2π ∫ x f(x) dx, what is x?",
+        "question": "Na fórmula das cascas V = 2π ∫ x f(x) dx, o que é x?",
         "options": [
-          "The height of the shell",
-          "The distance from the axis of rotation",
-          "The thickness of the shell"
+          "A altura da casca",
+          "A distância até o eixo de rotação",
+          "A espessura da casca"
         ],
         "answer": 1,
-        "explain": "The shell sits at radius x, so its circumference is 2πx. The height is f(x) and the thickness is dx; the radius is the distance from the axis."
+        "explain": "A casca está no raio x, então seu comprimento de circunferência é 2πx. A altura é f(x) e a espessura é dx; o raio é a distância até o eixo."
       }
     }
   },
   {
-    "label": "The Method of Cylindrical Shells",
-    "section": "The Method of Cylindrical Shells",
+    "label": "O Método das Cascas Cilíndricas",
+    "section": "O Método das Cascas Cilíndricas",
     "subgoals": [
-      "Read radius = x and height = f(x)",
-      "Multiply shell area 2 pi x*f(x)",
-      "Integrate 2 pi integral of x*x^2 over [0,1] = pi/2"
+      "Ler raio = x e altura = f(x)",
+      "Multiplicar a área da casca 2 pi x*f(x)",
+      "Integrar 2 pi integral de x*x^2 em [0,1] = pi/2"
     ]
   },
   {
-    "label": "Rule: The Method of Cylindrical Shells",
-    "section": "Rule: The Method of Cylindrical Shells",
+    "label": "Regra: O Método das Cascas Cilíndricas",
+    "section": "Regra: O Método das Cascas Cilíndricas",
     "subgoals": [
-      "Assemble V = 2 pi integral of (radius)(height) dx",
-      "Identify radius and height in the figure",
-      "Evaluate the shell integral for the example"
+      "Montar V = 2 pi integral de (raio)(altura) dx",
+      "Identificar o raio e a altura na figura",
+      "Calcular a integral das cascas para o exemplo"
     ]
   }
 ]

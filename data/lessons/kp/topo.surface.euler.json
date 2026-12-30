@@ -1,29 +1,29 @@
 [
   {
-    "label": "Orientable surfaces",
-    "section": "Orientable surfaces",
+    "label": "Superfícies orientáveis",
+    "section": "Superfícies orientáveis",
     "subgoals": [
-      "Apply two minus twice the genus",
-      "Compute the torus",
-      "Compute genus three"
+      "Aplicar dois menos o dobro do gênero",
+      "Calcular o toro",
+      "Calcular o gênero três"
     ]
   },
   {
-    "label": "Nonorientable surfaces",
-    "section": "Nonorientable surfaces",
+    "label": "Superfícies não orientáveis",
+    "section": "Superfícies não orientáveis",
     "subgoals": [
-      "Apply two minus the crosscap number",
-      "Compute the Klein bottle",
-      "Compute four crosscaps"
+      "Aplicar dois menos o número de crosscaps",
+      "Calcular a garrafa de Klein",
+      "Calcular quatro crosscaps"
     ]
   },
   {
-    "label": "Boundary",
-    "section": "Boundary",
+    "label": "Fronteira",
+    "section": "Fronteira",
     "subgoals": [
-      "Subtract one per boundary circle",
-      "Compute the annulus",
-      "Compute the pair of pants"
+      "Subtrair um por círculo de fronteira",
+      "Calcular a coroa circular",
+      "Calcular o par de calças"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sigma-algebra closure",
-    "section": "Sigma-algebra closure",
+    "label": "Fechamento da sigma-álgebra",
+    "section": "Fechamento da sigma-álgebra",
     "subgoals": [
-      "Write the governing relation for measurable sets",
-      "Substitute the given values in the sigma-algebra closure step",
-      "Simplify and state the sigma-algebra closure result"
+      "Escreva a relação que rege os conjuntos mensuráveis",
+      "Substitua os valores dados na etapa de fechamento da sigma-álgebra",
+      "Simplifique e apresente o resultado do fechamento da sigma-álgebra"
     ]
   },
   {
-    "label": "Preimages",
-    "section": "Preimages",
+    "label": "Pré-imagens",
+    "section": "Pré-imagens",
     "subgoals": [
-      "Write the governing relation for measurable sets",
-      "Substitute the given values in the preimages step",
-      "Simplify and state the preimages result"
+      "Escreva a relação que rege os conjuntos mensuráveis",
+      "Substitua os valores dados na etapa de pré-imagens",
+      "Simplifique e apresente o resultado das pré-imagens"
     ]
   },
   {
-    "label": "Countable unions",
-    "section": "Countable unions",
+    "label": "Uniões enumeráveis",
+    "section": "Uniões enumeráveis",
     "subgoals": [
-      "Write the governing relation for measurable sets",
-      "Substitute the given values in the countable unions step",
-      "Simplify and state the countable unions result"
+      "Escreva a relação que rege os conjuntos mensuráveis",
+      "Substitua os valores dados na etapa de uniões enumeráveis",
+      "Simplifique e apresente o resultado das uniões enumeráveis"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The expansion",
-    "section": "The expansion",
+    "label": "A expansão",
+    "section": "A expansão",
     "subgoals": [
-      "Expand the root",
-      "Find the period",
-      "Write a convergent"
+      "Expandir a raiz",
+      "Encontrar o período",
+      "Escrever um convergente"
     ]
   },
   {
-    "label": "The congruence",
-    "section": "The congruence",
+    "label": "A congruência",
+    "section": "A congruência",
     "subgoals": [
-      "Square the numerator",
-      "Subtract n times the square",
-      "Record the remainder"
+      "Elevar o numerador ao quadrado",
+      "Subtrair n vezes o quadrado",
+      "Registrar o resto"
     ]
   },
   {
-    "label": "Combining relations",
-    "section": "Combining relations",
+    "label": "Combinando relações",
+    "section": "Combinando relações",
     "subgoals": [
-      "Collect smooth values",
-      "Reduce exponents",
-      "Extract a factor"
+      "Coletar valores suaves",
+      "Reduzir expoentes",
+      "Extrair um fator"
     ]
   }
 ]

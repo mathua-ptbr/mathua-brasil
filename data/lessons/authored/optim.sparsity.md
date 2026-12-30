@@ -1,21 +1,21 @@
-# Sparsity in optimization
+# Esparsidade em otimização
 
-A sparse model has mostly zero coefficients. Storing only the nonzeros makes large problems tractable.
+Um modelo esparso tem coeficientes majoritariamente nulos. Armazenar apenas os não nulos torna grandes problemas tratáveis.
 
-## Nonzeros
+## Não nulos
 
-A sparse matrix stores its nonzero entries with their row and column indices. The count of nonzeros, not the row count times the column count, sets the cost.
+Uma matriz esparsa armazena suas entradas não nulas com seus índices de linha e coluna. A contagem de não nulos, e não o número de linhas vezes o número de colunas, define o custo.
 
-## Storage
+## Armazenamento
 
-Coordinate storage keeps a triple per nonzero. Compressed storage keeps the values plus one index per column, which is smaller and faster to scan.
+O armazenamento por coordenadas guarda uma tripla por não nulo. O armazenamento comprimido guarda os valores mais um índice por coluna, o que é menor e mais rápido de percorrer.
 
-## Work
+## Trabalho
 
-A sparse matrix-vector product touches each nonzero once. Its cost is proportional to the nonzero count, which is why a dense method becomes affordable on a sparse model.
+Um produto matriz-vetor esparso toca cada não nulo uma vez. Seu custo é proporcional à contagem de não nulos, e é por isso que um método denso se torna acessível em um modelo esparso.
 
-To check your understanding, count nonzeros, size coordinate storage and cost a product.
+Para verificar sua compreensão, conte os não nulos, dimensione o armazenamento por coordenadas e calcule o custo de um produto.
 
-Sparsity is the structure that makes a large problem look small.
+A esparsidade é a estrutura que faz um grande problema parecer pequeno.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

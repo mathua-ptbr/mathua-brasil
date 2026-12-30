@@ -1,7 +1,7 @@
 [
   {
     "id": "topo.basics.metric",
-    "label": "Metric spaces",
+    "label": "Espaços métricos",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -16,7 +16,7 @@
   },
   {
     "id": "topo.basics.open_closed",
-    "label": "Open and closed sets",
+    "label": "Conjuntos abertos e fechados",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -30,7 +30,7 @@
   },
   {
     "id": "topo.basics.continuous",
-    "label": "Continuity in topological spaces",
+    "label": "Continuidade em espaços topológicos",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -45,7 +45,7 @@
   },
   {
     "id": "topo.compact",
-    "label": "Compact sets",
+    "label": "Conjuntos compactos",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -60,7 +60,7 @@
   },
   {
     "id": "topo.connected",
-    "label": "Connected spaces",
+    "label": "Espaços conexos",
     "domain": "topology",
     "subdomain": "topology.connected",
     "grading_type": "numeric",
@@ -74,7 +74,7 @@
   },
   {
     "id": "topo.hausdorff",
-    "label": "Hausdorff spaces",
+    "label": "Espaços de Hausdorff",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -89,7 +89,7 @@
   },
   {
     "id": "topo.quotient",
-    "label": "Quotient topology",
+    "label": "Topologia quociente",
     "domain": "topology",
     "subdomain": "topology.constructions",
     "grading_type": "numeric",
@@ -103,7 +103,7 @@
   },
   {
     "id": "topo.product",
-    "label": "Product topology",
+    "label": "Topologia produto",
     "domain": "topology",
     "subdomain": "topology.constructions",
     "grading_type": "numeric",
@@ -117,7 +117,7 @@
   },
   {
     "id": "topo.urysohn",
-    "label": "Urysohn's lemma",
+    "label": "Lema de Urysohn",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -131,7 +131,7 @@
   },
   {
     "id": "topo.metrization",
-    "label": "Urysohn metrization theorem",
+    "label": "Teorema de metrizabilidade de Urysohn",
     "domain": "topology",
     "subdomain": "topology.metrization",
     "grading_type": "numeric",
@@ -146,7 +146,7 @@
   },
   {
     "id": "topo.connected.path",
-    "label": "Path-connected spaces",
+    "label": "Espaços conexos por caminhos",
     "domain": "topology",
     "subdomain": "topology.connected",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "topo.compact.local",
-    "label": "Local compactness",
+    "label": "Compacidade local",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -174,7 +174,7 @@
   },
   {
     "id": "topo.separation.tietze",
-    "label": "Tietze extension theorem",
+    "label": "Teorema de extensão de Tietze",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -188,7 +188,7 @@
   },
   {
     "id": "topo.homotopy",
-    "label": "Homotopy and fundamental group",
+    "label": "Homotopia e grupo fundamental",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -203,7 +203,7 @@
   },
   {
     "id": "topo.manifold",
-    "label": "Topological manifolds",
+    "label": "Variedades topológicas",
     "domain": "topology",
     "subdomain": "topology.manifolds",
     "grading_type": "numeric",
@@ -218,7 +218,7 @@
   },
   {
     "id": "topo.connected.local_path",
-    "label": "Locally path-connected spaces",
+    "label": "Espaços localmente conexos por caminhos",
     "domain": "topology",
     "subdomain": "topology.connected",
     "grading_type": "numeric",
@@ -232,7 +232,7 @@
   },
   {
     "id": "topo.compact.one_point",
-    "label": "One-point compactification",
+    "label": "Compactificação por um ponto",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -246,7 +246,7 @@
   },
   {
     "id": "topo.separation.completely_regular",
-    "label": "Completely regular spaces",
+    "label": "Espaços completamente regulares",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -260,7 +260,7 @@
   },
   {
     "id": "topo.homotopy.fundamental",
-    "label": "Fundamental group calculations",
+    "label": "Cálculos do grupo fundamental",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -274,7 +274,7 @@
   },
   {
     "id": "topo.manifold.orientability",
-    "label": "Orientability of manifolds",
+    "label": "Orientabilidade de variedades",
     "domain": "topology",
     "subdomain": "topology.manifolds",
     "grading_type": "numeric",
@@ -288,7 +288,7 @@
   },
   {
     "id": "topo.embedding",
-    "label": "Embedding theorems",
+    "label": "Teoremas de imersão",
     "domain": "topology",
     "subdomain": "topology.manifolds",
     "grading_type": "numeric",
@@ -302,7 +302,7 @@
   },
   {
     "id": "topo.knot",
-    "label": "Knot theory basics",
+    "label": "Noções básicas de teoria dos nós",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -316,7 +316,7 @@
   },
   {
     "id": "topo.cohomology",
-    "label": "Cohomology",
+    "label": "Cohomologia",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -330,7 +330,7 @@
   },
   {
     "id": "topo.compactification.stone_cech",
-    "label": "Stone-\u010cech compactification",
+    "label": "Compactificação de Stone-Čech",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -345,7 +345,7 @@
   },
   {
     "id": "topo.dimension",
-    "label": "Lebesgue covering dimension",
+    "label": "Dimensão de recobrimento de Lebesgue",
     "domain": "topology",
     "subdomain": "topology.dimension",
     "grading_type": "numeric",
@@ -359,7 +359,7 @@
   },
   {
     "id": "topo.covering",
-    "label": "Covering spaces",
+    "label": "Espaços de recobrimento",
     "domain": "topology",
     "subdomain": "topology.covering",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "topo.fundamental.van_kampen",
-    "label": "Van Kampen theorem",
+    "label": "Teorema de Van Kampen",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -389,7 +389,7 @@
   },
   {
     "id": "topo.fiber_bundle",
-    "label": "Fiber bundles",
+    "label": "Fibrados",
     "domain": "topology",
     "subdomain": "topology.manifolds",
     "grading_type": "numeric",
@@ -404,7 +404,7 @@
   },
   {
     "id": "topo.homology.cellular",
-    "label": "Cellular homology",
+    "label": "Homologia celular",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -419,7 +419,7 @@
   },
   {
     "id": "topo.cohomology.de_rham",
-    "label": "De Rham cohomology",
+    "label": "Cohomologia de de Rham",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -434,7 +434,7 @@
   },
   {
     "id": "topo.metric.ball",
-    "label": "Open balls",
+    "label": "Bolas abertas",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -448,7 +448,7 @@
   },
   {
     "id": "topo.metric.interior",
-    "label": "Interior, closure and boundary",
+    "label": "Interior, fecho e fronteira",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -462,7 +462,7 @@
   },
   {
     "id": "topo.metric.limit_point",
-    "label": "Limit points",
+    "label": "Pontos de acumulação",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -476,7 +476,7 @@
   },
   {
     "id": "topo.metric.convergence",
-    "label": "Convergence in metric spaces",
+    "label": "Convergência em espaços métricos",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -490,7 +490,7 @@
   },
   {
     "id": "topo.metric.complete",
-    "label": "Completeness and Cauchy sequences",
+    "label": "Completude e sequências de Cauchy",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -504,7 +504,7 @@
   },
   {
     "id": "topo.metric.basis",
-    "label": "Bases and subbases",
+    "label": "Bases e sub-bases",
     "domain": "topology",
     "subdomain": "topology.constructions",
     "grading_type": "numeric",
@@ -518,7 +518,7 @@
   },
   {
     "id": "topo.metric.subspace",
-    "label": "The subspace topology",
+    "label": "A topologia induzida",
     "domain": "topology",
     "subdomain": "topology.constructions",
     "grading_type": "numeric",
@@ -532,7 +532,7 @@
   },
   {
     "id": "topo.metric.dense",
-    "label": "Dense sets and separability",
+    "label": "Conjuntos densos e separabilidade",
     "domain": "topology",
     "subdomain": "topology.constructions",
     "grading_type": "numeric",
@@ -546,7 +546,7 @@
   },
   {
     "id": "topo.invariant.homeomorphism",
-    "label": "Homeomorphisms",
+    "label": "Homeomorfismos",
     "domain": "topology",
     "subdomain": "topology.invariants",
     "grading_type": "numeric",
@@ -561,7 +561,7 @@
   },
   {
     "id": "topo.invariant.euler",
-    "label": "Euler characteristic",
+    "label": "Característica de Euler",
     "domain": "topology",
     "subdomain": "topology.invariants",
     "grading_type": "numeric",
@@ -576,7 +576,7 @@
   },
   {
     "id": "topo.invariant.genus",
-    "label": "Genus of a surface",
+    "label": "Gênero de uma superfície",
     "domain": "topology",
     "subdomain": "topology.invariants",
     "grading_type": "numeric",
@@ -591,7 +591,7 @@
   },
   {
     "id": "topo.invariant.betti",
-    "label": "Betti numbers",
+    "label": "Números de Betti",
     "domain": "topology",
     "subdomain": "topology.invariants",
     "grading_type": "numeric",
@@ -606,7 +606,7 @@
   },
   {
     "id": "topo.basics.spaces",
-    "label": "Topological spaces",
+    "label": "Espaços topológicos",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -621,7 +621,7 @@
   },
   {
     "id": "topo.connected.components",
-    "label": "Connected components",
+    "label": "Componentes conexas",
     "domain": "topology",
     "subdomain": "topology.connected",
     "grading_type": "numeric",
@@ -636,7 +636,7 @@
   },
   {
     "id": "topo.separation.normal",
-    "label": "Normal spaces",
+    "label": "Espaços normais",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -651,7 +651,7 @@
   },
   {
     "id": "topo.algebraic.homotopy_equivalence",
-    "label": "Homotopy equivalence",
+    "label": "Equivalência homotópica",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -666,7 +666,7 @@
   },
   {
     "id": "topo.covering.universal",
-    "label": "Universal covering spaces",
+    "label": "Espaços de recobrimento universais",
     "domain": "topology",
     "subdomain": "topology.covering",
     "grading_type": "numeric",
@@ -681,7 +681,7 @@
   },
   {
     "id": "topo.manifolds.boundary",
-    "label": "Manifolds with boundary",
+    "label": "Variedades com bordo",
     "domain": "topology",
     "subdomain": "topology.manifolds",
     "grading_type": "numeric",
@@ -696,7 +696,7 @@
   },
   {
     "id": "topo.invariant.surface_classification",
-    "label": "Classification of surfaces",
+    "label": "Classificação das superfícies",
     "domain": "topology",
     "subdomain": "topology.invariants",
     "grading_type": "numeric",
@@ -711,7 +711,7 @@
   },
   {
     "id": "topo.compact.tychonoff",
-    "label": "Tychonoff's theorem",
+    "label": "Teorema de Tychonoff",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -726,7 +726,7 @@
   },
   {
     "id": "topo.algebraic.degree",
-    "label": "Degree of a map",
+    "label": "Grau de uma aplicação",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -741,7 +741,7 @@
   },
   {
     "id": "topo.algebraic.mayer_vietoris",
-    "label": "The Mayer-Vietoris sequence",
+    "label": "A sequência de Mayer-Vietoris",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -756,7 +756,7 @@
   },
   {
     "id": "topo.nets",
-    "label": "Nets and convergence",
+    "label": "Redes e convergência",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -770,7 +770,7 @@
   },
   {
     "id": "topo.sequential_compact",
-    "label": "Sequential compactness",
+    "label": "Compacidade sequencial",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -784,7 +784,7 @@
   },
   {
     "id": "topo.deck",
-    "label": "Deck transformations",
+    "label": "Transformações de recobrimento",
     "domain": "topology",
     "subdomain": "topology.covering",
     "grading_type": "numeric",
@@ -798,7 +798,7 @@
   },
   {
     "id": "topo.cup_product",
-    "label": "The cup product",
+    "label": "O produto cup",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -812,7 +812,7 @@
   },
   {
     "id": "topo.filters",
-    "label": "Filters and ultrafilters",
+    "label": "Filtros e ultrafiltros",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -826,7 +826,7 @@
   },
   {
     "id": "topo.paracompact",
-    "label": "Paracompact spaces",
+    "label": "Espaços paracompactos",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -840,7 +840,7 @@
   },
   {
     "id": "topo.partition_unity",
-    "label": "Partitions of unity",
+    "label": "Partições da unidade",
     "domain": "topology",
     "subdomain": "topology.separation",
     "grading_type": "numeric",
@@ -854,7 +854,7 @@
   },
   {
     "id": "topo.function_space",
-    "label": "The compact-open topology",
+    "label": "A topologia compacto-aberta",
     "domain": "topology",
     "subdomain": "topology.constructions",
     "grading_type": "numeric",
@@ -868,7 +868,7 @@
   },
   {
     "id": "topo.uniform_space",
-    "label": "Uniform spaces",
+    "label": "Espaços uniformes",
     "domain": "topology",
     "subdomain": "topology.basics",
     "grading_type": "numeric",
@@ -882,7 +882,7 @@
   },
   {
     "id": "topo.limit_point_compact",
-    "label": "Limit point compactness",
+    "label": "Compacidade por pontos de acumulação",
     "domain": "topology",
     "subdomain": "topology.compact",
     "grading_type": "numeric",
@@ -896,7 +896,7 @@
   },
   {
     "id": "topo.continuum",
-    "label": "Continua",
+    "label": "Contínuos",
     "domain": "topology",
     "subdomain": "topology.connected",
     "grading_type": "numeric",
@@ -910,7 +910,7 @@
   },
   {
     "id": "topo.homotopy_group",
-    "label": "Higher homotopy groups",
+    "label": "Grupos de homotopia superiores",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -924,7 +924,7 @@
   },
   {
     "id": "topo.fibration",
-    "label": "Fibrations",
+    "label": "Fibrações",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -938,7 +938,7 @@
   },
   {
     "id": "topo.cofibration",
-    "label": "Cofibrations",
+    "label": "Cofibrações",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -952,7 +952,7 @@
   },
   {
     "id": "topo.simplicial_homology",
-    "label": "Simplicial homology",
+    "label": "Homologia simplicial",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -966,7 +966,7 @@
   },
   {
     "id": "topo.singular_homology",
-    "label": "Singular homology",
+    "label": "Homologia singular",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -980,7 +980,7 @@
   },
   {
     "id": "topo.poincare_duality",
-    "label": "Poincare duality",
+    "label": "Dualidade de Poincaré",
     "domain": "topology",
     "subdomain": "topology.manifolds",
     "grading_type": "numeric",
@@ -995,7 +995,7 @@
   },
   {
     "id": "topo.jones_polynomial",
-    "label": "The Jones polynomial",
+    "label": "O polinômio de Jones",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "topo.seifert_surface",
-    "label": "Seifert surfaces",
+    "label": "Superfícies de Seifert",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1023,7 +1023,7 @@
   },
   {
     "id": "topo.brouwer",
-    "label": "The Brouwer fixed point theorem",
+    "label": "O teorema do ponto fixo de Brouwer",
     "domain": "topology",
     "subdomain": "topology.algebraic",
     "grading_type": "numeric",
@@ -1037,7 +1037,7 @@
   },
   {
     "id": "topo.surface.connected_sum",
-    "label": "Connected sums of surfaces",
+    "label": "Somas conexas de superfícies",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1056,7 +1056,7 @@
   },
   {
     "id": "topo.surface.crosscap",
-    "label": "The crosscap number",
+    "label": "O número de crosscap",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1075,7 +1075,7 @@
   },
   {
     "id": "topo.surface.handle",
-    "label": "Handle decompositions",
+    "label": "Decomposições por alças",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1094,7 +1094,7 @@
   },
   {
     "id": "topo.surface.euler",
-    "label": "Surface Euler characteristic",
+    "label": "Característica de Euler de superfícies",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1113,7 +1113,7 @@
   },
   {
     "id": "topo.surface.punctured",
-    "label": "Punctured surfaces",
+    "label": "Superfícies perfuradas",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1132,7 +1132,7 @@
   },
   {
     "id": "topo.surface.boundary",
-    "label": "Surfaces with boundary",
+    "label": "Superfícies com bordo",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1151,7 +1151,7 @@
   },
   {
     "id": "topo.surface.double_cover",
-    "label": "Orientation double covers",
+    "label": "Recobrimentos duplos de orientação",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1170,7 +1170,7 @@
   },
   {
     "id": "topo.surface.genus_formula",
-    "label": "The genus formula",
+    "label": "A fórmula do gênero",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1189,7 +1189,7 @@
   },
   {
     "id": "topo.surface.boundary_connect",
-    "label": "Boundary connected sums",
+    "label": "Somas conexas de bordo",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1208,7 +1208,7 @@
   },
   {
     "id": "topo.surface.triangulation",
-    "label": "Surface triangulations",
+    "label": "Triangulações de superfícies",
     "domain": "topology",
     "subdomain": "topology.surfaces",
     "grading_type": "numeric",
@@ -1227,7 +1227,7 @@
   },
   {
     "id": "topo.diff.tangent_bundle",
-    "label": "Tangent bundles",
+    "label": "Fibrados tangentes",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1246,7 +1246,7 @@
   },
   {
     "id": "topo.diff.vector_field",
-    "label": "Vector fields on manifolds",
+    "label": "Campos vetoriais em variedades",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1265,7 +1265,7 @@
   },
   {
     "id": "topo.diff.critical_point",
-    "label": "Critical points of smooth functions",
+    "label": "Pontos críticos de funções suaves",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1284,7 +1284,7 @@
   },
   {
     "id": "topo.diff.morse",
-    "label": "Morse inequalities",
+    "label": "Desigualdades de Morse",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1303,7 +1303,7 @@
   },
   {
     "id": "topo.diff.sard",
-    "label": "Sard's theorem",
+    "label": "Teorema de Sard",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1322,7 +1322,7 @@
   },
   {
     "id": "topo.diff.transversality",
-    "label": "Transversality",
+    "label": "Transversalidade",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1341,7 +1341,7 @@
   },
   {
     "id": "topo.diff.whitney",
-    "label": "The Whitney embedding theorem",
+    "label": "O teorema de imersão de Whitney",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1360,7 +1360,7 @@
   },
   {
     "id": "topo.diff.tubular",
-    "label": "Tubular neighbourhoods",
+    "label": "Vizinhanças tubulares",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1379,7 +1379,7 @@
   },
   {
     "id": "topo.diff.degree",
-    "label": "The degree of a smooth map",
+    "label": "O grau de uma aplicação suave",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1398,7 +1398,7 @@
   },
   {
     "id": "topo.diff.flow",
-    "label": "Flows of vector fields",
+    "label": "Fluxos de campos vetoriais",
     "domain": "topology",
     "subdomain": "topology.differential",
     "grading_type": "numeric",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "topo.hom.chain_complex",
-    "label": "Chain complexes",
+    "label": "Complexos de cadeias",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1436,7 +1436,7 @@
   },
   {
     "id": "topo.hom.exact_sequence",
-    "label": "Long exact sequences",
+    "label": "Sequências exatas longas",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1455,7 +1455,7 @@
   },
   {
     "id": "topo.hom.snake_lemma",
-    "label": "The snake lemma",
+    "label": "O lema da cobra",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1474,7 +1474,7 @@
   },
   {
     "id": "topo.hom.five_lemma",
-    "label": "The five lemma",
+    "label": "O lema dos cinco",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1493,7 +1493,7 @@
   },
   {
     "id": "topo.hom.kunneth",
-    "label": "The Kunneth formula",
+    "label": "A fórmula de Künneth",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1512,7 +1512,7 @@
   },
   {
     "id": "topo.hom.universal_coefficient",
-    "label": "The universal coefficient theorem",
+    "label": "O teorema dos coeficientes universais",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1531,7 +1531,7 @@
   },
   {
     "id": "topo.hom.euler_poincare",
-    "label": "The Euler-Poincare formula",
+    "label": "A fórmula de Euler-Poincaré",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1550,7 +1550,7 @@
   },
   {
     "id": "topo.hom.sphere",
-    "label": "Homology of spheres",
+    "label": "Homologia das esferas",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1569,7 +1569,7 @@
   },
   {
     "id": "topo.hom.projective",
-    "label": "Homology of projective spaces",
+    "label": "Homologia dos espaços projetivos",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1588,7 +1588,7 @@
   },
   {
     "id": "topo.hom.torus",
-    "label": "Homology of tori",
+    "label": "Homologia dos toros",
     "domain": "topology",
     "subdomain": "topology.homological",
     "grading_type": "numeric",
@@ -1607,7 +1607,7 @@
   },
   {
     "id": "topo.knot.crossing",
-    "label": "Crossing numbers",
+    "label": "Números de cruzamento",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1626,7 +1626,7 @@
   },
   {
     "id": "topo.knot.unknotting",
-    "label": "Unknotting numbers",
+    "label": "Números de desenodamento",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1645,7 +1645,7 @@
   },
   {
     "id": "topo.knot.seifert_genus",
-    "label": "The Seifert genus",
+    "label": "O gênero de Seifert",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1664,7 +1664,7 @@
   },
   {
     "id": "topo.knot.alexander",
-    "label": "The Alexander polynomial",
+    "label": "O polinômio de Alexander",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1683,7 +1683,7 @@
   },
   {
     "id": "topo.knot.skein",
-    "label": "Skein relations",
+    "label": "Relações de skein",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1702,7 +1702,7 @@
   },
   {
     "id": "topo.knot.torus_knot",
-    "label": "Torus knots",
+    "label": "Nós toroidais",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1721,7 +1721,7 @@
   },
   {
     "id": "topo.knot.connected_sum",
-    "label": "Connected sums of knots",
+    "label": "Somas conexas de nós",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1740,7 +1740,7 @@
   },
   {
     "id": "topo.knot.bracket",
-    "label": "The Kauffman bracket",
+    "label": "O colchete de Kauffman",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1759,7 +1759,7 @@
   },
   {
     "id": "topo.knot.writhe",
-    "label": "Writhe of a diagram",
+    "label": "Writhe de um diagrama",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1778,7 +1778,7 @@
   },
   {
     "id": "topo.knot.linking",
-    "label": "Linking numbers",
+    "label": "Números de enlaçamento",
     "domain": "topology",
     "subdomain": "topology.knot",
     "grading_type": "numeric",
@@ -1797,7 +1797,7 @@
   },
   {
     "id": "topo.geo.cayley",
-    "label": "Cayley graphs",
+    "label": "Grafos de Cayley",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1816,7 +1816,7 @@
   },
   {
     "id": "topo.geo.growth",
-    "label": "Growth rates of groups",
+    "label": "Taxas de crescimento de grupos",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1835,7 +1835,7 @@
   },
   {
     "id": "topo.geo.quasi_isometry",
-    "label": "Quasi-isometries",
+    "label": "Quase-isometrias",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1854,7 +1854,7 @@
   },
   {
     "id": "topo.geo.ends",
-    "label": "Ends of groups",
+    "label": "Fins de grupos",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": "topo.geo.svarc_milnor",
-    "label": "The Svarc-Milnor lemma",
+    "label": "O lema de Švarc-Milnor",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1892,7 +1892,7 @@
   },
   {
     "id": "topo.geo.hyperbolic",
-    "label": "Hyperbolic groups",
+    "label": "Grupos hiperbólicos",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1911,7 +1911,7 @@
   },
   {
     "id": "topo.geo.boundary",
-    "label": "Group boundaries",
+    "label": "Bordos de grupos",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1930,7 +1930,7 @@
   },
   {
     "id": "topo.geo.dehn",
-    "label": "Dehn functions",
+    "label": "Funções de Dehn",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1949,7 +1949,7 @@
   },
   {
     "id": "topo.geo.amenable",
-    "label": "Amenable groups",
+    "label": "Grupos amenáveis",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",
@@ -1968,7 +1968,7 @@
   },
   {
     "id": "topo.geo.property_t",
-    "label": "Property (T)",
+    "label": "Propriedade (T)",
     "domain": "topology",
     "subdomain": "topology.geometric",
     "grading_type": "numeric",

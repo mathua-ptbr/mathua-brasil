@@ -1,29 +1,29 @@
 [
   {
-    "label": "Invertible coefficients",
-    "section": "Invertible coefficients",
+    "label": "Coeficientes invertíveis",
+    "section": "Coeficientes invertíveis",
     "subgoals": [
-      "Multiply by the inverse",
-      "Require coprimality",
-      "Find the inverse by the extended algorithm"
+      "Multiplicar pelo inverso",
+      "Exigir coprimalidade",
+      "Encontrar o inverso pelo algoritmo estendido"
     ]
   },
   {
-    "label": "When the coefficient is not a unit",
-    "section": "When the coefficient is not a unit",
+    "label": "Quando o coeficiente não é uma unidade",
+    "section": "Quando o coeficiente não é uma unidade",
     "subgoals": [
-      "Describe the solution set",
-      "State the solvability condition",
-      "Note there is no inverse to multiply by"
+      "Descrever o conjunto solução",
+      "Enunciar a condição de solubilidade",
+      "Observar que não há inverso pelo qual multiplicar"
     ]
   },
   {
-    "label": "Least non-negative solutions",
-    "section": "Least non-negative solutions",
+    "label": "Soluções não negativas mínimas",
+    "section": "Soluções não negativas mínimas",
     "subgoals": [
-      "Choose the smallest residue",
-      "Say why the answer is canonical",
-      "Check by substitution"
+      "Escolher o menor resíduo",
+      "Explicar por que a resposta é canônica",
+      "Verificar por substituição"
     ]
   }
 ]

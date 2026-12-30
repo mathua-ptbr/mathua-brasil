@@ -1,29 +1,29 @@
 [
   {
-    "label": "Choice functions and finite choice",
-    "section": "Choice functions and finite choice",
+    "label": "Funções de escolha e escolha finita",
+    "section": "Funções de escolha e escolha finita",
     "subgoals": [
-      "Count choice functions and partial choice functions on a finite family of nonempty sets",
-      "State the Axiom of Choice precisely with domain X and f(x) in x for every x",
-      "Distinguish finite choice provable in ZF from choice for infinite families"
+      "Contar funções de escolha e funções de escolha parciais em uma família finita de conjuntos não vazios",
+      "Enunciar o Axioma da Escolha com precisão com domínio X e f(x) em x para todo x",
+      "Distinguir a escolha finita demonstrável em ZF da escolha para famílias infinitas"
     ]
   },
   {
-    "label": "Zorn's lemma and the well-ordering principle",
-    "section": "Zorn's lemma and the well-ordering principle",
+    "label": "Lema de Zorn e o princípio da boa ordenação",
+    "section": "Lema de Zorn e o princípio da boa ordenação",
     "subgoals": [
-      "Verify the chain upper-bound hypothesis before applying Zorn's lemma and identify a maximal element",
-      "Derive the Well-Ordering Principle from AC using transfinite selection",
-      "Construct a maximal partial choice function from Zorn's lemma and prove its domain is the whole family"
+      "Verificar a hipótese de cota superior para cadeias antes de aplicar o lema de Zorn e identificar um elemento maximal",
+      "Deduzir o Princípio da Boa Ordenação a partir do AC usando seleção transfinita",
+      "Construir uma função de escolha parcial maximal a partir do lema de Zorn e provar que seu domínio é a família inteira"
     ]
   },
   {
-    "label": "Systems of distinct representatives and Hall's condition",
-    "section": "Systems of distinct representatives and Hall's condition",
+    "label": "Sistemas de representantes distintos e a condição de Hall",
+    "section": "Sistemas de representantes distintos e a condição de Hall",
     "subgoals": [
-      "Check Hall's condition for every subfamily of a finite set family",
-      "Count ordered injective transversals using falling factorials",
-      "Prove finite Hall sufficiency by induction and explain why arbitrary infinite families require choice principles"
+      "Verificar a condição de Hall para toda subfamília de uma família finita de conjuntos",
+      "Contar transversais injetoras ordenadas usando fatoriais decrescentes",
+      "Provar a suficiência de Hall no caso finito por indução e explicar por que famílias infinitas arbitrárias exigem princípios de escolha"
     ]
   }
 ]

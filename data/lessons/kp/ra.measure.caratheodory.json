@@ -1,29 +1,29 @@
 [
   {
-    "label": "Splitting test sets",
-    "section": "Splitting test sets",
+    "label": "Conjuntos de teste de separação",
+    "section": "Dividindo conjuntos de teste",
     "subgoals": [
-      "Choose a test set",
-      "Split it by the candidate set",
-      "Check the additive identity"
+      "Escolher um conjunto de teste",
+      "Dividi-lo pelo conjunto candidato",
+      "Verificar a identidade aditiva"
     ]
   },
   {
-    "label": "The sigma-algebra",
-    "section": "The sigma-algebra",
+    "label": "A sigma-álgebra",
+    "section": "A sigma-álgebra",
     "subgoals": [
-      "Show the empty set is measurable",
-      "Show complements are measurable",
-      "Show countable unions are measurable"
+      "Mostrar que o conjunto vazio é mensurável",
+      "Mostrar que os complementos são mensuráveis",
+      "Mostrar que as uniões enumeráveis são mensuráveis"
     ]
   },
   {
-    "label": "Measurable sets",
-    "section": "Measurable sets",
+    "label": "Conjuntos mensuráveis",
+    "section": "Conjuntos mensuráveis",
     "subgoals": [
-      "Identify the measurable sets",
-      "Check a null set is measurable",
-      "Recover Lebesgue measure"
+      "Identificar os conjuntos mensuráveis",
+      "Verificar que um conjunto nulo é mensurável",
+      "Recuperar a medida de Lebesgue"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# Locality-sensitive hashing for nearest neighbors
+# Hashing sensível à localidade para vizinhos mais próximos
 
-Banding MinHash or random-hyperplane signatures amplifies collision probability for nearby points while suppressing distant pairs for sublinear search. This lesson develops Locality-sensitive hashing for nearest neighbors by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+O banding de assinaturas MinHash ou de hiperplanos aleatórios amplifica a probabilidade de colisão para pontos próximos, ao mesmo tempo que suprime pares distantes para uma busca sublinear. Esta aula desenvolve o hashing sensível à localidade para vizinhos mais próximos fixando as definições, com foco nas equações que governam o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Locality-sensitive hashing for nearest neighbors: definitions and notation
+## Hashing sensível à localidade para vizinhos mais próximos: definições e notação
 
-Banding MinHash or random-hyperplane signatures amplifies collision probability for nearby points while suppressing distant pairs for sublinear search. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+O banding de assinaturas MinHash ou de hiperplanos aleatórios amplifica a probabilidade de colisão para pontos próximos, ao mesmo tempo que suprime pares distantes para uma busca sublinear. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Locality-sensitive hashing for nearest neighbors: core result
+## Hashing sensível à localidade para vizinhos mais próximos: resultado central
 
-The central claim for Locality-sensitive hashing for nearest neighbors is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Banding MinHash or random-hyperplane signatures amplifies collision probability for nearby points while suppressing distant pairs for sublinear search. The derivation below records the structural reason this works.
+A afirmação central para o hashing sensível à localidade para vizinhos mais próximos é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. O banding de assinaturas MinHash ou de hiperplanos aleatórios amplifica a probabilidade de colisão para pontos próximos, ao mesmo tempo que suprime pares distantes para uma busca sublinear. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Locality-sensitive hashing for nearest neighbors: worked patterns
+## Hashing sensível à localidade para vizinhos mais próximos: padrões resolvidos
 
-Practice for Locality-sensitive hashing for nearest neighbors varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para o hashing sensível à localidade para vizinhos mais próximos varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Locality-sensitive hashing for nearest neighbors: Banding MinHash or random-hyperplane signatures amplifies collision probability for nearby points while suppressing distant pairs for sublinear search.
+Hashing sensível à localidade para vizinhos mais próximos: o banding de assinaturas MinHash ou de hiperplanos aleatórios amplifica a probabilidade de colisão para pontos próximos, ao mesmo tempo que suprime pares distantes para uma busca sublinear.
 
-## Theorem
+## Teorema
 
-Under the definitions of Locality-sensitive hashing for nearest neighbors, every finite instance satisfies the characterization summarized here: Banding MinHash or random-hyperplane signatures amplifies collision probability for nearby points while suppressing distant pairs for sublinear search.
+Sob as definições do hashing sensível à localidade para vizinhos mais próximos, toda instância finita satisfaz a caracterização aqui resumida: o banding de assinaturas MinHash ou de hiperplanos aleatórios amplifica a probabilidade de colisão para pontos próximos, ao mesmo tempo que suprime pares distantes para uma busca sublinear.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite array in a model for Locality-sensitive hashing for nearest neighbors has 8 rows and 8 columns. How many entries does it contain?
+Um vetor finito em um modelo para o hashing sensível à localidade para vizinhos mais próximos tem 8 linhas e 8 colunas. Quantas entradas ele contém?
 
-The answer is **64**. The array fills 8 rows of 8 entries, giving 8 times 8 = 64 entries.
+A resposta é **64**. O vetor preenche 8 linhas de 8 entradas, o que dá 8 vezes 8 = 64 entradas.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Locality-sensitive hashing for nearest neighbors drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do hashing sensível à localidade para vizinhos mais próximos remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Locality-sensitive hashing for nearest neighbors is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum no hashing sensível à localidade para vizinhos mais próximos é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on MinHash sketches and Jaccard similarity.
+Esta aula se baseia em esboços MinHash e na similaridade de Jaccard.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cost",
-    "section": "The cost",
+    "label": "O custo",
+    "section": "O custo",
     "subgoals": [
-      "Multiply flow by unit cost",
-      "Sum over the edges",
-      "Respect the capacities"
+      "Multiplicar o fluxo pelo custo unitário",
+      "Somar sobre as arestas",
+      "Respeitar as capacidades"
     ]
   },
   {
-    "label": "Residual costs",
-    "section": "Residual costs",
+    "label": "Custos residuais",
+    "section": "Custos residuais",
     "subgoals": [
-      "Reverse an edge",
-      "Negate its cost",
-      "Look for a cheaper reroute"
+      "Inverter uma aresta",
+      "Trocar o sinal do seu custo",
+      "Procurar um redirecionamento mais barato"
     ]
   },
   {
-    "label": "Optimality",
-    "section": "Optimality",
+    "label": "Otimização",
+    "section": "Otimalidade",
     "subgoals": [
-      "Build the residual network",
-      "Search for a negative cycle",
-      "Conclude optimality"
+      "Construir a rede residual",
+      "Procurar um ciclo negativo",
+      "Concluir a otimalidade"
     ]
   }
 ]

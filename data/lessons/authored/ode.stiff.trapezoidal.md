@@ -1,21 +1,21 @@
-# The trapezoidal rule
+# A regra do trapézio
 
-The trapezoidal rule averages the derivative at both ends of a step. It is second order and A-stable, but it is not L-stable, so it can leave a visible oscillation on a very stiff mode.
+A regra do trapézio calcula a média da derivada nos dois extremos de um passo. É de segunda ordem e A-estável, mas não é L-estável, portanto pode deixar uma oscilação visível em um modo muito rígido.
 
-## The formula
+## A fórmula
 
-The new value equals the old value plus half the step times the sum of the old and new derivatives. The new derivative makes the formula implicit, so each step requires a solve.
+O novo valor é igual ao valor antigo mais metade do passo vezes a soma das derivadas antiga e nova. A derivada nova torna a fórmula implícita, então cada passo exige uma resolução.
 
-## Stability function
+## Função de estabilidade
 
-On the scalar test problem the function is a ratio of two linear factors. Its modulus is at most one on the whole left half-plane, which is the A-stability proof.
+No problema de teste escalar, a função é uma razão de dois fatores lineares. Seu módulo é no máximo um em todo o semiplano esquerdo, o que constitui a prova de A-estabilidade.
 
-## Behaviour at infinity
+## Comportamento no infinito
 
-The ratio tends to minus one rather than zero. A very stiff mode therefore flips sign each step and decays only slowly, which is the ringing that L-stable methods avoid.
+A razão tende a menos um, e não a zero. Um modo muito rígido, portanto, troca de sinal a cada passo e decai apenas lentamente, o que é a oscilação que os métodos L-estáveis evitam.
 
-To check your understanding, write the average of the two derivatives, apply the test problem and take the limit.
+Para verificar seu entendimento, escreva a média das duas derivadas, aplique o problema de teste e tome o limite.
 
-The trapezoidal rule is the standard example of a method that is stable without being sufficiently damped.
+A regra do trapézio é o exemplo padrão de um método que é estável sem ser suficientemente amortecido.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a convergir, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

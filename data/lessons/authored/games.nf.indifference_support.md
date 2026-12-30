@@ -1,53 +1,53 @@
-# Indifference principle and support enumeration
+# Princípio da indiferença e enumeração de suportes
 
-In a Nash equilibrium in mixed strategies, every pure strategy in a player's support must yield the same expected payoff against the opponent's mixture, otherwise the player would shift probability to the better action. This indifference principle turns equilibrium conditions into linear equations. Support enumeration solves those equations for each candidate support and keeps the solutions that have nonnegative probabilities and satisfy best-response inequalities outside the support.
+Em um equilíbrio de Nash em estratégias mistas, toda estratégia pura no suporte de um jogador deve produzir o mesmo pagamento esperado contra a mistura do oponente; caso contrário, o jogador deslocaria probabilidade para a ação melhor. Esse princípio da indiferença transforma as condições de equilíbrio em equações lineares. A enumeração de suportes resolve essas equações para cada suporte candidato e mantém as soluções que têm probabilidades não negativas e satisfazem as desigualdades de melhor resposta fora do suporte.
 
-## Indifference principle for two-by-two games
+## Princípio da indiferença para jogos dois por dois
 
-Suppose the column player's payoffs are $A,B$ against row 1 and $C,D$ against row 2. If the row player chooses row 1 with probability $p$, the column player's expected payoff from column 1 is $pA+(1-p)C$ and from column 2 is $pB+(1-p)D$. Indifference requires
+Suponha que os pagamentos do jogador coluna sejam $A,B$ contra a linha 1 e $C,D$ contra a linha 2. Se o jogador linha escolhe a linha 1 com probabilidade $p$, o pagamento esperado do jogador coluna pela coluna 1 é $pA+(1-p)C$ e pela coluna 2 é $pB+(1-p)D$. A indiferença exige
 $$pA+(1-p)C=pB+(1-p)D,$$
-so the percentage probability on row 1 is
+de modo que a probabilidade percentual na linha 1 é
 $$100p=\frac{100(D-C)}{(A-C)+(D-B)}.$$
-For $A=140$, $B=80$, $C=100$, $D=140$ this gives $100p=100(40)/(40+60)=40$ percent, and the denominator is positive because the two columns cross.
+Para $A=140$, $B=80$, $C=100$, $D=140$ isso dá $100p=100(40)/(40+60)=40$ por cento, e o denominador é positivo porque as duas colunas se cruzam.
 
-## Support enumeration for two-by-two games
+## Enumeração de suportes para jogos dois por dois
 
-A support pair $(S_1,S_2)$ consists of a nonempty subset $S_1$ of player 1's strategies and a nonempty subset $S_2$ of player 2's strategies. With $m$ and $n$ pure strategies there are $(2^m-1)(2^n-1)$ nonempty support pairs to inspect. For $m=n=2$ there are $3\cdot3=9$ pairs: four pure pairs, four mixed-pure pairs and one fully mixed pair. For $m=n=3$ there are $7\cdot7=49$ pairs, which is why full support enumeration is practical only for small games.
+Um par de suportes $(S_1,S_2)$ consiste em um subconjunto não vazio $S_1$ das estratégias do jogador 1 e um subconjunto não vazio $S_2$ das estratégias do jogador 2. Com $m$ e $n$ estratégias puras há $(2^m-1)(2^n-1)$ pares de suportes não vazios a inspecionar. Para $m=n=2$ há $3\cdot3=9$ pares: quatro pares puros, quatro pares misto-puro e um par totalmente misto. Para $m=n=3$ há $7\cdot7=49$ pares, e é por isso que a enumeração de suportes completa só é prática para jogos pequenos.
 
-## Indifference payoff and value of a two-by-two game
+## Pagamento de indiferença e valor de um jogo dois por dois
 
-In a zero-sum two-by-two game with row payoffs
+Em um jogo de soma zero dois por dois com pagamentos da linha
 $$A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$$
-and nonzero denominator $a-b-c+d$, the value of the game is
+e denominador não nulo $a-b-c+d$, o valor do jogo é
 $$v=\frac{ad-bc}{a-b-c+d}.$$
-The row player's equilibrium mixture is $(p,1-p)$ with $p=(d-c)/(a-b-c+d)$, and the column player's is $(q,1-q)$ with $q=(d-b)/(a-b-c+d)$. For example with $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$ the value is $(12-2)/(4-1-2+3)=10/4=2.5$, the row mixture puts probability $1/4$ on row 1, and the column mixture puts probability $1/2$ on column 1. The formula fails only when the denominator is zero, which is the degenerate case where rows or columns do not cross.
+A mistura de equilíbrio do jogador linha é $(p,1-p)$ com $p=(d-c)/(a-b-c+d)$, e a do jogador coluna é $(q,1-q)$ com $q=(d-b)/(a-b-c+d)$. Por exemplo, com $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$ o valor é $(12-2)/(4-1-2+3)=10/4=2.5$, a mistura da linha coloca probabilidade $1/4$ na linha 1, e a mistura da coluna coloca probabilidade $1/2$ na coluna 1. A fórmula falha apenas quando o denominador é zero, que é o caso degenerado em que as linhas ou as colunas não se cruzam.
 
-## Definition
+## Definição
 
-For a mixed profile $\sigma$, the support of player $i$'s strategy is $\operatorname{supp}(\sigma_i)=\{s_i\in S_i:\sigma_i(s_i)>0\}$. The indifference principle states that in a Nash equilibrium every $s_i\in\operatorname{supp}(\sigma_i)$ maximizes $U_i(s_i,\sigma_{-i})$ over all $s_i\in S_i$, and every pure strategy receives the same payoff $U_i(\sigma)$. Support enumeration considers every pair of nonempty supports, solves the linear indifference equations on those supports and checks the resulting probabilities and outside-support inequalities.
+Para um perfil misto $\sigma$, o suporte da estratégia do jogador $i$ é $\operatorname{supp}(\sigma_i)=\{s_i\in S_i:\sigma_i(s_i)>0\}$. O princípio da indiferença afirma que, em um equilíbrio de Nash, todo $s_i\in\operatorname{supp}(\sigma_i)$ maximiza $U_i(s_i,\sigma_{-i})$ sobre todos os $s_i\in S_i$, e toda estratégia pura recebe o mesmo pagamento $U_i(\sigma)$. A enumeração de suportes considera cada par de suportes não vazios, resolve as equações lineares de indiferença nesses suportes e verifica as probabilidades resultantes e as desigualdades fora do suporte.
 
-## Derivation
+## Dedução
 
-Fix a fully mixed two-by-two zero-sum game. Let the row player mix $p$ on row 1 and the column player mix $q$ on column 1. The row player's expected payoff is
+Fixe um jogo de soma zero dois por dois totalmente misto. Seja o jogador linha misturando $p$ na linha 1 e o jogador coluna misturando $q$ na coluna 1. O pagamento esperado do jogador linha é
 $$U(p,q)=pq\,a+p(1-q)b+(1-p)q\,c+(1-p)(1-q)d.$$
-At an interior equilibrium each player is indifferent between pure actions, so $\partial U/\partial p=0$ and $\partial U/\partial q=0$. Solving the two linear equations gives $p=(d-b)/(a-b-c+d)$ and $q=(d-c)/(a-b-c+d)$ with value $v=(ad-bc)/(a-b-c+d)$. For boundary supports the same equations apply to the restricted submatrix and the outside action must have weakly lower expected payoff.
+Em um equilíbrio interior, cada jogador é indiferente entre as ações puras, de modo que $\partial U/\partial p=0$ e $\partial U/\partial q=0$. Resolver as duas equações lineares dá $p=(d-b)/(a-b-c+d)$ e $q=(d-c)/(a-b-c+d)$ com valor $v=(ad-bc)/(a-b-c+d)$. Para suportes de fronteira, as mesmas equações se aplicam à submatriz restrita e a ação de fora deve ter pagamento esperado fracamente menor.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the zero-sum game
+Considere o jogo de soma zero
 $$\begin{pmatrix}4&1\\2&3\end{pmatrix}.$$
-The denominator is $4-1-2+3=4$, so the value is $(4\cdot3-1\cdot2)/4=10/4=2.5$. The row player mixes $p=(d-c)/(a-b-c+d)=(3-2)/4=0.25$ on row 1, and the column player mixes $q=(d-b)/(a-b-c+d)=(3-1)/4=0.5$ on column 1. Against this column mix, row 1 pays $0.5(4)+0.5(1)=2.5$ and row 2 pays $0.5(2)+0.5(3)=2.5$, so the row player is indifferent. Against the row mix, column 1 pays $0.25(4)+0.75(2)=2.5$ and column 2 pays $0.25(1)+0.75(3)=2.5$, so the column player is indifferent as well.
+O denominador é $4-1-2+3=4$, então o valor é $(4\cdot3-1\cdot2)/4=10/4=2.5$. O jogador linha mistura $p=(d-c)/(a-b-c+d)=(3-2)/4=0.25$ na linha 1, e o jogador coluna mistura $q=(d-b)/(a-b-c+d)=(3-1)/4=0.5$ na coluna 1. Contra essa mistura da coluna, a linha 1 paga $0.5(4)+0.5(1)=2.5$ e a linha 2 paga $0.5(2)+0.5(3)=2.5$, então o jogador linha é indiferente. Contra a mistura da linha, a coluna 1 paga $0.25(4)+0.75(2)=2.5$ e a coluna 2 paga $0.25(1)+0.75(3)=2.5$, então o jogador coluna também é indiferente.
 
-## Counterexample
+## Contraexemplo
 
-Not every solution of indifference equations is an equilibrium. In
+Nem toda solução das equações de indiferença é um equilíbrio. Em
 $$\begin{pmatrix}5&0\\4&1\end{pmatrix}$$
-row 1 strictly dominates row 2 against every column, so the game has no fully mixed equilibrium: the indifference equations for the column player cannot make both columns attractive or produce a valid interior mixture. Support enumeration rejects such candidates because either a probability leaves $[0,1]$ or the omitted action yields a strictly higher payoff.
+a linha 1 domina estritamente a linha 2 contra toda coluna, então o jogo não tem equilíbrio totalmente misto: as equações de indiferença para o jogador coluna não conseguem tornar ambas as colunas atrativas nem produzir uma mistura interior válida. A enumeração de suportes rejeita tais candidatos porque ou uma probabilidade sai de $[0,1]$ ou a ação omitida produz um pagamento estritamente maior.
 
-### Common mistake
+### Erro comum
 
-A frequent error is to mix over a player's strategies to make that same player indifferent, instead of making the opponent indifferent. Each player's mixing probabilities are determined by the opponent's payoff differences, not by the player's own payoffs in a zero-sum game.
+Um erro frequente é misturar as estratégias de um jogador para tornar esse mesmo jogador indiferente, em vez de tornar o oponente indiferente. As probabilidades de mistura de cada jogador são determinadas pelas diferenças de pagamento do oponente, não pelos pagamentos do próprio jogador em um jogo de soma zero.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Mixed strategies and expected payoffs. It provides the foundation for Nash's existence theorem for finite games.
+Esta aula se baseia em Estratégias mistas e pagamentos esperados. Ela fornece a base para o teorema da existência de Nash para jogos finitos.

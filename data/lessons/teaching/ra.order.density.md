@@ -1,15 +1,15 @@
-# Density of the Rationals
+# Densidade dos Racionais
 
-**Density:** between any two distinct real numbers there is a rational number, and between any two there is also an irrational, so neither the rationals nor the irrationals leave any open interval untouched.
+**Densidade:** entre quaisquer dois números reais distintos existe um número racional, e entre quaisquer dois também existe um irracional, de modo que nem os racionais nem os irracionais deixam qualquer intervalo aberto intocado.
 
-## Rationals between any two reals
+## Racionais entre quaisquer dois reais
 
-Let a be less than b. The gap is positive, so by the Archimedean property there is an integer n with one over n less than the gap. The multiples of one over n form a grid of step one over n, which is finer than the gap, so some grid point m over n lies strictly between a and b. That grid point is rational. This proves density in one line, and it shows that the finer the required approximation the larger the denominator used.
+Seja a menor que b. A diferença é positiva, então, pela propriedade arquimediana, existe um inteiro n com um sobre n menor que a diferença. Os múltiplos de um sobre n formam uma grade de passo um sobre n, que é mais fina que a diferença, então algum ponto da grade m sobre n está estritamente entre a e b. Esse ponto da grade é racional. Isso prova a densidade em uma linha, e mostra que quanto mais fina a aproximação exigida, maior o denominador utilizado.
 
-## Irrationals between any two reals
+## Irracionais entre quaisquer dois reais
 
-The irrationals are dense for the same reason, with one extra step. Take a rational point strictly inside the interval and add an irrational multiple of one over n that is small enough to stay inside. The sum of a rational and an irrational is irrational, so the result is an irrational number inside the interval. Density of the irrationals is not a separate theorem; it is density of the rationals plus the fact that adding a suitably small irrational preserves the interval.
+Os irracionais são densos pelo mesmo motivo, com um passo extra. Tome um ponto racional estritamente dentro do intervalo e some um múltiplo irracional de um sobre n que seja pequeno o suficiente para permanecer dentro. A soma de um racional com um irracional é irracional, então o resultado é um número irracional dentro do intervalo. A densidade dos irracionais não é um teorema separado; é a densidade dos racionais mais o fato de que somar um irracional suficientemente pequeno preserva o intervalo.
 
-## Consequences
+## Consequências
 
-Density says that no open interval is free of rationals, and no open interval is free of irrationals. Applying it to a subinterval gives infinitely many of each. It also shows the rationals are not discrete: there is no smallest positive gap between them. Density alone does not make the rationals complete, and the two properties must not be confused: the rationals are everywhere dense yet still full of gaps, which is exactly why completeness is needed alongside density.
+A densidade diz que nenhum intervalo aberto está livre de racionais, e nenhum intervalo aberto está livre de irracionais. Aplicando-a a um subintervalo, obtém-se infinitos de cada um. Ela também mostra que os racionais não são discretos: não existe a menor diferença positiva entre eles. A densidade por si só não torna os racionais completos, e as duas propriedades não devem ser confundidas: os racionais são densos em toda parte e ainda assim cheios de lacunas, que é exatamente por que a completude é necessária ao lado da densidade.

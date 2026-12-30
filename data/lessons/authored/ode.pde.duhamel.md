@@ -1,17 +1,17 @@
-# Duhamel's principle
+# Princípio de Duhamel
 
-Duhamel's principle builds the response to a time-dependent forcing from the response to an impulse.
+O princípio de Duhamel constrói a resposta a uma força dependente do tempo a partir da resposta a um impulso.
 
-## Identify the impulse response
+## Identifique a resposta ao impulso
 
-Solve the homogeneous problem with a unit impulse at time zero. The response is the fundamental solution. It is the building block for every later forcing.
+Resolva o problema homogêneo com um impulso unitário no instante zero. A resposta é a solução fundamental. Ela é o bloco de construção para toda força posterior.
 
-## Write the convolution
+## Escreva a convolução
 
-The response to a forcing f is the convolution of f with the impulse response. The convolution integrates the impulse responses started at every earlier time. This is the continuous superposition of impulses.
+A resposta a uma força f é a convolução de f com a resposta ao impulso. A convolução integra as respostas ao impulso iniciadas em cada instante anterior. Esta é a superposição contínua de impulsos.
 
-## Evaluate the response
+## Calcule a resposta
 
-Substitute the forcing into the convolution integral. The integral can be evaluated directly or with a Laplace transform. The initial condition is added separately if it is nonzero.
+Substitua a força na integral de convolução. A integral pode ser calculada diretamente ou com uma transformada de Laplace. A condição inicial é adicionada separadamente se for não nula.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

@@ -1,21 +1,21 @@
-# Conic programs
+# Programas cônicos
 
-A conic program minimises a linear function over the intersection of an affine set and a convex cone. Linear, quadratic and semidefinite programs are conic programs.
+Um programa cônico minimiza uma função linear sobre a interseção de um conjunto afim e um cone convexo. Programas lineares, quadráticos e semidefinidos são programas cônicos.
 
-## The standard form
+## A forma padrão
 
-The primal minimises c transposed x subject to Ax equal to b and x in a closed convex cone. The cone replaces the nonnegative orthant of linear programming.
+O primal minimiza c transposto x sujeito a Ax igual a b e x em um cone convexo fechado. O cone substitui o ortante não negativo da programação linear.
 
-## The dual cone
+## O cone dual
 
-The dual cone holds the vectors with nonnegative inner product against every cone member. The dual program maximises b transposed y subject to a transposed y plus a slack in the dual cone.
+O cone dual contém os vetores com produto interno não negativo em relação a todo membro do cone. O programa dual maximiza b transposto y sujeito a a transposto y mais uma folga no cone dual.
 
-## Self-dual cones
+## Cones autoduais
 
-The nonnegative orthant, the second-order cone and the semidefinite cone are self-dual. Self-duality makes the primal and dual forms look alike, which is what interior-point methods exploit.
+O ortante não negativo, o cone de segunda ordem e o cone semidefinido são autoduais. A autodualidade faz com que as formas primal e dual se pareçam, o que é o que os métodos de ponto interior exploram.
 
-To check your understanding, write the conic constraint, write the dual objective and recognise a self-dual cone.
+Para verificar sua compreensão, escreva a restrição cônica, escreva o objetivo dual e reconheça um cone autodual.
 
-A conic program is a linear program whose variables live in a cone rather than an orthant.
+Um programa cônico é um programa linear cujas variáveis vivem em um cone em vez de um ortante.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

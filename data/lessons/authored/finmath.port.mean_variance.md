@@ -1,33 +1,33 @@
-# Markowitz mean-variance optimization
+# Otimização média-variância de Markowitz
 
-Markowitz portfolio choice trades expected return against variance. An investor either minimizes variance for a required expected return or maximizes expected return minus a risk-aversion penalty. For two assets the minimum-variance weight has a closed form, and for one risky asset plus a risk-free asset the optimal risky weight is proportional to the Sharpe ratio.
+A escolha de carteira de Markowitz equilibra o retorno esperado com a variância. Um investidor ou minimiza a variância para um retorno esperado exigido, ou maximiza o retorno esperado menos uma penalidade de aversão ao risco. Para dois ativos, o peso de variância mínima tem forma fechada e, para um ativo de risco mais um ativo livre de risco, o peso ótimo no ativo de risco é proporcional ao índice de Sharpe.
 
-## Markowitz mean-variance optimization: definition and assumptions
+## Otimização média-variância de Markowitz: definição e hipóteses
 
-Let $\Sigma$ be the positive-definite covariance matrix of $n$ risky assets, $\mu$ their expected return vector and $w$ portfolio weights with $w^\top\mathbf{1}=1$. The mean-variance problem minimizes $\frac{1}{2}w^\top\Sigma w$ subject to $w^\top\mu=R$ and $w^\top\mathbf{1}=1$, or equivalently maximizes $w^\top\mu-\frac{1}{2}A w^\top\Sigma w$ with risk aversion $A>0$ when there is no return constraint. For two risky assets with volatilities $\sigma_1,\sigma_2>0$ and correlation $\rho$, the global minimum-variance weight on asset 1 is
+Seja $\Sigma$ a matriz de covariância positiva definida de $n$ ativos de risco, $\mu$ o vetor de retornos esperados e $w$ os pesos da carteira com $w^\top\mathbf{1}=1$. O problema média-variância minimiza $\frac{1}{2}w^\top\Sigma w$ sujeito a $w^\top\mu=R$ e $w^\top\mathbf{1}=1$, ou, de forma equivalente, maximiza $w^\top\mu-\frac{1}{2}A w^\top\Sigma w$ com aversão ao risco $A>0$ quando não há restrição de retorno. Para dois ativos de risco com volatilidades $\sigma_1,\sigma_2>0$ e correlação $\rho$, o peso de variância mínima global no ativo 1 é
 $$w_1^*=\frac{\sigma_2^2-\rho\sigma_1\sigma_2}{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}.$$
-With one risky asset, risk-free rate $r_f$ and risk aversion $A>0$, the optimal fraction in the risky asset is $w^*=(\mu-r_f)/(A\sigma^2)$. Long-only constraints add $w_i\ge 0$; without them weights may exceed one or turn negative, which corresponds to short positions or borrowing.
+Com um ativo de risco, taxa livre de risco $r_f$ e aversão ao risco $A>0$, a fração ótima no ativo de risco é $w^*=(\mu-r_f)/(A\sigma^2)$. Restrições de posição comprada adicionam $w_i\ge 0$; sem elas, os pesos podem exceder um ou tornar-se negativos, o que corresponde a posições vendidas ou empréstimos.
 
-## Markowitz mean-variance optimization: derivation and core formulas
+## Otimização média-variância de Markowitz: dedução e fórmulas centrais
 
-To derive the one-risky-asset weight, maximize $f(w)=r_f+w(\mu-r_f)-\frac{1}{2}A w^2\sigma^2$. The first-order condition is $f'(w)=\mu-r_f-Aw\sigma^2=0$, so $w^*=(\mu-r_f)/(A\sigma^2)$; the second derivative is $-A\sigma^2<0$, which confirms a maximum. For two assets with $w_2=1-w_1$, differentiate the quadratic variance $\sigma_p^2(w_1)$ with respect to $w_1$ and set the derivative to zero. Solving the linear equation gives the stated $w_1^*$. In matrix form, the unconstrained optimum with a risk-free asset is the tangency portfolio proportional to $\Sigma^{-1}(\mu-r_f\mathbf{1})$, scaled by $1/A$ when leverage is unrestricted.
+Para deduzir o peso com um ativo de risco, maximize $f(w)=r_f+w(\mu-r_f)-\frac{1}{2}A w^2\sigma^2$. A condição de primeira ordem é $f'(w)=\mu-r_f-Aw\sigma^2=0$, logo $w^*=(\mu-r_f)/(A\sigma^2)$; a segunda derivada é $-A\sigma^2<0$, o que confirma um máximo. Para dois ativos com $w_2=1-w_1$, derive a variância quadrática $\sigma_p^2(w_1)$ em relação a $w_1$ e iguale a derivada a zero. Resolvendo a equação linear, obtém-se o $w_1^*$ indicado. Na forma matricial, o ótimo sem restrições com um ativo livre de risco é a carteira tangente proporcional a $\Sigma^{-1}(\mu-r_f\mathbf{1})$, escalada por $1/A$ quando a alavancagem é irrestrita.
 
-## Markowitz mean-variance optimization: worked example and boundary cases
+## Otimização média-variância de Markowitz: exemplo resolvido e casos-limite
 
-Take two risky assets with volatilities 20 percent and 30 percent and zero correlation. The minimum-variance weight on asset 1 is
-$$w_1^*=\frac{30^2}{20^2+30^2}=\frac{900}{1300}=0.6923,$$
-so the portfolio holds 69.23 percent in asset 1 and 30.77 percent in asset 2. Its volatility is
-$$\sigma_{\min}=\sqrt{(0.6923\times 20)^2+(0.3077\times 30)^2}=16.64\text{ percent}.$$
-For comparison, the equal-weight portfolio has volatility $\sqrt{0.25(400)+0.25(900)}=18.03$ percent, so the minimum-variance portfolio is safer. As a boundary case, when the two assets have equal volatility the minimum-variance weight is 50 percent when correlation is zero, and if correlation is one the variance quadratic becomes linear and every portfolio has the same volatility weighted average.
+Considere dois ativos de risco com volatilidades de 20 por cento e 30 por cento e correlação zero. O peso de variância mínima no ativo 1 é
+$$w_1^*=\frac{30^2}{20^2+30^2}=\frac{900}{1300}=0,6923,$$
+de modo que a carteira mantém 69,23 por cento no ativo 1 e 30,77 por cento no ativo 2. Sua volatilidade é
+$$\sigma_{\min}=\sqrt{(0,6923\times 20)^2+(0,3077\times 30)^2}=16,64\text{ por cento}.$$
+Para comparação, a carteira de pesos iguais tem volatilidade $\sqrt{0,25(400)+0,25(900)}=18,03$ por cento, logo a carteira de variância mínima é mais segura. Como caso-limite, quando os dois ativos têm volatilidade igual, o peso de variância mínima é 50 por cento quando a correlação é zero e, se a correlação for um, a variância quadrática torna-se linear e toda carteira tem a mesma volatilidade, dada pela média ponderada.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The claim that equal weights always minimize variance is false when volatilities differ. With volatilities 10 percent and 30 percent and zero correlation, equal weights give $\sigma_p=\sqrt{0.25(100)+0.25(900)}\approx 15.81$ percent, while the minimum-variance weight $w_1^*=30^2/(10^2+30^2)=0.90$ gives $\sigma_p=\sqrt{0.81(100)+0.01(900)}=\sqrt{90}\approx 9.49$ percent. Both portfolios are feasible and long-only, so equal weighting is not optimal.
+A afirmação de que pesos iguais sempre minimizam a variância é falsa quando as volatilidades diferem. Com volatilidades de 10 por cento e 30 por cento e correlação zero, pesos iguais dão $\sigma_p=\sqrt{0,25(100)+0,25(900)}\approx 15,81$ por cento, enquanto o peso de variância mínima $w_1^*=30^2/(10^2+30^2)=0,90$ dá $\sigma_p=\sqrt{0,81(100)+0,01(900)}=\sqrt{90}\approx 9,49$ por cento. Ambas as carteiras são viáveis e de posição comprada, portanto a ponderação igual não é ótima.
 
-### Common mistake
+### Erro comum
 
-A common error is to choose the portfolio with the highest expected return and ignore variance, which is only optimal for risk-neutral investors with $A=0$. Another error is to minimize variance for a target return without imposing that target return lies in the feasible range, or to forget that unconstrained minimum-variance weights can exceed one or become negative. Risk aversion $A$ must also match the units of returns and variance when computing $w^*=(\mu-r_f)/(A\sigma^2)$.
+Um erro comum é escolher a carteira com o maior retorno esperado e ignorar a variância, o que só é ótimo para investidores neutros ao risco com $A=0$. Outro erro é minimizar a variância para um retorno-alvo sem impor que esse retorno-alvo esteja no intervalo viável, ou esquecer que os pesos de variância mínima sem restrições podem exceder um ou tornar-se negativos. A aversão ao risco $A$ também deve ser compatível com as unidades de retornos e variância ao calcular $w^*=(\mu-r_f)/(A\sigma^2)$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on portfolio expected return, variance and covariance and on quadratic optimization. It leads to the efficient frontier, two-fund separation, the capital asset pricing model and risk-parity alternatives that replace mean-variance utility with equal risk contributions.
+Esta aula baseia-se em retorno esperado, variância e covariância de carteiras e em otimização quadrática. Ela conduz à fronteira eficiente, à separação em dois fundos, ao modelo de precificação de ativos de capital e a alternativas de paridade de risco que substituem a utilidade média-variância por contribuições iguais de risco.

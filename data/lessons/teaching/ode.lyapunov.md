@@ -1,25 +1,25 @@
-# Lyapunov Functions
+# Funções de Lyapunov
 
-**Lyapunov function:** $V$ with $V(x) > 0$ for $x \neq 0$ and $V(0) = 0$, whose derivative along trajectories satisfies $dV/dt < 0$. Then the equilibrium is asymptotically stable, proved without solving the ODE (the direct method).
+**Função de Lyapunov:** $V$ com $V(x) > 0$ para $x \neq 0$ e $V(0) = 0$, cuja derivada ao longo das trajetórias satisfaz $dV/dt < 0$. Então o equilíbrio é assintoticamente estável, provado sem resolver a EDO (o método direto).
 
-## Worked: V = x^2 for x' = -3x
+## Resolvido: V = x^2 para x' = -3x
 
-Take $V(x) = x^2$:
-1. $V > 0$ away from zero and $V(0) = 0$: valid candidate.
-2. Chain rule: $dV/dt = 2x \cdot (-3x) = -6x^2$.
-3. At $x = 2$ this is $-24 < 0$; in fact $dV/dt < 0$ for every nonzero $x$.
+Tome $V(x) = x^2$:
+1. $V > 0$ longe de zero e $V(0) = 0$: candidata válida.
+2. Regra da cadeia: $dV/dt = 2x \cdot (-3x) = -6x^2$.
+3. Em $x = 2$ isso dá $-24 < 0$; de fato, $dV/dt < 0$ para todo $x$ não nulo.
 
-So $V$ drains along every trajectory and 0 is asymptotically stable, no formula for $x(t)$ needed.
+Assim, $V$ decresce ao longo de cada trajetória e 0 é assintoticamente estável, sem precisar de fórmula para $x(t)$.
 
-## Worked: stable but not asymptotic
+## Resolvido: estável, mas não assintótico
 
-Take $x' = 0$ with the same $V(x) = x^2$:
-1. $V > 0$ away from zero, $V(0) = 0$: still a valid candidate.
-2. But $dV/dt = 2x \cdot 0 = 0$ everywhere, never strictly negative.
-3. Trajectories freeze where they start: nearby stays nearby (stable), nothing converges (not asymptotically stable).
+Tome $x' = 0$ com a mesma $V(x) = x^2$:
+1. $V > 0$ longe de zero, $V(0) = 0$: ainda uma candidata válida.
+2. Mas $dV/dt = 2x \cdot 0 = 0$ em toda parte, nunca estritamente negativa.
+3. As trajetórias congelam onde começam: o que está próximo permanece próximo (estável), nada converge (não assintoticamente estável).
 
-So non-strict $dV/dt \le 0$ buys stability only; strict negativity buys convergence.
+Portanto, $dV/dt \le 0$ não estrita garante apenas estabilidade; a negatividade estrita garante a convergência.
 
-## Stability without solving
+## Estabilidade sem resolver
 
-LaSalle extends the method to $dV/dt \le 0$ via invariant sets, and the converse holds too: every asymptotically stable equilibrium owns some Lyapunov function. Energy-like decay certifies stability.
+LaSalle estende o método para $dV/dt \le 0$ por meio de conjuntos invariantes, e a recíproca também vale: todo equilíbrio assintoticamente estável possui alguma função de Lyapunov. Um decaimento do tipo energia certifica a estabilidade.

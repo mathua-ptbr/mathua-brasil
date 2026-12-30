@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distributed source coding setup",
-    "section": "Distributed source coding setup",
+    "label": "Configuração de codificação de fonte distribuída",
+    "section": "Configuração da codificação distribuída de fontes",
     "subgoals": [
-      "State the definition and hypotheses for Distributed source coding setup",
-      "Work through the derivation or bound in Distributed source coding setup",
-      "Apply Distributed source coding setup to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da configuração de codificação de fonte distribuída",
+      "Desenvolver a dedução ou o limitante da configuração de codificação de fonte distribuída",
+      "Aplicar a configuração de codificação de fonte distribuída a uma instância finita concreta"
     ]
   },
   {
-    "label": "Slepian-Wolf rate region",
-    "section": "Slepian-Wolf rate region",
+    "label": "Região de taxas de Slepian-Wolf",
+    "section": "Região de taxas de Slepian-Wolf",
     "subgoals": [
-      "State the definition and hypotheses for Slepian-Wolf rate region",
-      "Work through the derivation or bound in Slepian-Wolf rate region",
-      "Apply Slepian-Wolf rate region to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da região de taxas de Slepian-Wolf",
+      "Desenvolver a dedução ou o limitante da região de taxas de Slepian-Wolf",
+      "Aplicar a região de taxas de Slepian-Wolf a uma instância finita concreta"
     ]
   },
   {
-    "label": "Achievability by random binning and corner points",
-    "section": "Achievability by random binning and corner points",
+    "label": "Atingibilidade por binning aleatório e pontos extremos",
+    "section": "Atingibilidade por binning aleatório e pontos extremos",
     "subgoals": [
-      "State the definition and hypotheses for Achievability by random binning and corner points",
-      "Work through the derivation or bound in Achievability by random binning and corner points",
-      "Apply Achievability by random binning and corner points to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da atingibilidade por binning aleatório e pontos extremos",
+      "Desenvolver a dedução ou o limitante da atingibilidade por binning aleatório e pontos extremos",
+      "Aplicar a atingibilidade por binning aleatório e pontos extremos a uma instância finita concreta"
     ]
   }
 ]

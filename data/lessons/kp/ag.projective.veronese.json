@@ -1,29 +1,29 @@
 [
   {
-    "label": "Veronese monomial map and ambient dimension",
-    "section": "Definitions and hypotheses",
+    "label": "Aplicação de Veronese por monômios e dimensão do espaço ambiente",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the degree d Veronese map using all monomials of degree d",
-      "Compute the target projective dimension from the monomial count",
-      "Verify scaling well-definedness of the map"
+      "Definir a aplicação de Veronese de grau d usando todos os monômios de grau d",
+      "Calcular a dimensão projetiva do contradomínio a partir da contagem de monômios",
+      "Verificar que a aplicação está bem definida quanto à homotetia (escalonamento)"
     ]
   },
   {
-    "label": "Closed embedding and linearization of degree d equations",
-    "section": "Theorem and proof",
+    "label": "Mergulho fechado e linearização de equações de grau d",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Recover projective coordinates from Veronese coordinates on charts",
-      "Show degree d hypersurfaces become hyperplane sections",
-      "Explain why the image has dimension n and degree d raised to n"
+      "Recuperar as coordenadas projetivas a partir das coordenadas de Veronese em cartas",
+      "Mostrar que hipersuperfícies de grau d se tornam seções por hiperplanos",
+      "Explicar por que a imagem tem dimensão n e grau d elevado a n"
     ]
   },
   {
-    "label": "Degree two conic and missing-monomial counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Cônica de grau dois e contraexemplo com monômio omitido",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Verify the conic relation xz equals y squared for the degree two Veronese map",
-      "Count three points of the conic over F_2",
-      "Show how omitting the monomial st makes a degree two map noninjective"
+      "Verificar a relação da cônica xz igual a y ao quadrado para a aplicação de Veronese de grau dois",
+      "Contar três pontos da cônica sobre F_2",
+      "Mostrar como omitir o monômio st torna uma aplicação de grau dois não injetora"
     ]
   }
 ]

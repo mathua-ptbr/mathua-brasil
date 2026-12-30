@@ -1,29 +1,29 @@
 [
   {
-    "label": "Smoothness via regular local rings and Jacobians",
-    "section": "Definitions and hypotheses",
+    "label": "Suavidade via anéis locais regulares e jacobianos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define smooth point through Jacobian rank n minus d",
-      "Show a hypersurface singular point has vanishing gradient",
-      "Distinguish local ring regularity from tangent space size"
+      "Definir ponto suave por meio do posto do jacobiano n menos d",
+      "Mostrar que um ponto singular de uma hipersuperfície tem gradiente nulo",
+      "Distinguir a regularidade do anel local do tamanho do espaço tangente"
     ]
   },
   {
-    "label": "Singular locus closed and smooth locus dense",
-    "section": "Theorem and proof",
+    "label": "Lugar singular fechado e lugar suave denso",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove the singular locus is closed via minors of the Jacobian",
-      "Argue that smooth points form a dense open subset of an irreducible variety",
-      "Describe the formal power series model at a smooth point"
+      "Provar que o lugar singular é fechado por meio dos menores do jacobiano",
+      "Argumentar que os pontos suaves formam um subconjunto aberto denso de uma variedade irredutível",
+      "Descrever o modelo de série de potências formais em um ponto suave"
     ]
   },
   {
-    "label": "Cusp singular point and line pair smooth away from origin",
-    "section": "Worked example and failure modes",
+    "label": "Ponto singular de cúspide e par de retas suave fora da origem",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the singular locus of y^2 minus x^3",
-      "Verify smoothness at nonzero cusp points from gradients",
-      "Explain why V(xy) is singular only at the origin"
+      "Calcular o lugar singular de y^2 menos x^3",
+      "Verificar a suavidade em pontos não nulos da cúspide a partir dos gradientes",
+      "Explicar por que V(xy) é singular apenas na origem"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Graph bandwidth
+# Largura de banda de um grafo
 
-Bandwidth is the smallest stretch of any edge under a linear layout of the vertices.
+A largura de banda é a menor extensão de qualquer aresta sob um arranjo linear dos vértices.
 
-## The definition
+## A definição
 
-Bandwidth is the minimum over vertex orderings of the largest difference between the positions of an edge's endpoints. Equivalently, every window of \(b+1\) consecutive positions is a vertex separator of the graph.
+A largura de banda é o mínimo, sobre todas as ordenações dos vértices, da maior diferença entre as posições dos extremos de uma aresta. De forma equivalente, toda janela de \(b+1\) posições consecutivas é um separador de vértices do grafo.
 
-## Values
+## Valores
 
-A path has bandwidth one, a cycle has bandwidth two and the complete graph \(K_n\) has bandwidth \(n-1\). A star with \(n\) leaves has bandwidth \(\lceil n/2\rceil\).
+Um caminho tem largura de banda um, um ciclo tem largura de banda dois e o grafo completo \(K_n\) tem largura de banda \(n-1\). Uma estrela com \(n\) folhas tem largura de banda \(\lceil n/2\rceil\).
 
-## Relation to pathwidth
+## Relação com a largura de caminho
 
-Bandwidth is at least the pathwidth and at most a constant times it. Both measure how close the graph is to a path, but bandwidth fixes the vertex order more rigidly.
+A largura de banda é pelo menos a largura de caminho e no máximo uma constante vezes ela. Ambas medem o quão próximo o grafo está de um caminho, mas a largura de banda fixa a ordem dos vértices de forma mais rígida.
 
-To check your understanding, order the vertices, lay out a path and compare the two parameters.
+Para verificar sua compreensão, ordene os vértices, disponha um caminho e compare os dois parâmetros.
 
-Bandwidth measures the longest edge in the best linear layout, and that single number controls many layout costs.
+A largura de banda mede a aresta mais longa no melhor arranjo linear, e esse único número controla muitos custos de arranjo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

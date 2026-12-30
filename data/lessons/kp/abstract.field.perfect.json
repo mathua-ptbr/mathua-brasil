@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Take an irreducible",
-      "Check repeated roots",
-      "Decide separability"
+      "Tomar um polinômio irredutível",
+      "Verificar raízes repetidas",
+      "Decidir a separabilidade"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Check a finite field",
-      "Check characteristic zero",
-      "Find a non-example"
+      "Verificar um corpo finito",
+      "Verificar característica zero",
+      "Encontrar um contraexemplo"
     ]
   },
   {
-    "label": "Inseparable degree",
-    "section": "Inseparable degree",
+    "label": "Grau de inseparabilidade",
+    "section": "Grau inseparável",
     "subgoals": [
-      "Take the p-th root",
-      "Count the layers",
-      "Read the degree"
+      "Tomar a raiz p-ésima",
+      "Contar as camadas",
+      "Ler o grau"
     ]
   }
 ]

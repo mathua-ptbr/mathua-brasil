@@ -1,45 +1,45 @@
-# Bentley-Ottmann sweep-line segment intersections
+# Interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann
 
-Sweeping a vertical line across event endpoints and maintaining active segment order in a balanced BST reports k intersections in O((n + k) log n). This lesson develops Bentley-Ottmann sweep-line segment intersections by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Percorrer uma reta vertical pelos extremos dos eventos e manter a ordem dos segmentos ativos em uma árvore binária de busca balanceada reporta k interseções em O((n + k) log n). Esta aula desenvolve as interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann fixando as definições, com foco nas equações que regem o método e na verificação do resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Bentley-Ottmann sweep-line segment intersections: definitions and notation
+## Interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann: definições e notação
 
-Sweeping a vertical line across event endpoints and maintaining active segment order in a balanced BST reports k intersections in O((n + k) log n). The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Percorrer uma reta vertical pelos extremos dos eventos e manter a ordem dos segmentos ativos em uma árvore binária de busca balanceada reporta k interseções em O((n + k) log n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Bentley-Ottmann sweep-line segment intersections: core result
+## Interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann: resultado central
 
-The central claim for Bentley-Ottmann sweep-line segment intersections is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Sweeping a vertical line across event endpoints and maintaining active segment order in a balanced BST reports k intersections in O((n + k) log n). The derivation below records the structural reason this works.
+A afirmação central sobre as interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Percorrer uma reta vertical pelos extremos dos eventos e manter a ordem dos segmentos ativos em uma árvore binária de busca balanceada reporta k interseções em O((n + k) log n). A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Bentley-Ottmann sweep-line segment intersections: worked patterns
+## Interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann: padrões resolvidos
 
-Practice for Bentley-Ottmann sweep-line segment intersections varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática em interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Bentley-Ottmann sweep-line segment intersections: Sweeping a vertical line across event endpoints and maintaining active segment order in a balanced BST reports k intersections in O((n + k) log n).
+Interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann: percorrer uma reta vertical pelos extremos dos eventos e manter a ordem dos segmentos ativos em uma árvore binária de busca balanceada reporta k interseções em O((n + k) log n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Bentley-Ottmann sweep-line segment intersections, every finite instance satisfies the characterization summarized here: Sweeping a vertical line across event endpoints and maintaining active segment order in a balanced BST reports k intersections in O((n + k) log n).
+Sob as definições de interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann, toda instância finita satisfaz a caracterização aqui resumida: percorrer uma reta vertical pelos extremos dos eventos e manter a ordem dos segmentos ativos em uma árvore binária de busca balanceada reporta k interseções em O((n + k) log n).
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite choice model for Bentley-Ottmann sweep-line segment intersections selects an unordered pair from 14 labeled items. How many pairs are possible?
+Um modelo finito de escolhas para interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann seleciona um par não ordenado entre 14 itens rotulados. Quantos pares são possíveis?
 
-The answer is **91**. The number of unordered pairs from 14 items is 14 times 14 minus 1 divided by 2 = 91.
+A resposta é **91**. O número de pares não ordenados entre 14 itens é 14 vezes 14 menos 1 dividido por 2 = 91.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Bentley-Ottmann sweep-line segment intersections drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Bentley-Ottmann sweep-line segment intersections is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em interseções de segmentos pelo algoritmo de varredura de Bentley-Ottmann é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cross-product orientation and segment intersection and Red-black trees and black-height invariants. It provides the foundation for Voronoi diagrams, Delaunay triangulations and duality.
+Esta aula se apoia em Orientação pelo produto vetorial e interseção de segmentos e em Árvores rubro-negras e invariantes de altura negra. Ela fornece a base para diagramas de Voronoi, triangulações de Delaunay e dualidade.

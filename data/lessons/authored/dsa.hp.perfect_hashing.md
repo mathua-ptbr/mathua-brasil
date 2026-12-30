@@ -1,45 +1,45 @@
-# Two-level FKS static perfect hashing
+# Hashing perfeito estático FKS de dois níveis
 
-Squaring secondary table sizes eliminates all collisions in two levels while keeping total memory linear in key count for O(1) worst-case lookup. This lesson develops Two-level FKS static perfect hashing by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Elevar ao quadrado os tamanhos das tabelas secundárias elimina todas as colisões em dois níveis, mantendo a memória total linear no número de chaves para busca em O(1) no pior caso. Esta aula desenvolve o hashing perfeito estático FKS de dois níveis fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Two-level FKS static perfect hashing: definitions and notation
+## Hashing perfeito estático FKS de dois níveis: definições e notação
 
-Squaring secondary table sizes eliminates all collisions in two levels while keeping total memory linear in key count for O(1) worst-case lookup. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Elevar ao quadrado os tamanhos das tabelas secundárias elimina todas as colisões em dois níveis, mantendo a memória total linear no número de chaves para busca em O(1) no pior caso. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Two-level FKS static perfect hashing: core result
+## Hashing perfeito estático FKS de dois níveis: resultado central
 
-The central claim for Two-level FKS static perfect hashing is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Squaring secondary table sizes eliminates all collisions in two levels while keeping total memory linear in key count for O(1) worst-case lookup. The derivation below records the structural reason this works.
+A afirmação central sobre o hashing perfeito estático FKS de dois níveis é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Elevar ao quadrado os tamanhos das tabelas secundárias elimina todas as colisões em dois níveis, mantendo a memória total linear no número de chaves para busca em O(1) no pior caso. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Two-level FKS static perfect hashing: worked patterns
+## Hashing perfeito estático FKS de dois níveis: padrões resolvidos
 
-Practice for Two-level FKS static perfect hashing varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática do hashing perfeito estático FKS de dois níveis varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Two-level FKS static perfect hashing: Squaring secondary table sizes eliminates all collisions in two levels while keeping total memory linear in key count for O(1) worst-case lookup.
+Hashing perfeito estático FKS de dois níveis: elevar ao quadrado os tamanhos das tabelas secundárias elimina todas as colisões em dois níveis, mantendo a memória total linear no número de chaves para busca em O(1) no pior caso.
 
-## Theorem
+## Teorema
 
-Under the definitions of Two-level FKS static perfect hashing, every finite instance satisfies the characterization summarized here: Squaring secondary table sizes eliminates all collisions in two levels while keeping total memory linear in key count for O(1) worst-case lookup.
+Sob as definições do hashing perfeito estático FKS de dois níveis, toda instância finita satisfaz a caracterização aqui resumida: elevar ao quadrado os tamanhos das tabelas secundárias elimina todas as colisões em dois níveis, mantendo a memória total linear no número de chaves para busca em O(1) no pior caso.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite energy count for Two-level FKS static perfect hashing adds the squares of the first 12 positive integers. What is the total?
+Uma contagem finita de energia para o hashing perfeito estático FKS de dois níveis soma os quadrados dos primeiros 12 inteiros positivos. Qual é o total?
 
-The answer is **650**. The sum of the first 12 squares is 12 times 12 plus 1 times twice 12 plus 1 divided by 6 = 650.
+A resposta é **650**. A soma dos primeiros 12 quadrados é 12 vezes 12 mais 1 vezes duas vezes 12 mais 1 dividido por 6 = 650.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Two-level FKS static perfect hashing drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do hashing perfeito estático FKS de dois níveis remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Two-level FKS static perfect hashing is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum no hashing perfeito estático FKS de dois níveis é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Universal hash families and collision bounds.
+Esta aula se baseia em famílias de hash universais e limites de colisão.

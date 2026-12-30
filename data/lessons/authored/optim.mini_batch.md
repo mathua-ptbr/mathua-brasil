@@ -1,21 +1,21 @@
-# Mini-batch gradients
+# Gradientes de mini-lote
 
-A mini-batch average reduces gradient variance by the batch size while multiplying the cost by the same factor.
+A média de um mini-lote reduz a variância do gradiente pelo tamanho do lote, ao mesmo tempo que multiplica o custo pelo mesmo fator.
 
-## The average
+## A média
 
-The batch gradient is the mean of the per-sample gradients. Its expectation is unchanged and its variance falls as one over the batch size.
+O gradiente de lote é a média dos gradientes por amostra. Sua esperança permanece inalterada e sua variância cai como um sobre o tamanho do lote.
 
-## The cost
+## O custo
 
-One batch step costs the batch size times one sample step. The trade is variance against arithmetic, and the best batch size depends on the hardware.
+Um passo de lote custa o tamanho do lote vezes um passo de amostra. A troca é entre variância e aritmética, e o melhor tamanho de lote depende do hardware.
 
-## Choosing a batch
+## Escolhendo um lote
 
-Beyond a point, doubling the batch no longer halves the wall-clock time because the computation stops being the bottleneck. That point is the practical limit.
+A partir de certo ponto, dobrar o lote deixa de reduzir pela metade o tempo de relógio, porque a computação deixa de ser o gargalo. Esse ponto é o limite prático.
 
-To check your understanding, average two gradients, count the arithmetic and measure the speedup.
+Para verificar seu entendimento, calcule a média de dois gradientes, conte a aritmética e meça o ganho de velocidade.
 
-A mini-batch is variance reduction paid for with arithmetic.
+Um mini-lote é redução de variância paga com aritmética.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

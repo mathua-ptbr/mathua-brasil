@@ -1,29 +1,29 @@
 [
   {
-    "label": "CRN and antithetic variance definitions",
-    "section": "Definition and notation",
+    "label": "Definições de CRN e variância antitética",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define paired responses, equal variances and correlation for CRN difference variance",
-      "Write pair-average variance in terms of v and rho and the negative-correlation form",
-      "Write standard error of N antithetic pairs and expected CRN variance reduction"
+      "Definir respostas emparelhadas, variâncias iguais e correlação para a variância da diferença com CRN",
+      "Escrever a variância da média dos pares em termos de v e rho e a forma com correlação negativa",
+      "Escrever o erro padrão de N pares antitéticos e a redução esperada de variância com CRN"
     ]
   },
   {
-    "label": "Covariance derivation and monotonicity",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da covariância e monotonicidade",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive Var(X-Y)=2v(1-rho) from covariance bilinearity",
-      "Derive pair-average variance v(1+rho)/2 and condition rho<0 from monotone responses",
-      "Explain when CRN or antithetic pairing can increase variance"
+      "Deduzir Var(X-Y)=2v(1-rho) a partir da bilinearidade da covariância",
+      "Deduzir a variância da média dos pares v(1+rho)/2 e a condição rho<0 a partir de respostas monótonas",
+      "Explicar quando o CRN ou o emparelhamento antitético pode aumentar a variância"
     ]
   },
   {
-    "label": "Antithetic and CRN numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos de antitéticos e CRN",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute pair-average variance from v and negative correlation",
-      "Compute difference variance under common random numbers with positive correlation",
-      "Calculate standard error from v, correlation magnitude and number of pairs"
+      "Calcular a variância da média dos pares a partir de v e da correlação negativa",
+      "Calcular a variância da diferença sob números aleatórios comuns com correlação positiva",
+      "Calcular o erro padrão a partir de v, do módulo da correlação e do número de pares"
     ]
   }
 ]

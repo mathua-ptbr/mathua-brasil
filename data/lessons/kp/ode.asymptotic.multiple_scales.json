@@ -1,29 +1,29 @@
 [
   {
-    "label": "Slow times",
-    "section": "Slow times",
+    "label": "Tempos lentos",
+    "section": "Tempos lentos",
     "subgoals": [
-      "Introduce the slow time",
-      "Rewrite the derivative",
-      "Separate the orders"
+      "Introduzir o tempo lento",
+      "Reescrever a derivada",
+      "Separar as ordens"
     ]
   },
   {
-    "label": "Removing secular terms",
-    "section": "Removing secular terms",
+    "label": "Remoção dos termos seculares",
+    "section": "Remoção dos termos seculares",
     "subgoals": [
-      "Identify the resonant forcing",
-      "Set its coefficient to zero",
-      "Read the solvability condition"
+      "Identificar o forçamento ressonante",
+      "Igualar seu coeficiente a zero",
+      "Ler a condição de solubilidade"
     ]
   },
   {
-    "label": "The amplitude equation",
-    "section": "The amplitude equation",
+    "label": "A equação da amplitude",
+    "section": "A equação de amplitude",
     "subgoals": [
-      "Collect the conditions",
-      "Write the slow system",
-      "Interpret the amplitude"
+      "Reunir as condições",
+      "Escrever o sistema lento",
+      "Interpretar a amplitude"
     ]
   }
 ]

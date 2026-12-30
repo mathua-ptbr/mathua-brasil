@@ -1,39 +1,39 @@
-# Infinitude of Primes
+# Infinitude dos Primos
 
-**Theorem (Euclid):** There are infinitely many primes.
+**Teorema (Euclides):** Existem infinitos primos.
 
-The proof is the oldest argument in the subject that is still used unchanged, and it is a proof by construction rather than by contradiction at heart: given any finite list of primes, it produces a number with a prime factor outside the list. Nothing about the size of the list is assumed, so no finite list can be complete. What the proof does *not* say is that the number it builds is prime; it says only that the number has some prime factor that is new.
+A demonstração é o argumento mais antigo do assunto que ainda é usado sem alterações, e é essencialmente uma prova por construção, e não por contradição: dada qualquer lista finita de primos, ela produz um número com um fator primo fora da lista. Nada sobre o tamanho da lista é suposto, então nenhuma lista finita pode ser completa. O que a demonstração *não* diz é que o número que ela constrói é primo; ela diz apenas que o número tem algum fator primo que é novo.
 
-## Euclid's Construction
+## A Construção de Euclides
 
-### The Product Plus One
-Given any finite set of primes $\{p_1,\dots,p_k\}$, form
+### O Produto Mais Um
+Dado qualquer conjunto finito de primos $\{p_1,\dots,p_k\}$, forme
 
 $$N = p_1p_2\cdots p_k + 1$$
 
-The construction has one job: make the division by each known prime leave remainder 1. If $p_i$ is in the list then $p_i$ divides the product $p_1\cdots p_k$, so modulo $p_i$ the number $N$ is 1. That is all the proof needs, and it is why the $+1$ cannot be replaced by anything else that is not itself divisible by some $p_i$.
+A construção tem um único objetivo: fazer com que a divisão por cada primo conhecido deixe resto 1. Se $p_i$ está na lista, então $p_i$ divide o produto $p_1\cdots p_k$, logo, módulo $p_i$, o número $N$ é 1. É tudo o que a demonstração precisa, e é por isso que o $+1$ não pode ser substituído por qualquer outra coisa que não seja ela mesma divisível por algum $p_i$.
 
-### A New Prime Factor
-$N$ is not divisible by any $p_i$ (it leaves remainder 1 upon division by each $p_i$). Hence either $N$ is prime, or $N$ has a prime divisor not in the set. In either case a new prime exists.
+### Um Novo Fator Primo
+$N$ não é divisível por nenhum $p_i$ (deixa resto 1 na divisão por cada $p_i$). Portanto, ou $N$ é primo, ou $N$ tem um divisor primo que não está no conjunto. Em qualquer dos casos, existe um novo primo.
 
-The two cases are exhaustive because every integer greater than 1 has a prime divisor, which is the fundamental theorem of arithmetic's existence half. If $N$ itself is prime, then $N$ is the new prime. If $N$ is composite, take any prime $q\mid N$: the remainder argument excludes every prime in the list, so $q$ is outside it. Note that the proof does not tell you which case holds, and it cannot, because both occur.
+Os dois casos são exaustivos porque todo inteiro maior que 1 tem um divisor primo, o que é a metade de existência do teorema fundamental da aritmética. Se $N$ é ele mesmo primo, então $N$ é o novo primo. Se $N$ é composto, tome qualquer primo $q\mid N$: o argumento do resto exclui todos os primos da lista, logo $q$ está fora dela. Observe que a demonstração não diz qual dos casos ocorre, e não pode dizer, porque ambos acontecem.
 
-The numbers produced this way are called primorials plus one, $p_k\#+1$, and they grow fast: the product of the first $k$ primes is about $e^{k\log k}$, so the tenth such number already has eight digits.
+Os números produzidos dessa forma são chamados de primoriais mais um, $p_k\#+1$, e crescem rápido: o produto dos primeiros $k$ primos é aproximadamente $e^{k\log k}$, então o décimo desses números já tem oito dígitos.
 
-## Example
+## Exemplo
 
-Take primes 2,3,5: $N=2\cdot3\cdot5+1=31$. 31 is not divisible by 2,3, or 5; it is prime and is a new prime.
+Tome os primos 2, 3, 5: $N=2\cdot3\cdot5+1=31$. 31 não é divisível por 2, 3 ou 5; é primo e é um novo primo.
 
-Take primes 2,3,5,7: $N=2\cdot3\cdot5\cdot7+1=211$. 211 is prime.
+Tome os primos 2, 3, 5, 7: $N=2\cdot3\cdot5\cdot7+1=211$. 211 é primo.
 
-Take primes 2,3,5,7,11,13: $N=30031=59\times509$. Both 59 and 509 are new primes not in the original list.
+Tome os primos 2, 3, 5, 7, 11, 13: $N=30031=59\times509$. Tanto 59 quanto 509 são novos primos que não estavam na lista original.
 
-The last case is the one worth keeping, because it shows the theorem's shape rather than its conclusion. The number built from the first six primes is composite, and neither of its factors is in the list, the argument never needed $N$ to be prime, only that its factors are new. Running the construction again on the six primes plus 59 and 509 would produce another number, and so on; each step adds at least one prime that was not there before.
+O último caso é o que vale a pena guardar, porque mostra a forma do teorema, e não sua conclusão. O número construído a partir dos seis primeiros primos é composto, e nenhum de seus fatores está na lista; o argumento nunca precisou que $N$ fosse primo, apenas que seus fatores fossem novos. Aplicar a construção novamente aos seis primos mais 59 e 509 produziria outro número, e assim por diante; cada passo acrescenta pelo menos um primo que não estava lá antes.
 
-## Why This Proves Infinitude
+## Por Que Isso Prova a Infinitude
 
-If there were only finitely many primes, Euclid's construction applied to the complete finite list would produce a prime outside the list, contradiction.
+Se houvesse apenas finitos primos, a construção de Euclides aplicada à lista finita completa produziria um primo fora da lista, contradição.
 
-Written out, suppose the primes are exactly $p_1,\dots,p_k$, and let $N=p_1\cdots p_k+1$. Every prime divides the product, so none divides $N$, yet $N>1$ has a prime divisor. The divisor is a prime that is not one of the $p_i$, contradicting the assumption that the list was complete. The hypothesis is therefore false, which is the theorem.
+Escrito por extenso, suponha que os primos sejam exatamente $p_1,\dots,p_k$, e seja $N=p_1\cdots p_k+1$. Todo primo divide o produto, então nenhum divide $N$, mas $N>1$ tem um divisor primo. O divisor é um primo que não é nenhum dos $p_i$, contradizendo a suposição de que a lista era completa. A hipótese é, portanto, falsa, o que é o teorema.
 
-Two neighbouring facts are worth separating from this one. The argument gives no bound on the smallest prime outside a given list, and in fact the first prime larger than $p_k$ can be much smaller than $N$. And the sum of the reciprocals of the primes diverges, which is a stronger statement than infinitude: it says the primes are dense enough that their reciprocals accumulate, not merely that there are unboundedly many of them. Euclid's proof does not reach that conclusion, and Euler's proof, which does, is a different argument about products over primes.
+Dois fatos vizinhos merecem ser separados deste. O argumento não fornece nenhuma cota para o menor primo fora de uma lista dada e, de fato, o primeiro primo maior que $p_k$ pode ser bem menor que $N$. E a soma dos inversos dos primos diverge, o que é uma afirmação mais forte que a infinitude: ela diz que os primos são densos o suficiente para que seus inversos se acumulem, e não apenas que existem em quantidade ilimitada. A demonstração de Euclides não chega a essa conclusão, e a de Euler, que chega, é um argumento diferente, sobre produtos envolvendo primos.

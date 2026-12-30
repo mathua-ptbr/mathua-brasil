@@ -1,29 +1,29 @@
 [
   {
-    "label": "Numbers a machine can hold",
-    "section": "Numbers a machine can hold",
+    "label": "Números que uma máquina consegue armazenar",
+    "section": "Números que uma máquina consegue armazenar",
     "subgoals": [
-      "Describe sign, significand and exponent",
-      "Explain why 0.1 is not exact in binary",
-      "Define machine epsilon"
+      "Descrever sinal, significando e expoente",
+      "Explicar por que 0,1 não é exato em binário",
+      "Definir épsilon de máquina"
     ]
   },
   {
-    "label": "Absolute and relative error",
-    "section": "Absolute and relative error",
+    "label": "Erro absoluto e relativo",
+    "section": "Erro absoluto e relativo",
     "subgoals": [
-      "Compute absolute error",
-      "Compute relative error",
-      "Choose the measure that matches the scale"
+      "Calcular o erro absoluto",
+      "Calcular o erro relativo",
+      "Escolher a medida que corresponde à escala"
     ]
   },
   {
-    "label": "Significant digits",
-    "section": "Significant digits",
+    "label": "Algarismos significativos",
+    "section": "Algarismos significativos",
     "subgoals": [
-      "Count digits from the first nonzero",
-      "Round to a stated number of figures",
-      "Match reported digits to the error"
+      "Contar algarismos a partir do primeiro diferente de zero",
+      "Arredondar para um número declarado de algarismos",
+      "Ajustar os algarismos informados ao erro"
     ]
   }
 ]

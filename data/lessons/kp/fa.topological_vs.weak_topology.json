@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weak topology from a dual pairing",
-    "section": "Weak topology from a dual pairing",
+    "label": "Topologia fraca a partir de um emparelhamento dual",
+    "section": "Topologia fraca a partir de um emparelhamento dual",
     "subgoals": [
-      "Describe a basic weak neighborhood using finitely many functionals",
-      "Use Hahn-Banach to prove weak separation of points",
-      "Compare weak closedness of convex sets with norm closedness"
+      "Descrever uma vizinhança fraca básica usando um número finito de funcionais",
+      "Usar o teorema de Hahn-Banach para provar a separação fraca de pontos",
+      "Comparar a fechadura fraca de conjuntos convexos com a fechadura na norma"
     ]
   },
   {
-    "label": "Finite intersections and weak seminorms",
-    "section": "Finite intersections and weak seminorms",
+    "label": "Interseções finitas e seminormas fracas",
+    "section": "Interseções finitas e seminormas fracas",
     "subgoals": [
-      "Translate weak convergence of nets into pairing convergence for every functional",
-      "Compute a weak seminorm from two coordinate functionals",
-      "Prove that weak and norm topologies agree in finite dimension"
+      "Traduzir a convergência fraca de redes em convergência de emparelhamento para todo funcional",
+      "Calcular uma seminorma fraca a partir de dois funcionais coordenados",
+      "Provar que as topologias fraca e da norma coincidem em dimensão finita"
     ]
   },
   {
-    "label": "Weak versus norm convergence",
-    "section": "Weak versus norm convergence",
+    "label": "Convergência fraca versus convergência na norma",
+    "section": "Convergência fraca versus convergência em norma",
     "subgoals": [
-      "Use the l^2 basis to separate weak convergence from norm convergence",
-      "Compute coordinate pairings against a fixed vector",
-      "Evaluate ratio norms on vectors with constant coordinates"
+      "Usar a base de l^2 para separar a convergência fraca da convergência na norma",
+      "Calcular emparelhamentos de coordenadas contra um vetor fixo",
+      "Calcular normas de razão em vetores com coordenadas constantes"
     ]
   }
 ]

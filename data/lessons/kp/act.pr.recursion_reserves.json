@@ -1,29 +1,29 @@
 [
   {
-    "label": "Forward reserve recursion to next year",
-    "section": "Forward reserve recursion to next year",
+    "label": "Recursão prospectiva da reserva para o próximo ano",
+    "section": "Recursão prospectiva da reserva para o próximo ano",
     "subgoals": [
-      "Set up $({}_tV+P)(1+i)=qB+p{}_{t+1}V$ with premium at the start",
-      "Solve forward for ${}_{t+1}V$ for given reserve, premium, mortality and benefit",
-      "Explain why the available fund is multiplied by $1+i$"
+      "Montar $({}_tV+P)(1+i)=qB+p{}_{t+1}V$ com o prêmio no início do período",
+      "Resolver prospectivamente para ${}_{t+1}V$ dados a reserva, o prêmio, a mortalidade e o benefício",
+      "Explicar por que o fundo disponível é multiplicado por $1+i$"
     ]
   },
   {
-    "label": "Backward reserve recursion to prior year",
-    "section": "Backward reserve recursion to prior year",
+    "label": "Recursão retrospectiva da reserva para o ano anterior",
+    "section": "Recursão retrospectiva da reserva para o ano anterior",
     "subgoals": [
-      "Rearrange the recursion backward to solve for ${}_tV$",
-      "Compute the prior reserve from the next reserve and year-end obligations",
-      "Check that the backward and forward formulas invert each other"
+      "Reorganizar a recursão de trás para frente para resolver para ${}_tV$",
+      "Calcular a reserva anterior a partir da reserva seguinte e das obrigações de fim de ano",
+      "Verificar que as fórmulas retrospectiva e prospectiva se invertem mutuamente"
     ]
   },
   {
-    "label": "Net amount at risk mortality charge",
-    "section": "Net amount at risk mortality charge",
+    "label": "Encargo de mortalidade sobre o valor líquido em risco",
+    "section": "Encargo de mortalidade sobre a importância segurada líquida em risco",
     "subgoals": [
-      "Define the net amount at risk $B-{}_{t+1}V$ at year end",
-      "Compute the present value of the expected mortality charge",
-      "Identify the error of using $B$ instead of $B-{}_{t+1}V$"
+      "Definir o valor líquido em risco $B-{}_{t+1}V$ no fim do ano",
+      "Calcular o valor presente do encargo de mortalidade esperado",
+      "Identificar o erro de usar $B$ em vez de $B-{}_{t+1}V$"
     ]
   }
 ]

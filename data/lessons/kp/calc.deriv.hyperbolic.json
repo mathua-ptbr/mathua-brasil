@@ -1,29 +1,29 @@
 [
   {
-    "label": "Defined from exponentials",
-    "section": "Defined from exponentials",
+    "label": "Definidas a partir de exponenciais",
+    "section": "Definidas a partir de exponenciais",
     "subgoals": [
-      "Differentiate sinh from its exponential",
-      "Differentiate cosh from its exponential",
-      "Use cosh^2 - sinh^2 = 1"
+      "Derivar senh a partir de sua exponencial",
+      "Derivar cosh a partir de sua exponencial",
+      "Usar cosh^2 - senh^2 = 1"
     ]
   },
   {
-    "label": "Worked: the three basic derivatives",
-    "section": "Worked: the three basic derivatives",
+    "label": "Resolvido: as três derivadas básicas",
+    "section": "Resolvido: as três derivadas básicas",
     "subgoals": [
-      "Write (sinh)' = cosh",
-      "Write (cosh)' = sinh",
-      "Write (tanh)' = 1/cosh^2"
+      "Escrever (senh)' = cosh",
+      "Escrever (cosh)' = senh",
+      "Escrever (tgh)' = 1/cosh^2"
     ]
   },
   {
-    "label": "Chain rule with hyperbolic functions",
-    "section": "Chain rule with hyperbolic functions",
+    "label": "Regra da cadeia com funções hiperbólicas",
+    "section": "Regra da cadeia com funções hiperbólicas",
     "subgoals": [
-      "Differentiate sinh(3x)",
-      "Differentiate cosh(x^2)",
-      "Differentiate tanh(x/2)"
+      "Derivar senh(3x)",
+      "Derivar cosh(x^2)",
+      "Derivar tgh(x/2)"
     ]
   }
 ]

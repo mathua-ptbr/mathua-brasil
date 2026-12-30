@@ -1,21 +1,21 @@
-# Property (T)
+# Propriedade (T)
 
-Property (T) is a strong rigidity of unitary representations. Finite groups and higher-rank lattices have it, while free abelian groups of positive rank and free groups do not.
+A propriedade (T) é uma forte rigidez das representações unitárias. Grupos finitos e reticulados de posto superior a possuem, enquanto grupos abelianos livres de posto positivo e grupos livres não a possuem.
 
-## Abelian groups
+## Grupos abelianos
 
-A free abelian group of positive rank does not have property (T). Its characters give almost invariant vectors without invariant ones.
+Um grupo abeliano livre de posto positivo não possui a propriedade (T). Seus caracteres fornecem vetores quase invariantes sem vetores invariantes.
 
-## Finite groups
+## Grupos finitos
 
-Every finite group has property (T). Averaging any vector over the group produces an invariant vector.
+Todo grupo finito possui a propriedade (T). A média de qualquer vetor sobre o grupo produz um vetor invariante.
 
-## Higher rank
+## Posto superior
 
-The group \(\mathrm{SL}(3,\mathbb{Z})\) has property (T). Kazhdan's theorem covers lattices in higher-rank semisimple groups.
+O grupo \(\mathrm{SL}(3,\mathbb{Z})\) possui a propriedade (T). O teorema de Kazhdan abrange reticulados em grupos semissimples de posto superior.
 
-To check your understanding, recognise the failure, average over the group and recognise the lattice.
+Para verificar sua compreensão, reconheça a falha, faça a média sobre o grupo e reconheça o reticulado.
 
-Property (T) is the opposite of amenability for many groups.
+A propriedade (T) é o oposto da amenabilidade para muitos grupos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

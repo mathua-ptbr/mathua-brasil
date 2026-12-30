@@ -1,29 +1,29 @@
 [
   {
-    "label": "Unrolling a recurrence",
-    "section": "Unrolling a recurrence",
+    "label": "Desenrolar uma recorrência",
+    "section": "Desenrolando uma recorrência",
     "subgoals": [
-      "Write T(n) from the recursive calls",
-      "Substitute until the base case",
-      "Sum the resulting arithmetic series"
+      "Escrever T(n) a partir das chamadas recursivas",
+      "Substituir até o caso base",
+      "Somar a série aritmética resultante"
     ]
   },
   {
-    "label": "The master theorem",
-    "section": "The master theorem",
+    "label": "O teorema mestre",
+    "section": "O teorema mestre",
     "subgoals": [
-      "Compare log_b(a) with d",
-      "Choose the dominating term",
-      "Read the resulting exponent"
+      "Comparar log_b(a) com d",
+      "Escolher o termo dominante",
+      "Ler o expoente resultante"
     ]
   },
   {
-    "label": "Recursion trees and leaf counts",
-    "section": "Recursion trees and leaf counts",
+    "label": "Árvores de recursão e contagem de folhas",
+    "section": "Árvores de recursão e contagem de folhas",
     "subgoals": [
-      "Draw the levels of the recursion tree",
-      "Sum the work on one level",
-      "Count the leaves at the base"
+      "Desenhar os níveis da árvore de recursão",
+      "Somar o trabalho em um nível",
+      "Contar as folhas na base"
     ]
   }
 ]

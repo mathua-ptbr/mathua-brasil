@@ -1,29 +1,29 @@
 [
   {
-    "label": "Length functional",
-    "section": "Length functional",
+    "label": "Funcional comprimento",
+    "section": "Funcional comprimento",
     "subgoals": [
-      "Write the length integral",
-      "Replace it by the energy",
-      "Identify the metric"
+      "Escrever a integral do comprimento",
+      "Substituí-la pela energia",
+      "Identificar a métrica"
     ]
   },
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Apply Euler-Lagrange",
-      "Collect the quadratic velocity term",
-      "Read the acceleration"
+      "Aplicar Euler-Lagrange",
+      "Agrupar o termo quadrático da velocidade",
+      "Identificar a aceleração"
     ]
   },
   {
-    "label": "Christoffel symbols",
-    "section": "Christoffel symbols",
+    "label": "Símbolos de Christoffel",
+    "section": "Símbolos de Christoffel",
     "subgoals": [
-      "Differentiate the metric",
-      "Form the symbols",
-      "Check the flat case"
+      "Derivar a métrica",
+      "Formar os símbolos",
+      "Verificar o caso plano"
     ]
   }
 ]

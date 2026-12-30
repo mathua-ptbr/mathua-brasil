@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Add and subtract inside (F,+)",
-      "Divide nonzero elements via a^-1",
-      "Distribute products over sums"
+      "Somar e subtrair em (F,+)",
+      "Dividir elementos não nulos via a^-1",
+      "Distribuir produtos sobre somas"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Cancel nonzero factors from both sides",
-      "Multiply out (a+b)(c+d) term by term",
-      "Invert the product as (ab)^-1 = b^-1 a^-1"
+      "Cancelar fatores não nulos de ambos os lados",
+      "Desenvolver (a+b)(c+d) termo a termo",
+      "Inverter o produto como (ab)^-1 = b^-1 a^-1"
     ]
   },
   {
-    "label": "Algebraic hierarchy",
-    "section": "Algebraic hierarchy",
+    "label": "Hierarquia algébrica",
+    "section": "Hierarquia algébrica",
     "subgoals": [
-      "Adjoin inverses to grow a ring into a field",
-      "Extend F by new roots for an extension",
-      "Read char(F) off repeated 1 + ... + 1"
+      "Adjuntar inversos para transformar um anel em corpo",
+      "Estender F com novas raízes para obter uma extensão",
+      "Ler car(F) a partir de 1 + ... + 1 repetido"
     ]
   }
 ]

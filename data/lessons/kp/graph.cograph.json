@@ -1,29 +1,29 @@
 [
   {
     "label": "Cotrees",
-    "section": "Cotrees",
+    "section": "Có-árvores",
     "subgoals": [
-      "State the governing relation for cographs",
-      "Identify the quantities in the cotrees step",
-      "Carry out the cotrees computation"
+      "Enunciar a relação que rege os cografos",
+      "Identificar as quantidades na etapa de cotrees",
+      "Realizar o cálculo de cotrees"
     ]
   },
   {
-    "label": "Complement and joins",
-    "section": "Complement and joins",
+    "label": "Complemento e junções",
+    "section": "Complemento e junções",
     "subgoals": [
-      "State the governing relation for cographs",
-      "Identify the quantities in the complement and joins step",
-      "Carry out the complement and joins computation"
+      "Enunciar a relação que rege os cografos",
+      "Identificar as quantidades na etapa de complemento e junções",
+      "Realizar o cálculo de complemento e junções"
     ]
   },
   {
-    "label": "P4-free graphs",
-    "section": "P4-free graphs",
+    "label": "Grafos livres de P4",
+    "section": "Grafos livres de P4",
     "subgoals": [
-      "State the governing relation for cographs",
-      "Identify the quantities in the p4-free graphs step",
-      "Carry out the p4-free graphs computation"
+      "Enunciar a relação que rege os cografos",
+      "Identificar as quantidades na etapa de grafos livres de P4",
+      "Realizar o cálculo de grafos livres de P4"
     ]
   }
 ]

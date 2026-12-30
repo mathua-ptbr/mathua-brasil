@@ -1,13 +1,13 @@
-# Edge covers
+# Coberturas de arestas
 
-## Covering every vertex
+## Cobrindo todos os vértices
 
-An edge cover is a set of edges that touches every vertex of a graph. The minimum edge cover is the smallest such set. A graph with an isolated vertex has no edge cover, so the concept applies to graphs in which every vertex has at least one incident edge. For a star with one centre and k leaves, every leaf needs its own edge, so the minimum has k edges.
+Uma cobertura de arestas é um conjunto de arestas que toca todos os vértices de um grafo. A cobertura de arestas mínima é o menor conjunto com essa propriedade. Um grafo com um vértice isolado não tem cobertura de arestas, então o conceito se aplica a grafos nos quais todo vértice tem pelo menos uma aresta incidente. Para uma estrela com um centro e k folhas, cada folha precisa de sua própria aresta, então a mínima tem k arestas.
 
-## Testing a proposed cover
+## Testando uma cobertura proposta
 
-Mark the endpoints of every edge in the proposed set. Any unmarked vertex is uncovered. The number of uncovered vertices is a direct test, and zero means the proposed set is an edge cover. This test is independent of whether the set is minimum. A proposed set can be an edge cover and still be larger than necessary.
+Marque as extremidades de cada aresta do conjunto proposto. Qualquer vértice não marcado está descoberto. O número de vértices descobertos é um teste direto, e zero significa que o conjunto proposto é uma cobertura de arestas. Esse teste é independente de o conjunto ser mínimo. Um conjunto proposto pode ser uma cobertura de arestas e ainda assim ser maior do que o necessário.
 
-## Edge covers and matchings
+## Coberturas de arestas e emparelhamentos
 
-For a graph with no isolated vertices, the minimum edge cover size plus the maximum matching size equals the number of vertices. If a graph has 7 vertices and a maximum matching of size 3, the minimum edge cover has size 4. The relation converts one problem into the other and gives a fast check.
+Para um grafo sem vértices isolados, o tamanho da cobertura de arestas mínima mais o tamanho do emparelhamento máximo é igual ao número de vértices. Se um grafo tem 7 vértices e um emparelhamento máximo de tamanho 3, a cobertura de arestas mínima tem tamanho 4. A relação converte um problema no outro e fornece uma verificação rápida.

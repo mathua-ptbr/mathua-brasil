@@ -1,29 +1,29 @@
 [
   {
-    "label": "The idea",
-    "section": "The idea",
+    "label": "A ideia",
+    "section": "A ideia",
     "subgoals": [
-      "Fix one objective",
-      "Bound the others",
-      "Read the optimum"
+      "Fixar um objetivo",
+      "Limitar os demais",
+      "Ler o ótimo"
     ]
   },
   {
-    "label": "Choosing epsilon",
-    "section": "Choosing epsilon",
+    "label": "Escolha de épsilon",
+    "section": "Escolha de épsilon",
     "subgoals": [
-      "Test a tight bound",
-      "Test a loose bound",
-      "Choose a useful range"
+      "Testar um limite restrito",
+      "Testar um limite folgado",
+      "Escolher um intervalo útil"
     ]
   },
   {
-    "label": "Feasibility",
-    "section": "Feasibility",
+    "label": "Viabilidade",
+    "section": "Viabilidade",
     "subgoals": [
-      "Check the bounds",
-      "Recognise infeasibility",
-      "Adjust epsilon"
+      "Verificar os limites",
+      "Reconhecer a inviabilidade",
+      "Ajustar épsilon"
     ]
   }
 ]

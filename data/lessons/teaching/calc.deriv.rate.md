@@ -1,27 +1,27 @@
-# Average and instantaneous rates of change
+# Taxas de variação média e instantânea
 
-This lesson develops average and instantaneous rates of change through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve as taxas de variação média e instantânea por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## Average rate over an interval
+## Taxa média em um intervalo
 
-The average rate of change over an interval is the change in output divided by the change in input. It is the slope of the secant line through the two endpoints.
+A taxa de variação média em um intervalo é a variação da saída dividida pela variação da entrada. É o coeficiente angular da reta secante que passa pelos dois extremos.
 
-The average rate ignores what happens between the endpoints. Two functions can share an average rate over an interval while behaving very differently inside it.
+A taxa média ignora o que acontece entre os extremos. Duas funções podem ter a mesma taxa média em um intervalo e se comportar de maneiras muito diferentes dentro dele.
 
-Units matter. If the output is a distance and the input is a time, the average rate is a speed. Label the units in the final answer.
+As unidades importam. Se a saída é uma distância e a entrada é um tempo, a taxa média é uma velocidade. Indique as unidades na resposta final.
 
-## Instantaneous rate at a point
+## Taxa instantânea em um ponto
 
-The instantaneous rate is the limit of average rates as the interval shrinks toward the point. It is the derivative at that point.
+A taxa instantânea é o limite das taxas médias quando o intervalo se estreita em direção ao ponto. É a derivada nesse ponto.
 
-Geometrically it is the slope of the tangent line. Physically it is the speed at an instant, or the marginal cost at a production level.
+Geometricamente, é o coeficiente angular da reta tangente. Fisicamente, é a velocidade em um instante, ou o custo marginal em um nível de produção.
 
-A positive instantaneous rate means the output is increasing at that moment. A negative rate means it is decreasing. A zero rate means the tangent is horizontal.
+Uma taxa instantânea positiva significa que a saída está aumentando naquele momento. Uma taxa negativa significa que está diminuindo. Uma taxa nula significa que a tangente é horizontal.
 
-## Comparing the two rates
+## Comparando as duas taxas
 
-The average rate and the instantaneous rate agree for a linear function. For a nonlinear function they generally differ, and the difference carries information about curvature.
+A taxa média e a taxa instantânea coincidem para uma função afim. Para uma função não linear, elas geralmente diferem, e a diferença carrega informação sobre a concavidade.
 
-The mean value theorem guarantees that some interior point has an instantaneous rate equal to the average rate over the interval, under the usual continuity and differentiability hypotheses.
+O Teorema do Valor Médio garante que algum ponto interior tem taxa instantânea igual à taxa média no intervalo, sob as hipóteses usuais de continuidade e diferenciabilidade.
 
-In applications, report both rates when the distinction matters. A driver may have an average speed of sixty but an instantaneous speed above the limit.
+Em aplicações, informe as duas taxas quando a distinção for relevante. Um motorista pode ter velocidade média de sessenta, mas velocidade instantânea acima do limite.

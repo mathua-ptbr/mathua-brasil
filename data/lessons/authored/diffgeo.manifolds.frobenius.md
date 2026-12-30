@@ -1,36 +1,36 @@
-# Frobenius theorem and distributions
+# Teorema de Frobenius e distribuições
 
-The Frobenius theorem characterizes when a smooth subbundle of the tangent bundle integrates to a foliation. The test is closure of brackets, or equivalently a Pfaffian exterior derivative condition.
+O teorema de Frobenius caracteriza quando um subfibrado suave do fibrado tangente se integra a uma folheação. O teste é o fechamento dos colchetes, ou, equivalentemente, uma condição de Pfaff envolvendo a derivada exterior.
 
-## Definition
+## Definição
 
-A rank-$k$ distribution $D$ on a smooth $n$-manifold $M$ is a smooth rank-$k$ subbundle of $TM$. A local frame $X_1,\dots,X_k$ spans $D$. The distribution is involutive if $[X_i,X_j]\in\Gamma(D)$ for all $i,j$ for every local frame. An integral manifold $L$ satisfies $T_pL=D_p$ for all $p\in L$. If $D$ is the common kernel of independent 1-forms $\omega^1,\dots,\omega^{n-k}$, the Pfaffian condition is
+Uma distribuição $D$ de posto $k$ em uma variedade suave $M$ de dimensão $n$ é um subfibrado suave de posto $k$ de $TM$. Um referencial local $X_1,\dots,X_k$ gera $D$. A distribuição é involutiva se $[X_i,X_j]\in\Gamma(D)$ para todos $i,j$ e para todo referencial local. Uma variedade integral $L$ satisfaz $T_pL=D_p$ para todo $p\in L$. Se $D$ é o núcleo comum de 1-formas independentes $\omega^1,\dots,\omega^{n-k}$, a condição de Pfaff é
 $$d\omega^a\wedge\omega^1\wedge\cdots\wedge\omega^{n-k}=0.$$
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Frobenius theorem: a smooth constant-rank distribution $D$ is integrable if and only if it is involutive. In local coordinates adapted to $D$,
+**Teorema.** Teorema de Frobenius: uma distribuição suave $D$ de posto constante é integrável se e somente se é involutiva. Em coordenadas locais adaptadas a $D$,
 $$D=\operatorname{span}\{\partial_{x^1},\dots,\partial_{x^k}\},$$
-and the integral manifolds are the slices $x^{k+1}=\text{const},\dots,x^n=\text{const}$. The Pfaffian condition is equivalent to involutivity.
+e as variedades integrais são as fatias $x^{k+1}=\text{const},\dots,x^n=\text{const}$. A condição de Pfaff é equivalente à involutividade.
 
-**Proof sketch.** If $X,Y$ are tangent to an integral manifold $L$, their commutator is tangent to $L$ in local coordinates on $L$, so integrability implies involutivity. Conversely, choose a local frame $X_1,\dots,X_k$ of an involutive $D$. Use the flows of the frame fields to construct adapted coordinates: set $x^1=t$ along the flow of $X_1$ and complete to coordinates $x^2,\dots,x^n$. Involution ensures the coordinate vector fields commute on $D$ and span the slices $x^{k+1},\dots,x^n$ constants. In the Pfaffian formulation, apply the Cartan lemma to $d\omega^a\wedge\omega^1\wedge\cdots\wedge\omega^{n-k}=0$ to find local functions $y^a$ with $\omega^a=\sum_b A^a_b\,dy^b$; their level sets are the integral leaves.
+**Esboço da demonstração.** Se $X,Y$ são tangentes a uma variedade integral $L$, seu comutador é tangente a $L$ em coordenadas locais sobre $L$, logo a integrabilidade implica a involutividade. Reciprocamente, escolha um referencial local $X_1,\dots,X_k$ de um $D$ involutivo. Use os fluxos dos campos do referencial para construir coordenadas adaptadas: faça $x^1=t$ ao longo do fluxo de $X_1$ e complete com coordenadas $x^2,\dots,x^n$. A involutividade garante que os campos vetoriais coordenados comutam sobre $D$ e geram as fatias $x^{k+1},\dots,x^n$ constantes. Na formulação de Pfaff, aplique o lema de Cartan a $d\omega^a\wedge\omega^1\wedge\cdots\wedge\omega^{n-k}=0$ para encontrar funções locais $y^a$ com $\omega^a=\sum_b A^a_b\,dy^b$; seus conjuntos de nível são as folhas integrais.
 
-## Worked example
+## Exemplo resolvido
 
-On $\mathbb R^3$ the horizontal planes $D=\operatorname{span}\{\partial_x,\partial_y\}$ are involutive because $[\partial_x,\partial_y]=0$, and integrate to the slices $z=\text{const}$. By contrast let $X=\partial_x$ and $Y=\partial_y+x\partial_z$. Then
+Em $\mathbb R^3$, os planos horizontais $D=\operatorname{span}\{\partial_x,\partial_y\}$ são involutivos porque $[\partial_x,\partial_y]=0$, e se integram às fatias $z=\text{const}$. Em contrapartida, tome $X=\partial_x$ e $Y=\partial_y+x\partial_z$. Então
 $$[X,Y]f=\partial_x(f_y+xf_z)-\partial_y f_x-x\partial_zf_x=f_z,$$
-so $[X,Y]=\partial_z\notin D$. If a vector field $aX+bY$ equaled $\partial_z$, the $\partial_y$ component would force $b=0$ and then the $\partial_x$ component would force $a=0$, impossible. Thus $D$ is not involutive and has no integral surfaces.
+logo $[X,Y]=\partial_z\notin D$. Se um campo vetorial $aX+bY$ fosse igual a $\partial_z$, a componente em $\partial_y$ forçaria $b=0$ e, em seguida, a componente em $\partial_x$ forçaria $a=0$, o que é impossível. Assim, $D$ não é involutiva e não possui superfícies integrais.
 
-## Counterexample
+## Contraexemplo
 
-Take $D=\ker(dz-y\,dx)$ on $\mathbb R^3$. Here $\omega=dz-y\,dx$ and $d\omega=dx\wedge dy$, so
+Tome $D=\ker(dz-y\,dx)$ em $\mathbb R^3$. Aqui $\omega=dz-y\,dx$ e $d\omega=dx\wedge dy$, logo
 $$d\omega\wedge\omega=dx\wedge dy\wedge dz\ne0.$$
-A local frame is $\partial_y$ and $\partial_x+y\partial_z$; their bracket is $\partial_z$, and $\omega(\partial_z)=1$, so the bracket leaves $D$. This contact distribution is not integrable.
+Um referencial local é $\partial_y$ e $\partial_x+y\partial_z$; seu colchete é $\partial_z$, e $\omega(\partial_z)=1$, de modo que o colchete sai de $D$. Essa distribuição de contato não é integrável.
 
-## Common misconceptions
+## Erros comuns
 
-A smooth nonzero 1-form does not always define surfaces; the Pfaffian condition involves $d\omega$. Also, checking brackets for one frame pair is insufficient: every pair of sections of $D$ must close up.
+Uma 1-forma suave não nula nem sempre define superfícies; a condição de Pfaff envolve $d\omega$. Além disso, verificar os colchetes para um único par do referencial é insuficiente: todo par de seções de $D$ deve fechar em $D$.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on the Lie derivative and closed and exact forms, with transversality as a related prerequisite. It is the geometric basis of involutivity in Lie theory.
+Baseia-se na derivada de Lie e nas formas fechadas e exatas, tendo a transversalidade como pré-requisito relacionado. É a base geométrica da involutividade na teoria de Lie.

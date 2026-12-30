@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test complementarity",
-    "section": "Testing a pair",
+    "label": "Testar a complementaridade",
+    "section": "Testando um par",
     "subgoals": [
-      "compute each slack",
-      "read each multiplier",
-      "check each product is zero"
+      "calcular cada folga",
+      "ler cada multiplicador",
+      "verificar que cada produto é zero"
     ]
   },
   {
-    "label": "Build a complementary solution",
-    "section": "Finding a complementary solution",
+    "label": "Construir uma solução complementar",
+    "section": "Encontrando uma solução complementar",
     "subgoals": [
-      "use the optimal basis",
-      "solve multipliers and slacks",
-      "check feasibility afterwards"
+      "usar a base ótima",
+      "resolver multiplicadores e folgas",
+      "verificar a viabilidade depois"
     ]
   },
   {
-    "label": "Read a positive multiplier",
-    "section": "Using a positive multiplier",
+    "label": "Ler um multiplicador positivo",
+    "section": "Usando um multiplicador positivo",
     "subgoals": [
-      "mark the constraint binding",
-      "quote the marginal value",
-      "reject a positive price on slack"
+      "marcar a restrição como ativa",
+      "citar o valor marginal",
+      "rejeitar um preço positivo sobre a folga"
     ]
   }
 ]

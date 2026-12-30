@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where the sign changes",
-    "section": "Where the sign changes",
+    "label": "Onde o sinal muda",
+    "section": "Onde o sinal muda",
     "subgoals": [
-      "Find the zero",
-      "Split the integral",
-      "Replace the absolute value on each side"
+      "Encontrar o zero",
+      "Dividir a integral",
+      "Substituir o valor absoluto em cada lado"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Recognize an even integrand",
-      "Use symmetry",
-      "Compute the half-area"
+      "Reconhecer um integrando par",
+      "Usar a simetria",
+      "Calcular a metade da área"
     ]
   },
   {
-    "label": "Checking the area",
-    "section": "Checking the area",
+    "label": "Conferindo a área",
+    "section": "Verificando a área",
     "subgoals": [
-      "Interpret the result as area",
-      "Check the sign",
-      "Verify with a sketch"
+      "Interpretar o resultado como área",
+      "Conferir o sinal",
+      "Verificar com um esboço"
     ]
   }
 ]

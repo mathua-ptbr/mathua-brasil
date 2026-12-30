@@ -1,45 +1,45 @@
-# Hungarian algorithm for weighted bipartite assignment
+# Algoritmo húngaro para designação bipartida ponderada
 
-Maintaining feasible vertex potentials on a bipartite equality subgraph computes maximum-weight perfect matching in O(V^3) time. This lesson develops Hungarian algorithm for weighted bipartite assignment by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Manter potenciais de vértices viáveis em um subgrafo de igualdade bipartido calcula o emparelhamento perfeito de peso máximo em tempo O(V^3). Esta aula desenvolve o algoritmo húngaro para designação bipartida ponderada fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Hungarian algorithm for weighted bipartite assignment: definitions and notation
+## Algoritmo húngaro para designação bipartida ponderada: definições e notação
 
-Maintaining feasible vertex potentials on a bipartite equality subgraph computes maximum-weight perfect matching in O(V^3) time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Manter potenciais de vértices viáveis em um subgrafo de igualdade bipartido calcula o emparelhamento perfeito de peso máximo em tempo O(V^3). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Hungarian algorithm for weighted bipartite assignment: core result
+## Algoritmo húngaro para designação bipartida ponderada: resultado central
 
-The central claim for Hungarian algorithm for weighted bipartite assignment is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Maintaining feasible vertex potentials on a bipartite equality subgraph computes maximum-weight perfect matching in O(V^3) time. The derivation below records the structural reason this works.
+A afirmação central para o algoritmo húngaro para designação bipartida ponderada é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Manter potenciais de vértices viáveis em um subgrafo de igualdade bipartido calcula o emparelhamento perfeito de peso máximo em tempo O(V^3). A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Hungarian algorithm for weighted bipartite assignment: worked patterns
+## Algoritmo húngaro para designação bipartida ponderada: padrões resolvidos
 
-Practice for Hungarian algorithm for weighted bipartite assignment varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para o algoritmo húngaro para designação bipartida ponderada varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Hungarian algorithm for weighted bipartite assignment: Maintaining feasible vertex potentials on a bipartite equality subgraph computes maximum-weight perfect matching in O(V^3) time.
+Algoritmo húngaro para designação bipartida ponderada: manter potenciais de vértices viáveis em um subgrafo de igualdade bipartido calcula o emparelhamento perfeito de peso máximo em tempo O(V^3).
 
-## Theorem
+## Teorema
 
-Under the definitions of Hungarian algorithm for weighted bipartite assignment, every finite instance satisfies the characterization summarized here: Maintaining feasible vertex potentials on a bipartite equality subgraph computes maximum-weight perfect matching in O(V^3) time.
+Sob as definições do algoritmo húngaro para designação bipartida ponderada, toda instância finita satisfaz a caracterização aqui resumida: manter potenciais de vértices viáveis em um subgrafo de igualdade bipartido calcula o emparelhamento perfeito de peso máximo em tempo O(V^3).
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, variáveis e relações descritos acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite array in a model for Hungarian algorithm for weighted bipartite assignment has 8 rows and 8 columns. How many entries does it contain?
+Um arranjo finito em um modelo para o algoritmo húngaro para designação bipartida ponderada tem 8 linhas e 8 colunas. Quantas entradas ele contém?
 
-The answer is **64**. The array fills 8 rows of 8 entries, giving 8 times 8 = 64 entries.
+A resposta é **64**. O arranjo preenche 8 linhas de 8 entradas, resultando em 8 vezes 8 = 64 entradas.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Hungarian algorithm for weighted bipartite assignment drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais do algoritmo húngaro para designação bipartida ponderada remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Hungarian algorithm for weighted bipartite assignment is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum no algoritmo húngaro para designação bipartida ponderada é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Hopcroft-Karp bipartite matching in O(E sqrt(V)) and The assignment problem.
+Esta aula se baseia no emparelhamento bipartido de Hopcroft-Karp em O(E sqrt(V)) e no problema de designação.

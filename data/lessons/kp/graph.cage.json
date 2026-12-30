@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Moore bound",
-    "section": "The Moore bound",
+    "label": "A cota de Moore",
+    "section": "O limitante de Moore",
     "subgoals": [
-      "Sum the levels of the tree",
-      "Stop at the girth",
-      "Apply the parity case"
+      "Somar os níveis da árvore",
+      "Parar na cintura",
+      "Aplicar o caso de paridade"
     ]
   },
   {
-    "label": "Known cages",
-    "section": "Known cages",
+    "label": "Gaiolas conhecidas",
+    "section": "Gaiolas conhecidas",
     "subgoals": [
-      "Name the Petersen cage",
-      "Recall the Heawood order",
-      "Match degree and girth"
+      "Nomear a gaiola de Petersen",
+      "Recordar a ordem de Heawood",
+      "Relacionar grau e cintura"
     ]
   },
   {
-    "label": "Counting edges",
-    "section": "Counting edges",
+    "label": "Contagem de arestas",
+    "section": "Contagem de arestas",
     "subgoals": [
-      "Multiply order by degree",
-      "Halve the product",
-      "Check integrality"
+      "Multiplicar a ordem pelo grau",
+      "Dividir o produto por dois",
+      "Verificar a integralidade"
     ]
   }
 ]

@@ -1,88 +1,88 @@
-> Content sourced from [Algebrica](https://algebrica.org/cauchy-sequence/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/cauchy-sequence/), CC BY-NC 4.0
 
-## What is a Cauchy sequence
+## O que é uma sequência de Cauchy
 
-A **Cauchy sequence** is a special type of [sequence](<../sequences>) where, as you move further along, the terms get closer and closer to each other. It doesn’t matter what the [limit](<../limits>) is or even if you know it: what matters is that the difference between the terms becomes smaller and smaller. This idea is important because it helps us understand whether a sequence is behaving in a stable way, even before knowing exactly what it’s approaching. In formal terms:
+Uma **sequência de Cauchy** é um tipo especial de [sequência](<../sequences>) em que, à medida que se avança, os termos ficam cada vez mais próximos uns dos outros. Não importa qual é o [limite](<../limits>) nem mesmo se você o conhece: o que importa é que a diferença entre os termos se torna cada vez menor. Essa ideia é importante porque nos ajuda a entender se uma sequência está se comportando de maneira estável, mesmo antes de saber exatamente para onde ela está tendendo. Em termos formais:
 
 
-Let \( {a_n} \) be a sequence. Then \( {a_n} \) is a Cauchy sequence if and only if it is convergent. In other words, the following condition holds:
+Seja \( {a_n} \) uma sequência. Então \( {a_n} \) é uma sequência de Cauchy se, e somente se, for convergente. Em outras palavras, vale a seguinte condição:
 
 \[\forall \varepsilon > 0 \quad \exists \nu \in \mathbb{N} : \quad |a_n - a_m| < \varepsilon \quad \forall n, m > \nu \]
 
-##### This criterion also applies to [series](<../series>) and allows us to prove [convergence](<../cauchy-convergence-criterion-series/>) without knowing the exact value of the sum. Instead of computing a limit, we check whether the terms of the sequence of partial sums get arbitrarily close to one another.
+##### Esse critério também se aplica a [séries](<../series>) e nos permite provar a [convergência](<../cauchy-convergence-criterion-series/>) sem conhecer o valor exato da soma. Em vez de calcular um limite, verificamos se os termos da sequência de somas parciais ficam arbitrariamente próximos uns dos outros.
 
 
-A sequence of the form \( a_n = \frac{1}{n} \) is a Cauchy sequence, where the values get closer and closer to each other as ( n ) increases. When plotted on a graph, it shows:
+Uma sequência da forma \( a_n = \frac{1}{n} \) é uma sequência de Cauchy, em que os valores ficam cada vez mais próximos uns dos outros à medida que ( n ) aumenta. Quando representada em um gráfico, ela mostra:
 
-  * a curve starting from \( a_1 = 1 \) that decreases rapidly,
-  * points that become increasingly dense near zero,
-  * the distance between any two terms \( a_n \) and \( a_m \), for large \( n \) and \( m \), becomes smaller and smaller.
-
-
-![Convergent sequence.](/diagrams/algebrica/sequences-conv-1.png)
-
-As \( n \) increases, the terms become smaller and smaller, approaching zero. This is a classic example of a sequence that converges to 0.
+  * uma curva que parte de \( a_1 = 1 \) e decresce rapidamente,
+  * pontos que se tornam cada vez mais densos próximos de zero,
+  * a distância entre quaisquer dois termos \( a_n \) e \( a_m \), para \( n \) e \( m \) grandes, torna-se cada vez menor.
 
 
-Another example of a Cauchy sequence is given by the sequence defined as:
+![Sequência convergente.](/diagrams/algebrica/sequences-conv-1.png)
+
+À medida que \( n \) aumenta, os termos ficam cada vez menores, aproximando-se de zero. Este é um exemplo clássico de sequência que converge para 0.
+
+
+Outro exemplo de sequência de Cauchy é dado pela sequência definida como:
 
 \[a_n = 1 + \frac{1}{2} + \frac{1}{4} + \dots + \frac{1}{2^n} \]
 
-This is the sum of the first \( n \) terms of a geometric progression with ratio \( \frac{1}{2} \). This sequence is a Cauchy sequence because:
+Esta é a soma dos primeiros \( n \) termos de uma progressão geométrica de razão \( \frac{1}{2} \). Essa sequência é uma sequência de Cauchy porque:
 
-  * The terms get closer and closer to each other.
-  * Each new term adds less and less to the total sum.
-  * The distance between \( a_n \) and \( a_m \) (for \( m > n \)) becomes extremely small, since you are only adding values like:  
+  * Os termos ficam cada vez mais próximos uns dos outros.
+  * Cada novo termo acrescenta cada vez menos à soma total.
+  * A distância entre \( a_n \) e \( a_m \) (para \( m > n \)) torna-se extremamente pequena, já que você está apenas somando valores como:  
 \( \begin{align}\\\\[0.5em]\dfrac{1}{2^{n+1}}, \dfrac{1}{2^{n+2}}, \dots \end{align}\)
 
 
 ![](/diagrams/algebrica/cauchy-sequence-1.png)
 
-In the limit, this sequence converges to 2, reinforcing that it is both a Cauchy and convergent sequence.
+No limite, essa sequência converge para 2, reforçando que ela é tanto uma sequência de Cauchy quanto convergente.
 
-##### In general, a numerical sequence is called a [geometric progression](<../sequences>) when the ratio between each term and its previous one is constant
+##### Em geral, uma sequência numérica é chamada de [progressão geométrica](<../sequences>) quando a razão entre cada termo e o anterior é constante
 
-## Theorem
+## Teorema
 
-Every convergent sequence \( (x_n)_n \) is a Cauchy sequence.
+Toda sequência convergente \( (x_n)_n \) é uma sequência de Cauchy.
 
-##### A Cauchy allows us to detect convergence based solely on how close the terms get to each other, without needing to know the actual limit. In complete spaces like the real numbers, this internal consistency is enough to ensure the sequence converges.
+##### Uma sequência de Cauchy nos permite detectar a convergência apenas com base em quão próximos os termos ficam uns dos outros, sem precisar conhecer o limite real. Em espaços completos como os números reais, essa consistência interna é suficiente para garantir que a sequência converge.
 
 
-In fact, let \( (x_n) \) be a convergent sequence in \( \mathbb{R} \), and let \( L \in \mathbb{R} \) be its limit. By definition of convergence we have:
+De fato, seja \( (x_n) \) uma sequência convergente em \( \mathbb{R} \), e seja \( L \in \mathbb{R} \) seu limite. Pela definição de convergência, temos:
 
-\[\forall \varepsilon > 0, \ \exists N \in \mathbb{N} \ \text{such that} \ |x_n - L| < \frac{\varepsilon}{2} \quad \forall \, n \geq N \]
+\[\forall \varepsilon > 0, \ \exists N \in \mathbb{N} \ \text{tal que} \ |x_n - L| < \frac{\varepsilon}{2} \quad \forall \, n \geq N \]
 
-Now, for any \( n, m \geq N \), we apply the triangle inequality:
+Agora, para quaisquer \( n, m \geq N \), aplicamos a desigualdade triangular:
 
 \[|x_n - x_m| = |x_n - L + L - x_m| \leq |x_n - L| + |x_m - L| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon \]
 
-Thus, we have:
+Assim, temos:
 
-\[\forall \varepsilon > 0, \ \exists N \in \mathbb{N} \ \text{such that} \ |x_n - x_m| < \varepsilon \quad \forall \, n, m \geq N \]
+\[\forall \varepsilon > 0, \ \exists N \in \mathbb{N} \ \text{tal que} \ |x_n - x_m| < \varepsilon \quad \forall \, n, m \geq N \]
 
-This is exactly the definition of a Cauchy sequence. Therefore, every convergent sequence is a Cauchy sequence.
+Esta é exatamente a definição de sequência de Cauchy. Portanto, toda sequência convergente é uma sequência de Cauchy.
 
-## Theorem
+## Teorema
 
-Every Cauchy sequence \( (x_n) \) is also a [bounded sequence](<../convergent-and-divergent-sequences/>). In fact, by definition, if \( (x_n) \) is a Cauchy sequence, then:
+Toda sequência de Cauchy \( (x_n) \) também é uma [sequência limitada](<../convergent-and-divergent-sequences/>). De fato, por definição, se \( (x_n) \) é uma sequência de Cauchy, então:
 
-\[\forall \varepsilon > 0, \ \exists N \in \mathbb{N} \ \text{such that} \ |x_n - x_m| < \varepsilon \quad \forall n, m \geq N \]
+\[\forall \varepsilon > 0, \ \exists N \in \mathbb{N} \ \text{tal que} \ |x_n - x_m| < \varepsilon \quad \forall n, m \geq N \]
 
-Let’s choose \( \varepsilon = 1 \). Then there exists \( N \in \mathbb{N} \) such that:
+Vamos escolher \( \varepsilon = 1 \). Então existe \( N \in \mathbb{N} \) tal que:
 
 \[|x_n - x_m| < 1 \quad \forall n, m \geq N \]
 
-Fix \( m = N \), so we get:
+Fixemos \( m = N \), assim obtemos:
 
 \[|x_n - x_N| < 1 \Rightarrow |x_n| \leq |x_N| + 1 \quad \forall n \geq N \]
 
-Now define:
+Agora definimos:
 
 \[M_1 := \max{|x_0|, |x_1|, \dots, |x_{N-1}|}, \quad M_2 := |x_N| + 1 \]
 
-Let:
+Seja:
 
 \[M := \max{M_1, M_2} \Rightarrow |x_n| \leq M \quad \forall n \in \mathbb{N} \]
 
-Therefore, the sequence \( (x_n) \) stays entirely within a finite interval and is thus bounded.
+Portanto, a sequência \( (x_n) \) permanece inteiramente dentro de um intervalo finito e, assim, é limitada.

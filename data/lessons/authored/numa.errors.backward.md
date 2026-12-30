@@ -1,21 +1,21 @@
-# Backward and forward error
+# Erro reverso e erro direto
 
-An approximation can be wrong in two directions. Forward error asks how far the computed answer is from the true answer. Backward error asks how much the input would have to change for the computed answer to be exact. A method with small backward error has solved a nearby problem accurately.
+Uma aproximação pode estar errada em duas direções. O erro direto pergunta o quão distante a resposta calculada está da resposta verdadeira. O erro reverso pergunta o quanto a entrada teria de mudar para que a resposta calculada fosse exata. Um método com erro reverso pequeno resolveu com precisão um problema próximo.
 
-## Two ways to be wrong
+## Duas maneiras de errar
 
-Forward error is the familiar one: \(|\hat x-x|\). It measures the distance between the answer you got and the answer you wanted. A small forward error means the digits are close.
+O erro direto é o mais familiar: \(|\hat x-x|\). Ele mede a distância entre a resposta que você obteve e a resposta que você queria. Um erro direto pequeno significa que os dígitos estão próximos.
 
-Backward error measures the size of the perturbation to the data. If a computed root \(\hat x\) gives a small residual \(f(\hat x)\), then \(\hat x\) is an exact root of a slightly different function. The residual is the natural backward-error measure for root finding.
+O erro reverso mede o tamanho da perturbação nos dados. Se uma raiz calculada \(\hat x\) produz um resíduo pequeno \(f(\hat x)\), então \(\hat x\) é raiz exata de uma função ligeiramente diferente. O resíduo é a medida natural de erro reverso para o cálculo de raízes.
 
-## Residuals and backward error
+## Resíduos e erro reverso
 
-The residual is \(f(\hat x)\), not \(f(x)\). It can be computed without knowing the true root, which is what makes it practical. A tiny residual means the computed point sits almost on the graph, even if the true root is elsewhere.
+O resíduo é \(f(\hat x)\), não \(f(x)\). Ele pode ser calculado sem conhecer a raiz verdadeira, e é isso que o torna prático. Um resíduo minúsculo significa que o ponto calculado está quase sobre o gráfico, mesmo que a raiz verdadeira esteja em outro lugar.
 
-Residual and forward error are not the same. A very flat graph can have a small residual far from the root, because a small height change corresponds to a large horizontal change. A steep graph does the opposite.
+Resíduo e erro direto não são a mesma coisa. Um gráfico muito plano pode ter um resíduo pequeno longe da raiz, porque uma pequena variação de altura corresponde a uma grande variação horizontal. Um gráfico íngreme faz o oposto.
 
-## Turning backward into forward
+## Convertendo erro reverso em erro direto
 
-Near a simple root, the derivative converts one error into the other: \(|\hat x-x|\approx |f(\hat x)|/|f'(x)|\). A small residual divided by a small derivative can still be a large forward error. This ratio is the condition number of the root problem.
+Perto de uma raiz simples, a derivada converte um erro no outro: \(|\hat x-x|\approx |f(\hat x)|/|f'(x)|\). Um resíduo pequeno dividido por uma derivada pequena ainda pode resultar em um erro direto grande. Essa razão é o número de condição do problema da raiz.
 
-The lesson is to report both quantities. A method that drives the residual to zero has done its job in the backward sense, but the answer may still be far from the root if the problem is ill-conditioned. Conditioning belongs to the problem; stability belongs to the algorithm.
+A lição é reportar as duas grandezas. Um método que leva o resíduo a zero cumpriu sua tarefa no sentido reverso, mas a resposta ainda pode estar longe da raiz se o problema for mal condicionado. O condicionamento pertence ao problema; a estabilidade pertence ao algoritmo.

@@ -1,21 +1,21 @@
-# Artin's theorem
+# Teorema de Artin
 
-Artin's theorem identifies the fixed field of a finite automorphism group with a Galois extension whose group is the given one.
+O teorema de Artin identifica o corpo fixo de um grupo finito de automorfismos com uma extensão de Galois cujo grupo é o grupo dado.
 
-## Statement
+## Enunciado
 
-If \(G\) is a finite group of automorphisms of a field \(E\), then \(E\) is Galois over the fixed field \(E^G\) with group \(G\).
+Se \(G\) é um grupo finito de automorfismos de um corpo \(E\), então \(E\) é de Galois sobre o corpo fixo \(E^G\) com grupo \(G\).
 
-## Degree
+## Grau
 
-The degree \([E:E^G]\) equals the order of \(G\).
+O grau \([E:E^G]\) é igual à ordem de \(G\).
 
-## Converse
+## Recíproca
 
-Every finite Galois extension arises this way from its Galois group.
+Toda extensão de Galois finita surge dessa forma a partir de seu grupo de Galois.
 
-To check your understanding, take the fixed field, count automorphisms and start from a Galois extension.
+Para verificar sua compreensão, determine o corpo fixo, conte os automorfismos e parta de uma extensão de Galois.
 
-Artin's theorem builds a Galois extension from any finite group action.
+O teorema de Artin constrói uma extensão de Galois a partir de qualquer ação de grupo finito.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

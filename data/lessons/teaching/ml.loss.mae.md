@@ -1,17 +1,17 @@
-# Mean Absolute Error
+# Erro Absoluto Médio
 
-**Mean absolute error:** For residuals $r_i = y_i - \hat{y}_i$, the mean absolute error is $(1/n)\sum |r_i|$. It is the average size of the miss, in the units of the target, with no square to amplify large errors.
+**Erro absoluto médio:** Para os resíduos $r_i = y_i - \hat{y}_i$, o erro absoluto médio é $(1/n)\sum |r_i|$. É o tamanho médio do erro, nas unidades da variável-alvo, sem um quadrado para amplificar erros grandes.
 
-## The average absolute residual
+## O resíduo absoluto médio
 
-Absolute value makes every residual positive, so errors in opposite directions cannot cancel. The mean keeps the result on the scale of the data: an MAE of 3 means the predictions are typically 3 units away, regardless of whether the misses are above or below.
+O valor absoluto torna todo resíduo positivo, de modo que erros em direções opostas não podem se cancelar. A média mantém o resultado na escala dos dados: um EAM de 3 significa que as previsões tipicamente estão a 3 unidades de distância, independentemente de os erros estarem acima ou abaixo.
 
-## Worked: MAE of four residuals
+## Resolvido: EAM de quatro resíduos
 
-1. Residuals 1, -2, 3 and 0.
-2. Absolute values 1, 2, 3 and 0 sum to 6.
-3. Divide by 4: MAE = 1.5.
+1. Resíduos 1, -2, 3 e 0.
+2. Os valores absolutos 1, 2, 3 e 0 somam 6.
+3. Divida por 4: EAM = 1,5.
 
-## When MAE beats MSE
+## Quando o EAM supera o EQM
 
-Squaring gives an outlier a weight proportional to its size squared, so one bad point can dominate the fit. Absolute loss grows linearly and is therefore robust to outliers, which is why the least-squares lesson points at it. The cost is that the absolute value is not differentiable at zero, so the minimiser is found by linear programming or subgradient methods rather than a closed form.
+Elevar ao quadrado dá a um valor atípico um peso proporcional ao quadrado de seu tamanho, de modo que um único ponto ruim pode dominar o ajuste. A perda absoluta cresce linearmente e, portanto, é robusta a valores atípicos, razão pela qual a aula de mínimos quadrados a menciona. O custo é que o valor absoluto não é diferenciável em zero, então o minimizador é encontrado por programação linear ou métodos de subgradiente, em vez de uma forma fechada.

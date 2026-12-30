@@ -1,19 +1,19 @@
-# Graph Degeneracy
+# Degenerescência de Grafos
 
-## The Degeneracy Number
+## O Número de Degenerescência
 
-A graph is k-degenerate if every subgraph has a vertex of degree at most k. The degeneracy is the smallest such k. Equivalently, repeatedly remove a vertex of minimum degree; the largest minimum degree seen is the degeneracy.
+Um grafo é k-degenerado se todo subgrafo tem um vértice de grau no máximo k. A degenerescência é o menor k com essa propriedade. De forma equivalente, remova repetidamente um vértice de grau mínimo; o maior grau mínimo observado é a degenerescência.
 
-Degeneracy measures how sparse a graph is locally. Trees are 1-degenerate, cycles are 2-degenerate, and complete graphs have the largest possible degeneracy for their order.
+A degenerescência mede quão esparso um grafo é localmente. Árvores são 1-degeneradas, ciclos são 2-degenerados, e grafos completos têm a maior degenerescência possível para a sua ordem.
 
-## Small Families
+## Famílias Pequenas
 
-The complete graph K_n has degeneracy n-1, because every vertex has degree n-1 and every subgraph is complete. A tree on at least two vertices has degeneracy 1, because it always has a leaf. A cycle has degeneracy 2, because removing one vertex leaves a path.
+O grafo completo K_n tem degenerescência n-1, porque todo vértice tem grau n-1 e todo subgrafo é completo. Uma árvore com pelo menos dois vértices tem degenerescência 1, porque sempre possui uma folha. Um ciclo tem degenerescência 2, porque remover um vértice deixa um caminho.
 
-These values give quick sanity checks. If a proposed degeneracy is smaller than the minimum degree of the whole graph, the proposal is immediately wrong.
+Esses valores fornecem verificações rápidas de consistência. Se uma degenerescência proposta for menor que o grau mínimo do grafo inteiro, a proposta está imediatamente errada.
 
-## Colouring by Degeneracy
+## Coloração por Degenerescência
 
-A k-degenerate graph can be colored with k+1 colors by removing vertices in degeneracy order and coloring them back in reverse. This is a constructive proof, not merely an existence statement. It also explains why planar graphs, which are 5-degenerate, are 6-colorable by this method before the sharper four color theorem is applied.
+Um grafo k-degenerado pode ser colorido com k+1 cores removendo vértices na ordem de degenerescência e colorindo-os de volta na ordem inversa. Esta é uma prova construtiva, não apenas uma afirmação de existência. Também explica por que grafos planares, que são 5-degenerados, são 6-coloríveis por esse método antes que o teorema das quatro cores, mais preciso, seja aplicado.
 
-Degeneracy therefore links sparsity, ordering and coloring. The same removal order appears in algorithms for list coloring and for bounded-treewidth computation.
+A degenerescência, portanto, conecta esparsidade, ordenação e coloração. A mesma ordem de remoção aparece em algoritmos para coloração de listas e para computação com largura de árvore limitada.

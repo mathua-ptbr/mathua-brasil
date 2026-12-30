@@ -1,49 +1,49 @@
-# Perfect Bayesian equilibrium and belief updating
+# Equilíbrio bayesiano perfeito e atualização de crenças
 
-Perfect Bayesian equilibrium combines sequential rationality with Bayes-consistent beliefs at every information set reached with positive probability. It is the standard solution concept for dynamic games with incomplete information such as signaling games. Off-path information sets require additional belief restrictions because Bayes' rule does not determine beliefs there.
+O equilíbrio bayesiano perfeito combina racionalidade sequencial com crenças consistentes com Bayes em cada conjunto de informação alcançado com probabilidade positiva. É o conceito de solução padrão para jogos dinâmicos com informação incompleta, como jogos de sinalização. Conjuntos de informação fora do caminho exigem restrições adicionais de crenças, pois a regra de Bayes não determina as crenças nesses casos.
 
-## Bayes rule and posterior beliefs
+## Regra de Bayes e crenças a posteriori
 
-Suppose a signal is sent by $h$ high types and $l$ low types in a population. The posterior probability that a signaler is the high type is
-$$\Pr(H\mid\text{signal})=\frac{h}{h+l}.$$
-For example if 60 high types and 140 low types send the signal, the posterior is $60/(60+140)=30$ percent. In general Bayes' rule multiplies prior probabilities by likelihoods and normalizes by the total probability of the signal. When the prior is not directly given as counts, convert joint frequencies to the same denominator before dividing.
+Suponha que um sinal seja enviado por $h$ tipos altos e $l$ tipos baixos em uma população. A probabilidade a posteriori de que um emissor seja do tipo alto é
+$$\Pr(H\mid\text{sinal})=\frac{h}{h+l}.$$
+Por exemplo, se 60 tipos altos e 140 tipos baixos enviam o sinal, a posteriori é $60/(60+140)=30$ por cento. Em geral, a regra de Bayes multiplica as probabilidades a priori pelas verossimilhanças e normaliza pela probabilidade total do sinal. Quando a priori não é dada diretamente como contagens, converta as frequências conjuntas para o mesmo denominador antes de dividir.
 
-## Sequential rationality given beliefs
+## Racionalidade sequencial dadas as crenças
 
-At an information set where a receiver believes the sender is high with probability $p$ percent, an action paying $a$ against the high type and $b$ against the low type has expected payoff
+Em um conjunto de informação em que o receptor acredita que o emissor é do tipo alto com probabilidade $p$ por cento, uma ação que paga $a$ contra o tipo alto e $b$ contra o tipo baixo tem pagamento esperado
 $$E=\frac{p}{100}a+\left(1-\frac{p}{100}\right)b.$$
-For example with $p=70$, $a=120$ and $b=30$, the expected payoff is $0.7(120)+0.3(30)=93$. The receiver chooses the action with the highest expected payoff under these beliefs, and the belief must match the sender's strategy via Bayes' rule wherever the information set is reached on path.
+Por exemplo, com $p=70$, $a=120$ e $b=30$, o pagamento esperado é $0,7(120)+0,3(30)=93$. O receptor escolhe a ação com o maior pagamento esperado sob essas crenças, e a crença deve corresponder à estratégia do emissor via regra de Bayes sempre que o conjunto de informação for alcançado no caminho.
 
-## Off-path beliefs and sequential rationality thresholds
+## Crenças fora do caminho e limiares de racionalidade sequencial
 
-For action $A$ paying $A_H$ against high and $A_L$ against low and action $B$ paying $B_H,B_L$, sequential rationality chooses $A$ when
+Para a ação $A$ que paga $A_H$ contra o tipo alto e $A_L$ contra o tipo baixo, e a ação $B$ que paga $B_H,B_L$, a racionalidade sequencial escolhe $A$ quando
 $$p(A_H-B_H)+(1-p)(A_L-B_L)\ge0.$$
-When $A$ is better against high and $B$ is better against low, the smallest belief $p$ supporting $A$ is
+Quando $A$ é melhor contra o tipo alto e $B$ é melhor contra o tipo baixo, a menor crença $p$ que sustenta $A$ é
 $$p^*=\frac{100(B_L-A_L)}{(A_H-B_H)+(B_L-A_L)}.$$
-For example with $A_H=160$, $A_L=40$, $B_H=90$, $B_L=100$, the threshold is $100(60)/(70+60)=46.15$ percent. At an off-path information set any belief in $[0,1]$ is allowed by Bayes' rule, so a PBE can select different actions by choosing supporting beliefs.
+Por exemplo, com $A_H=160$, $A_L=40$, $B_H=90$, $B_L=100$, o limiar é $100(60)/(70+60)=46,15$ por cento. Em um conjunto de informação fora do caminho, qualquer crença em $[0,1]$ é permitida pela regra de Bayes, de modo que um EBP pode selecionar ações diferentes escolhendo crenças que as sustentem.
 
-## Definition
+## Definição
 
-A perfect Bayesian equilibrium of a finite extensive-form game with incomplete information consists of a strategy profile $\sigma$ and a system of beliefs $\mu$ satisfying two conditions. Sequential rationality: at every information set, each player's action maximizes expected payoff given beliefs $\mu$ and opponents' strategies. Bayes consistency: at every information set reached with positive probability, $\mu$ is obtained from the prior and strategy profile by Bayes' rule. At zero-probability information sets $\mu$ is unrestricted except for being a probability distribution, though refinements may impose further restrictions.
+Um equilíbrio bayesiano perfeito de um jogo finito em forma extensiva com informação incompleta consiste em um perfil de estratégias $\sigma$ e um sistema de crenças $\mu$ que satisfazem duas condições. Racionalidade sequencial: em cada conjunto de informação, a ação de cada jogador maximiza o pagamento esperado dadas as crenças $\mu$ e as estratégias dos oponentes. Consistência com Bayes: em cada conjunto de informação alcançado com probabilidade positiva, $\mu$ é obtida da priori e do perfil de estratégias pela regra de Bayes. Em conjuntos de informação com probabilidade zero, $\mu$ é irrestrita, exceto por ser uma distribuição de probabilidade, embora refinamentos possam impor restrições adicionais.
 
-## Derivation
+## Dedução
 
-Let an information set $I$ be reached with positive probability under $\sigma$. For each node $x\in I$ in the support of the sender's mixing, Bayes' rule gives
+Seja um conjunto de informação $I$ alcançado com probabilidade positiva sob $\sigma$. Para cada nó $x\in I$ no suporte da mistura do emissor, a regra de Bayes dá
 $$\mu(x\mid I)=\frac{\Pr(x\mid\sigma)}{\sum_{y\in I}\Pr(y\mid\sigma)},$$
-where $\Pr(x\mid\sigma)$ is the product of the sender's action probabilities and prior along the path to $x$. This is exactly the count formula $h/(h+l)$ when all paths to the two types have equal prior weight. Given $\mu$, the receiver compares expected payoffs of actions by summing $\mu(x)u(\text{action},x)$ over nodes in $I$; sequential rationality requires the chosen action to maximize this sum. Combining these two steps at every information set defines a PBE.
+onde $\Pr(x\mid\sigma)$ é o produto das probabilidades das ações do emissor e da priori ao longo do caminho até $x$. Essa é exatamente a fórmula de contagem $h/(h+l)$ quando todos os caminhos para os dois tipos têm o mesmo peso a priori. Dado $\mu$, o receptor compara os pagamentos esperados das ações somando $\mu(x)u(\text{ação},x)$ sobre os nós em $I$; a racionalidade sequencial exige que a ação escolhida maximize essa soma. Combinar esses dois passos em cada conjunto de informação define um EBP.
 
-## Worked example
+## Exemplo resolvido
 
-A sender is high with prior probability 50 percent. High types always send signal S while low types send S with probability 20 percent. The joint probability of S is $0.5(1)+0.5(0.2)=0.6$, of which the high type contributes 0.5, so the posterior probability on high is $0.5/0.6=5/6\approx83.33$ percent. If the receiver's action pays 120 against high and 30 against low, its expected payoff is $(5/6)(120)+(1/6)(30)=105$. Choosing this action is sequentially rational at the information set after S.
+Um emissor é do tipo alto com probabilidade a priori de 50 por cento. Os tipos altos sempre enviam o sinal S, enquanto os tipos baixos enviam S com probabilidade 20 por cento. A probabilidade conjunta de S é $0,5(1)+0,5(0,2)=0,6$, da qual o tipo alto contribui com 0,5, então a probabilidade a posteriori de ser do tipo alto é $0,5/0,6=5/6\approx83,33$ por cento. Se a ação do receptor paga 120 contra o tipo alto e 30 contra o tipo baixo, seu pagamento esperado é $(5/6)(120)+(1/6)(30)=105$. Escolher essa ação é sequencialmente racional no conjunto de informação após S.
 
-## Counterexample
+## Contraexemplo
 
-A strategy profile with sequentially rational actions but inconsistent beliefs is not a PBE. Suppose high types send S with probability 1 and low types send S with probability 1, yet the receiver after S believes the sender is high with probability 90 percent even though the prior is 50 percent. Because S is on path, Bayes' rule forces the posterior to equal the prior 50 percent, so the 90 percent belief violates Bayes consistency. Likewise an action at an off-path node must be optimal for some belief, not for an arbitrary belief unrelated to payoffs.
+Um perfil de estratégias com ações sequencialmente racionais, mas crenças inconsistentes, não é um EBP. Suponha que os tipos altos enviem S com probabilidade 1 e os tipos baixos enviem S com probabilidade 1, mas o receptor após S acredite que o emissor é do tipo alto com probabilidade 90 por cento, embora a priori seja 50 por cento. Como S está no caminho, a regra de Bayes força a posteriori a ser igual à priori de 50 por cento, então a crença de 90 por cento viola a consistência com Bayes. Da mesma forma, uma ação em um nó fora do caminho deve ser ótima para alguma crença, não para uma crença arbitrária sem relação com os pagamentos.
 
-### Common mistake
+### Erro comum
 
-Students often update beliefs by multiplying only prior and likelihood without normalizing, or forget that beliefs at unreached information sets can be chosen but must still make the prescribed action optimal. Also check that receiver best responses and sender best responses use the same equilibrium beliefs.
+Os estudantes frequentemente atualizam crenças multiplicando apenas a priori e a verossimilhança sem normalizar, ou esquecem que as crenças em conjuntos de informação não alcançados podem ser escolhidas, mas ainda devem tornar ótima a ação prescrita. Verifique também que as melhores respostas do receptor e do emissor usam as mesmas crenças de equilíbrio.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Signaling games and Spence education and Subgame-perfect Nash equilibrium. It provides the foundation for Separating, pooling and hybrid signaling equilibria, Cheap talk and Crawford-Sobel partitions and Reputation building under incomplete information.
+Esta aula se baseia em Jogos de sinalização e educação de Spence e Equilíbrio de Nash perfeito em subjogos. Ela fornece a base para Equilíbrios de sinalização separadores, agregadores e híbridos, Conversa fiada e partições de Crawford-Sobel e Construção de reputação sob informação incompleta.

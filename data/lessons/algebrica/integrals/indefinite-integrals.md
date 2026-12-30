@@ -1,51 +1,50 @@
+# Integrais indefinidas
 
-# Indefinite integrals
 
+## Primitivas
 
-## Primitives
-
-Differentiation assigns to each function a unique derivative by definition. The inverse process asks whether, for a given function \(f(x)\), there exists a function \(F(x)\) whose derivative is exactly \(f(x)\). Such a function is called a primitive of \(f\). Formally, \(F(x)\) is a primitive of \(f(x)\) on the interval \([a, b]\) if \(F\) is differentiable throughout \([a, b]\) and:
+A diferenciação associa a cada função uma única derivada por definição. O processo inverso pergunta se, para uma dada função \(f(x)\), existe uma função \(F(x)\) cuja derivada é exatamente \(f(x)\). Tal função é chamada de primitiva de \(f\). Formalmente, \(F(x)\) é uma primitiva de \(f(x)\) no intervalo \([a, b]\) se \(F\) é diferenciável em todo o \([a, b]\) e:
 
 \[F'(x) = f(x), \quad \forall x \in [a, b]\]
 
-Not every function admits a primitive on a given interval. A sufficient condition is continuity: every continuous function on a closed interval \([a, b]\) admits a primitive there. The converse does not hold in general. As an example, if \(f(x) = 3x^2\), a primitive is \(F(x) = x^3\), since:
+Nem toda função admite uma primitiva em um dado intervalo. Uma condição suficiente é a continuidade: toda função contínua em um intervalo fechado \([a, b]\) admite uma primitiva nesse intervalo. A recíproca não vale em geral. Como exemplo, se \(f(x) = 3x^2\), uma primitiva é \(F(x) = x^3\), pois:
 
 \[\frac{d}{dx} x^3 = 3x^2\]
 
-Unlike derivatives, primitives are not unique. Since the derivative of any constant is zero, the functions \(x^3\), \(x^3 + 5\), and \(x^3 - \frac{1}{2}\) are all primitives of \(3x^2\). More generally, if \(F(x)\) is a primitive of \(f(x)\), then so is \(F(x) + c\) for any \(c \in \mathbb{R}\), since:
+Diferentemente das derivadas, as primitivas não são únicas. Como a derivada de qualquer constante é zero, as funções \(x^3\), \(x^3 + 5\) e \(x^3 - \frac{1}{2}\) são todas primitivas de \(3x^2\). De modo mais geral, se \(F(x)\) é uma primitiva de \(f(x)\), então \(F(x) + c\) também é, para qualquer \(c \in \mathbb{R}\), pois:
 
 \[\frac{d}{dx}[F(x) + c] = F'(x) = f(x)\]
 
-Conversely, any two primitives of the same function differ by a constant. If \(F_1(x)\) and \(F_2(x)\) are both primitives of \(f(x)\), then:
+Reciprocamente, duas primitivas quaisquer da mesma função diferem por uma constante. Se \(F_1(x)\) e \(F_2(x)\) são ambas primitivas de \(f(x)\), então:
 
 \[\frac{d}{dx}[F_1(x) - F_2(x)] = F\_1'(x) - F\_2'(x) = f(x) - f(x) = 0\]
 
-which implies \(F_1(x) - F_2(x) = c\) for some constant \(c \in \mathbb{R}\).
+o que implica \(F_1(x) - F_2(x) = c\) para alguma constante \(c \in \mathbb{R}\).
 
 
-![The graph of the function y = x² is a parabola passing through the origin. Its derivative at a given point represents the slope of the tangent line to the curve at that point.](/diagrams/algebrica/indefinite-integrals-1.svg)
+![O gráfico da função y = x² é uma parábola que passa pela origem. Sua derivada em um dado ponto representa a inclinação da reta tangente à curva nesse ponto.](/diagrams/algebrica/indefinite-integrals-1.svg)
 
-![The functions y = x², y = x² + 2, y = x² + 4 and, more generally, all functions of the form y = x² + c differ only by a vertical translation. Since this translation does not change the slope of the curve, they all have the same derivative: y′ = 2x.](/diagrams/algebrica/indefinite-integrals-2.svg)
+![As funções y = x², y = x² + 2, y = x² + 4 e, de modo mais geral, todas as funções da forma y = x² + c diferem apenas por uma translação vertical. Como essa translação não altera a inclinação da curva, todas têm a mesma derivada: y′ = 2x.](/diagrams/algebrica/indefinite-integrals-2.svg)
 
-## What is the indefinite integral
+## O que é a integral indefinida
 
-The indefinite integral of a function \(f(x)\) is the set of all its primitives. Since any two primitives differ by a constant, the entire family is expressed as \(F(x) + c\) for \(c \in \mathbb{R}\), and is denoted:
+A integral indefinida de uma função \(f(x)\) é o conjunto de todas as suas primitivas. Como duas primitivas quaisquer diferem por uma constante, toda a família é expressa como \(F(x) + c\) para \(c \in \mathbb{R}\), e é denotada por:
 
 \[\int f(x) \\, dx = F(x) + c, \quad c \in \mathbb{R}\]
 
-From this definition it follows directly that:
+Dessa definição segue diretamente que:
 
 \[\frac{d}{dx}\left[ \int f(x) \\, dx \right] = f(x)\]
 
-Differentiating an indefinite integral returns the original function. This relationship is made precise by the Fundamental Theorem of Calculus, which establishes the formal connection between differentiation and integration.
+Derivar uma integral indefinida retorna a função original. Essa relação é precisada pelo Teorema Fundamental do Cálculo, que estabelece a conexão formal entre diferenciação e integração.
 
-## Example 1
+## Exemplo 1
 
-Find the primitive of \(f(x) = 3x\) that passes through the point \((2, 1)\). The general primitive is obtained by integrating:
+Encontre a primitiva de \(f(x) = 3x\) que passa pelo ponto \((2, 1)\). A primitiva geral é obtida integrando:
 
 \[F(x) = \int 3x \\, dx = \frac{3}{2}x^2 + c\]
 
-To determine the constant, the condition \(F(2) = 1\) is imposed:
+Para determinar a constante, impõe-se a condição \(F(2) = 1\):
 
 \[\begin{align}
 \frac{3}{2}(2)^2 + c &= 1 \\\\[6pt]
@@ -53,107 +52,107 @@ To determine the constant, the condition \(F(2) = 1\) is imposed:
 c &= -5
 \end{align}\]
 
-The unique primitive satisfying the given a is \(F(x) = \frac{3}{2}x^2 - 5\).
+A única primitiva que satisfaz a condição dada é \(F(x) = \frac{3}{2}x^2 - 5\).
 
-## Linearity properties
+## Propriedades de linearidade
 
-The indefinite integral is a linear operator. The integral of a sum of integrable functions equals the sum of their integrals:
+A integral indefinida é um operador linear. A integral de uma soma de funções integráveis é igual à soma de suas integrais:
 
 \[\int \left[ f(x) + g(x) \right] \\, dx = \int f(x) \\, dx + \int g(x) \\, dx \tag{1}\]
 
-A constant factor can be moved outside the integral sign:
+Um fator constante pode ser movido para fora do sinal de integral:
 
 \[\int k f(x) \\, dx = k \int f(x) \\, dx, \quad \forall k \in \mathbb{R} \tag{2}\]
 
-## Example 2
+## Exemplo 2
 
-Compute the integral of \(f(x) = 3x^2 + 2x\). Applying property 1, the integral splits into two terms, each of which falls under the power rule:
+Calcule a integral de \(f(x) = 3x^2 + 2x\). Aplicando a propriedade 1, a integral se divide em dois termos, cada um dos quais se enquadra na regra da potência:
 
 \[\int (3x^2 + 2x) \\, dx = \int 3x^2 \\, dx + \int 2x \\, dx\]
 
-The two integration constants arising from each term combine into a single arbitrary constant, giving \(x^3 + x^2 + c\) with \(c \in \mathbb{R}\).
+As duas constantes de integração que surgem de cada termo se combinam em uma única constante arbitrária, resultando em \(x^3 + x^2 + c\) com \(c \in \mathbb{R}\).
 
-## Example 3
+## Exemplo 3
 
-Compute the integral of \(f(x) = 5\sin(x)\). Applying property 2, the constant factor is moved outside the integral:
+Calcule a integral de \(f(x) = 5\sin(x)\). Aplicando a propriedade 2, o fator constante é movido para fora da integral:
 
 \[\int 5\sin(x) \\, dx = 5 \int \sin(x) \\, dx\]
 
-Since the integral of \(\sin(x)\) is \(-\cos(x)\), the result is \(-5\cos(x) + c\) with \(c \in \mathbb{R}\).
+Como a integral de \(\sin(x)\) é \(-\cos(x)\), o resultado é \(-5\cos(x) + c\) com \(c \in \mathbb{R}\).
 
-## Integral of a power function
+## Integral de uma função potência
 
-The integral of a power function \(x^a\) with \(a \in \mathbb{R}\) and \(a \neq -1\) is given by:
+A integral de uma função potência \(x^a\) com \(a \in \mathbb{R}\) e \(a \neq -1\) é dada por:
 
 \[\int x^a \\, dx = \frac{x^{a+1}}{a+1} + c\]
 
-The case \(a = -1\) requires a separate treatment and is discussed in the next section.
+O caso \(a = -1\) exige um tratamento separado e é discutido na próxima seção.
 
-## Example 4
+## Exemplo 4
 
-Compute the following integral:
+Calcule a seguinte integral:
 
 \[\int (3x^4 + 5x^2) \\, dx\]
 
-Applying linearity, the constant factors are moved outside and the power rule is applied to each term:
+Aplicando a linearidade, os fatores constantes são movidos para fora e a regra da potência é aplicada a cada termo:
 
 \[\int (3x^4 + 5x^2) \\, dx = 3 \int x^4 \\, dx + 5 \int x^2 \\, dx = 3 \cdot \frac{x^5}{5} + 5 \cdot \frac{x^3}{3} + c\]
 
-The result is \(\dfrac{3}{5}x^5 + \dfrac{5}{3}x^3 + c\) with \(c \in \mathbb{R}\).
+O resultado é \(\dfrac{3}{5}x^5 + \dfrac{5}{3}x^3 + c\) com \(c \in \mathbb{R}\).
 
-## Example 5
+## Exemplo 5
 
-Compute the following integral:
+Calcule a seguinte integral:
 
 \[\int \left( 4x^3 - \frac{3}{\sqrt{x}} + 2\cos x \right) \\, dx\]
 
-Applying linearity, the integral splits into three terms:
+Aplicando a linearidade, a integral se divide em três termos:
 
 \[\int 4x^3 \\, dx - \int 3x^{-1/2} \\, dx + \int 2\cos x \\, dx\]
 
-The first term follows directly from the power rule: \(\int 4x^3 \\, dx = x^4\). For the second, rewriting \(\frac{1}{\sqrt{x}}\) as \(x^{-1/2}\) and applying the power rule with \(a = -\frac{1}{2}\) gives \(\int 3x^{-1/2} \\, dx = 6\sqrt{x}\). The third term follows from the standard integral of the cosine: \(\int 2\cos x \\, dx = 2\sin x\).
+O primeiro termo segue diretamente da regra da potência: \(\int 4x^3 \\, dx = x^4\). Para o segundo, reescrevendo \(\frac{1}{\sqrt{x}}\) como \(x^{-1/2}\) e aplicando a regra da potência com \(a = -\frac{1}{2}\), obtém-se \(\int 3x^{-1/2} \\, dx = 6\sqrt{x}\). O terceiro termo segue da integral padrão do cosseno: \(\int 2\cos x \\, dx = 2\sin x\).
 
-Assembling the three contributions:
+Reunindo as três contribuições:
 
 \[\int \left( 4x^3 - \frac{3}{\sqrt{x}} + 2\cos x \right) \\, dx = x^4 - 6\sqrt{x} + 2\sin x + c\]
 
-> The result can be verified by differentiating \(x^4 - 6\sqrt{x} + 2\sin x + c\) term by term, which returns the original integrand.
+> O resultado pode ser verificado derivando \(x^4 - 6\sqrt{x} + 2\sin x + c\) termo a termo, o que retorna o integrando original.
 
-## The logarithmic integral
+## A integral logarítmica
 
-When \(a = -1\), the power rule formula produces a zero denominator and does not apply. The integral in this case is:
+Quando \(a = -1\), a fórmula da regra da potência produz um denominador nulo e não se aplica. A integral nesse caso é:
 
 \[\int \frac{1}{x} \\, dx = \ln |x| + c\]
 
-This follows from the fact that \(\frac{d}{dx} \ln |x| = \frac{1}{x}\), which holds for all \(x \neq 0\). The absolute value is necessary because \(\ln\) is defined only for positive arguments, while \(\frac{1}{x}\) is defined on both \((-\infty, 0)\) and \((0, +\infty)\).
+Isso decorre do fato de que \(\frac{d}{dx} \ln |x| = \frac{1}{x}\), o que vale para todo \(x \neq 0\). O valor absoluto é necessário porque \(\ln\) está definido apenas para argumentos positivos, enquanto \(\frac{1}{x}\) está definido tanto em \((-\infty, 0)\) quanto em \((0, +\infty)\).
 
-> The identity \(\int \frac{1}{x} \\, dx = \ln |x| + c\) holds separately on \((-\infty, 0)\) and on \((0, +\infty)\). On each interval the arbitrary constant may take a different value, so the most general antiderivative of \(\frac{1}{x}\) on its full domain is not a single expression \(\ln |x| + c\) with one constant, but a piecewise family with independent constants on the two components.
+> A identidade \(\int \frac{1}{x} \\, dx = \ln |x| + c\) vale separadamente em \((-\infty, 0)\) e em \((0, +\infty)\). Em cada intervalo a constante arbitrária pode assumir um valor diferente, de modo que a primitiva mais geral de \(\frac{1}{x}\) em todo o seu domínio não é uma única expressão \(\ln |x| + c\) com uma constante, mas uma família definida por partes com constantes independentes nas duas componentes.
 
-## Fundamental integration rules
+## Regras fundamentais de integração
 
 |                  |                                                                                  |
 | ---------------- | -------------------------------------------------------------------------------- |
-| Linearity        | \[ \int \left( f(x) + g(x)\right)\\, dx = \int f(x)\\, dx + \int g(x)\\, dx \] |
-| Linearity        | \[ \int k\\, f(x)\\, dx = k \int f(x)\\, dx \]                                 |
-| Power rule       | \[ \int x^a\\, dx = \dfrac{x^{a+1}}{a+1} + c \quad a \neq -1 \]                |
-| Logarithmic case | \[ \int \dfrac{1}{x} \\,dx = \ln\|x\| + c \]                                   |
-## Common Integrals
+| Linearidade        | \[ \int \left( f(x) + g(x)\right)\\, dx = \int f(x)\\, dx + \int g(x)\\, dx \] |
+| Linearidade        | \[ \int k\\, f(x)\\, dx = k \int f(x)\\, dx \]                                 |
+| Regra da potência       | \[ \int x^a\\, dx = \dfrac{x^{a+1}}{a+1} + c \quad a \neq -1 \]                |
+| Caso logarítmico | \[ \int \dfrac{1}{x} \\,dx = \ln\|x\| + c \]                                   |
+## Integrais comuns
 
-Below is a summary of the most common basic integrals, useful in calculus and for transforming complex expressions into simpler, well-known forms.
+A seguir está um resumo das integrais básicas mais comuns, úteis no cálculo e para transformar expressões complexas em formas mais simples e conhecidas.
 
-+ \[\int \frac{1}{x} \\, dx = \ln |x| + c\] Further reading
++ \[\int \frac{1}{x} \\, dx = \ln |x| + c\] Leitura complementar
 
-+ \[\int a^x \\, dx = \frac{1}{\ln a} \cdot a^x + c\] Further reading
++ \[\int a^x \\, dx = \frac{1}{\ln a} \cdot a^x + c\] Leitura complementar
 
-+ \[\int \sin x \\, dx = -\cos x + c\] Further reading
-+ \[\int \cos x \\, dx = \sin x + c\] Further reading
-+ \[\int \frac{1}{\sin^2x}\\, dx  = \cot x +c\] Further reading
-+ \[\int \frac{1}{\cos^2x}\\, dx  = \tan x +c\] Further reading
-+ \[\int \sec^2 x \\, dx = \tan x + c\] Further reading
-+ \[\int \sec x \tan x \\, dx = \sec x + c\] Further reading
-+ \[\int \csc^2 x \\, dx = -\cot x + c\] Further reading
-+ \[\int \csc x \cot x \\, dx = -\csc x + c\] Further reading
++ \[\int \sin x \\, dx = -\cos x + c\] Leitura complementar
++ \[\int \cos x \\, dx = \sin x + c\] Leitura complementar
++ \[\int \frac{1}{\sin^2x}\\, dx  = \cot x +c\] Leitura complementar
++ \[\int \frac{1}{\cos^2x}\\, dx  = \tan x +c\] Leitura complementar
++ \[\int \sec^2 x \\, dx = \tan x + c\] Leitura complementar
++ \[\int \sec x \tan x \\, dx = \sec x + c\] Leitura complementar
++ \[\int \csc^2 x \\, dx = -\cot x + c\] Leitura complementar
++ \[\int \csc x \cot x \\, dx = -\csc x + c\] Leitura complementar
 + \[\int \frac{dx}{1 + x^2} = \arctan x + c\]
 + \[\int \frac{dx}{\sqrt{1 - x^2}} = \arcsin x + c\]
 
-> These identities hold on any interval where the integrand is defined and continuous.
+> Essas identidades valem em qualquer intervalo em que o integrando esteja definido e seja contínuo.

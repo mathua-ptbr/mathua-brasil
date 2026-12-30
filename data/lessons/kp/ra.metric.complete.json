@@ -1,29 +1,29 @@
 [
   {
-    "label": "Completeness as an axiom",
-    "section": "Completeness as an axiom",
+    "label": "Completude como axioma",
+    "section": "A completude como axioma",
     "subgoals": [
-      "Require every Cauchy sequence to converge",
-      "Keep the limit inside the space",
-      "Contrast with a merely topological property"
+      "Exigir que toda sequência de Cauchy convirja",
+      "Manter o limite dentro do espaço",
+      "Contrastar com uma propriedade meramente topológica"
     ]
   },
   {
-    "label": "Completions and subspaces",
-    "section": "Completions and subspaces",
+    "label": "Completamentos e subespaços",
+    "section": "Completamentos e subespaços",
     "subgoals": [
-      "Build the completion from Cauchy sequences",
-      "Restrict to a closed subset",
-      "Idealise the missing limits"
+      "Construir o completamento a partir de sequências de Cauchy",
+      "Restringir a um subconjunto fechado",
+      "Idealizar os limites ausentes"
     ]
   },
   {
-    "label": "Uses",
-    "section": "Uses",
+    "label": "Usos",
+    "section": "Usos",
     "subgoals": [
-      "Produce a Cauchy sequence of approximations",
-      "Apply completeness for the limit",
-      "Read the limit as the solution"
+      "Produzir uma sequência de Cauchy de aproximações",
+      "Aplicar a completude para obter o limite",
+      "Interpretar o limite como a solução"
     ]
   }
 ]

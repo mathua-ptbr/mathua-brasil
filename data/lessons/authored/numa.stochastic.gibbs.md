@@ -1,21 +1,21 @@
-# Gibbs sampling
+# Amostragem de Gibbs
 
-Gibbs sampling updates one coordinate at a time from its full conditional distribution. Every proposal is accepted, so no acceptance ratio is needed.
+A amostragem de Gibbs atualiza uma coordenada por vez a partir de sua distribuição condicional completa. Toda proposta é aceita, portanto nenhuma razão de aceitação é necessária.
 
-## The sweep
+## A varredura
 
-One sweep replaces each coordinate in turn with a draw from its conditional given the others. The stationary distribution of the chain is the joint target.
+Uma varredura substitui cada coordenada, por sua vez, por um sorteio de sua condicional dadas as demais. A distribuição estacionária da cadeia é a distribuição conjunta alvo.
 
-## Relation to Metropolis
+## Relação com Metropolis
 
-A full conditional draw is a Metropolis step with acceptance probability one. Gibbs is therefore a special case with a particular proposal.
+Um sorteio da condicional completa é um passo de Metropolis com probabilidade de aceitação igual a um. A amostragem de Gibbs é, portanto, um caso especial com uma proposta particular.
 
-## Limitations
+## Limitações
 
-Strong dependence between coordinates makes the chain move slowly. Reparametrisation or blocking restores mixing.
+Uma forte dependência entre as coordenadas faz a cadeia se mover lentamente. A reparametrização ou o bloqueio restaura a mistura.
 
-To check your understanding, draw each coordinate, set the acceptance to one and spot dependent coordinates.
+Para verificar seu entendimento, sorteie cada coordenada, defina a aceitação como um e identifique as coordenadas dependentes.
 
-Gibbs sampling is Metropolis where the proposal is the exact conditional.
+A amostragem de Gibbs é Metropolis em que a proposta é a condicional exata.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equilibrium division with equal discount factors",
-    "section": "Equilibrium division with equal discount factors",
+    "label": "Divisão de equilíbrio com fatores de desconto iguais",
+    "section": "Divisão de equilíbrio com fatores de desconto iguais",
     "subgoals": [
-      "Compute the Rubinstein proposer share from a discount factor",
-      "Check responder indifference between accepting and rejecting",
-      "Compare payoffs for different discount factors and pie sizes"
+      "Calcular a parcela do proponente de Rubinstein a partir de um fator de desconto",
+      "Verificar a indiferença do respondente entre aceitar e rejeitar",
+      "Comparar os pagamentos para diferentes fatores de desconto e tamanhos do bolo"
     ]
   },
   {
-    "label": "Delayed agreements and discounting",
-    "section": "Delayed agreements and discounting",
+    "label": "Acordos atrasados e desconto",
+    "section": "Acordos atrasados e desconto",
     "subgoals": [
-      "Discount a delayed bargaining agreement",
-      "Explain why equilibrium agreement is immediate",
-      "Compute present values for multi-period delays"
+      "Descontar um acordo de barganha atrasado",
+      "Explicar por que o acordo de equilíbrio é imediato",
+      "Calcular valores presentes para atrasos de vários períodos"
     ]
   },
   {
-    "label": "Breakdown risk as discounting",
-    "section": "Breakdown risk as discounting",
+    "label": "Risco de ruptura como desconto",
+    "section": "Risco de ruptura como desconto",
     "subgoals": [
-      "Represent breakdown risk as an effective discount factor",
-      "Compute expected present value under geometric survival",
-      "Relate bargaining impatience to offer acceptance thresholds"
+      "Representar o risco de ruptura como um fator de desconto efetivo",
+      "Calcular o valor presente esperado sob sobrevivência geométrica",
+      "Relacionar a impaciência na barganha aos limiares de aceitação de ofertas"
     ]
   }
 ]

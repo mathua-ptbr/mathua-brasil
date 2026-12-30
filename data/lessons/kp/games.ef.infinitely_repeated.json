@@ -1,29 +1,29 @@
 [
   {
-    "label": "Discounted present value of a constant payoff",
-    "section": "Discounted present value of a constant payoff",
+    "label": "Valor presente descontado de um pagamento constante",
+    "section": "Valor presente descontado de um payoff constante",
     "subgoals": [
-      "Evaluate a discounted infinite stream",
-      "Apply the geometric series formula u/(1-delta)",
-      "Compute continuation values that start after a delay"
+      "Calcular o valor de um fluxo infinito descontado",
+      "Aplicar a fórmula da série geométrica u/(1-delta)",
+      "Calcular valores de continuação que começam após um atraso"
     ]
   },
   {
-    "label": "Continuation values and delayed payoffs",
-    "section": "Continuation values and delayed payoffs",
+    "label": "Valores de continuação e pagamentos atrasados",
+    "section": "Valores de continuação e payoffs atrasados",
     "subgoals": [
-      "Compute delayed discounted payoffs",
-      "Distinguish present value starting today from starting next period",
-      "Use continuation values in repeated-game incentive comparisons"
+      "Calcular pagamentos descontados atrasados",
+      "Distinguir o valor presente começando hoje do que começa no próximo período",
+      "Usar valores de continuação em comparações de incentivos em jogos repetidos"
     ]
   },
   {
-    "label": "Alternating payoff streams",
-    "section": "Alternating payoff streams",
+    "label": "Fluxos de pagamentos alternados",
+    "section": "Fluxos de payoff alternados",
     "subgoals": [
-      "Sum an alternating discounted stream",
-      "Group periods into pairs to use geometric series",
-      "Evaluate present value for a periodic stage-payoff cycle"
+      "Somar um fluxo descontado alternado",
+      "Agrupar períodos em pares para usar a série geométrica",
+      "Calcular o valor presente para um ciclo periódico de pagamentos por estágio"
     ]
   }
 ]

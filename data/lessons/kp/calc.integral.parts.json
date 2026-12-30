@@ -1,29 +1,29 @@
 [
   {
-    "label": "The method of integration by parts",
-    "section": "The method of integration by parts",
+    "label": "O método de integração por partes",
+    "section": "O método de integração por partes",
     "subgoals": [
-      "Split integral of u dv into uv - integral of v du",
-      "Choose u by LIATE priority",
-      "Integrate x e^x to (x-1)e^x + C"
+      "Separar a integral de u dv em uv - integral de v du",
+      "Escolher u pela prioridade LIATE",
+      "Integrar x e^x para (x-1)e^x + C"
     ]
   },
   {
-    "label": "Derivation of the formula",
-    "section": "Derivation of the formula",
+    "label": "Dedução da fórmula",
+    "section": "Dedução da fórmula",
     "subgoals": [
-      "Derive from (uv)' = u'v + uv'",
-      "Integrate both sides then rearrange",
-      "Read the boundary term uv"
+      "Deduzir a partir de (uv)' = u'v + uv'",
+      "Integrar ambos os lados e depois rearranjar",
+      "Identificar o termo de fronteira uv"
     ]
   },
   {
-    "label": "Most common mistakes",
-    "section": "Most common mistakes",
+    "label": "Erros mais comuns",
+    "section": "Erros mais comuns",
     "subgoals": [
-      "Flag wrong u-choice looping forever",
-      "Differentiate the chosen u to check simplification",
-      "Re-pick u when integral of v du gets harder"
+      "Sinalizar escolha errada de u que gera repetição infinita",
+      "Derivar o u escolhido para verificar a simplificação",
+      "Escolher u novamente quando a integral de v du fica mais difícil"
     ]
   }
 ]

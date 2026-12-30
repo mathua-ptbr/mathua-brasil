@@ -1,43 +1,42 @@
+# Cálculo de Áreas por Integração
 
-# Finding Areas by Integration
 
+## Área entre duas curvas usando integrais definidas
 
-## Area between two curves using definite integrals
-
-Building on the concept of definite integrals, which measure the area between a curve and the x-axis, we can extend the same idea to find the area enclosed between two curves. Let \( f(x) \) and \( g(x) \) be two continuous functions defined on the same interval \([a, b]\), such that \( f(x) \geq g(x) \) for every \( x \in [a, b] \), and suppose their graphs enclose a region. The area of this region is given by:
+Partindo do conceito de integrais definidas, que medem a área entre uma curva e o eixo x, podemos estender a mesma ideia para encontrar a área delimitada entre duas curvas. Sejam \( f(x) \) e \( g(x) \) duas funções contínuas definidas no mesmo intervalo \([a, b]\), tais que \( f(x) \geq g(x) \) para todo \( x \in [a, b] \), e suponha que seus gráficos delimitem uma região. A área dessa região é dada por:
 
 \[
 A = \int_a^b [f(x) - g(x)] \\, dx \tag{1}
 \]
 
-> Since both \( f \) and \( g \) are continuous on \([a,b]\), their difference \( f(x) - g(x) \) is also continuous on the same interval. A continuous function on a closed and bounded interval is Riemann-integrable. Therefore, the function \( f(x) - g(x) \) is integrable on \([a,b]\), and the area between the two curves is well defined through a definite integral.
+> Como \( f \) e \( g \) são contínuas em \([a,b]\), sua diferença \( f(x) - g(x) \) também é contínua no mesmo intervalo. Uma função contínua em um intervalo fechado e limitado é integrável à Riemann. Portanto, a função \( f(x) - g(x) \) é integrável em \([a,b]\), e a área entre as duas curvas está bem definida por meio de uma integral definida.
 
 
-We want to calculate the area of the gray-shaded region between the curves \( f(x) \) and \( g(x) \):
+Queremos calcular a área da região sombreada em cinza entre as curvas \( f(x) \) e \( g(x) \):
 
 ![Img. 1](svg/finding-areas-by-integration-1.svg)
-Intuitively, we can see that the area \( A \) is given by the difference between the area under the curve \( f(x) \) and the area under the curve \( g(x) \). In other words, formally:
+Intuitivamente, podemos ver que a área \( A \) é dada pela diferença entre a área sob a curva \( f(x) \) e a área sob a curva \( g(x) \). Em outras palavras, formalmente:
 
 \[
 A = \int_a^b f(x) \\, dx  \\,\\,- \int_a^b g(x) \\, dx
 \]
 
-By the linearity of the integral, this becomes equation (1).
+Pela linearidade da integral, isso se torna a equação (1).
 
-## Areas between intersecting curves
+## Áreas entre curvas que se intersectam
 
-So far we assumed that \( f(x) \geq g(x) \) throughout the entire interval \( [a, b] \). In many cases, however, the interval itself is not given: the two curves determine it, and the first step is to find where they meet. To locate the intersection points, set \( f(x) = g(x) \) and solve for \( x \). The solutions are the limits of integration.
+Até agora assumimos que \( f(x) \geq g(x) \) ao longo de todo o intervalo \( [a, b] \). Em muitos casos, porém, o intervalo em si não é dado: as duas curvas o determinam, e o primeiro passo é encontrar onde elas se encontram. Para localizar os pontos de interseção, iguale \( f(x) = g(x) \) e resolva para \( x \). As soluções são os limites de integração.
 
-Once the interval is known, the two curves can cross inside it, meaning that \( f(x) \) and \( g(x) \) swap their relative position at some interior point \( c \). When this happens, the integrand \( f(x) - g(x) \) changes sign, and a single integral over \( [a, b] \) would cause areas above and below the x-axis to cancel out, producing an incorrect result. 
+Uma vez conhecido o intervalo, as duas curvas podem se cruzar dentro dele, ou seja, \( f(x) \) e \( g(x) \) trocam sua posição relativa em algum ponto interior \( c \). Quando isso acontece, o integrando \( f(x) - g(x) \) muda de sinal, e uma única integral sobre \( [a, b] \) faria com que as áreas acima e abaixo do eixo x se cancelassem, produzindo um resultado incorreto. 
 
 
-The correct approach is to split the interval at each crossing point and integrate separately over each subinterval, always subtracting the lower curve from the upper one:
+A abordagem correta é dividir o intervalo em cada ponto de cruzamento e integrar separadamente sobre cada subintervalo, subtraindo sempre a curva inferior da superior:
 
 \[
 A = \int_{a}^{c} [f(x) - g(x)] \\, dx + \int_{c}^{b} [g(x) - f(x)] \\, dx
 \]
 
-A compact way to write this without tracking which curve is on top is:
+Uma forma compacta de escrever isso sem rastrear qual curva está por cima é:
 
 \[
 A = \int_{a}^{b} |f(x) - g(x)| \\, dx
@@ -45,24 +44,24 @@ A = \int_{a}^{b} |f(x) - g(x)| \\, dx
 
 ![Img. 2](svg/finding-areas-by-integration-2.svg)
 
-The absolute value guarantees that each piece of area is counted as positive, regardless of which function is larger on that subinterval.
+O valor absoluto garante que cada pedaço de área seja contado como positivo, independentemente de qual função é maior naquele subintervalo.
 
-> The formula \( A = \int_a^b |f(x)-g(x)|\\,dx \) is valid provided that all intersection points of the two curves are included among the limits of integration. The absolute value ensures that the difference between the two functions is always taken as positive, so that no portion of the enclosed region cancels out when the curves swap their relative position.
+> A fórmula \( A = \int_a^b |f(x)-g(x)|\\,dx \) é válida desde que todos os pontos de interseção das duas curvas estejam incluídos entre os limites de integração. O valor absoluto garante que a diferença entre as duas funções seja sempre tomada como positiva, de modo que nenhuma porção da região delimitada se cancele quando as curvas trocam sua posição relativa.
 
-## Example 1
+## Exemplo 1
 
-Suppose we want to find the area enclosed between the curves \(y_1 = e^x\) and \(y_2 = x^2 - 1\) over the interval \( x \in [-1, 1] \). Graphically, we have the following situation:
+Suponha que queremos encontrar a área delimitada entre as curvas \(y_1 = e^x\) e \(y_2 = x^2 - 1\) no intervalo \( x \in [-1, 1] \). Graficamente, temos a seguinte situação:
 
 ![Img. 3](svg/finding-areas-by-integration-3.svg)
 
-To calculate the area, we use equation \((1)\) and set up the following definite integral:
+Para calcular a área, usamos a equação \((1)\) e montamos a seguinte integral definida:
 
 \[
 A = \int_{-1}^{1} \left[ e^x - (x^2 - 1) \right] \\, dx
 \]
 
 
-Solving the integral, we obtain:
+Resolvendo a integral, obtemos:
 
 \[
 \begin{aligned}
@@ -73,16 +72,16 @@ A &= \int_{-1}^{1} \left[ e^x - x^2 + 1 \right] \\, dx \\\\
 \end{aligned}
 \]
 
-Therefore, the area between the two curves is:
+Portanto, a área entre as duas curvas é:
 
 \[
 A = e - \frac{1}{e} + \frac{4}{3}
 \]
 
-## Example 2
+## Exemplo 2
 
-Find the area of the region enclosed between the curves \(f(x) = x^3 - 3x\) and \(g(x) = x
-\). The interval is not given. We start by finding where the two curves intersect, setting \( f(x) = g(x) \):
+Encontre a área da região delimitada entre as curvas \(f(x) = x^3 - 3x\) e \(g(x) = x
+\). O intervalo não é dado. Começamos encontrando onde as duas curvas se intersectam, igualando \( f(x) = g(x) \):
 
 \[
 \begin{aligned}
@@ -92,10 +91,10 @@ x(x^2 - 4) &= 0
 \end{aligned}
 \]
 
-The solutions are \( x = -2 \), \( x = 0 \), and \( x = 2 \). These are the limits of integration.
+As soluções são \( x = -2 \), \( x = 0 \) e \( x = 2 \). Esses são os limites de integração.
 
 
-Since the curves cross at \( x = 0 \), we check which function is on top in each subinterval. Evaluating at \( x = -1 \) we obtain:
+Como as curvas se cruzam em \( x = 0 \), verificamos qual função está por cima em cada subintervalo. Calculando em \( x = -1 \) obtemos:
 
 \[
 \begin{aligned}
@@ -104,10 +103,10 @@ g(-1) &= -1
 \end{aligned}
 \]
 
-So \( f(x) \geq g(x) \) on \( [-2, 0] \). By symmetry, \( g(x) \geq f(x) \) on \( [0, 2] \).
+Logo \( f(x) \geq g(x) \) em \( [-2, 0] \). Por simetria, \( g(x) \geq f(x) \) em \( [0, 2] \).
 
 
-We now split the integral accordingly:
+Agora dividimos a integral de acordo:
 
 \[
 A = \int_{-2}^{0} [f(x) - g(x)] \\, dx + \int_{0}^{2} [g(x) - f(x)] \\, dx
@@ -118,7 +117,7 @@ A = \int_{-2}^{0} (x^3 - 4x) \\, dx + \int_{0}^{2} (4x - x^3) \\, dx
 \]
 
 
-Computing the first integral, we have:
+Calculando a primeira integral, temos:
 
 \[
 \begin{aligned}
@@ -129,7 +128,7 @@ Computing the first integral, we have:
 \end{aligned}
 \]
 
-Computing the second integral, we obtain:
+Calculando a segunda integral, obtemos:
 
 \[
 \begin{aligned}
@@ -140,37 +139,37 @@ Computing the second integral, we obtain:
 \end{aligned}
 \]
 
-The total area is:
+A área total é:
 
 \[
 A = 4 + 4 = 8
 \]
 
-The symmetry of the result is not a coincidence: \( f(x) = x^3 - 3x \) is an odd function, and the two regions are mirror images of each other across the origin.
+A simetria do resultado não é coincidência: \( f(x) = x^3 - 3x \) é uma função ímpar, e as duas regiões são imagens espelhadas uma da outra em relação à origem.
 
-## Flowchart
+## Fluxograma
 
-- `Area to compute`
-  - **IF** the interval \([a, b]\) is given and \( f(x) \geq g(x) \) throughout
-    - _apply the standard formula directly_
+- `Área a calcular`
+  - **SE** o intervalo \([a, b]\) é dado e \( f(x) \geq g(x) \) ao longo de todo ele
+    - _aplique a fórmula padrão diretamente_
       \[A = \int_a^b [f(x) - g(x)] \, dx\]
-    - _evaluate and stop_
-  - `ELSE IF` the interval is not given
-    - _find the intersection points_
-      set \( f(x) = g(x) \) and solve for \( x \); the solutions are the limits of integration
-    - _check which curve is on top_
-      evaluate \( f(x) - g(x) \) at a test point in each subinterval
-    - **IF** the curves do not cross inside the interval
-      - _integrate directly_
+    - _calcule e pare_
+  - `SENÃO SE` o intervalo não é dado
+    - _encontre os pontos de interseção_
+      iguale \( f(x) = g(x) \) e resolva para \( x \); as soluções são os limites de integração
+    - _verifique qual curva está por cima_
+      calcule \( f(x) - g(x) \) em um ponto de teste em cada subintervalo
+    - **SE** as curvas não se cruzam dentro do intervalo
+      - _integre diretamente_
         \[A = \int_a^b [f(x) - g(x)] \, dx\]
-      - _evaluate and stop_
-    - `ELSE`
-      - _split at each crossing point \( c \)_
+      - _calcule e pare_
+    - `SENÃO`
+      - _divida em cada ponto de cruzamento \( c \)_
         \[A = \int_a^c [f(x) - g(x)] \, dx + \int_c^b [g(x) - f(x)] \, dx\]
-      - _evaluate each piece and sum_
-  - `ELSE IF` the interval is given but the curves cross inside it
-    - _locate all interior crossing points_
-      solve \( f(x) = g(x) \) restricted to \((a, b)\)
-    - _split and integrate over each subinterval_
-      always subtract the lower curve from the upper one on each piece
-    - _sum the results_
+      - _calcule cada parte e some_
+  - `SENÃO SE` o intervalo é dado, mas as curvas se cruzam dentro dele
+    - _localize todos os pontos de cruzamento interiores_
+      resolva \( f(x) = g(x) \) restrita a \((a, b)\)
+    - _divida e integre sobre cada subintervalo_
+      subtraia sempre a curva inferior da superior em cada parte
+    - _some os resultados_

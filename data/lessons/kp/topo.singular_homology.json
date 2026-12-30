@@ -1,29 +1,29 @@
 [
   {
-    "label": "Components",
-    "section": "Components",
+    "label": "Componentes",
+    "section": "Componentes",
     "subgoals": [
-      "State the relation behind singular homology",
-      "Identify the data in components",
-      "Carry out the components step"
+      "Enunciar a relação por trás da homologia singular",
+      "Identificar os dados em componentes",
+      "Executar a etapa de componentes"
     ]
   },
   {
-    "label": "Wedge of circles",
-    "section": "Wedge of circles",
+    "label": "Buquê de circunferências",
+    "section": "Cunha de círculos",
     "subgoals": [
-      "State the relation behind singular homology",
-      "Identify the data in wedge of circles",
-      "Carry out the wedge of circles step"
+      "Enunciar a relação por trás da homologia singular",
+      "Identificar os dados em buquê de circunferências",
+      "Executar a etapa de buquê de circunferências"
     ]
   },
   {
-    "label": "Euler characteristic",
-    "section": "Euler characteristic",
+    "label": "Característica de Euler",
+    "section": "Característica de Euler",
     "subgoals": [
-      "State the relation behind singular homology",
-      "Identify the data in euler characteristic",
-      "Carry out the euler characteristic step"
+      "Enunciar a relação por trás da homologia singular",
+      "Identificar os dados em característica de Euler",
+      "Executar a etapa de característica de Euler"
     ]
   }
 ]

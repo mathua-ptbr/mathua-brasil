@@ -1,15 +1,15 @@
-# Open and closed sets
+# Conjuntos abertos e fechados
 
-Inside a metric space \((X,d)\), the most important regions are described by distances to a chosen point.
+Dentro de um espaço métrico \((X,d)\), as regiões mais importantes são descritas por distâncias a um ponto escolhido.
 
-## Open Sets
+## Conjuntos abertos
 
-A set \(U \subseteq X\) is **open** when every point of \(U\) is surrounded by a small ball that still fits inside \(U\). Formally: for every \(x \in U\) there is an \(\varepsilon > 0\) such that all points within distance \(\varepsilon\) of \(x\) also lie in \(U\). An interval like \((0,1)\) on the real line is open, nudge any point slightly and you stay inside, while \([0,1]\) is not, because no ball around the endpoint 0 avoids negative numbers.
+Um conjunto \(U \subseteq X\) é **aberto** quando todo ponto de \(U\) está cercado por uma pequena bola que ainda cabe dentro de \(U\). Formalmente: para todo \(x \in U\) existe um \(\varepsilon > 0\) tal que todos os pontos a uma distância \(\varepsilon\) de \(x\) também pertencem a \(U\). Um intervalo como \((0,1)\) na reta real é aberto: desloque qualquer ponto um pouco e você continua dentro dele, enquanto \([0,1]\) não é, pois nenhuma bola em torno do extremo 0 evita os números negativos.
 
-## Closed Sets
+## Conjuntos fechados
 
-A set \(F\\subseteq X\) is **closed** when its complement \(X \setminus F\) is open. Closed sets contain all their limit points: sequences drawn from \([0,1]\) can only converge to points inside \([0,1]\).
+Um conjunto \(F\subseteq X\) é **fechado** quando seu complemento \(X \setminus F\) é aberto. Conjuntos fechados contêm todos os seus pontos de acumulação: sequências tomadas de \([0,1]\) só podem convergir para pontos dentro de \([0,1]\).
 
-## Properties
+## Propriedades
 
-Two useful facts follow immediately from the definitions. First, a set can be both open and closed (in a discrete space every set is), or neither, "open" and "closed" are not opposites. Second, arbitrary unions of open sets are open, and finite intersections of closed sets are closed; these two structural rules are what make topology run.
+Dois fatos úteis decorrem imediatamente das definições. Primeiro, um conjunto pode ser ao mesmo tempo aberto e fechado (em um espaço discreto, todo conjunto é), ou nenhum dos dois: "aberto" e "fechado" não são opostos. Segundo, uniões arbitrárias de conjuntos abertos são abertas, e interseções finitas de conjuntos fechados são fechadas; essas duas regras estruturais são o que faz a topologia funcionar.

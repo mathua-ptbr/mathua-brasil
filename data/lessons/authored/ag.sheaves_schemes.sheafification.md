@@ -1,34 +1,34 @@
-# Sheafification
+# Feixes e esquemas: sheafificação
 
-Sheafification turns any presheaf into a sheaf without changing its stalks. It is the left adjoint of the inclusion of sheaves into presheaves, so it is the universal way to impose the gluing axiom. The construction via compatible germs is explicit and preserves finite limits, which makes sheafification compatible with kernels and makes constant presheaves into constant sheaves carrying locally constant sections.
+A sheafificação transforma qualquer pré-feixe em um feixe sem alterar seus talos. Ela é o adjunto à esquerda da inclusão dos feixes nos pré-feixes, de modo que é a maneira universal de impor o axioma de colagem. A construção via germes compatíveis é explícita e preserva limites finitos, o que torna a sheafificação compatível com núcleos e transforma pré-feixes constantes em feixes constantes que carregam seções localmente constantes.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $\mathcal{F}$ be a presheaf on a topological space $X$. Its sheafification is a sheaf $\mathcal{F}^\#$ together with a morphism of presheaves $\eta:\mathcal{F}\to\mathcal{F}^\#$ satisfying the universal property: for every sheaf $\mathcal{G}$, precomposition with $\eta$ gives a bijection
+Seja $\mathcal{F}$ um pré-feixe sobre um espaço topológico $X$. Sua sheafificação é um feixe $\mathcal{F}^\#$ juntamente com um morfismo de pré-feixes $\eta:\mathcal{F}\to\mathcal{F}^\#$ satisfazendo a propriedade universal: para todo feixe $\mathcal{G}$, a pré-composição com $\eta$ dá uma bijeção
 $$\operatorname{Hom}_{\mathrm{Sh}}(\mathcal{F}^\#,\mathcal{G})\cong\operatorname{Hom}_{\mathrm{PSh}}(\mathcal{F},\mathcal{G}).$$
 
-**Definition.** The plus construction sets
-$$\mathcal{F}^+(U)=\left\{\text{compatible families }(s_x)_{x\in U},\, s_x\in\mathcal{F}_x\text{ locally represented}\right\}/\sim,$$
-where a family is locally represented when every point $x\in U$ has a neighborhood $V\subset U$ and a section $s\in\mathcal{F}(V)$ with $s_y=s_y$ at all $y\in V$. One defines $\mathcal{F}^\#=(\mathcal{F}^+)^+$, and for many presheaves one plus step already suffices. The map $\eta$ sends a section over $U$ to the family of its germs.
+**Definição.** A construção mais define
+$$\mathcal{F}^+(U)=\left\{\text{famílias compatíveis }(s_x)_{x\in U},\, s_x\in\mathcal{F}_x\text{ localmente representadas}\right\}/\sim,$$
+onde uma família é localmente representada quando todo ponto $x\in U$ tem uma vizinhança $V\subset U$ e uma seção $s\in\mathcal{F}(V)$ com $s_y=s_y$ em todos os $y\in V$. Define-se $\mathcal{F}^\#=(\mathcal{F}^+)^+$, e para muitos pré-feixes um único passo mais já é suficiente. A aplicação $\eta$ envia uma seção sobre $U$ à família de seus germes.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $\mathcal{F}$ be a presheaf on $X$. Then:
-1. $\mathcal{F}^\#$ is a sheaf and the unit map $\eta:\mathcal{F}\to\mathcal{F}^\#$ induces a bijection on every stalk: $(\mathcal{F}^\#)_x\cong\mathcal{F}_x$.
-2. Two presheaves with the same stalks have isomorphic sheafifications.
-3. Sheafification is exact: it preserves finite limits and all colimits of presheaves of abelian groups, and the sheafification of a constant presheaf with value a set or group $A$ is the constant sheaf of locally constant functions with values in $A$.
-4. $\mathcal{F}$ is already a sheaf if and only if $\eta:\mathcal{F}\to\mathcal{F}^\#$ is an isomorphism.
+**Teorema.** Seja $\mathcal{F}$ um pré-feixe sobre $X$. Então:
+1. $\mathcal{F}^\#$ é um feixe e a aplicação unidade $\eta:\mathcal{F}\to\mathcal{F}^\#$ induz uma bijeção em cada talo: $(\mathcal{F}^\#)_x\cong\mathcal{F}_x$.
+2. Dois pré-feixes com os mesmos talos têm sheafificações isomorfas.
+3. A sheafificação é exata: preserva limites finitos e todos os colimites de pré-feixes de grupos abelianos, e a sheafificação de um pré-feixe constante com valor em um conjunto ou grupo $A$ é o feixe constante de funções localmente constantes com valores em $A$.
+4. $\mathcal{F}$ já é um feixe se e somente se $\eta:\mathcal{F}\to\mathcal{F}^\#$ é um isomorfismo.
 
-**Proof sketch.** Locality and gluing of $\mathcal{F}^\#$ follow by checking compatible local germ families on covers: a germ family determines its representative sections locally and covers glue because sections agreeing on overlaps glue in the plus construction. For the stalk, a germ of $\mathcal{F}^\#$ is represented by a section over a neighborhood, which is locally a compatible family of germs of $\mathcal{F}$; shrinking around the point extracts a single germ of $\mathcal{F}$, and the two directions are inverse. Exactness follows because filtered colimits computing stalks are exact and kernels of sheaves are computed sectionwise; colimits at the sheaf level are sheafified presheaf colimits. For the universal property, a presheaf map $\mathcal{F}\to\mathcal{G}$ with $\mathcal{G}$ a sheaf sends compatible germ families to compatible families of germs in $\mathcal{G}$ which glue uniquely. This derivation explains why sheafification is the identity on sheaves and invisible on stalks.
+**Esboço da demonstração.** A localidade e a colagem de $\mathcal{F}^\#$ seguem verificando famílias de germes locais compatíveis em coberturas: uma família de germes determina suas seções representantes localmente e as coberturas colam porque seções que coincidem nas interseções colam na construção mais. Para o talo, um germe de $\mathcal{F}^\#$ é representado por uma seção sobre uma vizinhança, que é localmente uma família compatível de germes de $\mathcal{F}$; restringindo em torno do ponto extrai-se um único germe de $\mathcal{F}$, e as duas direções são inversas. A exatidão segue porque os colimites filtrados que calculam os talos são exatos e os núcleos de feixes são calculados seção a seção; os colimites no nível dos feixes são colimites de pré-feixes sheafificados. Para a propriedade universal, uma aplicação de pré-feixes $\mathcal{F}\to\mathcal{G}$ com $\mathcal{G}$ um feixe envia famílias compatíveis de germes a famílias compatíveis de germes em $\mathcal{G}$ que colam de modo único. Essa derivação explica por que a sheafificação é a identidade sobre feixes e invisível sobre os talos.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** On the two-point discrete space $X=\{p,q\}$, take the constant presheaf $\mathcal{F}(U)=A$ for every nonempty open $U$ with identity restrictions. Its stalks are $\mathcal{F}_p=A$ and $\mathcal{F}_q=A$. The sheafification $\mathcal{F}^\#$ is the constant sheaf of locally constant functions on $X$ with values in $A$, which is the product sheaf $A\times A$. If $A$ is a set with $k$ elements, then $|\mathcal{F}^\#(X)|=k^2$. For instance with $k=3$ the sheafified global sections number 9, whereas the original presheaf had only 3 global sections.
+**Exemplo resolvido.** No espaço discreto de dois pontos $X=\{p,q\}$, tome o pré-feixe constante $\mathcal{F}(U)=A$ para todo aberto não vazio $U$ com restrições identidade. Seus talos são $\mathcal{F}_p=A$ e $\mathcal{F}_q=A$. A sheafificação $\mathcal{F}^\#$ é o feixe constante de funções localmente constantes sobre $X$ com valores em $A$, que é o feixe produto $A\times A$. Se $A$ é um conjunto com $k$ elementos, então $|\mathcal{F}^\#(X)|=k^2$. Por exemplo, com $k=3$ o número de seções globais sheafificadas é 9, enquanto o pré-feixe original tinha apenas 3 seções globais.
 
-**Counterexample.** Sheafification does not generally preserve the number of global sections; it only preserves stalks. The constant presheaf $A$ on the discrete two-point space has $k$ global sections, while its sheafification has $k^2$ global sections. Thus a presheaf and its sheafification can differ on opens even though their stalks and local data agree. Similarly the map $\mathcal{F}(U)\to\mathcal{F}^\#(U)$ need not be onto every sheafified section; a sheafified section may only be locally represented.
+**Contraexemplo.** A sheafificação não preserva em geral o número de seções globais; ela preserva apenas os talos. O pré-feixe constante $A$ sobre o espaço discreto de dois pontos tem $k$ seções globais, enquanto sua sheafificação tem $k^2$ seções globais. Assim, um pré-feixe e sua sheafificação podem diferir sobre os abertos mesmo que seus talos e dados locais coincidam. De modo análogo, a aplicação $\mathcal{F}(U)\to\mathcal{F}^\#(U)$ não precisa ser sobrejetora sobre toda seção sheafificada; uma seção sheafificada pode ser apenas localmente representada.
 
-**Common mistake.** Students sometimes think sheafification deletes sections or changes stalks to enforce gluing. It never changes any stalk, and it injects presheaf sections in a way compatible with locality; it adds the glued families that were missing. Also sheafification is not the same as taking global sections: the sheafification of a constant presheaf on a connected space has global sections equal to the constant value, not all functions to it.
+**Erro comum.** Os estudantes às vezes pensam que a sheafificação apaga seções ou altera talos para impor a colagem. Ela nunca altera nenhum talo, e injeta as seções do pré-feixe de modo compatível com a localidade; ela acrescenta as famílias coladas que estavam faltando. Além disso, a sheafificação não é o mesmo que tomar seções globais: a sheafificação de um pré-feixe constante sobre um espaço conexo tem seções globais iguais ao valor constante, e não todas as funções com valores nele.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on presheaves, sheaves and stalks. It prepares ringed spaces, coherent sheaves, kernels and cokernels of sheaves and sheaf cohomology.
+Esta aula se apoia em pré-feixes, feixes e talos. Ela prepara espaços anelados, feixes coerentes, núcleos e conúcleos de feixes e cohomologia de feixes.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Chart maps and transition functions",
-    "section": "Definitions and hypotheses",
+    "label": "Aplicações de cartas e funções de transição",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write the isomorphism from U_i to affine n-space with ratios x_j over x_i",
-      "Derive the transition formula on U_i intersection U_j",
-      "Check the cocycle relation on triple overlaps"
+      "Escrever o isomorfismo de U_i para o espaço afim n-dimensional com razões x_j sobre x_i",
+      "Deduzir a fórmula de transição na interseção U_i ∩ U_j",
+      "Verificar a relação de cociclo nas interseções triplas"
     ]
   },
   {
-    "label": "Affine cover proof and overlap isomorphisms",
-    "section": "Theorem and proof",
+    "label": "Prova da cobertura afim e isomorfismos de interseção",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove every projective point lies in some chart",
-      "Show inverse maps recover homogeneous coordinates",
-      "Identify overlap with a principal open subset of affine space"
+      "Provar que todo ponto projetivo pertence a alguma carta",
+      "Mostrar que as aplicações inversas recuperam as coordenadas homogêneas",
+      "Identificar a interseção com um aberto principal do espaço afim"
     ]
   },
   {
-    "label": "P^1 over F_5 chart union and point at infinity",
-    "section": "Worked example and failure modes",
+    "label": "União de cartas de P^1 sobre F_5 e ponto no infinito",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Count points of P^1 over F_5 by inclusion-exclusion on two charts",
-      "Locate the point at infinity missing from U_0",
-      "Explain why nonconstant t is not globally regular on P^1"
+      "Contar os pontos de P^1 sobre F_5 por inclusão-exclusão em duas cartas",
+      "Localizar o ponto no infinito ausente de U_0",
+      "Explicar por que t não constante não é globalmente regular em P^1"
     ]
   }
 ]

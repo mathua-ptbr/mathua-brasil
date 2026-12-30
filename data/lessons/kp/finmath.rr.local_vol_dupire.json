@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of local volatility and Dupire inputs",
-    "section": "Local volatility and Dupire's equation: definition and assumptions",
+    "label": "Definições de volatilidade local e entradas de Dupire",
+    "section": "Volatilidade local e a equação de Dupire: definição e hipóteses",
     "subgoals": [
-      "Define local volatility as the deterministic diffusion coefficient sigma_loc(S,t) in the risk-neutral stock SDE",
-      "State the Dupire call-price PDE and its simplified zero-rate zero-dividend form",
-      "State the Breeden-Litzenberger density relation and the smooth positive-convexity call-surface assumptions"
+      "Definir volatilidade local como o coeficiente de difusão determinístico sigma_loc(S,t) na EDE da ação sob medida neutra ao risco",
+      "Enunciar a EDP de Dupire para o preço da opção de compra e sua forma simplificada com taxa zero e dividendo zero",
+      "Enunciar a relação de densidade de Breeden-Litzenberger e as hipóteses de superfície de compra suave e de convexidade positiva"
     ]
   },
   {
-    "label": "Dupire and density derivation",
-    "section": "Local volatility and Dupire's equation: derivation and core formulas",
+    "label": "Dedução de Dupire e da densidade",
+    "section": "Volatilidade local e a equação de Dupire: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive Breeden-Litzenberger by differentiating the risk-neutral call price twice with respect to strike",
-      "Integrate the forward Kolmogorov equation against the call payoff to derive Dupire's equation",
-      "Differentiate total implied variance w(k) for a quadratic smile to obtain its slope"
+      "Deduzir Breeden-Litzenberger derivando duas vezes o preço da opção de compra sob medida neutra ao risco em relação ao preço de exercício",
+      "Integrar a equação de Kolmogorov direta contra o payoff da opção de compra para deduzir a equação de Dupire",
+      "Derivar a variância implícita total w(k) para um sorriso quadrático a fim de obter sua inclinação"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Local volatility and Dupire's equation: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Volatilidade local e a equação de Dupire: exemplo resolvido e casos de contorno",
     "subgoals": [
-      "Compute local volatility from the simplified Dupire formula using call time and strike derivatives",
-      "Compute a risk-neutral density from strike convexity and the discount factor",
-      "Show that negative strike convexity generates negative density and invalid local variance"
+      "Calcular a volatilidade local a partir da fórmula simplificada de Dupire usando as derivadas do preço da opção de compra em relação ao tempo e ao preço de exercício",
+      "Calcular uma densidade neutra ao risco a partir da convexidade em relação ao preço de exercício e do fator de desconto",
+      "Mostrar que convexidade negativa em relação ao preço de exercício gera densidade negativa e variância local inválida"
     ]
   }
 ]

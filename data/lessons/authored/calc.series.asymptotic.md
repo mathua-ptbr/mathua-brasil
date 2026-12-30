@@ -1,18 +1,18 @@
-# Asymptotic series
+# Séries assintóticas
 
-An asymptotic series approximates a function as a parameter becomes small or large. The error is smaller than the last retained term in the limit.
+Uma série assintótica aproxima uma função quando um parâmetro se torna pequeno ou grande. O erro é menor que o último termo mantido no limite.
 
-## Asymptotic expansion
+## Expansão assintótica
 
-The series is ordered by decreasing size as the parameter tends to a limit. Each term is smaller than the previous one in that limit. The series need not converge.
+A série é ordenada por tamanho decrescente à medida que o parâmetro tende a um limite. Cada termo é menor que o anterior nesse limite. A série não precisa convergir.
 
-## Leading term
+## Termo dominante
 
-The leading term controls the first approximation. Its coefficient is the limit of the function divided by the leading power. Keeping more terms improves the approximation in the asymptotic sense.
+O termo dominante controla a primeira aproximação. Seu coeficiente é o limite da função dividido pela potência dominante. Manter mais termos melhora a aproximação no sentido assintótico.
 
-## Error order
+## Ordem do erro
 
-The error after truncation is of the order of the next term. This is weaker than convergence but useful for approximation. A divergent asymptotic series can still give accurate numerical values.
+O erro após o truncamento é da ordem do termo seguinte. Isso é mais fraco que a convergência, mas útil para aproximação. Uma série assintótica divergente ainda pode fornecer valores numéricos precisos.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

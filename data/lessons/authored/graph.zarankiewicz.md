@@ -1,19 +1,19 @@
-# The Zarankiewicz problem
+# O problema de Zarankiewicz
 
-The Zarankiewicz problem asks for the most edges in a bipartite graph with no complete bipartite subgraph of fixed size. The \(K_{2,2}\) case forbids a four-cycle.
+O problema de Zarankiewicz pergunta qual é o número máximo de arestas em um grafo bipartido sem subgrafo bipartido completo de tamanho fixo. O caso \(K_{2,2}\) proíbe um ciclo de comprimento quatro.
 
-## The forbidden subgraph
+## O subgrafo proibido
 
-A \(K_{s,t}\)-free bipartite graph may contain no \(s\) vertices on one side and \(t\) on the other that are all adjacent. For \(s=t=2\) the forbidden pattern is a cycle of length four.
+Um grafo bipartido livre de \(K_{s,t}\) não pode conter \(s\) vértices de um lado e \(t\) do outro que sejam todos adjacentes entre si. Para \(s=t=2\) o padrão proibido é um ciclo de comprimento quatro.
 
-## The Reiman bound
+## A cota de Reiman
 
-The number of edges in a \(K_{2,2}\)-free graph on \(n\) vertices is at most \(\frac{n}{4}\left(1+\sqrt{4n-3}\right)\). The bound comes from counting length-two paths and applying convexity.
+O número de arestas em um grafo livre de \(K_{2,2}\) com \(n\) vértices é no máximo \(\frac{n}{4}\left(1+\sqrt{4n-3}\right)\). A cota vem da contagem de caminhos de comprimento dois e da aplicação de convexidade.
 
-## Counting four-cycles
+## Contando ciclos de comprimento quatro
 
-The complete bipartite graph \(K_{n,n}\) contains \(\binom{n}{2}^2\) four-cycles, one for each pair of vertices on each side. Removing edges destroys cycles, and the extremal count sits well below the complete graph.
+O grafo bipartido completo \(K_{n,n}\) contém \(\binom{n}{2}^2\) ciclos de comprimento quatro, um para cada par de vértices de cada lado. Remover arestas destrói ciclos, e a contagem extrema fica bem abaixo da do grafo completo.
 
-To check your understanding, draw the forbidden \(K_{s,t}\), count length-two paths and choose two vertices on each side.
+Para verificar sua compreensão, desenhe o \(K_{s,t}\) proibido, conte os caminhos de comprimento dois e escolha dois vértices de cada lado.
 
-The Zarankiewicz problem measures how many edges a bipartite graph can carry before a fixed complete bipartite pattern appears.
+O problema de Zarankiewicz mede quantas arestas um grafo bipartido pode ter antes que um padrão bipartido completo fixo apareça.

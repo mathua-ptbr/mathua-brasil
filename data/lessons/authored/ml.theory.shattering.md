@@ -1,21 +1,21 @@
-# Shattering
+# Fragmentação (shattering)
 
-A set is shattered when the hypothesis class realises every labelling of it. Shattering is the combinatorial event behind the VC dimension.
+Um conjunto é fragmentado quando a classe de hipóteses realiza toda rotulagem dele. A fragmentação é o evento combinatório por trás da dimensão VC.
 
-## The labelings
+## As rotulagens
 
-A set of \(n\) points has \(2^n\) binary labellings. Shattering requires all of them to be realised.
+Um conjunto de \(n\) pontos tem \(2^n\) rotulagens binárias. A fragmentação exige que todas elas sejam realizadas.
 
-## Realisation
+## Realização
 
-A labelling is realised when some hypothesis agrees with it on the set. The hypothesis may disagree elsewhere.
+Uma rotulagem é realizada quando alguma hipótese concorda com ela no conjunto. A hipótese pode discordar em outros pontos.
 
-## Monotonicity
+## Monotonicidade
 
-A subset of a shattered set is shattered. Adding points can only destroy shattering, never create it.
+Um subconjunto de um conjunto fragmentado é fragmentado. Acrescentar pontos só pode destruir a fragmentação, nunca criá-la.
 
-To check your understanding, count the labellings, pick a hypothesis and take a subset.
+Para verificar seu entendimento, conte as rotulagens, escolha uma hipótese e tome um subconjunto.
 
-Shattering is exhaustive labelling by a restricted class.
+A fragmentação é a rotulagem exaustiva por uma classe restrita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

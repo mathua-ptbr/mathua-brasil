@@ -1,29 +1,29 @@
 [
   {
-    "label": "C-star algebras and the involution identity",
-    "section": "C-star algebras and the involution identity",
+    "label": "Álgebras C-estrela e a identidade da involução",
+    "section": "Álgebras C-star e a identidade da involução",
     "subgoals": [
-      "State the C-star axioms and the C-star identity",
-      "Prove that the involution is isometric",
-      "Verify the C-star identity for a matrix algebra with conjugate transpose"
+      "Enunciar os axiomas de álgebra C-estrela e a identidade C-estrela",
+      "Provar que a involução é isométrica",
+      "Verificar a identidade C-estrela para uma álgebra de matrizes com transposta conjugada"
     ]
   },
   {
-    "label": "Sup norms on commutative examples and matrix algebras",
-    "section": "Sup norms on commutative examples and matrix algebras",
+    "label": "Normas do supremo em exemplos comutativos e álgebras de matrizes",
+    "section": "Normas do supremo em exemplos comutativos e álgebras de matrizes",
     "subgoals": [
-      "Check C(X) with pointwise conjugation is a commutative C-star algebra",
-      "Compute the dimension of M_n(C)",
-      "Compute a supremum norm of a quadratic on an interval"
+      "Verificar que C(X) com conjugação ponto a ponto é uma álgebra C-estrela comutativa",
+      "Calcular a dimensão de M_n(C)",
+      "Calcular uma norma do supremo de uma função quadrática em um intervalo"
     ]
   },
   {
-    "label": "Positive elements and spectrum",
-    "section": "Positive elements and spectrum",
+    "label": "Elementos positivos e espectro",
+    "section": "Elementos positivos e espectro",
     "subgoals": [
-      "Characterize self-adjoint, positive and unitary elements by spectrum",
-      "Use ||a||=rho(a) for normal elements",
-      "Relate spectral radius of a*a to ||a|| squared"
+      "Caracterizar elementos autoadjuntos, positivos e unitários pelo espectro",
+      "Usar ||a||=rho(a) para elementos normais",
+      "Relacionar o raio espectral de a*a com ||a|| ao quadrado"
     ]
   }
 ]

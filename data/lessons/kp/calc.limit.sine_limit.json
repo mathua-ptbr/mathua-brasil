@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sine fundamental limit",
-    "section": "The trigonometric fundamental limit",
+    "label": "Limite fundamental do seno",
+    "section": "O limite fundamental trigonométrico",
     "subgoals": [
-      "State sin(x)/x → 1",
-      "Scale to sin(3x)/x → 3",
-      "Convert tan(x)/x via cos"
+      "Enunciar sin(x)/x → 1",
+      "Escalar para sin(3x)/x → 3",
+      "Converter tan(x)/x via cos"
     ]
   },
   {
-    "label": "Cosine companion",
-    "section": "The cosine limit",
+    "label": "Limite complementar do cosseno",
+    "section": "O limite do cosseno",
     "subgoals": [
-      "State (1-cos x)/x → 0",
-      "Pair with the sine limit",
-      "Use both in trig limits"
+      "Enunciar (1-cos x)/x → 0",
+      "Combinar com o limite do seno",
+      "Usar ambos em limites trigonométricos"
     ]
   },
   {
-    "label": "Remarkable limits summary",
-    "section": "Summary of the main remarkable limits",
+    "label": "Resumo dos limites notáveis",
+    "section": "Resumo dos principais limites notáveis",
     "subgoals": [
-      "File sin, tan, cosine limits",
-      "Match form before applying",
-      "Rescale arguments to x → 0"
+      "Registrar os limites do seno, da tangente e do cosseno",
+      "Verificar a forma antes de aplicar",
+      "Reescalar os argumentos para x → 0"
     ]
   }
 ]

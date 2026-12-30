@@ -1,29 +1,29 @@
 [
   {
-    "label": "Riemann-Roch spaces and index of speciality",
-    "section": "Definitions and hypotheses",
+    "label": "Espaços de Riemann-Roch e índice de especialidade",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define L(D) and l(D) for a divisor D on a smooth curve",
-      "Define canonical divisor and index of speciality",
-      "State Riemann-Roch with its exact hypotheses"
+      "Definir L(D) e l(D) para um divisor D em uma curva lisa",
+      "Definir divisor canônico e índice de especialidade",
+      "Enunciar Riemann-Roch com suas hipóteses exatas"
     ]
   },
   {
-    "label": "Proof from Euler characteristic and Serre duality",
-    "section": "Theorem and proof",
+    "label": "Demonstração a partir da característica de Euler e da dualidade de Serre",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Express Euler characteristic of O(D) as d plus one minus g",
-      "Use Serre duality to identify h1 with l(K minus D)",
-      "Derive l(D) equals d minus g plus one for large degree"
+      "Expressar a característica de Euler de O(D) como d mais um menos g",
+      "Usar a dualidade de Serre para identificar h1 com l(K menos D)",
+      "Deduzir que l(D) é igual a d menos g mais um para grau grande"
     ]
   },
   {
-    "label": "P1 sections dimension and genus two small divisor check",
-    "section": "Worked example and failure modes",
+    "label": "Dimensão das seções em P1 e verificação com divisor pequeno de gênero dois",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute l(3 times infinity) on P^1 as four",
-      "Describe the basis of cubic functions",
-      "Check the genus two divisor D=0 against Riemann-Roch with l(K)=2"
+      "Calcular l(3 vezes infinito) em P^1 como quatro",
+      "Descrever a base das funções cúbicas",
+      "Verificar o divisor de gênero dois D=0 em relação a Riemann-Roch com l(K)=2"
     ]
   }
 ]

@@ -1,33 +1,33 @@
-# Gauss-Legendre quadrature
+# Quadratura de Gauss-Legendre
 
-Gauss-Legendre quadrature chooses nodes and weights to integrate polynomials exactly. An \(n\)-point rule is exact for every polynomial of degree at most \(2n-1\).
+A quadratura de Gauss-Legendre escolhe nós e pesos para integrar polinômios exatamente. Uma regra de \(n\) pontos é exata para todo polinômio de grau no máximo \(2n-1\).
 
-## The two-point rule
+## A regra de dois pontos
 
-On the interval \([-1,1]\) the two-point rule is
+No intervalo \([-1,1]\), a regra de dois pontos é
 \[
 \int_{-1}^{1}f(x)\,dx\approx f\left(-\frac{1}{\sqrt3}\right)+f\left(\frac{1}{\sqrt3}\right).
 \]
-The nodes are symmetric and the weights are both 1. The rule is exact for polynomials up to degree 3.
+Os nós são simétricos e os pesos são ambos 1. A regra é exata para polinômios até o grau 3.
 
-To use another interval, scale the nodes by the half-length and multiply the whole rule by the half-length. On \([-a,a]\) the nodes become \(\pm a/\sqrt3\) and each weight becomes \(a\).
+Para usar outro intervalo, escale os nós pelo semicomprimento e multiplique toda a regra pelo semicomprimento. Em \([-a,a]\), os nós passam a ser \(\pm a/\sqrt3\) e cada peso passa a ser \(a\).
 
-For \(f(x)=x^2\) on \([-a,a]\), each node contributes \(a^3/3\), so the rule returns \(2a^3/3\), which is the exact integral.
+Para \(f(x)=x^2\) em \([-a,a]\), cada nó contribui com \(a^3/3\), então a regra retorna \(2a^3/3\), que é a integral exata.
 
-## The three-point rule
+## A regra de três pontos
 
-The three-point rule adds the center node:
+A regra de três pontos acrescenta o nó central:
 \[
 \int_{-1}^{1}f(x)\,dx\approx\frac59 f\left(-\sqrt{\frac35}\right)+\frac89 f(0)+\frac59 f\left(\sqrt{\frac35}\right).
 \]
-The weights sum to 2, the length of the interval. The rule is exact for polynomials up to degree 5.
+Os pesos somam 2, o comprimento do intervalo. A regra é exata para polinômios até o grau 5.
 
-For \(f(x)=x^4\) on \([-a,a]\), the center term vanishes and each outer node contributes \(a^5/5\). The rule returns \(2a^5/5\). A four-point rule would be needed to integrate \(x^6\) exactly.
+Para \(f(x)=x^4\) em \([-a,a]\), o termo central se anula e cada nó externo contribui com \(a^5/5\). A regra retorna \(2a^5/5\). Seria necessária uma regra de quatro pontos para integrar \(x^6\) exatamente.
 
-## Changing the interval
+## Mudança de intervalo
 
-Every rule is stated on \([-1,1]\) and moved by an affine substitution. If the target interval is \([a,b]\), the midpoint is \((a+b)/2\) and the half-length is \((b-a)/2\).
+Toda regra é enunciada em \([-1,1]\) e deslocada por uma substituição afim. Se o intervalo desejado é \([a,b]\), o ponto médio é \((a+b)/2\) e o semicomprimento é \((b-a)/2\).
 
-The nodes are midpoint plus half-length times the standard nodes. Every weight is multiplied by the half-length. This scaling preserves the exactness degree.
+Os nós são o ponto médio mais o semicomprimento vezes os nós padrão. Cada peso é multiplicado pelo semicomprimento. Essa escala preserva o grau de exatidão.
 
-For a linear function the two-point rule returns the exact integral, because the midpoint rule and the trapezoid rule agree on a line. For a quadratic it also returns the exact integral, which is the first nontrivial gain over the trapezoid rule.
+Para uma função linear, a regra de dois pontos retorna a integral exata, porque a regra do ponto médio e a regra do trapézio coincidem em uma reta. Para uma função quadrática, ela também retorna a integral exata, o que é o primeiro ganho não trivial em relação à regra do trapézio.

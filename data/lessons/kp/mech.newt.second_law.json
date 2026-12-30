@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vector superposition and component equations",
-    "section": "Vector superposition and component equations",
+    "label": "Superposição vetorial e equações de componentes",
+    "section": "Superposição vetorial e equações por componentes",
     "subgoals": [
-      "Sum multiple forces in 1D or 2D to compute net force and resulting acceleration vector",
-      "Calculate required mass or unknown force component from measured acceleration",
-      "Find total acceleration magnitude from orthogonal net force components"
+      "Somar múltiplas forças em 1D ou 2D para calcular a força resultante e o vetor aceleração resultante",
+      "Calcular a massa necessária ou a componente de força desconhecida a partir da aceleração medida",
+      "Encontrar o módulo da aceleração total a partir das componentes ortogonais da força resultante"
     ]
   },
   {
-    "label": "Integrating constant and time-dependent forces",
-    "section": "Integrating constant and time-dependent forces",
+    "label": "Integração de forças constantes e dependentes do tempo",
+    "section": "Integrando forças constantes e dependentes do tempo",
     "subgoals": [
-      "Integrate a constant or polynomial force F(t) once to obtain velocity v(t)",
-      "Integrate velocity from a time-dependent force to find net displacement over [0, t]",
-      "Avoid constant-acceleration formulas when the applied force varies with time"
+      "Integrar uma força constante ou polinomial F(t) uma vez para obter a velocidade v(t)",
+      "Integrar a velocidade a partir de uma força dependente do tempo para encontrar o deslocamento resultante em [0, t]",
+      "Evitar fórmulas de aceleração constante quando a força aplicada varia com o tempo"
     ]
   },
   {
-    "label": "Apparent weight and accelerating reference stages",
-    "section": "Apparent weight and accelerating reference stages",
+    "label": "Peso aparente e referenciais em aceleração",
+    "section": "Peso aparente e referenciais acelerados",
     "subgoals": [
-      "Compute normal scale reading N = m(g + a_y) in an accelerating elevator with signed a_y",
-      "Determine vertical acceleration from a given scale reading and true weight mg",
-      "Analyze the free-fall limit where apparent weight drops to zero"
+      "Calcular a leitura da balança N = m(g + a_y) em um elevador em aceleração com a_y com sinal",
+      "Determinar a aceleração vertical a partir de uma leitura de balança e do peso real mg",
+      "Analisar o limite de queda livre em que o peso aparente se anula"
     ]
   }
 ]

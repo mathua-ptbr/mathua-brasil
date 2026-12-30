@@ -1,29 +1,29 @@
 [
   {
-    "label": "No proper nontrivial normal subgroups",
-    "section": "No proper nontrivial normal subgroups",
+    "label": "Nenhum subgrupo normal próprio e não trivial",
+    "section": "Nenhum subgrupo normal próprio não trivial",
     "subgoals": [
-      "Show every normal subgroup is trivial",
-      "Exhibit one normal subgroup to refute simplicity",
-      "Use abelian implies all subgroups normal"
+      "Mostrar que todo subgrupo normal é trivial",
+      "Exibir um subgrupo normal para refutar a simplicidade",
+      "Usar que abeliano implica que todos os subgrupos são normais"
     ]
   },
   {
-    "label": "Worked: Z_7 is simple and Z_6 is not",
-    "section": "Worked: Z_7 is simple and Z_6 is not",
+    "label": "Resolvido: Z_7 é simples e Z_6 não é",
+    "section": "Resolvido: Z_7 é simples e Z_6 não é",
     "subgoals": [
-      "List subgroups from the divisors of the order",
-      "Rule out proper subgroups for prime order",
-      "Find the normal subgroup of order 2 in Z_6"
+      "Listar os subgrupos a partir dos divisores da ordem",
+      "Descartar subgrupos próprios para ordem prima",
+      "Encontrar o subgrupo normal de ordem 2 em Z_6"
     ]
   },
   {
-    "label": "The smallest nonabelian simple group",
-    "section": "The smallest nonabelian simple group",
+    "label": "O menor grupo simples não abeliano",
+    "section": "O menor grupo simples não abeliano",
     "subgoals": [
-      "Recall A_5 has order 60",
-      "Compare with smaller nonabelian groups",
-      "Name Z_p as the abelian simple groups"
+      "Lembrar que A_5 tem ordem 60",
+      "Comparar com grupos não abelianos menores",
+      "Nomear Z_p como os grupos simples abelianos"
     ]
   }
 ]

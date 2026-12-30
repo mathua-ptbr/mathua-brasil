@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sequences of functions",
-    "section": "Sequences of functions",
+    "label": "Sequências de funções",
+    "section": "Sequências de funções",
     "subgoals": [
-      "Write the supremum criterion",
-      "Find the pointwise limit",
-      "Compute the supremum of the error"
+      "Escrever o critério do supremo",
+      "Encontrar o limite pontual",
+      "Calcular o supremo do erro"
     ]
   },
   {
-    "label": "Series of functions",
-    "section": "Series of functions",
+    "label": "Séries de funções",
+    "section": "Séries de funções",
     "subgoals": [
-      "Form the partial sums",
-      "Apply the Weierstrass M-test",
-      "Decide uniformity from the bound"
+      "Formar as somas parciais",
+      "Aplicar o teste M de Weierstrass",
+      "Decidir a uniformidade a partir da cota"
     ]
   },
   {
-    "label": "The supremum test",
-    "section": "The supremum test",
+    "label": "O teste do supremo",
+    "section": "O teste do supremo",
     "subgoals": [
-      "Bound the remainder",
-      "Remove the dependence on x",
-      "Compare the bound with zero"
+      "Limitar o resto",
+      "Remover a dependência em x",
+      "Comparar a cota com zero"
     ]
   }
 ]

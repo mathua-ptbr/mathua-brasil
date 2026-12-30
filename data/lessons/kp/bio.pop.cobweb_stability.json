@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cobweb construction and diagonal step",
-    "section": "Cobweb construction and diagonal step",
+    "label": "Construção da teia de aranha e passo diagonal",
+    "section": "Construção da teia e passo pela diagonal",
     "subgoals": [
-      "Construct one cobweb step from x0 using the graph and diagonal",
-      "Interpret the sign of F(x0)-x0 as the direction of the next iterate",
-      "Identify fixed points as intersections of graph and diagonal"
+      "Construir um passo da teia de aranha a partir de x0 usando o gráfico e a diagonal",
+      "Interpretar o sinal de F(x0)-x0 como a direção da próxima iteração",
+      "Identificar pontos fixos como interseções do gráfico com a diagonal"
     ]
   },
   {
-    "label": "Multiplier criterion for local stability",
-    "section": "Multiplier criterion for local stability",
+    "label": "Critério do multiplicador para estabilidade local",
+    "section": "Critério do multiplicador para estabilidade local",
     "subgoals": [
-      "Derive the linearized error recursion epsilon_{t+1}=mu epsilon_t",
-      "Classify stability from the absolute value of the multiplier",
-      "Apply the criterion to the logistic map fixed point"
+      "Deduzir a recursão linearizada do erro epsilon_{t+1}=mu epsilon_t",
+      "Classificar a estabilidade a partir do valor absoluto do multiplicador",
+      "Aplicar o critério ao ponto fixo do mapa logístico"
     ]
   },
   {
-    "label": "Convergence and nonconvergent orbits",
-    "section": "Convergence and nonconvergent orbits",
+    "label": "Convergência e órbitas não convergentes",
+    "section": "Convergência e órbitas não convergentes",
     "subgoals": [
-      "Distinguish monotone from oscillatory convergence using the sign of the multiplier",
-      "Compute the deviation after n iterations from the multiplier power",
-      "Recognize when linearization fails at a neutral multiplier"
+      "Distinguir convergência monótona de oscilatória usando o sinal do multiplicador",
+      "Calcular o desvio após n iterações a partir da potência do multiplicador",
+      "Reconhecer quando a linearização falha em um multiplicador neutro"
     ]
   }
 ]

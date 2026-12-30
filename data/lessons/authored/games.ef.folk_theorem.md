@@ -1,43 +1,43 @@
-# Folk theorem for repeated games
+# Teorema popular para jogos repetidos
 
-The folk theorem characterizes which payoff vectors can be sustained as equilibria of repeated games when players are sufficiently patient. The feasible set is the convex hull of stage-game payoffs, and the individually rational set imposes each player's minmax lower bound. Patient players can support many cooperative outcomes using credible punishment threats.
+O teorema popular caracteriza quais vetores de pagamento podem ser sustentados como equilíbrios de jogos repetidos quando os jogadores são suficientemente pacientes. O conjunto viável é a envoltória convexa dos pagamentos do jogo-estágio, e o conjunto individualmente racional impõe a cota inferior de minmax de cada jogador. Jogadores pacientes podem sustentar muitos resultados cooperativos usando ameaças de punição críveis.
 
-## Feasible payoffs and convex combinations
+## Pagamentos viáveis e combinações convexas
 
-The set of feasible payoff vectors of a repeated game is the convex hull of the finite set of stage-game payoff profiles. A convex combination places weights $p$ and $1-p$ on two profiles with payoffs $A$ and $B$, yielding
+O conjunto de vetores de pagamento viáveis de um jogo repetido é a envoltória convexa do conjunto finito de perfis de pagamento do jogo-estágio. Uma combinação convexa atribui pesos $p$ e $1-p$ a dois perfis com pagamentos $A$ e $B$, resultando em
 $$V=pA+(1-p)B.$$
-For example weights 60 percent on 200 and 40 percent on 50 yield $0.6(200)+0.4(50)=140$. Public randomization or time averaging across periods realizes such convex combinations.
+Por exemplo, pesos de 60 por cento sobre 200 e 40 por cento sobre 50 resultam em $0,6(200)+0,4(50)=140$. A randomização pública ou a média temporal ao longo dos períodos realiza tais combinações convexas.
 
-## Long-run average payoffs and cycles
+## Pagamentos médios de longo prazo e ciclos
 
-A repeated game that cycles through stage payoffs $a,b,c$ with equal time shares has long-run average payoff $(a+b+c)/3$. For example cycling through 12, 18 and 24 gives average 18. The folk theorem says any feasible payoff strictly above all players' minmax values can be approximated or achieved when discount factors are close enough to one. Cycles are a simple way to realize points inside the convex hull without a mediator.
+Um jogo repetido que alterna entre os pagamentos de estágio $a,b,c$ com frações de tempo iguais tem pagamento médio de longo prazo $(a+b+c)/3$. Por exemplo, alternar entre 12, 18 e 24 dá média 18. O teorema popular diz que qualquer pagamento viável estritamente acima dos valores de minmax de todos os jogadores pode ser aproximado ou alcançado quando os fatores de desconto estão suficientemente próximos de um. Os ciclos são uma forma simples de realizar pontos no interior da envoltória convexa sem um mediador.
 
-## Individual rationality and minmax values
+## Racionalidade individual e valores de minmax
 
-Individual rationality requires each player's equilibrium payoff to be at least that player's minmax value, the lowest payoff opponents can hold the player to. In a zero-sum stage game with row payoffs $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, player 1's maximin lower bound is
+A racionalidade individual exige que o pagamento de equilíbrio de cada jogador seja pelo menos o valor de minmax desse jogador, o menor pagamento que os oponentes podem impor ao jogador. Em um jogo-estágio de soma zero com pagamentos das linhas $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, a cota inferior maximin do jogador 1 é
 $$\max\bigl(\min(a,b),\min(c,d)\bigr).$$
-For example with $\begin{pmatrix}7&3\\5&6\end{pmatrix}$ the row minima are 3 and 5, so the maximin value is 5. Payoffs below a player's minmax cannot be enforced because the player could deviate to guarantee more.
+Por exemplo, com $\begin{pmatrix}7&3\\5&6\end{pmatrix}$ os mínimos das linhas são 3 e 5, então o valor maximin é 5. Pagamentos abaixo do minmax de um jogador não podem ser impostos porque o jogador poderia desviar-se para garantir mais.
 
-## Definition
+## Definição
 
-Given a finite stage game $G$, a payoff vector $v\in\mathbb{R}^N$ is feasible if $v$ belongs to the convex hull of $\{u(a):a\in\prod_i S_i\}$. It is individually rational if $v_i\ge\underline{v}_i$ for every player $i$, where $\underline{v}_i$ is player $i$'s minmax value in $G$. A folk theorem states that under suitable conditions such as full monitoring and finiteness of actions, every feasible and strictly individually rational payoff vector can be supported by a subgame-perfect equilibrium of $G^\infty(\delta)$ for all $\delta$ sufficiently close to one.
+Dado um jogo-estágio finito $G$, um vetor de pagamento $v\in\mathbb{R}^N$ é viável se $v$ pertence à envoltória convexa de $\{u(a):a\in\prod_i S_i\}$. Ele é individualmente racional se $v_i\ge\underline{v}_i$ para todo jogador $i$, onde $\underline{v}_i$ é o valor de minmax do jogador $i$ em $G$. Um teorema popular afirma que, sob condições adequadas como monitoramento completo e finitude das ações, todo vetor de pagamento viável e estritamente individualmente racional pode ser sustentado por um equilíbrio perfeito em subjogos de $G^\infty(\delta)$ para todo $\delta$ suficientemente próximo de um.
 
-## Derivation
+## Dedução
 
-Feasibility follows from averaging stage profiles over time: if each profile is played a fraction of periods, the long-run average payoff is the corresponding convex combination. Individual rationality follows from a deviation: a player can always secure at least its minmax value in each period regardless of opponents' actions, so no equilibrium can give less. For sufficiency, construct trigger strategies that play a path realizing the target payoff and punish any deviation with a minmax profile for the deviator. As $\delta\to1$, the one-period deviation gain is finite while the discounted future punishment loss grows without bound in normalized value, so a finite $\delta$ threshold exists for each target.
+A viabilidade decorre da média dos perfis de estágio ao longo do tempo: se cada perfil é jogado em uma fração dos períodos, o pagamento médio de longo prazo é a combinação convexa correspondente. A racionalidade individual decorre de um desvio: um jogador pode sempre garantir pelo menos seu valor de minmax em cada período, independentemente das ações dos oponentes, então nenhum equilíbrio pode dar menos. Para a suficiência, construa estratégias de gatilho que jogam um caminho realizando o pagamento-alvo e punem qualquer desvio com um perfil de minmax para o desviante. Quando $\delta\to1$, o ganho de desvio de um período é finito enquanto a perda futura descontada pela punição cresce sem limite em valor normalizado, então existe um limiar finito de $\delta$ para cada alvo.
 
-## Worked example
+## Exemplo resolvido
 
-A repeated-stage game has three pure payoff profiles for player 1: 12, 18 and 24. A cycle using each profile for one third of the periods has long-run average $(12+18+24)/3=18$. If player 1's minmax value is 8, the average 18 is individually rational. However, a target payoff of 5 is below the minmax value, so player 1 could guarantee at least 8 and a target of 5 cannot be an equilibrium payoff. A weighted combination placing 75 percent on 24 and 25 percent on 12 gives 21, another feasible individually rational point.
+Um jogo-estágio repetido tem três perfis de pagamento puros para o jogador 1: 12, 18 e 24. Um ciclo usando cada perfil por um terço dos períodos tem média de longo prazo $(12+18+24)/3=18$. Se o valor de minmax do jogador 1 é 8, a média 18 é individualmente racional. No entanto, um pagamento-alvo de 5 está abaixo do valor de minmax, então o jogador 1 poderia garantir pelo menos 8 e um alvo de 5 não pode ser um pagamento de equilíbrio. Uma combinação ponderada atribuindo 75 por cento a 24 e 25 por cento a 12 dá 21, outro ponto viável individualmente racional.
 
-## Counterexample
+## Contraexemplo
 
-The folk theorem requires individual rationality. In a two-player game where player 1's minmax value is 10, a payoff vector $(8,8)$ might be feasible as a convex combination of stage payoffs, but player 1 can guarantee at least 10 by playing a maximin strategy. Therefore $(8,8)$ cannot be supported by any equilibrium, regardless of how patient the players are. Feasibility alone is not enough.
+O teorema popular exige racionalidade individual. Em um jogo de dois jogadores em que o valor de minmax do jogador 1 é 10, um vetor de pagamento $(8,8)$ pode ser viável como combinação convexa de pagamentos de estágio, mas o jogador 1 pode garantir pelo menos 10 jogando uma estratégia maximin. Portanto, $(8,8)$ não pode ser sustentado por nenhum equilíbrio, independentemente de quão pacientes sejam os jogadores. A viabilidade sozinha não é suficiente.
 
-### Common mistake
+### Erro comum
 
-Students sometimes use only stage-game pure payoffs and miss convex combinations, or ignore the minmax bound and claim every convex combination is enforceability. Check both convex-hull membership and individual rationality, and remember that patience suffices for strict versions of these conditions.
+Os estudantes às vezes usam apenas os pagamentos puros do jogo-estágio e deixam de considerar as combinações convexas, ou ignoram a cota de minmax e afirmam que toda combinação convexa é impositiva. Verifique tanto a pertinência à envoltória convexa quanto a racionalidade individual, e lembre-se de que a paciência é suficiente para as versões estritas dessas condições.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Trigger strategies and patience thresholds.
+Esta aula baseia-se em Estratégias de gatilho e limiares de paciência.

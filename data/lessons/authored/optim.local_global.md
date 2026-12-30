@@ -1,17 +1,17 @@
-# Local and global minima
+# Mínimos locais e globais
 
-A local minimum beats every nearby feasible point, while a global minimum beats every feasible point. The two coincide for convex problems, and they can differ sharply otherwise. Most algorithms can only certify local behaviour, so knowing which claim a method supports is part of reading its output.
+Um mínimo local supera todo ponto viável próximo, enquanto um mínimo global supera todo ponto viável. Os dois coincidem para problemas convexos e podem diferir acentuadamente caso contrário. A maioria dos algoritmos só consegue certificar comportamento local, então saber qual afirmação um método sustenta faz parte de interpretar sua saída.
 
-## Comparing values
+## Comparando valores
 
-To compare two candidates, evaluate the objective at each and order the numbers. This settles which is lower, but not which is global, because a third point may be lower still. Comparison is still the basic operation behind every branch and bound and every grid search, where a bound supplies the missing guarantee.
+Para comparar dois candidatos, calcule o valor da função objetivo em cada um e ordene os números. Isso decide qual é menor, mas não qual é global, pois um terceiro ponto pode ser ainda menor. A comparação continua sendo a operação básica por trás de todo branch and bound e de toda busca em grade, em que um limitante fornece a garantia que falta.
 
-## Identifying a global minimum
+## Identificando um mínimo global
 
-A global minimum is certified either by an argument that covers the whole feasible set or by an exhaustive bound. For a convex objective over a convex set, any stationary point is global. For a finite candidate set, the smallest evaluated value is global by exhaustion. Without one of those two structures, a computed point is a candidate and should be described as one.
+Um mínimo global é certificado ou por um argumento que cobre todo o conjunto viável, ou por um limitante exaustivo. Para uma função objetivo convexa sobre um conjunto convexo, qualquer ponto estacionário é global. Para um conjunto finito de candidatos, o menor valor calculado é global por exaustão. Sem uma dessas duas estruturas, um ponto calculado é um candidato e deve ser descrito como tal.
 
 ## Local versus global
 
-A point can be locally minimal and not globally minimal, and the standard picture is a landscape with two valleys of different depths. Local information, a gradient and a Hessian, cannot see the other valley. Methods that escape use restarts, random perturbations or a global bound, and each of those is a statement about how the search covers the space rather than about the local condition.
+Um ponto pode ser localmente mínimo e não ser globalmente mínimo, e a imagem padrão é uma paisagem com dois vales de profundidades diferentes. A informação local, um gradiente e uma hessiana, não consegue enxergar o outro vale. Métodos que escapam usam reinicializações, perturbações aleatórias ou um limitante global, e cada uma dessas escolhas é uma afirmação sobre como a busca cobre o espaço, e não sobre a condição local.
 
-The distinction decides what a result means. Reporting a local minimum as the minimum is a modelling claim that the objective has one valley, and that claim needs its own justification.
+A distinção decide o que um resultado significa. Relatar um mínimo local como o mínimo é uma afirmação de modelagem de que a função objetivo tem um único vale, e essa afirmação precisa de justificativa própria.

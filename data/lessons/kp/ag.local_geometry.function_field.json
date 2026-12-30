@@ -1,29 +1,29 @@
 [
   {
-    "label": "Function field and transcendence degree",
-    "section": "Definitions and hypotheses",
+    "label": "Corpo de funções e grau de transcendência",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define k(X) as the fraction field of the coordinate ring",
-      "Define transcendence degree of a field extension",
-      "State birational invariance of the function field"
+      "Definir k(X) como o corpo de frações do anel de coordenadas",
+      "Definir o grau de transcendência de uma extensão de corpos",
+      "Enunciar a invariância birracional do corpo de funções"
     ]
   },
   {
-    "label": "Dimension equals transcendence degree theorem",
-    "section": "Theorem and proof",
+    "label": "Teorema: dimensão é igual ao grau de transcendência",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Apply Noether normalization to prove dimension equals trdeg",
-      "Explain going-up and going-down for integral extensions",
-      "Show finite extensions of k(t) describe curves"
+      "Aplicar a normalização de Noether para provar que a dimensão é igual ao grau de transcendência",
+      "Explicar as propriedades going-up e going-down para extensões inteiras",
+      "Mostrar que extensões finitas de k(t) descrevem curvas"
     ]
   },
   {
-    "label": "Parabola field computation and cusp birationality",
-    "section": "Worked example and failure modes",
+    "label": "Cálculo do corpo de funções da parábola e birracionalidade da cúspide",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the function field of the parabola as k(x)",
-      "Verify that k(x) contains rational functions not in k[x]",
-      "Compare the cusp function field with k[t] and note non-isomorphism"
+      "Calcular o corpo de funções da parábola como k(x)",
+      "Verificar que k(x) contém funções racionais que não estão em k[x]",
+      "Comparar o corpo de funções da cúspide com k[t] e observar o não isomorfismo"
     ]
   }
 ]

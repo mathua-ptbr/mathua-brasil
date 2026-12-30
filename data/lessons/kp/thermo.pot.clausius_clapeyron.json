@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coexistence slope dP/dT from latent heat and volume jump",
-    "section": "Coexistence slope dP/dT from latent heat and volume jump",
+    "label": "Inclinação de coexistência dP/dT a partir do calor latente e do salto de volume",
+    "section": "Inclinação de coexistência dP/dT a partir do calor latente e do salto de volume",
     "subgoals": [
-      "Evaluate the exact Clapeyron slope dP/dT = L / (T Delta v) = Delta s / Delta v",
-      "Predict the sign of dP/dT for normal melting (Delta v > 0) versus anomalous ice melting (Delta v < 0)",
-      "Verify coherent SI units Pa/K from latent heat and molar or specific volume change"
+      "Calcular a inclinação exata de Clapeyron dP/dT = L / (T Delta v) = Delta s / Delta v",
+      "Prever o sinal de dP/dT para fusão normal (Delta v > 0) versus fusão anômala do gelo (Delta v < 0)",
+      "Verificar unidades SI coerentes Pa/K a partir do calor latente e da variação de volume molar ou específico"
     ]
   },
   {
-    "label": "Integrated vapor pressure curve for ideal vapor",
-    "section": "Integrated vapor pressure curve for ideal vapor",
+    "label": "Curva de pressão de vapor integrada para vapor ideal",
+    "section": "Curva integrada de pressão de vapor para vapor ideal",
     "subgoals": [
-      "Apply the Clausius-Clapeyron equation ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)",
-      "Calculate vapor pressure at a new temperature given one boiling point and latent heat",
-      "Determine molar enthalpy of vaporization from two measured (T, P) boiling points"
+      "Aplicar a equação de Clausius-Clapeyron ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)",
+      "Calcular a pressão de vapor em uma nova temperatura dado um ponto de ebulição e o calor latente",
+      "Determinar a entalpia molar de vaporização a partir de dois pontos de ebulição (T, P) medidos"
     ]
   },
   {
-    "label": "Pressure shift of melting and boiling points",
-    "section": "Pressure shift of melting and boiling points",
+    "label": "Deslocamento da pressão dos pontos de fusão e ebulição",
+    "section": "Deslocamento do ponto de fusão e de ebulição com a pressão",
     "subgoals": [
-      "Estimate small melting-point shifts Delta T approx (T Delta v / L) Delta P under high pressure",
-      "Calculate boiling-point shifts with altitude or pressure cookers",
-      "Check validity of the constant-L and negligible-liquid-volume approximations"
+      "Estimar pequenos deslocamentos do ponto de fusão Delta T aprox (T Delta v / L) Delta P sob alta pressão",
+      "Calcular deslocamentos do ponto de ebulição com altitude ou panelas de pressão",
+      "Verificar a validade das aproximações de L constante e de volume do líquido desprezível"
     ]
   }
 ]

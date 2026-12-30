@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three regions of a set",
-    "section": "The three regions of a set",
+    "label": "As três regiões de um conjunto",
+    "section": "As três regiões de um conjunto",
     "subgoals": [
-      "Find the largest open set inside A",
-      "Take the smallest closed set containing A",
-      "Collect the points every ball touches on both sides"
+      "Encontrar o maior conjunto aberto contido em A",
+      "Tomar o menor conjunto fechado que contém A",
+      "Reunir os pontos que toda bola toca em ambos os lados"
     ]
   },
   {
-    "label": "Worked: the boundary of a closed interval",
-    "section": "Worked: the boundary of a closed interval",
+    "label": "Resolvido: a fronteira de um intervalo fechado",
+    "section": "Resolvido: a fronteira de um intervalo fechado",
     "subgoals": [
-      "Test a ball around 0",
-      "Test a ball around 2",
-      "Count the two boundary points"
+      "Testar uma bola em torno de 0",
+      "Testar uma bola em torno de 2",
+      "Contar os dois pontos de fronteira"
     ]
   },
   {
-    "label": "Interior points versus limit points",
-    "section": "Interior points versus limit points",
+    "label": "Pontos interiores versus pontos de acumulação",
+    "section": "Pontos interiores versus pontos de acumulação",
     "subgoals": [
-      "Require a ball entirely inside A for interior",
-      "Allow the ball to leave A for a limit",
-      "Separate the isolated points"
+      "Exigir uma bola inteiramente contida em A para ser interior",
+      "Permitir que a bola saia de A para ser ponto de acumulação",
+      "Separar os pontos isolados"
     ]
   }
 ]

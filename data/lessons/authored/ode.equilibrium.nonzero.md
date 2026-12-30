@@ -1,19 +1,19 @@
-# Equilibrium points
+# Pontos de equilíbrio
 
-## Where the rate is zero
+## Onde a taxa é zero
 
-An equilibrium of an autonomous equation is a value where the rate of change is zero, so a solution starting there stays there. Finding them means solving the right-hand side for zero, not integrating anything.
+Um equilíbrio de uma equação autônoma é um valor em que a taxa de variação é zero, de modo que uma solução que parte dele permanece nele. Encontrá-los significa resolver o lado direito igual a zero, sem integrar nada.
 
-The equation's right-hand side depends only on the state, which is what makes this a question about values rather than about functions.
+O lado direito da equação depende apenas do estado, e é isso que faz desta uma questão sobre valores, e não sobre funções.
 
-## Reading the roots off the factors
+## Lendo as raízes a partir dos fatores
 
-When the right-hand side is given as a product of factors, each factor being zero gives an equilibrium. A logistic model written as a rate times the state times the remaining capacity therefore has one equilibrium at zero and one at the capacity.
+Quando o lado direito é dado como um produto de fatores, cada fator igual a zero fornece um equilíbrio. Um modelo logístico escrito como uma taxa vezes o estado vezes a capacidade restante tem, portanto, um equilíbrio em zero e outro na capacidade.
 
-Factored forms are the ones to prefer, because the equilibria can be read rather than solved for.
+As formas fatoradas são as preferíveis, porque os equilíbrios podem ser lidos em vez de calculados.
 
-## Which equilibrium is interesting
+## Qual equilíbrio é interessante
 
-Zero usually means extinction or absence, and the non-zero one is the state the system tends toward. Which is stable depends on the sign of the rate on either side, and that is a separate question from where the equilibria are.
+Zero geralmente significa extinção ou ausência, e o não nulo é o estado para o qual o sistema tende. Qual deles é estável depende do sinal da taxa de cada lado, e essa é uma questão separada de onde estão os equilíbrios.
 
-The non-zero equilibrium is usually the answer wanted, and it is the one that carries the model's meaning.
+O equilíbrio não nulo costuma ser a resposta desejada, e é ele que carrega o significado do modelo.

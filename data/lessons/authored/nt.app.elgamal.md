@@ -1,21 +1,21 @@
-# ElGamal encryption
+# Criptografia ElGamal
 
-ElGamal encryption randomises a Diffie-Hellman exchange. The sender creates a fresh ephemeral exponent, and the receiver's private key removes it.
+A criptografia ElGamal randomiza uma troca de Diffie-Hellman. O remetente cria um expoente efêmero novo, e a chave privada do destinatário o remove.
 
-## The public key
+## A chave pública
 
-The receiver publishes a prime, a generator and the generator raised to the private exponent. Recovering the exponent is the discrete logarithm problem.
+O destinatário publica um primo, um gerador e o gerador elevado ao expoente privado. Recuperar o expoente é o problema do logaritmo discreto.
 
-## The ciphertext
+## O texto cifrado
 
-The sender picks an ephemeral exponent k and sends the generator raised to k. The second component multiplies the message by the shared secret.
+O remetente escolhe um expoente efêmero k e envia o gerador elevado a k. O segundo componente multiplica a mensagem pelo segredo compartilhado.
 
-## Decryption
+## A descriptografia
 
-The receiver raises the first component to the private exponent. Dividing it out of the second component leaves the message.
+O destinatário eleva o primeiro componente ao expoente privado. Dividindo-o pelo segundo componente, resta a mensagem.
 
-To check your understanding, choose a generator, draw an ephemeral exponent and raise the first part.
+Para verificar seu entendimento, escolha um gerador, sorteie um expoente efêmero e eleve a primeira parte.
 
-ElGamal is Diffie-Hellman used as a lock: the ephemeral exponent makes each ciphertext different even for the same message.
+ElGamal é o Diffie-Hellman usado como um cadeado: o expoente efêmero torna cada texto cifrado diferente, mesmo para a mesma mensagem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

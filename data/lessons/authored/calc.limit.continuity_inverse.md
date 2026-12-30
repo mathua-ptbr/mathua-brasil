@@ -1,19 +1,19 @@
-# Continuity of inverse functions
+# Continuidade de funções inversas
 
-A continuous strictly monotone function has a continuous inverse on its range.
+Uma função contínua estritamente monótona tem inversa contínua em sua imagem.
 
-## Inverse functions
+## Funções inversas
 
-An inverse reverses the input and output. Its graph is the reflection of the original graph across the line y equals x. A point on the original graph gives a point on the inverse graph.
+Uma inversa troca a entrada e a saída. Seu gráfico é a reflexão do gráfico original em relação à reta y igual a x. Um ponto no gráfico original fornece um ponto no gráfico da inversa.
 
-## Continuity
+## Continuidade
 
-A continuous strictly monotone function has a continuous inverse. The monotonicity prevents jumps in the inverse. The inverse is evaluated on the range of the original function.
+Uma função contínua estritamente monótona tem inversa contínua. A monotonicidade impede saltos na inversa. A inversa é calculada na imagem da função original.
 
-## Monotonicity
+## Monotonicidade
 
-Strict monotonicity on an interval is the key hypothesis. A function that changes direction can fail to have an inverse. The inverse of a strictly increasing continuous function is also strictly increasing.
+A monotonicidade estrita em um intervalo é a hipótese fundamental. Uma função que muda de direção pode não ter inversa. A inversa de uma função contínua estritamente crescente também é estritamente crescente.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

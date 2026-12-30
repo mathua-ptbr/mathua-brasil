@@ -1,21 +1,21 @@
-# The circle method
+# O método do círculo
 
-The circle method converts a counting problem into an integral of an exponential sum over the unit circle. Near rational points the sum is large, and elsewhere it cancels.
+O método do círculo converte um problema de contagem em uma integral de uma soma exponencial sobre a circunferência unitária. Perto de pontos racionais a soma é grande, e nos demais pontos ela se cancela.
 
-## The integral
+## A integral
 
-A representation count is the integral of a product of exponential sums. The integrand is periodic, so the integral can be split into arcs.
+Uma contagem de representações é a integral de um produto de somas exponenciais. O integrando é periódico, então a integral pode ser dividida em arcos.
 
-## Major and minor arcs
+## Arcos maiores e menores
 
-Arcs near rationals with small denominators contribute the main term. The remaining minor arcs are bounded by cancellation estimates.
+Os arcos próximos de racionais com denominadores pequenos contribuem com o termo principal. Os arcos menores restantes são limitados por estimativas de cancelamento.
 
-## The singular series
+## A série singular
 
-The major-arc contribution factors into a product over primes. That product is the singular series, and it carries the arithmetic of the equation.
+A contribuição dos arcos maiores se fatora em um produto sobre os primos. Esse produto é a série singular, e ele carrega a aritmética da equação.
 
-To check your understanding, write the exponential sum, choose small denominators and factor over primes.
+Para verificar sua compreensão, escreva a soma exponencial, escolha denominadores pequenos e fatore sobre os primos.
 
-The circle method is Fourier analysis on the circle, and the split between major and minor arcs is where the arithmetic separates from the analysis.
+O método do círculo é análise de Fourier na circunferência, e a separação entre arcos maiores e menores é onde a aritmética se separa da análise.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

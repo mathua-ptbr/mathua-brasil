@@ -1,19 +1,19 @@
-# Weight decay as a constraint
+# Decaimento de peso como restrição
 
-Weight decay can be read as a penalty or as a projection. The two readings agree in the simplest case and diverge once the step is adaptive.
+O decaimento de peso pode ser lido como uma penalidade ou como uma projeção. As duas leituras coincidem no caso mais simples e divergem quando o passo é adaptativo.
 
-## The penalty view
+## A visão de penalidade
 
-Adding a squared norm to the objective produces a gradient term proportional to the parameters. The strength of the shrink then depends on how the optimiser scales that term.
+Adicionar uma norma ao quadrado ao objetivo produz um termo de gradiente proporcional aos parâmetros. A intensidade da contração depende então de como o otimizador escala esse termo.
 
-## The projection view
+## A visão de projeção
 
-Shrinking the parameters by a fixed factor at each step is a soft projection towards the origin. It is independent of the gradient and therefore of the adaptive denominator.
+Encolher os parâmetros por um fator fixo a cada passo é uma projeção suave em direção à origem. É independente do gradiente e, portanto, do denominador adaptativo.
 
-## Choosing the strength
+## Escolhendo a intensidade
 
-The decay rate sets the time scale on which a parameter without gradient signal returns to zero. It should be slow compared with learning and fast compared with the run length.
+A taxa de decaimento define a escala de tempo na qual um parâmetro sem sinal de gradiente retorna a zero. Ela deve ser lenta em comparação com o aprendizado e rápida em comparação com a duração da execução.
 
-To check your understanding, add a squared norm, shrink by a factor and set a time scale.
+Para verificar seu entendimento, adicione uma norma ao quadrado, encolha por um fator e defina uma escala de tempo.
 
-Separating the two views makes it clear why decoupled decay is preferred with adaptive methods and why the same coefficient behaves differently under plain gradient descent.
+Separar as duas visões deixa claro por que o decaimento desacoplado é preferido com métodos adaptativos e por que o mesmo coeficiente se comporta de maneira diferente sob descida do gradiente simples.

@@ -1,49 +1,49 @@
-# Screening menus and adverse selection
+# Menus de triagem e seleção adversa
 
-Adverse selection arises when one side of a market cannot observe quality and the composition of types responds to the terms offered. Screening menus give buyers or insurers a choice of contracts designed to separate types. In insurance and labor markets, self-selection constraints ensure high-risk or high-ability types choose the contract intended for them rather than mimicking another type.
+A seleção adversa surge quando um lado do mercado não consegue observar a qualidade e a composição dos tipos responde aos termos oferecidos. Os menus de triagem oferecem aos compradores ou seguradoras uma escolha de contratos projetados para separar os tipos. Em mercados de seguros e de trabalho, as restrições de autosseleção garantem que os tipos de alto risco ou de alta habilidade escolham o contrato destinado a eles em vez de imitar outro tipo.
 
-## Expected quality under adverse selection
+## Qualidade esperada sob seleção adversa
 
-Suppose a fraction $p$ percent of units are high quality with value $v_H$ and the remaining units are low quality with value $v_L$. A risk-neutral buyer values a random unit at
+Suponha que uma fração $p$ por cento das unidades seja de alta qualidade com valor $v_H$ e as unidades restantes sejam de baixa qualidade com valor $v_L$. Um comprador neutro ao risco avalia uma unidade aleatória em
 $$E[v]=\frac{p}{100}v_H+\left(1-\frac{p}{100}\right)v_L.$$
-For example with $p=30$, $v_H=200$ and $v_L=80$, the expected value is $0.3(200)+0.7(80)=116$. If sellers withdraw high-quality units when the market price is below 200, the average quality falls, illustrating the lemons feedback loop.
+Por exemplo, com $p=30$, $v_H=200$ e $v_L=80$, o valor esperado é $0,3(200)+0,7(80)=116$. Se os vendedores retirarem as unidades de alta qualidade quando o preço de mercado estiver abaixo de 200, a qualidade média cai, ilustrando o ciclo de retroalimentação dos limões.
 
-## Screening menus and self-selection
+## Menus de triagem e autosseleção
 
-A screening menu offers bundles with prices and quantities or deductibles designed so each type selects its intended bundle. A buyer who values a bundle at $v$ and pays price $p$ receives surplus
+Um menu de triagem oferece pacotes com preços e quantidades ou franquias projetados de modo que cada tipo selecione o pacote a ele destinado. Um comprador que avalia um pacote em $v$ e paga o preço $p$ recebe excedente
 $$u=v-p.$$
-For example if a high type values a full-coverage bundle at 220 and pays 170, its surplus is 50. Incentive compatibility requires that the high type prefers the high bundle to the low bundle and the low type prefers the low bundle to the high bundle, which is achieved by adjusting deductibles or coverage levels and prices.
+Por exemplo, se um tipo alto avalia um pacote de cobertura total em 220 e paga 170, seu excedente é 50. A compatibilidade de incentivos exige que o tipo alto prefira o pacote alto ao pacote baixo e que o tipo baixo prefira o pacote baixo ao pacote alto, o que é obtido ajustando-se franquias ou níveis de cobertura e preços.
 
-## Minimum high-quality fraction for a target value
+## Fração mínima de alta qualidade para um valor-alvo
 
-If the buyer requires expected value at least $T$, the minimum percentage $p$ of high-quality units solves
+Se o comprador exige valor esperado de pelo menos $T$, a porcentagem mínima $p$ de unidades de alta qualidade resolve
 $$\frac{p}{100}v_H+\left(1-\frac{p}{100}\right)v_L\ge T,$$
-so
+logo
 $$p_{\min}=\frac{100(T-v_L)}{v_H-v_L}$$
-rounded up to an integer percentage. For example with $v_H=180$, $v_L=60$ and $T=120$, the threshold is $100(60)/120=50$ percent. At least half the units must be high quality for the buyer's expected value to reach 120. If the market has only 30 percent high-quality units, trade breaks down at that target.
+arredondada para cima até uma porcentagem inteira. Por exemplo, com $v_H=180$, $v_L=60$ e $T=120$, o limiar é $100(60)/120=50$ por cento. Pelo menos metade das unidades deve ser de alta qualidade para que o valor esperado do comprador atinja 120. Se o mercado tiver apenas 30 por cento de unidades de alta qualidade, a negociação se desfaz nesse alvo.
 
-## Definition
+## Definição
 
-In a screening problem with two types $\theta\in\{H,L\}$ and values $v_H\ge v_L$, a menu is a set of contracts $\{(q_k,t_k)\}$ specifying a quantity or coverage $q_k$ and a transfer $t_k$. Type $\theta$ has utility $v_\theta(q)-t$. A menu is incentive compatible if each type prefers its assigned contract to every other contract, and individually rational if each type receives at least its outside option. Adverse selection refers to the dependence of the type distribution among traders on the contract terms offered.
+Em um problema de triagem com dois tipos $\theta\in\{H,L\}$ e valores $v_H\ge v_L$, um menu é um conjunto de contratos $\{(q_k,t_k)\}$ que especifica uma quantidade ou cobertura $q_k$ e uma transferência $t_k$. O tipo $\theta$ tem utilidade $v_\theta(q)-t$. Um menu é compatível com incentivos se cada tipo prefere o contrato a ele atribuído a qualquer outro contrato, e individualmente racional se cada tipo recebe pelo menos sua opção externa. A seleção adversa refere-se à dependência da distribuição de tipos entre os negociantes em relação aos termos contratuais oferecidos.
 
-## Derivation
+## Dedução
 
-For a linear two-type pool with high fraction $p/100$, expected buyer value is the weighted average of type values. Setting that average equal to a target $T$ and solving for $p$ gives the minimum fraction. For screening with two contracts, write the high type's and low type's incentive constraints:
+Para um pool linear de dois tipos com fração alta $p/100$, o valor esperado do comprador é a média ponderada dos valores dos tipos. Igualando essa média a um alvo $T$ e resolvendo para $p$, obtém-se a fração mínima. Para a triagem com dois contratos, escreva as restrições de incentivo do tipo alto e do tipo baixo:
 $$v_H(q_H)-t_H\ge v_H(q_L)-t_L,\qquad v_L(q_L)-t_L\ge v_L(q_H)-t_H.$$
-Adding them yields $(v_H-v_L)(q_H-q_L)\ge0$, so any separating menu must give the high type at least as much quantity as the low type. The optimal menu then sets the high type's quantity at its first-best level and lowers the low type's quantity to reduce the information rent needed to keep the high type from mimicking.
+Somando-as, obtém-se $(v_H-v_L)(q_H-q_L)\ge0$, de modo que qualquer menu separador deve dar ao tipo alto pelo menos tanta quantidade quanto ao tipo baixo. O menu ótimo então fixa a quantidade do tipo alto em seu nível de primeira melhor e reduz a quantidade do tipo baixo para diminuir a renda informacional necessária para impedir que o tipo alto imite o baixo.
 
-## Worked example
+## Exemplo resolvido
 
-An insurer faces applicants with claims cost 500 with probability 40 percent and 100 with probability 60 percent. Expected cost per applicant is $0.4(500)+0.6(100)=260$. If the insurer charges a single premium equal to 260, high-risk applicants cost exactly 500 and low-risk cost 100; low-risk applicants subsidize high-risk ones. A screening menu can offer a high-deductible policy at a lower premium that low-risk types select and a full-coverage policy at a higher premium that high-risk types select, reducing cross-subsidy while maintaining incentive compatibility.
+Uma seguradora enfrenta candidatos com custo de sinistro 500 com probabilidade de 40 por cento e 100 com probabilidade de 60 por cento. O custo esperado por candidato é $0,4(500)+0,6(100)=260$. Se a seguradora cobrar um prêmio único igual a 260, os candidatos de alto risco custam exatamente 500 e os de baixo risco custam 100; os candidatos de baixo risco subsidiam os de alto risco. Um menu de triagem pode oferecer uma apólice com franquia alta a um prêmio menor, que os tipos de baixo risco selecionam, e uma apólice de cobertura total a um prêmio maior, que os tipos de alto risco selecionam, reduzindo o subsídio cruzado enquanto mantém a compatibilidade de incentivos.
 
-## Counterexample
+## Contraexemplo
 
-A single price equal to population average cost can unravel. Suppose high-quality sellers require at least 180 and low-quality sellers require at least 60, while high and low qualities are initially equally likely so buyers are willing to pay the average value 120. If the price is 120, high-quality sellers exit because $120<180$, leaving only low-quality units worth 60. Buyers then will not pay 120, so the market collapses to the low-quality price or disappears entirely.
+Um preço único igual ao custo médio da população pode desmoronar. Suponha que os vendedores de alta qualidade exijam pelo menos 180 e os de baixa qualidade exijam pelo menos 60, enquanto as qualidades alta e baixa sejam inicialmente igualmente prováveis, de modo que os compradores estejam dispostos a pagar o valor médio 120. Se o preço for 120, os vendedores de alta qualidade saem porque $120<180$, deixando apenas unidades de baixa qualidade no valor de 60. Os compradores então não pagarão 120, de modo que o mercado colapsa para o preço de baixa qualidade ou desaparece completamente.
 
-### Common mistake
+### Erro comum
 
-Students often compute the buyer's expected value using the high-type fraction but forget to check whether the high type wants to sell at the resulting price, or they ignore the information rent when designing a menu. Screening requires both Bayesian value averaging and incentive compatibility for each type.
+Os estudantes frequentemente calculam o valor esperado do comprador usando a fração do tipo alto, mas esquecem de verificar se o tipo alto quer vender ao preço resultante, ou ignoram a renda informacional ao projetar um menu. A triagem exige tanto a média bayesiana de valores quanto a compatibilidade de incentivos para cada tipo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Bayesian Nash equilibrium. It provides the foundation for Moral hazard and hidden-action contracts.
+Esta aula se baseia no equilíbrio de Nash bayesiano. Ela fornece a base para Risco moral e contratos de ação oculta.

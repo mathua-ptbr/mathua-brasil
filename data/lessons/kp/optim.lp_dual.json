@@ -1,49 +1,49 @@
 [
   {
-    "label": "Write the dual",
-    "section": "Writing the dual",
+    "label": "Escrever o dual",
+    "section": "Escrevendo o dual",
     "subgoals": [
-      "transpose the constraint matrix",
-      "swap objective and right-hand side",
-      "match signs to primal variable domains"
+      "transpor a matriz de restrições",
+      "trocar objetivo e lado direito",
+      "ajustar os sinais aos domínios das variáveis do primal"
     ],
     "visual": {
       "type": "optim.path",
-      "title": "The dual reads the same optimum",
-      "caption": "The dual value is b times the multipliers. With b = (4, 5) and multipliers (1/3, 4/3), the dual value is 8, exactly the primal optimum, so the gap is zero.",
+      "title": "O dual lê o mesmo ótimo",
+      "caption": "O valor do dual é b vezes os multiplicadores. Com b = (4, 5) e multiplicadores (1/3, 4/3), o valor do dual é 8, exatamente o ótimo do primal, então a folga é zero.",
       "params": {
         "mode": "feasible",
         "candidateX": 2,
         "candidateY": 1
       },
       "predict": {
-        "question": "What is the dual objective value at the optimum?",
+        "question": "Qual é o valor da função objetivo do dual no ótimo?",
         "options": [
           "5",
           "12",
           "8"
         ],
         "answer": 2,
-        "explain": "4 times 1/3 plus 5 times 4/3 equals 8. The dual value matches the primal optimum, so strong duality holds and the gap is zero."
+        "explain": "4 vezes 1/3 mais 5 vezes 4/3 é igual a 8. O valor do dual coincide com o ótimo do primal, então vale a dualidade forte e a folga é zero."
       }
     }
   },
   {
-    "label": "Read a dual variable",
-    "section": "Reading a dual variable",
+    "label": "Interpretar uma variável dual",
+    "section": "Lendo uma variável dual",
     "subgoals": [
-      "associate it with a primal constraint",
-      "interpret it as sensitivity",
-      "state the range where it applies"
+      "associá-la a uma restrição do primal",
+      "interpretá-la como sensibilidade",
+      "indicar o intervalo em que ela se aplica"
     ]
   },
   {
-    "label": "Compare dimensions",
-    "section": "Comparing dimensions",
+    "label": "Comparar dimensões",
+    "section": "Comparando dimensões",
     "subgoals": [
-      "count primal constraints and dual variables",
-      "count primal variables and dual constraints",
-      "check the transpose relation"
+      "contar as restrições do primal e as variáveis do dual",
+      "contar as variáveis do primal e as restrições do dual",
+      "verificar a relação de transposição"
     ]
   }
 ]

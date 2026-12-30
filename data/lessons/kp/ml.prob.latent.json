@@ -1,29 +1,29 @@
 [
   {
-    "label": "The marginal likelihood",
-    "section": "The marginal likelihood",
+    "label": "A verossimilhança marginal",
+    "section": "A verossimilhança marginal",
     "subgoals": [
-      "Write the integral",
-      "Check tractability",
-      "Interpret the marginal"
+      "Escrever a integral",
+      "Verificar a tratabilidade",
+      "Interpretar a marginal"
     ]
   },
   {
-    "label": "Parameter counting",
-    "section": "Parameter counting",
+    "label": "Contagem de parâmetros",
+    "section": "Contagem de parâmetros",
     "subgoals": [
-      "Count the parameters",
-      "Compare with a supervised model",
-      "Relate capacity to data"
+      "Contar os parâmetros",
+      "Comparar com um modelo supervisionado",
+      "Relacionar a capacidade aos dados"
     ]
   },
   {
-    "label": "Inference",
-    "section": "Inference",
+    "label": "Inferência",
+    "section": "Inferência",
     "subgoals": [
-      "Run an E step",
-      "Run an M step",
-      "Choose variational inference"
+      "Executar um passo E",
+      "Executar um passo M",
+      "Escolher a inferência variacional"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Value function",
-    "section": "The value function",
+    "label": "Função valor",
+    "section": "A função valor",
     "subgoals": [
-      "Record the remaining cost",
-      "Cover every state and time",
-      "Read the costate as its gradient"
+      "Registrar o custo restante",
+      "Cobrir todos os estados e instantes",
+      "Ler a costata como seu gradiente"
     ]
   },
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Differentiate in time",
-      "Minimise the Hamiltonian",
-      "Impose the terminal condition"
+      "Derivar em relação ao tempo",
+      "Minimizar a hamiltoniana",
+      "Impor a condição terminal"
     ]
   },
   {
-    "label": "Why it is hard",
-    "section": "Why it is hard",
+    "label": "Por que é difícil",
+    "section": "Por que é difícil",
     "subgoals": [
-      "Face state-space growth",
-      "Need a grid or approximation",
-      "Compare with direct methods"
+      "Enfrentar o crescimento do espaço de estados",
+      "Precisar de uma grade ou aproximação",
+      "Comparar com métodos diretos"
     ]
   }
 ]

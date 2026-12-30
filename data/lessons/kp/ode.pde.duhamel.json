@@ -1,29 +1,29 @@
 [
   {
-    "label": "Identify the impulse response",
-    "section": "Identify the impulse response",
+    "label": "Identificar a resposta ao impulso",
+    "section": "Identifique a resposta ao impulso",
     "subgoals": [
-      "State the governing relation for duhamel's principle",
-      "Identify the quantities in the identify the impulse response step",
-      "Carry out the identify the impulse response computation"
+      "Enunciar a relação que rege o princípio de Duhamel",
+      "Identificar as grandezas na etapa de identificar a resposta ao impulso",
+      "Executar o cálculo de identificar a resposta ao impulso"
     ]
   },
   {
-    "label": "Write the convolution",
-    "section": "Write the convolution",
+    "label": "Escrever a convolução",
+    "section": "Escreva a convolução",
     "subgoals": [
-      "State the governing relation for duhamel's principle",
-      "Identify the quantities in the write the convolution step",
-      "Carry out the write the convolution computation"
+      "Enunciar a relação que rege o princípio de Duhamel",
+      "Identificar as grandezas na etapa de escrever a convolução",
+      "Executar o cálculo de escrever a convolução"
     ]
   },
   {
-    "label": "Evaluate the response",
-    "section": "Evaluate the response",
+    "label": "Calcular a resposta",
+    "section": "Calcule a resposta",
     "subgoals": [
-      "State the governing relation for duhamel's principle",
-      "Identify the quantities in the evaluate the response step",
-      "Carry out the evaluate the response computation"
+      "Enunciar a relação que rege o princípio de Duhamel",
+      "Identificar as grandezas na etapa de calcular a resposta",
+      "Executar o cálculo de calcular a resposta"
     ]
   }
 ]

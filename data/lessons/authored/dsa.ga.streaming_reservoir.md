@@ -1,45 +1,45 @@
-# Streaming algorithms: reservoir and Misra-Gries
+# Algoritmos de streaming: reservoir e Misra-Gries
 
-Reservoir sampling draws a uniform k-item sample in one pass with O(k) memory, and Misra-Gries tracks deterministic heavy hitters in O(1/epsilon) counters. This lesson develops Streaming algorithms: reservoir and Misra-Gries by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+A amostragem por reservatório (reservoir sampling) extrai uma amostra uniforme de k itens em uma única passagem com memória O(k), e o Misra-Gries rastreia heavy hitters determinísticos em O(1/epsilon) contadores. Esta aula desenvolve Algoritmos de streaming: reservoir e Misra-Gries fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Streaming algorithms: reservoir and Misra-Gries: definitions and notation
+## Algoritmos de streaming: reservoir e Misra-Gries: definições e notação
 
-Reservoir sampling draws a uniform k-item sample in one pass with O(k) memory, and Misra-Gries tracks deterministic heavy hitters in O(1/epsilon) counters. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+A amostragem por reservatório (reservoir sampling) extrai uma amostra uniforme de k itens em uma única passagem com memória O(k), e o Misra-Gries rastreia heavy hitters determinísticos em O(1/epsilon) contadores. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Streaming algorithms: reservoir and Misra-Gries: core result
+## Algoritmos de streaming: reservoir e Misra-Gries: resultado central
 
-The central claim for Streaming algorithms: reservoir and Misra-Gries is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Reservoir sampling draws a uniform k-item sample in one pass with O(k) memory, and Misra-Gries tracks deterministic heavy hitters in O(1/epsilon) counters. The derivation below records the structural reason this works.
+A afirmação central para Algoritmos de streaming: reservoir e Misra-Gries é verificada desdobrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. A amostragem por reservatório (reservoir sampling) extrai uma amostra uniforme de k itens em uma única passagem com memória O(k), e o Misra-Gries rastreia heavy hitters determinísticos em O(1/epsilon) contadores. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Streaming algorithms: reservoir and Misra-Gries: worked patterns
+## Algoritmos de streaming: reservoir e Misra-Gries: padrões resolvidos
 
-Practice for Streaming algorithms: reservoir and Misra-Gries varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para Algoritmos de streaming: reservoir e Misra-Gries varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Streaming algorithms: reservoir and Misra-Gries: Reservoir sampling draws a uniform k-item sample in one pass with O(k) memory, and Misra-Gries tracks deterministic heavy hitters in O(1/epsilon) counters.
+Algoritmos de streaming: reservoir e Misra-Gries: A amostragem por reservatório (reservoir sampling) extrai uma amostra uniforme de k itens em uma única passagem com memória O(k), e o Misra-Gries rastreia heavy hitters determinísticos em O(1/epsilon) contadores.
 
-## Theorem
+## Teorema
 
-Under the definitions of Streaming algorithms: reservoir and Misra-Gries, every finite instance satisfies the characterization summarized here: Reservoir sampling draws a uniform k-item sample in one pass with O(k) memory, and Misra-Gries tracks deterministic heavy hitters in O(1/epsilon) counters.
+Sob as definições de Algoritmos de streaming: reservoir e Misra-Gries, toda instância finita satisfaz a caracterização aqui resumida: A amostragem por reservatório (reservoir sampling) extrai uma amostra uniforme de k itens em uma única passagem com memória O(k), e o Misra-Gries rastreia heavy hitters determinísticos em O(1/epsilon) contadores.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desdobre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite set in Streaming algorithms: reservoir and Misra-Gries has 14 labeled elements. How many subsets of size 3 does it contain?
+Um conjunto finito em Algoritmos de streaming: reservoir e Misra-Gries tem 14 elementos rotulados. Quantos subconjuntos de tamanho 3 ele contém?
 
-The answer is **364**. Choosing 3 elements from 14 gives the binomial coefficient 14 choose 3, which is 364.
+A resposta é **364**. Escolher 3 elementos entre 14 dá o coeficiente binomial 14 escolhe 3, que é 364.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Streaming algorithms: reservoir and Misra-Gries drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Algoritmos de streaming: reservoir e Misra-Gries remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Streaming algorithms: reservoir and Misra-Gries is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Algoritmos de streaming: reservoir e Misra-Gries é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Count-Min sketch for heavy hitters.
+Esta aula se baseia no esboço Count-Min para heavy hitters.

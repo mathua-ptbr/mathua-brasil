@@ -1,41 +1,41 @@
-# Groupoids
+# Groupoides
 
-A groupoid is a category in which every morphism is invertible, so its morphisms behave like symmetries between objects. Disjoint unions of groups, spaces with fundamental groupoids and equivalences all provide examples. This lesson defines groupoids, counts inverse pairs in finite groupoids and relates connected groupoids to automorphism groups.
+Um grupoide é uma categoria na qual todo morfismo é invertível, de modo que seus morfismos se comportam como simetrias entre objetos. Uniões disjuntas de grupos, espaços com grupoides fundamentais e equivalências fornecem exemplos. Esta lição define grupoides, conta pares inversos em grupoides finitos e relaciona grupoides conexos a grupos de automorfismos.
 
-## Definition and notation
+## Definição e notação
 
-A **groupoid** is a category $\mathcal{G}$ in which every morphism $f:x\to y$ has an inverse $f^{-1}:y\to x$ satisfying $f^{-1}\circ f=1_x$ and $f\circ f^{-1}=1_y$. Isomorphism classes of objects are the connected components of the groupoid. A groupoid with one object is a group. A connected groupoid with object $x$ is equivalent to the one-object groupoid with morphisms $\operatorname{Aut}(x)$.
+Um **grupoide** é uma categoria $\mathcal{G}$ na qual todo morfismo $f:x\to y$ tem um inverso $f^{-1}:y\to x$ satisfazendo $f^{-1}\circ f=1_x$ e $f\circ f^{-1}=1_y$. As classes de isomorfismo de objetos são as componentes conexas do grupoide. Um grupoide com um único objeto é um grupo. Um grupoide conexo com objeto $x$ é equivalente ao grupoide de um único objeto com morfismos $\operatorname{Aut}(x)$.
 
-## Groupoids and invertibility
+## Grupoides e invertibilidade
 
-Every morphism in a groupoid is an isomorphism. A disjoint union of $n$ copies of the one-object groupoid with $k$ morphisms forming a cyclic group of order $k$ has $nk$ morphisms in total. The subgroup of morphisms from an object to itself is a group and a groupoid with no morphisms between distinct objects is simply a disjoint collection of groups.
+Todo morfismo em um grupoide é um isomorfismo. Uma união disjunta de $n$ cópias do grupoide de um único objeto com $k$ morfismos formando um grupo cíclico de ordem $k$ tem $nk$ morfismos no total. O subgrupo de morfismos de um objeto para si mesmo é um grupo, e um grupoide sem morfismos entre objetos distintos é simplesmente uma coleção disjunta de grupos.
 
-## Inverse pairs in finite groupoids
+## Pares inversos em grupoides finitos
 
-Inversion is an involution on the morphisms of a groupoid, pairing each morphism with its inverse. In a cyclic group of order $k$, the self-inverse elements are solutions of $g^2=1$: there is one such element when $k$ is odd and two when $k$ is even. The number of unordered inverse pairs is therefore $(k+1)/2$ for odd $k$ and $(k+2)/2$ for even $k$ per copy of the groupoid.
+A inversão é uma involução sobre os morfismos de um grupoide, emparelhando cada morfismo com seu inverso. Em um grupo cíclico de ordem $k$, os elementos auto-inversos são soluções de $g^2=1$: há um tal elemento quando $k$ é ímpar e dois quando $k$ é par. O número de pares inversos não ordenados é, portanto, $(k+1)/2$ para $k$ ímpar e $(k+2)/2$ para $k$ par por cópia do grupoide.
 
-## Connected groupoids and automorphism groups
+## Grupoides conexos e grupos de automorfismos
 
-In a connected groupoid, for any objects $x$ and $y$ the set of isomorphisms $x\to y$ is a torsor for the automorphism group at $y$: fixing one isomorphism $h:x\to y$, every other is of the form $\alpha\circ h$ with $\alpha\in\operatorname{Aut}(y)$. If every object has $k$ automorphisms and there are $n$ objects, each of the $n^2$ ordered pairs of objects has $k$ morphisms, so the groupoid has $n^2k$ morphisms.
+Em um grupoide conexo, para quaisquer objetos $x$ e $y$ o conjunto de isomorfismos $x\to y$ é um torsor para o grupo de automorfismos em $y$: fixando um isomorfismo $h:x\to y$, todo outro é da forma $\alpha\circ h$ com $\alpha\in\operatorname{Aut}(y)$. Se todo objeto tem $k$ automorfismos e há $n$ objetos, cada um dos $n^2$ pares ordenados de objetos tem $k$ morfismos, de modo que o grupoide tem $n^2k$ morfismos.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** A connected groupoid is equivalent to the group $\operatorname{Aut}(x)$ viewed as a one-object category and a groupoid is equivalent to a disjoint union of groups indexed by its connected components.
+**Proposição.** Um grupoide conexo é equivalente ao grupo $\operatorname{Aut}(x)$ visto como categoria de um único objeto, e um grupoide é equivalente a uma união disjunta de grupos indexada por suas componentes conexas.
 
-- Proof. Choose an object $x$. Sending $x$ to the one-object groupoid on $\operatorname{Aut}(x)$ and every other object $y$ to that same object defines a functor if for each $y$ one chooses an isomorphism $y\to x$ and uses the induced conjugation on hom-sets. This functor is fully faithful because hom-sets are nonempty torsors and is essentially surjective because every object is isomorphic to $x$. Applying the construction componenentwise gives an equivalence with the disjoint union of the automorphism groups.
+- Prova. Escolha um objeto $x$. Enviar $x$ ao grupoide de um único objeto sobre $\operatorname{Aut}(x)$ e todo outro objeto $y$ a esse mesmo objeto define um funtor se, para cada $y$, escolhe-se um isomorfismo $y\to x$ e usa-se a conjugação induzida nos conjuntos de homomorfismos. Esse funtor é plenamente fiel porque os conjuntos de homomorfismos são torsores não vazios e é essencialmente sobrejetor porque todo objeto é isomorfo a $x$. Aplicando a construção componente a componente, obtém-se uma equivalência com a união disjunta dos grupos de automorfismos.
 
-## Worked example
+## Exemplo resolvido
 
-Take a connected groupoid with 4 objects and 3 automorphisms at each object. Each of the 16 ordered pairs of objects has 3 morphisms, so there are $16\cdot3=48$ morphisms. A disjoint union of 5 copies of a cyclic group of order 7 has $5\cdot7=35$ morphisms and $5\cdot4=20$ unordered inverse pairs, because 7 is odd and each copy has $(7+1)/2=4$ pairs.
+Tome um grupoide conexo com 4 objetos e 3 automorfismos em cada objeto. Cada um dos 16 pares ordenados de objetos tem 3 morfismos, de modo que há $16\cdot3=48$ morfismos. Uma união disjunta de 5 cópias de um grupo cíclico de ordem 7 tem $5\cdot7=35$ morfismos e $5\cdot4=20$ pares inversos não ordenados, porque 7 é ímpar e cada cópia tem $(7+1)/2=4$ pares.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A category in which some morphism fails to be invertible is not a groupoid. The category of finite sets has the map from a two-element set to a one-element set collapsing both points; it cannot have an inverse because an inverse would have to distinguish the two points. Thus $\mathbf{Set}$ is far from being a groupoid.
+Uma categoria na qual algum morfismo deixa de ser invertível não é um grupoide. A categoria dos conjuntos finitos tem a aplicação de um conjunto de dois elementos para um conjunto de um elemento que colapsa ambos os pontos; ela não pode ter inverso, pois um inverso teria de distinguir os dois pontos. Assim, $\mathbf{Set}$ está longe de ser um grupoide.
 
-### Common mistake
+### Erro comum
 
-A common error is to assume that every object of a groupoid must have the same number of automorphisms. In a disconnected groupoid, one component can be a trivial group of order 1 and another a cyclic group of order 5. Only inside a single connected component are all automorphism groups isomorphic via conjugation along connecting isomorphisms.
+Um erro comum é supor que todo objeto de um grupoide deve ter o mesmo número de automorfismos. Em um grupoide desconexo, uma componente pode ser um grupo trivial de ordem 1 e outra um grupo cíclico de ordem 5. Somente dentro de uma única componente conexa todos os grupos de automorfismos são isomorfos por conjugação ao longo dos isomorfismos de conexão.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on isomorphisms and groups. It leads to equivalences of categories, skeletons, classifying groupoids and the groupoid form of the Yoneda and Cayley embeddings.
+Esta lição se baseia em isomorfismos e grupos. Ela conduz a equivalências de categorias, esqueletos, grupoides classificantes e à forma grupoide dos mergulhos de Yoneda e Cayley.

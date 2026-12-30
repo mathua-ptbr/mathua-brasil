@@ -1,17 +1,17 @@
-# Sensitivity ranges
+# Faixas de sensibilidade
 
-A sensitivity range is the interval over which one data change leaves the optimal basis unchanged. Inside the range the shadow prices stay valid and the objective changes linearly. Outside it a different basis becomes optimal and the model must be re-solved.
+Uma faixa de sensibilidade é o intervalo ao longo do qual uma alteração nos dados deixa a base ótima inalterada. Dentro da faixa, os preços-sombra permanecem válidos e a função objetivo varia linearmente. Fora dela, uma base diferente se torna ótima e o modelo precisa ser resolvido novamente.
 
-## Finding an allowable range
+## Encontrando uma faixa admissível
 
-Vary one coefficient while holding the basis fixed and require every basic variable to remain non-negative. The inequalities on the right-hand side give the range. The same computation applies to an objective coefficient, where the reduced costs must stay non-negative. The range is therefore derived, not guessed.
+Varie um coeficiente mantendo a base fixa e exija que toda variável básica permaneça não negativa. As desigualdades do lado direito fornecem a faixa. O mesmo cálculo se aplica a um coeficiente da função objetivo, em que os custos reduzidos devem permanecer não negativos. A faixa é, portanto, deduzida, e não adivinhada.
 
-## Testing a coefficient change
+## Testando uma alteração de coeficiente
 
-Substitute the new coefficient and recompute the affected values. If the basis is unchanged, the shadow prices are unchanged and the new objective follows from the linear formula. If a basic variable would become negative, the change is outside the range and the test stops.
+Substitua o novo coeficiente e recalcule os valores afetados. Se a base permanecer inalterada, os preços-sombra não mudam e o novo valor da função objetivo decorre da fórmula linear. Se alguma variável básica se tornar negativa, a alteração está fora da faixa e o teste é encerrado.
 
-## Updating the objective
+## Atualizando a função objetivo
 
-Inside the range the objective changes by the price times the change. For an objective coefficient the change is the value of the corresponding variable times the coefficient change. Both formulas are exact for a linear program and require no re-solve.
+Dentro da faixa, a função objetivo varia pelo preço multiplicado pela alteração. Para um coeficiente da função objetivo, a variação é o valor da variável correspondente multiplicado pela alteração do coeficiente. Ambas as fórmulas são exatas para um problema de programação linear e não exigem nova resolução.
 
-Sensitivity ranges say how far a conclusion can be pushed. They are the difference between a number that is valid and a number that is valid nearby.
+As faixas de sensibilidade indicam até onde uma conclusão pode ser levada. Elas são a diferença entre um número que é válido e um número que é válido nas proximidades.

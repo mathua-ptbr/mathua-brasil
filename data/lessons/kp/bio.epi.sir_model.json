@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kermack-McKendrick SIR equations",
-    "section": "Kermack-McKendrick SIR equations",
+    "label": "Equações SIR de Kermack-McKendrick",
+    "section": "Equações SIR de Kermack-McKendrick",
     "subgoals": [
-      "Write the three SIR balance equations and verify conservation of N",
-      "Interpret beta S I / N as the incidence rate",
-      "Explain why R is determined by S and I"
+      "Escrever as três equações de balanço do modelo SIR e verificar a conservação de N",
+      "Interpretar beta S I / N como a taxa de incidência",
+      "Explicar por que R é determinado por S e I"
     ]
   },
   {
-    "label": "Incidence, recovery and infected balance",
-    "section": "Incidence, recovery and infected balance",
+    "label": "Incidência, recuperação e balanço dos infectados",
+    "section": "Incidência, recuperação e balanço dos infecciosos",
     "subgoals": [
-      "Compute incidence and recovery from beta, gamma, S, I and N",
-      "Sign dI/dt from the infected balance",
-      "Explain why an epidemic cannot start without initial infected individuals"
+      "Calcular a incidência e a recuperação a partir de beta, gama, S, I e N",
+      "Determinar o sinal de dI/dt a partir do balanço dos infectados",
+      "Explicar por que uma epidemia não pode começar sem indivíduos infectados iniciais"
     ]
   },
   {
-    "label": "Epidemic peak and threshold susceptibility",
-    "section": "Epidemic peak and threshold susceptibility",
+    "label": "Pico epidêmico e suscetibilidade limiar",
+    "section": "Pico epidêmico e suscetibilidade de limiar",
     "subgoals": [
-      "Set dI/dt=0 to obtain the susceptible fraction at the epidemic peak",
-      "Relate the peak condition to R0=beta/gamma",
-      "Explain why susceptibles remain at the end of an outbreak"
+      "Igualar dI/dt=0 para obter a fração de suscetíveis no pico epidêmico",
+      "Relacionar a condição de pico com R0=beta/gama",
+      "Explicar por que ainda restam suscetíveis ao final de um surto"
     ]
   }
 ]

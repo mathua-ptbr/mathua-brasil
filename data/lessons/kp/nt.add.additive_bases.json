@@ -1,29 +1,29 @@
 [
   {
-    "label": "The order",
-    "section": "The order",
+    "label": "A ordem",
+    "section": "A ordem",
     "subgoals": [
-      "Define the order",
-      "Check squares",
-      "Check integers"
+      "Definir a ordem",
+      "Verificar quadrados",
+      "Verificar inteiros"
     ]
   },
   {
-    "label": "Counting elements",
-    "section": "Counting elements",
+    "label": "Contagem de elementos",
+    "section": "Contagem de elementos",
     "subgoals": [
-      "Count sums",
-      "Bound the set",
-      "Take the h-th root"
+      "Contar as somas",
+      "Limitar o conjunto",
+      "Extrair a raiz h-ésima"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Name the cube order",
-      "Connect to Waring",
-      "Compare with order one"
+      "Nomear a ordem do cubo",
+      "Relacionar com Waring",
+      "Comparar com a ordem um"
     ]
   }
 ]

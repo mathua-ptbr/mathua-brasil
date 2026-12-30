@@ -1,21 +1,21 @@
-# Mordell equations
+# Equações de Mordell
 
-A Mordell equation writes y squared as x cubed plus a constant. It defines an elliptic curve, and its integer points are finite by Siegel's theorem.
+Uma equação de Mordell escreve y ao quadrado como x ao cubo mais uma constante. Ela define uma curva elíptica, e seus pontos inteiros são finitos pelo teorema de Siegel.
 
-## The curve
+## A curva
 
-The equation y squared equals x cubed plus k is an elliptic curve when the right side has distinct roots. The constant k controls the shape and the discriminant.
+A equação y ao quadrado igual a x ao cubo mais k é uma curva elíptica quando o lado direito tem raízes distintas. A constante k controla a forma e o discriminante.
 
-## The discriminant
+## O discriminante
 
-The discriminant of x cubed plus k is minus twenty-seven k squared. The discriminant of the elliptic curve multiplies that by minus sixteen.
+O discriminante de x ao cubo mais k é menos vinte e sete k ao quadrado. O discriminante da curva elíptica multiplica isso por menos dezesseis.
 
-## Integral points
+## Pontos inteiros
 
-Siegel proved that only finitely many integer points lie on such a curve. Finding them all still requires a separate computation for each k.
+Siegel provou que apenas finitos pontos inteiros estão sobre tal curva. Encontrar todos eles ainda exige um cálculo separado para cada k.
 
-To check your understanding, evaluate the right side, cube the constant and state finiteness.
+Para verificar seu entendimento, calcule o valor do lado direito, eleve a constante ao cubo e afirme a finitude.
 
-Mordell equations are the simplest elliptic curves, and their integral points are finite but not uniformly bounded.
+As equações de Mordell são as curvas elípticas mais simples, e seus pontos inteiros são finitos, mas não uniformemente limitados.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

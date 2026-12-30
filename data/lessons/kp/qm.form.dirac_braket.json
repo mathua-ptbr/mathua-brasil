@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kets, bras and complex inner products",
-    "section": "Kets, bras and complex inner products",
+    "label": "Kets, bras e produtos internos complexos",
+    "section": "Kets, bras e produtos internos complexos",
     "subgoals": [
-      "Convert a complex ket c_1|1> + c_2|2> into its conjugate dual bra c_1^*<1| + c_2^*<2|",
-      "Compute inner products <phi|psi>, norms sqrt(<psi|psi>) and normalized state vectors",
-      "Verify conjugate symmetry <phi|psi> = <psi|phi>^* and orthogonality of complex kets"
+      "Converter um ket complexo c_1|1> + c_2|2> em seu bra dual conjugado c_1^*<1| + c_2^*<2|",
+      "Calcular produtos internos <phi|psi>, normas sqrt(<psi|psi>) e vetores de estado normalizados",
+      "Verificar a simetria conjugada <phi|psi> = <psi|phi>^* e a ortogonalidade de kets complexos"
     ]
   },
   {
-    "label": "Orthonormal bases, completeness and outer products",
-    "section": "Orthonormal bases, completeness and outer products",
+    "label": "Bases ortonormais, completude e produtos externos",
+    "section": "Bases ortonormais, completude e produtos externos",
     "subgoals": [
-      "Expand a ket in an orthonormal basis via c_n = <e_n|psi> using completeness sum |e_n><e_n| = I",
-      "Compute matrix elements A_mn = <m|A|n> and evaluate <phi|A|psi> from basis components",
-      "Construct matrix representations of outer products |u><v| in a chosen orthonormal basis"
+      "Expandir um ket em uma base ortonormal via c_n = <e_n|psi> usando a completude soma |e_n><e_n| = I",
+      "Calcular elementos de matriz A_mn = <m|A|n> e obter <phi|A|psi> a partir das componentes da base",
+      "Construir representações matriciais de produtos externos |u><v| em uma base ortonormal escolhida"
     ]
   },
   {
-    "label": "Projection operators and Schwarz inequality",
-    "section": "Projection operators and Schwarz inequality",
+    "label": "Operadores de projeção e desigualdade de Schwarz",
+    "section": "Operadores de projeção e desigualdade de Schwarz",
     "subgoals": [
-      "Compute normalized transition probability |<phi|psi>|^2 / (<phi|phi><psi|psi>) and check the Schwarz bound",
-      "Apply orthogonal projector P_u = |u><u| to a state and verify idempotence P_u^2 = P_u",
-      "Evaluate subspace projection probabilities sum_{i in S} |<e_i|psi>|^2"
+      "Calcular a probabilidade de transição normalizada |<phi|psi>|^2 / (<phi|phi><psi|psi>) e verificar a cota de Schwarz",
+      "Aplicar o projetor ortogonal P_u = |u><u| a um estado e verificar a idempotência P_u^2 = P_u",
+      "Calcular probabilidades de projeção em subespaços soma_{i em S} |<e_i|psi>|^2"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conditional mutual information definition",
-    "section": "Conditional mutual information definition",
+    "label": "Definição de informação mútua condicional",
+    "section": "Definição de informação mútua condicional",
     "subgoals": [
-      "State the definition and hypotheses for Conditional mutual information definition",
-      "Work through the derivation or bound in Conditional mutual information definition",
-      "Apply Conditional mutual information definition to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da definição de informação mútua condicional",
+      "Desenvolver a dedução ou o limitante na definição de informação mútua condicional",
+      "Aplicar a definição de informação mútua condicional a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Symmetry and entropy expansion",
-    "section": "Symmetry and entropy expansion",
+    "label": "Simetria e expansão por entropia",
+    "section": "Simetria e expansão em entropias",
     "subgoals": [
-      "State the definition and hypotheses for Symmetry and entropy expansion",
-      "Work through the derivation or bound in Symmetry and entropy expansion",
-      "Apply Symmetry and entropy expansion to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da simetria e expansão por entropia",
+      "Desenvolver a dedução ou o limitante na simetria e expansão por entropia",
+      "Aplicar a simetria e expansão por entropia a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Chain rules and Markov consequences",
-    "section": "Chain rules and Markov consequences",
+    "label": "Regras da cadeia e consequências de Markov",
+    "section": "Regras da cadeia e consequências de Markov",
     "subgoals": [
-      "State the definition and hypotheses for Chain rules and Markov consequences",
-      "Work through the derivation or bound in Chain rules and Markov consequences",
-      "Apply Chain rules and Markov consequences to a concrete finite instance"
+      "Enunciar a definição e as hipóteses das regras da cadeia e consequências de Markov",
+      "Desenvolver a dedução ou o limitante nas regras da cadeia e consequências de Markov",
+      "Aplicar as regras da cadeia e consequências de Markov a um exemplo finito concreto"
     ]
   }
 ]

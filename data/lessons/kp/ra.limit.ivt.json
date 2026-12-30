@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Assume continuity on the closed interval",
-      "Take a value between the endpoint values",
-      "Conclude a point where it is attained"
+      "Supor continuidade no intervalo fechado",
+      "Tomar um valor entre os valores dos extremos",
+      "Concluir um ponto em que ele é atingido"
     ]
   },
   {
-    "label": "Proof by bisection",
-    "section": "Proof by bisection",
+    "label": "Prova por bisseção",
+    "section": "Demonstração por bisseção",
     "subgoals": [
-      "Check the sign at the endpoints",
-      "Bisect keeping the sign change",
-      "Let continuity fix the value"
+      "Verificar o sinal nos extremos",
+      "Bisseccionar mantendo a mudança de sinal",
+      "Deixar a continuidade fixar o valor"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Find a root of an odd-degree polynomial",
-      "Produce a fixed point",
-      "Recognise the image as an interval"
+      "Encontrar uma raiz de um polinômio de grau ímpar",
+      "Produzir um ponto fixo",
+      "Reconhecer a imagem como um intervalo"
     ]
   }
 ]

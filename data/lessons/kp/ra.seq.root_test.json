@@ -1,29 +1,29 @@
 [
   {
-    "label": "Roots of the terms",
-    "section": "Roots of the terms",
+    "label": "Raízes dos termos",
+    "section": "Raízes dos termos",
     "subgoals": [
-      "Take the nth root of a term",
-      "Handle a geometric term",
-      "Estimate a root numerically"
+      "Calcular a raiz n-ésima de um termo",
+      "Trabalhar com um termo geométrico",
+      "Estimar uma raiz numericamente"
     ]
   },
   {
-    "label": "The limiting root",
-    "section": "The limiting root",
+    "label": "A raiz limite",
+    "section": "A raiz limite",
     "subgoals": [
-      "Compute the limiting root",
-      "Apply the root test",
-      "Compare the root and ratio limits"
+      "Calcular a raiz limite",
+      "Aplicar o teste da raiz",
+      "Comparar os limites da raiz e da razão"
     ]
   },
   {
-    "label": "Choosing a test",
-    "section": "Choosing a test",
+    "label": "Escolher um teste",
+    "section": "Escolhendo um teste",
     "subgoals": [
-      "Recognise a power series",
-      "Find the radius of convergence",
-      "Decide which test is simpler"
+      "Reconhecer uma série de potências",
+      "Determinar o raio de convergência",
+      "Decidir qual teste é mais simples"
     ]
   }
 ]

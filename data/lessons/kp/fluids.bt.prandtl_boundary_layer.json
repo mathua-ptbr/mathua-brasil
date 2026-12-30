@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boundary-layer thickness scaling",
-    "section": "Boundary-layer thickness scaling",
+    "label": "Escala da espessura da camada limite",
+    "section": "Escala da espessura da camada limite",
     "subgoals": [
-      "Compute local Reynolds number and laminar boundary-layer thickness estimate",
-      "Explain the x^(1/2) growth and U^(-1/2) thinning of the boundary layer",
-      "State the flat-plate zero-pressure-gradient assumptions"
+      "Calcular o número de Reynolds local e a estimativa da espessura da camada limite laminar",
+      "Explicar o crescimento em x^(1/2) e o afinamento em U^(-1/2) da camada limite",
+      "Enunciar as hipóteses de placa plana com gradiente de pressão nulo"
     ]
   },
   {
-    "label": "Skin-friction coefficient from Blasius scaling",
-    "section": "Skin-friction coefficient from Blasius scaling",
+    "label": "Coeficiente de atrito superficial a partir da escala de Blasius",
+    "section": "Coeficiente de atrito superficial a partir da escala de Blasius",
     "subgoals": [
-      "Compute laminar local skin-friction coefficient from Re_x",
-      "Convert skin-friction coefficient to wall shear stress using dynamic pressure",
-      "Explain why skin friction decreases downstream"
+      "Calcular o coeficiente de atrito superficial local laminar a partir de Re_x",
+      "Converter o coeficiente de atrito superficial em tensão de cisalhamento na parede usando a pressão dinâmica",
+      "Explicar por que o atrito superficial diminui ao longo do escoamento"
     ]
   },
   {
-    "label": "Wall shear stress from the boundary layer",
-    "section": "Wall shear stress from the boundary layer",
+    "label": "Tensão de cisalhamento na parede a partir da camada limite",
+    "section": "Tensão de cisalhamento na parede a partir da camada limite",
     "subgoals": [
-      "Compute wall shear stress from density, speed and local Reynolds number",
-      "Identify the Blasius wall-gradient constant 0.332",
-      "Distinguish density-dependent wall shear from kinematic skin-friction coefficient"
+      "Calcular a tensão de cisalhamento na parede a partir da densidade, da velocidade e do número de Reynolds local",
+      "Identificar a constante de gradiente na parede de Blasius 0,332",
+      "Distinguir a tensão de cisalhamento na parede, que depende da densidade, do coeficiente de atrito superficial cinemático"
     ]
   }
 ]

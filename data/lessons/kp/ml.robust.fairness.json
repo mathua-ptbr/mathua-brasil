@@ -1,29 +1,29 @@
 [
   {
-    "label": "Demographic parity",
-    "section": "Demographic parity",
+    "label": "Paridade demográfica",
+    "section": "Paridade demográfica",
     "subgoals": [
-      "Compare positive rates",
-      "Take the gap",
-      "Set a tolerance"
+      "Comparar as taxas de positivos",
+      "Calcular a diferença",
+      "Definir uma tolerância"
     ]
   },
   {
-    "label": "Equalised odds",
-    "section": "Equalised odds",
+    "label": "Igualdade de oportunidades (equalised odds)",
+    "section": "Igualdade de oportunidades",
     "subgoals": [
-      "Match true positive rates",
-      "Match false positive rates",
-      "Compare with parity"
+      "Igualar as taxas de verdadeiros positivos",
+      "Igualar as taxas de falsos positivos",
+      "Comparar com a paridade"
     ]
   },
   {
-    "label": "The trade-off",
-    "section": "The trade-off",
+    "label": "O trade-off",
+    "section": "O compromisso",
     "subgoals": [
-      "Name the conflict",
-      "Choose a definition",
-      "Document the choice"
+      "Nomear o conflito",
+      "Escolher uma definição",
+      "Documentar a escolha"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "3.8 Implicit Differentiation",
-    "section": "3.8 Implicit Differentiation",
+    "label": "3.8 Derivação implícita",
+    "section": "3.8 Derivação implícita",
     "subgoals": [
-      "Differentiate both sides treating y as y(x)",
-      "Attach y' to every y-term via chain",
-      "Solve dy/dx for x^2+y^2 = 25"
+      "Derivar ambos os lados tratando y como y(x)",
+      "Anexar y' a cada termo em y pela regra da cadeia",
+      "Resolver dy/dx para x^2+y^2 = 25"
     ]
   },
   {
-    "label": "Implicit Differentiation",
-    "section": "Implicit Differentiation",
+    "label": "Derivação implícita",
+    "section": "Derivação implícita",
     "subgoals": [
-      "Differentiate term-by-term with product on xy",
-      "Collect y' terms on one side",
-      "Isolate y' as a rational expression"
+      "Derivar termo a termo com a regra do produto em xy",
+      "Reunir os termos com y' em um lado",
+      "Isolar y' como uma expressão racional"
     ]
   },
   {
-    "label": "Problem-Solving Strategy",
-    "section": "Problem-Solving Strategy",
+    "label": "Estratégia de resolução de problemas",
+    "section": "Estratégia de resolução de problemas",
     "subgoals": [
-      "Differentiate the equation first",
-      "Substitute the point to get the slope",
-      "Write the tangent via point-slope form"
+      "Derivar a equação primeiro",
+      "Substituir o ponto para obter o coeficiente angular",
+      "Escrever a reta tangente pela forma ponto-inclinação"
     ]
   }
 ]

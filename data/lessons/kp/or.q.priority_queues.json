@@ -1,29 +1,29 @@
 [
   {
-    "label": "Priority class parameters and c-mu rule",
-    "section": "Definition and notation",
+    "label": "Parâmetros de classes de prioridade e regra c-mu",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define class arrival rates, service rates, waiting costs and stability condition",
-      "Write the c-mu priority index and state decreasing-index ordering",
-      "Write the residual service time W0 and highest-priority waiting formula"
+      "Definir taxas de chegada por classe, taxas de atendimento, custos de espera e condição de estabilidade",
+      "Escrever o índice de prioridade c-mu e enunciar a ordenação por índice decrescente",
+      "Escrever o tempo de serviço residual W0 e a fórmula de espera da classe de maior prioridade"
     ]
   },
   {
-    "label": "Priority ordering and waiting derivation",
-    "section": "Assumptions and derivation",
+    "label": "Ordenação de prioridades e dedução da espera",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the c-mu interchange condition for adjacent classes",
-      "Explain why only higher-priority utilization delays a class",
-      "Distinguish nonpreemptive waiting from preemptive priority behavior"
+      "Deduzir a condição de troca c-mu para classes adjacentes",
+      "Explicar por que apenas a utilização de prioridade mais alta atrasa uma classe",
+      "Distinguir a espera não preemptiva do comportamento de prioridade preemptiva"
     ]
   },
   {
-    "label": "Priority queue numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos em filas com prioridade",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compare two classes by c-mu index difference",
-      "Compute residual waiting time W0 from two exponential classes in minutes",
-      "Calculate highest-priority mean wait from W0 and class-one utilization"
+      "Comparar duas classes pela diferença dos índices c-mu",
+      "Calcular o tempo de espera residual W0 a partir de duas classes exponenciais em minutos",
+      "Calcular a espera média da classe de maior prioridade a partir de W0 e da utilização da classe um"
     ]
   }
 ]

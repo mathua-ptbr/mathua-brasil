@@ -1,45 +1,45 @@
-# Cartesian trees and linear-space LCA-RMQ reduction
+# Árvores cartesianas e redução LCA-RMQ em espaço linear
 
-Range minimum queries reduce to lowest common ancestor in the Cartesian tree and back via Euler tours, enabling O(n) build and O(1) query. This lesson develops Cartesian trees and linear-space LCA-RMQ reduction by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+As consultas de mínimo em intervalo reduzem-se ao ancestral comum mais baixo na árvore cartesiana e vice-versa por meio de percursos de Euler, permitindo construção em O(n) e consulta em O(1). Esta aula desenvolve as árvores cartesianas e a redução LCA-RMQ em espaço linear fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Cartesian trees and linear-space LCA-RMQ reduction: definitions and notation
+## Árvores cartesianas e redução LCA-RMQ em espaço linear: definições e notação
 
-Range minimum queries reduce to lowest common ancestor in the Cartesian tree and back via Euler tours, enabling O(n) build and O(1) query. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+As consultas de mínimo em intervalo reduzem-se ao ancestral comum mais baixo na árvore cartesiana e vice-versa por meio de percursos de Euler, permitindo construção em O(n) e consulta em O(1). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típica e $n$ denota uma contagem ou parâmetro finito.
 
-## Cartesian trees and linear-space LCA-RMQ reduction: core result
+## Árvores cartesianas e redução LCA-RMQ em espaço linear: resultado central
 
-The central claim for Cartesian trees and linear-space LCA-RMQ reduction is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Range minimum queries reduce to lowest common ancestor in the Cartesian tree and back via Euler tours, enabling O(n) build and O(1) query. The derivation below records the structural reason this works.
+A afirmação central sobre as árvores cartesianas e a redução LCA-RMQ em espaço linear é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. As consultas de mínimo em intervalo reduzem-se ao ancestral comum mais baixo na árvore cartesiana e vice-versa por meio de percursos de Euler, permitindo construção em O(n) e consulta em O(1). A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Cartesian trees and linear-space LCA-RMQ reduction: worked patterns
+## Árvores cartesianas e redução LCA-RMQ em espaço linear: padrões resolvidos
 
-Practice for Cartesian trees and linear-space LCA-RMQ reduction varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de árvores cartesianas e redução LCA-RMQ em espaço linear varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Cartesian trees and linear-space LCA-RMQ reduction: Range minimum queries reduce to lowest common ancestor in the Cartesian tree and back via Euler tours, enabling O(n) build and O(1) query.
+Árvores cartesianas e redução LCA-RMQ em espaço linear: as consultas de mínimo em intervalo reduzem-se ao ancestral comum mais baixo na árvore cartesiana e vice-versa por meio de percursos de Euler, permitindo construção em O(n) e consulta em O(1).
 
-## Theorem
+## Teorema
 
-Under the definitions of Cartesian trees and linear-space LCA-RMQ reduction, every finite instance satisfies the characterization summarized here: Range minimum queries reduce to lowest common ancestor in the Cartesian tree and back via Euler tours, enabling O(n) build and O(1) query.
+Sob as definições de árvores cartesianas e redução LCA-RMQ em espaço linear, toda instância finita satisfaz a caracterização aqui resumida: as consultas de mínimo em intervalo reduzem-se ao ancestral comum mais baixo na árvore cartesiana e vice-versa por meio de percursos de Euler, permitindo construção em O(n) e consulta em O(1).
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição que define o conceito a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite index band for Cartesian trees and linear-space LCA-RMQ reduction runs from minus 13 through 13. How many indices does it contain?
+Uma faixa finita de índices para árvores cartesianas e redução LCA-RMQ em espaço linear vai de menos 13 até 13. Quantos índices ela contém?
 
-The answer is **27**. There are 13 negative indices, one zero index and 13 positive indices, giving 2 times 13 plus 1 = 27 indices.
+A resposta é **27**. Há 13 índices negativos, um índice zero e 13 índices positivos, o que dá 2 vezes 13 mais 1 = 27 índices.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Cartesian trees and linear-space LCA-RMQ reduction drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de árvores cartesianas e redução LCA-RMQ em espaço linear abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Cartesian trees and linear-space LCA-RMQ reduction is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em árvores cartesianas e redução LCA-RMQ em espaço linear é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Sparse tables and O(1) idempotent RMQ and Binary search trees.
+Esta aula baseia-se em Tabelas esparsas e RMQ idempotente em O(1) e Árvores binárias de busca.

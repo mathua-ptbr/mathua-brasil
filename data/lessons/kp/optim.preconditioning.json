@@ -1,29 +1,29 @@
 [
   {
-    "label": "The idea",
-    "section": "The idea",
+    "label": "A ideia",
+    "section": "A ideia",
     "subgoals": [
-      "Apply a preconditioner",
-      "Preserve the solution",
-      "Compare with the original"
+      "Aplicar um pré-condicionador",
+      "Preservar a solução",
+      "Comparar com o original"
     ]
   },
   {
-    "label": "Condition number",
-    "section": "Condition number",
+    "label": "Número de condição",
+    "section": "Número de condição",
     "subgoals": [
-      "Compute a condition number",
-      "Predict iterations",
-      "Measure the gain"
+      "Calcular um número de condição",
+      "Prever iterações",
+      "Medir o ganho"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Cost an application",
-      "Compare two preconditioners",
-      "Choose one"
+      "Estimar o custo de uma aplicação",
+      "Comparar dois pré-condicionadores",
+      "Escolher um"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Generalized Stokes' theorem
+# Teorema de Stokes generalizado
 
-Generalized Stokes' theorem says the integral of a form over a boundary equals the integral of its exterior derivative over the interior. It contains Green's theorem, the divergence theorem and the classical Stokes theorem as special cases.
+O teorema de Stokes generalizado diz que a integral de uma forma sobre uma fronteira é igual à integral de sua derivada exterior sobre o interior. Ele contém o teorema de Green, o teorema da divergência e o teorema de Stokes clássico como casos particulares.
 
-## Boundary orientation
+## Orientação da fronteira
 
-An oriented manifold induces an orientation on its boundary. The boundary orientation is chosen so that the interior lies to the left of the boundary direction. Reversing the orientation of the manifold reverses the boundary integral.
+Uma variedade orientada induz uma orientação em sua fronteira. A orientação da fronteira é escolhida de modo que o interior fique à esquerda da direção da fronteira. Inverter a orientação da variedade inverte a integral de fronteira.
 
-## Evaluating on a square
+## Cálculo em um quadrado
 
-For a one-form on a square, the boundary integral is the sum of the four edge integrals with their induced directions. The exterior derivative is a two-form whose coefficient is a single function. Integrating that coefficient over the square gives the same number.
+Para uma 1-forma em um quadrado, a integral de fronteira é a soma das quatro integrais de aresta com suas direções induzidas. A derivada exterior é uma 2-forma cujo coeficiente é uma única função. Integrar esse coeficiente sobre o quadrado fornece o mesmo número.
 
-## Why it generalizes
+## Por que ele generaliza
 
-Green's theorem applies the statement to a planar region. The divergence theorem applies it to a solid and a two-form. The classical Stokes theorem applies it to a surface and a one-form. The generalized form is the single identity behind all three.
+O teorema de Green aplica o enunciado a uma região plana. O teorema da divergência o aplica a um sólido e a uma 2-forma. O teorema de Stokes clássico o aplica a uma superfície e a uma 1-forma. A forma generalizada é a única identidade por trás das três.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

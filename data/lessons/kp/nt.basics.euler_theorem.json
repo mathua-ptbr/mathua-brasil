@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler's totient",
-    "section": "Euler's totient",
+    "label": "Função totiente de Euler",
+    "section": "A função totiente de Euler",
     "subgoals": [
-      "State the governing relation for euler's theorem",
-      "Identify the quantities in the euler's totient step",
-      "Carry out the euler's totient computation"
+      "Enunciar a relação que rege o teorema de Euler",
+      "Identificar as quantidades na etapa da função totiente de Euler",
+      "Realizar o cálculo da função totiente de Euler"
     ]
   },
   {
-    "label": "Reducing an exponent",
-    "section": "Reducing an exponent",
+    "label": "Redução de um expoente",
+    "section": "Reduzindo um expoente",
     "subgoals": [
-      "State the governing relation for euler's theorem",
-      "Identify the quantities in the reducing an exponent step",
-      "Carry out the reducing an exponent computation"
+      "Enunciar a relação que rege o teorema de Euler",
+      "Identificar as quantidades na etapa de redução de um expoente",
+      "Realizar o cálculo da redução de um expoente"
     ]
   },
   {
-    "label": "Multiples of phi",
-    "section": "Multiples of phi",
+    "label": "Múltiplos de phi",
+    "section": "Múltiplos de phi",
     "subgoals": [
-      "State the governing relation for euler's theorem",
-      "Identify the quantities in the multiples of phi step",
-      "Carry out the multiples of phi computation"
+      "Enunciar a relação que rege o teorema de Euler",
+      "Identificar as quantidades na etapa dos múltiplos de phi",
+      "Realizar o cálculo dos múltiplos de phi"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Direct collocation
+# Colocação direta
 
-Direct collocation discretises both the state and the control, and imposes the dynamics as equality constraints at collocation points. The optimiser then handles states and controls together under a sparse constraint set.
+A colocação direta discretiza tanto o estado quanto o controle e impõe a dinâmica como restrições de igualdade nos pontos de colocação. O otimizador então trata estados e controles em conjunto sob um conjunto esparso de restrições.
 
-## The transcription
+## A transcrição
 
-The horizon is split into intervals, and within each interval the state is approximated by a polynomial. The dynamics are enforced at chosen nodes, which become equality constraints linking consecutive intervals.
+O horizonte é dividido em intervalos e, dentro de cada intervalo, o estado é aproximado por um polinômio. A dinâmica é imposta em nós escolhidos, que se tornam restrições de igualdade ligando intervalos consecutivos.
 
-## Sparsity
+## Esparsidade
 
-Each constraint involves only the variables of one or two intervals. The Jacobian is therefore banded, and a sparse linear solver keeps the cost close to linear in the number of intervals.
+Cada restrição envolve apenas as variáveis de um ou dois intervalos. O jacobiano é, portanto, em faixas, e um solucionador linear esparso mantém o custo próximo de linear no número de intervalos.
 
-## Accuracy against robustness
+## Precisão versus robustez
 
-More nodes improve the dynamics approximation but enlarge the problem. Collocation tolerates unstable dynamics far better than shooting because the state is a decision variable rather than a simulation output.
+Mais nós melhoram a aproximação da dinâmica, mas ampliam o problema. A colocação tolera dinâmicas instáveis muito melhor do que o método de tiro, porque o estado é uma variável de decisão e não uma saída de simulação.
 
-To check your understanding, split the horizon, couple neighbouring intervals and add nodes for accuracy.
+Para verificar seu entendimento, divida o horizonte, acople intervalos vizinhos e adicione nós para ganhar precisão.
 
-Collocation trades a larger decision space for a sparse structure and a dynamics error that does not compound along the horizon.
+A colocação troca um espaço de decisão maior por uma estrutura esparsa e um erro de dinâmica que não se acumula ao longo do horizonte.

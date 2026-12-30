@@ -1,29 +1,29 @@
 [
   {
-    "label": "The power rule applied k times",
-    "section": "The power rule applied k times",
+    "label": "A regra da potência aplicada k vezes",
+    "section": "A regra da potência aplicada k vezes",
     "subgoals": [
-      "Bring down the exponent",
-      "Reduce it by one",
-      "Repeat k times"
+      "Desça o expoente",
+      "Reduza-o em uma unidade",
+      "Repita k vezes"
     ]
   },
   {
-    "label": "The falling factorial",
-    "section": "The falling factorial",
+    "label": "O fatorial decrescente",
+    "section": "O fatorial decrescente",
     "subgoals": [
-      "Name the descending product",
-      "See why powers eventually vanish",
-      "Connect it to polynomial degree"
+      "Nomeie o produto decrescente",
+      "Veja por que as potências eventualmente se anulam",
+      "Relacione isso ao grau do polinômio"
     ]
   },
   {
-    "label": "Evaluating at a point",
-    "section": "Evaluating at a point",
+    "label": "Calcular o valor em um ponto",
+    "section": "Calculando em um ponto",
     "subgoals": [
-      "Substitute into the product form",
-      "Skip the intermediate derivatives",
-      "Check the sign's parity"
+      "Substitua na forma do produto",
+      "Pule as derivadas intermediárias",
+      "Verifique a paridade do sinal"
     ]
   }
 ]

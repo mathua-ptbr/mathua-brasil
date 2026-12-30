@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three arrays",
-    "section": "Three arrays",
+    "label": "Três vetores",
+    "section": "Três vetores",
     "subgoals": [
-      "Name the three arrays",
-      "Count entries per array",
-      "Store one row per slice"
+      "Nomear os três vetores",
+      "Contar as entradas de cada vetor",
+      "Armazenar uma linha por fatia"
     ]
   },
   {
-    "label": "Row access",
-    "section": "Row access",
+    "label": "Acesso à linha",
+    "section": "Acesso às linhas",
     "subgoals": [
-      "Read the row pointers",
-      "Scan the slice",
-      "Find a column index"
+      "Ler os ponteiros de linha",
+      "Percorrer a fatia",
+      "Encontrar um índice de coluna"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the stored numbers",
-      "Compare with dense storage",
-      "Decide when the format wins"
+      "Contar os números armazenados",
+      "Comparar com o armazenamento denso",
+      "Decidir quando o formato é vantajoso"
     ]
   }
 ]

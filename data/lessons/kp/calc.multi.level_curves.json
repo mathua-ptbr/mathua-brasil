@@ -1,15 +1,15 @@
 [
   {
-    "label": "Level curves of a function",
-    "section": "Level curves of a function",
+    "label": "Curvas de nível de uma função",
+    "section": "Curvas de nível de uma função",
     "subgoals": [
-      "Write the equation of a level curve",
-      "Recognise when a level curve is empty"
+      "Escrever a equação de uma curva de nível",
+      "Reconhecer quando uma curva de nível é vazia"
     ],
     "visual": {
       "type": "calc.contour",
-      "title": "Level curves and the gradient",
-      "caption": "The probe sits on a level curve. The gradient is perpendicular to it and points uphill, and the curves crowd where the gradient is long.",
+      "title": "Curvas de nível e o gradiente",
+      "caption": "O ponto de sondagem está sobre uma curva de nível. O gradiente é perpendicular a ela e aponta para cima, e as curvas se adensam onde o gradiente é longo.",
       "params": {
         "field": "bowl",
         "levels": 7,
@@ -19,31 +19,31 @@
         ]
       },
       "predict": {
-        "question": "At a point on a level curve, which way does the gradient point?",
+        "question": "Em um ponto de uma curva de nível, para que direção aponta o gradiente?",
         "options": [
-          "Along the curve",
-          "Straight across it, toward higher values",
-          "Nowhere: it is zero on a curve"
+          "Ao longo da curva",
+          "Perpendicularmente a ela, no sentido dos valores maiores",
+          "Para lugar nenhum: ele é nulo sobre uma curva"
         ],
         "answer": 1,
-        "explain": "The gradient is perpendicular to the level curve and points toward increasing values. A zero gradient would mean a stationary point, not the whole curve."
+        "explain": "O gradiente é perpendicular à curva de nível e aponta no sentido dos valores crescentes. Um gradiente nulo indicaria um ponto estacionário, não a curva inteira."
       }
     }
   },
   {
-    "label": "Circles, lines and hyperbolas",
-    "section": "Circles, lines and hyperbolas",
+    "label": "Circunferências, retas e hipérboles",
+    "section": "Circunferências, retas e hipérboles",
     "subgoals": [
-      "Classify level curves by their equations",
-      "Solve for a coordinate on a level curve"
+      "Classificar curvas de nível por suas equações",
+      "Determinar uma coordenada em uma curva de nível"
     ]
   },
   {
-    "label": "Reading a contour diagram",
-    "section": "Reading a contour diagram",
+    "label": "Ler um diagrama de contorno",
+    "section": "Interpretando um diagrama de contorno",
     "subgoals": [
-      "Interpret contour spacing",
-      "Relate contours to steepness and extrema"
+      "Interpretar o espaçamento entre contornos",
+      "Relacionar contornos à inclinação e aos extremos"
     ]
   }
 ]

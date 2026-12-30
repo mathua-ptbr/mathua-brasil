@@ -1,21 +1,21 @@
-# Partitions of an integer
+# Partições de um número inteiro
 
-A partition writes an integer as an unordered sum of positive integers. The partition function counts them and grows faster than any polynomial.
+Uma partição escreve um número inteiro como uma soma não ordenada de inteiros positivos. A função de partição as conta e cresce mais rápido que qualquer polinômio.
 
-## The count
+## A contagem
 
-The partition function p of n counts unordered sums. Its values start one, one, two, three, five, seven, eleven and continue quickly.
+A função de partição p de n conta somas não ordenadas. Seus valores começam em um, um, dois, três, cinco, sete, onze e continuam rapidamente.
 
-## Distinct parts
+## Partes distintas
 
-Partitions into distinct parts are equinumerous with partitions into odd parts. Euler's identity is the generating function statement of that equality.
+As partições em partes distintas são equinumerosas com as partições em partes ímpares. A identidade de Euler é o enunciado da função geradora dessa igualdade.
 
-## The recurrence
+## A recorrência
 
-Euler's pentagonal number theorem gives a recurrence for p of n. The recurrence uses only earlier values and generalised pentagonal numbers.
+O teorema dos números pentagonais de Euler fornece uma recorrência para p de n. A recorrência usa apenas valores anteriores e números pentagonais generalizados.
 
-To check your understanding, list small partitions, count distinct partitions and name pentagonal numbers.
+Para verificar sua compreensão, liste partições pequenas, conte partições distintas e nomeie números pentagonais.
 
-Partitions are unordered sums, and their generating function turns the count into a product over positive integers.
+As partições são somas não ordenadas, e sua função geradora transforma a contagem em um produto sobre os inteiros positivos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

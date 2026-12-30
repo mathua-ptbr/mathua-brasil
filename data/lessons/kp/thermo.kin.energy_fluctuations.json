@@ -1,29 +1,29 @@
 [
   {
-    "label": "Energy variance and heat capacity relation",
-    "section": "Energy variance and heat capacity relation",
+    "label": "Variância da energia e relação com a capacidade térmica",
+    "section": "Relação entre variância da energia e capacidade térmica",
     "subgoals": [
-      "Apply the fluctuation-dissipation identity <(Delta E)^2> = k_B T^2 C_V",
-      "Extract the second cumulant <(Delta E)^2> = d^2(ln Z) / d(beta)^2",
-      "Compute the standard deviation sigma_E = T sqrt(k_B C_V) in joules"
+      "Aplicar a identidade flutuação-dissipação <(Delta E)^2> = k_B T^2 C_V",
+      "Extrair o segundo cumulante <(Delta E)^2> = d^2(ln Z) / d(beta)^2",
+      "Calcular o desvio padrão sigma_E = T sqrt(k_B C_V) em joules"
     ]
   },
   {
-    "label": "Relative energy fluctuation scaling 1/sqrt(N)",
-    "section": "Relative energy fluctuation scaling 1/sqrt(N)",
+    "label": "Escala da flutuação relativa de energia 1/sqrt(N)",
+    "section": "Escala da flutuação relativa de energia 1/sqrt(N)",
     "subgoals": [
-      "Evaluate relative energy spread sigma_E / <E> = sqrt(2 / (3N)) for a monatomic ideal gas",
-      "Prove that sigma_E / <E> scales as N^(-1/2) for any extensive system",
-      "Explain why canonical and microcanonical ensembles agree in the thermodynamic limit"
+      "Calcular a dispersão relativa de energia sigma_E / <E> = sqrt(2 / (3N)) para um gás ideal monoatômico",
+      "Provar que sigma_E / <E> escala como N^(-1/2) para qualquer sistema extensivo",
+      "Explicar por que os ensembles canônico e microcanônico concordam no limite termodinâmico"
     ]
   },
   {
-    "label": "Discrete two-level energy variance and susceptibility",
-    "section": "Discrete two-level energy variance and susceptibility",
+    "label": "Variância de energia e suscetibilidade de um sistema discreto de dois níveis",
+    "section": "Variância de energia em sistema discreto de dois níveis e suscetibilidade",
     "subgoals": [
-      "Compute <(Delta E)^2> = Delta^2 P_0 P_1 directly for a two-level system",
-      "Derive the Schottky heat capacity peak C_V = k_B (beta Delta)^2 e^(beta Delta) / (e^(beta Delta) + 1)^2",
-      "Verify that heat capacity C_V is strictly non-negative because variance >= 0"
+      "Calcular <(Delta E)^2> = Delta^2 P_0 P_1 diretamente para um sistema de dois níveis",
+      "Deduzir o pico da capacidade térmica de Schottky C_V = k_B (beta Delta)^2 e^(beta Delta) / (e^(beta Delta) + 1)^2",
+      "Verificar que a capacidade térmica C_V é estritamente não negativa porque a variância >= 0"
     ]
   }
 ]

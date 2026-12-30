@@ -1,29 +1,29 @@
 [
   {
-    "label": "Variance",
-    "section": "Variance",
+    "label": "Variância",
+    "section": "Variância",
     "subgoals": [
-      "Compute a batch variance",
-      "Compare two batch sizes",
-      "Find a standard deviation"
+      "Calcular a variância de um lote",
+      "Comparar dois tamanhos de lote",
+      "Encontrar um desvio padrão"
     ]
   },
   {
-    "label": "Bias",
-    "section": "Bias",
+    "label": "Viés",
+    "section": "Viés",
     "subgoals": [
-      "Compute an expectation",
-      "Detect a biased sampler",
-      "Correct the weights"
+      "Calcular uma esperança",
+      "Detectar um amostrador viciado",
+      "Corrigir os pesos"
     ]
   },
   {
-    "label": "Heavy tails",
-    "section": "Heavy tails",
+    "label": "Caudas pesadas",
+    "section": "Caudas pesadas",
     "subgoals": [
-      "Clip an outlier",
-      "Compare with a bounded assumption",
-      "Choose a robust average"
+      "Truncar um valor atípico",
+      "Comparar com uma suposição limitada",
+      "Escolher uma média robusta"
     ]
   }
 ]

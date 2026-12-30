@@ -1,29 +1,29 @@
 [
   {
-    "label": "The relaxation",
-    "section": "The relaxation",
+    "label": "A relaxação",
+    "section": "A relaxação",
     "subgoals": [
-      "Price each relaxed constraint",
-      "Keep multipliers nonnegative",
-      "Read a lower bound"
+      "Precificar cada restrição relaxada",
+      "Manter os multiplicadores não negativos",
+      "Ler um limite inferior"
     ]
   },
   {
-    "label": "Choosing what to relax",
-    "section": "Choosing what to relax",
+    "label": "Escolher o que relaxar",
+    "section": "Escolher o que relaxar",
     "subgoals": [
-      "Target coupling constraints",
-      "Look for decomposition",
-      "Balance bound and difficulty"
+      "Mirar nas restrições de acoplamento",
+      "Buscar uma decomposição",
+      "Equilibrar limite e dificuldade"
     ]
   },
   {
-    "label": "Recovering feasibility",
-    "section": "Recovering feasibility",
+    "label": "Recuperar a viabilidade",
+    "section": "Recuperar a viabilidade",
     "subgoals": [
-      "Repair the relaxed point",
-      "Compare with the bound",
-      "Measure the gap"
+      "Reparar o ponto relaxado",
+      "Comparar com o limite",
+      "Medir a folga"
     ]
   }
 ]

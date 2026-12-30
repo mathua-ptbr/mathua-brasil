@@ -1,29 +1,29 @@
 [
   {
-    "label": "The three operations",
-    "section": "The three operations",
+    "label": "As três operações",
+    "section": "As três operações",
     "subgoals": [
-      "Apply the three minor operations",
-      "Order the operations without changing the result",
-      "Separate minor from subdivision"
+      "Aplicar as três operações menores",
+      "Ordenar as operações sem alterar o resultado",
+      "Separar menor de subdivisão"
     ]
   },
   {
-    "label": "Worked: a K_5 minor from a larger clique",
-    "section": "Worked: a K_5 minor from a larger clique",
+    "label": "Resolvido: um menor K_5 a partir de um clique maior",
+    "section": "Resolvido: um menor $K_5$ a partir de um clique maior",
     "subgoals": [
-      "Delete a vertex of $K_6$",
-      "Contract a subdivided path to one edge",
-      "Recognise a minor without a subgraph"
+      "Excluir um vértice de $K_6$",
+      "Contrair um caminho subdividido a uma aresta",
+      "Reconhecer um menor sem um subgrafo"
     ]
   },
   {
-    "label": "Minor-closed families",
-    "section": "Minor-closed families",
+    "label": "Famílias fechadas por menores",
+    "section": "Famílias fechadas sob menores",
     "subgoals": [
-      "Test a family for minor closure",
-      "Name the excluded minors of planarity",
-      "State the Hadwiger conjecture"
+      "Testar uma família quanto ao fechamento por menores",
+      "Nomear os menores excluídos da planaridade",
+      "Enunciar a conjectura de Hadwiger"
     ]
   }
 ]

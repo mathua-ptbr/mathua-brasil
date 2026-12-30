@@ -1,29 +1,29 @@
 [
   {
-    "label": "Payoff matrix",
-    "section": "The payoff matrix",
+    "label": "Matriz de pagamentos",
+    "section": "A matriz de pagamento",
     "subgoals": [
-      "Write the bilinear expectation",
-      "Read a pure strategy as a corner",
-      "Keep the matrix fixed"
+      "Escrever a esperança bilinear",
+      "Ler uma estratégia pura como um vértice",
+      "Manter a matriz fixa"
     ]
   },
   {
-    "label": "Linear program",
-    "section": "The linear program",
+    "label": "Programa linear",
+    "section": "O problema de programação linear",
     "subgoals": [
-      "Maximise the floor value",
-      "Constrain every pure column",
-      "Match the dual value"
+      "Maximizar o valor do piso",
+      "Restringir cada coluna pura",
+      "Igualar o valor dual"
     ]
   },
   {
-    "label": "Randomisation",
-    "section": "Randomisation as a guarantee",
+    "label": "Randomização",
+    "section": "A randomização como garantia",
     "subgoals": [
-      "Bound the opponent payoff",
-      "Prevent exploitation",
-      "Use it under repeated play"
+      "Limitar o pagamento do oponente",
+      "Impedir a exploração",
+      "Usá-la em jogos repetidos"
     ]
   }
 ]

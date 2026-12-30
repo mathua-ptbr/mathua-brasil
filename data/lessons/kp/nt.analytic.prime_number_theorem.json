@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: estimating pi of 100",
-    "section": "Worked: estimating pi of 100",
+    "label": "Resolvido: estimando pi de 100",
+    "section": "Resolvido: estimando pi de 100",
     "subgoals": [
-      "Divide 100 by log 100",
-      "Compare against the true count 25",
-      "Note the shrinking relative error"
+      "Divida 100 por log 100",
+      "Compare com a contagem verdadeira 25",
+      "Observe o erro relativo que diminui"
     ]
   },
   {
-    "label": "Worked: density near a million",
-    "section": "Worked: density near a million",
+    "label": "Resolvido: densidade perto de um milhão",
+    "section": "Resolvido: densidade perto de um milhão",
     "subgoals": [
-      "Evaluate 1/log x at a million",
-      "Convert the density to 1 in 14",
-      "Scale to a block of 140 integers"
+      "Calcule 1/log x em um milhão",
+      "Converta a densidade para 1 em 14",
+      "Escale para um bloco de 140 inteiros"
     ]
   },
   {
-    "label": "Worked: the nth prime heuristic",
-    "section": "Worked: the nth prime heuristic",
+    "label": "Resolvido: a heurística do n-ésimo primo",
+    "section": "Resolvido: a heurística do n-ésimo primo",
     "subgoals": [
-      "Multiply 1000 by log 1000",
-      "Compare the guess against 7919",
-      "Read the law backwards from counts to sizes"
+      "Multiplique 1000 por log 1000",
+      "Compare a estimativa com 7919",
+      "Leia a lei de trás para frente, das contagens para os tamanhos"
     ]
   }
 ]

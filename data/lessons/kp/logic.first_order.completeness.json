@@ -1,29 +1,29 @@
 [
   {
-    "label": "Model Existence Theorem and maximal consistent extensions",
-    "section": "Model Existence Theorem and maximal consistent extensions",
+    "label": "Teorema da existência de modelo e extensões maximamente consistentes",
+    "section": "Teorema da existência de modelo e extensões maximamente consistentes",
     "subgoals": [
-      "Count maximally consistent extensions of a consistent finite theory over a given propositional or finite relational signature",
-      "Verify the equivalence between semantic completeness and the Model Existence Theorem",
-      "Trace Lindenbaum's greedy construction extending a consistent theory to a maximally consistent one"
+      "Contar extensões maximamente consistentes de uma teoria finita consistente sobre uma assinatura proposicional ou relacional finita dada",
+      "Verificar a equivalência entre completude semântica e o Teorema da existência de modelo",
+      "Acompanhar a construção gulosa de Lindenbaum que estende uma teoria consistente a uma maximamente consistente"
     ]
   },
   {
-    "label": "Henkin witnesses and canonical term structures",
-    "section": "Henkin witnesses and canonical term structures",
+    "label": "Testemunhas de Henkin e estruturas canônicas de termos",
+    "section": "Testemunhas de Henkin e estruturas canônicas de termos",
     "subgoals": [
-      "Determine the domain cardinality of a Henkin quotient term model T/~ from term counts and equality classes",
-      "Check why adjoining a Henkin witness axiom for a fresh constant preserves syntactic consistency",
-      "Compute how many witness constants are introduced across finite stages of a Henkin expansion"
+      "Determinar a cardinalidade do domínio de um modelo canônico de termos quociente de Henkin T/~ a partir da contagem de termos e das classes de igualdade",
+      "Verificar por que acrescentar um axioma de testemunha de Henkin para uma constante nova preserva a consistência sintática",
+      "Calcular quantas constantes testemunha são introduzidas ao longo de estágios finitos de uma expansão de Henkin"
     ]
   },
   {
-    "label": "Truth Lemma and exact equivalence of syntax and semantics",
-    "section": "Truth Lemma and exact equivalence of syntax and semantics",
+    "label": "Lema da verdade e equivalência exata entre sintaxe e semântica",
+    "section": "Lema da verdade e equivalência exata entre sintaxe e semântica",
     "subgoals": [
-      "Verify the atomic, Boolean and existential inductive steps in the Henkin Truth Lemma",
-      "Distinguish semantic completeness of first-order logic from syntactic completeness of a theory",
-      "Identify why standard second-order logic admits no sound and complete effective proof system"
+      "Verificar os passos indutivos atômico, booleano e existencial no Lema da verdade de Henkin",
+      "Distinguir a completude semântica da lógica de primeira ordem da completude sintática de uma teoria",
+      "Identificar por que a lógica de segunda ordem padrão não admite um sistema de prova efetivo que seja correto e completo"
     ]
   }
 ]

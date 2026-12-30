@@ -1,45 +1,45 @@
-# Lyndon words and Duval's factorization
+# Palavras de Lyndon e fatoração de Duval
 
-Every string factors uniquely into a nonincreasing sequence of Lyndon words computed in linear time, yielding minimal string rotations cleanly. This lesson develops Lyndon words and Duval's factorization by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Toda cadeia se fatora de forma única em uma sequência não crescente de palavras de Lyndon, calculada em tempo linear, produzindo de forma limpa as rotações mínimas da cadeia. Esta aula desenvolve as palavras de Lyndon e a fatoração de Duval fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Lyndon words and Duval's factorization: definitions and notation
+## Palavras de Lyndon e fatoração de Duval: definições e notação
 
-Every string factors uniquely into a nonincreasing sequence of Lyndon words computed in linear time, yielding minimal string rotations cleanly. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Toda cadeia se fatora de forma única em uma sequência não crescente de palavras de Lyndon, calculada em tempo linear, produzindo de forma limpa as rotações mínimas da cadeia. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Lyndon words and Duval's factorization: core result
+## Palavras de Lyndon e fatoração de Duval: resultado central
 
-The central claim for Lyndon words and Duval's factorization is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Every string factors uniquely into a nonincreasing sequence of Lyndon words computed in linear time, yielding minimal string rotations cleanly. The derivation below records the structural reason this works.
+A afirmação central sobre as palavras de Lyndon e a fatoração de Duval é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Toda cadeia se fatora de forma única em uma sequência não crescente de palavras de Lyndon, calculada em tempo linear, produzindo de forma limpa as rotações mínimas da cadeia. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Lyndon words and Duval's factorization: worked patterns
+## Palavras de Lyndon e fatoração de Duval: padrões resolvidos
 
-Practice for Lyndon words and Duval's factorization varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de palavras de Lyndon e fatoração de Duval varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Lyndon words and Duval's factorization: Every string factors uniquely into a nonincreasing sequence of Lyndon words computed in linear time, yielding minimal string rotations cleanly.
+Palavras de Lyndon e fatoração de Duval: toda cadeia se fatora de forma única em uma sequência não crescente de palavras de Lyndon, calculada em tempo linear, produzindo de forma limpa as rotações mínimas da cadeia.
 
-## Theorem
+## Teorema
 
-Under the definitions of Lyndon words and Duval's factorization, every finite instance satisfies the characterization summarized here: Every string factors uniquely into a nonincreasing sequence of Lyndon words computed in linear time, yielding minimal string rotations cleanly.
+Sob as definições de palavras de Lyndon e fatoração de Duval, toda instância finita satisfaz a caracterização aqui resumida: toda cadeia se fatora de forma única em uma sequência não crescente de palavras de Lyndon, calculada em tempo linear, produzindo de forma limpa as rotações mínimas da cadeia.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A quantitative rule for Lyndon words and Duval's factorization has value 7 times a parameter plus 10. What is the value when the parameter equals 13?
+Uma regra quantitativa para palavras de Lyndon e fatoração de Duval tem valor 7 vezes um parâmetro mais 10. Qual é o valor quando o parâmetro é igual a 13?
 
-The answer is **101**. Substitute the parameter value 13: 7 times 13 plus 10 = 101.
+A resposta é **101**. Substitua o valor do parâmetro 13: 7 vezes 13 mais 10 = 101.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Lyndon words and Duval's factorization drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de palavras de Lyndon e fatoração de Duval remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Lyndon words and Duval's factorization is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em palavras de Lyndon e fatoração de Duval é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Prefix function and Knuth-Morris-Pratt matching.
+Esta aula se apoia em Função prefixo e casamento de Knuth-Morris-Pratt.

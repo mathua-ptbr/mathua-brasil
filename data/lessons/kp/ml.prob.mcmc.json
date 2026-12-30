@@ -1,29 +1,29 @@
 [
   {
-    "label": "The transition matrix",
-    "section": "The transition matrix",
+    "label": "A matriz de transição",
+    "section": "A matriz de transição",
     "subgoals": [
-      "Count the matrix entries",
-      "Check the row sums",
-      "Read the proposal"
+      "Contar as entradas da matriz",
+      "Verificar as somas das linhas",
+      "Ler a proposta"
     ]
   },
   {
-    "label": "Stationarity",
-    "section": "Stationarity",
+    "label": "Estacionariedade",
+    "section": "Estacionariedade",
     "subgoals": [
-      "Test invariance",
-      "Identify the stationary law",
-      "Separate stationarity from convergence"
+      "Testar a invariância",
+      "Identificar a lei estacionária",
+      "Separar estacionariedade de convergência"
     ]
   },
   {
-    "label": "Burn-in and autocorrelation",
-    "section": "Burn-in and autocorrelation",
+    "label": "Burn-in e autocorrelação",
+    "section": "Burn-in e autocorrelação",
     "subgoals": [
-      "Choose a burn-in",
-      "Estimate the autocorrelation time",
-      "Compute the effective sample size"
+      "Escolher um burn-in",
+      "Estimar o tempo de autocorrelação",
+      "Calcular o tamanho efetivo da amostra"
     ]
   }
 ]

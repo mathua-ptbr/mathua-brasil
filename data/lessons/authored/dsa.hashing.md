@@ -1,39 +1,39 @@
-# Hash tables, load factor and amortized resizing
+# Tabelas hash, fator de carga e redimensionamento amortizado
 
-Objective: reason about expected and worst-case hash-table costs, compute load factors and distinguish expected time from amortized time. Hashing trades order for direct access and is the main example where the input distribution enters a complexity claim.
+Objetivo: raciocinar sobre os custos esperados e de pior caso de uma tabela hash, calcular fatores de carga e distinguir tempo esperado de tempo amortizado. O hashing troca a ordem por acesso direto e é o principal exemplo em que a distribuição da entrada entra em uma afirmação de complexidade.
 
-## Load factor
+## Fator de carga
 
-A hash table with \(m\) buckets holding \(n\) keys has load factor \(\alpha = n/m\). In separate chaining, an unsuccessful search examines the whole chain at the hashed bucket, which has expected length \(\alpha\) when the hash is uniform. A successful search examines about \(1+\alpha/2\) nodes. With open addressing and linear probing, the expected number of probes grows sharply as \(\alpha\) approaches one: an unsuccessful search needs about \(\tfrac12(1+1/(1-\alpha)^2)\) probes and a successful search about \(\tfrac12(1+1/(1-\alpha))\). The uniform-hashing approximation \(1/(1-\alpha)\) is a different model and understates linear probing at high load. The load factor must stay bounded away from one for these approximations to be useful.
+Uma tabela hash com \(m\) baldes contendo \(n\) chaves tem fator de carga \(\alpha = n/m\). No encadeamento separado, uma busca malsucedida examina toda a cadeia no balde indicado pelo hash, que tem comprimento esperado \(\alpha\) quando o hash é uniforme. Uma busca bem-sucedida examina cerca de \(1+\alpha/2\) nós. Com endereçamento aberto e sondagem linear, o número esperado de sondagens cresce acentuadamente à medida que \(\alpha\) se aproxima de um: uma busca malsucedida precisa de cerca de \(\tfrac12(1+1/(1-\alpha)^2)\) sondagens e uma busca bem-sucedida de cerca de \(\tfrac12(1+1/(1-\alpha))\). A aproximação de hashing uniforme \(1/(1-\alpha)\) é um modelo diferente e subestima a sondagem linear em carga alta. O fator de carga deve permanecer limitado longe de um para que essas aproximações sejam úteis.
 
-## Collisions and chaining
+## Colisões e encadeamento
 
-A collision is two distinct keys hashing to the same bucket. Chaining stores a list per bucket, so collisions cost extra comparisons but never fill the table. Uniform hashing is an assumption about the hash function, not a theorem about arbitrary keys. A bad hash function can send every key to one bucket, which makes search \(\Theta(n)\) in the worst case. The expected bound is over the hash function or over a random input, and it says nothing about a particular adversarial key set.
+Uma colisão ocorre quando duas chaves distintas recebem o mesmo balde pelo hash. O encadeamento armazena uma lista por balde, de modo que as colisões custam comparações extras, mas nunca enchem a tabela. O hashing uniforme é uma suposição sobre a função de hash, não um teorema sobre chaves arbitrárias. Uma função de hash ruim pode enviar todas as chaves para um único balde, o que torna a busca \(\Theta(n)\) no pior caso. O limite esperado é sobre a função de hash ou sobre uma entrada aleatória, e não diz nada sobre um conjunto de chaves adversário específico.
 
-## Resizing and amortized cost
+## Redimensionamento e custo amortizado
 
-When the load factor exceeds a threshold, allocate a larger table and reinsert every key. If the capacity doubles, the total number of reinsertions over \(n\) insertions from an empty table is \(n-1\) for \(n\) a power of two. The amortized cost per insertion is therefore constant, even though the single insertion that triggers a resize costs \(\Theta(n)\). This is an amortized claim about a sequence and does not require a distribution over keys. It is also separate from the expected claim about probe counts.
+Quando o fator de carga ultrapassa um limiar, aloca-se uma tabela maior e reinsere-se cada chave. Se a capacidade dobra, o número total de reinserções ao longo de \(n\) inserções a partir de uma tabela vazia é \(n-1\) para \(n\) uma potência de dois. O custo amortizado por inserção é, portanto, constante, ainda que a única inserção que dispara um redimensionamento custe \(\Theta(n)\). Esta é uma afirmação amortizada sobre uma sequência e não requer uma distribuição sobre as chaves. Também é separada da afirmação esperada sobre as contagens de sondagens.
 
-The learner should be able to compute a load factor, compare chaining with open addressing and say whether a stated bound is worst-case, expected or amortized.
+O estudante deve ser capaz de calcular um fator de carga, comparar o encadeamento com o endereçamento aberto e dizer se um limite declarado é de pior caso, esperado ou amortizado.
 
-## Definition
+## Definição
 
-A hash table stores keys in \(m\) buckets by a hash function \(h\) that maps each key to an index. The load factor is \(\alpha = n/m\), the average number of keys per bucket. Collisions are resolved by chaining, which keeps a list per bucket, or by open addressing, which probes other slots.
+Uma tabela hash armazena chaves em \(m\) baldes por meio de uma função de hash \(h\) que mapeia cada chave para um índice. O fator de carga é \(\alpha = n/m\), o número médio de chaves por balde. As colisões são resolvidas por encadeamento, que mantém uma lista por balde, ou por endereçamento aberto, que sonda outras posições.
 
-## Worked example
+## Exemplo resolvido
 
-Let \(m = 10\) and \(h(k) = k \bmod 10\), and insert 12, 22, 32, 45, 55, 67, 78. The bucket indices are 2, 2, 2, 5, 5, 7, 8. With chaining the bucket for 2 holds three keys, the bucket for 5 holds two, and the buckets for 7 and 8 hold one each. The load factor is \(7/10 = 0.7\). A successful search for 32 walks the chain at index 2, and an unsuccessful search for 43 walks the same chain and then stops, so its cost depends on the chain length rather than on \(n\) directly.
+Sejam \(m = 10\) e \(h(k) = k \bmod 10\), e insiram-se 12, 22, 32, 45, 55, 67, 78. Os índices dos baldes são 2, 2, 2, 5, 5, 7, 8. Com encadeamento, o balde de índice 2 contém três chaves, o balde de índice 5 contém duas, e os baldes de índices 7 e 8 contêm uma cada. O fator de carga é \(7/10 = 0,7\). Uma busca bem-sucedida por 32 percorre a cadeia no índice 2, e uma busca malsucedida por 43 percorre a mesma cadeia e então para, de modo que seu custo depende do comprimento da cadeia e não de \(n\) diretamente.
 
-## Derivation
+## Dedução
 
-Under simple uniform hashing each key is equally likely to land in any bucket, independently of the others. The expected number of keys in a given bucket is therefore \(n/m = \alpha\). An unsuccessful search examines that whole chain, so its expected cost is \(\Theta(1 + \alpha)\): the constant covers the hash computation and the list head, and the \(\alpha\) covers the chain.
+Sob hashing uniforme simples, cada chave tem a mesma probabilidade de cair em qualquer balde, independentemente das outras. O número esperado de chaves em um dado balde é, portanto, \(n/m = \alpha\). Uma busca malsucedida examina toda essa cadeia, de modo que seu custo esperado é \(\Theta(1 + \alpha)\): a constante cobre o cálculo do hash e o início da lista, e o \(\alpha\) cobre a cadeia.
 
-A successful search examines, on average, about half of its chain plus the key itself, giving \(\Theta(1 + \alpha/2)\). When \(\alpha\) is bounded by a constant the operations are constant time on average. A table that grows when \(\alpha\) exceeds a fixed threshold keeps that bound: doubling the capacity and rehashing \(n\) keys costs \(O(n)\), and spreading that cost over the insertions since the last resize gives \(O(1)\) amortized.
+Uma busca bem-sucedida examina, em média, cerca de metade de sua cadeia mais a própria chave, o que dá \(\Theta(1 + \alpha/2)\). Quando \(\alpha\) é limitado por uma constante, as operações são de tempo constante em média. Uma tabela que cresce quando \(\alpha\) ultrapassa um limiar fixo mantém esse limite: dobrar a capacidade e refazer o hash de \(n\) chaves custa \(O(n)\), e distribuir esse custo pelas inserções desde o último redimensionamento dá \(O(1)\) amortizado.
 
-### Common mistake
+### Erro comum
 
-The average-case bound is not a worst-case bound. If every key hashes to the same bucket, every operation walks a chain of length \(n\), and no amount of averaging over keys repairs an adversarial set. Universal hashing, which chooses the function at random from a family, is what makes the average argument apply to any fixed input.
+O limite de caso médio não é um limite de pior caso. Se toda chave recebe o mesmo balde pelo hash, toda operação percorre uma cadeia de comprimento \(n\), e nenhuma quantidade de média sobre as chaves conserta um conjunto adversário. O hashing universal, que escolhe a função aleatoriamente de uma família, é o que faz o argumento de média se aplicar a qualquer entrada fixa.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cost models and asymptotic notation, The product and sum rules for counting and Arrays, loops and loop invariants and applies them to Hash tables, load factor and amortized resizing.
+Esta aula se baseia em Modelos de custo e notação assintótica, As regras do produto e da soma para contagem e Vetores, laços e invariantes de laço e as aplica a Tabelas hash, fator de carga e redimensionamento amortizado.

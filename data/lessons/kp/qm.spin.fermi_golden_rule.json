@@ -1,29 +1,29 @@
 [
   {
-    "label": "First-order transition probability and resonance sinc peak",
-    "section": "First-order transition probability and resonance sinc peak",
+    "label": "Probabilidade de transição de primeira ordem e pico ressonante em sinc",
+    "section": "Probabilidade de transição em primeira ordem e pico de ressonância em sinc",
     "subgoals": [
-      "Compute resonant first-order probability P = |V_fi|^2 t^2 / hbar^2 and detuned sinc-squared transition probability",
-      "Evaluate the first zero detuning |omega_fi - omega| = 2 pi / t and resonant peak width versus pulse duration t",
-      "Compute sudden-switch and exponential-pulse transition probabilities from Fourier transforms of H'(t)"
+      "Calcular a probabilidade ressonante de primeira ordem P = |V_fi|^2 t^2 / hbar^2 e a probabilidade de transição fora da ressonância em sinc ao quadrado",
+      "Avaliar o primeiro zero da desafinação |omega_fi - omega| = 2 pi / t e a largura do pico ressonante em função da duração do pulso t",
+      "Calcular as probabilidades de transição para chaveamento súbito e pulso exponencial a partir das transformadas de Fourier de H'(t)"
     ]
   },
   {
-    "label": "Fermi's golden rule for continuum final states",
-    "section": "Fermi's golden rule for continuum final states",
+    "label": "Regra de ouro de Fermi para estados finais do contínuo",
+    "section": "A regra de ouro de Fermi para estados finais contínuos",
     "subgoals": [
-      "Calculate transition rate W = (2 pi / hbar) |V_fi|^2 rho(E_f) with consistent eV and SI units",
-      "Determine how scaling coupling amplitude |V_fi| or final density of states rho(E_f) changes W",
-      "Verify energy conservation E_f = E_i +/- hbar omega in absorption and stimulated emission"
+      "Calcular a taxa de transição W = (2 pi / hbar) |V_fi|^2 rho(E_f) com unidades eV e SI consistentes",
+      "Determinar como a escala da amplitude de acoplamento |V_fi| ou a densidade de estados finais rho(E_f) altera W",
+      "Verificar a conservação de energia E_f = E_i +/- hbar omega na absorção e na emissão estimulada"
     ]
   },
   {
-    "label": "Decay lifetimes, branching ratios and selection rules",
-    "section": "Decay lifetimes, branching ratios and selection rules",
+    "label": "Tempos de decaimento, razões de ramificação e regras de seleção",
+    "section": "Tempos de vida de decaimento, razões de ramificação e regras de seleção",
     "subgoals": [
-      "Compute total decay rate Gamma_tot = sum W_k, mean lifetime tau = 1/Gamma_tot and branching ratio W_k / Gamma_tot",
-      "Calculate natural energy linewidth Gamma = hbar / tau = 2 pi |V_fi|^2 rho(E_f)",
-      "Identify symmetry-forbidden first-order transitions where <f|V|i> = 0"
+      "Calcular a taxa de decaimento total Gamma_tot = sum W_k, o tempo de vida médio tau = 1/Gamma_tot e a razão de ramificação W_k / Gamma_tot",
+      "Calcular a largura de linha natural de energia Gamma = hbar / tau = 2 pi |V_fi|^2 rho(E_f)",
+      "Identificar transições de primeira ordem proibidas por simetria em que <f|V|i> = 0"
     ]
   }
 ]

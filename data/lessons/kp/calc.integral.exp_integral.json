@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Integrate e^x to e^x + C",
-      "Integrate e^(kx) to e^(kx)/k + C",
-      "Check by differentiating back"
+      "Integrar e^x como e^x + C",
+      "Integrar e^(kx) como e^(kx)/k + C",
+      "Conferir derivando de volta"
     ]
   },
   {
-    "label": "Canonical forms of exponential integrals",
-    "section": "Canonical forms of exponential integrals",
+    "label": "Formas canônicas das integrais exponenciais",
+    "section": "Formas canônicas das integrais exponenciais",
     "subgoals": [
-      "Match integral of e^(ax+b) to (1/a)e^(ax+b) + C",
-      "Factor constants out first",
-      "Integrate 3e^(2x) to (3/2)e^(2x) + C"
+      "Reconhecer a integral de e^(ax+b) como (1/a)e^(ax+b) + C",
+      "Colocar as constantes em evidência primeiro",
+      "Integrar 3e^(2x) como (3/2)e^(2x) + C"
     ]
   },
   {
-    "label": "Exponential with a linear argument",
-    "section": "Exponential with a linear argument",
+    "label": "Exponencial com argumento linear",
+    "section": "Exponencial com argumento linear",
     "subgoals": [
-      "Substitute u = ax+b with du = a dx",
-      "Divide by the inner coefficient a",
-      "Integrate e^(2x+1) to e^(2x+1)/2 + C"
+      "Substituir u = ax+b com du = a dx",
+      "Dividir pelo coeficiente interno a",
+      "Integrar e^(2x+1) como e^(2x+1)/2 + C"
     ]
   }
 ]

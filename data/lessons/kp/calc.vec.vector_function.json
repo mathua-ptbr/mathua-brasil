@@ -1,26 +1,26 @@
 [
   {
-    "label": "Parametrised curves",
-    "section": "Parametrised curves",
+    "label": "Curvas parametrizadas",
+    "section": "Curvas parametrizadas",
     "subgoals": [
-      "Read the components of a vector function",
-      "Describe the curve traced by a vector function"
+      "Ler as componentes de uma função vetorial",
+      "Descrever a curva traçada por uma função vetorial"
     ]
   },
   {
-    "label": "Derivatives and velocity",
-    "section": "Derivatives and velocity",
+    "label": "Derivadas e velocidade",
+    "section": "Derivadas e velocidade",
     "subgoals": [
-      "Differentiate componentwise",
-      "Interpret the derivative as velocity"
+      "Derivar componente a componente",
+      "Interpretar a derivada como velocidade"
     ]
   },
   {
-    "label": "Speed and arc length",
-    "section": "Speed and arc length",
+    "label": "Velocidade escalar e comprimento de arco",
+    "section": "Velocidade escalar e comprimento de arco",
     "subgoals": [
-      "Compute speed from a velocity vector",
-      "Integrate speed to get arc length"
+      "Calcular a velocidade escalar a partir de um vetor velocidade",
+      "Integrar a velocidade escalar para obter o comprimento de arco"
     ]
   }
 ]

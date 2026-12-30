@@ -1,29 +1,29 @@
 [
   {
-    "label": "Retrospective reserve from past premiums and benefits",
-    "section": "Retrospective reserve from past premiums and benefits",
+    "label": "Reserva retrospectiva a partir de prêmios e benefícios passados",
+    "section": "Reserva retrospectiva a partir de prêmios e benefícios passados",
     "subgoals": [
-      "Form the retrospective numerator $P\\ddot a_{x:\\overline{t}|}-B A^1_{x:\\overline{t}|}$",
-      "Divide by the pure endowment factor ${}_tE_x$ to get the reserve",
-      "Compute a retrospective reserve from past premium and benefit values"
+      "Formar o numerador retrospectivo $P\\ddot a_{x:\\overline{t}|}-B A^1_{x:\\overline{t}|}$",
+      "Dividir pelo fator de dotal puro ${}_tE_x$ para obter a reserva",
+      "Calcular uma reserva retrospectiva a partir de valores passados de prêmios e benefícios"
     ]
   },
   {
-    "label": "t-year pure endowment factor",
-    "section": "t-year pure endowment factor",
+    "label": "Fator de dotal puro de t anos",
+    "section": "Fator de dote puro de t anos",
     "subgoals": [
-      "Write ${}_tE_x=v^t{}_t p_x$ and evaluate it under constant survival",
-      "Explain the discounting and survival roles of the two factors",
-      "Check that ${}_tE_x$ lies between zero and one"
+      "Escrever ${}_tE_x=v^t{}_t p_x$ e calculá-lo sob sobrevivência constante",
+      "Explicar os papéis de desconto e de sobrevivência dos dois fatores",
+      "Verificar que ${}_tE_x$ está entre zero e um"
     ]
   },
   {
-    "label": "Accumulated premiums per survivor",
-    "section": "Accumulated premiums per survivor",
+    "label": "Prêmios acumulados por sobrevivente",
+    "section": "Prêmios acumulados por sobrevivente",
     "subgoals": [
-      "Accumulate past premiums by $(1+i)^t$ and divide by survival probability",
-      "Compute accumulated premiums per survivor for given $P,i,t,{}_t p_x$",
-      "Describe how subtracting accumulated benefits yields the retrospective reserve"
+      "Acumular os prêmios passados por $(1+i)^t$ e dividir pela probabilidade de sobrevivência",
+      "Calcular os prêmios acumulados por sobrevivente para dados $P,i,t,{}_t p_x$",
+      "Descrever como subtrair os benefícios acumulados produz a reserva retrospectiva"
     ]
   }
 ]

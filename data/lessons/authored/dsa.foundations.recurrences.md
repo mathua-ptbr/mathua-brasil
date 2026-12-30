@@ -1,47 +1,47 @@
-# Recurrences and divide-and-conquer analysis
+# Recorrências e análise de divisão e conquista
 
-Objective: turn a recursive algorithm into a recurrence, solve the recurrence and read the solution as a complexity claim. This concept follows the cost model because a recurrence is only meaningful once the cost of one subproblem and one combine step is fixed.
+Objetivo: transformar um algoritmo recursivo em uma recorrência, resolver a recorrência e ler a solução como uma afirmação de complexidade. Este conceito vem depois do modelo de custo, porque uma recorrência só faz sentido quando o custo de um subproblema e de uma etapa de combinação está fixado.
 
-A divide-and-conquer algorithm splits a problem of size \(n\) into \(a\) subproblems of size \(n/b\), solves them recursively and spends \(f(n)\) work combining the results. The recurrence is \(T(n) = aT(n/b) + f(n)\) with a declared base case.
+Um algoritmo de divisão e conquista divide um problema de tamanho \(n\) em \(a\) subproblemas de tamanho \(n/b\), resolve-os recursivamente e gasta \(f(n)\) de trabalho combinando os resultados. A recorrência é \(T(n) = aT(n/b) + f(n)\) com um caso base declarado.
 
-## Unrolling a recurrence
+## Desenrolando uma recorrência
 
-For \(T(n) = T(n-1) + d\) with \(T(1) = c\), substitution gives \(T(n) = c + d(n-1)\), which is \(\Theta(n)\). For \(T(n) = T(n-1) + n\) with \(T(1) = 1\), the sum is \(1 + 2 + \cdots + n = n(n+1)/2\), which is \(\Theta(n^2)\). Unrolling is the right first method when the subproblem size shrinks by a constant, because the number of levels is then linear.
+Para \(T(n) = T(n-1) + d\) com \(T(1) = c\), a substituição dá \(T(n) = c + d(n-1)\), que é \(\Theta(n)\). Para \(T(n) = T(n-1) + n\) com \(T(1) = 1\), a soma é \(1 + 2 + \cdots + n = n(n+1)/2\), que é \(\Theta(n^2)\). Desenrolar é o primeiro método adequado quando o tamanho do subproblema diminui por uma constante, porque o número de níveis é então linear.
 
-## The master theorem
+## O teorema mestre
 
-When \(f(n) = \Theta(n^d)\), compare \(d\) with \(\log_b a\). If \(\log_b a < d\) the combine step dominates and \(T(n) = \Theta(n^d)\). If the two are equal the work is spread evenly across levels and \(T(n) = \Theta(n^d \log n)\). If \(\log_b a > d\) the leaves dominate and \(T(n) = \Theta(n^{\log_b a})\). The theorem is a shortcut for a recursion tree, not a replacement for the base case: the base case fixes the constant that the asymptotic class hides.
+Quando \(f(n) = \Theta(n^d)\), compare \(d\) com \(\log_b a\). Se \(\log_b a < d\), a etapa de combinação domina e \(T(n) = \Theta(n^d)\). Se os dois forem iguais, o trabalho se distribui uniformemente entre os níveis e \(T(n) = \Theta(n^d \log n)\). Se \(\log_b a > d\), as folhas dominam e \(T(n) = \Theta(n^{\log_b a})\). O teorema é um atalho para uma árvore de recursão, não um substituto para o caso base: o caso base fixa a constante que a classe assintótica esconde.
 
-## Recursion trees and leaf counts
+## Árvores de recursão e contagem de folhas
 
-Draw one node per subproblem and write its combine cost beside it. The total work is the sum over levels. For \(T(n) = 2T(n/2) + n\) with \(n = 2^k\), every level costs \(n\) and there are \(k+1\) levels including the leaves, so \(T(n) = n(k+1) = \Theta(n \log n)\). The number of leaves is \(a^k\), which is why the leaf term decides the class when \(a\) is large. A recurrence whose recursive calls have unequal sizes needs a different argument, such as the substitution method or a careful tree bound.
+Desenhe um nó por subproblema e escreva seu custo de combinação ao lado. O trabalho total é a soma ao longo dos níveis. Para \(T(n) = 2T(n/2) + n\) com \(n = 2^k\), cada nível custa \(n\) e há \(k+1\) níveis incluindo as folhas, então \(T(n) = n(k+1) = \Theta(n \log n)\). O número de folhas é \(a^k\), e é por isso que o termo das folhas decide a classe quando \(a\) é grande. Uma recorrência cujas chamadas recursivas têm tamanhos desiguais precisa de um argumento diferente, como o método da substituição ou uma cota cuidadosa da árvore.
 
-The learner should be able to write the recurrence from the algorithm, solve it by one of the three methods and state whether the bound is worst-case or expected.
+O estudante deve ser capaz de escrever a recorrência a partir do algoritmo, resolvê-la por um dos três métodos e afirmar se a cota é de pior caso ou esperada.
 
-## Definition
+## Definição
 
-A divide-and-conquer recurrence expresses the cost on \(n\) items through the cost on smaller inputs, for example \(T(n) = aT(n/b) + f(n)\) with \(T(1) = 1\). The master theorem compares \(f(n)\) with \(n^{\log_b a}\): if \(f\) grows more slowly the leaves dominate, if the two match every level contributes equally and if \(f\) grows faster the root dominates, subject to a regularity condition in the third case.
+Uma recorrência de divisão e conquista expressa o custo em \(n\) itens por meio do custo em entradas menores, por exemplo \(T(n) = aT(n/b) + f(n)\) com \(T(1) = 1\). O teorema mestre compara \(f(n)\) com \(n^{\log_b a}\): se \(f\) cresce mais lentamente, as folhas dominam; se os dois coincidem, cada nível contribui igualmente; e se \(f\) cresce mais rapidamente, a raiz domina, sujeito a uma condição de regularidade no terceiro caso.
 
-## Worked example
+## Exemplo resolvido
 
-Solve \(T(n) = 4T(n/2) + n\) with \(T(1) = 1\) for \(n = 2^k\). Unrolling gives level 0 cost \(n\), level 1 cost \(4(n/2) = 2n\), level 2 cost \(16(n/4) = 4n\), and in general level \(j\) costs \(2^j n\). There are \(k = \log_2 n\) levels above the leaves, and the leaves number \(4^k = n^2\) at cost 1 each. The total is
+Resolva \(T(n) = 4T(n/2) + n\) com \(T(1) = 1\) para \(n = 2^k\). Desenrolar dá custo \(n\) no nível 0, custo \(4(n/2) = 2n\) no nível 1, custo \(16(n/4) = 4n\) no nível 2 e, em geral, custo \(2^j n\) no nível \(j\). Há \(k = \log_2 n\) níveis acima das folhas, e as folhas são \(4^k = n^2\) com custo 1 cada. O total é
 
 \[
 T(n) = n(1 + 2 + 4 + \cdots + 2^{k-1}) + n^2 = n(2^k - 1) + n^2 = 2n^2 - n.
 \]
 
-So \(T(n) = \Theta(n^2)\). Checking with \(n = 4\): the formula gives 28, and the recurrence gives \(4T(2) + 4 = 4 \cdot 6 + 4 = 28\).
+Logo \(T(n) = \Theta(n^2)\). Verificando com \(n = 4\): a fórmula dá 28, e a recorrência dá \(4T(2) + 4 = 4 \cdot 6 + 4 = 28\).
 
-## Derivation
+## Dedução
 
-The unrolling is a geometric series, and its ratio decides the answer. Here the ratio is 2, so the bottom level is the largest and the total is dominated by the \(n^2\) leaves. In \(T(n) = 2T(n/2) + n\) the ratio is 1, every level costs \(n\), and the total is \(n\log_2 n + n\). In \(T(n) = T(n/2) + n\) the ratio is \(1/2\), the top level costs \(n\) and the sum is bounded by \(2n\).
+O desenrolar é uma série geométrica, e sua razão decide a resposta. Aqui a razão é 2, então o nível mais baixo é o maior e o total é dominado pelas \(n^2\) folhas. Em \(T(n) = 2T(n/2) + n\) a razão é 1, cada nível custa \(n\) e o total é \(n\log_2 n + n\). Em \(T(n) = T(n/2) + n\) a razão é \(1/2\), o nível superior custa \(n\) e a soma é limitada por \(2n\).
 
-The master theorem is a shortcut for exactly this comparison. The critical exponent is \(\log_b a\): here \(\log_2 4 = 2\), \(f(n) = n\) grows more slowly than \(n^2\), so the leaves dominate and the class is \(\Theta(n^2)\). When the recurrence is not of the required form, for example when the subproblems have unequal sizes, unrolling or a recursion tree is still valid and the theorem is not.
+O teorema mestre é um atalho para exatamente essa comparação. O expoente crítico é \(\log_b a\): aqui \(\log_2 4 = 2\), \(f(n) = n\) cresce mais lentamente que \(n^2\), então as folhas dominam e a classe é \(\Theta(n^2)\). Quando a recorrência não tem a forma exigida, por exemplo quando os subproblemas têm tamanhos desiguais, desenrolar ou uma árvore de recursão ainda é válido e o teorema não se aplica.
 
-### Common mistake
+### Erro comum
 
-Adding the level costs and forgetting the leaves gives \(n(2^k - 1)\), which is \(\Theta(n^2)\) here but \(\Theta(n)\) when the leaf term is smaller. The leaves are not a rounding error; in the leaf-dominated case they are the answer.
+Somar os custos dos níveis e esquecer as folhas dá \(n(2^k - 1)\), que aqui é \(\Theta(n^2)\), mas é \(\Theta(n)\) quando o termo das folhas é menor. As folhas não são um erro de arredondamento; no caso em que elas dominam, elas são a resposta.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Cost models and asymptotic notation, The master theorem and Recurrence relations and provides the foundation for The comparison-sorting lower bound, Merge sort: merging, stability and recurrence and Balanced search trees.
+Esta lição se apoia em Modelos de custo e notação assintótica, O teorema mestre e Relações de recorrência e fornece a base para A cota inferior da ordenação por comparação, Merge sort: intercalação, estabilidade e recorrência e Árvores de busca balanceadas.

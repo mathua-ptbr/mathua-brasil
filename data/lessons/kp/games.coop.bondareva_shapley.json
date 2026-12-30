@@ -1,29 +1,29 @@
 [
   {
-    "label": "Balanced collections and weighted sums",
-    "section": "Balanced collections and weighted sums",
+    "label": "Coleções balanceadas e somas ponderadas",
+    "section": "Coleções balanceadas e somas ponderadas",
     "subgoals": [
-      "Verify balance weights for a collection of coalitions",
-      "Compute the weighted value sum for a balanced collection",
-      "State the Bondareva-Shapley inequality direction"
+      "Verificar os pesos de balanceamento para uma coleção de coalizões",
+      "Calcular a soma ponderada dos valores para uma coleção balanceada",
+      "Enunciar a direção da desigualdade de Bondareva-Shapley"
     ]
   },
   {
-    "label": "Core surplus and the balanced inequality",
-    "section": "Core surplus and the balanced inequality",
+    "label": "Excedente do núcleo e a desigualdade balanceada",
+    "section": "Excedente do núcleo e a desigualdade balanceada",
     "subgoals": [
-      "Compute the slack in a balanced inequality",
-      "Relate nonnegative surplus to core existence",
-      "Apply the pair-weighting formula for three players"
+      "Calcular a folga em uma desigualdade balanceada",
+      "Relacionar excedente não negativo à existência do núcleo",
+      "Aplicar a fórmula de ponderação por pares para três jogadores"
     ]
   },
   {
-    "label": "Shortfall and minimum grand value",
-    "section": "Shortfall and minimum grand value",
+    "label": "Déficit e valor máximo mínimo",
+    "section": "Déficit e valor mínimo da grande coalizão",
     "subgoals": [
-      "Compute the minimum increase in grand value needed for balance",
-      "Interpret a positive shortfall as a core obstruction",
-      "Evaluate the balanced inequality at boundary values"
+      "Calcular o aumento mínimo no valor máximo necessário para o balanceamento",
+      "Interpretar um déficit positivo como uma obstrução ao núcleo",
+      "Calcular a desigualdade balanceada em valores de fronteira"
     ]
   }
 ]

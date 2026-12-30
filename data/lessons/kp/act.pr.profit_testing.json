@@ -1,29 +1,29 @@
 [
   {
-    "label": "Annual profit from reserve roll-forward",
-    "section": "Annual profit from reserve roll-forward",
+    "label": "Lucro anual a partir da rolagem da reserva",
+    "section": "Lucro anual a partir do rolamento da reserva",
     "subgoals": [
-      "Set up the one-year profit equation with reserve roll-forward",
-      "Compute annual profit from $V_0,G,E,i,q,B,V_1$",
-      "Explain why the ending reserve is an expected outflow for survivors"
+      "Montar a equação do lucro de um ano com a rolagem da reserva",
+      "Calcular o lucro anual a partir de $V_0,G,E,i,q,B,V_1$",
+      "Explicar por que a reserva final é uma saída esperada para os sobreviventes"
     ]
   },
   {
-    "label": "Present value of profit signature",
-    "section": "Present value of profit signature",
+    "label": "Valor presente da assinatura de lucro",
+    "section": "Valor presente da assinatura de lucro",
     "subgoals": [
-      "Discount a sequence of projected profits by $v^t$",
-      "Compute the present value of a three-year profit signature",
-      "Interpret the sign of the present value for project profitability"
+      "Descontar uma sequência de lucros projetados por $v^t$",
+      "Calcular o valor presente de uma assinatura de lucro de três anos",
+      "Interpretar o sinal do valor presente para a rentabilidade do projeto"
     ]
   },
   {
-    "label": "Asset share roll-forward per surviving policy",
-    "section": "Asset share roll-forward per surviving policy",
+    "label": "Rolagem da cota patrimonial por apólice sobrevivente",
+    "section": "Rolamento da cota patrimonial por apólice sobrevivente",
     "subgoals": [
-      "Roll forward an asset share per surviving policy",
-      "Compute $AS_1$ from starting share, premium, expense, interest and claims",
-      "Identify the error of omitting the survival denominator"
+      "Rolar uma cota patrimonial por apólice sobrevivente",
+      "Calcular $AS_1$ a partir da cota inicial, prêmio, despesa, juros e sinistros",
+      "Identificar o erro de omitir o denominador de sobrevivência"
     ]
   }
 ]

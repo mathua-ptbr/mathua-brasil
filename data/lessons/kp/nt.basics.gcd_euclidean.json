@@ -1,49 +1,49 @@
 [
   {
-    "label": "The Euclidean Algorithm",
-    "section": "The Euclidean Algorithm",
+    "label": "O Algoritmo de Euclides",
+    "section": "O Algoritmo de Euclides",
     "subgoals": [
-      "Divide a by b for quotient and remainder",
-      "Replace the pair by b and the remainder",
-      "Stop when the remainder hits 0"
+      "Divida a por b para obter quociente e resto",
+      "Substitua o par por b e o resto",
+      "Pare quando o resto chegar a 0"
     ],
     "visual": {
       "type": "nt.modular",
-      "title": "Euclid stops at zero",
-      "caption": "Each row replaces the pair by the divisor and the remainder. The last nonzero remainder is the greatest common divisor.",
+      "title": "Euclides para no zero",
+      "caption": "Cada linha substitui o par pelo divisor e pelo resto. O último resto não nulo é o máximo divisor comum.",
       "params": {
         "mode": "euclid",
         "a": 30,
         "b": 17
       },
       "predict": {
-        "question": "What is the greatest common divisor of 30 and 17?",
+        "question": "Qual é o máximo divisor comum de 30 e 17?",
         "options": [
           "1",
           "2",
           "17"
         ],
         "answer": 0,
-        "explain": "30 = 1 times 17 + 13, 17 = 1 times 13 + 4, and the chain ends at 1."
+        "explain": "30 = 1 vezes 17 + 13, 17 = 1 vezes 13 + 4, e a cadeia termina em 1."
       }
     }
   },
   {
-    "label": "Worked: gcd of 252 and 105",
-    "section": "Worked: gcd of 252 and 105",
+    "label": "Resolvido: mdc de 252 e 105",
+    "section": "Resolvido: MDC de 252 e 105",
     "subgoals": [
-      "Chain 252 to 105 to 42 to 21",
-      "Catch the last nonzero remainder 21",
-      "Name 21 the gcd"
+      "Encadeie 252 para 105 para 42 para 21",
+      "Capture o último resto não nulo 21",
+      "Nomeie 21 como o mdc"
     ]
   },
   {
-    "label": "Why It Works",
-    "section": "Why It Works",
+    "label": "Por que funciona",
+    "section": "Por Que Funciona",
     "subgoals": [
-      "Push a common divisor through a-bq",
-      "Equate gcd(a,b) with gcd(b,r)",
-      "Appeal to shrinking remainders"
+      "Passe um divisor comum por a-bq",
+      "Iguale mdc(a,b) com mdc(b,r)",
+      "Recorra aos restos que diminuem"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Infinite limits",
-    "section": "Asymptotes and infinite limits",
+    "label": "Limites infinitos",
+    "section": "Assíntotas e limites infinitos",
     "subgoals": [
-      "Detect 1/x² → +∞ at 0",
-      "Split 1/(x-2) by side",
-      "Name the vertical asymptote"
+      "Detectar 1/x² → +∞ em 0",
+      "Separar 1/(x-2) por lado",
+      "Nomear a assíntota vertical"
     ]
   },
   {
-    "label": "Limit definition refresher",
-    "section": "Definition",
+    "label": "Revisão da definição de limite",
+    "section": "Definição",
     "subgoals": [
-      "Recall finite-limit form",
-      "Extend to unbounded outputs",
-      "Keep side analysis explicit"
+      "Recordar a forma do limite finito",
+      "Estender para saídas ilimitadas",
+      "Manter a análise lateral explícita"
     ]
   },
   {
-    "label": "Limit properties",
-    "section": "Properties",
+    "label": "Propriedades dos limites",
+    "section": "Propriedades",
     "subgoals": [
-      "Apply laws where finite",
-      "Stop laws at infinities",
-      "Switch to asymptote language"
+      "Aplicar as leis onde forem finitas",
+      "Interromper as leis nos infinitos",
+      "Mudar para a linguagem de assíntotas"
     ]
   }
 ]

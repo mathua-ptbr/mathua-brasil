@@ -1,19 +1,19 @@
-# Related rates: angle of elevation
+# Taxas relacionadas: ângulo de elevação
 
-An angle of elevation changes as an object moves. The tangent ratio connects the height and the horizontal distance.
+Um ângulo de elevação muda conforme um objeto se move. A razão tangente relaciona a altura e a distância horizontal.
 
-## The tangent ratio
+## A razão tangente
 
-Tangent theta equals height divided by horizontal distance. The height is constant when the observer moves. The angle is a function of the distance.
+A tangente de teta é igual à altura dividida pela distância horizontal. A altura é constante quando o observador se move. O ângulo é uma função da distância.
 
-## Differentiating
+## Derivando
 
-Differentiate both sides with respect to time. The derivative of tangent is secant squared. The angle rate is proportional to the distance rate divided by the squared distance.
+Derive ambos os lados em relação ao tempo. A derivada da tangente é a secante ao quadrado. A taxa do ângulo é proporcional à taxa da distância dividida pela distância ao quadrado.
 
-## The angle rate
+## A taxa do ângulo
 
-A small distance rate produces a larger angle rate when the observer is close. The rate decreases as the distance grows. The sign records whether the angle is increasing or decreasing.
+Uma pequena taxa de distância produz uma taxa de ângulo maior quando o observador está próximo. A taxa diminui conforme a distância cresce. O sinal registra se o ângulo está aumentando ou diminuindo.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a cada instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

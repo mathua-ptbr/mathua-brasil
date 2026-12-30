@@ -1,29 +1,29 @@
 [
   {
-    "label": "Ross-Macdonald transmission equations",
-    "section": "Ross-Macdonald transmission equations",
+    "label": "Equações de transmissão de Ross-Macdonald",
+    "section": "Equações de transmissão de Ross-Macdonald",
     "subgoals": [
-      "Write the host and vector infection rates in terms of m, a, b, c, mu and tau",
-      "Explain the factor exp(-mu tau) for surviving extrinsic incubation",
-      "Linearize the host-vector system near zero infection"
+      "Escrever as taxas de infecção do hospedeiro e do vetor em termos de m, a, b, c, mu e tau",
+      "Explicar o fator exp(-mu tau) para a sobrevivência à incubação extrínseca",
+      "Linearizar o sistema hospedeiro-vetor próximo de infecção zero"
     ]
   },
   {
-    "label": "Vectorial capacity and R0",
-    "section": "Vectorial capacity and R0",
+    "label": "Capacidade vetorial e R0",
+    "section": "Capacidade vetorial e R0",
     "subgoals": [
-      "Derive the next-generation matrix and R0=sqrt(m a^2 b c exp(-mu tau)/(r mu))",
-      "Define vectorial capacity C=m a^2 b c exp(-mu tau)/mu",
-      "Explain why R0 involves a square root and vectorial capacity appears squared in R0"
+      "Deduzir a matriz de próxima geração e R0=sqrt(m a^2 b c exp(-mu tau)/(r mu))",
+      "Definir a capacidade vetorial C=m a^2 b c exp(-mu tau)/mu",
+      "Explicar por que R0 envolve uma raiz quadrada e por que a capacidade vetorial aparece elevada ao quadrado em R0"
     ]
   },
   {
-    "label": "Critical vector density and control",
-    "section": "Critical vector density and control",
+    "label": "Densidade vetorial crítica e controle",
+    "section": "Densidade crítica de vetores e controle",
     "subgoals": [
-      "Compute critical vector ratio m_c for R0=1",
-      "Identify which parameters enter R0 squared and which enter linearly",
-      "Explain why increasing vector mortality reduces R0 through two mechanisms"
+      "Calcular a razão vetorial crítica m_c para R0=1",
+      "Identificar quais parâmetros entram em R0 ao quadrado e quais entram linearmente",
+      "Explicar por que aumentar a mortalidade do vetor reduz R0 por meio de dois mecanismos"
     ]
   }
 ]

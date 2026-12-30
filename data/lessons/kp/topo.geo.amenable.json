@@ -1,29 +1,29 @@
 [
   {
-    "label": "Abelian groups",
-    "section": "Abelian groups",
+    "label": "Grupos abelianos",
+    "section": "Grupos abelianos",
     "subgoals": [
-      "Recognise amenability",
-      "Check the line",
-      "Check the plane"
+      "Reconhecer a amenabilidade",
+      "Verificar a reta",
+      "Verificar o plano"
     ]
   },
   {
-    "label": "Free groups",
-    "section": "Free groups",
+    "label": "Grupos livres",
+    "section": "Grupos livres",
     "subgoals": [
-      "Recognise non-amenability",
-      "Check rank two",
-      "Compare with abelian groups"
+      "Reconhecer a não amenabilidade",
+      "Verificar o posto dois",
+      "Comparar com grupos abelianos"
     ]
   },
   {
-    "label": "Finite groups",
-    "section": "Finite groups",
+    "label": "Grupos finitos",
+    "section": "Grupos finitos",
     "subgoals": [
-      "Use the uniform measure",
-      "Check the trivial group",
-      "Compare with free groups"
+      "Usar a medida uniforme",
+      "Verificar o grupo trivial",
+      "Comparar com grupos livres"
     ]
   }
 ]

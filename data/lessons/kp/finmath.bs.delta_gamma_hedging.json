@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of delta-gamma hedge",
-    "section": "Dynamic delta and delta-gamma hedging: definition and assumptions",
+    "label": "Definições de hedge delta-gama",
+    "section": "Hedge dinâmico de delta e delta-gama: definição e hipóteses",
     "subgoals": [
-      "Write the second-order Taylor expansion of portfolio value change using delta and gamma",
-      "Set up the two linear hedge equations for option contracts and underlying shares",
-      "State the continuous-trading, frictionless and constant-volatility assumptions of the hedge"
+      "Escrever a expansão de Taylor de segunda ordem da variação do valor do portfólio usando delta e gama",
+      "Montar as duas equações lineares de hedge para contratos de opções e ações do ativo subjacente",
+      "Enunciar as hipóteses de negociação contínua, ausência de fricções e volatilidade constante do hedge"
     ]
   },
   {
-    "label": "Linear system solution and residual risks",
-    "section": "Dynamic delta and delta-gamma hedging: derivation and core formulas",
+    "label": "Solução do sistema linear e riscos residuais",
+    "section": "Hedge dinâmico de delta e delta-gama: dedução e fórmulas centrais",
     "subgoals": [
-      "Solve the gamma-neutrality equation for the number of hedge option contracts",
-      "Substitute the option position into the delta equation to find the required share trade",
-      "Explain why higher-order Greeks, vega and theta remain after a delta-gamma hedge"
+      "Resolver a equação de neutralidade de gama para o número de contratos de opções de hedge",
+      "Substituir a posição em opções na equação de delta para encontrar a negociação de ações necessária",
+      "Explicar por que gregas de ordem superior, vega e theta permanecem após um hedge delta-gama"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Dynamic delta and delta-gamma hedging: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Hedge dinâmico de delta e delta-gama: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute the gamma-neutral option contracts and the completed delta hedge for a portfolio",
-      "Check the singular case where the hedge option has zero gamma",
-      "Show how matching delta and gamma still leaves volatility exposure when vegas differ"
+      "Calcular os contratos de opções que neutralizam o gama e o hedge de delta completo para um portfólio",
+      "Verificar o caso singular em que a opção de hedge tem gama zero",
+      "Mostrar como igualar delta e gama ainda deixa exposição à volatilidade quando as vegas diferem"
     ]
   }
 ]

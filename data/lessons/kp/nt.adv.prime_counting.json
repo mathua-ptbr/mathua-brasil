@@ -1,29 +1,29 @@
 [
   {
-    "label": "The counting function",
-    "section": "The counting function",
+    "label": "A função de contagem",
+    "section": "A função de contagem",
     "subgoals": [
-      "State the governing relation for the prime-counting function",
-      "Identify the quantities in the the counting function step",
-      "Carry out the the counting function computation"
+      "Enunciar a relação que rege a função de contagem de primos",
+      "Identificar as quantidades na etapa da função de contagem",
+      "Realizar o cálculo da função de contagem"
     ]
   },
   {
-    "label": "The nth prime",
-    "section": "The nth prime",
+    "label": "O n-ésimo primo",
+    "section": "O n-ésimo primo",
     "subgoals": [
-      "State the governing relation for the prime-counting function",
-      "Identify the quantities in the the nth prime step",
-      "Carry out the the nth prime computation"
+      "Enunciar a relação que rege a função de contagem de primos",
+      "Identificar as quantidades na etapa do n-ésimo primo",
+      "Realizar o cálculo do n-ésimo primo"
     ]
   },
   {
-    "label": "Intervals",
-    "section": "Intervals",
+    "label": "Intervalos",
+    "section": "Intervalos",
     "subgoals": [
-      "State the governing relation for the prime-counting function",
-      "Identify the quantities in the intervals step",
-      "Carry out the intervals computation"
+      "Enunciar a relação que rege a função de contagem de primos",
+      "Identificar as quantidades na etapa dos intervalos",
+      "Realizar o cálculo dos intervalos"
     ]
   }
 ]

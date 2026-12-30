@@ -1,29 +1,29 @@
 [
   {
-    "label": "Alternating the zeta series",
-    "section": "Alternating the zeta series",
+    "label": "Alternando a série zeta",
+    "section": "Alternando a série zeta",
     "subgoals": [
-      "Write the alternating zeta series",
-      "Sum a partial series",
-      "State the limit at one"
+      "Escrever a série zeta alternada",
+      "Somar uma série parcial",
+      "Enunciar o limite em um"
     ]
   },
   {
-    "label": "Relation to the zeta function",
-    "section": "Relation to the zeta function",
+    "label": "Relação com a função zeta",
+    "section": "Relação com a função zeta",
     "subgoals": [
-      "Derive the factor relating eta and zeta",
-      "Evaluate the factor at a given s",
-      "Check against a partial sum"
+      "Deduzir o fator que relaciona eta e zeta",
+      "Calcular o valor do fator em um dado s",
+      "Conferir com uma soma parcial"
     ]
   },
   {
-    "label": "Values at even integers",
-    "section": "Values at even integers",
+    "label": "Valores em inteiros pares",
+    "section": "Valores em inteiros pares",
     "subgoals": [
-      "Use the relation at an even integer",
-      "Compute the exact closed form",
-      "Compare eta with zeta as s grows"
+      "Usar a relação em um inteiro par",
+      "Calcular a forma fechada exata",
+      "Comparar eta com zeta à medida que s cresce"
     ]
   }
 ]

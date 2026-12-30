@@ -1,19 +1,19 @@
-# Graph Homomorphisms
+# Homomorfismos de Grafos
 
-**Homomorphism:** A graph homomorphism $f: G \to H$ maps every vertex of $G$ to a vertex of $H$ so that every edge $uv$ of $G$ maps to an edge $f(u)f(v)$ of $H$. It need not be injective or surjective, and non-adjacent vertices may map to adjacent ones.
+**Homomorfismo:** Um homomorfismo de grafos $f: G \to H$ mapeia cada vértice de $G$ para um vértice de $H$ de modo que cada aresta $uv$ de $G$ seja mapeada para uma aresta $f(u)f(v)$ de $H$. Ele não precisa ser injetor nem sobrejetor, e vértices não adjacentes podem ser mapeados para vértices adjacentes.
 
-## Maps that preserve edges
+## Aplicações que preservam arestas
 
-The condition is one-directional: adjacency in $G$ forces adjacency in $H$, but adjacency in $H$ imposes nothing on the preimages. This is exactly what a coloring does: it collapses each independent color class to a single target vertex while keeping every edge visible in the target.
+A condição é unidirecional: a adjacência em $G$ força a adjacência em $H$, mas a adjacência em $H$ não impõe nada sobre as pré-imagens. É exatamente isso que uma coloração faz: ela colapsa cada classe de cor independente em um único vértice do alvo, mantendo cada aresta visível no alvo.
 
-## Worked: colorings as homomorphisms
+## Resolvido: colorações como homomorfismos
 
-1. A proper $k$-coloring of $G$ assigns one of $k$ colors so that adjacent vertices differ.
-2. Regard the colors as the vertices of $K_k$.
-3. The coloring is a homomorphism $G \to K_k$, because every edge of $G$ joins two different colors, hence an edge of $K_k$.
+1. Uma $k$-coloração própria de $G$ atribui uma entre $k$ cores de modo que vértices adjacentes tenham cores diferentes.
+2. Considere as cores como os vértices de $K_k$.
+3. A coloração é um homomorfismo $G \to K_k$, pois cada aresta de $G$ une duas cores diferentes, logo uma aresta de $K_k$.
 
-A graph is $k$-colorable exactly when it has a homomorphism to $K_k$.
+Um grafo é $k$-colorível exatamente quando possui um homomorfismo para $K_k$.
 
-## Isomorphism as the bijective case
+## Isomorfismo como o caso bijetor
 
-An isomorphism is a homomorphism that is bijective and whose inverse is also a homomorphism. Requiring only a bijective homomorphism is not enough in general, because it can identify a non-edge with an edge. The homomorphism viewpoint also gives the clique number a dual reading: a clique in $G$ is a homomorphism from $K_r$ into $G$.
+Um isomorfismo é um homomorfismo que é bijetor e cuja inversa também é um homomorfismo. Exigir apenas um homomorfismo bijetor não é suficiente em geral, pois ele pode identificar uma não aresta com uma aresta. O ponto de vista dos homomorfismos também dá ao número de clique uma leitura dual: um clique em $G$ é um homomorfismo de $K_r$ em $G$.

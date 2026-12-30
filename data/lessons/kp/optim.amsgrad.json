@@ -1,29 +1,29 @@
 [
   {
-    "label": "The maximum",
-    "section": "The maximum",
+    "label": "O máximo",
+    "section": "O máximo",
     "subgoals": [
-      "Keep the largest second moment",
-      "Never decrease it",
-      "Prevent step growth"
+      "Manter o maior segundo momento",
+      "Nunca diminuí-lo",
+      "Impedir o crescimento do passo"
     ]
   },
   {
-    "label": "The consequence",
-    "section": "The consequence",
+    "label": "A consequência",
+    "section": "A consequência",
     "subgoals": [
-      "Make steps non-increasing",
-      "Recover convergence",
-      "Accept slower response"
+      "Tornar os passos não crescentes",
+      "Recuperar a convergência",
+      "Aceitar resposta mais lenta"
     ]
   },
   {
-    "label": "When it matters",
-    "section": "When it matters",
+    "label": "Quando importa",
+    "section": "Quando isso importa",
     "subgoals": [
-      "Expect sparse settings",
-      "Expect sharp scale changes",
-      "Agree on smooth problems"
+      "Esperar cenários esparsos",
+      "Esperar mudanças bruscas de escala",
+      "Concordar em problemas suaves"
     ]
   }
 ]

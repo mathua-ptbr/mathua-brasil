@@ -1,19 +1,19 @@
-# Prediction from a fitted model
+# Predição a partir de um modelo ajustado
 
-## Substituting into the model
+## Substituindo no modelo
 
-Once a model has been fitted, prediction is arithmetic: put the new input into the formula and evaluate. For the line \(\hat{y} = 3x + 2\), the prediction at an input of 4 is 14.
+Uma vez que um modelo foi ajustado, a predição é aritmética: coloque a nova entrada na fórmula e calcule. Para a reta \(\hat{y} = 3x + 2\), a predição para uma entrada de 4 é 14.
 
-That is the whole computation, and it is the step worth checking first when a model's predictions look wrong, because the fitting is the part that has no obvious error to spot.
+Esse é todo o cálculo, e é o passo que vale a pena verificar primeiro quando as predições de um modelo parecem erradas, porque o ajuste é a parte que não tem um erro óbvio a identificar.
 
-## What a prediction is not
+## O que uma predição não é
 
-A prediction is an estimate of the average outcome at that input, not a promise about any single case. The fitted line says what the model expects, and the spread of the data around it is the uncertainty that the prediction does not contain.
+Uma predição é uma estimativa do resultado médio naquela entrada, não uma promessa sobre qualquer caso individual. A reta ajustada diz o que o modelo espera, e a dispersão dos dados em torno dela é a incerteza que a predição não contém.
 
-Reporting a prediction without that spread is the most common way a fitted model is over-trusted.
+Relatar uma predição sem essa dispersão é a forma mais comum de se confiar demais em um modelo ajustado.
 
-## Extrapolation
+## Extrapolação
 
-A model fitted on one range of inputs says nothing reliable outside it. A line through data from those inputs will happily extend past them, and the further it extends, the less the answer means, because nothing in the fitting constrained the behaviour there.
+Um modelo ajustado em um intervalo de entradas não diz nada confiável fora dele. Uma reta traçada a partir dos dados dessas entradas se estenderá alegremente além delas, e quanto mais se estende, menos a resposta significa, porque nada no ajuste restringiu o comportamento ali.
 
-The check is to compare the new input with the range of the training data before using the prediction, and to say so when it falls outside.
+A verificação é comparar a nova entrada com o intervalo dos dados de treino antes de usar a predição, e dizer isso quando ela estiver fora.

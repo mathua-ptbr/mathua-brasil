@@ -1,19 +1,19 @@
-# Goodman's formula
+# Fórmula de Goodman
 
-Goodman's formula counts the monochromatic triangles in a two-colouring of the edges from the degree sequence alone.
+A fórmula de Goodman conta os triângulos monocromáticos em uma bicoloração das arestas apenas a partir da sequência de graus.
 
-## The formula
+## A fórmula
 
-For a graph with degrees \(d_i\), the number of monochromatic triangles in the two-colouring where one colour is the graph and the other its complement is \(\binom{n}{3}-\frac12\sum_i d_i(n-1-d_i)\).
+Para um grafo com graus \(d_i\), o número de triângulos monocromáticos na bicoloração em que uma cor é o grafo e a outra é o seu complemento é \(\binom{n}{3}-\frac12\sum_i d_i(n-1-d_i)\).
 
-## The two-colour split
+## A divisão em duas cores
 
-At a vertex \(i\), the \(d_i\) edges of the graph and the \(n-1-d_i\) edges of the complement form \(d_i(n-1-d_i)\) mixed pairs. Each non-monochromatic triangle is counted twice this way.
+Em um vértice \(i\), as \(d_i\) arestas do grafo e as \(n-1-d_i\) arestas do complemento formam \(d_i(n-1-d_i)\) pares mistos. Cada triângulo não monocromático é contado duas vezes dessa forma.
 
-## The lower bound
+## A cota inferior
 
-Every two-colouring of \(K_6\) contains a monochromatic triangle, and Goodman's formula gives the exact count once the degrees are known. A regular graph minimises the mixed pairs and therefore maximises the monochromatic ones.
+Toda bicoloração de \(K_6\) contém um triângulo monocromático, e a fórmula de Goodman fornece a contagem exata uma vez conhecidos os graus. Um grafo regular minimiza os pares mistos e, portanto, maximiza os monocromáticos.
 
-To check your understanding, count all triangles, split the edges at a vertex and evaluate the formula on a degree list.
+Para verificar sua compreensão, conte todos os triângulos, divida as arestas em um vértice e calcule a fórmula a partir de uma lista de graus.
 
-Counting mixed pairs at each vertex and subtracting from all triangles gives the monochromatic count exactly.
+Contar os pares mistos em cada vértice e subtrair do total de triângulos fornece exatamente a contagem dos monocromáticos.

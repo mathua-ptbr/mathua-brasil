@@ -1,51 +1,51 @@
-# Microcanonical ensemble and phase-space volume
+# Conjunto microcanônico e volume do espaço de fase
 
-An isolated mechanical system with fixed energy $E$, volume $V$ and particle number $N$ evolves along a constant-energy hypersurface in $6N$-dimensional phase space. The **microcanonical ensemble** embodies the fundamental postulate of statistical mechanics: every accessible microstate in a thin energy shell $[E, E + \Delta E]$ is equally probable. Measuring the phase-space volume of that shell in units of Planck's cell $h^{3N}$ yields the entropy $S(E, V, N)$ and derives temperature and pressure purely from geometry.
+Um sistema mecânico isolado com energia fixa $E$, volume $V$ e número de partículas $N$ evolui ao longo de uma hipersuperfície de energia constante no espaço de fase $6N$-dimensional. O **conjunto microcanônico** incorpora o postulado fundamental da mecânica estatística: todo microestado acessível em uma fina casca de energia $[E, E + \Delta E]$ é igualmente provável. Medir o volume do espaço de fase dessa casca em unidades da célula de Planck $h^{3N}$ fornece a entropia $S(E, V, N)$ e deriva temperatura e pressão puramente da geometria.
 
-## Phase-space volume of an ideal gas and harmonic oscillator
+## Volume do espaço de fase de um gás ideal e de um oscilador harmônico
 
-A classical system with $f$ degrees of freedom has semiclassical state count $\Sigma(E) = \Gamma(E)/h^f$, where $\Gamma(E) = \int_{H \le E} d^f q\,d^f p$. For a 1D harmonic oscillator $H = p^2/(2m) + \frac{1}{2}m\omega^2 q^2 \le E$, the phase-space ellipse has semi-axes $q_{\max} = \sqrt{2E/(m\omega^2)}$ and $p_{\max} = \sqrt{2mE}$, giving area $\Gamma(E) = 2\pi E/\omega$ and $\Sigma(E) = E/(\hbar\omega)$. For $N$ ideal monatomic particles in volume $V$, the momentum sphere radius is $\sqrt{2mE}$ in $3N$ dimensions, giving scaling $\Omega \propto V^N E^{3N/2}$.
+Um sistema clássico com $f$ graus de liberdade tem contagem de estados semiclássica $\Sigma(E) = \Gamma(E)/h^f$, onde $\Gamma(E) = \int_{H \le E} d^f q\,d^f p$. Para um oscilador harmônico unidimensional $H = p^2/(2m) + \frac{1}{2}m\omega^2 q^2 \le E$, a elipse do espaço de fase tem semieixos $q_{\max} = \sqrt{2E/(m\omega^2)}$ e $p_{\max} = \sqrt{2mE}$, resultando em área $\Gamma(E) = 2\pi E/\omega$ e $\Sigma(E) = E/(\hbar\omega)$. Para $N$ partículas ideais monoatômicas em volume $V$, o raio da esfera de momento é $\sqrt{2mE}$ em $3N$ dimensões, resultando na escala $\Omega \propto V^N E^{3N/2}$.
 
-## Microcanonical temperature from d(ln Omega)/dE
+## Temperatura microcanônica a partir de d(ln Omega)/dE
 
-From $S = k_B \ln \Omega$ and $1/T = (\partial S/\partial E)_{V,N}$, the microcanonical temperature satisfies
+De $S = k_B \ln \Omega$ e $1/T = (\partial S/\partial E)_{V,N}$, a temperatura microcanônica satisfaz
 $$\frac{1}{k_B T} = \left(\frac{\partial \ln \Omega}{\partial E}\right)_{V,N}.$$
-If $\Omega(E) \propto E^{\alpha}$ with $\alpha \gg 1$, then $1/(k_B T) = \alpha / E$, yielding $E = \alpha k_B T$ immediately (so $\alpha = 3N/2$ gives $E = \frac{3}{2}Nk_B T$).
+Se $\Omega(E) \propto E^{\alpha}$ com $\alpha \gg 1$, então $1/(k_B T) = \alpha / E$, resultando imediatamente em $E = \alpha k_B T$ (assim, $\alpha = 3N/2$ fornece $E = \frac{3}{2}Nk_B T$).
 
-## Thermal equilibrium from maximizing joint multiplicity
+## Equilíbrio térmico a partir da maximização da multiplicidade conjunta
 
-When two isolated subsystems exchange energy at fixed $E_{\text{tot}} = E_1 + E_2$, the combined multiplicity $\Omega_{\text{tot}}(E_1) = \Omega_1(E_1)\Omega_2(E_{\text{tot}} - E_1)$ is maximized when $\partial \ln \Omega_{\text{tot}} / \partial E_1 = 0$:
+Quando dois subsistemas isolados trocam energia com $E_{\text{tot}} = E_1 + E_2$ fixo, a multiplicidade combinada $\Omega_{\text{tot}}(E_1) = \Omega_1(E_1)\Omega_2(E_{\text{tot}} - E_1)$ é maximizada quando $\partial \ln \Omega_{\text{tot}} / \partial E_1 = 0$:
 $$\frac{\partial \ln \Omega_1}{\partial E_1} = \frac{\partial \ln \Omega_2}{\partial E_2} \implies T_1 = T_2.$$
-Similarly, $P/T = k_B (\partial \ln \Omega / \partial V)_{E,N}$ recovers $PV = Nk_B T$ from $\Omega \propto V^N$.
+De modo análogo, $P/T = k_B (\partial \ln \Omega / \partial V)_{E,N}$ recupera $PV = Nk_B T$ a partir de $\Omega \propto V^N$.
 
-## Definition
+## Definição
 
-The **microcanonical ensemble** describes an isolated $(E, V, N)$ system with uniform probability density $\rho(\mathbf{q}, \mathbf{p}) = 1/\Omega$ over the accessible shell $[E, E + \Delta E]$. Phase-space volume $\Gamma$ has SI units $(\text{J}\cdot\text{s})^f$ matching $h^f$ ($h = 6.626 \times 10^{-34}\text{ J}\cdot\text{s}$), making $\Omega$ dimensionless.
+O **conjunto microcanônico** descreve um sistema isolado $(E, V, N)$ com densidade de probabilidade uniforme $\rho(\mathbf{q}, \mathbf{p}) = 1/\Omega$ sobre a casca acessível $[E, E + \Delta E]$. O volume do espaço de fase $\Gamma$ tem unidades do SI $(\text{J}\cdot\text{s})^f$ compatíveis com $h^f$ ($h = 6,626 \times 10^{-34}\text{ J}\cdot\text{s}$), tornando $\Omega$ adimensional.
 
-## Derivation
+## Dedução
 
-For $N$ free particles in volume $V$, the accessible coordinate volume is $V^N$ and the momentum condition $\sum_{j=1}^{3N} p_j^2 \le 2mE$ defines a $3N$-dimensional ball of radius $R = \sqrt{2mE}$ whose volume is $V_{3N}(R) = \frac{\pi^{3N/2}}{\Gamma(3N/2 + 1)} R^{3N}$. Thus $\Sigma(E, V, N) \propto V^N E^{3N/2}$. Differentiating $\ln \Sigma = N \ln V + \frac{3N}{2}\ln E + \text{const}$ yields
+Para $N$ partículas livres em volume $V$, o volume acessível de coordenadas é $V^N$ e a condição de momento $\sum_{j=1}^{3N} p_j^2 \le 2mE$ define uma bola $3N$-dimensional de raio $R = \sqrt{2mE}$ cujo volume é $V_{3N}(R) = \frac{\pi^{3N/2}}{\Gamma(3N/2 + 1)} R^{3N}$. Assim, $\Sigma(E, V, N) \propto V^N E^{3N/2}$. Derivando $\ln \Sigma = N \ln V + \frac{3N}{2}\ln E + \text{const}$ obtém-se
 $$\frac{1}{k_B T} = \left(\frac{\partial \ln \Sigma}{\partial E}\right)_{V,N} = \frac{3N}{2E} \implies E = \frac{3}{2}Nk_B T,$$
 $$\frac{P}{k_B T} = \left(\frac{\partial \ln \Sigma}{\partial V}\right)_{E,N} = \frac{N}{V} \implies PV = Nk_B T.$$
-Because $N \sim 10^{23}$, using the thin shell $\Omega = (\partial \Sigma/\partial E)\Delta E$ versus the full ball $\Sigma$ changes $\ln \Omega$ by only $O(\ln N)$, completely negligible compared to $O(N)$.
+Como $N \sim 10^{23}$, usar a casca fina $\Omega = (\partial \Sigma/\partial E)\Delta E$ em vez da bola completa $\Sigma$ altera $\ln \Omega$ em apenas $O(\ln N)$, completamente desprezível em comparação com $O(N)$.
 
-## Worked example
+## Exemplo resolvido
 
-A classical system of $f = 60$ quadratic degrees of freedom has phase-space multiplicity scaling $\Omega(E, V) = C V^{20} E^{30}$. Find its microcanonical energy $E$ at $T = 400\text{ K}$ in units of $k_B T$ and find $PV/(k_B T)$.
+Um sistema clássico com $f = 60$ graus de liberdade quadráticos tem multiplicidade do espaço de fase com escala $\Omega(E, V) = C V^{20} E^{30}$. Encontre sua energia microcanônica $E$ em $T = 400\text{ K}$ em unidades de $k_B T$ e determine $PV/(k_B T)$.
 
-Differentiating $\ln \Omega = \ln C + 20\ln V + 30\ln E$:
+Derivando $\ln \Omega = \ln C + 20\ln V + 30\ln E$:
 $$\frac{1}{k_B T} = \frac{\partial \ln \Omega}{\partial E} = \frac{30}{E} \implies E = 30\,k_B T,$$
 $$\frac{P}{k_B T} = \frac{\partial \ln \Omega}{\partial V} = \frac{20}{V} \implies \frac{PV}{k_B T} = 20.$$
-Dimensional check: $E/(k_B T) = 30$ and $PV/(k_B T) = 20$ are pure dimensionless numbers matching $N = 20$ molecules with 3 translational modes each.
+Verificação dimensional: $E/(k_B T) = 30$ e $PV/(k_B T) = 20$ são números puros adimensionais compatíveis com $N = 20$ moléculas com 3 modos translacionais cada.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In high dimensions ($N \to \infty$), nearly all volume of a $3N$-ball concentrates inside an exponentially thin skin at its boundary, explaining why $\ln \Sigma(E)$ and $\ln \Omega(E, \Delta E)$ produce identical thermodynamics. For spin systems with an upper energy bound, $\Omega(E)$ decreases above the midpoint energy, making $\partial \ln \Omega / \partial E < 0$ — physically realized as **negative absolute spin temperatures** that are *hotter* than $+\infty\text{ K}$ because they dump energy into any positive-temperature system.
+Em dimensões altas ($N \to \infty$), quase todo o volume de uma bola $3N$-dimensional concentra-se dentro de uma casca exponencialmente fina em sua fronteira, explicando por que $\ln \Sigma(E)$ e $\ln \Omega(E, \Delta E)$ produzem termodinâmicas idênticas. Para sistemas de spin com um limite superior de energia, $\Omega(E)$ diminui acima da energia do ponto médio, tornando $\partial \ln \Omega / \partial E < 0$ — fisicamente realizado como **temperaturas absolutas negativas de spin**, que são *mais quentes* que $+\infty\text{ K}$ porque transferem energia para qualquer sistema de temperatura positiva.
 
-### Common mistake
+### Erro comum
 
-Thinking that a negative microcanonical spin temperature is colder than $0\text{ K}$ gets the thermal ordering backward. Because heat flows from lower $1/T$ to higher $1/T$, negative $T$ ($1/T < 0$) is strictly hotter than positive $T$ ($1/T > 0$).
+Pensar que uma temperatura microcanônica negativa de spin é mais fria que $0\text{ K}$ inverte a ordenação térmica. Como o calor flui de menor $1/T$ para maior $1/T$, uma temperatura negativa $T$ ($1/T < 0$) é estritamente mais quente que uma temperatura positiva $T$ ($1/T > 0$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Microstates, multiplicity and Boltzmann entropy and Hamiltonian dynamics and phase space. It leads directly to Canonical ensemble and Boltzmann weights and Quantum density of states in momentum space.
+Esta aula se baseia em Microestados, multiplicidade e entropia de Boltzmann e em Dinâmica hamiltoniana e espaço de fase. Ela leva diretamente ao Conjunto canônico e pesos de Boltzmann e à Densidade quântica de estados no espaço de momento.

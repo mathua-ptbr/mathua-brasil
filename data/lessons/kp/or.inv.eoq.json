@@ -1,29 +1,29 @@
 [
   {
-    "label": "EOQ variables and cost function",
-    "section": "Definition and notation",
+    "label": "Variáveis do LEC e função de custo",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define annual demand, ordering cost, holding cost and order quantity with compatible units",
-      "Write total annual ordering plus holding cost as a function of Q",
-      "Identify the zero-lead-time and instantaneous-replenishment assumptions"
+      "Definir demanda anual, custo de pedido, custo de manutenção e quantidade do pedido com unidades compatíveis",
+      "Escrever o custo total anual de pedido mais manutenção em função de Q",
+      "Identificar as hipóteses de prazo de entrega nulo e reposição instantânea"
     ]
   },
   {
-    "label": "Square-root law derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da lei da raiz quadrada",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Differentiate total cost and set the marginal cost to zero",
-      "Use the second derivative to prove the stationary point is a minimum",
-      "Show that ordering and holding costs are equal at the EOQ and derive the total cost formula"
+      "Derivar o custo total e igualar o custo marginal a zero",
+      "Usar a segunda derivada para provar que o ponto estacionário é um mínimo",
+      "Mostrar que os custos de pedido e de manutenção são iguais no LEC e deduzir a fórmula do custo total"
     ]
   },
   {
-    "label": "EOQ numeric application",
-    "section": "Algorithm and worked example",
+    "label": "Aplicação numérica do LEC",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute the economic order quantity from demand, setup cost and holding cost",
-      "Evaluate minimum annual cost and order frequency at the EOQ",
-      "Check that holding cost is annual per-unit cost before substituting"
+      "Calcular a quantidade econômica de pedido a partir da demanda, do custo de preparação e do custo de manutenção",
+      "Avaliar o custo anual mínimo e a frequência de pedidos no LEC",
+      "Verificar se o custo de manutenção é o custo anual por unidade antes de substituir"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two-point rule",
-    "section": "The two-point rule",
+    "label": "A regra de dois pontos",
+    "section": "A regra de dois pontos",
     "subgoals": [
-      "Apply the symmetric nodes",
-      "Use unit weights",
-      "Scale to the interval"
+      "Aplicar os nós simétricos",
+      "Usar pesos unitários",
+      "Escalar para o intervalo"
     ]
   },
   {
-    "label": "The three-point rule",
-    "section": "The three-point rule",
+    "label": "A regra de três pontos",
+    "section": "A regra de três pontos",
     "subgoals": [
-      "Use the outer weights 5/9",
-      "Include the centre weight 8/9",
-      "Evaluate the polynomial"
+      "Usar os pesos externos 5/9",
+      "Incluir o peso central 8/9",
+      "Calcular o valor do polinômio"
     ]
   },
   {
-    "label": "Changing the interval",
-    "section": "Changing the interval",
+    "label": "Mudança de intervalo",
+    "section": "Mudança de intervalo",
     "subgoals": [
-      "Find the midpoint",
-      "Find the half-length",
-      "Scale the nodes and weights"
+      "Encontrar o ponto médio",
+      "Encontrar a metade do comprimento",
+      "Escalar os nós e os pesos"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Continuity and Its Algebra
+# Continuidade e sua álgebra
 
-**Continuity:** a function is continuous at a point when its limit there equals its value there, and continuous on a set when it is continuous at every point of the set.
+**Continuidade:** uma função é contínua em um ponto quando seu limite nesse ponto é igual ao seu valor nesse ponto, e contínua em um conjunto quando é contínua em todos os pontos do conjunto.
 
-## The definition
+## A definição
 
-A function is continuous at a point when the limit of the function as its input approaches the point exists, is finite, and equals the value of the function at the point. Continuity on a set means continuity at every point of the set. The definition can be read in terms of epsilon and delta without the punctured condition: a small change in the input produces a small change in the output. Discontinuities come in kinds, from removable jumps to raising the value at one point while the limit stays fixed.
+Uma função é contínua em um ponto quando o limite da função, à medida que sua entrada se aproxima do ponto, existe, é finito e é igual ao valor da função no ponto. Continuidade em um conjunto significa continuidade em todos os pontos do conjunto. A definição pode ser lida em termos de épsilon e delta sem a condição de ponto perfurado: uma pequena variação na entrada produz uma pequena variação na saída. As descontinuidades vêm em tipos, desde saltos removíveis até elevar o valor em um ponto enquanto o limite permanece fixo.
 
-## The algebra of continuity
+## A álgebra da continuidade
 
-Continuity is preserved by the usual operations. If two functions are continuous at a point then their sum, difference and product are continuous there, and their quotient is continuous there provided the denominator does not vanish. The composition of continuous functions is continuous, because a small change in the inner output produces a small change in the outer value. These rules are proved by transferring the algebra of limits through the sequential criterion, and they assemble the continuity of any expression built from continuous parts.
+A continuidade é preservada pelas operações usuais. Se duas funções são contínuas em um ponto, então sua soma, diferença e produto são contínuos nesse ponto, e seu quociente é contínuo nesse ponto desde que o denominador não se anule. A composição de funções contínuas é contínua, porque uma pequena variação na saída interna produz uma pequena variação no valor externo. Essas regras são provadas transferindo a álgebra dos limites por meio do critério sequencial, e elas montam a continuidade de qualquer expressão construída a partir de partes contínuas.
 
-## Elementary functions
+## Funções elementares
 
-Polynomials are continuous everywhere because they are built from the identity and constants by sums and products. Rational functions are continuous wherever their denominators do not vanish, so their discontinuities sit exactly at the zeros of the denominator. The exponential is continuous on the whole line, and the logarithm on the positive reals, while the trigonometric functions are continuous where they are defined. Recognising an elementary function as continuous on an interval is the usual first step before quoting a theorem that needs continuity there.
+Os polinômios são contínuos em toda parte porque são construídos a partir da identidade e de constantes por somas e produtos. As funções racionais são contínuas onde quer que seus denominadores não se anulem, de modo que suas descontinuidades ficam exatamente nos zeros do denominador. A exponencial é contínua em toda a reta, e o logaritmo nos reais positivos, enquanto as funções trigonométricas são contínuas onde estão definidas. Reconhecer uma função elementar como contínua em um intervalo é o primeiro passo usual antes de invocar um teorema que precise de continuidade nesse intervalo.

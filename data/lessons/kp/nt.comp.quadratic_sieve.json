@@ -1,29 +1,29 @@
 [
   {
-    "label": "The factor base",
-    "section": "The factor base",
+    "label": "A base de fatores",
+    "section": "A base de fatores",
     "subgoals": [
-      "Choose a bound",
-      "Test residues",
-      "Count the base"
+      "Escolher um limite",
+      "Testar resíduos",
+      "Contar a base"
     ]
   },
   {
-    "label": "Relations",
-    "section": "Relations",
+    "label": "Relações",
+    "section": "Relações",
     "subgoals": [
-      "Evaluate the polynomial",
-      "Test smoothness",
-      "Record exponents"
+      "Calcular o valor do polinômio",
+      "Testar a suavidade",
+      "Registrar os expoentes"
     ]
   },
   {
-    "label": "Linear algebra",
-    "section": "Linear algebra",
+    "label": "Álgebra linear",
+    "section": "Álgebra linear",
     "subgoals": [
-      "Reduce modulo two",
-      "Find a dependency",
-      "Build a square"
+      "Reduzir módulo dois",
+      "Encontrar uma dependência",
+      "Construir um quadrado"
     ]
   }
 ]

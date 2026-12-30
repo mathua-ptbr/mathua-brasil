@@ -1,29 +1,29 @@
 [
   {
-    "label": "Twin pairs",
-    "section": "Twin pairs",
+    "label": "Pares de primos gêmeos",
+    "section": "Pares gêmeos",
     "subgoals": [
-      "State the governing relation for twin primes",
-      "Identify the quantities in the twin pairs step",
-      "Carry out the twin pairs computation"
+      "Enunciar a relação que rege os primos gêmeos",
+      "Identificar as quantidades na etapa de pares de primos gêmeos",
+      "Realizar o cálculo dos pares de primos gêmeos"
     ]
   },
   {
-    "label": "Searching upward",
-    "section": "Searching upward",
+    "label": "Busca crescente",
+    "section": "Buscando para cima",
     "subgoals": [
-      "State the governing relation for twin primes",
-      "Identify the quantities in the searching upward step",
-      "Carry out the searching upward computation"
+      "Enunciar a relação que rege os primos gêmeos",
+      "Identificar as quantidades na etapa de busca crescente",
+      "Realizar o cálculo da busca crescente"
     ]
   },
   {
-    "label": "Testing a candidate",
-    "section": "Testing a candidate",
+    "label": "Testar um candidato",
+    "section": "Testando um candidato",
     "subgoals": [
-      "State the governing relation for twin primes",
-      "Identify the quantities in the testing a candidate step",
-      "Carry out the testing a candidate computation"
+      "Enunciar a relação que rege os primos gêmeos",
+      "Identificar as quantidades na etapa de testar um candidato",
+      "Realizar o cálculo de testar um candidato"
     ]
   }
 ]

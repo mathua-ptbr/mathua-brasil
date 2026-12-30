@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fixed-charge and cut definitions",
-    "section": "Definition and notation",
+    "label": "Definições de custo fixo e de corte",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define binary arc-opening variables, fixed charges, capacities and linking constraints",
-      "Write the capacity cut inequality for a source-sink cut",
-      "State the difference between uncapacitated network design and Steiner tree connectivity"
+      "Definir variáveis binárias de abertura de arco, custos fixos, capacidades e restrições de acoplamento",
+      "Escrever a desigualdade de corte de capacidade para um corte fonte-sumidouro",
+      "Enunciar a diferença entre projeto de rede sem capacidade e conectividade de árvore de Steiner"
     ]
   },
   {
-    "label": "Cut separation and LP relaxation",
-    "section": "Assumptions and derivation",
+    "label": "Separação de cortes e relaxação linear",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the cut capacity inequality by summing flow conservation over a node subset",
-      "Explain why y=x/U relaxation underprices fixed capacity",
-      "Determine the minimum number of identical arcs needed from demand and arc capacity"
+      "Deduzir a desigualdade de capacidade de corte somando a conservação de fluxo sobre um subconjunto de nós",
+      "Explicar por que a relaxação y=x/U subestima o custo da capacidade fixa",
+      "Determinar o número mínimo de arcos idênticos necessários a partir da demanda e da capacidade do arco"
     ]
   },
   {
-    "label": "Network design cost calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de custo de projeto de rede",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute total fixed plus variable cost for a two-arc design",
-      "Count crossing edges in a complete graph cut from partition sizes",
-      "Calculate minimum opening cost for parallel capacity arcs meeting a demand"
+      "Calcular o custo total fixo mais variável para um projeto de dois arcos",
+      "Contar arestas de corte em um grafo completo a partir dos tamanhos da partição",
+      "Calcular o custo mínimo de abertura para arcos de capacidade paralelos que atendem a uma demanda"
     ]
   }
 ]

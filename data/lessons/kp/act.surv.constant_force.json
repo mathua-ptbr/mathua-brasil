@@ -1,29 +1,29 @@
 [
   {
-    "label": "Constant force implied by annual mortality",
-    "section": "Constant force implied by annual mortality",
+    "label": "Força constante implícita pela mortalidade anual",
+    "section": "Força constante implícita pela mortalidade anual",
     "subgoals": [
-      "Invert $p_x=e^{-\\mu}$ to obtain the constant force $\\mu$",
-      "Compute fractional survival $(1-q_x)^s$ under constant force",
-      "Extend constant force over $t$ years as $(1-q_x)^t$"
+      "Inverter $p_x=e^{-\\mu}$ para obter a força constante $\\mu$",
+      "Calcular a sobrevivência fracionária $(1-q_x)^s$ sob força constante",
+      "Estender a força constante ao longo de $t$ anos como $(1-q_x)^t$"
     ]
   },
   {
-    "label": "Survival over t years under constant force",
-    "section": "Survival over t years under constant force",
+    "label": "Sobrevivência ao longo de t anos sob força constante",
+    "section": "Sobrevivência ao longo de t anos sob força constante",
     "subgoals": [
-      "Derive Balducci survival from $q_{x+s}=(1-s)q_x$",
-      "Evaluate Balducci ${}_s p_x$ and compare it with UDD at the midpoint",
-      "Check the Balducci endpoints at $s=0$ and $s=1$"
+      "Deduzir a sobrevivência de Balducci a partir de $q_{x+s}=(1-s)q_x$",
+      "Calcular ${}_s p_x$ de Balducci e comparar com UDD no ponto médio",
+      "Verificar os extremos de Balducci em $s=0$ e $s=1$"
     ]
   },
   {
-    "label": "Balducci fractional survival",
-    "section": "Balducci fractional survival",
+    "label": "Sobrevivência fracionária de Balducci",
+    "section": "Sobrevivência fracionária de Balducci",
     "subgoals": [
-      "Compare UDD, constant force and Balducci at the same $q_x$ and $s$",
-      "Explain the ordering of the three fractional survival curves",
-      "Identify boundary failure at $q_x=1$"
+      "Comparar UDD, força constante e Balducci com o mesmo $q_x$ e $s$",
+      "Explicar a ordenação das três curvas de sobrevivência fracionária",
+      "Identificar a falha de fronteira em $q_x=1$"
     ]
   }
 ]

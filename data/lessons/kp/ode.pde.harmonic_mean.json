@@ -1,29 +1,29 @@
 [
   {
-    "label": "Average over a circle",
-    "section": "Average over a circle",
+    "label": "Média sobre um círculo",
+    "section": "Média sobre uma circunferência",
     "subgoals": [
-      "Write the circular average",
-      "Set the radius",
-      "Equate the average to the centre value"
+      "Escrever a média circular",
+      "Definir o raio",
+      "Igualar a média ao valor no centro"
     ]
   },
   {
-    "label": "Consequence for maxima",
-    "section": "Consequence for maxima",
+    "label": "Consequência para máximos",
+    "section": "Consequência para máximos",
     "subgoals": [
-      "Bound the average by the maximum",
-      "Assume a strict interior maximum",
-      "Reach the contradiction"
+      "Limitar a média pelo máximo",
+      "Supor um máximo interior estrito",
+      "Chegar à contradição"
     ]
   },
   {
-    "label": "The converse",
-    "section": "The converse",
+    "label": "A recíproca",
+    "section": "A recíproca",
     "subgoals": [
-      "Expand the average in the radius",
-      "Isolate the Laplacian term",
-      "Conclude harmonicity"
+      "Expandir a média em relação ao raio",
+      "Isolar o termo laplaciano",
+      "Concluir a harmonicidade"
     ]
   }
 ]

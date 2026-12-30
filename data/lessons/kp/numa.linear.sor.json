@@ -1,29 +1,29 @@
 [
   {
-    "label": "Relaxation",
-    "section": "Relaxation",
+    "label": "Relaxação",
+    "section": "Relaxação",
     "subgoals": [
-      "Explain the idea behind relaxation.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da relaxação.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Choosing Omega",
-    "section": "Choosing Omega",
+    "label": "Escolha de ômega",
+    "section": "Escolha de Ômega",
     "subgoals": [
-      "Explain the idea behind choosing omega.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da escolha de ômega.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Explain the idea behind convergence.",
-      "Apply the method to a worked numerical example.",
-      "Check the result for consistency and accuracy."
+      "Explicar a ideia por trás da convergência.",
+      "Aplicar o método a um exemplo numérico resolvido.",
+      "Verificar o resultado quanto à consistência e à precisão."
     ]
   }
 ]

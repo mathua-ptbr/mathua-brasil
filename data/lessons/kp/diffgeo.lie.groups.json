@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Abstract Lie groups using smooth group operations, homogeneity and quotient manifolds",
-      "Identify the ambient space, dimension and edge conditions in smooth group operations, homogeneity and quotient manifolds",
-      "Distinguish the intrinsic notion in Abstract Lie groups from a coordinate description"
+      "Enunciar a definição de grupos de Lie abstratos usando operações de grupo suaves, homogeneidade e variedades quociente",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em operações de grupo suaves, homogeneidade e variedades quociente",
+      "Distinguir a noção intrínseca em grupos de Lie abstratos de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Abstract Lie groups with every hypothesis on smooth group operations, homogeneity and quotient manifolds",
-      "Reconstruct the proof step for smooth group operations, homogeneity and quotient manifolds in Abstract Lie groups",
-      "Locate where each hypothesis on smooth group operations, homogeneity and quotient manifolds is used in the proof"
+      "Enunciar o teorema para grupos de Lie abstratos com todas as hipóteses sobre operações de grupo suaves, homogeneidade e variedades quociente",
+      "Reconstruir o passo da demonstração para operações de grupo suaves, homogeneidade e variedades quociente em grupos de Lie abstratos",
+      "Localizar onde cada hipótese sobre operações de grupo suaves, homogeneidade e variedades quociente é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Abstract Lie groups step by step",
-      "Test a limiting case or counterexample for smooth group operations, homogeneity and quotient manifolds",
-      "Correct the misconception about smooth group operations, homogeneity and quotient manifolds with explicit conditions"
+      "Realizar o cálculo resolvido para grupos de Lie abstratos passo a passo",
+      "Testar um caso limite ou contraexemplo para operações de grupo suaves, homogeneidade e variedades quociente",
+      "Corrigir o equívoco sobre operações de grupo suaves, homogeneidade e variedades quociente com condições explícitas"
     ]
   }
 ]

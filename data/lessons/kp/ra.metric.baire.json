@@ -1,29 +1,29 @@
 [
   {
-    "label": "Nowhere dense and meagre",
-    "section": "Nowhere dense and meagre",
+    "label": "Conjuntos densos em lugar nenhum e magros",
+    "section": "Conjuntos densos em lugar nenhum e magros",
     "subgoals": [
-      "Define nowhere dense and meagre",
-      "Forbid a meagre cover",
-      "Turn the denial into existence"
+      "Definir conjunto denso em lugar nenhum e conjunto magro",
+      "Impedir uma cobertura magra",
+      "Transformar a negação em existência"
     ]
   },
   {
-    "label": "The nested-ball proof",
-    "section": "The nested-ball proof",
+    "label": "A prova das bolas encaixadas",
+    "section": "A demonstração por bolas encaixadas",
     "subgoals": [
-      "Assume a meagre cover",
-      "Choose shrinking balls avoiding each set",
-      "Find a point in no set of the cover"
+      "Supor uma cobertura magra",
+      "Escolher bolas encolhendo que evitam cada conjunto",
+      "Encontrar um ponto que não pertence a nenhum conjunto da cobertura"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Apply it to the real line",
-      "Show generic functions are nowhere continuous",
-      "Prove a dense set of well-behaved points exists"
+      "Aplicar à reta real",
+      "Mostrar que funções genéricas são descontínuas em todo ponto",
+      "Provar que existe um conjunto denso de pontos bem comportados"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why the pivot size matters",
-    "section": "Why the pivot size matters",
+    "label": "Por que o tamanho do pivô importa",
+    "section": "Por que o tamanho do pivô importa",
     "subgoals": [
-      "Look at the current column",
-      "Choose the largest entry",
-      "Swap its row into the pivot position"
+      "Observe a coluna atual",
+      "Escolha a maior entrada",
+      "Troque sua linha para a posição do pivô"
     ]
   },
   {
-    "label": "Worked: avoiding a small pivot",
-    "section": "Worked: avoiding a small pivot",
+    "label": "Resolvido: evitando um pivô pequeno",
+    "section": "Resolvido: evitando um pivô pequeno",
     "subgoals": [
-      "Spot the tiny candidate pivot",
-      "Swap the rows",
-      "Recompute with a healthy pivot"
+      "Identifique o candidato a pivô minúsculo",
+      "Troque as linhas",
+      "Recalcule com um pivô saudável"
     ]
   },
   {
-    "label": "The guarantee and its limits",
-    "section": "The guarantee and its limits",
+    "label": "A garantia e seus limites",
+    "section": "A garantia e seus limites",
     "subgoals": [
-      "State the bound on the multipliers",
-      "Mention the constructed counterexamples",
-      "Recognise the singular case"
+      "Enuncie a cota para os multiplicadores",
+      "Mencione os contraexemplos construídos",
+      "Reconheça o caso singular"
     ]
   }
 ]

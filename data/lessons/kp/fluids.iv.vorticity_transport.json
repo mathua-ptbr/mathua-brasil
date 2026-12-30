@@ -1,29 +1,29 @@
 [
   {
-    "label": "Vorticity stretching by velocity gradients",
-    "section": "Vorticity stretching by velocity gradients",
+    "label": "Estiramento da vorticidade por gradientes de velocidade",
+    "section": "Estiramento da vorticidade por gradientes de velocidade",
     "subgoals": [
-      "Write the incompressible vorticity transport equation with stretching and diffusion",
-      "Compute the vortex stretching term for axial vorticity and axial strain",
-      "Explain why stretching amplifies vorticity in three dimensions but not in pure 2D"
+      "Escrever a equação de transporte da vorticidade para escoamento incompressível com estiramento e difusão",
+      "Calcular o termo de estiramento do vórtice para vorticidade axial e deformação axial",
+      "Explicar por que o estiramento amplifica a vorticidade em três dimensões, mas não em 2D puro"
     ]
   },
   {
-    "label": "Viscous diffusion of a vorticity mode",
-    "section": "Viscous diffusion of a vorticity mode",
+    "label": "Difusão viscosa de um modo de vorticidade",
+    "section": "Difusão viscosa de um modo de vorticidade",
     "subgoals": [
-      "Solve the vorticity diffusion equation for a Fourier mode",
-      "Compute the remaining fraction of a diffusing vorticity mode",
-      "Explain why viscosity damps high-wavenumber structures faster"
+      "Resolver a equação de difusão da vorticidade para um modo de Fourier",
+      "Calcular a fração restante de um modo de vorticidade em difusão",
+      "Explicar por que a viscosidade amortece estruturas de alto número de onda mais rapidamente"
     ]
   },
   {
-    "label": "Viscous vorticity diffusion time",
-    "section": "Viscous vorticity diffusion time",
+    "label": "Tempo de difusão viscosa da vorticidade",
+    "section": "Tempo de difusão viscosa da vorticidade",
     "subgoals": [
-      "Estimate viscous vorticity diffusion time as L\u00b2/nu",
-      "Use consistent units when length is in millimetres and viscosity in mm\u00b2/s",
-      "Compare diffusion times across fluids with different kinematic viscosity"
+      "Estimar o tempo de difusão viscosa da vorticidade como L²/nu",
+      "Usar unidades consistentes quando o comprimento está em milímetros e a viscosidade em mm²/s",
+      "Comparar tempos de difusão entre fluidos com diferentes viscosidades cinemáticas"
     ]
   }
 ]

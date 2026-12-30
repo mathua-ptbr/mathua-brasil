@@ -1,15 +1,15 @@
-# The Trapezoid Rule
+# A Regra do Trapézio
 
-**Trapezoid rule:** estimate the integral over one interval by the area of the trapezoid under the straight line joining the two endpoint values.
+**Regra do trapézio:** estimar a integral em um intervalo pela área do trapézio sob a reta que une os dois valores nos extremos.
 
-## Replacing the curve by a chord
+## Substituindo a curva por uma corda
 
-The integral is the area under the curve. The trapezoid rule replaces the curve on the interval by the chord joining its endpoints and takes the area of the resulting trapezoid, which is the width times the average of the two endpoint values. It is exact for straight lines and is the simplest of all quadrature rules.
+A integral é a área sob a curva. A regra do trapézio substitui a curva no intervalo pela corda que une seus extremos e toma a área do trapézio resultante, que é a largura vezes a média dos dois valores nos extremos. Ela é exata para retas e é a mais simples de todas as regras de quadratura.
 
-## Worked: the square over an interval
+## Exemplo resolvido: a função quadrado em um intervalo
 
-For the square function on the interval from nought to one, the endpoint values are nought and one, so the estimate is one half of their sum, which is 0.5. Over the interval from one to two the endpoint values are one and four, so the estimate is three halves of their sum, which is 2.5. The exact integrals are one third and seven thirds, so the rule overestimates a convex function.
+Para a função quadrado no intervalo de zero a um, os valores nos extremos são zero e um, então a estimativa é metade da soma deles, que é 0,5. No intervalo de um a dois, os valores nos extremos são um e quatro, então a estimativa é três meios da soma deles, que é 2,5. As integrais exatas são um terço e sete terços, então a regra superestima uma função convexa.
 
-## When it is exact and when it is not
+## Quando ela é exata e quando não é
 
-The trapezoid rule is exact whenever the function is a straight line, so its error comes from the curvature. For a convex function it overestimates, and for a concave function it underestimates, because the chord lies on one side of the curve. The error is proportional to the cube of the width times the second derivative, which is why the rule improves quickly as the interval shrinks.
+A regra do trapézio é exata sempre que a função é uma reta, então seu erro vem da curvatura. Para uma função convexa ela superestima, e para uma função côncava ela subestima, porque a corda fica de um lado da curva. O erro é proporcional ao cubo da largura vezes a segunda derivada, e é por isso que a regra melhora rapidamente à medida que o intervalo diminui.

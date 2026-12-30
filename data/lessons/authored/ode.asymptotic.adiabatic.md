@@ -1,19 +1,19 @@
-# Adiabatic invariants
+# Invariantes adiabáticos
 
-An adiabatic invariant is a quantity that stays nearly constant when a parameter of a Hamiltonian system changes slowly. Action variables are the standard example, and their invariance explains the long-term order of slowly forced oscillators.
+Um invariante adiabático é uma quantidade que permanece quase constante quando um parâmetro de um sistema hamiltoniano varia lentamente. As variáveis de ação são o exemplo padrão, e sua invariância explica a ordem de longo prazo de osciladores forçados lentamente.
 
-## Action variable
+## Variável de ação
 
-The action is the area enclosed by an orbit in phase space divided by two pi. For an oscillator it equals the energy divided by the frequency, so it measures amplitude squared times frequency.
+A ação é a área delimitada por uma órbita no espaço de fase dividida por dois pi. Para um oscilador, ela é igual à energia dividida pela frequência, de modo que mede a amplitude ao quadrado vezes a frequência.
 
-## Slow parameter change
+## Variação lenta de parâmetro
 
-When a parameter changes on a time scale much longer than the period, the action changes by an amount of order the small parameter per period. The accumulated change stays bounded instead of growing.
+Quando um parâmetro varia em uma escala de tempo muito maior que o período, a ação varia por uma quantidade da ordem do parâmetro pequeno por período. A variação acumulada permanece limitada em vez de crescer.
 
-## Consequence
+## Consequência
 
-If the frequency rises while the action is fixed, the energy rises in proportion. A swing pumped slowly gains amplitude, and the invariant predicts the gain without solving the full equation.
+Se a frequência aumenta enquanto a ação é mantida fixa, a energia aumenta em proporção. Um balanço impulsionado lentamente ganha amplitude, e o invariante prevê o ganho sem resolver a equação completa.
 
-To check your understanding, write the action integral, compare the two time scales and hold the action fixed.
+Para verificar sua compreensão, escreva a integral de ação, compare as duas escalas de tempo e mantenha a ação fixa.
 
-The invariant is approximate rather than exact, but its error stays bounded for exponentially long times in many systems.
+O invariante é aproximado e não exato, mas seu erro permanece limitado por tempos exponencialmente longos em muitos sistemas.

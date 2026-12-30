@@ -1,29 +1,29 @@
 [
   {
-    "label": "Local maxima and minima",
-    "section": "Local maximum and minimum points",
+    "label": "Máximos e mínimos locais",
+    "section": "Pontos de máximo e mínimo locais",
     "subgoals": [
-      "Pin local extrema via neighborhoods",
-      "Connect extrema to flat tangents",
-      "Preview the critical-point hunt"
+      "Identificar extremos locais por meio de vizinhanças",
+      "Relacionar extremos a tangentes horizontais",
+      "Prévia da busca por pontos críticos"
     ]
   },
   {
-    "label": "Finding critical points",
-    "section": "How to calculate the points of local maximum and minimum",
+    "label": "Encontrando pontos críticos",
+    "section": "Como calcular os pontos de máximo e mínimo locais",
     "subgoals": [
-      "Solve f'(x) = 0",
-      "Include points where f' is undefined",
-      "Check x^3-3x gives x = -1, 1"
+      "Resolver f'(x) = 0",
+      "Incluir pontos em que f' não está definida",
+      "Verificar que x^3-3x fornece x = -1, 1"
     ]
   },
   {
-    "label": "Worked classification",
-    "section": "Example 1",
+    "label": "Classificação resolvida",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Solve f'(x) = 0 for the worked cubic",
-      "List all candidates before classifying",
-      "Confirm none are missed"
+      "Resolver f'(x) = 0 para a cúbica do exemplo",
+      "Listar todos os candidatos antes de classificar",
+      "Confirmar que nenhum foi omitido"
     ]
   }
 ]

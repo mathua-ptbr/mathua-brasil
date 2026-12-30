@@ -1,29 +1,29 @@
 [
   {
-    "label": "One rotation",
-    "section": "One rotation",
+    "label": "Uma rotação",
+    "section": "Uma rotação",
     "subgoals": [
-      "Choose the rotation angle",
-      "Zero the chosen entry",
-      "Limit the affected rows"
+      "Escolher o ângulo de rotação",
+      "Zerar a entrada escolhida",
+      "Limitar as linhas afetadas"
     ]
   },
   {
-    "label": "A sweep",
-    "section": "A sweep",
+    "label": "Uma varredura",
+    "section": "Uma varredura",
     "subgoals": [
-      "Count the pairs",
-      "Repeat the sweep",
-      "State the convergence order"
+      "Contar os pares",
+      "Repetir a varredura",
+      "Enunciar a ordem de convergência"
     ]
   },
   {
-    "label": "Guarantees",
-    "section": "Guarantees",
+    "label": "Garantias",
+    "section": "Garantias",
     "subgoals": [
-      "Preserve the spectrum",
-      "Compare with QR",
-      "Explain the robustness"
+      "Preservar o espectro",
+      "Comparar com QR",
+      "Explicar a robustez"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Repeatedly adding the identity",
-    "section": "Repeatedly adding the identity",
+    "label": "Somando repetidamente o elemento neutro",
+    "section": "Somando repetidamente o elemento neutro",
     "subgoals": [
-      "Sum copies of 1",
-      "Detect the least zero sum",
-      "Split a composite into smaller factors"
+      "Somar cópias de 1",
+      "Detectar a menor soma nula",
+      "Decompor um número composto em fatores menores"
     ]
   },
   {
-    "label": "Prime fields and their characteristic",
-    "section": "Prime fields and their characteristic",
+    "label": "Corpos primos e sua característica",
+    "section": "Corpos primos e sua característica",
     "subgoals": [
-      "Embed Z_p by sending k to k times 1",
-      "Embed Q when no sum vanishes",
-      "Conclude the characteristic is 0 or prime"
+      "Mergulhar Z_p enviando k em k vezes 1",
+      "Mergulhar Q quando nenhuma soma se anula",
+      "Concluir que a característica é 0 ou prima"
     ]
   },
   {
-    "label": "Worked: F_9 has characteristic 3, not 9",
-    "section": "Worked: F_9 has characteristic 3, not 9",
+    "label": "Resolvido: F_9 tem característica 3, não 9",
+    "section": "Resolvido: F_9 tem característica 3, não 9",
     "subgoals": [
-      "Locate F_3 inside F_9",
-      "Check 1 + 1 + 1 = 0",
-      "Separate order from characteristic"
+      "Localizar F_3 dentro de F_9",
+      "Verificar 1 + 1 + 1 = 0",
+      "Separar ordem de característica"
     ]
   }
 ]

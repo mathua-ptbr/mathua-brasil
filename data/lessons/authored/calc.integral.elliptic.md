@@ -1,43 +1,43 @@
-# Elliptic integrals
+# Integrais elípticas
 
-Elliptic integrals arise when arc lengths and periods cannot be written with elementary functions. The two complete integrals of Legendre are the most common.
+As integrais elípticas surgem quando comprimentos de arco e períodos não podem ser escritos com funções elementares. As duas integrais completas de Legendre são as mais comuns.
 
-## The first kind
+## A primeira espécie
 
-The complete elliptic integral of the first kind is
+A integral elíptica completa de primeira espécie é
 \[
 K(k)=\int_0^{\pi/2}\frac{d\theta}{\sqrt{1-k^2\sin^2\theta}}.
 \]
-The parameter \(k\) is the modulus. At \(k=0\) the integrand is 1 and \(K(0)=\pi/2\). As \(k\) approaches 1 the integral grows without bound.
+O parâmetro \(k\) é o módulo. Em \(k=0\) o integrando é 1 e \(K(0)=\pi/2\). À medida que \(k\) se aproxima de 1, a integral cresce sem limite.
 
-The Maclaurin series is
+A série de Maclaurin é
 \[
 K(k)=\frac{\pi}{2}\sum_{n=0}^{\infty}\left(\frac{(2n)!}{2^{2n}(n!)^2}\right)^2k^{2n}.
 \]
-The first coefficients are 1, \(1/4\), \(9/64\) and \(25/256\). The series converges for \(|k|<1\).
+Os primeiros coeficientes são 1, \(1/4\), \(9/64\) e \(25/256\). A série converge para \(|k|<1\).
 
-## The second kind
+## A segunda espécie
 
-The complete elliptic integral of the second kind is
+A integral elíptica completa de segunda espécie é
 \[
 E(k)=\int_0^{\pi/2}\sqrt{1-k^2\sin^2\theta}\,d\theta.
 \]
-It measures the quarter circumference of an ellipse with eccentricity \(k\). At \(k=0\) it equals \(\pi/2\), and at \(k=1\) it equals 1.
+Ela mede o quarto do comprimento da circunferência de uma elipse com excentricidade \(k\). Em \(k=0\) ela é igual a \(\pi/2\), e em \(k=1\) ela é igual a 1.
 
-Its series is
+Sua série é
 \[
 E(k)=\frac{\pi}{2}\left[1-\sum_{n=1}^{\infty}\left(\frac{(2n)!}{2^{2n}(n!)^2}\right)^2\frac{k^{2n}}{2n-1}\right].
 \]
-The coefficients are negative after the constant term. The first correction is \(-k^2/4\), the second is \(-3k^4/64\).
+Os coeficientes são negativos após o termo constante. A primeira correção é \(-k^2/4\), a segunda é \(-3k^4/64\).
 
-## The arithmetic-geometric mean
+## A média aritmético-geométrica
 
-The arithmetic-geometric mean gives a rapidly convergent way to compute \(K\). Start with \(a_0=1\) and \(b_0=\sqrt{1-k^2}\). Iterate
+A média aritmético-geométrica fornece uma maneira de convergência rápida para calcular \(K\). Comece com \(a_0=1\) e \(b_0=\sqrt{1-k^2}\). Itere
 \[
 a_{n+1}=\frac{a_n+b_n}{2},\qquad b_{n+1}=\sqrt{a_nb_n}.
 \]
-Both sequences converge to the same limit, the AGM. Then
+Ambas as sequências convergem para o mesmo limite, a MAG. Então
 \[
 K(k)=\frac{\pi}{2\,\mathrm{AGM}(1,\sqrt{1-k^2})}.
 \]
-Each iteration roughly doubles the number of correct digits. Ten iterations are usually enough for ten decimal places.
+Cada iteração aproximadamente dobra o número de dígitos corretos. Dez iterações costumam ser suficientes para dez casas decimais.

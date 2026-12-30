@@ -1,39 +1,39 @@
-# Dual pairs
+# Pares duais
 
-A dual pair $(X,Y,\langle\cdot,\cdot\rangle)$ is a vector space $X$ paired with a space $Y$ of linear functionals through a nondegenerate bilinear form. Dual pairs organize weak topologies, polar sets and the Hahn-Banach duality between subspaces and annihilators without choosing a norm.
+Um par dual $(X,Y,\langle\cdot,\cdot\rangle)$ é um espaço vetorial $X$ emparelhado com um espaço $Y$ de funcionais lineares por meio de uma forma bilinear não degenerada. Os pares duais organizam as topologias fracas, os conjuntos polares e a dualidade de Hahn-Banach entre subespaços e anuladores sem escolher uma norma.
 
-## Bilinear pairings and weak topology
+## Emparelhamentos bilineares e topologia fraca
 
-Let $X$ and $Y$ be vector spaces over the same field. A bilinear form $\langle\cdot,\cdot\rangle:X\times Y\to\mathbb{F}$ is **separating** when for every nonzero $x\in X$ there exists $y\in Y$ with $\langle x,y\rangle\ne0$, and for every nonzero $y\in Y$ there exists $x\in X$ with $\langle x,y\rangle\ne0$. A dual pair is a triple $(X,Y,\langle\cdot,\cdot\rangle)$ satisfying this condition. The weak topology $\sigma(X,Y)$ is the initial topology for the maps $x\mapsto\langle x,y\rangle$ with $y\in Y$; its basic neighborhoods of $x_0$ are finite intersections of sets $\{x:|\langle x-x_0,y_i\rangle|<\varepsilon\}$. Separation of points makes $\sigma(X,Y)$ Hausdorff. On a normed space the usual dual pair is $(X,X^*)$ with $\langle x,f\rangle=f(x)$, and the weak topology $\sigma(X,X^*)$ is exactly the weak topology of $X$.
+Sejam $X$ e $Y$ espaços vetoriais sobre o mesmo corpo. Uma forma bilinear $\langle\cdot,\cdot\rangle:X\times Y\to\mathbb{F}$ é **separante** quando, para todo $x\in X$ não nulo, existe $y\in Y$ com $\langle x,y\rangle\ne0$, e, para todo $y\in Y$ não nulo, existe $x\in X$ com $\langle x,y\rangle\ne0$. Um par dual é uma tripla $(X,Y,\langle\cdot,\cdot\rangle)$ que satisfaz essa condição. A topologia fraca $\sigma(X,Y)$ é a topologia inicial para as aplicações $x\mapsto\langle x,y\rangle$ com $y\in Y$; suas vizinhanças básicas de $x_0$ são interseções finitas de conjuntos $\{x:|\langle x-x_0,y_i\rangle|<\varepsilon\}$. A separação de pontos faz com que $\sigma(X,Y)$ seja de Hausdorff. Em um espaço normado, o par dual usual é $(X,X^*)$ com $\langle x,f\rangle=f(x)$, e a topologia fraca $\sigma(X,X^*)$ é exatamente a topologia fraca de $X$.
 
-## Polar sets and the bipolar theorem
+## Conjuntos polares e o teorema bipolar
 
-For a subset $A\subseteq X$ its polar in $Y$ is $A^\circ=\{y\in Y:\sup_{x\in A}|\langle x,y\rangle|\le1\}$. Polar sets are always closed, convex and balanced in $Y$ under $\sigma(Y,X)$.
+Para um subconjunto $A\subseteq X$, seu polar em $Y$ é $A^\circ=\{y\in Y:\sup_{x\in A}|\langle x,y\rangle|\le1\}$. Os conjuntos polares são sempre fechados, convexos e equilibrados em $Y$ sob $\sigma(Y,X)$.
 
-## Theorem
+## Teorema
 
-The **bipolar theorem** states that $A^{\circ\circ}=\overline{\operatorname{conv}}(A\cup\{0\})$ where the closure is taken in $\sigma(X,Y)$, provided the pairing is a dual pair and the convex hull includes 0.
+O **teorema bipolar** afirma que $A^{\circ\circ}=\overline{\operatorname{conv}}(A\cup\{0\})$, em que o fecho é tomado em $\sigma(X,Y)$, desde que o emparelhamento seja um par dual e a envoltória convexa inclua 0.
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** every element of $\operatorname{conv}(A\cup\{0\})$ has nonnegative convex coefficients summing to 1, so it satisfies every inequality defining $A^{\circ\circ}$. Conversely, if $x_0$ is outside the closed convex set, Hahn-Banach separation in the locally convex space $(X,\sigma(X,Y))$ gives $y\in Y$ with $\sup_{a\in A}\langle a,y\rangle<\langle x_0,y\rangle$ and after rescaling $y\in A^\circ$ with $\langle x_0,y\rangle>1$. Thus $x_0\notin A^{\circ\circ}$.
+**Esboço da demonstração:** todo elemento de $\operatorname{conv}(A\cup\{0\})$ tem coeficientes convexos não negativos que somam 1, logo satisfaz toda desigualdade que define $A^{\circ\circ}$. Reciprocamente, se $x_0$ está fora do conjunto convexo fechado, a separação de Hahn-Banach no espaço localmente convexo $(X,\sigma(X,Y))$ fornece $y\in Y$ com $\sup_{a\in A}\langle a,y\rangle<\langle x_0,y\rangle$ e, após reescalonar, $y\in A^\circ$ com $\langle x_0,y\rangle>1$. Assim, $x_0\notin A^{\circ\circ}$.
 
-## Holder conjugation and pairing bounds
+## Conjugação de Hölder e cotas de emparelhamento
 
-In the dual pair $(\ell^p,\ell^q)$ the pairing is $\sum x_n y_n$, where $1<p<\infty$ and $q=p/(p-1)$ is the conjugate exponent. Holders inequality gives $|\langle x,y\rangle|\le\|x\|_p\|y\|_q$, and equality is attained for suitable nonzero vectors.
+No par dual $(\ell^p,\ell^q)$ o emparelhamento é $\sum x_n y_n$, em que $1<p<\infty$ e $q=p/(p-1)$ é o expoente conjugado. A desigualdade de Hölder fornece $|\langle x,y\rangle|\le\|x\|_p\|y\|_q$, e a igualdade é atingida para vetores não nulos adequados.
 
-## Worked example
+## Exemplo resolvido
 
-For $p=3$ the conjugate exponent is $q=3/2=1.50$; multiplying by $m=8$ gives 12.00. On $\mathbb{R}^3$ with the usual dot pairing, $x=(-2,4,1)$ and $f=(3,-1,5)$ pair to $(-2)(3)+4(-1)+1(5)=-5$. For the box $A=\{|x_1|\le a,\ |x_2|\le b\}$ its support function is $h_A(f)=a|f_1|+b|f_2|$; with $a=3$, $b=2$ and $f=(4,-5)$ this is $12+10=22$.
+Para $p=3$ o expoente conjugado é $q=3/2=1,50$; multiplicando por $m=8$ obtém-se 12,00. Em $\mathbb{R}^3$ com o emparelhamento usual por produto interno, $x=(-2,4,1)$ e $f=(3,-1,5)$ emparelham para $(-2)(3)+4(-1)+1(5)=-5$. Para a caixa $A=\{|x_1|\le a,\ |x_2|\le b\}$, sua função suporte é $h_A(f)=a|f_1|+b|f_2|$; com $a=3$, $b=2$ e $f=(4,-5)$ isso dá $12+10=22$.
 
-## Counterexample
+## Contraexemplo
 
-In $(\mathbb{R},\{0\},\langle x,y\rangle=0)$ the bilinear form does not separate points because every nonzero $x$ pairs to zero with every $y$. The weak topology generated by this form is the indiscrete topology, not Hausdorff. Thus nondegeneracy of the pairing is not a cosmetic condition; dropping it destroys separation and the bipolar theorem in its stated form.
+Em $(\mathbb{R},\{0\},\langle x,y\rangle=0)$ a forma bilinear não separa pontos, pois todo $x$ não nulo emparelha com zero com todo $y$. A topologia fraca gerada por essa forma é a topologia indiscreta, que não é de Hausdorff. Assim, a não degenerescência do emparelhamento não é uma condição cosmética; abandoná-la destrói a separação e o teorema bipolar em sua forma enunciada.
 
-### Common mistake
+### Erro comum
 
-Confusing the polar $A^\circ$ with the annihilator $A^\perp=\{y:\langle x,y\rangle=0\ \forall x\in A\}$. Polar sets are defined by a uniform bound $\le1$ and encode closed convex hulls, while annihilators depend only on linear span and are used for quotient and closure formulas.
+Confundir o polar $A^\circ$ com o anulador $A^\perp=\{y:\langle x,y\rangle=0\ \forall x\in A\}$. Os conjuntos polares são definidos por uma cota uniforme $\le1$ e codificam envoltórias convexas fechadas, enquanto os anuladores dependem apenas do espaço gerado e são usados em fórmulas de quociente e de fecho.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Dual spaces and Locally convex spaces. It prepares Weak topology, Weak-star topology and the duality arguments behind Hahn-Banach separation.
+Esta aula se apoia em Espaços duais e Espaços localmente convexos. Ela prepara Topologia fraca, Topologia fraca-estrela e os argumentos de dualidade por trás da separação de Hahn-Banach.

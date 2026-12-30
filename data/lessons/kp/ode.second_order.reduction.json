@@ -1,29 +1,29 @@
 [
   {
-    "label": "One solution buys the second",
-    "section": "One solution buys the second",
+    "label": "Uma solução fornece a segunda",
+    "section": "Uma solução garante a segunda",
     "subgoals": [
-      "Set y = y1 v",
-      "Cancel the y1 terms",
-      "Solve the first-order equation for v'"
+      "Faça y = y1 v",
+      "Cancele os termos com y1",
+      "Resolva a equação de primeira ordem para v'"
     ]
   },
   {
-    "label": "Worked: y'' - y = 0",
-    "section": "Worked: y'' - y = 0",
+    "label": "Resolvido: y'' - y = 0",
+    "section": "Resolvido: y'' - y = 0",
     "subgoals": [
-      "Take y1 = e^x",
-      "Reduce to v'' + 2v' = 0",
-      "Recover e^{-x}"
+      "Tome y1 = e^x",
+      "Reduza a v'' + 2v' = 0",
+      "Recupere e^{-x}"
     ]
   },
   {
-    "label": "The reduced equation for v",
-    "section": "The reduced equation for v",
+    "label": "A equação reduzida para v",
+    "section": "A equação reduzida para v",
     "subgoals": [
-      "Write the coefficient of v'",
-      "Use the Wronskian identity",
-      "Require y1 nonzero"
+      "Escreva o coeficiente de v'",
+      "Use a identidade do wronskiano",
+      "Exija y1 não nulo"
     ]
   }
 ]

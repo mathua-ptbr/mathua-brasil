@@ -1,29 +1,29 @@
 [
   {
-    "label": "Splitting at the break",
-    "section": "Splitting at the break",
+    "label": "Dividindo no ponto de quebra",
+    "section": "Dividindo no ponto de quebra",
     "subgoals": [
-      "Locate the break",
-      "Split the interval",
-      "Choose the active branch"
+      "Localizar o ponto de quebra",
+      "Dividir o intervalo",
+      "Escolher o ramo ativo"
     ]
   },
   {
-    "label": "Constant pieces",
-    "section": "Constant pieces",
+    "label": "Partes constantes",
+    "section": "Partes constantes",
     "subgoals": [
-      "Integrate a constant",
-      "Use interval length",
-      "Compute each contribution"
+      "Integrar uma constante",
+      "Usar o comprimento do intervalo",
+      "Calcular cada contribuição"
     ]
   },
   {
-    "label": "Adding the contributions",
-    "section": "Adding the contributions",
+    "label": "Somando as contribuições",
+    "section": "Somando as contribuições",
     "subgoals": [
-      "Add the pieces",
-      "Verify the intervals",
-      "Check for gaps and overlaps"
+      "Somar as partes",
+      "Verificar os intervalos",
+      "Checar lacunas e sobreposições"
     ]
   }
 ]

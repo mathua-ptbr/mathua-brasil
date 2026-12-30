@@ -1,29 +1,29 @@
 [
   {
-    "label": "An orthogonal route to the fit",
-    "section": "An orthogonal route to the fit",
+    "label": "Uma rota ortogonal para o ajuste",
+    "section": "Uma rota ortogonal para o ajuste",
     "subgoals": [
-      "Factor the design matrix",
-      "Drop the orthogonal factor",
-      "Solve the triangular system"
+      "Fatorar a matriz de planejamento",
+      "Descartar o fator ortogonal",
+      "Resolver o sistema triangular"
     ]
   },
   {
-    "label": "Worked: the triangular system",
-    "section": "Worked: the triangular system",
+    "label": "Resolvido: o sistema triangular",
+    "section": "Resolvido: o sistema triangular",
     "subgoals": [
-      "Reduce to a triangular system",
-      "Back-substitute for the coefficients",
-      "Read the residual"
+      "Reduzir a um sistema triangular",
+      "Fazer substituição regressiva para os coeficientes",
+      "Ler o resíduo"
     ]
   },
   {
-    "label": "Why it is preferred",
-    "section": "Why it is preferred",
+    "label": "Por que é preferível",
+    "section": "Por que é preferível",
     "subgoals": [
-      "Compare the condition numbers",
-      "Note the Householder reflections",
-      "Add pivoting for rank deficiency"
+      "Comparar os números de condição",
+      "Observar as reflexões de Householder",
+      "Adicionar pivoteamento para deficiência de posto"
     ]
   }
 ]

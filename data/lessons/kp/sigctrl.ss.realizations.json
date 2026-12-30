@@ -1,29 +1,29 @@
 [
   {
-    "label": "Autonomous decay and scalar matrix exponential",
-    "section": "Autonomous decay and scalar matrix exponential",
+    "label": "Decaimento autônomo e exponencial de matriz escalar",
+    "section": "Decaimento autônomo e exponencial de matriz escalar",
     "subgoals": [
-      "Prove that x(t)=e^{-at}x(0) solves x dot = -a x",
-      "Evaluate exponential decay at a specified time",
-      "Interpret sign of a as growth or decay of the mode"
+      "Prove que x(t)=e^{-at}x(0) resolve x ponto = -a x",
+      "Calcule o decaimento exponencial em um instante especificado",
+      "Interprete o sinal de a como crescimento ou decaimento do modo"
     ]
   },
   {
-    "label": "Harmonic oscillator matrix exponential",
-    "section": "Harmonic oscillator matrix exponential",
+    "label": "Exponencial de matriz do oscilador harmônico",
+    "section": "Exponencial de matriz do oscilador harmônico",
     "subgoals": [
-      "Derive sin and cos entries of exp(At) for A = [[0,1],[-omega^2,0]]",
-      "Compute first state component from initial position and zero velocity",
-      "Recognize purely imaginary eigenvalues as undamped oscillation"
+      "Deduza as entradas em seno e cosseno de exp(At) para A = [[0,1],[-omega^2,0]]",
+      "Calcule a primeira componente do estado a partir da posição inicial e velocidade nula",
+      "Reconheça autovalores puramente imaginários como oscilação sem amortecimento"
     ]
   },
   {
-    "label": "Steady-state DC response",
-    "section": "Steady-state DC response",
+    "label": "Resposta DC em regime permanente",
+    "section": "Resposta DC em regime permanente",
     "subgoals": [
-      "Solve 0 = A x + B u for steady-state state",
-      "Apply y = C x to get steady-state output",
-      "Connect DC state solution with transfer function at s = 0"
+      "Resolva 0 = A x + B u para o estado em regime permanente",
+      "Aplique y = C x para obter a saída em regime permanente",
+      "Relacione a solução DC do estado com a função de transferência em s = 0"
     ]
   }
 ]

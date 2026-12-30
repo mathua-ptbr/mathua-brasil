@@ -1,15 +1,15 @@
-# Convergence in Metric Spaces
+# Convergência em Espaços Métricos
 
-**Convergence:** a sequence tends to a point when the distance to it can be made arbitrarily small beyond some index; the limit of a convergent sequence is unique in a metric space.
+**Convergência:** uma sequência tende a um ponto quando a distância até ele pode ser tornada arbitrariamente pequena a partir de certo índice; o limite de uma sequência convergente é único em um espaço métrico.
 
-## The definition and uniqueness
+## A definição e a unicidade
 
-A sequence in a metric space converges to a point when, for every positive epsilon, there is an index beyond which the distance from the term to that point is less than epsilon. The definition is the epsilon condition of the line with the absolute value replaced by the metric. A sequence has at most one limit, because two distinct limits would have disjoint balls around them, and a term far out would have to lie in both. Uniqueness uses the fact that distinct points in a metric space are separated by a positive distance.
+Uma sequência em um espaço métrico converge para um ponto quando, para todo épsilon positivo, existe um índice a partir do qual a distância do termo até esse ponto é menor que épsilon. A definição é a condição épsilon da reta com o valor absoluto substituído pela métrica. Uma sequência tem no máximo um limite, pois dois limites distintos teriam bolas disjuntas em torno de si, e um termo suficientemente adiante teria de estar em ambas. A unicidade usa o fato de que pontos distintos em um espaço métrico são separados por uma distância positiva.
 
-## Cauchy sequences
+## Sequências de Cauchy
 
-A sequence is Cauchy when its own terms eventually get and stay arbitrarily close to one another, with no limit mentioned. Every convergent sequence is Cauchy, because two later terms are each close to the limit and hence close to each other. The converse requires completeness: a Cauchy sequence need not converge in a general metric space, and the rationals, with a Cauchy sequence approaching the square root of two, are the standard witness. The distinction between Cauchy and convergent is exactly the distinction between a space and its completion.
+Uma sequência é de Cauchy quando seus próprios termos acabam ficando e permanecendo arbitrariamente próximos uns dos outros, sem que se mencione um limite. Toda sequência convergente é de Cauchy, pois dois termos posteriores estão cada um próximo do limite e, portanto, próximos entre si. A recíproca exige completude: uma sequência de Cauchy não precisa convergir em um espaço métrico geral, e os racionais, com uma sequência de Cauchy que se aproxima da raiz quadrada de dois, são o exemplo padrão. A distinção entre Cauchy e convergente é exatamente a distinção entre um espaço e seu completamento.
 
-## Subsequences and boundedness
+## Subsequências e limitação
 
-A convergent sequence is bounded, since its tail lies in one ball and only finitely many terms lie outside it. Every subsequence of a convergent sequence converges to the same limit, because the indices of a subsequence eventually exceed any threshold. These transfer properties make the metric-space theory coincide with the theory on the line wherever only the metric is used, and they are the reasons the abstract definitions were chosen to look the way they do.
+Uma sequência convergente é limitada, pois sua cauda está contida em uma bola e apenas finitos termos ficam fora dela. Toda subsequência de uma sequência convergente converge para o mesmo limite, pois os índices de uma subsequência acabam ultrapassando qualquer limiar. Essas propriedades de transferência fazem a teoria dos espaços métricos coincidir com a teoria na reta sempre que apenas a métrica é usada, e são as razões pelas quais as definições abstratas foram escolhidas com essa forma.

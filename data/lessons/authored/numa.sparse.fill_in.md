@@ -1,21 +1,21 @@
-# Fill-in
+# Preenchimento
 
-Elimination on a sparse matrix creates nonzeros where the original had zeros. That fill-in, not the original sparsity, decides the cost of a sparse factorisation.
+A eliminação em uma matriz esparsa cria entradas não nulas onde o original tinha zeros. Esse preenchimento, e não a esparsidade original, decide o custo de uma fatoração esparsa.
 
-## Where it comes from
+## De onde ele vem
 
-Eliminating a pivot couples every pair of its remaining neighbours. A pivot with many neighbours therefore turns a sparse block dense.
+Eliminar um pivô acopla cada par de seus vizinhos restantes. Um pivô com muitos vizinhos, portanto, transforma um bloco esparso em denso.
 
-## Counting it
+## Contando-o
 
-The factors hold more entries than the original matrix. Fill is the factor count minus the original nonzero count, and it depends on the elimination order.
+Os fatores contêm mais entradas do que a matriz original. O preenchimento é a contagem de entradas dos fatores menos a contagem de entradas não nulas original, e depende da ordem de eliminação.
 
-## Control
+## Controle
 
-Ordering heuristics and symbolic factorisation predict fill before any floating-point work. A good order can change the cost by orders of magnitude.
+Heurísticas de ordenação e fatoração simbólica preveem o preenchimento antes de qualquer trabalho em ponto flutuante. Uma boa ordem pode mudar o custo em ordens de magnitude.
 
-To check your understanding, eliminate a pivot, count the factor entries and predict fill symbolically.
+Para verificar seu entendimento, elimine um pivô, conte as entradas dos fatores e preveja o preenchimento simbolicamente.
 
-Fill is the hidden cost that separates a sparse method from a dense one.
+O preenchimento é o custo oculto que separa um método esparso de um método denso.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

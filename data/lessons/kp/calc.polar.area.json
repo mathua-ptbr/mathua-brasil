@@ -1,29 +1,29 @@
 [
   {
-    "label": "Half the square of the radius",
-    "section": "Half the square of the radius",
+    "label": "Metade do quadrado do raio",
+    "section": "Metade do quadrado do raio",
     "subgoals": [
-      "State the area integral",
-      "Explain the half",
-      "Compute a swept area"
+      "Enunciar a integral da área",
+      "Explicar a metade",
+      "Calcular uma área varrida"
     ]
   },
   {
-    "label": "Why the half",
-    "section": "Why the half",
+    "label": "Por que a metade",
+    "section": "Por que o meio",
     "subgoals": [
-      "Write the area element",
-      "Sum the wedges",
-      "Cover the circle case"
+      "Escrever o elemento de área",
+      "Somar as cunhas",
+      "Cobrir o caso do círculo"
     ]
   },
   {
-    "label": "Sweeping a region",
-    "section": "Sweeping a region",
+    "label": "Varrendo uma região",
+    "section": "Varrendo uma região",
     "subgoals": [
-      "Name which regions fit",
-      "Give one that does not",
-      "Catch integrating the radius instead of its square"
+      "Nomear quais regiões se encaixam",
+      "Dar uma que não se encaixa",
+      "Evitar integrar o raio em vez do seu quadrado"
     ]
   }
 ]

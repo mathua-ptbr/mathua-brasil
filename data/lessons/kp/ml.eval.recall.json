@@ -1,29 +1,29 @@
 [
   {
-    "label": "Of the positives that exist",
-    "section": "Of the positives that exist",
+    "label": "Das positivas que existem",
+    "section": "Das positivas que existem",
     "subgoals": [
-      "Write the formula",
-      "Compute a recall",
-      "Say what it answers"
+      "Escrever a fórmula",
+      "Calcular uma revocação",
+      "Dizer o que ela responde"
     ]
   },
   {
-    "label": "The cost it measures",
-    "section": "The cost it measures",
+    "label": "O custo que ela mede",
+    "section": "O custo que ela mede",
     "subgoals": [
-      "Name the expensive error",
-      "Give a case where it matters",
-      "See how raising it lowers precision"
+      "Nomear o erro caro",
+      "Dar um caso em que isso importa",
+      "Ver como aumentá-la reduz a precisão"
     ]
   },
   {
-    "label": "The two together",
-    "section": "The two together",
+    "label": "As duas juntas",
+    "section": "As duas juntas",
     "subgoals": [
-      "Report the pair",
-      "Choose a threshold from costs",
-      "State the trade explicitly"
+      "Relatar o par",
+      "Escolher um limiar a partir dos custos",
+      "Enunciar o trade-off explicitamente"
     ]
   }
 ]

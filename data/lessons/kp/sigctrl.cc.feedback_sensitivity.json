@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed-loop gain from forward and feedback paths",
-    "section": "Closed-loop gain from forward and feedback paths",
+    "label": "Ganho em malha fechada a partir dos caminhos direto e de realimentação",
+    "section": "Ganho em malha fechada a partir dos caminhos direto e de realimentação",
     "subgoals": [
-      "Evaluate T = G/(1+GH) for given forward and feedback gains",
-      "Explain the large-loop-gain limit T approaching 1/H",
-      "Check the sign convention in the negative-feedback denominator"
+      "Calcular T = G/(1+GH) para ganhos direto e de realimentação dados",
+      "Explicar o limite de ganho de malha elevado em que T tende a 1/H",
+      "Verificar a convenção de sinal no denominador da realimentação negativa"
     ]
   },
   {
-    "label": "Sensitivity and disturbance rejection",
-    "section": "Sensitivity and disturbance rejection",
+    "label": "Sensibilidade e rejeição de perturbações",
+    "section": "Sensibilidade e rejeição de distúrbios",
     "subgoals": [
-      "Compute S = 1/(1+GH) from loop gain",
-      "Apply the disturbance transfer P D/(1+PC)",
-      "Relate large loop gain to reduced disturbance pass-through"
+      "Calcular S = 1/(1+GH) a partir do ganho de malha",
+      "Aplicar a função de transferência de perturbação P D/(1+PC)",
+      "Relacionar ganho de malha elevado à redução da passagem de perturbações"
     ]
   },
   {
-    "label": "Waterbed tradeoff and robustness",
-    "section": "Waterbed tradeoff and robustness",
+    "label": "Compromisso do colchão d'água e robustez",
+    "section": "Compromisso do colchão d'água e robustez",
     "subgoals": [
-      "State the identity S + HT = 1",
-      "Explain why sensitivity cannot be arbitrarily small at all frequencies",
-      "Connect loop crossover to robustness constraints"
+      "Enunciar a identidade S + HT = 1",
+      "Explicar por que a sensibilidade não pode ser arbitrariamente pequena em todas as frequências",
+      "Conectar o cruzamento do ganho de malha às restrições de robustez"
     ]
   }
 ]

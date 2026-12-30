@@ -1,15 +1,15 @@
-# Completeness
+# Completude
 
-**Complete metric space:** one in which every Cauchy sequence converges to a point of the space; completeness is what the rationals lack and the reals have.
+**Espaço métrico completo:** aquele em que toda sequência de Cauchy converge para um ponto do espaço; a completude é o que falta aos racionais e o que os reais possuem.
 
-## Completeness as an axiom
+## A completude como axioma
 
-A metric space is complete when every Cauchy sequence in it converges to a point of the space. Completeness is not a topological property: two equivalent metrics can give the same open sets while one is complete and the other is not, since the metric itself, not just its topology, decides which sequences are Cauchy. On the line completeness is equivalent to the least upper bound property, and the real line with the usual metric is complete. The rationals with the usual metric are not, which is why they are enlarged to the reals.
+Um espaço métrico é completo quando toda sequência de Cauchy nele converge para um ponto do espaço. A completude não é uma propriedade topológica: duas métricas equivalentes podem dar os mesmos conjuntos abertos enquanto uma é completa e a outra não, pois é a própria métrica, e não apenas sua topologia, que decide quais sequências são de Cauchy. Na reta, a completude é equivalente à propriedade do supremo, e a reta real com a métrica usual é completa. Os racionais com a métrica usual não são, e é por isso que são ampliados para os reais.
 
-## Completions and subspaces
+## Completamentos e subespaços
 
-Every metric space has a completion, the smallest complete space containing it, built from the Cauchy sequences modulo the relation of having distance tending to zero. The property of a subspace is not automatic: a closed subset of a complete space is complete, because the limit of a Cauchy sequence stays in the closed set, while an open subset such as the interval from zero to one in the line is not complete. Completeness is therefore inherited by closed subsets and by products, and it can always be obtained by completion.
+Todo espaço métrico tem um completamento, o menor espaço completo que o contém, construído a partir das sequências de Cauchy módulo a relação de ter distância tendendo a zero. A propriedade de um subespaço não é automática: um subconjunto fechado de um espaço completo é completo, porque o limite de uma sequência de Cauchy permanece no conjunto fechado, enquanto um subconjunto aberto como o intervalo de zero a um na reta não é completo. A completude é, portanto, herdada por subconjuntos fechados e por produtos, e pode sempre ser obtida por completamento.
 
-## Uses
+## Usos
 
-Completeness is what turns an approximation into existence: a sequence of better and better candidates converges precisely when the space is complete. The contraction mapping principle and the existence theorems for differential equations depend on it, as does the Baire category theorem. In each case a Cauchy sequence of approximate solutions is produced and completeness supplies the actual solution, which is the pattern behind numerical analysis as much as behind pure existence proofs.
+A completude é o que transforma uma aproximação em existência: uma sequência de candidatos cada vez melhores converge precisamente quando o espaço é completo. O princípio da contração e os teoremas de existência para equações diferenciais dependem dela, assim como o teorema da categoria de Baire. Em cada caso, produz-se uma sequência de Cauchy de soluções aproximadas e a completude fornece a solução efetiva, que é o padrão por trás tanto da análise numérica quanto das provas de existência pura.

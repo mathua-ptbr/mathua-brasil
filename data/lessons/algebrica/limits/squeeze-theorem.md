@@ -1,149 +1,149 @@
-> Content sourced from [Algebrica](https://algebrica.org/squeeze-theorem/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/squeeze-theorem/), CC BY-NC 4.0
 
-## What is the Squeeze Theorem
+## O que é o Teorema do Confronto
 
-The **Squeeze Theorem** , also referred to as the Sandwich Theorem, provides a method for determining the [limit](<../limits/>) of a [function](<../functions/>) when direct evaluation is challenging or when the function displays complex oscillatory behaviour near a specific point. This theorem is frequently applied to functions involving [sine and cosine](<../sine-and-cosine/>), particularly when these trigonometric terms exhibit oscillatory behaviour that precludes straightforward limit evaluation, such as:
+O **Teorema do Confronto**, também conhecido como Teorema do Sanduíche, fornece um método para determinar o [limite](<../limits/>) de uma [função](<../functions/>) quando a avaliação direta é difícil ou quando a função apresenta comportamento oscilatório complexo próximo a um ponto específico. Esse teorema é frequentemente aplicado a funções envolvendo [seno e cosseno](<../sine-and-cosine/>), particularmente quando esses termos trigonométricos exibem comportamento oscilatório que impede a avaliação direta do limite, como em:
 
-\[\sin\left(\frac{1}{x}\right) \quad \text{or} \quad \cos\left(\frac{1}{x}\right) \]
+\[\sin\left(\frac{1}{x}\right) \quad \text{ou} \quad \cos\left(\frac{1}{x}\right) \]
 
-In these situations, the function is constrained between two other functions with known and equal limits, which facilitates the evaluation of the target limit.
+Nessas situações, a função é limitada entre duas outras funções com limites conhecidos e iguais, o que facilita a avaliação do limite desejado.
 
-## Statement
+## Enunciado
 
-Let \( x_0 \in \mathbb{R} \cup { \pm\infty } \) be a limit point, meaning that every neighborhood of \(x_0\) contains at least one point of the [domain](<../determining-the-domain-of-a-function/>) different from \(x_0\). Let \( f \), \( g \), and \( h \) be real-valued functions defined on a neighborhood \(I\) of \(x_0\). Assume that for every \( x \in I \), the following [inequality](<../linear-inequalities/>) holds:
+Seja \( x_0 \in \mathbb{R} \cup { \pm\infty } \) um ponto de acumulação, ou seja, toda vizinhança de \(x_0\) contém pelo menos um ponto do [domínio](<../determining-the-domain-of-a-function/>) diferente de \(x_0\). Sejam \( f \), \( g \) e \( h \) funções reais definidas em uma vizinhança \(I\) de \(x_0\). Suponha que, para todo \( x \in I \), valha a seguinte [inequação](<../linear-inequalities/>):
 
 \[g(x) \leq f(x) \leq h(x) \]
 
-Also assume that the limits of \( g(x) \) and \( h(x) \) as \( x \to x_0 \) exist and are equal to some real number \( \ell \): \[\lim_{x \to x_0} g(x) = \lim_{x \to x_0} h(x) = \ell \]
+Suponha também que os limites de \( g(x) \) e \( h(x) \) quando \( x \to x_0 \) existam e sejam iguais a algum número real \( \ell \): \[\lim_{x \to x_0} g(x) = \lim_{x \to x_0} h(x) = \ell \]
 
-Then, under these hypotheses, the function \( f(x) \) also admits a limit as \( x \to x_0 \), and that limit is: \[\lim_{x \to x_0} f(x) = \ell \]
+Então, sob essas hipóteses, a função \( f(x) \) também admite limite quando \( x \to x_0 \), e esse limite é: \[\lim_{x \to x_0} f(x) = \ell \]
 
 
-In the graph, the black curve representing \( f(x) \) lies entirely between the lower bound \( g(x) \) and the upper bound \( h(x) \). As both bounding functions tend to \( \ell \), the function \( f(x) \) is forced to approach the same limit.
+No gráfico, a curva preta que representa \( f(x) \) está inteiramente entre o limite inferior \( g(x) \) e o limite superior \( h(x) \). Como ambas as funções limitantes tendem a \( \ell \), a função \( f(x) \) é forçada a se aproximar do mesmo limite.
 
 ![](/diagrams/algebrica/squeeze-theorem.png)
 
-This demonstrates the geometric intuition underlying the theorem: if a function is bounded above and below by two functions that both converge to the same value, then it must converge to that value.
+Isso demonstra a intuição geométrica subjacente ao teorema: se uma função é limitada superior e inferiormente por duas funções que convergem para o mesmo valor, então ela deve convergir para esse valor.
 
-## Proof of the Squeeze Theorem
+## Demonstração do Teorema do Confronto
 
-Let \( \varepsilon > 0 \) be arbitrary. Our objective is to prove that the function \( f(x) \), which is bounded between \( g(x) \) and \( h(x) \), tends to the same limit \( \ell \) as \( x \to x_0 \). By assumption, we know that \( \lim_{x \to x_0} g(x) = \ell \). This means that there exists a positive number \( \delta_1 \) such that for every \( x \) sufficiently close to \( x_0 \) (specifically, for all \( x \) with \( 0 < |x - x_0| < \delta_1 \)), we have:
+Seja \( \varepsilon > 0 \) arbitrário. Nosso objetivo é provar que a função \( f(x) \), que está limitada entre \( g(x) \) e \( h(x) \), tende ao mesmo limite \( \ell \) quando \( x \to x_0 \). Por hipótese, sabemos que \( \lim_{x \to x_0} g(x) = \ell \). Isso significa que existe um número positivo \( \delta_1 \) tal que, para todo \( x \) suficientemente próximo de \( x_0 \) (especificamente, para todo \( x \) com \( 0 < |x - x_0| < \delta_1 \)), temos:
 
 \[|g(x) - \ell| < \varepsilon \quad \to \quad \ell - \varepsilon < g(x) < \ell + \varepsilon \]
 
-Similarly, since \( \lim_{x \to x_0} h(x) = \ell \), there exists another positive number \( \delta_2 \) such that:
+De modo análogo, como \( \lim_{x \to x_0} h(x) = \ell \), existe outro número positivo \( \delta_2 \) tal que:
 
 \[|h(x) - \ell| < \varepsilon \quad \to \quad \ell - \varepsilon < h(x) < \ell + \varepsilon \]
 
-Now let \( \delta = \min(\delta_1, \delta_2) \). Then for every \( x \) such that \( 0 < |x - x_0| < \delta \), both inequalities above are satisfied. But \( f(x) \) is squeezed between \( g(x) \) and \( h(x) \), so:
+Agora seja \( \delta = \min(\delta_1, \delta_2) \). Então, para todo \( x \) tal que \( 0 < |x - x_0| < \delta \), ambas as inequações acima são satisfeitas. Mas \( f(x) \) está comprimida entre \( g(x) \) e \( h(x) \), logo:
 
 \[g(x) \leq f(x) \leq h(x) \]
 
-Combining this with the bounds on \( g(x) \) and \( h(x) \), we obtain:
+Combinando isso com as cotas de \( g(x) \) e \( h(x) \), obtemos:
 
 \[\ell - \varepsilon < f(x) < \ell + \varepsilon \quad \to \quad |f(x) - \ell| < \varepsilon \]
 
-Since this inequality holds for every \( \varepsilon > 0 \), we conclude that:
+Como essa inequação vale para todo \( \varepsilon > 0 \), concluímos que:
 
 \[\lim_{x \to x_0} f(x) = \ell \]
 
-## Example
+## Exemplo
 
-The subsequent example demonstrates how the theorem is applied to compute the following limit:
+O exemplo a seguir demonstra como o teorema é aplicado para calcular o seguinte limite:
 
 \[\lim_{x \to 0} x \cdot \sin\left( \frac{1}{x} \right) \]
 
 
-The term \( \sin\left( \frac{1}{x} \right) \) does not admit a limit as \( x \to 0 \), since it oscillates indefinitely between \(-1\) and 1. However, for every [real number](<../types-of-numbers>) \( x \neq 0 \), the following inequality holds:
+O termo \( \sin\left( \frac{1}{x} \right) \) não admite limite quando \( x \to 0 \), pois oscila indefinidamente entre \(-1\) e 1. No entanto, para todo [número real](<../types-of-numbers>) \( x \neq 0 \), vale a seguinte inequação:
 
 \[-1 \leq \sin\left( \frac{1}{x} \right) \leq 1 \]
 
-Multiplying the entire inequality by \( x \), we obtain:
+Multiplicando toda a inequação por \( x \), obtemos:
 
 \[-|x| \leq x \cdot \sin\left( \frac{1}{x} \right) \leq |x| \]
 
 
-Indeed, when \( x > 0 \), the inequality is preserved, while for \( x < 0 \), the inequality is reversed, but the [absolute value](<../absolute-value>) ensures that the comparison remains symmetric with respect to zero. Now observe that both bounding functions \( -|x| \) and \( |x| \) tend to zero as \( x \to 0 \):
+De fato, quando \( x > 0 \), a inequação é preservada, enquanto para \( x < 0 \), a inequação é invertida, mas o [valor absoluto](<../absolute-value>) garante que a comparação permaneça simétrica em relação a zero. Agora observe que ambas as funções limitantes \( -|x| \) e \( |x| \) tendem a zero quando \( x \to 0 \):
 
 \[\lim_{x \to 0} -|x| = 0 \qquad \lim_{x \to 0} |x| = 0 \]
 
-Since \( f(x) \) is squeezed between two functions that both approach zero, we can apply the squeeze theorem and conclude that:
+Como \( f(x) \) está comprimida entre duas funções que ambas se aproximam de zero, podemos aplicar o teorema do confronto e concluir que:
 
 \[\lim_{x \to 0} x \cdot \sin\left( \frac{1}{x} \right) = 0 \]
 
-In many instances, when an oscillating function is multiplied by a power of \( x \) that approaches zero, the overall limit is zero. This result arises because the oscillation remains bounded, as demonstrated by sine and cosine functions, which are always confined between \(-1\) and 1. Conversely, the factor \( x^n \) approaches zero rapidly enough to dominate the oscillation, causing the entire product to converge to zero.
+Em muitos casos, quando uma função oscilante é multiplicada por uma potência de \( x \) que tende a zero, o limite global é zero. Esse resultado surge porque a oscilação permanece limitada, como demonstram as funções seno e cosseno, que estão sempre confinadas entre \(-1\) e 1. Por outro lado, o fator \( x^n \) tende a zero rápido o suficiente para dominar a oscilação, fazendo com que todo o produto convirja para zero.
 
-## Exercises: compute the following limits using the Squeeze Theorem
+## Exercícios: calcule os seguintes limites usando o Teorema do Confronto
 
-  * \[\text{1. } \quad \lim_{x \to +\infty} \frac{\ln(3 + \sin x)}{x^3}\] [solution](<#e1>)
+  * \[\text{1. } \quad \lim_{x \to +\infty} \frac{\ln(3 + \sin x)}{x^3}\] [solução](<#e1>)
 
-  * \[\text{2. } \quad \lim_{x \to 0} x^4 \cdot \cos\left(\frac{2}{x}\right) + 2 \] [solution](<#e2>)
+  * \[\text{2. } \quad \lim_{x \to 0} x^4 \cdot \cos\left(\frac{2}{x}\right) + 2 \] [solução](<#e2>)
 
 
-## Exercise 1
+## Exercício 1
 
-Evaluate the following limit:
+Calcule o seguinte limite:
 
 \[\lim_{x \to +\infty} \frac{\ln(3 + \sin x)}{x^3} \]
 
 
-To begin, observe that the sine function is always bounded between \(-1\) and 1 for all real \( x \), so we can write:
+Para começar, observe que a função seno está sempre limitada entre \(-1\) e 1 para todo \( x \) real, então podemos escrever:
 
 \[-1 \leq \sin x \leq 1 \]
 
-From the previous inequality, we can write:
+A partir da inequação anterior, podemos escrever:
 
-\[2 \leq 3 + \sin x \leq 4 \quad \text{for all } x \in \mathbb{R} \]
+\[2 \leq 3 + \sin x \leq 4 \quad \text{para todo } x \in \mathbb{R} \]
 
 
-Now, since the [logarithmic function](<../logarithmic-function/>) is strictly [increasing](<../increasing-and-decreasing-functions/>), we have:
+Agora, como a [função logarítmica](<../logarithmic-function/>) é estritamente [crescente](<../increasing-and-decreasing-functions/>), temos:
 
 \[\ln 2 \leq \ln(3 + \sin x) \leq \ln 4 \]
 
-We now divide all parts of the inequality by \( x^3 \) obtaining:
+Dividimos agora todas as partes da inequação por \( x^3 \), obtendo:
 
 \[\frac{\ln 2}{x^3} \leq \frac{\ln(3 + \sin x)}{x^3} \leq \frac{\ln 4}{x^3} \quad \forall \, x > 0 \]
 
-Since both bounding functions tend to zero as \( x \to +\infty \), we apply the Squeeze Theorem and obtain:
+Como ambas as funções limitantes tendem a zero quando \( x \to +\infty \), aplicamos o Teorema do Confronto e obtemos:
 
 \[\lim_{x \to +\infty} \frac{\ln(3 + \sin x)}{x^3} = 0 \]
 
-## Exercise 2
+## Exercício 2
 
-Evaluate the following limit:
+Calcule o seguinte limite:
 
 \[\lim_{x \to 0} x^4 \cdot \cos\left( \frac{2}{x} \right) + 2 \]
 
-To do so, we start by analyzing the behavior of the function \( x^4 \cdot \cos\left( \frac{2}{x} \right) \). We know that the cosine function is bounded between \(-1\) and 1 for all real values:
+Para isso, começamos analisando o comportamento da função \( x^4 \cdot \cos\left( \frac{2}{x} \right) \). Sabemos que a função cosseno é limitada entre \(-1\) e 1 para todos os valores reais:
 
 \[-1 \leq \cos\left( \frac{2}{x} \right) \leq 1 \]
 
-Multiplying all parts of this inequality by \( x^4 \), which is always non-negative, we get:
+Multiplicando todas as partes dessa inequação por \( x^4 \), que é sempre não negativo, obtemos:
 
 \[-x^4 \leq x^4 \cdot \cos\left( \frac{2}{x} \right) \leq x^4 \]
 
 
-Now we take the limit of the left and right bounds as \( x \to 0 \):
+Agora tomamos o limite das cotas esquerda e direita quando \( x \to 0 \):
 
 \[\lim_{x \to 0} (-x^4) = 0 \qquad \lim_{x \to 0} x^4 = 0 \]
 
-Therefore, by the Squeeze Theorem, we conclude:
+Portanto, pelo Teorema do Confronto, concluímos:
 
 \[\lim_{x \to 0} x^4 \cdot \cos\left( \frac{2}{x} \right) = 0 \]
 
-Now we return to the original expression:
+Agora retornamos à expressão original:
 
 \[\lim_{x \to 0} \left( x^4 \cdot \cos\left( \frac{2}{x} \right) + 2 \right) \]
 
-Since:
+Como:
 
 \[\lim_{x \to 0} x^4 \cdot \cos\left( \frac{2}{x} \right) = 0 \]
 
-we obtain
+obtemos
 
 \[\lim_{x \to 0} x^4 \cdot \cos\left( \frac{2}{x} \right) + 2 = 0 + 2 = 2 \]
 
-## Selected references
+## Referências selecionadas
 
   * **MIT OpenCourseWare, C. Rodriguez**. [The Squeeze Theorem](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100af20_lec8.pdf)
   * **University of California, Berkeley, A. Vizeff**. [Limit Laws and the Squeeze Theorem](https://math.berkeley.edu/~avizeff/calculus-I-F22/lecture-4.pdf)

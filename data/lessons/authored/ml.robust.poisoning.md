@@ -1,21 +1,21 @@
-# Data poisoning
+# Envenenamento de dados
 
-Data poisoning corrupts training data so that the learned model misbehaves. The attacker controls a fraction of the training set rather than the input at test time.
+O envenenamento de dados corrompe os dados de treinamento para que o modelo aprendido se comporte de forma inadequada. O atacante controla uma fração do conjunto de treinamento, e não a entrada no momento do teste.
 
-## The poisoning fraction
+## A fração de envenenamento
 
-If an attacker controls \(k\) of \(n\) training points, the fraction is \(k/n\). Defences often bound that fraction explicitly.
+Se um atacante controla \(k\) de \(n\) pontos de treinamento, a fração é \(k/n\). As defesas frequentemente limitam essa fração explicitamente.
 
-## The influence
+## A influência
 
-Influence functions estimate how one training point changes a prediction. A large influence marks a point worth auditing.
+As funções de influência estimam como um ponto de treinamento altera uma previsão. Uma influência grande marca um ponto que vale a pena auditar.
 
-## The target
+## O alvo
 
-An attack can target availability by degrading overall accuracy. A targeted attack changes one chosen prediction instead.
+Um ataque pode visar a disponibilidade, degradando a acurácia global. Um ataque direcionado, em vez disso, altera uma previsão escolhida.
 
-To check your understanding, count the controlled points, estimate the influence and degrade accuracy.
+Para verificar seu entendimento, conte os pontos controlados, estime a influência e degrade a acurácia.
 
-Poisoning attacks the training set, so the model learns the wrong thing.
+O envenenamento ataca o conjunto de treinamento, então o modelo aprende a coisa errada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

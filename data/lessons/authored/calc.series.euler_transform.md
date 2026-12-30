@@ -1,31 +1,31 @@
-# Euler's transformation of series
+# Transformação de Euler para séries
 
-Euler's transformation converts an alternating series into a new series built from forward differences. The new series often converges faster, and for geometric terms its sum can be written in closed form.
+A transformação de Euler converte uma série alternada em uma nova série construída a partir de diferenças finitas progressivas. A nova série frequentemente converge mais rápido e, para termos geométricos, sua soma pode ser escrita em forma fechada.
 
-## Forward differences
+## Diferenças finitas progressivas
 
-For a sequence \(a_n\), the forward difference is \(\Delta a_n=a_n-a_{n+1}\). Higher differences are applied repeatedly. Euler's transformation is
+Para uma sequência \(a_n\), a diferença finita progressiva é \(\Delta a_n=a_n-a_{n+1}\). As diferenças de ordem superior são aplicadas repetidamente. A transformação de Euler é
 \[
 \sum_{n=0}^{\infty}(-1)^n a_n=\sum_{k=0}^{\infty}\frac{\Delta^k a_0}{2^{k+1}}.
 \]
-The factor \(2^{k+1}\) is the price of replacing the alternating signs by one half at each step.
+O fator \(2^{k+1}\) é o preço de substituir os sinais alternados por um meio a cada passo.
 
-For a geometric sequence \(a_n=r^n\), the first difference is \((1-r)r^n\). Repeating the operation gives \(\Delta^k a_0=(1-r)^k\). The transformed coefficient is therefore \((1-r)^k/2^{k+1}\).
+Para uma sequência geométrica \(a_n=r^n\), a primeira diferença é \((1-r)r^n\). Repetindo a operação, obtém-se \(\Delta^k a_0=(1-r)^k\). O coeficiente transformado é, portanto, \((1-r)^k/2^{k+1}\).
 
-## Geometric terms
+## Termos geométricos
 
-A geometric alternating series has a known sum. Euler's transformation reproduces it. The transformed series is geometric with ratio \((1-r)/2\), so its sum is
+Uma série geométrica alternada tem soma conhecida. A transformação de Euler a reproduz. A série transformada é geométrica de razão \((1-r)/2\), então sua soma é
 \[
 \frac{1}{1-(1-r)/2}=\frac{1}{1+r}.
 \]
-The original alternating geometric series sums to \(1/(1+r)\) as well. The transformation has not changed the value, only the representation.
+A série geométrica alternada original também soma \(1/(1+r)\). A transformação não alterou o valor, apenas a representação.
 
-For \(r=1/2\) the transformed ratio is \(1/4\). For \(r=3/4\) it is \(1/8\). A larger \(r\) makes the transformed series converge faster.
+Para \(r=1/2\), a razão transformada é \(1/4\). Para \(r=3/4\), é \(1/8\). Um \(r\) maior faz a série transformada convergir mais rápido.
 
-## The harmonic series
+## A série harmônica
 
-For the alternating harmonic series, \(a_n=1/(n+1)\). Its forward differences are \(\Delta^k a_0=1/(k+1)\). The transformed coefficient is
+Para a série harmônica alternada, \(a_n=1/(n+1)\). Suas diferenças finitas progressivas são \(\Delta^k a_0=1/(k+1)\). O coeficiente transformado é
 \[
 c_k=\frac{1}{(k+1)2^{k+1}}.
 \]
-The first coefficients are \(1/2\), \(1/8\) and \(1/24\). They decrease rapidly. The transformed series is a practical way to compute the sum, which is \(\ln 2\).
+Os primeiros coeficientes são \(1/2\), \(1/8\) e \(1/24\). Eles decrescem rapidamente. A série transformada é uma forma prática de calcular a soma, que é \(\ln 2\).

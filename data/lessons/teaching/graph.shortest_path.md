@@ -1,19 +1,19 @@
-# Shortest Path Algorithms
+# Algoritmos de Caminho Mínimo
 
-## Weighted Paths
+## Caminhos Ponderados
 
-A weighted graph assigns a cost to each edge, and the length of a path is the sum of its edge weights. A shortest path minimizes that sum among all paths between two vertices. When all weights are one, the shortest path is simply the path with the fewest edges.
+Um grafo ponderado atribui um custo a cada aresta, e o comprimento de um caminho é a soma dos pesos de suas arestas. Um caminho mínimo minimiza essa soma entre todos os caminhos entre dois vértices. Quando todos os pesos são iguais a um, o caminho mínimo é simplesmente o caminho com o menor número de arestas.
 
-Shortest paths are not always unique, so a problem may ask for the distance or for the number of routes that achieve it. Distinguishing the two questions prevents counting a single path several times.
+Os caminhos mínimos nem sempre são únicos, então um problema pode pedir a distância ou o número de rotas que a atingem. Distinguir as duas perguntas evita contar um único caminho várias vezes.
 
-## Dijkstra's Algorithm
+## Algoritmo de Dijkstra
 
-Dijkstra's algorithm grows a set of vertices whose shortest distance is settled. At each step it selects the unsettled vertex with the smallest tentative distance and relaxes its outgoing edges. The algorithm requires nonnegative weights.
+O algoritmo de Dijkstra faz crescer um conjunto de vértices cuja distância mínima já está determinada. A cada passo, ele seleciona o vértice ainda não determinado com a menor distância provisória e relaxa suas arestas de saída. O algoritmo exige pesos não negativos.
 
-On a grid with unit steps, the distance from one corner to another is the sum of the horizontal and vertical separations. On a path graph with listed weights, the distance is the sum of all weights between the endpoints.
+Em uma grade com passos unitários, a distância de um canto a outro é a soma das separações horizontal e vertical. Em um grafo de caminho com pesos listados, a distância é a soma de todos os pesos entre os extremos.
 
-## Counting Shortest Routes
+## Contagem de Rotas Mínimas
 
-Monotone lattice paths from (0,0) to (a,b) use only right and up steps, so every route has a+b steps with a of one kind. The number of routes is the binomial coefficient C(a+b,a). This count is a shortest-path count because every monotone route has the same length.
+Caminhos monótonos em reticulado de (0,0) até (a,b) usam apenas passos para a direita e para cima, então toda rota tem a+b passos, sendo a de um tipo. O número de rotas é o coeficiente binomial C(a+b,a). Essa contagem é uma contagem de caminhos mínimos porque toda rota monótona tem o mesmo comprimento.
 
-Counting routes is different from finding a distance: the distance is a+b, while the number of routes grows combinatorially. Both questions are common in applications such as robot motion and network routing.
+Contar rotas é diferente de encontrar uma distância: a distância é a+b, enquanto o número de rotas cresce combinatorialmente. Ambas as perguntas são comuns em aplicações como movimento de robôs e roteamento de redes.

@@ -1,19 +1,19 @@
-# Banach spaces
+# Espaços de Banach
 
-A Banach space is a complete normed vector space. Completeness means every Cauchy sequence converges inside the space.
+Um espaço de Banach é um espaço vetorial normado completo. Completude significa que toda sequência de Cauchy converge dentro do espaço.
 
-## Completeness test
+## Teste de completude
 
-Euclidean space is complete. Every Cauchy sequence of vectors converges to a vector in the same space. Finite dimension makes the test automatic.
+O espaço euclidiano é completo. Toda sequência de Cauchy de vetores converge para um vetor no mesmo espaço. A dimensão finita torna o teste automático.
 
-## Cauchy sequences
+## Sequências de Cauchy
 
-A sequence is Cauchy when its terms eventually become close to one another. The sequence L plus one over n converges to L. The limit is the candidate for completeness.
+Uma sequência é de Cauchy quando seus termos eventualmente se tornam próximos uns dos outros. A sequência L mais um sobre n converge para L. O limite é o candidato para a completude.
 
-## Finite-dimensional example
+## Exemplo de dimensão finita
 
-Every finite-dimensional normed space is complete. Its dimension is finite and all norms are equivalent. This supplies a large class of Banach spaces.
+Todo espaço normado de dimensão finita é completo. Sua dimensão é finita e todas as normas são equivalentes. Isso fornece uma grande classe de espaços de Banach.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

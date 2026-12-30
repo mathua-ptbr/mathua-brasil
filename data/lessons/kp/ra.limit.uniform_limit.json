@@ -1,29 +1,29 @@
 [
   {
-    "label": "The uniform metric",
-    "section": "The uniform metric",
+    "label": "A métrica uniforme",
+    "section": "A métrica uniforme",
     "subgoals": [
-      "Define the sup distance",
-      "Compute a sup norm",
-      "Distinguish uniform from pointwise convergence"
+      "Definir a distância do supremo",
+      "Calcular uma norma do supremo",
+      "Distinguir convergência uniforme de convergência pontual"
     ]
   },
   {
-    "label": "Continuity is preserved",
-    "section": "Continuity is preserved",
+    "label": "A continuidade é preservada",
+    "section": "A continuidade é preservada",
     "subgoals": [
-      "Take a uniformly convergent sequence",
-      "Estimate the difference at two points",
-      "Conclude the limit is continuous"
+      "Tomar uma sequência uniformemente convergente",
+      "Estimar a diferença em dois pontos",
+      "Concluir que o limite é contínuo"
     ]
   },
   {
-    "label": "Interchanging limits",
-    "section": "Interchanging limits",
+    "label": "Troca de limites",
+    "section": "Trocando os limites",
     "subgoals": [
-      "Swap a limit and an integral",
-      "Swap a limit and a derivative",
-      "Check which hypotheses permit the swap"
+      "Trocar um limite e uma integral",
+      "Trocar um limite e uma derivada",
+      "Verificar quais hipóteses permitem a troca"
     ]
   }
 ]

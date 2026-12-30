@@ -1,29 +1,29 @@
 [
   {
-    "label": "Many trees, averaged",
-    "section": "Many trees, averaged",
+    "label": "Muitas árvores, com média",
+    "section": "Muitas árvores, com média",
     "subgoals": [
-      "Draw bootstrap samples",
-      "Fit one tree per sample",
-      "Average their predictions"
+      "Sortear amostras bootstrap",
+      "Ajustar uma árvore por amostra",
+      "Calcular a média das previsões"
     ]
   },
   {
-    "label": "Worked: variance cancellation",
-    "section": "Worked: variance cancellation",
+    "label": "Resolvido: cancelamento de variância",
+    "section": "Resolvido: cancelamento de variância",
     "subgoals": [
-      "Write rho*v + (1-rho)*v/B",
-      "Send B to infinity",
-      "See the correlated part remain"
+      "Escrever rho*v + (1-rho)*v/B",
+      "Fazer B tender ao infinito",
+      "Observar que a parte correlacionada permanece"
     ]
   },
   {
-    "label": "Random forests and boosting",
-    "section": "Random forests and boosting",
+    "label": "Florestas aleatórias e boosting",
+    "section": "Florestas aleatórias e boosting",
     "subgoals": [
-      "Subsample features at each split",
-      "Train trees in parallel for bagging",
-      "Fit residuals sequentially for boosting"
+      "Subamostrar atributos em cada divisão",
+      "Treinar árvores em paralelo para bagging",
+      "Ajustar resíduos sequencialmente para boosting"
     ]
   }
 ]

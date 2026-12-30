@@ -1,37 +1,37 @@
-# Gelfand transform
+# Transformada de Gelfand
 
-The Gelfand transform represents a commutative unital Banach algebra as continuous functions on its space of characters. It is a contractive algebra homomorphism whose norm equals the spectral radius and whose kernel is the radical of the algebra.
+A transformada de Gelfand representa uma álgebra de Banach comutativa com unidade como funções contínuas sobre seu espaço de caracteres. É um homomorfismo de álgebras contrativo cuja norma é igual ao raio espectral e cujo núcleo é o radical da álgebra.
 
-## Characters and the Gelfand transform
+## Caracteres e a transformada de Gelfand
 
-Let $\mathbb{A}$ be a commutative unital complex Banach algebra with identity 1. A **character** is a nonzero algebra homomorphism $\varphi:\mathbb{A}\to\mathbb{C}$, so $\varphi(ab)=\varphi(a)\varphi(b)$ and $\varphi(\alpha a+\beta b)=\alpha\varphi(a)+\beta\varphi(b)$. Every character satisfies $\varphi(1)=1$ and $\|\varphi\|=1$: if $|\varphi(a)|>\|a\|$ then $1-a/\varphi(a)$ is invertible by the Neumann series, while $\varphi(1-a/\varphi(a))=0$, impossible for a unital homomorphism. The **maximal ideal space** is $\Delta(\mathbb{A})=\{\varphi\text{ character}\}$ with the weak-star topology inherited from the algebraic dual. The **Gelfand transform** is $\Gamma:\mathbb{A}\to C(\Delta(\mathbb{A}))$, $\Gamma(a)(\varphi)=\varphi(a)$. It is a unital algebra homomorphism and is contractive: $\|\Gamma(a)\|_\infty\le\|a\|$. For $\mathbb{A}=\mathbb{C}^3$ the characters are the three coordinate evaluations; the element $(13,8,-12)$ has Gelfand transform value 13 at the first coordinate character.
+Seja $\mathbb{A}$ uma álgebra de Banach complexa comutativa com unidade e identidade 1. Um **caractere** é um homomorfismo de álgebras não nulo $\varphi:\mathbb{A}\to\mathbb{C}$, de modo que $\varphi(ab)=\varphi(a)\varphi(b)$ e $\varphi(\alpha a+\beta b)=\alpha\varphi(a)+\beta\varphi(b)$. Todo caractere satisfaz $\varphi(1)=1$ e $\|\varphi\|=1$: se $|\varphi(a)|>\|a\|$, então $1-a/\varphi(a)$ é invertível pela série de Neumann, enquanto $\varphi(1-a/\varphi(a))=0$, o que é impossível para um homomorfismo com unidade. O **espaço de ideais maximais** é $\Delta(\mathbb{A})=\{\varphi\text{ caractere}\}$ com a topologia fraca-estrela herdada do dual algébrico. A **transformada de Gelfand** é $\Gamma:\mathbb{A}\to C(\Delta(\mathbb{A}))$, $\Gamma(a)(\varphi)=\varphi(a)$. É um homomorfismo de álgebras com unidade e é contrativa: $\|\Gamma(a)\|_\infty\le\|a\|$. Para $\mathbb{A}=\mathbb{C}^3$ os caracteres são as três avaliações nas coordenadas; o elemento $(13,8,-12)$ tem valor da transformada de Gelfand igual a 13 no caractere da primeira coordenada.
 
-## Theorem
+## Teorema
 
-In a commutative unital complex Banach algebra, $\|\Gamma(a)\|_\infty=\sup_{\varphi\in\Delta(\mathbb{A})}|\varphi(a)|=\rho(a)$ for every $a\in\mathbb{A}$.
+Em uma álgebra de Banach complexa comutativa com unidade, $\|\Gamma(a)\|_\infty=\sup_{\varphi\in\Delta(\mathbb{A})}|\varphi(a)|=\rho(a)$ para todo $a\in\mathbb{A}$.
 
-## Gelfand transform norm and spectral radius
+## Norma da transformada de Gelfand e raio espectral
 
-### Proof sketch
+### Esboço da demonstração
 
-**Proof sketch:** for any character $\varphi$ the value $\varphi(a)$ belongs to $\sigma(a)$. Indeed, putting $\lambda=\varphi(a)$, the element $a-\lambda1$ maps to 0 and cannot be invertible because a character sends an invertible element to a nonzero scalar. Hence $|\varphi(a)|\le\rho(a)$. Conversely, for every $\lambda\in\sigma(a)$ the element $a-\lambda1$ is not invertible, so it generates a proper ideal contained in a maximal ideal $M$; in a commutative unital Banach algebra $M$ is closed and $\mathbb{A}/M\cong\mathbb{C}$ by Gelfand-Mazur, producing a character $\varphi$ with $\ker\varphi=M$ and $\varphi(a)=\lambda$. Therefore the supremum of $|\varphi(a)|$ over characters equals $\rho(a)$.
+**Esboço da demonstração:** para qualquer caractere $\varphi$, o valor $\varphi(a)$ pertence a $\sigma(a)$. De fato, tomando $\lambda=\varphi(a)$, o elemento $a-\lambda1$ é levado em 0 e não pode ser invertível, pois um caractere envia um elemento invertível a um escalar não nulo. Logo $|\varphi(a)|\le\rho(a)$. Reciprocamente, para todo $\lambda\in\sigma(a)$ o elemento $a-\lambda1$ não é invertível, de modo que gera um ideal próprio contido em um ideal maximal $M$; em uma álgebra de Banach comutativa com unidade, $M$ é fechado e $\mathbb{A}/M\cong\mathbb{C}$ pelo teorema de Gelfand-Mazur, produzindo um caractere $\varphi$ com $\ker\varphi=M$ e $\varphi(a)=\lambda$. Portanto, o supremo de $|\varphi(a)|$ sobre os caracteres é igual a $\rho(a)$.
 
-## Worked example
+## Exemplo resolvido
 
-For the element $(8,14,-8)\in\mathbb{C}^3$ the norm is $\max(8,14,8)=14$.
+Para o elemento $(8,14,-8)\in\mathbb{C}^3$ a norma é $\max(8,14,8)=14$.
 
-## Radical and finite-dimensional examples
+## Radical e exemplos de dimensão finita
 
-The kernel of the Gelfand transform is the **radical** $\operatorname{rad}(\mathbb{A})=\bigcap_{\varphi\in\Delta(\mathbb{A})}\ker\varphi$, equal to the set of elements with $\rho(a)=0$ in the commutative case. In the finite-dimensional algebra $\mathbb{A}=\mathbb{C}[x]/(x^n)$ of dimension $n$, the element $x$ is nilpotent: $x^n=0$. Any character $\varphi$ satisfies $\varphi(x)^n=\varphi(x^n)=0$, so $\varphi(x)=0$; hence the only character is evaluation at 0 and $\Gamma(p)$ is the constant term of $p$. The kernel is the ideal $(x)$ spanned by $x,x^2,\dots,x^{n-1}$, which has dimension $n-1$. For $n=59$ the radical has dimension 58. This algebra is local: every element with zero constant term is nilpotent, while elements with nonzero constant term are invertible by the Neumann series, so the ideal $(x)$ is the unique maximal ideal.
+O núcleo da transformada de Gelfand é o **radical** $\operatorname{rad}(\mathbb{A})=\bigcap_{\varphi\in\Delta(\mathbb{A})}\ker\varphi$, igual ao conjunto dos elementos com $\rho(a)=0$ no caso comutativo. Na álgebra de dimensão finita $\mathbb{A}=\mathbb{C}[x]/(x^n)$ de dimensão $n$, o elemento $x$ é nilpotente: $x^n=0$. Qualquer caractere $\varphi$ satisfaz $\varphi(x)^n=\varphi(x^n)=0$, logo $\varphi(x)=0$; portanto, o único caractere é a avaliação em 0 e $\Gamma(p)$ é o termo constante de $p$. O núcleo é o ideal $(x)$ gerado por $x,x^2,\dots,x^{n-1}$, que tem dimensão $n-1$. Para $n=59$ o radical tem dimensão 58. Essa álgebra é local: todo elemento com termo constante nulo é nilpotente, enquanto elementos com termo constante não nulo são invertíveis pela série de Neumann, de modo que o ideal $(x)$ é o único ideal maximal.
 
-## Counterexample
+## Contraexemplo
 
-On the noncommutative algebra $M_2(\mathbb{C})$ there are no nonzero algebra homomorphisms to $\mathbb{C}$. The kernel of such a homomorphism would be a proper two-sided ideal, but the only two-sided ideals of $M_2(\mathbb{C})$ are 0 and the whole algebra. A nonzero homomorphism with zero kernel would be injective, which is impossible for dimension reasons. Hence $\Delta(M_2(\mathbb{C}))$ is empty and the Gelfand transform is the zero map, showing that the Gelfand transform does not capture the spectrum of a noncommutative Banach algebra.
+Na álgebra não comutativa $M_2(\mathbb{C})$ não existem homomorfismos de álgebras não nulos para $\mathbb{C}$. O núcleo de tal homomorfismo seria um ideal bilateral próprio, mas os únicos ideais bilaterais de $M_2(\mathbb{C})$ são 0 e a álgebra inteira. Um homomorfismo não nulo com núcleo zero seria injetivo, o que é impossível por razões de dimensão. Portanto, $\Delta(M_2(\mathbb{C}))$ é vazio e a transformada de Gelfand é a aplicação nula, mostrando que a transformada de Gelfand não captura o espectro de uma álgebra de Banach não comutativa.
 
-### Common mistake
+### Erro comum
 
-Thinking that the Gelfand transform is isometric for every commutative Banach algebra. The norm inequality $\|\Gamma(a)\|_\infty\le\|a\|$ can be strict for general commutative Banach algebras; equality of spectral radius with the norm comes from the C-star identity, not from commutativity alone. Also do not confuse the radical with the set of nilpotent elements in infinite dimensions.
+Pensar que a transformada de Gelfand é isométrica para toda álgebra de Banach comutativa. A desigualdade de normas $\|\Gamma(a)\|_\infty\le\|a\|$ pode ser estrita para álgebras de Banach comutativas gerais; a igualdade entre o raio espectral e a norma vem da identidade C-estrela, não apenas da comutatividade. Além disso, não confunda o radical com o conjunto dos elementos nilpotentes em dimensão infinita.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Spectrum of an element, Spectral radius formula and Banach algebras. It prepares Characters and maximal ideals, Gelfand-Naimark theorem and the functional calculus on commutative algebras.
+Esta aula se apoia em Espectro de um elemento, Fórmula do raio espectral e Álgebras de Banach. Ela prepara Caracteres e ideais maximais, Teorema de Gelfand-Naimark e o cálculo funcional em álgebras comutativas.

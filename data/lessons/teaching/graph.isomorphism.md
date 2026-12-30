@@ -1,19 +1,19 @@
-# Graph Isomorphism
+# Isomorfismo de Grafos
 
-**Isomorphism:** Two graphs $G$ and $H$ are isomorphic when a bijection $\varphi: V(G) \to V(H)$ preserves adjacency and non-adjacency: $uv$ is an edge of $G$ exactly when $\varphi(u)\varphi(v)$ is an edge of $H$. The map is an isomorphism, and isomorphism is an equivalence relation on graphs.
+**Isomorfismo:** Dois grafos $G$ e $H$ são isomorfos quando existe uma bijeção $\varphi: V(G) \to V(H)$ que preserva adjacência e não adjacência: $uv$ é uma aresta de $G$ exatamente quando $\varphi(u)\varphi(v)$ é uma aresta de $H$. A aplicação é um isomorfismo, e o isomorfismo é uma relação de equivalência sobre grafos.
 
-## Same structure, different labels
+## Mesma estrutura, rótulos diferentes
 
-An isomorphism is a relabelling. The drawing, the vertex names and the order of the edge list are irrelevant; only the incidence pattern matters. Every graph is isomorphic to itself, the inverse of an isomorphism is an isomorphism, and a composition of isomorphisms is an isomorphism, which is why "isomorphic" is an equivalence relation.
+Um isomorfismo é uma reetiquetagem. O desenho, os nomes dos vértices e a ordem da lista de arestas são irrelevantes; apenas o padrão de incidência importa. Todo grafo é isomorfo a si mesmo, a inversa de um isomorfismo é um isomorfismo, e a composição de isomorfismos é um isomorfismo, e é por isso que "ser isomorfo" é uma relação de equivalência.
 
-## Worked: degree sequences
+## Resolvido: sequências de graus
 
-1. The path $P_4$ has degree sequence $(1,1,2,2)$.
-2. The cycle $C_4$ has degree sequence $(2,2,2,2)$.
-3. The sequences differ, so the graphs are not isomorphic.
+1. O caminho $P_4$ tem sequência de graus $(1,1,2,2)$.
+2. O ciclo $C_4$ tem sequência de graus $(2,2,2,2)$.
+3. As sequências diferem, logo os grafos não são isomorfos.
 
-The degree sequence is necessary but not sufficient: two graphs can share it and still differ in structure. The complement, the number of triangles and the spectrum are further invariants that can separate them.
+A sequência de graus é necessária, mas não suficiente: dois grafos podem compartilhá-la e ainda assim diferir em estrutura. O complemento, o número de triângulos e o espectro são outros invariantes que podem separá-los.
 
-## Invariants and non-invariants
+## Invariantes e não invariantes
 
-A quantity preserved by every isomorphism is an invariant. Vertex count, edge count, degree multiset, number of connected components and diameter are invariants. The drawing, the labels and the edge ordering are not. To prove two graphs isomorphic, exhibit the bijection; to prove them non-isomorphic, find one invariant they disagree on.
+Uma grandeza preservada por todo isomorfismo é um invariante. O número de vértices, o número de arestas, o multiconjunto de graus, o número de componentes conexas e o diâmetro são invariantes. O desenho, os rótulos e a ordenação das arestas não são. Para provar que dois grafos são isomorfos, exiba a bijeção; para provar que não são isomorfos, encontre um invariante em que eles discordem.

@@ -1,21 +1,21 @@
-# Krull dimension
+# Dimensão de Krull
 
-The Krull dimension is the supremum of lengths of chains of prime ideals. It measures the algebraic size of a ring.
+A dimensão de Krull é o supremo dos comprimentos das cadeias de ideais primos. Ela mede o tamanho algébrico de um anel.
 
-## Definition
+## Definição
 
-A chain of prime ideals has length equal to the number of strict inclusions, and the dimension is the supremum of those lengths.
+Uma cadeia de ideais primos tem comprimento igual ao número de inclusões estritas, e a dimensão é o supremo desses comprimentos.
 
-## Examples
+## Exemplos
 
-A field has dimension zero, the integers have dimension one, and \(k[x_1,\dots,x_n]\) has dimension \(n\).
+Um corpo tem dimensão zero, os inteiros têm dimensão um, e \(k[x_1,\dots,x_n]\) tem dimensão \(n\).
 
-## Local rings
+## Anéis locais
 
-In a Noetherian local ring the dimension is finite and bounded by the number of generators of the maximal ideal.
+Em um anel local noetheriano a dimensão é finita e limitada pelo número de geradores do ideal maximal.
 
-To check your understanding, build a chain, check the field and find the maximal ideal.
+Para verificar sua compreensão, construa uma cadeia, verifique o corpo e encontre o ideal maximal.
 
-Krull dimension is the algebraic counterpart of geometric dimension.
+A dimensão de Krull é a contraparte algébrica da dimensão geométrica.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

@@ -1,26 +1,26 @@
 [
   {
-    "label": "The Discriminant",
-    "section": "The Discriminant",
+    "label": "O Discriminante",
+    "section": "O Discriminante",
     "subgoals": [
-      "Compute the discriminant of a form",
-      "Apply the discriminant to a concrete example"
+      "Calcular o discriminante de uma forma",
+      "Aplicar o discriminante a um exemplo concreto"
     ]
   },
   {
-    "label": "Definite and Indefinite Forms",
-    "section": "Definite and Indefinite Forms",
+    "label": "Formas Definidas e Indefinidas",
+    "section": "Formas Definidas e Indefinidas",
     "subgoals": [
-      "Classify a form as definite or indefinite",
-      "Apply definite and indefinite forms to a concrete example"
+      "Classificar uma forma como definida ou indefinida",
+      "Aplicar formas definidas e indefinidas a um exemplo concreto"
     ]
   },
   {
-    "label": "Evaluating a Form",
-    "section": "Evaluating a Form",
+    "label": "Avaliando uma Forma",
+    "section": "Calcular o Valor de uma Forma",
     "subgoals": [
-      "Evaluate a form at an integer pair",
-      "Apply evaluating a form to a concrete example"
+      "Avaliar uma forma em um par de inteiros",
+      "Aplicar a avaliação de uma forma a um exemplo concreto"
     ]
   }
 ]

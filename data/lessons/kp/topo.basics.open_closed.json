@@ -1,29 +1,29 @@
 [
   {
-    "label": "Open Sets",
-    "section": "Open Sets",
+    "label": "Conjuntos Abertos",
+    "section": "Conjuntos abertos",
     "subgoals": [
-      "Surround every x in U by an epsilon-ball inside U",
-      "Confirm (0, 1) stays inside under small nudges",
-      "Reject [0, 1] at endpoint 0 hitting negatives"
+      "Cercar cada x em U por uma bola de raio épsilon contida em U",
+      "Confirmar que (0, 1) permanece dentro sob pequenos deslocamentos",
+      "Rejeitar [0, 1] no ponto extremo 0 atingindo valores negativos"
     ]
   },
   {
-    "label": "Closed Sets",
-    "section": "Closed Sets",
+    "label": "Conjuntos Fechados",
+    "section": "Conjuntos fechados",
     "subgoals": [
-      "Complement F against X and test openness",
-      "Trap all limit points inside F",
-      "Check [0, 1] sequences converge within [0, 1]"
+      "Tomar o complemento F em relação a X e testar a abertura",
+      "Capturar todos os pontos de acumulação dentro de F",
+      "Verificar que sequências em [0, 1] convergem dentro de [0, 1]"
     ]
   },
   {
-    "label": "Properties",
-    "section": "Properties",
+    "label": "Propriedades",
+    "section": "Propriedades",
     "subgoals": [
-      "Allow sets both open and closed, or neither",
-      "Union arbitrary opens into an open",
-      "Intersect finitely many closed into a closed"
+      "Permitir conjuntos simultaneamente abertos e fechados, ou nenhum dos dois",
+      "Unir abertos arbitrários em um aberto",
+      "Interseccionar finitos fechados em um fechado"
     ]
   }
 ]

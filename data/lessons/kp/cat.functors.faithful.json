@@ -1,29 +1,29 @@
 [
   {
-    "label": "Faithfulness as injectivity on hom-sets",
-    "section": "Faithfulness as injectivity on hom-sets",
+    "label": "Fidelidade como injetividade nos hom-conjuntos",
+    "section": "Fidelidade como injetividade nos hom-conjuntos",
     "subgoals": [
-      "State the definition and hypotheses in faithfulness as injectivity on hom-sets",
-      "Compute the finite count or construction in faithfulness as injectivity on hom-sets",
-      "Test a boundary case or counterexample for faithfulness as injectivity on hom-sets"
+      "Enunciar a definição e as hipóteses em fidelidade como injetividade nos hom-conjuntos",
+      "Calcular a contagem finita ou a construção em fidelidade como injetividade nos hom-conjuntos",
+      "Testar um caso limite ou contraexemplo para fidelidade como injetividade nos hom-conjuntos"
     ]
   },
   {
-    "label": "Faithful functors between thin categories",
-    "section": "Faithful functors between thin categories",
+    "label": "Funtores fiéis entre categorias finas",
+    "section": "Funtores fiéis entre categorias finas",
     "subgoals": [
-      "State the definition and hypotheses in faithful functors between thin categories",
-      "Compute the finite count or construction in faithful functors between thin categories",
-      "Test a boundary case or counterexample for faithful functors between thin categories"
+      "Enunciar a definição e as hipóteses em funtores fiéis entre categorias finas",
+      "Calcular a contagem finita ou a construção em funtores fiéis entre categorias finas",
+      "Testar um caso limite ou contraexemplo para funtores fiéis entre categorias finas"
     ]
   },
   {
-    "label": "Constant functors from a chain to a discrete category",
-    "section": "Constant functors from a chain to a discrete category",
+    "label": "Funtores constantes de uma cadeia para uma categoria discreta",
+    "section": "Funtores constantes de uma cadeia para uma categoria discreta",
     "subgoals": [
-      "State the definition and hypotheses in constant functors from a chain to a discrete category",
-      "Compute the finite count or construction in constant functors from a chain to a discrete category",
-      "Test a boundary case or counterexample for constant functors from a chain to a discrete category"
+      "Enunciar a definição e as hipóteses em funtores constantes de uma cadeia para uma categoria discreta",
+      "Calcular a contagem finita ou a construção em funtores constantes de uma cadeia para uma categoria discreta",
+      "Testar um caso limite ou contraexemplo para funtores constantes de uma cadeia para uma categoria discreta"
     ]
   }
 ]

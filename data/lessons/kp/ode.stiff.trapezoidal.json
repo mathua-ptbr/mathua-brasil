@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Write the average of the two derivatives",
-      "Impose the new value",
-      "Count the implicit solves"
+      "Escreva a média das duas derivadas",
+      "Imponha o novo valor",
+      "Conte as resoluções implícitas"
     ]
   },
   {
-    "label": "Stability function",
-    "section": "Stability function",
+    "label": "Função de estabilidade",
+    "section": "Função de estabilidade",
     "subgoals": [
-      "Apply the test problem",
-      "Form the ratio",
-      "Check the modulus"
+      "Aplique o problema-teste",
+      "Forme a razão",
+      "Verifique o módulo"
     ]
   },
   {
-    "label": "Behaviour at infinity",
-    "section": "Behaviour at infinity",
+    "label": "Comportamento no infinito",
+    "section": "Comportamento no infinito",
     "subgoals": [
-      "Take the limit",
-      "Track the sign",
-      "Explain the ringing"
+      "Tome o limite",
+      "Acompanhe o sinal",
+      "Explique a oscilação"
     ]
   }
 ]

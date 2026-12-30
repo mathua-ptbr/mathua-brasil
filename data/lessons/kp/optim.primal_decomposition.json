@@ -1,29 +1,29 @@
 [
   {
-    "label": "Block count",
-    "section": "Blocks and coupling",
+    "label": "Número de blocos",
+    "section": "Blocos e acoplamento",
     "subgoals": [
-      "Count the independent blocks",
-      "Check that each has local variables",
-      "Report the count"
+      "Contar os blocos independentes",
+      "Verificar que cada um tem variáveis locais",
+      "Informar a contagem"
     ]
   },
   {
-    "label": "Coupling rows",
-    "section": "The master problem",
+    "label": "Linhas de acoplamento",
+    "section": "O problema mestra",
     "subgoals": [
-      "Count the shared resources",
-      "Add one row per resource",
-      "Report the row count"
+      "Contar os recursos compartilhados",
+      "Adicionar uma linha por recurso",
+      "Informar o número de linhas"
     ]
   },
   {
-    "label": "Allocation residual",
-    "section": "Convergence",
+    "label": "Resíduo de alocação",
+    "section": "Convergência",
     "subgoals": [
-      "Sum the allocated shares",
-      "Compare with the resource",
-      "Report the residual"
+      "Somar as parcelas alocadas",
+      "Comparar com o recurso",
+      "Informar o resíduo"
     ]
   }
 ]

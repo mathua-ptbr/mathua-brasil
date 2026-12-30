@@ -1,49 +1,49 @@
-# Integral of the Exponential Function
+# Integral da Função Exponencial
 
 
-## Definition
+## Definição
 
-An exponential function is a function of the form \( e^x \) or \( \alpha^x \), with \( \alpha > 0 \) and \( \alpha \neq 1 \). The number \( e \) occupies a central position in analysis because it is the only base for which the exponential function reproduces itself under differentiation. For a general exponential function \( \alpha^x \) with \( \alpha > 0 \), differentiation introduces an additional factor:
+Uma função exponencial é uma função da forma \( e^x \) ou \( \alpha^x \), com \( \alpha > 0 \) e \( \alpha \neq 1 \). O número \( e \) ocupa uma posição central na análise porque é a única base para a qual a função exponencial se reproduz sob derivação. Para uma função exponencial geral \( \alpha^x \) com \( \alpha > 0 \), a derivação introduz um fator adicional:
 
 \[
 \frac{d}{dx}\alpha^x = \alpha^x \ln \alpha
 \]
 
-The logarithmic term reflects how the chosen base scales the growth of the function. There is exactly one case in which this extra factor disappears. If \( \ln \alpha = 1 \), the derivative reduces to the function itself:
+O termo logarítmico reflete como a base escolhida escala o crescimento da função. Há exatamente um caso em que esse fator extra desaparece. Se \( \ln \alpha = 1 \), a derivada se reduz à própria função:
 
 \[
 \frac{d}{dx}\alpha^x = \alpha^x
 \]
 
-The unique number satisfying this condition is \( e \approx 2.718 \). Therefore \( e^x \) is the only exponential function that remains unchanged by differentiation, and the same property extends to integration. This structural feature explains why \( e \) plays such a fundamental role in calculus. The computation of the integral of an exponential function reduces to two distinct cases, according to whether the base is \( e \) or a generic positive number \( \alpha \neq 1 \). The integral of \( e^x \) is given by:
+O único número que satisfaz essa condição é \( e \approx 2,718 \). Portanto, \( e^x \) é a única função exponencial que permanece inalterada pela derivação, e a mesma propriedade se estende à integração. Essa característica estrutural explica por que \( e \) desempenha um papel tão fundamental no cálculo. O cálculo da integral de uma função exponencial se reduz a dois casos distintos, conforme a base seja \( e \) ou um número positivo genérico \( \alpha \neq 1 \). A integral de \( e^x \) é dada por:
 
 \[
 \int e^x \\,dx = e^x + c \tag{1}
 \]
 
-The result follows from the fact that the derivative of \( e^x \) is itself \( e^x \). By differentiating the right-hand side we obtain:
+O resultado decorre do fato de que a derivada de \( e^x \) é a própria \( e^x \). Derivando o lado direito, obtemos:
 
 \[
 \frac{d}{dx}\left[e^x + c\right] = \frac{d}{dx}e^x + \frac{d}{dx}c = e^x + 0 = e^x
 \]
 
-which confirms that \( e^x + c \) is indeed an antiderivative of \( e^x \). The integral of \( \alpha^x \) is given by:
+o que confirma que \( e^x + c \) é de fato uma primitiva de \( e^x \). A integral de \( \alpha^x \) é dada por:
 
 \[
 \int \alpha^x \\,dx = \frac{1}{\ln \alpha} \cdot \alpha^x + c \tag{2}
 \]
 
-A direct verification confirms the formula:
+Uma verificação direta confirma a fórmula:
 
 \[
 \frac{d}{dx}\left[ \frac{1}{\ln \alpha} \cdot \alpha^x + c \right] = \frac{1}{\ln \alpha} \cdot \left( \ln \alpha \cdot \alpha^x \right) = \alpha^x
 \]
 
-The factor \( \dfrac{1}{\ln \alpha} \) compensates exactly for the logarithmic term produced by differentiation, and the result reduces to the original integrand.
+O fator \( \dfrac{1}{\ln \alpha} \) compensa exatamente o termo logarítmico produzido pela derivação, e o resultado se reduz ao integrando original.
 
-## Canonical forms of exponential integrals
+## Formas canônicas das integrais exponenciais
 
-The following table collects the antiderivatives of the standard exponential integrands, with the integrand on the left and the corresponding antiderivative on the right. The constants \( a \) and \( b \) are real, with \( a \neq 0 \), and \( \alpha > 0 \) with \( \alpha \neq 1 \). In the last row, \( f(x) \) is any differentiable function. These forms cover the cases most commonly encountered in integration problems.
+A tabela a seguir reúne as primitivas dos integrandos exponenciais padrão, com o integrando à esquerda e a primitiva correspondente à direita. As constantes \( a \) e \( b \) são reais, com \( a \neq 0 \), e \( \alpha > 0 \) com \( \alpha \neq 1 \). Na última linha, \( f(x) \) é uma função diferenciável qualquer. Essas formas cobrem os casos mais comumente encontrados em problemas de integração.
 
 + \[ \text{1.} \quad \int e^x \\, dx \] \[ e^x + c \]
 + \[ \text{2.} \quad \int \alpha^x \\, dx \] \[ \dfrac{1}{\ln \alpha} \\, \alpha^x + c \]
@@ -51,101 +51,101 @@ The following table collects the antiderivatives of the standard exponential int
 + \[ \text{4.} \quad \int \alpha^{ax+b} \\, dx \] \[ \dfrac{1}{a \ln \alpha} \\, \alpha^{ax+b} + c \]
 + \[ \text{5.} \quad \int e^{f(x)} f'(x) \\, dx \] \[ e^{f(x)} + c \]
 
-> Each formula shows that integration preserves the exponential structure of the integrand. The antiderivative differs from the original function only by a multiplicative constant that depends on the coefficients appearing in the exponent or on the base of the power.
+> Cada fórmula mostra que a integração preserva a estrutura exponencial do integrando. A primitiva difere da função original apenas por uma constante multiplicativa que depende dos coeficientes que aparecem no expoente ou da base da potência.
 
-## Example 1
+## Exemplo 1
 
-Consider the following integral:
+Considere a seguinte integral:
 
 \[
 \int \left( e^x + 3^x \right) \\, dx
 \]
 
-By the linearity property of the integral, the integral of a sum is equal to the sum of the integrals:
+Pela propriedade de linearidade da integral, a integral de uma soma é igual à soma das integrais:
 
 \[
 \int \left( f(x) + g(x) \right) \\, dx = \int f(x) \\, dx + \int g(x) \\, dx
 \]
 
-Applying this property, the integral decomposes as:
+Aplicando essa propriedade, a integral se decompõe como:
 
 \[
 \int \left( e^x + 3^x \right) \\, dx = \int e^x \\, dx + \int 3^x \\, dx
 \]
 
-The first integral follows directly from formula \( (1) \):
+A primeira integral segue diretamente da fórmula \( (1) \):
 
 \[
 \int e^x \\, dx = e^x + c
 \]
 
-The second integral follows from formula \( (2) \) with \( \alpha = 3 \):
+A segunda integral segue da fórmula \( (2) \) com \( \alpha = 3 \):
 
 \[
 \int 3^x \\, dx = \frac{1}{\ln 3} \cdot 3^x + c
 \]
 
-Combining the two contributions, the solution is:
+Combinando as duas contribuições, a solução é:
 
 \[
 \int \left( e^x + 3^x \right) \\, dx = e^x + \frac{1}{\ln 3} \cdot 3^x + c
 \]
 
-> The antiderivative is the sum of two exponential terms, each governed by its own base.
+> A primitiva é a soma de dois termos exponenciais, cada um governado por sua própria base.
 
-## Exponential with a linear argument
+## Exponencial com argumento linear
 
-A frequent situation in applications is an exponential whose argument is a linear function \( ax + b \), with \( a \neq 0 \). The corresponding integration formula is:
+Uma situação frequente em aplicações é uma exponencial cujo argumento é uma função linear \( ax + b \), com \( a \neq 0 \). A fórmula de integração correspondente é:
 
 \[
 \int e^{ax+b} \\, dx = \frac{1}{a} \\, e^{ax+b} + c
 \]
 
-The factor \( \dfrac{1}{a} \) compensates for the coefficient that the chain rule introduces upon differentiation. A direct verification yields:
+O fator \( \dfrac{1}{a} \) compensa o coeficiente que a regra da cadeia introduz na derivação. Uma verificação direta fornece:
 
 \[
 \frac{d}{dx}\left[ \frac{1}{a} \\, e^{ax+b} + c \right] = \frac{1}{a} \cdot a \cdot e^{ax+b} = e^{ax+b}
 \]
 
-which coincides with the original integrand.
+o que coincide com o integrando original.
 
-When the exponent is a differentiable function \( f(x) \), the formula generalizes through integration by substitution:
+Quando o expoente é uma função diferenciável \( f(x) \), a fórmula se generaliza por meio da integração por substituição:
 
 \[
 \int e^{f(x)} \cdot f'(x) \\, dx = e^{f(x)} + c
 \]
 
-The integrand must contain the exponential \( e^{f(x)} \) multiplied by the derivative of its exponent. Under this condition the integration is immediate and the antiderivative is \( e^{f(x)} + c \). If the factor \( f'(x) \) is not present in the integrand, an algebraic manipulation or a suitable substitution is required before the rule can be applied.
+O integrando deve conter a exponencial \( e^{f(x)} \) multiplicada pela derivada de seu expoente. Sob essa condição, a integração é imediata e a primitiva é \( e^{f(x)} + c \). Se o fator \( f'(x) \) não estiver presente no integrando, é necessária uma manipulação algébrica ou uma substituição adequada antes que a regra possa ser aplicada.
 
-The same reasoning extends to exponential functions with an arbitrary base \( \alpha \). If the exponent is \( ax + b \) rather than \( x \), differentiation produces two factors: the coefficient \( a \) from the exponent and \( \ln \alpha \) from the base. The corresponding formula is:
+O mesmo raciocínio se estende a funções exponenciais com base arbitrária \( \alpha \). Se o expoente for \( ax + b \) em vez de \( x \), a derivação produz dois fatores: o coeficiente \( a \) do expoente e \( \ln \alpha \) da base. A fórmula correspondente é:
 
 \[
 \int \alpha^{ax+b} \\, dx = \frac{1}{a \ln \alpha} \\, \alpha^{ax+b} + c
 \]
 
-A direct differentiation of the right-hand side confirms the result. Expressions of this type frequently appear in intermediate steps when more complicated integrals are reduced to their elementary components.
+Uma derivação direta do lado direito confirma o resultado. Expressões desse tipo aparecem frequentemente em passos intermediários quando integrais mais complicadas são reduzidas a seus componentes elementares.
 
-## Example 2
+## Exemplo 2
 
-Consider the following integral, which involves a product of two exponential terms with different bases:
+Considere a seguinte integral, que envolve um produto de dois termos exponenciais com bases diferentes:
 
 \[
 \int 8^x \cdot 2^{-3x + 4} \\, dx
 \]
 
-The integrand can be simplified by applying the properties of powers. The exponent of 2 in the second factor can be split as:
+O integrando pode ser simplificado aplicando as propriedades das potências. O expoente de 2 no segundo fator pode ser separado como:
 
 \[
 2^{-3x+4} = 2^{-3x} \cdot 2^4 = 16 \cdot 2^{-3x}
 \]
 
-Substituting this identity into the integral and extracting the constant 16 by linearity, the expression becomes:
+Substituindo essa identidade na integral e extraindo a constante 16 pela linearidade, a expressão se torna:
 
 \[
 \int 8^x \cdot 2^{-3x+4} \\, dx = 16 \int 8^x \cdot 2^{-3x} \\, dx
 \]
 
-The base 8 can be rewritten as a power of 2, since \( 8 = 2^3 \). The integrand then reduces to a single power of 2:
+A base 8 pode ser reescrita como uma potência de 2, já que \( 8 = 2^3 \). O integrando então se reduz a uma única potência de 2:
 
 \[
 \begin{aligned}
@@ -157,255 +157,255 @@ The base 8 can be rewritten as a power of 2, since \( 8 = 2^3 \). The integrand 
 \end{aligned}
 \]
 
-The integral of the constant function 1 is \( x + c \), so the final result is:
+A integral da função constante 1 é \( x + c \), então o resultado final é:
 
 \[
 \int 8^x \cdot 2^{-3x + 4} \\, dx = 16x + c
 \]
 
-> The apparent complexity of the original integrand disappears once the two exponential factors are reduced to the same base, and the integral collapses to that of a constant.
+> A aparente complexidade do integrando original desaparece assim que os dois fatores exponenciais são reduzidos à mesma base, e a integral se reduz à de uma constante.
 
-## Example 3
+## Exemplo 3
 
-Consider the following integral, in which both factors are exponentials with linear arguments and related bases:
+Considere a seguinte integral, na qual ambos os fatores são exponenciais com argumentos lineares e bases relacionadas:
 
 \[
 \int 9^{x-1} \cdot 3^{-x+2} \\, dx
 \]
 
-The two exponents can be separated by means of the properties of powers:
+Os dois expoentes podem ser separados por meio das propriedades das potências:
 
 \[
 9^{x-1} \cdot 3^{-x+2} = 9^x \cdot 9^{-1} \cdot 3^{-x} \cdot 3^2
 \]
 
-Since \( 3^2 = 9 \), the factor \( 9^{-1} \cdot 9 \) reduces to 1 and the integrand simplifies to:
+Como \( 3^2 = 9 \), o fator \( 9^{-1} \cdot 9 \) se reduz a 1 e o integrando se simplifica para:
 
 \[
 9^x \cdot 9^{-1} \cdot 3^{-x} \cdot 9 = 9^x \cdot 3^{-x}
 \]
 
-Rewriting \( 9^x \) as \( 3^{2x} \), the product of the two exponential factors with base 3 collapses into a single power:
+Reescrevendo \( 9^x \) como \( 3^{2x} \), o produto dos dois fatores exponenciais de base 3 se reduz a uma única potência:
 
 \[
 9^x \cdot 3^{-x} = 3^{2x} \cdot 3^{-x} = 3^{2x - x} = 3^x
 \]
 
-The integral therefore reduces to the canonical form \( \int \alpha^x \\, dx \) with \( \alpha = 3 \):
+A integral, portanto, se reduz à forma canônica \( \int \alpha^x \\, dx \) com \( \alpha = 3 \):
 
 \[
 \int 9^{x-1} \cdot 3^{-x+2} \\, dx = \int 3^x \\, dx
 \]
 
-Applying formula \( (2) \), the final result is:
+Aplicando a fórmula \( (2) \), o resultado final é:
 
 \[
 \int 9^{x-1} \cdot 3^{-x+2} \\, dx = \frac{1}{\ln 3} \cdot 3^x + c
 \]
 
-> The reduction to a common base is the key step: once both factors are expressed as powers of 3, the integrand becomes a single exponential and the integration is immediate.
+> A redução a uma base comum é o passo fundamental: uma vez que ambos os fatores são expressos como potências de 3, o integrando se torna uma única exponencial e a integração é imediata.
 
-## Example 4
+## Exemplo 4
 
-Consider the following integral:
+Considere a seguinte integral:
 
 \[
 \int e^{3x - 2} \\, dx
 \]
 
-The exponent is a linear function of \( x \), so the standard rule for exponentials of the form \( e^{ax+b} \) applies directly. The derivative of \( 3x - 2 \) is 3, and the compensating factor in the antiderivative is therefore \( \dfrac{1}{3} \):
+O expoente é uma função linear de \( x \), então a regra padrão para exponenciais da forma \( e^{ax+b} \) se aplica diretamente. A derivada de \( 3x - 2 \) é 3, e o fator de compensação na primitiva é, portanto, \( \dfrac{1}{3} \):
 
 \[
 \int e^{3x - 2} \\, dx = \frac{1}{3} \\, e^{3x - 2} + c
 \]
 
-A direct differentiation of the right-hand side confirms the result:
+Uma derivação direta do lado direito confirma o resultado:
 
 \[
 \frac{d}{dx}\left[ \frac{1}{3} \\, e^{3x - 2} + c \right] = \frac{1}{3} \cdot 3 \\, e^{3x - 2} = e^{3x - 2}
 \]
 
-The differentiation recovers the original integrand, so the antiderivative is consistent with the integration rule and the final result is:
+A derivação recupera o integrando original, então a primitiva é consistente com a regra de integração e o resultado final é:
 
 \[
 \int e^{3x - 2} \\, dx = \frac{1}{3} \\, e^{3x - 2} + c
 \]
 
-## A common oversight
+## Um descuido comum
 
-A frequent source of error in the integration of exponential functions arises when the exponent carries a coefficient different from 1. A common incorrect formulation is:
+Uma fonte frequente de erro na integração de funções exponenciais surge quando o expoente carrega um coeficiente diferente de 1. Uma formulação incorreta comum é:
 
 \[
 \int e^{3x - 2} \\, dx = e^{3x - 2} + c
 \]
 
-in which the factor \( \dfrac{1}{3} \) has been omitted. The mistake is identified by differentiating the proposed antiderivative:
+na qual o fator \( \dfrac{1}{3} \) foi omitido. O erro é identificado derivando a primitiva proposta:
 
 \[
 \frac{d}{dx} \\, e^{3x - 2} = 3 \\, e^{3x - 2}
 \]
 
-The result is three times the original integrand, which shows that \( e^{3x - 2} \) alone is not an antiderivative of itself. Whenever the exponent has the form \( ax + b \) with \( a \neq 1 \), the compensating factor \( \dfrac{1}{a} \) must appear in the antiderivative, since the chain rule introduces the multiplicative constant \( a \) upon differentiation.
+O resultado é três vezes o integrando original, o que mostra que \( e^{3x - 2} \) sozinha não é uma primitiva de si mesma. Sempre que o expoente tiver a forma \( ax + b \) com \( a \neq 1 \), o fator de compensação \( \dfrac{1}{a} \) deve aparecer na primitiva, já que a regra da cadeia introduz a constante multiplicativa \( a \) na derivação.
 
-## Example 5
+## Exemplo 5
 
-Consider the following integral, in which the exponent is no longer a linear function of \( x \):
+Considere a seguinte integral, na qual o expoente não é mais uma função linear de \( x \):
 
 \[
 \int x \\, e^{x^2} \\, dx
 \]
 
-The exponent \( x^2 \) is a quadratic function, so the rule for exponentials of the form \( e^{ax+b} \) cannot be applied directly. The structure of the integrand, however, suggests the appropriate strategy. The derivative of \( x^2 \) is \( 2x \), and a factor \( x \) is already present in the integrand. By multiplying and dividing by 2, the missing constant can be introduced without altering the value of the integral:
+O expoente \( x^2 \) é uma função quadrática, então a regra para exponenciais da forma \( e^{ax+b} \) não pode ser aplicada diretamente. A estrutura do integrando, no entanto, sugere a estratégia adequada. A derivada de \( x^2 \) é \( 2x \), e um fator \( x \) já está presente no integrando. Multiplicando e dividindo por 2, a constante que falta pode ser introduzida sem alterar o valor da integral:
 
 \[
 \int x \\, e^{x^2} \\, dx = \frac{1}{2} \int 2x \\, e^{x^2} \\, dx
 \]
 
-The integrand now matches the canonical form \( e^{f(x)} \cdot f'(x) \) with \( f(x) = x^2 \), so formula \( (5) \) of the canonical table applies and the integration is immediate:
+O integrando agora corresponde à forma canônica \( e^{f(x)} \cdot f'(x) \) com \( f(x) = x^2 \), então a fórmula \( (5) \) da tabela canônica se aplica e a integração é imediata:
 
 \[
 \int x \\, e^{x^2} \\, dx = \frac{1}{2} \\, e^{x^2} + c
 \]
 
-A direct differentiation of the right-hand side confirms the result:
+Uma derivação direta do lado direito confirma o resultado:
 
 \[
 \frac{d}{dx}\left[ \frac{1}{2} \\, e^{x^2} + c \right] = \frac{1}{2} \cdot 2x \\, e^{x^2} = x \\, e^{x^2}
 \]
 
-> The differentiation recovers the original integrand, which validates the antiderivative obtained.
+> A derivação recupera o integrando original, o que valida a primitiva obtida.
 
-## When the matching factor is missing
+## Quando o fator correspondente está ausente
 
-The role of the factor \( x \) in the previous example becomes evident when it is removed. The integral:
+O papel do fator \( x \) no exemplo anterior fica evidente quando ele é removido. A integral:
 
 \[
 \int e^{x^2} \\, dx
 \]
 
-does not admit an antiderivative expressible in terms of elementary functions. Its value is conventionally written in terms of the error function \( \mathrm{erf}(x) \), defined by:
+não admite primitiva expressável em termos de funções elementares. Seu valor é convencionalmente escrito em termos da função erro \( \mathrm{erf}(x) \), definida por:
 
 \[
 \mathrm{erf}(x) = \frac{2}{\sqrt{\pi}} \int_0^x e^{-t^2} \\, dt
 \]
 
-The function \( \mathrm{erf}(x) \) is not elementary, in the sense that it cannot be obtained from polynomials, exponentials, logarithms, and trigonometric functions through a finite combination of algebraic operations, compositions, and inversions. It was introduced precisely because the integrand \( e^{-t^2} \) has no elementary antiderivative, even though the function itself is perfectly regular and infinitely differentiable.
+A função \( \mathrm{erf}(x) \) não é elementar, no sentido de que não pode ser obtida a partir de polinômios, exponenciais, logaritmos e funções trigonométricas por meio de uma combinação finita de operações algébricas, composições e inversões. Ela foi introduzida justamente porque o integrando \( e^{-t^2} \) não tem primitiva elementar, embora a função em si seja perfeitamente regular e infinitamente diferenciável.
 
-The comparison with the previous example clarifies the role of the factor \( x \). In \( \int x \\, e^{x^2} \\, dx \) the factor \( x \) provides, up to the constant \( \dfrac{1}{2} \), the derivative of the exponent \( x^2 \). The integrand matches the canonical form \( e^{f(x)} \cdot f'(x) \), and the antiderivative is elementary. When the factor \( x \) is absent, the matching is lost and the integral falls outside the class of integrals solvable through elementary techniques.
+A comparação com o exemplo anterior esclarece o papel do fator \( x \). Em \( \int x \\, e^{x^2} \\, dx \), o fator \( x \) fornece, a menos da constante \( \dfrac{1}{2} \), a derivada do expoente \( x^2 \). O integrando corresponde à forma canônica \( e^{f(x)} \cdot f'(x) \), e a primitiva é elementar. Quando o fator \( x \) está ausente, a correspondência se perde e a integral fica fora da classe de integrais solúveis por técnicas elementares.
 
-## Integration by parts with exponential factors
+## Integração por partes com fatores exponenciais
 
-Several integrals involving the exponential function cannot be reduced to a canonical form through algebraic manipulation alone. When the integrand is the product of an exponential and a polynomial, or of an exponential and another transcendental function, the technique of integration by parts provides a systematic approach. The method is based on the formula:
+Várias integrais envolvendo a função exponencial não podem ser reduzidas a uma forma canônica apenas por manipulação algébrica. Quando o integrando é o produto de uma exponencial e um polinômio, ou de uma exponencial e outra função transcendente, a técnica de integração por partes fornece uma abordagem sistemática. O método se baseia na fórmula:
 
 \[
 \int u(x) \\, v'(x) \\, dx = u(x) \\, v(x) - \int u'(x) \\, v(x) \\, dx
 \]
 
-The choice of \( u(x) \) and \( v'(x) \) is the decisive step. When an exponential factor is present, it is generally convenient to take \( v'(x) = e^{ax + b} \), since the exponential is invariant under integration up to a multiplicative constant, while the remaining factor is differentiated and progressively simplified.
+A escolha de \( u(x) \) e \( v'(x) \) é o passo decisivo. Quando um fator exponencial está presente, geralmente é conveniente tomar \( v'(x) = e^{ax + b} \), já que a exponencial é invariante sob integração a menos de uma constante multiplicativa, enquanto o fator restante é derivado e progressivamente simplificado.
 
 
-The simplest case arises when the integrand is the product of a first-degree polynomial and an exponential. Consider the integral:
+O caso mais simples surge quando o integrando é o produto de um polinômio de primeiro grau e uma exponencial. Considere a integral:
 
 \[
 \int x \\, e^x \\, dx
 \]
 
-Setting \( u(x) = x \) and \( v'(x) = e^x \), the derivatives and antiderivatives are \( u'(x) = 1 \) and \( v(x) = e^x \). Substituting into the integration by parts formula:
+Tomando \( u(x) = x \) e \( v'(x) = e^x \), as derivadas e primitivas são \( u'(x) = 1 \) e \( v(x) = e^x \). Substituindo na fórmula de integração por partes:
 
 \[
 \int x \\, e^x \\, dx = x \\, e^x - \int e^x \\, dx = x \\, e^x - e^x + c
 \]
 
-The final expression can be factored as:
+A expressão final pode ser fatorada como:
 
 \[
 \int x \\, e^x \\, dx = (x - 1) \\, e^x + c
 \]
 
-A direct differentiation confirms the result which coincides with the original integrand:
+Uma derivação direta confirma o resultado, que coincide com o integrando original:
 
 \[
 \frac{d}{dx}\left[ (x - 1) \\, e^x + c \right] = e^x + (x - 1) \\, e^x = x \\, e^x
 \]
 
 
-When the polynomial factor has degree greater than 1, a single application of the formula is not sufficient and the procedure must be iterated. Consider the integral:
+Quando o fator polinomial tem grau maior que 1, uma única aplicação da fórmula não é suficiente e o procedimento deve ser iterado. Considere a integral:
 
 \[
 \int x^2 \\, e^x \\, dx
 \]
 
-Setting \( u(x) = x^2 \) and \( v'(x) = e^x \), the first application of the formula yields:
+Tomando \( u(x) = x^2 \) e \( v'(x) = e^x \), a primeira aplicação da fórmula fornece:
 
 \[
 \int x^2 \\, e^x \\, dx = x^2 \\, e^x - \int 2x \\, e^x \\, dx
 \]
 
-The remaining integral has the same structure as the previous example and has already been computed. Substituting the result:
+A integral restante tem a mesma estrutura do exemplo anterior e já foi calculada. Substituindo o resultado:
 
 \[
 \int x^2 \\, e^x \\, dx = x^2 \\, e^x - 2 (x - 1) \\, e^x + c = \left( x^2 - 2x + 2 \right) e^x + c
 \]
 
-The same reasoning extends to any polynomial \( P(x) \) of degree \( n \). After \( n \) successive applications of integration by parts, the polynomial factor is reduced to a constant and the integration terminates. The general recurrence relation is:
+O mesmo raciocínio se estende a qualquer polinômio \( P(x) \) de grau \( n \). Após \( n \) aplicações sucessivas de integração por partes, o fator polinomial se reduz a uma constante e a integração termina. A relação de recorrência geral é:
 
 \[
 \int x^n \\, e^x \\, dx = x^n \\, e^x - n \int x^{n - 1} \\, e^x \\, dx
 \]
 
-which expresses the integral of \( x^n \\, e^x \) in terms of the integral of \( x^{n-1} \\, e^x \), and produces a closed-form antiderivative in a finite number of steps.
+que expressa a integral de \( x^n \\, e^x \) em termos da integral de \( x^{n-1} \\, e^x \), e produz uma primitiva em forma fechada em um número finito de passos.
 
 
-A further variation occurs when the exponent of the exponential is itself a linear function of \( x \). The same technique applies, with the only adjustment being the compensating factor \( \dfrac{1}{a} \) in the antiderivative of \( e^{ax + b} \). Consider for example:
+Uma variação adicional ocorre quando o expoente da exponencial é ele próprio uma função linear de \( x \). A mesma técnica se aplica, com o único ajuste sendo o fator de compensação \( \dfrac{1}{a} \) na primitiva de \( e^{ax + b} \). Considere, por exemplo:
 
 \[
 \int x \\, e^{2x} \\, dx
 \]
 
-Setting \( u(x) = x \) and \( v'(x) = e^{2x} \), the antiderivative of \( v'(x) \) is \( v(x) = \dfrac{1}{2} \\, e^{2x} \). The integration by parts formula gives:
+Tomando \( u(x) = x \) e \( v'(x) = e^{2x} \), a primitiva de \( v'(x) \) é \( v(x) = \dfrac{1}{2} \\, e^{2x} \). A fórmula de integração por partes fornece:
 
 \[
 \int x \\, e^{2x} \\, dx = \frac{x}{2} \\, e^{2x} - \int \frac{1}{2} \\, e^{2x} \\, dx = \frac{x}{2} \\, e^{2x} - \frac{1}{4} \\, e^{2x} + c
 \]
 
-Factoring the common exponential term, the final result is:
+Fatorando o termo exponencial comum, o resultado final é:
 
 \[
 \int x \\, e^{2x} \\, dx = \frac{1}{4} \\, e^{2x} \left( 2x - 1 \right) + c
 \]
 
-The presence of the coefficient \( a = 2 \) in the exponent does not change the structure of the procedure: it only introduces the factor \( \dfrac{1}{2} \) at each integration step, which propagates into the final expression.
+A presença do coeficiente \( a = 2 \) no expoente não altera a estrutura do procedimento: ela apenas introduz o fator \( \dfrac{1}{2} \) a cada passo de integração, que se propaga para a expressão final.
 
-## Flowchart
+## Fluxograma
 
-- `Exponential integral to solve`
-  - **IF** the integrand is \( e^x \) or \( \alpha^x \) with constant base
-    - _apply formula directly_
-      use \( \int e^x \, dx = e^x + c \) or \( \int \alpha^x \, dx = \frac{1}{\ln \alpha}\,\alpha^x + c \)
-  - `ELSE IF` the exponent is a linear function \( ax + b \)
-    - _apply the compensating factor_
-      use \( \int e^{ax+b} \, dx = \frac{1}{a}\,e^{ax+b} + c \) for the natural base, or \( \int \alpha^{ax+b} \, dx = \frac{1}{a \ln \alpha}\,\alpha^{ax+b} + c \) for a generic base
-  - `ELSE IF` the exponent is a differentiable function \( f(x) \) and the integrand contains \( f'(x) \)
-    - _identify the matching factor_
-      verify that the derivative of the exponent appears in the integrand, possibly up to a multiplicative constant
-    - _adjust the constant if necessary_
-      multiply and divide by the appropriate scalar to match the canonical form \( e^{f(x)} f'(x) \)
-    - _integrate directly_
-      apply \( \int e^{f(x)} f'(x) \, dx = e^{f(x)} + c \)
-  - `ELSE IF` the integrand is a product of an exponential and a polynomial \( P(x) \)
-    - _apply integration by parts_
-      set \( u(x) = P(x) \) and \( v'(x) = e^{ax+b} \)
-    - **IF** the polynomial has degree \( n > 1 \)
-      - _iterate the procedure_
-        each application reduces the degree of the polynomial factor by one, until a constant remains
-    - `ELSE`
-      - _complete the integration in a single step_
-        the remaining integral is the antiderivative of a pure exponential
-  - `ELSE IF` the integrand is a product of two exponentials with related bases
-    - _reduce to a common base_
-      apply the properties of powers to express both factors in terms of the same base
-    - _combine the exponents_
-      simplify the resulting expression and return to one of the previous cases
-  - `ELSE`
-    - _check for non-elementary forms_
-      integrals such as \( \int e^{x^2} \, dx \) or \( \int \frac{e^x}{x} \, dx \) cannot be expressed in closed form using elementary functions; they are written in terms of special functions such as the error function \( \mathrm{erf}(x) \) or the exponential integral \( \mathrm{Ei}(x) \)
+- `Integral exponencial a resolver`
+  - **SE** o integrando é \( e^x \) ou \( \alpha^x \) com base constante
+    - _aplique a fórmula diretamente_
+      use \( \int e^x \, dx = e^x + c \) ou \( \int \alpha^x \, dx = \frac{1}{\ln \alpha}\,\alpha^x + c \)
+  - `SENÃO SE` o expoente é uma função linear \( ax + b \)
+    - _aplique o fator de compensação_
+      use \( \int e^{ax+b} \, dx = \frac{1}{a}\,e^{ax+b} + c \) para a base natural, ou \( \int \alpha^{ax+b} \, dx = \frac{1}{a \ln \alpha}\,\alpha^{ax+b} + c \) para uma base genérica
+  - `SENÃO SE` o expoente é uma função diferenciável \( f(x) \) e o integrando contém \( f'(x) \)
+    - _identifique o fator correspondente_
+      verifique que a derivada do expoente aparece no integrando, possivelmente a menos de uma constante multiplicativa
+    - _ajuste a constante se necessário_
+      multiplique e divida pelo escalar adequado para corresponder à forma canônica \( e^{f(x)} f'(x) \)
+    - _integre diretamente_
+      aplique \( \int e^{f(x)} f'(x) \, dx = e^{f(x)} + c \)
+  - `SENÃO SE` o integrando é um produto de uma exponencial e um polinômio \( P(x) \)
+    - _aplique integração por partes_
+      tome \( u(x) = P(x) \) e \( v'(x) = e^{ax+b} \)
+    - **SE** o polinômio tem grau \( n > 1 \)
+      - _itere o procedimento_
+        cada aplicação reduz o grau do fator polinomial em uma unidade, até que reste uma constante
+    - `SENÃO`
+      - _complete a integração em um único passo_
+        a integral restante é a primitiva de uma exponencial pura
+  - `SENÃO SE` o integrando é um produto de duas exponenciais com bases relacionadas
+    - _reduza a uma base comum_
+      aplique as propriedades das potências para expressar ambos os fatores em termos da mesma base
+    - _combine os expoentes_
+      simplifique a expressão resultante e retorne a um dos casos anteriores
+  - `SENÃO`
+    - _verifique formas não elementares_
+      integrais como \( \int e^{x^2} \, dx \) ou \( \int \frac{e^x}{x} \, dx \) não podem ser expressas em forma fechada usando funções elementares; elas são escritas em termos de funções especiais como a função erro \( \mathrm{erf}(x) \) ou a integral exponencial \( \mathrm{Ei}(x) \)

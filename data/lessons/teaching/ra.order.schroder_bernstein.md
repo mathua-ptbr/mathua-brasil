@@ -1,19 +1,19 @@
-# The Schroder-Bernstein Theorem
+# O Teorema de Schröder-Bernstein
 
-## Injections and surjections
+## Injeções e sobrejeções
 
-Two sets have the same cardinality when a bijection exists between them. Schroder-Bernstein reduces that requirement to two one-way maps: an injection from A into B and an injection from B into A are enough to produce a bijection. The theorem is useful because one-way embeddings are often easy to write down.
+Dois conjuntos têm a mesma cardinalidade quando existe uma bijeção entre eles. O teorema de Schröder-Bernstein reduz esse requisito a duas aplicações unidirecionais: uma injeção de A em B e uma injeção de B em A são suficientes para produzir uma bijeção. O teorema é útil porque imersões unidirecionais costumam ser fáceis de escrever.
 
-For finite sets the statement is immediate from counting. The content lies in the infinite case, where an injection can miss elements and a surjection can repeat them. The proof must manufacture a bijection without assuming that either injection is surjective.
+Para conjuntos finitos, a afirmação é imediata pela contagem. O conteúdo está no caso infinito, em que uma injeção pode deixar elementos de fora e uma sobrejeção pode repeti-los. A demonstração precisa fabricar uma bijeção sem supor que qualquer das injeções seja sobrejetora.
 
-## The Cantor-Bernstein argument
+## O argumento de Cantor-Bernstein
 
-Compose the two injections to obtain a map from A into itself. The image misses some part of A, and iterating the missed part produces a countable chain of subsets. Splitting A into the part that survives the iteration and the part that does not lets the proof use one injection on the first piece and the other on the second.
+Componha as duas injeções para obter uma aplicação de A em si mesmo. A imagem deixa de fora alguma parte de A, e iterar a parte deixada de fora produz uma cadeia enumerável de subconjuntos. Dividir A na parte que sobrevive à iteração e na parte que não sobrevive permite que a demonstração use uma injeção na primeira parte e a outra na segunda.
 
-The construction is sometimes described with a back-and-forth bookkeeping rule. Each element is assigned a direction according to how many inverse steps it can take. Elements with an even history go one way and elements with an odd history go the other, and the resulting map is both injective and surjective.
+A construção é às vezes descrita com uma regra de contabilidade de ida e volta. Cada elemento recebe uma direção de acordo com quantos passos inversos ele pode dar. Elementos com um histórico par seguem por um caminho e elementos com um histórico ímpar seguem pelo outro, e a aplicação resultante é tanto injetora quanto sobrejetora.
 
-## Consequences
+## Consequências
 
-The theorem shows that the closed interval and the whole real line have the same cardinality, since each embeds into the other. It also gives a convenient way to prove equipotence between sets of very different geometric shape without writing an explicit formula for a bijection.
+O teorema mostra que o intervalo fechado e toda a reta real têm a mesma cardinalidade, já que cada um se imerge no outro. Ele também oferece uma maneira conveniente de provar a equipotência entre conjuntos de forma geométrica muito diferente sem escrever uma fórmula explícita para uma bijeção.
 
-Schroder-Bernstein is a statement about cardinality, not about order or measure. The interval and the line have equal cardinality even though the interval is bounded. Keeping those notions separate prevents the common mistake of treating a bijection as if it had to preserve distance.
+Schröder-Bernstein é uma afirmação sobre cardinalidade, não sobre ordem ou medida. O intervalo e a reta têm cardinalidade igual ainda que o intervalo seja limitado. Manter essas noções separadas evita o erro comum de tratar uma bijeção como se ela tivesse que preservar distância.

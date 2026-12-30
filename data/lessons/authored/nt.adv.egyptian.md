@@ -1,17 +1,17 @@
-# Egyptian fractions
+# Frações egípcias
 
-An Egyptian fraction writes a rational as a sum of distinct unit fractions. The greedy algorithm chooses the largest unit fraction that does not exceed the remainder.
+Uma fração egípcia escreve um número racional como uma soma de frações unitárias distintas. O algoritmo guloso escolhe a maior fração unitária que não excede o resto.
 
-## The greedy algorithm
+## O algoritmo guloso
 
-For a fraction a over b, the first denominator is the ceiling of b over a. That is the smallest d with 1 over d at most a over b. Subtract the unit fraction and repeat on the remainder.
+Para uma fração a sobre b, o primeiro denominador é o teto de b sobre a. Esse é o menor d tal que 1 sobre d é no máximo a sobre b. Subtraia a fração unitária e repita sobre o resto.
 
-## The next denominator
+## O próximo denominador
 
-After subtracting 1 over d, reduce the remainder and take the ceiling of its reciprocal. That is the next denominator. The numerators stay positive and the process terminates for positive rationals.
+Depois de subtrair 1 sobre d, reduza o resto e tome o teto do seu inverso. Esse é o próximo denominador. Os numeradores permanecem positivos e o processo termina para racionais positivos.
 
-## The unit-fraction identity
+## A identidade da fração unitária
 
-The identity 1 over n equals 1 over n plus 1 plus 1 over n times n plus 1 splits a unit fraction into two. The larger denominator is n times n plus 1. This identity is a useful shortcut in Egyptian-fraction exercises.
+A identidade 1 sobre n é igual a 1 sobre n mais 1 mais 1 sobre n vezes n mais 1 divide uma fração unitária em duas. O denominador maior é n vezes n mais 1. Essa identidade é um atalho útil em exercícios de frações egípcias.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

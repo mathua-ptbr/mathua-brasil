@@ -1,33 +1,33 @@
-# Product Topology
+# Topologia Produto
 
-**Product topology:** For spaces $X_i$, the product carries the coarsest topology making each projection $\pi_j$ continuous. A basic open constrains only finitely many coordinates; the rest stay whole spaces.
+**Topologia produto:** Para espaços $X_i$, o produto carrega a topologia mais grosseira que torna cada projeção $\pi_j$ contínua. Um aberto básico restringe apenas finitas coordenadas; as demais permanecem como espaços inteiros.
 
-## Worked: finite products
+## Resolvido: produtos finitos
 
-Describe a basic open in $[0, 1]\times[0, 1]$:
+Descreva um aberto básico em $[0, 1]\times[0, 1]$:
 
-1. Pick opens $U_1$ in the first factor and $U_2$ in the second, e.g. $U_1=(0, 1/2)$ and $U_2=(1/4, 3/4)$.
-2. Form $U_1\times U_2$: a rectangle constraining both coordinates.
-3. Every product open is a union of such rectangles, and each projection sends them to opens.
+1. Escolha abertos $U_1$ no primeiro fator e $U_2$ no segundo, por exemplo $U_1=(0, 1/2)$ e $U_2=(1/4, 3/4)$.
+2. Forme $U_1\times U_2$: um retângulo que restringe ambas as coordenadas.
+3. Todo aberto do produto é uma união de tais retângulos, e cada projeção os envia em abertos.
 
-So finite products are simple: basic opens are products of opens, and finite products of compact spaces stay compact.
+Assim, produtos finitos são simples: os abertos básicos são produtos de abertos, e produtos finitos de espaços compactos permanecem compactos.
 
-## Worked: infinite products vs the box
+## Resolvido: produtos infinitos vs a caixa
 
-Compare the two topologies on $\mathbb{R}^{\mathbb{N}}$:
+Compare as duas topologias em $\mathbb{R}^{\mathbb{N}}$:
 
-1. A product-basic open looks like $U_1\times\cdots\times U_k\times\mathbb{R}\times\cdots$: all but finitely many factors are whole.
-2. A box-basic open allows every factor to be proper, e.g. $(-1/n, 1/n)$ in coordinate $n$ for all $n$.
-3. That box open contains no product-basic open around the zero sequence, so the box is strictly finer.
+1. Um aberto básico do produto tem a forma $U_1\times\cdots\times U_k\times\mathbb{R}\times\cdots$: todos, exceto finitos fatores, são o espaço inteiro.
+2. Um aberto básico da caixa permite que todo fator seja próprio, por exemplo $(-1/n, 1/n)$ na coordenada $n$ para todo $n$.
+3. Esse aberto da caixa não contém nenhum aberto básico do produto em torno da sequência nula, logo a caixa é estritamente mais fina.
 
-So on infinite products the box topology has genuinely more opens; only finitely many coordinates may be constrained in the product topology.
+Assim, em produtos infinitos a topologia caixa tem genuinamente mais abertos; apenas finitas coordenadas podem ser restringidas na topologia produto.
 
-## Worked: projections are continuous
+## Resolvido: as projeções são contínuas
 
-Check $\pi_3:\prod_i X_i\to X_3$:
+Verifique $\pi_3:\prod_i X_i\to X_3$:
 
-1. Take an open $V$ in $X_3$.
-2. Its preimage is $X_1\times X_2\times V\times X_4\times\cdots$, constraining one coordinate only.
-3. That preimage is basic-open by the finite-constraint rule, so $\pi_3$ is continuous.
+1. Tome um aberto $V$ em $X_3$.
+2. Sua pré-imagem é $X_1\times X_2\times V\times X_4\times\cdots$, restringindo apenas uma coordenada.
+3. Essa pré-imagem é básico-aberta pela regra da restrição finita, logo $\pi_3$ é contínua.
 
-So each projection is continuous by design, and $\mathbb{R}^{\mathbb{N}}$ with this topology is even metrizable.
+Assim, cada projeção é contínua por construção, e $\mathbb{R}^{\mathbb{N}}$ com essa topologia é até metrizável.

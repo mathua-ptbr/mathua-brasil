@@ -1,29 +1,29 @@
 [
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Form the residual change",
-      "Apply the rank-one update",
-      "Keep the secant condition"
+      "Formar a variação do resíduo",
+      "Aplicar a atualização de posto um",
+      "Manter a condição secante"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the products",
-      "Count the update entries",
-      "Compare with Newton"
+      "Contar os produtos",
+      "Contar as entradas da atualização",
+      "Comparar com Newton"
     ]
   },
   {
-    "label": "Trade-off",
-    "section": "Trade-off",
+    "label": "Compromisso",
+    "section": "Compromisso",
     "subgoals": [
-      "State the convergence order",
-      "Weigh Jacobian cost",
-      "Choose a method"
+      "Enunciar a ordem de convergência",
+      "Pesar o custo do jacobiano",
+      "Escolher um método"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Distance to a line",
-    "section": "Distance to a line",
+    "label": "Distância até uma reta",
+    "section": "Distância a uma reta",
     "subgoals": [
-      "State the relation used in distance to a line",
-      "Identify the quantities in the distance to a line step",
-      "Carry out the distance to a line computation"
+      "Enunciar a relação usada na distância até uma reta",
+      "Identificar as grandezas na etapa de distância até uma reta",
+      "Executar o cálculo da distância até uma reta"
     ]
   },
   {
-    "label": "The closest point",
-    "section": "The closest point",
+    "label": "O ponto mais próximo",
+    "section": "O ponto mais próximo",
     "subgoals": [
-      "State the relation used in the closest point",
-      "Identify the quantities in the the closest point step",
-      "Carry out the the closest point computation"
+      "Enunciar a relação usada no ponto mais próximo",
+      "Identificar as grandezas na etapa do ponto mais próximo",
+      "Executar o cálculo do ponto mais próximo"
     ]
   },
   {
-    "label": "Squared distance",
-    "section": "Squared distance",
+    "label": "Distância ao quadrado",
+    "section": "Distância ao quadrado",
     "subgoals": [
-      "State the relation used in squared distance",
-      "Identify the quantities in the squared distance step",
-      "Carry out the squared distance computation"
+      "Enunciar a relação usada na distância ao quadrado",
+      "Identificar as grandezas na etapa de distância ao quadrado",
+      "Executar o cálculo da distância ao quadrado"
     ]
   }
 ]

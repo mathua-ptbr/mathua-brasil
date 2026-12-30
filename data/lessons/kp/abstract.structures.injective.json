@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Draw the extension",
-      "Extend the map",
-      "Check commutativity"
+      "Desenhar a extensão",
+      "Estender a aplicação",
+      "Verificar a comutatividade"
     ]
   },
   {
-    "label": "Examples",
-    "section": "Examples",
+    "label": "Exemplos",
+    "section": "Exemplos",
     "subgoals": [
-      "Test the rationals",
-      "Test the integers",
-      "Find the obstruction"
+      "Testar os racionais",
+      "Testar os inteiros",
+      "Encontrar a obstrução"
     ]
   },
   {
-    "label": "Divisibility",
-    "section": "Divisibility",
+    "label": "Divisibilidade",
+    "section": "Divisibilidade",
     "subgoals": [
-      "Divide by integers",
-      "Check closure",
-      "Apply the criterion"
+      "Dividir por inteiros",
+      "Verificar o fechamento",
+      "Aplicar o critério"
     ]
   }
 ]

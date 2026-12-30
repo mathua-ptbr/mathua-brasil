@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: 2 is primitive mod 5",
-    "section": "Worked: 2 is primitive mod 5",
+    "label": "Resolvido: 2 é primitivo módulo 5",
+    "section": "Resolvido: 2 é primitiva módulo 5",
     "subgoals": [
-      "List the powers 1, 2, 4, 3",
-      "Cover all four nonzero residues",
-      "Conclude the order is p-1"
+      "Listar as potências 1, 2, 4, 3",
+      "Cobrir todos os quatro resíduos não nulos",
+      "Concluir que a ordem é p-1"
     ]
   },
   {
-    "label": "Worked: 2 is not primitive mod 7",
-    "section": "Worked: 2 is not primitive mod 7",
+    "label": "Resolvido: 2 não é primitivo módulo 7",
+    "section": "Resolvido: 2 não é primitiva módulo 7",
     "subgoals": [
-      "Cycle the powers 2, 4, 1",
-      "Count only 3 distinct residues",
-      "Reject primitivity against p-1"
+      "Ciclar as potências 2, 4, 1",
+      "Contar apenas 3 resíduos distintos",
+      "Rejeitar a primitividade em relação a p-1"
     ]
   },
   {
-    "label": "Worked: counting them mod 7",
-    "section": "Worked: counting them mod 7",
+    "label": "Resolvido: contando-os módulo 7",
+    "section": "Resolvido: contando-as módulo 7",
     "subgoals": [
-      "Verify order 6 for bases 3 and 5",
-      "Compute phi(6) as the predicted count",
-      "Match the prediction to the pair"
+      "Verificar a ordem 6 para as bases 3 e 5",
+      "Calcular phi(6) como a contagem prevista",
+      "Comparar a previsão com o par"
     ]
   }
 ]

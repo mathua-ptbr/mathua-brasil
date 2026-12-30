@@ -1,13 +1,13 @@
-# Farey Sequences
+# Sequências de Farey
 
-## Farey Fractions
+## Frações de Farey
 
-The Farey sequence of order n lists, in increasing order, every fraction between zero and one whose denominator is at most n, written in lowest terms. The sequence begins with zero over one and ends with one over one. Consecutive fractions satisfy a determinant relation that makes the sequence useful for rational approximation.
+A sequência de Farey de ordem n lista, em ordem crescente, toda fração entre zero e um cujo denominador é no máximo n, escrita na forma irredutível. A sequência começa com zero sobre um e termina com um sobre um. Frações consecutivas satisfazem uma relação de determinante que torna a sequência útil para aproximação racional.
 
-## The Length Formula
+## A Fórmula do Comprimento
 
-The length of the Farey sequence of order n is one plus the sum of Euler's totient function from one to n, with the totient of one counted as one. Each new denominator contributes exactly the fractions in lowest terms with that denominator, and there are phi of them. The length therefore grows quadratically with n.
+O comprimento da sequência de Farey de ordem n é um mais a soma da função totiente de Euler de um até n, com a totiente de um contada como um. Cada novo denominador contribui exatamente com as frações na forma irredutível com esse denominador, e há phi delas. O comprimento, portanto, cresce quadraticamente com n.
 
-## Mediants and Neighbours
+## Mediantes e Vizinhos
 
-Neighbouring Farey fractions have a mediant that lies between them and that first appears at a later order. This gives a systematic way to generate the sequence and to approximate real numbers by rationals with bounded denominator. The same structure underlies the continued fraction expansion of a real number.
+Frações de Farey vizinhas têm uma mediana que fica entre elas e que aparece pela primeira vez em uma ordem posterior. Isso fornece uma maneira sistemática de gerar a sequência e de aproximar números reais por racionais com denominador limitado. A mesma estrutura está por trás da expansão em fração continuada de um número real.

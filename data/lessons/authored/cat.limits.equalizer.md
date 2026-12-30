@@ -1,41 +1,41 @@
-# Equalizers
+# Igualadores
 
-An equalizer is the universal object on which two parallel morphisms become equal. In sets it is the subset where the two functions agree and in categories of algebraic structures it is often an equation-solving subobject. This lesson defines equalizers, gives finite modular examples, relates equalizers to monomorphisms and proves the universal property.
+Um igualador é o objeto universal no qual dois morfismos paralelos se tornam iguais. Em conjuntos, é o subconjunto onde as duas funções coincidem e, em categorias de estruturas algébricas, é frequentemente um subobjeto que resolve equações. Esta aula define igualadores, apresenta exemplos modulares finitos, relaciona igualadores a monomorfismos e demonstra a propriedade universal.
 
-## Definition and notation
+## Definição e notação
 
-Let $f,g:X\to Y$ be parallel morphisms in a category $\mathcal{C}$. An **equalizer** of $f$ and $g$ is an object $E$ together with a morphism $e:E\to X$ such that $f\circ e=g\circ e$ and for every morphism $h:Z\to X$ with $f\circ h=g\circ h$ there is a unique morphism $u:Z\to E$ with $e\circ u=h$.
+Sejam $f,g:X\to Y$ morfismos paralelos em uma categoria $\mathcal{C}$. Um **igualador** de $f$ e $g$ é um objeto $E$ junto com um morfismo $e:E\to X$ tal que $f\circ e=g\circ e$ e, para todo morfismo $h:Z\to X$ com $f\circ h=g\circ h$, existe um único morfismo $u:Z\to E$ com $e\circ u=h$.
 
-## Equalizers as solutions of equations
+## Igualadores como soluções de equações
 
-In the category of sets, the equalizer of $f,g:X\to Y$ is the subset $E=\{x\in X:f(x)=g(x)\}$ with the inclusion map. On the residues modulo $n$, define $f(x)=x$ and $g(x)=a x$. The equalizer consists of solutions to $(a-1)x\equiv0\pmod n$, whose number is $\gcd(a-1,n)$. For example with $n=12$ and $a=4$, the equalizer has $\gcd(3,12)=3$ elements, namely $x=0,4,8$.
+Na categoria dos conjuntos, o igualador de $f,g:X\to Y$ é o subconjunto $E=\{x\in X:f(x)=g(x)\}$ com a aplicação de inclusão. Nos resíduos módulo $n$, defina $f(x)=x$ e $g(x)=a x$. O igualador consiste nas soluções de $(a-1)x\equiv0\pmod n$, cujo número é $\gcd(a-1,n)$. Por exemplo, com $n=12$ e $a=4$, o igualador tem $\gcd(3,12)=3$ elementos, a saber, $x=0,4,8$.
 
-## Equalizers are monomorphisms
+## Igualadores são monomorfismos
 
-The equalizer morphism $e:E\to X$ is always a monomorphism. If $e\circ u=e\circ v$, then $u$ and $v$ are both factorizations of the same cone through $E$ and uniqueness in the universal property gives $u=v$. In the category of finite sets, equalizer inclusions are monomorphisms and the number of monomorphisms from an $a$-element set to a $b$-element set is the falling factorial $b(b-1)\cdots(b-a+1)$.
+O morfismo igualador $e:E\to X$ é sempre um monomorfismo. Se $e\circ u=e\circ v$, então $u$ e $v$ são ambas fatorações do mesmo cone através de $E$ e a unicidade na propriedade universal dá $u=v$. Na categoria dos conjuntos finitos, as inclusões igualadoras são monomorfismos e o número de monomorfismos de um conjunto de $a$ elementos para um conjunto de $b$ elementos é o fatorial decrescente $b(b-1)\cdots(b-a+1)$.
 
-## Equalizers modulo integers
+## Igualadores módulo inteiros
 
-A second modular family takes $f(x)=d x$ and $g(x)=0$ on $\mathbb{Z}/n\mathbb{Z}$. The equalizer is the set of solutions to $d x\equiv0\pmod n$, which again has $\gcd(d,n)$ elements. For $n=18$ and $d=4$, the count is $\gcd(4,18)=2$, the residues 0 and 9. The equalizer is the kernel of multiplication by $d$ when the category is abelian groups or modules.
+Uma segunda família modular toma $f(x)=d x$ e $g(x)=0$ em $\mathbb{Z}/n\mathbb{Z}$. O igualador é o conjunto das soluções de $d x\equiv0\pmod n$, que novamente tem $\gcd(d,n)$ elementos. Para $n=18$ e $d=4$, a contagem é $\gcd(4,18)=2$, os resíduos 0 e 9. O igualador é o núcleo da multiplicação por $d$ quando a categoria é a dos grupos abelianos ou módulos.
 
-## Theorem and proof sketch
+## Teorema e esboço de demonstração
 
-**Theorem.** The equalizer $e:E\to X$ of $f,g:X\to Y$ is unique up to unique isomorphism and is a monomorphism. In a category with finite products, products and equalizers together suffice to construct all finite limits.
+**Teorema.** O igualador $e:E\to X$ de $f,g:X\to Y$ é único a menos de isomorfismo único e é um monomorfismo. Em uma categoria com produtos finitos, produtos e igualadores juntos bastam para construir todos os limites finitos.
 
-- Proof. Uniqueness: if $(E,e)$ and $(E',e')$ are equalizers, the universal property of $E$ applied to $e':E'\to X$ gives a unique $u:E'\to E$ with $e\circ u=e'$ and the property of $E'$ gives a unique $v:E\to E'$ with $e'\circ v=e$. Then $e\circ(u\circ v)=e$ and $e'\circ(v\circ u)=e'$ and uniqueness of factorizations through the equalizers gives $u\circ v=1_E$ and $v\circ u=1_{E'}$. For monicity, if $e\circ u=e\circ v:Z\to X$, then both $u$ and $v$ are morphisms into $E$ whose composite with $e$ equals the same $h$, so by uniqueness $u=v$.
+- Demonstração. Unicidade: se $(E,e)$ e $(E',e')$ são igualadores, a propriedade universal de $E$ aplicada a $e':E'\to X$ dá um único $u:E'\to E$ com $e\circ u=e'$ e a propriedade de $E'$ dá um único $v:E\to E'$ com $e'\circ v=e$. Então $e\circ(u\circ v)=e$ e $e'\circ(v\circ u)=e'$ e a unicidade das fatorações através dos igualadores dá $u\circ v=1_E$ e $v\circ u=1_{E'}$. Para a monicidade, se $e\circ u=e\circ v:Z\to X$, então tanto $u$ quanto $v$ são morfismos em $E$ cuja composição com $e$ é igual ao mesmo $h$, logo, por unicidade, $u=v$.
 
-## Worked example
+## Exemplo resolvido
 
-On $\mathbb{Z}/12\mathbb{Z}$, let $f(x)=x$ and $g(x)=4x$. The equalizer consists of $x$ with $3x\equiv0\pmod{12}$, which are 0,4,8, so it has 3 elements. For $f(x)=6x$ and $g(x)=0$ on $\mathbb{Z}/15\mathbb{Z}$, the equalizer has $\gcd(6,15)=3$ elements. The equalizer inclusion is a monomorphism and the number of monomorphisms from a 2-element set to a 5-element set is $5\cdot4=20$.
+Em $\mathbb{Z}/12\mathbb{Z}$, sejam $f(x)=x$ e $g(x)=4x$. O igualador consiste nos $x$ com $3x\equiv0\pmod{12}$, que são 0,4,8, portanto tem 3 elementos. Para $f(x)=6x$ e $g(x)=0$ em $\mathbb{Z}/15\mathbb{Z}$, o igualador tem $\gcd(6,15)=3$ elementos. A inclusão igualadora é um monomorfismo e o número de monomorfismos de um conjunto de 2 elementos para um conjunto de 5 elementos é $5\cdot4=20$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Equalizers need not be epimorphisms. On the category of abelian groups, the equalizer of the identity map and the negation map on $\mathbb{Z}$ is the inclusion $\{0\}\to\mathbb{Z}$, which is not an epimorphism because the quotient map $\mathbb{Z}\to\mathbb{Z}/2\mathbb{Z}$ and the zero map $\mathbb{Z}\to\mathbb{Z}/2\mathbb{Z}$ agree on $\{0\}$ but differ on 1. Thus an equalizer can be a proper monomorphism with nontrivial cokernel.
+Igualadores não precisam ser epimorfismos. Na categoria dos grupos abelianos, o igualador da aplicação identidade e da aplicação negação em $\mathbb{Z}$ é a inclusão $\{0\}\to\mathbb{Z}$, que não é um epimorfismo, pois a aplicação quociente $\mathbb{Z}\to\mathbb{Z}/2\mathbb{Z}$ e a aplicação nula $\mathbb{Z}\to\mathbb{Z}/2\mathbb{Z}$ coincidem em $\{0\}$, mas diferem em 1. Assim, um igualador pode ser um monomorfismo próprio com conúcleo não trivial.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse the equalizer of $f$ and $g$ with their intersection when $f$ and $g$ have different domains. Equalizers require a parallel pair with the same domain and codomain. When the maps are into different targets the analogous notion is a pullback after forming a common target.
+Um erro comum é confundir o igualador de $f$ e $g$ com a interseção deles quando $f$ e $g$ têm domínios diferentes. Igualadores exigem um par paralelo com o mesmo domínio e contradomínio. Quando as aplicações têm alvos diferentes, a noção análoga é um pullback após formar um alvo comum.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on universal properties and monomorphisms. It leads to coequalizers by duality, pullbacks, kernels in abelian categories and limits of general diagrams.
+Esta aula se apoia em propriedades universais e monomorfismos. Ela conduz a coigualadores por dualidade, pullbacks, núcleos em categorias abelianas e limites de diagramas gerais.

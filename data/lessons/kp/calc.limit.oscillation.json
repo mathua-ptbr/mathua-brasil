@@ -1,29 +1,29 @@
 [
   {
-    "label": "Measuring spread on a set",
-    "section": "Measuring spread on a set",
+    "label": "Medindo a dispersão em um conjunto",
+    "section": "Medindo a dispersão em um conjunto",
     "subgoals": [
-      "Take the supremum over the set",
-      "Subtract the infimum",
-      "Read the spread as one number"
+      "Tomar o supremo sobre o conjunto",
+      "Subtrair o ínfimo",
+      "Ler a dispersão como um único número"
     ]
   },
   {
-    "label": "Continuity through oscillation",
-    "section": "Continuity through oscillation",
+    "label": "Continuidade por meio da oscilação",
+    "section": "Continuidade por meio da oscilação",
     "subgoals": [
-      "Shrink the neighbourhood to the point",
-      "Send the oscillation to zero",
-      "Turn discontinuity into positive oscillation"
+      "Encolher a vizinhança até o ponto",
+      "Fazer a oscilação tender a zero",
+      "Transformar a descontinuidade em oscilação positiva"
     ]
   },
   {
-    "label": "The oscillating example",
-    "section": "The oscillating example",
+    "label": "O exemplo oscilante",
+    "section": "O exemplo oscilante",
     "subgoals": [
-      "Look at sine of one over the input",
-      "Find spread two on every small interval",
-      "Contrast with the monotone case"
+      "Observar o seno de um sobre a entrada",
+      "Encontrar dispersão dois em todo intervalo pequeno",
+      "Contrastar com o caso monótono"
     ]
   }
 ]

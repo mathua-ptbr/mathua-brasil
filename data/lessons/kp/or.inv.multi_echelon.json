@@ -1,29 +1,29 @@
 [
   {
-    "label": "Serial chain lead-time and inventory definitions",
-    "section": "Definition and notation",
+    "label": "Definições de prazo de entrega e estoque em cadeia serial",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define serial stages, stage lead times and total supply-chain lead time",
-      "Distinguish pipeline inventory, local inventory and echelon inventory",
-      "Write the echelon lead-time variance and safety-stock formulas"
+      "Definir estágios seriais, prazos de entrega por estágio e prazo de entrega total da cadeia de suprimentos",
+      "Distinguir estoque em trânsito, estoque local e estoque por escalão",
+      "Escrever as fórmulas de variância do prazo de entrega por escalão e de estoque de segurança"
     ]
   },
   {
-    "label": "Lead-time aggregation and Clark-Scarf logic",
-    "section": "Assumptions and derivation",
+    "label": "Agregação de prazos de entrega e lógica de Clark-Scarf",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Explain why serial lead times add along a supply chain",
-      "Derive lead-time demand variance as the sum of stage variance exposures",
-      "Describe the echelon-variable transformation and separability conditions of Clark-Scarf"
+      "Explicar por que os prazos de entrega seriais se somam ao longo da cadeia de suprimentos",
+      "Deduzir a variância da demanda no prazo de entrega como a soma das exposições à variância por estágio",
+      "Descrever a transformação de variável por escalão e as condições de separabilidade de Clark-Scarf"
     ]
   },
   {
-    "label": "Multi-echelon numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos multiescalão",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute total serial lead time and pipeline inventory",
-      "Aggregate two stage variances and compute echelon safety stock",
-      "Check that standard deviations are not added directly across stages"
+      "Calcular o prazo de entrega serial total e o estoque em trânsito",
+      "Agregar as variâncias de dois estágios e calcular o estoque de segurança por escalão",
+      "Verificar que os desvios padrão não são somados diretamente entre os estágios"
     ]
   }
 ]

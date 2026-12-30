@@ -1,29 +1,29 @@
 [
   {
-    "label": "Isobaric expansion and compression work",
-    "section": "Isobaric expansion and compression work",
+    "label": "Trabalho de expansão e compressão isobárica",
+    "section": "Trabalho de expansão e compressão isobárica",
     "subgoals": [
-      "Calculate boundary work W = P(V_2 - V_1) for constant-pressure processes",
-      "Assign positive work to expansion and negative work to compression",
-      "Verify that isochoric processes perform zero mechanical boundary work"
+      "Calcular o trabalho de fronteira W = P(V_2 - V_1) para processos a pressão constante",
+      "Atribuir trabalho positivo à expansão e trabalho negativo à compressão",
+      "Verificar que processos isocóricos realizam trabalho mecânico de fronteira nulo"
     ]
   },
   {
-    "label": "Linear path work on a P-V indicator diagram",
-    "section": "Linear path work on a P-V indicator diagram",
+    "label": "Trabalho em caminho linear no diagrama indicador P-V",
+    "section": "Trabalho em caminho linear no diagrama indicador P-V",
     "subgoals": [
-      "Evaluate the work integral W = int P dV as the signed area under a curve",
-      "Compute trapezoidal work W = (1/2)(P_1 + P_2)(V_2 - V_1) along straight paths",
-      "Demonstrate path dependence by comparing two routes connecting the same endpoints"
+      "Calcular a integral de trabalho W = int P dV como a área com sinal sob uma curva",
+      "Calcular o trabalho trapezoidal W = (1/2)(P_1 + P_2)(V_2 - V_1) ao longo de caminhos retos",
+      "Demonstrar a dependência do caminho comparando duas rotas que ligam os mesmos pontos extremos"
     ]
   },
   {
-    "label": "Cyclic net work from closed indicator loops",
-    "section": "Cyclic net work from closed indicator loops",
+    "label": "Trabalho líquido cíclico a partir de ciclos fechados no diagrama indicador",
+    "section": "Trabalho líquido cíclico a partir de laços fechados no diagrama indicador",
     "subgoals": [
-      "Compute net work per cycle as the enclosed area of a closed P-V loop",
-      "Determine the sign of net cyclic work from clockwise versus counterclockwise orientation",
-      "Evaluate rectangular and triangular indicator cycles in joules"
+      "Calcular o trabalho líquido por ciclo como a área delimitada por um ciclo fechado no diagrama P-V",
+      "Determinar o sinal do trabalho cíclico líquido a partir da orientação horária versus anti-horária",
+      "Calcular ciclos indicadores retangulares e triangulares em joules"
     ]
   }
 ]

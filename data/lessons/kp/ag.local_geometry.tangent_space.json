@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cotangent space and Jacobian tangent formula",
-    "section": "Definitions and hypotheses",
+    "label": "Espaço cotangente e fórmula tangente do jacobiano",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define T_P X as the dual of m over m^2",
-      "Compute the Jacobian matrix of defining equations at a point",
-      "Relate tangent dimension to n minus Jacobian rank"
+      "Definir T_P X como o dual de m sobre m^2",
+      "Calcular a matriz jacobiana das equações definidoras em um ponto",
+      "Relacionar a dimensão tangente com n menos o posto do jacobiano"
     ]
   },
   {
-    "label": "Smoothness criterion by tangent dimension",
-    "section": "Theorem and proof",
+    "label": "Critério de suavidade pela dimensão tangente",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove tangent dimension is at least the local dimension",
-      "Show equality characterizes regular local rings",
-      "State the Jacobian criterion for smoothness"
+      "Provar que a dimensão tangente é pelo menos a dimensão local",
+      "Mostrar que a igualdade caracteriza anéis locais regulares",
+      "Enunciar o critério do jacobiano para suavidade"
     ]
   },
   {
-    "label": "Cusp tangent space jump at the origin",
-    "section": "Worked example and failure modes",
+    "label": "Salto do espaço tangente na cúspide na origem",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the tangent dimension at the cusp origin as two",
-      "Compare with the dimension one to identify a singularity",
-      "Check smoothness at a nonzero cusp point by rank one Jacobian"
+      "Calcular a dimensão tangente na origem da cúspide como dois",
+      "Comparar com a dimensão um para identificar uma singularidade",
+      "Verificar a suavidade em um ponto não nulo da cúspide pelo jacobiano de posto um"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Changing the order of integration
+# Mudança da ordem de integração
 
-## Two ways to describe a region
+## Duas maneiras de descrever uma região
 
-A region in the plane can be written as limits in two orders. A triangle below the line \(y = x\) is described from \(y = 0\) to \(y = x\) with \(x\) running over an interval, or from \(x = y\) to \(x\) up to the widest point with \(y\) running over its own interval.
+Uma região no plano pode ser escrita como limites em duas ordens. Um triângulo abaixo da reta \(y = x\) é descrito de \(y = 0\) a \(y = x\) com \(x\) percorrendo um intervalo, ou de \(x = y\) a \(x\) até o ponto mais largo com \(y\) percorrendo o seu próprio intervalo.
 
-The value of the integral is the same either way, but the work is not: one order often gives an inner integral that can be evaluated and the other does not.
+O valor da integral é o mesmo de qualquer maneira, mas o trabalho não é: uma ordem frequentemente dá uma integral interna que pode ser calculada e a outra não.
 
-## Writing the other limits
+## Escrevendo os outros limites
 
-The way to swap is to draw the region and read off the new limits from the picture, not to manipulate the old ones algebraically. For a triangle the swapped limits turn a constant upper limit into a variable one and vice versa, which is the whole content of the change.
+A maneira de trocar é desenhar a região e ler os novos limites da figura, e não manipular algebricamente os antigos. Para um triângulo, os limites trocados transformam um limite superior constante em um variável e vice-versa, o que é todo o conteúdo da mudança.
 
-Getting the new limits right is the entire difficulty, and the check is that the two descriptions cover the same region: a point inside one is inside the other.
+Acertar os novos limites é toda a dificuldade, e a verificação é que as duas descrições cobrem a mesma região: um ponto dentro de uma está dentro da outra.
 
-## Why the value does not change
+## Por que o valor não muda
 
-Fubini's theorem says that for a continuous function on the region the two iterated integrals agree, so the order is a matter of convenience rather than correctness. The theorem needs the function to be reasonable on the region, which is why a discontinuity inside would have to be handled by splitting the region.
+O teorema de Fubini diz que, para uma função contínua na região, as duas integrais iteradas coincidem, de modo que a ordem é uma questão de conveniência e não de correção. O teorema exige que a função seja razoável na região, e é por isso que uma descontinuidade no interior teria de ser tratada dividindo a região.
 
-The practical use is not to change the answer but to find the order in which the inner integral is doable, and a region whose first order gives an impossible antiderivative is the standard reason to swap.
+O uso prático não é mudar a resposta, mas encontrar a ordem em que a integral interna é calculável, e uma região cuja primeira ordem dá uma primitiva impossível é o motivo padrão para trocar.

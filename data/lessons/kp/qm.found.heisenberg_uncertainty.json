@@ -1,29 +1,29 @@
 [
   {
-    "label": "Standard deviation bound and minimum-uncertainty states",
-    "section": "Standard deviation bound and minimum-uncertainty states",
+    "label": "Limite do desvio padrão e estados de incerteza mínima",
+    "section": "Limite do desvio padrão e estados de incerteza mínima",
     "subgoals": [
-      "Compute minimum momentum uncertainty sigma_p = hbar / (2 sigma_x) or position uncertainty sigma_x = hbar / (2 sigma_p)",
-      "Test whether a proposed pair (sigma_x, sigma_p) satisfies the Kennard-Heisenberg inequality",
-      "Compute minimum velocity uncertainty sigma_v = sigma_p / m for a particle localized to width sigma_x"
+      "Calcular a incerteza mínima do momento sigma_p = hbar / (2 sigma_x) ou a incerteza da posição sigma_x = hbar / (2 sigma_p)",
+      "Testar se um par proposto (sigma_x, sigma_p) satisfaz a desigualdade de Kennard-Heisenberg",
+      "Calcular a incerteza mínima da velocidade sigma_v = sigma_p / m para uma partícula localizada com largura sigma_x"
     ]
   },
   {
-    "label": "Zero-point confinement energy estimates",
-    "section": "Zero-point confinement energy estimates",
+    "label": "Estimativas da energia de confinamento do ponto zero",
+    "section": "Estimativas de energia de confinamento de ponto zero",
     "subgoals": [
-      "Estimate minimum confinement kinetic energy K_min = hbar^2 / (8 m sigma_x^2) for a localized particle",
-      "Minimize total energy K(sigma_x) + V(sigma_x) to estimate harmonic-oscillator or atomic ground-state energy",
-      "Determine how confinement energy scales with mass m and confinement length sigma_x"
+      "Estimar a energia cinética mínima de confinamento K_min = hbar^2 / (8 m sigma_x^2) para uma partícula localizada",
+      "Minimizar a energia total K(sigma_x) + V(sigma_x) para estimar a energia do estado fundamental do oscilador harmônico ou de um átomo",
+      "Determinar como a energia de confinamento escala com a massa m e com o comprimento de confinamento sigma_x"
     ]
   },
   {
-    "label": "Energy-time uncertainty and spectral line broadening",
-    "section": "Energy-time uncertainty and spectral line broadening",
+    "label": "Incerteza energia-tempo e alargamento de linhas espectrais",
+    "section": "Incerteza energia-tempo e alargamento de linhas espectrais",
     "subgoals": [
-      "Compute minimum energy width delta E = hbar / (2 tau) from an excited-state lifetime tau",
-      "Convert natural linewidth delta E into frequency bandwidth delta f = delta E / h",
-      "Estimate an unstable resonance lifetime from its measured decay width in MeV or eV"
+      "Calcular a largura mínima de energia delta E = hbar / (2 tau) a partir do tempo de vida tau de um estado excitado",
+      "Converter a largura de linha natural delta E em largura de banda de frequência delta f = delta E / h",
+      "Estimar o tempo de vida de uma ressonância instável a partir de sua largura de decaimento medida em MeV ou eV"
     ]
   }
 ]

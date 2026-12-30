@@ -1,29 +1,29 @@
 [
   {
-    "label": "Consensus average",
-    "section": "Local copies",
+    "label": "Média de consenso",
+    "section": "Cópias locais",
     "subgoals": [
-      "Sum the local copies",
-      "Divide by the number of blocks",
-      "Report the average"
+      "Somar as cópias locais",
+      "Dividir pelo número de blocos",
+      "Reportar a média"
     ]
   },
   {
-    "label": "Penalty term",
-    "section": "The consensus penalty",
+    "label": "Termo de penalidade",
+    "section": "A penalidade de consenso",
     "subgoals": [
-      "Subtract the average from a copy",
-      "Square the difference",
-      "Multiply by the penalty weight"
+      "Subtrair a média de uma cópia",
+      "Elevar a diferença ao quadrado",
+      "Multiplicar pelo peso da penalidade"
     ]
   },
   {
-    "label": "Disagreement",
-    "section": "The update order",
+    "label": "Discordância",
+    "section": "A ordem de atualização",
     "subgoals": [
-      "Compute each deviation",
-      "Take the largest absolute deviation",
-      "Report the residual"
+      "Calcular cada desvio",
+      "Tomar o maior desvio absoluto",
+      "Reportar o resíduo"
     ]
   }
 ]

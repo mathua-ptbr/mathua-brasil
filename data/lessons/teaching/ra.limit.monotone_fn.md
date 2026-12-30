@@ -1,15 +1,15 @@
-# Monotone Functions
+# Funções Monótonas
 
-**Monotone function:** an increasing or decreasing function on an interval; its discontinuities, if any, are jumps, and there are at most countably many of them.
+**Função monótona:** uma função crescente ou decrescente em um intervalo; suas descontinuidades, se existirem, são saltos, e há no máximo uma quantidade enumerável delas.
 
-## One-sided limits exist
+## Os limites laterais existem
 
-A monotone function on an interval has both one-sided limits at every interior point, and they exist as finite numbers or as extended values. An increasing function has a left limit equal to the supremum of the values on the left and a right limit equal to the infimum of the values on the right, and the left limit never exceeds the value, which never exceeds the right limit. This is why a monotone function can fail to be continuous only by jumping over a gap, never by oscillating or by escaping without order.
+Uma função monótona em um intervalo tem ambos os limites laterais em todo ponto interior, e eles existem como números finitos ou como valores estendidos. Uma função crescente tem limite à esquerda igual ao supremo dos valores à esquerda e limite à direita igual ao ínfimo dos valores à direita, e o limite à esquerda nunca excede o valor, que nunca excede o limite à direita. É por isso que uma função monótona só pode deixar de ser contínua saltando sobre uma lacuna, nunca oscilando ou escapando sem ordem.
 
-## Countably many jumps
+## Enumeráveis saltos
 
-Each jump of a monotone function straddles a gap in the values, and the gap contains a rational number. Assigning to each jump a distinct rational number pairs the jumps with a subset of the rationals, so there can be only countably many of them. The jumps may still be dense, as they are for a monotone function that is constant on each rational and jumps at every rational, so countably many is a real restriction but not a strong one. Uncountably many discontinuities are impossible for a monotone function.
+Cada salto de uma função monótona atravessa uma lacuna nos valores, e a lacuna contém um número racional. Associar a cada salto um número racional distinto emparelha os saltos com um subconjunto dos racionais, de modo que só pode haver uma quantidade enumerável deles. Os saltos ainda podem ser densos, como são para uma função monótona que é constante em cada racional e salta em cada racional, então enumeráveis é uma restrição real, mas não forte. Uma quantidade não enumerável de descontinuidades é impossível para uma função monótona.
 
-## Integrability and the left limit
+## Integrabilidade e o limite à esquerda
 
-Because its discontinuities are jumps, a monotone function on a closed bounded interval is Riemann integrable: the set of discontinuities has measure zero. Its left limit at a point, when the function increases up to that point, is the supremum of the values on the interval to the left, which need not equal the value at the point. And a monotone function maps a closed bounded interval onto an interval whose endpoints are the one-sided values, which is the monotone version of the intermediate value property.
+Como suas descontinuidades são saltos, uma função monótona em um intervalo fechado e limitado é integrável à Riemann: o conjunto de descontinuidades tem medida nula. Seu limite à esquerda em um ponto, quando a função cresce até esse ponto, é o supremo dos valores no intervalo à esquerda, que não precisa ser igual ao valor no ponto. E uma função monótona leva um intervalo fechado e limitado em um intervalo cujos extremos são os valores laterais, que é a versão monótona da propriedade do valor intermediário.

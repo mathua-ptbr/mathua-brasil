@@ -1,29 +1,29 @@
 [
   {
-    "label": "Continuous-time eigenfunction response",
-    "section": "Continuous-time eigenfunction response",
+    "label": "Resposta a autofunções em tempo contínuo",
+    "section": "Resposta de autofunção em tempo contínuo",
     "subgoals": [
-      "Derive H(j omega) by substituting an exponential into convolution",
-      "Compute magnitude of a first-order frequency response at a frequency",
-      "Interpret the complex eigenvalue as gain and phase"
+      "Deduzir H(j omega) substituindo uma exponencial na convolução",
+      "Calcular o módulo de uma resposta em frequência de primeira ordem em uma frequência",
+      "Interpretar o autovalor complexo como ganho e fase"
     ]
   },
   {
-    "label": "DC and frequency response",
-    "section": "DC and frequency response",
+    "label": "Resposta em CC e em frequência",
+    "section": "CC e resposta em frequência",
     "subgoals": [
-      "Evaluate the zero-frequency eigenvalue as the integral of the impulse response",
-      "Scale a constant input level by the DC gain",
-      "Recognize divergence when the impulse response has no finite area"
+      "Calcular o autovalor de frequência zero como a integral da resposta ao impulso",
+      "Escalar um nível de entrada constante pelo ganho em CC",
+      "Reconhecer a divergência quando a resposta ao impulso não tem área finita"
     ]
   },
   {
-    "label": "Discrete-time eigenfunctions",
-    "section": "Discrete-time eigenfunctions",
+    "label": "Autofunções em tempo discreto",
+    "section": "Autofunções em tempo discreto",
     "subgoals": [
-      "Evaluate H(e^{j Omega}) for a causal geometric impulse response",
-      "Use periodicity of the discrete exponential in Omega",
-      "Compute magnitude at the quadrature frequency pi/2"
+      "Calcular H(e^{j Omega}) para uma resposta ao impulso geométrica causal",
+      "Usar a periodicidade da exponencial discreta em Omega",
+      "Calcular o módulo na frequência de quadratura pi/2"
     ]
   }
 ]

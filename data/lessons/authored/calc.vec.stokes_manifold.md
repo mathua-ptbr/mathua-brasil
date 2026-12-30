@@ -1,27 +1,27 @@
-# Stokes' theorem on manifolds
+# Teorema de Stokes em variedades
 
-Stokes' theorem on manifolds says the integral of an exact form over a region equals the integral over its boundary.
+O teorema de Stokes em variedades diz que a integral de uma forma exata sobre uma região é igual à integral sobre sua fronteira.
 
-## The boundary operator
+## O operador fronteira
 
-The boundary of a region is a manifold of one lower dimension, which inherits an orientation.
+A fronteira de uma região é uma variedade de uma dimensão a menos, que herda uma orientação.
 
-The region lies to the left of the boundary direction. The boundary of a boundary is empty. That fact, written \(\partial\partial=0\), matches \(d^{2}=0\) for the derivative.
+A região fica à esquerda da direção da fronteira. A fronteira de uma fronteira é vazia. Esse fato, escrito \(\partial\partial=0\), corresponde a \(d^{2}=0\) para a derivada.
 
-The unit disk has the unit circle as its boundary. The circle itself has empty boundary.
+O disco unitário tem a circunferência unitária como fronteira. A própria circunferência tem fronteira vazia.
 
-## The general statement
+## O enunciado geral
 
-The integral of \(d\omega\) over a region equals the integral of \(\omega\) over its boundary.
+A integral de \(d\omega\) sobre uma região é igual à integral de \(\omega\) sobre sua fronteira.
 
-Nothing else is needed: no metric, no coordinates and no special shape. Green's theorem, the divergence theorem and the classical Stokes theorem all follow by choosing the degree.
+Nada mais é necessário: nem métrica, nem coordenadas e nem forma especial. O teorema de Green, o teorema da divergência e o teorema de Stokes clássico decorrem todos da escolha do grau.
 
-On the unit disk the form \(-y\,dx+x\,dy\) has derivative \(2\,dx\wedge dy\), so both sides give \(2\pi\).
+No disco unitário, a forma \(-y\,dx+x\,dy\) tem derivada \(2\,dx\wedge dy\), então ambos os lados dão \(2\pi\).
 
-## A worked boundary integral
+## Uma integral de fronteira resolvida
 
-Take the unit square and the one-form \(\omega=x\,dy\), whose derivative is \(dx\wedge dy\).
+Tome o quadrado unitário e a 1-forma \(\omega=x\,dy\), cuja derivada é \(dx\wedge dy\).
 
-The integral of the derivative over the square is 1. On the boundary only the right edge contributes, where \(x\) is 1 and \(y\) runs from 0 to 1.
+A integral da derivada sobre o quadrado é 1. Na fronteira, apenas a aresta direita contribui, onde \(x\) é 1 e \(y\) varia de 0 a 1.
 
-The other three edges give nothing, since on them \(dy\) vanishes or \(x\) does. A boundary computation has replaced an area computation.
+As outras três arestas não contribuem, pois nelas \(dy\) se anula ou \(x\) se anula. Um cálculo de fronteira substituiu um cálculo de área.

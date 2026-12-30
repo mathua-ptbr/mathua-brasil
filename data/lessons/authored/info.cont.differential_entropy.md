@@ -1,49 +1,49 @@
-# Differential entropy of continuous random variables
+# Entropia diferencial de variáveis aleatórias contínuas
 
-Differential entropy extends Shannon entropy to continuous random variables by integrating against a probability density. Unlike discrete entropy it can be negative and it depends on the units of measurement, so careful scaling and approximation statements are essential.
+A entropia diferencial estende a entropia de Shannon a variáveis aleatórias contínuas integrando contra uma densidade de probabilidade. Diferentemente da entropia discreta, ela pode ser negativa e depende das unidades de medida, de modo que afirmações cuidadosas sobre escala e aproximação são essenciais.
 
-## Definition and scaling of differential entropy
+## Definição e escala da entropia diferencial
 
-Let $X$ be a continuous random variable with density $f$ supported on a measurable set where the integral converges. Its differential entropy in bits is
+Seja $X$ uma variável aleatória contínua com densidade $f$ com suporte em um conjunto mensurável onde a integral converge. Sua entropia diferencial em bits é
 $$h(X)=-\int_{\mathbb R} f(x)\log_2 f(x)\,dx.$$
-If $a\ne 0$ and $Y=aX$ then $f_Y(y)=f_X(y/a)/|a|$ and substitution gives
+Se $a\ne 0$ e $Y=aX$, então $f_Y(y)=f_X(y/a)/|a|$ e a substituição fornece
 $$h(aX)=h(X)+\log_2|a|.$$
-Differential entropy is not invariant under unit changes and can be negative: a uniform variable on an interval of length $1/2$ has $h=\log_2(1/2)=-1$ bit. It equals the limit of quantized discrete entropy up to $-\log_2\Delta$ when the step $\Delta$ is small.
+A entropia diferencial não é invariante sob mudanças de unidade e pode ser negativa: uma variável uniforme em um intervalo de comprimento $1/2$ tem $h=\log_2(1/2)=-1$ bit. Ela é igual ao limite da entropia discreta quantizada a menos de $-\log_2\Delta$ quando o passo $\Delta$ é pequeno.
 
-## Differential entropy of standard families
+## Entropia diferencial de famílias padrão
 
-For the uniform law on $[a,b]$ the density is $1/(b-a)$ on the interval, so $h=\log_2(b-a)$ bits. For a Gaussian $N(\mu,\sigma^2)$ direct integration gives
+Para a lei uniforme em $[a,b]$, a densidade é $1/(b-a)$ no intervalo, logo $h=\log_2(b-a)$ bits. Para uma gaussiana $N(\mu,\sigma^2)$, a integração direta fornece
 $$h(X)=\tfrac12\log_2(2\pi e\sigma^2).$$
-For an exponential variable with mean $\mu$ the density is $e^{-x/\mu}/\mu$ on $[0,\infty)$ and $h(X)=\log_2(e\mu)$. For a Laplace variable with scale $b$ the density is $e^{-|x|/b}/(2b)$ and $h(X)=\log_2(2eb)$. Each formula has dimension bits and shifts by $\log_2|a|$ under rescaling by $a$.
+Para uma variável exponencial com média $\mu$, a densidade é $e^{-x/\mu}/\mu$ em $[0,\infty)$ e $h(X)=\log_2(e\mu)$. Para uma variável de Laplace com escala $b$, a densidade é $e^{-|x|/b}/(2b)$ e $h(X)=\log_2(2eb)$. Cada fórmula tem dimensão de bits e se desloca por $\log_2|a|$ sob reescalonamento por $a$.
 
-## Discrete approximation and relative entropy
+## Aproximação discreta e entropia relativa
 
-For a uniform scalar quantizer with step $\Delta$ the cell probability is approximately $f(x)\Delta$ and the discrete entropy satisfies
+Para um quantizador escalar uniforme com passo $\Delta$, a probabilidade da célula é aproximadamente $f(x)\Delta$ e a entropia discreta satisfaz
 $$H(X^{\Delta})\approx h(X)+\log_2\frac1{\Delta}$$
-as $\Delta\to 0$ for Riemann-integrable densities with sufficiently regular tails. For two densities $f$ and $g$ the continuous KL divergence $D(f\Vert g)=\int f\log_2(f/g)\,dx$ is invariant under an invertible differentiable change of variable applied to both densities because the Jacobian cancels, while differential entropy shifts by the logarithm of the Jacobian. Mutual information of continuous variables is the difference $h(X)+h(Y)-h(X,Y)$ and remains invariant under separate invertible rescalings of $X$ and $Y$.
+quando $\Delta\to 0$ para densidades integráveis à Riemann com caudas suficientemente regulares. Para duas densidades $f$ e $g$, a divergência KL contínua $D(f\Vert g)=\int f\log_2(f/g)\,dx$ é invariante sob uma mudança de variável diferenciável e invertível aplicada a ambas as densidades, pois o jacobiano se cancela, enquanto a entropia diferencial se desloca pelo logaritmo do jacobiano. A informação mútua de variáveis contínuas é a diferença $h(X)+h(Y)-h(X,Y)$ e permanece invariante sob reescalonamentos invertíveis separados de $X$ e $Y$.
 
-## Derivation
+## Dedução
 
-For $Y=aX$ with $a\ne0$, substitution $y=ax$ gives $f_Y(y)=f_X(y/a)/|a|$ and
+Para $Y=aX$ com $a\ne0$, a substituição $y=ax$ fornece $f_Y(y)=f_X(y/a)/|a|$ e
 $$h(Y)=-\int f_X(x)\log_2\frac{f_X(x)}{|a|}\,dx=h(X)+\log_2|a|.$$
-For a uniform variable on $[a,b]$ the constant density $1/(b-a)$ gives $h=\log_2(b-a)$. For a quantizer with step $\Delta$, the cell masses satisfy $p_k\approx f(x_k)\Delta$, so $H(X^\Delta)\approx-\sum_k f(x_k)\Delta\log_2(f(x_k)\Delta)$ tends to $h(X)+\log_2(1/\Delta)$ as $\Delta\to0$.
+Para uma variável uniforme em $[a,b]$, a densidade constante $1/(b-a)$ fornece $h=\log_2(b-a)$. Para um quantizador com passo $\Delta$, as massas das células satisfazem $p_k\approx f(x_k)\Delta$, de modo que $H(X^\Delta)\approx-\sum_k f(x_k)\Delta\log_2(f(x_k)\Delta)$ tende a $h(X)+\log_2(1/\Delta)$ quando $\Delta\to0$.
 
-## Worked example
+## Exemplo resolvido
 
-Take three continuous variables. A uniform variable on $[0,8]$ has differential entropy
+Considere três variáveis contínuas. Uma variável uniforme em $[0,8]$ tem entropia diferencial
 $$h=\log_2 8=3\text{ bits}.$$
-An exponential variable with mean 2 has $h=\log_2(2e)=1+\log_2 e=2.442695$ bits. A Gaussian variable with variance 4 has
-$$h=\tfrac12\log_2(2\pi e\cdot4)=\tfrac12\log_2(8\pi e)=3.047096\text{ bits}.$$
-If the uniform variable on $[0,8]$ is rescaled by $1/2$ to $[0,4]$, its differential entropy drops by $\log_2 2=1$ bit to 2 bits, exactly as the scaling rule predicts. These values show that differential entropy is not simply the logarithm of support size or variance alone.
+Uma variável exponencial com média 2 tem $h=\log_2(2e)=1+\log_2 e=2{,}442695$ bits. Uma variável gaussiana com variância 4 tem
+$$h=\tfrac12\log_2(2\pi e\cdot4)=\tfrac12\log_2(8\pi e)=3{,}047096\text{ bits}.$$
+Se a variável uniforme em $[0,8]$ for reescalonada por $1/2$ para $[0,4]$, sua entropia diferencial cai em $\log_2 2=1$ bit, passando a 2 bits, exatamente como prevê a regra de escala. Esses valores mostram que a entropia diferencial não é simplesmente o logaritmo do tamanho do suporte nem da variância isoladamente.
 
-## Counterexample
+## Contraexemplo
 
-Differential entropy is not always nonnegative. Let $X$ be uniform on $[0,1/2]$. Then $h(X)=\log_2(1/2)=-1$ bit, which is perfectly valid because a density can exceed one and only differences of differential entropies are invariant under coordinate changes with unit Jacobian. Concluding that entropy must be nonnegative because discrete entropy is nonnegative is false for continuous variables.
+A entropia diferencial nem sempre é não negativa. Seja $X$ uniforme em $[0,1/2]$. Então $h(X)=\log_2(1/2)=-1$ bit, o que é perfeitamente válido, pois uma densidade pode exceder um e apenas diferenças de entropias diferenciais são invariantes sob mudanças de coordenadas com jacobiano unitário. Concluir que a entropia deve ser não negativa porque a entropia discreta é não negativa é falso para variáveis contínuas.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to apply the discrete formula $-\sum p\log_2 p$ to a density by treating the integral as a sum and expecting a nonnegative result. Another error is to compare differential entropies of variables measured in different units without accounting for the $\log_2|a|$ shift. The continuous entropy depends on the coordinate system while mutual information does not.
+Um erro comum é aplicar a fórmula discreta $-\sum p\log_2 p$ a uma densidade, tratando a integral como uma soma e esperando um resultado não negativo. Outro erro é comparar entropias diferenciais de variáveis medidas em unidades diferentes sem levar em conta o deslocamento $\log_2|a|$. A entropia contínua depende do sistema de coordenadas, enquanto a informação mútua não.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on discrete entropy and improper integrals and leads to Gaussian maximum entropy, quantization and the entropy power inequality.
+Esta aula se baseia na entropia discreta e em integrais impróprias e leva à máxima entropia gaussiana, à quantização e à desigualdade da potência da entropia.

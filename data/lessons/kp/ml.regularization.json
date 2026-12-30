@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the penalty gradient",
-    "section": "Worked: the penalty gradient",
+    "label": "Resolvido: o gradiente da penalidade",
+    "section": "Resolvido: o gradiente da penalidade",
     "subgoals": [
-      "Differentiate the squared penalty",
-      "Subtract the inward pull",
-      "Scale shrinkage by weight size"
+      "Derivar a penalidade quadrática",
+      "Subtrair a atração para dentro",
+      "Escalar a redução pelo tamanho do peso"
     ]
   },
   {
-    "label": "Worked: tuning the strength",
-    "section": "Worked: tuning the strength",
+    "label": "Resolvido: ajustando a intensidade",
+    "section": "Resolvido: ajustando a intensidade",
     "subgoals": [
-      "Fit unregularized and note overfit",
-      "Raise lambda until test error falls",
-      "Stop before weights collapse"
+      "Ajustar sem regularização e notar o sobreajuste",
+      "Aumentar lambda até o erro de teste cair",
+      "Parar antes que os pesos colapsem"
     ]
   },
   {
-    "label": "When penalties hurt",
-    "section": "When penalties hurt",
+    "label": "Quando as penalidades prejudicam",
+    "section": "Quando as penalidades prejudicam",
     "subgoals": [
-      "Recognize abundant clean data",
-      "Weigh bias added versus variance cut",
-      "Drop the penalty where data suffices"
+      "Reconhecer dados limpos em abundância",
+      "Pesar o viés adicionado versus a variância reduzida",
+      "Descartar a penalidade onde os dados são suficientes"
     ]
   }
 ]

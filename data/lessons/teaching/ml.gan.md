@@ -1,25 +1,25 @@
-# Generative Adversarial Networks
+# Redes Adversárias Generativas
 
-**GAN:** A generator $G(z)$ maps noise $z$ to data space while a discriminator $D(x)$ scores real versus fake; training is minimax, with $D$ maximizing $\log D(x) + \log(1-D(G(z)))$ and $G$ minimizing the second term. The discriminator's gradient teaches the generator.
+**GAN:** Um gerador $G(z)$ mapeia ruído $z$ para o espaço de dados, enquanto um discriminador $D(x)$ pontua real versus falso; o treinamento é minimax, com $D$ maximizando $\log D(x) + \log(1-D(G(z)))$ e $G$ minimizando o segundo termo. O gradiente do discriminador ensina o gerador.
 
-## Worked: one discriminator update
+## Resolvido: uma atualização do discriminador
 
-Take one real sample with $D = 0.9$ and one fake with $D = 0.2$:
-1. Real term: $\log 0.9 \approx -0.11$, nearly perfect, small push to raise $D$ on real data.
-2. Fake term: $\log(1-0.2) = \log 0.8 \approx -0.22$, the fake fools somewhat, push to lower $D$ on fakes.
-3. Total objective $\approx -0.33$; ascending it sharpens $D$, and the same backward pass hands $G$ gradients pointing toward more convincing fakes.
+Tome uma amostra real com $D = 0,9$ e uma falsa com $D = 0,2$:
+1. Termo real: $\log 0,9 \approx -0,11$, quase perfeito, pequeno empurrão para elevar $D$ nos dados reais.
+2. Termo falso: $\log(1-0,2) = \log 0,8 \approx -0,22$, o falso engana em parte, empurrão para baixar $D$ nos falsos.
+3. Objetivo total $\approx -0,33$; ascendê-lo aguça $D$, e a mesma passagem reversa entrega a $G$ gradientes que apontam para falsos mais convincentes.
 
-So the two networks share one backward pass: $D$ learns to discriminate, $G$ learns through $D$'s eyes.
+Assim, as duas redes compartilham uma única passagem reversa: $D$ aprende a discriminar, $G$ aprende pelos olhos de $D$.
 
-## Worked: equilibrium
+## Resolvido: equilíbrio
 
-Take training converged with $G$ matching the data distribution exactly:
-1. Real and fake samples are indistinguishable, so the best $D$ outputs 0.5 everywhere.
-2. At $D = 0.5$ the objective is $\log 0.5 + \log 0.5 \approx -1.39$, and neither player can improve alone, a Nash equilibrium.
-3. In practice training hovers near, not at, this point: gradients shrink as $D$ approaches chance.
+Tome o treinamento convergido com $G$ igualando exatamente a distribuição dos dados:
+1. Amostras reais e falsas são indistinguíveis, então o melhor $D$ produz 0,5 em toda parte.
+2. Em $D = 0,5$ o objetivo é $\log 0,5 + \log 0,5 \approx -1,39$, e nenhum dos jogadores pode melhorar sozinho, um equilíbrio de Nash.
+3. Na prática, o treinamento paira perto, não exatamente, desse ponto: os gradientes encolhem à medida que $D$ se aproxima do acaso.
 
-So the target is precise: generator distribution equal to data, discriminator at chance, any deviation from 0.5 says who is winning.
+Assim, o alvo é preciso: distribuição do gerador igual à dos dados, discriminador no acaso, qualquer desvio de 0,5 diz quem está vencendo.
 
-## When the generator collapses
+## Quando o gerador colapsa
 
-If $G$ discovers 2 of 10 data modes fool $D$ reliably, it may emit only those: mode collapse, with coverage 0.2 and no pressure to diversify. Wasserstein GANs replace the classifier loss with Earth mover distance for smoother gradients, change the game when the players stall.
+Se $G$ descobre que 2 de 10 modos dos dados enganam $D$ de forma confiável, ele pode emitir apenas esses: colapso de modos, com cobertura 0,2 e nenhuma pressão para diversificar. As GANs de Wasserstein substituem a perda do classificador pela distância do transportador de terra (Earth mover) para gradientes mais suaves, mudam o jogo quando os jogadores estagnam.

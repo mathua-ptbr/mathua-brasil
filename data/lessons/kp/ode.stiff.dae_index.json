@@ -1,29 +1,29 @@
 [
   {
-    "label": "Semi-explicit form",
-    "section": "Semi-explicit form",
+    "label": "Forma semi-explícita",
+    "section": "Forma semi-explícita",
     "subgoals": [
-      "Separate differential and algebraic variables",
-      "Write the constraint",
-      "Check the initial values"
+      "Separar as variáveis diferenciais e algébricas",
+      "Escrever a restrição",
+      "Verificar os valores iniciais"
     ]
   },
   {
-    "label": "The index",
-    "section": "The index",
+    "label": "O índice",
+    "section": "O índice",
     "subgoals": [
-      "Try to solve for the algebraic variable",
-      "Differentiate the constraint",
-      "Count the differentiations"
+      "Tentar resolver para a variável algébrica",
+      "Derivar a restrição",
+      "Contar as derivações"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "State the consistency requirement",
-      "Choose a method for index one",
-      "Recognise when reduction is needed"
+      "Enunciar o requisito de consistência",
+      "Escolher um método para índice um",
+      "Reconhecer quando a redução é necessária"
     ]
   }
 ]

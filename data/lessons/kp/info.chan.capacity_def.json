@@ -1,29 +1,29 @@
 [
   {
-    "label": "Capacity as a supremum of mutual information",
-    "section": "Capacity as a supremum of mutual information",
+    "label": "Capacidade como supremo da informação mútua",
+    "section": "Capacidade como supremo da informação mútua",
     "subgoals": [
-      "State the definition and hypotheses for Capacity as a supremum of mutual information",
-      "Work through the derivation or bound in Capacity as a supremum of mutual information",
-      "Apply Capacity as a supremum of mutual information to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Capacidade como supremo da informação mútua",
+      "Desenvolver a dedução ou o limitante em Capacidade como supremo da informação mútua",
+      "Aplicar Capacidade como supremo da informação mútua a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Optimization over input distributions",
-    "section": "Optimization over input distributions",
+    "label": "Otimização sobre distribuições de entrada",
+    "section": "Otimização sobre as distribuições de entrada",
     "subgoals": [
-      "State the definition and hypotheses for Optimization over input distributions",
-      "Work through the derivation or bound in Optimization over input distributions",
-      "Apply Optimization over input distributions to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Otimização sobre distribuições de entrada",
+      "Desenvolver a dedução ou o limitante em Otimização sobre distribuições de entrada",
+      "Aplicar Otimização sobre distribuições de entrada a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Upper bounds and operational interpretation",
-    "section": "Upper bounds and operational interpretation",
+    "label": "Limitantes superiores e interpretação operacional",
+    "section": "Cotas superiores e interpretação operacional",
     "subgoals": [
-      "State the definition and hypotheses for Upper bounds and operational interpretation",
-      "Work through the derivation or bound in Upper bounds and operational interpretation",
-      "Apply Upper bounds and operational interpretation to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para Limitantes superiores e interpretação operacional",
+      "Desenvolver a dedução ou o limitante em Limitantes superiores e interpretação operacional",
+      "Aplicar Limitantes superiores e interpretação operacional a um exemplo finito concreto"
     ]
   }
 ]

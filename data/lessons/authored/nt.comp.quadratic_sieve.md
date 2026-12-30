@@ -1,21 +1,21 @@
-# The quadratic sieve
+# O crivo quadrático
 
-The quadratic sieve collects smooth values of a quadratic polynomial and combines them into a congruence of squares. It is the classical subexponential factorisation method.
+O crivo quadrático coleta valores suaves de um polinômio quadrático e os combina em uma congruência de quadrados. É o método clássico de fatoração subexponencial.
 
-## The factor base
+## A base de fatores
 
-The algorithm chooses a smoothness bound and keeps primes for which n is a quadratic residue. Those primes form the factor base.
+O algoritmo escolhe um limite de suavidade e mantém os primos para os quais n é um resíduo quadrático. Esses primos formam a base de fatores.
 
-## Relations
+## Relações
 
-Values of the polynomial near the square root of n are tested for smoothness over the factor base. Each smooth value gives a relation among the exponents.
+Os valores do polinômio próximos da raiz quadrada de n são testados quanto à suavidade sobre a base de fatores. Cada valor suave fornece uma relação entre os expoentes.
 
-## Linear algebra
+## Álgebra linear
 
-The exponent vectors are reduced modulo two. A dependency produces a product of relations whose exponents are all even, hence a square.
+Os vetores de expoentes são reduzidos módulo dois. Uma dependência produz um produto de relações cujos expoentes são todos pares, portanto, um quadrado.
 
-To check your understanding, choose a bound, evaluate the polynomial and reduce modulo two.
+Para verificar sua compreensão, escolha um limite, calcule o valor do polinômio e reduza módulo dois.
 
-The quadratic sieve is a pipeline from smooth values to a linear dependency, and every stage is cheaper than trial division on large inputs.
+O crivo quadrático é um encadeamento que vai de valores suaves até uma dependência linear, e cada etapa é mais barata do que a divisão por tentativa em entradas grandes.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem das operações, não uma aproximação.

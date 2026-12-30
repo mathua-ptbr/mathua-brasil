@@ -1,37 +1,37 @@
-# Logistic growth and carrying capacity
+# Crescimento logístico e capacidade de suporte
 
-Resources cannot support indefinite exponential growth. The logistic equation adds a density-dependent penalty proportional to population size so that growth slows as the population approaches a carrying capacity. The model produces a sigmoid curve and introduces the carrying capacity as an attracting equilibrium for positive initial populations.
+Os recursos não podem sustentar um crescimento exponencial indefinido. A equação logística acrescenta uma penalidade dependente da densidade, proporcional ao tamanho da população, de modo que o crescimento desacelere à medida que a população se aproxima de uma capacidade de suporte. O modelo produz uma curva sigmoide e introduz a capacidade de suporte como um equilíbrio atrator para populações iniciais positivas.
 
-## Model assumptions
+## Hipóteses do modelo
 
-The logistic model assumes a closed population with per-capita growth rate $r(N)=r(1-N/K)$, where the intrinsic rate $r>0$ and carrying capacity $K>0$ are constant. The state $N(t)$ is nonnegative and time is continuous. The per-capita rate decreases linearly with density, becomes zero at $N=K$ and is negative above $K$. No time delay, Allee effect or stochasticity is included.
+O modelo logístico supõe uma população fechada com taxa de crescimento per capita $r(N)=r(1-N/K)$, em que a taxa intrínseca $r>0$ e a capacidade de suporte $K>0$ são constantes. O estado $N(t)$ é não negativo e o tempo é contínuo. A taxa per capita decresce linearmente com a densidade, torna-se zero em $N=K$ e é negativa acima de $K$. Não se incluem atraso temporal, efeito Allee nem estocasticidade.
 
-## Logistic equation and carrying capacity
+## Equação logística e capacidade de suporte
 
-The equation is $\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$. Its equilibria solve $rN(1-N/K)=0$, giving $N=0$ and $N=K$. For $0<N<K$ the derivative is positive; for $N>K$ it is negative. Linearizing $f(N)=rN(1-N/K)$ gives $f'(N)=r(1-2N/K)$. At $N=0$ the eigenvalue is $r>0$, so extinction is unstable. At $N=K$ the eigenvalue is $-r<0$, so the carrying capacity is locally asymptotically stable. The per-capita growth rate $r(1-N/K)$ is maximal at low density and declines to zero at $K$.
+A equação é $\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$. Seus equilíbrios resolvem $rN(1-N/K)=0$, dando $N=0$ e $N=K$. Para $0<N<K$ a derivada é positiva; para $N>K$ ela é negativa. Linearizando $f(N)=rN(1-N/K)$ obtém-se $f'(N)=r(1-2N/K)$. Em $N=0$ o autovalor é $r>0$, logo a extinção é instável. Em $N=K$ o autovalor é $-r<0$, logo a capacidade de suporte é localmente assintoticamente estável. A taxa de crescimento per capita $r(1-N/K)$ é máxima em baixa densidade e decresce até zero em $K$.
 
-## Closed-form logistic solution
+## Solução logística em forma fechada
 
-Separate variables in $\frac{dN}{N(1-N/K)}=r\,dt$ and use partial fractions $\frac{K}{N(K-N)}=\frac{1}{N}+\frac{1}{K-N}$. Integration gives $\ln\frac{N}{K-N}=rt+C$. Imposing $N(0)=N_0$ with $0<N_0<K$ yields $N(t)=\frac{K}{1+A e^{-rt}}$ where $A=\frac{K-N_0}{N_0}>0$. As $t\to\infty$ the term $A e^{-rt}\to 0$ and $N(t)\to K$. The inflection point occurs at $N=K/2$, where absolute growth $dN/dt$ is maximized at $rK/4$.
+Separe as variáveis em $\frac{dN}{N(1-N/K)}=r\,dt$ e use frações parciais $\frac{K}{N(K-N)}=\frac{1}{N}+\frac{1}{K-N}$. A integração dá $\ln\frac{N}{K-N}=rt+C$. Impondo $N(0)=N_0$ com $0<N_0<K$ obtém-se $N(t)=\frac{K}{1+A e^{-rt}}$, em que $A=\frac{K-N_0}{N_0}>0$. Quando $t\to\infty$, o termo $A e^{-rt}\to 0$ e $N(t)\to K$. O ponto de inflexão ocorre em $N=K/2$, onde o crescimento absoluto $dN/dt$ é maximizado em $rK/4$.
 
-## Derivation
+## Dedução
 
-### Time to a target fraction and density dependence
+### Tempo até uma fração alvo e dependência da densidade
 
-To find when $N$ reaches a fraction $f$ of carrying capacity solve $f=\frac{1}{1+A e^{-rt}}$. Rearrangement gives $e^{rt}=A\frac{f}{1-f}$ and therefore $t=\frac{1}{r}\ln\left(\frac{K-N_0}{N_0}\frac{f}{1-f}\right)$. The expression requires $N_0 < fK$, otherwise the population is already above the target and no positive solution exists. The instantaneous growth rate at density $N$ is $rN(1-N/K)$, which vanishes at $K$ and is negative above $K$. Density dependence is the source of self-regulation and of the sensitivity of recovery time to $r$.
+Para encontrar quando $N$ atinge uma fração $f$ da capacidade de suporte, resolva $f=\frac{1}{1+A e^{-rt}}$. O rearranjo dá $e^{rt}=A\frac{f}{1-f}$ e, portanto, $t=\frac{1}{r}\ln\left(\frac{K-N_0}{N_0}\frac{f}{1-f}\right)$. A expressão exige $N_0 < fK$, caso contrário a população já está acima do alvo e não existe solução positiva. A taxa de crescimento instantânea na densidade $N$ é $rN(1-N/K)$, que se anula em $K$ e é negativa acima de $K$. A dependência da densidade é a fonte da autorregulação e da sensibilidade do tempo de recuperação a $r$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $K=1000$, $N_0=100$ and $r=0.5$ per day. Then $A=(1000-100)/100=9$ and $N(t)=1000/(1+9e^{-0.5t})$. After 4 days, $N(4)=1000/(1+9e^{-2})\approx 1000/(1+1.218)=450.8$. To reach 75 percent of carrying capacity, $t=\frac{1}{0.5}\ln\left(9\cdot \frac{0.75}{0.25}\right)=2\ln 27\approx 6.59$ days. At $N=500$ the growth rate is $0.5\cdot 500\cdot 0.5=125$ individuals per day, which equals $rK/4=125$.
+Sejam $K=1000$, $N_0=100$ e $r=0.5$ por dia. Então $A=(1000-100)/100=9$ e $N(t)=1000/(1+9e^{-0.5t})$. Após 4 dias, $N(4)=1000/(1+9e^{-2})\approx 1000/(1+1.218)=450.8$. Para atingir 75 por cento da capacidade de suporte, $t=\frac{1}{0.5}\ln\left(9\cdot \frac{0.75}{0.25}\right)=2\ln 27\approx 6.59$ dias. Em $N=500$ a taxa de crescimento é $0.5\cdot 500\cdot 0.5=125$ indivíduos por dia, que é igual a $rK/4=125$.
 
-## Counterexample and limitations
+## Contraexemplo e limitações
 
-The logistic model predicts recovery from any positive initial population, so it cannot describe a strong Allee effect where small populations decline to extinction. It also assumes that $r$ and $K$ stay constant and that density dependence acts without delay; delayed density dependence can generate cycles or chaos. Using $N(t)=K/(1+A e^{-rt})$ with $N_0>K$ is invalid because $A$ becomes negative and the expression has a singularity at finite time if extended carelessly. For $N_0>K$ the same algebraic form still works with $A=(K-N_0)/N_0\in(-1,0)$ and the solution declines monotonically toward $K$ without any finite-time singularity.
+O modelo logístico prevê recuperação a partir de qualquer população inicial positiva, portanto não consegue descrever um efeito Allee forte, em que populações pequenas decrescem até a extinção. Ele também supõe que $r$ e $K$ permaneçam constantes e que a dependência da densidade atue sem atraso; a dependência da densidade com atraso pode gerar ciclos ou caos. Usar $N(t)=K/(1+A e^{-rt})$ com $N_0>K$ é inválido porque $A$ se torna negativo e a expressão tem uma singularidade em tempo finito se for estendida sem cuidado. Para $N_0>K$ a mesma forma algébrica ainda funciona com $A=(K-N_0)/N_0\in(-1,0)$ e a solução decresce monotonicamente em direção a $K$ sem qualquer singularidade em tempo finito.
 
-### Common mistake
+### Erro comum
 
-Students often think the logistic growth rate $dN/dt$ is maximized at $N=K/2$ regardless of the initial condition; this is true for the symmetric logistic curve, but the maximum sustainable harvest per unit time is $rK/4$ only when harvest keeps the stock near $K/2$. Another mistake is to interpret $K$ as a ceiling that instantaneously stops growth rather than an attracting equilibrium approached asymptotically. Finally, confusing the intrinsic rate $r$ with the realized per-capita rate $r(1-N/K)$ leads to wrong doubling times away from low density.
+Os estudantes frequentemente pensam que a taxa de crescimento logístico $dN/dt$ é maximizada em $N=K/2$ independentemente da condição inicial; isso é verdade para a curva logística simétrica, mas a colheita máxima sustentável por unidade de tempo é $rK/4$ apenas quando a colheita mantém o estoque próximo de $K/2$. Outro erro é interpretar $K$ como um teto que interrompe instantaneamente o crescimento, em vez de um equilíbrio atrator abordado assintoticamente. Por fim, confundir a taxa intrínseca $r$ com a taxa per capita realizada $r(1-N/K)$ leva a tempos de duplicação errados longe da baixa densidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on exponential population growth. It underpins harvesting models, the Allee effect, Lotka-Volterra competition and the Fisher-KPP reaction-diffusion equation.
+Esta aula se apoia no crescimento populacional exponencial. Ela fundamenta modelos de colheita, o efeito Allee, a competição de Lotka-Volterra e a equação de reação-difusão de Fisher-KPP.

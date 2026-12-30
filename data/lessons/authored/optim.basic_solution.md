@@ -1,17 +1,17 @@
-# Basic feasible solutions
+# Soluções básicas viáveis
 
-A basic solution comes from choosing a set of columns as a basis, setting the rest to zero and solving the resulting square system. It is basic feasible when the solved values are non-negative. The vertices of a linear program's feasible region are exactly its basic feasible solutions, which is why the simplex method only visits them.
+Uma solução básica vem da escolha de um conjunto de colunas como base, igualando as demais a zero e resolvendo o sistema quadrado resultante. Ela é básica viável quando os valores encontrados são não negativos. Os vértices da região viável de um programa linear são exatamente suas soluções básicas viáveis, e é por isso que o método simplex visita apenas esses pontos.
 
-## Finding a basic solution
+## Encontrando uma solução básica
 
-Choose as many columns as there are rows, require them to be linearly independent and solve the square system with the other variables at zero. The solution is a point where the chosen constraints are tight. A different basis gives a different point, and enumerating bases enumerates candidates.
+Escolha tantas colunas quantas forem as linhas, exija que sejam linearmente independentes e resolva o sistema quadrado com as demais variáveis iguais a zero. A solução é um ponto em que as restrições escolhidas estão ativas. Uma base diferente fornece um ponto diferente, e enumerar bases enumera candidatos.
 
-## Testing feasibility
+## Testando a viabilidade
 
-Check that every solved basic variable is non-negative and that the non-basic variables are zero. A negative value means the basis is not feasible, even though it solves the equations. Feasibility is a separate check from solving, and forgetting it is the most common error in hand computation.
+Verifique que toda variável básica encontrada é não negativa e que as variáveis não básicas são zero. Um valor negativo significa que a base não é viável, ainda que resolva as equações. A viabilidade é uma verificação separada da resolução, e esquecê-la é o erro mais comum no cálculo manual.
 
-## Counting possible bases
+## Contando as bases possíveis
 
-The number of ways to choose as many columns as rows from the full matrix is a binomial coefficient. For a small model this count is a concrete number, and it explains why enumeration is impractical beyond a few variables. The simplex method avoids enumeration by moving between adjacent bases.
+O número de maneiras de escolher tantas colunas quantas forem as linhas da matriz completa é um coeficiente binomial. Para um modelo pequeno, essa contagem é um número concreto, e isso explica por que a enumeração é impraticável além de poucas variáveis. O método simplex evita a enumeração ao se mover entre bases adjacentes.
 
-Basic feasible solutions connect linear algebra to geometry. Each one is a vertex, and the optimal vertex is among them, which is the finite search the simplex method organizes.
+As soluções básicas viáveis conectam a álgebra linear à geometria. Cada uma delas é um vértice, e o vértice ótimo está entre elas, o que constitui a busca finita que o método simplex organiza.

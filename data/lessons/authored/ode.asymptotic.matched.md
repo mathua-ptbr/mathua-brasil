@@ -1,19 +1,19 @@
-# Matched asymptotic expansions
+# Expansões assintóticas combinadas
 
-Matched asymptotics builds one approximation from an outer solution and an inner solution by requiring their overlapping limits to agree. The matching condition fixes the constants that the two expansions leave free.
+A assíntota combinada constrói uma única aproximação a partir de uma solução externa e de uma solução interna, exigindo que seus limites de sobreposição coincidam. A condição de combinação fixa as constantes que as duas expansões deixam livres.
 
-## Outer and inner
+## Solução externa e interna
 
-The outer expansion uses the original variable and is valid away from the layer. The inner expansion uses the stretched variable and is valid inside it, and each carries its own free constants.
+A expansão externa usa a variável original e é válida longe da camada. A expansão interna usa a variável esticada e é válida dentro dela, e cada uma carrega suas próprias constantes livres.
 
-## The matching condition
+## A condição de combinação
 
-The outer solution expanded near the boundary must equal the inner solution expanded far from it. The equality holds order by order in the parameter and determines the constants.
+A solução externa expandida perto da fronteira deve ser igual à solução interna expandida longe dela. A igualdade vale ordem a ordem no parâmetro e determina as constantes.
 
-## Composite expansion
+## Expansão composta
 
-Adding the two expansions and subtracting their common limit produces one expression valid across the whole domain. The subtraction avoids counting the overlap twice.
+Somar as duas expansões e subtrair seu limite comum produz uma única expressão válida em todo o domínio. A subtração evita contar a sobreposição duas vezes.
 
-To check your understanding, write the outer expansion, expand the outer solution near the layer and add the two expansions.
+Para verificar seu entendimento, escreva a expansão externa, expanda a solução externa perto da camada e some as duas expansões.
 
-Matching is the step that turns two local descriptions into a single uniformly valid approximation.
+A combinação é o passo que transforma duas descrições locais em uma única aproximação uniformemente válida.

@@ -1,17 +1,17 @@
-# Cauchy-Euler Equations
+# Equações de Cauchy-Euler
 
-**Cauchy-Euler equation:** A linear equation of the form $x^2 y'' + a x y' + b y = 0$ with constant coefficients on the derivatives of descending powers of $x$. Substituting $y = x^m$ turns it into the algebraic equation $m(m-1) + a m + b = 0$.
+**Equação de Cauchy-Euler:** Uma equação linear da forma $x^2 y'' + a x y' + b y = 0$ com coeficientes constantes nas derivadas de potências decrescentes de $x$. A substituição $y = x^m$ a transforma na equação algébrica $m(m-1) + a m + b = 0$.
 
-## Powers of x as solutions
+## Potências de x como soluções
 
-Each derivative of $x^m$ lowers the power by one and multiplies by the old exponent, so $x^2 y''$ and $x y'$ both come back as multiples of $x^m$. The powers cancel, leaving a quadratic in $m$.
+Cada derivada de $x^m$ diminui a potência em uma unidade e multiplica pelo expoente anterior, de modo que $x^2 y''$ e $x y'$ retornam ambos como múltiplos de $x^m$. As potências se cancelam, restando uma equação quadrática em $m$.
 
-## Worked: three characteristic cases
+## Resolvido: três casos característicos
 
-1. $x^2 y'' - 2x y' + 2y = 0$ gives $m^2 - 3m + 2 = 0$, roots 1 and 2, so $y = C_1 x + C_2 x^2$.
-2. $x^2 y'' - 3x y' + 4y = 0$ gives $m^2 - 4m + 4 = 0$, a double root at 2, so $y = (C_1 + C_2 \ln x)x^2$.
-3. $x^2 y'' + x y' + y = 0$ gives $m^2 + 1 = 0$, complex roots $\pm i$, so $y = C_1\cos(\ln x) + C_2\sin(\ln x)$.
+1. $x^2 y'' - 2x y' + 2y = 0$ fornece $m^2 - 3m + 2 = 0$, raízes 1 e 2, logo $y = C_1 x + C_2 x^2$.
+2. $x^2 y'' - 3x y' + 4y = 0$ fornece $m^2 - 4m + 4 = 0$, uma raiz dupla em 2, logo $y = (C_1 + C_2 \ln x)x^2$.
+3. $x^2 y'' + x y' + y = 0$ fornece $m^2 + 1 = 0$, raízes complexas $\pm i$, logo $y = C_1\cos(\ln x) + C_2\sin(\ln x)$.
 
-## Why the substitution works
+## Por que a substituição funciona
 
-The equation is invariant under the scaling $x \mapsto cx$, which is why power functions are the natural solutions. The three root cases mirror the constant-coefficient equation, with $\ln x$ replacing $x$ in the repeated-root and oscillatory cases. The equation is singular at $x = 0$, so solutions live on an interval that avoids the origin.
+A equação é invariante sob a mudança de escala $x \mapsto cx$, e é por isso que as funções potência são as soluções naturais. Os três casos de raízes espelham a equação de coeficientes constantes, com $\ln x$ substituindo $x$ nos casos de raiz repetida e oscilatório. A equação é singular em $x = 0$, de modo que as soluções vivem em um intervalo que evita a origem.

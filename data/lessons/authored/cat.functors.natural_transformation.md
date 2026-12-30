@@ -1,41 +1,41 @@
-# Natural transformations
+# Transformações naturais
 
-A natural transformation compares two functors with the same source and target by assigning a component morphism at each object, subject to naturality squares for every morphism. It is the categorical notion of a structure-preserving family and the morphism in a functor category. This lesson defines natural transformations, counts them on discrete categories and constant functors and proves their vertical composition law.
+Uma transformação natural compara dois funtores com a mesma origem e o mesmo destino, atribuindo um morfismo componente em cada objeto, sujeita aos quadrados de naturalidade para todo morfismo. É a noção categórica de uma família que preserva estrutura e o morfismo em uma categoria de funtores. Esta aula define transformações naturais, conta-as em categorias discretas e funtores constantes e prova sua lei de composição vertical.
 
-## Definition and notation
+## Definição e notação
 
-Let $F,G:\mathcal{C}\to\mathcal{D}$ be functors. A **natural transformation** $\alpha:F\Rightarrow G$ assigns to each object $x$ of $\mathcal{C}$ a morphism $\alpha_x:F(x)\to G(x)$ in $\mathcal{D}$ such that for every morphism $f:x\to y$ in $\mathcal{C}$ the naturality square commutes: $G(f)\circ\alpha_x=\alpha_y\circ F(f)$. The morphisms $\alpha_x$ are the **components** of $\alpha$. If every $\alpha_x$ is an isomorphism, $\alpha$ is a natural isomorphism.
+Sejam $F,G:\mathcal{C}\to\mathcal{D}$ funtores. Uma **transformação natural** $\alpha:F\Rightarrow G$ atribui a cada objeto $x$ de $\mathcal{C}$ um morfismo $\alpha_x:F(x)\to G(x)$ em $\mathcal{D}$ tal que, para todo morfismo $f:x\to y$ em $\mathcal{C}$, o quadrado de naturalidade comuta: $G(f)\circ\alpha_x=\alpha_y\circ F(f)$. Os morfismos $\alpha_x$ são as **componentes** de $\alpha$. Se todo $\alpha_x$ é um isomorfismo, $\alpha$ é um isomorfismo natural.
 
-## Components and naturality squares
+## Componentes e quadrados de naturalidade
 
-A natural transformation is data plus an equation. In the category of sets, if $F$ and $G$ are functors from a discrete category on $n$ objects, there are no nonidentity morphisms, so naturality imposes no condition and a natural transformation is simply an independent choice of function $F(i)\to G(i)$ at each object. If $F(i)$ has size $a$ and $G(i)$ has size $b$, there are $b^a$ choices per object and hence $b^{an}$ natural transformations in total.
+Uma transformação natural é um dado mais uma equação. Na categoria dos conjuntos, se $F$ e $G$ são funtores a partir de uma categoria discreta com $n$ objetos, não há morfismos além das identidades, então a naturalidade não impõe condição alguma e uma transformação natural é simplesmente uma escolha independente de função $F(i)\to G(i)$ em cada objeto. Se $F(i)$ tem tamanho $a$ e $G(i)$ tem tamanho $b$, há $b^a$ escolhas por objeto e, portanto, $b^{an}$ transformações naturais no total.
 
-## Natural transformations from constant functors
+## Transformações naturais a partir de funtores constantes
 
-Let $\Delta_A$ and $\Delta_B$ be the constant functors from a category $\mathcal{C}$ to sets with constant values $A$ and $B$. A natural transformation $\eta:\Delta_A\Rightarrow\Delta_B$ has components $\eta_x:A\to B$ for all objects $x$. For any morphism $f:x\to y$, naturality gives $\eta_y=1_B\circ\eta_y=\eta_x\circ1_A=\eta_x$, so all components are equal. Thus a natural transformation is determined by a single function $A\to B$ and there are $|B|^{|A|}$ of them.
+Sejam $\Delta_A$ e $\Delta_B$ os funtores constantes de uma categoria $\mathcal{C}$ para conjuntos, com valores constantes $A$ e $B$. Uma transformação natural $\eta:\Delta_A\Rightarrow\Delta_B$ tem componentes $\eta_x:A\to B$ para todos os objetos $x$. Para qualquer morfismo $f:x\to y$, a naturalidade dá $\eta_y=1_B\circ\eta_y=\eta_x\circ1_A=\eta_x$, logo todas as componentes são iguais. Assim, uma transformação natural é determinada por uma única função $A\to B$ e há $|B|^{|A|}$ delas.
 
-## Natural transformations on discrete categories with chain targets
+## Transformações naturais em categorias discretas com destinos em cadeia
 
-Let $D$ be the discrete category on $n$ objects and $C$ the thin category of a chain with $m$ elements. For functors $F,G:D\to C$, a natural transformation $\alpha:F\Rightarrow G$ exists exactly when $F(i)\le G(i)$ at every object $i$, because then there is a unique component morphism $F(i)\to G(i)$. A pair of values at one object with $f\le g$ has $m(m+1)/2$ choices and the $n$ objects choose independently, so the number of ordered pairs $(F,G)$ admitting a natural transformation is $(m(m+1)/2)^n$.
+Seja $D$ a categoria discreta com $n$ objetos e $C$ a categoria fina de uma cadeia com $m$ elementos. Para funtores $F,G:D\to C$, uma transformação natural $\alpha:F\Rightarrow G$ existe exatamente quando $F(i)\le G(i)$ em todo objeto $i$, pois então há um único morfismo componente $F(i)\to G(i)$. Um par de valores em um objeto com $f\le g$ tem $m(m+1)/2$ escolhas e os $n$ objetos escolhem independentemente, então o número de pares ordenados $(F,G)$ que admitem uma transformação natural é $(m(m+1)/2)^n$.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Natural transformations compose vertically and horizontally and this composition is associative with identity transformations.
+**Proposição.** Transformações naturais compõem-se vertical e horizontalmente e essa composição é associativa, com transformações identidade.
 
-- Proof. Given $\alpha:F\Rightarrow G$ and $\beta:G\Rightarrow H$, define $(\beta\circ\alpha)_x=\beta_x\circ\alpha_x$ for each object $x$. For a morphism $f:x\to y$, naturality of $\alpha$ and $\beta$ gives $H(f)\circ\beta_x\circ\alpha_x=\beta_y\circ G(f)\circ\alpha_x=\beta_y\circ\alpha_y\circ F(f)$, so the composite is natural. Associativity follows from associativity of morphisms in $\mathcal{D}$ and the identity transformation has components $1_{F(x)}$. Horizontal composition of natural transformations with functors is checked similarly using naturality on the component morphisms.
+- Prova. Dados $\alpha:F\Rightarrow G$ e $\beta:G\Rightarrow H$, defina $(\beta\circ\alpha)_x=\beta_x\circ\alpha_x$ para cada objeto $x$. Para um morfismo $f:x\to y$, a naturalidade de $\alpha$ e $\beta$ dá $H(f)\circ\beta_x\circ\alpha_x=\beta_y\circ G(f)\circ\alpha_x=\beta_y\circ\alpha_y\circ F(f)$, logo a composta é natural. A associatividade decorre da associatividade dos morfismos em $\mathcal{D}$ e a transformação identidade tem componentes $1_{F(x)}$. A composição horizontal de transformações naturais com funtores verifica-se de modo análogo, usando a naturalidade sobre os morfismos componentes.
 
-## Worked example
+## Exemplo resolvido
 
-On the discrete category with 3 objects, suppose $F$ assigns a 2-element set to each object and $G$ assigns a 4-element set to each object. A component at one object is a function from a 2-element set to a 4-element set, with $4^2=16$ choices. Independence gives $16^3=4096$ natural transformations. Let $D$ be discrete on 4 objects and $C$ a chain with 3 elements. The number of ordered pairs of functors admitting a natural transformation is $(3\cdot4/2)^4=6^4=1296$.
+Na categoria discreta com 3 objetos, suponha que $F$ atribui um conjunto de 2 elementos a cada objeto e $G$ atribui um conjunto de 4 elementos a cada objeto. Uma componente em um objeto é uma função de um conjunto de 2 elementos para um conjunto de 4 elementos, com $4^2=16$ escolhas. A independência dá $16^3=4096$ transformações naturais. Seja $D$ discreta com 4 objetos e $C$ uma cadeia com 3 elementos. O número de pares ordenados de funtores que admitem uma transformação natural é $(3\cdot4/2)^4=6^4=1296$.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The naturality square is not automatic. Let $F=G$ be the identity functor on $\mathbf{Set}$ and define $\alpha_X:X\to X$ to be the identity for every set $X$ except $X=\{0,1\}$, where $\alpha_X$ swaps 0 and 1. For the function $f:\{*\}\to\{0,1\}$ with $f(*)=0$, naturality requires $\alpha_{\{0,1\}}(f(*))=f(\alpha_{\{*\}}(*))$, which says $1=0$. Thus this family of components is not a natural transformation.
+O quadrado de naturalidade não é automático. Sejam $F=G$ o funtor identidade em $\mathbf{Set}$ e defina $\alpha_X:X\to X$ como a identidade para todo conjunto $X$, exceto $X=\{0,1\}$, em que $\alpha_X$ troca 0 e 1. Para a função $f:\{*\}\to\{0,1\}$ com $f(*)=0$, a naturalidade exige $\alpha_{\{0,1\}}(f(*))=f(\alpha_{\{*\}}(*))$, o que diz $1=0$. Assim, essa família de componentes não é uma transformação natural.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to specify only the components $\alpha_x$ and forget to verify the naturality squares for every morphism. Naturality is a universal condition over all morphisms in the source, not just the objects. In a discrete category it happens to be vacuous, which makes that test case misleading for general categories.
+Um erro comum é especificar apenas as componentes $\alpha_x$ e esquecer de verificar os quadrados de naturalidade para todos os morfismos. A naturalidade é uma condição universal sobre todos os morfismos da origem, não apenas sobre os objetos. Em uma categoria discreta ela acaba sendo vazia, o que torna esse caso de teste enganoso para categorias gerais.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on covariant functors. It leads to natural isomorphisms, functor categories, the Yoneda lemma and the unit and counit of an adjunction.
+Esta aula se apoia em funtores covariantes. Ela conduz a isomorfismos naturais, categorias de funtores, o lema de Yoneda e a unidade e a counidade de uma adjunção.

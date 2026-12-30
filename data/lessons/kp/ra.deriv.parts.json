@@ -1,29 +1,29 @@
 [
   {
-    "label": "The rule and its origin",
-    "section": "The rule and its origin",
+    "label": "A regra e sua origem",
+    "section": "A regra e sua origem",
     "subgoals": [
-      "Start from the product rule",
-      "Rearrange to isolate the integral",
-      "Move the derivative between the factors"
+      "Partir da regra do produto",
+      "Reorganizar para isolar a integral",
+      "Mover a derivada entre os fatores"
     ]
   },
   {
-    "label": "Worked: a polynomial times an exponential",
-    "section": "Worked: a polynomial times an exponential",
+    "label": "Resolvido: um polinômio vezes uma exponencial",
+    "section": "Resolvido: um polinômio vezes uma exponencial",
     "subgoals": [
-      "Choose the polynomial to differentiate",
-      "Integrate the exponential",
-      "Evaluate the boundary and finish the residual integral"
+      "Escolher o polinômio a derivar",
+      "Integrar a exponencial",
+      "Calcular o termo de fronteira e concluir a integral residual"
     ]
   },
   {
-    "label": "Repeated and tabular use",
-    "section": "Repeated and tabular use",
+    "label": "Uso repetido e tabular",
+    "section": "Uso repetido e tabular",
     "subgoals": [
-      "Apply the rule to lower the degree",
-      "Track the signs in a table",
-      "Stop when the derivative vanishes"
+      "Aplicar a regra para reduzir o grau",
+      "Acompanhar os sinais em uma tabela",
+      "Parar quando a derivada se anular"
     ]
   }
 ]

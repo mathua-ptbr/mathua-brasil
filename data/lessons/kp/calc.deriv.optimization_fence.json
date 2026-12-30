@@ -1,29 +1,29 @@
 [
   {
-    "label": "Writing the constraint",
-    "section": "Writing the constraint",
+    "label": "Escrevendo a restrição",
+    "section": "Escrevendo a restrição",
     "subgoals": [
-      "Translate the fence constraint",
-      "Choose a variable",
-      "Write the remaining side"
+      "Traduzir a restrição da cerca",
+      "Escolher uma variável",
+      "Escrever o lado restante"
     ]
   },
   {
-    "label": "The area function",
-    "section": "The area function",
+    "label": "A função da área",
+    "section": "A função da área",
     "subgoals": [
-      "Write area as a function of one variable",
-      "Recognize a downward parabola",
-      "Find the vertex"
+      "Escrever a área como função de uma variável",
+      "Reconhecer uma parábola com concavidade para baixo",
+      "Encontrar o vértice"
     ]
   },
   {
-    "label": "The optimal dimensions",
-    "section": "The optimal dimensions",
+    "label": "As dimensões ótimas",
+    "section": "As dimensões ótimas",
     "subgoals": [
-      "Solve the derivative equation",
-      "Compute the other side",
-      "State the maximum area"
+      "Resolver a equação da derivada",
+      "Calcular o outro lado",
+      "Indicar a área máxima"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The first identity",
-    "section": "The first identity",
+    "label": "A primeira identidade",
+    "section": "A primeira identidade",
     "subgoals": [
-      "Write the governing relation for green's identities",
-      "Substitute the given values in the the first identity step",
-      "Simplify and state the the first identity result"
+      "Escrever a relação fundamental para as identidades de Green",
+      "Substituir os valores dados na etapa da primeira identidade",
+      "Simplificar e enunciar o resultado da primeira identidade"
     ]
   },
   {
-    "label": "Boundary term",
-    "section": "Boundary term",
+    "label": "Termo de fronteira",
+    "section": "Termo de fronteira",
     "subgoals": [
-      "Write the governing relation for green's identities",
-      "Substitute the given values in the boundary term step",
-      "Simplify and state the boundary term result"
+      "Escrever a relação fundamental para as identidades de Green",
+      "Substituir os valores dados na etapa do termo de fronteira",
+      "Simplificar e enunciar o resultado do termo de fronteira"
     ]
   },
   {
-    "label": "Symmetry",
-    "section": "Symmetry",
+    "label": "Simetria",
+    "section": "Simetria",
     "subgoals": [
-      "Write the governing relation for green's identities",
-      "Substitute the given values in the symmetry step",
-      "Simplify and state the symmetry result"
+      "Escrever a relação fundamental para as identidades de Green",
+      "Substituir os valores dados na etapa da simetria",
+      "Simplificar e enunciar o resultado da simetria"
     ]
   }
 ]

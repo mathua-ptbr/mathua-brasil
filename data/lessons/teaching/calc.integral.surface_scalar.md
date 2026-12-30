@@ -1,15 +1,15 @@
-# Scalar Surface Integrals
+# Integrais de Superfície Escalares
 
-**Scalar surface integral:** the integral of a scalar function over a curved surface, with the surface area element, used for mass, average value and charge on a surface.
+**Integral de superfície escalar:** a integral de uma função escalar sobre uma superfície curva, com o elemento de área de superfície, usada para massa, valor médio e carga sobre uma superfície.
 
-## The surface element
+## O elemento de superfície
 
-A scalar surface integral adds up the values of a function over a surface, weighting each contribution by the local surface area. For a surface given by a height over a plane region, the surface element is the area element of the plane multiplied by the magnification factor, which is the square root of one plus the squares of the two partial derivatives. For a surface given parametrically the surface element is the length of the cross product of the two tangent vectors. Both formulas encode how much a small patch of the surface stretches a small patch of the parameter domain.
+Uma integral de superfície escalar soma os valores de uma função sobre uma superfície, ponderando cada contribuição pela área de superfície local. Para uma superfície dada por uma altura sobre uma região plana, o elemento de superfície é o elemento de área do plano multiplicado pelo fator de magnificação, que é a raiz quadrada de um mais os quadrados das duas derivadas parciais. Para uma superfície dada parametricamente, o elemento de superfície é o comprimento do produto vetorial dos dois vetores tangentes. Ambas as fórmulas codificam o quanto um pequeno pedaço da superfície estica um pequeno pedaço do domínio dos parâmetros.
 
-## Working in spherical coordinates
+## Trabalhando em coordenadas esféricas
 
-A sphere or hemisphere is the standard example, and spherical coordinates make the surface element a product of the square of the radius, the sine of the polar angle and the angular differentials. An integral of the vertical coordinate over a hemisphere reduces to a single angular integral, because the radius is constant and the outer angular integral contributes a full factor of twice pi. The result is a power of the radius times pi, which matches the geometric intuition that the integral should scale with the cube of the size.
+Uma esfera ou semiesfera é o exemplo padrão, e as coordenadas esféricas tornam o elemento de superfície um produto do quadrado do raio, do seno do ângulo polar e dos diferenciais angulares. Uma integral da coordenada vertical sobre uma semiesfera se reduz a uma única integral angular, porque o raio é constante e a integral angular externa contribui com um fator completo de duas vezes pi. O resultado é uma potência do raio vezes pi, o que corresponde à intuição geométrica de que a integral deve escalar com o cubo do tamanho.
 
-## Physical readings
+## Leituras físicas
 
-If the function is a density per unit area, the scalar surface integral is the total mass; if it is a charge density, it is the total charge. Dividing by the total surface area gives the average value of the function on the surface, exactly as in the one-variable case. The scalar integral is the prerequisite for the flux integral, which adds a direction by dotting a vector field with the unit normal before integrating.
+Se a função é uma densidade por unidade de área, a integral de superfície escalar é a massa total; se é uma densidade de carga, é a carga total. Dividir pela área total da superfície dá o valor médio da função sobre a superfície, exatamente como no caso de uma variável. A integral escalar é o pré-requisito para a integral de fluxo, que adiciona uma direção ao fazer o produto escalar de um campo vetorial com o vetor normal unitário antes de integrar.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Internal energy balance with heat and work",
-    "section": "Internal energy balance with heat and work",
+    "label": "Balanço de energia interna com calor e trabalho",
+    "section": "Balanço de energia interna com calor e trabalho",
     "subgoals": [
-      "Write the local energy balance including stress work, heat flux and body heating",
-      "Compute viscous dissipation in simple shear as mu gamma-dot squared",
-      "Explain that dissipation converts mechanical energy irreversibly to internal energy"
+      "Escrever o balanço local de energia incluindo o trabalho das tensões, o fluxo de calor e o aquecimento volumétrico",
+      "Calcular a dissipação viscosa em cisalhamento simples como mu vezes gama-ponto ao quadrado",
+      "Explicar que a dissipação converte energia mecânica em energia interna de forma irreversível"
     ]
   },
   {
-    "label": "Hydraulic power and pump efficiency",
-    "section": "Hydraulic power and pump efficiency",
+    "label": "Potência hidráulica e rendimento da bomba",
+    "section": "Potência hidráulica e rendimento da bomba",
     "subgoals": [
-      "Compute hydraulic power from density, flow rate and head",
-      "Divide by pump efficiency to obtain shaft power input",
-      "Relate efficiency loss to irreversible dissipation in the pump"
+      "Calcular a potência hidráulica a partir da densidade, da vazão e da altura de carga",
+      "Dividir pelo rendimento da bomba para obter a potência de eixo fornecida",
+      "Relacionar a perda de rendimento à dissipação irreversível na bomba"
     ]
   },
   {
-    "label": "Viscous dissipation in pipe flow",
-    "section": "Viscous dissipation in pipe flow",
+    "label": "Dissipação viscosa em escoamento em tubo",
+    "section": "Dissipação viscosa em escoamento em tubo",
     "subgoals": [
-      "Derive pipe dissipation per unit length as flow rate times pressure gradient",
-      "Combine Hagen-Poiseuille flow rate with pressure gradient squared",
-      "Explain why dissipation scales as R^4 G^2 / mu in laminar pipe flow"
+      "Deduzir a dissipação por unidade de comprimento no tubo como vazão vezes gradiente de pressão",
+      "Combinar a vazão de Hagen-Poiseuille com o gradiente de pressão ao quadrado",
+      "Explicar por que a dissipação escala como R^4 G^2 / mu no escoamento laminar em tubo"
     ]
   }
 ]

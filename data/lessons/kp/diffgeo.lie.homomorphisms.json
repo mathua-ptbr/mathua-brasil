@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Lie group homomorphisms and Lie functor using the Lie functor, differentials and integration from simply connected groups",
-      "Identify the ambient space, dimension and edge conditions in the Lie functor, differentials and integration from simply connected groups",
-      "Distinguish the intrinsic notion in Lie group homomorphisms and Lie functor from a coordinate description"
+      "Enunciar a definição de homomorfismos de grupos de Lie e do funtor de Lie usando o funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno no funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos",
+      "Distinguir a noção intrínseca em homomorfismos de grupos de Lie e do funtor de Lie de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Lie group homomorphisms and Lie functor with every hypothesis on the Lie functor, differentials and integration from simply connected groups",
-      "Reconstruct the proof step for the Lie functor, differentials and integration from simply connected groups in Lie group homomorphisms and Lie functor",
-      "Locate where each hypothesis on the Lie functor, differentials and integration from simply connected groups is used in the proof"
+      "Enunciar o teorema para homomorfismos de grupos de Lie e do funtor de Lie com todas as hipóteses sobre o funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos",
+      "Reconstruir o passo da demonstração para o funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos em homomorfismos de grupos de Lie e do funtor de Lie",
+      "Localizar onde cada hipótese sobre o funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Lie group homomorphisms and Lie functor step by step",
-      "Test a limiting case or counterexample for the Lie functor, differentials and integration from simply connected groups",
-      "Correct the misconception about the Lie functor, differentials and integration from simply connected groups with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para homomorfismos de grupos de Lie e do funtor de Lie passo a passo",
+      "Testar um caso limite ou contraexemplo para o funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos",
+      "Corrigir o equívoco sobre o funtor de Lie, diferenciais e integração a partir de grupos simplesmente conexos com condições explícitas"
     ]
   }
 ]

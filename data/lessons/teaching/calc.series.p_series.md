@@ -1,15 +1,15 @@
-# The p-Series
+# A p-série
 
-**p-series:** the series of reciprocal powers; it converges exactly when the exponent exceeds one, and it is the reference for the comparison tests.
+**p-série:** a série das potências recíprocas; ela converge exatamente quando o expoente é maior que um, e é a referência para os testes de comparação.
 
-## The threshold
+## O limiar
 
-The p-series has terms equal to the reciprocal of the exponent-th power of the index. It converges exactly when the exponent exceeds one and diverges otherwise, including at the exponent one, where it is the harmonic series and diverges even though its terms tend to zero. The proof uses the integral test, comparing the series with the integral of the reciprocal power, which converges to a finite number only when the exponent exceeds one. The threshold is strict, so the exponent one is the boundary case that diverges.
+A p-série tem termos iguais ao inverso da potência de expoente igual ao índice. Ela converge exatamente quando o expoente é maior que um e diverge caso contrário, inclusive no expoente um, em que é a série harmônica e diverge mesmo que seus termos tendam a zero. A demonstração usa o teste da integral, comparando a série com a integral da potência recíproca, que converge para um número finito somente quando o expoente é maior que um. O limiar é estrito, de modo que o expoente um é o caso-limite que diverge.
 
-## Why the boundary differs
+## Por que o caso-limite difere
 
-At the exponent one the partial sums grow like the logarithm of the number of terms, which is unbounded, so the series diverges slowly. Just above one the partial sums stay bounded, because the integral of a steeper reciprocal power settles at a finite limit. The distinction between these two behaviours is the reason the comparison tests need a reference series and a strict inequality. Terms shrinking to zero is necessary for convergence but nowhere near sufficient.
+No expoente um, as somas parciais crescem como o logaritmo do número de termos, que é ilimitado, então a série diverge lentamente. Logo acima de um, as somas parciais permanecem limitadas, porque a integral de uma potência recíproca mais acentuada se estabiliza em um limite finito. A distinção entre esses dois comportamentos é a razão pela qual os testes de comparação precisam de uma série de referência e de uma desigualdade estrita. Os termos tenderem a zero é necessário para a convergência, mas está longe de ser suficiente.
 
-## Comparison and the tests
+## Comparação e os testes
 
-The p-series is the yardstick for the comparison tests: a series with smaller positive terms than a convergent p-series converges, and one with larger terms than a divergent p-series diverges. If the terms behave asymptotically like a reciprocal power, the limit comparison test gives the same verdict, with the more slowly decaying power deciding the divergence. Recognising the decay rate of the terms as a power is often the fastest route to a verdict.
+A p-série é a régua para os testes de comparação: uma série com termos positivos menores que os de uma p-série convergente converge, e uma com termos maiores que os de uma p-série divergente diverge. Se os termos se comportam assintoticamente como uma potência recíproca, o teste da comparação no limite dá o mesmo veredito, com a potência que decai mais lentamente decidindo a divergência. Reconhecer a taxa de decaimento dos termos como uma potência costuma ser o caminho mais rápido para um veredito.

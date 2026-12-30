@@ -1,51 +1,51 @@
-# Production lot size and quantity discounts
+# Tamanho do lote de produção e descontos por quantidade
 
-Production lot sizing replaces instantaneous orders with a production process that builds inventory while meeting simultaneous demand. Quantity discounts replace a constant unit price with price breaks tied to order size, so total annual cost includes purchase cost and the holding cost of the higher inventory needed to qualify. Both extensions preserve the balance of fixed setup cost against holding cost but change the relevant cost expressions.
+O dimensionamento do lote de produção substitui pedidos instantâneos por um processo produtivo que acumula estoque enquanto atende à demanda simultânea. Os descontos por quantidade substituem um preço unitário constante por faixas de preço atreladas ao tamanho do pedido, de modo que o custo anual total inclui o custo de compra e o custo de manutenção do estoque maior necessário para se qualificar. Ambas as extensões preservam o equilíbrio entre o custo fixo de preparação e o custo de manutenção, mas alteram as expressões de custo relevantes.
 
-## Definition and notation
+## Definição e notação
 
-In the economic production quantity model, annual demand is $D$, daily demand rate is $d$, daily production rate is $p$ with $p > d$, setup cost is $K$ and holding cost is $h$ per unit per year. While production runs, inventory builds at net rate $p - d$, so the maximum inventory is $Q(1 - d/p)$ and average inventory is $\frac{Q}{2}(1 - d/p)$. Total annual cost is
+No modelo de quantidade econômica de produção, a demanda anual é $D$, a taxa de demanda diária é $d$, a taxa de produção diária é $p$ com $p > d$, o custo de preparação é $K$ e o custo de manutenção é $h$ por unidade por ano. Enquanto a produção ocorre, o estoque cresce à taxa líquida $p - d$, de modo que o estoque máximo é $Q(1 - d/p)$ e o estoque médio é $\frac{Q}{2}(1 - d/p)$. O custo anual total é
 $$TC(Q) = K\frac{D}{Q} + h\frac{Q}{2}\left(1 - \frac{d}{p}\right),$$
-whose minimizer is the economic production quantity
+cujo minimizador é a quantidade econômica de produção
 $$Q^* = \sqrt{\frac{2DK}{h(1 - d/p)}} = \sqrt{\frac{2DKp}{h(p-d)}}.$$
 
-For an all-units quantity discount, let $P$ be the unit purchase price, $h$ a holding rate expressed as a percent of item value and $Q$ an order size qualifying for that price. Total annual cost is
+Para um desconto por quantidade sobre todas as unidades, seja $P$ o preço unitário de compra, $h$ uma taxa de manutenção expressa como porcentagem do valor do item e $Q$ um tamanho de pedido que se qualifica para esse preço. O custo anual total é
 $$TC_{\text{discount}}(Q) = DP + K\frac{D}{Q} + \frac{h}{100}\frac{PQ}{2}.$$
-If the discount requires a minimum order quantity $Q_{\min}$, the number of orders needed to cover annual demand is $\lceil D/Q_{\min} \rceil$.
+Se o desconto exigir uma quantidade mínima de pedido $Q_{\min}$, o número de pedidos necessários para cobrir a demanda anual é $\lceil D/Q_{\min} \rceil$.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The production lot model assumes constant production and demand rates, uninterrupted production runs, no capacity interruption and linearly accumulating inventory with no backlogging. It assumes the holding cost applies to the average physical inventory, which is reduced by the factor $1 - d/p$ because some production is consumed immediately rather than stored.
+O modelo de lote de produção assume taxas constantes de produção e de demanda, execuções de produção ininterruptas, sem interrupção de capacidade e com estoque acumulando linearmente, sem faltas. Assume que o custo de manutenção se aplica ao estoque físico médio, que é reduzido pelo fator $1 - d/p$ porque parte da produção é consumida imediatamente em vez de armazenada.
 
-Differentiating $TC(Q)$ gives
+Derivando $TC(Q)$, obtém-se
 $$TC'(Q) = -\frac{KD}{Q^2} + \frac{h}{2}\left(1 - \frac{d}{p}\right).$$
-Setting this to zero gives $Q^2 = 2DK/[h(1-d/p)]$ and the positive root is the EPQ. The second derivative is positive, so the critical point minimizes cost. When $p \to \infty$, the factor $1-d/p \to 1$ and the formula reduces to the EOQ square-root law.
+Igualando isso a zero, obtém-se $Q^2 = 2DK/[h(1-d/p)]$ e a raiz positiva é a QEP. A segunda derivada é positiva, então o ponto crítico minimiza o custo. Quando $p \to \infty$, o fator $1-d/p \to 1$ e a fórmula se reduz à lei da raiz quadrada do LEC.
 
-For quantity discounts, the discount decision compares total annual costs on each price segment, not only ordering and holding costs. A discount lowers purchase cost per unit but larger qualifying orders raise holding cost and may reduce ordering cost. For each price break, the candidate optimal quantity is either the unconstrained minimizer within the interval or the interval's lower breakpoint if the unconstrained minimizer lies below it. Evaluate total cost at every candidate and choose the smallest total.
+Para descontos por quantidade, a decisão de desconto compara os custos anuais totais em cada faixa de preço, não apenas os custos de pedido e de manutenção. Um desconto reduz o custo de compra por unidade, mas pedidos maiores que se qualificam elevam o custo de manutenção e podem reduzir o custo de pedido. Para cada faixa de preço, a quantidade ótima candidata é ou o minimizador irrestrito dentro do intervalo, ou o ponto de quebra inferior do intervalo, caso o minimizador irrestrito esteja abaixo dele. Calcule o custo total em cada candidato e escolha o menor total.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-For EPQ, compute $p$, $d$, $D$, $K$ and $h$, form the utilization factor $d/p$, evaluate $1-d/p$, then compute the square root and check $p > d$. For a discount schedule, list price breaks, for each break compute the economic quantity with that price and holding rate, clamp it to the break's eligible interval, then compare annual purchase plus ordering plus holding cost across all breaks.
+Para a QEP, calcule $p$, $d$, $D$, $K$ e $h$, forme o fator de utilização $d/p$, calcule $1-d/p$, depois calcule a raiz quadrada e verifique $p > d$. Para uma tabela de descontos, liste as faixas de preço; para cada faixa, calcule a quantidade econômica com aquele preço e taxa de manutenção, ajuste-a ao intervalo elegível da faixa e, em seguida, compare o custo anual de compra mais pedido mais manutenção em todas as faixas.
 
-Worked example. A production line has daily demand $d = 10$, daily production rate $p = 50$, annual demand $D = 1000$, setup cost $K = 50$ and holding cost $h = 2$ per unit per year. The economic production quantity is
-$$Q^* = \sqrt{\frac{2 \times 1000 \times 50 \times 50}{2 \times (50 - 10)}} = \sqrt{\frac{5{,}000{,}000}{80}} = \sqrt{62{,}500} = 250 \text{ units}.$$
+Exemplo resolvido. Uma linha de produção tem demanda diária $d = 10$, taxa de produção diária $p = 50$, demanda anual $D = 1000$, custo de preparação $K = 50$ e custo de manutenção $h = 2$ por unidade por ano. A quantidade econômica de produção é
+$$Q^* = \sqrt{\frac{2 \times 1000 \times 50 \times 50}{2 \times (50 - 10)}} = \sqrt{\frac{5{,}000{,}000}{80}} = \sqrt{62{,}500} = 250 \text{ unidades}.$$
 
-For an all-units discount with unit price $P = 20$, demand $D = 1000$, ordering cost $K = 100$, holding rate $h = 10$ percent and order size $Q = 200$, annual purchase cost is $1000 \times 20 = 20{,}000$, ordering cost is $100 \times 1000/200 = 500$ and holding cost is $(10/100) \times 20 \times 200/2 = 200$. Total annual cost is $20{,}000 + 500 + 200 = 20{,}700$.
+Para um desconto sobre todas as unidades com preço unitário $P = 20$, demanda $D = 1000$, custo de pedido $K = 100$, taxa de manutenção $h = 10$ por cento e tamanho de pedido $Q = 200$, o custo anual de compra é $1000 \times 20 = 20{,}000$, o custo de pedido é $100 \times 1000/200 = 500$ e o custo de manutenção é $(10/100) \times 20 \times 200/2 = 200$. O custo anual total é $20{,}000 + 500 + 200 = 20{,}700$.
 
-If a discount requires a minimum order quantity $Q_{\min} = 200$ for annual demand $D = 1000$ and ordering cost $K = 100$, at least $\lceil 1000/200 \rceil = 5$ orders are needed, so the minimum annual ordering cost is $5 \times 100 = 500$.
+Se um desconto exigir uma quantidade mínima de pedido $Q_{\min} = 200$ para demanda anual $D = 1000$ e custo de pedido $K = 100$, serão necessários pelo menos $\lceil 1000/200 \rceil = 5$ pedidos, de modo que o custo anual mínimo de pedido é $5 \times 100 = 500$.
 
-## Counterexample
+## Contraexemplo
 
-Ignoring holding cost on the discounted unit price can recommend an order size that is too large. A price reduction saves on every unit purchased, but if the qualifying quantity is much larger than demand requires, the extra holding cost and possibly leftover inventory can outweigh the purchase savings. The correct comparison includes purchase, ordering and holding cost at the same service level.
+Ignorar o custo de manutenção sobre o preço unitário com desconto pode recomendar um tamanho de pedido grande demais. Uma redução de preço economiza em cada unidade comprada, mas se a quantidade que se qualifica for muito maior do que a demanda exige, o custo de manutenção extra e possivelmente o estoque remanescente podem superar a economia na compra. A comparação correta inclui o custo de compra, de pedido e de manutenção no mesmo nível de serviço.
 
-The EPQ formula also fails if production rate does not exceed demand rate. If $p \le d$, the denominator $p - d$ is zero or negative, the production factor is unbounded or invalid and inventory cannot build to cover demand during production. The model requires $p > d$ strictly.
+A fórmula da QEP também falha se a taxa de produção não exceder a taxa de demanda. Se $p \le d$, o denominador $p - d$ é zero ou negativo, o fator de produção é ilimitado ou inválido e o estoque não pode se acumular para cobrir a demanda durante a produção. O modelo exige $p > d$ estritamente.
 
-## Common mistakes
+## Erros comuns
 
-Students confuse the EPQ factor and write $1/p$ or $1 - p/d$ instead of $1 - d/p$. Since $p > d$, only $1 - d/p$ lies in $(0,1)$ and reduces holding cost relative to EOQ. Another mistake treats a holding rate in percent as a dollar amount, forgetting to multiply by unit price $P$ and divide by 100.
+Os estudantes confundem o fator da QEP e escrevem $1/p$ ou $1 - p/d$ em vez de $1 - d/p$. Como $p > d$, apenas $1 - d/p$ está em $(0,1)$ e reduz o custo de manutenção em relação ao LEC. Outro erro trata uma taxa de manutenção em porcentagem como um valor em reais, esquecendo de multiplicar pelo preço unitário $P$ e dividir por 100.
 
-With discounts, a common error compares only the unit prices across breaks instead of total annual cost. Students also apply the EOQ formula unchanged when price changes with quantity or compare an incremental discount as if it applied to all units when the schedule is all-units.
+Com descontos, um erro comum é comparar apenas os preços unitários entre as faixas em vez do custo anual total. Os estudantes também aplicam a fórmula do LEC sem alterações quando o preço varia com a quantidade, ou comparam um desconto incremental como se ele se aplicasse a todas as unidades quando a tabela é sobre todas as unidades.
 
-## Related concepts
+## Conceitos relacionados
 
-Production lot sizing is the finite-production-rate version of EOQ and uses the same square-root optimization. Quantity discounts introduce piecewise cost functions and connect to dynamic lot sizing, while the tradeoff between fixed order cost and inventory holding cost reappears in $(s,S)$ policies.
+O dimensionamento do lote de produção é a versão do LEC com taxa de produção finita e usa a mesma otimização por raiz quadrada. Os descontos por quantidade introduzem funções de custo por partes e se conectam ao dimensionamento dinâmico de lotes, enquanto o tradeoff entre custo fixo de pedido e custo de manutenção de estoque reaparece em políticas $(s,S)$.

@@ -1,21 +1,21 @@
-# The backdoor criterion
+# O critério da porta dos fundos
 
-The backdoor criterion names the covariate sets that identify a causal effect by adjustment. A valid set blocks every backdoor path and contains no descendant of the treatment.
+O critério da porta dos fundos nomeia os conjuntos de covariáveis que identificam um efeito causal por ajuste. Um conjunto válido bloqueia todos os caminhos de porta dos fundos e não contém nenhum descendente do tratamento.
 
-## Blocking
+## Bloqueio
 
-Every path from treatment to outcome that starts with an arrow into the treatment must be blocked. Conditioning on a non-collider on the path blocks it.
+Todo caminho do tratamento até o desfecho que começa com uma seta apontando para o tratamento deve ser bloqueado. Condicionar a um não colisor no caminho o bloqueia.
 
-## Descendants
+## Descendentes
 
-A descendant of the treatment carries part of the effect. Conditioning on it removes part of the effect as well as the confounding.
+Um descendente do tratamento carrega parte do efeito. Condicionar a ele remove parte do efeito, assim como a confusão.
 
-## Minimal sets
+## Conjuntos minimais
 
-A minimal sufficient set has no redundant member. Removing any member leaves a backdoor path open.
+Um conjunto suficiente minimal não tem membro redundante. Remover qualquer membro deixa um caminho de porta dos fundos aberto.
 
-To check your understanding, find a backdoor path, identify descendants and remove a member.
+Para verificar sua compreensão, encontre um caminho de porta dos fundos, identifique descendentes e remova um membro.
 
-The backdoor criterion is the graph-theoretic test for a valid adjustment set.
+O critério da porta dos fundos é o teste da teoria dos grafos para um conjunto de ajuste válido.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

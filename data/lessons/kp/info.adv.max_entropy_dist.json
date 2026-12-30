@@ -1,29 +1,29 @@
 [
   {
-    "label": "Maximum entropy principle and moment constraints",
-    "section": "Maximum entropy principle and moment constraints",
+    "label": "Princípio da máxima entropia e restrições de momentos",
+    "section": "Princípio da máxima entropia e restrições de momentos",
     "subgoals": [
-      "State the definition and hypotheses for Maximum entropy principle and moment constraints",
-      "Work through the derivation or bound in Maximum entropy principle and moment constraints",
-      "Apply Maximum entropy principle and moment constraints to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do princípio da máxima entropia e restrições de momentos",
+      "Desenvolver a dedução ou o limitante no princípio da máxima entropia e restrições de momentos",
+      "Aplicar o princípio da máxima entropia e restrições de momentos a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Discrete distributions: uniform and geometric",
-    "section": "Discrete distributions: uniform and geometric",
+    "label": "Distribuições discretas: uniforme e geométrica",
+    "section": "Distribuições discretas: uniforme e geométrica",
     "subgoals": [
-      "State the definition and hypotheses for Discrete distributions: uniform and geometric",
-      "Work through the derivation or bound in Discrete distributions: uniform and geometric",
-      "Apply Discrete distributions: uniform and geometric to a concrete finite instance"
+      "Enunciar a definição e as hipóteses das distribuições discretas: uniforme e geométrica",
+      "Desenvolver a dedução ou o limitante nas distribuições discretas: uniforme e geométrica",
+      "Aplicar as distribuições discretas: uniforme e geométrica a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Continuous distributions: uniform, exponential and Gaussian",
-    "section": "Continuous distributions: uniform, exponential and Gaussian",
+    "label": "Distribuições contínuas: uniforme, exponencial e gaussiana",
+    "section": "Distribuições contínuas: uniforme, exponencial e gaussiana",
     "subgoals": [
-      "State the definition and hypotheses for Continuous distributions: uniform, exponential and Gaussian",
-      "Work through the derivation or bound in Continuous distributions: uniform, exponential and Gaussian",
-      "Apply Continuous distributions: uniform, exponential and Gaussian to a concrete finite instance"
+      "Enunciar a definição e as hipóteses das distribuições contínuas: uniforme, exponencial e gaussiana",
+      "Desenvolver a dedução ou o limitante nas distribuições contínuas: uniforme, exponencial e gaussiana",
+      "Aplicar as distribuições contínuas: uniforme, exponencial e gaussiana a um exemplo finito concreto"
     ]
   }
 ]

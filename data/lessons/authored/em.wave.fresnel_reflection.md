@@ -1,58 +1,58 @@
-# Reflection, refraction and Fresnel equations
+# Reflexão, refração e equações de Fresnel
 
-When an electromagnetic wave strikes a smooth boundary between two transparent media of refractive indices $n_1$ and $n_2$, part of its energy reflects back into medium 1 and part transmits into medium 2. Matching the tangential electric and magnetic fields across the boundary at every point and every instant fixes both the wave directions (law of reflection and Snell's law) and the exact reflected and transmitted amplitudes—the **Fresnel equations**. Because boundary conditions treat electric fields parallel to the plane of incidence ($p$-polarization) differently from fields perpendicular to it ($s$-polarization), oblique reflection naturally polarizes light and vanishes completely for $p$-polarized waves at Brewster's angle.
+Quando uma onda eletromagnética incide sobre uma fronteira lisa entre dois meios transparentes de índices de refração $n_1$ e $n_2$, parte de sua energia reflete de volta para o meio 1 e parte é transmitida para o meio 2. Igualar os campos elétrico e magnético tangenciais através da fronteira em cada ponto e em cada instante fixa tanto as direções das ondas (lei da reflexão e lei de Snell) quanto as amplitudes exatas refletida e transmitida — as **equações de Fresnel**. Como as condições de contorno tratam os campos elétricos paralelos ao plano de incidência (polarização $p$) de forma diferente dos campos perpendiculares a ele (polarização $s$), a reflexão oblíqua naturalmente polariza a luz e se anula completamente para ondas com polarização $p$ no ângulo de Brewster.
 
-## Snell's law and critical angle for total internal reflection
+## Lei de Snell e ângulo crítico para reflexão interna total
 
-Matching wave phase along the interface forces incident, reflected and transmitted waves to share the same tangential wavevector component:
+Igualar a fase da onda ao longo da interface força as ondas incidente, refletida e transmitida a compartilhar a mesma componente tangencial do vetor de onda:
 $$\theta_r = \theta_i, \qquad n_1 \sin\theta_i = n_2 \sin\theta_t.$$
-When light travels from a denser medium into a rarer medium ($n_1 > n_2$), $\theta_t$ reaches $90^\circ$ at the **critical angle**
+Quando a luz viaja de um meio mais denso para um meio menos denso ($n_1 > n_2$), $\theta_t$ atinge $90^\circ$ no **ângulo crítico**
 $$\sin\theta_c = \frac{n_2}{n_1}.$$
-For all incident angles $\theta_i > \theta_c$, no propagating wave enters medium 2 and **total internal reflection** ($R = 1$) occurs—the guiding mechanism of optical fibers.
+Para todos os ângulos de incidência $\theta_i > \theta_c$, nenhuma onda propagante entra no meio 2 e ocorre a **reflexão interna total** ($R = 1$) — o mecanismo de guiamento das fibras ópticas.
 
-## Normal-incidence Fresnel reflectance and transmittance
+## Refletância e transmitância de Fresnel na incidência normal
 
-At normal incidence ($\theta_i = 0^\circ$) between non-magnetic dielectrics ($\mu_{r1} = \mu_{r2} = 1$), $s$ and $p$ polarizations become indistinguishable. The amplitude reflection coefficient $r$, power reflectance $R = |r|^2$ and power transmittance $T$ are
+Na incidência normal ($\theta_i = 0^\circ$) entre dielétricos não magnéticos ($\mu_{r1} = \mu_{r2} = 1$), as polarizações $s$ e $p$ tornam-se indistinguíveis. O coeficiente de reflexão em amplitude $r$, a refletância em potência $R = |r|^2$ e a transmitância em potência $T$ são
 $$r = \frac{n_1 - n_2}{n_1 + n_2}, \qquad R = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2, \qquad T = 1 - R = \frac{4 n_1 n_2}{(n_1 + n_2)^2}.$$
-When $n_2 > n_1$ (external reflection, such as air to glass), $r < 0$, indicating a $\pi$ ($180^\circ$) phase inversion of the reflected electric field.
+Quando $n_2 > n_1$ (reflexão externa, como do ar para o vidro), $r < 0$, indicando uma inversão de fase de $\pi$ ($180^\circ$) do campo elétrico refletido.
 
-## Brewster's polarizing angle for zero p-wave reflection
+## Ângulo polarizante de Brewster para reflexão nula da onda p
 
-For oblique incidence between non-magnetic dielectrics, $p$-polarized reflection vanishes when reflected and transmitted rays become perpendicular ($\theta_B + \theta_t = 90^\circ$), yielding **Brewster's angle**
+Para incidência oblíqua entre dielétricos não magnéticos, a reflexão com polarização $p$ se anula quando os raios refletido e transmitido tornam-se perpendiculares ($\theta_B + \theta_t = 90^\circ$), o que fornece o **ângulo de Brewster**
 $$\tan\theta_B = \frac{n_2}{n_1}.$$
-At $\theta_i = \theta_B$, reflected light is $100\%$ $s$-polarized (parallel to the surface), explaining why vertically polarized sunglasses block horizontal glare off roads and water.
+Em $\theta_i = \theta_B$, a luz refletida é $100\%$ polarizada em $s$ (paralela à superfície), o que explica por que óculos de sol com polarização vertical bloqueiam o brilho horizontal refletido em estradas e na água.
 
-## Definition
+## Definição
 
-Angles $\theta_i, \theta_r, \theta_t$ are always measured from the interface **normal** $\hat{\mathbf{n}}$ (radians or degrees). Refractive indices $n_1, n_2 \ge 1$ are dimensionless. The **plane of incidence** contains $\mathbf{k}_i$ and $\hat{\mathbf{n}}$. Reflectance $R = I_r / I_i$ and transmittance $T = (I_t\cos\theta_t)/(I_i\cos\theta_i)$ are dimensionless power fractions satisfying energy conservation $R + T = 1$ in lossless media.
+Os ângulos $\theta_i, \theta_r, \theta_t$ são sempre medidos a partir da **normal** $\hat{\mathbf{n}}$ à interface (em radianos ou graus). Os índices de refração $n_1, n_2 \ge 1$ são adimensionais. O **plano de incidência** contém $\mathbf{k}_i$ e $\hat{\mathbf{n}}$. A refletância $R = I_r / I_i$ e a transmitância $T = (I_t\cos\theta_t)/(I_i\cos\theta_i)$ são frações de potência adimensionais que satisfazem a conservação de energia $R + T = 1$ em meios sem perdas.
 
-## Derivation
+## Dedução
 
-Consider a normal-incidence plane wave traveling along $+\hat{\mathbf{z}}$ from medium 1 ($n_1$) into medium 2 ($n_2$) across $z = 0$, with incident $\mathbf{E}_i = E_0\hat{\mathbf{x}}$, reflected $\mathbf{E}_r = E_r\hat{\mathbf{x}}$ (propagating along $-\hat{\mathbf{z}}$) and transmitted $\mathbf{E}_t = E_t\hat{\mathbf{x}}$. Using $\mathbf{B} = (n/c)\hat{\mathbf{k}}\times\mathbf{E}$, the magnetic fields are $B_i = (n_1/c)E_0\hat{\mathbf{y}}$, $B_r = -(n_1/c)E_r\hat{\mathbf{y}}$ and $B_t = (n_2/c)E_t\hat{\mathbf{y}}$. Continuity of tangential $\mathbf{E}$ and $\mathbf{H} = \mathbf{B}/\mu_0$ at $z = 0$ gives two algebraic equations:
+Considere uma onda plana de incidência normal viajando ao longo de $+\hat{\mathbf{z}}$ do meio 1 ($n_1$) para o meio 2 ($n_2$) através de $z = 0$, com campo incidente $\mathbf{E}_i = E_0\hat{\mathbf{x}}$, refletido $\mathbf{E}_r = E_r\hat{\mathbf{x}}$ (propagando ao longo de $-\hat{\mathbf{z}}$) e transmitido $\mathbf{E}_t = E_t\hat{\mathbf{x}}$. Usando $\mathbf{B} = (n/c)\hat{\mathbf{k}}\times\mathbf{E}$, os campos magnéticos são $B_i = (n_1/c)E_0\hat{\mathbf{y}}$, $B_r = -(n_1/c)E_r\hat{\mathbf{y}}$ e $B_t = (n_2/c)E_t\hat{\mathbf{y}}$. A continuidade de $\mathbf{E}$ tangencial e de $\mathbf{H} = \mathbf{B}/\mu_0$ em $z = 0$ fornece duas equações algébricas:
 $$E_0 + E_r = E_t, \qquad n_1(E_0 - E_r) = n_2 E_t.$$
-Eliminating $E_t$ yields $n_1(E_0 - E_r) = n_2(E_0 + E_r) \implies r = E_r/E_0 = (n_1 - n_2)/(n_1 + n_2)$ and $t = E_t/E_0 = 2n_1/(n_1 + n_2)$. Computing normal Poynting flux ratios gives $R = r^2 = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2$ and $T = \frac{n_2}{n_1} t^2 = \frac{4 n_1 n_2}{(n_1 + n_2)^2}$, verifying $R + T = 1$ identically.
+Eliminando $E_t$, obtém-se $n_1(E_0 - E_r) = n_2(E_0 + E_r) \implies r = E_r/E_0 = (n_1 - n_2)/(n_1 + n_2)$ e $t = E_t/E_0 = 2n_1/(n_1 + n_2)$. Calculando as razões de fluxo de Poynting na incidência normal, obtém-se $R = r^2 = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2$ e $T = \frac{n_2}{n_1} t^2 = \frac{4 n_1 n_2}{(n_1 + n_2)^2}$, verificando identicamente que $R + T = 1$.
 
-## Worked example
+## Exemplo resolvido
 
-A laser beam in air ($n_1 = 1.00$) strikes a flat crown-glass window ($n_2 = 1.50$). Compute the normal-incidence reflectance $R$ and transmittance $T$, Brewster's angle $\theta_B$ and the critical angle $\theta_c$ for light attempting to exit from glass back into air.
+Um feixe de laser no ar ($n_1 = 1,00$) incide sobre uma janela plana de vidro crown ($n_2 = 1,50$). Calcule a refletância $R$ e a transmitância $T$ na incidência normal, o ângulo de Brewster $\theta_B$ e o ângulo crítico $\theta_c$ para a luz tentando sair do vidro de volta para o ar.
 
-1. Normal reflectance:
-$$R = \left(\frac{1.00 - 1.50}{1.00 + 1.50}\right)^2 = \left(\frac{-0.50}{2.50}\right)^2 = (-0.20)^2 = 0.040 \quad (4.0\%).$$
-2. Normal transmittance: $T = 1 - R = 0.960$ ($96.0\%$).
-3. Brewster's angle: $\theta_B = \arctan(1.50/1.00) = \arctan(1.50) \approx 56.31^\circ$.
-4. Critical angle (glass to air): $\theta_c = \arcsin(1.00/1.50) = \arcsin(0.6667) \approx 41.81^\circ$.
-Unit check: $R$ and $T$ are dimensionless fractions in $[0, 1]$ summing to 1.000; $\theta_B$ and $\theta_c$ are angles in degrees.
+1. Refletância normal:
+$$R = \left(\frac{1,00 - 1,50}{1,00 + 1,50}\right)^2 = \left(\frac{-0,50}{2,50}\right)^2 = (-0,20)^2 = 0,040 \quad (4,0\%).$$
+2. Transmitância normal: $T = 1 - R = 0,960$ ($96,0\%$).
+3. Ângulo de Brewster: $\theta_B = \arctan(1,50/1,00) = \arctan(1,50) \approx 56,31^\circ$.
+4. Ângulo crítico (vidro para ar): $\theta_c = \arcsin(1,00/1,50) = \arcsin(0,6667) \approx 41,81^\circ$.
+Verificação de unidades: $R$ e $T$ são frações adimensionais em $[0, 1]$ que somam 1,000; $\theta_B$ e $\theta_c$ são ângulos em graus.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Index-matched limit ($n_2 \to n_1$):** $r \to 0$, $R \to 0$ and $T \to 1$; the boundary disappears optically.
-- **Grazing-incidence limit ($\theta_i \to 90^\circ$):** Both $R_s \to 1$ and $R_p \to 1$ regardless of $n_1, n_2$, which is why even matte glass or water acts like a mirror at very shallow grazing angles.
-- **Smooth-interface requirement:** Fresnel equations assume surface roughness is much smaller than $\lambda$ and media are linear and non-absorbing (absorbing media introduce complex $n = n' + i\kappa$).
+- **Limite de índices iguais ($n_2 \to n_1$):** $r \to 0$, $R \to 0$ e $T \to 1$; a fronteira desaparece opticamente.
+- **Limite de incidência rasante ($\theta_i \to 90^\circ$):** Tanto $R_s \to 1$ quanto $R_p \to 1$, independentemente de $n_1, n_2$, o que explica por que até vidro fosco ou água se comporta como espelho em ângulos rasantes muito pequenos.
+- **Requisito de interface lisa:** As equações de Fresnel supõem que a rugosidade da superfície é muito menor que $\lambda$ e que os meios são lineares e não absorventes (meios absorventes introduzem $n$ complexo $n = n' + i\kappa$).
 
-### Common mistake
+### Erro comum
 
-Computing power transmittance $T$ as $|t|^2$ instead of $(n_2/n_1)|t|^2$ at normal incidence (forgetting that Poynting intensity scales as $n E^2$, which breaks $R + T = 1$). Another error is flipping $n_1$ and $n_2$ in $\sin\theta_c = n_2/n_1$ and getting $\sin\theta_c > 1$.
+Calcular a transmitância em potência $T$ como $|t|^2$ em vez de $(n_2/n_1)|t|^2$ na incidência normal (esquecendo que a intensidade de Poynting escala como $n E^2$, o que quebra $R + T = 1$). Outro erro é inverter $n_1$ e $n_2$ em $\sin\theta_c = n_2/n_1$ e obter $\sin\theta_c > 1$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Plane electromagnetic waves and polarization, Electrostatic boundary conditions across dielectrics and Magnetostatic boundary conditions across media. It provides the foundation for Fermat's principle, mirrors and thin lenses and Thin-film interference and phase shifts.
+Esta aula se baseia em Ondas eletromagnéticas planas e polarização, Condições de contorno eletrostáticas entre dielétricos e Condições de contorno magnetostáticas entre meios. Ela fornece a base para o princípio de Fermat, espelhos e lentes delgadas e Interferência em filmes finos e deslocamentos de fase.

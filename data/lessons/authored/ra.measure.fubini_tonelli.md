@@ -1,19 +1,19 @@
-# The Fubini-Tonelli theorem
+# O teorema de Fubini-Tonelli
 
-The Fubini-Tonelli theorem turns a double integral into an iterated integral. Tonelli's version applies to nonnegative functions, and Fubini's version adds integrability.
+O teorema de Fubini-Tonelli transforma uma integral dupla em uma integral iterada. A versão de Tonelli se aplica a funções não negativas, e a versão de Fubini acrescenta a integrabilidade.
 
-## Iterated integrals
+## Integrais iteradas
 
-For a constant function on a rectangle, the double integral is the value times the area. Integrating in either order gives the same number. The two orders are two ways to sum the same mass.
+Para uma função constante em um retângulo, a integral dupla é o valor vezes a área. Integrar em qualquer ordem dá o mesmo número. As duas ordens são duas maneiras de somar a mesma massa.
 
-## Swapping the order
+## Troca da ordem
 
-When the hypotheses hold, the order of integration can be exchanged. The value is unchanged. The theorem is the justification for changing the order in a computation.
+Quando as hipóteses valem, a ordem de integração pode ser trocada. O valor não muda. O teorema é a justificativa para trocar a ordem em um cálculo.
 
-## Finite grid check
+## Verificação em grade finita
 
-On a finite grid, a double sum is a finite iterated sum. The two orders always agree. This is the discrete model of Fubini's theorem.
+Em uma grade finita, uma soma dupla é uma soma iterada finita. As duas ordens sempre coincidem. Este é o modelo discreto do teorema de Fubini.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

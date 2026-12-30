@@ -1,39 +1,39 @@
-# Bode magnitude and phase asymptotes
+# Assíntotas de magnitude e fase de Bode
 
-Bode plots display logarithmic magnitude and phase of a frequency response on linear frequency or log-frequency axes. Straight-line asymptotes and corner frequencies give quick estimates and reveal filter order and stability margins. Exact first-order formulas provide the correction factors near each corner.
+Os diagramas de Bode exibem a magnitude logarítmica e a fase de uma resposta em frequência em eixos de frequência linear ou logarítmica. Assíntotas retilíneas e frequências de canto fornecem estimativas rápidas e revelam a ordem do filtro e as margens de estabilidade. As fórmulas exatas de primeira ordem fornecem os fatores de correção próximos a cada canto.
 
-## Definition
+## Definição
 
-For a transfer function $H(s)$, the Bode magnitude is $|H(j\omega)|$ expressed in decibels as $20\log_{10}|H(j\omega)|$ and the Bode phase is $\arg H(j\omega)$ in degrees, both plotted against $\omega$ on a logarithmic axis. A real pole factor $(1+s/\omega_c)^{-1}$ contributes 0 dB asymptotically below $\omega_c$ and $-20$ dB per decade above it, with exact magnitude $1/\sqrt{1+(\omega/\omega_c)^2}$ and phase $-\arctan(\omega/\omega_c)$. A zero contributes the reciprocal magnitude factor and positive phase. A constant gain $K$ contributes $20\log_{10}K$ dB over all frequencies.
+Para uma função de transferência $H(s)$, a magnitude de Bode é $|H(j\omega)|$ expressa em decibéis como $20\log_{10}|H(j\omega)|$ e a fase de Bode é $\arg H(j\omega)$ em graus, ambas representadas em função de $\omega$ em um eixo logarítmico. Um fator de polo real $(1+s/\omega_c)^{-1}$ contribui com 0 dB assintoticamente abaixo de $\omega_c$ e $-20$ dB por década acima dele, com magnitude exata $1/\sqrt{1+(\omega/\omega_c)^2}$ e fase $-\arctan(\omega/\omega_c)$. Um zero contribui com o fator de magnitude recíproco e fase positiva. Um ganho constante $K$ contribui com $20\log_{10}K$ dB em todas as frequências.
 
-## First-order exact magnitude in decibels
+## Magnitude exata de primeira ordem em decibéis
 
-For $H(s)=K/(1+s/\omega_c)$ the exact magnitude at $\omega=r\omega_c$ is $K/\sqrt{1+r^2}$. Converting to decibels gives $20\log_{10}K-10\log_{10}(1+r^2)$. At $r=1$ this is 3.01 dB below the low-frequency level, and at $r=2$ the factor is $1/\sqrt5\approx0.4472$, which is about 6.99 dB below the DC value.
+Para $H(s)=K/(1+s/\omega_c)$ a magnitude exata em $\omega=r\omega_c$ é $K/\sqrt{1+r^2}$. Convertendo para decibéis obtém-se $20\log_{10}K-10\log_{10}(1+r^2)$. Em $r=1$ isso é 3,01 dB abaixo do nível de baixa frequência, e em $r=2$ o fator é $1/\sqrt5\approx0,4472$, que está cerca de 6,99 dB abaixo do valor em corrente contínua.
 
-## Straight-line high-frequency asymptote
+## Assíntota retilínea de alta frequência
 
-For $r\ge1$ the straight-line asymptote replaces $1/\sqrt{1+r^2}$ by $1/r$. In decibels the asymptotic magnitude is $20\log_{10}(K/r)$. At the corner $r=1$ the asymptote predicts 0 dB correction relative to DC while the exact response is 3.01 dB lower. At $r=4$ the asymptote is within about 0.26 dB of exact because the denominator term dominates 1.
+Para $r\ge1$ a assíntota retilínea substitui $1/\sqrt{1+r^2}$ por $1/r$. Em decibéis a magnitude assintótica é $20\log_{10}(K/r)$. No canto $r=1$ a assíntota prevê correção de 0 dB em relação à corrente contínua, enquanto a resposta exata é 3,01 dB menor. Em $r=4$ a assíntota está a cerca de 0,26 dB do valor exato, pois o termo do denominador domina o 1.
 
-## Phase transition at the corner
+## Transição de fase no canto
 
-The phase of a real pole factor is $-\arctan(\omega/\omega_c)$. At the corner frequency it equals $-45^\circ$; one decade below it is about $-5.7^\circ$ and one decade above it is about $-84.3^\circ$. The transition from $0^\circ$ to $-90^\circ$ is spread over roughly two decades, so straight-line phase sketches should connect these points rather than jump abruptly at the corner.
+A fase de um fator de polo real é $-\arctan(\omega/\omega_c)$. Na frequência de canto ela é igual a $-45^\circ$; uma década abaixo é cerca de $-5,7^\circ$ e uma década acima é cerca de $-84,3^\circ$. A transição de $0^\circ$ para $-90^\circ$ se distribui ao longo de aproximadamente duas décadas, de modo que esboços de fase em linha reta devem conectar esses pontos em vez de saltar abruptamente no canto.
 
-## Derivation
+## Dedução
 
-Write the frequency response in polar form $H(j\omega)=|H|e^{j\phi}$. For a product of factors, the log magnitude adds: $20\log_{10}|H_1H_2|=20\log_{10}|H_1|+20\log_{10}|H_2|$ and phases add. For a single real pole, $|1+j\omega/\omega_c|=\sqrt{1+(\omega/\omega_c)^2}$ and $\arg(1+j\omega/\omega_c)=\arctan(\omega/\omega_c)$, so the inverse factor has the negative of that phase. Taking the logarithm converts the product formula into additive asymptote slopes and makes corner frequencies visible as breaks in slope.
+Escreva a resposta em frequência na forma polar $H(j\omega)=|H|e^{j\phi}$. Para um produto de fatores, a magnitude logarítmica se soma: $20\log_{10}|H_1H_2|=20\log_{10}|H_1|+20\log_{10}|H_2|$ e as fases se somam. Para um único polo real, $|1+j\omega/\omega_c|=\sqrt{1+(\omega/\omega_c)^2}$ e $\arg(1+j\omega/\omega_c)=\arctan(\omega/\omega_c)$, de modo que o fator inverso tem o negativo dessa fase. Tomar o logaritmo converte a fórmula do produto em inclinações assintóticas aditivas e torna as frequências de canto visíveis como quebras de inclinação.
 
-## Worked example
+## Exemplo resolvido
 
-For $H(s)=20/(1+s/\omega_c)$ at $\omega=2\omega_c$, exact magnitude is $20/\sqrt{1+4}=20/\sqrt5\approx8.944$, giving $20\log_{10}(8.944)\approx19.03$ dB. At $\omega=4\omega_c$ the high-frequency asymptote gives $20/4=5$, corresponding to $20\log_{10}5\approx13.98$ dB. For a corner frequency $f_c=10$ Hz, the phase at $f=10$ Hz is $-\arctan(1)=-45.00^\circ$.
+Para $H(s)=20/(1+s/\omega_c)$ em $\omega=2\omega_c$, a magnitude exata é $20/\sqrt{1+4}=20/\sqrt5\approx8,944$, o que dá $20\log_{10}(8,944)\approx19,03$ dB. Em $\omega=4\omega_c$ a assíntota de alta frequência dá $20/4=5$, correspondendo a $20\log_{10}5\approx13,98$ dB. Para uma frequência de canto $f_c=10$ Hz, a fase em $f=10$ Hz é $-\arctan(1)=-45,00^\circ$.
 
-## Counterexample
+## Contraexemplo
 
-Using the asymptotic magnitude at the corner frequency as if it were exact predicts the same dB value as at DC, but the true response at $\omega=\omega_c$ is $1/\sqrt2$ times the DC value, a drop of $20\log_{10}\sqrt2\approx3.01$ dB. For a cascade of several coincident poles the error at the corner grows accordingly, so corner-frequency estimates must include the 3.01 dB per pole correction for accurate gain-margin readings.
+Usar a magnitude assintótica na frequência de canto como se fosse exata prevê o mesmo valor em dB que em corrente contínua, mas a resposta verdadeira em $\omega=\omega_c$ é $1/\sqrt2$ vezes o valor em corrente contínua, uma queda de $20\log_{10}\sqrt2\approx3,01$ dB. Para uma cascata de vários polos coincidentes o erro no canto cresce proporcionalmente, de modo que estimativas na frequência de canto devem incluir a correção de 3,01 dB por polo para leituras precisas de margem de ganho.
 
-### Common mistake
+### Erro comum
 
-The usual errors are to treat the frequency axis as linear, to add slopes in the wrong direction for poles versus zeros and to forget the factor 20 rather than 10 for magnitude decibels. Another is to apply an asymptotic corner value without the 3 dB correction and to confuse a phase lead from a left-half-plane zero with the phase lag from a right-half-plane zero.
+Os erros usuais são tratar o eixo de frequência como linear, somar inclinações na direção errada para polos versus zeros e esquecer o fator 20 em vez de 10 para decibéis de magnitude. Outro é aplicar um valor assintótico de canto sem a correção de 3 dB e confundir uma avanço de fase de um zero no semiplano esquerdo com a defasagem de um zero no semiplano direito.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Poles, zeros and geometric frequency response. It prepares Gain margin, phase margin and robustness, Arg and phase plots for Nyquist stability and Lead and lag frequency-domain compensators.
+Esta aula se baseia em Polos, zeros e resposta em frequência geométrica. Ela prepara Margem de ganho, margem de fase e robustez, diagramas de Arg e fase para estabilidade de Nyquist e compensadores de avanço e atraso no domínio da frequência.

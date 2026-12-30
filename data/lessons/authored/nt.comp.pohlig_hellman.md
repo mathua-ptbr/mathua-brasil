@@ -1,21 +1,21 @@
-# The Pohlig-Hellman algorithm
+# O algoritmo de Pohlig-Hellman
 
-Pohlig-Hellman solves a discrete logarithm one prime factor of the group order at a time. A smooth group order makes the problem easy.
+Pohlig-Hellman resolve um logaritmo discreto um fator primo da ordem do grupo por vez. Uma ordem de grupo suave torna o problema fácil.
 
-## The reduction
+## A redução
 
-The exponent is recovered modulo each prime power dividing the group order. The Chinese remainder theorem then combines the residues.
+O expoente é recuperado módulo cada potência de primo que divide a ordem do grupo. O teorema chinês dos restos então combina os resíduos.
 
-## The cost
+## O custo
 
-The work is dominated by the largest prime factor, not by the full order. A group order with only small factors offers almost no security.
+O trabalho é dominado pelo maior fator primo, não pela ordem completa. Uma ordem de grupo com apenas fatores pequenos oferece quase nenhuma segurança.
 
-## The defence
+## A defesa
 
-Cryptographic groups are chosen with a large prime factor in their order. That choice forces the largest subproblem to stay hard.
+Grupos criptográficos são escolhidos com um fator primo grande em sua ordem. Essa escolha força o maior subproblema a permanecer difícil.
 
-To check your understanding, factor the order, find the largest factor and choose a large prime factor.
+Para verificar seu entendimento, fatore a ordem, encontre o maior fator e escolha um fator primo grande.
 
-Pohlig-Hellman exploits the factorisation of the group order, which is why key generation insists on a large prime factor.
+Pohlig-Hellman explora a fatoração da ordem do grupo, e é por isso que a geração de chaves insiste em um fator primo grande.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

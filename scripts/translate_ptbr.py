@@ -512,32 +512,36 @@ def get_heading_map(rel_kp, out_dir=None, ref="upstream-snapshot", skip_untransl
 
 
 def list_targets(prefix, types):
+    prefixes = tuple(px.strip() for px in prefix.split(",") if px.strip()) if prefix else ("",)
     res = {}
     if "authored" in types:
-        res["authored"] = sorted(
-            p for p in glob.glob(f"data/lessons/authored/{prefix}*.md")
-        )
-    if "teaching" in types:
-        res["teaching"] = sorted(
-            p for p in glob.glob(f"data/lessons/teaching/{prefix}*.md")
-        )
-    if "algebrica" in types:
+        res["authored"] = sorted({
+            p for px in prefixes for p in glob.glob(f"data/lessons/authored/{px}*.md")
+        })
+    if "teaching" in types or "algebrica" in types:
         lp = ROOT / "data/lessons/lessons.json"
-        alg_set = set()
+        teach_set, alg_set = set(), set()
         if lp.exists():
             for row in json.loads(lp.read_text(encoding="utf-8")):
-                if row["concept_id"].startswith(prefix) and row["source"].startswith("algebrica/"):
-                    alg_set.add(f"data/lessons/{row['source']}")
-        res["algebrica"] = sorted(alg_set)
+                if row["concept_id"].startswith(prefixes):
+                    src = row["source"]
+                    if "teaching" in types and src.startswith("teaching/"):
+                        teach_set.add(f"data/lessons/{src}")
+                    elif "algebrica" in types and src.startswith("algebrica/"):
+                        alg_set.add(f"data/lessons/{src}")
+        if "teaching" in types:
+            res["teaching"] = sorted(teach_set)
+        if "algebrica" in types:
+            res["algebrica"] = sorted(alg_set)
     if "kp" in types:
-        res["kp"] = sorted(
-            p for p in glob.glob(f"data/lessons/kp/{prefix}*.json")
+        res["kp"] = sorted({
+            p for px in prefixes for p in glob.glob(f"data/lessons/kp/{px}*.json")
             if p not in DONE_KP_TRACK3B
-        )
+        })
     if "solutions" in types:
-        res["solutions"] = sorted(
-            p for p in glob.glob(f"data/lessons/solutions/{prefix}*.json")
-        )
+        res["solutions"] = sorted({
+            p for px in prefixes for p in glob.glob(f"data/lessons/solutions/{px}*.json")
+        })
     return res
 
 

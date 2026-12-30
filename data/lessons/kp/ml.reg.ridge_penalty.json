@@ -1,29 +1,29 @@
 [
   {
-    "label": "The L2 term",
-    "section": "The L2 term",
+    "label": "O termo L2",
+    "section": "O termo L2",
     "subgoals": [
-      "Write the penalty",
-      "Compute its value",
-      "Explain lambda's role"
+      "Escrever a penalidade",
+      "Calcular seu valor",
+      "Explicar o papel de lambda"
     ]
   },
   {
-    "label": "Why shrink the weights",
-    "section": "Why shrink the weights",
+    "label": "Por que encolher os pesos",
+    "section": "Por que encolher os pesos",
     "subgoals": [
-      "Connect large weights to sensitivity",
-      "Trade fit for generalisation",
-      "Say why ridge never reaches zero"
+      "Relacionar pesos grandes à sensibilidade",
+      "Trocar ajuste por generalização",
+      "Dizer por que o ridge nunca chega a zero"
     ]
   },
   {
-    "label": "Ridge against lasso",
-    "section": "Ridge against lasso",
+    "label": "Ridge contra lasso",
+    "section": "Ridge contra lasso",
     "subgoals": [
-      "Contrast the two penalties",
-      "Handle correlated inputs",
-      "Choose between them"
+      "Contrastar as duas penalidades",
+      "Lidar com entradas correlacionadas",
+      "Escolher entre elas"
     ]
   }
 ]

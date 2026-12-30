@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the barrier",
-    "section": "Evaluating a barrier",
+    "label": "Calcular a barreira",
+    "section": "Avaliando uma barreira",
     "subgoals": [
-      "compute the objective",
-      "add logarithmic slack terms",
-      "keep the point strictly interior"
+      "calcular a função objetivo",
+      "adicionar termos logarítmicos de folga",
+      "manter o ponto estritamente no interior"
     ]
   },
   {
-    "label": "Take a barrier step",
-    "section": "Taking a barrier step",
+    "label": "Dar um passo de barreira",
+    "section": "Dando um passo de barreira",
     "subgoals": [
-      "fix the parameter",
-      "minimize the barrier objective",
-      "reduce the parameter"
+      "fixar o parâmetro",
+      "minimizar a função objetivo da barreira",
+      "reduzir o parâmetro"
     ]
   },
   {
-    "label": "Check the central path",
-    "section": "Testing the central path",
+    "label": "Verificar o caminho central",
+    "section": "Testando o caminho central",
     "subgoals": [
-      "check the barrier gradient",
-      "use the gap bound",
-      "relate the parameter to accuracy"
+      "verificar o gradiente da barreira",
+      "usar a cota da lacuna",
+      "relacionar o parâmetro à precisão"
     ]
   }
 ]

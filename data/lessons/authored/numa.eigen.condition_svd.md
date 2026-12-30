@@ -1,21 +1,21 @@
-# Conditioning from singular values
+# Condicionamento a partir de valores singulares
 
-The 2-norm condition number is the ratio of the largest to the smallest singular value. It measures how much a relative error in the data can grow in the solution.
+O número de condição na norma 2 é a razão entre o maior e o menor valor singular. Ele mede o quanto um erro relativo nos dados pode crescer na solução.
 
-## Definition
+## Definição
 
-\(\kappa_2(A)=\sigma_{\max}/\sigma_{\min}\) for an invertible matrix. A singular matrix has an infinite condition number.
+\(\kappa_2(A)=\sigma_{\max}/\sigma_{\min}\) para uma matriz invertível. Uma matriz singular tem número de condição infinito.
 
-## Error bound
+## Cota de erro
 
-A relative perturbation of size \(\epsilon\) in \(A\) can change the solution of \(Ax=b\) by about \(\kappa_2(A)\epsilon\). The bound is sharp for some right-hand sides.
+Uma perturbação relativa de tamanho \(\epsilon\) em \(A\) pode alterar a solução de \(Ax=b\) em cerca de \(\kappa_2(A)\epsilon\). A cota é justa para alguns lados direitos.
 
-## Reading the ratio
+## Interpretando a razão
 
-A condition number near one means well conditioned. Each factor of ten adds roughly one lost decimal digit in the answer.
+Um número de condição próximo de um significa bem condicionado. Cada fator de dez acrescenta aproximadamente um dígito decimal perdido na resposta.
 
-To check your understanding, form the ratio, perturb the matrix and interpret a small ratio.
+Para verificar seu entendimento, forme a razão, perturbe a matriz e interprete uma razão pequena.
 
-The singular value ratio is the honest measure of how much an answer can drift.
+A razão de valores singulares é a medida honesta de quanto uma resposta pode se desviar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

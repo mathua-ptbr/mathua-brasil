@@ -1,29 +1,29 @@
 [
   {
-    "label": "The weight",
-    "section": "The weight",
+    "label": "O peso",
+    "section": "O peso",
     "subgoals": [
-      "Form the likelihood ratio",
-      "Reweight the sample",
-      "Average the result"
+      "Formar a razão de verossimilhança",
+      "Reponderar a amostra",
+      "Calcular a média do resultado"
     ]
   },
   {
-    "label": "Variance",
-    "section": "Variance",
+    "label": "Variância",
+    "section": "Variância",
     "subgoals": [
-      "Match proposal to integrand",
-      "Watch the tails",
-      "Avoid infinite variance"
+      "Ajustar a proposta ao integrando",
+      "Observar as caudas",
+      "Evitar variância infinita"
     ]
   },
   {
-    "label": "Diagnostics",
-    "section": "Diagnostics",
+    "label": "Diagnósticos",
+    "section": "Diagnósticos",
     "subgoals": [
-      "Compute the effective size",
-      "Spot dominant weights",
-      "Compare with the sample count"
+      "Calcular o tamanho efetivo",
+      "Identificar pesos dominantes",
+      "Comparar com o tamanho da amostra"
     ]
   }
 ]

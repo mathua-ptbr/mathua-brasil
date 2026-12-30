@@ -1,29 +1,29 @@
 [
   {
-    "label": "Blowup construction and plane charts",
-    "section": "Definitions and hypotheses",
+    "label": "Construção da explosão (blow-up) e cartas do plano",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write the graph equations x_i y_j minus x_j y_i equals zero",
-      "Describe the standard affine chart U_i with coordinates x_i and u_j",
-      "Identify the exceptional divisor E as projective n minus one space"
+      "Escrever as equações do gráfico x_i y_j menos x_j y_i igual a zero",
+      "Descrever a carta afim padrão U_i com coordenadas x_i e u_j",
+      "Identificar o divisor excepcional E como o espaço projetivo de dimensão n menos um"
     ]
   },
   {
-    "label": "Exceptional divisor and strict transform theorem",
-    "section": "Theorem and proof",
+    "label": "Divisor excepcional e teorema da transformada estrita",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove the blowup is smooth and isomorphic away from the origin",
-      "Show the fiber over the origin is E",
-      "Compute the strict transform intersection with E from multiplicity"
+      "Provar que a explosão é lisa e isomorfa fora da origem",
+      "Mostrar que a fibra sobre a origem é E",
+      "Calcular a interseção da transformada estrita com E a partir da multiplicidade"
     ]
   },
   {
-    "label": "Cusp resolution calculation and non-isomorphism",
-    "section": "Worked example and failure modes",
+    "label": "Cálculo da resolução da cúspide e não isomorfismo",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Substitute y equals x v into the cusp equation and factor",
-      "Identify the smooth strict transform v^2 equals x",
-      "Explain why the blowup is not isomorphic to affine space"
+      "Substituir y igual a x v na equação da cúspide e fatorar",
+      "Identificar a transformada estrita lisa v^2 igual a x",
+      "Explicar por que a explosão não é isomorfa ao espaço afim"
     ]
   }
 ]

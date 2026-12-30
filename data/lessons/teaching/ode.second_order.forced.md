@@ -1,27 +1,27 @@
-# Forced oscillations
+# Oscilações forçadas
 
-Forced oscillations is part of the differential equations curriculum. This lesson develops the idea in three sections, from the defining picture through the main computation to the interpretation.
+Oscilações forçadas fazem parte do currículo de equações diferenciais. Esta aula desenvolve a ideia em três seções, desde a imagem que define o conceito, passando pelo cálculo principal, até a interpretação.
 
-## Driven Oscillators
+## Osciladores forçados
 
-A forced oscillator adds an external driving term to the spring-mass equation. The homogeneous part describes the natural motion of the system, while the forcing term describes what is being done to it from outside. For a sinusoidal force the equation has the form m y double prime + c y prime + k y = F0 cos(omega t). The constants m, c and k are mass, damping and stiffness, and F0 and omega describe the force.
+Um oscilador forçado acrescenta um termo de excitação externa à equação massa-mola. A parte homogênea descreve o movimento natural do sistema, enquanto o termo de excitação descreve o que é feito a ele do exterior. Para uma força senoidal, a equação tem a forma m y linha linha mais c y linha mais k y igual a F0 cosseno de (ômega t). As constantes m, c e k são massa, amortecimento e rigidez, e F0 e ômega descrevem a força.
 
-The general solution is a natural part plus a particular part. With positive damping the natural part decays, so the long-run behaviour is governed by the particular solution. That steady-state response has the same frequency as the driving force but usually a different amplitude and phase. The transient and steady-state labels refer to time behaviour, not to different equations.
+A solução geral é uma parte natural mais uma parte particular. Com amortecimento positivo, a parte natural decai, de modo que o comportamento a longo prazo é governado pela solução particular. Essa resposta em regime permanente tem a mesma frequência da força de excitação, mas geralmente amplitude e fase diferentes. Os rótulos transitório e regime permanente referem-se ao comportamento no tempo, não a equações diferentes.
 
-The natural frequency is sqrt(k/m) when damping is absent. It depends only on the system, while the driving frequency is chosen by the external force. The relationship between those two frequencies determines whether the response is small, large or resonant.
+A frequência natural é raiz de (k/m) quando não há amortecimento. Ela depende apenas do sistema, enquanto a frequência de excitação é escolhida pela força externa. A relação entre essas duas frequências determina se a resposta é pequena, grande ou ressonante.
 
-## Resonance
+## Ressonância
 
-Resonance occurs when the driving frequency approaches a natural frequency of the undamped system. In the undamped case the particular solution then contains a factor of t, so its amplitude grows without bound. This is why a repeated root in the characteristic equation changes the form of the trial solution: the usual cosine guess is already a solution of the homogeneous equation and cannot work again.
+A ressonância ocorre quando a frequência de excitação se aproxima de uma frequência natural do sistema não amortecido. No caso não amortecido, a solução particular então contém um fator t, de modo que sua amplitude cresce sem limite. É por isso que uma raiz repetida na equação característica muda a forma da solução tentativa: a suposição usual de cosseno já é solução da equação homogênea e não pode funcionar novamente.
 
-With damping the response remains finite, but it can still be very large near the resonant frequency. The damping coefficient limits the peak amplitude and shifts it slightly below the undamped natural frequency. A lightly damped system has a sharp peak, while heavy damping produces a broad and low response.
+Com amortecimento, a resposta permanece finita, mas ainda pode ser muito grande perto da frequência de ressonância. O coeficiente de amortecimento limita a amplitude de pico e a desloca ligeiramente para baixo da frequência natural não amortecida. Um sistema levemente amortecido tem um pico agudo, enquanto o amortecimento intenso produz uma resposta larga e baixa.
 
-Resonance is not only a mathematical curiosity. It explains why soldiers break step on a bridge, why a washing machine shakes at a particular spin speed and why tuned circuits respond strongly to one frequency. Engineers either avoid the resonant range or add damping so that the response stays within safe limits.
+A ressonância não é apenas uma curiosidade matemática. Ela explica por que os soldados quebram o passo sobre uma ponte, por que uma máquina de lavar treme em uma velocidade de rotação específica e por que circuitos sintonizados respondem fortemente a uma frequência. Os engenheiros ou evitam a faixa de ressonância ou adicionam amortecimento para que a resposta permaneça dentro de limites seguros.
 
-## The Particular Solution
+## A solução particular
 
-For a sinusoidal force and no damping, the trial particular solution is A cos(omega t) plus B sin(omega t). Substituting into the equation and matching coefficients gives A and B. At resonance the trial must be multiplied by t, producing terms such as t sin(omega t). The factor t is the signature of a repeated forcing frequency.
+Para uma força senoidal e sem amortecimento, a solução particular tentativa é A cosseno de (ômega t) mais B seno de (ômega t). Substituindo na equação e igualando os coeficientes, obtêm-se A e B. Na ressonância, a tentativa deve ser multiplicada por t, produzindo termos como t seno de (ômega t). O fator t é a assinatura de uma frequência de excitação repetida.
 
-With damping, the same trial form works, but the algebra is longer because the first derivative contributes sine and cosine terms. The amplitude can be written as F0 divided by the square root of (k - m omega^2)^2 + (c omega)^2. That denominator measures how far the driving frequency is from resonance and how much damping is present.
+Com amortecimento, a mesma forma tentativa funciona, mas a álgebra é mais longa porque a primeira derivada contribui com termos em seno e cosseno. A amplitude pode ser escrita como F0 dividido pela raiz quadrada de (k menos m ômega ao quadrado) ao quadrado mais (c ômega) ao quadrado. Esse denominador mede quão longe a frequência de excitação está da ressonância e quanto amortecimento está presente.
 
-After finding the particular solution, add the homogeneous solution and apply the initial conditions to the combined expression. A common mistake is to apply initial conditions to the particular solution alone. The constants in the homogeneous part are what make the full solution satisfy the starting displacement and velocity.
+Depois de encontrar a solução particular, some a solução homogênea e aplique as condições iniciais à expressão combinada. Um erro comum é aplicar as condições iniciais apenas à solução particular. As constantes na parte homogênea são o que faz a solução completa satisfazer o deslocamento e a velocidade iniciais.

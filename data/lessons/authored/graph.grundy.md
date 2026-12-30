@@ -1,21 +1,21 @@
-# The Grundy number
+# O número de Grundy
 
-The Grundy number is the most colours a greedy colouring can be forced to use.
+O número de Grundy é a maior quantidade de cores que uma coloração gulosa pode ser forçada a usar.
 
-## Greedy colouring
+## Coloração gulosa
 
-A greedy colouring visits the vertices in a fixed order and gives each vertex the smallest colour not used by an earlier neighbour. Different orders can produce different numbers of colours.
+Uma coloração gulosa percorre os vértices em uma ordem fixa e atribui a cada vértice a menor cor não usada por um vizinho anterior. Ordens diferentes podem produzir quantidades diferentes de cores.
 
-## The definition
+## A definição
 
-The Grundy number \(\Gamma(G)\) is the maximum number of colours over all vertex orders. Every colour class is nonempty, and colour \(i\) is used only when a neighbour already carries every colour below \(i\).
+O número de Grundy \(\Gamma(G)\) é o número máximo de cores sobre todas as ordens dos vértices. Toda classe de cor é não vazia, e a cor \(i\) só é usada quando um vizinho já carrega todas as cores abaixo de \(i\).
 
-## Values
+## Valores
 
-The complete graph \(K_n\) has \(\Gamma=n\) for every order. A path on at least two vertices has \(\Gamma=2\), and a complete bipartite graph has \(\Gamma=2\). Deleting one edge from \(K_n\) lowers the Grundy number to \(n-1\).
+O grafo completo \(K_n\) tem \(\Gamma=n\) para qualquer ordem. Um caminho com pelo menos dois vértices tem \(\Gamma=2\), e um grafo bipartido completo tem \(\Gamma=2\). Remover uma aresta de \(K_n\) reduz o número de Grundy para \(n-1\).
 
-To check your understanding, order the vertices, maximise over orders and colour a complete graph.
+Para verificar seu entendimento, ordene os vértices, maximize sobre as ordens e colora um grafo completo.
 
-The Grundy number measures how badly a greedy colouring can behave, not how many colours the graph needs.
+O número de Grundy mede o quão mal uma coloração gulosa pode se comportar, não quantas cores o grafo precisa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

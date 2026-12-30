@@ -1,29 +1,29 @@
 [
   {
-    "label": "The metric connection",
-    "section": "The metric connection",
+    "label": "A conexão métrica",
+    "section": "A conexão métrica",
     "subgoals": [
-      "Require metric compatibility",
-      "Require vanishing torsion",
-      "Note that the metric determines the connection"
+      "Exigir compatibilidade com a métrica",
+      "Exigir torção nula",
+      "Observar que a métrica determina a conexão"
     ]
   },
   {
-    "label": "The formula in coordinates",
-    "section": "The formula in coordinates",
+    "label": "A fórmula em coordenadas",
+    "section": "A fórmula em coordenadas",
     "subgoals": [
-      "Contract the inverse metric",
-      "Differentiate the metric entries",
-      "Evaluate the polar symbols"
+      "Contrair a métrica inversa",
+      "Derivar as entradas da métrica",
+      "Calcular os símbolos em coordenadas polares"
     ]
   },
   {
-    "label": "A worked surface",
-    "section": "A worked surface",
+    "label": "Uma superfície resolvida",
+    "section": "Uma superfície resolvida",
     "subgoals": [
-      "Read the sphere metric",
-      "Compute the two symbols",
-      "Evaluate at a chosen angle"
+      "Ler a métrica da esfera",
+      "Calcular os dois símbolos",
+      "Calcular em um ângulo escolhido"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "O-minimal axiom and one-dimensional definable sets",
-    "section": "O-minimal axiom and one-dimensional definable sets",
+    "label": "Axioma de o-minimalidade e conjuntos definíveis unidimensionais",
+    "section": "Axioma o-minimal e conjuntos definíveis unidimensionais",
     "subgoals": [
-      "Compute the number of open intervals, isolated points and boundary points of a 1D semi-algebraic definable set",
-      "Prove why an infinite discrete set such as Z cannot be definable in an o-minimal structure",
-      "Identify which expansions of (R, <) preserve or destroy o-minimality"
+      "Calcular o número de intervalos abertos, pontos isolados e pontos de fronteira de um conjunto definível semialgébrico unidimensional",
+      "Provar por que um conjunto discreto infinito como Z não pode ser definível em uma estrutura o-minimal",
+      "Identificar quais expansões de (R, <) preservam ou destroem a o-minimalidade"
     ]
   },
   {
-    "label": "Monotonicity theorem and cell decomposition in M^n",
-    "section": "Monotonicity theorem and cell decomposition in M^n",
+    "label": "Teorema da monotonicidade e decomposição celular em M^n",
+    "section": "Teorema da monotonicidade e decomposição em células em $M^n$",
     "subgoals": [
-      "Count the 0-cells and 1-cells partitioning R induced by distinct roots of a definable polynomial or piecewise function",
-      "Determine cell counts across dimensions in a product or cylindrical cell decomposition of M^n",
-      "Apply the Monotonicity Theorem to bound the number of monotonic pieces of a definable real function"
+      "Contar as 0-células e 1-células que particionam R induzidas por raízes distintas de um polinômio definível ou função definida por partes",
+      "Determinar as contagens de células entre dimensões em uma decomposição celular cilíndrica ou por produto de M^n",
+      "Aplicar o Teorema da Monotonicidade para limitar o número de partes monótonas de uma função real definível"
     ]
   },
   {
-    "label": "Euler characteristic, uniform finiteness and Wilkie's theorem",
-    "section": "Euler characteristic, uniform finiteness and Wilkie's theorem",
+    "label": "Característica de Euler, finitude uniforme e teorema de Wilkie",
+    "section": "Característica de Euler, finitude uniforme e o teorema de Wilkie",
     "subgoals": [
-      "Compute the o-minimal Euler characteristic sum (-1)^d c_d from cell counts across dimensions",
-      "Verify invariance of the Euler characteristic under finite cell refinement and definable bijections",
-      "Apply uniform finiteness to bound connected components in a definable family"
+      "Calcular a característica de Euler o-minimal soma (-1)^d c_d a partir das contagens de células entre dimensões",
+      "Verificar a invariância da característica de Euler sob refinamento celular finito e bijeções definíveis",
+      "Aplicar a finitude uniforme para limitar componentes conexas em uma família definível"
     ]
   }
 ]

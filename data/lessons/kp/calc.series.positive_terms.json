@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is a series with positive terms?",
-    "section": "What is a series with positive terms?",
+    "label": "O que é uma série de termos positivos?",
+    "section": "O que é uma série de termos positivos?",
     "subgoals": [
-      "Confirm a_n >= 0 for all n",
-      "Preview comparison vs p-series",
-      "Flag sum 1/(n^2+1) as testable"
+      "Confirmar que a_n >= 0 para todo n",
+      "Pré-visualizar a comparação com a p-série",
+      "Marcar a soma 1/(n^2+1) como testável"
     ]
   },
   {
-    "label": "Comparison test",
-    "section": "Comparison test",
+    "label": "Teste da comparação",
+    "section": "Teste da comparação",
     "subgoals": [
-      "Dominate a_n <= b_n with sum b_n convergent",
-      "Minorize a_n >= d_n with sum d_n divergent",
-      "Test 1/(n^2+1) <= 1/n^2"
+      "Dominar a_n <= b_n com a soma de b_n convergente",
+      "Minorar a_n >= d_n com a soma de d_n divergente",
+      "Testar 1/(n^2+1) <= 1/n^2"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Bound the worked terms explicitly",
-      "Name the benchmark p-series",
-      "Conclude converge or diverge"
+      "Limitar explicitamente os termos desenvolvidos",
+      "Nomear a p-série de referência",
+      "Concluir se converge ou diverge"
     ]
   }
 ]

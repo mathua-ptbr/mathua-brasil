@@ -1,29 +1,29 @@
 [
   {
-    "label": "One-sided derivatives",
-    "section": "One-sided derivatives",
+    "label": "Derivadas laterais",
+    "section": "Derivadas laterais",
     "subgoals": [
-      "Differentiate each branch",
-      "Compute one-sided derivatives",
-      "Recognize a corner"
+      "Derivar cada ramo",
+      "Calcular as derivadas laterais",
+      "Reconhecer um bico"
     ]
   },
   {
-    "label": "Differentiability at the join",
-    "section": "Differentiability at the join",
+    "label": "Diferenciabilidade no ponto de junção",
+    "section": "Diferenciabilidade no ponto de junção",
     "subgoals": [
-      "Check continuity",
-      "Match the one-sided derivatives",
-      "State both requirements"
+      "Verificar a continuidade",
+      "Igualar as derivadas laterais",
+      "Enunciar as duas condições"
     ]
   },
   {
-    "label": "Choosing a parameter",
-    "section": "Choosing a parameter",
+    "label": "Escolha de um parâmetro",
+    "section": "Escolha de um parâmetro",
     "subgoals": [
-      "Solve for a matching slope",
-      "Verify continuity",
-      "Check the final function"
+      "Resolver para um coeficiente angular compatível",
+      "Verificar a continuidade",
+      "Conferir a função final"
     ]
   }
 ]

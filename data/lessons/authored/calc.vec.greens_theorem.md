@@ -1,19 +1,19 @@
-# Green's theorem
+# Teorema de Green
 
-## Boundary and interior
+## Fronteira e interior
 
-Green's theorem equates an integral around a closed curve with an integral over the region it encloses:
+O teorema de Green iguala uma integral ao longo de uma curva fechada a uma integral sobre a região que ela delimita:
 
 \[\oint_C P\,dx + Q\,dy = \iint_R \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right) dA.\]
 
-The left side is a measurement on the boundary and the right side one on the interior, and the theorem says the two agree when the boundary is traversed counterclockwise.
+O lado esquerdo é uma medição na fronteira e o lado direito uma medição no interior, e o teorema afirma que os dois coincidem quando a fronteira é percorrida no sentido anti-horário.
 
-## Area from a boundary integral
+## Área a partir de uma integral de fronteira
 
-Choosing \(P = 0\) and \(Q = x\) makes the integrand on the right equal 1, so the double integral is just the area of the region and the boundary integral computes it. For a rectangle from the origin to \((4, 3)\) that gives \(4 \times 3 = 12\).
+Escolhendo \(P = 0\) e \(Q = x\), o integrando do lado direito se torna igual a 1, de modo que a integral dupla é apenas a área da região e a integral de fronteira a calcula. Para um retângulo da origem até \((4, 3)\), isso dá \(4 \times 3 = 12\).
 
-The same idea computes the area of a region whose boundary is easy to parametrise and whose shape is not.
+A mesma ideia calcula a área de uma região cuja fronteira é fácil de parametrizar e cuja forma não é.
 
-## Orientation
+## Orientação
 
-Reversing the direction of travel reverses the sign of the boundary integral, so the counterclockwise convention is part of the statement rather than a detail. For a region with holes the outer boundary is traversed counterclockwise and each inner one clockwise, which keeps the enclosed area positive.
+Inverter o sentido de percurso inverte o sinal da integral de fronteira, de modo que a convenção anti-horária faz parte do enunciado, e não é um detalhe. Para uma região com buracos, a fronteira externa é percorrida no sentido anti-horário e cada fronteira interna no sentido horário, o que mantém a área delimitada positiva.

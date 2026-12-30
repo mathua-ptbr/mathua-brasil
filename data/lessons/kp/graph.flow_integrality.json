@@ -1,29 +1,29 @@
 [
   {
-    "label": "Integral optima",
-    "section": "Integral optima",
+    "label": "Ótimo inteiro",
+    "section": "Ótimos inteiros",
     "subgoals": [
-      "Augment along a path",
-      "Keep residual capacities integral",
-      "Reach an integer maximum"
+      "Aumentar ao longo de um caminho",
+      "Manter as capacidades residuais inteiras",
+      "Alcançar um máximo inteiro"
     ]
   },
   {
-    "label": "The cut value",
-    "section": "The cut value",
+    "label": "O valor do corte",
+    "section": "O valor do corte",
     "subgoals": [
-      "Sum the cut capacities",
-      "Apply max-flow min-cut",
-      "Read the integral value"
+      "Somar as capacidades do corte",
+      "Aplicar o teorema do fluxo máximo-corte mínimo",
+      "Ler o valor inteiro"
     ]
   },
   {
-    "label": "Total unimodularity",
-    "section": "Total unimodularity",
+    "label": "Total unimodularidade",
+    "section": "Total unimodularidade",
     "subgoals": [
-      "Write the incidence matrix",
-      "Check total unimodularity",
-      "Conclude integral vertices"
+      "Escrever a matriz de incidência",
+      "Verificar a total unimodularidade",
+      "Concluir que os vértices são inteiros"
     ]
   }
 ]

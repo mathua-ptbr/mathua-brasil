@@ -1,29 +1,29 @@
 [
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Check the base triple",
-      "Fix two entries",
-      "Write the quadratic"
+      "Verificar o terno base",
+      "Fixar duas entradas",
+      "Escrever a equação do 2º grau"
     ]
   },
   {
-    "label": "Vieta jumping",
-    "section": "Vieta jumping",
+    "label": "Salto de Vieta",
+    "section": "Salto de Vieta",
     "subgoals": [
-      "Sum the roots",
-      "Subtract the known root",
-      "Verify positivity"
+      "Somar as raízes",
+      "Subtrair a raiz conhecida",
+      "Verificar a positividade"
     ]
   },
   {
-    "label": "The tree",
-    "section": "The tree",
+    "label": "A árvore",
+    "section": "A árvore",
     "subgoals": [
-      "Start at one one one",
-      "Replace one entry",
-      "Generate neighbours"
+      "Começar em um um um",
+      "Substituir uma entrada",
+      "Gerar os vizinhos"
     ]
   }
 ]

@@ -1,25 +1,25 @@
-# Solvable Groups
+# Grupos Solúveis
 
-**Solvable group:** $G$ is solvable if it has a subnormal series down to 1 with abelian quotients, equivalently, the derived series $G \rhd G' \rhd G'' \rhd \cdots$ reaches 1. Solvability is what makes polynomials solvable by radicals.
+**Grupo solúvel:** $G$ é solúvel se possui uma série subnormal até 1 com quocientes abelianos, equivalentemente, a série derivada $G \rhd G' \rhd G'' \rhd \cdots$ atinge 1. A solubilidade é o que torna polinômios solúveis por radicais.
 
-## Worked: S_3 is solvable in two steps
+## Resolvido: S_3 é solúvel em dois passos
 
-Run the derived series of $S_3$:
-1. $S_3' = A_3$: commutators of permutations are exactly the even ones.
-2. $A_3$ is abelian (cyclic of order 3), so $A_3' = 1$.
-3. Two steps reach 1: $S_3$ is solvable, with series $1 \lhd A_3 \lhd S_3$ and abelian quotients of orders 3 and 2.
+Execute a série derivada de $S_3$:
+1. $S_3' = A_3$: os comutadores de permutações são exatamente as pares.
+2. $A_3$ é abeliano (cíclico de ordem 3), logo $A_3' = 1$.
+3. Dois passos atingem 1: $S_3$ é solúvel, com série $1 \lhd A_3 \lhd S_3$ e quocientes abelianos de ordens 3 e 2.
 
-So solvability is witnessed by an explicit short series, not an abstract property.
+Assim, a solubilidade é testemunhada por uma série curta explícita, não por uma propriedade abstrata.
 
-## Worked: S_5 is not solvable
+## Resolvido: S_5 não é solúvel
 
-Suppose $S_5$ had an abelian-quotient series:
-1. The only nontrivial proper normal subgroup of $S_5$ is $A_5$ (simplicity).
-2. Any series must pass through $A_5$, whose own only quotients are itself (non-abelian) and 1.
-3. No abelian quotient can appear: $S_5$ is not solvable and this is why quintics resist radicals.
+Suponha que $S_5$ tivesse uma série de quocientes abelianos:
+1. O único subgrupo normal próprio não trivial de $S_5$ é $A_5$ (simplicidade).
+2. Qualquer série deve passar por $A_5$, cujos únicos quocientes são ele mesmo (não abeliano) e 1.
+3. Nenhum quociente abeliano pode aparecer: $S_5$ não é solúvel e é por isso que as quínticas resistem aos radicais.
 
-So simplicity blocks solvability: with nowhere abelian to step, the series cannot exist.
+Assim, a simplicidade bloqueia a solubilidade: sem nenhum ponto abeliano para avançar, a série não pode existir.
 
-## p-groups are solvable
+## p-grupos são solúveis
 
-Finite $p$-groups are nilpotent, hence solvable. The hard direction of Galois theory is that $S_n$ for $n \ge 5$ breaks the pattern.
+$p$-grupos finitos são nilpotentes, portanto solúveis. A direção difícil da teoria de Galois é que $S_n$ para $n \ge 5$ quebra o padrão.

@@ -1,19 +1,19 @@
-# Influence functions
+# Funções de influência
 
-An influence function estimates how a fitted model would change if one training point were reweighted. It uses the inverse Hessian of the empirical loss to turn a small data perturbation into a parameter perturbation.
+Uma função de influência estima como um modelo ajustado mudaria se um ponto de treinamento fosse reponderado. Ela usa a inversa da matriz hessiana da perda empírica para transformar uma pequena perturbação nos dados em uma perturbação nos parâmetros.
 
-## The estimate
+## A estimativa
 
-The change in parameters is approximately the negative inverse Hessian applied to the gradient of the perturbed point. The Hessian is evaluated at the fitted parameters and the gradient at the point being removed.
+A mudança nos parâmetros é aproximadamente o negativo da inversa da matriz hessiana aplicada ao gradiente do ponto perturbado. A matriz hessiana é calculada nos parâmetros ajustados e o gradiente, no ponto que está sendo removido.
 
-## The linear solve
+## A resolução do sistema linear
 
-The inverse Hessian is never formed. A conjugate gradient solve computes the product needed for one influence value, and the same factorisation serves many points.
+A inversa da matriz hessiana nunca é formada. Uma resolução por gradiente conjugado calcula o produto necessário para um valor de influência, e a mesma fatoração serve para muitos pontos.
 
-## The caveats
+## As ressalvas
 
-The estimate assumes the loss is twice differentiable and the perturbation is small. It is unreliable for nonconvex models, for points that change the active set and for heavily regularised fits.
+A estimativa pressupõe que a perda seja duas vezes diferenciável e que a perturbação seja pequena. Ela não é confiável para modelos não convexos, para pontos que alteram o conjunto ativo e para ajustes com regularização forte.
 
-To check your understanding, perturb one point, use conjugate gradient and require differentiability.
+Para verificar seu entendimento, perturbe um ponto, use o gradiente conjugado e exija diferenciabilidade.
 
-An influence function is a first-order answer to a counterfactual question about the training set, and its reliability is bounded by the local quadratic model.
+Uma função de influência é uma resposta de primeira ordem a uma pergunta contrafactual sobre o conjunto de treinamento, e sua confiabilidade é limitada pelo modelo quadrático local.

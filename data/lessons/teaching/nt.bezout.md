@@ -1,53 +1,53 @@
-# Bézout's Identity
+# Identidade de Bézout
 
-**Bézout's identity:** For integers $a$ and $b$ with $\gcd(a,b)=d$, there exist integers $x$ and $y$ such that
+**Identidade de Bézout:** Para inteiros $a$ e $b$ com $\gcd(a,b)=d$, existem inteiros $x$ e $y$ tais que
 
 $$ax + by = d$$
 
-Moreover, the set $\{ax+by : x,y \in \mathbb{Z}\}$ is exactly the set of multiples of $d$.
+Além disso, o conjunto $\{ax+by : x,y \in \mathbb{Z}\}$ é exatamente o conjunto dos múltiplos de $d$.
 
-The identity is an existence statement with a constructive proof: the extended Euclidean algorithm produces $x$ and $y$, and it does so in the same number of steps the plain algorithm takes. The second half is the part that carries the weight in proofs. It says that no combination of $a$ and $b$ can be smaller than $d$ unless it is 0, so $d$ is the *smallest positive* value the expression can take, and that is why the coefficients of Bézout are the natural certificate of a gcd.
+A identidade é uma afirmação de existência com uma prova construtiva: o algoritmo de Euclides estendido produz $x$ e $y$, e o faz no mesmo número de passos que o algoritmo simples leva. A segunda parte é a que carrega o peso nas demonstrações. Ela diz que nenhuma combinação de $a$ e $b$ pode ser menor que $d$ a menos que seja 0, então $d$ é o *menor valor positivo* que a expressão pode assumir, e é por isso que os coeficientes de Bézout são o certificado natural de um MDC.
 
-## The GCD as a Linear Combination
+## O MDC como Combinação Linear
 
-### Finding the Coefficients
-The extended Euclidean algorithm finds $x$ and $y$ alongside $d$.
-For $a=12$ and $b=8$: $\gcd(12,8)=4$. Indeed $12(1)+8(-1)=4$. Also $12(-1)+8(2)=4$.
+### Encontrando os Coeficientes
+O algoritmo de Euclides estendido encontra $x$ e $y$ juntamente com $d$.
+Para $a=12$ e $b=8$: $\gcd(12,8)=4$. De fato, $12(1)+8(-1)=4$. Também $12(-1)+8(2)=4$.
 
-The run for 12 and 8 is two steps: $12=8\cdot1+4$ and $8=4\cdot2+0$, so the last nonzero remainder is 4. Working back through the first line, $4=12-8\cdot1$, which reads off $x=1$, $y=-1$ directly. The pair is not unique: adding $8t$ to $x$ and subtracting $12t$ from $y$ leaves the expression unchanged, so every $(1+8t,\,-1-12t)$ works, and $(1+8(-1),-1+12)=( -7,\,11)$ is the same identity written with a smaller first coefficient.
+A execução para 12 e 8 tem dois passos: $12=8\cdot1+4$ e $8=4\cdot2+0$, então o último resto não nulo é 4. Voltando pela primeira linha, $4=12-8\cdot1$, o que fornece diretamente $x=1$, $y=-1$. O par não é único: somar $8t$ a $x$ e subtrair $12t$ de $y$ deixa a expressão inalterada, então todo $(1+8t,\,-1-12t)$ funciona, e $(1+8(-1),-1+12)=( -7,\,11)$ é a mesma identidade escrita com um primeiro coeficiente menor.
 
-### Smallest Positive Combination
-The smallest positive value of $ax+by$ is $d$. Any larger combination is a multiple of $d$.
+### Menor Combinação Positiva
+O menor valor positivo de $ax+by$ é $d$. Qualquer combinação maior é um múltiplo de $d$.
 
-The proof is one division. Every combination is divisible by $d$, because $d$ divides both $a$ and $b$; so the positive values form a set of multiples of $d$, and it is enough to show that $d$ itself is one of them. Let $s$ be the smallest positive value of $ax+by$. Dividing $a$ by $s$ gives $a=qs+r$ with $0\le r<s$, and
+A prova é uma divisão. Toda combinação é divisível por $d$, porque $d$ divide tanto $a$ quanto $b$; logo os valores positivos formam um conjunto de múltiplos de $d$, e basta mostrar que o próprio $d$ é um deles. Seja $s$ o menor valor positivo de $ax+by$. Dividindo $a$ por $s$ obtemos $a=qs+r$ com $0\le r<s$, e
 
 $$r = a - qs = a - q(ax_0+by_0) = a(1-qx_0) + b(-qy_0),$$
 
-so $r$ is itself a combination. If $r$ were positive it would be a smaller one than $s$, which contradicts minimality, so $r=0$ and $s\mid a$. The same division of $b$ by $s$ gives $s\mid b$, so $s$ is a common divisor of $a$ and $b$; and because $d$ is the greatest one, $d\le s$. Since every combination, including $s$, is a multiple of $d$, also $d\mid s$, hence $s=d$.
+então $r$ é ele próprio uma combinação. Se $r$ fosse positivo, seria uma combinação menor que $s$, o que contradiz a minimalidade, então $r=0$ e $s\mid a$. A mesma divisão de $b$ por $s$ dá $s\mid b$, então $s$ é um divisor comum de $a$ e $b$; e como $d$ é o maior deles, $d\le s$. Como toda combinação, incluindo $s$, é um múltiplo de $d$, também $d\mid s$, logo $s=d$.
 
-## Example
+## Exemplo
 
-Find integers $x,y$ with $27x+18y=\gcd(27,18)=9$.
-Since $27=18\cdot1+9$ and $18=9\cdot2$, working backwards: $9=27-18\cdot1$, so $x=1$, $y=-1$.
+Encontre inteiros $x,y$ com $27x+18y=\gcd(27,18)=9$.
+Como $27=18\cdot1+9$ e $18=9\cdot2$, voltando: $9=27-18\cdot1$, então $x=1$, $y=-1$.
 
-A longer run shows what the algorithm does with the quotients. Take $a=240$ and $b=46$:
+Uma execução mais longa mostra o que o algoritmo faz com os quocientes. Tome $a=240$ e $b=46$:
 
 $$240=46\cdot5+10,\qquad 46=10\cdot4+6,\qquad 10=6\cdot1+4,\qquad 6=4\cdot1+2,\qquad 4=2\cdot2+0.$$
 
-The gcd is 2, the last nonzero remainder. Working upward one line at a time,
+O MDC é 2, o último resto não nulo. Subindo uma linha de cada vez,
 
 $$2=6-4,\qquad 4=10-6,\qquad 6=46-10\cdot4,\qquad 10=240-46\cdot5,$$
 
-and substituting from the bottom,
+e substituindo de baixo para cima,
 
 $$2 = 6 - (10-6) = 2\cdot6 - 10 = 2(46-10\cdot4) - 10 = 2\cdot46 - 9\cdot10 = 2\cdot46 - 9(240-46\cdot5) = 47\cdot46 - 9\cdot240.$$
 
-So $240(-9) + 46(47) = 2$. The coefficients can be larger than either input, which is why the identity is quoted for integers and not for naturals.
+Assim, $240(-9) + 46(47) = 2$. Os coeficientes podem ser maiores que qualquer uma das entradas, e é por isso que a identidade é enunciada para inteiros e não para naturais.
 
-## Application: Inverses
+## Aplicação: Inversos
 
-If $\gcd(a,m)=1$, Bézout gives $ax+my=1$, so $ax \equiv 1 \pmod{m}$ and $x$ is the modular inverse of $a$.
+Se $\gcd(a,m)=1$, Bézout fornece $ax+my=1$, então $ax \equiv 1 \pmod{m}$ e $x$ é o inverso modular de $a$.
 
-That reduction is the reason the extended algorithm is the standard way to invert an element modulo a prime, and why the inverse exists exactly when the gcd is 1: if $d>1$ then every combination $ax+my$ is a multiple of $d$, so no such combination can equal 1.
+Essa redução é a razão pela qual o algoritmo estendido é a forma padrão de inverter um elemento módulo um primo, e por que o inverso existe exatamente quando o MDC é 1: se $d>1$, então toda combinação $ax+my$ é um múltiplo de $d$, logo nenhuma dessas combinações pode ser igual a 1.
 
-The same identity is the engine behind the Chinese remainder theorem's construction. There, $m_1$ and $m_2$ are coprime, Bézout produces $u$ and $v$ with $um_1+vm_2=1$, and the pair $(um_1,\,vm_2)$ is the idempotent decomposition of 1 that the reconstruction formula uses.
+A mesma identidade é o motor por trás da construção do teorema chinês dos restos. Ali, $m_1$ e $m_2$ são coprimos, Bézout produz $u$ e $v$ com $um_1+vm_2=1$, e o par $(um_1,\,vm_2)$ é a decomposição idempotente de 1 que a fórmula de reconstrução utiliza.

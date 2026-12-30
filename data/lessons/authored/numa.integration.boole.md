@@ -1,27 +1,27 @@
-# Boole’s rule
+# Regra de Boole
 
-Boole’s rule integrates over four subintervals using five function values and a fixed set of weights.
+A regra de Boole integra ao longo de quatro subintervalos usando cinco valores da função e um conjunto fixo de pesos.
 
-## The five-point weights
+## Os pesos de cinco pontos
 
-Boole’s rule uses the weights 7, 32, 12, 32 and 7. The weighted sum is \(7f_0+32f_1+12f_2+32f_3+7f_4\).
+A regra de Boole usa os pesos 7, 32, 12, 32 e 7. A soma ponderada é \(7f_0+32f_1+12f_2+32f_3+7f_4\).
 
-The weights sum to 90. The symmetry around the middle value is part of the rule.
+Os pesos somam 90. A simetria em torno do valor central faz parte da regra.
 
-The pattern is not the same as Simpson’s rule, which uses three points.
+O padrão não é o mesmo da regra de Simpson, que usa três pontos.
 
-## The integral estimate
+## A estimativa da integral
 
-With step \(h\), the estimate is \((2h/45)\) times the weighted sum. The factor 2/45 comes from integrating the interpolating quartic.
+Com passo \(h\), a estimativa é \((2h/45)\) vezes a soma ponderada. O fator 2/45 vem da integração do polinômio interpolador de grau 4.
 
-When \(h=45\), the factor is 2, which makes hand calculations easy. The rule is exact for polynomials up to degree 5.
+Quando \(h=45\), o fator é 2, o que facilita os cálculos manuais. A regra é exata para polinômios até o grau 5.
 
-The rule is not exact for a general degree-6 polynomial, so the error is of order \(h^6\).
+A regra não é exata para um polinômio geral de grau 6, portanto o erro é de ordem \(h^6\).
 
-## Composite Boole
+## Boole composta
 
-A composite rule applies Boole’s rule to panels of four subintervals. Adjacent panels share endpoints.
+Uma regra composta aplica a regra de Boole a painéis de quatro subintervalos. Painéis adjacentes compartilham extremidades.
 
-For \(m\) panels, the number of distinct function values is \(4m+1\). Reusing shared endpoints avoids extra evaluations.
+Para \(m\) painéis, o número de valores distintos da função é \(4m+1\). Reutilizar as extremidades compartilhadas evita avaliações extras.
 
-The composite error is the sum of the panel errors, which is why smooth panels are preferred.
+O erro composto é a soma dos erros dos painéis, e é por isso que painéis suaves são preferíveis.

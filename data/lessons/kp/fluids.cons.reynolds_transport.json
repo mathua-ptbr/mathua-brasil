@@ -1,29 +1,29 @@
 [
   {
-    "label": "Reynolds transport of a scalar",
-    "section": "Reynolds transport of a scalar",
+    "label": "Transporte de Reynolds de um escalar",
+    "section": "Transporte de Reynolds de um escalar",
     "subgoals": [
-      "State the Reynolds transport theorem for a scalar extensive quantity",
-      "Apply the theorem to a steady control volume with uniform inlet and outlet",
-      "Evaluate net enthalpy or energy transport from density, flow rate and specific quantity"
+      "Enunciar o teorema do transporte de Reynolds para uma grandeza extensiva escalar",
+      "Aplicar o teorema a um volume de controle estacionário com entrada e saída uniformes",
+      "Calcular o transporte líquido de entalpia ou energia a partir da densidade, da vazão e da grandeza específica"
     ]
   },
   {
-    "label": "Mass balance for a control volume",
-    "section": "Mass balance for a control volume",
+    "label": "Balanço de massa para um volume de controle",
+    "section": "Balanço de massa para um volume de controle",
     "subgoals": [
-      "Derive the control-volume mass balance from the transport theorem",
-      "Compute the rate of mass accumulation from inlet and outlet flow rates",
-      "Interpret the sign of the control-volume storage term"
+      "Deduzir o balanço de massa do volume de controle a partir do teorema do transporte",
+      "Calcular a taxa de acumulação de massa a partir das vazões de entrada e de saída",
+      "Interpretar o sinal do termo de armazenamento do volume de controle"
     ]
   },
   {
-    "label": "Flux through an inclined surface",
-    "section": "Flux through an inclined surface",
+    "label": "Fluxo através de uma superfície inclinada",
+    "section": "Fluxo através de uma superfície inclinada",
     "subgoals": [
-      "Compute volumetric flux through a flat surface from velocity and area",
-      "Project velocity onto the surface normal with a cosine factor",
-      "Explain why grazing flow produces zero flux"
+      "Calcular o fluxo volumétrico através de uma superfície plana a partir da velocidade e da área",
+      "Projetar a velocidade sobre a normal à superfície com um fator cosseno",
+      "Explicar por que um escoamento rasante produz fluxo nulo"
     ]
   }
 ]

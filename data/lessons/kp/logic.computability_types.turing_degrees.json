@@ -1,29 +1,29 @@
 [
   {
-    "label": "Oracle machines and Turing reducibility",
-    "section": "Oracle machines and Turing reducibility",
+    "label": "Máquinas de oráculo e redutibilidade de Turing",
+    "section": "Máquinas com oráculo e redutibilidade de Turing",
     "subgoals": [
-      "Test A less than or equal to T B by constructing an oracle machine that decides A with oracle B",
-      "Prove reflexivity and transitivity of Turing reducibility by composing oracle machines",
-      "Distinguish Turing reducibility from many-one reducibility using a complement-of-halting example"
+      "Testar A menor ou igual a T B construindo uma máquina de oráculo que decide A com o oráculo B",
+      "Provar a reflexividade e a transitividade da redutibilidade de Turing compondo máquinas de oráculo",
+      "Distinguir a redutibilidade de Turing da redutibilidade muitos-para-um usando um exemplo de complemento do problema da parada"
     ]
   },
   {
-    "label": "The Turing jump and Post's problem",
-    "section": "The Turing jump and Post's problem",
+    "label": "O salto de Turing e o problema de Post",
+    "section": "O salto de Turing e o problema de Post",
     "subgoals": [
-      "Define the Turing jump A' and prove A <_T A' by the relativized diagonal argument",
-      "Verify that A' is r.e. in A and that the jump is monotone on degrees",
-      "State the Friedberg-Muchnik solution to Post's problem with incomparable r.e. degrees"
+      "Definir o salto de Turing A' e provar A <_T A' pelo argumento diagonal relativizado",
+      "Verificar que A' é recursivamente enumerável em A e que o salto é monótono nos graus",
+      "Enunciar a solução de Friedberg-Muchnik para o problema de Post com graus recursivamente enumeráveis incomparáveis"
     ]
   },
   {
-    "label": "Relative computability and the arithmetical hierarchy",
-    "section": "Relative computability and the arithmetical hierarchy",
+    "label": "Computabilidade relativa e a hierarquia aritmética",
+    "section": "Computabilidade relativa e a hierarquia aritmética",
     "subgoals": [
-      "Relate Delta_{n+1} sets to Turing reducibility to the n-th jump and Sigma_{n+1} to r.e. in the n-th jump",
-      "Count subsets and tuples in finite models of degrees and reductions",
-      "Explain why the jump is strictly increasing and not injective on degrees"
+      "Relacionar conjuntos Delta_{n+1} à redutibilidade de Turing ao n-ésimo salto e Sigma_{n+1} a recursivamente enumerável no n-ésimo salto",
+      "Contar subconjuntos e tuplas em modelos finitos de graus e reduções",
+      "Explicar por que o salto é estritamente crescente e não injetivo nos graus"
     ]
   }
 ]

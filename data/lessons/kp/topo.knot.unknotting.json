@@ -1,29 +1,29 @@
 [
   {
-    "label": "The trefoil",
-    "section": "The trefoil",
+    "label": "O trevo",
+    "section": "O trevo",
     "subgoals": [
-      "Change one crossing",
-      "Compare with the crossing number",
-      "Check the mirror image"
+      "Mudar um cruzamento",
+      "Comparar com o número de cruzamentos",
+      "Verificar a imagem especular"
     ]
   },
   {
-    "label": "The figure-eight",
-    "section": "The figure-eight",
+    "label": "O nó em oito",
+    "section": "O nó em oito",
     "subgoals": [
-      "Recall its unknotting number",
-      "Compare with the trefoil",
-      "Check the crossing number"
+      "Lembrar seu número de desenodamento",
+      "Comparar com o trevo",
+      "Verificar o número de cruzamentos"
     ]
   },
   {
-    "label": "Connected sums",
-    "section": "Connected sums",
+    "label": "Somas conexas",
+    "section": "Somas conexas",
     "subgoals": [
-      "Add the two numbers",
-      "Check two trefoils",
-      "Compare with the crossing number"
+      "Somar os dois números",
+      "Verificar dois trevos",
+      "Comparar com o número de cruzamentos"
     ]
   }
 ]

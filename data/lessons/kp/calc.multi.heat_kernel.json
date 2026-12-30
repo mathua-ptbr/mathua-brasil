@@ -1,29 +1,29 @@
 [
   {
-    "label": "The heat equation",
-    "section": "The heat equation",
+    "label": "A equação do calor",
+    "section": "A equação do calor",
     "subgoals": [
-      "State the equation",
-      "Read the time derivative as curvature",
-      "Check the sine decay"
+      "Enunciar a equação",
+      "Interpretar a derivada temporal como curvatura",
+      "Verificar o decaimento senoidal"
     ]
   },
   {
-    "label": "The Gaussian kernel",
-    "section": "The Gaussian kernel",
+    "label": "O núcleo gaussiano",
+    "section": "O núcleo gaussiano",
     "subgoals": [
-      "Write the Gaussian",
-      "Check the unit integral",
-      "Evaluate at a time and a point"
+      "Escrever a gaussiana",
+      "Verificar a integral unitária",
+      "Calcular em um tempo e um ponto"
     ]
   },
   {
-    "label": "The convolution formula",
-    "section": "The convolution formula",
+    "label": "A fórmula de convolução",
+    "section": "A fórmula de convolução",
     "subgoals": [
-      "Convolve the kernel with the data",
-      "Test constant data",
-      "Test a quadratic profile"
+      "Convoluir o núcleo com os dados",
+      "Testar dados constantes",
+      "Testar um perfil quadrático"
     ]
   }
 ]

@@ -1,27 +1,27 @@
-# Reading derivatives from a graph
+# Leitura de derivadas a partir de um gráfico
 
-This lesson develops reading derivatives from a graph through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve a leitura de derivadas a partir de um gráfico por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## Slope and sign from a graph
+## Inclinação e sinal a partir de um gráfico
 
-The derivative at a point is the slope of the tangent line there. A graph that rises from left to right has a positive derivative on that interval.
+A derivada em um ponto é a inclinação da reta tangente nesse ponto. Um gráfico que sobe da esquerda para a direita tem derivada positiva nesse intervalo.
 
-A graph that falls has a negative derivative. A horizontal tangent gives a zero derivative. Estimate the slope from a grid by choosing two points on the tangent line.
+Um gráfico que desce tem derivada negativa. Uma tangente horizontal fornece derivada nula. Estime a inclinação a partir de uma malha escolhendo dois pontos sobre a reta tangente.
 
-The sign of the derivative is easier to read than its exact value. Use the sign first to locate increasing and decreasing intervals.
+O sinal da derivada é mais fácil de ler do que seu valor exato. Use o sinal primeiro para localizar os intervalos de crescimento e de decrescimento.
 
-## Turning points and extrema
+## Pontos de inflexão e extremos
 
-A local maximum occurs where the derivative changes from positive to negative. A local minimum occurs where it changes from negative to positive.
+Um máximo local ocorre onde a derivada passa de positiva para negativa. Um mínimo local ocorre onde ela passa de negativa para positiva.
 
-A zero derivative alone does not guarantee an extremum. The sign change is the decisive evidence. A flat inflection point has zero derivative without a sign change.
+A derivada nula por si só não garante um extremo. A mudança de sinal é a evidência decisiva. Um ponto de inflexão com tangente horizontal tem derivada nula sem mudança de sinal.
 
-Count the sign changes on a derivative graph to count the extrema. This is often faster than computing and testing every critical point.
+Conte as mudanças de sinal em um gráfico da derivada para contar os extremos. Isso costuma ser mais rápido do que calcular e testar cada ponto crítico.
 
-## Relating the graphs of f and f prime
+## Relacionando os gráficos de f e de f linha
 
-Where the graph of f is steep, the graph of its derivative is far from the horizontal axis. Where f is flat, the derivative is close to zero.
+Onde o gráfico de f é íngreme, o gráfico de sua derivada está distante do eixo horizontal. Onde f é plano, a derivada está próxima de zero.
 
-A local extremum of f corresponds to a zero of the derivative. An inflection point of f corresponds to an extremum of the derivative, not necessarily a zero.
+Um extremo local de f corresponde a um zero da derivada. Um ponto de inflexão de f corresponde a um extremo da derivada, não necessariamente a um zero.
 
-Sketch the derivative beneath the original graph and align the features vertically. The exercise builds the habit of reading one graph through another.
+Esboce a derivada abaixo do gráfico original e alinhe as características verticalmente. O exercício desenvolve o hábito de ler um gráfico por meio de outro.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cuts of the rationals",
-    "section": "Cuts of the rationals",
+    "label": "Cortes dos racionais",
+    "section": "Cortes dos racionais",
     "subgoals": [
-      "Name the lower set",
-      "Check the cut is downward closed",
-      "Find a rational above the cut"
+      "Nomear o conjunto inferior",
+      "Verificar que o corte é fechado para baixo",
+      "Encontrar um racional acima do corte"
     ]
   },
   {
-    "label": "Completeness from cuts",
-    "section": "Completeness from cuts",
+    "label": "Completude a partir dos cortes",
+    "section": "Completude a partir dos cortes",
     "subgoals": [
-      "Order the cuts by inclusion",
-      "Take the union of a bounded family",
-      "Show the union is the least upper bound"
+      "Ordenar os cortes por inclusão",
+      "Tomar a união de uma família limitada",
+      "Mostrar que a união é o menor limitante superior"
     ]
   },
   {
-    "label": "Comparing constructions",
-    "section": "Comparing constructions",
+    "label": "Comparando construções",
+    "section": "Comparando construções",
     "subgoals": [
-      "Map a cut to its real number",
-      "Match Dedekind cuts with Cauchy sequences",
-      "Compare two completions"
+      "Associar um corte ao seu número real",
+      "Relacionar os cortes de Dedekind com as sequências de Cauchy",
+      "Comparar duas completações"
     ]
   }
 ]

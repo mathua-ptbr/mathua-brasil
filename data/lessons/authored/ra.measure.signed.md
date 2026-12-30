@@ -1,17 +1,17 @@
-# Signed measures
+# Medidas com sinal
 
-A signed measure takes values of either sign while staying countably additive. The Jordan decomposition splits it into two ordinary measures.
+Uma medida com sinal assume valores de qualquer sinal, mantendo-se contavelmente aditiva. A decomposição de Jordan a separa em duas medidas comuns.
 
-## Positive and negative parts
+## Partes positiva e negativa
 
-Every signed measure is a difference \(\nu = \nu^+ - \nu^-\) of two positive measures, at least one of them finite. For the density \(f(t) = t - 1/2\) on \([0,1]\), the positive part integrates \(f\) where it is positive and the negative part integrates \(-f\) where it is negative.
+Toda medida com sinal é uma diferença \(\nu = \nu^+ - \nu^-\) de duas medidas positivas, sendo pelo menos uma delas finita. Para a densidade \(f(t) = t - 1/2\) em \([0,1]\), a parte positiva integra \(f\) onde ela é positiva e a parte negativa integra \(-f\) onde ela é negativa.
 
-## Hahn decomposition
+## Decomposição de Hahn
 
-The space splits into a positive set \(P\) and a negative set \(N\) with \(\nu \ge 0\) on subsets of \(P\) and \(\nu \le 0\) on subsets of \(N\). For \(f(t) = t - 1/2\) the split is at \(1/2\). Each part has measure \(1/8\), and the total mass of the interval is 0.
+O espaço se divide em um conjunto positivo \(P\) e um conjunto negativo \(N\), com \(\nu \ge 0\) nos subconjuntos de \(P\) e \(\nu \le 0\) nos subconjuntos de \(N\). Para \(f(t) = t - 1/2\) a divisão ocorre em \(1/2\). Cada parte tem medida \(1/8\), e a massa total do intervalo é 0.
 
-## Total variation
+## Variação total
 
-The total variation is \(|\nu| = \nu^+ + \nu^-\). Here it is \(1/4\), even though \(\nu([0,1]) = 0\). The variation measures movement rather than net value, which is why a density that goes up and comes back has positive variation.
+A variação total é \(|\nu| = \nu^+ + \nu^-\). Aqui ela é \(1/4\), embora \(\nu([0,1]) = 0\). A variação mede o movimento, e não o valor líquido, e é por isso que uma densidade que sobe e volta a descer tem variação positiva.
 
-A signed measure carries a direction, and the Hahn decomposition finds the two directions and the variation totals them.
+Uma medida com sinal carrega uma direção, e a decomposição de Hahn encontra as duas direções, enquanto a variação as soma.

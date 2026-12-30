@@ -1,45 +1,45 @@
-# LCP arrays and Kasai's linear-time algorithm
+# Vetores LCP e o algoritmo linear de Kasai
 
-Kasai's algorithm exploits the fact that LCP decreases by at most one per suffix step to build the adjacent longest-common-prefix array in O(n). This lesson develops LCP arrays and Kasai's linear-time algorithm by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+O algoritmo de Kasai explora o fato de que o LCP diminui em no máximo uma unidade por passo de sufixo para construir o vetor de maiores prefixos comuns adjacentes em O(n). Esta aula desenvolve os vetores LCP e o algoritmo linear de Kasai fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## LCP arrays and Kasai's linear-time algorithm: definitions and notation
+## Vetores LCP e o algoritmo linear de Kasai: definições e notação
 
-Kasai's algorithm exploits the fact that LCP decreases by at most one per suffix step to build the adjacent longest-common-prefix array in O(n). The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+O algoritmo de Kasai explora o fato de que o LCP diminui em no máximo uma unidade por passo de sufixo para construir o vetor de maiores prefixos comuns adjacentes em O(n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## LCP arrays and Kasai's linear-time algorithm: core result
+## Vetores LCP e o algoritmo linear de Kasai: resultado central
 
-The central claim for LCP arrays and Kasai's linear-time algorithm is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Kasai's algorithm exploits the fact that LCP decreases by at most one per suffix step to build the adjacent longest-common-prefix array in O(n). The derivation below records the structural reason this works.
+A afirmação central sobre os vetores LCP e o algoritmo linear de Kasai é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. O algoritmo de Kasai explora o fato de que o LCP diminui em no máximo uma unidade por passo de sufixo para construir o vetor de maiores prefixos comuns adjacentes em O(n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## LCP arrays and Kasai's linear-time algorithm: worked patterns
+## Vetores LCP e o algoritmo linear de Kasai: padrões resolvidos
 
-Practice for LCP arrays and Kasai's linear-time algorithm varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática sobre os vetores LCP e o algoritmo linear de Kasai varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-LCP arrays and Kasai's linear-time algorithm: Kasai's algorithm exploits the fact that LCP decreases by at most one per suffix step to build the adjacent longest-common-prefix array in O(n).
+Vetores LCP e o algoritmo linear de Kasai: o algoritmo de Kasai explora o fato de que o LCP diminui em no máximo uma unidade por passo de sufixo para construir o vetor de maiores prefixos comuns adjacentes em O(n).
 
-## Theorem
+## Teorema
 
-Under the definitions of LCP arrays and Kasai's linear-time algorithm, every finite instance satisfies the characterization summarized here: Kasai's algorithm exploits the fact that LCP decreases by at most one per suffix step to build the adjacent longest-common-prefix array in O(n).
+Sob as definições dos vetores LCP e do algoritmo linear de Kasai, toda instância finita satisfaz a caracterização aqui resumida: o algoritmo de Kasai explora o fato de que o LCP diminui em no máximo uma unidade por passo de sufixo para construir o vetor de maiores prefixos comuns adjacentes em O(n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A model for LCP arrays and Kasai's linear-time algorithm has 20 degrees of freedom and 3 independent constraints are imposed. How many remain?
+Um modelo para os vetores LCP e o algoritmo linear de Kasai tem 20 graus de liberdade e 3 restrições independentes são impostas. Quantos permanecem?
 
-The answer is **17**. Each independent constraint removes one degree of freedom, so 20 minus 3 = 17 remains.
+A resposta é **17**. Cada restrição independente remove um grau de liberdade, então 20 menos 3 = 17 permanecem.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of LCP arrays and Kasai's linear-time algorithm drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais dos vetores LCP e do algoritmo linear de Kasai abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in LCP arrays and Kasai's linear-time algorithm is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum nos vetores LCP e no algoritmo linear de Kasai é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Suffix arrays and prefix-doubling construction. It provides the foundation for Suffix trees and Ukkonen's online construction.
+Esta aula se apoia em Vetores de sufixos e construção por duplicação de prefixos. Ela fornece a base para Árvores de sufixos e a construção online de Ukkonen.

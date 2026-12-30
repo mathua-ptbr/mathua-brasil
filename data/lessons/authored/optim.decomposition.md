@@ -1,21 +1,21 @@
-# Decomposition
+# Decomposição
 
-Decomposition splits a large problem into subproblems that are coupled by a few constraints. Prices on those constraints coordinate the subproblems.
+A decomposição divide um problema grande em subproblemas que estão acoplados por poucas restrições. Os preços sobre essas restrições coordenam os subproblemas.
 
-## Blocks
+## Blocos
 
-The variables divide into groups that appear in separate constraints. Only a few rows link the groups, and those rows are the coupling.
+As variáveis se dividem em grupos que aparecem em restrições separadas. Apenas algumas linhas ligam os grupos, e essas linhas são o acoplamento.
 
-## Coordinating
+## Coordenação
 
-The master problem chooses the prices and each subproblem solves its own block. The prices are updated until the subproblem decisions agree with the coupling rows.
+O problema mestre escolhe os preços e cada subproblema resolve seu próprio bloco. Os preços são atualizados até que as decisões dos subproblemas concordem com as linhas de acoplamento.
 
-## Dual prices
+## Preços duais
 
-A price is the shadow price of a coupling row. A positive price tells the subproblems to use less of the shared resource.
+Um preço é o preço sombra de uma linha de acoplamento. Um preço positivo indica aos subproblemas que usem menos do recurso compartilhado.
 
-To check your understanding, identify independent blocks, set prices and read a shadow price.
+Para verificar seu entendimento, identifique blocos independentes, defina preços e leia um preço sombra.
 
-Decomposition replaces one large solve with many small ones and a price loop.
+A decomposição substitui uma única resolução grande por muitas resoluções pequenas e um laço de preços.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

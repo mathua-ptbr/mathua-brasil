@@ -1,49 +1,49 @@
 [
   {
-    "label": "First fundamental theorem",
-    "section": "The First Fundamental Theorem of Calculus",
+    "label": "Primeiro teorema fundamental",
+    "section": "O Primeiro Teorema Fundamental do Cálculo",
     "subgoals": [
-      "State ∫_a^b f' = f(b) - f(a)",
-      "Recognize rates integrating to net change",
-      "Check velocity 3t^2 over [0,2] gives 8"
+      "Enunciar ∫_a^b f' = f(b) - f(a)",
+      "Reconhecer taxas que se integram em variação líquida",
+      "Verificar que a velocidade 3t^2 em [0,2] dá 8"
     ],
     "visual": {
       "type": "calc.accumulation",
-      "title": "A rate integrates to a change",
-      "caption": "The shaded area is the accumulation of a rate. Its value is the difference between the quantity at the two endpoints, not the quantity at either one alone.",
+      "title": "Uma taxa se integra em uma variação",
+      "caption": "A área sombreada é o acúmulo de uma taxa. Seu valor é a diferença entre a quantidade nos dois extremos, e não a quantidade em um deles isoladamente.",
       "params": {
         "fn": "sine",
         "a": 0,
         "x": 2
       },
       "predict": {
-        "question": "The integral of a rate f′ over [a, b] equals:",
+        "question": "A integral de uma taxa f′ em [a, b] é igual a:",
         "options": [
           "f(b) − f(a)",
           "f(a) − f(b)",
           "f(b) + f(a)"
         ],
         "answer": 0,
-        "explain": "The net change theorem: ∫ₐᵇ f′ = f(b) − f(a). A velocity integrated over time gives displacement."
+        "explain": "O teorema da variação líquida: ∫ₐᵇ f′ = f(b) − f(a). Uma velocidade integrada no tempo dá o deslocamento."
       }
     }
   },
   {
-    "label": "Net change worked examples",
-    "section": "Example 1",
+    "label": "Exemplos resolvidos de variação líquida",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Evaluate 3x^2 over [0,1] via x^3",
-      "Check H(1)=0 on the log accumulation",
-      "Recover H'(x)=ln x from FTC1"
+      "Calcular 3x^2 em [0,1] por meio de x^3",
+      "Verificar H(1)=0 no acúmulo do logaritmo",
+      "Recuperar H'(x)=ln x a partir do TFC1"
     ]
   },
   {
-    "label": "FTC introduction",
-    "section": "Introduction",
+    "label": "Introdução ao TFC",
+    "section": "Introdução",
     "subgoals": [
-      "State differentiation and integration as inverse processes",
-      "Link accumulation to net change",
-      "Carry the accumulation idea to variable limits"
+      "Enunciar a diferenciação e a integração como processos inversos",
+      "Ligar o acúmulo à variação líquida",
+      "Levar a ideia de acúmulo para limites variáveis"
     ]
   }
 ]

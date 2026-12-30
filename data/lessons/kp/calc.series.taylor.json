@@ -1,16 +1,16 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Write sum f^(n)(a)(x-a)^n/n!",
-      "Center at a = 0 for Maclaurin",
-      "Preview e^x = sum x^n/n!"
+      "Escrever soma f^(n)(a)(x-a)^n/n!",
+      "Centrar em a = 0 para Maclaurin",
+      "Prévia e^x = soma x^n/n!"
     ],
     "visual": {
       "type": "calc.taylor",
-      "title": "Taylor polynomials that match one derivative at a time",
-      "caption": "Raise the degree: the polynomial agrees with the curve to one more derivative at the centre, and the error away from it shrinks.",
+      "title": "Polinômios de Taylor que coincidem uma derivada por vez",
+      "caption": "Aumente o grau: o polinômio concorda com a curva em uma derivada a mais no centro, e o erro longe dele diminui.",
       "params": {
         "fn": "sin",
         "center": 0,
@@ -21,33 +21,33 @@
         ]
       },
       "predict": {
-        "question": "Adding one more term to a Taylor polynomial does what?",
+        "question": "Adicionar mais um termo a um polinômio de Taylor faz o quê?",
         "options": [
-          "Reduces the degree",
-          "Matches one more derivative at the centre",
-          "Matches the function everywhere"
+          "Reduz o grau",
+          "Coincide com uma derivada a mais no centro",
+          "Coincide com a função em todos os pontos"
         ],
         "answer": 1,
-        "explain": "Each term fixes one more derivative at the expansion point; agreement away from that point is a consequence, not a guarantee."
+        "explain": "Cada termo fixa uma derivada a mais no ponto de expansão; a coincidência longe desse ponto é uma consequência, não uma garantia."
       }
     }
   },
   {
-    "label": "Analytic functions and the motivating problem",
-    "section": "Analytic functions and the motivating problem",
+    "label": "Funções analíticas e o problema motivador",
+    "section": "Funções analíticas e o problema motivador",
     "subgoals": [
-      "Match derivatives f^(n)(a) to coefficients",
-      "Explain why C^inf matters",
-      "Test e^x derivatives all 1 at 0"
+      "Igualar as derivadas f^(n)(a) aos coeficientes",
+      "Explicar por que C^inf importa",
+      "Testar que as derivadas de e^x são todas 1 em 0"
     ]
   },
   {
-    "label": "Determination of the coefficients",
-    "section": "Determination of the coefficients",
+    "label": "Determinação dos coeficientes",
+    "section": "Determinação dos coeficientes",
     "subgoals": [
-      "Differentiate the series term-by-term at a",
-      "Solve c_n = f^(n)(a)/n!",
-      "Compute c_2 for sin x at 0 as 0"
+      "Derivar a série termo a termo em a",
+      "Resolver c_n = f^(n)(a)/n!",
+      "Calcular c_2 para sin x em 0 como 0"
     ]
   }
 ]

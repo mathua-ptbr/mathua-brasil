@@ -1,29 +1,29 @@
 [
   {
-    "label": "Construction",
-    "section": "Construction",
+    "label": "Construção",
+    "section": "Construção",
     "subgoals": [
-      "Choose representatives",
-      "Track the action",
-      "Multiply the corrections"
+      "Escolher representantes",
+      "Acompanhar a ação",
+      "Multiplicar as correções"
     ]
   },
   {
-    "label": "Kernel",
-    "section": "Kernel",
+    "label": "Núcleo",
+    "section": "Núcleo",
     "subgoals": [
-      "Compute the commutator",
-      "Intersect with the kernel",
-      "Read the index"
+      "Calcular o comutador",
+      "Interseção com o núcleo",
+      "Ler o índice"
     ]
   },
   {
-    "label": "Sylow data",
-    "section": "Sylow data",
+    "label": "Dados de Sylow",
+    "section": "Dados de Sylow",
     "subgoals": [
-      "Apply the congruence",
-      "Use the divisibility",
-      "Count the subgroups"
+      "Aplicar a congruência",
+      "Usar a divisibilidade",
+      "Contar os subgrupos"
     ]
   }
 ]

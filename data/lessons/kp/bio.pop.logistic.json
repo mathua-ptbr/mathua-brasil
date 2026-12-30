@@ -1,29 +1,29 @@
 [
   {
-    "label": "Logistic equation and carrying capacity",
-    "section": "Logistic equation and carrying capacity",
+    "label": "Equação logística e capacidade de suporte",
+    "section": "Equação logística e capacidade de suporte",
     "subgoals": [
-      "Identify the equilibria N=0 and N=K of the logistic equation",
-      "Linearize at each equilibrium to decide stability",
-      "Explain why K is called the carrying capacity"
+      "Identificar os equilíbrios N=0 e N=K da equação logística",
+      "Linearizar em cada equilíbrio para decidir a estabilidade",
+      "Explicar por que K é chamada de capacidade de suporte"
     ]
   },
   {
-    "label": "Closed-form logistic solution",
-    "section": "Closed-form logistic solution",
+    "label": "Solução logística em forma fechada",
+    "section": "Solução logística em forma fechada",
     "subgoals": [
-      "Derive the logistic solution by separation and partial fractions",
-      "Evaluate the constant A from the initial condition N0",
-      "Locate the inflection point and show the maximum growth rate is rK/4"
+      "Deduzir a solução logística por separação e frações parciais",
+      "Calcular a constante A a partir da condição inicial N0",
+      "Localizar o ponto de inflexão e mostrar que a taxa de crescimento máxima é rK/4"
     ]
   },
   {
-    "label": "Time to a target fraction and density dependence",
-    "section": "Time to a target fraction and density dependence",
+    "label": "Tempo para uma fração alvo e dependência da densidade",
+    "section": "Tempo até uma fração alvo e dependência da densidade",
     "subgoals": [
-      "Solve the logistic formula for the time to reach a target fraction of K",
-      "Check existence of a positive solution when N0 exceeds the target",
-      "Evaluate instantaneous growth rate at an arbitrary density"
+      "Resolver a fórmula logística para o tempo de atingir uma fração alvo de K",
+      "Verificar a existência de uma solução positiva quando N0 excede o alvo",
+      "Calcular a taxa de crescimento instantânea em uma densidade arbitrária"
     ]
   }
 ]

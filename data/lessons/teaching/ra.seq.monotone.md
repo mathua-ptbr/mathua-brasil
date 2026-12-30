@@ -1,15 +1,15 @@
-# Monotone Convergence
+# Convergência Monótona
 
-**Monotone convergence theorem:** an increasing sequence that is bounded above converges to its supremum, and a decreasing sequence bounded below converges to its infimum.
+**Teorema da convergência monótona:** uma sequência crescente e limitada superiormente converge para o seu supremo, e uma sequência decrescente limitada inferiormente converge para o seu ínfimo.
 
-## Bounded monotone sequences converge
+## Sequências monótonas limitadas convergem
 
-Let a sequence increase and stay below some upper bound. The set of its terms is nonempty and bounded above, so by completeness it has a least upper bound. Given a positive epsilon, some term is above the supremum minus epsilon, because otherwise the supremum minus epsilon would be a smaller upper bound. Monotonicity then keeps every later term between that one and the supremum, so the tail is within epsilon of the limit. The same argument runs downward for a decreasing sequence.
+Seja uma sequência crescente que permanece abaixo de alguma cota superior. O conjunto de seus termos é não vazio e limitado superiormente, logo, pela completude, possui uma menor cota superior. Dado um épsilon positivo, algum termo está acima do supremo menos épsilon, pois, caso contrário, o supremo menos épsilon seria uma cota superior menor. A monotonicidade então mantém todo termo posterior entre aquele e o supremo, de modo que a cauda fica a menos de épsilon do limite. O mesmo argumento se aplica de forma descendente para uma sequência decrescente.
 
-## Worked: a square-root recurrence
+## Resolvido: uma recorrência com raiz quadrada
 
-Take the sequence starting at zero with each term the square root of a plus the previous term, where a is positive. The terms increase because the square root of a plus x exceeds x whenever x is below the positive root of the equation L squared equals a plus L. They are bounded above by that root, since the square root stays below it. So the sequence converges, and passing to the limit in the recurrence gives L squared equals a plus L, whose positive solution is one plus the square root of one plus four a, all over two.
+Considere a sequência que começa em zero e cujo cada termo é a raiz quadrada de a mais o termo anterior, em que a é positivo. Os termos crescem porque a raiz quadrada de a mais x excede x sempre que x está abaixo da raiz positiva da equação L ao quadrado igual a a mais L. Eles são limitados superiormente por essa raiz, já que a raiz quadrada permanece abaixo dela. Assim, a sequência converge, e passar ao limite na recorrência dá L ao quadrado igual a a mais L, cuja solução positiva é um mais a raiz quadrada de um mais quatro a, tudo sobre dois.
 
-## Why it is useful
+## Por que é útil
 
-Monotone convergence gives existence without an explicit formula for the limit. It is the standard way to define constants such as e as the limit of increasing bounded sums, and to define the sum of a series of nonnegative terms as the supremum of its partial sums. It also underlies the comparison and integral tests for series, where boundedness and monotonicity of the partial sums are exactly what is checked. Existence first, value afterwards, is the pattern.
+A convergência monótona fornece a existência sem uma fórmula explícita para o limite. É a maneira padrão de definir constantes como e como o limite de somas crescentes e limitadas, e de definir a soma de uma série de termos não negativos como o supremo de suas somas parciais. Também está na base dos testes da comparação e da integral para séries, em que a limitação e a monotonicidade das somas parciais são exatamente o que se verifica. Existência primeiro, valor depois, é o padrão.

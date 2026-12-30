@@ -1,21 +1,21 @@
-# The implicit heat scheme
+# O esquema implícito para o calor
 
-The implicit heat scheme evaluates the spatial operator at the new time level. It is unconditionally stable, at the price of solving a linear system at every step.
+O esquema implícito para o calor avalia o operador espacial no novo nível de tempo. Ele é incondicionalmente estável, ao custo de resolver um sistema linear a cada passo.
 
-## The system
+## O sistema
 
-The update is \((I-rL)u^{n+1}=u^{n}\), where \(L\) is the second-difference matrix. In one dimension the matrix is tridiagonal and the Thomas algorithm costs \(O(n)\).
+A atualização é \((I-rL)u^{n+1}=u^{n}\), onde \(L\) é a matriz de segundas diferenças. Em uma dimensão a matriz é tridiagonal e o algoritmo de Thomas custa \(O(n)\).
 
-## Stability
+## Estabilidade
 
-The amplification factor is \(1/(1+4r\sin^{2}(\theta/2))\), whose magnitude never exceeds one. Any positive step is stable.
+O fator de amplificação é \(1/(1+4r\sin^{2}(\theta/2))\), cujo módulo nunca excede um. Qualquer passo positivo é estável.
 
-## Accuracy
+## Precisão
 
-The scheme is first order in time and second order in space, and large steps smear sharp features. Stability does not imply accuracy.
+O esquema é de primeira ordem no tempo e de segunda ordem no espaço, e passos grandes borram características nítidas. Estabilidade não implica precisão.
 
-To check your understanding, form the implicit matrix, write the amplification factor and state the order in time.
+Para verificar seu entendimento, monte a matriz implícita, escreva o fator de amplificação e indique a ordem no tempo.
 
-Implicit diffusion removes the step limit and adds a linear solve.
+A difusão implícita remove o limite de passo e acrescenta uma resolução de sistema linear.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

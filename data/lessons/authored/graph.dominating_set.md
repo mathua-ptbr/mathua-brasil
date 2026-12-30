@@ -1,17 +1,17 @@
-# Domination number
+# Número de dominação
 
-A dominating set is a set of vertices whose closed neighbourhoods cover the whole graph. The domination number is the smallest such set.
+Um conjunto dominante é um conjunto de vértices cujas vizinhanças fechadas cobrem todo o grafo. O número de dominação é o menor conjunto com essa propriedade.
 
-## Closed neighbourhoods
+## Vizinhanças fechadas
 
-The closed neighbourhood of a vertex contains the vertex and all of its neighbours. A set dominates when the union of its closed neighbourhoods is the whole vertex set. Isolated vertices must therefore be included in the set.
+A vizinhança fechada de um vértice contém o vértice e todos os seus vizinhos. Um conjunto domina quando a união de suas vizinhanças fechadas é todo o conjunto de vértices. Vértices isolados devem, portanto, ser incluídos no conjunto.
 
-## The domination number
+## O número de dominação
 
-The domination number is the minimum size of a dominating set. It is at least 1 and at most the number of vertices. For a small graph it is found by checking every subset.
+O número de dominação é o tamanho mínimo de um conjunto dominante. Ele é no mínimo 1 e no máximo o número de vértices. Para um grafo pequeno, ele é encontrado verificando todos os subconjuntos.
 
-## Constrained domination
+## Dominação com restrições
 
-Sometimes a dominating set must contain a specified vertex. The minimum size can increase when that constraint is added. The answer is the smallest dominating set that contains the required vertex.
+Às vezes, um conjunto dominante deve conter um vértice especificado. O tamanho mínimo pode aumentar quando essa restrição é adicionada. A resposta é o menor conjunto dominante que contém o vértice exigido.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

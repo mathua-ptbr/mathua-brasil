@@ -1,29 +1,29 @@
 [
   {
-    "label": "Projective subspaces from vector subspaces",
-    "section": "Definitions and hypotheses",
+    "label": "Subespaços projetivos a partir de subespaços vetoriais",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define P(W) for a linear subspace W and relate dimensions",
-      "Express a projective subspace as common zeros of homogeneous linear forms",
-      "Compute the point count over F_q"
+      "Definir P(W) para um subespaço vetorial W e relacionar as dimensões",
+      "Expressar um subespaço projetivo como zeros comuns de formas lineares homogêneas",
+      "Calcular a contagem de pontos sobre F_q"
     ]
   },
   {
-    "label": "Dimension formula and incidence bound",
-    "section": "Theorem and proof",
+    "label": "Fórmula da dimensão e cota de incidência",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Apply the vector-space dimension formula to projective subspaces",
-      "Derive the incidence bound r+s-n",
-      "Distinguish when the bound guarantees a nonempty intersection"
+      "Aplicar a fórmula da dimensão de espaços vetoriais a subespaços projetivos",
+      "Deduzir a cota de incidência r+s-n",
+      "Distinguir quando a cota garante uma interseção não vazia"
     ]
   },
   {
-    "label": "Two-line intersection and skew lines in P^3",
-    "section": "Worked example and failure modes",
+    "label": "Interseção de duas retas e retas reversas em P^3",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Find the intersection of V(x_0) and V(x_1) in P^2",
-      "List rational points of a projective line over F_3",
-      "Show V(x_0,x_1) and V(x_2,x_3) are disjoint in P^3"
+      "Encontrar a interseção de V(x_0) e V(x_1) em P^2",
+      "Listar os pontos racionais de uma reta projetiva sobre F_3",
+      "Mostrar que V(x_0,x_1) e V(x_2,x_3) são disjuntos em P^3"
     ]
   }
 ]

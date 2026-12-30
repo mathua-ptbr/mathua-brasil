@@ -1,33 +1,33 @@
-# Raabe's test
+# Teste de Raabe
 
-Raabe's test measures how far the ratio of consecutive terms sits from 1. It is sharper than the ratio test when the ratio tends to 1, which is exactly the case the ratio test cannot decide.
+O teste de Raabe mede o quão distante a razão entre termos consecutivos está de 1. Ele é mais preciso que o teste da razão quando a razão tende a 1, que é exatamente o caso em que o teste da razão não consegue decidir.
 
-## The Raabe limit
+## O limite de Raabe
 
-For a series of positive terms define
+Para uma série de termos positivos, defina
 \[
 L=\lim_{n\to\infty} n\left(1-\frac{a_{n+1}}{a_n}\right).
 \]
-If \(L>1\) the series converges. If \(L<1\) it diverges. If \(L=1\) the test gives no information.
+Se \(L>1\) a série converge. Se \(L<1\) ela diverge. Se \(L=1\) o teste não fornece informação.
 
-The expression inside the limit compares the ratio with 1 at the scale \(1/n\). A ratio that behaves as \(1-c/n\) produces the limit \(c\). The sign convention matters: a positive limit above 1 means the terms shrink slightly faster than the harmonic terms.
+A expressão dentro do limite compara a razão com 1 na escala \(1/n\). Uma razão que se comporta como \(1-c/n\) produz o limite \(c\). A convenção de sinal importa: um limite positivo maior que 1 significa que os termos diminuem um pouco mais rápido que os termos harmônicos.
 
-## Power-law terms
+## Termos de lei de potência
 
-For \(a_n=1/n^p\),
+Para \(a_n=1/n^p\),
 \[
 \frac{a_{n+1}}{a_n}=\left(\frac{n}{n+1}\right)^p=\left(1+\frac1n\right)^{-p}.
 \]
-The binomial expansion gives \(1-p/n+O(1/n^2)\). Multiplying the difference from 1 by \(n\) leaves \(p\), so \(L=p\) and the test recovers the p-series rule.
+A expansão binomial fornece \(1-p/n+O(1/n^2)\). Multiplicar a diferença em relação a 1 por \(n\) deixa \(p\), então \(L=p\) e o teste recupera a regra da série-p.
 
-The same calculation works when the numerator is a constant multiple. A constant factor cancels in the ratio and does not change \(L\).
+O mesmo cálculo funciona quando o numerador é um múltiplo constante. Um fator constante se cancela na razão e não altera \(L\).
 
-## Shifted power terms
+## Termos de potência deslocados
 
-A shift in the denominator changes the limit by the size of the shift. For \(a_n=1/(n^p(n+1))\),
+Um deslocamento no denominador altera o limite pelo tamanho do deslocamento. Para \(a_n=1/(n^p(n+1))\),
 \[
 \frac{a_{n+1}}{a_n}=\left(1+\frac1n\right)^p\frac{n+1}{n+2}.
 \]
-The first factor contributes \(p/n\) to the expansion and the second contributes \(1/n\). Hence \(L=p+1\).
+O primeiro fator contribui com \(p/n\) para a expansão e o segundo contribui com \(1/n\). Portanto \(L=p+1\).
 
-For a numerator that grows like \((n+1)^q\), the numerator contributes \(q/n\) with the opposite sign, so \(L=p-q\). The test therefore reads the difference between the growth rates of the numerator and the denominator.
+Para um numerador que cresce como \((n+1)^q\), o numerador contribui com \(q/n\) com o sinal oposto, então \(L=p-q\). O teste, portanto, lê a diferença entre as taxas de crescimento do numerador e do denominador.

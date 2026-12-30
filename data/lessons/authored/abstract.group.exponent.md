@@ -1,21 +1,21 @@
-# The exponent of a group
+# O expoente de um grupo
 
-The exponent is the least positive integer killing every element. It is the least common multiple of the element orders.
+O expoente é o menor inteiro positivo que anula todo elemento. Ele é o mínimo múltiplo comum das ordens dos elementos.
 
-## Definition
+## Definição
 
-The exponent \(e\) satisfies \(g^e=1\) for every \(g\), and divides \(|G|\) by Lagrange's theorem.
+O expoente \(e\) satisfaz \(g^e=1\) para todo \(g\), e divide \(|G|\) pelo teorema de Lagrange.
 
-## Examples
+## Exemplos
 
-The cyclic group \(C_n\) has exponent \(n\), and \(S_n\) has exponent the least common multiple of \(1,\dots,n\).
+O grupo cíclico \(C_n\) tem expoente \(n\), e \(S_n\) tem expoente igual ao mínimo múltiplo comum de \(1,\dots,n\).
 
-## Dihedral case
+## Caso diedral
 
-\(D_n\) has exponent the least common multiple of 2 and \(n\).
+\(D_n\) tem expoente igual ao mínimo múltiplo comum de 2 e \(n\).
 
-To check your understanding, take the lcm, compute the cyclic case and combine rotations.
+Para verificar seu entendimento, calcule o MMC, resolva o caso cíclico e combine as rotações.
 
-The exponent is the universal order of the group.
+O expoente é a ordem universal do grupo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The growth",
-    "section": "The growth",
+    "label": "O crescimento",
+    "section": "O crescimento",
     "subgoals": [
-      "Invert epsilon",
-      "Add the logarithm",
-      "Scale the capacity"
+      "Inverter o épsilon",
+      "Adicionar o logaritmo",
+      "Escalar a capacidade"
     ]
   },
   {
-    "label": "Finite classes",
-    "section": "Finite classes",
+    "label": "Classes finitas",
+    "section": "Classes finitas",
     "subgoals": [
-      "Count the class",
-      "Take the logarithm",
-      "Compare with enumeration"
+      "Contar a classe",
+      "Tomar o logaritmo",
+      "Comparar com a enumeração"
     ]
   },
   {
-    "label": "Infinite classes",
-    "section": "Infinite classes",
+    "label": "Classes infinitas",
+    "section": "Classes infinitas",
     "subgoals": [
-      "Replace the count",
-      "Use VC dimension",
-      "Keep the shape"
+      "Substituir a contagem",
+      "Usar a dimensão VC",
+      "Manter a forma"
     ]
   }
 ]

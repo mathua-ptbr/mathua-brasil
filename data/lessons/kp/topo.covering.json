@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evenly covered neighborhoods",
-    "section": "Evenly Covered Neighborhoods",
+    "label": "Vizinhanças uniformemente cobertas",
+    "section": "Vizinhanças Uniformemente Cobertas",
     "subgoals": [
-      "State the sheet condition over a neighborhood U",
-      "Trace the sheets of the exponential covering over an arc",
-      "Count the sheets of z-map-z-squared over the circle"
+      "Enunciar a condição de folhas sobre uma vizinhança U",
+      "Traçar as folhas da cobertura exponencial sobre um arco",
+      "Contar as folhas da aplicação z em z ao quadrado sobre a circunferência"
     ]
   },
   {
-    "label": "Path lifting",
-    "section": "Path Lifting",
+    "label": "Levantamento de caminhos",
+    "section": "Levantamento de Caminhos",
     "subgoals": [
-      "Lift a path from a chosen starting sheet",
-      "Decide if a lifted loop closes via its homotopy class",
-      "Conclude pi_1 of the circle is Z from the winding lifts"
+      "Levantar um caminho a partir de uma folha inicial escolhida",
+      "Decidir se um laço levantado se fecha por meio de sua classe de homotopia",
+      "Concluir que pi_1 da circunferência é Z a partir dos levantamentos de número de enrolamento"
     ]
   },
   {
-    "label": "Deck transformations and classification",
-    "section": "Deck Transformations and Classification",
+    "label": "Transformações de recobrimento e classificação",
+    "section": "Transformações de Recobrimento e Classificação",
     "subgoals": [
-      "List the deck transformations of the exponential covering",
-      "Match a subgroup of pi_1 to its covering",
-      "Explain why every covering of S-squared is trivial"
+      "Listar as transformações de recobrimento da cobertura exponencial",
+      "Associar um subgrupo de pi_1 ao seu recobrimento",
+      "Explicar por que todo recobrimento de S ao quadrado é trivial"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Ext and Tor
+# Ext e Tor
 
-Ext and Tor are the two derived functors of Hom and tensor. On cyclic abelian groups they reduce to a gcd, which makes their size easy to compute.
+Ext e Tor são os dois funtores derivados de Hom e do produto tensorial. Em grupos abelianos cíclicos, eles se reduzem a um MDC, o que torna seu tamanho fácil de calcular.
 
 ## Ext
 
-Ext one measures extensions of one module by another. Over the integers, Ext one of Z over m and Z over n is cyclic of order the gcd of m and n. The size of the group is therefore a gcd.
+Ext um mede extensões de um módulo por outro. Sobre os inteiros, Ext um de Z sobre m e Z sobre n é cíclico de ordem igual ao MDC de m e n. O tamanho do grupo é, portanto, um MDC.
 
 ## Tor
 
-Tor one measures the failure of tensor product to be exact. Over the integers it agrees with Ext one on cyclic groups, so its size is the same gcd. The two functors are different in general but coincide in this example.
+Tor um mede a falha do produto tensorial em ser exato. Sobre os inteiros, ele coincide com Ext um em grupos cíclicos, de modo que seu tamanho é o mesmo MDC. Os dois funtores são diferentes em geral, mas coincidem neste exemplo.
 
-## Exact sequences
+## Sequências exatas
 
-A short exact sequence of vector spaces has dimensions that add. If the sequence runs from A through B to C, the dimension of B is the dimension of A plus the dimension of C. This is the rank-nullity theorem in sequence form.
+Uma sequência exata curta de espaços vetoriais tem dimensões que se somam. Se a sequência vai de A por B até C, a dimensão de B é a dimensão de A mais a dimensão de C. Este é o teorema do posto e da nulidade na forma de sequência.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto.
 
-A complete answer names the relation, substitutes the quantities in the question and states the result in the language of the concept. Where a second computation is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui as quantidades da questão e enuncia o resultado na linguagem do conceito. Quando um segundo cálculo estiver disponível, compare os dois resultados antes de prosseguir.

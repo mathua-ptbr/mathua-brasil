@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prefix-free and uniquely decodable codes",
-    "section": "Prefix-free and uniquely decodable codes",
+    "label": "Códigos de prefixo e unicamente decodificáveis",
+    "section": "Códigos livres de prefixo e unicamente decodificáveis",
     "subgoals": [
-      "State the definition and hypotheses for Prefix-free and uniquely decodable codes",
-      "Work through the derivation or bound in Prefix-free and uniquely decodable codes",
-      "Apply Prefix-free and uniquely decodable codes to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Códigos de prefixo e unicamente decodificáveis",
+      "Desenvolver a dedução ou o limite em Códigos de prefixo e unicamente decodificáveis",
+      "Aplicar Códigos de prefixo e unicamente decodificáveis a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Tree representation and Kraft inequality",
-    "section": "Tree representation and Kraft inequality",
+    "label": "Representação em árvore e desigualdade de Kraft",
+    "section": "Representação em árvore e desigualdade de Kraft",
     "subgoals": [
-      "State the definition and hypotheses for Tree representation and Kraft inequality",
-      "Work through the derivation or bound in Tree representation and Kraft inequality",
-      "Apply Tree representation and Kraft inequality to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Representação em árvore e desigualdade de Kraft",
+      "Desenvolver a dedução ou o limite em Representação em árvore e desigualdade de Kraft",
+      "Aplicar Representação em árvore e desigualdade de Kraft a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Decoding and extension counts",
-    "section": "Decoding and extension counts",
+    "label": "Decodificação e contagens de extensão",
+    "section": "Decodificação e contagem de extensões",
     "subgoals": [
-      "State the definition and hypotheses for Decoding and extension counts",
-      "Work through the derivation or bound in Decoding and extension counts",
-      "Apply Decoding and extension counts to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Decodificação e contagens de extensão",
+      "Desenvolver a dedução ou o limite em Decodificação e contagens de extensão",
+      "Aplicar Decodificação e contagens de extensão a um exemplo finito concreto"
     ]
   }
 ]

@@ -1,47 +1,47 @@
-# G/G/1 Kingman approximation and heavy traffic
+# Aproximação de Kingman para G/G/1 e tráfego intenso
 
-General $G/G/1$ queues with arbitrary arrival and service distributions rarely have closed-form exact performance formulas. Kingman's approximation estimates mean waiting time from arrival rate, service rate and squared coefficients of variation of interarrival and service times. It matches exact $M/M/1$ values and captures the heavy-traffic blowup as utilization approaches one, making it a standard rapid capacity-planning tool.
+Filas $G/G/1$ gerais com distribuições de chegada e de serviço arbitrárias raramente têm fórmulas exatas de desempenho em forma fechada. A aproximação de Kingman estima o tempo médio de espera a partir da taxa de chegada, da taxa de serviço e dos coeficientes de variação ao quadrado dos tempos entre chegadas e dos tempos de serviço. Ela coincide com os valores exatos de $M/M/1$ e captura a explosão em tráfego intenso quando a utilização se aproxima de um, o que a torna uma ferramenta padrão de planejamento rápido de capacidade.
 
-## Definition and notation
+## Definição e notação
 
-For a single-server queue with general stationary interarrival times and service times, let $\lambda$ be arrival rate, $\mu$ service rate, $\rho = \lambda/\mu$ traffic intensity, $c_a^2 = \operatorname{Var}(A)/\mathbb{E}[A]^2$ squared coefficient of variation of interarrival times and $c_s^2 = \operatorname{Var}(S)/\mathbb{E}[S]^2$ squared coefficient of variation of service times. Kingman's approximation for mean waiting time in queue is
+Para uma fila de servidor único com tempos entre chegadas e tempos de serviço estacionários gerais, sejam $\lambda$ a taxa de chegada, $\mu$ a taxa de serviço, $\rho = \lambda/\mu$ a intensidade de tráfego, $c_a^2 = \operatorname{Var}(A)/\mathbb{E}[A]^2$ o coeficiente de variação ao quadrado dos tempos entre chegadas e $c_s^2 = \operatorname{Var}(S)/\mathbb{E}[S]^2$ o coeficiente de variação ao quadrado dos tempos de serviço. A aproximação de Kingman para o tempo médio de espera na fila é
 $$W_q \approx \frac{\rho}{1-\rho} \cdot \frac{c_a^2 + c_s^2}{2} \cdot \frac{1}{\mu}.$$
-Equivalently, in terms of mean service time $s = 1/\mu$, $W_q \approx \frac{\rho}{1-\rho} \frac{c_a^2+c_s^2}{2} s$. Mean queue length follows from Little's law:
+Equivalentemente, em termos do tempo médio de serviço $s = 1/\mu$, $W_q \approx \frac{\rho}{1-\rho} \frac{c_a^2+c_s^2}{2} s$. O comprimento médio da fila decorre da lei de Little:
 $$L_q = \lambda W_q \approx \frac{\rho}{1-\rho} \cdot \frac{c_a^2 + c_s^2}{2} \cdot \frac{\lambda}{\mu} = \rho^2 \frac{c_a^2+c_s^2}{2(1-\rho)}.$$
-For exponential arrivals and service, $c_a^2 = c_s^2 = 1$, so the formula reduces to $W_q = \rho/(\mu(1-\rho)) = \rho/(\mu-\lambda)$, the exact $M/M/1$ waiting time. In heavy traffic with $\rho = 0.9$, the prefactor $\rho/(1-\rho)$ equals 9.
+Para chegadas e serviços exponenciais, $c_a^2 = c_s^2 = 1$, de modo que a fórmula se reduz a $W_q = \rho/(\mu(1-\rho)) = \rho/(\mu-\lambda)$, o tempo de espera exato de $M/M/1$. Em tráfego intenso com $\rho = 0,9$, o prefator $\rho/(1-\rho)$ é igual a 9.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-Kingman's formula assumes a stationary single-server queue with finite arrival and service variance, stability $\rho < 1$, independent interarrival times and independent service times and general dependence between arrival and service processes only through rate. It is an approximation, not an exact identity, unless arrival process is Poisson and service is exponential. It becomes asymptotically exact in heavy traffic under broad conditions (the heavy-traffic diffusion limit) and is accurate for moderate utilization when variance terms are measured well.
+A fórmula de Kingman pressupõe uma fila estacionária de servidor único com variância finita de chegada e de serviço, estabilidade $\rho < 1$, tempos entre chegadas independentes e tempos de serviço independentes, e dependência geral entre os processos de chegada e de serviço apenas por meio da taxa. Trata-se de uma aproximação, não de uma identidade exata, a menos que o processo de chegada seja de Poisson e o serviço seja exponencial. Ela se torna assintoticamente exata em tráfego intenso sob condições amplas (o limite de difusão de tráfego intenso) e é precisa para utilização moderada quando os termos de variância são bem medidos.
 
-The decomposition comes from the Pollaczek-Khinchine mean-value structure with two variability sources. In an $M/G/1$ queue, the waiting time formula is $\lambda \mathbb{E}[S^2]/[2(1-\rho)] = [\rho/(1-\rho)][(1+c_s^2)/2](1/\mu)$ because $c_a^2 = 1$ for Poisson arrivals. Kingman symmetrizes variability by replacing $(1+c_s^2)/2$ with $(c_a^2+c_s^2)/2$ so that arrival variability and service variability contribute equally. For $M/M/1$, both $c_a^2$ and $c_s^2$ equal one and the formula is exact. When arrivals are deterministic, $c_a^2 = 0$ and the approximation predicts lower waiting than Poisson arrivals, reflecting smoother input. When service is deterministic, $c_s^2 = 0$ reduces waiting relative to exponential service with the same mean.
+A decomposição vem da estrutura de valor médio de Pollaczek-Khinchine com duas fontes de variabilidade. Em uma fila $M/G/1$, a fórmula do tempo de espera é $\lambda \mathbb{E}[S^2]/[2(1-\rho)] = [\rho/(1-\rho)][(1+c_s^2)/2](1/\mu)$ porque $c_a^2 = 1$ para chegadas de Poisson. Kingman simetriza a variabilidade substituindo $(1+c_s^2)/2$ por $(c_a^2+c_s^2)/2$, de modo que a variabilidade das chegadas e a variabilidade do serviço contribuam igualmente. Para $M/M/1$, tanto $c_a^2$ quanto $c_s^2$ são iguais a um e a fórmula é exata. Quando as chegadas são determinísticas, $c_a^2 = 0$ e a aproximação prevê espera menor do que para chegadas de Poisson, refletindo uma entrada mais suave. Quando o serviço é determinístico, $c_s^2 = 0$ reduz a espera em relação ao serviço exponencial com a mesma média.
 
-In heavy traffic, $\rho \to 1$ and the prefactor $1/(1-\rho)$ dominates. The waiting time scales like $\rho/(1-\rho)$ times average residual variability. At $\rho = 0.9$, a queue is highly sensitive to utilization: a small increase in arrival rate or service time causes large waiting-time increase. This behavior motivates capacity buffers and variability reduction in service systems.
+Em tráfego intenso, $\rho \to 1$ e o prefator $1/(1-\rho)$ domina. O tempo de espera escala como $\rho/(1-\rho)$ vezes a variabilidade residual média. Em $\rho = 0,9$, uma fila é altamente sensível à utilização: um pequeno aumento na taxa de chegada ou no tempo de serviço provoca um grande aumento no tempo de espera. Esse comportamento motiva margens de capacidade e redução de variabilidade em sistemas de serviço.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-Estimate arrival rate $\lambda$, service rate $\mu$ and squared coefficients of variation $c_a^2$ and $c_s^2$ from data. Check $\rho = \lambda/\mu < 1$, compute average variability $(c_a^2+c_s^2)/2$, evaluate $W_q$ in the time unit of $1/\mu$ and convert minutes or hours as needed. For queue length use Little's law $L_q = \lambda W_q$, ensuring arrival rate uses the same time unit as $W_q$.
+Estime a taxa de chegada $\lambda$, a taxa de serviço $\mu$ e os coeficientes de variação ao quadrado $c_a^2$ e $c_s^2$ a partir dos dados. Verifique $\rho = \lambda/\mu < 1$, calcule a variabilidade média $(c_a^2+c_s^2)/2$, avalie $W_q$ na unidade de tempo de $1/\mu$ e converta para minutos ou horas conforme necessário. Para o comprimento da fila, use a lei de Little $L_q = \lambda W_q$, garantindo que a taxa de chegada use a mesma unidade de tempo que $W_q$.
 
-Worked example. A $G/G/1$ queue has arrival rate $\lambda = 16$ and service rate $\mu = 20$ customers per hour, arrival squared coefficient of variation $c_a^2 = 1$ and service squared coefficient of variation $c_s^2 = 2$. Utilization is $\rho = 16/20 = 0.8$. Kingman's approximation gives
-$$W_q \approx \frac{0.8}{1-0.8} \cdot \frac{1+2}{2} \cdot \frac{1}{20} \text{ hours} = 4 \times 1.5 \times \frac{1}{20} = 0.3 \text{ hours} = 18.00 \text{ minutes}.$$
-Mean queue length follows from Little's law: $L_q = \lambda W_q$ with $\lambda$ per hour and $W_q = 0.3$ hours gives $L_q = 16 \times 0.3 = 4.80$ customers.
+Exemplo resolvido. Uma fila $G/G/1$ tem taxa de chegada $\lambda = 16$ e taxa de serviço $\mu = 20$ clientes por hora, coeficiente de variação ao quadrado das chegadas $c_a^2 = 1$ e coeficiente de variação ao quadrado do serviço $c_s^2 = 2$. A utilização é $\rho = 16/20 = 0,8$. A aproximação de Kingman dá
+$$W_q \approx \frac{0,8}{1-0,8} \cdot \frac{1+2}{2} \cdot \frac{1}{20} \text{ horas} = 4 \times 1,5 \times \frac{1}{20} = 0,3 \text{ horas} = 18,00 \text{ minutos}.$$
+O comprimento médio da fila decorre da lei de Little: $L_q = \lambda W_q$ com $\lambda$ por hora e $W_q = 0,3$ horas dá $L_q = 16 \times 0,3 = 4,80$ clientes.
 
-For a heavy-traffic instance at utilization $\rho = 0.9$ with mean service time $s = 5$ minutes, $c_a^2 = 1$ and $c_s^2 = 3$, average variability is $(1+3)/2 = 2$. Then
-$$W_q \approx 9 \times 2 \times 5 = 90.00 \text{ minutes}.$$
-The factor $9 = \rho/(1-\rho)$ shows why a queue near saturation builds dramatic waiting times.
+Para um caso de tráfego intenso com utilização $\rho = 0,9$, tempo médio de serviço $s = 5$ minutos, $c_a^2 = 1$ e $c_s^2 = 3$, a variabilidade média é $(1+3)/2 = 2$. Então
+$$W_q \approx 9 \times 2 \times 5 = 90,00 \text{ minutos}.$$
+O fator $9 = \rho/(1-\rho)$ mostra por que uma fila próxima da saturação acumula tempos de espera dramáticos.
 
-## Counterexample
+## Contraexemplo
 
-Kingman's approximation can be inaccurate when arrival or service processes have strong autocorrelation or long-range dependence. A service process with bursty batches has correlated service times, so the variance of a sum over many customers grows faster than linearly in the number of customers. The approximation uses only marginal variance and misses this correlation, often underestimating queueing delay substantially. Similarly, a single deterministic arrival stream with periodic peaks may have low marginal variance but produce synchronized bursts that increase waiting relative to the formula.
+A aproximação de Kingman pode ser imprecisa quando os processos de chegada ou de serviço têm forte autocorrelação ou dependência de longo alcance. Um processo de serviço com lotes intermitentes tem tempos de serviço correlacionados, de modo que a variância de uma soma ao longo de muitos clientes cresce mais rápido que linearmente no número de clientes. A aproximação usa apenas a variância marginal e ignora essa correlação, muitas vezes subestimando substancialmente o atraso na fila. De modo semelhante, um único fluxo de chegadas determinístico com picos periódicos pode ter variância marginal baixa, mas produzir rajadas sincronizadas que aumentam a espera em relação à fórmula.
 
-The formula also fails when $\rho \ge 1$. At $\rho = 1.2$, the prefactor $\rho/(1-\rho) = -6$ produces negative waiting time, which is impossible. The queue is unstable and long-run mean waiting time is infinite. Heavy-traffic $1/(1-\rho)$ scaling applies only in the stable region $\rho < 1$.
+A fórmula também falha quando $\rho \ge 1$. Em $\rho = 1,2$, o prefator $\rho/(1-\rho) = -6$ produz tempo de espera negativo, o que é impossível. A fila é instável e o tempo médio de espera de longo prazo é infinito. A escala de tráfego intenso $1/(1-\rho)$ aplica-se apenas na região estável $\rho < 1$.
 
-## Common mistakes
+## Erros comuns
 
-Students often plug in standard deviations $c_a, c_s$ instead of squared coefficients of variation $c_a^2, c_s^2$, making the variability term too small or mixing units. The formula uses squared coefficients because variability in the Pollaczek-Khinchine second moment is measured by variance.
+Os estudantes frequentemente substituem os desvios padrão $c_a, c_s$ em vez dos coeficientes de variação ao quadrado $c_a^2, c_s^2$, tornando o termo de variabilidade pequeno demais ou misturando unidades. A fórmula usa coeficientes ao quadrado porque a variabilidade no segundo momento de Pollaczek-Khinchine é medida pela variância.
 
-Another mistake uses $\rho/(1-\rho)$ with traffic intensity expressed in percent or uses total service capacity instead of single-server $1/\mu$. Finally, treating Kingman's estimate as exact for any $G/G/1$ queue ignores its approximation status; for high accuracy with correlated or nonstationary input, discrete-event simulation or queueing approximations tailored to those processes are needed.
+Outro erro é usar $\rho/(1-\rho)$ com a intensidade de tráfego expressa em porcentagem ou usar a capacidade total de serviço em vez do $1/\mu$ de servidor único. Por fim, tratar a estimativa de Kingman como exata para qualquer fila $G/G/1$ ignora seu caráter aproximado; para alta precisão com entrada correlacionada ou não estacionária, são necessárias simulação de eventos discretos ou aproximações de filas adaptadas a esses processos.
 
-## Related concepts
+## Conceitos relacionados
 
-Kingman's approximation generalizes Pollaczek-Khinchine and $M/M/1$ waiting times to general arrival and service variability. It is used in capacity planning, service-system design and as a first check for queueing network or simulation models and its heavy-traffic scaling connects to diffusion approximations of queues.
+A aproximação de Kingman generaliza os tempos de espera de Pollaczek-Khinchine e de $M/M/1$ para variabilidade geral de chegada e de serviço. Ela é usada em planejamento de capacidade, projeto de sistemas de serviço e como primeira verificação para modelos de redes de filas ou de simulação, e sua escala de tráfego intenso se conecta a aproximações de difusão de filas.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Attack thresholds in coordination games",
-    "section": "Attack thresholds in coordination games",
+    "label": "Limiares de ataque em jogos de coordenação",
+    "section": "Limiares de ataque em jogos de coordenação",
     "subgoals": [
-      "Determine the complete-information threshold for attacking",
-      "Compare attack payoff with outside option across states",
-      "Translate strict inequality into the smallest integer state"
+      "Determinar o limiar de informação completa para atacar",
+      "Comparar o pagamento do ataque com a opção externa entre estados",
+      "Traduzir a desigualdade estrita no menor estado inteiro"
     ]
   },
   {
-    "label": "Posterior beliefs about fundamentals",
-    "section": "Posterior beliefs about fundamentals",
+    "label": "Crenças a posteriori sobre os fundamentos",
+    "section": "Crenças a posteriori sobre os fundamentos",
     "subgoals": [
-      "Compute the mean of a uniform posterior over fundamentals",
-      "Use posterior expectations to evaluate attack payoffs",
-      "Explain how private signals update beliefs about the state"
+      "Calcular a média de uma distribuição a posteriori uniforme sobre os fundamentos",
+      "Usar as esperanças a posteriori para avaliar os pagamentos do ataque",
+      "Explicar como os sinais privados atualizam as crenças sobre o estado"
     ]
   },
   {
-    "label": "Weighted signal and prior means",
-    "section": "Weighted signal and prior means",
+    "label": "Sinal ponderado e médias a priori",
+    "section": "Sinais ponderados e médias a priori",
     "subgoals": [
-      "Compute a posterior mean from signal and prior weights",
-      "Interpret signal precision as the weight on private information",
-      "Connect posterior means to equilibrium cutoff signals"
+      "Calcular uma média a posteriori a partir do sinal e dos pesos a priori",
+      "Interpretar a precisão do sinal como o peso sobre a informação privada",
+      "Conectar as médias a posteriori aos sinais de corte de equilíbrio"
     ]
   }
 ]

@@ -1,45 +1,45 @@
-# Induced sorting and linear-time suffix arrays
+# Ordenação induzida e vetores de sufixos em tempo linear
 
-Classifying suffixes into S-type and L-type and inducing full order from sorted LMS substrings constructs suffix arrays in O(n) worst-case time. This lesson develops Induced sorting and linear-time suffix arrays by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Classificar sufixos em tipo S e tipo L e induzir a ordem completa a partir das subcadeias LMS ordenadas constrói vetores de sufixos em tempo O(n) no pior caso. Esta aula desenvolve a ordenação induzida e os vetores de sufixos em tempo linear fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Induced sorting and linear-time suffix arrays: definitions and notation
+## Ordenação induzida e vetores de sufixos em tempo linear: definições e notação
 
-Classifying suffixes into S-type and L-type and inducing full order from sorted LMS substrings constructs suffix arrays in O(n) worst-case time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Classificar sufixos em tipo S e tipo L e induzir a ordem completa a partir das subcadeias LMS ordenadas constrói vetores de sufixos em tempo O(n) no pior caso. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Induced sorting and linear-time suffix arrays: core result
+## Ordenação induzida e vetores de sufixos em tempo linear: resultado central
 
-The central claim for Induced sorting and linear-time suffix arrays is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Classifying suffixes into S-type and L-type and inducing full order from sorted LMS substrings constructs suffix arrays in O(n) worst-case time. The derivation below records the structural reason this works.
+A afirmação central para a ordenação induzida e os vetores de sufixos em tempo linear é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Classificar sufixos em tipo S e tipo L e induzir a ordem completa a partir das subcadeias LMS ordenadas constrói vetores de sufixos em tempo O(n) no pior caso. A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Induced sorting and linear-time suffix arrays: worked patterns
+## Ordenação induzida e vetores de sufixos em tempo linear: padrões resolvidos
 
-Practice for Induced sorting and linear-time suffix arrays varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de ordenação induzida e vetores de sufixos em tempo linear varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Induced sorting and linear-time suffix arrays: Classifying suffixes into S-type and L-type and inducing full order from sorted LMS substrings constructs suffix arrays in O(n) worst-case time.
+Ordenação induzida e vetores de sufixos em tempo linear: classificar sufixos em tipo S e tipo L e induzir a ordem completa a partir das subcadeias LMS ordenadas constrói vetores de sufixos em tempo O(n) no pior caso.
 
-## Theorem
+## Teorema
 
-Under the definitions of Induced sorting and linear-time suffix arrays, every finite instance satisfies the characterization summarized here: Classifying suffixes into S-type and L-type and inducing full order from sorted LMS substrings constructs suffix arrays in O(n) worst-case time.
+Sob as definições de ordenação induzida e vetores de sufixos em tempo linear, toda instância finita satisfaz a caracterização aqui resumida: classificar sufixos em tipo S e tipo L e induzir a ordem completa a partir das subcadeias LMS ordenadas constrói vetores de sufixos em tempo O(n) no pior caso.
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A quantitative rule for Induced sorting and linear-time suffix arrays has value 7 times a parameter plus 10. What is the value when the parameter equals 13?
+Uma regra quantitativa para a ordenação induzida e vetores de sufixos em tempo linear tem valor 7 vezes um parâmetro mais 10. Qual é o valor quando o parâmetro é igual a 13?
 
-The answer is **101**. Substitute the parameter value 13: 7 times 13 plus 10 = 101.
+A resposta é **101**. Substitua o valor do parâmetro 13: 7 vezes 13 mais 10 = 101.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Induced sorting and linear-time suffix arrays drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais da ordenação induzida e vetores de sufixos em tempo linear remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Induced sorting and linear-time suffix arrays is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em ordenação induzida e vetores de sufixos em tempo linear é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Suffix arrays and prefix-doubling construction.
+Esta aula se baseia em Vetores de sufixos e construção por duplicação de prefixos.

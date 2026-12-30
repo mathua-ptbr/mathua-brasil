@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compare the two bounds",
-    "section": "Comparing bounds",
+    "label": "Comparar os dois limitantes",
+    "section": "Comparando cotas",
     "subgoals": [
-      "evaluate the primal point",
-      "evaluate the dual function",
-      "subtract to form the gap"
+      "calcular o valor no ponto primal",
+      "calcular a função dual",
+      "subtrair para formar a brecha"
     ]
   },
   {
-    "label": "Check dual feasibility",
-    "section": "Testing a dual-feasible pair",
+    "label": "Verificar a viabilidade dual",
+    "section": "Testando um par viável do dual",
     "subgoals": [
-      "match multiplier signs",
-      "compute the dual value",
-      "reject a negative gap as an error"
+      "conferir os sinais dos multiplicadores",
+      "calcular o valor dual",
+      "rejeitar uma brecha negativa como erro"
     ]
   },
   {
-    "label": "Interpret the gap",
-    "section": "Reading the sign of the gap",
+    "label": "Interpretar a brecha",
+    "section": "Lendo o sinal da lacuna",
     "subgoals": [
-      "use it as a stopping rule",
-      "certify optimality at zero",
-      "bound the distance to optimality"
+      "usá-la como critério de parada",
+      "certificar a otimalidade quando for zero",
+      "limitar a distância até a otimalidade"
     ]
   }
 ]

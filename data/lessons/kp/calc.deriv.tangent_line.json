@@ -1,16 +1,16 @@
 [
   {
-    "label": "Tangent line equation",
-    "section": "Equation of the tangent line",
+    "label": "Equação da reta tangente",
+    "section": "Equação da reta tangente",
     "subgoals": [
-      "Evaluate slope f'(a) at the point",
-      "Use point-slope form y-f(a) = f'(a)(x-a)",
-      "Check x^2 at x = 1 gives y = 2x-1"
+      "Calcular o coeficiente angular f'(a) no ponto",
+      "Usar a forma ponto-inclinação y-f(a) = f'(a)(x-a)",
+      "Verificar que x^2 em x = 1 dá y = 2x-1"
     ],
     "visual": {
       "type": "calc.tangent",
-      "title": "Tangent and secant at x",
-      "caption": "Drag x or change h: the teal secant approaches the blue tangent, and the gap between their slopes shrinks toward zero.",
+      "title": "Reta tangente e secante em x",
+      "caption": "Arraste x ou altere h: a secante em verde-azulado se aproxima da tangente em azul, e a diferença entre seus coeficientes angulares tende a zero.",
       "params": {
         "coeffs": [
           0,
@@ -25,33 +25,33 @@
         ]
       },
       "predict": {
-        "question": "As h shrinks toward zero, what happens to the secant slope?",
+        "question": "À medida que h tende a zero, o que acontece com o coeficiente angular da secante?",
         "options": [
-          "It approaches zero",
-          "It approaches f'(x)",
-          "It stays the same"
+          "Tende a zero",
+          "Tende a f'(x)",
+          "Permanece o mesmo"
         ],
         "answer": 1,
-        "explain": "The secant is the average rate over h; as h goes to zero the average becomes the instantaneous rate, which is the derivative."
+        "explain": "A secante é a taxa média ao longo de h; quando h tende a zero, a taxa média se torna a taxa instantânea, que é a derivada."
       }
     }
   },
   {
-    "label": "Worked tangent examples",
-    "section": "Example 2",
+    "label": "Exemplos resolvidos de reta tangente",
+    "section": "Exemplo 2",
     "subgoals": [
-      "Differentiate x^3 to 3x^2 for the slope",
-      "Simplify to slope-intercept form",
-      "Confirm x^3 at x = 2 gives y = 12x-16"
+      "Derivar x^3 para obter 3x^2 como coeficiente angular",
+      "Simplificar para a forma reduzida",
+      "Confirmar que x^3 em x = 2 dá y = 12x-16"
     ]
   },
   {
-    "label": "Slope from derivative rules",
-    "section": "Operations with derivatives",
+    "label": "Coeficiente angular a partir das regras de derivação",
+    "section": "Operações com derivadas",
     "subgoals": [
-      "Pick the right rule for the slope",
-      "Evaluate trig and exponential slopes",
-      "Check sin at 0 and e^x at 0"
+      "Escolher a regra correta para o coeficiente angular",
+      "Calcular coeficientes angulares de funções trigonométricas e exponenciais",
+      "Verificar sen em 0 e e^x em 0"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Hyperbolic groups
+# Grupos hiperbólicos
 
-A hyperbolic group has a Cayley graph in which every geodesic triangle is thin. Trees are the extreme case, with thinness constant zero.
+Um grupo hiperbólico tem um grafo de Cayley no qual todo triângulo geodésico é fino. As árvores são o caso extremo, com constante de finura zero.
 
-## Trees
+## Árvores
 
-Every geodesic triangle in a tree is a tripod. Each side lies in the union of the other two, so the thinness constant \(\delta\) is zero.
+Todo triângulo geodésico em uma árvore é um tripé. Cada lado está contido na união dos outros dois, de modo que a constante de finura \(\delta\) é zero.
 
-## Hyperbolic space
+## Espaço hiperbólico
 
-Real hyperbolic \(n\)-space has boundary a sphere of dimension \(n - 1\). The visual boundary is one dimension lower than the space.
+O espaço hiperbólico real \(n\)-dimensional tem como fronteira uma esfera de dimensão \(n - 1\). A fronteira visual tem uma dimensão a menos que o espaço.
 
-## Growth
+## Crescimento
 
-Non-elementary hyperbolic groups have exponential growth. The growth rate is a quasi-isometry invariant of the group.
+Grupos hiperbólicos não elementares têm crescimento exponencial. A taxa de crescimento é um invariante de quase-isometria do grupo.
 
-To check your understanding, read the thinness constant, subtract one from the dimension and recognise exponential growth.
+Para verificar sua compreensão, leia a constante de finura, subtraia um da dimensão e reconheça o crescimento exponencial.
 
-Thin triangles are the negative-curvature condition for groups.
+Triângulos finos são a condição de curvatura negativa para grupos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

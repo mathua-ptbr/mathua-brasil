@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adiabatic pressure-volume and temperature-volume scaling",
-    "section": "Adiabatic pressure-volume and temperature-volume scaling",
+    "label": "Escalas adiabáticas de pressão-volume e temperatura-volume",
+    "section": "Escalas adiabáticas de pressão-volume e temperatura-volume",
     "subgoals": [
-      "Apply PV^gamma = const to compute final pressure or volume after reversible adiabatic change",
-      "Use TV^(gamma-1) = const and T^gamma P^(1-gamma) = const to find adiabatic temperature shifts",
-      "Compare the steeper slope of an adiabat against an isotherm at the same P-V point"
+      "Aplicar PV^gamma = const para calcular a pressão ou o volume final após uma transformação adiabática reversível",
+      "Usar TV^(gamma-1) = const e T^gamma P^(1-gamma) = const para encontrar variações adiabáticas de temperatura",
+      "Comparar a inclinação mais acentuada de uma adiabática com a de uma isoterma no mesmo ponto do diagrama P-V"
     ]
   },
   {
-    "label": "Reversible adiabatic work and internal energy change",
-    "section": "Reversible adiabatic work and internal energy change",
+    "label": "Trabalho adiabático reversível e variação da energia interna",
+    "section": "Trabalho adiabático reversível e variação da energia interna",
     "subgoals": [
-      "Compute adiabatic work W = -Delta U = n C_V (T_1 - T_2)",
-      "Express adiabatic work in mechanical variables as W = (P_1 V_1 - P_2 V_2)/(gamma - 1)",
-      "Explain why adiabatic expansion cools a gas while adiabatic compression heats it"
+      "Calcular o trabalho adiabático W = -Delta U = n C_V (T_1 - T_2)",
+      "Expressar o trabalho adiabático em variáveis mecânicas como W = (P_1 V_1 - P_2 V_2)/(gamma - 1)",
+      "Explicar por que a expansão adiabática resfria um gás enquanto a compressão adiabática o aquece"
     ]
   },
   {
-    "label": "Polytropic molar heat capacity",
-    "section": "Polytropic molar heat capacity",
+    "label": "Capacidade térmica molar politrópica",
+    "section": "Capacidade térmica molar politrópica",
     "subgoals": [
-      "Evaluate the polytropic molar heat capacity C_n = C_V + R/(1 - n) for P V^n = const",
-      "Recover isobaric (n=0), isothermal (n=1), adiabatic (n=gamma) and isochoric (n->inf) limits",
-      "Calculate work W = (P_1 V_1 - P_2 V_2)/(n - 1) for a general polytropic process with n != 1"
+      "Calcular a capacidade térmica molar politrópica C_n = C_V + R/(1 - n) para P V^n = const",
+      "Recuperar os limites isobárico (n=0), isotérmico (n=1), adiabático (n=gamma) e isocórico (n->inf)",
+      "Calcular o trabalho W = (P_1 V_1 - P_2 V_2)/(n - 1) para uma transformação politrópica geral com n != 1"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The index",
-    "section": "The index",
+    "label": "O índice",
+    "section": "O índice",
     "subgoals": [
-      "Count negative eigenvalues",
-      "Check a maximum in two dimensions",
-      "Check a minimum"
+      "Contar autovalores negativos",
+      "Verificar um máximo em duas dimensões",
+      "Verificar um mínimo"
     ]
   },
   {
-    "label": "Height on the sphere",
-    "section": "Height on the sphere",
+    "label": "Altura na esfera",
+    "section": "Altura na esfera",
     "subgoals": [
-      "Count the critical points",
-      "Identify the two indices",
-      "Decide whether the function is Morse"
+      "Contar os pontos críticos",
+      "Identificar os dois índices",
+      "Decidir se a função é de Morse"
     ]
   },
   {
-    "label": "Morse data",
-    "section": "Morse data",
+    "label": "Dados de Morse",
+    "section": "Dados de Morse",
     "subgoals": [
-      "Read the index counts",
-      "Check the circle",
-      "Check the two-sphere"
+      "Ler as contagens de índices",
+      "Verificar a circunferência",
+      "Verificar a esfera bidimensional"
     ]
   }
 ]

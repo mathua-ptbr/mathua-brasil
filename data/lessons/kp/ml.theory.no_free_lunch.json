@@ -1,29 +1,29 @@
 [
   {
-    "label": "The averaging",
-    "section": "The averaging",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Average over functions",
-      "Compare algorithms",
-      "Read the expectation"
+      "Fazer a média sobre funções",
+      "Comparar algoritmos",
+      "Ler a esperança"
     ]
   },
   {
-    "label": "The count",
-    "section": "The count",
+    "label": "A contagem",
+    "section": "A contagem",
     "subgoals": [
-      "Count the objectives",
-      "Use the symmetry",
-      "State the consequence"
+      "Contar os objetivos",
+      "Usar a simetria",
+      "Enunciar a consequência"
     ]
   },
   {
-    "label": "The escape",
-    "section": "The escape",
+    "label": "A saída",
+    "section": "A saída",
     "subgoals": [
-      "Name the prior",
-      "Restrict the class",
-      "Justify the bias"
+      "Nomear a priori",
+      "Restringir a classe",
+      "Justificar o viés"
     ]
   }
 ]

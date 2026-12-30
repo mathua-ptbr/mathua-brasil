@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hilbert-Schmidt norm and trace",
-    "section": "Hilbert-Schmidt norm and trace",
+    "label": "Norma e traço de Hilbert-Schmidt",
+    "section": "Norma de Hilbert-Schmidt e traço",
     "subgoals": [
-      "Define the Hilbert-Schmidt norm using an orthonormal basis",
-      "Prove basis independence by summing matrix entries",
-      "Identify the squared Hilbert-Schmidt norm with tr(T*T)"
+      "Definir a norma de Hilbert-Schmidt usando uma base ortonormal",
+      "Provar a independência da base somando as entradas da matriz",
+      "Identificar o quadrado da norma de Hilbert-Schmidt com tr(T*T)"
     ]
   },
   {
-    "label": "Ideal property and operator norm bound",
-    "section": "Ideal property and operator norm bound",
+    "label": "Propriedade de ideal e cota pela norma de operador",
+    "section": "Propriedade de ideal e cota pela norma de operador",
     "subgoals": [
-      "Prove ||T|| <= ||T||_HS",
-      "Show ||ST||_HS <= ||S|| ||T||_HS",
-      "Evaluate an ideal bound from explicit norms"
+      "Provar ||T|| <= ||T||_HS",
+      "Mostrar ||ST||_HS <= ||S|| ||T||_HS",
+      "Calcular uma cota de ideal a partir de normas explícitas"
     ]
   },
   {
-    "label": "Diagonal examples and compactness",
-    "section": "Diagonal examples and compactness",
+    "label": "Exemplos diagonais e compacidade",
+    "section": "Exemplos diagonais e compacidade",
     "subgoals": [
-      "Characterize Hilbert-Schmidt diagonal operators",
-      "Compute squared Hilbert-Schmidt norms of matrices",
-      "Give a compact operator that is not Hilbert-Schmidt"
+      "Caracterizar operadores diagonais de Hilbert-Schmidt",
+      "Calcular os quadrados das normas de Hilbert-Schmidt de matrizes",
+      "Dar um operador compacto que não é de Hilbert-Schmidt"
     ]
   }
 ]

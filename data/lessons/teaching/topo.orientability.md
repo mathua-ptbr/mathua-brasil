@@ -1,33 +1,33 @@
-# Orientability of Manifolds
+# Orientabilidade de Variedades
 
-**Orientable manifold:** A manifold with a consistent choice of local orientation, equivalently an atlas whose transition maps all have positive Jacobian. $S^2$, $T^2$, and $\mathbb{R}^n$ are orientable; the Mobius band and Klein bottle are not.
+**Variedade orientável:** Uma variedade com uma escolha consistente de orientação local, equivalentemente um atlas cujas aplicações de transição têm todas jacobiano positivo. $S^2$, $T^2$ e $\mathbb{R}^n$ são orientáveis; a faixa de Möbius e a garrafa de Klein não são.
 
-## Worked: the sphere is orientable
+## Resolvido: a esfera é orientável
 
-Orient $S^2$ by its outward normal field:
+Oriente $S^2$ pelo seu campo de normais exteriores:
 
-1. At each point $p$ take the outward unit normal $n(p)$, varying continuously with $p$.
-2. The normal picks one of the two local sides consistently across overlapping charts.
-3. All transition maps preserve this choice, so the atlas is oriented.
+1. Em cada ponto $p$ tome a normal unitária exterior $n(p)$, variando continuamente com $p$.
+2. A normal escolhe um dos dois lados locais de forma consistente entre cartas sobrepostas.
+3. Todas as aplicações de transição preservam essa escolha, logo o atlas é orientado.
 
-So $S^2$ is orientable: a global continuous normal field is a global orientation.
+Assim $S^2$ é orientável: um campo de normais contínuo global é uma orientação global.
 
-## Worked: the Mobius band is not
+## Resolvido: a faixa de Möbius não é
 
-Track orientation around the central circle of the Mobius band:
+Acompanhe a orientação ao longo do círculo central da faixa de Möbius:
 
-1. Start with a small oriented frame at one point of the central circle.
-2. Slide the frame once around the circle; the half-twist mirrors it.
-3. The frame returns flipped, so no consistent global choice exists.
+1. Comece com um pequeno referencial orientado em um ponto do círculo central.
+2. Deslize o referencial uma vez ao redor do círculo; a meia-torção o espelha.
+3. O referencial retorna invertido, logo não existe escolha global consistente.
 
-So the Mobius band is non-orientable: one trip around reverses orientation, and its double cover is the orientable cylinder.
+Assim a faixa de Möbius é não orientável: uma volta inverte a orientação, e sua cobertura dupla é o cilindro orientável.
 
-## Worked: the orientability test
+## Resolvido: o teste de orientabilidade
 
-Decide orientability of a surface in practice:
+Decida a orientabilidade de uma superfície na prática:
 
-1. Look for an embedded Mobius band: finding one proves non-orientability.
-2. Equivalently compute the first Stiefel-Whitney class $w_1$; it vanishes exactly for orientable bundles.
-3. The torus contains no Mobius band and has $w_1=0$, so $T^2$ is orientable.
+1. Procure uma faixa de Möbius mergulhada: encontrar uma prova a não orientabilidade.
+2. Equivalentemente, calcule a primeira classe de Stiefel-Whitney $w_1$; ela se anula exatamente para fibrados orientáveis.
+3. O toro não contém nenhuma faixa de Möbius e tem $w_1=0$, logo $T^2$ é orientável.
 
-So orientability is detected by loops: orientation-reversing loops are the obstruction.
+Assim a orientabilidade é detectada por laços: os laços que invertem a orientação são a obstrução.

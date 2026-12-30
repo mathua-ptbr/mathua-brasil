@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "The definition",
+    "label": "Definição",
+    "section": "A definição",
     "subgoals": [
-      "Add the running cost",
-      "Add the costate inner product",
-      "Keep state, control and costate"
+      "Adicionar o custo de execução",
+      "Adicionar o produto interno do coestado",
+      "Manter estado, controle e coestado"
     ]
   },
   {
-    "label": "Pointwise minimisation",
-    "section": "Pointwise minimisation",
+    "label": "Minimização pontual",
+    "section": "Minimização pontual",
     "subgoals": [
-      "Differentiate in the control",
-      "Respect the control bound",
-      "Check for a boundary solution"
+      "Derivar em relação ao controle",
+      "Respeitar a restrição do controle",
+      "Verificar a existência de uma solução na fronteira"
     ]
   },
   {
-    "label": "Costate equation",
-    "section": "The costate equation",
+    "label": "Equação do coestado",
+    "section": "A equação do costado",
     "subgoals": [
-      "Integrate backward",
-      "Use the terminal condition",
-      "Form a boundary value problem"
+      "Integrar de trás para frente",
+      "Usar a condição terminal",
+      "Formular um problema de contorno"
     ]
   }
 ]

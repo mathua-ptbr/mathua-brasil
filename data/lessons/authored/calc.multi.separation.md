@@ -1,27 +1,27 @@
-# Separation of variables
+# Separação de variáveis
 
-Separation of variables turns a partial differential equation into ordinary equations by assuming a product solution.
+A separação de variáveis transforma uma equação diferencial parcial em equações ordinárias ao supor uma solução em forma de produto.
 
-## Splitting the variables
+## Separando as variáveis
 
-Write \(u(t,x)=T(t)X(x)\) for \(u_{t}=u_{xx}\), which gives \(T'X=TX''\) on substitution.
+Escreva \(u(t,x)=T(t)X(x)\) para \(u_{t}=u_{xx}\), o que dá \(T'X=TX''\) na substituição.
 
-Dividing by \(TX\) puts each variable on its own side, so both sides equal a constant, written \(-\lambda\). The result is \(T'=-\lambda T\) and \(X''=-\lambda X\). The sign of the constant decides whether the factors oscillate or decay.
+Dividir por \(TX\) coloca cada variável em seu próprio lado, de modo que ambos os lados são iguais a uma constante, escrita \(-\lambda\). O resultado é \(T'=-\lambda T\) e \(X''=-\lambda X\). O sinal da constante decide se os fatores oscilam ou decaem.
 
-For \(\lambda=4\) the time factor is \(e^{-4t}\), which falls to 0.5 at \(t=(\ln 2)/4\), about 0.1733.
+Para \(\lambda=4\) o fator temporal é \(e^{-4t}\), que cai para 0,5 em \(t=(\ln 2)/4\), aproximadamente 0,1733.
 
-## Boundary conditions
+## Condições de contorno
 
-The end values of \(u\) become conditions on \(X\), so on the interval from 0 to \(\pi\) we need \(X(0)=X(\pi)=0\).
+Os valores nas extremidades de \(u\) tornam-se condições sobre \(X\), então no intervalo de 0 a \(\pi\) precisamos de \(X(0)=X(\pi)=0\).
 
-Only special values of \(\lambda\) allow a nonzero solution. They are the squares \(n^{2}\). The matching functions are \(\sin nx\).
+Apenas valores especiais de \(\lambda\) permitem uma solução não nula. Eles são os quadrados \(n^{2}\). As funções correspondentes são \(\sin nx\).
 
-The first three are 1, 4 and 9, with functions \(\sin x\), \(\sin 2x\) and \(\sin 3x\).
+Os três primeiros são 1, 4 e 9, com funções \(\sin x\), \(\sin 2x\) e \(\sin 3x\).
 
-## The separated solutions
+## As soluções separadas
 
-Each pair gives a solution \(e^{-n^{2}t}\sin nx\). Any sum of them solves the equation.
+Cada par dá uma solução \(e^{-n^{2}t}\sin nx\). Qualquer soma delas resolve a equação.
 
-Take the term with \(n=1\) and coefficient 3. At \(t=\ln 2\) the exponential is 0.5. At \(x=\pi/2\) the sine is 1, so the value is 1.5.
+Tome o termo com \(n=1\) e coeficiente 3. Em \(t=\ln 2\) a exponencial é 0,5. Em \(x=\pi/2\) o seno é 1, então o valor é 1,5.
 
-Separation gives the building blocks. A Fourier series chooses the mixture. The first term decays slowest, so it dominates after a while.
+A separação fornece os blocos de construção. Uma série de Fourier escolhe a mistura. O primeiro termo decai mais lentamente, então domina depois de um tempo.

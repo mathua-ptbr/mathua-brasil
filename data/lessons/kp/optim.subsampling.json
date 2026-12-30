@@ -1,29 +1,29 @@
 [
   {
-    "label": "Sampling rate",
-    "section": "Sampling rate",
+    "label": "Taxa de amostragem",
+    "section": "Taxa de amostragem",
     "subgoals": [
-      "Scale a sample average",
-      "Compute an inverse rate",
-      "Compare two rates"
+      "Escalar uma média amostral",
+      "Calcular uma taxa inversa",
+      "Comparar duas taxas"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Cost a sample",
-      "Compare with a full pass",
-      "Choose a rate"
+      "Calcular o custo de uma amostra",
+      "Comparar com uma passagem completa",
+      "Escolher uma taxa"
     ]
   },
   {
-    "label": "Bias",
-    "section": "Bias",
+    "label": "Viés",
+    "section": "Viés",
     "subgoals": [
-      "Test unbiasedness",
-      "Detect a biased subset",
-      "Correct the estimate"
+      "Testar a ausência de viés",
+      "Detectar um subconjunto enviesado",
+      "Corrigir a estimativa"
     ]
   }
 ]

@@ -1,16 +1,16 @@
 [
   {
-    "label": "The field",
-    "section": "The field",
+    "label": "O campo",
+    "section": "O campo",
     "subgoals": [
-      "Read the velocity at a point",
-      "Check the direction of the arrow",
-      "Identify a stationary point"
+      "Ler a velocidade em um ponto",
+      "Verificar a direção da seta",
+      "Identificar um ponto estacionário"
     ],
     "visual": {
       "type": "ode.phase",
-      "title": "Every arrow is the right-hand side",
-      "caption": "Each arrow at a point is the vector of derivatives at that point, not a decorative direction. The field converges toward the origin for a stable node.",
+      "title": "Cada seta é o lado direito",
+      "caption": "Cada seta em um ponto é o vetor das derivadas naquele ponto, não uma direção decorativa. O campo converge para a origem em um nó estável.",
       "params": {
         "mode": "plane",
         "lineModel": "logistic",
@@ -18,33 +18,33 @@
         "showTrajectories": true
       },
       "predict": {
-        "question": "At a stationary point of the vector field, what is the velocity?",
+        "question": "Em um ponto estacionário do campo vetorial, qual é a velocidade?",
         "options": [
-          "Zero in both components",
-          "Always positive in x",
-          "Equal to the trace"
+          "Zero em ambas as componentes",
+          "Sempre positiva em x",
+          "Igual ao traço"
         ],
         "answer": 0,
-        "explain": "A stationary point solves x prime equals zero and y prime equals zero. Both velocity components vanish there."
+        "explain": "Um ponto estacionário resolve x linha igual a zero e y linha igual a zero. Ambas as componentes da velocidade se anulam ali."
       }
     }
   },
   {
-    "label": "The flow",
-    "section": "The flow",
+    "label": "O fluxo",
+    "section": "O fluxo",
     "subgoals": [
-      "Write the flow map",
-      "Apply the group property",
-      "Decide whether it exists globally"
+      "Escrever a aplicação de fluxo",
+      "Aplicar a propriedade de grupo",
+      "Decidir se ele existe globalmente"
     ]
   },
   {
-    "label": "Orbits",
-    "section": "Orbits",
+    "label": "Órbitas",
+    "section": "Órbitas",
     "subgoals": [
-      "Trace one trajectory",
-      "Compare two orbits",
-      "Rule out a crossing"
+      "Traçar uma trajetória",
+      "Comparar duas órbitas",
+      "Descartar um cruzamento"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The heat kernel on a graph
+# O núcleo de calor em um grafo
 
-The heat kernel diffuses a function over the vertices, and its long-time limit is the degree distribution.
+O núcleo de calor difunde uma função sobre os vértices, e seu limite para tempos longos é a distribuição de graus.
 
-## The equation
+## A equação
 
-The heat equation on a graph is \(\frac{d}{dt}f=-Lf\), with solution \(f(t)=e^{-Lt}f(0)\). The matrix exponential is defined through the Laplacian eigenvalues.
+A equação do calor em um grafo é \(\frac{d}{dt}f=-Lf\), com solução \(f(t)=e^{-Lt}f(0)\). A exponencial de matriz é definida por meio dos autovalores do laplaciano.
 
-## Spectral form
+## Forma espectral
 
-Writing \(L=\sum_i \lambda_i u_i u_i^{T}\) gives \(e^{-Lt}=\sum_i e^{-\lambda_i t}u_i u_i^{T}\). The zero eigenvalue survives forever, and every other mode decays at its own rate.
+Escrevendo \(L=\sum_i \lambda_i u_i u_i^{T}\), obtém-se \(e^{-Lt}=\sum_i e^{-\lambda_i t}u_i u_i^{T}\). O autovalor nulo sobrevive para sempre, e cada um dos demais modos decai à sua própria taxa.
 
-## The limit
+## O limite
 
-As \(t\to\infty\) the solution approaches the projection onto the constant vector, which for a connected graph is the degree distribution divided by \(2m\). The total heat is conserved throughout.
+Quando \(t\to\infty\), a solução se aproxima da projeção sobre o vetor constante, que, para um grafo conexo, é a distribuição de graus dividida por \(2m\). O calor total é conservado ao longo de todo o processo.
 
-To check your understanding, write the heat equation, expand in eigenvectors and send time to infinity.
+Para verificar sua compreensão, escreva a equação do calor, expanda em autovetores e faça o tempo tender ao infinito.
 
-Diffusion smooths a function until only the stationary mode remains, and the spectrum sets the rate.
+A difusão suaviza uma função até que reste apenas o modo estacionário, e o espectro determina a taxa.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

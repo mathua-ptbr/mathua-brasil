@@ -1,45 +1,45 @@
-# Mutual information and symmetry
+# Informação mútua e simetria
 
-Mutual information quantifies how many bits of one variable are revealed by observing another. It is symmetric, nonnegative and equal to the divergence between a joint law and the product of its marginals.
+A informação mútua quantifica quantos bits de uma variável são revelados ao observar outra. Ela é simétrica, não negativa e igual à divergência entre uma lei conjunta e o produto de suas marginais.
 
-## Definition and symmetry of mutual information
+## Definição e simetria da informação mútua
 
-For discrete variables $X$ and $Y$ with finite supports and joint law $p(x,y)$ the mutual information is
+Para variáveis discretas $X$ e $Y$ com suportes finitos e lei conjunta $p(x,y)$, a informação mútua é
 $$I(X;Y)=D(p_{XY}\Vert p_Xp_Y)=\sum_{x,y}p(x,y)\log_2\frac{p(x,y)}{p(x)p(y)}.$$
-It satisfies the equivalent identities $I(X;Y)=H(X)+H(Y)-H(X,Y)=H(X)-H(X\mid Y)=H(Y)-H(Y\mid X)$. Swapping $x$ and $y$ leaves the sum unchanged, so $I(X;Y)=I(Y;X)$. Gibbs' inequality gives $I(X;Y)\ge 0$ with equality if and only if $p(x,y)=p(x)p(y)$ for every pair, which is independence.
+Ela satisfaz as identidades equivalentes $I(X;Y)=H(X)+H(Y)-H(X,Y)=H(X)-H(X\mid Y)=H(Y)-H(Y\mid X)$. Trocar $x$ e $y$ deixa a soma inalterada, logo $I(X;Y)=I(Y;X)$. A desigualdade de Gibbs fornece $I(X;Y)\ge 0$, com igualdade se e somente se $p(x,y)=p(x)p(y)$ para todo par, o que é a independência.
 
-## Mutual information from joint tables
+## Informação mútua a partir de tabelas conjuntas
 
-Given a joint table, compute the row sums $p_X$ and column sums $p_Y$ before evaluating the logarithm terms. For a fair bit passed through a binary symmetric channel with crossover $\epsilon$ the output is again fair, so
+Dada uma tabela conjunta, calcule as somas das linhas $p_X$ e as somas das colunas $p_Y$ antes de avaliar os termos logarítmicos. Para um bit justo transmitido por um canal binário simétrico com probabilidade de cruzamento $\epsilon$, a saída também é justa, então
 $$I(X;Y)=1-h_2(\epsilon).$$
-At $\epsilon=1/4$ this equals $1-h_2(1/4)=1-0.811278=0.188722$ bits. If the channel is noiseless $I=1$ bit and if the output is independent of the input $I=0$ bit. On a $2\times 2$ table the sum has four terms and each zero-probability cell contributes zero by the convention $0\log_2 0=0$.
+Em $\epsilon=1/4$ isso vale $1-h_2(1/4)=1-0,811278=0,188722$ bits. Se o canal é sem ruído, $I=1$ bit, e se a saída é independente da entrada, $I=0$ bit. Em uma tabela $2\times 2$ a soma tem quatro termos e cada célula de probabilidade zero contribui com zero pela convenção $0\log_2 0=0$.
 
-## Chain rule and conditional decomposition
+## Regra da cadeia e decomposição condicional
 
-Conditioning on a variable turns joint information into a chain of single-variable terms:
+Condicionar a uma variável transforma a informação conjunta em uma cadeia de termos de uma única variável:
 $$I(X;Y,Z)=I(X;Y)+I(X;Z\mid Y).$$
-Equivalently $I(X;Z\mid Y)=I(X;Y,Z)-I(X;Y)$. When $Y$ and $Z$ are conditionally independent given $X$ the second term is zero. Mutual information also obeys $I(X;Y)=H(Y)-H(Y\mid X)$, so knowing $H(Y)$ and the residual uncertainty determines the revealed information and vice versa.
+Equivalentemente, $I(X;Z\mid Y)=I(X;Y,Z)-I(X;Y)$. Quando $Y$ e $Z$ são condicionalmente independentes dado $X$, o segundo termo é zero. A informação mútua também obedece $I(X;Y)=H(Y)-H(Y\mid X)$, de modo que conhecer $H(Y)$ e a incerteza residual determina a informação revelada e vice-versa.
 
-## Derivation
+## Dedução
 
-Start from $I(X;Y)=\sum_{x,y}p(x,y)\log_2[p(x,y)/(p(x)p(y))]$. Substituting $p(x,y)=p(x)p(y\mid x)$ cancels $p(x)$ and yields
+Comece de $I(X;Y)=\sum_{x,y}p(x,y)\log_2[p(x,y)/(p(x)p(y))]$. Substituir $p(x,y)=p(x)p(y\mid x)$ cancela $p(x)$ e fornece
 $$I(X;Y)=\sum_{x,y}p(x,y)\log_2\frac{p(y\mid x)}{p(y)}=H(Y)-H(Y\mid X).$$
-The defining sum is symmetric in $x$ and $y$, so $I(X;Y)=I(Y;X)$. Combining the two conditional forms gives $I(X;Y)=H(X)+H(Y)-H(X,Y)$. Gibbs' inequality applied to $D(p_{XY}\Vert p_Xp_Y)$ gives $I(X;Y)\ge0$ with equality if and only if $p(x,y)=p(x)p(y)$ everywhere.
+A soma que define a informação mútua é simétrica em $x$ e $y$, logo $I(X;Y)=I(Y;X)$. Combinar as duas formas condicionais dá $I(X;Y)=H(X)+H(Y)-H(X,Y)$. A desigualdade de Gibbs aplicada a $D(p_{XY}\Vert p_Xp_Y)$ fornece $I(X;Y)\ge0$, com igualdade se e somente se $p(x,y)=p(x)p(y)$ em todos os pontos.
 
-## Worked example
+## Exemplo resolvido
 
-Let $X$ be a fair binary input and let $Y$ be the output of a binary symmetric channel with crossover probability $1/4$. Then $P(Y=1)=1/2$ and $H(Y)=1$ bit. The conditional entropy is
-$$H(Y\mid X)=\tfrac12 h_2(1/4)+\tfrac12 h_2(1/4)=h_2(1/4)=0.811278\text{ bits}.$$
-Therefore $I(X;Y)=H(Y)-H(Y\mid X)=1-0.811278=0.188722$ bits. Equivalently the four joint probabilities are $3/8,1/8,1/8,3/8$, and summing $p(x,y)\log_2(p(x,y)/(p_X(x)p_Y(y)))$ gives the same value. Symmetry is visible because swapping the input and output roles keeps the channel matrix balanced.
+Seja $X$ uma entrada binária justa e seja $Y$ a saída de um canal binário simétrico com probabilidade de cruzamento $1/4$. Então $P(Y=1)=1/2$ e $H(Y)=1$ bit. A entropia condicional é
+$$H(Y\mid X)=\tfrac12 h_2(1/4)+\tfrac12 h_2(1/4)=h_2(1/4)=0,811278\text{ bits}.$$
+Portanto $I(X;Y)=H(Y)-H(Y\mid X)=1-0,811278=0,188722$ bits. Equivalentemente, as quatro probabilidades conjuntas são $3/8,1/8,1/8,3/8$, e somar $p(x,y)\log_2(p(x,y)/(p_X(x)p_Y(y)))$ fornece o mesmo valor. A simetria é visível porque trocar os papéis de entrada e saída mantém a matriz do canal equilibrada.
 
-## Counterexample
+## Contraexemplo
 
-Zero correlation does not imply zero mutual information. Let $X$ be uniform on $\{-1,0,1\}$ and set $Y=X^2$. Then $\mathbb E[XY]=0$ so the covariance is zero, yet $Y$ is a function of $X$ and $H(Y)=h_2(1/3)=0.918296$ bits while $H(Y\mid X)=0$. Hence $I(X;Y)=0.918296$ bits, which refutes the claim that uncorrelated variables are independent.
+Correlação zero não implica informação mútua zero. Seja $X$ uniforme em $\{-1,0,1\}$ e defina $Y=X^2$. Então $\mathbb E[XY]=0$, logo a covariância é zero, mas $Y$ é função de $X$ e $H(Y)=h_2(1/3)=0,918296$ bits, enquanto $H(Y\mid X)=0$. Assim, $I(X;Y)=0,918296$ bits, o que refuta a afirmação de que variáveis não correlacionadas são independentes.
 
-### Common mistake
+### Erro comum
 
-Students sometimes write $I(X;Y)=H(X)+H(Y)-H(X,Y)$ and then add the entropies even when the variables are dependent, or confuse mutual information with Pearson correlation. Mutual information is nonnegative in bits and vanishes exactly at independence, whereas zero covariance is only a necessary condition for independence when variables are Gaussian.
+Os estudantes às vezes escrevem $I(X;Y)=H(X)+H(Y)-H(X,Y)$ e então somam as entropias mesmo quando as variáveis são dependentes, ou confundem informação mútua com correlação de Pearson. A informação mútua é não negativa em bits e se anula exatamente na independência, enquanto covariância zero é apenas uma condição necessária para independência quando as variáveis são gaussianas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on joint and conditional entropy and connects to KL divergence, conditional mutual information and the data-processing inequality.
+Esta aula se apoia em entropia conjunta e condicional e se conecta à divergência KL, à informação mútua condicional e à desigualdade de processamento de dados.

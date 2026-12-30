@@ -1,19 +1,19 @@
-# The SAG estimator
+# O estimador SAG
 
-SAG keeps the same table as SAGA but uses the table average as the direction, with one entry refreshed per step. It is the older and simpler member of the family.
+O SAG mantém a mesma tabela que o SAGA, mas usa a média da tabela como direção, com uma entrada atualizada por passo. É o membro mais antigo e mais simples da família.
 
-## The averaging rule
+## A regra da média
 
-Each step samples an index, replaces the stored gradient at that index, and uses the mean of the table as the direction. The mean changes by one term per step, so it is maintained with a running sum.
+A cada passo, sorteia-se um índice, substitui-se o gradiente armazenado nesse índice e usa-se a média da tabela como direção. A média muda em um termo por passo, então é mantida com uma soma corrente.
 
-## Bias at the start
+## Viés no início
 
-The table begins empty or at zero, so early averages are biased towards the initial values. A common remedy is a short full-gradient phase, after which the table holds real gradients for every sample.
+A tabela começa vazia ou zerada, então as médias iniciais são viesadas em direção aos valores iniciais. Um remédio comum é uma breve fase de gradiente completo, após a qual a tabela contém gradientes reais para cada amostra.
 
-## Convergence behaviour
+## Comportamento de convergência
 
-The method converges for a decreasing step size under smoothness and strong convexity. With a constant step it reaches a neighbourhood whose radius depends on the step and the gradient spread.
+O método converge para um tamanho de passo decrescente sob suavidade e convexidade forte. Com passo constante, ele atinge uma vizinhança cujo raio depende do passo e da dispersão dos gradientes.
 
-To check your understanding, refresh one entry, expect a biased table and decrease the step.
+Para verificar seu entendimento, atualize uma entrada, espere uma tabela viesada e diminua o passo.
 
-SAG shows the central idea of the family: remember past sample gradients, reuse them, and let the average carry the signal while the noise averages out.
+O SAG mostra a ideia central da família: lembrar os gradientes passados das amostras, reutilizá-los e deixar a média carregar o sinal enquanto o ruído se cancela na média.

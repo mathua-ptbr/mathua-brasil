@@ -1,29 +1,29 @@
 [
   {
-    "label": "Coefficients and exponents",
-    "section": "Coefficients and exponents",
+    "label": "Coeficientes e expoentes",
+    "section": "Coeficientes e expoentes",
     "subgoals": [
-      "State the relation used in coefficients and exponents",
-      "Identify the quantities in the coefficients and exponents step",
-      "Carry out the coefficients and exponents computation"
+      "Enunciar a relação usada em coeficientes e expoentes",
+      "Identificar as grandezas na etapa de coeficientes e expoentes",
+      "Executar o cálculo de coeficientes e expoentes"
     ]
   },
   {
-    "label": "The abscissa of convergence",
-    "section": "The abscissa of convergence",
+    "label": "A abscissa de convergência",
+    "section": "A abscissa de convergência",
     "subgoals": [
-      "State the relation used in the abscissa of convergence",
-      "Identify the quantities in the the abscissa of convergence step",
-      "Carry out the the abscissa of convergence computation"
+      "Enunciar a relação usada na abscissa de convergência",
+      "Identificar as grandezas na etapa da abscissa de convergência",
+      "Executar o cálculo da abscissa de convergência"
     ]
   },
   {
-    "label": "Values at a point",
-    "section": "Values at a point",
+    "label": "Valores em um ponto",
+    "section": "Valores em um ponto",
     "subgoals": [
-      "State the relation used in values at a point",
-      "Identify the quantities in the values at a point step",
-      "Carry out the values at a point computation"
+      "Enunciar a relação usada em valores em um ponto",
+      "Identificar as grandezas na etapa de valores em um ponto",
+      "Executar o cálculo de valores em um ponto"
     ]
   }
 ]

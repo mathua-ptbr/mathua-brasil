@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Characteristic classes introduction using natural cohomology classes, degree rules and Whitney sum",
-      "Identify the ambient space, dimension and edge conditions in natural cohomology classes, degree rules and Whitney sum",
-      "Distinguish the intrinsic notion in Characteristic classes introduction from a coordinate description"
+      "Enunciar a definição de Introdução às classes características usando classes de cohomologia naturais, regras de grau e soma de Whitney",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em classes de cohomologia naturais, regras de grau e soma de Whitney",
+      "Distinguir a noção intrínseca em Introdução às classes características de uma descrição por coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Characteristic classes introduction with every hypothesis on natural cohomology classes, degree rules and Whitney sum",
-      "Reconstruct the proof step for natural cohomology classes, degree rules and Whitney sum in Characteristic classes introduction",
-      "Locate where each hypothesis on natural cohomology classes, degree rules and Whitney sum is used in the proof"
+      "Enunciar o teorema para Introdução às classes características com todas as hipóteses sobre classes de cohomologia naturais, regras de grau e soma de Whitney",
+      "Reconstruir o passo da demonstração para classes de cohomologia naturais, regras de grau e soma de Whitney em Introdução às classes características",
+      "Localizar onde cada hipótese sobre classes de cohomologia naturais, regras de grau e soma de Whitney é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Characteristic classes introduction step by step",
-      "Test a limiting case or counterexample for natural cohomology classes, degree rules and Whitney sum",
-      "Correct the misconception about natural cohomology classes, degree rules and Whitney sum with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para Introdução às classes características passo a passo",
+      "Testar um caso limite ou contraexemplo para classes de cohomologia naturais, regras de grau e soma de Whitney",
+      "Corrigir o equívoco sobre classes de cohomologia naturais, regras de grau e soma de Whitney com condições explícitas"
     ]
   }
 ]

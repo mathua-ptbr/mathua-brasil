@@ -1,48 +1,48 @@
 [
   {
-    "label": "What is a harmonic series",
-    "section": "What is a harmonic series",
+    "label": "O que é uma série harmônica",
+    "section": "O que é uma série harmônica",
     "subgoals": [
-      "Write sum 1/n partial sums",
-      "Group 1/3+1/4 > 1/2 for divergence",
-      "Estimate S_4 = 25/12"
+      "Escrever as somas parciais de soma 1/n",
+      "Agrupar 1/3+1/4 > 1/2 para divergência",
+      "Estimar S_4 = 25/12"
     ],
     "visual": {
       "type": "calc.seriessum",
-      "title": "Terms to zero, sum to infinity",
-      "caption": "The terms shrink to nothing yet the partial sums keep growing. Grouping the terms into blocks shows each block already exceeds one half.",
+      "title": "Termos tendem a zero, soma tende ao infinito",
+      "caption": "Os termos diminuem até nada, mas as somas parciais continuam crescendo. Agrupar os termos em blocos mostra que cada bloco já ultrapassa um meio.",
       "params": {
         "kind": "harmonic",
         "terms": 20
       },
       "predict": {
-        "question": "The harmonic series:",
+        "question": "A série harmônica:",
         "options": [
-          "Converges to ln 2",
-          "Diverges",
-          "Converges to π²/6"
+          "Converge para ln 2",
+          "Diverge",
+          "Converge para π²/6"
         ],
         "answer": 1,
-        "explain": "The terms tend to zero but the partial sums grow without bound. Blocks 1/3 + 1/4, then the next four terms, and so on, each exceed 1/2."
+        "explain": "Os termos tendem a zero, mas as somas parciais crescem sem limite. Os blocos 1/3 + 1/4, depois os próximos quatro termos, e assim por diante, cada um ultrapassa 1/2."
       }
     }
   },
   {
-    "label": "Generalized harmonic series (p-series)",
-    "section": "Generalized harmonic series (p-series)",
+    "label": "Série harmônica generalizada (série-p)",
+    "section": "Série harmônica generalizada (série-p)",
     "subgoals": [
-      "Test sum 1/n^p: converge iff p > 1",
-      "Check sum 1/n^2 converges",
-      "Reject sum 1/sqrt(n) (p = 1/2)"
+      "Testar soma 1/n^p: converge se, e somente se, p > 1",
+      "Verificar que soma 1/n^2 converge",
+      "Rejeitar soma 1/sqrt(n) (p = 1/2)"
     ]
   },
   {
-    "label": "Logarithmically modified harmonic series",
-    "section": "Logarithmically modified harmonic series",
+    "label": "Série harmônica modificada logaritmicamente",
+    "section": "Série harmônica modificada por logaritmo",
     "subgoals": [
-      "Test sum 1/(n (log n)^p) via integral",
-      "Converge iff p > 1",
-      "Check sum 1/(n log^2 n) converges"
+      "Testar soma 1/(n (log n)^p) via integral",
+      "Converge se, e somente se, p > 1",
+      "Verificar que soma 1/(n log^2 n) converge"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Modular inverses
+# Inversos modulares
 
-A modular inverse undoes multiplication modulo n. It exists exactly when the multiplier is coprime to the modulus, and the extended Euclidean algorithm finds it.
+Um inverso modular desfaz a multiplicação módulo n. Ele existe exatamente quando o multiplicador é coprimo ao módulo, e o algoritmo de Euclides estendido o encontra.
 
-## The inverse congruence
+## A congruência inversa
 
-The inverse of a modulo n is the least residue x with a x congruent to 1 modulo n. The extended Euclidean algorithm writes 1 as a combination of a and n, and the coefficient of a is the inverse. Reduce that coefficient into the range 0 to n minus 1.
+O inverso de a módulo n é o menor resíduo x tal que a x é congruente a 1 módulo n. O algoritmo de Euclides estendido escreve 1 como combinação de a e n, e o coeficiente de a é o inverso. Reduza esse coeficiente ao intervalo de 0 a n menos 1.
 
-## Solving a linear congruence
+## Resolvendo uma congruência linear
 
-To solve a x congruent to b, multiply both sides by the inverse of a. The answer is the least nonnegative residue of the product. Coprimality of a and n is what makes the inverse exist and the solution unique modulo n.
+Para resolver a x congruente a b, multiplique ambos os lados pelo inverso de a. A resposta é o menor resíduo não negativo do produto. A coprimalidade de a e n é o que faz o inverso existir e a solução ser única módulo n.
 
-## Why coprimality matters
+## Por que a coprimalidade importa
 
-If a and n share a factor greater than 1, no inverse exists. The congruence may still have solutions, but they are not unique modulo n. Checking the gcd before inverting prevents a false answer.
+Se a e n compartilham um fator maior que 1, nenhum inverso existe. A congruência ainda pode ter soluções, mas elas não são únicas módulo n. Verificar o MDC antes de inverter evita uma resposta falsa.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

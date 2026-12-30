@@ -1,19 +1,19 @@
-# Evaluating a Laplace transform
+# Calculando uma transformada de Laplace
 
-## The transform of a power
+## A transformada de uma potência
 
-The Laplace transform of a power of the variable is a factorial over a power of the transform variable. So the transform of the power turns an exponent into a factorial, and evaluating at a point turns the expression into a number.
+A transformada de Laplace de uma potência da variável é um fatorial sobre uma potência da variável da transformada. Assim, a transformada da potência converte um expoente em um fatorial, e calcular em um ponto converte a expressão em um número.
 
-The transform is defined by an integral, and for a power that integral evaluates in closed form.
+A transformada é definida por uma integral, e para uma potência essa integral se calcula em forma fechada.
 
-## Evaluating at a point
+## Calculando em um ponto
 
-Substituting a value of the transform variable is the last step, and choosing the value one makes the answer the factorial alone. The value must be positive for the transform to converge, which is a condition on the integral rather than on the substitution.
+Substituir um valor da variável da transformada é o último passo, e escolher o valor um faz a resposta ser apenas o fatorial. O valor deve ser positivo para que a transformada convirja, o que é uma condição sobre a integral e não sobre a substituição.
 
-The transform is a function of a new variable, so evaluating it is not the same as transforming a number.
+A transformada é uma função de uma nova variável, então calculá-la não é o mesmo que transformar um número.
 
-## Why the factorial appears
+## Por que o fatorial aparece
 
-Integrating a power by parts repeatedly brings the exponent down one at a time until it reaches zero, and the product of the descending exponents is the factorial. The transform of the zeroth power is the base case, and the recursion is the reason the factorial shows up at all.
+Integrar uma potência por partes repetidamente reduz o expoente de um em um até chegar a zero, e o produto dos expoentes decrescentes é o fatorial. A transformada da potência de expoente zero é o caso base, e a recursão é a razão pela qual o fatorial aparece.
 
-That is the same recursion the transform of a derivative inverts, which is why the transform turns a differential equation into an algebraic one.
+Essa é a mesma recursão que a transformada de uma derivada inverte, e é por isso que a transformada converte uma equação diferencial em uma equação algébrica.

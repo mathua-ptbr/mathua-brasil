@@ -1,29 +1,29 @@
 [
   {
-    "label": "Bin spacing and rectangular first null",
-    "section": "Bin spacing and rectangular first null",
+    "label": "Espaçamento entre bins e primeiro nulo do retangular",
+    "section": "Espaçamento entre bins e primeiro nulo da janela retangular",
     "subgoals": [
-      "Divide sampling rate by record length to get bin spacing",
-      "Locate the first positive null of a rectangular window",
-      "Relate observation length to spectral resolution"
+      "Dividir a taxa de amostragem pelo comprimento do registro para obter o espaçamento entre bins",
+      "Localizar o primeiro nulo positivo de uma janela retangular",
+      "Relacionar o comprimento da observação à resolução espectral"
     ]
   },
   {
-    "label": "Hann main-lobe width",
-    "section": "Hann main-lobe width",
+    "label": "Largura do lóbulo principal da janela de Hann",
+    "section": "Largura do lóbulo principal da janela de Hann",
     "subgoals": [
-      "Compute null-to-null main-lobe width as four fs over N",
-      "Compare Hann and rectangular main-lobe widths",
-      "Explain the sidelobe leakage tradeoff of tapering"
+      "Calcular a largura do lóbulo principal, de nulo a nulo, como quatro fs sobre N",
+      "Comparar as larguras dos lóbulos principais das janelas de Hann e retangular",
+      "Explicar o compromisso de vazamento dos lóbulos laterais ao aplicar o janelamento"
     ]
   },
   {
-    "label": "Equivalent noise bandwidth",
-    "section": "Equivalent noise bandwidth",
+    "label": "Largura de banda de ruído equivalente",
+    "section": "Largura de banda de ruído equivalente",
     "subgoals": [
-      "Multiply bin spacing by 1.5 for Hann ENBW",
-      "Distinguish equivalent noise bandwidth from null-to-null width",
-      "Relate ENBW to broadband noise power estimation"
+      "Multiplicar o espaçamento entre bins por 1,5 para a ENBW da janela de Hann",
+      "Distinguir a largura de banda de ruído equivalente da largura de nulo a nulo",
+      "Relacionar a ENBW à estimativa de potência de ruído de banda larga"
     ]
   }
 ]

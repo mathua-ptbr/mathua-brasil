@@ -1,48 +1,48 @@
-> Content sourced from [Algebrica](https://algebrica.org/the-shell-method/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/the-shell-method/), CC BY-NC 4.0
 
-## There is always a way
+## Sempre existe um caminho
 
-Andrew Wiles is a British mathematician known for having proved Fermat's last theorem. In very simple terms, the theorem concerns the solutions of the following equation:
+Andrew Wiles é um matemático britânico conhecido por ter provado o último teorema de Fermat. Em termos bem simples, o teorema trata das soluções da seguinte equação:
 
 \[x^n + y^n = z^n \tag{1}\]
 
-At first sight it looks harmless, but remember that in mathematics the complexity of an expression is inversely proportional to the simplicity with which it is written (\(E=mc^2\) ring a bell?).
+À primeira vista, ela parece inofensiva, mas lembre-se de que, em matemática, a complexidade de uma expressão é inversamente proporcional à simplicidade com que ela é escrita (\(E=mc^2\) lhe soa familiar?).
 
-Fermat lived in the seventeenth century, and by that time equation \((1)\) was widely known. Back in the fifth century BC, Pythagoras was already handling it with a certain nonchalance in his celebrated theorem, which states that the sum of the squares built on the legs of a right triangle equals the area of the square built on the hypotenuse.
+Fermat viveu no século XVII e, naquela época, a equação \((1)\) era amplamente conhecida. Já no século V a.C., Pitágoras a manejava com certa descontração em seu célebre teorema, que afirma que a soma dos quadrados construídos sobre os catetos de um triângulo retângulo é igual à área do quadrado construído sobre a hipotenusa.
 
-So far, nothing new. The problem lies elsewhere.
+Até aqui, nada de novo. O problema está em outro lugar.
 
-The theorem asserts that for \(n>2\) the equation has no positive integer solutions, only real ones, which can be found without much trouble. Fermat is said to have noted in the margin of a book that he had found a proof of his theorem, but that the space was too narrow to contain it. I do not know whether the story has any historical basis, but I found it curious, so I have reported it and left the burden of verification to the historians. In any case, nobody has ever found that proof, and the problem stayed open until the 1990s.
+O teorema afirma que, para \(n>2\), a equação não tem soluções inteiras positivas, apenas reais, que podem ser encontradas sem muita dificuldade. Diz-se que Fermat anotou na margem de um livro que havia encontrado uma prova de seu teorema, mas que o espaço era estreito demais para contê-la. Não sei se a história tem algum fundamento histórico, mas achei-a curiosa, então a relatei e deixei o ônus da verificação aos historiadores. De todo modo, ninguém jamais encontrou aquela prova, e o problema permaneceu aberto até a década de 1990.
 
-Wiles seems to have learned of Fermat's theorem in the 1960s, and he was so taken with it that he devoted a large part of his professional life to it. He was only ten years old at the time, an age at which most children are still struggling with the nine times table. I confess that, while reading up on this episode, my self-esteem took a slight hit. I can assure you, though, that the sources attesting to it are numerous enough to make further checking unnecessary even for the more sceptical readers.
+Parece que Wiles tomou conhecimento do teorema de Fermat na década de 1960, e ficou tão fascinado por ele que dedicou boa parte de sua vida profissional ao assunto. Ele tinha apenas dez anos na época, idade em que a maioria das crianças ainda está lutando com a tabuada do nove. Confesso que, ao ler sobre esse episódio, minha autoestima sofreu um leve abalo. Posso garantir, porém, que as fontes que o atestam são numerosas o bastante para tornar desnecessária qualquer verificação adicional, mesmo para os leitores mais céticos.
 
-To cut a long story short, Wiles tried to prove the theorem as a boy and did not succeed. Later he spent years trying again, and failed. In 1993 he announced that he had solved it, but one of the referees, Nicholas Katz, dampened his enthusiasm by showing that the method he had used did not work. Two years later Wiles finally got to the bottom of it, changing method and so providing the support needed for the proof of the theorem that had occupied him for so long.
+Para encurtar a história, Wiles tentou provar o teorema quando menino e não conseguiu. Mais tarde, passou anos tentando novamente e falhou. Em 1993, anunciou que o havia resolvido, mas um dos pareceristas, Nicholas Katz, esfriou seu entusiasmo ao mostrar que o método que ele havia usado não funcionava. Dois anos depois, Wiles finalmente chegou ao fundo da questão, mudando de método e fornecendo assim o suporte necessário para a prova do teorema que o havia ocupado por tanto tempo.
 
-All this is to say that in mathematics there is almost always one method that works, among dozens that do not. The point is to find out which one. Luckily for us, in most of the problems met at school we do not have to invent anything, because the bulk of the work has already been done by others. We do have to be equipped well enough to spot the method that is most effective in terms of computation and solution.
+Tudo isso serve para dizer que, em matemática, quase sempre existe um método que funciona, entre dezenas que não funcionam. A questão é descobrir qual. Felizmente para nós, na maioria dos problemas encontrados na escola não precisamos inventar nada, porque a maior parte do trabalho já foi feita por outros. Precisamos, sim, estar bem equipados o suficiente para identificar o método mais eficaz em termos de cálculo e de solução.
 
 - - -
 
-To determine the volume of a solid of revolution we have already introduced the disc method and the washer method, which offer two simple computational procedures through definite integrals over a given interval.
+Para determinar o volume de um sólido de revolução, já apresentamos o método dos discos e o método dos anéis, que oferecem dois procedimentos computacionais simples por meio de integrais definidas em um dado intervalo.
 
-Matters become more complicated when the axis of revolution is not the \(x\)-axis but the \(y\)-axis. In that case the radius of the cross sections perpendicular to the \(y\)-axis is measured horizontally, and for this reason we must be able to express \(x\) as a function of \(y.\) In analytical terms, we have to invert the functions \(f\) and \(g\) that bound the plane region \(R,\) and that operation is more often than not anything but painless.
+As coisas se complicam quando o eixo de revolução não é o eixo \(x\), mas o eixo \(y\). Nesse caso, o raio das seções transversais perpendiculares ao eixo \(y\) é medido horizontalmente e, por isso, precisamos ser capazes de expressar \(x\) como função de \(y\). Em termos analíticos, temos de inverter as funções \(f\) e \(g\) que delimitam a região plana \(R\), e essa operação, na maioria das vezes, não é nada indolor.
 
-Take, for instance, the region between the \(x\)-axis and the curve \(y=2x^2-x^3\) on the interval \([0,2].\) To apply the washer method we would have to solve a cubic equation for \(x,\) which is not exactly convenient. Since the curve is not injective on \([0,2],\) the inverse would also have to be built piece by piece, complicating the picture even further. This situation is unfortunately rather common in practice, because functions with no inverse in elementary form are the rule and not the exception.
+Tomemos, por exemplo, a região entre o eixo \(x\) e a curva \(y=2x^2-x^3\) no intervalo \([0,2]\). Para aplicar o método dos anéis, teríamos de resolver uma equação cúbica em \(x\), o que não é exatamente conveniente. Como a curva não é injetora em \([0,2]\), a inversa também teria de ser construída por partes, complicando ainda mais o quadro. Essa situação é, infelizmente, bastante comum na prática, porque funções sem inversa em forma elementar são a regra, e não a exceção.
 
-To sidestep the problem entirely we have to change the way we decompose the solid. Instead of cutting it into slices perpendicular to the axis of revolution, we picture it as made of many thin concentric shells, one inside the other. Since a vertical strip is described directly by the variable \(x,\) we can compute the volume without rewriting the function in terms of \(y.\)
+Para contornar o problema por completo, temos de mudar a maneira como decompomos o sólido. Em vez de cortá-lo em fatias perpendiculares ao eixo de revolução, imaginamo-lo formado por muitas cascas concêntricas finas, uma dentro da outra. Como uma faixa vertical é descrita diretamente pela variável \(x\), podemos calcular o volume sem reescrever a função em termos de \(y\).
 
 
-## The volume of a cylindrical shell
+## O volume de uma casca cilíndrica
 
-For uniformity, we set up the problem with the same notation used for washers. Let \(f\) and \(g\) be two functions continuous on \([a,b],\) with \(0 \leq a\) and \(g(x) \leq f(x)\) for every \(x\) in the interval, and let \(R\) be the plane region between the two graphs.
+Para uniformizar, montamos o problema com a mesma notação usada para os anéis. Sejam \(f\) e \(g\) duas funções contínuas em \([a,b]\), com \(0 \leq a\) e \(g(x) \leq f(x)\) para todo \(x\) no intervalo, e seja \(R\) a região plana entre os dois gráficos.
 
 ![IMG. 1](/diagrams/algebrica/the-shell-method-1.svg)
 
 
-We call the solid between two coaxial cylinders of equal height \(h\) and radii \(r_1<r_2\) a cylindrical shell. Its volume is the difference between the volumes of the two cylinders:
+Chamamos de casca cilíndrica o sólido entre dois cilindros coaxiais de mesma altura \(h\) e raios \(r_1<r_2\). Seu volume é a diferença entre os volumes dos dois cilindros:
 
 \[V = \pi r_2^2h - \pi r_1^2h = \pi h\left(r_2^2-r_1^2\right)\]
 
-The expression \(r_2^2-r_1^2\) is a difference of squares that factors as \((r_2+r_1)(r_2-r_1).\) With a few simple algebraic steps we obtain:
+A expressão \(r_2^2-r_1^2\) é uma diferença de quadrados que se fatora como \((r_2+r_1)(r_2-r_1)\). Com alguns passos algébricos simples, obtemos:
 
 \[
 \begin{align}
@@ -51,68 +51,68 @@ V &= \pi h(r_2+r_1)(r_2-r_1) \\[6pt]
 \end{align}
 \]
 
-Here \((r_1+r_2)/2\) is the mean radius of the shell, \(h\) is its height, \(r_2-r_1\) is its thickness. The volume of a cylindrical shell is therefore given by the following expression:
+Aqui \((r_1+r_2)/2\) é o raio médio da casca, \(h\) é sua altura e \(r_2-r_1\) é sua espessura. O volume de uma casca cilíndrica é, portanto, dado pela seguinte expressão:
 
-\[V = 2\pi \cdot (\text{mean radius}) \cdot (\text{height}) \cdot (\text{thickness})\]
+\[V = 2\pi \cdot (\text{raio médio}) \cdot (\text{altura}) \cdot (\text{espessura})\]
 
 
 ![IMG. 2](/diagrams/algebrica/the-shell-method-2.svg)
 
 
-We now divide the interval \([a,b]\) into \(n\) equal subintervals of width \(\Delta x=(b-a)/n,\) determined by the points:
+Agora dividimos o intervalo \([a,b]\) em \(n\) subintervalos iguais de largura \(\Delta x=(b-a)/n\), determinados pelos pontos:
 
 \[a = x_0 < x_1 < \cdots < x_n = b\]
 
-On the generic subinterval \([x_{k-1},x_k]\) we take its midpoint \(x_k^{*}\) as a reference point, and we consider the vertical strip \(R_k\) of the region lying above that subinterval. If \(\Delta x\) is small, the strip differs little from the rectangle of base \(\Delta x\) and height \(f(x_k^{*})-g(x_k^{*}).\)
+No subintervalo genérico \([x_{k-1},x_k]\), tomamos seu ponto médio \(x_k^{*}\) como ponto de referência e consideramos a faixa vertical \(R_k\) da região situada acima desse subintervalo. Se \(\Delta x\) é pequeno, a faixa difere pouco do retângulo de base \(\Delta x\) e altura \(f(x_k^{*})-g(x_k^{*})\).
 
-Rotating that rectangle about the \(y\)-axis gives exactly a cylindrical shell of inner radius \(x_{k-1},\) outer radius \(x_k\) and height \(f(x_k^{*})-g(x_k^{*}).\) The choice of the midpoint turns out to be particularly convenient here, because the mean radius of the shell is precisely:
+Girar esse retângulo em torno do eixo \(y\) produz exatamente uma casca cilíndrica de raio interno \(x_{k-1}\), raio externo \(x_k\) e altura \(f(x_k^{*})-g(x_k^{*})\). A escolha do ponto médio revela-se particularmente conveniente aqui, porque o raio médio da casca é precisamente:
 
 \[\frac{x_{k-1}+x_k}{2} = x_k^{*}\]
 
-The volume of the shell then follows by substituting the mean radius \(x_k^{*},\) the height \(f(x_k^{*})-g(x_k^{*})\) and the thickness \(\Delta x\) into the formula obtained just above, which gives:
+O volume da casca segue então substituindo o raio médio \(x_k^{*}\), a altura \(f(x_k^{*})-g(x_k^{*})\) e a espessura \(\Delta x\) na fórmula obtida logo acima, o que dá:
 
 \[\Delta V_k = 2\pi x_k^{*}\left[f(x_k^{*})-g(x_k^{*})\right]\Delta x\]
 
-Adding the contributions of all the subintervals gives the following approximation to the volume of the solid:
+Somando as contribuições de todos os subintervalos, obtemos a seguinte aproximação para o volume do sólido:
 
 \[V \approx \sum_{k=1}^{n} 2\pi x_k^{*}\left[f(x_k^{*})-g(x_k^{*})\right]\Delta x\]
 
-The right-hand side is a Riemann sum of the function \(2\pi x[f(x)-g(x)],\) which is continuous on \([a,b]\) because it is a product and a difference of continuous functions. The sum therefore converges to the definite integral as \(\Delta x \to 0,\) and the volume of the solid becomes:
+O lado direito é uma soma de Riemann da função \(2\pi x[f(x)-g(x)]\), que é contínua em \([a,b]\) por ser um produto e uma diferença de funções contínuas. A soma, portanto, converge para a integral definida quando \(\Delta x \to 0\), e o volume do sólido torna-se:
 
 \[V = 2\pi\int_a^b x\left[f(x)-g(x)\right] \ dx \tag{2}\]
 
 
-When the region is bounded below by the \(x\)-axis, that is when \(g\) is identically zero, the formula reduces to:
+Quando a região é limitada inferiormente pelo eixo \(x\), isto é, quando \(g\) é identicamente nula, a fórmula se reduz a:
 
 \[V = 2\pi\int_a^b xf(x) \ dx\]
 
-## Rotation about other axes
+## Rotação em torno de outros eixos
 
-As with washers, the construction does not require the axis of revolution to be a coordinate axis. Only the radius and the height of the strip appear in the formula, so it is enough to measure the radius from the actual axis.
+Assim como no caso dos anéis, a construção não exige que o eixo de revolução seja um eixo coordenado. Apenas o raio e a altura da faixa aparecem na fórmula, de modo que basta medir o raio a partir do eixo real.
 
-If the rotation is about the vertical line \(x=c\) with \(c \leq a,\) the region lies entirely to the right of the axis and the radius of the strip is the difference \(x-c.\) From this we obtain that the volume equals:
+Se a rotação é em torno da reta vertical \(x=c\) com \(c \leq a\), a região está inteiramente à direita do eixo e o raio da faixa é a diferença \(x-c\). Daí obtemos que o volume é igual a:
 
 \[V = 2\pi\int_a^b (x-c)\left[f(x)-g(x)\right] \ dx\]
 
-If instead \(c \geq b,\) the region lies entirely to the left of the axis, distances are measured in the opposite direction and the radius becomes \(c-x,\) hence:
+Se, em vez disso, \(c \geq b\), a região está inteiramente à esquerda do eixo, as distâncias são medidas no sentido oposto e o raio passa a ser \(c-x\), logo:
 
 \[V = 2\pi\int_a^b (c-x)\left[f(x)-g(x)\right] \ dx\]
 
-When the rotation is about the \(x\)-axis the roles of the two variables are exchanged. The region has to be described in the form \(q(y) \leq x \leq p(y)\) for \(y \in [a,b],\) with \(0 \leq a.\) The strips are now horizontal and the radius of each one is the ordinate \(y,\) so the volume is:
+Quando a rotação é em torno do eixo \(x\), os papéis das duas variáveis se invertem. A região precisa ser descrita na forma \(q(y) \leq x \leq p(y)\) para \(y \in [a,b]\), com \(0 \leq a\). As faixas agora são horizontais e o raio de cada uma é a ordenada \(y\), de modo que o volume é:
 
 \[V = 2\pi\int_a^b y\left[p(y)-q(y)\right] \ dy\]
 
-If the axis of revolution cuts through the region, the solid generated by the left part overlaps the one generated by the right part. The sum of the volumes of the two pieces would then count the common zone twice, and its volume must therefore be subtracted.
+Se o eixo de revolução atravessa a região, o sólido gerado pela parte esquerda se sobrepõe ao gerado pela parte direita. A soma dos volumes das duas partes contaria então a zona comum duas vezes, e seu volume deve, portanto, ser subtraído.
 
-## Example 1
+## Exemplo 1
 
-By analogy, we repeat the example already seen in the entry on the washer method and compute the volume of the solid generated by rotating the region between the line \(y=x\) and the parabola \(y=x^2\) about the \(y\)-axis.
+Por analogia, repetimos o exemplo já visto no verbete sobre o método dos anéis e calculamos o volume do sólido gerado pela rotação da região entre a reta \(y=x\) e a parábola \(y=x^2\) em torno do eixo \(y\).
 
-The two curves meet when \(x=x^2,\) that is at \(x=0\) and \(x=1,\) and on the interval \([0,1]\) we have \(x^2 \leq x.\) The line is therefore the upper boundary of the region, with \(f(x)=x,\) and the parabola is the lower boundary, with \(g(x)=x^2.\)
+As duas curvas se encontram quando \(x=x^2\), isto é, em \(x=0\) e \(x=1\), e no intervalo \([0,1]\) temos \(x^2 \leq x\). A reta é, portanto, a fronteira superior da região, com \(f(x)=x\), e a parábola é a fronteira inferior, com \(g(x)=x^2\).
 
 ![IMG. 4](/diagrams/algebrica/the-washer-method-4.svg)
 
-The vertical strip at \(x\) has height \(x-x^2\) and lies at distance \(x\) from the axis of revolution. Using the formula we obtain:
+A faixa vertical em \(x\) tem altura \(x-x^2\) e está à distância \(x\) do eixo de revolução. Usando a fórmula, obtemos:
 
 \[
 \begin{align}
@@ -124,15 +124,15 @@ V &= 2\pi\int_0^1 x\left(x-x^2\right) \ dx \\[6pt]
 \end{align}
 \]
 
-The solid therefore has volume \(\pi/6.\) The same value came out of the washer method, as it could hardly be otherwise.
+O sólido tem, portanto, volume \(\pi/6\). O mesmo valor resultou do método dos anéis, como não poderia deixar de ser.
 
-## Example 2
+## Exemplo 2
 
-We now go back to a slightly more awkward region, the one between the \(x\)-axis and the curve \(y=2x^2-x^3,\) and rotate it about the \(y\)-axis.
+Voltamos agora a uma região um pouco mais incômoda, a que fica entre o eixo \(x\) e a curva \(y=2x^2-x^3\), e a giramos em torno do eixo \(y\).
 
-The curve vanishes when \(x^2(2-x)=0,\) that is at \(x=0\) and \(x=2,\) and on \([0,2]\) both factors are positive, so the curve lies above the axis. Our \(f\) and our \(g\) are therefore \(f(x)=2x^2-x^3\) and \(g(x)=0.\)
+A curva se anula quando \(x^2(2-x)=0\), isto é, em \(x=0\) e \(x=2\), e em \([0,2]\) ambos os fatores são positivos, de modo que a curva fica acima do eixo. Nossas \(f\) e \(g\) são, portanto, \(f(x)=2x^2-x^3\) e \(g(x)=0\).
 
-When formula \((2)\) is applied, multiplying the height of the strip by the radius \(x\) raises the degree of the polynomial by one:
+Quando a fórmula \((2)\) é aplicada, multiplicar a altura da faixa pelo raio \(x\) eleva o grau do polinômio em uma unidade:
 
 \[
 \begin{align}
@@ -144,15 +144,15 @@ V &= 2\pi\int_0^2 x\left(2x^2-x^3\right) \ dx \\[6pt]
 \end{align}
 \]
 
-Note what has happened, because it is the central point of the method. The cubic that would have forced us to look for an inverse has stayed exactly as it was, multiplied by \(x,\) and the resulting integral is the integral of a fourth-degree polynomial, which is very simple to evaluate. The shell method has not solved a hard problem, it has simply avoided creating one.
+Observe o que aconteceu, porque é o ponto central do método. A cúbica que nos teria forçado a procurar uma inversa permaneceu exatamente como estava, multiplicada por \(x\), e a integral resultante é a integral de um polinômio de quarto grau, que é muito simples de calcular. O método das cascas não resolveu um problema difícil, simplesmente evitou criar um.
 
-## Example 3
+## Exemplo 3
 
-Consider again the region between \(y=x\) and \(y=x^2\) on \([0,1]\) from Example 1, but rotate it about the vertical line \(x=2.\) The region lies entirely to the left of the axis, since \(1 \leq 2,\) so the radius of the strip is measured from right to left and equals \(2-x.\) The height does not change, because it depends only on the two curves, and remains \(x-x^2.\) The volume is therefore:
+Considere novamente a região entre \(y=x\) e \(y=x^2\) em \([0,1]\) do Exemplo 1, mas gire-a em torno da reta vertical \(x=2\). A região está inteiramente à esquerda do eixo, já que \(1 \leq 2\), então o raio da faixa é medido da direita para a esquerda e é igual a \(2-x\). A altura não muda, porque depende apenas das duas curvas, e permanece \(x-x^2\). O volume é, portanto:
 
 \[V = 2\pi\int_0^1 (2-x)\left(x-x^2\right) \ dx\]
 
-Carrying out the computation gives:
+Efetuando o cálculo, obtemos:
 
 \[
 \begin{align}
@@ -163,27 +163,27 @@ V &= 2\pi\int_0^1 \left(x^3-3x^2+2x\right) \ dx \\[6pt]
 \end{align}
 \]
 
-The volume obtained, equal to \(\pi/2,\) is larger than the value \(\pi/6\) obtained in Example 1, for the same reason as in the corresponding washer example. Moving the region away from the axis of revolution makes each of its points describe a circle of larger radius, and this gives a larger volume.
+O volume obtido, igual a \(\pi/2\), é maior que o valor \(\pi/6\) obtido no Exemplo 1, pela mesma razão do exemplo correspondente com anéis. Afastar a região do eixo de revolução faz com que cada um de seus pontos descreva um círculo de raio maior, e isso produz um volume maior.
 
-## How to choose the method
+## Como escolher o método
 
-We have now come to contemplate three different methods for the same family of problems, each with its own features, and it is reasonable to ask which one to use. Luckily for us the criterion is fairly simple.
+Chegamos agora a contemplar três métodos diferentes para a mesma família de problemas, cada um com suas particularidades, e é razoável perguntar qual usar. Felizmente para nós, o critério é bastante simples.
 
-Discs and washers cut the region perpendicularly to the axis of revolution, so the variable of integration is the one measured parallel to the axis. Shells cut the region parallel to the axis, so the variable of integration is the one measured perpendicular to the axis. Set out in practical terms, the whole thing can be summarised in the following points:
+Discos e anéis cortam a região perpendicularmente ao eixo de revolução, de modo que a variável de integração é a medida paralelamente ao eixo. As cascas cortam a região paralelamente ao eixo, de modo que a variável de integração é a medida perpendicularmente ao eixo. Em termos práticos, tudo isso pode ser resumido nos seguintes pontos:
 
-+ Discs or washers are used for a rotation about the \(x\)-axis with a region described by \(y=f(x),\) or for a rotation about the \(y\)-axis with a region described by \(x=p(y)\)
-+ Shells are used for a rotation about the \(y\)-axis with a region described by \(y=f(x).\) The same holds for a rotation about the \(x\)-axis with a region described by \(x=p(y).\)
++ Discos ou anéis são usados para uma rotação em torno do eixo \(x\) com uma região descrita por \(y=f(x)\), ou para uma rotação em torno do eixo \(y\) com uma região descrita por \(x=p(y)\)
++ Cascas são usadas para uma rotação em torno do eixo \(y\) com uma região descrita por \(y=f(x)\). O mesmo vale para uma rotação em torno do eixo \(x\) com uma região descrita por \(x=p(y)\).
 
-Always keep in mind that, when choosing a method, one should lean towards the one that avoids inverting the functions.
+Tenha sempre em mente que, ao escolher um método, deve-se preferir aquele que evita inverter as funções.
 
 - - -
 
-One last case remains, the one where shells are not merely convenient to set up but indispensable. Consider the region between the \(x\)-axis and the curve \(y=\sin(x^2)\) for \(x \in [0,\sqrt{\pi}],\) rotated about the \(y\)-axis. Applying the shell method the volume becomes:
+Resta um último caso, aquele em que as cascas não são apenas convenientes de montar, mas indispensáveis. Considere a região entre o eixo \(x\) e a curva \(y=\sin(x^2)\) para \(x \in [0,\sqrt{\pi}]\), girada em torno do eixo \(y\). Aplicando o método das cascas, o volume torna-se:
 
 \[V = 2\pi\int_0^{\sqrt{\pi}} x\sin(x^2) \ dx\]
 
-This is a typical integral solved by substitution, setting \(u=x^2,\) from which \(du=2x \ dx.\) The integral becomes:
+Esta é uma integral típica resolvida por substituição, fazendo \(u=x^2\), de onde \(du=2x \ dx\). A integral torna-se:
 
 \[\pi\int_0^{\pi}\sin(u) \ du\]
 
-The computation is immediate and gives \(2\pi.\) Here the shell method made the variable \(x\) appear in the formula, and that factor is what made the substitution possible. Had we used the washer method instead, we would have had to invert \(\sin(x^2)\) (which has no elementary inverse), and we would have been left bogged down in the computation with no way out.
+O cálculo é imediato e dá \(2\pi\). Aqui o método das cascas fez a variável \(x\) aparecer na fórmula, e esse fator foi o que tornou possível a substituição. Se tivéssemos usado o método dos anéis, teríamos de inverter \(\sin(x^2)\) (que não tem inversa elementar), e teríamos ficado atolados no cálculo sem saída.

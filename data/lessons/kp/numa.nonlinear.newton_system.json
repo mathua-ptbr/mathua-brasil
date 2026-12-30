@@ -1,29 +1,29 @@
 [
   {
-    "label": "The step",
-    "section": "The step",
+    "label": "O passo",
+    "section": "O passo",
     "subgoals": [
-      "Evaluate the Jacobian",
-      "Solve the linear system",
-      "Update the iterate"
+      "Calcular o jacobiano",
+      "Resolver o sistema linear",
+      "Atualizar a iterada"
     ]
   },
   {
-    "label": "Local convergence",
-    "section": "Local convergence",
+    "label": "Convergência local",
+    "section": "Convergência local",
     "subgoals": [
-      "Square the error",
-      "State the local condition",
-      "Recognise a singular Jacobian"
+      "Elevar o erro ao quadrado",
+      "Enunciar a condição local",
+      "Reconhecer um jacobiano singular"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the Jacobian entries",
-      "Count the dense solve",
-      "Compare with quasi-Newton"
+      "Contar as entradas do jacobiano",
+      "Contar a resolução densa",
+      "Comparar com quase-Newton"
     ]
   }
 ]

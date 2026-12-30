@@ -1,29 +1,29 @@
 [
   {
-    "label": "Momentum-space k-state counting in a cubic box",
-    "section": "Momentum-space k-state counting in a cubic box",
+    "label": "Contagem de estados k no espaço de momento em uma caixa cúbica",
+    "section": "Contagem de estados k no espaço de momentos em uma caixa cúbica",
     "subgoals": [
-      "Assign k-space volume (2 pi / L)^3 = (2 pi)^3 / V per allowed plane-wave state",
-      "Count total quantum states up to wavevector k as N(k) = g_s V k^3 / (6 pi^2) in 3D",
-      "Verify equivalence between periodic boundary conditions and infinite-well octant counting"
+      "Atribuir volume no espaço k (2 pi / L)^3 = (2 pi)^3 / V por estado de onda plana permitido",
+      "Contar o total de estados quânticos até o vetor de onda k como N(k) = g_s V k^3 / (6 pi^2) em 3D",
+      "Verificar a equivalência entre condições de contorno periódicas e a contagem no octante do poço infinito"
     ]
   },
   {
-    "label": "Energy density of states g(E) in 1D, 2D and 3D",
-    "section": "Energy density of states g(E) in 1D, 2D and 3D",
+    "label": "Densidade de estados em energia g(E) em 1D, 2D e 3D",
+    "section": "Densidade de estados em energia g(E) em 1D, 2D e 3D",
     "subgoals": [
-      "Identify power-law scaling g(E) proportional to E^(d/2 - 1) for non-relativistic particles in d dimensions",
-      "Verify constant g(E) in 2D, square-root g(E) in 3D and inverse-square-root g(E) in 1D",
-      "Convert discrete sums sum_k F(E_k) into energy integrals int F(E) g(E) dE"
+      "Identificar a lei de potência g(E) proporcional a E^(d/2 - 1) para partículas não relativísticas em d dimensões",
+      "Verificar g(E) constante em 2D, g(E) com raiz quadrada em 3D e g(E) com inverso da raiz quadrada em 1D",
+      "Converter somas discretas sum_k F(E_k) em integrais em energia int F(E) g(E) dE"
     ]
   },
   {
-    "label": "Spin degeneracy and relativistic linear-dispersion DOS",
-    "section": "Spin degeneracy and relativistic linear-dispersion DOS",
+    "label": "Degenerescência de spin e densidade de estados relativística com dispersão linear",
+    "section": "Degenerescência de spin e densidade de estados relativística com dispersão linear",
     "subgoals": [
-      "Include spin or polarization degeneracy factor g_s = 2s + 1 (or 2 for photons)",
-      "Derive g(E) proportional to E^2 in 3D for ultra-relativistic particles or photons (E = hbar c k)",
-      "Scale state counts when box volume V or cutoff energy E changes"
+      "Incluir o fator de degenerescência de spin ou polarização g_s = 2s + 1 (ou 2 para fótons)",
+      "Deduzir g(E) proporcional a E^2 em 3D para partículas ultra-relativísticas ou fótons (E = hbar c k)",
+      "Escalar as contagens de estados quando o volume da caixa V ou a energia de corte E muda"
     ]
   }
 ]

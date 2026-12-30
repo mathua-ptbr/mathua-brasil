@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cheap iterations",
-    "section": "Cheap iterations",
+    "label": "Iterações baratas",
+    "section": "Iterações baratas",
     "subgoals": [
-      "Cost one gradient",
-      "Compare with a factorisation",
-      "Predict the step time"
+      "Custa um gradiente",
+      "Comparar com uma fatoração",
+      "Prever o tempo do passo"
     ]
   },
   {
-    "label": "Memory",
-    "section": "Memory",
+    "label": "Memória",
+    "section": "Memória",
     "subgoals": [
-      "Count vectors",
-      "Compare with Newton",
-      "Fit a memory budget"
+      "Contar vetores",
+      "Comparar com Newton",
+      "Ajustar a um orçamento de memória"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "Read the condition number",
-      "Predict iterations",
-      "Choose an accelerator"
+      "Ler o número de condição",
+      "Prever iterações",
+      "Escolher um acelerador"
     ]
   }
 ]

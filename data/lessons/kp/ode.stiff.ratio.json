@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Identify the extreme eigenvalues",
-      "Form the ratio",
-      "Read the time-scale spread"
+      "Identificar os autovalores extremos",
+      "Formar a razão",
+      "Ler a dispersão das escalas de tempo"
     ]
   },
   {
-    "label": "Why explicit methods suffer",
-    "section": "Why explicit methods suffer",
+    "label": "Por que os métodos explícitos sofrem",
+    "section": "Por que os métodos explícitos sofrem",
     "subgoals": [
-      "Write the stability bound",
-      "Compare step to fast rate",
-      "Explain the wasted steps"
+      "Escrever o limite de estabilidade",
+      "Comparar o passo com a taxa rápida",
+      "Explicar os passos desperdiçados"
     ]
   },
   {
-    "label": "The symptom",
-    "section": "The symptom",
+    "label": "O sintoma",
+    "section": "O sintoma",
     "subgoals": [
-      "Observe the step count",
-      "Change the tolerance",
-      "Confirm the stability limit"
+      "Observar a contagem de passos",
+      "Alterar a tolerância",
+      "Confirmar o limite de estabilidade"
     ]
   }
 ]

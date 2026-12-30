@@ -1,15 +1,15 @@
-# Strong Connectivity
+# Conectividade forte
 
-**Strongly connected:** A directed graph is strongly connected when every vertex can reach every other vertex by a directed path.
+**Fortemente conexo:** Um grafo direcionado é fortemente conexo quando todo vértice pode alcançar qualquer outro vértice por um caminho direcionado.
 
-## Reachability both ways
+## Alcançabilidade nos dois sentidos
 
-Strong connectivity requires reachability in both directions for every ordered pair of vertices. It is stronger than connectivity of the underlying undirected graph: a directed path whose edges all point one way is connected but not strongly connected. A strongly connected component is a maximal set of vertices that are mutually reachable, and the components partition the vertices of the digraph.
+A conectividade forte exige alcançabilidade nos dois sentidos para todo par ordenado de vértices. Ela é mais forte que a conectividade do grafo não direcionado subjacente: um caminho direcionado cujas arestas apontam todas em um único sentido é conexo, mas não fortemente conexo. Uma componente fortemente conexa é um conjunto maximal de vértices mutuamente alcançáveis, e as componentes particionam os vértices do dígrafo.
 
-## Worked: the condensation
+## Resolvido: a condensação
 
-Contract each strongly connected component to a single vertex and keep the edges that run between components. The result is the condensation of the digraph, and it is always acyclic: a directed cycle among components would make them mutually reachable and merge them. For example, two directed cycles joined by a single one-way edge give a condensation that is a two-vertex path. The condensation is therefore a DAG whose vertices summarise the reachability structure.
+Contraia cada componente fortemente conexa em um único vértice e mantenha as arestas que ligam as componentes entre si. O resultado é a condensação do dígrafo, e ela é sempre acíclica: um ciclo direcionado entre componentes tornaria essas componentes mutuamente alcançáveis e as fundiria. Por exemplo, dois ciclos direcionados unidos por uma única aresta de mão única dão uma condensação que é um caminho de dois vértices. A condensação é, portanto, um DAG cujos vértices resumem a estrutura de alcançabilidade.
 
-## Testing strong connectivity
+## Testando a conectividade forte
 
-Linear-time algorithms find the components: Tarjan's algorithm uses one depth-first search and a stack, and Kosaraju's algorithm runs a depth-first search, then another on the reversed graph. Reversing every edge preserves strong connectivity, so a single search from any vertex, plus a search from that vertex in the reversed graph, decides strong connectivity in two passes. The condensation also gives a necessary condition for a directed graph to have a topological order over its components.
+Algoritmos de tempo linear encontram as componentes: o algoritmo de Tarjan usa uma única busca em profundidade e uma pilha, e o algoritmo de Kosaraju executa uma busca em profundidade e, em seguida, outra no grafo invertido. Inverter todas as arestas preserva a conectividade forte, de modo que uma única busca a partir de qualquer vértice, mais uma busca a partir desse vértice no grafo invertido, decide a conectividade forte em duas passagens. A condensação também fornece uma condição necessária para que um grafo direcionado tenha uma ordenação topológica sobre suas componentes.

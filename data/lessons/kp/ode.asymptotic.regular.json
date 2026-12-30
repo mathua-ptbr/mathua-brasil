@@ -1,29 +1,29 @@
 [
   {
-    "label": "The expansion",
-    "section": "The expansion",
+    "label": "A expansão",
+    "section": "A expansão",
     "subgoals": [
-      "Write the series",
-      "Substitute into the equation",
-      "Collect each power"
+      "Escrever a série",
+      "Substituir na equação",
+      "Coletar cada potência"
     ]
   },
   {
-    "label": "Order by order",
-    "section": "Order by order",
+    "label": "Ordem por ordem",
+    "section": "Ordem por ordem",
     "subgoals": [
-      "Solve the leading problem",
-      "Form the correction forcing",
-      "Solve the linear correction"
+      "Resolver o problema principal",
+      "Formar o termo forçante da correção",
+      "Resolver a correção linear"
     ]
   },
   {
-    "label": "Validity",
-    "section": "Validity",
+    "label": "Validade",
+    "section": "Validade",
     "subgoals": [
-      "Compare correction to leading term",
-      "Locate a vanishing leading term",
-      "Decide whether the expansion is uniform"
+      "Comparar a correção com o termo principal",
+      "Localizar um termo principal que se anula",
+      "Decidir se a expansão é uniforme"
     ]
   }
 ]

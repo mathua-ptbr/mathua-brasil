@@ -1,193 +1,193 @@
-# Integral of Rational Functions
+# Integral de Funções Racionais
 
 
-## Integration of rational functions with polynomial division
+## Integração de funções racionais com divisão de polinômios
 
-A rational function is the quotient of two polynomials, and the corresponding indefinite integral takes the general form:
+Uma função racional é o quociente de dois polinômios, e a integral indefinida correspondente assume a forma geral:
 
 \[
-\int \frac{N(x)}{D(x)} \\, dx
+\int \frac{N(x)}{D(x)} \, dx
 \]
 
-where \(N(x)\) and \(D(x)\) are polynomials with real coefficients, and \(D(x)\) is not identically zero. The strategy for computing an integral of this kind depends on the relation between the degrees of the numerator and the denominator. We begin by examining the case in which the degree of \(N(x)\) is greater than or equal to the degree of \(D(x)\).
+em que \(N(x)\) e \(D(x)\) são polinômios com coeficientes reais, e \(D(x)\) não é identicamente nulo. A estratégia para calcular uma integral desse tipo depende da relação entre os graus do numerador e do denominador. Começamos examinando o caso em que o grau de \(N(x)\) é maior ou igual ao grau de \(D(x)\).
 
 
-From the general properties of polynomials, we know that it is always possible to perform the division of a polynomial \(N(x)\) by a non-zero polynomial \(D(x)\). The result of this operation consists of two polynomials:
+A partir das propriedades gerais dos polinômios, sabemos que é sempre possível realizar a divisão de um polinômio \(N(x)\) por um polinômio não nulo \(D(x)\). O resultado dessa operação é composto por dois polinômios:
 
-- A quotient polynomial \( Q(x) \).  
-- A remainder polynomial \( R(x) \), where the degree of \( R(x) \) is strictly less than the degree of \( D(x) \).
+- Um polinômio quociente \( Q(x) \).  
+- Um polinômio resto \( R(x) \), em que o grau de \( R(x) \) é estritamente menor que o grau de \( D(x) \).
 
-This process leads us to obtain a polynomial in the form:
+Esse processo nos leva a obter um polinômio na forma:
 \[N(x) = Q(x) D(x) + R(x) \]
 
-Dividing both sides by \(D(x)\), we obtain:
+Dividindo ambos os lados por \(D(x)\), obtemos:
 \[\frac{N(x)}{D(x)} = Q(x) + \frac{R(x)}{D(x)} \]
 
-If we compute the integral, we obtain:
-\[\int\frac{N(x)}{D(x)}\\,dx = \int Q(x)\\,dx + \int \frac{R(x)}{D(x)}\\,dx \]
+Se calcularmos a integral, obtemos:
+\[\int\frac{N(x)}{D(x)}\,dx = \int Q(x)\,dx + \int \frac{R(x)}{D(x)}\,dx \]
 
 
-What guides the choice of method is the comparison between the degrees of the numerator and 
-the denominator. If \(\deg N(x) \geq \deg D(x)\), the rational function is improper and 
-must first be reduced by polynomial long division. Only after this preliminary step does the 
-integral take a manageable form.
+O que orienta a escolha do método é a comparação entre os graus do numerador e 
+do denominador. Se \(\deg N(x) \geq \deg D(x)\), a função racional é imprópria e 
+deve primeiro ser reduzida por meio da divisão longa de polinômios. Somente após esse passo preliminar a 
+integral assume uma forma administrável.
 
-If instead \(\deg N(x) < \deg D(x)\), the rational function is already proper, and 
-attention shifts to the factorization of the denominator. Its algebraic structure dictates 
-the technique:
+Se, por outro lado, \(\deg N(x) < \deg D(x)\), a função racional já é própria, e 
+a atenção se volta para a fatoração do denominador. Sua estrutura algébrica determina 
+a técnica:
 
-+ when the denominator is a single linear factor, a simple substitution typically settles the integral immediately;
-+ when it splits into distinct linear factors, decomposing into partial fractions converts the expression into a sum of elementary terms;
-+ when a linear factor is repeated, each power of that factor generates its own term in the decomposition, forming a small hierarchy of fractions;
-+ when an irreducible quadratic factor is present, the path runs through completing the square and naturally leads to an inverse tangent term.
++ quando o denominador é um único fator linear, uma substituição simples geralmente resolve a integral imediatamente;
++ quando ele se decompõe em fatores lineares distintos, a decomposição em frações parciais converte a expressão em uma soma de termos elementares;
++ quando um fator linear é repetido, cada potência desse fator gera seu próprio termo na decomposição, formando uma pequena hierarquia de frações;
++ quando há um fator quadrático irredutível presente, o caminho passa por completar o quadrado e leva naturalmente a um termo de arco-tangente.
 
-> Once the rational function has been reduced to the proper case, the denominator governs the entire strategy. Its factorization over the real numbers determines the structure of the partial fraction decomposition. Integration then becomes a systematic reduction to logarithmic and inverse trigonometric primitives.
+> Uma vez que a função racional foi reduzida ao caso próprio, o denominador governa toda a estratégia. Sua fatoração sobre os números reais determina a estrutura da decomposição em frações parciais. A integração então se torna uma redução sistemática a primitivas logarítmicas e trigonométricas inversas.
 
-## Example 1
+## Exemplo 1
 
-Let's compute the integral of the rational function:
+Vamos calcular a integral da função racional:
 
 \[
-\int \frac{x^3 + x + 1}{x^2 + 1} \\, dx
+\int \frac{x^3 + x + 1}{x^2 + 1} \, dx
 \]
 
-First, we proceed with the division between the numerator and the denominator, obtaining:
+Primeiro, procedemos com a divisão entre o numerador e o denominador, obtendo:
 
 \[
 \begin{array}{rrrr|ll}
-+x^3 & +0x^2 & +x & +1 & \\,+x^2 + 1 & \\\\[6pt]
--x^3 & & -x & & \\,+x & \\\\[6pt]
++x^3 & +0x^2 & +x & +1 & \,+x^2 + 1 & \\[6pt]
+-x^3 & & -x & & \,+x & \\[6pt]
 \hline
 & & & +1 & &
 \end{array}
 \]
 
-From the division, we obtain:
+Da divisão, obtemos:
 
 \[
 Q(x) = x \qquad R(x) = 1
 \]
 
-> To learn more about the method of dividing two polynomials, refer to the relevant section on polynomials.
+> Para saber mais sobre o método de divisão de dois polinômios, consulte a seção relevante sobre polinômios.
 
 
-We can rewrite our integral as:
+Podemos reescrever nossa integral como:
 
 \[
-\int \frac{x^3 + x + 1}{x^2 + 1} \\, dx = \int x \\, dx + \int \frac{1}{x^2 + 1} \\, dx
+\int \frac{x^3 + x + 1}{x^2 + 1} \, dx = \int x \, dx + \int \frac{1}{x^2 + 1} \, dx
 \]
 
-Solving the integral, we obtain:
+Resolvendo a integral, obtemos:
 
 \[\frac{x^2}{2} + \arctan(x) + c\]
 
-## Integrals with linear denominators
+## Integrais com denominadores lineares
 
-The simplest case of a proper rational function occurs when the denominator is a polynomial of degree one. The integral then takes the form:
-
-\[
-\int \frac{c}{ax + b} \\, dx
-\]
-
-where \(a\), \(b\), and \(c\) are real constants with \(a \neq 0\). The numerator is a constant, and the degree condition \(\deg N(x) < \deg D(x)\) is automatically satisfied.
-
-An integral of this type is solved by the method of substitution. Setting \(t = ax + b\), we have \(dt = a \\, dx\), and the integral becomes:
+O caso mais simples de uma função racional própria ocorre quando o denominador é um polinômio de grau um. A integral então assume a forma:
 
 \[
-\int \frac{c}{ax + b} \\, dx = \frac{c}{a} \int \frac{1}{t} \\, dt = \frac{c}{a} \ln|t| + k
+\int \frac{c}{ax + b} \, dx
 \]
 
-Returning to the original variable, we obtain the general formula:
+em que \(a\), \(b\) e \(c\) são constantes reais com \(a \neq 0\). O numerador é uma constante, e a condição de grau \(\deg N(x) < \deg D(x)\) é automaticamente satisfeita.
+
+Uma integral desse tipo é resolvida pelo método de substituição. Fazendo \(t = ax + b\), temos \(dt = a \, dx\), e a integral se torna:
 
 \[
-\int \frac{c}{ax + b} \\, dx = \frac{c}{a} \ln|ax + b| + k
+\int \frac{c}{ax + b} \, dx = \frac{c}{a} \int \frac{1}{t} \, dt = \frac{c}{a} \ln|t| + k
 \]
 
-The absolute value is essential, since the linear expression \(ax + b\) changes sign at \(x = -b/a\) and the natural logarithm is defined only for positive arguments. The formula holds on any interval that does not contain this point, where the integrand is otherwise continuous. This case also serves as a building block for the more general situation. Once a proper rational function has been decomposed into partial fractions, every term whose denominator is a simple linear factor reduces to an integral of the form considered here. The logarithmic primitive obtained above therefore appears repeatedly in the rest of the discussion.
-
-## Example 2
-
-Let's compute the integral of the rational function:
+Retornando à variável original, obtemos a fórmula geral:
 
 \[
-\int \frac{2}{6x + 1} \\, dx
+\int \frac{c}{ax + b} \, dx = \frac{c}{a} \ln|ax + b| + k
+\]
+
+O valor absoluto é essencial, pois a expressão linear \(ax + b\) muda de sinal em \(x = -b/a\) e o logaritmo natural é definido apenas para argumentos positivos. A fórmula vale em qualquer intervalo que não contenha esse ponto, onde o integrando é contínuo. Esse caso também serve como bloco de construção para a situação mais geral. Uma vez que uma função racional própria tenha sido decomposta em frações parciais, todo termo cujo denominador é um fator linear simples se reduz a uma integral da forma considerada aqui. A primitiva logarítmica obtida acima, portanto, aparece repetidamente no restante da discussão.
+
+## Exemplo 2
+
+Vamos calcular a integral da função racional:
+
+\[
+\int \frac{2}{6x + 1} \, dx
 \]
 
 
-We apply the substitution \(t = 6x + 1\). Differentiating both sides with respect to \(x\), we have:
+Aplicamos a substituição \(t = 6x + 1\). Derivando ambos os lados em relação a \(x\), temos:
 
 \[
 \frac{dt}{dx} = 6 \quad \Rightarrow \quad dx = \frac{dt}{6}
 \]
 
-Replacing these expressions into the integral, we obtain:
+Substituindo essas expressões na integral, obtemos:
 
 \[
-\int \frac{2}{6x + 1} \\, dx = \int \frac{2}{t} \cdot \frac{dt}{6} = \frac{1}{3} \int \frac{1}{t} \\, dt
+\int \frac{2}{6x + 1} \, dx = \int \frac{2}{t} \cdot \frac{dt}{6} = \frac{1}{3} \int \frac{1}{t} \, dt
 \]
 
-The remaining integral is one of the elementary forms recalled among the indefinite integrals, and its primitive is the natural logarithm of the absolute value of \(t\). We therefore have:
+A integral restante é uma das formas elementares recordadas entre as integrais indefinidas, e sua primitiva é o logaritmo natural do valor absoluto de \(t\). Temos, portanto:
 
 \[
-\frac{1}{3} \int \frac{1}{t} \\, dt = \frac{1}{3} \ln|t| + c
+\frac{1}{3} \int \frac{1}{t} \, dt = \frac{1}{3} \ln|t| + c
 \]
 
 
-Returning to the original variable by substituting \(t = 6x + 1\), we obtain the final result:
+Retornando à variável original pela substituição \(t = 6x + 1\), obtemos o resultado final:
 
 \[
 \frac{1}{3} \ln|6x + 1| + c
 \]
 
-## Partial fraction decomposition 
+## Decomposição em frações parciais 
 
-In many situations, the integral of a rational function cannot be computed directly by inspection. Even when the expression appears relatively simple, algebraic manipulations may not reveal an immediate antiderivative. In such cases, the method of partial fraction decomposition provides a systematic way to rewrite the function as a sum of elementary terms whose integrals are well known. By decomposing the rational function into simpler components, we obtain a representation that is far more suitable for integration. To illustrate the idea in a setting different from the earlier examples, consider the integral:
+Em muitas situações, a integral de uma função racional não pode ser calculada diretamente por inspeção. Mesmo quando a expressão parece relativamente simples, manipulações algébricas podem não revelar uma primitiva imediata. Nesses casos, o método de decomposição em frações parciais fornece uma maneira sistemática de reescrever a função como uma soma de termos elementares cujas integrais são bem conhecidas. Ao decompor a função racional em componentes mais simples, obtemos uma representação muito mais adequada para a integração. Para ilustrar a ideia em um contexto diferente dos exemplos anteriores, considere a integral:
 
 \[
-\int \frac{7x + 13}{(x - 1)(3x + 2)} \\, dx
+\int \frac{7x + 13}{(x - 1)(3x + 2)} \, dx
 \]
 
-At first glance, the structure of this expression does not suggest an obvious primitive. However, once we decompose the integrand into partial fractions, the computation becomes straightforward. We begin by writing
+À primeira vista, a estrutura dessa expressão não sugere uma primitiva óbvia. No entanto, uma vez que decompomos o integrando em frações parciais, o cálculo se torna direto. Começamos escrevendo
 
 \[ \tag{1}
 \frac{7x + 13}{(x - 1)(3x + 2)} =
 \frac{A}{x - 1} + \frac{B}{3x + 2}
 \]
 
-Multiplying both sides by \((x - 1)(3x + 2)\) yields the identity:
+Multiplicando ambos os lados por \((x - 1)(3x + 2)\), obtemos a identidade:
 
 \[
 7x + 13 = A(3x + 2) + B(x - 1)
 \]
 
-which allows us to determine the coefficients \(A\) and \(B\). Evaluating at the convenient values \(x = 1\) and \(x = -2/3\), we obtain:
+o que nos permite determinar os coeficientes \(A\) e \(B\). Calculando nos valores convenientes \(x = 1\) e \(x = -2/3\), obtemos:
 
 \[
 A = 4 \qquad B = -5
 \]
 
-Thus, by substituting the values obtained into identity 1, we obtain:
+Assim, substituindo os valores obtidos na identidade 1, obtemos:
 
 \[
 \frac{7x + 13}{(x - 1)(3x + 2)} = \frac{4}{x - 1} - \frac{5}{3x + 2}
 \]
 
-At this point the integral becomes:
+Nesse ponto, a integral se torna:
 
 \[
 \int \left( \frac{4}{x - 1} - \frac{5}{3x + 2} \right) dx
 \]
 
-and by the linearity of the integral we may treat each term separately:
+e, pela linearidade da integral, podemos tratar cada termo separadamente:
 
 \[
-4 \int \frac{1}{x - 1} \\, dx
+4 \int \frac{1}{x - 1} \, dx
 \]
 \[
-5 \int \frac{1}{3x + 2} \\, dx
+5 \int \frac{1}{3x + 2} \, dx
 \]
 
-Both integrals reduce to elementary logarithmic forms:
+Ambas as integrais se reduzem a formas logarítmicas elementares:
 
 \[
 4 \ln|x - 1| + c_1
@@ -196,221 +196,221 @@ Both integrals reduce to elementary logarithmic forms:
 \frac{5}{3} \ln|3x + 2| + c_2
 \]
 
-Combining the constants and simplifying, we obtain the antiderivative:
+Combinando as constantes e simplificando, obtemos a primitiva:
 
 \[
 4 \ln|x - 1| -\frac{5}{3} \ln|3x + 2| + c
 \]
 
-> This example shows how a rational function that initially presents no clear path to integration becomes entirely tractable once rewritten in partial fractions. The method transforms the integral into a collection of standard forms, making the computation both systematic and transparent.
+> Este exemplo mostra como uma função racional que inicialmente não apresenta um caminho claro para a integração se torna totalmente tratável uma vez reescrita em frações parciais. O método transforma a integral em uma coleção de formas padrão, tornando o cálculo tanto sistemático quanto transparente.
 
-## Repeated linear factors
+## Fatores lineares repetidos
 
-When the denominator of a rational function contains a linear factor raised to a power greater than one, the decomposition into partial fractions requires a structural adjustment. A single term of the form \(\frac{A}{x - r}\) is no longer sufficient to capture the behaviour of the function near the repeated root. Each power of the factor must contribute its own term to the decomposition.
+Quando o denominador de uma função racional contém um fator linear elevado a uma potência maior que um, a decomposição em frações parciais exige um ajuste estrutural. Um único termo da forma \(\frac{A}{x - r}\) não é mais suficiente para capturar o comportamento da função próximo à raiz repetida. Cada potência do fator deve contribuir com seu próprio termo na decomposição.
 
-If the denominator contains the factor \((x - r)^k\), the corresponding contribution to the partial fraction decomposition is:
+Se o denominador contém o fator \((x - r)^k\), a contribuição correspondente para a decomposição em frações parciais é:
 
 \[
 \frac{A_1}{x - r} + \frac{A_2}{(x - r)^2} + \dots + \frac{A_k}{(x - r)^k}
 \]
 
-Each numerator is a constant, and the denominators range over all powers of \((x - r)\) from the first up to the multiplicity \(k\). Omitting any of these terms would, in general, make the system of equations for the coefficients inconsistent.
+Cada numerador é uma constante, e os denominadores percorrem todas as potências de \((x - r)\) desde a primeira até a multiplicidade \(k\). Omitir qualquer um desses termos tornaria, em geral, o sistema de equações para os coeficientes inconsistente.
 
-Once the decomposition has been written, the integration proceeds term by term. The first contribution produces a logarithm, while every term of the form \(\frac{A_j}{(x - r)^j}\) with \(j \geq 2\) integrates to a power of \((x - r)\) with negative exponent. More precisely:
-
-\[
-\int \frac{1}{(x - r)^j} \\, dx = \frac{(x - r)^{1 - j}}{1 - j} + c \qquad (j \geq 2)
-\]
-
-The logarithmic term therefore appears only once, associated with the simple power, whereas the higher powers contribute rational expressions without logarithms.
-
-## Example 3
-
-Consider the integral:
+Uma vez que a decomposição foi escrita, a integração prossegue termo a termo. A primeira contribuição produz um logaritmo, enquanto todo termo da forma \(\frac{A_j}{(x - r)^j}\) com \(j \geq 2\) se integra a uma potência de \((x - r)\) com expoente negativo. Mais precisamente:
 
 \[
-\int \frac{3x + 1}{(x - 1)^2 (x + 2)} \\, dx
+\int \frac{1}{(x - r)^j} \, dx = \frac{(x - r)^{1 - j}}{1 - j} + c \qquad (j \geq 2)
 \]
 
-The denominator contains the factor \(x - 1\) with multiplicity two and the simple factor \(x + 2\). According to the general rule for repeated linear factors, the partial fraction decomposition takes the form:
+O termo logarítmico, portanto, aparece apenas uma vez, associado à potência simples, enquanto as potências mais altas contribuem com expressões racionais sem logaritmos.
+
+## Exemplo 3
+
+Considere a integral:
+
+\[
+\int \frac{3x + 1}{(x - 1)^2 (x + 2)} \, dx
+\]
+
+O denominador contém o fator \(x - 1\) com multiplicidade dois e o fator simples \(x + 2\). De acordo com a regra geral para fatores lineares repetidos, a decomposição em frações parciais assume a forma:
 
 \[
 \frac{3x + 1}{(x - 1)^2 (x + 2)} = \frac{A}{x - 1} + \frac{B}{(x - 1)^2} + \frac{C}{x + 2}
 \]
 
-Multiplying both sides by the common denominator \((x - 1)^2 (x + 2)\), we obtain the polynomial identity:
+Multiplicando ambos os lados pelo denominador comum \((x - 1)^2 (x + 2)\), obtemos a identidade polinomial:
 
 \[
 3x + 1 = A(x - 1)(x + 2) + B(x + 2) + C(x - 1)^2
 \]
 
-To determine the coefficients we evaluate the identity at convenient values of \(x\). Substituting \(x = 1\) eliminates every term containing the factor \(x - 1\), and the identity reduces to \(4 = 3B\). From this relation we obtain:
+Para determinar os coeficientes, calculamos a identidade em valores convenientes de \(x\). Substituindo \(x = 1\), eliminamos todo termo que contém o fator \(x - 1\), e a identidade se reduz a \(4 = 3B\). Dessa relação, obtemos:
 
 \[
 B = \frac{4}{3}
 \]
 
-Substituting \(x = -2\) eliminates every term containing the factor \(x + 2\), and the identity reduces to \(-5 = 9C\). From this relation we obtain:
+Substituindo \(x = -2\), eliminamos todo termo que contém o fator \(x + 2\), e a identidade se reduz a \(-5 = 9C\). Dessa relação, obtemos:
 
 \[
 C = -\frac{5}{9}
 \]
 
-The remaining coefficient \(A\) cannot be obtained by direct substitution, since no value of \(x\) simultaneously cancels all the terms that depend on \(A\). The standard approach in this situation is to compare the coefficients of the highest power of \(x\) on both sides of the identity. The left-hand side contains no term in \(x^2\), so its coefficient is zero. On the right-hand side, expanding the products shows that the coefficient of \(x^2\) is \(A + C\). Setting the two expressions equal gives the relation \(A + C = 0\), from which we deduce:
+O coeficiente restante \(A\) não pode ser obtido por substituição direta, pois nenhum valor de \(x\) cancela simultaneamente todos os termos que dependem de \(A\). A abordagem padrão nessa situação é comparar os coeficientes da maior potência de \(x\) em ambos os lados da identidade. O lado esquerdo não contém termo em \(x^2\), então seu coeficiente é zero. No lado direito, expandindo os produtos, vemos que o coeficiente de \(x^2\) é \(A + C\). Igualando as duas expressões, obtemos a relação \(A + C = 0\), da qual deduzimos:
 
 \[
 A = \frac{5}{9}
 \]
 
-Substituting the values just obtained into the decomposition, we have:
+Substituindo os valores recém-obtidos na decomposição, temos:
 
 \[
 \frac{3x + 1}{(x - 1)^2 (x + 2)} = \frac{5/9}{x - 1} + \frac{4/3}{(x - 1)^2} - \frac{5/9}{x + 2}
 \]
 
-The integral now splits into three terms, each of which admits a known primitive. Applying the linearity of the integral we obtain:
+A integral agora se divide em três termos, cada um dos quais admite uma primitiva conhecida. Aplicando a linearidade da integral, obtemos:
 
 \[
-\frac{5}{9} \int \frac{1}{x - 1} \\, dx + \frac{4}{3} \int \frac{1}{(x - 1)^2} \\, dx - \frac{5}{9} \int \frac{1}{x + 2} \\, dx
+\frac{5}{9} \int \frac{1}{x - 1} \, dx + \frac{4}{3} \int \frac{1}{(x - 1)^2} \, dx - \frac{5}{9} \int \frac{1}{x + 2} \, dx
 \]
 
-The first and the third integrals produce logarithmic primitives, while the second integral produces a rational expression with negative exponent.
+A primeira e a terceira integrais produzem primitivas logarítmicas, enquanto a segunda integral produz uma expressão racional com expoente negativo.
 
-Combining the contributions, an antiderivative of the original rational function is:
+Combinando as contribuições, uma primitiva da função racional original é:
 
 \[
 \frac{5}{9} \ln|x - 1| - \frac{4}{3} \cdot \frac{1}{x - 1} - \frac{5}{9} \ln|x + 2| + c
 \]
 
-The final expression shows how the two distinct powers of the factor \(x - 1\) generate primitives of different nature, a logarithm from the simple power and a rational term from the squared power.
+A expressão final mostra como as duas potências distintas do fator \(x - 1\) geram primitivas de naturezas diferentes, um logaritmo a partir da potência simples e um termo racional a partir da potência ao quadrado.
 
-> The repeated factor \((x - 1)^2\) contributes two distinct terms to the antiderivative. Only the simple power produces a logarithm, whereas the higher power yields a rational expression with negative exponent. The same pattern applies to every linear factor of multiplicity greater than one.
+> O fator repetido \((x - 1)^2\) contribui com dois termos distintos para a primitiva. Apenas a potência simples produz um logaritmo, enquanto a potência mais alta gera uma expressão racional com expoente negativo. O mesmo padrão se aplica a todo fator linear de multiplicidade maior que um.
 
-## Irreducible quadratic factors in the denominator
+## Fatores quadráticos irredutíveis no denominador
 
-Not every polynomial splits into linear factors over the real numbers. A quadratic expression \(ax^2 + bx + c\) whose discriminant satisfies \(b^2 - 4ac < 0\) has no real roots. In concrete terms, this means it cannot be written as \((x - r_1)(x - r_2)\) with \(r_1, r_2 \in \mathbb{R}\). 
+Nem todo polinômio se decompõe em fatores lineares sobre os números reais. Uma expressão quadrática \(ax^2 + bx + c\) cujo discriminante satisfaz \(b^2 - 4ac < 0\) não tem raízes reais. Em termos concretos, isso significa que ela não pode ser escrita como \((x - r_1)(x - r_2)\) com \(r_1, r_2 \in \mathbb{R}\). 
 
-Over the real field, such a quadratic is said to be irreducible. When a factor of this type appears in the denominator of a rational function, the strategy for partial fraction decomposition changes slightly. In the linear case, each factor \((x - r)\) gives rise to a term of the form: 
+Sobre o corpo dos reais, tal quadrática é dita irredutível. Quando um fator desse tipo aparece no denominador de uma função racional, a estratégia para a decomposição em frações parciais muda ligeiramente. No caso linear, cada fator \((x - r)\) dá origem a um termo da forma: 
 
 \[\frac{A}{x - r}\]
 
-Here there are no real roots to attach such terms to. The quadratic must therefore remain intact in the denominator. For this reason, an irreducible quadratic factor \(ax^2 + bx + c\) contributes a term of the form:
+Aqui não há raízes reais às quais associar tais termos. A quadrática deve, portanto, permanecer intacta no denominador. Por essa razão, um fator quadrático irredutível \(ax^2 + bx + c\) contribui com um termo da forma:
 
 \[\frac{Ax + B}{ax^2 + bx + c}\]
 
-The numerator must have degree strictly smaller than the denominator, and in the quadratic case that means degree one. Using only a constant would not provide enough flexibility to match the original rational function. Once the decomposition is complete, integration typically proceeds by rewriting the quadratic denominator through completing the square. After an appropriate change of variable, one arrives at an expression of the type:
+O numerador deve ter grau estritamente menor que o denominador, e, no caso quadrático, isso significa grau um. Usar apenas uma constante não forneceria flexibilidade suficiente para igualar a função racional original. Uma vez que a decomposição está completa, a integração geralmente prossegue reescrevendo o denominador quadrático por meio do completamento de quadrados. Após uma mudança de variável apropriada, chega-se a uma expressão do tipo:
 
-\[\int \frac{1}{u^2 + a^2} \\, du\]
+\[\int \frac{1}{u^2 + a^2} \, du\]
 
-whose antiderivative is
+cuja primitiva é
 
-\[\frac{1}{a}\arctan\\!\left(\frac{u}{a}\right) + c\]
+\[\frac{1}{a}\arctan\!\left(\frac{u}{a}\right) + c\]
 
-The appearance of the arctangent reflects the geometric structure encoded in the expression \(u^2 + a^2\), which cannot vanish over the real numbers and corresponds, analytically, to the derivative of the inverse tangent function.
+O aparecimento do arco-tangente reflete a estrutura geométrica codificada na expressão \(u^2 + a^2\), que não pode se anular sobre os números reais e corresponde, analiticamente, à derivada da função arco-tangente.
 
-## Example 4
+## Exemplo 4
 
-Consider the following integral:
+Considere a seguinte integral:
 
-\[\int \frac{5x^2 + 3x - 2}{(x + 1)(x^2 + 2x + 3)} \\, dx\]
+\[\int \frac{5x^2 + 3x - 2}{(x + 1)(x^2 + 2x + 3)} \, dx\]
 
-The denominator is already written as a product. One factor, \(x + 1\), is linear. The other, \(x^2 + 2x + 3\), deserves a closer look. Its discriminant is:
+O denominador já está escrito como um produto. Um fator, \(x + 1\), é linear. O outro, \(x^2 + 2x + 3\), merece uma análise mais atenta. Seu discriminante é:
 
 \[\Delta = 2^2 - 4 \cdot 1 \cdot 3 = 4 - 12 = -8 < 0\]
 
-so it has no real zeros and is irreducible over \(\mathbb{R}\). This immediately determines the shape of the partial fraction decomposition:
+portanto, ele não tem zeros reais e é irredutível sobre \(\mathbb{R}\). Isso determina imediatamente a forma da decomposição em frações parciais:
 
 \[\frac{5x^2 + 3x - 2}{(x + 1)(x^2 + 2x + 3)} = \frac{A}{x + 1} + \frac{Bx + C}{x^2 + 2x + 3}\]
 
-We now clear denominators by multiplying both sides by \((x + 1)(x^2 + 2x + 3)\). This produces the identity:
+Agora eliminamos os denominadores multiplicando ambos os lados por \((x + 1)(x^2 + 2x + 3)\). Isso produz a identidade:
 
 \[5x^2 + 3x - 2 = A(x^2 + 2x + 3) + (Bx + C)(x + 1)\]
 
-A convenient first step is to evaluate at \(x = -1\). At that value the second term vanishes, and we obtain:
+Um primeiro passo conveniente é calcular em \(x = -1\). Nesse valor, o segundo termo se anula, e obtemos:
 
 \[5(-1)^2 + 3(-1) - 2 = A\bigl((-1)^2 + 2(-1) + 3\bigr)\]
 
-The left-hand side simplifies to \(5 - 3 - 2 = 0\), while the right-hand side becomes \(A(1 - 2 + 3) = 2A\). Hence \(0 = 2A\), so:
+O lado esquerdo se simplifica para \(5 - 3 - 2 = 0\), enquanto o lado direito se torna \(A(1 - 2 + 3) = 2A\). Logo, \(0 = 2A\), então:
 
 \[A = 0\]
 
-With \(A = 0\), the identity reduces to:
+Com \(A = 0\), a identidade se reduz a:
 
 \[5x^2 + 3x - 2 = (Bx + C)(x + 1)\]
 
-Expanding the right-hand side gives:
+Expandindo o lado direito, obtemos:
 
 \[(Bx + C)(x + 1) = Bx^2 + (B + C)x + C\]
 
-Matching coefficients term by term, we find:
+Igualando os coeficientes termo a termo, encontramos:
 
 \[B = 5 \qquad B + C = 3\]
 
-From the second relation, \(C = -2\). The decomposition therefore collapses to:
+Da segunda relação, \(C = -2\). A decomposição, portanto, se reduz a:
 
 \[\frac{5x^2 + 3x - 2}{(x + 1)(x^2 + 2x + 3)} = \frac{5x - 2}{x^2 + 2x + 3}\]
 
-The integral has simplified considerably:
+A integral se simplificou consideravelmente:
 
-\[\int \frac{5x - 2}{x^2 + 2x + 3} \\, dx\]
+\[\int \frac{5x - 2}{x^2 + 2x + 3} \, dx\]
 
-At this point, the standard strategy is to relate the numerator to the derivative of the denominator. Since:
+Nesse ponto, a estratégia padrão é relacionar o numerador à derivada do denominador. Como:
 
 \[\frac{d}{dx}(x^2 + 2x + 3) = 2x + 2\]
 
-we rewrite the numerator as a combination of this derivative and a constant:
+reescrevemos o numerador como uma combinação dessa derivada e de uma constante:
 
 \[5x - 2 = \frac{5}{2}(2x + 2) - 7\]
 
-The integral splits accordingly:
+A integral se divide de acordo:
 
-\[\frac{5}{2} \int \frac{2x + 2}{x^2 + 2x + 3} \\, dx - 7 \int \frac{1}{x^2 + 2x + 3} \\, dx\]
+\[\frac{5}{2} \int \frac{2x + 2}{x^2 + 2x + 3} \, dx - 7 \int \frac{1}{x^2 + 2x + 3} \, dx\]
 
 
-First part: here the numerator is exactly the derivative of the denominator. This produces a logarithm:
+Primeira parte: aqui o numerador é exatamente a derivada do denominador. Isso produz um logaritmo:
 
 \[\frac{5}{2} \ln|x^2 + 2x + 3|\]
 
-Because the quadratic has negative discriminant, it is always positive, so the absolute value is not strictly necessary, though keeping it causes no harm.
+Como a quadrática tem discriminante negativo, ela é sempre positiva, então o valor absoluto não é estritamente necessário, embora mantê-lo não cause prejuízo.
 
 
-Second part: we complete the square \(x^2 + 2x + 3 = (x + 1)^2 + 2\) thus:
+Segunda parte: completamos o quadrado \(x^2 + 2x + 3 = (x + 1)^2 + 2\), assim:
 
-\[-7 \int \frac{1}{(x+1)^2 + 2} \\, dx\]
+\[-7 \int \frac{1}{(x+1)^2 + 2} \, dx\]
 
-With the substitution \(u = x + 1\) and \(a^2 = 2\), we obtain
+Com a substituição \(u = x + 1\) e \(a^2 = 2\), obtemos
 
-\[-\frac{7}{\sqrt{2}} \arctan\\!\left(\frac{x+1}{\sqrt{2}}\right)\]
+\[-\frac{7}{\sqrt{2}} \arctan\!\left(\frac{x+1}{\sqrt{2}}\right)\]
 
-Putting everything together, an antiderivative is:
+Reunindo tudo, uma primitiva é:
 
-\[\frac{5}{2} \ln(x^2 + 2x + 3) - \frac{7}{\sqrt{2}} \arctan\\!\left(\frac{x+1}{\sqrt{2}}\right) + c\]
+\[\frac{5}{2} \ln(x^2 + 2x + 3) - \frac{7}{\sqrt{2}} \arctan\!\left(\frac{x+1}{\sqrt{2}}\right) + c\]
 
-> The factor \( x + 1 \) initially appears to require its own term in the decomposition. Yet, once the coefficients are computed, that contribution disappears entirely. For this reason, the full decomposition must always be written down: what seems essential at first may ultimately cancel.
+> O fator \( x + 1 \) inicialmente parece exigir seu próprio termo na decomposição. No entanto, uma vez calculados os coeficientes, essa contribuição desaparece completamente. Por essa razão, a decomposição completa deve sempre ser escrita: o que parece essencial a princípio pode, no fim, se cancelar.
 
-## Flowchart
+## Fluxograma
 
-- `Integral to solve`
-  - **IF** \(\\deg N(x) \\geq \\deg D(x)\)
-    - _perform polynomial long division_
-      write \(N(x) = Q(x) D(x) + R(x)\) with \(\\deg R(x) < \\deg D(x)\)
-    - _split the integral_
-      \[\\int \\frac{N(x)}{D(x)}\\,dx = \\int Q(x)\\,dx + \\int \\frac{R(x)}{D(x)}\\,dx\]
-    - _restart with the proper part_ \(\\int \\frac{R(x)}{D(x)}\\,dx\)
-  - `ELSE IF` \(D(x)\) is a single linear factor \(ax + b\)
-    - _apply the substitution_ \(t = ax + b\)
-    - _the result is a logarithm_
-      \[\\int \\frac{c}{ax + b}\\,dx = \\frac{c}{a}\\ln|ax + b| + k\]
-  - `ELSE IF` \(D(x)\) factors into distinct linear factors
-    - _write the partial fraction decomposition_ one term \(\\frac{A_i}{x - r_i}\) per factor
-    - _determine the coefficients_ by evaluation at the roots or by matching coefficients
-    - _integrate term by term_ each contribution is a logarithm
-  - `ELSE IF` \(D(x)\) contains a repeated linear factor \((x - r)^k\)
-    - _expand the decomposition_ one term per power, from \(\\frac{A_1}{x - r}\) up to \(\\frac{A_k}{(x - r)^k}\)
-    - _integrate term by term_ the simple power produces a logarithm, the higher powers produce rational terms
-  - `ELSE IF` \(D(x)\) contains an irreducible quadratic factor \(ax^2 + bx + c\) with \(b^2 - 4ac < 0\)
-    - _add the term_ \(\\frac{Ax + B}{ax^2 + bx + c}\) to the decomposition
-    - _split the numerator_ relate it to the derivative of the denominator and an additive constant
-    - _integrate the two pieces_
-      the derivative part produces a logarithm
-      the constant part is reduced by completing the square and yields an arctangent
+- `Integral a resolver`
+  - **SE** \(\deg N(x) \geq \deg D(x)\)
+    - _realize a divisão longa de polinômios_
+      escreva \(N(x) = Q(x) D(x) + R(x)\) com \(\deg R(x) < \deg D(x)\)
+    - _separe a integral_
+      \[\int \frac{N(x)}{D(x)}\,dx = \int Q(x)\,dx + \int \frac{R(x)}{D(x)}\,dx\]
+    - _recomece com a parte própria_ \(\int \frac{R(x)}{D(x)}\,dx\)
+  - `SENÃO SE` \(D(x)\) é um único fator linear \(ax + b\)
+    - _aplique a substituição_ \(t = ax + b\)
+    - _o resultado é um logaritmo_
+      \[\int \frac{c}{ax + b}\,dx = \frac{c}{a}\ln|ax + b| + k\]
+  - `SENÃO SE` \(D(x)\) se decompõe em fatores lineares distintos
+    - _escreva a decomposição em frações parciais_ um termo \(\frac{A_i}{x - r_i}\) por fator
+    - _determine os coeficientes_ por cálculo nas raízes ou por igualdade de coeficientes
+    - _integre termo a termo_ cada contribuição é um logaritmo
+  - `SENÃO SE` \(D(x)\) contém um fator linear repetido \((x - r)^k\)
+    - _expanda a decomposição_ um termo por potência, de \(\frac{A_1}{x - r}\) até \(\frac{A_k}{(x - r)^k}\)
+    - _integre termo a termo_ a potência simples produz um logaritmo, as potências mais altas produzem termos racionais
+  - `SENÃO SE` \(D(x)\) contém um fator quadrático irredutível \(ax^2 + bx + c\) com \(b^2 - 4ac < 0\)
+    - _adicione o termo_ \(\frac{Ax + B}{ax^2 + bx + c}\) à decomposição
+    - _separe o numerador_ relacione-o à derivada do denominador e a uma constante aditiva
+    - _integre as duas partes_
+      a parte da derivada produz um logaritmo
+      a parte constante é reduzida por completamento de quadrados e gera um arco-tangente

@@ -1,17 +1,17 @@
-# Predator-Prey Systems
+# Sistemas predador-presa
 
-**Lotka-Volterra system:** $x' = ax - bxy$ and $y' = -cy + dxy$, where $x$ is the prey and $y$ the predator. The prey grows on its own and is reduced by encounters; the predator dies without prey and grows by encounters.
+**Sistema de Lotka-Volterra:** $x' = ax - bxy$ e $y' = -cy + dxy$, em que $x$ é a presa e $y$ o predador. A presa cresce por conta própria e é reduzida pelos encontros; o predador morre sem presas e cresce com os encontros.
 
-## Two coupled populations
+## Duas populações acopladas
 
-The interaction terms $-bxy$ and $+dxy$ couple the equations. The system is nonlinear, but its nonzero equilibrium is easy: set $x' = 0$ to get $y = a/b$, and set $y' = 0$ to get $x = c/d$.
+Os termos de interação $-bxy$ e $+dxy$ acoplam as equações. O sistema é não linear, mas seu equilíbrio não nulo é fácil de obter: faça $x' = 0$ para obter $y = a/b$, e faça $y' = 0$ para obter $x = c/d$.
 
-## Worked: the nonzero equilibrium
+## Resolvido: o equilíbrio não nulo
 
-1. Take $a=2$, $b=1$, $c=3$, $d=1$.
-2. Setting $y' = 0$ gives $x = c/d = 3$.
-3. Setting $x' = 0$ gives $y = a/b = 2$, so the nonzero equilibrium is $(3,2)$.
+1. Tome $a=2$, $b=1$, $c=3$, $d=1$.
+2. Fazer $y' = 0$ dá $x = c/d = 3$.
+3. Fazer $x' = 0$ dá $y = a/b = 2$, logo o equilíbrio não nulo é $(3,2)$.
 
-## Cycles and linearization
+## Ciclos e linearização
 
-Linearizing at the nonzero equilibrium gives a center: the eigenvalues are purely imaginary, so the linearization predicts closed orbits. The nonlinear system also has a conserved quantity, and its orbits are closed level curves around the equilibrium. Predator-prey cycles are therefore robust in this model, unlike the spirals a stable focus would produce.
+Linearizar no equilíbrio não nulo dá um centro: os autovalores são puramente imaginários, então a linearização prevê órbitas fechadas. O sistema não linear também tem uma quantidade conservada, e suas órbitas são curvas de nível fechadas em torno do equilíbrio. Os ciclos predador-presa são, portanto, robustos nesse modelo, ao contrário das espirais que um foco estável produziria.

@@ -1,15 +1,15 @@
-# Mantel's Theorem
+# Teorema de Mantel
 
-**Mantel's theorem:** A triangle-free simple graph on $n$ vertices has at most $\lfloor n^2/4 \rfloor$ edges, and the bound is attained by a complete bipartite graph with parts as equal as possible.
+**Teorema de Mantel:** Um grafo simples sem triângulos com $n$ vértices tem no máximo $\lfloor n^2/4 \rfloor$ arestas, e o limite é atingido por um grafo bipartido completo com partes tão iguais quanto possível.
 
-## Triangle-free graphs
+## Grafos sem triângulos
 
-A graph is triangle-free when it contains no $K_3$. Every bipartite graph is triangle-free, because a triangle would need an odd cycle, but not every triangle-free graph is bipartite: the cycle $C_5$ is the smallest counterexample. Mantel's theorem says that among all triangle-free graphs on $n$ vertices, the bipartite ones already achieve the maximum possible edge count.
+Um grafo é sem triângulos quando não contém nenhum $K_3$. Todo grafo bipartido é sem triângulos, pois um triângulo exigiria um ciclo ímpar, mas nem todo grafo sem triângulos é bipartido: o ciclo $C_5$ é o menor contraexemplo. O teorema de Mantel afirma que, entre todos os grafos sem triângulos com $n$ vértices, os bipartidos já atingem o número máximo possível de arestas.
 
-## Worked: five vertices
+## Resolvido: cinco vértices
 
-With $n = 5$ the bound is $\lfloor 25/4 \rfloor = 6$. The complete bipartite graph $K_{2,3}$ has parts of sizes two and three, is triangle-free, and has $2 \cdot 3 = 6$ edges. So the bound is tight here. Any graph on five vertices with seven edges must contain a triangle, because the average degree would be $14/5 = 2.8$, and a standard argument shows that a triangle-free graph with this density cannot exist.
+Com $n = 5$ o limite é $\lfloor 25/4 \rfloor = 6$. O grafo bipartido completo $K_{2,3}$ tem partes de tamanhos dois e três, é sem triângulos e tem $2 \cdot 3 = 6$ arestas. Portanto, o limite é justo aqui. Qualquer grafo com cinco vértices e sete arestas deve conter um triângulo, pois o grau médio seria $14/5 = 2,8$, e um argumento padrão mostra que um grafo sem triângulos com essa densidade não pode existir.
 
-## The extremal example and a proof sketch
+## O exemplo extremal e um esboço de prova
 
-The extremal graph is the complete bipartite graph whose two parts differ in size by at most one, so both parts have size about $n/2$ and the edge count is about $n^2/4$. One proof fixes a vertex $v$ and observes that its neighbours form an independent set, since any edge among them with $v$ would make a triangle. Summing over vertices and bounding the degrees gives the $n^2/4$ bound, which is exactly the edge count of the balanced complete bipartite graph.
+O grafo extremal é o grafo bipartido completo cujas duas partes diferem em tamanho em no máximo uma unidade, de modo que ambas as partes têm tamanho aproximadamente $n/2$ e o número de arestas é aproximadamente $n^2/4$. Uma prova fixa um vértice $v$ e observa que seus vizinhos formam um conjunto independente, pois qualquer aresta entre eles junto com $v$ formaria um triângulo. Somando sobre os vértices e limitando os graus, obtém-se o limite $n^2/4$, que é exatamente o número de arestas do grafo bipartido completo balanceado.

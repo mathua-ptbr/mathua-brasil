@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and conventions",
-    "section": "Discrete and continuous compounding: definition and assumptions",
+    "label": "Definições e convenções",
+    "section": "Capitalização discreta e contínua: definição e hipóteses",
     "subgoals": [
-      "State the distinction between nominal annual rate, periodic rate and effective annual rate for a given frequency m",
-      "Identify the domain r > -m and verify that principal P is positive before compounding",
-      "Write the future value and effective annual rate formulas with the compounding frequency explicit"
+      "Estabelecer a distinção entre taxa nominal anual, taxa periódica e taxa efetiva anual para uma dada frequência m",
+      "Identificar o domínio r > -m e verificar que o capital inicial P é positivo antes de capitalizar",
+      "Escrever as fórmulas do valor futuro e da taxa efetiva anual com a frequência de capitalização explícita"
     ]
   },
   {
-    "label": "Derivation and continuous limit",
-    "section": "Discrete and continuous compounding: derivation and core formulas",
+    "label": "Dedução e limite contínuo",
+    "section": "Capitalização discreta e contínua: dedução e fórmulas centrais",
     "subgoals": [
-      "Derive the discrete future value by multiplying the principal by one plus the periodic rate mt times",
-      "Take the limit of (1 + r/m)^(mt) as m grows without bound to obtain continuous compounding",
-      "Compare effective annual rates across frequencies at a fixed nominal rate"
+      "Deduzir o valor futuro discreto multiplicando o capital inicial por um mais a taxa periódica mt vezes",
+      "Tomar o limite de (1 + r/m)^(mt) quando m cresce sem limite para obter a capitalização contínua",
+      "Comparar as taxas efetivas anuais entre frequências a uma taxa nominal fixa"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Discrete and continuous compounding: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Capitalização discreta e contínua: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute a semiannual future value and effective annual rate from given principal, nominal rate and horizon",
-      "Check the t = 0 boundary and monotonicity as compounding frequency increases",
-      "Contrast discrete and continuous future values for the same nominal rate and horizon"
+      "Calcular um valor futuro semestral e a taxa efetiva anual a partir do capital inicial, da taxa nominal e do horizonte dados",
+      "Verificar a fronteira t = 0 e a monotonicidade conforme a frequência de capitalização aumenta",
+      "Contrastar os valores futuros discreto e contínuo para a mesma taxa nominal e o mesmo horizonte"
     ]
   }
 ]

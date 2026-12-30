@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler extensivity relation for internal energy and Gibbs energy",
-    "section": "Euler extensivity relation for internal energy and Gibbs energy",
+    "label": "Relação de extensividade de Euler para energia interna e energia de Gibbs",
+    "section": "Relação de extensividade de Euler para a energia interna e a energia de Gibbs",
     "subgoals": [
-      "Apply Euler's homogeneous function theorem to derive U = TS - PV + sum mu_i N_i",
-      "Deduce G = sum mu_i N_i and identify mu = G/N for a pure single-component substance",
-      "Use extensivity to write molar energy u = Ts - Pv + mu"
+      "Aplicar o teorema da função homogênea de Euler para deduzir U = TS - PV + soma mu_i N_i",
+      "Deduzir G = soma mu_i N_i e identificar mu = G/N para uma substância pura de um único componente",
+      "Usar a extensividade para escrever a energia molar u = Ts - Pv + mu"
     ]
   },
   {
-    "label": "Gibbs-Duhem differential constraint at constant T and P",
-    "section": "Gibbs-Duhem differential constraint at constant T and P",
+    "label": "Restrição diferencial de Gibbs-Duhem a T e P constantes",
+    "section": "Restrição diferencial de Gibbs-Duhem a T e P constantes",
     "subgoals": [
-      "Write the full Gibbs-Duhem equation S dT - V dP + sum N_i d mu_i = 0",
-      "Explain why intensive variables (T, P, mu_1, ..., mu_c) cannot all vary independently",
-      "Reduce Gibbs-Duhem to sum x_i d mu_i = 0 at constant T and P"
+      "Escrever a equação completa de Gibbs-Duhem S dT - V dP + soma N_i d mu_i = 0",
+      "Explicar por que as variáveis intensivas (T, P, mu_1, ..., mu_c) não podem variar todas independentemente",
+      "Reduzir Gibbs-Duhem a soma x_i d mu_i = 0 a T e P constantes"
     ]
   },
   {
-    "label": "Coupled chemical potential shifts in binary mixtures",
-    "section": "Coupled chemical potential shifts in binary mixtures",
+    "label": "Deslocamentos acoplados do potencial químico em misturas binárias",
+    "section": "Deslocamentos acoplados do potencial químico em misturas binárias",
     "subgoals": [
-      "Compute d mu_2 = -(x_1 / x_2) d mu_1 for a binary solution at constant T and P",
-      "Evaluate d mu = -s dT + v dP for a pure substance from Gibbs-Duhem",
-      "Check consistency of empirical activity or chemical potential curves in mixtures"
+      "Calcular d mu_2 = -(x_1 / x_2) d mu_1 para uma solução binária a T e P constantes",
+      "Calcular d mu = -s dT + v dP para uma substância pura a partir de Gibbs-Duhem",
+      "Verificar a consistência de curvas empíricas de atividade ou de potencial químico em misturas"
     ]
   }
 ]

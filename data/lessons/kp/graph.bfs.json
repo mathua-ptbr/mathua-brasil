@@ -1,49 +1,49 @@
 [
   {
-    "label": "Layers",
-    "section": "Layers",
+    "label": "Camadas",
+    "section": "Camadas",
     "subgoals": [
-      "State the governing relation for breadth-first search",
-      "Identify the quantities in the layers step",
-      "Carry out the layers computation"
+      "Enunciar a relação que rege a busca em largura",
+      "Identificar as quantidades na etapa das camadas",
+      "Realizar o cálculo das camadas"
     ],
     "visual": {
       "type": "graph.network",
-      "title": "Breadth-first grows in layers",
-      "caption": "Breadth-first search visits every node at distance one before any node at distance two. The highlighted edges are the search tree, and each label is the order in which the node was visited.",
+      "title": "A busca em largura cresce em camadas",
+      "caption": "A busca em largura visita todos os nós a distância um antes de qualquer nó a distância dois. As arestas destacadas formam a árvore de busca, e cada rótulo indica a ordem em que o nó foi visitado.",
       "params": {
         "algorithm": "bfs",
         "start": "A",
         "showTree": true
       },
       "predict": {
-        "question": "Starting from A, which node is first reached at distance 2?",
+        "question": "Partindo de A, qual nó é alcançado primeiro a distância 2?",
         "options": [
           "F",
           "C",
           "B"
         ],
         "answer": 1,
-        "explain": "A is at distance 0. B and D are at distance 1. C and E are at distance 2, and C is visited before E because the neighbours are ordered by label."
+        "explain": "A está a distância 0. B e D estão a distância 1. C e E estão a distância 2, e C é visitado antes de E porque os vizinhos são ordenados pelo rótulo."
       }
     }
   },
   {
-    "label": "The queue order",
-    "section": "The queue order",
+    "label": "A ordem da fila",
+    "section": "A ordem da fila",
     "subgoals": [
-      "State the governing relation for breadth-first search",
-      "Identify the quantities in the the queue order step",
-      "Carry out the the queue order computation"
+      "Enunciar a relação que rege a busca em largura",
+      "Identificar as quantidades na etapa da ordem da fila",
+      "Realizar o cálculo da ordem da fila"
     ]
   },
   {
-    "label": "Counting a layer",
-    "section": "Counting a layer",
+    "label": "Contando uma camada",
+    "section": "Contando uma camada",
     "subgoals": [
-      "State the governing relation for breadth-first search",
-      "Identify the quantities in the counting a layer step",
-      "Carry out the counting a layer computation"
+      "Enunciar a relação que rege a busca em largura",
+      "Identificar as quantidades na etapa da contagem de uma camada",
+      "Realizar o cálculo da contagem de uma camada"
     ]
   }
 ]

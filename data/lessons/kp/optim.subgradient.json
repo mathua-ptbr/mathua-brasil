@@ -1,29 +1,29 @@
 [
   {
-    "label": "Verify a subgradient",
-    "section": "Testing a subgradient",
+    "label": "Verificar um subgradiente",
+    "section": "Testando um subgradiente",
     "subgoals": [
-      "state the supporting inequality",
-      "check it globally, not only locally",
-      "use the absolute value at zero as the model case"
+      "enunciar a desigualdade de suporte",
+      "verificá-la globalmente, não apenas localmente",
+      "usar o valor absoluto em zero como caso modelo"
     ]
   },
   {
-    "label": "Compute a subdifferential",
-    "section": "The subdifferential of an absolute value",
+    "label": "Calcular um subdiferencial",
+    "section": "O subdiferencial de um valor absoluto",
     "subgoals": [
-      "take the sign away from zero",
-      "use the interval at zero",
-      "add intervals for a sum"
+      "tomar o sinal fora do zero",
+      "usar o intervalo em zero",
+      "somar intervalos para uma soma"
     ]
   },
   {
-    "label": "Use a supporting line",
-    "section": "Supporting lines",
+    "label": "Usar uma reta de suporte",
+    "section": "Retas de suporte",
     "subgoals": [
-      "build the line from the slope",
-      "confirm the line stays below the graph",
-      "explain the choice at a corner"
+      "construir a reta a partir do coeficiente angular",
+      "confirmar que a reta permanece abaixo do gráfico",
+      "explicar a escolha em um ponto anguloso"
     ]
   }
 ]

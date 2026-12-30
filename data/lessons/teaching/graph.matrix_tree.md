@@ -1,15 +1,15 @@
-# The Matrix-Tree Theorem
+# O Teorema da Matriz-Árvore
 
-**Matrix-tree theorem:** The number of spanning trees of a connected graph is the determinant of any cofactor of its Laplacian: delete one row and the same column of $L$, and the determinant is the tree count.
+**Teorema da matriz-árvore:** O número de árvores geradoras de um grafo conexo é o determinante de qualquer cofator de sua laplaciana: elimine uma linha e a mesma coluna de $L$, e o determinante é a contagem de árvores.
 
-## Cofactors and trees
+## Cofatores e árvores
 
-The determinant is independent of which row and column are deleted, because every cofactor of $L$ equals the same product of nonzero Laplacian eigenvalues divided by $n$. For a connected graph the result is a positive integer, the number of distinct spanning trees. This turns a counting problem into a determinant and is the standard tool for tree counts in structured graphs.
+O determinante é independente de qual linha e coluna são eliminadas, porque todo cofator de $L$ é igual ao mesmo produto dos autovalores não nulos da laplaciana dividido por $n$. Para um grafo conexo o resultado é um número inteiro positivo, o número de árvores geradoras distintas. Isso transforma um problema de contagem em um determinante e é a ferramenta padrão para contagens de árvores em grafos estruturados.
 
-## Worked: K_4
+## Exemplo resolvido: K_4
 
-For $K_4$ the Laplacian is $4I - J$, where $J$ is the all-ones matrix. Deleting one row and column leaves a $3 \times 3$ matrix with diagonal 4 and off-diagonal $-1$, whose determinant is 16. Cayley's formula confirms it: $n^{n-2} = 4^2 = 16$. Each spanning tree of $K_4$ is a labelled tree on four vertices, and there are sixteen of them.
+Para $K_4$ a laplaciana é $4I - J$, onde $J$ é a matriz de todos os uns. Eliminar uma linha e uma coluna deixa uma matriz $3 \times 3$ com diagonal 4 e elementos fora da diagonal $-1$, cujo determinante é 16. A fórmula de Cayley confirma: $n^{n-2} = 4^2 = 16$. Cada árvore geradora de $K_4$ é uma árvore rotulada sobre quatro vértices, e há dezesseis delas.
 
-## Cayley's formula and examples
+## A fórmula de Cayley e exemplos
 
-Cayley's formula is the special case of the complete graph: $K_n$ has $n^{n-2}$ spanning trees, which is 3 for $K_3$ and 125 for $K_5$. A cycle $C_n$ has $n$ spanning trees, one for each edge removed, and a path has exactly one because it is already a tree. The complete bipartite graph $K_{a,b}$ has $a^{b-1} b^{a-1}$ spanning trees, which is $2^2 \cdot 3 = 12$ for $K_{2,3}$.
+A fórmula de Cayley é o caso particular do grafo completo: $K_n$ tem $n^{n-2}$ árvores geradoras, o que dá 3 para $K_3$ e 125 para $K_5$. Um ciclo $C_n$ tem $n$ árvores geradoras, uma para cada aresta removida, e um caminho tem exatamente uma, pois já é uma árvore. O grafo bipartido completo $K_{a,b}$ tem $a^{b-1} b^{a-1}$ árvores geradoras, o que dá $2^2 \cdot 3 = 12$ para $K_{2,3}$.

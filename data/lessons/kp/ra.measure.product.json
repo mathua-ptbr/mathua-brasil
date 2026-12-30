@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rectangle measure",
-    "section": "Rectangle measure",
+    "label": "Medida de retângulo",
+    "section": "Medida de um retângulo",
     "subgoals": [
-      "Write the governing relation for product measures",
-      "Substitute the given values in the rectangle measure step",
-      "Simplify and state the rectangle measure result"
+      "Escrever a relação que rege as medidas produto",
+      "Substituir os valores dados na etapa da medida de retângulo",
+      "Simplificar e indicar o resultado da medida de retângulo"
     ]
   },
   {
-    "label": "Product sigma-algebra",
-    "section": "Product sigma-algebra",
+    "label": "Sigma-álgebra produto",
+    "section": "Sigma-álgebra produto",
     "subgoals": [
-      "Write the governing relation for product measures",
-      "Substitute the given values in the product sigma-algebra step",
-      "Simplify and state the product sigma-algebra result"
+      "Escrever a relação que rege as medidas produto",
+      "Substituir os valores dados na etapa da sigma-álgebra produto",
+      "Simplificar e indicar o resultado da sigma-álgebra produto"
     ]
   },
   {
-    "label": "Area of a product set",
-    "section": "Area of a product set",
+    "label": "Área de um conjunto produto",
+    "section": "Área de um conjunto produto",
     "subgoals": [
-      "Write the governing relation for product measures",
-      "Substitute the given values in the area of a product set step",
-      "Simplify and state the area of a product set result"
+      "Escrever a relação que rege as medidas produto",
+      "Substituir os valores dados na etapa da área de um conjunto produto",
+      "Simplificar e indicar o resultado da área de um conjunto produto"
     ]
   }
 ]

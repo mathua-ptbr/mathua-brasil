@@ -1,33 +1,33 @@
-# Knot Theory Basics
+# Noções Básicas de Teoria dos Nós
 
-**Knot:** An embedding of $S^1$ in $\mathbb{R}^3$ (or $S^3$). The unknot bounds a disc; the trefoil with 3 crossings is the simplest nontrivial knot; the knot group $\pi_1$ of the complement is a knot invariant.
+**Nó:** Um mergulho de $S^1$ em $\mathbb{R}^3$ (ou $S^3$). O nó trivial delimita um disco; o trevo com 3 cruzamentos é o nó não trivial mais simples; o grupo do nó $\pi_1$ do complemento é um invariante de nó.
 
-## Worked: the trefoil is knotted
+## Resolvido: o trevo é um nó de fato
 
-Show the trefoil $T$ is not the unknot:
+Mostre que o trevo $T$ não é o nó trivial:
 
-1. Count crossings in the standard diagram: 3, minimal over all diagrams of $T$.
-2. The unknot has a diagram with 0 crossings, and crossing number is a knot invariant.
-3. Since 3 differs from 0, $T$ cannot be deformed into the unknot.
+1. Conte os cruzamentos no diagrama padrão: 3, mínimo entre todos os diagramas de $T$.
+2. O nó trivial tem um diagrama com 0 cruzamentos, e o número de cruzamentos é um invariante de nó.
+3. Como 3 difere de 0, $T$ não pode ser deformado no nó trivial.
 
-So crossing number already separates the trefoil from the unknot: the simplest invariant does real work.
+Assim, o número de cruzamentos já separa o trevo do nó trivial: o invariante mais simples faz um trabalho real.
 
-## Worked: the knot group
+## Resolvido: o grupo do nó
 
-Compute the invariant for the unknot versus the trefoil:
+Calcule o invariante para o nó trivial versus o trevo:
 
-1. The unknot complement deformation-retracts to a solid torus, so its group is $\mathbb{Z}$.
-2. The trefoil complement has group with presentation $\langle x,y\mid x^2=y^3\rangle$, nonabelian.
-3. Nonabelian differs from $\mathbb{Z}$, confirming the trefoil is knotted independently of diagrams.
+1. O complemento do nó trivial se retrai por deformação a um toro sólido, então seu grupo é $\mathbb{Z}$.
+2. O complemento do trevo tem grupo com apresentação $\langle x,y\mid x^2=y^3\rangle$, não abeliano.
+3. Não abeliano difere de $\mathbb{Z}$, confirmando que o trevo é um nó de fato, independentemente dos diagramas.
 
-So the knot group sees knottedness algebraically: abelian $\mathbb{Z}$ for the unknot, nonabelian for the trefoil.
+Assim, o grupo do nó enxerga a condição de ser nó algebricamente: $\mathbb{Z}$ abeliano para o nó trivial, não abeliano para o trevo.
 
-## Worked: polynomials distinguish
+## Resolvido: polinômios distinguem
 
-Tell the trefoil from the figure-eight knot:
+Distinga o trevo do nó oito:
 
-1. The trefoil is $3_1$ (3 crossings); the figure-eight is $4_1$ (4 crossings).
-2. Their Jones polynomials differ: the trefoil's is nontrivially asymmetric while the figure-eight's is symmetric.
-3. Gordon-Luecke adds the capstone: the complement (hence its group) determines the knot completely.
+1. O trevo é $3_1$ (3 cruzamentos); o nó oito é $4_1$ (4 cruzamentos).
+2. Seus polinômios de Jones diferem: o do trevo é não trivialmente assimétrico, enquanto o do nó oito é simétrico.
+3. Gordon-Luecke acrescenta o remate: o complemento (e, portanto, seu grupo) determina o nó completamente.
 
-So invariants stack up: crossing numbers, Jones polynomials, and finally the whole complement classify knots.
+Assim, os invariantes se acumulam: números de cruzamentos, polinômios de Jones e, por fim, o complemento inteiro classificam os nós.

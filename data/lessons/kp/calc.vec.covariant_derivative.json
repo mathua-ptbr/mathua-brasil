@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differentiating along a curve",
-    "section": "Differentiating along a curve",
+    "label": "Derivando ao longo de uma curva",
+    "section": "Diferenciando ao longo de uma curva",
     "subgoals": [
-      "Differentiate the components",
-      "Add the symbol correction",
-      "Explain the turning basis"
+      "Derivar as componentes",
+      "Adicionar a correção dos símbolos",
+      "Explicar a base que gira"
     ]
   },
   {
-    "label": "The covariant derivative in coordinates",
-    "section": "The covariant derivative in coordinates",
+    "label": "A derivada covariante em coordenadas",
+    "section": "A derivada covariante em coordenadas",
     "subgoals": [
-      "Apply the symbols to a vector",
-      "Change the sign for a one-form",
-      "Check the tensor law"
+      "Aplicar os símbolos a um vetor",
+      "Trocar o sinal para uma 1-forma",
+      "Verificar a lei tensorial"
     ]
   },
   {
-    "label": "Parallel transport",
-    "section": "Parallel transport",
+    "label": "Transporte paralelo",
+    "section": "Transporte paralelo",
     "subgoals": [
-      "Set the derivative to zero",
-      "Transport around a latitude",
-      "Read off the holonomy"
+      "Igualar a derivada a zero",
+      "Transportar ao longo de um paralelo",
+      "Ler a holonomia"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Gomory cuts
+# Cortes de Gomory
 
-A Gomory cut is derived from a row of the optimal simplex tableau. It removes the current fractional solution without cutting off any integer point, so it strengthens the relaxation exactly where it is weak.
+Um corte de Gomory é derivado de uma linha do quadro simplex ótimo. Ele remove a solução fracionária atual sem cortar nenhum ponto inteiro, de modo que fortalece a relaxação exatamente onde ela é fraca.
 
-## The derivation
+## A derivação
 
-The tableau expresses a basic variable as an integer part plus a fractional part of the nonbasic variables. A fractional right-hand side forces a rounding argument, and the resulting inequality holds for every integer point.
+O quadro expressa uma variável básica como uma parte inteira mais uma parte fracionária das variáveis não básicas. Um lado direito fracionário força um argumento de arredondamento, e a desigualdade resultante vale para todo ponto inteiro.
 
-## The separation
+## A separação
 
-Each fractional basic variable yields one candidate cut, so a node can generate several. Choosing the deepest cut is a heuristic that correlates with bound improvement.
+Cada variável básica fracionária gera um corte candidato, de modo que um nó pode gerar vários. Escolher o corte mais profundo é uma heurística que se correlaciona com a melhoria do limitante.
 
-## Numerical care
+## Cuidado numérico
 
-The coefficients of repeated cuts grow and the tableau becomes ill-conditioned. Modern solvers limit the cut rounds and remove cuts that are no longer useful, which keeps the basis stable.
+Os coeficientes de cortes repetidos crescem e o quadro torna-se mal condicionado. Os solucionadores modernos limitam as rodadas de cortes e removem cortes que já não são úteis, o que mantém a base estável.
 
-To check your understanding, read a tableau row, take each fractional basic and limit cut rounds.
+Para verificar sua compreensão, leia uma linha do quadro, tome cada variável básica fracionária e limite as rodadas de cortes.
 
-A Gomory cut is a rounding argument read off the tableau, and its weakness is numerical growth rather than a lack of validity.
+Um corte de Gomory é um argumento de arredondamento lido diretamente do quadro, e sua fraqueza é o crescimento numérico, e não uma falta de validade.

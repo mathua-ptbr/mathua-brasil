@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fisher information for location and scale",
-    "section": "Fisher information for location and scale",
+    "label": "Informação de Fisher para locação e escala",
+    "section": "Informação de Fisher para localização e escala",
     "subgoals": [
-      "State the definition and hypotheses for Fisher information for location and scale",
-      "Work through the derivation or bound in Fisher information for location and scale",
-      "Apply Fisher information for location and scale to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da informação de Fisher para locação e escala",
+      "Desenvolver a dedução ou o limite da informação de Fisher para locação e escala",
+      "Aplicar a informação de Fisher para locação e escala a um exemplo finito concreto"
     ]
   },
   {
-    "label": "de Bruijn's identity",
-    "section": "de Bruijn's identity",
+    "label": "Identidade de de Bruijn",
+    "section": "A identidade de de Bruijn",
     "subgoals": [
-      "State the definition and hypotheses for de Bruijn's identity",
-      "Work through the derivation or bound in de Bruijn's identity",
-      "Apply de Bruijn's identity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da identidade de de Bruijn",
+      "Desenvolver a dedução ou o limite da identidade de de Bruijn",
+      "Aplicar a identidade de de Bruijn a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Relation to entropy power and score variance",
-    "section": "Relation to entropy power and score variance",
+    "label": "Relação com a potência de entropia e a variância do escore",
+    "section": "Relação com a potência de entropia e a variância do escore",
     "subgoals": [
-      "State the definition and hypotheses for Relation to entropy power and score variance",
-      "Work through the derivation or bound in Relation to entropy power and score variance",
-      "Apply Relation to entropy power and score variance to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da relação com a potência de entropia e a variância do escore",
+      "Desenvolver a dedução ou o limite da relação com a potência de entropia e a variância do escore",
+      "Aplicar a relação com a potência de entropia e a variância do escore a um exemplo finito concreto"
     ]
   }
 ]

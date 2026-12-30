@@ -1,15 +1,15 @@
-# Rearrangement of Series
+# Rearranjo de Séries
 
-**Rearrangement:** a series formed by reordering the terms according to a bijection of the indices; absolutely convergent series keep their sum, while conditionally convergent series can be made to sum to anything.
+**Rearranjo:** uma série formada reordenando os termos de acordo com uma bijeção dos índices; séries absolutamente convergentes mantêm sua soma, enquanto séries condicionalmente convergentes podem ser rearranjadas para somar qualquer valor.
 
-## Rearranging the terms
+## Rearranjando os termos
 
-A rearrangement of a series is a new series whose terms are the old terms in a different order, described by a bijection of the indices. Because addition of finitely many numbers does not depend on the order, every partial sum of the rearrangement is a sum of a finite set of the original terms, but the partial sums grow through different finite sets. For finitely many terms the order is irrelevant; the question is whether that irrelevance survives the passage to a limit, and it does not always.
+Um rearranjo de uma série é uma nova série cujos termos são os antigos termos em uma ordem diferente, descrita por uma bijeção dos índices. Como a adição de finitos números não depende da ordem, toda soma parcial do rearranjo é uma soma de um conjunto finito dos termos originais, mas as somas parciais crescem através de conjuntos finitos diferentes. Para finitos termos a ordem é irrelevante; a questão é se essa irrelevância sobrevive à passagem ao limite, e nem sempre sobrevive.
 
-## Absolutely convergent series are order-blind
+## Séries absolutamente convergentes são cegas à ordem
 
-If a series converges absolutely, every rearrangement converges to the same sum. The reason is that the total absolute mass can be bounded by a finite partial sum of the absolute series, so the difference between a partial sum of the rearrangement and a partial sum of the original can be pushed below any epsilon by taking enough terms. Absolute convergence lets the terms be added in any order because the tail of absolute values is itself small, so the reordering moves only a small amount of mass.
+Se uma série converge absolutamente, todo rearranjo converge para a mesma soma. A razão é que a massa absoluta total pode ser limitada por uma soma parcial finita da série de valores absolutos, de modo que a diferença entre uma soma parcial do rearranjo e uma soma parcial da série original pode ser tornada menor que qualquer épsilon tomando-se termos suficientes. A convergência absoluta permite que os termos sejam somados em qualquer ordem porque a cauda dos valores absolutos é ela própria pequena, de modo que o rearranjo move apenas uma pequena quantidade de massa.
 
-## Riemann's rearrangement theorem
+## Teorema do rearranjo de Riemann
 
-If a series converges only conditionally, its terms can be reordered to produce any prescribed sum, or to diverge to plus infinity, minus infinity, or neither. The proof watches the positive and negative parts: each diverges, so the running sum can be pushed above the target by taking positive terms, then back below it by taking negative terms, closing in on any target. This is why conditional convergence is fragile and why the sum of a conditionally convergent series is inseparable from its order.
+Se uma série converge apenas condicionalmente, seus termos podem ser reordenados para produzir qualquer soma prescrita, ou para divergir para mais infinito, menos infinito, ou nenhum dos dois. A demonstração observa as partes positiva e negativa: cada uma diverge, de modo que a soma corrente pode ser empurrada acima do alvo tomando-se termos positivos, depois de volta abaixo dele tomando-se termos negativos, aproximando-se de qualquer alvo. É por isso que a convergência condicional é frágil e por que a soma de uma série condicionalmente convergente é inseparável de sua ordem.

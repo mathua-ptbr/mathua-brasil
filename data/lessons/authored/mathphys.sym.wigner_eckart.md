@@ -1,57 +1,57 @@
-# Spherical tensor operators and the Wigner-Eckart theorem
+# Operadores tensoriais esféricos e o teorema de Wigner-Eckart
 
-Calculating matrix elements $\langle j', m' | O | j, m \rangle$ of electromagnetic multipole operators (electric dipole, magnetic dipole, electric quadrupole) between atomic angular-momentum eigenstates would appear to require evaluating $(2j'+1)(2k+1)(2j+1)$ separate integrals. The Wigner-Eckart theorem reveals a profound simplification governed purely by $\mathrm{SU}(2)$ rotational symmetry: every matrix element of a rank-$k$ spherical tensor operator factorizes into a universal geometric Clebsch-Gordan coefficient — completely independent of radial wavefunctions and interaction physics — times a single reduced matrix element $\langle j' \| T^{(k)} \| j \rangle$ independent of all magnetic quantum numbers $m, q, m'$.
+Calcular elementos de matriz $\langle j', m' | O | j, m \rangle$ de operadores de multipolo eletromagnético (dipolo elétrico, dipolo magnético, quadrupolo elétrico) entre autoestados de momento angular atômico pareceria exigir a avaliação de $(2j'+1)(2k+1)(2j+1)$ integrais separadas. O teorema de Wigner-Eckart revela uma simplificação profunda governada puramente pela simetria rotacional $\mathrm{SU}(2)$: todo elemento de matriz de um operador tensorial esférico de posto $k$ fatora-se em um coeficiente de Clebsch-Gordan geométrico universal — completamente independente das funções de onda radiais e da física da interação — vezes um único elemento de matriz reduzido $\langle j' \| T^{(k)} \| j \rangle$ independente de todos os números quânticos magnéticos $m, q, m'$.
 
-## Spherical tensor operators and Racah commutation rules
+## Operadores tensoriais esféricos e as regras de comutação de Racah
 
-A collection of $2k+1$ operators $T^{(k)}_q$ ($q = -k, -k+1, \dots, k$, where $k \in \mathbb{Z}_{\ge 0}$) forms an **irreducible spherical tensor operator of rank $k$** if it transforms under $\mathrm{SU}(2)$ rotations $U(R)$ by the spin-$k$ Wigner $D$-matrix: $U(R) T^{(k)}_q U(R)^{-1} = \sum_{q'=-k}^k D^{(k)}_{q'q}(R)\,T^{(k)}_{q'}$. Infinitesimally, this is equivalent to Racah's commutation relations:
+Uma coleção de $2k+1$ operadores $T^{(k)}_q$ ($q = -k, -k+1, \dots, k$, onde $k \in \mathbb{Z}_{\ge 0}$) forma um **operador tensorial esférico irredutível de posto $k$** se ele se transforma sob rotações $\mathrm{SU}(2)$ $U(R)$ pela matriz $D$ de Wigner de spin $k$: $U(R) T^{(k)}_q U(R)^{-1} = \sum_{q'=-k}^k D^{(k)}_{q'q}(R)\,T^{(k)}_{q'}$. Infinitesimalmente, isso é equivalente às relações de comutação de Racah:
 $$[J_3, T^{(k)}_q] = q\,T^{(k)}_q, \qquad [J_{\pm}, T^{(k)}_q] = \sqrt{k(k+1) - q(q \pm 1)}\,T^{(k)}_{q \pm 1}.$$
-Scalars ($H, \mathbf{r}\cdot\mathbf{p}$) have rank $k = 0$ (1 component), vectors ($\mathbf{r}, \mathbf{J}$) have rank $k = 1$ (3 components: $T^{(1)}_{\pm 1} = \mp \frac{1}{\sqrt{2}}(V_x \pm i V_y)$, $T^{(1)}_0 = V_z$) and symmetric traceless quadrupole tensors have rank $k = 2$ (5 components).
+Escalares ($H, \mathbf{r}\cdot\mathbf{p}$) têm posto $k = 0$ (1 componente), vetores ($\mathbf{r}, \mathbf{J}$) têm posto $k = 1$ (3 componentes: $T^{(1)}_{\pm 1} = \mp \frac{1}{\sqrt{2}}(V_x \pm i V_y)$, $T^{(1)}_0 = V_z$) e tensores de quadrupolo simétricos e sem traço têm posto $k = 2$ (5 componentes).
 
-## Factorization and Schur's lemma
+## Fatoração e lema de Schur
 
-For fixed initial spin $j$ and tensor rank $k$, the map $\Phi \colon D^{(k)} \otimes D^{(j)} \to \mathcal{H}$ sending $|k, q\rangle \otimes |\alpha, j, m\rangle \mapsto T^{(k)}_q |\alpha, j, m\rangle$ is an $\mathrm{SU}(2)$-equivariant intertwiner. Because the Clebsch-Gordan decomposition $D^{(k)} \otimes D^{(j)} \cong \bigoplus_{J = |j-k|}^{j+k} D^{(J)}$ is **multiplicity-free** (each spin $J$ appears at most once!), Schur's lemma forces the projection of $\Phi$ onto any target irreducible summand $|\alpha', j', m'\rangle$ to be a single scalar multiple of the canonical Clebsch-Gordan projection.
+Para spin inicial $j$ fixo e posto tensorial $k$, a aplicação $\Phi \colon D^{(k)} \otimes D^{(j)} \to \mathcal{H}$ que envia $|k, q\rangle \otimes |\alpha, j, m\rangle \mapsto T^{(k)}_q |\alpha, j, m\rangle$ é um entrelaçador $\mathrm{SU}(2)$-equivariante. Como a decomposição de Clebsch-Gordan $D^{(k)} \otimes D^{(j)} \cong \bigoplus_{J = |j-k|}^{j+k} D^{(J)}$ é **livre de multiplicidade** (cada spin $J$ aparece no máximo uma vez!), o lema de Schur força a projeção de $\Phi$ sobre qualquer somando irredutível alvo $|\alpha', j', m'\rangle$ a ser um único múltiplo escalar da projeção canônica de Clebsch-Gordan.
 
-## Selection rules and matrix element ratios
+## Regras de seleção e razões entre elementos de matriz
 
-Because $\langle j', m' | T^{(k)}_q | j, m \rangle = \langle j, m; k, q | j', m' \rangle \langle j' \| T^{(k)} \| j \rangle$ (normalization conventions sometimes divide by $\sqrt{2j'+1}$), the matrix element vanishes identically unless two **selection rules** hold:
-1. Magnetic rule: $m' = m + q$;
-2. Triangle inequality: $|j - k| \le j' \le j + k$ (with $j + k - j' \in \mathbb{Z}$).
-Moreover, the ratio of any two allowed matrix elements within the same $(j', k, j)$ multiplet equals the ratio of their Clebsch-Gordan coefficients — yielding exact Lande $g$-factor and Zeeman line-intensity ratios without solving any radial differential equation.
+Como $\langle j', m' | T^{(k)}_q | j, m \rangle = \langle j, m; k, q | j', m' \rangle \langle j' \| T^{(k)} \| j \rangle$ (convenções de normalização às vezes dividem por $\sqrt{2j'+1}$), o elemento de matriz se anula identicamente a menos que duas **regras de seleção** sejam satisfeitas:
+1. Regra magnética: $m' = m + q$;
+2. Desigualdade triangular: $|j - k| \le j' \le j + k$ (com $j + k - j' \in \mathbb{Z}$).
+Além disso, a razão entre quaisquer dois elementos de matriz permitidos dentro do mesmo multipleto $(j', k, j)$ é igual à razão de seus coeficientes de Clebsch-Gordan — fornecendo razões exatas do fator $g$ de Landé e das intensidades das linhas Zeeman sem resolver nenhuma equação diferencial radial.
 
-## Definition
+## Definição
 
-A **spherical tensor operator of rank $k$** ($k \in \mathbb{Z}_{\ge 0}$) is a set of $2k+1$ operators $\{T^{(k)}_q : q = -k, \dots, k\}$ on a Hilbert space carrying an $\mathrm{SU}(2)$ representation $U$ such that
+Um **operador tensorial esférico de posto $k$** ($k \in \mathbb{Z}_{\ge 0}$) é um conjunto de $2k+1$ operadores $\{T^{(k)}_q : q = -k, \dots, k\}$ em um espaço de Hilbert que carrega uma representação $\mathrm{SU}(2)$ $U$ tal que
 $$[J_3, T^{(k)}_q] = q\,T^{(k)}_q, \qquad [J_{\pm}, T^{(k)}_q] = \sqrt{k(k+1) - q(q \pm 1)}\,T^{(k)}_{q \pm 1}$$
-on a common invariant domain (in units $\hbar = 1$).
+em um domínio invariante comum (em unidades $\hbar = 1$).
 
-## Theorem
+## Teorema
 
-**Wigner-Eckart Theorem.** Let $\{T^{(k)}_q\}$ be a spherical tensor operator of rank $k$, and let $|\alpha, j, m\rangle$ and $|\alpha', j', m'\rangle$ be standard angular-momentum eigenstates (where $\alpha, \alpha'$ denote rotation-invariant quantum numbers). Then there exists a single complex scalar $\langle \alpha', j' \| T^{(k)} \| \alpha, j \rangle$, independent of $m$, $q$ and $m'$, such that
+**Teorema de Wigner-Eckart.** Seja $\{T^{(k)}_q\}$ um operador tensorial esférico de posto $k$, e sejam $|\alpha, j, m\rangle$ e $|\alpha', j', m'\rangle$ autoestados padrão de momento angular (onde $\alpha, \alpha'$ denotam números quânticos invariantes por rotação). Então existe um único escalar complexo $\langle \alpha', j' \| T^{(k)} \| \alpha, j \rangle$, independente de $m$, $q$ e $m'$, tal que
 $$\langle \alpha', j', m' | T^{(k)}_q | \alpha, j, m \rangle = \langle j, m;\, k, q \mid j', m' \rangle\,\langle \alpha', j' \| T^{(k)} \| \alpha, j \rangle.$$
 
-## Proof
+## Demonstração
 
-Consider the auxiliary tensor product space $V = D^{(k)} \otimes D^{(j)}$ with standard product basis $|k, q\rangle \otimes |\alpha, j, m\rangle$, on which $\mathrm{SU}(2)$ acts via $J^{\mathrm{tot}}_a = J^{(k)}_a \otimes I + I \otimes J^{(j)}_a$. Define the linear map $\Psi \colon V \to \mathcal{H}$ by $\Psi(|k, q\rangle \otimes |\alpha, j, m\rangle) = T^{(k)}_q |\alpha, j, m\rangle$. Check $\mathrm{SU}(2)$-equivariance using Racah's commutator identity $J_a T^{(k)}_q = [J_a, T^{(k)}_q] + T^{(k)}_q J_a$:
+Considere o espaço auxiliar de produto tensorial $V = D^{(k)} \otimes D^{(j)}$ com base de produto padrão $|k, q\rangle \otimes |\alpha, j, m\rangle$, sobre o qual $\mathrm{SU}(2)$ age via $J^{\mathrm{tot}}_a = J^{(k)}_a \otimes I + I \otimes J^{(j)}_a$. Defina a aplicação linear $\Psi \colon V \to \mathcal{H}$ por $\Psi(|k, q\rangle \otimes |\alpha, j, m\rangle) = T^{(k)}_q |\alpha, j, m\rangle$. Verifique a $\mathrm{SU}(2)$-equivariância usando a identidade de comutadores de Racah $J_a T^{(k)}_q = [J_a, T^{(k)}_q] + T^{(k)}_q J_a$:
 $$J_a \Psi(|k, q\rangle \otimes |\alpha, j, m\rangle) = [J_a, T^{(k)}_q]|\alpha, j, m\rangle + T^{(k)}_q J_a |\alpha, j, m\rangle = \Psi\bigl((J^{(k)}_a \otimes I + I \otimes J^{(j)}_a)(|k, q\rangle \otimes |\alpha, j, m\rangle)\bigr).$$
-Thus $\Psi$ intertwines the $\mathrm{SU}(2)$ actions. Now expand the domain in the coupled basis $|J, M\rangle_{\mathrm{c}} = \sum_{m, q} \langle j, m; k, q | J, M \rangle\, |k, q\rangle \otimes |\alpha, j, m\rangle$, where $J$ runs from $|j-k|$ to $j+k$ with multiplicity 1. For a fixed target multiplet $\mathcal{H}_{\alpha', j'} = \operatorname{span}\{|\alpha', j', m'\rangle\}$, let $P_{\alpha', j'}$ be the orthogonal projection onto $\mathcal{H}_{\alpha', j'}$ (which also intertwines $\mathrm{SU}(2)$). Then the composite $F = P_{\alpha', j'} \circ \Psi|_{D^{(J)}} \colon D^{(J)} \to \mathcal{H}_{\alpha', j'}$ is an intertwiner between irreducible $\mathrm{SU}(2)$ representations.
+Assim, $\Psi$ entrelaça as ações de $\mathrm{SU}(2)$. Agora expanda o domínio na base acoplada $|J, M\rangle_{\mathrm{c}} = \sum_{m, q} \langle j, m; k, q | J, M \rangle\, |k, q\rangle \otimes |\alpha, j, m\rangle$, onde $J$ varia de $|j-k|$ a $j+k$ com multiplicidade 1. Para um multipleto alvo fixo $\mathcal{H}_{\alpha', j'} = \operatorname{span}\{|\alpha', j', m'\rangle\}$, seja $P_{\alpha', j'}$ a projeção ortogonal sobre $\mathcal{H}_{\alpha', j'}$ (que também entrelaça $\mathrm{SU}(2)$). Então a composta $F = P_{\alpha', j'} \circ \Psi|_{D^{(J)}} \colon D^{(J)} \to \mathcal{H}_{\alpha', j'}$ é um entrelaçador entre representações irredutíveis de $\mathrm{SU}(2)$.
 
-By Schur's lemma, $F = 0$ if $J \neq j'$; if $J = j'$ (which requires $|j-k| \le j' \le j+k$), $F$ is a scalar multiple $c\,I$ of the canonical basis identification $|j', m'\rangle_{\mathrm{c}} \mapsto |\alpha', j', m'\rangle$. Inverting the orthogonal Clebsch-Gordan change of basis gives $|k, q\rangle \otimes |\alpha, j, m\rangle = \sum_{J, M} \langle j, m; k, q | J, M \rangle |J, M\rangle_{\mathrm{c}}$. Applying $\langle \alpha', j', m' | \Psi(\cdot)$ retains only the $J = j', M = m'$ term, yielding $\langle \alpha', j', m' | T^{(k)}_q | \alpha, j, m \rangle = c\,\langle j, m; k, q | j', m' \rangle$ with $c = \langle \alpha', j' \| T^{(k)} \| \alpha, j \rangle$ independent of $m, q, m'$.
+Pelo lema de Schur, $F = 0$ se $J \neq j'$; se $J = j'$ (o que exige $|j-k| \le j' \le j+k$), $F$ é um múltiplo escalar $c\,I$ da identificação canônica de bases $|j', m'\rangle_{\mathrm{c}} \mapsto |\alpha', j', m'\rangle$. Invertendo a mudança de base ortogonal de Clebsch-Gordan, obtém-se $|k, q\rangle \otimes |\alpha, j, m\rangle = \sum_{J, M} \langle j, m; k, q | J, M \rangle |J, M\rangle_{\mathrm{c}}$. Aplicando $\langle \alpha', j', m' | \Psi(\cdot)$ retém apenas o termo $J = j', M = m'$, resultando em $\langle \alpha', j', m' | T^{(k)}_q | \alpha, j, m \rangle = c\,\langle j, m; k, q | j', m' \rangle$ com $c = \langle \alpha', j' \| T^{(k)} \| \alpha, j \rangle$ independente de $m, q, m'$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a rank-1 vector operator (the angular momentum $\mathbf{J}$ itself, with $T^{(1)}_0 = J_z$) acting inside a $j = 2$ multiplet ($j' = j = 2$). Using the standard Clebsch-Gordan coefficient $\langle j, m; 1, 0 | j, m \rangle = \frac{m}{\sqrt{j(j+1)}}$, the Wigner-Eckart theorem gives
+Considere um operador vetorial de posto 1 (o próprio momento angular $\mathbf{J}$, com $T^{(1)}_0 = J_z$) agindo dentro de um multipleto $j = 2$ ($j' = j = 2$). Usando o coeficiente de Clebsch-Gordan padrão $\langle j, m; 1, 0 | j, m \rangle = \frac{m}{\sqrt{j(j+1)}}$, o teorema de Wigner-Eckart fornece
 $$m = \langle j, m | J_z | j, m \rangle = \frac{m}{\sqrt{j(j+1)}}\,\langle j \| J \| j \rangle \implies \langle j \| J \| j \rangle = \sqrt{j(j+1)}.$$
-For $j = 2$, $\langle 2 \| J \| 2 \rangle = \sqrt{6}$. Now for any other vector operator $\mathbf{V}$ (such as magnetic moment $\boldsymbol{\mu}$), the **projection theorem** immediately gives $\langle j, m | V_z | j, m \rangle = \frac{\langle j \| V \| j \rangle}{\sqrt{j(j+1)}} m$: if $\langle 2, 2 | V_z | 2, 2 \rangle = 10$, then $\langle 2, 1 | V_z | 2, 1 \rangle = 5$ and $\langle 2, -2 | V_z | 2, -2 \rangle = -10$ with zero further integrals! For a rank-2 electric quadrupole transition from $j = 1$ to $j' = 4$, the triangle range is $[|1-2|, 1+2] = [1, 3]$, so $j' = 4$ is strictly forbidden ($\text{matrix element} = 0$).
+Para $j = 2$, $\langle 2 \| J \| 2 \rangle = \sqrt{6}$. Agora, para qualquer outro operador vetorial $\mathbf{V}$ (como o momento magnético $\boldsymbol{\mu}$), o **teorema da projeção** fornece imediatamente $\langle j, m | V_z | j, m \rangle = \frac{\langle j \| V \| j \rangle}{\sqrt{j(j+1)}} m$: se $\langle 2, 2 | V_z | 2, 2 \rangle = 10$, então $\langle 2, 1 | V_z | 2, 1 \rangle = 5$ e $\langle 2, -2 | V_z | 2, -2 \rangle = -10$ sem nenhuma integral adicional! Para uma transição de quadrupolo elétrico de posto 2 de $j = 1$ para $j' = 4$, o intervalo triangular é $[|1-2|, 1+2] = [1, 3]$, então $j' = 4$ é estritamente proibido ($\text{elemento de matriz} = 0$).
 
-## Counterexample
+## Contraexemplo
 
-The single-scalar factorization fails for groups whose tensor product decompositions are **not multiplicity-free**, such as $\mathrm{SU}(3)$. In $\mathrm{SU}(3)$, the tensor product of two adjoint octets decomposes as $\mathbf{8} \otimes \mathbf{8} = \mathbf{1} \oplus \mathbf{8}_s \oplus \mathbf{8}_a \oplus \mathbf{10} \oplus \overline{\mathbf{10}} \oplus \mathbf{27}$, where the octet $\mathbf{8}$ appears with **multiplicity 2**! Consequently, matrix elements of an octet tensor operator between octet baryon states require *two* independent reduced matrix elements (the symmetric $D$ and antisymmetric $F$ couplings), not one. Likewise, dropping the irreducibility of $T^{(k)}$ (for example, mixing a rank-0 scalar and a rank-2 tensor into a raw Cartesian $3 \times 3$ tensor $A_{ij}$) breaks the selection rules.
+A fatoração em um único escalar falha para grupos cujas decomposições de produto tensorial **não são livres de multiplicidade**, como $\mathrm{SU}(3)$. Em $\mathrm{SU}(3)$, o produto tensorial de dois octetos adjuntos se decompõe como $\mathbf{8} \otimes \mathbf{8} = \mathbf{1} \oplus \mathbf{8}_s \oplus \mathbf{8}_a \oplus \mathbf{10} \oplus \overline{\mathbf{10}} \oplus \mathbf{27}$, onde o octeto $\mathbf{8}$ aparece com **multiplicidade 2**! Consequentemente, elementos de matriz de um operador tensorial octeto entre estados de bárions octeto exigem *dois* elementos de matriz reduzidos independentes (os acoplamentos simétrico $D$ e antissimétrico $F$), não um. Da mesma forma, abandonar a irredutibilidade de $T^{(k)}$ (por exemplo, misturando um escalar de posto 0 e um tensor de posto 2 em um tensor cartesiano bruto $3 \times 3$ $A_{ij}$) quebra as regras de seleção.
 
-### Common mistake
+### Erro comum
 
-Students sometimes apply the Wigner-Eckart selection rule $j' = j$ to a rank-1 dipole transition between $j = 0$ and $j' = 0$. Because $|0 - 1| = 1 > 0$, the target $j' = 0$ lies strictly below the lower bound $|j - k| = 1$ and $0 \to 0$ is **forbidden** by the triangle inequality! Checking only $j' \le j + k$ while forgetting the lower bound $j' \ge |j - k|$ misses forbidden $0 \to 0$ dipole transitions.
+Estudantes às vezes aplicam a regra de seleção de Wigner-Eckart $j' = j$ a uma transição de dipolo de posto 1 entre $j = 0$ e $j' = 0$. Como $|0 - 1| = 1 > 0$, o alvo $j' = 0$ está estritamente abaixo do limite inferior $|j - k| = 1$ e $0 \to 0$ é **proibido** pela desigualdade triangular! Verificar apenas $j' \le j + k$ e esquecer o limite inferior $j' \ge |j - k|$ deixa passar transições de dipolo $0 \to 0$ proibidas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on SU(2) double cover of SO(3) and spinor representations and Addition of angular momentum and Clebsch-Gordan series. It governs spectroscopic selection rules across atomic, nuclear and particle physics.
+Esta aula se baseia em Cobertura dupla SU(2) de SO(3) e representações espinoriais e em Adição de momento angular e séries de Clebsch-Gordan. Ela governa regras de seleção espectroscópicas em física atômica, nuclear e de partículas.

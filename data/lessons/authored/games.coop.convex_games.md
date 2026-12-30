@@ -1,51 +1,51 @@
-# Supermodular convex cooperative games
+# Jogos cooperativos convexos supermodulares
 
-Convex cooperative games satisfy increasing returns to cooperation: adding a player to a larger coalition contributes at least as much as adding the same player to a smaller coalition. Supermodularity implies that the core is nonempty and that the Shapley value lies in the core. Convex games therefore combine attractive stability properties with a computable allocation rule.
+Jogos cooperativos convexos satisfazem retornos crescentes de cooperação: adicionar um jogador a uma coalizão maior contribui pelo menos tanto quanto adicionar o mesmo jogador a uma coalizão menor. A supermodularidade implica que o núcleo é não vazio e que o valor de Shapley está no núcleo. Jogos convexos, portanto, combinam propriedades de estabilidade atraentes com uma regra de alocação computável.
 
-## Supermodularity and marginal contributions
+## Supermodularidade e contribuições marginais
 
-A TU game is convex or supermodular if for all coalitions $S\subseteq T$ and players $i\notin T$,
+Um jogo de utilidade transferível (TU) é convexo ou supermodular se, para todas as coalizões $S\subseteq T$ e jogadores $i\notin T$,
 $$v(S\cup\{i\})-v(S)\le v(T\cup\{i\})-v(T).$$
-For the quadratic game $v(S)=a|S|+b|S|^2$ with $b\ge0$, adding a player to a coalition of size $k$ contributes
+Para o jogo quadrático $v(S)=a|S|+b|S|^2$ com $b\ge0$, adicionar um jogador a uma coalizão de tamanho $k$ contribui com
 $$a+b\bigl((k+1)^2-k^2\bigr)=a+b(2k+1).$$
-This increases with $k$, confirming convexity. For example with $a=5$, $b=3$ and $k=2$, the marginal contribution is $5+3(5)=20$; adding the same player to a coalition of size 3 would contribute $5+3(7)=26$.
+Isso aumenta com $k$, confirmando a convexidade. Por exemplo, com $a=5$, $b=3$ e $k=2$, a contribuição marginal é $5+3(5)=20$; adicionar o mesmo jogador a uma coalizão de tamanho 3 contribuiria com $5+3(7)=26$.
 
-## Shapley value of a convex quadratic game
+## Valor de Shapley de um jogo quadrático convexo
 
-In the $n$-player convex game $v(S)=a|S|+b|S|^2$ with $b\ge0$, the Shapley value of each player is
+No jogo convexo de $n$ jogadores $v(S)=a|S|+b|S|^2$ com $b\ge0$, o valor de Shapley de cada jogador é
 $$\phi_i=a+bn.$$
-Because marginals increase with coalition size, the average of $a+b(2k+1)$ over $k=0,\dots,n-1$ is $a+bn$. For example with $a=8$, $b=2$ and $n=5$, each player receives $8+2(5)=18$. Summing over players gives $n(a+bn)=an+bn^2=v(N)$, consistent with efficiency. The Shapley value lies in the core of a convex game.
+Como as marginais aumentam com o tamanho da coalizão, a média de $a+b(2k+1)$ sobre $k=0,\dots,n-1$ é $a+bn$. Por exemplo, com $a=8$, $b=2$ e $n=5$, cada jogador recebe $8+2(5)=18$. Somando sobre os jogadores, obtém-se $n(a+bn)=an+bn^2=v(N)$, consistente com a eficiência. O valor de Shapley está no núcleo de um jogo convexo.
 
-## Coalition surplus in the core
+## Excedente de coalizão no núcleo
 
-Under the Shapley allocation $x_i=a+bn$, a coalition $S$ of size $k$ receives $k(a+bn)$, while its own value is $a k+b k^2$. The surplus is
+Sob a alocação de Shapley $x_i=a+bn$, uma coalizão $S$ de tamanho $k$ recebe $k(a+bn)$, enquanto seu próprio valor é $a k+b k^2$. O excedente é
 $$x(S)-v(S)=k(a+bn)-(ak+bk^2)=bk(n-k)\ge0.$$
-For example with $b=3$, $n=7$ and $k=4$, the surplus is $3(4)(3)=36$. Nonnegative surplus for every coalition means the Shapley value lies in the core, which is a general property of convex games. Equality occurs only for the empty coalition, for the grand coalition or when $b=0$.
+Por exemplo, com $b=3$, $n=7$ e $k=4$, o excedente é $3(4)(3)=36$. Excedente não negativo para toda coalizão significa que o valor de Shapley está no núcleo, o que é uma propriedade geral dos jogos convexos. A igualdade ocorre apenas para a coalizão vazia, para a grande coalizão ou quando $b=0$.
 
-## Definition
+## Definição
 
-A TU game $v$ is convex (supermodular) if for all $S,T\subseteq N$,
+Um jogo de utilidade transferível (TU) $v$ é convexo (supermodular) se, para todos os $S,T\subseteq N$,
 $$v(S\cup T)+v(S\cap T)\ge v(S)+v(T),$$
-equivalently $v(S\cup\{i\})-v(S)\ge v(T\cup\{i\})-v(T)$ whenever $S\subseteq T$ and $i\notin T$ up to the appropriate subset. For convex games the marginal contribution of a player is nondecreasing as the coalition grows. A standard parametric example is $v(S)=a|S|+b|S|^2$ with $b\ge0$.
+equivalentemente $v(S\cup\{i\})-v(S)\ge v(T\cup\{i\})-v(T)$ sempre que $S\subseteq T$ e $i\notin T$, a menos do subconjunto apropriado. Para jogos convexos, a contribuição marginal de um jogador é não decrescente à medida que a coalizão cresce. Um exemplo paramétrico padrão é $v(S)=a|S|+b|S|^2$ com $b\ge0$.
 
-## Derivation
+## Dedução
 
-For $v(S)=a|S|+b|S|^2$, take $|S|=k$ and a player $i\notin S$. Then $|S\cup\{i\}|=k+1$, so
+Para $v(S)=a|S|+b|S|^2$, tome $|S|=k$ e um jogador $i\notin S$. Então $|S\cup\{i\}|=k+1$, logo
 $$v(S\cup\{i\})-v(S)=a+b\bigl((k+1)^2-k^2\bigr)=a+b(2k+1).$$
-If $S\subseteq T$ then $|S|\le|T|$, and with $b\ge0$ the expression $a+b(2|S|+1)\le a+b(2|T|+1)$ confirms supermodularity. In a random permutation the number of predecessors of player $i$ is uniformly distributed over $0,\dots,n-1$; the average of $2k+1$ over those values is $n$, so the Shapley value equals $a+bn$. For a coalition of size $k$ the difference between its Shapley receipts and its standalone value is $k(a+bn)-(ak+bk^2)=bk(n-k)$, which is nonnegative for $0\le k\le n$.
+Se $S\subseteq T$, então $|S|\le|T|$, e com $b\ge0$ a expressão $a+b(2|S|+1)\le a+b(2|T|+1)$ confirma a supermodularidade. Em uma permutação aleatória, o número de predecessores do jogador $i$ é uniformemente distribuído sobre $0,\dots,n-1$; a média de $2k+1$ sobre esses valores é $n$, então o valor de Shapley é igual a $a+bn$. Para uma coalizão de tamanho $k$, a diferença entre seus recebimentos de Shapley e seu valor isolado é $k(a+bn)-(ak+bk^2)=bk(n-k)$, que é não negativa para $0\le k\le n$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the five-player game $v(S)=4|S|+3|S|^2$. The marginal contribution of a player joining a coalition of size 2 is $4+3(5)=19$, while joining a coalition of size 4 contributes $4+3(9)=31$, illustrating increasing returns. The Shapley value of each player is $4+3(5)=19$, and output $5(19)=95$ equals $v(N)=4(5)+3(25)=20+75=95$. A three-player coalition receives 57 under the Shapley allocation while its standalone value is $4(3)+3(9)=39$, leaving surplus $18=3(3)(5-3)$.
+Considere o jogo de cinco jogadores $v(S)=4|S|+3|S|^2$. A contribuição marginal de um jogador que se junta a uma coalizão de tamanho 2 é $4+3(5)=19$, enquanto juntar-se a uma coalizão de tamanho 4 contribui com $4+3(9)=31$, ilustrando retornos crescentes. O valor de Shapley de cada jogador é $4+3(5)=19$, e a saída $5(19)=95$ é igual a $v(N)=4(5)+3(25)=20+75=95$. Uma coalizão de três jogadores recebe 57 sob a alocação de Shapley, enquanto seu valor isolado é $4(3)+3(9)=39$, deixando um excedente de $18=3(3)(5-3)$.
 
-## Counterexample
+## Contraexemplo
 
-A game with decreasing marginal contributions is not convex. Take a three-player cost-sharing game where $v(\{i\})=0$, each pair has value 10 and the grand coalition has value 15. Adding a player to a pair of size 2 contributes $15-10=5$, while adding a player to a singleton contributes $10-0=10$, so marginal contributions decrease and supermodularity fails. In such a non-convex game the Shapley value need not lie in the core if the core is even nonempty.
+Um jogo com contribuições marginais decrescentes não é convexo. Tome um jogo de três jogadores de compartilhamento de custos em que $v(\{i\})=0$, cada par tem valor 10 e a grande coalizão tem valor 15. Adicionar um jogador a um par de tamanho 2 contribui com $15-10=5$, enquanto adicionar um jogador a um conjunto unitário contribui com $10-0=10$, então as contribuições marginais diminuem e a supermodularidade falha. Em um jogo não convexo como esse, o valor de Shapley pode não estar no núcleo, mesmo que o núcleo seja não vazio.
 
-### Common mistake
+### Erro comum
 
-Students sometimes check only $b\ge0$ without verifying the marginal inequality, or confuse the surplus formula $bk(n-k)$ with a coalition's total payoff. Keep standalone value and Shapley receipts separate when checking core constraints.
+Os estudantes às vezes verificam apenas $b\ge0$ sem verificar a desigualdade marginal, ou confundem a fórmula do excedente $bk(n-k)$ com o pagamento total de uma coalizão. Mantenha o valor isolado e os recebimentos de Shapley separados ao verificar as restrições do núcleo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Shapley value and marginal contributions and Imputations and the core of a coalitional game.
+Esta aula baseia-se em Valor de Shapley e contribuições marginais e em Imputações e o núcleo de um jogo coalizional.

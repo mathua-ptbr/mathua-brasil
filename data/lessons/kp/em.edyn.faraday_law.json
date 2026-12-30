@@ -1,29 +1,29 @@
 [
   {
-    "label": "Magnetic flux through an oriented coil",
-    "section": "Magnetic flux through an oriented coil",
+    "label": "Fluxo magnético através de uma bobina orientada",
+    "section": "Fluxo magnético através de uma espira orientada",
     "subgoals": [
-      "Compute magnetic flux Phi_B = B A cos(theta) for an oriented planar loop",
-      "Multiply single-turn flux by turn count N to obtain flux linkage",
-      "Verify SI units of webers from teslas times square meters"
+      "Calcular o fluxo magnético Phi_B = B A cos(theta) para uma espira plana orientada",
+      "Multiplicar o fluxo de uma única espira pelo número de espiras N para obter o fluxo concatenado",
+      "Verificar as unidades do SI de webers a partir de teslas vezes metros quadrados"
     ]
   },
   {
-    "label": "Induced EMF from a time-varying magnetic field",
-    "section": "Induced EMF from a time-varying magnetic field",
+    "label": "Força eletromotriz induzida a partir de um campo magnético variável no tempo",
+    "section": "Força eletromotriz induzida por um campo magnético variável no tempo",
     "subgoals": [
-      "Evaluate induced EMF magnitude |E| = N A |dB/dt| cos(theta) for a ramping field",
-      "Determine induced current direction using Faraday's minus sign and the right-hand rule",
-      "Distinguish large static flux from nonzero time rate of change of flux"
+      "Calcular o módulo da força eletromotriz induzida |E| = N A |dB/dt| cos(theta) para um campo que varia linearmente",
+      "Determinar o sentido da corrente induzida usando o sinal negativo da lei de Faraday e a regra da mão direita",
+      "Distinguir um fluxo estático grande de uma taxa de variação temporal do fluxo não nula"
     ]
   },
   {
-    "label": "Induced non-conservative electric field around a changing solenoid",
-    "section": "Induced non-conservative electric field around a changing solenoid",
+    "label": "Campo elétrico induzido não conservativo ao redor de um solenoide com corrente variável",
+    "section": "Campo elétrico não conservativo induzido em torno de um solenoide variável",
     "subgoals": [
-      "Compute azimuthal induced E inside (r/2)|dB/dt| and outside (R^2/(2r))|dB/dt| a changing solenoid",
-      "Verify that induced electric field is nonzero outside a solenoid where B vanishes",
-      "Connect nonzero loop circulation of E to the failure of scalar electrostatic potential"
+      "Calcular o campo elétrico induzido azimutal E dentro (r/2)|dB/dt| e fora (R^2/(2r))|dB/dt| de um solenoide com corrente variável",
+      "Verificar que o campo elétrico induzido é não nulo fora de um solenoide onde B se anula",
+      "Relacionar a circulação não nula de E ao longo de uma espira com a impossibilidade de usar um potencial eletrostático escalar"
     ]
   }
 ]

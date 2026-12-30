@@ -1,27 +1,27 @@
-# Limits by conjugates
+# Limites por conjugados
 
-A conjugate removes a square-root difference that would otherwise give zero over zero.
+Um conjugado remove uma diferença de raízes quadradas que, de outra forma, daria zero sobre zero.
 
-## Multiplying by the conjugate
+## Multiplicação pelo conjugado
 
-For a difference \(\sqrt{A}-\sqrt{B}\), multiply numerator and denominator by \(\sqrt{A}+\sqrt{B}\). The product is \(A-B\), which often factors.
+Para uma diferença \(\sqrt{A}-\sqrt{B}\), multiplique o numerador e o denominador por \(\sqrt{A}+\sqrt{B}\). O produto é \(A-B\), que frequentemente pode ser fatorado.
 
-The conjugate is the same two terms with the sign between them changed. It rationalizes the numerator.
+O conjugado é formado pelos mesmos dois termos com o sinal entre eles trocado. Ele racionaliza o numerador.
 
-Multiplying by the conjugate is valid because the conjugate is nonzero near the limit point.
+A multiplicação pelo conjugado é válida porque o conjugado é diferente de zero nas proximidades do ponto do limite.
 
-## Cancelling the zero factor
+## Cancelamento do fator que gera o zero
 
-After rationalizing, the factor that caused the zero in the denominator usually cancels. The remaining expression can be evaluated by substitution.
+Após racionalizar, o fator que causava o zero no denominador geralmente se cancela. A expressão restante pode ser calculada por substituição.
 
-The cancelled factor is not zero at the limit point in the simplified expression. The original function was undefined there.
+O fator cancelado não é zero no ponto do limite na expressão simplificada. A função original era indefinida nesse ponto.
 
-The limit can exist even when the function value does not, which is the idea of a removable discontinuity.
+O limite pode existir mesmo quando o valor da função não existe, o que é a ideia de uma descontinuidade removível.
 
-## The one-sided form
+## A forma lateral
 
-With \(\sqrt{x}\), the domain is \(x\ge0\). At a boundary point only one side is available, so the limit is one-sided.
+Com \(\sqrt{x}\), o domínio é \(x\ge0\). Em um ponto de fronteira, apenas um lado está disponível, então o limite é lateral.
 
-For \((x-a^2)/(\sqrt{x}-a)\), the conjugate gives a limit of \(2a\). The direction matters only if the domain is restricted.
+Para \((x-a^2)/(\sqrt{x}-a)\), o conjugado fornece um limite de \(2a\). A direção importa apenas se o domínio estiver restrito.
 
-Check the domain before deciding whether a two-sided limit is meaningful.
+Verifique o domínio antes de decidir se um limite bilateral faz sentido.

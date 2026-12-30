@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Count up to n",
-      "Divide by n",
-      "Take the infimum"
+      "Contar até n",
+      "Dividir por n",
+      "Tomar o ínfimo"
     ]
   },
   {
-    "label": "The sumset bound",
-    "section": "The sumset bound",
+    "label": "A cota do conjunto soma",
+    "section": "A cota para a soma de conjuntos",
     "subgoals": [
-      "Require zero",
-      "Take reciprocals",
-      "Cover all integers"
+      "Exigir zero",
+      "Tomar os inversos",
+      "Cobrir todos os inteiros"
     ]
   },
   {
-    "label": "Applications",
-    "section": "Applications",
+    "label": "Aplicações",
+    "section": "Aplicações",
     "subgoals": [
-      "Sum primes",
-      "Bound the count",
-      "Compare with Vinogradov"
+      "Somar primos",
+      "Limitar a contagem",
+      "Comparar com Vinogradov"
     ]
   }
 ]

@@ -1,48 +1,48 @@
 [
   {
-    "label": "Determining the volume",
-    "section": "Determining the volume",
+    "label": "Determinando o volume",
+    "section": "Determinação do volume",
     "subgoals": [
-      "Subtract the inner disc from the outer disc for the annulus area",
-      "Sum the washers into V = pi times the integral of f^2-g^2",
-      "Split the integral where the boundary curves cross"
+      "Subtraia o disco interno do disco externo para obter a área do anel",
+      "Some os anéis em V = pi vezes a integral de f^2-g^2",
+      "Divida a integral onde as curvas de fronteira se cruzam"
     ],
     "visual": {
       "type": "calc.solidrev",
-      "title": "Subtract the hole",
-      "caption": "The slice is an annulus, not a disk. Its area is the outer disk minus the inner disk, so the radii are squared before subtracting.",
+      "title": "Subtraia o furo",
+      "caption": "A fatia é um anel, não um disco. Sua área é o disco externo menos o disco interno, então os raios são elevados ao quadrado antes de subtrair.",
       "params": {
         "mode": "washer",
         "slice": 1.2
       },
       "predict": {
-        "question": "The area of a washer slice is:",
+        "question": "A área de uma fatia de anel é:",
         "options": [
           "π(R − r)",
           "π(R² − r²)",
           "2π(R − r)"
         ],
         "answer": 1,
-        "explain": "The annulus area is the outer disk minus the inner disk, πR² − πr². Subtracting the radii first would give the wrong shape."
+        "explain": "A área do anel é o disco externo menos o disco interno, πR² − πr². Subtrair os raios primeiro daria a forma errada."
       }
     }
   },
   {
-    "label": "Example 1",
-    "section": "Example 1",
+    "label": "Exemplo 1",
+    "section": "Exemplo 1",
     "subgoals": [
-      "Read outer radius x and inner radius x^2 on [0,1]",
-      "Integrate x^2-x^4 term by term",
-      "Combine the fractions to 2pi/15"
+      "Leia o raio externo x e o raio interno x^2 em [0,1]",
+      "Integre x^2-x^4 termo a termo",
+      "Combine as frações para obter 2pi/15"
     ]
   },
   {
-    "label": "Example 3",
-    "section": "Example 3",
+    "label": "Exemplo 3",
+    "section": "Exemplo 3",
     "subgoals": [
-      "Read outer sqrt(R^2-x^2) and inner a at the meeting points",
-      "Exploit evenness to double the integral over [0,c]",
-      "Rewrite the ring volume as pi times h^3 over 6"
+      "Leia o raio externo sqrt(R^2-x^2) e o interno a nos pontos de encontro",
+      "Aproveite a paridade para dobrar a integral em [0,c]",
+      "Reescreva o volume do anel como pi vezes h^3 sobre 6"
     ]
   }
 ]

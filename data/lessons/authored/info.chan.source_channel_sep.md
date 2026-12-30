@@ -1,33 +1,33 @@
-# Source-channel separation theorem
+# Teorema da separação fonte-canal
 
-The source-channel separation theorem states that reliable transmission over a noisy channel without distortion can be accomplished by separately compressing the source and coding the channel, and that joint processing cannot improve the asymptotic rate for a single source and channel.
+O teorema da separação fonte-canal afirma que a transmissão confiável por um canal com ruído, sem distorção, pode ser realizada comprimindo-se a fonte e codificando-se o canal separadamente, e que o processamento conjunto não pode melhorar a taxa assintótica para uma única fonte e um único canal.
 
-## Separate source and channel coding
+## Codificação separada de fonte e canal
 
-Let a discrete memoryless source have entropy rate $H_s$ bits per source symbol and let a discrete memoryless channel have capacity $C$ bits per channel use. Separate source coding first produces a bitstream at rate slightly above $H_s$ bits per symbol, and a channel code then sends those bits at a rate below $C$ bits per use. The separation strategy succeeds whenever $H_s<C$, with block error probability tending to zero as block lengths grow. The source code removes redundancy and the channel code adds controlled redundancy for protection.
+Considere uma fonte discreta sem memória com taxa de entropia $H_s$ bits por símbolo da fonte e um canal discreto sem memória com capacidade $C$ bits por uso do canal. A codificação de fonte separada produz primeiro um fluxo de bits a uma taxa ligeiramente acima de $H_s$ bits por símbolo, e um código de canal então envia esses bits a uma taxa abaixo de $C$ bits por uso. A estratégia de separação é bem-sucedida sempre que $H_s<C$, com a probabilidade de erro de bloco tendendo a zero à medida que os comprimentos de bloco crescem. O código de fonte remove redundância e o código de canal adiciona redundância controlada para proteção.
 
-## Rate matching and the separation theorem
+## Casamento de taxas e o teorema da separação
 
-Matching rates requires the number of channel uses per source symbol to satisfy $n_c/n_s\ge H_s/C$. Conversely, any reliable end-to-end system transmitting a source of rate $H_s$ over a channel of capacity $C$ must satisfy $H_s\le C$ in the large-block limit, because Fano's inequality and the data-processing chain bound the message information by $n_c C$ while the source block contains about $n_s H_s$ bits of entropy. When the inequality holds strictly, a source code of rate $R_s\in(H_s,C)$ and a channel code of rate $R_c\in(R_s,C)$ can be concatenated with vanishing distortion and error.
+O casamento de taxas exige que o número de usos do canal por símbolo da fonte satisfaça $n_c/n_s\ge H_s/C$. Reciprocamente, qualquer sistema confiável ponta a ponta que transmita uma fonte de taxa $H_s$ por um canal de capacidade $C$ deve satisfazer $H_s\le C$ no limite de blocos grandes, pois a desigualdade de Fano e a cadeia de processamento de dados limitam a informação da mensagem por $n_c C$, enquanto o bloco da fonte contém cerca de $n_s H_s$ bits de entropia. Quando a desigualdade vale estritamente, um código de fonte de taxa $R_s\in(H_s,C)$ e um código de canal de taxa $R_c\in(R_s,C)$ podem ser concatenados com distorção e erro tendendo a zero.
 
-## Blocklength accounting and practical caveats
+## Contagem de comprimento de bloco e ressalvas práticas
 
-For source block length $n_s$ and entropy $H_s$ bits per symbol the block carries $n_s H_s$ bits. At channel capacity $C$ bits per channel use the minimum number of uses is $\lceil n_s H_s/C\rceil$. A source producing $S$ symbols per second requires channel bit rate at least $S H_s$ bits per second. The theorem is asymptotic and assumes unrestricted delay and code complexity. At finite blocklength joint source-channel coding can exploit residual source redundancy to improve error or distortion performance, and under delay or complexity constraints separation need not be optimal.
+Para um comprimento de bloco da fonte $n_s$ e entropia $H_s$ bits por símbolo, o bloco carrega $n_s H_s$ bits. Na capacidade de canal $C$ bits por uso do canal, o número mínimo de usos é $\lceil n_s H_s/C\rceil$. Uma fonte que produz $S$ símbolos por segundo requer taxa de bits do canal de pelo menos $S H_s$ bits por segundo. O teorema é assintótico e pressupõe atraso e complexidade de código irrestritos. Em comprimento de bloco finito, a codificação conjunta fonte-canal pode explorar a redundância residual da fonte para melhorar o desempenho de erro ou distorção, e sob restrições de atraso ou complexidade a separação pode não ser ótima.
 
-## Worked example
+## Exemplo resolvido
 
-Take a source with entropy $H_s=1.5$ bits per symbol and a channel with capacity $C=0.75$ bits per use. The minimum channel uses per source symbol is
-$$\frac{H_s}{C}=\frac{1.5}{0.75}=2.$$
-A block of 100 source symbols carries $100\cdot 1.5=150$ bits and needs at least $\lceil 150/0.75\rceil=200$ channel uses. If the source produces 1000 symbols per second, the required channel bit rate is $1000\cdot 1.5=1500$ bits per second. These numbers match the rate matching inequality and show how source entropy rather than raw alphabet size sets the channel demand.
+Considere uma fonte com entropia $H_s=1,5$ bits por símbolo e um canal com capacidade $C=0,75$ bits por uso. O número mínimo de usos do canal por símbolo da fonte é
+$$\frac{H_s}{C}=\frac{1,5}{0,75}=2.$$
+Um bloco de 100 símbolos da fonte carrega $100\cdot 1,5=150$ bits e precisa de pelo menos $\lceil 150/0,75\rceil=200$ usos do canal. Se a fonte produz 1000 símbolos por segundo, a taxa de bits do canal necessária é $1000\cdot 1,5=1500$ bits por segundo. Esses números correspondem à desigualdade de casamento de taxas e mostram como a entropia da fonte, e não o tamanho bruto do alfabeto, determina a demanda do canal.
 
-## Counterexample
+## Contraexemplo
 
-Separation is an asymptotic statement about a single source and a single memoryless channel. For a finite block with delay constraint it is not always optimal: sending an uncompressed correlated source directly through a channel with dense constellation can outperform separate quantization and channel coding at short block lengths. Also for multiple users or channels with side information the simple scalar separation inequality must be replaced by a region or conditional capacity statement. These facts refute the overbroad claim that separate design is optimal in every finite-length setting.
+A separação é uma afirmação assintótica sobre uma única fonte e um único canal sem memória. Para um bloco finito com restrição de atraso, ela nem sempre é ótima: enviar uma fonte correlacionada não comprimida diretamente por um canal com constelação densa pode superar a quantização e a codificação de canal separadas em comprimentos de bloco curtos. Além disso, para múltiplos usuários ou canais com informação lateral, a simples desigualdade escalar de separação deve ser substituída por uma região ou por uma afirmação de capacidade condicional. Esses fatos refutam a afirmação ampla demais de que o projeto separado é ótimo em todo cenário de comprimento finito.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to use $\log_2|\mathcal X|$ instead of the source entropy rate $H_s$ when computing required channel rate, which overstates the requirement for nonuniform sources. Another error is to multiply source entropy by channel capacity instead of dividing to obtain channel uses per source symbol. Units must be tracked: entropy is bits per symbol, capacity is bits per use and their ratio is uses per symbol.
+Um erro comum é usar $\log_2|\mathcal X|$ em vez da taxa de entropia da fonte $H_s$ ao calcular a taxa de canal necessária, o que superestima a exigência para fontes não uniformes. Outro erro é multiplicar a entropia da fonte pela capacidade do canal em vez de dividir para obter os usos do canal por símbolo da fonte. As unidades devem ser acompanhadas: a entropia é bits por símbolo, a capacidade é bits por uso e a razão entre elas é usos por símbolo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Shannon source coding and channel coding converse and connects to the Shannon-Hartley theorem and AWGN capacity.
+Esta aula baseia-se na codificação de fonte de Shannon e na recíproca da codificação de canal e conecta-se ao teorema de Shannon-Hartley e à capacidade do canal AWGN.

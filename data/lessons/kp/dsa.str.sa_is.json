@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Induced sorting and linear-time suffix arrays: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Ordenação induzida e vetores de sufixos em tempo linear: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Induced sorting and linear-time suffix arrays",
-      "Identify the variables, constraints and hypotheses in Induced sorting and linear-time suffix arrays",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para ordenação induzida e vetores de sufixos em tempo linear",
+      "Identificar as variáveis, restrições e hipóteses em ordenação induzida e vetores de sufixos em tempo linear",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Induced sorting and linear-time suffix arrays: core result",
+    "label": "Resultado central",
+    "section": "Ordenação induzida e vetores de sufixos em tempo linear: resultado central",
     "subgoals": [
-      "Explain the central statement for Induced sorting and linear-time suffix arrays in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para ordenação induzida e vetores de sufixos em tempo linear em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Induced sorting and linear-time suffix arrays: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Ordenação induzida e vetores de sufixos em tempo linear: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Induced sorting and linear-time suffix arrays",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para ordenação induzida e vetores de sufixos em tempo linear",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

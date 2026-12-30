@@ -1,29 +1,29 @@
 [
   {
-    "label": "Angular kinematics and linear-angular links",
-    "section": "Angular kinematics and linear-angular links",
+    "label": "Cinemática angular e relações entre grandezas lineares e angulares",
+    "section": "Cinemática angular e relações entre grandezas lineares e angulares",
     "subgoals": [
-      "Convert between angular speed, linear rim speed, period and frequency",
-      "Compute angular displacement and final angular velocity under constant angular acceleration",
-      "Translate angular velocity and acceleration into arc length and tangential acceleration"
+      "Converter entre velocidade angular, velocidade linear na borda, período e frequência",
+      "Calcular o deslocamento angular e a velocidade angular final sob aceleração angular constante",
+      "Traduzir velocidade angular e aceleração angular em comprimento de arco e aceleração tangencial"
     ]
   },
   {
-    "label": "Centripetal acceleration in uniform circular motion",
-    "section": "Centripetal acceleration in uniform circular motion",
+    "label": "Aceleração centrípeta no movimento circular uniforme",
+    "section": "Aceleração centrípeta no movimento circular uniforme",
     "subgoals": [
-      "Calculate centripetal acceleration from linear speed and radius or angular speed and radius",
-      "Predict how centripetal acceleration scales when speed or radius changes",
-      "Identify the inward radial direction of centripetal acceleration along the circle"
+      "Calcular a aceleração centrípeta a partir da velocidade linear e do raio ou da velocidade angular e do raio",
+      "Prever como a aceleração centrípeta varia quando a velocidade ou o raio mudam",
+      "Identificar a direção radial para o centro da aceleração centrípeta ao longo da circunferência"
     ]
   },
   {
-    "label": "Nonuniform circular motion and total acceleration",
-    "section": "Nonuniform circular motion and total acceleration",
+    "label": "Movimento circular não uniforme e aceleração total",
+    "section": "Movimento circular não uniforme e aceleração total",
     "subgoals": [
-      "Compute orthogonal tangential and centripetal acceleration components for varying angular speed",
-      "Combine tangential and centripetal components via the Pythagorean relation for total acceleration",
-      "Determine the instant when centripetal acceleration equals a given multiple of tangential acceleration"
+      "Calcular as componentes ortogonais tangencial e centrípeta da aceleração para velocidade angular variável",
+      "Combinar as componentes tangencial e centrípeta pela relação de Pitágoras para obter a aceleração total",
+      "Determinar o instante em que a aceleração centrípeta é igual a um múltiplo dado da aceleração tangencial"
     ]
   }
 ]

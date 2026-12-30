@@ -1,19 +1,19 @@
-# Functionals and variations
+# Funcionais e variações
 
-A functional assigns a number to a whole curve, and a variation is a one-parameter family of curves through a candidate. The first variation is the derivative of the functional at that candidate, and stationarity is the condition for an extremal.
+Um funcional associa um número a uma curva inteira, e uma variação é uma família de curvas a um parâmetro que passa por um candidato. A primeira variação é a derivada do funcional nesse candidato, e a estacionariedade é a condição para um extremal.
 
-## The functional
+## O funcional
 
-The functional integrates a Lagrangian that depends on position, slope and the independent variable. Changing the curve changes the integral, so the functional is a function of a function rather than of a number.
+O funcional integra uma lagrangiana que depende da posição, da inclinação e da variável independente. Alterar a curva altera a integral, de modo que o funcional é uma função de uma função, e não de um número.
 
-## The variation
+## A variação
 
-A variation adds a small multiple of an admissible perturbation to the candidate. The perturbation vanishes at the endpoints, which keeps the comparison inside the class of curves with the prescribed boundary values.
+Uma variação adiciona um pequeno múltiplo de uma perturbação admissível ao candidato. A perturbação se anula nos extremos, o que mantém a comparação dentro da classe de curvas com os valores de fronteira prescritos.
 
-## Stationarity
+## Estacionariedade
 
-The derivative of the functional with respect to the variation parameter must vanish at zero for every admissible perturbation. That condition is what produces the Euler-Lagrange equation in the next concept.
+A derivada do funcional em relação ao parâmetro da variação deve se anular em zero para toda perturbação admissível. É essa condição que produz a equação de Euler-Lagrange no próximo conceito.
 
-To check your understanding, write the integral, choose an admissible perturbation and differentiate with respect to the parameter.
+Para verificar seu entendimento, escreva a integral, escolha uma perturbação admissível e derive em relação ao parâmetro.
 
-A functional is the object that makes the calculus of variations a calculus, and the variation is its derivative.
+Um funcional é o objeto que faz do cálculo variacional um cálculo, e a variação é a sua derivada.

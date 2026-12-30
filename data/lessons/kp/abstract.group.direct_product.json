@@ -1,26 +1,26 @@
 [
   {
-    "label": "Ordered Pairs",
-    "section": "Ordered Pairs",
+    "label": "Pares Ordenados",
+    "section": "Pares ordenados",
     "subgoals": [
-      "The direct product consists of pairs with coordinatewise multiplication.",
-      "The identity is the pair of identities, and inverses are taken coordinate by coordinate."
+      "O produto direto consiste em pares com multiplicação coordenada a coordenada.",
+      "O elemento neutro é o par de elementos neutros, e os inversos são tomados coordenada a coordenada."
     ]
   },
   {
-    "label": "Element Orders",
-    "section": "Element Orders",
+    "label": "Ordens dos Elementos",
+    "section": "Ordens de elementos",
     "subgoals": [
-      "The order of a pair is the least common multiple of the coordinate orders.",
-      "The exponent of the product is the least common multiple of the factor exponents."
+      "A ordem de um par é o mínimo múltiplo comum das ordens das coordenadas.",
+      "O expoente do produto é o mínimo múltiplo comum dos expoentes dos fatores."
     ]
   },
   {
-    "label": "When the Product Is Cyclic",
-    "section": "When the Product Is Cyclic",
+    "label": "Quando o Produto É Cíclico",
+    "section": "Quando o produto é cíclico",
     "subgoals": [
-      "A product of two cyclic groups is cyclic exactly when the orders are coprime.",
-      "The Chinese remainder theorem is the classical number-theoretic case."
+      "Um produto de dois grupos cíclicos é cíclico exatamente quando as ordens são coprimas.",
+      "O Teorema Chinês dos Restos é o caso clássico da teoria dos números."
     ]
   }
 ]

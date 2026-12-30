@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gibbs free energy G = H - TS",
-    "section": "Gibbs free energy G = H - TS",
+    "label": "Energia livre de Gibbs G = H - TS",
+    "section": "Energia livre de Gibbs G = H - TS",
     "subgoals": [
-      "Compute Gibbs free energy G = H - TS = U + PV - TS",
-      "Identify G(T, P, N) as the double Legendre transform of U with natural variables T and P",
-      "Evaluate Delta G = Delta H - T Delta S at constant temperature and pressure"
+      "Calcular a energia livre de Gibbs G = H - TS = U + PV - TS",
+      "Identificar G(T, P, N) como a transformada de Legendre dupla de U com variáveis naturais T e P",
+      "Calcular Delta G = Delta H - T Delta S a temperatura e pressão constantes"
     ]
   },
   {
-    "label": "Spontaneity criterion at constant T and P",
-    "section": "Spontaneity criterion at constant T and P",
+    "label": "Critério de espontaneidade a T e P constantes",
+    "section": "Critério de espontaneidade a T e P constantes",
     "subgoals": [
-      "Determine reaction or phase-change spontaneity from the sign of Delta G",
-      "Find the crossover equilibrium temperature T_eq = Delta H / Delta S",
-      "Classify the four sign combinations of Delta H and Delta S across temperature"
+      "Determinar a espontaneidade de uma reação ou mudança de fase a partir do sinal de Delta G",
+      "Encontrar a temperatura de equilíbrio de transição T_eq = Delta H / Delta S",
+      "Classificar as quatro combinações de sinais de Delta H e Delta S em função da temperatura"
     ]
   },
   {
-    "label": "Non-expansion work and pressure dependence of G",
-    "section": "Non-expansion work and pressure dependence of G",
+    "label": "Trabalho de não expansão e dependência de G com a pressão",
+    "section": "Trabalho de não expansão e dependência de G com a pressão",
     "subgoals": [
-      "Apply W_other,max = -Delta G to electrochemical cells and biological reactions",
-      "Extract S = -(dG/dT)_{P,N} and V = (dG/dP)_{T,N} from dG = -S dT + V dP + mu dN",
-      "Compute isothermal pressure shifts Delta G = nRT ln(P_2/P_1) for ideal gases and V Delta P for liquids"
+      "Aplicar W_other,max = -Delta G a células eletroquímicas e reações biológicas",
+      "Extrair S = -(dG/dT)_{P,N} e V = (dG/dP)_{T,N} de dG = -S dT + V dP + mu dN",
+      "Calcular variações isotérmicas de pressão Delta G = nRT ln(P_2/P_1) para gases ideais e V Delta P para líquidos"
     ]
   }
 ]

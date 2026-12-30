@@ -1,29 +1,29 @@
 [
   {
-    "label": "The triangle inequality",
-    "section": "The triangle inequality",
+    "label": "A desigualdade triangular",
+    "section": "A desigualdade triangular",
     "subgoals": [
-      "Write the governing relation for minkowski's inequality",
-      "Substitute the given values in the the triangle inequality step",
-      "Simplify and state the the triangle inequality result"
+      "Escrever a relação que rege a desigualdade de Minkowski",
+      "Substituir os valores dados na etapa da desigualdade triangular",
+      "Simplificar e enunciar o resultado da desigualdade triangular"
     ]
   },
   {
-    "label": "Norm of a sum",
-    "section": "Norm of a sum",
+    "label": "Norma de uma soma",
+    "section": "Norma de uma soma",
     "subgoals": [
-      "Write the governing relation for minkowski's inequality",
-      "Substitute the given values in the norm of a sum step",
-      "Simplify and state the norm of a sum result"
+      "Escrever a relação que rege a desigualdade de Minkowski",
+      "Substituir os valores dados na etapa da norma de uma soma",
+      "Simplificar e enunciar o resultado da norma de uma soma"
     ]
   },
   {
-    "label": "Equality case",
-    "section": "Equality case",
+    "label": "Caso de igualdade",
+    "section": "Caso de igualdade",
     "subgoals": [
-      "Write the governing relation for minkowski's inequality",
-      "Substitute the given values in the equality case step",
-      "Simplify and state the equality case result"
+      "Escrever a relação que rege a desigualdade de Minkowski",
+      "Substituir os valores dados na etapa do caso de igualdade",
+      "Simplificar e enunciar o resultado do caso de igualdade"
     ]
   }
 ]

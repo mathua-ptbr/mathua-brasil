@@ -1,17 +1,17 @@
-# Polygonal numbers
+# Números poligonais
 
-Polygonal numbers arrange dots into regular polygons. The s-gonal sequence is quadratic in the index, and its consecutive differences are arithmetic.
+Os números poligonais organizam pontos em polígonos regulares. A sequência s-gonal é quadrática no índice, e suas diferenças consecutivas são aritméticas.
 
-## The polygonal formula
+## A fórmula poligonal
 
-The nth s-gonal number is ((s minus 2) n squared minus (s minus 4) n) divided by 2. For s equal to 3 it gives the triangular numbers, and for s equal to 4 it gives the squares. The formula is a quadratic polynomial in n.
+O n-ésimo número s-gonal é ((s menos 2) n ao quadrado menos (s menos 4) n) dividido por 2. Para s igual a 3, ela fornece os números triangulares, e para s igual a 4, ela fornece os quadrados. A fórmula é um polinômio quadrático em n.
 
-## Recovering the index
+## Recuperando o índice
 
-Given an s-gonal value, solve the quadratic for the positive integer n. Testing successive indices is a safe method for small values. The index is unique because the sequence is increasing.
+Dado um valor s-gonal, resolva a equação quadrática para o inteiro positivo n. Testar índices sucessivos é um método seguro para valores pequenos. O índice é único porque a sequência é crescente.
 
-## Consecutive differences
+## Diferenças consecutivas
 
-The difference between the next and current s-gonal number is (s minus 2) n plus 1. This is an arithmetic sequence in n. It explains why polygonal numbers form a quadratic family.
+A diferença entre o próximo número s-gonal e o atual é (s menos 2) n mais 1. Esta é uma sequência aritmética em n. Isso explica por que os números poligonais formam uma família quadrática.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The harmonic mean of precision and recall",
-    "section": "The harmonic mean of precision and recall",
+    "label": "A média harmônica entre precisão e revocação",
+    "section": "A média harmônica da precisão e da revocação",
     "subgoals": [
-      "Apply 2PR/(P+R)",
-      "Check the equal-precision case",
-      "See a zero recall force zero"
+      "Aplicar 2PR/(P+R)",
+      "Verificar o caso de precisão igual",
+      "Observar que revocação nula força resultado nulo"
     ]
   },
   {
-    "label": "Worked: two exact F1 values",
-    "section": "Worked: two exact F1 values",
+    "label": "Resolvido: dois valores exatos de F1",
+    "section": "Resolvido: dois valores exatos de F1",
     "subgoals": [
-      "Compute 0.6 from equal 0.6 scores",
-      "Compute 0.75 from precision 1 and recall 0.6",
-      "Compare with the ordinary mean"
+      "Calcular 0,6 a partir de escores iguais a 0,6",
+      "Calcular 0,75 a partir de precisão 1 e revocação 0,6",
+      "Comparar com a média aritmética"
     ]
   },
   {
-    "label": "When F1 is the wrong summary",
-    "section": "When F1 is the wrong summary",
+    "label": "Quando o F1 é o resumo inadequado",
+    "section": "Quando F1 é o resumo errado",
     "subgoals": [
-      "Weight the two errors by cost",
-      "Choose F-beta for unequal costs",
-      "Prefer accuracy when classes are balanced"
+      "Ponderar os dois erros pelo custo",
+      "Escolher o F-beta para custos desiguais",
+      "Preferir a acurácia quando as classes estão balanceadas"
     ]
   }
 ]

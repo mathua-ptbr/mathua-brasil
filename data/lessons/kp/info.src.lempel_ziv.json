@@ -1,29 +1,29 @@
 [
   {
-    "label": "Dictionary parsing and LZ78 phrases",
-    "section": "Dictionary parsing and LZ78 phrases",
+    "label": "Análise de dicionário e frases de LZ78",
+    "section": "Análise de dicionário e frases de LZ78",
     "subgoals": [
-      "State the definition and hypotheses for Dictionary parsing and LZ78 phrases",
-      "Work through the derivation or bound in Dictionary parsing and LZ78 phrases",
-      "Apply Dictionary parsing and LZ78 phrases to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Análise de dicionário e frases de LZ78",
+      "Desenvolver a dedução ou o limitante em Análise de dicionário e frases de LZ78",
+      "Aplicar Análise de dicionário e frases de LZ78 a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Compression bounds for universal parsing",
-    "section": "Compression bounds for universal parsing",
+    "label": "Limitantes de compressão para análise universal",
+    "section": "Limites de compressão para análise universal",
     "subgoals": [
-      "State the definition and hypotheses for Compression bounds for universal parsing",
-      "Work through the derivation or bound in Compression bounds for universal parsing",
-      "Apply Compression bounds for universal parsing to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Limitantes de compressão para análise universal",
+      "Desenvolver a dedução ou o limitante em Limitantes de compressão para análise universal",
+      "Aplicar Limitantes de compressão para análise universal a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Dictionary capacity and pointer coding",
-    "section": "Dictionary capacity and pointer coding",
+    "label": "Capacidade do dicionário e codificação de ponteiros",
+    "section": "Capacidade do dicionário e codificação de ponteiros",
     "subgoals": [
-      "State the definition and hypotheses for Dictionary capacity and pointer coding",
-      "Work through the derivation or bound in Dictionary capacity and pointer coding",
-      "Apply Dictionary capacity and pointer coding to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Capacidade do dicionário e codificação de ponteiros",
+      "Desenvolver a dedução ou o limitante em Capacidade do dicionário e codificação de ponteiros",
+      "Aplicar Capacidade do dicionário e codificação de ponteiros a um exemplo finito concreto"
     ]
   }
 ]

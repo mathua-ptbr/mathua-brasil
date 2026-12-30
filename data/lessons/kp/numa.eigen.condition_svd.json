@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Form the ratio",
-      "Handle the singular case",
-      "Use the 2-norm"
+      "Formar a razão",
+      "Tratar o caso singular",
+      "Usar a norma 2"
     ]
   },
   {
-    "label": "Error bound",
-    "section": "Error bound",
+    "label": "Cota de erro",
+    "section": "Cota de erro",
     "subgoals": [
-      "Perturb the matrix",
-      "Bound the solution change",
-      "Recognise a sharp case"
+      "Perturbar a matriz",
+      "Limitar a variação da solução",
+      "Reconhecer um caso extremo"
     ]
   },
   {
-    "label": "Reading the ratio",
-    "section": "Reading the ratio",
+    "label": "Interpretar a razão",
+    "section": "Interpretando a razão",
     "subgoals": [
-      "Interpret a small ratio",
-      "Convert a factor to digits",
-      "Compare problems"
+      "Interpretar uma razão pequena",
+      "Converter um fator em dígitos",
+      "Comparar problemas"
     ]
   }
 ]

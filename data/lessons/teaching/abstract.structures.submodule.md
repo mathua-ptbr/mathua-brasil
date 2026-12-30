@@ -1,21 +1,21 @@
-# Submodules and Quotient Modules
+# Submódulos e Módulos Quocientes
 
-**Submodule:** Let $M$ be a module over a ring $R$. A subset $N \subseteq M$ is a submodule if it is an additive subgroup of $M$ and is closed under scalar multiplication: $n \in N$ and $r \in R$ imply $rn \in N$.
+**Submódulo:** Seja $M$ um módulo sobre um anel $R$. Um subconjunto $N \subseteq M$ é um submódulo se for um subgrupo aditivo de $M$ e for fechado sob multiplicação por escalar: $n \in N$ e $r \in R$ implicam $rn \in N$.
 
-## Closed under addition and scaling
+## Fechado sob adição e multiplicação por escalar
 
-The two closure conditions mirror what a subgroup needs from a group, and add the ring action. A submodule contains 0, because an additive subgroup does, and it is closed under negation. When $R$ is a field, modules are vector spaces and submodules are exactly the subspaces; when $R$ is $Z$, modules are abelian groups and submodules are exactly the subgroups.
+As duas condições de fechamento espelham o que um subgrupo precisa de um grupo, e acrescentam a ação do anel. Um submódulo contém 0, porque um subgrupo aditivo contém, e é fechado sob negação. Quando $R$ é um corpo, os módulos são espaços vetoriais e os submódulos são exatamente os subespaços; quando $R$ é $Z$, os módulos são grupos abelianos e os submódulos são exatamente os subgrupos.
 
-## Worked: submodules of Z_6
+## Resolvido: submódulos de Z_6
 
-The submodules of the $Z$-module $Z_6$ are its subgroups.
+Os submódulos do $Z$-módulo $Z_6$ são os seus subgrupos.
 
-1. $\{0\}$ and $Z_6$ itself.
-2. The subgroup of order 2, namely $\{0, 3\}$.
-3. The subgroup of order 3, namely $\{0, 2, 4\}$.
+1. $\{0\}$ e o próprio $Z_6$.
+2. O subgrupo de ordem 2, a saber, $\{0, 3\}$.
+3. O subgrupo de ordem 3, a saber, $\{0, 2, 4\}$.
 
-Each is closed under addition mod 6 and under multiplication by any integer, so each is a submodule.
+Cada um é fechado sob adição módulo 6 e sob multiplicação por qualquer número inteiro, logo cada um é um submódulo.
 
-## Quotients of modules
+## Quocientes de módulos
 
-Given a submodule $N$, the quotient $M/N$ is the set of cosets $m + N$ with addition and scalar multiplication defined on representatives. Well-definedness uses that $N$ is a submodule, not merely a subset. The quotient is again an $R$-module, and the map $m \mapsto m + N$ is a module homomorphism whose kernel is exactly $N$.
+Dado um submódulo $N$, o quociente $M/N$ é o conjunto das classes laterais $m + N$ com adição e multiplicação por escalar definidas sobre representantes. A boa definição usa o fato de que $N$ é um submódulo, e não meramente um subconjunto. O quociente é novamente um $R$-módulo, e a aplicação $m \mapsto m + N$ é um homomorfismo de módulos cujo núcleo é exatamente $N$.

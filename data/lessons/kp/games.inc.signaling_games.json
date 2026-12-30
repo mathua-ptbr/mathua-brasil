@@ -1,29 +1,29 @@
 [
   {
-    "label": "Mimicry cost and separation condition",
-    "section": "Mimicry cost and separation condition",
+    "label": "Custo de mimetização e condição de separação",
+    "section": "Custo de mimetização e condição de separação",
     "subgoals": [
-      "Compute the low type's net gain from mimicking a separating signal",
-      "State the incentive condition that makes separation possible",
-      "Explain the role of single crossing in signaling"
+      "Calcular o ganho líquido do tipo baixo ao mimetizar um sinal separador",
+      "Enunciar a condição de incentivo que torna a separação possível",
+      "Explicar o papel do cruzamento único na sinalização"
     ]
   },
   {
-    "label": "Separating payoffs net of education cost",
-    "section": "Separating payoffs net of education cost",
+    "label": "Payoffs separadores líquidos do custo de educação",
+    "section": "Payoffs de separação líquidos do custo de educação",
     "subgoals": [
-      "Compute a high type's payoff under separation",
-      "Verify that education costs reduce net separating payoff",
-      "Compare separating and pooling payoffs for each type"
+      "Calcular o payoff de um tipo alto sob separação",
+      "Verificar que os custos de educação reduzem o payoff separador líquido",
+      "Comparar os payoffs separador e agregador para cada tipo"
     ]
   },
   {
-    "label": "Minimum education for credible separation",
-    "section": "Minimum education for credible separation",
+    "label": "Educação mínima para separação crível",
+    "section": "Educação mínima para separação crível",
     "subgoals": [
-      "Solve for the minimum integer education level deterring mimicry",
-      "Apply the ceiling rule when the ratio is not an integer",
-      "Check the high type's participation at the separating education level"
+      "Resolver o nível mínimo inteiro de educação que desencoraja a mimetização",
+      "Aplicar a regra do teto quando a razão não é um número inteiro",
+      "Verificar a participação do tipo alto no nível de educação separador"
     ]
   }
 ]

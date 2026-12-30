@@ -1,33 +1,33 @@
-# Lebesgue Covering Dimension
+# Dimensão de Recobrimento de Lebesgue
 
-**Covering dimension:** The smallest $n$ such that every open cover has a refinement with no point in more than $n+1$ sets. Then $\dim\mathbb{R}^n=n$, the Cantor set has dimension 0, and subspaces never exceed the ambient dimension.
+**Dimensão de recobrimento:** o menor $n$ tal que todo recobrimento aberto admite um refinamento no qual nenhum ponto pertence a mais de $n+1$ conjuntos. Então $\dim\mathbb{R}^n=n$, o conjunto de Cantor tem dimensão 0, e subespaços nunca excedem a dimensão do espaço ambiente.
 
-## Worked: the line has dimension 1
+## Resolvido: a reta tem dimensão 1
 
-Show $\dim\mathbb{R}=1$:
+Mostre que $\dim\mathbb{R}=1$:
 
-1. Cover $\mathbb{R}$ by small overlapping intervals; refine so no point lies in more than 2 of them.
-2. Order 1 always suffices: chains of intervals overlap pairwise only.
-3. Order 0 fails: a connected cover by disjoint opens is impossible.
+1. Recubra $\mathbb{R}$ com pequenos intervalos sobrepostos; refine de modo que nenhum ponto pertença a mais de 2 deles.
+2. A ordem 1 sempre basta: cadeias de intervalos se sobrepõem apenas dois a dois.
+3. A ordem 0 falha: um recobrimento conexo por abertos disjuntos é impossível.
 
-So the line needs multiplicity 2, giving $n=1$: dimension counts overlap multiplicity minus one.
+Logo, a reta precisa de multiplicidade 2, o que dá $n=1$: a dimensão conta a multiplicidade de sobreposição menos um.
 
-## Worked: the Cantor set has dimension 0
+## Resolvido: o conjunto de Cantor tem dimensão 0
 
-Refine any cover of the Cantor set $C$:
+Refine qualquer recobrimento do conjunto de Cantor $C$:
 
-1. $C$ is totally disconnected: its points separate by clopen pieces at each finite stage.
-2. Refine the given cover by stage-$k$ clopen pieces for large $k$; they are pairwise disjoint.
-3. Multiplicity 1 suffices, so order 0 works.
+1. $C$ é totalmente desconexo: seus pontos se separam por peças fechadas e abertas (clopen) em cada estágio finito.
+2. Refine o recobrimento dado por peças clopen do estágio $k$ para $k$ grande; elas são duas a duas disjuntas.
+3. A multiplicidade 1 basta, então a ordem 0 funciona.
 
-So totally disconnected compacta drop to dimension 0: no overlaps needed at all.
+Assim, compactos totalmente desconexos caem para a dimensão 0: nenhuma sobreposição é necessária.
 
-## Worked: dimension is topological
+## Resolvido: a dimensão é topológica
 
-Conclude invariance from the definition:
+Conclua a invariância a partir da definição:
 
-1. A homeomorphism carries open covers to open covers preserving refinement multiplicity.
-2. Hence both spaces admit exactly the same minimal $n$.
-3. Brouwer's invariance of domain is the deep case: $\mathbb{R}^n$ and $\mathbb{R}^m$ differ for $n$ differing from $m$.
+1. Um homeomorfismo leva recobrimentos abertos em recobrimentos abertos, preservando a multiplicidade do refinamento.
+2. Portanto, ambos os espaços admitem exatamente o mesmo $n$ mínimo.
+3. A invariância do domínio de Brouwer é o caso profundo: $\mathbb{R}^n$ e $\mathbb{R}^m$ diferem quando $n$ difere de $m$.
 
-So dimension is a topological invariant; for separable metric spaces all three dimensions (covering, small and large inductive) coincide, and Menger-Nobeling embeds $n$-dimensional compact metric spaces in $\mathbb{R}^{2n+1}$.
+Logo, a dimensão é um invariante topológico; para espaços métricos separáveis, as três dimensões (de recobrimento, indutiva pequena e indutiva grande) coincidem, e o teorema de Menger-Nöbeling mergulha espaços métricos compactos $n$-dimensionais em $\mathbb{R}^{2n+1}$.

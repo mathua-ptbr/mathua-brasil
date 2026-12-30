@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trading cycles and algorithm rounds",
-    "section": "Trading cycles and algorithm rounds",
+    "label": "Ciclos de troca e rodadas do algoritmo",
+    "section": "Ciclos de troca e rodadas do algoritmo",
     "subgoals": [
-      "Trace one round of top trading cycles",
-      "Compute remaining agents after removing a cycle",
-      "Explain why a directed cycle must exist each round"
+      "Traçar uma rodada do top trading cycles",
+      "Calcular os agentes restantes após remover um ciclo",
+      "Explicar por que um ciclo direcionado deve existir em cada rodada"
     ]
   },
   {
-    "label": "Counting house assignments",
-    "section": "Counting house assignments",
+    "label": "Contagem de designações de casas",
+    "section": "Contagem de atribuições de casas",
     "subgoals": [
-      "Count injective assignments of houses to agents",
-      "Distinguish feasible assignments from TTC outcome",
-      "Apply falling factorials to house allocation"
+      "Contar designações injetivas de casas para agentes",
+      "Distinguir designações viáveis do resultado do TTC",
+      "Aplicar fatoriais decrescentes à alocação de casas"
     ]
   },
   {
-    "label": "Preference lists and ordered choices",
-    "section": "Preference lists and ordered choices",
+    "label": "Listas de preferências e escolhas ordenadas",
+    "section": "Listas de preferências e escolhas ordenadas",
     "subgoals": [
-      "Count ordered preference lists of a given length",
-      "Apply strict rankings in the TTC input",
-      "Interpret list length relative to the number of available houses"
+      "Contar listas de preferências ordenadas de um dado comprimento",
+      "Aplicar ordenações estritas na entrada do TTC",
+      "Interpretar o comprimento da lista em relação ao número de casas disponíveis"
     ]
   }
 ]

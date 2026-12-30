@@ -1,21 +1,21 @@
-# Matrix completion
+# Completamento de matrizes
 
-Matrix completion fills the missing entries of a low-rank matrix from a few observations. The nuclear norm is the convex stand-in for rank.
+O completamento de matrizes preenche as entradas ausentes de uma matriz de posto baixo a partir de poucas observações. A norma nuclear é o substituto convexo para o posto.
 
-## Observed entries
+## Entradas observadas
 
-Only some positions are known, and the model must reproduce each of them. The remaining positions are free apart from the structural penalty.
+Apenas algumas posições são conhecidas, e o modelo deve reproduzir cada uma delas. As posições restantes são livres, exceto pela penalidade estrutural.
 
-## The nuclear-norm proxy
+## O substituto da norma nuclear
 
-The nuclear norm is the sum of the singular values, which is the tightest convex lower bound on rank. Penalising it pushes the solution towards few nonzero singular values.
+A norma nuclear é a soma dos valores singulares, que é a cota inferior convexa mais justa para o posto. Penalizá-la empurra a solução na direção de poucos valores singulares não nulos.
 
-## Recovery conditions
+## Condições de recuperação
 
-Recovery needs the observations to be spread across the matrix and the rank to be small. When both hold, the nuclear-norm solution equals the true low-rank matrix.
+A recuperação exige que as observações estejam espalhadas pela matriz e que o posto seja pequeno. Quando ambas as condições valem, a solução pela norma nuclear é igual à verdadeira matriz de posto baixo.
 
-To check your understanding, count the known positions, take absolute values of the diagonal and count the nonzero singular values.
+Para verificar seu entendimento, conte as posições conhecidas, tome os valores absolutos da diagonal e conte os valores singulares não nulos.
 
-The observed entries are equality constraints and the nuclear norm is the objective. The solution is the simplest low-rank matrix that agrees with what was seen.
+As entradas observadas são restrições de igualdade e a norma nuclear é o objetivo. A solução é a matriz de posto baixo mais simples que concorda com o que foi visto.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

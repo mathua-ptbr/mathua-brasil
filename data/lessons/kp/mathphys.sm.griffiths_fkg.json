@@ -1,29 +1,29 @@
 [
   {
-    "label": "Griffiths first and second inequalities (GKS)",
-    "section": "Griffiths first and second inequalities (GKS)",
+    "label": "Primeira e segunda desigualdades de Griffiths (GKS)",
+    "section": "Primeira e segunda desigualdades de Griffiths (GKS)",
     "subgoals": [
-      "Verify GKS-I (<sigma_A> >= 0) and GKS-II (Cov(sigma_A, sigma_B) >= 0) on finite ferromagnetic systems",
-      "Use d<sigma_A>/d(beta J_B) = Cov(sigma_A, sigma_B) >= 0 to prove monotonicity in couplings and dimension",
-      "Identify why antiferromagnetic couplings J < 0 break both GKS inequalities"
+      "Verificar GKS-I (<sigma_A> >= 0) e GKS-II (Cov(sigma_A, sigma_B) >= 0) em sistemas ferromagnéticos finitos",
+      "Usar d<sigma_A>/d(beta J_B) = Cov(sigma_A, sigma_B) >= 0 para provar monotonicidade nos acoplamentos e na dimensão",
+      "Identificar por que acoplamentos antiferromagnéticos J < 0 violam ambas as desigualdades de GKS"
     ]
   },
   {
-    "label": "FKG lattice condition and positive association",
-    "section": "FKG lattice condition and positive association",
+    "label": "Condição de reticulado de FKG e associação positiva",
+    "section": "Condição de reticulado de FKG e associação positiva",
     "subgoals": [
-      "Check the FKG lattice condition mu(sigma join tau) mu(sigma meet tau) >= mu(sigma) mu(tau) on spin pairs",
-      "Verify whether a spin observable f(sigma) is coordinate-wise increasing and apply Cov(f, g) >= 0",
-      "Distinguish why FKG allows arbitrary real fields h while GKS-I requires h >= 0"
+      "Verificar a condição de reticulado de FKG mu(sigma join tau) mu(sigma meet tau) >= mu(sigma) mu(tau) em pares de spins",
+      "Verificar se um observável de spin f(sigma) é crescente coordenada a coordenada e aplicar Cov(f, g) >= 0",
+      "Distinguir por que FKG permite campos reais h arbitrários enquanto GKS-I exige h >= 0"
     ]
   },
   {
-    "label": "Stochastic dominance and monotonicity in boundary conditions",
-    "section": "Stochastic dominance and monotonicity in boundary conditions",
+    "label": "Dominância estocástica e monotonicidade nas condições de contorno",
+    "section": "Dominância estocástica e monotonicidade nas condições de contorno",
     "subgoals": [
-      "Order finite-volume expectations under minus, free and plus boundary conditions using FKG",
-      "Apply the sandwich criterion <sigma_0>^- = <sigma_0>^+ to certify uniqueness of DLR Gibbs states",
-      "Compute covariance margins <f g> - <f><g> for increasing event indicators on ferromagnetic graphs"
+      "Ordenar as esperanças em volume finito sob condições de contorno menos, livre e mais usando FKG",
+      "Aplicar o critério do sanduíche <sigma_0>^- = <sigma_0>^+ para certificar a unicidade dos estados de Gibbs DLR",
+      "Calcular margens de covariância <f g> - <f><g> para indicadores de eventos crescentes em grafos ferromagnéticos"
     ]
   }
 ]

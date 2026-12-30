@@ -1,29 +1,29 @@
 [
   {
-    "label": "Subcategories and closure under composition",
-    "section": "Subcategories and closure under composition",
+    "label": "Subcategorias e fechamento sob composição",
+    "section": "Subcategorias e fechamento sob composição",
     "subgoals": [
-      "Define the objects and morphisms involved in subcategories and closure under composition",
-      "Apply the stated property in subcategories and closure under composition to a finite configuration",
-      "Check a boundary case or counterexample for subcategories and closure under composition"
+      "Definir os objetos e morfismos envolvidos em subcategorias e fechamento sob composição",
+      "Aplicar a propriedade enunciada em subcategorias e fechamento sob composição a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para subcategorias e fechamento sob composição"
     ]
   },
   {
-    "label": "Full subcategories on subsets of objects",
-    "section": "Full subcategories on subsets of objects",
+    "label": "Subcategorias plenas sobre subconjuntos de objetos",
+    "section": "Subcategorias plenas sobre subconjuntos de objetos",
     "subgoals": [
-      "Define the objects and morphisms involved in full subcategories on subsets of objects",
-      "Apply the stated property in full subcategories on subsets of objects to a finite configuration",
-      "Check a boundary case or counterexample for full subcategories on subsets of objects"
+      "Definir os objetos e morfismos envolvidos em subcategorias plenas sobre subconjuntos de objetos",
+      "Aplicar a propriedade enunciada em subcategorias plenas sobre subconjuntos de objetos a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para subcategorias plenas sobre subconjuntos de objetos"
     ]
   },
   {
-    "label": "Counting morphisms in full subcategories",
-    "section": "Counting morphisms in full subcategories",
+    "label": "Contagem de morfismos em subcategorias plenas",
+    "section": "Contagem de morfismos em subcategorias plenas",
     "subgoals": [
-      "Define the objects and morphisms involved in counting morphisms in full subcategories",
-      "Apply the stated property in counting morphisms in full subcategories to a finite configuration",
-      "Check a boundary case or counterexample for counting morphisms in full subcategories"
+      "Definir os objetos e morfismos envolvidos na contagem de morfismos em subcategorias plenas",
+      "Aplicar a propriedade enunciada na contagem de morfismos em subcategorias plenas a uma configuração finita",
+      "Verificar um caso limite ou contraexemplo para a contagem de morfismos em subcategorias plenas"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# The reciprocal rule
+# A regra do inverso
 
-The reciprocal rule differentiates \(1/g\) without expanding a quotient. It is the quotient rule with a constant numerator, and it is the fastest route for negative powers.
+A regra do inverso deriva \(1/g\) sem expandir um quociente. É a regra do quociente com numerador constante, e é o caminho mais rápido para potências negativas.
 
-## The formula
+## A fórmula
 
-For \(g(x)=x^{n}\), the derivative of \(1/g\) is \(-n/x^{n+1}\). The coefficient is the negative of the exponent and the power rises by one.
+Para \(g(x)=x^{n}\), a derivada de \(1/g\) é \(-n/x^{n+1}\). O coeficiente é o negativo do expoente e a potência aumenta em uma unidade.
 
-## At a point
+## Em um ponto
 
-At \(x=a\) with \(g(x)=x\), the slope of \(1/g\) is \(-1/a^{2}\). Squaring the point gives the magnitude of the denominator.
+Em \(x=a\) com \(g(x)=x\), o coeficiente angular de \(1/g\) é \(-1/a^{2}\). Elevar o ponto ao quadrado fornece o módulo do denominador.
 
-## The quotient link
+## A ligação com o quociente
 
-Writing \(1/g\) as \(1/g\) and applying the quotient rule gives \(-g'/g^{2}\). The numerator is the negative derivative of the denominator and the denominator is squared.
+Escrevendo \(1/g\) como \(1/g\) e aplicando a regra do quociente, obtém-se \(-g'/g^{2}\). O numerador é o negativo da derivada do denominador e o denominador é elevado ao quadrado.
 
-To check your understanding, differentiate a negative power, evaluate the denominator and apply the quotient rule.
+Para verificar sua compreensão, derive uma potência negativa, calcule o valor do denominador e aplique a regra do quociente.
 
-The reciprocal rule is the quotient rule with a constant numerator.
+A regra do inverso é a regra do quociente com numerador constante.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não chegar a um resultado, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem das operações, não uma aproximação.

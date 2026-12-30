@@ -1,49 +1,49 @@
 [
   {
-    "label": "From the tangent plane to a quadratic model",
-    "section": "From the tangent plane to a quadratic model",
+    "label": "Do plano tangente ao modelo quadrático",
+    "section": "Do plano tangente ao modelo quadrático",
     "subgoals": [
-      "Use the gradient for the linear term",
-      "Use the Hessian for the quadratic term",
-      "Add both to f at the point"
+      "Usar o gradiente para o termo linear",
+      "Usar a hessiana para o termo quadrático",
+      "Somar ambos a f no ponto"
     ],
     "visual": {
       "type": "calc.surface",
-      "title": "From a plane to a bowl",
-      "caption": "The tangent plane is the linear model. Adding the Hessian term bends it into a quadratic that matches the curvature, which is the second-order Taylor model.",
+      "title": "De um plano a uma tigela",
+      "caption": "O plano tangente é o modelo linear. Adicionar o termo da hessiana o curva em um modelo quadrático que acompanha a curvatura, que é o modelo de Taylor de segunda ordem.",
       "params": {
         "field": "saddle",
         "x0": 0,
         "y0": 0
       },
       "predict": {
-        "question": "The quadratic term of the second-order model comes from:",
+        "question": "O termo quadrático do modelo de segunda ordem vem de:",
         "options": [
-          "The gradient",
-          "The Hessian",
-          "The value of f alone"
+          "O gradiente",
+          "A hessiana",
+          "O valor de f sozinho"
         ],
         "answer": 1,
-        "explain": "f(x0 + h) ≈ f + ∇f·h + ½hᵀHh. The Hessian H supplies the quadratic term that the tangent plane omits."
+        "explain": "f(x0 + h) ≈ f + ∇f·h + ½hᵀHh. A hessiana H fornece o termo quadrático que o plano tangente omite."
       }
     }
   },
   {
-    "label": "Worked: a quadratic expansion",
-    "section": "Worked: a quadratic expansion",
+    "label": "Resolvido: uma expansão quadrática",
+    "section": "Resolvido: uma expansão quadrática",
     "subgoals": [
-      "Take f = 5 and gradients 2, 4",
-      "Compute the linear term 0.6",
-      "Add the Hessian term 0.02"
+      "Tomar f = 5 e gradientes 2, 4",
+      "Calcular o termo linear 0,6",
+      "Somar o termo da hessiana 0,02"
     ]
   },
   {
-    "label": "The Hessian decides the shape",
-    "section": "The Hessian decides the shape",
+    "label": "A hessiana decide a forma",
+    "section": "A matriz hessiana decide a forma",
     "subgoals": [
-      "Check definiteness at a critical point",
-      "Classify minimum, maximum or saddle",
-      "Bound the error at third order"
+      "Verificar a definição em um ponto crítico",
+      "Classificar mínimo, máximo ou sela",
+      "Limitar o erro na terceira ordem"
     ]
   }
 ]

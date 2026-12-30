@@ -1,19 +1,19 @@
-# Anderson acceleration
+# Aceleração de Anderson
 
-Anderson acceleration mixes a fixed-point iteration with a short history of earlier residuals. The mixing often turns a slowly converging iteration into a fast one without any derivative.
+A aceleração de Anderson combina uma iteração de ponto fixo com um pequeno histórico de resíduos anteriores. A mistura frequentemente transforma uma iteração de convergência lenta em uma rápida, sem usar nenhuma derivada.
 
-## The history
+## O histórico
 
-The method stores the last \(m\) residuals and solves a small least-squares problem for the mixing coefficients. A history of depth \(m\) costs \(O(m^{2})\) work per step.
+O método armazena os últimos \(m\) resíduos e resolve um pequeno problema de mínimos quadrados para os coeficientes de mistura. Um histórico de profundidade \(m\) custa \(O(m^{2})\) de trabalho por passo.
 
-## The mixing step
+## O passo de mistura
 
-A damping factor \(\beta\) between zero and one interpolates between the plain iterate and the accelerated one. Setting \(\beta=1\) applies the full correction and \(\beta=0\) recovers the original iteration.
+Um fator de amortecimento \(\beta\) entre zero e um interpola entre a iterada simples e a acelerada. Definir \(\beta=1\) aplica a correção completa e \(\beta=0\) recupera a iteração original.
 
-## The saving
+## A economia
 
-On a contraction with rate \(\rho\), plain iteration needs about \(k\) steps to cut the error by a factor 10. Acceleration usually removes a fixed fraction of those steps rather than changing the rate itself.
+Em uma contração com taxa \(\rho\), a iteração simples precisa de cerca de \(k\) passos para reduzir o erro por um fator 10. A aceleração geralmente remove uma fração fixa desses passos, em vez de alterar a própria taxa.
 
-To check your understanding, count stored residuals, weigh the correction and count the steps saved.
+Para verificar seu entendimento, conte os resíduos armazenados, pondere a correção e conte os passos economizados.
 
-The method accelerates a fixed-point map and never needs the Jacobian.
+O método acelera uma aplicação de ponto fixo e nunca precisa do jacobiano.

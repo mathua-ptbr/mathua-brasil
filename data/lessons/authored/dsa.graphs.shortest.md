@@ -1,39 +1,39 @@
-# Dijkstra's algorithm and shortest paths
+# Algoritmo de Dijkstra e caminhos mínimos
 
-Objective: prove the greedy invariant that makes Dijkstra's algorithm correct, identify the assumption it needs and compare its cost with algorithms that tolerate negative edges. This concept combines the priority queue, the graph traversal and the correctness argument from earlier concepts.
+Objetivo: provar o invariante guloso que torna o algoritmo de Dijkstra correto, identificar a hipótese que ele exige e comparar seu custo com algoritmos que toleram arestas negativas. Este conceito combina a fila de prioridades, a travessia de grafos e o argumento de correção dos conceitos anteriores.
 
-## The greedy invariant
+## O invariante guloso
 
-Keep a tentative distance for every vertex, initially zero at the source and infinity elsewhere. Repeatedly extract the unsettled vertex with the smallest tentative distance and relax its outgoing edges. The invariant is that every settled vertex has its final shortest distance. The proof uses the assumption that all edge weights are nonnegative: if a shorter path to a settled vertex existed, it would have to leave the settled set through an unsettled vertex whose tentative distance is already at least the settled distance, and a nonnegative remaining weight cannot improve it.
+Mantenha uma distância provisória para cada vértice, inicialmente zero na origem e infinito nos demais. Repetidamente, extraia o vértice não fixado com a menor distância provisória e relaxe suas arestas de saída. O invariante é que todo vértice fixado tem sua distância mínima definitiva. A prova usa a hipótese de que todos os pesos das arestas são não negativos: se existisse um caminho mais curto até um vértice fixado, ele teria que sair do conjunto fixado por um vértice não fixado cuja distância provisória já é pelo menos a distância fixada, e um peso restante não negativo não pode melhorá-la.
 
-## Correctness assumptions
+## Hipóteses de correção
 
-The argument needs nonnegative edge weights. It does not need the graph to be connected, because unreachable vertices keep distance infinity. It does not need distinct weights, an undirected graph or positive integers. A structured assumption item asks the learner to identify which hypotheses are necessary, which are stronger than necessary and which are irrelevant. The distinction matters because a learner who believes connectivity is required will reject valid inputs, while a learner who believes nonnegativity is optional will accept a graph on which the algorithm returns a wrong answer.
+O argumento exige pesos de arestas não negativos. Não exige que o grafo seja conexo, pois vértices inalcançáveis mantêm distância infinita. Não exige pesos distintos, grafo não direcionado nem inteiros positivos. Um item estruturado de hipóteses pede ao estudante que identifique quais hipóteses são necessárias, quais são mais fortes do que o necessário e quais são irrelevantes. A distinção importa porque um estudante que acredita que a conexidade é necessária rejeitará entradas válidas, enquanto um estudante que acredita que a não negatividade é opcional aceitará um grafo no qual o algoritmo retorna uma resposta errada.
 
-## Priority queues and negative edges
+## Filas de prioridades e arestas negativas
 
-With a binary heap the algorithm costs \(O((V+E)\log V)\): each vertex is extracted once and each edge may cause one decrease-key or one extra heap insertion. With an array that scans for the minimum, it costs \(O(V^2)\), which is better on dense graphs. If negative edges are present, settle order no longer proves finality. Bellman-Ford relaxes every edge \(V-1\) times and costs \(O(VE)\), and it can also detect a negative cycle. The choice between the two algorithms is a statement about the input, not about which implementation is faster in general.
+Com um heap binário, o algoritmo custa \(O((V+E)\log V)\): cada vértice é extraído uma vez e cada aresta pode causar uma diminuição de chave ou uma inserção extra no heap. Com um vetor que busca o mínimo por varredura, custa \(O(V^2)\), o que é melhor em grafos densos. Se houver arestas negativas, a ordem de fixação deixa de provar a definitividade. O algoritmo de Bellman-Ford relaxa cada aresta \(V-1\) vezes e custa \(O(VE)\), e também consegue detectar um ciclo negativo. A escolha entre os dois algoritmos é uma afirmação sobre a entrada, não sobre qual implementação é mais rápida em geral.
 
-The learner should be able to run Dijkstra on a weighted graph, state the greedy invariant and explain exactly where the nonnegativity assumption enters the proof.
+O estudante deve ser capaz de executar o algoritmo de Dijkstra em um grafo ponderado, enunciar o invariante guloso e explicar exatamente onde a hipótese de não negatividade entra na prova.
 
-## Definition
+## Definição
 
-A single-source shortest-path algorithm computes, for every vertex, the minimum total weight of a path from a fixed source. Dijkstra's algorithm grows a set \(S\) of vertices whose distance is final, repeatedly extracting the unsettled vertex of least tentative distance and relaxing its outgoing edges.
+Um algoritmo de caminho mínimo de origem única calcula, para cada vértice, o peso total mínimo de um caminho a partir de uma origem fixa. O algoritmo de Dijkstra faz crescer um conjunto \(S\) de vértices cuja distância é definitiva, extraindo repetidamente o vértice não fixado de menor distância provisória e relaxando suas arestas de saída.
 
-## Worked example
+## Exemplo resolvido
 
-Let \(A\) be the source with edges \(A \to B = 1\), \(A \to C = 4\), \(B \to C = 2\), \(B \to D = 5\), \(C \to D = 1\). Start with \(d(A) = 0\) and all others infinite. Extract \(A\) and relax: \(d(B) = 1\), \(d(C) = 4\). Extract \(B\), the least unsettled: relax \(C\) to \(1 + 2 = 3\) and \(D\) to \(1 + 5 = 6\). Extract \(C\) at 3: relax \(D\) to \(3 + 1 = 4\). Extract \(D\) at 4. The final distances are \(A = 0\), \(B = 1\), \(C = 3\), \(D = 4\), and the shortest path to \(D\) is \(A \to B \to C \to D\).
+Seja \(A\) a origem com arestas \(A \to B = 1\), \(A \to C = 4\), \(B \to C = 2\), \(B \to D = 5\), \(C \to D = 1\). Comece com \(d(A) = 0\) e todos os demais infinitos. Extraia \(A\) e relaxe: \(d(B) = 1\), \(d(C) = 4\). Extraia \(B\), o menor não fixado: relaxe \(C\) para \(1 + 2 = 3\) e \(D\) para \(1 + 5 = 6\). Extraia \(C\) em 3: relaxe \(D\) para \(3 + 1 = 4\). Extraia \(D\) em 4. As distâncias finais são \(A = 0\), \(B = 1\), \(C = 3\), \(D = 4\), e o caminho mínimo até \(D\) é \(A \to B \to C \to D\).
 
-## Derivation
+## Dedução
 
-When a vertex \(u\) is extracted, every path from the source to \(u\) that leaves \(S\) must pass through some edge from \(S\) to outside. The algorithm has already relaxed every edge out of every extracted vertex, so the tentative distance of the first vertex outside \(S\) on that path is at most the path's length. Since \(u\) is the least tentative distance, \(d(u)\) is at most the length of any path to \(u\), and it is at least the length of some path, so it is exact.
+Quando um vértice \(u\) é extraído, todo caminho da origem até \(u\) que sai de \(S\) deve passar por alguma aresta de \(S\) para fora. O algoritmo já relaxou todas as arestas de saída de cada vértice extraído, então a distância provisória do primeiro vértice fora de \(S\) nesse caminho é no máximo o comprimento do caminho. Como \(u\) tem a menor distância provisória, \(d(u)\) é no máximo o comprimento de qualquer caminho até \(u\), e é pelo menos o comprimento de algum caminho, logo é exato.
 
-Nonnegative weights are what make the argument work. If an edge could have negative weight, a path that leaves \(S\) later could become cheaper than the distance already fixed.
+Os pesos não negativos são o que faz o argumento funcionar. Se uma aresta pudesse ter peso negativo, um caminho que sai de \(S\) mais tarde poderia ficar mais barato do que a distância já fixada.
 
-### Common mistake
+### Erro comum
 
-With a negative edge the invariant fails. On \(A \to B = 2\), \(A \to C = 5\), \(C \to B = -4\), Dijkstra extracts \(B\) at 2 and finalises it, but the path \(A \to C \to B\) has length 1. Bellman-Ford, which relaxes every edge repeatedly, handles this case and also detects negative cycles.
+Com uma aresta negativa o invariante falha. Em \(A \to B = 2\), \(A \to C = 5\), \(C \to B = -4\), o algoritmo de Dijkstra extrai \(B\) em 2 e o fixa, mas o caminho \(A \to C \to B\) tem comprimento 1. O algoritmo de Bellman-Ford, que relaxa cada aresta repetidamente, trata esse caso e também detecta ciclos negativos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Breadth-first and depth-first traversal, Heaps, heapsort and priority queues and Shortest path algorithms and applies them to Dijkstra's algorithm and shortest paths.
+Esta aula se apoia em Travessia em largura e em profundidade, Heaps, heapsort e filas de prioridades e Algoritmos de caminho mínimo e os aplica ao algoritmo de Dijkstra e caminhos mínimos.

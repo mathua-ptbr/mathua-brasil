@@ -1,27 +1,27 @@
-# Bessel functions of the first kind
+# Funções de Bessel de primeira espécie
 
-Bessel functions solve the radial part of the Laplacian in polar coordinates.
+As funções de Bessel resolvem a parte radial do laplaciano em coordenadas polares.
 
-## The Bessel equation
+## A equação de Bessel
 
-The equation is \(x^{2}y''+xy'+(x^{2}-n^{2})y=0\) for a nonnegative integer order \(n\).
+A equação é \(x^{2}y''+xy'+(x^{2}-n^{2})y=0\) para uma ordem inteira não negativa \(n\).
 
-The equation is linear of second order. The coefficient of \(y'\) is singular at the origin. No elementary function solves the equation. Only one member of the two-parameter family stays finite there. For order 0 the equation becomes \(xy''+y'+xy=0\).
+A equação é linear de segunda ordem. O coeficiente de \(y'\) é singular na origem. Nenhuma função elementar resolve a equação. Apenas um membro da família de dois parâmetros permanece finito ali. Para ordem 0 a equação torna-se \(xy''+y'+xy=0\).
 
-At \(x=1\) that equation reads \(y''+y'+y=0\), whose solutions oscillate with period \(4\pi/\sqrt{3}\), about 7.26.
+Em \(x=1\) essa equação fica \(y''+y'+y=0\), cujas soluções oscilam com período \(4\pi/\sqrt{3}\), aproximadamente 7,26.
 
-## The series solution
+## A solução em série
 
-The solution finite at the origin is \(J_{n}(x)=\sum_{k}(-1)^{k}\frac{1}{k!(k+n)!}(x/2)^{2k+n}\).
+A solução finita na origem é \(J_{n}(x)=\sum_{k}(-1)^{k}\frac{1}{k!(k+n)!}(x/2)^{2k+n}\).
 
-The factorials in the denominator make the series converge everywhere. Matching powers of \(x\) gives a two-term recurrence for the coefficients, which is where those factorials come from.
+Os fatoriais no denominador fazem a série convergir em toda parte. Igualar as potências de \(x\) fornece uma recorrência de dois termos para os coeficientes, que é de onde vêm esses fatoriais.
 
-For order 0 the coefficient of \(x^{2}\) is \(-1/4\) and of \(x^{4}\) is \(1/64\).
+Para ordem 0 o coeficiente de \(x^{2}\) é \(-1/4\) e o de \(x^{4}\) é \(1/64\).
 
-## A worked value
+## Um valor calculado
 
-At \(x=2\) the ratio \(x/2\) is 1, so \(J_{0}(2)\) is the alternating sum \(1-1+1/4-1/36+1/576\) and so on.
+Em \(x=2\) a razão \(x/2\) é 1, então \(J_{0}(2)\) é a soma alternada \(1-1+1/4-1/36+1/576\) e assim por diante.
 
-The partial sums are 0, 0.25, 0.2222 and 0.22396, settling near 0.2239. A few terms already give four correct digits. The first positive zero is at 2.4048.
+As somas parciais são 0; 0,25; 0,2222 e 0,22396, estabilizando-se perto de 0,2239. Alguns poucos termos já fornecem quatro dígitos corretos. O primeiro zero positivo está em 2,4048.
 
-The series gives values near the origin. The zeros give the frequencies of a drum.
+A série fornece valores próximos da origem. Os zeros fornecem as frequências de um tambor.

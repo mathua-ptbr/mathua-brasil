@@ -1,31 +1,31 @@
-# Characteristic classes introduction
+# Introdução às classes características
 
-Characteristic classes assign cohomology classes to bundles in a natural way and measure global twisting. Chern, Stiefel-Whitney, Pontryagin and Euler classes are the main examples, distinguished by coefficient ring and degree.
+As classes características associam classes de cohomologia a fibrados de maneira natural e medem o torcimento global. As classes de Chern, de Stiefel-Whitney, de Pontryagin e de Euler são os principais exemplos, distinguidos pelo anel de coeficientes e pelo grau.
 
-## Definition
+## Definição
 
-A characteristic class is a natural assignment of a cohomology class to each smooth vector bundle over a manifold, invariant under bundle isomorphism and compatible with pullback: $c(f^*E)=f^*c(E)$ for smooth maps $f$. For a complex vector bundle $E$ of rank $r$ the Chern classes are $c_i(E)\in H^{2i}(M;\mathbb Z)$ for $i=1,\dots,r$, with $c_0(E)=1$ and $c_i(E)=0$ for $i>r$. For a real vector bundle the Stiefel-Whitney classes satisfy $w_i(E)\in H^i(M;\mathbb Z_2)$ for $i=0,\dots,r$, and the Pontryagin classes satisfy $p_i(E)\in H^{4i}(M;\mathbb Z)$ for $2i\le r$ in the oriented real case. The Euler class $e(E)\in H^r(M;\mathbb Z)$ is defined for an oriented real bundle of rank $r$.
+Uma classe característica é uma atribuição natural de uma classe de cohomologia a cada fibrado vetorial suave sobre uma variedade, invariante sob isomorfismo de fibrados e compatível com o pullback: $c(f^*E)=f^*c(E)$ para aplicações suaves $f$. Para um fibrado vetorial complexo $E$ de posto $r$, as classes de Chern são $c_i(E)\in H^{2i}(M;\mathbb Z)$ para $i=1,\dots,r$, com $c_0(E)=1$ e $c_i(E)=0$ para $i>r$. Para um fibrado vetorial real, as classes de Stiefel-Whitney satisfazem $w_i(E)\in H^i(M;\mathbb Z_2)$ para $i=0,\dots,r$, e as classes de Pontryagin satisfazem $p_i(E)\in H^{4i}(M;\mathbb Z)$ para $2i\le r$ no caso real orientado. A classe de Euler $e(E)\in H^r(M;\mathbb Z)$ é definida para um fibrado real orientado de posto $r$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Chern classes satisfy naturality, the Whitney sum formula
+**Teorema.** As classes de Chern satisfazem a naturalidade, a fórmula da soma de Whitney
 $$c(E\oplus F)=c(E)c(F)$$
-with total classes multiplied in cohomology, and the normalization that for the tautological line bundle over $\mathbb{CP}^1$ the first Chern class evaluates to 1 on the fundamental class. For a complex vector bundle of rank $r$ the total Chern class has exactly $r+1$ homogeneous components $c_0,\dots,c_r$. The degree of $c_i$ is $2i$ and the degree of $p_i$ is $4i$. Topological and analytic characteristic classes agree under the de Rham/Chern-Weil comparison; in particular $c_r(E)=e(E)$ for a complex bundle viewed as an oriented real bundle of rank $2r$.
+com as classes totais multiplicadas em cohomologia, e a normalização de que, para o fibrado de retas tautológico sobre $\mathbb{CP}^1$, a primeira classe de Chern assume o valor 1 sobre a classe fundamental. Para um fibrado vetorial complexo de posto $r$, a classe de Chern total tem exatamente $r+1$ componentes homogêneas $c_0,\dots,c_r$. O grau de $c_i$ é $2i$ e o grau de $p_i$ é $4i$. As classes características topológicas e analíticas coincidem sob a comparação de de Rham/Chern-Weil; em particular, $c_r(E)=e(E)$ para um fibrado complexo visto como um fibrado real orientado de posto $2r$.
 
-**Proof sketch.** The classifying space construction $BU(r)$ represents complex rank-$r$ bundles up to isomorphism, and $H^*(BU(r);\mathbb Z)=\mathbb Z[c_1,\dots,c_r]$ with $|c_i|=2i$; pulling back universal classes along classifying maps gives natural classes and uniqueness. Splitting principle: after pulling back to a flag bundle, $E$ splits into line bundles $L_1\oplus\cdots\oplus L_r$; the total Chern class is $\prod_i(1+c_1(L_i))$, which immediately gives the Whitney sum formula by adding line bundles and shows that all components above degree $r$ vanish. The normalization fixes the generator on $\mathbb{CP}^1$. The degree statements follow from the grading of $H^{2i}$ and $H^{4i}$. Euler class is the top Chern class of a complex bundle because the transition matrices lie in $\mathrm{GL}(r,\mathbb C)\subset\mathrm{SO}(2r)$ and the Pfaffian equals the determinant.
+**Esboço da demonstração.** A construção do espaço classificante $BU(r)$ representa os fibrados complexos de posto $r$ a menos de isomorfismo, e $H^*(BU(r);\mathbb Z)=\mathbb Z[c_1,\dots,c_r]$ com $|c_i|=2i$; puxar as classes universais ao longo das aplicações classificantes fornece classes naturais e a unicidade. Princípio da cisão: após puxar o fibrado para um fibrado de bandeiras, $E$ se decompõe em fibrados de retas $L_1\oplus\cdots\oplus L_r$; a classe de Chern total é $\prod_i(1+c_1(L_i))$, o que fornece imediatamente a fórmula da soma de Whitney ao somar fibrados de retas e mostra que todas as componentes acima do grau $r$ se anulam. A normalização fixa o gerador sobre $\mathbb{CP}^1$. As afirmações sobre os graus decorrem da gradação de $H^{2i}$ e $H^{4i}$. A classe de Euler é a classe de Chern de grau máximo de um fibrado complexo porque as matrizes de transição estão em $\mathrm{GL}(r,\mathbb C)\subset\mathrm{SO}(2r)$ e o pfaffiano é igual ao determinante.
 
-## Worked example
+## Exemplo resolvido
 
-A complex rank-three vector bundle has total Chern class $c(E)=1+c_1+c_2+c_3$, so it has $3+1=4$ homogeneous components including the constant term. The third Chern class $c_3$ lies in $H^6(M;\mathbb Z)$, so its cohomology degree is $2\cdot3=6$. For a real vector bundle of rank 5, the Pontryagin class $p_2$ lies in $H^8(M;\mathbb Z)$ because $4\cdot2=8$. On $\mathbb{CP}^1\cong S^2$, the tautological complex line bundle has $c_1$ pairing with the fundamental class equal to 1, while the trivial line bundle has $c_1=0$.
+Um fibrado vetorial complexo de posto três tem classe de Chern total $c(E)=1+c_1+c_2+c_3$, logo possui $3+1=4$ componentes homogêneas, incluindo o termo constante. A terceira classe de Chern $c_3$ está em $H^6(M;\mathbb Z)$, portanto seu grau de cohomologia é $2\cdot3=6$. Para um fibrado vetorial real de posto 5, a classe de Pontryagin $p_2$ está em $H^8(M;\mathbb Z)$ porque $4\cdot2=8$. Sobre $\mathbb{CP}^1\cong S^2$, o fibrado de retas complexo tautológico tem $c_1$ emparelhado com a classe fundamental igual a 1, enquanto o fibrado de retas trivial tem $c_1=0$.
 
-## Counterexample
+## Contraexemplo
 
-Characteristic classes are not a complete invariant of vector bundles. The tangent bundle $TS^2$ is nontrivial, yet all its Stiefel-Whitney classes vanish because $w_1(TS^2)=0$ and $w_2(TS^2)$ reduces the Euler characteristic 2 modulo 2, which is zero. The integral Euler class $e(TS^2)$ is nonzero and distinguishes the bundle, showing that one must use the correct class and coefficient ring. Also, a nonzero class can vanish after pullback along a map that kills the relevant cohomology.
+As classes características não são um invariante completo dos fibrados vetoriais. O fibrado tangente $TS^2$ é não trivial, mas todas as suas classes de Stiefel-Whitney se anulam porque $w_1(TS^2)=0$ e $w_2(TS^2)$ reduz a característica de Euler 2 módulo 2, que é zero. A classe de Euler inteira $e(TS^2)$ é não nula e distingue o fibrado, mostrando que se deve usar a classe e o anel de coeficientes corretos. Além disso, uma classe não nula pode se anular após o pullback ao longo de uma aplicação que mata a cohomologia relevante.
 
-## Common misconceptions
+## Erros comuns
 
-Characteristic classes do not classify all bundles; they are invariants with relations and torsion phenomena. Also, Chern classes have degree $2i$, Pontryagin classes degree $4i$ and Stiefel-Whitney classes degree $i$, so their degree rules differ. The total class multiplies under direct sums, not adds componentwise for higher classes.
+As classes características não classificam todos os fibrados; são invariantes com relações e fenômenos de torção. Além disso, as classes de Chern têm grau $2i$, as classes de Pontryagin têm grau $4i$ e as classes de Stiefel-Whitney têm grau $i$, de modo que suas regras de grau diferem. A classe total se multiplica sob somas diretas, e não se soma componente a componente para as classes de grau superior.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on principal bundles, vector bundles and functoriality. It leads directly to Chern classes, Euler class and Chern-Weil theory.
+Baseia-se em fibrados principais, fibrados vetoriais e funtorialidade. Conduz diretamente às classes de Chern, à classe de Euler e à teoria de Chern-Weil.

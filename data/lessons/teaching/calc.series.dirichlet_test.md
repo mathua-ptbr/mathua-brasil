@@ -1,15 +1,15 @@
-# Dirichlet's Test
+# Teste de Dirichlet
 
-**Dirichlet's test:** a series whose factors are bounded partial sums and a monotone sequence tending to zero converges, extending the alternating-series test to non-alternating cancellation.
+**Teste de Dirichlet:** uma série cujos fatores são somas parciais limitadas e uma sequência monótona que tende a zero converge, estendendo o teste das séries alternadas para cancelamentos não alternados.
 
-## The two hypotheses
+## As duas hipóteses
 
-Dirichlet's test applies to a series whose term is the product of two factors. The first factor must have bounded partial sums, which supplies cancellation; the second must decrease monotonically to zero, which supplies the shrinking size. Together they force convergence even when the first factor has no limit at all, as the sine of the index shows. The alternating-series test is the special case where the first factor alternates between one and minus one, whose partial sums are bounded by one.
+O teste de Dirichlet se aplica a uma série cujo termo é o produto de dois fatores. O primeiro fator deve ter somas parciais limitadas, o que fornece o cancelamento; o segundo deve decrescer monotonicamente até zero, o que fornece a redução do tamanho. Juntos, eles forçam a convergência mesmo quando o primeiro fator não tem limite algum, como mostra o seno do índice. O teste das séries alternadas é o caso especial em que o primeiro fator alterna entre um e menos um, cujas somas parciais são limitadas por um.
 
-## The sine example
+## O exemplo do seno
 
-The series of sine of the index divided by the index converges by Dirichlet's test, even though the numerator does not tend to zero and the series is not absolutely convergent. The partial sums of the sine stay bounded by a constant, because the sum of a fixed number of sines telescopes through the sine half-angle formula, and the factor one over the index decreases to zero. This example is the reason the test exists: no other standard test reaches a conclusion here, because the terms are not eventually positive and the absolute series diverges.
+A série do seno do índice dividido pelo índice converge pelo teste de Dirichlet, ainda que o numerador não tenda a zero e a série não seja absolutamente convergente. As somas parciais do seno permanecem limitadas por uma constante, porque a soma de um número fixo de senos se telescopa por meio da fórmula do seno do arco metade, e o fator um sobre o índice decresce até zero. Este exemplo é a razão de existir do teste: nenhum outro teste padrão chega a uma conclusão aqui, porque os termos não são eventualmente positivos e a série dos valores absolutos diverge.
 
-## Abel's test and the family
+## O teste de Abel e a família
 
-Abel's test is the companion result for a monotone factor that decreases to a positive limit rather than to zero. Subtracting that limit leaves a factor tending to zero, and since the partial sums of the first factor stay bounded by adding a constant, Dirichlet's test applies to the remainder. The two tests, together with the alternating-series test, form the family of cancellation tests, and choosing between them is a matter of whether the shrinking factor tends to zero or to a positive number.
+O teste de Abel é o resultado companheiro para um fator monótono que decresce até um limite positivo, em vez de zero. Subtraindo esse limite, resta um fator que tende a zero e, como as somas parciais do primeiro fator permanecem limitadas ao somarmos uma constante, o teste de Dirichlet se aplica ao restante. Os dois testes, juntamente com o teste das séries alternadas, formam a família dos testes de cancelamento, e escolher entre eles é uma questão de saber se o fator que encolhe tende a zero ou a um número positivo.

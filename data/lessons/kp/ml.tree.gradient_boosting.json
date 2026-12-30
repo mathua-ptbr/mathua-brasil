@@ -1,29 +1,29 @@
 [
   {
-    "label": "Residuals",
-    "section": "Residuals",
+    "label": "Resíduos",
+    "section": "Resíduos",
     "subgoals": [
-      "State the relation for gradient boosting",
-      "Identify the quantities in the residuals step",
-      "Carry out the residuals computation"
+      "Enunciar a relação para o gradient boosting",
+      "Identificar as grandezas na etapa dos resíduos",
+      "Realizar o cálculo dos resíduos"
     ]
   },
   {
-    "label": "Learning rate",
-    "section": "Learning rate",
+    "label": "Taxa de aprendizado",
+    "section": "Taxa de aprendizado",
     "subgoals": [
-      "State the relation for gradient boosting",
-      "Identify the quantities in the learning rate step",
-      "Carry out the learning rate computation"
+      "Enunciar a relação para o gradient boosting",
+      "Identificar as grandezas na etapa da taxa de aprendizado",
+      "Realizar o cálculo da taxa de aprendizado"
     ]
   },
   {
-    "label": "The additive model",
-    "section": "The additive model",
+    "label": "O modelo aditivo",
+    "section": "O modelo aditivo",
     "subgoals": [
-      "State the relation for gradient boosting",
-      "Identify the quantities in the the additive model step",
-      "Carry out the the additive model computation"
+      "Enunciar a relação para o gradient boosting",
+      "Identificar as grandezas na etapa do modelo aditivo",
+      "Realizar o cálculo do modelo aditivo"
     ]
   }
 ]

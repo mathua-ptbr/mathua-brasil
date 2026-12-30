@@ -1,29 +1,29 @@
 [
   {
-    "label": "Epigraph variables",
-    "section": "The epigraph step",
+    "label": "Variáveis de epígrafo",
+    "section": "O passo do epígrafo",
     "subgoals": [
-      "Introduce one epigraph variable per quadratic",
-      "Factor the matrix into a square root",
-      "Write the norm bound"
+      "Introduzir uma variável de epígrafo por quadrática",
+      "Fatorar a matriz em uma raiz quadrada",
+      "Escrever a cota da norma"
     ]
   },
   {
-    "label": "Rotated membership",
-    "section": "The rotated cone",
+    "label": "Pertencimento ao cone rotacionado",
+    "section": "O cone rotacionado",
     "subgoals": [
-      "Multiply the two scalars",
-      "Compare with the squared norm",
-      "Decide whether the point is in the rotated cone"
+      "Multiplicar os dois escalares",
+      "Comparar com a norma ao quadrado",
+      "Decidir se o ponto pertence ao cone rotacionado"
     ]
   },
   {
-    "label": "Exactness test",
-    "section": "When the reformulation is exact",
+    "label": "Teste de exatidão",
+    "section": "Quando a reformulação é exata",
     "subgoals": [
-      "Check the smallest eigenvalue",
-      "Reject a negative eigenvalue",
-      "State whether the cone form is exact"
+      "Verificar o menor autovalor",
+      "Rejeitar um autovalor negativo",
+      "Indicar se a forma do cone é exata"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The epsilon-delta and open-set forms",
-    "section": "The epsilon-delta and open-set forms",
+    "label": "As formas épsilon-delta e por conjuntos abertos",
+    "section": "As formas épsilon-delta e por conjuntos abertos",
     "subgoals": [
-      "Compare the two metrics point by point",
-      "Choose delta after epsilon",
-      "Pull open sets back to open sets"
+      "Comparar as duas métricas ponto a ponto",
+      "Escolher delta depois de épsilon",
+      "Puxar conjuntos abertos de volta a conjuntos abertos"
     ]
   },
   {
-    "label": "Equivalences and composition",
-    "section": "Equivalences and composition",
+    "label": "Equivalências e composição",
+    "section": "Equivalências e composição",
     "subgoals": [
-      "Convert to sequences",
-      "Close the composition",
-      "Add compactness for the uniform version"
+      "Converter para sequências",
+      "Fechar a composição",
+      "Acrescentar compacidade para a versão uniforme"
     ]
   },
   {
-    "label": "Homeomorphisms",
-    "section": "Homeomorphisms",
+    "label": "Homeomorfismos",
+    "section": "Homeomorfismos",
     "subgoals": [
-      "Require the inverse to be continuous too",
-      "Preserve open-set properties",
-      "Distinguish it from a mere continuous bijection"
+      "Exigir que a inversa também seja contínua",
+      "Preservar propriedades de conjuntos abertos",
+      "Distingui-lo de uma mera bijeção contínua"
     ]
   }
 ]

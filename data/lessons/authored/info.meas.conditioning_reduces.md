@@ -1,39 +1,39 @@
-# Conditioning reduces entropy and subadditivity
+# O condicionamento reduz a entropia e a subaditividade
 
-Observing side information cannot increase expected uncertainty. Formally $H(X\mid Y)\le H(X)$ and $H(X,Y)\le H(X)+H(Y)$ are two faces of the same nonnegativity statement for mutual information, with equality characterized by independence.
+Observar informação lateral não pode aumentar a incerteza esperada. Formalmente, \(H(X\mid Y)\le H(X)\) e \(H(X,Y)\le H(X)+H(Y)\) são duas faces do mesmo enunciado de não negatividade para a informação mútua, com igualdade caracterizada pela independência.
 
-## Conditioning cannot increase entropy
+## O condicionamento não pode aumentar a entropia
 
-For discrete variables $X$ and $Y$ on finite alphabets,
-$$H(X\mid Y)=H(X,Y)-H(Y)=H(X)-I(X;Y)\le H(X).$$
-The proof is immediate from $I(X;Y)=D(p_{XY}\Vert p_Xp_Y)\ge 0$ by Gibbs' inequality. Equality holds if and only if $X$ and $Y$ are independent. The same argument gives $H(X\mid Y,Z)\le H(X\mid Y)$ because conditioning is averaging a conditional entropy functional over the distribution of $Y$ and adding $Z$ can only remove uncertainty.
+Para variáveis discretas \(X\) e \(Y\) em alfabetos finitos,
+\[H(X\mid Y)=H(X,Y)-H(Y)=H(X)-I(X;Y)\le H(X).\]
+A demonstração é imediata a partir de \(I(X;Y)=D(p_{XY}\Vert p_Xp_Y)\ge 0\) pela desigualdade de Gibbs. A igualdade vale se e somente se \(X\) e \(Y\) são independentes. O mesmo argumento fornece \(H(X\mid Y,Z)\le H(X\mid Y)\), pois o condicionamento é a média de um funcional de entropia condicional sobre a distribuição de \(Y\), e acrescentar \(Z\) só pode remover incerteza.
 
-## Subadditivity of joint entropy
+## Subaditividade da entropia conjunta
 
-Because $H(X,Y)=H(X)+H(Y\mid X)\le H(X)+H(Y)$, joint entropy is subadditive. The slack $H(X)+H(Y)-H(X,Y)=I(X;Y)$ is exactly the mutual information. For $n$ variables repeatedly applying the chain rule gives $H(X_1,\dots,X_n)\le \sum_i H(X_i)$ with equality if and only if the variables are mutually independent. Joint entropy is also nonnegative for discrete variables and at most the logarithm of the support size.
+Como \(H(X,Y)=H(X)+H(Y\mid X)\le H(X)+H(Y)\), a entropia conjunta é subaditiva. A folga \(H(X)+H(Y)-H(X,Y)=I(X;Y)\) é exatamente a informação mútua. Para \(n\) variáveis, aplicando repetidamente a regra da cadeia, obtém-se \(H(X_1,\dots,X_n)\le \sum_i H(X_i)\), com igualdade se e somente se as variáveis são mutuamente independentes. A entropia conjunta também é não negativa para variáveis discretas e é no máximo o logaritmo do tamanho do suporte.
 
-## Equality conditions and redundant conditioning
+## Condições de igualdade e condicionamento redundante
 
-Equality $H(X\mid Y)=H(X)$ requires $I(X;Y)=0$, which for finite discrete variables is equivalent to independence of $X$ and $Y$. Conditioning on a variable $Z$ that is a deterministic function of $X$ drives $H(X\mid Z)$ to zero. Conditioning on a variable that is independent of $X$ leaves the entropy unchanged. When $Y$ is a noisy observation the reduction $I(X;Y)$ is strictly positive whenever the channel reveals any information about $X$.
+A igualdade \(H(X\mid Y)=H(X)\) exige \(I(X;Y)=0\), o que, para variáveis discretas finitas, é equivalente à independência de \(X\) e \(Y\). Condicionar a uma variável \(Z\) que é função determinística de \(X\) leva \(H(X\mid Z)\) a zero. Condicionar a uma variável independente de \(X\) deixa a entropia inalterada. Quando \(Y\) é uma observação ruidosa, a redução \(I(X;Y)\) é estritamente positiva sempre que o canal revela alguma informação sobre \(X\).
 
-## Derivation
+## Dedução
 
-Gibbs' inequality gives $I(X;Y)=D(p_{XY}\Vert p_Xp_Y)\ge0$ with equality if and only if $p_{XY}=p_Xp_Y$. Since $I(X;Y)=H(X)-H(X\mid Y)$, this inequality rearranges to $H(X\mid Y)\le H(X)$. Adding and subtracting $H(Y)$ gives $H(X,Y)=H(X)+H(Y\mid X)\le H(X)+H(Y)$, which is subadditivity. Applying the same nonnegativity to the conditional laws for each value of $Y$ gives $H(X\mid Y,Z)\le H(X\mid Y)$.
+A desigualdade de Gibbs fornece \(I(X;Y)=D(p_{XY}\Vert p_Xp_Y)\ge0\), com igualdade se e somente se \(p_{XY}=p_Xp_Y\). Como \(I(X;Y)=H(X)-H(X\mid Y)\), essa desigualdade se rearranja para \(H(X\mid Y)\le H(X)\). Somando e subtraindo \(H(Y)\), obtém-se \(H(X,Y)=H(X)+H(Y\mid X)\le H(X)+H(Y)\), que é a subaditividade. Aplicando a mesma não negatividade às leis condicionais para cada valor de \(Y\), obtém-se \(H(X\mid Y,Z)\le H(X\mid Y)\).
 
-## Worked example
+## Exemplo resolvido
 
-Let $X$ be a fair bit and let $Y$ be $X$ passed through a binary symmetric channel with error probability $1/4$. Then $H(X)=1$ bit. Because $X$ is uniform the posterior given either output value is also Bernoulli with error probability $1/4$ toward the transmitted bit, so every conditional distribution has entropy $h_2(1/4)=0.811278$ bits. Hence $H(X\mid Y)=0.811278$ bits and the reduction is
-$$H(X)-H(X\mid Y)=1-0.811278=0.188722\text{ bits}=I(X;Y).$$
-For subadditivity test a $2\times 2$ joint law with counts 4,2,1,1 out of 8. Direct computation gives $H(X)+H(Y)-H(X,Y)>0$, matching the mutual information of the table.
+Seja \(X\) um bit justo e seja \(Y\) o resultado de \(X\) passado por um canal binário simétrico com probabilidade de erro \(1/4\). Então \(H(X)=1\) bit. Como \(X\) é uniforme, a posteriori dado qualquer valor de saída também é Bernoulli com probabilidade de erro \(1/4\) em relação ao bit transmitido, de modo que toda distribuição condicional tem entropia \(h_2(1/4)=0,811278\) bits. Logo, \(H(X\mid Y)=0,811278\) bits e a redução é
+\[H(X)-H(X\mid Y)=1-0,811278=0,188722\text{ bits}=I(X;Y).\]
+Para testar a subaditividade, considere uma lei conjunta \(2\times 2\) com contagens 4, 2, 1, 1 em um total de 8. O cálculo direto fornece \(H(X)+H(Y)-H(X,Y)>0\), coincidindo com a informação mútua da tabela.
 
-## Counterexample
+## Contraexemplo
 
-It is possible for a particular conditioning event to have conditional entropy larger than $H(X)$. Let $X$ take values 0,1,2 with probabilities 0.8,0.1,0.1, so $H(X)=0.921928$ bits. Let $Y=1$ exactly when $X\in\{1,2\}$. Then $H(X\mid Y=1)=1$ bit, which exceeds $H(X)$. Averaging over $Y$ gives $0.2\cdot 1+0.8\cdot 0=0.2\le H(X)$, so the inequality is about the expectation rather than every single event.
+É possível que um evento de condicionamento específico tenha entropia condicional maior que \(H(X)\). Seja \(X\) assumindo os valores 0, 1, 2 com probabilidades 0,8, 0,1, 0,1, de modo que \(H(X)=0,921928\) bits. Seja \(Y=1\) exatamente quando \(X\in\{1,2\}\). Então \(H(X\mid Y=1)=1\) bit, o que excede \(H(X)\). Fazendo a média sobre \(Y\), obtém-se \(0,2\cdot 1+0,8\cdot 0=0,2\le H(X)\), de modo que a desigualdade diz respeito à esperança, e não a cada evento individual.
 
-### Common mistake
+### Erro comum
 
-Students sometimes state that conditioning never increases any conditional entropy or that $H(X,Y)$ is always less than each marginal. The average inequality $H(X\mid Y)\le H(X)$ is correct while individual conditioning values may exceed $H(X)$. Also $H(X,Y)\ge \max(H(X),H(Y))$ holds for discrete variables, so thinking joint entropy can fall below a marginal is another misconception.
+Os estudantes às vezes afirmam que o condicionamento nunca aumenta qualquer entropia condicional ou que \(H(X,Y)\) é sempre menor que cada marginal. A desigualdade média \(H(X\mid Y)\le H(X)\) está correta, enquanto valores individuais de condicionamento podem exceder \(H(X)\). Além disso, \(H(X,Y)\ge \max(H(X),H(Y))\) vale para variáveis discretas, de modo que pensar que a entropia conjunta pode ficar abaixo de uma marginal é outro equívoco.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on concavity and log-sum inequalities and supports mutual information, subadditivity and the data-processing inequality.
+Esta aula se apoia na concavidade e nas desigualdades de soma de logaritmos e dá suporte à informação mútua, à subaditividade e à desigualdade de processamento de dados.

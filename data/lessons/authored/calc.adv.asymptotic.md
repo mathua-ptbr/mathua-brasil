@@ -1,27 +1,27 @@
-# Asymptotic expansions
+# Expansões assintóticas
 
-An asymptotic expansion approximates a function by a series that need not converge, judged by its remainder.
+Uma expansão assintótica aproxima uma função por uma série que não precisa convergir, julgada pelo seu resto.
 
-## The meaning of an asymptotic series
+## O significado de uma série assintótica
 
-A series is asymptotic to a function when the remainder after finitely many terms is smaller than the last term kept.
+Uma série é assintótica a uma função quando o resto após um número finito de termos é menor que o último termo mantido.
 
-The approximation improves for a while as terms are added, then worsens, so the best truncation is near the smallest term. The series may diverge for every value of the argument.
+A aproximação melhora por um tempo à medida que termos são adicionados, depois piora, de modo que a melhor truncagem ocorre perto do menor termo. A série pode divergir para todo valor do argumento.
 
-At \(x=10\) the first two terms of the exponential integral expansion are 4.54e-6 and 4.09e-6.
+Em \(x=10\) os dois primeiros termos da expansão da integral exponencial são 4,54e-6 e 4,09e-6.
 
-## Integrating by parts repeatedly
+## Integrando por partes repetidamente
 
-Repeated integration by parts produces the series, each step lowering the power of the denominator and putting a factorial in the numerator.
+A integração por partes repetida produz a série, cada passo diminuindo a potência do denominador e colocando um fatorial no numerador.
 
-For the exponential integral the series is \(e^{-x}/x\) times the alternating sum of \(n!/x^{n}\). The factorials grow faster than the powers.
+Para a integral exponencial a série é \(e^{-x}/x\) vezes a soma alternada de \(n!/x^{n}\). Os fatoriais crescem mais rápido que as potências.
 
-At \(x=10\) the tenth term is 0.000363 of the prefactor and the eleventh is 0.000399, so the terms stop shrinking.
+Em \(x=10\) o décimo termo é 0,000363 do prefator e o décimo primeiro é 0,000399, de modo que os termos param de diminuir.
 
-## A worked expansion
+## Uma expansão desenvolvida
 
-At \(x=10\) the prefactor is about \(4.54\times 10^{-6}\). Keeping one, two and three corrections gives 4.086e-6, 4.177e-6 and 4.150e-6.
+Em \(x=10\) o prefator é cerca de \(4,54\times 10^{-6}\). Manter uma, duas e três correções dá 4,086e-6, 4,177e-6 e 4,150e-6.
 
-The true value is 4.157e-6, so the error falls below 1 percent before the factorials take over.
+O valor verdadeiro é 4,157e-6, de modo que o erro cai abaixo de 1 por cento antes que os fatoriais assumam o controle.
 
-An expansion is a tool for a fixed large argument, not a convergent representation. The error is controlled by the first omitted term.
+Uma expansão é uma ferramenta para um argumento grande fixo, não uma representação convergente. O erro é controlado pelo primeiro termo omitido.

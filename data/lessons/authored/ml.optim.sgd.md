@@ -1,19 +1,19 @@
-# Stochastic gradient descent
+# Descida do gradiente estocástico
 
-Stochastic gradient descent studies stochastic gradient descent updates parameters from small random batches. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+A descida do gradiente estocástico estuda como a descida do gradiente estocástico atualiza os parâmetros a partir de pequenos lotes aleatórios. A aula separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## One update
+## Uma atualização
 
-One update starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Uma atualização começa pelos objetos que a definem. Identifique o que é dado, enuncie a relação que governa o processo e verifique as hipóteses antes de substituir os números.
 
-## Minibatch gradient
+## Gradiente do minilote
 
-Minibatch gradient carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O gradiente do minilote realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The learning rate
+## A taxa de aprendizado
 
-The learning rate interprets the result and checks it against the definition. Compare with a second example and state what the answer means in stochastic gradient descent.
+A taxa de aprendizado interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e diga o que a resposta significa na descida do gradiente estocástico.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

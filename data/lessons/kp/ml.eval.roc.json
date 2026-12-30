@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: one threshold point",
-    "section": "Worked: one threshold point",
+    "label": "Resolvido: um ponto de limiar",
+    "section": "Resolvido: um ponto de limiar",
     "subgoals": [
-      "Compute TPR from hits and misses",
-      "Compute FPR from false alarms",
-      "Place the threshold on the curve"
+      "Calcular a TPR a partir dos acertos e erros",
+      "Calcular a FPR a partir dos falsos alarmes",
+      "Posicionar o limiar na curva"
     ]
   },
   {
-    "label": "Worked: reading AUC",
-    "section": "Worked: reading AUC",
+    "label": "Resolvido: leitura da AUC",
+    "section": "Resolvido: lendo a AUC",
     "subgoals": [
-      "Read AUC as ranking probability",
-      "Name 1 perfect and 0.5 random",
-      "Separate ranking from accuracy"
+      "Ler a AUC como probabilidade de ordenação",
+      "Nomear 1 perfeito e 0,5 aleatório",
+      "Separar ordenação de acurácia"
     ]
   },
   {
-    "label": "When ROC flatters",
-    "section": "When ROC flatters",
+    "label": "Quando a ROC engana",
+    "section": "Quando a ROC engana",
     "subgoals": [
-      "Dilute false positives in negatives",
-      "Check precision on rare positives",
-      "Switch to precision-recall curves"
+      "Diluir falsos positivos nos negativos",
+      "Verificar a precisão em positivos raros",
+      "Mudar para curvas de precisão-revocação"
     ]
   }
 ]

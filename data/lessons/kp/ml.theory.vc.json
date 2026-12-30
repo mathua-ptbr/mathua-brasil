@@ -1,29 +1,29 @@
 [
   {
-    "label": "Intervals on a line",
-    "section": "Intervals on a line",
+    "label": "Intervalos em uma reta",
+    "section": "Intervalos em uma reta",
     "subgoals": [
-      "Shatter two points",
-      "Fail on three",
-      "State the dimension"
+      "Fragmentar dois pontos",
+      "Falhar em três",
+      "Enunciar a dimensão"
     ]
   },
   {
-    "label": "Half-spaces",
-    "section": "Half-spaces",
+    "label": "Semiespaços",
+    "section": "Semiespaços",
     "subgoals": [
-      "Count the parameters",
-      "Add the bias",
-      "State the dimension"
+      "Contar os parâmetros",
+      "Adicionar o viés",
+      "Enunciar a dimensão"
     ]
   },
   {
-    "label": "Rectangles",
-    "section": "Rectangles",
+    "label": "Retângulos",
+    "section": "Retângulos",
     "subgoals": [
-      "Shatter four points",
-      "Fail on five",
-      "State the dimension"
+      "Fragmentar quatro pontos",
+      "Falhar em cinco",
+      "Enunciar a dimensão"
     ]
   }
 ]

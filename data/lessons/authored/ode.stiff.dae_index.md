@@ -1,19 +1,19 @@
-# Differential-algebraic equations
+# Equações diferenciais algébricas
 
-A differential-algebraic equation carries algebraic constraints beside differential equations. The index counts how many differentiations turn the constraint into an explicit differential equation, and it controls which integrators apply.
+Uma equação diferencial algébrica carrega restrições algébricas ao lado de equações diferenciais. O índice conta quantas diferenciações transformam a restrição em uma equação diferencial explícita, e ele controla quais integradores se aplicam.
 
-## Semi-explicit form
+## Forma semi-explícita
 
-The differential variables have their own equations and the algebraic variables appear only through a constraint. The constraint must hold at every time, so the initial values cannot be chosen freely.
+As variáveis diferenciais têm suas próprias equações e as variáveis algébricas aparecem apenas por meio de uma restrição. A restrição deve valer em todo instante, então os valores iniciais não podem ser escolhidos livremente.
 
-## The index
+## O índice
 
-Index one means the constraint can be solved for the algebraic variable. Index two means the constraint must be differentiated once before that is possible, and each extra differentiation raises the index by one.
+Índice um significa que a restrição pode ser resolvida para a variável algébrica. Índice dois significa que a restrição deve ser diferenciada uma vez antes que isso seja possível, e cada diferenciação extra aumenta o índice em uma unidade.
 
-## Consequences
+## Consequências
 
-Consistent initial values must satisfy the constraint and its derivatives. BDF and implicit Runge-Kutta methods handle index one directly, while higher index problems need an index reduction or a specialised formulation.
+Valores iniciais consistentes devem satisfazer a restrição e suas derivadas. Métodos BDF e Runge-Kutta implícitos tratam o índice um diretamente, enquanto problemas de índice mais alto precisam de uma redução de índice ou de uma formulação especializada.
 
-To check your understanding, separate differential and algebraic variables, try to solve for the algebraic variable and state the consistency requirement.
+Para verificar seu entendimento, separe as variáveis diferenciais e algébricas, tente resolver para a variável algébrica e declare o requisito de consistência.
 
-The index is the number that decides whether a general-purpose stiff solver can be applied without rewriting the model.
+O índice é o número que decide se um solucionador rígido de uso geral pode ser aplicado sem reescrever o modelo.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Logarithmic differentiation strategy",
-    "section": "Logarithmic Differentiation",
+    "label": "Estratégia de derivação logarítmica",
+    "section": "Derivação Logarítmica",
     "subgoals": [
-      "Take ln of both sides first",
-      "Differentiate implicitly",
-      "Solve for f'(x)"
+      "Aplicar ln em ambos os lados primeiro",
+      "Derivar implicitamente",
+      "Resolver para f'(x)"
     ]
   },
   {
-    "label": "Worked log-diff examples",
-    "section": "Using Logarithmic Differentiation",
+    "label": "Exemplos resolvidos de derivação logarítmica",
+    "section": "Usando a Derivação Logarítmica",
     "subgoals": [
-      "Follow the x^x worked example",
-      "Track the ln(x)+1 factor",
-      "Apply to (2x)^x"
+      "Acompanhar o exemplo resolvido de x^x",
+      "Acompanhar o fator ln(x)+1",
+      "Aplicar a (2x)^x"
     ]
   },
   {
-    "label": "When to use logarithmic differentiation",
-    "section": "Problem-Solving Strategy",
+    "label": "Quando usar a derivação logarítmica",
+    "section": "Estratégia de Resolução de Problemas",
     "subgoals": [
-      "Recognize variable bases and exponents",
-      "Prefer logs for products and quotients",
-      "Fall back to chain rule otherwise"
+      "Reconhecer bases e expoentes variáveis",
+      "Preferir logaritmos para produtos e quocientes",
+      "Recorrer à regra da cadeia caso contrário"
     ]
   }
 ]

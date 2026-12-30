@@ -1,29 +1,29 @@
 [
   {
-    "label": "Handle counts",
-    "section": "Handle counts",
+    "label": "Contagem de alças",
+    "section": "Contagens de alças",
     "subgoals": [
-      "Count the 1-handles",
-      "Add the two end handles",
-      "Check the sphere"
+      "Contar as alças de dimensão 1",
+      "Somar as duas alças das extremidades",
+      "Verificar a esfera"
     ]
   },
   {
-    "label": "Boundary",
-    "section": "Boundary",
+    "label": "Fronteira",
+    "section": "Fronteira",
     "subgoals": [
-      "Relate boundary circles to omitted handles",
-      "Compute the annulus",
-      "Compute the pair of pants"
+      "Relacionar os círculos de fronteira às alças omitidas",
+      "Calcular a coroa circular",
+      "Calcular o par de calças"
     ]
   },
   {
-    "label": "Reading the genus",
-    "section": "Reading the genus",
+    "label": "Leitura do gênero",
+    "section": "Lendo o gênero",
     "subgoals": [
-      "Halve the 1-handle count",
-      "Recognise a twisted handle",
-      "Compare orientable and nonorientable"
+      "Dividir por dois a contagem de alças de dimensão 1",
+      "Reconhecer uma alça torcida",
+      "Comparar orientável e não orientável"
     ]
   }
 ]

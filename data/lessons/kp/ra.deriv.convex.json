@@ -1,29 +1,29 @@
 [
   {
-    "label": "The chord condition",
-    "section": "The chord condition",
+    "label": "A condição da corda",
+    "section": "A condição da corda",
     "subgoals": [
-      "Write the chord between two points",
-      "Compare the chord with the graph",
-      "Check the inequality"
+      "Escrever a corda entre dois pontos",
+      "Comparar a corda com o gráfico",
+      "Verificar a desigualdade"
     ]
   },
   {
-    "label": "Derivatives and monotonicity",
-    "section": "Derivatives and monotonicity",
+    "label": "Derivadas e monotonicidade",
+    "section": "Derivadas e monotonicidade",
     "subgoals": [
-      "Relate convexity to a monotone derivative",
-      "Use the second derivative test",
-      "Locate an inflection point"
+      "Relacionar a convexidade a uma derivada monótona",
+      "Usar o teste da segunda derivada",
+      "Localizar um ponto de inflexão"
     ]
   },
   {
-    "label": "Jensen's inequality",
-    "section": "Jensen's inequality",
+    "label": "Desigualdade de Jensen",
+    "section": "Desigualdade de Jensen",
     "subgoals": [
-      "Average two points",
-      "Apply convexity to the average",
-      "Bound the Jensen gap"
+      "Calcular a média de dois pontos",
+      "Aplicar a convexidade à média",
+      "Limitar a lacuna de Jensen"
     ]
   }
 ]

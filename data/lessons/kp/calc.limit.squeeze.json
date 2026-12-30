@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the Squeeze Theorem",
-    "section": "What is the Squeeze Theorem",
+    "label": "O que é o Teorema do Confronto",
+    "section": "O que é o Teorema do Confronto",
     "subgoals": [
-      "Trap g between f <= g <= h",
-      "Name explicit bounding functions",
-      "Preview -|x| <= x sin(1/x) <= |x|"
+      "Encaixar g entre f <= g <= h",
+      "Nomear as funções limitantes explícitas",
+      "Prévia -|x| <= x sen(1/x) <= |x|"
     ]
   },
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Check outer limits both equal L",
-      "Transfer L to the middle",
-      "Evaluate x sin(1/x) to 0"
+      "Verificar que os limites externos são ambos iguais a L",
+      "Transferir L para o termo do meio",
+      "Calcular o limite de x sen(1/x) igual a 0"
     ]
   },
   {
-    "label": "Proof of the Squeeze Theorem",
-    "section": "Proof of the Squeeze Theorem",
+    "label": "Demonstração do Teorema do Confronto",
+    "section": "Demonstração do Teorema do Confronto",
     "subgoals": [
-      "Push outer bounds together at a",
-      "Force the middle to L",
-      "Confirm via eps-sandwich"
+      "Aproximar as cotas externas em a",
+      "Forçar o termo do meio a L",
+      "Confirmar via sanduíche de eps"
     ]
   }
 ]

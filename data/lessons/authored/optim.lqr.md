@@ -1,19 +1,19 @@
-# The linear quadratic regulator
+# O regulador linear quadrático
 
-The linear quadratic regulator is the optimal control problem with linear dynamics and a quadratic cost. It is the one optimal control problem with a closed-form solution, and that solution is a state feedback law.
+O regulador linear quadrático é o problema de controle ótimo com dinâmica linear e custo quadrático. É o único problema de controle ótimo com solução em forma fechada, e essa solução é uma lei de realimentação de estados.
 
-## The problem
+## O problema
 
-The state evolves under a linear map plus a linear control input. The cost penalises state deviation and control effort with positive semidefinite and positive definite weights, and the horizon is often infinite.
+O estado evolui sob um mapa linear mais uma entrada de controle linear. O custo penaliza o desvio do estado e o esforço de controle com pesos semidefinido positivo e definido positivo, e o horizonte é frequentemente infinito.
 
-## The feedback law
+## A lei de realimentação
 
-The optimal control is a constant matrix times the state, so the control is computed from the current state rather than from a precomputed trajectory. The matrix comes from the solution of an algebraic Riccati equation.
+O controle ótimo é uma matriz constante multiplicada pelo estado, de modo que o controle é calculado a partir do estado atual, e não de uma trajetória pré-calculada. A matriz vem da solução de uma equação algébrica de Riccati.
 
-## The weights as design
+## Os pesos como projeto
 
-The state weight and the control weight trade settling speed against effort. Changing them changes the closed-loop poles, so tuning the regulator is a pole placement exercise expressed in cost terms.
+O peso do estado e o peso do controle equilibram a velocidade de acomodação contra o esforço. Alterá-los muda os polos de malha fechada, de modo que ajustar o regulador é um exercício de alocação de polos expresso em termos de custo.
 
-To check your understanding, use linear dynamics, multiply the state by a matrix and trade speed against effort.
+Para verificar seu entendimento, use dinâmica linear, multiplique o estado por uma matriz e equilibre velocidade contra esforço.
 
-The regulator is the reference case for optimal control: a closed-form feedback law whose only design freedom is the pair of weights.
+O regulador é o caso de referência para o controle ótimo: uma lei de realimentação em forma fechada cuja única liberdade de projeto é o par de pesos.

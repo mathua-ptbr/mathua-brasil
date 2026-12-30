@@ -1,41 +1,41 @@
-# Quicksort: partitioning and expected time
+# Quicksort: particionamento e tempo esperado
 
-Objective: prove the partition invariant, derive the quadratic worst case and the \(\Theta(n \log n)\) expected case and explain why randomisation changes the guarantee. Quicksort is the standard example of an algorithm whose worst case and average case are genuinely different.
+Objetivo: provar o invariante do particionamento, deduzir o pior caso quadrático e o caso esperado \(\Theta(n \log n)\) e explicar por que a randomização altera a garantia. O quicksort é o exemplo padrão de um algoritmo cujo pior caso e caso médio são genuinamente diferentes.
 
-## Partitioning
+## Particionamento
 
-Choose a pivot and rearrange the array so that every key at or before the pivot position is at most the pivot and every key after it is at least the pivot. Lomuto's scheme scans left to right with a boundary index \(i\). When the current key is at most the pivot, increment \(i\) and swap. At the end, swap the pivot into position \(i+1\). The invariant is that the region before \(i\) holds keys at most the pivot and the region between \(i\) and the scan pointer holds keys greater than the pivot. Partitioning is \(\Theta(n)\) and in place.
+Escolha um pivô e reorganize o vetor de modo que toda chave na posição do pivô ou antes dela seja no máximo o pivô e toda chave depois dele seja no mínimo o pivô. O esquema de Lomuto percorre da esquerda para a direita com um índice de fronteira \(i\). Quando a chave atual é no máximo o pivô, incremente \(i\) e troque. Ao final, troque o pivô para a posição \(i+1\). O invariante é que a região antes de \(i\) contém chaves no máximo iguais ao pivô e a região entre \(i\) e o ponteiro de varredura contém chaves maiores que o pivô. O particionamento é \(\Theta(n)\) e feito no próprio vetor.
 
-## Worst and average cases
+## Pior caso e caso médio
 
-If every partition is as unbalanced as possible, the recurrence is \(T(n) = T(n-1) + \Theta(n)\), whose solution is \(\Theta(n^2)\). A sorted input with a first or last pivot produces exactly that shape. If the pivot rank is uniformly distributed, the expected recurrence is \(T(n) = \Theta(n) + \frac{1}{n}\sum_{k=0}^{n-1}(T(k)+T(n-1-k))\), which solves to \(\Theta(n \log n)\). The expected bound is over the random choices of the algorithm, not over a distribution of inputs.
+Se toda partição for o mais desbalanceada possível, a recorrência é \(T(n) = T(n-1) + \Theta(n)\), cuja solução é \(\Theta(n^2)\). Uma entrada ordenada com pivô no primeiro ou no último elemento produz exatamente essa forma. Se a posição do pivô for uniformemente distribuída, a recorrência esperada é \(T(n) = \Theta(n) + \frac{1}{n}\sum_{k=0}^{n-1}(T(k)+T(n-1-k))\), que se resolve em \(\Theta(n \log n)\). O limite esperado é sobre as escolhas aleatórias do algoritmo, não sobre uma distribuição de entradas.
 
-## Randomised pivots
+## Pivôs aleatorizados
 
-Choosing the pivot uniformly at random makes the expected running time \(\Theta(n \log n)\) for every fixed input. The probability that a random pivot falls in the middle half of the sorted order is about one half for large \(n\), so unbalanced splits are rare but still possible. Randomisation converts an adversarial worst case into a low-probability event; it does not remove the \(\Theta(n^2)\) worst case. A deterministic median-of-medians pivot selection can guarantee \(\Theta(n \log n)\) but adds implementation cost.
+Escolher o pivô uniformemente ao acaso torna o tempo de execução esperado \(\Theta(n \log n)\) para toda entrada fixa. A probabilidade de que um pivô aleatório caia na metade central da ordem ordenada é cerca de um meio para \(n\) grande, de modo que divisões desbalanceadas são raras, mas ainda possíveis. A randomização converte um pior caso adversarial em um evento de baixa probabilidade; ela não elimina o pior caso \(\Theta(n^2)\). Uma escolha determinística de pivô pela mediana das medianas pode garantir \(\Theta(n \log n)\), mas acrescenta custo de implementação.
 
-The learner should be able to run a partition by hand, state both bounds and explain the difference between "expected over random pivots" and "average over inputs".
+O estudante deve ser capaz de executar um particionamento à mão, enunciar ambos os limites e explicar a diferença entre "esperado sobre pivôs aleatórios" e "médio sobre as entradas".
 
-## Definition
+## Definição
 
-Quicksort chooses a pivot, partitions the array so that smaller elements precede the pivot and larger ones follow it, then sorts the two sides recursively. Lomuto partitioning scans with one index and keeps a boundary of elements known to be smaller than the pivot.
+O quicksort escolhe um pivô, particiona o vetor de modo que elementos menores precedam o pivô e os maiores o sucedam, e então ordena os dois lados recursivamente. O particionamento de Lomuto percorre o vetor com um único índice e mantém uma fronteira de elementos sabidamente menores que o pivô.
 
-## Worked example
+## Exemplo resolvido
 
-Partition \([3, 8, 1, 9, 2, 5]\) around the last entry, 5. The scan index starts at 0 and the boundary at 0. The entry 3 is smaller, so it swaps with itself and the boundary becomes 1. The entry 8 is larger and is skipped. The entry 1 is smaller, so it swaps with the entry at the boundary, giving \([3, 1, 8, 9, 2, 5]\), and the boundary becomes 2. The entry 9 is skipped. The entry 2 is smaller, so it swaps with the entry at the boundary, giving \([3, 1, 2, 9, 8, 5]\), and the boundary becomes 3. Finally the pivot swaps with the entry at the boundary, giving \([3, 1, 2, 5, 8, 9]\). The left side holds the three smaller entries and the right side the two larger ones.
+Particione \([3, 8, 1, 9, 2, 5]\) em torno do último elemento, 5. O índice de varredura começa em 0 e a fronteira em 0. O elemento 3 é menor, então troca consigo mesmo e a fronteira passa a 1. O elemento 8 é maior e é ignorado. O elemento 1 é menor, então troca com o elemento na fronteira, resultando em \([3, 1, 8, 9, 2, 5]\), e a fronteira passa a 2. O elemento 9 é ignorado. O elemento 2 é menor, então troca com o elemento na fronteira, resultando em \([3, 1, 2, 9, 8, 5]\), e a fronteira passa a 3. Por fim, o pivô troca com o elemento na fronteira, resultando em \([3, 1, 2, 5, 8, 9]\). O lado esquerdo contém os três elementos menores e o lado direito os dois maiores.
 
-## Derivation
+## Dedução
 
-Partitioning costs \(n-1\) comparisons and is the only work outside the recursive calls. If the pivot splits the array into parts of size \(k\) and \(n-1-k\), the cost satisfies \(T(n) = T(k) + T(n-1-k) + (n-1)\).
+O particionamento custa \(n-1\) comparações e é o único trabalho fora das chamadas recursivas. Se o pivô divide o vetor em partes de tamanho \(k\) e \(n-1-k\), o custo satisfaz \(T(n) = T(k) + T(n-1-k) + (n-1)\).
 
-When the split is balanced, \(T(n) = 2T(n/2) + n\), which is \(\Theta(n \log n)\). When the pivot is always the smallest or largest, the recursion is \(T(n) = T(n-1) + n\), which solves to \(n(n-1)/2\), so sorted input with a first-element pivot is the worst case.
+Quando a divisão é balanceada, \(T(n) = 2T(n/2) + n\), que é \(\Theta(n \log n)\). Quando o pivô é sempre o menor ou o maior, a recursão é \(T(n) = T(n-1) + n\), que se resolve em \(n(n-1)/2\), de modo que uma entrada ordenada com pivô no primeiro elemento é o pior caso.
 
-For a random pivot, two elements are compared exactly when the first pivot chosen among them is one of the two, which happens with probability \(2/(j-i+1)\) for ranks \(i < j\). Summing over all pairs gives an expected comparison count of about \(2n \ln n\), hence expected \(O(n \log n)\) on every fixed input.
+Para um pivô aleatório, dois elementos são comparados exatamente quando o primeiro pivô escolhido entre eles é um dos dois, o que ocorre com probabilidade \(2/(j-i+1)\) para as posições \(i < j\). Somando sobre todos os pares, obtém-se um número esperado de comparações de cerca de \(2n \ln n\), logo \(O(n \log n)\) esperado para toda entrada fixa.
 
-### Common mistake
+### Erro comum
 
-The average-case claim is over the algorithm's own randomness, not over "typical" inputs. A deterministic pivot on already sorted data is quadratic even though the input looks easy, and a random pivot repairs that without any assumption about the data.
+A afirmação sobre o caso médio é sobre a aleatoriedade do próprio algoritmo, não sobre entradas "típicas". Um pivô determinístico sobre dados já ordenados é quadrático mesmo que a entrada pareça fácil, e um pivô aleatório corrige isso sem qualquer suposição sobre os dados.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Merge sort: merging, stability and recurrence, Cost models and asymptotic notation and Quicksort and applies them to Quicksort: partitioning and expected time.
+Esta aula se apoia em Merge sort: intercalação, estabilidade e recorrência, Modelos de custo e notação assintótica e Quicksort e os aplica a Quicksort: particionamento e tempo esperado.

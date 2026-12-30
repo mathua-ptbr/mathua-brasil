@@ -1,21 +1,21 @@
-# Compressed sparse row storage
+# Armazenamento comprimido por linhas esparsas
 
-Compressed sparse row storage keeps the nonzero values in row order and records where each row starts. It removes the zeros a dense array would store.
+O armazenamento comprimido por linhas esparsas mantém os valores não nulos na ordem das linhas e registra onde cada linha começa. Ele elimina os zeros que um vetor denso armazenaria.
 
-## Three arrays
+## Três vetores
 
-The values array and the column-index array each hold one entry per nonzero. The row-pointer array holds one entry per row plus one.
+O vetor de valores e o vetor de índices de coluna contêm, cada um, uma entrada por elemento não nulo. O vetor de ponteiros de linha contém uma entrada por linha mais uma.
 
-## Row access
+## Acesso às linhas
 
-Row i occupies the half-open slice between pointers i and i+1. Reading a row is a contiguous scan of two parallel arrays.
+A linha i ocupa a fatia semiaberta entre os ponteiros i e i+1. Ler uma linha é uma varredura contígua de dois vetores paralelos.
 
-## Cost
+## Custo
 
-Storage is \(2\,\mathrm{nnz}+n+1\) numbers instead of \(mn\). The format wins whenever the matrix is sparse enough.
+O armazenamento é de \(2\,\mathrm{nnz}+n+1\) números em vez de \(mn\). O formato é vantajoso sempre que a matriz é suficientemente esparsa.
 
-To check your understanding, name the three arrays, read the row pointers and count the stored numbers.
+Para verificar sua compreensão, nomeie os três vetores, leia os ponteiros de linha e conte os números armazenados.
 
-Compressed storage makes the zero structure explicit and the nonzeros contiguous.
+O armazenamento comprimido torna a estrutura de zeros explícita e os elementos não nulos contíguos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

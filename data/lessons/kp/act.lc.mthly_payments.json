@@ -1,29 +1,29 @@
 [
   {
-    "label": "m-thly discount factor d^(m)",
-    "section": "m-thly discount factor d^(m)",
+    "label": "fator de desconto m-ésimo d^(m)",
+    "section": "Fator de desconto m-ésimo d^(m)",
     "subgoals": [
-      "Convert effective $i$ to nominal $i^{(m)}$ and $d^{(m)}$",
-      "Evaluate $d^{(12)}$ for a stated annual effective rate",
-      "Order $d^{(m)},d,i,i^{(m)}$ and explain the inequalities"
+      "Converter a taxa efetiva $i$ na taxa nominal $i^{(m)}$ e em $d^{(m)}$",
+      "Calcular $d^{(12)}$ para uma taxa efetiva anual dada",
+      "Ordenar $d^{(m)},d,i,i^{(m)}$ e explicar as desigualdades"
     ]
   },
   {
-    "label": "m-thly whole-life annuity under UDD",
-    "section": "m-thly whole-life annuity under UDD",
+    "label": "renda vitalícia inteira m-ésima sob UDD",
+    "section": "Anuidade de vida inteira m-ésima sob UDD",
     "subgoals": [
-      "Multiply $A_x$ by $i/i^{(m)}$ to get $A_x^{(m)}$ under UDD",
-      "Use $1-d^{(m)}\\ddot a_x^{(m)}=A_x^{(m)}$ to solve for the annuity-due",
-      "Check the fractional identity by reconstructing the insurance value"
+      "Multiplicar $A_x$ por $i/i^{(m)}$ para obter $A_x^{(m)}$ sob UDD",
+      "Usar $1-d^{(m)}\\ddot a_x^{(m)}=A_x^{(m)}$ para resolver a renda antecipada",
+      "Verificar a identidade fracionária reconstruindo o valor do seguro"
     ]
   },
   {
-    "label": "Woolhouse approximation for m-thly annuity",
-    "section": "Woolhouse approximation for m-thly annuity",
+    "label": "aproximação de Woolhouse para renda m-ésima",
+    "section": "Aproximação de Woolhouse para anuidade m-ésima",
     "subgoals": [
-      "Apply Woolhouse's two-term correction to an annual annuity-due",
-      "Compute the $\\mu_x+\\delta$ curvature term separately",
-      "State when Woolhouse is preferable to exact UDD conversion"
+      "Aplicar a correção de dois termos de Woolhouse a uma renda anual antecipada",
+      "Calcular separadamente o termo de curvatura $\\mu_x+\\delta$",
+      "Indicar quando Woolhouse é preferível à conversão exata sob UDD"
     ]
   }
 ]

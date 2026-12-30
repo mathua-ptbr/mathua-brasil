@@ -1,15 +1,15 @@
-# The Beta Function
+# A Função Beta
 
-**Beta function:** the two-argument integral whose value at positive integers is a ratio of factorials, closely related to the gamma function and to binomial coefficients.
+**Função beta:** a integral de dois argumentos cujo valor em inteiros positivos é uma razão de fatoriais, intimamente relacionada à função gama e aos coeficientes binomiais.
 
-## The definition and the factorial form
+## A definição e a forma fatorial
 
-The beta function is defined by an integral over the unit interval of the argument powers, and for positive integer arguments it equals the product of the factorials of one less than each argument, divided by the factorial of the sum of the arguments minus one. Reading it as a ratio of factorials makes it computable by hand for small integers and explains its symmetry: it does not change when the two arguments are swapped, because the definition and the factorial form are symmetric. It is the continuous analogue of the reciprocal of a binomial coefficient.
+A função beta é definida por uma integral sobre o intervalo unitário das potências dos argumentos e, para argumentos inteiros positivos, é igual ao produto dos fatoriais de um menos cada argumento, dividido pelo fatorial da soma dos argumentos menos um. Lê-la como uma razão de fatoriais torna-a calculável à mão para inteiros pequenos e explica sua simetria: ela não muda quando os dois argumentos são trocados, porque a definição e a forma fatorial são simétricas. É o análogo contínuo do inverso de um coeficiente binomial.
 
-## The gamma relation
+## A relação com a gama
 
-The beta function equals the product of the gamma functions of the two arguments divided by the gamma function of their sum. This identity converts every factorial ratio into a gamma ratio and extends the function to non-integer arguments. It is proved by changing variables in the product of two gamma integrals and identifying a beta integral in the result. The relation is the reason the beta function appears wherever beta-like integrals or binomial-looking coefficients arise.
+A função beta é igual ao produto das funções gama dos dois argumentos dividido pela função gama de sua soma. Essa identidade converte toda razão de fatoriais em uma razão de gamas e estende a função a argumentos não inteiros. Ela é provada por mudança de variáveis no produto de duas integrais gama e identificação de uma integral beta no resultado. A relação é a razão pela qual a função beta aparece sempre que surgem integrais do tipo beta ou coeficientes com aparência binomial.
 
-## Where it is used
+## Onde ela é usada
 
-The beta function evaluates integrals of powers of the variable and of one minus the variable, which appear in probability, in the arcsine and beta distributions, and in the normalisation of the Student distribution. It also gives the value of the integral of a power of the sine or cosine over a half period, which is the standard reduction formula for those powers. Recognising a beta integral is usually faster than integrating by parts repeatedly.
+A função beta calcula integrais de potências da variável e de um menos a variável, que aparecem em probabilidade, nas distribuições arco-seno e beta, e na normalização da distribuição t de Student. Ela também fornece o valor da integral de uma potência do seno ou do cosseno ao longo de meio período, que é a fórmula de redução padrão para essas potências. Reconhecer uma integral beta costuma ser mais rápido do que integrar por partes repetidamente.

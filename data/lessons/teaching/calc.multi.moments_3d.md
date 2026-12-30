@@ -1,19 +1,19 @@
-# Moments and Centers of Mass in Three Dimensions
+# Momentos e Centros de Massa em Três Dimensões
 
-## Density and Mass
+## Densidade e Massa
 
-A solid with density \(\rho(x,y,z)\) has mass equal to the triple integral of density over its volume. When the density is constant, the mass is density times volume. A box with side lengths \(a\), \(b\) and \(c\) therefore has mass \(\rho abc\), which is the simplest case and a useful check on a more complicated integral.
+Um sólido com densidade \(\rho(x,y,z)\) tem massa igual à integral tripla da densidade sobre seu volume. Quando a densidade é constante, a massa é a densidade vezes o volume. Uma caixa com comprimentos de aresta \(a\), \(b\) e \(c\) tem, portanto, massa \(\rho abc\), que é o caso mais simples e uma verificação útil para uma integral mais complicada.
 
-Density can vary from point to point, so the mass is not always the product of a single density and a volume. The integral adds the contributions of small pieces, each with mass approximately density times volume. This is the same limiting process that defines the triple integral itself.
+A densidade pode variar de ponto a ponto, então a massa nem sempre é o produto de uma única densidade por um volume. A integral soma as contribuições de pequenos pedaços, cada um com massa aproximadamente igual à densidade vezes o volume. Esse é o mesmo processo de limite que define a própria integral tripla.
 
-## First Moments
+## Primeiros Momentos
 
-The first moments measure where the mass is located. The moment with respect to the \(xy\)-plane is the integral of \(z\rho\), and the centre of mass has \(z\)-coordinate equal to that moment divided by the total mass. The other two coordinates are defined analogously with \(x\) and \(y\).
+Os primeiros momentos medem onde a massa está localizada. O momento em relação ao plano \(xy\) é a integral de \(z\rho\), e o centro de massa tem coordenada \(z\) igual a esse momento dividido pela massa total. As outras duas coordenadas são definidas de forma análoga com \(x\) e \(y\).
 
-For a box with constant density, the centre of mass is the geometric centre. The \(z\)-coordinate is half the height, so the first moment is the mass times half the height. This agrees with the integral and gives a quick way to check a computation before moving to a more general solid.
+Para uma caixa com densidade constante, o centro de massa é o centro geométrico. A coordenada \(z\) é metade da altura, então o primeiro momento é a massa vezes metade da altura. Isso concorda com a integral e fornece uma maneira rápida de verificar um cálculo antes de passar para um sólido mais geral.
 
-## Moments of Inertia
+## Momentos de Inércia
 
-The moment of inertia about an axis measures resistance to rotation. About the \(z\)-axis it is the integral of \((x^2+y^2)\rho\), because each piece contributes in proportion to its squared distance from the axis. For a constant-density box, the result is \(\rho abc(a^2+b^2)/12\).
+O momento de inércia em relação a um eixo mede a resistência à rotação. Em relação ao eixo \(z\), ele é a integral de \((x^2+y^2)\rho\), porque cada pedaço contribui em proporção ao quadrado de sua distância ao eixo. Para uma caixa de densidade constante, o resultado é \(\rho abc(a^2+b^2)/12\).
 
-The factor twelve comes from averaging the squared distance over the box. The moment of inertia grows with the square of the side lengths, so doubling every dimension multiplies the moment by four when the density is fixed. These scaling checks catch many algebra errors in the final answer.
+O fator doze vem da média do quadrado da distância sobre a caixa. O momento de inércia cresce com o quadrado dos comprimentos das arestas, então dobrar todas as dimensões multiplica o momento por quatro quando a densidade é fixa. Essas verificações de escala detectam muitos erros de álgebra na resposta final.

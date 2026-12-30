@@ -1,29 +1,29 @@
 [
   {
-    "label": "Jacobian matrix, minors and singular locus definition",
-    "section": "Definitions and hypotheses",
+    "label": "Matriz jacobiana, menores e definição de lugar singular",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Write the Jacobian matrix and its codimension-sized minors",
-      "Define the singular locus as V of ideal plus Jacobian minors",
-      "Reduce the hypersurface criterion to vanishing gradient"
+      "Escrever a matriz jacobiana e seus menores de tamanho igual à codimensão",
+      "Definir o lugar singular como V do ideal somado aos menores jacobianos",
+      "Reduzir o critério de hipersuperfície ao anulamento do gradiente"
     ]
   },
   {
-    "label": "Closed proper singular locus and component decomposition",
-    "section": "Theorem and proof",
+    "label": "Lugar singular fechado próprio e decomposição em componentes",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove the singular locus is minimized by the Jacobian ideal",
-      "Explain why the smooth locus is nonempty and dense",
-      "Account for intersections of irreducible components in the singular locus"
+      "Provar que o lugar singular é minimizado pelo ideal jacobiano",
+      "Explicar por que o lugar liso é não vazio e denso",
+      "Considerar as interseções das componentes irredutíveis no lugar singular"
     ]
   },
   {
-    "label": "Cusp isolated singularity and ruled surface singular line",
-    "section": "Worked example and failure modes",
+    "label": "Singularidade isolada da cúspide e reta singular de superfície regrada",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the singular locus of the cusp as the origin",
-      "Intersect Jacobian ideal with the curve equation to remove thickening",
-      "Find the singular line of x^2 minus y^2 z in A^3"
+      "Calcular o lugar singular da cúspide como a origem",
+      "Interseccionar o ideal jacobiano com a equação da curva para remover o espessamento",
+      "Encontrar a reta singular de x^2 menos y^2 z em A^3"
     ]
   }
 ]

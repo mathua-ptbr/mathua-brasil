@@ -1,17 +1,17 @@
-# The Cauchy-Schwarz inequality
+# A desigualdade de Cauchy-Schwarz
 
-Cauchy-Schwarz bounds an inner product by the product of two norms. It is the inequality behind the triangle inequality and the notion of angle in a general inner product space.
+A desigualdade de Cauchy-Schwarz limita um produto interno pelo produto de duas normas. É a desigualdade por trás da desigualdade triangular e da noção de ângulo em um espaço com produto interno geral.
 
-## The inner product
+## O produto interno
 
-An inner product is linear in each argument, symmetric and positive definite. In \(\mathbb{R}^3\) take \(x = (1,2,2)\) and \(y = (2,0,1)\). Their inner product is 4, and the norms are 3 and \(\sqrt{5} \approx 2.236\).
+Um produto interno é linear em cada argumento, simétrico e positivo definido. Em \(\mathbb{R}^3\), tome \(x = (1,2,2)\) e \(y = (2,0,1)\). O produto interno entre eles é 4, e as normas são 3 e \(\sqrt{5} \approx 2,236\).
 
-## The inequality
+## A desigualdade
 
-The inequality states \(|\langle x,y\rangle| \le \|x\|\,\|y\|\). Here \(4 \le 3\sqrt{5} \approx 6.708\), so the bound holds with room to spare. The proof expands \(\|x - ty\|^2\) as a quadratic in \(t\) and uses its nonnegative discriminant.
+A desigualdade afirma que \(|\langle x,y\rangle| \le \|x\|\,\|y\|\). Aqui \(4 \le 3\sqrt{5} \approx 6,708\), então o limite vale com folga. A demonstração expande \(\|x - ty\|^2\) como um polinômio do segundo grau em \(t\) e usa seu discriminante não negativo.
 
-## Equality and angle
+## Igualdade e ângulo
 
-Equality holds exactly when the vectors are dependent. The cosine of the angle is \(\langle x,y\rangle/(\|x\|\|y\|) \approx 0.596\), so the angle is about 53.4 degrees. For \(y = 2x\) the cosine is 1 and the inequality is an equality.
+A igualdade vale exatamente quando os vetores são dependentes. O cosseno do ângulo é \(\langle x,y\rangle/(\|x\|\|y\|) \approx 0,596\), então o ângulo é de aproximadamente 53,4 graus. Para \(y = 2x\), o cosseno é 1 e a desigualdade é uma igualdade.
 
-Cauchy-Schwarz converts a product of norms into a bound on the inner product, and that bound is what makes angle and distance agree in every dimension.
+A desigualdade de Cauchy-Schwarz converte um produto de normas em um limite para o produto interno, e esse limite é o que faz o ângulo e a distância concordarem em qualquer dimensão.

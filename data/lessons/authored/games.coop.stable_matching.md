@@ -1,43 +1,43 @@
-# Two-sided matching and Gale-Shapley deferred acceptance
+# Emparelhamento bilateral e aceitação diferida de Gale-Shapley
 
-Two-sided matching models allocate partners such as students to schools or men to women based on preferences on both sides. A matching is stable if no unmatched pair prefers each other to their assigned partners. The Gale-Shapley deferred acceptance algorithm always produces a stable matching for strict preferences and is strategy-proof for the proposing side.
+Modelos de emparelhamento bilateral alocam parceiros, como estudantes a escolas ou homens a mulheres, com base em preferências de ambos os lados. Um emparelhamento é estável se nenhum par não emparelhado prefere um ao outro em vez dos parceiros que lhe foram atribuídos. O algoritmo de aceitação diferida de Gale-Shapley sempre produz um emparelhamento estável para preferências estritas e é à prova de estratégia para o lado que propõe.
 
-## Counting matchings in one-to-one markets
+## Contagem de emparelhamentos em mercados um a um
 
-In a one-to-one market with $n$ men and $m$ women and $m\ge n$, a matching that pairs every man with a distinct woman is an injection from the set of men to the set of women. The number of such matchings is the falling factorial
+Em um mercado um a um com $n$ homens e $m$ mulheres e $m\ge n$, um emparelhamento que associa cada homem a uma mulher distinta é uma injeção do conjunto dos homens no conjunto das mulheres. O número de tais emparelhamentos é o fatorial decrescente
 $$P(m,n)=m(m-1)\cdots(m-n+1)=\frac{m!}{(m-n)!}.$$
-For example with $n=3$ men and $m=5$ women, the first man has 5 choices, the second has 4 and the third has 3, giving $5\cdot4\cdot3=60$ matchings. If $m=n$, the count reduces to $n!$ perfect matchings.
+Por exemplo, com $n=3$ homens e $m=5$ mulheres, o primeiro homem tem 5 escolhas, o segundo tem 4 e o terceiro tem 3, o que dá $5\cdot4\cdot3=60$ emparelhamentos. Se $m=n$, a contagem se reduz a $n!$ emparelhamentos perfeitos.
 
-## Blocking pairs and stability
+## Pares bloqueadores e estabilidade
 
-Given a matching that pairs all $n$ men with $n$ women, there are $n^2$ ordered man-woman pairs in total. Exactly $n$ of these pairs are matched couples, so $n^2-n=n(n-1)$ pairs are unmatched and therefore possible candidates for blocking. A pair $(m,w)$ blocks the matching if both prefer each other to their current partners. Stable matchings are those with no blocking pair. For example with $n=4$, there are $16-4=12$ unmatched man-woman pairs that must fail to block for the matching to be stable.
+Dado um emparelhamento que associa todos os $n$ homens a $n$ mulheres, há $n^2$ pares ordenados homem-mulher no total. Exatamente $n$ desses pares são casais emparelhados, então $n^2-n=n(n-1)$ pares não estão emparelhados e são, portanto, candidatos possíveis a bloquear. Um par $(m,w)$ bloqueia o emparelhamento se ambos preferem um ao outro em vez de seus parceiros atuais. Emparelhamentos estáveis são aqueles sem par bloqueador. Por exemplo, com $n=4$, há $16-4=12$ pares homem-mulher não emparelhados que devem falhar em bloquear para que o emparelhamento seja estável.
 
-## Deferred acceptance proposal bounds
+## Limites de propostas na aceitação diferida
 
-In Gale-Shapley deferred acceptance each man proposes to women in order of preference. Once a man is rejected he never proposes to the same woman again, so each man can make at most $n$ proposals in an $n\times n$ market. Across all $n$ men the total number of proposals is therefore at most
+Na aceitação diferida de Gale-Shapley, cada homem propõe às mulheres em ordem de preferência. Uma vez que um homem é rejeitado, ele nunca propõe à mesma mulher novamente, então cada homem pode fazer no máximo $n$ propostas em um mercado $n\times n$. Em todos os $n$ homens, o número total de propostas é, portanto, no máximo
 $$n\cdot n=n^2.$$
-For example with $n=5$ there can be at most 25 proposals across the whole market. This finite-proposal property guarantees termination because each round either matches a new pair permanently or eliminates a previously unmatched proposal.
+Por exemplo, com $n=5$ pode haver no máximo 25 propostas em todo o mercado. Essa propriedade de propostas finitas garante a terminação, pois cada rodada ou emparelha permanentemente um novo par ou elimina uma proposta anteriormente não emparelhada.
 
-## Definition
+## Definição
 
-A one-to-one two-sided matching market consists of two finite sets $M$ and $W$ with strict preference orders on the opposite side for each participant. A matching is an injection $\mu\colon M\to W\cup\{\varnothing\}$ such that each woman is matched to at most one man. A pair $(m,w)$ blocks $\mu$ if $w$ is acceptable to $m$, $m$ is acceptable to $w$ and each prefers the other to its current assignment. A matching is stable if it is individually rational and no blocking pair exists. A matching is perfect if $|M|=|W|$ and every participant is matched.
+Um mercado de emparelhamento bilateral um a um consiste em dois conjuntos finitos $M$ e $W$ com ordens de preferência estritas sobre o lado oposto para cada participante. Um emparelhamento é uma injeção $\mu\colon M\to W\cup\{\varnothing\}$ tal que cada mulher é emparelhada a no máximo um homem. Um par $(m,w)$ bloqueia $\mu$ se $w$ é aceitável para $m$, $m$ é aceitável para $w$ e cada um prefere o outro à sua atribuição atual. Um emparelhamento é estável se for individualmente racional e não existir par bloqueador. Um emparelhamento é perfeito se $|M|=|W|$ e todo participante estiver emparelhado.
 
-## Derivation
+## Dedução
 
-Counting injections: choose a distinct partner for man 1 in $m$ ways, for man 2 in $m-1$ ways, and so on until man $n$ has $m-n+1$ remaining choices. The product is $m!/(m-n)!$. For the unmatched pair count in a perfect matching, the total $n^2$ man-woman pairs split into $n$ matched pairs and $n^2-n$ unmatched pairs; an unmatched pair is the only kind that can block because matched pairs are already together. For deferred acceptance, at each proposal step a man proposes to a woman he has not approached before; if rejected he removes her from his list. Since there are at most $n^2$ distinct proposals and each step either terminates or removes a pair, the algorithm terminates in finite time and produces a stable matching because any blocking pair would have proposed before final assignment.
+Contagem de injeções: escolha um parceiro distinto para o homem 1 de $m$ maneiras, para o homem 2 de $m-1$ maneiras, e assim por diante até que o homem $n$ tenha $m-n+1$ escolhas restantes. O produto é $m!/(m-n)!$. Para a contagem de pares não emparelhados em um emparelhamento perfeito, o total de $n^2$ pares homem-mulher se divide em $n$ pares emparelhados e $n^2-n$ pares não emparelhados; um par não emparelhado é o único tipo que pode bloquear, pois os pares emparelhados já estão juntos. Para a aceitação diferida, em cada etapa de proposta um homem propõe a uma mulher a quem ainda não se dirigiu; se for rejeitado, ele a remove de sua lista. Como há no máximo $n^2$ propostas distintas e cada etapa ou termina ou remove um par, o algoritmo termina em tempo finito e produz um emparelhamento estável, pois qualquer par bloqueador teria proposto antes da atribuição final.
 
-## Worked example
+## Exemplo resolvido
 
-Two men $m_1,m_2$ and two women $w_1,w_2$ have preferences $m_1:w_1\succ w_2$, $m_2:w_2\succ w_1$, $w_1:m_1\succ m_2$ and $w_2:m_2\succ m_1$. In deferred acceptance $m_1$ proposes to $w_1$ and $m_2$ proposes to $w_2$; both women hold the proposals. No man is free, so the algorithm terminates with matching $(m_1,w_1)$ and $(m_2,w_2)$. This matching is stable: the only unmatched pairs are $(m_1,w_2)$ and $(m_2,w_1)$, and each man prefers his current partner, so neither pair blocks. The market has $2!=2$ possible perfect matchings and $2^2-2=2$ unmatched pairs.
+Dois homens $m_1,m_2$ e duas mulheres $w_1,w_2$ têm preferências $m_1:w_1\succ w_2$, $m_2:w_2\succ w_1$, $w_1:m_1\succ m_2$ e $w_2:m_2\succ m_1$. Na aceitação diferida, $m_1$ propõe a $w_1$ e $m_2$ propõe a $w_2$; ambas as mulheres mantêm as propostas. Nenhum homem está livre, então o algoritmo termina com o emparelhamento $(m_1,w_1)$ e $(m_2,w_2)$. Esse emparelhamento é estável: os únicos pares não emparelhados são $(m_1,w_2)$ e $(m_2,w_1)$, e cada homem prefere sua parceira atual, então nenhum par bloqueia. O mercado tem $2!=2$ emparelhamentos perfeitos possíveis e $2^2-2=2$ pares não emparelhados.
 
-## Counterexample
+## Contraexemplo
 
-Instability can occur when preferences conflict with the realized matching. In the two-by-two example with preferences $m_1:w_1\succ w_2$, $m_2:w_2\succ w_1$, $w_1:m_1\succ m_2$ and $w_2:m_2\succ m_1$, the matching $(m_1,w_2)$ and $(m_2,w_1)$ has blocking pair $(m_1,w_1)$ because both prefer each other to their assigned partners. Therefore that crossed matching is not stable even though it is a valid perfect matching. Deferred acceptance starting from the men's side would propose to top choices and produce the stable aligned matching instead.
+A instabilidade pode ocorrer quando as preferências entram em conflito com o emparelhamento realizado. No exemplo dois a dois com preferências $m_1:w_1\succ w_2$, $m_2:w_2\succ w_1$, $w_1:m_1\succ m_2$ e $w_2:m_2\succ m_1$, o emparelhamento $(m_1,w_2)$ e $(m_2,w_1)$ tem par bloqueador $(m_1,w_1)$, pois ambos preferem um ao outro em vez dos parceiros que lhes foram atribuídos. Portanto, esse emparelhamento cruzado não é estável, embora seja um emparelhamento perfeito válido. A aceitação diferida começando pelo lado dos homens proporia às primeiras escolhas e produziria o emparelhamento alinhado estável.
 
-### Common mistake
+### Erro comum
 
-Students sometimes test stability by checking only whether a matched participant wants to leave without checking that the desired partner also prefers them. A blocking pair requires both sides to prefer each other to their current partners.
+Os estudantes às vezes testam a estabilidade verificando apenas se um participante emparelhado quer sair, sem verificar se o parceiro desejado também o prefere. Um par bloqueador exige que ambos os lados prefiram um ao outro em vez de seus parceiros atuais.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Imputations and the core of a coalitional game and Stable matching. It provides the foundation for House allocation and top trading cycles.
+Esta aula se baseia em Imputações e o núcleo de um jogo coalicional e em Emparelhamento estável. Ela fornece a base para Alocação de moradias e ciclos de troca de topo.

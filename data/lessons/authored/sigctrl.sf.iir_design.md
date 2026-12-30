@@ -1,39 +1,39 @@
-# IIR filters: Butterworth, Chebyshev and bilinear transform
+# Filtros IIR: Butterworth, Chebyshev e transformada bilinear
 
-Infinite impulse response filters use feedback to obtain sharp cutoff with low order compared with FIR designs. Classical analog prototypes such as Butterworth and Chebyshev provide standard magnitude shapes, and the bilinear transform maps them to stable discrete-time filters. Frequency prewarping must compensate for the nonlinear mapping of the frequency axis.
+Filtros de resposta ao impulso infinita usam realimentação para obter corte abrupto com ordem baixa em comparação com projetos FIR. Protótipos analógicos clássicos como Butterworth e Chebyshev fornecem formas de magnitude padrão, e a transformada bilinear os mapeia para filtros de tempo discreto estáveis. O pré-distorção de frequência (prewarping) deve compensar o mapeamento não linear do eixo de frequência.
 
-## Definition
+## Definição
 
-An IIR filter has rational transfer function with nonzero denominator, recursively using past outputs. The Butterworth low-pass magnitude squared is $|H(j\omega)|^2=1/(1+(\omega/\omega_c)^{2N})$ for order $N$. The Chebyshev type-I passband is $|H(j\omega)|^2=1/(1+\varepsilon^2T_N^2(\omega/\omega_c))$, where $T_N$ is the Chebyshev polynomial and the ripple $R$ in decibels satisfies $\varepsilon=\sqrt{10^{R/10}-1}$. The bilinear transform substitutes $s=\frac{2}{T}\frac{z-1}{z+1}$ with $T=1/f_s$, mapping the unit circle to the imaginary axis and the left half-plane into the unit disk. To place a digital cutoff $f_d$ at $f_d$ after bilinear mapping, prewarp the analog frequency to $f_a=\frac{f_s}{\pi}\tan(\frac{\pi f_d}{f_s})$.
+Um filtro IIR tem função de transferência racional com denominador não nulo, utilizando recursivamente saídas passadas. A magnitude ao quadrado do passa-baixa de Butterworth é $|H(j\omega)|^2=1/(1+(\omega/\omega_c)^{2N})$ para ordem $N$. A banda de passagem do Chebyshev tipo I é $|H(j\omega)|^2=1/(1+\varepsilon^2T_N^2(\omega/\omega_c))$, onde $T_N$ é o polinômio de Chebyshev e a ondulação $R$ em decibéis satisfaz $\varepsilon=\sqrt{10^{R/10}-1}$. A transformada bilinear substitui $s=\frac{2}{T}\frac{z-1}{z+1}$ com $T=1/f_s$, mapeando o círculo unitário para o eixo imaginário e o semiplano esquerdo para o disco unitário. Para posicionar uma frequência de corte digital $f_d$ em $f_d$ após o mapeamento bilinear, pré-distorça a frequência analógica para $f_a=\frac{f_s}{\pi}\tan(\frac{\pi f_d}{f_s})$.
 
-## Butterworth attenuation and order
+## Atenuação e ordem de Butterworth
 
-At a frequency $\omega=r\omega_c$ the Butterworth magnitude is $1/\sqrt{1+r^{2N}}$, so attenuation in decibels is $10\log_{10}(1+r^{2N})$. Higher order increases the slope at the cutoff and makes the passband flatter at the cost of more poles and a sharper phase transition. At $r=1$ every order has attenuation $10\log_{10}2\approx3.01$ dB.
+Em uma frequência $\omega=r\omega_c$ a magnitude de Butterworth é $1/\sqrt{1+r^{2N}}$, então a atenuação em decibéis é $10\log_{10}(1+r^{2N})$. Ordem mais alta aumenta a inclinação na frequência de corte e torna a banda de passagem mais plana ao custo de mais polos e uma transição de fase mais abrupta. Em $r=1$ toda ordem tem atenuação $10\log_{10}2\approx3{,}01$ dB.
 
-## Chebyshev passband ripple parameter
+## Parâmetro de ondulação da banda de passagem de Chebyshev
 
-Chebyshev filters allow equiripple behavior in the passband in exchange for a steeper transition than Butterworth of the same order. The ripple parameter is determined solely by the allowed ripple $R$ in decibels: $\varepsilon=\sqrt{10^{R/10}-1}$. For $R=1$ dB this gives $\varepsilon\approx0.5088$, and for $R=3$ dB it gives $\varepsilon\approx0.9976\approx1.00$.
+Filtros de Chebyshev permitem comportamento de ondulação uniforme na banda de passagem em troca de uma transição mais íngreme do que Butterworth de mesma ordem. O parâmetro de ondulação é determinado unicamente pela ondulação permitida $R$ em decibéis: $\varepsilon=\sqrt{10^{R/10}-1}$. Para $R=1$ dB isso dá $\varepsilon\approx0{,}5088$, e para $R=3$ dB dá $\varepsilon\approx0{,}9976\approx1{,}00$.
 
-## Bilinear prewarping
+## Pré-distorção bilinear
 
-The bilinear transform compresses the entire analog frequency axis onto the finite digital interval $(-f_s/2,f_s/2)$. To achieve a specified digital cutoff $f_d$, an analog prototype cutoff must be placed at the prewarped value $f_a=(f_s/\pi)\tan(\pi f_d/f_s)$. For a quarter-sample-rate cutoff $f_d=f_s/4$, the tangent equals one and the prewarped analog frequency is $f_s/\pi\approx0.3183f_s$, substantially higher than the un-warped value $f_s/4$.
+A transformada bilinear comprime todo o eixo de frequência analógico no intervalo digital finito $(-f_s/2,f_s/2)$. Para atingir uma frequência de corte digital especificada $f_d$, uma frequência de corte do protótipo analógico deve ser posicionada no valor pré-distorcido $f_a=(f_s/\pi)\tan(\pi f_d/f_s)$. Para uma frequência de corte de um quarto da taxa de amostragem $f_d=f_s/4$, a tangente é igual a um e a frequência analógica pré-distorcida é $f_s/\pi\approx0{,}3183f_s$, substancialmente maior que o valor não distorcido $f_s/4$.
 
-## Derivation
+## Dedução
 
-Butterworth poles are obtained by choosing $|H(j\omega)|^2$ with maximally flat derivatives at the origin and placing $2N$ poles on a circle of radius $\omega_c$ in the left half-plane. Substituting into the squared magnitude gives the attenuation formula. Chebyshev polynomials satisfy $T_N(\cos\theta)=\cos(N\theta)$, so in the passband $|H|$ oscillates between 1 and $1/\sqrt{1+\varepsilon^2}$; setting the peak-to-valley ratio to the specified ripple yields $\varepsilon^2=10^{R/10}-1$. The bilinear substitution maps $z=e^{j2\pi f_d/f_s}$ to $s=j\frac{2}{T}\tan(\pi f_d/f_s)$, and dividing by $2\pi$ converts angular to cyclic frequency, producing $f_a=(f_s/\pi)\tan(\pi f_d/f_s)$.
+Os polos de Butterworth são obtidos escolhendo $|H(j\omega)|^2$ com derivadas maximamente planas na origem e posicionando $2N$ polos sobre um círculo de raio $\omega_c$ no semiplano esquerdo. Substituindo na magnitude ao quadrado obtém-se a fórmula de atenuação. Os polinômios de Chebyshev satisfazem $T_N(\cos\theta)=\cos(N\theta)$, então na banda de passagem $|H|$ oscila entre 1 e $1/\sqrt{1+\varepsilon^2}$; igualando a razão pico-vale à ondulação especificada obtém-se $\varepsilon^2=10^{R/10}-1$. A substituição bilinear mapeia $z=e^{j2\pi f_d/f_s}$ para $s=j\frac{2}{T}\tan(\pi f_d/f_s)$, e dividindo por $2\pi$ converte frequência angular em cíclica, produzindo $f_a=(f_s/\pi)\tan(\pi f_d/f_s)$.
 
-## Worked example
+## Exemplo resolvido
 
-A second-order Butterworth filter at $\omega=2\omega_c$ has attenuation $10\log_{10}(1+2^{4})=10\log_{10}17\approx12.30$ dB. A Chebyshev type-I filter with $R=1$ dB ripple has $\varepsilon=\sqrt{10^{0.1}-1}=\sqrt{0.2589}\approx0.51$. A digital cutoff at one quarter of $f_s=1000$ Hz is prewarped to $f_a=(1000/\pi)\tan(\pi/4)=1000/\pi\approx318.31$ Hz.
+Um filtro de Butterworth de segunda ordem em $\omega=2\omega_c$ tem atenuação $10\log_{10}(1+2^{4})=10\log_{10}17\approx12{,}30$ dB. Um filtro de Chebyshev tipo I com ondulação $R=1$ dB tem $\varepsilon=\sqrt{10^{0{,}1}-1}=\sqrt{0{,}2589}\approx0{,}51$. Uma frequência de corte digital em um quarto de $f_s=1000$ Hz é pré-distorcida para $f_a=(1000/\pi)\tan(\pi/4)=1000/\pi\approx318{,}31$ Hz.
 
-## Counterexample
+## Contraexemplo
 
-If a designer takes the desired digital cutoff 250 Hz at $f_s=1000$ Hz and sets the analog prototype cutoff directly to 250 Hz without prewarping, the bilinear map places the final digital cutoff where $\tan(\pi f_d/f_s)=\pi/4$, which gives $f_d/f_s=\arctan(\pi/4)/\pi\approx0.2119$ and $f_d\approx211.9$ Hz rather than 250 Hz. The omission shifts the cutoff down by about thirty-eight hertz, showing why prewarping is necessary whenever cutoff accuracy matters.
+Se um projetista toma a frequência de corte digital desejada de 250 Hz em $f_s=1000$ Hz e define a frequência de corte do protótipo analógico diretamente em 250 Hz sem pré-distorção, o mapeamento bilinear posiciona a frequência de corte digital final onde $\tan(\pi f_d/f_s)=\pi/4$, o que dá $f_d/f_s=\arctan(\pi/4)/\pi\approx0{,}2119$ e $f_d\approx211{,}9$ Hz em vez de 250 Hz. A omissão desloca a frequência de corte para baixo em cerca de trinta e oito hertz, mostrando por que a pré-distorção é necessária sempre que a precisão da frequência de corte importa.
 
-### Common mistake
+### Erro comum
 
-Frequent errors include using $10^{R/20}$ instead of $10^{R/10}$ in the ripple parameter, forgetting that $R$ in decibels is a power ratio for magnitude squared and applying the bilinear transform without prewarping. Another mistake is to assume a higher-order filter is always better: high order increases phase lag, numerical sensitivity and the risk of coefficient quantization errors.
+Erros frequentes incluem usar $10^{R/20}$ em vez de $10^{R/10}$ no parâmetro de ondulação, esquecer que $R$ em decibéis é uma razão de potência para magnitude ao quadrado e aplicar a transformada bilinear sem pré-distorção. Outro erro é supor que um filtro de ordem mais alta é sempre melhor: ordem alta aumenta a defasagem, a sensibilidade numérica e o risco de erros de quantização dos coeficientes.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Poles, zeros and geometric frequency response, Bilateral Laplace transform and regions of convergence and Z-transform and discrete regions of convergence. It prepares Linear-phase FIR digital filters and Kalman-Bucy filtering, LQG and H-infinity robustness.
+Esta aula se baseia em Polos, zeros e resposta em frequência geométrica, Transformada de Laplace bilateral e regiões de convergência e Transformada Z e regiões de convergência discretas. Ela prepara para Filtros digitais FIR de fase linear e Filtragem de Kalman-Bucy, LQG e robustez H-infinito.

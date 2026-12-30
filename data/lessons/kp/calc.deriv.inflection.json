@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inflection and concavity change",
-    "section": "Identifying inflection points",
+    "label": "Inflexão e mudança de concavidade",
+    "section": "Identificando pontos de inflexão",
     "subgoals": [
-      "Solve f''(x) = 0 for candidates",
-      "Require a concavity sign change",
-      "Check x^3 inflects at x = 0"
+      "Resolver f''(x) = 0 para candidatos",
+      "Exigir mudança de sinal da concavidade",
+      "Verificar que x^3 inflete em x = 0"
     ]
   },
   {
-    "label": "Concavity analysis",
-    "section": "Upward and downward concavity",
+    "label": "Análise de concavidade",
+    "section": "Concavidade para cima e para baixo",
     "subgoals": [
-      "Test f'' on each side of candidates",
-      "Reject zeros with no sign change",
-      "Check x^4 has none at x = 0"
+      "Testar f'' em cada lado dos candidatos",
+      "Rejeitar zeros sem mudança de sinal",
+      "Verificar que x^4 não tem nenhum em x = 0"
     ]
   },
   {
-    "label": "Worked inflection examples",
-    "section": "Example 2",
+    "label": "Exemplos resolvidos de inflexão",
+    "section": "Exemplo 2",
     "subgoals": [
-      "Solve f'' = 0 for x^4-6x^2 to get x = 0, +-1",
-      "Test f'' sign on each side",
-      "Confirm inflections at x = +-1 only"
+      "Resolver f'' = 0 para x^4-6x^2 e obter x = 0, +-1",
+      "Testar o sinal de f'' em cada lado",
+      "Confirmar inflexões apenas em x = +-1"
     ]
   }
 ]

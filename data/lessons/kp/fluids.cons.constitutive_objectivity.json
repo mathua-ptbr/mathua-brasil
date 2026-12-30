@@ -1,29 +1,29 @@
 [
   {
-    "label": "Newtonian stress from the rate-of-strain tensor",
-    "section": "Newtonian stress from the rate-of-strain tensor",
+    "label": "Tensão newtoniana a partir do tensor taxa de deformação",
+    "section": "Tensão newtoniana a partir do tensor taxa de deformação",
     "subgoals": [
-      "Compute Newtonian shear stress from viscosity and velocity gradients",
-      "Explain why only the symmetric rate-of-strain part enters stress",
-      "Check that rigid-body rotation adds no Newtonian stress"
+      "Calcular a tensão de cisalhamento newtoniana a partir da viscosidade e dos gradientes de velocidade",
+      "Explicar por que apenas a parte simétrica da taxa de deformação entra na tensão",
+      "Verificar que a rotação de corpo rígido não adiciona tensão newtoniana"
     ]
   },
   {
-    "label": "Isotropic invariants and frame indifference",
-    "section": "Isotropic invariants and frame indifference",
+    "label": "Invariantes isotrópicos e indiferença ao referencial",
+    "section": "Invariantes isotrópicos e indiferença ao referencial",
     "subgoals": [
-      "Compute the Frobenius norm invariant of a symmetric rate-of-strain tensor",
-      "Show that scalar invariants of D are unchanged by rotation",
-      "Express isotropic constitutive response in terms of tensor invariants"
+      "Calcular o invariante da norma de Frobenius de um tensor simétrico taxa de deformação",
+      "Mostrar que os invariantes escalares de D não mudam por rotação",
+      "Expressar a resposta constitutiva isotrópica em termos dos invariantes do tensor"
     ]
   },
   {
-    "label": "Objective derivatives and normal stress",
-    "section": "Objective derivatives and normal stress",
+    "label": "Derivadas objetivas e tensão normal",
+    "section": "Derivadas objetivas e tensão normal",
     "subgoals": [
-      "Explain why objective time derivatives include velocity-gradient spin terms",
-      "Compute first normal stress difference for an Oldroyd-B fluid",
-      "Compare Newtonian and viscoelastic normal stress in steady shear"
+      "Explicar por que as derivadas temporais objetivas incluem termos de spin do gradiente de velocidade",
+      "Calcular a primeira diferença de tensão normal para um fluido de Oldroyd-B",
+      "Comparar a tensão normal newtoniana e viscoelástica em cisalhamento estacionário"
     ]
   }
 ]

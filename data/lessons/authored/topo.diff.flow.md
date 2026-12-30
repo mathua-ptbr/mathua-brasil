@@ -1,21 +1,21 @@
-# Flows of vector fields
+# Fluxos de campos vetoriais
 
-A vector field generates a flow, the one-parameter family of diffeomorphisms that moves each point along its integral curve. Linear fields make the flow explicit.
+Um campo vetorial gera um fluxo, a família a um parâmetro de difeomorfismos que move cada ponto ao longo de sua curva integral. Campos lineares tornam o fluxo explícito.
 
-## The linear flow
+## O fluxo linear
 
-For the field \(x' = kx\) on the line, the flow is \(x(t) = x_0 e^{kt}\). The multiplier after time \(t\) is \(e^{kt}\).
+Para o campo \(x' = kx\) na reta, o fluxo é \(x(t) = x_0 e^{kt}\). O multiplicador após o tempo \(t\) é \(e^{kt}\).
 
-## Fixed points
+## Pontos fixos
 
-A fixed point of the flow is a zero of the field. The field \(x' = x - x^2\) has fixed points at zero and one, so there are two.
+Um ponto fixo do fluxo é um zero do campo. O campo \(x' = x - x^2\) tem pontos fixos em zero e um, portanto há dois.
 
-## Divergence
+## Divergente
 
-The divergence of a field is the trace of its derivative. In two dimensions, \(\nabla \cdot F = \partial_x F_1 + \partial_y F_2\) measures the instantaneous expansion of area.
+O divergente de um campo é o traço de sua derivada. Em duas dimensões, \(\nabla \cdot F = \partial_x F_1 + \partial_y F_2\) mede a expansão instantânea de área.
 
-To check your understanding, exponentiate the rate, solve for the zeros and add the partial derivatives.
+Para verificar sua compreensão, exponencie a taxa, resolva para os zeros e some as derivadas parciais.
 
-A flow is the integral curve written as a family of maps.
+Um fluxo é a curva integral escrita como uma família de aplicações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

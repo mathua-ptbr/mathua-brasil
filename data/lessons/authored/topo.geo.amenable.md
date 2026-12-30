@@ -1,21 +1,21 @@
-# Amenable groups
+# Grupos amenáveis
 
-Amenability is the existence of translation-invariant finitely additive means on bounded functions. Abelian and finite groups are amenable, while a free group of rank two is not.
+A amenabilidade é a existência de médias finitamente aditivas invariantes por translação sobre funções limitadas. Grupos abelianos e finitos são amenáveis, enquanto um grupo livre de posto dois não é.
 
-## Abelian groups
+## Grupos abelianos
 
-Every abelian group is amenable. The group \(\mathbb{Z}^n\) is the standard example, and its Følner sets are large boxes.
+Todo grupo abeliano é amenável. O grupo \(\mathbb{Z}^n\) é o exemplo padrão, e seus conjuntos de Følner são caixas grandes.
 
-## Free groups
+## Grupos livres
 
-A free group of rank at least two is not amenable. The two-generator free group already contains a paradoxical decomposition.
+Um grupo livre de posto pelo menos dois não é amenável. O grupo livre de dois geradores já contém uma decomposição paradoxal.
 
-## Finite groups
+## Grupos finitos
 
-Every finite group is amenable. The uniform measure is already invariant, so the mean is immediate.
+Todo grupo finito é amenável. A medida uniforme já é invariante, então a média é imediata.
 
-To check your understanding, recognise amenability, recognise non-amenability and use the uniform measure.
+Para verificar sua compreensão, reconheça a amenabilidade, reconheça a não amenabilidade e use a medida uniforme.
 
-Amenability separates lattices from free groups.
+A amenabilidade separa reticulados de grupos livres.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

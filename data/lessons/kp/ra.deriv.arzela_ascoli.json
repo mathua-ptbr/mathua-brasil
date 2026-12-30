@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equicontinuity",
-    "section": "Equicontinuity",
+    "label": "Equicontinuidade",
+    "section": "Equicontinuidade",
     "subgoals": [
-      "Explain the main idea of equicontinuity.",
-      "Apply the result in equicontinuity to a concrete example.",
-      "Recognise a common mistake involving equicontinuity."
+      "Explicar a ideia principal da equicontinuidade.",
+      "Aplicar o resultado sobre equicontinuidade a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo equicontinuidade."
     ]
   },
   {
-    "label": "Uniform boundedness",
-    "section": "Uniform boundedness",
+    "label": "Limitação uniforme",
+    "section": "Limitação uniforme",
     "subgoals": [
-      "Explain the main idea of uniform boundedness.",
-      "Apply the result in uniform boundedness to a concrete example.",
-      "Recognise a common mistake involving uniform boundedness."
+      "Explicar a ideia principal da limitação uniforme.",
+      "Aplicar o resultado sobre limitação uniforme a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo limitação uniforme."
     ]
   },
   {
-    "label": "The compactness conclusion",
-    "section": "The compactness conclusion",
+    "label": "A conclusão de compacidade",
+    "section": "A conclusão de compacidade",
     "subgoals": [
-      "Explain the main idea of the compactness conclusion.",
-      "Apply the result in the compactness conclusion to a concrete example.",
-      "Recognise a common mistake involving the compactness conclusion."
+      "Explicar a ideia principal da conclusão de compacidade.",
+      "Aplicar o resultado sobre a conclusão de compacidade a um exemplo concreto.",
+      "Reconhecer um erro comum envolvendo a conclusão de compacidade."
     ]
   }
 ]

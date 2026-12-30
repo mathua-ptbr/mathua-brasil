@@ -1,32 +1,32 @@
-# Ringed spaces
+# Espaços anelados
 
-A ringed space is a topological space equipped with a sheaf of rings, and a morphism of ringed spaces combines a continuous map with a compatible pullback of ring sections. Local rings at stalks and local homomorphisms turn ringed spaces into models for algebraic and analytic geometry. Schemes are precisely the ringed spaces locally isomorphic to spectra of rings, so local rings and local morphisms are the bridge between sheaf theory and commutative algebra.
+Um espaço anelado é um espaço topológico equipado com um feixe de anéis, e um morfismo de espaços anelados combina uma aplicação contínua com um pullback compatível de seções de anéis. Anéis locais nos talos e homomorfismos locais tornam os espaços anelados modelos para a geometria algébrica e analítica. Esquemas são precisamente os espaços anelados localmente isomorfos a espectros de anéis, de modo que anéis locais e morfismos locais são a ponte entre a teoria dos feixes e a álgebra comutativa.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-A ringed space is a pair $(X,\mathcal{O}_X)$ where $X$ is a topological space and $\mathcal{O}_X$ is a sheaf of rings on $X$. For each open $U\subset X$ the ring $\mathcal{O}_X(U)$ is the ring of sections over $U$. A morphism of ringed spaces $(f,f^\#):(X,\mathcal{O}_X)\to(Y,\mathcal{O}_Y)$ consists of a continuous map $f:X\to Y$ and a morphism of sheaves of rings
+Um espaço anelado é um par $(X,\mathcal{O}_X)$ em que $X$ é um espaço topológico e $\mathcal{O}_X$ é um feixe de anéis sobre $X$. Para cada aberto $U\subset X$ o anel $\mathcal{O}_X(U)$ é o anel de seções sobre $U$. Um morfismo de espaços anelados $(f,f^\#):(X,\mathcal{O}_X)\to(Y,\mathcal{O}_Y)$ consiste em uma aplicação contínua $f:X\to Y$ e um morfismo de feixes de anéis
 $$f^\#:f^{-1}\mathcal{O}_Y\to\mathcal{O}_X,$$
-equivalently a morphism $\mathcal{O}_Y\to f_*\mathcal{O}_X$ on $Y$.
+equivalentemente um morfismo $\mathcal{O}_Y\to f_*\mathcal{O}_X$ sobre $Y$.
 
-**Definition.** The ringed space $(X,\mathcal{O}_X)$ is locally ringed if every stalk $\mathcal{O}_{X,x}$ is a local ring. A morphism of locally ringed spaces is a morphism of ringed spaces whose induced map on stalks $\mathcal{O}_{Y,f(x)}\to\mathcal{O}_{X,x}$ is a local homomorphism: the preimage of the maximal ideal of $\mathcal{O}_{X,x}$ is the maximal ideal of $\mathcal{O}_{Y,f(x)}$.
+**Definição.** O espaço anelado $(X,\mathcal{O}_X)$ é localmente anelado se todo talo $\mathcal{O}_{X,x}$ é um anel local. Um morfismo de espaços localmente anelados é um morfismo de espaços anelados cuja aplicação induzida nos talos $\mathcal{O}_{Y,f(x)}\to\mathcal{O}_{X,x}$ é um homomorfismo local: a pré-imagem do ideal maximal de $\mathcal{O}_{X,x}$ é o ideal maximal de $\mathcal{O}_{Y,f(x)}$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** The category of locally ringed spaces is complete and the spectrum functor $R\mapsto\operatorname{Spec}R$ with its structure sheaf defines an equivalence between the opposite of the category of commutative rings and the category of affine schemes, which is a full subcategory of locally ringed spaces. In particular:
-1. For every commutative ring $R$, $\Gamma(\operatorname{Spec}R,\mathcal{O}_{\operatorname{Spec}R})\cong R$.
-2. A morphism of affine schemes $\operatorname{Spec}S\to\operatorname{Spec}R$ corresponds bijectively to a ring homomorphism $R\to S$.
-3. A ringed space is an affine scheme precisely when it is isomorphic to $\operatorname{Spec}R$ for some commutative ring $R$ and every stalk is a local ring with the induced local morphism condition.
+**Teorema.** A categoria dos espaços localmente anelados é completa e o funtor espectro $R\mapsto\operatorname{Spec}R$ com seu feixe estrutural define uma equivalência entre o oposto da categoria dos anéis comutativos e a categoria dos esquemas afins, que é uma subcategoria plena dos espaços localmente anelados. Em particular:
+1. Para todo anel comutativo $R$, $\Gamma(\operatorname{Spec}R,\mathcal{O}_{\operatorname{Spec}R})\cong R$.
+2. Um morfismo de esquemas afins $\operatorname{Spec}S\to\operatorname{Spec}R$ corresponde bijetivamente a um homomorfismo de anéis $R\to S$.
+3. Um espaço anelado é um esquema afim precisamente quando é isomorfo a $\operatorname{Spec}R$ para algum anel comutativo $R$ e todo talo é um anel local com a condição de morfismo local induzida.
 
-**Proof sketch.** Define $X=\operatorname{Spec}R$ with topology whose closed sets are $V(I)=\{\mathfrak{p}\supset I\}$. For $f\in R$ let $D(f)=\{\mathfrak{p}:f\notin\mathfrak{p}\}$. The localizations $R_f$ form a basis of opens and glue into a sheaf $\mathcal{O}_X$ with stalks $\mathcal{O}_{X,\mathfrak{p}}=R_{\mathfrak{p}}$, which are local rings. The global section formula uses the sheaf property and the equality of restrictions on $D(f)\cap D(g)=D(fg)$ given by localization to $R_{fg}$; the standard cover by $D(f_i)$ with $\sum a_if_i=1$ produces a gluing and reconstruction of 1, yielding $\mathcal{O}_X(X)\cong R$. A ring map $R\to S$ induces $f:\operatorname{Spec}S\to\operatorname{Spec}R$ by contraction of primes and localization maps on stalks, which are local, and conversely global sections recover the map. This derivation explains why local rings at stalks are essential to recover the maximum ideals and hence the points of the spectrum.
+**Esboço da demonstração.** Defina $X=\operatorname{Spec}R$ com a topologia cujos fechados são $V(I)=\{\mathfrak{p}\supset I\}$. Para $f\in R$ seja $D(f)=\{\mathfrak{p}:f\notin\mathfrak{p}\}$. As localizações $R_f$ formam uma base de abertos e se colam em um feixe $\mathcal{O}_X$ com talos $\mathcal{O}_{X,\mathfrak{p}}=R_{\mathfrak{p}}$, que são anéis locais. A fórmula das seções globais usa a propriedade de feixe e a igualdade das restrições em $D(f)\cap D(g)=D(fg)$ dada pela localização em $R_{fg}$; a cobertura padrão por $D(f_i)$ com $\sum a_if_i=1$ produz uma colagem e reconstrução de 1, resultando em $\mathcal{O}_X(X)\cong R$. Uma aplicação de anéis $R\to S$ induz $f:\operatorname{Spec}S\to\operatorname{Spec}R$ por contração de primos e aplicações de localização nos talos, que são locais, e reciprocamente as seções globais recuperam a aplicação. Essa derivação explica por que os anéis locais nos talos são essenciais para recuperar os ideais maximais e, portanto, os pontos do espectro.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Let $X=\{p,q\}$ be a two-point discrete space and let $\mathcal{O}_X$ be the sheaf with $\mathcal{O}_X(\{p\})=A$, $\mathcal{O}_X(\{q\})=B$ and $\mathcal{O}_X(X)=A\times B$ with projections as restrictions. Each stalk is $\mathcal{O}_{X,p}=A$ and $\mathcal{O}_{X,q}=B$. If $A=B=k$ are fields, then every stalk is local and $(X,\mathcal{O}_X)$ is a locally ringed space isomorphic to $\operatorname{Spec}(k\times k)$. Its global sections ring $k\times k$ has two maximal ideals corresponding to the two points.
+**Exemplo resolvido.** Seja $X=\{p,q\}$ um espaço discreto de dois pontos e seja $\mathcal{O}_X$ o feixe com $\mathcal{O}_X(\{p\})=A$, $\mathcal{O}_X(\{q\})=B$ e $\mathcal{O}_X(X)=A\times B$ com as projeções como restrições. Cada talo é $\mathcal{O}_{X,p}=A$ e $\mathcal{O}_{X,q}=B$. Se $A=B=k$ são corpos, então todo talo é local e $(X,\mathcal{O}_X)$ é um espaço localmente anelado isomorfo a $\operatorname{Spec}(k\times k)$. Seu anel de seções globais $k\times k$ tem dois ideais maximais correspondentes aos dois pontos.
 
-**Counterexample.** A one-point topological space equipped with the constant sheaf of rings $R=k\times k$ is a ringed space but not a locally ringed space, because its unique stalk $k\times k$ has two maximal ideals and is not a local ring. Its global sections ring is $k\times k$, whose spectrum has two points rather than one, so the space is not isomorphic to an affine scheme.
+**Contraexemplo.** Um espaço topológico de um único ponto equipado com o feixe constante de anéis $R=k\times k$ é um espaço anelado, mas não é um espaço localmente anelado, porque seu único talo $k\times k$ tem dois ideais maximais e não é um anel local. Seu anel de seções globais é $k\times k$, cujo espectro tem dois pontos em vez de um, de modo que o espaço não é isomorfo a um esquema afim.
 
-**Common mistake.** Students often define a morphism of ringed spaces by a ring map on global sections alone and forget that it must be accompanied by a continuous map and compatible sheaf maps. Even for affine schemes a ring homomorphism $R\to S$ always induces a continuous map $\operatorname{Spec}S\to\operatorname{Spec}R$ that is absent if one only inspects global sections. The locality condition on stalks is also indispensable for morphisms between schemes and ensures that maximal ideals correspond correctly.
+**Erro comum.** Os estudantes frequentemente definem um morfismo de espaços anelados apenas por uma aplicação de anéis nas seções globais e esquecem que ele deve ser acompanhado de uma aplicação contínua e de aplicações de feixes compatíveis. Mesmo para esquemas afins, um homomorfismo de anéis $R\to S$ sempre induz uma aplicação contínua $\operatorname{Spec}S\to\operatorname{Spec}R$ que está ausente se apenas se inspecionam as seções globais. A condição de localidade nos talos também é indispensável para morfismos entre esquemas e garante que os ideais maximais correspondam corretamente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on sheaves and stalks. It prepares spectra of rings, schemes, fiber products and coherent sheaves as modules on ringed spaces.
+Esta lição se apoia em feixes e talos. Ela prepara espectros de anéis, esquemas, produtos fibrados e feixes coerentes como módulos sobre espaços anelados.

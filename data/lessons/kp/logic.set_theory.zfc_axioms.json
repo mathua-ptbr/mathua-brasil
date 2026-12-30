@@ -1,29 +1,29 @@
 [
   {
-    "label": "Extensionality and naive comprehension avoided",
-    "section": "Extensionality and naive comprehension avoided",
+    "label": "Extensionalidade e compreensão ingênua evitada",
+    "section": "Extensionalidade e a compreensão ingênua evitada",
     "subgoals": [
-      "State Extensionality and test whether two given sets with the same elements are equal",
-      "Derive Russell's paradox from unrestricted Comprehension and identify the missing bounding set",
-      "Write the Separation schema with its bound variable z in a and explain why it avoids the paradox"
+      "Enunciar a Extensionalidade e testar se dois conjuntos dados com os mesmos elementos são iguais",
+      "Deduzir o paradoxo de Russell a partir da Compreensão irrestrita e identificar o conjunto limitante ausente",
+      "Escrever o esquema de Separação com sua variável limitada z em a e explicar por que ele evita o paradoxo"
     ]
   },
   {
-    "label": "Pairing, unions, power sets and replacement",
-    "section": "Pairing, unions, power sets and replacement",
+    "label": "Par, uniões, conjuntos das partes e substituição",
+    "section": "Pareamento, uniões, conjuntos das partes e substituição",
     "subgoals": [
-      "Build Kuratowski ordered pairs and Cartesian products from Pairing and Power Set",
-      "Count elements of a union, a power set and a Cartesian product using the ZFC axioms",
-      "Apply Replacement to form the image of a set under a definable function and distinguish it from Separation"
+      "Construir pares ordenados de Kuratowski e produtos cartesianos a partir do Par e do Conjunto das Partes",
+      "Contar elementos de uma união, de um conjunto das partes e de um produto cartesiano usando os axiomas de ZFC",
+      "Aplicar a Substituição para formar a imagem de um conjunto sob uma função definível e distingui-la da Separação"
     ]
   },
   {
-    "label": "Foundation, infinity and choice",
-    "section": "Foundation, infinity and choice",
+    "label": "Fundação, infinito e escolha",
+    "section": "Fundação, infinito e escolha",
     "subgoals": [
-      "State the Foundation axiom and use it to rule out self-membered sets and infinite descending membership chains",
-      "Construct the von Neumann natural numbers from the Infinity axiom and evaluate finite ordinal stages",
-      "State the Axiom of Choice and its equivalence with the Well-Ordering Principle over ZF"
+      "Enunciar o axioma da Fundação e usá-lo para descartar conjuntos que pertencem a si mesmos e cadeias infinitas descendentes de pertinência",
+      "Construir os números naturais de von Neumann a partir do axioma do Infinito e avaliar estágios ordinais finitos",
+      "Enunciar o Axioma da Escolha e sua equivalência com o Princípio da Boa Ordenação sobre ZF"
     ]
   }
 ]

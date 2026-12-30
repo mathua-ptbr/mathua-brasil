@@ -1,29 +1,29 @@
 [
   {
-    "label": "Scalar proportional state feedback gain",
-    "section": "Scalar proportional state feedback gain",
+    "label": "Ganho de realimentação de estados proporcional escalar",
+    "section": "Ganho escalar de realimentação proporcional de estados",
     "subgoals": [
-      "Solve k=(p-a)/b to place a scalar pole at -p",
-      "Compute closed-loop pole from a = -1, b and k",
-      "Check that nonzero input gain is required for placement"
+      "Resolver k=(p-a)/b para posicionar um polo escalar em -p",
+      "Calcular o polo de malha fechada a partir de a = -1, b e k",
+      "Verificar que um ganho de entrada não nulo é necessário para o posicionamento"
     ]
   },
   {
-    "label": "Companion form coordinate matching",
-    "section": "Companion form coordinate matching",
+    "label": "Correspondência de coordenadas na forma companheira",
+    "section": "Correspondência de coordenadas na forma companheira",
     "subgoals": [
-      "Match desired polynomial coefficients to companion feedback gains",
-      "Compute k1 as p1 p2 minus a0",
-      "Compute k2 as p1 plus p2 minus a1"
+      "Igualar os coeficientes do polinômio desejado aos ganhos de realimentação na forma companheira",
+      "Calcular k1 como p1 p2 menos a0",
+      "Calcular k2 como p1 mais p2 menos a1"
     ]
   },
   {
-    "label": "Ackermann formula and placement limits",
-    "section": "Ackermann formula and placement limits",
+    "label": "Fórmula de Ackermann e limites de posicionamento",
+    "section": "Fórmula de Ackermann e limites da alocação",
     "subgoals": [
-      "Write Ackermann formula with controllability matrix inverse",
-      "Explain why uncontrollable pairs prevent arbitrary placement",
-      "Discuss gain magnitude cost of placing poles far left"
+      "Escrever a fórmula de Ackermann com a inversa da matriz de controlabilidade",
+      "Explicar por que pares não controláveis impedem o posicionamento arbitrário",
+      "Discutir o custo da magnitude do ganho ao posicionar polos muito à esquerda"
     ]
   }
 ]

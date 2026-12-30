@@ -1,56 +1,56 @@
-# Maxwell equations in integral form and media
+# Equações de Maxwell na forma integral e em meios materiais
 
-When electromagnetic fields interact with dielectrics, magnetic cores and metallic interfaces, tracking every microscopic bound charge and atomic current loop explicitly is impractical. Expressing Maxwell's equations in terms of the macroscopic fields $\mathbf{E}, \mathbf{B}, \mathbf{D}, \mathbf{H}$ separates externally controlled free sources ($\rho_f, \mathbf{J}_f$) from material responses ($\mathbf{P}, \mathbf{M}$). Converting those equations into integral form via the divergence and Stokes theorems remains valid even across sharp material discontinuities where spatial derivatives diverge, giving engineers direct control over flux, circulation and interface jump conditions in real devices.
+Quando campos eletromagnéticos interagem com dielétricos, núcleos magnéticos e interfaces metálicas, acompanhar explicitamente cada carga ligada microscópica e cada laço de corrente atômica é impraticável. Expressar as equações de Maxwell em termos dos campos macroscópicos $\mathbf{E}, \mathbf{B}, \mathbf{D}, \mathbf{H}$ separa as fontes livres controladas externamente ($\rho_f, \mathbf{J}_f$) das respostas do material ($\mathbf{P}, \mathbf{M}$). Converter essas equações para a forma integral por meio dos teoremas da divergência e de Stokes permanece válido mesmo através de descontinuidades abruptas de material, onde as derivadas espaciais divergem, dando aos engenheiros controle direto sobre fluxo, circulação e condições de salto na interface em dispositivos reais.
 
-## Macroscopic Gauss flux for free charge and magnetic flux closure
+## Fluxo de Gauss macroscópico para carga livre e fechamento do fluxo magnético
 
-Over any closed oriented surface $S$ enclosing free charge $Q_{f,\text{enc}}$, the two macroscopic flux laws are
+Sobre qualquer superfície fechada orientada $S$ que encerra carga livre $Q_{f,\text{enc}}$, as duas leis de fluxo macroscópicas são
 $$\oint_S \mathbf{D} \cdot d\mathbf{A} = Q_{f,\text{enc}}, \qquad \oint_S \mathbf{B} \cdot d\mathbf{A} = 0.$$
-Notice that $\mathbf{D}$ responds exclusively to free charge while $\mathbf{B}$ (not $\mathbf{H}$!) always has zero net flux through every closed surface.
+Observe que $\mathbf{D}$ responde exclusivamente à carga livre, enquanto $\mathbf{B}$ (não $\mathbf{H}$!) sempre tem fluxo líquido nulo através de qualquer superfície fechada.
 
-## Faraday circulation around a loop enclosing time-varying flux
+## Circulação de Faraday em torno de um laço que encerra fluxo variável no tempo
 
-Around any stationary closed contour $C$ bounding open surface $S$, Faraday's integral law takes the exact same form in matter as in vacuum:
+Em torno de qualquer contorno fechado estacionário $C$ que delimita uma superfície aberta $S$, a lei integral de Faraday assume exatamente a mesma forma na matéria e no vácuo:
 $$\oint_C \mathbf{E} \cdot d\mathbf{l} = -\frac{d}{dt}\int_S \mathbf{B} \cdot d\mathbf{A} = -\frac{d\Phi_B}{dt}.$$
-Because bound polarization and magnetization currents do not add magnetic monopoles, $\mathbf{E}$ and $\mathbf{B}$ enter Faraday's law directly without material constants.
+Como as correntes de polarização ligada e de magnetização não adicionam monopolos magnéticos, $\mathbf{E}$ e $\mathbf{B}$ entram diretamente na lei de Faraday sem constantes de material.
 
-## Macroscopic Ampere-Maxwell circulation in a dielectric medium
+## Circulação macroscópica de Ampère-Maxwell em um meio dielétrico
 
-Around a stationary closed loop $C = \partial S$, the circulation of auxiliary field $\mathbf{H}$ equals enclosed free conduction current plus the rate of change of electric displacement flux:
+Em torno de um laço fechado estacionário $C = \partial S$, a circulação do campo auxiliar $\mathbf{H}$ é igual à corrente de condução livre encerrada mais a taxa de variação do fluxo de deslocamento elétrico:
 $$\oint_C \mathbf{H} \cdot d\mathbf{l} = I_{f,\text{enc}} + \frac{d}{dt}\int_S \mathbf{D} \cdot d\mathbf{A} = I_{f,\text{enc}} + \frac{d\Phi_D}{dt}.$$
-In a linear isotropic medium ($\mathbf{D} = \varepsilon\mathbf{E}$, $\mathbf{B} = \mu\mathbf{H}$), the displacement flux rate $d\Phi_D/dt = \kappa\varepsilon_0\,d\Phi_E/dt$ scales up by the dielectric constant $\kappa$, slowing electromagnetic waves to speed $v = 1/\sqrt{\mu\varepsilon} = c/\sqrt{\mu_r\kappa}$.
+Em um meio linear isotrópico ($\mathbf{D} = \varepsilon\mathbf{E}$, $\mathbf{B} = \mu\mathbf{H}$), a taxa de fluxo de deslocamento $d\Phi_D/dt = \kappa\varepsilon_0\,d\Phi_E/dt$ é ampliada pela constante dielétrica $\kappa$, reduzindo a velocidade das ondas eletromagnéticas para $v = 1/\sqrt{\mu\varepsilon} = c/\sqrt{\mu_r\kappa}$.
 
-## Definition
+## Definição
 
-The four macroscopic Maxwell equations in matter combine the universal field definitions $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ ($\text{C/m}^2$) and $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$ ($\text{A/m}$) with free sources $\rho_f$ ($\text{C/m}^3$) and $\mathbf{J}_f$ ($\text{A/m}^2$). Total bound current in time-varying media includes both magnetization current $\mathbf{J}_b = \nabla\times\mathbf{M}$ and **polarization current** $\mathbf{J}_p = \partial\mathbf{P}/\partial t$. Constitutive relations for linear isotropic homogeneous media are $\mathbf{D} = \varepsilon\mathbf{E}$, $\mathbf{B} = \mu\mathbf{H}$ and $\mathbf{J}_f = \sigma\mathbf{E}$.
+As quatro equações de Maxwell macroscópicas na matéria combinam as definições universais de campo $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ ($\text{C/m}^2$) e $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$ ($\text{A/m}$) com as fontes livres $\rho_f$ ($\text{C/m}^3$) e $\mathbf{J}_f$ ($\text{A/m}^2$). A corrente ligada total em meios variáveis no tempo inclui tanto a corrente de magnetização $\mathbf{J}_b = \nabla\times\mathbf{M}$ quanto a **corrente de polarização** $\mathbf{J}_p = \partial\mathbf{P}/\partial t$. As relações constitutivas para meios lineares isotrópicos homogêneos são $\mathbf{D} = \varepsilon\mathbf{E}$, $\mathbf{B} = \mu\mathbf{H}$ e $\mathbf{J}_f = \sigma\mathbf{E}$.
 
-## Derivation
+## Dedução
 
-In time-varying matter, total charge density is $\rho = \rho_f + \rho_b = \rho_f - \nabla\cdot\mathbf{P}$; total current density includes free current, magnetization current and polarization current arising from oscillating molecular dipoles: $\mathbf{J} = \mathbf{J}_f + \nabla\times\mathbf{M} + \partial\mathbf{P}/\partial t$. (Checking continuity: $\nabla\cdot\mathbf{J}_p = \partial(\nabla\cdot\mathbf{P})/\partial t = -\partial\rho_b/\partial t$, confirming bound charge conservation!) Substituting into microscopic Ampere-Maxwell $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$:
+Na matéria variável no tempo, a densidade total de carga é $\rho = \rho_f + \rho_b = \rho_f - \nabla\cdot\mathbf{P}$; a densidade total de corrente inclui a corrente livre, a corrente de magnetização e a corrente de polarização proveniente dos dipolos moleculares oscilantes: $\mathbf{J} = \mathbf{J}_f + \nabla\times\mathbf{M} + \partial\mathbf{P}/\partial t$. (Verificando a continuidade: $\nabla\cdot\mathbf{J}_p = \partial(\nabla\cdot\mathbf{P})/\partial t = -\partial\rho_b/\partial t$, confirmando a conservação da carga ligada!) Substituindo na equação microscópica de Ampère-Maxwell $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$:
 $$\nabla\times\left(\frac{\mathbf{B}}{\mu_0} - \mathbf{M}\right) = \mathbf{J}_f + \frac{\partial}{\partial t}(\varepsilon_0\mathbf{E} + \mathbf{P}) \implies \nabla\times\mathbf{H} = \mathbf{J}_f + \frac{\partial\mathbf{D}}{\partial t}.$$
-Integrating over an arbitrary open surface $S$ bounded by $C$ via Stokes' theorem produces $\oint_C \mathbf{H}\cdot d\mathbf{l} = I_{f,\text{enc}} + d\Phi_D/dt$.
+Integrando sobre uma superfície aberta arbitrária $S$ delimitada por $C$ por meio do teorema de Stokes, obtém-se $\oint_C \mathbf{H}\cdot d\mathbf{l} = I_{f,\text{enc}} + d\Phi_D/dt$.
 
-## Worked example
+## Exemplo resolvido
 
-A circular Amperian loop of radius $r = 0.050\text{ m}$ lies inside a uniform dielectric ($\kappa = 4.0$, $\mu_r = 1.0$) carrying a uniform free current density $J_f = 200\text{ A/m}^2$ along $+\hat{\mathbf{z}}$ and a parallel electric field ramping at $dE/dt = 5.0 \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Find the total enclosed free current $I_{f,\text{enc}}$, displacement current $I_d = d\Phi_D/dt$ and the azimuthal auxiliary field $H$ on the loop.
+Um laço amperiano circular de raio $r = 0,050\text{ m}$ está dentro de um dielétrico uniforme ($\kappa = 4,0$, $\mu_r = 1,0$) percorrido por uma densidade de corrente livre uniforme $J_f = 200\text{ A/m}^2$ ao longo de $+\hat{\mathbf{z}}$ e por um campo elétrico paralelo que cresce a $dE/dt = 5,0 \times 10^{12}\text{ V/(m}\cdot\text{s)}$. Determine a corrente livre total encerrada $I_{f,\text{enc}}$, a corrente de deslocamento $I_d = d\Phi_D/dt$ e o campo auxiliar azimutal $H$ sobre o laço.
 
-1. Loop area: $A = \pi r^2 = \pi(0.050)^2 = 0.0025\pi \approx 7.854 \times 10^{-3}\text{ m}^2$.
-2. Enclosed free current: $I_{f,\text{enc}} = J_f A = (200)(7.854 \times 10^{-3}) = 1.571\text{ A}$.
-3. Displacement current rate ($\varepsilon = \kappa\varepsilon_0 = 4.0 \times 8.854 \times 10^{-12} = 3.5416 \times 10^{-11}\text{ F/m}$):
-$$\frac{d\Phi_D}{dt} = \varepsilon A \frac{dE}{dt} = (3.5416 \times 10^{-11})(7.854 \times 10^{-3})(5.0 \times 10^{12}) = 1.391\text{ A}.$$
-4. Total circulation $\oint \mathbf{H}\cdot d\mathbf{l} = 1.571 + 1.391 = 2.962\text{ A}$, giving
-$$H = \frac{2.962\text{ A}}{2\pi(0.050\text{ m})} = \frac{2.962}{0.31416} \approx 9.43\text{ A/m}.$$
-Unit check: $(\text{F/m})\cdot\text{m}^2\cdot(\text{V/(m}\cdot\text{s)}) = \text{C/s} = \text{A}$, and $\text{A/m}$ for $H$.
+1. Área do laço: $A = \pi r^2 = \pi(0,050)^2 = 0,0025\pi \approx 7,854 \times 10^{-3}\text{ m}^2$.
+2. Corrente livre encerrada: $I_{f,\text{enc}} = J_f A = (200)(7,854 \times 10^{-3}) = 1,571\text{ A}$.
+3. Taxa de corrente de deslocamento ($\varepsilon = \kappa\varepsilon_0 = 4,0 \times 8,854 \times 10^{-12} = 3,5416 \times 10^{-11}\text{ F/m}$):
+$$\frac{d\Phi_D}{dt} = \varepsilon A \frac{dE}{dt} = (3,5416 \times 10^{-11})(7,854 \times 10^{-3})(5,0 \times 10^{12}) = 1,391\text{ A}.$$
+4. Circulação total $\oint \mathbf{H}\cdot d\mathbf{l} = 1,571 + 1,391 = 2,962\text{ A}$, resultando em
+$$H = \frac{2,962\text{ A}}{2\pi(0,050\text{ m})} = \frac{2,962}{0,31416} \approx 9,43\text{ A/m}.$$
+Verificação de unidades: $(\text{F/m})\cdot\text{m}^2\cdot(\text{V/(m}\cdot\text{s)}) = \text{C/s} = \text{A}$, e $\text{A/m}$ para $H$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Dispersive and nonlinear media:** Constitutive equations $\mathbf{D} = \varepsilon\mathbf{E}$ and $\mathbf{B} = \mu\mathbf{H}$ assume instantaneous linear response; at optical frequencies $\varepsilon(\omega)$ depends on frequency (dispersion), and in ferromagnets or ferroelectrics hysteresis breaks simple proportionality while the integral Maxwell equations themselves remain strictly exact.
-- **Dynamic boundary conditions:** Applying the four integral equations to vanishing pillboxes and loops across any moving or static interface yields universal jump conditions: $D_{2\perp} - D_{1\perp} = \sigma_f$, $B_{2\perp} = B_{1\perp}$, $\mathbf{E}_{2\parallel} = \mathbf{E}_{1\parallel}$ and $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$.
+- **Meios dispersivos e não lineares:** As equações constitutivas $\mathbf{D} = \varepsilon\mathbf{E}$ e $\mathbf{B} = \mu\mathbf{H}$ pressupõem resposta linear instantânea; em frequências ópticas $\varepsilon(\omega)$ depende da frequência (dispersão), e em ferromagnetos ou ferroelétricos a histerese quebra a proporcionalidade simples, embora as próprias equações de Maxwell na forma integral permaneçam estritamente exatas.
+- **Condições de contorno dinâmicas:** Aplicando as quatro equações integrais a caixas e laços que tendem a zero através de qualquer interface móvel ou estática, obtêm-se condições de salto universais: $D_{2\perp} - D_{1\perp} = \sigma_f$, $B_{2\perp} = B_{1\perp}$, $\mathbf{E}_{2\parallel} = \mathbf{E}_{1\parallel}$ e $\hat{\mathbf{n}}\times(\mathbf{H}_2 - \mathbf{H}_1) = \mathbf{K}_f$.
 
-### Common mistake
+### Erro comum
 
-Forgetting the polarization current $\mathbf{J}_p = \partial\mathbf{P}/\partial t$ when computing displacement current inside a dielectric (using $\varepsilon_0\,d\Phi_E/dt$ instead of $\kappa\varepsilon_0\,d\Phi_E/dt$). Another pitfall is assuming $\oint \mathbf{H}\cdot d\mathbf{A} = 0$ instead of $\oint \mathbf{B}\cdot d\mathbf{A} = 0$.
+Esquecer a corrente de polarização $\mathbf{J}_p = \partial\mathbf{P}/\partial t$ ao calcular a corrente de deslocamento dentro de um dielétrico (usar $\varepsilon_0\,d\Phi_E/dt$ em vez de $\kappa\varepsilon_0\,d\Phi_E/dt$). Outra armadilha é supor $\oint \mathbf{H}\cdot d\mathbf{A} = 0$ em vez de $\oint \mathbf{B}\cdot d\mathbf{A} = 0$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Maxwell equations in differential form, Electric displacement D and linear dielectrics and Auxiliary magnetic field H and linear media. It forms the foundation for wave propagation and optical boundary analysis in real materials.
+Esta aula se baseia nas equações de Maxwell na forma diferencial, no deslocamento elétrico D e dielétricos lineares e no campo magnético auxiliar H e meios lineares. Ela constitui a base para a propagação de ondas e a análise de contornos ópticos em materiais reais.

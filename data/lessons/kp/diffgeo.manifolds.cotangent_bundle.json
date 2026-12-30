@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Cotangent bundle using fiber duals, the Liouville form and the canonical symplectic form",
-      "Identify the ambient space, dimension and edge conditions in fiber duals, the Liouville form and the canonical symplectic form",
-      "Distinguish the intrinsic notion in Cotangent bundle from a coordinate description"
+      "Enunciar a definição do fibrado cotangente usando duais de fibras, a forma de Liouville e a forma simplética canônica",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em duais de fibras, a forma de Liouville e a forma simplética canônica",
+      "Distinguir a noção intrínseca no fibrado cotangente de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Cotangent bundle with every hypothesis on fiber duals, the Liouville form and the canonical symplectic form",
-      "Reconstruct the proof step for fiber duals, the Liouville form and the canonical symplectic form in Cotangent bundle",
-      "Locate where each hypothesis on fiber duals, the Liouville form and the canonical symplectic form is used in the proof"
+      "Enunciar o teorema para o fibrado cotangente com todas as hipóteses sobre duais de fibras, a forma de Liouville e a forma simplética canônica",
+      "Reconstruir o passo da demonstração para duais de fibras, a forma de Liouville e a forma simplética canônica no fibrado cotangente",
+      "Localizar onde cada hipótese sobre duais de fibras, a forma de Liouville e a forma simplética canônica é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Cotangent bundle step by step",
-      "Test a limiting case or counterexample for fiber duals, the Liouville form and the canonical symplectic form",
-      "Correct the misconception about fiber duals, the Liouville form and the canonical symplectic form with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para o fibrado cotangente passo a passo",
+      "Testar um caso limite ou contraexemplo para duais de fibras, a forma de Liouville e a forma simplética canônica",
+      "Corrigir o equívoco sobre duais de fibras, a forma de Liouville e a forma simplética canônica com condições explícitas"
     ]
   }
 ]

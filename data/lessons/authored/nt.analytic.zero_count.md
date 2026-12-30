@@ -1,21 +1,21 @@
-# Counting zeta zeros
+# Contagem de zeros da zeta
 
-The number of nontrivial zeros up to a height grows like the height times its logarithm. This density is what makes the zeros a statistical object.
+O número de zeros não triviais até uma altura cresce como a altura vezes o seu logaritmo. Essa densidade é o que faz dos zeros um objeto estatístico.
 
-## The counting function
+## A função de contagem
 
-The Riemann-von Mangoldt formula counts zeros with imaginary part between zero and T. Its leading term is T over two pi times the logarithm of T over two pi.
+A fórmula de Riemann-von Mangoldt conta os zeros com parte imaginária entre zero e T. Seu termo dominante é T sobre dois pi vezes o logaritmo de T sobre dois pi.
 
-## A tractable height
+## Uma altura tratável
 
-At a height that is a multiple of two pi the leading count simplifies. The linear factor becomes the multiplier itself.
+Em uma altura que é um múltiplo de dois pi a contagem dominante se simplifica. O fator linear torna-se o próprio multiplicador.
 
-## Trivial zeros
+## Zeros triviais
 
-Trivial zeros sit at negative even integers. Their count up to a magnitude is half that magnitude, so they are far sparser than the nontrivial ones.
+Os zeros triviais ficam em inteiros pares negativos. Sua contagem até uma magnitude é metade dessa magnitude, de modo que são bem mais esparsos que os não triviais.
 
-To check your understanding, state the leading term, choose a multiple of two pi and locate the sequence.
+Para verificar sua compreensão, enuncie o termo dominante, escolha um múltiplo de dois pi e localize a sequência.
 
-Zero counting turns an analytic question into an arithmetic one, and the leading constant is the density of zeros per unit of height.
+A contagem de zeros transforma uma questão analítica em uma questão aritmética, e a constante dominante é a densidade de zeros por unidade de altura.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

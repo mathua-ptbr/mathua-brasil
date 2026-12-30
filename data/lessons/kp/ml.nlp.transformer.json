@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: why order needs encoding",
-    "section": "Worked: why order needs encoding",
+    "label": "Resolvido: por que a ordem precisa de codificação",
+    "section": "Resolvido: por que a ordem precisa de codificação",
     "subgoals": [
-      "Strip positions to a token multiset",
-      "Add sinusoidal position markers",
-      "Separate agent from patient"
+      "Remover as posições para obter um multiconjunto de tokens",
+      "Adicionar marcadores de posição senoidais",
+      "Separar agente de paciente"
     ]
   },
   {
-    "label": "Worked: BERT base dimensions",
-    "section": "Worked: BERT base dimensions",
+    "label": "Resolvido: dimensões do BERT base",
+    "section": "Resolvido: dimensões do BERT base",
     "subgoals": [
-      "Divide width across heads",
-      "Size the attention matrix",
-      "Stack relations over layers"
+      "Dividir a largura entre as cabeças",
+      "Dimensionar a matriz de atenção",
+      "Empilhar relações ao longo das camadas"
     ]
   },
   {
-    "label": "When the decoder masks",
-    "section": "When the decoder masks",
+    "label": "Quando o decodificador aplica máscara",
+    "section": "Quando o decodificador mascara",
     "subgoals": [
-      "Hide future tokens causally",
-      "Generate autoregressively",
-      "Read both ways only for encoding"
+      "Ocultar tokens futuros de forma causal",
+      "Gerar de forma autorregressiva",
+      "Ler nos dois sentidos apenas para codificação"
     ]
   }
 ]

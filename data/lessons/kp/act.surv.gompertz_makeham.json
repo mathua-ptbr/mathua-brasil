@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gompertz force of mortality B c to the x",
-    "section": "Gompertz force of mortality B c to the x",
+    "label": "Força de mortalidade de Gompertz B c elevado a x",
+    "section": "Força de mortalidade de Gompertz B c elevado a x",
     "subgoals": [
-      "Evaluate $Bc^x$ for a Gompertz force at a given age",
-      "Use two hazards to recover $c$ and $B$ from a Gompertz fit",
-      "Distinguish the growth factor $c$ from its logarithm $\\ln c$"
+      "Calcular $Bc^x$ para uma força de Gompertz em uma idade dada",
+      "Usar duas taxas de risco para recuperar $c$ e $B$ de um ajuste de Gompertz",
+      "Distinguir o fator de crescimento $c$ do seu logaritmo $\\ln c$"
     ]
   },
   {
-    "label": "Makeham force with constant background A",
-    "section": "Makeham force with constant background A",
+    "label": "Força de Makeham com fundo constante A",
+    "section": "Força de Makeham com fundo constante A",
     "subgoals": [
-      "Fit the Makeham parameters from three equally spaced hazards",
-      "Compute a Makeham force as $A+Bc^x$",
-      "Explain how $A$ shifts log mortality without changing its slope"
+      "Ajustar os parâmetros de Makeham a partir de três taxas de risco igualmente espaçadas",
+      "Calcular uma força de Makeham como $A+Bc^x$",
+      "Explicar como $A$ desloca a mortalidade em escala logarítmica sem alterar sua inclinação"
     ]
   },
   {
-    "label": "Gompertz survival over an age interval",
-    "section": "Gompertz survival over an age interval",
+    "label": "Sobrevivência de Gompertz em um intervalo de idade",
+    "section": "Sobrevivência de Gompertz em um intervalo de idade",
     "subgoals": [
-      "Integrate $Bc^y$ over an age interval to get cumulative hazard",
-      "Evaluate interval survival for Gompertz and Makeham laws",
-      "Check the $A=0$ reduction from Makeham to Gompertz"
+      "Integrar $Bc^y$ em um intervalo de idade para obter o risco acumulado",
+      "Calcular a sobrevivência no intervalo para as leis de Gompertz e de Makeham",
+      "Verificar a redução de Makeham para Gompertz quando $A=0$"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Primal decomposition
+# Decomposição primal
 
-Primal decomposition assigns each shared resource a master variable. The master allocates, and the blocks optimise given the allocation.
+A decomposição primal atribui a cada recurso compartilhado uma variável mestra. A mestra aloca, e os blocos otimizam dada a alocação.
 
-## Blocks and coupling
+## Blocos e acoplamento
 
-Each block has local variables and consumes a share of a shared resource. The sum of the shares is the coupling constraint.
+Cada bloco tem variáveis locais e consome uma parcela de um recurso compartilhado. A soma das parcelas é a restrição de acoplamento.
 
-## The master problem
+## O problema mestra
 
-The master chooses the shares, knowing each block's value as a function of its share. The block value functions are the pieces the master assembles.
+A mestra escolhe as parcelas, conhecendo o valor de cada bloco como função de sua parcela. As funções de valor dos blocos são as peças que a mestra monta.
 
-## Convergence
+## Convergência
 
-The master is a one-dimensional problem per resource when the value functions are convex. A line search or a cutting plane then converges quickly.
+A mestra é um problema unidimensional por recurso quando as funções de valor são convexas. Uma busca linear ou um plano de corte então converge rapidamente.
 
-To check your understanding, count the independent blocks, count the shared resources and sum the allocated shares.
+Para verificar sua compreensão, conte os blocos independentes, conte os recursos compartilhados e some as parcelas alocadas.
 
-Primal decomposition keeps the blocks feasible at every step. Dual decomposition may violate the coupling until the prices settle.
+A decomposição primal mantém os blocos viáveis a cada passo. A decomposição dual pode violar o acoplamento até que os preços se estabilizem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se estabilizar, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

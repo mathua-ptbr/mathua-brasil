@@ -1,109 +1,109 @@
-## Definition
+## Definição
 
-Let $X_n = \{\ 1, 2, \ldots, n \ \}.$ A permutation of $X_n$ is a bijection $\sigma : X_n \to X_n.$ The set of all permutations of $X_n,$ equipped with composition of functions, is the symmetric group on $n$ elements and is denoted $S_n.$
+Seja $X_n = \{\ 1, 2, \ldots, n \ \}.$ Uma permutação de $X_n$ é uma bijeção $\sigma : X_n \to X_n.$ O conjunto de todas as permutações de $X_n,$ munido da composição de funções, é o grupo simétrico sobre $n$ elementos e é denotado por $S_n.$
 
-The group axioms follow from the properties of functions. The composite of two bijections of $X_n$ is a bijection of $X_n,$ so composition is an operation on $S_n.$ Composition is associative, the identity map is the identity element, and every bijection has an inverse that is also a bijection of $X_n.$ Hence $S_n$ is a group. Cayley's theorem states that every finite group of order $n$ is isomorphic to a subgroup of $S_n.$
+Os axiomas de grupo decorrem das propriedades das funções. A composta de duas bijeções de $X_n$ é uma bijeção de $X_n,$ logo a composição é uma operação em $S_n.$ A composição é associativa, a aplicação identidade é o elemento neutro, e toda bijeção possui uma inversa que também é uma bijeção de $X_n.$ Portanto $S_n$ é um grupo. O teorema de Cayley afirma que todo grupo finito de ordem $n$ é isomorfo a um subgrupo de $S_n.$
 
-The two-row notation for a permutation has the arguments in the first row and their images in the second:
+A notação de duas linhas para uma permutação tem os argumentos na primeira linha e suas imagens na segunda:
 
 $$\sigma = \begin{pmatrix} 1 & 2 & \cdots & n \\[6pt] \sigma(1) & \sigma(2) & \cdots & \sigma(n) \end{pmatrix}$$
 
-The second row is a rearrangement of the first, and every such rearrangement determines a permutation. The image of 1 has $n$ possible choices. Once that image is fixed, the image of 2 has $n - 1$ choices, and the number of choices decreases by one at each step. Thus the order of the group is the factorial:
+A segunda linha é um rearranjo da primeira, e todo rearranjo desse tipo determina uma permutação. A imagem de 1 tem $n$ escolhas possíveis. Uma vez fixada essa imagem, a imagem de 2 tem $n - 1$ escolhas, e o número de escolhas diminui em uma unidade a cada passo. Assim, a ordem do grupo é o fatorial:
 
 $$|S_n| = n!$$
 
-## Composition and non-commutativity
+## Composição e não comutatividade
 
-Composition is read from right to left, so $\sigma \circ \tau$ means that $\tau$ acts first and $\sigma$ acts on the result. The order of the two factors matters. The smallest non-abelian symmetric group is $S_3,$ which has order 6. Let $\sigma$ send $1 \mapsto 2,$ $2 \mapsto 3,$ $3 \mapsto 1,$ and let $\tau$ exchange 1 and 2 while fixing $3:$
+A composição é lida da direita para a esquerda, então $\sigma \circ \tau$ significa que $\tau$ age primeiro e $\sigma$ age sobre o resultado. A ordem dos dois fatores importa. O menor grupo simétrico não abeliano é $S_3,$ que tem ordem 6. Seja $\sigma$ que envia $1 \mapsto 2,$ $2 \mapsto 3,$ $3 \mapsto 1,$ e seja $\tau$ que troca 1 e 2 e fixa $3:$
 
 $$\sigma = \begin{pmatrix} 1 & 2 & 3 \\[6pt] 2 & 3 & 1 \end{pmatrix} \qquad \tau = \begin{pmatrix} 1 & 2 & 3 \\[6pt] 2 & 1 & 3 \end{pmatrix}$$
 
-To compute $\sigma \circ \tau,$ we track each element first under $\tau$ and then under $\sigma.$ The element 1 is sent by $\tau$ to 2, and $\sigma$ sends 2 to 3, so $1 \mapsto 3.$ The element 2 is sent by $\tau$ to 1, and $\sigma$ sends 1 to 2, so $2 \mapsto 2.$ The element 3 is fixed by $\tau,$ and $\sigma$ sends 3 to 1, so $3 \mapsto 1.$ Therefore:
+Para calcular $\sigma \circ \tau,$ acompanhamos cada elemento primeiro sob $\tau$ e depois sob $\sigma.$ O elemento 1 é enviado por $\tau$ a 2, e $\sigma$ envia 2 a 3, logo $1 \mapsto 3.$ O elemento 2 é enviado por $\tau$ a 1, e $\sigma$ envia 1 a 2, logo $2 \mapsto 2.$ O elemento 3 é fixado por $\tau,$ e $\sigma$ envia 3 a 1, logo $3 \mapsto 1.$ Portanto:
 
 $$\sigma \circ \tau = \begin{pmatrix} 1 & 2 & 3 \\[6pt] 3 & 2 & 1 \end{pmatrix}$$
 
-Reversing the order changes the result. Now 1 is sent by $\sigma$ to 2, and $\tau$ sends 2 to 1, so $1 \mapsto 1.$ The element 2 is sent by $\sigma$ to 3, which $\tau$ fixes, so $2 \mapsto 3.$ The element 3 is sent by $\sigma$ to 1, and $\tau$ sends 1 to 2, so $3 \mapsto 2:$
+Inverter a ordem muda o resultado. Agora 1 é enviado por $\sigma$ a 2, e $\tau$ envia 2 a 1, logo $1 \mapsto 1.$ O elemento 2 é enviado por $\sigma$ a 3, que $\tau$ fixa, logo $2 \mapsto 3.$ O elemento 3 é enviado por $\sigma$ a 1, e $\tau$ envia 1 a 2, logo $3 \mapsto 2:$
 
 $$\tau \circ \sigma = \begin{pmatrix} 1 & 2 & 3 \\[6pt] 1 & 3 & 2 \end{pmatrix}$$
 
-The two results differ, so $S_3$ is not abelian. For $n \geq 3,$ define the two permutations above to fix all elements from 4 to $n.$ Their composites still differ, so $S_n$ is non-abelian. The groups $S_1$ and $S_2$ are abelian, of orders 1 and 2.
+Os dois resultados diferem, logo $S_3$ não é abeliano. Para $n \geq 3,$ defina as duas permutações acima de modo que fixem todos os elementos de 4 até $n.$ Suas compostas ainda diferem, logo $S_n$ não é abeliano. Os grupos $S_1$ e $S_2$ são abelianos, de ordens 1 e 2.
 
-## Cycle notation
+## Notação de ciclos
 
-The two-row display lists every image of a permutation. Cycle notation records the sequence obtained by applying the permutation repeatedly to a single element.
+A representação em duas linhas lista todas as imagens de uma permutação. A notação de ciclos registra a sequência obtida ao aplicar a permutação repetidamente a um único elemento.
 
-Let $a_1, a_2, \ldots, a_k$ be distinct elements of $X_n.$ The cycle $(a_1\ a_2\ \cdots\ a_k)$ is the permutation sending $a_1$ to $a_2,$ $a_2$ to $a_3,$ and so on until $a_k,$ which is sent back to $a_1,$ while every element outside the list is fixed. Such a permutation is a $k$-cycle, and $k$ is its length. A 2-cycle is a transposition. In this notation the permutations of the previous section are $\sigma = (1\ 2\ 3)$ and $\tau = (1\ 2),$ and their composites are $\sigma \circ \tau = (1\ 3)$ and $\tau \circ \sigma = (2\ 3).$
+Sejam $a_1, a_2, \ldots, a_k$ elementos distintos de $X_n.$ O ciclo $(a_1\ a_2\ \cdots\ a_k)$ é a permutação que envia $a_1$ a $a_2,$ $a_2$ a $a_3,$ e assim por diante até $a_k,$ que é enviado de volta a $a_1,$ enquanto todo elemento fora da lista é fixado. Tal permutação é um $k$-ciclo, e $k$ é seu comprimento. Um 2-ciclo é uma transposição. Nesta notação, as permutações da seção anterior são $\sigma = (1\ 2\ 3)$ e $\tau = (1\ 2),$ e suas compostas são $\sigma \circ \tau = (1\ 3)$ e $\tau \circ \sigma = (2\ 3).$
 
-The same cycle can be written in $k$ ways, since any of its elements can be the starting point: $(1\ 2\ 3),$ $(2\ 3\ 1),$ and $(3\ 1\ 2)$ denote the same permutation.
+O mesmo ciclo pode ser escrito de $k$ maneiras, pois qualquer um de seus elementos pode ser o ponto de partida: $(1\ 2\ 3),$ $(2\ 3\ 1)$ e $(3\ 1\ 2)$ denotam a mesma permutação.
 
-Two cycles are disjoint when no element appears in both. Disjoint cycles commute, because each moves only elements that the other fixes, so applying them in either order gives the same values.
+Dois ciclos são disjuntos quando nenhum elemento aparece em ambos. Ciclos disjuntos comutam, pois cada um move apenas elementos que o outro fixa, de modo que aplicá-los em qualquer ordem produz os mesmos valores.
 
-Every permutation decomposes into disjoint cycles. Start from any element $a,$ and form the sequence $a, \sigma(a), \sigma^2(a), \ldots$ Since $X_n$ is finite the sequence must repeat, and the first repetition returns to $a,$ because $\sigma$ is injective. The terms before this repetition form a cycle. Removing its elements from $X_n$ leaves a smaller set that $\sigma$ maps to itself, and repeating the argument exhausts $X_n.$ The decomposition is unique up to the order of the factors and the choice of starting point inside each cycle. Fixed points correspond to cycles of length 1 and are usually omitted.
+Toda permutação se decompõe em ciclos disjuntos. Comece por qualquer elemento $a,$ e forme a sequência $a, \sigma(a), \sigma^2(a), \ldots$ Como $X_n$ é finito, a sequência deve repetir-se, e a primeira repetição retorna a $a,$ pois $\sigma$ é injetora. Os termos anteriores a essa repetição formam um ciclo. Remover seus elementos de $X_n$ deixa um conjunto menor que $\sigma$ leva em si mesmo, e repetir o argumento esgota $X_n.$ A decomposição é única a menos da ordem dos fatores e da escolha do ponto de partida dentro de cada ciclo. Pontos fixos correspondem a ciclos de comprimento 1 e geralmente são omitidos.
 
-As an example, consider the permutation of $X_6$ given by:
+Como exemplo, considere a permutação de $X_6$ dada por:
 
 $$\rho = \begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 \\[6pt] 3 & 5 & 1 & 4 & 2 & 6 \end{pmatrix}$$
 
-Following 1 gives $1 \mapsto 3 \mapsto 1,$ which closes the cycle $(1\ 3).$ Following 2 gives $2 \mapsto 5 \mapsto 2,$ which closes the cycle $(2\ 5).$ The elements 4 and 6 are fixed. Therefore $\rho = (1\ 3)(2\ 5),$ a product of two disjoint transpositions.
+Seguindo 1, obtemos $1 \mapsto 3 \mapsto 1,$ o que fecha o ciclo $(1\ 3).$ Seguindo 2, obtemos $2 \mapsto 5 \mapsto 2,$ o que fecha o ciclo $(2\ 5).$ Os elementos 4 e 6 são fixos. Portanto $\rho = (1\ 3)(2\ 5),$ um produto de duas transposições disjuntas.
 
-Cycle notation also describes the subgroups of $S_n$ that come from geometry. Label the vertices of a regular $n$-gon with $1, 2, \ldots, n$ in cyclic order. Each symmetry of the polygon permutes the labels, the $n$-cycle $(1\ 2\ \cdots\ n)$ corresponds to the rotation through $2\pi/n,$ and the permutation fixing 1 and reversing the order of the remaining labels corresponds to the reflection in the axis through the first vertex. These two permutations generate the dihedral group $D_n,$ a subgroup of $S_n$ of order $2n.$ For $n = 3$ the subgroup is all of $S_3,$ while for $n \geq 4$ it is proper, because $n!$ exceeds $2n$ in that range.
+A notação de ciclos também descreve os subgrupos de $S_n$ que vêm da geometria. Rotule os vértices de um $n$-ágono regular com $1, 2, \ldots, n$ em ordem cíclica. Cada simetria do polígono permuta os rótulos, o $n$-ciclo $(1\ 2\ \cdots\ n)$ corresponde à rotação de $2\pi/n,$ e a permutação que fixa 1 e inverte a ordem dos rótulos restantes corresponde à reflexão no eixo que passa pelo primeiro vértice. Essas duas permutações geram o grupo diedral $D_n,$ um subgrupo de $S_n$ de ordem $2n.$ Para $n = 3$ o subgrupo é todo o $S_3,$ enquanto para $n \geq 4$ ele é próprio, pois $n!$ excede $2n$ nesse intervalo.
 
-## Order of a permutation
+## Ordem de uma permutação
 
-The cycle decomposition determines the order of a permutation as an element of $S_n.$ Applying a $k$-cycle $j$ times moves each of its elements $j$ places forward along the cycle. The smallest positive value of $j$ that returns every element to its starting position is $k,$ so a $k$-cycle has order $k.$
+A decomposição em ciclos determina a ordem de uma permutação como elemento de $S_n.$ Aplicar um $k$-ciclo $j$ vezes move cada um de seus elementos $j$ posições para frente ao longo do ciclo. O menor valor positivo de $j$ que devolve cada elemento à sua posição inicial é $k,$ logo um $k$-ciclo tem ordem $k.$
 
-For a general permutation $\sigma$ with disjoint cycles of lengths $k_1, k_2, \ldots, k_m,$ the power $\sigma^j$ acts on each cycle independently, because disjoint cycles commute. So $\sigma^j$ is the identity exactly when $j$ is a multiple of every $k_i,$ which gives the order as the least common multiple:
+Para uma permutação geral $\sigma$ com ciclos disjuntos de comprimentos $k_1, k_2, \ldots, k_m,$ a potência $\sigma^j$ age sobre cada ciclo independentemente, pois ciclos disjuntos comutam. Assim, $\sigma^j$ é a identidade exatamente quando $j$ é múltiplo de todo $k_i,$ o que dá a ordem como o mínimo múltiplo comum:
 
 $$\mathrm{ord}(\sigma) = \mathrm{lcm}(k_1, k_2, \ldots, k_m)$$
 
-The permutation $\rho = (1\ 3)(2\ 5)$ has order 2. A permutation of $X_5$ with a disjoint 2-cycle and 3-cycle has order 6, which exceeds the length of either cycle.
+A permutação $\rho = (1\ 3)(2\ 5)$ tem ordem 2. Uma permutação de $X_5$ com um 2-ciclo e um 3-ciclo disjuntos tem ordem 6, que excede o comprimento de qualquer um dos ciclos.
 
-## Transpositions and the sign homomorphism
+## Transposições e o homomorfismo sinal
 
-Every permutation is a product of transpositions. For a single cycle, the required identity is:
+Toda permutação é um produto de transposições. Para um único ciclo, a identidade necessária é:
 
 $$(a_1\ a_2\ \cdots\ a_k) = (a_1\ a_k)(a_1\ a_{k-1}) \cdots (a_1\ a_2)$$
 
-The right side contains $k - 1$ transpositions. It sends $a_1$ to $a_2,$ since only the rightmost factor moves $a_1$ and the others leave $a_2$ fixed. For $2 \leq i \leq k - 1,$ the factors send $a_i$ to $a_1$ and then $a_1$ to $a_{i+1}.$ They send $a_k$ to $a_1.$ Since every permutation is a product of disjoint cycles, every permutation is a product of transpositions.
+O lado direito contém $k - 1$ transposições. Ele envia $a_1$ a $a_2,$ pois apenas o fator mais à direita move $a_1$ e os outros deixam $a_2$ fixo. Para $2 \leq i \leq k - 1,$ os fatores enviam $a_i$ a $a_1$ e depois $a_1$ a $a_{i+1}.$ Eles enviam $a_k$ a $a_1.$ Como toda permutação é um produto de ciclos disjuntos, toda permutação é um produto de transposições.
 
-A factorisation into transpositions need not be unique, and different factorisations can have different numbers of factors. The parity of the number depends only on the permutation. To prove this without choosing a factorisation, consider the polynomial in $n$ variables:
+Uma fatoração em transposições não precisa ser única, e fatorações diferentes podem ter números diferentes de fatores. A paridade do número depende apenas da permutação. Para provar isso sem escolher uma fatoração, considere o polinômio em $n$ variáveis:
 
 $$\Delta = \prod_{1 \leq i < j \leq n} (x_i - x_j)$$
 
-For a permutation $\sigma,$ let $\sigma \cdot \Delta$ be the polynomial obtained by replacing each variable $x_i$ with $x_{\sigma(i)}.$ Every factor $x_{\sigma(i)} - x_{\sigma(j)}$ of the result equals $\pm(x_k - x_l)$ for exactly one pair $k < l,$ and distinct pairs $(i, j)$ give distinct pairs $(k, l)$ because $\sigma$ is injective. The factors of $\sigma \cdot \Delta$ are therefore the factors of $\Delta$ up to sign and up to order, which gives $\sigma \cdot \Delta = \pm\Delta.$ Define:
+Para uma permutação $\sigma,$ seja $\sigma \cdot \Delta$ o polinômio obtido substituindo cada variável $x_i$ por $x_{\sigma(i)}.$ Todo fator $x_{\sigma(i)} - x_{\sigma(j)}$ do resultado é igual a $\pm(x_k - x_l)$ para exatamente um par $k < l,$ e pares distintos $(i, j)$ dão pares distintos $(k, l)$ porque $\sigma$ é injetora. Os fatores de $\sigma \cdot \Delta$ são, portanto, os fatores de $\Delta$ a menos de sinal e a menos de ordem, o que dá $\sigma \cdot \Delta = \pm\Delta.$ Defina:
 
 $$\mathrm{sgn}(\sigma) = \frac{\sigma \cdot \Delta}{\Delta} \in \{\ 1, -1 \ \}$$
 
-The substitution rule satisfies $\sigma \cdot (\tau \cdot \Delta) = (\sigma \circ \tau) \cdot \Delta.$ Since $\tau \cdot \Delta$ is a scalar multiple of $\Delta,$ that scalar is unchanged by the substitution. Hence $\mathrm{sgn}(\sigma \circ \tau) = \mathrm{sgn}(\sigma)\mathrm{sgn}(\tau),$ so $\mathrm{sgn}$ is a homomorphism from $S_n$ to the multiplicative group $\{\ 1, -1 \ \}.$ This homomorphism is the sign homomorphism, and it is surjective for $n \geq 2.$
+A regra de substituição satisfaz $\sigma \cdot (\tau \cdot \Delta) = (\sigma \circ \tau) \cdot \Delta.$ Como $\tau \cdot \Delta$ é um múltiplo escalar de $\Delta,$ esse escalar não é alterado pela substituição. Logo $\mathrm{sgn}(\sigma \circ \tau) = \mathrm{sgn}(\sigma)\mathrm{sgn}(\tau),$ de modo que $\mathrm{sgn}$ é um homomorfismo de $S_n$ no grupo multiplicativo $\{\ 1, -1 \ \}.$ Esse homomorfismo é o homomorfismo sinal, e é sobrejetor para $n \geq 2.$
 
-A transposition has sign $-1.$ Suppose that it exchanges $k$ and $l.$ Every factor involving neither $x_k$ nor $x_l$ is fixed. For each $r \notin \{\ k, l \ \},$ the two factors associated with the pairs $\{\ r, k \ \}$ and $\{\ r, l \ \}$ have a product that is unchanged by the exchange. The factor associated with $\{\ k, l \ \}$ changes sign. Hence the whole polynomial changes sign. Combining this result with a factorisation into transpositions gives $\mathrm{sgn}(\sigma) = (-1)^m$ whenever $\sigma$ is a product of $m$ transpositions.
+Uma transposição tem sinal $-1.$ Suponha que ela troque $k$ e $l.$ Todo fator que não envolve nem $x_k$ nem $x_l$ é fixado. Para cada $r \notin \{\ k, l \ \},$ os dois fatores associados aos pares $\{\ r, k \ \}$ e $\{\ r, l \ \}$ têm um produto que não é alterado pela troca. O fator associado a $\{\ k, l \ \}$ muda de sinal. Logo o polinômio inteiro muda de sinal. Combinando esse resultado com uma fatoração em transposições, obtemos $\mathrm{sgn}(\sigma) = (-1)^m$ sempre que $\sigma$ é um produto de $m$ transposições.
 
-A permutation is even when its sign is 1 and odd when its sign is $-1.$ Since $\mathrm{sgn}(\sigma)$ depends on $\sigma$ alone, any two factorisations of the same permutation into transpositions have numbers of factors with the same parity.
+Uma permutação é par quando seu sinal é 1 e ímpar quando seu sinal é $-1.$ Como $\mathrm{sgn}(\sigma)$ depende apenas de $\sigma,$ quaisquer duas fatorações da mesma permutação em transposições têm números de fatores com a mesma paridade.
 
-> A $k$-cycle is a product of $k - 1$ transpositions, so it is even when $k$ is odd and odd when $k$ is even. The parity of a cycle is opposite to the parity of its length, and the 3-cycle $(1\ 2\ 3)$ is an even permutation.
+> Um $k$-ciclo é um produto de $k - 1$ transposições, logo é par quando $k$ é ímpar e ímpar quando $k$ é par. A paridade de um ciclo é oposta à paridade de seu comprimento, e o 3-ciclo $(1\ 2\ 3)$ é uma permutação par.
 
-## The alternating group
+## O grupo alternado
 
-The kernel of the sign homomorphism is the set of even permutations. This kernel is a normal subgroup of $S_n$ called the alternating group on $n$ elements and denoted $A_n.$
+O núcleo do homomorfismo sinal é o conjunto das permutações pares. Esse núcleo é um subgrupo normal de $S_n$ chamado grupo alternado sobre $n$ elementos e denotado por $A_n.$
 
-For $n \geq 2$ the sign homomorphism is surjective onto a group of order 2, so $A_n$ has index 2 in $S_n.$ Lagrange's theorem gives its order:
+Para $n \geq 2$ o homomorfismo sinal é sobrejetor sobre um grupo de ordem 2, logo $A_n$ tem índice 2 em $S_n.$ O teorema de Lagrange dá sua ordem:
 
 $$|A_n| = \frac{n!}{2}$$
 
-The odd permutations form the other coset, which is $(1\ 2)A_n.$ If $\pi$ is odd, then $(1\ 2) \circ \pi$ is even, so $\pi$ belongs to $(1\ 2)A_n,$ and conversely every element of that coset is odd. The set of odd permutations is therefore not a subgroup, since it does not contain the identity.
+As permutações ímpares formam a outra classe lateral, que é $(1\ 2)A_n.$ Se $\pi$ é ímpar, então $(1\ 2) \circ \pi$ é par, logo $\pi$ pertence a $(1\ 2)A_n,$ e reciprocamente todo elemento dessa classe lateral é ímpar. O conjunto das permutações ímpares, portanto, não é um subgrupo, pois não contém a identidade.
 
-As an example, $A_3$ has order 3 and consists of the identity together with the two 3-cycles $(1\ 2\ 3)$ and $(1\ 3\ 2),$ so it is cyclic. The group $A_4$ has order 12 and is a counterexample to the converse of Lagrange's theorem, since it has no subgroup of order 6.
+Como exemplo, $A_3$ tem ordem 3 e consiste na identidade junto com os dois 3-ciclos $(1\ 2\ 3)$ e $(1\ 3\ 2),$ logo é cíclico. O grupo $A_4$ tem ordem 12 e é um contraexemplo à recíproca do teorema de Lagrange, pois não possui subgrupo de ordem 6.
 
-## Conjugacy and cycle type
+## Conjugação e tipo de ciclo
 
-Conjugation in $S_n$ relabels the entries of each cycle. For a permutation $\pi$ and a cycle $(a_1\ a_2\ \cdots\ a_k),$ the conjugate is obtained by applying $\pi$ to each entry:
+A conjugação em $S_n$ reetiqueta as entradas de cada ciclo. Para uma permutação $\pi$ e um ciclo $(a_1\ a_2\ \cdots\ a_k),$ o conjugado é obtido aplicando $\pi$ a cada entrada:
 
 $$\pi (a_1\ a_2\ \cdots\ a_k) \pi^{-1} = (\pi(a_1)\ \pi(a_2)\ \cdots\ \pi(a_k))$$
 
-To verify this, apply the left side to $\pi(a_i).$ First $\pi^{-1}$ returns $a_i,$ then the cycle sends it to $a_{i+1},$ and finally $\pi$ sends $a_{i+1}$ to $\pi(a_{i+1}),$ which is the value of the right side. An element outside the cycle on the right is sent by $\pi^{-1}$ outside the original cycle, fixed by that cycle, and returned to its starting point by $\pi.$
+Para verificar isso, aplique o lado esquerdo a $\pi(a_i).$ Primeiro $\pi^{-1}$ retorna $a_i,$ depois o ciclo o envia a $a_{i+1},$ e por fim $\pi$ envia $a_{i+1}$ a $\pi(a_{i+1}),$ que é o valor do lado direito. Um elemento fora do ciclo à direita é enviado por $\pi^{-1}$ para fora do ciclo original, fixado por esse ciclo, e devolvido ao seu ponto de partida por $\pi.$
 
-The cycle type of a permutation is the list of the lengths of its disjoint cycles, written in decreasing order. Conjugation replaces each cycle by a cycle of the same length, so it preserves the cycle type. Conversely two permutations with the same cycle type are conjugate. Define $\pi$ by mapping each entry of the first cycle decomposition to the corresponding entry of the second. The formula above then shows that $\pi$ conjugates the first permutation into the second. The conjugacy classes of $S_n$ are therefore in bijection with the cycle types, that is, with the partitions of the integer $n.$
+O tipo de ciclo de uma permutação é a lista dos comprimentos de seus ciclos disjuntos, escrita em ordem decrescente. A conjugação substitui cada ciclo por um ciclo de mesmo comprimento, logo preserva o tipo de ciclo. Reciprocamente, duas permutações com o mesmo tipo de ciclo são conjugadas. Defina $\pi$ mapeando cada entrada da primeira decomposição em ciclos para a entrada correspondente da segunda. A fórmula acima mostra então que $\pi$ conjuga a primeira permutação na segunda. As classes de conjugação de $S_n$ estão, portanto, em bijeção com os tipos de ciclo, isto é, com as partições do inteiro $n.$
 
-The five partitions of 4 correspond to the five conjugacy classes of $S_4:$ the identity, the six transpositions, the three products of two disjoint transpositions, the eight 3-cycles, and the six 4-cycles. Their total is 24, the order of the group.
+As cinco partições de 4 correspondem às cinco classes de conjugação de $S_4:$ a identidade, as seis transposições, os três produtos de duas transposições disjuntas, os oito 3-ciclos e os seis 4-ciclos. O total é 24, a ordem do grupo.
 
-> Every normal subgroup of $S_n$ is a union of conjugacy classes, although not every union of conjugacy classes is a subgroup. In $S_4,$ the identity and the three products of two disjoint transpositions form a subgroup of order 4. This subgroup is normal and isomorphic to the Klein four-group.
+> Todo subgrupo normal de $S_n$ é uma união de classes de conjugação, embora nem toda união de classes de conjugação seja um subgrupo. Em $S_4,$ a identidade e os três produtos de duas transposições disjuntas formam um subgrupo de ordem 4. Esse subgrupo é normal e isomorfo ao grupo de Klein.

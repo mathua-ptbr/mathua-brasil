@@ -1,21 +1,21 @@
-# Sard's theorem
+# Teorema de Sard
 
-Sard's theorem says the set of critical values of a smooth map has measure zero. Its dimension is bounded by the dimension of the source minus one.
+O teorema de Sard diz que o conjunto dos valores críticos de uma aplicação suave tem medida nula. Sua dimensão é limitada pela dimensão da fonte menos um.
 
-## The dimension bound
+## A limitação de dimensão
 
-For a smooth map from an \(m\)-manifold to an \(n\)-manifold, the critical values have dimension at most \(m - 1\). A smooth real-valued function on a surface has critical values of dimension at most one.
+Para uma aplicação suave de uma variedade \(m\)-dimensional em uma variedade \(n\)-dimensional, os valores críticos têm dimensão no máximo \(m - 1\). Uma função suave de valor real sobre uma superfície tem valores críticos de dimensão no máximo um.
 
-## Codimension
+## Codimensão
 
-The critical set has codimension at least one in the source when the map is not constant on a component. That codimension is what makes the critical values negligible.
+O conjunto crítico tem codimensão pelo menos um na fonte quando a aplicação não é constante em uma componente. É essa codimensão que torna os valores críticos desprezíveis.
 
-## Measure zero
+## Medida nula
 
-The critical values form a set of measure zero in the target. Almost every regular value is therefore not critical, which is why transversality arguments start from Sard.
+Os valores críticos formam um conjunto de medida nula no contradomínio. Quase todo valor regular, portanto, não é crítico, e é por isso que os argumentos de transversalidade partem do teorema de Sard.
 
-To check your understanding, subtract one from the source dimension, compute the codimension and state the measure.
+Para verificar sua compreensão, subtraia um da dimensão da fonte, calcule a codimensão e indique a medida.
 
-Sard turns a dimension count into a genericity statement.
+Sard transforma uma contagem de dimensão em uma afirmação de genericidade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

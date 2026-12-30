@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Read v as dx/dt and a as dv/dt",
-      "Link the sign of v to direction of motion",
-      "Link the sign of a to speeding vs slowing"
+      "Ler v como dx/dt e a como dv/dt",
+      "Relacionar o sinal de v à direção do movimento",
+      "Relacionar o sinal de a a acelerar versus frear"
     ]
   },
   {
-    "label": "Velocity",
-    "section": "Velocity",
+    "label": "Velocidade",
+    "section": "Velocidade",
     "subgoals": [
-      "Differentiate x(t) to get v(t)",
-      "Evaluate v at the given instant",
-      "Read the sign as forward vs backward"
+      "Derivar x(t) para obter v(t)",
+      "Calcular v no instante dado",
+      "Interpretar o sinal como para frente versus para trás"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Differentiate the position polynomial term by term",
-      "Plug t = 2 into v(t)",
-      "Compare v(2) against average velocity"
+      "Derivar o polinômio da posição termo a termo",
+      "Substituir t = 2 em v(t)",
+      "Comparar v(2) com a velocidade média"
     ]
   }
 ]

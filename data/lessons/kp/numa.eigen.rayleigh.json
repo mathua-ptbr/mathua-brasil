@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Compute the quotient",
-      "Use the weighted average",
-      "Show scaling invariance"
+      "Calcular o quociente",
+      "Usar a média ponderada",
+      "Mostrar a invariância por escala"
     ]
   },
   {
-    "label": "Stationarity",
-    "section": "Stationarity",
+    "label": "Estacionariedade",
+    "section": "Estacionariedade",
     "subgoals": [
-      "Set the gradient to zero",
-      "Recognise an eigenvector",
-      "Read the eigenvalue"
+      "Igualar o gradiente a zero",
+      "Reconhecer um autovetor",
+      "Identificar o autovalor"
     ]
   },
   {
-    "label": "Convergence rate",
-    "section": "Convergence rate",
+    "label": "Taxa de convergência",
+    "section": "Taxa de convergência",
     "subgoals": [
-      "Compare the eigenvalue ratio",
-      "State the quotient rate",
-      "Explain the acceleration"
+      "Comparar a razão dos autovalores",
+      "Enunciar a taxa do quociente",
+      "Explicar a aceleração"
     ]
   }
 ]

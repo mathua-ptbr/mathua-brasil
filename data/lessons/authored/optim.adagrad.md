@@ -1,21 +1,21 @@
-# Adaptive step sizes
+# Tamanhos de passo adaptativos
 
-Adagrad divides each coordinate's step by the square root of its accumulated squared gradients. Frequently used coordinates slow down.
+O Adagrad divide o passo de cada coordenada pela raiz quadrada dos gradientes quadrados acumulados. Coordenadas usadas com frequência desaceleram.
 
-## The accumulator
+## O acumulador
 
-The accumulator adds the square of each gradient coordinate. The step for a coordinate is the base step times the gradient divided by the square root of the accumulator.
+O acumulador soma o quadrado de cada coordenada do gradiente. O passo de uma coordenada é o passo base vezes o gradiente dividido pela raiz quadrada do acumulador.
 
-## The effect
+## O efeito
 
-A coordinate with a large history takes small steps, which suits sparse features. The accumulator only grows, so the step eventually becomes very small.
+Uma coordenada com um histórico grande dá passos pequenos, o que é adequado para características esparsas. O acumulador só cresce, então o passo acaba se tornando muito pequeno.
 
-## A scalar case
+## Um caso escalar
 
-In one dimension the accumulated step after many equal gradients is the base step divided by the square root of the count. That is a diminishing schedule produced automatically.
+Em uma dimensão, o passo acumulado após muitos gradientes iguais é o passo base dividido pela raiz quadrada da contagem. Isso é um cronograma decrescente produzido automaticamente.
 
-To check your understanding, update the accumulator, explain a slowed coordinate and take equal gradients.
+Para verificar seu entendimento, atualize o acumulador, explique uma coordenada desacelerada e tome gradientes iguais.
 
-Adagrad is a per-coordinate step size learned from the gradient history.
+O Adagrad é um tamanho de passo por coordenada aprendido a partir do histórico do gradiente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

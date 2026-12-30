@@ -1,55 +1,55 @@
-# Enthalpy and Joule-Thomson throttling
+# Entalpia e estrangulamento de Joule-Thomson
 
-Most laboratory chemical reactions, phase transitions and open-flow devices operate at constant pressure rather than constant volume. Because part of the heat supplied at constant pressure goes into pushing back the atmosphere ($P\Delta V$), combining internal energy with the flow-work term $PV$ produces a state function — enthalpy $H$ — whose change equals heat directly at constant pressure. Equally important, steady adiabatic throttling of a real gas through a valve or porous plug conserves enthalpy and underpins industrial gas liquefaction.
+A maioria das reações químicas de laboratório, transições de fase e dispositivos de fluxo aberto opera a pressão constante em vez de volume constante. Como parte do calor fornecido a pressão constante é usada para empurrar a atmosfera ($P\Delta V$), combinar a energia interna com o termo de trabalho de fluxo $PV$ produz uma função de estado — a entalpia $H$ — cuja variação é igual ao calor diretamente a pressão constante. Igualmente importante, o estrangulamento adiabático em regime estacionário de um gás real através de uma válvula ou plugue poroso conserva a entalpia e sustenta a liquefação industrial de gases.
 
-## Enthalpy definition and constant-pressure heat
+## Definição de entalpia e calor a pressão constante
 
-Enthalpy is defined by $H = U + PV$. Taking a differential gives $dH = dU + P\,dV + V\,dP$. Using the first law $dU = \delta Q - P\,dV$ (for $P\,dV$ work only) yields
+A entalpia é definida por $H = U + PV$. Tomando a diferencial, obtém-se $dH = dU + P\,dV + V\,dP$. Usando a primeira lei $dU = \delta Q - P\,dV$ (apenas para trabalho $P\,dV$), obtém-se
 $$dH = \delta Q + V\,dP.$$
-At constant pressure ($dP = 0$), $\Delta H = Q_P$. For an ideal gas, $H = U + nRT$ depends only on temperature, so $\Delta H = n C_P \Delta T$ for every process.
+A pressão constante ($dP = 0$), $\Delta H = Q_P$. Para um gás ideal, $H = U + nRT$ depende apenas da temperatura, de modo que $\Delta H = n C_P \Delta T$ para qualquer processo.
 
-## Isenthalpic Joule-Thomson temperature change
+## Variação de temperatura isentálpica de Joule-Thomson
 
-In a Joule-Thomson expansion, gas flows steadily through a thermally insulated porous plug from high pressure $P_1$ to lower pressure $P_2$. Because enthalpy is conserved ($H_1 = H_2$), the temperature response to a small pressure drop $\Delta P = P_2 - P_1 < 0$ is governed by the **Joule-Thomson coefficient**:
+Em uma expansão de Joule-Thomson, o gás flui em regime estacionário através de um plugue poroso termicamente isolado, de alta pressão $P_1$ para pressão mais baixa $P_2$. Como a entalpia é conservada ($H_1 = H_2$), a resposta da temperatura a uma pequena queda de pressão $\Delta P = P_2 - P_1 < 0$ é governada pelo **coeficiente de Joule-Thomson**:
 $$\mu_{\text{JT}} = \left(\frac{\partial T}{\partial P}\right)_H, \qquad \Delta T \approx \mu_{\text{JT}}\,\Delta P.$$
-Since $\Delta P < 0$, the gas cools ($\Delta T < 0$) when $\mu_{\text{JT}} > 0$ and warms ($\Delta T > 0$) when $\mu_{\text{JT}} < 0$.
+Como $\Delta P < 0$, o gás esfria ($\Delta T < 0$) quando $\mu_{\text{JT}} > 0$ e aquece ($\Delta T > 0$) quando $\mu_{\text{JT}} < 0$.
 
-## Joule-Thomson coefficient and inversion temperature
+## Coeficiente de Joule-Thomson e temperatura de inversão
 
-Thermodynamic identities express $\mu_{\text{JT}}$ in terms of measurable equation-of-state derivatives:
+Identidades termodinâmicas expressam $\mu_{\text{JT}}$ em termos de derivadas mensuráveis da equação de estado:
 $$\mu_{\text{JT}} = \frac{1}{C_P}\left[T\left(\frac{\partial v}{\partial T}\right)_P - v\right].$$
-For a low-density van der Waals gas, $v \approx RT/P + b - a/(RT)$, which yields
+Para um gás de van der Waals de baixa densidade, $v \approx RT/P + b - a/(RT)$, o que fornece
 $$\mu_{\text{JT}} \approx \frac{1}{C_P}\left(\frac{2a}{RT} - b\right), \qquad T_{\text{inv}} = \frac{2a}{Rb}.$$
-Below the inversion temperature $T_{\text{inv}}$, attractive potential energy gained during expansion lowers kinetic energy and cools the gas; above $T_{\text{inv}}$, excluded-volume work warms the gas.
+Abaixo da temperatura de inversão $T_{\text{inv}}$, a energia potencial atrativa ganha durante a expansão reduz a energia cinética e esfria o gás; acima de $T_{\text{inv}}$, o trabalho de volume excluído aquece o gás.
 
-## Definition
+## Definição
 
-**Enthalpy** is the extensive state function $H = U + PV$ (SI unit: joule, $\text{J}$; dimension $\text{M L}^2\text{T}^{-2}$). The **Joule-Thomson coefficient** $\mu_{\text{JT}} = (\partial T / \partial P)_H$ has SI units $\text{K/Pa}$ (dimension $\Theta \text{M}^{-1}\text{L}\text{T}^2$). Sign conventions follow $\Delta U = Q - W$ with $W = \int P\,dV$.
+**Entalpia** é a função de estado extensiva $H = U + PV$ (unidade SI: joule, $\text{J}$; dimensão $\text{M L}^2\text{T}^{-2}$). O **coeficiente de Joule-Thomson** $\mu_{\text{JT}} = (\partial T / \partial P)_H$ tem unidades SI $\text{K/Pa}$ (dimensão $\Theta \text{M}^{-1}\text{L}\text{T}^2$). As convenções de sinal seguem $\Delta U = Q - W$ com $W = \int P\,dV$.
 
-## Derivation
+## Dedução
 
-Consider a parcel of gas of volume $V_1$ pushed into an insulated porous plug by constant upstream pressure $P_1$ and emerging on the downstream side with volume $V_2$ against constant pressure $P_2$. The net work done *by* the parcel is $W = P_2 V_2 - P_1 V_1$. Because the plug is adiabatic ($Q = 0$), the first law $\Delta U = Q - W$ gives
+Considere uma porção de gás de volume $V_1$ empurrada para dentro de um plugue poroso isolado por uma pressão a montante constante $P_1$ e emergindo a jusante com volume $V_2$ contra pressão constante $P_2$. O trabalho líquido realizado *pela* porção é $W = P_2 V_2 - P_1 V_1$. Como o plugue é adiabático ($Q = 0$), a primeira lei $\Delta U = Q - W$ fornece
 $$U_2 - U_1 = -(P_2 V_2 - P_1 V_1) \implies U_1 + P_1 V_1 = U_2 + P_2 V_2 \implies H_1 = H_2.$$
-Now expand $dH(T, P) = C_P\,dT + (\partial H/\partial P)_T\,dP = 0$ along an isenthalp to get $\mu_{\text{JT}} = -(\partial H/\partial P)_T / C_P$. Using the thermodynamic identity $(\partial H/\partial P)_T = V - T(\partial V/\partial T)_P$ (from $dH = T\,dS + V\,dP$ and the Maxwell relation $(\partial S/\partial P)_T = -(\partial V/\partial T)_P$) immediately yields $\mu_{\text{JT}} = [T(\partial V/\partial T)_P - V]/C_P$.
+Agora expanda $dH(T, P) = C_P\,dT + (\partial H/\partial P)_T\,dP = 0$ ao longo de uma isentálpica para obter $\mu_{\text{JT}} = -(\partial H/\partial P)_T / C_P$. Usando a identidade termodinâmica $(\partial H/\partial P)_T = V - T(\partial V/\partial T)_P$ (a partir de $dH = T\,dS + V\,dP$ e da relação de Maxwell $(\partial S/\partial P)_T = -(\partial V/\partial T)_P$), obtém-se imediatamente $\mu_{\text{JT}} = [T(\partial V/\partial T)_P - V]/C_P$.
 
-## Worked example
+## Exemplo resolvido
 
-Nitrogen gas at $T = 300\text{ K}$ has $C_P = 29.1\text{ J/(mol}\cdot\text{K)}$ and $\mu_{\text{JT}} = 2.50 \times 10^{-6}\text{ K/Pa}$. It is throttled adiabatically from $P_1 = 5.0\text{ MPa}$ to $P_2 = 1.0\text{ MPa}$. Estimate $\Delta T$, and compute the van der Waals inversion temperature using $a = 0.137\text{ Pa}\cdot\text{m}^6/\text{mol}^2$, $b = 3.87 \times 10^{-5}\text{ m}^3/\text{mol}$ and $R = 8.314\text{ J/(mol}\cdot\text{K)}$.
+O gás nitrogênio a $T = 300\text{ K}$ tem $C_P = 29.1\text{ J/(mol}\cdot\text{K)}$ e $\mu_{\text{JT}} = 2.50 \times 10^{-6}\text{ K/Pa}$. Ele é estrangulado adiabaticamente de $P_1 = 5.0\text{ MPa}$ para $P_2 = 1.0\text{ MPa}$. Estime $\Delta T$ e calcule a temperatura de inversão de van der Waals usando $a = 0.137\text{ Pa}\cdot\text{m}^6/\text{mol}^2$, $b = 3.87 \times 10^{-5}\text{ m}^3/\text{mol}$ e $R = 8.314\text{ J/(mol}\cdot\text{K)}$.
 
-The pressure change is $\Delta P = 1.0\text{ MPa} - 5.0\text{ MPa} = -4.0 \times 10^6\text{ Pa}$, giving
+A variação de pressão é $\Delta P = 1.0\text{ MPa} - 5.0\text{ MPa} = -4.0 \times 10^6\text{ Pa}$, o que fornece
 $$\Delta T \approx \mu_{\text{JT}}\,\Delta P = (2.50 \times 10^{-6}\text{ K/Pa})(-4.0 \times 10^6\text{ Pa}) = -10.0\text{ K}.$$
-Dimensional check: $(\text{K/Pa})\cdot\text{Pa} = \text{K}$, and the negative sign confirms cooling. The low-pressure inversion temperature is
+Verificação dimensional: $(\text{K/Pa})\cdot\text{Pa} = \text{K}$, e o sinal negativo confirma o resfriamento. A temperatura de inversão a baixa pressão é
 $$T_{\text{inv}} = \frac{2a}{Rb} = \frac{2(0.137)}{8.314 \times 3.87 \times 10^{-5}} = 852\text{ K}.$$
-Because $300\text{ K} < 852\text{ K}$, nitrogen cools upon throttling at room temperature.
+Como $300\text{ K} < 852\text{ K}$, o nitrogênio esfria ao ser estrangulado à temperatura ambiente.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For an ideal gas, $v = RT/P$ gives $T(\partial v/\partial T)_P - v = 0$, so $\mu_{\text{JT}} = 0$ identically: an ideal gas experiences zero temperature change during throttling. At very high pressures where $v$ approaches $b$, the low-density approximation $T_{\text{inv}} = 2a/(Rb)$ breaks down and the full inversion curve closes into a loop in the $P$-$T$ plane. Also, throttling is intrinsically irreversible (entropy increases even though $H$ is conserved), so $H$ is equal at endpoints rather than constant along a reversible path.
+Para um gás ideal, $v = RT/P$ fornece $T(\partial v/\partial T)_P - v = 0$, de modo que $\mu_{\text{JT}} = 0$ identicamente: um gás ideal não sofre variação de temperatura durante o estrangulamento. A pressões muito altas, em que $v$ se aproxima de $b$, a aproximação de baixa densidade $T_{\text{inv}} = 2a/(Rb)$ deixa de valer e a curva de inversão completa se fecha em um laço no plano $P$-$T$. Além disso, o estrangulamento é intrinsecamente irreversível (a entropia aumenta mesmo que $H$ seja conservada), de modo que $H$ é igual nos extremos, e não constante ao longo de um caminho reversível.
 
-### Common mistake
+### Erro comum
 
-Assuming that Joule-Thomson throttling always cools a gas fails dramatically for helium and hydrogen at room temperature: because their inversion temperatures are below $300\text{ K}$ ($T_{\text{inv}} \approx 40\text{ K}$ for He and $202\text{ K}$ for $\text{H}_2$), throttling them at room temperature actually *warms* them and requires precooling before liquefaction.
+Supor que o estrangulamento de Joule-Thomson sempre resfria um gás falha drasticamente para o hélio e o hidrogênio à temperatura ambiente: como suas temperaturas de inversão estão abaixo de $300\text{ K}$ ($T_{\text{inv}} \approx 40\text{ K}$ para o He e $202\text{ K}$ para o $\text{H}_2$), estrangulá-los à temperatura ambiente na verdade os *aquece* e exige pré-resfriamento antes da liquefação.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Heat capacities at constant volume and pressure. It leads directly to Gibbs free energy and constant-T-P equilibrium and Clausius-Clapeyron coexistence slope.
+Esta aula se baseia em Capacidades térmicas a volume e pressão constantes. Ela leva diretamente à energia livre de Gibbs e ao equilíbrio a T e P constantes e à inclinação de coexistência de Clausius-Clapeyron.

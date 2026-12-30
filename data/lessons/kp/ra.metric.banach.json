@@ -1,29 +1,29 @@
 [
   {
-    "label": "Completeness test",
-    "section": "Completeness test",
+    "label": "Teste de completude",
+    "section": "Teste de completude",
     "subgoals": [
-      "Write the governing relation for banach spaces",
-      "Substitute the given values in the completeness test step",
-      "Simplify and state the completeness test result"
+      "Escrever a relação que rege os espaços de Banach",
+      "Substituir os valores dados na etapa do teste de completude",
+      "Simplificar e enunciar o resultado do teste de completude"
     ]
   },
   {
-    "label": "Cauchy sequences",
-    "section": "Cauchy sequences",
+    "label": "Sequências de Cauchy",
+    "section": "Sequências de Cauchy",
     "subgoals": [
-      "Write the governing relation for banach spaces",
-      "Substitute the given values in the cauchy sequences step",
-      "Simplify and state the cauchy sequences result"
+      "Escrever a relação que rege os espaços de Banach",
+      "Substituir os valores dados na etapa das sequências de Cauchy",
+      "Simplificar e enunciar o resultado das sequências de Cauchy"
     ]
   },
   {
-    "label": "Finite-dimensional example",
-    "section": "Finite-dimensional example",
+    "label": "Exemplo em dimensão finita",
+    "section": "Exemplo de dimensão finita",
     "subgoals": [
-      "Write the governing relation for banach spaces",
-      "Substitute the given values in the finite-dimensional example step",
-      "Simplify and state the finite-dimensional example result"
+      "Escrever a relação que rege os espaços de Banach",
+      "Substituir os valores dados na etapa do exemplo em dimensão finita",
+      "Simplificar e enunciar o resultado do exemplo em dimensão finita"
     ]
   }
 ]

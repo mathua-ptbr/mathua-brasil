@@ -1,29 +1,29 @@
 [
   {
-    "label": "Spectral theorem and continuous functional calculus",
-    "section": "Spectral theorem and continuous functional calculus",
+    "label": "Teorema espectral e cálculo funcional contínuo",
+    "section": "Teorema espectral e cálculo funcional contínuo",
     "subgoals": [
-      "State the spectral theorem for a bounded self-adjoint operator",
-      "Use the continuous functional calculus to compute ||p(A)||",
-      "Verify that the spectrum of a self-adjoint operator is real"
+      "Enunciar o teorema espectral para um operador autoadjunto limitado",
+      "Usar o cálculo funcional contínuo para calcular ||p(A)||",
+      "Verificar que o espectro de um operador autoadjunto é real"
     ]
   },
   {
-    "label": "Spectral measure and quadratic forms",
-    "section": "Spectral measure and quadratic forms",
+    "label": "Medida espectral e formas quadráticas",
+    "section": "Medida espectral e formas quadráticas",
     "subgoals": [
-      "Evaluate a spectral integral for a quadratic form",
-      "Compute weights from vector coordinates in a diagonal example",
-      "Relate ||A|| to the supremum of the spectrum"
+      "Calcular uma integral espectral para uma forma quadrática",
+      "Calcular pesos a partir das coordenadas de um vetor em um exemplo diagonal",
+      "Relacionar ||A|| ao supremo do espectro"
     ]
   },
   {
-    "label": "Traces, powers and projections",
-    "section": "Traces, powers and projections",
+    "label": "Traços, potências e projeções",
+    "section": "Traços, potências e projeções",
     "subgoals": [
-      "Compute traces of powers from spectral eigenvalues",
-      "Interpret spectral projections as orthogonal eigenspace projections",
-      "Explain why the theorem extends to unbounded self-adjoint operators with domains"
+      "Calcular traços de potências a partir dos autovalores espectrais",
+      "Interpretar as projeções espectrais como projeções ortogonais sobre autoespaços",
+      "Explicar por que o teorema se estende a operadores autoadjuntos não limitados com domínios"
     ]
   }
 ]

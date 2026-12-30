@@ -1,19 +1,19 @@
-# KKT linear solvers
+# Solucionadores lineares KKT
 
-A constrained Newton step is a linear system with the KKT matrix. The matrix is symmetric and indefinite, so a Cholesky factorisation does not apply and a direct solver must tolerate a zero diagonal block.
+Um passo de Newton com restrições é um sistema linear com a matriz KKT. A matriz é simétrica e indefinida, então uma fatoração de Cholesky não se aplica e um solucionador direto deve tolerar um bloco diagonal nulo.
 
-## Block elimination
+## Eliminação de blocos
 
-The primal block is eliminated first when it is invertible, which leaves a smaller system in the multipliers. That system is the Schur complement, and it is positive definite when the constraints are independent and the primal block is positive definite.
+O bloco primal é eliminado primeiro quando é invertível, o que deixa um sistema menor nos multiplicadores. Esse sistema é o complemento de Schur, e é positivo definido quando as restrições são independentes e o bloco primal é positivo definido.
 
-## Symmetric indefinite factorisation
+## Fatoração simétrica indefinida
 
-An LDL factorisation with symmetric pivoting handles the full KKT matrix without elimination. The pivoting keeps the factorisation stable, and the inertia of the diagonal block reveals whether the reduced Hessian is correct.
+Uma fatoração LDL com pivoteamento simétrico trata a matriz KKT completa sem eliminação. O pivoteamento mantém a fatoração estável, e a inércia do bloco diagonal revela se a Hessiana reduzida está correta.
 
-## Which to choose
+## Qual escolher
 
-Block elimination is faster when the primal block factorises cheaply and the multiplier count is small. The indefinite factorisation is more robust when the primal block is singular or the constraints are nearly dependent.
+A eliminação de blocos é mais rápida quando o bloco primal se fatora a baixo custo e o número de multiplicadores é pequeno. A fatoração indefinida é mais robusta quando o bloco primal é singular ou as restrições são quase dependentes.
 
-To check your understanding, eliminate the primal block, factor the full matrix and count multipliers.
+Para verificar seu entendimento, elimine o bloco primal, fatore a matriz completa e conte os multiplicadores.
 
-The KKT solve is the inner loop of every second-order constrained method, and the choice between elimination and indefinite factorisation decides its robustness.
+A resolução KKT é o laço interno de todo método de segunda ordem com restrições, e a escolha entre eliminação e fatoração indefinida decide sua robustez.

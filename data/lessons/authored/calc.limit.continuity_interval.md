@@ -1,21 +1,21 @@
-# Intervals of continuity
+# Intervalos de continuidade
 
-Most familiar functions are continuous wherever they are defined. Finding the intervals of continuity therefore starts with finding the domain, then checking whether the domain breaks into separate pieces.
+A maioria das funções conhecidas é contínua onde quer que esteja definida. Encontrar os intervalos de continuidade começa, portanto, por encontrar o domínio e, em seguida, verificar se o domínio se divide em partes separadas.
 
-## Denominators exclude points
+## Denominadores excluem pontos
 
-A rational function is continuous wherever its denominator is nonzero. Set the denominator equal to zero and solve. Each solution is a point removed from the domain, and the function is continuous on the intervals between them.
+Uma função racional é contínua onde quer que seu denominador seja diferente de zero. Iguale o denominador a zero e resolva. Cada solução é um ponto retirado do domínio, e a função é contínua nos intervalos entre eles.
 
-For \(1/(x-3)\), the only gap is \(x=3\). The function is continuous on \((-\infty,3)\) and on \((3,\infty)\), but not across the gap. The point itself is not in the domain, so continuity there is not a question.
+Para \(1/(x-3)\), a única lacuna é \(x=3\). A função é contínua em \((-\infty,3)\) e em \((3,\infty)\), mas não através da lacuna. O ponto em si não pertence ao domínio, então a continuidade ali não é uma questão.
 
-## Domains with endpoints
+## Domínios com extremidades
 
-A square root requires a nonnegative radicand. The solution of the inequality is a closed interval, and the function is continuous on that interval from its left endpoint onward. The endpoint belongs to the domain even though the derivative may fail there.
+Uma raiz quadrada exige um radicando não negativo. A solução da inequação é um intervalo fechado, e a função é contínua nesse intervalo a partir de sua extremidade esquerda. A extremidade pertence ao domínio, ainda que a derivada possa não existir ali.
 
-A logarithm requires a positive argument, which gives an open interval. The endpoint is excluded, so the interval of continuity is open at that end. Reading the domain carefully prevents adding or dropping an endpoint.
+Um logaritmo exige um argumento positivo, o que dá um intervalo aberto. A extremidade é excluída, então o intervalo de continuidade é aberto nessa extremidade. Ler o domínio com atenção evita acrescentar ou omitir uma extremidade.
 
-## Several gaps at once
+## Várias lacunas ao mesmo tempo
 
-A denominator with several factors removes several points. The domain splits into more intervals, and the function is continuous on each one separately. A repeated factor removes the point once; it does not create a second gap.
+Um denominador com vários fatores remove vários pontos. O domínio se divide em mais intervalos, e a função é contínua em cada um deles separadamente. Um fator repetido remove o ponto uma única vez; ele não cria uma segunda lacuna.
 
-A function built from several pieces can also have a gap at a boundary where the pieces disagree. In that case the domain may be connected while the graph is not. Continuity is about the values, not only about where the formula is defined.
+Uma função construída a partir de várias partes também pode ter uma lacuna em uma fronteira onde as partes não coincidem. Nesse caso, o domínio pode ser conexo enquanto o gráfico não é. A continuidade diz respeito aos valores, não apenas a onde a fórmula está definida.

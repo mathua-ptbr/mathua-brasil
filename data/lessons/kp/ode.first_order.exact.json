@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solution Method",
-    "section": "Solution Method",
+    "label": "Método de solução",
+    "section": "Método de Resolução",
     "subgoals": [
-      "Check dM/dy against dN/dx",
-      "Integrate M dx plus h(y)",
-      "Fix h(y) from dpsi/dy = N"
+      "Verificar dM/dy em relação a dN/dx",
+      "Integrar M dx mais h(y)",
+      "Determinar h(y) a partir de dpsi/dy = N"
     ]
   },
   {
-    "label": "Worked exact solve",
-    "section": "Solution Method",
+    "label": "Resolução exata passo a passo",
+    "section": "Método de Resolução",
     "subgoals": [
-      "Verify 2x = 2x for (2xy+1, x^2+3y^2)",
-      "Integrate to x^2 y + x + h(y)",
-      "Solve h'(y) = 3y^2 to close psi = C"
+      "Verificar 2x = 2x para (2xy+1, x^2+3y^2)",
+      "Integrar para obter x^2 y + x + h(y)",
+      "Resolver h'(y) = 3y^2 para fechar psi = C"
     ]
   },
   {
-    "label": "Integrating Factors (Nonexact to Exact)",
-    "section": "Integrating Factors (Nonexact to Exact)",
+    "label": "Fatores integrantes (de não exata para exata)",
+    "section": "Fatores Integrantes (de Não Exata para Exata)",
     "subgoals": [
-      "Detect dM/dy != dN/dx failure",
-      "Find mu(x) or mu(y) multiplier",
-      "Re-run the exact method on mu M, mu N"
+      "Detectar a falha dM/dy != dN/dx",
+      "Encontrar o multiplicador mu(x) ou mu(y)",
+      "Reaplicar o método exato em mu M, mu N"
     ]
   }
 ]

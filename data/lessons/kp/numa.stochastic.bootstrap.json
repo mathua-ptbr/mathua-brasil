@@ -1,29 +1,29 @@
 [
   {
-    "label": "The procedure",
-    "section": "The procedure",
+    "label": "O procedimento",
+    "section": "O procedimento",
     "subgoals": [
-      "Resample with replacement",
-      "Recompute the statistic",
-      "Collect the replicates"
+      "Reamostrar com reposição",
+      "Recalcular a estatística",
+      "Coletar as réplicas"
     ]
   },
   {
-    "label": "Standard error",
-    "section": "Standard error",
+    "label": "Erro padrão",
+    "section": "Erro padrão",
     "subgoals": [
-      "Take the replicate spread",
-      "Increase the replicate count",
-      "Compare with the analytic value"
+      "Tomar a dispersão das réplicas",
+      "Aumentar o número de réplicas",
+      "Comparar com o valor analítico"
     ]
   },
   {
-    "label": "Limits",
-    "section": "Limits",
+    "label": "Limitações",
+    "section": "Limites",
     "subgoals": [
-      "Recognise an order statistic",
-      "Handle dependent data",
-      "Use a block scheme"
+      "Reconhecer uma estatística de ordem",
+      "Lidar com dados dependentes",
+      "Usar um esquema de blocos"
     ]
   }
 ]

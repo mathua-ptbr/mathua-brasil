@@ -1,47 +1,47 @@
-# Parallel Gaussian channels and water-filling
+# Canais gaussianos paralelos e preenchimento por água
 
-A parallel Gaussian channel consists of several independent AWGN subchannels that share a total transmit power budget. Optimal allocation is not equal sharing but water-filling, which gives more power to quieter subchannels until active modes share a common water level.
+Um canal gaussiano paralelo consiste em vários subcanais AWGN independentes que compartilham um orçamento total de potência de transmissão. A alocação ótima não é a divisão igualitária, mas o preenchimento por água, que dá mais potência aos subcanais mais silenciosos até que os modos ativos compartilhem um nível de água comum.
 
-## Parallel Gaussian channels and total power constraint
+## Canais gaussianos paralelos e restrição de potência total
 
-Consider $m$ independent real Gaussian subchannels $Y_i=X_i+Z_i$ with $Z_i\sim N(0,N_i)$ and average power constraint $\sum_{i=1}^m \mathbb E[X_i^2]\le P$, with $P_i\ge 0$ and $\sum_i P_i\le P$. The capacity is the sum of per-subchannel capacities:
+Considere $m$ subcanais gaussianos reais independentes $Y_i=X_i+Z_i$ com $Z_i\sim N(0,N_i)$ e restrição de potência média $\sum_{i=1}^m \mathbb E[X_i^2]\le P$, com $P_i\ge 0$ e $\sum_i P_i\le P$. A capacidade é a soma das capacidades de cada subcanal:
 $$C=\max_{P_i\ge0,\ \sum P_i\le P}\sum_{i=1}^m \frac12\log_2\left(1+\frac{P_i}{N_i}\right).$$
-This follows because the subchannels are independent and Gaussian inputs maximize each term given its allocated power. The optimization is a concave resource allocation over a simplex.
+Isso decorre do fato de que os subcanais são independentes e entradas gaussianas maximizam cada termo dada a potência alocada a ele. A otimização é uma alocação de recursos côncava sobre um simplex.
 
-## Water-filling allocation
+## Alocação por preenchimento por água
 
-The Lagrange multiplier condition for an active channel $P_i>0$ requires the marginal gain to be constant:
+A condição do multiplicador de Lagrange para um canal ativo $P_i>0$ exige que o ganho marginal seja constante:
 $$\frac{1}{N_i+P_i}=\nu^{-1},\qquad P_i=(\nu-N_i)^+,$$
-where $\nu$ is the water level chosen so that $\sum_i(\nu-N_i)^+=P$. Channels with noise variance $N_i\ge\nu$ receive zero power and are turned off. For two active channels the closed form is
+onde $\nu$ é o nível de água escolhido de modo que $\sum_i(\nu-N_i)^+=P$. Canais com variância de ruído $N_i\ge\nu$ recebem potência zero e são desligados. Para dois canais ativos, a forma fechada é
 $$\nu=\frac{P+N_1+N_2}{2},\qquad P_1=\frac{P+N_2-N_1}{2},\qquad P_2=\frac{P+N_1-N_2}{2}.$$
-Both are active exactly when $P>|N_1-N_2|$.
+Ambos estão ativos exatamente quando $P>|N_1-N_2|$.
 
-## Capacity of parallel channels
+## Capacidade dos canais paralelos
 
-Once the water-filling powers are known the capacity is the sum $C=\sum_{i:P_i>0}\frac12\log_2(1+P_i/N_i)$. Equal noise variances make water-filling reduce to uniform power allocation $P_i=P/m$. Unequal noise variances make the quiet channels receive more power because their marginal capacity per unit power is larger. The same convex optimization structure recurs for frequency-selective channels, MIMO eigenmodes and colored noise subchannels.
+Uma vez conhecidas as potências do preenchimento por água, a capacidade é a soma $C=\sum_{i:P_i>0}\frac12\log_2(1+P_i/N_i)$. Variâncias de ruído iguais fazem o preenchimento por água reduzir-se à alocação uniforme de potência $P_i=P/m$. Variâncias de ruído desiguais fazem os canais mais silenciosos receberem mais potência, pois sua capacidade marginal por unidade de potência é maior. A mesma estrutura de otimização convexa reaparece para canais seletivos em frequência, autovalores de MIMO e subcanais com ruído colorido.
 
-## Derivation
+## Dedução
 
-For independent real subchannels $Y_i=X_i+Z_i$ with $Z_i\sim N(0,N_i)$ and $\sum_i\mathbb E[X_i^2]\le P$, capacity is bounded by $\sum_i I(X_i;Y_i)\le\sum_i\tfrac12\log_2(1+P_i/N_i)$. Maximizing subject to $P_i\ge0$ and $\sum_i P_i\le P$ gives the Lagrange multiplier condition
+Para subcanais reais independentes $Y_i=X_i+Z_i$ com $Z_i\sim N(0,N_i)$ e $\sum_i\mathbb E[X_i^2]\le P$, a capacidade é limitada por $\sum_i I(X_i;Y_i)\le\sum_i\tfrac12\log_2(1+P_i/N_i)$. Maximizar sujeito a $P_i\ge0$ e $\sum_i P_i\le P$ fornece a condição do multiplicador de Lagrange
 $$\frac{1}{N_i+P_i}=\frac1\nu,\qquad P_i=(\nu-N_i)^+,$$
-where $\nu$ satisfies $\sum_i(\nu-N_i)^+=P$. Any subchannel with $N_i\ge\nu$ receives no power, and the two-channel closed form follows by solving the sum constraint.
+onde $\nu$ satisfaz $\sum_i(\nu-N_i)^+=P$. Qualquer subcanal com $N_i\ge\nu$ não recebe potência, e a forma fechada para dois canais decorre da resolução da restrição de soma.
 
-## Worked example
+## Exemplo resolvido
 
-Take two parallel real Gaussian channels with noise variances $N_1=1$ and $N_2=4$ and total power $P=6$. Since $P>|N_1-N_2|=3$ both channels are active and
+Tome dois canais gaussianos reais paralelos com variâncias de ruído $N_1=1$ e $N_2=4$ e potência total $P=6$. Como $P>|N_1-N_2|=3$, ambos os canais estão ativos e
 $$\nu=\frac{6+1+4}{2}=5.5,\quad P_1=\frac{6+4-1}{2}=4.5,\quad P_2=\frac{6+1-4}{2}=1.5.$$
-The capacity is
-$$C=\tfrac12\log_2\left(1+\frac{4.5}{1}\right)+\tfrac12\log_2\left(1+\frac{1.5}{4}\right)=\tfrac12\log_2 5.5+\tfrac12\log_2 1.375=1.459432\text{ bits per use}.$$
-Equal power allocation $P_1=P_2=3$ instead gives $\tfrac12\log_2 4+\tfrac12\log_2 1.75=1.403678$ bits, strictly lower than water-filling.
+A capacidade é
+$$C=\tfrac12\log_2\left(1+\frac{4.5}{1}\right)+\tfrac12\log_2\left(1+\frac{1.5}{4}\right)=\tfrac12\log_2 5.5+\tfrac12\log_2 1.375=1.459432\text{ bits por uso}.$$
+A alocação igualitária de potência $P_1=P_2=3$ em vez disso dá $\tfrac12\log_2 4+\tfrac12\log_2 1.75=1.403678$ bits, estritamente menor que o preenchimento por água.
 
-## Counterexample
+## Contraexemplo
 
-Equal power allocation is not generally capacity-achieving. With the same noises $N_1=1$, $N_2=4$ and power 6, equal powers give capacity 1.403678 bits per use while water-filling gives 1.459432 bits. The difference is 0.055754 bits per use, obtained by moving power from the noisier second channel to the quieter first channel. Conversely pouring all power into one channel also loses because diminishing returns limit its logarithmic capacity.
+A alocação igualitária de potência não atinge a capacidade em geral. Com os mesmos ruídos $N_1=1$, $N_2=4$ e potência 6, potências iguais dão capacidade 1.403678 bits por uso, enquanto o preenchimento por água dá 1.459432 bits. A diferença é 0.055754 bits por uso, obtida ao mover potência do segundo canal mais ruidoso para o primeiro canal mais silencioso. Por outro lado, despejar toda a potência em um único canal também perde, pois os rendimentos decrescentes limitam sua capacidade logarítmica.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to use water-filling without the positive part $(\nu-N_i)^+$, assigning negative power to noisy channels when the closed form is negative. Another error is to maximize sum of powers rather than use total power constraint equality; unused power never helps so the constraint is tight, but a channel can still receive zero via the positive part.
+Um erro comum é usar o preenchimento por água sem a parte positiva $(\nu-N_i)^+$, atribuindo potência negativa a canais ruidosos quando a forma fechada é negativa. Outro erro é maximizar a soma das potências em vez de usar a igualdade da restrição de potência total; potência não utilizada nunca ajuda, então a restrição é ativa, mas um canal ainda pode receber zero por meio da parte positiva.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on AWGN capacity and convex optimization and leads to colored Gaussian noise, MIMO channels and practical OFDM power loading.
+Esta aula baseia-se na capacidade AWGN e na otimização convexa e leva ao ruído gaussiano colorido, canais MIMO e carregamento prático de potência em OFDM.

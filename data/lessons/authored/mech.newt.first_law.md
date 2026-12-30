@@ -1,45 +1,45 @@
-# Inertia and Newton's first law
+# Inércia e a primeira lei de Newton
 
-Everyday friction makes coasting objects stop, creating the false impression that sustained force is required to keep a body moving. Galileo and Newton overturned this intuition: in the absence of net external interaction, a body maintains a constant velocity forever—whether at rest or gliding at steady speed along a straight line. Newton's first law does far more than state the special case $\mathbf{F} = \mathbf{0}$ of the second law: it defines the class of inertial reference frames in which the laws of Newtonian dynamics take their canonical form without fictitious forces.
+O atrito cotidiano faz com que objetos em movimento retilíneo parem, criando a falsa impressão de que é necessária uma força contínua para manter um corpo em movimento. Galileu e Newton derrubaram essa intuição: na ausência de interação externa resultante, um corpo mantém velocidade constante para sempre — seja em repouso, seja deslizando a velocidade constante ao longo de uma linha reta. A primeira lei de Newton faz muito mais do que enunciar o caso especial $\mathbf{F} = \mathbf{0}$ da segunda lei: ela define a classe de referenciais inerciais nos quais as leis da dinâmica newtoniana assumem sua forma canônica, sem forças fictícias.
 
-## Definition
+## Definição
 
-A reference frame $S$ is an inertial frame if every free particle (one subject to zero net external force, $\sum \mathbf{F}_{\text{ext}} = \mathbf{0}$) moves with constant velocity $\mathbf{v} = \text{const}$ (zero acceleration $\mathbf{a} = \mathbf{0}$). Force $\mathbf{F}$ has dimension $[M][L][T]^{-2}$ and SI unit newton ($\text{N} = \text{kg}\cdot\text{m/s}^2$). Inertia is the intrinsic resistance of a body to changes in velocity, quantified by its inertial mass $m > 0$ ($\text{kg}$, dimension $[M]$). Translational equilibrium occurs whenever $\sum \mathbf{F} = \mathbf{0}$, which holds both for a body at rest ($\mathbf{v} = \mathbf{0}$) and for a body in uniform rectilinear motion ($\mathbf{v} = \mathbf{v}_0 \neq \mathbf{0}$).
+Um referencial $S$ é inercial se toda partícula livre (aquela sujeita a força externa resultante nula, $\sum \mathbf{F}_{\text{ext}} = \mathbf{0}$) se move com velocidade constante $\mathbf{v} = \text{const}$ (aceleração nula $\mathbf{a} = \mathbf{0}$). A força $\mathbf{F}$ tem dimensão $[M][L][T]^{-2}$ e unidade SI newton ($\text{N} = \text{kg}\cdot\text{m/s}^2$). A inércia é a resistência intrínseca de um corpo a variações de velocidade, quantificada por sua massa inercial $m > 0$ ($\text{kg}$, dimensão $[M]$). O equilíbrio de translação ocorre sempre que $\sum \mathbf{F} = \mathbf{0}$, o que vale tanto para um corpo em repouso ($\mathbf{v} = \mathbf{0}$) quanto para um corpo em movimento retilíneo uniforme ($\mathbf{v} = \mathbf{v}_0 \neq \mathbf{0}$).
 
-## Inertial frames and force-free motion
+## Referenciais inerciais e movimento livre de forças
 
-Because any frame $S'$ moving at constant velocity $\mathbf{V}$ relative to an inertial frame $S$ preserves $\mathbf{a}' = \mathbf{a} = \mathbf{0}$, inertial frames form an infinite family connected by Galilean transformations. Conversely, an accelerating elevator or a rotating carousel is noninertial: a free puck released on a spinning turntable appears to curve sideways despite zero real horizontal force, signaling that the frame itself accelerates.
+Como qualquer referencial $S'$ que se move com velocidade constante $\mathbf{V}$ em relação a um referencial inercial $S$ preserva $\mathbf{a}' = \mathbf{a} = \mathbf{0}$, os referenciais inerciais formam uma família infinita conectada por transformações de Galileu. Por outro lado, um elevador em aceleração ou um carrossel em rotação é não inercial: um disco livre solto sobre um prato giratório parece curvar-se lateralmente, apesar de a força horizontal real ser nula, sinalizando que o próprio referencial acelera.
 
-## Translational equilibrium and balancing forces
+## Equilíbrio de translação e forças que se equilibram
 
-When several concurrent forces $\mathbf{F}_1, \mathbf{F}_2, \dots, \mathbf{F}_k$ act on a particle moving at constant velocity in an inertial frame, Newton's first law requires every Cartesian component to vanish separately:
+Quando várias forças concorrentes $\mathbf{F}_1, \mathbf{F}_2, \dots, \mathbf{F}_k$ atuam sobre uma partícula que se move com velocidade constante em um referencial inercial, a primeira lei de Newton exige que cada componente cartesiana se anule separadamente:
 $$\sum_{i=1}^{k} F_{ix} = 0, \qquad \sum_{i=1}^{k} F_{iy} = 0, \qquad \sum_{i=1}^{k} F_{iz} = 0.$$
-Thus any unknown balancing force is uniquely fixed by the negative vector sum of all other forces: $\mathbf{F}_{\text{bal}} = -\sum_{i=1}^{k-1} \mathbf{F}_i$.
+Assim, qualquer força de equilíbrio desconhecida fica unicamente determinada pelo negativo da soma vetorial de todas as outras forças: $\mathbf{F}_{\text{bal}} = -\sum_{i=1}^{k-1} \mathbf{F}_i$.
 
-## Distinguishing zero net force from zero motion
+## Distinguir força resultante nula de movimento nulo
 
-A common operational test of Newton's first law compares two particles with different speeds: a cargo sled pulled across ice at constant $v = 8\text{ m/s}$ against $120\text{ N}$ of kinetic friction experiences the exact same zero net force as a stationary sled with zero pull. Constant velocity implies zero net force, regardless of how large the speed is.
+Um teste operacional comum da primeira lei de Newton compara duas partículas com velocidades diferentes: um trenó de carga puxado sobre o gelo a $v = 8\text{ m/s}$ constante contra $120\text{ N}$ de atrito cinético experimenta exatamente a mesma força resultante nula que um trenó parado sem nenhum puxão. Velocidade constante implica força resultante nula, independentemente de quão grande seja a velocidade.
 
-## Derivation
+## Dedução
 
-Suppose a particle is isolated far from all other matter so $\mathbf{F}_{\text{net}} = \mathbf{0}$ in an inertial frame $S$, giving $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Now transform to a second frame $S'$ moving with arbitrary translational motion $\mathbf{R}(t)$ relative to $S$, so $\mathbf{r}'(t) = \mathbf{r}(t) - \mathbf{R}(t)$. Differentiating twice yields $\ddot{\mathbf{r}}' = -\ddot{\mathbf{R}}(t)$. Hence the free particle obeys Newton's first law ($\ddot{\mathbf{r}}' = \mathbf{0}$) in $S'$ if and only if $\ddot{\mathbf{R}}(t) = \mathbf{0}$, meaning $\mathbf{R}(t) = \mathbf{R}_0 + \mathbf{V}t$ with constant $\mathbf{V}$. This proves the equivalence of Newton's first law and Galilean frame invariance.
+Suponha que uma partícula esteja isolada, longe de toda outra matéria, de modo que $\mathbf{F}_{\text{net}} = \mathbf{0}$ em um referencial inercial $S$, resultando em $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Agora transforme para um segundo referencial $S'$ que se move com movimento de translação arbitrário $\mathbf{R}(t)$ em relação a $S$, de modo que $\mathbf{r}'(t) = \mathbf{r}(t) - \mathbf{R}(t)$. Derivando duas vezes, obtém-se $\ddot{\mathbf{r}}' = -\ddot{\mathbf{R}}(t)$. Portanto, a partícula livre obedece à primeira lei de Newton ($\ddot{\mathbf{r}}' = \mathbf{0}$) em $S'$ se e somente se $\ddot{\mathbf{R}}(t) = \mathbf{0}$, ou seja, $\mathbf{R}(t) = \mathbf{R}_0 + \mathbf{V}t$ com $\mathbf{V}$ constante. Isso prova a equivalência entre a primeira lei de Newton e a invariância de Galileu entre referenciais.
 
-## Worked example
+## Exemplo resolvido
 
-An autonomous inspection drone cruises horizontally at constant velocity $\mathbf{v} = (12, 0, 0)\text{ m/s}$ in still air (an inertial frame with $+x$ forward and $+y$ upward). Three forces act on the drone: gravity $\mathbf{W} = (0, -45, 0)\text{ N}$, aerodynamic drag $\mathbf{F}_d = (-18, 0, 0)\text{ N}$ and rotor thrust $\mathbf{T} = (T_x, T_y, 0)\text{ N}$. Find $T_x$, $T_y$ and the magnitude of the thrust.
+Um drone de inspeção autônomo cruza horizontalmente com velocidade constante $\mathbf{v} = (12, 0, 0)\text{ m/s}$ em ar parado (um referencial inercial com $+x$ para frente e $+y$ para cima). Três forças atuam sobre o drone: a gravidade $\mathbf{W} = (0, -45, 0)\text{ N}$, o arrasto aerodinâmico $\mathbf{F}_d = (-18, 0, 0)\text{ N}$ e o empuxo dos rotores $\mathbf{T} = (T_x, T_y, 0)\text{ N}$. Determine $T_x$, $T_y$ e o módulo do empuxo.
 
-Because velocity is constant, $\mathbf{a} = \mathbf{0}$ and Newton's first law requires $\sum F_x = 0$ and $\sum F_y = 0$. Along $x$: $T_x - 18 = 0 \implies T_x = 18\text{ N}$. Along $y$: $T_y - 45 = 0 \implies T_y = 45\text{ N}$. The thrust magnitude is
-$$\|\mathbf{T}\| = \sqrt{18^2 + 45^2} = \sqrt{324 + 2025} = \sqrt{2349} \approx 48.47\text{ N}.$$
-Dimensional check: each term has SI unit $\text{N} = \text{kg}\cdot\text{m/s}^2$, matching $\|\mathbf{T}\|$.
+Como a velocidade é constante, $\mathbf{a} = \mathbf{0}$ e a primeira lei de Newton exige $\sum F_x = 0$ e $\sum F_y = 0$. Ao longo de $x$: $T_x - 18 = 0 \implies T_x = 18\text{ N}$. Ao longo de $y$: $T_y - 45 = 0 \implies T_y = 45\text{ N}$. O módulo do empuxo é
+$$\|\mathbf{T}\| = \sqrt{18^2 + 45^2} = \sqrt{324 + 2025} = \sqrt{2349} \approx 48,47\text{ N}.$$
+Verificação dimensional: cada termo tem unidade SI $\text{N} = \text{kg}\cdot\text{m/s}^2$, compatível com $\|\mathbf{T}\|$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-If drag vanishes ($F_d \to 0$), horizontal thrust $T_x \to 0$ even though the drone continues cruising at $12\text{ m/s}$ forever. If the drone is instead observed from a truck accelerating forward at $a_0$, a free object accelerates backward at $-a_0$, so the truck is not an inertial frame. On Earth's surface, the laboratory frame is only approximately inertial because planetary rotation introduces tiny Coriolis and centrifugal accelerations of order $0.03\text{ m/s}^2$ or less.
+Se o arrasto se anula ($F_d \to 0$), o empuxo horizontal $T_x \to 0$, mesmo que o drone continue cruzando a $12\text{ m/s}$ para sempre. Se o drone for observado, em vez disso, de um caminhão que acelera para frente com $a_0$, um objeto livre acelera para trás com $-a_0$, logo o caminhão não é um referencial inercial. Na superfície da Terra, o referencial do laboratório é apenas aproximadamente inercial, pois a rotação planetária introduz pequenas acelerações de Coriolis e centrífuga da ordem de $0,03\text{ m/s}^2$ ou menos.
 
-### Common mistake
+### Erro comum
 
-Students frequently assume a forward net force is needed to maintain constant forward velocity, or conclude that a thrust greater than drag is required to cruise at $12\text{ m/s}$. Excess thrust produces acceleration; steady cruising speed requires thrust to equal drag exactly.
+Os estudantes frequentemente supõem que é necessária uma força resultante para frente para manter uma velocidade constante para frente, ou concluem que um empuxo maior que o arrasto é necessário para cruzar a $12\text{ m/s}$. Empuxo em excesso produz aceleração; velocidade de cruzeiro constante exige que o empuxo seja exatamente igual ao arrasto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Galilean relative velocity and frames. It leads directly to Newton's second law and equation of motion and contrasts with Rotating reference frames and fictitious forces.
+Esta aula se apoia na velocidade relativa e nos referenciais de Galileu. Ela leva diretamente à segunda lei de Newton e à equação do movimento, e contrasta com referenciais em rotação e forças fictícias.

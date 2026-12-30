@@ -1,45 +1,45 @@
-# Bridges, articulation points and biconnected components
+# Pontes, pontos de articulação e componentes biconexas
 
-Low-link DFS invariants identify every cut-edge and cut-vertex in O(V + E) time, decomposing undirected graphs into biconnected blocks. This lesson develops Bridges, articulation points and biconnected components by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Invariantes de low-link na DFS identificam toda aresta de corte e todo vértice de corte em tempo O(V + E), decompondo grafos não direcionados em blocos biconexos. Esta aula desenvolve Pontes, pontos de articulação e componentes biconexas fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Bridges, articulation points and biconnected components: definitions and notation
+## Pontes, pontos de articulação e componentes biconexas: definições e notação
 
-Low-link DFS invariants identify every cut-edge and cut-vertex in O(V + E) time, decomposing undirected graphs into biconnected blocks. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Invariantes de low-link na DFS identificam toda aresta de corte e todo vértice de corte em tempo O(V + E), decompondo grafos não direcionados em blocos biconexos. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Bridges, articulation points and biconnected components: core result
+## Pontes, pontos de articulação e componentes biconexas: resultado central
 
-The central claim for Bridges, articulation points and biconnected components is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Low-link DFS invariants identify every cut-edge and cut-vertex in O(V + E) time, decomposing undirected graphs into biconnected blocks. The derivation below records the structural reason this works.
+A afirmação central sobre Pontes, pontos de articulação e componentes biconexas é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Invariantes de low-link na DFS identificam toda aresta de corte e todo vértice de corte em tempo O(V + E), decompondo grafos não direcionados em blocos biconexos. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Bridges, articulation points and biconnected components: worked patterns
+## Pontes, pontos de articulação e componentes biconexas: padrões resolvidos
 
-Practice for Bridges, articulation points and biconnected components varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Pontes, pontos de articulação e componentes biconexas varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Bridges, articulation points and biconnected components: Low-link DFS invariants identify every cut-edge and cut-vertex in O(V + E) time, decomposing undirected graphs into biconnected blocks.
+Pontes, pontos de articulação e componentes biconexas: invariantes de low-link na DFS identificam toda aresta de corte e todo vértice de corte em tempo O(V + E), decompondo grafos não direcionados em blocos biconexos.
 
-## Theorem
+## Teorema
 
-Under the definitions of Bridges, articulation points and biconnected components, every finite instance satisfies the characterization summarized here: Low-link DFS invariants identify every cut-edge and cut-vertex in O(V + E) time, decomposing undirected graphs into biconnected blocks.
+Sob as definições de Pontes, pontos de articulação e componentes biconexas, toda instância finita satisfaz a caracterização aqui resumida: invariantes de low-link na DFS identificam toda aresta de corte e todo vértice de corte em tempo O(V + E), decompondo grafos não direcionados em blocos biconexos.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A model for Bridges, articulation points and biconnected components has 20 degrees of freedom and 3 independent constraints are imposed. How many remain?
+Um modelo para Pontes, pontos de articulação e componentes biconexas tem 20 graus de liberdade e 3 restrições independentes são impostas. Quantos permanecem?
 
-The answer is **17**. Each independent constraint removes one degree of freedom, so 20 minus 3 = 17 remains.
+A resposta é **17**. Cada restrição independente remove um grau de liberdade, então 20 menos 3 = 17 permanecem.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Bridges, articulation points and biconnected components drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Pontes, pontos de articulação e componentes biconexas remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Bridges, articulation points and biconnected components is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Pontes, pontos de articulação e componentes biconexas é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Tarjan and Kosaraju strongly connected components and Bridges.
+Esta aula se apoia em Componentes fortemente conexas de Tarjan e Kosaraju e em Pontes.

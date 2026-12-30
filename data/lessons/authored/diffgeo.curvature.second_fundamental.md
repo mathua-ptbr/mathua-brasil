@@ -1,33 +1,33 @@
-# Second fundamental form
+# Segunda forma fundamental
 
-The second fundamental form measures how an immersed submanifold bends inside an ambient manifold. Together with the intrinsic curvature it obeys the Gauss equation.
+A segunda forma fundamental mede como uma subvariedade imersa se curva dentro de uma variedade ambiente. Juntamente com a curvatura intrínseca, ela obedece à equação de Gauss.
 
-## Definition
+## Definição
 
-Let $f:\Sigma^k\to M^n$ be an isometric immersion with unit normal $\nu$ in the hypersurface case $n=k+1$. The shape operator is $S(X)=-\nabla^M_X\nu$ for tangent fields $X$, and the second fundamental form is
+Seja $f:\Sigma^k\to M^n$ uma imersão isométrica com normal unitária $\nu$ no caso de hipersuperfície $n=k+1$. O operador de forma é $S(X)=-\nabla^M_X\nu$ para campos tangentes $X$, e a segunda forma fundamental é
 $$\mathrm{II}(X,Y)=\langle\nabla^M_XY-\nabla^\Sigma_XY,\nu\rangle=\langle S(X),Y\rangle.$$
-The Gauss formula decomposes $\nabla^M_XY=\nabla^\Sigma_XY+\mathrm{II}(X,Y)\nu$. Principal curvatures are the eigenvalues of $S$. Mean curvature is $H=\frac1k\operatorname{tr}S$ and for a surface in $\mathbb R^3$ the Gaussian curvature is $K=\det S=k_1k_2$. In codimension greater than one, $\mathrm{II}$ is normal-bundle-valued and there is no single scalar shape operator.
+A fórmula de Gauss decompõe $\nabla^M_XY=\nabla^\Sigma_XY+\mathrm{II}(X,Y)\nu$. As curvaturas principais são os autovalores de $S$. A curvatura média é $H=\frac1k\operatorname{tr}S$ e, para uma superfície em $\mathbb R^3$, a curvatura gaussiana é $K=\det S=k_1k_2$. Em codimensão maior que um, $\mathrm{II}$ tem valores no fibrado normal e não há um único operador de forma escalar.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Gauss equation: for tangent vectors $X,Y,Z,W$ on an immersed submanifold,
+**Teorema.** Equação de Gauss: para vetores tangentes $X,Y,Z,W$ em uma subvariedade imersa,
 $$\langle R^M(X,Y)Z,W\rangle=\langle R^\Sigma(X,Y)Z,W\rangle+\langle\mathrm{II}(X,Z),\mathrm{II}(Y,W)\rangle-\langle\mathrm{II}(X,W),\mathrm{II}(Y,Z)\rangle.$$
-For a surface in $\mathbb R^3$ this reduces to the Theorema Egregium $K_\Sigma=\det S=k_1k_2$. Choosing the opposite unit normal replaces $S$ by $-S$, leaves Gaussian curvature unchanged and changes the sign of mean curvature.
+Para uma superfície em $\mathbb R^3$, isso se reduz ao Teorema Egregium $K_\Sigma=\det S=k_1k_2$. Escolher a normal unitária oposta substitui $S$ por $-S$, deixa a curvatura gaussiana inalterada e muda o sinal da curvatura média.
 
-**Proof sketch.** Insert the Gauss formula into the definition of the ambient curvature $R^M(X,Y)Z$ and separate the tangential and normal parts. Tangential terms give the intrinsic curvature plus quadratic terms in $\mathrm{II}$ from the normal parts of the covariant derivatives; normal terms give the Codazzi equation. Differentiating $\langle X,\nu\rangle=0$ gives $\langle\nabla^M_X\nu,Y\rangle=-\langle\nu,\nabla^M_XY\rangle=-\mathrm{II}(X,Y)$, which identifies $S$ with $\mathrm{II}$ via the metric. In codimension one the normal line is one-dimensional, so the normal component is a scalar and the quadratic expression reduces to the determinant of $S$ in the tangent 2-plane. Replacing $\nu$ by $-\nu$ flips every entry of $\mathrm{II}$ and $S$.
+**Esboço da demonstração.** Insira a fórmula de Gauss na definição da curvatura ambiente $R^M(X,Y)Z$ e separe as partes tangencial e normal. Os termos tangenciais fornecem a curvatura intrínseca mais termos quadráticos em $\mathrm{II}$ provenientes das partes normais das derivadas covariantes; os termos normais fornecem a equação de Codazzi. Derivar $\langle X,\nu\rangle=0$ fornece $\langle\nabla^M_X\nu,Y\rangle=-\langle\nu,\nabla^M_XY\rangle=-\mathrm{II}(X,Y)$, o que identifica $S$ com $\mathrm{II}$ por meio da métrica. Em codimensão um, a reta normal é unidimensional, então a componente normal é um escalar e a expressão quadrática se reduz ao determinante de $S$ no 2-plano tangente. Substituir $\nu$ por $-\nu$ inverte todas as entradas de $\mathrm{II}$ e $S$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider the paraboloid $z=x^2+y^2$ at the origin with upward unit normal. The graph has first derivatives zero at $(0,0)$ and Hessian $\operatorname{diag}(2,2)$, so the second fundamental form at the origin has matrix $\operatorname{diag}(2,2)$. Hence $k_1=k_2=2$, Gaussian curvature $K=2\cdot2=4$, mean curvature $H=(2+2)/2=2$, and the trace of the shape operator is 4.
+Considere o parabolóide $z=x^2+y^2$ na origem com normal unitária apontando para cima. O gráfico tem derivadas primeiras nulas em $(0,0)$ e hessiana $\operatorname{diag}(2,2)$, então a segunda forma fundamental na origem tem matriz $\operatorname{diag}(2,2)$. Logo $k_1=k_2=2$, curvatura gaussiana $K=2\cdot2=4$, curvatura média $H=(2+2)/2=2$, e o traço do operador de forma é 4.
 
-## Counterexample
+## Contraexemplo
 
-The saddle $z=xy$ at the origin has principal curvatures 1 and $-1$. Its Gaussian curvature is $K=-1$ and its mean curvature is $H=0$, illustrating a minimal surface that is not flat. A curve in $\mathbb R^3$ has codimension two and its second fundamental form is vector-valued in the normal plane, so no single scalar principal curvature formula applies.
+A sela $z=xy$ na origem tem curvaturas principais 1 e $-1$. Sua curvatura gaussiana é $K=-1$ e sua curvatura média é $H=0$, ilustrando uma superfície mínima que não é plana. Uma curva em $\mathbb R^3$ tem codimensão dois e sua segunda forma fundamental tem valores vetoriais no plano normal, de modo que não se aplica nenhuma fórmula escalar única para a curvatura principal.
 
-## Common misconceptions
+## Erros comuns
 
-The second fundamental form is not an intrinsic tensor of the submanifold; it changes under bending the submanifold in the ambient space. Choosing the opposite normal changes the sign of $\mathrm{II}$ and mean curvature for a surface in $\mathbb R^3$, while Gaussian curvature is invariant because $\det(-S)=\det S$ in dimension two.
+A segunda forma fundamental não é um tensor intrínseco da subvariedade; ela muda ao se curvar a subvariedade no espaço ambiente. Escolher a normal oposta muda o sinal de $\mathrm{II}$ e da curvatura média para uma superfície em $\mathbb R^3$, enquanto a curvatura gaussiana é invariante porque $\det(-S)=\det S$ em dimensão dois.
 
-## Related concepts
+## Conceitos relacionados
 
-Builds on immersions and submersions and Riemannian metrics. It leads to minimal submanifolds, Gauss-Bonnet and the Codazzi and Gauss equations.
+Baseia-se em imersões e submersões e em métricas riemannianas. Conduz a subvariedades mínimas, Gauss-Bonnet e às equações de Codazzi e de Gauss.

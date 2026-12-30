@@ -1,19 +1,19 @@
-# Limited-memory quasi-Newton
+# Quasi-Newton com memória limitada
 
-A quasi-Newton method stores an approximate inverse Hessian, which is a full matrix. Limited memory keeps only the last few update pairs and applies them as a two-loop recursion.
+Um método quasi-Newton armazena uma aproximação da matriz hessiana inversa, que é uma matriz completa. A memória limitada mantém apenas os últimos pares de atualização e os aplica por meio de uma recursão de dois laços.
 
-## The storage
+## O armazenamento
 
-Each iteration stores the step and the gradient change, two vectors of the problem dimension. With a memory of ten pairs the cost is twenty vectors regardless of the dimension.
+Cada iteração armazena o passo e a variação do gradiente, dois vetores da dimensão do problema. Com uma memória de dez pares, o custo é de vinte vetores, independentemente da dimensão.
 
-## The two-loop recursion
+## A recursão de dois laços
 
-The product of the approximate inverse with a vector is computed by walking the pairs backward and then forward. The result equals the product of the implied dense matrix without forming it.
+O produto da matriz inversa aproximada por um vetor é calculado percorrendo os pares de trás para frente e depois de frente para trás. O resultado é igual ao produto da matriz densa implícita sem construí-la.
 
-## The scaling
+## O escalonamento
 
-A scalar scaling of the initial matrix is chosen from the latest pair so that the implied step has a sensible length. That choice is what makes the method competitive with a well-tuned gradient method on poorly scaled problems.
+Um escalonamento escalar da matriz inicial é escolhido a partir do par mais recente, de modo que o passo implícito tenha um comprimento razoável. Essa escolha é o que torna o método competitivo com um método do gradiente bem ajustado em problemas mal escalonados.
 
-To check your understanding, keep recent step pairs, walk pairs backward and use the latest pair.
+Para verificar seu entendimento, mantenha os pares de passos recentes, percorra os pares de trás para frente e use o par mais recente.
 
-Limited-memory quasi-Newton keeps the curvature information that fits in a fixed budget and discards the rest.
+O quasi-Newton com memória limitada mantém a informação de curvatura que cabe em um orçamento fixo e descarta o restante.

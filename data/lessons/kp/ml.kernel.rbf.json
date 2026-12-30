@@ -1,29 +1,29 @@
 [
   {
-    "label": "The formula",
-    "section": "The formula",
+    "label": "A fórmula",
+    "section": "A fórmula",
     "subgoals": [
-      "Evaluate at zero distance",
-      "Apply the exponent",
-      "Check positivity"
+      "Calcular na distância zero",
+      "Aplicar o expoente",
+      "Verificar a positividade"
     ]
   },
   {
-    "label": "The length scale",
-    "section": "The length scale",
+    "label": "A escala de comprimento",
+    "section": "A escala de comprimento",
     "subgoals": [
-      "Convert gamma to sigma",
-      "Double the scale",
-      "Read the decay"
+      "Converter gama em sigma",
+      "Dobrar a escala",
+      "Interpretar o decaimento"
     ]
   },
   {
-    "label": "The feature space",
-    "section": "The feature space",
+    "label": "O espaço de características",
+    "section": "O espaço de características",
     "subgoals": [
-      "Name the dimension",
-      "Relate to smoothness",
-      "Avoid explicit expansion"
+      "Nomear a dimensão",
+      "Relacionar com a suavidade",
+      "Evitar a expansão explícita"
     ]
   }
 ]

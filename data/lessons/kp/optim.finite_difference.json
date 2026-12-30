@@ -1,29 +1,29 @@
 [
   {
-    "label": "Error balance",
-    "section": "The error balance",
+    "label": "Equilíbrio de erros",
+    "section": "O balanço de erros",
     "subgoals": [
-      "Name truncation error",
-      "Name rounding error",
-      "Pick a step near the balance"
+      "Nomear o erro de truncamento",
+      "Nomear o erro de arredondamento",
+      "Escolher um passo próximo do equilíbrio"
     ]
   },
   {
-    "label": "Central differences",
-    "section": "Central differences",
+    "label": "Diferenças centrais",
+    "section": "Diferenças centrais",
     "subgoals": [
-      "Cancel the first-order term",
-      "Pay two evaluations",
-      "Widen the usable step"
+      "Cancelar o termo de primeira ordem",
+      "Pagar duas avaliações",
+      "Ampliar o passo utilizável"
     ]
   },
   {
-    "label": "Many dimensions",
-    "section": "Gradients in many dimensions",
+    "label": "Muitas dimensões",
+    "section": "Gradientes em muitas dimensões",
     "subgoals": [
-      "Count evaluations per coordinate",
-      "Compare with adjoints",
-      "Avoid a full gradient sweep"
+      "Contar avaliações por coordenada",
+      "Comparar com adjuntas",
+      "Evitar uma varredura completa do gradiente"
     ]
   }
 ]

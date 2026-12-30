@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prediction and correction",
-    "section": "Prediction and correction",
+    "label": "Predição e correção",
+    "section": "Predição e correção",
     "subgoals": [
-      "Take a tangent predictor",
-      "Correct with Newton",
-      "Adapt the step"
+      "Tomar um preditor tangente",
+      "Corrigir com Newton",
+      "Adaptar o passo"
     ]
   },
   {
-    "label": "Parameter stepping",
-    "section": "Parameter stepping",
+    "label": "Avanço no parâmetro",
+    "section": "Avanço no parâmetro",
     "subgoals": [
-      "Count the steps",
-      "Count the linear solves",
-      "Choose the step size"
+      "Contar os passos",
+      "Contar as resoluções lineares",
+      "Escolher o tamanho do passo"
     ]
   },
   {
-    "label": "Folds",
-    "section": "Folds",
+    "label": "Dobras",
+    "section": "Dobras",
     "subgoals": [
-      "Recognise a turning point",
-      "Switch to arc length",
-      "Continue through the fold"
+      "Reconhecer um ponto de retorno",
+      "Mudar para o comprimento de arco",
+      "Continuar através da dobra"
     ]
   }
 ]

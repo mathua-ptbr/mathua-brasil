@@ -1,37 +1,37 @@
-# Differentiating power series
+# Diferenciando séries de potências
 
-A power series may be differentiated term by term inside its interval of convergence. Differentiation multiplies each coefficient by its exponent and lowers the exponent by one.
+Uma série de potências pode ser diferenciada termo a termo dentro do seu intervalo de convergência. A diferenciação multiplica cada coeficiente pelo seu expoente e diminui o expoente em uma unidade.
 
-## Term-by-term differentiation
+## Diferenciação termo a termo
 
-If \(f(x)=\sum a_n x^n\), then
+Se \(f(x)=\sum a_n x^n\), então
 \[
 f'(x)=\sum_{n=1}^{\infty}n a_n x^{n-1}.
 \]
-The coefficient of \(x^{n-1}\) is \(n a_n\). The radius of convergence does not change, although the behaviour at the endpoints may.
+O coeficiente de \(x^{n-1}\) é \(n a_n\). O raio de convergência não muda, embora o comportamento nos extremos possa mudar.
 
-A differentiation question usually asks for one coefficient. Read the exponent, multiply by the matching coefficient and stop.
+Uma questão de diferenciação geralmente pede um coeficiente. Leia o expoente, multiplique pelo coeficiente correspondente e pare.
 
-## The geometric series
+## A série geométrica
 
-Differentiating the geometric series gives
+Diferenciar a série geométrica dá
 \[
 \frac{1}{(1-x)^2}=\sum_{n=1}^{\infty}n x^{n-1}.
 \]
-The coefficient of \(x^k\) is \(k+1\). The coefficients grow linearly, which is why the radius of convergence is still 1 and why the series diverges at both endpoints.
+O coeficiente de \(x^k\) é \(k+1\). Os coeficientes crescem linearmente, e é por isso que o raio de convergência continua sendo 1 e que a série diverge em ambos os extremos.
 
-A second differentiation produces the coefficients \(n(n-1)\) and the series for \(2/(1-x)^3\). Each differentiation raises the polynomial degree of the coefficient.
+Uma segunda diferenciação produz os coeficientes \(n(n-1)\) e a série para \(2/(1-x)^3\). Cada diferenciação aumenta o grau do polinômio do coeficiente.
 
-## The even series
+## A série par
 
-The even geometric series is
+A série geométrica par é
 \[
 \sum_{n=0}^{\infty}x^{2n}=\frac{1}{1-x^2}.
 \]
-Differentiating gives
+Diferenciando, obtém-se
 \[
 \sum_{n=1}^{\infty}2n x^{2n-1}=\frac{2x}{(1-x^2)^2}.
 \]
-Only odd powers appear. The coefficient of \(x^{2k-1}\) is \(2k\), so the coefficients are the positive even numbers in order.
+Aparecem apenas potências ímpares. O coeficiente de \(x^{2k-1}\) é \(2k\), então os coeficientes são os números pares positivos em ordem.
 
-The missing even powers are not an accident. The original series had only even powers, and differentiation lowers every exponent by one.
+As potências pares ausentes não são um acidente. A série original tinha apenas potências pares, e a diferenciação diminui cada expoente em uma unidade.

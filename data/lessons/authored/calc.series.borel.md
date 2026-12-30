@@ -1,18 +1,18 @@
-# Borel summability
+# Soma de Borel
 
-Borel summability assigns a value to some divergent series through an integral transform. It is useful when a power series has zero radius of convergence.
+A soma de Borel atribui um valor a algumas séries divergentes por meio de uma transformada integral. Ela é útil quando uma série de potências tem raio de convergência nulo.
 
-## Borel transform
+## Transformada de Borel
 
-The Borel transform replaces the coefficient a_n by a_n divided by n factorial. The new series often has a positive radius. Its integral then defines the Borel sum.
+A transformada de Borel substitui o coeficiente a_n por a_n dividido por n fatorial. A nova série frequentemente tem raio positivo. Sua integral então define a soma de Borel.
 
-## Summability
+## Somabilidade
 
-A series is Borel summable when the Borel transform can be integrated along a suitable ray. The result agrees with the ordinary sum when the original series converges. The method is a generalized summation.
+Uma série é somável por Borel quando a transformada de Borel pode ser integrada ao longo de um raio adequado. O resultado coincide com a soma comum quando a série original converge. O método é uma soma generalizada.
 
-## Coefficients
+## Coeficientes
 
-The coefficients of a Borel-summable series can grow factorially. The factorial growth is exactly what the transform removes. The transformed series is better behaved.
+Os coeficientes de uma série somável por Borel podem crescer fatorialmente. O crescimento fatorial é exatamente o que a transformada remove. A série transformada tem comportamento melhor.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e verifique o sinal ou o intervalo antes de enviar.

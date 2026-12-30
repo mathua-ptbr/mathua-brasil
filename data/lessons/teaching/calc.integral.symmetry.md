@@ -1,27 +1,27 @@
-# Symmetry and definite integrals
+# Simetria e integrais definidas
 
-This lesson develops symmetry and definite integrals through three connected ideas. Work through the sections in order and check each example before moving on.
+Esta aula desenvolve simetria e integrais definidas por meio de três ideias conectadas. Percorra as seções na ordem e verifique cada exemplo antes de prosseguir.
 
-## Even functions
+## Funções pares
 
-An even function is symmetric about the vertical axis. The area on the left of the axis equals the area on the right, so the integral over a symmetric interval is twice the integral over half of it.
+Uma função par é simétrica em relação ao eixo vertical. A área à esquerda do eixo é igual à área à direita, de modo que a integral em um intervalo simétrico é o dobro da integral sobre metade dele.
 
-The rule requires the interval to be symmetric about zero. If the interval is shifted, translate it first or use a substitution.
+A regra exige que o intervalo seja simétrico em relação a zero. Se o intervalo estiver deslocado, translade-o primeiro ou use uma substituição.
 
-An even integrand can still have a large value. Symmetry halves the work, not the answer.
+Um integrando par ainda pode ter um valor grande. A simetria reduz o trabalho pela metade, não a resposta.
 
-## Odd functions
+## Funções ímpares
 
-An odd function has half-turn symmetry about the origin. The area above the axis on one side cancels the signed area below the axis on the other side.
+Uma função ímpar tem simetria de meia-volta em relação à origem. A área acima do eixo de um lado cancela a área com sinal abaixo do eixo do outro lado.
 
-The integral of an odd function over a symmetric interval is therefore zero, provided the integral exists. This is a cancellation of signed areas, not a claim that the function is zero.
+A integral de uma função ímpar em um intervalo simétrico é, portanto, zero, desde que a integral exista. Trata-se de um cancelamento de áreas com sinal, não da afirmação de que a função é zero.
 
-Improper integrals need extra care. The symmetric limit may exist even when the two one-sided improper integrals diverge separately.
+Integrais impróprias exigem cuidado extra. O limite simétrico pode existir mesmo quando as duas integrais impróprias laterais divergem separadamente.
 
-## Combining even and odd parts
+## Combinando as partes par e ímpar
 
-Any function can be split into an even part and an odd part. On a symmetric interval the odd part integrates to zero and only the even part contributes.
+Qualquer função pode ser decomposta em uma parte par e uma parte ímpar. Em um intervalo simétrico, a parte ímpar tem integral zero e apenas a parte par contribui.
 
-This decomposition explains why many Fourier coefficients vanish. It also gives a quick check on a complicated integral before any antiderivative is attempted.
+Essa decomposição explica por que muitos coeficientes de Fourier se anulam. Ela também fornece uma verificação rápida de uma integral complicada antes de se tentar qualquer primitiva.
 
-Test the integrand for symmetry first, then compute only the surviving part. State the symmetry you used in the explanation.
+Teste o integrando quanto à simetria primeiro, depois calcule apenas a parte que sobrevive. Enuncie a simetria que você usou na explicação.

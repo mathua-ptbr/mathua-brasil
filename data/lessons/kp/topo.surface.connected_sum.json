@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Euler characteristic",
-    "section": "The Euler characteristic",
+    "label": "A característica de Euler",
+    "section": "A característica de Euler",
     "subgoals": [
-      "Subtract two from the sum",
-      "Apply the formula to two tori",
-      "Check the sphere as the identity"
+      "Subtrair dois da soma",
+      "Aplicar a fórmula a dois toros",
+      "Verificar a esfera como o elemento neutro"
     ]
   },
   {
-    "label": "Genus adds",
-    "section": "Genus adds",
+    "label": "O gênero se soma",
+    "section": "O gênero se soma",
     "subgoals": [
-      "Add the two genera",
-      "Read genus from the Euler characteristic",
-      "Count handles after gluing"
+      "Somar os dois gêneros",
+      "Ler o gênero a partir da característica de Euler",
+      "Contar as alças após a colagem"
     ]
   },
   {
-    "label": "Nonorientable sums",
-    "section": "Nonorientable sums",
+    "label": "Somas não orientáveis",
+    "section": "Somas não orientáveis",
     "subgoals": [
-      "Add crosscap numbers",
-      "Recognise the projective plane",
-      "Compare with the orientable case"
+      "Somar os números de crosscaps",
+      "Reconhecer o plano projetivo",
+      "Comparar com o caso orientável"
     ]
   }
 ]

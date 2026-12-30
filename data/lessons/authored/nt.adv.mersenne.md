@@ -1,19 +1,19 @@
-# Mersenne numbers and primes
+# Números e primos de Mersenne
 
-A Mersenne number has the form 2 to the n minus 1. When it is prime, it is tied to an even perfect number by Euclid's construction.
+Um número de Mersenne tem a forma 2 elevado a n menos 1. Quando é primo, está ligado a um número perfeito par pela construção de Euclides.
 
-## Mersenne numbers
+## Números de Mersenne
 
-The nth Mersenne number is 2 to the n minus 1. Its binary form is a string of n ones. The sequence begins 3, 7, 15, 31 and 63.
+O n-ésimo número de Mersenne é 2 elevado a n menos 1. Sua forma binária é uma sequência de n uns. A sequência começa em 3, 7, 15, 31 e 63.
 
-## Primality of Mersenne numbers
+## Primalidade dos números de Mersenne
 
-If 2 to the n minus 1 is prime, then n itself must be prime. The converse fails: n equal to 11 is prime, but 2047 factors as 23 times 89. A primality test is still required.
+Se 2 elevado a n menos 1 é primo, então o próprio n deve ser primo. A recíproca é falsa: n igual a 11 é primo, mas 2047 se fatora como 23 vezes 89. Ainda é necessário um teste de primalidade.
 
-## Residues of Mersenne numbers
+## Resíduos de números de Mersenne
 
-Computing a Mersenne number modulo m is a short repeated-squaring calculation. The residue is often easier to find than the full number. It is also the first step in a Lucas-Lehmer test.
+Calcular um número de Mersenne módulo m é um cálculo curto de quadrados sucessivos. O resíduo costuma ser mais fácil de encontrar do que o número completo. Também é o primeiro passo de um teste de Lucas-Lehmer.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

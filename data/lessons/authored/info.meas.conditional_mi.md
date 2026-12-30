@@ -1,45 +1,45 @@
-# Conditional mutual information and chain rule
+# Informação mútua condicional e regra da cadeia
 
-Conditional mutual information measures the information shared by two variables after a third variable is fixed. It is the key quantity in the chain rule for mutual information and in the Markov condition for the data-processing inequality.
+A informação mútua condicional mede a informação compartilhada por duas variáveis depois que uma terceira variável é fixada. É a quantidade central na regra da cadeia para informação mútua e na condição de Markov para a desigualdade de processamento de dados.
 
-## Conditional mutual information definition
+## Definição de informação mútua condicional
 
-For discrete variables with $p(z)>0$ define
+Para variáveis discretas com $p(z)>0$, defina
 $$I(X;Y\mid Z)=\sum_{x,y,z}p(x,y,z)\log_2\frac{p(x,y\mid z)}{p(x\mid z)p(y\mid z)}.$$
-For each fixed $z$ this is an ordinary mutual information between the conditional laws, so $I(X;Y\mid Z)=\sum_z p(z) I(X;Y\mid Z=z)\ge 0$. It also equals $H(X\mid Z)-H(X\mid Y,Z)$ and $H(Y\mid Z)-H(Y\mid X,Z)$. Conditioned on an event with zero probability the expression is not defined in elementary form and is handled by regular conditional distributions.
+Para cada $z$ fixado, isso é uma informação mútua comum entre as leis condicionais, de modo que $I(X;Y\mid Z)=\sum_z p(z) I(X;Y\mid Z=z)\ge 0$. Também é igual a $H(X\mid Z)-H(X\mid Y,Z)$ e a $H(Y\mid Z)-H(Y\mid X,Z)$. Condicionada a um evento de probabilidade zero, a expressão não é definida na forma elementar e é tratada por distribuições condicionais regulares.
 
-## Symmetry and entropy expansion
+## Simetria e expansão em entropias
 
-Expanding the definition shows $I(X;Y\mid Z)=I(Y;X\mid Z)$. Using the chain rule twice gives the symmetric entropy form
+Expandindo a definição, mostra-se que $I(X;Y\mid Z)=I(Y;X\mid Z)$. Usando a regra da cadeia duas vezes, obtém-se a forma simétrica em entropias
 $$I(X;Y\mid Z)=H(X\mid Z)+H(Y\mid Z)-H(X,Y\mid Z).$$
-Adding and subtracting $H(Z)$ converts this into the joint entropy expansion
+Somando e subtraindo $H(Z)$, isso se converte na expansão em entropias conjuntas
 $$I(X;Y\mid Z)=H(X,Z)+H(Y,Z)-H(X,Y,Z)-H(Z).$$
-All four entropy terms are finite for finite alphabets, so the value is determined by any consistent set of entropy evaluations.
+Todos os quatro termos de entropia são finitos para alfabetos finitos, de modo que o valor é determinado por qualquer conjunto consistente de avaliações de entropia.
 
-## Chain rules and Markov consequences
+## Regras da cadeia e consequências de Markov
 
-The mutual-information chain rule is $I(X;Y,Z)=I(X;Y)+I(X;Z\mid Y)$ and symmetrically $I(X;Y,Z)=I(X;Z)+I(X;Y\mid Z)$. If $X$ and $Z$ are conditionally independent given $Y$, written $X-Y-Z$ in Markov order, then $I(X;Z\mid Y)=0$ and $I(X;Z)\le I(X;Y)$. Conditional information can be larger or smaller than the unconditional value; conditioning on a variable that mixes two independent signals can expose dependence that was previously hidden.
+A regra da cadeia para informação mútua é $I(X;Y,Z)=I(X;Y)+I(X;Z\mid Y)$ e, simetricamente, $I(X;Y,Z)=I(X;Z)+I(X;Y\mid Z)$. Se $X$ e $Z$ são condicionalmente independentes dado $Y$, escrito $X-Y-Z$ na ordem de Markov, então $I(X;Z\mid Y)=0$ e $I(X;Z)\le I(X;Y)$. A informação condicional pode ser maior ou menor que o valor incondicional; condicionar a uma variável que mistura dois sinais independentes pode revelar dependência que estava previamente oculta.
 
-## Derivation
+## Dedução
 
-Write the conditional ratio as $p(x,y\mid z)/(p(x\mid z)p(y\mid z))=p(x,y,z)p(z)/(p(x,z)p(y,z))$ and take the expectation against $p(x,y,z)$. The logarithms cancel the normalizing terms and regroup into entropy terms, giving
+Escreva a razão condicional como $p(x,y\mid z)/(p(x\mid z)p(y\mid z))=p(x,y,z)p(z)/(p(x,z)p(y,z))$ e tome a esperança em relação a $p(x,y,z)$. Os logaritmos cancelam os termos de normalização e se reagrupam em termos de entropia, dando
 $$I(X;Y\mid Z)=H(X,Z)+H(Y,Z)-H(X,Y,Z)-H(Z).$$
-Equivalently $H(X\mid Z)-H(X\mid Y,Z)=[H(X,Z)-H(Z)]-[H(X,Y,Z)-H(Y,Z)]$, which is the same expansion. Symmetry of the logarithm in $x$ and $y$ gives $I(X;Y\mid Z)=I(Y;X\mid Z)$.
+Equivalentemente, $H(X\mid Z)-H(X\mid Y,Z)=[H(X,Z)-H(Z)]-[H(X,Y,Z)-H(Y,Z)]$, que é a mesma expansão. A simetria do logaritmo em $x$ e $y$ dá $I(X;Y\mid Z)=I(Y;X\mid Z)$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $X$ and $Y$ be independent fair bits and let $Z=X\oplus Y$ be their parity. Then $H(X\mid Z)=1$ bit and $H(X\mid Y,Z)=0$ bits because $X=Y\oplus Z$ is determined by $Y$ and $Z$. Hence
+Sejam $X$ e $Y$ bits justos independentes e seja $Z=X\oplus Y$ a paridade deles. Então $H(X\mid Z)=1$ bit e $H(X\mid Y,Z)=0$ bits, pois $X=Y\oplus Z$ é determinado por $Y$ e $Z$. Logo
 $$I(X;Y\mid Z)=H(X\mid Z)-H(X\mid Y,Z)=1-0=1\text{ bit}.$$
-In contrast $X$ and $Y$ are independent, so $I(X;Y)=0$. The same result follows from the symmetric form: $H(X\mid Z)+H(Y\mid Z)-H(X,Y\mid Z)=1+1-1=1$ bit. This example also shows that conditioning can turn zero mutual information into one full bit.
+Em contraste, $X$ e $Y$ são independentes, de modo que $I(X;Y)=0$. O mesmo resultado segue da forma simétrica: $H(X\mid Z)+H(Y\mid Z)-H(X,Y\mid Z)=1+1-1=1$ bit. Esse exemplo também mostra que o condicionamento pode transformar informação mútua nula em um bit completo.
 
-## Counterexample
+## Contraexemplo
 
-Conditioning does not always reduce mutual information. The parity construction above has $I(X;Y)=0$ but $I(X;Y\mid Z)=1$ bit, refuting the claim $I(X;Y\mid Z)\le I(X;Y)$. The data-processing inequality applies only under the direction of a Markov chain and not to arbitrary conditioning.
+O condicionamento nem sempre reduz a informação mútua. A construção da paridade acima tem $I(X;Y)=0$, mas $I(X;Y\mid Z)=1$ bit, refutando a afirmação $I(X;Y\mid Z)\le I(X;Y)$. A desigualdade de processamento de dados se aplica apenas sob a direção de uma cadeia de Markov e não a condicionamentos arbitrários.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to treat $I(X;Y\mid Z)$ as $I(X;Y)-I(X;Z)$ or as a nonpositive adjustment to $I(X;Y)$. The definition is an expectation of conditional mutual informations and must be computed from conditional or entropy joint terms with all three variables accounted for.
+Um erro comum é tratar $I(X;Y\mid Z)$ como $I(X;Y)-I(X;Z)$ ou como um ajuste não positivo a $I(X;Y)$. A definição é uma esperança de informações mútuas condicionais e deve ser calculada a partir de termos condicionais ou de entropias conjuntas com as três variáveis consideradas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on mutual information and the chain rules and prepares the data-processing inequality, Fano's inequality and channel coding converses.
+Esta aula se apoia em informação mútua e nas regras da cadeia e prepara a desigualdade de processamento de dados, a desigualdade de Fano e as recíprocas da codificação de canal.

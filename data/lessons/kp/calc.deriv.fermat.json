@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Link interior extrema to flat tangents",
-      "Solve f'(x) = 0 for stationary candidates",
-      "Preview x^2 minimum at x = 0"
+      "Relacionar extremos interiores a tangentes horizontais",
+      "Resolver f'(x) = 0 para candidatos estacionários",
+      "Pré-visualizar o mínimo de x^2 em x = 0"
     ]
   },
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Require c interior with local max or min",
-      "Conclude f'(c) = 0 at the extremum",
-      "Test x^3 at 0 as non-extremum counterpoint"
+      "Exigir c interior com máximo ou mínimo local",
+      "Concluir f'(c) = 0 no extremo",
+      "Testar x^3 em 0 como contraexemplo de não extremo"
     ]
   },
   {
-    "label": "Proof",
-    "section": "Proof",
+    "label": "Demonstração",
+    "section": "Demonstração",
     "subgoals": [
-      "Squeeze both one-sided quotients toward 0",
-      "Force left >= 0 and right <= 0 at a max",
-      "Pin f'(c) = 0 between the sides"
+      "Enquadrar ambos os quocientes laterais tendendo a 0",
+      "Forçar esquerda >= 0 e direita <= 0 em um máximo",
+      "Fixar f'(c) = 0 entre os lados"
     ]
   }
 ]

@@ -1,21 +1,21 @@
 # RMSProp
 
-RMSProp divides the gradient by a decaying root-mean-square of recent gradients. It fixes Adagrad's shrinking step on long runs.
+O RMSProp divide o gradiente pela raiz da média dos quadrados dos gradientes recentes, com decaimento. Ele corrige o passo que encolhe do Adagrad em execuções longas.
 
-## The denominator
+## O denominador
 
-A decayed average of squared gradients is updated at every step. Its square root, plus a small constant, divides the gradient, so coordinates with consistently large gradients receive smaller moves.
+Uma média com decaimento dos quadrados dos gradientes é atualizada a cada passo. Sua raiz quadrada, mais uma pequena constante, divide o gradiente, de modo que coordenadas com gradientes consistentemente grandes recebem passos menores.
 
-## The decay
+## O decaimento
 
-A decay near one gives a long memory and a smooth denominator. A smaller decay reacts faster to recent changes and is more sensitive to spikes in the gradient.
+Um decaimento próximo de um dá uma memória longa e um denominador suave. Um decaimento menor reage mais rápido a mudanças recentes e é mais sensível a picos no gradiente.
 
-## Comparison with Adagrad
+## Comparação com o Adagrad
 
-Adagrad accumulates every past square, so its denominator grows without bound and the step decays to zero. RMSProp forgets old squares, so the denominator settles and the step stays usable.
+O Adagrad acumula todos os quadrados passados, então seu denominador cresce sem limite e o passo decai até zero. O RMSProp esquece os quadrados antigos, então o denominador se estabiliza e o passo permanece utilizável.
 
-To check your understanding, average squared gradients, choose a long memory and forget old squares.
+Para verificar seu entendimento, faça a média dos quadrados dos gradientes, escolha uma memória longa e esqueça os quadrados antigos.
 
-RMSProp keeps the per-coordinate scaling of Adagrad and adds forgetting, which is what makes it practical for long training runs.
+O RMSProp mantém o escalonamento por coordenada do Adagrad e acrescenta o esquecimento, que é o que o torna prático para execuções longas de treinamento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

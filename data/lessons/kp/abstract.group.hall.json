@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Split the primes",
-      "Check coprimality",
-      "Compute the order"
+      "Separar os primos",
+      "Verificar a coprimalidade",
+      "Calcular a ordem"
     ]
   },
   {
-    "label": "Existence",
-    "section": "Existence",
+    "label": "Existência",
+    "section": "Existência",
     "subgoals": [
-      "Assume solvability",
-      "Find the subgroup",
-      "Compare conjugates"
+      "Supor a solubilidade",
+      "Encontrar o subgrupo",
+      "Comparar os conjugados"
     ]
   },
   {
-    "label": "Counting",
-    "section": "Counting",
+    "label": "Contagem",
+    "section": "Contagem",
     "subgoals": [
-      "Use the divisibility",
-      "Apply the congruence",
-      "Count the subgroups"
+      "Usar a divisibilidade",
+      "Aplicar a congruência",
+      "Contar os subgrupos"
     ]
   }
 ]

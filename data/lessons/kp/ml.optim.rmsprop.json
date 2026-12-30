@@ -1,29 +1,29 @@
 [
   {
-    "label": "The decayed average",
-    "section": "The decayed average",
+    "label": "A média decaída",
+    "section": "A média decaída",
     "subgoals": [
-      "Identify the given information for the decayed average.",
-      "Apply the relationship in the decayed average.",
-      "Check the result against the original RMSProp update problem."
+      "Identificar as informações dadas para a média decaída.",
+      "Aplicar a relação na média decaída.",
+      "Conferir o resultado com o problema original de atualização do RMSProp."
     ]
   },
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Identify the given information for the update.",
-      "Apply the relationship in the update.",
-      "Check the result against the original RMSProp update problem."
+      "Identificar as informações dadas para a atualização.",
+      "Aplicar a relação na atualização.",
+      "Conferir o resultado com o problema original de atualização do RMSProp."
     ]
   },
   {
-    "label": "Comparing with AdaGrad",
-    "section": "Comparing with AdaGrad",
+    "label": "Comparação com o AdaGrad",
+    "section": "Comparando com o AdaGrad",
     "subgoals": [
-      "Identify the given information for comparing with adagrad.",
-      "Apply the relationship in comparing with adagrad.",
-      "Check the result against the original RMSProp update problem."
+      "Identificar as informações dadas para a comparação com o AdaGrad.",
+      "Aplicar a relação na comparação com o AdaGrad.",
+      "Conferir o resultado com o problema original de atualização do RMSProp."
     ]
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Roots of Every Polynomial",
-    "section": "Roots of Every Polynomial",
+    "label": "Raízes de Todo Polinômio",
+    "section": "Raízes de Todo Polinômio",
     "subgoals": [
-      "An algebraic closure contains a root of every nonconstant polynomial over the base field.",
-      "It is algebraically closed and contains no proper algebraically closed subfield over the base."
+      "Um fecho algébrico contém uma raiz de todo polinômio não constante sobre o corpo base.",
+      "Ele é algebricamente fechado e não contém nenhum subcorpo algebricamente fechado próprio sobre a base."
     ]
   },
   {
-    "label": "Existence and Uniqueness",
-    "section": "Existence and Uniqueness",
+    "label": "Existência e Unicidade",
+    "section": "Existência e Unicidade",
     "subgoals": [
-      "Every field has an algebraic closure, and any two are isomorphic over the base field.",
-      "The proof uses Zorn's lemma to assemble a maximal algebraic extension."
+      "Todo corpo tem um fecho algébrico, e quaisquer dois são isomorfos sobre o corpo base.",
+      "A demonstração usa o lema de Zorn para montar uma extensão algébrica maximal."
     ]
   },
   {
-    "label": "Finite Subfields",
-    "section": "Finite Subfields",
+    "label": "Subcorpos Finitos",
+    "section": "Subcorpos Finitos",
     "subgoals": [
-      "The algebraic closure of a finite field is infinite.",
-      "Its finite subfields correspond to degrees that divide one another."
+      "O fecho algébrico de um corpo finito é infinito.",
+      "Seus subcorpos finitos correspondem a graus que dividem uns aos outros."
     ]
   }
 ]

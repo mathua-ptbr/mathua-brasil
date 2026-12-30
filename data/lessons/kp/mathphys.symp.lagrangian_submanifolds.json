@@ -1,29 +1,29 @@
 [
   {
-    "label": "Symplectic complements and isotropic subspaces",
-    "section": "Symplectic complements and isotropic subspaces",
+    "label": "Complementos simpléticos e subespaços isotrópicos",
+    "section": "Complementos simpléticos e subespaços isotrópicos",
     "subgoals": [
-      "Compute the dimension of a symplectic orthogonal complement using dim W + dim W^omega = 2n",
-      "Test whether a given linear subspace of R^(2n) is isotropic, coisotropic or Lagrangian",
-      "Compute the dimension of the Lagrangian Grassmannian n(n+1)/2"
+      "Calcular a dimensão de um complemento ortogonal simplético usando dim W + dim W^omega = 2n",
+      "Testar se um dado subespaço vetorial de R^(2n) é isotrópico, coisotrópico ou lagrangiano",
+      "Calcular a dimensão da grassmanniana lagrangiana n(n+1)/2"
     ]
   },
   {
-    "label": "Graphs of closed one-forms in cotangent bundles",
-    "section": "Graphs of closed one-forms in cotangent bundles",
+    "label": "Gráficos de 1-formas fechadas em fibrados cotangentes",
+    "section": "Gráficos de um-formas fechadas em fibrados cotangentes",
     "subgoals": [
-      "Check whether the graph of a one-form in T*Q is Lagrangian via d alpha = 0",
-      "Recover a local Hamilton-Jacobi generating potential S(q) from a closed one-form",
-      "Compute tangent basis pairings on a graph submanifold to confirm vanishing of omega"
+      "Verificar se o gráfico de uma 1-forma em T*Q é lagrangiano por meio de d alpha = 0",
+      "Recuperar um potencial gerador local de Hamilton-Jacobi S(q) a partir de uma 1-forma fechada",
+      "Calcular emparelhamentos de bases tangentes em uma subvariedade gráfico para confirmar o anulamento de omega"
     ]
   },
   {
-    "label": "Geometric Hamilton-Jacobi equation",
-    "section": "Geometric Hamilton-Jacobi equation",
+    "label": "Equação de Hamilton-Jacobi geométrica",
+    "section": "Equação geométrica de Hamilton-Jacobi",
     "subgoals": [
-      "Verify tangency of X_H to a Lagrangian submanifold contained in an energy hypersurface",
-      "Compute configuration-space velocities along a Hamilton-Jacobi Lagrangian graph",
-      "Identify why non-Lagrangian isotropic submanifolds fail to trap Hamiltonian trajectories"
+      "Verificar a tangência de X_H a uma subvariedade lagrangiana contida em uma hipersuperfície de energia",
+      "Calcular as velocidades no espaço de configuração ao longo de um gráfico lagrangiano de Hamilton-Jacobi",
+      "Identificar por que subvariedades isotrópicas não lagrangianas falham em aprisionar trajetórias hamiltonianas"
     ]
   }
 ]

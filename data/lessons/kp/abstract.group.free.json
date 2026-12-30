@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: F_1 is Z",
-    "section": "Worked: F_1 is Z",
+    "label": "Resolvido: F_1 é Z",
+    "section": "Resolvido: F_1 é Z",
     "subgoals": [
-      "Collapse every word to a^n",
-      "Map a^n to n",
-      "Read rank 1"
+      "Reduzir cada palavra a a^n",
+      "Associar a^n a n",
+      "Ler posto 1"
     ]
   },
   {
-    "label": "Worked: F_2 is non-abelian",
-    "section": "Worked: F_2 is non-abelian",
+    "label": "Resolvido: F_2 é não abeliano",
+    "section": "Resolvido: F_2 é não abeliano",
     "subgoals": [
-      "Write aba^-1b^-1 reduced",
-      "Show ab differs from ba",
-      "Conclude non-abelian"
+      "Escrever aba^-1b^-1 de forma reduzida",
+      "Mostrar que ab difere de ba",
+      "Concluir que é não abeliano"
     ]
   },
   {
-    "label": "Abelianization",
-    "section": "Abelianization",
+    "label": "Abelianização",
+    "section": "Abelianização",
     "subgoals": [
-      "Force [a,b] to e",
-      "Read the quotient as Z^2",
-      "Count generators, forget the rest"
+      "Forçar [a,b] a ser e",
+      "Ler o quociente como Z^2",
+      "Contar os geradores, esquecer o resto"
     ]
   }
 ]

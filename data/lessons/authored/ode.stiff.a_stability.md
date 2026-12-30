@@ -1,19 +1,19 @@
-# A-stability
+# A-estabilidade
 
-A-stability asks that a method's stability region contain the whole left half-plane. That is exactly the requirement for a method to step through a stiff decaying mode without being forced to shrink the step.
+A A-estabilidade exige que a região de estabilidade de um método contenha todo o semiplano esquerdo. Esse é exatamente o requisito para que um método avance por um modo rígido em decaimento sem ser forçado a reduzir o passo.
 
-## The test equation
+## A equação de teste
 
-The scalar equation with a complex rate is the model for every decaying mode. The step size and the rate combine into one complex number, and the method acts on it through a stability function.
+A equação escalar com taxa complexa é o modelo para todo modo em decaimento. O tamanho do passo e a taxa se combinam em um único número complexo, e o método age sobre ele por meio de uma função de estabilidade.
 
-## Stability function
+## Função de estabilidade
 
-The numerical solution after one step is the stability function evaluated at that complex number times the previous value. The method is stable on the mode when the modulus of the function is at most one.
+A solução numérica após um passo é a função de estabilidade calculada nesse número complexo multiplicada pelo valor anterior. O método é estável sobre o modo quando o módulo da função é no máximo um.
 
-## Stability on the half-plane
+## Estabilidade no semiplano
 
-The condition must hold for every complex number with negative real part. Backward Euler and the trapezoidal rule satisfy it, and no explicit Runge-Kutta method can, because a polynomial cannot stay bounded on the whole half-plane.
+A condição deve valer para todo número complexo com parte real negativa. O método de Euler implícito e a regra do trapézio a satisfazem, e nenhum método de Runge-Kutta explícito pode satisfazê-la, porque um polinômio não pode permanecer limitado em todo o semiplano.
 
-To check your understanding, write the scalar test problem, apply one step and state the half-plane condition.
+Para verificar seu entendimento, escreva o problema de teste escalar, aplique um passo e enuncie a condição do semiplano.
 
-A-stability is the dividing line between methods that can take long steps through stiff decay and methods that cannot.
+A A-estabilidade é a linha divisória entre métodos que podem dar passos longos através de decaimento rígido e métodos que não podem.

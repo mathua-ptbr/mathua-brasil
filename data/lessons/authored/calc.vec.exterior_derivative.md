@@ -1,17 +1,17 @@
-# The exterior derivative
+# A derivada exterior
 
-The exterior derivative raises the degree of a form by one. It encodes the gradient, the curl and the divergence in a single operation.
+A derivada exterior aumenta o grau de uma forma em uma unidade. Ela codifica o gradiente, o rotacional e o divergente em uma única operação.
 
-## The differential of a function
+## A diferencial de uma função
 
-For a scalar function f, the exterior derivative df is the one-form of partial derivatives. Its dx coefficient is the partial derivative with respect to x. The gradient is the vector of those coefficients.
+Para uma função escalar f, a derivada exterior df é a 1-forma das derivadas parciais. Seu coeficiente em dx é a derivada parcial em relação a x. O gradiente é o vetor desses coeficientes.
 
-## The derivative of a one-form
+## A derivada de uma 1-forma
 
-For a one-form with coefficients that depend on the coordinates, the exterior derivative differentiates each coefficient and wedges its differential with the basis form. The alternating rule cancels repeated directions. For a y dx plus b x dy, the dx wedge dy coefficient is b minus a.
+Para uma 1-forma cujos coeficientes dependem das coordenadas, a derivada exterior diferencia cada coeficiente e faz o produto wedge de sua diferencial com a forma da base. A regra de alternância cancela direções repetidas. Para a y dx mais b x dy, o coeficiente de dx wedge dy é b menos a.
 
-## The three-dimensional exterior derivative
+## A derivada exterior tridimensional
 
-A two-form in R3 has coefficients on dy wedge dz, dz wedge dx and dx wedge dy. Its exterior derivative is a three-form with a single coefficient on dx wedge dy wedge dz. That coefficient is the divergence of the coefficient vector of the two-form.
+Uma 2-forma em R3 tem coeficientes em dy wedge dz, dz wedge dx e dx wedge dy. Sua derivada exterior é uma 3-forma com um único coeficiente em dx wedge dy wedge dz. Esse coeficiente é o divergente do vetor de coeficientes da 2-forma.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

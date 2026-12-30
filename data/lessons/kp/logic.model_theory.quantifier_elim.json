@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quantifier-free equivalence and single-quantifier reduction",
-    "section": "Quantifier-free equivalence and single-quantifier reduction",
+    "label": "Equivalência sem quantificadores e redução a um único quantificador",
+    "section": "Equivalência sem quantificadores e redução a um único quantificador",
     "subgoals": [
-      "Reduce arbitrary quantifier elimination to eliminating a single existential quantifier over a conjunction of literals",
-      "Convert a quantifier-free body to disjunctive normal form and distribute an existential quantifier across disjuncts",
-      "Count atomic comparisons generated when eliminating a single quantifier in dense linear orders"
+      "Reduzir a eliminação arbitrária de quantificadores à eliminação de um único quantificador existencial sobre uma conjunção de literais",
+      "Converter um corpo sem quantificadores para a forma normal disjuntiva e distribuir um quantificador existencial entre os disjuntos",
+      "Contar as comparações atômicas geradas ao eliminar um único quantificador em ordens lineares densas"
     ]
   },
   {
-    "label": "Classical QE examples: DLO, ACF and RCF",
-    "section": "Classical QE examples: DLO, ACF and RCF",
+    "label": "Exemplos clássicos de eliminação de quantificadores: DLO, ACF e RCF",
+    "section": "Exemplos clássicos de EQ: DLO, ACF e RCF",
     "subgoals": [
-      "Eliminate existential quantifiers from systems of strict order bounds in DLO",
-      "Apply discriminant or divisibility conditions to eliminate quantifiers in RCF or Presburger arithmetic",
-      "Explain why omitting the order symbol < breaks quantifier elimination in the real field"
+      "Eliminar quantificadores existenciais de sistemas de cotas de ordem estrita em DLO",
+      "Aplicar condições de discriminante ou de divisibilidade para eliminar quantificadores em RCF ou na aritmética de Presburger",
+      "Explicar por que omitir o símbolo de ordem < quebra a eliminação de quantificadores no corpo dos reais"
     ]
   },
   {
-    "label": "Consequences: model-completeness, substructure test and completeness",
-    "section": "Consequences: model-completeness, substructure test and completeness",
+    "label": "Consequências: completude de modelos, teste de subestrutura e completude",
+    "section": "Consequências: modelocompletude, teste de subestrutura e completude",
     "subgoals": [
-      "Deduce model-completeness from quantifier elimination by observing that embeddings preserve quantifier-free formulas",
-      "Prove completeness of a QE theory by exhibiting a prime substructure embedding into every model",
-      "Identify which signature expansions restore quantifier elimination without changing definable sets"
+      "Deduzir a completude de modelos a partir da eliminação de quantificadores, observando que os mergulhos preservam fórmulas sem quantificadores",
+      "Provar a completude de uma teoria com eliminação de quantificadores exibindo uma subestrutura prima que se mergulha em todo modelo",
+      "Identificar quais expansões de assinatura restauram a eliminação de quantificadores sem alterar os conjuntos definíveis"
     ]
   }
 ]

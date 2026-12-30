@@ -1,15 +1,15 @@
-# Outerplanar Graphs
+# Grafos Outerplanares
 
-**Outerplanar:** A graph is outerplanar when it can be drawn in the plane so that every vertex lies on the outer face. Every outerplanar graph is planar, but the drawing is more restrictive.
+**Outerplanar:** Um grafo é outerplanar quando pode ser desenhado no plano de modo que todo vértice esteja na face externa. Todo grafo outerplanar é planar, mas o desenho é mais restritivo.
 
-## Drawing on the outer face
+## Desenho na face externa
 
-Put the vertices on a circle in order and draw the edges inside without crossings. Maximal outerplanar graphs are exactly the triangulations of a polygon: every bounded face is a triangle and the outer face contains all the vertices. Trees are outerplanar with the trivial drawing, and so is every cycle. A graph that needs an interior vertex, such as $K_4$, is not outerplanar.
+Coloque os vértices sobre uma circunferência em ordem e desenhe as arestas no interior sem cruzamentos. Os grafos outerplanares maximais são exatamente as triangulações de um polígono: toda face limitada é um triângulo e a face externa contém todos os vértices. As árvores são outerplanares com o desenho trivial, e o mesmo vale para todo ciclo. Um grafo que precise de um vértice interior, como $K_4$, não é outerplanar.
 
-## Worked: the edge bound
+## Resolvido: o limite de arestas
 
-A maximal outerplanar graph on $n$ vertices is a triangulation of an $n$-gon. The polygon has $n$ sides, and a triangulation of an $n$-gon uses $n - 3$ non-crossing diagonals, for $n + (n-3) = 2n - 3$ edges. No outerplanar graph has more, because adding an edge inside a maximal one would cross an existing edge or leave the outer face. For $n = 5$ the bound is $2 \cdot 5 - 3 = 7$ edges.
+Um grafo outerplanar maximal com $n$ vértices é uma triangulação de um $n$-ágono. O polígono tem $n$ lados, e uma triangulação de um $n$-ágono usa $n - 3$ diagonais que não se cruzam, totalizando $n + (n-3) = 2n - 3$ arestas. Nenhum grafo outerplanar tem mais do que isso, pois acrescentar uma aresta dentro de um grafo maximal cruzaria uma aresta existente ou deixaria a face externa. Para $n = 5$ o limite é $2 \cdot 5 - 3 = 7$ arestas.
 
-## Forbidden minors and treewidth
+## Menores proibidos e largura de árvore
 
-Outerplanar graphs are characterised by forbidden minors: a graph is outerplanar exactly when it has no $K_4$ minor and no $K_{2,3}$ minor. Since outerplanar graphs are a subclass of planar graphs with a single outer face, they have treewidth at most two. The maximal outerplanar graphs are the graphs of treewidth two that are planar and have a drawing with all vertices outside, which is why they are also called triangulated polygons.
+Os grafos outerplanares são caracterizados por menores proibidos: um grafo é outerplanar exatamente quando não tem menor $K_4$ nem menor $K_{2,3}$. Como os grafos outerplanares são uma subclasse dos grafos planares com uma única face externa, eles têm largura de árvore no máximo dois. Os grafos outerplanares maximais são os grafos de largura de árvore dois que são planares e têm um desenho com todos os vértices do lado de fora, razão pela qual também são chamados de polígonos triangulados.

@@ -1,15 +1,15 @@
-# Taylor's Theorem
+# Teorema de Taylor
 
-**Taylor's theorem:** a sufficiently differentiable function equals its Taylor polynomial plus a remainder, so the polynomial approximates the function with a quantified error.
+**Teorema de Taylor:** uma função suficientemente diferenciável é igual ao seu polinômio de Taylor mais um resto, de modo que o polinômio aproxima a função com um erro quantificado.
 
-## The polynomial and the remainder
+## O polinômio e o resto
 
-Taylor's theorem writes a function as its Taylor polynomial of degree n at a point plus a remainder. The polynomial matches the value and the first n derivatives at the point, so it hugs the function there. The remainder measures the error away from the point, and the Lagrange form of the remainder is the next derivative evaluated at some intermediate point, divided by the factorial of n plus one, times the distance raised to n plus one. The theorem is therefore an exact identity, not merely an expansion.
+O teorema de Taylor escreve uma função como seu polinômio de Taylor de grau n em um ponto mais um resto. O polinômio coincide com o valor e as primeiras n derivadas no ponto, de modo que se ajusta à função ali. O resto mede o erro longe do ponto, e a forma de Lagrange do resto é a próxima derivada calculada em algum ponto intermediário, dividida pelo fatorial de n mais um, multiplicada pela distância elevada a n mais um. O teorema é, portanto, uma identidade exata, e não apenas uma expansão.
 
-## Taylor series and its convergence
+## A série de Taylor e sua convergência
 
-When the remainder tends to zero as the degree grows, the Taylor polynomials converge to the function and the Taylor series is valid. For the exponential, the sine and the cosine the remainder tends to zero everywhere, so the series represent the functions on the whole line. For other functions the remainder may fail to tend to zero, and then the Taylor series converges to something other than the function, or fails to converge at all away from the point. Convergence of the series must always be justified by the remainder.
+Quando o resto tende a zero à medida que o grau cresce, os polinômios de Taylor convergem para a função e a série de Taylor é válida. Para a exponencial, o seno e o cosseno o resto tende a zero em toda parte, de modo que as séries representam as funções em toda a reta. Para outras funções o resto pode não tender a zero, e então a série de Taylor converge para algo diferente da função, ou deixa de convergir longe do ponto. A convergência da série deve sempre ser justificada pelo resto.
 
-## Worked: a coefficient
+## Resolvido: um coeficiente
 
-The coefficient of the n-th power in the Taylor series of a function at a point is the n-th derivative there divided by n factorial. For the exponential with a scale factor, the n-th derivative at zero is the scale raised to n, so the coefficient of the cube is the cube of the scale divided by six. Reading a coefficient is therefore a matter of evaluating a single derivative and dividing by a factorial, which is exactly what the definition of the Taylor polynomial prescribes.
+O coeficiente da n-ésima potência na série de Taylor de uma função em um ponto é a n-ésima derivada ali dividida por n fatorial. Para a exponencial com um fator de escala, a n-ésima derivada em zero é a escala elevada a n, de modo que o coeficiente do cubo é o cubo da escala dividido por seis. Ler um coeficiente é, portanto, uma questão de calcular uma única derivada e dividir por um fatorial, que é exatamente o que a definição do polinômio de Taylor prescreve.

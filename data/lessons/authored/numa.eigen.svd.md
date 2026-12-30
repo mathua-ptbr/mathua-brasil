@@ -1,21 +1,21 @@
-# The singular value decomposition
+# A decomposição em valores singulares
 
-Every matrix factors as \(A=U\Sigma V^{T}\) with orthogonal factors and a diagonal \(\Sigma\) of nonnegative singular values. The factorisation exposes rank, range and conditioning at once.
+Toda matriz se fatora como \(A=U\Sigma V^{T}\) com fatores ortogonais e uma matriz diagonal \(\Sigma\) de valores singulares não negativos. A fatoração revela de uma só vez o posto, a imagem e o condicionamento.
 
-## Singular values
+## Valores singulares
 
-The singular values are the square roots of the eigenvalues of \(A^{T}A\). There are \(\min(m,n)\) of them, counted with multiplicity.
+Os valores singulares são as raízes quadradas dos autovalores de \(A^{T}A\). Há \(\min(m,n)\) deles, contados com multiplicidade.
 
-## Low rank
+## Posto baixo
 
-Zero singular values mark directions the matrix annihilates. A truncated SVD keeps the largest k values and gives the best rank-k approximation in the Frobenius norm.
+Valores singulares nulos marcam direções que a matriz anula. Uma SVD truncada mantém os k maiores valores e fornece a melhor aproximação de posto k na norma de Frobenius.
 
-## Computation
+## Cálculo
 
-Golub-Kahan bidiagonalisation followed by implicit QR is the standard dense algorithm. Its cost is \(O(mn^{2})\) when \(m\ge n\).
+A bidiagonalização de Golub-Kahan seguida de QR implícito é o algoritmo denso padrão. Seu custo é \(O(mn^{2})\) quando \(m\ge n\).
 
-To check your understanding, relate values to eigenvalues, identify the null directions and bidiagonalise the matrix.
+Para verificar sua compreensão, relacione os valores aos autovalores, identifique as direções nulas e bidiagonalize a matriz.
 
-The SVD separates what a matrix stretches from how much it stretches.
+A SVD separa o que uma matriz estica de quanto ela estica.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas é o método que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

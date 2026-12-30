@@ -1,39 +1,39 @@
-# State-space models and matrix exponential response
+# Modelos em espaço de estados e resposta pela exponencial de matriz
 
-State-space models describe a linear system by first-order state equations instead of high-order input-output differential equations. The matrix exponential propagates the state between inputs and encodes natural modes such as decay and oscillation. Converting to the Laplace domain gives the transfer function as $C(sI-A)^{-1}B+D$.
+Modelos em espaço de estados descrevem um sistema linear por equações de estado de primeira ordem em vez de equações diferenciais de entrada-saída de ordem superior. A exponencial de matriz propaga o estado entre as entradas e codifica os modos naturais, como decaimento e oscilação. A conversão para o domínio de Laplace fornece a função de transferência como $C(sI-A)^{-1}B+D$.
 
-## Definition
+## Definição
 
-A continuous-time linear state-space model is $\dot{x}(t)=Ax(t)+Bu(t)$, $y(t)=Cx(t)+Du(t)$ with state $x\in\mathbb{R}^n$, input $u\in\mathbb{R}^m$, output $y\in\mathbb{R}^p$ and constant matrices of compatible dimensions. Its solution from initial state $x(0)$ is $x(t)=e^{At}x(0)+\int_0^t e^{A(t-\tau)}Bu(\tau)\,d\tau$, where $e^{At}=\sum_{k=0}^{\infty}A^kt^k/k!$ is the matrix exponential. A continuous-time realization is asymptotically stable when every eigenvalue of $A$ lies strictly in the open left half-plane, and its transfer function is $G(s)=C(sI-A)^{-1}B+D$. A discrete-time model has the analogous form $x[k+1]=A_dx[k]+B_du[k]$.
+Um modelo em espaço de estados de tempo contínuo é $\dot{x}(t)=Ax(t)+Bu(t)$, $y(t)=Cx(t)+Du(t)$ com estado $x\in\mathbb{R}^n$, entrada $u\in\mathbb{R}^m$, saída $y\in\mathbb{R}^p$ e matrizes constantes de dimensões compatíveis. Sua solução a partir do estado inicial $x(0)$ é $x(t)=e^{At}x(0)+\int_0^t e^{A(t-\tau)}Bu(\tau)\,d\tau$, em que $e^{At}=\sum_{k=0}^{\infty}A^kt^k/k!$ é a exponencial de matriz. Uma realização de tempo contínuo é assintoticamente estável quando todo autovalor de $A$ está estritamente no semiplano esquerdo aberto, e sua função de transferência é $G(s)=C(sI-A)^{-1}B+D$. Um modelo de tempo discreto tem a forma análoga $x[k+1]=A_dx[k]+B_du[k]$.
 
-## Autonomous decay and scalar matrix exponential
+## Decaimento autônomo e exponencial de matriz escalar
 
-A scalar state equation $\dot{x}=-ax$ with $a>0$ has $e^{At}=e^{-at}$ and solution $x(t)=x(0)e^{-at}$. At time $T$ the state is reduced by the exponential factor $e^{-aT}$. The same formula holds for a diagonal matrix with entries $-a_i$: each state decays independently with its own rate, and the matrix exponential is the diagonal matrix of exponentials.
+Uma equação de estado escalar $\dot{x}=-ax$ com $a>0$ tem $e^{At}=e^{-at}$ e solução $x(t)=x(0)e^{-at}$. No instante $T$ o estado é reduzido pelo fator exponencial $e^{-aT}$. A mesma fórmula vale para uma matriz diagonal com entradas $-a_i$: cada estado decai independentemente com sua própria taxa, e a exponencial de matriz é a matriz diagonal das exponenciais.
 
-## Harmonic oscillator matrix exponential
+## Exponencial de matriz do oscilador harmônico
 
-For the undamped oscillator $A=\begin{pmatrix}0&1\\-\omega^2&0\end{pmatrix}$, the matrix exponential is $e^{At}=\begin{pmatrix}\cos(\omega t)&\sin(\omega t)/\omega\\-\omega\sin(\omega t)&\cos(\omega t)\end{pmatrix}$. With initial state $x(0)=[x_0,0]^T$, the position is $x_1(t)=x_0\cos(\omega t)$ and the velocity is $-\omega x_0\sin(\omega t)$. Energy oscillates between position and velocity without decay because eigenvalues are purely imaginary.
+Para o oscilador não amortecido $A=\begin{pmatrix}0&1\\-\omega^2&0\end{pmatrix}$, a exponencial de matriz é $e^{At}=\begin{pmatrix}\cos(\omega t)&\sin(\omega t)/\omega\\-\omega\sin(\omega t)&\cos(\omega t)\end{pmatrix}$. Com estado inicial $x(0)=[x_0,0]^T$, a posição é $x_1(t)=x_0\cos(\omega t)$ e a velocidade é $-\omega x_0\sin(\omega t)$. A energia oscila entre posição e velocidade sem decaimento porque os autovalores são puramente imaginários.
 
-## Steady-state DC response
+## Resposta DC em regime permanente
 
-When a stable model is driven by a constant input $u$, the derivative vanishes in steady state: $0=Ax_{ss}+Bu$, so $x_{ss}=-A^{-1}Bu$ and $y_{ss}=Cx_{ss}+Du$. For a scalar model $\dot{x}=-ax+bu$ with output $y=cx$, the state settles to $Bu/a$ and the output to $cbu/a$. This is the same DC gain obtained from the transfer function evaluated at $s=0$.
+Quando um modelo estável é excitado por uma entrada constante $u$, a derivada se anula em regime permanente: $0=Ax_{ss}+Bu$, logo $x_{ss}=-A^{-1}Bu$ e $y_{ss}=Cx_{ss}+Du$. Para um modelo escalar $\dot{x}=-ax+bu$ com saída $y=cx$, o estado tende a $Bu/a$ e a saída a $cbu/a$. Esse é o mesmo ganho DC obtido da função de transferência avaliada em $s=0$.
 
-## Derivation
+## Dedução
 
-Differentiate the series definition of $e^{At}$ term by term to verify $d(e^{At})/dt=Ae^{At}$ and $e^{A\cdot0}=I$. Multiplying by $x(0)$ solves the homogeneous equation, and variation of parameters adds the convolution integral for the input. For the oscillator, compute powers of $A$: $A^2=-\omega^2I$, so even powers alternate signs and produce cosines while odd powers produce sine terms divided by $\omega$. Setting $\dot{x}=0$ gives the algebraic steady-state equation and invertibility of stable $A$ ensures a unique constant equilibrium.
+Derive termo a termo a definição em série de $e^{At}$ para verificar $d(e^{At})/dt=Ae^{At}$ e $e^{A\cdot0}=I$. Multiplicando por $x(0)$ resolve-se a equação homogênea, e a variação dos parâmetros acrescenta a integral de convolução para a entrada. Para o oscilador, calcule as potências de $A$: $A^2=-\omega^2I$, de modo que as potências pares alternam de sinal e produzem cossenos, enquanto as potências ímpares produzem termos em seno divididos por $\omega$. Fazer $\dot{x}=0$ fornece a equação algébrica de regime permanente, e a invertibilidade de $A$ estável garante um equilíbrio constante único.
 
-## Worked example
+## Exemplo resolvido
 
-For $\dot{x}=-x$ with $x(0)=20$, the state at $T=2$ is $20e^{-2}=20\times0.1353\approx2.71$. For the oscillator with $\omega=2$ and $x(0)=[10,0]^T$, the first component at $T=1$ is $10\cos(2)\approx10(-0.4161)=-4.16$. For the scalar model $\dot{x}=-4x+2u$ with $y=5x$ and constant $u=3$, the steady state is $x_{ss}=6/4=1.5$ and $y_{ss}=5(1.5)=7.50$.
+Para $\dot{x}=-x$ com $x(0)=20$, o estado em $T=2$ é $20e^{-2}=20\times0.1353\approx2.71$. Para o oscilador com $\omega=2$ e $x(0)=[10,0]^T$, a primeira componente em $T=1$ é $10\cos(2)\approx10(-0.4161)=-4.16$. Para o modelo escalar $\dot{x}=-4x+2u$ com $y=5x$ e $u=3$ constante, o regime permanente é $x_{ss}=6/4=1.5$ e $y_{ss}=5(1.5)=7.50$.
 
-## Counterexample
+## Contraexemplo
 
-The matrix exponential is not computed by exponentiating each entry. For the nilpotent matrix $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$, the true exponential is $I+At=\begin{pmatrix}1&t\\0&1\end{pmatrix}$ because $A^2=0$. Taking the entrywise exponential would treat the zero diagonal entries as one and the upper entry as $e^t$, giving $\begin{pmatrix}1&e^t\\1&1\end{pmatrix}$ at $t=1$ or a different matrix, which does not satisfy the state differential equation.
+A exponencial de matriz não é calculada exponenciando cada entrada. Para a matriz nilpotente $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$, a exponencial verdadeira é $I+At=\begin{pmatrix}1&t\\0&1\end{pmatrix}$ porque $A^2=0$. Tomar a exponencial entrada a entrada trataria as entradas nulas da diagonal como um e a entrada superior como $e^t$, dando $\begin{pmatrix}1&e^t\\1&1\end{pmatrix}$ em $t=1$ ou uma matriz diferente, que não satisfaz a equação diferencial de estado.
 
-### Common mistake
+### Erro comum
 
-Common mistakes are to exponentiate entries individually, to reverse the sign of $A$ in $C(sI-A)^{-1}B$ and to apply continuous-time stability conditions to a discrete model. Also remember that a nonzero feedthrough matrix $D$ contributes directly to DC output; ignoring it makes $y_{ss}$ too small when the input is nonzero.
+Erros comuns são exponenciar as entradas individualmente, inverter o sinal de $A$ em $C(sI-A)^{-1}B$ e aplicar condições de estabilidade de tempo contínuo a um modelo discreto. Lembre-se também de que uma matriz de passagem direta $D$ não nula contribui diretamente para a saída DC; ignorá-la torna $y_{ss}$ pequeno demais quando a entrada é não nula.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Bilateral Laplace transform and regions of convergence and Matrix exponential solutions of linear systems. It prepares Similarity transforms and controllable canonical forms, Kalman controllability rank test and Gramian and Lyapunov matrix equations for linear control stability.
+Esta aula se apoia em Transformada de Laplace bilateral e regiões de convergência e Soluções por exponencial de matriz de sistemas lineares. Ela prepara Transformações de similaridade e formas canônicas controláveis, Teste de posto de controlabilidade de Kalman e Equações matriciais de Gramiano e Lyapunov para estabilidade em controle linear.

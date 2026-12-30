@@ -1,19 +1,19 @@
-# The F1 Score
+# A pontuação F1
 
-**F1 score:** $F_1 = 2PR/(P+R)$, the harmonic mean of precision $P$ and recall $R$. It is high only when both are high, so it summarises a classifier that must catch positives without flooding the positive predictions with false ones.
+**Pontuação F1:** $F_1 = 2PR/(P+R)$, a média harmônica da precisão $P$ e da revocação $R$. Ela é alta apenas quando ambas são altas, de modo que resume um classificador que precisa capturar os positivos sem inundar as previsões positivas com falsos positivos.
 
-## The harmonic mean of precision and recall
+## A média harmônica da precisão e da revocação
 
-The ordinary mean would let a large precision compensate for a tiny recall: precision 1 with recall 0 has mean 0.5. The harmonic mean punishes imbalance, giving $2 \cdot 1 \cdot 0/(1+0) = 0$. When $P$ and $R$ are equal, F1 equals their common value.
+A média comum deixaria uma precisão alta compensar uma revocação minúscula: precisão 1 com revocação 0 tem média 0,5. A média harmônica pune o desequilíbrio, resultando em $2 \cdot 1 \cdot 0/(1+0) = 0$. Quando $P$ e $R$ são iguais, F1 é igual ao valor comum delas.
 
-## Worked: two exact F1 values
+## Resolvido: dois valores exatos de F1
 
-1. $P = 0.6$ and $R = 0.6$: $F_1 = 2(0.36)/1.2 = 0.6$.
-2. $P = 1$ and $R = 0.6$: $F_1 = 2(0.6)/1.6 = 0.75$.
-3. $P = 0.9$ and $R = 0.9$: $F_1 = 0.9$.
+1. $P = 0,6$ e $R = 0,6$: $F_1 = 2(0,36)/1,2 = 0,6$.
+2. $P = 1$ e $R = 0,6$: $F_1 = 2(0,6)/1,6 = 0,75$.
+3. $P = 0,9$ e $R = 0,9$: $F_1 = 0,9$.
 
-The second case shows the price of perfect precision on six tenths recall: F1 lands between the two rather than near 1.
+O segundo caso mostra o preço de uma precisão perfeita com revocação de seis décimos: F1 fica entre os dois valores, em vez de próxima de 1.
 
-## When F1 is the wrong summary
+## Quando F1 é o resumo errado
 
-F1 weights precision and recall equally, which is a choice about costs rather than a property of the classifier. If a false negative is far worse than a false positive, recall should carry more weight, and the F-beta score does that. On balanced data where both errors cost the same, accuracy is easier to interpret.
+F1 pondera precisão e revocação igualmente, o que é uma escolha sobre custos e não uma propriedade do classificador. Se um falso negativo for muito pior que um falso positivo, a revocação deve ter mais peso, e a pontuação F-beta faz isso. Em dados balanceados, nos quais ambos os erros custam o mesmo, a acurácia é mais fácil de interpretar.

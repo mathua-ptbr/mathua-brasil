@@ -1,29 +1,29 @@
 [
   {
-    "label": "Euler acceleration along a streamline",
-    "section": "Euler acceleration along a streamline",
+    "label": "Aceleração de Euler ao longo de uma linha de corrente",
+    "section": "Aceleração de Euler ao longo de uma linha de corrente",
     "subgoals": [
-      "Apply the one-dimensional Euler equation to find pressure-driven acceleration",
-      "Compute acceleration from pressure difference, density and length",
-      "Identify the direction of acceleration along a pressure drop"
+      "Aplicar a equação de Euler unidimensional para encontrar a aceleração impulsionada pela pressão",
+      "Calcular a aceleração a partir da diferença de pressão, densidade e comprimento",
+      "Identificar a direção da aceleração ao longo de uma queda de pressão"
     ]
   },
   {
-    "label": "Vertical Euler balance with gravity",
-    "section": "Vertical Euler balance with gravity",
+    "label": "Equilíbrio vertical de Euler com gravidade",
+    "section": "Balanço vertical de Euler com gravidade",
     "subgoals": [
-      "Write the vertical Euler equation with gravitational acceleration",
-      "Compute vertical acceleration from density and pressure gradient",
-      "Check hydrostatic equilibrium and free-fall limits"
+      "Escrever a equação de Euler vertical com aceleração gravitacional",
+      "Calcular a aceleração vertical a partir da densidade e do gradiente de pressão",
+      "Verificar o equilíbrio hidrostático e os limites de queda livre"
     ]
   },
   {
-    "label": "Normal pressure gradient across curved streamlines",
-    "section": "Normal pressure gradient across curved streamlines",
+    "label": "Gradiente de pressão normal através de linhas de corrente curvas",
+    "section": "Gradiente de pressão normal através de linhas de corrente curvas",
     "subgoals": [
-      "Derive the normal pressure gradient from streamline curvature",
-      "Compute radial pressure gradient from density, speed and radius",
-      "Explain why pressure increases toward the center of curvature"
+      "Deduzir o gradiente de pressão normal a partir da curvatura da linha de corrente",
+      "Calcular o gradiente de pressão radial a partir da densidade, velocidade e raio",
+      "Explicar por que a pressão aumenta em direção ao centro de curvatura"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shortest path in the plane",
-    "section": "Shortest path in the plane",
+    "label": "Caminho mais curto no plano",
+    "section": "Caminho mais curto no plano",
     "subgoals": [
-      "Write the governing relation for geodesics",
-      "Substitute the given values in the shortest path in the plane step",
-      "Simplify and state the shortest path in the plane result"
+      "Escrever a relação que governa as geodésicas",
+      "Substituir os valores dados na etapa do caminho mais curto no plano",
+      "Simplificar e enunciar o resultado do caminho mais curto no plano"
     ]
   },
   {
-    "label": "A scaled metric",
-    "section": "A scaled metric",
+    "label": "Uma métrica escalonada",
+    "section": "Uma métrica escalonada",
     "subgoals": [
-      "Write the governing relation for geodesics",
-      "Substitute the given values in the a scaled metric step",
-      "Simplify and state the a scaled metric result"
+      "Escrever a relação que governa as geodésicas",
+      "Substituir os valores dados na etapa de uma métrica escalonada",
+      "Simplificar e enunciar o resultado de uma métrica escalonada"
     ]
   },
   {
-    "label": "The geodesic equation",
-    "section": "The geodesic equation",
+    "label": "A equação da geodésica",
+    "section": "A equação da geodésica",
     "subgoals": [
-      "Write the governing relation for geodesics",
-      "Substitute the given values in the the geodesic equation step",
-      "Simplify and state the the geodesic equation result"
+      "Escrever a relação que governa as geodésicas",
+      "Substituir os valores dados na etapa da equação da geodésica",
+      "Simplificar e enunciar o resultado da equação da geodésica"
     ]
   }
 ]

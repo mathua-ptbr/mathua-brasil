@@ -1,29 +1,29 @@
 [
   {
-    "label": "Linear congruential",
-    "section": "Linear congruential",
+    "label": "Congruência linear",
+    "section": "Congruência linear",
     "subgoals": [
-      "Apply the recurrence",
-      "Bound the period",
-      "Spot lattice structure"
+      "Aplicar a recorrência",
+      "Limitar o período",
+      "Identificar a estrutura de reticulado"
     ]
   },
   {
-    "label": "Modern generators",
-    "section": "Modern generators",
+    "label": "Geradores modernos",
+    "section": "Geradores modernos",
     "subgoals": [
-      "State the Mersenne period",
-      "Rule out cryptographic use",
-      "Choose a counter-based generator"
+      "Enunciar o período do Mersenne",
+      "Descartar o uso criptográfico",
+      "Escolher um gerador baseado em contador"
     ]
   },
   {
-    "label": "Seeding",
-    "section": "Seeding",
+    "label": "Semente",
+    "section": "Semeadura",
     "subgoals": [
-      "Separate the streams",
-      "Avoid repeated seeds",
-      "Check reproducibility"
+      "Separar os fluxos",
+      "Evitar sementes repetidas",
+      "Verificar a reprodutibilidade"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Solution Method",
-    "section": "Solution Method",
+    "label": "Método de solução",
+    "section": "Método de Resolução",
     "subgoals": [
-      "Factor dy/dx into f(x) g(y)",
-      "Separate to dy/g(y) = f(x) dx",
-      "Integrate both sides"
+      "Fatorar dy/dx em f(x) g(y)",
+      "Separar em dy/g(y) = f(x) dx",
+      "Integrar ambos os lados"
     ]
   },
   {
-    "label": "Worked separable solve",
-    "section": "Solution Method",
+    "label": "Resolução de equação separável",
+    "section": "Método de Resolução",
     "subgoals": [
-      "Separate dy/dx = 2xy to dy/y = 2x dx",
-      "Integrate to ln|y| = x^2 + C",
-      "Exponentiate to y = Ae^{x^2}"
+      "Separar dy/dx = 2xy em dy/y = 2x dx",
+      "Integrar para obter ln|y| = x^2 + C",
+      "Exponenciar para obter y = Ae^{x^2}"
     ]
   },
   {
-    "label": "Initial value version",
-    "section": "Solution Method",
+    "label": "Versão com valor inicial",
+    "section": "Método de Resolução",
     "subgoals": [
-      "Separate dy/dx = y^2 with y(0) = 1",
-      "Integrate to y = -1/(x + C)",
-      "Apply y(0) = 1 to get y = 1/(1-x)"
+      "Separar dy/dx = y^2 com y(0) = 1",
+      "Integrar para obter y = -1/(x + C)",
+      "Aplicar y(0) = 1 para obter y = 1/(1-x)"
     ]
   }
 ]

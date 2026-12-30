@@ -1,19 +1,19 @@
-# Minimal surfaces
+# Superfícies mínimas
 
-A minimal surface is a surface whose area is stationary under small deformations. Its mean curvature is zero.
+Uma superfície mínima é uma superfície cuja área é estacionária sob pequenas deformações. Sua curvatura média é zero.
 
-## Area functional
+## O funcional de área
 
-The area of a graph is the integral of the square root of one plus the squared partial derivatives. For a plane, the integrand is constant. The area is the plane's slope factor times the domain area.
+A área de um gráfico é a integral da raiz quadrada de um mais os quadrados das derivadas parciais. Para um plano, o integrando é constante. A área é o fator de inclinação do plano multiplicado pela área do domínio.
 
-## The minimal-surface equation
+## A equação das superfícies mínimas
 
-The first variation of area gives the minimal-surface equation. Its coefficients involve the first and second derivatives of the height function. A plane satisfies the equation because its second derivatives vanish.
+A primeira variação da área fornece a equação das superfícies mínimas. Seus coeficientes envolvem as derivadas primeira e segunda da função altura. Um plano satisfaz a equação porque suas derivadas segundas se anulam.
 
-## The catenoid check
+## A verificação do catenoide
 
-The catenoid is the surface of revolution of a catenary. It is a classic non-planar minimal surface. A plane is the simplest minimal surface and a useful check on the signs.
+O catenoide é a superfície de revolução de uma catenária. É uma superfície mínima clássica não plana. Um plano é a superfície mínima mais simples e uma verificação útil dos sinais.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma única cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

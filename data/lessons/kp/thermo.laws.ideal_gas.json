@@ -1,29 +1,29 @@
 [
   {
-    "label": "Macroscopic ideal gas state relation",
-    "section": "Macroscopic ideal gas state relation",
+    "label": "Relação macroscópica de estado do gás ideal",
+    "section": "Relação de estado macroscópica do gás ideal",
     "subgoals": [
-      "Relate pressure, volume, amount of substance and absolute temperature via PV = nRT",
-      "Convert non-SI units such as liters, atmospheres and kilopascals into coherent SI units",
-      "Solve for any single state variable when the remaining three are fixed"
+      "Relacionar pressão, volume, quantidade de substância e temperatura absoluta por meio de PV = nRT",
+      "Converter unidades não SI, como litros, atmosferas e quilopascais, em unidades SI coerentes",
+      "Resolver para qualquer variável de estado isolada quando as outras três estão fixadas"
     ]
   },
   {
-    "label": "Combined gas law across state transitions",
-    "section": "Combined gas law across state transitions",
+    "label": "Lei combinada dos gases em transições de estado",
+    "section": "Lei combinada dos gases entre transições de estado",
     "subgoals": [
-      "Form the invariant ratio PV/T for a fixed amount of ideal gas",
-      "Predict final pressure, volume or temperature after multi-variable equilibrium shifts",
-      "Identify Boyle, Charles and Gay-Lussac laws as single-variable slices"
+      "Formar a razão invariante PV/T para uma quantidade fixa de gás ideal",
+      "Prever a pressão, o volume ou a temperatura final após mudanças de equilíbrio com múltiplas variáveis",
+      "Identificar as leis de Boyle, Charles e Gay-Lussac como casos de uma única variável"
     ]
   },
   {
-    "label": "Molecular number density and partial pressure",
-    "section": "Molecular number density and partial pressure",
+    "label": "Densidade numérica molecular e pressão parcial",
+    "section": "Densidade numérica molecular e pressão parcial",
     "subgoals": [
-      "Switch between molar form PV = nRT and molecular form P = n_num k_B T",
-      "Apply Dalton's law of partial pressures to non-reacting ideal gas mixtures",
-      "Compute mole fractions and total pressure from component mole counts"
+      "Alternar entre a forma molar PV = nRT e a forma molecular P = n_num k_B T",
+      "Aplicar a lei das pressões parciais de Dalton a misturas de gases ideais que não reagem",
+      "Calcular frações molares e pressão total a partir das quantidades molares dos componentes"
     ]
   }
 ]

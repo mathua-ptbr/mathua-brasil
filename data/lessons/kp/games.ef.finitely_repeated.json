@@ -1,29 +1,29 @@
 [
   {
-    "label": "Stage payoffs over a finite horizon",
-    "section": "Stage payoffs over a finite horizon",
+    "label": "Pagamentos de etapa ao longo de um horizonte finito",
+    "section": "Pagamentos de estágio em um horizonte finito",
     "subgoals": [
-      "Sum stage payoffs across a finite number of repetitions",
-      "Compute total payoff when the stage payoff is constant",
-      "Explain how history-dependent strategies enlarge the strategy space"
+      "Somar os pagamentos de etapa ao longo de um número finito de repetições",
+      "Calcular o pagamento total quando o pagamento de etapa é constante",
+      "Explicar como estratégias dependentes do histórico ampliam o espaço de estratégias"
     ]
   },
   {
-    "label": "Unraveling and backward induction",
-    "section": "Unraveling and backward induction",
+    "label": "Desintegração e indução retroativa",
+    "section": "Desenrolar e indução retroativa",
     "subgoals": [
-      "Explain unraveling from the final period backward",
-      "Compute the unique subgame-perfect payoff of a finitely repeated game",
-      "Identify why cooperation fails when the horizon is finite and known"
+      "Explicar a desintegração a partir do período final, de trás para frente",
+      "Calcular o pagamento único perfeito em subjogos de um jogo repetido finitamente",
+      "Identificar por que a cooperação falha quando o horizonte é finito e conhecido"
     ]
   },
   {
-    "label": "Last-period deviation incentives",
-    "section": "Last-period deviation incentives",
+    "label": "Incentivos de desvio no último período",
+    "section": "Incentivos de desvio no último período",
     "subgoals": [
-      "Compute the last-period deviation gain",
-      "Compare immediate temptation with cooperation payoff",
-      "Connect last-period incentives to backward unraveling"
+      "Calcular o ganho de desvio no último período",
+      "Comparar a tentação imediata com o pagamento da cooperação",
+      "Conectar os incentivos do último período à desintegração retroativa"
     ]
   }
 ]

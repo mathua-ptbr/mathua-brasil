@@ -1,21 +1,21 @@
-# Frobenius reciprocity
+# Reciprocidade de Frobenius
 
-Frobenius reciprocity says induction and restriction are adjoint functors. Multiplicities can be computed on either side.
+A reciprocidade de Frobenius diz que a indução e a restrição são funtores adjuntos. As multiplicidades podem ser calculadas em qualquer um dos lados.
 
-## Statement
+## Enunciado
 
-The multiplicity of an irreducible in an induced representation equals the multiplicity of its restriction in the original.
+A multiplicidade de um irredutível em uma representação induzida é igual à multiplicidade de sua restrição na representação original.
 
-## Dimension
+## Dimensão
 
-Inducing a representation of dimension d along a subgroup of index k gives dimension dk.
+Induzir uma representação de dimensão d ao longo de um subgrupo de índice k dá dimensão dk.
 
-## Multiplicity
+## Multiplicidade
 
-Reciprocity computes a multiplicity as an inner product on the smaller group.
+A reciprocidade calcula uma multiplicidade como um produto interno no grupo menor.
 
-To check your understanding, induce the representation, multiply the dimension and take the inner product.
+Para verificar seu entendimento, induza a representação, multiplique a dimensão e calcule o produto interno.
 
-Reciprocity moves a computation between a group and a subgroup.
+A reciprocidade transfere um cálculo entre um grupo e um subgrupo.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

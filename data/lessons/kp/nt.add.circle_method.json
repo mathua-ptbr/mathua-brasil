@@ -1,29 +1,29 @@
 [
   {
-    "label": "The integral",
-    "section": "The integral",
+    "label": "A integral",
+    "section": "A integral",
     "subgoals": [
-      "Write the exponential sum",
-      "Integrate over the circle",
-      "Read the count"
+      "Escrever a soma exponencial",
+      "Integrar sobre o círculo",
+      "Ler a contagem"
     ]
   },
   {
-    "label": "Major and minor arcs",
-    "section": "Major and minor arcs",
+    "label": "Arcos maiores e menores",
+    "section": "Arcos maiores e menores",
     "subgoals": [
-      "Choose small denominators",
-      "Bound the rest",
-      "Add the contributions"
+      "Escolher denominadores pequenos",
+      "Limitar o restante",
+      "Somar as contribuições"
     ]
   },
   {
-    "label": "The singular series",
-    "section": "The singular series",
+    "label": "A série singular",
+    "section": "A série singular",
     "subgoals": [
-      "Factor over primes",
-      "Name the series",
-      "Evaluate a local factor"
+      "Fatorar sobre os primos",
+      "Nomear a série",
+      "Calcular um fator local"
     ]
   }
 ]

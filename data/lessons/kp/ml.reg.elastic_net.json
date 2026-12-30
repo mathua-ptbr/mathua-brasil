@@ -1,29 +1,29 @@
 [
   {
-    "label": "The mixing denominator",
-    "section": "The mixing denominator",
+    "label": "O denominador da mistura",
+    "section": "O denominador de mistura",
     "subgoals": [
-      "State the relation behind elastic net",
-      "Identify the data in the mixing denominator",
-      "Carry out the the mixing denominator step"
+      "Enunciar a relação por trás do elastic net",
+      "Identificar os dados no denominador da mistura",
+      "Executar a etapa do denominador da mistura"
     ]
   },
   {
-    "label": "The soft threshold",
-    "section": "The soft threshold",
+    "label": "O limiar suave",
+    "section": "O limiar suave",
     "subgoals": [
-      "State the relation behind elastic net",
-      "Identify the data in the soft threshold",
-      "Carry out the the soft threshold step"
+      "Enunciar a relação por trás do elastic net",
+      "Identificar os dados no limiar suave",
+      "Executar a etapa do limiar suave"
     ]
   },
   {
-    "label": "The combined penalty",
-    "section": "The combined penalty",
+    "label": "A penalidade combinada",
+    "section": "A penalidade combinada",
     "subgoals": [
-      "State the relation behind elastic net",
-      "Identify the data in the combined penalty",
-      "Carry out the the combined penalty step"
+      "Enunciar a relação por trás do elastic net",
+      "Identificar os dados na penalidade combinada",
+      "Executar a etapa da penalidade combinada"
     ]
   }
 ]

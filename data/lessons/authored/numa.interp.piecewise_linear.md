@@ -1,27 +1,27 @@
-# Piecewise linear interpolation
+# Interpolação linear por partes
 
-Piecewise linear interpolation joins consecutive data points with straight segments. It is simple, local and easy to evaluate.
+A interpolação linear por partes une pontos de dados consecutivos com segmentos de reta. É simples, local e fácil de calcular.
 
-## Between two nodes
+## Entre dois nós
 
-On an interval between \((x_0,y_0)\) and \((x_1,y_1)\), the interpolant is the straight line through the endpoints.
+Em um intervalo entre \((x_0,y_0)\) e \((x_1,y_1)\), o interpolante é a reta que passa pelos extremos.
 
-The midpoint value is the average of the endpoint values. This follows from linearity.
+O valor no ponto médio é a média dos valores nos extremos. Isso decorre da linearidade.
 
-The formula is the same as point-slope form with the segment slope.
+A fórmula é a mesma da forma ponto-inclinação com o coeficiente angular do segmento.
 
-## Slope on a segment
+## Coeficiente angular em um segmento
 
-The slope is \((y_1-y_0)/(x_1-x_0)\). It is constant on the segment and can change abruptly at a node.
+O coeficiente angular é \((y_1-y_0)/(x_1-x_0)\). Ele é constante no segmento e pode mudar abruptamente em um nó.
 
-A large slope change means a visible corner. Piecewise linear interpolation is continuous but not differentiable at the nodes.
+Uma grande variação de coeficiente angular significa um canto visível. A interpolação linear por partes é contínua, mas não é diferenciável nos nós.
 
-The slope is a difference quotient, so it is exact for the linear segment.
+O coeficiente angular é um quociente de diferenças, portanto é exato para o segmento linear.
 
-## Finding the interval
+## Encontrando o intervalo
 
-To evaluate at a query point, first locate the interval that contains it. The left endpoint identifies the segment.
+Para calcular o valor em um ponto de consulta, primeiro localize o intervalo que o contém. O extremo esquerdo identifica o segmento.
 
-The interpolant is local: changing one data value affects only the two adjacent segments.
+O interpolante é local: alterar um valor de dado afeta apenas os dois segmentos adjacentes.
 
-A binary search makes interval lookup fast when there are many nodes.
+Uma busca binária torna a localização do intervalo rápida quando há muitos nós.

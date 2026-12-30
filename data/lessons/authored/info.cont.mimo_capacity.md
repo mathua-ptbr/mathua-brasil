@@ -1,45 +1,45 @@
-# Multi-antenna MIMO Gaussian channels
+# Canais gaussianos MIMO com múltiplas antenas
 
-A multiple-input multiple-output Gaussian channel uses antenna arrays at transmitter and receiver to create several parallel spatial modes. Singular value decomposition converts the matrix channel into independent eigenchannels whose capacities add subject to a shared power budget.
+Um canal gaussiano de múltiplas entradas e múltiplas saídas usa arranjos de antenas no transmissor e no receptor para criar vários modos espaciais paralelos. A decomposição em valores singulares converte o canal matricial em canais próprios independentes cujas capacidades se somam sujeitas a um orçamento de potência compartilhado.
 
-## MIMO channel model and SVD decomposition
+## Modelo de canal MIMO e decomposição SVD
 
-A memoryless MIMO channel with $N_t$ transmit and $N_r$ receive antennas has the real or complex linear model $\mathbf y=\mathbf H\mathbf x+\mathbf z$ where $\mathbf H$ is $N_r\times N_t$ and the noise vector has i.i.d. Gaussian entries with variance $N$ per entry. The input covariance $\mathbf Q=\mathbb E[\mathbf x\mathbf x^{\mathsf T}]$ satisfies $\mathrm{tr}(\mathbf Q)\le P$. Writing the singular value decomposition $\mathbf H=\mathbf U\mathbf\Sigma\mathbf V^{\mathsf T}$ with singular values $\sigma_1\ge\dots\ge\sigma_r\ge0$ and $r=\min(N_t,N_r)$ yields $r$ parallel Gaussian modes with channel gains $\lambda_i=\sigma_i^2$. Transmit precoding along the right singular vectors and receive combining along the left singular vectors diagonalize the channel.
+Um canal MIMO sem memória com $N_t$ antenas transmissoras e $N_r$ antenas receptoras tem o modelo linear real ou complexo $\mathbf y=\mathbf H\mathbf x+\mathbf z$, em que $\mathbf H$ é $N_r\times N_t$ e o vetor de ruído tem entradas gaussianas i.i.d. com variância $N$ por entrada. A covariância da entrada $\mathbf Q=\mathbb E[\mathbf x\mathbf x^{\mathsf T}]$ satisfaz $\mathrm{tr}(\mathbf Q)\le P$. Escrevendo a decomposição em valores singulares $\mathbf H=\mathbf U\mathbf\Sigma\mathbf V^{\mathsf T}$ com valores singulares $\sigma_1\ge\dots\ge\sigma_r\ge0$ e $r=\min(N_t,N_r)$, obtêm-se $r$ modos gaussianos paralelos com ganhos de canal $\lambda_i=\sigma_i^2$. A pré-codificação na transmissão ao longo dos vetores singulares à direita e a combinação na recepção ao longo dos vetores singulares à esquerda diagonalizam o canal.
 
-## Capacity with channel state information at receiver
+## Capacidade com informação de estado do canal no receptor
 
-With perfect channel knowledge at the receiver the capacity in bits per real channel use is
+Com conhecimento perfeito do canal no receptor, a capacidade em bits por uso real do canal é
 $$C=\max_{P_i\ge0,\ \sum P_i\le P}\sum_{i=1}^r \frac12\log_2\left(1+\frac{\lambda_i P_i}{N}\right).$$
-Water-filling applies across spatial modes with effective noise variances $N/\lambda_i$: $P_i=(\nu-N/\lambda_i)^+$ and $\sum_i P_i=P$. If all singular values are equal and $P_i=P/r$ the capacity reduces to
+O preenchimento por água (water-filling) aplica-se aos modos espaciais com variâncias de ruído efetivas $N/\lambda_i$: $P_i=(\nu-N/\lambda_i)^+$ e $\sum_i P_i=P$. Se todos os valores singulares forem iguais e $P_i=P/r$, a capacidade se reduz a
 $$C=\frac r2\log_2\left(1+\frac{\lambda P}{rN}\right).$$
-Thus $r$ equal-gain modes multiply the capacity by $r$ at low SNR but the log also includes the $1/r$ power split.
+Assim, $r$ modos de ganho igual multiplicam a capacidade por $r$ em SNR baixa, mas o logaritmo também inclui a divisão de potência por $1/r$.
 
-## Beamforming, multiplexing and rank limits
+## Formação de feixe, multiplexação e limites de posto
 
-A rank-one channel has only one nonzero singular value, so all power goes into a single spatial mode and the capacity is $\frac12\log_2(1+\lambda P/N)$. This is beamforming: array gain improves the SNR of one stream but no spatial multiplexing occurs. When multiple singular values are large, transmitting several streams yields multiplexing gain and capacity grows like $r\log_2(\mathrm{SNR})$ at high SNR. The maximum number of parallel streams is the rank $r\le\min(N_t,N_r)$ and is further limited by how many singular values exceed the water-filling threshold.
+Um canal de posto um tem apenas um valor singular não nulo, de modo que toda a potência vai para um único modo espacial e a capacidade é $\frac12\log_2(1+\lambda P/N)$. Isso é a formação de feixe (beamforming): o ganho de arranjo melhora a SNR de um fluxo, mas não ocorre multiplexação espacial. Quando vários valores singulares são grandes, transmitir vários fluxos proporciona ganho de multiplexação e a capacidade cresce como $r\log_2(\mathrm{SNR})$ em SNR alta. O número máximo de fluxos paralelos é o posto $r\le\min(N_t,N_r)$ e é ainda limitado por quantos valores singulares superam o limiar do preenchimento por água.
 
-## Derivation
+## Dedução
 
-The singular value decomposition $\mathbf H=\mathbf U\mathbf\Sigma\mathbf V^{\mathsf T}$ transforms $\mathbf y=\mathbf H\mathbf x+\mathbf z$ into $r=\min(N_t,N_r)$ independent real modes with channel gains $\lambda_i=\sigma_i^2$ and noise variance $N$. With powers $P_i\ge0$ and $\sum_i P_i\le P$ the capacity is
+A decomposição em valores singulares $\mathbf H=\mathbf U\mathbf\Sigma\mathbf V^{\mathsf T}$ transforma $\mathbf y=\mathbf H\mathbf x+\mathbf z$ em $r=\min(N_t,N_r)$ modos reais independentes com ganhos de canal $\lambda_i=\sigma_i^2$ e variância de ruído $N$. Com potências $P_i\ge0$ e $\sum_i P_i\le P$, a capacidade é
 $$C=\max\sum_{i=1}^r\tfrac12\log_2\left(1+\frac{\lambda_i P_i}{N}\right).$$
-The Lagrange multiplier condition gives $1/(N/\lambda_i+P_i)=1/\nu$, hence $P_i=(\nu-N/\lambda_i)^+$. Equal gains with $P_i=P/r$ reduce this to $C=\frac r2\log_2(1+\lambda P/(rN))$.
+A condição do multiplicador de Lagrange fornece $1/(N/\lambda_i+P_i)=1/\nu$, logo $P_i=(\nu-N/\lambda_i)^+$. Ganhos iguais com $P_i=P/r$ reduzem isso a $C=\frac r2\log_2(1+\lambda P/(rN))$.
 
-## Worked example
+## Exemplo resolvido
 
-Take a rank-one MIMO channel with channel gain $g=4$, transmit power $P=2$ and noise variance $N=1$ in the real model. Capacity is
-$$C=\tfrac12\log_2\left(1+\frac{gP}{N}\right)=\tfrac12\log_2(1+8)=\tfrac12\log_2 9=1.584963\text{ bits per use}.$$
-Now take $r=2$ equal eigenmodes each with gain $\lambda=2$, total power $P=4$ and noise $N=1$. Equal power split gives $P_1=P_2=2$ and capacity
-$$C=2\cdot\tfrac12\log_2\left(1+\frac{2\cdot2}{1}\right)=\log_2 5=2.321928\text{ bits per use}.$$
-A $4\times4$ antenna array with uncorrelated equal gains of rank 4 has at most four parallel spatial streams because $\min(4,4)=4$.
+Considere um canal MIMO de posto um com ganho de canal $g=4$, potência de transmissão $P=2$ e variância de ruído $N=1$ no modelo real. A capacidade é
+$$C=\tfrac12\log_2\left(1+\frac{gP}{N}\right)=\tfrac12\log_2(1+8)=\tfrac12\log_2 9=1,584963\text{ bits por uso}.$$
+Agora considere $r=2$ modos próprios iguais, cada um com ganho $\lambda=2$, potência total $P=4$ e ruído $N=1$. A divisão igual de potência dá $P_1=P_2=2$ e capacidade
+$$C=2\cdot\tfrac12\log_2\left(1+\frac{2\cdot2}{1}\right)=\log_2 5=2,321928\text{ bits por uso}.$$
+Um arranjo de antenas $4\times4$ com ganhos iguais descorrelacionados de posto 4 tem no máximo quatro fluxos espaciais paralelos, pois $\min(4,4)=4$.
 
-## Counterexample
+## Contraexemplo
 
-Array size alone does not guarantee proportional capacity gain. If the physical channel has rank one because all propagation paths are collinear, the second and further singular values are zero. Adding a second receive antenna without a second independent singular value cannot carry a second stream even though $N_r=2$. The capacity remains $\frac12\log_2(1+\lambda_{\max}P/N)$, which grows logarithmically in SNR rather than having the multiplexing factor two.
+O tamanho do arranjo por si só não garante ganho de capacidade proporcional. Se o canal físico tiver posto um porque todos os caminhos de propagação são colineares, o segundo valor singular e os seguintes são nulos. Adicionar uma segunda antena receptora sem um segundo valor singular independente não pode carregar um segundo fluxo, ainda que $N_r=2$. A capacidade permanece $\frac12\log_2(1+\lambda_{\max}P/N)$, que cresce logaritmicamente com a SNR em vez de apresentar o fator de multiplexação dois.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to multiply the SISO capacity by $\min(N_t,N_r)$ regardless of the singular values or power split. Another error is to forget the factor $1/r$ when total power is divided equally across $r$ modes, or to apply the real factor $1/2$ to a complex baseband model where each complex use already combines two real dimensions.
+Um erro comum é multiplicar a capacidade SISO por $\min(N_t,N_r)$ independentemente dos valores singulares ou da divisão de potência. Outro erro é esquecer o fator $1/r$ quando a potência total é dividida igualmente entre $r$ modos, ou aplicar o fator real $1/2$ a um modelo de banda base complexo, em que cada uso complexo já combina duas dimensões reais.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on parallel Gaussian channels and singular value decomposition and connects to beamforming and spatial multiplexing in wireless systems.
+Esta aula se baseia em canais gaussianos paralelos e na decomposição em valores singulares e se conecta à formação de feixe e à multiplexação espacial em sistemas sem fio.

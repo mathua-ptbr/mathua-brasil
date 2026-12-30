@@ -1,7 +1,7 @@
 [
   {
     "id": "numa.errors.absolute",
-    "label": "Absolute and relative error",
+    "label": "Erro absoluto e relativo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -13,7 +13,7 @@
   },
   {
     "id": "numa.errors.roundoff",
-    "label": "Floating-point roundoff and machine epsilon",
+    "label": "Erro de arredondamento em ponto flutuante e épsilon de máquina",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -27,7 +27,7 @@
   },
   {
     "id": "numa.errors.cancellation",
-    "label": "Catastrophic cancellation",
+    "label": "Cancelamento catastrófico",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -41,7 +41,7 @@
   },
   {
     "id": "numa.errors.conditioning",
-    "label": "The condition number of a problem",
+    "label": "O número de condição de um problema",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -55,7 +55,7 @@
   },
   {
     "id": "numa.errors.stability",
-    "label": "Stability of an algorithm",
+    "label": "Estabilidade de um algoritmo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -69,7 +69,7 @@
   },
   {
     "id": "numa.errors.taylor",
-    "label": "Taylor truncation error",
+    "label": "Erro de truncamento de Taylor",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -83,7 +83,7 @@
   },
   {
     "id": "numa.roots.bisection",
-    "label": "The bisection method",
+    "label": "O método da bissecção",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -97,7 +97,7 @@
   },
   {
     "id": "numa.roots.fixed_point",
-    "label": "Fixed-point iteration",
+    "label": "Iteração de ponto fixo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -111,7 +111,7 @@
   },
   {
     "id": "numa.roots.newton",
-    "label": "Newton's method",
+    "label": "Método de Newton",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "numa.roots.secant",
-    "label": "The secant method",
+    "label": "O método da secante",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -140,7 +140,7 @@
   },
   {
     "id": "numa.roots.false_position",
-    "label": "The method of false position",
+    "label": "O método da falsa posição",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -154,7 +154,7 @@
   },
   {
     "id": "numa.roots.order",
-    "label": "Order of convergence",
+    "label": "Ordem de convergência",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -168,7 +168,7 @@
   },
   {
     "id": "numa.roots.multiple",
-    "label": "Multiple roots and modified Newton",
+    "label": "Raízes múltiplas e Newton modificado",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -182,7 +182,7 @@
   },
   {
     "id": "numa.roots.bracketing",
-    "label": "Bracketing versus open methods",
+    "label": "Métodos de bracketing versus métodos abertos",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -197,7 +197,7 @@
   },
   {
     "id": "numa.roots.horner",
-    "label": "Horner's method and polynomial roots",
+    "label": "Método de Horner e raízes de polinômios",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -211,7 +211,7 @@
   },
   {
     "id": "numa.interp.lagrange",
-    "label": "Lagrange interpolation",
+    "label": "Interpolação de Lagrange",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -228,7 +228,7 @@
   },
   {
     "id": "numa.interp.divided_differences",
-    "label": "Newton's divided differences",
+    "label": "Diferenças divididas de Newton",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -242,7 +242,7 @@
   },
   {
     "id": "numa.interp.error",
-    "label": "The interpolation error",
+    "label": "O erro de interpolação",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -256,7 +256,7 @@
   },
   {
     "id": "numa.interp.chebyshev",
-    "label": "Chebyshev nodes",
+    "label": "Nós de Chebyshev",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -270,7 +270,7 @@
   },
   {
     "id": "numa.interp.splines",
-    "label": "Cubic splines",
+    "label": "Splines cúbicas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -284,7 +284,7 @@
   },
   {
     "id": "numa.interp.least_squares",
-    "label": "Least squares",
+    "label": "Mínimos quadrados",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -298,7 +298,7 @@
   },
   {
     "id": "numa.interp.normal_equations",
-    "label": "The normal equations",
+    "label": "As equações normais",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -312,7 +312,7 @@
   },
   {
     "id": "numa.interp.orthogonal",
-    "label": "Orthogonal polynomials",
+    "label": "Polinômios ortogonais",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -326,7 +326,7 @@
   },
   {
     "id": "numa.interp.extrapolation",
-    "label": "Extrapolation and its dangers",
+    "label": "Extrapolação e seus perigos",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -340,7 +340,7 @@
   },
   {
     "id": "numa.integration.trapezoid",
-    "label": "The trapezoid rule",
+    "label": "Regra do trapézio",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -354,7 +354,7 @@
   },
   {
     "id": "numa.integration.midpoint",
-    "label": "The midpoint rule",
+    "label": "A regra do ponto médio",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -368,7 +368,7 @@
   },
   {
     "id": "numa.integration.simpson",
-    "label": "Simpson's rule",
+    "label": "Regra de Simpson",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -382,7 +382,7 @@
   },
   {
     "id": "numa.integration.composite",
-    "label": "Composite rules",
+    "label": "Regras compostas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -396,7 +396,7 @@
   },
   {
     "id": "numa.integration.error",
-    "label": "Error bounds for quadrature",
+    "label": "Cotas de erro para quadratura",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -410,7 +410,7 @@
   },
   {
     "id": "numa.integration.romberg",
-    "label": "Romberg integration",
+    "label": "Integração de Romberg",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -424,7 +424,7 @@
   },
   {
     "id": "numa.integration.gauss",
-    "label": "Gaussian quadrature",
+    "label": "Quadratura gaussiana",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -438,7 +438,7 @@
   },
   {
     "id": "numa.integration.adaptive",
-    "label": "Adaptive quadrature",
+    "label": "Quadratura adaptativa",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -452,7 +452,7 @@
   },
   {
     "id": "numa.integration.improper",
-    "label": "Integrating to infinity",
+    "label": "Integração até o infinito",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -466,7 +466,7 @@
   },
   {
     "id": "numa.linear.elimination",
-    "label": "Gaussian elimination",
+    "label": "Eliminação de Gauss",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -480,7 +480,7 @@
   },
   {
     "id": "numa.linear.pivoting",
-    "label": "Partial pivoting",
+    "label": "Pivoteamento parcial",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -494,7 +494,7 @@
   },
   {
     "id": "numa.linear.lu",
-    "label": "LU factorization",
+    "label": "Fatoração LU",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -508,7 +508,7 @@
   },
   {
     "id": "numa.linear.jacobi",
-    "label": "The Jacobi method",
+    "label": "O método de Jacobi",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -522,7 +522,7 @@
   },
   {
     "id": "numa.linear.gauss_seidel",
-    "label": "The Gauss-Seidel method",
+    "label": "O método de Gauss-Seidel",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -536,7 +536,7 @@
   },
   {
     "id": "numa.linear.power",
-    "label": "The power method",
+    "label": "O método das potências",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -550,7 +550,7 @@
   },
   {
     "id": "numa.linear.least_squares_qr",
-    "label": "Least squares by QR",
+    "label": "Mínimos quadrados por QR",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -565,7 +565,7 @@
   },
   {
     "id": "numa.linear.cholesky",
-    "label": "Cholesky factorization",
+    "label": "Fatoração de Cholesky",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -580,7 +580,7 @@
   },
   {
     "id": "numa.interp.hermite",
-    "label": "Hermite interpolation",
+    "label": "Interpolação de Hermite",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -595,7 +595,7 @@
   },
   {
     "id": "numa.linear.sor",
-    "label": "Successive over-relaxation",
+    "label": "Sobre-relaxação sucessiva",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -609,7 +609,7 @@
   },
   {
     "id": "numa.linear.iter_convergence",
-    "label": "Convergence of iterative methods",
+    "label": "Convergência de métodos iterativos",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -624,7 +624,7 @@
   },
   {
     "id": "numa.linear.qr_algorithm",
-    "label": "The QR algorithm",
+    "label": "O algoritmo QR",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -639,7 +639,7 @@
   },
   {
     "id": "numa.linear.cg",
-    "label": "The conjugate gradient method",
+    "label": "O método do gradiente conjugado",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -654,7 +654,7 @@
   },
   {
     "id": "numa.fourier.fft",
-    "label": "The fast Fourier transform",
+    "label": "A transformada rápida de Fourier",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.fourier",
     "grading_type": "numeric",
@@ -669,7 +669,7 @@
   },
   {
     "id": "numa.integration.monte_carlo",
-    "label": "Monte Carlo integration",
+    "label": "Integração de Monte Carlo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -684,7 +684,7 @@
   },
   {
     "id": "numa.least_squares.gauss_newton",
-    "label": "The Gauss-Newton method",
+    "label": "O método de Gauss-Newton",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -699,7 +699,7 @@
   },
   {
     "id": "numa.errors.backward",
-    "label": "Backward and forward error",
+    "label": "Erro reverso e erro direto",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -713,7 +713,7 @@
   },
   {
     "id": "numa.errors.floating",
-    "label": "Floating-point representation error",
+    "label": "Erro de representação em ponto flutuante",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.errors",
     "grading_type": "numeric",
@@ -727,7 +727,7 @@
   },
   {
     "id": "numa.roots.brent",
-    "label": "Brent's method",
+    "label": "Método de Brent",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -741,7 +741,7 @@
   },
   {
     "id": "numa.roots.aitken",
-    "label": "Aitken's \u0394\u00b2 acceleration",
+    "label": "Aceleração Δ² de Aitken",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -755,7 +755,7 @@
   },
   {
     "id": "numa.roots.muller",
-    "label": "Muller's method",
+    "label": "Método de Muller",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.roots",
     "grading_type": "numeric",
@@ -769,7 +769,7 @@
   },
   {
     "id": "numa.interp.barycentric",
-    "label": "Barycentric interpolation",
+    "label": "Interpolação baricêntrica",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -783,7 +783,7 @@
   },
   {
     "id": "numa.interp.runge",
-    "label": "The Runge phenomenon",
+    "label": "O fenômeno de Runge",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -797,7 +797,7 @@
   },
   {
     "id": "numa.interp.piecewise_linear",
-    "label": "Piecewise linear interpolation",
+    "label": "Interpolação linear por partes",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.interp",
     "grading_type": "numeric",
@@ -811,7 +811,7 @@
   },
   {
     "id": "numa.integration.boole",
-    "label": "Boole's rule",
+    "label": "Regra de Boole",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -825,7 +825,7 @@
   },
   {
     "id": "numa.integration.gauss_kronrod",
-    "label": "Gauss-Kronrod quadrature",
+    "label": "Quadratura de Gauss-Kronrod",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.integration",
     "grading_type": "numeric",
@@ -839,7 +839,7 @@
   },
   {
     "id": "numa.linear.gauss_jordan",
-    "label": "Gauss-Jordan elimination",
+    "label": "Eliminação de Gauss-Jordan",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -853,7 +853,7 @@
   },
   {
     "id": "numa.linear.thomas",
-    "label": "The Thomas algorithm",
+    "label": "O algoritmo de Thomas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -867,7 +867,7 @@
   },
   {
     "id": "numa.linear.matrix_condition",
-    "label": "The condition number of a matrix",
+    "label": "O número de condição de uma matriz",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -881,7 +881,7 @@
   },
   {
     "id": "numa.linear.inverse_power",
-    "label": "Inverse power iteration",
+    "label": "Iteração de potência inversa",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.linear",
     "grading_type": "numeric",
@@ -895,7 +895,7 @@
   },
   {
     "id": "numa.fourier.dft",
-    "label": "The discrete Fourier transform",
+    "label": "A transformada discreta de Fourier",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.fourier",
     "grading_type": "numeric",
@@ -923,7 +923,7 @@
   },
   {
     "id": "numa.approx.pade",
-    "label": "Pad\u00e9 approximants",
+    "label": "Aproximantes de Padé",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.approx",
     "grading_type": "numeric",
@@ -937,7 +937,7 @@
   },
   {
     "id": "numa.diff.finite",
-    "label": "Finite differences for numerical derivatives",
+    "label": "Diferenças finitas para derivadas numéricas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.diff",
     "grading_type": "numeric",
@@ -951,7 +951,7 @@
   },
   {
     "id": "numa.diff.richardson",
-    "label": "Richardson extrapolation",
+    "label": "Extrapolação de Richardson",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.diff",
     "grading_type": "numeric",
@@ -965,7 +965,7 @@
   },
   {
     "id": "numa.optimization.line_search",
-    "label": "Line search",
+    "label": "Busca linear",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.optimization",
     "grading_type": "numeric",
@@ -979,7 +979,7 @@
   },
   {
     "id": "numa.eigen.hessenberg",
-    "label": "Hessenberg reduction",
+    "label": "Redução de Hessenberg",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -998,7 +998,7 @@
   },
   {
     "id": "numa.eigen.rayleigh",
-    "label": "The Rayleigh quotient",
+    "label": "O quociente de Rayleigh",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1017,7 +1017,7 @@
   },
   {
     "id": "numa.eigen.lanczos",
-    "label": "The Lanczos iteration",
+    "label": "A iteração de Lanczos",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1036,7 +1036,7 @@
   },
   {
     "id": "numa.eigen.arnoldi",
-    "label": "The Arnoldi iteration",
+    "label": "A iteração de Arnoldi",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1055,7 +1055,7 @@
   },
   {
     "id": "numa.eigen.jacobi_rotation",
-    "label": "Jacobi rotations",
+    "label": "Rotações de Jacobi",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1074,7 +1074,7 @@
   },
   {
     "id": "numa.eigen.deflation",
-    "label": "Deflation",
+    "label": "Deflação",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1093,7 +1093,7 @@
   },
   {
     "id": "numa.eigen.svd",
-    "label": "The singular value decomposition",
+    "label": "A decomposição em valores singulares",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1112,7 +1112,7 @@
   },
   {
     "id": "numa.eigen.condition_svd",
-    "label": "Conditioning from singular values",
+    "label": "Condicionamento a partir dos valores singulares",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1131,7 +1131,7 @@
   },
   {
     "id": "numa.eigen.generalized",
-    "label": "The generalized eigenvalue problem",
+    "label": "O problema de autovalores generalizado",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1150,7 +1150,7 @@
   },
   {
     "id": "numa.eigen.sensitivity",
-    "label": "Eigenvalue sensitivity",
+    "label": "Sensibilidade dos autovalores",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.eigen",
     "grading_type": "numeric",
@@ -1169,7 +1169,7 @@
   },
   {
     "id": "numa.sparse.csr",
-    "label": "Compressed sparse row storage",
+    "label": "Armazenamento esparso por linhas comprimidas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1188,7 +1188,7 @@
   },
   {
     "id": "numa.sparse.csc",
-    "label": "Compressed sparse column storage",
+    "label": "Armazenamento esparso por colunas comprimidas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1207,7 +1207,7 @@
   },
   {
     "id": "numa.sparse.matvec",
-    "label": "Sparse matrix-vector products",
+    "label": "Produtos matriz-vetor esparsos",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1226,7 +1226,7 @@
   },
   {
     "id": "numa.sparse.fill_in",
-    "label": "Fill-in",
+    "label": "Preenchimento (fill-in)",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1245,7 +1245,7 @@
   },
   {
     "id": "numa.sparse.ordering",
-    "label": "Fill-reducing orderings",
+    "label": "Ordenações que reduzem o preenchimento",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1264,7 +1264,7 @@
   },
   {
     "id": "numa.sparse.preconditioner",
-    "label": "Preconditioners",
+    "label": "Pré-condicionadores",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1283,7 +1283,7 @@
   },
   {
     "id": "numa.sparse.sparse_lu",
-    "label": "Sparse LU factorisation",
+    "label": "Fatoração LU esparsa",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "numa.sparse.banded",
-    "label": "Banded storage",
+    "label": "Armazenamento em faixas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1340,7 +1340,7 @@
   },
   {
     "id": "numa.sparse.drop_tolerance",
-    "label": "Drop tolerances",
+    "label": "Tolerâncias de descarte",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.sparse",
     "grading_type": "numeric",
@@ -1359,7 +1359,7 @@
   },
   {
     "id": "numa.pde.cfl",
-    "label": "The CFL condition",
+    "label": "A condição CFL",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1378,7 +1378,7 @@
   },
   {
     "id": "numa.pde.explicit_heat",
-    "label": "The explicit heat scheme",
+    "label": "O esquema explícito para o calor",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1397,7 +1397,7 @@
   },
   {
     "id": "numa.pde.implicit_heat",
-    "label": "The implicit heat scheme",
+    "label": "O esquema implícito para o calor",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1416,7 +1416,7 @@
   },
   {
     "id": "numa.pde.crank_nicolson",
-    "label": "The Crank-Nicolson scheme",
+    "label": "O esquema de Crank-Nicolson",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1435,7 +1435,7 @@
   },
   {
     "id": "numa.pde.method_of_lines",
-    "label": "The method of lines",
+    "label": "O método das linhas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1454,7 +1454,7 @@
   },
   {
     "id": "numa.pde.upwind",
-    "label": "Upwind differencing",
+    "label": "Diferenças upwind",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1473,7 +1473,7 @@
   },
   {
     "id": "numa.pde.finite_element",
-    "label": "Finite elements",
+    "label": "Elementos finitos",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1492,7 +1492,7 @@
   },
   {
     "id": "numa.pde.stiffness_matrix",
-    "label": "The stiffness matrix",
+    "label": "A matriz de rigidez",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1511,7 +1511,7 @@
   },
   {
     "id": "numa.pde.mesh",
-    "label": "Mesh refinement",
+    "label": "Refinamento de malha",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "numa.pde.spectral",
-    "label": "Spectral methods",
+    "label": "Métodos espectrais",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.pde",
     "grading_type": "numeric",
@@ -1549,7 +1549,7 @@
   },
   {
     "id": "numa.nonlinear.newton_system",
-    "label": "Newton's method for systems",
+    "label": "Método de Newton para sistemas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1568,7 +1568,7 @@
   },
   {
     "id": "numa.nonlinear.jacobian_cost",
-    "label": "Jacobian assembly",
+    "label": "Montagem do jacobiano",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1587,7 +1587,7 @@
   },
   {
     "id": "numa.nonlinear.broyden",
-    "label": "Broyden's method",
+    "label": "Método de Broyden",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1606,7 +1606,7 @@
   },
   {
     "id": "numa.nonlinear.secant_condition",
-    "label": "The secant condition",
+    "label": "A condição da secante",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1625,7 +1625,7 @@
   },
   {
     "id": "numa.nonlinear.continuation",
-    "label": "Continuation methods",
+    "label": "Métodos de continuação",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1644,7 +1644,7 @@
   },
   {
     "id": "numa.nonlinear.trust_region",
-    "label": "Trust-region methods",
+    "label": "Métodos de região de confiança",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1682,7 +1682,7 @@
   },
   {
     "id": "numa.nonlinear.residual_norm",
-    "label": "Residual norms",
+    "label": "Normas do resíduo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1701,7 +1701,7 @@
   },
   {
     "id": "numa.nonlinear.armijo",
-    "label": "Armijo sufficient decrease",
+    "label": "Decréscimo suficiente de Armijo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1720,7 +1720,7 @@
   },
   {
     "id": "numa.nonlinear.quadratic_convergence",
-    "label": "Quadratic convergence",
+    "label": "Convergência quadrática",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.nonlinear",
     "grading_type": "numeric",
@@ -1739,7 +1739,7 @@
   },
   {
     "id": "numa.stochastic.standard_error",
-    "label": "Monte Carlo standard error",
+    "label": "Erro padrão de Monte Carlo",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1758,7 +1758,7 @@
   },
   {
     "id": "numa.stochastic.antithetic",
-    "label": "Antithetic variates",
+    "label": "Variáveis antitéticas",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "numa.stochastic.control_variates",
-    "label": "Control variate estimators",
+    "label": "Estimadores por variáveis de controle",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1796,7 +1796,7 @@
   },
   {
     "id": "numa.stochastic.importance",
-    "label": "Importance sampling for integrals",
+    "label": "Amostragem por importância para integrais",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1815,7 +1815,7 @@
   },
   {
     "id": "numa.stochastic.stratified",
-    "label": "Stratified Monte Carlo",
+    "label": "Monte Carlo estratificado",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1872,7 +1872,7 @@
   },
   {
     "id": "numa.stochastic.gibbs",
-    "label": "Gibbs sampling",
+    "label": "Amostragem de Gibbs",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1891,7 +1891,7 @@
   },
   {
     "id": "numa.stochastic.bootstrap",
-    "label": "The bootstrap",
+    "label": "O bootstrap",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1910,7 +1910,7 @@
   },
   {
     "id": "numa.stochastic.rng",
-    "label": "Pseudorandom generators",
+    "label": "Geradores pseudoaleatórios",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.stochastic",
     "grading_type": "numeric",
@@ -1929,7 +1929,7 @@
   },
   {
     "id": "numa.optimization.anderson",
-    "label": "Anderson acceleration",
+    "label": "Aceleração de Anderson",
     "domain": "numerical_analysis",
     "subdomain": "numerical_analysis.optimization",
     "grading_type": "numeric",

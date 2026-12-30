@@ -1,21 +1,21 @@
-# The Pareto front
+# A fronteira de Pareto
 
-The Pareto front is the set of feasible points that no other feasible point dominates. It is the answer to a multiobjective problem before a preference is chosen.
+A fronteira de Pareto é o conjunto de pontos viáveis que nenhum outro ponto viável domina. É a resposta a um problema multiobjetivo antes de se escolher uma preferência.
 
-## The set
+## O conjunto
 
-A point belongs to the front when every other point is worse in some objective. The front can be a curve, a surface or a finite set of points.
+Um ponto pertence à fronteira quando todo outro ponto é pior em algum objetivo. A fronteira pode ser uma curva, uma superfície ou um conjunto finito de pontos.
 
-## Finding a front
+## Encontrar uma fronteira
 
-A pairwise scan marks a point dominated as soon as one other point beats it. The survivors form the front, and the scan costs one comparison per pair.
+Uma varredura par a par marca um ponto como dominado assim que um outro ponto o supera. Os sobreviventes formam a fronteira, e a varredura custa uma comparação por par.
 
-## Front size
+## Tamanho da fronteira
 
-The size of the front is a property of the instance rather than of the algorithm. A front with many points offers the decision maker a rich trade-off set and a heavier presentation.
+O tamanho da fronteira é uma propriedade da instância, e não do algoritmo. Uma fronteira com muitos pontos oferece ao tomador de decisão um rico conjunto de trade-offs e uma apresentação mais pesada.
 
-To check your understanding, test front membership, scan pairs and count front points.
+Para verificar sua compreensão, teste a pertinência à fronteira, faça a varredura de pares e conte os pontos da fronteira.
 
-The front separates the question of what is achievable from the question of what is preferred.
+A fronteira separa a questão do que é alcançável da questão do que é preferido.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

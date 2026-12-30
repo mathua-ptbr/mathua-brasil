@@ -1,21 +1,21 @@
-# Reproducing kernel Hilbert spaces
+# Espaços de Hilbert com núcleo reprodutor
 
-A reproducing kernel Hilbert space is a Hilbert space in which evaluation at a point is a bounded linear functional. The kernel is the representer of that functional.
+Um espaço de Hilbert com núcleo reprodutor é um espaço de Hilbert no qual a avaliação em um ponto é um funcional linear limitado. O núcleo é o representante desse funcional.
 
-## The reproducing property
+## A propriedade de reprodução
 
-Evaluation satisfies \(f(x)=\langle f,k(\cdot,x)\rangle\). The kernel reproduces the value of every function in the space.
+A avaliação satisfaz \(f(x)=\langle f,k(\cdot,x)\rangle\). O núcleo reproduz o valor de cada função no espaço.
 
-## The representer theorem
+## O teorema do representante
 
-A regularised empirical risk minimiser lies in the span of the kernel sections at the data. An \(n\)-point problem therefore has \(n\) coefficients.
+Um minimizador regularizado do risco empírico pertence ao subespaço gerado pelas seções do núcleo nos pontos dos dados. Um problema com \(n\) pontos tem, portanto, \(n\) coeficientes.
 
-## The norm
+## A norma
 
-The squared norm of a combination equals the coefficient vector applied to the Gram matrix. That identity turns function penalties into finite quadratic forms.
+A norma ao quadrado de uma combinação é igual ao vetor de coeficientes aplicado à matriz de Gram. Essa identidade transforma penalidades sobre funções em formas quadráticas finitas.
 
-To check your understanding, state the identity, count the coefficients and write the quadratic form.
+Para verificar sua compreensão, enuncie a identidade, conte os coeficientes e escreva a forma quadrática.
 
-The RKHS makes infinite-dimensional function classes computable through the kernel.
+O RKHS torna computáveis, por meio do núcleo, classes de funções de dimensão infinita.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

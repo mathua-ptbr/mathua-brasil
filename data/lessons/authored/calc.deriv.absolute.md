@@ -1,19 +1,19 @@
-# Derivatives of absolute value functions
+# Derivadas de funções com valor absoluto
 
-The absolute value function has a corner at zero. Its one-sided derivatives are minus one and one, so the derivative does not exist there.
+A função valor absoluto tem um bico em zero. Suas derivadas laterais são menos um e um, então a derivada não existe nesse ponto.
 
-## One-sided derivatives
+## Derivadas laterais
 
-For x greater than a, the absolute value is x minus a and the derivative is one. For x less than a, it is a minus x and the derivative is minus one. The two sides disagree at a.
+Para x maior que a, o valor absoluto é x menos a e a derivada é um. Para x menor que a, é a menos x e a derivada é menos um. Os dois lados discordam em a.
 
-## The corner
+## O bico
 
-The graph changes direction at the vertex. A corner is not differentiable. The function is still continuous there.
+O gráfico muda de direção no vértice. Um bico não é diferenciável. A função ainda é contínua nesse ponto.
 
-## Differentiability
+## Diferenciabilidade
 
-A function is differentiable at a point only when both one-sided derivatives exist and agree. The absolute value fails that test at its vertex. Away from the vertex it is differentiable.
+Uma função é diferenciável em um ponto somente quando ambas as derivadas laterais existem e coincidem. O valor absoluto falha nesse teste em seu vértice. Longe do vértice, ela é diferenciável.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
-The same three moves apply to every generated instance of this concept. Keep the arithmetic exact and check the sign or range before submitting.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e confira o sinal ou o intervalo antes de enviar.
+Os mesmos três passos se aplicam a toda instância gerada deste conceito. Mantenha a aritmética exata e confira o sinal ou o intervalo antes de enviar.

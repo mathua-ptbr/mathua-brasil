@@ -1,21 +1,21 @@
-# Drop tolerances
+# Tolerâncias de descarte
 
-An incomplete factorisation keeps only entries that pass a drop tolerance, trading exactness for sparsity. The result is applied as a preconditioner rather than solved exactly.
+Uma fatoração incompleta mantém apenas as entradas que passam por uma tolerância de descarte, trocando exatidão por esparsidade. O resultado é aplicado como pré-condicionador em vez de ser resolvido exatamente.
 
-## Incomplete LU
+## LU incompleta
 
-ILU with no fill keeps exactly the pattern of the original matrix. ILU with a drop tolerance keeps entries larger than a threshold and discards the rest.
+A ILU sem preenchimento mantém exatamente o padrão da matriz original. A ILU com tolerância de descarte mantém as entradas maiores que um limiar e descarta o restante.
 
-## Effect on convergence
+## Efeito na convergência
 
-A looser tolerance gives a sparser factor and a worse preconditioner. The iteration count rises while the cost per step falls.
+Uma tolerância mais frouxa produz um fator mais esparso e um pré-condicionador pior. O número de iterações aumenta enquanto o custo por passo diminui.
 
-## Stability
+## Estabilidade
 
-Dropping entries can make the factorisation unstable, so the diagonal is shifted when a pivot becomes too small. The shift is reduced as the iteration proceeds.
+Descartar entradas pode tornar a fatoração instável, então a diagonal é deslocada quando um pivô se torna pequeno demais. O deslocamento é reduzido à medida que a iteração avança.
 
-To check your understanding, keep the original pattern, trade fill for steps and detect a small pivot.
+Para verificar seu entendimento, mantenha o padrão original, troque preenchimento por iterações e detecte um pivô pequeno.
 
-Every dropped entry is a memory saving paid for in iteration count.
+Cada entrada descartada é uma economia de memória paga em número de iterações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

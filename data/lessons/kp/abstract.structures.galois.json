@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: subfields of the x^3 - 2 splitting field",
-    "section": "Worked: subfields of the x^3 - 2 splitting field",
+    "label": "Resolvido: subcorpos do corpo de decomposição de x^3 - 2",
+    "section": "Resolvido: subcorpos do corpo de decomposição de x^3 - 2",
     "subgoals": [
-      "List subgroups of S_3",
-      "Match order-2 to cubics",
-      "Match A_3 to the quadratic"
+      "Listar os subgrupos de S_3",
+      "Associar os de ordem 2 aos cúbicos",
+      "Associar A_3 ao quadrático"
     ]
   },
   {
-    "label": "Worked: fixed-field degrees",
-    "section": "Worked: fixed-field degrees",
+    "label": "Resolvido: graus dos corpos fixos",
+    "section": "Resolvido: graus dos corpos fixos",
     "subgoals": [
-      "Divide |G| by |H|",
-      "Get 3 for the transposition case",
-      "Skip field arithmetic"
+      "Dividir |G| por |H|",
+      "Obter 3 para o caso da transposição",
+      "Dispensar a aritmética de corpos"
     ]
   },
   {
-    "label": "Solvability link",
-    "section": "Solvability link",
+    "label": "Conexão com a solubilidade",
+    "section": "Vínculo com a solubilidade",
     "subgoals": [
-      "Check the Galois group is solvable",
-      "Allow radicals for x^3 - 2",
-      "Block generic quintics via S_5"
+      "Verificar que o grupo de Galois é solúvel",
+      "Permitir radicais para x^3 - 2",
+      "Bloquear quínticas genéricas via S_5"
     ]
   }
 ]

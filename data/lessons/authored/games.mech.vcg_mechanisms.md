@@ -1,49 +1,49 @@
-# Vickrey-Clarke-Groves mechanisms
+# Mecanismos de Vickrey-Clarke-Groves
 
-The Vickrey-Clarke-Groves (VCG) mechanism generalizes the second-price auction to allocations with multiple bidders, items or public projects. It chooses the allocation that maximizes total reported welfare and charges each agent the externality its presence imposes on others. VCG is strategy-proof and chooses efficient allocations, though payments may have budget-balance limitations.
+O mecanismo de Vickrey-Clarke-Groves (VCG) generaliza o leilão de segundo preço para alocações com múltiplos licitantes, itens ou projetos públicos. Ele escolhe a alocação que maximiza o bem-estar total declarado e cobra de cada agente a externalidade que sua presença impõe aos demais. O VCG é à prova de estratégia e escolhe alocações eficientes, embora os pagamentos possam ter limitações de equilíbrio orçamentário.
 
-## Welfare-maximizing allocation
+## Alocação que maximiza o bem-estar
 
-Suppose two bidders each receive one of two items. Bidder A values item 1 at $a_1$ and item 2 at $a_2$, while bidder B values item 1 at $b_1$ and item 2 at $b_2$. The two possible assignments have total welfare
-$$a_1+b_2\quad\text{and}\quad a_2+b_1,$$
-so the efficient welfare is $\max(a_1+b_2,\ a_2+b_1)$. For example with $a_1=40$, $a_2=15$, $b_1=20$ and $b_2=30$, the assignments yield 70 and 35, so A gets item 1 and B gets item 2 with total welfare 70. The VCG mechanism chooses such an allocation regardless of ownership.
+Suponha que dois licitantes recebam cada um um de dois itens. O licitante A valoriza o item 1 em $a_1$ e o item 2 em $a_2$, enquanto o licitante B valoriza o item 1 em $b_1$ e o item 2 em $b_2$. As duas atribuições possíveis têm bem-estar total
+$$a_1+b_2\quad\text{e}\quad a_2+b_1,$$
+de modo que o bem-estar eficiente é $\max(a_1+b_2,\ a_2+b_1)$. Por exemplo, com $a_1=40$, $a_2=15$, $b_1=20$ e $b_2=30$, as atribuições produzem 70 e 35, então A fica com o item 1 e B fica com o item 2, com bem-estar total 70. O mecanismo VCG escolhe uma alocação desse tipo independentemente da propriedade.
 
-## VCG payments as externalities
+## Pagamentos VCG como externalidades
 
-Each VCG bidder pays the welfare loss its presence imposes on others. In the two-item assignment above, if A receives item 1 and B receives item 2, then without A bidder B could take the better of the two items, earning $\max(b_1,b_2)$. With A present, B gets item 2 worth $b_2$. Therefore A's VCG payment is
+Cada licitante VCG paga a perda de bem-estar que sua presença impõe aos demais. Na atribuição de dois itens acima, se A recebe o item 1 e B recebe o item 2, então sem A o licitante B poderia ficar com o melhor dos dois itens, obtendo $\max(b_1,b_2)$. Com A presente, B fica com o item 2, que vale $b_2$. Portanto, o pagamento VCG de A é
 $$p_A=\max(b_1,b_2)-b_2.$$
-For example with $b_1=20$ and $b_2=30$, the payment is $\max(20,30)-30=0$; if instead $b_1=45$ and $b_2=30$, the payment is $45-30=15$. The payment depends only on how A's presence changes B's welfare, not on A's own report.
+Por exemplo, com $b_1=20$ e $b_2=30$, o pagamento é $\max(20,30)-30=0$; se em vez disso $b_1=45$ e $b_2=30$, o pagamento é $45-30=15$. O pagamento depende apenas de como a presença de A altera o bem-estar de B, e não da própria declaração de A.
 
-## Pivotal agents in public projects
+## Agentes pivô em projetos públicos
 
-For a public project with cost $C$, suppose agent $i$ values the project at $v_i$ while all other agents together value it at $s$. If the project fails without agent $i$ but passes with agent $i$, agent $i$ is pivotal. Without $i$ the others obtain zero net surplus; with $i$ the project's net surplus to others is $s-C$. The VCG payment of the pivotal agent is the resulting externality
+Para um projeto público com custo $C$, suponha que o agente $i$ valorize o projeto em $v_i$, enquanto todos os outros agentes juntos o valorizam em $s$. Se o projeto fracassa sem o agente $i$, mas é aprovado com o agente $i$, então o agente $i$ é pivô. Sem $i$, os demais obtêm excedente líquido zero; com $i$, o excedente líquido do projeto para os demais é $s-C$. O pagamento VCG do agente pivô é a externalidade resultante
 $$p_i=C-s.$$
-For example with project cost $C=200$, agent $i$'s value $v_i=80$ and others' total value $s=150$, the project passes because $80+150\ge200$, while without $i$ it would fail because $150<200$. Agent $i$ pays $200-150=50$, which is at most its value 80, so truthful participation is worthwhile.
+Por exemplo, com custo do projeto $C=200$, valor do agente $i$ $v_i=80$ e valor total dos demais $s=150$, o projeto é aprovado porque $80+150\ge200$, enquanto sem $i$ ele fracassaria porque $150<200$. O agente $i$ paga $200-150=50$, que é no máximo seu valor 80, de modo que participar com sinceridade vale a pena.
 
-## Definition
+## Definição
 
-A Vickrey-Clarke-Groves mechanism for a set of agents $N$ with reported types and an outcome set $Y$ consists of an allocation rule
+Um mecanismo de Vickrey-Clarke-Groves para um conjunto de agentes $N$ com tipos declarados e um conjunto de resultados $Y$ consiste em uma regra de alocação
 $$y^*(\hat\theta)=\arg\max_{y\in Y}\sum_{i\in N}v_i(y,\hat\theta_i)$$
-and payment rules $p_i(\hat\theta)=h_i(\hat\theta_{-i})-\sum_{j\ne i}v_j(y^*(\hat\theta),\hat\theta_j)$, where $h_i$ is any function independent of agent $i$'s report. Each agent's payment equals the loss it imposes on others relative to the welfare others could achieve without it, up to the arbitrary constant $h_i(\hat\theta_{-i})$. Truthful reporting is a dominant strategy for every agent.
+e regras de pagamento $p_i(\hat\theta)=h_i(\hat\theta_{-i})-\sum_{j\ne i}v_j(y^*(\hat\theta),\hat\theta_j)$, em que $h_i$ é qualquer função independente da declaração do agente $i$. O pagamento de cada agente é igual à perda que ele impõe aos demais em relação ao bem-estar que os outros poderiam alcançar sem ele, a menos da constante arbitrária $h_i(\hat\theta_{-i})$. Declarar a verdade é uma estratégia dominante para todo agente.
 
-## Derivation
+## Dedução
 
-Agent $i$'s utility when the mechanism implements allocation $y^*(\hat\theta)$ is $v_i(y^*(\hat\theta),\theta_i)-p_i(\hat\theta)$. Substituting the payment rule gives
+A utilidade do agente $i$ quando o mecanismo implementa a alocação $y^*(\hat\theta)$ é $v_i(y^*(\hat\theta),\theta_i)-p_i(\hat\theta)$. Substituindo a regra de pagamento, obtém-se
 $$u_i=v_i(y^*(\hat\theta),\theta_i)+\sum_{j\ne i}v_j(y^*(\hat\theta),\hat\theta_j)-h_i(\hat\theta_{-i}).$$
-The last term is independent of agent $i$'s own report because $h_i$ depends only on others' reports. The first two terms together equal total reported welfare at the chosen allocation, which the VCG allocation rule maximizes. Hence submitting the truthful type $\hat\theta_i=\theta_i$ maximizes agent $i$'s utility regardless of others' reports, establishing dominant-strategy incentive compatibility. For a single item the payment reduces to the highest competing bid; for a pivotal public-project agent it reduces to $C-s$.
+O último termo é independente da própria declaração do agente $i$, pois $h_i$ depende apenas das declarações dos demais. Os dois primeiros termos juntos igualam o bem-estar total declarado na alocação escolhida, que a regra de alocação VCG maximiza. Portanto, declarar o tipo verdadeiro $\hat\theta_i=\theta_i$ maximiza a utilidade do agente $i$ independentemente das declarações dos outros, o que estabelece a compatibilidade de incentivos em estratégia dominante. Para um único item, o pagamento se reduz ao maior lance concorrente; para um agente pivô de projeto público, reduz-se a $C-s$.
 
-## Worked example
+## Exemplo resolvido
 
-Two items are assigned to two bidders. Bidder A reports values $(60,10)$ and bidder B reports $(20,40)$. Assignment A-item 1 plus B-item 2 gives total welfare $60+40=100$; the swap gives $10+20=30$. Thus A gets item 1 and B gets item 2. Without A, B's best option would be item 2 worth 40, which is also what B gets with A, so A's VCG payment is $40-40=0$. If B had reported $(50,40)$ instead, without A B would take item 1 worth 50 while with A B gets item 2 worth 40, so A's payment would be $50-40=10$.
+Dois itens são atribuídos a dois licitantes. O licitante A declara valores $(60,10)$ e o licitante B declara $(20,40)$. A atribuição A-item 1 mais B-item 2 dá bem-estar total $60+40=100$; a troca dá $10+20=30$. Assim, A fica com o item 1 e B fica com o item 2. Sem A, a melhor opção de B seria o item 2, que vale 40, que é também o que B obtém com A, então o pagamento VCG de A é $40-40=0$. Se B tivesse declarado $(50,40)$, sem A B ficaria com o item 1, que vale 50, enquanto com A B fica com o item 2, que vale 40, então o pagamento de A seria $50-40=10$.
 
-## Counterexample
+## Contraexemplo
 
-VCG payments need not balance the budget. In a public-project setting with two agents who each value a project at 60 and project cost 100, both are pivotal if removing either makes total value $60<100$. Each agent's VCG payment is $100-60=40$, so total payments are 80, less than the project cost 100, creating a deficit. Alternatively if the cost is 100 and others' values are such that payments exceed costs in other configurations, the mechanism can run a surplus. VCG guarantees efficiency and truthfulness, not budget balance.
+Os pagamentos VCG não precisam equilibrar o orçamento. Em um cenário de projeto público com dois agentes que valorizam um projeto em 60 cada e custo do projeto 100, ambos são pivô se remover qualquer um torna o valor total $60<100$. O pagamento VCG de cada agente é $100-60=40$, então os pagamentos totais são 80, menos que o custo do projeto 100, gerando um déficit. Alternativamente, se o custo é 100 e os valores dos demais são tais que os pagamentos excedem os custos em outras configurações, o mecanismo pode gerar superávit. O VCG garante eficiência e veracidade, não equilíbrio orçamentário.
 
-### Common mistake
+### Erro comum
 
-Students sometimes charge each bidder its own value or the cost share rather than the externality on others. The VCG payment is the welfare others lose because the bidder participates, not the bidder's private value or a proportional split of project cost.
+Os estudantes às vezes cobram de cada licitante seu próprio valor ou a parcela do custo, em vez da externalidade sobre os demais. O pagamento VCG é o bem-estar que os outros perdem porque o licitante participa, e não o valor privado do licitante nem uma divisão proporcional do custo do projeto.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Second-price Vickrey and ascending English auctions and Transferable-utility coalitional games. It provides the foundation for Myerson-Satterthwaite bilateral trade impossibility.
+Esta aula se baseia em Leilão de segundo preço de Vickrey e leilões ingleses ascendentes e em Jogos coalicionais com utilidade transferível. Ela fornece a base para a impossibilidade de comércio bilateral de Myerson-Satterthwaite.

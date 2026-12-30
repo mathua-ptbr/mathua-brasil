@@ -1,29 +1,29 @@
 [
   {
-    "label": "Divergence-free part",
-    "section": "Divergence-free part",
+    "label": "Parte sem divergente",
+    "section": "Parte sem divergente",
     "subgoals": [
-      "Write the governing relation for helmholtz decomposition",
-      "Substitute the given values in the divergence-free part step",
-      "Simplify and state the divergence-free part result"
+      "Escrever a relação que rege a decomposição de Helmholtz",
+      "Substituir os valores dados na etapa da parte sem divergente",
+      "Simplificar e indicar o resultado da parte sem divergente"
     ]
   },
   {
-    "label": "Curl-free part",
-    "section": "Curl-free part",
+    "label": "Parte sem rotacional",
+    "section": "Parte sem rotacional",
     "subgoals": [
-      "Write the governing relation for helmholtz decomposition",
-      "Substitute the given values in the curl-free part step",
-      "Simplify and state the curl-free part result"
+      "Escrever a relação que rege a decomposição de Helmholtz",
+      "Substituir os valores dados na etapa da parte sem rotacional",
+      "Simplificar e indicar o resultado da parte sem rotacional"
     ]
   },
   {
-    "label": "Component count",
-    "section": "Component count",
+    "label": "Contagem de componentes",
+    "section": "Contagem de componentes",
     "subgoals": [
-      "Write the governing relation for helmholtz decomposition",
-      "Substitute the given values in the component count step",
-      "Simplify and state the component count result"
+      "Escrever a relação que rege a decomposição de Helmholtz",
+      "Substituir os valores dados na etapa da contagem de componentes",
+      "Simplificar e indicar o resultado da contagem de componentes"
     ]
   }
 ]

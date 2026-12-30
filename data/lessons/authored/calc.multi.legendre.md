@@ -1,29 +1,29 @@
-# Legendre polynomials and their generating function
+# Polinômios de Legendre e sua função geradora
 
-Legendre polynomials are the orthogonal polynomials on the interval from -1 to 1 with unit weight.
+Os polinômios de Legendre são os polinômios ortogonais no intervalo de -1 a 1 com peso unitário.
 
-## The generating function
+## A função geradora
 
-The generating function is \((1-2xt+t^{2})^{-1/2}\), whose expansion in powers of \(t\) has the polynomials as coefficients.
+A função geradora é \((1-2xt+t^{2})^{-1/2}\), cuja expansão em potências de \(t\) tem os polinômios como coeficientes.
 
-The coefficient of \(t^{n}\) is the polynomial of degree \(n\). The first three are 1, \(x\) and \((3x^{2}-1)/2\).
+O coeficiente de \(t^{n}\) é o polinômio de grau \(n\). Os três primeiros são 1, \(x\) e \((3x^{2}-1)/2\).
 
-For small \(t\) the square root expands as a power series. Each coefficient is a polynomial in \(x\). At \(x=0.5\) the third is \((0.75-1)/2\), which is -0.125.
+Para \(t\) pequeno, a raiz quadrada se expande como uma série de potências. Cada coeficiente é um polinômio em \(x\). Em \(x=0,5\) o terceiro é \((0,75-1)/2\), que é -0,125.
 
-## The recurrence relation
+## A relação de recorrência
 
-The recurrence is \((n+1)P_{n+1}=(2n+1)xP_{n}-nP_{n-1}\).
+A recorrência é \((n+1)P_{n+1}=(2n+1)xP_{n}-nP_{n-1}\).
 
-It needs only the two previous values at each step, which is how the polynomials are computed in practice. At \(n=1\) it gives \(2P_{2}=3x^{2}-1\).
+Ela precisa apenas dos dois valores anteriores em cada passo, que é como os polinômios são calculados na prática. Em \(n=1\) ela fornece \(2P_{2}=3x^{2}-1\).
 
-At \(x=2\) the right side is 11, so \(P_{2}=5.5\). The recurrence is stable, unlike a direct expansion at large degree.
+Em \(x=2\) o lado direito é 11, então \(P_{2}=5,5\). A recorrência é estável, ao contrário de uma expansão direta em grau elevado.
 
-## Orthogonality
+## Ortogonalidade
 
-The relation is \(\int_{-1}^{1}P_{m}P_{n}\,dx=\frac{2}{2n+1}\) when the indices agree. It is zero otherwise.
+A relação é \(\int_{-1}^{1}P_{m}P_{n}\,dx=\frac{2}{2n+1}\) quando os índices coincidem. Caso contrário, é zero.
 
-For \(P_{1}\) and \(P_{2}\) the integral vanishes by symmetry, since one factor is odd. For \(P_{2}\) alone it is \(2/5\).
+Para \(P_{1}\) e \(P_{2}\) a integral se anula por simetria, já que um dos fatores é ímpar. Para \(P_{2}\) sozinho, ela é \(2/5\).
 
-Integrating \((9x^{4}-6x^{2}+1)/4\) gives \((1/4)(18/5-4+2)\), which is 0.4.
+Integrando \((9x^{4}-6x^{2}+1)/4\) obtém-se \((1/4)(18/5-4+2)\), que é 0,4.
 
-The factor \(2/(2n+1)\) makes the polynomials a basis for the weighted space. Orthogonality is what makes a series of them usable for approximation.
+O fator \(2/(2n+1)\) faz dos polinômios uma base para o espaço com peso. A ortogonalidade é o que torna uma série deles utilizável para aproximação.

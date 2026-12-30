@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rate-distortion function definition",
-    "section": "Rate-distortion function definition",
+    "label": "Definição da função taxa-distorção",
+    "section": "Definição da função taxa-distorção",
     "subgoals": [
-      "State the definition and hypotheses for Rate-distortion function definition",
-      "Work through the derivation or bound in Rate-distortion function definition",
-      "Apply Rate-distortion function definition to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da definição da função taxa-distorção",
+      "Desenvolver a dedução ou o limitante na definição da função taxa-distorção",
+      "Aplicar a definição da função taxa-distorção a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Binary source under Hamming distortion",
-    "section": "Binary source under Hamming distortion",
+    "label": "Fonte binária sob distorção de Hamming",
+    "section": "Fonte binária sob distorção de Hamming",
     "subgoals": [
-      "State the definition and hypotheses for Binary source under Hamming distortion",
-      "Work through the derivation or bound in Binary source under Hamming distortion",
-      "Apply Binary source under Hamming distortion to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da fonte binária sob distorção de Hamming",
+      "Desenvolver a dedução ou o limitante na fonte binária sob distorção de Hamming",
+      "Aplicar a fonte binária sob distorção de Hamming a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Gaussian source under squared-error distortion",
-    "section": "Gaussian source under squared-error distortion",
+    "label": "Fonte gaussiana sob distorção de erro quadrático",
+    "section": "Fonte gaussiana sob distorção de erro quadrático",
     "subgoals": [
-      "State the definition and hypotheses for Gaussian source under squared-error distortion",
-      "Work through the derivation or bound in Gaussian source under squared-error distortion",
-      "Apply Gaussian source under squared-error distortion to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da fonte gaussiana sob distorção de erro quadrático",
+      "Desenvolver a dedução ou o limitante na fonte gaussiana sob distorção de erro quadrático",
+      "Aplicar a fonte gaussiana sob distorção de erro quadrático a um exemplo finito concreto"
     ]
   }
 ]

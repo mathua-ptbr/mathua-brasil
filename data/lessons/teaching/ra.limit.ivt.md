@@ -1,15 +1,15 @@
-# The Intermediate Value Theorem
+# O Teorema do Valor Intermediário
 
-**Intermediate value theorem:** a continuous function on a closed bounded interval takes every value between its endpoint values, so if the endpoints straddle a target there is a point where the function equals it.
+**Teorema do valor intermediário:** uma função contínua em um intervalo fechado e limitado assume todos os valores entre os valores de suas extremidades, de modo que, se as extremidades estiverem em lados opostos de um valor-alvo, existe um ponto em que a função é igual a ele.
 
-## The statement
+## O enunciado
 
-If a function is continuous on the closed interval from a to b, and y is any number between the values of the function at a and at b, then there is a point of the interval where the function equals y. In particular, if the two endpoint values have opposite signs, the function has a root in the interval. Continuity is essential: a function that jumps over the target value at a single point can have endpoint values straddling the target with no point where it is attained.
+Se uma função é contínua no intervalo fechado de a a b, e y é qualquer número entre os valores da função em a e em b, então existe um ponto do intervalo em que a função é igual a y. Em particular, se os dois valores das extremidades tiverem sinais opostos, a função tem uma raiz no intervalo. A continuidade é essencial: uma função que salta sobre o valor-alvo em um único ponto pode ter valores de extremidade em lados opostos do alvo sem nenhum ponto em que ele seja atingido.
 
-## Proof by bisection
+## Demonstração por bisseção
 
-Suppose the function is below the target at the left end and above it at the right. Halve the interval; whichever half still has the function below at its left end and above at its right end is kept, and the other discarded. This produces nested closed bounded intervals of halving length. Their common point is the only candidate, and continuity there forces the value to equal the target, since the left endpoints have values below the target and the right endpoints have values above it and both kinds of endpoint converge to the common point.
+Suponha que a função esteja abaixo do alvo na extremidade esquerda e acima dele na extremidade direita. Divida o intervalo pela metade; a metade que ainda tem a função abaixo em sua extremidade esquerda e acima em sua extremidade direita é mantida, e a outra é descartada. Isso produz intervalos fechados e limitados encaixados, de comprimento que se reduz à metade. O ponto comum a eles é o único candidato, e a continuidade nesse ponto força o valor a ser igual ao alvo, já que as extremidades esquerdas têm valores abaixo do alvo e as extremidades direitas têm valores acima dele, e ambos os tipos de extremidade convergem para o ponto comum.
 
-## Consequences
+## Consequências
 
-The theorem is a root-finding and fixed-point theorem in disguise. It shows that every odd-degree polynomial has a real root, that a continuous function mapping an interval into itself has a fixed point when the endpoints are ordered suitably, and that the continuous image of an interval is again an interval. Its limitation is that it proves existence without locating the point, which is why the bisection method is run afterwards to approximate the root to a desired tolerance.
+O teorema é, disfarçado, um teorema de existência de raízes e de pontos fixos. Ele mostra que todo polinômio de grau ímpar tem uma raiz real, que uma função contínua que leva um intervalo em si mesmo tem um ponto fixo quando as extremidades estão ordenadas de modo adequado, e que a imagem contínua de um intervalo é novamente um intervalo. Sua limitação é que ele prova a existência sem localizar o ponto, e é por isso que o método da bisseção é executado em seguida para aproximar a raiz até uma tolerância desejada.

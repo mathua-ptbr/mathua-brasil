@@ -1,29 +1,29 @@
 [
   {
-    "label": "The sign function",
-    "section": "The sign function",
+    "label": "A função sinal",
+    "section": "A função sinal",
     "subgoals": [
-      "State the relation used in the sign function",
-      "Identify the quantities in the the sign function step",
-      "Carry out the the sign function computation"
+      "Enunciar a relação usada na função sinal",
+      "Identificar as grandezas na etapa da função sinal",
+      "Realizar o cálculo da função sinal"
     ]
   },
   {
-    "label": "The jump",
-    "section": "The jump",
+    "label": "O salto",
+    "section": "O salto",
     "subgoals": [
-      "State the relation used in the jump",
-      "Identify the quantities in the the jump step",
-      "Carry out the the jump computation"
+      "Enunciar a relação usada no salto",
+      "Identificar as grandezas na etapa do salto",
+      "Realizar o cálculo do salto"
     ]
   },
   {
-    "label": "Products with sign",
-    "section": "Products with sign",
+    "label": "Produtos com sinal",
+    "section": "Produtos com o sinal",
     "subgoals": [
-      "State the relation used in products with sign",
-      "Identify the quantities in the products with sign step",
-      "Carry out the products with sign computation"
+      "Enunciar a relação usada nos produtos com sinal",
+      "Identificar as grandezas na etapa dos produtos com sinal",
+      "Realizar o cálculo dos produtos com sinal"
     ]
   }
 ]

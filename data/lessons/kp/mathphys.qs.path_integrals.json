@@ -1,29 +1,29 @@
 [
   {
-    "label": "Operator splitting and the Lie-Trotter theorem",
-    "section": "Operator splitting and the Lie-Trotter theorem",
+    "label": "Separação de operadores e o teorema de Lie-Trotter",
+    "section": "Decomposição de operadores e o teorema de Lie-Trotter",
     "subgoals": [
-      "Compute the first-order Trotter splitting commutator bound t^2 ||[A, B]|| / (2n)",
-      "Compare Lie-Trotter O(t^2/n) error scaling against symmetric Strang O(t^3/n^2) scaling",
-      "Verify essential self-adjointness of A + B on D(A) intersect D(B) as the Trotter hypothesis"
+      "Calcular a cota do comutador da separação de Trotter de primeira ordem t^2 ||[A, B]|| / (2n)",
+      "Comparar a escala de erro de Lie-Trotter O(t^2/n) com a escala simétrica de Strang O(t^3/n^2)",
+      "Verificar a auto-adjunticidade essencial de A + B em D(A) intersect D(B) como a hipótese de Trotter"
     ]
   },
   {
-    "label": "From time slicing to the Feynman action functional",
-    "section": "From time slicing to the Feynman action functional",
+    "label": "Do fatiamento temporal ao funcional de ação de Feynman",
+    "section": "Do fatiamento temporal ao funcional de ação de Feynman",
     "subgoals": [
-      "Evaluate the time-sliced classical action S_n along piecewise-linear discrete paths",
-      "Compute the exact free-particle propagator phase m(x_f - x_i)^2 / (2 hbar t)",
-      "Compare action values of perturbed discrete paths against the stationary classical trajectory"
+      "Calcular a ação clássica fatiada no tempo S_n ao longo de caminhos discretos linearmente por partes",
+      "Calcular a fase exata do propagador da partícula livre m(x_f - x_i)^2 / (2 hbar t)",
+      "Comparar os valores de ação de caminhos discretos perturbados com a trajetória clássica estacionária"
     ]
   },
   {
-    "label": "Stationary phase and the classical limit hbar -> 0",
-    "section": "Stationary phase and the classical limit hbar -> 0",
+    "label": "Fase estacionária e o limite clássico hbar -> 0",
+    "section": "Fase estacionária e o limite clássico hbar -> 0",
     "subgoals": [
-      "Explain why Cameron's theorem forbids a countably additive real-time Feynman path measure",
-      "Apply stationary phase delta S = 0 to recover classical Euler-Lagrange trajectories",
-      "Compute the quadratic action excess delta S = m (delta x)^2 / Delta t for a midpoint path perturbation"
+      "Explicar por que o teorema de Cameron proíbe uma medida de caminho de Feynman em tempo real contavelmente aditiva",
+      "Aplicar a fase estacionária delta S = 0 para recuperar as trajetórias clássicas de Euler-Lagrange",
+      "Calcular o excesso de ação quadrática delta S = m (delta x)^2 / Delta t para uma perturbação de caminho no ponto médio"
     ]
   }
 ]

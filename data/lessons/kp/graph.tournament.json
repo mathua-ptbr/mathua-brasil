@@ -1,29 +1,29 @@
 [
   {
-    "label": "Orienting a complete graph",
-    "section": "Orienting a complete graph",
+    "label": "Orientando um grafo completo",
+    "section": "Orientando um grafo completo",
     "subgoals": [
-      "Orient every edge of K_n",
-      "Count n(n-1)/2 games",
-      "Raise two to the number of edges"
+      "Orientar cada aresta de K_n",
+      "Contar n(n-1)/2 partidas",
+      "Elevar dois ao número de arestas"
     ]
   },
   {
-    "label": "Worked: counting small tournaments",
-    "section": "Worked: counting small tournaments",
+    "label": "Resolvido: contando torneios pequenos",
+    "section": "Resolvido: contando torneios pequenos",
     "subgoals": [
-      "Count six games for n equal to 4",
-      "Compute 2 to the 6",
-      "Compute 2 to the 10 for n equal to 5"
+      "Contar seis partidas para n igual a 4",
+      "Calcular 2 elevado a 6",
+      "Calcular 2 elevado a 10 para n igual a 5"
     ]
   },
   {
-    "label": "Scores and Hamiltonian paths",
-    "section": "Scores and Hamiltonian paths",
+    "label": "Pontuações e caminhos hamiltonianos",
+    "section": "Pontuações e caminhos hamiltonianos",
     "subgoals": [
-      "List the scores in order",
-      "Recognise the transitive sequence 0 to n - 1",
-      "Find a Hamiltonian path by induction"
+      "Listar as pontuações em ordem",
+      "Reconhecer a sequência transitiva de 0 a n - 1",
+      "Encontrar um caminho hamiltoniano por indução"
     ]
   }
 ]

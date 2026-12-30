@@ -1,25 +1,25 @@
-# Wave Equation and d'Alembert Solution
+# Equação da Onda e Solução de d'Alembert
 
-**Wave equation:** $u_{tt} = c^2 u_{xx}$, hyperbolic, finite propagation speed $c$. **d'Alembert:** $u(x,t) = f(x-ct) + g(x+ct)$, a right-traveller plus a left-traveller fixed by the initial data.
+**Equação da onda:** $u_{tt} = c^2 u_{xx}$, hiperbólica, velocidade de propagação finita $c$. **d'Alembert:** $u(x,t) = f(x-ct) + g(x+ct)$, uma onda que viaja para a direita mais uma que viaja para a esquerda, determinadas pelos dados iniciais.
 
-## Worked: d'Alembert with a parabola
+## Resolvido: d'Alembert com uma parábola
 
-Take $c = 2$, $u(x, 0) = x^2$, $u_t(x, 0) = 0$:
-1. Zero initial velocity splits the data evenly: $u(x,t) = ((x-2t)^2 + (x+2t)^2)/2$.
-2. Evaluate at $(3, 1)$: $(1^2 + 5^2)/2 = 13$.
-3. Expand to check the shape: $u = x^2 + 4t^2$, the parabola lifts rigidly, no spreading.
+Tome $c = 2$, $u(x, 0) = x^2$, $u_t(x, 0) = 0$:
+1. Velocidade inicial nula divide os dados igualmente: $u(x,t) = ((x-2t)^2 + (x+2t)^2)/2$.
+2. Calcule em $(3, 1)$: $(1^2 + 5^2)/2 = 13$.
+3. Expanda para verificar a forma: $u = x^2 + 4t^2$, a parábola se desloca rigidamente, sem espalhamento.
 
-So disturbances keep their shape and just translate, unlike heat, nothing smooths.
+Assim, as perturbações mantêm sua forma e apenas se transladam; ao contrário do calor, nada se suaviza.
 
-## Worked: domain of dependence
+## Resolvido: domínio de dependência
 
-For the same wave ($c = 2$), what fixes $u(3, 1)$?
-1. Characteristics through $(3, 1)$ are $x \pm 2t = \text{const}$: $3 - 2 = 1$ and $3 + 2 = 5$.
-2. So $u(3, 1)$ reads initial data on $[1, 5]$ only.
-3. Change $f$ outside $[1, 5]$ and $u(3, 1)$ never notices.
+Para a mesma onda ($c = 2$), o que determina $u(3, 1)$?
+1. As características que passam por $(3, 1)$ são $x \pm 2t = \text{const}$: $3 - 2 = 1$ e $3 + 2 = 5$.
+2. Logo, $u(3, 1)$ lê os dados iniciais apenas em $[1, 5]$.
+3. Mude $f$ fora de $[1, 5]$ e $u(3, 1)$ nunca percebe.
 
-So each point hears exactly the interval $[x - ct, x + ct]$, finite speed, sharp fronts.
+Assim, cada ponto ouve exatamente o intervalo $[x - ct, x + ct]$, velocidade finita, frentes bem definidas.
 
-## Energy rides along
+## A energia viaja junto
 
-The energy $\int (u_t^2 + c^2 u_x^2) dx$ is conserved: waves carry it along characteristics without loss. Hyperbolic means signals, parabolic means spreading, elliptic means equilibrium, the wave equation is the signal case.
+A energia $\int (u_t^2 + c^2 u_x^2) dx$ é conservada: as ondas a carregam ao longo das características sem perda. Hiperbólica significa sinais, parabólica significa espalhamento, elíptica significa equilíbrio; a equação da onda é o caso dos sinais.

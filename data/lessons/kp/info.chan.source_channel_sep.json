@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separate source and channel coding",
-    "section": "Separate source and channel coding",
+    "label": "Separação entre codificação de fonte e de canal",
+    "section": "Codificação separada de fonte e canal",
     "subgoals": [
-      "State the definition and hypotheses for Separate source and channel coding",
-      "Work through the derivation or bound in Separate source and channel coding",
-      "Apply Separate source and channel coding to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da separação entre codificação de fonte e de canal",
+      "Desenvolver a dedução ou o limitante da separação entre codificação de fonte e de canal",
+      "Aplicar a separação entre codificação de fonte e de canal a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Rate matching and the separation theorem",
-    "section": "Rate matching and the separation theorem",
+    "label": "Compatibilização de taxas e o teorema da separação",
+    "section": "Casamento de taxas e o teorema da separação",
     "subgoals": [
-      "State the definition and hypotheses for Rate matching and the separation theorem",
-      "Work through the derivation or bound in Rate matching and the separation theorem",
-      "Apply Rate matching and the separation theorem to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da compatibilização de taxas e do teorema da separação",
+      "Desenvolver a dedução ou o limitante da compatibilização de taxas e do teorema da separação",
+      "Aplicar a compatibilização de taxas e o teorema da separação a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Blocklength accounting and practical caveats",
-    "section": "Blocklength accounting and practical caveats",
+    "label": "Contabilização do comprimento de bloco e ressalvas práticas",
+    "section": "Contagem de comprimento de bloco e ressalvas práticas",
     "subgoals": [
-      "State the definition and hypotheses for Blocklength accounting and practical caveats",
-      "Work through the derivation or bound in Blocklength accounting and practical caveats",
-      "Apply Blocklength accounting and practical caveats to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da contabilização do comprimento de bloco e das ressalvas práticas",
+      "Desenvolver a dedução ou o limitante da contabilização do comprimento de bloco e das ressalvas práticas",
+      "Aplicar a contabilização do comprimento de bloco e as ressalvas práticas a um exemplo finito concreto"
     ]
   }
 ]

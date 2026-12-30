@@ -1,29 +1,29 @@
 [
   {
-    "label": "Shannon's noiseless source coding theorem",
-    "section": "Shannon's noiseless source coding theorem",
+    "label": "Teorema da codificação de fonte sem ruído de Shannon",
+    "section": "Teorema da codificação de fonte sem ruído de Shannon",
     "subgoals": [
-      "State the definition and hypotheses for Shannon's noiseless source coding theorem",
-      "Work through the derivation or bound in Shannon's noiseless source coding theorem",
-      "Apply Shannon's noiseless source coding theorem to a concrete finite instance"
+      "Enunciar a definição e as hipóteses do teorema da codificação de fonte sem ruído de Shannon",
+      "Desenvolver a dedução ou o limitante no teorema da codificação de fonte sem ruído de Shannon",
+      "Aplicar o teorema da codificação de fonte sem ruído de Shannon a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Block coding and rate bounds",
-    "section": "Block coding and rate bounds",
+    "label": "Codificação em blocos e limitantes de taxa",
+    "section": "Codificação em blocos e limites de taxa",
     "subgoals": [
-      "State the definition and hypotheses for Block coding and rate bounds",
-      "Work through the derivation or bound in Block coding and rate bounds",
-      "Apply Block coding and rate bounds to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da codificação em blocos e dos limitantes de taxa",
+      "Desenvolver a dedução ou o limitante na codificação em blocos e nos limitantes de taxa",
+      "Aplicar a codificação em blocos e os limitantes de taxa a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Ideal codeword lengths and achievability",
-    "section": "Ideal codeword lengths and achievability",
+    "label": "Comprimentos ideais de palavras-código e atingibilidade",
+    "section": "Comprimentos ideais de palavra-código e alcançabilidade",
     "subgoals": [
-      "State the definition and hypotheses for Ideal codeword lengths and achievability",
-      "Work through the derivation or bound in Ideal codeword lengths and achievability",
-      "Apply Ideal codeword lengths and achievability to a concrete finite instance"
+      "Enunciar a definição e as hipóteses dos comprimentos ideais de palavras-código e da atingibilidade",
+      "Desenvolver a dedução ou o limitante nos comprimentos ideais de palavras-código e na atingibilidade",
+      "Aplicar os comprimentos ideais de palavras-código e a atingibilidade a um exemplo finito concreto"
     ]
   }
 ]

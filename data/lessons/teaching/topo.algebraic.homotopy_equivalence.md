@@ -1,26 +1,25 @@
-# Homotopy equivalence
+# Equivalência homotópica
 
-## Homotopy and Deformation
+## Homotopia e deformação
 
-A homotopy between two maps is a continuous family of maps parametrised by an interval. Two spaces are homotopy equivalent when there are maps in both directions whose composites are homotopic to the identities. This is weaker than homeomorphism and captures the idea of deforming one space into another.
+Uma homotopia entre duas aplicações é uma família contínua de aplicações parametrizada por um intervalo. Dois espaços são homotopicamente equivalentes quando existem aplicações em ambos os sentidos cujas compostas são homotópicas às identidades. Isso é mais fraco do que homeomorfismo e captura a ideia de deformar um espaço em outro.
 
-The interval is the basic example. The unit interval is homotopy equivalent to a point, because the inclusion of the point and the constant map are inverse up to homotopy. The same is true for every convex subset of Euclidean space.
+O intervalo é o exemplo básico. O intervalo unitário é homotopicamente equivalente a um ponto, porque a inclusão do ponto e a aplicação constante são inversas a menos de homotopia. O mesmo vale para todo subconjunto convexo do espaço euclidiano.
 
-Homotopy equivalence is an equivalence relation on spaces. It is compatible with composition, products and many constructions. The resulting category is coarser than the category of topological spaces and is the natural setting for algebraic topology.
+A equivalência homotópica é uma relação de equivalência sobre espaços. É compatível com composição, produtos e muitas construções. A categoria resultante é mais grosseira do que a categoria dos espaços topológicos e é o ambiente natural para a topologia algébrica.
 
-## The Homotopy Category
+## A categoria de homotopia
 
-Working up to homotopy turns topological problems into algebraic ones. Maps that are homotopic induce the same map on homology and on the fundamental group, so those invariants factor through the homotopy category.
+Trabalhar a menos de homotopia transforma problemas topológicos em problemas algébricos. Aplicações que são homotópicas induzem a mesma aplicação na homologia e no grupo fundamental, de modo que esses invariantes fatoram pela categoria de homotopia.
 
-The fundamental group is the first such invariant. A homotopy equivalence induces an isomorphism of fundamental groups, and the converse is false in general: two simply connected spaces need not be homotopy equivalent. Higher homology groups are needed to distinguish them.
+O grupo fundamental é o primeiro desses invariantes. Uma equivalência homotópica induz um isomorfismo de grupos fundamentais, e a recíproca é falsa em geral: dois espaços simplesmente conexos não precisam ser homotopicamente equivalentes. Grupos de homologia de ordem superior são necessários para distingui-los.
 
-The homotopy category also contains the classifying spaces of groups and the Eilenberg-MacLane spaces. Those objects turn algebraic data into topological data, which is the central idea of algebraic topology.
+A categoria de homotopia também contém os espaços classificantes de grupos e os espaços de Eilenberg-MacLane. Esses objetos transformam dados algébricos em dados topológicos, o que é a ideia central da topologia algébrica.
 
-## Invariants That Survive
+## Invariantes que sobrevivem
 
-Homotopy equivalence preserves the fundamental group, homology, cohomology and the Euler characteristic. It preserves connectedness and path connectedness, because both are homotopy invariant properties.
+A equivalência homotópica preserva o grupo fundamental, a homologia, a cohomologia e a característica de Euler. Preserva a conexidade e a conexidade por caminhos, porque ambas são propriedades invariantes por homotopia.
 
-It does not preserve compactness, dimension, metric completeness or cardinality. The real line is homotopy equivalent to a point but is not compact, and the interval is homotopy equivalent to a point but has different cardinality.
+Não preserva compacidade, dimensão, completude métrica nem cardinalidade. A reta real é homotopicamente equivalente a um ponto, mas não é compacta, e o intervalo é homotopicamente equivalente a um ponto, mas tem cardinalidade diferente.
 
-When two spaces have different values of a homotopy invariant, they cannot be homotopy equivalent. That is the usual way the invariant is used. When the invariants agree, more work is needed, and often a direct construction of the equivalence is the only proof.
-
+Quando dois espaços têm valores diferentes de um invariante homotópico, eles não podem ser homotopicamente equivalentes. Essa é a maneira usual de usar o invariante. Quando os invariantes coincidem, é preciso mais trabalho e, muitas vezes, a construção direta da equivalência é a única prova.

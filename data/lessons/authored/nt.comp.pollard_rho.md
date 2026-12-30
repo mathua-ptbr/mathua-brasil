@@ -1,21 +1,21 @@
 # Pollard rho
 
-Pollard's rho finds a factor by iterating a polynomial modulo n and looking for a cycle. A gcd exposes the factor when the cycle closes modulo one prime but not the other.
+O método rho de Pollard encontra um fator iterando um polinômio módulo n e procurando um ciclo. Um MDC revela o fator quando o ciclo se fecha módulo um primo, mas não módulo o outro.
 
-## The iteration
+## A iteração
 
-The sequence starts at a small value and maps x to x squared plus c modulo n. The constant c is chosen to avoid degenerate behaviour.
+A sequência começa em um valor pequeno e leva x a x ao quadrado mais c módulo n. A constante c é escolhida para evitar comportamento degenerado.
 
-## The gcd step
+## O passo do MDC
 
-At each step the algorithm takes the difference of two sequence values and a gcd with n. A nontrivial gcd is a factor.
+A cada passo o algoritmo toma a diferença de dois valores da sequência e um MDC com n. Um MDC não trivial é um fator.
 
-## The expected cost
+## O custo esperado
 
-A cycle modulo a prime factor p appears after about the square root of p steps. The cost therefore depends on the smallest factor, not on n.
+Um ciclo módulo um fator primo p aparece após cerca de raiz quadrada de p passos. O custo, portanto, depende do menor fator, não de n.
 
-To check your understanding, square and add, take a difference and take a square root.
+Para verificar seu entendimento, eleve ao quadrado e some, tome uma diferença e tome uma raiz quadrada.
 
-Pollard rho converts a factorisation problem into a collision problem, and collisions arrive after a square-root number of steps.
+O método rho de Pollard converte um problema de fatoração em um problema de colisão, e as colisões chegam após um número de passos da ordem da raiz quadrada.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,19 +1,19 @@
-# Tutte's Theorem
+# Teorema de Tutte
 
-**Tutte's theorem:** A graph $G$ has a perfect matching exactly when, for every vertex set $S$, the graph $G - S$ has at most $|S|$ odd components. The condition is necessary and sufficient, and it applies to every graph, not only bipartite ones.
+**Teorema de Tutte:** Um grafo $G$ tem um emparelhamento perfeito exatamente quando, para todo conjunto de vértices $S$, o grafo $G - S$ tem no máximo $|S|$ componentes ímpares. A condição é necessária e suficiente, e se aplica a todo grafo, não apenas aos bipartidos.
 
-## The odd-component condition
+## A condição das componentes ímpares
 
-Deleting $S$ leaves components. Each odd component must send at least one matched edge to $S$, since an odd number of vertices cannot be paired internally. With at most $|S|$ odd components and only $|S|$ vertices in $S$ to absorb them, the count balances exactly.
+Remover $S$ deixa componentes. Cada componente ímpar deve enviar ao menos uma aresta emparelhada para $S$, já que um número ímpar de vértices não pode ser pareado internamente. Com no máximo $|S|$ componentes ímpares e apenas $|S|$ vértices em $S$ para absorvê-las, a contagem se equilibra exatamente.
 
-## Worked: an odd vertex count
+## Exemplo resolvido: uma quantidade ímpar de vértices
 
-1. Take a graph with an odd number of vertices and let $S$ be empty.
-2. The whole graph is one component, and it is odd.
-3. The condition requires at most 0 odd components, which fails.
+1. Tome um grafo com um número ímpar de vértices e seja $S$ vazio.
+2. O grafo inteiro é uma única componente, e ela é ímpar.
+3. A condição exige no máximo 0 componentes ímpares, o que falha.
 
-So no graph with an odd number of vertices has a perfect matching, as expected.
+Portanto, nenhum grafo com um número ímpar de vértices tem um emparelhamento perfeito, como esperado.
 
-## Generalizing Hall
+## Generalizando Hall
 
-For bipartite graphs, Tutte's condition reduces to Hall's marriage theorem. The extra power appears in non-bipartite graphs, where odd cycles can be matched internally and the condition is genuinely about odd components. A bridge in a graph with a perfect matching must itself be in the matching, which forces each side of the bridge to contain an odd number of vertices.
+Para grafos bipartidos, a condição de Tutte se reduz ao teorema do casamento de Hall. O poder extra aparece em grafos não bipartidos, nos quais ciclos ímpares podem ser emparelhados internamente e a condição trata genuinamente de componentes ímpares. Uma ponte em um grafo com um emparelhamento perfeito deve ela própria estar no emparelhamento, o que força cada lado da ponte a conter um número ímpar de vértices.

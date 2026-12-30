@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the root test",
-    "section": "What is the root test",
+    "label": "O que é o teste da raiz",
+    "section": "O que é o teste da raiz",
     "subgoals": [
-      "Compute lim sup |a_n|^(1/n) = L",
-      "Converge if L < 1, diverge if L > 1",
-      "Test sum (2/3)^n: L = 2/3 converge"
+      "Calcular lim sup |a_n|^(1/n) = L",
+      "Converge se L < 1, diverge se L > 1",
+      "Testar a soma de (2/3)^n: L = 2/3 converge"
     ]
   },
   {
-    "label": "Proof",
-    "section": "Proof",
+    "label": "Demonstração",
+    "section": "Demonstração",
     "subgoals": [
-      "Compare |a_n| against r^n with L < r < 1",
-      "Squeeze tails by geometric series",
-      "Treat L = 1 as inconclusive"
+      "Comparar |a_n| com r^n, com L < r < 1",
+      "Majorar as caudas pela série geométrica",
+      "Tratar L = 1 como inconclusivo"
     ]
   },
   {
-    "label": "Example",
-    "section": "Example",
+    "label": "Exemplo",
+    "section": "Exemplo",
     "subgoals": [
-      "Compute L = 2/3 for sum 2^n/3^n",
-      "Conclude convergence since L < 1",
-      "Contrast with sum 1/n giving L = 1"
+      "Calcular L = 2/3 para a soma de 2^n/3^n",
+      "Concluir a convergência, pois L < 1",
+      "Contrastar com a soma de 1/n, que dá L = 1"
     ]
   }
 ]

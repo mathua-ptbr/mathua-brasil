@@ -1,21 +1,21 @@
-# Direct limits
+# Limites diretos
 
-A direct limit glues a directed system of modules into one module. It is the colimit of the diagram.
+Um limite direto cola um sistema dirigido de módulos em um único módulo. Ele é o colimite do diagrama.
 
-## Definition
+## Definição
 
-Elements of the limit are equivalence classes of elements in the system, with two elements identified once they agree later.
+Os elementos do limite são classes de equivalência de elementos do sistema, com dois elementos identificados assim que coincidem adiante.
 
-## Universal property
+## Propriedade universal
 
-Every compatible family of maps out of the system factors uniquely through the limit.
+Toda família compatível de aplicações saindo do sistema se fatora de modo único pelo limite.
 
-## Stages
+## Etapas
 
-A chain of n stages contributes n modules before the limit is taken.
+Uma cadeia de n etapas contribui com n módulos antes de o limite ser tomado.
 
-To check your understanding, take the disjoint union, draw the cone and index the stages.
+Para verificar sua compreensão, tome a união disjunta, desenhe o cone e indexe as etapas.
 
-Direct limits are colimits of directed diagrams.
+Limites diretos são colimites de diagramas dirigidos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

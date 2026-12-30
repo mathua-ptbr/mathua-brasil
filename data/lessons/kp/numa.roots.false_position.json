@@ -1,29 +1,29 @@
 [
   {
-    "label": "Interpolating inside a bracket",
-    "section": "Interpolating inside a bracket",
+    "label": "Interpolar dentro de um intervalo que contém a raiz",
+    "section": "Interpolação dentro de um intervalo",
     "subgoals": [
-      "Begin with a sign change",
-      "Interpolate to a trial point",
-      "Keep the half that still brackets the root"
+      "Começar com uma mudança de sinal",
+      "Interpolar para obter um ponto de teste",
+      "Manter a metade que ainda contém a raiz"
     ]
   },
   {
-    "label": "Worked: why it can be slow",
-    "section": "Worked: why it can be slow",
+    "label": "Exemplo resolvido: por que pode ser lento",
+    "section": "Resolvido: por que pode ser lento",
     "subgoals": [
-      "Interpolate with a curved function",
-      "Observe one endpoint staying fixed",
-      "Note the slow side"
+      "Interpolar com uma função curva",
+      "Observar que um dos extremos permanece fixo",
+      "Notar o lado lento"
     ]
   },
   {
-    "label": "Compared with its cousins",
-    "section": "Compared with its cousins",
+    "label": "Comparação com seus parentes",
+    "section": "Comparado com seus primos",
     "subgoals": [
-      "Place the methods on a speed scale",
-      "Place them on a guarantee scale",
-      "Choose according to what is available"
+      "Posicionar os métodos em uma escala de velocidade",
+      "Posicioná-los em uma escala de garantia",
+      "Escolher de acordo com o que está disponível"
     ]
   }
 ]

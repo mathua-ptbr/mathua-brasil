@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adding a gradient",
-    "section": "Adding a gradient",
+    "label": "Adicionando um gradiente",
+    "section": "Adicionando um gradiente",
     "subgoals": [
-      "Write the governing relation for gauge transformations",
-      "Substitute the given values in the adding a gradient step",
-      "Simplify and state the adding a gradient result"
+      "Escrever a relação que rege as transformações de gauge",
+      "Substituir os valores dados na etapa de adicionar um gradiente",
+      "Simplificar e enunciar o resultado de adicionar um gradiente"
     ]
   },
   {
-    "label": "The field is unchanged",
-    "section": "The field is unchanged",
+    "label": "O campo não se altera",
+    "section": "O campo não muda",
     "subgoals": [
-      "Write the governing relation for gauge transformations",
-      "Substitute the given values in the the field is unchanged step",
-      "Simplify and state the the field is unchanged result"
+      "Escrever a relação que rege as transformações de gauge",
+      "Substituir os valores dados na etapa de o campo não se altera",
+      "Simplificar e enunciar o resultado de o campo não se altera"
     ]
   },
   {
-    "label": "The gauge function",
-    "section": "The gauge function",
+    "label": "A função de gauge",
+    "section": "A função de gauge",
     "subgoals": [
-      "Write the governing relation for gauge transformations",
-      "Substitute the given values in the the gauge function step",
-      "Simplify and state the the gauge function result"
+      "Escrever a relação que rege as transformações de gauge",
+      "Substituir os valores dados na etapa de a função de gauge",
+      "Simplificar e enunciar o resultado de a função de gauge"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Degree",
-    "section": "Degree",
+    "label": "Grau",
+    "section": "Grau",
     "subgoals": [
-      "State the relation for the cup product",
-      "Identify the quantities in the degree step",
-      "Carry out the degree computation"
+      "Enunciar a relação para o produto cup",
+      "Identificar as grandezas na etapa do grau",
+      "Realizar o cálculo do grau"
     ]
   },
   {
-    "label": "Graded commutativity",
-    "section": "Graded commutativity",
+    "label": "Comutatividade graduada",
+    "section": "Comutatividade graduada",
     "subgoals": [
-      "State the relation for the cup product",
-      "Identify the quantities in the graded commutativity step",
-      "Carry out the graded commutativity computation"
+      "Enunciar a relação para o produto cup",
+      "Identificar as grandezas na etapa da comutatividade graduada",
+      "Realizar o cálculo da comutatividade graduada"
     ]
   },
   {
-    "label": "Cohomology rings",
-    "section": "Cohomology rings",
+    "label": "Anéis de cohomologia",
+    "section": "Anéis de cohomologia",
     "subgoals": [
-      "State the relation for the cup product",
-      "Identify the quantities in the cohomology rings step",
-      "Carry out the cohomology rings computation"
+      "Enunciar a relação para o produto cup",
+      "Identificar as grandezas na etapa dos anéis de cohomologia",
+      "Realizar o cálculo dos anéis de cohomologia"
     ]
   }
 ]

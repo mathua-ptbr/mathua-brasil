@@ -1,29 +1,29 @@
 [
   {
-    "label": "Average-reward gain and relative value definitions",
-    "section": "Definition and notation",
+    "label": "Definições de ganho de recompensa média e valor relativo",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define long-run average reward for a stationary policy and a deterministic cycle",
-      "Write stationary-distribution weighted average reward",
-      "Write the average-reward optimality equation with gain g and relative value h"
+      "Definir a recompensa média de longo prazo para uma política estacionária e um ciclo determinístico",
+      "Escrever a recompensa média ponderada pela distribuição estacionária",
+      "Escrever a equação de otimalidade da recompensa média com ganho g e valor relativo h"
     ]
   },
   {
-    "label": "Gain-bias derivation and relative iteration",
-    "section": "Assumptions and derivation",
+    "label": "Derivação de ganho e viés e iteração relativa",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Explain why relative value h is defined only up to an additive constant",
-      "Derive cycle averaging and stationary probability weighting from ergodic frequency",
-      "Describe relative value iteration subtraction of reference backup and span stopping"
+      "Explicar por que o valor relativo h é definido apenas a menos de uma constante aditiva",
+      "Derivar a média de ciclo e a ponderação pela probabilidade estacionária a partir da frequência ergódica",
+      "Descrever a subtração da referência de backup e a parada por amplitude na iteração de valor relativo"
     ]
   },
   {
-    "label": "Average-reward numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos de recompensa média",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute average reward of a three-state deterministic cycle",
-      "Compute span of a relative value vector",
-      "Calculate stationary weighted average reward from state probabilities and rewards"
+      "Calcular a recompensa média de um ciclo determinístico de três estados",
+      "Calcular a amplitude de um vetor de valor relativo",
+      "Calcular a recompensa média ponderada estacionária a partir das probabilidades dos estados e das recompensas"
     ]
   }
 ]

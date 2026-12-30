@@ -1,29 +1,29 @@
 [
   {
-    "label": "Extrapolating the trapezoid ladder",
-    "section": "Extrapolating the trapezoid ladder",
+    "label": "Extrapolando a escada do trapézio",
+    "section": "Extrapolando a escada do trapézio",
     "subgoals": [
-      "Take two estimates with widths in the ratio two",
-      "Combine them to cancel the leading error",
-      "Repeat to raise the order"
+      "Tomar duas estimativas com larguras na razão dois",
+      "Combiná-las para cancelar o erro dominante",
+      "Repetir para elevar a ordem"
     ]
   },
   {
-    "label": "Worked: one extrapolation step",
-    "section": "Worked: one extrapolation step",
+    "label": "Resolvido: um passo de extrapolação",
+    "section": "Resolvido: um passo de extrapolação",
     "subgoals": [
-      "Form the Richardson combination",
-      "Cancel the leading term",
-      "Recognise the higher-order rule"
+      "Formar a combinação de Richardson",
+      "Cancelar o termo dominante",
+      "Reconhecer a regra de ordem superior"
     ]
   },
   {
-    "label": "When it works and when it does not",
-    "section": "When it works and when it does not",
+    "label": "Quando funciona e quando não funciona",
+    "section": "Quando funciona e quando não funciona",
     "subgoals": [
-      "Require a smooth integrand",
-      "Note the reuse of samples",
-      "Beware of breaks in the expansion"
+      "Exigir um integrando suave",
+      "Observar o reaproveitamento das amostras",
+      "Cuidado com quebras na expansão"
     ]
   }
 ]

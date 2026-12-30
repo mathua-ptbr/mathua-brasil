@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of discrete dividend conventions",
-    "section": "Discrete dividends and early exercise: definition and assumptions",
+    "label": "Definições de convenções de dividendos discretos",
+    "section": "Dividendos discretos e exercício antecipado: definição e hipóteses",
     "subgoals": [
-      "Define a known cash dividend amount and ex-dividend date and its present value",
-      "Write forward pricing and put-call parity with a discrete dividend term",
-      "State the no-tax, no-friction and known-dividend assumptions of the relations"
+      "Definir um valor de dividendo em dinheiro conhecido e a data ex-dividendo e seu valor presente",
+      "Escrever a precificação a termo e a paridade put-call com um termo de dividendo discreto",
+      "Enunciar as hipóteses de ausência de impostos, ausência de atritos e dividendo conhecido das relações"
     ]
   },
   {
-    "label": "Dividend-adjusted parity and early exercise",
-    "section": "Discrete dividends and early exercise: derivation and core formulas",
+    "label": "Paridade ajustada por dividendos e exercício antecipado",
+    "section": "Dividendos discretos e exercício antecipado: dedução e fórmulas centrais",
     "subgoals": [
-      "Compare stock-plus-put and call-plus-bond portfolios when the stock pays a dividend before expiry",
-      "Derive the forward price reduction of the dividend present value and the parity adjustment",
-      "Explain the early-exercise trade-off for an American call just before an ex-dividend date"
+      "Comparar carteiras de ação mais put e de call mais título quando a ação paga um dividendo antes do vencimento",
+      "Deduzir a redução do preço a termo pelo valor presente do dividendo e o ajuste da paridade",
+      "Explicar o trade-off de exercício antecipado para uma call americana imediatamente antes de uma data ex-dividendo"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Discrete dividends and early exercise: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Dividendos discretos e exercício antecipado: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute a dividend-adjusted European call price from put-call parity",
-      "Compute a one-year forward price with a dividend paid at maturity",
-      "Check the zero-dividend boundary and construct an early-exercise call example with a large dividend"
+      "Calcular o preço de uma call europeia ajustada por dividendos a partir da paridade put-call",
+      "Calcular o preço a termo de um ano com um dividendo pago no vencimento",
+      "Verificar a fronteira de dividendo zero e construir um exemplo de exercício antecipado de uma call com um dividendo grande"
     ]
   }
 ]

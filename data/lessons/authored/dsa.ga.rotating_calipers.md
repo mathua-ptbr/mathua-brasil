@@ -1,45 +1,45 @@
-# Rotating calipers: diameter and minimum bounding box
+# Calipers rotativos: diâmetro e caixa delimitadora mínima
 
-Advancing antipodal support lines monotonically around a convex polygon finds diameter, width and minimum-area enclosing rectangle in O(n) time. This lesson develops Rotating calipers: diameter and minimum bounding box by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Avançar as retas de suporte antipodais monotonicamente ao redor de um polígono convexo encontra o diâmetro, a largura e o retângulo envolvente de área mínima em tempo O(n). Esta lição desenvolve Calipers rotativos: diâmetro e caixa delimitadora mínima fixando as definições, com foco nas equações que governam o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Rotating calipers: diameter and minimum bounding box: definitions and notation
+## Calipers rotativos: diâmetro e caixa delimitadora mínima: definições e notação
 
-Advancing antipodal support lines monotonically around a convex polygon finds diameter, width and minimum-area enclosing rectangle in O(n) time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Avançar as retas de suporte antipodais monotonicamente ao redor de um polígono convexo encontra o diâmetro, a largura e o retângulo envolvente de área mínima em tempo O(n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Rotating calipers: diameter and minimum bounding box: core result
+## Calipers rotativos: diâmetro e caixa delimitadora mínima: resultado central
 
-The central claim for Rotating calipers: diameter and minimum bounding box is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Advancing antipodal support lines monotonically around a convex polygon finds diameter, width and minimum-area enclosing rectangle in O(n) time. The derivation below records the structural reason this works.
+A afirmação central para Calipers rotativos: diâmetro e caixa delimitadora mínima é verificada desmembrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Avançar as retas de suporte antipodais monotonicamente ao redor de um polígono convexo encontra o diâmetro, a largura e o retângulo envolvente de área mínima em tempo O(n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Rotating calipers: diameter and minimum bounding box: worked patterns
+## Calipers rotativos: diâmetro e caixa delimitadora mínima: padrões resolvidos
 
-Practice for Rotating calipers: diameter and minimum bounding box varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para Calipers rotativos: diâmetro e caixa delimitadora mínima varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Rotating calipers: diameter and minimum bounding box: Advancing antipodal support lines monotonically around a convex polygon finds diameter, width and minimum-area enclosing rectangle in O(n) time.
+Calipers rotativos: diâmetro e caixa delimitadora mínima: Avançar as retas de suporte antipodais monotonicamente ao redor de um polígono convexo encontra o diâmetro, a largura e o retângulo envolvente de área mínima em tempo O(n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Rotating calipers: diameter and minimum bounding box, every finite instance satisfies the characterization summarized here: Advancing antipodal support lines monotonically around a convex polygon finds diameter, width and minimum-area enclosing rectangle in O(n) time.
+Sob as definições de Calipers rotativos: diâmetro e caixa delimitadora mínima, toda instância finita satisfaz a caracterização aqui resumida: Avançar as retas de suporte antipodais monotonicamente ao redor de um polígono convexo encontra o diâmetro, a largura e o retângulo envolvente de área mínima em tempo O(n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desmembre a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A paired construction for Rotating calipers: diameter and minimum bounding box offers 9 choices in the first slot and 9 choices in the second. How many ordered pairs are possible?
+Uma construção pareada para Calipers rotativos: diâmetro e caixa delimitadora mínima oferece 9 escolhas na primeira posição e 9 escolhas na segunda. Quantos pares ordenados são possíveis?
 
-The answer is **81**. Independent choices multiply, giving 9 times 9 = 81 ordered pairs.
+A resposta é **81**. Escolhas independentes se multiplicam, dando 9 vezes 9 = 81 pares ordenados.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Rotating calipers: diameter and minimum bounding box drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Calipers rotativos: diâmetro e caixa delimitadora mínima abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Rotating calipers: diameter and minimum bounding box is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Calipers rotativos: diâmetro e caixa delimitadora mínima é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Convex hull: Graham scan and Andrew's monotone chain.
+Esta lição se baseia em Fecho convexo: varredura de Graham e cadeia monotônica de Andrew.

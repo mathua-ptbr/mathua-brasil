@@ -1,25 +1,25 @@
-# Normal Subgroups
+# Subgrupos Normais
 
-**Normal subgroup:** $N \le G$ is normal if $gNg^{-1} = N$ for every $g$: conjugation never leaves the set. Normality is exactly what quotients require, only normal subgroups admit a well-defined coset multiplication.
+**Subgrupo normal:** $N \le G$ é normal se $gNg^{-1} = N$ para todo $g$: a conjugação nunca sai do conjunto. A normalidade é exatamente o que os quocientes exigem; apenas subgrupos normais admitem uma multiplicação de classes laterais bem definida.
 
-## Worked: A_3 is normal in S_3
+## Resolvido: A_3 é normal em S_3
 
-Check conjugation stays inside $A_3 = \{e, (1\,2\,3), (1\,3\,2)\}$:
-1. Conjugating a 3-cycle by any permutation gives a 3-cycle (conjugation preserves cycle type).
-2. Both 3-cycles already lie in $A_3$, and $geg^{-1} = e$.
-3. So $gA_3g^{-1} = A_3$ for every $g$: normal. (Index 2 always forces this.)
+Verifique que a conjugação permanece dentro de $A_3 = \{e, (1\,2\,3), (1\,3\,2)\}$:
+1. Conjugar um 3-ciclo por qualquer permutação resulta em um 3-ciclo (a conjugação preserva o tipo de ciclo).
+2. Ambos os 3-ciclos já estão em $A_3$, e $geg^{-1} = e$.
+3. Logo $gA_3g^{-1} = A_3$ para todo $g$: normal. (Índice 2 sempre força isso.)
 
-So normality can follow from a counting argument rather than checking every conjugate.
+Assim, a normalidade pode decorrer de um argumento de contagem em vez de verificar cada conjugado.
 
-## Worked: {e, (1 2)} is not normal in S_3
+## Resolvido: {e, (1 2)} não é normal em S_3
 
-Conjugate $(1\,2)$ by $(1\,3)$:
-1. Track 2 through $(1\,3)(1\,2)(1\,3)$, right to left: $(1\,3)$ fixes 2, $(1\,2)$ sends $2 \to 1$, $(1\,3)$ sends $1 \to 3$. So $2 \to 3$; similarly $3 \to 2$. The conjugate is $(2\,3)$.
-2. $(2\,3)$ is not in $\{e, (1\,2)\}$: conjugation escaped the set.
-3. So the subgroup is not normal and indeed $S_3/\{e,(1\,2)\}$ has no group structure.
+Conjugue $(1\,2)$ por $(1\,3)$:
+1. Acompanhe 2 através de $(1\,3)(1\,2)(1\,3)$, da direita para a esquerda: $(1\,3)$ fixa 2, $(1\,2)$ envia $2 \to 1$, $(1\,3)$ envia $1 \to 3$. Então $2 \to 3$; de modo análogo, $3 \to 2$. O conjugado é $(2\,3)$.
+2. $(2\,3)$ não está em $\{e, (1\,2)\}$: a conjugação escapou do conjunto.
+3. Logo o subgrupo não é normal e, de fato, $S_3/\{e,(1\,2)\}$ não tem estrutura de grupo.
 
-So one escaped conjugate kills normality, and with it any hope of quotienting.
+Assim, um único conjugado que escapa destrói a normalidade e, com ela, qualquer esperança de formar o quociente.
 
-## Abelian shortcut
+## Atalho para grupos abelianos
 
-Every subgroup of an abelian group is normal, since $ghg^{-1} = h$ always. Non-abelian groups are where normality becomes a real question.
+Todo subgrupo de um grupo abeliano é normal, pois $ghg^{-1} = h$ sempre. Os grupos não abelianos são onde a normalidade se torna uma questão de fato.

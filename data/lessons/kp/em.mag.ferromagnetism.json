@@ -1,29 +1,29 @@
 [
   {
-    "label": "Curie's law for paramagnetic susceptibility and magnetization",
-    "section": "Curie's law for paramagnetic susceptibility and magnetization",
+    "label": "Lei de Curie para a suscetibilidade paramagnética e a magnetização",
+    "section": "Lei de Curie para a suscetibilidade e magnetização paramagnéticas",
     "subgoals": [
-      "Compute paramagnetic susceptibility chi_m = C_C / T using absolute temperature in kelvin",
-      "Evaluate paramagnetic magnetization M = (C_C / T) H in the weak-field regime",
-      "Identify why Curie's law breaks down near magnetic saturation or below a Curie temperature"
+      "Calcular a suscetibilidade paramagnética chi_m = C_C / T usando a temperatura absoluta em kelvin",
+      "Calcular a magnetização paramagnética M = (C_C / T) H no regime de campo fraco",
+      "Identificar por que a lei de Curie deixa de valer perto da saturação magnética ou abaixo de uma temperatura de Curie"
     ]
   },
   {
-    "label": "Magnetic flux enhancement in a high-permeability ferromagnetic core",
-    "section": "Magnetic flux enhancement in a high-permeability ferromagnetic core",
+    "label": "Aumento do fluxo magnético em um núcleo ferromagnético de alta permeabilidade",
+    "section": "Aumento do fluxo magnético em um núcleo ferromagnético de alta permeabilidade",
     "subgoals": [
-      "Compute core magnetic field B = mu_0 mu_r N I / l inside a ferromagnetic toroid",
-      "Calculate magnetic flux Phi_B = B A amplified by relative permeability",
-      "Distinguish soft low-hysteresis core materials from hard permanent magnets"
+      "Calcular o campo magnético no núcleo B = mu_0 mu_r N I / l dentro de um toroide ferromagnético",
+      "Calcular o fluxo magnético Phi_B = B A amplificado pela permeabilidade relativa",
+      "Distinguir materiais de núcleo moles, de baixa histerese, de ímãs permanentes duros"
     ]
   },
   {
-    "label": "Magnetic circuit reluctance and air-gap flux",
-    "section": "Magnetic circuit reluctance and air-gap flux",
+    "label": "Relutância do circuito magnético e fluxo no entreferro",
+    "section": "Relutância do circuito magnético e fluxo no entreferro",
     "subgoals": [
-      "Compute core and air-gap magnetic reluctances R = l / (mu A)",
-      "Solve magnetic flux Phi_B = N I / (R_core + R_gap) for a gapped magnetic circuit",
-      "Explain why a small air gap dominates total reluctance when g > l_core / mu_r"
+      "Calcular as relutâncias magnéticas do núcleo e do entreferro R = l / (mu A)",
+      "Resolver o fluxo magnético Phi_B = N I / (R_core + R_gap) para um circuito magnético com entreferro",
+      "Explicar por que um pequeno entreferro domina a relutância total quando g > l_core / mu_r"
     ]
   }
 ]

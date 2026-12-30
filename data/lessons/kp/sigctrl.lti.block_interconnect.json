@@ -1,29 +1,29 @@
 [
   {
-    "label": "Series and parallel rules",
-    "section": "Series and parallel rules",
+    "label": "Regras de série e paralelo",
+    "section": "Regras de série e paralelo",
     "subgoals": [
-      "Multiply block gains for a series cascade with signed gains",
-      "Add parallel branch gains before applying the input amplitude",
-      "Distinguish series multiplication from parallel addition on a block diagram"
+      "Multiplicar os ganhos dos blocos em uma cascata em série com ganhos com sinal",
+      "Somar os ganhos dos ramos em paralelo antes de aplicar a amplitude de entrada",
+      "Distinguir a multiplicação em série da adição em paralelo em um diagrama de blocos"
     ]
   },
   {
-    "label": "Negative feedback closed loop",
-    "section": "Negative feedback closed loop",
+    "label": "Malha fechada com realimentação negativa",
+    "section": "Malha fechada com realimentação negativa",
     "subgoals": [
-      "Derive T = G/(1+GH) from the loop equations",
-      "Compute closed-loop DC gain from forward and feedback gains",
-      "Relate disturbance pass-through to the same loop denominator"
+      "Deduzir T = G/(1+GH) a partir das equações da malha",
+      "Calcular o ganho DC em malha fechada a partir dos ganhos direto e de realimentação",
+      "Relacionar a passagem de perturbação ao mesmo denominador da malha"
     ]
   },
   {
-    "label": "Cancellation and well-posedness",
-    "section": "Cancellation and well-posedness",
+    "label": "Cancelamento e boa colocação",
+    "section": "Cancelamento e boa colocação",
     "subgoals": [
-      "Identify when the denominator 1+GH vanishes",
-      "Explain why naive series multiplication fails for feedback",
-      "State the internal stability caveat for pole-zero cancellation"
+      "Identificar quando o denominador 1+GH se anula",
+      "Explicar por que a multiplicação ingênua em série falha para realimentação",
+      "Enunciar a ressalva de estabilidade interna para o cancelamento de polo e zero"
     ]
   }
 ]

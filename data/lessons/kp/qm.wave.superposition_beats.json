@@ -1,29 +1,29 @@
 [
   {
-    "label": "Phasor addition of equal-frequency waves",
-    "section": "Phasor addition of equal-frequency waves",
+    "label": "Adição fasorial de ondas de mesma frequência",
+    "section": "Adição fasorial de ondas de mesma frequência",
     "subgoals": [
-      "Compute resultant amplitude A_res = sqrt(A_1^2 + A_2^2 + 2 A_1 A_2 cos(delta phi)) from phasor geometry",
-      "Identify constructive, destructive and quadrature phase differences from given amplitudes",
-      "Calculate intensity ratio from the squared resultant amplitude of two overlapping coherent waves"
+      "Calcular a amplitude resultante A_res = sqrt(A_1^2 + A_2^2 + 2 A_1 A_2 cos(delta phi)) a partir da geometria fasorial",
+      "Identificar diferenças de fase construtivas, destrutivas e em quadratura a partir das amplitudes dadas",
+      "Calcular a razão de intensidades a partir do quadrado da amplitude resultante de duas ondas coerentes sobrepostas"
     ]
   },
   {
-    "label": "Beat frequency and carrier modulation",
-    "section": "Beat frequency and carrier modulation",
+    "label": "Frequência de batimento e modulação da portadora",
+    "section": "Frequência de batimento e modulação da portadora",
     "subgoals": [
-      "Compute beat frequency f_beat = |f_1 - f_2| and carrier frequency (f_1 + f_2)/2 from two source frequencies",
-      "Determine an unknown source frequency from a reference frequency, beat rate and tuning direction",
-      "Calculate the beat period and number of intensity maxima in a given time interval"
+      "Calcular a frequência de batimento f_beat = |f_1 - f_2| e a frequência da portadora (f_1 + f_2)/2 a partir de duas frequências de fonte",
+      "Determinar uma frequência de fonte desconhecida a partir de uma frequência de referência, da taxa de batimento e do sentido de afinação",
+      "Calcular o período de batimento e o número de máximos de intensidade em um dado intervalo de tempo"
     ]
   },
   {
-    "label": "Path-length phase differences",
-    "section": "Path-length phase differences",
+    "label": "Diferenças de fase por diferença de caminho",
+    "section": "Diferenças de fase por comprimento de caminho",
     "subgoals": [
-      "Convert a geometric path-length difference delta r into phase difference delta phi = 2*pi*delta r / lambda",
-      "Classify constructive or destructive interference at a detector from path difference and wavelength",
-      "Compute minimum nonzero path difference needed to switch between constructive and destructive interference"
+      "Converter uma diferença de caminho geométrica delta r em diferença de fase delta phi = 2*pi*delta r / lambda",
+      "Classificar interferência construtiva ou destrutiva em um detector a partir da diferença de caminho e do comprimento de onda",
+      "Calcular a diferença de caminho mínima não nula necessária para alternar entre interferência construtiva e destrutiva"
     ]
   }
 ]

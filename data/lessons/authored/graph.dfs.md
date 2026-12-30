@@ -1,17 +1,17 @@
-# Depth-first search
+# Busca em profundidade
 
-Depth-first search follows one path as far as possible before backtracking. Its discovery and finish times describe the structure of the search tree.
+A busca em profundidade segue um caminho o mais longe possível antes de retroceder. Seus tempos de descoberta e de término descrevem a estrutura da árvore de busca.
 
-## Discovery and finish times
+## Tempos de descoberta e de término
 
-A clock increments when a vertex is first reached and again when the search leaves it. The discovery time is the first increment and the finish time is the second. The interval between them contains the intervals of all descendants.
+Um relógio é incrementado quando um vértice é alcançado pela primeira vez e novamente quando a busca o deixa. O tempo de descoberta é o primeiro incremento e o tempo de término é o segundo. O intervalo entre eles contém os intervalos de todos os descendentes.
 
-## The DFS tree
+## A árvore da DFS
 
-The edge used to discover an unvisited vertex becomes a tree edge. The vertex from which it was discovered is the parent. The root has no parent and is recorded as minus 1.
+A aresta usada para descobrir um vértice não visitado torna-se uma aresta de árvore. O vértice a partir do qual ele foi descoberto é o pai. A raiz não tem pai e é registrada como menos 1.
 
-## Why order matters
+## Por que a ordem importa
 
-Visiting neighbours in increasing order makes the search deterministic. A different neighbour order can produce a different tree. The question always states the order so the answer is unique.
+Visitar os vizinhos em ordem crescente torna a busca determinística. Uma ordem diferente dos vizinhos pode produzir uma árvore diferente. A questão sempre enuncia a ordem, de modo que a resposta é única.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

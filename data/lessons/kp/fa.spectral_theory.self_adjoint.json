@@ -1,29 +1,29 @@
 [
   {
-    "label": "Self-adjointness and real spectrum",
-    "section": "Self-adjointness and real spectrum",
+    "label": "Auto-adjunção e espectro real",
+    "section": "Autoadjunção e espectro real",
     "subgoals": [
-      "Test self-adjointness using the inner product identity",
-      "Prove eigenvalues of a self-adjoint operator are real",
-      "Show eigenvectors for distinct eigenvalues are orthogonal"
+      "Testar a auto-adjunção usando a identidade do produto interno",
+      "Provar que os autovalores de um operador auto-adjunto são reais",
+      "Mostrar que autovetores associados a autovalores distintos são ortogonais"
     ]
   },
   {
-    "label": "Quadratic forms and Rayleigh quotients",
-    "section": "Quadratic forms and Rayleigh quotients",
+    "label": "Formas quadráticas e quocientes de Rayleigh",
+    "section": "Formas quadráticas e quocientes de Rayleigh",
     "subgoals": [
-      "Evaluate a quadratic form of a 2 by 2 symmetric matrix",
-      "Prove ||T|| equals the supremum of the quadratic form",
-      "Use polarization to recover the operator from its quadratic form"
+      "Calcular uma forma quadrática de uma matriz simétrica 2 por 2",
+      "Provar que ||T|| é igual ao supremo da forma quadrática",
+      "Usar a polarização para recuperar o operador a partir de sua forma quadrática"
     ]
   },
   {
-    "label": "Spectral norm and the spectral theorem",
-    "section": "Spectral norm and the spectral theorem",
+    "label": "Norma espectral e o teorema espectral",
+    "section": "Norma espectral e o teorema espectral",
     "subgoals": [
-      "State the spectral theorem for bounded self-adjoint operators",
-      "Compute the norm from spectral eigenvalues",
-      "Explain how the projection-valued measure represents T"
+      "Enunciar o teorema espectral para operadores auto-adjuntos limitados",
+      "Calcular a norma a partir dos autovalores espectrais",
+      "Explicar como a medida a valores de projeção representa T"
     ]
   }
 ]

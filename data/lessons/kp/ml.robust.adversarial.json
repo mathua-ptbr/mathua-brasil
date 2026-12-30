@@ -1,29 +1,29 @@
 [
   {
-    "label": "The perturbation budget",
-    "section": "The perturbation budget",
+    "label": "O orçamento de perturbação",
+    "section": "O orçamento de perturbação",
     "subgoals": [
-      "Set the norm",
-      "Read the radius",
-      "Scale the input"
+      "Definir a norma",
+      "Ler o raio",
+      "Escalar a entrada"
     ]
   },
   {
-    "label": "The fast gradient sign method",
-    "section": "The fast gradient sign method",
+    "label": "O método do sinal do gradiente rápido",
+    "section": "O método do sinal do gradiente rápido",
     "subgoals": [
-      "Take the gradient",
-      "Read the signs",
-      "Step by epsilon"
+      "Calcular o gradiente",
+      "Ler os sinais",
+      "Dar o passo por épsilon"
     ]
   },
   {
-    "label": "The transfer",
-    "section": "The transfer",
+    "label": "A transferência",
+    "section": "A transferência",
     "subgoals": [
-      "Attack a surrogate",
-      "Move to the target",
-      "Measure the drop"
+      "Atacar um substituto",
+      "Mover para o alvo",
+      "Medir a queda"
     ]
   }
 ]

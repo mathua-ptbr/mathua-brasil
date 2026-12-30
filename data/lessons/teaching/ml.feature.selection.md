@@ -1,19 +1,19 @@
-# Feature selection
+# Seleção de atributos
 
-## Why select features
+## Por que selecionar atributos
 
-Feature selection removes inputs that add noise, cost or redundancy. A smaller feature set can improve generalization, reduce measurement cost and make a model easier to explain.
+A seleção de atributos remove entradas que adicionam ruído, custo ou redundância. Um conjunto menor de atributos pode melhorar a generalização, reduzir o custo de medição e tornar um modelo mais fácil de explicar.
 
-Filter methods rank features by a statistic computed without a model. Wrapper methods repeatedly train a model on candidate subsets. Embedded methods select features as part of fitting, as the lasso does through its penalty.
+Os métodos de filtro classificam os atributos por uma estatística calculada sem um modelo. Os métodos de invólucro (wrapper) treinam repetidamente um modelo em subconjuntos candidatos. Os métodos embutidos selecionam atributos como parte do ajuste, como o lasso faz por meio de sua penalização.
 
-## Searching subsets
+## Busca em subconjuntos
 
-The number of subsets of d features is 2 to the power d, so exhaustive search becomes impractical quickly. Forward selection adds one feature at a time, and backward elimination removes one at a time.
+O número de subconjuntos de d atributos é 2 elevado a d, de modo que a busca exaustiva se torna impraticável rapidamente. A seleção para frente adiciona um atributo por vez, e a eliminação para trás remove um por vez.
 
-The number of distinct pairs among d features is d times d minus one divided by two, which is the cost of building a full pairwise correlation ranking.
+O número de pares distintos entre d atributos é d vezes d menos um dividido por dois, que é o custo de construir um ranqueamento completo de correlação par a par.
 
-## Collinearity
+## Colinearidade
 
-The variance inflation factor measures how much the variance of an estimated coefficient grows because a feature is linearly related to the others. It equals one divided by one minus the squared multiple correlation of that feature against the rest.
+O fator de inflação da variância mede o quanto a variância de um coeficiente estimado cresce porque um atributo está linearmente relacionado aos demais. Ele é igual a um dividido por um menos a correlação múltipla ao quadrado desse atributo em relação aos outros.
 
-Values near one indicate little collinearity, while large values signal that the coefficient is poorly determined and that the feature may be redundant.
+Valores próximos de um indicam pouca colinearidade, enquanto valores grandes sinalizam que o coeficiente é mal determinado e que o atributo pode ser redundante.

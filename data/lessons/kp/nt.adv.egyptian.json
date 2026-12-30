@@ -1,29 +1,29 @@
 [
   {
-    "label": "The greedy algorithm",
-    "section": "The greedy algorithm",
+    "label": "O algoritmo guloso",
+    "section": "O algoritmo guloso",
     "subgoals": [
-      "State the governing relation for egyptian fractions",
-      "Identify the quantities in the the greedy algorithm step",
-      "Carry out the the greedy algorithm computation"
+      "Enunciar a relação que rege as frações egípcias",
+      "Identificar as quantidades na etapa do algoritmo guloso",
+      "Executar o cálculo do algoritmo guloso"
     ]
   },
   {
-    "label": "The next denominator",
-    "section": "The next denominator",
+    "label": "O próximo denominador",
+    "section": "O próximo denominador",
     "subgoals": [
-      "State the governing relation for egyptian fractions",
-      "Identify the quantities in the the next denominator step",
-      "Carry out the the next denominator computation"
+      "Enunciar a relação que rege as frações egípcias",
+      "Identificar as quantidades na etapa do próximo denominador",
+      "Executar o cálculo do próximo denominador"
     ]
   },
   {
-    "label": "The unit-fraction identity",
-    "section": "The unit-fraction identity",
+    "label": "A identidade da fração unitária",
+    "section": "A identidade da fração unitária",
     "subgoals": [
-      "State the governing relation for egyptian fractions",
-      "Identify the quantities in the the unit-fraction identity step",
-      "Carry out the the unit-fraction identity computation"
+      "Enunciar a relação que rege as frações egípcias",
+      "Identificar as quantidades na etapa da identidade da fração unitária",
+      "Executar o cálculo da identidade da fração unitária"
     ]
   }
 ]

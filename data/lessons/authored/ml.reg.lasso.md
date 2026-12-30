@@ -1,19 +1,19 @@
-# Lasso regression
+# Regressão Lasso
 
-Lasso regression adds an L1 penalty to least squares. The penalty shrinks coefficients and can set some of them exactly to zero.
+A regressão Lasso adiciona uma penalidade L1 aos mínimos quadrados. A penalidade encolhe os coeficientes e pode definir alguns deles exatamente como zero.
 
-## The L1 penalty
+## A penalidade L1
 
-The L1 penalty is lambda times the sum of the absolute values of the weights. It grows linearly with each weight rather than quadratically. The penalty value is computed before the data term is combined with it.
+A penalidade L1 é lambda vezes a soma dos valores absolutos dos pesos. Ela cresce linearmente com cada peso, em vez de quadraticamente. O valor da penalidade é calculado antes de o termo de dados ser combinado com ela.
 
-## Soft thresholding
+## Limiar suave
 
-In one dimension the lasso coefficient is the soft threshold of the least-squares correlation. Values inside the band from minus lambda to lambda become zero. Values outside the band shrink toward zero by lambda.
+Em uma dimensão, o coeficiente do lasso é o limiar suave da correlação de mínimos quadrados. Valores dentro da faixa de menos lambda a lambda tornam-se zero. Valores fora da faixa encolhem em direção a zero em lambda.
 
-## The objective
+## O objetivo
 
-The full objective is one half of the squared residual plus the L1 penalty. Doubling it clears the fraction and gives the residual squared plus twice lambda times the absolute weight. This is the integer form used in the exercises.
+O objetivo completo é um meio do resíduo ao quadrado mais a penalidade L1. Dobrá-lo elimina a fração e dá o resíduo ao quadrado mais duas vezes lambda vezes o valor absoluto do peso. Esta é a forma inteira usada nos exercícios.
 
-The three sections form one chain: the first names the object, the second carries out the computation and the third reads the result in context.
+As três seções formam uma cadeia: a primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto.
 
-A complete answer names the relation, substitutes the quantities in the question and states the result in the language of the concept. Where a second computation is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui as quantidades da questão e enuncia o resultado na linguagem do conceito. Quando um segundo cálculo estiver disponível, compare os dois resultados antes de prosseguir.

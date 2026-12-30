@@ -1,29 +1,29 @@
 [
   {
-    "label": "Entropy pressure and volume derivatives via Maxwell relations",
-    "section": "Entropy pressure and volume derivatives via Maxwell relations",
+    "label": "Derivadas de entropia em relação à pressão e ao volume via relações de Maxwell",
+    "section": "Derivadas da entropia em relação à pressão e ao volume via relações de Maxwell",
     "subgoals": [
-      "Derive all four Maxwell relations from mixed second partials of U, H, F and G",
-      "Replace unmeasurable entropy derivatives (dS/dV)_T and (dS/dP)_T with P-V-T slopes",
-      "Verify sign and dimensional consistency of each Maxwell identity"
+      "Deduzir as quatro relações de Maxwell a partir das derivadas parciais mistas de U, H, F e G",
+      "Substituir as derivadas de entropia não mensuráveis (dS/dV)_T e (dS/dP)_T por inclinações P-V-T",
+      "Verificar a consistência de sinal e dimensional de cada identidade de Maxwell"
     ]
   },
   {
-    "label": "Internal energy volume derivative and thermodynamic equation of state",
-    "section": "Internal energy volume derivative and thermodynamic equation of state",
+    "label": "Derivada da energia interna em relação ao volume e equação de estado termodinâmica",
+    "section": "Derivada da energia interna em relação ao volume e equação de estado termodinâmica",
     "subgoals": [
-      "Apply (dU/dV)_T = T(dP/dT)_V - P to compute internal pressure of any fluid",
-      "Prove (dU/dV)_T = 0 for an ideal gas and (dU/dV)_T = a n^2 / V^2 for a van der Waals gas",
-      "Evaluate (dH/dP)_T = V - T(dV/dT)_P using the Gibbs Maxwell relation"
+      "Aplicar (dU/dV)_T = T(dP/dT)_V - P para calcular a pressão interna de qualquer fluido",
+      "Provar que (dU/dV)_T = 0 para um gás ideal e que (dU/dV)_T = a n^2 / V^2 para um gás de van der Waals",
+      "Calcular (dH/dP)_T = V - T(dV/dT)_P usando a relação de Maxwell de Gibbs"
     ]
   },
   {
-    "label": "Isothermal entropy change of real and ideal gases",
-    "section": "Isothermal entropy change of real and ideal gases",
+    "label": "Variação isotérmica de entropia de gases reais e ideais",
+    "section": "Variação isotérmica de entropia de gases reais e ideais",
     "subgoals": [
-      "Integrate (dS/dV)_T = (dP/dT)_V to find isothermal entropy changes from equations of state",
-      "Evaluate Delta S_T = -alpha V Delta P for a compressed solid or liquid",
-      "Compute isothermal heat transfer Q_rev = T Delta S_T from measured thermal expansivity"
+      "Integrar (dS/dV)_T = (dP/dT)_V para encontrar variações isotérmicas de entropia a partir de equações de estado",
+      "Calcular Delta S_T = -alpha V Delta P para um sólido ou líquido comprimido",
+      "Calcular a transferência de calor isotérmica Q_rev = T Delta S_T a partir da expansividade térmica medida"
     ]
   }
 ]

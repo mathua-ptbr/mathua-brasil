@@ -1,29 +1,29 @@
 [
   {
-    "label": "The error estimate",
-    "section": "The error estimate",
+    "label": "A estimativa de erro",
+    "section": "A estimativa de erro",
     "subgoals": [
-      "Compare the embedded pair",
-      "Scale by the solution",
-      "Form the error ratio"
+      "Comparar o par embutido",
+      "Escalar pela solução",
+      "Formar a razão de erro"
     ]
   },
   {
-    "label": "The controller",
-    "section": "The controller",
+    "label": "O controlador",
+    "section": "O controlador",
     "subgoals": [
-      "Apply the power law",
-      "Include the safety factor",
-      "Clamp the step"
+      "Aplicar a lei de potência",
+      "Incluir o fator de segurança",
+      "Limitar o passo"
     ]
   },
   {
-    "label": "Stability ceiling",
-    "section": "Stability ceiling",
+    "label": "Teto de estabilidade",
+    "section": "Teto de estabilidade",
     "subgoals": [
-      "Identify the fast mode",
-      "Compare the two ceilings",
-      "Explain the removed limit"
+      "Identificar o modo rápido",
+      "Comparar os dois tetos",
+      "Explicar o limite removido"
     ]
   }
 ]

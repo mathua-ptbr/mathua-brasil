@@ -1,29 +1,29 @@
-# Integrals of absolute values
+# Integrais de valores absolutos
 
-An absolute value removes a sign, so integrate it by splitting at the point where the expression inside is zero.
+Um valor absoluto remove um sinal, então integre-o dividindo no ponto em que a expressão dentro dele é zero.
 
-## Where the sign changes
+## Onde o sinal muda
 
-The expression inside the absolute value changes sign at its zero. Split the integral there.
+A expressão dentro do valor absoluto muda de sinal em seu zero. Divida a integral nesse ponto.
 
-On the negative side, \(|x|=-x\). On the positive side, \(|x|=x\).
+No lado negativo, \(|x|=-x\). No lado positivo, \(|x|=x\).
 
-The split point is not optional, because the formula changes there.
+O ponto de divisão não é opcional, porque a fórmula muda nele.
 
-## Symmetry
+## Simetria
 
-For an even integrand, the integral over \([-a,a]\) is twice the integral over \([0,a]\) or \([-a,0]\) if the function is even.
+Para um integrando par, a integral em \([-a,a]\) é o dobro da integral em \([0,a]\) ou \([-a,0]\) se a função for par.
 
-\(|x|\) is even, so \(\int_{-a}^{a}|x|dx=a^2\).
+\(|x|\) é par, então \(\int_{-a}^{a}|x|dx=a^2\).
 
-Symmetry can save work, but only when the integrand is genuinely even.
+A simetria pode economizar trabalho, mas apenas quando o integrando é genuinamente par.
 
-## Checking the area
+## Verificando a área
 
-The integral of \(|x|\) is an area, so it cannot be negative. A negative answer signals a sign error in the piece.
+A integral de \(|x|\) é uma área, então não pode ser negativa. Uma resposta negativa sinaliza um erro de sinal na parte.
 
-Sketching the V-shape makes the two triangles visible and checks the arithmetic.
+Esboçar a forma de V torna os dois triângulos visíveis e verifica a aritmética.
 
-The same splitting idea handles \(|x-c|\) after a shift.
+A mesma ideia de divisão trata \(|x-c|\) após um deslocamento.
 
-A shifted absolute value \(|x-c|\) splits at \(c\). Shifting does not change the area of the corresponding triangles.
+Um valor absoluto deslocado \(|x-c|\) divide-se em \(c\). O deslocamento não altera a área dos triângulos correspondentes.

@@ -1,15 +1,15 @@
-# Convergence of double series
+# Convergência de séries duplas
 
-## Sums over a grid
+## Somas sobre uma grade
 
-A double series sums \(a_{mn}\) over the grid of positive integers. Taking \(a_{mn} = 2^{-m-n}\), the two-by-two block totals \(0.75 \times 0.75 = 0.5625\) while the full grid totals 1. Each larger square block adds the missing outer row and column, so the block totals increase toward the limit.
+Uma série dupla soma \(a_{mn}\) sobre a grade dos inteiros positivos. Tomando \(a_{mn} = 2^{-m-n}\), os totais dos blocos dois a dois são \(0,75 \times 0,75 = 0,5625\), enquanto a grade completa totaliza 1. Cada bloco quadrado maior acrescenta a linha e a coluna externas que faltavam, de modo que os totais dos blocos aumentam em direção ao limite.
 
-## Absolute convergence
+## Convergência absoluta
 
-Absolute convergence means \(\sum |a_{mn}|\) is finite. Then every exhaustion of the grid gives the same total. With \(a_{mn} = (-1)^{m+n}2^{-m-n}\) the absolute sum is 1. The signed sum separates into the square of \(\sum (-1)^m 2^{-m} = -1/3\), giving \(1/9\). The order of summation cannot change it.
+Convergência absoluta significa que \(\sum |a_{mn}|\) é finita. Então toda exaustão da grade fornece o mesmo total. Com \(a_{mn} = (-1)^{m+n}2^{-m-n}\), a soma absoluta é 1. A soma com sinais se separa no quadrado de \(\sum (-1)^m 2^{-m} = -1/3\), resultando em \(1/9\). A ordem de soma não pode alterá-la.
 
-## Separating the factors
+## Separando os fatores
 
-When \(a_{mn} = b_m c_n\) and both factor series converge absolutely, the double sum is the product of the sums. With \(b_m = 3^{-m}\) and \(c_n = 2^{-n}\) the factors total \(1/2\) and 1, so the grid totals 0.5. The two-by-two block gives \(0.4444 \times 0.75 = 0.3333\), on the way to that value.
+Quando \(a_{mn} = b_m c_n\) e ambas as séries fatoriais convergem absolutamente, a soma dupla é o produto das somas. Com \(b_m = 3^{-m}\) e \(c_n = 2^{-n}\), os fatores totalizam \(1/2\) e 1, então a grade totaliza 0,5. O bloco dois a dois dá \(0,4444 \times 0,75 = 0,3333\), a caminho desse valor.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando há um segundo método disponível, compare os dois resultados antes de prosseguir.

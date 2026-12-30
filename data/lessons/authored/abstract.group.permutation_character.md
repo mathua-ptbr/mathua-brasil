@@ -1,21 +1,21 @@
-# Permutation characters
+# Caracteres de permutação
 
-A permutation character records the fixed points of each group element. Its inner product with the trivial character counts orbits.
+Um caractere de permutação registra os pontos fixos de cada elemento do grupo. Seu produto interno com o caractere trivial conta as órbitas.
 
-## Definition
+## Definição
 
-The character of a permutation representation evaluated at an element is the number of points that element fixes.
+O caractere de uma representação de permutação calculado em um elemento é o número de pontos que esse elemento fixa.
 
-## Orbits
+## Órbitas
 
-The multiplicity of the trivial character equals the number of orbits of the action.
+A multiplicidade do caractere trivial é igual ao número de órbitas da ação.
 
-## Cycles
+## Ciclos
 
-A \(k\)-cycle acting on \(n\) points fixes exactly \(n-k\) of them.
+Um \(k\)-ciclo agindo sobre \(n\) pontos fixa exatamente \(n-k\) deles.
 
-To check your understanding, evaluate on elements, take the inner product and count moved points.
+Para verificar seu entendimento, calcule o valor nos elementos, faça o produto interno e conte os pontos movidos.
 
-Permutation characters connect actions to representation theory.
+Os caracteres de permutação conectam ações à teoria de representações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

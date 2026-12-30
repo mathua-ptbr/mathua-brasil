@@ -1,29 +1,29 @@
 [
   {
-    "label": "Remainder bound",
-    "section": "What is Leibniz’s criterion used for",
+    "label": "Cota do resto",
+    "section": "Para que serve o critério de Leibniz",
     "subgoals": [
-      "Bound |R(n)| by a(n+1)",
-      "Stop (-1)^n/n at n = 10 to 1/11",
-      "Stop (-1)^n/n^2 at n = 5 to 1/36"
+      "Limitar |R(n)| por a(n+1)",
+      "Truncar (-1)^n/n em n = 10 até 1/11",
+      "Truncar (-1)^n/n^2 em n = 5 até 1/36"
     ]
   },
   {
-    "label": "Leibniz criterion refresher",
-    "section": "What is Leibniz’s criterion used for",
+    "label": "Revisão do critério de Leibniz",
+    "section": "Para que serve o critério de Leibniz",
     "subgoals": [
-      "Require decreasing null sequence",
-      "Confirm alternation",
-      "License the remainder bound"
+      "Exigir sequência decrescente que tende a zero",
+      "Confirmar a alternância",
+      "Justificar a cota do resto"
     ]
   },
   {
-    "label": "Worked remainder examples",
-    "section": "Example",
+    "label": "Exemplos resolvidos de resto",
+    "section": "Exemplo",
     "subgoals": [
-      "Truncate the worked series at n = 10",
-      "Identify the first omitted term",
-      "Report the numeric bound"
+      "Truncar a série do exemplo em n = 10",
+      "Identificar o primeiro termo omitido",
+      "Informar a cota numérica"
     ]
   }
 ]

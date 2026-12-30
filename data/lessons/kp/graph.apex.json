@@ -1,29 +1,29 @@
 [
   {
-    "label": "One vertex away from planar",
-    "section": "One vertex away from planar",
+    "label": "A um vértice de ser planar",
+    "section": "A um vértice de ser planar",
     "subgoals": [
-      "Delete a vertex and test planarity",
-      "Recognise a planar graph as apex",
-      "Check \\(K_5\\) by deleting one vertex"
+      "Remover um vértice e testar a planaridade",
+      "Reconhecer um grafo planar como apex",
+      "Verificar \\(K_5\\) removendo um vértice"
     ]
   },
   {
-    "label": "The edge budget",
-    "section": "The edge budget",
+    "label": "O orçamento de arestas",
+    "section": "O orçamento de arestas",
     "subgoals": [
-      "Apply the planar bound after deletion",
-      "Add the deleted vertex's edges",
-      "Compare with the apex bound"
+      "Aplicar o limite planar após a remoção",
+      "Somar as arestas do vértice removido",
+      "Comparar com o limite de apex"
     ]
   },
   {
-    "label": "Obstructions",
-    "section": "Obstructions",
+    "label": "Obstruções",
+    "section": "Obstruções",
     "subgoals": [
-      "Close the class under minors",
-      "Describe the planar plus one cone",
-      "Place apex graphs in the minor order"
+      "Fechar a classe sob menores",
+      "Descrever o planar mais um cone",
+      "Posicionar grafos apex na ordem de menores"
     ]
   }
 ]

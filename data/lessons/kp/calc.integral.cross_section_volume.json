@@ -1,48 +1,48 @@
 [
   {
-    "label": "Slicing the solid",
-    "section": "Slicing the solid",
+    "label": "Fatiando o sólido",
+    "section": "Fatiando o sólido",
     "subgoals": [
-      "State the volume integral",
-      "Write the area of a section",
-      "Compute a volume"
+      "Enunciar a integral de volume",
+      "Escrever a área de uma seção",
+      "Calcular um volume"
     ],
     "visual": {
       "type": "solid3d",
-      "title": "A solid sliced into disks",
-      "caption": "Drag to turn the solid. Each slice at the cut is a disk of radius r(x), and the volume is the integral of those disk areas along the axis.",
+      "title": "Um sólido fatiado em discos",
+      "caption": "Arraste para girar o sólido. Cada fatia no corte é um disco de raio r(x), e o volume é a integral dessas áreas de disco ao longo do eixo.",
       "params": {
         "cut": 2,
         "showCut": true
       },
       "predict": {
-        "question": "Move the cut to where the body is widest. What happens to the cross-section area there?",
+        "question": "Mova o corte para onde o corpo é mais largo. O que acontece com a área da seção transversal ali?",
         "options": [
-          "It is largest there",
-          "It is smallest there",
-          "It is the same everywhere"
+          "Ela é maior ali",
+          "Ela é menor ali",
+          "Ela é a mesma em todos os pontos"
         ],
         "answer": 0,
-        "explain": "The slice is a disk of radius r(x), so its area is largest where the profile is widest."
+        "explain": "A fatia é um disco de raio r(x), então sua área é maior onde o perfil é mais largo."
       }
     }
   },
   {
-    "label": "The integral of the area",
-    "section": "The integral of the area",
+    "label": "A integral da área",
+    "section": "A integral da área",
     "subgoals": [
-      "Relate it to solids of revolution",
-      "Express the area in the axis variable",
-      "Identify the curve supplying the side"
+      "Relacioná-la a sólidos de revolução",
+      "Expressar a área na variável do eixo",
+      "Identificar a curva que fornece a lateral"
     ]
   },
   {
-    "label": "Choosing the axis",
-    "section": "Choosing the axis",
+    "label": "Escolhendo o eixo",
+    "section": "Escolhendo o eixo",
     "subgoals": [
-      "Slice perpendicular to the axis you integrate",
-      "Swap the axis when it helps",
-      "Say why the orientation is given"
+      "Fatiar perpendicularmente ao eixo que você integra",
+      "Trocar o eixo quando for conveniente",
+      "Explicar por que a orientação é dada"
     ]
   }
 ]

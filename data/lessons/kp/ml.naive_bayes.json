@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conditional independence",
-    "section": "Conditional independence",
+    "label": "Independência condicional",
+    "section": "Independência condicional",
     "subgoals": [
-      "Explain the main idea of conditional independence",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da independência condicional",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Estimation and smoothing",
-    "section": "Estimation and smoothing",
+    "label": "Estimação e suavização",
+    "section": "Estimação e suavização",
     "subgoals": [
-      "Explain the main idea of estimation and smoothing",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da estimação e suavização",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Parameter counts",
-    "section": "Parameter counts",
+    "label": "Contagem de parâmetros",
+    "section": "Contagem de parâmetros",
     "subgoals": [
-      "Explain the main idea of parameter counts",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da contagem de parâmetros",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

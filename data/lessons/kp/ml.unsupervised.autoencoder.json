@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bottleneck",
-    "section": "The bottleneck",
+    "label": "O gargalo",
+    "section": "O gargalo",
     "subgoals": [
-      "State the relation behind autoencoders",
-      "Identify the data in the bottleneck",
-      "Carry out the the bottleneck step"
+      "Enunciar a relação por trás dos autoencoders",
+      "Identificar os dados no gargalo",
+      "Executar a etapa do gargalo"
     ]
   },
   {
-    "label": "Parameters",
-    "section": "Parameters",
+    "label": "Parâmetros",
+    "section": "Parâmetros",
     "subgoals": [
-      "State the relation behind autoencoders",
-      "Identify the data in parameters",
-      "Carry out the parameters step"
+      "Enunciar a relação por trás dos autoencoders",
+      "Identificar os dados nos parâmetros",
+      "Executar a etapa dos parâmetros"
     ]
   },
   {
-    "label": "Reconstruction loss",
-    "section": "Reconstruction loss",
+    "label": "Perda de reconstrução",
+    "section": "Perda de reconstrução",
     "subgoals": [
-      "State the relation behind autoencoders",
-      "Identify the data in reconstruction loss",
-      "Carry out the reconstruction loss step"
+      "Enunciar a relação por trás dos autoencoders",
+      "Identificar os dados na perda de reconstrução",
+      "Executar a etapa da perda de reconstrução"
     ]
   }
 ]

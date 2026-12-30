@@ -1,29 +1,29 @@
 [
   {
-    "label": "Quadratic interpolation",
-    "section": "Quadratic interpolation",
+    "label": "Interpolação quadrática",
+    "section": "Interpolação quadrática",
     "subgoals": [
-      "Fit a quadratic through three points",
-      "Compute the leading coefficient",
-      "Evaluate the interpolating quadratic"
+      "Ajustar uma parábola por três pontos",
+      "Calcular o coeficiente líder",
+      "Calcular o valor da quadrática interpoladora"
     ]
   },
   {
-    "label": "Three starting points",
-    "section": "Three starting points",
+    "label": "Três pontos iniciais",
+    "section": "Três pontos iniciais",
     "subgoals": [
-      "State the number of initial points",
-      "Compare with the secant method",
-      "Choose the nearer root"
+      "Indicar o número de pontos iniciais",
+      "Comparar com o método da secante",
+      "Escolher a raiz mais próxima"
     ]
   },
   {
-    "label": "Complex roots",
-    "section": "Complex roots",
+    "label": "Raízes complexas",
+    "section": "Raízes complexas",
     "subgoals": [
-      "Interpret the discriminant",
-      "Explain the complex-root advantage",
-      "Keep the iteration stable"
+      "Interpretar o discriminante",
+      "Explicar a vantagem das raízes complexas",
+      "Manter a iteração estável"
     ]
   }
 ]

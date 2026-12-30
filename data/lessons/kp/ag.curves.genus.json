@@ -1,29 +1,29 @@
 [
   {
-    "label": "Genus as differential and cohomology dimension",
-    "section": "Definitions and hypotheses",
+    "label": "Gênero como dimensão diferencial e cohomológica",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define genus by dimension of holomorphic differentials",
-      "Relate genus to canonical degree 2g minus 2",
-      "Distinguish arithmetic genus from geometric genus"
+      "Definir gênero pela dimensão dos diferenciais holomorfos",
+      "Relacionar o gênero ao grau canônico 2g menos 2",
+      "Distinguir gênero aritmético de gênero geométrico"
     ]
   },
   {
-    "label": "Plane curve formula and Riemann-Hurwitz",
-    "section": "Theorem and proof",
+    "label": "Fórmula de curva plana e Riemann-Hurwitz",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Derive the genus formula for smooth plane curves",
-      "State and apply Riemann-Hurwitz for branched covers",
-      "Show genus zero curves are isomorphic to P^1"
+      "Deduzir a fórmula do gênero para curvas planas lisas",
+      "Enunciar e aplicar Riemann-Hurwitz para recobrimentos ramificados",
+      "Mostrar que curvas de gênero zero são isomorfas a P^1"
     ]
   },
   {
-    "label": "Quartic genus and nodal cubic arithmetic drop",
-    "section": "Worked example and failure modes",
+    "label": "Gênero da quártica e queda aritmética da cúbica nodal",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the genus of a smooth plane quartic as three",
-      "Apply Riemann-Hurwitz to a double cover with six branch points",
-      "Compute geometric genus of a nodal cubic after subtracting delta one"
+      "Calcular o gênero de uma quártica plana lisa como três",
+      "Aplicar Riemann-Hurwitz a um recobrimento duplo com seis pontos de ramificação",
+      "Calcular o gênero geométrico de uma cúbica nodal após subtrair delta um"
     ]
   }
 ]

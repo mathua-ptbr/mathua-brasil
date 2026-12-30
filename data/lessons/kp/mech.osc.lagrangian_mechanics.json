@@ -1,29 +1,29 @@
 [
   {
-    "label": "Building the Lagrangian in generalized coordinates",
-    "section": "Building the Lagrangian in generalized coordinates",
+    "label": "Construindo a lagrangiana em coordenadas generalizadas",
+    "section": "Construindo a lagrangiana em coordenadas generalizadas",
     "subgoals": [
-      "Evaluate L = T - U numerically at a given state (q, q-dot) in Cartesian or polar coordinates",
-      "Express L for constrained systems such as Atwood machines, beads on wires or pendulums",
-      "Distinguish Lagrangian L = T - U from total mechanical energy E = T + U"
+      "Calcular numericamente L = T - U em um dado estado (q, q-ponto) em coordenadas cartesianas ou polares",
+      "Expressar L para sistemas com vínculos, como máquinas de Atwood, contas em arames ou pêndulos",
+      "Distinguir a lagrangiana L = T - U da energia mecânica total E = T + U"
     ]
   },
   {
-    "label": "Canonical momenta and Euler-Lagrange equations of motion",
-    "section": "Canonical momenta and Euler-Lagrange equations of motion",
+    "label": "Momentos canônicos e equações de movimento de Euler-Lagrange",
+    "section": "Momentos canônicos e equações de movimento de Euler-Lagrange",
     "subgoals": [
-      "Compute canonical momentum p_j = partial L / partial q_j-dot for linear and angular coordinates",
-      "Compute generalized force partial L / partial q_j and solve the Euler-Lagrange equation for q-double-dot",
-      "Verify that polar Euler-Lagrange equations recover a_r = r-double-dot - r theta-dot^2 automatically"
+      "Calcular o momento canônico p_j = derivada parcial de L / derivada parcial de q_j-ponto para coordenadas lineares e angulares",
+      "Calcular a força generalizada derivada parcial de L / derivada parcial de q_j e resolver a equação de Euler-Lagrange para q-dois-pontos",
+      "Verificar que as equações de Euler-Lagrange em coordenadas polares recuperam a_r = r-dois-pontos - r theta-ponto^2 automaticamente"
     ]
   },
   {
-    "label": "Coupled constrained systems without reaction forces",
-    "section": "Coupled constrained systems without reaction forces",
+    "label": "Sistemas acoplados com vínculos sem forças de reação",
+    "section": "Sistemas acoplados com vínculos sem forças de reação",
     "subgoals": [
-      "Derive acceleration of a block sliding on a movable wedge or a pendulum on a cart via L",
-      "Use gauge invariance (adding dF/dt to L) to verify equivalence of two Lagrangians",
-      "Check units of every term in L (joules) and p_j (kg m/s or kg m^2/s)"
+      "Deduzir a aceleração de um bloco deslizando sobre uma cunha móvel ou de um pêndulo sobre um carrinho via L",
+      "Usar a invariância de gauge (adicionar dF/dt a L) para verificar a equivalência de duas lagrangianas",
+      "Conferir as unidades de cada termo em L (joules) e p_j (kg m/s ou kg m^2/s)"
     ]
   }
 ]

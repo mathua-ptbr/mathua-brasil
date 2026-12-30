@@ -1,29 +1,29 @@
 [
   {
-    "label": "Relaxation",
-    "section": "Relaxation",
+    "label": "Relaxamento",
+    "section": "Relaxamento",
     "subgoals": [
-      "State the governing relation for bellman-ford shortest paths",
-      "Identify the quantities in the relaxation step",
-      "Carry out the relaxation computation"
+      "Enunciar a relação que rege os caminhos mínimos no algoritmo de Bellman-Ford",
+      "Identificar as grandezas na etapa de relaxamento",
+      "Executar o cálculo do relaxamento"
     ]
   },
   {
-    "label": "Negative cycles",
-    "section": "Negative cycles",
+    "label": "Ciclos negativos",
+    "section": "Ciclos negativos",
     "subgoals": [
-      "State the governing relation for bellman-ford shortest paths",
-      "Identify the quantities in the negative cycles step",
-      "Carry out the negative cycles computation"
+      "Enunciar a relação que rege os caminhos mínimos no algoritmo de Bellman-Ford",
+      "Identificar as grandezas na etapa de ciclos negativos",
+      "Executar o cálculo dos ciclos negativos"
     ]
   },
   {
-    "label": "Path length",
-    "section": "Path length",
+    "label": "Comprimento do caminho",
+    "section": "Comprimento do caminho",
     "subgoals": [
-      "State the governing relation for bellman-ford shortest paths",
-      "Identify the quantities in the path length step",
-      "Carry out the path length computation"
+      "Enunciar a relação que rege os caminhos mínimos no algoritmo de Bellman-Ford",
+      "Identificar as grandezas na etapa de comprimento do caminho",
+      "Executar o cálculo do comprimento do caminho"
     ]
   }
 ]

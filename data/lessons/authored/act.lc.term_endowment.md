@@ -1,46 +1,46 @@
-# Term, pure endowment and endowment insurances
+# Seguro temporário, dotal puro e seguro dotal
 
-Term insurance covers death only within a specified number of years, while a pure endowment pays only if the insured survives to the end of the term. Combining the two gives endowment insurance, which pays at the earlier of death and maturity. These three contracts isolate the mortality and survivorship components of life insurance and let actuaries price temporary protection, savings vehicles and combinations.
+O seguro temporário cobre apenas o falecimento dentro de um número especificado de anos, enquanto um dotal puro paga somente se o segurado sobreviver até o fim do prazo. Combinando os dois, obtém-se o seguro dotal, que paga no que ocorrer primeiro entre o falecimento e o vencimento. Esses três contratos isolam as componentes de mortalidade e de sobrevivência do seguro de vida e permitem que os atuários precifiquem proteção temporária, veículos de poupança e combinações.
 
-## Term insurance as a discounted death benefit
+## Seguro temporário como benefício por morte descontado
 
-An $n$-year term insurance on a life aged $x$ pays one unit at the end of the year of death if death occurs within $n$ years, so its present value is $Z=v^{K_x+1}\mathbf{1}_{K_x<n}$ and its actuarial present value is $A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}\,{}_k p_x\,q_{x+k}$. Under constant annual survival $p$ and $q=1-p$, this finite geometric sum is $qv\,\frac{1-(pv)^n}{1-pv}$. The term value increases with $n$ and with $q$, and decreases as the interest rate rises because claims are discounted more heavily.
+Um seguro temporário de $n$ anos sobre uma vida com idade $x$ paga uma unidade no fim do ano do falecimento se este ocorrer dentro de $n$ anos, de modo que seu valor presente é $Z=v^{K_x+1}\mathbf{1}_{K_x<n}$ e seu valor presente atuarial é $A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}\,{}_k p_x\,q_{x+k}$. Sob sobrevivência anual constante $p$ e $q=1-p$, essa soma geométrica finita é $qv\,\frac{1-(pv)^n}{1-pv}$. O valor do temporário aumenta com $n$ e com $q$, e diminui à medida que a taxa de juros sobe, porque os sinistros são descontados com mais intensidade.
 
-## Pure endowment present value
+## Valor presente do dotal puro
 
-A pure endowment of term $n$ pays one unit at time $n$ only if the life survives, so its present value is $v^n\mathbf{1}_{T_x>n}$ and its expectation is $A_{x:\overline{n}|}^{\,1}=\mathrm{E}[v^n\mathbf{1}_{K_x\ge n}]=v^n\,{}_n p_x$. Under constant survival this is $(pv)^n$. The symbol is often written ${}_n E_x$. Unlike term insurance, the pure endowment increases with survival and is not affected by the timing of deaths before $n$; it is essentially a zero-coupon bond with survival probability attached.
+Um dotal puro de prazo $n$ paga uma unidade no tempo $n$ somente se a vida sobreviver, de modo que seu valor presente é $v^n\mathbf{1}_{T_x>n}$ e sua esperança é $A_{x:\overline{n}|}^{\,1}=\mathrm{E}[v^n\mathbf{1}_{K_x\ge n}]=v^n\,{}_n p_x$. Sob sobrevivência constante, isso é $(pv)^n$. O símbolo costuma ser escrito ${}_n E_x$. Diferentemente do seguro temporário, o dotal puro aumenta com a sobrevivência e não é afetado pelo momento dos falecimentos antes de $n$; trata-se essencialmente de um título de cupom zero com a probabilidade de sobrevivência associada.
 
-## Endowment insurance combining term and pure endowment
+## Seguro dotal combinando temporário e dotal puro
 
-An $n$-year endowment insurance pays one unit at the end of the year of death if death occurs within $n$ years and otherwise pays one unit at maturity if the life survives $n$ years. By partitioning the outcomes, $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+A_{x:\overline{n}|}^{\,1}=A^1_{x:\overline{n}|}+v^n{}_n p_x$. Endowment insurance combines decreasing term protection with increasing pure endowment savings, so its value lies between the term value and one. For constant survival it equals $qv(1-(pv)^n)/(1-pv)+(pv)^n$, which tends to one as $n\to\infty$ if $p>0$ and the contract becomes a deferred whole-life insurance.
+Um seguro dotal de $n$ anos paga uma unidade no fim do ano do falecimento se este ocorrer dentro de $n$ anos e, caso contrário, paga uma unidade no vencimento se a vida sobreviver $n$ anos. Particionando os resultados, $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+A_{x:\overline{n}|}^{\,1}=A^1_{x:\overline{n}|}+v^n{}_n p_x$. O seguro dotal combina proteção temporária decrescente com poupança de dotal puro crescente, de modo que seu valor fica entre o valor do temporário e um. Sob sobrevivência constante, ele é igual a $qv(1-(pv)^n)/(1-pv)+(pv)^n$, que tende a um quando $n\to\infty$ se $p>0$, e o contrato se torna um seguro de vida inteira diferido.
 
-## Definition and notation
+## Definição e notação
 
-For a life aged $x$ and integer term $n\ge1$, the $n$-year term insurance present value is $A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}{}_k p_x q_{x+k}$, the $n$-year pure endowment is $A_{x:\overline{n}|}^{\,1}=v^n{}_n p_x$, and the $n$-year endowment insurance is $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+A_{x:\overline{n}|}^{\,1}$. The pure endowment notation $v^n{}_n p_x$ requires $n$ to be a nonnegative integer and $i>-1$ so $v=1/(1+i)$ is defined and positive.
+Para uma vida com idade $x$ e prazo inteiro $n\ge1$, o valor presente do seguro temporário de $n$ anos é $A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}{}_k p_x q_{x+k}$, o dotal puro de $n$ anos é $A_{x:\overline{n}|}^{\,1}=v^n{}_n p_x$, e o seguro dotal de $n$ anos é $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+A_{x:\overline{n}|}^{\,1}$. A notação do dotal puro $v^n{}_n p_x$ exige que $n$ seja um inteiro não negativo e $i>-1$, para que $v=1/(1+i)$ esteja definido e seja positivo.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Term insurance pays at the end of the policy year of death and pays nothing if death occurs after year $n$.
-- A pure endowment pays a lump sum at exact time $n$ only when the insured is alive then, with no earlier death benefit.
-- Endowment insurance splits the benefit between death within the term and survival to maturity without overlap.
-- For the closed forms, annual survival $p$ is constant and $0\le p<1$ with $v=1/(1+i)$ and $i>-1$.
+- O seguro temporário paga no fim do ano da apólice em que ocorre o falecimento e não paga nada se o falecimento ocorrer após o ano $n$.
+- Um dotal puro paga uma quantia única no tempo exato $n$ somente quando o segurado está vivo nesse momento, sem benefício por morte anterior.
+- O seguro dotal divide o benefício entre falecimento dentro do prazo e sobrevivência ao vencimento, sem sobreposição.
+- Para as formas fechadas, a sobrevivência anual $p$ é constante e $0\le p<1$, com $v=1/(1+i)$ e $i>-1$.
 
-## Derivation
+## Dedução
 
-Partition the curtate lifetime events into $K_x=k$ for $k=0,\dots,n-1$ and $K_x\ge n$. On the first events the term insurance pays $v^{k+1}$; summing those contributions gives $A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}{}_k p_x q_{x+k}$. Under constant survival ${}_k p_x=p^k$, so the sum is $qv\sum_{k=0}^{n-1}(pv)^k=qv(1-(pv)^n)/(1-pv)$. On the survival event the pure endowment pays $v^n$ with probability ${}_n p_x=p^n$, giving $(pv)^n$. Adding the disjoint event expectations gives the endowment insurance value.
+Particione os eventos de tempo de vida discreto em $K_x=k$ para $k=0,\dots,n-1$ e $K_x\ge n$. Nos primeiros eventos, o seguro temporário paga $v^{k+1}$; somando essas contribuições, obtém-se $A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}{}_k p_x q_{x+k}$. Sob sobrevivência constante, ${}_k p_x=p^k$, de modo que a soma é $qv\sum_{k=0}^{n-1}(pv)^k=qv(1-(pv)^n)/(1-pv)$. No evento de sobrevivência, o dotal puro paga $v^n$ com probabilidade ${}_n p_x=p^n$, resultando em $(pv)^n$. Somando as esperanças dos eventos disjuntos, obtém-se o valor do seguro dotal.
 
-## Worked example
+## Exemplo resolvido
 
-Let $p=0.9$, $i=0.05$ and $n=5$. Then $v=20/21=0.952381$ and $pv=6/7=0.857143$. The term insurance value is $A^1_{x:\overline{5}|}=0.1(0.952381)(1-(0.857143)^5)/(1-0.857143)$. Since $(6/7)^5=0.462664$, this equals $0.095238(0.537336)/0.142857=0.358224$. The pure endowment is ${}_5 E_x=(6/7)^5=0.462664$. Therefore the five-year endowment insurance is $0.358224+0.462664=0.820888$. As a check, the values sum to less than one and exceed the term value by the survival payment.
+Sejam $p=0.9$, $i=0.05$ e $n=5$. Então $v=20/21=0.952381$ e $pv=6/7=0.857143$. O valor do seguro temporário é $A^1_{x:\overline{5}|}=0.1(0.952381)(1-(0.857143)^5)/(1-0.857143)$. Como $(6/7)^5=0.462664$, isso é igual a $0.095238(0.537336)/0.142857=0.358224$. O dotal puro é ${}_5 E_x=(6/7)^5=0.462664$. Portanto, o seguro dotal de cinco anos é $0.358224+0.462664=0.820888$. Como verificação, os valores somam menos que um e excedem o valor do temporário pelo pagamento de sobrevivência.
 
-## Counterexample
+## Contraexemplo
 
-A common misuse is to apply the term formula to a whole-life policy or to let $n$ be non-integer without defining fractional timing. More fundamentally, the decomposition $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+A_{x:\overline{n}|}^{\,1}$ fails if an endowment contract pays both a death benefit and a maturity benefit on the same event, for example a return-of-premium rider. It also fails for a contract where the death benefit is paid at the moment of death and the maturity benefit is paid at the year end because the two components then use different discount timing conventions. The algebraic additivity relies on the events being disjoint and each paying exactly once.
+Um erro comum é aplicar a fórmula do temporário a uma apólice de vida inteira ou permitir que $n$ seja não inteiro sem definir a temporização fracionária. Mais fundamentalmente, a decomposição $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+A_{x:\overline{n}|}^{\,1}$ falha se um contrato dotal pagar tanto um benefício por morte quanto um benefício de vencimento no mesmo evento, por exemplo, uma cláusula de devolução de prêmios. Ela também falha para um contrato em que o benefício por morte é pago no momento do falecimento e o benefício de vencimento é pago no fim do ano, porque as duas componentes usam então convenções diferentes de temporização de desconto. A aditividade algébrica depende de os eventos serem disjuntos e de cada um pagar exatamente uma vez.
 
-## Common mistake
+## Erro comum
 
-Students often confuse a pure endowment with an endowment insurance. The pure endowment pays only on survival to $n$ and has value $v^n{}_n p_x$, while the endowment insurance also pays on death within $n$ and is strictly larger. Another frequent error is to write the term insurance as $A_x(1-p^n)$ or to discount the pure endowment without multiplying by survival probability. For $p=0.9$, $i=0.05$, $n=5$, $v^5=0.783526$ is much larger than $(pv)^5=0.462664$ because the former omits the probability of living five years.
+Os estudantes frequentemente confundem um dotal puro com um seguro dotal. O dotal puro paga apenas na sobrevivência até $n$ e tem valor $v^n{}_n p_x$, enquanto o seguro dotal também paga em caso de falecimento dentro de $n$ e é estritamente maior. Outro erro frequente é escrever o seguro temporário como $A_x(1-p^n)$ ou descontar o dotal puro sem multiplicar pela probabilidade de sobrevivência. Para $p=0.9$, $i=0.05$, $n=5$, $v^5=0.783526$ é muito maior que $(pv)^5=0.462664$, porque o primeiro omite a probabilidade de viver cinco anos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Whole-life insurance present value. It provides the foundation for Variance of insurance present value and rule of moments and Multiple-decrement models and associated single decrements.
+Esta aula se baseia em Valor presente do seguro de vida inteira. Ela fornece a base para Variância do valor presente do seguro e regra dos momentos e Modelos de múltiplos decrementos e decrementos únicos associados.

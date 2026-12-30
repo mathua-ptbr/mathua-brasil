@@ -1,45 +1,45 @@
-# Order-statistic augmented search trees
+# Árvores de busca aumentadas com estatísticas de ordem
 
-Storing subtree sizes at each node of a balanced BST supports k-th smallest selection and key rank queries in O(log n) time. This lesson develops Order-statistic augmented search trees by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Armazenar os tamanhos das subárvores em cada nó de uma árvore binária de busca balanceada permite a seleção do k-ésimo menor elemento e consultas de classificação de chave em tempo O(log n). Esta lição desenvolve as árvores de busca aumentadas com estatísticas de ordem fixando as definições, com foco nas equações que as governam e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Order-statistic augmented search trees: definitions and notation
+## Árvores de busca aumentadas com estatísticas de ordem: definições e notação
 
-Storing subtree sizes at each node of a balanced BST supports k-th smallest selection and key rank queries in O(log n) time. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Armazenar os tamanhos das subárvores em cada nó de uma árvore binária de busca balanceada permite a seleção do k-ésimo menor elemento e consultas de classificação de chave em tempo O(log n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Order-statistic augmented search trees: core result
+## Árvores de busca aumentadas com estatísticas de ordem: resultado central
 
-The central claim for Order-statistic augmented search trees is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Storing subtree sizes at each node of a balanced BST supports k-th smallest selection and key rank queries in O(log n) time. The derivation below records the structural reason this works.
+A afirmação central para as árvores de busca aumentadas com estatísticas de ordem é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Armazenar os tamanhos das subárvores em cada nó de uma árvore binária de busca balanceada permite a seleção do k-ésimo menor elemento e consultas de classificação de chave em tempo O(log n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Order-statistic augmented search trees: worked patterns
+## Árvores de busca aumentadas com estatísticas de ordem: padrões resolvidos
 
-Practice for Order-statistic augmented search trees varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática para as árvores de busca aumentadas com estatísticas de ordem varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Order-statistic augmented search trees: Storing subtree sizes at each node of a balanced BST supports k-th smallest selection and key rank queries in O(log n) time.
+Árvores de busca aumentadas com estatísticas de ordem: armazenar os tamanhos das subárvores em cada nó de uma árvore binária de busca balanceada permite a seleção do k-ésimo menor elemento e consultas de classificação de chave em tempo O(log n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Order-statistic augmented search trees, every finite instance satisfies the characterization summarized here: Storing subtree sizes at each node of a balanced BST supports k-th smallest selection and key rank queries in O(log n) time.
+Sob as definições das árvores de busca aumentadas com estatísticas de ordem, toda instância finita satisfaz a caracterização aqui resumida: armazenar os tamanhos das subárvores em cada nó de uma árvore binária de busca balanceada permite a seleção do k-ésimo menor elemento e consultas de classificação de chave em tempo O(log n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-Two disjoint parts of a model for Order-statistic augmented search trees have sizes 13 and 13. What is the size of their union?
+Duas partes disjuntas de um modelo para as árvores de busca aumentadas com estatísticas de ordem têm tamanhos 13 e 13. Qual é o tamanho da união delas?
 
-The answer is **26**. Disjointness makes the union size 13 plus 13 = 26.
+A resposta é **26**. A disjunção faz com que o tamanho da união seja 13 mais 13 = 26.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Order-statistic augmented search trees drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais das árvores de busca aumentadas com estatísticas de ordem remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Order-statistic augmented search trees is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum nas árvores de busca aumentadas com estatísticas de ordem é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Red-black trees and black-height invariants. It provides the foundation for Interval trees and overlap queries.
+Esta lição se baseia em Árvores rubro-negras e invariantes de altura negra. Ela fornece a base para Árvores de intervalos e consultas de sobreposição.

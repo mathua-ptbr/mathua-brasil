@@ -1,29 +1,29 @@
 [
   {
-    "label": "Switches and spikes",
-    "section": "Switches and spikes",
+    "label": "Chaves e impulsos",
+    "section": "Chaves e picos",
     "subgoals": [
-      "Model a switch with H(t-a)",
-      "Model a strike with the delta",
-      "Note the delta is a distribution"
+      "Modelar um interruptor com H(t-a)",
+      "Modelar um golpe com o delta",
+      "Observar que o delta é uma distribuição"
     ]
   },
   {
-    "label": "Worked: transforms of the step and delta",
-    "section": "Worked: transforms of the step and delta",
+    "label": "Resolvido: transformadas do degrau e do delta",
+    "section": "Resolvido: transformadas do degrau e do delta",
     "subgoals": [
-      "Transform H(t-a) to e^(-as)/s",
-      "Transform the delta to e^(-as)",
-      "Set a = 0 for the unit versions"
+      "Transformar H(t-a) em e^(-as)/s",
+      "Transformar o delta em e^(-as)",
+      "Fazer a = 0 para as versões unitárias"
     ]
   },
   {
-    "label": "Why distributions are needed",
-    "section": "Why distributions are needed",
+    "label": "Por que as distribuições são necessárias",
+    "section": "Por que as distribuições são necessárias",
     "subgoals": [
-      "See the delta as a narrow pulse limit",
-      "Convolve with a delta",
-      "Identify the impulse response with the transfer function"
+      "Ver o delta como limite de um pulso estreito",
+      "Convoluir com um delta",
+      "Identificar a resposta ao impulso com a função de transferência"
     ]
   }
 ]

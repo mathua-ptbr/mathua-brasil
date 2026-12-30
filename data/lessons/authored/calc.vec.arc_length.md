@@ -1,21 +1,21 @@
-# Arc length of a parametrised curve
+# Comprimento de arco de uma curva parametrizada
 
-## The speed integral
+## A integral da velocidade
 
-Moving along a parametrised curve, the distance covered in a short time is the speed times the time, so the length of the path is the integral of the speed:
+Ao percorrer uma curva parametrizada, a distância percorrida em um curto intervalo de tempo é a velocidade vezes o tempo, de modo que o comprimento do caminho é a integral da velocidade:
 
 \[L = \int_a^b \sqrt{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2}\,dt.\]
 
-The integrand is the length of the velocity vector, which is why the formula holds for any parametrisation of the same path: reparametrising changes the speed and the interval together, and the two cancel.
+O integrando é o comprimento do vetor velocidade, e é por isso que a fórmula vale para qualquer parametrização do mesmo caminho: reparametrizar altera a velocidade e o intervalo ao mesmo tempo, e os dois se cancelam.
 
-## Straight parametrisations
+## Parametrizações retilíneas
 
-For \(x = 3t\) and \(y = 4t\) with \(0 \le t \le 1\), the velocity is constant and its length is \(\sqrt{9 + 16} = 5\). The integral of a constant over an interval of length 1 is that constant, so the arc length is 5, which agrees with the distance between the endpoints.
+Para \(x = 3t\) e \(y = 4t\) com \(0 \le t \le 1\), a velocidade é constante e seu comprimento é \(\sqrt{9 + 16} = 5\). A integral de uma constante em um intervalo de comprimento 1 é essa constante, então o comprimento de arco é 5, o que concorda com a distância entre os pontos extremos.
 
-A direction whose two legs form a right triangle with a whole hypotenuse therefore gives a whole length, and that is the easiest place to check the formula by hand.
+Uma direção cujos dois catetos formam um triângulo retângulo com hipotenusa inteira, portanto, dá um comprimento inteiro, e esse é o lugar mais fácil para verificar a fórmula à mão.
 
-## Why the formula works
+## Por que a fórmula funciona
 
-The curve is approximated by short straight pieces. Each piece has length about \(\sqrt{(\Delta x)^2 + (\Delta y)^2}\), dividing by \(\Delta t\) and multiplying by it again turns the sum into a Riemann sum for the speed, and the integral is the limit.
+A curva é aproximada por pequenos segmentos de reta. Cada segmento tem comprimento aproximadamente \(\sqrt{(\Delta x)^2 + (\Delta y)^2}\); dividir por \(\Delta t\) e multiplicar por ele novamente transforma a soma em uma soma de Riemann para a velocidade, e a integral é o limite.
 
-The same reasoning gives the arc length of a graph, \(\int \sqrt{1 + (y')^2}\,dx\), by choosing \(x\) itself as the parameter.
+O mesmo raciocínio fornece o comprimento de arco de um gráfico, \(\int \sqrt{1 + (y')^2}\,dx\), escolhendo o próprio \(x\) como parâmetro.

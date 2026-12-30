@@ -1,29 +1,29 @@
 [
   {
-    "label": "The structure",
-    "section": "The structure",
+    "label": "A estrutura",
+    "section": "A estrutura",
     "subgoals": [
-      "Count the nodes",
-      "Bound the edges",
-      "Check acyclicity"
+      "Contar os nós",
+      "Limitar as arestas",
+      "Verificar a aciclicidade"
     ]
   },
   {
-    "label": "Paths",
-    "section": "Paths",
+    "label": "Caminhos",
+    "section": "Caminhos",
     "subgoals": [
-      "Follow the arrows",
-      "Find a backdoor path",
-      "Separate the kinds"
+      "Seguir as setas",
+      "Encontrar um caminho de porta dos fundos",
+      "Separar os tipos"
     ]
   },
   {
-    "label": "d-separation",
-    "section": "d-separation",
+    "label": "d-separação",
+    "section": "d-separação",
     "subgoals": [
-      "Block a path",
-      "Condition on a collider",
-      "Test separation"
+      "Bloquear um caminho",
+      "Condicionar a um colisor",
+      "Testar a separação"
     ]
   }
 ]

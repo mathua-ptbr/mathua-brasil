@@ -1,46 +1,46 @@
-# Whole-life insurance present value
+# Valor presente do seguro de vida inteira
 
-Whole-life insurance promises a benefit payable at the end of the policy year of death whenever death occurs, so the insurer faces a claim with probability one. The actuarial present value of that promise is the expected discounted benefit, where the discounting runs from issue to the random time of death. Whole-life insurance is the building block for term, endowment and annuity contracts and for premium and reserve calculations.
+O seguro de vida inteira promete um benefício pagável ao final do ano de apólice em que ocorrer o óbito, sempre que este ocorrer, de modo que a seguradora enfrenta um sinistro com probabilidade um. O valor presente atuarial dessa promessa é o benefício descontado esperado, em que o desconto corre da emissão até o instante aleatório de morte. O seguro de vida inteira é o bloco de construção para contratos temporários, dotais e de rendas vitalícias, bem como para cálculos de prêmios e reservas.
 
-## Whole-life insurance present value from geometric survival
+## Valor presente do seguro de vida inteira a partir da sobrevivência geométrica
 
-Let the curtate future lifetime of a life aged $x$ be $K_x$, with death benefit paid at time $K_x+1$. For a unit benefit the present value random variable is $Z=v^{K_x+1}$ where $v=1/(1+i)$ is the annual discount factor for effective interest rate $i>-1$. The whole-life actuarial present value is $A_x=\mathrm{E}[Z]=\sum_{k=0}^\infty v^{k+1}\,{}_k p_x\,q_{x+k}$. If annual survival is constant $p$ and death probability is $q=1-p$, then ${}_k p_x=p^k$ and $A_x=qv\sum_{k=0}^\infty(pv)^k=qv/(1-pv)$, provided $0\le p<1$. For $p=0.9$ and $i=0.05$, $v=20/21$, $pv=6/7$ and $A_x=(0.1)(20/21)/(1/7)=2/3$.
+Seja o tempo de vida futuro discreto de uma vida com idade $x$ dado por $K_x$, com o benefício por morte pago no instante $K_x+1$. Para um benefício unitário, a variável aleatória do valor presente é $Z=v^{K_x+1}$, em que $v=1/(1+i)$ é o fator de desconto anual para a taxa de juros efetiva $i>-1$. O valor presente atuarial do seguro de vida inteira é $A_x=\mathrm{E}[Z]=\sum_{k=0}^\infty v^{k+1}\,{}_k p_x\,q_{x+k}$. Se a sobrevivência anual é constante $p$ e a probabilidade de morte é $q=1-p$, então ${}_k p_x=p^k$ e $A_x=qv\sum_{k=0}^\infty(pv)^k=qv/(1-pv)$, desde que $0\le p<1$. Para $p=0,9$ e $i=0,05$, $v=20/21$, $pv=6/7$ e $A_x=(0,1)(20/21)/(1/7)=2/3$.
 
-## Annuity-insurance identity for whole life
+## Identidade entre renda e seguro para a vida inteira
 
-The whole-life annuity-due $\ddot a_x=\sum_{k=0}^\infty v^k\,{}_k p_x$ satisfies the annuity-insurance identity $A_x=1-d\ddot a_x$ with $d=i/(1+i)$. Under constant survival $\ddot a_x=1/(1-pv)$, so $A_x=1-(i/(1+i))/(1-pv)$ equals $qv/(1-pv)$ after clearing denominators; for $p=0.9$, $i=0.05$, $\ddot a_x=7$ and $A_x=1-(1/21)(7)=2/3$. The identity is the discrete analogue of the continuous relation between insurance and annuity values: the annuity pays one unit at every year start while alive, and the insurance pays one unit at the year end of death.
+A renda vitalícia antecipada de vida inteira $\ddot a_x=\sum_{k=0}^\infty v^k\,{}_k p_x$ satisfaz a identidade entre renda e seguro $A_x=1-d\ddot a_x$ com $d=i/(1+i)$. Sob sobrevivência constante, $\ddot a_x=1/(1-pv)$, de modo que $A_x=1-(i/(1+i))/(1-pv)$ é igual a $qv/(1-pv)$ após eliminar os denominadores; para $p=0,9$, $i=0,05$, $\ddot a_x=7$ e $A_x=1-(1/21)(7)=2/3$. A identidade é o análogo discreto da relação contínua entre os valores de seguro e de renda: a renda paga uma unidade no início de cada ano enquanto a vida estiver viva, e o seguro paga uma unidade ao final do ano do óbito.
 
-## Benefit scaling for a whole-life policy
+## Escalonamento do benefício para uma apólice de vida inteira
 
-For a face amount $B$ the single benefit premium is $B A_x$, because the present value scales linearly with the benefit. If the benefit is paid at the end of the year of death and the premium is a single payment at issue, $B A_x$ is also the expected present value of the claim. For $B=100{,}000$ with $p=0.9$ and $i=0.05$, the single premium is $100{,}000(2/3)=66{,}666.67$. Keeping $B$ as a separate factor makes it easy to compare policies of different sizes and to add riders or expense loadings later.
+Para um capital segurado $B$, o prêmio único puro é $B A_x$, pois o valor presente escala linearmente com o benefício. Se o benefício é pago ao final do ano do óbito e o prêmio é um pagamento único na emissão, $B A_x$ também é o valor presente esperado do sinistro. Para $B=100.000$ com $p=0,9$ e $i=0,05$, o prêmio único é $100.000(2/3)=66.666,67$. Manter $B$ como fator separado facilita comparar apólices de tamanhos diferentes e adicionar coberturas adicionais ou carregamentos de despesas posteriormente.
 
-## Definition and notation
+## Definição e notação
 
-For a life aged $x$ with curtate future lifetime $K_x$ and annual effective interest rate $i>-1$, the whole-life insurance present value random variable for a unit benefit paid at the end of the year of death is $Z=v^{K_x+1}$ with $v=1/(1+i)$. Its actuarial present value is $A_x=\mathrm{E}[Z]=\sum_{k=0}^\infty v^{k+1}\,{}_k p_x\,q_{x+k}$. For a benefit of $B$ the single benefit premium is $B A_x$. The sum requires the series to converge, which holds when the effective discount factor and mortality tail are such that $\sum v^k\,{}_k p_x<\infty$.
+Para uma vida com idade $x$, tempo de vida futuro discreto $K_x$ e taxa de juros efetiva anual $i>-1$, a variável aleatória do valor presente do seguro de vida inteira para um benefício unitário pago ao final do ano do óbito é $Z=v^{K_x+1}$ com $v=1/(1+i)$. Seu valor presente atuarial é $A_x=\mathrm{E}[Z]=\sum_{k=0}^\infty v^{k+1}\,{}_k p_x\,q_{x+k}$. Para um benefício de $B$, o prêmio único puro é $B A_x$. A soma exige que a série convirja, o que ocorre quando o fator de desconto efetivo e a cauda de mortalidade são tais que $\sum v^k\,{}_k p_x<\infty$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Death benefit is paid at the end of the policy year of death, not continuously at the moment of death.
-- The interest rate is constant and known, so a single discount factor $v=1/(1+i)$ applies to every year.
-- Annual mortality probabilities are conditional on survival to the start of each policy year.
-- For the closed form $qv/(1-pv)$, annual survival $p$ is constant across years, $0\le p<1$, and $i>-1$ implies $0<v\le\infty$ with $pv<1$.
+- O benefício por morte é pago ao final do ano de apólice do óbito, não continuamente no instante da morte.
+- A taxa de juros é constante e conhecida, de modo que um único fator de desconto $v=1/(1+i)$ se aplica a todos os anos.
+- As probabilidades anuais de mortalidade são condicionais à sobrevivência ao início de cada ano de apólice.
+- Para a forma fechada $qv/(1-pv)$, a sobrevivência anual $p$ é constante ao longo dos anos, $0\le p<1$, e $i>-1$ implica $0<v\le\infty$ com $pv<1$.
 
-## Derivation
+## Dedução
 
-Starting from $A_x=\mathrm{E}[v^{K_x+1}]$, condition on $K_x=k$ to obtain $\sum_{k\ge0}v^{k+1}\Pr(K_x=k)$ and substitute $\Pr(K_x=k)={}_k p_x\,q_{x+k}$. Under constant survival this is $qv\sum_{k\ge0}(pv)^k$. The geometric sum converges to $1/(1-pv)$ because $0\le p<1$ and $0<v<1$ when $i>0$, giving $A_x=qv/(1-pv)$. For the annuity-insurance identity, write $1-v^{K_x+1}=(1-v)(1+v+\dots+v^{K_x})=d\,\ddot a_{\overline{K_x+1}|}$ and take expectations: $1-A_x=d\,\mathrm{E}[\ddot a_{\overline{K_x+1}|}]=d\ddot a_x$. Solving gives $A_x=1-d\ddot a_x$.
+Partindo de $A_x=\mathrm{E}[v^{K_x+1}]$, condicione em $K_x=k$ para obter $\sum_{k\ge0}v^{k+1}\Pr(K_x=k)$ e substitua $\Pr(K_x=k)={}_k p_x\,q_{x+k}$. Sob sobrevivência constante, isso é $qv\sum_{k\ge0}(pv)^k$. A soma geométrica converge para $1/(1-pv)$ porque $0\le p<1$ e $0<v<1$ quando $i>0$, resultando em $A_x=qv/(1-pv)$. Para a identidade entre renda e seguro, escreva $1-v^{K_x+1}=(1-v)(1+v+\dots+v^{K_x})=d\,\ddot a_{\overline{K_x+1}|}$ e tome as esperanças: $1-A_x=d\,\mathrm{E}[\ddot a_{\overline{K_x+1}|}]=d\ddot a_x$. Resolvendo, obtém-se $A_x=1-d\ddot a_x$.
 
-## Worked example
+## Exemplo resolvido
 
-Let $p=0.9$, $i=0.05$ and face amount $B=100{,}000$. The discount factor is $v=1/1.05=20/21=0.952381$, so $pv=0.857143=6/7$ and $1-pv=1/7$. The unit whole-life value is $A_x=qv/(1-pv)=(0.1)(0.952381)/(0.142857)=0.666667$. The single premium for $B$ is $100{,}000(0.666667)=66{,}666.67$. As a check, $\ddot a_x=1/(1-pv)=7$ and $d=0.05/1.05=0.047619$, so $1-d\ddot a_x=1-0.333333=0.666667$, agreeing with the direct expectation.
+Sejam $p=0,9$, $i=0,05$ e capital segurado $B=100.000$. O fator de desconto é $v=1/1,05=20/21=0,952381$, de modo que $pv=0,857143=6/7$ e $1-pv=1/7$. O valor unitário de vida inteira é $A_x=qv/(1-pv)=(0,1)(0,952381)/(0,142857)=0,666667$. O prêmio único para $B$ é $100.000(0,666667)=66.666,67$. Como verificação, $\ddot a_x=1/(1-pv)=7$ e $d=0,05/1,05=0,047619$, de modo que $1-d\ddot a_x=1-0,333333=0,666667$, concordando com a esperança direta.
 
-## Counterexample
+## Contraexemplo
 
-The formula $A_x=qv/(1-pv)$ fails if $p$ is allowed to equal one: then $1-pv=1-v=d>0$ but $q=0$ and the sum $\sum(pv)^k$ diverges, giving $A_x=0$ by the formula while the random variable $Z=v^{K_x+1}$ is never realized because death never occurs. The formula is also invalid when mortality varies by age: with $q_{30}=0.01$ and $q_{31}=0.50$, using an average $p$ for two years produces a different value from $v q_{30}+v^2p_{30}q_{31}$. A subtler failure is using an annuity value from one mortality table with an interest rate from another; the identity $A_x=1-d\ddot a_x$ requires both values to come from the same survival law and rate.
+A fórmula $A_x=qv/(1-pv)$ falha se $p$ puder ser igual a um: então $1-pv=1-v=d>0$, mas $q=0$ e a soma $\sum(pv)^k$ diverge, dando $A_x=0$ pela fórmula, enquanto a variável aleatória $Z=v^{K_x+1}$ nunca se realiza porque a morte nunca ocorre. A fórmula também é inválida quando a mortalidade varia com a idade: com $q_{30}=0,01$ e $q_{31}=0,50$, usar um $p$ médio para dois anos produz um valor diferente de $v q_{30}+v^2p_{30}q_{31}$. Uma falha mais sutil é usar um valor de renda de uma tábua de mortalidade com uma taxa de juros de outra; a identidade $A_x=1-d\ddot a_x$ exige que ambos os valores venham da mesma lei de sobrevivência e da mesma taxa.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to pay the benefit at the start of the year of death by discounting with $v^{K_x}$ instead of $v^{K_x+1}$, which overstates the present value by a full year of discount. Another error is to use $q/(1-p)$ or $q(1-v)/(1-pv)$ in place of $qv/(1-pv)$; the latter omits the discount factor $v$ on the claim and equals the value of an insurance paid immediately rather than at year end. Learners also forget that a whole-life benefit is certain to be paid eventually, so the limit as $i\to0$ of $A_x$ should equal one.
+Um erro comum é pagar o benefício no início do ano do óbito, descontando com $v^{K_x}$ em vez de $v^{K_x+1}$, o que superestima o valor presente em um ano inteiro de desconto. Outro erro é usar $q/(1-p)$ ou $q(1-v)/(1-pv)$ no lugar de $qv/(1-pv)$; este último omite o fator de desconto $v$ sobre o sinistro e é igual ao valor de um seguro pago imediatamente em vez de ao final do ano. Os estudantes também esquecem que um benefício de vida inteira certamente será pago eventualmente, de modo que o limite de $A_x$ quando $i\to0$ deve ser igual a um.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Force of mortality and hazard integration and Present value, annuities and net present value. It provides the foundation for Term, pure endowment and endowment insurances, Life annuities-due and annuities-immediate and Joint-life and last-survivor statuses.
+Esta aula se apoia em Força de mortalidade e integração de risco e em Valor presente, rendas e valor presente líquido. Ela fornece a base para Seguros temporários, dotais puros e dotais, Rendas vitalícias antecipadas e postecipadas e Status de vidas conjuntas e último sobrevivente.

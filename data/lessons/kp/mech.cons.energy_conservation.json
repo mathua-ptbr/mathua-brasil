@@ -1,29 +1,29 @@
 [
   {
-    "label": "Conservation of mechanical energy in gravity and springs",
-    "section": "Conservation of mechanical energy in gravity and springs",
+    "label": "Conservação da energia mecânica na gravidade e em molas",
+    "section": "Conservação da energia mecânica na gravidade e em molas",
     "subgoals": [
-      "Compute final speed on a smooth track or pendulum using K_1 + U_1 = K_2 + U_2",
-      "Find maximum spring compression or launch height from coupled gravitational and elastic energy",
-      "Verify mass cancellation when only gravity and kinetic energy participate"
+      "Calcular a velocidade final em uma pista lisa ou pêndulo usando K_1 + U_1 = K_2 + U_2",
+      "Encontrar a compressão máxima da mola ou a altura de lançamento a partir da energia gravitacional e elástica acopladas",
+      "Verificar o cancelamento da massa quando apenas a gravidade e a energia cinética participam"
     ]
   },
   {
-    "label": "Potential energy diagrams and classical turning points",
-    "section": "Potential energy diagrams and classical turning points",
+    "label": "Diagramas de energia potencial e pontos de retorno clássicos",
+    "section": "Diagramas de energia potencial e pontos de retorno clássicos",
     "subgoals": [
-      "Solve U(x_t) = E to locate classical turning points for a given total energy E",
-      "Compute speed v(x) = sqrt(2(E - U(x))/m) at an interior point of a potential well",
-      "Identify classically allowed and forbidden intervals from the inequality U(x) <= E"
+      "Resolver U(x_t) = E para localizar os pontos de retorno clássicos para uma energia total E dada",
+      "Calcular a velocidade v(x) = sqrt(2(E - U(x))/m) em um ponto interior de um poço de potencial",
+      "Identificar os intervalos classicamente permitidos e proibidos a partir da desigualdade U(x) <= E"
     ]
   },
   {
-    "label": "Energy balance with nonconservative work",
-    "section": "Energy balance with nonconservative work",
+    "label": "Balanço de energia com trabalho não conservativo",
+    "section": "Balanço de energia com trabalho não conservativo",
     "subgoals": [
-      "Apply K_2 + U_2 = K_1 + U_1 + W_nc when kinetic friction dissipates energy",
-      "Compute energy lost to thermal dissipation from initial and final mechanical energies",
-      "Solve for stopping distance on a rough slope combining gravity and friction"
+      "Aplicar K_2 + U_2 = K_1 + U_1 + W_nc quando o atrito cinético dissipa energia",
+      "Calcular a energia perdida por dissipação térmica a partir das energias mecânicas inicial e final",
+      "Determinar a distância de parada em uma rampa rugosa combinando gravidade e atrito"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of portfolio moments",
-    "section": "Portfolio return and risk: definition and assumptions",
+    "label": "Definições dos momentos de uma carteira",
+    "section": "Retorno e risco da carteira: definição e hipóteses",
     "subgoals": [
-      "Define portfolio expected return and portfolio variance for given asset weights and covariance matrix",
-      "State the domain of correlation between minus one and one and its relation to covariance",
-      "Write the two-asset variance formula with the factor of two on the covariance term"
+      "Definir o retorno esperado e a variância de uma carteira para pesos de ativos e matriz de covariância dados",
+      "Enunciar o domínio da correlação entre menos um e um e sua relação com a covariância",
+      "Escrever a fórmula da variância de dois ativos com o fator dois no termo de covariância"
     ]
   },
   {
-    "label": "Covariance expansion derivation",
-    "section": "Portfolio return and risk: derivation and core formulas",
+    "label": "Dedução da expansão da covariância",
+    "section": "Retorno e risco da carteira: dedução e fórmulas centrais",
     "subgoals": [
-      "Expand the variance of a weighted sum to show the diagonal and off-diagonal covariance terms",
-      "Convert correlation and individual volatilities into covariance in percentage-squared units",
-      "Check the perfect positive correlation limit where portfolio volatility equals the weighted average"
+      "Expandir a variância de uma soma ponderada para mostrar os termos de covariância da diagonal e fora da diagonal",
+      "Converter correlação e volatilidades individuais em covariância em unidades de porcentagem ao quadrado",
+      "Verificar o limite de correlação positiva perfeita, em que a volatilidade da carteira é igual à média ponderada"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Portfolio return and risk: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Retorno e risco da carteira: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute expected return, variance and volatility for a sixty-forty two-asset portfolio",
-      "Compute covariance from correlation and individual volatilities",
-      "Show that adding a correlated high-volatility asset can raise portfolio volatility"
+      "Calcular o retorno esperado, a variância e a volatilidade de uma carteira de dois ativos com pesos sessenta e quarenta",
+      "Calcular a covariância a partir da correlação e das volatilidades individuais",
+      "Mostrar que adicionar um ativo correlacionado de alta volatilidade pode aumentar a volatilidade da carteira"
     ]
   }
 ]

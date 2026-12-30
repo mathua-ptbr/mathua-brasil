@@ -1,21 +1,21 @@
-# Modular checksums
+# Somas de verificação modulares
 
-A checksum appends a digit that makes a weighted sum vanish modulo a small number. The modulus catches single-digit errors and many transpositions.
+Uma soma de verificação acrescenta um dígito que faz uma soma ponderada se anular módulo um número pequeno. O módulo captura erros de um único dígito e muitas transposições.
 
 ## ISBN-10
 
-The ten digits are weighted from ten down to one, and the total is zero modulo eleven. The final digit is chosen to satisfy that congruence.
+Os dez dígitos são ponderados de dez até um, e o total é zero módulo onze. O dígito final é escolhido para satisfazer essa congruência.
 
 ## ISBN-13
 
-The thirteen digits alternate weights one and three, and the total is zero modulo ten. The alternating weights catch adjacent transpositions.
+Os treze dígitos alternam pesos um e três, e o total é zero módulo dez. Os pesos alternados capturam transposições adjacentes.
 
-## The Luhn check
+## A verificação de Luhn
 
-The Luhn algorithm doubles every second digit from the right and subtracts nine when the result exceeds nine. The check digit makes the total zero modulo ten.
+O algoritmo de Luhn dobra cada segundo dígito a partir da direita e subtrai nove quando o resultado ultrapassa nove. O dígito verificador faz o total ser zero módulo dez.
 
-To check your understanding, weight the digits, alternate one and three and double alternate digits.
+Para verificar seu entendimento, pondere os dígitos, alterne um e três e dobre dígitos alternados.
 
-A checksum is a congruence, and its error-detection power comes from choosing weights that separate the errors it must catch.
+Uma soma de verificação é uma congruência, e seu poder de detecção de erros vem da escolha de pesos que separam os erros que ela precisa capturar.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

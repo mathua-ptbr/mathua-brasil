@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "State Holder's inequality",
-      "Identify the two factors",
-      "Describe the equality case"
+      "Enunciar a desigualdade de Hölder",
+      "Identificar os dois fatores",
+      "Descrever o caso de igualdade"
     ]
   },
   {
-    "label": "Conjugate exponents",
-    "section": "Conjugate exponents",
+    "label": "Expoentes conjugados",
+    "section": "Expoentes conjugados",
     "subgoals": [
-      "Check that exponents are conjugate",
-      "List a second conjugate pair",
-      "Name the case p equals q equals two"
+      "Verificar que os expoentes são conjugados",
+      "Listar um segundo par conjugado",
+      "Nomear o caso em que p é igual a q e ambos são iguais a dois"
     ]
   },
   {
-    "label": "A worked pair",
-    "section": "A worked pair",
+    "label": "Um par resolvido",
+    "section": "Um par resolvido",
     "subgoals": [
-      "Choose a function pair",
-      "Evaluate both sides",
-      "Compare the bound with the value"
+      "Escolher um par de funções",
+      "Calcular ambos os lados",
+      "Comparar a cota com o valor"
     ]
   }
 ]

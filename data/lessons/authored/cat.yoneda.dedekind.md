@@ -1,41 +1,41 @@
-# Dedekind-MacNeille completion via Yoneda
+# Completamento de Dedekind-MacNeille via Yoneda
 
-The Dedekind-MacNeille completion embeds a poset into its smallest complete lattice and it can be described as a restricted Yoneda embedding for order categories. For a finite lattice the completion is the lattice itself, while for a finite poset the completion is the lattice of MacNeille cuts. This lesson defines cuts, computes completions of Boolean lattices and products with chains and distinguishes principal and proper cuts.
+O completamento de Dedekind-MacNeille imerge um poset em sua menor reticulado completo e pode ser descrito como um mergulho de Yoneda restrito para categorias de ordem. Para um reticulado finito, o completamento é o próprio reticulado, enquanto para um poset finito o completamento é o reticulado dos cortes de MacNeille. Esta lição define cortes, calcula completamentos de reticulados booleanos e produtos com cadeias e distingue cortes principais e próprios.
 
-## Definition and notation
+## Definição e notação
 
-A **Galois connection** between posets $P$ and $Q$ is a pair of order-preserving maps $f:P\to Q$ and $g:Q\to P$ with $f(p)\le q$ if and only if $p\le g(q)$. A **MacNeille cut** or closed subset of a poset $P$ is a subset $A$ such that $A=A^{ul}$, where $A^u$ is the set of upper bounds of $A$ and $A^l$ is the set of lower bounds. The **Dedekind-MacNeille completion** of $P$ is the complete lattice of such cuts ordered by inclusion.
+Uma **conexão de Galois** entre posets $P$ e $Q$ é um par de aplicações que preservam a ordem $f:P\to Q$ e $g:Q\to P$ com $f(p)\le q$ se e somente se $p\le g(q)$. Um **corte de MacNeille** ou subconjunto fechado de um poset $P$ é um subconjunto $A$ tal que $A=A^{ul}$, onde $A^u$ é o conjunto das cotas superiores de $A$ e $A^l$ é o conjunto das cotas inferiores. O **completamento de Dedekind-MacNeille** de $P$ é o reticulado completo de tais cortes ordenado por inclusão.
 
-## MacNeille completion and finite lattices
+## Completamento de MacNeille e reticulados finitos
 
-The Dedekind-MacNeille completion of a complete lattice $L$ is $L$ itself: every element $a\in L$ corresponds to the principal cut $\{x:x\le a\}$ and the map $a\mapsto\{x:x\le a\}$ is an isomorphism of complete lattices. For a finite product of a Boolean lattice $B_n$ (subsets of an $n$-element set) and a chain $C_m$ with $m$ elements, the lattice is already finite and hence complete and has $2^n\cdot m$ elements.
+O completamento de Dedekind-MacNeille de um reticulado completo $L$ é o próprio $L$: cada elemento $a\in L$ corresponde ao corte principal $\{x:x\le a\}$ e a aplicação $a\mapsto\{x:x\le a\}$ é um isomorfismo de reticulados completos. Para um produto finito de um reticulado booleano $B_n$ (subconjuntos de um conjunto de $n$ elementos) e uma cadeia $C_m$ com $m$ elementos, o reticulado já é finito e, portanto, completo, e tem $2^n\cdot m$ elementos.
 
-## Boolean lattices and cuts
+## Reticulados booleanos e cortes
 
-The Boolean lattice $B_n$ of all subsets of an $n$-element set is a complete lattice, so its MacNeille completion has exactly $2^n$ elements. Concretely every subset $A\subseteq X$ is the principal cut of the element $A$ itself and no new subsets of $B_n$ are added because all joins and meets already exist in $B_n$. This is the finite prototype of the Dedekind-MacNeille construction of real numbers from rationals, where new cuts appear because the rational order is not complete.
+O reticulado booleano $B_n$ de todos os subconjuntos de um conjunto de $n$ elementos é um reticulado completo, então seu completamento de MacNeille tem exatamente $2^n$ elementos. Concretamente, cada subconjunto $A\subseteq X$ é o corte principal do próprio elemento $A$ e nenhum novo subconjunto de $B_n$ é adicionado, pois todos os supremos e ínfimos já existem em $B_n$. Este é o protótipo finito da construção de Dedekind-MacNeille dos números reais a partir dos racionais, onde novos cortes aparecem porque a ordem dos racionais não é completa.
 
-## Principal and proper cuts
+## Cortes principais e próprios
 
-A cut is **principal** when it is of the form $\{x:x\le a\}$ for some element $a$ of the original poset. In a complete lattice every element gives a principal cut and every cut is principal. For $B_n$, there are $2^n$ principal cuts corresponding to all subsets. Among these, the empty subset and the whole set are the two trivial cuts, leaving $2^n-2$ nonempty proper cuts.
+Um corte é **principal** quando é da forma $\{x:x\le a\}$ para algum elemento $a$ do poset original. Em um reticulado completo, cada elemento dá um corte principal e todo corte é principal. Para $B_n$, há $2^n$ cortes principais correspondentes a todos os subconjuntos. Entre estes, o subconjunto vazio e o conjunto todo são os dois cortes triviais, restando $2^n-2$ cortes próprios não vazios.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** For a finite lattice $L$, the Dedekind-MacNeille completion of $L$ is isomorphic to $L$ and its elements correspond to principal cuts.
+**Proposição.** Para um reticulado finito $L$, o completamento de Dedekind-MacNeille de $L$ é isomorfo a $L$ e seus elementos correspondem a cortes principais.
 
-- Proof. In a complete lattice every subset $A\subseteq L$ has a least upper bound $\bigvee A$ and greatest lower bound $\bigwedge A$. The Galois connection gives $A^{ul}=\{x:x\le\bigwedge A^u\}$; using $\bigwedge\{u:a\le u\text{ for all }a\in A\}=\bigvee A$, one obtains $A^{ul}=\{x:x\le\bigvee A\}$, which is the principal ideal generated by $\bigvee A$. Thus every cut is principal and the map $a\mapsto\{x:x\le a\}$ is a bijection between $L$ and the cut lattice preserving order and all joins and meets.
+- Prova. Em um reticulado completo, cada subconjunto $A\subseteq L$ tem menor cota superior $\bigvee A$ e maior cota inferior $\bigwedge A$. A conexão de Galois dá $A^{ul}=\{x:x\le\bigwedge A^u\}$; usando $\bigwedge\{u:a\le u\text{ para todo }a\in A\}=\bigvee A$, obtém-se $A^{ul}=\{x:x\le\bigvee A\}$, que é o ideal principal gerado por $\bigvee A$. Assim, todo corte é principal e a aplicação $a\mapsto\{x:x\le a\}$ é uma bijeção entre $L$ e o reticulado de cortes que preserva a ordem e todos os supremos e ínfimos.
 
-## Worked example
+## Exemplo resolvido
 
-In the Boolean lattice on a 3-element set, the completion has $2^3=8$ elements. The product $B_2\times C_3$ has $2^2\cdot3=12$ elements and is its own MacNeille completion. In $B_3$ there are $8-2=6$ nonempty proper cuts, all principal, given by the six nonempty proper subsets of the 3-element set.
+No reticulado booleano sobre um conjunto de 3 elementos, o completamento tem $2^3=8$ elementos. O produto $B_2\times C_3$ tem $2^2\cdot3=12$ elementos e é seu próprio completamento de MacNeille. Em $B_3$ há $8-2=6$ cortes próprios não vazios, todos principais, dados pelos seis subconjuntos próprios não vazios do conjunto de 3 elementos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-The Dedekind-MacNeille completion of a poset can strictly add elements when the poset is not complete. For the rational numbers with the usual order, the completion is the lattice of cuts representing the real numbers plus the two infinite cuts and irrational numbers arise as new nonprincipal cuts. So the finite-lattice fact that the completion is the original lattice is special to completeness.
+O completamento de Dedekind-MacNeille de um poset pode acrescentar estritamente elementos quando o poset não é completo. Para os números racionais com a ordem usual, o completamento é o reticulado de cortes que representam os números reais mais os dois cortes infinitos, e os números irracionais surgem como novos cortes não principais. Portanto, o fato válido para reticulados finitos de que o completamento é o reticulado original é especial à completude.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to think every subset of a poset is a MacNeille cut. A subset $A$ is a cut only when it equals $A^{ul}$; in a noncomplete poset many subsets fail this closure condition and must be closed before they become elements of the completion. Also excluding empty and whole cuts is only a convention about proper cuts, not part of the definition of the completion.
+Um erro comum é pensar que todo subconjunto de um poset é um corte de MacNeille. Um subconjunto $A$ é um corte somente quando é igual a $A^{ul}$; em um poset não completo, muitos subconjuntos falham nessa condição de fechamento e precisam ser fechados antes de se tornarem elementos do completamento. Além disso, excluir os cortes vazio e total é apenas uma convenção sobre cortes próprios, não faz parte da definição do completamento.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Galois connections and the Yoneda embedding. It leads to closure operators, locales, formal concept analysis and the completion of categories via presheaves.
+Esta lição se baseia em conexões de Galois e no mergulho de Yoneda. Ela leva a operadores de fechamento, locales, análise formal de conceitos e ao completamento de categorias via pré-feixes.

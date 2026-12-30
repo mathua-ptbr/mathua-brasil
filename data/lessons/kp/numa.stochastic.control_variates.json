@@ -1,29 +1,29 @@
 [
   {
-    "label": "The estimator",
-    "section": "The estimator",
+    "label": "O estimador",
+    "section": "O estimador",
     "subgoals": [
-      "Subtract the centred control",
-      "Keep unbiasedness",
-      "Choose beta freely"
+      "Subtrair o controle centrado",
+      "Manter a não tendenciosidade",
+      "Escolher beta livremente"
     ]
   },
   {
-    "label": "Optimal coefficient",
-    "section": "Optimal coefficient",
+    "label": "Coeficiente ótimo",
+    "section": "Coeficiente ótimo",
     "subgoals": [
-      "Use the covariance ratio",
-      "Minimise the variance",
-      "Read the correlation"
+      "Usar a razão de covariâncias",
+      "Minimizar a variância",
+      "Ler a correlação"
     ]
   },
   {
-    "label": "Many controls",
-    "section": "Many controls",
+    "label": "Muitos controles",
+    "section": "Muitos controles",
     "subgoals": [
-      "Fit several coefficients",
-      "Estimate the covariance",
-      "Compare the fit cost"
+      "Ajustar vários coeficientes",
+      "Estimar a covariância",
+      "Comparar o custo do ajuste"
     ]
   }
 ]

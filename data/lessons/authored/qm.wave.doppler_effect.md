@@ -1,45 +1,45 @@
-# Acoustic and relativistic Doppler shifts
+# Efeito Doppler acústico e relativístico
 
-Motion of a wave source or detector shifts the observed frequency relative to the emitted frequency. For sound in a material medium such as air, the medium defines a preferred rest frame so source motion and observer motion produce distinct shifts. For electromagnetic waves in vacuum, no medium exists and Lorentz invariance dictates a single formula depending only on relative velocity $\beta = u/c$, including a transverse time-dilation shift absent in acoustics. Radar speed measurement, medical ultrasound and cosmological redshift spectroscopy all depend on these formulas.
+O movimento de uma fonte ou de um detector de ondas desloca a frequência observada em relação à frequência emitida. Para o som em um meio material como o ar, o meio define um referencial de repouso privilegiado, de modo que o movimento da fonte e o movimento do observador produzem deslocamentos distintos. Para ondas eletromagnéticas no vácuo, não existe meio e a invariância de Lorentz impõe uma única fórmula que depende apenas da velocidade relativa $\beta = u/c$, incluindo um deslocamento transversal por dilatação do tempo ausente na acústica. A medição de velocidade por radar, o ultrassom médico e a espectroscopia do redshift cosmológico dependem todos dessas fórmulas.
 
-## Acoustic Doppler shift with medium rest frame
+## Efeito Doppler acústico com referencial de repouso do meio
 
-Let $v$ be the medium sound speed, $v_o$ observer speed and $v_s$ source speed relative to the medium. Moving the source compresses wavefronts to $\lambda' = (v - v_s)/f_s$ while observer motion alters crest interception rate, giving $f_o = f_s (v \pm v_o)/(v \mp v_s)$. Upper signs correspond to motion bringing source and observer closer.
+Seja $v$ a velocidade do som no meio, $v_o$ a velocidade do observador e $v_s$ a velocidade da fonte em relação ao meio. Mover a fonte comprime as frentes de onda para $\lambda' = (v - v_s)/f_s$, enquanto o movimento do observador altera a taxa de interceptação das cristas, resultando em $f_o = f_s (v \pm v_o)/(v \mp v_s)$. Os sinais superiores correspondem ao movimento que aproxima a fonte e o observador.
 
-## Relativistic longitudinal Doppler shift
+## Efeito Doppler longitudinal relativístico
 
-For light in vacuum with relative speed $u = \beta c$ ($0 \le \beta < 1$), time dilation slows the source clock by $\gamma = (1 - \beta^2)^{-1/2}$ while light-travel delay shifts arrival intervals by $1 \pm \beta$. Combining both gives $f_o = f_s\sqrt{(1 + \beta)/(1 - \beta)}$ for approach (blueshift) and $f_o = f_s\sqrt{(1 - \beta)/(1 + \beta)}$ for recession (redshift).
+Para a luz no vácuo com velocidade relativa $u = \beta c$ ($0 \le \beta < 1$), a dilatação do tempo atrasa o relógio da fonte por $\gamma = (1 - \beta^2)^{-1/2}$, enquanto o atraso de propagação da luz desloca os intervalos de chegada por $1 \pm \beta$. Combinando ambos, obtém-se $f_o = f_s\sqrt{(1 + \beta)/(1 - \beta)}$ para aproximação (desvio para o azul) e $f_o = f_s\sqrt{(1 - \beta)/(1 + \beta)}$ para afastamento (desvio para o vermelho).
 
-## Transverse Doppler shift and cosmological redshift
+## Efeito Doppler transversal e redshift cosmológico
 
-When a relativistic source moves perpendicular to the line of sight in the receiver frame, classical acoustics predicts zero shift while relativistic time dilation lowers frequency to $f_o = f_s/\gamma = f_s\sqrt{1 - \beta^2}$. Astronomers quantify longitudinal shifts by the dimensionless redshift $z = (\lambda_o - \lambda_s)/\lambda_s = \sqrt{(1 + \beta)/(1 - \beta)} - 1$.
+Quando uma fonte relativística se move perpendicularmente à linha de visada no referencial do receptor, a acústica clássica prevê deslocamento nulo, enquanto a dilatação do tempo relativística reduz a frequência para $f_o = f_s/\gamma = f_s\sqrt{1 - \beta^2}$. Os astrônomos quantificam os deslocamentos longitudinais pelo redshift adimensional $z = (\lambda_o - \lambda_s)/\lambda_s = \sqrt{(1 + \beta)/(1 - \beta)} - 1$.
 
-## Definition
+## Definição
 
-In a medium with speed $v > 0$ ($\mathrm{m/s}$, dimension $L T^{-1}$), source frequency $f_s$ ($\mathrm{Hz}$), source speed $v_s < v$ and observer speed $v_o$ along the line of sight yield $f_o = f_s(v + s_o v_o)/(v - s_s v_s)$, where $s_o = +1$ ($s_s = +1$) denotes motion toward the partner. For light in vacuum with recession $\beta = u/c \in (-1, 1)$:
+Em um meio com velocidade $v > 0$ ($\mathrm{m/s}$, dimensão $L T^{-1}$), frequência da fonte $f_s$ ($\mathrm{Hz}$), velocidade da fonte $v_s < v$ e velocidade do observador $v_o$ ao longo da linha de visada, obtém-se $f_o = f_s(v + s_o v_o)/(v - s_s v_s)$, em que $s_o = +1$ ($s_s = +1$) indica movimento em direção ao parceiro. Para a luz no vácuo com afastamento $\beta = u/c \in (-1, 1)$:
 $$f_o = f_s\sqrt{\frac{1 - \beta}{1 + \beta}}, \qquad f_{o,\perp} = f_s\sqrt{1 - \beta^2}, \qquad z = \frac{\lambda_o - \lambda_s}{\lambda_s}.$$
 
-## Derivation
+## Dedução
 
-An approaching acoustic source emits crests every $T_s = 1/f_s$, compressing wavelength to $\lambda' = (v - v_s)T_s$. An approaching observer intercepts crests at speed $v + v_o$, yielding $f_o = (v + v_o)/\lambda' = f_s(v + v_o)/(v - v_s)$. For light from a receding source at $\beta c$, laboratory emission intervals dilate to $\gamma T_s$ and recession adds travel delay $\beta\gamma T_s$:
+Uma fonte acústica que se aproxima emite cristas a cada $T_s = 1/f_s$, comprimindo o comprimento de onda para $\lambda' = (v - v_s)T_s$. Um observador que se aproxima intercepta as cristas à velocidade $v + v_o$, resultando em $f_o = (v + v_o)/\lambda' = f_s(v + v_o)/(v - v_s)$. Para a luz de uma fonte que se afasta a $\beta c$, os intervalos de emissão no laboratório dilatam-se para $\gamma T_s$ e o afastamento acrescenta um atraso de propagação $\beta\gamma T_s$:
 $$T_o = (1 + \beta)\gamma T_s = \sqrt{\frac{1 + \beta}{1 - \beta}}\,T_s \implies f_o = f_s\sqrt{\frac{1 - \beta}{1 + \beta}}.$$
 
-## Worked example
+## Exemplo resolvido
 
-1. Acoustic: a siren ($f_s = 680\,\mathrm{Hz}$) approaches a stationary listener at $v_s = 34\,\mathrm{m/s}$ in air ($v = 340\,\mathrm{m/s}$):
-$$f_o = 680\cdot\frac{340}{340 - 34} = 680\cdot\frac{10}{9} \approx 755.56\,\mathrm{Hz}.$$
-Unit check: $(\mathrm{m/s})/(\mathrm{m/s})$ is dimensionless, leaving $\mathrm{Hz}$.
-2. Relativistic: a galaxy recedes at $\beta = 0.6$ emitting $f_s = 500\,\mathrm{THz}$:
-$$f_o = 500\sqrt{\frac{1 - 0.6}{1 + 0.6}} = 500\sqrt{0.25} = 250\,\mathrm{THz}, \qquad z = \frac{f_s}{f_o} - 1 = 1.00.$$
+1. Acústico: uma sirene ($f_s = 680\,\mathrm{Hz}$) se aproxima de um ouvinte parado a $v_s = 34\,\mathrm{m/s}$ no ar ($v = 340\,\mathrm{m/s}$):
+$$f_o = 680\cdot\frac{340}{340 - 34} = 680\cdot\frac{10}{9} \approx 755,56\,\mathrm{Hz}.$$
+Verificação de unidades: $(\mathrm{m/s})/(\mathrm{m/s})$ é adimensional, restando $\mathrm{Hz}$.
+2. Relativístico: uma galáxia se afasta a $\beta = 0,6$ emitindo $f_s = 500\,\mathrm{THz}$:
+$$f_o = 500\sqrt{\frac{1 - 0,6}{1 + 0,6}} = 500\sqrt{0,25} = 250\,\mathrm{THz}, \qquad z = \frac{f_s}{f_o} - 1 = 1,00.$$
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For $\beta \ll 1$, $\sqrt{(1 - \beta)/(1 + \beta)} = 1 - \beta + \frac{1}{2}\beta^2 + \dots$ matches the low-speed acoustic formula at first order while differing at $\mathcal{O}(\beta^2)$ via time dilation. In acoustics, $v_s \to v$ makes the denominator vanish and forms a nonlinear Mach shock cone. As $\beta \to 1$ in vacuum, $f_o \to 0$ (infinite redshift).
+Para $\beta \ll 1$, $\sqrt{(1 - \beta)/(1 + \beta)} = 1 - \beta + \frac{1}{2}\beta^2 + \dots$ coincide com a fórmula acústica de baixa velocidade em primeira ordem, mas difere em $\mathcal{O}(\beta^2)$ por causa da dilatação do tempo. Na acústica, $v_s \to v$ faz o denominador se anular e forma um cone de choque de Mach não linear. Quando $\beta \to 1$ no vácuo, $f_o \to 0$ (redshift infinito).
 
-### Common mistake
+### Erro comum
 
-Students often swap signs in the acoustic denominator or apply the acoustic formula $f_s/(1 - v/c)$ to light. Approaching motion always raises frequency (larger numerator, smaller denominator) while vacuum light always obeys the symmetric relativistic square-root law.
+Os estudantes frequentemente trocam os sinais no denominador acústico ou aplicam a fórmula acústica $f_s/(1 - v/c)$ à luz. O movimento de aproximação sempre aumenta a frequência (numerador maior, denominador menor), enquanto a luz no vácuo sempre obedece à lei simétrica relativística da raiz quadrada.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Traveling waves and the linear wave equation and Special relativity and Lorentz transformations.
+Esta aula se baseia em Ondas viajantes e a equação de onda linear e em Relatividade especial e transformações de Lorentz.

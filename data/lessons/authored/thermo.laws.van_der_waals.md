@@ -1,51 +1,51 @@
-# Real gases and the van der Waals equation
+# Gases reais e a equação de van der Waals
 
-Real molecules are neither point masses nor completely non-interacting: at short distances their electron clouds repel strongly, while at intermediate distances induced dipoles attract one another. The van der Waals equation incorporates both microscopic mechanisms with two empirical constants, turning the ideal gas law into a minimal model that captures non-ideal compressibility and liquid-vapor condensation. It is accurate qualitatively across the fluid phase diagram and quantitatively at moderate densities.
+Moléculas reais não são pontos materiais nem completamente sem interação: a curtas distâncias, suas nuvens eletrônicas se repelem fortemente, enquanto a distâncias intermediárias os dipolos induzidos se atraem mutuamente. A equação de van der Waals incorpora ambos os mecanismos microscópicos com duas constantes empíricas, transformando a lei dos gases ideais em um modelo mínimo que captura a compressibilidade não ideal e a condensação líquido-vapor. Ela é qualitativamente precisa em todo o diagrama de fases fluido e quantitativamente precisa em densidades moderadas.
 
-## Excluded volume and attractive pressure corrections
+## Correções de volume excluído e de pressão atrativa
 
-For $n$ moles in container volume $V$ at temperature $T$, the van der Waals equation reads
+Para $n$ mols em um recipiente de volume $V$ à temperatura $T$, a equação de van der Waals é
 $$\left(P + a\frac{n^2}{V^2}\right)(V - nb) = nRT, \qquad P = \frac{nRT}{V - nb} - a\frac{n^2}{V^2}.$$
-Here $b$ (units $\text{m}^3/\text{mol}$) accounts for the excluded volume per mole unavailable to molecular centers, and $a$ (units $\text{Pa}\cdot\text{m}^6/\text{mol}^2$) measures the strength of pairwise attractions that pull wall-bound molecules inward, lowering the measured pressure by $a(n/V)^2$.
+Aqui $b$ (unidades $\text{m}^3/\text{mol}$) leva em conta o volume excluído por mol indisponível aos centros moleculares, e $a$ (unidades $\text{Pa}\cdot\text{m}^6/\text{mol}^2$) mede a intensidade das atrações par a par que puxam as moléculas próximas à parede para o interior, reduzindo a pressão medida em $a(n/V)^2$.
 
-## Compressibility factor and deviation from ideality
+## Fator de compressibilidade e desvio da idealidade
 
-In terms of molar volume $v = V/n$, the dimensionless compressibility factor $Z = Pv/(RT)$ measures departure from ideality ($Z = 1$ for an ideal gas):
+Em termos do volume molar $v = V/n$, o fator de compressibilidade adimensional $Z = Pv/(RT)$ mede o afastamento da idealidade ($Z = 1$ para um gás ideal):
 $$Z = \frac{v}{v - b} - \frac{a}{RTv}.$$
-When $Z < 1$, intermolecular attraction dominates and the gas is more compressible than an ideal gas; when $Z > 1$, excluded-volume repulsion dominates and the gas resists compression more strongly than an ideal gas.
+Quando $Z < 1$, a atração intermolecular predomina e o gás é mais compressível que um gás ideal; quando $Z > 1$, a repulsão de volume excluído predomina e o gás resiste à compressão mais fortemente que um gás ideal.
 
-## Second virial coefficient and Boyle temperature
+## Segundo coeficiente do virial e temperatura de Boyle
 
-At low density ($b/v \ll 1$), expanding $(1 - b/v)^{-1} = 1 + b/v + (b/v)^2 + \cdots$ casts $Z$ into the virial expansion
+Em baixa densidade ($b/v \ll 1$), expandindo $(1 - b/v)^{-1} = 1 + b/v + (b/v)^2 + \cdots$, obtém-se $Z$ na expansão do virial
 $$Z = 1 + \frac{B_2(T)}{v} + \frac{b^2}{v^2} + \cdots, \qquad B_2(T) = b - \frac{a}{RT}.$$
-The **Boyle temperature** $T_B = a/(Rb)$ is the unique temperature where $B_2(T_B) = 0$, causing attraction and repulsion to cancel to first order in density.
+A **temperatura de Boyle** $T_B = a/(Rb)$ é a única temperatura em que $B_2(T_B) = 0$, fazendo com que atração e repulsão se cancelem em primeira ordem na densidade.
 
-## Definition
+## Definição
 
-The **van der Waals equation of state** is $(P + a/v^2)(v - b) = RT$, where $P$ is pressure ($\text{Pa}$), $v = V/n$ is molar volume ($\text{m}^3/\text{mol}$), $T$ is absolute temperature ($\text{K}$), $a$ has SI units $\text{J}\cdot\text{m}^3/\text{mol}^2$ (dimension $\text{M L}^5\text{T}^{-2}\text{N}^{-2}$) and $b$ has SI units $\text{m}^3/\text{mol}$ (dimension $\text{L}^3\text{N}^{-1}$). The sign convention for work remains $W = \int P\,dV$.
+A **equação de estado de van der Waals** é $(P + a/v^2)(v - b) = RT$, em que $P$ é a pressão ($\text{Pa}$), $v = V/n$ é o volume molar ($\text{m}^3/\text{mol}$), $T$ é a temperatura absoluta ($\text{K}$), $a$ tem unidades SI $\text{J}\cdot\text{m}^3/\text{mol}^2$ (dimensão $\text{M L}^5\text{T}^{-2}\text{N}^{-2}$) e $b$ tem unidades SI $\text{m}^3/\text{mol}$ (dimensão $\text{L}^3\text{N}^{-1}$). A convenção de sinal para o trabalho permanece $W = \int P\,dV$.
 
-## Derivation
+## Dedução
 
-Consider a gas of hard spheres of diameter $d$ with weak long-range attraction. For any pair of colliding spheres, the center of one cannot approach within distance $d$ of the other, excluding a sphere of volume $\frac{4}{3}\pi d^3 = 8 v_{\text{mol}}$ per pair or $4 v_{\text{mol}}$ per molecule. Multiplying by $N_A$ gives $b = 4 N_A v_{\text{mol}}$, replacing $V$ by free volume $V - nb$. Next, a molecule near the container wall experiences a net inward attractive force proportional to the bulk number density $n/V$. Because the flux of molecules striking the wall is also proportional to $n/V$, the momentum transfer per unit area and time decreases by an amount proportional to $(n/V)^2$, written $a(n/V)^2$. Combining both adjustments in $P_{\text{kin}} V_{\text{free}} = nRT$ yields $(P + a n^2 / V^2)(V - nb) = nRT$.
+Considere um gás de esferas rígidas de diâmetro $d$ com atração fraca de longo alcance. Para qualquer par de esferas em colisão, o centro de uma não pode se aproximar a uma distância menor que $d$ do centro da outra, excluindo uma esfera de volume $\frac{4}{3}\pi d^3 = 8 v_{\text{mol}}$ por par, ou $4 v_{\text{mol}}$ por molécula. Multiplicando por $N_A$, obtém-se $b = 4 N_A v_{\text{mol}}$, substituindo $V$ pelo volume livre $V - nb$. Em seguida, uma molécula próxima à parede do recipiente experimenta uma força atrativa resultante dirigida para o interior, proporcional à densidade numérica do volume $n/V$. Como o fluxo de moléculas que atingem a parede também é proporcional a $n/V$, a transferência de momento por unidade de área e de tempo diminui de uma quantidade proporcional a $(n/V)^2$, escrita $a(n/V)^2$. Combinando ambos os ajustes em $P_{\text{cin}} V_{\text{livre}} = nRT$, obtém-se $(P + a n^2 / V^2)(V - nb) = nRT$.
 
-## Worked example
+## Exemplo resolvido
 
-One mole of $\text{CO}_2$ ($a = 0.364\text{ Pa}\cdot\text{m}^6/\text{mol}^2$, $b = 4.27 \times 10^{-5}\text{ m}^3/\text{mol}$) occupies $v = 1.00 \times 10^{-3}\text{ m}^3/\text{mol}$ at $T = 300\text{ K}$ ($R = 8.314\text{ J/(mol}\cdot\text{K)}$). Compute its pressure $P$ and Boyle temperature $T_B$.
+Um mol de $\text{CO}_2$ ($a = 0,364\text{ Pa}\cdot\text{m}^6/\text{mol}^2$, $b = 4,27 \times 10^{-5}\text{ m}^3/\text{mol}$) ocupa $v = 1,00 \times 10^{-3}\text{ m}^3/\text{mol}$ a $T = 300\text{ K}$ ($R = 8,314\text{ J/(mol}\cdot\text{K)}$). Calcule sua pressão $P$ e a temperatura de Boyle $T_B$.
 
-First compute the free molar volume $v - b = (1.00 - 0.0427) \times 10^{-3} = 9.573 \times 10^{-4}\text{ m}^3/\text{mol}$. Then
-$$P = \frac{8.314 \times 300}{9.573 \times 10^{-4}} - \frac{0.364}{(1.00 \times 10^{-3})^2} = 2.605 \times 10^6\text{ Pa} - 0.364 \times 10^6\text{ Pa} = 2.241\text{ MPa}.$$
-The ideal gas prediction would be $2.494\text{ MPa}$, so attraction lowers the pressure ($Z = 0.899 < 1$). The Boyle temperature is
-$$T_B = \frac{a}{Rb} = \frac{0.364}{8.314 \times 4.27 \times 10^{-5}} = 1025\text{ K}.$$
-Dimensional check: $(\text{Pa}\cdot\text{m}^6/\text{mol}^2) / [(\text{J/(mol}\cdot\text{K)})(\text{m}^3/\text{mol})] = \text{K}$ since $\text{Pa}\cdot\text{m}^3 = \text{J}$.
+Primeiro calcule o volume molar livre $v - b = (1,00 - 0,0427) \times 10^{-3} = 9,573 \times 10^{-4}\text{ m}^3/\text{mol}$. Então
+$$P = \frac{8,314 \times 300}{9,573 \times 10^{-4}} - \frac{0,364}{(1,00 \times 10^{-3})^2} = 2,605 \times 10^6\text{ Pa} - 0,364 \times 10^6\text{ Pa} = 2,241\text{ MPa}.$$
+A previsão do gás ideal seria $2,494\text{ MPa}$, portanto a atração reduz a pressão ($Z = 0,899 < 1$). A temperatura de Boyle é
+$$T_B = \frac{a}{Rb} = \frac{0,364}{8,314 \times 4,27 \times 10^{-5}} = 1025\text{ K}.$$
+Verificação dimensional: $(\text{Pa}\cdot\text{m}^6/\text{mol}^2) / [(\text{J/(mol}\cdot\text{K)})(\text{m}^3/\text{mol})] = \text{K}$, pois $\text{Pa}\cdot\text{m}^3 = \text{J}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In the dilute limit $v \gg b$ and $a/(vRT) \ll 1$, both correction terms vanish and the equation reduces smoothly to $Pv = RT$ with $Z \to 1$. In the high-temperature limit $T \gg T_B$, attraction becomes negligible relative to thermal energy and $Z \approx 1 + b/v > 1$. Below the critical temperature $T_c = 8a/(27Rb)$, the van der Waals isotherm develops an unphysical mechanical instability ($\partial P/\partial v > 0$) that must be replaced by a constant-pressure coexistence tie line via the Maxwell construction.
+No limite diluído $v \gg b$ e $a/(vRT) \ll 1$, ambos os termos de correção se anulam e a equação se reduz suavemente a $Pv = RT$ com $Z \to 1$. No limite de alta temperatura $T \gg T_B$, a atração se torna desprezível em relação à energia térmica e $Z \approx 1 + b/v > 1$. Abaixo da temperatura crítica $T_c = 8a/(27Rb)$, a isoterma de van der Waals desenvolve uma instabilidade mecânica não física ($\partial P/\partial v > 0$) que deve ser substituída por uma linha de coexistência horizontal a pressão constante por meio da construção de Maxwell.
 
-### Common mistake
+### Erro comum
 
-Students frequently forget to convert $a$ and $b$ from liter-atmosphere tables into SI units ($\text{m}^3$ and $\text{Pa}$), causing factor-of-$10^3$ or $10^6$ errors in the pressure subtraction. Always check that $RT/(v - b)$ and $a/v^2$ carry identical pressure units before subtracting.
+Os estudantes frequentemente esquecem de converter $a$ e $b$ de tabelas em litro-atmosfera para unidades SI ($\text{m}^3$ e $\text{Pa}$), causando erros de fator $10^3$ ou $10^6$ na subtração da pressão. Verifique sempre se $RT/(v - b)$ e $a/v^2$ têm unidades de pressão idênticas antes de subtrair.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Ideal gas equation of state. It lays the groundwork for Phase diagrams, critical points and Maxwell construction.
+Esta aula se baseia na Equação de estado do gás ideal. Ela prepara o terreno para Diagramas de fases, pontos críticos e construção de Maxwell.

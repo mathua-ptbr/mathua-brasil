@@ -1,29 +1,29 @@
 [
   {
-    "label": "Compact embedding for subcritical exponents",
-    "section": "Compact embedding for subcritical exponents",
+    "label": "Imersão compacta para expoentes subcríticos",
+    "section": "Imersão compacta para expoentes subcríticos",
     "subgoals": [
-      "State the compact embedding W^{1,p} into L^q for q < p*",
-      "List the bounded Lipschitz and subcritical hypotheses",
-      "Outline the Arzela-Ascoli and mollification proof"
+      "Enunciar a imersão compacta de W^{1,p} em L^q para q < p*",
+      "Listar as hipóteses de Lipschitz limitado e subcrítico",
+      "Esboçar a demonstração via Arzelà-Ascoli e suavização"
     ]
   },
   {
-    "label": "Critical exponent and loss of compactness",
-    "section": "Critical exponent and loss of compactness",
+    "label": "Expoente crítico e perda de compacidade",
+    "section": "Expoente crítico e perda de compacidade",
     "subgoals": [
-      "Compute the critical exponent p* and the largest admissible integer q",
-      "Explain why compactness fails at the critical exponent",
-      "Construct a concentrating bump sequence with disjoint supports"
+      "Calcular o expoente crítico p* e o maior inteiro admissível q",
+      "Explicar por que a compacidade falha no expoente crítico",
+      "Construir uma sequência de funções concentradas com suportes disjuntos"
     ]
   },
   {
-    "label": "Admissible exponent counts and nonembedding above critical",
-    "section": "Admissible exponent counts and nonembedding above critical",
+    "label": "Contagem de expoentes admissíveis e não imersão acima do crítico",
+    "section": "Contagem de expoentes admissíveis e não imersão acima do crítico",
     "subgoals": [
-      "Count admissible integer exponents up to Q",
-      "Show nonembedding for q > p* using singularities or scaling",
-      "Explain why unbounded domains break compactness"
+      "Contar os expoentes inteiros admissíveis até Q",
+      "Mostrar a não imersão para q > p* usando singularidades ou escalonamento",
+      "Explicar por que domínios ilimitados quebram a compacidade"
     ]
   }
 ]

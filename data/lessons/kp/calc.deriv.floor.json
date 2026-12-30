@@ -1,29 +1,29 @@
 [
   {
-    "label": "The floor function",
-    "section": "The floor function",
+    "label": "A função piso",
+    "section": "A função piso",
     "subgoals": [
-      "State the relation used in the floor function",
-      "Identify the quantities in the the floor function step",
-      "Carry out the the floor function computation"
+      "Enunciar a relação usada na função piso",
+      "Identificar as quantidades na etapa da função piso",
+      "Realizar o cálculo da função piso"
     ]
   },
   {
-    "label": "Jumps",
-    "section": "Jumps",
+    "label": "Saltos",
+    "section": "Saltos",
     "subgoals": [
-      "State the relation used in jumps",
-      "Identify the quantities in the jumps step",
-      "Carry out the jumps computation"
+      "Enunciar a relação usada nos saltos",
+      "Identificar as quantidades na etapa dos saltos",
+      "Realizar o cálculo dos saltos"
     ]
   },
   {
-    "label": "Derivative on intervals",
-    "section": "Derivative on intervals",
+    "label": "Derivada em intervalos",
+    "section": "Derivada nos intervalos",
     "subgoals": [
-      "State the relation used in derivative on intervals",
-      "Identify the quantities in the derivative on intervals step",
-      "Carry out the derivative on intervals computation"
+      "Enunciar a relação usada na derivada em intervalos",
+      "Identificar as quantidades na etapa da derivada em intervalos",
+      "Realizar o cálculo da derivada em intervalos"
     ]
   }
 ]

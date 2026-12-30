@@ -1,29 +1,29 @@
 [
   {
-    "label": "The bound",
-    "section": "The bound",
+    "label": "A cota",
+    "section": "A cota",
     "subgoals": [
-      "Read the curvature bound",
-      "Square the step",
-      "Halve the product"
+      "Ler a cota de curvatura",
+      "Elevar o passo ao quadrado",
+      "Dividir o produto pela metade"
     ]
   },
   {
-    "label": "The curvature",
-    "section": "The curvature",
+    "label": "A curvatura",
+    "section": "A curvatura",
     "subgoals": [
-      "Double the bound",
-      "Keep the step fixed",
-      "Compare the errors"
+      "Dobrar a cota",
+      "Manter o passo fixo",
+      "Comparar os erros"
     ]
   },
   {
-    "label": "Scaling the step",
-    "section": "Scaling the step",
+    "label": "Escalando o passo",
+    "section": "Escalando o passo",
     "subgoals": [
-      "Scale the step",
-      "Square the factor",
-      "Predict the new error"
+      "Escalar o passo",
+      "Elevar o fator ao quadrado",
+      "Prever o novo erro"
     ]
   }
 ]

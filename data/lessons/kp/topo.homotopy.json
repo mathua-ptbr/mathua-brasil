@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: winding number on the circle",
-    "section": "Worked: winding number on the circle",
+    "label": "Resolvido: número de enrolamento no círculo",
+    "section": "Resolvido: número de enrolamento no círculo",
     "subgoals": [
-      "Lift the loop to the real line",
-      "Read the endpoint integer",
-      "Match homotopic loops to equal endpoints"
+      "Levantar o laço para a reta real",
+      "Ler o número inteiro do ponto final",
+      "Associar laços homotópicos a pontos finais iguais"
     ]
   },
   {
-    "label": "Worked: the sphere is simply connected",
-    "section": "Worked: the sphere is simply connected",
+    "label": "Resolvido: a esfera é simplesmente conexa",
+    "section": "Resolvido: a esfera é simplesmente conexa",
     "subgoals": [
-      "Perturb the loop off a point",
-      "Contract it in the punctured sphere",
-      "Conclude every loop is null-homotopic"
+      "Perturbar o laço para fora de um ponto",
+      "Contraí-lo na esfera perfurada",
+      "Concluir que todo laço é nul-homotópico"
     ]
   },
   {
-    "label": "Worked: maps into Euclidean space",
-    "section": "Worked: maps into Euclidean space",
+    "label": "Resolvido: aplicações no espaço euclidiano",
+    "section": "Resolvido: aplicações no espaço euclidiano",
     "subgoals": [
-      "Write the straight-line homotopy",
-      "Check it stays in Euclidean space",
-      "Conclude all maps are homotopic"
+      "Escrever a homotopia em linha reta",
+      "Verificar que ela permanece no espaço euclidiano",
+      "Concluir que todas as aplicações são homotópicas"
     ]
   }
 ]

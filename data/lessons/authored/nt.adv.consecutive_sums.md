@@ -1,17 +1,17 @@
-# Sums of consecutive integers
+# Somas de inteiros consecutivos
 
-Many integers are sums of two or more consecutive positive integers. The obstruction is exactly a power of two.
+Muitos inteiros são somas de dois ou mais inteiros positivos consecutivos. O obstáculo é exatamente uma potência de dois.
 
-## Odd divisors
+## Divisores ímpares
 
-The number of ways to write n as a sum of consecutive positive integers equals the number of odd divisors of n. Excluding the one-term sum leaves the odd divisors greater than 1. This is the counting principle behind the family.
+O número de maneiras de escrever n como uma soma de inteiros positivos consecutivos é igual ao número de divisores ímpares de n. Excluindo a soma de um único termo, restam os divisores ímpares maiores que 1. Este é o princípio de contagem por trás da família.
 
-## The shortest block
+## O bloco mais curto
 
-A block of length k starts at a and ends at a plus k minus 1. Its sum is k times 2a plus k minus 1 divided by 2. To find the shortest block, test k from 2 upward until a is a positive integer.
+Um bloco de comprimento k começa em a e termina em a mais k menos 1. Sua soma é k vezes 2a mais k menos 1 dividido por 2. Para encontrar o bloco mais curto, teste k a partir de 2, aumentando até que a seja um inteiro positivo.
 
-## Powers of two
+## Potências de dois
 
-A positive integer is a sum of two or more consecutive positive integers exactly when it is not a power of two. Powers of two have no odd divisor greater than 1. Every other integer has at least one such representation.
+Um inteiro positivo é uma soma de dois ou mais inteiros positivos consecutivos exatamente quando não é uma potência de dois. As potências de dois não têm divisor ímpar maior que 1. Todo outro inteiro tem pelo menos uma representação desse tipo.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

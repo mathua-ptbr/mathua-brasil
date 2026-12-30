@@ -1,29 +1,29 @@
-# Applications of the Definite Integral
+# Aplicações da Integral Definida
 
-## Work by a variable force
+## Trabalho de uma força variável
 
-When a force \(F(x)\) acts along the \(x\)-axis from \(x = a\) to \(x = b\), the work done is
+Quando uma força \(F(x)\) atua ao longo do eixo \(x\) de \(x = a\) a \(x = b\), o trabalho realizado é
 
 \[W = \int_{a}^{b} F(x)\,dx\]
 
-For a constant force this reduces to \(W = F\cdot d\). A spring with Hooke's-law force \(F(x) = kx\) stretched from 0 to \(L\) stores work \(W = kL^{2}/2\).
+Para uma força constante, isso se reduz a \(W = F\cdot d\). Uma mola com força dada pela lei de Hooke \(F(x) = kx\), esticada de 0 a \(L\), armazena o trabalho \(W = kL^{2}/2\).
 
-### Example
+### Exemplo
 
-\(F(x) = 2x\) from 0 to 3: \(W = \int_{0}^{3} 2x\,dx = 9\) joules.
+\(F(x) = 2x\) de 0 a 3: \(W = \int_{0}^{3} 2x\,dx = 9\) joules.
 
-## Center of mass
+## Centro de massa
 
-A thin rod on \([a,b]\) with density \(\rho(x)\) has total mass \(M = \int_{a}^{b}\rho(x)\,dx\) and center of mass
+Uma haste fina em \([a,b]\) com densidade \(\rho(x)\) tem massa total \(M = \int_{a}^{b}\rho(x)\,dx\) e centro de massa
 
 \[\bar{x} = \frac{1}{M}\int_{a}^{b} x\,\rho(x)\,dx\]
 
-For uniform density the center is the midpoint. Denser regions pull \(\bar{x}\) toward themselves: for \(\rho(x) = x\) on \([0,1]\), \(M = 1/2\) and \(\bar{x} = 2/3\).
+Para densidade uniforme, o centro é o ponto médio. Regiões mais densas puxam \(\bar{x}\) para si: para \(\rho(x) = x\) em \([0,1]\), \(M = 1/2\) e \(\bar{x} = 2/3\).
 
-## Surface of revolution
+## Superfície de revolução
 
-Revolving \(y = f(x) \geq 0\) about the \(x\)-axis sweeps bands of radius \(f(x)\) and slant width \(\sqrt{1+(f')^{2}}\,dx\):
+Girar \(y = f(x) \geq 0\) em torno do eixo \(x\) varre faixas de raio \(f(x)\) e largura inclinada \(\sqrt{1+(f')^{2}}\,dx\):
 
 \[S = 2\pi\int_{a}^{b} f(x)\sqrt{1+(f'(x))^{2}}\,dx\]
 
-The \(2\pi f(x)\) factor is the circumference; the square root corrects for slant. Revolving a semicircle of radius \(r\) recovers \(S = 4\pi r^{2}\).
+O fator \(2\pi f(x)\) é o comprimento da circunferência; a raiz quadrada corrige a inclinação. Girar uma semicircunferência de raio \(r\) recupera \(S = 4\pi r^{2}\).

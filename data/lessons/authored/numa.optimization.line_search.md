@@ -1,27 +1,27 @@
-# Line search
+# Busca linear
 
-A line search chooses a step length along a search direction. An exact search minimizes the one-dimensional restriction of the objective.
+Uma busca linear escolhe o comprimento do passo ao longo de uma direção de busca. Uma busca exata minimiza a restrição unidimensional da função objetivo.
 
-## The exact step for a quadratic
+## O passo exato para uma função quadrática
 
-For \(f(x)=(x-c)^2\) and direction \(d\), the exact step is \(\alpha=(c-x_0)d\). It reaches the minimum in one step.
+Para \(f(x)=(x-c)^2\) e direção \(d\), o passo exato é \(\alpha=(c-x_0)d\). Ele atinge o mínimo em um único passo.
 
-The derivative along the line is zero at the minimum. For a quadratic, that condition is linear in \(\alpha\).
+A derivada ao longo da reta é zero no mínimo. Para uma função quadrática, essa condição é linear em \(\alpha\).
 
-A negative direction reverses the sign of the step.
+Uma direção negativa inverte o sinal do passo.
 
-## Inexact line searches
+## Buscas lineares inexatas
 
-Large problems rarely afford an exact line search. The Armijo condition requires a sufficient decrease in the objective.
+Problemas grandes raramente permitem uma busca linear exata. A condição de Armijo exige uma diminuição suficiente da função objetivo.
 
-The curvature condition prevents a step that is too short. Together they form the Wolfe conditions.
+A condição de curvatura evita um passo curto demais. Juntas, elas formam as condições de Wolfe.
 
-The two conditions bracket a useful range of step lengths without solving a one-dimensional problem exactly.
+As duas condições delimitam uma faixa útil de comprimentos de passo sem resolver exatamente um problema unidimensional.
 
-## Strong Wolfe and cost
+## Wolfe forte e custo
 
-The strong Wolfe conditions add a bound on the magnitude of the directional derivative. They consist of two inequalities.
+As condições de Wolfe forte acrescentam um limite ao módulo da derivada direcional. Elas consistem em duas desigualdades.
 
-A line search trades extra function evaluations for a better step. The best choice depends on the cost of evaluating the objective.
+Uma busca linear troca avaliações extras da função por um passo melhor. A melhor escolha depende do custo de calcular a função objetivo.
 
-Cheap objectives favor tighter searches, while expensive simulations favor looser ones.
+Funções objetivo baratas favorecem buscas mais rigorosas, enquanto simulações caras favorecem buscas mais frouxas.

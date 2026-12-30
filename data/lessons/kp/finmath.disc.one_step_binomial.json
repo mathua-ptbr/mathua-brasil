@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and no-arbitrage bounds",
-    "section": "One-step binomial replication and no-arbitrage: definition and assumptions",
+    "label": "Definições e limites de não arbitragem",
+    "section": "Replicação binomial de um passo e ausência de arbitragem: definição e hipóteses",
     "subgoals": [
-      "Define the one-step stock states, bond gross return and the condition d < 1+r < u",
-      "Write the risk-neutral up probability in terms of u, d and r",
-      "State the complete-market, frictionless and no-dividend assumptions of the model"
+      "Definir os estados da ação em um passo, o retorno bruto do título e a condição d < 1+r < u",
+      "Escrever a probabilidade neutra ao risco de alta em termos de u, d e r",
+      "Enunciar as hipóteses de mercado completo, sem fricções e sem dividendos do modelo"
     ]
   },
   {
-    "label": "Replication equations and pricing formula",
-    "section": "One-step binomial replication and no-arbitrage: derivation and core formulas",
+    "label": "Equações de replicação e fórmula de precificação",
+    "section": "Replicação binomial de um passo e ausência de arbitragem: dedução e fórmulas centrais",
     "subgoals": [
-      "Solve the two state equations for the replicating delta and bond position",
-      "Show that the cost of the replicating portfolio equals the risk-neutral discounted expectation",
-      "Explain why deviations between option price and replication cost create arbitrage"
+      "Resolver as duas equações de estado para o delta e a posição no título da carteira replicante",
+      "Mostrar que o custo da carteira replicante é igual à esperança descontada neutra ao risco",
+      "Explicar por que divergências entre o preço da opção e o custo de replicação geram arbitragem"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "One-step binomial replication and no-arbitrage: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Replicação binomial de um passo e ausência de arbitragem: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Compute risk-neutral probability, call payoffs and call price for a one-step tree",
-      "Compute replicating delta and bond position and verify they reproduce the option price",
-      "Construct a parameter set violating the no-arbitrage bounds and interpret the invalid probability"
+      "Calcular a probabilidade neutra ao risco, os pagamentos da opção de compra e o preço da opção de compra para uma árvore de um passo",
+      "Calcular o delta e a posição no título da carteira replicante e verificar que reproduzem o preço da opção",
+      "Construir um conjunto de parâmetros que viole os limites de não arbitragem e interpretar a probabilidade inválida"
     ]
   }
 ]

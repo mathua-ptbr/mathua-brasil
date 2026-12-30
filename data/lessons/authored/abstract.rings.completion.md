@@ -1,21 +1,21 @@
-# Completions of rings
+# Completamentos de anéis
 
-Completion passes to inverse limits of quotients by powers of an ideal. It adds limits that the ring did not contain.
+O completamento passa a limites inversos de quocientes por potências de um ideal. Ele acrescenta limites que o anel não continha.
 
-## Definition
+## Definição
 
-The \(I\)-adic completion is the inverse limit of the rings \(R/I^n\).
+O completamento \(I\)-ádico é o limite inverso dos anéis \(R/I^n\).
 
-## Example
+## Exemplo
 
-The completion of \(\mathbb{Z}\) at \((p)\) is the ring of \(p\)-adic integers.
+O completamento de \(\mathbb{Z}\) em \((p)\) é o anel dos inteiros \(p\)-ádicos.
 
-## Stages
+## Etapas
 
-The \(n\)-th stage is the quotient \(R/I^n\), and the first stage is \(R/I\).
+A \(n\)-ésima etapa é o quociente \(R/I^n\), e a primeira etapa é \(R/I\).
 
-To check your understanding, take quotients, localise at p and index the stages.
+Para verificar sua compreensão, tome quocientes, localize em p e indexe as etapas.
 
-Completion replaces a ring by its formal neighbourhood.
+O completamento substitui um anel por sua vizinhança formal.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

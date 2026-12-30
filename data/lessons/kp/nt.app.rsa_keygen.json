@@ -1,29 +1,29 @@
 [
   {
-    "label": "The modulus",
-    "section": "The modulus",
+    "label": "O módulo",
+    "section": "O módulo",
     "subgoals": [
-      "Multiply the primes",
-      "Keep the factors secret",
-      "State the public key"
+      "Multiplicar os primos",
+      "Manter os fatores em segredo",
+      "Declarar a chave pública"
     ]
   },
   {
-    "label": "The totient",
-    "section": "The totient",
+    "label": "A função totiente",
+    "section": "A função totiente",
     "subgoals": [
-      "Subtract one from each prime",
-      "Multiply",
-      "Count the units"
+      "Subtrair um de cada primo",
+      "Multiplicar",
+      "Contar as unidades"
     ]
   },
   {
-    "label": "The private exponent",
-    "section": "The private exponent",
+    "label": "O expoente privado",
+    "section": "O expoente privado",
     "subgoals": [
-      "Invert e",
-      "Reduce modulo the totient",
-      "Check the product"
+      "Inverter e",
+      "Reduzir módulo a função totiente",
+      "Verificar o produto"
     ]
   }
 ]

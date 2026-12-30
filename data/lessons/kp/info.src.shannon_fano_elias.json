@@ -1,29 +1,29 @@
 [
   {
-    "label": "Interval assignment and cumulative probabilities",
-    "section": "Interval assignment and cumulative probabilities",
+    "label": "Atribuição de intervalos e probabilidades acumuladas",
+    "section": "Atribuição de intervalos e probabilidades acumuladas",
     "subgoals": [
-      "State the definition and hypotheses for Interval assignment and cumulative probabilities",
-      "Work through the derivation or bound in Interval assignment and cumulative probabilities",
-      "Apply Interval assignment and cumulative probabilities to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Atribuição de intervalos e probabilidades acumuladas",
+      "Desenvolver a dedução ou o limitante em Atribuição de intervalos e probabilidades acumuladas",
+      "Aplicar Atribuição de intervalos e probabilidades acumuladas a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Shannon-Fano-Elias codeword lengths",
-    "section": "Shannon-Fano-Elias codeword lengths",
+    "label": "Comprimentos de palavra-código de Shannon-Fano-Elias",
+    "section": "Comprimentos de palavra-código de Shannon-Fano-Elias",
     "subgoals": [
-      "State the definition and hypotheses for Shannon-Fano-Elias codeword lengths",
-      "Work through the derivation or bound in Shannon-Fano-Elias codeword lengths",
-      "Apply Shannon-Fano-Elias codeword lengths to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Comprimentos de palavra-código de Shannon-Fano-Elias",
+      "Desenvolver a dedução ou o limitante em Comprimentos de palavra-código de Shannon-Fano-Elias",
+      "Aplicar Comprimentos de palavra-código de Shannon-Fano-Elias a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Arithmetic coding as the block length limit",
-    "section": "Arithmetic coding as the block length limit",
+    "label": "Codificação aritmética como limite do comprimento de bloco",
+    "section": "Codificação aritmética como limite de comprimento de bloco",
     "subgoals": [
-      "State the definition and hypotheses for Arithmetic coding as the block length limit",
-      "Work through the derivation or bound in Arithmetic coding as the block length limit",
-      "Apply Arithmetic coding as the block length limit to a concrete finite instance"
+      "Enunciar a definição e as hipóteses de Codificação aritmética como limite do comprimento de bloco",
+      "Desenvolver a dedução ou o limitante em Codificação aritmética como limite do comprimento de bloco",
+      "Aplicar Codificação aritmética como limite do comprimento de bloco a um exemplo finito concreto"
     ]
   }
 ]

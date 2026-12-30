@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cartier data, local equations and line bundle",
-    "section": "Definitions and hypotheses",
+    "label": "Dados de Cartier, equações locais e fibrado de retas",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define Cartier divisor by local rational functions and transition ratios",
-      "Construct the line bundle O_X(D) from a Cartier divisor",
-      "Distinguish principal and effective Cartier divisors"
+      "Definir divisor de Cartier por funções racionais locais e razões de transição",
+      "Construir o fibrado de retas O_X(D) a partir de um divisor de Cartier",
+      "Distinguir divisores de Cartier principais e efetivos"
     ]
   },
   {
-    "label": "Weil-Cartier correspondence and O(D) sections",
-    "section": "Theorem and proof",
+    "label": "Correspondência de Weil-Cartier e seções de O(D)",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Prove Weil and Cartier divisors agree on smooth curves",
-      "Identify line bundle isomorphism classes with Cartier divisor classes",
-      "Compute sections L(D) as bounded pole rational functions"
+      "Provar que divisores de Weil e de Cartier coincidem em curvas lisas",
+      "Identificar classes de isomorfismo de fibrados de retas com classes de divisores de Cartier",
+      "Calcular seções L(D) como funções racionais com polos limitados"
     ]
   },
   {
-    "label": "O(3) on P1 section dimension and singular non-Cartier ideal",
-    "section": "Worked example and failure modes",
+    "label": "Dimensão da seção de O(3) em P1 e ideal singular não-Cartier",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Give local equations defining 3 times infinity on P^1",
-      "Compute the four-dimensional space of cubic sections",
-      "Show (x,y) is not principal at a node local ring"
+      "Dar equações locais que definem 3 vezes o infinito em P^1",
+      "Calcular o espaço quadridimensional de seções cúbicas",
+      "Mostrar que (x,y) não é principal no anel local de um nó"
     ]
   }
 ]

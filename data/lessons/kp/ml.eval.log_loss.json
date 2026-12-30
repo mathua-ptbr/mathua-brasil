@@ -1,29 +1,29 @@
 [
   {
-    "label": "Log loss for one example",
-    "section": "Log loss for one example",
+    "label": "Log loss para um exemplo",
+    "section": "Log loss para um exemplo",
     "subgoals": [
-      "State the relation used in log loss for one example",
-      "Identify the quantities in the log loss for one example step",
-      "Carry out the log loss for one example computation"
+      "Enunciar a relação usada no log loss para um exemplo",
+      "Identificar as quantidades na etapa de log loss para um exemplo",
+      "Realizar o cálculo do log loss para um exemplo"
     ]
   },
   {
-    "label": "Proper scoring rules",
-    "section": "Proper scoring rules",
+    "label": "Regras de pontuação próprias",
+    "section": "Regras de pontuação próprias",
     "subgoals": [
-      "State the relation used in proper scoring rules",
-      "Identify the quantities in the proper scoring rules step",
-      "Carry out the proper scoring rules computation"
+      "Enunciar a relação usada nas regras de pontuação próprias",
+      "Identificar as quantidades na etapa das regras de pontuação próprias",
+      "Realizar o cálculo das regras de pontuação próprias"
     ]
   },
   {
-    "label": "Log loss and accuracy",
-    "section": "Log loss and accuracy",
+    "label": "Log loss e acurácia",
+    "section": "Log loss e acurácia",
     "subgoals": [
-      "State the relation used in log loss and accuracy",
-      "Identify the quantities in the log loss and accuracy step",
-      "Carry out the log loss and accuracy computation"
+      "Enunciar a relação usada no log loss e acurácia",
+      "Identificar as quantidades na etapa de log loss e acurácia",
+      "Realizar o cálculo do log loss e acurácia"
     ]
   }
 ]

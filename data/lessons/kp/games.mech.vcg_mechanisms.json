@@ -1,29 +1,29 @@
 [
   {
-    "label": "Welfare-maximizing allocation",
-    "section": "Welfare-maximizing allocation",
+    "label": "Alocação que maximiza o bem-estar",
+    "section": "Alocação que maximiza o bem-estar",
     "subgoals": [
-      "Compute total welfare of candidate assignments",
-      "Select the welfare-maximizing assignment in a two-by-two market",
-      "Explain how VCG generalizes second-price allocation"
+      "Calcular o bem-estar total de alocações candidatas",
+      "Selecionar a alocação que maximiza o bem-estar em um mercado dois por dois",
+      "Explicar como o VCG generaliza a alocação de segundo preço"
     ]
   },
   {
-    "label": "VCG payments as externalities",
-    "section": "VCG payments as externalities",
+    "label": "Pagamentos VCG como externalidades",
+    "section": "Pagamentos VCG como externalidades",
     "subgoals": [
-      "Compute a VCG payment as an externality on others",
-      "Evaluate payment when the winner does not harm others",
-      "Explain why VCG payments encourage truthful reporting"
+      "Calcular um pagamento VCG como externalidade sobre os outros",
+      "Avaliar o pagamento quando o vencedor não prejudica os outros",
+      "Explicar por que os pagamentos VCG incentivam a revelação sincera"
     ]
   },
   {
-    "label": "Pivotal agents in public projects",
-    "section": "Pivotal agents in public projects",
+    "label": "Agentes pivô em projetos públicos",
+    "section": "Agentes pivô em projetos públicos",
     "subgoals": [
-      "Identify a pivotal agent in a public-project decision",
-      "Compute a pivotal VCG payment C minus others' value",
-      "Check individual rationality for the pivotal agent"
+      "Identificar um agente pivô em uma decisão de projeto público",
+      "Calcular um pagamento VCG pivô C menos o valor dos outros",
+      "Verificar a racionalidade individual para o agente pivô"
     ]
   }
 ]

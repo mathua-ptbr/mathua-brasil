@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cardinal arithmetic around the continuum",
-    "section": "Cardinal arithmetic around the continuum",
+    "label": "Aritmética cardinal em torno do contínuo",
+    "section": "Aritmética cardinal em torno do contínuo",
     "subgoals": [
-      "State CH as 2 to the aleph-zero equals aleph-one and state GCH for all alephs",
-      "Compute cardinal exponentiation under GCH for infinite cardinals kappa at most lambda",
-      "Derive CH at the bottom of the GCH formula and contrast it with finite power sets"
+      "Enunciar a HC como 2 elevado a alef-zero igual a alef-um e enunciar a HGC para todos os alefes",
+      "Calcular a exponenciação cardinal sob a HGC para cardinais infinitos kappa menores ou iguais a lambda",
+      "Deduzir a HC na base da fórmula da HGC e contrastá-la com conjuntos das partes finitos"
     ]
   },
   {
-    "label": "Finite analogues and the count of uncountable sizes",
-    "section": "Finite analogues and the count of uncountable sizes",
+    "label": "Análogos finitos e a contagem de tamanhos não enumeráveis",
+    "section": "Análogos finitos e a contagem de tamanhos não enumeráveis",
     "subgoals": [
-      "Count subsets and tuples of a finite set to model continuum-sized operations",
-      "Evaluate cardinal expressions such as aleph-zero to a finite power in ZFC",
-      "Explain why the existence of an uncountable cardinal below the continuum cannot be decided by finite counting"
+      "Contar subconjuntos e tuplas de um conjunto finito para modelar operações de tamanho do contínuo",
+      "Calcular expressões cardinais como alef-zero elevado a uma potência finita em ZFC",
+      "Explicar por que a existência de um cardinal não enumerável abaixo do contínuo não pode ser decidida por contagem finita"
     ]
   },
   {
-    "label": "The aleph hierarchy and beth numbers",
-    "section": "The aleph hierarchy and beth numbers",
+    "label": "A hierarquia dos alefes e os números beth",
+    "section": "A hierarquia dos alefes e os números beth",
     "subgoals": [
-      "Define aleph-alpha and beth-alpha by transfinite recursion and evaluate their first few values",
-      "State the relation between CH, GCH and the equality beth-one = aleph-one",
-      "Prove that iterated power sets form a strict increasing sequence of cardinals"
+      "Definir alef-alfa e beth-alfa por recursão transfinita e calcular seus primeiros valores",
+      "Enunciar a relação entre a HC, a HGC e a igualdade beth-um = alef-um",
+      "Provar que conjuntos das partes iterados formam uma sequência estritamente crescente de cardinais"
     ]
   }
 ]

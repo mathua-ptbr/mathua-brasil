@@ -1,7 +1,7 @@
 [
   {
     "id": "sigctrl.lti.signals_energy",
-    "label": "Continuous and discrete signals, energy and power",
+    "label": "Sinais contínuos e discretos, energia e potência",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "sigctrl.lti.impulse_step",
-    "label": "Unit impulse, unit step and sifting property",
+    "label": "Impulso unitário, degrau unitário e propriedade de peneiramento",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "sigctrl.lti.system_properties",
-    "label": "Linearity, time invariance and memory",
+    "label": "Linearidade, invariância no tempo e memória",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "sigctrl.lti.discrete_convolution",
-    "label": "Discrete-time convolution sums",
+    "label": "Somas de convolução em tempo discreto",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -71,7 +71,7 @@
   },
   {
     "id": "sigctrl.lti.continuous_convolution",
-    "label": "Continuous-time convolution integrals",
+    "label": "Integrais de convolução em tempo contínuo",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -90,7 +90,7 @@
   },
   {
     "id": "sigctrl.lti.causality",
-    "label": "Causality and impulse-response support",
+    "label": "Causalidade e suporte da resposta ao impulso",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -107,7 +107,7 @@
   },
   {
     "id": "sigctrl.lti.bibo_stability",
-    "label": "BIBO stability and absolute summability",
+    "label": "Estabilidade BIBO e somabilidade absoluta",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -126,7 +126,7 @@
   },
   {
     "id": "sigctrl.lti.diff_equations",
-    "label": "Linear constant-coefficient difference equations",
+    "label": "Equações de diferenças lineares de coeficientes constantes",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -145,7 +145,7 @@
   },
   {
     "id": "sigctrl.lti.eigenfunctions",
-    "label": "Complex exponentials as LTI eigenfunctions",
+    "label": "Exponenciais complexas como autofunções de sistemas LIT",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -164,7 +164,7 @@
   },
   {
     "id": "sigctrl.lti.block_interconnect",
-    "label": "Series, parallel and feedback LTI interconnections",
+    "label": "Interconexões LIT em série, paralelo e realimentação",
     "domain": "signal_control",
     "subdomain": "sigctrl.lti",
     "grading_type": "numeric",
@@ -181,7 +181,7 @@
   },
   {
     "id": "sigctrl.tr.ctft",
-    "label": "Continuous-time Fourier transform and duality",
+    "label": "Transformada de Fourier em tempo contínuo e dualidade",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -200,7 +200,7 @@
   },
   {
     "id": "sigctrl.tr.dtft",
-    "label": "Discrete-time Fourier transform and spectral periodicity",
+    "label": "Transformada de Fourier em tempo discreto e periodicidade espectral",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -217,7 +217,7 @@
   },
   {
     "id": "sigctrl.tr.dft",
-    "label": "Discrete Fourier transform and circular convolution",
+    "label": "Transformada discreta de Fourier e convolução circular",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -236,7 +236,7 @@
   },
   {
     "id": "sigctrl.tr.fft",
-    "label": "Cooley-Tukey fast Fourier transform complexity",
+    "label": "Complexidade da transformada rápida de Fourier de Cooley-Tukey",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -253,7 +253,7 @@
   },
   {
     "id": "sigctrl.tr.parseval_energy",
-    "label": "Parseval and Plancherel energy conservation",
+    "label": "Conservação de energia de Parseval e Plancherel",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -272,7 +272,7 @@
   },
   {
     "id": "sigctrl.tr.laplace_roc",
-    "label": "Bilateral Laplace transform and regions of convergence",
+    "label": "Transformada de Laplace bilateral e regiões de convergência",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -291,7 +291,7 @@
   },
   {
     "id": "sigctrl.tr.z_transform",
-    "label": "Z-transform and discrete regions of convergence",
+    "label": "Transformada Z e regiões de convergência discretas",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -310,7 +310,7 @@
   },
   {
     "id": "sigctrl.tr.inverse_z",
-    "label": "Inverse Z-transform via partial fractions and residues",
+    "label": "Transformada Z inversa por frações parciais e resíduos",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -329,7 +329,7 @@
   },
   {
     "id": "sigctrl.tr.poles_zeros",
-    "label": "Poles, zeros and geometric frequency response",
+    "label": "Polos, zeros e resposta em frequência geométrica",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -348,7 +348,7 @@
   },
   {
     "id": "sigctrl.tr.allpass_minphase",
-    "label": "Minimum-phase and all-pass systems",
+    "label": "Sistemas de fase mínima e passa-tudo",
     "domain": "signal_control",
     "subdomain": "sigctrl.transforms",
     "grading_type": "numeric",
@@ -365,7 +365,7 @@
   },
   {
     "id": "sigctrl.sf.nyquist_shannon",
-    "label": "Nyquist-Shannon sampling theorem",
+    "label": "Teorema da amostragem de Nyquist-Shannon",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -384,7 +384,7 @@
   },
   {
     "id": "sigctrl.sf.aliasing",
-    "label": "Spectral aliasing and anti-aliasing filters",
+    "label": "Aliasing espectral e filtros anti-aliasing",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -401,7 +401,7 @@
   },
   {
     "id": "sigctrl.sf.windowing_leakage",
-    "label": "Finite windowing and spectral leakage",
+    "label": "Janelamento finito e vazamento espectral",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -418,7 +418,7 @@
   },
   {
     "id": "sigctrl.sf.fir_design",
-    "label": "Linear-phase FIR digital filters",
+    "label": "Filtros digitais FIR de fase linear",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -437,7 +437,7 @@
   },
   {
     "id": "sigctrl.sf.iir_design",
-    "label": "IIR filters: Butterworth, Chebyshev and bilinear transform",
+    "label": "Filtros IIR: Butterworth, Chebyshev e transformação bilinear",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -454,7 +454,7 @@
   },
   {
     "id": "sigctrl.sf.psd_wiener_khinchin",
-    "label": "Autocorrelation and Wiener-Khinchin power spectral density",
+    "label": "Autocorrelação e densidade espectral de potência de Wiener-Khinchin",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -473,7 +473,7 @@
   },
   {
     "id": "sigctrl.sf.wiener_filter",
-    "label": "Optimal Wiener filtering for noisy signals",
+    "label": "Filtragem ótima de Wiener para sinais ruidosos",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -490,7 +490,7 @@
   },
   {
     "id": "sigctrl.sf.stft_spectrogram",
-    "label": "Short-time Fourier transform and time-frequency resolution",
+    "label": "Transformada de Fourier de tempo curto e resolução tempo-frequência",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -507,7 +507,7 @@
   },
   {
     "id": "sigctrl.sf.wavelets",
-    "label": "Haar and multiresolution wavelet filter banks",
+    "label": "Bancos de filtros wavelet de Haar e multirresolução",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -524,7 +524,7 @@
   },
   {
     "id": "sigctrl.sf.multirate",
-    "label": "Decimation, interpolation and polyphase resampling",
+    "label": "Decimação, interpolação e reamostragem polifásica",
     "domain": "signal_control",
     "subdomain": "sigctrl.sampling_filters",
     "grading_type": "numeric",
@@ -543,7 +543,7 @@
   },
   {
     "id": "sigctrl.cc.feedback_sensitivity",
-    "label": "Closed-loop feedback, sensitivity and disturbance rejection",
+    "label": "Realimentação em malha fechada, sensibilidade e rejeição de perturbações",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -562,7 +562,7 @@
   },
   {
     "id": "sigctrl.cc.steady_state_error",
-    "label": "System type and steady-state tracking errors",
+    "label": "Tipo do sistema e erros de rastreamento em regime permanente",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -579,7 +579,7 @@
   },
   {
     "id": "sigctrl.cc.routh_hurwitz",
-    "label": "Routh-Hurwitz algebraic stability criterion",
+    "label": "Critério algébrico de estabilidade de Routh-Hurwitz",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -596,7 +596,7 @@
   },
   {
     "id": "sigctrl.cc.root_locus",
-    "label": "Evans root-locus rules and asymptotes",
+    "label": "Regras e assíntotas do lugar das raízes de Evans",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -615,7 +615,7 @@
   },
   {
     "id": "sigctrl.cc.bode_plots",
-    "label": "Bode magnitude and phase asymptotes",
+    "label": "Assíntotas de magnitude e fase do diagrama de Bode",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -632,7 +632,7 @@
   },
   {
     "id": "sigctrl.cc.nyquist_stability",
-    "label": "Argument principle and Nyquist stability criterion",
+    "label": "Princípio do argumento e critério de estabilidade de Nyquist",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -651,7 +651,7 @@
   },
   {
     "id": "sigctrl.cc.gain_phase_margins",
-    "label": "Gain margin, phase margin and robustness",
+    "label": "Margem de ganho, margem de fase e robustez",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -668,7 +668,7 @@
   },
   {
     "id": "sigctrl.cc.lead_lag",
-    "label": "Lead and lag frequency-domain compensators",
+    "label": "Compensadores avanço e atraso no domínio da frequência",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -685,7 +685,7 @@
   },
   {
     "id": "sigctrl.cc.pid_control",
-    "label": "PID control architecture and tuning tradeoffs",
+    "label": "Arquitetura de controle PID e compromissos de sintonia",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -704,7 +704,7 @@
   },
   {
     "id": "sigctrl.cc.delay_nonmin",
-    "label": "Time delays and right-half-plane zero limitations",
+    "label": "Atrasos de tempo e limitações de zeros no semiplano direito",
     "domain": "signal_control",
     "subdomain": "sigctrl.classical_control",
     "grading_type": "numeric",
@@ -723,7 +723,7 @@
   },
   {
     "id": "sigctrl.ss.realizations",
-    "label": "State-space models and matrix exponential response",
+    "label": "Modelos em espaço de estados e resposta pela exponencial matricial",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -742,7 +742,7 @@
   },
   {
     "id": "sigctrl.ss.similarity_canonical",
-    "label": "Similarity transforms and controllable canonical forms",
+    "label": "Transformações de similaridade e formas canônicas controláveis",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -761,7 +761,7 @@
   },
   {
     "id": "sigctrl.ss.controllability",
-    "label": "Kalman controllability rank test and Gramian",
+    "label": "Teste de posto de controlabilidade de Kalman e gramiano",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -778,7 +778,7 @@
   },
   {
     "id": "sigctrl.ss.observability",
-    "label": "Observability rank test and duality",
+    "label": "Teste de posto de observabilidade e dualidade",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -795,7 +795,7 @@
   },
   {
     "id": "sigctrl.ss.kalman_decomp",
-    "label": "Minimal realizations and Kalman decomposition",
+    "label": "Realizações mínimas e decomposição de Kalman",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -812,7 +812,7 @@
   },
   {
     "id": "sigctrl.ss.pole_placement",
-    "label": "State feedback and Ackermann pole placement",
+    "label": "Realimentação de estados e alocação de polos de Ackermann",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -829,7 +829,7 @@
   },
   {
     "id": "sigctrl.ss.luenberger_observer",
-    "label": "Luenberger state observers and estimation error",
+    "label": "Observadores de estado de Luenberger e erro de estimação",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -846,7 +846,7 @@
   },
   {
     "id": "sigctrl.ss.separation_principle",
-    "label": "Output feedback and the separation principle",
+    "label": "Realimentação de saída e o princípio da separação",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -865,7 +865,7 @@
   },
   {
     "id": "sigctrl.ss.lyapunov_control",
-    "label": "Lyapunov matrix equations for linear control stability",
+    "label": "Equações matriciais de Lyapunov para estabilidade de controle linear",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",
@@ -884,7 +884,7 @@
   },
   {
     "id": "sigctrl.ss.kalman_hinf",
-    "label": "Kalman-Bucy filtering, LQG and H-infinity robustness",
+    "label": "Filtragem de Kalman-Bucy, LQG e robustez H-infinito",
     "domain": "signal_control",
     "subdomain": "sigctrl.state_space",
     "grading_type": "numeric",

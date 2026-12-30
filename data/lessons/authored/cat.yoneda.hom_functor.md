@@ -1,41 +1,41 @@
-# Hom functors
+# Funtores Hom
 
-For a fixed object in a category, the morphisms out of it form a covariant functor to sets, while the morphisms into it form a contravariant functor to sets. These hom functors are the basic probes of category theory and the objects of the Yoneda embedding. This lesson defines both hom functors, describes their action on morphisms and computes the size of hom functors in finite categories and chains.
+Para um objeto fixo em uma categoria, os morfismos que saem dele formam um funtor covariante para conjuntos, enquanto os morfismos que entram nele formam um funtor contravariante para conjuntos. Esses funtores hom são as sondagens básicas da teoria das categorias e os objetos do mergulho de Yoneda. Esta aula define ambos os funtores hom, descreve sua ação sobre morfismos e calcula o tamanho dos funtores hom em categorias finitas e cadeias.
 
-## Definition and notation
+## Definição e notação
 
-Let $\mathcal{C}$ be a locally small category and $c$ an object. The **covariant hom functor** $\operatorname{Hom}(c,-):\mathcal{C}\to\mathbf{Set}$ sends an object $x$ to $\operatorname{Hom}(c,x)$ and a morphism $f:x\to y$ to the function $f\circ(-):\operatorname{Hom}(c,x)\to\operatorname{Hom}(c,y)$. The **contravariant hom functor** $\operatorname{Hom}(-,c):\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$ sends $x$ to $\operatorname{Hom}(x,c)$ and a morphism $f:x\to y$ to precomposition $(-)\circ f:\operatorname{Hom}(y,c)\to\operatorname{Hom}(x,c)$.
+Seja $\mathcal{C}$ uma categoria localmente pequena e $c$ um objeto. O **funtor hom covariante** $\operatorname{Hom}(c,-):\mathcal{C}\to\mathbf{Set}$ leva um objeto $x$ em $\operatorname{Hom}(c,x)$ e um morfismo $f:x\to y$ na função $f\circ(-):\operatorname{Hom}(c,x)\to\operatorname{Hom}(c,y)$. O **funtor hom contravariante** $\operatorname{Hom}(-,c):\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$ leva $x$ em $\operatorname{Hom}(x,c)$ e um morfismo $f:x\to y$ na pré-composição $(-)\circ f:\operatorname{Hom}(y,c)\to\operatorname{Hom}(x,c)$.
 
-## Covariant and contravariant hom functors
+## Funtores hom covariante e contravariante
 
-Both hom functors are functors because composition is associative and identities act trivially. For a finite category with $n$ objects, $k$ endomorphisms at each object and $m$ morphisms into a fixed object $c$ from each other object, the covariant hom functor at $c$ collects $k$ endomorphisms of $c$ and $m$ morphisms to each of the $n-1$ other objects. The total number of elements across all objects is therefore $k+(n-1)m$. The contravariant hom functor at $c$ has the same total when $m$ counts morphisms into $c$ from each other object.
+Ambos os funtores hom são funtores porque a composição é associativa e as identidades agem trivialmente. Para uma categoria finita com $n$ objetos, $k$ endomorfismos em cada objeto e $m$ morfismos entrando em um objeto fixo $c$ a partir de cada outro objeto, o funtor hom covariante em $c$ reúne $k$ endomorfismos de $c$ e $m$ morfismos para cada um dos $n-1$ outros objetos. O número total de elementos em todos os objetos é, portanto, $k+(n-1)m$. O funtor hom contravariante em $c$ tem o mesmo total quando $m$ conta os morfismos entrando em $c$ a partir de cada outro objeto.
 
-## Hom functor action on morphisms
+## Ação do funtor hom sobre morfismos
 
-On morphisms, the covariant hom functor sends $f:x\to y$ to the map $f_*:g\mapsto f\circ g$. The contravariant hom functor sends $f:x\to y$ to $f^*:h\mapsto h\circ f$ in the opposite direction. Functoriality amounts to the identities $(g\circ f)_*=g_*\circ f_*$ and $(g\circ f)^*=f^*\circ g^*$. In a finite category these maps act between finite sets of morphisms and their injectivity or surjectivity encodes whether $f$ is a monomorphism or epimorphism.
+Sobre morfismos, o funtor hom covariante leva $f:x\to y$ na aplicação $f_*:g\mapsto f\circ g$. O funtor hom contravariante leva $f:x\to y$ em $f^*:h\mapsto h\circ f$ na direção oposta. A funtorialidade se resume às identidades $(g\circ f)_*=g_*\circ f_*$ e $(g\circ f)^*=f^*\circ g^*$. Em uma categoria finita, essas aplicações agem entre conjuntos finitos de morfismos, e sua injetividade ou sobrejetividade codifica se $f$ é um monomorfismo ou um epimorfismo.
 
-## Hom functors on thin categories
+## Funtores hom em categorias finas
 
-In the thin category of a chain with $n$ objects numbered $1<\dots<n$, the hom-set $\operatorname{Hom}(c,y)$ is a singleton when $c\le y$ and empty otherwise. For the $i$-th object $c$, the covariant hom functor is nonempty at exactly the objects numbered $i,i+1,\dots,n$, so across all objects it has $n-i+1$ elements. This simple support pattern makes thin categories a clean laboratory for hom-functor calculations.
+Na categoria fina de uma cadeia com $n$ objetos numerados $1<\dots<n$, o hom-conjunto $\operatorname{Hom}(c,y)$ é um singleton quando $c\le y$ e vazio caso contrário. Para o $i$-ésimo objeto $c$, o funtor hom covariante é não vazio exatamente nos objetos numerados $i,i+1,\dots,n$, de modo que, em todos os objetos, ele tem $n-i+1$ elementos. Esse padrão simples de suporte faz das categorias finas um laboratório limpo para cálculos de funtores hom.
 
-## Theorem and proof sketch
+## Proposição e esboço de prova
 
-**Proposition.** The covariant hom functor preserves the composition order and identities and for every morphism $f:x\to y$ the induced map $f_*$ is injective exactly when $f$ is a monomorphism.
+**Proposição.** O funtor hom covariante preserva a ordem de composição e as identidades, e para todo morfismo $f:x\to y$ a aplicação induzida $f_*$ é injetiva exatamente quando $f$ é um monomorfismo.
 
-- Proof. If $f:x\to y$ and $g:y\to z$, then for $h:c\to x$ we have $(g\circ f)_*(h)=(g\circ f)\circ h=g\circ(f\circ h)=g_*(f_*(h))$, using associativity. Also $(1_x)_*(h)=1_x\circ h=h$. For the second claim, $f_*$ is injective when $f\circ g_1=f\circ g_2$ for parallel $g_1,g_2:c\to x$ implies $g_1=g_2$, which is the cancellation definition of a monomorphism for all test objects $c$. Conversely if $f_*$ is injective for every $c$, taking $c$ arbitrary gives left cancellation, so $f$ is a monomorphism.
+- Prova. Se $f:x\to y$ e $g:y\to z$, então para $h:c\to x$ temos $(g\circ f)_*(h)=(g\circ f)\circ h=g\circ(f\circ h)=g_*(f_*(h))$, usando a associatividade. Além disso, $(1_x)_*(h)=1_x\circ h=h$. Para a segunda afirmação, $f_*$ é injetiva quando $f\circ g_1=f\circ g_2$ para $g_1,g_2:c\to x$ paralelos implica $g_1=g_2$, que é a definição de cancelamento de um monomorfismo para todos os objetos de teste $c$. Reciprocamente, se $f_*$ é injetiva para todo $c$, tomando $c$ arbitrário obtém-se o cancelamento à esquerda, logo $f$ é um monomorfismo.
 
-## Worked example
+## Exemplo resolvido
 
-In a finite category with 4 objects, 2 endomorphisms at each object and 3 morphisms from a fixed object $c$ to each other object, the covariant hom functor at $c$ has $2+3\cdot3=11$ elements across all objects. For the contravariant hom functor into a fixed $c$ with the same data, the count is also $2+3\cdot3=11$. In the chain category with 6 objects, the covariant hom functor at the 2-nd object has $6-2+1=5$ elements across all objects.
+Em uma categoria finita com 4 objetos, 2 endomorfismos em cada objeto e 3 morfismos de um objeto fixo $c$ para cada outro objeto, o funtor hom covariante em $c$ tem $2+3\cdot3=11$ elementos em todos os objetos. Para o funtor hom contravariante entrando em um $c$ fixo com os mesmos dados, a contagem também é $2+3\cdot3=11$. Na categoria de cadeia com 6 objetos, o funtor hom covariante no 2º objeto tem $6-2+1=5$ elementos em todos os objetos.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-Representable functors need not have finite values in general. For example $\operatorname{Hom}_{\mathbf{Set}}(\{*\},-)$ is naturally isomorphic to the identity functor on sets and takes infinite values on infinite sets, so the finite counts above apply only to the finite categories stated. Even on a finite category the hom functor can have empty values, as happens when $c$ is not below a given object in a thin category.
+Funtores representáveis não precisam ter valores finitos em geral. Por exemplo, $\operatorname{Hom}_{\mathbf{Set}}(\{*\},-)$ é naturalmente isomorfo ao funtor identidade em conjuntos e assume valores infinitos em conjuntos infinitos, de modo que as contagens finitas acima se aplicam apenas às categorias finitas indicadas. Mesmo em uma categoria finita, o funtor hom pode ter valores vazios, como acontece quando $c$ não está abaixo de um dado objeto em uma categoria fina.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to define $\operatorname{Hom}(c,-)$ with the codomain fixed rather than the domain. The covariant hom functor fixes the domain $c$ and varies the codomain; the contravariant hom functor fixes the codomain $c$ and varies the domain. Swapping them reverses the direction of the induced maps on morphisms.
+Um erro comum é definir $\operatorname{Hom}(c,-)$ com o contradomínio fixo em vez do domínio. O funtor hom covariante fixa o domínio $c$ e varia o contradomínio; o funtor hom contravariante fixa o contradomínio $c$ e varia o domínio. Trocá-los inverte a direção das aplicações induzidas sobre os morfismos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on covariant and contravariant functors. It leads to representable functors, the Yoneda lemma, the Yoneda embedding and the definition of adjunction through hom-set bijections.
+Esta aula se baseia em funtores covariantes e contravariantes. Ela conduz aos funtores representáveis, ao lema de Yoneda, ao mergulho de Yoneda e à definição de adjunção por meio de bijeções de hom-conjuntos.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separating the elimination from the data",
-    "section": "Separating the elimination from the data",
+    "label": "Separando a eliminação dos dados",
+    "section": "Separando a eliminação dos dados",
     "subgoals": [
-      "Perform the elimination",
-      "Store the multipliers in a lower-triangular factor",
-      "Write the matrix as their product"
+      "Realizar a eliminação",
+      "Armazenar os multiplicadores em um fator triangular inferior",
+      "Escrever a matriz como o produto deles"
     ]
   },
   {
-    "label": "Worked: the multiplier",
-    "section": "Worked: the multiplier",
+    "label": "Resolvido: o multiplicador",
+    "section": "Resolvido: o multiplicador",
     "subgoals": [
-      "Divide the lower entry by the pivot",
-      "Read the multiplier into the lower factor",
-      "Continue down the column"
+      "Dividir a entrada inferior pelo pivô",
+      "Ler o multiplicador no fator inferior",
+      "Continuar descendo pela coluna"
     ]
   },
   {
-    "label": "Solving and factoring again",
-    "section": "Solving and factoring again",
+    "label": "Resolvendo e fatorando novamente",
+    "section": "Resolvendo e fatorando novamente",
     "subgoals": [
-      "Do a forward substitution",
-      "Do a back substitution",
-      "Reuse the factors for a new right-hand side"
+      "Fazer uma substituição direta",
+      "Fazer uma substituição regressiva",
+      "Reutilizar os fatores para um novo lado direito"
     ]
   }
 ]

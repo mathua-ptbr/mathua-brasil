@@ -1,122 +1,122 @@
-> Content sourced from [Algebrica](https://algebrica.org/hopital-rule/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/hopital-rule/), CC BY-NC 4.0
 
-## Indeterminate forms
+## Formas indeterminadas
 
-L’Hôpital’s rule is a method for evaluating certain [limits](<../limits>) that result in [indeterminate forms](<../indeterminate-forms/>). The theorem establishes a criterion for resolving the indeterminate form of the limit of one or more functions by utilizing their [derivatives](<../derivatives>). By indeterminate forms, we refer to expressions of uncertainty such as: \[\frac{0}{0} \quad \text{and} \quad \frac{\infty}{\infty} \]
+A regra de L'Hôpital é um método para calcular certos [limites](<../limits>) que resultam em [formas indeterminadas](<../indeterminate-forms/>). O teorema estabelece um critério para resolver a forma indeterminada do limite de uma ou mais funções utilizando suas [derivadas](<../derivatives>). Por formas indeterminadas, referimo-nos a expressões de incerteza tais como: \[\frac{0}{0} \quad \text{e} \quad \frac{\infty}{\infty} \]
 
-These forms prevent the direct evaluation of a limit, as they signify cases where standard limit theorems alone are insufficient to determine the result and require additional analytical techniques.
+Essas formas impedem o cálculo direto de um limite, pois representam casos em que os teoremas usuais de limites, por si sós, são insuficientes para determinar o resultado e exigem técnicas analíticas adicionais.
 
-## Statement
+## Enunciado
 
-According to l’Hôpital’s rule, if two [functions](<../functions/>), \( f(x) \) and \( g(x) \), are defined on a punctured neighbourhood \( I \) of a point \( x_0 \), the following conditions must be satisfied:
+Segundo a regra de L'Hôpital, se duas [funções](<../functions/>), \( f(x) \) e \( g(x) \), estão definidas em uma vizinhança perfurada \( I \) de um ponto \( x_0 \), as seguintes condições devem ser satisfeitas:
 
-  * \( f(x) \) and \( g(x) \) are differentiable in \( I \), except possibly at \( x_0 \).
-  * \( g'(x) \neq 0 \) for all \( x \in I \), with \( x \neq x_0 \).
+  * \( f(x) \) e \( g(x) \) são diferenciáveis em \( I \), exceto possivelmente em \( x_0 \).
+  * \( g'(x) \neq 0 \) para todo \( x \in I \), com \( x \neq x_0 \).
   * \( \displaystyle \lim_{x \to x_0} f(x) = \lim_{x \to x_0} g(x) = 0 \).
-  * The following limit exists (finite or infinite): \[\lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
+  * O seguinte limite existe (finito ou infinito): \[\lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
 
 
-If the above conditions hold, then the following limit exists: \[\lim\limits_{x \to x_0} \frac{f(x)}{g(x)} = \lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
+Se as condições acima forem satisfeitas, então o seguinte limite existe: \[\lim\limits_{x \to x_0} \frac{f(x)}{g(x)} = \lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
 
-##### In simpler terms, if the quotient of two functions results in an indeterminate form, its limit can be determined by evaluating the limit of their derivatives as \( x \to x_0 \), provided that this latter limit exists.
+##### Em termos mais simples, se o quociente de duas funções resulta em uma forma indeterminada, seu limite pode ser determinado calculando-se o limite de suas derivadas quando \( x \to x_0 \), desde que este último limite exista.
 
 
-The rule similarly applies to the indeterminate form \( \infty/\infty \). Assume that \( f(x) \to \infty \) and \( g(x) \to \infty \) as \( x \to x_0 \), and that both functions are differentiable in a neighbourhood of \( x_0 \) with \( g'(x) \neq 0 \). If the limit of the quotient of the derivatives exists, then the original limit is equal to this value, as follows:
+A regra se aplica de modo semelhante à forma indeterminada \( \infty/\infty \). Suponha que \( f(x) \to \infty \) e \( g(x) \to \infty \) quando \( x \to x_0 \), e que ambas as funções sejam diferenciáveis em uma vizinhança de \( x_0 \) com \( g'(x) \neq 0 \). Se o limite do quociente das derivadas existir, então o limite original é igual a esse valor, como segue:
 
 \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = \lim_{x \to x_0} \frac{f'(x)}{g'(x)} \]
 
-## Proof
+## Demonstração
 
-To prove the theorem, let us consider an arbitrary point \( x \in I \) with \( x > x_0 \). We apply [Cauchy’s theorem](<../cauchy-theorem/>) to \( f(x) \) and \( g(x) \). The theorem states that under certain conditions, there exists a point \( c \in ]x_0, x[ \) such that:  
+Para demonstrar o teorema, consideremos um ponto arbitrário \( x \in I \) com \( x > x_0 \). Aplicamos o [teorema de Cauchy](<../cauchy-theorem/>) a \( f(x) \) e \( g(x) \). O teorema afirma que, sob certas condições, existe um ponto \( c \in ]x_0, x[ \) tal que:  
 \[\frac{f'\left( c \right )}{g'\left( c \right)} = \frac{f(x) - f(x_0)}{g(x) - g(x_0)} \]
 
 
-By hypothesis, we have \( f(x_0) = g(x_0) = 0 \). Therefore, \((1)\) becomes:  
+Por hipótese, temos \( f(x_0) = g(x_0) = 0 \). Portanto, \((1)\) torna-se:  
 \[\frac{f'\left( c \right)}{g'\left( c \right)} = \frac{f(x)}{g(x)} \]
 
 
-At this stage, the point \( c \) is not fixed: it depends on \( x \). More precisely, for each \( x \neq x_0 \), Cauchy’s Theorem guarantees the existence of a point \( c = c(x) \) such that: \[x_0 < c(x) < x \quad \text{if } x > x_0\] \[x < c(x) < x_0 \quad \text{if } x < x_0\] Assume for instance that \( x \to x_0^+ \). Then, we have \(0 < c(x) - x_0 < x - x_0.\) Since \( x - x_0 \to 0 \), by the [Squeeze Theorem](<../squeeze-theorem/>) it follows that \(c(x) - x_0 \to 0\) and therefore \(c(x) \to x_0\). An analogous argument holds when \( x \to x_0^- \). Hence, we conclude that: \[\lim_{x \to x_0} \frac{f'(c(x))}{g'(c(x))} = \lim_{x \to x_0} \frac{f(x)}{g(x)} \]
+Neste ponto, o ponto \( c \) não é fixo: ele depende de \( x \). Mais precisamente, para cada \( x \neq x_0 \), o teorema de Cauchy garante a existência de um ponto \( c = c(x) \) tal que: \[x_0 < c(x) < x \quad \text{se } x > x_0\] \[x < c(x) < x_0 \quad \text{se } x < x_0\] Suponha, por exemplo, que \( x \to x_0^+ \). Então, temos \(0 < c(x) - x_0 < x - x_0.\) Como \( x - x_0 \to 0 \), pelo [teorema do confronto](<../squeeze-theorem/>) segue que \(c(x) - x_0 \to 0\) e, portanto, \(c(x) \to x_0\). Um argumento análogo vale quando \( x \to x_0^- \). Assim, concluímos que: \[\lim_{x \to x_0} \frac{f'(c(x))}{g'(c(x))} = \lim_{x \to x_0} \frac{f(x)}{g(x)} \]
 
 
-If \( f'(x) \) and \( g'(x) \) are continuous at \( x_0 \), then their limits at the points \( c \) and \( x \) coincide. Therefore, the following equality holds: \[\lim\limits_{x \to x_0} \frac{f' \left( c \right)}{g' \left(c \right)} = \lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
+Se \( f'(x) \) e \( g'(x) \) são contínuas em \( x_0 \), então seus limites nos pontos \( c \) e \( x \) coincidem. Portanto, vale a seguinte igualdade: \[\lim\limits_{x \to x_0} \frac{f' \left( c \right)}{g' \left(c \right)} = \lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
 
 
-Then we obtain what we wanted to prove: \[\lim\limits_{x \to x_0} \frac{f(x)}{g(x)} = \lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
+Obtemos, então, o que queríamos demonstrar: \[\lim\limits_{x \to x_0} \frac{f(x)}{g(x)} = \lim\limits_{x \to x_0} \frac{f'(x)}{g'(x)} \]
 
-## Example 1
+## Exemplo 1
 
-Let’s compute the following limit involving the [sine function](<../sine-function>).
+Vamos calcular o seguinte limite envolvendo a [função seno](<../sine-function>).
 
 \[\lim_{x \to 0} \frac{\sin x}{x}\]
 
 
-This is a fairly simple limit, but at first glance, it leads to an indeterminate form. Indeed, substituting 0 for \(x\), we get:
+Este é um limite bastante simples, mas, à primeira vista, ele conduz a uma forma indeterminada. De fato, substituindo 0 por \(x\), obtemos:
 
 \[\frac{\sin 0}{0} = \frac{0}{0} \]
 
-Because the functions meet the necessary conditions for l’Hôpital’s Rule, the limit of the quotient may be replaced with the limit of the ratio of their derivatives:
+Como as funções satisfazem as condições necessárias para a regra de L'Hôpital, o limite do quociente pode ser substituído pelo limite da razão de suas derivadas:
 
 \[\lim_{x \to 0} \frac{\sin x}{x} = \lim_{x \to 0} \frac{(\sin x)'}{(x)'} = \lim_{x \to 0} \frac{\cos x}{1} \]
 
-##### The conditions of the theorem are satisfied. Indeed, we have that \(\sin(x)\) and \(x\) are [continuous functions](<../continuous-functions/>) at \(x_0 = 0\), and \(\sin(0) = 0,\, x\big|_{x=0} = 0\). Moreover, both functions are differentiable in an interval \(I\) containing 0, and the derivative of the denominator \(g'(x)\), which in this case is simply 1, is different from zero.
+##### As condições do teorema são satisfeitas. De fato, temos que \(\sin(x)\) e \(x\) são [funções contínuas](<../continuous-functions/>) em \(x_0 = 0\), e \(\sin(0) = 0,\, x\big|_{x=0} = 0\). Além disso, ambas as funções são diferenciáveis em um intervalo \(I\) contendo 0, e a derivada do denominador \(g'(x)\), que neste caso é simplesmente 1, é diferente de zero.
 
 
-In this case, by evaluating the limit and computing \(\cos(x)\), we find that the limit is equal to (1):
+Neste caso, calculando o limite e computando \(\cos(x)\), verificamos que o limite é igual a (1):
 
 \[\lim_{x \to 0} \frac{\cos x}{1} = \frac{\cos(0)}{1} = \frac{1}{1} = 1 \]
 
-We can therefore conclude that:
+Podemos, portanto, concluir que:
 
 \[\lim_{x \to 0} \frac{\sin x}{x} = \lim_{x \to 0} \frac{\cos x}{1} = 1\]
 
-## Example 2
+## Exemplo 2
 
-Let us now consider a more complex scenario in which the expression results in an indeterminate form of the type \( -\infty + \infty \). In these situations, the recommended approach is to rewrite the difference between the two functions as either a product or a quotient. This transformation allows the expression to be converted into one of the standard indeterminate forms to which L’Hôpital’s Rule applies, namely:
+Consideremos agora um cenário mais complexo, no qual a expressão resulta em uma forma indeterminada do tipo \( -\infty + \infty \). Nessas situações, a abordagem recomendada é reescrever a diferença entre as duas funções como um produto ou um quociente. Essa transformação permite converter a expressão em uma das formas indeterminadas padrão às quais a regra de L'Hôpital se aplica, a saber:
 
-\[\frac{0}{0} \quad \text{or} \quad \frac{\infty}{\infty} \]
+\[\frac{0}{0} \quad \text{ou} \quad \frac{\infty}{\infty} \]
 
 
-Let’s consider the following limit:
+Consideremos o seguinte limite:
 
 \[\lim_{x \to 0} \left(\frac{1}{\sin x} - \frac{2}{x}\right)\]
 
-This limit leads to an indeterminate form of type \(-\infty + \infty\). To apply L’Hôpital’s Rule\(^*\), we must first rewrite it as a single fraction, thus obtaining an indeterminate form of type \(\frac{0}{0}\) or \(\frac{\infty}{\infty}\). We have:
+Este limite conduz a uma forma indeterminada do tipo \(-\infty + \infty\). Para aplicar a regra de L'Hôpital\(^*\), devemos primeiro reescrevê-lo como uma única fração, obtendo assim uma forma indeterminada do tipo \(\frac{0}{0}\) ou \(\frac{\infty}{\infty}\). Temos:
 
 \[\lim_{x \to 0}\left(\frac{1}{\sin x} - \frac{2}{x}\right) = \lim_{x \to 0}\frac{x - 2\sin x}{x\sin x} \]
 
-##### Before applying the theorem, it is always necessary to verify that the initial conditions are satisfied.
+##### Antes de aplicar o teorema, é sempre necessário verificar se as condições iniciais são satisfeitas.
 
 
-Computing the derivative, the limit becomes: \[\lim_{x \to 0} \frac{1 - 2\cos x}{\sin x + x\cos x}\]
+Calculando a derivada, o limite torna-se: \[\lim_{x \to 0} \frac{1 - 2\cos x}{\sin x + x\cos x}\]
 
-Substituting \( x = 0 \) in the resulting expression yields \(-1/0\), which means the limit diverges.
+Substituindo \( x = 0 \) na expressão resultante, obtemos \(-1/0\), o que significa que o limite diverge.
 
-The result is:
+O resultado é:
 
 \[\lim_{x \to 0} \frac{1 – 2\cos x}{\sin x + x\cos x} = -\infty\]
 
-Generally, if the application of L’Hôpital’s Rule yields a limit that remains an [indeterminate form](<../indeterminate-forms/>), the rule may be applied repeatedly, provided the necessary conditions are met at each stage. At every iteration, it is essential to confirm that both the new numerator and denominator approach either 0 or \(\infty\).
+Em geral, se a aplicação da regra de L'Hôpital produz um limite que permanece uma [forma indeterminada](<../indeterminate-forms/>), a regra pode ser aplicada repetidamente, desde que as condições necessárias sejam satisfeitas em cada etapa. A cada iteração, é essencial confirmar que tanto o novo numerador quanto o novo denominador tendem a 0 ou a \(\infty\).
 
-## Indeterminate products
+## Produtos indeterminados
 
-The same principle illustrated in Example 2 can be applied when encountering indeterminate forms of the type \(0 \cdot \infty\), arising from the product of two functions \(f(x)\cdot g(x)\). In this case, to rewrite the expression in a form suitable for applying L’Hôpital’s Rule, it is sufficient to express the product as follows:
+O mesmo princípio ilustrado no Exemplo 2 pode ser aplicado ao encontrarmos formas indeterminadas do tipo \(0 \cdot \infty\), provenientes do produto de duas funções \(f(x)\cdot g(x)\). Neste caso, para reescrever a expressão em uma forma adequada à aplicação da regra de L'Hôpital, basta expressar o produto da seguinte maneira:
 
-\[f(x)\cdot g(x) = \frac{f(x)}{\dfrac{1}{g(x)}} \quad\text{or}\quad f(x)\cdot g(x) = \frac{g(x)}{\dfrac{1}{f(x)}} \]
+\[f(x)\cdot g(x) = \frac{f(x)}{\dfrac{1}{g(x)}} \quad\text{ou}\quad f(x)\cdot g(x) = \frac{g(x)}{\dfrac{1}{f(x)}} \]
 
 
-For example, consider the following limit:
+Por exemplo, considere o seguinte limite:
 
 \[\lim_{x \to 0^+} x \ln x \]
 
-This expression represents an indeterminate form of type \(0 \cdot \infty\). The product can be rewritten as a quotient:
+Esta expressão representa uma forma indeterminada do tipo \(0 \cdot \infty\). O produto pode ser reescrito como um quociente:
 
 \[\lim_{x \to 0^+} x \ln x = \lim_{x \to 0^+} \frac{\ln x}{\dfrac{1}{x}} \]
 
-The resulting expression is now an indeterminate form of type \(\dfrac{\infty}{\infty}\), which is suitable for the application of L’Hôpital’s Rule:
+A expressão resultante é agora uma forma indeterminada do tipo \(\dfrac{\infty}{\infty}\), adequada à aplicação da regra de L'Hôpital:
 
 \[\lim_{x \to 0^+} \frac{\ln x}{\dfrac{1}{x}} = \lim_{x \to 0^+} \frac{(\ln x)'}{\left(\dfrac{1}{x}\right)'} = \lim_{x \to 0^+} \frac{\dfrac{1}{x}}{-\dfrac{1}{x^2}} = \lim_{x \to 0^+} (-x) = 0 \]
 
-## Selected references
+## Referências selecionadas
 
   * **MIT, E. Herman**. [Calculus Vol. 1, 4.8 L’Hôpital’s Rule](https://openstax.org/books/calculus-volume-1/pages/4-8-lhopitals-rule-introduction-to-improper-integrals)
 

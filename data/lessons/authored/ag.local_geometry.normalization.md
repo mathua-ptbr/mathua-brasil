@@ -1,33 +1,33 @@
-# Normalization of curves and varieties
+# Normalização de curvas e variedades
 
-Normalization replaces a variety by its integral closure in its function field, producing a normal variety that is finite and birational over the original. For curves normalization is always a smooth curve and it separates branches at singular points. The difference between the original curve and its normalization is measured by delta invariants and by the drop from arithmetic genus to geometric genus.
+A normalização substitui uma variedade pelo seu fecho integral em seu corpo de funções, produzindo uma variedade normal que é finita e birracional sobre a original. Para curvas, a normalização é sempre uma curva lisa e separa os ramos nos pontos singulares. A diferença entre a curva original e sua normalização é medida por invariantes delta e pela queda do gênero aritmético para o gênero geométrico.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $X$ be an irreducible affine variety over a field $k$ with coordinate ring $A=k[X]$ and fraction field $K=k(X)$. An element $b\in K$ is integral over $A$ if it satisfies a monic polynomial equation
+Seja $X$ uma variedade afim irredutível sobre um corpo $k$ com anel de coordenadas $A=k[X]$ e corpo de frações $K=k(X)$. Um elemento $b\in K$ é integral sobre $A$ se satisfaz uma equação polinomial mônica
 $$b^m+a_{m-1}b^{m-1}+\dots+a_0=0,\qquad a_i\in A.$$
-The integral closure $\overline{A}=\{b\in K:b\text{ integral over }A\}$ is a normal domain, and the normalization of $X$ is the affine variety $X^\nu$ with coordinate ring $\overline{A}$.
+O fecho integral $\overline{A}=\{b\in K:b\text{ é integral sobre }A\}$ é um domínio normal, e a normalização de $X$ é a variedade afim $X^\nu$ com anel de coordenadas $\overline{A}$.
 
-**Definition.** A ring $A$ is normal if it is integrally closed in its fraction field. A variety is normal when all its local rings are integrally closed domains. For a curve over an algebraically closed field, normal is equivalent to smooth. Normalization comes with a finite birational morphism $\nu:X^\nu\to X$. At a singular point $P\in X$ the fiber $\nu^{-1}(P)$ is finite and its cardinality equals the number of analytic branches through $P$.
+**Definição.** Um anel $A$ é normal se é integralmente fechado em seu corpo de frações. Uma variedade é normal quando todos os seus anéis locais são domínios integralmente fechados. Para uma curva sobre um corpo algebricamente fechado, normal é equivalente a lisa. A normalização vem acompanhada de um morfismo finito e birracional $\nu:X^\nu\to X$. Em um ponto singular $P\in X$, a fibra $\nu^{-1}(P)$ é finita e sua cardinalidade é igual ao número de ramos analíticos que passam por $P$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $C$ be an irreducible affine plane curve over an algebraically closed field. Then its normalization $C^\nu$ is a smooth affine curve and the normalization map $\nu:C^\nu\to C$ is finite and birational. If $C$ has arithmetic genus $p_a(C)$ and total delta invariant $\delta(C)=\sum_{P\in C}\delta_P$, where $2\delta_P$ is the drop in dimension of the local ring from its normalization, then
+**Teorema.** Seja $C$ uma curva plana afim irredutível sobre um corpo algebricamente fechado. Então sua normalização $C^\nu$ é uma curva afim lisa e a aplicação de normalização $\nu:C^\nu\to C$ é finita e birracional. Se $C$ tem gênero aritmético $p_a(C)$ e invariante delta total $\delta(C)=\sum_{P\in C}\delta_P$, onde $2\delta_P$ é a queda na dimensão do anel local em relação à sua normalização, então
 $$g(C)=p_a(C)-\delta(C)$$
-is the geometric genus of $C$. For a plane curve of degree $d$, $p_a(C)=(d-1)(d-2)/2$.
+é o gênero geométrico de $C$. Para uma curva plana de grau $d$, $p_a(C)=(d-1)(d-2)/2$.
 
-**Proof sketch.** The integral closure of a finitely generated domain in its fraction field is again finitely generated and module-finite over the original ring by the theorem of Emmy Noether and the Krull-Akizuki theorem in dimension one. Localizing at a maximal ideal gives semi-local normal rings, each of whose localizations is a discrete valuation ring, hence smooth. The normalization is birational because it has the same fraction field $K$, and finite because the coordinate ring is module-finite. At each singular point the local conductor ideal measures the defect; the sum of lengths of normalization quotients gives $2\delta_P$, and the genus formula follows from Riemann-Roch compared on $C$ and $C^\nu$. This derivation explains why normalization does not change the function field but removes singularities.
+**Esboço da demonstração.** O fecho integral de um domínio finitamente gerado em seu corpo de frações é novamente finitamente gerado e finito como módulo sobre o anel original, pelo teorema de Emmy Noether e pelo teorema de Krull-Akizuki em dimensão um. Localizando em um ideal maximal, obtêm-se anéis normais semilocais, cada uma de cujas localizações é um anel de valoração discreta, logo lisa. A normalização é birracional porque tem o mesmo corpo de frações $K$, e finita porque o anel de coordenadas é finito como módulo. Em cada ponto singular, o ideal condutor local mede o defeito; a soma dos comprimentos dos quocientes de normalização fornece $2\delta_P$, e a fórmula do gênero decorre de Riemann-Roch comparado em $C$ e $C^\nu$. Essa derivação explica por que a normalização não altera o corpo de funções, mas remove as singularidades.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** Let $C=V(y^2-x^3)\subset\mathbb{A}^2_k$ over an algebraically closed field of characteristic not equal to 2 or 3. The coordinate ring $A=k[x,y]/(y^2-x^3)$ sits inside $K=k(t)$ via $x=t^2$ and $y=t^3$. The element $t=y/x\in K$ satisfies the monic equation $t^2-x=0$ with $x\in A$, so $t$ is integral over $A$. Hence $\overline{A}=k[t]$ and the normalization map is
+**Exemplo resolvido.** Seja $C=V(y^2-x^3)\subset\mathbb{A}^2_k$ sobre um corpo algebricamente fechado de característica diferente de 2 e de 3. O anel de coordenadas $A=k[x,y]/(y^2-x^3)$ está contido em $K=k(t)$ via $x=t^2$ e $y=t^3$. O elemento $t=y/x\in K$ satisfaz a equação mônica $t^2-x=0$ com $x\in A$, logo $t$ é integral sobre $A$. Portanto $\overline{A}=k[t]$ e a aplicação de normalização é
 $$\nu:\mathbb{A}^1_k\to C,\qquad t\mapsto(t^2,t^3).$$
-It is finite because $k[t]$ is generated as an $A$-module by 1 and $t$: every power $t^n$ with $n\ge2$ lies in $A=k[t^2,t^3]$, so $A+tA=k[t]$. The map is bijective on points yet not an isomorphism.
+Ela é finita porque $k[t]$ é gerado como $A$-módulo por 1 e $t$: toda potência $t^n$ com $n\ge2$ está em $A=k[t^2,t^3]$, de modo que $A+tA=k[t]$. A aplicação é bijetora nos pontos, mas não é um isomorfismo.
 
-**Counterexample.** The normalization map need not be an isomorphism. For the cusp above, $A=k[t^2,t^3]$ is a proper subring of $\overline{A}=k[t]$, and the inverse expression $t=y/x$ is not a regular function on $C$ at the origin. Another example is the node $V(y^2-x^2(x+1))$: its normalization has two distinct preimages over the singular origin, separating the two analytic branches, so normalization is not injective on points at singularities.
+**Contraexemplo.** A aplicação de normalização não precisa ser um isomorfismo. Para a cúspide acima, $A=k[t^2,t^3]$ é um subanel próprio de $\overline{A}=k[t]$, e a expressão inversa $t=y/x$ não é uma função regular em $C$ na origem. Outro exemplo é o nó $V(y^2-x^2(x+1))$: sua normalização tem duas pré-imagens distintas sobre a origem singular, separando os dois ramos analíticos, de modo que a normalização não é injetora nos pontos em singularidades.
 
-**Common mistake.** Students often think normalization changes the singular points by deleting them or by changing the function field. Normalization is birational and keeps the same function field; it replaces a singular point by finitely many smooth points, one for each branch. For a cusp there is one branch and the normalization map is bijective on points, while for a node the two branches produce two distinct points over the singularity.
+**Erro comum.** Os estudantes frequentemente pensam que a normalização altera os pontos singulares ao eliminá-los ou ao modificar o corpo de funções. A normalização é birracional e mantém o mesmo corpo de funções; ela substitui um ponto singular por finitos pontos lisos, um para cada ramo. Para uma cúspide há um único ramo e a aplicação de normalização é bijetora nos pontos, enquanto para um nó os dois ramos produzem dois pontos distintos sobre a singularidade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on smooth points, local rings and function fields. It feeds geometric genus of singular curves, Riemann-Roch and the study of valuations on function fields of curves.
+Esta aula se apoia em pontos lisos, anéis locais e corpos de funções. Ela alimenta o gênero geométrico de curvas singulares, Riemann-Roch e o estudo de valorações em corpos de funções de curvas.

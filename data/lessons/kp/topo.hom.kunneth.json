@@ -1,29 +1,29 @@
 [
   {
-    "label": "Products of spheres",
-    "section": "Products of spheres",
+    "label": "Produtos de esferas",
+    "section": "Produtos de esferas",
     "subgoals": [
-      "List the degrees",
-      "Count the generators",
-      "Check the equal-dimension case"
+      "Listar os graus",
+      "Contar os geradores",
+      "Verificar o caso de dimensões iguais"
     ]
   },
   {
-    "label": "Tori",
-    "section": "Tori",
+    "label": "Toros",
+    "section": "Toros",
     "subgoals": [
-      "Read the binomial coefficient",
-      "Compute the two-torus",
-      "Compute the three-torus"
+      "Ler o coeficiente binomial",
+      "Calcular o toro bidimensional",
+      "Calcular o toro tridimensional"
     ]
   },
   {
-    "label": "Total Betti number",
-    "section": "Total Betti number",
+    "label": "Número de Betti total",
+    "section": "Número total de Betti",
     "subgoals": [
-      "Sum the binomial coefficients",
-      "Check the two-torus",
-      "Check the three-torus"
+      "Somar os coeficientes binomiais",
+      "Verificar o toro bidimensional",
+      "Verificar o toro tridimensional"
     ]
   }
 ]

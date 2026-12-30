@@ -1,21 +1,21 @@
-# Lattice reduction
+# Redução de reticulados
 
-The LLL algorithm finds a short basis for a lattice. Short vectors turn number-theoretic problems into linear algebra.
+O algoritmo LLL encontra uma base curta para um reticulado. Vetores curtos transformam problemas de teoria dos números em álgebra linear.
 
-## The goal
+## O objetivo
 
-A lattice is the integer span of a set of vectors. A reduced basis has short, nearly orthogonal vectors, which makes the lattice's structure visible.
+Um reticulado é o espaço gerado por combinações inteiras de um conjunto de vetores. Uma base reduzida tem vetores curtos e quase ortogonais, o que torna visível a estrutura do reticulado.
 
-## The approximation
+## A aproximação
 
-LLL does not find the shortest vector in general. It guarantees a vector within a factor that grows exponentially in the dimension.
+LLL não encontra o vetor mais curto em geral. Ele garante um vetor dentro de um fator que cresce exponencialmente com a dimensão.
 
-## Applications
+## Aplicações
 
-Lattice reduction breaks knapsack cryptosystems and finds small solutions to integer relations. It is also a building block for stronger reduction algorithms.
+A redução de reticulados quebra criptossistemas de mochila e encontra soluções pequenas para relações inteiras. Também é um bloco de construção para algoritmos de redução mais fortes.
 
-To check your understanding, describe the lattice, state the factor and attack a knapsack.
+Para verificar sua compreensão, descreva o reticulado, indique o fator e ataque uma mochila.
 
-LLL is an approximation algorithm, and its exponential factor is the price of staying polynomial in the dimension.
+LLL é um algoritmo de aproximação, e seu fator exponencial é o preço de permanecer polinomial na dimensão.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusar a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

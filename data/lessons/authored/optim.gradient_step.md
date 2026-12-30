@@ -1,17 +1,17 @@
-# A gradient descent step
+# Um passo do gradiente descendente
 
-Gradient descent moves a point against the gradient by an amount called the step size. The rule is one line, but everything that matters is in the size and in what the next iterate does to the objective. One step is easy to compute and easy to check, which makes it a good unit for learning the mechanics.
+O gradiente descendente move um ponto contra o gradiente por uma quantidade chamada de tamanho do passo. A regra é uma linha, mas tudo o que importa está no tamanho e no que a próxima iteração faz com o objetivo. Um passo é fácil de calcular e fácil de verificar, o que o torna uma boa unidade para aprender a mecânica.
 
-## Taking one step
+## Dando um passo
 
-Compute the gradient at the current point, multiply it by the step size and subtract. The result is the next point. Keeping the intermediate values visible matters, because an arithmetic slip in the gradient propagates into a step that still looks plausible. The new objective value should be lower, and comparing it with the old one is the cheapest sanity check.
+Calcule o gradiente no ponto atual, multiplique-o pelo tamanho do passo e subtraia. O resultado é o próximo ponto. Manter os valores intermediários visíveis importa, porque um deslize aritmético no gradiente se propaga para um passo que ainda parece plausível. O novo valor do objetivo deve ser menor, e compará-lo com o antigo é a verificação de sanidade mais barata.
 
-## Predicting the next iterate
+## Prevendo a próxima iteração
 
-Applying the rule twice gives the second iterate, and the pattern can be predicted for a quadratic without recomputing the whole sequence. For a one-dimensional quadratic the error is multiplied by a fixed factor each step, so the iterate is a geometric sequence. Predicting it tests both the gradient and the step size at once.
+Aplicar a regra duas vezes dá a segunda iteração, e o padrão pode ser previsto para uma função quadrática sem recalcular toda a sequência. Para uma quadrática unidimensional, o erro é multiplicado por um fator fixo a cada passo, de modo que a iteração é uma progressão geométrica. Prevê-la testa tanto o gradiente quanto o tamanho do passo ao mesmo tempo.
 
-## Comparing two directions
+## Comparando duas direções
 
-Two candidate directions can be compared by their inner product with the gradient, or by the objective after a trial step of the same length. The direction with the more negative inner product makes more progress per unit of movement, to first order. This comparison is the intuition behind choosing a preconditioner or a better descent direction.
+Duas direções candidatas podem ser comparadas pelo seu produto escalar com o gradiente, ou pelo objetivo após um passo de teste do mesmo comprimento. A direção com o produto escalar mais negativo faz mais progresso por unidade de deslocamento, em primeira ordem. Essa comparação é a intuição por trás da escolha de um pré-condicionador ou de uma direção de descida melhor.
 
-A single step exposes the whole loop in miniature: gradient, scaling, update, check. Methods that look complicated are usually this step with a different choice of direction or size.
+Um único passo expõe todo o laço em miniatura: gradiente, escalonamento, atualização, verificação. Métodos que parecem complicados costumam ser este passo com uma escolha diferente de direção ou de tamanho.

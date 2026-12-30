@@ -1,17 +1,17 @@
-# Augmented Lagrangian
+# Lagrangiano aumentado
 
-The augmented Lagrangian adds a multiplier term to the quadratic penalty. The multiplier carries the first-order information that the penalty alone lacks, so the method can converge without sending the weight to infinity. Each outer iteration updates the multiplier and the penalty weight, and each inner iteration minimizes the augmented objective.
+O lagrangiano aumentado adiciona um termo de multiplicador à penalidade quadrática. O multiplicador carrega a informação de primeira ordem que a penalidade sozinha não possui, de modo que o método pode convergir sem levar o peso ao infinito. Cada iteração externa atualiza o multiplicador e o peso da penalidade, e cada iteração interna minimiza o objetivo aumentado.
 
-## Updating a multiplier
+## Atualizando um multiplicador
 
-After minimizing the augmented objective for the current multiplier, update it by adding the weight times the constraint value. A feasible constraint leaves it unchanged. The update is a dual ascent step, and it is what drives the multiplier toward its optimal value.
+Após minimizar o objetivo aumentado para o multiplicador atual, atualize-o somando o peso vezes o valor da restrição. Uma restrição viável o deixa inalterado. A atualização é um passo de subida dual, e é o que impulsiona o multiplicador em direção ao seu valor ótimo.
 
-## Evaluating the augmented objective
+## Calculando o valor do objetivo aumentado
 
-Take the original objective, add the multiplier times the constraint value and add half the weight times the squared constraint value. At a feasible point the last two terms collapse to the multiplier times zero. The value is used only through minimization, so an additive constant does not matter.
+Tome o objetivo original, some o multiplicador vezes o valor da restrição e some metade do peso vezes o quadrado do valor da restrição. Em um ponto viável, os dois últimos termos se reduzem ao multiplicador vezes zero. O valor é usado apenas por meio da minimização, então uma constante aditiva não importa.
 
-## Testing a convergence step
+## Testando um passo de convergência
 
-Convergence is declared when the constraint violation is below one tolerance and the change between multipliers is below another. Both are needed, because a small violation with a still-moving multiplier means the dual has not settled. The weight is increased only when the violation fails to fall fast enough.
+Declara-se a convergência quando a violação da restrição está abaixo de uma tolerância e a variação entre os multiplicadores está abaixo de outra. Ambas são necessárias, pois uma violação pequena com um multiplicador ainda em movimento significa que o dual não se estabilizou. O peso é aumentado apenas quando a violação não cai rápido o suficiente.
 
-The augmented Lagrangian fixes the accuracy problem of a pure penalty while keeping the unconstrained inner solve. It is the standard method behind many constrained solvers.
+O lagrangiano aumentado corrige o problema de precisão de uma penalidade pura, mantendo a resolução interna sem restrições. É o método padrão por trás de muitos solvers com restrições.

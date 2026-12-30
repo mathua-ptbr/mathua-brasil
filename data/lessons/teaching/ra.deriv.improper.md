@@ -1,15 +1,15 @@
-# Improper Integrals
+# Integrais impróprias
 
-**Improper integral:** an integral over an unbounded interval or of an unbounded integrand, defined as a limit of ordinary integrals and called convergent when that limit exists and is finite.
+**Integral imprópria:** uma integral sobre um intervalo ilimitado ou de um integrando ilimitado, definida como limite de integrais ordinárias e chamada convergente quando esse limite existe e é finito.
 
-## Two kinds of improperness
+## Dois tipos de impropriedade
 
-An integral is improper when the interval is unbounded or when the integrand becomes unbounded somewhere on it. In either case the definition replaces the offending endpoint by a parameter and takes a limit: the integral from a finite point to infinity is the limit of the integrals up to a moving bound, and an integral up to a point where the integrand blows up is the limit of the integrals up to a point just short of it. The integral converges when the limit exists and is finite, and diverges otherwise, including when the limit is infinite.
+Uma integral é imprópria quando o intervalo é ilimitado ou quando o integrando se torna ilimitado em algum ponto dele. Em qualquer dos casos, a definição substitui o extremo problemático por um parâmetro e toma um limite: a integral de um ponto finito até o infinito é o limite das integrais até um limite móvel, e uma integral até um ponto onde o integrando explode é o limite das integrais até um ponto um pouco antes dele. A integral converge quando o limite existe e é finito, e diverge caso contrário, inclusive quando o limite é infinito.
 
-## Power functions and the p-test
+## Funções potência e o teste p
 
-For the reciprocal powers the behaviour is decided entirely by the exponent. The integral from one to infinity of the exponent minus p converges exactly when p exceeds one, to the reciprocal of p minus one, and diverges for p at most one, where the antiderivative fails to tend to a finite limit. The same threshold appears for a singularity at zero, with the roles of the exponents reversed. This p-test is the reference against which other improper integrals are compared.
+Para as potências recíprocas, o comportamento é decidido inteiramente pelo expoente. A integral de um até o infinito do expoente menos p converge exatamente quando p é maior que um, para o inverso de p menos um, e diverge para p no máximo um, quando a primitiva não tende a um limite finito. O mesmo limiar aparece para uma singularidade em zero, com os papéis dos expoentes invertidos. Esse teste p é a referência com a qual outras integrais impróprias são comparadas.
 
-## Comparison and absolute convergence
+## Comparação e convergência absoluta
 
-An improper integral of a nonnegative integrand converges when it is bounded above by a convergent improper integral, by the monotone convergence of the partial integrals. Comparing term by term transfers convergence or divergence in either direction, exactly as for series. Absolute convergence of an improper integral implies convergence, and a bounded integrand with an unbounded interval can still converge by cancellation, as the integral of a sine over a ray shows, so the comparison tests must be applied to the absolute value when the sign is not controlled.
+Uma integral imprópria de um integrando não negativo converge quando é limitada superiormente por uma integral imprópria convergente, pela convergência monótona das integrais parciais. Comparar termo a termo transfere convergência ou divergência em qualquer direção, exatamente como para séries. A convergência absoluta de uma integral imprópria implica convergência, e um integrando limitado com um intervalo ilimitado ainda pode convergir por cancelamento, como mostra a integral de um seno sobre uma semirreta, de modo que os testes de comparação devem ser aplicados ao valor absoluto quando o sinal não é controlado.

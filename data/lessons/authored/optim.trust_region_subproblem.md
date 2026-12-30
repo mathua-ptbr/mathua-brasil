@@ -1,17 +1,17 @@
-# The trust-region subproblem
+# O subproblema da região de confiança
 
-The trust-region subproblem minimizes a quadratic model inside a ball. It is a small constrained problem that is solved at every outer iteration. Its solution either lies strictly inside the ball, where it is an unconstrained minimizer, or on the boundary, where a multiplier enforces the radius.
+O subproblema da região de confiança minimiza um modelo quadrático dentro de uma bola. É um problema restrito pequeno que é resolvido a cada iteração externa. Sua solução ou está estritamente dentro da bola, onde é um minimizador irrestrito, ou está na fronteira, onde um multiplicador impõe o raio.
 
-## Testing a boundary solution
+## Testando uma solução na fronteira
 
-A solution on the boundary satisfies the ball constraint with equality. The stationarity condition includes the multiplier times the point, so the gradient of the model must be parallel to the point. A solution inside the ball must have a zero multiplier and a vanishing model gradient.
+Uma solução na fronteira satisfaz a restrição da bola com igualdade. A condição de estacionariedade inclui o multiplicador vezes o ponto, então o gradiente do modelo deve ser paralelo ao ponto. Uma solução dentro da bola deve ter multiplicador nulo e gradiente do modelo nulo.
 
-## Solving a two-variable subproblem
+## Resolvendo um subproblema de duas variáveis
 
-For a diagonal model, the interior candidate is the unconstrained minimizer and the boundary case reduces to one equation in the multiplier. Solving it gives the step. For a general model the same structure holds with an eigendecomposition, and the multiplier is found by a scalar root search.
+Para um modelo diagonal, o candidato interior é o minimizador irrestrito e o caso de fronteira se reduz a uma equação no multiplicador. Resolvê-la fornece o passo. Para um modelo geral, a mesma estrutura vale com uma decomposição espectral, e o multiplicador é encontrado por uma busca de raiz escalar.
 
-## Finding the multiplier
+## Encontrando o multiplicador
 
-The multiplier is non-negative and makes the shifted matrix positive semidefinite. Its value is the smallest number that both keeps the shifted curvature non-negative and makes the step fit the radius. This characterization is what makes the subproblem solvable without enumerating boundary points.
+O multiplicador é não negativo e torna a matriz deslocada semidefinida positiva. Seu valor é o menor número que tanto mantém a curvatura deslocada não negativa quanto faz o passo caber no raio. Essa caracterização é o que torna o subproblema solucionável sem enumerar pontos da fronteira.
 
-The trust-region subproblem is where curvature and the radius meet. Its multiplier is the same Lagrange object as in the constrained theory, applied to a single quadratic ball constraint.
+O subproblema da região de confiança é onde a curvatura e o raio se encontram. Seu multiplicador é o mesmo objeto de Lagrange da teoria com restrições, aplicado a uma única restrição quadrática de bola.

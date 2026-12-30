@@ -1,39 +1,39 @@
-# Complex exponentials as LTI eigenfunctions
+# Exponenciais complexas como autofunções de sistemas LIT
 
-Complex exponentials are eigenfunctions of every stable LTI system: the output is the same exponential multiplied by a complex frequency-dependent scalar. This property converts differential and difference equations into algebraic equations and motivates both Fourier and Laplace analysis. The eigenvalue is the transfer function evaluated at the complex frequency.
+As exponenciais complexas são autofunções de todo sistema LIT estável: a saída é a mesma exponencial multiplicada por um escalar complexo que depende da frequência. Essa propriedade converte equações diferenciais e de diferenças em equações algébricas e motiva tanto a análise de Fourier quanto a de Laplace. O autovalor é a função de transferência calculada na frequência complexa.
 
-## Definition
+## Definição
 
-For a continuous-time LTI system with impulse response $h$, the response to $x(t)=e^{st}$ is $y(t)=H(s)e^{st}$ whenever the Laplace integral $H(s)=\int_{-\infty}^{\infty}h(\tau)e^{-s\tau}\,d\tau$ converges absolutely. For a discrete-time LTI system the response to $x[n]=z^n$ is $y[n]=H(z)z^n$ with $H(z)=\sum_{n=-\infty}^{\infty}h[n]z^{-n}$. On the unit circle $z=e^{j\Omega}$ and imaginary axis $s=j\omega$, these functions are the Fourier transforms. The complex exponential is an eigenfunction with eigenvalue $H(s)$ or $H(e^{j\Omega})$.
+Para um sistema LIT de tempo contínuo com resposta ao impulso $h$, a resposta a $x(t)=e^{st}$ é $y(t)=H(s)e^{st}$ sempre que a integral de Laplace $H(s)=\int_{-\infty}^{\infty}h(\tau)e^{-s\tau}\,d\tau$ converge absolutamente. Para um sistema LIT de tempo discreto, a resposta a $x[n]=z^n$ é $y[n]=H(z)z^n$ com $H(z)=\sum_{n=-\infty}^{\infty}h[n]z^{-n}$. Sobre a circunferência unitária $z=e^{j\Omega}$ e o eixo imaginário $s=j\omega$, essas funções são as transformadas de Fourier. A exponencial complexa é uma autofunção com autovalor $H(s)$ ou $H(e^{j\Omega})$.
 
-## Continuous-time eigenfunction response
+## Resposta de autofunção em tempo contínuo
 
-For a causal first-order system $h(t)=Ae^{-at}u(t)$ with $a>0$, the eigenvalue at $s=j\omega$ is $H(j\omega)=A/(a+j\omega)$. Its magnitude is $A/\sqrt{a^2+\omega^2}$ and its phase is $-\arctan(\omega/a)$. The input $x(t)=e^{j\omega t}$ produces $y(t)=H(j\omega)e^{j\omega t}$, so a sinusoidal input experiences the same gain and phase at every time.
+Para um sistema causal de primeira ordem $h(t)=Ae^{-at}u(t)$ com $a>0$, o autovalor em $s=j\omega$ é $H(j\omega)=A/(a+j\omega)$. Seu módulo é $A/\sqrt{a^2+\omega^2}$ e sua fase é $-\arctan(\omega/a)$. A entrada $x(t)=e^{j\omega t}$ produz $y(t)=H(j\omega)e^{j\omega t}$, de modo que uma entrada senoidal sofre o mesmo ganho e a mesma fase em todos os instantes.
 
-## DC and frequency response
+## CC e resposta em frequência
 
-Setting $s=0$ gives the DC eigenvalue $H(0)=\int h(\tau)\,d\tau$. For $h(t)=Ae^{-at}u(t)$ this is $A/a$, so a constant input of level $C$ produces steady output $CA/a$. The same value is the zero-frequency limit of $H(j\omega)$ and equals the BIBO gain only for nonnegative impulse responses. Constant inputs probe the net area under the impulse response.
+Fazendo $s=0$, obtém-se o autovalor de CC $H(0)=\int h(\tau)\,d\tau$. Para $h(t)=Ae^{-at}u(t)$, isso vale $A/a$, então uma entrada constante de nível $C$ produz saída estacionária $CA/a$. Esse mesmo valor é o limite de $H(j\omega)$ quando a frequência tende a zero e é igual ao ganho BIBO apenas para respostas ao impulso não negativas. Entradas constantes sondam a área líquida sob a resposta ao impulso.
 
-## Discrete-time eigenfunctions
+## Autofunções em tempo discreto
 
-For $h[n]=Ar^nu[n]$ with $|r|<1$, the discrete-time eigenvalue is $H(e^{j\Omega})=A/(1-re^{-j\Omega})$. At $\Omega=\pi/2$ the denominator is $1+jr$, so the magnitude is $A/\sqrt{1+r^2}$. Because $e^{j(\Omega+2\pi)n}=e^{j\Omega n}$, the discrete eigenvalue is periodic in $\Omega$ with period $2\pi$.
+Para $h[n]=Ar^nu[n]$ com $|r|<1$, o autovalor em tempo discreto é $H(e^{j\Omega})=A/(1-re^{-j\Omega})$. Em $\Omega=\pi/2$, o denominador é $1+jr$, então o módulo é $A/\sqrt{1+r^2}$. Como $e^{j(\Omega+2\pi)n}=e^{j\Omega n}$, o autovalor discreto é periódico em $\Omega$ com período $2\pi$.
 
-## Derivation
+## Dedução
 
-Substitute $x(t)=e^{st}$ into the convolution integral: $y(t)=\int h(\tau)e^{s(t-\tau)}\,d\tau=e^{st}\int h(\tau)e^{-s\tau}\,d\tau=H(s)e^{st}$. The integral is independent of $t$, so the exponential passes through the system unchanged up to the scalar $H(s)$. The discrete proof is the same with a sum. For the first-order impulse response, evaluating the integral gives $\int_0^{\infty}Ae^{-(a+s)\tau}\,d\tau=A/(a+s)$ when $\operatorname{Re}(s)>-a$.
+Substitua $x(t)=e^{st}$ na integral de convolução: $y(t)=\int h(\tau)e^{s(t-\tau)}\,d\tau=e^{st}\int h(\tau)e^{-s\tau}\,d\tau=H(s)e^{st}$. A integral é independente de $t$, então a exponencial atravessa o sistema inalterada, a menos do escalar $H(s)$. A demonstração discreta é a mesma, com um somatório. Para a resposta ao impulso de primeira ordem, calcular a integral dá $\int_0^{\infty}Ae^{-(a+s)\tau}\,d\tau=A/(a+s)$ quando $\operatorname{Re}(s)>-a$.
 
-## Worked example
+## Exemplo resolvido
 
-Take $h(t)=6e^{-2t}u(t)$ and input $x(t)=e^{j4t}$. Then $|H(j4)|=6/\sqrt{2^2+4^2}=6/\sqrt{20}\approx1.3416$, which rounds to 1.34. For a constant input of level 5, $H(0)=6/2=3$, so the output level is $5\times3=15$. In discrete time, $h[n]=12(0.5)^nu[n]$ with $\Omega=\pi/2$ gives $|H(e^{j\pi/2})|=12/\sqrt{1+0.25}=12/\sqrt{1.25}\approx10.73$.
+Tome $h(t)=6e^{-2t}u(t)$ e a entrada $x(t)=e^{j4t}$. Então $|H(j4)|=6/\sqrt{2^2+4^2}=6/\sqrt{20}\approx1.3416$, que arredonda para 1,34. Para uma entrada constante de nível 5, $H(0)=6/2=3$, então o nível de saída é $5\times3=15$. Em tempo discreto, $h[n]=12(0,5)^nu[n]$ com $\Omega=\pi/2$ dá $|H(e^{j\pi/2})|=12/\sqrt{1+0,25}=12/\sqrt{1,25}\approx10,73$.
 
-## Counterexample
+## Contraexemplo
 
-The unit step impulse response $h(t)=u(t)$ is not absolutely integrable, and its Laplace transform at $s=0$ does not converge. A constant input $x(t)=1$ does not produce a constant multiple of itself; the output is the ramp $y(t)=tu(t)$. Thus the eigenfunction statement requires the defining transform integral to converge, which fails at the pole $s=0$.
+A resposta ao impulso degrau unitário $h(t)=u(t)$ não é absolutamente integrável, e sua transformada de Laplace em $s=0$ não converge. Uma entrada constante $x(t)=1$ não produz um múltiplo constante de si mesma; a saída é a rampa $y(t)=tu(t)$. Assim, o enunciado de autofunção exige que a integral que define a transformada convirja, o que falha no polo $s=0$.
 
-### Common mistake
+### Erro comum
 
-A common error is to assume that any exponential input is an eigenfunction regardless of stability or region of convergence. For an unstable exponential system or a frequency outside the convergence region, the convolution integral diverges and the eigenfunction relation is meaningless. Another error is to confuse the eigenvalue $H(j\omega)$ with its magnitude; the complex value carries both gain and phase.
+Um erro comum é supor que qualquer entrada exponencial é autofunção, independentemente da estabilidade ou da região de convergência. Para um sistema exponencial instável ou uma frequência fora da região de convergência, a integral de convolução diverge e a relação de autofunção perde sentido. Outro erro é confundir o autovalor $H(j\omega)$ com seu módulo; o valor complexo carrega tanto o ganho quanto a fase.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Continuous-time convolution integrals and Exponential functions of a complex variable. It prepares Continuous-time Fourier transform and duality, Bilateral Laplace transform and regions of convergence and Z-transform and discrete regions of convergence.
+Esta aula se apoia em Integrais de convolução em tempo contínuo e Funções exponenciais de uma variável complexa. Ela prepara o terreno para Transformada de Fourier em tempo contínuo e dualidade, Transformada de Laplace bilateral e regiões de convergência e Transformada Z e regiões de convergência discretas.

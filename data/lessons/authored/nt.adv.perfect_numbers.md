@@ -1,17 +1,17 @@
-# Perfect, abundant and deficient numbers
+# Números perfeitos, abundantes e deficientes
 
-Perfect numbers equal the sum of their proper divisors. Abundant and deficient numbers sit on either side, and the classification is a first exercise in divisor arithmetic.
+Os números perfeitos são iguais à soma de seus divisores próprios. Os números abundantes e deficientes ficam de um lado e do outro, e a classificação é um primeiro exercício de aritmética de divisores.
 
-## The classification
+## A classificação
 
-Compare the proper-divisor sum with the number. Equality gives perfect, a larger sum gives abundant and a smaller sum gives deficient. Every positive integer falls into exactly one class.
+Compare a soma dos divisores próprios com o número. A igualdade dá perfeito, uma soma maior dá abundante e uma soma menor dá deficiente. Todo número inteiro positivo cai em exatamente uma classe.
 
-## Counting examples
+## Contando exemplos
 
-The perfect numbers begin 6, 28 and 496. Abundant numbers begin 12, 18 and 20. Counting within a range is a matter of testing each candidate or using the known classification.
+Os números perfeitos começam em 6, 28 e 496. Os números abundantes começam em 12, 18 e 20. Contar dentro de um intervalo é uma questão de testar cada candidato ou usar a classificação conhecida.
 
-## The next perfect number
+## O próximo número perfeito
 
-After a given bound, search upward for the first number whose proper divisors sum to itself. The search is finite for small bounds, and the perfect numbers grow quickly.
+Depois de um limite dado, procure para cima o primeiro número cujos divisores próprios somam o próprio número. A busca é finita para limites pequenos, e os números perfeitos crescem rapidamente.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

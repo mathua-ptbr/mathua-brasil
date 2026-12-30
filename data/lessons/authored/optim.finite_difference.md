@@ -1,19 +1,19 @@
-# Finite-difference gradients
+# Gradientes por diferenças finitas
 
-A finite difference approximates a derivative from function values at nearby points. The step size trades truncation error against rounding error, and the two errors pull in opposite directions.
+Uma diferença finita aproxima uma derivada a partir de valores da função em pontos próximos. O tamanho do passo equilibra o erro de truncamento contra o erro de arredondamento, e os dois erros puxam em direções opostas.
 
-## The error balance
+## O balanço de erros
 
-A forward difference has truncation error proportional to the step and rounding error proportional to the reciprocal of the step. The best choice is near the square root of machine precision.
+Uma diferença avançada tem erro de truncamento proporcional ao passo e erro de arredondamento proporcional ao inverso do passo. A melhor escolha fica próxima da raiz quadrada da precisão de máquina.
 
-## Central differences
+## Diferenças centrais
 
-A central difference cancels the first-order term and leaves a quadratic truncation error. It costs two evaluations and widens the usable step range, which is why it is the default for a single derivative.
+Uma diferença central cancela o termo de primeira ordem e deixa um erro de truncamento quadrático. Ela custa duas avaliações e amplia a faixa de passos utilizável, e é por isso que é o padrão para uma única derivada.
 
-## Gradients in many dimensions
+## Gradientes em muitas dimensões
 
-A full gradient costs one evaluation per coordinate with forward differences and two with central. That cost is what motivates automatic differentiation and adjoint methods.
+Um gradiente completo custa uma avaliação por coordenada com diferenças avançadas e duas com centrais. Esse custo é o que motiva a diferenciação automática e os métodos adjuntos.
 
-To check your understanding, name truncation error, cancel the first-order term and count evaluations per coordinate.
+Para verificar sua compreensão, nomeie o erro de truncamento, cancele o termo de primeira ordem e conte as avaliações por coordenada.
 
-Finite differences are the fallback when no analytic derivative exists, and their accuracy is bounded by the square root of machine precision.
+As diferenças finitas são o recurso de reserva quando não existe derivada analítica, e sua precisão é limitada pela raiz quadrada da precisão de máquina.

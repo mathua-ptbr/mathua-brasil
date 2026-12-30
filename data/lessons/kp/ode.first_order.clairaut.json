@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differentiate the Clairaut form",
-    "section": "Differentiate the Clairaut form",
+    "label": "Derivar a forma de Clairaut",
+    "section": "Derive a forma de Clairaut",
     "subgoals": [
-      "State the governing relation for clairaut equations",
-      "Identify the quantities in the differentiate the clairaut form step",
-      "Carry out the differentiate the clairaut form computation"
+      "Enunciar a relação que rege as equações de Clairaut",
+      "Identificar as quantidades na etapa de derivar a forma de Clairaut",
+      "Executar o cálculo de derivar a forma de Clairaut"
     ]
   },
   {
-    "label": "Find the general solution",
-    "section": "Find the general solution",
+    "label": "Encontrar a solução geral",
+    "section": "Encontre a solução geral",
     "subgoals": [
-      "State the governing relation for clairaut equations",
-      "Identify the quantities in the find the general solution step",
-      "Carry out the find the general solution computation"
+      "Enunciar a relação que rege as equações de Clairaut",
+      "Identificar as quantidades na etapa de encontrar a solução geral",
+      "Executar o cálculo de encontrar a solução geral"
     ]
   },
   {
-    "label": "Verify the singular solution",
-    "section": "Verify the singular solution",
+    "label": "Verificar a solução singular",
+    "section": "Verifique a solução singular",
     "subgoals": [
-      "State the governing relation for clairaut equations",
-      "Identify the quantities in the verify the singular solution step",
-      "Carry out the verify the singular solution computation"
+      "Enunciar a relação que rege as equações de Clairaut",
+      "Identificar as quantidades na etapa de verificar a solução singular",
+      "Executar o cálculo de verificar a solução singular"
     ]
   }
 ]

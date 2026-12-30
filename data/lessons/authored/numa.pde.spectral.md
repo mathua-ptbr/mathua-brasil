@@ -1,21 +1,21 @@
-# Spectral methods
+# Métodos espectrais
 
-Spectral methods represent the solution in a global basis of smooth functions. For smooth data the error falls faster than any power of the grid spacing.
+Os métodos espectrais representam a solução em uma base global de funções suaves. Para dados suaves, o erro decai mais rápido do que qualquer potência do espaçamento da malha.
 
-## Global basis
+## Base global
 
-Fourier modes suit periodic problems; Chebyshev polynomials suit bounded intervals. The coefficients are computed by a transform.
+Os modos de Fourier são adequados a problemas periódicos; os polinômios de Chebyshev são adequados a intervalos limitados. Os coeficientes são calculados por uma transformada.
 
-## Convergence
+## Convergência
 
-The error decays exponentially when the solution is analytic. A discontinuity destroys the rate and produces Gibbs oscillations.
+O erro decai exponencialmente quando a solução é analítica. Uma descontinuidade destrói a taxa e produz oscilações de Gibbs.
 
-## Cost
+## Custo
 
-A transform costs \(O(N\log N)\) with the FFT, and a derivative is a diagonal multiplication in coefficient space. The dense operator is never formed.
+Uma transformada custa \(O(N\log N)\) com a FFT, e uma derivada é uma multiplicação diagonal no espaço dos coeficientes. O operador denso nunca é formado.
 
-To check your understanding, choose Fourier modes, state exponential decay and use the FFT.
+Para verificar sua compreensão, escolha modos de Fourier, declare o decaimento exponencial e use a FFT.
 
-Spectral accuracy is a reward for smoothness and is withdrawn without warning.
+A precisão espectral é uma recompensa pela suavidade e é retirada sem aviso.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

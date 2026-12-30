@@ -1,19 +1,19 @@
-# Path-following methods
+# Métodos de acompanhamento de caminho
 
-A path-following method takes damped Newton steps to stay near the central path while the barrier parameter falls. A neighbourhood condition bounds how far a point may stray from the path.
+Um método de acompanhamento de caminho dá passos de Newton amortecidos para se manter próximo do caminho central enquanto o parâmetro de barreira decresce. Uma condição de vizinhança limita o quanto um ponto pode se afastar do caminho.
 
-## The neighbourhood
+## A vizinhança
 
-A point lies in the neighbourhood when every slack-multiplier product is between one minus theta and one plus theta times mu. The threshold theta is small, often a tenth.
+Um ponto está na vizinhança quando todo produto folga-multiplicador está entre um menos teta e um mais teta vezes mu. O limiar teta é pequeno, frequentemente um décimo.
 
-## The damped step
+## O passo amortecido
 
-A full Newton step can leave the neighbourhood. The method scales the step by the largest factor that keeps every product inside the bounds.
+Um passo de Newton completo pode sair da vizinhança. O método escala o passo pelo maior fator que mantém todo produto dentro dos limites.
 
-## The reduction
+## A redução
 
-After a step the parameter becomes sigma times mu with sigma below one. The gap falls by roughly the same factor, so the iteration count grows with the logarithm of the required accuracy.
+Após um passo, o parâmetro se torna sigma vezes mu, com sigma menor que um. A folga cai aproximadamente pelo mesmo fator, de modo que o número de iterações cresce com o logaritmo da precisão exigida.
 
-To check your understanding, compute a lower product bound, compare a product with the bound and apply the reduction factor.
+Para verificar seu entendimento, calcule um limite inferior do produto, compare um produto com o limite e aplique o fator de redução.
 
-Path following is the practical face of the central path: a neighbourhood, a damped Newton step and a fixed reduction.
+O acompanhamento de caminho é a face prática do caminho central: uma vizinhança, um passo de Newton amortecido e uma redução fixa.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Closed neighbourhoods",
-    "section": "Closed neighbourhoods",
+    "label": "Vizinhanças fechadas",
+    "section": "Vizinhanças fechadas",
     "subgoals": [
-      "State the governing relation for domination number",
-      "Identify the quantities in the closed neighbourhoods step",
-      "Carry out the closed neighbourhoods computation"
+      "Enunciar a relação que rege o número de dominação",
+      "Identificar as grandezas na etapa de vizinhanças fechadas",
+      "Realizar o cálculo das vizinhanças fechadas"
     ]
   },
   {
-    "label": "The domination number",
-    "section": "The domination number",
+    "label": "O número de dominação",
+    "section": "O número de dominação",
     "subgoals": [
-      "State the governing relation for domination number",
-      "Identify the quantities in the the domination number step",
-      "Carry out the the domination number computation"
+      "Enunciar a relação que rege o número de dominação",
+      "Identificar as grandezas na etapa do número de dominação",
+      "Realizar o cálculo do número de dominação"
     ]
   },
   {
-    "label": "Constrained domination",
-    "section": "Constrained domination",
+    "label": "Domingação com restrições",
+    "section": "Dominação com restrições",
     "subgoals": [
-      "State the governing relation for domination number",
-      "Identify the quantities in the constrained domination step",
-      "Carry out the constrained domination computation"
+      "Enunciar a relação que rege o número de dominação",
+      "Identificar as grandezas na etapa de dominação com restrições",
+      "Realizar o cálculo da dominação com restrições"
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# The root test
+# O teste da raiz
 
-The root test decides convergence of a series by the size of the \(n\)-th root of its terms. It is the sharpest of the elementary tests when the terms carry an \(n\)-th power.
+O teste da raiz decide a convergência de uma série pelo tamanho da raiz \(n\)-ésima de seus termos. É o mais preciso dos testes elementares quando os termos carregam uma \(n\)-ésima potência.
 
-## Roots of the terms
+## Raízes dos termos
 
-For the series \(\sum n/2^n\), the \(n\)-th root of the term is \(n^{1/n}/2\). Since \(n^{1/n}\) tends to 1, the roots tend to \(1/2\). Each term therefore behaves like \((1/2)^n\) in the long run.
+Para a série \(\sum n/2^n\), a raiz \(n\)-ésima do termo é \(n^{1/n}/2\). Como \(n^{1/n}\) tende a 1, as raízes tendem a \(1/2\). Cada termo, portanto, comporta-se como \((1/2)^n\) a longo prazo.
 
-## The limiting root
+## A raiz limite
 
-Let \(L = \limsup |a_n|^{1/n}\). If \(L < 1\) the series converges absolutely. If \(L > 1\) the terms do not tend to zero, so the series diverges. At \(L = 1\) the test says nothing. The harmonic series has roots \(n^{-1/n}\) tending to 1, and it diverges. The series \(\sum 1/n^2\) also has limiting root 1, and it converges.
+Seja \(L = \limsup |a_n|^{1/n}\). Se \(L < 1\) a série converge absolutamente. Se \(L > 1\) os termos não tendem a zero, logo a série diverge. Em \(L = 1\) o teste nada diz. A série harmônica tem raízes \(n^{-1/n}\) tendendo a 1, e ela diverge. A série \(\sum 1/n^2\) também tem raiz limite 1, e ela converge.
 
-## Choosing a test
+## Escolhendo um teste
 
-Roots suit terms raised to the \(n\)-th power, such as \(\sum (n/(2n+1))^n\), whose root is \(1/(2 + 1/n)\) and tends to \(1/2\). Ratios suit factorials, because \(n!\) cancels cleanly in \(a_{n+1}/a_n\). When a root is exactly 1, compare with a \(p\)-series instead.
+As raízes convêm a termos elevados à \(n\)-ésima potência, como \(\sum (n/(2n+1))^n\), cuja raiz é \(1/(2 + 1/n)\) e tende a \(1/2\). As razões convêm a fatoriais, porque \(n!\) se cancela de forma limpa em \(a_{n+1}/a_n\). Quando uma raiz é exatamente 1, compare com uma \(p\)-série.
 
-The root test reads the geometric decay hidden in a term, and the limiting root is the number that decay produces.
+O teste da raiz lê o decaimento geométrico escondido em um termo, e a raiz limite é o número que esse decaimento produz.

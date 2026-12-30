@@ -1,116 +1,115 @@
+# Supremo e ínfimo
 
-# Supremum and Infimum
 
+## O axioma da completude
 
-## The completeness axiom
+Embora os números reais sejam frequentemente introduzidos por meio de suas propriedades algébricas, a distinção essencial entre \( \mathbb{R} \) e \( \mathbb{Q} \) está em sua estrutura de ordem, particularmente em uma propriedade única dessa ordem. Especificamente, todo subconjunto não vazio de \( \mathbb{R} \) que é limitado superiormente possui uma menor cota superior que permanece em \( \mathbb{R} \). Essa propriedade é conhecida como axioma da completude e serve como característica fundamental da reta real. As noções de supremo e ínfimo fornecem meios práticos de aplicar esse axioma.
 
-Although real numbers are frequently introduced via their algebraic properties, the essential distinction between \( \mathbb{R} \) and \( \mathbb{Q} \) lies in their order structure, particularly a unique property of that order. Specifically, every non-empty subset of \( \mathbb{R} \) that is bounded above possesses a least upper bound that remains within \( \mathbb{R} \). This property is known as the completeness axiom and serves as a foundational characteristic of the real line. The notions of supremum and infimum provide practical means to apply this axiom.
+## Cotas superiores e inferiores
 
-## Upper and lower bounds
-
-Consider a non-empty set \( A \subseteq \mathbb{R} \). A real number \( M \) is defined as an upper bound of \( A \) if:
+Considere um conjunto não vazio \( A \subseteq \mathbb{R} \). Um número real \( M \) é definido como cota superior de \( A \) se:
 
 \[ a \leq M \quad \forall \\, a \in A \]
 
-If such a number exists, the set \( A \) is bounded above. Similarly, a real number \( m \) is a lower bound of \( A \) if:
+Se tal número existe, o conjunto \( A \) é limitado superiormente. De modo semelhante, um número real \( m \) é cota inferior de \( A \) se:
 
 \[ a \geq m \quad \forall \\, a \in A \]
 
-In this case, \( A \) is bounded below. A set is considered bounded if it is both bounded above and below, that is, there exists \( K > 0 \) such that:
+Nesse caso, \( A \) é limitado inferiormente. Um conjunto é considerado limitado se for limitado superiormente e inferiormente, isto é, se existir \( K > 0 \) tal que:
 
 \[ |a| \leq K \quad \forall \\, a \in A \]
 
-Upper bounds, when they exist, are generally not unique. For example, if \( M \) is an upper bound of \( A \), then \( M + 1 \) and \( M + 100 \) are also upper bounds. The same applies symmetrically to lower bounds. If \( m \) is a lower bound of \( A \), so is \( m - 1 \). The least upper bound is called the supremum, and the greatest lower bound is called the infimum.
+As cotas superiores, quando existem, em geral não são únicas. Por exemplo, se \( M \) é cota superior de \( A \), então \( M + 1 \) e \( M + 100 \) também são cotas superiores. O mesmo vale, simetricamente, para as cotas inferiores. Se \( m \) é cota inferior de \( A \), então \( m - 1 \) também é. A menor cota superior é chamada de supremo, e a maior cota inferior é chamada de ínfimo.
 
 ![Img. 1](svg/supremum-and-infimum-1.svg)
 
-+ If \( A \) is non-empty but not bounded above, the supremum is conventionally defined as \(\sup A = +\infty \).
++ Se \( A \) é não vazio, mas não é limitado superiormente, o supremo é convencionalmente definido como \(\sup A = +\infty \).
 
-+ If \( A \) is not bounded below, the infimum is set as \( \inf A = -\infty \).
++ Se \( A \) não é limitado inferiormente, o ínfimo é definido como \( \inf A = -\infty \).
 
-+ For the empty set, the conventions \( \sup \emptyset = -\infty \) and \( \inf \emptyset = +\infty \) are employed.
-## Supremum
++ Para o conjunto vazio, empregam-se as convenções \( \sup \emptyset = -\infty \) e \( \inf \emptyset = +\infty \).
+## Supremo
 
-Consider a non-empty subset \( A \subseteq \mathbb{R} \) that is bounded above. The supremum of \( A \), denoted \( \sup A \), is defined as its least upper bound. A real number \( s \) is equal to \( \sup A \) if and only if both of the following conditions are satisfied. The first condition says that \( s \) is an upper bound of \( A \):
+Considere um subconjunto não vazio \( A \subseteq \mathbb{R} \) que é limitado superiormente. O supremo de \( A \), denotado \( \sup A \), é definido como sua menor cota superior. Um número real \( s \) é igual a \( \sup A \) se, e somente se, ambas as condições a seguir forem satisfeitas. A primeira condição diz que \( s \) é cota superior de \( A \):
 \[ a \leq s \quad \forall \\, a \in A \]
 
-The second condition ensures that any number strictly less than \( s \) is exceeded by some element of \( A \):
+A segunda condição garante que qualquer número estritamente menor que \( s \) é ultrapassado por algum elemento de \( A \):
 \[ \forall \\; \varepsilon > 0 \quad \exists \\, a \in A : a > s - \varepsilon \]
 
-Together, these conditions determine \( s \). There can be only one least upper bound. If both \( s \) and \( s' \) satisfy the definition, then we have:
+Juntas, essas condições determinam \( s \). Pode existir apenas uma menor cota superior. Se tanto \( s \) quanto \( s' \) satisfazem a definição, então temos:
 
 \[ s \leq s' \\, \wedge \\, s' \leq s \\, \to s = s' \]
 
-An equivalent characterisation states that \( s = \sup A \) if and only if \( s \) is an upper bound of \( A \) and there exists a sequence \( (a_n) \subseteq A \) such that \( a_n \to s \).
+Uma caracterização equivalente afirma que \( s = \sup A \) se, e somente se, \( s \) é cota superior de \( A \) e existe uma sequência \( (a_n) \subseteq A \) tal que \( a_n \to s \).
 
-> The completeness axiom ensures that \( \sup A \) exists in \( \mathbb{R} \) whenever \( A \) is non-empty and bounded above. This property does not hold in \( \mathbb{Q} \). For example, the set \( \{q \in \mathbb{Q} : q^2 < 2\} \) is bounded above in \( \mathbb{Q} \), but its least upper bound is \( \sqrt{2} \), which is not a rational number. In this case, the supremum exists, but it does not belong to the space. Such a situation cannot occur in \( \mathbb{R} \).
+> O axioma da completude garante que \( \sup A \) existe em \( \mathbb{R} \) sempre que \( A \) é não vazio e limitado superiormente. Essa propriedade não vale em \( \mathbb{Q} \). Por exemplo, o conjunto \( \{q \in \mathbb{Q} : q^2 < 2\} \) é limitado superiormente em \( \mathbb{Q} \), mas sua menor cota superior é \( \sqrt{2} \), que não é um número racional. Nesse caso, o supremo existe, mas não pertence ao espaço. Tal situação não pode ocorrer em \( \mathbb{R} \).
 
-## Infimum
+## Ínfimo
 
-Consider a non-empty subset \( A \subseteq \mathbb{R} \) that is bounded below. The infimum of \( A \), denoted \( \inf A \), is defined as its greatest lower bound. A real number \( i \) is equal to \( \inf A \) if and only if both of the following conditions are satisfied. The first condition says that \( i \) is a lower bound of \( A \):
+Considere um subconjunto não vazio \( A \subseteq \mathbb{R} \) que é limitado inferiormente. O ínfimo de \( A \), denotado \( \inf A \), é definido como sua maior cota inferior. Um número real \( i \) é igual a \( \inf A \) se, e somente se, ambas as condições a seguir forem satisfeitas. A primeira condição diz que \( i \) é cota inferior de \( A \):
 
 \[ a \geq i \quad \forall \\, a \in A \]
 
-The second condition ensures that any number strictly greater than \( i \) is preceded by some element of \( A \):
+A segunda condição garante que qualquer número estritamente maior que \( i \) é precedido por algum elemento de \( A \):
 
 \[ \forall \\; \varepsilon > 0 \quad \exists \\, a \in A : a < i + \varepsilon \]
 
-Together, these conditions uniquely determine \( i \). There can be only one greatest lower bound. If both \( i \) and \( i' \) satisfy the definition, then we have
+Juntas, essas condições determinam \( i \) de forma única. Pode existir apenas uma maior cota inferior. Se tanto \( i \) quanto \( i' \) satisfazem a definição, então temos
 
 \[ i \geq i' \\, \wedge \\, i' \geq i \\, \to i = i' \]
 
-An equivalent characterisation states that \( i = \inf A \) if and only if \( i \) is a lower bound of \( A \) and there exists a sequence \( (a_n) \subseteq A \) such that \( a_n \to i \).
+Uma caracterização equivalente afirma que \( i = \inf A \) se, e somente se, \( i \) é cota inferior de \( A \) e existe uma sequência \( (a_n) \subseteq A \) tal que \( a_n \to i \).
 
-## Supremum and maximum, infimum and minimum
+## Supremo e máximo, ínfimo e mínimo
 
-The relationship between supremum and maximum, as well as between infimum and minimum, is frequently misunderstood. The maximum of a set \( A \) is defined as an element of \( A \) that is greater than or equal to every other element. When a maximum exists we have:
+A relação entre supremo e máximo, bem como entre ínfimo e mínimo, é frequentemente mal compreendida. O máximo de um conjunto \( A \) é definido como um elemento de \( A \) que é maior ou igual a todos os outros elementos. Quando existe um máximo, temos:
 
 \[ \max A = \sup A \]
 
-The supremum does not necessarily belong to the set \( A \). For example, consider \( A = (0, 1) \). Every element of \( A \) is strictly less than 1, so \( \sup A = 1 \). Since \( 1 \notin A \), the set \( A \) does not possess a maximum. The number 1 serves as the least upper bound, but it is not an element of \( A \). Similarly, \( \inf A = 0 \), yet \( 0 \notin A \), so \( A \) lacks a minimum. In contrast, for \( B = [0,1] \) we have:
+O supremo não pertence necessariamente ao conjunto \( A \). Por exemplo, considere \( A = (0, 1) \). Todo elemento de \( A \) é estritamente menor que 1, logo \( \sup A = 1 \). Como \( 1 \notin A \), o conjunto \( A \) não possui máximo. O número 1 serve como menor cota superior, mas não é um elemento de \( A \). De modo semelhante, \( \inf A = 0 \), mas \( 0 \notin A \), então \( A \) não possui mínimo. Em contrapartida, para \( B = [0,1] \) temos:
 
 \[ \sup B = \max B = 1 \qquad \inf B = \min B = 0 \]
 
-since the boundary points are included in the set.
+pois os pontos de fronteira estão incluídos no conjunto.
 
 ![Img. 2](svg/supremum-and-infimum-2.svg)
 
 
-In general, the following holds:
+Em geral, vale o seguinte:
 
-\[ \max A \text{ exists} \to \max A = \sup A \]
-\[ \min A \text{ exists} \to \min A = \inf A \]
+\[ \max A \text{ existe} \to \max A = \sup A \]
+\[ \min A \text{ existe} \to \min A = \inf A \]
 
-The converse does not hold in general. Whether a function actually attains its supremum is a non-trivial question. The Weierstrass theorem gives a sufficient condition: if a function is continuous on a closed and bounded interval, then the supremum and infimum are attained, and the maximum and minimum exist. Outside these conditions, the question must be examined case by case.
+A recíproca não vale em geral. Se uma função de fato atinge seu supremo é uma questão não trivial. O teorema de Weierstrass fornece uma condição suficiente: se uma função é contínua em um intervalo fechado e limitado, então o supremo e o ínfimo são atingidos, e o máximo e o mínimo existem. Fora dessas condições, a questão deve ser examinada caso a caso.
 
-## Supremum and infimum of functions
+## Supremo e ínfimo de funções
 
-The concepts of supremum and infimum extend naturally to functions. For a function \( f : D \to \mathbb{R} \), the supremum of \( f \) over \( D \) is defined as the supremum of its image:
+Os conceitos de supremo e ínfimo se estendem naturalmente a funções. Para uma função \( f : D \to \mathbb{R} \), o supremo de \( f \) sobre \( D \) é definido como o supremo de sua imagem:
 
 \[ \sup_{x \in D} f(x) = \sup \{ f(x) : x \in D \} \]
 
-Similarly, the infimum is defined as:
+De modo semelhante, o ínfimo é definido como:
 
 \[ \inf_{x \in D} f(x) = \inf \{ f(x) : x \in D \} \]
 
-These quantities represent the least upper bound and greatest lower bound of the values assumed by \( f \), without requiring that these bounds are actually attained.
+Essas quantidades representam a menor cota superior e a maior cota inferior dos valores assumidos por \( f \), sem exigir que essas cotas sejam de fato atingidas.
 
-+ A real number \( s \) is equal to \( \sup_{x \in D} f(x) \) if and only if \( f(x) \leq s \) for all \( x \in D \), and for every \( \varepsilon > 0 \), there exists \( x \in D \) such that \( f(x) > s - \varepsilon \).
++ Um número real \( s \) é igual a \( \sup_{x \in D} f(x) \) se, e somente se, \( f(x) \leq s \) para todo \( x \in D \), e para todo \( \varepsilon > 0 \), existe \( x \in D \) tal que \( f(x) > s - \varepsilon \).
 
-+ Symmetrically, a real number \( i \) is equal to \( \inf_{x \in D} f(x) \) if and only if \( f(x) \geq i \) for all \( x \in D \), and for every \( \varepsilon > 0 \), there exists \( x \in D \) such that \( f(x) < i + \varepsilon \).
++ Simetricamente, um número real \( i \) é igual a \( \inf_{x \in D} f(x) \) se, e somente se, \( f(x) \geq i \) para todo \( x \in D \), e para todo \( \varepsilon > 0 \), existe \( x \in D \) tal que \( f(x) < i + \varepsilon \).
 
-The supremum and infimum of a function are not necessarily attained. For instance, for \( f(x) = x \) defined on the open interval \( (0, 1) \), \( \sup_{x \in (0,1)} f(x) = 1 \), yet there is no \( x \in (0, 1) \) such that \( f(x) = 1 \). If the supremum is attained at some point \( x_0 \in D \), meaning \( f(x_0) = \sup_{x \in D} f(x) \), it coincides with the maximum of \( f \) over \( D \). The same relationship holds between the infimum and the minimum.
+O supremo e o ínfimo de uma função não são necessariamente atingidos. Por exemplo, para \( f(x) = x \) definida no intervalo aberto \( (0, 1) \), \( \sup_{x \in (0,1)} f(x) = 1 \), mas não existe \( x \in (0, 1) \) tal que \( f(x) = 1 \). Se o supremo é atingido em algum ponto \( x_0 \in D \), ou seja, \( f(x_0) = \sup_{x \in D} f(x) \), ele coincide com o máximo de \( f \) sobre \( D \). A mesma relação vale entre o ínfimo e o mínimo.
 
-> The definitions of supremum and infimum for a function prompt consideration of their distinction from maximum and minimum values. Supremum and infimum represent bounds that the function may approach but does not necessarily attain, whereas maximum and minimum refer to values that the function actually achieves at specific points in \( D \).
+> As definições de supremo e ínfimo para uma função levam a considerar sua distinção em relação aos valores máximo e mínimo. Supremo e ínfimo representam cotas que a função pode se aproximar, mas não necessariamente atingir, enquanto máximo e mínimo se referem a valores que a função de fato alcança em pontos específicos de \( D \).
 
-## The approximation property
+## A propriedade de aproximação
 
-The \( \varepsilon \)-characterisation of the supremum and infimum is more than a definitional detail; it is the form in which these concepts most frequently appear in proofs. This characterisation is often presented as a standalone property. If \( s = \sup A \), then for every \( \varepsilon > 0 \) there exists an element \( a \in A \) such that
+A caracterização em \( \varepsilon \) do supremo e do ínfimo é mais do que um detalhe de definição; é a forma na qual esses conceitos aparecem com mais frequência em demonstrações. Essa caracterização é frequentemente apresentada como uma propriedade independente. Se \( s = \sup A \), então para todo \( \varepsilon > 0 \) existe um elemento \( a \in A \) tal que
 
 \[ s - \varepsilon < a \leq s \]
 
-Equivalently, no number strictly less than \( s \) serves as an upper bound for \( A \). The analogous statement applies to the infimum: if \( i = \inf A \), then for every \( \varepsilon > 0 \) there exists \( a \in A \) such that:
+De modo equivalente, nenhum número estritamente menor que \( s \) serve como cota superior para \( A \). O enunciado análogo vale para o ínfimo: se \( i = \inf A \), então para todo \( \varepsilon > 0 \) existe \( a \in A \) tal que:
 
 \[ i \leq a < i + \varepsilon. \]
 
-This property is used throughout analysis whenever one needs to extract elements of a set arbitrarily close to its supremum or infimum, and it appears naturally in existence arguments such as the proof of the Bolzano-Weierstrass theorem and the construction of the Riemann integral.
+Essa propriedade é usada em toda a análise sempre que se precisa extrair elementos de um conjunto arbitrariamente próximos de seu supremo ou ínfimo, e aparece naturalmente em argumentos de existência, como a demonstração do teorema de Bolzano-Weierstrass e a construção da integral de Riemann.

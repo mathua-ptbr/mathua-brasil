@@ -1,29 +1,29 @@
-# Romberg extrapolation
+# Extrapolação de Romberg
 
-Romberg integration combines trapezoid estimates at finer and finer grids. Richardson extrapolation removes the leading error term at each stage, and the result is a triangular table of increasingly accurate values.
+A integração de Romberg combina estimativas do trapézio em malhas cada vez mais finas. A extrapolação de Richardson remove o termo de erro dominante em cada etapa, e o resultado é uma tabela triangular de valores cada vez mais precisos.
 
-## Richardson extrapolation
+## Extrapolação de Richardson
 
-Let \(T(h)\) be the trapezoid estimate with step \(h\). For a smooth function the error has an expansion in powers of \(h^2\). The first extrapolated value is
+Seja \(T(h)\) a estimativa do trapézio com passo \(h\). Para uma função suave, o erro tem uma expansão em potências de \(h^2\). O primeiro valor extrapolado é
 \[
 R_{1,1}=T(h/2)+\frac{T(h/2)-T(h)}{3}.
 \]
-The denominator 3 comes from the ratio of the two error terms. The combination cancels the \(h^2\) error and leaves a value accurate to order \(h^4\).
+O denominador 3 vem da razão entre os dois termos de erro. A combinação cancela o erro de ordem \(h^2\) e deixa um valor preciso até a ordem \(h^4\).
 
-The same idea applies at every level. Each new column removes one more power of \(h^2\) from the error.
+A mesma ideia se aplica em todos os níveis. Cada nova coluna remove mais uma potência de \(h^2\) do erro.
 
-## The second column
+## A segunda coluna
 
-The next column uses the denominator \(4^2-1=15\):
+A coluna seguinte usa o denominador \(4^2-1=15\):
 \[
 R_{k,2}=R_{k,1}+\frac{R_{k,1}-R_{k-1,1}}{15}.
 \]
-The two entries being combined must come from grids whose step sizes differ by a factor of two. Mixing entries from other levels breaks the cancellation.
+As duas entradas combinadas devem vir de malhas cujos tamanhos de passo diferem por um fator de dois. Misturar entradas de outros níveis quebra o cancelamento.
 
-In general, column \(j\) uses the divisor \(4^j-1\). The denominators grow quickly, so the later columns need very accurate input values.
+Em geral, a coluna \(j\) usa o divisor \(4^j-1\). Os denominadores crescem rapidamente, então as colunas posteriores exigem valores de entrada muito precisos.
 
-## The full table
+## A tabela completa
 
-A Romberg table is built row by row. Each row starts with a trapezoid estimate, then fills columns from left to right. The diagonal entry is the most accurate value in that row.
+Uma tabela de Romberg é construída linha por linha. Cada linha começa com uma estimativa do trapézio e, em seguida, preenche as colunas da esquerda para a direita. A entrada da diagonal é o valor mais preciso daquela linha.
 
-The order matters. Compute \(R_{1,1}\) from the first two trapezoid values, then \(R_{2,1}\) from the next two, then \(R_{2,2}\) from those two extrapolations. A mistake in an early entry propagates through every entry to its right.
+A ordem importa. Calcule \(R_{1,1}\) a partir dos dois primeiros valores do trapézio, depois \(R_{2,1}\) a partir dos dois seguintes e, em seguida, \(R_{2,2}\) a partir dessas duas extrapolações. Um erro em uma entrada inicial se propaga por todas as entradas à sua direita.

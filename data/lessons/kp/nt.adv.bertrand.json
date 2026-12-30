@@ -1,29 +1,29 @@
 [
   {
-    "label": "A prime in every interval (n, 2n)",
-    "section": "A prime in every interval (n, 2n)",
+    "label": "Um primo em cada intervalo (n, 2n)",
+    "section": "Um primo em cada intervalo (n, 2n)",
     "subgoals": [
-      "Apply n < p < 2n",
-      "Check pi(2n) > pi(n)",
-      "Compare with the prime number theorem"
+      "Aplicar n < p < 2n",
+      "Verificar que pi(2n) > pi(n)",
+      "Comparar com o teorema dos números primos"
     ]
   },
   {
-    "label": "Worked: checking n = 100",
-    "section": "Worked: checking n = 100",
+    "label": "Resolvido: verificando n = 100",
+    "section": "Resolvido: verificando n = 100",
     "subgoals": [
-      "Apply the postulate to 100",
-      "Exhibit 101",
-      "Check n = 2 with 3"
+      "Aplicar o postulado a 100",
+      "Exibir 101",
+      "Verificar n = 2 com 3"
     ]
   },
   {
-    "label": "From Bertrand to the prime number theorem",
-    "section": "From Bertrand to the prime number theorem",
+    "label": "De Bertrand ao teorema dos números primos",
+    "section": "De Bertrand ao teorema dos números primos",
     "subgoals": [
-      "Credit Chebyshev in 1850",
-      "Credit Erdos in 1932",
-      "Derive Bertrand for large n from PNT"
+      "Atribuir a Chebyshev em 1850",
+      "Atribuir a Erdos em 1932",
+      "Deduzir Bertrand para n grande a partir do TNP"
     ]
   }
 ]

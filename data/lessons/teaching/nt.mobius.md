@@ -1,30 +1,30 @@
-# Möbius Function and Inversion
+# Função de Möbius e inversão
 
-**Möbius function:** For \(n\) factoring as \(p_1^{e_1}\) through \(p_k^{e_k}\), set \(\mu(n) = 0\) if any \(e_i\) exceeds 1, else \((-1)^k\). It is 1 at \(n = 1\), -1 at each prime, and 0 wherever a square divides \(n\).
+**Função de Möbius:** Para \(n\) fatorado como \(p_1^{e_1}\) até \(p_k^{e_k}\), defina \(\mu(n) = 0\) se algum \(e_i\) for maior que 1; caso contrário, \((-1)^k\). Ela vale 1 em \(n = 1\), -1 em cada primo e 0 sempre que um quadrado dividir \(n\).
 
-## Worked: values at 6, 12, 30
+## Resolvido: valores em 6, 12, 30
 
-Factor each input and count distinct primes:
-1. \(6 = 2 \cdot 3\): two distinct primes and no square divides it, so \(\mu(6) = (-1)^2 = 1\).
-2. \(12 = 2^2 \cdot 3\): the square \(2^2\) divides 12, so \(\mu(12) = 0\).
-3. \(30 = 2 \cdot 3 \cdot 5\): three distinct primes, so \(\mu(30) = (-1)^3 = -1\).
+Fatore cada entrada e conte os primos distintos:
+1. \(6 = 2 \cdot 3\): dois primos distintos e nenhum quadrado o divide, então \(\mu(6) = (-1)^2 = 1\).
+2. \(12 = 2^2 \cdot 3\): o quadrado \(2^2\) divide 12, então \(\mu(12) = 0\).
+3. \(30 = 2 \cdot 3 \cdot 5\): três primos distintos, então \(\mu(30) = (-1)^3 = -1\).
 
-So a squared prime forces 0, and otherwise the sign records whether the prime count is even or odd.
+Assim, um primo elevado ao quadrado força o valor 0 e, caso contrário, o sinal registra se a quantidade de primos é par ou ímpar.
 
-## Worked: divisor sum over 6
+## Resolvido: soma sobre os divisores de 6
 
-The identity \(\sum_{d \mid n} \mu(d) = 0\) holds for every \(n\) above 1. Check \(n = 6\) with divisors 1, 2, 3, 6:
+A identidade \(\sum_{d \mid n} \mu(d) = 0\) vale para todo \(n\) maior que 1. Verifique \(n = 6\) com os divisores 1, 2, 3, 6:
 1. \(\mu(1) = 1\), \(\mu(2) = -1\), \(\mu(3) = -1\), \(\mu(6) = 1\).
-2. Add them: 1 - 1 - 1 + 1 = 0.
-3. The plus and minus ones cancel exactly.
+2. Some-os: 1 - 1 - 1 + 1 = 0.
+3. Os uns positivos e negativos se cancelam exatamente.
 
-So the \(\mu\) values over a divisor lattice always telescope to 0 past \(n = 1\).
+Assim, os valores de \(\mu\) sobre a rede de divisores sempre se cancelam até 0 para \(n\) maior que 1.
 
-## Worked: inverting to phi at 6
+## Resolvido: invertendo para phi em 6
 
-Möbius inversion recovers \(\varphi\) via \(\varphi(n) = n \sum_{d \mid n} \mu(d)/d\). Take \(n = 6\):
-1. The four terms are 1, -1/2, -1/3, 1/6.
-2. Sum: 1 - 1/2 - 1/3 + 1/6 = 1/3.
-3. Multiply by 6: the result is 2.
+A inversão de Möbius recupera \(\varphi\) por meio de \(\varphi(n) = n \sum_{d \mid n} \mu(d)/d\). Tome \(n = 6\):
+1. Os quatro termos são 1, -1/2, -1/3, 1/6.
+2. Soma: 1 - 1/2 - 1/3 + 1/6 = 1/3.
+3. Multiplique por 6: o resultado é 2.
 
-So \(\varphi(6) = 2\) (namely 1 and 5), extracted from \(\mu\) alone: inversion turns divisor data back into the totient.
+Assim, \(\varphi(6) = 2\) (a saber, 1 e 5), extraído apenas de \(\mu\): a inversão transforma os dados dos divisores de volta na função totiente.

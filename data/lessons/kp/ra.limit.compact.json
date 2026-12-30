@@ -1,29 +1,29 @@
 [
   {
-    "label": "Open covers",
-    "section": "Open covers",
+    "label": "Coberturas abertas",
+    "section": "Coberturas abertas",
     "subgoals": [
-      "Take an arbitrary open cover",
-      "Look for finitely many sets already covering",
-      "Take that as the definition of compact"
+      "Tomar uma cobertura aberta arbitrária",
+      "Procurar uma quantidade finita de conjuntos que já cobrem",
+      "Tomar isso como a definição de compacto"
     ]
   },
   {
     "label": "Heine-Borel",
     "section": "Heine-Borel",
     "subgoals": [
-      "Test closed and bounded",
-      "Equate it with compact in the reals",
-      "Apply the equivalence to intervals"
+      "Testar se é fechado e limitado",
+      "Equiparar isso com compacto nos reais",
+      "Aplicar a equivalência a intervalos"
     ]
   },
   {
-    "label": "Sequential compactness",
-    "section": "Sequential compactness",
+    "label": "Compacidade sequencial",
+    "section": "Compacidade sequencial",
     "subgoals": [
-      "Draw a sequence from the set",
-      "Extract a convergent subsequence",
-      "Require the limit inside the set"
+      "Extrair uma sequência do conjunto",
+      "Extrair uma subsequência convergente",
+      "Exigir que o limite esteja dentro do conjunto"
     ]
   }
 ]

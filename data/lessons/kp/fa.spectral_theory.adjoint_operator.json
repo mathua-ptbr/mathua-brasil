@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adjoint operators and the inner product identity",
-    "section": "Adjoint operators and the inner product identity",
+    "label": "Operadores adjuntos e a identidade do produto interno",
+    "section": "Operadores adjuntos e a identidade de produto interno",
     "subgoals": [
-      "State the adjoint defining identity for all x and y",
-      "Prove boundedness of the adjoint from the identity",
-      "Verify the identity on a 2 by 2 matrix example"
+      "Enunciar a identidade que define o adjunto para todos x e y",
+      "Provar a limitação do adjunto a partir da identidade",
+      "Verificar a identidade em um exemplo de matriz 2 por 2"
     ]
   },
   {
-    "label": "Kernels, ranges and annihilators",
-    "section": "Kernels, ranges and annihilators",
+    "label": "Núcleos, imagens e anuladores",
+    "section": "Núcleos, imagens e anuladores",
     "subgoals": [
-      "Prove ker T* equals the orthogonal complement of ran T",
-      "Relate range and kernel dimensions for a finite matrix",
-      "Explain why a closure is needed in the range formula"
+      "Provar que ker T* é igual ao complemento ortogonal de ran T",
+      "Relacionar as dimensões da imagem e do núcleo para uma matriz finita",
+      "Explicar por que um fecho é necessário na fórmula da imagem"
     ]
   },
   {
-    "label": "Norm, double adjoint and positivity",
-    "section": "Norm, double adjoint and positivity",
+    "label": "Norma, adjunto duplo e positividade",
+    "section": "Norma, duplo adjunto e positividade",
     "subgoals": [
-      "Prove ||T*||=||T|| using double adjunction",
-      "Prove ||T*T||=||T||^2 from the inner product",
-      "Compute a norm square example"
+      "Provar ||T*||=||T|| usando a adjunção dupla",
+      "Provar ||T*T||=||T||^2 a partir do produto interno",
+      "Calcular um exemplo de norma ao quadrado"
     ]
   }
 ]

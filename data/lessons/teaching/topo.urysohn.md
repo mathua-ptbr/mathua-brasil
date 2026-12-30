@@ -1,33 +1,33 @@
-# Urysohn's Lemma
+# Lema de Urysohn
 
-**Urysohn's lemma:** In a normal space $X$, for disjoint closed sets $A,B$ there is a continuous $f:X\to[0, 1]$ with $f=0$ on $A$ and $f=1$ on $B$. Normal spaces have enough continuous functions to separate closed sets numerically.
+**Lema de Urysohn:** Em um espaço normal $X$, para conjuntos fechados disjuntos $A,B$ existe uma função contínua $f:X\to[0, 1]$ com $f=0$ em $A$ e $f=1$ em $B$. Espaços normais possuem funções contínuas suficientes para separar conjuntos fechados numericamente.
 
-## Worked: separating two points on the line
+## Resolvido: separando dois pontos na reta
 
-Separate $A=\{0\}$ and $B=\{1\}$ in $\mathbb{R}$:
+Separe $A=\{0\}$ e $B=\{1\}$ em $\mathbb{R}$:
 
-1. On [0, 1] set $f(x)=x$: then $f(0)=0$ and $f(1)=1$ as required.
-2. Extend constantly: $f=0$ left of 0 and $f=1$ right of 1, keeping continuity at the joints.
-3. The result is continuous on all of $\mathbb{R}$ with the exact prescribed values.
+1. Em [0, 1] defina $f(x)=x$: então $f(0)=0$ e $f(1)=1$ conforme exigido.
+2. Estenda constantemente: $f=0$ à esquerda de 0 e $f=1$ à direita de 1, mantendo a continuidade nas junções.
+3. O resultado é contínuo em toda a reta $\mathbb{R}$ com os valores prescritos exatos.
 
-So the lemma holds here by an explicit formula; normality guarantees such functions exist in general.
+Assim, o lema vale aqui por uma fórmula explícita; a normalidade garante que tais funções existam em geral.
 
-## Worked: the metric formula
+## Resolvido: a fórmula métrica
 
-Build the separator in any metric space with distance $d$:
+Construa o separador em qualquer espaço métrico com distância $d$:
 
-1. Set $g(x)=d(x, A)/(d(x, A)+d(x, B))$; the denominator never vanishes since $A,B$ are disjoint and closed.
-2. On $A$ the numerator is 0, so $g=0$; on $B$ the second term is 0, so $g=1$.
-3. Distance functions are continuous, hence $g$ is continuous on all of $X$.
+1. Defina $g(x)=d(x, A)/(d(x, A)+d(x, B))$; o denominador nunca se anula, pois $A,B$ são disjuntos e fechados.
+2. Em $A$ o numerador é 0, logo $g=0$; em $B$ o segundo termo é 0, logo $g=1$.
+3. Funções distância são contínuas, portanto $g$ é contínua em todo o espaço $X$.
 
-So metric spaces are normal with room to spare: the distance ratio writes down the Urysohn function directly.
+Assim, espaços métricos são normais com folga: a razão de distâncias escreve diretamente a função de Urysohn.
 
-## When separation fails
+## Quando a separação falha
 
-Try to separate in a non-normal space:
+Tente separar em um espaço não normal:
 
-1. Normality means disjoint closed sets admit disjoint open neighbourhoods first.
-2. Without those neighbourhoods there is no room to fit the transitioning values between 0 and 1.
-3. Hence the lemma can fail outside normal spaces: normality is the sharp hypothesis.
+1. A normalidade significa que conjuntos fechados disjuntos admitem, antes de tudo, vizinhanças abertas disjuntas.
+2. Sem essas vizinhanças não há espaço para acomodar os valores de transição entre 0 e 1.
+3. Portanto o lema pode falhar fora de espaços normais: a normalidade é a hipótese exata.
 
-So Urysohn's lemma characterizes the setting: normal spaces are exactly where closed sets can be separated by continuous functions.
+Assim, o lema de Urysohn caracteriza o cenário: espaços normais são exatamente aqueles em que conjuntos fechados podem ser separados por funções contínuas.

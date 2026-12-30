@@ -1,107 +1,107 @@
-# Integration by Parts
+# Integração por partes
 
 
-## The method of integration by parts
+## O método de integração por partes
 
-The method of integration by parts allows us to rewrite the integral of the product of two functions in a more convenient form. For indefinite integrals, the formula is:
-
-\[
-\int f(x)g'(x)\\, dx = f(x)g(x) - \int f'(x)g(x)\\, dx + c
-\]
-
-For definite integrals, the formula extends as:
+O método de integração por partes permite reescrever a integral do produto de duas funções em uma forma mais conveniente. Para integrais indefinidas, a fórmula é:
 
 \[
-\int_a^b f(x)g'(x)\\, dx = \Big[f(x)g(x)\Big]_a^b - \int_a^b f'(x)g(x)\\, dx
+\int f(x)g'(x)\, dx = f(x)g(x) - \int f'(x)g(x)\, dx + c
 \]
 
-where \( \Big[f(x)g(x)\Big]_a^b = f(b)g(b) - f(a)g(a) \) is the boundary term, which must be evaluated. 
+Para integrais definidas, a fórmula se estende como:
 
-In both cases, \( f \) and \( g \) are assumed to be differentiable on the interval of integration. The method is conceptually simple, but it requires practice to identify which function should be differentiated and which should be integrated in order to simplify the expression.
+\[
+\int_a^b f(x)g'(x)\, dx = \Big[f(x)g(x)\Big]_a^b - \int_a^b f'(x)g(x)\, dx
+\]
 
-> In some cases, integration by parts must be applied more than once to completely evaluate the integral. One should proceed carefully, since repeated applications may increase the length of the computation and make sign errors more likely.
+onde \( \Big[f(x)g(x)\Big]_a^b = f(b)g(b) - f(a)g(a) \) é o termo de fronteira, que deve ser calculado.
 
-## Derivation of the formula
+Em ambos os casos, supõe-se que \( f \) e \( g \) são diferenciáveis no intervalo de integração. O método é conceitualmente simples, mas exige prática para identificar qual função deve ser derivada e qual deve ser integrada, a fim de simplificar a expressão.
 
-The integration by parts formula follows directly from the product rule for derivatives. Start from:
+> Em alguns casos, a integração por partes deve ser aplicada mais de uma vez para calcular completamente a integral. Deve-se proceder com cuidado, pois aplicações repetidas podem aumentar o comprimento do cálculo e tornar erros de sinal mais prováveis.
+
+## Dedução da fórmula
+
+A fórmula de integração por partes decorre diretamente da regra do produto para derivadas. Comece por:
 
 \[
 \frac{d}{dx}\big(f(x)g(x)\big) = f'(x)g(x) + f(x)g'(x)
 \]
 
-Integrating both sides with respect to \( x \):
+Integrando ambos os lados em relação a \( x \):
 
 \[
-\int \frac{d}{dx}\big(f(x)g(x)\big)\\,dx = \int f'(x)g(x)\\,dx + \int f(x)g'(x)\\,dx
+\int \frac{d}{dx}\big(f(x)g(x)\big)\,dx = \int f'(x)g(x)\,dx + \int f(x)g'(x)\,dx
 \]
 
-The left-hand side is the integral of a derivative, which returns the original function 
-up to a constant:
+O lado esquerdo é a integral de uma derivada, que retorna a função original 
+a menos de uma constante:
 
 \[
-f(x)g(x) = \int f'(x)g(x)\\,dx + \int f(x)g'(x)\\,dx
+f(x)g(x) = \int f'(x)g(x)\,dx + \int f(x)g'(x)\,dx
 \]
 
-Rearranging to isolate the second integral on the left:
+Reorganizando para isolar a segunda integral no lado esquerdo:
 
 \[
-\int f(x)g'(x)\\,dx = f(x)g(x) \\,\\, - \int f'(x)g(x)\\,dx + c
+\int f(x)g'(x)\,dx = f(x)g(x) \,\, - \int f'(x)g(x)\,dx + c
 \]
 
-This is the integration by parts formula. In the compact notation \( u = f(x) \), \( dv = g'(x)\\,dx \), it takes the familiar form:
+Esta é a fórmula de integração por partes. Na notação compacta \( u = f(x) \), \( dv = g'(x)\,dx \), ela assume a forma familiar:
 
 \[
-\int u\\,dv = uv \\,\\, - \int v\\,du
+\int u\,dv = uv \,\, - \int v\,du
 \]
 
 
-![The rectangle has an area equal to its base multiplied by its height. The curve divides it into two regions whose areas correspond to the two integrals in the integration by parts formula.](/diagrams/algebrica/integration-by-parts-1.svg)
+![O retângulo tem área igual à sua base multiplicada pela sua altura. A curva o divide em duas regiões cujas áreas correspondem às duas integrais na fórmula de integração por partes.](/diagrams/algebrica/integration-by-parts-1.svg)
 
-> In practice, integration by parts is useful when differentiating one factor makes it simpler, while the other can still be integrated without difficulty. The method often turns a complicated expression into something more manageable, and in many problems it can be applied repeatedly until the integral is reduced to a standard form.
+> Na prática, a integração por partes é útil quando derivar um dos fatores o torna mais simples, enquanto o outro ainda pode ser integrado sem dificuldade. O método frequentemente transforma uma expressão complicada em algo mais manejável e, em muitos problemas, pode ser aplicado repetidamente até que a integral seja reduzida a uma forma padrão.
 
-## How to choose \(u\) and \(dv\)
+## Como escolher \(u\) e \(dv\)
 
-The method is effective only if the new integral \( \int v\\,du \) is simpler than 
-the original one. This depends entirely on how \( u \) and \( dv \) are assigned, 
-so the choice is not arbitrary. A practical strategy is:
+O método é eficaz apenas se a nova integral \( \int v\,du \) for mais simples que 
+a original. Isso depende inteiramente de como \( u \) e \( dv \) são atribuídos, 
+de modo que a escolha não é arbitrária. Uma estratégia prática é:
 
-- Choose \( u \) as the factor that becomes simpler when differentiated.
-- Choose \( dv \) as the remaining factor, so that \( v = \int dv \) is easy to compute.
+- Escolher \( u \) como o fator que se torna mais simples ao ser derivado.
+- Escolher \( dv \) como o fator restante, de modo que \( v = \int dv \) seja fácil de calcular.
 
 
-A useful order for selecting \( u \) is the hierarchy known by the acronym LIATE:
+Uma ordem útil para selecionar \( u \) é a hierarquia conhecida pela sigla LIATE:
 
-+ Logarithmic functions
-+ Inverse trigonometric functions
-+ Algebraic expressions
-+ Trigonometric functions
-+ Exponential functions
++ Funções logarítmicas
++ Funções trigonométricas inversas
++ Expressões algébricas
++ Funções trigonométricas
++ Funções exponenciais
 
-The ordering reflects how these functions behave under differentiation. Logarithmic and inverse trigonometric functions simplify considerably when differentiated, making them natural candidates for \( u \). Exponential functions, by contrast, remain essentially unchanged after differentiation and are generally better assigned to \( dv \).
+A ordenação reflete como essas funções se comportam sob derivação. Funções logarítmicas e trigonométricas inversas simplificam consideravelmente ao serem derivadas, tornando-se candidatas naturais para \( u \). Funções exponenciais, por outro lado, permanecem essencialmente inalteradas após a derivação e geralmente são melhor atribuídas a \( dv \).
 
-> Choosing \( u \) according to this hierarchy often reduces the complexity of the remaining integral after a single application of the formula
+> Escolher \( u \) de acordo com essa hierarquia frequentemente reduz a complexidade da integral restante após uma única aplicação da fórmula
 
-## Most common mistakes
+## Erros mais comuns
 
-A few recurring mistakes are worth keeping in mind when applying integration by parts.
+Alguns erros recorrentes merecem atenção ao aplicar a integração por partes.
 
-Choosing \( dv \) carelessly, in particular assigning to \( dv \) a factor whose integral \( v \) is harder to compute than the original integral, often makes the problem worse rather than better. If the resulting \( \int v\,du \) is more complex than what you started with, it is worth reconsidering the assignment before proceeding.
+Escolher \( dv \) de forma descuidada, em particular atribuir a \( dv \) um fator cuja integral \( v \) seja mais difícil de calcular que a integral original, frequentemente torna o problema pior em vez de melhor. Se a \( \int v\,du \) resultante for mais complexa que a inicial, vale a pena reconsiderar a atribuição antes de prosseguir.
 
-In the definite integral version of the formula, the boundary term \( uv \big|\_a^b \) must be evaluated explicitly. Omitting it is one of the most common sources of incorrect results, particularly when the computation spans several lines and attention drifts toward the integral that follows.
+Na versão da fórmula para integrais definidas, o termo de fronteira \( uv \big|_a^b \) deve ser calculado explicitamente. Omiti-lo é uma das fontes mais comuns de resultados incorretos, particularmente quando o cálculo se estende por várias linhas e a atenção se desvia para a integral que segue.
 
-Sign errors during differentiation are especially insidious in cyclic cases, where \( \sin(x) \) and \( \cos(x) \) alternate and a misplaced minus sign propagates through the entire calculation. Keeping track of signs at each step, rather than reconstructing them at the end, saves considerable time.
+Erros de sinal durante a derivação são especialmente insidiosos em casos cíclicos, onde \( \sin(x) \) e \( \cos(x) \) se alternam e um sinal de menos mal posicionado se propaga por todo o cálculo. Acompanhar os sinais a cada passo, em vez de reconstruí-los no final, economiza bastante tempo.
 
-Finally, in the indefinite case, the constant of integration \( C \) must appear in the final result. After repeated applications of the formula it is easy to lose track of it, particularly when intermediate integrals are written without it. A reliable habit is to carry \( C \) explicitly only in the last step and to confirm its presence before writing the answer.
+Por fim, no caso indefinido, a constante de integração \( C \) deve aparecer no resultado final. Após aplicações repetidas da fórmula, é fácil perdê-la de vista, particularmente quando as integrais intermediárias são escritas sem ela. Um hábito confiável é carregar \( C \) explicitamente apenas no último passo e confirmar sua presença antes de escrever a resposta.
 
-## Example 1
+## Exemplo 1
 
-Let's consider an example by solving the following integral:
+Vamos considerar um exemplo resolvendo a seguinte integral:
 
 \[
-\int x^2 \ln(x) \\, dx
+\int x^2 \ln(x) \, dx
 \]
 
-The integrand is a product of a logarithmic function and a power of \( x \). Following the LIATE hierarchy, \( \ln(x) \) takes priority and is assigned to \( f \), while \( x^2 \) is assigned to \( g' \):
+O integrando é um produto de uma função logarítmica e uma potência de \( x \). Seguindo a hierarquia LIATE, \( \ln(x) \) tem prioridade e é atribuída a \( f \), enquanto \( x^2 \) é atribuída a \( g' \):
 
 \[
 f(x) = \ln(x) \quad \rightarrow \quad f'(x) = \frac{1}{x}
@@ -111,102 +111,102 @@ f(x) = \ln(x) \quad \rightarrow \quad f'(x) = \frac{1}{x}
 g'(x) = x^2 \quad \rightarrow \quad g(x) = \frac{x^3}{3}
 \]
 
-Applying the formula, we obtain:
+Aplicando a fórmula, obtemos:
 
 \[
 \begin{align}
 \int x^2 \ln(x)\, dx
-&= \ln(x)\cdot\frac{x^3}{3} - \int \frac{1}{x}\cdot\frac{x^3}{3}\\, dx + c \\\\[6pt]
-&= \ln(x)\cdot\frac{x^3}{3} - \int \frac{x^2}{3}\\, dx + c
+&= \ln(x)\cdot\frac{x^3}{3} - \int \frac{1}{x}\cdot\frac{x^3}{3}\, dx + c \\[6pt]
+&= \ln(x)\cdot\frac{x^3}{3} - \int \frac{x^2}{3}\, dx + c
 \end{align}
 \]
 
-The remaining integral is a straightforward power rule application, considerably simpler than the original. Completing the calculation we have:
+A integral restante é uma aplicação direta da regra da potência, consideravelmente mais simples que a original. Completando o cálculo, temos:
 
 \[
 \ln(x)\cdot\frac{x^3}{3} - \frac{x^3}{9} + c
 \]
 
-Factoring out \( \frac{x^3}{3} \) gives the final result in compact form:
+Colocando \( \frac{x^3}{3} \) em evidência, obtemos o resultado final na forma compacta:
 
 \[
 \frac{x^3}{3}\left(\ln(x) - \frac{1}{3}\right) + c
 \]
 
-## Example 2
+## Exemplo 2
 
-Some integrals do not resolve after a single application of integration by parts. Instead, repeated application leads back to the original integral, a situation that, rather than signaling failure, opens the door to an algebraic resolution. The following example illustrates this technique. Solve the following integral:
-
-\[
-\int e^x\sin(x)\\,dx
-\]
-
-Denote the integral by \( I \):
+Algumas integrais não se resolvem após uma única aplicação da integração por partes. Em vez disso, a aplicação repetida leva de volta à integral original, uma situação que, em vez de sinalizar fracasso, abre caminho para uma resolução algébrica. O exemplo a seguir ilustra essa técnica. Resolva a seguinte integral:
 
 \[
-I = \int e^x\sin(x)\\,dx
+\int e^x\sin(x)\,dx
 \]
 
-Following the LIATE hierarchy, the trigonometric function \( \sin(x) \) takes priority over the exponential, so we assign \(u = \sin(x)\), \(dv = e^x\\,dx\) from which:
+Denote a integral por \( I \):
 
-\[du = \cos(x)\\,dx\]
+\[
+I = \int e^x\sin(x)\,dx
+\]
+
+Seguindo a hierarquia LIATE, a função trigonométrica \( \sin(x) \) tem prioridade sobre a exponencial, então atribuímos \(u = \sin(x)\), \(dv = e^x\,dx\), do que resulta:
+
+\[du = \cos(x)\,dx\]
 \[ v = e^x\]
 
-Applying the formula, we obtain:
+Aplicando a fórmula, obtemos:
 
 \[
-I = e^x\sin(x) - \int e^x\cos(x)\\,dx
+I = e^x\sin(x) - \int e^x\cos(x)\,dx
 \]
 
-The new integral is no simpler in structure than the original. It still involves the product of \( e^x \) and a trigonometric function. We apply integration by parts a second time, denoting:
+A nova integral não é mais simples em estrutura que a original. Ela ainda envolve o produto de \( e^x \) e uma função trigonométrica. Aplicamos a integração por partes uma segunda vez, denotando:
 
 \[
-J = \int e^x\cos(x)\\,dx
+J = \int e^x\cos(x)\,dx
 \]
 
-and assigning with the previous choice \(u = \cos(x)\) and \(dv = e^x\\,dx\). We obtain:
+e atribuindo, com a escolha anterior, \(u = \cos(x)\) e \(dv = e^x\,dx\). Obtemos:
 
-\[du = -\sin(x)\\,dx\]
+\[du = -\sin(x)\,dx\]
 \[v = e^x\]
 
-This gives:
+Isso dá:
 
 \[
-J = e^x\cos(x) + \int e^x\sin(x)\\,dx = e^x\cos(x) + I
+J = e^x\cos(x) + \int e^x\sin(x)\,dx = e^x\cos(x) + I
 \]
 
-The original integral \( I \) has reappeared. Substituting back into the expression 
-for \( I \):
+A integral original \( I \) reapareceu. Substituindo de volta na expressão 
+para \( I \):
 
 \[
 I = e^x\sin(x) - \bigl(e^x\cos(x) + I\bigr)
 \]
 
-Both occurrences of \( I \) now appear on the same equation. Collecting them on 
-the left-hand side:
+Ambas as ocorrências de \( I \) agora aparecem na mesma equação. Reunindo-as no 
+lado esquerdo:
 
 \[
 2I = e^x\sin(x) - e^x\cos(x)
 \]
 
-Dividing through by 2 and adding the constant of integration:
+Dividindo tudo por 2 e adicionando a constante de integração:
 
 \[
 I = \frac{e^x}{2}\bigl(\sin(x) - \cos(x)\bigr) + c
 \]
 
-> The key observation is that the cyclic structure transforms an apparently endless recursion into a linear equation in \( I \), which can be solved directly. This technique applies whenever repeated integration by parts returns the original integral with a nonzero coefficient.
+> A observação fundamental é que a estrutura cíclica transforma uma recursão aparentemente infinita em uma equação linear em \( I \), que pode ser resolvida diretamente. Essa técnica se aplica sempre que a integração por partes repetida retorna a integral original com um coeficiente não nulo.
 
 
-## Example 3
+## Exemplo 3
 
-The following example illustrates the definite integral version of the formula. Compute:
+O exemplo a seguir ilustra a versão da fórmula para integrais definidas. Calcule:
 
 \[
-\int_0^1 x\ln(x)\\, dx
+\int_0^1 x\ln(x)\, dx
 \]
 
-The integrand is a product of a logarithmic function and a power of \( x \). Following the LIATE hierarchy, \( \ln(x) \) takes priority and is assigned to \( f \), while \( x \) is assigned to \( g' \):
+O integrando é um produto de uma função logarítmica e uma potência de \( x \). Seguindo a hierarquia LIATE, \( \ln(x) \) tem prioridade e é atribuída a \( f \), enquanto \( x \) é atribuída a \( g' \):
 
 \[
 f(x) = \ln(x) \quad \rightarrow \quad f'(x) = \frac{1}{x}
@@ -216,70 +216,70 @@ f(x) = \ln(x) \quad \rightarrow \quad f'(x) = \frac{1}{x}
 g'(x) = x \quad \rightarrow \quad g(x) = \frac{x^2}{2}
 \]
 
-Applying the definite integral form of the formula:
+Aplicando a forma da fórmula para integrais definidas:
 
 \[
 \begin{align}
-\int_0^1 x\ln(x)\\, dx
-&= \left[\frac{x^2}{2}\ln(x)\right]_0^1 - \int_0^1 \frac{x^2}{2} \cdot \frac{1}{x}\\, dx \\\\[0.4em]
-&= \left[\frac{x^2}{2}\ln(x)\right]_0^1 - \frac{1}{2}\int_0^1 x\\, dx
+\int_0^1 x\ln(x)\, dx
+&= \left[\frac{x^2}{2}\ln(x)\right]_0^1 - \int_0^1 \frac{x^2}{2} \cdot \frac{1}{x}\, dx \\[0.4em]
+&= \left[\frac{x^2}{2}\ln(x)\right]_0^1 - \frac{1}{2}\int_0^1 x\, dx
 \end{align}
 \]
 
-The boundary term requires care at \( x = 0 \). Since \( \ln(1) = 0 \) and \( x^2\ln(x) \to 0 \) as \( x \to 0^+ \), both endpoints vanish:
+O termo de fronteira exige cuidado em \( x = 0 \). Como \( \ln(1) = 0 \) e \( x^2\ln(x) \to 0 \) quando \( x \to 0^+ \), ambos os extremos se anulam:
 
 \[
 \left[\frac{x^2}{2}\ln(x)\right]_0^1 = 0
 \]
 
-The remaining integral is a standard power rule application:
+A integral restante é uma aplicação padrão da regra da potência:
 
 \[
-\frac{1}{2}\int_0^1 x\\, dx = \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}
+\frac{1}{2}\int_0^1 x\, dx = \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}
 \]
 
-Therefore:
+Portanto:
 
 \[
-\int_0^1 x\ln(x)\\, dx = -\frac{1}{4}
+\int_0^1 x\ln(x)\, dx = -\frac{1}{4}
 \]
 
-> The limit \( \lim_{x \to 0^+} x^2 \ln(x) = 0 \) follows from the fact that polynomial growth dominates logarithmic decay near zero. This kind of boundary analysis is essential whenever the integrand is not defined at one of the endpoints.
+> O limite \( \lim_{x \to 0^+} x^2 \ln(x) = 0 \) decorre do fato de que o crescimento polinomial domina o decaimento logarítmico próximo de zero. Esse tipo de análise de fronteira é essencial sempre que o integrando não está definido em um dos extremos.
 
-## Flowchart
-- `Integral to solve`
-  - **IF** the integrand is a product of two functions \( f(x) \cdot g'(x) \)
-    - _choose u and dv via LIATE_
-      assign \( u \) to the factor that appears first in the hierarchy  
-      logarithmic, innverse trigonometric, algebraic, trigonometric, exponential  
-      assign \( dv \) to the remaining factor  
-    - _compute \( f'(x) \) and \( g(x) \)_
-      differentiate \( u \) and integrate \( dv \)
-    - _apply the formula_
-      \(\int f\\,g'\\,dx = f(x)g(x) - \int f'(x)g(x)\\,dx + c\)
-    - **IF** the new integral \( \int f'g\\,dx \) is more complex than the original
-      - _swap u and dv and re-apply_
-        the goal is always a simpler remaining integral
-    - `ELSE IF` the original integral reappears (cyclic case)
-      - _collect \( I \) on both sides_
-        repeated application leads back to the original integral with a nonzero coefficient
-      - _solve the linear equation in \( I \)_
-        divide through by the coefficient and add the constant of integration
-    - `ELSE`
-      - _evaluate \( \int f'g\\,dx \)_
-        apply the appropriate standard formula, or repeat integration by parts if needed
-      - **IF** the integral is definite
-        - _evaluate the boundary term \( \bigl[f(x)g(x)\bigr]_a^b \)_
-          compute \( f(b)g(b) - f(a)g(a) \) explicitly  
-          omitting this term is a common error
-        - _the result is a number_
-          no further manipulation is needed
-      - `ELSE`
-        - _write the antiderivative_
+## Fluxograma
+- `Integral a resolver`
+  - **SE** o integrando é um produto de duas funções \( f(x) \cdot g'(x) \)
+    - _escolha u e dv via LIATE_
+      atribua \( u \) ao fator que aparece primeiro na hierarquia  
+      logarítmica, trigonométrica inversa, algébrica, trigonométrica, exponencial  
+      atribua \( dv \) ao fator restante  
+    - _calcule \( f'(x) \) e \( g(x) \)_
+      derive \( u \) e integre \( dv \)
+    - _aplique a fórmula_
+      \(\int f\,g'\,dx = f(x)g(x) - \int f'(x)g(x)\,dx + c\)
+    - **SE** a nova integral \( \int f'g\,dx \) é mais complexa que a original
+      - _troque u e dv e reaplique_
+        o objetivo é sempre uma integral restante mais simples
+    - `SENÃO SE` a integral original reaparece (caso cíclico)
+      - _reúna \( I \) em ambos os lados_
+        a aplicação repetida leva de volta à integral original com um coeficiente não nulo
+      - _resolva a equação linear em \( I \)_
+        divida tudo pelo coeficiente e adicione a constante de integração
+    - `SENÃO`
+      - _calcule \( \int f'g\,dx \) _
+        aplique a fórmula padrão apropriada, ou repita a integração por partes se necessário
+      - **SE** a integral é definida
+        - _calcule o termo de fronteira \( \bigl[f(x)g(x)\bigr]_a^b \) _
+          calcule \( f(b)g(b) - f(a)g(a) \) explicitamente  
+          omitir esse termo é um erro comum
+        - _o resultado é um número_
+          nenhuma manipulação adicional é necessária
+      - `SENÃO`
+        - _escreva a primitiva_
           \( f(x)g(x) - \int f'(x)g(x)\,dx + c \)
-        - _verify that \( c \) is present_
-          after repeated applications it is easy to lose track of the constant; add it explicitly at the last step
-  - `ELSE`
-    - _simplify the integrand first_
-      expand, factor, apply trigonometric identities, or split into partial fractions
-    - _restart_
+        - _verifique que \( c \) está presente_
+          após aplicações repetidas é fácil perder a constante de vista; adicione-a explicitamente no último passo
+  - `SENÃO`
+    - _simplifique o integrando primeiro_
+      expanda, fatore, aplique identidades trigonométricas ou separe em frações parciais
+    - _recomece_

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The orbit map",
-    "section": "The orbit map",
+    "label": "A aplicação órbita",
+    "section": "A aplicação de órbita",
     "subgoals": [
-      "Choose a basepoint",
-      "Translate the basepoint",
-      "Recognise a quasi-isometry"
+      "Escolher um ponto base",
+      "Transportar o ponto base",
+      "Reconhecer uma quase-isometria"
     ]
   },
   {
-    "label": "The orbit count",
-    "section": "The orbit count",
+    "label": "A contagem de órbitas",
+    "section": "A contagem de órbitas",
     "subgoals": [
-      "Read cocompactness",
-      "Count the fundamental domains",
-      "Check a compact quotient"
+      "Ler a cocompacidade",
+      "Contar os domínios fundamentais",
+      "Verificar um quociente compacto"
     ]
   },
   {
-    "label": "Consequences",
-    "section": "Consequences",
+    "label": "Consequências",
+    "section": "Consequências",
     "subgoals": [
-      "Infer finite generation",
-      "Compare growth degrees",
-      "Apply it to a universal cover"
+      "Inferir a finitude de geração",
+      "Comparar graus de crescimento",
+      "Aplicar ao recobrimento universal"
     ]
   }
 ]

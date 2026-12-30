@@ -1,29 +1,29 @@
 [
   {
-    "label": "The polynomial and the remainder",
-    "section": "The polynomial and the remainder",
+    "label": "O polinômio e o resto",
+    "section": "O polinômio e o resto",
     "subgoals": [
-      "Match the derivatives at the point",
-      "Add the remainder term",
-      "Read the error from the next derivative"
+      "Igualar as derivadas no ponto",
+      "Adicionar o termo de resto",
+      "Ler o erro a partir da próxima derivada"
     ]
   },
   {
-    "label": "Taylor series and its convergence",
-    "section": "Taylor series and its convergence",
+    "label": "Série de Taylor e sua convergência",
+    "section": "A série de Taylor e sua convergência",
     "subgoals": [
-      "Send the degree to infinity",
-      "Check the remainder tends to zero",
-      "Distinguish the series from the function"
+      "Levar o grau ao infinito",
+      "Verificar que o resto tende a zero",
+      "Distinguir a série da função"
     ]
   },
   {
-    "label": "Worked: a coefficient",
-    "section": "Worked: a coefficient",
+    "label": "Resolvido: um coeficiente",
+    "section": "Resolvido: um coeficiente",
     "subgoals": [
-      "Differentiate n times at the point",
-      "Divide by n factorial",
-      "Evaluate the coefficient asked for"
+      "Derivar n vezes no ponto",
+      "Dividir por n fatorial",
+      "Calcular o coeficiente pedido"
     ]
   }
 ]

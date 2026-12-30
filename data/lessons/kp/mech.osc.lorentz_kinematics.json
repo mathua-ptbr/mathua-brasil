@@ -1,29 +1,29 @@
 [
   {
-    "label": "Time dilation, length contraction and spacetime intervals",
-    "section": "Time dilation, length contraction and spacetime intervals",
+    "label": "Dilatação do tempo, contração do comprimento e intervalos do espaço-tempo",
+    "section": "Dilatação do tempo, contração do comprimento e intervalos espaço-tempo",
     "subgoals": [
-      "Compute Lorentz factor gamma = 1/sqrt(1 - beta^2) for rational or decimal beta < 1",
-      "Calculate dilated lab time gamma Delta tau and contracted length L_0 / gamma",
-      "Evaluate the invariant spacetime interval (c Delta t)^2 - (Delta x)^2 and classify timelike versus spacelike"
+      "Calcular o fator de Lorentz gama = 1/raiz(1 - beta^2) para beta racional ou decimal < 1",
+      "Calcular o tempo dilatado no laboratório gama Delta tau e o comprimento contraído L_0 / gama",
+      "Calcular o intervalo invariante do espaço-tempo (c Delta t)^2 - (Delta x)^2 e classificar como tipo tempo ou tipo espaço"
     ]
   },
   {
-    "label": "Lorentz coordinate boosts and relativity of simultaneity",
-    "section": "Lorentz coordinate boosts and relativity of simultaneity",
+    "label": "Transformações de Lorentz e relatividade da simultaneidade",
+    "section": "Boosts de coordenadas de Lorentz e relatividade da simultaneidade",
     "subgoals": [
-      "Transform event coordinates (ct, x) into (ct', x') under a Lorentz boost with speed v",
-      "Compute the time offset Delta t' = -gamma v Delta x / c^2 between events simultaneous in S",
-      "Apply the inverse Lorentz boost by flipping the sign of v"
+      "Transformar coordenadas de eventos (ct, x) em (ct', x') sob um boost de Lorentz com velocidade v",
+      "Calcular o deslocamento temporal Delta t' = -gama v Delta x / c^2 entre eventos simultâneos em S",
+      "Aplicar a transformação de Lorentz inversa trocando o sinal de v"
     ]
   },
   {
-    "label": "Relativistic velocity addition",
-    "section": "Relativistic velocity addition",
+    "label": "Adição relativística de velocidades",
+    "section": "Adição relativística de velocidades",
     "subgoals": [
-      "Combine collinear velocities via u = (u' + v)/(1 + u'v/c^2) and verify |u| < c",
-      "Find relative velocity u' = (u - v)/(1 - uv/c^2) of one particle in another's rest frame",
-      "Check the low-speed Galilean limit and the light-speed invariance limit u' = c"
+      "Combinar velocidades colineares via u = (u' + v)/(1 + u'v/c^2) e verificar |u| < c",
+      "Encontrar a velocidade relativa u' = (u - v)/(1 - uv/c^2) de uma partícula no referencial de repouso de outra",
+      "Verificar o limite galileano de baixa velocidade e o limite de invariância da velocidade da luz u' = c"
     ]
   }
 ]

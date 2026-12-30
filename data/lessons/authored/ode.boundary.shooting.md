@@ -1,17 +1,17 @@
-# The shooting method
+# O método do tiro
 
-The shooting method turns a boundary-value problem into an initial-value problem with an unknown initial slope.
+O método do tiro transforma um problema de contorno em um problema de valor inicial com uma inclinação inicial desconhecida.
 
-## Choose an initial slope
+## Escolha uma inclinação inicial
 
-Replace the missing initial derivative by a parameter m. Solve the initial-value problem from the left boundary. The computed value at the right boundary is a function of m.
+Substitua a derivada inicial ausente por um parâmetro m. Resolva o problema de valor inicial a partir da fronteira esquerda. O valor calculado na fronteira direita é uma função de m.
 
-## Integrate to the boundary
+## Integre até a fronteira
 
-The integration uses any accurate ODE solver. The residual is the computed right value minus the prescribed right value. A zero residual means the chosen slope is correct.
+A integração usa qualquer solucionador de EDO preciso. O resíduo é o valor calculado à direita menos o valor prescrito à direita. Um resíduo nulo significa que a inclinação escolhida está correta.
 
-## Update the slope
+## Atualize a inclinação
 
-Use a root-finding step such as the secant method to update m. Repeat until the residual is small. The final trajectory satisfies both boundary conditions.
+Use um passo de busca de raízes, como o método da secante, para atualizar m. Repita até que o resíduo seja pequeno. A trajetória final satisfaz ambas as condições de contorno.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

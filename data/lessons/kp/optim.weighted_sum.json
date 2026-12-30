@@ -1,29 +1,29 @@
 [
   {
-    "label": "The scalarisation",
-    "section": "The scalarisation",
+    "label": "A escalarização",
+    "section": "A escalarização",
     "subgoals": [
-      "Form a weighted sum",
-      "Minimise it",
-      "Recover a front point"
+      "Formar uma soma ponderada",
+      "Minimizá-la",
+      "Recuperar um ponto da fronteira"
     ]
   },
   {
-    "label": "Supported points",
-    "section": "Supported points",
+    "label": "Pontos suportados",
+    "section": "Pontos suportados",
     "subgoals": [
-      "Recognise a supported point",
-      "Detect an unsupported one",
-      "Explain the gap"
+      "Reconhecer um ponto suportado",
+      "Detectar um ponto não suportado",
+      "Explicar a lacuna"
     ]
   },
   {
-    "label": "Weights and trade-offs",
-    "section": "Weights and trade-offs",
+    "label": "Pesos e trade-offs",
+    "section": "Pesos e trade-offs",
     "subgoals": [
-      "Read a slope",
-      "Choose weights",
-      "Predict the selected point"
+      "Ler um coeficiente angular",
+      "Escolher os pesos",
+      "Prever o ponto selecionado"
     ]
   }
 ]

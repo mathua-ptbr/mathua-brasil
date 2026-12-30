@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Parallel transport using parallel ODE along curves and holonomy around loops",
-      "Identify the ambient space, dimension and edge conditions in parallel ODE along curves and holonomy around loops",
-      "Distinguish the intrinsic notion in Parallel transport from a coordinate description"
+      "Enunciar a definição de transporte paralelo usando a EDO paralela ao longo de curvas e a holonomia em torno de laços",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno na EDO paralela ao longo de curvas e na holonomia em torno de laços",
+      "Distinguir a noção intrínseca em transporte paralelo de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Parallel transport with every hypothesis on parallel ODE along curves and holonomy around loops",
-      "Reconstruct the proof step for parallel ODE along curves and holonomy around loops in Parallel transport",
-      "Locate where each hypothesis on parallel ODE along curves and holonomy around loops is used in the proof"
+      "Enunciar o teorema para transporte paralelo com todas as hipóteses sobre a EDO paralela ao longo de curvas e a holonomia em torno de laços",
+      "Reconstruir o passo da demonstração para a EDO paralela ao longo de curvas e a holonomia em torno de laços em transporte paralelo",
+      "Localizar onde cada hipótese sobre a EDO paralela ao longo de curvas e a holonomia em torno de laços é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Parallel transport step by step",
-      "Test a limiting case or counterexample for parallel ODE along curves and holonomy around loops",
-      "Correct the misconception about parallel ODE along curves and holonomy around loops with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para transporte paralelo passo a passo",
+      "Testar um caso limite ou contraexemplo para a EDO paralela ao longo de curvas e a holonomia em torno de laços",
+      "Corrigir o equívoco sobre a EDO paralela ao longo de curvas e a holonomia em torno de laços com condições explícitas"
     ]
   }
 ]

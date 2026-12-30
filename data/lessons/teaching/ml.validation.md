@@ -1,25 +1,25 @@
-# Train, Validation, and Test Splits
+# Conjuntos de Treino, Validação e Teste
 
-**Three splits:** Train to fit parameters, validate to tune hyperparameters and pick models, test to report one final unbiased number. Touching test during tuning leaks information and the final number lies.
+**Três divisões:** treino para ajustar parâmetros, validação para ajustar hiperparâmetros e escolher modelos, teste para reportar um único número final não enviesado. Tocar no teste durante o ajuste vaza informação e o número final mente.
 
-## Worked: one 5-fold split
+## Exemplo resolvido: uma divisão em 5 folds
 
-Take a dataset of 1000 points with $k = 5$:
-1. Cut into 5 folds of 200 points each: fold 1 holds points 0–199, fold 2 holds 200–399, and so on.
-2. Round 1 trains on folds 2–5 (800 points) and validates on fold 1 (200 points).
-3. Rotate the held-out fold 5 times and average the 5 validation errors, that average estimates test error with lower variance than any single split.
+Considere um conjunto de dados de 1000 pontos com $k = 5$:
+1. Corte em 5 folds de 200 pontos cada: o fold 1 contém os pontos 0–199, o fold 2 contém 200–399, e assim por diante.
+2. A rodada 1 treina nos folds 2–5 (800 pontos) e valida no fold 1 (200 pontos).
+3. Rotacione o fold deixado de fora 5 vezes e faça a média dos 5 erros de validação; essa média estima o erro de teste com variância menor do que qualquer divisão única.
 
-So cross-validation buys reliability by averaging: every point validates exactly once, and no single lucky split decides.
+Assim, a validação cruzada compra confiabilidade por meio da média: cada ponto é validado exatamente uma vez, e nenhuma divisão única sortuda decide o resultado.
 
-## Worked: the cost of peeking
+## Exemplo resolvido: o custo de espiar
 
-Take a 70/15/15 train/val/test split and a search over 50 hyperparameter settings:
-1. Tuning honestly on validation picks the setting with validation error 0.20; test then reports about 0.21, close, unbiased.
-2. Tuning directly on test picks the setting with test error 0.17, but that number was optimized, so fresh data sees about 0.22.
-3. The 0.05 gap is pure leakage: the search overfit the test set itself.
+Considere uma divisão 70/15/15 de treino/validação/teste e uma busca sobre 50 configurações de hiperparâmetros:
+1. Ajustar honestamente na validação escolhe a configuração com erro de validação 0,20; o teste então reporta cerca de 0,21, próximo, não enviesado.
+2. Ajustar diretamente no teste escolhe a configuração com erro de teste 0,17, mas esse número foi otimizado, então dados novos veem cerca de 0,22.
+3. A diferença de 0,05 é puro vazamento: a busca sobreajustou o próprio conjunto de teste.
 
-So report on test exactly once, after all choices are frozen, reuse turns the unbiased estimate into another training metric.
+Portanto, reporte no teste exatamente uma vez, depois que todas as escolhas estiverem congeladas; reutilizar transforma a estimativa não enviesada em mais uma métrica de treino.
 
-## When a single split suffices
+## Quando uma única divisão basta
 
-With very large data a single validation split is already stable: at a million points the split noise is negligible and 5-fold costs 5 full trainings for nothing. Cross-validate on small data; hold out once on big data.
+Com dados muito grandes, uma única divisão de validação já é estável: com um milhão de pontos, o ruído da divisão é desprezível e a validação em 5 folds custa 5 treinamentos completos em vão. Faça validação cruzada com dados pequenos; separe uma vez com dados grandes.

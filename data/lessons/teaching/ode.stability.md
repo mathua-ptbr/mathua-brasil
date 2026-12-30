@@ -1,25 +1,25 @@
-# Stability of Equilibria
+# Estabilidade de Equilíbrios
 
-**Equilibrium:** $x^*$ with $f(x^*) = 0$ for $x' = f(x)$. **Stable** means nearby solutions stay nearby; **asymptotically stable** adds convergence to $x^*$; **unstable** means some nearby solution escapes.
+**Equilíbrio:** $x^*$ com $f(x^*) = 0$ para $x' = f(x)$. **Estável** significa que soluções próximas permanecem próximas; **assintoticamente estável** acrescenta a convergência para $x^*$; **instável** significa que alguma solução próxima escapa.
 
-## Worked: decay in x' = -2x
+## Resolvido: decaimento em x' = -2x
 
-Solve $x' = -2x$ from $x(0) = x_0$:
-1. Separate: $x(t) = x_0 e^{-2t}$.
-2. Ratio after one unit of time: $x(1)/x(0) = e^{-2} \approx 0.135$.
-3. Every start shrinks toward 0, so 0 is asymptotically stable.
+Resolva $x' = -2x$ a partir de $x(0) = x_0$:
+1. Separe: $x(t) = x_0 e^{-2t}$.
+2. Razão após uma unidade de tempo: $x(1)/x(0) = e^{-2} \approx 0,135$.
+3. Todo ponto de partida encolhe em direção a 0, logo 0 é assintoticamente estável.
 
-So a negative rate constant is a contraction: the equilibrium pulls all nearby starts in.
+Assim, uma constante de taxa negativa é uma contração: o equilíbrio puxa todos os pontos de partida próximos para dentro.
 
-## Worked: counting equilibria of x' = 4 - x^2
+## Resolvido: contando equilíbrios de x' = 4 - x^2
 
-Find and classify equilibria for $x' = 4 - x^2$:
-1. Set $4 - x^2 = 0$: equilibria at $x = 2$ and $x = -2$.
-2. Between them $x' > 0$ (rightward flow); outside, $x' < 0$ (leftward flow).
-3. So $x = 2$ attracts from the left and $x = -2$ repels to the right: both half-stable, neither asymptotically stable.
+Encontre e classifique os equilíbrios de $x' = 4 - x^2$:
+1. Faça $4 - x^2 = 0$: equilíbrios em $x = 2$ e $x = -2$.
+2. Entre eles, $x' > 0$ (fluxo para a direita); fora deles, $x' < 0$ (fluxo para a esquerda).
+3. Logo $x = 2$ atrai pela esquerda e $x = -2$ repele pela direita: ambos semiestáveis, nenhum assintoticamente estável.
 
-So counting (zero, one, or two equilibria as $\mu$ varies) comes before classifying.
+Assim, contar (zero, um ou dois equilíbrios conforme $\mu$ varia) vem antes de classificar.
 
-## Linearization decides hyperbolic cases
+## A linearização decide os casos hiperbólicos
 
-For $x' = Ax$, the origin is asymptotically stable when every eigenvalue has negative real part, unstable when any has positive real part. Lyapunov's indirect method extends this: the Jacobian at an equilibrium classifies it whenever no eigenvalue sits on the imaginary axis. Centres (pure imaginary) stay stable but never asymptotic.
+Para $x' = Ax$, a origem é assintoticamente estável quando todo autovalor tem parte real negativa, e instável quando algum tem parte real positiva. O método indireto de Lyapunov estende isso: o jacobiano em um equilíbrio o classifica sempre que nenhum autovalor está sobre o eixo imaginário. Centros (puramente imaginários) permanecem estáveis, mas nunca assintoticamente estáveis.

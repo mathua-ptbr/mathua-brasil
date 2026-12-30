@@ -1,29 +1,29 @@
 [
   {
-    "label": "Balance the table",
-    "section": "Balancing a table",
+    "label": "Equilibrar a tabela",
+    "section": "Balanceando uma tabela",
     "subgoals": [
-      "sum supplies and demands",
-      "add a dummy row or column",
-      "use zero costs for the dummy"
+      "somar as ofertas e as demandas",
+      "adicionar uma linha ou coluna fictícia",
+      "usar custos zero para a linha ou coluna fictícia"
     ]
   },
   {
-    "label": "Find a basic solution",
-    "section": "Finding a basic solution",
+    "label": "Encontrar uma solução básica",
+    "section": "Encontrando uma solução básica",
     "subgoals": [
-      "apply the northwest corner rule",
-      "exhaust a row or column each step",
-      "count positive entries"
+      "aplicar a regra do canto noroeste",
+      "esgotar uma linha ou coluna a cada passo",
+      "contar as entradas positivas"
     ]
   },
   {
-    "label": "Compute the cost",
-    "section": "Computing a cost",
+    "label": "Calcular o custo",
+    "section": "Calculando um custo",
     "subgoals": [
-      "multiply quantity by unit cost",
-      "sum over routes",
-      "compare before and after an improvement"
+      "multiplicar a quantidade pelo custo unitário",
+      "somar ao longo das rotas",
+      "comparar antes e depois de uma melhoria"
     ]
   }
 ]

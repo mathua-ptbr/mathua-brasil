@@ -1,29 +1,29 @@
 [
   {
-    "label": "The term count",
-    "section": "The term count",
+    "label": "A contagem de termos",
+    "section": "A contagem de termos",
     "subgoals": [
-      "Count the splits",
-      "Add the endpoints",
-      "Index from zero"
+      "Contar as divisões",
+      "Adicionar os extremos",
+      "Indexar a partir de zero"
     ]
   },
   {
-    "label": "The coefficient",
-    "section": "The coefficient",
+    "label": "O coeficiente",
+    "section": "O coeficiente",
     "subgoals": [
-      "Choose the order split",
-      "Read the binomial coefficient",
-      "Use symmetry"
+      "Escolher a ordem da divisão",
+      "Ler o coeficiente binomial",
+      "Usar a simetria"
     ]
   },
   {
-    "label": "The second derivative",
-    "section": "The second derivative",
+    "label": "A segunda derivada",
+    "section": "A segunda derivada",
     "subgoals": [
-      "Expand three terms",
-      "Read the middle coefficient",
-      "Check the endpoints"
+      "Expandir três termos",
+      "Ler o coeficiente do meio",
+      "Verificar os extremos"
     ]
   }
 ]

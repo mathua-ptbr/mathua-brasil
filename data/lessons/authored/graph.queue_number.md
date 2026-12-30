@@ -1,21 +1,21 @@
-# The queue number
+# O número de filas
 
-A queue layout places vertices on a line and puts edges in queues so that no two edges of a queue nest.
+Um layout de filas coloca os vértices sobre uma reta e distribui as arestas em filas, de modo que duas arestas de uma mesma fila não se aninhem.
 
-## The definition
+## A definição
 
-Vertices lie on a line and each edge is assigned to a queue. Two edges in the same queue may not nest, meaning their endpoints cannot alternate along the line. The queue number is the least number of queues.
+Os vértices ficam sobre uma reta e cada aresta é atribuída a uma fila. Duas arestas na mesma fila não podem se aninhar, ou seja, suas extremidades não podem se alternar ao longo da reta. O número de filas é a menor quantidade de filas.
 
-## Nesting versus crossing
+## Aninhamento versus cruzamento
 
-A book embedding forbids crossings within a page, while a queue layout forbids nesting within a queue. The two parameters are dual, and a graph can have small page number and large queue number or the reverse.
+Um mergulho em livro proíbe cruzamentos dentro de uma página, enquanto um layout de filas proíbe o aninhamento dentro de uma fila. Os dois parâmetros são duais, e um grafo pode ter número de páginas pequeno e número de filas grande, ou o contrário.
 
-## Values
+## Valores
 
-A path has queue number one, a tree has queue number one and a cycle has queue number two. The complete graph \(K_n\) has queue number \(\lceil n/2\rceil\).
+Um caminho tem número de filas um, uma árvore tem número de filas um e um ciclo tem número de filas dois. O grafo completo \(K_n\) tem número de filas \(\lceil n/2\rceil\).
 
-To check your understanding, order the vertices, compare the two patterns and layout a path.
+Para verificar sua compreensão, ordene os vértices, compare os dois padrões e faça o layout de um caminho.
 
-Queues stack edges instead of drawing them on pages, and the forbidden pattern is nesting rather than crossing.
+As filas empilham as arestas em vez de desenhá-las em páginas, e o padrão proibido é o aninhamento, não o cruzamento.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

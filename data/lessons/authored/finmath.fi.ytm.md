@@ -1,35 +1,35 @@
-# Yield to maturity and internal rate of return
+# Rendimento até o vencimento e taxa interna de retorno
 
-Yield to maturity is the single discount rate that equates the present value of a bond's promised cash flows to its market price. More generally, an internal rate of return solves the same present-value equation for an arbitrary cash-flow stream, which makes it an application of one-dimensional root finding.
+O rendimento até o vencimento é a única taxa de desconto que iguala o valor presente dos fluxos de caixa prometidos de um título ao seu preço de mercado. De modo mais geral, uma taxa interna de retorno resolve a mesma equação de valor presente para um fluxo de caixa arbitrário, o que a torna uma aplicação da busca de raízes unidimensionais.
 
-## Yield to maturity and internal rate of return: definition and assumptions
+## Rendimento até o vencimento e taxa interna de retorno: definição e hipóteses
 
-For a bond with price $P>0$ and promised cash flows $CF_t$ at dates $t=1,\dots,n$, the yield to maturity is the real number $y>-1$ satisfying
+Para um título com preço $P>0$ e fluxos de caixa prometidos $CF_t$ nas datas $t=1,\dots,n$, o rendimento até o vencimento é o número real $y>-1$ que satisfaz
 $$P=\sum_{t=1}^{n}\frac{CF_t}{(1+y)^t}.$$
-For a zero-coupon bond with face $F$ and maturity $n$, this gives $y=(F/P)^{1/n}-1$. For a two-period annual coupon bond the equation is a quadratic in $x=1+y$. The internal rate of return of a project is defined by the same equation with $P$ equal to the initial outlay and $CF_t$ equal to the later net cash flows. A unique solution is guaranteed when the cash-flow sequence has exactly one sign change, as with an ordinary bond; multiple sign changes can produce multiple real IRRs. The calculation also assumes coupons are reinvested at $y$ until maturity.
+Para um título de cupom zero com valor de face $F$ e vencimento $n$, isso dá $y=(F/P)^{1/n}-1$. Para um título de cupom anual de dois períodos, a equação é uma equação do 2º grau em $x=1+y$. A taxa interna de retorno de um projeto é definida pela mesma equação com $P$ igual ao desembolso inicial e $CF_t$ igual aos fluxos de caixa líquidos posteriores. Uma solução única é garantida quando a sequência de fluxos de caixa tem exatamente uma mudança de sinal, como ocorre com um título comum; múltiplas mudanças de sinal podem produzir múltiplas TIRs reais. O cálculo também pressupõe que os cupons sejam reinvestidos à taxa $y$ até o vencimento.
 
-## Yield to maturity and internal rate of return: derivation and core formulas
+## Rendimento até o vencimento e taxa interna de retorno: dedução e fórmulas principais
 
-For a zero-coupon bond, raising both sides of $P(1+y)^n=F$ to the power $1/n$ gives the closed form. For a two-year coupon bond with coupon $C$, write
+Para um título de cupom zero, elevar ambos os lados de $P(1+y)^n=F$ à potência $1/n$ fornece a forma fechada. Para um título de cupom de dois anos com cupom $C$, escreva
 $$P=\frac{C}{1+y}+\frac{C+F}{(1+y)^2}.$$
-Multiplying by $x^2=(1+y)^2$ yields the quadratic $P x^2-Cx-(C+F)=0$. Its positive root is
+Multiplicando por $x^2=(1+y)^2$, obtém-se a equação do 2º grau $P x^2-Cx-(C+F)=0$. Sua raiz positiva é
 $$x=\frac{C+\sqrt{C^2+4P(C+F)}}{2P},$$
-and the economically relevant yield is $y=x-1>-1$. For longer maturities, no closed-form root exists in general, so Newton's method solves $g(y)=\sum CF_t/(1+y)^t-P=0$ using the derivative $g'(y)=-\sum t\,CF_t/(1+y)^{t+1}$.
+e o rendimento economicamente relevante é $y=x-1>-1$. Para vencimentos mais longos, não existe raiz em forma fechada em geral, de modo que o método de Newton resolve $g(y)=\sum CF_t/(1+y)^t-P=0$ usando a derivada $g'(y)=-\sum t\,CF_t/(1+y)^{t+1}$.
 
-## Yield to maturity and internal rate of return: worked example and boundary cases
+## Rendimento até o vencimento e taxa interna de retorno: exemplo resolvido e casos-limite
 
-A two-year annual-coupon bond has face value 1000 dollars, coupon rate 5 percent and price 980 dollars. The coupon is 50 dollars and the second cash flow is 1050 dollars. The quadratic is $980x^2-50x-1050=0$, with positive root
+Um título de cupom anual de dois anos tem valor de face de 1.000 dólares, taxa de cupom de 5 por cento e preço de 980 dólares. O cupom é de 50 dólares e o segundo fluxo de caixa é de 1.050 dólares. A equação do 2º grau é $980x^2-50x-1050=0$, com raiz positiva
 $$x=\frac{50+\sqrt{50^2+4(980)(1050)}}{2(980)}=1.0609$$
-and therefore $y=(x-1)\times 100=6.09$ percent. The yield exceeds the 5 percent coupon rate because the bond was purchased below par. As boundary checks, a par bond with $y=c$ returns the coupon rate exactly, and a zero-coupon bond with $P=1000$, $F=1000$ returns $y=0$.
+e, portanto, $y=(x-1)\times 100=6,09$ por cento. O rendimento supera a taxa de cupom de 5 por cento porque o título foi comprado abaixo do valor de face. Como verificações de casos-limite, um título ao par com $y=c$ retorna exatamente a taxa de cupom, e um título de cupom zero com $P=1000$, $F=1000$ retorna $y=0$.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The assertion that every cash-flow stream has a unique internal rate of return is false. Consider the cash flows $(-100,230,-132)$ at times 0,1,2. The IRR equation is $-100+230/(1+y)-132/(1+y)^2=0$, and both $y=0.10$ and $y=0.20$ satisfy it: at 10 percent the present value is $-100+209.09-109.09=0$, and at 20 percent it is $-100+191.67-91.67=0$. The pattern has two sign changes, which violates the single-sign-change condition for uniqueness.
+A afirmação de que todo fluxo de caixa tem uma taxa interna de retorno única é falsa. Considere os fluxos de caixa $(-100,230,-132)$ nos instantes 0, 1, 2. A equação da TIR é $-100+230/(1+y)-132/(1+y)^2=0$, e tanto $y=0,10$ quanto $y=0,20$ a satisfazem: a 10 por cento o valor presente é $-100+209,09-109,09=0$, e a 20 por cento é $-100+191,67-91,67=0$. O padrão tem duas mudanças de sinal, o que viola a condição de mudança única de sinal para unicidade.
 
-### Common mistake
+### Erro comum
 
-Learners often quote the current yield $C/P$ as the yield to maturity, which ignores the price convergence to face value. A second error is using an annual yield to discount semiannual payments without converting both the coupon frequency and the rate. A third error is reporting a negative or arbitrary root of the quadratic without checking that $1+y>0$ and that the rate is economically meaningful.
+Os estudantes frequentemente citam o rendimento corrente $C/P$ como o rendimento até o vencimento, o que ignora a convergência do preço ao valor de face. Um segundo erro é usar um rendimento anual para descontar pagamentos semestrais sem converter tanto a frequência do cupom quanto a taxa. Um terceiro erro é reportar uma raiz negativa ou arbitrária da equação do 2º grau sem verificar que $1+y>0$ e que a taxa é economicamente significativa.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson extends bond pricing by inverting the price-yield relation and connects to Newton root finding. It prepares the duration and convexity sensitivity measures, the internal rate of return rule in capital budgeting and the yield-based calibration of short-rate models.
+Esta aula amplia a precificação de títulos ao inverter a relação preço-rendimento e se conecta à busca de raízes pelo método de Newton. Ela prepara as medidas de sensibilidade de duration e convexidade, a regra da taxa interna de retorno no orçamento de capital e a calibração baseada em rendimento de modelos de taxa curta.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Rocket thrust and instantaneous acceleration",
-    "section": "Rocket thrust and instantaneous acceleration",
+    "label": "Empuxo do foguete e aceleração instantânea",
+    "section": "Empuxo do foguete e aceleração instantânea",
     "subgoals": [
-      "Compute rocket thrust F_thrust = u_ex R and instantaneous acceleration with or without gravity",
-      "Find the minimum fuel burn rate R_min = m_0 g / u_ex required to lift off from a launchpad",
-      "Compare initial liftoff acceleration against final pre-burnout acceleration as mass drops"
+      "Calcular o empuxo do foguete F_empuxo = u_ex R e a aceleração instantânea com ou sem gravidade",
+      "Encontrar a taxa mínima de queima de combustível R_min = m_0 g / u_ex necessária para decolar de uma plataforma de lançamento",
+      "Comparar a aceleração inicial na decolagem com a aceleração final antes do esgotamento do combustível à medida que a massa diminui"
     ]
   },
   {
-    "label": "Tsiolkovsky rocket equation and mass ratios",
-    "section": "Tsiolkovsky rocket equation and mass ratios",
+    "label": "Equação do foguete de Tsiolkovsky e razões de massa",
+    "section": "Equação do foguete de Tsiolkovsky e razões de massa",
     "subgoals": [
-      "Calculate free-space velocity gain Delta v = u_ex ln(m_0 / m_f) from exhaust speed and masses",
-      "Solve for required wet-to-dry mass ratio m_0 / m_f = exp(Delta v / u_ex) for a target maneuver",
-      "Compute propellant mass required for a mission stage from dry mass and target Delta v"
+      "Calcular o ganho de velocidade no espaço livre Delta v = u_ex ln(m_0 / m_f) a partir da velocidade de exaustão e das massas",
+      "Resolver a razão de massa úmida para seca necessária m_0 / m_f = exp(Delta v / u_ex) para uma manobra desejada",
+      "Calcular a massa de propelente necessária para um estágio da missão a partir da massa seca e do Delta v desejado"
     ]
   },
   {
-    "label": "Gravity losses and continuous mass accretion",
-    "section": "Gravity losses and continuous mass accretion",
+    "label": "Perdas por gravidade e acúmulo contínuo de massa",
+    "section": "Perdas gravitacionais e acreção contínua de massa",
     "subgoals": [
-      "Include vertical gravity loss -g t_b in Delta v for a vertical launch burn of duration t_b",
-      "Compute external force F = v (dm/dt) needed to keep a mass-accreting conveyor belt at steady speed",
-      "Avoid the Galilean-variant error of applying F = m dv/dt + v dm/dt to an open system"
+      "Incluir a perda vertical por gravidade -g t_b no Delta v para uma queima de lançamento vertical de duração t_b",
+      "Calcular a força externa F = v (dm/dt) necessária para manter uma esteira transportadora que acumula massa a velocidade constante",
+      "Evitar o erro da variante galileana de aplicar F = m dv/dt + v dm/dt a um sistema aberto"
     ]
   }
 ]

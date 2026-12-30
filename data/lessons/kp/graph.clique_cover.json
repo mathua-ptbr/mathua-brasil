@@ -3,27 +3,27 @@
     "label": "Cliques",
     "section": "Cliques",
     "subgoals": [
-      "Identify the given information for cliques.",
-      "Apply the relationship in cliques.",
-      "Check the result against the original clique cover problem."
+      "Identificar as informações dadas para cliques.",
+      "Aplicar a relação em cliques.",
+      "Verificar o resultado em relação ao problema original de cobertura por cliques."
     ]
   },
   {
-    "label": "Covers",
-    "section": "Covers",
+    "label": "Coberturas",
+    "section": "Coberturas",
     "subgoals": [
-      "Identify the given information for covers.",
-      "Apply the relationship in covers.",
-      "Check the result against the original clique cover problem."
+      "Identificar as informações dadas para coberturas.",
+      "Aplicar a relação em coberturas.",
+      "Verificar o resultado em relação ao problema original de cobertura por cliques."
     ]
   },
   {
-    "label": "Complement colouring",
-    "section": "Complement colouring",
+    "label": "Coloração do complemento",
+    "section": "Coloração do complemento",
     "subgoals": [
-      "Identify the given information for complement colouring.",
-      "Apply the relationship in complement colouring.",
-      "Check the result against the original clique cover problem."
+      "Identificar as informações dadas para coloração do complemento.",
+      "Aplicar a relação em coloração do complemento.",
+      "Verificar o resultado em relação ao problema original de cobertura por cliques."
     ]
   }
 ]

@@ -1,17 +1,17 @@
-# Euler's theorem
+# Teorema de Euler
 
-Euler's theorem says every unit modulo n becomes 1 when raised to the totient of n. It generalises Fermat's little theorem from primes to arbitrary moduli.
+O teorema de Euler diz que toda unidade módulo n se torna 1 quando elevada à totiente de n. Ele generaliza o pequeno teorema de Fermat de primos para módulos arbitrários.
 
-## Euler's totient
+## A função totiente de Euler
 
-The totient phi of n counts the integers from 1 to n that are coprime to n. For a prime power p to the k it is p to the k minus p to the k minus 1. A product of coprime factors multiplies their totients.
+A totiente phi de n conta os inteiros de 1 a n que são coprimos com n. Para uma potência de primo p elevado a k, ela é p elevado a k menos p elevado a k menos 1. Um produto de fatores coprimos multiplica suas totientes.
 
-## Reducing an exponent
+## Reduzindo um expoente
 
-When a is coprime to n, a raised to phi of n is congruent to 1 modulo n. An exponent can therefore be reduced modulo phi without changing the residue. This is the modular version of reducing an angle modulo a full turn.
+Quando a é coprimo com n, a elevado a phi de n é congruente a 1 módulo n. Um expoente pode, portanto, ser reduzido módulo phi sem alterar o resto. Esta é a versão modular de reduzir um ângulo módulo uma volta completa.
 
-## Multiples of phi
+## Múltiplos de phi
 
-Any multiple of phi sends a unit to 1 modulo n. That fact converts a large power into a single residue. It is the reason RSA decryption returns the original message.
+Qualquer múltiplo de phi envia uma unidade para 1 módulo n. Esse fato converte uma potência grande em um único resto. É a razão pela qual a descriptografia RSA retorna a mensagem original.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

@@ -1,26 +1,26 @@
 [
   {
-    "label": "Describing a General Region",
-    "section": "Describing a General Region",
+    "label": "Descrevendo uma região geral",
+    "section": "Descrevendo uma Região Geral",
     "subgoals": [
-      "Explain describing a general region",
-      "Apply describing a general region in a worked problem"
+      "Explicar como descrever uma região geral",
+      "Aplicar a descrição de uma região geral em um problema resolvido"
     ]
   },
   {
-    "label": "Setting Up the Integral",
-    "section": "Setting Up the Integral",
+    "label": "Montando a integral",
+    "section": "Montando a Integral",
     "subgoals": [
-      "Explain setting up the integral",
-      "Apply setting up the integral in a worked problem"
+      "Explicar como montar a integral",
+      "Aplicar a montagem da integral em um problema resolvido"
     ]
   },
   {
-    "label": "Evaluating and Checking",
-    "section": "Evaluating and Checking",
+    "label": "Calculando e verificando",
+    "section": "Calculando e Verificando",
     "subgoals": [
-      "Explain evaluating and checking",
-      "Apply evaluating and checking in a worked problem"
+      "Explicar como calcular e verificar",
+      "Aplicar o cálculo e a verificação em um problema resolvido"
     ]
   }
 ]

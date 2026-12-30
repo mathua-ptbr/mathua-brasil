@@ -1,169 +1,169 @@
-> Content sourced from [Algebrica](https://algebrica.org/arc-length-of-a-curve/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/arc-length-of-a-curve/), CC BY-NC 4.0
 
-## From straight segments to curved arcs
+## De segmentos de reta a arcos curvos
 
-The notion of length is immediate for a straight segment, since two points in the plane determine a single line and the Euclidean distance provides an unambiguous measurement. When the path between two points is not straight but follows the graph of a function, the same intuitive idea of measuring a physical thread laid along the curve must be turned into a precise analytical definition. The construction that achieves this goal is the same that underlies the [definite integral](<../definite-integrals/>): one approximates the curve by simpler objects whose length is already known, and then refines the approximation by a limiting procedure.
+A noção de comprimento é imediata para um segmento de reta, pois dois pontos no plano determinam uma única reta e a distância euclidiana fornece uma medida sem ambiguidade. Quando o caminho entre dois pontos não é reto, mas segue o gráfico de uma função, a mesma ideia intuitiva de medir um fio físico estendido ao longo da curva deve ser convertida em uma definição analítica precisa. A construção que atinge esse objetivo é a mesma que fundamenta a [integral definida](<../definite-integrals/>): aproxima-se a curva por objetos mais simples cujo comprimento já é conhecido e, em seguida, refina-se a aproximação por meio de um procedimento de limite.
 
-Consider a function \( f(x) \) defined and [continuously differentiable](<../continuous-functions/>) on a closed interval \([a,b]\). The arc of the graph between the points of abscissa \( a \) and \( b \) is a curve in the plane, and the question is how to attach to it a real number that quantifies its length. The procedure we will follow consists in inscribing a polygonal line in the curve, computing the length of this polygonal line, and then refining the construction by adding vertices whose spacing tends to zero.
+Considere uma função \( f(x) \) definida e [continuamente diferenciável](<../continuous-functions/>) em um intervalo fechado \([a,b]\). O arco do gráfico entre os pontos de abscissa \( a \) e \( b \) é uma curva no plano, e a questão é como associar a ela um número real que quantifique seu comprimento. O procedimento que seguiremos consiste em inscrever uma linha poligonal na curva, calcular o comprimento dessa linha poligonal e, em seguida, refinar a construção adicionando vértices cujo espaçamento tende a zero.
 
-## Polygonal approximation and the differential element
+## Aproximação poligonal e o elemento diferencial
 
-Let \( P = \\{x_0, x_1, \dots, x_n\\} \) be a [partition](<../riemann-integrability-criteria/>) of the interval \([a,b]\) with:
+Seja \( P = \\{x_0, x_1, \dots, x_n\\} \) uma [partição](<../riemann-integrability-criteria/>) do intervalo \([a,b]\) com:
 
 \[a = x_0 < x_1 < \cdots < x_n = b \]
 
-To each subdivision point we associate the point \( (x_k, f(x_k)) \) on the graph of the function. Joining consecutive points by straight segments produces a polygonal line inscribed in the curve, and its total length is the sum of the Euclidean distances between consecutive vertices. The length of the \( k \)-th segment is given by:
+A cada ponto da subdivisão associamos o ponto \( (x_k, f(x_k)) \) no gráfico da função. Unindo pontos consecutivos por segmentos de reta, produz-se uma linha poligonal inscrita na curva, e seu comprimento total é a soma das distâncias euclidianas entre vértices consecutivos. O comprimento do \( k \)-ésimo segmento é dado por:
 
 \[\ell_k = \sqrt{(x_k - x_{k-1})^2 + (f(x_k) - f(x_{k-1}))^2} \]
 
 ![arc-length-of-a-curve-1](/diagrams/algebrica/arc-length-of-a-curve-1.svg)
 
-Since \( f \) is differentiable on \([x_{k-1}, x_k]\), the [mean value theorem](<../definite-integrals/>) guarantees the existence of a point \( \xi_k \) in the open interval \( (x_{k-1}, x_k) \) such that:
+Como \( f \) é diferenciável em \([x_{k-1}, x_k]\), o [teorema do valor médio](<../definite-integrals/>) garante a existência de um ponto \( \xi_k \) no intervalo aberto \( (x_{k-1}, x_k) \) tal que:
 
 \[f(x_k) - f(x_{k-1}) = f'(\xi_k)\,(x_k - x_{k-1}) \]
 
-Substituting this identity into the expression for \( \ell_k \) and factoring \( (x_k - x_{k-1})^2 \) under the radical, we obtain:
+Substituindo essa identidade na expressão de \( \ell_k \) e fatorando \( (x_k - x_{k-1})^2 \) sob o radical, obtemos:
 
 \[\ell_k = \sqrt{1 + [f'(\xi_k)]^2}\,(x_k - x_{k-1}) \]
 
-The total length of the inscribed polygonal line therefore equals a [Riemann sum](<../definite-integrals/>) of the function \( \sqrt{1 + [f'(x)]^2} \) on the partition \( P \). When the mesh of the partition tends to zero, this Riemann sum converges to a definite integral, provided that the integrand is itself Riemann-integrable.
+O comprimento total da linha poligonal inscrita é, portanto, igual a uma [soma de Riemann](<../definite-integrals/>) da função \( \sqrt{1 + [f'(x)]^2} \) na partição \( P \). Quando a malha da partição tende a zero, essa soma de Riemann converge para uma integral definida, desde que o integrando seja ele próprio integrável à Riemann.
 
-## Arc length in Cartesian form
+## Comprimento de arco na forma cartesiana
 
-The construction above leads to the fundamental definition for curves expressed as graphs of functions in the Cartesian plane. Let \( f \) be a function with continuous [derivative](<../derivatives/>) on the closed [interval](<../intervals/>) \([a,b]\). The arc length of the graph of \( f \) from \( x = a \) to \( x = b \) is defined by:
+A construção acima leva à definição fundamental para curvas expressas como gráficos de funções no plano cartesiano. Seja \( f \) uma função com [derivada](<../derivatives/>) contínua no [intervalo](<../intervals/>) fechado \([a,b]\). O comprimento de arco do gráfico de \( f \) de \( x = a \) a \( x = b \) é definido por:
 
 \[L = \int_a^b \sqrt{1 + [f'(x)]^2}\, dx \tag{1} \]
 
-The hypothesis that \( f' \) be continuous on \([a,b]\) is essential, because it ensures the continuity of the integrand and therefore its [Riemann integrability](<../riemann-integrability-criteria/>). A function whose derivative is merely bounded but not continuous may still admit a well-defined arc length, but the elementary proof presented above no longer applies, and the discussion requires the more general framework of rectifiable curves.
+A hipótese de que \( f' \) seja contínua em \([a,b]\) é essencial, pois garante a continuidade do integrando e, portanto, sua [integrabilidade à Riemann](<../riemann-integrability-criteria/>). Uma função cuja derivada seja apenas limitada, mas não contínua, pode ainda admitir um comprimento de arco bem definido, mas a demonstração elementar apresentada acima deixa de se aplicar, e a discussão exige o arcabouço mais geral das curvas retificáveis.
 
-> The expression \( \sqrt{1 + [f'(x)]^2}\, dx \) is called the arc length element, and it is usually denoted by \( ds \). It represents the infinitesimal length of the curve associated with an infinitesimal increment \( dx \) of the independent variable, and it satisfies the identity \( ds^2 = dx^2 + dy^2 \), which is nothing more than the Pythagorean theorem applied to the infinitesimal triangle of legs \( dx \) and \( dy = f'(x)\, dx \).
+> A expressão \( \sqrt{1 + [f'(x)]^2}\, dx \) é chamada de elemento de comprimento de arco e costuma ser denotada por \( ds \). Ela representa o comprimento infinitesimal da curva associado a um incremento infinitesimal \( dx \) da variável independente e satisfaz a identidade \( ds^2 = dx^2 + dy^2 \), que nada mais é do que o teorema de Pitágoras aplicado ao triângulo infinitesimal de catetos \( dx \) e \( dy = f'(x)\, dx \).
 
-  * definition 1.  Let \( f \) be a function with continuous derivative on the closed interval \( [a,b] \). The arc length of the graph of \( f \) from \( x = a \) to \( x = b \) is defined by \( L = \int_a^b \sqrt{1 + [f'(x)]^2}\, dx \).
-  * definition 2.  The expression \( ds = \sqrt{1 + [f'(x)]^2}\, dx \) is the arc length element. It represents the infinitesimal length of the curve corresponding to an infinitesimal increment \( dx \) of the independent variable, and satisfies the identity \( ds^2 = dx^2 + dy^2 \).
+  * definição 1.  Seja \( f \) uma função com derivada contínua no intervalo fechado \( [a,b] \). O comprimento de arco do gráfico de \( f \) de \( x = a \) a \( x = b \) é definido por \( L = \int_a^b \sqrt{1 + [f'(x)]^2}\, dx \).
+  * definição 2.  A expressão \( ds = \sqrt{1 + [f'(x)]^2}\, dx \) é o elemento de comprimento de arco. Ela representa o comprimento infinitesimal da curva correspondente a um incremento infinitesimal \( dx \) da variável independente e satisfaz a identidade \( ds^2 = dx^2 + dy^2 \).
 
 
-## Example 1
+## Exemplo 1
 
-We compute the length of the parabolic arc described by the function \( f(x) = x^2 \) on the interval \([0, 1]\). The derivative of the function is given by:
+Calculamos o comprimento do arco parabólico descrito pela função \( f(x) = x^2 \) no intervalo \([0, 1]\). A derivada da função é dada por:
 
 \[f'(x) = 2x \]
 
-Substituting into formula \((1)\), the arc length is expressed as:
+Substituindo na fórmula \((1)\), o comprimento de arco é expresso por:
 
 \[L = \int_0^1 \sqrt{1 + 4x^2}\, dx \]
 
-The integrand has the structure \( \sqrt{1 + (2x)^2} \) and this form invites the hyperbolic substitution \( 2x = \sinh t \). The differential is transformed as follows:
+O integrando tem a estrutura \( \sqrt{1 + (2x)^2} \) e essa forma convida à substituição hiperbólica \( 2x = \sinh t \). O diferencial é transformado da seguinte maneira:
 
 \[2\, dx = \cosh t\, dt \]
 
-so that \( dx = \tfrac{1}{2}\cosh t\, dt \). Moreover, using the [hyperbolic identity](<../hyperbolic-sine-and-cosine/>) \( 1 + \sinh^2 t = \cosh^2 t \), the radical simplifies to \( \cosh t \). The integral therefore becomes:
+de modo que \( dx = \tfrac{1}{2}\cosh t\, dt \). Além disso, usando a [identidade hiperbólica](<../hyperbolic-sine-and-cosine/>) \( 1 + \sinh^2 t = \cosh^2 t \), o radical simplifica-se para \( \cosh t \). A integral torna-se, então:
 
 \[L = \int_0^{\operatorname{arsinh} 2} \cosh t \cdot \frac{1}{2}\cosh t\, dt = \frac{1}{2}\int_0^{\operatorname{arsinh} 2} \cosh^2 t\, dt \]
 
-Applying the standard identity \( \cosh^2 t = \frac{1}{2}(1 + \cosh 2t) \), the antiderivative is obtained as:
+Aplicando a identidade padrão \( \cosh^2 t = \frac{1}{2}(1 + \cosh 2t) \), a primitiva é obtida como:
 
 \[\int \cosh^2 t\, dt = \frac{1}{2}t + \frac{1}{4}\sinh 2t + c \]
 
-Evaluating at the limits and using \( \sinh 2t = 2\sinh t \cosh t \) together with \( \sinh(\operatorname{arsinh} 2) = 2 \) and \( \cosh(\operatorname{arsinh} 2) = \sqrt{5} \), we arrive at the closed-form result:
+Calculando nos limites e usando \( \sinh 2t = 2\sinh t \cosh t \) juntamente com \( \sinh(\operatorname{arsinh} 2) = 2 \) e \( \cosh(\operatorname{arsinh} 2) = \sqrt{5} \), chegamos ao resultado em forma fechada:
 
 \[L = \frac{1}{4}\operatorname{arsinh} 2 + \frac{\sqrt{5}}{2} \]
 
-The length of the parabolic arc between the origin and the point \( (1,1) \) is therefore equal to \( \tfrac{\sqrt{5}}{2} + \tfrac{1}{4}\ln(2 + \sqrt{5}) \), since the inverse hyperbolic sine admits the logarithmic representation \( \operatorname{arsinh} u = \ln(u + \sqrt{1+u^2}) \).
+O comprimento do arco parabólico entre a origem e o ponto \( (1,1) \) é, portanto, igual a \( \tfrac{\sqrt{5}}{2} + \tfrac{1}{4}\ln(2 + \sqrt{5}) \), pois o arco-seno hiperbólico admite a representação logarítmica \( \operatorname{arsinh} u = \ln(u + \sqrt{1+u^2}) \).
 
-## Arc length in parametric form
+## Comprimento de arco na forma paramétrica
 
-Several curves that occur in geometry and in physics, among which circles, ellipses, cycloids, and spirals, cannot be written as graphs of a single-valued function. For curves of this kind one introduces an auxiliary variable, called the parameter, and describes the two coordinates of the moving point as functions of it. The point then traces out the curve as the parameter varies over a real interval, and the Cartesian description is recovered as the particular case in which the parameter coincides with the abscissa. Consider a planar curve parametrised by:
+Várias curvas que aparecem na geometria e na física, entre as quais círculos, elipses, cicloides e espirais, não podem ser escritas como gráficos de uma função unívoca. Para curvas desse tipo, introduz-se uma variável auxiliar, chamada de parâmetro, e descrevem-se as duas coordenadas do ponto móvel como funções dela. O ponto então traça a curva à medida que o parâmetro varia em um intervalo real, e a descrição cartesiana é recuperada como o caso particular em que o parâmetro coincide com a abscissa. Considere uma curva plana parametrizada por:
 
 \[\begin{cases} x = x(t) \\\\[6pt] y = y(t) \end{cases} \quad t \in [\alpha, \beta] \]
 
-where \( x(t) \) and \( y(t) \) are continuously differentiable functions on the interval \([\alpha, \beta]\). Repeating the polygonal approximation construction with respect to a partition of the parameter interval, the chord joining the points associated with consecutive parameter values \( t_{k-1} \) and \( t_k \) has length:
+onde \( x(t) \) e \( y(t) \) são funções continuamente diferenciáveis no intervalo \([\alpha, \beta]\). Repetindo a construção da aproximação poligonal em relação a uma partição do intervalo do parâmetro, a corda que une os pontos associados a valores consecutivos do parâmetro \( t_{k-1} \) e \( t_k \) tem comprimento:
 
 \[\ell_k = \sqrt{[x(t_k) - x(t_{k-1})]^2 + [y(t_k) - y(t_{k-1})]^2} \]
 
-Applying the mean value theorem separately to \( x \) and \( y \), and passing to the limit as the mesh of the partition tends to zero, one obtains the parametric arc length formula:
+Aplicando o teorema do valor médio separadamente a \( x \) e \( y \), e passando ao limite quando a malha da partição tende a zero, obtém-se a fórmula do comprimento de arco na forma paramétrica:
 
 \[L = \int_\alpha^\beta \sqrt{[x'(t)]^2 + [y'(t)]^2}\, dt \tag{2} \]
 
-Under the square root one recognises the squared modulus of the [velocity](<../velocity/>) vector associated with the parametrisation, and this observation suggests a kinematic reading of the formula. If the parameter \( t \) is interpreted as time, the quantity \( \sqrt{[x'(t)]^2 + [y'(t)]^2} \) is the instantaneous speed of a point moving along the curve, and integrating it over the time interval yields the distance covered.
+Sob a raiz quadrada reconhece-se o módulo ao quadrado do vetor [velocidade](<../velocity/>) associado à parametrização, e essa observação sugere uma leitura cinemática da fórmula. Se o parâmetro \( t \) for interpretado como tempo, a quantidade \( \sqrt{[x'(t)]^2 + [y'(t)]^2} \) é a velocidade instantânea de um ponto que se move ao longo da curva, e integrá-la ao longo do intervalo de tempo fornece a distância percorrida.
 
-> A curve admits in general many distinct parametrisations, but the arc length depends only on the geometric image of the curve and on the interval over which it is traversed, provided that the parametrisation is regular and injective. This invariance under reparametrisation is a fundamental property and reflects the intrinsic geometric nature of length.
+> Uma curva admite, em geral, muitas parametrizações distintas, mas o comprimento de arco depende apenas da imagem geométrica da curva e do intervalo ao longo do qual ela é percorrida, desde que a parametrização seja regular e injetora. Essa invariância sob reparametrização é uma propriedade fundamental e reflete a natureza geométrica intrínseca do comprimento.
 
-  * definition 3.  Let a planar curve be parametrised by \( x = x(t) \), \( y = y(t) \) for \( t \in [\alpha, \beta] \), where \( x(t) \) and \( y(t) \) are continuously differentiable on \( [\alpha, \beta] \). The arc length of the curve is defined by \( L = \int_\alpha^\beta \sqrt{[x'(t)]^2 + [y'(t)]^2}\, dt \).
+  * definição 3.  Seja uma curva plana parametrizada por \( x = x(t) \), \( y = y(t) \) para \( t \in [\alpha, \beta] \), onde \( x(t) \) e \( y(t) \) são continuamente diferenciáveis em \( [\alpha, \beta] \). O comprimento de arco da curva é definido por \( L = \int_\alpha^\beta \sqrt{[x'(t)]^2 + [y'(t)]^2}\, dt \).
 
 
-## Relation between the two formulations
+## Relação entre as duas formulações
 
-The Cartesian formula is a special case of the parametric one. Choosing the parameter \( t = x \), the parametrisation reduces to:
+A fórmula cartesiana é um caso particular da paramétrica. Escolhendo o parâmetro \( t = x \), a parametrização reduz-se a:
 
 \[\begin{cases} x(t) = t \\\\[6pt] y(t) = f(t) \end{cases} \]
 
-so that \( x'(t) = 1 \) and \( y'(t) = f'(t) \). Substituting these expressions into formula \((2)\) immediately yields formula \((1)\). The parametric representation is therefore strictly more general, and it remains applicable when the curve possesses vertical tangents or self-intersections, situations in which the Cartesian formulation breaks down.
+de modo que \( x'(t) = 1 \) e \( y'(t) = f'(t) \). Substituindo essas expressões na fórmula \((2)\), obtém-se imediatamente a fórmula \((1)\). A representação paramétrica é, portanto, estritamente mais geral, e permanece aplicável quando a curva possui tangentes verticais ou autointerseções, situações em que a formulação cartesiana deixa de funcionar.
 
-## Example 2
+## Exemplo 2
 
-We compute the circumference of a circle of radius \( r \) centred at the origin, using the parametric representation:
+Calculamos o comprimento da circunferência de um círculo de raio \( r \) centrado na origem, usando a representação paramétrica:
 
 \[\begin{cases} x(t) = r\cos t \\\\[6pt] y(t) = r\sin t \end{cases} \quad t \in [0, 2\pi] \]
 
-The derivatives of the parametric functions are given by:
+As derivadas das funções paramétricas são dadas por:
 
 \[x'(t) = -r\sin t\] \[y'(t) = r\cos t\]
 
-Substituting into the parametric arc length formula and using the fundamental trigonometric identity \( \sin^2 t + \cos^2 t = 1 \), the integrand simplifies considerably:
+Substituindo na fórmula do comprimento de arco na forma paramétrica e usando a identidade trigonométrica fundamental \( \sin^2 t + \cos^2 t = 1 \), o integrando simplifica-se consideravelmente:
 
 \[\sqrt{[x'(t)]^2 + [y'(t)]^2} = \sqrt{r^2\sin^2 t + r^2\cos^2 t} = r \]
 
-The integral therefore reduces to the computation of a constant function over the interval \([0, 2\pi]\), and the result is obtained immediately:
+A integral reduz-se, portanto, ao cálculo de uma função constante no intervalo \([0, 2\pi]\), e o resultado é obtido imediatamente:
 
 \[L = \int_0^{2\pi} r\, dt = 2\pi r \]
 
-> The parametric formula reproduces the expression for the circumference of a circle, and this agreement is a useful coherence check for the construction we have built.
+> A fórmula paramétrica reproduz a expressão do comprimento da circunferência de um círculo, e essa concordância é uma verificação de coerência útil para a construção que elaboramos.
 
-## Example 3
+## Exemplo 3
 
-Consider the cycloid generated by a point on the rim of a circle of radius \( r \) rolling without slipping along a straight line. The standard parametrisation of one full arch of the cycloid is given by:
+Considere a cicloide gerada por um ponto na borda de um círculo de raio \( r \) que rola sem deslizar ao longo de uma reta. A parametrização padrão de um arco completo da cicloide é dada por:
 
 \[\begin{cases} x(t) = r(t - \sin t) \\\\[6pt] y(t) = r(1 - \cos t) \end{cases} \quad t \in [0, 2\pi] \]
 
-The derivatives of the parametric components are:
+As derivadas das componentes paramétricas são:
 
 \[x'(t) = r(1 - \cos t)\] \[y'(t) = r\sin t\]
 
-Adding the squares of these two components and using the identities \( 1 - \cos t = 2\sin^2(t/2) \) and \( \sin t = 2\sin(t/2)\cos(t/2) \), the integrand can be reduced to a much simpler expression. A direct computation gives:
+Somando os quadrados dessas duas componentes e usando as identidades \( 1 - \cos t = 2\sin^2(t/2) \) e \( \sin t = 2\sin(t/2)\cos(t/2) \), o integrando pode ser reduzido a uma expressão muito mais simples. Um cálculo direto fornece:
 
 \[\begin{align} [x'(t)]^2 + [y'(t)]^2 &= r^2(1 - \cos t)^2 + r^2\sin^2 t \\\\[6pt] &= 2r^2(1 - \cos t) \end{align} \]
 
-Applying the half-angle identity once more, the expression becomes \( 4r^2\sin^2(t/2) \), and the square root yields \( 2r\,|\sin(t/2)| \). Since \( t/2 \in [0, \pi] \) over the interval of integration, the sine is non-negative and the absolute value can be removed. The arc length integral therefore reduces to:
+Aplicando mais uma vez a identidade do arco metade, a expressão torna-se \( 4r^2\sin^2(t/2) \), e a raiz quadrada fornece \( 2r\,|\sin(t/2)| \). Como \( t/2 \in [0, \pi] \) ao longo do intervalo de integração, o seno é não negativo e o valor absoluto pode ser removido. A integral do comprimento de arco reduz-se, então, a:
 
 \[L = \int_0^{2\pi} 2r\sin(t/2)\, dt \]
 
-The antiderivative of \( \sin(t/2) \) is \( -2\cos(t/2) \), and evaluating at the limits gives:
+A primitiva de \( \sin(t/2) \) é \( -2\cos(t/2) \), e calculando nos limites obtém-se:
 
 \[\begin{align} L &= 2r\bigl[-2\cos(t/2)\bigr]_0^{2\pi} \\\\[6pt] &= 2r\bigl(-2\cos\pi + 2\cos 0\bigr) \\\\[6pt] &= 2r(2 + 2) \\\\[6pt] &= 8r \end{align} \]
 
-The length of a full arch of the cycloid is therefore equal to eight times the radius of the rolling circle. The result was established by Christopher Wren in 1658 and deserves attention for two reasons: the length is an integer multiple of the radius, and a transcendental curve produces here a perfectly algebraic value.
+O comprimento de um arco completo da cicloide é, portanto, igual a oito vezes o raio do círculo que rola. O resultado foi estabelecido por Christopher Wren em 1658 e merece atenção por dois motivos: o comprimento é um múltiplo inteiro do raio, e uma curva transcendente produz aqui um valor perfeitamente algébrico.
 
-## Conditions and limitations
+## Condições e limitações
 
-The formulas obtained above rest on the assumption that the relevant derivatives exist and are continuous throughout the interval of integration. If this regularity fails at isolated points, the integral can often be interpreted as an [improper integral](<../improper-integrals/>), and the arc length still turns out to be finite. There exist, on the other hand, continuous curves whose length is infinite; the classical examples come from fractal geometry, the Koch snowflake being the most familiar. For curves of this kind the elementary formulas lose their meaning, and one falls back on the general theory of rectifiable curves, where the length is defined directly as the supremum of the lengths of all inscribed polygonal lines.
+As fórmulas obtidas acima baseiam-se na hipótese de que as derivadas relevantes existem e são contínuas em todo o intervalo de integração. Se essa regularidade falha em pontos isolados, a integral pode frequentemente ser interpretada como uma [integral imprópria](<../improper-integrals/>), e o comprimento de arco ainda se revela finito. Existem, por outro lado, curvas contínuas cujo comprimento é infinito; os exemplos clássicos vêm da geometria fractal, sendo o floco de neve de Koch o mais familiar. Para curvas desse tipo, as fórmulas elementares perdem seu significado, e recorre-se à teoria geral das curvas retificáveis, na qual o comprimento é definido diretamente como o supremo dos comprimentos de todas as linhas poligonais inscritas.
 
-> A curve is said to be rectifiable when this supremum is finite. Continuously differentiable curves on a closed bounded interval are rectifiable, and for them the supremum reduces to the value computed by the integral formulas. The class of rectifiable curves is strictly larger than that of curves of class \( C^1 \), and provides the proper setting for the most general formulation of the notion of length.
+> Diz-se que uma curva é retificável quando esse supremo é finito. Curvas continuamente diferenciáveis em um intervalo fechado e limitado são retificáveis, e para elas o supremo reduz-se ao valor calculado pelas fórmulas integrais. A classe das curvas retificáveis é estritamente maior que a das curvas de classe \( C^1 \) e fornece o ambiente adequado para a formulação mais geral da noção de comprimento.
 
-  * definition 4.  A curve is said to be rectifiable when the supremum of the lengths of all inscribed polygonal lines is finite. Continuously differentiable curves on a closed bounded interval are rectifiable, and for them the supremum equals the value computed by the integral arc length formulas.
+  * definição 4.  Diz-se que uma curva é retificável quando o supremo dos comprimentos de todas as linhas poligonais inscritas é finito. Curvas continuamente diferenciáveis em um intervalo fechado e limitado são retificáveis, e para elas o supremo é igual ao valor calculado pelas fórmulas integrais de comprimento de arco.
 
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Advanced
+Avançado
 
 4
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Continuous Functions](https://algebrica.org/continuous-functions/), [Derivatives](https://algebrica.org/derivatives/), [Functions](https://algebrica.org/functions/), [Riemann Integrability Criteria](https://algebrica.org/riemann-integrability-criteria/), are required as prerequisites for this entry.
+Os seguintes conceitos, [Funções Contínuas](https://algebrica.org/continuous-functions/), [Derivadas](https://algebrica.org/derivatives/), [Funções](https://algebrica.org/functions/), [Critérios de Integrabilidade de Riemann](https://algebrica.org/riemann-integrability-criteria/), são exigidos como pré-requisitos para este verbete.

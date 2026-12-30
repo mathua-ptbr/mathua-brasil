@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lagrangian description and particle paths",
-    "section": "Lagrangian description and particle paths",
+    "label": "Descrição lagrangiana e trajetórias de partículas",
+    "section": "Descrição lagrangiana e trajetórias de partículas",
     "subgoals": [
-      "Write the Lagrangian position and velocity of a labelled particle",
-      "Integrate a linear velocity law to obtain a particle path",
-      "Distinguish the Lagrangian label X from the spatial coordinate x"
+      "Escrever a posição e a velocidade lagrangianas de uma partícula rotulada",
+      "Integrar uma lei de velocidade linear para obter a trajetória de uma partícula",
+      "Distinguir o rótulo lagrangiano X da coordenada espacial x"
     ]
   },
   {
-    "label": "Eulerian field and local acceleration",
-    "section": "Eulerian field and local acceleration",
+    "label": "Campo euleriano e aceleração local",
+    "section": "Campo euleriano e aceleração local",
     "subgoals": [
-      "Evaluate an Eulerian velocity field at a specified spatial point",
-      "Identify whether a field is steady or unsteady from its explicit time dependence",
-      "Explain why fixed-location measurements sample different particles over time"
+      "Calcular o valor de um campo de velocidade euleriano em um ponto espacial especificado",
+      "Identificar se um campo é estacionário ou não estacionário a partir de sua dependência temporal explícita",
+      "Explicar por que medições em local fixo amostram partículas diferentes ao longo do tempo"
     ]
   },
   {
-    "label": "Lagrangian-to-Eulerian map and inverse",
-    "section": "Lagrangian-to-Eulerian map and inverse",
+    "label": "Transformação lagrangiana-euleriana e inversa",
+    "section": "Aplicação lagrangiana-para-euleriana e inversa",
     "subgoals": [
-      "Invert a Lagrangian map to recover the Eulerian velocity",
-      "Check the Jacobian condition for an invertible material map",
-      "Compare particle velocity from labels with velocity at fixed space"
+      "Inverter uma transformação lagrangiana para recuperar a velocidade euleriana",
+      "Verificar a condição do jacobiano para uma transformação material invertível",
+      "Comparar a velocidade da partícula a partir dos rótulos com a velocidade em um ponto fixo do espaço"
     ]
   }
 ]

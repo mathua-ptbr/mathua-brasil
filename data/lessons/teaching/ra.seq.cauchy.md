@@ -1,15 +1,15 @@
-# Cauchy Sequences
+# Sequências de Cauchy
 
-**Cauchy sequence:** a sequence whose terms eventually get and stay arbitrarily close to one another, so that any two terms beyond some position are within any prescribed positive distance.
+**Sequência de Cauchy:** uma sequência cujos termos, a partir de certo ponto, tornam-se e permanecem arbitrariamente próximos uns dos outros, de modo que quaisquer dois termos além de certa posição estejam a uma distância menor que qualquer valor positivo prescrito.
 
-## The definition
+## A definição
 
-A sequence is Cauchy when for every positive epsilon there is a position N such that any two terms from N onward are within epsilon of each other. The definition compares the terms directly and never names a limit, which is what makes it useful when the limit is unknown. Every convergent sequence is Cauchy, because two terms both close to the limit are close to each other by the triangle inequality. The interest is in the converse, which needs completeness.
+Uma sequência é de Cauchy quando, para todo épsilon positivo, existe uma posição N tal que quaisquer dois termos a partir de N estejam a uma distância menor que épsilon entre si. A definição compara os termos diretamente e nunca nomeia um limite, o que a torna útil quando o limite é desconhecido. Toda sequência convergente é de Cauchy, porque dois termos ambos próximos do limite estão próximos entre si pela desigualdade triangular. O interesse está na recíproca, que exige a completude.
 
-## Cauchy and convergent
+## Cauchy e convergente
 
-In the real numbers a sequence converges exactly when it is Cauchy, a property called completeness of the reals. In a general ordered field the two can differ. Every Cauchy sequence is bounded, since beyond the threshold all terms lie in a fixed interval and only finitely many come before. A Cauchy sequence with a convergent subsequence converges, to the subsequence limit, because the Cauchy property pulls the whole tail to that limit.
+Nos números reais, uma sequência converge exatamente quando é de Cauchy, propriedade chamada de completude dos reais. Em um corpo ordenado geral, as duas noções podem diferir. Toda sequência de Cauchy é limitada, pois além do limiar todos os termos ficam em um intervalo fixo e apenas finitos deles vêm antes. Uma sequência de Cauchy com uma subsequência convergente converge, para o limite da subsequência, porque a propriedade de Cauchy puxa toda a cauda para esse limite.
 
-## Worked: the rationals are incomplete
+## Resolvido: os racionais são incompletos
 
-Take the rational numbers obtained by truncating the decimal expansion of the square root of two after more and more digits. Any two of these truncations are eventually within any prescribed epsilon of each other, so the sequence is Cauchy in the rationals. If it converged to a rational limit, that limit would have to square to two, and no rational does. So the sequence is Cauchy but has no limit among the rationals, which is exactly the failure of completeness that the reals repair.
+Tome os números racionais obtidos truncando a expansão decimal da raiz quadrada de dois após cada vez mais dígitos. Quaisquer dois desses truncamentos ficam, a partir de certo ponto, a uma distância menor que qualquer épsilon prescrito entre si, de modo que a sequência é de Cauchy nos racionais. Se ela convergisse para um limite racional, esse limite teria que ter quadrado igual a dois, e nenhum racional tem. Logo, a sequência é de Cauchy mas não tem limite entre os racionais, o que é exatamente a falha de completude que os reais corrigem.

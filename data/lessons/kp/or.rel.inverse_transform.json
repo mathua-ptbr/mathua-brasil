@@ -1,29 +1,29 @@
 [
   {
-    "label": "Inverse-transform and rejection sampling definitions",
-    "section": "Definition and notation",
+    "label": "Definições de transformação inversa e amostragem por rejeição",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define uniform variate, inverse CDF transform and exponential inverse formula",
-      "Write discrete uniform ceil(nU) and general discrete inverse CDF rule",
-      "Define acceptance-rejection envelope condition and expected proposals r/p"
+      "Definir variável uniforme, transformação inversa da FDA e fórmula inversa da exponencial",
+      "Escrever a uniforme discreta ceil(nU) e a regra geral da inversa da FDA para o caso discreto",
+      "Definir a condição de envoltória da aceitação-rejeição e o número esperado de propostas r/p"
     ]
   },
   {
-    "label": "Probability integral transform and rejection proof",
-    "section": "Assumptions and derivation",
+    "label": "Transformação integral de probabilidade e prova da rejeição",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove X=F^{-1}(U) has distribution F via probability integral transform",
-      "Derive exponential inverse transform from its CDF and uniform symmetry",
-      "Prove acceptance-rejection target density via acceptance integral and efficiency 1/M"
+      "Provar que X=F^{-1}(U) tem distribuição F por meio da transformação integral de probabilidade",
+      "Deduzir a transformação inversa da exponencial a partir de sua FDA e da simetria da uniforme",
+      "Provar a densidade alvo da aceitação-rejeição por meio da integral de aceitação e da eficiência 1/M"
     ]
   },
   {
-    "label": "Sampling numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos de amostragem",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute an exponential inverse-transform sample from U and rate lambda",
-      "Map a uniform U to a discrete uniform integer using ceiling",
-      "Calculate expected proposals for r acceptances at probability p"
+      "Calcular uma amostra pela transformação inversa da exponencial a partir de U e da taxa lambda",
+      "Mapear uma uniforme U para um inteiro uniforme discreto usando o teto",
+      "Calcular o número esperado de propostas para r aceitações com probabilidade p"
     ]
   }
 ]

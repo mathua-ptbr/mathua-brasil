@@ -1,17 +1,17 @@
-# Perfect Matchings
+# Emparelhamentos Perfeitos
 
-**Perfect matching:** A matching that covers every vertex exactly once. It pairs all the vertices into disjoint edges, so the graph must have an even number of vertices. A graph with a perfect matching has one when the vertices can be paired along existing edges.
+**Emparelhamento perfeito:** Um emparelhamento que cobre cada vértice exatamente uma vez. Ele pareia todos os vértices em arestas disjuntas, de modo que o grafo deve ter um número par de vértices. Um grafo com um emparelhamento perfeito o possui quando os vértices podem ser pareados ao longo das arestas existentes.
 
-## Covering every vertex
+## Cobrindo cada vértice
 
-Perfect matchings are the strongest form of pairing. Every regular bipartite graph has one, every complete graph with an even number of vertices has one, and every cycle with an even number of vertices has one. An odd path or an odd cycle cannot, because one vertex would remain uncovered.
+Os emparelhamentos perfeitos são a forma mais forte de pareamento. Todo grafo bipartido regular possui um, todo grafo completo com um número par de vértices possui um, e todo ciclo com um número par de vértices possui um. Um caminho ímpar ou um ciclo ímpar não pode, porque um vértice permaneceria descoberto.
 
-## Worked: even versus odd
+## Resolvido: par versus ímpar
 
-1. $P_4$ has the perfect matching consisting of edges 1-2 and 3-4.
-2. $P_5$ has an odd number of vertices, so no perfect matching exists; its maximum matching leaves one vertex out.
-3. $C_6$ has the alternate-edge perfect matching.
+1. $P_4$ tem o emparelhamento perfeito formado pelas arestas 1-2 e 3-4.
+2. $P_5$ tem um número ímpar de vértices, então não existe emparelhamento perfeito; seu emparelhamento máximo deixa um vértice de fora.
+3. $C_6$ tem o emparelhamento perfeito de arestas alternadas.
 
-## Hall and regular bipartite graphs
+## Hall e grafos bipartidos regulares
 
-Hall's marriage theorem characterizes perfect matchings in bipartite graphs: every set of vertices on one side must have at least as many neighbours on the other. Regular bipartite graphs satisfy Hall's condition, so they have perfect matchings. Tutte's theorem removes the bipartite restriction and characterizes perfect matchings in all graphs.
+O teorema do casamento de Hall caracteriza os emparelhamentos perfeitos em grafos bipartidos: todo conjunto de vértices de um lado deve ter pelo menos tantos vizinhos no outro. Os grafos bipartidos regulares satisfazem a condição de Hall, portanto possuem emparelhamentos perfeitos. O teorema de Tutte remove a restrição bipartida e caracteriza os emparelhamentos perfeitos em todos os grafos.

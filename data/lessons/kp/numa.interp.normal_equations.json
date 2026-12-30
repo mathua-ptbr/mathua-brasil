@@ -1,29 +1,29 @@
 [
   {
-    "label": "Setting the derivatives to zero",
-    "section": "Setting the derivatives to zero",
+    "label": "Igualando as derivadas a zero",
+    "section": "Igualando as derivadas a zero",
     "subgoals": [
-      "Differentiate the sum of squares",
-      "Set each partial derivative to zero",
-      "Collect the linear system"
+      "Derivar a soma dos quadrados",
+      "Igualar cada derivada parcial a zero",
+      "Reunir o sistema linear"
     ]
   },
   {
-    "label": "Worked: the intercept",
-    "section": "Worked: the intercept",
+    "label": "Resolvido: o coeficiente linear",
+    "section": "Resolvido: o coeficiente linear",
     "subgoals": [
-      "Compute the means of x and y",
-      "Multiply the slope by the mean of x",
-      "Subtract from the mean of y"
+      "Calcular as médias de x e y",
+      "Multiplicar o coeficiente angular pela média de x",
+      "Subtrair da média de y"
     ]
   },
   {
-    "label": "The conditioning warning",
-    "section": "The conditioning warning",
+    "label": "O alerta de condicionamento",
+    "section": "O alerta sobre o condicionamento",
     "subgoals": [
-      "Compare the condition numbers",
-      "See the squaring",
-      "Choose a more stable route to the same fit"
+      "Comparar os números de condição",
+      "Observar o quadrado",
+      "Escolher um caminho mais estável para o mesmo ajuste"
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Extrema on a closed region
+# Extremos em uma região fechada
 
-## Interior and boundary
+## Interior e fronteira
 
-A maximum on a closed region can happen in two places: at an interior critical point, or somewhere on the boundary. Both have to be checked, and the boundary is where the work usually is.
+Um máximo em uma região fechada pode ocorrer em dois lugares: em um ponto crítico interior ou em algum ponto da fronteira. Ambos precisam ser verificados, e a fronteira é onde normalmente está o trabalho.
 
-For a function that decreases away from the origin over a disc, the interior point at the centre wins and the boundary can be dismissed by the shape of the function rather than computed.
+Para uma função que decresce à medida que se afasta da origem sobre um disco, o ponto interior no centro vence e a fronteira pode ser descartada pela forma da função, em vez de ser calculada.
 
-## The closed-region theorem
+## O teorema da região fechada
 
-A continuous function on a closed and bounded region always attains a maximum and a minimum. That is the extreme value theorem, and it is what guarantees the search will succeed: for an open region the same function might approach a maximum without reaching it.
+Uma função contínua em uma região fechada e limitada sempre atinge um máximo e um mínimo. Esse é o teorema de Weierstrass, e é o que garante que a busca terá sucesso: para uma região aberta, a mesma função poderia se aproximar de um máximo sem atingi-lo.
 
-The theorem says a maximum exists, not where it is, so it is a licence to look rather than a method.
+O teorema afirma que um máximo existe, não onde ele está, de modo que é uma licença para procurar, e não um método.
 
-## Checking both
+## Verificando ambos
 
-The method is to find the interior critical points, then restrict the function to the boundary and find its extrema there, and finally compare the values. On a circular boundary the restriction usually becomes a one-variable problem.
+O método consiste em encontrar os pontos críticos interiores, depois restringir a função à fronteira e encontrar seus extremos ali, e por fim comparar os valores. Em uma fronteira circular, a restrição geralmente se torna um problema de uma variável.
 
-For a bowl whose only critical point is at the centre and whose values fall as the variables grow, the boundary step can be skipped, but the reason should be stated rather than assumed.
+Para uma tigela cujo único ponto crítico está no centro e cujos valores diminuem à medida que as variáveis crescem, a etapa da fronteira pode ser omitida, mas a razão deve ser declarada, e não presumida.

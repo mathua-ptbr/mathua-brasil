@@ -1,21 +1,21 @@
-# Spectral clustering
+# Agrupamento espectral
 
-## The Fiedler vector
+## O vetor de Fiedler
 
-Spectral clustering uses the eigenvectors of a graph Laplacian. The Fiedler vector is the eigenvector for the second-smallest eigenvalue. Its entries give a one-dimensional embedding of the vertices.
+O agrupamento espectral usa os autovetores de um laplaciano de grafo. O vetor de Fiedler é o autovetor associado ao segundo menor autovalor. Suas entradas fornecem uma imersão unidimensional dos vértices.
 
-The sign of each entry suggests a cluster. Entries with the same sign tend to belong together. The magnitude measures how strongly a vertex belongs to its side.
+O sinal de cada entrada sugere um agrupamento. Entradas com o mesmo sinal tendem a pertencer juntas. O módulo mede quão fortemente um vértice pertence ao seu lado.
 
-## Signs and clusters
+## Sinais e agrupamentos
 
-A simple spectral clustering assigns negative entries to one cluster and positive entries to the other. The number of sign changes across the graph indicates how mixed the partition is.
+Um agrupamento espectral simples atribui entradas negativas a um agrupamento e entradas positivas ao outro. O número de mudanças de sinal ao longo do grafo indica quão misturada é a partição.
 
-The sign rule is a heuristic. For more than two clusters, several eigenvectors are used and the signs are combined.
+A regra de sinal é uma heurística. Para mais de dois agrupamentos, vários autovetores são usados e os sinais são combinados.
 
-## Normalized cuts
+## Cortes normalizados
 
-The normalized cut compares the edges crossing a partition with the total edge volume of each side. A small normalized cut indicates a good separation.
+O corte normalizado compara as arestas que atravessam uma partição com o volume total de arestas de cada lado. Um corte normalizado pequeno indica uma boa separação.
 
-The Fiedler vector approximates the minimum normalized cut. The approximation is why spectral clustering is fast but not always exact.
+O vetor de Fiedler aproxima o corte normalizado mínimo. Essa aproximação é o motivo pelo qual o agrupamento espectral é rápido, mas nem sempre exato.
 
-A final check is to restate the answer in the units and context of the original question. If the result is plausible and the units match, the calculation is ready.
+Uma verificação final é reescrever a resposta nas unidades e no contexto da pergunta original. Se o resultado for plausível e as unidades coincidirem, o cálculo está pronto.

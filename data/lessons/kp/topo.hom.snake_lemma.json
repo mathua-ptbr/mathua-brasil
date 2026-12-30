@@ -1,29 +1,29 @@
 [
   {
-    "label": "The connecting map",
-    "section": "The connecting map",
+    "label": "A aplicação de conexão",
+    "section": "A aplicação de conexão",
     "subgoals": [
-      "Count the connecting maps",
-      "Identify source and target",
-      "Check a diagram of three columns"
+      "Contar as aplicações de conexão",
+      "Identificar a fonte e o alvo",
+      "Verificar um diagrama de três colunas"
     ]
   },
   {
-    "label": "The exact sequence",
-    "section": "The exact sequence",
+    "label": "A sequência exata",
+    "section": "A sequência exata",
     "subgoals": [
-      "Count the terms",
-      "Count the maps",
-      "Locate the kernels"
+      "Contar os termos",
+      "Contar as aplicações",
+      "Localizar os núcleos"
     ]
   },
   {
-    "label": "The alternating count",
-    "section": "The alternating count",
+    "label": "A contagem alternada",
+    "section": "A contagem alternada",
     "subgoals": [
-      "Alternate the six ranks",
-      "Check the zero sum",
-      "Relate to Euler characteristics"
+      "Alternar os seis postos",
+      "Verificar a soma nula",
+      "Relacionar com as características de Euler"
     ]
   }
 ]

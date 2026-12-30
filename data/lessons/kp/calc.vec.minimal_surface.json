@@ -1,29 +1,29 @@
 [
   {
-    "label": "Area functional",
-    "section": "Area functional",
+    "label": "Funcional de área",
+    "section": "O funcional de área",
     "subgoals": [
-      "Write the governing relation for minimal surfaces",
-      "Substitute the given values in the area functional step",
-      "Simplify and state the area functional result"
+      "Escrever a relação que rege as superfícies mínimas",
+      "Substituir os valores dados na etapa do funcional de área",
+      "Simplificar e enunciar o resultado do funcional de área"
     ]
   },
   {
-    "label": "The minimal-surface equation",
-    "section": "The minimal-surface equation",
+    "label": "A equação da superfície mínima",
+    "section": "A equação das superfícies mínimas",
     "subgoals": [
-      "Write the governing relation for minimal surfaces",
-      "Substitute the given values in the the minimal-surface equation step",
-      "Simplify and state the the minimal-surface equation result"
+      "Escrever a relação que rege as superfícies mínimas",
+      "Substituir os valores dados na etapa da equação da superfície mínima",
+      "Simplificar e enunciar o resultado da equação da superfície mínima"
     ]
   },
   {
-    "label": "The catenoid check",
-    "section": "The catenoid check",
+    "label": "A verificação do catenoide",
+    "section": "A verificação do catenoide",
     "subgoals": [
-      "Write the governing relation for minimal surfaces",
-      "Substitute the given values in the the catenoid check step",
-      "Simplify and state the the catenoid check result"
+      "Escrever a relação que rege as superfícies mínimas",
+      "Substituir os valores dados na etapa da verificação do catenoide",
+      "Simplificar e enunciar o resultado da verificação do catenoide"
     ]
   }
 ]

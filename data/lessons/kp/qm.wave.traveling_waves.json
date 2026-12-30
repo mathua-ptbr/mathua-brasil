@@ -1,29 +1,29 @@
 [
   {
-    "label": "Harmonic wave parameters and phase speed",
-    "section": "Harmonic wave parameters and phase speed",
+    "label": "Parâmetros de onda harmônica e velocidade de fase",
+    "section": "Parâmetros da onda harmônica e velocidade de fase",
     "subgoals": [
-      "Extract amplitude, wavenumber, angular frequency and propagation direction from y(x,t) = A cos(kx - wt + phi)",
-      "Compute phase speed, frequency and wavelength from v = w/k = f*lambda",
-      "Determine phase difference between two points separated in space or time"
+      "Extrair amplitude, número de onda, frequência angular e direção de propagação de y(x,t) = A cos(kx - wt + phi)",
+      "Calcular velocidade de fase, frequência e comprimento de onda a partir de v = w/k = f*lambda",
+      "Determinar a diferença de fase entre dois pontos separados no espaço ou no tempo"
     ]
   },
   {
-    "label": "Wave speed from medium stiffness and inertia",
-    "section": "Wave speed from medium stiffness and inertia",
+    "label": "Velocidade da onda a partir da rigidez e da inércia do meio",
+    "section": "Velocidade da onda a partir da rigidez e da inércia do meio",
     "subgoals": [
-      "Calculate string wave speed from tension T and linear mass density mu via v = sqrt(T/mu)",
-      "Determine how tension or density changes scale the wave speed and wavelength",
-      "Check dimensional consistency of wave speed expressions across elastic media"
+      "Calcular a velocidade da onda em uma corda a partir da tração T e da densidade linear de massa mu por meio de v = sqrt(T/mu)",
+      "Determinar como variações na tração ou na densidade escalam a velocidade da onda e o comprimento de onda",
+      "Verificar a consistência dimensional das expressões da velocidade da onda em meios elásticos"
     ]
   },
   {
-    "label": "Energy transport and wave power",
-    "section": "Energy transport and wave power",
+    "label": "Transporte de energia e potência da onda",
+    "section": "Transporte de energia e potência da onda",
     "subgoals": [
-      "Compute time-averaged wave power P = (1/2) mu v w^2 A^2 on a taut string",
-      "Evaluate peak transverse velocity w*A and transverse acceleration w^2*A of a string element",
-      "Predict power scaling when amplitude, frequency or wave speed changes"
+      "Calcular a potência média no tempo da onda P = (1/2) mu v w^2 A^2 em uma corda tensionada",
+      "Calcular a velocidade transversal máxima w*A e a aceleração transversal w^2*A de um elemento da corda",
+      "Prever como a potência escala quando a amplitude, a frequência ou a velocidade da onda mudam"
     ]
   }
 ]

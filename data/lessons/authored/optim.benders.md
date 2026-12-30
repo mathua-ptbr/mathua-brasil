@@ -1,21 +1,21 @@
-# Benders decomposition
+# Decomposição de Benders
 
-Benders decomposition keeps the hard integer variables in a master and the continuous ones in a subproblem. Each subproblem solve adds a cut to the master.
+A decomposição de Benders mantém as variáveis inteiras difíceis em um problema mestre e as contínuas em um subproblema. Cada resolução do subproblema adiciona um corte ao mestre.
 
-## Complicating variables
+## Variáveis complicadoras
 
-Fixing the complicating variables leaves a subproblem that is easy to solve. Its optimal value is a function of the fixed variables.
+Fixar as variáveis complicadoras deixa um subproblema fácil de resolver. Seu valor ótimo é uma função das variáveis fixadas.
 
-## The cut
+## O corte
 
-A subproblem dual supplies a supporting hyperplane of that value function. The master adds the hyperplane as one linear cut.
+O dual do subproblema fornece um hiperplano de suporte dessa função valor. O mestre adiciona o hiperplano como um corte linear.
 
-## The master sequence
+## A sequência do mestre
 
-The master minimises the cut model, then the subproblem evaluates the chosen point and adds another cut. The process ends when the model value meets the subproblem value.
+O mestre minimiza o modelo de cortes, então o subproblema avalia o ponto escolhido e adiciona outro corte. O processo termina quando o valor do modelo encontra o valor do subproblema.
 
-To check your understanding, fix the master variables, evaluate the dual multipliers and compare the master value with the subproblem value.
+Para verificar seu entendimento, fixe as variáveis do mestre, calcule os multiplicadores duais e compare o valor do mestre com o valor do subproblema.
 
-The cuts are valid for every feasible master point. Feasibility cuts keep the master away from points where the subproblem has no solution.
+Os cortes são válidos para todo ponto viável do mestre. Os cortes de viabilidade mantêm o mestre longe de pontos em que o subproblema não tem solução.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

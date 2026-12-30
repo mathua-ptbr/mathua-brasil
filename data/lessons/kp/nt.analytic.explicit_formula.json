@@ -1,29 +1,29 @@
 [
   {
-    "label": "The main term",
-    "section": "The main term",
+    "label": "O termo principal",
+    "section": "O termo principal",
     "subgoals": [
-      "Identify the identity term",
-      "Compare with the correction",
-      "Evaluate at a power of ten"
+      "Identificar o termo identidade",
+      "Comparar com a correção",
+      "Calcular em uma potência de dez"
     ]
   },
   {
-    "label": "The zero sum",
-    "section": "The zero sum",
+    "label": "A soma dos zeros",
+    "section": "A soma sobre os zeros",
     "subgoals": [
-      "Pair conjugate zeros",
-      "Write one contribution",
-      "Count paired terms"
+      "Emparelhar zeros conjugados",
+      "Escrever uma contribuição",
+      "Contar os termos emparelhados"
     ]
   },
   {
-    "label": "The constant term",
-    "section": "The constant term",
+    "label": "O termo constante",
+    "section": "O termo constante",
     "subgoals": [
-      "Name the constant",
-      "Extract two pi",
-      "Place it in the formula"
+      "Nomear a constante",
+      "Extrair dois pi",
+      "Colocá-la na fórmula"
     ]
   }
 ]

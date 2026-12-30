@@ -1,45 +1,45 @@
-# Implication graphs and linear-time 2-SAT
+# Grafos de implicação e 2-SAT em tempo linear
 
-Encoding 2-CNF clauses as directed implications solves satisfiability in linear time by checking whether any variable shares an SCC with its negation. This lesson develops Implication graphs and linear-time 2-SAT by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Codificar cláusulas 2-CNF como implicações direcionadas resolve a satisfatibilidade em tempo linear, verificando se alguma variável compartilha uma SCC com sua negação. Esta aula desenvolve Grafos de implicação e 2-SAT em tempo linear fixando as definições, com foco nas equações que regem o tema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Implication graphs and linear-time 2-SAT: definitions and notation
+## Grafos de implicação e 2-SAT em tempo linear: definições e notação
 
-Encoding 2-CNF clauses as directed implications solves satisfiability in linear time by checking whether any variable shares an SCC with its negation. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Codificar cláusulas 2-CNF como implicações direcionadas resolve a satisfatibilidade em tempo linear, verificando se alguma variável compartilha uma SCC com sua negação. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada contra uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Implication graphs and linear-time 2-SAT: core result
+## Grafos de implicação e 2-SAT em tempo linear: resultado central
 
-The central claim for Implication graphs and linear-time 2-SAT is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Encoding 2-CNF clauses as directed implications solves satisfiability in linear time by checking whether any variable shares an SCC with its negation. The derivation below records the structural reason this works.
+A afirmação central para Grafos de implicação e 2-SAT em tempo linear é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Codificar cláusulas 2-CNF como implicações direcionadas resolve a satisfatibilidade em tempo linear, verificando se alguma variável compartilha uma SCC com sua negação. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Implication graphs and linear-time 2-SAT: worked patterns
+## Grafos de implicação e 2-SAT em tempo linear: padrões resolvidos
 
-Practice for Implication graphs and linear-time 2-SAT varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Grafos de implicação e 2-SAT em tempo linear varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Implication graphs and linear-time 2-SAT: Encoding 2-CNF clauses as directed implications solves satisfiability in linear time by checking whether any variable shares an SCC with its negation.
+Grafos de implicação e 2-SAT em tempo linear: Codificar cláusulas 2-CNF como implicações direcionadas resolve a satisfatibilidade em tempo linear, verificando se alguma variável compartilha uma SCC com sua negação.
 
-## Theorem
+## Teorema
 
-Under the definitions of Implication graphs and linear-time 2-SAT, every finite instance satisfies the characterization summarized here: Encoding 2-CNF clauses as directed implications solves satisfiability in linear time by checking whether any variable shares an SCC with its negation.
+Sob as definições de Grafos de implicação e 2-SAT em tempo linear, toda instância finita satisfaz a caracterização aqui resumida: Codificar cláusulas 2-CNF como implicações direcionadas resolve a satisfatibilidade em tempo linear, verificando se alguma variável compartilha uma SCC com sua negação.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, variáveis e relações descritos acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, de modo que nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite index band for Implication graphs and linear-time 2-SAT runs from minus 13 through 13. How many indices does it contain?
+Uma faixa finita de índices para Grafos de implicação e 2-SAT em tempo linear vai de menos 13 até 13. Quantos índices ela contém?
 
-The answer is **27**. There are 13 negative indices, one zero index and 13 positive indices, giving 2 times 13 plus 1 = 27 indices.
+A resposta é **27**. Há 13 índices negativos, um índice zero e 13 índices positivos, o que dá 2 vezes 13 mais 1 = 27 índices.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Implication graphs and linear-time 2-SAT drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Grafos de implicação e 2-SAT em tempo linear abandona uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Implication graphs and linear-time 2-SAT is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Grafos de implicação e 2-SAT em tempo linear é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Tarjan and Kosaraju strongly connected components and Boolean satisfiability.
+Esta aula se apoia em componentes fortemente conexos de Tarjan e Kosaraju e em satisfatibilidade booleana.

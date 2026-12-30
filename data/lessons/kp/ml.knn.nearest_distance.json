@@ -1,29 +1,29 @@
 [
   {
-    "label": "Measuring to the neighbours",
-    "section": "Measuring to the neighbours",
+    "label": "Medindo até os vizinhos",
+    "section": "Medindo até os vizinhos",
     "subgoals": [
-      "Describe the method",
-      "Use Euclidean distance",
-      "Decide the label from neighbours"
+      "Descrever o método",
+      "Usar a distância euclidiana",
+      "Decidir o rótulo a partir dos vizinhos"
     ]
   },
   {
-    "label": "Squared distances",
-    "section": "Squared distances",
+    "label": "Distâncias ao quadrado",
+    "section": "Distâncias ao quadrado",
     "subgoals": [
-      "Compare squared distances",
-      "Say why the square root is skipped",
-      "Compute one"
+      "Comparar distâncias ao quadrado",
+      "Explicar por que a raiz quadrada é omitida",
+      "Calcular uma"
     ]
   },
   {
-    "label": "Choosing k",
-    "section": "Choosing k",
+    "label": "Escolhendo k",
+    "section": "Escolhendo k",
     "subgoals": [
-      "Explain why k > 1 is smoother",
-      "Choose k by validation",
-      "Note the cost at prediction time"
+      "Explicar por que k > 1 é mais suave",
+      "Escolher k por validação",
+      "Observar o custo no momento da predição"
     ]
   }
 ]

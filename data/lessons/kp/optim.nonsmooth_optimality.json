@@ -1,29 +1,29 @@
 [
   {
-    "label": "The condition",
-    "section": "The condition",
+    "label": "A condição",
+    "section": "A condição",
     "subgoals": [
-      "Check zero membership",
-      "Reduce to the smooth case",
-      "Interpret the result"
+      "Verificar a pertinência do zero",
+      "Reduzir ao caso suave",
+      "Interpretar o resultado"
     ]
   },
   {
-    "label": "Kinks",
-    "section": "Kinks",
+    "label": "Pontos angulosos",
+    "section": "Quinas",
     "subgoals": [
-      "Compute a subdifferential",
-      "Test a kink",
-      "Find an optimum"
+      "Calcular um subdiferencial",
+      "Testar um ponto anguloso",
+      "Encontrar um ótimo"
     ]
   },
   {
-    "label": "Constrained form",
-    "section": "Constrained form",
+    "label": "Forma com restrições",
+    "section": "Forma com restrições",
     "subgoals": [
-      "Form a normal cone",
-      "Add subgradients",
-      "Test membership"
+      "Formar um cone normal",
+      "Somar subgradientes",
+      "Testar a pertinência"
     ]
   }
 ]

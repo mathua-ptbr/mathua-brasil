@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assumptions, open contexts and discharge",
-    "section": "Assumptions, open contexts and discharge",
+    "label": "Hipóteses, contextos abertos e descarga",
+    "section": "Hipóteses, contextos abertos e descarga",
     "subgoals": [
-      "Identify open assumption leaves in a natural deduction tree and decide which rule discharges each leaf",
-      "Apply implication introduction and elimination while tracking the exact multiset of open assumptions",
-      "State the eigenvariable conditions for universal introduction and existential elimination"
+      "Identificar folhas de hipóteses abertas em uma árvore de dedução natural e decidir qual regra descarrega cada folha",
+      "Aplicar a introdução e a eliminação da implicação acompanhando o multiconjunto exato de hipóteses abertas",
+      "Enunciar as condições de eigenvariável para a introdução do universal e a eliminação do existencial"
     ]
   },
   {
-    "label": "Normalization and the subformula property",
-    "section": "Normalization and the subformula property",
+    "label": "Normalização e a propriedade da subfórmula",
+    "section": "Normalização e a propriedade da subfórmula",
     "subgoals": [
-      "Spot maximal formulas where an introduction is immediately followed by the matching elimination",
-      "Execute the beta reduction that substitutes a derivation for a discharged assumption",
-      "Prove termination by a lexicographic cut-rank and maximal-formula measure and infer the subformula property"
+      "Localizar fórmulas maximais em que uma introdução é imediatamente seguida pela eliminação correspondente",
+      "Executar a beta-redução que substitui uma derivação por uma hipótese descarregada",
+      "Provar a terminação por meio de uma medida lexicográfica de posto de corte e de fórmula maximal e inferir a propriedade da subfórmula"
     ]
   },
   {
-    "label": "Worked example and quantifier rules",
-    "section": "Worked example and quantifier rules",
+    "label": "Exemplo resolvido e regras de quantificadores",
+    "section": "Exemplo resolvido e regras dos quantificadores",
     "subgoals": [
-      "Construct a closed derivation of a boolean tautology by discharging assumptions in reverse order",
-      "Check a quantified derivation for capture and eigenvariable violations",
-      "Count leaves and internal nodes of a full binary proof tree from the tree identity"
+      "Construir uma derivação fechada de uma tautologia booleana descarregando hipóteses em ordem inversa",
+      "Verificar uma derivação quantificada quanto a violações de captura e de eigenvariável",
+      "Contar folhas e nós internos de uma árvore de prova binária completa a partir da identidade da árvore"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Differential error formula",
-    "section": "Error propagation with differentials",
+    "label": "Fórmula diferencial do erro",
+    "section": "Propagação de erros com diferenciais",
     "subgoals": [
-      "State Dy approx f'(x) Dx",
-      "Read f'(x) as amplification",
-      "Check x^2 at 3 +- 0.1 gives 0.6"
+      "Enunciar Δy ≈ f'(x) Δx",
+      "Interpretar f'(x) como amplificação",
+      "Verificar que x^2 em 3 ± 0,1 dá 0,6"
     ]
   },
   {
-    "label": "Root-function errors",
-    "section": "Error propagation with differentials",
+    "label": "Erros em funções com raiz",
+    "section": "Propagação de erros com diferenciais",
     "subgoals": [
-      "Differentiate sqrt(x)",
-      "Evaluate at x = 100 +- 1",
-      "Check the propagated error is 0.05"
+      "Derivar sqrt(x)",
+      "Calcular o valor em x = 100 ± 1",
+      "Verificar que o erro propagado é 0,05"
     ]
   },
   {
-    "label": "Reciprocal errors",
-    "section": "Error propagation with differentials",
+    "label": "Erros em funções recíprocas",
+    "section": "Propagação de erros com diferenciais",
     "subgoals": [
-      "Differentiate 1/x",
-      "Evaluate at x = 2 +- 0.1",
-      "Report magnitude 0.025"
+      "Derivar 1/x",
+      "Calcular o valor em x = 2 ± 0,1",
+      "Indicar a magnitude 0,025"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Absolute and Conditional Convergence
+# Convergência absoluta e condicional
 
-**Absolute convergence:** a series converges absolutely when the series of the absolute values of its terms converges; it converges conditionally when it converges but not absolutely.
+**Convergência absoluta:** uma série converge absolutamente quando a série dos valores absolutos de seus termos converge; ela converge condicionalmente quando converge, mas não absolutamente.
 
-## Absolute convergence
+## Convergência absoluta
 
-A series converges absolutely when the series formed from the absolute values of its terms converges. Absolute convergence implies ordinary convergence, and the proof uses the Cauchy criterion: the absolute values control the size of any block of terms, so the partial sums form a Cauchy sequence and hence converge. The comparison test and the ratio and root tests all establish absolute convergence, since they bound the absolute values. When a test gives absolute convergence there is nothing conditional about it.
+Uma série converge absolutamente quando a série formada pelos valores absolutos de seus termos converge. A convergência absoluta implica a convergência comum, e a demonstração usa o critério de Cauchy: os valores absolutos controlam o tamanho de qualquer bloco de termos, de modo que as somas parciais formam uma sequência de Cauchy e, portanto, convergem. O teste da comparação e os testes da razão e da raiz todos estabelecem a convergência absoluta, pois limitam os valores absolutos. Quando um teste fornece convergência absoluta, não há nada de condicional nisso.
 
-## Conditional convergence
+## Convergência condicional
 
-When the absolute values diverge but the signed series itself converges, the convergence is conditional. The alternating harmonic series is the standard example: the absolute values form the harmonic series, which diverges, yet the alternating signs make the partial sums converge. The alternating series test explains why. If the terms alternate in sign, decrease in size and tend to zero, their partial sums form two decreasing and increasing sequences that trap the sum between consecutive partial sums.
+Quando os valores absolutos divergem, mas a série com sinais converge, a convergência é condicional. A série harmônica alternada é o exemplo padrão: os valores absolutos formam a série harmônica, que diverge, mas os sinais alternados fazem as somas parciais convergirem. O teste das séries alternadas explica por quê. Se os termos alternam de sinal, decrescem em módulo e tendem a zero, suas somas parciais formam duas sequências, uma decrescente e outra crescente, que prendem a soma entre somas parciais consecutivas.
 
-## Reading the tests correctly
+## Lendo os testes corretamente
 
-The order of the definitions matters. A convergence test that proves absolute convergence has settled the series completely. A test such as the alternating series test proves convergence but says nothing about the absolute values, so it establishes at most conditional convergence and the absolute question must be answered separately. For example, the alternating reciprocal squares converge absolutely, while the alternating harmonic series converge only conditionally, and the two look alike until the absolute values are examined.
+A ordem das definições importa. Um teste de convergência que prova a convergência absoluta resolveu a série completamente. Um teste como o das séries alternadas prova a convergência, mas nada diz sobre os valores absolutos, de modo que estabelece no máximo a convergência condicional, e a questão da convergência absoluta deve ser respondida separadamente. Por exemplo, a série dos inversos dos quadrados com sinais alternados converge absolutamente, enquanto a série harmônica alternada converge apenas condicionalmente, e as duas se parecem até que os valores absolutos sejam examinados.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Lifting a slice",
-    "section": "Lifting a slice",
+    "label": "Elevando uma fatia",
+    "section": "Elevando uma fatia",
     "subgoals": [
-      "Compute the weight of a slice",
-      "Multiply by the lift distance",
-      "Check the result in joules"
+      "Calcular o peso de uma fatia",
+      "Multiplicar pela distância de elevação",
+      "Verificar o resultado em joules"
     ]
   },
   {
-    "label": "The work integral",
-    "section": "The work integral",
+    "label": "A integral do trabalho",
+    "section": "A integral do trabalho",
     "subgoals": [
-      "Write the work integral",
-      "Integrate over the water depth",
-      "Check units and sign"
+      "Escrever a integral do trabalho",
+      "Integrar ao longo da profundidade da água",
+      "Verificar unidades e sinal"
     ]
   },
   {
-    "label": "A cylindrical tank",
-    "section": "A cylindrical tank",
+    "label": "Um tanque cilíndrico",
+    "section": "Um tanque cilíndrico",
     "subgoals": [
-      "Set up a cylindrical tank",
-      "Integrate the lift over the height",
-      "Compare a half-full tank with a full one"
+      "Montar um tanque cilíndrico",
+      "Integrar a elevação ao longo da altura",
+      "Comparar um tanque pela metade com um cheio"
     ]
   }
 ]

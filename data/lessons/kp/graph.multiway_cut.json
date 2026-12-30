@@ -1,29 +1,29 @@
 [
   {
-    "label": "The problem",
-    "section": "The problem",
+    "label": "O problema",
+    "section": "O problema",
     "subgoals": [
-      "Name the terminals",
-      "Forbid terminal connections",
-      "Reduce the two-terminal case"
+      "Nomear os terminais",
+      "Proibir conexões entre terminais",
+      "Reduzir o caso de dois terminais"
     ]
   },
   {
-    "label": "The isolating cut bound",
-    "section": "The isolating cut bound",
+    "label": "A cota do corte isolante",
+    "section": "A cota do corte isolante",
     "subgoals": [
-      "Cut around each terminal",
-      "Discard the largest cut",
-      "Apply the factor"
+      "Cortar ao redor de cada terminal",
+      "Descartar o maior corte",
+      "Aplicar o fator"
     ]
   },
   {
-    "label": "The star case",
-    "section": "The star case",
+    "label": "O caso da estrela",
+    "section": "O caso da estrela",
     "subgoals": [
-      "Count the spokes",
-      "Delete all but one",
-      "Compare with the optimum"
+      "Contar os raios",
+      "Excluir todos menos um",
+      "Comparar com o ótimo"
     ]
   }
 ]

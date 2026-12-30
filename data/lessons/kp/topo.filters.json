@@ -1,29 +1,29 @@
 [
   {
-    "label": "Principal filters",
-    "section": "Principal filters",
+    "label": "Filtros principais",
+    "section": "Filtros principais",
     "subgoals": [
-      "State the relation behind filters and ultrafilters",
-      "Identify the data in principal filters",
-      "Carry out the principal filters step"
+      "Enunciar a relação por trás de filtros e ultrafiltros",
+      "Identificar os dados em filtros principais",
+      "Executar a etapa dos filtros principais"
     ]
   },
   {
-    "label": "Ultrafilters",
-    "section": "Ultrafilters",
+    "label": "Ultrafiltros",
+    "section": "Ultrafiltros",
     "subgoals": [
-      "State the relation behind filters and ultrafilters",
-      "Identify the data in ultrafilters",
-      "Carry out the ultrafilters step"
+      "Enunciar a relação por trás de filtros e ultrafiltros",
+      "Identificar os dados em ultrafiltros",
+      "Executar a etapa dos ultrafiltros"
     ]
   },
   {
-    "label": "Convergence",
-    "section": "Convergence",
+    "label": "Convergência",
+    "section": "Convergência",
     "subgoals": [
-      "State the relation behind filters and ultrafilters",
-      "Identify the data in convergence",
-      "Carry out the convergence step"
+      "Enunciar a relação por trás de filtros e ultrafiltros",
+      "Identificar os dados em convergência",
+      "Executar a etapa da convergência"
     ]
   }
 ]

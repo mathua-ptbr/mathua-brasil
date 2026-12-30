@@ -1,35 +1,35 @@
-# De Rham Cohomology
+# Cohomologia de de Rham
 
-De Rham cohomology detects holes with calculus: integrate differential forms
-over cycles and ask which integrals are forced by topology rather than by the
-choice of form. On a smooth manifold \(M\), a \(k\)-form \(\omega\) assigns to
-each point an alternating \(k\)-linear map on tangent vectors; the exterior
-derivative \(d: \Omega^k \to \Omega^{k+1}\) extends gradient, curl, and
-divergence to all degrees with the golden rule \(d^2 = 0\).
+A cohomologia de de Rham detecta buracos com cálculo: integre formas diferenciais
+sobre ciclos e pergunte quais integrais são forçadas pela topologia e não pela
+escolha da forma. Em uma variedade diferenciável \(M\), uma \(k\)-forma \(\omega\) associa a
+cada ponto uma aplicação \(k\)-linear alternada sobre vetores tangentes; a derivada
+exterior \(d: \Omega^k \to \Omega^{k+1}\) estende gradiente, rotacional e
+divergente a todos os graus com a regra de ouro \(d^2 = 0\).
 
-## Closed Forms and Exact Forms
+## Formas Fechadas e Formas Exatas
 
-A form is **closed** if \(d\omega = 0\) and **exact** if \(\omega = d\eta\) for
-some \(\eta\). Every exact form is closed (\(d^2 = 0\)), but the converse fails
-exactly where the manifold has holes. The **Poincaré lemma** says the converse
-holds locally: on any contractible open set (a ball, all of
-\(\mathbb{R}^n\)), every closed form is exact.
+Uma forma é **fechada** se \(d\omega = 0\) e **exata** se \(\omega = d\eta\) para
+algum \(\eta\). Toda forma exata é fechada (\(d^2 = 0\)), mas a recíproca falha
+exatamente onde a variedade tem buracos. O **lema de Poincaré** diz que a recíproca
+vale localmente: em qualquer aberto contrátil (uma bola, todo o
+\(\mathbb{R}^n\)), toda forma fechada é exata.
 
-## A Hole You Can Integrate
+## Um Buraco que Você Pode Integrar
 
-The angular form \(d\theta = (-y\,dx + x\,dy)/(x^2+y^2)\) on
-\(\mathbb{R}^2 \setminus \{0\}\) is closed but not exact: its integral over the
-unit circle is \(2\pi\), while the integral of any exact form over a closed
-loop is 0 by Stokes' theorem. The puncture is what makes the difference.
+A forma angular \(d\theta = (-y\,dx + x\,dy)/(x^2+y^2)\) em
+\(\mathbb{R}^2 \setminus \{0\}\) é fechada mas não exata: sua integral sobre a
+circunferência unitária é \(2\pi\), enquanto a integral de qualquer forma exata sobre um
+laço fechado é 0 pelo teorema de Stokes. A punctura é o que faz a diferença.
 
-## Cohomology Groups
+## Grupos de Cohomologia
 
-The **\(k\)-th de Rham group** is
-\(H^k_{dR}(M) = \{\text{closed } k\text{-forms}\} / \{\text{exact } k\text{-forms}\}\),
-closed forms modulo the trivial ones.
-\(H^0_{dR}(M) \cong \mathbb{R}^c\) where \(c\) is the number of connected
-components (closed 0-forms are locally constant functions). For the circle,
-\([d\theta]\) generates \(H^1_{dR}(S^1) \cong \mathbb{R}\): one independent
-hole, measured by winding-number integrals. De Rham's theorem identifies these
-groups with singular cohomology over \(\mathbb{R}\), so calculus sees the same
-holes as combinatorics.
+O **\(k\)-ésimo grupo de de Rham** é
+\(H^k_{dR}(M) = \{\text{$k$-formas fechadas}\} / \{\text{$k$-formas exatas}\}\),
+formas fechadas módulo as triviais.
+\(H^0_{dR}(M) \cong \mathbb{R}^c\) onde \(c\) é o número de componentes
+conexas (as 0-formas fechadas são funções localmente constantes). Para a circunferência,
+\([d\theta]\) gera \(H^1_{dR}(S^1) \cong \mathbb{R}\): um buraco independente,
+medido por integrais de número de enrolamento. O teorema de de Rham identifica esses
+grupos com a cohomologia singular sobre \(\mathbb{R}\), de modo que o cálculo enxerga os mesmos
+buracos que a combinatória.

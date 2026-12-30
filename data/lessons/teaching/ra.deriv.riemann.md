@@ -1,15 +1,15 @@
-# The Riemann Integral
+# A Integral de Riemann
 
-**Riemann integral:** the limit of sums of the form value times subinterval length as the partition is refined, defined when the upper and lower sums meet at a single number.
+**Integral de Riemann:** o limite de somas da forma valor vezes comprimento do subintervalo à medida que a partição é refinada, definida quando as somas superior e inferior coincidem em um único número.
 
-## Partitions and sums
+## Partições e somas
 
-A partition cuts an interval into finitely many subintervals. On each subinterval a sample point is chosen and the function value there is multiplied by the length of the subinterval; the sum of those products is a Riemann sum. The integral is the limit of these sums as the partition is refined and the longest subinterval shrinks to zero, provided the same limit is reached no matter how the sample points are chosen. The condition is about the whole family of sums, not a single sequence of them.
+Uma partição divide um intervalo em finitamente muitos subintervalos. Em cada subintervalo escolhe-se um ponto amostral e multiplica-se o valor da função nesse ponto pelo comprimento do subintervalo; a soma desses produtos é uma soma de Riemann. A integral é o limite dessas somas à medida que a partição é refinada e o subintervalo mais longo tende a zero, desde que se chegue ao mesmo limite independentemente de como os pontos amostrais são escolhidos. A condição diz respeito a toda a família de somas, não a uma única sequência delas.
 
-## Upper and lower sums
+## Somas superior e inferior
 
-The upper sum uses the supremum of the function on each subinterval and the lower sum uses its infimum, so the lower sum never exceeds the upper sum for the same partition. Refining a partition raises the lower sums and lowers the upper sums, so both sequences become tighter. The function is Riemann integrable exactly when the upper and lower sums can be brought arbitrarily close, which happens exactly when the set of discontinuities has measure zero. Continuous functions and monotone functions both pass this test.
+A soma superior usa o supremo da função em cada subintervalo e a soma inferior usa o ínfimo, de modo que a soma inferior nunca excede a soma superior para a mesma partição. Refinar uma partição eleva as somas inferiores e abaixa as somas superiores, de modo que ambas as sequências se tornam mais justas. A função é integrável à Riemann exatamente quando as somas superior e inferior podem ser aproximadas arbitrariamente, o que acontece exatamente quando o conjunto de descontinuidades tem medida nula. Funções contínuas e funções monótonas passam ambas nesse teste.
 
-## Worked: a right-endpoint sum
+## Resolvido: uma soma com extremos direitos
 
-For the function that reports its input, the right-endpoint sum over equal subintervals sums the sample values times the common length. The arithmetic collapses to the square of the interval length times the triangular sum of the first n integers divided by n, which reduces to the interval length squared times n plus one over two n. As n grows this tends to half the square of the interval length, which is the integral, and the error is exactly the interval length squared over two n.
+Para a função que reporta sua entrada, a soma com extremos direitos sobre subintervalos iguais soma os valores amostrais vezes o comprimento comum. A aritmética se reduz ao quadrado do comprimento do intervalo vezes a soma triangular dos primeiros n inteiros dividida por n, o que se reduz ao comprimento do intervalo ao quadrado vezes n mais um sobre dois n. À medida que n cresce, isso tende à metade do quadrado do comprimento do intervalo, que é a integral, e o erro é exatamente o comprimento do intervalo ao quadrado sobre dois n.

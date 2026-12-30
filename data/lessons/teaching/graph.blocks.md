@@ -1,19 +1,19 @@
-# Blocks and Biconnected Components
+# Blocos e Componentes Biconexos
 
-## Cut Vertices and Blocks
+## Vértices de Corte e Blocos
 
-A cut vertex is a vertex whose removal disconnects the graph. Blocks are the maximal connected subgraphs that contain no cut vertex of the subgraph itself. Every edge belongs to exactly one block, and blocks meet only at cut vertices.
+Um vértice de corte é um vértice cuja remoção desconecta o grafo. Blocos são os subgrafos conexos maximais que não contêm nenhum vértice de corte do próprio subgrafo. Toda aresta pertence a exatamente um bloco, e os blocos se encontram apenas nos vértices de corte.
 
-The block structure turns a graph into a tree of pieces, which is useful because many problems can be solved inside each block and then combined. Bridges are blocks with two vertices, while a cycle is a single block with no cut vertex.
+A estrutura de blocos transforma um grafo em uma árvore de peças, o que é útil porque muitos problemas podem ser resolvidos dentro de cada bloco e depois combinados. Pontes são blocos com dois vértices, enquanto um ciclo é um único bloco sem vértice de corte.
 
-## Block Structure of a Tree
+## Estrutura de Blocos de uma Árvore
 
-Every edge of a tree is a bridge, so each edge is its own block. A tree on n vertices therefore has exactly n-1 blocks. Removing any internal vertex disconnects the tree, so every internal vertex is a cut vertex.
+Toda aresta de uma árvore é uma ponte, então cada aresta é seu próprio bloco. Uma árvore com n vértices, portanto, tem exatamente n-1 blocos. Remover qualquer vértice interno desconecta a árvore, então todo vértice interno é um vértice de corte.
 
-A path on n vertices has n-2 cut vertices, because the two endpoints are the only vertices whose removal leaves a connected path. This gives a clean way to test the definitions on a familiar family.
+Um caminho com n vértices tem n-2 vértices de corte, porque os dois extremos são os únicos vértices cuja remoção deixa um caminho conexo. Isso fornece uma maneira clara de testar as definições em uma família familiar.
 
-## Biconnected Components
+## Componentes Biconexos
 
-A graph is biconnected when it remains connected after any single vertex is removed. A cycle is the simplest biconnected graph, and a complete graph is biconnected for three or more vertices. A single edge is not biconnected in the strict sense but is still a block.
+Um grafo é biconexo quando permanece conexo após a remoção de qualquer vértice único. Um ciclo é o grafo biconexo mais simples, e um grafo completo é biconexo para três ou mais vértices. Uma única aresta não é biconexa no sentido estrito, mas ainda é um bloco.
 
-Finding blocks is a standard depth-first search task: low-link values identify the edges that cannot be bypassed. The resulting decomposition supports network reliability questions and separates independent cycles from connecting bridges.
+Encontrar blocos é uma tarefa padrão de busca em profundidade: os valores de low-link identificam as arestas que não podem ser contornadas. A decomposição resultante dá suporte a questões de confiabilidade de redes e separa ciclos independentes de pontes de conexão.

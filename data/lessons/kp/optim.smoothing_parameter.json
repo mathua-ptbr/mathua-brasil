@@ -1,29 +1,29 @@
 [
   {
-    "label": "Error bound",
-    "section": "The accuracy trade",
+    "label": "Cota de erro",
+    "section": "O compromisso com a precisão",
     "subgoals": [
-      "Multiply the parameter by the Lipschitz constant",
-      "Divide by the step size",
-      "Report the bound"
+      "Multiplicar o parâmetro pela constante de Lipschitz",
+      "Dividir pelo tamanho do passo",
+      "Reportar a cota"
     ]
   },
   {
-    "label": "Iteration count",
-    "section": "Choosing one value",
+    "label": "Contagem de iterações",
+    "section": "Escolher um valor único",
     "subgoals": [
-      "Estimate the conditioning",
-      "Invert the parameter",
-      "Report the expected count"
+      "Estimar o condicionamento",
+      "Inverter o parâmetro",
+      "Reportar a contagem esperada"
     ]
   },
   {
-    "label": "Parameter update",
-    "section": "The schedule",
+    "label": "Atualização do parâmetro",
+    "section": "O cronograma",
     "subgoals": [
-      "Halve the parameter",
-      "Check the stopping rule",
-      "Report the new value"
+      "Reduzir o parâmetro pela metade",
+      "Verificar o critério de parada",
+      "Reportar o novo valor"
     ]
   }
 ]

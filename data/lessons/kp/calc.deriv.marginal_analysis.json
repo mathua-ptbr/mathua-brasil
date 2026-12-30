@@ -1,29 +1,29 @@
 [
   {
-    "label": "Marginals as derivatives",
-    "section": "Marginals as derivatives",
+    "label": "Marginais como derivadas",
+    "section": "Marginais como derivadas",
     "subgoals": [
-      "Differentiate the total cost and total revenue",
-      "Read the marginals as per-unit rates",
-      "Maximise profit where the marginals agree"
+      "Derivar o custo total e a receita total",
+      "Interpretar as marginais como taxas por unidade",
+      "Maximizar o lucro onde as marginais se igualam"
     ]
   },
   {
-    "label": "Reading the cost curve",
-    "section": "Reading the cost curve",
+    "label": "Lendo a curva de custo",
+    "section": "Lendo a curva de custo",
     "subgoals": [
-      "Differentiate once and evaluate",
-      "Separate average from marginal",
-      "Minimise average where the two meet"
+      "Derivar uma vez e calcular o valor",
+      "Separar o custo médio do custo marginal",
+      "Minimizar o custo médio onde os dois se encontram"
     ]
   },
   {
-    "label": "Elasticity and decisions",
-    "section": "Elasticity and decisions",
+    "label": "Elasticidade e decisões",
+    "section": "Elasticidade e decisões",
     "subgoals": [
-      "Build elasticity from a derivative",
-      "Decide by comparing marginals",
-      "Check the endpoints as well"
+      "Construir a elasticidade a partir de uma derivada",
+      "Decidir comparando as marginais",
+      "Verificar também os extremos"
     ]
   }
 ]

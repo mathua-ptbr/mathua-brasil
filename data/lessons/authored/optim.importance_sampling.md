@@ -1,19 +1,19 @@
-# Importance sampling
+# Amostragem por importância
 
-Not every sample carries the same information. Importance sampling draws samples from a chosen distribution and reweights them so the estimator stays unbiased.
+Nem toda amostra carrega a mesma informação. A amostragem por importância extrai amostras de uma distribuição escolhida e as repondera para que o estimador permaneça não viesado.
 
-## The weighted estimator
+## O estimador ponderado
 
-If a sample is drawn with probability q instead of the uniform p, its contribution is weighted by p over q. The weighted average is unbiased for the original expectation and can have much lower variance.
+Se uma amostra é extraída com probabilidade q em vez da uniforme p, sua contribuição é ponderada por p sobre q. A média ponderada é não viesada para a esperança original e pode ter variância muito menor.
 
-## Choosing the distribution
+## Escolha da distribuição
 
-A good proposal puts more mass where the integrand is large. The ideal proposal is proportional to the absolute integrand, which is rarely available, so practical schemes use norms or gradient magnitudes as proxies.
+Uma boa proposta concentra mais massa onde o integrando é grande. A proposta ideal é proporcional ao integrando em valor absoluto, o que raramente está disponível, então esquemas práticos usam normas ou magnitudes do gradiente como proxies.
 
-## The variance trade
+## O trade-off da variância
 
-Mismatched weights inflate variance and can make a single sample dominate. Effective sample size measures the damage, and clipping or mixing with the uniform distribution keeps the estimator stable.
+Pesos desajustados inflam a variância e podem fazer uma única amostra dominar. O tamanho efetivo da amostra mede o dano, e o truncamento ou a mistura com a distribuição uniforme mantém o estimador estável.
 
-To check your understanding, weight by p over q, put mass on large terms and watch effective size.
+Para verificar seu entendimento, pondere por p sobre q, coloque massa nos termos grandes e observe o tamanho efetivo.
 
-Importance sampling is the general form of the reweighting idea. Variance reduction methods for gradients are importance sampling over the sample index with an implicit proposal.
+A amostragem por importância é a forma geral da ideia de reponderação. Os métodos de redução de variância para gradientes são amostragem por importância sobre o índice da amostra com uma proposta implícita.

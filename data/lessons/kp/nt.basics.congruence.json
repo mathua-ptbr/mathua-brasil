@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Divide a by n for quotient q and remainder r",
-      "Pin 0 <= r < n, e.g. 17 mod 5 = 2",
-      "Write a = b mod n iff n divides a - b"
+      "Divida a por n para obter quociente q e resto r",
+      "Fixe 0 <= r < n, por exemplo 17 mod 5 = 2",
+      "Escreva a = b mod n se, e somente se, n divide a - b"
     ]
   },
   {
-    "label": "Modulo of a negative integer",
-    "section": "Modulo of a negative integer",
+    "label": "Módulo de um número inteiro negativo",
+    "section": "Módulo de um número inteiro negativo",
     "subgoals": [
-      "Solve -7 = q*5 + r with 0 <= r < 5",
-      "Take q = -2 giving r = 3, not -2",
-      "Contrast math remainder with sign-of-dividend %"
+      "Resolva -7 = q*5 + r com 0 <= r < 5",
+      "Tome q = -2, obtendo r = 3, e não -2",
+      "Compare o resto matemático com o % que segue o sinal do dividendo"
     ]
   },
   {
-    "label": "Congruence modulo n",
-    "section": "Congruence modulo n",
+    "label": "Congruência módulo n",
+    "section": "Congruência módulo n",
     "subgoals": [
-      "Test 17 = 2 mod 5 via difference 15",
-      "Check reflexive, symmetric, transitive closure",
-      "Reduce large powers mod n before multiplying"
+      "Teste 17 = 2 mod 5 pela diferença 15",
+      "Verifique as propriedades reflexiva, simétrica e transitiva",
+      "Reduza potências grandes módulo n antes de multiplicar"
     ]
   }
 ]

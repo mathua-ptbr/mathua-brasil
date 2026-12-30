@@ -1,17 +1,17 @@
-# Dini's theorem
+# Teorema de Dini
 
-Dini's theorem upgrades pointwise convergence to uniform convergence under a monotonicity hypothesis. It is the standard route from a pointwise limit to a uniform one on a compact interval.
+O teorema de Dini eleva a convergência pontual à convergência uniforme sob uma hipótese de monotonicidade. É o caminho padrão de um limite pontual para um limite uniforme em um intervalo compacto.
 
-## Monotone convergence of functions
+## Convergência monótona de funções
 
-Let \(f_n\) be continuous on a compact set and increase pointwise to a continuous \(f\). Then \(f_n \to f\) uniformly. On \([0, 1/2]\) the functions \(t^n\) increase to 0, and the supremum of \(t^n\) is \((1/2)^n\), which tends to 0.
+Seja \(f_n\) contínua em um conjunto compacto e crescente pontualmente para uma \(f\) contínua. Então \(f_n \to f\) uniformemente. Em \([0, 1/2]\) as funções \(t^n\) crescem para 0, e o supremo de \(t^n\) é \((1/2)^n\), que tende a 0.
 
-## Compactness
+## Compacidade
 
-The proof covers the compact set by finitely many intervals on which \(f - f_n\) is already small at one point. Compactness turns the pointwise control into a finite cover. At each stage the increase of \(f_n\) carries the smallness from that point to a whole neighbourhood.
+A demonstração cobre o conjunto compacto por finitos intervalos nos quais \(f - f_n\) já é pequeno em um ponto. A compacidade transforma o controle pontual em uma cobertura finita. Em cada etapa, o crescimento de \(f_n\) transporta a pequenez daquele ponto para toda uma vizinhança.
 
-## Why monotonicity is needed
+## Por que a monotonicidade é necessária
 
-Without monotonicity the conclusion fails. The functions \(g_n(t) = \max(0, 1 - |nt - 1|)\) are continuous. Each rises to height 1 near \(t = 1/n\) and tends to 0 at every point of \([0,1]\). The convergence is not uniform, because the supremum stays at 1. The limit here is continuous, so compactness alone does not help.
+Sem monotonicidade a conclusão falha. As funções \(g_n(t) = \max(0, 1 - |nt - 1|)\) são contínuas. Cada uma sobe até a altura 1 perto de \(t = 1/n\) e tende a 0 em todo ponto de \([0,1]\). A convergência não é uniforme, porque o supremo permanece em 1. O limite aqui é contínuo, então a compacidade sozinha não ajuda.
 
-Dini's theorem trades a monotone hypothesis for a uniform conclusion, and the moving bump shows the trade is necessary.
+O teorema de Dini troca uma hipótese de monotonicidade por uma conclusão uniforme, e a "onda móvel" mostra que essa troca é necessária.

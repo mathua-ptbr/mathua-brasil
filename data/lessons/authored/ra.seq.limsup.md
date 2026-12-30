@@ -1,17 +1,17 @@
-# The limit superior of a sequence
+# O limite superior de uma sequência
 
-The limit superior is the largest value that a subsequence can approach. It exists for every real sequence in the extended real line.
+O limite superior é o maior valor que uma subsequência pode se aproximar. Ele existe para toda sequência real na reta real estendida.
 
-## Subsequential limits
+## Limites de subsequências
 
-A subsequential limit is the limit of some convergent subsequence. The limit superior is the supremum of all such limits. It is not the same as the limit of the whole sequence, because the whole sequence may fail to converge. Equivalently, it is the limit of the tail suprema: \(\limsup a_n = \inf_{n\ge1}\sup_{k\ge n} a_k\). Each tail supremum can only decrease as \(n\) grows, and its limit is the largest value the sequence approaches infinitely often.
+Um limite de subsequência é o limite de alguma subsequência convergente. O limite superior é o supremo de todos esses limites. Ele não é o mesmo que o limite da sequência inteira, porque a sequência inteira pode não convergir. De forma equivalente, é o limite dos supremos das caudas: \(\limsup a_n = \inf_{n\ge1}\sup_{k\ge n} a_k\). Cada supremo de cauda só pode diminuir à medida que \(n\) cresce, e seu limite é o maior valor que a sequência se aproxima infinitas vezes.
 
-## The largest cluster point
+## O maior ponto de acumulação
 
-For a sequence with two constant subsequences, the limit superior is the larger of the two constants. For a sequence that converges, every subsequence has the same limit, so the limit superior equals the ordinary limit. A shift adds the same constant to every subsequential limit.
+Para uma sequência com duas subsequências constantes, o limite superior é a maior das duas constantes. Para uma sequência que converge, toda subsequência tem o mesmo limite, então o limite superior é igual ao limite comum. Um deslocamento soma a mesma constante a todo limite de subsequência.
 
-## Convergent sequences and shifts
+## Sequências convergentes e deslocamentos
 
-If a sequence converges to L, its limit superior is L. If a bounded pattern with even limit A and odd limit B is shifted by C, the new limit superior is C plus the maximum of A and B. The shift does not change which subsequence is larger.
+Se uma sequência converge para L, seu limite superior é L. Se um padrão limitado com limite par A e limite ímpar B é deslocado por C, o novo limite superior é C mais o máximo entre A e B. O deslocamento não altera qual subsequência é maior.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

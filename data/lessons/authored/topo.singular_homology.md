@@ -1,19 +1,19 @@
-# Singular homology
+# Homologia singular
 
-Singular homology studies singular homology uses all continuous simplices rather than a fixed triangulation. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+A homologia singular estuda a homologia singular usando todos os simplices contínuos em vez de uma triangulação fixa. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Components
+## Componentes
 
-Components starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+Componentes parte dos objetos que definem o conceito. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Wedge of circles
+## Cunha de círculos
 
-Wedge of circles carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Cunha de círculos realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Euler characteristic
+## Característica de Euler
 
-Euler characteristic interprets the result and checks it against the definition. Compare with a second example and state what the answer means in singular homology.
+A característica de Euler interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e enuncie o que a resposta significa em homologia singular.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Finite-rank operators and rank inequalities",
-    "section": "Finite-rank operators and rank inequalities",
+    "label": "Operadores de posto finito e desigualdades de posto",
+    "section": "Operadores de posto finito e desigualdades de posto",
     "subgoals": [
-      "Define finite-rank and rank-one operators",
-      "Prove rank(AB) <= min(rank A, rank B)",
-      "Prove the rank bound for sums using image dimension"
+      "Definir operadores de posto finito e de posto um",
+      "Provar que posto(AB) <= min(posto A, posto B)",
+      "Provar a cota de posto para somas usando a dimensão da imagem"
     ]
   },
   {
-    "label": "Rank-one norms and traces",
-    "section": "Rank-one norms and traces",
+    "label": "Normas e traços de operadores de posto um",
+    "section": "Normas e traços de operadores de posto um",
     "subgoals": [
-      "Derive the operator norm of a rank-one operator",
-      "Compute ||u|| from a Pythagorean leg pair",
-      "Compute the trace and adjoint of a rank-one operator"
+      "Deduzir a norma de operador de um operador de posto um",
+      "Calcular ||u|| a partir de um par de catetos pitagóricos",
+      "Calcular o traço e o adjunto de um operador de posto um"
     ]
   },
   {
-    "label": "Finite-rank approximation and density questions",
-    "section": "Finite-rank approximation and density questions",
+    "label": "Aproximação por posto finito e questões de densidade",
+    "section": "Aproximação de posto finito e questões de densidade",
     "subgoals": [
-      "Show finite-rank operators approximate a Hilbert-space compact operator",
-      "Explain why the approximation property is needed on Banach spaces",
-      "Count ranks in finite-dimensional examples"
+      "Mostrar que operadores de posto finito aproximam um operador compacto em espaço de Hilbert",
+      "Explicar por que a propriedade de aproximação é necessária em espaços de Banach",
+      "Contar postos em exemplos de dimensão finita"
     ]
   }
 ]

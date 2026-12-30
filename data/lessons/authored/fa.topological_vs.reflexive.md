@@ -1,39 +1,39 @@
-# Reflexive Banach spaces
+# Espaços de Banach reflexivos
 
-A Banach space $X$ is reflexive when its canonical embedding into the bidual $X^{**}$ is onto. Reflexivity gives weak compactness of the closed unit ball, existence of weak limits for bounded sequences and a symmetric dual pairing, and it fails for $\ell^1$, $\ell^\infty$ and $c_0$.
+Um espaço de Banach $X$ é reflexivo quando sua imersão canônica no bidual $X^{**}$ é sobrejetora. A reflexividade garante a compacidade fraca da bola unitária fechada, a existência de limites fracos para sequências limitadas e um pareamento dual simétrico, e falha para $\ell^1$, $\ell^\infty$ e $c_0$.
 
-## Canonical embedding and reflexivity
+## Imersão canônica e reflexividade
 
-For a normed space $X$ define $J:X\to X^{**}$ by $J(x)(f)=f(x)$ for $x\in X$ and $f\in X^*$. For every $x\in X$ and $f\in X^*$ one has $|J(x)(f)|=|f(x)|\le\|x\|\|f\|$, so $\|Jx\|\le\|x\|$. Hahn-Banach gives $f\in X^*$ with $\|f\|=1$ and $f(x)=\|x\|$ for $x\ne0$, so $\|Jx\|=\|x\|$. Thus $J$ is a linear isometry. The space $X$ is **reflexive** when $J$ is surjective. A reflexive normed space is automatically a Banach space because it is isometric to the complete space $X^{**}$. In finite dimension $\dim X^{**}=\dim X^{**}$ and $\dim X^{**}=\dim X=n$, and the isometry is an isomorphism, so every finite-dimensional normed space is reflexive.
+Para um espaço normado $X$, defina $J:X\to X^{**}$ por $J(x)(f)=f(x)$ para $x\in X$ e $f\in X^*$. Para todo $x\in X$ e $f\in X^*$ tem-se $|J(x)(f)|=|f(x)|\le\|x\|\|f\|$, logo $\|Jx\|\le\|x\|$. O teorema de Hahn-Banach fornece $f\in X^*$ com $\|f\|=1$ e $f(x)=\|x\|$ para $x\ne0$, de modo que $\|Jx\|=\|x\|$. Assim, $J$ é uma isometria linear. O espaço $X$ é **reflexivo** quando $J$ é sobrejetora. Um espaço normado reflexivo é automaticamente um espaço de Banach, pois é isométrico ao espaço completo $X^{**}$. Em dimensão finita, $\dim X^{**}=\dim X^{**}$ e $\dim X^{**}=\dim X=n$, e a isometria é um isomorfismo, logo todo espaço normado de dimensão finita é reflexivo.
 
-## Theorem
+## Teorema
 
-A Hilbert space $H$ is reflexive: $H^*$ is identified with $H$, and taking duals twice returns $H$ under the canonical map.
+Um espaço de Hilbert $H$ é reflexivo: $H^*$ identifica-se com $H$, e tomar duais duas vezes retorna $H$ sob a aplicação canônica.
 
-## Dual norms and Riesz representation
+## Normas duais e representação de Riesz
 
-### Proof sketch
+### Esboço da demonstração
 
-The Riesz representation theorem identifies $H^*$ with $H$ via $f_y(x)=\langle x,y\rangle$ and shows $\|f_y\|=\|y\|$. Taking duals twice returns $H$ under the canonical map.
+O teorema da representação de Riesz identifica $H^*$ com $H$ por meio de $f_y(x)=\langle x,y\rangle$ e mostra que $\|f_y\|=\|y\|$. Tomar duais duas vezes retorna $H$ sob a aplicação canônica.
 
-## Worked example
+## Exemplo resolvido
 
-For $y=(-64,-120)$ written as $8(-8,-15)$ the norm is $8\sqrt{64+225}=8\cdot17=136$.
+Para $y=(-64,-120)$ escrito como $8(-8,-15)$, a norma é $8\sqrt{64+225}=8\cdot17=136$.
 
-For the space $\mathbb{R}^2$ with the $\ell^1$ norm, the dual norm of $f(x,y)=ax+by$ is the $\ell^\infty$ norm $\max(|a|,|b|)$ because the extreme points of the $\ell^1$ unit ball are $(\pm1,0)$ and $(0,\pm1)$. With $a=10$ and $b=-4$ the dual norm is 10. More generally $\ell^p$ is reflexive for $1<p<\infty$ because its dual is $\ell^q$ with $q=p/(p-1)$, whose dual is again $\ell^p$ under the canonical pairing.
+Para o espaço $\mathbb{R}^2$ com a norma $\ell^1$, a norma dual de $f(x,y)=ax+by$ é a norma $\ell^\infty$ $\max(|a|,|b|)$, pois os pontos extremos da bola unitária de $\ell^1$ são $(\pm1,0)$ e $(0,\pm1)$. Com $a=10$ e $b=-4$, a norma dual é 10. De modo mais geral, $\ell^p$ é reflexivo para $1<p<\infty$, pois seu dual é $\ell^q$ com $q=p/(p-1)$, cujo dual é novamente $\ell^p$ sob o pareamento canônico.
 
-## Reflexivity, weak compactness and finite-dimensional checks
+## Reflexividade, compacidade fraca e verificações em dimensão finita
 
-The theorem of James characterizes reflexivity by compactness: $X$ is reflexive iff its closed unit ball is weakly compact. Combined with Eberlein-Smulian this gives another equivalent condition for Banach spaces: every bounded sequence has a weakly convergent subsequence. This is why reflexive spaces are the natural setting for direct methods in the calculus of variations: a bounded minimizing sequence has a weakly convergent subsequence, and lower semicontinuity passes the limit to a minimizer. The weak topology and weak-star topology on $X^*$ coincide when $X$ is reflexive, since $X^{**}=J(X)$. These equivalences require completeness of $X$ when stated for Banach spaces; for a general normed space one must distinguish weak compactness of the ball from reflexivity in the sense of surjectivity of $J$.
+O teorema de James caracteriza a reflexividade por meio da compacidade: $X$ é reflexivo se, e somente se, sua bola unitária fechada é fracamente compacta. Combinado com Eberlein-Smulian, isso fornece outra condição equivalente para espaços de Banach: toda sequência limitada tem uma subsequência fracamente convergente. É por isso que os espaços reflexivos são o ambiente natural para os métodos diretos do cálculo variacional: uma sequência minimizante limitada tem uma subsequência fracamente convergente, e a semicontinuidade inferior passa o limite a um minimizador. A topologia fraca e a topologia fraca-estrela em $X^*$ coincidem quando $X$ é reflexivo, pois $X^{**}=J(X)$. Essas equivalências exigem a completude de $X$ quando enunciadas para espaços de Banach; para um espaço normado geral, é preciso distinguir a compacidade fraca da bola da reflexividade no sentido da sobrejetividade de $J$.
 
-## Counterexample
+## Contraexemplo
 
-The space $\ell^1$ is not reflexive. Its dual is $\ell^\infty$ and $(\ell^1)^{**}=(\ell^\infty)^*$ properly contains the canonical image of $\ell^1$, for instance a finitely additive Banach limit on $\ell^\infty$ vanishes on $c_0$ and is not given by evaluation against any element of $\ell^1$. Likewise the closed unit ball of $c_0$ is not weakly compact, even though it is norm closed and bounded.
+O espaço $\ell^1$ não é reflexivo. Seu dual é $\ell^\infty$ e $(\ell^1)^{**}=(\ell^\infty)^*$ contém propriamente a imagem canônica de $\ell^1$, por exemplo, um limite de Banach finitamente aditivo em $\ell^\infty$ que se anula em $c_0$ e não é dado por avaliação contra nenhum elemento de $\ell^1$. Do mesmo modo, a bola unitária fechada de $c_0$ não é fracamente compacta, ainda que seja fechada na norma e limitada.
 
-### Common mistake
+### Erro comum
 
-Thinking that the canonical embedding $J$ is surjective for every Banach space, or that $\|Jx\|=\|x\|$ is a consequence of reflexivity. The isometry holds in every normed space by Hahn-Banach; only surjectivity is the extra reflexivity condition.
+Pensar que a imersão canônica $J$ é sobrejetora para todo espaço de Banach, ou que $\|Jx\|=\|x\|$ é consequência da reflexividade. A isometria vale em todo espaço normado pelo teorema de Hahn-Banach; apenas a sobrejetividade é a condição extra de reflexividade.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Banach-Alaoglu and weak convergence in metric spaces. It prepares weak compactness methods, spectral theory and the duality theory of locally convex spaces.
+Esta aula baseia-se em Banach-Alaoglu e na convergência fraca em espaços métricos. Ela prepara os métodos de compacidade fraca, a teoria espectral e a teoria da dualidade dos espaços localmente convexos.

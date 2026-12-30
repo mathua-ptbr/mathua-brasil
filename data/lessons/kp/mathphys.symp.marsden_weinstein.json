@@ -1,29 +1,29 @@
 [
   {
-    "label": "Level sets, isotropy subgroups and dimension count",
-    "section": "Level sets, isotropy subgroups and dimension count",
+    "label": "Conjuntos de nível, subgrupos de isotropia e contagem de dimensão",
+    "section": "Conjuntos de nível, subgrupos de isotropia e contagem de dimensões",
     "subgoals": [
-      "Compute the Marsden-Weinstein reduced dimension dim M - dim G - dim G_nu",
-      "Determine the coadjoint isotropy dimension dim G_nu for abelian and non-abelian symmetry groups",
-      "Distinguish regular level-set reduction from singular reduction at non-regular momentum values"
+      "Calcular a dimensão reduzida de Marsden-Weinstein dim M - dim G - dim G_nu",
+      "Determinar a dimensão de isotropia coadjunta dim G_nu para grupos de simetria abelianos e não abelianos",
+      "Distinguir a redução em conjunto de nível regular da redução singular em valores de momento não regulares"
     ]
   },
   {
-    "label": "Kernel of the restricted two-form",
-    "section": "Kernel of the restricted two-form",
+    "label": "Núcleo da forma de dois restrita",
+    "section": "Núcleo da forma de área restrita",
     "subgoals": [
-      "Compute the dimension of the null distribution ker(i* omega) on a momentum level set",
-      "Verify that tangent spaces to G_nu-orbits coincide with the radical of i* omega",
-      "Confirm that the reduced symplectic form satisfies pi* omega_nu = i* omega"
+      "Calcular a dimensão da distribuição nula ker(i* omega) em um conjunto de nível de momento",
+      "Verificar que os espaços tangentes às órbitas de G_nu coincidem com o radical de i* omega",
+      "Confirmar que a forma simplética reduzida satisfaz pi* omega_nu = i* omega"
     ]
   },
   {
-    "label": "Reduced Hamiltonian dynamics",
-    "section": "Reduced Hamiltonian dynamics",
+    "label": "Dinâmica hamiltoniana reduzida",
+    "section": "Dinâmica hamiltoniana reduzida",
     "subgoals": [
-      "Construct the reduced radial effective potential after SO(3) or SO(2) reduction",
-      "Compute the reduced dimension of C^n // S^1 = CP^(n-1) and multi-particle central-force phase spaces",
-      "Identify orbifold singularities arising from non-free stabilizer actions on a regular level set"
+      "Construir o potencial efetivo radial reduzido após a redução por SO(3) ou SO(2)",
+      "Calcular a dimensão reduzida de C^n // S^1 = CP^(n-1) e de espaços de fase de força central com múltiplas partículas",
+      "Identificar singularidades de orbifold decorrentes de ações de estabilizador não livres em um conjunto de nível regular"
     ]
   }
 ]

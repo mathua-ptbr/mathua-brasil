@@ -1,29 +1,29 @@
 [
   {
-    "label": "Error dynamics and scalar observer gain",
-    "section": "Error dynamics and scalar observer gain",
+    "label": "Dinâmica do erro e ganho escalar do observador",
+    "section": "Dinâmica do erro e ganho escalar do observador",
     "subgoals": [
-      "Derive e dot = (A - L C)e by subtracting observer and plant equations",
-      "Solve l=(p-a)/c for a desired scalar error pole",
-      "Explain why too large a gain amplifies measurement noise"
+      "Deduzir e ponto = (A - L C)e subtraindo as equações do observador e da planta",
+      "Resolver l=(p-a)/c para um polo escalar desejado do erro",
+      "Explicar por que um ganho muito grande amplifica o ruído de medição"
     ]
   },
   {
-    "label": "Estimation error decay",
-    "section": "Estimation error decay",
+    "label": "Decaimento do erro de estimação",
+    "section": "Decaimento do erro de estimação",
     "subgoals": [
-      "Evaluate exponential error decay e0 exp(-lambda t)",
-      "Relate decay rate to convergence time constant",
-      "Compare observer speed with initial error magnitude"
+      "Calcular o decaimento exponencial do erro e0 exp(-lambda t)",
+      "Relacionar a taxa de decaimento à constante de tempo de convergência",
+      "Comparar a velocidade do observador com a magnitude do erro inicial"
     ]
   },
   {
-    "label": "Companion observer gain matching",
-    "section": "Companion observer gain matching",
+    "label": "Casamento do ganho do observador na forma companheira",
+    "section": "Casamento do ganho do observador companheiro",
     "subgoals": [
-      "Compute error characteristic polynomial for A - L C",
-      "Match l1 to p1+p2-a1",
-      "Solve l2 from constant term with cross term l1 a1"
+      "Calcular o polinômio característico do erro para A - L C",
+      "Igualar l1 a p1+p2-a1",
+      "Resolver l2 a partir do termo constante com o termo cruzado l1 a1"
     ]
   }
 ]

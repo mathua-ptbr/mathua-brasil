@@ -1,26 +1,26 @@
 [
   {
-    "label": "Repeated Roots",
-    "section": "Repeated Roots",
+    "label": "Raízes Repetidas",
+    "section": "Raízes repetidas",
     "subgoals": [
-      "A polynomial is separable when it has no repeated root in an algebraic closure.",
-      "Equivalently, it is coprime with its formal derivative."
+      "Um polinômio é separável quando não tem raiz repetida em um fecho algébrico.",
+      "Equivalentemente, ele é coprimo com sua derivada formal."
     ]
   },
   {
-    "label": "Characteristic Zero and Characteristic p",
-    "section": "Characteristic Zero and Characteristic p",
+    "label": "Característica Zero e Característica p",
+    "section": "Característica zero e característica p",
     "subgoals": [
-      "Over a field of characteristic zero every irreducible polynomial is separable.",
-      "In characteristic p the derivative of x to the p minus a is zero."
+      "Sobre um corpo de característica zero, todo polinômio irredutível é separável.",
+      "Em característica p, a derivada de x elevado a p menos a é zero."
     ]
   },
   {
-    "label": "Finite Fields",
-    "section": "Finite Fields",
+    "label": "Corpos Finitos",
+    "section": "Corpos finitos",
     "subgoals": [
-      "Every finite extension of a finite field is separable because the Frobenius map is bijective.",
-      "The derivative test remains the quickest computational check."
+      "Toda extensão finita de um corpo finito é separável porque a aplicação de Frobenius é bijetora.",
+      "O teste da derivada continua sendo a verificação computacional mais rápida."
     ]
   }
 ]

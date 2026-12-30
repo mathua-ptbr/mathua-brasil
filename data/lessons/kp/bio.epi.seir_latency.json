@@ -1,29 +1,29 @@
 [
   {
-    "label": "SEIR model and latent class",
-    "section": "SEIR model and latent class",
+    "label": "Modelo SEIR e classe latente",
+    "section": "Modelo SEIR e classe latente",
     "subgoals": [
-      "Write the SEIR equations and verify conservation of N",
-      "Interpret sigma and gamma as inverse mean latent and infectious times",
-      "Show that the threshold for disease growth at the disease-free state is still beta/gamma>1"
+      "Escrever as equações do SEIR e verificar a conservação de N",
+      "Interpretar sigma e gama como inversos dos tempos médios latente e infeccioso",
+      "Mostrar que o limiar para o crescimento da doença no estado livre de doença continua sendo beta/gama>1"
     ]
   },
   {
-    "label": "Serial interval and latent survival",
-    "section": "Serial interval and latent survival",
+    "label": "Intervalo serial e sobrevivência na latência",
+    "section": "Intervalo serial e sobrevivência na latência",
     "subgoals": [
-      "Compute the mean serial interval 1/sigma+1/gamma for independent exponential stages",
-      "Evaluate latent survival P(T_E>t)=exp(-sigma t)",
-      "Explain how latency stretches the time between successive generations"
+      "Calcular o intervalo serial médio 1/sigma+1/gama para estágios exponenciais independentes",
+      "Calcular a sobrevivência na latência P(T_E>t)=exp(-sigma t)",
+      "Explicar como a latência amplia o tempo entre gerações sucessivas"
     ]
   },
   {
-    "label": "Transmission rate from R0",
-    "section": "Transmission rate from R0",
+    "label": "Taxa de transmissão a partir de R0",
+    "section": "Taxa de transmissão a partir de R0",
     "subgoals": [
-      "Rearrange R0=beta/gamma to find beta from R0 and gamma",
-      "Explain why R0 is independent of sigma when exposed individuals do not transmit",
-      "Compare the SEIR early growth rate with the SIR growth rate at the same R0"
+      "Reorganizar R0=beta/gama para encontrar beta a partir de R0 e gama",
+      "Explicar por que R0 é independente de sigma quando os indivíduos expostos não transmitem",
+      "Comparar a taxa de crescimento inicial do SEIR com a taxa de crescimento do SIR no mesmo R0"
     ]
   }
 ]

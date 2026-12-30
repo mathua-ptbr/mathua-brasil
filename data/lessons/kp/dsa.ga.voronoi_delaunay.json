@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Voronoi diagrams, Delaunay triangulations and duality: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Diagramas de Voronoi, triangulações de Delaunay e dualidade: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Voronoi diagrams, Delaunay triangulations and duality",
-      "Identify the variables, constraints and hypotheses in Voronoi diagrams, Delaunay triangulations and duality",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para diagramas de Voronoi, triangulações de Delaunay e dualidade",
+      "Identificar as variáveis, restrições e hipóteses em diagramas de Voronoi, triangulações de Delaunay e dualidade",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Voronoi diagrams, Delaunay triangulations and duality: core result",
+    "label": "Resultado central",
+    "section": "Diagramas de Voronoi, triangulações de Delaunay e dualidade: resultado central",
     "subgoals": [
-      "Explain the central statement for Voronoi diagrams, Delaunay triangulations and duality in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para diagramas de Voronoi, triangulações de Delaunay e dualidade em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Voronoi diagrams, Delaunay triangulations and duality: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Diagramas de Voronoi, triangulações de Delaunay e dualidade: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Voronoi diagrams, Delaunay triangulations and duality",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para diagramas de Voronoi, triangulações de Delaunay e dualidade",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

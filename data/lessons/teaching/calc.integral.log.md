@@ -1,37 +1,37 @@
-# Integrals involving logarithms
+# Integrais envolvendo logaritmos
 
-## The logarithm as an antiderivative
-
-
-
-The integral of one over x is the natural logarithm of the absolute value.
-
-A linear inner function contributes a reciprocal factor.
-
-The absolute value keeps the answer valid on both sides of zero.
-
-The natural logarithm appears whenever the integrand contains a reciprocal linear factor. The absolute value is essential because the logarithm is defined on both sides of the singularity.
-
-## Integration by parts with logarithms
+## O logaritmo como primitiva
 
 
 
-Take the logarithm as the differentiated factor.
+A integral de um sobre x é o logaritmo natural do valor absoluto.
 
-The remaining factor is often a power.
+Uma função interna linear contribui com um fator recíproco.
 
-The new integral is usually polynomial.
+O valor absoluto mantém a resposta válida em ambos os lados do zero.
 
-Choosing the logarithm as the part to differentiate removes it from the remaining integral. The polynomial factor is then easy to integrate.
+O logaritmo natural aparece sempre que o integrando contém um fator linear recíproco. O valor absoluto é essencial porque o logaritmo está definido em ambos os lados da singularidade.
 
-## Logarithmic substitution
+## Integração por partes com logaritmos
 
 
 
-A logarithm in the integrand suggests substituting for the logarithm.
+Tome o logaritmo como o fator a ser derivado.
 
-The derivative of the logarithm supplies the remaining factor.
+O fator restante geralmente é uma potência.
 
-Convert the answer back to the original variable.
+A nova integral geralmente é polinomial.
 
-Substituting for the logarithm converts a product into a single power. The same idea handles powers of the logarithm and logarithms inside roots.
+Escolher o logaritmo como a parte a ser derivada o remove da integral restante. O fator polinomial é então fácil de integrar.
+
+## Substituição logarítmica
+
+
+
+Um logaritmo no integrando sugere substituir pelo logaritmo.
+
+A derivada do logaritmo fornece o fator restante.
+
+Converta a resposta de volta para a variável original.
+
+Substituir pelo logaritmo converte um produto em uma única potência. A mesma ideia trata potências do logaritmo e logaritmos dentro de raízes.

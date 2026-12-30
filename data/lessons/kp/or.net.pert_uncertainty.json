@@ -1,29 +1,29 @@
 [
   {
-    "label": "Three-point PERT definitions",
-    "section": "Definition and notation",
+    "label": "Definições do PERT de três pontos",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define optimistic, most likely and pessimistic times with the ordering a <= m <= b",
-      "Write the PERT expected duration and variance formulas and identify their units",
-      "Distinguish path standard deviation from path variance"
+      "Definir os tempos otimista, mais provável e pessimista com a ordenação a <= m <= b",
+      "Escrever as fórmulas da duração esperada e da variância do PERT e identificar suas unidades",
+      "Distinguir o desvio padrão do caminho da variância do caminho"
     ]
   },
   {
-    "label": "Independence and normal approximation",
-    "section": "Assumptions and derivation",
+    "label": "Independência e aproximação normal",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the six-sigma variance formula from the PERT range assumption",
-      "Explain why variances add for independent activities on a path",
-      "Set up the z-score and state the normal path-duration approximation assumption"
+      "Deduzir a fórmula da variância de seis sigmas a partir da hipótese de amplitude do PERT",
+      "Explicar por que as variâncias se somam para atividades independentes em um caminho",
+      "Montar o escore z e enunciar a hipótese da aproximação normal para a duração do caminho"
     ]
   },
   {
-    "label": "PERT path computations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de caminho no PERT",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute expected duration and variance for a single three-point activity",
-      "Combine independent activity variances along a path",
-      "Evaluate a target-time z-score and probability from the path mean and standard deviation"
+      "Calcular a duração esperada e a variância de uma única atividade de três pontos",
+      "Combinar as variâncias de atividades independentes ao longo de um caminho",
+      "Calcular o escore z de um tempo-alvo e a probabilidade a partir da média e do desvio padrão do caminho"
     ]
   }
 ]

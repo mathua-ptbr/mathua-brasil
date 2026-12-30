@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Act diagonally",
-      "Multiply dimensions",
-      "Check the action"
+      "Agir diagonalmente",
+      "Multiplicar as dimensões",
+      "Verificar a ação"
     ]
   },
   {
-    "label": "Characters",
-    "section": "Characters",
+    "label": "Caracteres",
+    "section": "Caracteres",
     "subgoals": [
-      "Evaluate both",
-      "Multiply values",
-      "Compare characters"
+      "Calcular ambos",
+      "Multiplicar os valores",
+      "Comparar os caracteres"
     ]
   },
   {
-    "label": "Symmetric and exterior",
-    "section": "Symmetric and exterior",
+    "label": "Simétrico e exterior",
+    "section": "Simétrico e exterior",
     "subgoals": [
-      "Count symmetric pairs",
-      "Count alternating pairs",
-      "Check the sum"
+      "Contar os pares simétricos",
+      "Contar os pares alternados",
+      "Verificar a soma"
     ]
   }
 ]

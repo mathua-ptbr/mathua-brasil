@@ -1,29 +1,29 @@
 [
   {
-    "label": "Prime spectrum topology and basic open sets",
-    "section": "Definitions and hypotheses",
+    "label": "Topologia do espectro primo e abertos básicos",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define Spec R as the set of prime ideals",
-      "Describe Zariski closed sets V(I) and basic opens D(f)",
-      "Determine closed versus generic points of a spectrum"
+      "Definir Spec R como o conjunto dos ideais primos",
+      "Descrever os fechados de Zariski V(I) e os abertos básicos D(f)",
+      "Determinar pontos fechados versus pontos genéricos de um espectro"
     ]
   },
   {
-    "label": "Structure sheaf, stalks and radical closed sets",
-    "section": "Theorem and proof",
+    "label": "Feixe estrutural, talos e fechados radicais",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Show stalks of the structure sheaf are localizations R_p",
-      "Prove global sections of Spec R recover R",
-      "Match radical ideals with closed subsets order-reversingly"
+      "Mostrar que os talos do feixe estrutural são as localizações R_p",
+      "Provar que as seções globais de Spec R recuperam R",
+      "Associar ideais radicais a subconjuntos fechados de forma que inverte a ordem"
     ]
   },
   {
-    "label": "Product of fields example and nilpotent counterexample",
-    "section": "Worked example and failure modes",
+    "label": "Exemplo do produto de corpos e contraexemplo nilpotente",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute the two points of Spec of Z over 6",
-      "Verify the discrete topology and product ring global sections",
-      "Compare Spec of dual numbers with its reduced point"
+      "Calcular os dois pontos de Spec de Z sobre 6",
+      "Verificar a topologia discreta e as seções globais do anel produto",
+      "Comparar Spec dos números duais com seu ponto reduzido"
     ]
   }
 ]

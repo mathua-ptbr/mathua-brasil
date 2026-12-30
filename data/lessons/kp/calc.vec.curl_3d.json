@@ -1,49 +1,49 @@
 [
   {
-    "label": "Three cross-partial differences",
-    "section": "Three cross-partial differences",
+    "label": "Três diferenças de derivadas parciais cruzadas",
+    "section": "Três diferenças de derivadas parciais cruzadas",
     "subgoals": [
-      "Write the curl in three dimensions",
-      "Identify the cyclic pattern",
-      "Explain why each component is planar"
+      "Escrever o rotacional em três dimensões",
+      "Identificar o padrão cíclico",
+      "Explicar por que cada componente é planar"
     ],
     "visual": {
       "type": "calc.vectorfield",
-      "title": "Each component is planar",
-      "caption": "The vortex field has a single component of curl because it lies in one plane. In three dimensions each component of the curl is the planar curl of the other two components.",
+      "title": "Cada componente é planar",
+      "caption": "O campo de vórtice tem uma única componente de rotacional porque está contido em um plano. Em três dimensões, cada componente do rotacional é o rotacional planar das outras duas componentes.",
       "params": {
         "preset": "vortex",
         "radius": 1.2,
         "showStreamlines": true
       },
       "predict": {
-        "question": "How does the three-dimensional curl treat its components?",
+        "question": "Como o rotacional tridimensional trata suas componentes?",
         "options": [
-          "All three components are equal",
-          "Only the z component is ever nonzero",
-          "Each component is a planar curl in the plane normal to it"
+          "As três componentes são iguais",
+          "Apenas a componente z pode ser diferente de zero",
+          "Cada componente é um rotacional planar no plano normal a ela"
         ],
         "answer": 2,
-        "explain": "curl F = (∂R/∂y − ∂Q/∂z, ∂P/∂z − ∂R/∂x, ∂Q/∂x − ∂P/∂y). Each entry differentiates the two components in the plane normal to that axis."
+        "explain": "rot F = (∂R/∂y − ∂Q/∂z, ∂P/∂z − ∂R/∂x, ∂Q/∂x − ∂P/∂y). Cada entrada diferencia as duas componentes no plano normal àquele eixo."
       }
     }
   },
   {
-    "label": "Reading one component",
-    "section": "Reading one component",
+    "label": "Lendo uma componente",
+    "section": "Interpretando uma componente",
     "subgoals": [
-      "Compute one component",
-      "Check it against the planar formula",
-      "Notice which derivatives pair up"
+      "Calcular uma componente",
+      "Conferir com a fórmula planar",
+      "Observar quais derivadas se emparelham"
     ]
   },
   {
-    "label": "What the curl measures",
-    "section": "What the curl measures",
+    "label": "O que o rotacional mede",
+    "section": "O que o rotacional mede",
     "subgoals": [
-      "Describe the local rotation",
-      "Contrast zero curl with zero divergence",
-      "Explain why direction matters"
+      "Descrever a rotação local",
+      "Contrastar rotacional nulo com divergente nulo",
+      "Explicar por que a direção importa"
     ]
   }
 ]

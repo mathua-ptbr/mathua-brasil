@@ -1,39 +1,39 @@
-# Short-time Fourier transform and time-frequency resolution
+# Transformada de Fourier de tempo curto e resolução tempo-frequência
 
-The short-time Fourier transform analyzes a signal in both time and frequency by computing windowed DFTs on overlapping frames. Frame length determines frequency bin spacing and time resolution simultaneously, so one cannot improve both without limit. The spectrogram displays squared STFT magnitude over time and frequency.
+A transformada de Fourier de tempo curto analisa um sinal tanto no tempo quanto na frequência, calculando DFTs com janela em quadros sobrepostos. O comprimento do quadro determina simultaneamente o espaçamento entre bins de frequência e a resolução temporal, de modo que não se pode melhorar ambos sem limite. O espectrograma exibe o módulo da STFT ao quadrado ao longo do tempo e da frequência.
 
-## Definition
+## Definição
 
-For a discrete signal $x[n]$ and window $w[n]$ of length $L$, the STFT at frame index $m$ and bin index $k$ is $X(m,k)=\sum_{n=0}^{L-1}x[n+mH]w[n]e^{-j2\pi kn/L}$, where $H$ is the hop size between frame starts. Frequency bin spacing is $\Delta f=f_s/L$ and the frame duration is $L/f_s$. For a signal of $N$ samples the number of complete frames is $\lfloor(N-L)/H\rfloor+1$ when $N\ge L$. The spectrogram is $|X(m,k)|^2$. The time-frequency uncertainty principle states that a window cannot be localized arbitrarily tightly in both time and frequency simultaneously.
+Para um sinal discreto $x[n]$ e uma janela $w[n]$ de comprimento $L$, a STFT no índice de quadro $m$ e no índice de bin $k$ é $X(m,k)=\sum_{n=0}^{L-1}x[n+mH]w[n]e^{-j2\pi kn/L}$, onde $H$ é o tamanho do salto entre inícios de quadro. O espaçamento entre bins de frequência é $\Delta f=f_s/L$ e a duração do quadro é $L/f_s$. Para um sinal de $N$ amostras, o número de quadros completos é $\lfloor(N-L)/H\rfloor+1$ quando $N\ge L$. O espectrograma é $|X(m,k)|^2$. O princípio da incerteza tempo-frequência afirma que uma janela não pode ser localizada arbitrariamente bem no tempo e na frequência simultaneamente.
 
-## Frame bin spacing
+## Espaçamento entre bins do quadro
 
-Within each frame the DFT bins are spaced by $f_s/L$ in hertz. A longer window produces finer frequency spacing and better separation of steady tones. The bin spacing depends on the window length $L$, not on the hop size $H$; changing the hop only changes how densely frames are placed in time.
+Dentro de cada quadro, os bins da DFT são espaçados por $f_s/L$ em hertz. Uma janela mais longa produz espaçamento de frequência mais fino e melhor separação de tons estacionários. O espaçamento entre bins depende do comprimento da janela $L$, não do tamanho do salto $H$; alterar o salto muda apenas a densidade com que os quadros são posicionados no tempo.
 
-## Window duration and time resolution
+## Duração da janela e resolução temporal
 
-Each frame covers $L$ samples, which at sampling rate $f_s$ is a time span of $L/f_s$ seconds. Shorter windows localize rapidly changing events more accurately but widen every spectral peak. If the sampling rate is expressed in kHz, sample count divided by kHz gives milliseconds directly, because one kilohertz means one sample per millisecond.
+Cada quadro cobre $L$ amostras, o que, à taxa de amostragem $f_s$, corresponde a um intervalo de tempo de $L/f_s$ segundos. Janelas mais curtas localizam eventos que mudam rapidamente com mais precisão, mas alargam cada pico espectral. Se a taxa de amostragem for expressa em kHz, o número de amostras dividido por kHz fornece milissegundos diretamente, pois um quilohertz significa uma amostra por milissegundo.
 
-## Frame count and hop overlap
+## Contagem de quadros e sobreposição de saltos
 
-The first frame starts at sample zero and each subsequent frame advances by $H$ samples. Complete frames fit until the last window ends within the signal, giving $\lfloor(N-L)/H\rfloor+1$ frames. When $H=L$ adjacent frames do not overlap; when $H<L$ they overlap, and the overlap fraction is $(L-H)/L$. Overlapping frames improve visual continuity and spectrogram redundancy.
+O primeiro quadro começa na amostra zero e cada quadro subsequente avança $H$ amostras. Quadros completos cabem até que a última janela termine dentro do sinal, resultando em $\lfloor(N-L)/H\rfloor+1$ quadros. Quando $H=L$, quadros adjacentes não se sobrepõem; quando $H<L$, eles se sobrepõem, e a fração de sobreposição é $(L-H)/L$. Quadros sobrepostos melhoram a continuidade visual e a redundância do espectrograma.
 
-## Derivation
+## Dedução
 
-Multiply the signal by a shifted analysis window that isolates a short segment and take its DFT. The DTFT multiplication corresponds to convolution in frequency, so the window shape sets the resolution blob. The DFT of the length-$L$ frame samples the continuous frequency response at multiples of $f_s/L$, and frame starts are separated by $H$ samples or $H/f_s$ seconds. Dividing the record into nonoverlapping or overlapping blocks gives the floor formula for complete frames.
+Multiplique o sinal por uma janela de análise deslocada que isola um segmento curto e calcule sua DFT. A multiplicação no domínio do tempo corresponde à convolução em frequência, de modo que o formato da janela define o borrão de resolução. A DFT das amostras do quadro de comprimento $L$ amostra a resposta em frequência contínua em múltiplos de $f_s/L$, e os inícios dos quadros são separados por $H$ amostras ou $H/f_s$ segundos. Dividir o registro em blocos sem sobreposição ou com sobreposição fornece a fórmula do piso para quadros completos.
 
-## Worked example
+## Exemplo resolvido
 
-For $f_s=1000$ Hz and $L=64$, the frequency bin spacing is $1000/64=15.625$ Hz, which rounds to 15.63 Hz. For $L=128$ and $f_s=8$ kHz, the window duration is $128/8=16.00$ ms. A 1000-sample record analyzed with $L=64$ and $H=16$ has $\lfloor(1000-64)/16\rfloor+1=58+1=59$ complete frames.
+Para $f_s=1000$ Hz e $L=64$, o espaçamento entre bins de frequência é $1000/64=15{,}625$ Hz, que arredonda para 15,63 Hz. Para $L=128$ e $f_s=8$ kHz, a duração da janela é $128/8=16{,}00$ ms. Um registro de 1000 amostras analisado com $L=64$ e $H=16$ tem $\lfloor(1000-64)/16\rfloor+1=58+1=59$ quadros completos.
 
-## Counterexample
+## Contraexemplo
 
-A long window is often claimed to give better spectrograms in every respect. Take a recording containing two short clicks separated by 10 ms sampled at 8 kHz. A 256-sample window lasts 32 ms, so both clicks fall inside the same frame and can no longer be resolved in time even though frequency resolution is excellent. A short 16-sample window separates the clicks in time but cannot separate nearby tones in frequency.
+Costuma-se afirmar que uma janela longa produz espectrogramas melhores em todos os aspectos. Considere uma gravação contendo dois cliques curtos separados por 10 ms, amostrada a 8 kHz. Uma janela de 256 amostras dura 32 ms, então ambos os cliques caem dentro do mesmo quadro e não podem mais ser resolvidos no tempo, ainda que a resolução em frequência seja excelente. Uma janela curta de 16 amostras separa os cliques no tempo, mas não consegue separar tons próximos em frequência.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to compute bin spacing using the hop size $H$ instead of window length $L$, or to assume a shorter window improves frequency resolution. The uncertainty tradeoff moves in opposite directions: smaller $L$ improves time localization and worsens frequency resolution. Also remember the frame count formula counts complete windows only and must use integer floor division.
+Um erro comum é calcular o espaçamento entre bins usando o tamanho do salto $H$ em vez do comprimento da janela $L$, ou supor que uma janela mais curta melhora a resolução em frequência. O compromisso da incerteza se move em direções opostas: um $L$ menor melhora a localização temporal e piora a resolução em frequência. Lembre-se também de que a fórmula da contagem de quadros conta apenas janelas completas e deve usar divisão inteira com piso.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Finite windowing and spectral leakage and Discrete Fourier transform and circular convolution. It prepares Haar and multiresolution wavelet filter banks and Cooley-Tukey fast Fourier transform complexity.
+Esta aula se baseia em Janelamento finito e vazamento espectral e em Transformada discreta de Fourier e convolução circular. Ela prepara para Bancos de filtros wavelet de Haar e multirresolução e para a complexidade da transformada rápida de Fourier de Cooley-Tukey.

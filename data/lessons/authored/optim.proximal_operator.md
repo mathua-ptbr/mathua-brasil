@@ -1,21 +1,21 @@
-# Proximal operators
+# Operadores proximais
 
-A proximal operator returns the point that balances a small step on a function against closeness to a given point.
+Um operador proximal retorna o ponto que equilibra um pequeno passo sobre uma função com a proximidade a um ponto dado.
 
-## The definition
+## A definição
 
-The operator minimises the function plus one over twice a step times the squared distance to the input. It exists even when the function is not differentiable.
+O operador minimiza a função mais um sobre duas vezes um passo vezes a distância ao quadrado até a entrada. Ele existe mesmo quando a função não é diferenciável.
 
-## A quadratic example
+## Um exemplo quadrático
 
-For a quadratic the operator is a scaled average of the input and the minimiser. The step decides how far the result moves.
+Para uma função quadrática, o operador é uma média ponderada da entrada e do minimizador. O passo decide o quanto o resultado se desloca.
 
-## Why it helps
+## Por que ele ajuda
 
-The operator handles the nonsmooth part exactly, so the smooth part can be graded separately. This is the basis of proximal gradient methods.
+O operador trata a parte não suave de forma exata, de modo que a parte suave pode ser tratada separadamente. Essa é a base dos métodos de gradiente proximal.
 
-To check your understanding, write the proximal objective, apply the formula and split smooth and nonsmooth.
+Para verificar seu entendimento, escreva o objetivo proximal, aplique a fórmula e separe as partes suave e não suave.
 
-A proximal operator is a small optimisation solved exactly inside a larger iteration.
+Um operador proximal é uma pequena otimização resolvida exatamente dentro de uma iteração maior.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

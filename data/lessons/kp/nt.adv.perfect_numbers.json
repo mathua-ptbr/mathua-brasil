@@ -1,29 +1,29 @@
 [
   {
-    "label": "The classification",
-    "section": "The classification",
+    "label": "A classificação",
+    "section": "A classificação",
     "subgoals": [
-      "State the governing relation for perfect, abundant and deficient numbers",
-      "Identify the quantities in the the classification step",
-      "Carry out the the classification computation"
+      "Enunciar a relação que rege os números perfeitos, abundantes e deficientes",
+      "Identificar as quantidades na etapa de classificação",
+      "Realizar o cálculo da classificação"
     ]
   },
   {
-    "label": "Counting examples",
-    "section": "Counting examples",
+    "label": "Contando exemplos",
+    "section": "Contando exemplos",
     "subgoals": [
-      "State the governing relation for perfect, abundant and deficient numbers",
-      "Identify the quantities in the counting examples step",
-      "Carry out the counting examples computation"
+      "Enunciar a relação que rege os números perfeitos, abundantes e deficientes",
+      "Identificar as quantidades na etapa de contagem de exemplos",
+      "Realizar o cálculo da contagem de exemplos"
     ]
   },
   {
-    "label": "The next perfect number",
-    "section": "The next perfect number",
+    "label": "O próximo número perfeito",
+    "section": "O próximo número perfeito",
     "subgoals": [
-      "State the governing relation for perfect, abundant and deficient numbers",
-      "Identify the quantities in the the next perfect number step",
-      "Carry out the the next perfect number computation"
+      "Enunciar a relação que rege os números perfeitos, abundantes e deficientes",
+      "Identificar as quantidades na etapa do próximo número perfeito",
+      "Realizar o cálculo do próximo número perfeito"
     ]
   }
 ]

@@ -1,41 +1,41 @@
-# Skeletons of categories
+# Esqueletos de categorias
 
-A skeleton of a category picks one object from each isomorphism class and keeps all morphisms between the chosen objects. It is a small strict model of the category up to equivalence and every category is equivalent to any of its skeletons. This lesson defines skeletons, computes their objects and morphisms for discrete categories, groupoids and thin categories and proves uniqueness up to isomorphism.
+Um esqueleto de uma categoria escolhe um objeto de cada classe de isomorfismo e mantém todos os morfismos entre os objetos escolhidos. É um modelo estrito pequeno da categoria a menos de equivalência, e toda categoria é equivalente a qualquer um de seus esqueletos. Esta aula define esqueletos, calcula seus objetos e morfismos para categorias discretas, grupoides e categorias finas e prova a unicidade a menos de isomorfismo.
 
-## Definition and notation
+## Definição e notação
 
-A **skeleton** of a category $\mathcal{C}$ is a full subcategory $\mathcal{S}$ containing exactly one object from each isomorphism class of $\mathcal{C}$. Equivalently, every object of $\mathcal{C}$ is isomorphic to an object of $\mathcal{S}$ and no two distinct objects of $\mathcal{S}$ are isomorphic. The two formulations are equivalent up to replacing objects by isomorphic copies.
+Um **esqueleto** de uma categoria $\mathcal{C}$ é uma subcategoria plena $\mathcal{S}$ contendo exatamente um objeto de cada classe de isomorfismo de $\mathcal{C}$. Equivalentemente, todo objeto de $\mathcal{C}$ é isomorfo a um objeto de $\mathcal{S}$ e dois objetos distintos quaisquer de $\mathcal{S}$ não são isomorfos. As duas formulações são equivalentes a menos de substituir objetos por cópias isomorfas.
 
-## Skeletons and isomorphism classes
+## Esqueletos e classes de isomorfismo
 
-A skeleton has exactly one object for each isomorphism class of the original category. If a finite category has $n$ objects partitioned into isomorphism classes of size $k$ each, then there are $n/k$ isomorphism classes and the skeleton has $n/k$ objects. In particular, a skeleton of a discrete category on $n$ objects has $n$ objects. More generally, the inclusion of a skeleton into the original category is an equivalence of categories.
+Um esqueleto tem exatamente um objeto para cada classe de isomorfismo da categoria original. Se uma categoria finita tem $n$ objetos particionados em classes de isomorfismo de tamanho $k$ cada, então há $n/k$ classes de isomorfismo e o esqueleto tem $n/k$ objetos. Em particular, um esqueleto de uma categoria discreta com $n$ objetos tem $n$ objetos. De modo mais geral, a inclusão de um esqueleto na categoria original é uma equivalência de categorias.
 
-## Skeletons of groupoids
+## Esqueletos de grupoides
 
-In a groupoid every morphism is an isomorphism, so isomorphism classes of objects are the connected components. A skeleton of a groupoid with $c$ connected components and $k$ automorphisms at each object has $c$ objects, one per component and each object has $k$ automorphisms. There are no morphisms between distinct skeleton objects because objects in different components are not isomorphic. Hence the skeleton has $ck$ morphisms in total.
+Em um grupoide todo morfismo é um isomorfismo, então as classes de isomorfismo de objetos são as componentes conexas. Um esqueleto de um grupoide com $c$ componentes conexas e $k$ automorfismos em cada objeto tem $c$ objetos, um por componente, e cada objeto tem $k$ automorfismos. Não há morfismos entre objetos distintos do esqueleto porque objetos em componentes diferentes não são isomorfos. Portanto o esqueleto tem $ck$ morfismos no total.
 
-## Skeletons of thin categories
+## Esqueletos de categorias finas
 
-A thin category coming from a partial order has no distinct isomorphic objects: if $x\le y$ and $y\le x$ then antisymmetry gives $x=y$. Therefore every poset category equals its own skeleton. For a product of chains of $a$ and $b$ elements, comparability is coordinatewise and the number of morphisms in this skeleton is $\frac{a(a+1)}{2}\cdot\frac{b(b+1)}{2}$.
+Uma categoria fina proveniente de uma ordem parcial não tem objetos distintos isomorfos: se $x\le y$ e $y\le x$, então a antissimetria dá $x=y$. Portanto toda categoria de poset é igual ao seu próprio esqueleto. Para um produto de cadeias de $a$ e $b$ elementos, a comparabilidade é coordenada a coordenada e o número de morfismos nesse esqueleto é $\frac{a(a+1)}{2}\cdot\frac{b(b+1)}{2}$.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** Every category is equivalent to any skeleton and any two skeletons of the same category are isomorphic.
+**Proposição.** Toda categoria é equivalente a qualquer esqueleto, e dois esqueletos quaisquer da mesma categoria são isomorfos.
 
-- Proof. Let $\mathcal{S}$ be a skeleton of $\mathcal{C}$ with inclusion functor $i:\mathcal{S}\to\mathcal{C}$. By construction every object of $\mathcal{C}$ is isomorphic to an object of $\mathcal{S}$, so $i$ is essentially surjective. Because $\mathcal{S}$ is a full subcategory, $i$ is fully faithful: each hom-set of $\mathcal{S}$ is exactly the corresponding hom-set of $\mathcal{C}$. Hence $i$ is an equivalence. If $\mathcal{S}'$ is another skeleton, choosing for each $s\in\mathcal{S}$ the unique $s'\in\mathcal{S}'$ isomorphic to it and choosing an isomorphism gives a functor inverse to the comparison in both directions up to natural isomorphism and fullness makes the skeleton-level functor an isomorphism of categories.
+- Prova. Seja $\mathcal{S}$ um esqueleto de $\mathcal{C}$ com funtor de inclusão $i:\mathcal{S}\to\mathcal{C}$. Por construção, todo objeto de $\mathcal{C}$ é isomorfo a um objeto de $\mathcal{S}$, logo $i$ é essencialmente sobrejetor. Como $\mathcal{S}$ é uma subcategoria plena, $i$ é pleno e fiel: cada conjunto de morfismos de $\mathcal{S}$ é exatamente o conjunto de morfismos correspondente de $\mathcal{C}$. Portanto $i$ é uma equivalência. Se $\mathcal{S}'$ é outro esqueleto, escolher para cada $s\in\mathcal{S}$ o único $s'\in\mathcal{S}'$ isomorfo a ele e escolher um isomorfismo dá um funtor inverso à comparação em ambas as direções a menos de isomorfismo natural, e a plenitude faz com que o funtor no nível dos esqueletos seja um isomorfismo de categorias.
 
-## Worked example
+## Exemplo resolvido
 
-A finite category has 12 objects in isomorphism classes of size 3 each, so it has $12/3=4$ classes and a skeleton with 4 objects. A groupoid with 3 connected components and 4 automorphisms at each object has a skeleton with 3 objects and $3\cdot4=12$ morphisms. The thin category of the product of a 3-element chain and a 4-element chain has $6\cdot10=60$ morphisms and is its own skeleton.
+Uma categoria finita tem 12 objetos em classes de isomorfismo de tamanho 3 cada, então tem $12/3=4$ classes e um esqueleto com 4 objetos. Um grupoide com 3 componentes conexas e 4 automorfismos em cada objeto tem um esqueleto com 3 objetos e $3\cdot4=12$ morfismos. A categoria fina do produto de uma cadeia de 3 elementos e uma cadeia de 4 elementos tem $6\cdot10=60$ morfismos e é seu próprio esqueleto.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-A category can contain two distinct isomorphic objects, so it need not equal its skeleton. The category with two objects $x,y$ and an isomorphism between them has a skeleton with one object and automorphism group isomorphic to the original automorphism group. Saying a category equals its skeleton would wrongly collapse these isomorphic objects in the original category.
+Uma categoria pode conter dois objetos distintos isomorfos, então ela não precisa ser igual ao seu esqueleto. A categoria com dois objetos $x,y$ e um isomorfismo entre eles tem um esqueleto com um objeto e grupo de automorfismos isomorfo ao grupo de automorfismos original. Dizer que uma categoria é igual ao seu esqueleto colapsaria erroneamente esses objetos isomorfos na categoria original.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to treat a skeleton as canonically given. Any two skeletons of the same category are isomorphic, but the isomorphism is not canonical because it depends on choices of isomorphisms between representatives. The equivalence between a category and its skeleton is canonical only up to natural isomorphism, not as a strict functor.
+Um erro comum é tratar um esqueleto como dado de forma canônica. Dois esqueletos quaisquer da mesma categoria são isomorfos, mas o isomorfismo não é canônico porque depende de escolhas de isomorfismos entre representantes. A equivalência entre uma categoria e seu esqueleto é canônica apenas a menos de isomorfismo natural, não como funtor estrito.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on equivalence of categories. It leads to classifying spaces of groupoids, the theory of cardinals as skeletons of sets and the Yoneda embedding into presheaf categories.
+Esta aula se baseia na equivalência de categorias. Ela leva aos espaços classificantes de grupoides, à teoria dos cardinais como esqueletos de conjuntos e ao mergulho de Yoneda em categorias de pré-feixes.

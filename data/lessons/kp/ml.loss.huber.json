@@ -1,29 +1,29 @@
 [
   {
-    "label": "Below the threshold",
-    "section": "Below the threshold",
+    "label": "Abaixo do limiar",
+    "section": "Abaixo do limiar",
     "subgoals": [
-      "Identify the given information for below the threshold.",
-      "Apply the relationship in below the threshold.",
-      "Check the result against the original Huber loss problem."
+      "Identificar as informações dadas para abaixo do limiar.",
+      "Aplicar a relação em abaixo do limiar.",
+      "Verificar o resultado em relação ao problema original de perda de Huber."
     ]
   },
   {
-    "label": "Above the threshold",
-    "section": "Above the threshold",
+    "label": "Acima do limiar",
+    "section": "Acima do limiar",
     "subgoals": [
-      "Identify the given information for above the threshold.",
-      "Apply the relationship in above the threshold.",
-      "Check the result against the original Huber loss problem."
+      "Identificar as informações dadas para acima do limiar.",
+      "Aplicar a relação em acima do limiar.",
+      "Verificar o resultado em relação ao problema original de perda de Huber."
     ]
   },
   {
-    "label": "Comparing losses",
-    "section": "Comparing losses",
+    "label": "Comparando perdas",
+    "section": "Comparando as perdas",
     "subgoals": [
-      "Identify the given information for comparing losses.",
-      "Apply the relationship in comparing losses.",
-      "Check the result against the original Huber loss problem."
+      "Identificar as informações dadas para comparando perdas.",
+      "Aplicar a relação em comparando perdas.",
+      "Verificar o resultado em relação ao problema original de perda de Huber."
     ]
   }
 ]

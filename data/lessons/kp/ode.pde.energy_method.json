@@ -1,29 +1,29 @@
 [
   {
-    "label": "Multiply and integrate",
-    "section": "Multiply and integrate",
+    "label": "Multiplicar e integrar",
+    "section": "Multiplicar e integrar",
     "subgoals": [
-      "Multiply the equation by the solution",
-      "Integrate over the domain",
-      "Recognise the squared and gradient terms"
+      "Multiplicar a equação pela solução",
+      "Integrar sobre o domínio",
+      "Reconhecer os termos quadrático e do gradiente"
     ]
   },
   {
-    "label": "Boundary terms",
-    "section": "Boundary terms",
+    "label": "Termos de fronteira",
+    "section": "Termos de fronteira",
     "subgoals": [
-      "Apply the divergence theorem",
-      "Impose the boundary condition",
-      "Drop the vanishing term"
+      "Aplicar o teorema da divergência",
+      "Impor a condição de contorno",
+      "Descartar o termo que se anula"
     ]
   },
   {
-    "label": "The decay estimate",
-    "section": "The decay estimate",
+    "label": "A estimativa de decaimento",
+    "section": "A estimativa de decaimento",
     "subgoals": [
-      "Apply the Poincare inequality",
-      "Solve the differential inequality",
-      "Read the decay rate"
+      "Aplicar a desigualdade de Poincaré",
+      "Resolver a inequação diferencial",
+      "Identificar a taxa de decaimento"
     ]
   }
 ]

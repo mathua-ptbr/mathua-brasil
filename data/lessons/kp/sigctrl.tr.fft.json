@@ -1,29 +1,29 @@
 [
   {
-    "label": "Radix-2 decomposition and butterfly count",
-    "section": "Radix-2 decomposition and butterfly count",
+    "label": "Decomposição radix-2 e contagem de borboletas",
+    "section": "Decomposição radix-2 e contagem de borboletas",
     "subgoals": [
-      "Count total radix-2 butterflies for length 2^m",
-      "Multiply per-transform butterfly count by a frame batch size",
-      "Identify stages and butterflies per stage in a decimation-in-time diagram"
+      "Contar o total de borboletas radix-2 para comprimento 2^m",
+      "Multiplicar a contagem de borboletas por transformada pelo tamanho do lote de quadros",
+      "Identificar estágios e borboletas por estágio em um diagrama de decimação no tempo"
     ]
   },
   {
-    "label": "Complex multiplication savings over direct DFT",
-    "section": "Complex multiplication savings over direct DFT",
+    "label": "Economia de multiplicações complexas em relação à DFT direta",
+    "section": "Economia de multiplicações complexas em relação à DFT direta",
     "subgoals": [
-      "Compute N^2 direct multiplications and (N/2)m FFT multiplications",
-      "Find the difference between direct and FFT multiplication counts",
-      "Scale saved operations by the number of processed frames"
+      "Calcular N^2 multiplicações diretas e (N/2)m multiplicações da FFT",
+      "Encontrar a diferença entre as contagens de multiplicações diretas e da FFT",
+      "Escalar as operações economizadas pelo número de quadros processados"
     ]
   },
   {
-    "label": "Addition count and operation budget",
-    "section": "Addition count and operation budget",
+    "label": "Contagem de adições e orçamento de operações",
+    "section": "Contagem de adições e orçamento de operações",
     "subgoals": [
-      "Compute N log2 N complex additions for one transform",
-      "Relate two complex additions per butterfly to the total",
-      "Allocate operation budgets across multiple frames"
+      "Calcular N log2 N adições complexas para uma transformada",
+      "Relacionar duas adições complexas por borboleta ao total",
+      "Distribuir orçamentos de operações entre múltiplos quadros"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The statement",
-    "section": "The statement",
+    "label": "O enunciado",
+    "section": "O enunciado",
     "subgoals": [
-      "Fix an exponent above two",
-      "Rule out positive solutions",
-      "Compare with exponent two"
+      "Fixar um expoente maior que dois",
+      "Descartar soluções positivas",
+      "Comparar com o expoente dois"
     ]
   },
   {
-    "label": "The exponent two",
-    "section": "The exponent two",
+    "label": "O expoente dois",
+    "section": "O expoente dois",
     "subgoals": [
-      "Generate a triple",
-      "Check the identity",
-      "Count small triples"
+      "Gerar um terno",
+      "Verificar a identidade",
+      "Contar ternos pequenos"
     ]
   },
   {
-    "label": "The proof",
-    "section": "The proof",
+    "label": "A demonstração",
+    "section": "A demonstração",
     "subgoals": [
-      "Name modularity",
-      "Connect to elliptic curves",
-      "Explain the length"
+      "Nomear a modularidade",
+      "Conectar com curvas elípticas",
+      "Explicar a extensão"
     ]
   }
 ]

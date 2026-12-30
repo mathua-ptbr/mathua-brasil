@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test strict feasibility",
-    "section": "Testing strict feasibility",
+    "label": "Testar a viabilidade estrita",
+    "section": "Testando a viabilidade estrita",
     "subgoals": [
-      "substitute a candidate point",
-      "require strict inequality margins",
-      "check equalities exactly"
+      "substituir um ponto candidato",
+      "exigir margens de desigualdade estritas",
+      "verificar as igualdades exatamente"
     ]
   },
   {
-    "label": "Decide whether it holds",
-    "section": "Deciding whether it holds",
+    "label": "Decidir se ela vale",
+    "section": "Decidindo se ela vale",
     "subgoals": [
-      "look for an interior point",
-      "recognise a lower-dimensional feasible set",
-      "use affine constraints as the exception"
+      "procurar um ponto interior",
+      "reconhecer um conjunto viável de dimensão inferior",
+      "usar restrições afins como a exceção"
     ]
   },
   {
-    "label": "Find an interior point",
-    "section": "Finding an interior point",
+    "label": "Encontrar um ponto interior",
+    "section": "Encontrando um ponto interior",
     "subgoals": [
-      "average vertices of a polytope",
-      "use the centre of a ball",
-      "maximize the minimum slack"
+      "calcular a média dos vértices de um politopo",
+      "usar o centro de uma bola",
+      "maximizar a folga mínima"
     ]
   }
 ]

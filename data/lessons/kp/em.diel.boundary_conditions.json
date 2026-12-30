@@ -1,29 +1,29 @@
 [
   {
-    "label": "Normal displacement jump across a charged interface",
-    "section": "Normal displacement jump across a charged interface",
+    "label": "Salto do deslocamento normal através de uma interface carregada",
+    "section": "Salto do deslocamento normal através de uma interface carregada",
     "subgoals": [
-      "Apply D_2perp - D_1perp = sigma_f across a dielectric boundary",
-      "Compute normal electric field scaling E_2perp = (kappa_1/kappa_2) E_1perp at a charge-free interface",
-      "Determine bound surface charge density induced at a dielectric junction"
+      "Aplicar D_2perp - D_1perp = sigma_f através de uma fronteira dielétrica",
+      "Calcular o escalonamento do campo elétrico normal E_2perp = (kappa_1/kappa_2) E_1perp em uma interface sem carga",
+      "Determinar a densidade de carga superficial ligada induzida em uma junção dielétrica"
     ]
   },
   {
-    "label": "Tangential field continuity across a dielectric boundary",
-    "section": "Tangential field continuity across a dielectric boundary",
+    "label": "Continuidade do campo tangencial através de uma fronteira dielétrica",
+    "section": "Continuidade do campo tangencial através de uma fronteira dielétrica",
     "subgoals": [
-      "Enforce E_2parallel = E_1parallel across an interface from conservative electrostatics",
-      "Compute the jump in tangential electric displacement D_parallel between media",
-      "Reconstruct total field magnitude in medium 2 from orthogonal components"
+      "Impor E_2parallel = E_1parallel através de uma interface a partir da eletrostática conservativa",
+      "Calcular o salto do deslocamento elétrico tangencial D_parallel entre os meios",
+      "Reconstruir o módulo do campo total no meio 2 a partir das componentes ortogonais"
     ]
   },
   {
-    "label": "Refraction of electrostatic field lines at an interface",
-    "section": "Refraction of electrostatic field lines at an interface",
+    "label": "Refração das linhas de campo eletrostático em uma interface",
+    "section": "Refração das linhas de campo eletrostático em uma interface",
     "subgoals": [
-      "Apply the tangent refraction law tan(theta_2)/tan(theta_1) = kappa_2/kappa_1",
-      "Predict whether static field lines bend toward or away from the normal",
-      "Check the conductor limit kappa_2 to infinity and matched-medium limit kappa_2 = kappa_1"
+      "Aplicar a lei de refração das tangentes tan(theta_2)/tan(theta_1) = kappa_2/kappa_1",
+      "Prever se as linhas de campo estático se aproximam ou se afastam da normal",
+      "Verificar o limite de condutor kappa_2 tendendo ao infinito e o limite de meios iguais kappa_2 = kappa_1"
     ]
   }
 ]

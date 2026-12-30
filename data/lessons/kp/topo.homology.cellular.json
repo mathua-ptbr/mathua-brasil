@@ -1,29 +1,29 @@
 [
   {
-    "label": "The cellular chain complex",
-    "section": "The Cellular Chain Complex",
+    "label": "O complexo de cadeias celular",
+    "section": "O Complexo de Cadeias Celular",
     "subgoals": [
-      "Build C_n from the n-cells of a CW complex",
-      "Write the boundary via attaching degrees",
-      "Verify d-squared equals zero on the chain"
+      "Construir C_n a partir das n-células de um complexo CW",
+      "Escrever a fronteira por meio dos graus de aplicação",
+      "Verificar que d ao quadrado é igual a zero na cadeia"
     ]
   },
   {
-    "label": "Homology as cycles modulo boundaries",
-    "section": "Cycles Modulo Boundaries",
+    "label": "Homologia como ciclos módulo fronteiras",
+    "section": "Ciclos Módulo Fronteiras",
     "subgoals": [
-      "Define H_n as kernel modulo image",
-      "Interpret a surviving class as a hole",
-      "Explain why Smith normal form finishes the computation"
+      "Definir H_n como núcleo módulo imagem",
+      "Interpretar uma classe sobrevivente como um buraco",
+      "Explicar por que a forma normal de Smith conclui o cálculo"
     ]
   },
   {
-    "label": "Computing H_n",
-    "section": "Sample Computations",
+    "label": "Cálculo de H_n",
+    "section": "Exemplos de Cálculo",
     "subgoals": [
-      "Compute H_n of S-n from one 0-cell and one n-cell",
-      "Read H_1 and H_2 of the torus off the commutator word",
-      "Contrast with the Klein bottle torsion term"
+      "Calcular H_n de S-n a partir de uma 0-célula e uma n-célula",
+      "Ler H_1 e H_2 do toro a partir da palavra do comutador",
+      "Contrastar com o termo de torção da garrafa de Klein"
     ]
   }
 ]

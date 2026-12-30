@@ -1,46 +1,46 @@
-> Content sourced from [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) by Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
+> Conteúdo obtido de [OpenStax Calculus Volume 1](https://openstax.org/books/calculus-volume-1/pages/1-introduction) por Gilbert Strang & Edwin "Jed" Herman, CC BY-NC-SA 4.0
 
-## 2.2 The Limit of a Function
+## 2.2 O Limite de uma Função
 
-### Learning Objectives
+### Objetivos de Aprendizagem
 
-- 2.2.1 Using correct notation, describe the limit of a function.
-- 2.2.2 Use a table of values to estimate the limit of a function or to identify when the limit does not exist.
-- 2.2.3 Use a graph to estimate the limit of a function or to identify when the limit does not exist.
-- 2.2.4 Define one-sided limits and provide examples.
-- 2.2.5 Explain the relationship between one-sided and two-sided limits.
-- 2.2.6 Using correct notation, describe an infinite limit.
-- 2.2.7 Define a vertical asymptote.
+- 2.2.1 Usando a notação correta, descrever o limite de uma função.
+- 2.2.2 Usar uma tabela de valores para estimar o limite de uma função ou para identificar quando o limite não existe.
+- 2.2.3 Usar um gráfico para estimar o limite de uma função ou para identificar quando o limite não existe.
+- 2.2.4 Definir limites laterais e fornecer exemplos.
+- 2.2.5 Explicar a relação entre limites laterais e bilaterais.
+- 2.2.6 Usando a notação correta, descrever um limite infinito.
+- 2.2.7 Definir uma assíntota vertical.
 
-The concept of a limit or limiting process, essential to the understanding of calculus, has been around for thousands of years. In fact, early mathematicians used a limiting process to obtain better and better approximations of areas of circles. Yet, the formal definition of a limit, as we know and understand it today, did not appear until the late 19th century. We therefore begin our quest to understand limits, as our mathematical ancestors did, by using an intuitive approach. At the end of this chapter, armed with a conceptual understanding of limits, we examine the formal definition of a limit.
+O conceito de limite ou processo de limite, essencial para a compreensão do cálculo, existe há milhares de anos. De fato, os primeiros matemáticos usavam um processo de limite para obter aproximações cada vez melhores das áreas de círculos. No entanto, a definição formal de limite, como a conhecemos e entendemos hoje, só apareceu no final do século XIX. Começamos, portanto, nossa busca para compreender limites, como fizeram nossos ancestrais matemáticos, usando uma abordagem intuitiva. No final deste capítulo, munidos de uma compreensão conceitual de limites, examinamos a definição formal de um limite.
 
-We begin our exploration of limits by taking a look at the graphs of the functions
+Começamos nossa exploração de limites observando os gráficos das funções
 
 $$
-f(x) = \frac{x^{2} - 4}{x - 2},\ g(x) = \frac{\left| {x - 2} \right|}{x - 2},\ \text{and}\ h(x) = \frac{1}{\left( {x - 2} \right)^{2}},
+f(x) = \frac{x^{2} - 4}{x - 2},\ g(x) = \frac{\left| {x - 2} \right|}{x - 2},\ \text{e}\ h(x) = \frac{1}{\left( {x - 2} \right)^{2}},
 $$
 
-which are shown in Figure 2.12. In particular, let’s focus our attention on the behavior of each graph at and around $x = 2.$
+que são mostrados na Figura 2.12. Em particular, vamos concentrar nossa atenção no comportamento de cada gráfico em e ao redor de $x = 2.$
 
-![These graphs show the behavior of three different functions around x = 2.](/diagrams/calculus/limit-behavior.svg)
+![Estes gráficos mostram o comportamento de três funções diferentes ao redor de x = 2.](/diagrams/calculus/limit-behavior.svg)
 
-*Figure 2.12 These graphs show the behavior of three different functions around $x = 2.$*
+*Figura 2.12 Estes gráficos mostram o comportamento de três funções diferentes ao redor de $x = 2.$*
 
-Each of the three functions is undefined at $x = 2,$ but if we make this statement and no other, we give a very incomplete picture of how each function behaves in the vicinity of $x = 2.$ To express the behavior of each graph in the vicinity of 2 more completely, we need to introduce the concept of a limit.
+Cada uma das três funções é indefinida em $x = 2,$ mas se fizermos essa afirmação e nenhuma outra, damos um quadro muito incompleto de como cada função se comporta nas proximidades de $x = 2.$ Para expressar o comportamento de cada gráfico nas proximidades de 2 de forma mais completa, precisamos introduzir o conceito de limite.
 
-### Intuitive Definition of a Limit
+### Definição Intuitiva de um Limite
 
-Let’s first take a closer look at how the function $f(x) = {{(x^{2} - 4)}\text{/}{(x - 2)}}$ behaves around $x = 2$ in Figure 2.12. As the values of *x* approach 2 from either side of 2, the values of $y = f(x)$ approach 4. Mathematically, we say that the limit of $f(x)$ as *x* approaches 2 is 4. Symbolically, we express this limit as
+Vamos primeiro examinar mais de perto como a função $f(x) = {{(x^{2} - 4)}\text{/}{(x - 2)}}$ se comporta ao redor de $x = 2$ na Figura 2.12. À medida que os valores de *x* se aproximam de 2 por qualquer lado de 2, os valores de $y = f(x)$ se aproximam de 4. Matematicamente, dizemos que o limite de $f(x)$ quando *x* se aproxima de 2 é 4. Simbolicamente, expressamos esse limite como
 
 $$
 \underset{x\rightarrow 2}{\text{lim}}f(x) = 4.
 $$
 
-From this very brief informal look at one limit, let’s start to develop an intuitive definition of the limit. We can think of the limit of a function at a number *a* as being the one real number *L* that the functional values approach as the *x*-values approach *a,* provided such a real number *L* exists. Stated more carefully, we have the following definition:
+A partir dessa breve olhada informal em um limite, vamos começar a desenvolver uma definição intuitiva do limite. Podemos pensar no limite de uma função em um número *a* como sendo o único número real *L* do qual os valores funcionais se aproximam à medida que os valores de *x* se aproximam de *a,* desde que tal número real *L* exista. Dito com mais cuidado, temos a seguinte definição:
 
-### Definition
+### Definição
 
-Let $f(x)$ be a function defined at all values in an open interval containing *a*, with the possible exception of *a* itself, and let *L* be a real number. If *all* values of the function $f(x)$ approach the real number *L* as the values of $x\left( {\neq a} \right)$ approach the number *a*, then we say that the limit of $f(x)$ as *x* approaches *a* is *L*. (More succinct, as *x* gets closer to *a*, $f(x)$ gets closer and stays close to *L*.) Symbolically, we express this idea as
+Seja $f(x)$ uma função definida em todos os valores de um intervalo aberto contendo *a*, com a possível exceção do próprio *a*, e seja *L* um número real. Se *todos* os valores da função $f(x)$ se aproximam do número real *L* à medida que os valores de $x\left( {\neq a} \right)$ se aproximam do número *a*, então dizemos que o limite de $f(x)$ quando *x* se aproxima de *a* é *L*. (De forma mais sucinta, à medida que *x* se aproxima de *a*, $f(x)$ se aproxima e permanece próximo de *L*.) Simbolicamente, expressamos essa ideia como
 
 $$
 \underset{x\rightarrow a}{\text{lim}}f(x) = L.
@@ -48,118 +48,118 @@ $$
 
 (2.3)
 
-We can estimate limits by constructing tables of functional values and by looking at their graphs. This process is described in the following Problem-Solving Strategy.
+Podemos estimar limites construindo tabelas de valores funcionais e observando seus gráficos. Esse processo é descrito na seguinte Estratégia de Resolução de Problemas.
 
-### Problem-Solving Strategy
+### Estratégia de Resolução de Problemas
 
-#### Evaluating a Limit Using a Table of Functional Values
+#### Calculando um Limite Usando uma Tabela de Valores Funcionais
 
-1.  To evaluate $\underset{x\rightarrow a}{\text{lim}}f(x),$ we begin by completing a table of functional values. We should choose two sets of *x*-values, one set of values approaching *a* and less than *a*, and another set of values approaching *a* and greater than *a*. Table 2.1 demonstrates what your tables might look like.  
+1.  Para calcular $\underset{x\rightarrow a}{\text{lim}}f(x),$ começamos completando uma tabela de valores funcionais. Devemos escolher dois conjuntos de valores de *x*, um conjunto de valores que se aproximam de *a* e são menores que *a*, e outro conjunto de valores que se aproximam de *a* e são maiores que *a*. A Tabela 2.1 demonstra como suas tabelas podem ser.  
     | *x* | $f(x)$ |  | *x* | $f(x)$ |
     |----|----|----|----|----|
-    | $a - 0.1$ | $f\left( {a - 0.1} \right)$ |  | $a + 0.1$ | $f\left( {a + 0.1} \right)$ |
-    | $a - 0.01$ | $f\left( {a - 0.01} \right)$ |  | $a + 0.01$ | $f\left( {a + 0.01} \right)$ |
-    | $a - 0.001$ | $f\left( {a - 0.001} \right)$ |  | $a + 0.001$ | $f\left( {a + 0.001} \right)$ |
-    | $a - 0.0001$ | $f\left( {a - 0.0001} \right)$ |  | $a + 0.0001$ | $f\left( {a + 0.0001} \right)$ |
-    | Use additional values as necessary. |  |  | Use additional values as necessary. |  |
+    | $a - 0,1$ | $f\left( {a - 0,1} \right)$ |  | $a + 0,1$ | $f\left( {a + 0,1} \right)$ |
+    | $a - 0,01$ | $f\left( {a - 0,01} \right)$ |  | $a + 0,01$ | $f\left( {a + 0,01} \right)$ |
+    | $a - 0,001$ | $f\left( {a - 0,001} \right)$ |  | $a + 0,001$ | $f\left( {a + 0,001} \right)$ |
+    | $a - 0,0001$ | $f\left( {a - 0,0001} \right)$ |  | $a + 0,0001$ | $f\left( {a + 0,0001} \right)$ |
+    | Use valores adicionais conforme necessário. |  |  | Use valores adicionais conforme necessário. |  |
 
-    Table 2.1 Table of Functional Values for $\underset{x\rightarrow a}{\text{lim}}f(x)$
-2.  Next, let’s look at the values in each of the $f(x)$ columns and determine whether the values seem to be approaching a single value as we move down each column. In our columns, we look at the sequence $f\left( {a - 0.1} \right),f\left( {a - 0.01} \right),f\left( {a - 0.001} \right).,f\left( {a - 0.0001} \right),$ and so on, and $f\left( {a + 0.1} \right),f\left( {a + 0.01} \right),f\left( {a + 0.001} \right),f\left( {a + 0.0001} \right),$ and so on. (*Note*: Although we have chosen the *x*-values $a \pm 0.1,a \pm 0.01,a \pm 0.001,a \pm 0.0001,$ and so forth, and these values will probably work nearly every time, on very rare occasions we may need to modify our choices.)
-3.  If both columns approach a common *y*-value *L*, we state $\underset{x\rightarrow a}{\text{lim}}f(x) = L.$ We can use the following strategy to confirm the result obtained from the table or as an alternative method for estimating a limit.
-4.  Using a graphing calculator or computer software that allows us to graph functions, we can plot the function $f(x),$ making sure the functional values of $f(x)$ for *x*-values near *a* are in our window. We can use the trace feature to move along the graph of the function and watch the *y*-value readout as the *x*-values approach *a*. If the *y*-values approach *L* as our *x*-values approach *a* from both directions, then $\underset{x\rightarrow a}{\text{lim}}f(x) = L.$ We may need to zoom in on our graph and repeat this process several times.
+    Tabela 2.1 Tabela de Valores Funcionais para $\underset{x\rightarrow a}{\text{lim}}f(x)$
+2.  Em seguida, vamos observar os valores em cada uma das colunas $f(x)$ e determinar se os valores parecem se aproximar de um único valor à medida que descemos cada coluna. Em nossas colunas, observamos a sequência $f\left( {a - 0,1} \right),f\left( {a - 0,01} \right),f\left( {a - 0,001} \right).,f\left( {a - 0,0001} \right),$ e assim por diante, e $f\left( {a + 0,1} \right),f\left( {a + 0,01} \right),f\left( {a + 0,001} \right),f\left( {a + 0,0001} \right),$ e assim por diante. (*Observação*: Embora tenhamos escolhido os valores de *x* $a \pm 0,1,a \pm 0,01,a \pm 0,001,a \pm 0,0001,$ e assim por diante, e esses valores provavelmente funcionarão quase sempre, em ocasiões muito raras podemos precisar modificar nossas escolhas.)
+3.  Se ambas as colunas se aproximam de um valor comum de *y* *L*, declaramos $\underset{x\rightarrow a}{\text{lim}}f(x) = L.$ Podemos usar a seguinte estratégia para confirmar o resultado obtido da tabela ou como um método alternativo para estimar um limite.
+4.  Usando uma calculadora gráfica ou software de computador que nos permita traçar funções, podemos plotar a função $f(x),$ garantindo que os valores funcionais de $f(x)$ para valores de *x* próximos de *a* estejam em nossa janela. Podemos usar o recurso de rastreamento para percorrer o gráfico da função e observar a leitura do valor de *y* à medida que os valores de *x* se aproximam de *a*. Se os valores de *y* se aproximam de *L* à medida que nossos valores de *x* se aproximam de *a* por ambas as direções, então $\underset{x\rightarrow a}{\text{lim}}f(x) = L.$ Podemos precisar ampliar nosso gráfico e repetir esse processo várias vezes.
 
-We apply this Problem-Solving Strategy to compute a limit in Example 2.4.
+Aplicamos essa Estratégia de Resolução de Problemas para calcular um limite no Exemplo 2.4.
 
-### Example 2.4
+### Exemplo 2.4
 
-#### Evaluating a Limit Using a Table of Functional Values 1
+#### Calculando um Limite Usando uma Tabela de Valores Funcionais 1
 
-Evaluate $\underset{x\rightarrow 0}{\text{lim}}\frac{\text{sin} x}{x}$ using a table of functional values.
+Calcule $\underset{x\rightarrow 0}{\text{lim}}\frac{\text{sen} x}{x}$ usando uma tabela de valores funcionais.
 
-#### Solution
+#### Solução
 
-We have calculated the values of $f(x) = {{(\text{sin} x)}\text{/}x}$ for the values of *x* listed in Table 2.2.
+Calculamos os valores de $f(x) = {{(\text{sen} x)}\text{/}x}$ para os valores de *x* listados na Tabela 2.2.
 
-| *x* | $\frac{\text{sin} x}{x}$ |  | *x* | $\frac{\text{sin} x}{x}$ |
+| *x* | $\frac{\text{sen} x}{x}$ |  | *x* | $\frac{\text{sen} x}{x}$ |
 |----|----|----|----|----|
-| −0.1 | 0.998334166468 |  | 0.1 | 0.998334166468 |
-| −0.01 | 0.999983333417 |  | 0.01 | 0.999983333417 |
-| −0.001 | 0.999999833333 |  | 0.001 | 0.999999833333 |
-| −0.0001 | 0.999999998333 |  | 0.0001 | 0.999999998333 |
+| −0,1 | 0,998334166468 |  | 0,1 | 0,998334166468 |
+| −0,01 | 0,999983333417 |  | 0,01 | 0,999983333417 |
+| −0,001 | 0,999999833333 |  | 0,001 | 0,999999833333 |
+| −0,0001 | 0,999999998333 |  | 0,0001 | 0,999999998333 |
 
-Table 2.2 Table of Functional Values for $\underset{x\rightarrow 0}{\text{lim}}\frac{\text{sin} x}{x}$
+Tabela 2.2 Tabela de Valores Funcionais para $\underset{x\rightarrow 0}{\text{lim}}\frac{\text{sen} x}{x}$
 
-*Note*: The values in this table were obtained using a calculator and using all the places given in the calculator output.
+*Observação*: Os valores nesta tabela foram obtidos usando uma calculadora e usando todas as casas fornecidas na saída da calculadora.
 
-As we read down each $\frac{\left( {\text{sin} x} \right)}{x}$ column, we see that the values in each column appear to be approaching one. Thus, it is fairly reasonable to conclude that $\underset{x\rightarrow 0}{\text{lim}}\frac{\text{sin} x}{x} = 1.$ A calculator or computer-generated graph of $f(x) = \frac{\left( {\text{sin} x} \right)}{x}$ would be similar to that shown in Figure 2.13, and it confirms our estimate.
+À medida que lemos cada coluna $\frac{\left( {\text{sen} x} \right)}{x}$, vemos que os valores em cada coluna parecem se aproximar de um. Assim, é bastante razoável concluir que $\underset{x\rightarrow 0}{\text{lim}}\frac{\text{sen} x}{x} = 1.$ Um gráfico gerado por calculadora ou computador de $f(x) = \frac{\left( {\text{sen} x} \right)}{x}$ seria semelhante ao mostrado na Figura 2.13, e confirma nossa estimativa.
 
-![The graph of f(x) = (sin x)/x confirms the estimate from Table 2.2.](/diagrams/calculus/sine-over-x.svg)
+![O gráfico de f(x) = (sen x)/x confirma a estimativa da Tabela 2.2.](/diagrams/calculus/sine-over-x.svg)
 
-*Figure 2.13 The graph of $f(x) = {{(\text{sin} x)}\text{/}x}$ confirms the estimate from Table 2.2.*
+*Figura 2.13 O gráfico de $f(x) = {{(\text{sen} x)}\text{/}x}$ confirma a estimativa da Tabela 2.2.*
 
-### Example 2.5
+### Exemplo 2.5
 
-#### Evaluating a Limit Using a Table of Functional Values 2
+#### Calculando um Limite Usando uma Tabela de Valores Funcionais 2
 
-Evaluate $\underset{x\rightarrow 4}{\text{lim}}\frac{\sqrt{x} - 2}{x - 4}$ using a table of functional values.
+Calcule $\underset{x\rightarrow 4}{\text{lim}}\frac{\sqrt{x} - 2}{x - 4}$ usando uma tabela de valores funcionais.
 
-#### Solution
+#### Solução
 
-As before, we use a table, in this case, Table 2.3, to list the values of the function for the given values of *x*.
+Como antes, usamos uma tabela, neste caso, a Tabela 2.3, para listar os valores da função para os valores dados de *x*.
 
 | *x* | $\frac{\sqrt{x} - 2}{x - 4}$ |  | *x* | $\frac{\sqrt{x} - 2}{x - 4}$ |
 |----|----|----|----|----|
-| 3.9 | 0.251582341869 |  | 4.1 | 0.248456731317 |
-| 3.99 | 0.25015644562 |  | 4.01 | 0.24984394501 |
-| 3.999 | 0.250015627 |  | 4.001 | 0.249984377 |
-| 3.9999 | 0.250001563 |  | 4.0001 | 0.249998438 |
-| 3.99999 | 0.25000016 |  | 4.00001 | 0.24999984 |
+| 3,9 | 0,251582341869 |  | 4,1 | 0,248456731317 |
+| 3,99 | 0,25015644562 |  | 4,01 | 0,24984394501 |
+| 3,999 | 0,250015627 |  | 4,001 | 0,249984377 |
+| 3,9999 | 0,250001563 |  | 4,0001 | 0,249998438 |
+| 3,99999 | 0,25000016 |  | 4,00001 | 0,24999984 |
 
-Table 2.3 Table of Functional Values for $\underset{x\rightarrow 4}{\text{lim}}\frac{\sqrt{x} - 2}{x - 4}$
+Tabela 2.3 Tabela de Valores Funcionais para $\underset{x\rightarrow 4}{\text{lim}}\frac{\sqrt{x} - 2}{x - 4}$
 
-After inspecting this table, we see that the functional values less than 4 appear to be decreasing toward 0.25 whereas the functional values greater than 4 appear to be increasing toward 0.25. We conclude that $\underset{x\rightarrow 4}{\text{lim}}\frac{\sqrt{x} - 2}{x - 4} = 0.25.$ We confirm this estimate using the graph of $f(x) = \frac{\sqrt{x} - 2}{x - 4}$ shown in Figure 2.14.
+Após inspecionar esta tabela, vemos que os valores funcionais menores que 4 parecem estar diminuindo em direção a 0,25, enquanto os valores funcionais maiores que 4 parecem estar aumentando em direção a 0,25. Concluímos que $\underset{x\rightarrow 4}{\text{lim}}\frac{\sqrt{x} - 2}{x - 4} = 0,25.$ Confirmamos essa estimativa usando o gráfico de $f(x) = \frac{\sqrt{x} - 2}{x - 4}$ mostrado na Figura 2.14.
 
-![The graph of f(x) = (sqrt(x) - 2)/(x - 4) confirms the estimate from Table 2.3.](/diagrams/calculus/radical-over-x.svg)
+![O gráfico de f(x) = (sqrt(x) - 2)/(x - 4) confirma a estimativa da Tabela 2.3.](/diagrams/calculus/radical-over-x.svg)
 
-*Figure 2.14 The graph of $f(x) = \frac{\sqrt{x} - 2}{x - 4}$ confirms the estimate from Table 2.3.*
+*Figura 2.14 O gráfico de $f(x) = \frac{\sqrt{x} - 2}{x - 4}$ confirma a estimativa da Tabela 2.3.*
 
-### Checkpoint 2.4
+### Ponto de Verificação 2.4
 
-Estimate $\underset{x\rightarrow 1}{\text{lim}}\frac{\frac{1}{x} - 1}{x - 1}$ using a table of functional values. Use a graph to confirm your estimate.
+Estime $\underset{x\rightarrow 1}{\text{lim}}\frac{\frac{1}{x} - 1}{x - 1}$ usando uma tabela de valores funcionais. Use um gráfico para confirmar sua estimativa.
 
-At this point, we see from Example 2.4 and Example 2.5 that it may be just as easy, if not easier, to estimate a limit of a function by inspecting its graph as it is to estimate the limit by using a table of functional values. In Example 2.6, we evaluate a limit exclusively by looking at a graph rather than by using a table of functional values.
+Neste ponto, vemos pelos Exemplos 2.4 e 2.5 que pode ser igualmente fácil, se não mais fácil, estimar o limite de uma função inspecionando seu gráfico do que estimar o limite usando uma tabela de valores funcionais. No Exemplo 2.6, calculamos um limite exclusivamente observando um gráfico, em vez de usar uma tabela de valores funcionais.
 
-### Example 2.6
+### Exemplo 2.6
 
-#### Evaluating a Limit Using a Graph
+#### Calculando um Limite Usando um Gráfico
 
-For $g(x)$ shown in Figure 2.15, evaluate $\underset{x\rightarrow-1}{\text{lim}}g(x).$
+Para $g(x)$ mostrado na Figura 2.15, calcule $\underset{x\rightarrow-1}{\text{lim}}g(x).$
 
-![The graph of g(x) includes one value not on a smooth curve.](/diagrams/calculus/one-value-off-the-curve.svg)
+![O gráfico de g(x) inclui um valor que não está em uma curva suave.](/diagrams/calculus/one-value-off-the-curve.svg)
 
-*Figure 2.15 The graph of $g(x)$ includes one value not on a smooth curve.*
+*Figura 2.15 O gráfico de $g(x)$ inclui um valor que não está em uma curva suave.*
 
-#### Solution
+#### Solução
 
-Despite the fact that $g(-1) = 4,$ as the *x*-values approach −1 from either side, the $g(x)$ values approach 3. Therefore, $\underset{x\rightarrow-1}{\text{lim}}g(x) = 3.$ Note that we can determine this limit without even knowing the algebraic expression of the function.
+Apesar do fato de que $g(-1) = 4,$ à medida que os valores de *x* se aproximam de −1 por qualquer lado, os valores de $g(x)$ se aproximam de 3. Portanto, $\underset{x\rightarrow-1}{\text{lim}}g(x) = 3.$ Observe que podemos determinar esse limite sem sequer conhecer a expressão algébrica da função.
 
-Based on Example 2.6, we make the following observation: It is possible for the limit of a function to exist at a point, and for the function to be defined at this point, but the limit of the function and the value of the function at the point may be different.
+Com base no Exemplo 2.6, fazemos a seguinte observação: É possível que o limite de uma função exista em um ponto, e que a função esteja definida nesse ponto, mas o limite da função e o valor da função no ponto podem ser diferentes.
 
-### Checkpoint 2.5
+### Ponto de Verificação 2.5
 
-Use the graph of $h(x)$ in Figure 2.16 to evaluate $\underset{x\rightarrow 2}{\text{lim}}h(x),$ if possible.
+Use o gráfico de $h(x)$ na Figura 2.16 para calcular $\underset{x\rightarrow 2}{\text{lim}}h(x),$ se possível.
 
-![A graph of the function h(x), which is a parabola graphed over [-2.5, 5]. There is an open circle where the vertex should be at the point (2,-1).](/diagrams/calculus/missing-vertex.svg)
+![Um gráfico da função h(x), que é uma parábola traçada em [-2,5, 5]. Há um círculo aberto onde o vértice deveria estar no ponto (2,-1).](/diagrams/calculus/missing-vertex.svg)
 
-*Figure 2.16*
+*Figura 2.16*
 
-Looking at a table of functional values or looking at the graph of a function provides us with useful insight into the value of the limit of a function at a given point. However, these techniques rely too much on guesswork. We eventually need to develop alternative methods of evaluating limits. These new methods are more algebraic in nature and we explore them in the next section; however, at this point we introduce two special limits that are foundational to the techniques to come.
+Observar uma tabela de valores funcionais ou observar o gráfico de uma função nos fornece uma visão útil sobre o valor do limite de uma função em um dado ponto. No entanto, essas técnicas dependem demais de suposições. Eventualmente, precisamos desenvolver métodos alternativos de calcular limites. Esses novos métodos são mais algébricos por natureza e os exploramos na próxima seção; no entanto, neste ponto introduzimos dois limites especiais que são fundamentais para as técnicas que virão.
 
-### Theorem 2.1
+### Teorema 2.1
 
-#### Two Important Limits
+#### Dois Limites Importantes
 
-Let *a* be a real number and *c* be a constant.
+Seja *a* um número real e *c* uma constante.
 
 1.  
     ``` math
@@ -172,90 +172,90 @@ Let *a* be a real number and *c* be a constant.
     ```
     (2.5)
 
-We can make the following observations about these two limits.
+Podemos fazer as seguintes observações sobre esses dois limites.
 
-1.  For the first limit, observe that as *x* approaches *a*, so does $f(x),$ because $f(x) = x.$ Consequently, $\underset{x\rightarrow a}{\text{lim}}x = a.$
-2.  For the second limit, consider Table 2.4.
+1.  Para o primeiro limite, observe que à medida que *x* se aproxima de *a*, $f(x)$ também se aproxima, porque $f(x) = x.$ Consequentemente, $\underset{x\rightarrow a}{\text{lim}}x = a.$
+2.  Para o segundo limite, considere a Tabela 2.4.
 
 | *x*            | $f(x) = c$ |     | *x*            | $f(x) = c$ |
 |----------------|--------------|-----|----------------|--------------|
-| $a - 0.1$    | *c*          |     | $a + 0.1$    | *c*          |
-| $a - 0.01$   | *c*          |     | $a + 0.01$   | *c*          |
-| $a - 0.001$  | *c*          |     | $a + 0.001$  | *c*          |
-| $a - 0.0001$ | *c*          |     | $a + 0.0001$ | *c*          |
+| $a - 0,1$    | *c*          |     | $a + 0,1$    | *c*          |
+| $a - 0,01$   | *c*          |     | $a + 0,01$   | *c*          |
+| $a - 0,001$  | *c*          |     | $a + 0,001$  | *c*          |
+| $a - 0,0001$ | *c*          |     | $a + 0,0001$ | *c*          |
 
-Table 2.4 Table of Functional Values for $\underset{x\rightarrow a}{\text{lim}}c = c$
+Tabela 2.4 Tabela de Valores Funcionais para $\underset{x\rightarrow a}{\text{lim}}c = c$
 
-Observe that for all values of *x* (regardless of whether they are approaching *a*), the values $f(x)$ remain constant at *c*. We have no choice but to conclude $\underset{x\rightarrow a}{\text{lim}}c = c.$
+Observe que para todos os valores de *x* (independentemente de estarem se aproximando de *a*), os valores $f(x)$ permanecem constantes em *c*. Não temos escolha a não ser concluir $\underset{x\rightarrow a}{\text{lim}}c = c.$
 
-### The Existence of a Limit
+### A Existência de um Limite
 
-As we consider the limit in the next example, keep in mind that for the limit of a function to exist at a point, the functional values must approach a single real-number value at that point. If the functional values do not approach a single value, then the limit does not exist.
+Ao considerarmos o limite no próximo exemplo, tenha em mente que, para o limite de uma função existir em um ponto, os valores funcionais devem se aproximar de um único valor real nesse ponto. Se os valores funcionais não se aproximam de um único valor, então o limite não existe.
 
-### Example 2.7
+### Exemplo 2.7
 
-#### Evaluating a Limit That Fails to Exist
+#### Calculando um Limite que Não Existe
 
-Evaluate $\underset{x\rightarrow 0}{\text{lim}}\text{sin}\left( {1\text{/}\textit{x}} \right)$ using a table of values.
+Calcule $\underset{x\rightarrow 0}{\text{lim}}\text{sen}\left( {1\text{/}\textit{x}} \right)$ usando uma tabela de valores.
 
-#### Solution
+#### Solução
 
-Table 2.5 lists values for the function $\text{sin}({1\text{/}{x)}}$ for the given values of *x*.
+A Tabela 2.5 lista valores para a função $\text{sen}({1\text{/}{x)}}$ para os valores dados de *x*.
 
-| *x* | $\text{sin}\left( \frac{1}{x} \right)$ |  | *x* | $\text{sin}\left( \frac{1}{x} \right)$ |
+| *x* | $\text{sen}\left( \frac{1}{x} \right)$ |  | *x* | $\text{sen}\left( \frac{1}{x} \right)$ |
 |----|----|----|----|----|
-| −0.1 | 0.544021110889 |  | 0.1 | −0.544021110889 |
-| −0.01 | 0.50636564111 |  | 0.01 | −0.50636564111 |
-| −0.001 | −0.8268795405312 |  | 0.001 | 0.826879540532 |
-| −0.0001 | 0.305614388888 |  | 0.0001 | −0.305614388888 |
-| −0.00001 | −0.035748797987 |  | 0.00001 | 0.035748797987 |
-| −0.000001 | 0.349993504187 |  | 0.000001 | −0.349993504187 |
+| −0,1 | 0,544021110889 |  | 0,1 | −0,544021110889 |
+| −0,01 | 0,50636564111 |  | 0,01 | −0,50636564111 |
+| −0,001 | −0,8268795405312 |  | 0,001 | 0,826879540532 |
+| −0,0001 | 0,305614388888 |  | 0,0001 | −0,305614388888 |
+| −0,00001 | −0,035748797987 |  | 0,00001 | 0,035748797987 |
+| −0,000001 | 0,349993504187 |  | 0,000001 | −0,349993504187 |
 
-Table 2.5 Table of Functional Values for $\underset{x\rightarrow 0}{\text{lim}}\text{sin}\left( \frac{1}{x} \right)$
+Tabela 2.5 Tabela de Valores Funcionais para $\underset{x\rightarrow 0}{\text{lim}}\text{sen}\left( \frac{1}{x} \right)$
 
-After examining the table of functional values, we can see that the *y*-values do not seem to approach any one single value. It appears the limit does not exist. Before drawing this conclusion, let’s take a more systematic approach. Take the following sequence of *x*-values approaching 0:
+Após examinar a tabela de valores funcionais, podemos ver que os valores de *y* não parecem se aproximar de nenhum valor único. Parece que o limite não existe. Antes de tirar essa conclusão, vamos adotar uma abordagem mais sistemática. Tome a seguinte sequência de valores de *x* se aproximando de 0:
 
 $$
 \frac{2}{\pi},\frac{2}{3\pi},\frac{2}{5\pi},\frac{2}{7\pi},\frac{2}{9\pi},\frac{2}{11\pi}\text{,….}
 $$
 
-The corresponding *y*-values are
+Os valores correspondentes de *y* são
 
 $$
 1,-1,1,-1,1,-1\text{,….}
 $$
 
-At this point we can indeed conclude that $\underset{x\rightarrow 0}{\text{lim}}\text{sin}\left( {1\text{/}\textit{x}} \right)$ does not exist. (Mathematicians frequently abbreviate “does not exist” as DNE. Thus, we would write $\underset{x\rightarrow 0}{\text{lim}}\text{sin}\left( {1\text{/}\textit{x}} \right)$ DNE.) The graph of $f(x) = \text{sin}\left( {1\text{/}x} \right)$ is shown in Figure 2.17 and it gives a clearer picture of the behavior of $\text{sin}({1\text{/}{x)}}$ as *x* approaches 0. You can see that $\text{sin}({1\text{/}{\textit{x})}}$ oscillates ever more wildly between −1 and 1 as *x* approaches 0.
+Neste ponto, podemos de fato concluir que $\underset{x\rightarrow 0}{\text{lim}}\text{sen}\left( {1\text{/}\textit{x}} \right)$ não existe. (Os matemáticos frequentemente abreviam "não existe" como DNE. Assim, escreveríamos $\underset{x\rightarrow 0}{\text{lim}}\text{sen}\left( {1\text{/}\textit{x}} \right)$ DNE.) O gráfico de $f(x) = \text{sen}\left( {1\text{/}x} \right)$ é mostrado na Figura 2.17 e dá uma imagem mais clara do comportamento de $\text{sen}({1\text{/}{x)}}$ à medida que *x* se aproxima de 0. Você pode ver que $\text{sen}({1\text{/}{\textit{x})}}$ oscila cada vez mais violentamente entre −1 e 1 à medida que *x* se aproxima de 0.
 
-![The graph of f(x) = sin(1/x) oscillates rapidly between −1 and 1 as *x* approaches 0.](/diagrams/calculus/oscillation.svg)
+![O gráfico de f(x) = sen(1/x) oscila rapidamente entre −1 e 1 à medida que *x* se aproxima de 0.](/diagrams/calculus/oscillation.svg)
 
-*Figure 2.17 The graph of $f(x) = \text{sin}({1\text{/}{x)}}$ oscillates rapidly between −1 and 1 as *x* approaches 0.*
+*Figura 2.17 O gráfico de $f(x) = \text{sen}({1\text{/}{x)}}$ oscila rapidamente entre −1 e 1 à medida que *x* se aproxima de 0.*
 
-### Checkpoint 2.6
+### Ponto de Verificação 2.6
 
-Use a table of functional values to evaluate $\underset{x\rightarrow 2}{\text{lim}}\frac{\left| {x^{2} - 4} \right|}{x - 2},$ if possible.
+Use uma tabela de valores funcionais para calcular $\underset{x\rightarrow 2}{\text{lim}}\frac{\left| {x^{2} - 4} \right|}{x - 2},$ se possível.
 
-### One-Sided Limits
+### Limites Laterais
 
-Sometimes indicating that the limit of a function fails to exist at a point does not provide us with enough information about the behavior of the function at that particular point. To see this, we now revisit the function $g(x) = {\left| {x - 2} \right|\text{/}\left( {x - 2} \right)}$ introduced at the beginning of the section (see Figure 2.12(b)). As we pick values of *x* close to 2, $g(x)$ does not approach a single value, so the limit as *x* approaches 2 does not exist, that is, $\underset{x\rightarrow 2}{\text{lim}}g(x)$ DNE. However, this statement alone does not give us a complete picture of the behavior of the function around the *x*-value 2. To provide a more accurate description, we introduce the idea of a one-sided limit. For all values to the left of 2 (or *the negative side of* 2), $g(x) = -1.$ Thus, as *x* approaches 2 from the left, $g(x)$ approaches −1. Mathematically, we say that the limit as *x* approaches 2 from the left is −1. Symbolically, we express this idea as
+Às vezes, indicar que o limite de uma função não existe em um ponto não nos fornece informações suficientes sobre o comportamento da função nesse ponto específico. Para ver isso, revisitamos agora a função $g(x) = {\left| {x - 2} \right|\text{/}\left( {x - 2} \right)}$ introduzida no início da seção (veja a Figura 2.12(b)). À medida que escolhemos valores de *x* próximos de 2, $g(x)$ não se aproxima de um único valor, então o limite quando *x* se aproxima de 2 não existe, ou seja, $\underset{x\rightarrow 2}{\text{lim}}g(x)$ DNE. No entanto, essa afirmação sozinha não nos dá um quadro completo do comportamento da função ao redor do valor de *x* 2. Para fornecer uma descrição mais precisa, introduzimos a ideia de limite lateral. Para todos os valores à esquerda de 2 (ou *o lado negativo de* 2), $g(x) = -1.$ Assim, à medida que *x* se aproxima de 2 pela esquerda, $g(x)$ se aproxima de −1. Matematicamente, dizemos que o limite quando *x* se aproxima de 2 pela esquerda é −1. Simbolicamente, expressamos essa ideia como
 
 $$
 \underset{x\rightarrow 2^{-}}{\text{lim}}g(x) = -1.
 $$
 
-Similarly, as *x* approaches 2 from the right (or *from the positive side*), $g(x)$ approaches 1. Symbolically, we express this idea as
+Da mesma forma, à medida que *x* se aproxima de 2 pela direita (ou *pelo lado positivo*), $g(x)$ se aproxima de 1. Simbolicamente, expressamos essa ideia como
 
 $$
 \underset{x\rightarrow 2^{+}}{\text{lim}}g(x) = 1.
 $$
 
-We can now present an informal definition of one-sided limits.
+Podemos agora apresentar uma definição informal de limites laterais.
 
-### Definition
+### Definição
 
-We define two types of **one-sided limits**.
+Definimos dois tipos de **limites laterais**.
 
-*Limit from the left:* Let $f(x)$ be a function defined at all values in an open interval of the form (*c*, *a*), and let *L* be a real number. If the values of the function $f(x)$ approach the real number *L* as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that *L* is the limit of $f(x)$ as *x* approaches a from the left. Symbolically, we express this idea as
+*Limite pela esquerda:* Seja $f(x)$ uma função definida em todos os valores de um intervalo aberto da forma (*c*, *a*), e seja *L* um número real. Se os valores da função $f(x)$ se aproximam do número real *L* à medida que os valores de *x* (onde $x < \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que *L* é o limite de $f(x)$ quando *x* se aproxima de a pela esquerda. Simbolicamente, expressamos essa ideia como
 
 $$
 \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = L.
@@ -263,7 +263,7 @@ $$
 
 (2.6)
 
-*Limit from the right:* Let $f(x)$ be a function defined at all values in an open interval of the form $\left( {a,c} \right),$ and let *L* be a real number. If the values of the function $f(x)$ approach the real number L as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that *L* is the limit of $f(x)$ as *x* approaches *a* from the right. Symbolically, we express this idea as
+*Limite pela direita:* Seja $f(x)$ uma função definida em todos os valores de um intervalo aberto da forma $\left( {a,c} \right),$ e seja *L* um número real. Se os valores da função $f(x)$ se aproximam do número real L à medida que os valores de *x* (onde $x > \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que *L* é o limite de $f(x)$ quando *x* se aproxima de *a* pela direita. Simbolicamente, expressamos essa ideia como
 
 $$
 \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = L.
@@ -271,302 +271,302 @@ $$
 
 (2.7)
 
-### Example 2.8
+### Exemplo 2.8
 
-#### Evaluating One-Sided Limits
+#### Calculando Limites Laterais
 
-For the function \$f(x) = \begin{cases}
-{x + 1} & {\text{if}\ x < 2} \\
-{x^{2} - 4} & {\text{if}\ x \geq 2}
-\end{cases},\$ evaluate each of the following limits.
+Para a função \$f(x) = \begin{cases}
+{x + 1} & {\text{se}\ x < 2} \\
+{x^{2} - 4} & {\text{se}\ x \geq 2}
+\end{cases},\$ calcule cada um dos seguintes limites.
 
 1.  $\underset{x\rightarrow 2^{-}}{\text{lim}}f(x)$
 2.  $\underset{x\rightarrow 2^{+}}{\text{lim}}f(x)$
 
-#### Solution
+#### Solução
 
-We can use tables of functional values again Table 2.6. Observe that for values of *x* less than 2, we use $f(x) = x + 1$ and for values of *x* greater than 2, we use $f(x) = x^{2} - 4.$
+Podemos usar tabelas de valores funcionais novamente, Tabela 2.6. Observe que para valores de *x* menores que 2, usamos $f(x) = x + 1$ e para valores de *x* maiores que 2, usamos $f(x) = x^{2} - 4.$
 
 | *x*     | $f(x) = x + 1$ |     | *x*     | $f(x) = x^{2}-4$ |
 |---------|------------------|-----|---------|--------------------|
-| 1.9     | 2.9              |     | 2.1     | 0.41               |
-| 1.99    | 2.99             |     | 2.01    | 0.0401             |
-| 1.999   | 2.999            |     | 2.001   | 0.004001           |
-| 1.9999  | 2.9999           |     | 2.0001  | 0.00040001         |
-| 1.99999 | 2.99999          |     | 2.00001 | 0.0000400001       |
+| 1,9     | 2,9              |     | 2,1     | 0,41               |
+| 1,99    | 2,99             |     | 2,01    | 0,0401             |
+| 1,999   | 2,999            |     | 2,001   | 0,004001           |
+| 1,9999  | 2,9999           |     | 2,0001  | 0,00040001         |
+| 1,99999 | 2,99999          |     | 2,00001 | 0,0000400001       |
 
-Table 2.6 Table of Functional Values for \$f(x) = \left\{ \begin{array}{l}
-{x + 1\ \text{if}\ x < 2} \\
-{x^{2} - 4\ \text{if}\ x \geq 2}
+Tabela 2.6 Tabela de Valores Funcionais para \$f(x) = \left\{ \begin{array}{l}
+{x + 1\ \text{se}\ x < 2} \\
+{x^{2} - 4\ \text{se}\ x \geq 2}
 \end{array} \right.\$
 
-Based on this table, we can conclude that a. $\underset{x\rightarrow 2^{-}}{\text{lim}}f(x) = 3$ and b. $\underset{x\rightarrow 2^{+}}{\text{lim}}f(x) = 0.$ Therefore, the (two-sided) limit of $f(x)$ does not exist at $x = 2.$ Figure 2.18 shows a graph of $f(x)$ and reinforces our conclusion about these limits.
+Com base nesta tabela, podemos concluir que a. $\underset{x\rightarrow 2^{-}}{\text{lim}}f(x) = 3$ e b. $\underset{x\rightarrow 2^{+}}{\text{lim}}f(x) = 0.$ Portanto, o limite (bilateral) de $f(x)$ não existe em $x = 2.$ A Figura 2.18 mostra um gráfico de $f(x)$ e reforça nossa conclusão sobre esses limites.
 
-![The graph of the given piecewise function. The first piece is f(x) = x+1 if x < 2. The second piece is x^2 – 4 if x >= 2. The first piece is a line with x intercept at (-1, 0) and y intercept at (0,1). There is an open circle at (2,3), where the endpoint would be. The second piece is the right half of a parabola opening upward. The vertex at (2,0) is a solid circle.](/diagrams/calculus/piecewise-jump.svg)
+![O gráfico da função definida por partes dada. A primeira parte é f(x) = x+1 se x < 2. A segunda parte é x^2 – 4 se x >= 2. A primeira parte é uma reta com intercepto em x em (-1, 0) e intercepto em y em (0,1). Há um círculo aberto em (2,3), onde estaria o ponto final. A segunda parte é a metade direita de uma parábola voltada para cima. O vértice em (2,0) é um círculo sólido.](/diagrams/calculus/piecewise-jump.svg)
 
-*Figure 2.18 The graph of $f(x) = \left\{ \begin{matrix} {x + 1\ \text{if}\ x < 2} \\ {x^{2} - 4\ \text{if}\ x \geq 2} \end{matrix} \right.$ has a break at $x = 2.$*
+*Figura 2.18 O gráfico de $f(x) = \left\{ \begin{matrix} {x + 1\ \text{se}\ x < 2} \\ {x^{2} - 4\ \text{se}\ x \geq 2} \end{matrix} \right.$ tem uma quebra em $x = 2.$*
 
-### Checkpoint 2.7
+### Ponto de Verificação 2.7
 
-Use a table of functional values to estimate the following limits, if possible.
+Use uma tabela de valores funcionais para estimar os seguintes limites, se possível.
 
 1.  $\underset{x\rightarrow 2^{-}}{\text{lim}}\frac{\left| {x^{2} - 4} \right|}{x - 2}$
 2.  $\underset{x\rightarrow 2^{+}}{\text{lim}}\frac{\left| {x^{2} - 4} \right|}{x - 2}$
 
-Let us now consider the relationship between the limit of a function at a point and the limits from the right and left at that point. It seems clear that if the limit from the right and the limit from the left have a common value, then that common value is the limit of the function at that point. Similarly, if the limit from the left and the limit from the right take on different values, the limit of the function does not exist. These conclusions are summarized in Relating One-Sided and Two-Sided Limits.
+Vamos agora considerar a relação entre o limite de uma função em um ponto e os limites pela direita e pela esquerda nesse ponto. Parece claro que, se o limite pela direita e o limite pela esquerda têm um valor comum, então esse valor comum é o limite da função nesse ponto. Da mesma forma, se o limite pela esquerda e o limite pela direita assumem valores diferentes, o limite da função não existe. Essas conclusões estão resumidas em Relacionando Limites Laterais e Bilaterais.
 
-### Theorem 2.2
+### Teorema 2.2
 
-#### Relating One-Sided and Two-Sided Limits
+#### Relacionando Limites Laterais e Bilaterais
 
-Let $f(x)$ be a function defined at all values in an open interval containing *a*, with the possible exception of *a* itself, and let *L* be a real number. Then,
+Seja $f(x)$ uma função definida em todos os valores de um intervalo aberto contendo *a*, com a possível exceção do próprio *a*, e seja *L* um número real. Então,
 
 $$
-\underset{x\rightarrow a}{\text{lim}}f(x) = L\ \text{if and only if}\ \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = L\ \text{and}\ \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = L.
+\underset{x\rightarrow a}{\text{lim}}f(x) = L\ \text{se e somente se}\ \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = L\ \text{e}\ \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = L.
 $$
 
-### Infinite Limits
+### Limites Infinitos
 
-Evaluating the limit of a function at a point or evaluating the limit of a function from the right and left at a point helps us to characterize the behavior of a function around a given value. As we shall see, we can also describe the behavior of functions that do not have finite limits.
+Calcular o limite de uma função em um ponto ou calcular o limite de uma função pela direita e pela esquerda em um ponto nos ajuda a caracterizar o comportamento de uma função ao redor de um dado valor. Como veremos, também podemos descrever o comportamento de funções que não têm limites finitos.
 
-We now turn our attention to $h(x) = {1\text{/}{{(x - 2)}^{2},}}$ the third and final function introduced at the beginning of this section (see Figure 2.12(c)). From its graph we see that as the values of *x* approach 2, the values of $h(x) = {1\text{/}{(x - 2)}^{2}}$ become larger and larger and, in fact, become infinite. Mathematically, we say that the limit of $h(x)$ as *x* approaches 2 is positive infinity. Symbolically, we express this idea as
+Voltamos agora nossa atenção para $h(x) = {1\text{/}{{(x - 2)}^{2},}}$ a terceira e última função introduzida no início desta seção (veja a Figura 2.12(c)). A partir de seu gráfico, vemos que à medida que os valores de *x* se aproximam de 2, os valores de $h(x) = {1\text{/}{(x - 2)}^{2}}$ se tornam cada vez maiores e, de fato, se tornam infinitos. Matematicamente, dizemos que o limite de $h(x)$ quando *x* se aproxima de 2 é mais infinito. Simbolicamente, expressamos essa ideia como
 
 $$
 \underset{x\rightarrow 2}{\text{lim}}h(x) = \text{+}\infty.
 $$
 
-More generally, we define infinite limits as follows:
+De forma mais geral, definimos limites infinitos da seguinte forma:
 
-### Definition
+### Definição
 
-We define three types of **infinite limits**.
+Definimos três tipos de **limites infinitos**.
 
-*Infinite limits from the left:* Let $f(x)$ be a function defined at all values in an open interval of the form $\left( {b,a} \right).$
+*Limites infinitos pela esquerda:* Seja $f(x)$ uma função definida em todos os valores de um intervalo aberto da forma $\left( {b,a} \right).$
 
-1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the left is positive infinity and we write  
+1.  Se os valores de $f(x)$ aumentam sem limite à medida que os valores de *x* (onde $x < \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que o limite quando *x* se aproxima de *a* pela esquerda é mais infinito e escrevemos  
     ``` math
     \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = \text{+}\infty.
     ```
     (2.8)
-2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the left is negative infinity and we write  
+2.  Se os valores de $f(x)$ diminuem sem limite à medida que os valores de *x* (onde $x < \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que o limite quando *x* se aproxima de *a* pela esquerda é menos infinito e escrevemos  
     ``` math
     \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = \text{−}\infty.
     ```
     (2.9)
 
-*Infinite limits from the right*: Let $f(x)$ be a function defined at all values in an open interval of the form $\left( {a,c} \right).$
+*Limites infinitos pela direita*: Seja $f(x)$ uma função definida em todos os valores de um intervalo aberto da forma $\left( {a,c} \right).$
 
-1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the right is positive infinity and we write  
+1.  Se os valores de $f(x)$ aumentam sem limite à medida que os valores de *x* (onde $x > \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que o limite quando *x* se aproxima de *a* pela direita é mais infinito e escrevemos  
     ``` math
     \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = \text{+}\infty.
     ```
     (2.10)
-2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the right is negative infinity and we write  
+2.  Se os valores de $f(x)$ diminuem sem limite à medida que os valores de *x* (onde $x > \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que o limite quando *x* se aproxima de *a* pela direita é menos infinito e escrevemos  
     ``` math
     \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = \text{−}\infty.
     ```
     (2.11)
 
-*Two-sided infinite limit:* Let $f(x)$ be defined for all $x \neq a$ in an open interval containing *a*.
+*Limite infinito bilateral:* Seja $f(x)$ definida para todo $x \neq a$ em um intervalo aberto contendo *a*.
 
-1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x \neq \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* is positive infinity and we write  
+1.  Se os valores de $f(x)$ aumentam sem limite à medida que os valores de *x* (onde $x \neq \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que o limite quando *x* se aproxima de *a* é mais infinito e escrevemos  
     ``` math
     \underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty.
     ```
     (2.12)
-2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x \neq \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* is negative infinity and we write  
+2.  Se os valores de $f(x)$ diminuem sem limite à medida que os valores de *x* (onde $x \neq \textit{a}\text{)}$ se aproximam do número *a*, então dizemos que o limite quando *x* se aproxima de *a* é menos infinito e escrevemos  
     ``` math
     \underset{x\rightarrow a}{\text{lim}}f(x) = \text{−}\infty.
     ```
     (2.13)
 
-It is important to understand that when we write statements such as $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty$ or $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{-}\infty$ we are describing the behavior of the function, as we have just defined it. We are not asserting that a limit exists. For the limit of a function $f(x)$ to exist at *a*, it must approach a real number *L* as *x* approaches *a*. That said, if, for example, $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty,$ we always write $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty$ rather than $\underset{x\rightarrow a}{\text{lim}}f(x)$ DNE.
+É importante entender que quando escrevemos afirmações como $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty$ ou $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{-}\infty$ estamos descrevendo o comportamento da função, como acabamos de definir. Não estamos afirmando que um limite existe. Para que o limite de uma função $f(x)$ exista em *a*, ele deve se aproximar de um número real *L* à medida que *x* se aproxima de *a*. Dito isso, se, por exemplo, $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty,$ sempre escrevemos $\underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty$ em vez de $\underset{x\rightarrow a}{\text{lim}}f(x)$ DNE.
 
-### Example 2.9
+### Exemplo 2.9
 
-#### Recognizing an Infinite Limit
+#### Reconhecendo um Limite Infinito
 
-Evaluate each of the following limits, if possible. Use a table of functional values and graph $f(x) = {1\text{/}x}$ to confirm your conclusion.
+Calcule cada um dos seguintes limites, se possível. Use uma tabela de valores funcionais e o gráfico $f(x) = {1\text{/}x}$ para confirmar sua conclusão.
 
 1.  $\underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x}$
 2.  $\underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x}$
 3.  $\underset{x\rightarrow 0}{\text{lim}}\frac{1}{x}$
 
-#### Solution
+#### Solução
 
-Begin by constructing a table of functional values.
+Comece construindo uma tabela de valores funcionais.
 
 | *x*       | $\frac{1}{x}$ |     | *x*      | $\frac{1}{x}$ |
 |-----------|-----------------|-----|----------|-----------------|
-| −0.1      | −10             |     | 0.1      | 10              |
-| −0.01     | −100            |     | 0.01     | 100             |
-| −0.001    | −1000           |     | 0.001    | 1000            |
-| −0.0001   | −10,000         |     | 0.0001   | 10,000          |
-| −0.00001  | −100,000        |     | 0.00001  | 100,000         |
-| −0.000001 | −1,000,000      |     | 0.000001 | 1,000,000       |
+| −0,1      | −10             |     | 0,1      | 10              |
+| −0,01     | −100            |     | 0,01     | 100             |
+| −0,001    | −1000           |     | 0,001    | 1000            |
+| −0,0001   | −10.000         |     | 0,0001   | 10.000          |
+| −0,00001  | −100.000        |     | 0,00001  | 100.000         |
+| −0,000001 | −1.000.000      |     | 0,000001 | 1.000.000       |
 
-Table 2.7 Table of Functional Values for $f(x) = \frac{1}{x}$
+Tabela 2.7 Tabela de Valores Funcionais para $f(x) = \frac{1}{x}$
 
-1.  The values of $1\text{/}x$ decrease without bound as *x* approaches 0 from the left. We conclude that  
+1.  Os valores de $1\text{/}x$ diminuem sem limite à medida que *x* se aproxima de 0 pela esquerda. Concluímos que  
     ``` math
     \underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x} = \text{−}\infty.
     ```
-2.  The values of $1\text{/}x$ increase without bound as *x* approaches 0 from the right. We conclude that  
+2.  Os valores de $1\text{/}x$ aumentam sem limite à medida que *x* se aproxima de 0 pela direita. Concluímos que  
     ``` math
     \underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x} = \text{+}\infty.
     ```
-3.  Since $\underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x} = \text{-}\infty$ and $\underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x} = \text{+}\infty$ have different values, we conclude that  
+3.  Como $\underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x} = \text{-}\infty$ e $\underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x} = \text{+}\infty$ têm valores diferentes, concluímos que  
     ``` math
     \underset{x\rightarrow 0}{\text{lim}}\frac{1}{x}\ \text{DNE.}
     ```
 
-The graph of $f(x) = {1\text{/}x}$ in Figure 2.19 confirms these conclusions.
+O gráfico de $f(x) = {1\text{/}x}$ na Figura 2.19 confirma essas conclusões.
 
-![The graph of f(x) = 1/x confirms that the limit as *x* approaches 0 does not exist.](/diagrams/calculus/reciprocal.svg)
+![O gráfico de f(x) = 1/x confirma que o limite quando *x* se aproxima de 0 não existe.](/diagrams/calculus/reciprocal.svg)
 
-*Figure 2.19 The graph of $f(x) = {1\text{/}x}$ confirms that the limit as *x* approaches 0 does not exist.*
+*Figura 2.19 O gráfico de $f(x) = {1\text{/}x}$ confirma que o limite quando *x* se aproxima de 0 não existe.*
 
-### Checkpoint 2.8
+### Ponto de Verificação 2.8
 
-Evaluate each of the following limits, if possible. Use a table of functional values and graph $f(x) = {1\text{/}x^{2}}$ to confirm your conclusion.
+Calcule cada um dos seguintes limites, se possível. Use uma tabela de valores funcionais e o gráfico $f(x) = {1\text{/}x^{2}}$ para confirmar sua conclusão.
 
 1.  $\underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x^{2}}$
 2.  $\underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x^{2}}$
 3.  $\underset{x\rightarrow 0}{\text{lim}}\frac{1}{x^{2}}$
 
-It is useful to point out that functions of the form $f(x) = {1\text{/}\left( {x - a} \right)^{n}},$ where *n* is a positive integer, have infinite limits as *x* approaches *a* from either the left or right (Figure 2.20). These limits are summarized in Infinite Limits from Positive Integers.
+É útil destacar que funções da forma $f(x) = {1\text{/}\left( {x - a} \right)^{n}},$ onde *n* é um inteiro positivo, têm limites infinitos à medida que *x* se aproxima de *a* pela esquerda ou pela direita (Figura 2.20). Esses limites estão resumidos em Limites Infinitos de Inteiros Positivos.
 
-![The function f(x) = 1/(x - a)^n has infinite limits at *a*.](/diagrams/calculus/2.20.png)
+![A função f(x) = 1/(x - a)^n tem limites infinitos em *a*.](/diagrams/calculus/2.20.png)
 
-*Figure 2.20 The function $f(x) = {1\text{/}\left( {x - a} \right)^{n}}$ has infinite limits at *a*.*
+*Figura 2.20 A função $f(x) = {1\text{/}\left( {x - a} \right)^{n}}$ tem limites infinitos em *a*.*
 
-### Theorem 2.3
+### Teorema 2.3
 
-#### Infinite Limits from Positive Integers
+#### Limites Infinitos de Inteiros Positivos
 
-If *n* is a positive even integer, then
+Se *n* é um inteiro positivo par, então
 
 $$
 \underset{x\rightarrow a}{\text{lim}}\frac{1}{\left( {x - a} \right)^{n}} = \text{+}\infty.
 $$
 
-If *n* is a positive odd integer, then
+Se *n* é um inteiro positivo ímpar, então
 
 $$
 \underset{x\rightarrow a^{+}}{\text{lim}}\frac{1}{\left( {x - a} \right)^{n}} = \text{+}\infty
 $$
 
-and
+e
 
 $$
 \underset{x\rightarrow a^{-}}{\text{lim}}\frac{1}{\left( {x - a} \right)^{n}} = \text{−}\infty.
 $$
 
-We should also point out that in the graphs of $f(x) = {1\text{/}{{(x - a)}^{n},}}$ points on the graph having *x*-coordinates very near to *a* are very close to the vertical line $x = a.$ That is, as *x* approaches *a*, the points on the graph of $f(x)$ are closer to the line $x = a.$ The line $x = a$ is called a vertical asymptote of the graph. We formally define a vertical asymptote as follows:
+Também devemos destacar que nos gráficos de $f(x) = {1\text{/}{{(x - a)}^{n},}}$ os pontos no gráfico com coordenadas *x* muito próximas de *a* estão muito próximos da reta vertical $x = a.$ Ou seja, à medida que *x* se aproxima de *a*, os pontos no gráfico de $f(x)$ estão mais próximos da reta $x = a.$ A reta $x = a$ é chamada de assíntota vertical do gráfico. Definimos formalmente uma assíntota vertical da seguinte forma:
 
-### Definition
+### Definição
 
-Let $f(x)$ be a function. If any of the following conditions hold, then the line $x = a$ is a **vertical asymptote** of $f(x).$
+Seja $f(x)$ uma função. Se qualquer uma das seguintes condições for válida, então a reta $x = a$ é uma **assíntota vertical** de $f(x).$
 
 $$
 \begin{array}{clc}
-{\underset{x\rightarrow a^{-}}{\text{lim}}f(x)} & = & {\text{+}\infty\ \text{or}\ \text{−∞}} \\
-{\underset{x\rightarrow a^{+}}{\text{lim}}f(x)} & = & {\text{+}\infty\ \text{or}\ \text{−∞}} \\
- & {\ \text{or}} & \\
-{\underset{x\rightarrow a}{\text{lim}}f(x)} & = & {\text{+}\infty\ \text{or}\ \text{−∞}}
+{\underset{x\rightarrow a^{-}}{\text{lim}}f(x)} & = & {\text{+}\infty\ \text{ou}\ \text{−∞}} \\
+{\underset{x\rightarrow a^{+}}{\text{lim}}f(x)} & = & {\text{+}\infty\ \text{ou}\ \text{−∞}} \\
+ & {\ \text{ou}} & \\
+{\underset{x\rightarrow a}{\text{lim}}f(x)} & = & {\text{+}\infty\ \text{ou}\ \text{−∞}}
 \end{array}
 $$
 
-### Example 2.10
+### Exemplo 2.10
 
-#### Finding a Vertical Asymptote
+#### Encontrando uma Assíntota Vertical
 
-Evaluate each of the following limits using Infinite Limits from Positive Integers. Identify any vertical asymptotes of the function $f(x) = {1\text{/}\left( {x + 3} \right)^{4}}.$
+Calcule cada um dos seguintes limites usando Limites Infinitos de Inteiros Positivos. Identifique quaisquer assíntotas verticais da função $f(x) = {1\text{/}\left( {x + 3} \right)^{4}}.$
 
 1.  $\underset{x\rightarrow-3^{-}}{\text{lim}}\frac{1}{\left( {x + 3} \right)^{4}}$
 2.  $\underset{x\rightarrow-3^{+}}{\text{lim}}\frac{1}{\left( {x + 3} \right)^{4}}$
 3.  $\underset{x\rightarrow-3}{\text{lim}}\frac{1}{\left( {x + 3} \right)^{4}}$
 
-#### Solution
+#### Solução
 
-We can use Infinite Limits from Positive Integers directly.
+Podemos usar Limites Infinitos de Inteiros Positivos diretamente.
 
 1.  $\underset{x\rightarrow-3^{-}}{\text{lim}}\frac{1}{\left( {x + 3} \right)^{4}} = \text{+}\infty$
 2.  $\underset{x\rightarrow-3^{+}}{\text{lim}}\frac{1}{\left( {x + 3} \right)^{4}} = \text{+}\infty$
 3.  $\underset{x\rightarrow-3}{\text{lim}}\frac{1}{\left( {x + 3} \right)^{4}} = \text{+}\infty$
 
-The function $f(x) = {1\text{/}\left( {x + 3} \right)^{4}}$ has a vertical asymptote of $x = -3.$
+A função $f(x) = {1\text{/}\left( {x + 3} \right)^{4}}$ tem uma assíntota vertical em $x = -3.$
 
-### Checkpoint 2.9
+### Ponto de Verificação 2.9
 
-Evaluate each of the following limits. Identify any vertical asymptotes of the function $f(x) = \frac{1}{\left( {x - 2} \right)^{3}}.$
+Calcule cada um dos seguintes limites. Identifique quaisquer assíntotas verticais da função $f(x) = \frac{1}{\left( {x - 2} \right)^{3}}.$
 
 1.  $\underset{x\rightarrow 2^{-}}{\text{lim}}\frac{1}{\left( {x - 2} \right)^{3}}$
 2.  $\underset{x\rightarrow 2^{+}}{\text{lim}}\frac{1}{\left( {x - 2} \right)^{3}}$
 3.  $\underset{x\rightarrow 2}{\text{lim}}\frac{1}{\left( {x - 2} \right)^{3}}$
 
-In the next example we put our knowledge of various types of limits to use to analyze the behavior of a function at several different points.
+No próximo exemplo, usamos nosso conhecimento de vários tipos de limites para analisar o comportamento de uma função em vários pontos diferentes.
 
-### Example 2.11
+### Exemplo 2.11
 
-#### Behavior of a Function at Different Points
+#### Comportamento de uma Função em Diferentes Pontos
 
-Use the graph of $f(x)$ in Figure 2.21 to determine each of the following values:
+Use o gráfico de $f(x)$ na Figura 2.21 para determinar cada um dos seguintes valores:
 
 1.  $\underset{x\rightarrow-4^{-}}{\text{lim}}f(x);\underset{x\rightarrow-4^{+}}{\text{lim}}f(x);\underset{x\rightarrow-4}{\text{lim}}f(x);f(-4)$
 2.  $\underset{x\rightarrow-2^{-}}{\text{lim}}f(x);\underset{x\rightarrow-2^{+}}{\text{lim}}f(x);\underset{x\rightarrow-2}{\text{lim}}f(x);f(-2)$
 3.  $\underset{x\rightarrow 1^{-}}{\text{lim}}f(x);\underset{x\rightarrow 1^{+}}{\text{lim}}f(x);\underset{x\rightarrow 1}{\text{lim}}f(x);f(1)$
 4.  $\underset{x\rightarrow 3^{-}}{\text{lim}}f(x);\underset{x\rightarrow 3^{+}}{\text{lim}}f(x);\underset{x\rightarrow 3}{\text{lim}}f(x);f(3)$
 
-![The graph shows f(x).](/diagrams/calculus/interrupted-curve.svg)
+![O gráfico mostra f(x).](/diagrams/calculus/interrupted-curve.svg)
 
-*Figure 2.21 The graph shows $f(x).$*
+*Figura 2.21 O gráfico mostra $f(x).$*
 
-#### Solution
+#### Solução
 
-Using Infinite Limits from Positive Integers and the graph for reference, we arrive at the following values:
+Usando Limites Infinitos de Inteiros Positivos e o gráfico como referência, chegamos aos seguintes valores:
 
 1.  $\underset{x\rightarrow-4^{-}}{\text{lim}}f(x) = 0;\underset{x\rightarrow-4^{+}}{\text{lim}}f(x) = 0;\underset{x\rightarrow-4}{\text{lim}}f(x) = 0;f(-4) = 0$
-2.  $\underset{x\rightarrow-2^{-}}{\text{lim}}f(x) = 3.;\underset{x\rightarrow-2^{+}}{\text{lim}}f(x) = 3;\underset{x\rightarrow-2}{\text{lim}}f(x) = 3;f(-2)$ is undefined
+2.  $\underset{x\rightarrow-2^{-}}{\text{lim}}f(x) = 3.;\underset{x\rightarrow-2^{+}}{\text{lim}}f(x) = 3;\underset{x\rightarrow-2}{\text{lim}}f(x) = 3;f(-2)$ é indefinido
 3.  $\underset{x\rightarrow 1^{-}}{\text{lim}}f(x) = 6;\underset{x\rightarrow 1^{+}}{\text{lim}}f(x) = 3;\underset{x\rightarrow 1}{\text{lim}}f(x)$ DNE; $f(1) = 6$
-4.  $\underset{x\rightarrow 3^{-}}{\text{lim}}f(x) = \text{-}\infty;\underset{x\rightarrow 3^{+}}{\text{lim}}f(x) = \text{-}\infty;\underset{x\rightarrow 3}{\text{lim}}f(x) = \text{-}\infty;f(3)$ is undefined
+4.  $\underset{x\rightarrow 3^{-}}{\text{lim}}f(x) = \text{-}\infty;\underset{x\rightarrow 3^{+}}{\text{lim}}f(x) = \text{-}\infty;\underset{x\rightarrow 3}{\text{lim}}f(x) = \text{-}\infty;f(3)$ é indefinido
 
-### Checkpoint 2.10
+### Ponto de Verificação 2.10
 
-Evaluate $\underset{x\rightarrow 1}{\text{lim}}f(x)$ for $f(x)$ shown here:
+Calcule $\underset{x\rightarrow 1}{\text{lim}}f(x)$ para $f(x)$ mostrado aqui:
 
-### Example 2.12
+### Exemplo 2.12
 
-#### Chapter Opener: Einstein’s Equation
+#### Abertura do Capítulo: A Equação de Einstein
 
-![A picture of a futuristic spaceship speeding through deep space.](/diagrams/calculus/2.22.png)
+![Uma imagem de uma nave espacial futurista viajando pelo espaço profundo.](/diagrams/calculus/2.22.png)
 
-*Figure 2.22 (credit: NASA)*
+*Figura 2.22 (crédito: NASA)*
 
-In the chapter opener we mentioned briefly how Albert Einstein showed that a limit exists to how fast any object can travel. Given Einstein’s equation for the mass of a moving object, what is the value of this bound?
+Na abertura do capítulo, mencionamos brevemente como Albert Einstein mostrou que existe um limite para a velocidade máxima que qualquer objeto pode atingir. Dada a equação de Einstein para a massa de um objeto em movimento, qual é o valor desse limite?
 
-#### Solution
+#### Solução
 
-Our starting point is Einstein’s equation for the mass of a moving object,
+Nosso ponto de partida é a equação de Einstein para a massa de um objeto em movimento,
 
 $$
 m = \frac{m_{0}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}},
 $$
 
-where $m_{0}$ is the object’s mass at rest, *v* is its speed, and *c* is the speed of light. To see how the mass changes at high speeds, we can graph the ratio of masses $m\text{/}m_{0}$ as a function of the ratio of speeds, $v\text{/}c$ (Figure 2.23).
+onde $m_{0}$ é a massa do objeto em repouso, *v* é sua velocidade, e *c* é a velocidade da luz. Para ver como a massa muda em altas velocidades, podemos traçar o gráfico da razão de massas $m\text{/}m_{0}$ em função da razão de velocidades, $v\text{/}c$ (Figura 2.23).
 
-![This graph shows the ratio of masses as a function of the ratio of speeds in Einstein’s equation for the mass of a moving object.](/diagrams/calculus/mass-ratio.svg)
+![Este gráfico mostra a razão de massas em função da razão de velocidades na equação de Einstein para a massa de um objeto em movimento.](/diagrams/calculus/mass-ratio.svg)
 
-*Figure 2.23 This graph shows the ratio of masses as a function of the ratio of speeds in Einstein’s equation for the mass of a moving object.*
+*Figura 2.23 Este gráfico mostra a razão de massas em função da razão de velocidades na equação de Einstein para a massa de um objeto em movimento.*
 
-We can see that as the ratio of speeds approaches 1, that is, as the speed of the object approaches the speed of light, the ratio of masses increases without bound. In other words, the function has a vertical asymptote at ${v\text{/}c} = 1.$ We can try a few values of this ratio to test this idea.
+Podemos ver que à medida que a razão de velocidades se aproxima de 1, ou seja, à medida que a velocidade do objeto se aproxima da velocidade da luz, a razão de massas aumenta sem limite. Em outras palavras, a função tem uma assíntota vertical em ${v\text{/}c} = 1.$ Podemos testar alguns valores dessa razão para verificar essa ideia.
 
 | $\frac{v}{c}$ | $\sqrt{1 - \frac{v^{2}}{c^{2}}}$ | $\frac{m}{m_{0}}$ |
 |-----------------|------------------------------------|---------------------|
-| 0.99            | 0.1411                             | 7.089               |
-| 0.999           | 0.0447                             | 22.37               |
-| 0.9999          | 0.0141                             | 70.71               |
+| 0,99            | 0,1411                             | 7,089               |
+| 0,999           | 0,0447                             | 22,37               |
+| 0,9999          | 0,0141                             | 70,71               |
 
-Table 2.8 Ratio of Masses and Speeds for a Moving Object
+Tabela 2.8 Razão de Massas e Velocidades para um Objeto em Movimento
 
-Thus, according to Table 2.8, if an object with mass 100 kg is traveling at 0.9999*c*, its mass becomes 7071 kg. Since no object can have an infinite mass, we conclude that no object can travel at or more than the speed of light.
+Assim, de acordo com a Tabela 2.8, se um objeto com massa de 100 kg está viajando a 0,9999*c*, sua massa se torna 7071 kg. Como nenhum objeto pode ter massa infinita, concluímos que nenhum objeto pode viajar à velocidade da luz ou mais rápido que ela.

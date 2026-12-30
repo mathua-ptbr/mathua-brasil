@@ -1,26 +1,26 @@
 [
   {
-    "label": "Average rate over an interval",
-    "section": "Average rate over an interval",
+    "label": "Taxa média em um intervalo",
+    "section": "Taxa média em um intervalo",
     "subgoals": [
-      "Explain average rate over an interval",
-      "Apply average rate over an interval to an example"
+      "Explicar a taxa média em um intervalo",
+      "Aplicar a taxa média em um intervalo a um exemplo"
     ]
   },
   {
-    "label": "Instantaneous rate at a point",
-    "section": "Instantaneous rate at a point",
+    "label": "Taxa instantânea em um ponto",
+    "section": "Taxa instantânea em um ponto",
     "subgoals": [
-      "Explain instantaneous rate at a point",
-      "Apply instantaneous rate at a point to an example"
+      "Explicar a taxa instantânea em um ponto",
+      "Aplicar a taxa instantânea em um ponto a um exemplo"
     ]
   },
   {
-    "label": "Comparing the two rates",
-    "section": "Comparing the two rates",
+    "label": "Comparando as duas taxas",
+    "section": "Comparando as duas taxas",
     "subgoals": [
-      "Explain comparing the two rates",
-      "Apply comparing the two rates to an example"
+      "Explicar a comparação entre as duas taxas",
+      "Aplicar a comparação entre as duas taxas a um exemplo"
     ]
   }
 ]

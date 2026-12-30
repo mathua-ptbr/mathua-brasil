@@ -1,35 +1,35 @@
-# Interest rate swaps and par swap rates
+# Swaps de taxa de juros e taxas de swap par
 
-An interest rate swap exchanges a stream of fixed-rate payments for floating-rate payments on a notional principal. The par swap rate is the fixed rate that makes the swap worth zero at inception, and it is determined by the same discount factors that price fixed-income cash flows.
+Um swap de taxa de juros troca um fluxo de pagamentos a taxa fixa por pagamentos a taxa flutuante sobre um principal nocional. A taxa de swap par é a taxa fixa que torna o swap com valor zero na data de início, e é determinada pelos mesmos fatores de desconto que precificam os fluxos de caixa de renda fixa.
 
-## Interest rate swaps and par swap rates: definition and assumptions
+## Swaps de taxa de juros e taxas de swap par: definição e hipóteses
 
-Consider a swap on notional $N>0$ with annual payment dates $t=1,\dots,n$ and discount factors $d_i=(1+s_i)^{-i}$ from a default-free zero curve. One party pays a fixed rate $c$ and receives a floating reference rate reset each period. The present value of the fixed leg is $Nc\sum_{i=1}^{n}d_i$. Under single-curve discounting the floating leg, viewed as a par floating-rate note, has value $N(1-d_n)$ for its coupon stream, so the value to the fixed-rate payer is
-$$V_{\text{payer}}=N\left(1-d_n-c\sum_{i=1}^{n}d_i\right).$$
-The par swap rate sets $V_{\text{payer}}=0$, giving
+Considere um swap sobre um nocional $N>0$ com datas de pagamento anuais $t=1,\dots,n$ e fatores de desconto $d_i=(1+s_i)^{-i}$ provenientes de uma curva de juros livre de risco de crédito. Uma das partes paga uma taxa fixa $c$ e recebe uma taxa de referência flutuante reajustada a cada período. O valor presente da perna fixa é $Nc\sum_{i=1}^{n}d_i$. Sob desconto de curva única, a perna flutuante, vista como uma nota de taxa flutuante ao par, tem valor $N(1-d_n)$ para o seu fluxo de cupons, de modo que o valor para o pagador da taxa fixa é
+$$V_{\text{pagador}}=N\left(1-d_n-c\sum_{i=1}^{n}d_i\right).$$
+A taxa de swap par iguala $V_{\text{pagador}}=0$, resultando em
 $$c=\frac{1-d_n}{\sum_{i=1}^{n}d_i}.$$
-For a single settlement period this equals the corresponding simple forward rate. The formula assumes a single discount curve, no credit or basis spread, no optional termination and principal used only to define payments.
+Para um único período de liquidação, isso é igual à taxa a termo simples correspondente. A fórmula pressupõe uma única curva de desconto, ausência de spread de crédito ou de base, ausência de opção de rescisão e principal usado apenas para definir os pagamentos.
 
-## Interest rate swaps and par swap rates: derivation and core formulas
+## Swaps de taxa de juros e taxas de swap par: dedução e fórmulas centrais
 
-A par floating-rate note pays the market reference rate and is worth its notional amount at a reset date; its coupon stream therefore has value $N-Nd_n$ once the principal repayment $Nd_n$ is separated out. The fixed-rate leg pays $Nc$ on each date, so its present value is $Nc\sum d_i$ and does not include principal because principal is not exchanged in a plain vanilla swap. Subtracting fixed from floating gives the payer value formula. Setting the value to zero and dividing by $N\sum d_i$ yields the par swap rate. Equivalently, value the swap as the difference between a fixed-rate note and a floating-rate note: both have principal $N$, and the $Nd_n$ terms cancel between the legs.
+Uma nota de taxa flutuante ao par paga a taxa de referência de mercado e vale o seu valor nocional em uma data de reajuste; seu fluxo de cupons, portanto, tem valor $N-Nd_n$ uma vez que o reembolso do principal $Nd_n$ é separado. A perna de taxa fixa paga $Nc$ em cada data, de modo que seu valor presente é $Nc\sum d_i$ e não inclui o principal, pois o principal não é trocado em um swap plain vanilla. Subtraindo a perna fixa da flutuante, obtém-se a fórmula do valor para o pagador. Igualando o valor a zero e dividindo por $N\sum d_i$, obtém-se a taxa de swap par. De forma equivalente, avalie o swap como a diferença entre uma nota de taxa fixa e uma nota de taxa flutuante: ambas têm principal $N$, e os termos $Nd_n$ se cancelam entre as pernas.
 
-## Interest rate swaps and par swap rates: worked example and boundary cases
+## Swaps de taxa de juros e taxas de swap par: exemplo resolvido e casos-limite
 
-Suppose the one-year spot rate is 4 percent and the two-year spot rate is 5 percent, both annual. The discount factors are
+Suponha que a taxa à vista de um ano seja 4 por cento e a taxa à vista de dois anos seja 5 por cento, ambas anuais. Os fatores de desconto são
 $$d_1=\frac{1}{1.04}=0.96,\qquad d_2=\frac{1}{1.05^2}=0.91.$$
-The two-year par swap rate is
-$$c=\frac{1-d_2}{d_1+d_2}=4.98\text{ percent}.$$
-If the fixed rate were set at 6 percent, the fixed-rate payer would have a negative value at inception because the fixed payments exceed the par rate. At the boundary where both spot rates are equal to 5 percent, the discount factors satisfy $1-d_2=0.05(d_1+d_2)$ for a flat curve and the par swap rate equals 5 percent; for $n=1$ the formula returns the one-year spot rate.
+A taxa de swap par de dois anos é
+$$c=\frac{1-d_2}{d_1+d_2}=4.98\text{ por cento}.$$
+Se a taxa fixa fosse fixada em 6 por cento, o pagador da taxa fixa teria um valor negativo na data de início, pois os pagamentos fixos excedem a taxa par. No caso-limite em que ambas as taxas à vista são iguais a 5 por cento, os fatores de desconto satisfazem $1-d_2=0.05(d_1+d_2)$ para uma curva plana e a taxa de swap par é igual a 5 por cento; para $n=1$, a fórmula retorna a taxa à vista de um ano.
 
-## Counterexample and common pitfalls
+## Contraexemplo e armadilhas comuns
 
-The assertion that the par swap rate equals the average of the spot rates is false. For $s_1=4$ percent and $s_2=5$ percent the average is 4.5 percent, but the par swap rate is approximately 4.98 percent. Entering a swap at 4.5 percent when the par rate is 4.98 percent gives the fixed-rate payer a positive initial value at the expense of the fixed-rate receiver, which is not an arbitrage because the receiver would reject the off-market trade. The example satisfies the single-curve hypotheses and shows why discount factors, not simple averages, determine the par rate.
+A afirmação de que a taxa de swap par é igual à média das taxas à vista é falsa. Para $s_1=4$ por cento e $s_2=5$ por cento, a média é 4,5 por cento, mas a taxa de swap par é aproximadamente 4,98 por cento. Entrar em um swap a 4,5 por cento quando a taxa par é 4,98 por cento dá ao pagador da taxa fixa um valor inicial positivo às custas do recebedor da taxa fixa, o que não é arbitragem, pois o recebedor rejeitaria a negociação fora do mercado. O exemplo satisfaz as hipóteses de curva única e mostra por que os fatores de desconto, e não médias simples, determinam a taxa par.
 
-### Common mistake
+### Erro comum
 
-A common mistake is to confuse the fixed-rate payer with the floating-rate receiver: the fixed-rate payer gains when floating rates rise above the fixed rate, so the value is floating minus fixed. Another mistake is to include an exchange of principal at inception and maturity in a plain swap, which double-counts principal. After inception, a par swap does not remain worth zero when rates or the curve move, so its value must be recomputed from current discount factors.
+Um erro comum é confundir o pagador da taxa fixa com o recebedor da taxa flutuante: o pagador da taxa fixa ganha quando as taxas flutuantes sobem acima da taxa fixa, de modo que o valor é flutuante menos fixo. Outro erro é incluir uma troca de principal na data de início e no vencimento em um swap plain, o que conta o principal em dobro. Após a data de início, um swap par não permanece com valor zero quando as taxas ou a curva se movem, de modo que seu valor deve ser recalculado a partir dos fatores de desconto correntes.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson applies bootstrapped discount factors and forward rates to swap valuation. It connects to forward rate agreements, swap-curve construction, fixed-income duration hedging and short-rate models that calibrate to swap or swaption prices.
+Esta aula aplica fatores de desconto obtidos por bootstrapping e taxas a termo à avaliação de swaps. Ela se conecta a contratos a termo de taxa de juros, construção da curva de swap, hedge de duration em renda fixa e modelos de taxa curta que se calibram a preços de swaps ou swaptions.

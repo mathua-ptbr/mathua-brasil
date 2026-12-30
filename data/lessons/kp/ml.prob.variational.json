@@ -1,29 +1,29 @@
 [
   {
-    "label": "The evidence lower bound",
-    "section": "The evidence lower bound",
+    "label": "O limite inferior da evidência",
+    "section": "O limite inferior da evidência",
     "subgoals": [
-      "Name the two terms",
-      "Take expectations",
-      "Maximise the bound"
+      "Nomear os dois termos",
+      "Calcular as esperanças",
+      "Maximizar o limite"
     ]
   },
   {
-    "label": "The gap",
-    "section": "The gap",
+    "label": "A lacuna",
+    "section": "A lacuna",
     "subgoals": [
-      "State the gap",
-      "Check the sign",
-      "Relate the gap to the divergence"
+      "Enunciar a lacuna",
+      "Verificar o sinal",
+      "Relacionar a lacuna com a divergência"
     ]
   },
   {
-    "label": "Optimisation",
-    "section": "Optimisation",
+    "label": "Otimização",
+    "section": "Otimização",
     "subgoals": [
-      "Sample the approximation",
-      "Reparameterise",
-      "Estimate the gradient"
+      "Amostrar a aproximação",
+      "Reparametrizar",
+      "Estimar o gradiente"
     ]
   }
 ]

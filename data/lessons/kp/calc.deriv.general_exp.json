@@ -1,29 +1,29 @@
 [
   {
-    "label": "Natural exponential derivative",
-    "section": "Derivative of the Exponential Function",
+    "label": "Derivada da exponencial natural",
+    "section": "Derivada da Função Exponencial",
     "subgoals": [
-      "Differentiate e^x to e^x",
-      "Extend with the chain rule to e^u",
-      "Differentiate e^(3x) to 3e^(3x)"
+      "Derivar e^x como e^x",
+      "Estender com a regra da cadeia para e^u",
+      "Derivar e^(3x) como 3e^(3x)"
     ]
   },
   {
-    "label": "General base power rule",
-    "section": "Extending the Power Rule",
+    "label": "Regra da potência de base geral",
+    "section": "Estendendo a Regra da Potência",
     "subgoals": [
-      "Rewrite a^x as e^(x ln a)",
-      "Differentiate a^x to a^x ln a",
-      "Differentiate 2^x to 2^x ln 2"
+      "Reescrever a^x como e^(x ln a)",
+      "Derivar a^x como a^x ln a",
+      "Derivar 2^x como 2^x ln 2"
     ]
   },
   {
-    "label": "Worked general-base examples",
-    "section": "Example 3.83",
+    "label": "Exemplos resolvidos com base geral",
+    "section": "Exemplo 3.83",
     "subgoals": [
-      "Differentiate 2^(3x) to 3 ln 2 * 2^(3x)",
-      "Add chain-rule factors for a^(kx)",
-      "Confirm 5^(2x) gives 2 ln 5 * 5^(2x)"
+      "Derivar 2^(3x) como 3 ln 2 * 2^(3x)",
+      "Adicionar os fatores da regra da cadeia para a^(kx)",
+      "Confirmar que 5^(2x) resulta em 2 ln 5 * 5^(2x)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Path independence and curl test",
-    "section": "Path independence and curl test",
+    "label": "Independência do caminho e teste do rotacional",
+    "section": "Independência do caminho e teste do rotacional",
     "subgoals": [
-      "Compute conservative work W = U(r_1) - U(r_2) from endpoints independent of path shape",
-      "Test whether a 2D force field is conservative by evaluating partial F_y/partial x minus partial F_x/partial y",
-      "Distinguish conservative fields from nonconservative dissipative forces around closed loops"
+      "Calcular o trabalho conservativo W = U(r_1) - U(r_2) a partir dos pontos extremos, independentemente da forma do caminho",
+      "Testar se um campo de forças bidimensional é conservativo calculando a derivada parcial de F_y em relação a x menos a derivada parcial de F_x em relação a y",
+      "Distinguir campos conservativos de forças dissipativas não conservativas ao longo de circuitos fechados"
     ]
   },
   {
-    "label": "Gravitational and elastic potential energies",
-    "section": "Gravitational and elastic potential energies",
+    "label": "Energias potenciais gravitacional e elástica",
+    "section": "Energias potenciais gravitacional e elástica",
     "subgoals": [
-      "Calculate gravitational potential energy change Delta U_g = mg Delta y relative to a chosen datum",
-      "Calculate elastic potential energy stored in a stretched or compressed Hookean spring",
-      "Verify invariance of physical work and force under shifting potential energy by an additive constant"
+      "Calcular a variação da energia potencial gravitacional Delta U_g = mg Delta y em relação a um referencial escolhido",
+      "Calcular a energia potencial elástica armazenada em uma mola hookeana esticada ou comprimida",
+      "Verificar a invariância do trabalho físico e da força ao deslocar a energia potencial por uma constante aditiva"
     ]
   },
   {
-    "label": "Recovering force from a potential energy gradient",
-    "section": "Recovering force from a potential energy gradient",
+    "label": "Recuperando a força a partir do gradiente da energia potencial",
+    "section": "Recuperando a força a partir do gradiente da energia potencial",
     "subgoals": [
-      "Differentiate a 1D or 2D potential energy function U with a minus sign to obtain force components",
-      "Determine force direction as pointing strictly toward decreasing potential energy",
-      "Integrate a 1D conservative force F(x) to construct its potential energy function U(x)"
+      "Derivar uma função de energia potencial U unidimensional ou bidimensional com sinal negativo para obter as componentes da força",
+      "Determinar a direção da força como apontando estritamente no sentido da energia potencial decrescente",
+      "Integrar uma força conservativa unidimensional F(x) para construir sua função de energia potencial U(x)"
     ]
   }
 ]

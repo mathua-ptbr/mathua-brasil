@@ -1,29 +1,29 @@
 [
   {
-    "label": "The unit natural transformation",
-    "section": "The unit natural transformation",
+    "label": "A transformação natural unidade",
+    "section": "A transformação natural unidade",
     "subgoals": [
-      "State the definition and hypotheses in the unit natural transformation",
-      "Compute the finite count or construction in the unit natural transformation",
-      "Test a boundary case or counterexample for the unit natural transformation"
+      "Enunciar a definição e as hipóteses na transformação natural unidade",
+      "Calcular a contagem finita ou a construção na transformação natural unidade",
+      "Testar um caso limite ou contraexemplo para a transformação natural unidade"
     ]
   },
   {
-    "label": "The counit natural transformation",
-    "section": "The counit natural transformation",
+    "label": "A transformação natural counidade",
+    "section": "A transformação natural counidade",
     "subgoals": [
-      "State the definition and hypotheses in the counit natural transformation",
-      "Compute the finite count or construction in the counit natural transformation",
-      "Test a boundary case or counterexample for the counit natural transformation"
+      "Enunciar a definição e as hipóteses na transformação natural counidade",
+      "Calcular a contagem finita ou a construção na transformação natural counidade",
+      "Testar um caso limite ou contraexemplo para a transformação natural counidade"
     ]
   },
   {
-    "label": "Triangle identities and discrete adjunctions",
-    "section": "Triangle identities and discrete adjunctions",
+    "label": "Identidades triangulares e adjunções discretas",
+    "section": "Identidades triangulares e adjunções discretas",
     "subgoals": [
-      "State the definition and hypotheses in triangle identities and discrete adjunctions",
-      "Compute the finite count or construction in triangle identities and discrete adjunctions",
-      "Test a boundary case or counterexample for triangle identities and discrete adjunctions"
+      "Enunciar a definição e as hipóteses nas identidades triangulares e adjunções discretas",
+      "Calcular a contagem finita ou a construção nas identidades triangulares e adjunções discretas",
+      "Testar um caso limite ou contraexemplo para as identidades triangulares e adjunções discretas"
     ]
   }
 ]

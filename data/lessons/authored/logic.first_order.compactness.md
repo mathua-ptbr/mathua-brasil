@@ -1,47 +1,47 @@
-# Compactness theorem
+# Teorema da compacidade
 
-Infinite collections of axioms appear everywhere in mathematics, from defining torsion-free groups to constructing non-standard numbers infinitely larger than every integer. The Compactness Theorem reduces global satisfiability of an arbitrary set of first-order sentences to checking only its finite subsets. This bridge between the finite and the infinite follows immediately from the finiteness of formal proofs together with Godel's Completeness Theorem, and it imposes strict limits on what first-order logic can express.
+Coleções infinitas de axiomas aparecem em toda a matemática, desde a definição de grupos sem torção até a construção de números não padrão infinitamente maiores que qualquer inteiro. O Teorema da Compacidade reduz a satisfatibilidade global de um conjunto arbitrário de sentenças de primeira ordem à verificação apenas de seus subconjuntos finitos. Essa ponte entre o finito e o infinito decorre imediatamente da finitude das provas formais juntamente com o Teorema da Completude de Gödel, e impõe limites estritos ao que a lógica de primeira ordem pode expressar.
 
-## Finite satisfiability and the compactness principle
+## Satisfatibilidade finita e o princípio da compacidade
 
-A set of first-order sentences $\Gamma$ is **finitely satisfiable** if every finite subset $\Gamma_0 \subseteq \Gamma$ has a model. The Compactness Theorem asserts that $\Gamma$ has a model if and only if $\Gamma$ is finitely satisfiable. Equivalently, in consequence form, $\Gamma \models \varphi$ holds if and only if there exists a finite subset $\Gamma_0 \subseteq \Gamma$ such that $\Gamma_0 \models \varphi$. On a finite premise pool of size $m$, testing all subsets of size at most $k$ examines $\sum_{j=0}^k \binom{m}{j}$ subsets.
+Um conjunto de sentenças de primeira ordem $\Gamma$ é **finitamente satisfatível** se todo subconjunto finito $\Gamma_0 \subseteq \Gamma$ tem um modelo. O Teorema da Compacidade afirma que $\Gamma$ tem um modelo se e somente se $\Gamma$ é finitamente satisfatível. Equivalentemente, na forma de consequência, $\Gamma \models \varphi$ vale se e somente se existe um subconjunto finito $\Gamma_0 \subseteq \Gamma$ tal que $\Gamma_0 \models \varphi$. Sobre um conjunto finito de premissas de tamanho $m$, testar todos os subconjuntos de tamanho no máximo $k$ examina $\sum_{j=0}^k \binom{m}{j}$ subconjuntos.
 
-## Constructing non-standard models and infinite models
+## Construção de modelos não padrão e modelos infinitos
 
-Compactness immediately proves the **Upward Finiteness Principle**: if a first-order theory $T$ has arbitrarily large finite models (or an infinite model), then $T$ has an infinite model—and in fact models containing elements realizing arbitrary consistent infinite families of constraints. For instance, adjoining a new constant $c$ and the infinite axiom set $\{c > \underline{n} : n \in \mathbb{N}\}$ to the full first-order theory $\mathrm{Th}(\mathbb{N}, +, \cdot, <)$ is finitely satisfiable (interpret $c$ as $N + 1$ for any finite subset with max index $N$), yielding a **non-standard model of arithmetic** containing an infinite element $c^{\mathcal{M}}$ above every standard natural number.
+A compacidade prova imediatamente o **Princípio do Crescimento Infinito**: se uma teoria de primeira ordem $T$ tem modelos finitos arbitrariamente grandes (ou um modelo infinito), então $T$ tem um modelo infinito — e, de fato, modelos contendo elementos que realizam famílias infinitas consistentes arbitrárias de restrições. Por exemplo, acrescentar uma nova constante $c$ e o conjunto infinito de axiomas $\{c > \underline{n} : n \in \mathbb{N}\}$ à teoria de primeira ordem completa $\mathrm{Th}(\mathbb{N}, +, \cdot, <)$ é finitamente satisfatível (interprete $c$ como $N + 1$ para qualquer subconjunto finito com índice máximo $N$), produzindo um **modelo não padrão da aritmética** contendo um elemento infinito $c^{\mathcal{M}}$ acima de todo número natural padrão.
 
-## Expressive limitations of first-order logic
+## Limitações expressivas da lógica de primeira ordem
 
-Because compactness forces arbitrarily large finite models to spill over into infinite models, several natural mathematical properties cannot be expressed by any single first-order sentence or even any set of first-order sentences. Neither **finiteness** of a domain, nor **graph connectivity** (existence of a finite path between two vertices), nor **Archimedean order**, nor **well-ordering** is first-order axiomatizable. Every such failure follows a uniform blueprint: add constants and an infinite set of axioms asserting the forbidden configuration, verify every finite subset holds in standard finite models and invoke compactness.
+Como a compacidade força modelos finitos arbitrariamente grandes a transbordarem para modelos infinitos, várias propriedades matemáticas naturais não podem ser expressas por nenhuma sentença de primeira ordem isolada nem mesmo por qualquer conjunto de sentenças de primeira ordem. Nem a **finitude** de um domínio, nem a **conexidade de grafos** (existência de um caminho finito entre dois vértices), nem a **ordem arquimediana**, nem a **boa ordenação** são axiomatizáveis em primeira ordem. Toda falha desse tipo segue um modelo uniforme: acrescente constantes e um conjunto infinito de axiomas que afirmam a configuração proibida, verifique que todo subconjunto finito vale em modelos finitos padrão e invoque a compacidade.
 
-## Definition
+## Definição
 
-Let $\mathcal{L}$ be a first-order language and $\Gamma$ a set of $\mathcal{L}$-sentences.
-1. $\Gamma$ is **finitely satisfiable** iff for every finite subset $\Gamma_0 \subseteq \Gamma$, there exists an $\mathcal{L}$-structure $\mathcal{M}$ such that $\mathcal{M} \models \Gamma_0$.
-2. A class $\mathcal{K}$ of $\mathcal{L}$-structures is **elementary** (axiomatizable) iff $\mathcal{K} = \mathrm{Mod}(T) = \{\mathcal{M} : \mathcal{M} \models T\}$ for some set of $\mathcal{L}$-sentences $T$; it is **finitely axiomatizable** if $T$ can be chosen finite.
+Seja $\mathcal{L}$ uma linguagem de primeira ordem e $\Gamma$ um conjunto de $\mathcal{L}$-sentenças.
+1. $\Gamma$ é **finitamente satisfatível** se, e somente se, para todo subconjunto finito $\Gamma_0 \subseteq \Gamma$, existe uma $\mathcal{L}$-estrutura $\mathcal{M}$ tal que $\mathcal{M} \models \Gamma_0$.
+2. Uma classe $\mathcal{K}$ de $\mathcal{L}$-estruturas é **elementar** (axiomatizável) se, e somente se, $\mathcal{K} = \mathrm{Mod}(T) = \{\mathcal{M} : \mathcal{M} \models T\}$ para algum conjunto de $\mathcal{L}$-sentenças $T$; ela é **finitamente axiomatizável** se $T$ puder ser escolhido finito.
 
-## Theorem
+## Teorema
 
-**First-Order Compactness Theorem.** A set of first-order sentences $\Gamma$ has a model if and only if every finite subset $\Gamma_0 \subseteq \Gamma$ has a model.
+**Teorema da Compacidade de Primeira Ordem.** Um conjunto de sentenças de primeira ordem $\Gamma$ tem um modelo se e somente se todo subconjunto finito $\Gamma_0 \subseteq \Gamma$ tem um modelo.
 
-## Proof
+## Demonstração
 
-If $\mathcal{M} \models \Gamma$, then $\mathcal{M} \models \Gamma_0$ for every finite $\Gamma_0 \subseteq \Gamma$. Conversely, suppose every finite subset of $\Gamma$ has a model. If $\Gamma$ were syntactically inconsistent, there would exist a formal derivation $\Gamma \vdash \bot$. Because every formal proof is a finite sequence of formulas, only finitely many premises $\gamma_1, \dots, \gamma_k \in \Gamma$ appear in that derivation, so $\Gamma_0 = \{\gamma_1, \dots, \gamma_k\} \vdash \bot$. By the Soundness Theorem, $\Gamma_0 \models \bot$, contradicting the hypothesis that the finite subset $\Gamma_0$ has a model. Hence $\Gamma$ is syntactically consistent. By Godel's Completeness Theorem, $\Gamma$ has a model.
+Se $\mathcal{M} \models \Gamma$, então $\mathcal{M} \models \Gamma_0$ para todo $\Gamma_0 \subseteq \Gamma$ finito. Reciprocamente, suponha que todo subconjunto finito de $\Gamma$ tenha um modelo. Se $\Gamma$ fosse sintaticamente inconsistente, existiria uma derivação formal $\Gamma \vdash \bot$. Como toda prova formal é uma sequência finita de fórmulas, apenas finitas premissas $\gamma_1, \dots, \gamma_k \in \Gamma$ aparecem nessa derivação, logo $\Gamma_0 = \{\gamma_1, \dots, \gamma_k\} \vdash \bot$. Pelo Teorema da Correcção, $\Gamma_0 \models \bot$, contradizendo a hipótese de que o subconjunto finito $\Gamma_0$ tem um modelo. Portanto $\Gamma$ é sintaticamente consistente. Pelo Teorema da Completude de Gödel, $\Gamma$ tem um modelo.
 
-## Worked example
+## Exemplo resolvido
 
-Show that the class of finite structures is not first-order axiomatizable, and evaluate the witness threshold for a finite subset of size-bound axioms. For each $n \ge 2$, let $\sigma_{\ge n}$ be the sentence
+Mostre que a classe das estruturas finitas não é axiomatizável em primeira ordem e avalie o limiar testemunha para um subconjunto finito de axiomas de limitação de tamanho. Para cada $n \ge 2$, seja $\sigma_{\ge n}$ a sentença
 $$\exists x_1 \dots \exists x_n \bigwedge_{1 \le i < j \le n} (x_i \neq x_j),$$
-which has $\binom{n}{2}$ pairwise distinctness conjuncts (for $n = 6$, $\binom{6}{2} = 15$ inequalities). Suppose for contradiction that a theory $T$ axiomatized all finite structures. Form $\Gamma = T \cup \{\sigma_{\ge n} : n \ge 2\}$. Any finite subset $\Gamma_0 \subseteq \Gamma$ involves only finitely many $\sigma_{\ge n}$, with largest index $N$; a finite domain of size $N$ models both $T$ and $\Gamma_0$. By Compactness, $\Gamma$ has a model $\mathcal{M}$, which satisfies every $\sigma_{\ge n}$ and is therefore infinite—contradicting $\mathcal{M} \models T$.
+que tem $\binom{n}{2}$ conjunções de distinção dois a dois (para $n = 6$, $\binom{6}{2} = 15$ desigualdades). Suponha, por contradição, que uma teoria $T$ axiomatizasse todas as estruturas finitas. Forme $\Gamma = T \cup \{\sigma_{\ge n} : n \ge 2\}$. Qualquer subconjunto finito $\Gamma_0 \subseteq \Gamma$ envolve apenas finitos $\sigma_{\ge n}$, com índice máximo $N$; um domínio finito de tamanho $N$ modela tanto $T$ quanto $\Gamma_0$. Pela Compacidade, $\Gamma$ tem um modelo $\mathcal{M}$, que satisfaz todo $\sigma_{\ge n}$ e é, portanto, infinito — contradizendo $\mathcal{M} \models T$.
 
-## Counterexample
+## Contraexemplo
 
-Compactness fails in **infinitary logic** $\mathcal{L}_{\omega_1, \omega}$ (which permits countable disjunctions) and in **standard second-order logic**. In $\mathcal{L}_{\omega_1, \omega}$, take the set $\Gamma = \{c \neq \underline{n} : n \in \mathbb{N}\} \cup \{\bigvee_{n \in \mathbb{N}} (c = \underline{n})\}$ over the language of arithmetic. Every finite subset $\Gamma_0$ omits infinitely many equations $c \neq \underline{n}$, so interpreting $c$ as an omitted integer satisfies $\Gamma_0$; yet no structure can satisfy $\Gamma$ as a whole because the countable disjunction forces $c$ to equal some $\underline{n}$.
+A compacidade falha na **lógica infinitária** $\mathcal{L}_{\omega_1, \omega}$ (que permite disjunções enumeráveis) e na **lógica de segunda ordem padrão**. Em $\mathcal{L}_{\omega_1, \omega}$, tome o conjunto $\Gamma = \{c \neq \underline{n} : n \in \mathbb{N}\} \cup \{\bigvee_{n \in \mathbb{N}} (c = \underline{n})\}$ sobre a linguagem da aritmética. Todo subconjunto finito $\Gamma_0$ omite infinitas equações $c \neq \underline{n}$, de modo que interpretar $c$ como um inteiro omitido satisfaz $\Gamma_0$; no entanto, nenhuma estrutura pode satisfazer $\Gamma$ como um todo, pois a disjunção enumerável força $c$ a ser igual a algum $\underline{n}$.
 
-### Common mistake
+### Erro comum
 
-A frequent mistake is concluding from compactness that if a sentence $\varphi$ holds in *some* finite model of size $n$ for every $n$, then $\varphi$ holds in *all* infinite models. Compactness only guarantees the existence of *at least one* infinite model satisfying $\varphi$ (for example, finite fields of prime order $p$ exist for arbitrarily large $p$, so the field axioms have an infinite model, yet $\exists x\,(x^2 = -1)$ fails in $\mathbb{R}$ despite holding in infinitely many finite fields $\mathbb{F}_p$ with $p \equiv 1 \pmod 4$).
+Um erro frequente é concluir, a partir da compacidade, que se uma sentença $\varphi$ vale em *algum* modelo finito de tamanho $n$ para todo $n$, então $\varphi$ vale em *todos* os modelos infinitos. A compacidade garante apenas a existência de *pelo menos um* modelo infinito que satisfaz $\varphi$ (por exemplo, corpos finitos de ordem prima $p$ existem para $p$ arbitrariamente grande, logo os axiomas de corpo têm um modelo infinito; no entanto, $\exists x\,(x^2 = -1)$ falha em $\mathbb{R}$, apesar de valer em infinitos corpos finitos $\mathbb{F}_p$ com $p \equiv 1 \pmod 4$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Godel completeness theorem and The completeness axiom. It provides the foundation for Ultraproducts and Los theorem and Saturated models.
+Esta lição baseia-se no teorema da completude de Gödel e no axioma da completude. Ela fornece a base para os ultraprodutos e o teorema de Łoś e para os modelos saturados.

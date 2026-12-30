@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Evaluate on elements",
-      "Count fixed points",
-      "Read the degree"
+      "Calcular nos elementos",
+      "Contar pontos fixos",
+      "Ler o grau"
     ]
   },
   {
-    "label": "Orbits",
-    "section": "Orbits",
+    "label": "Órbitas",
+    "section": "Órbitas",
     "subgoals": [
-      "Take the inner product",
-      "Identify trivial copies",
-      "Count orbits"
+      "Calcular o produto interno",
+      "Identificar cópias triviais",
+      "Contar órbitas"
     ]
   },
   {
-    "label": "Cycles",
-    "section": "Cycles",
+    "label": "Ciclos",
+    "section": "Ciclos",
     "subgoals": [
-      "Count moved points",
-      "Subtract from n",
-      "Check a transposition"
+      "Contar pontos movidos",
+      "Subtrair de n",
+      "Verificar uma transposição"
     ]
   }
 ]

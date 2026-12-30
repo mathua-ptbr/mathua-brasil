@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement and sharpness",
-    "section": "Statement and sharpness",
+    "label": "Enunciado e precisão",
+    "section": "Enunciado e precisão",
     "subgoals": [
-      "Require boundedness",
-      "Conclude a convergent subsequence",
-      "Distinguish it from convergence of the whole sequence"
+      "Exigir a limitação",
+      "Concluir uma subsequência convergente",
+      "Distingui-la da convergência da sequência inteira"
     ]
   },
   {
-    "label": "Proof by bisection",
-    "section": "Proof by bisection",
+    "label": "Prova por bisseção",
+    "section": "Demonstração por bissecção",
     "subgoals": [
-      "Choose an interval with infinitely many terms",
-      "Bisect keeping the infinite half",
-      "Take the nested common point"
+      "Escolher um intervalo com infinitos termos",
+      "Bisseccionar mantendo a metade infinita",
+      "Tomar o ponto comum encaixado"
     ]
   },
   {
-    "label": "The metric form",
-    "section": "The metric form",
+    "label": "A forma métrica",
+    "section": "A forma métrica",
     "subgoals": [
-      "State the metric version",
-      "Identify the closed bounded sets",
-      "Use it in a general metric space"
+      "Enunciar a versão métrica",
+      "Identificar os conjuntos fechados e limitados",
+      "Usá-la em um espaço métrico geral"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Encirclement count and closed-loop pole count",
-    "section": "Encirclement count and closed-loop pole count",
+    "label": "Contagem de envolvimentos e contagem de polos de malha fechada",
+    "section": "Contagem de envolvimentos e contagem de polos em malha fechada",
     "subgoals": [
-      "State Z = P + N with clockwise encirclement convention",
-      "Solve N = Z - P for a desired closed-loop pole count",
-      "Identify that N = 0 suffices when the open loop is stable"
+      "Enunciar Z = P + N com a convenção de envolvimento no sentido horário",
+      "Resolver N = Z - P para uma contagem desejada de polos de malha fechada",
+      "Identificar que N = 0 é suficiente quando a malha aberta é estável"
     ]
   },
   {
-    "label": "Open-loop right-half-plane poles",
-    "section": "Open-loop right-half-plane poles",
+    "label": "Polos de malha aberta no semiplano direito",
+    "section": "Polos em malha aberta no semiplano direito",
     "subgoals": [
-      "Apply P unstable open-loop poles to require negative N",
-      "Find critical gain for K/(s-p) via root crossing or encirclements",
-      "Count net direction of encirclements needed to stabilize"
+      "Aplicar P polos instáveis de malha aberta para exigir N negativo",
+      "Encontrar o ganho crítico para K/(s-p) por meio do cruzamento de raízes ou de envolvimentos",
+      "Contar a direção líquida dos envolvimentos necessários para estabilizar"
     ]
   },
   {
-    "label": "Critical gain and graphical interpretation",
-    "section": "Critical gain and graphical interpretation",
+    "label": "Ganho crítico e interpretação gráfica",
+    "section": "Ganho crítico e interpretação gráfica",
     "subgoals": [
-      "Explain gain scaling of a Nyquist plot about the origin",
-      "Locate the gain at which the locus crosses minus one",
-      "Describe indentation of imaginary-axis poles on the contour"
+      "Explicar a escala do ganho de um diagrama de Nyquist em torno da origem",
+      "Localizar o ganho no qual o lugar geométrico cruza menos um",
+      "Descrever o desvio dos polos do eixo imaginário no contorno"
     ]
   }
 ]

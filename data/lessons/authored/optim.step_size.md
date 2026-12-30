@@ -1,17 +1,17 @@
-# Step size and convergence
+# Tamanho do passo e convergência
 
-The step size controls how far gradient descent moves. Too small and progress is slow, too large and the iterates oscillate or diverge. For a quadratic there is an exact interval of stable sizes, and a natural choice inside it, which makes the trade-off quantitative rather than a matter of taste.
+O tamanho do passo controla o quanto a descida do gradiente avança. Muito pequeno e o progresso é lento; muito grande e as iteradas oscilam ou divergem. Para uma função quadrática existe um intervalo exato de tamanhos estáveis, e uma escolha natural dentro dele, o que torna o compromisso quantitativo em vez de uma questão de preferência.
 
-## Testing a step size
+## Testando um tamanho de passo
 
-On a quadratic with curvature, the iteration is stable exactly when the step size is below twice the reciprocal of the largest curvature. The fastest convergence for a simple quadratic uses the reciprocal of the curvature, and for a general quadratic the reciprocal of the largest eigenvalue. Testing a proposed size means comparing it with that bound.
+Em uma função quadrática com curvatura, a iteração é estável exatamente quando o tamanho do passo está abaixo do dobro do inverso da maior curvatura. A convergência mais rápida para uma função quadrática simples usa o inverso da curvatura e, para uma função quadrática geral, o inverso do maior autovalor. Testar um tamanho proposto significa compará-lo com esse limite.
 
-## Counting iterations
+## Contando iterações
 
-For a quadratic, the error contracts by a fixed factor per step, so the number of steps needed to reach a tolerance follows from a logarithm. If the contraction factor is r, the iteration count is the logarithm of the tolerance ratio divided by the logarithm of r. Counting this way shows why a badly conditioned problem is slow even with a perfectly chosen size.
+Para uma função quadrática, o erro se contrai por um fator fixo a cada passo, de modo que o número de passos necessários para atingir uma tolerância decorre de um logaritmo. Se o fator de contração é r, o número de iterações é o logaritmo da razão de tolerância dividido pelo logaritmo de r. Contar dessa forma mostra por que um problema mal condicionado é lento mesmo com um tamanho perfeitamente escolhido.
 
-## Choosing a stable step
+## Escolhendo um passo estável
 
-A stable step for an unknown curvature can be obtained by a line search, which reduces the size until decrease is observed. A fixed step is safe only when a bound on the curvature is known. The two strategies differ in what they assume, and a method that reports divergence usually had neither a bound nor a search.
+Um passo estável para uma curvatura desconhecida pode ser obtido por uma busca linear, que reduz o tamanho até que se observe decréscimo. Um passo fixo só é seguro quando se conhece um limite para a curvatura. As duas estratégias diferem naquilo que pressupõem, e um método que relata divergência geralmente não tinha nem um limite nem uma busca.
 
-The step size is where stability lives. Understanding the quadratic case gives the reference against which backtracking and exact line searches can be read.
+O tamanho do passo é onde mora a estabilidade. Compreender o caso quadrático fornece a referência à luz da qual a busca com retrocesso e as buscas lineares exatas podem ser interpretadas.

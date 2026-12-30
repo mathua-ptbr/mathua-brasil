@@ -1,27 +1,27 @@
-# Finitely generated modules
+# Módulos finitamente gerados
 
-## Finite Generation
+## Geração finita
 
-A module is finitely generated when finitely many elements produce every element by linear combinations.
+Um módulo é finitamente gerado quando um número finito de elementos produz todos os elementos por meio de combinações lineares.
 
-Over a principal ideal domain the structure theorem separates a free part from a torsion part.
+Sobre um domínio de ideais principais, o teorema da estrutura separa uma parte livre de uma parte de torção.
 
-The theorem generalizes the classification of finite abelian groups.
+O teorema generaliza a classificação dos grupos abelianos finitos.
 
-## Free Rank and Torsion
+## Posto livre e torção
 
-The rank of the free part is the number of independent generators.
+O posto da parte livre é o número de geradores independentes.
 
-The torsion submodule contains the elements annihilated by a nonzero scalar.
+O submódulo de torção contém os elementos anulados por um escalar não nulo.
 
-For a product of cyclic groups the torsion order is the product of the cyclic orders.
+Para um produto de grupos cíclicos, a ordem de torção é o produto das ordens cíclicas.
 
-## Fields versus the Integers
+## Corpos versus os inteiros
 
-Over a field every finitely generated module is a finite-dimensional vector space, so the torsion part vanishes.
+Sobre um corpo, todo módulo finitamente gerado é um espaço vetorial de dimensão finita, de modo que a parte de torção se anula.
 
-Over the integers the torsion part can be nontrivial.
+Sobre os inteiros, a parte de torção pode ser não trivial.
 
-The contrast explains why the same theorem looks different in linear algebra and in abelian group theory.
+O contraste explica por que o mesmo teorema parece diferente na álgebra linear e na teoria dos grupos abelianos.
 
-To read a finitely generated module, separate its free rank from its torsion subgroup. The rank is the number of copies of the base ring. The torsion order is the product of the cyclic orders that remain after the free part is removed.
+Para ler um módulo finitamente gerado, separe seu posto livre de seu subgrupo de torção. O posto é o número de cópias do anel base. A ordem de torção é o produto das ordens cíclicas que restam após a remoção da parte livre.

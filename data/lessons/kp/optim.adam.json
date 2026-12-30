@@ -1,29 +1,29 @@
 [
   {
-    "label": "The two averages",
-    "section": "The two averages",
+    "label": "As duas médias",
+    "section": "As duas médias",
     "subgoals": [
-      "Update a moment",
-      "Separate first from second",
-      "Weight recent values"
+      "Atualizar um momento",
+      "Separar o primeiro do segundo",
+      "Ponderar os valores recentes"
     ]
   },
   {
-    "label": "Bias correction",
-    "section": "Bias correction",
+    "label": "Correção de viés",
+    "section": "Correção de viés",
     "subgoals": [
-      "Compute the correction",
-      "Remove the initial bias",
-      "Compare early steps"
+      "Calcular a correção",
+      "Remover o viés inicial",
+      "Comparar os primeiros passos"
     ]
   },
   {
-    "label": "The update",
-    "section": "The update",
+    "label": "A atualização",
+    "section": "A atualização",
     "subgoals": [
-      "Form the ratio",
-      "Scale the step",
-      "Check the sign"
+      "Formar a razão",
+      "Escalar o passo",
+      "Verificar o sinal"
     ]
   }
 ]

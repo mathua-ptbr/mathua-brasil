@@ -1,29 +1,29 @@
 [
   {
-    "label": "Convolution of rectangular pulses",
-    "section": "Convolution of rectangular pulses",
+    "label": "Convolução de pulsos retangulares",
+    "section": "Convolução de pulsos retangulares",
     "subgoals": [
-      "Find the moving overlap interval for two causal rectangular pulses",
-      "Evaluate a convolution sample from overlap length and pulse heights",
-      "Identify the linear ramp and plateau regions of rectangular convolution"
+      "Encontrar o intervalo de sobreposição móvel para dois pulsos retangulares causais",
+      "Calcular uma amostra da convolução a partir do comprimento de sobreposição e das alturas dos pulsos",
+      "Identificar as regiões de rampa linear e de patamar da convolução de retângulos"
     ]
   },
   {
-    "label": "Convolution with an exponential and a step",
-    "section": "Convolution with an exponential and a step",
+    "label": "Convolução de uma exponencial com um degrau",
+    "section": "Convolução com uma exponencial e um degrau",
     "subgoals": [
-      "Set causal integration limits from zero to the output time",
-      "Derive the exponential-step response AB(1-exp(-at))/a",
-      "Compare the finite large-time limit with the transient response"
+      "Definir os limites de integração causais de zero até o instante de saída",
+      "Deduzir a resposta exponencial-degrau AB(1-exp(-at))/a",
+      "Comparar o limite finito para tempos grandes com a resposta transitória"
     ]
   },
   {
-    "label": "Two exponential kernels and distinct rates",
-    "section": "Two exponential kernels and distinct rates",
+    "label": "Dois núcleos exponenciais com taxas distintas",
+    "section": "Dois núcleos exponenciais e taxas distintas",
     "subgoals": [
-      "Evaluate the convolution of two exponentials with distinct decay rates",
-      "Check the sign and denominator of the response formula",
-      "Take the repeated-rate limit to obtain t times the exponential"
+      "Calcular a convolução de duas exponenciais com taxas de decaimento distintas",
+      "Verificar o sinal e o denominador da fórmula da resposta",
+      "Tomar o limite de taxas iguais para obter t vezes a exponencial"
     ]
   }
 ]

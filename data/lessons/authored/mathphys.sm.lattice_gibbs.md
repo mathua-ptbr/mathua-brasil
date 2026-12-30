@@ -1,57 +1,57 @@
-# Lattice spin models and finite-volume Gibbs measures
+# Modelos de spin em reticulado e medidas de Gibbs em volume finito
 
-Rigorous statistical mechanics studies how macroscopic thermodynamic behavior — magnetization, free energy, sharp phase transitions — emerges from local microscopic interactions among vast numbers of discrete degrees of freedom. In a lattice spin model, each site of a finite box $\Lambda \Subset \mathbb{Z}^d$ holds a spin $\sigma_x \in S$ (such as $\{-1, +1\}$ for Ising or $\{1, \dots, q\}$ for Potts), interacting with its neighbors and a fixed boundary configuration $\eta$ outside $\Lambda$. The finite-volume Gibbs measure weights every configuration by its Boltzmann factor $e^{-\beta H_\Lambda^\eta(\sigma)}$ and satisfies a strict variational principle: it is the unique probability distribution minimizing the Helmholtz free-energy functional.
+A mecânica estatística rigorosa estuda como o comportamento termodinâmico macroscópico — magnetização, energia livre, transições de fase abruptas — emerge de interações microscópicas locais entre um número enorme de graus de liberdade discretos. Em um modelo de spin em reticulado, cada sítio de uma caixa finita $\Lambda \Subset \mathbb{Z}^d$ carrega um spin $\sigma_x \in S$ (como $\{-1, +1\}$ para Ising ou $\{1, \dots, q\}$ para Potts), interagindo com seus vizinhos e com uma configuração de fronteira fixa $\eta$ fora de $\Lambda$. A medida de Gibbs em volume finito pondera cada configuração pelo seu fator de Boltzmann $e^{-\beta H_\Lambda^\eta(\sigma)}$ e satisfaz um princípio variacional estrito: é a única distribuição de probabilidade que minimiza o funcional de energia livre de Helmholtz.
 
-## Configuration spaces, Hamiltonians and boundary conditions
+## Espaços de configuração, hamiltonianas e condições de contorno
 
-Let $\Lambda \Subset \mathbb{Z}^d$ be a finite subset of the $d$-dimensional hypercubic lattice and let $\Omega_\Lambda = \{-1, +1\}^\Lambda$ be the finite configuration space of size $|\Omega_\Lambda| = 2^{|\Lambda|}$. For a fixed external boundary configuration $\eta \in \Omega = \{-1, +1\}^{\mathbb{Z}^d}$, the nearest-neighbor **Ising Hamiltonian** with coupling $J \in \mathbb{R}$ ($J > 0$ ferromagnetic, $J < 0$ antiferromagnetic) and magnetic field $h \in \mathbb{R}$ is
+Seja $\Lambda \Subset \mathbb{Z}^d$ um subconjunto finito do reticulado hipercúbico $d$-dimensional e seja $\Omega_\Lambda = \{-1, +1\}^\Lambda$ o espaço de configuração finito de tamanho $|\Omega_\Lambda| = 2^{|\Lambda|}$. Para uma configuração de fronteira externa fixa $\eta \in \Omega = \{-1, +1\}^{\mathbb{Z}^d}$, a **hamiltoniana de Ising** de vizinhos mais próximos com acoplamento $J \in \mathbb{R}$ ($J > 0$ ferromagnético, $J < 0$ antiferromagnético) e campo magnético $h \in \mathbb{R}$ é
 $$H_\Lambda^{\eta}(\sigma) = -J \sum_{\substack{\{x, y\} \subset \Lambda \\ \|x-y\|_1 = 1}} \sigma_x \sigma_y - J \sum_{\substack{x \in \Lambda,\, y \in \Lambda^c \\ \|x-y\|_1 = 1}} \sigma_x \eta_y - h \sum_{x \in \Lambda} \sigma_x.$$
-Common boundary choices include free (dropping the second sum), all-plus ($\eta \equiv +1$), all-minus ($\eta \equiv -1$) and periodic (identifying opposite faces of a box into a torus).
+Escolhas comuns de fronteira incluem livre (descartando a segunda soma), tudo-mais ($\eta \equiv +1$), tudo-menos ($\eta \equiv -1$) e periódica (identificando faces opostas de uma caixa em um toro).
 
-## Finite-volume Gibbs distributions and partition functions
+## Distribuições de Gibbs em volume finito e funções de partição
 
-At inverse temperature $\beta = 1/(k_B T) > 0$, the **finite-volume Gibbs specification** is the probability measure on $\Omega_\Lambda$ given by
+Na temperatura inversa $\beta = 1/(k_B T) > 0$, a **especificação de Gibbs em volume finito** é a medida de probabilidade em $\Omega_\Lambda$ dada por
 $$\mu_\Lambda^{\eta}(\sigma) = \frac{1}{Z_\Lambda^{\eta}(\beta, h)}\exp\!\bigl(-\beta H_\Lambda^{\eta}(\sigma)\bigr), \qquad Z_\Lambda^{\eta}(\beta, h) = \sum_{\sigma \in \Omega_\Lambda} \exp\!\bigl(-\beta H_\Lambda^{\eta}(\sigma)\bigr).$$
-Because $Z_\Lambda^\eta$ is a finite sum of strictly positive analytic exponentials, every finite-volume expectation $\langle f \rangle_\Lambda^\eta = \sum_\sigma f(\sigma)\mu_\Lambda^\eta(\sigma)$ is real-analytic in $(\beta, h)$ — meaning genuine non-analytic phase transitions can NEVER occur in finite volume! Derivatives of $\ln Z_\Lambda^\eta$ directly generate cumulants: $\frac{\partial \ln Z}{\partial (\beta h)} = \langle M_\Lambda \rangle$ (magnetization) and $\frac{\partial^2 \ln Z}{\partial (\beta h)^2} = \operatorname{Var}(M_\Lambda) \ge 0$ (susceptibility).
+Como $Z_\Lambda^\eta$ é uma soma finita de exponenciais analíticas estritamente positivas, toda esperança em volume finito $\langle f \rangle_\Lambda^\eta = \sum_\sigma f(\sigma)\mu_\Lambda^\eta(\sigma)$ é real-analítica em $(\beta, h)$ — o que significa que transições de fase genuinamente não analíticas NUNCA podem ocorrer em volume finito! Derivadas de $\ln Z_\Lambda^\eta$ geram diretamente cumulantes: $\frac{\partial \ln Z}{\partial (\beta h)} = \langle M_\Lambda \rangle$ (magnetização) e $\frac{\partial^2 \ln Z}{\partial (\beta h)^2} = \operatorname{Var}(M_\Lambda) \ge 0$ (suscetibilidade).
 
-## Gibbs variational principle and relative entropy
+## Princípio variacional de Gibbs e entropia relativa
 
-For any probability distribution $\nu$ on $\Omega_\Lambda$, define its **free-energy functional** $\mathcal{F}_\Lambda(\nu) = \mathbb{E}_\nu[H_\Lambda^\eta] - \beta^{-1} S(\nu)$, where $S(\nu) = -\sum_\sigma \nu(\sigma)\ln\nu(\sigma)$ is the Shannon entropy (in units $k_B = 1$). The Gibbs measure $\mu_\Lambda^\eta$ uniquely minimizes $\mathcal{F}_\Lambda(\nu)$, achieving the minimum value $-\beta^{-1}\ln Z_\Lambda^\eta$.
+Para qualquer distribuição de probabilidade $\nu$ em $\Omega_\Lambda$, defina seu **funcional de energia livre** $\mathcal{F}_\Lambda(\nu) = \mathbb{E}_\nu[H_\Lambda^\eta] - \beta^{-1} S(\nu)$, onde $S(\nu) = -\sum_\sigma \nu(\sigma)\ln\nu(\sigma)$ é a entropia de Shannon (em unidades $k_B = 1$). A medida de Gibbs $\mu_\Lambda^\eta$ minimiza $\mathcal{F}_\Lambda(\nu)$ de forma única, atingindo o valor mínimo $-\beta^{-1}\ln Z_\Lambda^\eta$.
 
-## Definition
+## Definição
 
-Let $\Lambda \Subset \mathbb{Z}^d$ be finite, $\Omega_\Lambda = S^\Lambda$ be a finite spin configuration space, $H_\Lambda^\eta \colon \Omega_\Lambda \to \mathbb{R}$ be a Hamiltonian with boundary condition $\eta$ and $\beta > 0$. The **finite-volume Gibbs measure** is
+Seja $\Lambda \Subset \mathbb{Z}^d$ finito, $\Omega_\Lambda = S^\Lambda$ um espaço de configuração de spin finito, $H_\Lambda^\eta \colon \Omega_\Lambda \to \mathbb{R}$ uma hamiltoniana com condição de contorno $\eta$ e $\beta > 0$. A **medida de Gibbs em volume finito** é
 $$\mu_\Lambda^{\eta}(\sigma) = \frac{e^{-\beta H_\Lambda^{\eta}(\sigma)}}{Z_\Lambda^{\eta}}, \qquad Z_\Lambda^{\eta} = \sum_{\omega \in \Omega_\Lambda} e^{-\beta H_\Lambda^{\eta}(\omega)}.$$
-The **Kullback-Leibler divergence** (relative entropy) of $\nu$ with respect to $\mu$ is $D_{\mathrm{KL}}(\nu \| \mu) = \sum_{\sigma} \nu(\sigma)\ln\frac{\nu(\sigma)}{\mu(\sigma)}$.
+A **divergência de Kullback-Leibler** (entropia relativa) de $\nu$ em relação a $\mu$ é $D_{\mathrm{KL}}(\nu \| \mu) = \sum_{\sigma} \nu(\sigma)\ln\frac{\nu(\sigma)}{\mu(\sigma)}$.
 
-## Theorem
+## Teorema
 
-**Finite-Volume Gibbs Variational Principle.** For every probability measure $\nu$ on $\Omega_\Lambda$,
+**Princípio variacional de Gibbs em volume finito.** Para toda medida de probabilidade $\nu$ em $\Omega_\Lambda$,
 $$\mathcal{F}_\Lambda(\nu) \equiv \sum_{\sigma \in \Omega_\Lambda} \nu(\sigma) H_\Lambda^{\eta}(\sigma) + \frac{1}{\beta}\sum_{\sigma \in \Omega_\Lambda} \nu(\sigma)\ln\nu(\sigma) \ge -\frac{1}{\beta}\ln Z_\Lambda^{\eta},$$
-with equality if and only if $\nu = \mu_\Lambda^{\eta}$.
+com igualdade se e somente se $\nu = \mu_\Lambda^{\eta}$.
 
-## Proof
+## Demonstração
 
-Because $\mu_\Lambda^{\eta}(\sigma) = Z_\Lambda^{-1}e^{-\beta H_\Lambda^{\eta}(\sigma)} > 0$ for every $\sigma \in \Omega_\Lambda$, rewrite $\beta H_\Lambda^{\eta}(\sigma) = -\ln\mu_\Lambda^{\eta}(\sigma) - \ln Z_\Lambda^{\eta}$. Substitute this identity into $\beta\mathcal{F}_\Lambda(\nu)$:
+Como $\mu_\Lambda^{\eta}(\sigma) = Z_\Lambda^{-1}e^{-\beta H_\Lambda^{\eta}(\sigma)} > 0$ para todo $\sigma \in \Omega_\Lambda$, reescreva $\beta H_\Lambda^{\eta}(\sigma) = -\ln\mu_\Lambda^{\eta}(\sigma) - \ln Z_\Lambda^{\eta}$. Substitua essa identidade em $\beta\mathcal{F}_\Lambda(\nu)$:
 $$\beta\mathcal{F}_\Lambda(\nu) = \sum_{\sigma \in \Omega_\Lambda} \nu(\sigma)\bigl(-\ln\mu_\Lambda^{\eta}(\sigma) - \ln Z_\Lambda^{\eta} + \ln\nu(\sigma)\bigr) = -\ln Z_\Lambda^{\eta} + \sum_{\sigma \in \Omega_\Lambda} \nu(\sigma)\ln\frac{\nu(\sigma)}{\mu_\Lambda^{\eta}(\sigma)},$$
-where $0\ln 0 = 0$. Using the elementary strict inequality $\ln x \le x - 1$ for $x > 0$ (with equality if and only if $x = 1$) applied to $x = \mu_\Lambda^{\eta}(\sigma)/\nu(\sigma)$ on the support $A = \{\sigma : \nu(\sigma) > 0\}$, we get
+onde $0\ln 0 = 0$. Usando a desigualdade estrita elementar $\ln x \le x - 1$ para $x > 0$ (com igualdade se e somente se $x = 1$) aplicada a $x = \mu_\Lambda^{\eta}(\sigma)/\nu(\sigma)$ no suporte $A = \{\sigma : \nu(\sigma) > 0\}$, obtemos
 $$-D_{\mathrm{KL}}(\nu \| \mu_\Lambda^{\eta}) = \sum_{\sigma \in A} \nu(\sigma)\ln\frac{\mu_\Lambda^{\eta}(\sigma)}{\nu(\sigma)} \le \sum_{\sigma \in A} \nu(\sigma)\left(\frac{\mu_\Lambda^{\eta}(\sigma)}{\nu(\sigma)} - 1\right) = \sum_{\sigma \in A}\mu_\Lambda^{\eta}(\sigma) - 1 \le 1 - 1 = 0.$$
-Hence $D_{\mathrm{KL}}(\nu \| \mu_\Lambda^\eta) \ge 0$, giving $\mathcal{F}_\Lambda(\nu) \ge -\beta^{-1}\ln Z_\Lambda^\eta$. Equality requires both $\mu_\Lambda^\eta(\sigma)/\nu(\sigma) = 1$ on $A$ and $\sum_{\sigma \in A}\mu_\Lambda^\eta(\sigma) = 1$, forcing $\nu(\sigma) = \mu_\Lambda^\eta(\sigma)$ for all $\sigma \in \Omega_\Lambda$.
+Portanto $D_{\mathrm{KL}}(\nu \| \mu_\Lambda^\eta) \ge 0$, o que dá $\mathcal{F}_\Lambda(\nu) \ge -\beta^{-1}\ln Z_\Lambda^\eta$. A igualdade exige tanto $\mu_\Lambda^\eta(\sigma)/\nu(\sigma) = 1$ em $A$ quanto $\sum_{\sigma \in A}\mu_\Lambda^\eta(\sigma) = 1$, forçando $\nu(\sigma) = \mu_\Lambda^\eta(\sigma)$ para todo $\sigma \in \Omega_\Lambda$.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a two-spin ferromagnetic Ising system ($\Lambda = \{1, 2\}$) with free boundary conditions, $J = 2$, $h = 0$ and $\beta = 0.5$. The four configurations $(\sigma_1, \sigma_2) \in \{-1, +1\}^2$ have energies $H(+,+) = H(-,-) = -2$ and $H(+,-) = H(-,+) = +2$. At $\beta = 0.5$, $\beta J = 1$, so the Boltzmann weights are $e^{+1}$ for each aligned pair and $e^{-1}$ for each anti-aligned pair. The partition function is
+Considere um sistema de Ising ferromagnético de dois spins ($\Lambda = \{1, 2\}$) com condições de contorno livres, $J = 2$, $h = 0$ e $\beta = 0.5$. As quatro configurações $(\sigma_1, \sigma_2) \in \{-1, +1\}^2$ têm energias $H(+,+) = H(-,-) = -2$ e $H(+,-) = H(-,+) = +2$. Em $\beta = 0.5$, $\beta J = 1$, então os pesos de Boltzmann são $e^{+1}$ para cada par alinhado e $e^{-1}$ para cada par antialinhado. A função de partição é
 $$Z = 2e^{1} + 2e^{-1} = 4\cosh(1) \approx 6.1723.$$
-The Gibbs probabilities are $\mu(+,+) = \mu(-,-) = \frac{e}{4\cosh 1} \approx 0.4404$ and $\mu(+,-) = \mu(-,+) = \frac{e^{-1}}{4\cosh 1} \approx 0.0596$. The spin-spin correlation is $\langle \sigma_1 \sigma_2 \rangle = \frac{2e^1 - 2e^{-1}}{2e^1 + 2e^{-1}} = \tanh(1) \approx 0.7616$.
+As probabilidades de Gibbs são $\mu(+,+) = \mu(-,-) = \frac{e}{4\cosh 1} \approx 0.4404$ e $\mu(+,-) = \mu(-,+) = \frac{e^{-1}}{4\cosh 1} \approx 0.0596$. A correlação spin-spin é $\langle \sigma_1 \sigma_2 \rangle = \frac{2e^1 - 2e^{-1}}{2e^1 + 2e^{-1}} = \tanh(1) \approx 0.7616$.
 
-## Counterexample
+## Contraexemplo
 
-If the interaction is non-summable or we drop finite-volume normalization (allowing $Z = \infty$), the Gibbs measure fails to exist as a probability distribution. Even on a **single site** with an unbounded continuous spin $\phi \in \mathbb{R}$ and inverted potential $H(\phi) = -\phi^2$ at any $\beta > 0$, $\int_{\mathbb{R}} e^{+\beta\phi^2}\,d\phi = +\infty$, so no Gibbs measure exists and $\mathcal{F}(\nu)$ is unbounded below ($\inf_\nu \mathcal{F}(\nu) = -\infty$). Likewise, for a finite system at $h = 0$, $\langle \sigma_x \rangle_\Lambda^{\mathrm{free}} = 0$ identically by spin-flip symmetry $\sigma \mapsto -\sigma$, demonstrating why spontaneous magnetization cannot appear in finite volume without symmetry-breaking boundary conditions and the infinite-volume limit.
+Se a interação não for somável ou se abandonarmos a normalização em volume finito (permitindo $Z = \infty$), a medida de Gibbs deixa de existir como distribuição de probabilidade. Mesmo em um **único sítio** com um spin contínuo ilimitado $\phi \in \mathbb{R}$ e potencial invertido $H(\phi) = -\phi^2$ para qualquer $\beta > 0$, $\int_{\mathbb{R}} e^{+\beta\phi^2}\,d\phi = +\infty$, de modo que nenhuma medida de Gibbs existe e $\mathcal{F}(\nu)$ é ilimitado inferiormente ($\inf_\nu \mathcal{F}(\nu) = -\infty$). Analogamente, para um sistema finito com $h = 0$, $\langle \sigma_x \rangle_\Lambda^{\mathrm{free}} = 0$ identicamente por simetria de inversão de spin $\sigma \mapsto -\sigma$, demonstrando por que a magnetização espontânea não pode aparecer em volume finito sem condições de contorno que quebrem a simetria e o limite de volume infinito.
 
-### Common mistake
+### Erro comum
 
-Students often compute the energy of a finite Ising lattice by summing $\sum_{x \in \Lambda} \sum_{y \sim x} (-J\sigma_x\sigma_y)$ without a factor of $1/2$, double-counting every interior bond while counting boundary bonds only once. Always index sums over **unordered edges** $\{x, y\}$ (or include $\frac{1}{2}$ strictly on interior pairs $(x, y) \in \Lambda \times \Lambda$ and NOT on boundary pairs $(x, y) \in \Lambda \times \Lambda^c$).
+Estudantes frequentemente calculam a energia de um reticulado de Ising finito somando $\sum_{x \in \Lambda} \sum_{y \sim x} (-J\sigma_x\sigma_y)$ sem um fator de $1/2$, contando cada ligação interior duas vezes enquanto contam as ligações de fronteira apenas uma vez. Sempre indexe as somas sobre **arestas não ordenadas** $\{x, y\}$ (ou inclua $\frac{1}{2}$ estritamente nos pares interiores $(x, y) \in \Lambda \times \Lambda$ e NÃO nos pares de fronteira $(x, y) \in \Lambda \times \Lambda^c$).
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Ising model and mean-field phase transitions and Conditional probability of an event. It provides the foundation for Infinite-volume Gibbs states and DLR equations, Existence of the thermodynamic limit for free energy, Transfer-matrix solution of the one-dimensional Ising model and Correlation inequalities: Griffiths and FKG.
+Esta aula se baseia no modelo de Ising e transições de fase de campo médio e em Probabilidade condicional de um evento. Ela fornece a base para Estados de Gibbs em volume infinito e equações DLR, Existência do limite termodinâmico para a energia livre, Solução por matriz de transferência do modelo de Ising unidimensional e Desigualdades de correlação: Griffiths e FKG.

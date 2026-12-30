@@ -1,29 +1,29 @@
 [
   {
-    "label": "Gittins index and UCB score definitions",
-    "section": "Definition and notation",
+    "label": "Definições do índice de Gittins e do escore UCB",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define the Gittins index as a supremum ratio of discounted reward to discounted time",
-      "Write the two-period Gittins index formula",
-      "Write the UCB1 empirical mean plus exploration bonus"
+      "Definir o índice de Gittins como um supremo da razão entre recompensa descontada e tempo descontado",
+      "Escrever a fórmula do índice de Gittins para dois períodos",
+      "Escrever a média empírica do UCB1 mais o bônus de exploração"
     ]
   },
   {
-    "label": "Index theorem and confidence-bound reasoning",
-    "section": "Assumptions and derivation",
+    "label": "Teorema do índice e raciocínio por limites de confiança",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "State independence and infinite-horizon discount assumptions for Gittins optimality",
-      "Derive the two-period index from stopping-time ratios",
-      "Explain how bounded reward concentration produces the UCB bonus and logarithmic regret"
+      "Enunciar as hipóteses de independência e de desconto em horizonte infinito para a otimalidade de Gittins",
+      "Deduzir o índice de dois períodos a partir de razões de tempos de parada",
+      "Explicar como a concentração de recompensas limitadas produz o bônus do UCB e o arrependimento logarítmico"
     ]
   },
   {
-    "label": "Gittins and UCB numerical calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos numéricos de Gittins e UCB",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute a UCB1 index from successes, pulls and horizon",
-      "Compute a two-period Gittins index from rewards and discount factor",
-      "Compare two UCB scores using different pull counts at the same horizon"
+      "Calcular um índice UCB1 a partir de sucessos, número de escolhas e horizonte",
+      "Calcular um índice de Gittins de dois períodos a partir de recompensas e do fator de desconto",
+      "Comparar dois escores UCB usando contagens de escolhas diferentes no mesmo horizonte"
     ]
   }
 ]

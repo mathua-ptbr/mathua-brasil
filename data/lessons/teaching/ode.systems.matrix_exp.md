@@ -1,17 +1,17 @@
-# The Matrix Exponential
+# A Exponencial de Matrizes
 
-**Matrix exponential:** For a square matrix $A$, $e^{At} = \sum_{n=0}^{\infty} (At)^n/n!$. The series converges for every matrix, and it is the matrix analogue of the scalar exponential.
+**Exponencial de matriz:** Para uma matriz quadrada $A$, $e^{At} = \sum_{n=0}^{\infty} (At)^n/n!$. A série converge para toda matriz, e é o análogo matricial da exponencial escalar.
 
-## The series definition
+## A definição por série
 
-The definition copies the scalar series, with the matrix product in place of multiplication. For a diagonal matrix the powers act entrywise, so the exponential is diagonal with the entries exponentiated. For a nilpotent matrix the series terminates, because some power of the matrix is zero.
+A definição copia a série escalar, com o produto matricial no lugar da multiplicação. Para uma matriz diagonal as potências agem entrada a entrada, então a exponencial é diagonal com as entradas exponenciadas. Para uma matriz nilpotente a série termina, porque alguma potência da matriz é zero.
 
-## Worked: diagonal and nilpotent matrices
+## Resolvido: matrizes diagonal e nilpotente
 
-1. For $A = \operatorname{diag}(2,3)$, $e^A = \operatorname{diag}(e^2,e^3)$.
-2. For $A = [[0,1],[0,0]]$, $A^2 = 0$, so $e^A = I + A = [[1,1],[0,1]]$.
-3. In both cases $e^{At}$ solves $x' = Ax$ with $x(0) = I$.
+1. Para $A = \operatorname{diag}(2,3)$, $e^A = \operatorname{diag}(e^2,e^3)$.
+2. Para $A = [[0,1],[0,0]]$, $A^2 = 0$, então $e^A = I + A = [[1,1],[0,1]]$.
+3. Em ambos os casos $e^{At}$ resolve $x' = Ax$ com $x(0) = I$.
 
-## Solving x' = Ax
+## Resolvendo x' = Ax
 
-Differentiating the series term by term gives $\frac{d}{dt}e^{At} = A e^{At}$, and at $t = 0$ the exponential is the identity. So $x(t) = e^{At}x_0$ solves the initial value problem. When $A$ is diagonalizable, $e^{At} = P e^{Dt} P^{-1}$; the matrix exponential is the clean way to write the solution whether or not the eigenbasis is complete.
+Derivando a série termo a termo obtém-se $\frac{d}{dt}e^{At} = A e^{At}$, e em $t = 0$ a exponencial é a identidade. Então $x(t) = e^{At}x_0$ resolve o problema de valor inicial. Quando $A$ é diagonalizável, $e^{At} = P e^{Dt} P^{-1}$; a exponencial de matrizes é a maneira limpa de escrever a solução, tenha ou não a base de autovetores completa.

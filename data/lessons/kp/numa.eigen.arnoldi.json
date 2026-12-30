@@ -3,27 +3,27 @@
     "label": "Gram-Schmidt",
     "section": "Gram-Schmidt",
     "subgoals": [
-      "Orthogonalise the new vector",
-      "Use modified Gram-Schmidt",
-      "Compare with the Lanczos recurrence"
+      "Ortogonalizar o novo vetor",
+      "Usar o Gram-Schmidt modificado",
+      "Comparar com a recorrência de Lanczos"
     ]
   },
   {
-    "label": "The Hessenberg matrix",
-    "section": "The Hessenberg matrix",
+    "label": "A matriz de Hessenberg",
+    "section": "A matriz de Hessenberg",
     "subgoals": [
-      "Read the projection",
-      "Identify the Hessenberg structure",
-      "Approximate the spectrum"
+      "Ler a projeção",
+      "Identificar a estrutura de Hessenberg",
+      "Aproximar o espectro"
     ]
   },
   {
-    "label": "Cost",
-    "section": "Cost",
+    "label": "Custo",
+    "section": "Custo",
     "subgoals": [
-      "Count the products",
-      "Count the orthogonalisation work",
-      "State the total order"
+      "Contar os produtos",
+      "Contar o trabalho de ortogonalização",
+      "Enunciar a ordem total"
     ]
   }
 ]

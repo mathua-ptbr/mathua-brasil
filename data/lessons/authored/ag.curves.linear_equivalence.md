@@ -1,35 +1,35 @@
-# Linear equivalence and divisor class groups
+# Equivalência linear e grupos de classes de divisores
 
-Linear equivalence identifies divisors that differ by the divisor of a rational function. The quotient of all divisors by principal divisors is the divisor class group, and restricting to degree-zero divisors gives the Picard group component Pic^0. Linear equivalence classes of effective divisors form projective linear systems, which translate divisor questions into linear algebra of global sections.
+A equivalência linear identifica divisores que diferem pelo divisor de uma função racional. O quociente de todos os divisores pelos divisores principais é o grupo de classes de divisores, e restringindo aos divisores de grau zero obtém-se a componente Pic^0 do grupo de Picard. As classes de equivalência linear de divisores efetivos formam sistemas lineares projetivos, que traduzem questões sobre divisores em álgebra linear das seções globais.
 
-## Definitions and hypotheses
+## Definições e hipóteses
 
-Let $C$ be a smooth projective curve over an algebraically closed field $k$. Two divisors $D,D'$ on $C$ are linearly equivalent, written $D\sim D'$, when $D-D'=(f)$ for some nonzero rational function $f\in k(C)^\times$.
+Seja $C$ uma curva projetiva lisa sobre um corpo algebricamente fechado $k$. Dois divisores $D,D'$ em $C$ são linearmente equivalentes, escrito $D\sim D'$, quando $D-D'=(f)$ para alguma função racional não nula $f\in k(C)^\times$.
 
-**Definition.** The divisor class group is $\operatorname{Cl}(C)=\operatorname{Div}(C)/\operatorname{Prin}(C)$. Since principal divisors have degree zero, the degree map descends to a homomorphism $\deg:\operatorname{Cl}(C)\to\mathbb{Z}$ with kernel $\operatorname{Pic}^0(C)$. For a divisor $D$ of degree $d$, the complete linear system is
+**Definição.** O grupo de classes de divisores é $\operatorname{Cl}(C)=\operatorname{Div}(C)/\operatorname{Prin}(C)$. Como os divisores principais têm grau zero, a aplicação grau desce a um homomorfismo $\deg:\operatorname{Cl}(C)\to\mathbb{Z}$ com núcleo $\operatorname{Pic}^0(C)$. Para um divisor $D$ de grau $d$, o sistema linear completo é
 $$|D|=\{E\ge0:E\sim D\},$$
-which is in bijection with the projectivization $\mathbb{P}(L(D))$ of the space of rational functions with $\operatorname{div}(f)+D\ge0$.
+que está em bijeção com a projetivização $\mathbb{P}(L(D))$ do espaço das funções racionais com $\operatorname{div}(f)+D\ge0$.
 
-## Theorem and proof
+## Teorema e demonstração
 
-**Theorem.** Let $C$ be a smooth projective curve over an algebraically closed field. Then:
-1. The complete linear system $|D|$ is a projective space of dimension $l(D)-1$, where $l(D)=\dim_k L(D)$.
-2. If $\deg D<0$ then $l(D)=0$ and $|D|=\emptyset$; if $\deg D=0$ then $l(D)=1$ if $D\sim0$ and $l(D)=0$ otherwise.
-3. On $\mathbb{P}^1_k$ every two effective divisors of the same degree are linearly equivalent, and $|d[\infty]|\cong\mathbb{P}^d_k$.
-4. On a curve of genus $g\ge1$ there exist effective divisors of the same degree that are not linearly equivalent, and $\operatorname{Pic}^0(C)$ is a $g$-dimensional algebraic group.
+**Teorema.** Seja $C$ uma curva projetiva lisa sobre um corpo algebricamente fechado. Então:
+1. O sistema linear completo $|D|$ é um espaço projetivo de dimensão $l(D)-1$, onde $l(D)=\dim_k L(D)$.
+2. Se $\deg D<0$ então $l(D)=0$ e $|D|=\emptyset$; se $\deg D=0$ então $l(D)=1$ se $D\sim0$ e $l(D)=0$ caso contrário.
+3. Em $\mathbb{P}^1_k$ quaisquer dois divisores efetivos do mesmo grau são linearmente equivalentes, e $|d[\infty]|\cong\mathbb{P}^d_k$.
+4. Em uma curva de gênero $g\ge1$ existem divisores efetivos do mesmo grau que não são linearmente equivalentes, e $\operatorname{Pic}^0(C)$ é um grupo algébrico de dimensão $g$.
 
-**Proof sketch.** A section of $L(D)$ is determined by a rational function $f$ with no poles worse than $D$; scaling $f$ by a nonzero scalar does not change the divisor $(f)+D\ge0$. Thus $|D|$ is the projectivization of the vector space $L(D)$, giving dimension $l(D)-1$. A function with $(f)+D\ge0$ and $\deg D<0$ would have a divisor of nonnegative degree equivalent to a negative-degree divisor, contradicting degree-zero invariance of principal divisors. On $\mathbb{P}^1$, let $D$ be an effective divisor of degree $d$ with finite part $D_f=\sum_{a_i\neq\infty} n_i[a_i]$ of degree $d_f$ and coefficient $m$ at infinity, so $d=d_f+m$. The monic polynomial $p(t)=\prod_{a_i\neq\infty}(t-a_i)^{n_i}$ has divisor $D_f-d_f[\infty]$, so $D_f\sim d_f[\infty]$, and therefore $D=D_f+m[\infty]\sim d_f[\infty]+m[\infty]=d[\infty]$. Every effective degree $d$ divisor is therefore linearly equivalent to $d[\infty]$. This derivation produces explicit equivalences on the projective line. For genus $g\ge1$, Abel's theorem and the Jacobian variety identify the neutral component of the divisor class group with a $g$-dimensional abelian variety.
+**Esboço da demonstração.** Uma seção de $L(D)$ é determinada por uma função racional $f$ sem polos piores que $D$; multiplicar $f$ por um escalar não nulo não altera o divisor $(f)+D\ge0$. Assim, $|D|$ é a projetivização do espaço vetorial $L(D)$, o que dá dimensão $l(D)-1$. Uma função com $(f)+D\ge0$ e $\deg D<0$ teria um divisor de grau não negativo equivalente a um divisor de grau negativo, contradizendo a invariância do grau zero dos divisores principais. Em $\mathbb{P}^1$, seja $D$ um divisor efetivo de grau $d$ com parte finita $D_f=\sum_{a_i\neq\infty} n_i[a_i]$ de grau $d_f$ e coeficiente $m$ no infinito, de modo que $d=d_f+m$. O polinômio mônico $p(t)=\prod_{a_i\neq\infty}(t-a_i)^{n_i}$ tem divisor $D_f-d_f[\infty]$, logo $D_f\sim d_f[\infty]$, e portanto $D=D_f+m[\infty]\sim d_f[\infty]+m[\infty]=d[\infty]$. Todo divisor efetivo de grau $d$ é, portanto, linearmente equivalente a $d[\infty]$. Essa dedução produz equivalências explícitas na reta projetiva. Para gênero $g\ge1$, o teorema de Abel e a variedade jacobiana identificam a componente neutra do grupo de classes de divisores com uma variedade abeliana de dimensão $g$.
 
-## Worked example and failure modes
+## Exemplo resolvido e modos de falha
 
-**Worked example.** On $\mathbb{P}^1_k$ with coordinate $t$, the function $f(t)=t$ has divisor
+**Exemplo resolvido.** Em $\mathbb{P}^1_k$ com coordenada $t$, a função $f(t)=t$ tem divisor
 $$(t)=[0]-[\infty],$$
-so $[0]\sim[\infty]$. More generally for any two distinct points $[a],[b]$ the function $(t-a)/(t-b)$ has divisor $[a]-[b]$, giving $[a]\sim[b]$. Consequently the effective divisor $2[0]$ is linearly equivalent to $2[\infty]$, and the complete linear system $|2[\infty]|$ consists of all effective divisors of degree two. It is isomorphic to $\mathbb{P}^2_k$ because homogeneous binary forms of degree two modulo nonzero scalar form a three-dimensional vector space whose projectivization is a projective plane with coordinates $[a:b:c]$.
+logo $[0]\sim[\infty]$. Mais geralmente, para quaisquer dois pontos distintos $[a],[b]$, a função $(t-a)/(t-b)$ tem divisor $[a]-[b]$, o que dá $[a]\sim[b]$. Consequentemente, o divisor efetivo $2[0]$ é linearmente equivalente a $2[\infty]$, e o sistema linear completo $|2[\infty]|$ consiste em todos os divisores efetivos de grau dois. Ele é isomorfo a $\mathbb{P}^2_k$ porque as formas binárias homogêneas de grau dois módulo escalar não nulo formam um espaço vetorial tridimensional cuja projetivização é um plano projetivo com coordenadas $[a:b:c]$.
 
-**Counterexample.** On an elliptic curve $E$ with origin $O$ the divisors $[P]$ and $[Q]$ for $P\neq Q$ both have degree one, but they are not linearly equivalent. This allows one to define the group structure on $E$ by declaring $P\sim Q$ in $\operatorname{Pic}^0$ after subtracting the base point $O$, which produces a nontrivial group. More directly, if $[P]-[Q]=(f)$ then $f$ would have one simple zero and one simple pole, defining a degree-one map $E\to\mathbb{P}^1$ and forcing $E\cong\mathbb{P}^1$, a contradiction.
+**Contraexemplo.** Em uma curva elíptica $E$ com origem $O$, os divisores $[P]$ e $[Q]$ para $P\neq Q$ têm ambos grau um, mas não são linearmente equivalentes. Isso permite definir a estrutura de grupo em $E$ declarando $P\sim Q$ em $\operatorname{Pic}^0$ após subtrair o ponto base $O$, o que produz um grupo não trivial. Mais diretamente, se $[P]-[Q]=(f)$ então $f$ teria um zero simples e um polo simples, definindo uma aplicação de grau um $E\to\mathbb{P}^1$ e forçando $E\cong\mathbb{P}^1$, uma contradição.
 
-**Common mistake.** A student may assume that $\operatorname{Pic}^0(C)$ is trivial because any divisor can be moved to any other divisor of the same degree. That is true on $\mathbb{P}^1$ but false on positive-genus curves, where the dimension of $\operatorname{Pic}^0(C)$ is the genus $g$. Also one must not confuse linear equivalence with equality of divisors: on $\mathbb{P}^1$ the divisors $[0]$ and $[\infty]$ are distinct as formal sums, yet they are linearly equivalent because $(t)=[0]-[\infty]$.
+**Erro comum.** Um estudante pode supor que $\operatorname{Pic}^0(C)$ é trivial porque qualquer divisor pode ser movido para qualquer outro divisor do mesmo grau. Isso é verdade em $\mathbb{P}^1$, mas falso em curvas de gênero positivo, onde a dimensão de $\operatorname{Pic}^0(C)$ é o gênero $g$. Além disso, não se deve confundir equivalência linear com igualdade de divisores: em $\mathbb{P}^1$ os divisores $[0]$ e $[\infty]$ são distintos como somas formais, mas são linearmente equivalentes porque $(t)=[0]-[\infty]$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Weil divisors, Cartier divisors and rational functions. It supports Riemann-Roch, the group law on elliptic curves and the geometry of linear systems on curves.
+Esta aula se apoia em divisores de Weil, divisores de Cartier e funções racionais. Ela dá suporte ao teorema de Riemann-Roch, à lei de grupo em curvas elípticas e à geometria dos sistemas lineares em curvas.

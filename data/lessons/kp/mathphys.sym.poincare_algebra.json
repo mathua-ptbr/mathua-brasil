@@ -1,29 +1,29 @@
 [
   {
-    "label": "Semidirect product and the ten Poincare generators",
-    "section": "Semidirect product and the ten Poincare generators",
+    "label": "Produto semidireto e os dez geradores de Poincaré",
+    "section": "Produto semidireto e os dez geradores de Poincaré",
     "subgoals": [
-      "Compose Poincare group elements (a_1, Lambda_1)(a_2, Lambda_2) = (a_1 + Lambda_1 a_2, Lambda_1 Lambda_2)",
-      "Compute structure constants and commutators [M_{mu nu}, P_rho] of the ten-dimensional Poincare algebra",
-      "Verify that translations form an abelian normal subgroup of the Poincare group"
+      "Compor elementos do grupo de Poincaré (a_1, Lambda_1)(a_2, Lambda_2) = (a_1 + Lambda_1 a_2, Lambda_1 Lambda_2)",
+      "Calcular as constantes de estrutura e os comutadores [M_{mu nu}, P_rho] da álgebra de Poincaré de dez dimensões",
+      "Verificar que as translações formam um subgrupo normal abeliano do grupo de Poincaré"
     ]
   },
   {
-    "label": "Pauli-Lubanski pseudovector and the two Casimir operators",
-    "section": "Pauli-Lubanski pseudovector and the two Casimir operators",
+    "label": "Pseudo-vetor de Pauli-Lubanski e os dois operadores de Casimir",
+    "section": "Pseudovetor de Pauli-Lubanski e os dois operadores de Casimir",
     "subgoals": [
-      "Compute components of the Pauli-Lubanski vector W^mu in rest and boosted frames",
-      "Verify the orthogonality identity W_mu P^mu = 0 and commutation [W_mu, P_nu] = 0",
-      "Confirm that C_1 = P^2 and C_2 = W^2 commute with all ten Poincare generators"
+      "Calcular as componentes do vetor de Pauli-Lubanski W^mu em referenciais de repouso e com impulso",
+      "Verificar a identidade de ortogonalidade W_mu P^mu = 0 e a comutação [W_mu, P_nu] = 0",
+      "Confirmar que C_1 = P^2 e C_2 = W^2 comutam com todos os dez geradores de Poincaré"
     ]
   },
   {
-    "label": "Mass and spin from Casimir eigenvalues",
-    "section": "Mass and spin from Casimir eigenvalues",
+    "label": "Massa e spin a partir dos autovalores de Casimir",
+    "section": "Massa e spin a partir dos autovalores de Casimir",
     "subgoals": [
-      "Compute C_1 = m^2 and C_2 = -m^2 s(s+1) for massive particles of given mass and spin",
-      "Extract spin s from the ratio -C_2 / C_1 = s(s+1)",
-      "Explain why both Casimirs vanish for massless helicity representations where W^mu = lambda P^mu"
+      "Calcular C_1 = m^2 e C_2 = -m^2 s(s+1) para partículas massivas de massa e spin dados",
+      "Extrair o spin s a partir da razão -C_2 / C_1 = s(s+1)",
+      "Explicar por que ambos os operadores de Casimir se anulam para representações de helicidade sem massa, em que W^mu = lambda P^mu"
     ]
   }
 ]

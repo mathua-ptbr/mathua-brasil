@@ -1,7 +1,7 @@
 [
   {
     "id": "calc.deriv.partial",
-    "label": "Partial derivatives",
+    "label": "Derivadas parciais",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -15,7 +15,7 @@
   },
   {
     "id": "calc.seq.euler",
-    "label": "Euler's number as a limit of a sequence",
+    "label": "O número de Euler como limite de uma sequência",
     "domain": "calc3",
     "subdomain": "calculus.sequences",
     "grading_type": "symbolic",
@@ -29,7 +29,7 @@
   },
   {
     "id": "calc.seq.function_sequences",
-    "label": "Sequences of functions",
+    "label": "Sequências de funções",
     "domain": "calc3",
     "subdomain": "calculus.sequences",
     "grading_type": "symbolic",
@@ -43,7 +43,7 @@
   },
   {
     "id": "calc.deriv.chain_multi",
-    "label": "Chain rule in multivariable calculus",
+    "label": "Regra da cadeia no cálculo de várias variáveis",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -57,7 +57,7 @@
   },
   {
     "id": "calc.deriv.gradient",
-    "label": "Gradient of a multivariable function",
+    "label": "Gradiente de uma função de várias variáveis",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "tuple",
@@ -71,7 +71,7 @@
   },
   {
     "id": "calc.deriv.directional",
-    "label": "Directional derivatives",
+    "label": "Derivadas direcionais",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -85,7 +85,7 @@
   },
   {
     "id": "calc.deriv.partial_higher",
-    "label": "Higher-order partial derivatives",
+    "label": "Derivadas parciais de ordem superior",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -99,7 +99,7 @@
   },
   {
     "id": "calc.deriv.clairaut",
-    "label": "Clairaut-Schwarz theorem on mixed partials",
+    "label": "Teorema de Clairaut-Schwarz sobre derivadas mistas",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -113,7 +113,7 @@
   },
   {
     "id": "calc.deriv.total_diff",
-    "label": "Differentiability and the total differential",
+    "label": "Diferenciabilidade e a diferencial total",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "symbolic",
@@ -128,7 +128,7 @@
   },
   {
     "id": "calc.deriv.jacobian",
-    "label": "Jacobian matrix of a vector function",
+    "label": "Matriz jacobiana de uma função vetorial",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "tuple",
@@ -142,7 +142,7 @@
   },
   {
     "id": "calc.vec.arc_length",
-    "label": "Arc length of a parametrised curve",
+    "label": "Comprimento de arco de uma curva parametrizada",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -157,7 +157,7 @@
   },
   {
     "id": "calc.vec.curvature",
-    "label": "Curvature",
+    "label": "Curvatura",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -172,7 +172,7 @@
   },
   {
     "id": "calc.vec.line_integral",
-    "label": "Line integrals",
+    "label": "Integrais de linha",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -187,7 +187,7 @@
   },
   {
     "id": "calc.vec.jacobian_value",
-    "label": "The Jacobian as a change of measure",
+    "label": "O jacobiano como mudança de medida",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -201,7 +201,7 @@
   },
   {
     "id": "calc.multi.double_integral_rect",
-    "label": "Double integrals over a rectangle",
+    "label": "Integrais duplas sobre um retângulo",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -216,7 +216,7 @@
   },
   {
     "id": "calc.multi.triple_integral_box",
-    "label": "Triple integrals over a box",
+    "label": "Integrais triplas sobre uma caixa",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -230,7 +230,7 @@
   },
   {
     "id": "calc.vec.curl",
-    "label": "The curl of a planar field",
+    "label": "O rotacional de um campo plano",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -244,7 +244,7 @@
   },
   {
     "id": "calc.vec.divergence",
-    "label": "Divergence",
+    "label": "Divergente",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -258,7 +258,7 @@
   },
   {
     "id": "calc.vec.conservative_test",
-    "label": "Testing a field for a potential",
+    "label": "Testar se um campo tem potencial",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -273,7 +273,7 @@
   },
   {
     "id": "calc.vec.greens_theorem",
-    "label": "Green's theorem",
+    "label": "Teorema de Green",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -288,7 +288,7 @@
   },
   {
     "id": "calc.multi.transform_jacobian",
-    "label": "The Jacobian of a linear change of variables",
+    "label": "O jacobiano de uma mudança de variáveis linear",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -302,7 +302,7 @@
   },
   {
     "id": "calc.multi.double_integral_region",
-    "label": "Double integrals over a general region",
+    "label": "Integrais duplas sobre uma região geral",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -316,7 +316,7 @@
   },
   {
     "id": "calc.multi.saddle_test",
-    "label": "The second-derivative test in two variables",
+    "label": "O teste da segunda derivada em duas variáveis",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -330,7 +330,7 @@
   },
   {
     "id": "calc.multi.lagrange",
-    "label": "Lagrange multipliers",
+    "label": "Multiplicadores de Lagrange",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -345,7 +345,7 @@
   },
   {
     "id": "calc.vec.divergence_theorem",
-    "label": "The divergence theorem",
+    "label": "Teorema da divergência",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -360,7 +360,7 @@
   },
   {
     "id": "calc.vec.flux_uniform",
-    "label": "Flux through a surface",
+    "label": "Fluxo através de uma superfície",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -374,7 +374,7 @@
   },
   {
     "id": "calc.vec.potential_value",
-    "label": "Evaluating a potential",
+    "label": "Calcular o valor de um potencial",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -388,7 +388,7 @@
   },
   {
     "id": "calc.multi.coordinates_jacobian",
-    "label": "Volume elements in cylindrical and spherical coordinates",
+    "label": "Elementos de volume em coordenadas cilíndricas e esféricas",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -402,7 +402,7 @@
   },
   {
     "id": "calc.vec.surface_area",
-    "label": "Surface area of a graph",
+    "label": "Área de superfície de um gráfico",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -417,7 +417,7 @@
   },
   {
     "id": "calc.vec.curl_3d",
-    "label": "The curl in three dimensions",
+    "label": "O rotacional em três dimensões",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -431,7 +431,7 @@
   },
   {
     "id": "calc.vec.stokes",
-    "label": "Stokes' theorem",
+    "label": "Teorema de Stokes",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -446,7 +446,7 @@
   },
   {
     "id": "calc.vec.work",
-    "label": "Work as a line integral",
+    "label": "Trabalho como integral de linha",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -460,7 +460,7 @@
   },
   {
     "id": "calc.integral.average_value",
-    "label": "The average value of a function",
+    "label": "O valor médio de uma função",
     "domain": "calc3",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -474,7 +474,7 @@
   },
   {
     "id": "calc.integral.cross_section_volume",
-    "label": "Volumes from known cross-sections",
+    "label": "Volumes a partir de seções transversais conhecidas",
     "domain": "calc3",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -488,7 +488,7 @@
   },
   {
     "id": "calc.multi.change_order",
-    "label": "Changing the order of integration",
+    "label": "Mudança da ordem de integração",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -502,7 +502,7 @@
   },
   {
     "id": "calc.multi.tangent_plane",
-    "label": "The tangent plane and linear approximation",
+    "label": "O plano tangente e a aproximação linear",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -517,7 +517,7 @@
   },
   {
     "id": "calc.multi.closed_extrema",
-    "label": "Extrema on a closed region",
+    "label": "Extremos em uma região fechada",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -531,7 +531,7 @@
   },
   {
     "id": "calc.polar.area",
-    "label": "Area in polar coordinates",
+    "label": "Área em coordenadas polares",
     "domain": "calc3",
     "subdomain": "calculus.polar",
     "grading_type": "numeric",
@@ -546,7 +546,7 @@
   },
   {
     "id": "calc.polar.slope",
-    "label": "The slope of a polar curve",
+    "label": "O coeficiente angular de uma curva polar",
     "domain": "calc3",
     "subdomain": "calculus.polar",
     "grading_type": "numeric",
@@ -561,7 +561,7 @@
   },
   {
     "id": "calc.seq.limit_value",
-    "label": "The limit of a rational sequence",
+    "label": "O limite de uma sequência racional",
     "domain": "calc3",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -575,7 +575,7 @@
   },
   {
     "id": "calc.seq.recursive_value",
-    "label": "Recursive sequences",
+    "label": "Sequências recorrentes",
     "domain": "calc3",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -589,7 +589,7 @@
   },
   {
     "id": "calc.seq.arithmetic_sum",
-    "label": "The sum of an arithmetic sequence",
+    "label": "A soma de uma progressão aritmética",
     "domain": "calc3",
     "subdomain": "calculus.sequences",
     "grading_type": "numeric",
@@ -603,7 +603,7 @@
   },
   {
     "id": "calc.multi.mass_lamina",
-    "label": "The mass of a lamina",
+    "label": "A massa de uma lâmina",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -617,7 +617,7 @@
   },
   {
     "id": "calc.integral.substitution_value",
-    "label": "A definite integral by substitution",
+    "label": "Uma integral definida por substituição",
     "domain": "calc3",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -632,7 +632,7 @@
   },
   {
     "id": "calc.integral.mass_density",
-    "label": "Mass from a variable density",
+    "label": "Massa a partir de uma densidade variável",
     "domain": "calc3",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -646,7 +646,7 @@
   },
   {
     "id": "calc.deriv.higher_order_value",
-    "label": "Evaluating a higher-order derivative",
+    "label": "Calcular o valor de uma derivada de ordem superior",
     "domain": "calc3",
     "subdomain": "calculus.derivatives",
     "grading_type": "numeric",
@@ -660,7 +660,7 @@
   },
   {
     "id": "calc.polar.arc_length",
-    "label": "Arc length in polar coordinates",
+    "label": "Comprimento de arco em coordenadas polares",
     "domain": "calc3",
     "subdomain": "calculus.polar",
     "grading_type": "numeric",
@@ -675,7 +675,7 @@
   },
   {
     "id": "calc.vec.torsion",
-    "label": "Torsion of a space curve",
+    "label": "Torção de uma curva no espaço",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -690,7 +690,7 @@
   },
   {
     "id": "calc.vec.frenet",
-    "label": "The Frenet frame",
+    "label": "O triedro de Frenet",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "tuple",
@@ -705,7 +705,7 @@
   },
   {
     "id": "calc.multi.taylor2",
-    "label": "Second-order Taylor approximation",
+    "label": "Aproximação de Taylor de segunda ordem",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -720,7 +720,7 @@
   },
   {
     "id": "calc.integral.double_polar",
-    "label": "Double integrals in polar coordinates",
+    "label": "Integrais duplas em coordenadas polares",
     "domain": "calc3",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -734,7 +734,7 @@
   },
   {
     "id": "calc.integral.surface_scalar",
-    "label": "Scalar surface integrals",
+    "label": "Integrais de superfície escalares",
     "domain": "calc3",
     "subdomain": "calculus.integrals",
     "grading_type": "numeric",
@@ -748,7 +748,7 @@
   },
   {
     "id": "calc.multi.lagrange_two",
-    "label": "Lagrange multipliers with two constraints",
+    "label": "Multiplicadores de Lagrange com duas restrições",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -762,7 +762,7 @@
   },
   {
     "id": "calc.multi.implicit_function",
-    "label": "The implicit function theorem",
+    "label": "O teorema da função implícita",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -776,7 +776,7 @@
   },
   {
     "id": "calc.multi.inverse_function",
-    "label": "The inverse function theorem",
+    "label": "O teorema da função inversa",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -790,7 +790,7 @@
   },
   {
     "id": "calc.multi.iterated_limits",
-    "label": "Iterated limits",
+    "label": "Limites iterados",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -804,7 +804,7 @@
   },
   {
     "id": "calc.multi.euler_homogeneous",
-    "label": "Euler's homogeneous function theorem",
+    "label": "Teorema de Euler para funções homogêneas",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -818,7 +818,7 @@
   },
   {
     "id": "calc.vec.line_scalar",
-    "label": "Scalar line integrals",
+    "label": "Integrais de linha escalares",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -832,7 +832,7 @@
   },
   {
     "id": "calc.vec.parametric_surface",
-    "label": "Parametric surface area",
+    "label": "Área de superfície parametrizada",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -846,7 +846,7 @@
   },
   {
     "id": "calc.vec.flux_general",
-    "label": "General flux integrals",
+    "label": "Integrais de fluxo gerais",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -860,7 +860,7 @@
   },
   {
     "id": "calc.vec.identities",
-    "label": "Vector identities",
+    "label": "Identidades vetoriais",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -874,7 +874,7 @@
   },
   {
     "id": "calc.multi.functions_several",
-    "label": "Functions of several variables",
+    "label": "Funções de várias variáveis",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -889,7 +889,7 @@
   },
   {
     "id": "calc.multi.level_curves",
-    "label": "Level curves and contour diagrams",
+    "label": "Curvas de nível e diagramas de contorno",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -904,7 +904,7 @@
   },
   {
     "id": "calc.vec.vector_function",
-    "label": "Vector-valued functions",
+    "label": "Funções vetoriais",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -919,7 +919,7 @@
   },
   {
     "id": "calc.multi.quadric_surfaces",
-    "label": "Quadric surfaces",
+    "label": "Superfícies quádricas",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
     "prerequisites": [
@@ -934,7 +934,7 @@
   },
   {
     "id": "calc.multi.triple_integral_region",
-    "label": "Triple integrals over general regions",
+    "label": "Integrais triplas em regiões gerais",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
     "prerequisites": [
@@ -949,7 +949,7 @@
   },
   {
     "id": "calc.vec.vector_field",
-    "label": "Vector fields",
+    "label": "Campos vetoriais",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
     "prerequisites": [
@@ -964,7 +964,7 @@
   },
   {
     "id": "calc.vec.surface_tangent",
-    "label": "Tangent planes to parameterized surfaces",
+    "label": "Planos tangentes a superfícies parametrizadas",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
     "prerequisites": [
@@ -979,7 +979,7 @@
   },
   {
     "id": "calc.multi.continuity",
-    "label": "Continuity of functions of several variables",
+    "label": "Continuidade de funções de várias variáveis",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
     "prerequisites": [
@@ -994,7 +994,7 @@
   },
   {
     "id": "calc.multi.moments_3d",
-    "label": "Moments and centers of mass in three dimensions",
+    "label": "Momentos e centros de massa em três dimensões",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
     "prerequisites": [
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "calc.vec.normal_line",
-    "label": "Normal lines to surfaces",
+    "label": "Retas normais a superfícies",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
     "prerequisites": [
@@ -1024,7 +1024,7 @@
   },
   {
     "id": "calc.vec.orientation",
-    "label": "Orientation of surfaces",
+    "label": "Orientação de superfícies",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1038,7 +1038,7 @@
   },
   {
     "id": "calc.vec.oriented_flux",
-    "label": "Oriented surface flux",
+    "label": "Fluxo através de superfície orientada",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1053,7 +1053,7 @@
   },
   {
     "id": "calc.vec.differential_form",
-    "label": "Differential forms",
+    "label": "Formas diferenciais",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1067,7 +1067,7 @@
   },
   {
     "id": "calc.vec.wedge_product",
-    "label": "The wedge product",
+    "label": "O produto wedge",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "calc.vec.exterior_derivative",
-    "label": "The exterior derivative",
+    "label": "A derivada exterior",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1095,7 +1095,7 @@
   },
   {
     "id": "calc.vec.general_stokes",
-    "label": "Generalized Stokes' theorem",
+    "label": "Teorema de Stokes generalizado",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1110,7 +1110,7 @@
   },
   {
     "id": "calc.vec.pullback",
-    "label": "Pullback of a differential form",
+    "label": "Pullback de uma forma diferencial",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1124,7 +1124,7 @@
   },
   {
     "id": "calc.vec.closed_exact",
-    "label": "Closed and exact forms",
+    "label": "Formas fechadas e exatas",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "calc.vec.vector_potential",
-    "label": "Vector potentials",
+    "label": "Potenciais vetoriais",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1152,7 +1152,7 @@
   },
   {
     "id": "calc.vec.helmholtz",
-    "label": "Helmholtz decomposition",
+    "label": "Decomposição de Helmholtz",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1167,7 +1167,7 @@
   },
   {
     "id": "calc.vec.gauge",
-    "label": "Gauge transformations",
+    "label": "Transformações de gauge",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1181,7 +1181,7 @@
   },
   {
     "id": "calc.multi.harmonic",
-    "label": "Harmonic functions",
+    "label": "Funções harmônicas",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1195,7 +1195,7 @@
   },
   {
     "id": "calc.multi.mean_value",
-    "label": "The mean value property",
+    "label": "A propriedade do valor médio",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1209,7 +1209,7 @@
   },
   {
     "id": "calc.multi.maximum_principle",
-    "label": "The maximum principle",
+    "label": "O princípio do máximo",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1223,7 +1223,7 @@
   },
   {
     "id": "calc.multi.poisson",
-    "label": "The Poisson equation",
+    "label": "A equação de Poisson",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1237,7 +1237,7 @@
   },
   {
     "id": "calc.multi.dirichlet",
-    "label": "The Dirichlet problem",
+    "label": "O problema de Dirichlet",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1251,7 +1251,7 @@
   },
   {
     "id": "calc.multi.neumann",
-    "label": "The Neumann problem",
+    "label": "O problema de Neumann",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1265,7 +1265,7 @@
   },
   {
     "id": "calc.vec.greens_identity",
-    "label": "Green's identities",
+    "label": "Identidades de Green",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "calc.multi.fundamental_solution",
-    "label": "The fundamental solution",
+    "label": "A solução fundamental",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1294,7 +1294,7 @@
   },
   {
     "id": "calc.vec.euler_lagrange",
-    "label": "The Euler-Lagrange equation",
+    "label": "A equação de Euler-Lagrange",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1309,7 +1309,7 @@
   },
   {
     "id": "calc.vec.first_variation",
-    "label": "The first variation",
+    "label": "A primeira variação",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1323,7 +1323,7 @@
   },
   {
     "id": "calc.vec.geodesic",
-    "label": "Geodesics",
+    "label": "Geodésicas",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1337,7 +1337,7 @@
   },
   {
     "id": "calc.vec.minimal_surface",
-    "label": "Minimal surfaces",
+    "label": "Superfícies mínimas",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1351,7 +1351,7 @@
   },
   {
     "id": "calc.multi.surface_measure",
-    "label": "Surface measure",
+    "label": "Medida de superfície",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1366,7 +1366,7 @@
   },
   {
     "id": "calc.multi.fourier",
-    "label": "Multivariable Fourier transform",
+    "label": "Transformada de Fourier em várias variáveis",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1380,7 +1380,7 @@
   },
   {
     "id": "calc.multi.convolution",
-    "label": "Multivariable convolution",
+    "label": "Convolução em várias variáveis",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1394,7 +1394,7 @@
   },
   {
     "id": "calc.multi.laplace_operator",
-    "label": "The Laplacian",
+    "label": "O laplaciano",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1409,7 +1409,7 @@
   },
   {
     "id": "calc.multi.green_function",
-    "label": "Green functions for the Laplacian",
+    "label": "Funções de Green para o laplaciano",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1424,7 +1424,7 @@
   },
   {
     "id": "calc.multi.heat_kernel",
-    "label": "The heat kernel on the real line",
+    "label": "O núcleo do calor na reta real",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1439,7 +1439,7 @@
   },
   {
     "id": "calc.multi.wave_equation",
-    "label": "The wave equation in one dimension",
+    "label": "A equação da onda em uma dimensão",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1454,7 +1454,7 @@
   },
   {
     "id": "calc.multi.separation",
-    "label": "Separation of variables",
+    "label": "Separação de variáveis",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1469,7 +1469,7 @@
   },
   {
     "id": "calc.multi.sturm_liouville",
-    "label": "Sturm-Liouville problems",
+    "label": "Problemas de Sturm-Liouville",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1484,7 +1484,7 @@
   },
   {
     "id": "calc.multi.legendre",
-    "label": "Legendre polynomials and their generating function",
+    "label": "Polinômios de Legendre e sua função geradora",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1498,7 +1498,7 @@
   },
   {
     "id": "calc.multi.bessel",
-    "label": "Bessel functions of the first kind",
+    "label": "Funções de Bessel de primeira espécie",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1512,7 +1512,7 @@
   },
   {
     "id": "calc.multi.spherical_harmonics",
-    "label": "Spherical harmonics in three dimensions",
+    "label": "Harmônicos esféricos em três dimensões",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1527,7 +1527,7 @@
   },
   {
     "id": "calc.multi.delta",
-    "label": "The Dirac delta in several variables",
+    "label": "O delta de Dirac em várias variáveis",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1542,7 +1542,7 @@
   },
   {
     "id": "calc.multi.weak_derivative",
-    "label": "Weak derivatives",
+    "label": "Derivadas fracas",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1557,7 +1557,7 @@
   },
   {
     "id": "calc.multi.sobolev",
-    "label": "Sobolev spaces",
+    "label": "Espaços de Sobolev",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1571,7 +1571,7 @@
   },
   {
     "id": "calc.multi.weak_solution",
-    "label": "Weak solutions of elliptic problems",
+    "label": "Soluções fracas de problemas elípticos",
     "domain": "calc3",
     "subdomain": "calculus.multivariable",
     "grading_type": "numeric",
@@ -1586,7 +1586,7 @@
   },
   {
     "id": "calc.vec.form_integral",
-    "label": "Integrating differential forms",
+    "label": "Integração de formas diferenciais",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1601,7 +1601,7 @@
   },
   {
     "id": "calc.vec.stokes_manifold",
-    "label": "Stokes' theorem on manifolds",
+    "label": "Teorema de Stokes em variedades",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "calc.vec.de_rham",
-    "label": "The de Rham cohomology",
+    "label": "A cohomologia de de Rham",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1631,7 +1631,7 @@
   },
   {
     "id": "calc.vec.hodge_star",
-    "label": "The Hodge star operator",
+    "label": "O operador estrela de Hodge",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1646,7 +1646,7 @@
   },
   {
     "id": "calc.vec.christoffel",
-    "label": "Christoffel symbols",
+    "label": "Símbolos de Christoffel",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1661,7 +1661,7 @@
   },
   {
     "id": "calc.vec.covariant_derivative",
-    "label": "Covariant derivatives",
+    "label": "Derivadas covariantes",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1675,7 +1675,7 @@
   },
   {
     "id": "calc.vec.riemann_tensor",
-    "label": "The Riemann curvature tensor",
+    "label": "O tensor de curvatura de Riemann",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1689,7 +1689,7 @@
   },
   {
     "id": "calc.vec.connection_form",
-    "label": "Connection forms and curvature",
+    "label": "Formas de conexão e curvatura",
     "domain": "calc3",
     "subdomain": "calculus.vector",
     "grading_type": "numeric",
@@ -1704,7 +1704,7 @@
   },
   {
     "id": "calc.adv.gamma_function",
-    "label": "The gamma function and its integral",
+    "label": "A função gama e sua integral",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",
@@ -1719,7 +1719,7 @@
   },
   {
     "id": "calc.adv.asymptotic",
-    "label": "Asymptotic expansions",
+    "label": "Expansões assintóticas",
     "domain": "calc3",
     "subdomain": "calculus.advanced",
     "grading_type": "numeric",

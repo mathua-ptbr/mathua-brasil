@@ -1,56 +1,56 @@
-# Phasors and AC complex impedance
+# Fasores e impedância complexa em CA
 
-Solving sinusoidal steady-state AC circuits with differential equations quickly becomes tedious because resistors, inductors and capacitors shift current relative to voltage by different phases. The phasor method converts calculus into complex algebra: every sinusoidal voltage or current at angular frequency $\omega$ is represented as the real part of a rotating complex exponential $A e^{j\omega t}$ (or $A e^{i\omega t}$). Time differentiation simply multiplies by $j\omega$, replacing every passive component with a complex impedance $Z$ that obeys the exact same series, parallel and Ohm's law rules as DC resistance—while capturing both amplitude attenuation and phase shift simultaneously.
+Resolver circuitos de corrente alternada em regime senoidal permanente com equações diferenciais rapidamente se torna trabalhoso, porque resistores, indutores e capacitores deslocam a corrente em relação à tensão por fases diferentes. O método dos fasores converte o cálculo em álgebra complexa: toda tensão ou corrente senoidal na frequência angular $\omega$ é representada como a parte real de uma exponencial complexa girante $A e^{j\omega t}$ (ou $A e^{i\omega t}$). A diferenciação no tempo simplesmente multiplica por $j\omega$, substituindo cada componente passivo por uma impedância complexa $Z$ que obedece exatamente às mesmas regras de associação em série, em paralelo e da lei de Ohm que a resistência em CC — capturando simultaneamente tanto a atenuação de amplitude quanto a defasagem.
 
-## Inductive and capacitive reactances
+## Reatâncias indutiva e capacitiva
 
-At sinusoidal driving angular frequency $\omega = 2\pi f$, the complex impedances of an ideal resistor, inductor and capacitor are
+Na frequência angular de excitação senoidal $\omega = 2\pi f$, as impedâncias complexas de um resistor, um indutor e um capacitor ideais são
 $$Z_R = R, \qquad Z_L = j\omega L = j X_L, \qquad Z_C = \frac{1}{j\omega C} = -j X_C,$$
-where the real **inductive reactance** $X_L = \omega L$ grows linearly with frequency and the real **capacitive reactance** $X_C = 1/(\omega C)$ shrinks inversely with frequency. Across an inductor, voltage leads current by $90^\circ$; across a capacitor, voltage lags current by $90^\circ$.
+em que a **reatância indutiva** real $X_L = \omega L$ cresce linearmente com a frequência e a **reatância capacitiva** real $X_C = 1/(\omega C)$ diminui inversamente com a frequência. Em um indutor, a tensão está adiantada $90^\circ$ em relação à corrente; em um capacitor, a tensão está atrasada $90^\circ$ em relação à corrente.
 
-## Series RLC impedance magnitude and RMS current
+## Módulo da impedância e corrente eficaz em RLC série
 
-For a series $RLC$ circuit driven by RMS voltage $V_{\text{rms}}$ at angular frequency $\omega$, impedances add directly: $Z = R + j(X_L - X_C)$. Its magnitude and the resulting RMS current are
+Para um circuito $RLC$ em série excitado por uma tensão eficaz $V_{\text{rms}}$ na frequência angular $\omega$, as impedâncias se somam diretamente: $Z = R + j(X_L - X_C)$. Seu módulo e a corrente eficaz resultante são
 $$|Z| = \sqrt{R^2 + (X_L - X_C)^2}, \qquad I_{\text{rms}} = \frac{V_{\text{rms}}}{|Z|}.$$
-At series resonance ($\omega = \omega_0 = 1/\sqrt{LC}$), $X_L = X_C$, the imaginary part cancels identically, impedance hits its minimum $|Z| = R$ and current reaches its peak $V_{\text{rms}}/R$.
+Na ressonância série ($\omega = \omega_0 = 1/\sqrt{LC}$), $X_L = X_C$, a parte imaginária se cancela identicamente, a impedância atinge seu mínimo $|Z| = R$ e a corrente atinge seu pico $V_{\text{rms}}/R$.
 
-## Phase angle and average AC real power
+## Ângulo de fase e potência real média em CA
 
-The phase angle $\phi$ by which source voltage leads current satisfies $\tan\phi = (X_L - X_C)/R$ and defines the **power factor** $\cos\phi = R/|Z|$. Because ideal inductors and capacitors return all stored energy every half-cycle, only the resistive part dissipates net time-averaged power:
+O ângulo de fase $\phi$ pelo qual a tensão da fonte está adiantada em relação à corrente satisfaz $\tan\phi = (X_L - X_C)/R$ e define o **fator de potência** $\cos\phi = R/|Z|$. Como indutores e capacitores ideais devolvem toda a energia armazenada a cada meio ciclo, apenas a parte resistiva dissipa potência média no tempo:
 $$P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi = I_{\text{rms}}^2 R.$$
 
-## Definition
+## Definição
 
-A complex phasor $\tilde{V} = V_0 e^{j\phi_V}$ encodes a real sinusoid $v(t) = \operatorname{Re}(\tilde{V} e^{j\omega t}) = V_0\cos(\omega t + \phi_V)$, with root-mean-square value $V_{\text{rms}} = V_0/\sqrt{2}$. Complex impedance $Z = \tilde{V}/\tilde{I} = R + j X$ has SI unit ohm ($\Omega$, dimension $\text{M}\cdot\text{L}^2\cdot\text{T}^{-3}\cdot\text{I}^{-2}$), where $R$ is resistance and $X = X_L - X_C$ is net reactance. Here $j^2 = -1$ (standard engineering notation, identical to $i$ in physics). Phase angle $\phi > 0$ indicates an inductive circuit (voltage leads current); $\phi < 0$ indicates a capacitive circuit (current leads voltage).
+Um fasor complexo $\tilde{V} = V_0 e^{j\phi_V}$ codifica uma senoide real $v(t) = \operatorname{Re}(\tilde{V} e^{j\omega t}) = V_0\cos(\omega t + \phi_V)$, com valor eficaz $V_{\text{rms}} = V_0/\sqrt{2}$. A impedância complexa $Z = \tilde{V}/\tilde{I} = R + j X$ tem unidade SI ohm ($\Omega$, dimensão $\text{M}\cdot\text{L}^2\cdot\text{T}^{-3}\cdot\text{I}^{-2}$), em que $R$ é a resistência e $X = X_L - X_C$ é a reatância resultante. Aqui $j^2 = -1$ (notação padrão de engenharia, idêntica a $i$ na física). O ângulo de fase $\phi > 0$ indica um circuito indutivo (tensão adiantada em relação à corrente); $\phi < 0$ indica um circuito capacitivo (corrente adiantada em relação à tensão).
 
-## Derivation
+## Dedução
 
-Drive a series $RLC$ loop with complex voltage $\tilde{V} e^{j\omega t}$ and seek a steady-state current $\tilde{I} e^{j\omega t}$. Substituting into $L\,di/dt + R i + \frac{1}{C}\int i\,dt = v(t)$ turns $d/dt \to j\omega$ and $\int dt \to 1/(j\omega)$:
+Excita-se uma malha $RLC$ em série com tensão complexa $\tilde{V} e^{j\omega t}$ e busca-se uma corrente de regime permanente $\tilde{I} e^{j\omega t}$. Substituindo em $L\,di/dt + R i + \frac{1}{C}\int i\,dt = v(t)$, obtém-se $d/dt \to j\omega$ e $\int dt \to 1/(j\omega)$:
 $$\left(j\omega L + R + \frac{1}{j\omega C}\right)\tilde{I} e^{j\omega t} = \tilde{V} e^{j\omega t}.$$
-Using $1/j = -j$, the bracketed impedance is $Z = R + j(\omega L - 1/(\omega C))$, so $|\tilde{I}| = |\tilde{V}|/\sqrt{R^2 + (X_L - X_C)^2}$. Time-averaging instantaneous power $p(t) = V_0\cos(\omega t + \phi)\,I_0\cos(\omega t)$ over one period using $\cos A \cos B = \frac{1}{2}[\cos(A - B) + \cos(A + B)]$ eliminates the $2\omega t$ term and yields $P_{\text{avg}} = \frac{1}{2}V_0 I_0\cos\phi = V_{\text{rms}} I_{\text{rms}}\cos\phi$.
+Usando $1/j = -j$, a impedância entre colchetes é $Z = R + j(\omega L - 1/(\omega C))$, logo $|\tilde{I}| = |\tilde{V}|/\sqrt{R^2 + (X_L - X_C)^2}$. A média temporal da potência instantânea $p(t) = V_0\cos(\omega t + \phi)\,I_0\cos(\omega t)$ ao longo de um período, usando $\cos A \cos B = \frac{1}{2}[\cos(A - B) + \cos(A + B)]$, elimina o termo em $2\omega t$ e fornece $P_{\text{avg}} = \frac{1}{2}V_0 I_0\cos\phi = V_{\text{rms}} I_{\text{rms}}\cos\phi$.
 
-## Worked example
+## Exemplo resolvido
 
-A series $RLC$ circuit with $R = 30\,\Omega$, $L = 0.10\text{ H}$ and $C = 50\,\mu\text{F}$ is driven by a $100\text{ V}$ (RMS) AC source at $\omega = 500\text{ rad/s}$. Find $X_L$, $X_C$, $|Z|$, $I_{\text{rms}}$ and average power $P_{\text{avg}}$.
+Um circuito $RLC$ em série com $R = 30\,\Omega$, $L = 0.10\text{ H}$ e $C = 50\,\mu\text{F}$ é excitado por uma fonte de CA de $100\text{ V}$ (eficaz) em $\omega = 500\text{ rad/s}$. Determine $X_L$, $X_C$, $|Z|$, $I_{\text{rms}}$ e a potência média $P_{\text{avg}}$.
 
-1. Reactances:
+1. Reatâncias:
 $$X_L = \omega L = (500)(0.10) = 50\,\Omega, \qquad X_C = \frac{1}{\omega C} = \frac{1}{(500)(50 \times 10^{-6})} = \frac{1}{0.025} = 40\,\Omega.$$
-2. Net reactance $X = X_L - X_C = 50 - 40 = +10\,\Omega$; impedance magnitude:
+2. Reatância resultante $X = X_L - X_C = 50 - 40 = +10\,\Omega$; módulo da impedância:
 $$|Z| = \sqrt{30^2 + 10^2} = \sqrt{1000} \approx 31.62\,\Omega.$$
-3. RMS current: $I_{\text{rms}} = V_{\text{rms}}/|Z| = 100 / 31.623 \approx 3.16\text{ A}$.
-4. Average real power: $P_{\text{avg}} = I_{\text{rms}}^2 R = (100^2/1000)(30) = 10 \times 30 = 300\text{ W}$.
-Unit check: $(\text{rad/s})\cdot\text{H} = \Omega$, $1/((\text{rad/s})\cdot\text{F}) = \Omega$ and $\text{A}^2\cdot\Omega = \text{W}$.
+3. Corrente eficaz: $I_{\text{rms}} = V_{\text{rms}}/|Z| = 100 / 31.623 \approx 3.16\text{ A}$.
+4. Potência real média: $P_{\text{avg}} = I_{\text{rms}}^2 R = (100^2/1000)(30) = 10 \times 30 = 300\text{ W}$.
+Verificação de unidades: $(\text{rad/s})\cdot\text{H} = \Omega$, $1/((\text{rad/s})\cdot\text{F}) = \Omega$ e $\text{A}^2\cdot\Omega = \text{W}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **DC limit ($\omega \to 0$):** $X_L \to 0$ (inductor becomes a short circuit) and $X_C \to \infty$ (capacitor becomes an open circuit), blocking steady current.
-- **High-frequency limit ($\omega \to \infty$):** $X_L \to \infty$ (inductor blocks high-frequency signals) and $X_C \to 0$ (capacitor shorts them).
-- **Linear steady-state regime:** Phasors apply only to linear time-invariant circuits after startup transients have died away, driven at a single frequency (multi-frequency signals require Fourier superposition).
+- **Limite de CC ($\omega \to 0$):** $X_L \to 0$ (o indutor se torna um curto-circuito) e $X_C \to \infty$ (o capacitor se torna um circuito aberto), bloqueando a corrente contínua.
+- **Limite de alta frequência ($\omega \to \infty$):** $X_L \to \infty$ (o indutor bloqueia sinais de alta frequência) e $X_C \to 0$ (o capacitor os curto-circuita).
+- **Regime linear permanente:** os fasores se aplicam apenas a circuitos lineares e invariantes no tempo, após os transientes de partida terem se dissipado, excitados em uma única frequência (sinais com múltiplas frequências exigem superposição de Fourier).
 
-### Common mistake
+### Erro comum
 
-Adding resistor, inductor and capacitor impedances algebraically as $R + X_L + X_C$ instead of combining them as orthogonal complex components $\sqrt{R^2 + (X_L - X_C)^2}$. Another pitfall is computing average AC power as $V_{\text{rms}} I_{\text{rms}}$ without multiplying by the power factor $\cos\phi$.
+Somar as impedâncias do resistor, do indutor e do capacitor algebricamente como $R + X_L + X_C$ em vez de combiná-las como componentes complexas ortogonais $\sqrt{R^2 + (X_L - X_C)^2}$. Outra armadilha é calcular a potência média em CA como $V_{\text{rms}} I_{\text{rms}}$ sem multiplicar pelo fator de potência $\cos\phi$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on RLC transient response and damping and Exponential form of complex numbers (Euler's formula). It provides the foundation for Mutual inductance and coupled transformers.
+Esta aula se apoia na resposta transitória e amortecimento em RLC e na Forma exponencial dos números complexos (fórmula de Euler). Ela fornece a base para Indutância mútua e transformadores acoplados.

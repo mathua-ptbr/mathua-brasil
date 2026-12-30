@@ -1,44 +1,44 @@
-# Multi-commodity flow and LP relaxations
+# Fluxo multicommodity e relaxações de PL
 
-Multi-commodity flow routes several distinct commodities through one shared network, coupling them only through shared arc capacities. Each commodity has its own conservation equations and demand, so the model keeps one flow variable per commodity and per arc. The shared capacity rows break the total unimodularity that single-commodity flow enjoys, making fractional LP relaxations and weak integrality gaps central features of the theory.
+O fluxo multicommodity encaminha várias commodities distintas por uma única rede compartilhada, acoplando-as apenas por meio das capacidades compartilhadas dos arcos. Cada commodity tem suas próprias equações de conservação e demanda, de modo que o modelo mantém uma variável de fluxo por commodity e por arco. As linhas de capacidade compartilhada quebram a total unimodularidade que o fluxo de uma única commodity possui, tornando as relaxações fracionárias de PL e as lacunas de integralidade fracas características centrais da teoria.
 
-## Definition and notation
+## Definição e notação
 
-Let $K$ be a finite set of commodities. Each commodity $k \in K$ has a source $s_k$, a sink $t_k$ and a demand $d_k \ge 0$. Variables $x_{ij}^k \ge 0$ give the flow of commodity $k$ on arc $(i,j) \in A$. Arc $(i,j)$ has capacity $u_{ij} \ge 0$ shared by all commodities and commodity-specific unit costs $c_{ij}^k$. The multi-commodity flow linear program is
+Seja $K$ um conjunto finito de commodities. Cada commodity $k \in K$ tem uma origem $s_k$, um destino $t_k$ e uma demanda $d_k \ge 0$. As variáveis $x_{ij}^k \ge 0$ dão o fluxo da commodity $k$ no arco $(i,j) \in A$. O arco $(i,j)$ tem capacidade $u_{ij} \ge 0$ compartilhada por todas as commodities e custos unitários $c_{ij}^k$ específicos de cada commodity. O programa linear de fluxo multicommodity é
 $$\min \sum_{k \in K} \sum_{(i,j) \in A} c_{ij}^k x_{ij}^k$$
-subject to commodity flow conservation at every node, shared capacity constraints
-$$\sum_{k \in K} x_{ij}^k \le u_{ij} \quad \text{for every arc } (i,j)$$
-and bounds $x_{ij}^k \ge 0$. The LP relaxation drops any requirement that a commodity use a single unsplit path.
+sujeito à conservação de fluxo de cada commodity em cada nó, às restrições de capacidade compartilhada
+$$\sum_{k \in K} x_{ij}^k \le u_{ij} \quad \text{para todo arco } (i,j)$$
+e às cotas $x_{ij}^k \ge 0$. A relaxação de PL abandona qualquer exigência de que uma commodity use um único caminho não dividido.
 
-## Assumptions and derivation
+## Hipóteses e dedução
 
-The standard LP model assumes flow can split fractionally and arc capacities are additive across commodities. If commodities cannot share capacity, the shared constraint is omitted and the problem decomposes into separate single-commodity min-cost flows, one per commodity. With shared capacity the matrix is block-diagonal in commodity rows but coupled by capacity rows whose entry pattern is not a network incidence matrix.
+O modelo de PL padrão supõe que o fluxo pode se dividir fracionariamente e que as capacidades dos arcos são aditivas entre as commodities. Se as commodities não podem compartilhar capacidade, a restrição compartilhada é omitida e o problema se decompõe em fluxos de custo mínimo de uma única commodity separados, um por commodity. Com capacidade compartilhada, a matriz é em blocos diagonais nas linhas de commodity, mas acoplada por linhas de capacidade cujo padrão de entradas não é uma matriz de incidência de rede.
 
-To see why integrality can fail, consider a node with two incoming commodity arcs and one shared outgoing arc. The capacity row contains multiple variables from different commodity blocks. A small submatrix can have determinant greater than one, so basic solutions may be fractional. Nevertheless the LP remains a valid convex relaxation: every integral feasible multi-commodity flow is feasible for the LP, so the optimal LP value is a lower bound on the optimal unsplittable or integer flow.
+Para ver por que a integralidade pode falhar, considere um nó com dois arcos de entrada de commodities e um arco de saída compartilhado. A linha de capacidade contém múltiplas variáveis de blocos de commodities diferentes. Uma submatriz pequena pode ter determinante maior que um, de modo que as soluções básicas podem ser fracionárias. Ainda assim, a PL permanece uma relaxação convexa válida: todo fluxo multicommodity viável inteiro é viável para a PL, de modo que o valor ótimo da PL é uma cota inferior para o fluxo ótimo não dividido ou inteiro.
 
-A simple capacity bound follows directly from the shared constraint. If two commodities with demands $d_1$ and $d_2$ must both traverse a single shared arc of capacity $C$, the total flow through that arc cannot exceed $\min(d_1 + d_2, C)$. This bound holds for any feasible relaxation because no commodity can exceed its demand and the arc cannot exceed its capacity.
+Uma cota de capacidade simples decorre diretamente da restrição compartilhada. Se duas commodities com demandas $d_1$ e $d_2$ precisam ambas atravessar um único arco compartilhado de capacidade $C$, o fluxo total por esse arco não pode exceder $\min(d_1 + d_2, C)$. Essa cota vale para qualquer relaxação viável, pois nenhuma commodity pode exceder sua demanda e o arco não pode exceder sua capacidade.
 
-## Algorithm and worked example
+## Algoritmo e exemplo resolvido
 
-For a small number of commodities, column generation or a path-based LP formulation writes one variable per candidate path. The master problem selects path flows subject to demand equalities and shared arc capacities. Pricing finds a negative reduced-cost path for each commodity using shortest paths with arc lengths equal to $c_{ij}^k$ plus dual capacity prices. Dantzig-Wolfe decomposition and Lagrangian relaxation decouple the commodities by assigning temporary prices to shared capacities.
+Para um número pequeno de commodities, a geração de colunas ou uma formulação de PL baseada em caminhos escreve uma variável por caminho candidato. O problema mestre seleciona fluxos de caminho sujeitos às igualdades de demanda e às capacidades compartilhadas dos arcos. O problema de precificação encontra um caminho de custo reduzido negativo para cada commodity usando caminhos mais curtos com comprimentos de arco iguais a $c_{ij}^k$ mais os preços duais das capacidades. A decomposição de Dantzig-Wolfe e a relaxação lagrangiana desacoplam as commodities atribuindo preços temporários às capacidades compartilhadas.
 
-Worked example. Two commodities have demands $d_1 = 14$ and $d_2 = 11$ units and both must cross a shared arc of capacity $C = 20$. The independent demands sum to 25, which exceeds capacity 20. In the LP relaxation the maximum total flow across the shared arc is
-$$\min(14 + 11, 20) = 20 \text{ units}.$$
-At node balance, suppose a commodity arrives with 18 units, receives 9 units of node supply and withdraws 7 units of local demand. Its required outflow is $18 + 9 - 7 = 20$ units. A two-commodity routing of 9 units of commodity 1 at cost 4 per unit and 6 units of commodity 2 at cost 7 per unit has total variable cost
+Exemplo resolvido. Duas commodities têm demandas $d_1 = 14$ e $d_2 = 11$ unidades e ambas precisam atravessar um arco compartilhado de capacidade $C = 20$. As demandas independentes somam 25, o que excede a capacidade 20. Na relaxação de PL, o fluxo total máximo através do arco compartilhado é
+$$\min(14 + 11, 20) = 20 \text{ unidades}.$$
+No balanço do nó, suponha que uma commodity chega com 18 unidades, recebe 9 unidades de oferta do nó e retira 7 unidades de demanda local. Seu fluxo de saída necessário é $18 + 9 - 7 = 20$ unidades. Um roteamento de duas commodities de 9 unidades da commodity 1 a um custo de 4 por unidade e 6 unidades da commodity 2 a um custo de 7 por unidade tem custo variável total
 $$9 \times 4 + 6 \times 7 = 36 + 42 = 78.$$
 
-## Counterexample
+## Contraexemplo
 
-Solving each commodity separately and then summing the routes ignores the shared capacity rows. With two commodities each demanding 8 units across a shared arc of capacity 10, each independent min-cost flow may route 8 units through that arc, suggesting a combined flow of 16. The combined routing is infeasible because $16 > 10$, so separate shortest-path routing is not a feasible multi-commodity solution.
+Resolver cada commodity separadamente e depois somar as rotas ignora as linhas de capacidade compartilhada. Com duas commodities, cada uma demandando 8 unidades através de um arco compartilhado de capacidade 10, cada fluxo de custo mínimo independente pode encaminhar 8 unidades por esse arco, sugerindo um fluxo combinado de 16. O roteamento combinado é inviável porque $16 > 10$, de modo que o roteamento separado por caminhos mais curtos não é uma solução multicommodity viável.
 
-A second counterexample to integrality is the loss of total unimodularity once two commodities share an arc. A fractional LP optimum can split a unit of flow across two paths even when every demand and capacity is an integer. Rounding each commodity independently can then violate shared capacity or miss a demand.
+Um segundo contraexemplo à integralidade é a perda da total unimodularidade assim que duas commodities compartilham um arco. Um ótimo fracionário de PL pode dividir uma unidade de fluxo entre dois caminhos mesmo quando toda demanda e toda capacidade são inteiras. Arredondar cada commodity independentemente pode então violar a capacidade compartilhada ou deixar de atender a uma demanda.
 
-## Common mistakes
+## Erros comuns
 
-A common mistake is using a single shared flow variable $x_{ij}$ for all commodities. That loses commodity identity, makes per-commodity conservation impossible and turns the model back into a single-commodity flow.
+Um erro comum é usar uma única variável de fluxo compartilhada $x_{ij}$ para todas as commodities. Isso perde a identidade da commodity, torna impossível a conservação por commodity e transforma o modelo de volta em um fluxo de uma única commodity.
 
-Another mistake is assuming the multi-commodity LP relaxation is always integral because each commodity block looks like a network matrix. The coupling capacity rows destroy total unimodularity. Students also confuse node supply with demand signs and assign the same cost variable to every commodity even when costs differ by commodity.
+Outro erro é supor que a relaxação de PL multicommodity é sempre inteira porque cada bloco de commodity se parece com uma matriz de rede. As linhas de capacidade de acoplamento destroem a total unimodularidade. Os estudantes também confundem os sinais de oferta e demanda nos nós e atribuem a mesma variável de custo a todas as commodities mesmo quando os custos diferem por commodity.
 
-## Related concepts
+## Conceitos relacionados
 
-Multi-commodity flow generalizes minimum-cost network flow and motivates Lagrangian decomposition and column generation. Fixed-charge network design adds binary arc-opening variables on top of multi-commodity coupling and cutting-plane methods are used to strengthen the resulting LP relaxations.
+O fluxo multicommodity generaliza o fluxo de rede de custo mínimo e motiva a decomposição lagrangiana e a geração de colunas. O projeto de redes com custo fixo adiciona variáveis binárias de abertura de arco sobre o acoplamento multicommodity, e métodos de planos de corte são usados para fortalecer as relaxações de PL resultantes.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Snapshot correction",
-    "section": "The snapshot correction",
+    "label": "Correção do snapshot",
+    "section": "A correção pelo instantâneo",
     "subgoals": [
-      "Subtract the sample snapshot gradient",
-      "Add the full snapshot gradient",
-      "Keep the expectation unchanged"
+      "Subtrair o gradiente do snapshot amostrado",
+      "Adicionar o gradiente completo do snapshot",
+      "Manter a esperança inalterada"
     ]
   },
   {
-    "label": "Inner loop",
-    "section": "The inner loop",
+    "label": "Laço interno",
+    "section": "O laço interno",
     "subgoals": [
-      "Draw one sample",
-      "Apply the corrected step",
-      "Refresh once per pass"
+      "Sortear uma amostra",
+      "Aplicar o passo corrigido",
+      "Atualizar uma vez por passagem"
     ]
   },
   {
-    "label": "Variance argument",
-    "section": "The variance argument",
+    "label": "Argumento de variância",
+    "section": "O argumento da variância",
     "subgoals": [
-      "Cancel in expectation",
-      "Shrink near the snapshot",
-      "Pay sample cost per step"
+      "Cancelar em esperança",
+      "Reduzir perto do snapshot",
+      "Pagar o custo amostral por passo"
     ]
   }
 ]

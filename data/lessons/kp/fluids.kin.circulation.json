@@ -1,29 +1,29 @@
 [
   {
-    "label": "Circulation around a circular contour",
-    "section": "Circulation around a circular contour",
+    "label": "Circulação ao longo de um contorno circular",
+    "section": "Circulação ao longo de um contorno circular",
     "subgoals": [
-      "Integrate tangential velocity around a circle to find circulation",
-      "Separate rigid-body rotation from potential-vortex contributions",
-      "State the units of circulation as m\u00b2/s"
+      "Integrar a velocidade tangencial ao longo de um círculo para encontrar a circulação",
+      "Separar a contribuição da rotação de corpo rígido da contribuição do vórtice potencial",
+      "Indicar as unidades da circulação como m²/s"
     ]
   },
   {
-    "label": "Stokes' theorem and vorticity flux",
-    "section": "Stokes' theorem and vorticity flux",
+    "label": "Teorema de Stokes e fluxo de vorticidade",
+    "section": "Teorema de Stokes e fluxo de vorticidade",
     "subgoals": [
-      "Apply Stokes' theorem to convert circulation to a vorticity surface integral",
-      "Integrate a radial vorticity profile over a circular disk",
-      "Explain how circulation changes when the loop encloses more vorticity"
+      "Aplicar o teorema de Stokes para converter a circulação em uma integral de superfície da vorticidade",
+      "Integrar um perfil radial de vorticidade sobre um disco circular",
+      "Explicar como a circulação muda quando o laço envolve mais vorticidade"
     ]
   },
   {
-    "label": "Circulation around a rectangular loop",
-    "section": "Circulation around a rectangular loop",
+    "label": "Circulação ao longo de um laço retangular",
+    "section": "Circulação ao longo de um laço retangular",
     "subgoals": [
-      "Compute planar vorticity from a linear shear velocity field",
-      "Find circulation around a rectangle by area times uniform vorticity",
-      "Verify circulation from direct edge integrals"
+      "Calcular a vorticidade planar a partir de um campo de velocidade de cisalhamento linear",
+      "Encontrar a circulação ao longo de um retângulo pela área vezes a vorticidade uniforme",
+      "Verificar a circulação por meio de integrais diretas ao longo das arestas"
     ]
   }
 ]

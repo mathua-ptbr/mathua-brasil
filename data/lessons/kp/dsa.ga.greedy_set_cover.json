@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Set cover harmonic approximation and PTAS knapsack: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Set cover harmonic approximation and PTAS knapsack",
-      "Identify the variables, constraints and hypotheses in Set cover harmonic approximation and PTAS knapsack",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para a aproximação harmônica da cobertura de conjuntos e o PTAS da mochila",
+      "Identificar as variáveis, restrições e hipóteses na aproximação harmônica da cobertura de conjuntos e no PTAS da mochila",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Set cover harmonic approximation and PTAS knapsack: core result",
+    "label": "Resultado central",
+    "section": "Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: resultado central",
     "subgoals": [
-      "Explain the central statement for Set cover harmonic approximation and PTAS knapsack in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para a aproximação harmônica da cobertura de conjuntos e o PTAS da mochila em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Set cover harmonic approximation and PTAS knapsack: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Aproximação harmônica para cobertura de conjuntos e PTAS para o problema da mochila: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Set cover harmonic approximation and PTAS knapsack",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para a aproximação harmônica da cobertura de conjuntos e o PTAS da mochila",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

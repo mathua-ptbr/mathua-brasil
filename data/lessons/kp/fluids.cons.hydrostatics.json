@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hydrostatic pressure with depth",
-    "section": "Hydrostatic pressure with depth",
+    "label": "Pressão hidrostática com a profundidade",
+    "section": "Pressão hidrostática com a profundidade",
     "subgoals": [
-      "Compute absolute hydrostatic pressure at a given depth below a free surface",
-      "Use dp/dz = -rho g to relate pressure change to elevation change",
-      "Explain why static pressure in a connected fluid depends on depth not vessel shape"
+      "Calcular a pressão hidrostática absoluta em uma dada profundidade abaixo de uma superfície livre",
+      "Usar dp/dz = -rho g para relacionar a variação de pressão à variação de elevação",
+      "Explicar por que a pressão estática em um fluido conectado depende da profundidade e não da forma do recipiente"
     ]
   },
   {
-    "label": "Buoyant force and displaced volume",
-    "section": "Buoyant force and displaced volume",
+    "label": "Empuxo e volume deslocado",
+    "section": "Força de empuxo e volume deslocado",
     "subgoals": [
-      "Compute buoyant force from fluid density and displaced volume",
-      "Determine displaced volume for a partially submerged rectangular body",
-      "State the line of action and direction of the buoyant force"
+      "Calcular o empuxo a partir da densidade do fluido e do volume deslocado",
+      "Determinar o volume deslocado de um corpo retangular parcialmente submerso",
+      "Enunciar a linha de ação e a direção do empuxo"
     ]
   },
   {
-    "label": "Floating equilibrium and submerged depth",
-    "section": "Floating equilibrium and submerged depth",
+    "label": "Equilíbrio de flutuação e profundidade submersa",
+    "section": "Equilíbrio de flutuação e profundidade submersa",
     "subgoals": [
-      "Solve floating equilibrium for submerged depth of a vertical prism",
-      "Relate submerged fraction to body-to-fluid density ratio",
-      "Distinguish static flotation equilibrium from rotational stability"
+      "Resolver o equilíbrio de flutuação para a profundidade submersa de um prisma vertical",
+      "Relacionar a fração submersa à razão entre a densidade do corpo e a do fluido",
+      "Distinguir o equilíbrio estático de flutuação da estabilidade rotacional"
     ]
   }
 ]

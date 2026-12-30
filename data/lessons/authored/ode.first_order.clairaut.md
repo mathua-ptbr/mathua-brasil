@@ -1,17 +1,17 @@
-# Clairaut equations
+# Equações de Clairaut
 
-A Clairaut equation has the form y equals x y prime plus f of y prime. Differentiating once turns it into a relation between y prime and x.
+Uma equação de Clairaut tem a forma y igual a x y linha mais f de y linha. Derivando uma vez, ela se transforma em uma relação entre y linha e x.
 
-## Differentiate the Clairaut form
+## Derive a forma de Clairaut
 
-Differentiate y equals x p plus f of p with respect to x, where p is y prime. The terms x p and p cancel after the product rule. The result factors as x plus f prime of p times p prime equals zero.
+Derive y igual a x p mais f de p em relação a x, em que p é y linha. Os termos x p e p se cancelam após a regra do produto. O resultado fatora como x mais f linha de p vezes p linha igual a zero.
 
-## Find the general solution
+## Encontre a solução geral
 
-The factor p prime equals zero gives p equal to a constant c. Substituting back gives the family y equals c x plus f of c. This is the general solution, one line for each choice of c.
+O fator p linha igual a zero dá p igual a uma constante c. Substituindo de volta, obtém-se a família y igual a c x mais f de c. Esta é a solução geral, uma reta para cada escolha de c.
 
-## Verify the singular solution
+## Verifique a solução singular
 
-The other factor x plus f prime of p equals zero gives the envelope. Eliminating p between that relation and the original equation gives the singular solution. Differentiating the envelope recovers the original equation.
+O outro fator x mais f linha de p igual a zero dá a envoltória. Eliminando p entre essa relação e a equação original, obtém-se a solução singular. Derivando a envoltória, recupera-se a equação original.
 
-A complete answer states the governing relation, substitutes the given values and reads the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question. The three sections are one chain, and the practice sequence asks one family from each section so the learner keeps the definition, the computation and the interpretation connected.
+Uma resposta completa enuncia a relação que governa o problema, substitui os valores dados e lê o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão. As três seções formam uma única cadeia, e a sequência de exercícios pede uma família de cada seção, para que o estudante mantenha conectados a definição, o cálculo e a interpretação.

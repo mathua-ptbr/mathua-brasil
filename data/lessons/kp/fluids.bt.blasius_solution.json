@@ -1,29 +1,29 @@
 [
   {
-    "label": "Blasius similarity variable",
-    "section": "Blasius similarity variable",
+    "label": "Variável de similaridade de Blasius",
+    "section": "Variável de similaridade de Blasius",
     "subgoals": [
-      "Compute the Blasius similarity variable from U, x, y and nu",
-      "Explain why profiles at different x collapse when plotted against eta",
-      "Check that eta is dimensionless"
+      "Calcular a variável de similaridade de Blasius a partir de U, x, y e nu",
+      "Explicar por que os perfis em diferentes x colapsam quando plotados em função de eta",
+      "Verificar que eta é adimensional"
     ]
   },
   {
-    "label": "Wall shear stress from the Blasius solution",
-    "section": "Wall shear stress from the Blasius solution",
+    "label": "Tensão de cisalhamento na parede a partir da solução de Blasius",
+    "section": "Tensão de cisalhamento na parede a partir da solução de Blasius",
     "subgoals": [
-      "Compute Blasius wall shear stress from density, speed and Re_x",
-      "Relate the constant 0.332 to f double prime at the wall",
-      "Explain why wall shear stress decreases downstream on a flat plate"
+      "Calcular a tensão de cisalhamento na parede de Blasius a partir da densidade, da velocidade e de Re_x",
+      "Relacionar a constante 0,332 a f duas linhas no ponto da parede",
+      "Explicar por que a tensão de cisalhamento na parede diminui a jusante em uma placa plana"
     ]
   },
   {
-    "label": "Laminar flat-plate drag",
-    "section": "Laminar flat-plate drag",
+    "label": "Arrasto laminar em placa plana",
+    "section": "Arrasto laminar em placa plana",
     "subgoals": [
-      "Compute laminar flat-plate drag per unit width from Blasius result",
-      "Relate average drag coefficient to local skin-friction coefficient",
-      "State the laminar-from-leading-edge assumption and transition limitation"
+      "Calcular o arrasto laminar por unidade de largura em placa plana a partir do resultado de Blasius",
+      "Relacionar o coeficiente de arrasto médio ao coeficiente de atrito superficial local",
+      "Enunciar a hipótese de escoamento laminar desde o bordo de ataque e a limitação pela transição"
     ]
   }
 ]

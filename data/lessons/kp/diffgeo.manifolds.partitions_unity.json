@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Smooth partitions of unity using locally finite supports and convex gluing",
-      "Identify the ambient space, dimension and edge conditions in locally finite supports and convex gluing",
-      "Distinguish the intrinsic notion in Smooth partitions of unity from a coordinate description"
+      "Enunciar a definição de partições da unidade suaves usando suportes localmente finitos e colagem convexa",
+      "Identificar o espaço ambiente, a dimensão e as condições de fronteira em suportes localmente finitos e colagem convexa",
+      "Distinguir a noção intrínseca em partições da unidade suaves de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Smooth partitions of unity with every hypothesis on locally finite supports and convex gluing",
-      "Reconstruct the proof step for locally finite supports and convex gluing in Smooth partitions of unity",
-      "Locate where each hypothesis on locally finite supports and convex gluing is used in the proof"
+      "Enunciar o teorema para partições da unidade suaves com todas as hipóteses sobre suportes localmente finitos e colagem convexa",
+      "Reconstruir o passo da demonstração para suportes localmente finitos e colagem convexa em partições da unidade suaves",
+      "Localizar onde cada hipótese sobre suportes localmente finitos e colagem convexa é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Smooth partitions of unity step by step",
-      "Test a limiting case or counterexample for locally finite supports and convex gluing",
-      "Correct the misconception about locally finite supports and convex gluing with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para partições da unidade suaves passo a passo",
+      "Testar um caso limite ou contraexemplo para suportes localmente finitos e colagem convexa",
+      "Corrigir o equívoco sobre suportes localmente finitos e colagem convexa com condições explícitas"
     ]
   }
 ]

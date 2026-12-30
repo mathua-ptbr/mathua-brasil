@@ -1,64 +1,64 @@
-# Rotating Kerr metric, ergosphere and frame dragging
+# Métrica de Kerr em rotação, ergosfera e arrasto de referenciais
 
-Astrophysical black holes carry angular momentum $J$, which breaks spherical symmetry down to axisymmetry and dramatically alters spacetime geometry. Roy Kerr's exact 1963 vacuum solution depends on just two parameters — mass $M$ and spin parameter $a = J/M$ (with $G = c = 1$) — and introduces a cross term $g_{t\phi} \neq 0$ that drags inertial frames around the rotation axis (**frame dragging**). Between the outer event horizon $r_+ = M + \sqrt{M^2 - a^2}$ and the outer **static limit** $r_{\mathrm{erg}}(\theta) = M + \sqrt{M^2 - a^2\cos^2\theta}$ lies the **ergosphere**, a region outside the horizon where no observer can remain stationary relative to distant stars and where the Penrose process can extract rotational energy directly from the black hole!
+Buracos negros astrofísicos carregam momento angular $J$, o que quebra a simetria esférica reduzindo-a à simetria axial e altera drasticamente a geometria do espaço-tempo. A solução exata de vácuo de Roy Kerr, de 1963, depende de apenas dois parâmetros — a massa $M$ e o parâmetro de rotação $a = J/M$ (com $G = c = 1$) — e introduz um termo cruzado $g_{t\phi} \neq 0$ que arrasta os referenciais inerciais em torno do eixo de rotação (**arrasto de referenciais**). Entre o horizonte de eventos externo $r_+ = M + \sqrt{M^2 - a^2}$ e o **limite estático** externo $r_{\mathrm{erg}}(\theta) = M + \sqrt{M^2 - a^2\cos^2\theta}$ situa-se a **ergosfera**, uma região fora do horizonte onde nenhum observador pode permanecer estacionário em relação a estrelas distantes e onde o processo de Penrose pode extrair energia rotacional diretamente do buraco negro!
 
-## Boyer-Lindquist metric and inner/outer horizons
+## Métrica de Boyer-Lindquist e horizontes interno/externo
 
-In Boyer-Lindquist coordinates $(t, r, \theta, \phi)$ with $G = c = 1$ and signature $(-, +, +, +)$, define $\Sigma = r^2 + a^2\cos^2\theta$ and $\Delta = r^2 - 2Mr + a^2$. The Kerr line element is
+Nas coordenadas de Boyer-Lindquist $(t, r, \theta, \phi)$ com $G = c = 1$ e assinatura $(-, +, +, +)$, defina $\Sigma = r^2 + a^2\cos^2\theta$ e $\Delta = r^2 - 2Mr + a^2$. O elemento de linha de Kerr é
 $$ds^2 = -\left(1 - \frac{2Mr}{\Sigma}\right)dt^2 - \frac{4Mar\sin^2\theta}{\Sigma}\,dt\,d\phi + \frac{\Sigma}{\Delta}dr^2 + \Sigma\,d\theta^2 + \left(r^2 + a^2 + \frac{2Ma^2 r\sin^2\theta}{\Sigma}\right)\sin^2\theta\,d\phi^2.$$
-When $0 \le |a| \le M$, $\Delta(r) = 0$ has two real roots: the **outer event horizon** $r_+ = M + \sqrt{M^2 - a^2}$ and the **inner Cauchy horizon** $r_- = M - \sqrt{M^2 - a^2}$ (notice $r_+ + r_- = 2M$ and $r_+ r_- = a^2$!). Setting $a = 0$ recovers Schwarzschild ($r_+ = 2M, r_- = 0$); setting $|a| = M$ yields an **extremal** Kerr black hole ($r_+ = r_- = M$).
+Quando $0 \le |a| \le M$, a equação $\Delta(r) = 0$ tem duas raízes reais: o **horizonte de eventos externo** $r_+ = M + \sqrt{M^2 - a^2}$ e o **horizonte de Cauchy interno** $r_- = M - \sqrt{M^2 - a^2}$ (note que $r_+ + r_- = 2M$ e $r_+ r_- = a^2$!). Tomando $a = 0$ recupera-se Schwarzschild ($r_+ = 2M, r_- = 0$); tomando $|a| = M$ obtém-se um buraco negro de Kerr **extremal** ($r_+ = r_- = M$).
 
-## Ergosphere, static limit and frame dragging
+## Ergosfera, limite estático e arrasto de referenciais
 
-Unlike Schwarzschild, the stationary Killing vector $\xi = \partial_t$ turns **spacelike** ($g_{tt} > 0$) BEFORE reaching the event horizon! Setting $g_{tt} = -(1 - 2Mr/\Sigma) = 0$ gives $r^2 - 2Mr + a^2\cos^2\theta = 0$, whose outer root is the **static limit** $r_{\mathrm{erg}}(\theta) = M + \sqrt{M^2 - a^2\cos^2\theta}$. At the poles ($\theta = 0, \pi$), $r_{\mathrm{erg}} = r_+$; at the equator ($\theta = \pi/2$), $r_{\mathrm{erg}} = 2M > r_+$ (for $a \neq 0$). Inside the **ergosphere** $r_+ < r < r_{\mathrm{erg}}(\theta)$, every future-directed timelike worldline MUST co-rotate with the black hole! A zero-angular-momentum observer (ZAMO, $L = p_\phi = 0$) is dragged around at the exact **frame-dragging angular velocity** $\omega(r, \theta) = -\frac{g_{t\phi}}{g_{\phi\phi}}$, which approaches the constant **horizon angular velocity** $\Omega_H = \frac{a}{2Mr_+} = \frac{a}{r_+^2 + a^2}$ as $r \to r_+$.
+Diferentemente de Schwarzschild, o vetor de Killing estacionário $\xi = \partial_t$ torna-se **tipo espaço** ($g_{tt} > 0$) ANTES de atingir o horizonte de eventos! Impondo $g_{tt} = -(1 - 2Mr/\Sigma) = 0$ obtém-se $r^2 - 2Mr + a^2\cos^2\theta = 0$, cuja raiz externa é o **limite estático** $r_{\mathrm{erg}}(\theta) = M + \sqrt{M^2 - a^2\cos^2\theta}$. Nos polos ($\theta = 0, \pi$), $r_{\mathrm{erg}} = r_+$; no equador ($\theta = \pi/2$), $r_{\mathrm{erg}} = 2M > r_+$ (para $a \neq 0$). Dentro da **ergosfera** $r_+ < r < r_{\mathrm{erg}}(\theta)$, toda linha de universo tipo tempo dirigida para o futuro DEVE corrotacionar com o buraco negro! Um observador de momento angular nulo (ZAMO, $L = p_\phi = 0$) é arrastado à exata **velocidade angular de arrasto de referenciais** $\omega(r, \theta) = -\frac{g_{t\phi}}{g_{\phi\phi}}$, que tende à constante **velocidade angular do horizonte** $\Omega_H = \frac{a}{2Mr_+} = \frac{a}{r_+^2 + a^2}$ quando $r \to r_+$.
 
-## Penrose process and irreducible mass bound
+## Processo de Penrose e limite da massa irredutível
 
-Because $\xi = \partial_t$ is spacelike inside the ergosphere, a particle inside $r_+ < r < r_{\mathrm{erg}}$ can have **negative Killing energy** $E = -p_\mu\xi^\mu < 0$ while still moving forward in time! In the Penrose process, splitting a body inside the ergosphere so one fragment with $E_1 < 0$ falls across $r_+$ allows the escaping fragment to emerge with $E_2 = E_0 - E_1 > E_0$, mining the black hole's spin energy. Hawking's area theorem ($A = 8\pi M r_+ = 4\pi(r_+^2 + a^2)$ never decreases) limits the extractable energy via the **irreducible mass** $M_{\mathrm{irr}} = \sqrt{\frac{A}{16\pi}} = \sqrt{\frac{M r_+}{2}}$: even for an extremal Kerr black hole ($a = M$), at most $1 - \frac{1}{\sqrt{2}} \approx 29.29\%$ of $M$ can be extracted!
+Como $\xi = \partial_t$ é tipo espaço dentro da ergosfera, uma partícula dentro de $r_+ < r < r_{\mathrm{erg}}$ pode ter **energia de Killing negativa** $E = -p_\mu\xi^\mu < 0$ enquanto ainda se move para frente no tempo! No processo de Penrose, dividir um corpo dentro da ergosfera de modo que um fragmento com $E_1 < 0$ caia através de $r_+$ permite que o fragmento que escapa emerja com $E_2 = E_0 - E_1 > E_0$, minerando a energia de rotação do buraco negro. O teorema da área de Hawking ($A = 8\pi M r_+ = 4\pi(r_+^2 + a^2)$ nunca diminui) limita a energia extraível por meio da **massa irredutível** $M_{\mathrm{irr}} = \sqrt{\frac{A}{16\pi}} = \sqrt{\frac{M r_+}{2}}$: mesmo para um buraco negro de Kerr extremal ($a = M$), no máximo $1 - \frac{1}{\sqrt{2}} \approx 29,29\%$ de $M$ pode ser extraído!
 
-## Definition
+## Definição
 
-The **Kerr spacetime** of mass $M > 0$ and spin parameter $a = J/M$ ($|a| \le M$, $G = c = 1$) is the stationary axisymmetric vacuum metric in Boyer-Lindquist coordinates with $\Delta = r^2 - 2Mr + a^2$ and $\Sigma = r^2 + a^2\cos^2\theta$. Its **event horizon** is $r_+ = M + \sqrt{M^2 - a^2}$, its **ergosphere** is the region $r_+ < r < M + \sqrt{M^2 - a^2\cos^2\theta}$, its **horizon angular velocity** is $\Omega_H = \frac{a}{2Mr_+}$ and its **horizon area** is $A_H = 8\pi M r_+$.
+O **espaço-tempo de Kerr** de massa $M > 0$ e parâmetro de rotação $a = J/M$ ($|a| \le M$, $G = c = 1$) é a métrica de vácuo estacionária e axisimétrica em coordenadas de Boyer-Lindquist com $\Delta = r^2 - 2Mr + a^2$ e $\Sigma = r^2 + a^2\cos^2\theta$. Seu **horizonte de eventos** é $r_+ = M + \sqrt{M^2 - a^2}$, sua **ergosfera** é a região $r_+ < r < M + \sqrt{M^2 - a^2\cos^2\theta}$, sua **velocidade angular do horizonte** é $\Omega_H = \frac{a}{2Mr_+}$ e sua **área do horizonte** é $A_H = 8\pi M r_+$.
 
-## Theorem
+## Teorema
 
-**Frame Dragging, Horizon Rigidity and Penrose Area Bound.** For a sub-extremal or extremal Kerr black hole ($0 \le a \le M$):
-1. Every zero-angular-momentum observer ($p_\phi = 0$) rotates at angular velocity $\frac{d\phi}{dt} = \omega(r, \theta) = -\frac{g_{t\phi}}{g_{\phi\phi}}$, which is independent of $\theta$ on the horizon and equals $\Omega_H = \frac{a}{r_+^2 + a^2} = \frac{a}{2Mr_+}$.
-2. The linear combination $\chi = \partial_t + \Omega_H \partial_\phi$ is a Killing vector field that is **null** on the horizon $r = r_+$.
-3. Any classical process dropping energy $\delta M$ and angular momentum $\delta J$ into the black hole while preserving future-directedness satisfies $\delta M \ge \Omega_H \delta J$, which is equivalent to non-decrease of horizon area $\delta A_H \ge 0$ and irreducible mass $\delta M_{\mathrm{irr}} \ge 0$.
+**Arrasto de referenciais, rigidez do horizonte e limite de área de Penrose.** Para um buraco negro de Kerr sub-extremal ou extremal ($0 \le a \le M$):
+1. Todo observador de momento angular nulo ($p_\phi = 0$) gira com velocidade angular $\frac{d\phi}{dt} = \omega(r, \theta) = -\frac{g_{t\phi}}{g_{\phi\phi}}$, que é independente de $\theta$ no horizonte e é igual a $\Omega_H = \frac{a}{r_+^2 + a^2} = \frac{a}{2Mr_+}$.
+2. A combinação linear $\chi = \partial_t + \Omega_H \partial_\phi$ é um campo vetorial de Killing que é **nulo** no horizonte $r = r_+$.
+3. Qualquer processo clássico que deposite energia $\delta M$ e momento angular $\delta J$ no buraco negro, preservando a orientação para o futuro, satisfaz $\delta M \ge \Omega_H \delta J$, o que é equivalente à não diminuição da área do horizonte $\delta A_H \ge 0$ e da massa irredutível $\delta M_{\mathrm{irr}} \ge 0$.
 
-## Proof
+## Demonstração
 
-For (1), a ZAMO has vanishing axial Killing momentum $p_\phi = g_{\phi t}\dot{t} + g_{\phi\phi}\dot{\phi} = 0$. Dividing by $\dot{t} > 0$ gives immediately
+Para (1), um ZAMO tem momento de Killing axial nulo $p_\phi = g_{\phi t}\dot{t} + g_{\phi\phi}\dot{\phi} = 0$. Dividindo por $\dot{t} > 0$ obtém-se imediatamente
 $$\omega(r, \theta) = \frac{d\phi}{dt} = -\frac{g_{t\phi}}{g_{\phi\phi}} = \frac{2Mar}{(r^2 + a^2)\Sigma + 2Ma^2 r\sin^2\theta}.$$
-At the horizon $r = r_+$, we have $r_+^2 + a^2 = 2Mr_+$ (since $\Delta(r_+) = 0$). Substituting $2Mr_+ = r_+^2 + a^2$ into the denominator gives
+No horizonte $r = r_+$, temos $r_+^2 + a^2 = 2Mr_+$ (já que $\Delta(r_+) = 0$). Substituindo $2Mr_+ = r_+^2 + a^2$ no denominador obtém-se
 $$(r_+^2 + a^2)\Sigma + (r_+^2 + a^2)a^2\sin^2\theta = (r_+^2 + a^2)\bigl(r_+^2 + a^2\cos^2\theta + a^2\sin^2\theta\bigr) = (r_+^2 + a^2)^2.$$
-Meanwhile the numerator is $a(r_+^2 + a^2)$, so $\omega(r_+, \theta) = \frac{a}{r_+^2 + a^2} = \frac{a}{2Mr_+} = \Omega_H$, independent of $\theta$!
+Enquanto isso, o numerador é $a(r_+^2 + a^2)$, logo $\omega(r_+, \theta) = \frac{a}{r_+^2 + a^2} = \frac{a}{2Mr_+} = \Omega_H$, independente de $\theta$!
 
-For (2), compute $g(\chi, \chi) = g_{tt} + 2\Omega_H g_{t\phi} + \Omega_H^2 g_{\phi\phi}$ using $g_{t\phi} = -\omega g_{\phi\phi}$: at $r = r_+$, $\omega = \Omega_H$, so $g(\chi, \chi) = g_{tt} - \frac{g_{t\phi}^2}{g_{\phi\phi}} = \frac{g_{tt}g_{\phi\phi} - g_{t\phi}^2}{g_{\phi\phi}}$. A direct algebraic check of the Kerr metric yields the exact identity $g_{tt}g_{\phi\phi} - g_{t\phi}^2 = -\Delta\sin^2\theta$, which vanishes identically on $\Delta(r_+) = 0$! Hence $\chi$ is null on the entire event horizon (a Killing horizon).
+Para (2), calcule $g(\chi, \chi) = g_{tt} + 2\Omega_H g_{t\phi} + \Omega_H^2 g_{\phi\phi}$ usando $g_{t\phi} = -\omega g_{\phi\phi}$: em $r = r_+$, $\omega = \Omega_H$, logo $g(\chi, \chi) = g_{tt} - \frac{g_{t\phi}^2}{g_{\phi\phi}} = \frac{g_{tt}g_{\phi\phi} - g_{t\phi}^2}{g_{\phi\phi}}$. Uma verificação algébrica direta da métrica de Kerr fornece a identidade exata $g_{tt}g_{\phi\phi} - g_{t\phi}^2 = -\Delta\sin^2\theta$, que se anula identicamente em $\Delta(r_+) = 0$! Portanto $\chi$ é nulo em todo o horizonte de eventos (um horizonte de Killing).
 
-For (3), any particle crossing $r = r_+$ has a future-directed causal four-momentum $p^\mu$, while $\chi^\mu$ is future-directed null on $r = r_+$; therefore $-p_\mu \chi^\mu \ge 0$. Substituting $E = -p_t = \delta M$ and $L = p_\phi = \delta J$ gives
+Para (3), qualquer partícula que cruza $r = r_+$ tem um quadrimomento causal dirigido para o futuro $p^\mu$, enquanto $\chi^\mu$ é nulo e dirigido para o futuro em $r = r_+$; portanto $-p_\mu \chi^\mu \ge 0$. Substituindo $E = -p_t = \delta M$ e $L = p_\phi = \delta J$ obtém-se
 $$0 \le -p_\mu(\partial_t^\mu + \Omega_H\partial_\phi^\mu) = \delta M - \Omega_H\delta J \implies \delta M \ge \Omega_H\delta J.$$
-Now differentiate $M_{\mathrm{irr}}^2 = \frac{1}{2}M r_+ = \frac{1}{2}\bigl(M^2 + \sqrt{M^4 - J^2}\bigr)$:
+Agora derive $M_{\mathrm{irr}}^2 = \frac{1}{2}M r_+ = \frac{1}{2}\bigl(M^2 + \sqrt{M^4 - J^2}\bigr)$:
 $$\delta(M_{\mathrm{irr}}^2) = \frac{M r_+}{\sqrt{M^4 - J^2}}\left(M\,\delta M - \frac{J}{2Mr_+}\delta J\cdot M\right) = \frac{M^2 r_+}{\sqrt{M^4 - J^2}}\bigl(\delta M - \Omega_H \delta J\bigr) \ge 0,$$
-proving $\delta M_{\mathrm{irr}} \ge 0$ and $\delta A_H = 16\pi\,\delta(M_{\mathrm{irr}}^2) \ge 0$!
+provando que $\delta M_{\mathrm{irr}} \ge 0$ e $\delta A_H = 16\pi\,\delta(M_{\mathrm{irr}}^2) \ge 0$!
 
-## Worked example
+## Exemplo resolvido
 
-Consider a Kerr black hole with mass $M = 10$ and spin parameter $a = 6$ (so $J = aM = 60$, $G = c = 1$).
-- Horizon radii: $\sqrt{M^2 - a^2} = \sqrt{100 - 36} = 8$, so $r_+ = 10 + 8 = 18$ and $r_- = 10 - 8 = 2$.
-- Equatorial static limit ($\theta = \pi/2$): $r_{\mathrm{erg}}(\pi/2) = 2M = 20$, giving an equatorial ergosphere thickness $r_{\mathrm{erg}} - r_+ = 20 - 18 = 2$.
-- Horizon angular velocity: $\Omega_H = \frac{a}{2Mr_+} = \frac{6}{2(10)(18)} = \frac{6}{360} = \frac{1}{60}$.
-- Irreducible mass squared: $M_{\mathrm{irr}}^2 = \frac{M r_+}{2} = \frac{10(18)}{2} = 90$, so $M_{\mathrm{irr}} = \sqrt{90} \approx 9.487$ and maximum extractable rotational energy is $M - M_{\mathrm{irr}} \approx 0.513$.
+Considere um buraco negro de Kerr com massa $M = 10$ e parâmetro de rotação $a = 6$ (logo $J = aM = 60$, $G = c = 1$).
+- Raios do horizonte: $\sqrt{M^2 - a^2} = \sqrt{100 - 36} = 8$, logo $r_+ = 10 + 8 = 18$ e $r_- = 10 - 8 = 2$.
+- Limite estático equatorial ($\theta = \pi/2$): $r_{\mathrm{erg}}(\pi/2) = 2M = 20$, o que dá uma espessura equatorial da ergosfera $r_{\mathrm{erg}} - r_+ = 20 - 18 = 2$.
+- Velocidade angular do horizonte: $\Omega_H = \frac{a}{2Mr_+} = \frac{6}{2(10)(18)} = \frac{6}{360} = \frac{1}{60}$.
+- Massa irredutível ao quadrado: $M_{\mathrm{irr}}^2 = \frac{M r_+}{2} = \frac{10(18)}{2} = 90$, logo $M_{\mathrm{irr}} = \sqrt{90} \approx 9,487$ e a energia rotacional máxima extraível é $M - M_{\mathrm{irr}} \approx 0,513$.
 
-## Counterexample
+## Contraexemplo
 
-If the spin exceeds the extremal bound ($|a| > M$, **over-extremal Kerr**), the discriminant $M^2 - a^2 < 0$ is negative and $\Delta(r) = r^2 - 2Mr + a^2$ has **no real roots**! There is NO event horizon at all: the ring singularity $\Sigma = 0$ ($r = 0, \theta = \pi/2$) becomes a **naked singularity** visible to distant observers, violating Penrose's weak cosmic censorship conjecture and furthermore exposing closed timelike curves in the region near $r < 0$. Notice also that **Birkhoff's theorem fails** for rotating axisymmetric spacetimes: unlike Schwarzschild, the exterior metric of a rotating star is NOT uniquely Kerr (multipole moments differ from Kerr's rigid $Q_2 = -M a^2$).
+Se a rotação excede o limite extremal ($|a| > M$, **Kerr super-extremal**), o discriminante $M^2 - a^2 < 0$ é negativo e $\Delta(r) = r^2 - 2Mr + a^2$ **não tem raízes reais**! Não há horizonte de eventos algum: a singularidade em anel $\Sigma = 0$ ($r = 0, \theta = \pi/2$) torna-se uma **singularidade nua** visível a observadores distantes, violando a conjectura da censura cósmica fraca de Penrose e, além disso, expondo curvas de tipo tempo fechadas na região próxima a $r < 0$. Note também que o **teorema de Birkhoff falha** para espaços-tempos axisimétricos em rotação: diferentemente de Schwarzschild, a métrica exterior de uma estrela em rotação NÃO é unicamente a de Kerr (os momentos multipolares diferem do valor rígido de Kerr $Q_2 = -M a^2$).
 
-### Common mistake
+### Erro comum
 
-Students often confuse the **ergosphere boundary** $r_{\mathrm{erg}}(\theta)$ (where $g_{tt} = 0$) with the **event horizon** $r_+$ (where $\Delta = 0$). Unlike Schwarzschild where both coincide at $r = 2M$, in Kerr spacetime a rocket inside the ergosphere $r_+ < r < r_{\mathrm{erg}}$ CANNOT hover at fixed $\phi$, yet it CAN still escape cleanly back to spatial infinity — only crossing $r_+$ is a point of no return!
+Os estudantes frequentemente confundem a **fronteira da ergosfera** $r_{\mathrm{erg}}(\theta)$ (onde $g_{tt} = 0$) com o **horizonte de eventos** $r_+$ (onde $\Delta = 0$). Diferentemente de Schwarzschild, onde ambos coincidem em $r = 2M$, no espaço-tempo de Kerr um foguete dentro da ergosfera $r_+ < r < r_{\mathrm{erg}}$ NÃO PODE pairar com $\phi$ fixo, mas AINDA PODE escapar limpidamente de volta ao infinito espacial — apenas cruzar $r_+$ é o ponto sem retorno!
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Schwarzschild spacetime, event horizon and Birkhoff theorem. It underpins black-hole thermodynamics, astrophysics of accretion disks and the Kerr uniqueness (no-hair) theorem.
+Esta aula baseia-se no espaço-tempo de Schwarzschild, no horizonte de eventos e no teorema de Birkhoff. Ela fundamenta a termodinâmica de buracos negros, a astrofísica de discos de acreção e o teorema de unicidade (no-hair) de Kerr.

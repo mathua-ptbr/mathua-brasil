@@ -1,21 +1,21 @@
-# Long exact sequences
+# Sequências exatas longas
 
-An exact sequence has the image of each map equal to the kernel of the next. Long exact sequences are the main computational tool that relates the homology of a space to that of a pair.
+Uma sequência exata tem a imagem de cada aplicação igual ao núcleo da seguinte. As sequências exatas longas são a principal ferramenta de cálculo que relaciona a homologia de um espaço à de um par.
 
-## Rank additivity
+## Aditividade do posto
 
-For a short exact sequence \(0 \to A \to B \to C \to 0\) of finite-rank groups, \(\operatorname{rank} B = \operatorname{rank} A + \operatorname{rank} C\). The middle rank is the sum of the outer two.
+Para uma sequência exata curta \(0 \to A \to B \to C \to 0\) de grupos de posto finito, \(\operatorname{rank} B = \operatorname{rank} A + \operatorname{rank} C\). O posto do meio é a soma dos dois externos.
 
-## Recovering a rank
+## Recuperando um posto
 
-Given two ranks in a short exact sequence, the third follows by subtraction. A sequence with middle rank seven and right rank three has left rank four.
+Dados dois postos em uma sequência exata curta, o terceiro decorre por subtração. Uma sequência com posto do meio sete e posto da direita três tem posto da esquerda quatro.
 
-## Length
+## Comprimento
 
-A long exact sequence with groups in degrees zero through \(n\) has \(n+1\) groups. The number of maps between them is \(n\).
+Uma sequência exata longa com grupos nos graus de zero até \(n\) tem \(n+1\) grupos. O número de aplicações entre eles é \(n\).
 
-To check your understanding, add the outer ranks, subtract the known rank and count the groups.
+Para verificar sua compreensão, some os postos externos, subtraia o posto conhecido e conte os grupos.
 
-Exactness turns ranks into arithmetic.
+A exatidão transforma postos em aritmética.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

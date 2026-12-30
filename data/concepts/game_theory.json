@@ -1,7 +1,7 @@
 [
   {
     "id": "games.nf.strategic_form",
-    "label": "Normal-form games and payoff matrices",
+    "label": "Jogos na forma normal e matrizes de pagamento",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -20,7 +20,7 @@
   },
   {
     "id": "games.nf.strict_dominance",
-    "label": "Strict dominance and dominant-strategy equilibria",
+    "label": "Dominância estrita e equilíbrios em estratégia dominante",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -37,7 +37,7 @@
   },
   {
     "id": "games.nf.weak_dominance",
-    "label": "Weak dominance and iterated elimination",
+    "label": "Dominância fraca e eliminação iterada",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -54,7 +54,7 @@
   },
   {
     "id": "games.nf.best_response",
-    "label": "Best-response correspondences",
+    "label": "Correspondências de melhor resposta",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -71,7 +71,7 @@
   },
   {
     "id": "games.nf.pure_nash",
-    "label": "Pure-strategy Nash equilibrium",
+    "label": "Equilíbrio de Nash em estratégias puras",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -88,7 +88,7 @@
   },
   {
     "id": "games.nf.mixed_strategies",
-    "label": "Mixed strategies and expected payoffs",
+    "label": "Estratégias mistas e pagamentos esperados",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -107,7 +107,7 @@
   },
   {
     "id": "games.nf.indifference_support",
-    "label": "Indifference principle and support enumeration",
+    "label": "Princípio da indiferença e enumeração do suporte",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -124,7 +124,7 @@
   },
   {
     "id": "games.nf.nash_existence",
-    "label": "Nash's existence theorem for finite games",
+    "label": "Teorema da existência de Nash para jogos finitos",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -141,7 +141,7 @@
   },
   {
     "id": "games.nf.correlated_equilibrium",
-    "label": "Correlated equilibrium and linear constraints",
+    "label": "Equilíbrio correlacionado e restrições lineares",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -160,7 +160,7 @@
   },
   {
     "id": "games.nf.potential_congestion",
-    "label": "Potential games and congestion equilibria",
+    "label": "Jogos potenciais e equilíbrios de congestionamento",
     "domain": "game_theory",
     "subdomain": "games.normal_form",
     "grading_type": "numeric",
@@ -177,7 +177,7 @@
   },
   {
     "id": "games.ef.game_trees",
-    "label": "Extensive-form games and information sets",
+    "label": "Jogos na forma extensiva e conjuntos de informação",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -196,7 +196,7 @@
   },
   {
     "id": "games.ef.backward_induction",
-    "label": "Backward induction in perfect-information games",
+    "label": "Indução retroativa em jogos de informação perfeita",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -213,7 +213,7 @@
   },
   {
     "id": "games.ef.subgame_perfect",
-    "label": "Subgame-perfect Nash equilibrium",
+    "label": "Equilíbrio de Nash perfeito em subjogos",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -232,7 +232,7 @@
   },
   {
     "id": "games.ef.credible_threats",
-    "label": "Commitment, credible threats and Stackelberg leadership",
+    "label": "Compromisso, ameaças críveis e liderança de Stackelberg",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -249,7 +249,7 @@
   },
   {
     "id": "games.ef.finitely_repeated",
-    "label": "Finitely repeated games and unraveling",
+    "label": "Jogos repetidos finitamente e desenrolar",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -266,7 +266,7 @@
   },
   {
     "id": "games.ef.infinitely_repeated",
-    "label": "Infinitely repeated games and discounted payoffs",
+    "label": "Jogos repetidos infinitamente e pagamentos descontados",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -283,7 +283,7 @@
   },
   {
     "id": "games.ef.grim_trigger",
-    "label": "Trigger strategies and patience thresholds",
+    "label": "Estratégias de gatilho e limiares de paciência",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -300,7 +300,7 @@
   },
   {
     "id": "games.ef.folk_theorem",
-    "label": "Folk theorem for repeated games",
+    "label": "Teorema popular para jogos repetidos",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -317,7 +317,7 @@
   },
   {
     "id": "games.ef.rubinstein_bargaining",
-    "label": "Alternating-offer Rubinstein bargaining",
+    "label": "Barganha de ofertas alternadas de Rubinstein",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -334,7 +334,7 @@
   },
   {
     "id": "games.ef.behavioral_kuhn",
-    "label": "Perfect recall and Kuhn's equivalence theorem",
+    "label": "Memória perfeita e teorema da equivalência de Kuhn",
     "domain": "game_theory",
     "subdomain": "games.extensive_form",
     "grading_type": "numeric",
@@ -353,7 +353,7 @@
   },
   {
     "id": "games.inc.bayesian_games",
-    "label": "Bayesian games and private types",
+    "label": "Jogos bayesianos e tipos privados",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -372,7 +372,7 @@
   },
   {
     "id": "games.inc.bayes_nash",
-    "label": "Bayesian Nash equilibrium",
+    "label": "Equilíbrio de Nash bayesiano",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -389,7 +389,7 @@
   },
   {
     "id": "games.inc.signaling_games",
-    "label": "Signaling games and Spence education",
+    "label": "Jogos de sinalização e educação de Spence",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -408,7 +408,7 @@
   },
   {
     "id": "games.inc.perfect_bayesian",
-    "label": "Perfect Bayesian equilibrium and belief updating",
+    "label": "Equilíbrio bayesiano perfeito e atualização de crenças",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -427,7 +427,7 @@
   },
   {
     "id": "games.inc.separating_pooling",
-    "label": "Separating, pooling and hybrid signaling equilibria",
+    "label": "Equilíbrios de sinalização separadores, agregadores e híbridos",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -444,7 +444,7 @@
   },
   {
     "id": "games.inc.cheap_talk",
-    "label": "Cheap talk and Crawford-Sobel partitions",
+    "label": "Conversa fiada e partições de Crawford-Sobel",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -461,7 +461,7 @@
   },
   {
     "id": "games.inc.screening_selection",
-    "label": "Screening menus and adverse selection",
+    "label": "Menus de triagem e seleção adversa",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -478,7 +478,7 @@
   },
   {
     "id": "games.inc.moral_hazard",
-    "label": "Moral hazard and hidden-action contracts",
+    "label": "Risco moral e contratos de ação oculta",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -495,7 +495,7 @@
   },
   {
     "id": "games.inc.global_games",
-    "label": "Global games and equilibrium selection",
+    "label": "Jogos globais e seleção de equilíbrio",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -512,7 +512,7 @@
   },
   {
     "id": "games.inc.reputation_incomplete",
-    "label": "Reputation building under incomplete information",
+    "label": "Construção de reputação sob informação incompleta",
     "domain": "game_theory",
     "subdomain": "games.incomplete_info",
     "grading_type": "numeric",
@@ -531,7 +531,7 @@
   },
   {
     "id": "games.coop.tu_games",
-    "label": "Transferable-utility coalitional games",
+    "label": "Jogos coalicionais com utilidade transferível",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -550,7 +550,7 @@
   },
   {
     "id": "games.coop.core_imputations",
-    "label": "Imputations and the core of a coalitional game",
+    "label": "Imputações e o núcleo de um jogo coalicional",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -567,7 +567,7 @@
   },
   {
     "id": "games.coop.bondareva_shapley",
-    "label": "Balanced collections and the Bondareva-Shapley theorem",
+    "label": "Coleções balanceadas e o teorema de Bondareva-Shapley",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -586,7 +586,7 @@
   },
   {
     "id": "games.coop.shapley_value",
-    "label": "Shapley value and marginal contributions",
+    "label": "Valor de Shapley e contribuições marginais",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -605,7 +605,7 @@
   },
   {
     "id": "games.coop.banzhaf_index",
-    "label": "Weighted voting games and Banzhaf power index",
+    "label": "Jogos de votação ponderada e índice de poder de Banzhaf",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -622,7 +622,7 @@
   },
   {
     "id": "games.coop.nucleolus",
-    "label": "Excess vectors and the nucleolus",
+    "label": "Vetores de excesso e o nucleolus",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -639,7 +639,7 @@
   },
   {
     "id": "games.coop.convex_games",
-    "label": "Supermodular convex cooperative games",
+    "label": "Jogos cooperativos convexos supermodulares",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -658,7 +658,7 @@
   },
   {
     "id": "games.coop.stable_matching",
-    "label": "Two-sided matching and Gale-Shapley deferred acceptance",
+    "label": "Emparelhamento bilateral e aceitação diferida de Gale-Shapley",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -677,7 +677,7 @@
   },
   {
     "id": "games.coop.top_trading_cycles",
-    "label": "House allocation and top trading cycles",
+    "label": "Alocação de casas e ciclos de troca principal",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -694,7 +694,7 @@
   },
   {
     "id": "games.coop.coalition_formation",
-    "label": "Hedonic games and coalition structure stability",
+    "label": "Jogos hedônicos e estabilidade da estrutura de coalizão",
     "domain": "game_theory",
     "subdomain": "games.cooperative",
     "grading_type": "numeric",
@@ -711,7 +711,7 @@
   },
   {
     "id": "games.mech.social_choice",
-    "label": "Social choice rules and Condorcet paradox",
+    "label": "Regras de escolha social e paradoxo de Condorcet",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -728,7 +728,7 @@
   },
   {
     "id": "games.mech.arrow_impossibility",
-    "label": "Arrow's impossibility theorem",
+    "label": "Teorema da impossibilidade de Arrow",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -745,7 +745,7 @@
   },
   {
     "id": "games.mech.gibbard_satterthwaite",
-    "label": "Strategy-proofness and Gibbard-Satterthwaite",
+    "label": "Estratégia à prova de manipulação e Gibbard-Satterthwaite",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -762,7 +762,7 @@
   },
   {
     "id": "games.mech.revelation_principle",
-    "label": "Direct mechanisms and the revelation principle",
+    "label": "Mecanismos diretos e o princípio da revelação",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -781,7 +781,7 @@
   },
   {
     "id": "games.mech.vickrey_second_price",
-    "label": "Second-price Vickrey and ascending English auctions",
+    "label": "Leilão de Vickrey de segundo preço e leilão inglês ascendente",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -798,7 +798,7 @@
   },
   {
     "id": "games.mech.first_price_dutch",
-    "label": "First-price sealed-bid and Dutch auctions",
+    "label": "Leilão de primeiro preço em envelope fechado e leilão holandês",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -815,7 +815,7 @@
   },
   {
     "id": "games.mech.revenue_equivalence",
-    "label": "Revenue equivalence theorem",
+    "label": "Teorema da equivalência de receita",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -832,7 +832,7 @@
   },
   {
     "id": "games.mech.myerson_optimal",
-    "label": "Virtual valuations and Myerson optimal auctions",
+    "label": "Valorações virtuais e leilões ótimos de Myerson",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -849,7 +849,7 @@
   },
   {
     "id": "games.mech.vcg_mechanisms",
-    "label": "Vickrey-Clarke-Groves mechanisms",
+    "label": "Mecanismos de Vickrey-Clarke-Groves",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",
@@ -868,7 +868,7 @@
   },
   {
     "id": "games.mech.budget_balance_ms",
-    "label": "Myerson-Satterthwaite bilateral trade impossibility",
+    "label": "Impossibilidade do comércio bilateral de Myerson-Satterthwaite",
     "domain": "game_theory",
     "subdomain": "games.mechanisms_auctions",
     "grading_type": "numeric",

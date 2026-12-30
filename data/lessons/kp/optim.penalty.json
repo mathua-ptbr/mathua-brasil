@@ -1,29 +1,29 @@
 [
   {
-    "label": "Evaluate the penalty",
-    "section": "Evaluating a penalized objective",
+    "label": "Calcular a penalidade",
+    "section": "Calculando um objetivo penalizado",
     "subgoals": [
-      "compute the objective",
-      "add weighted squared violations",
-      "measure the infeasibility charge"
+      "calcular a função objetivo",
+      "somar as violações quadráticas ponderadas",
+      "medir o custo de inviabilidade"
     ]
   },
   {
-    "label": "Take a penalty step",
-    "section": "Taking a penalty step",
+    "label": "Dar um passo de penalidade",
+    "section": "Dando um passo de penalidade",
     "subgoals": [
-      "fix the weight",
-      "minimize the penalized objective",
-      "increase the weight and repeat"
+      "fixar o peso",
+      "minimizar a função objetivo penalizada",
+      "aumentar o peso e repetir"
     ]
   },
   {
-    "label": "Choose the weight",
-    "section": "Choosing a penalty parameter",
+    "label": "Escolher o peso",
+    "section": "Escolhendo um parâmetro de penalidade",
     "subgoals": [
-      "start small",
-      "use a multiplicative schedule",
-      "stop on the violation tolerance"
+      "começar com um valor pequeno",
+      "usar um esquema multiplicativo",
+      "parar na tolerância de violação"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Homotopy and Deformation",
-    "section": "Homotopy and Deformation",
+    "label": "Homotopia e deformação",
+    "section": "Homotopia e deformação",
     "subgoals": [
-      "Explain homotopy and deformation.",
-      "Use homotopy equivalence in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar homotopia e deformação.",
+      "Usar equivalência homotópica em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "The Homotopy Category",
-    "section": "The Homotopy Category",
+    "label": "A categoria de homotopia",
+    "section": "A categoria de homotopia",
     "subgoals": [
-      "Explain the homotopy category.",
-      "Use homotopy equivalence in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar a categoria de homotopia.",
+      "Usar equivalência homotópica em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   },
   {
-    "label": "Invariants That Survive",
-    "section": "Invariants That Survive",
+    "label": "Invariantes que sobrevivem",
+    "section": "Invariantes que sobrevivem",
     "subgoals": [
-      "Explain invariants that survive.",
-      "Use homotopy equivalence in a concrete example.",
-      "Check the conclusion against the definitions."
+      "Explicar os invariantes que sobrevivem.",
+      "Usar equivalência homotópica em um exemplo concreto.",
+      "Conferir a conclusão com as definições."
     ]
   }
 ]

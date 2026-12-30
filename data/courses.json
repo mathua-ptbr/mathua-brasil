@@ -908,9 +908,9 @@
   },
   {
     "id": "calc1",
-    "name": "Calculus I",
-    "grade": "12th-college",
-    "description": "Limits, continuity, derivatives, differentiation rules and applications, and definite integrals.",
+    "name": "Cálculo I",
+    "grade": "3º ano EM / Superior",
+    "description": "Limites, continuidade, derivadas, regras de derivação e aplicações, e integrais definidas.",
     "targets": [
       "calc.limit.properties",
       "calc.deriv.chain_rule",
@@ -1010,9 +1010,9 @@
   },
   {
     "id": "calc2",
-    "name": "Calculus II",
-    "grade": "college",
-    "description": "Integration techniques, improper integrals, sequences and series, power and Taylor series.",
+    "name": "Cálculo II",
+    "grade": "Superior",
+    "description": "Técnicas de integração, integrais impróprias, sequências e séries, séries de potências e de Taylor.",
     "targets": [
       "calc.integral.parts",
       "calc.integral.trig_substitution",
@@ -1121,9 +1121,9 @@
   },
   {
     "id": "calc3",
-    "name": "Calculus III",
-    "grade": "college",
-    "description": "Multivariable and vector calculus: parametrised curves, curvature, line integrals, multiple integrals and the Jacobian.",
+    "name": "Cálculo III",
+    "grade": "Superior",
+    "description": "Cálculo de várias variáveis e vetorial: curvas parametrizadas, curvatura, integrais de linha, integrais múltiplas e o jacobiano.",
     "targets": [
       "calc.vec.arc_length",
       "calc.vec.curvature",
@@ -1458,9 +1458,9 @@
   },
   {
     "id": "discrete2",
-    "name": "Discrete Math II",
-    "grade": "college",
-    "description": "De Morgan, relations, pigeonhole, Eulerian, and strong induction.",
+    "name": "Matemática Discreta II",
+    "grade": "Superior",
+    "description": "De Morgan, relações, princípio da casa dos pombos, trilhas eulerianas e indução forte.",
     "targets": [
       "discrete.logic.equivalence",
       "discrete.sets.relations",
@@ -1585,9 +1585,9 @@
   },
   {
     "id": "nt",
-    "name": "Number Theory",
-    "grade": "college",
-    "description": "Divisibility, primes, modular arithmetic, Euler's theorem, quadratic residues, continued fractions, and cryptography.",
+    "name": "Teoria dos Números",
+    "grade": "Superior",
+    "description": "Divisibilidade, primos, aritmética modular, teorema de Euler, resíduos quadráticos, frações continuadas e criptografia.",
     "targets": [
       "nt.basics.divisibility",
       "nt.basics.gcd_euclidean",
@@ -1704,9 +1704,9 @@
   },
   {
     "id": "diffeq",
-    "name": "Differential Equations",
-    "grade": "college",
-    "description": "First and second order ODEs, series and numerical methods, systems, applications, an introduction to partial differential equations, and the Laplace transform.",
+    "name": "Equações Diferenciais",
+    "grade": "Superior",
+    "description": "EDOs de primeira e segunda ordem, métodos de séries e numéricos, sistemas, aplicações, uma introdução às equações diferenciais parciais e a transformada de Laplace.",
     "targets": [
       "ode.adv.systems",
       "ode.asymptotic.adiabatic",
@@ -1811,9 +1811,9 @@
   },
   {
     "id": "abstract",
-    "name": "Abstract Algebra",
-    "grade": "college",
-    "description": "Groups, subgroups, homomorphisms, rings, and fields.",
+    "name": "Álgebra Abstrata",
+    "grade": "Superior",
+    "description": "Grupos, subgrupos, homomorfismos, anéis e corpos.",
     "targets": [
       "abstract.group.def",
       "abstract.group.subgroup",
@@ -1830,9 +1830,9 @@
   },
   {
     "id": "abstract2",
-    "name": "Abstract Algebra II",
-    "grade": "college",
-    "description": "Normal subgroups, Lagrange, quotient groups, polynomial rings, and field extensions.",
+    "name": "Álgebra Abstrata II",
+    "grade": "Superior",
+    "description": "Subgrupos normais, teorema de Lagrange, grupos quociente, anéis de polinômios e extensões de corpos.",
     "targets": [
       "abstract.group.normal",
       "abstract.group.lagrange",
@@ -1935,9 +1935,9 @@
   },
   {
     "id": "topo",
-    "name": "Topology",
-    "grade": "college",
-    "description": "Metric spaces, continuity, compactness, connectedness, surfaces, smooth manifolds, homology and knot invariants.",
+    "name": "Topologia",
+    "grade": "Superior",
+    "description": "Espaços métricos, continuidade, compacidade, conexidade, superfícies, variedades diferenciáveis, homologia e invariantes de nós.",
     "targets": [
       "topo.basics.metric",
       "topo.basics.open_closed",
@@ -2045,9 +2045,9 @@
   },
   {
     "id": "ml",
-    "name": "Machine Learning",
-    "grade": "college",
-    "description": "Vector foundations and backpropagation through neural networks.",
+    "name": "Aprendizado de Máquina",
+    "grade": "Superior",
+    "description": "Fundamentos vetoriais e retropropagação em redes neurais.",
     "targets": [
       "linalg.vector.dot",
       "linalg.matrix.mult",
@@ -2286,9 +2286,9 @@
   },
   {
     "id": "graph",
-    "name": "Graph Theory",
-    "grade": "college",
-    "description": "Isomorphism, connectivity, matchings, coloring, planarity, spectra, extremal graphs, flows, and structural decompositions.",
+    "name": "Teoria dos Grafos",
+    "grade": "Superior",
+    "description": "Isomorfismo, conectividade, emparelhamentos, coloração, planaridade, espectros, grafos extremos, fluxos e decomposições estruturais.",
     "targets": [
       "graph.isomorphism",
       "graph.complement",
@@ -2541,9 +2541,9 @@
   },
   {
     "id": "numa",
-    "name": "Numerical Analysis",
-    "grade": "college",
-    "description": "Error and conditioning, root finding, interpolation and approximation, quadrature, and numerical linear algebra.",
+    "name": "Análise Numérica",
+    "grade": "Superior",
+    "description": "Erro e condicionamento, busca de raízes, interpolação e aproximação, quadratura e álgebra linear numérica.",
     "targets": [
       "numa.errors.absolute",
       "numa.errors.roundoff",
@@ -2658,9 +2658,9 @@
   },
   {
     "id": "ra",
-    "name": "Real Analysis",
-    "grade": "college",
-    "description": "The completeness of the real line, sequences and series, limits and continuity, and the core theorems of the calculus, developed rigorously.",
+    "name": "Análise Real",
+    "grade": "Superior",
+    "description": "A completude da reta real, sequências e séries, limites e continuidade, e os teoremas centrais do cálculo, desenvolvidos com rigor.",
     "targets": [
       "ra.order.supremum",
       "ra.order.completeness",
@@ -2781,9 +2781,9 @@
   },
   {
     "id": "optim",
-    "name": "Optimization",
-    "grade": "college",
-    "description": "Formulate an optimization problem, classify its geometry, apply first-order and second-order conditions, and solve constrained and discrete models.",
+    "name": "Otimização",
+    "grade": "Superior",
+    "description": "Formular um problema de otimização, classificar sua geometria, aplicar condições de primeira e segunda ordem e resolver modelos com restrições e discretos.",
     "targets": [
       "optim.active_set",
       "optim.adam",
@@ -2891,9 +2891,9 @@
   },
   {
     "id": "dsa1",
-    "name": "Data Structures and Algorithms I",
-    "grade": "university",
-    "description": "Cost models, recurrences, sorting, search structures, hashing, balanced trees, disjoint-set union and graph traversal and optimisation.",
+    "name": "Estruturas de Dados e Algoritmos I",
+    "grade": "Superior",
+    "description": "Modelos de custo, recorrências, ordenação, estruturas de busca, hashing, árvores balanceadas, união e busca e travessia e otimização em grafos.",
     "targets": [
       "dsa.foundations.cost",
       "dsa.foundations.recurrences",
@@ -2914,9 +2914,9 @@
   },
   {
     "id": "logic",
-    "name": "Mathematical Logic and Foundations",
-    "grade": "university",
-    "description": "First-order syntax and semantics, model theory, proof theory, set theory and computability, with dependent type theory.",
+    "name": "Lógica Matemática e Fundamentos",
+    "grade": "Superior",
+    "description": "Sintaxe e semântica de primeira ordem, teoria dos modelos, teoria da prova, teoria dos conjuntos e computabilidade, com teoria dos tipos dependentes.",
     "targets": [
       "logic.first_order.lowenheim",
       "logic.first_order.ultraproduct",
@@ -2941,9 +2941,9 @@
   },
   {
     "id": "cat",
-    "name": "Category Theory",
-    "grade": "university",
-    "description": "Categories, functors, natural transformations, the Yoneda lemma, limits and colimits, adjunctions, monads and additive functors.",
+    "name": "Teoria das Categorias",
+    "grade": "Superior",
+    "description": "Categorias, funtores, transformações naturais, o lema de Yoneda, limites e colimites, adjunções, mônadas e funtores aditivos.",
     "targets": [
       "cat.basics.slice",
       "cat.basics.thin",
@@ -2965,9 +2965,9 @@
   },
   {
     "id": "ag",
-    "name": "Algebraic Geometry",
-    "grade": "university",
-    "description": "Affine and projective varieties, local geometry, curves, sheaves, schemes and sheaf cohomology.",
+    "name": "Geometria Algébrica",
+    "grade": "Superior",
+    "description": "Variedades afins e projetivas, geometria local, curvas, feixes, esquemas e cohomologia de feixes.",
     "targets": [
       "ag.affine.zariski",
       "ag.affine.morphisms",
@@ -2995,9 +2995,9 @@
   },
   {
     "id": "fa",
-    "name": "Functional Analysis",
-    "grade": "university",
-    "description": "Locally convex spaces, Banach algebras, compact and Fredholm operators, spectral theory, distributions and Sobolev spaces.",
+    "name": "Análise Funcional",
+    "grade": "Superior",
+    "description": "Espaços localmente convexos, álgebras de Banach, operadores compactos e de Fredholm, teoria espectral, distribuições e espaços de Sobolev.",
     "targets": [
       "fa.topological_vs.frechet",
       "fa.topological_vs.weak_topology",
@@ -3024,9 +3024,9 @@
   },
   {
     "id": "diffgeo",
-    "name": "Differential Geometry",
-    "grade": "university",
-    "description": "Smooth manifolds, Riemannian metrics, curvature, vector bundles and Lie theory, with intrinsic geometric constructions.",
+    "name": "Geometria Diferencial",
+    "grade": "Superior",
+    "description": "Variedades diferenciáveis, métricas riemannianas, curvatura, fibrados vetoriais e teoria de Lie, com construções geométricas intrínsecas.",
     "targets": [
       "diffgeo.manifolds.submanifolds",
       "diffgeo.manifolds.partitions_unity",
@@ -3050,9 +3050,9 @@
   },
   {
     "id": "mech",
-    "name": "Classical Mechanics",
-    "grade": "university",
-    "description": "Kinematics, Newtonian dynamics, conservation laws, rigid-body rotation, gravitation, oscillations, Lagrangian and Hamiltonian mechanics and special relativistic kinematics.",
+    "name": "Mecânica Clássica",
+    "grade": "Superior",
+    "description": "Cinemática, dinâmica newtoniana, leis de conservação, rotação de corpos rígidos, gravitação, oscilações, mecânica lagrangiana e hamiltoniana e cinemática relativística especial.",
     "targets": [
       "mech.kin.projectile_motion",
       "mech.kin.intrinsic_coords",
@@ -3077,9 +3077,9 @@
   },
   {
     "id": "em",
-    "name": "Electromagnetism",
-    "grade": "university",
-    "description": "Electrostatics, dielectrics and circuits, magnetostatics, Faraday induction, Maxwell equations, electromagnetic waves, radiation and relativistic field tensors.",
+    "name": "Eletromagnetismo",
+    "grade": "Superior",
+    "description": "Eletrostática, dielétricos e circuitos, magnetostática, indução de Faraday, equações de Maxwell, ondas eletromagnéticas, radiação e tensores de campo relativísticos.",
     "targets": [
       "em.estat.method_of_images",
       "em.mag.force_on_currents",
@@ -3096,9 +3096,9 @@
   },
   {
     "id": "thermo",
-    "name": "Thermodynamics and Statistical Mechanics",
-    "grade": "university",
-    "description": "Laws of thermodynamics, heat engines, entropy, thermodynamic potentials, phase transitions, kinetic theory, statistical ensembles and quantum statistical mechanics.",
+    "name": "Termodinâmica e Mecânica Estatística",
+    "grade": "Superior",
+    "description": "Leis da termodinâmica, máquinas térmicas, entropia, potenciais termodinâmicos, transições de fase, teoria cinética, ensembles estatísticos e mecânica estatística quântica.",
     "targets": [
       "thermo.laws.heat_transfer_modes",
       "thermo.ent.refrigerators_pumps",
@@ -3120,9 +3120,9 @@
   },
   {
     "id": "qm",
-    "name": "Waves, Optics and Quantum Mechanics",
-    "grade": "university",
-    "description": "Mechanical and optical waves, interference and diffraction, quantum foundations, one-dimensional Schrodinger systems, Dirac formalism, hydrogen atom, spin and approximation methods.",
+    "name": "Ondas, Óptica e Mecânica Quântica",
+    "grade": "Superior",
+    "description": "Ondas mecânicas e ópticas, interferência e difração, fundamentos quânticos, sistemas de Schrödinger unidimensionais, formalismo de Dirac, átomo de hidrogênio, spin e métodos de aproximação.",
     "targets": [
       "qm.wave.doppler_effect",
       "qm.wave.geometric_optics",
@@ -3145,9 +3145,9 @@
   },
   {
     "id": "games",
-    "name": "Game Theory and Mechanism Design",
-    "grade": "university",
-    "description": "Normal-form games, Nash and correlated equilibria, extensive-form and repeated games, Bayesian and signaling games, cooperative solutions and auction and mechanism design.",
+    "name": "Teoria dos Jogos e Desenho de Mecanismos",
+    "grade": "Superior",
+    "description": "Jogos na forma normal, equilíbrios de Nash e correlacionados, jogos na forma extensiva e repetidos, jogos bayesianos e de sinalização, soluções cooperativas e leilões e desenho de mecanismos.",
     "targets": [
       "games.nf.weak_dominance",
       "games.nf.correlated_equilibrium",
@@ -3172,9 +3172,9 @@
   },
   {
     "id": "infotheory",
-    "name": "Information Theory",
-    "grade": "university",
-    "description": "Entropy and mutual information, source coding and universal compression, channel capacity and noisy coding theorems, Gaussian channels, rate-distortion and multi-user information theory.",
+    "name": "Teoria da Informação",
+    "grade": "Superior",
+    "description": "Entropia e informação mútua, codificação de fonte e compressão universal, capacidade de canal e teoremas de codificação com ruído, canais gaussianos, taxa-distorção e teoria da informação multiusuário.",
     "targets": [
       "info.meas.conditioning_reduces",
       "info.src.huffman_optimality",
@@ -3199,9 +3199,9 @@
   },
   {
     "id": "fluids",
-    "name": "Continuum Mechanics and Fluid Dynamics",
-    "grade": "university",
-    "description": "Continuum kinematics, stress and conservation laws, linear elasticity, Euler and Navier-Stokes fluid dynamics, potential flows, boundary layers, compressible shocks and turbulence scaling.",
+    "name": "Mecânica do Contínuo e Dinâmica dos Fluidos",
+    "grade": "Superior",
+    "description": "Cinemática do contínuo, tensões e leis de conservação, elasticidade linear, dinâmica dos fluidos de Euler e Navier-Stokes, escoamentos potenciais, camadas limite, choques compressíveis e escalas de turbulência.",
     "targets": [
       "fluids.kin.stream_function",
       "fluids.cons.principal_stresses",
@@ -3224,9 +3224,9 @@
   },
   {
     "id": "finmath",
-    "name": "Financial Mathematics and Quantitative Finance",
-    "grade": "university",
-    "description": "Fixed income and term structure, mean-variance portfolio theory, discrete binomial derivatives and arbitrage pricing, Black-Scholes PDE and Greeks, interest-rate models, exotics and credit risk.",
+    "name": "Matemática Financeira e Finanças Quantitativas",
+    "grade": "Superior",
+    "description": "Renda fixa e estrutura a termo, teoria de carteiras de média-variância, derivativos binomiais discretos e precificação por arbitragem, EDP de Black-Scholes e gregas, modelos de taxa de juros, exóticos e risco de crédito.",
     "targets": [
       "finmath.fi.convexity_immunization",
       "finmath.fi.interest_rate_swaps",
@@ -3250,9 +3250,9 @@
   },
   {
     "id": "actuarial",
-    "name": "Actuarial Mathematics and Risk Theory",
-    "grade": "university",
-    "description": "Survival models and life tables, life insurances and annuities, net and gross premiums, reserves and Thiele equations, aggregate loss models, credibility theory, ruin theory and risk measures.",
+    "name": "Matemática Atuarial e Teoria do Risco",
+    "grade": "Superior",
+    "description": "Modelos de sobrevivência e tábuas de mortalidade, seguros de vida e rendas vitalícias, prêmios puros e comerciais, reservas e equações de Thiele, modelos de perda agregada, teoria da credibilidade, teoria da ruína e medidas de risco.",
     "targets": [
       "act.surv.constant_force",
       "act.surv.select_ultimate",
@@ -3275,9 +3275,9 @@
   },
   {
     "id": "mathbio",
-    "name": "Mathematical Biology and Epidemiology",
-    "grade": "university",
-    "description": "Single-species and structured population dynamics, interacting ecological systems, compartmental epidemiology, biochemical kinetics and excitable neurons, spatial reaction-diffusion and evolutionary dynamics.",
+    "name": "Biologia Matemática e Epidemiologia",
+    "grade": "Superior",
+    "description": "Dinâmica populacional de uma única espécie e estruturada, sistemas ecológicos em interação, epidemiologia compartimental, cinética bioquímica e neurônios excitáveis, reação-difusão espacial e dinâmica evolutiva.",
     "targets": [
       "bio.pop.allee_effect",
       "bio.pop.spruce_budworm",
@@ -3306,9 +3306,9 @@
   },
   {
     "id": "sigctrl",
-    "name": "Signal Processing and Control Theory",
-    "grade": "university",
-    "description": "Linear time-invariant systems and convolution, Fourier, Laplace and Z-transforms, sampling and digital filters, classical frequency-domain control and state-space estimation and feedback.",
+    "name": "Processamento de Sinais e Teoria de Controle",
+    "grade": "Superior",
+    "description": "Sistemas lineares invariantes no tempo e convolução, transformadas de Fourier, de Laplace e Z, amostragem e filtros digitais, controle clássico no domínio da frequência e estimação e realimentação em espaço de estados.",
     "targets": [
       "sigctrl.tr.fft",
       "sigctrl.tr.parseval_energy",
@@ -3329,9 +3329,9 @@
   },
   {
     "id": "or",
-    "name": "Operations Research and Stochastic Modeling",
-    "grade": "university",
-    "description": "Network flows and scheduling, inventory and supply chain optimization, queueing theory and networks, Markov decision processes and bandits, system reliability and discrete-event simulation.",
+    "name": "Pesquisa Operacional e Modelagem Estocástica",
+    "grade": "Superior",
+    "description": "Fluxos em redes e programação, otimização de estoques e cadeia de suprimentos, teoria das filas e redes de filas, processos de decisão de Markov e bandits, confiabilidade de sistemas e simulação de eventos discretos.",
     "targets": [
       "or.net.network_simplex",
       "or.net.pert_uncertainty",
@@ -3359,9 +3359,9 @@
   },
   {
     "id": "dsa2",
-    "name": "Data Structures and Algorithms II",
-    "grade": "university",
-    "description": "Amortized analysis and advanced trees and heaps, universal hashing and probabilistic sketches, range and spatial query structures, string matching and suffix structures, network flow and connectivity algorithms, computational geometry and advanced algorithmic paradigms.",
+    "name": "Estruturas de Dados e Algoritmos II",
+    "grade": "Superior",
+    "description": "Análise amortizada e árvores e heaps avançados, hashing universal e esboços probabilísticos, estruturas de consulta de intervalo e espaciais, casamento de cadeias e estruturas de sufixos, algoritmos de fluxo em redes e conectividade, geometria computacional e paradigmas algorítmicos avançados.",
     "targets": [
       "dsa.ds.dynamic_arrays",
       "dsa.ds.skip_lists",
@@ -3428,9 +3428,9 @@
   },
   {
     "id": "mathphys",
-    "name": "Mathematical Physics",
-    "grade": "university",
-    "description": "Symplectic geometry and integrable mechanics, rigorous Hilbert-space quantum spectral theory, symmetry representations and Dirac spinors, rigorous statistical mechanics and Lorentzian relativity and gauge field theory.",
+    "name": "Física Matemática",
+    "grade": "Superior",
+    "description": "Geometria simplética e mecânica integrável, teoria espectral quântica rigorosa em espaços de Hilbert, representações de simetria e espinores de Dirac, mecânica estatística rigorosa e relatividade lorentziana e teoria de campos de gauge.",
     "targets": [
       "mathphys.symp.lagrangian_submanifolds",
       "mathphys.symp.action_angle",

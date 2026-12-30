@@ -1,29 +1,29 @@
 [
   {
-    "label": "Direct mechanisms and type profiles",
-    "section": "Direct mechanisms and type profiles",
+    "label": "Mecanismos diretos e perfis de tipos",
+    "section": "Mecanismos diretos e perfis de tipos",
     "subgoals": [
-      "Count type profiles in a direct mechanism",
-      "Explain what a direct mechanism specifies",
-      "Connect truthful reporting to the revelation principle"
+      "Contar perfis de tipos em um mecanismo direto",
+      "Explicar o que um mecanismo direto especifica",
+      "Conectar a revelação verídica ao princípio da revelação"
     ]
   },
   {
-    "label": "Incentive-compatibility constraints",
-    "section": "Incentive-compatibility constraints",
+    "label": "Restrições de compatibilidade de incentivos",
+    "section": "Restrições de compatibilidade de incentivos",
     "subgoals": [
-      "Count incentive-compatibility constraints for given n and T",
-      "Write an ex post incentive constraint for a direct mechanism",
-      "Explain why truthfulness must beat every possible misreport"
+      "Contar restrições de compatibilidade de incentivos para n e T dados",
+      "Escrever uma restrição de incentivo ex post para um mecanismo direto",
+      "Explicar por que a veracidade deve superar toda possível declaração falsa"
     ]
   },
   {
-    "label": "Expected utility under truthful reporting",
-    "section": "Expected utility under truthful reporting",
+    "label": "Utilidade esperada sob revelação verídica",
+    "section": "Utilidade esperada sob relato verídico",
     "subgoals": [
-      "Compute expected utility under truthful reporting",
-      "Compare direct and indirect mechanism outcomes",
-      "Use state probabilities in interim and ex ante welfare calculations"
+      "Calcular a utilidade esperada sob revelação verídica",
+      "Comparar os resultados de mecanismos diretos e indiretos",
+      "Usar probabilidades de estado em cálculos de bem-estar interino e ex ante"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Euler class and Gauss-Bonnet using top obstruction class, Gauss-Bonnet and Euler characteristic",
-      "Identify the ambient space, dimension and edge conditions in top obstruction class, Gauss-Bonnet and Euler characteristic",
-      "Distinguish the intrinsic notion in Euler class and Gauss-Bonnet from a coordinate description"
+      "Enunciar a definição de classe de Euler e Gauss-Bonnet usando classe de obstrução superior, Gauss-Bonnet e característica de Euler",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno em classe de obstrução superior, Gauss-Bonnet e característica de Euler",
+      "Distinguir a noção intrínseca em classe de Euler e Gauss-Bonnet de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Euler class and Gauss-Bonnet with every hypothesis on top obstruction class, Gauss-Bonnet and Euler characteristic",
-      "Reconstruct the proof step for top obstruction class, Gauss-Bonnet and Euler characteristic in Euler class and Gauss-Bonnet",
-      "Locate where each hypothesis on top obstruction class, Gauss-Bonnet and Euler characteristic is used in the proof"
+      "Enunciar o teorema para classe de Euler e Gauss-Bonnet com todas as hipóteses sobre classe de obstrução superior, Gauss-Bonnet e característica de Euler",
+      "Reconstruir o passo da demonstração para classe de obstrução superior, Gauss-Bonnet e característica de Euler em classe de Euler e Gauss-Bonnet",
+      "Localizar onde cada hipótese sobre classe de obstrução superior, Gauss-Bonnet e característica de Euler é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Euler class and Gauss-Bonnet step by step",
-      "Test a limiting case or counterexample for top obstruction class, Gauss-Bonnet and Euler characteristic",
-      "Correct the misconception about top obstruction class, Gauss-Bonnet and Euler characteristic with explicit conditions"
+      "Realizar o cálculo resolvido para classe de Euler e Gauss-Bonnet passo a passo",
+      "Testar um caso limite ou contraexemplo para classe de obstrução superior, Gauss-Bonnet e característica de Euler",
+      "Corrigir o equívoco sobre classe de obstrução superior, Gauss-Bonnet e característica de Euler com condições explícitas"
     ]
   }
 ]

@@ -1,15 +1,15 @@
-# Parametric Surface Area
+# Área de Superfície Paramétrica
 
-**Parametric surface:** a surface described by a map of two parameters, with area element the length of the cross product of the two tangent vectors.
+**Superfície paramétrica:** uma superfície descrita por uma aplicação de dois parâmetros, com elemento de área dado pelo comprimento do produto vetorial dos dois vetores tangentes.
 
-## The two tangent vectors
+## Os dois vetores tangentes
 
-A parametric surface is the image of a rectangle in the parameter plane under a map of two variables. Holding one parameter fixed gives a curve on the surface, and its velocity is one tangent vector; holding the other fixed gives the other tangent vector. The two tangents span the tangent plane at the point, and a tiny rectangle in the parameter plane maps to a tiny parallelogram on the surface whose sides are the two tangents scaled by the parameter steps. The local area is the length of the cross product of the tangents.
+Uma superfície paramétrica é a imagem de um retângulo no plano dos parâmetros sob uma aplicação de duas variáveis. Fixar um parâmetro dá uma curva sobre a superfície, e sua velocidade é um vetor tangente; fixar o outro dá o outro vetor tangente. As duas tangentes geram o plano tangente no ponto, e um retângulo minúsculo no plano dos parâmetros é levado a um paralelogramo minúsculo sobre a superfície cujos lados são as duas tangentes multiplicadas pelos passos dos parâmetros. A área local é o comprimento do produto vetorial das tangentes.
 
-## The area element and integration
+## O elemento de área e a integração
 
-The area of the surface is the integral, over the parameter rectangle, of the length of the cross product of the two tangent vectors. When the tangent vectors are constant, as for a flat parallelogram, the cross product has constant length and the area is that length times the area of the parameter rectangle. The cross product is perpendicular to the surface, so its direction also gives the unit normal, which the flux integral reuses. Each degree of freedom in the parametrisation contributes one tangent vector and a factor in the area.
+A área da superfície é a integral, sobre o retângulo dos parâmetros, do comprimento do produto vetorial dos dois vetores tangentes. Quando os vetores tangentes são constantes, como no caso de um paralelogramo plano, o produto vetorial tem comprimento constante e a área é esse comprimento multiplicado pela área do retângulo dos parâmetros. O produto vetorial é perpendicular à superfície, de modo que sua direção também fornece o vetor normal unitário, que a integral de fluxo reutiliza. Cada grau de liberdade na parametrização contribui com um vetor tangente e um fator na área.
 
-## Choosing a parametrisation
+## Escolhendo uma parametrização
 
-A graph given as a height over a plane region is the special case in which the parameter map is the identity on the plane and the two tangents come from the two partial derivatives, recovering the magnification formula for graphs. A surface of revolution or a sphere is parametrised by angles, and the tangent vectors are orthogonal, which makes the cross product length the product of their lengths. Choosing orthogonal parameters is the standard way to keep the area computation short.
+Um gráfico dado como uma altura sobre uma região plana é o caso especial em que a aplicação de parâmetros é a identidade no plano e as duas tangentes vêm das duas derivadas parciais, recuperando a fórmula de ampliação para gráficos. Uma superfície de revolução ou uma esfera é parametrizada por ângulos, e os vetores tangentes são ortogonais, o que faz o comprimento do produto vetorial ser o produto de seus comprimentos. Escolher parâmetros ortogonais é a maneira padrão de manter o cálculo da área curto.

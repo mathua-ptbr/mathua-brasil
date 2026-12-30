@@ -1,29 +1,29 @@
 [
   {
-    "label": "The characteristic condition",
-    "section": "The characteristic condition",
+    "label": "A condição da característica",
+    "section": "A condição sobre a característica",
     "subgoals": [
-      "State the relation behind maschke's theorem",
-      "Identify the data in the characteristic condition",
-      "Carry out the the characteristic condition step"
+      "Enunciar a relação por trás do teorema de Maschke",
+      "Identificar os dados na condição da característica",
+      "Executar a etapa da condição da característica"
     ]
   },
   {
-    "label": "Averaging",
-    "section": "Averaging",
+    "label": "Média",
+    "section": "Média",
     "subgoals": [
-      "State the relation behind maschke's theorem",
-      "Identify the data in averaging",
-      "Carry out the averaging step"
+      "Enunciar a relação por trás do teorema de Maschke",
+      "Identificar os dados na média",
+      "Executar a etapa da média"
     ]
   },
   {
-    "label": "Semisimple decomposition",
-    "section": "Semisimple decomposition",
+    "label": "Decomposição semissimples",
+    "section": "Decomposição semissimples",
     "subgoals": [
-      "State the relation behind maschke's theorem",
-      "Identify the data in semisimple decomposition",
-      "Carry out the semisimple decomposition step"
+      "Enunciar a relação por trás do teorema de Maschke",
+      "Identificar os dados na decomposição semissimples",
+      "Executar a etapa da decomposição semissimples"
     ]
   }
 ]

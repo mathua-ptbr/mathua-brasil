@@ -1,17 +1,17 @@
-# The monotone convergence theorem
+# O teorema da convergência monótona
 
-The monotone convergence theorem says the integral of an increasing sequence of nonnegative functions converges to the integral of the pointwise limit.
+O teorema da convergência monótona diz que a integral de uma sequência crescente de funções não negativas converge para a integral do limite pontual.
 
-## Increasing integrals
+## Integrais crescentes
 
-If the functions increase pointwise, their integrals increase. The limit of the integrals is the integral of the limit. No domination is needed because the functions are nonnegative and monotone.
+Se as funções crescem pontualmente, suas integrais crescem. O limite das integrais é a integral do limite. Não é necessária nenhuma dominação porque as funções são não negativas e monótonas.
 
-## Indicator sequence
+## Sequência de indicadoras
 
-The indicators of expanding intervals increase to the indicator of the union. Their integrals are the measures of the intervals. The limit integral is the measure of the union.
+As indicadoras de intervalos que se expandem crescem para a indicadora da união. Suas integrais são as medidas dos intervalos. A integral do limite é a medida da união.
 
-## Finite measure
+## Medida finita
 
-On a set of finite measure, a constant sequence has a finite integral. The theorem still applies because the sequence is increasing. The finite measure keeps the limit finite.
+Em um conjunto de medida finita, uma sequência constante tem integral finita. O teorema ainda se aplica porque a sequência é crescente. A medida finita mantém o limite finito.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

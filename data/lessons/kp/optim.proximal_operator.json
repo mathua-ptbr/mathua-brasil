@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "Write the proximal objective",
-      "Minimise it",
-      "Interpret the step"
+      "Escrever o objetivo proximal",
+      "Minimizá-lo",
+      "Interpretar o passo"
     ]
   },
   {
-    "label": "A quadratic example",
-    "section": "A quadratic example",
+    "label": "Um exemplo quadrático",
+    "section": "Um exemplo quadrático",
     "subgoals": [
-      "Apply the formula",
-      "Compare two steps",
-      "Reach the minimiser"
+      "Aplicar a fórmula",
+      "Comparar dois passos",
+      "Chegar ao minimizador"
     ]
   },
   {
-    "label": "Why it helps",
-    "section": "Why it helps",
+    "label": "Por que isso ajuda",
+    "section": "Por que ele ajuda",
     "subgoals": [
-      "Split smooth and nonsmooth",
-      "Compose operators",
-      "Iterate"
+      "Separar o suave e o não suave",
+      "Compor operadores",
+      "Iterar"
     ]
   }
 ]

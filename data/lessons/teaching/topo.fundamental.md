@@ -1,33 +1,33 @@
-# Fundamental Group Calculations
+# Cálculos do Grupo Fundamental
 
-**Fundamental group:** For a based space $(X, x_0)$, $\pi_1(X)$ collects homotopy classes of loops at $x_0$ under concatenation. $\pi_1(S^1)$ is $\mathbb{Z}$ by winding number, $\pi_1(S^2)$ is trivial, $\pi_1(T^2)$ is $\mathbb{Z}\times\mathbb{Z}$.
+**Grupo fundamental:** Para um espaço com ponto base $(X, x_0)$, $\pi_1(X)$ reúne as classes de homotopia de laços em $x_0$ sob concatenação. $\pi_1(S^1)$ é $\mathbb{Z}$ pelo número de enrolamento, $\pi_1(S^2)$ é trivial, $\pi_1(T^2)$ é $\mathbb{Z}\times\mathbb{Z}$.
 
-## Worked: the torus
+## Resolvido: o toro
 
-Compute $\pi_1$ of $T^2=S^1\times S^1$:
+Calcule $\pi_1$ de $T^2=S^1\times S^1$:
 
-1. A loop in the product is a pair of loops, one in each circle factor.
-2. Each factor contributes its winding number, an independent integer.
-3. Concatenation adds the pairs componentwise.
+1. Um laço no produto é um par de laços, um em cada fator círculo.
+2. Cada fator contribui com seu número de enrolamento, um inteiro independente.
+3. A concatenação soma os pares componente a componente.
 
-So $\pi_1(T^2)$ is $\mathbb{Z}\times\mathbb{Z}$: loops carry two winding numbers, one per factor.
+Logo $\pi_1(T^2)$ é $\mathbb{Z}\times\mathbb{Z}$: os laços carregam dois números de enrolamento, um por fator.
 
-## Worked: the twice-punctured plane
+## Resolvido: o plano duas vezes perfurado
 
-Compute $\pi_1$ of $X=\mathbb{R}^2$ minus $\{0, 1\}$:
+Calcule $\pi_1$ de $X=\mathbb{R}^2$ menos $\{0, 1\}$:
 
-1. Loop $a$ around 0 and loop $b$ around 1; neither contracts since its puncture blocks it.
-2. Van Kampen on the union of the plane-minus-0 and the plane-minus-1 gives no relation between $a$ and $b$.
-3. Hence every loop is a unique word in $a$ and $b$.
+1. O laço $a$ em torno de 0 e o laço $b$ em torno de 1; nenhum se contrai, pois sua punctura o impede.
+2. Van Kampen sobre a união do plano menos 0 e do plano menos 1 não fornece relação alguma entre $a$ e $b$.
+3. Portanto, todo laço é uma palavra única em $a$ e $b$.
 
-So $\pi_1(X)$ is free on 2 generators: punctures contribute independent loops with no relations.
+Logo $\pi_1(X)$ é livre em 2 geradores: as puncturas contribuem com laços independentes sem relações.
 
-## Worked: detecting simple connectivity
+## Resolvido: detectando conexidade simples
 
-Test whether $S^2$ is simply connected:
+Teste se $S^2$ é simplesmente conexo:
 
-1. Take any loop $w$ on $S^2$ and perturb it to miss some point $p$.
-2. $S^2$ minus $p$ is a plane, where $w$ contracts to a point.
-3. Thus every loop is null-homotopic and $\pi_1(S^2)$ is trivial.
+1. Tome qualquer laço $w$ em $S^2$ e perturbe-o para evitar algum ponto $p$.
+2. $S^2$ menos $p$ é um plano, onde $w$ se contrai a um ponto.
+3. Assim, todo laço é nul-homotópico e $\pi_1(S^2)$ é trivial.
 
-So trivial $\pi_1$ means every loop contracts; $S^1$ fails this while $S^2$ passes.
+Logo $\pi_1$ trivial significa que todo laço se contrai; $S^1$ falha nisso, enquanto $S^2$ passa.

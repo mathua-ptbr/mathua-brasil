@@ -1,29 +1,29 @@
 [
   {
-    "label": "Iterating instead of eliminating",
-    "section": "Iterating instead of eliminating",
+    "label": "Iterar em vez de eliminar",
+    "section": "Iterar em vez de eliminar",
     "subgoals": [
-      "Solve each equation for its own unknown",
-      "Use only the previous sweep's values",
-      "Repeat until convergence"
+      "Resolver cada equação para sua própria incógnita",
+      "Usar apenas os valores da varredura anterior",
+      "Repetir até a convergência"
     ]
   },
   {
-    "label": "Worked: one sweep step",
-    "section": "Worked: one sweep step",
+    "label": "Resolvido: um passo de varredura",
+    "section": "Exemplo resolvido: um passo de varredura",
     "subgoals": [
-      "Substitute the previous values",
-      "Solve for the unknown",
-      "Hold the results until the sweep ends"
+      "Substituir os valores anteriores",
+      "Resolver para a incógnita",
+      "Manter os resultados até o fim da varredura"
     ]
   },
   {
-    "label": "Convergence and its condition",
-    "section": "Convergence and its condition",
+    "label": "Convergência e sua condição",
+    "section": "Convergência e sua condição",
     "subgoals": [
-      "Check diagonal dominance",
-      "Conclude convergence",
-      "Note the failure otherwise"
+      "Verificar a dominância diagonal",
+      "Concluir a convergência",
+      "Observar a falha caso contrário"
     ]
   }
 ]

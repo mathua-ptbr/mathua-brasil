@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and basic properties on Schwartz space",
-    "section": "Definition and basic properties on Schwartz space",
+    "label": "Definição e propriedades básicas no espaço de Schwartz",
+    "section": "Definição e propriedades básicas no espaço de Schwartz",
     "subgoals": [
-      "Define the Fourier transform on Schwartz space and by duality on tempered distributions",
-      "Compute the Fourier transform of a delta derivative",
-      "Convert differentiation into multiplication by frequency"
+      "Definir a transformada de Fourier no espaço de Schwartz e, por dualidade, nas distribuições temperadas",
+      "Calcular a transformada de Fourier da derivada de um delta",
+      "Converter a derivação em multiplicação pela frequência"
     ]
   },
   {
-    "label": "Derivatives, convolution and delta shifts",
-    "section": "Derivatives, convolution and delta shifts",
+    "label": "Derivadas, convolução e deslocamentos de delta",
+    "section": "Derivadas, convolução e deslocamentos de delta",
     "subgoals": [
-      "Prove the derivative multiplier formula using integration by parts",
-      "Compute the convolution of two delta distributions",
-      "Explain why general convolution of tempered distributions may not exist"
+      "Provar a fórmula do multiplicador da derivada usando integração por partes",
+      "Calcular a convolução de duas distribuições delta",
+      "Explicar por que a convolução geral de distribuições temperadas pode não existir"
     ]
   },
   {
-    "label": "Multiplication by x and frequency differentiation",
-    "section": "Multiplication by x and frequency differentiation",
+    "label": "Multiplicação por x e derivação em frequência",
+    "section": "Multiplicação por x e derivação em frequência",
     "subgoals": [
-      "Derive the Fourier transform of x times a distribution",
-      "Compute the modulus of the Fourier transform of x times delta double prime",
-      "Verify the distribution identity x delta double prime = -2 delta prime"
+      "Deduzir a transformada de Fourier de x vezes uma distribuição",
+      "Calcular o módulo da transformada de Fourier de x vezes a segunda derivada do delta",
+      "Verificar a identidade distribucional x delta segunda derivada = -2 delta primeira derivada"
     ]
   }
 ]

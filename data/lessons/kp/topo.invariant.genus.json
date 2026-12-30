@@ -1,29 +1,29 @@
 [
   {
-    "label": "Handles and holes",
-    "section": "Handles and holes",
+    "label": "Alças e buracos",
+    "section": "Alças e furos",
     "subgoals": [
-      "Count the handles",
-      "Lower chi by 2 per handle",
-      "Distinguish genus from informal holes"
+      "Contar as alças",
+      "Diminuir o chi em 2 por alça",
+      "Distinguir gênero de buracos informais"
     ]
   },
   {
-    "label": "Worked: reading genus from Euler characteristic",
-    "section": "Worked: reading genus from Euler characteristic",
+    "label": "Resolvido: ler o gênero a partir da característica de Euler",
+    "section": "Resolvido: lendo o gênero a partir da característica de Euler",
     "subgoals": [
-      "Solve 2 - 2g = 0",
-      "Solve 2 - 2g = -4",
-      "Evaluate 2 - 2(4)"
+      "Resolver 2 - 2g = 0",
+      "Resolver 2 - 2g = -4",
+      "Calcular 2 - 2(4)"
     ]
   },
   {
-    "label": "Orientable versus non-orientable",
-    "section": "Orientable versus non-orientable",
+    "label": "Orientável versus não orientável",
+    "section": "Orientável versus não orientável",
     "subgoals": [
-      "Use chi = 2 - k for crosscaps",
-      "Read the projective plane as k = 1",
-      "Separate torus and Klein bottle by orientability"
+      "Usar chi = 2 - k para crosscaps",
+      "Ler o plano projetivo como k = 1",
+      "Separar o toro e a garrafa de Klein pela orientabilidade"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Antithetic variates
+# Variáveis antitéticas
 
-Antithetic variates pair each sample with a negatively correlated partner. The average of the pair has lower variance when the response is monotone.
+As variáveis antitéticas emparelham cada amostra com uma parceira negativamente correlacionada. A média do par tem variância menor quando a resposta é monótona.
 
-## Pairing
+## Emparelhamento
 
-For a uniform input U the partner is 1-U. The pair average is used as one observation, so n pairs cost 2n evaluations.
+Para uma entrada uniforme U, a parceira é 1-U. A média do par é usada como uma observação, então n pares custam 2n avaliações.
 
-## Variance
+## Variância
 
-If the two responses have correlation \(\rho\), the pair average has variance \(\tfrac{\sigma^{2}}{2}(1+\rho)\). Negative correlation therefore helps.
+Se as duas respostas têm correlação \(\rho\), a média do par tem variância \(\tfrac{\sigma^{2}}{2}(1+\rho)\). A correlação negativa, portanto, ajuda.
 
-## Limits
+## Limites
 
-For a non-monotone response the correlation can be positive and the variance can rise. The method is cheap but not universally beneficial.
+Para uma resposta não monótona, a correlação pode ser positiva e a variância pode aumentar. O método é barato, mas não é universalmente vantajoso.
 
-To check your understanding, reflect the uniform, use the correlation and check monotonicity.
+Para verificar sua compreensão, reflita a uniforme, use a correlação e verifique a monotonicidade.
 
-Antithetic sampling is a free variance reduction only when the response is monotone.
+A amostragem antitética é uma redução de variância gratuita apenas quando a resposta é monótona.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

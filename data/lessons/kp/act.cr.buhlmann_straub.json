@@ -1,29 +1,29 @@
 [
   {
-    "label": "Exposure-weighted credibility factor",
-    "section": "Exposure-weighted credibility factor",
+    "label": "Fator de credibilidade ponderado pela exposição",
+    "section": "Fator de credibilidade ponderado por exposição",
     "subgoals": [
-      "Write $Z=m/(m+k)$ and compute the exposure-weighted credibility factor",
-      "Compare factors for two different exposures with the same $k$",
-      "Explain why exposure acts as precision in the weight"
+      "Escrever $Z=m/(m+k)$ e calcular o fator de credibilidade ponderado pela exposição",
+      "Comparar fatores para duas exposições diferentes com o mesmo $k$",
+      "Explicar por que a exposição atua como precisão no peso"
     ]
   },
   {
-    "label": "Buhlmann-Straub credibility estimate",
-    "section": "Buhlmann-Straub credibility estimate",
+    "label": "Estimativa de credibilidade de Bühlmann-Straub",
+    "section": "Estimativa de credibilidade de Buhlmann-Straub",
     "subgoals": [
-      "Form the Buhlmann-Straub estimate $Z\\bar X+(1-Z)\\mu$",
-      "Compute an estimate from exposure, structural parameter and means",
-      "Check the limiting behavior as exposure grows or shrinks"
+      "Formar a estimativa de Bühlmann-Straub $Z\\bar X+(1-Z)\\mu$",
+      "Calcular uma estimativa a partir da exposição, do parâmetro estrutural e das médias",
+      "Verificar o comportamento limite quando a exposição cresce ou diminui"
     ]
   },
   {
-    "label": "Aggregated exposure credibility weight",
-    "section": "Aggregated exposure credibility weight",
+    "label": "Peso de credibilidade com exposição agregada",
+    "section": "Peso de credibilidade de exposição agregada",
     "subgoals": [
-      "Combine exposures across groups sharing a risk parameter",
-      "Compute $(m_1+m_2)/(m_1+m_2+k)$",
-      "Identify when combining groups is invalid because risk parameters differ"
+      "Combinar exposições entre grupos que compartilham um parâmetro de risco",
+      "Calcular $(m_1+m_2)/(m_1+m_2+k)$",
+      "Identificar quando combinar grupos é inválido porque os parâmetros de risco diferem"
     ]
   }
 ]

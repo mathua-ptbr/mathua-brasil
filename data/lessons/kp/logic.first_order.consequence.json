@@ -1,29 +1,29 @@
 [
   {
-    "label": "Logical validity, satisfiability and countermodels",
-    "section": "Logical validity, satisfiability and countermodels",
+    "label": "Validade lógica, satisfatibilidade e contraexemplos",
+    "section": "Validade lógica, satisfatibilidade e contramodelos",
     "subgoals": [
-      "Construct a finite countermodel to refute an invalid first-order implication or quantifier exchange",
-      "Convert a validity check into an unsatisfiability check via negation",
-      "Distinguish validity across all structures from truth in all finite structures"
+      "Construir um contraexemplo finito para refutar uma implicação de primeira ordem inválida ou uma troca de quantificadores",
+      "Converter uma verificação de validade em uma verificação de insatisfatibilidade por meio da negação",
+      "Distinguir validade em todas as estruturas de verdade em todas as estruturas finitas"
     ]
   },
   {
-    "label": "Semantic consequence and the semantic deduction theorem",
-    "section": "Semantic consequence and the semantic deduction theorem",
+    "label": "Consequência semântica e o teorema da dedução semântica",
+    "section": "Consequência semântica e o teorema da dedução semântica",
     "subgoals": [
-      "Apply the Semantic Deduction Theorem to move premises into implication antecedents",
-      "Verify reflexivity, monotonicity and cut for semantic consequence",
-      "Check whether an open-formula entailment preserves truth under a fixed variable assignment"
+      "Aplicar o Teorema da Dedução Semântica para mover premissas para antecedentes de implicações",
+      "Verificar reflexividade, monotonicidade e corte para a consequência semântica",
+      "Verificar se um acarretamento com fórmula aberta preserva a verdade sob uma atribuição fixa de variáveis"
     ]
   },
   {
-    "label": "Finite-domain spectrum and countermodel counting",
-    "section": "Finite-domain spectrum and countermodel counting",
+    "label": "Espectro de domínio finito e contagem de contraexemplos",
+    "section": "Espectro de domínio finito e contagem de contramodelos",
     "subgoals": [
-      "Count finite interpretations on a domain of size d that satisfy premises while falsifying a conclusion",
-      "Compute the number of models of a universal or existential sentence on a labeled finite universe",
-      "Use finite countermodel counts to diagnose missing hypotheses in candidate logical laws"
+      "Contar interpretações finitas em um domínio de tamanho d que satisfazem as premissas e falsificam uma conclusão",
+      "Calcular o número de modelos de uma sentença universal ou existencial em um universo finito rotulado",
+      "Usar contagens de contraexemplos finitos para diagnosticar hipóteses ausentes em leis lógicas candidatas"
     ]
   }
 ]

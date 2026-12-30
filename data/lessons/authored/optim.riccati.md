@@ -1,19 +1,19 @@
-# The Riccati equation
+# A equação de Riccati
 
-The Riccati equation is the matrix equation whose solution gives the regulator gain. For a finite horizon it is integrated backward in time, and for an infinite horizon it becomes an algebraic equation.
+A equação de Riccati é a equação matricial cuja solução fornece o ganho do regulador. Para um horizonte finito, ela é integrada de trás para frente no tempo e, para um horizonte infinito, torna-se uma equação algébrica.
 
-## The differential form
+## A forma diferencial
 
-The matrix evolves backward from the terminal weight under a quadratic differential equation. Each step adds the state weight and subtracts a term that rewards control authority, which keeps the matrix positive semidefinite.
+A matriz evolui de trás para frente a partir do peso terminal segundo uma equação diferencial quadrática. Cada passo adiciona o peso de estado e subtrai um termo que valoriza a autoridade de controle, o que mantém a matriz semidefinida positiva.
 
-## The algebraic form
+## A forma algébrica
 
-At steady state the derivative vanishes and the equation becomes algebraic. Its stabilising solution is the one that makes the closed loop stable, and it is unique under detectability and stabilisability.
+No regime estacionário, a derivada se anula e a equação torna-se algébrica. Sua solução estabilizante é a que torna a malha fechada estável, e ela é única sob detectabilidade e estabilizabilidade.
 
-## Solving it
+## Resolvendo-a
 
-The algebraic equation is solved by iteration, by a Schur decomposition of the associated Hamiltonian matrix, or by a structured eigensolver. The Hamiltonian approach is preferred when the dimensions are moderate because it is numerically stable.
+A equação algébrica é resolvida por iteração, por uma decomposição de Schur da matriz hamiltoniana associada ou por um solucionador de autovalores estruturado. A abordagem hamiltoniana é preferida quando as dimensões são moderadas, pois é numericamente estável.
 
-To check your understanding, integrate backward, set the derivative to zero and iterate to convergence.
+Para verificar seu entendimento, integre de trás para frente, iguale a derivada a zero e itere até a convergência.
 
-The Riccati equation is where the regulator's gain comes from, and its stabilising solution is the one an implementation must select.
+A equação de Riccati é de onde vem o ganho do regulador, e sua solução estabilizante é a que uma implementação deve selecionar.

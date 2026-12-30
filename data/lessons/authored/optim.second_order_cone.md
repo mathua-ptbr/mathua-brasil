@@ -1,21 +1,21 @@
-# Second-order cone programs
+# Programas de cone de segunda ordem
 
-The second-order cone in n dimensions holds the pairs of a scalar and a vector whose norm is at most the scalar. Optimisation over it models norms, robust constraints and trust regions.
+O cone de segunda ordem em n dimensões contém os pares formados por um escalar e um vetor cuja norma é no máximo o escalar. A otimização sobre ele modela normas, restrições robustas e regiões de confiança.
 
-## The cone
+## O cone
 
-Membership is a norm inequality. The cone is convex, pointed and self-dual, and its boundary is a curved surface rather than a facet.
+O pertencimento é uma desigualdade de norma. O cone é convexo, pontudo e autodual, e sua fronteira é uma superfície curva, e não uma faceta.
 
-## The dual
+## O dual
 
-The dual cone is the same cone. A dual pair has a scalar at least as large as the norm of its vector, and the complementarity product is the scalar product minus the vector inner product.
+O cone dual é o mesmo cone. Um par dual tem um escalar pelo menos tão grande quanto a norma de seu vetor, e o produto de complementaridade é o produto dos escalares menos o produto interno dos vetores.
 
-## A simple model
+## Um modelo simples
 
-Minimising a scalar subject to a norm bound and a linear relation is a second-order cone program. The optimal scalar is the norm of the point the relation fixes.
+Minimizar um escalar sujeito a uma cota de norma e a uma relação linear é um programa de cone de segunda ordem. O escalar ótimo é a norma do ponto que a relação determina.
 
-To check your understanding, test a point for membership, write a dual pair and fix the linear relation.
+Para verificar seu entendimento, teste um ponto quanto ao pertencimento, escreva um par dual e determine a relação linear.
 
-A second-order cone program is a linear objective over norm bounds, solved by the same machinery as linear programming.
+Um programa de cone de segunda ordem é um objetivo linear sobre cotas de norma, resolvido pela mesma maquinaria da programação linear.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, e não uma aproximação.

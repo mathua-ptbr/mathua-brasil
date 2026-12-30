@@ -1,21 +1,21 @@
-# Homology of tori
+# Homologia dos toros
 
-The \(n\)-torus is a product of circles, so its Betti numbers are binomial coefficients. Its homology is free in every degree.
+O \(n\)-toro é um produto de círculos, então seus números de Betti são coeficientes binomiais. Sua homologia é livre em todos os graus.
 
-## Betti numbers
+## Números de Betti
 
-The \(k\)-th Betti number of the \(n\)-torus is \(\binom{n}{k}\). For \(n = 3\) the numbers are one, three, three and one.
+O \(k\)-ésimo número de Betti do \(n\)-toro é \(\binom{n}{k}\). Para \(n = 3\) os números são um, três, três e um.
 
-## Total Betti number
+## Número de Betti total
 
-The sum of the Betti numbers is \(2^n\). The four-torus has total Betti number sixteen.
+A soma dos números de Betti é \(2^n\). O toro de dimensão quatro tem número de Betti total dezesseis.
 
-## The first Betti number
+## O primeiro número de Betti
 
-The first Betti number of the \(n\)-torus is \(n\). That is the rank of the abelianized fundamental group.
+O primeiro número de Betti do \(n\)-toro é \(n\). Esse é o posto do grupo fundamental abelianizado.
 
-To check your understanding, read the binomial coefficient, raise two to the dimension and read the dimension.
+Para verificar sua compreensão, leia o coeficiente binomial, eleve dois à dimensão e leia a dimensão.
 
-The torus turns homology into binomial coefficients.
+O toro transforma a homologia em coeficientes binomiais.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

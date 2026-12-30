@@ -1,29 +1,29 @@
 [
   {
-    "label": "Boundary data",
-    "section": "Boundary data",
+    "label": "Dados de fronteira",
+    "section": "Dados de fronteira",
     "subgoals": [
-      "Write the governing relation for the dirichlet problem",
-      "Substitute the given values in the boundary data step",
-      "Simplify and state the boundary data result"
+      "Escreva a relação que rege o problema de Dirichlet",
+      "Substitua os valores dados na etapa de dados de fronteira",
+      "Simplifique e apresente o resultado dos dados de fronteira"
     ]
   },
   {
-    "label": "An interior point",
-    "section": "An interior point",
+    "label": "Um ponto interior",
+    "section": "Um ponto interior",
     "subgoals": [
-      "Write the governing relation for the dirichlet problem",
-      "Substitute the given values in the an interior point step",
-      "Simplify and state the an interior point result"
+      "Escreva a relação que rege o problema de Dirichlet",
+      "Substitua os valores dados na etapa de um ponto interior",
+      "Simplifique e apresente o resultado de um ponto interior"
     ]
   },
   {
-    "label": "Uniqueness",
-    "section": "Uniqueness",
+    "label": "Unicidade",
+    "section": "Unicidade",
     "subgoals": [
-      "Write the governing relation for the dirichlet problem",
-      "Substitute the given values in the uniqueness step",
-      "Simplify and state the uniqueness result"
+      "Escreva a relação que rege o problema de Dirichlet",
+      "Substitua os valores dados na etapa de unicidade",
+      "Simplifique e apresente o resultado da unicidade"
     ]
   }
 ]

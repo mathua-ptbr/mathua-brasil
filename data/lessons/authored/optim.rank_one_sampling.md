@@ -1,19 +1,19 @@
-# Rank-one sampling
+# Amostragem de posto um
 
-Some objectives are sums of rank-one terms, as in matrix factorisation. Sampling a row or column updates one factor block and leaves the other fixed, which makes each step cheap.
+Alguns objetivos são somas de termos de posto um, como na fatoração de matrizes. Amostrar uma linha ou coluna atualiza um bloco de fatores e deixa o outro fixo, o que torna cada passo barato.
 
-## The term structure
+## A estrutura dos termos
 
-Each observation contributes an outer product of a row feature and a column feature. A sampled term touches one row and one column, so the gradient of the step is sparse in the factor matrices.
+Cada observação contribui com um produto externo de uma característica de linha e uma característica de coluna. Um termo amostrado toca uma linha e uma coluna, de modo que o gradiente do passo é esparso nas matrizes de fatores.
 
-## The step
+## O passo
 
-The sampled gradient is applied to the two touched blocks. Unsampled rows keep their values, which is what makes the update cheap and also what introduces the sampling noise.
+O gradiente amostrado é aplicado aos dois blocos tocados. As linhas não amostradas mantêm seus valores, o que torna a atualização barata e também é o que introduz o ruído de amostragem.
 
-## The variance
+## A variância
 
-Variance depends on how unevenly the observations cover the matrix. Uniform sampling is unbiased but slow on skewed data, and weighted sampling by row or column norms is the usual remedy.
+A variância depende de quão irregularmente as observações cobrem a matriz. A amostragem uniforme é não viesada, mas lenta em dados assimétricos, e a amostragem ponderada pelas normas das linhas ou colunas é o remédio usual.
 
-To check your understanding, form an outer product, apply the sampled gradient and expect skew from coverage.
+Para verificar seu entendimento, forme um produto externo, aplique o gradiente amostrado e espere assimetria proveniente da cobertura.
 
-Rank-one sampling shows how structure in the objective, not only in the sampler, controls the cost and the noise of a stochastic method.
+A amostragem de posto um mostra como a estrutura no objetivo, e não apenas no amostrador, controla o custo e o ruído de um método estocástico.

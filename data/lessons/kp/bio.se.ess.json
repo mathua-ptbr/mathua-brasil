@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition of an evolutionarily stable strategy",
-    "section": "Definition of an evolutionarily stable strategy",
+    "label": "Definição de estratégia evolutivamente estável",
+    "section": "Definição de estratégia evolutivamente estável",
     "subgoals": [
-      "State the first-order condition W(I,I)>W(J,I)",
-      "State the second-order equality condition W(I,J)>W(J,J) when payoffs tie",
-      "Apply the ESS test to a pure strategy using a 2x2 payoff matrix"
+      "Enunciar a condição de primeira ordem W(I,I)>W(J,I)",
+      "Enunciar a condição de igualdade de segunda ordem W(I,J)>W(J,J) quando os pagamentos empatam",
+      "Aplicar o teste de EEE a uma estratégia pura usando uma matriz de pagamentos 2x2"
     ]
   },
   {
-    "label": "Hawk-dove mixed ESS",
-    "section": "Hawk-dove mixed ESS",
+    "label": "EEE mista no jogo falcão-pomba",
+    "section": "EEE mista no jogo falcão-pomba",
     "subgoals": [
-      "Write the hawk-dove payoff matrix and verify neither pure strategy is ESS when C>V",
-      "Compute hawk payoff and dove payoff at hawk frequency p",
-      "Solve payoff equality to obtain the mixed ESS hawk frequency p*=V/C"
+      "Escrever a matriz de pagamentos do jogo falcão-pomba e verificar que nenhuma estratégia pura é EEE quando C>V",
+      "Calcular o pagamento do falcão e o pagamento da pomba na frequência p de falcões",
+      "Resolver a igualdade de pagamentos para obter a frequência de falcões da EEE mista p*=V/C"
     ]
   },
   {
-    "label": "Invasion fitness and stability",
-    "section": "Invasion fitness and stability",
+    "label": "Aptidão de invasão e estabilidade",
+    "section": "Aptidão de invasão e estabilidade",
     "subgoals": [
-      "Compute rare-mutant invasion fitness c-a for a pure resident",
-      "Use b>d to resolve the neutral first-order case a=c",
-      "Connect ESS stability of an interior mixed equilibrium to a-b-c+d<0"
+      "Calcular a aptidão de invasão de um mutante raro c-a para um residente puro",
+      "Usar b>d para resolver o caso neutro de primeira ordem a=c",
+      "Relacionar a estabilidade EEE de um equilíbrio misto interior a a-b-c+d<0"
     ]
   }
 ]

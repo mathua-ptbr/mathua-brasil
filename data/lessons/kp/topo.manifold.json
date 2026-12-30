@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: the circle as a 1-manifold",
-    "section": "Worked: the circle as a 1-manifold",
+    "label": "Resolvido: a circunferência como variedade de dimensão 1",
+    "section": "Resolvido: a circunferência como 1-variedade",
     "subgoals": [
-      "Delete a point and project stereographically",
-      "Rotate the chart to cover the gap",
-      "Conclude every point has an interval chart"
+      "Retire um ponto e projete estereograficamente",
+      "Gire a carta para cobrir a lacuna",
+      "Conclua que todo ponto tem uma carta em intervalo"
     ]
   },
   {
-    "label": "Worked: the sphere as a 2-manifold",
-    "section": "Worked: the sphere as a 2-manifold",
+    "label": "Resolvido: a esfera como variedade de dimensão 2",
+    "section": "Resolvido: a esfera como 2-variedade",
     "subgoals": [
-      "Project from the north pole",
-      "Add the south-pole chart",
-      "Conclude every point has a plane chart"
+      "Projete a partir do polo norte",
+      "Acrescente a carta do polo sul",
+      "Conclua que todo ponto tem uma carta em plano"
     ]
   },
   {
-    "label": "When local Euclideanness fails",
-    "section": "When local Euclideanness fails",
+    "label": "Quando a euclidianidade local falha",
+    "section": "Quando a euclidianidade local falha",
     "subgoals": [
-      "Delete the crossing point",
-      "Count four components against two",
-      "Conclude no Euclidean chart exists"
+      "Retire o ponto de cruzamento",
+      "Conte quatro componentes contra duas",
+      "Conclua que não existe carta euclidiana"
     ]
   }
 ]

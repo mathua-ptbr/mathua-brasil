@@ -1,29 +1,29 @@
 [
   {
-    "label": "Indeterminate forms",
-    "section": "Indeterminate forms",
+    "label": "Formas indeterminadas",
+    "section": "Formas indeterminadas",
     "subgoals": [
-      "Confirm 0/0 or inf/inf shape first",
-      "Differentiate top and bottom separately",
-      "Retry or factor when still indeterminate"
+      "Confirme primeiro a forma 0/0 ou inf/inf",
+      "Derive o numerador e o denominador separadamente",
+      "Tente novamente ou fatore quando ainda for indeterminado"
     ]
   },
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Check differentiability near a (not at a)",
-      "Compute lim f'/g' instead",
-      "Evaluate lim sin x/x = 1 via cos"
+      "Verifique a diferenciabilidade perto de a (não em a)",
+      "Calcule lim f'/g' em vez disso",
+      "Calcule lim sin x/x = 1 via cos"
     ]
   },
   {
-    "label": "Proof",
-    "section": "Proof",
+    "label": "Demonstração",
+    "section": "Demonstração",
     "subgoals": [
-      "Apply Cauchy MVT to f/g on [a,x]",
-      "Squeeze the intermediate c to a",
-      "Transfer the limit to f'/g'"
+      "Aplique o TVM de Cauchy a f/g em [a,x]",
+      "Faça o valor intermediário c tender a a pelo teorema do confronto",
+      "Transfira o limite para f'/g'"
     ]
   }
 ]

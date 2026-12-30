@@ -1,21 +1,21 @@
-# Counting Goldbach partitions
+# Contando partições de Goldbach
 
-A Goldbach partition writes an even number as a sum of two primes. Counting them turns Goldbach's conjecture into a quantitative statement.
+Uma partição de Goldbach escreve um número par como soma de dois primos. Contá-las transforma a conjectura de Goldbach em uma afirmação quantitativa.
 
-## The count
+## A contagem
 
-The number of Goldbach partitions of n counts unordered pairs of primes summing to n. It is zero exactly when Goldbach fails for n.
+O número de partições de Goldbach de n conta pares não ordenados de primos que somam n. Ele é zero exatamente quando Goldbach falha para n.
 
-## Small values
+## Valores pequenos
 
-Eight has one partition, ten has two, and twelve has one. The count fluctuates with the arithmetic of n rather than growing monotonically.
+Oito tem uma partição, dez tem duas e doze tem uma. A contagem flutua conforme a aritmética de n, em vez de crescer monotonicamente.
 
-## The asymptotic
+## A assintótica
 
-The Hardy-Littlewood circle method predicts the count up to a singular series. The prediction is accurate and remains unproved in full.
+O método do círculo de Hardy-Littlewood prevê a contagem a menos de uma série singular. A previsão é precisa e permanece não demonstrada em sua totalidade.
 
-To check your understanding, list prime pairs, test a small even and name the method.
+Para verificar seu entendimento, liste pares de primos, teste um par pequeno e nomeie o método.
 
-Counting Goldbach partitions is the quantitative form of the conjecture, and the count depends on the prime factors of n.
+Contar partições de Goldbach é a forma quantitativa da conjectura, e a contagem depende dos fatores primos de n.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

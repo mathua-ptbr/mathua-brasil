@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Approximation ratios: vertex cover and metric TSP: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Razões de aproximação: cobertura de vértices e TSP métrico: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Approximation ratios: vertex cover and metric TSP",
-      "Identify the variables, constraints and hypotheses in Approximation ratios: vertex cover and metric TSP",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para razões de aproximação: cobertura de vértices e TSP métrico",
+      "Identificar as variáveis, restrições e hipóteses em razões de aproximação: cobertura de vértices e TSP métrico",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Approximation ratios: vertex cover and metric TSP: core result",
+    "label": "Resultado central",
+    "section": "Razões de aproximação: cobertura de vértices e TSP métrico: resultado central",
     "subgoals": [
-      "Explain the central statement for Approximation ratios: vertex cover and metric TSP in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para razões de aproximação: cobertura de vértices e TSP métrico em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Approximation ratios: vertex cover and metric TSP: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Razões de aproximação: cobertura de vértices e TSP métrico: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Approximation ratios: vertex cover and metric TSP",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para razões de aproximação: cobertura de vértices e TSP métrico",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

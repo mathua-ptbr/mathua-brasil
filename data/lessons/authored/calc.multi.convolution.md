@@ -1,17 +1,17 @@
-# Multivariable convolution
+# Convolução em várias variáveis
 
-Multivariable convolution combines two functions by sliding one over the other. On a finite grid it is a circular sum over all shifts.
+A convolução em várias variáveis combina duas funções deslizando uma sobre a outra. Em uma grade finita, é uma soma circular sobre todos os deslocamentos.
 
-## Definition
+## Definição
 
-The convolution of f and g at a point sums f at one position times g at the reflected displacement. Each output point uses all input pairs. On a 2 by 2 grid the wrap-around makes the sum finite.
+A convolução de f e g em um ponto soma f em uma posição multiplicado por g no deslocamento refletido. Cada ponto de saída usa todos os pares de entrada. Em uma grade 2 por 2, o envolvimento torna a soma finita.
 
-## Fourier product
+## Produto de Fourier
 
-The Fourier transform turns convolution into pointwise multiplication. This is why convolution is central in signal processing and partial differential equations. The total mass of the convolution is the product of the total masses.
+A transformada de Fourier transforma a convolução em multiplicação ponto a ponto. É por isso que a convolução é central no processamento de sinais e nas equações diferenciais parciais. A massa total da convolução é o produto das massas totais.
 
-## A point value
+## Um valor pontual
 
-To compute one convolution value, list the four contributing pairs and add their products. The wrap-around indices are taken modulo two. The result is an integer when the inputs are integers.
+Para calcular um valor da convolução, liste os quatro pares contribuintes e some seus produtos. Os índices de envolvimento são tomados módulo dois. O resultado é um número inteiro quando as entradas são inteiras.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

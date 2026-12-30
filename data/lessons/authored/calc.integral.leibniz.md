@@ -1,17 +1,17 @@
-# Differentiation under the integral sign
+# Diferenciação sob o sinal da integral
 
-The Leibniz rule differentiates an integral with respect to a parameter. It moves the derivative inside the integral and adds boundary terms when the limits depend on the parameter.
+A regra de Leibniz diferencia uma integral em relação a um parâmetro. Ela move a derivada para dentro da integral e adiciona termos de fronteira quando os limites dependem do parâmetro.
 
-## Differentiating under the integral
+## Diferenciar sob a integral
 
-For a parameter a inside the integrand, differentiate the integrand with respect to a. Integrate that derivative over the same interval. The result is the derivative of the original integral when the integrand is sufficiently smooth.
+Para um parâmetro a dentro do integrando, diferencie o integrando em relação a a. Integre essa derivada no mesmo intervalo. O resultado é a derivada da integral original quando o integrando é suficientemente suave.
 
-## Evaluating at a parameter
+## Calcular o valor em um parâmetro
 
-After differentiating, substitute the chosen parameter value. The resulting integral is usually simpler than the original. This is the standard way to evaluate an integral that depends on a parameter.
+Após diferenciar, substitua o valor escolhido do parâmetro. A integral resultante costuma ser mais simples que a original. Essa é a maneira padrão de calcular uma integral que depende de um parâmetro.
 
-## Integrating after differentiating
+## Integrar após diferenciar
 
-Sometimes it is easier to integrate the derivative first and then differentiate. The two operations commute under the same regularity conditions. Check the boundary terms when the limits depend on the parameter.
+Às vezes é mais fácil integrar a derivada primeiro e depois diferenciar. As duas operações comutam sob as mesmas condições de regularidade. Verifique os termos de fronteira quando os limites dependem do parâmetro.
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
+A prática conecta as três seções: enunciar a relação, realizar o cálculo e interpretar o resultado. Um segundo método é uma verificação útil quando houver um disponível.

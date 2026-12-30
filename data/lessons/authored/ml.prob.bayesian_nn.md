@@ -1,21 +1,21 @@
-# Bayesian neural networks
+# Redes neurais bayesianas
 
-A Bayesian neural network puts a distribution over weights instead of a point estimate. Predictions average over that distribution, so the model reports uncertainty as well as a value.
+Uma rede neural bayesiana coloca uma distribuição sobre os pesos em vez de uma estimativa pontual. As previsões fazem a média sobre essa distribuição, de modo que o modelo reporta incerteza além de um valor.
 
-## The posterior over weights
+## A posteriori sobre os pesos
 
-The posterior is proportional to the likelihood times the prior. It is intractable for any network with a hidden layer.
+A posteriori é proporcional à verossimilhança vezes a priori. Ela é intratável para qualquer rede com uma camada oculta.
 
-## Predictive averaging
+## Média preditiva
 
-The predictive distribution averages the network output over posterior weight samples. A Monte Carlo estimate uses \(m\) samples.
+A distribuição preditiva faz a média da saída da rede sobre amostras de pesos da posteriori. Uma estimativa de Monte Carlo usa \(m\) amostras.
 
-## Uncertainty
+## Incerteza
 
-Aleatoric uncertainty comes from the noise model. Epistemic uncertainty comes from the spread of the posterior and shrinks with more data.
+A incerteza aleatória vem do modelo de ruído. A incerteza epistêmica vem da dispersão da posteriori e diminui com mais dados.
 
-To check your understanding, write Bayes' rule, average over samples and separate the two kinds.
+Para verificar seu entendimento, escreva a regra de Bayes, faça a média sobre as amostras e separe os dois tipos.
 
-Bayesian neural networks turn weight fitting into posterior inference.
+As redes neurais bayesianas transformam o ajuste de pesos em inferência sobre a posteriori.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

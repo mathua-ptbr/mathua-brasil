@@ -1,29 +1,29 @@
 [
   {
-    "label": "The loop invariant",
-    "section": "The loop invariant",
+    "label": "O invariante de laço",
+    "section": "O invariante de laço",
     "subgoals": [
-      "State the prefix property that must hold",
-      "Check initialisation",
-      "Check maintenance across one iteration"
+      "Enunciar a propriedade do prefixo que deve valer",
+      "Verificar a inicialização",
+      "Verificar a manutenção ao longo de uma iteração"
     ]
   },
   {
-    "label": "Tracing a pass",
-    "section": "Tracing a pass",
+    "label": "Traçando uma passagem",
+    "section": "Traçando uma passagem",
     "subgoals": [
-      "Write the array after one pass",
-      "Track which entries move",
-      "Detect a violated invariant in a trace"
+      "Escrever o vetor após uma passagem",
+      "Acompanhar quais entradas se movem",
+      "Detectar um invariante violado em um traço"
     ]
   },
   {
-    "label": "Termination and variants",
-    "section": "Termination and variants",
+    "label": "Terminação e variantes",
+    "section": "Terminação e variantes",
     "subgoals": [
-      "Choose a non-negative integer variant",
-      "Show the variant decreases",
-      "Bound the iteration count from the variant"
+      "Escolher uma variante inteira não negativa",
+      "Mostrar que a variante decresce",
+      "Limitar o número de iterações a partir da variante"
     ]
   }
 ]

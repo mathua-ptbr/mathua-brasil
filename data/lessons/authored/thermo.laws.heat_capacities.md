@@ -1,56 +1,56 @@
-# Heat capacities at constant volume and pressure
+# Capacidades térmicas a volume constante e a pressão constante
 
-Adding the same amount of heat to different substances produces vastly different temperature rises, and even for the same substance the temperature rise depends on whether volume or pressure is held fixed. Heat capacity quantifies this thermal inertia as a path-dependent derivative of heat with respect to temperature. For an ideal gas, heating at constant pressure always requires more heat per kelvin than heating at constant volume because the expanding gas also performs mechanical work.
+Adicionar a mesma quantidade de calor a substâncias diferentes produz variações de temperatura muito distintas e, mesmo para uma mesma substância, a variação de temperatura depende de o volume ou a pressão serem mantidos fixos. A capacidade térmica quantifica essa inércia térmica como uma derivada do calor em relação à temperatura que depende do caminho. Para um gás ideal, aquecer a pressão constante sempre exige mais calor por kelvin do que aquecer a volume constante, porque o gás em expansão também realiza trabalho mecânico.
 
-## Isochoric and isobaric heat transfer
+## Transferência de calor isocórica e isobárica
 
-For $n$ moles of a substance with temperature-independent molar heat capacities $C_V$ and $C_P$, heating at constant volume ($W = 0$) and at constant pressure ($P = \text{const}$) transfer heat
+Para $n$ mols de uma substância com capacidades térmicas molares $C_V$ e $C_P$ independentes da temperatura, aquecer a volume constante ($W = 0$) e a pressão constante ($P = \text{const}$) transfere calor
 $$Q_V = n C_V \Delta T = \Delta U, \qquad Q_P = n C_P \Delta T.$$
-For an ideal gas, $U$ depends only on $T$, so $\Delta U = n C_V \Delta T$ holds for *every* process, even when volume changes.
+Para um gás ideal, $U$ depende apenas de $T$, de modo que $\Delta U = n C_V \Delta T$ vale para *todo* processo, mesmo quando o volume varia.
 
-## Mayer relation and adiabatic index
+## Relação de Mayer e índice adiabático
 
-For any ideal gas, the difference between molar heat capacities at constant pressure and constant volume equals the universal gas constant, known as **Mayer's relation**:
+Para qualquer gás ideal, a diferença entre as capacidades térmicas molares a pressão constante e a volume constante é igual à constante universal dos gases, conhecida como **relação de Mayer**:
 $$C_P - C_V = R.$$
-The dimensionless **adiabatic index** (heat capacity ratio) is $\gamma = C_P / C_V > 1$. Combining these two equations gives
+O **índice adiabático** adimensional (razão entre as capacidades térmicas) é $\gamma = C_P / C_V > 1$. Combinando essas duas equações, obtém-se
 $$C_V = \frac{R}{\gamma - 1}, \qquad C_P = \frac{\gamma R}{\gamma - 1}.$$
-At room temperature, a monatomic ideal gas has $C_V = \frac{3}{2}R$, $C_P = \frac{5}{2}R$, $\gamma = 5/3$, while a rigid diatomic ideal gas has $C_V = \frac{5}{2}R$, $C_P = \frac{7}{2}R$, $\gamma = 7/5$.
+À temperatura ambiente, um gás ideal monoatômico tem $C_V = \frac{3}{2}R$, $C_P = \frac{5}{2}R$, $\gamma = 5/3$, enquanto um gás ideal diatômico rígido tem $C_V = \frac{5}{2}R$, $C_P = \frac{7}{2}R$, $\gamma = 7/5$.
 
-## Calorimetric thermal mixing
+## Mistura térmica calorimétrica
 
-When two bodies with total heat capacities $C_1$ and $C_2$ at initial temperatures $T_1$ and $T_2$ are placed in thermal contact inside an adiabatic calorimeter ($Q_{\text{ext}} = 0$, $W = 0$), energy conservation demands $C_1(T_f - T_1) + C_2(T_f - T_2) = 0$, giving the weighted average
+Quando dois corpos com capacidades térmicas totais $C_1$ e $C_2$ a temperaturas iniciais $T_1$ e $T_2$ são colocados em contato térmico dentro de um calorímetro adiabático ($Q_{\text{ext}} = 0$, $W = 0$), a conservação de energia exige $C_1(T_f - T_1) + C_2(T_f - T_2) = 0$, o que fornece a média ponderada
 $$T_f = \frac{C_1 T_1 + C_2 T_2}{C_1 + C_2}.$$
 
-## Definition
+## Definição
 
-The **heat capacity at constant volume** is $C_V^{\text{tot}} = (\partial U/\partial T)_V$ and the **heat capacity at constant pressure** is $C_P^{\text{tot}} = (\partial H/\partial T)_P$ (SI unit: $\text{J/K}$; dimension $\text{M L}^2\text{T}^{-2}\Theta^{-1}$). Dividing by $n$ gives molar heat capacities $C_V, C_P$ in $\text{J/(mol}\cdot\text{K)}$; dividing by mass $m$ gives specific heats $c_V, c_P$ in $\text{J/(kg}\cdot\text{K)}$. Sign convention: $\Delta U = Q - W$ with $W = \int P\,dV$.
+A **capacidade térmica a volume constante** é $C_V^{\text{tot}} = (\partial U/\partial T)_V$ e a **capacidade térmica a pressão constante** é $C_P^{\text{tot}} = (\partial H/\partial T)_P$ (unidade SI: $\text{J/K}$; dimensão $\text{M L}^2\text{T}^{-2}\Theta^{-1}$). Dividindo por $n$, obtêm-se as capacidades térmicas molares $C_V, C_P$ em $\text{J/(mol}\cdot\text{K)}$; dividindo pela massa $m$, obtêm-se os calores específicos $c_V, c_P$ em $\text{J/(kg}\cdot\text{K)}$. Convenção de sinais: $\Delta U = Q - W$ com $W = \int P\,dV$.
 
-## Derivation
+## Dedução
 
-Start from the first law $dU = \delta Q - P\,dV$ and treat $U = U(T, V)$ as a function of $T$ and $V$:
+Parta da primeira lei $dU = \delta Q - P\,dV$ e trate $U = U(T, V)$ como função de $T$ e $V$:
 $$\delta Q = \left(\frac{\partial U}{\partial T}\right)_V dT + \left[\left(\frac{\partial U}{\partial V}\right)_T + P\right] dV.$$
-At constant volume ($dV = 0$), $(\delta Q / dT)_V = (\partial U / \partial T)_V = n C_V$. At constant pressure, dividing by $dT$ gives
+A volume constante ($dV = 0$), $(\delta Q / dT)_V = (\partial U / \partial T)_V = n C_V$. A pressão constante, dividindo por $dT$, obtém-se
 $$n C_P = n C_V + \left[\left(\frac{\partial U}{\partial V}\right)_T + P\right]\left(\frac{\partial V}{\partial T}\right)_P.$$
-For an ideal gas, Joule's free-expansion result gives $(\partial U / \partial V)_T = 0$ and $PV = nRT$ gives $(\partial V / \partial T)_P = nR/P$. Substituting yields $n C_P = n C_V + P(nR/P) = n C_V + nR$, so $C_P - C_V = R$.
+Para um gás ideal, o resultado da expansão livre de Joule fornece $(\partial U / \partial V)_T = 0$ e $PV = nRT$ fornece $(\partial V / \partial T)_P = nR/P$. Substituindo, obtém-se $n C_P = n C_V + P(nR/P) = n C_V + nR$, logo $C_P - C_V = R$.
 
-## Worked example
+## Exemplo resolvido
 
-A sample of $n = 3.0\text{ mol}$ of a diatomic ideal gas ($C_V = \frac{5}{2}R$) is heated at constant pressure by $\Delta T = 40\text{ K}$, with $R = 8.314\text{ J/(mol}\cdot\text{K)}$. Find $C_P$, the heat absorbed $Q_P$, the internal energy change $\Delta U$ and the work $W$.
+Uma amostra de $n = 3.0\text{ mol}$ de um gás ideal diatômico ($C_V = \frac{5}{2}R$) é aquecida a pressão constante por $\Delta T = 40\text{ K}$, com $R = 8.314\text{ J/(mol}\cdot\text{K)}$. Determine $C_P$, o calor absorvido $Q_P$, a variação de energia interna $\Delta U$ e o trabalho $W$.
 
-By Mayer's relation, $C_P = C_V + R = \frac{7}{2}R = 29.099\text{ J/(mol}\cdot\text{K)}$. Thus:
+Pela relação de Mayer, $C_P = C_V + R = \frac{7}{2}R = 29.099\text{ J/(mol}\cdot\text{K)}$. Assim:
 $$Q_P = n C_P \Delta T = 3.0 \times 29.099 \times 40 = 3491.9\text{ J},$$
 $$\Delta U = n C_V \Delta T = 3.0 \times (2.5 \times 8.314) \times 40 = 2494.2\text{ J},$$
 $$W = Q_P - \Delta U = n R \Delta T = 3.0 \times 8.314 \times 40 = 997.7\text{ J}.$$
-Dimensional check: $\text{mol}\cdot[\text{J/(mol}\cdot\text{K)}]\cdot\text{K} = \text{J}$, and $2494.2 + 997.7 = 3491.9\text{ J}$ verifies the first law.
+Verificação dimensional: $\text{mol}\cdot[\text{J/(mol}\cdot\text{K)}]\cdot\text{K} = \text{J}$, e $2494.2 + 997.7 = 3491.9\text{ J}$ confirma a primeira lei.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For incompressible liquids and solids where thermal expansion is tiny ($\Delta V \approx 0$), $C_P \approx C_V$ closely, unlike gases. As $T \to 0\text{ K}$, quantum mechanics forces both $C_V \to 0$ and $C_P \to 0$ in accordance with the third law, breaking the constant-heat-capacity assumption. At very high temperatures in polyatomic gases, vibrational modes activate and $C_V(T)$ rises in steps.
+Para líquidos e sólidos incompressíveis, em que a expansão térmica é mínima ($\Delta V \approx 0$), $C_P \approx C_V$ de forma bastante próxima, ao contrário dos gases. Quando $T \to 0\text{ K}$, a mecânica quântica força tanto $C_V \to 0$ quanto $C_P \to 0$, em conformidade com a terceira lei, invalidando a hipótese de capacidade térmica constante. Em temperaturas muito altas, em gases poliatômicos, os modos vibracionais se ativam e $C_V(T)$ cresce em degraus.
 
-### Common mistake
+### Erro comum
 
-Using $\Delta U = n C_P \Delta T$ for a constant-pressure ideal-gas process confuses enthalpy change ($Q_P = \Delta H$) with internal energy change. For an ideal gas, $\Delta U = n C_V \Delta T$ always, regardless of whether the process is isobaric, isochoric or adiabatic.
+Usar $\Delta U = n C_P \Delta T$ para um processo de gás ideal a pressão constante confunde a variação de entalpia ($Q_P = \Delta H$) com a variação de energia interna. Para um gás ideal, $\Delta U = n C_V \Delta T$ sempre, independentemente de o processo ser isobárico, isocórico ou adiabático.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Heat, internal energy and the first law and Partial derivatives. It connects directly to Adiabatic processes and polytropic relations, Enthalpy and Joule-Thomson throttling, Entropy calculation for ideal gases and mixing, Response functions and thermodynamic identities and Equipartition theorem and its quantum failure.
+Esta aula se baseia em Calor, energia interna e a primeira lei e Derivadas parciais. Ela se conecta diretamente a Processos adiabáticos e relações politrópicas, Entalpia e estrangulamento de Joule-Thomson, Cálculo de entropia para gases ideais e mistura, Funções de resposta e identidades termodinâmicas e Teorema da equipartição e sua falha quântica.

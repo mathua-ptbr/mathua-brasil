@@ -1,15 +1,15 @@
-# Convexity and Jensen's Inequality
+# Convexidade e a Desigualdade de Jensen
 
-**Convex function:** a function whose graph lies below every chord between two of its points; equivalently, one with a nonnegative second derivative, and it satisfies Jensen's inequality.
+**Função convexa:** uma função cujo gráfico fica abaixo de toda corda entre dois de seus pontos; de forma equivalente, uma função com derivada segunda não negativa, e que satisfaz a desigualdade de Jensen.
 
-## Two faces of convexity
+## Duas faces da convexidade
 
-A function is convex when the straight chord joining any two points of its graph lies above the graph between them. For a twice-differentiable function this is equivalent to a nonnegative second derivative everywhere on the interval, so the slope never decreases. Convexity is preserved by addition and by multiplication by a positive constant, and the sum of a convex and a linear function is convex. The two descriptions, geometric and analytic, are used interchangeably, and each is easier in different problems.
+Uma função é convexa quando a corda reta que une dois pontos quaisquer de seu gráfico fica acima do gráfico entre eles. Para uma função duas vezes diferenciável, isso equivale a ter derivada segunda não negativa em todo o intervalo, de modo que a inclinação nunca diminui. A convexidade é preservada pela adição e pela multiplicação por uma constante positiva, e a soma de uma função convexa com uma função linear é convexa. As duas descrições, geométrica e analítica, são usadas de forma intercambiável, e cada uma é mais conveniente em problemas diferentes.
 
-## Jensen's inequality
+## A desigualdade de Jensen
 
-Jensen's inequality generalises the chord condition to more than two points: for a convex function and weights that sum to one, the value at the weighted average is at most the weighted average of the values. For two points with weights one half each this is exactly the midpoint of the chord lying above the graph. The inequality is reversed for concave functions, and equality holds only where the function is linear. It is the standard tool for proving inequalities about means and for bounding expectations of convex functions.
+A desigualdade de Jensen generaliza a condição da corda para mais de dois pontos: para uma função convexa e pesos que somam um, o valor na média ponderada é no máximo a média ponderada dos valores. Para dois pontos com pesos iguais a um meio cada, isso é exatamente o ponto médio da corda situado acima do gráfico. A desigualdade se inverte para funções côncavas, e a igualdade vale apenas onde a função é linear. É a ferramenta padrão para provar desigualdades sobre médias e para limitar esperanças de funções convexas.
 
-## Subgradients and uses
+## Subgradientes e aplicações
 
-A convex function on an open interval is continuous but need not be differentiable everywhere, as the absolute value shows at zero; where it is differentiable the derivative is increasing. This monotone derivative is what makes convex optimisation tractable, because a zero derivative, where one exists, is a global minimum. Jensen's inequality and convexity together explain why averaging a convex cost is cheaper than costing the average, which is the intuition behind many risk and optimisation results.
+Uma função convexa em um intervalo aberto é contínua, mas não precisa ser diferenciável em todos os pontos, como mostra o valor absoluto em zero; onde ela é diferenciável, a derivada é crescente. Essa derivada monótona é o que torna a otimização convexa tratável, pois uma derivada nula, onde ela existe, é um mínimo global. A desigualdade de Jensen e a convexidade, juntas, explicam por que calcular a média de um custo convexo é mais barato do que calcular o custo da média, que é a intuição por trás de muitos resultados de risco e otimização.

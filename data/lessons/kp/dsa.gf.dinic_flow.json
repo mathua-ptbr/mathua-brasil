@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Level graphs and Dinic's blocking-flow algorithm: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Level graphs and Dinic's blocking-flow algorithm",
-      "Identify the variables, constraints and hypotheses in Level graphs and Dinic's blocking-flow algorithm",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para grafos de níveis e o algoritmo de fluxo bloqueante de Dinic",
+      "Identificar as variáveis, restrições e hipóteses em grafos de níveis e no algoritmo de fluxo bloqueante de Dinic",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Level graphs and Dinic's blocking-flow algorithm: core result",
+    "label": "Resultado central",
+    "section": "Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: resultado central",
     "subgoals": [
-      "Explain the central statement for Level graphs and Dinic's blocking-flow algorithm in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para grafos de níveis e o algoritmo de fluxo bloqueante de Dinic em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Level graphs and Dinic's blocking-flow algorithm: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Grafos de níveis e o algoritmo de fluxo bloqueante de Dinic: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Level graphs and Dinic's blocking-flow algorithm",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois conjuntos de parâmetros para grafos de níveis e o algoritmo de fluxo bloqueante de Dinic",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

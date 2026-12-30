@@ -1,19 +1,19 @@
-# Double series
+# Séries duplas
 
-A double series sums a rectangular array of terms. It can be summed by rows, by columns or over finite grids.
+Uma série dupla soma um arranjo retangular de termos. Ela pode ser somada por linhas, por colunas ou sobre grades finitas.
 
-## Finite rectangular sum
+## Soma retangular finita
 
-For a finite grid, the double sum is the sum of every entry. If the entries are i plus j, the row sums form an arithmetic progression. The total is the sum of those row sums.
+Para uma grade finita, a soma dupla é a soma de cada entrada. Se as entradas são i mais j, as somas das linhas formam uma progressão aritmética. O total é a soma dessas somas de linhas.
 
-## Convergence by rows
+## Convergência por linhas
 
-For a nonnegative array, summing each row and then summing the row totals gives the same result as summing columns first. This is Tonelli's theorem in the finite case. The order of summation does not matter.
+Para um arranjo não negativo, somar cada linha e depois somar os totais das linhas dá o mesmo resultado que somar as colunas primeiro. Este é o teorema de Tonelli no caso finito. A ordem de soma não importa.
 
-## Absolute convergence
+## Convergência absoluta
 
-Absolute convergence replaces each term by its absolute value. A finite grid is always absolutely summable. The absolute sum is the ordinary sum when every term is nonnegative.
+A convergência absoluta substitui cada termo por seu valor absoluto. Uma grade finita é sempre absolutamente somável. A soma absoluta é a soma comum quando todo termo é não negativo.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Onde houver um segundo método disponível, compare os dois resultados antes de prosseguir.

@@ -1,17 +1,17 @@
-# Slater's condition
+# Condição de Slater
 
-Slater's condition requires a point that satisfies every inequality strictly and every equality exactly. For a convex problem it guarantees strong duality and the existence of multipliers. The condition is about the geometry of the feasible set rather than about the objective.
+A condição de Slater exige um ponto que satisfaça toda desigualdade estritamente e toda igualdade exatamente. Para um problema convexo, ela garante a dualidade forte e a existência de multiplicadores. A condição diz respeito à geometria do conjunto viável, e não à função objetivo.
 
-## Testing strict feasibility
+## Testando a viabilidade estrita
 
-Substitute a candidate point into every inequality and require a strict margin, then check the equalities exactly. A single point with all strict margins is a certificate. A constraint that is affine can be satisfied with equality in some formulations, which relaxes the requirement for that constraint.
+Substitua um ponto candidato em toda desigualdade e exija uma margem estrita; em seguida, verifique as igualdades exatamente. Um único ponto com todas as margens estritas é um certificado. Uma restrição afim pode ser satisfeita com igualdade em algumas formulações, o que relaxa a exigência para essa restrição.
 
-## Deciding whether it holds
+## Decidindo se ela vale
 
-If the feasible set has an interior relative to the inequalities, Slater holds. If every feasible point makes some inequality tight, it fails. A common failure is a feasible set that is a single point or a lower-dimensional face, where no strict margin exists.
+Se o conjunto viável tem interior em relação às desigualdades, Slater vale. Se todo ponto viável torna alguma desigualdade ativa, ela falha. Uma falha comum é um conjunto viável que é um único ponto ou uma face de dimensão inferior, onde não existe margem estrita.
 
-## Finding an interior point
+## Encontrando um ponto interior
 
-For a polytope, the average of its vertices is interior when the polytope is full-dimensional. For a ball constraint, the centre works. For general convex sets, an interior point can be found by maximizing the minimum slack, which is itself a small optimization problem.
+Para um politopo, a média de seus vértices é interior quando o politopo tem dimensão plena. Para uma restrição de bola, o centro serve. Para conjuntos convexos gerais, um ponto interior pode ser encontrado maximizando a folga mínima, o que é, por si só, um pequeno problema de otimização.
 
-Slater's condition is the usual hypothesis that makes strong duality usable. It is geometric, checkable and often satisfied by the obvious interior point of a model.
+A condição de Slater é a hipótese usual que torna a dualidade forte utilizável. Ela é geométrica, verificável e frequentemente satisfeita pelo ponto interior óbvio de um modelo.

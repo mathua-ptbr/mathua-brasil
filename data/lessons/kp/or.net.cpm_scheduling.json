@@ -1,29 +1,29 @@
 [
   {
-    "label": "Activity network timing definitions",
-    "section": "Definition and notation",
+    "label": "Definições de tempos em redes de atividades",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define ES, EF, LS, LF, total slack and project duration on a precedence DAG",
-      "State the deterministic-duration and acyclic-precedence assumptions",
-      "Recognize that criticality depends on path duration rather than activity count"
+      "Definir IS, IT, IU, UT, folga total e duração do projeto em um DAG de precedências",
+      "Enunciar as hipóteses de durações determinísticas e precedências acíclicas",
+      "Reconhecer que a criticidade depende da duração do caminho e não da quantidade de atividades"
     ]
   },
   {
-    "label": "Forward-backward pass derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução das passagens direta e inversa",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive the forward pass recurrence from predecessor completion requirements",
-      "Derive the backward pass recurrence from successor latest starts",
-      "Prove that zero total slack characterizes activities on longest paths"
+      "Deduzir a recorrência da passagem direta a partir dos requisitos de conclusão dos predecessores",
+      "Deduzir a recorrência da passagem inversa a partir dos inícios mais tardios dos sucessores",
+      "Provar que folga total nula caracteriza as atividades em caminhos mais longos"
     ]
   },
   {
-    "label": "CPM schedule computation",
-    "section": "Algorithm and worked example",
+    "label": "Cálculo do cronograma CPM",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute parallel path lengths and the project makespan for a given network",
-      "Calculate total slack from earliest start, duration and latest finish",
-      "Compute slack of a shorter parallel path against the project duration"
+      "Calcular os comprimentos de caminhos paralelos e o prazo total do projeto para uma rede dada",
+      "Calcular a folga total a partir do início mais cedo, da duração e do término mais tardio",
+      "Calcular a folga de um caminho paralelo mais curto em relação à duração do projeto"
     ]
   }
 ]

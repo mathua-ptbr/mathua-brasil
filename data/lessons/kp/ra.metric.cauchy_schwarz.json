@@ -1,29 +1,29 @@
 [
   {
-    "label": "The inner product",
-    "section": "The inner product",
+    "label": "O produto interno",
+    "section": "O produto interno",
     "subgoals": [
-      "Compute a dot product",
-      "Check bilinearity",
-      "Compute a norm from the inner product"
+      "Calcular um produto escalar",
+      "Verificar a bilinearidade",
+      "Calcular uma norma a partir do produto interno"
     ]
   },
   {
-    "label": "The inequality",
-    "section": "The inequality",
+    "label": "A desigualdade",
+    "section": "A desigualdade",
     "subgoals": [
-      "Square both sides",
-      "Use the discriminant argument",
-      "Bound the absolute value"
+      "Elevar ambos os lados ao quadrado",
+      "Usar o argumento do discriminante",
+      "Limitar o valor absoluto"
     ]
   },
   {
-    "label": "Equality and angle",
-    "section": "Equality and angle",
+    "label": "Igualdade e ângulo",
+    "section": "Igualdade e ângulo",
     "subgoals": [
-      "State the equality condition",
-      "Recognise parallel vectors",
-      "Define the angle between vectors"
+      "Enunciar a condição de igualdade",
+      "Reconhecer vetores paralelos",
+      "Definir o ângulo entre vetores"
     ]
   }
 ]

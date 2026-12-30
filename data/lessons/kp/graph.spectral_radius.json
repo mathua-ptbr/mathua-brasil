@@ -1,29 +1,29 @@
 [
   {
-    "label": "The largest eigenvalue",
-    "section": "The largest eigenvalue",
+    "label": "O maior autovalor",
+    "section": "O maior autovalor",
     "subgoals": [
-      "Bound rho by average and maximum degree",
-      "Take the Perron eigenvector positive",
-      "Read walk growth from rho to the k"
+      "Limitar rho pela média e pelo grau máximo",
+      "Tomar o autovetor de Perron positivo",
+      "Ler o crescimento dos passeios de rho até a potência k"
     ]
   },
   {
-    "label": "Worked: regular graphs",
-    "section": "Worked: regular graphs",
+    "label": "Resolvido: grafos regulares",
+    "section": "Resolvido: grafos regulares",
     "subgoals": [
-      "Use the all-ones eigenvector",
-      "Read the degree as rho",
-      "Apply it to K_n and C_n"
+      "Usar o autovetor de todos os uns",
+      "Ler o grau como rho",
+      "Aplicar a K_n e C_n"
     ]
   },
   {
-    "label": "Perron-Frobenius and bounds",
-    "section": "Perron-Frobenius and bounds",
+    "label": "Perron-Frobenius e cotas",
+    "section": "Perron-Frobenius e cotas",
     "subgoals": [
-      "Identify when average degree is rho",
-      "Identify when maximum degree is rho",
-      "Link the gap to expansion"
+      "Identificar quando o grau médio é rho",
+      "Identificar quando o grau máximo é rho",
+      "Relacionar a lacuna espectral com a expansão"
     ]
   }
 ]

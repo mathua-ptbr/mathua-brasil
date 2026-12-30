@@ -1,43 +1,42 @@
+# Operador Módulo
 
-# Modulo Operator
 
+## Definição
 
-## Definition
-
-The modulo operator is one of the most frequently used operations in integer arithmetic. Given two integers, it returns the remainder left over after dividing the first by the second. This operator plays a central role in number theory, computer science, and the construction of several algebraic structures. In formal terms, fiven two integers \(a\) and \(n\) with \(n > 0\), the modulo operator is defined as follows:
+O operador módulo é uma das operações mais utilizadas na aritmética de números inteiros. Dados dois números inteiros, ele retorna o resto que sobra após dividir o primeiro pelo segundo. Esse operador desempenha um papel central na teoria dos números, na ciência da computação e na construção de diversas estruturas algébricas. Em termos formais, dados dois números inteiros \(a\) e \(n\) com \(n > 0\), o operador módulo é definido da seguinte forma:
 
 \[
 a \bmod n = r
 \]
 
-\(r\) is the unique integer satisfying \(0 \le r < n\) and \(a = qn + r\) for some integer \(q\). The integer \(q\) is the quotient of the division of \(a\) by \(n\), and \(r\) is the remainder. The existence and uniqueness of this decomposition is guaranteed by the division algorithm for integers. The number \(n\) is called the modulus. When \(a\) is positive, the value of \(a \bmod n\) coincides with the intuitive notion of the remainder learned in elementary arithmetic. For example, \(17 \bmod 5 = 2\), since \(17 = 3 \cdot 5 + 2\). The quotient is 3 and the remainder is 2.
+\(r\) é o único número inteiro que satisfaz \(0 \le r < n\) e \(a = qn + r\) para algum número inteiro \(q\). O número inteiro \(q\) é o quociente da divisão de \(a\) por \(n\), e \(r\) é o resto. A existência e a unicidade dessa decomposição são garantidas pelo algoritmo da divisão para números inteiros. O número \(n\) é chamado de módulo. Quando \(a\) é positivo, o valor de \(a \bmod n\) coincide com a noção intuitiva de resto aprendida na aritmética elementar. Por exemplo, \(17 \bmod 5 = 2\), pois \(17 = 3 \cdot 5 + 2\). O quociente é 3 e o resto é 2.
 
-> The modulo operator is sometimes written as \(a \\, \mathrm{mod} \\, n\) in textbooks and as "a % n" in many programming languages, although the behaviour for negative operands may differ between the mathematical definition and specific programming implementations.
+> O operador módulo às vezes é escrito como \(a \\, \mathrm{mod} \\, n\) em livros-texto e como "a % n" em muitas linguagens de programação, embora o comportamento para operandos negativos possa diferir entre a definição matemática e implementações específicas de programação.
 
-## Modulo of a negative integer
+## Módulo de um número inteiro negativo
 
-A subtle point arises when \(a\) is negative. The mathematical definition requires the remainder to satisfy \(0 \le r < n\), so the result is always a non-negative integer strictly smaller than the modulus. Consider \(-7 \bmod 5\). Writing \(-7 = q \cdot 5 + r\) with \(0 \le r < 5\), one finds \(q = -2\) and \(r = 3\), since \(-7 = (-2) \cdot 5 + 3\). Therefore \(-7 \bmod 5 = 3\), not \(-2\) as one might naively expect.
+Um ponto sutil surge quando \(a\) é negativo. A definição matemática exige que o resto satisfaça \(0 \le r < n\), de modo que o resultado é sempre um número inteiro não negativo estritamente menor que o módulo. Considere \(-7 \bmod 5\). Escrevendo \(-7 = q \cdot 5 + r\) com \(0 \le r < 5\), obtém-se \(q = -2\) e \(r = 3\), pois \(-7 = (-2) \cdot 5 + 3\). Portanto, \(-7 \bmod 5 = 3\), e não \(-2\) como se poderia ingenuamente esperar.
 
-This convention is not universal. In several programming languages the `%` operator follows the sign of the dividend, so that `-7 % 5` returns \(-2\) rather than 3. In a purely mathematical context, however, the remainder is always taken to be non-negative.
+Essa convenção não é universal. Em várias linguagens de programação, o operador `%` segue o sinal do dividendo, de modo que `-7 % 5` retorna \(-2\) em vez de 3. Em um contexto puramente matemático, no entanto, o resto é sempre tomado como não negativo.
 
-## Congruence modulo n
+## Congruência módulo n
 
-Closely related to the modulo operator is the notion of congruence. Two integers \(a\) and \(b\) are said to be congruent modulo \(n\) if they leave the same remainder when divided by \(n\), or equivalently if their difference is a multiple of \(n\). This relation is written as follows:
+Intimamente relacionada ao operador módulo está a noção de congruência. Dois números inteiros \(a\) e \(b\) são ditos congruentes módulo \(n\) se deixam o mesmo resto quando divididos por \(n\), ou equivalentemente se sua diferença é um múltiplo de \(n\). Essa relação é escrita da seguinte forma:
 
 \[
 a \equiv b \pmod{n}
 \]
 
-The equivalent characterisation in terms of divisibility states that \(a \equiv b \pmod{n}\) if and only if \(n \mid (a - b)\). For example, \(17 \equiv 2 \pmod 5\) because \(17 - 2 = 15\) is divisible by 5, and equivalently because both 17 and 2 leave remainder 2 when divided by 5.
+A caracterização equivalente em termos de divisibilidade afirma que \(a \equiv b \pmod{n}\) se e somente se \(n \mid (a - b)\). Por exemplo, \(17 \equiv 2 \pmod 5\) porque \(17 - 2 = 15\) é divisível por 5, e equivalentemente porque tanto 17 quanto 2 deixam resto 2 quando divididos por 5.
 
-It is important to distinguish the operator \(a \bmod n\), which produces a specific integer, from the congruence \(a \equiv b \pmod n\), which is a relation between two integers. The first is a function of \(a\) and \(n\); the second is a statement that can be true or false depending on the integers involved. Congruence modulo \(n\) is an equivalence relation on the integers.
+É importante distinguir o operador \(a \bmod n\), que produz um número inteiro específico, da congruência \(a \equiv b \pmod n\), que é uma relação entre dois números inteiros. O primeiro é uma função de \(a\) e \(n\); o segundo é uma afirmação que pode ser verdadeira ou falsa dependendo dos números inteiros envolvidos. A congruência módulo \(n\) é uma relação de equivalência sobre os números inteiros.
 
-+ It is reflexive, since \(a \equiv a \pmod n\) for every integer \(a\).
-+ It is symmetric, since \(a \equiv b \pmod n\) implies \(b \equiv a \pmod n\).
-+ It is transitive, since \(a \equiv b \pmod n\) and \(b \equiv c \pmod n\) together imply \(a \equiv c \pmod n\).
-## Arithmetic properties
++ É reflexiva, pois \(a \equiv a \pmod n\) para todo número inteiro \(a\).
++ É simétrica, pois \(a \equiv b \pmod n\) implica \(b \equiv a \pmod n\).
++ É transitiva, pois \(a \equiv b \pmod n\) e \(b \equiv c \pmod n\) juntas implicam \(a \equiv c \pmod n\).
+## Propriedades aritméticas
 
-Congruence modulo \(n\) behaves well under the standard arithmetic operations, which is precisely what makes modular arithmetic a powerful tool. If \(a \equiv b \pmod n\) and \(c \equiv d \pmod n\), then the following identities hold:
+A congruência módulo \(n\) comporta-se bem sob as operações aritméticas usuais, o que é precisamente o que torna a aritmética modular uma ferramenta poderosa. Se \(a \equiv b \pmod n\) e \(c \equiv d \pmod n\), então as seguintes identidades valem:
 
 \[
 \begin{align}
@@ -47,15 +46,15 @@ a \cdot c &\equiv b \cdot d \pmod n
 \end{align}
 \]
 
-In other words, one can replace any integer by a congruent one before performing addition, subtraction, or multiplication, and the result will still be congruent modulo \(n\). This property is what allows computations with very large numbers to be reduced modulo \(n\) at any intermediate step, a trick that is essential in cryptography and in many algorithmic contexts.
+Em outras palavras, pode-se substituir qualquer número inteiro por um congruente antes de realizar adição, subtração ou multiplicação, e o resultado ainda será congruente módulo \(n\). Essa propriedade é o que permite que cálculos com números muito grandes sejam reduzidos módulo \(n\) em qualquer etapa intermediária, um truque essencial em criptografia e em muitos contextos algorítmicos.
 
-Raising to an integer power is compatible with congruence as well. If \(a \equiv b \pmod n\), then \(a^k \equiv b^k \pmod n\) for every non-negative integer \(k\). Division, on the other hand, is more delicate and does not always behave as expected, since not every nonzero integer has a multiplicative inverse modulo \(n\).
+A elevação a uma potência inteira também é compatível com a congruência. Se \(a \equiv b \pmod n\), então \(a^k \equiv b^k \pmod n\) para todo número inteiro não negativo \(k\). A divisão, por outro lado, é mais delicada e nem sempre se comporta como esperado, pois nem todo número inteiro não nulo possui um inverso multiplicativo módulo \(n\).
 
-> A nonzero element \(a\) has a multiplicative inverse modulo \(n\) if and only if \(\gcd(a, n) = 1\), that is, if \(a\) and \(n\) are coprime. When such an inverse exists, it is unique modulo \(n\).
+> Um elemento não nulo \(a\) possui um inverso multiplicativo módulo \(n\) se e somente se \(\gcd(a, n) = 1\), isto é, se \(a\) e \(n\) são coprimos. Quando tal inverso existe, ele é único módulo \(n\).
 
-## Addition and multiplication tables
+## Tabelas de adição e multiplicação
 
-A useful way to visualise the arithmetic of residues modulo \(n\) is to arrange all possible sums or products in a square table. Each row and each column is labelled by a residue, and the entry at their intersection is the result of the operation reduced modulo \(n\). For \(n = 4\), the addition table is the following:
+Uma maneira útil de visualizar a aritmética dos resíduos módulo \(n\) é organizar todas as somas ou produtos possíveis em uma tabela quadrada. Cada linha e cada coluna é rotulada por um resíduo, e a entrada na interseção delas é o resultado da operação reduzido módulo \(n\). Para \(n = 4\), a tabela de adição é a seguinte:
 
 | + | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -64,9 +63,9 @@ A useful way to visualise the arithmetic of residues modulo \(n\) is to arrange 
 | 2 | 2 | 3 | 0 | 1 |
 | 3 | 3 | 0 | 1 | 2 |
 
-Each row is a cyclic shift of the previous one, which reflects the fact that adding a fixed residue permutes the elements of \(\mathbb{Z}/4\mathbb{Z}\) without ever leaving the set. Every row and every column contains each residue exactly once, a feature that holds for the addition table modulo any positive integer.
+Cada linha é um deslocamento cíclico da anterior, o que reflete o fato de que adicionar um resíduo fixo permuta os elementos de \(\mathbb{Z}/4\mathbb{Z}\) sem nunca sair do conjunto. Toda linha e toda coluna contém cada resíduo exatamente uma vez, uma característica que vale para a tabela de adição módulo qualquer número inteiro positivo.
 
-The multiplication table modulo 4 is the following:
+A tabela de multiplicação módulo 4 é a seguinte:
 
 | × | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -75,21 +74,21 @@ The multiplication table modulo 4 is the following:
 | 2 | 0 | 2 | 0 | 2 |
 | 3 | 0 | 3 | 2 | 1 |
 
-The behaviour of multiplication is noticeably less regular than that of addition. The row corresponding to 2 never produces 1, which means that 2 does not admit a multiplicative inverse modulo 4. This is consistent with the fact that \(\gcd(2, 4) = 2 \neq 1\). On the other hand, the rows corresponding to 1 and 3 do produce 1 at some point, reflecting the existence of multiplicative inverses for the residues coprime with 4.
+O comportamento da multiplicação é visivelmente menos regular que o da adição. A linha correspondente a 2 nunca produz 1, o que significa que 2 não admite um inverso multiplicativo módulo 4. Isso é consistente com o fato de que \(\gcd(2, 4) = 2 \neq 1\). Por outro lado, as linhas correspondentes a 1 e 3 produzem 1 em algum momento, refletindo a existência de inversos multiplicativos para os resíduos coprimos com 4.
 
-> In group theory, a table of this form is called a Cayley table. It describes a finite group by listing the result of its operation for every ordered pair of elements. The addition table modulo \(n\) is precisely the Cayley table of the group \((\mathbb{Z}/n\mathbb{Z}, +)\).
+> Na teoria dos grupos, uma tabela dessa forma é chamada de tabela de Cayley. Ela descreve um grupo finito listando o resultado de sua operação para cada par ordenado de elementos. A tabela de adição módulo \(n\) é precisamente a tabela de Cayley do grupo \((\mathbb{Z}/n\mathbb{Z}, +)\).
 
-## Residue classes
+## Classes de resíduos
 
-For a fixed modulus \(n\), the equivalence relation of congruence partitions the set of integers into \(n\) disjoint subsets, called residue classes or equivalence classes modulo \(n\). The residue class of an integer \(a\) is the set of all integers congruent to \(a\) modulo \(n\):
+Para um módulo fixo \(n\), a relação de equivalência de congruência particiona o conjunto dos números inteiros em \(n\) subconjuntos disjuntos, chamados de classes de resíduos ou classes de equivalência módulo \(n\). A classe de resíduos de um número inteiro \(a\) é o conjunto de todos os números inteiros congruentes a \(a\) módulo \(n\):
 
 \[
 [a]_n = \\{ a + kn : k \in \mathbb{Z} \\}
 \]
 
-Two integers belong to the same residue class if and only if they are congruent modulo \(n\). The set of all residue classes modulo \(n\) is usually denoted \(\mathbb{Z}/n\mathbb{Z}\) and contains exactly \(n\) elements, represented by the possible remainders \(0, 1, 2, \ldots, n-1\).
+Dois números inteiros pertencem à mesma classe de resíduos se e somente se são congruentes módulo \(n\). O conjunto de todas as classes de resíduos módulo \(n\) é geralmente denotado por \(\mathbb{Z}/n\mathbb{Z}\) e contém exatamente \(n\) elementos, representados pelos possíveis restos \(0, 1, 2, \ldots, n-1\).
 
-As a concrete case, take \(n = 4\). The integers split into four residue classes:
+Como caso concreto, tome \(n = 4\). Os números inteiros se dividem em quatro classes de resíduos:
 
 \[
 \begin{align}
@@ -100,22 +99,22 @@ As a concrete case, take \(n = 4\). The integers split into four residue classes
 \end{align}
 \]
 
-Every integer belongs to exactly one of these four classes, and the union of the four classes is all of \(\mathbb{Z}\).
+Todo número inteiro pertence a exatamente uma dessas quatro classes, e a união das quatro classes é todo o \(\mathbb{Z}\).
 
-## Examples
+## Exemplos
 
-Consider the problem of determining the day of the week a given number of days from today. If today is Wednesday and one wants to know what day it will be in 100 days, it is enough to compute \(100 \bmod 7\). Since \(100 = 14 \cdot 7 + 2\), the remainder is 2, so the answer is two days after Wednesday, that is, Friday. The modulo operator captures precisely the cyclical structure of the week.
+Considere o problema de determinar o dia da semana que será daqui a um determinado número de dias a partir de hoje. Se hoje é quarta-feira e se quer saber que dia será daqui a 100 dias, basta calcular \(100 \bmod 7\). Como \(100 = 14 \cdot 7 + 2\), o resto é 2, então a resposta é dois dias após quarta-feira, ou seja, sexta-feira. O operador módulo captura precisamente a estrutura cíclica da semana.
 
-A second classical example is the parity of an integer. An integer \(a\) is even if \(a \bmod 2 = 0\) and odd if \(a \bmod 2 = 1\). The two residue classes modulo 2 correspond exactly to the even and odd integers, and the familiar rules of parity, such as "even plus even is even" or "odd times odd is odd", are special cases of the arithmetic properties of congruences.
+Um segundo exemplo clássico é a paridade de um número inteiro. Um número inteiro \(a\) é par se \(a \bmod 2 = 0\) e ímpar se \(a \bmod 2 = 1\). As duas classes de resíduos módulo 2 correspondem exatamente aos números inteiros pares e ímpares, e as regras familiares de paridade, como "par mais par é par" ou "ímpar vezes ímpar é ímpar", são casos particulares das propriedades aritméticas das congruências.
 
-As a slightly less trivial example, one can use modular arithmetic to compute the last digit of a large power. The last digit of \(7^{100}\) in base 10 is simply \(7^{100} \bmod 10\). Computing successive powers of 7 modulo 10 yields \(7, 9, 3, 1, 7, 9, 3, 1, \ldots\), a cycle of length 4. Since \(100 \bmod 4 = 0\), the exponent falls at the end of a full cycle, so \(7^{100} \equiv 1 \pmod{10}\). The last digit of \(7^{100}\) is therefore 1.
+Como um exemplo um pouco menos trivial, pode-se usar a aritmética modular para calcular o último dígito de uma potência grande. O último dígito de \(7^{100}\) na base 10 é simplesmente \(7^{100} \bmod 10\). Calculando potências sucessivas de 7 módulo 10, obtém-se \(7, 9, 3, 1, 7, 9, 3, 1, \ldots\), um ciclo de comprimento 4. Como \(100 \bmod 4 = 0\), o expoente cai no final de um ciclo completo, então \(7^{100} \equiv 1 \pmod{10}\). O último dígito de \(7^{100}\) é, portanto, 1.
 
-## Relation with algebraic structures
+## Relação com estruturas algébricas
 
-The residue classes modulo \(n\) can be added and multiplied in a way that is compatible with the arithmetic of the integers. Defining:
+As classes de resíduos módulo \(n\) podem ser somadas e multiplicadas de uma maneira compatível com a aritmética dos números inteiros. Definindo:
 
 \[
 [a]_n + [b]_n = [a+b]_n \qquad [a]_n \cdot [b]_n = [a \cdot b]_n
 \]
 
-yields two well-defined operations on \(\mathbb{Z}/n\mathbb{Z}\), thanks to the compatibility of congruence with addition and multiplication. Under these operations \(\mathbb{Z}/n\mathbb{Z}\) becomes a finite commutative ring, and when \(n\) is prime it becomes a field. The modulo operator is therefore not only a computational device but also the arithmetic foundation on which an entire family of finite algebraic structures is built.
+obtêm-se duas operações bem definidas sobre \(\mathbb{Z}/n\mathbb{Z}\), graças à compatibilidade da congruência com a adição e a multiplicação. Sob essas operações, \(\mathbb{Z}/n\mathbb{Z}\) torna-se um anel comutativo finito, e quando \(n\) é primo ele se torna um corpo. O operador módulo, portanto, não é apenas um dispositivo computacional, mas também a base aritmética sobre a qual toda uma família de estruturas algébricas finitas é construída.

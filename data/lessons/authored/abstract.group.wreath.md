@@ -1,17 +1,17 @@
-# Wreath products
+# Produtos coroa
 
-Wreath products studies a wreath product combines a base group of coordinatewise symmetries with a permutation group that moves the coordinates. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O estudo dos produtos coroa aborda como um produto coroa combina um grupo base de simetrias coordenada a coordenada com um grupo de permutações que move as coordenadas. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada etapa.
 
-## Order of a wreath product
+## Ordem de um produto coroa
 
-Order of a wreath product starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A ordem de um produto coroa parte dos objetos que o definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir os números.
 
-## Size of the base group
+## Tamanho do grupo base
 
-Size of the base group carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+O tamanho do grupo base realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## Permutation action on coordinates
+## Ação de permutação sobre as coordenadas
 
-Permutation action on coordinates interprets the result and checks it against the definition. Compare with a second example and state what the answer means in wreath products.
+A ação de permutação sobre as coordenadas interpreta o resultado e o confronta com a definição. Compare com um segundo exemplo e diga o que a resposta significa em produtos coroa.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

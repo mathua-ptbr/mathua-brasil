@@ -1,29 +1,29 @@
 [
   {
-    "label": "Commit and challenge",
-    "section": "Commit and challenge",
+    "label": "Compromisso e desafio",
+    "section": "Compromisso e desafio",
     "subgoals": [
-      "Commit to a random value",
-      "Answer the challenge",
-      "Check the relation"
+      "Comprometer-se com um valor aleatório",
+      "Responder ao desafio",
+      "Verificar a relação"
     ]
   },
   {
-    "label": "Soundness error",
-    "section": "Soundness error",
+    "label": "Erro de solidez",
+    "section": "Erro de solidez",
     "subgoals": [
-      "Compute one-round error",
-      "Repeat independently",
-      "Multiply the errors"
+      "Calcular o erro de uma rodada",
+      "Repetir de forma independente",
+      "Multiplicar os erros"
     ]
   },
   {
-    "label": "Repetition count",
-    "section": "Repetition count",
+    "label": "Número de repetições",
+    "section": "Número de repetições",
     "subgoals": [
-      "Choose a target exponent",
-      "Count repetitions",
-      "Compare with the bound"
+      "Escolher um expoente alvo",
+      "Contar as repetições",
+      "Comparar com o limite"
     ]
   }
 ]

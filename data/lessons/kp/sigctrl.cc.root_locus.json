@@ -1,29 +1,29 @@
 [
   {
-    "label": "Centroid of asymptotes",
-    "section": "Centroid of asymptotes",
+    "label": "Centroide das assíntotas",
+    "section": "Centróide das assíntotas",
     "subgoals": [
-      "Apply (sum poles minus sum zeros)/(n-m) to real pole-zero data",
-      "Include a real zero contribution with the correct sign",
-      "Interpret how moving a zero shifts the centroid"
+      "Aplicar (soma dos polos menos soma dos zeros)/(n-m) aos dados reais de polos e zeros",
+      "Incluir a contribuição de um zero real com o sinal correto",
+      "Interpretar como mover um zero desloca o centroide"
     ]
   },
   {
-    "label": "Asymptote angles and branch count",
-    "section": "Asymptote angles and branch count",
+    "label": "Ângulos das assíntotas e número de ramos",
+    "section": "Ângulos das assíntotas e número de ramos",
     "subgoals": [
-      "Compute the number n-m of asymptotes",
-      "Evaluate (2k+1)180/q for a specified branch index",
-      "Describe evenly spaced asymptote rays around the centroid"
+      "Calcular o número n-m de assíntotas",
+      "Calcular (2k+1)180/q para um índice de ramo especificado",
+      "Descrever semirretas de assíntotas igualmente espaçadas em torno do centroide"
     ]
   },
   {
-    "label": "Magnitude condition on the real axis",
-    "section": "Magnitude condition on the real axis",
+    "label": "Condição de módulo no eixo real",
+    "section": "Condição de módulo no eixo real",
     "subgoals": [
-      "Evaluate K as product of distances from real test point to poles",
-      "Check the angle condition parity on the real axis",
-      "Identify when a real test point belongs to the root locus"
+      "Calcular K como produto das distâncias de um ponto de teste real aos polos",
+      "Verificar a paridade da condição de ângulo no eixo real",
+      "Identificar quando um ponto de teste real pertence ao lugar das raízes"
     ]
   }
 ]

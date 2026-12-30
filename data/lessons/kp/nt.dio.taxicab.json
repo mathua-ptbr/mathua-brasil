@@ -1,29 +1,29 @@
 [
   {
-    "label": "Two cubes",
-    "section": "Two cubes",
+    "label": "Dois cubos",
+    "section": "Dois cubos",
     "subgoals": [
-      "Cube the pair",
-      "Add the cubes",
-      "Recognise the number"
+      "Elevar o par ao cubo",
+      "Somar os cubos",
+      "Reconhecer o número"
     ]
   },
   {
-    "label": "Three ways",
-    "section": "Three ways",
+    "label": "Três maneiras",
+    "section": "Três maneiras",
     "subgoals": [
-      "Count representations",
-      "State the smallest",
-      "Compare growth"
+      "Contar as representações",
+      "Indicar a menor",
+      "Comparar o crescimento"
     ]
   },
   {
-    "label": "Checking a representation",
-    "section": "Checking a representation",
+    "label": "Verificando uma representação",
+    "section": "Verificando uma representação",
     "subgoals": [
-      "Compute both cubes",
-      "Add",
-      "Compare with the bound"
+      "Calcular os dois cubos",
+      "Somar",
+      "Comparar com o limite"
     ]
   }
 ]

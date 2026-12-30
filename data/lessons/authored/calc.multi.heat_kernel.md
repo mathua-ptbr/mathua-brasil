@@ -1,29 +1,29 @@
-# The heat kernel on the real line
+# O núcleo do calor na reta real
 
-The heat kernel is the temperature profile produced by a unit of heat released at a single point.
+O núcleo do calor é o perfil de temperatura produzido por uma unidade de calor liberada em um único ponto.
 
-## The heat equation
+## A equação do calor
 
-The heat equation is \(u_{t}=u_{xx}\) for a rod with unit diffusivity.
+A equação do calor é \(u_{t}=u_{xx}\) para uma barra com difusividade unitária.
 
-The rate of change of temperature at a point equals the curvature of the profile there. A hot spot has negative curvature, so it cools while its neighbours warm.
+A taxa de variação da temperatura em um ponto é igual à curvatura do perfil nesse ponto. Um ponto quente tem curvatura negativa, então ele esfria enquanto seus vizinhos se aquecem.
 
-The profile \(\sin x\) decays as \(e^{-t}\sin x\), so at \(t=\ln 2\) its amplitude has halved.
+O perfil \(\sin x\) decai como \(e^{-t}\sin x\), então em \(t=\ln 2\) sua amplitude foi reduzida à metade.
 
-## The Gaussian kernel
+## O núcleo gaussiano
 
-The kernel is \(K(t,x)=\frac{1}{\sqrt{4\pi t}}e^{-x^{2}/(4t)}\) for positive time.
+O núcleo é \(K(t,x)=\frac{1}{\sqrt{4\pi t}}e^{-x^{2}/(4t)}\) para tempo positivo.
 
-Its integral over the line is 1 for every time, so the total heat is conserved. Its width grows like the square root of time.
+Sua integral sobre a reta é 1 para todo tempo, então o calor total é conservado. Sua largura cresce como a raiz quadrada do tempo.
 
-At \(t=1\) and \(x=0\) the value is \(1/\sqrt{4\pi}\), about 0.2821. At \(x=2\) the factor \(e^{-1}\) appears and the value is about 0.1037.
+Em \(t=1\) e \(x=0\) o valor é \(1/\sqrt{4\pi}\), aproximadamente 0,2821. Em \(x=2\) aparece o fator \(e^{-1}\) e o valor é aproximadamente 0,1037.
 
-## The convolution formula
+## A fórmula de convolução
 
-The solution with initial data \(f\) is \(u(t,x)=\int K(t,x-y)f(y)\,dy\).
+A solução com dado inicial \(f\) é \(u(t,x)=\int K(t,x-y)f(y)\,dy\).
 
-The kernel slides across the data and averages it with a Gaussian weight. For \(f(y)=y^{2}\) the result is \(x^{2}+2t\).
+O núcleo desliza sobre os dados e os média com um peso gaussiano. Para \(f(y)=y^{2}\) o resultado é \(x^{2}+2t\).
 
-At \(t=1\) and \(x=2\) that gives 6. The derivatives \(u_{t}=2\) and \(u_{xx}=2\) agree.
+Em \(t=1\) e \(x=2\) isso dá 6. As derivadas \(u_{t}=2\) e \(u_{xx}=2\) coincidem.
 
-The kernel is also a limit, since the Gaussian narrows to a point as time falls to zero.
+O núcleo também é um limite, pois a gaussiana se estreita até um ponto quando o tempo tende a zero.

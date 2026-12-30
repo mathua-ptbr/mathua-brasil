@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition and hypotheses",
-    "section": "Definition",
+    "label": "Definição e hipóteses",
+    "section": "Definição",
     "subgoals": [
-      "State the definition of Baker-Campbell-Hausdorff formula using the Baker-Campbell-Hausdorff series and its commutator terms",
-      "Identify the ambient space, dimension and edge conditions in the Baker-Campbell-Hausdorff series and its commutator terms",
-      "Distinguish the intrinsic notion in Baker-Campbell-Hausdorff formula from a coordinate description"
+      "Enunciar a definição da fórmula de Baker-Campbell-Hausdorff usando a série de Baker-Campbell-Hausdorff e seus termos de comutador",
+      "Identificar o espaço ambiente, a dimensão e as condições de contorno na série de Baker-Campbell-Hausdorff e seus termos de comutador",
+      "Distinguir a noção intrínseca na fórmula de Baker-Campbell-Hausdorff de uma descrição em coordenadas"
     ]
   },
   {
-    "label": "Theorem and proof",
-    "section": "Theorem and proof",
+    "label": "Teorema e demonstração",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "State the theorem for Baker-Campbell-Hausdorff formula with every hypothesis on the Baker-Campbell-Hausdorff series and its commutator terms",
-      "Reconstruct the proof step for the Baker-Campbell-Hausdorff series and its commutator terms in Baker-Campbell-Hausdorff formula",
-      "Locate where each hypothesis on the Baker-Campbell-Hausdorff series and its commutator terms is used in the proof"
+      "Enunciar o teorema da fórmula de Baker-Campbell-Hausdorff com todas as hipóteses sobre a série de Baker-Campbell-Hausdorff e seus termos de comutador",
+      "Reconstruir o passo da demonstração para a série de Baker-Campbell-Hausdorff e seus termos de comutador na fórmula de Baker-Campbell-Hausdorff",
+      "Localizar onde cada hipótese sobre a série de Baker-Campbell-Hausdorff e seus termos de comutador é usada na demonstração"
     ]
   },
   {
-    "label": "Worked example and pitfalls",
-    "section": "Worked example",
+    "label": "Exemplo resolvido e armadilhas",
+    "section": "Exemplo resolvido",
     "subgoals": [
-      "Carry out the worked computation for Baker-Campbell-Hausdorff formula step by step",
-      "Test a limiting case or counterexample for the Baker-Campbell-Hausdorff series and its commutator terms",
-      "Correct the misconception about the Baker-Campbell-Hausdorff series and its commutator terms with explicit conditions"
+      "Realizar o cálculo do exemplo resolvido para a fórmula de Baker-Campbell-Hausdorff passo a passo",
+      "Testar um caso limite ou contraexemplo para a série de Baker-Campbell-Hausdorff e seus termos de comutador",
+      "Corrigir o equívoco sobre a série de Baker-Campbell-Hausdorff e seus termos de comutador com condições explícitas"
     ]
   }
 ]

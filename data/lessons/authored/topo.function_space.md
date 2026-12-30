@@ -1,19 +1,19 @@
-# The compact-open topology
+# A topologia compacto-aberta
 
-The compact-open topology studies the compact-open topology controls convergence of functions uniformly on compact sets. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+A topologia compacto-aberta estuda como a topologia compacto-aberta controla a convergência de funções uniformemente sobre conjuntos compactos. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Counting functions
+## Contagem de funções
 
-Counting functions starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A contagem de funções parte dos objetos que a definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Evaluation
+## Avaliação
 
-Evaluation carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A avaliação realiza o cálculo. Trabalhe com dados explícitos e pequenos, simplifique exatamente e mantenha os sinais e as dimensões consistentes.
 
-## Pointwise convergence
+## Convergência pontual
 
-Pointwise convergence interprets the result and checks it against the definition. Compare with a second example and state what the answer means in the compact-open topology.
+A convergência pontual interpreta o resultado e o verifica em relação à definição. Compare com um segundo exemplo e declare o que a resposta significa na topologia compacto-aberta.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

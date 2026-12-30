@@ -1,21 +1,21 @@
-# Center of a Group
+# Centro de um Grupo
 
-**Center:** The center $Z(G)$ is the set of elements of $G$ that commute with every element: $Z(G) = \{g \in G : gx = xg \text{ for all } x \in G\}$.
+**Centro:** O centro $Z(G)$ é o conjunto dos elementos de $G$ que comutam com todos os elementos: $Z(G) = \{g \in G : gx = xg \text{ para todo } x \in G\}$.
 
-## The set of elements that commute with everything
+## O conjunto dos elementos que comutam com tudo
 
-Being central is a condition on one element against the whole group: $g$ is central exactly when $gx = xg$ holds for every $x$. The identity is always central, and a group is abelian exactly when $Z(G) = G$. A nonabelian group with $Z(G) = \{e\}$ is called centerless, and that is the typical case.
+Ser central é uma condição de um elemento em relação ao grupo inteiro: $g$ é central exatamente quando $gx = xg$ vale para todo $x$. O elemento neutro é sempre central, e um grupo é abeliano exatamente quando $Z(G) = G$. Um grupo não abeliano com $Z(G) = \{e\}$ é chamado de sem centro, e esse é o caso típico.
 
-## Worked: the center of D_4
+## Resolvido: o centro de D_4
 
-The dihedral group $D_4$ has rotations $e, r, r^2, r^3$ and reflections $s, sr, sr^2, sr^3$.
+O grupo diedral $D_4$ tem as rotações $e, r, r^2, r^3$ e as reflexões $s, sr, sr^2, sr^3$.
 
-1. The half-turn $r^2$ commutes with every rotation and with every reflection, so $r^2 \in Z(D_4)$.
-2. A reflection $s$ does not commute with $r$, because $sr = r^{-1}s \neq rs$.
-3. The rotations $r$ and $r^3$ also fail to commute with $s$.
+1. A meia-volta $r^2$ comuta com todas as rotações e com todas as reflexões, logo $r^2 \in Z(D_4)$.
+2. Uma reflexão $s$ não comuta com $r$, pois $sr = r^{-1}s \neq rs$.
+3. As rotações $r$ e $r^3$ também não comutam com $s$.
 
-So $Z(D_4) = \{e, r^2\}$ has order 2, even though $D_4$ has order 8.
+Assim, $Z(D_4) = \{e, r^2\}$ tem ordem 2, embora $D_4$ tenha ordem 8.
 
-## The center is normal
+## O centro é normal
 
-For any $g$ and any $z \in Z(G)$, $gzg^{-1} = zgg^{-1} = z$, so conjugation fixes every central element. Therefore $Z(G)$ is a normal subgroup. The quotient $G/Z(G)$ measures how far $G$ is from abelian: it is trivial exactly when $G$ is abelian, and it is the group the inner automorphisms are isomorphic to.
+Para quaisquer $g$ e qualquer $z \in Z(G)$, $gzg^{-1} = zgg^{-1} = z$, então a conjugação fixa todo elemento central. Portanto, $Z(G)$ é um subgrupo normal. O quociente $G/Z(G)$ mede o quão longe $G$ está de ser abeliano: ele é trivial exatamente quando $G$ é abeliano, e é o grupo ao qual os automorfismos internos são isomorfos.

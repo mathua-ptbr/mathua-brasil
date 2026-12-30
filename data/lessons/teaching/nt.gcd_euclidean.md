@@ -1,38 +1,38 @@
-# Euclidean Algorithm for GCD
+# Algoritmo de Euclides para o MDC
 
-The **greatest common divisor (GCD)** of two integers is the largest integer that divides both without remainder. The **Euclidean algorithm** is an efficient method for finding the GCD.
+O **máximo divisor comum (MDC)** de dois números inteiros é o maior inteiro que divide ambos sem deixar resto. O **algoritmo de Euclides** é um método eficiente para encontrar o MDC.
 
-## The Euclidean Algorithm
+## O Algoritmo de Euclides
 
-Given integers $a$ and $b$ with $a > b > 0$:
-1. Divide $a$ by $b$: $a = bq + r$ where $0 \le r < b$
-2. If $r = 0$, then $\gcd(a, b) = b$
-3. Otherwise, replace $(a, b)$ with $(b, r)$ and repeat
+Dados os inteiros $a$ e $b$ com $a > b > 0$:
+1. Divida $a$ por $b$: $a = bq + r$ onde $0 \le r < b$
+2. Se $r = 0$, então $\gcd(a, b) = b$
+3. Caso contrário, substitua $(a, b)$ por $(b, r)$ e repita
 
-## Worked: gcd of 252 and 105
+## Resolvido: MDC de 252 e 105
 
-Find $\gcd(252, 105)$.
+Encontre $\gcd(252, 105)$.
 
-Step 1: $252 = 105 \times 2 + 42$
-Step 2: $105 = 42 \times 2 + 21$
-Step 3: $42 = 21 \times 2 + 0$
+Passo 1: $252 = 105 \times 2 + 42$
+Passo 2: $105 = 42 \times 2 + 21$
+Passo 3: $42 = 21 \times 2 + 0$
 
-The last nonzero remainder is 21, so $\gcd(252, 105) = 21$.
+O último resto não nulo é 21, logo $\gcd(252, 105) = 21$.
 
-## Worked: gcd of 48 and 18
+## Resolvido: MDC de 48 e 18
 
-Find $\gcd(48, 18)$.
+Encontre $\gcd(48, 18)$.
 
-Step 1: $48 = 18 \times 2 + 12$
-Step 2: $18 = 12 \times 1 + 6$
-Step 3: $12 = 6 \times 2 + 0$
+Passo 1: $48 = 18 \times 2 + 12$
+Passo 2: $18 = 12 \times 1 + 6$
+Passo 3: $12 = 6 \times 2 + 0$
 
 $\gcd(48, 18) = 6$
 
-## Why It Works
+## Por Que Funciona
 
-Any common divisor of $a$ and $b$ also divides $r = a - bq$, so $\gcd(a,b) = \gcd(b,r)$. The remainders get smaller each step, eventually reaching zero.
+Qualquer divisor comum de $a$ e $b$ também divide $r = a - bq$, portanto $\gcd(a,b) = \gcd(b,r)$. Os restos ficam cada vez menores a cada passo, até chegar a zero.
 
-**Practice:**
+**Prática:**
 - $\gcd(1071, 462)$
 - $\gcd(123, 45)$

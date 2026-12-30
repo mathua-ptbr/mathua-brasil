@@ -1,27 +1,27 @@
-# Barycentric interpolation
+# Interpolação baricêntrica
 
-Barycentric interpolation writes the interpolating polynomial as a weighted average of the data values. The weights depend only on the nodes.
+A interpolação baricêntrica escreve o polinômio interpolador como uma média ponderada dos valores dos dados. Os pesos dependem apenas dos nós.
 
-## Barycentric weights
+## Pesos baricêntricos
 
-For nodes \(x_i\), the barycentric weight is \(w_i=1/\prod_{j\ne i}(x_i-x_j)\). For equally spaced nodes, its absolute denominator is \(i!(n-i)!\).
+Para os nós \(x_i\), o peso baricêntrico é \(w_i=1/\prod_{j\ne i}(x_i-x_j)\). Para nós igualmente espaçados, o valor absoluto do seu denominador é \(i!(n-i)!\).
 
-The weights encode the geometry of the nodes. Changing the data values does not change the weights.
+Os pesos codificam a geometria dos nós. Alterar os valores dos dados não altera os pesos.
 
-Only the ratios of the weights matter, so a common scale factor can be discarded.
+Apenas as razões entre os pesos importam, de modo que um fator de escala comum pode ser descartado.
 
-## Evaluating at a node
+## Cálculo em um nó
 
-At a node \(x_k\), the interpolant equals the data value \(y_k\). The barycentric formula avoids a division by zero by taking the limit.
+Em um nó \(x_k\), o interpolador é igual ao valor dos dados \(y_k\). A fórmula baricêntrica evita uma divisão por zero tomando o limite.
 
-Between nodes the interpolant is a weighted average of all data values. Near a node, that node’s weight dominates.
+Entre os nós, o interpolador é uma média ponderada de todos os valores dos dados. Próximo a um nó, o peso desse nó domina.
 
-The barycentric form is stable to evaluate because it does not form the polynomial coefficients.
+A forma baricêntrica é estável para calcular porque não constrói os coeficientes do polinômio.
 
-## Degree and node count
+## Grau e número de nós
 
-A polynomial of degree \(n\) has \(n+1\) coefficients, so it needs \(n+1\) distinct nodes to be determined uniquely.
+Um polinômio de grau \(n\) tem \(n+1\) coeficientes, portanto precisa de \(n+1\) nós distintos para ser determinado de forma única.
 
-More nodes do not always mean a better approximation. High-degree interpolation on equally spaced nodes can oscillate.
+Mais nós nem sempre significam uma aproximação melhor. A interpolação de grau elevado em nós igualmente espaçados pode oscilar.
 
-Barycentric interpolation is a way to evaluate the polynomial, not a cure for a bad node distribution.
+A interpolação baricêntrica é uma forma de calcular o polinômio, não uma solução para uma distribuição ruim de nós.

@@ -1,15 +1,15 @@
-# Compactness and Heine-Borel
+# Compacidade e Heine-Borel
 
-**Compactness:** a set is compact when every collection of open sets that covers it contains a finite subcollection that already covers it; on the real line this is the same as being closed and bounded.
+**Compacidade:** um conjunto é compacto quando toda coleção de conjuntos abertos que o cobre contém uma subcoleção finita que já o cobre; na reta real isso é o mesmo que ser fechado e limitado.
 
-## Open covers
+## Coberturas abertas
 
-An open cover of a set is a collection of open sets whose union contains the set. The set is compact when every such cover, however large or awkward, can be trimmed to finitely many of its sets that still cover the set. This finite-subcover property is the abstract form of the closed bounded condition and it is what makes compact sets behave like finite sets: a continuous function on a compact set is bounded and attains its bounds, and sequences in a compact set have convergent subsequences.
+Uma cobertura aberta de um conjunto é uma coleção de conjuntos abertos cuja união contém o conjunto. O conjunto é compacto quando toda cobertura desse tipo, por maior ou mais incômoda que seja, pode ser reduzida a uma quantidade finita de seus conjuntos que ainda cobre o conjunto. Essa propriedade da subcobertura finita é a forma abstrata da condição de ser fechado e limitado e é o que faz os conjuntos compactos se comportarem como conjuntos finitos: uma função contínua em um conjunto compacto é limitada e atinge seus extremos, e sequências em um conjunto compacto têm subsequências convergentes.
 
 ## Heine-Borel
 
-On the real line the abstract definition collapses to something concrete. The Heine-Borel theorem says a subset of the reals is compact exactly when it is closed and bounded. The closed bounded intervals are the model compact sets, and this equivalence is why the extreme value theorem asks for a closed bounded interval: that is precisely the hypothesis of compactness in disguise. In higher-dimensional spaces the same equivalence holds, though not in every metric space.
+Na reta real a definição abstrata se reduz a algo concreto. O teorema de Heine-Borel diz que um subconjunto dos reais é compacto exatamente quando é fechado e limitado. Os intervalos fechados e limitados são os conjuntos compactos modelo, e essa equivalência é a razão pela qual o teorema de Weierstrass exige um intervalo fechado e limitado: essa é precisamente a hipótese de compacidade disfarçada. Em espaços de dimensão maior a mesma equivalência vale, embora não em todo espaço métrico.
 
-## Sequential compactness
+## Compacidade sequencial
 
-Compactness has a sequential face: a set is sequentially compact when every sequence drawn from it has a subsequence converging to a point still inside the set. For subsets of the real line, compact, sequentially compact, and closed and bounded all describe the same sets, and the Bolzano-Weierstrass theorem is the statement that closed bounded sets are sequentially compact. The limit must stay inside the set, which is what closedness supplies, and the existence of a convergent subsequence is what boundedness supplies.
+A compacidade tem uma face sequencial: um conjunto é sequencialmente compacto quando toda sequência extraída dele tem uma subsequência que converge para um ponto ainda dentro do conjunto. Para subconjuntos da reta real, compacto, sequencialmente compacto e fechado e limitado descrevem todos os mesmos conjuntos, e o teorema de Bolzano-Weierstrass é a afirmação de que conjuntos fechados e limitados são sequencialmente compactos. O limite deve permanecer dentro do conjunto, que é o que a condição de fechado fornece, e a existência de uma subsequência convergente é o que a condição de limitado fornece.

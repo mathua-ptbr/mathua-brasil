@@ -1,29 +1,29 @@
 [
   {
-    "label": "Carnot efficiency from reservoir temperatures",
-    "section": "Carnot efficiency from reservoir temperatures",
+    "label": "Rendimento de Carnot a partir das temperaturas dos reservatórios",
+    "section": "Rendimento de Carnot a partir das temperaturas dos reservatórios",
     "subgoals": [
-      "Compute the maximum reversible efficiency eta_C = 1 - T_C / T_H using Kelvin temperatures",
-      "Determine the required hot or cold reservoir temperature for a target Carnot efficiency",
-      "Compare real engine efficiency against the Carnot ceiling to test feasibility"
+      "Calcular o rendimento máximo reversível eta_C = 1 - T_C / T_H usando temperaturas em kelvin",
+      "Determinar a temperatura necessária do reservatório quente ou frio para um rendimento de Carnot desejado",
+      "Comparar o rendimento real do motor com o limite de Carnot para testar a viabilidade"
     ]
   },
   {
-    "label": "Reversible heat ratio and work output",
-    "section": "Reversible heat ratio and work output",
+    "label": "Razão de calor reversível e trabalho produzido",
+    "section": "Razão de calor reversível e trabalho produzido",
     "subgoals": [
-      "Apply the Carnot equality Q_C / Q_H = T_C / T_H for reversible cycles",
-      "Calculate maximum work output W_max = Q_H (1 - T_C / T_H) and minimum rejected heat",
-      "Track heat and work across the two isothermal and two adiabatic Carnot legs"
+      "Aplicar a igualdade de Carnot Q_C / Q_H = T_C / T_H para ciclos reversíveis",
+      "Calcular o trabalho máximo produzido W_max = Q_H (1 - T_C / T_H) e o calor mínimo rejeitado",
+      "Acompanhar o calor e o trabalho ao longo das duas etapas isotérmicas e das duas etapas adiabáticas do ciclo de Carnot"
     ]
   },
   {
-    "label": "Composite and cascaded Carnot engines",
-    "section": "Composite and cascaded Carnot engines",
+    "label": "Motores de Carnot compostos e em cascata",
+    "section": "Máquinas de Carnot compostas e em cascata",
     "subgoals": [
-      "Combine two Carnot engines in series operating through an intermediate reservoir T_M",
-      "Show that overall efficiency eta_tot = 1 - (1 - eta_1)(1 - eta_2) depends only on T_H and T_C",
-      "Find the intermediate temperature T_M that gives equal efficiencies or equal works"
+      "Combinar dois motores de Carnot em série operando através de um reservatório intermediário T_M",
+      "Mostrar que o rendimento total eta_tot = 1 - (1 - eta_1)(1 - eta_2) depende apenas de T_H e T_C",
+      "Encontrar a temperatura intermediária T_M que fornece rendimentos iguais ou trabalhos iguais"
     ]
   }
 ]

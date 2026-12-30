@@ -1,41 +1,41 @@
-# Unitary operators
+# Operadores unitários
 
-A unitary operator is a surjective isometry of a Hilbert space, equivalently a bounded operator satisfying $U^*U=UU^*=I$. Unitaries preserve inner products, have spectrum on the unit circle and form a topological group whose finite-dimensional component has dimension $n^2$.
+Um operador unitário é uma isometria sobrejetora de um espaço de Hilbert, equivalentemente um operador limitado que satisfaz $U^*U=UU^*=I$. Os operadores unitários preservam produtos internos, têm espectro sobre a circunferência unitária e formam um grupo topológico cuja componente de dimensão finita tem dimensão $n^2$.
 
-## Unitary operators preserve inner products
+## Operadores unitários preservam produtos internos
 
-Let $H$ be a complex Hilbert space and $U\in B(H)$. Then $U$ is **unitary** when $U^*U=UU^*=I$, equivalently $U$ is a surjective isometry.
+Seja $H$ um espaço de Hilbert complexo e $U\in B(H)$. Então $U$ é **unitário** quando $U^*U=UU^*=I$, equivalentemente $U$ é uma isometria sobrejetora.
 
-## Theorem
+## Teorema
 
-If $U$ is unitary then $U^{-1}=U^*$ and $\langle Ux,Uy\rangle=\langle x,y\rangle$ for all $x,y$; setting $y=x$ gives $\|Ux\|=\|x\|$. Conversely a surjective isometry preserves inner products by the polarization identity and satisfies $U^*U=I$ and $UU^*=I$.
+Se $U$ é unitário, então $U^{-1}=U^*$ e $\langle Ux,Uy\rangle=\langle x,y\rangle$ para todos $x,y$; tomando $y=x$ obtém-se $\|Ux\|=\|x\|$. Reciprocamente, uma isometria sobrejetora preserva produtos internos pela identidade de polarização e satisfaz $U^*U=I$ e $UU^*=I$.
 
-### Proof sketch
+### Esboço da demonstração
 
-For a unitary $U$ we have $\langle Ux,Uy\rangle=\langle x,U^*Uy\rangle=\langle x,y\rangle$; setting $y=x$ gives $\|Ux\|=\|x\|$, and the converse follows from polarization.
+Para um operador unitário $U$ temos $\langle Ux,Uy\rangle=\langle x,U^*Uy\rangle=\langle x,y\rangle$; tomando $y=x$ obtém-se $\|Ux\|=\|x\|$, e a recíproca segue da polarização.
 
-## Worked example
+## Exemplo resolvido
 
-For the vector $x=s(p,q)$ with scale $s=10$ and Pythagorean legs $p=9$, $q=40$ of hypotenuse 41, the norm is $10\cdot41=410$ and $\|Ux\|=410$ for every unitary $U$.
+Para o vetor $x=s(p,q)$ com escala $s=10$ e catetos pitagóricos $p=9$, $q=40$ de hipotenusa 41, a norma é $10\cdot41=410$ e $\|Ux\|=410$ para todo operador unitário $U$.
 
-The spectrum of a unitary operator lies on the unit circle $\{\lambda\in\mathbb{C}:|\lambda|=1\}$: if $Ux=\lambda x$ with $x\ne0$ then $\|x\|=\|Ux\|=|\lambda|\|x\|$, and the spectral theorem extends the conclusion to the whole spectrum.
+O espectro de um operador unitário está sobre a circunferência unitária $\{\lambda\in\mathbb{C}:|\lambda|=1\}$: se $Ux=\lambda x$ com $x\ne0$, então $\|x\|=\|Ux\|=|\lambda|\|x\|$, e o teorema espectral estende a conclusão a todo o espectro.
 
-## The unitary group and its dimension
+## O grupo unitário e sua dimensão
 
-The unitary operators on a Hilbert space form a group under composition with identity $I$ and inverse $U^*$. On $\mathbb{C}^n$ the group $U(n)$ is a compact Lie group of real dimension $n^2$: its tangent space at the identity consists of skew-Hermitian $n\times n$ matrices, a real vector space of dimension $n^2$. A direct product of $k$ copies of $U(n)$ has real dimension $kn^2$; with $k=3$ and $n=29$ this is $3\cdot29^2=2523$. The group operation and inversion are continuous in the operator norm, so $U(H)$ is a topological group. In finite dimensions every isometry is surjective, hence unitary; in infinite dimensions an isometry need only satisfy $U^*U=I$, and its range can be a proper closed subspace.
+Os operadores unitários sobre um espaço de Hilbert formam um grupo sob composição, com identidade $I$ e inverso $U^*$. Sobre $\mathbb{C}^n$ o grupo $U(n)$ é um grupo de Lie compacto de dimensão real $n^2$: seu espaço tangente na identidade é formado por matrizes $n\times n$ anti-hermitianas, um espaço vetorial real de dimensão $n^2$. Um produto direto de $k$ cópias de $U(n)$ tem dimensão real $kn^2$; com $k=3$ e $n=29$ isso é $3\cdot29^2=2523$. A operação do grupo e a inversão são contínuas na norma de operador, logo $U(H)$ é um grupo topológico. Em dimensão finita toda isometria é sobrejetora, portanto unitária; em dimensão infinita uma isometria precisa apenas satisfazer $U^*U=I$, e sua imagem pode ser um subespaço fechado próprio.
 
-## Fixed spaces and moving subspaces
+## Subespaços fixos e subespaços móveis
 
-Let $U$ be unitary on $\mathbb{C}^n$ and suppose the eigenvalue 1 has multiplicity $m$. The fixed subspace $\ker(U-I)$ then has dimension $m$. Because $U-I$ is normal and the space is finite-dimensional, its range is the orthogonal complement of its kernel, so $\operatorname{ran}(U-I)=(\ker(U-I))^\perp$ and $\dim\operatorname{ran}(U-I)=n-m$. With $n=29$ and $m=19$ the dimension of the range of $U-I$ is 10. More generally the spectral projections of a unitary operator are orthogonal, distinct eigenspaces are orthogonal and the sum of all spectral projections on the unit circle is the identity. The Cayley transform $U=(I-iA)^{-1}(I+iA)$ maps self-adjoint operators with no eigenvalue 1 to unitaries and explains why unitaries and self-adjoint operators have parallel spectral theories.
+Seja $U$ unitário sobre $\mathbb{C}^n$ e suponha que o autovalor 1 tenha multiplicidade $m$. O subespaço fixo $\ker(U-I)$ tem então dimensão $m$. Como $U-I$ é normal e o espaço é de dimensão finita, sua imagem é o complemento ortogonal do seu núcleo, logo $\operatorname{ran}(U-I)=(\ker(U-I))^\perp$ e $\dim\operatorname{ran}(U-I)=n-m$. Com $n=29$ e $m=19$ a dimensão da imagem de $U-I$ é 10. De modo mais geral, as projeções espectrais de um operador unitário são ortogonais, autoespaços distintos são ortogonais e a soma de todas as projeções espectrais sobre a circunferência unitária é a identidade. A transformação de Cayley $U=(I-iA)^{-1}(I+iA)$ leva operadores autoadjuntos sem autovalor 1 em operadores unitários e explica por que operadores unitários e operadores autoadjuntos têm teorias espectrais paralelas.
 
-## Counterexample
+## Contraexemplo
 
-The unilateral shift $S$ on $\ell^2$ defined by $Se_n=e_{n+1}$ is an isometry: $\|Sx\|=\|x\|$ for every $x$ and $S^*S=I$. However $SS^*$ is the orthogonal projection onto $\{e_1\}^\perp$, not $I$, so $S$ is not surjective and not unitary. This refutes the claim that every isometry of a Hilbert space is unitary; surjectivity or the second identity $SS^*=I$ is essential in infinite dimensions.
+O deslocamento unilateral $S$ sobre $\ell^2$ definido por $Se_n=e_{n+1}$ é uma isometria: $\|Sx\|=\|x\|$ para todo $x$ e $S^*S=I$. No entanto, $SS^*$ é a projeção ortogonal sobre $\{e_1\}^\perp$, e não $I$, logo $S$ não é sobrejetor e não é unitário. Isso refuta a afirmação de que toda isometria de um espaço de Hilbert é unitária; a sobrejetividade ou a segunda identidade $SS^*=I$ é essencial em dimensão infinita.
 
-### Common mistake
+### Erro comum
 
-Assuming every unitary matrix has eigenvalues only $\pm1$, or forgetting that on a complex Hilbert space an isometry in infinite dimensions need not be onto. Unitary eigenvalues lie anywhere on the unit circle, and the shift is the standard isometry that is not unitary.
+Supor que toda matriz unitária tem autovalores apenas $\pm1$, ou esquecer que em um espaço de Hilbert complexo uma isometria em dimensão infinita não precisa ser sobrejetora. Os autovalores de um operador unitário podem estar em qualquer ponto da circunferência unitária, e o deslocamento é a isometria padrão que não é unitária.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Normal operators and the polar decomposition of complex numbers. It prepares Stone's theorem, spectral theorem for normal operators and the spectral theory of groups of symmetries.
+Esta aula se apoia em Operadores normais e na decomposição polar de números complexos. Ela prepara o teorema de Stone, o teorema espectral para operadores normais e a teoria espectral de grupos de simetrias.

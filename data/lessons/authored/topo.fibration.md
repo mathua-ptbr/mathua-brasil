@@ -1,19 +1,19 @@
-# Fibrations
+# Fibrilações
 
-Fibrations studies a fibration is a map with homotopy lifting for every path in the base. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+Fibrilações estuda: uma fibração é uma aplicação com levantamento de homotopia para todo caminho na base. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## Fiber dimension
+## Dimensão da fibra
 
-Fiber dimension starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A dimensão da fibra começa pelos objetos que a definem. Identifique o que é dado, enuncie a relação que governa o problema e verifique as hipóteses antes de substituir números.
 
-## Total dimension
+## Dimensão total
 
-Total dimension carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+A dimensão total realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The base
+## A base
 
-The base interprets the result and checks it against the definition. Compare with a second example and state what the answer means in fibrations.
+A base interpreta o resultado e o confronta com a definição. Compare com um segundo exemplo e diga o que a resposta significa em fibrilações.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

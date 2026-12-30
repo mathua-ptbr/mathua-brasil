@@ -1,25 +1,25 @@
-# Cross-Entropy Loss
+# Perda de Entropia Cruzada
 
-**Cross-entropy loss:** For true label $y$ in $\{0, 1\}$ and predicted probability $\hat{y}$, $\text{CE} = -y\log\hat{y} - (1-y)\log(1-\hat{y})$: the negative log-probability assigned to the truth. Here $\log$ means the natural logarithm, $\ln$. For one-hot $y$ over classes, $\text{CE} = -\sum_c y_c \log \hat{y}_c$.
+**Perda de entropia cruzada:** Para o rótulo verdadeiro $y$ em $\{0, 1\}$ e a probabilidade prevista $\hat{y}$, $\text{CE} = -y\log\hat{y} - (1-y)\log(1-\hat{y})$: o negativo do logaritmo da probabilidade atribuída à verdade. Aqui $\log$ significa o logaritmo natural, $\ln$. Para $y$ one-hot sobre as classes, $\text{CE} = -\sum_c y_c \log \hat{y}_c$.
 
-## Worked: one confident prediction
+## Resolvido: uma previsão confiante
 
-Take true label 1, prediction 0.8:
-1. Only the $y=1$ term survives: $\text{CE} = -\log 0.8$.
-2. Evaluate: $-\log 0.8 \approx 0.22$.
-3. Sharpen to prediction 0.95 and the cost falls to about 0.05, reward for calibrated confidence.
+Tome o rótulo verdadeiro 1 e a previsão 0,8:
+1. Apenas o termo $y=1$ sobrevive: $\text{CE} = -\log 0,8$.
+2. Calcule: $-\log 0,8 \approx 0,22$.
+3. Aumente a confiança para a previsão 0,95 e o custo cai para cerca de 0,05, recompensa pela confiança calibrada.
 
-So cross-entropy reads off surprise: likely truth costs little, unlikely truth costs much.
+Assim, a entropia cruzada mede a surpresa: uma verdade provável custa pouco, uma verdade improvável custa muito.
 
-## Worked: confident and wrong
+## Resolvido: confiante e errado
 
-Take true label 1, prediction 0.1:
-1. Score it: $\text{CE} = -\log 0.1 \approx 2.30$, ten times the cost of predicting 0.8.
-2. Push to 0.01 and the cost doubles again to about 4.61; as $\hat{y} \to 0$ the loss grows without bound.
-3. Compare MSE on the same pair: $(0.1-1)^2 = 0.81$, bounded no matter how confident the error.
+Tome o rótulo verdadeiro 1 e a previsão 0,1:
+1. Calcule: $\text{CE} = -\log 0,1 \approx 2,30$, dez vezes o custo de prever 0,8.
+2. Reduza para 0,01 e o custo dobra novamente para cerca de 4,61; conforme $\hat{y} \to 0$, a perda cresce sem limite.
+3. Compare com o EQM no mesmo par: $(0,1-1)^2 = 0,81$, limitado por mais confiante que seja o erro.
 
-So cross-entropy punishes confident mistakes far harder than squared error, which is why classification trains on it: probabilities, not distances.
+Assim, a entropia cruzada pune erros confiantes muito mais severamente do que o erro quadrático, e é por isso que a classificação treina com ela: probabilidades, não distâncias.
 
-## When cross-entropy misleads
+## Quando a entropia cruzada engana
 
-On noisy or mislabeled data the unbounded penalty chases bad labels: one flipped label with prediction 0.99 pays about 4.61 and drags the boundary. Label smoothing or noise-robust losses cap that pull, use cross-entropy where labels are trusted.
+Em dados ruidosos ou mal rotulados, a penalidade sem limite persegue rótulos ruins: um rótulo invertido com previsão 0,99 paga cerca de 4,61 e arrasta a fronteira. A suavização de rótulos ou perdas robustas a ruído limitam essa atração; use a entropia cruzada quando os rótulos forem confiáveis.

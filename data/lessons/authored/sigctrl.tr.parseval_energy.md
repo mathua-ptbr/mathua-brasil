@@ -1,39 +1,39 @@
-# Parseval and Plancherel energy conservation
+# Conservação de energia de Parseval e Plancherel
 
-Parseval and Plancherel identities state that orthogonal transforms preserve energy, so total signal energy can be computed in either the time or frequency domain. The normalization factor depends on the transform convention. Checking that factor catches factor-of-$N$ and factor-of-$2\pi$ errors in spectral calculations.
+As identidades de Parseval e Plancherel afirmam que transformadas ortogonais preservam a energia, de modo que a energia total do sinal pode ser calculada tanto no domínio do tempo quanto no domínio da frequência. O fator de normalização depende da convenção da transformada. Verificar esse fator evita erros de fator de $N$ e de fator de $2\pi$ em cálculos espectrais.
 
-## Definition
+## Definição
 
-For a length-$N$ sequence with DFT $X[k]$, Parseval's relation is $\sum_{n=0}^{N-1}|x[n]|^2=\frac{1}{N}\sum_{k=0}^{N-1}|X[k]|^2$. For a continuous-time signal with transform $X(\omega)$ using angular frequency, Plancherel's theorem is $\int_{-\infty}^{\infty}|x(t)|^2\,dt=\frac{1}{2\pi}\int_{-\infty}^{\infty}|X(\omega)|^2\,d\omega$. For a periodic discrete-time signal with frequency components at distinct harmonic frequencies, total average power equals the sum of mean-square powers of each orthogonal component.
+Para uma sequência de comprimento $N$ com DFT $X[k]$, a relação de Parseval é $\sum_{n=0}^{N-1}|x[n]|^2=\frac{1}{N}\sum_{k=0}^{N-1}|X[k]|^2$. Para um sinal de tempo contínuo com transformada $X(\omega)$ usando frequência angular, o teorema de Plancherel é $\int_{-\infty}^{\infty}|x(t)|^2\,dt=\frac{1}{2\pi}\int_{-\infty}^{\infty}|X(\omega)|^2\,d\omega$. Para um sinal periódico de tempo discreto com componentes de frequência em frequências harmônicas distintas, a potência média total é igual à soma das potências médias quadráticas de cada componente ortogonal.
 
-## DFT energy identity
+## Identidade de energia da DFT
 
-If an $N$-point DFT has magnitude $A$ in exactly $M$ bins and zero in all others, then the frequency-domain energy numerator is $MA^2$. Dividing by $N$ gives the time-domain energy $MA^2/N$. The $1/N$ factor arises because the DFT basis vectors each have squared norm $N$. Doubling the number of active bins doubles the time-domain energy if bin magnitude is held fixed.
+Se uma DFT de $N$ pontos tem magnitude $A$ em exatamente $M$ bins e zero em todos os outros, então o numerador da energia no domínio da frequência é $MA^2$. Dividindo por $N$, obtém-se a energia no domínio do tempo $MA^2/N$. O fator $1/N$ surge porque cada vetor da base da DFT tem norma ao quadrado igual a $N$. Dobrar o número de bins ativos dobra a energia no domínio do tempo se a magnitude dos bins for mantida fixa.
 
-## Plancherel for continuous-time signals
+## Plancherel para sinais de tempo contínuo
 
-For a two-sided exponential $x(t)=Ae^{-a|t|}$ with $a>0$, the squared magnitude is $A^2e^{-2a|t|}$ and direct time integration gives energy $2\int_0^{\infty}A^2e^{-2at}\,dt=A^2/a$. Plancherel's theorem gives the same number after integrating $|X(\omega)|^2=4A^2a^2/(a^2+\omega^2)^2$ with the $1/(2\pi)$ factor. The equality requires square integrability so both integrals converge.
+Para uma exponencial bilateral $x(t)=Ae^{-a|t|}$ com $a>0$, o quadrado da magnitude é $A^2e^{-2a|t|}$ e a integração direta no tempo fornece a energia $2\int_0^{\infty}A^2e^{-2at}\,dt=A^2/a$. O teorema de Plancherel fornece o mesmo número após integrar $|X(\omega)|^2=4A^2a^2/(a^2+\omega^2)^2$ com o fator $1/(2\pi)$. A igualdade exige integrabilidade quadrática para que ambas as integrais convirjam.
 
-## Power of orthogonal sinusoids
+## Potência de senoides ortogonais
 
-For a periodic sequence $x[n]=A\cos(\Omega n)+B\sin(\Omega n)$ with $0<\Omega<\pi$, the cosine and sine are orthogonal over a period and each has mean square $1/2$. The average power is therefore $(A^2+B^2)/2$. This is the periodic-signal form of Parseval: power equals the sum of squared amplitudes of the Fourier series components divided by two for real sinusoids.
+Para uma sequência periódica $x[n]=A\cos(\Omega n)+B\sin(\Omega n)$ com $0<\Omega<\pi$, o cosseno e o seno são ortogonais ao longo de um período e cada um tem média quadrática $1/2$. A potência média é, portanto, $(A^2+B^2)/2$. Esta é a forma de Parseval para sinais periódicos: a potência é igual à soma dos quadrados das amplitudes das componentes da série de Fourier dividida por dois para senoides reais.
 
-## Derivation
+## Dedução
 
-Expand $\sum_n|x[n]|^2$ using the inverse DFT $x[n]=\frac{1}{N}\sum_k X[k]e^{j2\pi kn/N}$. The double sum contains $\frac{1}{N^2}\sum_{n}e^{j2\pi(k-m)n/N}$, which equals $1/N$ when $k=m$ and zero otherwise by orthogonality of roots of unity. This collapses the double sum to $\frac{1}{N}\sum_k|X[k]|^2$. For continuous time, the analogous orthogonality of $e^{j\omega t}$ is written with the Plancherel measure $d\omega/(2\pi)$, which accounts for the prefactor.
+Expanda $\sum_n|x[n]|^2$ usando a DFT inversa $x[n]=\frac{1}{N}\sum_k X[k]e^{j2\pi kn/N}$. A soma dupla contém $\frac{1}{N^2}\sum_{n}e^{j2\pi(k-m)n/N}$, que é igual a $1/N$ quando $k=m$ e zero caso contrário, pela ortogonalidade das raízes da unidade. Isso reduz a soma dupla a $\frac{1}{N}\sum_k|X[k]|^2$. Para tempo contínuo, a ortogonalidade análoga de $e^{j\omega t}$ é escrita com a medida de Plancherel $d\omega/(2\pi)$, o que explica o prefator.
 
-## Worked example
+## Exemplo resolvido
 
-Take an $N=4$ DFT whose magnitude is 3 in exactly two bins and zero elsewhere. Parseval gives time energy $2\times3^2/4=18/4=4.5$. For $x(t)=5e^{-2|t|}$, the time-domain energy is $5^2/2=12.5$. For $x[n]=3\cos(\Omega n)+4\sin(\Omega n)$, the average power is $(3^2+4^2)/2=25/2=12.5$.
+Considere uma DFT de $N=4$ cuja magnitude é 3 em exatamente dois bins e zero nos demais. Parseval fornece a energia no tempo $2\times3^2/4=18/4=4,5$. Para $x(t)=5e^{-2|t|}$, a energia no domínio do tempo é $5^2/2=12,5$. Para $x[n]=3\cos(\Omega n)+4\sin(\Omega n)$, a potência média é $(3^2+4^2)/2=25/2=12,5$.
 
-## Counterexample
+## Contraexemplo
 
-If one omits the $1/N$ factor in the DFT identity for the first example, the computed energy becomes $2\times9=18$ instead of 4.5, off by a factor of four. The missing factor is not optional bookkeeping: the four-point DFT basis vectors have norm squared four, so the frequency-domain sum measures energy times $N$ before normalization.
+Se alguém omitir o fator $1/N$ na identidade da DFT para o primeiro exemplo, a energia calculada passa a ser $2\times9=18$ em vez de 4,5, com erro de um fator de quatro. O fator ausente não é uma contabilidade opcional: os vetores da base da DFT de quatro pontos têm norma ao quadrado igual a quatro, de modo que a soma no domínio da frequência mede a energia multiplicada por $N$ antes da normalização.
 
-### Common mistake
+### Erro comum
 
-The usual mistakes are mixing the $1/N$ normalization of the DFT with the $1/(2\pi)$ factor of the continuous transform and using one-sided spectra without multiplying by two appropriately. For periodic real sinusoids, another common error is to use amplitude squared instead of one half amplitude squared for the mean square of a full-period cosine or sine.
+Os erros usuais são misturar a normalização $1/N$ da DFT com o fator $1/(2\pi)$ da transformada contínua e usar espectros unilaterais sem multiplicar por dois de forma adequada. Para senoides reais periódicas, outro erro comum é usar a amplitude ao quadrado em vez de metade da amplitude ao quadrado para a média quadrática de um cosseno ou seno de período completo.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Discrete Fourier transform and circular convolution and Inner products. It prepares Autocorrelation and Wiener-Khinchin power spectral density and Short-time Fourier transform and time-frequency resolution.
+Esta aula se apoia em Transformada discreta de Fourier e convolução circular e Produtos internos. Ela prepara para Autocorrelação e densidade espectral de potência de Wiener-Khinchin e Transformada de Fourier de curto tempo e resolução tempo-frequência.

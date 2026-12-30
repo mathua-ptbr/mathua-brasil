@@ -1,29 +1,29 @@
 [
   {
-    "label": "Separable product states versus entangled Bell states",
-    "section": "Separable product states versus entangled Bell states",
+    "label": "Estados produto separáveis versus estados de Bell emaranhados",
+    "section": "Estados produto separáveis versus estados de Bell emaranhados",
     "subgoals": [
-      "Test separability of a two-qubit pure state using the determinant criterion c_00 c_11 - c_01 c_10 = 0",
-      "Compute concurrence C = 2|c_00 c_11 - c_01 c_10| and identify maximally entangled Bell states (C = 1)",
-      "Compute joint computational-basis measurement probabilities for entangled superpositions"
+      "Testar a separabilidade de um estado puro de dois qubits usando o critério do determinante c_00 c_11 - c_01 c_10 = 0",
+      "Calcular a concorrência C = 2|c_00 c_11 - c_01 c_10| e identificar estados de Bell maximamente emaranhados (C = 1)",
+      "Calcular as probabilidades de medição conjunta na base computacional para superposições emaranhadas"
     ]
   },
   {
-    "label": "Singlet spin correlations and reduced density matrices",
-    "section": "Singlet spin correlations and reduced density matrices",
+    "label": "Correlações de spin do singleto e matrizes densidade reduzidas",
+    "section": "Correlações de spin do singleto e matrizes densidade reduzidas",
     "subgoals": [
-      "Evaluate singlet spin correlation E(a, b) = -cos(theta) and same/opposite outcome probabilities sin^2(theta/2) and cos^2(theta/2)",
-      "Compute reduced density matrix rho_A = Tr_B(|Psi><Psi|) and subsystem purity Tr(rho_A^2) in [1/2, 1]",
-      "Verify that local marginal probabilities on Alice's subsystem are independent of Bob's measurement axis"
+      "Calcular a correlação de spin do singleto E(a, b) = -cos(theta) e as probabilidades de resultados iguais/opostos sin^2(theta/2) e cos^2(theta/2)",
+      "Calcular a matriz densidade reduzida rho_A = Tr_B(|Psi><Psi|) e a pureza do subsistema Tr(rho_A^2) em [1/2, 1]",
+      "Verificar que as probabilidades marginais locais no subsistema de Alice são independentes do eixo de medição de Bob"
     ]
   },
   {
-    "label": "CHSH inequality and Tsirelson quantum bound",
-    "section": "CHSH inequality and Tsirelson quantum bound",
+    "label": "Desigualdade CHSH e o limite quântico de Tsirelson",
+    "section": "Desigualdade CHSH e limite quântico de Tsirelson",
     "subgoals": [
-      "Evaluate the CHSH parameter S = E(a, b) - E(a, b') + E(a', b) + E(a', b') for arbitrary coplanar detector angles",
-      "Compare quantum |S| against the local hidden-variable bound 2 and Tsirelson maximum 2 sqrt(2)",
-      "Compute Werner-state visibility threshold p > 1/sqrt(2) needed to violate the CHSH inequality under noise"
+      "Calcular o parâmetro CHSH S = E(a, b) - E(a, b') + E(a', b) + E(a', b') para ângulos de detector coplanares arbitrários",
+      "Comparar o valor quântico |S| com o limite de variáveis ocultas locais 2 e o máximo de Tsirelson 2 sqrt(2)",
+      "Calcular o limiar de visibilidade p > 1/sqrt(2) do estado de Werner necessário para violar a desigualdade CHSH sob ruído"
     ]
   }
 ]

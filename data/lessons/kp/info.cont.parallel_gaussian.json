@@ -1,29 +1,29 @@
 [
   {
-    "label": "Parallel Gaussian channels and total power constraint",
-    "section": "Parallel Gaussian channels and total power constraint",
+    "label": "Canais gaussianos paralelos e restrição de potência total",
+    "section": "Canais gaussianos paralelos e restrição de potência total",
     "subgoals": [
-      "State the definition and hypotheses for Parallel Gaussian channels and total power constraint",
-      "Work through the derivation or bound in Parallel Gaussian channels and total power constraint",
-      "Apply Parallel Gaussian channels and total power constraint to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para canais gaussianos paralelos e restrição de potência total",
+      "Desenvolver a dedução ou o limitante em canais gaussianos paralelos e restrição de potência total",
+      "Aplicar canais gaussianos paralelos e restrição de potência total a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Water-filling allocation",
-    "section": "Water-filling allocation",
+    "label": "Alocação por preenchimento de água",
+    "section": "Alocação por preenchimento por água",
     "subgoals": [
-      "State the definition and hypotheses for Water-filling allocation",
-      "Work through the derivation or bound in Water-filling allocation",
-      "Apply Water-filling allocation to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a alocação por preenchimento de água",
+      "Desenvolver a dedução ou o limitante na alocação por preenchimento de água",
+      "Aplicar a alocação por preenchimento de água a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Capacity of parallel channels",
-    "section": "Capacity of parallel channels",
+    "label": "Capacidade de canais paralelos",
+    "section": "Capacidade dos canais paralelos",
     "subgoals": [
-      "State the definition and hypotheses for Capacity of parallel channels",
-      "Work through the derivation or bound in Capacity of parallel channels",
-      "Apply Capacity of parallel channels to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a capacidade de canais paralelos",
+      "Desenvolver a dedução ou o limitante na capacidade de canais paralelos",
+      "Aplicar a capacidade de canais paralelos a um exemplo finito concreto"
     ]
   }
 ]

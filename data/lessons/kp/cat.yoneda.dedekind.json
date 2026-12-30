@@ -1,29 +1,29 @@
 [
   {
-    "label": "MacNeille completion and finite lattices",
-    "section": "MacNeille completion and finite lattices",
+    "label": "Completamento de MacNeille e reticulados finitos",
+    "section": "Completamento de MacNeille e reticulados finitos",
     "subgoals": [
-      "State the definition and hypotheses in macneille completion and finite lattices",
-      "Compute the finite count or construction in macneille completion and finite lattices",
-      "Test a boundary case or counterexample for macneille completion and finite lattices"
+      "Enunciar a definição e as hipóteses em completamento de MacNeille e reticulados finitos",
+      "Calcular a contagem finita ou a construção em completamento de MacNeille e reticulados finitos",
+      "Testar um caso limite ou contraexemplo em completamento de MacNeille e reticulados finitos"
     ]
   },
   {
-    "label": "Boolean lattices and cuts",
-    "section": "Boolean lattices and cuts",
+    "label": "Reticulados booleanos e cortes",
+    "section": "Reticulados booleanos e cortes",
     "subgoals": [
-      "State the definition and hypotheses in boolean lattices and cuts",
-      "Compute the finite count or construction in boolean lattices and cuts",
-      "Test a boundary case or counterexample for boolean lattices and cuts"
+      "Enunciar a definição e as hipóteses em reticulados booleanos e cortes",
+      "Calcular a contagem finita ou a construção em reticulados booleanos e cortes",
+      "Testar um caso limite ou contraexemplo em reticulados booleanos e cortes"
     ]
   },
   {
-    "label": "Principal and proper cuts",
-    "section": "Principal and proper cuts",
+    "label": "Cortes principais e próprios",
+    "section": "Cortes principais e próprios",
     "subgoals": [
-      "State the definition and hypotheses in principal and proper cuts",
-      "Compute the finite count or construction in principal and proper cuts",
-      "Test a boundary case or counterexample for principal and proper cuts"
+      "Enunciar a definição e as hipóteses em cortes principais e próprios",
+      "Calcular a contagem finita ou a construção em cortes principais e próprios",
+      "Testar um caso limite ou contraexemplo em cortes principais e próprios"
     ]
   }
 ]

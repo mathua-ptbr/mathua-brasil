@@ -1,29 +1,29 @@
 [
   {
-    "label": "Free vector spaces and forgetful functor",
-    "section": "Free vector spaces and forgetful functor",
+    "label": "Espaços vetoriais livres e funtor de esquecimento",
+    "section": "Espaços vetoriais livres e funtor esquecido",
     "subgoals": [
-      "State the definition and hypotheses in free vector spaces and forgetful functor",
-      "Compute the finite count or construction in free vector spaces and forgetful functor",
-      "Test a boundary case or counterexample for free vector spaces and forgetful functor"
+      "Enunciar a definição e as hipóteses em espaços vetoriais livres e funtor de esquecimento",
+      "Calcular a contagem finita ou a construção em espaços vetoriais livres e funtor de esquecimento",
+      "Testar um caso limite ou contraexemplo para espaços vetoriais livres e funtor de esquecimento"
     ]
   },
   {
-    "label": "Linear maps from a free vector space",
-    "section": "Linear maps from a free vector space",
+    "label": "Aplicações lineares a partir de um espaço vetorial livre",
+    "section": "Aplicações lineares a partir de um espaço vetorial livre",
     "subgoals": [
-      "State the definition and hypotheses in linear maps from a free vector space",
-      "Compute the finite count or construction in linear maps from a free vector space",
-      "Test a boundary case or counterexample for linear maps from a free vector space"
+      "Enunciar a definição e as hipóteses em aplicações lineares a partir de um espaço vetorial livre",
+      "Calcular a contagem finita ou a construção em aplicações lineares a partir de um espaço vetorial livre",
+      "Testar um caso limite ou contraexemplo para aplicações lineares a partir de um espaço vetorial livre"
     ]
   },
   {
-    "label": "Nonzero elements and the unit",
-    "section": "Nonzero elements and the unit",
+    "label": "Elementos não nulos e a unidade",
+    "section": "Elementos não nulos e a unidade",
     "subgoals": [
-      "State the definition and hypotheses in nonzero elements and the unit",
-      "Compute the finite count or construction in nonzero elements and the unit",
-      "Test a boundary case or counterexample for nonzero elements and the unit"
+      "Enunciar a definição e as hipóteses em elementos não nulos e a unidade",
+      "Calcular a contagem finita ou a construção em elementos não nulos e a unidade",
+      "Testar um caso limite ou contraexemplo para elementos não nulos e a unidade"
     ]
   }
 ]

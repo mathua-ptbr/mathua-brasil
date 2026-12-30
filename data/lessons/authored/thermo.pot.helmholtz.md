@@ -1,54 +1,54 @@
-# Helmholtz free energy and constant-T equilibrium
+# Energia livre de Helmholtz e equilíbrio a T constante
 
-Laboratory systems rarely sit in perfect thermal isolation; instead they exchange heat with a surrounding bath at fixed temperature $T$. Controlling $T$ rather than entropy $S$ transforms the internal energy minimum principle into minimization of the **Helmholtz free energy** $F = U - TS$. Physically, $F$ balances the drive toward low energy against the drive toward high entropy and its decrease bounds the maximum mechanical work extractable at constant temperature.
+Sistemas de laboratório raramente se encontram em isolamento térmico perfeito; em vez disso, trocam calor com um banho ao redor a temperatura fixa $T$. Controlar $T$ em vez da entropia $S$ transforma o princípio de mínimo da energia interna na minimização da **energia livre de Helmholtz** $F = U - TS$. Fisicamente, $F$ equilibra a tendência a baixa energia com a tendência a alta entropia, e sua diminuição limita o trabalho mecânico máximo extraível a temperatura constante.
 
-## Helmholtz free energy F = U - TS
+## Energia livre de Helmholtz F = U - TS
 
-Replacing the natural variable $S$ of $U(S, V, N)$ with its conjugate $T = (\partial U/\partial S)_V$ via a Legendre transform defines the Helmholtz free energy:
+Substituir a variável natural $S$ de $U(S, V, N)$ por sua conjugada $T = (\partial U/\partial S)_V$ por meio de uma transformada de Legendre define a energia livre de Helmholtz:
 $$F = U - TS, \qquad \Delta F_T = \Delta U - T\Delta S.$$
-For any spontaneous process at fixed $T$, $V$ and $N$, $\Delta F \le 0$, reaching a minimum at equilibrium.
+Para qualquer processo espontâneo a $T$, $V$ e $N$ fixos, $\Delta F \le 0$, atingindo um mínimo no equilíbrio.
 
-## Maximum isothermal work from Delta F
+## Trabalho isotérmico máximo a partir de Delta F
 
-For a system in contact with a single thermal reservoir at temperature $T$, the total mechanical work done by the system cannot exceed the decrease in its Helmholtz free energy:
+Para um sistema em contato com um único reservatório térmico à temperatura $T$, o trabalho mecânico total realizado pelo sistema não pode exceder a diminuição de sua energia livre de Helmholtz:
 $$W \le -\Delta F, \qquad W_{\max} = -\Delta F = T\Delta S - \Delta U.$$
-For an ideal gas expanding isothermally from $V_1$ to $V_2$, $\Delta U = 0$ and $\Delta S = nR\ln(V_2/V_1)$, so $\Delta F = -nRT\ln(V_2/V_1)$ and $W_{\max} = nRT\ln(V_2/V_1)$.
+Para um gás ideal expandindo-se isotermicamente de $V_1$ a $V_2$, $\Delta U = 0$ e $\Delta S = nR\ln(V_2/V_1)$, logo $\Delta F = -nRT\ln(V_2/V_1)$ e $W_{\max} = nRT\ln(V_2/V_1)$.
 
-## Pressure and entropy from partial derivatives of F
+## Pressão e entropia a partir das derivadas parciais de F
 
-Taking the differential of $F = U - TS$ and substituting $dU = T\,dS - P\,dV + \mu\,dN$ yields
+Tomando a diferencial de $F = U - TS$ e substituindo $dU = T\,dS - P\,dV + \mu\,dN$, obtém-se
 $$dF = -S\,dT - P\,dV + \mu\,dN.$$
-Hence the equation of state, entropy and chemical potential follow immediately as first partial derivatives:
+Assim, a equação de estado, a entropia e o potencial químico seguem imediatamente como primeiras derivadas parciais:
 $$S = -\left(\frac{\partial F}{\partial T}\right)_{V,N}, \qquad P = -\left(\frac{\partial F}{\partial V}\right)_{T,N}, \qquad \mu = \left(\frac{\partial F}{\partial N}\right)_{T,V}.$$
 
-## Definition
+## Definição
 
-**Helmholtz free energy** $F = U - TS$ is an extensive thermodynamic potential with SI unit joule ($\text{J}$; dimension $\text{M L}^2\text{T}^{-2}$) and natural variables $(T, V, N)$. Its differential $dF = -S\,dT - P\,dV + \mu\,dN$ uses the standard work sign convention $W = \int P\,dV$ and $\Delta U = Q - W$.
+A **energia livre de Helmholtz** $F = U - TS$ é um potencial termodinâmico extensivo com unidade SI joule ($\text{J}$; dimensão $\text{M L}^2\text{T}^{-2}$) e variáveis naturais $(T, V, N)$. Sua diferencial $dF = -S\,dT - P\,dV + \mu\,dN$ usa a convenção padrão de sinal para o trabalho $W = \int P\,dV$ e $\Delta U = Q - W$.
 
-## Derivation
+## Dedução
 
-Consider a closed system in diathermal contact with a heat reservoir at fixed temperature $T$. The total entropy change of system plus reservoir satisfies $\Delta S_{\text{tot}} = \Delta S - Q/T \ge 0$, where $Q$ is the heat entering the system. Thus $Q \le T\Delta S$. Substituting $Q = \Delta U + W$ from the first law yields
+Considere um sistema fechado em contato diatérmico com um reservatório térmico à temperatura fixa $T$. A variação de entropia total do sistema mais o reservatório satisfaz $\Delta S_{\text{tot}} = \Delta S - Q/T \ge 0$, em que $Q$ é o calor que entra no sistema. Assim, $Q \le T\Delta S$. Substituindo $Q = \Delta U + W$ da primeira lei, obtém-se
 $$\Delta U + W \le T\Delta S \implies W \le -(\Delta U - T\Delta S) = -\Delta F.$$
-At constant volume with no non-expansion work ($W = 0$), this reduces to $\Delta F \le 0$. Meanwhile, differentiating $F = U - TS$ gives $dF = dU - T\,dS - S\,dT = (T\,dS - P\,dV + \mu\,dN) - T\,dS - S\,dT = -S\,dT - P\,dV + \mu\,dN$.
+A volume constante e sem trabalho de não expansão ($W = 0$), isso se reduz a $\Delta F \le 0$. Enquanto isso, diferenciando $F = U - TS$, obtém-se $dF = dU - T\,dS - S\,dT = (T\,dS - P\,dV + \mu\,dN) - T\,dS - S\,dT = -S\,dT - P\,dV + \mu\,dN$.
 
-## Worked example
+## Exemplo resolvido
 
-At fixed $T = 300\text{ K}$, a chemical process in a rigid vessel has $\Delta U = -12.0\text{ kJ}$ and $\Delta S = -30.0\text{ J/K}$. Compute $\Delta F$ and determine whether the process is spontaneous and also evaluate $W_{\max}$ if $n = 2.0\text{ mol}$ of ideal gas expands isothermally from $V_1 = 0.010\text{ m}^3$ to $V_2 = 0.030\text{ m}^3$ at $300\text{ K}$.
+A $T = 300\text{ K}$ fixos, um processo químico em um recipiente rígido tem $\Delta U = -12,0\text{ kJ}$ e $\Delta S = -30,0\text{ J/K}$. Calcule $\Delta F$ e determine se o processo é espontâneo, e também avalie $W_{\max}$ se $n = 2,0\text{ mol}$ de gás ideal se expande isotermicamente de $V_1 = 0,010\text{ m}^3$ a $V_2 = 0,030\text{ m}^3$ a $300\text{ K}$.
 
-For the rigid-vessel process:
-$$\Delta F = \Delta U - T\Delta S = -12\,000\text{ J} - (300\text{ K})(-30.0\text{ J/K}) = -12\,000 + 9000 = -3000\text{ J} = -3.0\text{ kJ}.$$
-Since $\Delta F < 0$, the process is spontaneous at $300\text{ K}$. For the isothermal expansion ($\ln 3 \approx 1.0986$):
-$$W_{\max} = -\Delta F = nRT\ln(V_2/V_1) = 2.0 \times 8.314 \times 300 \times 1.0986 = 5480\text{ J}.$$
-Dimensional check: $\text{K}\cdot(\text{J/K}) = \text{J}$.
+Para o processo no recipiente rígido:
+$$\Delta F = \Delta U - T\Delta S = -12\,000\text{ J} - (300\text{ K})(-30,0\text{ J/K}) = -12\,000 + 9000 = -3000\text{ J} = -3,0\text{ kJ}.$$
+Como $\Delta F < 0$, o processo é espontâneo a $300\text{ K}$. Para a expansão isotérmica ($\ln 3 \approx 1,0986$):
+$$W_{\max} = -\Delta F = nRT\ln(V_2/V_1) = 2,0 \times 8,314 \times 300 \times 1,0986 = 5480\text{ J}.$$
+Verificação dimensional: $\text{K}\cdot(\text{J/K}) = \text{J}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-In the zero-temperature limit $T \to 0\text{ K}$, the entropic term $TS$ vanishes and $F \to U$, so equilibrium minimizes internal energy alone. In the high-temperature limit $T \to \infty$, $-TS$ dominates over $U$ and equilibrium favors high-entropy disordered states. Note that $\Delta F \le 0$ governs spontaneity specifically at constant $(T, V)$; if pressure rather than volume is held constant, Gibbs free energy $G$ must be minimized instead.
+No limite de temperatura zero $T \to 0\text{ K}$, o termo entrópico $TS$ se anula e $F \to U$, de modo que o equilíbrio minimiza apenas a energia interna. No limite de alta temperatura $T \to \infty$, o termo $-TS$ domina sobre $U$ e o equilíbrio favorece estados desordenados de alta entropia. Observe que $\Delta F \le 0$ rege a espontaneidade especificamente a $(T, V)$ constantes; se a pressão, e não o volume, for mantida constante, deve-se minimizar a energia livre de Gibbs $G$.
 
-### Common mistake
+### Erro comum
 
-Assuming that a negative $\Delta S$ makes a process impossible at constant $T$ ignores heat released to the reservoir: as long as $\Delta U < T\Delta S$ (exothermic enough that $\Delta F < 0$), the reservoir's entropy gain exceeds the system's entropy drop and total entropy still increases.
+Supor que um $\Delta S$ negativo torna um processo impossível a $T$ constante ignora o calor liberado para o reservatório: desde que $\Delta U < T\Delta S$ (suficientemente exotérmico para que $\Delta F < 0$), o ganho de entropia do reservatório supera a queda de entropia do sistema e a entropia total ainda aumenta.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Fundamental thermodynamic identity and The Legendre transform. It underpins Gibbs free energy and constant-T-P equilibrium and Canonical ensemble and Boltzmann weights.
+Esta aula se baseia na Identidade termodinâmica fundamental e na Transformada de Legendre. Ela fundamenta a Energia livre de Gibbs e o equilíbrio a T-P constantes e o Ensemble canônico e pesos de Boltzmann.

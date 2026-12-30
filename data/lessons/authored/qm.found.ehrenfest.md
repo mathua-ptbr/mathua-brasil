@@ -1,43 +1,43 @@
-# Expectation values and Ehrenfest's theorem
+# Valores esperados e o teorema de Ehrenfest
 
-Single quantum measurements return random eigenvalues governed by the Born rule, yet averaging over many identically prepared copies yields deterministic expectation values. In 1927 Paul Ehrenfest proved that quantum averages $\langle x\rangle$ and $\langle p\rangle$ obey equations of motion mirroring Hamilton's and Newton's laws: $\mathrm{d}\langle x\rangle/\mathrm{d}t = \langle p\rangle/m$ and $\mathrm{d}\langle p\rangle/\mathrm{d}t = -\langle V'(x)\rangle$. Ehrenfest's theorem shows how Newtonian trajectories emerge for narrow wave packets and pinpoints when anharmonic potentials produce quantum departures.
+Medições quânticas individuais retornam autovalores aleatórios regidos pela regra de Born, mas a média sobre muitas cópias preparadas de forma idêntica produz valores esperados determinísticos. Em 1927, Paul Ehrenfest provou que as médias quânticas $\langle x\rangle$ e $\langle p\rangle$ obedecem a equações de movimento que espelham as leis de Hamilton e de Newton: $\mathrm{d}\langle x\rangle/\mathrm{d}t = \langle p\rangle/m$ e $\mathrm{d}\langle p\rangle/\mathrm{d}t = -\langle V'(x)\rangle$. O teorema de Ehrenfest mostra como trajetórias newtonianas emergem para pacotes de onda estreitos e identifica quando potenciais anarmônicos produzem desvios quânticos.
 
-## Position and momentum expectation values
+## Valores esperados de posição e momento
 
-In position representation, $\langle f(x)\rangle = \int \psi^* f(x)\psi\,\mathrm{d}x$, $\langle p\rangle = \int \psi^*(-i\hbar\,\partial_x\psi)\,\mathrm{d}x$ and $\langle p^2\rangle = -\hbar^2\int \psi^*\partial_x^2\psi\,\mathrm{d}x$. For any real bound wavefunction, integration by parts forces $\langle p\rangle = 0$.
+Na representação de posição, $\langle f(x)\rangle = \int \psi^* f(x)\psi\,\mathrm{d}x$, $\langle p\rangle = \int \psi^*(-i\hbar\,\partial_x\psi)\,\mathrm{d}x$ e $\langle p^2\rangle = -\hbar^2\int \psi^*\partial_x^2\psi\,\mathrm{d}x$. Para qualquer função de onda ligada real, a integração por partes força $\langle p\rangle = 0$.
 
-## Ehrenfest's equations of motion
+## Equações de movimento de Ehrenfest
 
-Differentiating expectation values via the TDSE yields $\mathrm{d}\langle x\rangle/\mathrm{d}t = \langle p\rangle/m$ and $\mathrm{d}\langle p\rangle/\mathrm{d}t = \langle F(x)\rangle = -\langle V'(x)\rangle$. Acceleration tracks the average force $\langle F(x)\rangle$ rather than necessarily the force evaluated at the average position $F(\langle x\rangle)$.
+Derivando os valores esperados via a equação de Schrödinger dependente do tempo, obtém-se $\mathrm{d}\langle x\rangle/\mathrm{d}t = \langle p\rangle/m$ e $\mathrm{d}\langle p\rangle/\mathrm{d}t = \langle F(x)\rangle = -\langle V'(x)\rangle$. A aceleração acompanha a força média $\langle F(x)\rangle$, e não necessariamente a força avaliada na posição média $F(\langle x\rangle)$.
 
-## Virial theorem and stationary averages
+## Teorema do virial e médias estacionárias
 
-In any stationary state, $\mathrm{d}\langle A\rangle/\mathrm{d}t = 0$ for static $\hat{A}$. Setting $\hat{A} = \hat{x}\hat{p}$ gives the quantum virial theorem $2\langle T\rangle = \langle x V'(x)\rangle$. For power-law potentials $V = c x^k$, $\langle T\rangle = \frac{k}{2}\langle V\rangle$ ($\langle T\rangle = \langle V\rangle$ for harmonic; $\langle T\rangle = -\frac{1}{2}\langle V\rangle$ for Coulomb).
+Em qualquer estado estacionário, $\mathrm{d}\langle A\rangle/\mathrm{d}t = 0$ para $\hat{A}$ estático. Tomando $\hat{A} = \hat{x}\hat{p}$, obtém-se o teorema do virial quântico $2\langle T\rangle = \langle x V'(x)\rangle$. Para potenciais de lei de potência $V = c x^k$, $\langle T\rangle = \frac{k}{2}\langle V\rangle$ ($\langle T\rangle = \langle V\rangle$ para o harmônico; $\langle T\rangle = -\frac{1}{2}\langle V\rangle$ para o coulombiano).
 
-## Definition
+## Definição
 
-For normalized $\psi(x,t) \in L^2(\mathbb{R})$, static Hermitian $\hat{A}$ and $\hat{H} = \hat{p}^2/(2m) + V(\hat{x})$, $\langle A\rangle = \langle\psi|\hat{A}|\psi\rangle$ (carrying the unit of $A$) obeys
-$$\frac{\mathrm{d}\langle A\rangle}{\mathrm{d}t} = \frac{1}{i\hbar}\langle[\hat{A}, \hat{H}]\rangle + \left\langle\frac{\partial\hat{A}}{\partial t}\right\rangle, \qquad \frac{\mathrm{d}\langle x\rangle}{\mathrm{d}t} = \frac{\langle p\rangle}{m}, \qquad \frac{\mathrm{d}\langle p\rangle}{\mathrm{d}t} = -\langle V'(x)\rangle, \qquad 2\langle T\rangle = \langle x V'(x)\rangle_{\text{stat}}.$$
+Para $\psi(x,t) \in L^2(\mathbb{R})$ normalizada, $\hat{A}$ hermitiano estático e $\hat{H} = \hat{p}^2/(2m) + V(\hat{x})$, $\langle A\rangle = \langle\psi|\hat{A}|\psi\rangle$ (carregando a unidade de $A$) obedece a
+$$\frac{\mathrm{d}\langle A\rangle}{\mathrm{d}t} = \frac{1}{i\hbar}\langle[\hat{A}, \hat{H}]\rangle + \left\langle\frac{\partial\hat{A}}{\partial t}\right\rangle, \qquad \frac{\mathrm{d}\langle x\rangle}{\mathrm{d}t} = \frac{\langle p\rangle}{m}, \qquad \frac{\mathrm{d}\langle p\rangle}{\mathrm{d}t} = -\langle V'(x)\rangle, \qquad 2\langle T\rangle = \langle x V'(x)\rangle_{\text{est}}.$$
 
-## Derivation
+## Dedução
 
-Differentiating $\langle\psi|\hat{A}|\psi\rangle$ via $i\hbar\partial_t|\psi\rangle = \hat{H}|\psi\rangle$ and $-i\hbar\partial_t\langle\psi| = \langle\psi|\hat{H}$ yields $\frac{\mathrm{d}\langle A\rangle}{\mathrm{d}t} = \frac{1}{i\hbar}\langle[\hat{A}, \hat{H}]\rangle + \langle\partial_t\hat{A}\rangle$. Using $[\hat{x}, \hat{p}^2] = 2i\hbar\hat{p}$ gives $\mathrm{d}\langle x\rangle/\mathrm{d}t = \langle p\rangle/m$; using $[\hat{p}, V(\hat{x})] = -i\hbar V'(\hat{x})$ gives $\mathrm{d}\langle p\rangle/\mathrm{d}t = -\langle V'(\hat{x})\rangle$.
+Derivando $\langle\psi|\hat{A}|\psi\rangle$ via $i\hbar\partial_t|\psi\rangle = \hat{H}|\psi\rangle$ e $-i\hbar\partial_t\langle\psi| = \langle\psi|\hat{H}$, obtém-se $\frac{\mathrm{d}\langle A\rangle}{\mathrm{d}t} = \frac{1}{i\hbar}\langle[\hat{A}, \hat{H}]\rangle + \langle\partial_t\hat{A}\rangle$. Usando $[\hat{x}, \hat{p}^2] = 2i\hbar\hat{p}$, obtém-se $\mathrm{d}\langle x\rangle/\mathrm{d}t = \langle p\rangle/m$; usando $[\hat{p}, V(\hat{x})] = -i\hbar V'(\hat{x})$, obtém-se $\mathrm{d}\langle p\rangle/\mathrm{d}t = -\langle V'(\hat{x})\rangle$.
 
-## Worked example
+## Exemplo resolvido
 
-A particle ($m = 2.0\,\mathrm{kg}$) in $V(x) = \frac{1}{2}kx^2$ ($k = 50\,\mathrm{N/m}$) starts at $\langle x\rangle_0 = 0.40\,\mathrm{m}$, $\langle p\rangle_0 = 0$. Separately, a stationary state in $V = c x^4$ has $E = 15.0\,\mathrm{eV}$. Find $\langle x\rangle(\pi/15)$ and quartic $\langle T\rangle, \langle V\rangle$.
+Uma partícula ($m = 2,0\,\mathrm{kg}$) em $V(x) = \frac{1}{2}kx^2$ ($k = 50\,\mathrm{N/m}$) parte de $\langle x\rangle_0 = 0,40\,\mathrm{m}$, $\langle p\rangle_0 = 0$. Separadamente, um estado estacionário em $V = c x^4$ tem $E = 15,0\,\mathrm{eV}$. Encontre $\langle x\rangle(\pi/15)$ e, para o quártico, $\langle T\rangle, \langle V\rangle$.
 
-1. Harmonic ($\omega = \sqrt{50/2} = 5.0\,\mathrm{rad/s}$): linear $V'(x) = kx$ makes $\langle x\rangle(t) = 0.40\cos(5t)$, so $\langle x\rangle(\pi/15) = 0.40\cos(\pi/3) = 0.20\,\mathrm{m}$.
-2. Quartic virial ($k = 4$): $\langle T\rangle = 2\langle V\rangle$ and $\langle T\rangle + \langle V\rangle = 15.0\,\mathrm{eV} \implies \langle V\rangle = 5.0\,\mathrm{eV}$, $\langle T\rangle = 10.0\,\mathrm{eV}$.
+1. Harmônico ($\omega = \sqrt{50/2} = 5,0\,\mathrm{rad/s}$): o $V'(x) = kx$ linear faz $\langle x\rangle(t) = 0,40\cos(5t)$, logo $\langle x\rangle(\pi/15) = 0,40\cos(\pi/3) = 0,20\,\mathrm{m}$.
+2. Virial quártico ($k = 4$): $\langle T\rangle = 2\langle V\rangle$ e $\langle T\rangle + \langle V\rangle = 15,0\,\mathrm{eV} \implies \langle V\rangle = 5,0\,\mathrm{eV}$, $\langle T\rangle = 10,0\,\mathrm{eV}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-For any quadratic potential, $\langle V'(x)\rangle = V'(\langle x\rangle)$ holds identically for every packet width. For anharmonic $V$ ($V''' \neq 0$), $\langle V'(x)\rangle \approx V'(\langle x\rangle) + \frac{1}{2}\sigma_x^2 V'''(\langle x\rangle)$ restricts classical motion to narrow packets.
+Para qualquer potencial quadrático, $\langle V'(x)\rangle = V'(\langle x\rangle)$ vale identicamente para toda largura de pacote. Para $V$ anarmônico ($V''' \neq 0$), $\langle V'(x)\rangle \approx V'(\langle x\rangle) + \frac{1}{2}\sigma_x^2 V'''(\langle x\rangle)$ restringe o movimento clássico a pacotes estreitos.
 
-### Common mistake
+### Erro comum
 
-Students often think Ehrenfest's theorem proves $m\,\mathrm{d}^2\langle x\rangle/\mathrm{d}t^2 = F(\langle x\rangle)$ universally. In anharmonic potentials with broad packets, $\langle F(x)\rangle \neq F(\langle x\rangle)$ causes quantum deviations.
+Os estudantes frequentemente pensam que o teorema de Ehrenfest prova $m\,\mathrm{d}^2\langle x\rangle/\mathrm{d}t^2 = F(\langle x\rangle)$ universalmente. Em potenciais anarmônicos com pacotes largos, $\langle F(x)\rangle \neq F(\langle x\rangle)$ causa desvios quânticos.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Stationary states and the time-independent Schrodinger equation and Newton's second law and equation of motion.
+Esta aula se baseia em Estados estacionários e a equação de Schrödinger independente do tempo e na Segunda lei de Newton e equação de movimento.

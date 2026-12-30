@@ -1,29 +1,29 @@
 [
   {
-    "label": "Statement",
-    "section": "Statement",
+    "label": "Enunciado",
+    "section": "Enunciado",
     "subgoals": [
-      "Write the inequality",
-      "Use the directional derivative",
-      "Choose the constant"
+      "Escrever a inequação",
+      "Usar a derivada direcional",
+      "Escolher a constante"
     ]
   },
   {
-    "label": "Backtracking",
-    "section": "Backtracking",
+    "label": "Retrocesso",
+    "section": "Retrocesso",
     "subgoals": [
-      "Start at one",
-      "Shrink by rho",
-      "Count the evaluations"
+      "Começar em um",
+      "Reduzir por rho",
+      "Contar as avaliações"
     ]
   },
   {
-    "label": "Why it suffices",
-    "section": "Why it suffices",
+    "label": "Por que é suficiente",
+    "section": "Por que é suficiente",
     "subgoals": [
-      "Pair with curvature",
-      "Prove convergence",
-      "Prevent increase"
+      "Combinar com a curvatura",
+      "Provar a convergência",
+      "Evitar o aumento"
     ]
   }
 ]

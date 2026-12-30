@@ -1,21 +1,21 @@
-# Toroidal graphs
+# Grafos toroidais
 
-Toroidal graphs embed on a surface with one handle, which admits the complete graph on seven vertices.
+Grafos toroidais se imersam em uma superfície com um alça, que admite o grafo completo com sete vértices.
 
-## The surface
+## A superfície
 
-The torus is orientable with genus one, so an embedding of a connected graph satisfies \(n-m+f=0\). A graph that embeds there is toroidal, and every planar graph is toroidal.
+O toro é orientável com gênero um, então uma imersão de um grafo conexo satisfaz \(n-m+f=0\). Um grafo que se imersa ali é toroidal, e todo grafo planar é toroidal.
 
-## Edge bound
+## Limite de arestas
 
-A simple toroidal graph on \(n\ge 3\) vertices has at most \(3n\) edges. The bound comes from the Euler formula with every face of length at least three.
+Um grafo toroidal simples com \(n\ge 3\) vértices tem no máximo \(3n\) arestas. O limite vem da fórmula de Euler com cada face de comprimento pelo menos três.
 
-## Complete graphs
+## Grafos completos
 
-The complete graph \(K_7\) embeds on the torus and has \(21=3\cdot 7\) edges, so it meets the edge bound exactly. The complete graph \(K_8\) exceeds the bound and needs a surface of higher genus.
+O grafo completo \(K_7\) se imersa no toro e tem \(21=3\cdot 7\) arestas, então atinge o limite de arestas exatamente. O grafo completo \(K_8\) excede o limite e precisa de uma superfície de gênero maior.
 
-To check your understanding, set the Euler characteristic, bound the face lengths and count the edges of \(K_7\).
+Para verificar seu entendimento, defina a característica de Euler, limite os comprimentos das faces e conte as arestas de \(K_7\).
 
-One handle raises the edge budget from \(3n-6\) to \(3n\), and \(K_7\) spends it completely.
+Uma alça eleva o orçamento de arestas de \(3n-6\) para \(3n\), e \(K_7\) o gasta completamente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,17 +1,17 @@
-# Anatomy of an optimization problem
+# Anatomia de um problema de otimização
 
-An optimization problem names three things before it asks for anything: the quantity to be made small, the variables that may move, and the rules those variables must obey. Writing the three down separately is the whole skill, because most modelling errors are a variable that was never declared or a constraint that was silently dropped.
+Um problema de otimização nomeia três coisas antes de pedir qualquer resultado: a quantidade que deve ser tornada pequena, as variáveis que podem variar e as regras que essas variáveis devem obedecer. Escrever as três separadamente é toda a habilidade, porque a maioria dos erros de modelagem é uma variável que nunca foi declarada ou uma restrição que foi silenciosamente omitida.
 
-## Objective, variables and constraints
+## Objetivo, variáveis e restrições
 
-The objective is a single number computed from the variables, and the solver either minimizes or maximizes it. Variables carry a declared domain, real, non-negative, integer or binary, and that domain is a constraint in its own right. Constraints are equalities or inequalities that every accepted point must satisfy. A model is complete when each symbol in the objective appears in the variable list and each restriction in the sentence appears as a constraint.
+O objetivo é um único número calculado a partir das variáveis, e o solucionador o minimiza ou o maximiza. As variáveis carregam um domínio declarado, real, não negativo, inteiro ou binário, e esse domínio é uma restrição por si só. As restrições são igualdades ou inequações que todo ponto aceito deve satisfazer. Um modelo está completo quando cada símbolo do objetivo aparece na lista de variáveis e cada restrição da frase aparece como uma restrição.
 
-## Classifying a model
+## Classificando um modelo
 
-Classification follows the shape of the objective and the constraints. A linear objective with linear constraints is a linear program. A quadratic objective with linear constraints is a quadratic program. Integer or binary variables make the model discrete. A model with a product of two variables, or a variable in a denominator, is nonlinear. The class decides which algorithm is legitimate, so the label is a claim about structure, not about difficulty.
+A classificação segue a forma do objetivo e das restrições. Um objetivo linear com restrições lineares é um programa linear. Um objetivo quadrático com restrições lineares é um programa quadrático. Variáveis inteiras ou binárias tornam o modelo discreto. Um modelo com um produto de duas variáveis, ou uma variável em um denominador, é não linear. A classe decide qual algoritmo é legítimo, então o rótulo é uma afirmação sobre a estrutura, não sobre a dificuldade.
 
-## Writing an objective from a sentence
+## Escrevendo um objetivo a partir de uma frase
 
-Translate the sentence in stages. Name the decision, assign a symbol and a unit. Write the quantity the sentence wants to reduce or increase as a sum of per-unit contributions. Then write each restriction as an inequality with a direction that matches the wording, at most, at least or exactly. Check the units of every term in the objective and in each constraint, because a mismatch there usually means a missing conversion factor rather than a wrong formula.
+Traduza a frase por etapas. Nomeie a decisão, atribua um símbolo e uma unidade. Escreva a quantidade que a frase quer reduzir ou aumentar como uma soma de contribuições por unidade. Em seguida, escreva cada restrição como uma inequação com um sentido que corresponda ao enunciado, no máximo, no mínimo ou exatamente. Verifique as unidades de cada termo no objetivo e em cada restrição, porque uma incompatibilidade ali geralmente significa um fator de conversão ausente, e não uma fórmula errada.
 
-A model that states the objective, the variable domains and the constraints can be checked by someone else. A model that states only a formula cannot, because the reader has to guess which symbols were free and which rules were intended.
+Um modelo que declara o objetivo, os domínios das variáveis e as restrições pode ser verificado por outra pessoa. Um modelo que declara apenas uma fórmula não pode, porque o leitor precisa adivinhar quais símbolos eram livres e quais regras eram pretendidas.

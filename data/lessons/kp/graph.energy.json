@@ -1,29 +1,29 @@
 [
   {
-    "label": "The definition",
-    "section": "The definition",
+    "label": "A definição",
+    "section": "A definição",
     "subgoals": [
-      "List the eigenvalues",
-      "Take absolute values",
-      "Sum them"
+      "Liste os autovalores",
+      "Tome os valores absolutos",
+      "Some-os"
     ]
   },
   {
-    "label": "Complete graphs",
-    "section": "Complete graphs",
+    "label": "Grafos completos",
+    "section": "Grafos completos",
     "subgoals": [
-      "Find the eigenvalues",
-      "Count the multiplicity",
-      "Add the magnitudes"
+      "Encontre os autovalores",
+      "Conte a multiplicidade",
+      "Some os módulos"
     ]
   },
   {
-    "label": "Bipartite graphs",
-    "section": "Bipartite graphs",
+    "label": "Grafos bipartidos",
+    "section": "Grafos bipartidos",
     "subgoals": [
-      "Use spectral symmetry",
-      "Double the positive part",
-      "Compute the complete bipartite case"
+      "Use a simetria espectral",
+      "Dobre a parte positiva",
+      "Calcule o caso bipartido completo"
     ]
   }
 ]

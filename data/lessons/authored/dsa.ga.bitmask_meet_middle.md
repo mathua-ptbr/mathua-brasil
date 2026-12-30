@@ -1,45 +1,45 @@
-# Meet-in-the-middle and bitmask dynamic programming
+# Meet-in-the-middle e programação dinâmica com bitmask
 
-Splitting n items into two halves cuts exponential subset search from 2^n to O(2^(n/2)), while bitmask DP solves small-n TSP in O(n^2 2^n). This lesson develops Meet-in-the-middle and bitmask dynamic programming by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Dividir n itens em duas metades reduz a busca exponencial por subconjuntos de 2^n para O(2^(n/2)), enquanto a PD com bitmask resolve o TSP para n pequeno em O(n^2 2^n). Esta aula desenvolve Meet-in-the-middle e programação dinâmica com bitmask fixando as definições, com foco nas equações que regem o problema e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Meet-in-the-middle and bitmask dynamic programming: definitions and notation
+## Meet-in-the-middle e programação dinâmica com bitmask: definições e notação
 
-Splitting n items into two halves cuts exponential subset search from 2^n to O(2^(n/2)), while bitmask DP solves small-n TSP in O(n^2 2^n). The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Dividir n itens em duas metades reduz a busca exponencial por subconjuntos de 2^n para O(2^(n/2)), enquanto a PD com bitmask resolve o TSP para n pequeno em O(n^2 2^n). A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típica e $n$ denota uma contagem ou parâmetro finito.
 
-## Meet-in-the-middle and bitmask dynamic programming: core result
+## Meet-in-the-middle e programação dinâmica com bitmask: resultado central
 
-The central claim for Meet-in-the-middle and bitmask dynamic programming is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Splitting n items into two halves cuts exponential subset search from 2^n to O(2^(n/2)), while bitmask DP solves small-n TSP in O(n^2 2^n). The derivation below records the structural reason this works.
+A afirmação central para Meet-in-the-middle e programação dinâmica com bitmask é verificada detalhando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Dividir n itens em duas metades reduz a busca exponencial por subconjuntos de 2^n para O(2^(n/2)), enquanto a PD com bitmask resolve o TSP para n pequeno em O(n^2 2^n). A derivação abaixo registra a razão estrutural pela qual isso funciona.
 
-## Meet-in-the-middle and bitmask dynamic programming: worked patterns
+## Meet-in-the-middle e programação dinâmica com bitmask: padrões resolvidos
 
-Practice for Meet-in-the-middle and bitmask dynamic programming varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Meet-in-the-middle e programação dinâmica com bitmask varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Meet-in-the-middle and bitmask dynamic programming: Splitting n items into two halves cuts exponential subset search from 2^n to O(2^(n/2)), while bitmask DP solves small-n TSP in O(n^2 2^n).
+Meet-in-the-middle e programação dinâmica com bitmask: dividir n itens em duas metades reduz a busca exponencial por subconjuntos de 2^n para O(2^(n/2)), enquanto a PD com bitmask resolve o TSP para n pequeno em O(n^2 2^n).
 
-## Theorem
+## Teorema
 
-Under the definitions of Meet-in-the-middle and bitmask dynamic programming, every finite instance satisfies the characterization summarized here: Splitting n items into two halves cuts exponential subset search from 2^n to O(2^(n/2)), while bitmask DP solves small-n TSP in O(n^2 2^n).
+Sob as definições de Meet-in-the-middle e programação dinâmica com bitmask, toda instância finita satisfaz a caracterização aqui resumida: dividir n itens em duas metades reduz a busca exponencial por subconjuntos de 2^n para O(2^(n/2)), enquanto a PD com bitmask resolve o TSP para n pequeno em O(n^2 2^n).
 
-## Derivation
+## Derivação
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Detalhe a definição. Os objetos, as variáveis e as relações descritas acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou a uma instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite model for Meet-in-the-middle and bitmask dynamic programming has 12 independent binary choices. How many total configurations are possible?
+Um modelo finito para Meet-in-the-middle e programação dinâmica com bitmask tem 12 escolhas binárias independentes. Quantas configurações totais são possíveis?
 
-The answer is **4096**. Each of the 12 choices is selected or not, so there are 2 to the 12 = 4096 configurations.
+A resposta é **4096**. Cada uma das 12 escolhas é selecionada ou não, então há 2 elevado a 12 = 4096 configurações.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Meet-in-the-middle and bitmask dynamic programming drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Meet-in-the-middle e programação dinâmica com bitmask remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Meet-in-the-middle and bitmask dynamic programming is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Meet-in-the-middle e programação dinâmica com bitmask é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Dynamic programming and Power sets and counting subsets.
+Esta aula se apoia em Programação dinâmica e Conjunto das partes e contagem de subconjuntos.

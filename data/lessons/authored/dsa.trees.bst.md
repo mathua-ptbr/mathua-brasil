@@ -1,39 +1,39 @@
-# Binary search trees
+# Árvores binárias de busca
 
-Objective: maintain the binary-search-tree ordering invariant under search, insertion and deletion, and relate the tree's height to the cost of each operation. A binary search tree is the pointer-based counterpart of binary search.
+Objetivo: manter o invariante de ordenação da árvore binária de busca sob busca, inserção e remoção, e relacionar a altura da árvore ao custo de cada operação. Uma árvore binária de busca é a contraparte com ponteiros da busca binária.
 
-## The BST invariant
+## O invariante da ABB
 
-For every node, all keys in its left subtree are less than its key and all keys in its right subtree are greater. The invariant is global, not local: comparing a node only with its immediate children is not enough, because a deep descendant can violate the range set by an ancestor. A correct insertion walks from the root and places the new key at the first empty child, which preserves the invariant by construction.
+Para cada nó, todas as chaves em sua subárvore esquerda são menores que sua chave e todas as chaves em sua subárvore direita são maiores. O invariante é global, não local: comparar um nó apenas com seus filhos imediatos não é suficiente, porque um descendente profundo pode violar o intervalo estabelecido por um ancestral. Uma inserção correta percorre a partir da raiz e coloca a nova chave no primeiro filho vazio, o que preserva o invariante por construção.
 
-## Search and insertion
+## Busca e inserção
 
-Search follows one path from the root, going left or right according to the comparison. The number of comparisons is one plus the number of edges on the path, so the cost is proportional to the height. Insertion does the same walk and attaches a leaf. An inorder traversal visits keys in sorted order, which is a useful check that the invariant holds.
+A busca segue um único caminho a partir da raiz, indo à esquerda ou à direita conforme a comparação. O número de comparações é um mais o número de arestas no caminho, então o custo é proporcional à altura. A inserção faz o mesmo percurso e anexa uma folha. Um percurso em ordem visita as chaves em ordem crescente, o que é uma verificação útil de que o invariante se mantém.
 
-## Deletion and height
+## Remoção e altura
 
-Deleting a leaf is immediate. Deleting a node with one child replaces it by that child. Deleting a node with two children replaces its key by its inorder successor, the smallest key in the right subtree, then deletes the successor from that subtree. The successor has no left child, so the second deletion is one of the easy cases. The ordering invariant is preserved, but the shape is not controlled: inserting keys in sorted order produces a chain of height \(n-1\), and every operation becomes \(\Theta(n)\) in the worst case. The average height under random insertion is \(\Theta(\log n)\), which is an average-case statement and not a guarantee.
+Remover uma folha é imediato. Remover um nó com um filho o substitui por esse filho. Remover um nó com dois filhos substitui sua chave pelo seu sucessor em ordem, a menor chave da subárvore direita, e então remove o sucessor dessa subárvore. O sucessor não tem filho à esquerda, então a segunda remoção é um dos casos fáceis. O invariante de ordenação é preservado, mas a forma não é controlada: inserir chaves em ordem crescente produz uma cadeia de altura \(n-1\), e toda operação se torna \(\Theta(n)\) no pior caso. A altura média sob inserção aleatória é \(\Theta(\log n)\), o que é uma afirmação sobre o caso médio e não uma garantia.
 
-The learner should be able to test the global ordering invariant, trace a deletion and explain why height rather than node count determines the cost.
+O estudante deve ser capaz de testar o invariante de ordenação global, traçar uma remoção e explicar por que a altura, e não a contagem de nós, determina o custo.
 
-## Definition
+## Definição
 
-A binary search tree stores keys so that every key in the left subtree of a node is smaller than the node's key and every key in the right subtree is larger. Search, insertion and deletion follow one root-to-leaf path, so their cost is proportional to the height.
+Uma árvore binária de busca armazena chaves de modo que toda chave na subárvore esquerda de um nó é menor que a chave do nó e toda chave na subárvore direita é maior. Busca, inserção e remoção seguem um único caminho da raiz até uma folha, então seu custo é proporcional à altura.
 
-## Worked example
+## Exemplo resolvido
 
-Insert 50, 30, 70, 20, 40, 60 and 80 in that order. The first key is the root. Each later key compares with the root and turns left or right: 30 goes left, 70 right, 20 and 40 fill the left subtree of 30, 60 and 80 fill the right subtree of 70. The height is 2 and an in-order traversal gives 20, 30, 40, 50, 60, 70, 80. Delete 30, which has two children: its in-order successor is 40, so 40 replaces 30 and 20 becomes the left child of 40. The traversal is unchanged apart from the removed key.
+Insira 50, 30, 70, 20, 40, 60 e 80 nessa ordem. A primeira chave é a raiz. Cada chave seguinte compara com a raiz e vira à esquerda ou à direita: 30 vai à esquerda, 70 à direita, 20 e 40 preenchem a subárvore esquerda de 30, 60 e 80 preenchem a subárvore direita de 70. A altura é 2 e um percurso em ordem fornece 20, 30, 40, 50, 60, 70, 80. Remova 30, que tem dois filhos: seu sucessor em ordem é 40, então 40 substitui 30 e 20 se torna o filho esquerdo de 40. O percurso permanece inalterado, exceto pela chave removida.
 
-## Derivation
+## Dedução
 
-The in-order traversal is sorted by induction. For a node with key \(k\), every key in the left subtree is smaller than \(k\) by the invariant and every key in the right subtree is larger; the recursive traversals are sorted by the induction hypothesis, so the concatenation left, \(k\), right is sorted.
+O percurso em ordem é crescente por indução. Para um nó com chave \(k\), toda chave na subárvore esquerda é menor que \(k\) pelo invariante e toda chave na subárvore direita é maior; os percursos recursivos são crescentes pela hipótese de indução, então a concatenação esquerda, \(k\), direita é crescente.
 
-The cost of a search is the depth of the target plus one. If keys arrive in random order, the tree has the same distribution as a random binary search tree, whose expected height is about \(4.311 \ln n\), so operations are \(O(\log n)\) on average. If keys arrive in sorted order, every insertion turns the same way and the tree becomes a chain of height \(n-1\), so a search is \(O(n)\). Deletion of a node with two children uses the in-order successor, which is the smallest key in the right subtree, because that key is the only one that can replace the node and keep both subtrees ordered.
+O custo de uma busca é a profundidade do alvo mais um. Se as chaves chegam em ordem aleatória, a árvore tem a mesma distribuição de uma árvore binária de busca aleatória, cuja altura esperada é cerca de \(4{,}311 \ln n\), então as operações são \(O(\log n)\) em média. Se as chaves chegam em ordem crescente, toda inserção vira para o mesmo lado e a árvore se torna uma cadeia de altura \(n-1\), então uma busca é \(O(n)\). A remoção de um nó com dois filhos usa o sucessor em ordem, que é a menor chave da subárvore direita, porque essa chave é a única que pode substituir o nó e manter ambas as subárvores ordenadas.
 
-### Common mistake
+### Erro comum
 
-The average-case bound assumes random insertion order, not random search keys. A tree built from sorted input and then queried randomly is still a chain, and the balancing rotations of an AVL or red-black tree are what remove the dependence on insertion order.
+O limite do caso médio pressupõe ordem de inserção aleatória, não chaves de busca aleatórias. Uma árvore construída a partir de entrada ordenada e depois consultada aleatoriamente ainda é uma cadeia, e são as rotações de balanceamento de uma árvore AVL ou rubro-negra que removem a dependência da ordem de inserção.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Binary search and ordered-search invariants and Trees and spanning trees and provides the foundation for Balanced search trees.
+Esta aula se baseia em Busca binária e invariantes de busca ordenada e em Árvores e árvores geradoras e fornece a base para Árvores de busca balanceadas.

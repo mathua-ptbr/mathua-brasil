@@ -1,51 +1,51 @@
-# Linear momentum and impulse
+# Momento linear e impulso
 
-A baseball bat strikes a pitched ball for barely a millisecond, exerting a wildly spiking contact force whose exact peak is almost impossible to measure—yet the total change in the ball's velocity is governed cleanly by the time integral of that force, called impulse. Together with Newton's third law, the impulse-momentum relation explains why total linear momentum of any isolated system stays strictly constant across collisions, recoils and explosions even when kinetic energy is lost as heat or sound.
+Um taco de beisebol golpeia uma bola arremessada por pouco mais de um milissegundo, exercendo uma força de contato que oscila violentamente e cujo pico exato é quase impossível de medir — ainda assim, a variação total da velocidade da bola é governada de forma limpa pela integral no tempo dessa força, chamada impulso. Juntamente com a terceira lei de Newton, a relação impulso-momento explica por que o momento linear total de qualquer sistema isolado permanece estritamente constante em colisões, recuos e explosões, mesmo quando a energia cinética se dissipa como calor ou som.
 
-## Definition
+## Definição
 
-The linear momentum of a particle of mass $m > 0$ ($\text{kg}$) and velocity $\mathbf{v}$ ($\text{m/s}$) is $\mathbf{p} = m\mathbf{v}$, with dimension $[M][L][T]^{-1}$ and SI unit $\text{kg}\cdot\text{m/s} = \text{N}\cdot\text{s}$. The impulse delivered by a force $\mathbf{F}(t)$ over $[t_1, t_2]$ is $\mathbf{J} = \int_{t_1}^{t_2} \mathbf{F}(t)\,dt = \mathbf{F}_{\text{avg}}\Delta t$ (also in $\text{N}\cdot\text{s}$). Total momentum of an $N$-particle system is $\mathbf{P} = \sum_{i=1}^N m_i \mathbf{v}_i$. Along one axis, direction is encoded strictly by the sign of $v_x$ and $J_x$.
+O momento linear de uma partícula de massa $m > 0$ ($\text{kg}$) e velocidade $\mathbf{v}$ ($\text{m/s}$) é $\mathbf{p} = m\mathbf{v}$, com dimensão $[M][L][T]^{-1}$ e unidade SI $\text{kg}\cdot\text{m/s} = \text{N}\cdot\text{s}$. O impulso exercido por uma força $\mathbf{F}(t)$ ao longo de $[t_1, t_2]$ é $\mathbf{J} = \int_{t_1}^{t_2} \mathbf{F}(t)\,dt = \mathbf{F}_{\text{méd}}\Delta t$ (também em $\text{N}\cdot\text{s}$). O momento total de um sistema de $N$ partículas é $\mathbf{P} = \sum_{i=1}^N m_i \mathbf{v}_i$. Ao longo de um eixo, a direção é codificada estritamente pelo sinal de $v_x$ e $J_x$.
 
-## Impulse-momentum theorem and average impact force
+## Teorema do impulso-momento e força média de impacto
 
-Integrating $\mathbf{F}_{\text{net}} = d\mathbf{p}/dt$ yields the impulse-momentum theorem:
+Integrando $\mathbf{F}_{\text{res}} = d\mathbf{p}/dt$ obtém-se o teorema do impulso-momento:
 $$\mathbf{J} = \Delta\mathbf{p} = \mathbf{p}_2 - \mathbf{p}_1 = m(\mathbf{v}_2 - \mathbf{v}_1).$$
-Knowing the contact duration $\Delta t$ fixes the average impact force $\mathbf{F}_{\text{avg}} = \Delta\mathbf{p}/\Delta t$. Crumple zones and airbags preserve the same $\Delta\mathbf{p}$ while lengthening $\Delta t$, lowering peak force on passengers.
+Conhecer a duração do contato $\Delta t$ determina a força média de impacto $\mathbf{F}_{\text{méd}} = \Delta\mathbf{p}/\Delta t$. Zonas de deformação e airbags preservam o mesmo $\Delta\mathbf{p}$ enquanto alongam $\Delta t$, reduzindo a força de pico sobre os passageiros.
 
-## Momentum conservation in isolated recoils
+## Conservação do momento em recuos isolados
 
-When net external impulse vanishes ($\mathbf{J}_{\text{ext}} = \mathbf{0}$), total linear momentum is conserved:
-$$\sum_{i} m_i \mathbf{v}_{i,\text{initial}} = \sum_{i} m_i \mathbf{v}_{i,\text{final}}.$$
-For an initially stationary two-body recoil (cannon and shell, astronaut and tool), $m_1 v_1 + m_2 v_2 = 0$, so $v_1 = -(m_2/m_1)v_2$.
+Quando o impulso externo resultante se anula ($\mathbf{J}_{\text{ext}} = \mathbf{0}$), o momento linear total se conserva:
+$$\sum_{i} m_i \mathbf{v}_{i,\text{inicial}} = \sum_{i} m_i \mathbf{v}_{i,\text{final}}.$$
+Para um recuo de dois corpos inicialmente em repouso (canhão e projétil, astronauta e ferramenta), $m_1 v_1 + m_2 v_2 = 0$, logo $v_1 = -(m_2/m_1)v_2$.
 
-## Variable force-time profiles and vector rebounds
+## Perfis de força variável no tempo e rebotes vetoriais
 
-For a triangular or trapezoidal impact pulse $F(t)$, the impulse equals the signed geometric area under the $F(t)$ graph. When a ball bounces off a wall at velocity $-v_2$ after approaching at $+v_1$ (with $v_1, v_2 > 0$), the momentum change magnitude is $m(v_1 + v_2)$—not $m(v_1 - v_2)$—because reversing velocity requires stopping the ball first and then accelerating it backward.
+Para um pulso de impacto triangular ou trapezoidal $F(t)$, o impulso é igual à área geométrica com sinal sob o gráfico de $F(t)$. Quando uma bola quica em uma parede com velocidade $-v_2$ após se aproximar com $+v_1$ (com $v_1, v_2 > 0$), o módulo da variação do momento é $m(v_1 + v_2)$ — e não $m(v_1 - v_2)$ — porque inverter a velocidade exige primeiro parar a bola e depois acelerá-la no sentido oposto.
 
-## Derivation
+## Dedução
 
-Start from Newton's second law for an $N$-particle system, $\mathbf{F}_{\text{ext}}(t) = d\mathbf{P}/dt$, where all internal forces already cancel in action-reaction pairs. Integrate both sides from $t_1$ to $t_2$:
+Parta da segunda lei de Newton para um sistema de $N$ partículas, $\mathbf{F}_{\text{ext}}(t) = d\mathbf{P}/dt$, em que todas as forças internas já se cancelam em pares de ação e reação. Integre ambos os lados de $t_1$ a $t_2$:
 $$\mathbf{J}_{\text{ext}} = \int_{t_1}^{t_2} \mathbf{F}_{\text{ext}}(t)\,dt = \int_{t_1}^{t_2} \frac{d\mathbf{P}}{dt}\,dt = \mathbf{P}(t_2) - \mathbf{P}(t_1).$$
-Setting $\mathbf{F}_{\text{ext}} = \mathbf{0}$ (or taking the impulse approximation $\Delta t \to 0$ during a brief collision where finite external gravity contributes negligible impulse $mg\Delta t \approx 0$) yields $\mathbf{P}(t_2) = \mathbf{P}(t_1)$.
+Impor $\mathbf{F}_{\text{ext}} = \mathbf{0}$ (ou adotar a aproximação de impulso $\Delta t \to 0$ durante uma colisão breve, na qual a gravidade externa finita contribui com impulso desprezível $mg\Delta t \approx 0$) fornece $\mathbf{P}(t_2) = \mathbf{P}(t_1)$.
 
-## Worked example
+## Exemplo resolvido
 
-A rubber ball of mass $m = 0.4\text{ kg}$ strikes a rigid wall perpendicularly at $v_1 = +15\text{ m/s}$ ($+x$ toward the wall) and rebounds at $v_2 = -10\text{ m/s}$ after a contact duration of $\Delta t = 0.02\text{ s}$. Find the impulse delivered by the wall and the average force exerted on the ball.
+Uma bola de borracha de massa $m = 0,4\text{ kg}$ atinge perpendicularmente uma parede rígida com $v_1 = +15\text{ m/s}$ ($+x$ no sentido da parede) e rebate com $v_2 = -10\text{ m/s}$ após uma duração de contato de $\Delta t = 0,02\text{ s}$. Determine o impulso exercido pela parede e a força média exercida sobre a bola.
 
-Compute the momentum change with signs:
-$$J_x = m(v_2 - v_1) = 0.4(-10 - 15) = 0.4(-25) = -10\text{ N}\cdot\text{s}.$$
-Divide by contact time to obtain the average force:
-$$F_{\text{avg},x} = \frac{J_x}{\Delta t} = \frac{-10\text{ N}\cdot\text{s}}{0.02\text{ s}} = -500\text{ N}.$$
-The minus sign confirms the wall pushes in the $-x$ direction away from the wall. Dimensional check: $(\text{kg}\cdot\text{m/s})/\text{s} = \text{N}$.
+Calcule a variação do momento com os sinais:
+$$J_x = m(v_2 - v_1) = 0,4(-10 - 15) = 0,4(-25) = -10\text{ N}\cdot\text{s}.$$
+Divida pelo tempo de contato para obter a força média:
+$$F_{\text{méd},x} = \frac{J_x}{\Delta t} = \frac{-10\text{ N}\cdot\text{s}}{0,02\text{ s}} = -500\text{ N}.$$
+O sinal negativo confirma que a parede empurra no sentido $-x$, afastando-se dela. Verificação dimensional: $(\text{kg}\cdot\text{m/s})/\text{s} = \text{N}$.
 
-## Limiting cases and validity
+## Casos-limite e validade
 
-If the ball sticks to the wall ($v_2 = 0$), $|J_x| = m v_1 = 6\text{ N}\cdot\text{s}$, strictly smaller than the rebounding impulse $10\text{ N}\cdot\text{s}$; an elastic rebound ($v_2 = -v_1$) doubles the impulse to $2 m v_1$. Momentum conservation fails for a chosen subsystem whenever an unmodeled external impulse (such as wall friction or a pivot pin) acts during $\Delta t$ and at speeds near $c$ momentum becomes $\gamma m\mathbf{v}$.
+Se a bola grudar na parede ($v_2 = 0$), $|J_x| = m v_1 = 6\text{ N}\cdot\text{s}$, estritamente menor que o impulso do rebote $10\text{ N}\cdot\text{s}$; um rebote elástico ($v_2 = -v_1$) dobra o impulso para $2 m v_1$. A conservação do momento falha para um subsistema escolhido sempre que um impulso externo não modelado (como o atrito com a parede ou um pino de articulação) atua durante $\Delta t$ e, a velocidades próximas de $c$, o momento se torna $\gamma m\mathbf{v}$.
 
-### Common mistake
+### Erro comum
 
-Students routinely subtract speeds instead of signed velocities on a rebound, writing $m(15 - 10) = 2\text{ N}\cdot\text{s}$ instead of $m(-10 - 15) = -10\text{ N}\cdot\text{s}$. Always pick a positive axis and keep explicit signs on every velocity vector before subtracting.
+Os estudantes costumam subtrair velocidades escalares em vez de velocidades com sinal em um rebote, escrevendo $m(15 - 10) = 2\text{ N}\cdot\text{s}$ em vez de $m(-10 - 15) = -10\text{ N}\cdot\text{s}$. Escolha sempre um eixo positivo e mantenha os sinais explícitos em cada vetor velocidade antes de subtrair.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Internal forces and many-particle dynamics and Definite integrals and area. It supports Elastic collisions in one and two dimensions, Inelastic collisions and restitution, Variable-mass systems and the Tsiolkovsky rocket equation and Relativistic energy and four-momentum.
+Esta aula se apoia em Forças internas e dinâmica de muitas partículas e em Integrais definidas e área. Ela dá suporte a Colisões elásticas em uma e duas dimensões, Colisões inelásticas e coeficiente de restituição, Sistemas de massa variável e a equação do foguete de Tsiolkovsky e Energia relativística e quadrimomento.

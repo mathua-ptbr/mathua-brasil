@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hypersurface equations and irreducibility",
-    "section": "Definitions and hypotheses",
+    "label": "Equações de hipersuperfície e irredutibilidade",
+    "section": "Definições e hipóteses",
     "subgoals": [
-      "Define the zero set of a nonconstant polynomial and its degree",
-      "Relate irreducibility of f to primality of the principal ideal",
-      "Test smoothness by the gradient criterion"
+      "Definir o conjunto de zeros de um polinômio não constante e seu grau",
+      "Relacionar a irredutibilidade de f com a primalidade do ideal principal",
+      "Testar a suavidade pelo critério do gradiente"
     ]
   },
   {
-    "label": "Codimension one dimension theorem",
-    "section": "Theorem and proof",
+    "label": "Teorema da dimensão para codimensão um",
+    "section": "Teorema e demonstração",
     "subgoals": [
-      "Apply the principal ideal theorem to prove codimension one",
-      "Identify irreducible components with minimal primes over (f)",
-      "Deduce dimension n minus one for every component"
+      "Aplicar o teorema do ideal principal para provar a codimensão um",
+      "Identificar as componentes irredutíveis com os primos minimais sobre (f)",
+      "Deduzir dimensão n menos um para cada componente"
     ]
   },
   {
-    "label": "Cusp singularity and reducible line pair",
-    "section": "Worked example and failure modes",
+    "label": "Singularidade de cúspide e par de retas redutível",
+    "section": "Exemplo resolvido e modos de falha",
     "subgoals": [
-      "Compute partial derivatives of y^2 minus x^3 and locate the singular point",
-      "Factor x^2 minus y^2 to exhibit two components",
-      "Correct the nonradical equation V(x^2) equals V(x) by passing to the squarefree generator"
+      "Calcular as derivadas parciais de y^2 menos x^3 e localizar o ponto singular",
+      "Fatorar x^2 menos y^2 para exibir duas componentes",
+      "Corrigir a equação não radical V(x^2) igual a V(x) passando ao gerador livre de quadrados"
     ]
   }
 ]

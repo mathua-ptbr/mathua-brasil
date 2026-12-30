@@ -1,29 +1,29 @@
 [
   {
-    "label": "The accumulator",
-    "section": "The accumulator",
+    "label": "O acumulador",
+    "section": "O acumulador",
     "subgoals": [
-      "Update the accumulator",
-      "Compute one coordinate step",
-      "Compare two coordinates"
+      "Atualizar o acumulador",
+      "Calcular o passo de uma coordenada",
+      "Comparar duas coordenadas"
     ]
   },
   {
-    "label": "The effect",
-    "section": "The effect",
+    "label": "O efeito",
+    "section": "O efeito",
     "subgoals": [
-      "Explain a slowed coordinate",
-      "Handle a sparse feature",
-      "Predict the decay"
+      "Explicar uma coordenada desacelerada",
+      "Tratar uma característica esparsa",
+      "Prever o decaimento"
     ]
   },
   {
-    "label": "A scalar case",
-    "section": "A scalar case",
+    "label": "Um caso escalar",
+    "section": "Um caso escalar",
     "subgoals": [
-      "Take equal gradients",
-      "Divide by the root count",
-      "Reach a small step"
+      "Tomar gradientes iguais",
+      "Dividir pela raiz da contagem",
+      "Alcançar um passo pequeno"
     ]
   }
 ]

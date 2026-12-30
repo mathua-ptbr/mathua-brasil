@@ -1,21 +1,21 @@
-# Soft thresholding
+# Limiarização suave
 
-Soft thresholding shrinks a value toward zero and sets small values to zero. It is the proximal operator of the absolute value.
+A limiarização suave encolhe um valor em direção a zero e zera valores pequenos. É o operador proximal do valor absoluto.
 
-## The rule
+## A regra
 
-Subtract the threshold from the magnitude, keep the sign and clamp at zero. A value inside the threshold becomes exactly zero.
+Subtraia o limiar da magnitude, conserve o sinal e trunque em zero. Um valor dentro do limiar torna-se exatamente zero.
 
-## The threshold
+## O limiar
 
-The threshold is the penalty times the step. A larger penalty removes more values and leaves fewer nonzeros.
+O limiar é a penalidade vezes o passo. Uma penalidade maior remove mais valores e deixa menos entradas não nulas.
 
-## Two-sided
+## Dois lados
 
-The rule is applied to positive and negative inputs alike. Its graph is flat near zero and shifts the diagonal outside the flat region.
+A regra é aplicada tanto a entradas positivas quanto negativas. Seu gráfico é plano perto de zero e desloca a diagonal fora da região plana.
 
-To check your understanding, apply the rule, compute a threshold and handle a negative input.
+Para verificar seu entendimento, aplique a regra, calcule um limiar e trate uma entrada negativa.
 
-Soft thresholding is the arithmetic that makes the lasso sparse.
+A limiarização suave é a aritmética que torna o lasso esparso.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com coeficientes menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

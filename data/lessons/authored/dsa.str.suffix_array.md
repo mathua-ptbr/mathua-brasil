@@ -1,45 +1,45 @@
-# Suffix arrays and prefix-doubling construction
+# Vetores de sufixos e construção por duplicação de prefixos
 
-Sorting all suffixes of a string lexicographically via O(n log n) radix prefix doubling supports binary-search substring queries in compact space. This lesson develops Suffix arrays and prefix-doubling construction by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+Ordenar todos os sufixos de uma cadeia lexicograficamente via duplicação de prefixos com radix em O(n log n) permite consultas de subcadeias por busca binária em espaço compacto. Esta aula desenvolve Vetores de sufixos e construção por duplicação de prefixos fixando as definições, com foco nas equações que regem o método e verificando o resultado em um exemplo resolvido antes de testar um contraexemplo.
 
-## Suffix arrays and prefix-doubling construction: definitions and notation
+## Vetores de sufixos e construção por duplicação de prefixos: definições e notação
 
-Sorting all suffixes of a string lexicographically via O(n log n) radix prefix doubling supports binary-search substring queries in compact space. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+Ordenar todos os sufixos de uma cadeia lexicograficamente via duplicação de prefixos com radix em O(n log n) permite consultas de subcadeias por busca binária em espaço compacto. A notação fixa as variáveis, os objetos e as condições em discussão, de modo que cada afirmação possa ser verificada em uma instância finita concreta. Aqui $x$ denota um estado ou variável típico e $n$ denota uma contagem ou parâmetro finito.
 
-## Suffix arrays and prefix-doubling construction: core result
+## Vetores de sufixos e construção por duplicação de prefixos: resultado central
 
-The central claim for Suffix arrays and prefix-doubling construction is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Sorting all suffixes of a string lexicographically via O(n log n) radix prefix doubling supports binary-search substring queries in compact space. The derivation below records the structural reason this works.
+A afirmação central para Vetores de sufixos e construção por duplicação de prefixos é verificada desmembrando as definições da seção anterior e aplicando as hipóteses enunciadas uma a uma. Ordenar todos os sufixos de uma cadeia lexicograficamente via duplicação de prefixos com radix em O(n log n) permite consultas de subcadeias por busca binária em espaço compacto. A dedução abaixo registra a razão estrutural pela qual isso funciona.
 
-## Suffix arrays and prefix-doubling construction: worked patterns
+## Vetores de sufixos e construção por duplicação de prefixos: padrões resolvidos
 
-Practice for Suffix arrays and prefix-doubling construction varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+A prática de Vetores de sufixos e construção por duplicação de prefixos varia o tamanho do espaço de estados, o número de passos e os parâmetros numéricos, e então pede a quantidade resultante. Resolva primeiro o exemplo concreto, depois altere um parâmetro e verifique o mesmo raciocínio.
 
-## Definition
+## Definição
 
-Suffix arrays and prefix-doubling construction: Sorting all suffixes of a string lexicographically via O(n log n) radix prefix doubling supports binary-search substring queries in compact space.
+Vetores de sufixos e construção por duplicação de prefixos: ordenar todos os sufixos de uma cadeia lexicograficamente via duplicação de prefixos com radix em O(n log n) permite consultas de subcadeias por busca binária em espaço compacto.
 
-## Theorem
+## Teorema
 
-Under the definitions of Suffix arrays and prefix-doubling construction, every finite instance satisfies the characterization summarized here: Sorting all suffixes of a string lexicographically via O(n log n) radix prefix doubling supports binary-search substring queries in compact space.
+Sob as definições de Vetores de sufixos e construção por duplicação de prefixos, toda instância finita satisfaz a caracterização aqui resumida: ordenar todos os sufixos de uma cadeia lexicograficamente via duplicação de prefixos com radix em O(n log n) permite consultas de subcadeias por busca binária em espaço compacto.
 
-## Derivation
+## Dedução
 
-Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+Desmembre a definição. Os objetos, variáveis e relações descritos acima são fixados pelas hipóteses; aplicar a condição definidora a um estado arbitrário ou instância finita produz a conclusão enunciada. Cada passo usa apenas as condições nomeadas no enunciado, portanto nenhuma hipótese adicional é necessária.
 
-## Worked example
+## Exemplo resolvido
 
-A finite sum associated with Suffix arrays and prefix-doubling construction adds the integers from 1 through 25. What is the total?
+Uma soma finita associada a Vetores de sufixos e construção por duplicação de prefixos soma os inteiros de 1 a 25. Qual é o total?
 
-The answer is **325**. The arithmetic sum formula gives 25 times 25 plus 1 divided by 2 = 325.
+A resposta é **325**. A fórmula da soma aritmética dá 25 vezes 25 mais 1 dividido por 2 = 325.
 
-## Counterexample
+## Contraexemplo
 
-A counterexample to an overbroad version of Suffix arrays and prefix-doubling construction drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+Um contraexemplo para uma versão ampla demais de Vetores de sufixos e construção por duplicação de prefixos remove uma das hipóteses de sua definição ou usa um estado em que a condição falha. Verificar tal instância mostra por que a hipótese é enunciada na definição e evita aplicar o resultado fora de seu escopo.
 
-### Common mistake
+### Erro comum
 
-A common mistake in Suffix arrays and prefix-doubling construction is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+Um erro comum em Vetores de sufixos e construção por duplicação de prefixos é confundir a condição formal com uma paráfrase informal. Escreva as equações, os domínios e as hipóteses explicitamente antes de calcular ou concluir.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Merge sort: merging, stability and recurrence. It provides the foundation for Induced sorting and linear-time suffix arrays, LCP arrays and Kasai's linear-time algorithm and Burrows-Wheeler transform and LF-mapping.
+Esta aula se apoia em Mergesort: intercalação, estabilidade e recorrência. Ela fornece a base para Ordenação induzida e vetores de sufixos em tempo linear, Vetores de LCP e o algoritmo de Kasai em tempo linear e Transformada de Burrows-Wheeler e mapeamento LF.

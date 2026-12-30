@@ -1,29 +1,29 @@
 [
   {
-    "label": "Pooled demand statistics",
-    "section": "Definition and notation",
+    "label": "Estatísticas de demanda agregada",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define site count, site mean and site standard deviation and pooled total demand",
-      "Write pooled mean and pooled standard deviation under independence",
-      "Write safety-stock saving and pooled coefficient of variation formulas"
+      "Definir número de locais, média por local e desvio padrão por local e demanda total agregada",
+      "Escrever a média agregada e o desvio padrão agregado sob independência",
+      "Escrever as fórmulas de economia de estoque de segurança e do coeficiente de variação agregado"
     ]
   },
   {
-    "label": "Variance aggregation derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da agregação de variâncias",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive pooled variance as k times site variance for independent identical sites",
-      "Compare pooled safety stock z sigma sqrt(k) with separate stock k z sigma",
-      "Explain how correlation between site demands changes pooled variance"
+      "Deduzir a variância agregada como k vezes a variância por local para locais independentes e idênticos",
+      "Comparar o estoque de segurança agregado z sigma sqrt(k) com o estoque separado k z sigma",
+      "Explicar como a correlação entre as demandas dos locais altera a variância agregada"
     ]
   },
   {
-    "label": "Risk pooling calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de agregação de risco",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute pooled safety stock and separate safety stock for identical sites",
-      "Calculate safety-stock savings from k, z and sigma",
-      "Compute pooled coefficient of variation in percent from k, mean and standard deviation"
+      "Calcular o estoque de segurança agregado e o estoque de segurança separado para locais idênticos",
+      "Calcular a economia de estoque de segurança a partir de k, z e sigma",
+      "Calcular o coeficiente de variação agregado em porcentagem a partir de k, média e desvio padrão"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Average on a circle",
-    "section": "Average on a circle",
+    "label": "Média sobre uma circunferência",
+    "section": "Média em uma circunferência",
     "subgoals": [
-      "Write the governing relation for the mean value property",
-      "Substitute the given values in the average on a circle step",
-      "Simplify and state the average on a circle result"
+      "Escrever a relação que rege a propriedade do valor médio",
+      "Substituir os valores dados na etapa da média sobre uma circunferência",
+      "Simplificar e enunciar o resultado da média sobre uma circunferência"
     ]
   },
   {
-    "label": "Value at the centre",
-    "section": "Value at the centre",
+    "label": "Valor no centro",
+    "section": "Valor no centro",
     "subgoals": [
-      "Write the governing relation for the mean value property",
-      "Substitute the given values in the value at the centre step",
-      "Simplify and state the value at the centre result"
+      "Escrever a relação que rege a propriedade do valor médio",
+      "Substituir os valores dados na etapa do valor no centro",
+      "Simplificar e enunciar o resultado do valor no centro"
     ]
   },
   {
-    "label": "Four cardinal points",
-    "section": "Four cardinal points",
+    "label": "Quatro pontos cardeais",
+    "section": "Quatro pontos cardeais",
     "subgoals": [
-      "Write the governing relation for the mean value property",
-      "Substitute the given values in the four cardinal points step",
-      "Simplify and state the four cardinal points result"
+      "Escrever a relação que rege a propriedade do valor médio",
+      "Substituir os valores dados na etapa dos quatro pontos cardeais",
+      "Simplificar e enunciar o resultado dos quatro pontos cardeais"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Connected sums of surfaces
+# Somas conexas de superfícies
 
-The connected sum removes a disc from each surface and glues the two boundary circles. The operation is commutative, associative, and additive on genus.
+A soma conexa remove um disco de cada superfície e cola os dois círculos de fronteira. A operação é comutativa, associativa e aditiva no gênero.
 
-## The Euler characteristic
+## A característica de Euler
 
-For closed surfaces \(M_1\) and \(M_2\), \(\chi(M_1 \# M_2) = \chi(M_1) + \chi(M_2) - 2\). Two discs are removed and one annulus is inserted, which accounts for the subtraction of two.
+Para superfícies fechadas \(M_1\) e \(M_2\), \(\chi(M_1 \# M_2) = \chi(M_1) + \chi(M_2) - 2\). Dois discos são removidos e um anel é inserido, o que explica a subtração de dois.
 
-## Genus adds
+## O gênero se soma
 
-The connected sum of orientable surfaces of genera \(g_1\) and \(g_2\) has genus \(g_1 + g_2\). The neck identifies one boundary circle from each handle body, and the two handles become independent.
+A soma conexa de superfícies orientáveis de gêneros \(g_1\) e \(g_2\) tem gênero \(g_1 + g_2\). O pescoço identifica um círculo de fronteira de cada corpo com alças, e as duas alças tornam-se independentes.
 
-## Nonorientable sums
+## Somas não orientáveis
 
-The connected sum of \(k\) projective planes has nonorientable genus \(k\). The sum of a torus and a projective plane is the nonorientable surface with crosscap number three.
+A soma conexa de \(k\) planos projetivos tem gênero não orientável \(k\). A soma de um toro e um plano projetivo é a superfície não orientável com número de crosscaps três.
 
-To check your understanding, subtract two from the sum, add the two genera and add crosscap numbers.
+Para verificar sua compreensão, subtraia dois da soma, some os dois gêneros e some os números de crosscaps.
 
-The connected sum is the addition of the surface monoid.
+A soma conexa é a adição do monoide de superfícies.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

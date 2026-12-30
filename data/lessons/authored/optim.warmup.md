@@ -1,19 +1,19 @@
-# Learning-rate warmup
+# Aquecimento da taxa de aprendizado
 
-Adaptive methods build their statistics from the first few gradients, which can be noisy. Warmup starts with a small rate and increases it so those statistics settle before full steps are taken.
+Métodos adaptativos constroem suas estatísticas a partir dos primeiros gradientes, que podem ser ruidosos. O aquecimento começa com uma taxa pequena e a aumenta para que essas estatísticas se estabilizem antes que passos completos sejam dados.
 
-## Linear warmup
+## Aquecimento linear
 
-The rate rises linearly from near zero to its target over a fixed number of steps. The ramp is short relative to training and prevents a large early step from a poorly scaled denominator.
+A taxa sobe linearmente de perto de zero até seu alvo ao longo de um número fixo de passos. A rampa é curta em relação ao treinamento e evita um passo inicial grande causado por um denominador mal escalonado.
 
-## Why it helps
+## Por que ajuda
 
-Early second moments are estimated from few samples and can be far too small, which produces large steps. Warmup keeps the product of rate and step moderate until the estimates improve.
+Os segundos momentos iniciais são estimados a partir de poucas amostras e podem ser muito pequenos, o que produz passos grandes. O aquecimento mantém o produto entre taxa e passo moderado até que as estimativas melhorem.
 
-## The cost
+## O custo
 
-Warmup spends steps at a reduced rate. Too long a ramp wastes budget, and too short a ramp does not protect the statistics, so the length is usually a small fraction of the run.
+O aquecimento gasta passos a uma taxa reduzida. Uma rampa longa demais desperdiça orçamento, e uma rampa curta demais não protege as estatísticas, então o comprimento costuma ser uma fração pequena da execução.
 
-To check your understanding, ramp from zero, settle early statistics and spend reduced steps.
+Para verificar seu entendimento, faça a rampa a partir de zero, estabilize as estatísticas iniciais e gaste passos reduzidos.
 
-Warmup is a safety measure for adaptive scaling rather than a convergence device, and it is most valuable when the initial gradients are large or sparse.
+O aquecimento é uma medida de segurança para o escalonamento adaptativo, e não um dispositivo de convergência, e é mais valioso quando os gradientes iniciais são grandes ou esparsos.

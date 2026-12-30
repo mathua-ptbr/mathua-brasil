@@ -1,29 +1,29 @@
 [
   {
-    "label": "The forbidden subgraph",
-    "section": "The forbidden subgraph",
+    "label": "O subgrafo proibido",
+    "section": "O subgrafo proibido",
     "subgoals": [
-      "Draw the forbidden \\(K_{s,t}\\)",
-      "Specialise to a four-cycle",
-      "State what the host graph must avoid"
+      "Desenhar o \\(K_{s,t}\\) proibido",
+      "Particularizar para um ciclo de comprimento quatro",
+      "Enunciar o que o grafo hospedeiro deve evitar"
     ]
   },
   {
-    "label": "The Reiman bound",
-    "section": "The Reiman bound",
+    "label": "A cota de Reiman",
+    "section": "A cota de Reiman",
     "subgoals": [
-      "Count length-two paths",
-      "Apply convexity",
-      "Evaluate the bound"
+      "Contar caminhos de comprimento dois",
+      "Aplicar convexidade",
+      "Calcular a cota"
     ]
   },
   {
-    "label": "Counting four-cycles",
-    "section": "Counting four-cycles",
+    "label": "Contagem de ciclos de comprimento quatro",
+    "section": "Contando ciclos de comprimento quatro",
     "subgoals": [
-      "Choose two vertices on each side",
-      "Multiply the choices",
-      "Compare with the edge count"
+      "Escolher dois vértices em cada lado",
+      "Multiplicar as escolhas",
+      "Comparar com a contagem de arestas"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Yoneda bijection",
-    "section": "The Yoneda bijection",
+    "label": "A bijeção de Yoneda",
+    "section": "A bijeção de Yoneda",
     "subgoals": [
-      "State the definition and hypotheses in the yoneda bijection",
-      "Compute the finite count or construction in the yoneda bijection",
-      "Test a boundary case or counterexample for the yoneda bijection"
+      "Enunciar a definição e as hipóteses na bijeção de Yoneda",
+      "Calcular a contagem finita ou a construção na bijeção de Yoneda",
+      "Testar um caso limite ou contraexemplo para a bijeção de Yoneda"
     ]
   },
   {
-    "label": "Contravariant Yoneda for presheaves",
-    "section": "Contravariant Yoneda for presheaves",
+    "label": "Yoneda contravariante para pré-feixes",
+    "section": "Yoneda contravariante para pré-feixes",
     "subgoals": [
-      "State the definition and hypotheses in contravariant yoneda for presheaves",
-      "Compute the finite count or construction in contravariant yoneda for presheaves",
-      "Test a boundary case or counterexample for contravariant yoneda for presheaves"
+      "Enunciar a definição e as hipóteses no Yoneda contravariante para pré-feixes",
+      "Calcular a contagem finita ou a construção no Yoneda contravariante para pré-feixes",
+      "Testar um caso limite ou contraexemplo para o Yoneda contravariante para pré-feixes"
     ]
   },
   {
-    "label": "Natural transformations between representables",
-    "section": "Natural transformations between representables",
+    "label": "Transformações naturais entre representáveis",
+    "section": "Transformações naturais entre representáveis",
     "subgoals": [
-      "State the definition and hypotheses in natural transformations between representables",
-      "Compute the finite count or construction in natural transformations between representables",
-      "Test a boundary case or counterexample for natural transformations between representables"
+      "Enunciar a definição e as hipóteses em transformações naturais entre representáveis",
+      "Calcular a contagem finita ou a construção em transformações naturais entre representáveis",
+      "Testar um caso limite ou contraexemplo para transformações naturais entre representáveis"
     ]
   }
 ]

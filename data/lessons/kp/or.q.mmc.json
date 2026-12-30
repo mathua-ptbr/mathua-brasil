@@ -1,29 +1,29 @@
 [
   {
-    "label": "M/M/c utilization and balance equations",
-    "section": "Definition and notation",
+    "label": "Utilização e equações de equilíbrio do M/M/c",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define offered load a, per-server utilization rho and stability condition a<c",
-      "Write birth and death rates for c servers and the piecewise stationary probabilities",
-      "Write the P0 normalization and Erlang C waiting probability"
+      "Definir a carga oferecida a, a utilização por servidor rho e a condição de estabilidade a<c",
+      "Escrever as taxas de nascimento e morte para c servidores e as probabilidades estacionárias por partes",
+      "Escrever a normalização de P0 e a probabilidade de espera de Erlang C"
     ]
   },
   {
-    "label": "Erlang C derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução de Erlang C",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Sum the geometric tail above c states to obtain the waiting probability",
-      "Use PASTA to interpret stationarity as arrival waiting probability",
-      "Derive queue length and waiting time from Erlang C and Little's law"
+      "Somar a cauda geométrica acima dos c estados para obter a probabilidade de espera",
+      "Usar PASTA para interpretar a estacionariedade como probabilidade de espera na chegada",
+      "Deduzir o comprimento da fila e o tempo de espera a partir de Erlang C e da lei de Little"
     ]
   },
   {
-    "label": "Multi-server queue calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de filas com múltiplos servidores",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute per-server utilization for an M/M/c instance",
-      "Compute P0 from offered load, server count and utilization",
-      "Calculate Erlang C and expected queue length from the system parameters"
+      "Calcular a utilização por servidor para uma instância M/M/c",
+      "Calcular P0 a partir da carga oferecida, do número de servidores e da utilização",
+      "Calcular Erlang C e o comprimento esperado da fila a partir dos parâmetros do sistema"
     ]
   }
 ]

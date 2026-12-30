@@ -1,15 +1,15 @@
-# The Midpoint Rule
+# A Regra do Ponto Médio
 
-**Midpoint rule:** estimate the integral over one interval by the area of the rectangle whose height is the function value at the midpoint.
+**Regra do ponto médio:** estimar a integral em um intervalo pela área do retângulo cuja altura é o valor da função no ponto médio.
 
-## Replacing the curve by a level
+## Substituindo a curva por um nível
 
-The midpoint rule samples the function once, at the centre of the interval, and treats that value as the height of the whole region. The estimate is the width times the value at the midpoint. It ignores the endpoints entirely, which is why it behaves differently from the trapezoid rule on curved functions.
+A regra do ponto médio amostra a função uma vez, no centro do intervalo, e trata esse valor como a altura de toda a região. A estimativa é a largura vezes o valor no ponto médio. Ela ignora completamente os extremos, e é por isso que se comporta de maneira diferente da regra do trapézio em funções curvas.
 
-## Worked: the square over an interval
+## Exemplo resolvido: o quadrado em um intervalo
 
-For the square function on the interval from nought to one, the midpoint is one half and its square is a quarter, so the estimate is 0.25, which underestimates the exact value of one third. Over the interval from nought to two the midpoint is one and its square is one, so the estimate is two. The midpoint rule underestimates a convex function, the opposite of the trapezoid rule.
+Para a função quadrado no intervalo de zero a um, o ponto médio é um meio e seu quadrado é um quarto, então a estimativa é 0,25, que subestima o valor exato de um terço. No intervalo de zero a dois, o ponto médio é um e seu quadrado é um, então a estimativa é dois. A regra do ponto médio subestima uma função convexa, o oposto da regra do trapézio.
 
-## A surprising accuracy
+## Uma precisão surpreendente
 
-Although the midpoint rule uses only one sample, its error is proportional to the square of the width, the same order as the trapezoid rule, and its constant is about half as large. This is why it is often the better single-interval rule for smooth functions. The two rules bracket the answer from opposite sides when the function is convex or concave.
+Embora a regra do ponto médio use apenas uma amostra, seu erro é proporcional ao quadrado da largura, a mesma ordem da regra do trapézio, e sua constante é cerca de metade. É por isso que ela costuma ser a melhor regra de intervalo único para funções suaves. As duas regras delimitam a resposta por lados opostos quando a função é convexa ou côncava.

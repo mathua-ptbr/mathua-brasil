@@ -1,29 +1,29 @@
 [
   {
-    "label": "The product set",
-    "section": "The product set",
+    "label": "O conjunto produto",
+    "section": "O conjunto produto",
     "subgoals": [
-      "State the relation for semidirect products",
-      "Identify the quantities in the the product set step",
-      "Carry out the the product set computation"
+      "Enunciar a relação para produtos semidiretos",
+      "Identificar as quantidades na etapa do conjunto produto",
+      "Executar o cálculo do conjunto produto"
     ]
   },
   {
-    "label": "The action",
-    "section": "The action",
+    "label": "A ação",
+    "section": "A ação",
     "subgoals": [
-      "State the relation for semidirect products",
-      "Identify the quantities in the the action step",
-      "Carry out the the action computation"
+      "Enunciar a relação para produtos semidiretos",
+      "Identificar as quantidades na etapa da ação",
+      "Executar o cálculo da ação"
     ]
   },
   {
-    "label": "Multiplication",
-    "section": "Multiplication",
+    "label": "Multiplicação",
+    "section": "Multiplicação",
     "subgoals": [
-      "State the relation for semidirect products",
-      "Identify the quantities in the multiplication step",
-      "Carry out the multiplication computation"
+      "Enunciar a relação para produtos semidiretos",
+      "Identificar as quantidades na etapa da multiplicação",
+      "Executar o cálculo da multiplicação"
     ]
   }
 ]

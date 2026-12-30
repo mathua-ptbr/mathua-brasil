@@ -1,29 +1,29 @@
 [
   {
-    "label": "Force along a path",
-    "section": "Force along a path",
+    "label": "Força ao longo de um caminho",
+    "section": "Força ao longo de um caminho",
     "subgoals": [
-      "Define work as a line integral",
-      "Explain the dot product",
-      "Say which component contributes"
+      "Definir trabalho como uma integral de linha",
+      "Explicar o produto escalar",
+      "Dizer qual componente contribui"
     ]
   },
   {
-    "label": "A constant force",
-    "section": "A constant force",
+    "label": "Uma força constante",
+    "section": "Uma força constante",
     "subgoals": [
-      "Compute work along a straight path",
-      "Dot the force with the displacement",
-      "Say when the path matters"
+      "Calcular o trabalho ao longo de um caminho retilíneo",
+      "Fazer o produto escalar da força com o deslocamento",
+      "Dizer quando o caminho importa"
     ]
   },
   {
-    "label": "Conservative forces",
-    "section": "Conservative forces",
+    "label": "Forças conservativas",
+    "section": "Forças conservativas",
     "subgoals": [
-      "State when work is path independent",
-      "Name a conservative force",
-      "Explain the zero loop"
+      "Enunciar quando o trabalho é independente do caminho",
+      "Nomear uma força conservativa",
+      "Explicar o laço nulo"
     ]
   }
 ]

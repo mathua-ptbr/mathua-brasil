@@ -1,17 +1,17 @@
-# Multivariable Fourier transform
+# Transformada de Fourier em várias variáveis
 
-The multivariable Fourier transform decomposes a function of several variables into frequencies. On a finite grid it becomes a finite sum with alternating signs.
+A transformada de Fourier em várias variáveis decompõe uma função de várias variáveis em frequências. Em uma grade finita, ela se torna uma soma finita com sinais alternados.
 
-## Zero frequency
+## Frequência zero
 
-The zero-frequency coefficient is the sum of all values on the grid. It measures the total mass of the signal. For a 2 by 2 array it is the sum of the four entries.
+O coeficiente de frequência zero é a soma de todos os valores da grade. Ele mede a massa total do sinal. Para um arranjo 2 por 2, é a soma das quatro entradas.
 
-## An alternating coefficient
+## Um coeficiente alternado
 
-The coefficient at frequency one in the first direction alternates the signs across that direction. For a 2 by 2 array it is f00 minus f01 plus f10 minus f11. The pattern is the discrete version of a cosine wave.
+O coeficiente na frequência um na primeira direção alterna os sinais ao longo dessa direção. Para um arranjo 2 por 2, é f00 menos f01 mais f10 menos f11. O padrão é a versão discreta de uma onda cosseno.
 
-## The inverse transform
+## A transformada inversa
 
-The inverse transform reconstructs the array from its coefficients. Each value is an average of the coefficients with alternating signs. The two transforms are inverses up to the normalising factor.
+A transformada inversa reconstrói o arranjo a partir de seus coeficientes. Cada valor é uma média dos coeficientes com sinais alternados. As duas transformadas são inversas a menos do fator de normalização.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

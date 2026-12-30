@@ -1,24 +1,24 @@
-# Polynomial Rings and Field Extensions
+# Anéis de Polinômios e Extensões de Corpos
 
-**Polynomial ring:** For a ring $R$, $R[x]$ is the set of polynomials with coefficients in $R$, added and multiplied in the usual way. When $R$ is a field, $R[x]$ behaves like the integers: it is a PID, so every ideal is principal and each quotient is controlled by a single polynomial.
+**Anel de polinômios:** Para um anel $R$, $R[x]$ é o conjunto dos polinômios com coeficientes em $R$, somados e multiplicados da maneira usual. Quando $R$ é um corpo, $R[x]$ se comporta como os inteiros: é um DIP, de modo que todo ideal é principal e cada quociente é controlado por um único polinômio.
 
-## Ideals by evaluation
+## Ideais por avaliação
 
-The map "evaluate at 0" sends $R[x]$ onto $R$; its kernel is $(x)$, the polynomials with zero constant term. So $R[x]/(x)\cong R$: quotienting by $(x)$ just sets $x=0$ everywhere.
+A aplicação "avaliar em 0" leva $R[x]$ sobre $R$; seu núcleo é $(x)$, os polinômios com termo constante nulo. Assim, $R[x]/(x)\cong R$: quocientar por $(x)$ apenas faz $x=0$ em toda parte.
 
-## Worked: R[x]/(x^2+1) is C
+## Resolvido: R[x]/(x^2+1) é C
 
-Take two cosets and multiply them:
-1. $(a+bx)+(x^2+1)$ times $(c+dx)+(x^2+1)$ gives $ac+(ad+bc)x+bd\,x^2$.
-2. Reduce with $x^2=-1$: $(ac-bd)+(ad+bc)x$.
-3. Compare with $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, identical bookkeeping. The class of $x$ behaves exactly as $i$.
+Tome duas classes laterais e multiplique-as:
+1. $(a+bx)+(x^2+1)$ vezes $(c+dx)+(x^2+1)$ dá $ac+(ad+bc)x+bd\,x^2$.
+2. Reduza com $x^2=-1$: $(ac-bd)+(ad+bc)x$.
+3. Compare com $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, escrituração idêntica. A classe de $x$ se comporta exatamente como $i$.
 
-So $x^2+1$, irreducible over $\mathbb R$, generates a maximal ideal, and the quotient is a field: $\mathbb R[x]/(x^2+1)\cong\mathbb C$.
+Portanto, $x^2+1$, irredutível sobre $\mathbb R$, gera um ideal maximal, e o quociente é um corpo: $\mathbb R[x]/(x^2+1)\cong\mathbb C$.
 
-## Worked: adjoining a square root
+## Resolvido: adjunção de uma raiz quadrada
 
-In $\mathbb Q[x]/(x^2-2)$, the class of $x$ squares to 2, so it behaves as $\sqrt2$: the quotient is $\mathbb Q(\sqrt2)$. Every element is $a+bx$ with $a,b\in\mathbb Q$, a 2-dimensional $\mathbb Q$-vector space. In general, irreducible $p(x)$ of degree $n$ gives an $n$-dimensional extension.
+Em $\mathbb Q[x]/(x^2-2)$, a classe de $x$ tem quadrado igual a 2, então se comporta como $\sqrt2$: o quociente é $\mathbb Q(\sqrt2)$. Todo elemento é $a+bx$ com $a,b\in\mathbb Q$, um $\mathbb Q$-espaço vetorial de dimensão 2. Em geral, um $p(x)$ irredutível de grau $n$ dá uma extensão de dimensão $n$.
 
-## When the quotient is not a field
+## Quando o quociente não é um corpo
 
-$x^2$ is not irreducible, so $(x^2)$ is not maximal: in $\mathbb R[x]/(x^2)$ the class of $x$ is nonzero but squares to zero, a zero divisor. Reducible modulus gives zero divisors, so the quotient is not a field.
+$x^2$ não é irredutível, então $(x^2)$ não é maximal: em $\mathbb R[x]/(x^2)$ a classe de $x$ é não nula, mas tem quadrado nulo, um divisor de zero. Módulo redutível dá divisores de zero, então o quociente não é um corpo.

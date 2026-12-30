@@ -1,29 +1,29 @@
 [
   {
-    "label": "Step decay",
-    "section": "Step decay",
+    "label": "Decaimento por etapas",
+    "section": "Decaimento por etapas",
     "subgoals": [
-      "Pick milestones",
-      "Multiply by a factor",
-      "Accept abrupt drops"
+      "Escolher marcos",
+      "Multiplicar por um fator",
+      "Aceitar quedas abruptas"
     ]
   },
   {
-    "label": "Polynomial decay",
-    "section": "Polynomial decay",
+    "label": "Decaimento polinomial",
+    "section": "Decaimento polinomial",
     "subgoals": [
-      "Choose an exponent",
-      "Follow a power law",
-      "Match the proof"
+      "Escolher um expoente",
+      "Seguir uma lei de potência",
+      "Ajustar à demonstração"
     ]
   },
   {
-    "label": "Exponential decay",
-    "section": "Exponential decay",
+    "label": "Decaimento exponencial",
+    "section": "Decaimento exponencial",
     "subgoals": [
-      "Decay each epoch",
-      "Reach the target",
-      "Set a floor"
+      "Decair a cada época",
+      "Atingir a meta",
+      "Definir um piso"
     ]
   }
 ]

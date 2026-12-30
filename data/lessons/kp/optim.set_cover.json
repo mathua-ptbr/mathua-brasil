@@ -1,29 +1,29 @@
 [
   {
-    "label": "Test a cover",
-    "section": "Testing a cover",
+    "label": "Testar uma cobertura",
+    "section": "Testando uma cobertura",
     "subgoals": [
-      "check each element",
-      "require at least one chosen set",
-      "report an uncovered element"
+      "verificar cada elemento",
+      "exigir pelo menos um conjunto escolhido",
+      "reportar um elemento não coberto"
     ]
   },
   {
-    "label": "Find a minimum cover",
-    "section": "Finding a minimum cover",
+    "label": "Encontrar uma cobertura mínima",
+    "section": "Encontrando uma cobertura mínima",
     "subgoals": [
-      "enumerate by size",
-      "use the LP lower bound",
-      "use the greedy upper bound"
+      "enumerar por tamanho",
+      "usar o limite inferior da PL",
+      "usar o limite superior guloso"
     ]
   },
   {
-    "label": "Relate to vertex cover",
-    "section": "Comparing with a vertex cover",
+    "label": "Relacionar com a cobertura de vértices",
+    "section": "Comparando com uma cobertura de vértices",
     "subgoals": [
-      "map edges to elements",
-      "map vertex stars to sets",
-      "explain the special case"
+      "mapear arestas para elementos",
+      "mapear estrelas de vértices para conjuntos",
+      "explicar o caso especial"
     ]
   }
 ]

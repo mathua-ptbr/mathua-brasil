@@ -1,29 +1,29 @@
 [
   {
-    "label": "Universal elements of representable functors",
-    "section": "Universal elements of representable functors",
+    "label": "Elementos universais de funtores representáveis",
+    "section": "Elementos universais de funtores representáveis",
     "subgoals": [
-      "State the definition and hypotheses in universal elements of representable functors",
-      "Compute the finite count or construction in universal elements of representable functors",
-      "Test a boundary case or counterexample for universal elements of representable functors"
+      "Enunciar a definição e as hipóteses em elementos universais de funtores representáveis",
+      "Calcular a contagem finita ou a construção em elementos universais de funtores representáveis",
+      "Testar um caso limite ou contraexemplo para elementos universais de funtores representáveis"
     ]
   },
   {
-    "label": "Universal elements as isomorphisms",
-    "section": "Universal elements as isomorphisms",
+    "label": "Elementos universais como isomorfismos",
+    "section": "Elementos universais como isomorfismos",
     "subgoals": [
-      "State the definition and hypotheses in universal elements as isomorphisms",
-      "Compute the finite count or construction in universal elements as isomorphisms",
-      "Test a boundary case or counterexample for universal elements as isomorphisms"
+      "Enunciar a definição e as hipóteses em elementos universais como isomorfismos",
+      "Calcular a contagem finita ou a construção em elementos universais como isomorfismos",
+      "Testar um caso limite ou contraexemplo para elementos universais como isomorfismos"
     ]
   },
   {
-    "label": "Universal elements in groupoids",
-    "section": "Universal elements in groupoids",
+    "label": "Elementos universais em grupoides",
+    "section": "Elementos universais em grupoides",
     "subgoals": [
-      "State the definition and hypotheses in universal elements in groupoids",
-      "Compute the finite count or construction in universal elements in groupoids",
-      "Test a boundary case or counterexample for universal elements in groupoids"
+      "Enunciar a definição e as hipóteses em elementos universais em grupoides",
+      "Calcular a contagem finita ou a construção em elementos universais em grupoides",
+      "Testar um caso limite ou contraexemplo para elementos universais em grupoides"
     ]
   }
 ]

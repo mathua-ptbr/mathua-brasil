@@ -1,29 +1,29 @@
 [
   {
-    "label": "Cubic stability condition and critical gain",
-    "section": "Cubic stability condition and critical gain",
+    "label": "Condição de estabilidade para o caso cúbico e ganho crítico",
+    "section": "Condição de estabilidade cúbica e ganho crítico",
     "subgoals": [
-      "Apply a2 a1 greater than a0 to a monic cubic",
-      "Solve for critical constant gain K equal to A B",
-      "Distinguish marginal stability at equality from strict Hurwitz stability"
+      "Aplicar a2 a1 maior que a0 a um polinômio cúbico mônico",
+      "Resolver para o ganho constante crítico K igual a A B",
+      "Distinguir estabilidade marginal na igualdade da estabilidade estrita de Hurwitz"
     ]
   },
   {
-    "label": "First-column Routh array construction",
-    "section": "First-column Routh array construction",
+    "label": "Construção da primeira coluna do arranjo de Routh",
+    "section": "Construção do arranjo de Routh pela primeira coluna",
     "subgoals": [
-      "Compute the first entry b1 of the third Routh row",
-      "Determine the sign of b1 and its stability implication",
-      "Describe epsilon handling for a zero pivot"
+      "Calcular a primeira entrada b1 da terceira linha de Routh",
+      "Determinar o sinal de b1 e sua implicação para a estabilidade",
+      "Descrever o tratamento com épsilon para um pivô nulo"
     ]
   },
   {
-    "label": "Gain margin for a third-order loop",
-    "section": "Gain margin for a third-order loop",
+    "label": "Margem de ganho para uma malha de terceira ordem",
+    "section": "Margem de ganho para um laço de terceira ordem",
     "subgoals": [
-      "Write the characteristic polynomial for K over s(s+a)(s+b)",
-      "Derive K_max equal to a b(a+b)",
-      "Check stability over the open interval zero to K_max"
+      "Escrever o polinômio característico para K sobre s(s+a)(s+b)",
+      "Deduzir K_max igual a a b(a+b)",
+      "Verificar a estabilidade no intervalo aberto de zero a K_max"
     ]
   }
 ]

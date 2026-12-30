@@ -1,107 +1,107 @@
-# Modules
+# Módulos
 
 
-## Definition
+## Definição
 
-A module is the algebraic structure obtained by replacing the field of scalars in the definition of a vector space with a ring. The motivation is that several familiar constructions, such as ideals inside a ring, abelian groups regarded with their canonical \(\mathbb{Z}\)-action, and rings of polynomials viewed over their coefficient ring, all fit a single pattern in which the scalars need not be invertible. The resulting theory is broader than that of vector spaces and provides the common language used throughout commutative algebra and homological algebra.
+Um módulo é a estrutura algébrica obtida ao substituir o corpo de escalares, na definição de um espaço vetorial, por um anel. A motivação é que várias construções familiares, como os ideais dentro de um anel, os grupos abelianos considerados com sua ação canônica de \(\mathbb{Z}\) e os anéis de polinômios vistos sobre seu anel de coeficientes, encaixam-se em um único padrão no qual os escalares não precisam ser invertíveis. A teoria resultante é mais ampla do que a dos espaços vetoriais e fornece a linguagem comum usada em toda a álgebra comutativa e a álgebra homológica.
 
-Let \(R\) be a ring with unity. A left module over \(R\), or simply a left \(R\)-module, is an abelian group \((M, +)\) equipped with a scalar multiplication \(\cdot : R \times M \to M\) satisfying the following axioms:
+Seja \(R\) um anel com unidade. Um módulo à esquerda sobre \(R\), ou simplesmente um \(R\)-módulo à esquerda, é um grupo abeliano \((M, +)\) equipado com uma multiplicação por escalar \(\cdot : R \times M \to M\) que satisfaz os seguintes axiomas:
 
-- Distributivity over module addition: for all \(r \in R\) and \(\mathbf{u}, \mathbf{v} \in M\), one has \(r \cdot (\mathbf{u} + \mathbf{v}) = r \cdot \mathbf{u} + r \cdot \mathbf{v}\). 
-- Distributivity over ring addition: for all \(r, s \in R\) and \(\mathbf{v} \in M\), one has \((r + s) \cdot \mathbf{v} = r \cdot \mathbf{v} + s \cdot \mathbf{v}\).
-- Compatibility with ring multiplication: for all \(r, s \in R\) and \(\mathbf{v} \in M\), one has \((rs) \cdot \mathbf{v} = r \cdot (s \cdot \mathbf{v})\).
-- Identity action: for all \(\mathbf{v} \in M\), the multiplicative identity \(1 \in R\) satisfies \(1 \cdot \mathbf{v} = \mathbf{v}\).
+- Distributividade em relação à adição do módulo: para todos \(r \in R\) e \(\mathbf{u}, \mathbf{v} \in M\), tem-se \(r \cdot (\mathbf{u} + \mathbf{v}) = r \cdot \mathbf{u} + r \cdot \mathbf{v}\). 
+- Distributividade em relação à adição do anel: para todos \(r, s \in R\) e \(\mathbf{v} \in M\), tem-se \((r + s) \cdot \mathbf{v} = r \cdot \mathbf{v} + s \cdot \mathbf{v}\).
+- Compatibilidade com a multiplicação do anel: para todos \(r, s \in R\) e \(\mathbf{v} \in M\), tem-se \((rs) \cdot \mathbf{v} = r \cdot (s \cdot \mathbf{v})\).
+- Ação da identidade: para todo \(\mathbf{v} \in M\), a identidade multiplicativa \(1 \in R\) satisfaz \(1 \cdot \mathbf{v} = \mathbf{v}\).
 
-A right module over \(R\) is defined analogously by placing the scalar on the right of the vector and reversing the compatibility condition to \(\mathbf{v} \cdot (rs) = (\mathbf{v} \cdot r) \cdot s\). When \(R\) is commutative the two notions coincide, and one speaks simply of an \(R\)-module.
+Um módulo à direita sobre \(R\) é definido de forma análoga, colocando o escalar à direita do vetor e invertendo a condição de compatibilidade para \(\mathbf{v} \cdot (rs) = (\mathbf{v} \cdot r) \cdot s\). Quando \(R\) é comutativo, as duas noções coincidem, e fala-se simplesmente de um \(R\)-módulo.
 
-> The ring \(R\) over which \(M\) is defined is called the ring of scalars of \(M\). When \(R\) is a field, the axioms reduce exactly to those of a vector space, so every vector space is a module and the theory of modules contains the theory of vector spaces as a special case.
+> O anel \(R\) sobre o qual \(M\) é definido é chamado de anel de escalares de \(M\). Quando \(R\) é um corpo, os axiomas reduzem-se exatamente aos de um espaço vetorial, de modo que todo espaço vetorial é um módulo e a teoria dos módulos contém a teoria dos espaços vetoriais como caso particular.
 
 
-## Properties
+## Propriedades
 
-Several elementary consequences follow directly from the axioms. For any \(\mathbf{v} \in M\), multiplication by the additive identity of the ring satisfies \(0 \cdot \mathbf{v} = \mathbf{0}\). To see this, one writes:
+Várias consequências elementares decorrem diretamente dos axiomas. Para qualquer \(\mathbf{v} \in M\), a multiplicação pela identidade aditiva do anel satisfaz \(0 \cdot \mathbf{v} = \mathbf{0}\). Para ver isso, escreve-se:
 
 \[  
 0 \cdot \mathbf{v} = (0 + 0) \cdot \mathbf{v} = 0 \cdot \mathbf{v} + 0 \cdot \mathbf{v}  
 \]
 
-and then cancels \(0 \cdot \mathbf{v}\) from both sides using the abelian group structure of \((M, +)\). An analogous argument shows that \(r \cdot \mathbf{0} = \mathbf{0}\) for every \(r \in R\), and that \((-r) \cdot \mathbf{v} = -(r \cdot \mathbf{v}) = r \cdot (-\mathbf{v})\) for all \(r \in R\) and \(\mathbf{v} \in M\). In particular, taking \(r = 1\) one obtains \((-1) \cdot \mathbf{v} = -\mathbf{v}\).
+e então cancela-se \(0 \cdot \mathbf{v}\) de ambos os lados usando a estrutura de grupo abeliano de \((M, +)\). Um argumento análogo mostra que \(r \cdot \mathbf{0} = \mathbf{0}\) para todo \(r \in R\), e que \((-r) \cdot \mathbf{v} = -(r \cdot \mathbf{v}) = r \cdot (-\mathbf{v})\) para todos \(r \in R\) e \(\mathbf{v} \in M\). Em particular, tomando \(r = 1\) obtém-se \((-1) \cdot \mathbf{v} = -\mathbf{v}\).
 
-A difference with respect to vector spaces concerns the possible presence of nonzero elements that are annihilated by some nonzero scalar. An element \(\mathbf{v} \in M\) is called a torsion element if there exists a nonzero \(r \in R\) such that \(r \cdot \mathbf{v} = \mathbf{0}\). The set of all torsion elements of \(M\) is denoted \(T(M)\), and when \(R\) is an integral domain it is a submodule of \(M\). A module is called torsion-free if \(T(M) = \{\mathbf{0}\}\), and a torsion module if \(T(M) = M\). The absence of torsion is precisely the property that vector spaces enjoy automatically, since in a field the equation \(\alpha \cdot \mathbf{v} = \mathbf{0}\) with \(\alpha \neq 0\) forces \(\mathbf{v} = \mathbf{0}\) by invertibility of \(\alpha\).
-
-
-## Algebraic hierarchy
-
-The structures introduced so far form a chain of increasing rigidity. A group carries one operation with inverses. A ringcarries two operations, with inverses guaranteed only for addition. A field carries two operations, with inverses guaranteed for both addition and all nonzero elements under multiplication. A vector space is then built on top of a field, with the field acting on a separate set of vectors by scaling.
-
-A module sits between rings and vector spaces in this picture. It is constructed in the same way as a vector space, but the field of scalars is replaced by a ring. The loss of multiplicative inverses for general scalars produces a theory that is significantly richer in pathologies:
-
-- Bases need not exist.
-- Rank, when defined, need not be invariant for arbitrary rings.
-- Torsion phenomena appear and play a structural role.
-
-> Every vector space is a module over its field of scalars, and every abelian group is a module over the ring of integers. The category of modules over a ring \(R\) generalises both vector spaces and abelian groups, and reduces to either of them in the appropriate special case.
+Uma diferença em relação aos espaços vetoriais diz respeito à possível presença de elementos não nulos que são anulados por algum escalar não nulo. Um elemento \(\mathbf{v} \in M\) é chamado de elemento de torção se existe um \(r \in R\) não nulo tal que \(r \cdot \mathbf{v} = \mathbf{0}\). O conjunto de todos os elementos de torção de \(M\) é denotado por \(T(M)\) e, quando \(R\) é um domínio de integridade, é um submódulo de \(M\). Um módulo é chamado de livre de torção se \(T(M) = \{\mathbf{0}\}\), e de módulo de torção se \(T(M) = M\). A ausência de torção é precisamente a propriedade que os espaços vetoriais desfrutam automaticamente, pois em um corpo a equação \(\alpha \cdot \mathbf{v} = \mathbf{0}\) com \(\alpha \neq 0\) força \(\mathbf{v} = \mathbf{0}\) pela invertibilidade de \(\alpha\).
 
 
-## Examples
+## Hierarquia algébrica
 
-The most fundamental example is the following. Every abelian group \((A, +)\) carries a unique structure of \(\mathbb{Z}\)-module, in which the scalar multiplication of an integer \(n\) by an element \(a \in A\) is defined by repeated addition. For \(n > 0\) one sets:
+As estruturas introduzidas até aqui formam uma cadeia de rigidez crescente. Um grupo carrega uma operação com inversos. Um anel carrega duas operações, com inversos garantidos apenas para a adição. Um corpo carrega duas operações, com inversos garantidos tanto para a adição quanto para todos os elementos não nulos sob multiplicação. Um espaço vetorial é então construído sobre um corpo, com o corpo agindo sobre um conjunto separado de vetores por escalonamento.
+
+Um módulo situa-se entre os anéis e os espaços vetoriais nesse quadro. Ele é construído da mesma forma que um espaço vetorial, mas o corpo de escalares é substituído por um anel. A perda dos inversos multiplicativos para escalares gerais produz uma teoria significativamente mais rica em patologias:
+
+- Bases podem não existir.
+- O posto, quando definido, pode não ser invariante para anéis arbitrários.
+- Fenômenos de torção aparecem e desempenham um papel estrutural.
+
+> Todo espaço vetorial é um módulo sobre seu corpo de escalares, e todo grupo abeliano é um módulo sobre o anel dos inteiros. A categoria dos módulos sobre um anel \(R\) generaliza tanto os espaços vetoriais quanto os grupos abelianos, e reduz-se a qualquer um deles no caso particular apropriado.
+
+
+## Exemplos
+
+O exemplo mais fundamental é o seguinte. Todo grupo abeliano \((A, +)\) carrega uma única estrutura de \(\mathbb{Z}\)-módulo, na qual a multiplicação por escalar de um inteiro \(n\) por um elemento \(a \in A\) é definida por adição repetida. Para \(n > 0\) define-se:
 
 \[  
-n \cdot a = \underbrace{a + a + \cdots + a}_{n \text{ summands}}  
+n \cdot a = \underbrace{a + a + \cdots + a}_{n \text{ parcelas}}  
 \]
 
-For \(n < 0\) one sets \(n \cdot a = -((-n) \cdot a)\), and for \(n = 0\) one sets \(0 \cdot a = 0\). The four module axioms reduce in this case to standard properties of integer multiples in an abelian group, so the theory of \(\mathbb{Z}\)-modules and the theory of abelian groups coincide.
+Para \(n < 0\) define-se \(n \cdot a = -((-n) \cdot a)\), e para \(n = 0\) define-se \(0 \cdot a = 0\). Os quatro axiomas de módulo reduzem-se, nesse caso, a propriedades padrão dos múltiplos inteiros em um grupo abeliano, de modo que a teoria dos \(\mathbb{Z}\)-módulos e a teoria dos grupos abelianos coincidem.
 
-Let \(R\) be a ring and let \(n\) be a positive integer. The set \(R^n\) of ordered \(n\)-tuples with entries in \(R\), equipped with componentwise addition and componentwise scalar multiplication, is an \(R\)-module. This is the direct generalisation of the vector space \(F^n\) considered over a field \(F\). When \(R = \mathbb{Z}\), the module \(\mathbb{Z}^n\) is the prototypical example of a free module of finite rank.
-
-
-Every ring \(R\) is a module over itself, with scalar multiplication given by the ring multiplication. The submodules of \(R\) regarded as a left \(R\)-module are precisely the left ideals of \(R\). This perspective unifies the language of ideals and modules and provides one of the chief motivations for studying modules in commutative algebra.
-
-The set \(\mathbb{Z}/n\mathbb{Z}\) is an abelian group of order \(n\), so by the construction above it is a \(\mathbb{Z}\)-module. Every element \(\bar{a} \in \mathbb{Z}/n\mathbb{Z}\) satisfies \(n \cdot \bar{a} = 0\), so the entire module is torsion. This shows that even a finitely generated \(\mathbb{Z}\)-module need not admit a basis, since the existence of a torsion element prevents any subset containing it from being linearly independent.
+Seja \(R\) um anel e seja \(n\) um inteiro positivo. O conjunto \(R^n\) das \(n\)-uplas ordenadas com entradas em \(R\), equipado com adição componente a componente e multiplicação por escalar componente a componente, é um \(R\)-módulo. Esta é a generalização direta do espaço vetorial \(F^n\) considerado sobre um corpo \(F\). Quando \(R = \mathbb{Z}\), o módulo \(\mathbb{Z}^n\) é o exemplo prototípico de módulo livre de posto finito.
 
 
-## Submodules
+Todo anel \(R\) é um módulo sobre si mesmo, com multiplicação por escalar dada pela multiplicação do anel. Os submódulos de \(R\) considerados como \(R\)-módulo à esquerda são precisamente os ideais à esquerda de \(R\). Essa perspectiva unifica a linguagem dos ideais e dos módulos e fornece uma das principais motivações para o estudo de módulos em álgebra comutativa.
 
-A nonempty subset \(N \subseteq M\) is called a submodule of \(M\) if \(N\) is itself an \(R\)-module under the operations inherited from \(M\). Equivalently, \(N\) is a submodule if for all \(\mathbf{u}, \mathbf{v} \in N\) and all \(r \in R\) one has \(\mathbf{u} + \mathbf{v} \in N\) and \(r \cdot \mathbf{v} \in N\). The two conditions together express closure under arbitrary \(R\)-linear combinations, and they imply that the zero element \(\mathbf{0}\) belongs to every submodule.
-
-Every module \(M\) has at least two submodules: the trivial submodule \(\{\mathbf{0}\}\) and \(M\) itself. Any submodule different from \(M\) is called a proper submodule.
-
-As an example, consider the \(\mathbb{Z}\)-module \(\mathbb{Z}\) and the subset \(2\mathbb{Z}\) of even integers. For any \(a, b \in 2\mathbb{Z}\) the sum \(a + b\) is again even, and for any \(n \in \mathbb{Z}\) and \(a \in 2\mathbb{Z}\) the product \(n \cdot a\) is also even. Both closure conditions are satisfied, so \(2\mathbb{Z}\) is a submodule of \(\mathbb{Z}\). More generally, every subgroup of an abelian group \(A\) is automatically a \(\mathbb{Z}\)-submodule of \(A\), since the additive structure already controls integer scalar multiplication.
+O conjunto \(\mathbb{Z}/n\mathbb{Z}\) é um grupo abeliano de ordem \(n\), de modo que, pela construção acima, é um \(\mathbb{Z}\)-módulo. Todo elemento \(\bar{a} \in \mathbb{Z}/n\mathbb{Z}\) satisfaz \(n \cdot \bar{a} = 0\), então o módulo inteiro é de torção. Isso mostra que mesmo um \(\mathbb{Z}\)-módulo finitamente gerado pode não admitir uma base, pois a existência de um elemento de torção impede que qualquer subconjunto que o contenha seja linearmente independente.
 
 
-## Free modules and bases
+## Submódulos
 
-A subset \(S \subseteq M\) is called linearly independent over \(R\) if the only finite combination
+Um subconjunto não vazio \(N \subseteq M\) é chamado de submódulo de \(M\) se \(N\) é ele próprio um \(R\)-módulo sob as operações herdadas de \(M\). Equivalentemente, \(N\) é um submódulo se, para todos \(\mathbf{u}, \mathbf{v} \in N\) e todo \(r \in R\), tem-se \(\mathbf{u} + \mathbf{v} \in N\) e \(r \cdot \mathbf{v} \in N\). As duas condições juntas expressam o fechamento sob combinações \(R\)-lineares arbitrárias, e implicam que o elemento nulo \(\mathbf{0}\) pertence a todo submódulo.
+
+Todo módulo \(M\) tem pelo menos dois submódulos: o submódulo trivial \(\{\mathbf{0}\}\) e o próprio \(M\). Qualquer submódulo diferente de \(M\) é chamado de submódulo próprio.
+
+Como exemplo, considere o \(\mathbb{Z}\)-módulo \(\mathbb{Z}\) e o subconjunto \(2\mathbb{Z}\) dos inteiros pares. Para quaisquer \(a, b \in 2\mathbb{Z}\) a soma \(a + b\) é novamente par, e para quaisquer \(n \in \mathbb{Z}\) e \(a \in 2\mathbb{Z}\) o produto \(n \cdot a\) também é par. Ambas as condições de fechamento são satisfeitas, então \(2\mathbb{Z}\) é um submódulo de \(\mathbb{Z}\). Mais geralmente, todo subgrupo de um grupo abeliano \(A\) é automaticamente um \(\mathbb{Z}\)-submódulo de \(A\), pois a estrutura aditiva já controla a multiplicação por escalar inteiro.
+
+
+## Módulos livres e bases
+
+Um subconjunto \(S \subseteq M\) é chamado de linearmente independente sobre \(R\) se a única combinação finita
 
 \[  
 r_1 \mathbf{v}_1 + r_2 \mathbf{v}_2 + \cdots + r_k \mathbf{v}_k = \mathbf{0}  
 \]
 
-with \(\mathbf{v}_i \in S\) and \(r_i \in R\) is the trivial one in which every coefficient \(r_i\) is equal to zero. The set \(S\) is said to span \(M\) if every element of \(M\) can be written as a finite \(R\)-linear combination of elements of \(S\). A basis of \(M\) is a linearly independent spanning set.
+com \(\mathbf{v}_i \in S\) e \(r_i \in R\) é a trivial, na qual todo coeficiente \(r_i\) é igual a zero. Diz-se que o conjunto \(S\) gera \(M\) se todo elemento de \(M\) pode ser escrito como uma combinação \(R\)-linear finita de elementos de \(S\). Uma base de \(M\) é um conjunto gerador linearmente independente.
 
-A module that admits a basis is called a free module, and the cardinality of any basis is called its rank. For modules over a commutative ring the rank is well-defined, in the sense that any two bases have the same cardinality. The module \(R^n\) is free of rank \(n\) over \(R\), with basis given by the canonical \(n\)-tuples having a 1 in one position and 0 in all others.
+Um módulo que admite uma base é chamado de módulo livre, e a cardinalidade de qualquer base é chamada de seu posto. Para módulos sobre um anel comutativo o posto é bem definido, no sentido de que quaisquer duas bases têm a mesma cardinalidade. O módulo \(R^n\) é livre de posto \(n\) sobre \(R\), com base dada pelas \(n\)-uplas canônicas que têm um 1 em uma posição e 0 em todas as outras.
 
-Not every module is free. The \(\mathbb{Z}\)-module \(\mathbb{Z}/n\mathbb{Z}\) admits no basis whenever \(n > 1\), since every element is annihilated by \(n\) and cannot belong to a linearly independent set. This is the precise point at which the analogy with vector spaces breaks down. Over a field every module is free, and the rank coincides with the dimension. Over a general ring, freeness is the exception rather than the rule.
+Nem todo módulo é livre. O \(\mathbb{Z}\)-módulo \(\mathbb{Z}/n\mathbb{Z}\) não admite base sempre que \(n > 1\), pois todo elemento é anulado por \(n\) e não pode pertencer a um conjunto linearmente independente. Este é o ponto preciso em que a analogia com os espaços vetoriais se rompe. Sobre um corpo todo módulo é livre, e o posto coincide com a dimensão. Sobre um anel geral, a liberdade é a exceção e não a regra.
 
-> The integers \(\mathbb{Z}\), regarded as a \(\mathbb{Z}\)-module, are free of rank 1 with basis \(\{1\}\). The module \(\mathbb{Z}/2\mathbb{Z}\), by contrast, is generated by the single element \(\bar{1}\), but \(\bar{1}\) is not linearly independent because \(2 \cdot \bar{1} = 0\) holds in \(\mathbb{Z}/2\mathbb{Z}\) while \(2 \neq 0\) in \(\mathbb{Z}\).
+> Os inteiros \(\mathbb{Z}\), considerados como um \(\mathbb{Z}\)-módulo, são livres de posto 1 com base \(\{1\}\). O módulo \(\mathbb{Z}/2\mathbb{Z}\), em contraste, é gerado pelo único elemento \(\bar{1}\), mas \(\bar{1}\) não é linearmente independente porque \(2 \cdot \bar{1} = 0\) vale em \(\mathbb{Z}/2\mathbb{Z}\) enquanto \(2 \neq 0\) em \(\mathbb{Z}\).
 
 
-## Module homomorphisms and isomorphisms
+## Homomorfismos e isomorfismos de módulos
 
-A module homomorphism, also called an \(R\)-linear map, is a function \(\varphi : M \to N\) between two left \(R\)-modules that preserves both the additive structure and the action of the ring. Explicitly, \(\varphi\) is a homomorphism if for all \(\mathbf{u}, \mathbf{v} \in M\) and all \(r \in R\) the following two identities hold:
+Um homomorfismo de módulos, também chamado de aplicação \(R\)-linear, é uma função \(\varphi : M \to N\) entre dois \(R\)-módulos à esquerda que preserva tanto a estrutura aditiva quanto a ação do anel. Explicitamente, \(\varphi\) é um homomorfismo se, para todos \(\mathbf{u}, \mathbf{v} \in M\) e todo \(r \in R\), valem as duas identidades a seguir:
 
 \[\varphi(\mathbf{u} + \mathbf{v}) = \varphi(\mathbf{u}) + \varphi(\mathbf{v})\]  
 \[\varphi(r \cdot \mathbf{v}) = r \cdot \varphi(\mathbf{v})\]
 
-These two conditions can be combined into the single requirement that \(\varphi(r\mathbf{u} + s\mathbf{v}) = r \varphi(\mathbf{u}) + s \varphi(\mathbf{v})\) for all \(r, s \in R\) and \(\mathbf{u}, \mathbf{v} \in M\). The kernel and image of a module homomorphism are defined as follows:
+Essas duas condições podem ser combinadas no único requisito de que \(\varphi(r\mathbf{u} + s\mathbf{v}) = r \varphi(\mathbf{u}) + s \varphi(\mathbf{v})\) para todos \(r, s \in R\) e \(\mathbf{u}, \mathbf{v} \in M\). O núcleo e a imagem de um homomorfismo de módulos são definidos como segue:
 
 \[\ker(\varphi) = \{\mathbf{v} \in M : \varphi(\mathbf{v}) = \mathbf{0}\}\]  
 \[\mathrm{im}(\varphi) = \{\varphi(\mathbf{v}) : \mathbf{v} \in M\}\]
 
-The kernel is a submodule of \(M\), and the image is a submodule of \(N\). A homomorphism is injective if and only if its kernel reduces to the zero submodule.
+O núcleo é um submódulo de \(M\), e a imagem é um submódulo de \(N\). Um homomorfismo é injetor se e somente se seu núcleo se reduz ao submódulo nulo.
 
-A module homomorphism that is bijective is called a module isomorphism, and two modules are isomorphic, written \(M \cong N\), if an isomorphism between them exists. As an illustration of how flexible the notion can be, consider the \(\mathbb{Z}\)-module \(\mathbb{Z}\) and the map \(\varphi : \mathbb{Z} \to \mathbb{Z}\) defined by \(\varphi(a) = 2a\). For any \(a, b \in \mathbb{Z}\) one has:
+Um homomorfismo de módulos que é bijetor é chamado de isomorfismo de módulos, e dois módulos são isomorfos, escrito \(M \cong N\), se existe um isomorfismo entre eles. Como ilustração de quão flexível a noção pode ser, considere o \(\mathbb{Z}\)-módulo \(\mathbb{Z}\) e a aplicação \(\varphi : \mathbb{Z} \to \mathbb{Z}\) definida por \(\varphi(a) = 2a\). Para quaisquer \(a, b \in \mathbb{Z}\) tem-se:
 
 \[  
 \begin{align}  
@@ -111,6 +111,6 @@ A module homomorphism that is bijective is called a module isomorphism, and two 
 \end{align}  
 \]
 
-A direct verification also shows \(\varphi(n \cdot a) = 2na = n \cdot \varphi(a)\) for every \(n \in \mathbb{Z}\), so \(\varphi\) is \(\mathbb{Z}\)-linear. Its kernel is the trivial submodule \(\{0\}\), so \(\varphi\) is injective, and its image is the proper submodule \(2\mathbb{Z}\). The map \(\varphi\) is therefore an isomorphism between \(\mathbb{Z}\) and its proper submodule \(2\mathbb{Z}\), a phenomenon that cannot occur for finite-dimensional vector spaces, where an injective linear map from a space to itself is necessarily surjective.
+Uma verificação direta também mostra \(\varphi(n \cdot a) = 2na = n \cdot \varphi(a)\) para todo \(n \in \mathbb{Z}\), então \(\varphi\) é \(\mathbb{Z}\)-linear. Seu núcleo é o submódulo trivial \(\{0\}\), então \(\varphi\) é injetora, e sua imagem é o submódulo próprio \(2\mathbb{Z}\). A aplicação \(\varphi\) é, portanto, um isomorfismo entre \(\mathbb{Z}\) e seu submódulo próprio \(2\mathbb{Z}\), um fenômeno que não pode ocorrer para espaços vetoriais de dimensão finita, nos quais uma aplicação linear injetora de um espaço nele mesmo é necessariamente sobrejetora.
 
-> The example above highlights one of the most important differences between modules and vector spaces. The rank-nullity theorem and the equivalence between injectivity and surjectivity for endomorphisms of finite-dimensional spaces both rely on the absence of torsion and on the freeness of every vector space, properties that fail in the general module-theoretic setting.
+> O exemplo acima destaca uma das diferenças mais importantes entre módulos e espaços vetoriais. O teorema do posto e da nulidade e a equivalência entre injetividade e sobrejetividade para endomorfismos de espaços de dimensão finita dependem ambos da ausência de torção e da liberdade de todo espaço vetorial, propriedades que falham no contexto geral da teoria dos módulos.

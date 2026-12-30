@@ -1,15 +1,15 @@
-# The Extreme Value Theorem
+# O Teorema do Valor Extremo
 
-**Extreme value theorem:** a continuous function on a closed bounded interval attains a maximum and a minimum, so there are points of the interval where the function takes its largest and smallest values.
+**Teorema do valor extremo:** uma função contínua em um intervalo fechado e limitado atinge um máximo e um mínimo, ou seja, existem pontos do intervalo em que a função assume seus maiores e menores valores.
 
-## The statement
+## O enunciado
 
-A function continuous on a closed bounded interval has a maximum value and a minimum value that are actually attained at points of the interval. Both hypotheses are needed: the interval must be closed so the endpoints are included and bounded so the values cannot run away. The theorem turns a bound on the values into the existence of a place where the bound is reached, which is exactly what optimisation and many existence proofs require.
+Uma função contínua em um intervalo fechado e limitado tem um valor máximo e um valor mínimo que são de fato atingidos em pontos do intervalo. Ambas as hipóteses são necessárias: o intervalo deve ser fechado, para que os extremos sejam incluídos, e limitado, para que os valores não escapem. O teorema transforma uma cota sobre os valores na existência de um ponto em que a cota é atingida, que é exatamente o que a otimização e muitas provas de existência exigem.
 
-## Why the hypotheses matter
+## Por que as hipóteses importam
 
-Drop either hypothesis and the conclusion fails. The function one over x is continuous on the half-open interval from nought to one but is unbounded there, so it has no maximum. The same function is continuous on the open interval from nought to one but again unbounded. On the whole line the identity function is continuous and bounded below but has no maximum. Each example removes exactly one hypothesis and loses exactly one part of the conclusion, which is the sharpest way to see why both are stated.
+Retire qualquer uma das hipóteses e a conclusão falha. A função um sobre x é contínua no intervalo semiaberto de zero a um, mas é ilimitada ali, de modo que não tem máximo. A mesma função é contínua no intervalo aberto de zero a um, mas novamente é ilimitada. Em toda a reta, a função identidade é contínua e limitada inferiormente, mas não tem máximo. Cada exemplo remove exatamente uma hipótese e perde exatamente uma parte da conclusão, que é a maneira mais precisa de ver por que ambas são enunciadas.
 
-## Consequences
+## Consequências
 
-The theorem says the continuous image of a closed bounded interval is again a closed bounded interval, so it is bounded and attains its endpoints. It is the existence half of every maximum-minimum optimisation: the candidates found by calculus are compared knowing that a largest value exists. Together with the intermediate value theorem it shows that a continuous function on a closed bounded interval takes every value between its attained minimum and maximum, so the image is exactly that interval.
+O teorema diz que a imagem contínua de um intervalo fechado e limitado é novamente um intervalo fechado e limitado, portanto é limitada e atinge seus extremos. É a metade da existência de toda otimização de máximo e mínimo: os candidatos encontrados pelo cálculo são comparados sabendo que existe um maior valor. Juntamente com o teorema do valor intermediário, mostra que uma função contínua em um intervalo fechado e limitado assume todos os valores entre seu mínimo e seu máximo atingidos, de modo que a imagem é exatamente esse intervalo.

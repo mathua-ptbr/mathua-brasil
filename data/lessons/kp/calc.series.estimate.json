@@ -1,45 +1,45 @@
 [
   {
-    "label": "The alternating remainder",
-    "section": "The alternating remainder",
+    "label": "O resto da série alternada",
+    "section": "O resto alternado",
     "subgoals": [
-      "For an alternating series the remainder is bounded by the next term.",
-      "The bound is tight enough for numerical estimates."
+      "Para uma série alternada, o resto é limitado pelo termo seguinte.",
+      "A cota é suficientemente justa para estimativas numéricas."
     ],
     "visual": {
       "type": "calc.seriessum",
-      "title": "The next term bounds the error",
-      "caption": "The alternating terms change sign, so the partial sums overshoot and undershoot the limit. The gap is never larger than the next term.",
+      "title": "O termo seguinte limita o erro",
+      "caption": "Os termos alternados mudam de sinal, então as somas parciais ultrapassam e ficam aquém do limite. A diferença nunca é maior que o termo seguinte.",
       "params": {
         "kind": "alternating",
         "terms": 12
       },
       "predict": {
-        "question": "For an alternating series, the remainder after N terms is bounded by:",
+        "question": "Para uma série alternada, o resto após N termos é limitado por:",
         "options": [
-          "The next term",
-          "The partial sum",
-          "The limit"
+          "O termo seguinte",
+          "A soma parcial",
+          "O limite"
         ],
         "answer": 0,
-        "explain": "The alternating remainder is at most the first omitted term in absolute value, so the partial sum is within one term of ln 2 here."
+        "explain": "O resto da série alternada é, em valor absoluto, no máximo o primeiro termo omitido, então a soma parcial está a menos de um termo de ln 2 aqui."
       }
     }
   },
   {
-    "label": "The integral remainder",
-    "section": "The integral remainder",
+    "label": "O resto pela integral",
+    "section": "O resto integral",
     "subgoals": [
-      "The integral test gives upper and lower bounds for a sum.",
-      "The remainder lies between two adjacent integrals."
+      "O teste da integral fornece cotas superior e inferior para uma soma.",
+      "O resto está entre duas integrais adjacentes."
     ]
   },
   {
-    "label": "Choosing enough terms",
-    "section": "Choosing enough terms",
+    "label": "Escolhendo termos suficientes",
+    "section": "Escolhendo termos suficientes",
     "subgoals": [
-      "Decide the accuracy first.",
-      "Use the remainder bound to solve for the number of terms."
+      "Decida primeiro a precisão desejada.",
+      "Use a cota do resto para determinar o número de termos."
     ]
   }
 ]

@@ -1,19 +1,19 @@
-# Nakayama's lemma
+# Lema de Nakayama
 
-Nakayama's lemma studies Nakayama's lemma relates a finitely generated module to its quotient by the Jacobson radical. The lesson separates the setup, the computation and the interpretation so practice can test each move.
+O lema de Nakayama estuda como o lema de Nakayama relaciona um módulo finitamente gerado com seu quociente pelo radical de Jacobson. A lição separa a configuração, o cálculo e a interpretação para que a prática possa testar cada passo.
 
-## The hypothesis
+## A hipótese
 
-The hypothesis starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+A hipótese parte dos objetos que definem o problema. Identifique o que é dado, enuncie a relação que governa a situação e verifique as hipóteses antes de substituir números.
 
-## Minimal generators
+## Geradores minimais
 
-Minimal generators carries out the computation. Work with explicit small data, simplify exactly and keep the signs and dimensions consistent.
+Geradores minimais realiza o cálculo. Trabalhe com dados pequenos e explícitos, simplifique de forma exata e mantenha os sinais e as dimensões consistentes.
 
-## The quotient
+## O quociente
 
-The quotient interprets the result and checks it against the definition. Compare with a second example and state what the answer means in nakayama's lemma.
+O quociente interpreta o resultado e o confere com a definição. Compare com um segundo exemplo e diga o que a resposta significa no lema de Nakayama.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de prosseguir.

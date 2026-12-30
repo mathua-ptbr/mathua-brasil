@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kleisli morphisms",
-    "section": "Kleisli morphisms",
+    "label": "Morfismos de Kleisli",
+    "section": "Morfismos de Kleisli",
     "subgoals": [
-      "State the definition and hypotheses in kleisli morphisms",
-      "Compute the finite count or construction in kleisli morphisms",
-      "Test a boundary case or counterexample for kleisli morphisms"
+      "Enunciar a definição e as hipóteses em morfismos de Kleisli",
+      "Calcular a contagem finita ou a construção em morfismos de Kleisli",
+      "Testar um caso limite ou contraexemplo para morfismos de Kleisli"
     ]
   },
   {
-    "label": "Kleisli composition in the powerset monad",
-    "section": "Kleisli composition in the powerset monad",
+    "label": "Composição de Kleisli na mônada das partes",
+    "section": "Composição de Kleisli na mônada das partes",
     "subgoals": [
-      "State the definition and hypotheses in kleisli composition in the powerset monad",
-      "Compute the finite count or construction in kleisli composition in the powerset monad",
-      "Test a boundary case or counterexample for kleisli composition in the powerset monad"
+      "Enunciar a definição e as hipóteses em composição de Kleisli na mônada das partes",
+      "Calcular a contagem finita ou a construção em composição de Kleisli na mônada das partes",
+      "Testar um caso limite ou contraexemplo para composição de Kleisli na mônada das partes"
     ]
   },
   {
-    "label": "Kleisli category of the reader monad",
-    "section": "Kleisli category of the reader monad",
+    "label": "Categoria de Kleisli da mônada de leitura",
+    "section": "Categoria de Kleisli da mônada do leitor",
     "subgoals": [
-      "State the definition and hypotheses in kleisli category of the reader monad",
-      "Compute the finite count or construction in kleisli category of the reader monad",
-      "Test a boundary case or counterexample for kleisli category of the reader monad"
+      "Enunciar a definição e as hipóteses em categoria de Kleisli da mônada de leitura",
+      "Calcular a contagem finita ou a construção em categoria de Kleisli da mônada de leitura",
+      "Testar um caso limite ou contraexemplo para categoria de Kleisli da mônada de leitura"
     ]
   }
 ]

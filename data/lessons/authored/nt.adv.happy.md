@@ -1,19 +1,19 @@
-# Happy numbers
+# Números felizes
 
-A happy number reaches 1 under the map that sums the squares of the digits. Unhappy numbers eventually enter a cycle.
+Um número feliz chega a 1 sob a aplicação que soma os quadrados dos dígitos. Números infelizes acabam entrando em um ciclo.
 
-## The digit-square map
+## A aplicação do quadrado dos dígitos
 
-Replace a number by the sum of the squares of its decimal digits. Repeat the operation. The map is deterministic, so the sequence is fixed once the starting number is chosen.
+Substitua um número pela soma dos quadrados dos seus dígitos decimais. Repita a operação. A aplicação é determinística, então a sequência fica fixa assim que o número inicial é escolhido.
 
-## The happiness test
+## O teste de felicidade
 
-A number is happy when its digit-square sequence reaches 1. It is unhappy when the sequence enters the cycle that contains 4. Every starting value does one or the other.
+Um número é feliz quando sua sequência do quadrado dos dígitos chega a 1. Ele é infeliz quando a sequência entra no ciclo que contém 4. Todo valor inicial faz uma coisa ou a outra.
 
-## Searching forward
+## Buscando para frente
 
-To find the next happy number after a bound, test successive integers with the digit-square map. The first one that reaches 1 is the answer. The search is finite and usually short.
+Para encontrar o próximo número feliz após um limite, teste inteiros sucessivos com a aplicação do quadrado dos dígitos. O primeiro que chega a 1 é a resposta. A busca é finita e geralmente curta.
 
-The three sections are one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving to the next question.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Quando houver um segundo método disponível, compare os dois resultados antes de passar para a próxima questão.

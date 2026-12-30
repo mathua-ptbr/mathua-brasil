@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and bootstrap hypotheses",
-    "section": "Zero-coupon yield curve and bootstrapping: definition and assumptions",
+    "label": "Definições e hipóteses do bootstrapping",
+    "section": "Curva de juros zero-cupom e bootstrapping: definição e hipóteses",
     "subgoals": [
-      "Define the zero-coupon spot rate and spot discount factor for each maturity t",
-      "State the no-arbitrage, default-free and annual-compounding assumptions of bootstrapping",
-      "Write the present-value equation linking coupon bond prices to spot discount factors"
+      "Definir a taxa à vista (spot) de cupom zero e o fator de desconto à vista para cada vencimento t",
+      "Enunciar as hipóteses de ausência de arbitragem, ausência de risco de crédito e capitalização anual do bootstrapping",
+      "Escrever a equação de valor presente que relaciona os preços dos títulos com cupom aos fatores de desconto à vista"
     ]
   },
   {
-    "label": "Bootstrapping derivation",
-    "section": "Zero-coupon yield curve and bootstrapping: derivation and core formulas",
+    "label": "Dedução do bootstrapping",
+    "section": "Curva de juros zero-cupom e bootstrapping: dedução e fórmulas centrais",
     "subgoals": [
-      "Subtract discounted earlier coupons from a par bond price to isolate the final discount factor",
-      "Solve the two-year par bond equation for the two-year spot rate in closed form",
-      "Convert a discount factor into an annual spot rate by taking the n-th root"
+      "Subtrair os cupons anteriores descontados do preço de um título ao par para isolar o fator de desconto final",
+      "Resolver a equação do título ao par de dois anos para a taxa à vista de dois anos na forma fechada",
+      "Converter um fator de desconto em uma taxa à vista anual extraindo a n-ésima raiz"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Zero-coupon yield curve and bootstrapping: worked example and boundary cases",
+    "label": "Exemplo resolvido e casos-limite",
+    "section": "Curva de juros zero-cupom e bootstrapping: exemplo resolvido e casos-limite",
     "subgoals": [
-      "Bootstrap a two-year spot rate from a one-year rate and a two-year par coupon",
-      "Check the flat-curve boundary where every spot rate equals the par coupon",
-      "Explain why a coupon bond yield is not equal to the spot rate at its maturity"
+      "Fazer o bootstrapping de uma taxa à vista de dois anos a partir de uma taxa de um ano e de um cupom ao par de dois anos",
+      "Verificar o caso-limite de curva plana, em que toda taxa à vista é igual ao cupom ao par",
+      "Explicar por que o rendimento de um título com cupom não é igual à taxa à vista em seu vencimento"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "EPQ and discount cost definitions",
-    "section": "Definition and notation",
+    "label": "Definições de custo de EPQ e descontos",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define production rate, demand rate, setup cost and holding cost for economic production quantity",
-      "Write the EPQ cost including the finite-production-rate inventory factor",
-      "Write all-units discount total annual cost with purchase, ordering and holding terms"
+      "Definir taxa de produção, taxa de demanda, custo de preparação e custo de manutenção para a quantidade econômica de produção",
+      "Escrever o custo de EPQ incluindo o fator de estoque com taxa de produção finita",
+      "Escrever o custo anual total com desconto por faixas de quantidade, incluindo os termos de compra, pedido e manutenção"
     ]
   },
   {
-    "label": "EPQ and breakpoint derivation",
-    "section": "Assumptions and derivation",
+    "label": "Dedução de EPQ e pontos de quebra",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Differentiate the EPQ cost and derive the optimal lot size formula",
-      "Verify the EOQ limit as production rate becomes very large",
-      "Explain why each discount break requires evaluating both the unconstrained quantity and the breakpoint"
+      "Derivar o custo de EPQ e obter a fórmula do lote ótimo",
+      "Verificar o limite do EOQ quando a taxa de produção se torna muito grande",
+      "Explicar por que cada faixa de desconto exige avaliar tanto a quantidade irrestrita quanto o ponto de quebra"
     ]
   },
   {
-    "label": "Production and discount calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de produção e descontos",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute an economic production quantity from annual demand, rates and cost parameters",
-      "Calculate total annual cost for a specified discount order quantity",
-      "Find the minimum order count and ordering cost at a discount threshold"
+      "Calcular uma quantidade econômica de produção a partir da demanda anual, taxas e parâmetros de custo",
+      "Calcular o custo anual total para uma quantidade de pedido com desconto especificada",
+      "Encontrar o número mínimo de pedidos e o custo de pedido em um limiar de desconto"
     ]
   }
 ]

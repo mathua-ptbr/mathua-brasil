@@ -1,21 +1,21 @@
-# Confounding
+# Confusão
 
-A confounder influences both the treatment and the outcome. Ignoring it mixes the treatment effect with the effect of the confounder.
+Um fator de confusão influencia tanto o tratamento quanto o desfecho. Ignorá-lo mistura o efeito do tratamento com o efeito do fator de confusão.
 
-## The backdoor path
+## O caminho da porta dos fundos
 
-A confounder opens a path from treatment to outcome that does not pass through the treatment effect. That path must be blocked.
+Um fator de confusão abre um caminho do tratamento até o desfecho que não passa pelo efeito do tratamento. Esse caminho precisa ser bloqueado.
 
-## Adjustment
+## Ajuste
 
-Conditioning on a valid adjustment set blocks every backdoor path. The set must not contain descendants of the treatment.
+Condicionar a um conjunto de ajuste válido bloqueia todos os caminhos da porta dos fundos. O conjunto não pode conter descendentes do tratamento.
 
-## The bias
+## O viés
 
-The unadjusted difference equals the true effect plus the confounding bias. The bias vanishes only when the confounder is balanced across groups.
+A diferença não ajustada é igual ao efeito verdadeiro mais o viés de confusão. O viés desaparece apenas quando o fator de confusão está balanceado entre os grupos.
 
-To check your understanding, draw the path, choose a set and compare the difference.
+Para verificar sua compreensão, desenhe o caminho, escolha um conjunto e compare a diferença.
 
-Confounding is a path problem before it is a modelling problem.
+A confusão é um problema de caminhos antes de ser um problema de modelagem.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

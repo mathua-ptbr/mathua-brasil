@@ -1,21 +1,21 @@
-# Online gradient descent
+# Descida do gradiente online
 
-Online gradient descent makes one step per arriving example and is judged by regret against the best fixed point.
+A descida do gradiente online dá um passo por exemplo que chega e é avaliada pelo arrependimento em relação ao melhor ponto fixo.
 
-## Regret
+## Arrependimento
 
-After many rounds the regret is the total loss minus the loss of the best fixed decision. A sublinear regret means the average gap vanishes.
+Depois de muitas rodadas, o arrependimento é a perda total menos a perda da melhor decisão fixa. Um arrependimento sublinear significa que a diferença média tende a zero.
 
-## The bound
+## A cota
 
-With a diminishing step proportional to one over the square root of the round count the regret grows as that square root for convex losses. The bound needs no distributional assumption.
+Com um passo decrescente proporcional a um sobre a raiz quadrada do número de rodadas, o arrependimento cresce como essa raiz quadrada para perdas convexas. A cota não precisa de nenhuma hipótese sobre a distribuição.
 
-## Static versus dynamic
+## Estático versus dinâmico
 
-A static comparator is one fixed point. A dynamic comparator changes with time and admits a larger regret.
+Um comparador estático é um ponto fixo. Um comparador dinâmico muda com o tempo e admite um arrependimento maior.
 
-To check your understanding, compute a regret, evaluate a root step and pick a comparator.
+Para verificar sua compreensão, calcule um arrependimento, avalie um passo com raiz e escolha um comparador.
 
-Online learning changes the question from convergence to regret, and the step schedule answers it.
+O aprendizado online muda a pergunta de convergência para arrependimento, e o cronograma de passos responde a ela.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Superposition for linear systems",
-    "section": "Superposition for linear systems",
+    "label": "Superposição para sistemas lineares",
+    "section": "Superposição para sistemas lineares",
     "subgoals": [
-      "Apply linearity to a linear combination of two known responses",
-      "Verify additivity and homogeneity separately on a candidate system",
-      "Compute a scaled response with negative coefficients"
+      "Aplicar a linearidade a uma combinação linear de duas respostas conhecidas",
+      "Verificar a aditividade e a homogeneidade separadamente em um sistema candidato",
+      "Calcular uma resposta escalonada com coeficientes negativos"
     ]
   },
   {
-    "label": "Time invariance and shifted responses",
-    "section": "Time invariance and shifted responses",
+    "label": "Invariância no tempo e respostas deslocadas",
+    "section": "Invariância no tempo e respostas deslocadas",
     "subgoals": [
-      "Evaluate a shifted-response formula at a specified later time",
-      "Show that multiplication by t violates time invariance",
-      "Translate an input delay into an output delay"
+      "Calcular o valor de uma fórmula de resposta deslocada em um instante posterior especificado",
+      "Mostrar que a multiplicação por t viola a invariância no tempo",
+      "Traduzir um atraso na entrada em um atraso na saída"
     ]
   },
   {
-    "label": "Memoryless versus memory systems",
-    "section": "Memoryless versus memory systems",
+    "label": "Sistemas sem memória versus sistemas com memória",
+    "section": "Sistemas sem memória versus com memória",
     "subgoals": [
-      "Compute an FIR output from present and stored past inputs",
-      "Determine how many samples of memory a tapped delay uses",
-      "Distinguish a memoryless gain from a finite-memory filter"
+      "Calcular a saída de um filtro FIR a partir das entradas atual e passadas armazenadas",
+      "Determinar quantas amostras de memória uma linha de atraso com derivações utiliza",
+      "Distinguir um ganho sem memória de um filtro com memória finita"
     ]
   }
 ]

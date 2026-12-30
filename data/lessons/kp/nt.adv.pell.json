@@ -1,29 +1,29 @@
 [
   {
-    "label": "The smallest nontrivial solution",
-    "section": "The smallest nontrivial solution",
+    "label": "A menor solução não trivial",
+    "section": "A menor solução não trivial",
     "subgoals": [
-      "Require y > 0",
-      "Try x from 2 upward",
-      "Keep the first success"
+      "Exigir y > 0",
+      "Testar x a partir de 2",
+      "Manter o primeiro sucesso"
     ]
   },
   {
-    "label": "Worked: d = 2 and d = 5",
-    "section": "Worked: d = 2 and d = 5",
+    "label": "Resolvido: d = 2 e d = 5",
+    "section": "Resolvido: d = 2 e d = 5",
     "subgoals": [
-      "Check 3^2 - 2*2^2 = 1",
-      "Check 9^2 - 5*4^2 = 1",
-      "Check 2^2 - 3*1^2 = 1"
+      "Verificar 3^2 - 2*2^2 = 1",
+      "Verificar 9^2 - 5*4^2 = 1",
+      "Verificar 2^2 - 3*1^2 = 1"
     ]
   },
   {
-    "label": "Continued fractions generate the solution",
-    "section": "Continued fractions generate the solution",
+    "label": "Frações continuadas geram a solução",
+    "section": "Frações continuadas geram a solução",
     "subgoals": [
-      "Expand sqrt(d) periodically",
-      "Take the convergent before the repeat",
-      "Multiply the unit to get the next solution"
+      "Expandir sqrt(d) periodicamente",
+      "Tomar o convergente antes da repetição",
+      "Multiplicar a unidade para obter a próxima solução"
     ]
   }
 ]

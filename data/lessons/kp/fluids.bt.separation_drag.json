@@ -1,29 +1,29 @@
 [
   {
-    "label": "Adverse pressure gradient from the Euler equation",
-    "section": "Adverse pressure gradient from the Euler equation",
+    "label": "Gradiente de pressão adverso a partir da equação de Euler",
+    "section": "Gradiente de pressão adverso a partir da equação de Euler",
     "subgoals": [
-      "Relate external deceleration to adverse pressure gradient through Euler's equation",
-      "Compute pressure gradient from density, speed and velocity gradient",
-      "Explain why adverse gradients promote boundary-layer separation"
+      "Relacionar a desaceleração externa ao gradiente de pressão adverso por meio da equação de Euler",
+      "Calcular o gradiente de pressão a partir da densidade, da velocidade e do gradiente de velocidade",
+      "Explicar por que gradientes adversos favorecem a separação da camada limite"
     ]
   },
   {
-    "label": "Form drag from the drag coefficient",
-    "section": "Form drag from the drag coefficient",
+    "label": "Arrasto de forma a partir do coeficiente de arrasto",
+    "section": "Arrasto de forma a partir do coeficiente de arrasto",
     "subgoals": [
-      "Compute drag force from drag coefficient, dynamic pressure and frontal area",
-      "Use the correct reference area for a sphere or cylinder",
-      "Explain why bluff-body drag scales with speed squared and frontal area"
+      "Calcular a força de arrasto a partir do coeficiente de arrasto, da pressão dinâmica e da área frontal",
+      "Usar a área de referência correta para uma esfera ou um cilindro",
+      "Explicar por que o arrasto de corpos rombudos escala com o quadrado da velocidade e com a área frontal"
     ]
   },
   {
-    "label": "Wake momentum deficit and drag per span",
-    "section": "Wake momentum deficit and drag per span",
+    "label": "Déficit de momento na esteira e arrasto por envergadura",
+    "section": "Déficit de momento na esteira e arrasto por unidade de envergadura",
     "subgoals": [
-      "Compute drag per unit span from density, speed and wake momentum thickness",
-      "Define wake momentum thickness as a velocity-deficit integral",
-      "State the assumptions for momentum-deficit drag measurement"
+      "Calcular o arrasto por unidade de envergadura a partir da densidade, da velocidade e da espessura de momento da esteira",
+      "Definir a espessura de momento da esteira como uma integral do déficit de velocidade",
+      "Enunciar as hipóteses para a medição do arrasto por déficit de momento"
     ]
   }
 ]

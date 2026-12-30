@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assign, then move the centroid",
-    "section": "Assign, then move the centroid",
+    "label": "Atribuir e depois mover o centroide",
+    "section": "Atribuir, depois mover o centroide",
     "subgoals": [
-      "Assign each point to the nearest centre",
-      "Average the assigned coordinates",
-      "Repeat until assignments stop"
+      "Atribuir cada ponto ao centro mais próximo",
+      "Calcular a média das coordenadas atribuídas",
+      "Repetir até as atribuições pararem"
     ]
   },
   {
-    "label": "Worked: one centroid update",
-    "section": "Worked: one centroid update",
+    "label": "Resolvido: uma atualização de centroide",
+    "section": "Resolvido: uma atualização de centroide",
     "subgoals": [
-      "Average x over (1,1),(3,5),(5,3)",
-      "Average y over the same points",
-      "Write the centroid as (3, 3)"
+      "Calcular a média de x em (1,1),(3,5),(5,3)",
+      "Calcular a média de y nos mesmos pontos",
+      "Escrever o centroide como (3, 3)"
     ]
   },
   {
-    "label": "Choosing k and when k-means fails",
-    "section": "Choosing k and when k-means fails",
+    "label": "Escolher k e quando o k-médias falha",
+    "section": "Escolha de k e quando o k-médias falha",
     "subgoals": [
-      "Pick k by validation or the elbow",
-      "Check the spherical-cluster assumption",
-      "Spread the starting centres with k-means++"
+      "Escolher k por validação ou pelo cotovelo",
+      "Verificar a hipótese de agrupamentos esféricos",
+      "Espalhar os centros iniciais com k-means++"
     ]
   }
 ]

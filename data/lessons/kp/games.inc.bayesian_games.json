@@ -1,29 +1,29 @@
 [
   {
-    "label": "Types, priors and expected payoffs",
-    "section": "Types, priors and expected payoffs",
+    "label": "Tipos, prioris e pagamentos esperados",
+    "section": "Tipos, crenças prévias e pagamentos esperados",
     "subgoals": [
-      "Compute expected payoff of an action under a type prior",
-      "Distinguish prior, type and action in a Bayesian game",
-      "Evaluate conditional expectations from a binary type distribution"
+      "Calcular o pagamento esperado de uma ação sob uma priori de tipo",
+      "Distinguir priori, tipo e ação em um jogo bayesiano",
+      "Calcular esperanças condicionais a partir de uma distribuição de tipos binária"
     ]
   },
   {
-    "label": "Pure strategies of type-contingent plans",
-    "section": "Pure strategies of type-contingent plans",
+    "label": "Estratégias puras de planos contingentes ao tipo",
+    "section": "Estratégias puras de planos contingentes ao tipo",
     "subgoals": [
-      "Count pure strategies of a type-contingent plan",
-      "Compute pure profile counts in a Bayesian game",
-      "Explain why strategies are functions from types to actions"
+      "Contar estratégias puras de um plano contingente ao tipo",
+      "Calcular a contagem de perfis puros em um jogo bayesiano",
+      "Explicar por que as estratégias são funções dos tipos para as ações"
     ]
   },
   {
-    "label": "Ex ante and interim expected payoffs",
-    "section": "Ex ante and interim expected payoffs",
+    "label": "Pagamentos esperados ex ante e interinos",
+    "section": "Pagamentos esperados ex ante e interinos",
     "subgoals": [
-      "Distinguish interim payoffs from ex ante expected payoff",
-      "Average type-contingent payoffs over a prior",
-      "Use the arithmetic progression formula for equally spaced type payoffs"
+      "Distinguir pagamentos interinos do pagamento esperado ex ante",
+      "Calcular a média dos pagamentos contingentes ao tipo sobre uma priori",
+      "Usar a fórmula da progressão aritmética para pagamentos de tipos igualmente espaçados"
     ]
   }
 ]

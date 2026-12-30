@@ -1,29 +1,29 @@
 [
   {
-    "label": "Fano converse and rate upper bound",
-    "section": "Fano converse and rate upper bound",
+    "label": "Recíproca de Fano e limite superior da taxa",
+    "section": "Recíproca de Fano e limite superior da taxa",
     "subgoals": [
-      "State the definition and hypotheses for Fano converse and rate upper bound",
-      "Work through the derivation or bound in Fano converse and rate upper bound",
-      "Apply Fano converse and rate upper bound to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da recíproca de Fano e do limite superior da taxa",
+      "Desenvolver a dedução ou o limite na recíproca de Fano e no limite superior da taxa",
+      "Aplicar a recíproca de Fano e o limite superior da taxa a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Weak and strong converse statements",
-    "section": "Weak and strong converse statements",
+    "label": "Enunciados da recíproca fraca e forte",
+    "section": "Enunciados da recíproca fraca e da recíproca forte",
     "subgoals": [
-      "State the definition and hypotheses for Weak and strong converse statements",
-      "Work through the derivation or bound in Weak and strong converse statements",
-      "Apply Weak and strong converse statements to a concrete finite instance"
+      "Enunciar a definição e as hipóteses dos enunciados da recíproca fraca e forte",
+      "Desenvolver a dedução ou o limite nos enunciados da recíproca fraca e forte",
+      "Aplicar os enunciados da recíproca fraca e forte a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Equivocation and error tradeoff",
-    "section": "Equivocation and error tradeoff",
+    "label": "Equivocação e compromisso entre erro e taxa",
+    "section": "Compromisso entre equivocação e erro",
     "subgoals": [
-      "State the definition and hypotheses for Equivocation and error tradeoff",
-      "Work through the derivation or bound in Equivocation and error tradeoff",
-      "Apply Equivocation and error tradeoff to a concrete finite instance"
+      "Enunciar a definição e as hipóteses da equivocação e do compromisso entre erro e taxa",
+      "Desenvolver a dedução ou o limite na equivocação e no compromisso entre erro e taxa",
+      "Aplicar a equivocação e o compromisso entre erro e taxa a um exemplo finito concreto"
     ]
   }
 ]

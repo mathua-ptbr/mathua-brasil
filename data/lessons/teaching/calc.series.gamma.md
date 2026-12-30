@@ -1,15 +1,15 @@
-# The Gamma Function
+# A Função Gama
 
-**Gamma function:** the extension of the factorial to arguments other than the nonnegative integers, defined by an integral and satisfying the recurrence that shifts the argument by one.
+**Função gama:** a extensão do fatorial para argumentos diferentes dos inteiros não negativos, definida por uma integral e satisfazendo a recorrência que desloca o argumento em uma unidade.
 
-## The definition and the recurrence
+## A definição e a recorrência
 
-The gamma function is defined for positive arguments by an integral of the exponential of negative t times t raised to one less than the argument. Integrating by parts once shows that the gamma function of the argument plus one equals the argument times the gamma function of the argument, which is the factorial recurrence. Since the gamma function of one is one, the recurrence gives the gamma function of a positive integer as the factorial of one less than that integer.
+A função gama é definida para argumentos positivos por uma integral da exponencial de menos t vezes t elevado a uma unidade menos que o argumento. Integrar por partes uma vez mostra que a função gama do argumento mais um é igual ao argumento vezes a função gama do argumento, que é a recorrência do fatorial. Como a função gama de um é um, a recorrência fornece a função gama de um inteiro positivo como o fatorial de uma unidade menos que esse inteiro.
 
-## Extending past the integers
+## Estendendo além dos inteiros
 
-The recurrence can be run backwards to define the gamma function at other arguments and to identify its poles. The value at one half is the square root of pi, obtained from the Gaussian integral, and the recurrence then gives the value at every half-integer. The reflection formula connects the values at an argument and at one minus that argument, and the duplication formula relates the value at twice an argument to the values at the argument and the argument plus one half. These identities make the function computable far beyond the integers.
+A recorrência pode ser executada ao contrário para definir a função gama em outros argumentos e identificar seus polos. O valor em um meio é a raiz quadrada de pi, obtida a partir da integral gaussiana, e a recorrência então fornece o valor em todo semi-inteiro. A fórmula de reflexão conecta os valores em um argumento e em um menos esse argumento, e a fórmula de duplicação relaciona o valor no dobro de um argumento aos valores no argumento e no argumento mais um meio. Essas identidades tornam a função computável muito além dos inteiros.
 
-## Why it appears
+## Por que ela aparece
 
-The gamma function turns up whenever a factorial is generalised: the beta function is a ratio of gamma values, the volume of a ball in many dimensions is a power divided by a gamma value, and the normalisation of the normal and chi-squared distributions uses it. The Cauchy integral formula and the binomial coefficients with a real top also express themselves through it. Reading a factorial-like coefficient as a gamma ratio is the standard way to extend a discrete formula to a continuous parameter.
+A função gama surge sempre que um fatorial é generalizado: a função beta é uma razão de valores da função gama, o volume de uma bola em muitas dimensões é uma potência dividida por um valor da função gama, e a normalização das distribuições normal e qui-quadrado a utiliza. A fórmula integral de Cauchy e os coeficientes binomiais com um topo real também se expressam por meio dela. Ler um coeficiente do tipo fatorial como uma razão de funções gama é a maneira padrão de estender uma fórmula discreta a um parâmetro contínuo.

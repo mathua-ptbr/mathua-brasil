@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Integrate L{f} over e^(-st)f(t) from 0 to infinity",
-      "Enforce convergence s > 0 (s > a for e^(at))",
-      "Map f(t) = 1 to F(s) = 1/s as the base case"
+      "Integrar L{f} sobre e^(-st)f(t) de 0 a infinito",
+      "Impor convergência s > 0 (s > a para e^(at))",
+      "Mapear f(t) = 1 para F(s) = 1/s como o caso base"
     ]
   },
   {
-    "label": "Key Transforms",
-    "section": "Key Transforms",
+    "label": "Transformadas Principais",
+    "section": "Transformadas principais",
     "subgoals": [
-      "Look up t^n to n!/s^(n+1) and e^(at) to 1/(s - a)",
-      "Look up sin(at) to a/(s^2 + a^2), cos(at) to s/(s^2 + a^2)",
-      "Shift s to s - a for t^n*e^(at) and damped trig"
+      "Consultar t^n para n!/s^(n+1) e e^(at) para 1/(s - a)",
+      "Consultar sen(at) para a/(s^2 + a^2), cos(at) para s/(s^2 + a^2)",
+      "Deslocar s para s - a em t^n*e^(at) e trigonométricas amortecidas"
     ]
   },
   {
-    "label": "Transform of Derivatives",
-    "section": "Transform of Derivatives",
+    "label": "Transformada de Derivadas",
+    "section": "Transformada das derivadas",
     "subgoals": [
-      "Trade y' for sY(s) - y(0)",
-      "Trade y'' for s^2*Y - s*y(0) - y'(0)",
-      "Fold initial values into the algebraic equation"
+      "Trocar y' por sY(s) - y(0)",
+      "Trocar y'' por s^2*Y - s*y(0) - y'(0)",
+      "Incorporar os valores iniciais à equação algébrica"
     ]
   }
 ]

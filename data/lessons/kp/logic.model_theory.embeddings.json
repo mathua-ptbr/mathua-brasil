@@ -1,29 +1,29 @@
 [
   {
-    "label": "Substructures versus elementary substructures",
-    "section": "Substructures versus elementary substructures",
+    "label": "Subestruturas versus subestruturas elementares",
+    "section": "Subestruturas versus subestruturas elementares",
     "subgoals": [
-      "Distinguish quantifier-free preservation in substructures from full parameter-formula preservation in elementary substructures",
-      "Construct a formula with parameters witnessing that an isomorphic substructure is not elementary",
-      "Verify upward persistence of existential formulas and downward persistence of universal formulas"
+      "Distinguir a preservação livre de quantificadores em subestruturas da preservação completa de fórmulas com parâmetros em subestruturas elementares",
+      "Construir uma fórmula com parâmetros que testemunhe que uma subestrutura isomorfa não é elementar",
+      "Verificar a persistência para cima de fórmulas existenciais e a persistência para baixo de fórmulas universais"
     ]
   },
   {
-    "label": "Elementary embeddings and the elementary diagram",
-    "section": "Elementary embeddings and the elementary diagram",
+    "label": "Imersões elementares e o diagrama elementar",
+    "section": "Imersões elementares e o diagrama elementar",
     "subgoals": [
-      "Count embeddings between finite relational structures and identify when finite embeddings can be elementary",
-      "Formulate the elementary diagram ElDiag(M) and relate its models to elementary embeddings of M",
-      "Verify that every elementary embedding is an injective homomorphism reflecting all relations"
+      "Contar imersões entre estruturas relacionais finitas e identificar quando imersões finitas podem ser elementares",
+      "Formular o diagrama elementar ElDiag(M) e relacionar seus modelos com as imersões elementares de M",
+      "Verificar que toda imersão elementar é um homomorfismo injetor que reflete todas as relações"
     ]
   },
   {
-    "label": "Tarski-Vaught test and unions of elementary chains",
-    "section": "Tarski-Vaught test and unions of elementary chains",
+    "label": "Teste de Tarski-Vaught e uniões de cadeias elementares",
+    "section": "Teste de Tarski-Vaught e uniões de cadeias elementares",
     "subgoals": [
-      "Apply the Tarski-Vaught witness test to verify an elementary substructure in an ordered or algebraic model",
-      "Check how Tarski-Vaught witnesses automatically enforce closure under constants and function symbols",
-      "Deduce elementarity of the union of an ascending elementary chain by induction on formula complexity"
+      "Aplicar o teste de testemunha de Tarski-Vaught para verificar uma subestrutura elementar em um modelo ordenado ou algébrico",
+      "Verificar como as testemunhas de Tarski-Vaught impõem automaticamente o fechamento sob constantes e símbolos de função",
+      "Deduzir a elementaridade da união de uma cadeia elementar ascendente por indução sobre a complexidade das fórmulas"
     ]
   }
 ]

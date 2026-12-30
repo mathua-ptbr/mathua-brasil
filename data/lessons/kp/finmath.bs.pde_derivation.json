@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions of the pricing PDE and hedge",
-    "section": "Black-Scholes-Merton PDE derivation: definition and assumptions",
+    "label": "Definições da EDP de precificação e do hedge",
+    "section": "Dedução da EDP de Black-Scholes-Merton: definição e hipóteses",
     "subgoals": [
-      "Write the Black-Scholes-Merton PDE and state its terminal and boundary conditions",
-      "Define the delta hedge portfolio Pi = V - Delta S with Delta equal to the option delta",
-      "State the frictionless, continuous-trading, constant-volatility and no-jump assumptions"
+      "Escrever a EDP de Black-Scholes-Merton e enunciar suas condições de contorno e terminal",
+      "Definir a carteira de hedge delta Pi = V - Delta S com Delta igual ao delta da opção",
+      "Enunciar as hipóteses de ausência de atrito, negociação contínua, volatilidade constante e ausência de saltos"
     ]
   },
   {
-    "label": "Ito and no-arbitrage derivation",
-    "section": "Black-Scholes-Merton PDE derivation: derivation and core formulas",
+    "label": "Derivação por Itô e ausência de arbitragem",
+    "section": "Dedução da EDP de Black-Scholes-Merton: dedução e fórmulas centrais",
     "subgoals": [
-      "Apply Ito's formula to V and dS and form the delta-hedged portfolio differential",
-      "Choose Delta to cancel the Brownian term and argue the portfolio is locally riskless",
-      "Equate the hedged portfolio return to the risk-free rate and rearrange into the PDE"
+      "Aplicar a fórmula de Itô a V e dS e formar o diferencial da carteira com hedge delta",
+      "Escolher Delta para cancelar o termo browniano e argumentar que a carteira é localmente livre de risco",
+      "Igualar o retorno da carteira com hedge à taxa livre de risco e rearranjar na EDP"
     ]
   },
   {
-    "label": "Worked example and boundaries",
-    "section": "Black-Scholes-Merton PDE derivation: worked example and boundary cases",
+    "label": "Exemplo resolvido e fronteiras",
+    "section": "Dedução da EDP de Black-Scholes-Merton: exemplo resolvido e casos de fronteira",
     "subgoals": [
-      "Compute the PDE carry term and gamma convexity term for given option and market data",
-      "Compute the delta-hedge share quantity including the contract multiplier",
-      "Check the zero-volatility and zero-gamma terms and explain why the drift mu does not enter"
+      "Calcular o termo de carregamento da EDP e o termo de convexidade gama para dados de opção e de mercado fornecidos",
+      "Calcular a quantidade de cotas do hedge delta incluindo o multiplicador do contrato",
+      "Verificar os termos de volatilidade zero e gama zero e explicar por que o drift mu não entra"
     ]
   }
 ]

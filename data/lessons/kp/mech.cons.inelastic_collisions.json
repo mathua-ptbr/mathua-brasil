@@ -1,29 +1,29 @@
 [
   {
-    "label": "Perfectly inelastic collisions and energy dissipation",
-    "section": "Perfectly inelastic collisions and energy dissipation",
+    "label": "Colisões perfeitamente inelásticas e dissipação de energia",
+    "section": "Colisões perfeitamente inelásticas e dissipação de energia",
     "subgoals": [
-      "Calculate common final velocity v_f = (m_1 v_{1i} + m_2 v_{2i})/(m_1 + m_2) when bodies stick together",
-      "Compute kinetic energy lost Delta K_loss in a perfectly inelastic impact",
-      "Determine the fraction of kinetic energy retained versus dissipated from mass ratios"
+      "Calcular a velocidade final comum v_f = (m_1 v_{1i} + m_2 v_{2i})/(m_1 + m_2) quando os corpos ficam unidos",
+      "Calcular a energia cinética perdida Delta K_loss em um impacto perfeitamente inelástico",
+      "Determinar a fração da energia cinética retida versus dissipada a partir das razões de massa"
     ]
   },
   {
-    "label": "Coefficient of restitution and partial bounce",
-    "section": "Coefficient of restitution and partial bounce",
+    "label": "Coeficiente de restituição e ricochete parcial",
+    "section": "Coeficiente de restituição e rebote parcial",
     "subgoals": [
-      "Compute final velocities from momentum conservation and coefficient of restitution e",
-      "Calculate bounce height h_1 = e^2 h_0 or extract e = sqrt(h_1/h_0) from successive drops",
-      "Compute energy loss Delta K_loss = 1/2 mu (1 - e^2) v_rel^2 directly from reduced mass and e"
+      "Calcular as velocidades finais a partir da conservação do momento e do coeficiente de restituição e",
+      "Calcular a altura do ricochete h_1 = e^2 h_0 ou extrair e = sqrt(h_1/h_0) a partir de quedas sucessivas",
+      "Calcular a perda de energia Delta K_loss = 1/2 mu (1 - e^2) v_rel^2 diretamente a partir da massa reduzida e de e"
     ]
   },
   {
-    "label": "Ballistic pendulum two-stage analysis",
-    "section": "Ballistic pendulum two-stage analysis",
+    "label": "Análise em duas etapas do pêndulo balístico",
+    "section": "Análise em duas etapas do pêndulo balístico",
     "subgoals": [
-      "Separate the momentum-conserving impact stage from the energy-conserving swing stage",
-      "Compute initial projectile speed v_0 from pendulum rise height h and masses m and M",
-      "Calculate the maximum rise height of a ballistic pendulum given impact speed and masses"
+      "Separar a etapa de impacto, que conserva o momento, da etapa de oscilação, que conserva a energia",
+      "Calcular a velocidade inicial do projétil v_0 a partir da altura de subida do pêndulo h e das massas m e M",
+      "Calcular a altura máxima de subida de um pêndulo balístico dadas a velocidade de impacto e as massas"
     ]
   }
 ]

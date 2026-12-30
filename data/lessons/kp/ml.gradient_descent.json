@@ -1,49 +1,49 @@
 [
   {
-    "label": "Worked: one gradient step",
-    "section": "Worked: one gradient step",
+    "label": "Resolvido: um passo do gradiente",
+    "section": "Resolvido: um passo do gradiente",
     "subgoals": [
-      "Scale the gradient by the learning rate",
-      "Step opposite the gradient",
-      "Check the loss decreased"
+      "Multiplicar o gradiente pela taxa de aprendizado",
+      "Dar o passo no sentido oposto ao gradiente",
+      "Verificar se a perda diminuiu"
     ],
     "visual": {
       "type": "ml.fit",
-      "title": "Eight exact gradient steps",
-      "caption": "The regression line starts at slope zero and intercept zero. Each step uses the exact mean-squared-error gradient and records the resulting line.",
+      "title": "Oito passos exatos do gradiente",
+      "caption": "A reta de regressão começa com coeficiente angular zero e coeficiente linear zero. Cada passo usa o gradiente exato do erro quadrático médio e registra a reta resultante.",
       "params": {
         "mode": "regression",
         "rate": 0.1,
         "steps": 8
       },
       "predict": {
-        "question": "What does one gradient-descent step do to the mean squared error?",
+        "question": "O que um passo da descida do gradiente faz com o erro quadrático médio?",
         "options": [
-          "It always increases the loss",
-          "It moves the parameters against the gradient to lower the loss",
-          "It changes the data points"
+          "Sempre aumenta a perda",
+          "Move os parâmetros contra o gradiente para diminuir a perda",
+          "Altera os pontos de dados"
         ],
         "answer": 1,
-        "explain": "The update subtracts the learning rate times the gradient, so the loss decreases for a small enough rate."
+        "explain": "A atualização subtrai a taxa de aprendizado multiplicada pelo gradiente, então a perda diminui para uma taxa suficientemente pequena."
       }
     }
   },
   {
-    "label": "Worked: stochastic versus batch cost",
-    "section": "Worked: stochastic versus batch cost",
+    "label": "Resolvido: custo estocástico versus custo em lote",
+    "section": "Resolvido: custo estocástico versus em lote",
     "subgoals": [
-      "Count updates per epoch for batch",
-      "Count updates per epoch for mini-batch",
-      "Trade gradient noise for step count"
+      "Contar as atualizações por época no modo em lote",
+      "Contar as atualizações por época no minilote",
+      "Trocar o ruído do gradiente pela quantidade de passos"
     ]
   },
   {
-    "label": "When descent diverges",
-    "section": "When descent diverges",
+    "label": "Quando a descida diverge",
+    "section": "Quando a descida diverge",
     "subgoals": [
-      "Spot overshoot from a large rate",
-      "Distinguish crawling from diverging",
-      "Tune the rate between the two"
+      "Identificar o excesso de passo causado por uma taxa grande",
+      "Distinguir o avanço lento da divergência",
+      "Ajustar a taxa entre os dois casos"
     ]
   }
 ]

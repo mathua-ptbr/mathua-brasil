@@ -1,29 +1,29 @@
 [
   {
-    "label": "Defining the order",
-    "section": "Defining the order",
+    "label": "Definindo a ordem",
+    "section": "Definindo a ordem",
     "subgoals": [
-      "Relate successive errors by a power law",
-      "Identify the exponent as the order",
-      "Compare orders by their speeds"
+      "Relacionar erros sucessivos por uma lei de potência",
+      "Identificar o expoente como a ordem",
+      "Comparar ordens por suas velocidades"
     ]
   },
   {
-    "label": "Worked: reading the order from errors",
-    "section": "Worked: reading the order from errors",
+    "label": "Resolvido: lendo a ordem a partir dos erros",
+    "section": "Resolvido: lendo a ordem a partir dos erros",
     "subgoals": [
-      "Take logarithms of the successive errors",
-      "Form the ratio of their changes",
-      "Read the exponent as the order"
+      "Tomar logaritmos dos erros sucessivos",
+      "Formar a razão de suas variações",
+      "Ler o expoente como a ordem"
     ]
   },
   {
-    "label": "Estimating the order in practice",
-    "section": "Estimating the order in practice",
+    "label": "Estimando a ordem na prática",
+    "section": "Estimando a ordem na prática",
     "subgoals": [
-      "Estimate the order from a run of errors",
-      "Recognise superlinear orders",
-      "Use the estimate to check the theory"
+      "Estimar a ordem a partir de uma sequência de erros",
+      "Reconhecer ordens superlineares",
+      "Usar a estimativa para verificar a teoria"
     ]
   }
 ]

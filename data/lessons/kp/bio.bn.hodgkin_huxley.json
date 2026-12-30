@@ -1,29 +1,29 @@
 [
   {
-    "label": "Hodgkin-Huxley conductance model",
-    "section": "Hodgkin-Huxley conductance model",
+    "label": "Modelo de condutância de Hodgkin-Huxley",
+    "section": "Modelo de condutância de Hodgkin-Huxley",
     "subgoals": [
-      "Write the Hodgkin-Huxley membrane current balance and conductance terms",
-      "Explain the roles of sodium activation m, inactivation h and potassium activation n",
-      "Explain why sodium current is transient while potassium current is delayed"
+      "Escrever o balanço de corrente da membrana e os termos de condutância do modelo de Hodgkin-Huxley",
+      "Explicar os papéis da ativação do sódio m, da inativação h e da ativação do potássio n",
+      "Explicar por que a corrente de sódio é transitória enquanto a corrente de potássio é tardia"
     ]
   },
   {
-    "label": "Gating variables and steady-state activation",
-    "section": "Gating variables and steady-state activation",
+    "label": "Variáveis de comporta e ativação de equilíbrio",
+    "section": "Variáveis de portão e ativação em regime estacionário",
     "subgoals": [
-      "Solve du/dt=alpha(1-u)-beta u for steady state u_inf=alpha/(alpha+beta)",
-      "Derive the time constant tau=1/(alpha+beta)",
-      "Predict how opening and closing rates shift steady activation"
+      "Resolver du/dt=alpha(1-u)-beta u para o equilíbrio u_inf=alpha/(alpha+beta)",
+      "Deduzir a constante de tempo tau=1/(alpha+beta)",
+      "Prever como as taxas de abertura e fechamento deslocam a ativação de equilíbrio"
     ]
   },
   {
-    "label": "Sodium current and gating time constant",
-    "section": "Sodium current and gating time constant",
+    "label": "Corrente de sódio e constante de tempo da comporta",
+    "section": "Corrente de sódio e constante de tempo do portão",
     "subgoals": [
-      "Evaluate sodium current gmax m^3 (V-E_Na)",
-      "Explain why the cubic power makes activation steep",
-      "Compute steady activation and time constant from alpha and beta"
+      "Calcular a corrente de sódio gmax m^3 (V-E_Na)",
+      "Explicar por que a potência cúbica torna a ativação abrupta",
+      "Calcular a ativação de equilíbrio e a constante de tempo a partir de alpha e beta"
     ]
   }
 ]

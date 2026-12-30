@@ -1,29 +1,29 @@
 [
   {
-    "label": "Derivation",
-    "section": "Derivation",
+    "label": "Dedução",
+    "section": "Dedução",
     "subgoals": [
-      "Differentiate the functional",
-      "Integrate by parts",
-      "Drop the boundary term"
+      "Derivar o funcional",
+      "Integrar por partes",
+      "Descartar o termo de fronteira"
     ]
   },
   {
-    "label": "The equation",
-    "section": "The equation",
+    "label": "A equação",
+    "section": "A equação",
     "subgoals": [
-      "Write the coefficient",
-      "Set it to zero",
-      "Read the order"
+      "Escrever o coeficiente",
+      "Igualá-lo a zero",
+      "Identificar a ordem"
     ]
   },
   {
-    "label": "Special cases",
-    "section": "Special cases",
+    "label": "Casos especiais",
+    "section": "Casos especiais",
     "subgoals": [
-      "Remove the position dependence",
-      "Remove the explicit variable",
-      "Use the Beltrami identity"
+      "Remover a dependência da posição",
+      "Remover a variável explícita",
+      "Usar a identidade de Beltrami"
     ]
   }
 ]

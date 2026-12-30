@@ -1,19 +1,19 @@
-# Graph Products
+# Produtos de Grafos
 
-**Cartesian product:** The Cartesian product $G \square H$ has vertex set $V(G) \times V(H)$, with $(u,v)$ adjacent to $(u',v')$ when $u = u'$ and $vv'$ is an edge of $H$, or $v = v'$ and $uu'$ is an edge of $G$. Its edge count is $|E(G)|\,|V(H)| + |V(G)|\,|E(H)|$.
+**Produto cartesiano:** O produto cartesiano $G \square H$ tem conjunto de vértices $V(G) \times V(H)$, com $(u,v)$ adjacente a $(u',v')$ quando $u = u'$ e $vv'$ é uma aresta de $H$, ou $v = v'$ e $uu'$ é uma aresta de $G$. Sua contagem de arestas é $|E(G)|\,|V(H)| + |V(G)|\,|E(H)|$.
 
-## Two graphs at once
+## Dois grafos ao mesmo tempo
 
-A vertex of the product is a pair, one coordinate from each factor. An edge changes exactly one coordinate along an edge of that factor. The product therefore combines the two graphs while keeping the coordinates independent, and its edge count is the sum of the edges contributed by changing the first coordinate and by changing the second.
+Um vértice do produto é um par, com uma coordenada de cada fator. Uma aresta altera exatamente uma coordenada ao longo de uma aresta desse fator. O produto, portanto, combina os dois grafos mantendo as coordenadas independentes, e sua contagem de arestas é a soma das arestas contribuídas pela alteração da primeira coordenada e pela alteração da segunda.
 
-## Worked: the Cartesian edge count
+## Resolvido: a contagem de arestas do produto cartesiano
 
-1. Take $G = P_3$ with 3 vertices and 2 edges, and $H = P_3$ with the same.
-2. Edges from changing the first coordinate: $|E(G)|\,|V(H)| = 2 \cdot 3 = 6$.
-3. Edges from changing the second: $|V(G)|\,|E(H)| = 3 \cdot 2 = 6$.
+1. Tome $G = P_3$ com 3 vértices e 2 arestas, e $H = P_3$ com o mesmo.
+2. Arestas provenientes da alteração da primeira coordenada: $|E(G)|\,|V(H)| = 2 \cdot 3 = 6$.
+3. Arestas provenientes da alteração da segunda: $|V(G)|\,|E(H)| = 3 \cdot 2 = 6$.
 
-The product has 12 edges and 9 vertices, which is the $3 \times 3$ grid graph.
+O produto tem 12 arestas e 9 vértices, que é o grafo em grade $3 \times 3$.
 
-## Grids and hypercubes
+## Grades e hipercubos
 
-The product of two paths is a grid; the product of $n$ copies of $K_2$ is the $n$-dimensional hypercube $Q_n$, with $2^n$ vertices and $n2^{n-1}$ edges. Products are a standard way to build larger graphs with controlled structure, and their distances add: $d_{G \square H}((u,v),(u',v')) = d_G(u,u') + d_H(v,v')$.
+O produto de dois caminhos é uma grade; o produto de $n$ cópias de $K_2$ é o hipercubo $n$-dimensional $Q_n$, com $2^n$ vértices e $n2^{n-1}$ arestas. Os produtos são uma forma padrão de construir grafos maiores com estrutura controlada, e suas distâncias se somam: $d_{G \square H}((u,v),(u',v')) = d_G(u,u') + d_H(v,v')$.

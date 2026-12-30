@@ -1,29 +1,29 @@
 [
   {
-    "label": "Extreme points and faces of convex sets",
-    "section": "Extreme points and faces of convex sets",
+    "label": "Pontos extremos e faces de conjuntos convexos",
+    "section": "Pontos extremos e faces de conjuntos convexos",
     "subgoals": [
-      "Test an extreme point by solving a midpoint equation",
-      "Define a face by the splitting property for all points of K",
-      "Give an example of a boundary point that is not extreme"
+      "Testar um ponto extremo resolvendo uma equação de ponto médio",
+      "Definir uma face pela propriedade de separação para todos os pontos de K",
+      "Dar um exemplo de ponto de fronteira que não é extremo"
     ]
   },
   {
-    "label": "Faces of polytopes and incidence counts",
-    "section": "Faces of polytopes and incidence counts",
+    "label": "Faces de polítopos e contagens de incidência",
+    "section": "Faces de politopos e contagens de incidência",
     "subgoals": [
-      "Count edges of an n-dimensional cube",
-      "Compute the dimension of a coordinate face",
-      "Prove the product formula for extreme points"
+      "Contar as arestas de um cubo de dimensão n",
+      "Calcular a dimensão de uma face coordenada",
+      "Provar a fórmula do produto para pontos extremos"
     ]
   },
   {
-    "label": "Products of convex sets and their vertices",
-    "section": "Products of convex sets and their vertices",
+    "label": "Produtos de conjuntos convexos e seus vértices",
+    "section": "Produtos de conjuntos convexos e seus vértices",
     "subgoals": [
-      "Apply the product vertex count to a ball times an interval",
-      "Check the dimension of a face after fixing coordinates",
-      "Compare side-length scaling with combinatorial invariants"
+      "Aplicar a contagem de vértices do produto a uma bola vezes um intervalo",
+      "Verificar a dimensão de uma face após fixar coordenadas",
+      "Comparar a escala do comprimento dos lados com invariantes combinatórios"
     ]
   }
 ]

@@ -1,101 +1,101 @@
-> Content sourced from [Algebrica](https://algebrica.org/euler-number-limit-sequence/), CC BY-NC 4.0
+> Conteúdo adaptado de [Algebrica](https://algebrica.org/euler-number-limit-sequence/), CC BY-NC 4.0
 
-## How a sequence reveals $e$
+## Como uma sequência revela $e$
 
-1.Euler's number, denoted by $e$, is one of the most important constants in mathematics. There are several equivalent ways to introduce it: through infinite [series](<../series/>), through the natural [exponential function](<../exponential-functions/>), or through the limit of a [sequence](<../sequences/>). This page focuses on the latter approach.
+1.O número de Euler, denotado por $e$, é uma das constantes mais importantes da matemática. Há várias maneiras equivalentes de introduzi-lo: por meio de [séries](<../series/>) infinitas, por meio da [função exponencial](<../exponential-functions/>) natural, ou por meio do limite de uma [sequência](<../sequences/>). Esta página concentra-se nessa última abordagem.
 
-2.We consider the sequence $\\{a_n\\}$ with $n \in \mathbb{N}$ defined by the following expression:
+2.Consideramos a sequência $\\{a_n\\}$ com $n \in \mathbb{N}$ definida pela seguinte expressão:
 
 $$ a_n = \left(1 + \frac{1}{n}\right)^n $$
 
-3.As shown in the sections below, this sequence is strictly increasing and bounded above. By the monotone convergence theorem, it therefore converges to a finite limit. That [limit](<../limits/>) is taken as the definition of Euler's number, and we write:
+3.Como mostrado nas seções a seguir, essa sequência é estritamente crescente e limitada superiormente. Pelo teorema da convergência monótona, ela portanto converge para um limite finito. Esse [limite](<../limits/>) é tomado como a definição do número de Euler, e escrevemos:
 
 $$ e := \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n $$
 
-4.The symbol $:=$ indicates that this is a definition: the number $e$ is introduced as the value to which the sequence converges. Its decimal expansion begins as $e \approx 2.71828$, and $e$ can be shown to be both irrational and transcendental.
+4.O símbolo $:=$ indica que esta é uma definição: o número $e$ é introduzido como o valor para o qual a sequência converge. Sua expansão decimal começa como $e \approx 2,71828$, e pode-se mostrar que $e$ é tanto irracional quanto transcendente.
 
-5.Irrationality means that $e$ cannot be expressed as a ratio of two [integers](<../integers/>), so $e$ belongs to the set of [irrational numbers](<../irrational-numbers/>). Transcendence is a stronger property: it means that $e$ is not the root of any non-zero [polynomial equation](<../polynomial-equations/>) with rational coefficients.
+5.Irracionalidade significa que $e$ não pode ser expresso como uma razão de dois [inteiros](<../integers/>), de modo que $e$ pertence ao conjunto dos [números irracionais](<../irrational-numbers/>). A transcendência é uma propriedade mais forte: significa que $e$ não é raiz de nenhuma [equação polinomial](<../polynomial-equations/>) não nula com coeficientes racionais.
 
-6.The graph below illustrates how the terms of the sequence behave as $n$ grows. The values increase rapidly for small $n$, then rise more slowly, approaching $e$ from below without ever reaching it.
+6.O gráfico abaixo ilustra como os termos da sequência se comportam à medida que $n$ cresce. Os valores aumentam rapidamente para $n$ pequeno, depois crescem mais lentamente, aproximando-se de $e$ por baixo sem nunca alcançá-lo.
 
-![For large values of n, the sequence converges to e.](/diagrams/algebrica/euler-number-limit-sequence-1.svg)
+![Para valores grandes de n, a sequência converge para e.](/diagrams/algebrica/euler-number-limit-sequence-1.svg)
 
 > 7.
 > 
-> Each term $a_n$ is strictly less than $e$, and the gap closes as $n$ grows, though the rate of convergence is slow enough that even large values of $n$ yield only a rough approximation of the limit.
+> Cada termo $a_n$ é estritamente menor que $e$, e a diferença diminui à medida que $n$ cresce, embora a taxa de convergência seja lenta o suficiente para que mesmo valores grandes de $n$ forneçam apenas uma aproximação grosseira do limite.
 
-8.The following table of values illustrates how the sequence behaves for increasing indices.
+8.A tabela de valores a seguir ilustra como a sequência se comporta para índices crescentes.
 
-$$ \begin{align} n = 1:& \quad a_1 = \left(1 + \frac{1}{1}\right)^1 = 2 \\\\[6pt] n = 10:& \quad a_{10} = \left(1 + \frac{1}{10}\right)^{10} \approx 2.59374 \\\\[6pt] n = 100:& \quad a_{100} = \left(1 + \frac{1}{100}\right)^{100} \approx 2.70481 \\\\[6pt] n = 1000:& \quad a_{1000} = \left(1 + \frac{1}{1000}\right)^{1000} \approx 2.71692 \end{align} $$
+$$ \begin{align} n = 1:& \quad a_1 = \left(1 + \frac{1}{1}\right)^1 = 2 \\\\[6pt] n = 10:& \quad a_{10} = \left(1 + \frac{1}{10}\right)^{10} \approx 2,59374 \\\\[6pt] n = 100:& \quad a_{100} = \left(1 + \frac{1}{100}\right)^{100} \approx 2,70481 \\\\[6pt] n = 1000:& \quad a_{1000} = \left(1 + \frac{1}{1000}\right)^{1000} \approx 2,71692 \end{align} $$
 
-9.The terms increase steadily and approach $e \approx 2.71828$ from below, with each successive value capturing more decimal places of the limit. The convergence is monotone but slow: even at $n = 1000$, the approximation agrees with $e$ only to the second decimal place.
+9.Os termos aumentam de forma constante e se aproximam de $e \approx 2,71828$ por baixo, com cada valor sucessivo capturando mais casas decimais do limite. A convergência é monótona, mas lenta: mesmo em $n = 1000$, a aproximação concorda com $e$ apenas até a segunda casa decimal.
 
-## Demonstrating the monotonicity of the sequence
+## Demonstrando a monotonicidade da sequência
 
-10.To prove that the sequence $\\{a_n\\}$ is strictly increasing, we expand each term using the [Binomial Theorem](<../binomial-theorem/>). Applied to the expression $\left(1 + \frac{1}{n}\right)^n$, the expansion gives the following:
+10.Para provar que a sequência $\\{a_n\\}$ é estritamente crescente, expandimos cada termo usando o [Teorema Binomial](<../binomial-theorem/>). Aplicado à expressão $\left(1 + \frac{1}{n}\right)^n$, a expansão fornece o seguinte:
 
 $$ a_n = \sum_{k=0}^{n} \binom{n}{k} \frac{1}{n^k} = \sum_{k=0}^{n} \frac{1}{k!} \cdot \frac{n(n-1)\cdots(n-k+1)}{n^k} $$
 
-11.Each factor of the form:
+11.Cada fator da forma:
 
 $$\frac{n(n-1)\cdots(n-k+1)}{n^k}$$
 
-12.can be written as a product of $k$ terms of the type $\left(1 - \frac{j}{n}\right)$, for $j = 0, 1, \ldots, k-1$. The expansion therefore takes the form:
+12.pode ser escrito como um produto de $k$ termos do tipo $\left(1 - \frac{j}{n}\right)$, para $j = 0, 1, \ldots, k-1$. A expansão, portanto, assume a forma:
 
 $$ a_n = \sum_{k=0}^{n} \frac{1}{k!} \prod_{j=0}^{k-1} \left(1 - \frac{j}{n}\right) $$
 
-13.Now consider the analogous expression for $a_{n+1}$, obtained by replacing $n$ with $n+1$ throughout. Two things happen: the upper limit of the sum increases by one, adding a new positive term, and each existing factor $\left(1 - \frac{j}{n}\right)$ is replaced by $\left(1 - \frac{j}{n+1}\right)$, which is strictly larger since the subtracted quantity decreases.
+13.Agora considere a expressão análoga para $a_{n+1}$, obtida substituindo $n$ por $n+1$ em toda a expressão. Duas coisas acontecem: o limite superior do somatório aumenta em uma unidade, acrescentando um novo termo positivo, e cada fator existente $\left(1 - \frac{j}{n}\right)$ é substituído por $\left(1 - \frac{j}{n+1}\right)$, que é estritamente maior, já que a quantidade subtraída diminui.
 
-14.Every term in the sum for $a_{n+1}$ is therefore strictly greater than the corresponding term in the sum for $a_n$, and the sum itself contains one additional positive term. It follows that $a_{n+1} > a_n$ for all $n \in \mathbb{N}$, so the sequence is strictly increasing.
+14.Cada termo do somatório para $a_{n+1}$ é, portanto, estritamente maior que o termo correspondente no somatório para $a_n$, e o próprio somatório contém um termo positivo adicional. Segue que $a_{n+1} > a_n$ para todo $n \in \mathbb{N}$, de modo que a sequência é estritamente crescente.
 
-## Demonstrating the boundedness of the sequence
+## Demonstrando a limitação da sequência
 
-15.It remains to show that the sequence is bounded. Since $a_1 = 2$ and the sequence is strictly increasing, we have $a_n > 2$ for all $n \geq 1$. It therefore suffices to establish an upper bound. We claim that $a_n < 3$ for all $n \in \mathbb{N}$.
+15.Resta mostrar que a sequência é limitada. Como $a_1 = 2$ e a sequência é estritamente crescente, temos $a_n > 2$ para todo $n \geq 1$. Basta, portanto, estabelecer uma cota superior. Afirmamos que $a_n < 3$ para todo $n \in \mathbb{N}$.
 
-16.Starting from the expansion derived in the previous section, and observing that each factor $\left(1 - \frac{j}{n}\right)$ is at most 1, we obtain the following estimate:
+16.Partindo da expansão obtida na seção anterior, e observando que cada fator $\left(1 - \frac{j}{n}\right)$ é no máximo 1, obtemos a seguinte estimativa:
 
 $$ a_n = \sum_{k=0}^{n} \frac{1}{k!} \prod_{j=0}^{k-1} \left(1 - \frac{j}{n}\right) < \sum_{k=0}^{n} \frac{1}{k!} $$
 
-17.To bound this sum from above, we use the inequality $k! \geq 2^{k-1}$, which holds for all $k \geq 1$ and follows from the fact that each of the $k-1$ factors in $2 \cdot 3 \cdots k$ is at least 2. This gives:
+17.Para limitar esse somatório superiormente, usamos a desigualdade $k! \geq 2^{k-1}$, que vale para todo $k \geq 1$ e decorre do fato de que cada um dos $k-1$ fatores em $2 \cdot 3 \cdots k$ é pelo menos 2. Isso fornece:
 
 $$ \sum_{k=0}^{n} \frac{1}{k!} \leq 1 + \sum_{k=1}^{n} \frac{1}{2^{k-1}} = 1 + \sum_{k=0}^{n-1} \frac{1}{2^k} $$
 
-18.The sum on the right is a partial sum of a [geometric series](<../geometric-series/>) with ratio $\frac{1}{2}$. Its value is:
+18.O somatório à direita é uma soma parcial de uma [série geométrica](<../geometric-series/>) de razão $\frac{1}{2}$. Seu valor é:
 
 $$ \sum_{k=0}^{n-1} \frac{1}{2^k} = 2\left(1 - \frac{1}{2^n}\right) < 2 $$
 
-19.Combining these estimates, we conclude that $a_n < 1 + 2 = 3$ for all $n \in \mathbb{N}$. Together with the lower bound $a_n > 2$, this confirms that the sequence is bounded.
+19.Combinando essas estimativas, concluímos que $a_n < 1 + 2 = 3$ para todo $n \in \mathbb{N}$. Juntamente com a cota inferior $a_n > 2$, isso confirma que a sequência é limitada.
 
-## Connection with the series definition of $e$
+## Conexão com a definição de $e$ por série
 
-20.The proof of boundedness reveals something more than a mere upper estimate. The quantity:
+20.A prova da limitação revela algo mais do que uma mera estimativa superior. A quantidade:
 
 $$\sum_{k=0}^{n} \frac{1}{k!}$$
 
-21.that appears as an upper bound for $a_n$ is itself a partial sum of the series:
+21.que aparece como cota superior para $a_n$ é ela própria uma soma parcial da série:
 
 $$ \sum_{k=0}^{\infty} \frac{1}{k!} = 1 + 1 + \frac{1}{2!} + \frac{1}{3!} + \cdots $$
 
-22.This series converges, and its sum is exactly $e$. In fact, the following identity shows that the two definitions are equivalent:
+22.Essa série converge, e sua soma é exatamente $e$. De fato, a identidade a seguir mostra que as duas definições são equivalentes:
 
 $$ e = \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n = \sum_{k=0}^{\infty} \frac{1}{k!} $$
 
-23.The series representation, which arises from the Taylor expansion of the exponential function, converges considerably faster than the sequence $\\{a_n\\}$ and provides a more efficient route to computing decimal approximations of $e$.
+23.A representação em série, que surge da expansão de Taylor da função exponencial, converge consideravelmente mais rápido que a sequência $\\{a_n\\}$ e fornece uma rota mais eficiente para calcular aproximações decimais de $e$.
 
-The Graph
+O Gráfico
 
-Concept
+Conceito
 
-The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+A estrutura do verbete é mostrada no mapa conceitual, onde cada ramo representa um componente central e os subnós destacam as noções específicas discutidas.
 
-Intermediate
+Intermediário
 
 3
 
-Requires
+Requer
 
 0
 
-Enables
+Habilita
 
-The following concepts, [Binomial Theorem](https://algebrica.org/binomial-theorem/), [Geometric Series](https://algebrica.org/geometric-series/), [Sequences](https://algebrica.org/sequences/), are required as prerequisites for this entry.
+Os seguintes conceitos, [Teorema Binomial](https://algebrica.org/binomial-theorem/), [Série Geométrica](https://algebrica.org/geometric-series/), [Sequências](https://algebrica.org/sequences/), são exigidos como pré-requisitos para este verbete.

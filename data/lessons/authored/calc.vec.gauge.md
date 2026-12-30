@@ -1,19 +1,19 @@
-# Gauge transformations
+# Transformações de gauge
 
-A gauge transformation adds the gradient of a scalar function to a vector potential. The magnetic field, which is the curl of the potential, does not change.
+Uma transformação de gauge adiciona o gradiente de uma função escalar a um potencial vetorial. O campo magnético, que é o rotacional do potencial, não muda.
 
-## Adding a gradient
+## Adicionando um gradiente
 
-If A is a vector potential and g is a scalar function, the new potential is A plus grad g. Each component changes by the corresponding partial derivative of g. The field is the curl of the potential.
+Se A é um potencial vetorial e g é uma função escalar, o novo potencial é A mais grad g. Cada componente muda pela derivada parcial correspondente de g. O campo é o rotacional do potencial.
 
-## The field is unchanged
+## O campo não muda
 
-The curl of a gradient is zero. Adding grad g therefore adds zero to the curl of A. The physical field described by the potential is unchanged.
+O rotacional de um gradiente é zero. Adicionar grad g, portanto, adiciona zero ao rotacional de A. O campo físico descrito pelo potencial não muda.
 
-## The gauge function
+## A função de gauge
 
-The scalar function g is called the gauge. Its value at a point is not physical by itself. Only differences of g and the resulting change in the potential matter.
+A função escalar g é chamada de gauge. Seu valor em um ponto não é físico por si só. Apenas as diferenças de g e a mudança resultante no potencial importam.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado no contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.
 
-A complete answer names the relation, substitutes the given values and states the result in the language of the problem. Where a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os valores dados e enuncia o resultado na linguagem do problema. Onde houver um segundo método disponível, compare os dois resultados antes de prosseguir.

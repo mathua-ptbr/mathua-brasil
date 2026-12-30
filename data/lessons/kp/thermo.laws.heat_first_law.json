@@ -1,29 +1,29 @@
 [
   {
-    "label": "Energy balance in thermodynamic processes",
-    "section": "Energy balance in thermodynamic processes",
+    "label": "Balanço de energia em processos termodinâmicos",
+    "section": "Balanço de energia em processos termodinâmicos",
     "subgoals": [
-      "Apply Delta U = Q - W consistently with heat-in and work-by-system sign conventions",
-      "Solve for internal energy change, heat absorbed or work performed from two known transfers",
-      "Identify adiabatic (Q = 0), isochoric (W = 0) and isothermal ideal-gas (Delta U = 0) balances"
+      "Aplicar Delta U = Q - W de forma consistente com as convenções de sinal de calor recebido e trabalho realizado pelo sistema",
+      "Determinar a variação da energia interna, o calor absorvido ou o trabalho realizado a partir de duas transferências conhecidas",
+      "Identificar balanços adiabático (Q = 0), isocórico (W = 0) e isotérmico de gás ideal (Delta U = 0)"
     ]
   },
   {
-    "label": "Path independence of internal energy",
-    "section": "Path independence of internal energy",
+    "label": "Independência do caminho da energia interna",
+    "section": "Independência do caminho da energia interna",
     "subgoals": [
-      "Use the state-function property of U to equate Q - W across distinct paths sharing endpoints",
-      "Compute heat transfer along an alternate path given work along both paths and heat along one",
-      "Distinguish exact differentials (dU) from inexact process transfers (delta Q, delta W)"
+      "Usar a propriedade de função de estado de U para igualar Q - W entre caminhos distintos que compartilham os extremos",
+      "Calcular a transferência de calor ao longo de um caminho alternativo dados o trabalho ao longo de ambos os caminhos e o calor ao longo de um deles",
+      "Distinguir diferenciais exatas (dU) de transferências de processo inexatas (delta Q, delta W)"
     ]
   },
   {
-    "label": "Closed-cycle energy conservation",
-    "section": "Closed-cycle energy conservation",
+    "label": "Conservação de energia em ciclo fechado",
+    "section": "Conservação de energia em ciclo fechado",
     "subgoals": [
-      "Set total Delta U = 0 around any closed thermodynamic cycle",
-      "Compute net heat absorbed over a multi-step cycle from individual work legs",
-      "Determine missing heat or internal energy leg values in cyclic processes"
+      "Estabelecer Delta U total = 0 ao longo de qualquer ciclo termodinâmico fechado",
+      "Calcular o calor líquido absorvido em um ciclo de várias etapas a partir dos trabalhos individuais de cada etapa",
+      "Determinar valores ausentes de calor ou de energia interna em etapas de processos cíclicos"
     ]
   }
 ]

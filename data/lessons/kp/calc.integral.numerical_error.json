@@ -1,29 +1,29 @@
 [
   {
-    "label": "Where the bound comes from",
-    "section": "Where the bound comes from",
+    "label": "De onde vem a cota",
+    "section": "De onde vem o limite",
     "subgoals": [
-      "Replace the curve by chords",
-      "Bound the local error by the second derivative",
-      "Sum to get the global bound"
+      "Substituir a curva por cordas",
+      "Limitar o erro local pela segunda derivada",
+      "Somar para obter a cota global"
     ]
   },
   {
-    "label": "Doubling the subintervals",
-    "section": "Doubling the subintervals",
+    "label": "Dobrando os subintervalos",
+    "section": "Dobrando os subintervalos",
     "subgoals": [
-      "See the square in the denominator",
-      "Choose the count from the tolerance",
-      "Remember Simpson falls faster"
+      "Observar o quadrado no denominador",
+      "Escolher a quantidade a partir da tolerância",
+      "Lembrar que Simpson decresce mais rápido"
     ]
   },
   {
-    "label": "Reading the estimate honestly",
-    "section": "Reading the estimate honestly",
+    "label": "Interpretando a estimativa com honestidade",
+    "section": "Interpretando a estimativa com honestidade",
     "subgoals": [
-      "Bound the derivative rather than compute it",
-      "Accept a pessimistic but valid bound",
-      "Recognise the pattern in other rules"
+      "Limitar a derivada em vez de calculá-la",
+      "Aceitar uma cota pessimista, mas válida",
+      "Reconhecer o padrão em outras regras"
     ]
   }
 ]

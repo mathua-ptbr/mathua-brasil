@@ -1,25 +1,25 @@
-# Actor-Critic Methods
+# Métodos Ator-Crítico
 
-**Actor-critic:** An actor holds the policy $\pi_\theta(a|s)$; a critic holds a value baseline $V_w(s)$. Updates follow the advantage $A = Q - V$: the actor climbs advantage, the critic fits values. A2C runs actors synchronously in parallel; DDPG extends the split to continuous actions.
+**Ator-crítico:** Um ator mantém a política $\pi_\theta(a|s)$; um crítico mantém uma linha de base de valor $V_w(s)$. As atualizações seguem a vantagem $A = Q - V$: o ator sobe a vantagem, o crítico ajusta os valores. O A2C executa atores de forma síncrona em paralelo; o DDPG estende a divisão para ações contínuas.
 
-## Worked: one TD error
+## Resolvido: um erro de TD
 
-Take reward $r = 1$, discount $\gamma = 0.9$, next value $V(s') = 10$, current value $V(s) = 8$:
-1. Bootstrap the target: $1 + 0.9\cdot 10 = 10$.
-2. Subtract the current estimate: $10 - 8 = 2$, the TD error, a one-sample advantage.
-3. The critic steps toward 10; the actor raises the taken action's probability in proportion to 2.
+Tome a recompensa $r = 1$, o fator de desconto $\gamma = 0.9$, o próximo valor $V(s') = 10$, o valor atual $V(s) = 8$:
+1. Faça o bootstrap do alvo: $1 + 0.9\cdot 10 = 10$.
+2. Subtraia a estimativa atual: $10 - 8 = 2$, o erro de TD, uma vantagem de uma amostra.
+3. O crítico avança em direção a 10; o ator aumenta a probabilidade da ação tomada em proporção a 2.
 
-So the TD error does double duty: critic loss and actor weight, one number, two updates.
+Assim, o erro de TD cumpre dupla função: perda do crítico e peso do ator, um número, duas atualizações.
 
-## Worked: advantage over raw return
+## Resolvido: vantagem sobre o retorno bruto
 
-Take $Q = 7$ for the taken action with $V = 5$ for the state:
-1. Advantage: $7 - 5 = 2$, the action beat its state's average by 2.
-2. Generalized Advantage Estimation blends multi-step returns to trade bias against variance around this signal.
-3. A2C averages such updates over parallel actors synchronously, smoothing the gradient without stale (off-policy) data.
+Tome $Q = 7$ para a ação tomada com $V = 5$ para o estado:
+1. Vantagem: $7 - 5 = 2$, a ação superou a média do seu estado em 2.
+2. A Estimação Generalizada de Vantagem combina retornos de múltiplos passos para equilibrar viés e variância em torno desse sinal.
+3. O A2C faz a média de tais atualizações sobre atores paralelos de forma síncrona, suavizando o gradiente sem dados desatualizados (fora da política).
 
-So the critic centers learning: raw returns carry state luck, advantages carry action quality.
+Assim, o crítico centraliza o aprendizado: retornos brutos carregam a sorte do estado, vantagens carregam a qualidade da ação.
 
-## When actions go continuous
+## Quando as ações se tornam contínuas
 
-Discrete policies output probabilities per action, but continuous control needs densities or deterministic maps: DDPG pairs a deterministic actor with a Q-critic and explores through noise. Use vanilla actor-critic for discrete actions, deterministic variants where actions are continuous.
+Políticas discretas produzem probabilidades por ação, mas o controle contínuo precisa de densidades ou mapeamentos determinísticos: o DDPG combina um ator determinístico com um crítico Q e explora por meio de ruído. Use o ator-crítico padrão para ações discretas, variantes determinísticas onde as ações são contínuas.

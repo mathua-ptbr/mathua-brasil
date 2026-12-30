@@ -1,29 +1,29 @@
 [
   {
-    "label": "Weighted estimator",
-    "section": "The weighted estimator",
+    "label": "Estimador ponderado",
+    "section": "O estimador ponderado",
     "subgoals": [
-      "Weight by p over q",
-      "Keep the expectation",
-      "Lower the variance"
+      "Ponderar por p sobre q",
+      "Manter a esperança",
+      "Reduzir a variância"
     ]
   },
   {
-    "label": "Choosing the distribution",
-    "section": "Choosing the distribution",
+    "label": "Escolha da distribuição",
+    "section": "Escolha da distribuição",
     "subgoals": [
-      "Put mass on large terms",
-      "Approximate the ideal",
-      "Use norms as proxies"
+      "Concentrar massa nos termos grandes",
+      "Aproximar o ideal",
+      "Usar normas como proxies"
     ]
   },
   {
-    "label": "The variance trade",
-    "section": "The variance trade",
+    "label": "O trade-off da variância",
+    "section": "O trade-off da variância",
     "subgoals": [
-      "Watch effective size",
-      "Clip extreme weights",
-      "Mix with uniform"
+      "Observar o tamanho efetivo",
+      "Truncar pesos extremos",
+      "Misturar com a uniforme"
     ]
   }
 ]

@@ -1,21 +1,21 @@
-# Vector fields on manifolds
+# Campos vetoriais em variedades
 
-A vector field chooses a tangent vector at every point. The Euler characteristic decides whether a closed manifold admits a field that never vanishes.
+Um campo vetorial escolhe um vetor tangente em cada ponto. A característica de Euler decide se uma variedade fechada admite um campo que nunca se anula.
 
-## The vanishing condition
+## A condição de anulamento
 
-A closed manifold admits a nowhere-zero vector field exactly when its Euler characteristic is zero. The torus admits one, while the sphere does not.
+Uma variedade fechada admite um campo vetorial que não se anula em nenhum ponto exatamente quando sua característica de Euler é zero. O toro admite um, enquanto a esfera não.
 
-## Index sum
+## Soma dos índices
 
-For a vector field with isolated zeros on a closed surface, the sum of the indices equals the Euler characteristic. A sphere has total index two.
+Para um campo vetorial com zeros isolados em uma superfície fechada, a soma dos índices é igual à característica de Euler. Uma esfera tem índice total dois.
 
-## The sphere
+## A esfera
 
-Every vector field on the two-sphere has at least one zero. Counting with index, the minimum is two zeros of index one, or one zero of index two.
+Todo campo vetorial na esfera bidimensional tem pelo menos um zero. Contando com índice, o mínimo é dois zeros de índice um, ou um zero de índice dois.
 
-To check your understanding, read the Euler characteristic, sum the indices and count the minimum zeros.
+Para verificar sua compreensão, leia a característica de Euler, some os índices e conte os zeros mínimos.
 
-Vector fields detect the Euler characteristic locally at their zeros.
+Os campos vetoriais detectam a característica de Euler localmente em seus zeros.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller values and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância se recusa a se resolver, redesenhe-a com valores menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

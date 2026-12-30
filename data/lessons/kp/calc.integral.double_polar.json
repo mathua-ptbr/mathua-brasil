@@ -1,29 +1,29 @@
 [
   {
-    "label": "The area element",
-    "section": "The area element",
+    "label": "O elemento de área",
+    "section": "O elemento de área",
     "subgoals": [
-      "Describe the region by radius and angle",
-      "Insert the radius in the area element",
-      "Check against a known area"
+      "Descrever a região por raio e ângulo",
+      "Inserir o raio no elemento de área",
+      "Conferir com uma área conhecida"
     ]
   },
   {
-    "label": "The disk and other regions",
-    "section": "The disk and other regions",
+    "label": "O disco e outras regiões",
+    "section": "O disco e outras regiões",
     "subgoals": [
-      "Separate the disk into radius and angle",
-      "Use the curves as radial limits",
-      "Choose the order that simplifies the limits"
+      "Separar o disco em raio e ângulo",
+      "Usar as curvas como limites radiais",
+      "Escolher a ordem que simplifica os limites"
     ]
   },
   {
-    "label": "When to choose polar",
-    "section": "When to choose polar",
+    "label": "Quando escolher coordenadas polares",
+    "section": "Quando escolher as coordenadas polares",
     "subgoals": [
-      "Look for rotational symmetry",
-      "Turn the distance into the radius",
-      "Match coordinates to the symmetry"
+      "Procurar simetria rotacional",
+      "Transformar a distância no raio",
+      "Fazer as coordenadas corresponderem à simetria"
     ]
   }
 ]

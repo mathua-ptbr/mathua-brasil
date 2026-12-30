@@ -1,29 +1,29 @@
 [
   {
-    "label": "Margin",
-    "section": "The margin",
+    "label": "Margem",
+    "section": "A margem",
     "subgoals": [
-      "Take the signed distance",
-      "Check the label",
-      "Report the margin"
+      "Calcular a distância com sinal",
+      "Verificar o rótulo",
+      "Indicar a margem"
     ]
   },
   {
-    "label": "Hinge loss",
-    "section": "The loss value",
+    "label": "Perda hinge",
+    "section": "O valor da perda",
     "subgoals": [
-      "Subtract the margin from one",
-      "Take the positive part",
-      "Report the loss"
+      "Subtrair a margem de um",
+      "Tomar a parte positiva",
+      "Indicar a perda"
     ]
   },
   {
-    "label": "Subgradient",
-    "section": "The subgradient",
+    "label": "Subgradiente",
+    "section": "O subgradiente",
     "subgoals": [
-      "Compare the margin with one",
-      "Choose the slope",
-      "Report the subgradient"
+      "Comparar a margem com um",
+      "Escolher a inclinação",
+      "Indicar o subgradiente"
     ]
   }
 ]

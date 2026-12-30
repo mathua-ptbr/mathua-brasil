@@ -1,19 +1,19 @@
-# Color-critical graphs
+# Grafos críticos para coloração
 
-A graph is \(k\)-critical when its chromatic number is \(k\) but every proper subgraph is \((k-1)\)-colorable. Critical graphs are the minimal obstructions to colouring.
+Um grafo é \(k\)-crítico quando seu número cromático é \(k\), mas todo subgrafo próprio é \((k-1)\)-colorável. Grafos críticos são as obstruções mínimas à coloração.
 
-## The minimum degree
+## O grau mínimo
 
-A \(k\)-critical graph has minimum degree at least \(k-1\). A vertex of smaller degree could be removed, the rest coloured with \(k-1\) colours, and the vertex recoloured with a spare colour.
+Um grafo \(k\)-crítico tem grau mínimo pelo menos \(k-1\). Um vértice de grau menor poderia ser removido, o restante colorido com \(k-1\) cores, e o vértice recolocado com uma cor disponível.
 
-## The edge lower bound
+## A cota inferior para o número de arestas
 
-Combining the minimum degree with the handshake lemma gives at least \(n(k-1)/2\) edges in a \(k\)-critical graph on \(n\) vertices. Odd cycles are the 3-critical case and meet the bound with exactly \(n\) edges.
+Combinando o grau mínimo com o lema do aperto de mãos, obtém-se pelo menos \(n(k-1)/2\) arestas em um grafo \(k\)-crítico com \(n\) vértices. Os ciclos ímpares são o caso 3-crítico e atingem a cota com exatamente \(n\) arestas.
 
-## Critical examples
+## Exemplos críticos
 
-The complete graph \(K_k\) is \(k\)-critical with \(\binom{k}{2}\) edges. An odd cycle is 3-critical. Every \(k\)-critical graph is connected and has no cut vertex, because a separation would let the pieces be coloured independently.
+O grafo completo \(K_k\) é \(k\)-crítico com \(\binom{k}{2}\) arestas. Um ciclo ímpar é 3-crítico. Todo grafo \(k\)-crítico é conexo e não tem vértice de corte, pois uma separação permitiria colorir as partes independentemente.
 
-To check your understanding, delete a low-degree vertex, apply the handshake lemma and count the edges of a complete graph.
+Para verificar seu entendimento, remova um vértice de grau baixo, aplique o lema do aperto de mãos e conte as arestas de um grafo completo.
 
-Minimality with respect to colouring forces a minimum degree, and that degree forces an edge count.
+A minimalidade em relação à coloração força um grau mínimo, e esse grau força uma contagem de arestas.

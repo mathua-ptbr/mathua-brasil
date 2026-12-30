@@ -1,59 +1,59 @@
-# Electromagnetic waves in conductors and skin depth
+# Ondas eletromagnéticas em condutores e profundidade pelicular
 
-When an electromagnetic wave enters an ohmic conductor of conductivity $\sigma$, its oscillating electric field drives free conduction currents $\mathbf{J} = \sigma\mathbf{E}$ that dissipate electromagnetic energy into Joule heat. Consequently, the wave cannot propagate indefinitely: its amplitude decays exponentially with depth inside the metal over a characteristic length called the **skin depth** $\delta$. High-frequency currents and radio signals therefore crowd into a thin surface skin of thickness $\delta$, forcing microwave engineers to plate waveguides with high-conductivity silver, limiting submarine radio communication to ultra-low frequencies and allowing thin metal foils to shield sensitive electronics.
+Quando uma onda eletromagnética penetra em um condutor ôhmico de condutividade $\sigma$, seu campo elétrico oscilante impulsiona correntes de condução livres $\mathbf{J} = \sigma\mathbf{E}$ que dissipam energia eletromagnética na forma de calor de Joule. Consequentemente, a onda não pode se propagar indefinidamente: sua amplitude decai exponencialmente com a profundidade no interior do metal ao longo de um comprimento característico chamado **profundidade pelicular** $\delta$. Correntes de alta frequência e sinais de rádio, portanto, se concentram em uma fina camada superficial de espessura $\delta$, o que obriga engenheiros de micro-ondas a revestir guias de onda com prata de alta condutividade, limita a comunicação de rádio submarina a frequências ultrabaixas e permite que finas folhas metálicas blindem eletrônicos sensíveis.
 
-## Good-conductor skin depth from frequency and conductivity
+## Profundidade pelicular de bom condutor a partir da frequência e da condutividade
 
-In a good ohmic conductor where conduction current greatly exceeds displacement current ($\sigma \gg \omega\varepsilon$), the wavevector splits equally into real propagation and imaginary attenuation parts ($k = (1 + i)/\delta$), giving the **skin depth**
+Em um bom condutor ôhmico, onde a corrente de condução excede em muito a corrente de deslocamento ($\sigma \gg \omega\varepsilon$), o vetor de onda se divide igualmente em parte real de propagação e parte imaginária de atenuação ($k = (1 + i)/\delta$), o que fornece a **profundidade pelicular**
 $$\delta = \sqrt{\frac{2}{\omega \mu \sigma}} = \frac{1}{\sqrt{\pi f \mu \sigma}},$$
-where $\mu = \mu_0\mu_r$ and $f = \omega/(2\pi)$. Higher frequency $f$ or higher conductivity $\sigma$ squeezes fields into a thinner skin ($\delta \propto 1/\sqrt{f\sigma}$).
+onde $\mu = \mu_0\mu_r$ e $f = \omega/(2\pi)$. Uma frequência $f$ mais alta ou uma condutividade $\sigma$ mais alta comprime os campos em uma camada mais fina ($\delta \propto 1/\sqrt{f\sigma}$).
 
-## Exponential field and power attenuation into a conductor
+## Atenuação exponencial do campo e da potência no interior de um condutor
 
-Inside a flat conductor filling $z \ge 0$, the electric and magnetic field amplitudes decay exponentially with depth $z$:
+No interior de um condutor plano que preenche $z \ge 0$, as amplitudes dos campos elétrico e magnético decaem exponencialmente com a profundidade $z$:
 $$E(z) = E_0 e^{-z/\delta}, \qquad B(z) = B_0 e^{-z/\delta}.$$
-Because electromagnetic power density scales as $E^2$, wave intensity attenuates twice as rapidly:
+Como a densidade de potência eletromagnética é proporcional a $E^2$, a intensidade da onda se atenua duas vezes mais rápido:
 $$I(z) = I_0 e^{-2z/\delta}.$$
-At depth $z = \delta$, field amplitude drops to $e^{-1} \approx 36.8\%$ while power drops to $e^{-2} \approx 13.5\%$.
+Na profundidade $z = \delta$, a amplitude do campo cai para $e^{-1} \approx 36,8\%$, enquanto a potência cai para $e^{-2} \approx 13,5\%$.
 
-## Conductor crossover frequency and phase velocity
+## Frequência de transição do condutor e velocidade de fase
 
-The dimensionless quality ratio $\sigma/(\omega\varepsilon)$ separates good conductors from poor-conductor (lossy dielectric) regimes, crossing unity at the **crossover (relaxation) frequency**
+A razão adimensional de qualidade $\sigma/(\omega\varepsilon)$ separa bons condutores do regime de mau condutor (dielétrico com perdas), cruzando a unidade na **frequência de transição (de relaxação)**
 $$f_c = \frac{\sigma}{2\pi\varepsilon}.$$
-Inside a good conductor ($f \ll f_c$), the phase constant is $\operatorname{Re}(k) = 1/\delta$, yielding a dramatically slowed phase velocity and compressed wavelength:
+No interior de um bom condutor ($f \ll f_c$), a constante de fase é $\operatorname{Re}(k) = 1/\delta$, o que produz uma velocidade de fase drasticamente reduzida e um comprimento de onda comprimido:
 $$v_p = \frac{\omega}{\operatorname{Re}(k)} = \omega \delta = \sqrt{\frac{2\omega}{\mu\sigma}}, \qquad \lambda_{\text{cond}} = 2\pi\delta.$$
 
-## Definition
+## Definição
 
-Skin depth $\delta$ is the penetration distance over which the electric field amplitude of a plane wave in a conductor decays by factor $1/e$ (SI unit meter, $\text{m}$, dimension $\text{L}$). Electrical conductivity $\sigma$ has SI unit $\text{S/m} = (\Omega\cdot\text{m})^{-1}$, permeability $\mu = \mu_0\mu_r$ has unit $\text{H/m}$ and angular frequency $\omega = 2\pi f$ has unit $\text{rad/s}$. Inside a good conductor, $\mathbf{B}$ lags $\mathbf{E}$ in phase by $45^\circ$ ($\pi/4\text{ rad}$) and carries far more energy density than $\mathbf{E}$.
+A profundidade pelicular $\delta$ é a distância de penetração ao longo da qual a amplitude do campo elétrico de uma onda plana em um condutor decai por um fator $1/e$ (unidade SI metro, $\text{m}$, dimensão $\text{L}$). A condutividade elétrica $\sigma$ tem unidade SI $\text{S/m} = (\Omega\cdot\text{m})^{-1}$, a permeabilidade $\mu = \mu_0\mu_r$ tem unidade $\text{H/m}$ e a frequência angular $\omega = 2\pi f$ tem unidade $\text{rad/s}$. No interior de um bom condutor, $\mathbf{B}$ fica atrasado em fase em relação a $\mathbf{E}$ em $45^\circ$ ($\pi/4\text{ rad}$) e carrega muito mais densidade de energia do que $\mathbf{E}$.
 
-## Derivation
+## Dedução
 
-Combine Faraday's law $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ with the Ampere-Maxwell law in an ohmic linear medium ($\mathbf{J}_f = \sigma\mathbf{E}$), $\nabla\times\mathbf{B} = \mu\sigma\mathbf{E} + \mu\varepsilon\,\partial\mathbf{E}/\partial t$. Taking the curl of Faraday's law in a neutral conductor ($\nabla\cdot\mathbf{E} = 0$) gives the telegrapher wave equation:
+Combine a lei de Faraday $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ com a lei de Ampère-Maxwell em um meio ôhmico linear ($\mathbf{J}_f = \sigma\mathbf{E}$), $\nabla\times\mathbf{B} = \mu\sigma\mathbf{E} + \mu\varepsilon\,\partial\mathbf{E}/\partial t$. Tomando o rotacional da lei de Faraday em um condutor neutro ($\nabla\cdot\mathbf{E} = 0$), obtém-se a equação de onda do telégrafo:
 $$\nabla^2\mathbf{E} = \mu\sigma\frac{\partial\mathbf{E}}{\partial t} + \mu\varepsilon\frac{\partial^2\mathbf{E}}{\partial t^2}.$$
-Substituting a harmonic plane wave $\mathbf{E}(z, t) = \mathbf{E}_0 e^{i(\tilde{k}z - \omega t)}$ yields the complex dispersion relation
+Substituindo uma onda plana harmônica $\mathbf{E}(z, t) = \mathbf{E}_0 e^{i(\tilde{k}z - \omega t)}$, obtém-se a relação de dispersão complexa
 $$\tilde{k}^2 = \mu\varepsilon\omega^2 + i\mu\sigma\omega = \mu\varepsilon\omega^2\left(1 + i\frac{\sigma}{\omega\varepsilon}\right).$$
-In the good-conductor limit ($\sigma/(\omega\varepsilon) \gg 1$), drop the 1 to get $\tilde{k}^2 \approx i\mu\sigma\omega$. Using $\sqrt{i} = (1 + i)/\sqrt{2}$ gives $\tilde{k} = \sqrt{\frac{\omega\mu\sigma}{2}}(1 + i) = \frac{1}{\delta} + \frac{i}{\delta}$, so $e^{i\tilde{k}z} = e^{-z/\delta} e^{iz/\delta}$ and $\delta = \sqrt{2/(\omega\mu\sigma)}$.
+No limite de bom condutor ($\sigma/(\omega\varepsilon) \gg 1$), despreze o 1 para obter $\tilde{k}^2 \approx i\mu\sigma\omega$. Usando $\sqrt{i} = (1 + i)/\sqrt{2}$, obtém-se $\tilde{k} = \sqrt{\frac{\omega\mu\sigma}{2}}(1 + i) = \frac{1}{\delta} + \frac{i}{\delta}$, de modo que $e^{i\tilde{k}z} = e^{-z/\delta} e^{iz/\delta}$ e $\delta = \sqrt{2/(\omega\mu\sigma)}$.
 
-## Worked example
+## Exemplo resolvido
 
-Seawater has conductivity $\sigma = 4.0\text{ S/m}$ and $\mu_r = 1$. Calculate the skin depth $\delta$ at submarine VLF radio frequency $f = 10\text{ kHz} = 1.0 \times 10^4\text{ Hz}$, and find the fraction of incident wave intensity surviving at depth $z = 5.0\text{ m}$ ($\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$).
+A água do mar tem condutividade $\sigma = 4,0\text{ S/m}$ e $\mu_r = 1$. Calcule a profundidade pelicular $\delta$ na frequência de rádio VLF submarina $f = 10\text{ kHz} = 1,0 \times 10^4\text{ Hz}$ e determine a fração da intensidade da onda incidente que sobrevive na profundidade $z = 5,0\text{ m}$ ($\mu_0 = 4\pi \times 10^{-7}\text{ H/m}$).
 
-1. Skin depth:
-$$\delta = \frac{1}{\sqrt{\pi f \mu_0 \sigma}} = \frac{1}{\sqrt{\pi(1.0 \times 10^4)(4\pi \times 10^{-7})(4.0)}} = \frac{1}{\sqrt{16\pi^2 \times 10^{-3}}} = \frac{1}{0.3974} \approx 2.52\text{ m}.$$
-2. Intensity fraction at $z = 5.0\text{ m}$ ($2z/\delta = 10.0 / 2.516 \approx 3.974$):
-$$\frac{I(5.0\text{ m})}{I_0} = e^{-2z/\delta} = e^{-3.974} \approx 0.0188 \quad (1.88\%).$$
-Unit check: $1/\sqrt{\text{s}^{-1}\cdot(\Omega\cdot\text{s/m})\cdot(\Omega^{-1}\cdot\text{m}^{-1})} = 1/\sqrt{\text{m}^{-2}} = \text{m}$.
+1. Profundidade pelicular:
+$$\delta = \frac{1}{\sqrt{\pi f \mu_0 \sigma}} = \frac{1}{\sqrt{\pi(1,0 \times 10^4)(4\pi \times 10^{-7})(4,0)}} = \frac{1}{\sqrt{16\pi^2 \times 10^{-3}}} = \frac{1}{0,3974} \approx 2,52\text{ m}.$$
+2. Fração da intensidade em $z = 5,0\text{ m}$ ($2z/\delta = 10,0 / 2,516 \approx 3,974$):
+$$\frac{I(5,0\text{ m})}{I_0} = e^{-2z/\delta} = e^{-3,974} \approx 0,0188 \quad (1,88\%).$$
+Verificação de unidades: $1/\sqrt{\text{s}^{-1}\cdot(\Omega\cdot\text{s/m})\cdot(\Omega^{-1}\cdot\text{m}^{-1})} = 1/\sqrt{\text{m}^{-2}} = \text{m}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Perfect-conductor limit ($\sigma \to \infty$):** $\delta \to 0$; electromagnetic fields are completely excluded from the interior and reflect $100\%$ from the surface with zero loss.
-- **High-frequency plasma transparency ($\omega > \omega_p$):** Above optical/UV plasma frequencies (and when $\omega\tau_c \gtrsim 1$ exceeds the electron collision rate), Drude conductivity becomes reactive rather than resistive and metals turn transparent to ultraviolet and X-rays.
+- **Limite de condutor perfeito ($\sigma \to \infty$):** $\delta \to 0$; os campos eletromagnéticos são completamente excluídos do interior e refletem $100\%$ na superfície com perda nula.
+- **Transparência de plasma em alta frequência ($\omega > \omega_p$):** acima das frequências de plasma ópticas/UV (e quando $\omega\tau_c \gtrsim 1$ excede a taxa de colisão dos elétrons), a condutividade de Drude torna-se reativa em vez de resistiva e os metais se tornam transparentes ao ultravioleta e aos raios X.
 
-### Common mistake
+### Erro comum
 
-Using $e^{-z/\delta}$ instead of $e^{-2z/\delta}$ for *power* or *intensity* attenuation (forgetting that $I \propto E^2$), or plugging linear frequency $f$ directly into $\sqrt{2/(\omega\mu\sigma)}$ without multiplying by $2\pi$.
+Usar $e^{-z/\delta}$ em vez de $e^{-2z/\delta}$ para a atenuação de *potência* ou *intensidade* (esquecendo que $I \propto E^2$), ou substituir a frequência linear $f$ diretamente em $\sqrt{2/(\omega\mu\sigma)}$ sem multiplicar por $2\pi$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Plane electromagnetic waves and polarization and Ohm's law, resistivity and Joule heating. It provides the foundation for Rectangular waveguides and cutoff frequencies.
+Esta aula se baseia em Ondas eletromagnéticas planas e polarização e Lei de Ohm, resistividade e efeito Joule. Ela fornece a base para Guias de onda retangulares e frequências de corte.

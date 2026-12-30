@@ -1,29 +1,29 @@
 [
   {
-    "label": "Unitary operators preserve inner products",
-    "section": "Unitary operators preserve inner products",
+    "label": "Operadores unitários preservam produtos internos",
+    "section": "Operadores unitários preservam produtos internos",
     "subgoals": [
-      "Define unitary operators by U*U=UU*=I",
-      "Prove unitaries preserve norms and inner products",
-      "Check the spectrum lies on the unit circle"
+      "Definir operadores unitários por U*U=UU*=I",
+      "Provar que operadores unitários preservam normas e produtos internos",
+      "Verificar que o espectro está sobre a circunferência unitária"
     ]
   },
   {
-    "label": "The unitary group and its dimension",
-    "section": "The unitary group and its dimension",
+    "label": "O grupo unitário e sua dimensão",
+    "section": "O grupo unitário e sua dimensão",
     "subgoals": [
-      "Compute the real dimension of U(n) and direct products",
-      "Explain why tangent matrices are skew-Hermitian",
-      "Show unitary operators form a topological group"
+      "Calcular a dimensão real de U(n) e de produtos diretos",
+      "Explicar por que as matrizes tangentes são anti-hermitianas",
+      "Mostrar que os operadores unitários formam um grupo topológico"
     ]
   },
   {
-    "label": "Fixed spaces and moving subspaces",
-    "section": "Fixed spaces and moving subspaces",
+    "label": "Subespaços fixos e subespaços móveis",
+    "section": "Subespaços fixos e subespaços móveis",
     "subgoals": [
-      "Identify the fixed subspace of a unitary operator",
-      "Compute the dimension of the range of U-I",
-      "Use the Cayley transform to relate unitaries to self-adjoint operators"
+      "Identificar o subespaço fixo de um operador unitário",
+      "Calcular a dimensão da imagem de U-I",
+      "Usar a transformação de Cayley para relacionar operadores unitários a operadores autoadjuntos"
     ]
   }
 ]

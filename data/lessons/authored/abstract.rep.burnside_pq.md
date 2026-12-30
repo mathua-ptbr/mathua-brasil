@@ -1,21 +1,21 @@
-# Burnside's p^q theorem
+# Teorema de Burnside para \(p^q\)
 
-A group whose order has at most two prime divisors is solvable. Burnside proved this with character theory.
+Um grupo cuja ordem tem no máximo dois divisores primos é solúvel. Burnside provou isso com teoria de caracteres.
 
-## Statement
+## Enunciado
 
-If \(|G|=p^a q^b\) for primes p and q, then G is solvable.
+Se \(|G|=p^a q^b\) para primos p e q, então G é solúvel.
 
-## Character input
+## Insumo de caracteres
 
-The proof studies a non-linear irreducible character and shows its degree is divisible by a prime power.
+A demonstração estuda um caráter irredutível não linear e mostra que seu grau é divisível por uma potência de primo.
 
-## Consequence
+## Consequência
 
-Groups of order p^a q^b have a nontrivial normal subgroup, so induction on the order applies.
+Grupos de ordem p^a q^b têm um subgrupo normal não trivial, então a indução sobre a ordem se aplica.
 
-To check your understanding, factor the order, take a non-linear character and find a normal subgroup.
+Para verificar sua compreensão, fatore a ordem, tome um caráter não linear e encontre um subgrupo normal.
 
-Burnside's theorem is the classical application of characters to group structure.
+O teorema de Burnside é a aplicação clássica dos caracteres à estrutura de grupos.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

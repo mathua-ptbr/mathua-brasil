@@ -1,17 +1,17 @@
-# Lipschitz continuity
+# Continuidade de Lipschitz
 
-A Lipschitz function changes no faster than a fixed multiple of the distance. The multiple is a quantitative measure of regularity.
+Uma função de Lipschitz varia não mais rápido do que um múltiplo fixo da distância. Esse múltiplo é uma medida quantitativa de regularidade.
 
-## The Lipschitz constant
+## A constante de Lipschitz
 
-The least \(L\) with \(|f(x)-f(y)| \le L|x-y|\) is the Lipschitz constant. For \(f(t) = 3t + 1\) it is 3, and for \(\sin t\) it is 1. A differentiable function with bounded derivative is Lipschitz with \(L\) equal to the supremum of \(|f'|\).
+O menor \(L\) tal que \(|f(x)-f(y)| \le L|x-y|\) é a constante de Lipschitz. Para \(f(t) = 3t + 1\) ela é 3, e para \(\sin t\) ela é 1. Uma função diferenciável com derivada limitada é de Lipschitz com \(L\) igual ao supremo de \(|f'|\).
 
-## Contraction and absolute continuity
+## Contração e continuidade absoluta
 
-A Lipschitz function is absolutely continuous, so it is differentiable almost everywhere and equals the integral of its derivative. When \(L < 1\) the map is a contraction, and iteration converges to a fixed point: \(f(t) = (t+2)/3\) has \(L = 1/3\), and iterating from 0 gives 0.666, 0.888, 0.962, approaching 1.
+Uma função de Lipschitz é absolutamente contínua, logo é diferenciável quase em toda parte e é igual à integral de sua derivada. Quando \(L < 1\), a aplicação é uma contração, e a iteração converge para um ponto fixo: \(f(t) = (t+2)/3\) tem \(L = 1/3\), e iterando a partir de 0 obtém-se 0,666; 0,888; 0,962, aproximando-se de 1.
 
-## Functions that fail
+## Funções que falham
 
-The square root on \([0,1]\) is not Lipschitz, because \((\sqrt{x} - 0)/(x - 0) = 1/\sqrt{x}\) is unbounded near 0. The function \(t^2\) on the whole line fails as well, since the ratio of the change to the distance grows with the points. On a bounded interval \(t^2\) is Lipschitz with constant \(2b\).
+A raiz quadrada em \([0,1]\) não é de Lipschitz, porque \((\sqrt{x} - 0)/(x - 0) = 1/\sqrt{x}\) é ilimitada perto de 0. A função \(t^2\) em toda a reta também falha, pois a razão entre a variação e a distância cresce com os pontos. Em um intervalo limitado, \(t^2\) é de Lipschitz com constante \(2b\).
 
-Lipschitz continuity bounds the difference quotient without demanding a derivative, and the bound is what makes iteration and integration work.
+A continuidade de Lipschitz limita o quociente de diferenças sem exigir uma derivada, e é essa limitação que faz funcionar a iteração e a integração.

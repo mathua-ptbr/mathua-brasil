@@ -1,29 +1,29 @@
 [
   {
-    "label": "Control variate and stratified definitions",
-    "section": "Definition and notation",
+    "label": "Definições de variável de controle e estratificação",
+    "section": "Definição e notação",
     "subgoals": [
-      "Define adjusted estimator Ybar+beta(muX-Xbar) and known-control-mean assumption",
-      "Write optimal control-variate residual variance v(1-rho^2)",
-      "Write stratified estimator variance v/(K n_i) for equal strata and sample sizes"
+      "Definir o estimador ajustado Ybar+beta(muX-Xbar) e a hipótese de média conhecida da variável de controle",
+      "Escrever a variância residual ótima da variável de controle v(1-rho^2)",
+      "Escrever a variância do estimador estratificado v/(K n_i) para estratos e tamanhos de amostra iguais"
     ]
   },
   {
-    "label": "Unbiasedness and variance derivation",
-    "section": "Assumptions and derivation",
+    "label": "Demonstração de não tendenciosidade e da variância",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Prove control-variate unbiasedness from linearity of expectation",
-      "Minimize control-variate variance over beta to derive rho^2 reduction",
-      "Derive stratified variance with squared stratum weights and within-stratum sample means"
+      "Provar a não tendenciosidade do estimador com variável de controle a partir da linearidade da esperança",
+      "Minimizar a variância do estimador com variável de controle em relação a beta para deduzir a redução rho^2",
+      "Deduzir a variância do estimador estratificado com pesos dos estratos ao quadrado e médias amostrais dentro de cada estrato"
     ]
   },
   {
-    "label": "Control and stratification calculations",
-    "section": "Algorithm and worked example",
+    "label": "Cálculos de controle e estratificação",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Calculate adjusted estimate from response mean, control mean, known expectation and beta",
-      "Compute residual variance from v and correlation rho",
-      "Calculate stratified standard error from within variance, strata count and samples per stratum"
+      "Calcular a estimativa ajustada a partir da média da resposta, da média da variável de controle, da esperança conhecida e de beta",
+      "Calcular a variância residual a partir de v e da correlação rho",
+      "Calcular o erro padrão estratificado a partir da variância dentro dos estratos, do número de estratos e do tamanho da amostra por estrato"
     ]
   }
 ]

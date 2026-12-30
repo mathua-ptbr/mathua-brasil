@@ -1,39 +1,39 @@
-# Binary search and ordered-search invariants
+# Busca binária e invariantes de busca ordenada
 
-Objective: use the sorted-order invariant to halve a search interval, prove the loop correct and extend the method to the first occurrence of a duplicated key. Binary search is the smallest example of an algorithm whose correctness is an invariant rather than an obvious loop.
+Objetivo: usar o invariante de ordem crescente para reduzir um intervalo de busca pela metade, provar a correção do laço e estender o método à primeira ocorrência de uma chave duplicada. A busca binária é o menor exemplo de um algoritmo cuja correção é um invariante, e não um laço óbvio.
 
-## The halving argument
+## O argumento da divisão pela metade
 
-Compare the target with the middle element. If the target is smaller, it can only lie in the left half. If it is larger, only in the right half. If it is equal, the search succeeds. Each comparison discards roughly half of the remaining candidates, so after \(k\) comparisons at most \(\lceil n/2^k \rceil\) candidates remain. The loop runs at most \(\lfloor \log_2 n \rfloor + 1\) times, which is \(\Theta(\log n)\) and is optimal for comparison search by the same decision-tree argument as sorting.
+Compare o alvo com o elemento do meio. Se o alvo for menor, ele só pode estar na metade esquerda. Se for maior, apenas na metade direita. Se for igual, a busca tem sucesso. Cada comparação descarta aproximadamente metade dos candidatos restantes, de modo que, após \(k\) comparações, restam no máximo \(\lceil n/2^k \rceil\) candidatos. O laço executa no máximo \(\lfloor \log_2 n \rfloor + 1\) vezes, o que é \(\Theta(\log n)\) e é ótimo para busca por comparação pelo mesmo argumento de árvore de decisão usado na ordenação.
 
-## The bound invariant
+## O invariante dos limites
 
-State the invariant precisely: if the target occurs in the array, it occurs at an index in the closed interval \([lo, hi]\). Initially \(lo=0\) and \(hi=n-1\). Each iteration either finds the target, or moves one bound past the middle while preserving the invariant. The loop ends when \(lo > hi\), and the invariant then implies the target is absent. Off-by-one errors usually break the invariant at the boundary, not the halving itself.
+Enuncie o invariante com precisão: se o alvo ocorre no vetor, ele ocorre em um índice do intervalo fechado \([lo, hi]\). Inicialmente \(lo=0\) e \(hi=n-1\). Cada iteração ou encontra o alvo, ou move um dos limites para além do meio, preservando o invariante. O laço termina quando \(lo > hi\), e o invariante então implica que o alvo está ausente. Erros de um a mais ou a menos costumam quebrar o invariante na fronteira, e não a divisão pela metade em si.
 
-## Lower bound and duplicates
+## Limite inferior e duplicatas
 
-To find the first occurrence of a key, do not stop on a match. Record the match and continue searching the left half. The invariant becomes "the first occurrence is at an index in \([lo, hi]\)" and the answer is the last recorded match. The same scheme finds an insertion point when the key is absent. Duplicates make the problem a boundary search rather than a membership test, and the invariant must name which boundary is sought.
+Para encontrar a primeira ocorrência de uma chave, não pare ao encontrar uma correspondência. Registre a correspondência e continue buscando na metade esquerda. O invariante passa a ser "a primeira ocorrência está em um índice de \([lo, hi]\)" e a resposta é a última correspondência registrada. O mesmo esquema encontra um ponto de inserção quando a chave está ausente. As duplicatas transformam o problema em uma busca de fronteira, e não em um teste de pertinência, e o invariante deve nomear qual fronteira é procurada.
 
-The learner should be able to state the interval invariant, trace the bounds on a small array and adapt the loop to first occurrence without changing the halving argument.
+O estudante deve ser capaz de enunciar o invariante do intervalo, traçar os limites em um vetor pequeno e adaptar o laço à primeira ocorrência sem alterar o argumento da divisão pela metade.
 
-## Definition
+## Definição
 
-Binary search finds a target in a sorted array by comparing it with the middle entry and discarding the half that cannot contain it. It maintains an interval \([lo, hi]\) that is known to contain the target if the target is present at all.
+A busca binária encontra um alvo em um vetor ordenado comparando-o com o elemento do meio e descartando a metade que não pode contê-lo. Ela mantém um intervalo \([lo, hi]\) que se sabe conter o alvo, caso o alvo esteja presente.
 
-## Worked example
+## Exemplo resolvido
 
-Search for 23 in the 16-entry sorted array \(2, 5, 7, 11, 14, 18, 23, 29, 31, 35, 40, 44, 50, 55, 61, 70\). With indices 1 to 16, the first midpoint is 8, holding 29. Since \(29 > 23\), the interval becomes 1 to 7. The midpoint is 4, holding 11, which is less than 23, so the interval becomes 5 to 7. The midpoint is 6, holding 18, so the interval becomes 7 to 7. The midpoint is 7, holding 23, and the search succeeds after four comparisons.
+Busque 23 no vetor ordenado de 16 elementos \(2, 5, 7, 11, 14, 18, 23, 29, 31, 35, 40, 44, 50, 55, 61, 70\). Com índices de 1 a 16, o primeiro ponto médio é 8, que contém 29. Como \(29 > 23\), o intervalo passa a ser de 1 a 7. O ponto médio é 4, que contém 11, menor que 23, então o intervalo passa a ser de 5 a 7. O ponto médio é 6, que contém 18, então o intervalo passa a ser de 7 a 7. O ponto médio é 7, que contém 23, e a busca tem sucesso após quatro comparações.
 
-## Derivation
+## Dedução
 
-Each comparison either finds the target or leaves an interval of at most half the previous size, because the midpoint is discarded along with one side. After \(k\) comparisons the interval has at most \(n/2^k\) entries. The search must stop by the time that quantity falls below 1, so \(k > \log_2 n\), which gives at most \(\lfloor \log_2 n \rfloor + 1\) comparisons. For \(n = 16\) this is 5, and the trace used 4.
+Cada comparação ou encontra o alvo, ou deixa um intervalo de no máximo metade do tamanho anterior, pois o ponto médio é descartado junto com um dos lados. Após \(k\) comparações, o intervalo tem no máximo \(n/2^k\) elementos. A busca deve parar quando essa quantidade cai abaixo de 1, ou seja, \(k > \log_2 n\), o que dá no máximo \(\lfloor \log_2 n \rfloor + 1\) comparações. Para \(n = 16\), isso é 5, e o traçado usou 4.
 
-The same count is a lower bound for any comparison-based search on a sorted array. A decision tree with \(n+1\) outcomes, one per position plus "absent", has height at least \(\lceil \log_2(n+1) \rceil\), so binary search is optimal up to one comparison.
+A mesma contagem é um limite inferior para qualquer busca por comparação em um vetor ordenado. Uma árvore de decisão com \(n+1\) resultados, um por posição mais "ausente", tem altura no mínimo \(\lceil \log_2(n+1) \rceil\), de modo que a busca binária é ótima a menos de uma comparação.
 
-### Common mistake
+### Erro comum
 
-Writing the midpoint as \((lo + hi)/2\) in a fixed-width integer overflows when both bounds are large. The safe form is \(lo + (hi - lo)/2\). The other common slip is a loop condition that never shrinks the interval, for example keeping \(lo\) when the midpoint already equals it.
+Escrever o ponto médio como \((lo + hi)/2\) em um inteiro de largura fixa causa overflow quando ambos os limites são grandes. A forma segura é \(lo + (hi - lo)/2\). Outro deslize comum é uma condição de laço que nunca reduz o intervalo, por exemplo manter \(lo\) quando o ponto médio já é igual a ele.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Arrays, loops and loop invariants, Binary search and Cost models and asymptotic notation and provides the foundation for Binary search trees.
+Esta aula se apoia em Vetores, laços e invariantes de laço, Busca binária e Modelos de custo e notação assintótica e fornece a base para Árvores binárias de busca.

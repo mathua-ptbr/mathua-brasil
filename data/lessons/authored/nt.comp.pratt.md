@@ -1,21 +1,21 @@
-# Pratt certificates
+# Certificados de Pratt
 
-A Pratt certificate proves primality by exhibiting a primitive root and recursively certifying the factors of p minus one. It turns primality into a small proof tree.
+Um certificado de Pratt prova a primalidade exibindo uma raiz primitiva e certificando recursivamente os fatores de p menos um. Ele transforma a primalidade em uma pequena árvore de prova.
 
-## The certificate
+## O certificado
 
-The prover gives a primitive root g and the factorisation of p minus one. For each prime factor q, the prover also gives a certificate that q is prime.
+O provador fornece uma raiz primitiva g e a fatoração de p menos um. Para cada fator primo q, o provador também fornece um certificado de que q é primo.
 
-## The verification
+## A verificação
 
-The verifier checks that g has order p minus one by testing the powers at each prime factor. The recursion bottoms out at small primes.
+O verificador checa que g tem ordem p menos um testando as potências em cada fator primo. A recursão termina nos primos pequenos.
 
-## The size
+## O tamanho
 
-The certificate length is governed by the number of prime factors of the predecessors. Smooth chains give short proofs.
+O comprimento do certificado é governado pelo número de fatores primos dos predecessores. Cadeias suaves dão provas curtas.
 
-To check your understanding, exhibit a primitive root, check the order and count factors.
+Para verificar seu entendimento, exiba uma raiz primitiva, confira a ordem e conte os fatores.
 
-Pratt certificates make primality verifiable in polynomial time, with the recursion carrying the proof down to the base primes.
+Os certificados de Pratt tornam a primalidade verificável em tempo polinomial, com a recursão levando a prova até os primos da base.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller coefficients and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva uma instância numérica de cada uma antes de prosseguir. Escreva o primeiro passo de cada instância antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se uma instância não se resolver, refaça-a com coeficientes menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

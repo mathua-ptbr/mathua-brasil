@@ -1,77 +1,77 @@
-# Riemann Integrability Criteria
+# Critérios de Integrabilidade de Riemann
 
 
-## Introduction
+## Introdução
 
-The Riemann integral is built to measure the net area under a bounded function on a closed interval by approximating it with rectangles. The subtle point is not computing the integral once it exists, but deciding when the limiting process is well-defined. This page collects the most useful criteria for Riemann integrability, in a form that is easy to apply when you meet a function that is not obviously continuous. 
+A integral de Riemann é construída para medir a área líquida sob uma função limitada em um intervalo fechado, aproximando-a por retângulos. O ponto sutil não é calcular a integral uma vez que ela exista, mas decidir quando o processo de limite está bem definido. Esta página reúne os critérios mais úteis para a integrabilidade de Riemann, em uma forma fácil de aplicar quando você encontra uma função que não é obviamente contínua.
 
-> If you want the definition and basic properties of the definite integral first, see: Definite Integrals.
+> Se você quiser primeiro a definição e as propriedades básicas da integral definida, veja: Integrais Definidas.
 
-## Partitions, upper sums, lower sums
+## Partições, somas superiores, somas inferiores
 
-Let \( f:[a,b]\to\mathbb{R} \) be bounded. A partition \( P \) of \( [a,b] \) is a finite collection of points
+Seja \( f:[a,b]\to\mathbb{R} \) limitada. Uma partição \( P \) de \( [a,b] \) é uma coleção finita de pontos
 
 \[P=\{x_0,x_1,\dots,x_n\}\]
 \[a=x_0<x_1<\cdots<x_n=b\]
 
-On each subinterval \( [x_{i-1},x_i] \) we record how high and how low the function can reach. Since \( f \) is bounded, both quantities are well defined:
+Em cada subintervalo \( [x_{i-1},x_i] \) registramos o quão alto e o quão baixo a função pode chegar. Como \( f \) é limitada, ambas as quantidades estão bem definidas:
 
 \[M_i=\sup_{x\in[x_{i-1},x_i]} f(x)\]
 \[m_i=\inf_{x\in[x_{i-1},x_i]} f(x)\]
 
-+ \( M_i \) is the least upper bound of \( f \) on that subinterval (the smallest value that is still at least as large as every value \( f \) takes there). 
-+ \( m_i \) is the greatest lower bound (the largest value that is still no greater than any value \( f \) takes there). 
++ \( M_i \) é o menor limitante superior de \( f \) nesse subintervalo (o menor valor que ainda é pelo menos tão grande quanto todo valor \( f \) assume ali).
++ \( m_i \) é o maior limitante inferior (o maior valor que ainda não é maior do que qualquer valor \( f \) assume ali).
 
 ![Img. 1](svg/riemann-integrability-criteria-1.svg)
 
-The diagram above shows the lower sum: each rectangle is built using the infimum of \( f \) on its subinterval, so every rectangle fits entirely below the curve. No part of any rectangle sticks out above it. The diagram below shows the upper sum: here each rectangle uses the supremum, so the rectangles overshoot the curve and cover more area than is actually there. The true area under the curve lies somewhere between the two.
+O diagrama acima mostra a soma inferior: cada retângulo é construído usando o ínfimo de \( f \) em seu subintervalo, de modo que todo retângulo fica inteiramente abaixo da curva. Nenhuma parte de qualquer retângulo ultrapassa a curva por cima. O diagrama abaixo mostra a soma superior: aqui cada retângulo usa o supremo, de modo que os retângulos ultrapassam a curva e cobrem mais área do que realmente existe. A área verdadeira sob a curva está em algum lugar entre as duas.
 
 ![Img. 2](svg/riemann-integrability-criteria-2.svg)
 
-As the partition gets finer and the subintervals shrink, the rectangles in both sums become thinner and more numerous, and the two approximations are forced closer and closer together.
+À medida que a partição se torna mais fina e os subintervalos encolhem, os retângulos em ambas as somas ficam mais estreitos e mais numerosos, e as duas aproximações são forçadas a se aproximar cada vez mais.
 
 
-When \( f \) is continuous, these coincide with the actual maximum and minimum on the subinterval. For a general bounded function, sup and inf are used because a maximum or minimum may not be attained. Using \( M_i \) and \( m_i \), we define the Darboux upper and lower sums:
+Quando \( f \) é contínua, esses valores coincidem com o máximo e o mínimo reais no subintervalo. Para uma função limitada geral, usam-se o supremo e o ínfimo porque um máximo ou mínimo pode não ser atingido. Usando \( M_i \) e \( m_i \), definimos as somas superior e inferior de Darboux:
 
 \[U(f,P)=\sum_{i=1}^n M_i(x_i-x_{i-1})\]
 \[L(f,P)=\sum_{i=1}^n m_i(x_i-x_{i-1})\]
 
-Two facts keep the whole construction coherent. First, making a partition finer, adding points to it, can only push upper sums down and lower sums up. Second, no matter which partition you choose, the lower sum never exceeds the upper sum:
+Dois fatos mantêm toda a construção coerente. Primeiro, tornar uma partição mais fina, acrescentando pontos a ela, só pode empurrar as somas superiores para baixo e as somas inferiores para cima. Segundo, não importa qual partição você escolha, a soma inferior nunca excede a soma superior:
 
 \[
 L(f,P) \leq U(f,P)
 \]
 
-Together, these mean that as partitions get finer, the upper and lower sums are squeezed toward each other. When they meet at a common limit, the function is integrable and that limit is the integral.
+Juntos, esses fatos significam que, à medida que as partições se tornam mais finas, as somas superior e inferior são comprimidas uma em direção à outra. Quando elas se encontram em um limite comum, a função é integrável e esse limite é a integral.
 
-## The Darboux criterion
+## O critério de Darboux
 
-Before stating the criterion, it helps to fix two numbers that summarize all possible upper and lower sums at once. Define the upper and lower integrals as:
+Antes de enunciar o critério, é útil fixar dois números que resumem de uma só vez todas as possíveis somas superiores e inferiores. Defina as integrais superior e inferior como:
 
 \[U(f)=\inf_{P} U(f,P)\]
 \[L(f)=\sup_{P} L(f,P)\]
 
-where the infimum and supremum range over all partitions \( P \) of \( [a,b] \). In plain terms: 
+onde o ínfimo e o supremo percorrem todas as partições \( P \) de \( [a,b] \). Em termos simples:
 
-+ \( U(f) \) is the smallest value the upper sums can be pushed down to, by choosing finer and finer partitions. 
-+ \( L(f) \) is the largest value the lower sums can be pushed up to. 
++ \( U(f) \) é o menor valor ao qual as somas superiores podem ser empurradas, escolhendo partições cada vez mais finas.
++ \( L(f) \) é o maior valor ao qual as somas inferiores podem ser empurradas.
 
-One can show that \( L(f) \leq U(f) \) always holds, regardless of the function.
+Pode-se mostrar que \( L(f) \leq U(f) \) sempre vale, independentemente da função.
 
 
-A bounded function \( f \) is Riemann integrable on \( [a,b] \) if and only if these two numbers coincide:
+Uma função limitada \( f \) é integrável à Riemann em \( [a,b] \) se e somente se esses dois números coincidem:
 
 \[
 U(f) = L(f)
 \]
 
-In that case, their common value is the integral:
+Nesse caso, seu valor comum é a integral:
 
 \[
-\int_a^b f(x)\\,dx = U(f) = L(f)
+\int_a^b f(x)\,dx = U(f) = L(f)
 \]
 
-This is clean as a definition, but in practice it is hard to compute \( U(f) \) and \( L(f) \) directly. The following equivalent formulation is far more useful when you actually want to prove integrability: a bounded function \( f \) is Riemann integrable on \( [a,b] \) if and only if for every \( \varepsilon > 0 \) there exists a partition \( P \) such that
+Isso é elegante como definição, mas na prática é difícil calcular \( U(f) \) e \( L(f) \) diretamente. A formulação equivalente a seguir é muito mais útil quando você realmente quer provar a integrabilidade: uma função limitada \( f \) é integrável à Riemann em \( [a,b] \) se e somente se, para todo \( \varepsilon > 0 \), existe uma partição \( P \) tal que
 
 \[
 U(f,P) - L(f,P) < \varepsilon
@@ -79,74 +79,74 @@ U(f,P) - L(f,P) < \varepsilon
 
 ![Img. 3](svg/riemann-integrability-criteria-3.svg)
 
-The difference becomes clear looking at the two diagrams. With a coarse partition, each rectangle is wide enough to leave a noticeable gap between the upper and lower bounds. Narrowing the subintervals forces both sums to track the curve more closely, and the space between them shrinks accordingly.
+A diferença fica clara observando os dois diagramas. Com uma partição grosseira, cada retângulo é largo o suficiente para deixar uma lacuna perceptível entre os limitantes superior e inferior. Estreitar os subintervalos força ambas as somas a acompanhar a curva mais de perto, e o espaço entre elas encolhe na mesma proporção.
 
 ![Img. 4](svg/riemann-integrability-criteria-4.svg)
 
-In other words, you can always find a partition that forces the upper and lower sums as close together as you like. This is the criterion to reach for when you want to prove integrability by squeezing the two sums toward each other.
+Em outras palavras, você sempre pode encontrar uma partição que force as somas superior e inferior a ficarem tão próximas quanto você quiser. Este é o critério a que se recorrer quando você quer provar a integrabilidade comprimindo as duas somas uma em direção à outra.
 
 
-On each subinterval \( [x_{i-1},x_i] \), the difference \( M_i - m_i \) represents the range of values taken by \( f \) on that portion of the interval, that is, its oscillation over that segment. A straightforward computation then shows that:
+Em cada subintervalo \( [x_{i-1},x_i] \), a diferença \( M_i - m_i \) representa a amplitude dos valores assumidos por \( f \) nessa porção do intervalo, isto é, sua oscilação nesse segmento. Um cálculo direto mostra então que:
 
 \[
 U(f,P) - L(f,P) = \sum_{i=1}^n (M_i - m_i)(x_i - x_{i-1})
 \]
 
-This is the central idea. A function is integrable if we can divide the interval into sufficiently small pieces so that the variation of the function on each piece contributes only a negligible error to the total sum. If, on the contrary, the function keeps oscillating in an uncontrollable way on every subinterval, no matter how fine the partition, then this condition cannot be met, and the function fails to be integrable in the Riemann sense.
+Esta é a ideia central. Uma função é integrável se pudermos dividir o intervalo em pedaços suficientemente pequenos de modo que a variação da função em cada pedaço contribua apenas com um erro desprezível para a soma total. Se, ao contrário, a função continua oscilando de forma incontrolável em todo subintervalo, por mais fina que seja a partição, então essa condição não pode ser satisfeita, e a função não é integrável no sentido de Riemann.
 
-> Once a function is known to be Riemann integrable, the Fundamental Theorem of Calculus provides the main tool for evaluating it.
+> Uma vez que se sabe que uma função é integrável à Riemann, o Teorema Fundamental do Cálculo fornece a principal ferramenta para calculá-la.
 
-## Common sufficient conditions
+## Condições suficientes comuns
 
-The Darboux criterion is the foundation, but in practice most functions you encounter fall into one of three categories that guarantee integrability without any direct computation of sums. A function \( f \) on \( [a,b] \) is Riemann integrable if it satisfies any one of the following conditions.
+O critério de Darboux é a base, mas na prática a maioria das funções que você encontra se enquadra em uma de três categorias que garantem a integrabilidade sem qualquer cálculo direto de somas. Uma função \( f \) em \( [a,b] \) é integrável à Riemann se satisfizer qualquer uma das seguintes condições.
 
-+ If \( f \) is continuous on \( [a,b] \), integrability follows from uniform continuity: on a closed bounded interval, continuity forces the oscillation \( M_i - m_i \) to be uniformly small on every sufficiently short subinterval, which is exactly what the Darboux criterion requires.
++ Se \( f \) é contínua em \( [a,b] \), a integrabilidade decorre da continuidade uniforme: em um intervalo fechado e limitado, a continuidade força a oscilação \( M_i - m_i \) a ser uniformemente pequena em todo subintervalo suficientemente curto, que é exatamente o que o critério de Darboux exige.
 
-+ If \( f \) is monotone on \( [a,b] \), the oscillation on each subinterval reduces to a difference of endpoint values. These differences telescope when summed across the partition, and the total \( U(f,P) - L(f,P) \) can be made small simply by taking the mesh fine enough.
++ Se \( f \) é monótona em \( [a,b] \), a oscilação em cada subintervalo se reduz a uma diferença de valores nos extremos. Essas diferenças se cancelam em cascata quando somadas ao longo da partição, e o total \( U(f,P) - L(f,P) \) pode ser tornado pequeno simplesmente tomando a malha suficientemente fina.
 
-+ If \( f \) is bounded and has only finitely many discontinuities, each can be enclosed in a subinterval of arbitrarily small length, while the function remains continuous and well-behaved everywhere else.
++ Se \( f \) é limitada e tem apenas um número finito de descontinuidades, cada uma pode ser envolvida em um subintervalo de comprimento arbitrariamente pequeno, enquanto a função permanece contínua e bem comportada em todo o resto.
 
-> These three conditions are independent: a function can be monotone without being continuous, and can have finitely many discontinuities without being monotone. What they share is that none of them allows discontinuities to accumulate densely, and that is the key.
-
-
-## The discontinuity-set criterion
-
-A bounded function \( f:[a,b]\to\mathbb{R} \) is Riemann integrable if and only if its set of discontinuities has Lebesgue measure zero. A set \( D \subset [a,b] \) has measure zero if for every \( \varepsilon > 0 \) you can cover \( D \) with a countable collection of intervals whose total length is less than \( \varepsilon \). The discontinuities can be hidden inside intervals that, taken together, occupy as little of the real line as you want. Two examples show what this means in practice.
-
-> Lebesgue measure is the standard way of assigning length to subsets of the real line. For an interval \( [c,d] \) it equals \( d - c \). A set has measure zero if it can be covered by intervals of arbitrarily small total length, it occupies no space on the line in any meaningful sense. Finite and countable sets, such as the rationals, all have measure zero.
+> Essas três condições são independentes: uma função pode ser monótona sem ser contínua, e pode ter um número finito de descontinuidades sem ser monótona. O que elas têm em comum é que nenhuma delas permite que as descontinuidades se acumulem densamente, e essa é a chave.
 
 
-Dirichlet's function is defined as:
+## O critério do conjunto de descontinuidades
+
+Uma função limitada \( f:[a,b]\to\mathbb{R} \) é integrável à Riemann se e somente se seu conjunto de descontinuidades tem medida de Lebesgue zero. Um conjunto \( D \subset [a,b] \) tem medida zero se, para todo \( \varepsilon > 0 \), você pode cobrir \( D \) com uma coleção enumerável de intervalos cujo comprimento total é menor que \( \varepsilon \). As descontinuidades podem ser escondidas dentro de intervalos que, tomados em conjunto, ocupam tão pouco da reta real quanto você quiser. Dois exemplos mostram o que isso significa na prática.
+
+> A medida de Lebesgue é a maneira padrão de atribuir comprimento a subconjuntos da reta real. Para um intervalo \( [c,d] \), ela é igual a \( d - c \). Um conjunto tem medida zero se pode ser coberto por intervalos de comprimento total arbitrariamente pequeno, ele não ocupa espaço na reta em nenhum sentido significativo. Conjuntos finitos e enumeráveis, como os racionais, todos têm medida zero.
+
+
+A função de Dirichlet é definida como:
 
 \[
 f(x) =
 \begin{cases}
-1 & x \in \mathbb{Q} \\\\[6pt]
+1 & x \in \mathbb{Q} \\[6pt]
 0 & x \notin \mathbb{Q}
 \end{cases}
 \]
 
-It is discontinuous at every point of \( [a,b] \), so its discontinuity set is the entire interval, which does not have measure zero. It is not Riemann integrable. Every subinterval contains both rationals and irrationals, so every \( M_i = 1 \) and every \( m_i = 0 \), which gives \( U(f,P) - L(f,P) = b - a \) for every partition \( P \), regardless of how fine it is.
+Ela é descontínua em todo ponto de \( [a,b] \), então seu conjunto de descontinuidades é o intervalo inteiro, que não tem medida zero. Ela não é integrável à Riemann. Todo subintervalo contém tanto racionais quanto irracionais, então todo \( M_i = 1 \) e todo \( m_i = 0 \), o que dá \( U(f,P) - L(f,P) = b - a \) para toda partição \( P \), independentemente de quão fina ela seja.
 
 
-Thomae's function is defined as
+A função de Thomae é definida como
 
 \[
 t(x) =
 \begin{cases}
-0 & x \notin \mathbb{Q} \\\\
-\dfrac{1}{q} & x = \dfrac{p}{q} \text{ in lowest terms}
+0 & x \notin \mathbb{Q} \\
+\dfrac{1}{q} & x = \dfrac{p}{q} \text{ na forma irredutível}
 \end{cases}
 \]
 
-It is discontinuous exactly at the rationals and continuous at every irrational. The rationals in \( [a,b] \) form a countable set, and every countable set has measure zero. So Thomae's function is Riemann integrable and its integral over any interval is zero, despite being discontinuous at infinitely many points.
+Ela é descontínua exatamente nos racionais e contínua em todo irracional. Os racionais em \( [a,b] \) formam um conjunto enumerável, e todo conjunto enumerável tem medida zero. Portanto, a função de Thomae é integrável à Riemann e sua integral em qualquer intervalo é zero, apesar de ser descontínua em infinitos pontos.
 
-## Recognising Riemann integrability
+## Reconhecendo a integrabilidade de Riemann
 
-When you encounter a bounded function \( f \) on \( [a,b] \) and need to decide whether it is Riemann integrable, the following sequence of checks usually settles the question quickly.
+Quando você encontra uma função limitada \( f \) em \( [a,b] \) e precisa decidir se ela é integrável à Riemann, a seguinte sequência de verificações geralmente resolve a questão rapidamente.
 
-+ If \( f \) is continuous on \( [a,b] \), then it is integrable.
-+ If \( f \) is monotone on \( [a,b] \), then it is integrable.
-+ If \( f \) has only finitely many discontinuities, then it is integrable.
-+ If the discontinuities of \( f \) form a set of measure zero, then it is integrable.
-+ If \( f \) is discontinuous on a set that cannot be made small, show that \( U(f,P) - L(f,P) \) stays bounded away from zero for every partition \( P \). Then \( f \) is not Riemann integrable.
++ Se \( f \) é contínua em \( [a,b] \), então ela é integrável.
++ Se \( f \) é monótona em \( [a,b] \), então ela é integrável.
++ Se \( f \) tem apenas um número finito de descontinuidades, então ela é integrável.
++ Se as descontinuidades de \( f \) formam um conjunto de medida zero, então ela é integrável.
++ Se \( f \) é descontínua em um conjunto que não pode ser tornado pequeno, mostre que \( U(f,P) - L(f,P) \) permanece limitado longe de zero para toda partição \( P \). Então \( f \) não é integrável à Riemann.

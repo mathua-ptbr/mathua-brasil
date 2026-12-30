@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Cross-product orientation and segment intersection: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Orientação pelo produto vetorial e interseção de segmentos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Cross-product orientation and segment intersection",
-      "Identify the variables, constraints and hypotheses in Cross-product orientation and segment intersection",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para orientação por produto vetorial e interseção de segmentos",
+      "Identificar as variáveis, restrições e hipóteses em orientação por produto vetorial e interseção de segmentos",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Cross-product orientation and segment intersection: core result",
+    "label": "Resultado central",
+    "section": "Orientação pelo produto vetorial e interseção de segmentos: resultado central",
     "subgoals": [
-      "Explain the central statement for Cross-product orientation and segment intersection in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para orientação por produto vetorial e interseção de segmentos em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Cross-product orientation and segment intersection: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Orientação pelo produto vetorial e interseção de segmentos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Cross-product orientation and segment intersection",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para orientação por produto vetorial e interseção de segmentos",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

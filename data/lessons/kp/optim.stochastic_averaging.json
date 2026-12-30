@@ -1,29 +1,29 @@
 [
   {
-    "label": "The average",
-    "section": "The average",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Average two iterates",
-      "Compare with the last iterate",
-      "Return the mean"
+      "Calcular a média de duas iteradas",
+      "Comparar com a última iterada",
+      "Retornar a média"
     ]
   },
   {
-    "label": "Variance",
-    "section": "Variance",
+    "label": "Variância",
+    "section": "Variância",
     "subgoals": [
-      "Divide the variance",
-      "Count the iterates",
-      "Predict the benefit"
+      "Dividir a variância",
+      "Contar as iteradas",
+      "Prever o benefício"
     ]
   },
   {
-    "label": "Weighting",
-    "section": "Weighting",
+    "label": "Ponderação",
+    "section": "Ponderação",
     "subgoals": [
-      "Choose weights",
-      "Favour late iterates",
-      "Normalise"
+      "Escolher os pesos",
+      "Favorecer as iteradas tardias",
+      "Normalizar"
     ]
   }
 ]

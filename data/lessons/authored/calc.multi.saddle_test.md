@@ -1,19 +1,19 @@
-# The second-derivative test in two variables
+# O teste da segunda derivada em duas variáveis
 
-## The discriminant
+## O discriminante
 
-At a critical point of \(f(x,y)\) in two variables, the test uses
+Em um ponto crítico de \(f(x,y)\) em duas variáveis, o teste usa
 
 \[D = f_{xx}f_{yy} - \left(f_{xy}\right)^2.\]
 
-The mixed derivative is squared and subtracted, which is what makes the test different from the one-variable case: a large \(f_{xy}\) can pull a point from a minimum into a saddle.
+A derivada mista é elevada ao quadrado e subtraída, e é isso que torna o teste diferente do caso de uma variável: um \(f_{xy}\) grande pode levar um ponto de um mínimo para uma sela.
 
-## Minima, maxima and saddles
+## Mínimos, máximos e selas
 
-With \(D > 0\) the point is a minimum when \(f_{xx} > 0\) and a maximum when \(f_{xx} < 0\). With \(D < 0\) it is a saddle, and with \(D = 0\) the test says nothing.
+Com \(D > 0\), o ponto é um mínimo quando \(f_{xx} > 0\) e um máximo quando \(f_{xx} < 0\). Com \(D < 0\), é uma sela, e com \(D = 0\) o teste nada diz.
 
-For \(f = 3x^2 + 4y^2\) at the origin, \(f_{xx} = 6\), \(f_{yy} = 8\) and \(f_{xy} = 0\), so \(D = 48\) and the point is a minimum. Changing the second coefficient to \(-4y^2\) makes \(D = -48\) and the same origin a saddle.
+Para \(f = 3x^2 + 4y^2\) na origem, \(f_{xx} = 6\), \(f_{yy} = 8\) e \(f_{xy} = 0\), logo \(D = 48\) e o ponto é um mínimo. Mudando o segundo coeficiente para \(-4y^2\), obtém-se \(D = -48\) e a mesma origem passa a ser uma sela.
 
-## Why the test fails when D is zero
+## Por que o teste falha quando D é zero
 
-The formula is the determinant of the matrix of second derivatives, so \(D = 0\) says that matrix is singular and the quadratic approximation has a flat direction. Higher-order terms then decide the shape, and no test built only from second derivatives can see them.
+A fórmula é o determinante da matriz das segundas derivadas, então \(D = 0\) diz que essa matriz é singular e que a aproximação quadrática tem uma direção plana. Os termos de ordem superior passam então a decidir a forma, e nenhum teste construído apenas com segundas derivadas consegue enxergá-los.

@@ -1,29 +1,29 @@
 [
   {
-    "label": "The Fermat sequence",
-    "section": "The Fermat sequence",
+    "label": "A sequência de Fermat",
+    "section": "A sequência de Fermat",
     "subgoals": [
-      "State the governing relation for fermat numbers",
-      "Identify the quantities in the fermat numbers step",
-      "Carry out the fermat numbers computation"
+      "Enunciar a relação que rege os números de Fermat",
+      "Identificar as quantidades na etapa dos números de Fermat",
+      "Realizar o cálculo dos números de Fermat"
     ]
   },
   {
-    "label": "Primality",
-    "section": "Primality",
+    "label": "Primalidade",
+    "section": "Primalidade",
     "subgoals": [
-      "State the governing relation for fermat numbers",
-      "Identify the quantities in the primality step",
-      "Carry out the primality computation"
+      "Enunciar a relação que rege os números de Fermat",
+      "Identificar as quantidades na etapa de primalidade",
+      "Realizar o cálculo de primalidade"
     ]
   },
   {
-    "label": "Modular residues",
-    "section": "Modular residues",
+    "label": "Resíduos modulares",
+    "section": "Resíduos modulares",
     "subgoals": [
-      "State the governing relation for fermat numbers",
-      "Identify the quantities in the modular residues step",
-      "Carry out the modular residues computation"
+      "Enunciar a relação que rege os números de Fermat",
+      "Identificar as quantidades na etapa dos resíduos modulares",
+      "Realizar o cálculo dos resíduos modulares"
     ]
   }
 ]

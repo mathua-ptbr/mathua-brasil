@@ -1,15 +1,15 @@
-# Gaussian Quadrature
+# Quadratura Gaussiana
 
-**Gaussian quadrature:** choose both the nodes and the weights to make a rule with as few points as possible that is exact for polynomials of the highest possible degree.
+**Quadratura gaussiana:** escolher tanto os nós quanto os pesos para construir uma regra com o menor número possível de pontos que seja exata para polinômios do mais alto grau possível.
 
-## Choosing the nodes too
+## Escolhendo também os nós
 
-Newton-Cotes rules fix the nodes evenly and choose the weights, but Gaussian quadrature chooses the nodes as well. With n nodes there are two n free quantities, the positions and the weights, so the rule can be made exact for polynomials up to degree two n minus one. Two points are therefore exact for cubics, and the nodes are the roots of the Legendre polynomial of that degree.
+As regras de Newton-Cotes fixam os nós igualmente espaçados e escolhem os pesos, mas a quadratura gaussiana escolhe também os nós. Com n nós há duas n grandezas livres, as posições e os pesos, de modo que a regra pode ser tornada exata para polinômios até o grau dois n menos um. Dois pontos são, portanto, exatos para cúbicas, e os nós são as raízes do polinômio de Legendre desse grau.
 
-## Worked: two points on the standard interval
+## Resolvido: dois pontos no intervalo padrão
 
-On the interval from minus one to one, two-point Gauss quadrature uses the nodes at plus and minus one over the square root of three, with equal weights. Because the nodes are symmetric, the estimate for an even power is twice the value at the positive node. For the fourth power that is twice one ninth, which is 0.222222, while the exact integral is two fifths.
+No intervalo de menos um a um, a quadratura gaussiana de dois pontos usa os nós em mais e menos um sobre a raiz quadrada de três, com pesos iguais. Como os nós são simétricos, a estimativa para uma potência par é o dobro do valor no nó positivo. Para a quarta potência isso é o dobro de um nono, que é 0,222222, enquanto a integral exata é dois quintos.
 
-## Why it is the most efficient
+## Por que é a mais eficiente
 
-Gaussian quadrature achieves the highest possible degree of exactness for a given number of function evaluations, which makes it the rule of choice for smooth integrands. Its price is that the nodes and weights must be tabulated or computed, and the nodes lie strictly inside the interval, which is awkward when the integrand is only defined in part of it. Variants with a weight function handle integrals over infinite intervals.
+A quadratura gaussiana atinge o mais alto grau de exatidão possível para um dado número de avaliações da função, o que a torna a regra de escolha para integrandos suaves. Seu preço é que os nós e os pesos precisam ser tabelados ou calculados, e os nós ficam estritamente dentro do intervalo, o que é inconveniente quando o integrando só está definido em parte dele. Variantes com uma função peso tratam integrais em intervalos infinitos.

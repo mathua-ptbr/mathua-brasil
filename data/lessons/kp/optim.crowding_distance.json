@@ -1,29 +1,29 @@
 [
   {
-    "label": "Neighbours",
-    "section": "Neighbours",
+    "label": "Vizinhos",
+    "section": "Vizinhos",
     "subgoals": [
-      "Sort by an objective",
-      "Find the neighbours",
-      "Measure a gap"
+      "Ordenar por um objetivo",
+      "Encontrar os vizinhos",
+      "Medir uma lacuna"
     ]
   },
   {
-    "label": "The distance",
-    "section": "The distance",
+    "label": "A distância",
+    "section": "A distância",
     "subgoals": [
-      "Normalise gaps",
-      "Sum objectives",
-      "Compare two points"
+      "Normalizar as lacunas",
+      "Somar os objetivos",
+      "Comparar dois pontos"
     ]
   },
   {
-    "label": "Boundary points",
-    "section": "Boundary points",
+    "label": "Pontos de fronteira",
+    "section": "Pontos de fronteira",
     "subgoals": [
-      "Identify an extreme",
-      "Assign an infinite distance",
-      "Protect the extent"
+      "Identificar um extremo",
+      "Atribuir uma distância infinita",
+      "Proteger a extensão"
     ]
   }
 ]

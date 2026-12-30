@@ -1,19 +1,19 @@
-# The max-cut relaxation
+# A relaxação do corte máximo
 
-Max cut is written as a quadratic over signs, and its semidefinite relaxation replaces the signs with unit vectors. The relaxation supplies an upper bound that a rounding step turns into a cut.
+O corte máximo é escrito como uma forma quadrática sobre sinais, e sua relaxação semidefinida substitui os sinais por vetores unitários. A relaxação fornece um limite superior que uma etapa de arredondamento transforma em um corte.
 
-## The cut as a quadratic
+## O corte como forma quadrática
 
-Assigning a sign to each vertex, the weight of the cut is one quarter of the sum over edges of the squared difference of the signs. Expanding it gives a quadratic form in the sign vector.
+Atribuindo um sinal a cada vértice, o peso do corte é um quarto da soma, sobre as arestas, do quadrado da diferença dos sinais. Expandindo-a, obtém-se uma forma quadrática no vetor de sinais.
 
-## The relaxation
+## A relaxação
 
-The sign vector becomes a matrix constrained to be positive semidefinite with a unit diagonal. The relaxation maximises the same linear objective over that larger set.
+O vetor de sinais torna-se uma matriz restrita a ser semidefinida positiva com diagonal unitária. A relaxação maximiza o mesmo objetivo linear sobre esse conjunto maior.
 
-## The rounding bound
+## O limite do arredondamento
 
-A random hyperplane through the unit vectors cuts an edge with a probability set by the angle between its endpoints. That argument gives the approximation guarantee.
+Um hiperplano aleatório passando pelos vetores unitários corta uma aresta com probabilidade determinada pelo ângulo entre suas extremidades. Esse argumento fornece a garantia de aproximação.
 
-To check your understanding, sum the weights of crossing edges, compute the quadratic objective and subtract the cut value from the bound.
+Para verificar seu entendimento, some os pesos das arestas que cruzam o corte, calcule o objetivo quadrático e subtraia o valor do corte do limite.
 
-The relaxation bounds the cut from above. Comparing that bound with a rounded cut measures how much the relaxation gives away.
+A relaxação limita o corte por cima. Comparar esse limite com um corte arredondado mede quanto a relaxação deixa de aproveitar.

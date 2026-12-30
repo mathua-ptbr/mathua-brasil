@@ -1,29 +1,29 @@
 [
   {
-    "label": "Why select features",
-    "section": "Why select features",
+    "label": "Por que selecionar atributos",
+    "section": "Por que selecionar atributos",
     "subgoals": [
-      "Explain the main idea of why select features",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal de por que selecionar atributos",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Searching subsets",
-    "section": "Searching subsets",
+    "label": "Busca em subconjuntos",
+    "section": "Busca em subconjuntos",
     "subgoals": [
-      "Explain the main idea of searching subsets",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da busca em subconjuntos",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   },
   {
-    "label": "Collinearity",
-    "section": "Collinearity",
+    "label": "Colinearidade",
+    "section": "Colinearidade",
     "subgoals": [
-      "Explain the main idea of collinearity",
-      "Apply it to a concrete numerical example",
-      "Check the result against the definition"
+      "Explicar a ideia principal da colinearidade",
+      "Aplicá-la a um exemplo numérico concreto",
+      "Conferir o resultado com a definição"
     ]
   }
 ]

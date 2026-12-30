@@ -1,19 +1,19 @@
-# Linear programs as cone programs
+# Programas lineares como programas de cone
 
-A linear program is already conic: its variables live in a cone whose only member is a ray. The reformulation matters because one cone solver can then read both models.
+Um programa linear já é cônico: suas variáveis vivem em um cone cujo único membro é um raio. A reformulação importa porque um único solucionador de cones pode então ler ambos os modelos.
 
-## A linear program in conic form
+## Um programa linear na forma cônica
 
-Each free variable becomes the difference of two nonnegative entries, and each slack becomes a nonnegative entry of its own. The whole vector sits in the nonnegative orthant, which is a cone.
+Cada variável livre se torna a diferença de duas entradas não negativas, e cada folga se torna uma entrada não negativa por si só. O vetor inteiro fica no ortante não negativo, que é um cone.
 
-## The scalar cone
+## O cone escalar
 
-A one-dimensional second-order cone holds every scalar t with t at least the norm of an empty vector, so every nonnegative number qualifies. This is why a linear program is a special second-order cone program.
+Um cone de segunda ordem unidimensional contém todo escalar t com t pelo menos a norma de um vetor vazio, então todo número não negativo se qualifica. É por isso que um programa linear é um programa de cone de segunda ordem especial.
 
-## What the reformulation buys
+## O que a reformulação traz
 
-The conic form exposes which constraints are conic and which are linear. A solver can then share one Newton system across both kinds and reuse the same infeasibility certificate.
+A forma cônica expõe quais restrições são cônicas e quais são lineares. Um solucionador pode então compartilhar um único sistema de Newton entre os dois tipos e reutilizar o mesmo certificado de inviabilidade.
 
-To check your understanding, split each free variable into two nonnegative parts, compare the scalar with the norm of the empty tail and count original constraints.
+Para verificar seu entendimento, divida cada variável livre em duas partes não negativas, compare o escalar com a norma da cauda vazia e conte as restrições originais.
 
-Treat the nonnegative orthant as the base cone. A linear model is then a cone program with no nonlinear cone block, which is the cheapest case to solve.
+Trate o ortante não negativo como o cone base. Um modelo linear é então um programa de cone sem bloco de cone não linear, que é o caso mais barato de resolver.

@@ -1,21 +1,21 @@
-# Conjugacy classes
+# Classes de conjugação
 
-Two elements are conjugate when some inner automorphism carries one to the other. Conjugacy classes partition a group and index its irreducible characters.
+Dois elementos são conjugados quando algum automorfismo interno leva um no outro. As classes de conjugação particionam um grupo e indexam seus caracteres irredutíveis.
 
-## Counting classes
+## Contagem de classes
 
-For the symmetric group \(S_n\), conjugacy classes correspond to partitions of \(n\), because a permutation is determined up to conjugacy by its cycle type.
+Para o grupo simétrico \(S_n\), as classes de conjugação correspondem às partições de \(n\), pois uma permutação é determinada a menos de conjugação pelo seu tipo de ciclo.
 
-## Dihedral classes
+## Classes no grupo diedral
 
-In \(D_n\), rotations fall into classes according to the rotation angle, and reflections split into one or two classes according to the parity of \(n\).
+Em \(D_n\), as rotações se distribuem em classes de acordo com o ângulo de rotação, e as reflexões se dividem em uma ou duas classes conforme a paridade de \(n\).
 
-## Abelian case
+## Caso abeliano
 
-In an abelian group every conjugacy class is a singleton, so the number of classes equals the order of the group.
+Em um grupo abeliano, toda classe de conjugação é um conjunto unitário, de modo que o número de classes é igual à ordem do grupo.
 
-To check your understanding, count partitions, separate rotations and identify singletons.
+Para verificar sua compreensão, conte partições, separe rotações e identifique os conjuntos unitários.
 
-Conjugacy is an equivalence relation, and its classes are the orbits of the conjugation action.
+A conjugação é uma relação de equivalência, e suas classes são as órbitas da ação de conjugação.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, pois o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, refaça-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

@@ -1,39 +1,39 @@
-# Fiber Bundles
+# Fibrados
 
-A fiber bundle is a space that looks locally like a product but may twist
-globally. It consists of a total space \(E\), a base \(B\), a fiber \(F\), and
-a projection \(\pi: E \to B\) such that every \(x \in B\) has a neighborhood
-\(U\) with \(\pi^{-1}(U)\) homeomorphic to \(U \times F\) via a
-fiber-preserving homeomorphism (a **local trivialization**).
+Um fibrado é um espaço que se parece localmente com um produto, mas pode torcer
+globalmente. Ele consiste em um espaço total \(E\), uma base \(B\), uma fibra \(F\) e
+uma projeção \(\pi: E \to B\) tal que todo \(x \in B\) tem uma vizinhança
+\(U\) com \(\pi^{-1}(U)\) homeomorfo a \(U \times F\) por meio de um
+homeomorfismo que preserva fibras (uma **trivialização local**).
 
-## Local Triviality and Sections
+## Trivialidade Local e Seções
 
-Local triviality means: zoom in anywhere on the base and the bundle is just a
-product. A **section** is a continuous map \(s: B \to E\) with
-\(\pi \circ s = \mathrm{id}_B\): a continuous choice of one point per fiber.
-The cylinder \(S^1 \times [0,1]\) over \(S^1\) admits sections (pick a constant
-height). Whether sections exist globally is a first measure of twisting.
+A trivialidade local significa: aproxime o zoom em qualquer ponto da base e o fibrado é apenas um
+produto. Uma **seção** é uma aplicação contínua \(s: B \to E\) com
+\(\pi \circ s = \mathrm{id}_B\): uma escolha contínua de um ponto por fibra.
+O cilindro \(S^1 \times [0,1]\) sobre \(S^1\) admite seções (escolha uma altura
+constante). Se as seções existem globalmente é uma primeira medida da torção.
 
-A covering space is the special case of discrete fiber.
+Um espaço de recobrimento é o caso especial de fibra discreta.
 
-## Vector Bundles and Twisting
+## Fibrados Vetoriais e Torção
 
-A **vector bundle** has vector-space fibers with linear transition maps; the
-tangent bundle \(TM\) of a manifold assigns to each point its tangent space.
-The Möbius strip is the nontrivial line bundle over \(S^1\): locally an
-interval times an arc, globally given a half-twist, and it admits no
-nowhere-zero section. The twist is visible in the transition data, not in any
-single trivialization.
+Um **fibrado vetorial** tem fibras que são espaços vetoriais com aplicações de transição
+lineares; o fibrado tangente \(TM\) de uma variedade associa a cada ponto seu espaço tangente.
+A fita de Möbius é o fibrado de retas não trivial sobre \(S^1\): localmente um
+intervalo vezes um arco, globalmente com uma meia-torção, e não admite nenhuma
+seção que não se anule em ponto algum. A torção é visível nos dados de transição, não em qualquer
+trivialização isolada.
 
-## Clutching and the Hopf Fibration
+## Colagem e a Fibrilação de Hopf
 
-Bundles over spheres are built by **clutching**: glue trivial bundles over the
-two hemispheres along the equator with a transition map
-\(S^{n-1} \to G\) into the structure group. The Möbius strip is two trivial
-interval-bundles over semicircles glued with a flip on one overlap arc.
+Os fibrados sobre esferas são construídos por **colagem**: cole fibrados triviais sobre os
+dois hemisférios ao longo do equador com uma aplicação de transição
+\(S^{n-1} \to G\) no grupo de estrutura. A fita de Möbius são dois fibrados triviais
+de intervalos sobre semicírculos colados com uma inversão em um arco de sobreposição.
 
-The showcase is the **Hopf fibration** \(\pi: S^3 \to S^2\) with circle fibers:
-write \(S^3 \subset \mathbb{C}^2\) as pairs \((z_1, z_2)\) with
-\(|z_1|^2 + |z_2|^2 = 1\) and send \((z_1, z_2)\) to the ratio \(z_1/z_2\) in
-\(\mathbb{CP}^1 \cong S^2\). Every fiber is a circle, any two fibers link once,
-and the bundle is nontrivial: \(S^3\) is not \(S^2 \times S^1\).
+O exemplo de destaque é a **fibrilação de Hopf** \(\pi: S^3 \to S^2\) com fibras que são círculos:
+escreva \(S^3 \subset \mathbb{C}^2\) como pares \((z_1, z_2)\) com
+\(|z_1|^2 + |z_2|^2 = 1\) e envie \((z_1, z_2)\) para a razão \(z_1/z_2\) em
+\(\mathbb{CP}^1 \cong S^2\). Cada fibra é um círculo, quaisquer duas fibras se enlaçam uma vez,
+e o fibrado é não trivial: \(S^3\) não é \(S^2 \times S^1\).

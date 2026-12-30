@@ -1,29 +1,29 @@
 [
   {
-    "label": "Averaging rule",
-    "section": "The averaging rule",
+    "label": "Regra de média",
+    "section": "A regra da média",
     "subgoals": [
-      "Refresh one entry",
-      "Use the table mean",
-      "Maintain a running sum"
+      "Atualizar uma entrada",
+      "Usar a média da tabela",
+      "Manter uma soma acumulada"
     ]
   },
   {
-    "label": "Bias at the start",
-    "section": "Bias at the start",
+    "label": "Viés no início",
+    "section": "Viés no início",
     "subgoals": [
-      "Expect a biased table",
-      "Start with a full pass",
-      "Fill every entry"
+      "Esperar uma tabela enviesada",
+      "Começar com uma passagem completa",
+      "Preencher todas as entradas"
     ]
   },
   {
-    "label": "Convergence behaviour",
-    "section": "Convergence behaviour",
+    "label": "Comportamento de convergência",
+    "section": "Comportamento de convergência",
     "subgoals": [
-      "Decrease the step",
-      "Reach a neighbourhood",
-      "Bound the radius"
+      "Diminuir o passo",
+      "Alcançar uma vizinhança",
+      "Limitar o raio"
     ]
   }
 ]

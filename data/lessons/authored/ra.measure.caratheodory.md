@@ -1,17 +1,17 @@
-# Caratheodory's criterion
+# Critério de Carathéodory
 
-Caratheodory's criterion decides which sets are measurable. A set is measurable when it splits every test set additively.
+O critério de Carathéodory decide quais conjuntos são mensuráveis. Um conjunto é mensurável quando divide aditivamente todo conjunto de teste.
 
-## Splitting test sets
+## Dividindo conjuntos de teste
 
-A set \(E\) is measurable when \(m^*(A) = m^*(A \cap E) + m^*(A \cap E^c)\) for every set \(A\). Take \(E = [0,1]\) and \(A = [0,2]\). The two pieces have measures 1 and 1, which add to 2. Every interval passes the test.
+Um conjunto \(E\) é mensurável quando \(m^*(A) = m^*(A \cap E) + m^*(A \cap E^c)\) para todo conjunto \(A\). Tome \(E = [0,1]\) e \(A = [0,2]\). As duas partes têm medidas 1 e 1, que somam 2. Todo intervalo passa no teste.
 
-## The sigma-algebra
+## A sigma-álgebra
 
-The sets passing the test form a sigma-algebra. It contains the empty set and is closed under complements. It is also closed under countable unions. A null set passes trivially, because \(m^*(A \cap E) = 0\) and the other piece already has measure \(m^*(A)\).
+Os conjuntos que passam no teste formam uma sigma-álgebra. Ela contém o conjunto vazio e é fechada sob complementos. Também é fechada sob uniões enumeráveis. Um conjunto nulo passa trivialmente, porque \(m^*(A \cap E) = 0\) e a outra parte já tem medida \(m^*(A)\).
 
-## Measurable sets
+## Conjuntos mensuráveis
 
-Countable additivity follows for measurable sets, and intervals, open sets and closed sets are all measurable. A Vitali set fails the test: some test set \(A\) is split into pieces whose outer measures add to more than \(m^*(A)\). The criterion is therefore a genuine restriction rather than a formality.
+A aditividade enumerável decorre para conjuntos mensuráveis, e intervalos, conjuntos abertos e conjuntos fechados são todos mensuráveis. Um conjunto de Vitali falha no teste: algum conjunto de teste \(A\) é dividido em partes cujas medidas exteriores somam mais que \(m^*(A)\). O critério é, portanto, uma restrição genuína e não uma formalidade.
 
-Caratheodory's criterion converts additivity into a local test, and the test is what makes the measurable sets a sigma-algebra.
+O critério de Carathéodory converte a aditividade em um teste local, e o teste é o que faz dos conjuntos mensuráveis uma sigma-álgebra.

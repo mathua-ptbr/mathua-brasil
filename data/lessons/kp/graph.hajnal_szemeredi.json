@@ -1,29 +1,29 @@
 [
   {
-    "label": "Equitable colouring",
-    "section": "Equitable colouring",
+    "label": "Coloração equitativa",
+    "section": "Coloração equitativa",
     "subgoals": [
-      "State the class-size condition",
-      "Relate colours to maximum degree",
-      "Colour a complete graph"
+      "Enunciar a condição de tamanho das classes",
+      "Relacionar cores ao grau máximo",
+      "Colorir um grafo completo"
     ]
   },
   {
-    "label": "Class sizes",
-    "section": "Class sizes",
+    "label": "Tamanhos das classes",
+    "section": "Tamanhos das classes",
     "subgoals": [
-      "Divide the order by the colours",
-      "Take floor and ceiling",
-      "Check the complete graph"
+      "Dividir a ordem pelo número de cores",
+      "Tomar piso e teto",
+      "Verificar o grafo completo"
     ]
   },
   {
-    "label": "Sharpness",
-    "section": "Sharpness",
+    "label": "Justeza",
+    "section": "Ajuste do limitante",
     "subgoals": [
-      "Build a tight example",
-      "Show fewer colours fail",
-      "Compare with Brooks' theorem"
+      "Construir um exemplo justo",
+      "Mostrar que menos cores falham",
+      "Comparar com o teorema de Brooks"
     ]
   }
 ]

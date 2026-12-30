@@ -1,21 +1,21 @@
-# Coupled oscillators
+# Osciladores acoplados
 
-Coupled oscillators turn into a linear system whose normal modes decouple the motion. Each mode oscillates at its own frequency, and the general solution is a sum of modes.
+Osciladores acoplados formam um sistema linear cujos modos normais desacoplam o movimento. Cada modo oscila com sua própria frequência, e a solução geral é uma soma de modos.
 
-## The state
+## O estado
 
-Each oscillator contributes a position and a velocity, so \(n\) masses give a first-order system of size \(2n\). The coupling appears as off-diagonal blocks in the system matrix.
+Cada oscilador contribui com uma posição e uma velocidade, então \(n\) massas dão um sistema de primeira ordem de tamanho \(2n\). O acoplamento aparece como blocos fora da diagonal na matriz do sistema.
 
-## The stiffness matrix
+## A matriz de rigidez
 
-The restoring forces form a symmetric stiffness matrix with \(n^{2}\) entries. Its eigenvectors are the mode shapes and its eigenvalues give the squared frequencies.
+As forças restauradoras formam uma matriz de rigidez simétrica com \(n^{2}\) entradas. Seus autovetores são as formas dos modos e seus autovalores fornecem os quadrados das frequências.
 
-## Two equal masses
+## Duas massas iguais
 
-Two equal masses joined by a spring of stiffness \(k\) have squared normal frequencies 0 and \(2k\). The zero mode is the common translation and the other mode is the relative motion.
+Duas massas iguais unidas por uma mola de rigidez \(k\) têm quadrados das frequências normais iguais a 0 e \(2k\). O modo zero é a translação comum e o outro modo é o movimento relativo.
 
-To check your understanding, count position and velocity, count the entries and find the zero mode.
+Para verificar seu entendimento, conte posição e velocidade, conte as entradas e encontre o modo zero.
 
-Coupled motion is a linear system whose modes oscillate independently.
+O movimento acoplado é um sistema linear cujos modos oscilam independentemente.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo não se resolver, redesenhe-o com números menores e confira o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

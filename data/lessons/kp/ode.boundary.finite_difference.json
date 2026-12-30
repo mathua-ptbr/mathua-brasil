@@ -1,29 +1,29 @@
 [
   {
-    "label": "Build the grid equations",
-    "section": "Build the grid equations",
+    "label": "Montar as equações da malha",
+    "section": "Montar as equações da malha",
     "subgoals": [
-      "State the governing relation for finite-difference methods for boundary-value problems",
-      "Identify the quantities in the build the grid equations step",
-      "Carry out the build the grid equations computation"
+      "Enunciar a relação que rege os métodos de diferenças finitas para problemas de contorno",
+      "Identificar as grandezas na etapa de montar as equações da malha",
+      "Executar o cálculo de montar as equações da malha"
     ]
   },
   {
-    "label": "Insert the boundary values",
-    "section": "Insert the boundary values",
+    "label": "Inserir os valores de contorno",
+    "section": "Inserir os valores de contorno",
     "subgoals": [
-      "State the governing relation for finite-difference methods for boundary-value problems",
-      "Identify the quantities in the insert the boundary values step",
-      "Carry out the insert the boundary values computation"
+      "Enunciar a relação que rege os métodos de diferenças finitas para problemas de contorno",
+      "Identificar as grandezas na etapa de inserir os valores de contorno",
+      "Executar o cálculo de inserir os valores de contorno"
     ]
   },
   {
-    "label": "Solve the linear system",
-    "section": "Solve the linear system",
+    "label": "Resolver o sistema linear",
+    "section": "Resolver o sistema linear",
     "subgoals": [
-      "State the governing relation for finite-difference methods for boundary-value problems",
-      "Identify the quantities in the solve the linear system step",
-      "Carry out the solve the linear system computation"
+      "Enunciar a relação que rege os métodos de diferenças finitas para problemas de contorno",
+      "Identificar as grandezas na etapa de resolver o sistema linear",
+      "Executar o cálculo de resolver o sistema linear"
     ]
   }
 ]

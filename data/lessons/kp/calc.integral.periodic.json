@@ -1,29 +1,29 @@
 [
   {
-    "label": "Many periods",
-    "section": "Many periods",
+    "label": "Muitos períodos",
+    "section": "Muitos períodos",
     "subgoals": [
-      "Integrate one period",
-      "Count the periods",
-      "Multiply"
+      "Integrar um período",
+      "Contar os períodos",
+      "Multiplicar"
     ]
   },
   {
-    "label": "Splitting a period",
-    "section": "Splitting a period",
+    "label": "Dividir um período",
+    "section": "Dividindo um período",
     "subgoals": [
-      "Subtract the first half",
-      "Keep the whole",
-      "Check the sum"
+      "Subtrair a primeira metade",
+      "Manter o todo",
+      "Conferir a soma"
     ]
   },
   {
-    "label": "The average",
-    "section": "The average",
+    "label": "A média",
+    "section": "A média",
     "subgoals": [
-      "Divide by the period",
-      "Read the mean",
-      "Compare with the peak"
+      "Dividir pelo período",
+      "Ler a média",
+      "Comparar com o pico"
     ]
   }
 ]

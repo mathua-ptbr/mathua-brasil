@@ -1,46 +1,46 @@
-# Equivalence principle and net level premiums
+# Princípio da equivalência e prêmios líquidos nivelados
 
-The equivalence principle sets the premium so that the expected present value of premiums equals the expected present value of benefits at issue. It is the standard actuarial foundation for net premiums and produces a premium that depends on mortality, interest and benefit timing but not on insurer expenses or profit targets. Net level premium formulas are the starting point for gross premiums and policy reserves.
+O princípio da equivalência fixa o prêmio de modo que o valor presente esperado dos prêmios seja igual ao valor presente esperado dos benefícios na data de emissão. É a base atuarial padrão para prêmios líquidos e produz um prêmio que depende da mortalidade, dos juros e da cronologia dos benefícios, mas não das despesas da seguradora nem das metas de lucro. As fórmulas de prêmio líquido nivelado são o ponto de partida para prêmios comerciais e reservas matemáticas.
 
-## Net level annual premium for whole-life insurance
+## Prêmio líquido anual nivelado para seguro de vida inteira
 
-For a whole-life insurance with face amount $B$, annual net premium $P$ payable at the start of each policy year while the life survives, and whole-life insurance value $A_x$ per unit, equivalence requires $P\ddot a_x=B A_x$. Thus the net level annual premium is $P=B A_x/\ddot a_x$. Here $\ddot a_x$ is the annuity-due for the premium payment stream and $A_x$ is the insurance value for the death benefit; both must use the same mortality and interest assumptions. With $B=100{,}000$, $A_x=0.30$ and $\ddot a_x=12$, the premium is $P=100{,}000(0.30)/12=2{,}500$ per year.
+Para um seguro de vida inteira com capital segurado $B$, prêmio líquido anual $P$ pagável no início de cada ano de vigência enquanto o segurado sobreviver, e valor de seguro de vida inteira $A_x$ por unidade, a equivalência exige $P\ddot a_x=B A_x$. Assim, o prêmio líquido anual nivelado é $P=B A_x/\ddot a_x$. Aqui $\ddot a_x$ é a renda antecipada para o fluxo de pagamento de prêmios e $A_x$ é o valor do seguro para o benefício por morte; ambos devem usar as mesmas hipóteses de mortalidade e juros. Com $B=100.000$, $A_x=0,30$ e $\ddot a_x=12$, o prêmio é $P=100.000(0,30)/12=2.500$ por ano.
 
-## Net premium for term insurance
+## Prêmio líquido para seguro temporário
 
-For term insurance the same principle gives $P^1_{x:\overline{n}|}=B A^1_{x:\overline{n}|}/\ddot a_{x:\overline{n}|}$, where both numerator and denominator are restricted to the $n$-year term because coverage and premium payments stop at maturity. If $B=100{,}000$, $A^1_{x:\overline{n}|}=0.08$ and $\ddot a_{x:\overline{n}|}=8$, the annual term premium is $1{,}000$. Note that the denominator is the temporary annuity-due, not the whole-life annuity-due; using whole-life exposures would understate the premium because premiums stop at year $n$ while benefits end there too.
+Para o seguro temporário, o mesmo princípio fornece $P^1_{x:\overline{n}|}=B A^1_{x:\overline{n}|}/\ddot a_{x:\overline{n}|}$, em que tanto o numerador quanto o denominador estão restritos ao prazo de $n$ anos, pois a cobertura e os pagamentos de prêmios cessam no vencimento. Se $B=100.000$, $A^1_{x:\overline{n}|}=0,08$ e $\ddot a_{x:\overline{n}|}=8$, o prêmio anual temporário é $1.000$. Observe que o denominador é a renda antecipada temporária, não a renda antecipada de vida inteira; usar exposições de vida inteira subestimaria o prêmio, pois os prêmios cessam no ano $n$ e os benefícios também terminam ali.
 
-## Net premium with limited premium payment period
+## Prêmio líquido com período limitado de pagamento de prêmios
 
-Limited-premium policies decouple the benefit period from the premium payment period. If a whole-life benefit of $B$ is paid for premiums over only $h$ years, equivalence is $P\ddot a_{x:\overline{h}|}=B A_x$, so $P=B A_x/\ddot a_{x:\overline{h}|}$. With $B=100{,}000$, $A_x=0.30$ and a ten-year limited annuity-due of 7.5, the limited annual premium is $4{,}000$. The premium is higher than the whole-life level premium because the same benefit value is spread over fewer expected premium payments. If the premium-paying period exceeds the benefit period, the formula must be adjusted or else the policy overfunds.
+As apólices com prêmio limitado desacoplam o período de benefício do período de pagamento de prêmios. Se um benefício de vida inteira de $B$ é pago com prêmios ao longo de apenas $h$ anos, a equivalência é $P\ddot a_{x:\overline{h}|}=B A_x$, logo $P=B A_x/\ddot a_{x:\overline{h}|}$. Com $B=100.000$, $A_x=0,30$ e uma renda antecipada limitada de dez anos de 7,5, o prêmio anual limitado é $4.000$. O prêmio é maior que o prêmio nivelado de vida inteira porque o mesmo valor de benefício é distribuído por menos pagamentos esperados de prêmios. Se o período de pagamento de prêmios exceder o período de benefício, a fórmula deve ser ajustada, sob pena de a apólice acumular recursos em excesso.
 
-## Definition and notation
+## Definição e notação
 
-The equivalence principle requires $\mathrm{E}[\text{PV premiums at issue}]=\mathrm{E}[\text{PV benefits at issue}]$ under the policy's mortality and interest assumptions. For a level annual net premium $P$ payable while alive for $h$ years on a benefit with actuarial present value $B A$, the equation is $P\ddot a_{x:\overline{h}|}=B A$, giving $P=B A/\ddot a_{x:\overline{h}|}$. All annuity and insurance factors must come from the same survival model and interest rate, and the premium payment period must have positive expected present value $\ddot a_{x:\overline{h}|}>0$.
+O princípio da equivalência exige $\mathrm{E}[\text{VP dos prêmios na emissão}]=\mathrm{E}[\text{VP dos benefícios na emissão}]$ sob as hipóteses de mortalidade e juros da apólice. Para um prêmio líquido anual nivelado $P$ pagável enquanto vivo por $h$ anos sobre um benefício com valor presente atuarial $B A$, a equação é $P\ddot a_{x:\overline{h}|}=B A$, o que dá $P=B A/\ddot a_{x:\overline{h}|}$. Todos os fatores de renda e de seguro devem vir do mesmo modelo de sobrevivência e da mesma taxa de juros, e o período de pagamento de prêmios deve ter valor presente esperado positivo $\ddot a_{x:\overline{h}|}>0$.
 
-## Assumptions and scope
+## Hipóteses e escopo
 
-- Mortality, interest and benefit timing are fixed and known at issue, with no expense loading or profit margin in the net premium.
-- Premiums are level and payable at the start of each policy year while the insured is alive and within the premium-paying period.
-- Benefits are paid according to the contract's death or maturity timing, and no policy fees or surrender values are included in the net calculation.
-- The annuity-due denominator must be strictly positive; if survival is zero or the payment period is empty, equivalence cannot determine a finite premium.
+- Mortalidade, juros e cronologia dos benefícios são fixos e conhecidos na emissão, sem carregamento de despesas nem margem de lucro no prêmio líquido.
+- Os prêmios são nivelados e pagáveis no início de cada ano de vigência enquanto o segurado estiver vivo e dentro do período de pagamento de prêmios.
+- Os benefícios são pagos conforme a cronologia de morte ou vencimento do contrato, e nenhuma taxa de apólice ou valor de resgate é incluída no cálculo líquido.
+- O denominador da renda antecipada deve ser estritamente positivo; se a sobrevivência for nula ou o período de pagamento for vazio, a equivalência não pode determinar um prêmio finito.
 
-## Derivation
+## Dedução
 
-Let $L$ denote the present value of future benefits minus future net premiums at issue. Equivalence requires $\mathrm{E}[L]=0$. For a benefit with expected present value $B A$ and level premiums of $P$ payable at the start of each year while alive for $h$ years, the expected present value of premiums is $P\sum_{k=0}^{h-1}v^k{}_k p_x=P\ddot a_{x:\overline{h}|}$. Setting $\mathrm{E}[L]=B A-P\ddot a_{x:\overline{h}|}=0$ and solving gives $P=B A/\ddot a_{x:\overline{h}|}$. For whole-life premiums, set $h=\infty$; for term insurance, replace $A$ by the term insurance value and $\ddot a$ by the matching temporary annuity-due.
+Seja $L$ o valor presente dos benefícios futuros menos os prêmios líquidos futuros na emissão. A equivalência exige $\mathrm{E}[L]=0$. Para um benefício com valor presente esperado $B A$ e prêmios nivelados de $P$ pagáveis no início de cada ano enquanto vivo por $h$ anos, o valor presente esperado dos prêmios é $P\sum_{k=0}^{h-1}v^k{}_k p_x=P\ddot a_{x:\overline{h}|}$. Igualando $\mathrm{E}[L]=B A-P\ddot a_{x:\overline{h}|}=0$ e resolvendo, obtém-se $P=B A/\ddot a_{x:\overline{h}|}$. Para prêmios de vida inteira, faça $h=\infty$; para seguro temporário, substitua $A$ pelo valor do seguro temporário e $\ddot a$ pela renda antecipada temporária correspondente.
 
-## Worked example
+## Exemplo resolvido
 
-Consider a whole-life policy on a life aged $x$ with $B=100{,}000$, whole-life insurance value $A_x=0.30$ and whole-life annuity-due $\ddot a_x=12$. The net level annual premium is $P=100{,}000(0.30)/12=2{,}500$. If the policy instead pays benefits only for ten years with $A^1_{x:\overline{10}|}=0.08$ and $\ddot a_{x:\overline{10}|}=8$, then $P=100{,}000(0.08)/8=1{,}000$. If the whole-life benefit is kept but premiums are limited to ten years with $\ddot a_{x:\overline{10}|}=7.5$, the premium rises to $P=100{,}000(0.30)/7.5=4{,}000$. In each case, multiplying the premium by the matching annuity-due returns the benefit value: $2{,}500(12)=30{,}000$, $1{,}000(8)=8{,}000$ and $4{,}000(7.5)=30{,}000$.
+Considere uma apólice de vida inteira sobre uma vida com idade $x$ com $B=100.000$, valor de seguro de vida inteira $A_x=0,30$ e renda antecipada de vida inteira $\ddot a_x=12$. O prêmio líquido anual nivelado é $P=100.000(0,30)/12=2.500$. Se a apólice, em vez disso, pagar benefícios apenas por dez anos com $A^1_{x:\overline{10}|}=0,08$ e $\ddot a_{x:\overline{10}|}=8$, então $P=100.000(0,08)/8=1.000$. Se o benefício de vida inteira for mantido, mas os prêmios forem limitados a dez anos com $\ddot a_{x:\overline{10}|}=7,5$, o prêmio sobe para $P=100.000(0,30)/7,5=4.000$. Em cada caso, multiplicar o prêmio pela renda antecipada correspondente retorna o valor do benefício: $2.500(12)=30.000$, $1.000(8)=8.000$ e $4.000(7,5)=30.000$.
 
-## Counterexample
+## Contraexemplo
 
-Using the whole-life annuity-due to price a term policy violates equivalence over the actual policy period. If a ten-year term policy with benefit value $8{,}000$ is priced with a whole-life annuity-due of 12 instead of the ten-year value 8, the proposed premium is $8{,}000/12=666.67$, but the present value of ten years of premiums is only $666.67(8)=5{,}333.33$, leaving a $2{,}666.67$ shortfall. Another failure is to divide by an annuity-due that includes years after the premium period; that understates the premium and creates a policy that cannot fund its benefits on an expected basis.
+Usar a renda antecipada de vida inteira para precificar uma apólice temporária viola a equivalência ao longo do período efetivo da apólice. Se uma apólice temporária de dez anos com valor de benefício $8.000$ for precificada com uma renda antecipada de vida inteira de 12 em vez do valor de dez anos 8, o prêmio proposto é $8.000/12=666,67$, mas o valor presente de dez anos de prêmios é apenas $666,67(8)=5.333,33$, deixando um déficit de $2.666,67$. Outra falha é dividir por uma renda antecipada que inclui anos após o período de prêmios; isso subestima o prêmio e cria uma apólice que não consegue financiar seus benefícios em base esperada.
 
-## Common mistake
+## Erro comum
 
-A common mistake is to mix a net premium formula with a gross premium denominator or to use the annuity-immediate instead of the annuity-due. Since premiums are paid at the start of the year, the denominator should be $\ddot a$, not $a=\ddot a-1$. Dividing by $a$ instead of $\ddot a$ overstates the premium because it removes the first premium payment from the expected present value. Another error is to forget the face amount $B$ and report the premium per unit of benefit when a currency premium was requested.
+Um erro comum é misturar uma fórmula de prêmio líquido com um denominador de prêmio comercial ou usar a renda postecipada em vez da renda antecipada. Como os prêmios são pagos no início do ano, o denominador deve ser $\ddot a$, não $a=\ddot a-1$. Dividir por $a$ em vez de $\ddot a$ superestima o prêmio porque remove o primeiro pagamento de prêmio do valor presente esperado. Outro erro é esquecer o capital segurado $B$ e reportar o prêmio por unidade de benefício quando um prêmio em moeda foi solicitado.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Annuity-insurance identity and continuous annuities. It provides the foundation for Future loss-at-issue random variable.
+Esta aula se baseia na identidade entre renda e seguro e em rendas contínuas. Ela fornece a base para a variável aleatória de perda futura na emissão.

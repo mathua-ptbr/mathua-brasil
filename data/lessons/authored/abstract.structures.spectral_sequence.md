@@ -1,21 +1,21 @@
-# Spectral sequences
+# Sequências espectrais
 
-A spectral sequence is a bookkeeping device that converges to a graded object through successive pages of differentials.
+Uma sequência espectral é um recurso de contabilidade que converge para um objeto graduado por meio de páginas sucessivas de diferenciais.
 
-## Pages
+## Páginas
 
-Each page has a differential whose square is zero, and the next page is the homology of the previous one.
+Cada página tem um diferencial cujo quadrado é zero, e a próxima página é a homologia da anterior.
 
-## Bidegree
+## Bigrau
 
-On an \(r\) by \(r\) grid the \(E_2\) page has \(r^2\) entries.
+Em uma grade \(r\) por \(r\), a página \(E_2\) tem \(r^2\) entradas.
 
-## Convergence
+## Convergência
 
-The sequence converges when the differentials eventually vanish on each entry.
+A sequência converge quando os diferenciais eventualmente se anulam em cada entrada.
 
-To check your understanding, take homology, draw the grid and track an entry.
+Para verificar seu entendimento, calcule a homologia, desenhe a grade e acompanhe uma entrada.
 
-Spectral sequences compute a limit from a grid of approximations.
+As sequências espectrais calculam um limite a partir de uma grade de aproximações.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se estabilizar, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência indica um sinal ou uma ordem de operações, não uma aproximação.

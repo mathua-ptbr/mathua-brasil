@@ -1,29 +1,29 @@
 [
   {
-    "label": "Composition of continuous functions",
-    "section": "Composition of continuous functions",
+    "label": "Composição de funções contínuas",
+    "section": "Composição de funções contínuas",
     "subgoals": [
-      "State the relation used in composition of continuous functions",
-      "Identify the quantities in the composition of continuous functions step",
-      "Carry out the composition of continuous functions computation"
+      "Enunciar a relação usada na composição de funções contínuas",
+      "Identificar as quantidades na etapa de composição de funções contínuas",
+      "Executar o cálculo da composição de funções contínuas"
     ]
   },
   {
-    "label": "The limit",
-    "section": "The limit",
+    "label": "O limite",
+    "section": "O limite",
     "subgoals": [
-      "State the relation used in the limit",
-      "Identify the quantities in the the limit step",
-      "Carry out the the limit computation"
+      "Enunciar a relação usada no limite",
+      "Identificar as quantidades na etapa do limite",
+      "Executar o cálculo do limite"
     ]
   },
   {
-    "label": "Domain conditions",
-    "section": "Domain conditions",
+    "label": "Condições de domínio",
+    "section": "Condições de domínio",
     "subgoals": [
-      "State the relation used in domain conditions",
-      "Identify the quantities in the domain conditions step",
-      "Carry out the domain conditions computation"
+      "Enunciar a relação usada nas condições de domínio",
+      "Identificar as quantidades na etapa de condições de domínio",
+      "Executar o cálculo das condições de domínio"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Kendall notation and Little's law variables",
-    "section": "Definition and notation",
+    "label": "Notação de Kendall e variáveis da lei de Little",
+    "section": "Definição e notação",
     "subgoals": [
-      "Decode the six fields of Kendall notation and identify default values",
-      "Define arrival rate, system and queue lengths and sojourn and waiting times",
-      "Write both Little's law identities with consistent time units"
+      "Decodificar os seis campos da notação de Kendall e identificar os valores padrão",
+      "Definir taxa de chegada, comprimentos do sistema e da fila e tempos de permanência e de espera",
+      "Escrever as duas identidades da lei de Little com unidades de tempo consistentes"
     ]
   },
   {
-    "label": "Area argument derivation of Little's law",
-    "section": "Assumptions and derivation",
+    "label": "Dedução da lei de Little pelo argumento de área",
+    "section": "Hipóteses e dedução",
     "subgoals": [
-      "Derive L=lambda W by equating time integral of system size with total sojourn time",
-      "State the stationarity and boundary-term conditions required for the limit",
-      "Extend the argument to the queue-only relation Lq=lambda Wq"
+      "Deduzir L=lambda W igualando a integral no tempo do tamanho do sistema ao tempo total de permanência",
+      "Enunciar as condições de estacionariedade e de termos de fronteira exigidas para o limite",
+      "Estender o argumento à relação apenas da fila Lq=lambda Wq"
     ]
   },
   {
-    "label": "Little's law numerical conversions",
-    "section": "Algorithm and worked example",
+    "label": "Conversões numéricas na lei de Little",
+    "section": "Algoritmo e exemplo resolvido",
     "subgoals": [
-      "Compute average number in system from hourly arrival rate and minutes sojourn time",
-      "Compute average sojourn time in minutes from system length and arrival rate",
-      "Compute average queue length from arrival rate and minutes queue wait"
+      "Calcular o número médio no sistema a partir da taxa de chegada por hora e do tempo de permanência em minutos",
+      "Calcular o tempo médio de permanência em minutos a partir do comprimento do sistema e da taxa de chegada",
+      "Calcular o comprimento médio da fila a partir da taxa de chegada e do tempo de espera na fila em minutos"
     ]
   }
 ]

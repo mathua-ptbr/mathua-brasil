@@ -1,17 +1,17 @@
-# Geodesics
+# Geodésicas
 
-A geodesic is a curve that locally minimises length. In the plane the geodesics are straight lines, and on a sphere they are great circles.
+Uma geodésica é uma curva que minimiza localmente o comprimento. No plano, as geodésicas são retas, e sobre uma esfera são círculos máximos.
 
-## Shortest path in the plane
+## Caminho mais curto no plano
 
-The straight-line distance between two points is the square root of the sum of the squared coordinate differences. A Pythagorean displacement gives an integer length. Any other path is longer.
+A distância em linha reta entre dois pontos é a raiz quadrada da soma dos quadrados das diferenças das coordenadas. Um deslocamento pitagórico dá um comprimento inteiro. Qualquer outro caminho é mais longo.
 
-## A scaled metric
+## Uma métrica escalonada
 
-For the metric ds squared equal to a squared dx squared plus b squared dy squared, coordinate directions have lengths a and b. The diagonal segment has length the square root of a squared plus b squared. The metric determines the geodesic length.
+Para a métrica ds ao quadrado igual a a ao quadrado dx ao quadrado mais b ao quadrado dy ao quadrado, as direções coordenadas têm comprimentos a e b. O segmento diagonal tem comprimento igual à raiz quadrada de a ao quadrado mais b ao quadrado. A métrica determina o comprimento da geodésica.
 
-## The geodesic equation
+## A equação da geodésica
 
-The geodesic equation is a second-order differential equation. Its solutions are the locally length-minimising curves. In a flat metric the equation reduces to straight lines.
+A equação da geodésica é uma equação diferencial de segunda ordem. Suas soluções são as curvas que minimizam localmente o comprimento. Em uma métrica plana, a equação se reduz a retas.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

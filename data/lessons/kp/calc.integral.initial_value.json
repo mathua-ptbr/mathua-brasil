@@ -1,26 +1,26 @@
 [
   {
-    "label": "From a rate to a family of functions",
-    "section": "From a rate to a family of functions",
+    "label": "De uma taxa para uma família de funções",
+    "section": "De uma taxa a uma família de funções",
     "subgoals": [
-      "Explain from a rate to a family of functions",
-      "Apply from a rate to a family of functions to an example"
+      "Explicar de uma taxa para uma família de funções",
+      "Aplicar de uma taxa para uma família de funções a um exemplo"
     ]
   },
   {
-    "label": "Using an initial condition",
-    "section": "Using an initial condition",
+    "label": "Usando uma condição inicial",
+    "section": "Usando uma condição inicial",
     "subgoals": [
-      "Explain using an initial condition",
-      "Apply using an initial condition to an example"
+      "Explicar o uso de uma condição inicial",
+      "Aplicar o uso de uma condição inicial a um exemplo"
     ]
   },
   {
-    "label": "Second-order initial value problems",
-    "section": "Second-order initial value problems",
+    "label": "Problemas de valor inicial de segunda ordem",
+    "section": "Problemas de valor inicial de segunda ordem",
     "subgoals": [
-      "Explain second-order initial value problems",
-      "Apply second-order initial value problems to an example"
+      "Explicar problemas de valor inicial de segunda ordem",
+      "Aplicar problemas de valor inicial de segunda ordem a um exemplo"
     ]
   }
 ]

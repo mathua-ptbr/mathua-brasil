@@ -1,21 +1,21 @@
-# Normalizers and centralizers
+# Normalizadores e centralizadores
 
-The normalizer of a subgroup is the largest subgroup in which it is normal, and the centralizer of an element is the set of elements that commute with it.
+O normalizador de um subgrupo é o maior subgrupo no qual ele é normal, e o centralizador de um elemento é o conjunto dos elementos que comutam com ele.
 
-## Definitions
+## Definições
 
-\(N_G(H)=\{g\in G: gHg^{-1}=H\}\) contains \(C_G(H)=\{g\in G: gh=hg \text{ for all } h\in H\}\).
+\(N_G(H)=\{g\in G: gHg^{-1}=H\}\) contém \(C_G(H)=\{g\in G: gh=hg \text{ para todo } h\in H\}\).
 
-## Class size
+## Tamanho da classe
 
-The conjugacy class of an element has size equal to the index of its centralizer.
+A classe de conjugação de um elemento tem tamanho igual ao índice de seu centralizador.
 
-## Centres
+## Centros
 
-The centre is the intersection of all centralizers, and in the symmetric group only the identity is central.
+O centro é a interseção de todos os centralizadores, e no grupo simétrico apenas a identidade é central.
 
-To check your understanding, write the normalizer, use orbit-stabilizer and intersect centralizers.
+Para verificar sua compreensão, escreva o normalizador, use órbita-estabilizador e intersecte os centralizadores.
 
-Normalizers measure how far a subgroup is from being normal, and centralizers measure commutativity.
+Normalizadores medem o quão longe um subgrupo está de ser normal, e centralizadores medem a comutatividade.
 
-Each section above supplies the reasoning for one practice family, so work a numeric instance of each before moving on. Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes. If an instance refuses to settle, redraw it with smaller numbers and check the sign of every term; the arithmetic in these families is exact, so a mismatch means a sign or an order of operations, not an approximation.
+Cada seção acima fornece o raciocínio para uma família de exercícios, então resolva um exemplo numérico de cada uma antes de prosseguir. Escreva o primeiro passo de cada exemplo antes de calcular o valor final, porque o corretor verifica o número, mas o método é o que o próximo conceito pressupõe. Se um exemplo se recusar a se resolver, redesenhe-o com números menores e verifique o sinal de cada termo; a aritmética nessas famílias é exata, então uma divergência significa um sinal ou uma ordem de operações, não uma aproximação.

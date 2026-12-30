@@ -1,17 +1,17 @@
-# Closed and exact forms
+# Formas fechadas e exatas
 
-A form is closed when its exterior derivative is zero. It is exact when it is the exterior derivative of another form. Exact forms are always closed, but the converse depends on the domain.
+Uma forma é fechada quando sua derivada exterior é zero. Ela é exata quando é a derivada exterior de outra forma. Formas exatas são sempre fechadas, mas a recíproca depende do domínio.
 
-## The closed test
+## O teste de fechamento
 
-For a one-form in the plane, closed means the mixed partials of its coefficients agree. For a y dx plus b x dy, the coefficient of dx wedge dy is b minus a. The form is closed exactly when that coefficient is zero.
+Para uma 1-forma no plano, fechada significa que as derivadas parciais mistas de seus coeficientes coincidem. Para a y dx mais b x dy, o coeficiente de dx wedge dy é b menos a. A forma é fechada exatamente quando esse coeficiente é zero.
 
-## Finding a potential
+## Encontrando um potencial
 
-An exact one-form is the differential of a scalar function. For constant coefficients, the potential is a x plus b y. Evaluating the potential at a point gives the value the form integrates to along a path from the origin.
+Uma 1-forma exata é a diferencial de uma função escalar. Para coeficientes constantes, o potencial é a x mais b y. Calcular o valor do potencial em um ponto fornece o valor que a forma integra ao longo de um caminho a partir da origem.
 
-## The punctured plane
+## O plano perfurado
 
-The angle form is closed on the plane with the origin removed. It is not exact there because its integral around a loop around the origin is nonzero. The hole in the domain is the obstruction.
+A forma angular é fechada no plano com a origem removida. Ela não é exata ali porque sua integral ao longo de um laço em torno da origem é diferente de zero. O buraco no domínio é a obstrução.
 
-The three sections form one chain. The first names the object, the second performs the computation and the third reads the result in context. Practice asks one family from each section, so the three moves stay connected.
+As três seções formam uma cadeia. A primeira nomeia o objeto, a segunda realiza o cálculo e a terceira lê o resultado em contexto. A prática pede uma família de cada seção, de modo que os três movimentos permaneçam conectados.

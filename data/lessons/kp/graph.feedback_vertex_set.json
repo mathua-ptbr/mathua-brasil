@@ -1,29 +1,29 @@
 [
   {
-    "label": "Breaking every cycle",
-    "section": "Breaking every cycle",
+    "label": "Quebrando todos os ciclos",
+    "section": "Quebrando todos os ciclos",
     "subgoals": [
-      "Identify every cycle in the graph.",
-      "Choose at least one vertex from each cycle.",
-      "Verify that the remaining graph is a forest."
+      "Identifique todos os ciclos do grafo.",
+      "Escolha pelo menos um vértice de cada ciclo.",
+      "Verifique que o grafo restante é uma floresta."
     ]
   },
   {
-    "label": "Testing a proposed set",
-    "section": "Testing a proposed set",
+    "label": "Testando um conjunto proposto",
+    "section": "Testando um conjunto proposto",
     "subgoals": [
-      "Remove the proposed vertices from the graph.",
-      "Inspect each cycle for a removed vertex.",
-      "Count the cycles that remain intact."
+      "Remova os vértices propostos do grafo.",
+      "Inspecione cada ciclo em busca de um vértice removido.",
+      "Conte os ciclos que permanecem intactos."
     ]
   },
   {
-    "label": "Counting the remaining forest",
-    "section": "Counting the remaining forest",
+    "label": "Contando a floresta restante",
+    "section": "Contando a floresta restante",
     "subgoals": [
-      "Use the fact that a cycle of length L leaves L - 2 edges.",
-      "Sum L - 2 over all cycles.",
-      "Check that the result is at most n - 1."
+      "Use o fato de que um ciclo de comprimento L deixa L - 2 arestas.",
+      "Some L - 2 sobre todos os ciclos.",
+      "Verifique que o resultado é no máximo n - 1."
     ]
   }
 ]

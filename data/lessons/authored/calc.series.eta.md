@@ -1,15 +1,15 @@
-# The Dirichlet eta function
+# A função eta de Dirichlet
 
-## Alternating the zeta series
+## Alternando a série zeta
 
-The eta function alternates the zeta terms: \(\eta(s) = \sum_{n=1}^{\infty} (-1)^{n-1} n^{-s}\). At \(s = 1\) the series is \(1 - 1/2 + 1/3 - 1/4 + \cdots\), whose first four terms total 0.5833 and whose limit is \(\ln 2 \approx 0.6931\). Alternation makes the series converge at \(s = 1\), where zeta fails.
+A função eta alterna os termos da série zeta: \(\eta(s) = \sum_{n=1}^{\infty} (-1)^{n-1} n^{-s}\). Em \(s = 1\) a série é \(1 - 1/2 + 1/3 - 1/4 + \cdots\), cujos quatro primeiros termos somam 0,5833 e cujo limite é \(\ln 2 \approx 0,6931\). A alternância faz a série convergir em \(s = 1\), onde a zeta falha.
 
-## Relation to the zeta function
+## Relação com a função zeta
 
-Splitting the terms into even and odd parts gives \(\eta(s) = (1 - 2^{1-s})\zeta(s)\). At \(s = 2\) the factor is \(1 - 1/2 = 0.5\), so \(\eta(2) = 0.5 \times 1.6449 = 0.8225\). The direct partial sum after four terms is 0.7986, closing on the same value.
+Separar os termos em partes pares e ímpares dá \(\eta(s) = (1 - 2^{1-s})\zeta(s)\). Em \(s = 2\) o fator é \(1 - 1/2 = 0,5\), logo \(\eta(2) = 0,5 \times 1,6449 = 0,8225\). A soma parcial direta após quatro termos é 0,7986, aproximando-se do mesmo valor.
 
-## Values at even integers
+## Valores em inteiros pares
 
-Combining the two formulas gives exact values at even integers. \(\eta(2) = \pi^2/12 \approx 0.8225\) and \(\eta(4) = 7\pi^4/720 \approx 0.9470\). The factor \(1 - 2^{1-s}\) grows with \(s\), so eta approaches zeta: at \(s = 10\) the factor is \(1 - 2^{-9} \approx 0.998\).
+Combinar as duas fórmulas fornece valores exatos em inteiros pares. \(\eta(2) = \pi^2/12 \approx 0,8225\) e \(\eta(4) = 7\pi^4/720 \approx 0,9470\). O fator \(1 - 2^{1-s}\) cresce com \(s\), então a eta se aproxima da zeta: em \(s = 10\) o fator é \(1 - 2^{-9} \approx 0,998\).
 
-A complete answer names the relation, substitutes the data and states the result in the language of the problem. When a second method is available, compare the two results before moving on.
+Uma resposta completa nomeia a relação, substitui os dados e enuncia o resultado na linguagem do problema. Quando um segundo método estiver disponível, compare os dois resultados antes de prosseguir.

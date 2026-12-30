@@ -1,29 +1,29 @@
 [
   {
-    "label": "Place the image source",
-    "section": "Place the image source",
+    "label": "Posicionar a carga imagem",
+    "section": "Posicione a fonte imagem",
     "subgoals": [
-      "State the governing relation for the method of images",
-      "Identify the quantities in the place the image source step",
-      "Carry out the place the image source computation"
+      "Enunciar a relação que rege o método das imagens",
+      "Identificar as grandezas na etapa de posicionar a carga imagem",
+      "Executar o cálculo de posicionar a carga imagem"
     ]
   },
   {
-    "label": "Enforce the boundary condition",
-    "section": "Enforce the boundary condition",
+    "label": "Impor a condição de contorno",
+    "section": "Imponha a condição de contorno",
     "subgoals": [
-      "State the governing relation for the method of images",
-      "Identify the quantities in the enforce the boundary condition step",
-      "Carry out the enforce the boundary condition computation"
+      "Enunciar a relação que rege o método das imagens",
+      "Identificar as grandezas na etapa de impor a condição de contorno",
+      "Executar o cálculo de impor a condição de contorno"
     ]
   },
   {
-    "label": "Evaluate the potential",
-    "section": "Evaluate the potential",
+    "label": "Calcular o potencial",
+    "section": "Calcule o potencial",
     "subgoals": [
-      "State the governing relation for the method of images",
-      "Identify the quantities in the evaluate the potential step",
-      "Carry out the evaluate the potential computation"
+      "Enunciar a relação que rege o método das imagens",
+      "Identificar as grandezas na etapa de calcular o potencial",
+      "Executar o cálculo de calcular o potencial"
     ]
   }
 ]

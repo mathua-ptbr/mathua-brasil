@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Bellman-Ford and negative-cycle detection: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Bellman-Ford e detecção de ciclos negativos: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Bellman-Ford and negative-cycle detection",
-      "Identify the variables, constraints and hypotheses in Bellman-Ford and negative-cycle detection",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para Bellman-Ford e detecção de ciclos negativos",
+      "Identificar as variáveis, restrições e hipóteses em Bellman-Ford e detecção de ciclos negativos",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Bellman-Ford and negative-cycle detection: core result",
+    "label": "Resultado central",
+    "section": "Bellman-Ford e detecção de ciclos negativos: resultado central",
     "subgoals": [
-      "Explain the central statement for Bellman-Ford and negative-cycle detection in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para Bellman-Ford e detecção de ciclos negativos em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Bellman-Ford and negative-cycle detection: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Bellman-Ford e detecção de ciclos negativos: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Bellman-Ford and negative-cycle detection",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar dois ajustes de parâmetros para Bellman-Ford e detecção de ciclos negativos",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

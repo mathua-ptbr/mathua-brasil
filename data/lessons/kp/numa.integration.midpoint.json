@@ -1,29 +1,29 @@
 [
   {
-    "label": "Replacing the curve by a level",
-    "section": "Replacing the curve by a level",
+    "label": "Substituindo a curva por um nível",
+    "section": "Substituindo a curva por um nível",
     "subgoals": [
-      "Find the midpoint of the interval",
-      "Evaluate the function there",
-      "Multiply by the width"
+      "Encontrar o ponto médio do intervalo",
+      "Calcular o valor da função nesse ponto",
+      "Multiplicar pela largura"
     ]
   },
   {
-    "label": "Worked: the square over an interval",
-    "section": "Worked: the square over an interval",
+    "label": "Resolvido: o quadrado em um intervalo",
+    "section": "Exemplo resolvido: o quadrado em um intervalo",
     "subgoals": [
-      "Compute the midpoint value",
-      "Multiply by the interval width",
-      "Compare with the exact integral"
+      "Calcular o valor no ponto médio",
+      "Multiplicar pela largura do intervalo",
+      "Comparar com a integral exata"
     ]
   },
   {
-    "label": "A surprising accuracy",
-    "section": "A surprising accuracy",
+    "label": "Uma precisão surpreendente",
+    "section": "Uma precisão surpreendente",
     "subgoals": [
-      "Compare the error order to the trapezoid rule",
-      "Compare the error constants",
-      "Note the opposite sides"
+      "Comparar a ordem do erro com a regra do trapézio",
+      "Comparar as constantes de erro",
+      "Observar os lados opostos"
     ]
   }
 ]

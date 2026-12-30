@@ -3,27 +3,27 @@
     "label": "ISBN-10",
     "section": "ISBN-10",
     "subgoals": [
-      "Weight the digits",
-      "Reduce modulo eleven",
-      "Solve for the check digit"
+      "Ponderar os dígitos",
+      "Reduzir módulo onze",
+      "Resolver para o dígito verificador"
     ]
   },
   {
     "label": "ISBN-13",
     "section": "ISBN-13",
     "subgoals": [
-      "Alternate one and three",
-      "Sum the products",
-      "Solve modulo ten"
+      "Alternar um e três",
+      "Somar os produtos",
+      "Resolver módulo dez"
     ]
   },
   {
-    "label": "The Luhn check",
-    "section": "The Luhn check",
+    "label": "O dígito verificador de Luhn",
+    "section": "A verificação de Luhn",
     "subgoals": [
-      "Double alternate digits",
-      "Reduce above nine",
-      "Complete the total"
+      "Dobrar dígitos alternados",
+      "Reduzir acima de nove",
+      "Completar o total"
     ]
   }
 ]

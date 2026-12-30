@@ -1,55 +1,55 @@
-# Biot-Savart law for steady currents
+# Lei de Biot-Savart para correntes estacionárias
 
-Just as Coulomb's law builds the electrostatic field by summing inverse-square contributions from every charge element, the Biot-Savart law constructs the magnetostatic field $\mathbf{B}(\mathbf{r})$ by integrating cross-product contributions from every steady current element $I\,d\mathbf{l}'$. Because each differential segment contributes a field curling around the wire according to the right-hand rule, magnetic field lines close on themselves rather than beginning or ending on sources. The Biot-Savart law is exact for any steady current distribution ($\partial\rho/\partial t = 0$, $\nabla\cdot\mathbf{J} = 0$) in vacuum and yields analytical fields for straight wires, circular arcs and coils.
+Assim como a lei de Coulomb constrói o campo eletrostático somando contribuições do inverso do quadrado de cada elemento de carga, a lei de Biot-Savart constrói o campo magnetostático $\mathbf{B}(\mathbf{r})$ integrando contribuições de produto vetorial de cada elemento de corrente estacionária $I\,d\mathbf{l}'$. Como cada segmento diferencial contribui com um campo que se enrola em torno do fio de acordo com a regra da mão direita, as linhas de campo magnético fecham-se sobre si mesmas em vez de começar ou terminar em fontes. A lei de Biot-Savart é exata para qualquer distribuição de corrente estacionária ($\partial\rho/\partial t = 0$, $\nabla\cdot\mathbf{J} = 0$) no vácuo e fornece campos analíticos para fios retos, arcos circulares e bobinas.
 
-## Magnetic field of a long straight wire
+## Campo magnético de um fio reto longo
 
-Integrating the Biot-Savart law along an infinitely long straight wire carrying steady current $I$ produces concentric circular magnetic field lines centered on the wire with magnitude at perpendicular distance $r > 0$:
+Integrando a lei de Biot-Savart ao longo de um fio reto infinitamente longo percorrido por corrente estacionária $I$ obtêm-se linhas de campo magnético circulares concêntricas ao fio, com módulo, à distância perpendicular $r > 0$:
 $$B(r) = \frac{\mu_0 I}{2\pi r}.$$
-Wrapping the fingers of the right hand around the wire with the thumb pointing along $I$ gives the azimuthal direction $\hat{\boldsymbol{\phi}}$ of $\mathbf{B}$.
+Envolvendo o fio com os dedos da mão direita e apontando o polegar ao longo de $I$, obtém-se a direção azimutal $\hat{\boldsymbol{\phi}}$ de $\mathbf{B}$.
 
-## Magnetic field at the center of a circular current loop or arc
+## Campo magnético no centro de uma espira ou arco de corrente circular
 
-For a circular arc of radius $R$ subtending central angle $\phi$ (in radians) carrying steady current $I$, every element $d\mathbf{l}'$ is perpendicular to $\hat{\boldsymbol{\mathcal{R}}}$ pointing toward the center, so all elements add constructively along the axis:
+Para um arco circular de raio $R$ que subtende um ângulo central $\phi$ (em radianos) percorrido por corrente estacionária $I$, cada elemento $d\mathbf{l}'$ é perpendicular a $\hat{\boldsymbol{\mathcal{R}}}$ apontando para o centro, de modo que todos os elementos se somam construtivamente ao longo do eixo:
 $$B_{\text{arc}} = \frac{\mu_0 I \phi}{4\pi R}.$$
-For a full circular loop ($\phi = 2\pi$) of $N$ turns, this simplifies to $B_{\text{center}} = \mu_0 N I / (2R)$. Straight radial leads pointing directly toward or away from the center satisfy $d\mathbf{l}' \times \hat{\boldsymbol{\mathcal{R}}} = \mathbf{0}$ and contribute zero field there.
+Para uma espira circular completa ($\phi = 2\pi$) com $N$ espiras, isso se simplifica para $B_{\text{center}} = \mu_0 N I / (2R)$. Terminais retos radiais apontando diretamente para o centro ou afastando-se dele satisfazem $d\mathbf{l}' \times \hat{\boldsymbol{\mathcal{R}}} = \mathbf{0}$ e não contribuem com campo nesse ponto.
 
-## On-axis magnetic field of a circular current loop
+## Campo magnético no eixo de uma espira de corrente circular
 
-Along the symmetry axis ($z$-axis) of a circular loop of radius $R$ carrying current $I$ in the $xy$-plane, perpendicular field components cancel around the ring, leaving an axial magnetic field
+Ao longo do eixo de simetria (eixo $z$) de uma espira circular de raio $R$ percorrida por corrente $I$ no plano $xy$, as componentes perpendiculares do campo se cancelam em torno do anel, restando um campo magnético axial
 $$B_z(z) = \frac{\mu_0 I R^2}{2(z^2 + R^2)^{3/2}}.$$
-For an $N$-turn thin coil, multiply by $N$. Notice that unlike a charged ring whose axial electric field vanishes at $z = 0$, the loop's axial magnetic field reaches its maximum at the center $z = 0$.
+Para uma bobina fina de $N$ espiras, multiplique por $N$. Observe que, ao contrário de um anel carregado cujo campo elétrico axial se anula em $z = 0$, o campo magnético axial da espira atinge seu máximo no centro $z = 0$.
 
-## Definition
+## Definição
 
-The Biot-Savart law for a filamentary steady current $I$ along curve $C$ in vacuum is
+A lei de Biot-Savart para uma corrente estacionária filamentar $I$ ao longo de uma curva $C$ no vácuo é
 $$\mathbf{B}(\mathbf{r}) = \frac{\mu_0}{4\pi} \int_C \frac{I\,d\mathbf{l}' \times \hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}, \qquad \boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}',$$
-where $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$ (dimension $\text{M}\cdot\text{L}\cdot\text{T}^{-2}\cdot\text{I}^{-2}$) is the vacuum permeability, $d\mathbf{l}'$ points along conventional current $I$ ($\text{A}$) and $\hat{\boldsymbol{\mathcal{R}}} = \boldsymbol{\mathcal{R}}/\mathcal{R}$ points from source element $\mathbf{r}'$ toward field point $\mathbf{r}$. Magnetic field $\mathbf{B}$ has SI unit tesla ($\text{T}$).
+onde $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$ (dimensão $\text{M}\cdot\text{L}\cdot\text{T}^{-2}\cdot\text{I}^{-2}$) é a permeabilidade do vácuo, $d\mathbf{l}'$ aponta ao longo da corrente convencional $I$ ($\text{A}$) e $\hat{\boldsymbol{\mathcal{R}}} = \boldsymbol{\mathcal{R}}/\mathcal{R}$ aponta do elemento fonte $\mathbf{r}'$ para o ponto de campo $\mathbf{r}$. O campo magnético $\mathbf{B}$ tem unidade SI tesla ($\text{T}$).
 
-## Derivation
+## Dedução
 
-Place a circular loop of radius $R$ in the $xy$-plane centered at the origin with counterclockwise current $I$ when viewed from $+z$. At field point $\mathbf{r} = (0, 0, z)$, a source element at angle $\phi'$ has $\mathbf{r}' = R\hat{\mathbf{s}}$ and $d\mathbf{l}' = R\,d\phi'\,\hat{\boldsymbol{\phi}}$, giving separation vector $\boldsymbol{\mathcal{R}} = z\hat{\mathbf{z}} - R\hat{\mathbf{s}}$ of magnitude $\mathcal{R} = \sqrt{z^2 + R^2}$. Because $d\mathbf{l}' \perp \boldsymbol{\mathcal{R}}$, the differential magnitude is $dB = (\mu_0 I R\,d\phi')/(4\pi\mathcal{R}^2)$. By rotational symmetry, radial components cancel around the loop; the axial projection carries factor $\sin\alpha = R/\mathcal{R}$:
+Coloque uma espira circular de raio $R$ no plano $xy$ centrada na origem com corrente $I$ no sentido anti-horário quando vista de $+z$. No ponto de campo $\mathbf{r} = (0, 0, z)$, um elemento fonte no ângulo $\phi'$ tem $\mathbf{r}' = R\hat{\mathbf{s}}$ e $d\mathbf{l}' = R\,d\phi'\,\hat{\boldsymbol{\phi}}$, resultando no vetor separação $\boldsymbol{\mathcal{R}} = z\hat{\mathbf{z}} - R\hat{\mathbf{s}}$ de módulo $\mathcal{R} = \sqrt{z^2 + R^2}$. Como $d\mathbf{l}' \perp \boldsymbol{\mathcal{R}}$, o módulo diferencial é $dB = (\mu_0 I R\,d\phi')/(4\pi\mathcal{R}^2)$. Por simetria de rotação, as componentes radiais se cancelam em torno da espira; a projeção axial carrega o fator $\sin\alpha = R/\mathcal{R}$:
 $$B_z(z) = \int_0^{2\pi} \frac{\mu_0 I R\,d\phi'}{4\pi (z^2 + R^2)} \frac{R}{\sqrt{z^2 + R^2}} = \frac{\mu_0 I R^2 (2\pi)}{4\pi (z^2 + R^2)^{3/2}} = \frac{\mu_0 I R^2}{2(z^2 + R^2)^{3/2}}.$$
 
-## Worked example
+## Exemplo resolvido
 
-A circular coil of $N = 10$ turns and radius $R = 0.40\text{ m}$ carries steady current $I = 5.0\text{ A}$. Compute the on-axis magnetic field at $z = 0.30\text{ m}$.
+Uma bobina circular de $N = 10$ espiras e raio $R = 0,40\text{ m}$ é percorrida por corrente estacionária $I = 5,0\text{ A}$. Calcule o campo magnético no eixo em $z = 0,30\text{ m}$.
 
-1. Slant distance: $\sqrt{z^2 + R^2} = \sqrt{0.30^2 + 0.40^2} = 0.50\text{ m}$, so $(z^2 + R^2)^{3/2} = 0.125\text{ m}^3$.
-2. Substitute into the $N$-turn axial Biot-Savart formula with $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$:
-$$B_z = \frac{N \mu_0 I R^2}{2(z^2 + R^2)^{3/2}} = \frac{10 (4\pi \times 10^{-7})(5.0)(0.16)}{2(0.125)} = \frac{3.2\pi \times 10^{-6}}{0.25} = 12.8\pi \times 10^{-6}\text{ T} \approx 40.21\,\mu\text{T}.$$
-Unit check: $(\text{T}\cdot\text{m/A})\cdot\text{A}\cdot\text{m}^2/\text{m}^3 = \text{T}$.
+1. Distância oblíqua: $\sqrt{z^2 + R^2} = \sqrt{0,30^2 + 0,40^2} = 0,50\text{ m}$, logo $(z^2 + R^2)^{3/2} = 0,125\text{ m}^3$.
+2. Substitua na fórmula axial de Biot-Savart para $N$ espiras com $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$:
+$$B_z = \frac{N \mu_0 I R^2}{2(z^2 + R^2)^{3/2}} = \frac{10 (4\pi \times 10^{-7})(5,0)(0,16)}{2(0,125)} = \frac{3,2\pi \times 10^{-6}}{0,25} = 12,8\pi \times 10^{-6}\text{ T} \approx 40,21\,\mu\text{T}.$$
+Verificação de unidades: $(\text{T}\cdot\text{m/A})\cdot\text{A}\cdot\text{m}^2/\text{m}^3 = \text{T}$.
 
-## Limiting cases and validity
+## Casos limites e validade
 
-- **Loop center ($z = 0$):** $B_z(0) = \mu_0 N I / (2R)$, matching the arc formula for $\phi = 2\pi$.
-- **Far-field dipole limit ($|z| \gg R$):** $(z^2 + R^2)^{3/2} \approx |z|^3$, so $B_z \approx \frac{\mu_0}{4\pi}\frac{2(N I \pi R^2)}{|z|^3} = \frac{\mu_0}{4\pi}\frac{2\mu}{|z|^3}$, recovering the exact axial magnetic dipole field.
-- **Steady-current restriction:** Biot-Savart fails for rapidly varying currents where displacement current and retardation ($t_r = t - \mathcal{R}/c$) generate radiation fields.
+- **Centro da espira ($z = 0$):** $B_z(0) = \mu_0 N I / (2R)$, coincidindo com a fórmula do arco para $\phi = 2\pi$.
+- **Limite de dipolo no campo distante ($|z| \gg R$):** $(z^2 + R^2)^{3/2} \approx |z|^3$, logo $B_z \approx \frac{\mu_0}{4\pi}\frac{2(N I \pi R^2)}{|z|^3} = \frac{\mu_0}{4\pi}\frac{2\mu}{|z|^3}$, recuperando o campo exato de um dipolo magnético axial.
+- **Restrição de corrente estacionária:** a lei de Biot-Savart falha para correntes que variam rapidamente, onde a corrente de deslocamento e o retardo ($t_r = t - \mathcal{R}/c$) geram campos de radiação.
 
-### Common mistake
+### Erro comum
 
-Using the angle factor $z/\sqrt{z^2 + R^2}$ (from the charged electric ring) instead of $R/\sqrt{z^2 + R^2}$ for the magnetic loop's axial projection, or forgetting that straight wire segments aimed directly at the observation point contribute zero field because $d\mathbf{l}' \times \hat{\boldsymbol{\mathcal{R}}} = \mathbf{0}$.
+Usar o fator angular $z/\sqrt{z^2 + R^2}$ (proveniente do anel elétrico carregado) em vez de $R/\sqrt{z^2 + R^2}$ para a projeção axial da espira magnética, ou esquecer que segmentos retos de fio apontando diretamente para o ponto de observação não contribuem com campo, pois $d\mathbf{l}' \times \hat{\boldsymbol{\mathcal{R}}} = \mathbf{0}$.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Magnetic Lorentz force and cyclotron motion and Electric current density and charge continuity. It provides the foundation for Ampere's circuital law and magnetostatic curl.
+Esta aula se baseia em Força magnética de Lorentz e movimento ciclotrônico e em Densidade de corrente elétrica e continuidade de carga. Ela fornece a base para a lei circuital de Ampère e o rotacional magnetostático.

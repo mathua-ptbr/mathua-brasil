@@ -1,41 +1,41 @@
-# Contravariant functors
+# Funtores contravariantes
 
-A contravariant functor reverses the direction of arrows and exchanges the order of composition. It is the same as a covariant functor out of the opposite category, so all covariant statements have contravariant duals. This lesson states the definition, computes contravariant functors between thin categories and discrete categories and relates them to presheaves and opposite groups.
+Um funtor contravariante inverte a direção das flechas e troca a ordem da composição. Ele é o mesmo que um funtor covariante a partir da categoria oposta, de modo que todos os enunciados covariantes têm duais contravariantes. Esta aula apresenta a definição, calcula funtores contravariantes entre categorias finas e categorias discretas e os relaciona a pré-feixes e grupos opostos.
 
-## Definition and notation
+## Definição e notação
 
-A **contravariant functor** $F:\mathcal{C}\to\mathcal{D}$ assigns an object $F(x)$ to each object and a morphism $F(f):F(y)\to F(x)$ to each morphism $f:x\to y$. It satisfies $F(1_x)=1_{F(x)}$ and $F(g\circ f)=F(f)\circ F(g)$ whenever $g\circ f$ is defined. Equivalently, $F$ is a covariant functor $\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$.
+Um **funtor contravariante** $F:\mathcal{C}\to\mathcal{D}$ associa um objeto $F(x)$ a cada objeto e um morfismo $F(f):F(y)\to F(x)$ a cada morfismo $f:x\to y$. Ele satisfaz $F(1_x)=1_{F(x)}$ e $F(g\circ f)=F(f)\circ F(g)$ sempre que $g\circ f$ está definida. Equivalentemente, $F$ é um funtor covariante $\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$.
 
-## Contravariant functors reverse composition
+## Funtores contravariantes invertem a composição
 
-Because $F$ reverses arrows, the composite $g\circ f$ in $\mathcal{C}$ maps to $F(f)\circ F(g)$ in $\mathcal{D}$. A contravariant functor between thin categories is an order-reversing map: if $x\le y$ then there is a morphism $x\to y$, so there must be a morphism $F(y)\to F(x)$, meaning $F(y)\le F(x)$. Reversing the target chain turns order-reversing maps into order-preserving maps, so the number from an $m$-element chain to an $n$-element chain is $\binom{m+n-1}{m}$.
+Como $F$ inverte as flechas, o composto $g\circ f$ em $\mathcal{C}$ é levado em $F(f)\circ F(g)$ em $\mathcal{D}$. Um funtor contravariante entre categorias finas é uma aplicação que inverte a ordem: se $x\le y$, então existe um morfismo $x\to y$, logo deve existir um morfismo $F(y)\to F(x)$, ou seja, $F(y)\le F(x)$. Inverter a cadeia de chegada transforma aplicações que invertem a ordem em aplicações que preservam a ordem, de modo que o número de uma cadeia de $m$ elementos para uma cadeia de $n$ elementos é $\binom{m+n-1}{m}$.
 
-## Contravariant functors on discrete categories
+## Funtores contravariantes em categorias discretas
 
-The opposite of a discrete category is the same discrete category, so a contravariant functor from the discrete category on $n$ objects to the discrete category on $m$ objects is simply an assignment of one target object to each source object. There are $m^n$ such contravariant functors. This is a useful check that contravariance only affects arrow directions, not the freedom of object assignments.
+A oposta de uma categoria discreta é a mesma categoria discreta, então um funtor contravariante da categoria discreta sobre $n$ objetos para a categoria discreta sobre $m$ objetos é simplesmente uma atribuição de um objeto de chegada a cada objeto de partida. Há $m^n$ tais funtores contravariantes. Isso é uma verificação útil de que a contravariância afeta apenas as direções das flechas, não a liberdade das atribuições de objetos.
 
-## Contravariant functors between cyclic monoids
+## Funtores contravariantes entre monoides cíclicos
 
-Viewing cyclic groups $C_m$ and $C_n$ as one-object categories, a contravariant functor $C_m\to C_n$ is a monoid homomorphism from $C_m^{\mathrm{op}}$ to $C_n$. For a cyclic group the opposite is isomorphic to the group itself via inversion, which is an isomorphism because cyclic groups are abelian. The number of functors is therefore still $\gcd(m,n)$, matching the covariant count in this commutative setting.
+Vendo os grupos cíclicos $C_m$ e $C_n$ como categorias com um único objeto, um funtor contravariante $C_m\to C_n$ é um homomorfismo de monoides de $C_m^{\mathrm{op}}$ para $C_n$. Para um grupo cíclico, a oposta é isomorfa ao próprio grupo por meio da inversão, que é um isomorfismo porque grupos cíclicos são abelianos. O número de funtores é, portanto, ainda $\gcd(m,n)$, coincidindo com a contagem covariante nesse contexto comutativo.
 
-## Theorem and proof sketch
+## Teorema e esboço de prova
 
-**Proposition.** A contravariant functor $F:\mathcal{C}\to\mathcal{D}$ is the same datum as a covariant functor $\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$ and it preserves isomorphisms by sending them to isomorphisms in the reverse direction.
+**Proposição.** Um funtor contravariante $F:\mathcal{C}\to\mathcal{D}$ é o mesmo dado que um funtor covariante $\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$ e preserva isomorfismos, levando-os em isomorfismos na direção inversa.
 
-- Proof. Define $\widetilde{F}:\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$ to agree with $F$ on objects. A morphism $f:x\to y$ in $\mathcal{C}^{\mathrm{op}}$ is a morphism $f:y\to x$ in $\mathcal{C}$ and $F$ gives a morphism $F(f):F(x)\to F(y)$ in $\mathcal{D}$, which has the correct direction for $\widetilde{F}$ since $\widetilde{F}(x)=F(x)$ and $\widetilde{F}(y)=F(y)$. For composable arrows in $\mathcal{C}^{\mathrm{op}}$ the order of composition is reversed in $\mathcal{C}$, so the contravariant composition law $F(g\circ f)=F(f)\circ F(g)$ becomes the covariant composition law for $\widetilde{F}$ and $F(1_x)=1_{F(x)}$ gives preservation of identities. If $f$ has inverse $g$, the equations $F(g)\circ F(f)=F(f\circ g)=1_{F(x)}$ and $F(f)\circ F(g)=F(g\circ f)=1_{F(y)}$ show that $F$ sends isomorphisms to isomorphisms with reversed direction.
+- Prova. Defina $\widetilde{F}:\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$ coincidindo com $F$ nos objetos. Um morfismo $f:x\to y$ em $\mathcal{C}^{\mathrm{op}}$ é um morfismo $f:y\to x$ em $\mathcal{C}$ e $F$ fornece um morfismo $F(f):F(x)\to F(y)$ em $\mathcal{D}$, que tem a direção correta para $\widetilde{F}$, já que $\widetilde{F}(x)=F(x)$ e $\widetilde{F}(y)=F(y)$. Para flechas composáveis em $\mathcal{C}^{\mathrm{op}}$, a ordem da composição é invertida em $\mathcal{C}$, então a lei de composição contravariante $F(g\circ f)=F(f)\circ F(g)$ torna-se a lei de composição covariante para $\widetilde{F}$ e $F(1_x)=1_{F(x)}$ dá a preservação das identidades. Se $f$ tem inverso $g$, as equações $F(g)\circ F(f)=F(f\circ g)=1_{F(x)}$ e $F(f)\circ F(g)=F(g\circ f)=1_{F(y)}$ mostram que $F$ leva isomorfismos em isomorfismos com direção invertida.
 
-## Worked example
+## Exemplo resolvido
 
-A contravariant functor from a chain of 3 elements to a chain of 4 elements is an order-reversing map. Its number is $\binom{3+4-1}{3}=\binom{6}{3}=20$. A contravariant functor from the discrete category on 4 objects to the discrete category on 3 objects has $3^4=81$ choices. A contravariant functor between cyclic groups $C_6$ and $C_9$ as one-object categories has $\gcd(6,9)=3$ choices.
+Um funtor contravariante de uma cadeia de 3 elementos para uma cadeia de 4 elementos é uma aplicação que inverte a ordem. Seu número é $\binom{3+4-1}{3}=\binom{6}{3}=20$. Um funtor contravariante da categoria discreta sobre 4 objetos para a categoria discreta sobre 3 objetos tem $3^4=81$ escolhas. Um funtor contravariante entre os grupos cíclicos $C_6$ e $C_9$ como categorias com um único objeto tem $\gcd(6,9)=3$ escolhas.
 
-## Counterexample and common mistake
+## Contraexemplo e erro comum
 
-On the category of sets the inverse-image construction $X\mapsto\mathcal{P}(X)$, sending a function $f:X\to Y$ to the preimage map $f^{-1}:\mathcal{P}(Y)\to\mathcal{P}(X)$, is a genuine contravariant functor. The direct-image construction sends $f:X\to Y$ to $f[\cdot]:\mathcal{P}(X)\to\mathcal{P}(Y)$ and is covariant. Trying to make a single functor send $f$ sometimes to direct image and sometimes to inverse image destroys composition unless one restricts to bijections.
+Na categoria dos conjuntos, a construção da imagem inversa $X\mapsto\mathcal{P}(X)$, que leva uma função $f:X\to Y$ na aplicação de pré-imagem $f^{-1}:\mathcal{P}(Y)\to\mathcal{P}(X)$, é um funtor contravariante genuíno. A construção da imagem direta leva $f:X\to Y$ em $f[\cdot]:\mathcal{P}(X)\to\mathcal{P}(Y)$ e é covariante. Tentar fazer um único funtor levar $f$ às vezes na imagem direta e às vezes na imagem inversa destrói a composição, a menos que se restrinja a bijeções.
 
-### Common mistake
+### Erro comum
 
-A frequent mistake is to write $F(g\circ f)=F(g)\circ F(f)$ for a contravariant functor. Reversing arrows reverses composition, so the correct law is $F(g\circ f)=F(f)\circ F(g)$. Writing the composition in the wrong order causes errors when computing composites in presheaves and opposite categories.
+Um erro frequente é escrever $F(g\circ f)=F(g)\circ F(f)$ para um funtor contravariante. Inverter as flechas inverte a composição, então a lei correta é $F(g\circ f)=F(f)\circ F(g)$. Escrever a composição na ordem errada causa erros ao calcular compostos em pré-feixes e categorias opostas.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on covariant functors and opposite categories. It leads to presheaves, contravariant hom functors, the Yoneda lemma and the category of elements.
+Esta aula se apoia em funtores covariantes e categorias opostas. Ela conduz a pré-feixes, funtores hom contravariantes, o lema de Yoneda e a categoria dos elementos.

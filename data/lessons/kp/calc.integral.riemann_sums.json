@@ -1,15 +1,15 @@
 [
   {
-    "label": "Partitioning an interval",
-    "section": "Partitioning an interval",
+    "label": "Particionando um intervalo",
+    "section": "Particionando um intervalo",
     "subgoals": [
-      "Describe a partition and its width",
-      "Choose left, right or midpoint sample points"
+      "Descrever uma partição e sua largura",
+      "Escolher pontos amostrais à esquerda, à direita ou no ponto médio"
     ],
     "visual": {
       "type": "calc.riemann",
-      "title": "Riemann sums approaching the area",
-      "caption": "Change n or the sample rule: the rectangles refine toward the exact area, so the error falls as n grows.",
+      "title": "Somas de Riemann se aproximando da área",
+      "caption": "Altere n ou a regra de amostragem: os retângulos se refinam em direção à área exata, de modo que o erro diminui conforme n cresce.",
       "params": {
         "coeffs": [
           0,
@@ -22,31 +22,31 @@
         "rule": "left"
       },
       "predict": {
-        "question": "As n doubles, the left-endpoint sum for x squared on [0, 2] does what?",
+        "question": "Ao dobrar n, o que acontece com a soma pelos extremos esquerdos para x ao quadrado em [0, 2]?",
         "options": [
-          "Stays the same",
-          "Moves further from 8/3",
-          "Moves closer to 8/3"
+          "Permanece a mesma",
+          "Afasta-se de 8/3",
+          "Aproxima-se de 8/3"
         ],
         "answer": 2,
-        "explain": "Each rectangle is narrower and the staircase follows the curve more closely, so the sum approaches the exact area."
+        "explain": "Cada retângulo fica mais estreito e a escada acompanha a curva mais de perto, então a soma se aproxima da área exata."
       }
     }
   },
   {
-    "label": "Building a Riemann sum",
-    "section": "Building a Riemann sum",
+    "label": "Construindo uma soma de Riemann",
+    "section": "Construindo uma soma de Riemann",
     "subgoals": [
-      "Write a sum for a given partition",
-      "Compute a left or right Riemann sum"
+      "Escrever uma soma para uma partição dada",
+      "Calcular uma soma de Riemann à esquerda ou à direita"
     ]
   },
   {
-    "label": "The definite integral as a limit",
-    "section": "The definite integral as a limit",
+    "label": "A integral definida como limite",
+    "section": "A integral definida como um limite",
     "subgoals": [
-      "Explain the limiting process",
-      "Connect a Riemann sum to a definite integral"
+      "Explicar o processo de limite",
+      "Conectar uma soma de Riemann a uma integral definida"
     ]
   }
 ]

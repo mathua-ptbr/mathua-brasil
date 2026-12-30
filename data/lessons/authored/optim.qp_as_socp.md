@@ -1,19 +1,19 @@
-# Convex quadratics as cone programs
+# Quadráticas convexas como programas de cone
 
-A convex quadratic becomes a second-order cone constraint once a square root is moved into a norm. The move is exact when the quadratic is positive semidefinite.
+Uma quadrática convexa torna-se uma restrição de cone de segunda ordem assim que uma raiz quadrada é movida para dentro de uma norma. A passagem é exata quando a quadrática é semidefinida positiva.
 
-## The epigraph step
+## O passo do epígrafo
 
-For a positive definite matrix the quadratic form is a squared norm under its square root. Bounding the quadratic by t is then the same as bounding that norm by the square root of t.
+Para uma matriz definida positiva, a forma quadrática é uma norma ao quadrado sob sua raiz quadrada. Limitar a quadrática por t é, então, o mesmo que limitar essa norma pela raiz quadrada de t.
 
-## The rotated cone
+## O cone rotacionado
 
-A product of two nonnegative scalars and a squared norm forms a rotated cone. It turns a term such as s squared over t into a single cone membership.
+Um produto de dois escalares não negativos e uma norma ao quadrado forma um cone rotacionado. Ele transforma um termo como s ao quadrado sobre t em um único pertencimento a um cone.
 
-## When the reformulation is exact
+## Quando a reformulação é exata
 
-The cone form represents the same feasible set when the matrix is positive semidefinite. An indefinite matrix has no such representation, because its quadratic takes both signs.
+A forma de cone representa o mesmo conjunto viável quando a matriz é semidefinida positiva. Uma matriz indefinida não tem tal representação, porque sua quadrática assume ambos os sinais.
 
-To check your understanding, introduce one epigraph variable per quadratic, multiply the two scalars and check the smallest eigenvalue.
+Para verificar seu entendimento, introduza uma variável de epígrafo por quadrática, multiplique os dois escalares e verifique o menor autovalor.
 
-Check positive semidefiniteness before writing the cone. A factor of the matrix supplies the norm, and the bound supplies the right-hand side.
+Verifique a semidefinição positiva antes de escrever o cone. Um fator da matriz fornece a norma, e a cota fornece o lado direito.

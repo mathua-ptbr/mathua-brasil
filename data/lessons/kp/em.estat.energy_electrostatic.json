@@ -1,29 +1,29 @@
 [
   {
-    "label": "Assembly energy of discrete point charges",
-    "section": "Assembly energy of discrete point charges",
+    "label": "Energia de montagem de cargas puntiformes discretas",
+    "section": "Energia de montagem de cargas puntiformes discretas",
     "subgoals": [
-      "Sum interaction energies over all unordered charge pairs without double counting",
-      "Account for charge signs to determine whether assembly energy is positive or negative",
-      "Verify SI joule dimensions from k_e q_i q_j / r_ij"
+      "Somar as energias de interação sobre todos os pares não ordenados de cargas sem contar duas vezes",
+      "Levar em conta os sinais das cargas para determinar se a energia de montagem é positiva ou negativa",
+      "Verificar as dimensões em joules do SI a partir de k_e q_i q_j / r_ij"
     ]
   },
   {
-    "label": "Electrostatic field energy density in vacuum",
-    "section": "Electrostatic field energy density in vacuum",
+    "label": "Densidade de energia do campo eletrostático no vácuo",
+    "section": "Densidade de energia do campo eletrostático no vácuo",
     "subgoals": [
-      "Compute electric field energy density u_E = (1/2) epsilon_0 E^2",
-      "Predict quadratic scaling of energy density with electric field magnitude",
-      "Check SI units of J/m^3 from epsilon_0 and (V/m)^2"
+      "Calcular a densidade de energia do campo elétrico u_E = (1/2) epsilon_0 E^2",
+      "Prever a variação quadrática da densidade de energia com o módulo do campo elétrico",
+      "Conferir as unidades do SI de J/m^3 a partir de epsilon_0 e (V/m)^2"
     ]
   },
   {
-    "label": "Total field energy in a uniform-field region or charged shell",
-    "section": "Total field energy in a uniform-field region or charged shell",
+    "label": "Energia total do campo em uma região de campo uniforme ou em uma casca carregada",
+    "section": "Energia total do campo em uma região de campo uniforme ou em uma casca carregada",
     "subgoals": [
-      "Integrate uniform field energy density over a specified volume",
-      "Evaluate the electrostatic self-energy k_e Q^2 / (2R) of a conducting spherical shell",
-      "Explain why total field energy is not linear in superposed electric fields"
+      "Integrar a densidade de energia de um campo uniforme sobre um volume especificado",
+      "Calcular a autoenergia eletrostática k_e Q^2 / (2R) de uma casca esférica condutora",
+      "Explicar por que a energia total do campo não é linear nos campos elétricos superpostos"
     ]
   }
 ]

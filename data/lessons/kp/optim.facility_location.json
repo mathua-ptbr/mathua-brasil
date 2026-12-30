@@ -1,29 +1,29 @@
 [
   {
-    "label": "Formulation",
-    "section": "The formulation",
+    "label": "Formulação",
+    "section": "A formulação",
     "subgoals": [
-      "Open facilities with binaries",
-      "Assign demand continuously",
-      "Link assignment to open status"
+      "Abrir instalações com variáveis binárias",
+      "Atribuir demanda de forma contínua",
+      "Vincular a atribuição ao status de abertura"
     ]
   },
   {
-    "label": "Relaxation strength",
-    "section": "The strength of the relaxation",
+    "label": "Força da relaxação",
+    "section": "A força da relaxação",
     "subgoals": [
-      "Allow split demand",
-      "Add redundant cover constraints",
-      "Measure the bound gain"
+      "Permitir demanda dividida",
+      "Adicionar restrições de cobertura redundantes",
+      "Medir o ganho no limitante"
     ]
   },
   {
-    "label": "Uncapacitated case",
-    "section": "The uncapacitated case",
+    "label": "Caso sem capacidade",
+    "section": "O caso sem capacidade",
     "subgoals": [
-      "Keep the problem NP-hard",
-      "Expect a close LP bound",
-      "Benchmark cut strength"
+      "Manter o problema NP-difícil",
+      "Esperar um limitante de PL próximo",
+      "Comparar a força dos cortes"
     ]
   }
 ]

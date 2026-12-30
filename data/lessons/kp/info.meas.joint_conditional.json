@@ -1,29 +1,29 @@
 [
   {
-    "label": "Joint entropy of a random pair",
-    "section": "Joint entropy of a random pair",
+    "label": "Entropia conjunta de um par aleatório",
+    "section": "Entropia conjunta de um par aleatório",
     "subgoals": [
-      "State the definition and hypotheses for Joint entropy of a random pair",
-      "Work through the derivation or bound in Joint entropy of a random pair",
-      "Apply Joint entropy of a random pair to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a entropia conjunta de um par aleatório",
+      "Desenvolver a dedução ou o limitante na entropia conjunta de um par aleatório",
+      "Aplicar a entropia conjunta de um par aleatório a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Conditional entropy and the chain identity",
-    "section": "Conditional entropy and the chain identity",
+    "label": "Entropia condicional e a identidade da cadeia",
+    "section": "Entropia condicional e a identidade da cadeia",
     "subgoals": [
-      "State the definition and hypotheses for Conditional entropy and the chain identity",
-      "Work through the derivation or bound in Conditional entropy and the chain identity",
-      "Apply Conditional entropy and the chain identity to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para a entropia condicional e a identidade da cadeia",
+      "Desenvolver a dedução ou o limitante na entropia condicional e a identidade da cadeia",
+      "Aplicar a entropia condicional e a identidade da cadeia a um exemplo finito concreto"
     ]
   },
   {
-    "label": "Joint tables and worked computations",
-    "section": "Joint tables and worked computations",
+    "label": "Tabelas conjuntas e cálculos resolvidos",
+    "section": "Tabelas conjuntas e cálculos resolvidos",
     "subgoals": [
-      "State the definition and hypotheses for Joint tables and worked computations",
-      "Work through the derivation or bound in Joint tables and worked computations",
-      "Apply Joint tables and worked computations to a concrete finite instance"
+      "Enunciar a definição e as hipóteses para tabelas conjuntas e cálculos resolvidos",
+      "Desenvolver a dedução ou o limitante em tabelas conjuntas e cálculos resolvidos",
+      "Aplicar tabelas conjuntas e cálculos resolvidos a um exemplo finito concreto"
     ]
   }
 ]

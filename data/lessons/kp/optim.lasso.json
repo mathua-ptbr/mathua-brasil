@@ -1,29 +1,29 @@
 [
   {
-    "label": "The objective",
-    "section": "The objective",
+    "label": "A função objetivo",
+    "section": "O objetivo",
     "subgoals": [
-      "Evaluate the penalty",
-      "Compare with a quadratic penalty",
-      "Recognise the kink"
+      "Calcular a penalidade",
+      "Comparar com uma penalidade quadrática",
+      "Reconhecer o ponto anguloso"
     ]
   },
   {
-    "label": "Sparsity",
-    "section": "Sparsity",
+    "label": "Esparsidade",
+    "section": "Esparsidade",
     "subgoals": [
-      "Count nonzeros",
-      "Compare two penalties",
-      "Explain a zero coefficient"
+      "Contar os valores não nulos",
+      "Comparar duas penalidades",
+      "Explicar um coeficiente nulo"
     ]
   },
   {
-    "label": "A closed form",
-    "section": "A closed form",
+    "label": "Uma forma fechada",
+    "section": "Uma forma fechada",
     "subgoals": [
-      "Apply a soft threshold",
-      "Handle a small estimate",
-      "Read the result"
+      "Aplicar um limiar suave",
+      "Tratar uma estimativa pequena",
+      "Ler o resultado"
     ]
   }
 ]

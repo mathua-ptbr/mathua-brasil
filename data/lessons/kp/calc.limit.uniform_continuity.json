@@ -1,29 +1,29 @@
 [
   {
-    "label": "Introduction",
-    "section": "Introduction",
+    "label": "Introdução",
+    "section": "Introdução",
     "subgoals": [
-      "Contrast d(eps) global vs d(eps,a) pointwise",
-      "Preview x^2 failing on R",
-      "Flag 1/x on (0,1) as non-uniform"
+      "Contrastar \\(\\delta(\\varepsilon)\\) global vs \\(\\delta(\\varepsilon,a)\\) pontual",
+      "Prévia de \\(x^2\\) falhando em \\(\\mathbb{R}\\)",
+      "Sinalizar \\(1/x\\) em \\((0,1)\\) como não uniforme"
     ]
   },
   {
-    "label": "Definition",
-    "section": "Definition",
+    "label": "Definição",
+    "section": "Definição",
     "subgoals": [
-      "Write forall eps exists d independent of x",
-      "Test d = eps/L for Lipschitz maps",
-      "Check sin x with d = eps"
+      "Escrever \\(\\forall \\varepsilon\\ \\exists \\delta\\) independente de \\(x\\)",
+      "Testar \\(\\delta = \\varepsilon/L\\) para funções lipschitzianas",
+      "Verificar \\(\\sin x\\) com \\(\\delta = \\varepsilon\\)"
     ]
   },
   {
-    "label": "Heine–Cantor Theorem",
-    "section": "Heine–Cantor Theorem",
+    "label": "Teorema de Heine–Cantor",
+    "section": "Teorema de Heine–Cantor",
     "subgoals": [
-      "Require continuity on closed [a,b]",
-      "Promote to uniform via compactness",
-      "Apply to x^2 on [0,1]"
+      "Exigir continuidade em \\([a,b]\\) fechado",
+      "Promover a uniforme via compacidade",
+      "Aplicar a \\(x^2\\) em \\([0,1]\\)"
     ]
   }
 ]

@@ -1,29 +1,29 @@
 [
   {
-    "label": "Trapezoidal rule",
-    "section": "The trapezoidal rule",
+    "label": "Regra do trapézio",
+    "section": "A regra do trapézio",
     "subgoals": [
-      "Weight endpoints once, interior twice",
-      "Scale by Δx/2",
-      "Check ∫_0^2 x dx ≈ 2"
+      "Pesar as extremidades uma vez e os pontos interiores duas vezes",
+      "Multiplicar por Δx/2",
+      "Verificar ∫_0^2 x dx ≈ 2"
     ]
   },
   {
-    "label": "Quadrature principle",
-    "section": "General principle of a quadrature formula",
+    "label": "Princípio da quadratura",
+    "section": "Princípio geral de uma fórmula de quadratura",
     "subgoals": [
-      "Replace f by local approximants",
-      "Sum weighted samples",
-      "Refine as subintervals shrink"
+      "Substituir f por aproximações locais",
+      "Somar as amostras ponderadas",
+      "Refinar à medida que os subintervalos diminuem"
     ]
   },
   {
-    "label": "Trapezoid error sense",
-    "section": "Comparison and order of convergence",
+    "label": "Noção de erro do trapézio",
+    "section": "Comparação e ordem de convergência",
     "subgoals": [
-      "Compare against true 1/3 for x²",
-      "Note overestimation on convex f",
-      "Refine n to shrink error"
+      "Comparar com o valor exato 1/3 para x²",
+      "Observar a superestimação em f convexa",
+      "Refinar n para reduzir o erro"
     ]
   }
 ]

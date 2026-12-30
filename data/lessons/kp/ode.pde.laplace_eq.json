@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: checking u = xy is harmonic",
-    "section": "Worked: checking u = xy is harmonic",
+    "label": "Resolvido: verificar que u = xy é harmônica",
+    "section": "Resolvido: verificando que u = xy é harmônica",
     "subgoals": [
-      "Differentiate twice in x",
-      "Differentiate twice in y",
-      "Add to get Laplacian zero"
+      "Derivar duas vezes em x",
+      "Derivar duas vezes em y",
+      "Somar para obter laplaciano zero"
     ]
   },
   {
-    "label": "Worked: the center equals the average",
-    "section": "Worked: the center equals the average",
+    "label": "Resolvido: o centro é igual à média",
+    "section": "Resolvido: o centro é igual à média",
     "subgoals": [
-      "Average x^2 - y^2 over the circle",
-      "Apply the mean value property",
-      "Check u(0, 0) directly"
+      "Calcular a média de x^2 - y^2 sobre a circunferência",
+      "Aplicar a propriedade do valor médio",
+      "Verificar u(0, 0) diretamente"
     ]
   },
   {
-    "label": "Maxima live on the boundary",
-    "section": "Maxima live on the boundary",
+    "label": "Máximos ocorrem na fronteira",
+    "section": "Os máximos ficam na fronteira",
     "subgoals": [
-      "State the maximum principle",
-      "Pose the Dirichlet problem",
-      "Claim uniqueness from boundary data"
+      "Enunciar o princípio do máximo",
+      "Formular o problema de Dirichlet",
+      "Afirmar a unicidade a partir dos dados de fronteira"
     ]
   }
 ]

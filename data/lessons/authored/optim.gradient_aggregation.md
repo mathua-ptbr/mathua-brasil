@@ -1,19 +1,19 @@
-# Gradient aggregation
+# Agregação de gradientes
 
-Aggregation combines several sample gradients before a step. A larger batch lowers variance, and the way the batch is formed decides whether the saving comes from averaging or from correlation.
+A agregação combina vários gradientes de amostras antes de um passo. Um lote maior reduz a variância, e a forma como o lote é formado decide se a economia vem da média ou da correlação.
 
-## Batch averaging
+## Média do lote
 
-The variance of a mean of independent samples falls with the batch size. Doubling the batch halves the variance, so the standard deviation falls by the square root of two.
+A variância de uma média de amostras independentes cai com o tamanho do lote. Dobrar o lote reduz a variância pela metade, então o desvio padrão cai pela raiz quadrada de dois.
 
-## Correlated samples
+## Amostras correlacionadas
 
-When samples are correlated the variance falls more slowly than the batch size suggests. The effective sample size is the batch size divided by one plus the average correlation, which is the number that matters for the step.
+Quando as amostras são correlacionadas, a variância cai mais lentamente do que o tamanho do lote sugere. O tamanho efetivo da amostra é o tamanho do lote dividido por um mais a correlação média, que é o número que importa para o passo.
 
-## Cost accounting
+## Contabilização de custos
 
-Aggregation spends the same sample budget as several single steps but produces one direction. It is worthwhile when the step is expensive, for example when the update touches a large matrix.
+A agregação gasta o mesmo orçamento de amostras que vários passos individuais, mas produz uma única direção. Vale a pena quando o passo é caro, por exemplo quando a atualização toca uma matriz grande.
 
-To check your understanding, average independent samples, account for correlation and spend one budget.
+Para verificar seu entendimento, faça a média de amostras independentes, leve em conta a correlação e gaste um orçamento.
 
-Aggregation is the simplest variance reduction and the baseline against which snapshot and control-variate methods are measured.
+A agregação é a redução de variância mais simples e a linha de base em relação à qual os métodos de snapshot e de variáveis de controle são medidos.

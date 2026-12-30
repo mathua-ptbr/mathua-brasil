@@ -1,29 +1,29 @@
 [
   {
-    "label": "Covering every vertex",
-    "section": "Covering every vertex",
+    "label": "Cobrindo todos os vértices",
+    "section": "Cobrindo cada vértice",
     "subgoals": [
-      "Pair all vertices",
-      "Require an even count",
-      "Check regularity for a sufficient condition"
+      "Emparelhar todos os vértices",
+      "Exigir uma quantidade par",
+      "Verificar a regularidade para uma condição suficiente"
     ]
   },
   {
-    "label": "Worked: even versus odd",
-    "section": "Worked: even versus odd",
+    "label": "Resolvido: par versus ímpar",
+    "section": "Resolvido: par versus ímpar",
     "subgoals": [
-      "Match P_4 on two edges",
-      "Fail on P_5",
-      "Alternate around C_6"
+      "Emparelhar P_4 em duas arestas",
+      "Falhar em P_5",
+      "Alternar em torno de C_6"
     ]
   },
   {
-    "label": "Hall and regular bipartite graphs",
-    "section": "Hall and regular bipartite graphs",
+    "label": "Hall e grafos bipartidos regulares",
+    "section": "Hall e grafos bipartidos regulares",
     "subgoals": [
-      "Check Hall's neighbour condition",
-      "Use regularity for Hall",
-      "Invoke Tutte for general graphs"
+      "Verificar a condição de vizinhança de Hall",
+      "Usar a regularidade para Hall",
+      "Invocar Tutte para grafos gerais"
     ]
   }
 ]

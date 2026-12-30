@@ -1,29 +1,29 @@
 [
   {
-    "label": "Definitions and notation",
-    "section": "Universal hash families and collision bounds: definitions and notation",
+    "label": "Definições e notação",
+    "section": "Famílias de hash universais e cotas de colisão: definições e notação",
     "subgoals": [
-      "State the definitions and notation for Universal hash families and collision bounds",
-      "Identify the variables, constraints and hypotheses in Universal hash families and collision bounds",
-      "Write a finite instance using the notation"
+      "Enunciar as definições e a notação para famílias de hash universais e cotas de colisão",
+      "Identificar as variáveis, restrições e hipóteses em famílias de hash universais e cotas de colisão",
+      "Escrever uma instância finita usando a notação"
     ]
   },
   {
-    "label": "Core result",
-    "section": "Universal hash families and collision bounds: core result",
+    "label": "Resultado central",
+    "section": "Famílias de hash universais e cotas de colisão: resultado central",
     "subgoals": [
-      "Explain the central statement for Universal hash families and collision bounds in one sentence",
-      "Check each step of the derivation or construction",
-      "Test the statement on the smallest nontrivial instance"
+      "Explicar o enunciado central para famílias de hash universais e cotas de colisão em uma frase",
+      "Verificar cada passo da dedução ou construção",
+      "Testar o enunciado na menor instância não trivial"
     ]
   },
   {
-    "label": "Worked patterns",
-    "section": "Universal hash families and collision bounds: worked patterns",
+    "label": "Padrões resolvidos",
+    "section": "Famílias de hash universais e cotas de colisão: padrões resolvidos",
     "subgoals": [
-      "Apply the pattern to a parameterized finite example",
-      "Compare two parameter settings for Universal hash families and collision bounds",
-      "Identify a boundary case where a hypothesis fails"
+      "Aplicar o padrão a um exemplo finito parametrizado",
+      "Comparar duas configurações de parâmetros para famílias de hash universais e cotas de colisão",
+      "Identificar um caso limite em que uma hipótese falha"
     ]
   }
 ]

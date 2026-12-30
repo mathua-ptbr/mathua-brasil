@@ -1,39 +1,39 @@
-# Evans root-locus rules and asymptotes
+# Regras de Evans para o lugar das raízes e assíntotas
 
-The root locus traces closed-loop pole positions as a single gain parameter varies from zero to infinity. Evans rules determine branch start and end points, asymptotes and real-axis segments without repeated root solving. The angle and magnitude conditions allow quantitative checks at selected points and explain how feedback gain moves poles toward or away from instability.
+O lugar das raízes traça as posições dos polos de malha fechada à medida que um único parâmetro de ganho varia de zero a infinito. As regras de Evans determinam os pontos de início e fim dos ramos, as assíntotas e os segmentos sobre o eixo real sem resolver repetidamente as raízes. As condições de ângulo e de módulo permitem verificações quantitativas em pontos selecionados e explicam como o ganho de realimentação desloca os polos em direção à instabilidade ou para longe dela.
 
-## Definition
+## Definição
 
-For a unity-feedback system with open-loop transfer function $K L(s)$ where $L(s)$ is a rational function of degree $n$ in the denominator and $m$ in the numerator, the root locus is the set of $s$ satisfying $1+K L(s)=0$ for $K\ge0$. This complex equation separates into the angle condition $\angle L(s)=(2k+1)180^\circ$ and the magnitude condition $K=1/|L(s)|$. There are $n$ branches, starting at the $n$ open-loop poles for $K=0$ and ending at the $m$ open-loop zeros or at infinity as $K\to\infty$. The $n-m$ asymptotes have centroid $\sigma_a=(\sum p_i-\sum z_i)/(n-m)$ and angles $(2k+1)180^\circ/(n-m)$ for $k=0,\dots,n-m-1$.
+Para um sistema com realimentação unitária e função de transferência de malha aberta $K L(s)$, em que $L(s)$ é uma função racional de grau $n$ no denominador e $m$ no numerador, o lugar das raízes é o conjunto dos $s$ que satisfazem $1+K L(s)=0$ para $K\ge0$. Essa equação complexa se separa na condição de ângulo $\angle L(s)=(2k+1)180^\circ$ e na condição de módulo $K=1/|L(s)|$. Há $n$ ramos, começando nos $n$ polos de malha aberta para $K=0$ e terminando nos $m$ zeros de malha aberta ou no infinito quando $K\to\infty$. As $n-m$ assíntotas têm centróide $\sigma_a=(\sum p_i-\sum z_i)/(n-m)$ e ângulos $(2k+1)180^\circ/(n-m)$ para $k=0,\dots,n-m-1$.
 
-## Centroid of asymptotes
+## Centróide das assíntotas
 
-The sum of open-loop poles minus the sum of open-loop zeros divided by the difference in their counts locates the common intersection point of all asymptotes. For poles at 0, $-p$ and $-q$ with one zero at $-z$, the centroid is $\sigma_a=(0-p-q+z)/(3-1)$. Moving the zero farther left reduces the numerator and shifts the centroid left; adding a pole shifts it left by the pole whenever the difference in counts changes accordingly.
+A soma dos polos de malha aberta menos a soma dos zeros de malha aberta, dividida pela diferença entre suas quantidades, localiza o ponto de interseção comum de todas as assíntotas. Para polos em 0, $-p$ e $-q$ com um zero em $-z$, o centróide é $\sigma_a=(0-p-q+z)/(3-1)$. Deslocar o zero mais para a esquerda reduz o numerador e desloca o centróide para a esquerda; acrescentar um polo o desloca para a esquerda na medida do polo sempre que a diferença entre as quantidades mudar de acordo.
 
-## Asymptote angles and branch count
+## Ângulos das assíntotas e número de ramos
 
-If there are $q=n-m$ more poles than zeros, $q$ branches go to infinity along equally spaced rays at angles $(2k+1)180^\circ/q$. Branch index $k$ runs from zero to $q-1$. For $q=3$ the angles are $60^\circ$, $180^\circ$ and $300^\circ$; for $q=4$ they are $45^\circ$, $135^\circ$, $225^\circ$ and $315^\circ$. More asymptotes reduce the angular spacing between adjacent branches.
+Se houver $q=n-m$ polos a mais do que zeros, $q$ ramos vão para o infinito ao longo de raios igualmente espaçados em ângulos $(2k+1)180^\circ/q$. O índice do ramo $k$ varia de zero a $q-1$. Para $q=3$ os ângulos são $60^\circ$, $180^\circ$ e $300^\circ$; para $q=4$ são $45^\circ$, $135^\circ$, $225^\circ$ e $315^\circ$. Mais assíntotas reduzem o espaçamento angular entre ramos adjacentes.
 
-## Magnitude condition on the real axis
+## Condição de módulo no eixo real
 
-At any real point $s=-r$ on the locus, the magnitude condition determines the gain $K=1/|L(-r)|$. For $L(s)=1/[(s+p)(s+q)]$ with $r>p,q$, this is $K=|(-r+p)(-r+q)|=(r-p)(r-q)$. A real point lies on the locus only when it also satisfies the angle condition, which requires an odd number of real open-loop poles and zeros to its right along the real axis.
+Em qualquer ponto real $s=-r$ sobre o lugar das raízes, a condição de módulo determina o ganho $K=1/|L(-r)|$. Para $L(s)=1/[(s+p)(s+q)]$ com $r>p,q$, isso é $K=|(-r+p)(-r+q)|=(r-p)(r-q)$. Um ponto real pertence ao lugar das raízes somente quando também satisfaz a condição de ângulo, que exige um número ímpar de polos e zeros reais de malha aberta à sua direita ao longo do eixo real.
 
-## Derivation
+## Dedução
 
-Substitute $L(s)=N(s)/D(s)$ into $1+KL(s)=0$ to get $D(s)+KN(s)=0$. At $K=0$ the roots are the poles $D(s)=0$; as $K\to\infty$ the first $m$ branches terminate at zeros $N(s)=0$ and the remaining $n-m$ roots grow like $(-K)^{1/(n-m)}$ times the leading coefficient ratio. Balancing the highest-degree terms $s^n+K s^m=0$ yields the asymptotic angles $(2k+1)180^\circ/(n-m)$. Dividing the next-order terms determines the centroid. Writing the complex equation in polar form gives the magnitude and angle conditions separately.
+Substitua $L(s)=N(s)/D(s)$ em $1+KL(s)=0$ para obter $D(s)+KN(s)=0$. Em $K=0$ as raízes são os polos $D(s)=0$; quando $K\to\infty$ os primeiros $m$ ramos terminam nos zeros $N(s)=0$ e as $n-m$ raízes restantes crescem como $(-K)^{1/(n-m)}$ vezes a razão dos coeficientes líderes. Igualando os termos de maior grau $s^n+K s^m=0$ obtêm-se os ângulos assintóticos $(2k+1)180^\circ/(n-m)$. Dividindo os termos de ordem seguinte determina-se o centróide. Escrever a equação complexa na forma polar fornece as condições de módulo e de ângulo separadamente.
 
-## Worked example
+## Exemplo resolvido
 
-For open-loop poles at 0, $-2$ and $-6$ with one zero at $-4$, the centroid is $(0-2-6+4)/(3-1)=(-4)/2=-2.00$. With $n=4$ and $m=1$, there are 3 asymptotes and branch $k=1$ has angle $(2\times1+1)180^\circ/3=180.00^\circ$. For $L(s)=1/[(s+2)(s+5)]$ at the real point $s=-8$, the magnitude condition gives $K=(8-2)(8-5)=6\times3=18$.
+Para polos de malha aberta em 0, $-2$ e $-6$ com um zero em $-4$, o centróide é $(0-2-6+4)/(3-1)=(-4)/2=-2{,}00$. Com $n=4$ e $m=1$, há 3 assíntotas e o ramo $k=1$ tem ângulo $(2\times1+1)180^\circ/3=180{,}00^\circ$. Para $L(s)=1/[(s+2)(s+5)]$ no ponto real $s=-8$, a condição de módulo dá $K=(8-2)(8-5)=6\times3=18$.
 
-## Counterexample
+## Contraexemplo
 
-One might assume the asymptotes always radiate from the origin. For open-loop poles at 0, $-2$ and $-4$ with no zeros, the centroid is $(0-2-4)/3=-2.00$, not zero, so the three asymptotes meet at $s=-2$. Similarly, if zeros are present the centroid shifts toward the zeros; ignoring zeros gives the wrong intersection point and misplaces the asymptotic branches.
+Pode-se supor que as assíntotas sempre partem da origem. Para polos de malha aberta em 0, $-2$ e $-4$ sem zeros, o centróide é $(0-2-4)/3=-2{,}00$, e não zero, de modo que as três assíntotas se encontram em $s=-2$. De modo semelhante, se houver zeros o centróide se desloca em direção a eles; ignorar os zeros fornece o ponto de interseção errado e posiciona incorretamente os ramos assintóticos.
 
-### Common mistake
+### Erro comum
 
-Common errors include using the number of zeros as the branch count instead of the number of poles, forgetting the $(n-m)$ denominator in the centroid and mixing degrees with radians in the angle formula. Another frequent trap is to forget that complex branches occur in conjugate pairs for real coefficients, which halves the number of independently drawn upper-plane branches.
+Erros comuns incluem usar o número de zeros como número de ramos em vez do número de polos, esquecer o denominador $(n-m)$ no centróide e misturar graus com radianos na fórmula do ângulo. Outra armadilha frequente é esquecer que ramos complexos ocorrem em pares conjugados para coeficientes reais, o que reduz à metade o número de ramos do semiplano superior desenhados de forma independente.
 
-## Related concepts
+## Conceitos relacionados
 
-This lesson builds on Routh-Hurwitz algebraic stability criterion and Poles, zeros and geometric frequency response. It prepares Gain margin, phase margin and robustness and Lead and lag frequency-domain compensators.
+Esta aula se apoia no critério algébrico de estabilidade de Routh-Hurwitz e em Polos, zeros e resposta em frequência geométrica. Ela prepara Margem de ganho, margem de fase e robustez e Compensadores avanço e atraso no domínio da frequência.

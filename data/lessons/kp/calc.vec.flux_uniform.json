@@ -1,29 +1,29 @@
 [
   {
-    "label": "Flux as a flow rate",
-    "section": "Flux as a flow rate",
+    "label": "Fluxo como taxa de escoamento",
+    "section": "Fluxo como taxa de escoamento",
     "subgoals": [
-      "Define flux",
-      "Explain the perpendicular case",
-      "Compute flux for a constant field"
+      "Definir fluxo",
+      "Explicar o caso perpendicular",
+      "Calcular o fluxo para um campo constante"
     ]
   },
   {
-    "label": "A uniform field",
-    "section": "A uniform field",
+    "label": "Um campo uniforme",
+    "section": "Um campo uniforme",
     "subgoals": [
-      "Use the field strength and the area",
-      "Handle only the faces the field meets",
-      "Sign the answer by direction"
+      "Usar a intensidade do campo e a área",
+      "Considerar apenas as faces que o campo atravessa",
+      "Determinar o sinal da resposta pela direção"
     ]
   },
   {
-    "label": "Orientation",
-    "section": "Orientation",
+    "label": "Orientação",
+    "section": "Orientação",
     "subgoals": [
-      "Explain why a surface needs a side",
-      "State the closed-surface convention",
-      "Relate a sign flip to line integrals"
+      "Explicar por que uma superfície precisa de um lado",
+      "Enunciar a convenção para superfícies fechadas",
+      "Relacionar a inversão de sinal com as integrais de linha"
     ]
   }
 ]

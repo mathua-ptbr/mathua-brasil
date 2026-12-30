@@ -1,29 +1,29 @@
 [
   {
-    "label": "The code",
-    "section": "The code",
+    "label": "O código",
+    "section": "O código",
     "subgoals": [
-      "Choose the field size",
-      "Set the length",
-      "Evaluate the polynomial"
+      "Escolher o tamanho do corpo",
+      "Definir o comprimento",
+      "Calcular o valor do polinômio"
     ]
   },
   {
-    "label": "The redundancy",
-    "section": "The redundancy",
+    "label": "A redundância",
+    "section": "A redundância",
     "subgoals": [
-      "Subtract dimension",
-      "Count parity symbols",
-      "Relate to distance"
+      "Subtrair a dimensão",
+      "Contar os símbolos de paridade",
+      "Relacionar com a distância"
     ]
   },
   {
-    "label": "Error correction",
-    "section": "Error correction",
+    "label": "Correção de erros",
+    "section": "Correção de erros",
     "subgoals": [
-      "Halve the redundancy",
-      "Round down",
-      "Compare with detection"
+      "Dividir a redundância pela metade",
+      "Arredondar para baixo",
+      "Comparar com a detecção"
     ]
   }
 ]

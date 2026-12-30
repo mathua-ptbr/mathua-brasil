@@ -1,29 +1,29 @@
 [
   {
-    "label": "Worked: d'Alembert with a parabola",
-    "section": "Worked: d'Alembert with a parabola",
+    "label": "Resolvido: d'Alembert com uma parábola",
+    "section": "Resolvido: d'Alembert com uma parábola",
     "subgoals": [
-      "Split x^2 evenly into travellers",
-      "Evaluate (1 + 25)/2 = 13 at (3, 1)",
-      "Expand to x^2 + 4t^2 rigid lift"
+      "Dividir x^2 igualmente entre os viajantes",
+      "Calcular (1 + 25)/2 = 13 em (3, 1)",
+      "Expandir para x^2 + 4t^2 como deslocamento rígido"
     ]
   },
   {
-    "label": "Worked: domain of dependence",
-    "section": "Worked: domain of dependence",
+    "label": "Resolvido: domínio de dependência",
+    "section": "Resolvido: domínio de dependência",
     "subgoals": [
-      "Trace characteristics to [1, 5]",
-      "Argue outside data never matters",
-      "Read finite speed c = 2"
+      "Traçar as características até [1, 5]",
+      "Argumentar que dados fora nunca importam",
+      "Ler a velocidade finita c = 2"
     ]
   },
   {
-    "label": "Energy rides along",
-    "section": "Energy rides along",
+    "label": "A energia viaja junto",
+    "section": "A energia viaja junto",
     "subgoals": [
-      "Write the conserved energy integral",
-      "Carry energy along characteristics",
-      "Sort hyperbolic vs parabolic vs elliptic"
+      "Escrever a integral de energia conservada",
+      "Transportar a energia ao longo das características",
+      "Classificar hiperbólica vs parabólica vs elíptica"
     ]
   }
 ]
